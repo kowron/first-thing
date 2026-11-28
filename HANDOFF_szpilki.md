@@ -3,6 +3,11 @@
 Notatka robocza dla kolejnej sesji. Nic tu nie jest jeszcze zbudowane dla układu krwionośnego —
 materiałów (drugi tom Bochenka itd.) na razie nie ma; użytkownik je dostarczy.
 
+**Status planu:** szczegóły układu krwionośnego (pkt 1 i 5) są wstępne — dokładny plan powstanie
+dopiero po otrzymaniu nowego tomu Bochenka. Pewne są dwie rzeczy:
+- **Czaszkarum (Bazum, Łacina, Wymienianka) działa bardzo dobrze** — to jest wzorzec do powielenia.
+- **Szpilki wyszły źle** (pkt 4) — w kolejnej wersji zrobić je zgodnie z tamtymi uwagami.
+
 ---
 
 ## 1. Co ma powstać (układ krwionośny)
