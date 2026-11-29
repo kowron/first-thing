@@ -134,6 +134,15 @@ W Czaszkarum jest za dużo kart typu „wymień części X”. W krwionośnym:
 
 ---
 
+## 5a. Baza (pytania z bazy) w krwionośnym — uwagi do Bazum z Czaszkarum
+
+1. **Odpowiedzi za długie** (w bazie czaszki). W krwionośnym odpowiedzi mają być wyraźnie krótsze —
+   to, co trzeba powiedzieć na egzaminie, bez rozpisywania.
+2. **Za dużo pytań przez duplikaty.** Pytania z różnych baz, które różnią się jednym słowem lub
+   sformułowaniem, to TO SAMO pytanie — scalić w jedno (warianty brzmienia można trzymać w `v[]`
+   tego jednego pytania), a nie przepisywać dwa razy z osobną odpowiedzią.
+   Przed budową: zgrupować pytania po treści, nie po dosłownym brzmieniu.
+
 ## 6. Sposób pracy, który użytkownik chce
 
 - Model główny = **doradca/nadzór** (Opus), wykonawca = **Sonnet na high** (strona, logika),
