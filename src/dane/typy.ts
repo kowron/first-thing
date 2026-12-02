@@ -1,0 +1,45 @@
+export type Zrodlo = 'junqueira' | 'zabrze' | 'zeszyt' | 'inne';
+
+export type Obraz = {
+  /** Ścieżka względem public/preparaty/, np. „nablonek-jednowarstwowy-plaski/1.webp”. */
+  plik: string;
+  zrodlo: Zrodlo;
+  /** Np. „ryc. 4-12”. */
+  opis?: string;
+  /** Np. „400×”. */
+  powiekszenie?: string;
+};
+
+export type Preparat = {
+  /** Slug, np. „nablonek-jednowarstwowy-plaski”. Musi być taki sam jak nazwa folderu z obrazami. */
+  id: string;
+  nazwa: string;
+  /** Inne akceptowane odpowiedzi w trybie wpisywania. */
+  aliasy?: string[];
+  /** Numer zajęć z pliku zajecia.ts. */
+  zajecia: number;
+  /** Np. „Tkanka nabłonkowa”. */
+  grupa: string;
+  /** Np. „HE”. */
+  barwienie?: string;
+  /** „Po czym poznać” — 2–4 krótkie punkty. */
+  cechy?: string[];
+  /** Id preparatów łatwych do pomylenia z tym. */
+  mylone?: string[];
+  /** 1–3 wersje zdjęcia. */
+  obrazy: Obraz[];
+  /** Pozycja demonstracyjna (abstrakcyjna grafika zamiast zdjęcia). */
+  demo?: boolean;
+};
+
+export type Zajecia = {
+  nr: number;
+  tytul: string;
+};
+
+export const NAZWY_ZRODEL: Record<Zrodlo, string> = {
+  junqueira: 'Atlas Junqueiry',
+  zabrze: 'Atlas Zabrze',
+  zeszyt: 'Zeszyt',
+  inne: 'Inne źródło',
+};
