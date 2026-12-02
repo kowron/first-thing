@@ -217,10 +217,12 @@ brak/uszkodzenie danych.
 ### 5.4 Dane demonstracyjne
 
 Do czasu dostarczenia prawdziwych zdjęć: ok. 12 pozycji w 3 przykładowych zajęciach,
-obrazy to abstrakcyjne, proceduralnie wygenerowane SVG w kolorach HE (żeby układ dało
-się ocenić), każdy z wyraźnym napisem „DEMO". Na stronie startowej dyskretna pigułka
-„Wersja demonstracyjna — dane przykładowe". Dane demo nie mogą udawać prawdziwych
-zdjęć ani treści merytorycznych z podręczników.
+**bez żadnych obrazów**. W aplikacji nie ma i nie będzie generowanych rycin — jedyne
+obrazy preparatów to pliki dostarczone przez właściciela (atlas z Zabrza, Junqueira,
+rysunki z grupy seminaryjnej). Tam, gdzie pliku brakuje, widać spokojny pusty stan:
+płaskie tło `--papier-2`, cienka przerywana ramka, mała ikona i napis „Miejsce na
+zdjęcie preparatu". Na stronie startowej dyskretna pigułka „Wersja demonstracyjna —
+dane przykładowe". Dane demo nie zawierają treści merytorycznych z podręczników.
 
 ## 6. Jakość
 
