@@ -3,12 +3,13 @@ import { Link, useParams } from 'react-router';
 import { adresObrazu, podpisZrodla, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { IkonaDalej, IkonaWstecz } from '../komponenty/Ikony';
+import { Miniatury } from '../komponenty/Miniatury';
 import { Podglad } from '../komponenty/Podglad';
 import { Szkielko } from '../komponenty/Szkielko';
 import { kategoria, stanPreparatu } from '../logika/postep';
 import { useStan } from '../stan';
-import { Miniatury } from './Gra';
 import './Atlas.css';
+import './Gra.css';
 
 const OPIS_STANU = { nowy: 'Nowy', nauka: 'W nauce', opanowany: 'Opanowany' } as const;
 

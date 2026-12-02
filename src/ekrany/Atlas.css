@@ -1,0 +1,339 @@
+.atlas__narzedzia {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 32px;
+}
+
+.szukajka {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  max-width: 440px;
+}
+
+.szukajka__ikona {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--tusz-3);
+  pointer-events: none;
+}
+
+.szukajka__pole {
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+.szukajka__pole::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.szukajka__wyczysc {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--tusz-2);
+}
+
+.filtry {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.chipy-filtr {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip-filtr {
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--linia);
+  background: var(--biel);
+  color: var(--tusz-2);
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color var(--ruch) ease-out, border-color var(--ruch) ease-out, color var(--ruch) ease-out;
+}
+
+.chip-filtr:hover {
+  color: var(--tusz);
+  border-color: #dcd0e6;
+}
+
+.chip-filtr[aria-pressed='true'] {
+  background: var(--hema-mgla);
+  border-color: var(--hema);
+  color: var(--hema-ciemna);
+}
+
+@media (pointer: coarse) {
+  .chip-filtr {
+    min-height: 44px;
+  }
+}
+
+.atlas__info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 12px 16px;
+  border-radius: var(--r-przycisk);
+  background: var(--alcjan-mgla);
+  font-size: 15px;
+  color: var(--tusz);
+}
+
+.atlas__info svg {
+  flex: none;
+  color: var(--alcjan);
+}
+
+.siatka-atlasu {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.karta-prep {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  text-align: left;
+  text-decoration: none;
+  color: var(--tusz);
+  background: var(--biel);
+  border: 1px solid var(--linia);
+  border-radius: var(--r-karta);
+  box-shadow: var(--cien-maly);
+  transition: transform var(--ruch) ease-out, box-shadow var(--ruch) ease-out;
+}
+
+.karta-prep:hover {
+  color: var(--tusz);
+  transform: translateY(-2px);
+  box-shadow: var(--cien-sredni);
+}
+
+.karta-prep__obraz {
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--papier-2);
+}
+
+.karta-prep__obraz img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.karta-prep__tresc {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 12px;
+  padding: 14px 8px 8px;
+}
+
+.karta-prep__nazwa {
+  font-family: var(--szeryf);
+  font-size: 20px;
+  font-weight: 560;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+  min-height: 2.4em;
+}
+
+.karta-prep__nazwa--ukryta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+}
+
+.karta-prep__odslon {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1.5px dashed #d8cde8;
+  font-family: var(--bezszeryf);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--hema);
+}
+
+.karta-prep:hover .karta-prep__odslon {
+  background: var(--hema-mgla);
+}
+
+.karta-prep__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.karta-prep__wersje {
+  font-size: 13px;
+  color: var(--tusz-2);
+  white-space: nowrap;
+}
+
+.karta-prep__meta .szkielko {
+  margin-left: auto;
+}
+
+/* --- Szczegóły --- */
+
+.szczegoly {
+  padding-top: 24px;
+}
+
+.szczegoly__nawigacja {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.szczegoly__strzalki {
+  display: flex;
+  gap: 8px;
+}
+
+.szczegoly__uklad {
+  display: grid;
+  grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.szczegoly__zdjecie {
+  position: sticky;
+  top: calc(var(--wysokosc-naglowka) + 24px);
+}
+
+.szczegoly__nazwa {
+  margin-top: 16px;
+  font-family: var(--szeryf);
+  font-size: 34px;
+  font-weight: 560;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+  text-wrap: balance;
+}
+
+.szczegoly__aliasy {
+  margin-top: 8px;
+  font-size: 15px;
+  color: var(--tusz-2);
+}
+
+.szczegoly__stan {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 12px 16px;
+  border-radius: var(--r-przycisk);
+  background: var(--papier-2);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.szczegoly__proby {
+  font-weight: 400;
+  color: var(--tusz-2);
+}
+
+@media (max-width: 1023px) {
+  .siatka-atlasu {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 899px) {
+  .szczegoly__uklad {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .szczegoly__zdjecie {
+    position: static;
+  }
+}
+
+@media (max-width: 719px) {
+  .siatka-atlasu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .szukajka {
+    max-width: none;
+    min-width: 0;
+    flex-basis: 100%;
+  }
+  .karta-prep {
+    padding: 6px;
+    border-radius: 16px;
+  }
+  .karta-prep__obraz {
+    border-radius: 11px;
+  }
+  .karta-prep__tresc {
+    padding: 10px 6px 6px;
+    gap: 8px;
+  }
+  .karta-prep__nazwa {
+    font-size: 17px;
+  }
+  .karta-prep__meta {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .karta-prep__meta .pigulka {
+    height: 24px;
+    padding: 0 10px;
+  }
+  .szczegoly__nazwa {
+    font-size: 26px;
+  }
+  .chipy-filtr {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0 calc(-1 * var(--margines));
+    padding: 2px var(--margines) 6px;
+    scrollbar-width: none;
+  }
+  .chipy-filtr::-webkit-scrollbar {
+    display: none;
+  }
+  .chip-filtr {
+    white-space: nowrap;
+  }
+}

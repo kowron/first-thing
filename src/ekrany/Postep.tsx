@@ -6,6 +6,7 @@ import { ZAJECIA } from '../dane/zajecia';
 import { Dialog } from '../komponenty/Dialog';
 import { PasekStanow } from '../komponenty/PasekStanow';
 import { Szkielko } from '../komponenty/Szkielko';
+import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { kategoria, najczesciejMylone, stanPreparatu, statystyki } from '../logika/postep';
 import { odmiana, procent } from '../logika/tekst';
 import { useStan } from '../stan';
@@ -98,7 +99,9 @@ export function Postep() {
             {mylone.map((m) => (
               <li key={m.preparat.id}>
                 <Link to={`/atlas/${m.preparat.id}`} className="mylony">
-                  <img className="mylony__miniatura" src={adresObrazu(m.preparat.obrazy[0])} alt="" loading="lazy" />
+                  <span className="mylony__miniatura">
+                    <ZdjeciePreparatu src={adresObrazu(m.preparat.obrazy[0])} alt="" loading="lazy" maly />
+                  </span>
                   <span className="mylony__tresc">
                     <span className="mylony__nazwa">{m.preparat.nazwa}</span>
                     {m.zCzym.length > 0 && (

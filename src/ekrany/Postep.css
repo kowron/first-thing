@@ -1,0 +1,235 @@
+.kafle {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.kafel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 24px;
+  background: var(--biel);
+  border: 1px solid var(--linia);
+  border-radius: var(--r-karta);
+  box-shadow: var(--cien-maly);
+}
+
+.kafel__wartosc {
+  font-family: var(--szeryf);
+  font-size: 34px;
+  font-weight: 560;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+}
+
+.kafel__etykieta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tusz-2);
+}
+
+.postep__pasek {
+  margin-top: 16px;
+  padding: 20px 24px;
+}
+
+.postep__sekcja {
+  margin-top: 64px;
+}
+
+.pudelka {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.pudelko-zajec {
+  padding: 24px;
+}
+
+.pudelko-zajec__naglowek {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.pudelko-zajec__naglowek .pigulka {
+  justify-self: start;
+}
+
+.pudelko-zajec__tytul {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  font-family: var(--szeryf);
+  font-size: 20px;
+  font-weight: 560;
+  line-height: 1.2;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+}
+
+.pudelko-zajec__licznik {
+  grid-row: 1;
+  grid-column: 2;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tusz-2);
+}
+
+.pudelko--duze {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--papier-2);
+  gap: 12px;
+}
+
+.pudelko__link {
+  display: block;
+  border-radius: 6px;
+  transition: transform var(--ruch) ease-out;
+}
+
+.pudelko__link:hover {
+  transform: translateY(-2px);
+}
+
+.mylone {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.mylony {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 20px 10px 10px;
+  background: var(--biel);
+  border: 1px solid var(--linia);
+  border-radius: var(--r-karta);
+  box-shadow: var(--cien-maly);
+  color: var(--tusz);
+  text-decoration: none;
+  transition: transform var(--ruch) ease-out, box-shadow var(--ruch) ease-out;
+}
+
+.mylony:hover {
+  color: var(--tusz);
+  transform: translateY(-2px);
+  box-shadow: var(--cien-sredni);
+}
+
+.mylony__miniatura {
+  display: block;
+  flex: none;
+  width: 88px;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--papier-2);
+}
+
+.mylony__miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mylony__tresc {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.mylony__nazwa {
+  font-family: var(--szeryf);
+  font-size: 20px;
+  font-weight: 560;
+  line-height: 1.2;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+}
+
+.mylony__z {
+  font-size: 13px;
+  color: var(--tusz-2);
+}
+
+.mylony__licznik {
+  flex: none;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--koral-mgla);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tusz);
+}
+
+.postep__zerowanie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin-top: 64px;
+  padding: 24px;
+  border-radius: var(--r-karta);
+  border: 1px dashed #e0d6dd;
+}
+
+.postep__zerowanie-tytul {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+@media (max-width: 1023px) {
+  .kafle {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .pudelka {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 719px) {
+  .kafle {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .kafel {
+    padding: 16px;
+  }
+  .kafel__wartosc {
+    font-size: 26px;
+  }
+  .kafel:last-child {
+    grid-column: 1 / -1;
+  }
+  .pudelka {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .postep__sekcja {
+    margin-top: 48px;
+  }
+  .mylony {
+    gap: 12px;
+    padding-right: 12px;
+  }
+  .mylony__miniatura {
+    width: 64px;
+  }
+  .mylony__nazwa {
+    font-size: 17px;
+  }
+  .postep__zerowanie .przycisk {
+    width: 100%;
+  }
+}

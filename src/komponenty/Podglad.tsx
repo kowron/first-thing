@@ -7,6 +7,7 @@ import {
   type PointerEvent as ReactPointerEvent,
 } from 'react';
 import { IkonaDopasuj, IkonaMinus, IkonaPlus } from './Ikony';
+import { ZdjeciePreparatu } from './ZdjeciePreparatu';
 
 const MIN = 1;
 const MAX = 6;
@@ -30,6 +31,7 @@ export function Podglad({ src, alt, podpis }: Props) {
   const ramka = useRef<HTMLDivElement>(null);
   const [widok, setWidok] = useState<Widok>(START);
   const [ruch, setRuch] = useState(false);
+  const [brak, setBrak] = useState(false);
   const wskazniki = useRef(new Map<number, { x: number; y: number }>());
   const gest = useRef<{ dystans: number; widok: Widok; srodek: { x: number; y: number } } | null>(null);
   const przeciaganie = useRef<{ x: number; y: number; widok: Widok } | null>(null);
@@ -67,6 +69,7 @@ export function Podglad({ src, alt, podpis }: Props) {
   useEffect(() => {
     const el = ramka.current;
     if (!el) return;
+    if (brak) return;
     const kolko = (e: WheelEvent) => {
       e.preventDefault();
       const p = punktWzgledemSrodka(e.clientX, e.clientY);
@@ -76,10 +79,10 @@ export function Podglad({ src, alt, podpis }: Props) {
     };
     el.addEventListener('wheel', kolko, { passive: false });
     return () => el.removeEventListener('wheel', kolko);
-  }, [powieksz]);
+  }, [powieksz, brak]);
 
   const onPointerDown = (e: ReactPointerEvent<HTMLDivElement>) => {
-    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (brak || (e.pointerType === 'mouse' && e.button !== 0)) return;
     if ((e.target as HTMLElement).closest('button')) return;
     wskazniki.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     e.currentTarget.setPointerCapture(e.pointerId);
@@ -124,7 +127,7 @@ export function Podglad({ src, alt, podpis }: Props) {
   };
 
   const onDoubleClick = (e: ReactMouseEvent) => {
-    if ((e.target as HTMLElement).closest('button')) return;
+    if (brak || (e.target as HTMLElement).closest('button')) return;
     setRuch(false);
     const p = punktWzgledemSrodka(e.clientX, e.clientY);
     setWidok((w) => (w.s >= MAX - 0.01 ? START : powieksz(w, w.s * 2, p.x, p.y)));
@@ -141,20 +144,21 @@ export function Podglad({ src, alt, podpis }: Props) {
     <figure className="podglad">
       <div
         ref={ramka}
-        className={`podglad__ramka${powiekszone ? ' podglad__ramka--powiekszone' : ''}${ruch ? ' podglad__ramka--ruch' : ''}`}
+        className={`podglad__ramka${brak ? ' podglad__ramka--pusta' : ''}${powiekszone ? ' podglad__ramka--powiekszone' : ''}${ruch ? ' podglad__ramka--ruch' : ''}`}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
         onPointerCancel={onPointerUp}
         onDoubleClick={onDoubleClick}
       >
-        <img
+        <ZdjeciePreparatu
           className="podglad__obraz"
           src={src}
           alt={alt}
-          draggable={false}
+          onBrak={setBrak}
           style={{ transform: `translate3d(${widok.x}px, ${widok.y}px, 0) scale(${widok.s})` }}
         />
+        {!brak && (
         <div className="podglad__sterowanie" role="group" aria-label="Powiększenie">
           <button
             type="button"
@@ -187,7 +191,8 @@ export function Podglad({ src, alt, podpis }: Props) {
             <IkonaDopasuj />
           </button>
         </div>
-        {powiekszone && (
+        )}
+        {powiekszone && !brak && (
           <span className="podglad__skala" aria-live="polite">
             {Math.round(widok.s * 10) / 10}×
           </span>

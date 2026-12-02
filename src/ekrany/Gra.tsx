@@ -5,6 +5,7 @@ import { PREPARATY } from '../dane/preparaty';
 import { NAZWY_ZRODEL, type Preparat } from '../dane/typy';
 import { Dialog } from '../komponenty/Dialog';
 import { IkonaPtaszek, IkonaSeria, IkonaZamknij } from '../komponenty/Ikony';
+import { Miniatury } from '../komponenty/Miniatury';
 import { Podglad } from '../komponenty/Podglad';
 import { sprawdzWpisanaOdpowiedz } from '../logika/odpowiedzi';
 import { useStan, type OdpowiedzWRundzie, type Runda } from '../stan';
@@ -358,26 +359,5 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
         </span>
       </div>
     </section>
-  );
-}
-
-export function Miniatury({ prep, wybrany, onWybor }: { prep: Preparat; wybrany: number; onWybor: (i: number) => void }) {
-  return (
-    <ul className="miniatury">
-      {prep.obrazy.map((o, i) => (
-        <li key={o.plik}>
-          <button
-            type="button"
-            className={`miniatura${i === wybrany ? ' miniatura--wybrana' : ''}`}
-            onClick={() => onWybor(i)}
-            aria-pressed={i === wybrany}
-            aria-label={`Wersja ${i + 1}: ${podpisZrodla(o)}`}
-            title={podpisZrodla(o)}
-          >
-            <img src={adresObrazu(o)} alt="" loading="lazy" />
-          </button>
-        </li>
-      ))}
-    </ul>
   );
 }

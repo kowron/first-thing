@@ -5,6 +5,7 @@ import { PREPARATY } from '../dane/preparaty';
 import { ZAJECIA } from '../dane/zajecia';
 import { IkonaOko, IkonaSzukaj, IkonaZamknij } from '../komponenty/Ikony';
 import { Szkielko } from '../komponenty/Szkielko';
+import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { normalizuj } from '../logika/odpowiedzi';
 import { kategoria, stanPreparatu } from '../logika/postep';
 import { wersji } from '../logika/tekst';
@@ -136,12 +137,11 @@ export function Atlas() {
             const tresc = (
               <>
                 <span className="karta-prep__obraz">
-                  <img src={adresObrazu(p.obrazy[0])} alt="" loading="lazy" />
+                  <ZdjeciePreparatu src={adresObrazu(p.obrazy[0])} alt="" loading="lazy" maly />
                 </span>
                 <span className="karta-prep__tresc">
                   {schowana ? (
                     <span className="karta-prep__nazwa karta-prep__nazwa--ukryta">
-                      <span aria-hidden="true" className="karta-prep__zaslona" />
                       <span className="karta-prep__odslon">Pokaż nazwę</span>
                     </span>
                   ) : (

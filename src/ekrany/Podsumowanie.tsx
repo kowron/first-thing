@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router';
 import { adresObrazu, preparat as znajdz } from '../dane/indeks';
+import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { IkonaPowtorz, IkonaPtaszek, IkonaZamknij } from '../komponenty/Ikony';
 import { useStan, type Runda } from '../stan';
 
@@ -34,8 +35,10 @@ function Pierscien({ wynik, wszystkie }: { wynik: number; wszystkie: number }) {
         />
       </svg>
       <p className="pierscien__wynik liczby">
-        {wynik}
-        <span className="pierscien__z"> / {wszystkie}</span>
+        <span>
+          {wynik}
+          <span className="pierscien__z">/ {wszystkie}</span>
+        </span>
       </p>
     </div>
   );
@@ -101,7 +104,9 @@ export function Podsumowanie({ runda }: { runda: Runda }) {
               const twoja = b.nieWiem ? 'Nie wiem' : (wybrany?.nazwa ?? b.wpis ?? '—');
               return (
                 <li key={b.preparatId} className="pomylka">
-                  <img className="pomylka__miniatura" src={adresObrazu(p.obrazy[b.obrazIndex] ?? p.obrazy[0])} alt="" loading="lazy" />
+                  <span className="pomylka__miniatura">
+                    <ZdjeciePreparatu src={adresObrazu(p.obrazy[b.obrazIndex] ?? p.obrazy[0])} alt="" loading="lazy" maly />
+                  </span>
                   <dl className="pomylka__tresc">
                     <div className="pomylka__wiersz pomylka__wiersz--zla">
                       <dt>

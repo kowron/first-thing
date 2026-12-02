@@ -1,0 +1,384 @@
+.start--z-paskiem {
+  padding-bottom: 96px;
+}
+
+/* --- Powitanie --- */
+
+.powitanie {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 48px;
+  padding: 16px 0 48px;
+}
+
+.pigulka-demo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  margin-bottom: 24px;
+  border-radius: 999px;
+  background: var(--biel);
+  border: 1px solid var(--linia);
+  color: var(--tusz-2);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.pigulka-demo__kropka {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--eozyna);
+  flex: none;
+}
+
+.powitanie__tytul {
+  font-family: var(--szeryf);
+  font-size: 48px;
+  font-weight: 560;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+  text-wrap: balance;
+}
+
+.powitanie__opis {
+  margin-top: 16px;
+  max-width: 34em;
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--tusz-2);
+  text-wrap: pretty;
+}
+
+.powitanie__przyciski {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.powitanie__ilustracja {
+  display: flex;
+  justify-content: center;
+}
+
+.kompozycja {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+}
+
+/* --- Postęp ogólny --- */
+
+.postep-ogolny {
+  padding: 24px 32px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px 48px;
+}
+
+.postep-ogolny__tekst {
+  font-size: 17px;
+  color: var(--tusz-2);
+  white-space: nowrap;
+}
+
+.postep-ogolny__tekst strong {
+  font-family: var(--szeryf);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--tusz);
+  margin: 0 2px;
+}
+
+.postep-ogolny .pasek-stanow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 24px;
+}
+
+.postep-ogolny .legenda {
+  margin-top: 0;
+  flex-wrap: nowrap;
+}
+
+/* --- Zajęcia --- */
+
+.zajecia-sekcja {
+  margin-top: 64px;
+}
+
+.zajecia-sekcja__naglowek {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px 48px;
+  margin-bottom: 24px;
+}
+
+.zajecia-sekcja__naglowek .sekcja-opis {
+  max-width: 30em;
+}
+
+.ustawienia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+}
+
+.siatka-zajec {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.karta-zajec {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 24px;
+  text-align: left;
+  background: var(--biel);
+  border: 1.5px solid var(--linia);
+  border-radius: var(--r-karta);
+  box-shadow: var(--cien-maly);
+  transition:
+    transform var(--ruch) ease-out,
+    box-shadow var(--ruch) ease-out,
+    border-color var(--ruch) ease-out,
+    background-color var(--ruch) ease-out;
+}
+
+.karta-zajec:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--cien-sredni);
+  border-color: #e0d5ea;
+}
+
+.karta-zajec--wybrana,
+.karta-zajec--wybrana:hover {
+  background: var(--hema-mgla);
+  border-color: var(--hema);
+}
+
+.karta-zajec--wybrana .pigulka {
+  background: var(--biel);
+  color: var(--hema-ciemna);
+}
+
+.karta-zajec__gora {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.karta-zajec__znak {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid var(--linia);
+  color: transparent;
+  transition: background-color var(--ruch) ease-out, border-color var(--ruch) ease-out, color var(--ruch) ease-out;
+}
+
+.karta-zajec--wybrana .karta-zajec__znak {
+  background: var(--hema);
+  border-color: var(--hema);
+  color: #fff;
+}
+
+.karta-zajec__tytul {
+  font-family: var(--szeryf);
+  font-size: 26px;
+  font-weight: 560;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+  color: var(--tusz);
+}
+
+.karta-zajec__liczba {
+  font-size: 15px;
+  color: var(--tusz-2);
+}
+
+.karta-zajec .pudelko {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+/* --- Pływający pasek wyboru --- */
+
+.pasek-wyboru {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--wysokosc-dolnego) + 24px);
+  z-index: 25;
+  display: flex;
+  justify-content: center;
+  padding: 0 var(--margines);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 200ms ease-out, transform 200ms ease-out, visibility 0s linear 200ms;
+  visibility: hidden;
+}
+
+.pasek-wyboru--widoczny {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+  transition: opacity 200ms ease-out, transform 200ms ease-out;
+}
+
+.pasek-wyboru__wnetrze {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 8px 8px 8px;
+  background: rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--linia);
+  border-radius: var(--r-karta);
+  box-shadow: var(--cien-duzy);
+  max-width: 100%;
+}
+
+.pasek-wyboru__wyczysc {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--tusz-2);
+}
+
+.pasek-wyboru__wyczysc:hover {
+  background: var(--papier-2);
+  color: var(--tusz);
+}
+
+.pasek-wyboru__tekst {
+  font-size: 15px;
+  color: var(--tusz-2);
+  white-space: nowrap;
+}
+
+.pasek-wyboru__tekst strong {
+  color: var(--tusz);
+}
+
+.pasek-wyboru__kropka {
+  margin: 0 8px;
+  color: var(--tusz-3);
+}
+
+/* --- Responsywność --- */
+
+@media (max-width: 1023px) {
+  .siatka-zajec {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .postep-ogolny {
+    grid-template-columns: 1fr;
+  }
+  .postep-ogolny .pasek-stanow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 719px) {
+  .powitanie {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0 0 32px;
+  }
+  .powitanie__tytul {
+    font-size: 34px;
+  }
+  .powitanie__opis {
+    font-size: 17px;
+  }
+  .powitanie__przyciski {
+    flex-direction: column;
+  }
+  .powitanie__przyciski .przycisk {
+    width: 100%;
+  }
+  .kompozycja {
+    max-width: 280px;
+  }
+  .postep-ogolny {
+    padding: 20px;
+  }
+  .postep-ogolny .legenda {
+    flex-wrap: wrap;
+  }
+  .zajecia-sekcja {
+    margin-top: 48px;
+  }
+  .siatka-zajec {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .karta-zajec {
+    padding: 20px;
+  }
+  .karta-zajec__tytul {
+    font-size: 22px;
+  }
+  .ustawienia {
+    width: 100%;
+  }
+  .ustawienia .przelacznik,
+  .ustawienia .przelacznik__opcje {
+    width: 100%;
+  }
+  .przelacznik__opcja {
+    flex: 1;
+  }
+  .pasek-wyboru {
+    bottom: calc(var(--wysokosc-dolnego) + 12px);
+  }
+  .pasek-wyboru__wnetrze {
+    width: 100%;
+    gap: 8px;
+  }
+  .pasek-wyboru__tekst {
+    flex: 1;
+    min-width: 0;
+    white-space: normal;
+    font-size: 13px;
+    line-height: 1.35;
+  }
+  .pasek-wyboru__kropka {
+    display: none;
+  }
+  .pasek-wyboru__tekst .liczby:last-child {
+    display: block;
+  }
+  .pasek-wyboru .przycisk {
+    padding: 0 16px;
+  }
+}

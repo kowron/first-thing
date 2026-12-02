@@ -351,6 +351,12 @@ kbd {
 }
 
 @media (max-width: 719px) {
+  /* backdrop-filter tworzyłby blok zawierający dla przypiętego dolnego paska */
+  .naglowek {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: rgba(253, 250, 247, 0.95);
+  }
   .naglowek__wnetrze {
     justify-content: center;
   }

@@ -11,6 +11,7 @@ import {
   zapiszOdpowiedz,
   zapiszPostep,
   zastosujOdpowiedz,
+  type StanPreparatu,
 } from './postep';
 import { wczytajUstawienia } from './ustawienia';
 
@@ -31,7 +32,7 @@ describe('poziomy opanowania', () => {
   });
 
   it('zła odpowiedź obniża do 1, liczy błąd i zapamiętuje pomyłkę', () => {
-    let s = { ...nowyStan(), poziom: 3 as const };
+    let s: StanPreparatu = { ...nowyStan(), poziom: 3 };
     s = zastosujOdpowiedz(s, false, 'inny', 50);
     expect(s).toMatchObject({ poziom: 1, bledy: 1, proby: 1, ostatniBlad: true, ostatniaProba: 50 });
     expect(s.pomylonoZ).toEqual({ inny: 1 });

@@ -664,3 +664,63 @@
   text-align: center;
   color: var(--tusz-2);
 }
+
+/* --- Pusty stan zdjęcia --------------------------------------------------------- */
+
+.pusty-obraz {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  background: var(--papier-2);
+  color: var(--tusz-3);
+  text-align: center;
+}
+
+.pusty-obraz::before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1.5px dashed #e3d9df;
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.pusty-obraz__ikona {
+  display: grid;
+  place-items: center;
+}
+
+.pusty-obraz__tekst {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--tusz-2);
+}
+
+.pusty-obraz--maly {
+  padding: 0;
+}
+
+.pusty-obraz--maly::before {
+  inset: 5px;
+  border-width: 1px;
+  border-radius: 7px;
+}
+
+.podglad__ramka--pusta {
+  cursor: default;
+}
+
+@media (max-width: 719px) {
+  .pusty-obraz::before {
+    inset: 8px;
+  }
+  .pusty-obraz__tekst {
+    font-size: 13px;
+  }
+}
