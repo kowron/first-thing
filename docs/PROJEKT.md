@@ -14,6 +14,12 @@ Prawdziwych preparatów **jeszcze nie ma**. Aplikacja powstaje z danymi demonstr
 i musi być zbudowana tak, żeby dodanie preparatu oznaczało wyłącznie: wrzucenie plików
 obrazów + dopisanie wpisu w jednym pliku danych.
 
+> **Uwaga do logiki gry (do zaprojektowania później, na razie NIE wdrażać):** na egzaminie
+> trzeba nie tylko rozpoznać tkankę, ale też podać **2 szczegóły charakterystyczne** i uzasadnić,
+> po czym się ją rozpoznało. Obecna logika (wybór z 4 / wpisz nazwę) jest tymczasowa.
+> Docelowa logika powstanie, gdy właściciel opisze przebieg egzaminu. Do tego czasu pracujemy
+> tylko nad wyglądem: animacje, tło, dopracowanie, wygoda.
+
 ## 2. Technologia
 
 - Vite + React + TypeScript, strona w pełni statyczna (bez backendu, bez kont).
