@@ -28,7 +28,7 @@ export type Preparat = {
   mylone?: string[];
   /** 1–3 wersje zdjęcia. */
   obrazy: Obraz[];
-  /** Pozycja demonstracyjna (abstrakcyjna grafika zamiast zdjęcia). */
+  /** Pozycja demonstracyjna (dane przykładowe, bez zdjęć). */
   demo?: boolean;
 };
 

@@ -1,4 +1,4 @@
-import type { Obraz, Preparat } from './typy';
+import type { Obraz, Preparat, Zrodlo } from './typy';
 
 /*
  * Lista preparatów.
@@ -21,8 +21,8 @@ import type { Obraz, Preparat } from './typy';
  *     ],
  *   },
  *
- * Wpisy z `demo: true` to dane przykładowe z abstrakcyjnymi grafikami —
- * usuń je, gdy pojawią się prawdziwe preparaty.
+ * Wpisy z `demo: true` to dane przykładowe bez zdjęć — usuń je, gdy pojawią się
+ * prawdziwe preparaty. Jeśli pliku obrazu brakuje, aplikacja pokazuje pusty stan.
  */
 
 const GRUPA_NABLONKI = 'Tkanka nabłonkowa';
@@ -31,12 +31,17 @@ const GRUPA_PODPOROWA = 'Tkanka chrzęstna i tłuszczowa';
 const GRUPA_MIESNIOWA = 'Tkanka mięśniowa';
 const GRUPA_NERWOWA = 'Tkanka nerwowa';
 
-/** Grafiki demonstracyjne wygenerowane przez scripts/generuj-demo.mjs. */
+const ZRODLA_DEMO: Zrodlo[] = ['zabrze', 'junqueira', 'zeszyt'];
+
+/**
+ * Wpisy obrazów dla danych demonstracyjnych. Te pliki celowo nie istnieją —
+ * aplikacja pokazuje w ich miejscu pusty stan „Miejsce na zdjęcie preparatu”.
+ */
 function demoObrazy(id: string, ile: number): Obraz[] {
   return Array.from({ length: ile }, (_, i) => ({
-    plik: `${id}/demo-${i + 1}.svg`,
-    zrodlo: 'inne' as const,
-    opis: `Grafika demonstracyjna, wariant ${i + 1}`,
+    plik: `${id}/${i + 1}.webp`,
+    zrodlo: ZRODLA_DEMO[i % ZRODLA_DEMO.length],
+    opis: 'wpis przykładowy',
   }));
 }
 

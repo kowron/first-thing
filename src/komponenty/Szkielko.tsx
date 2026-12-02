@@ -59,8 +59,7 @@ export function Logo() {
       <svg width="46" height="16" viewBox="0 0 60 20" aria-hidden="true">
         <rect x="0.75" y="0.75" width="58.5" height="18.5" rx="3.5" fill="#FFFFFF" stroke="#D9CCE8" strokeWidth="1.5" />
         <rect x="3.2" y="3.2" width="14.5" height="13.6" rx="1.8" fill="#EFEBFB" />
-        <ellipse cx="39" cy="10" rx="8.2" ry="6" fill="#F0709B" opacity="0.85" />
-        <ellipse cx="41.5" cy="9" rx="4.6" ry="3.6" fill="#6A52C7" opacity="0.8" />
+        <ellipse cx="39.5" cy="10" rx="8" ry="6" fill="#F0709B" />
       </svg>
       <span className="logo__napis">Szkiełko</span>
     </span>
