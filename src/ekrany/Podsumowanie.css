@@ -1,67 +1,192 @@
-/* ===== Podsumowanie: kolofon rundy i errata ========================== */
+/* ===== Podsumowanie: pieczęć wyniku i wklejona errata ================ */
 
+.podsumowanie {
+  padding-top: 48px;
+}
+
+/* Żywa pagina: „Koniec rundy” i tryb z liczbą tablic, nad podwójną linią. */
 .kolofon__glowa {
+  position: relative;
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 16px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--tusz);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  padding-bottom: 16px;
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--tusz-2);
 }
 
-.kolofon__glowa-mono {
-  font-family: var(--mono);
-  font-weight: 400;
-  letter-spacing: 0.04em;
+.kolofon__glowa::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  border-top: 1.25px solid var(--tusz);
+  border-bottom: 0.75px solid var(--linia-mocna);
+  transform-origin: 0 50%;
+  animation: rysuj 1200ms var(--krzywa) both 100ms;
+}
+
+.kolofon__glowa-tryb {
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 420;
+  letter-spacing: 0;
   text-transform: none;
-  color: var(--tusz-3);
+  color: var(--tusz-2);
 }
 
 .kolofon__uklad {
   display: grid;
-  grid-template-columns: minmax(260px, 420px) minmax(0, 1fr);
-  gap: 72px;
+  grid-template-columns: minmax(280px, 430px) minmax(0, 1fr);
+  gap: 88px;
   align-items: center;
-  padding: 56px 0 64px;
+  padding: 60px 0 84px;
 }
 
-.pierscien {
+/* --- Pieczęć wyniku -------------------------------------------------- */
+
+.medal {
   position: relative;
   width: 100%;
   aspect-ratio: 1;
-  animation: frontyspis-wejscie 1000ms var(--krzywa) both;
+  animation: medal-wejscie 1100ms var(--krzywa-pieczec) backwards 120ms;
 }
 
-@keyframes frontyspis-wejscie {
+@keyframes medal-wejscie {
   from {
     opacity: 0;
-    transform: scale(0.94) rotate(-6deg);
+    transform: scale(1.14) rotate(-10deg);
+    filter: blur(5px);
+  }
+  55% {
+    opacity: 1;
+    filter: blur(0);
   }
 }
 
-.pierscien svg {
-  width: 100%;
-  height: 100%;
-  filter: drop-shadow(0 30px 40px rgba(43, 102, 72, 0.12));
+/* Cień rzucony przez krążek na papier. */
+.medal::before {
+  content: '';
+  position: absolute;
+  inset: 2%;
+  border-radius: 50%;
+  box-shadow:
+    0 2px 3px rgba(80, 55, 30, 0.12),
+    18px 34px 60px -18px rgba(80, 45, 40, 0.38);
 }
 
-.pierscien__luk {
-  stroke-dashoffset: 0;
-  animation: luk-rysuj 1300ms var(--krzywa) both 200ms;
+/* Złocony otok. */
+.medal__obrecz {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--folia-obrecz);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 13px), #000 calc(100% - 12.5px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 13px), #000 calc(100% - 12.5px));
+}
+
+.medal__obrecz::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 0.75px rgba(70, 45, 10, 0.6),
+    inset 0 0 0 12.25px rgba(70, 45, 10, 0),
+    inset 0 0 0 13px rgba(70, 45, 10, 0.45);
+}
+
+/* Tarcza: papier wytłoczony od spodu — jasny brzeg u góry, cień u dołu. */
+.medal__tarcza {
+  position: absolute;
+  inset: 13px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 26%, #fffefa 0%, #fbf6ec 46%, #f1e7d8 100%),
+    var(--papier-jasny);
+  box-shadow:
+    inset 0 0 0 1px rgba(120, 90, 40, 0.3),
+    inset 3px 5px 6px rgba(255, 255, 255, 0.95),
+    inset -7px -10px 22px rgba(110, 80, 50, 0.16);
+}
+
+.medal__tarcza::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-image: var(--ziarno);
+  mix-blend-mode: multiply;
+  opacity: 0.8;
+}
+
+.medal--komplet .medal__tarcza {
+  background:
+    radial-gradient(circle at 34% 26%, #fffdf3 0%, #fbf3df 50%, #f0e2c2 100%),
+    var(--papier-jasny);
+}
+
+.medal__rysunek {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.medal__napis {
+  font-family: var(--tekst);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  fill: var(--tusz-2);
+}
+
+.medal__tor {
+  fill: none;
+  stroke: var(--linia-mocna);
+  stroke-width: 0.75;
+}
+
+.medal__tor--wewn {
+  stroke: rgba(163, 18, 63, 0.4);
+}
+
+/* Odcinki łuku rysują się po kolei, jak kolejne tablice rundy. */
+.medal__luk {
+  fill: none;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: luk-rysuj 760ms var(--krzywa) forwards;
+}
+
+.medal__luk--dobrze {
+  stroke: var(--zielen);
+  stroke-width: 11;
+}
+
+/* Pomyłka: cieńsza kreska w karminie — różni się nie tylko kolorem. */
+.medal__luk--zle {
+  stroke: var(--karmin);
+  stroke-width: 3.5;
 }
 
 @keyframes luk-rysuj {
-  from {
-    stroke-dashoffset: var(--obwod);
+  to {
+    stroke-dashoffset: 0;
   }
 }
 
-.pierscien__wynik {
+.medal__wynik {
   position: absolute;
   inset: 0;
   display: flex;
@@ -72,29 +197,41 @@
   line-height: 0.8;
 }
 
-.pierscien__liczba {
-  font-size: clamp(120px, 14vw, 200px);
+.medal__liczba {
+  font-size: clamp(104px, 11.4vw, 168px);
   font-style: italic;
   font-weight: 500;
   letter-spacing: -0.04em;
+  color: var(--zielen);
+  font-variant-numeric: lining-nums;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.medal__liczba--zero {
   color: var(--tusz);
+}
+
+.medal__z {
+  margin-top: 12px;
+  font-size: clamp(24px, 2.2vw, 30px);
+  font-style: italic;
+  color: var(--tusz-2);
   font-variant-numeric: lining-nums;
 }
 
-.pierscien__z {
-  margin-top: 10px;
-  font-size: 30px;
-  font-style: italic;
-  color: var(--tusz-2);
+/* --- Komentarz i przyciski ------------------------------------------- */
+
+.kolofon__tekst {
+  animation: pojaw 900ms var(--krzywa) backwards 380ms;
 }
 
 .kolofon__komentarz {
   font-family: var(--szeryf);
-  font-size: clamp(30px, 3.4vw, 46px);
+  font-size: clamp(32px, 3.6vw, 50px);
   font-weight: 500;
   font-style: italic;
-  line-height: 1.12;
-  letter-spacing: -0.01em;
+  line-height: 1.08;
+  letter-spacing: -0.012em;
   color: var(--tusz);
   text-wrap: balance;
 }
@@ -102,161 +239,397 @@
 .kolofon__komentarz::before {
   content: '';
   display: block;
-  width: 56px;
-  margin-bottom: 24px;
+  width: 64px;
+  height: 5px;
+  margin-bottom: 26px;
   border-top: 2px solid var(--karmin);
+  border-bottom: 0.75px solid var(--karmin);
+}
+
+.kolofon__bilans {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+  margin-top: 22px;
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--tusz-2);
+}
+
+.kolofon__bilans .liczby {
+  margin-right: 4px;
+  font-family: var(--szeryf);
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.kolofon__bilans-dobrze .liczby {
+  color: var(--zielen);
+}
+
+.kolofon__bilans-zle .liczby {
+  color: var(--karmin);
 }
 
 .kolofon__przyciski {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px 16px;
-  margin-top: 36px;
+  gap: 14px 16px;
+  margin-top: 34px;
 }
 
 .kolofon__przyciski .link-przycisk {
-  margin-left: 8px;
+  margin-left: 10px;
 }
 
-/* ===== Errata ====================================================== */
+/* ===== Errata: wklejona kartka ======================================== */
 
 .errata {
-  padding-top: 40px;
-  border-top: 1px solid var(--tusz);
+  padding: 8px 0 24px;
+}
+
+.errata__kartka {
   position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 54px 60px 44px;
+  background:
+    radial-gradient(120% 80% at 12% 0%, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 60%),
+    var(--papier-jasny);
+  border-radius: 1px;
+  box-shadow:
+    0 0 0 1px rgba(150, 125, 100, 0.22),
+    var(--cien-wysoki);
+  transform: rotate(-0.25deg);
+  animation: wklejka 900ms var(--krzywa) backwards 500ms;
 }
 
-.errata::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 3px;
-  border-top: 1px solid var(--linia);
-}
-
-.errata__glowa {
-  margin-bottom: 28px;
-}
-
-.errata__lista {
-  border-top: 1px solid var(--linia-mocna);
-}
-
-.erratum {
-  display: grid;
-  grid-template-columns: 72px 120px minmax(0, 1fr);
-  gap: 28px;
-  align-items: center;
-  padding: 20px 0;
-  border-bottom: 1px solid var(--linia-mocna);
-  animation: wiersz-wejscie 600ms var(--krzywa) both;
-}
-
-@keyframes wiersz-wejscie {
+@keyframes wklejka {
   from {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(26px) rotate(-1.2deg);
   }
 }
 
-.erratum__ryc {
-  font-family: var(--mono);
-  font-size: 12.5px;
+.errata__kartka::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: var(--ziarno);
+  mix-blend-mode: multiply;
+  opacity: 0.75;
+}
+
+/* Wewnętrzna linia jak na drukowanej wkładce. */
+.errata__kartka::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  pointer-events: none;
+  border: 0.75px solid var(--linia-mocna);
+}
+
+.errata__glowa {
+  position: relative;
+  text-align: center;
+}
+
+.errata__tytul {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-family: var(--szeryf);
+  font-weight: 500;
+  font-size: clamp(40px, 4.6vw, 62px);
+  line-height: 1;
+  letter-spacing: -0.012em;
+}
+
+.errata__tytul em {
+  font-style: italic;
+  font-weight: 400;
   color: var(--karmin);
-  letter-spacing: 0.04em;
+}
+
+.errata__tytul::before,
+.errata__tytul::after {
+  content: '';
+  flex: 1;
+  height: 5px;
+  border-top: 1.25px solid var(--tusz);
+  border-bottom: 0.75px solid var(--linia-mocna);
+  transform: translateY(0.12em);
+}
+
+.errata__opis {
+  max-width: 36em;
+  margin: 14px auto 0;
+  font-family: var(--tekst);
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--tusz-2);
+  text-wrap: balance;
+}
+
+/* Tabela erraty jak w drukowanej książce: Ryc. · rycina · Jest · Powinno być. */
+.errata__tabela {
+  width: 100%;
+  margin-top: 32px;
+  border-collapse: collapse;
+}
+
+.errata__tabela th {
+  padding: 0 18px 10px 0;
+  text-align: left;
+  vertical-align: bottom;
+  font-family: var(--tekst);
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--tusz-2);
+  border-bottom: 1.25px solid var(--tusz);
+}
+
+.errata__tabela td {
+  padding: 11px 22px 11px 0;
+  vertical-align: middle;
+  border-bottom: 0.75px solid var(--linia-mocna);
+}
+
+.errata__tabela td:last-child,
+.errata__tabela th:last-child {
+  padding-right: 0;
+}
+
+.erratum {
+  animation: pojaw 700ms var(--krzywa) backwards;
+}
+
+.erratum__ryc {
+  width: 72px;
+}
+
+td.erratum__ryc {
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--karmin);
+  font-variant-numeric: lining-nums;
+}
+
+.erratum__ryc-skrot {
+  display: none;
+}
+
+.erratum__miniatura-kom {
+  width: 116px;
 }
 
 .erratum__miniatura {
   position: relative;
   display: block;
+  width: 92px;
   padding: 4px;
-  border: 1px solid var(--linia-mocna);
   background: var(--papier-jasny);
+  box-shadow:
+    0 0 0 1px rgba(150, 125, 100, 0.3),
+    var(--cien-kartka);
+  transition: transform var(--ruch-wolny) var(--krzywa);
 }
 
-.erratum__miniatura > .pusty-obraz,
-.erratum__miniatura > img {
+.erratum:hover .erratum__miniatura {
+  transform: rotate(-1.5deg) scale(1.04);
+}
+
+.erratum__miniatura > img,
+.erratum__miniatura > .pusty-obraz {
   position: relative;
-  display: flex;
+  inset: auto;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-.erratum__tresc {
-  display: grid;
-  gap: 8px;
-  margin: 0;
-}
-
-.erratum__wiersz {
-  display: grid;
-  grid-template-columns: 150px minmax(0, 1fr);
-  align-items: baseline;
-  gap: 16px;
-}
-
-.erratum__wiersz dt {
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--tusz-2);
-}
-
-.erratum__wiersz dd {
+.erratum__jest,
+.erratum__winno {
+  width: 40%;
   font-family: var(--szeryf);
-  font-size: 25px;
+  font-size: 23px;
   font-weight: 500;
   line-height: 1.15;
+  text-wrap: pretty;
 }
 
-.erratum__wiersz--zla dd {
+.erratum__jest {
   color: var(--karmin);
   text-decoration: line-through;
   text-decoration-thickness: 1.5px;
-  text-decoration-color: rgba(163, 18, 63, 0.7);
+  text-decoration-color: rgba(163, 18, 63, 0.75);
 }
 
-.erratum__wiersz--dobra dd {
+.erratum__jest--nie-wiem {
+  color: var(--tusz-2);
+  font-style: italic;
+  text-decoration: none;
+}
+
+.erratum__winno {
   color: var(--zielen);
   font-style: italic;
+  font-weight: 600;
+}
+
+.errata--pusta .errata__kartka {
+  padding-bottom: 50px;
+}
+
+/* ===== Węższe ekrany ================================================== */
+
+@media (max-width: 1099px) {
+  .kolofon__uklad {
+    gap: 56px;
+  }
+  .errata__kartka {
+    padding: 48px 40px 36px;
+  }
 }
 
 @media (max-width: 899px) {
   .kolofon__uklad {
     grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
-    padding: 36px 0 48px;
+    gap: 44px;
+    padding: 44px 0 64px;
   }
-  .pierscien {
-    width: min(340px, 86%);
+  .medal {
+    width: min(380px, 84%);
     margin: 0 auto;
   }
 }
 
 @media (max-width: 719px) {
+  .podsumowanie {
+    padding-top: 28px;
+  }
+  .kolofon__glowa-tryb {
+    font-size: 15.5px;
+  }
+  .kolofon__uklad {
+    padding: 34px 0 52px;
+    gap: 36px;
+  }
+  .medal__napis {
+    font-size: 15px;
+  }
+  .kolofon__komentarz {
+    font-size: 30px;
+  }
   .kolofon__przyciski .przycisk {
     flex: 1 1 100%;
   }
   .kolofon__przyciski .link-przycisk {
     margin: 0 auto;
   }
+  .errata__kartka {
+    margin: 0 -6px;
+    padding: 36px 22px 26px;
+    transform: rotate(-0.4deg);
+  }
+  .errata__kartka::after {
+    inset: 8px;
+  }
+  .errata__tytul {
+    justify-content: center;
+    font-size: 40px;
+  }
+  .errata__tytul::before,
+  .errata__tytul::after {
+    display: none;
+  }
+  .errata__opis {
+    font-size: 16.5px;
+  }
+  /* Na telefonie tabela składa się w karty: miniatura po lewej, opis po prawej. */
+  .errata__tabela,
+  .errata__tabela tbody {
+    display: block;
+  }
+  .errata__tabela {
+    margin-top: 24px;
+    border-top: 1.25px solid var(--tusz);
+  }
+  .errata__tabela thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
   .erratum {
-    grid-template-columns: 84px minmax(0, 1fr);
-    gap: 8px 16px;
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    grid-template-areas:
+      'min ryc'
+      'min jest'
+      'min winno';
     align-items: start;
+    column-gap: 14px;
+    padding: 14px 0;
+    border-bottom: 0.75px solid var(--linia-mocna);
   }
-  .erratum__ryc {
-    grid-column: 1 / -1;
+  .errata__tabela td {
+    display: block;
+    width: auto;
+    padding: 0;
+    border: 0;
   }
-  .erratum__wiersz {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
+  td.erratum__ryc {
+    grid-area: ryc;
+    font-family: var(--tekst);
+    font-style: normal;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
   }
-  .erratum__wiersz dd {
-    font-size: 21px;
+  .erratum__ryc-skrot {
+    display: inline;
+  }
+  .erratum__miniatura-kom {
+    grid-area: min;
+  }
+  .erratum__miniatura {
+    width: 88px;
+  }
+  .erratum__jest {
+    grid-area: jest;
+    margin-top: 4px;
+    font-size: 20px;
+  }
+  .erratum__winno {
+    grid-area: winno;
+    font-size: 20px;
+  }
+  .erratum__jest::before,
+  .erratum__winno::before {
+    content: attr(data-etykieta) ' ';
+    font-family: var(--tekst);
+    font-style: italic;
+    font-weight: 420;
+    font-size: 14.5px;
+    color: var(--tusz-2);
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 6px;
   }
 }

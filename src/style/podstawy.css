@@ -37,8 +37,15 @@
   --folia-obrecz: conic-gradient(from 210deg, #9a7226, #dcbd6e 10%, #fbf0c6 17%, #d4ad56 27%, #9b7427 40%, #c79c42 54%, #f6e6ae 65%, #d9b562 76%, #a57c2c 90%, #9a7226 100%);
 
   /* Faktura papieru: drobne ziarno i miękkie „chmury” masy papierowej. */
-  --ziarno: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='z'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.45  0 0 0 0 0.34  0 0 0 0 0.28  0 0 0 0.11 0'/></filter><rect width='100%' height='100%' filter='url(%23z)'/></svg>");
-  --chmury: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='c'><feTurbulence type='fractalNoise' baseFrequency='0.012' numOctaves='4' seed='9' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.55  0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0.15 -0.03'/></filter><rect width='100%' height='100%' filter='url(%23c)'/></svg>");
+  --ziarno: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='z'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.45  0 0 0 0 0.34  0 0 0 0 0.28  0 0 0 0.07 0'/></filter><rect width='100%' height='100%' filter='url(%23z)'/></svg>");
+  --chmury: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='c'><feTurbulence type='fractalNoise' baseFrequency='0.012' numOctaves='4' seed='9' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.55  0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0.08 -0.02'/></filter><rect width='100%' height='100%' filter='url(%23c)'/></svg>");
+  /* Światło na papierze: ciepła jasność z lewej góry, róż i fiolet w odległych rogach. */
+  --papier-tlo: #faf6ee;
+  --swiatlo:
+    radial-gradient(74rem 52rem at 6% -12%, rgba(255, 253, 246, 1), rgba(255, 253, 246, 0) 62%),
+    radial-gradient(52rem 40rem at 104% -4%, rgba(233, 222, 243, 0.55), rgba(233, 222, 243, 0) 62%),
+    radial-gradient(62rem 42rem at 96% 112%, rgba(246, 212, 206, 0.5), rgba(246, 212, 206, 0) 64%),
+    radial-gradient(44rem 32rem at -6% 104%, rgba(245, 228, 196, 0.5), rgba(245, 228, 196, 0) 64%);
 
   /* Pisma */
   --szeryf: 'Cormorant Garamond Variable', 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
@@ -91,10 +98,10 @@ html {
   background: var(--papier);
 }
 
+/* Tło strony to światło i faktura z body::before/::after — samo body musi być przezroczyste. */
 body {
   margin: 0;
   min-height: 100vh;
-  background-color: var(--papier);
   color: var(--tusz);
   font-family: var(--tekst);
   font-size: 18px;
@@ -109,19 +116,14 @@ body {
   hanging-punctuation: first;
 }
 
-/* Światło na papierze: ciepła jasność z lewej góry, róż i fiolet w odległych rogach. */
+/* Światło na papierze (zob. --swiatlo). */
 body::before {
   content: '';
   position: fixed;
   inset: 0;
   z-index: -2;
   pointer-events: none;
-  background:
-    radial-gradient(74rem 52rem at 6% -12%, rgba(255, 253, 246, 1), rgba(255, 253, 246, 0) 62%),
-    radial-gradient(52rem 40rem at 104% -4%, rgba(233, 222, 243, 0.55), rgba(233, 222, 243, 0) 62%),
-    radial-gradient(62rem 42rem at 96% 112%, rgba(246, 212, 206, 0.5), rgba(246, 212, 206, 0) 64%),
-    radial-gradient(44rem 32rem at -6% 104%, rgba(245, 228, 196, 0.5), rgba(245, 228, 196, 0) 64%),
-    #f8f2e7;
+  background: var(--swiatlo), var(--papier-tlo);
 }
 
 /* Masa papierowa i ziarno. */
@@ -133,6 +135,20 @@ body::after {
   pointer-events: none;
   mix-blend-mode: multiply;
   background-image: var(--chmury), var(--ziarno);
+}
+
+/*
+ * Listwy przyklejone do brzegu okna (żywa pagina, pasek rundy, dolna nawigacja)
+ * są z tego samego papieru co strona: to samo światło w skali okna i ta sama
+ * faktura, więc treść chowa się pod nimi bez smug i bez widocznego pasa.
+ */
+.naglowek,
+.gra-pasek {
+  background-color: var(--papier-tlo);
+  background-image: var(--chmury), var(--ziarno), var(--swiatlo);
+  background-size: auto, auto, 100vw 100vh, 100vw 100vh, 100vw 100vh, 100vw 100vh;
+  background-repeat: repeat, repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+  background-blend-mode: multiply, multiply, normal, normal, normal, normal;
 }
 
 h1,
@@ -278,6 +294,39 @@ kbd {
 
 .kursywa {
   font-style: italic;
+}
+
+/*
+ * Kropki prowadzące, jak w spisie treści: biegną od końca ostatniego wiersza
+ * tytułu aż do liczby. Element stoi w wierszu tekstu, ale ma ujemny „bieg”
+ * (szerokość zjada margines), więc nigdy nie przechodzi do nowej linii;
+ * nadmiar przycina rodzic z klasą .z-prowadnica. Kolor: --kolor-kropek.
+ */
+.z-prowadnica {
+  overflow: hidden;
+}
+
+@supports (overflow: clip) {
+  .z-prowadnica {
+    overflow: visible;
+    overflow-x: clip;
+  }
+}
+
+.prowadnica {
+  display: inline-block;
+  width: 3000px;
+  height: 4px;
+  margin-right: calc(-3000px - 0.42em - 1px);
+  padding-left: 0.42em;
+  vertical-align: baseline;
+  background-image: radial-gradient(circle, var(--kolor-kropek, var(--tusz-3)) 0.95px, transparent 1.35px);
+  background-size: 9px 4px;
+  background-position: 0 100%;
+  background-repeat: repeat-x;
+  background-origin: content-box;
+  background-clip: content-box;
+  pointer-events: none;
 }
 
 /* Podpis ryciny: numer kapitalikami w karminie, tekst kursywą. */
@@ -584,9 +633,6 @@ kbd {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(250, 245, 236, 0.84);
-  -webkit-backdrop-filter: blur(12px) saturate(1.05);
-  backdrop-filter: blur(12px) saturate(1.05);
 }
 
 .naglowek__wnetrze {
@@ -611,7 +657,6 @@ kbd {
   height: 4px;
   border-top: 1.25px solid var(--tusz);
   border-bottom: 0.75px solid var(--linia-mocna);
-  transform: translateY(4px);
 }
 
 .naglowek__logo {
@@ -740,12 +785,6 @@ kbd {
 
 /* Telefon: logo u góry, nawigacja jako dolna listwa z wstążką nad aktywną pozycją. */
 @media (max-width: 719px) {
-  /* Rozmycie tworzy blok zawierający dla elementów fixed — dolna listwa musi go nie mieć. */
-  .naglowek {
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
-    background: var(--papier);
-  }
   .naglowek__wnetrze {
     grid-template-columns: 1fr;
   }
@@ -761,11 +800,17 @@ kbd {
     z-index: 30;
     height: var(--wysokosc-dolnego);
     padding: 0 12px env(safe-area-inset-bottom, 0px);
-    background:
-      linear-gradient(rgba(255, 253, 248, 0.6), rgba(255, 253, 248, 0)) top / 100% 10px no-repeat,
-      rgba(250, 245, 236, 0.96);
-    -webkit-backdrop-filter: blur(12px);
-    backdrop-filter: blur(12px);
+    /* Ten sam papier co strona; światło liczone od dolnego brzegu okna. */
+    background-color: var(--papier-tlo);
+    background-image:
+      linear-gradient(rgba(255, 253, 248, 0.6), rgba(255, 253, 248, 0)),
+      var(--chmury),
+      var(--ziarno),
+      var(--swiatlo);
+    background-size: 100% 10px, auto, auto, 100vw 100vh, 100vw 100vh, 100vw 100vh, 100vw 100vh;
+    background-position: top, 0 0, 0 0, 0 100%, 0 100%, 0 100%, 0 100%;
+    background-repeat: no-repeat, repeat, repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+    background-blend-mode: normal, multiply, multiply, normal, normal, normal, normal;
     border-top: 1.25px solid var(--tusz);
     box-shadow: 0 -4px 0 -3px var(--linia-mocna), 0 -18px 30px -24px rgba(60, 35, 40, 0.35);
     justify-content: space-around;

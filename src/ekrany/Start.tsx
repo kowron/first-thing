@@ -10,6 +10,7 @@ import { PasekStanow } from '../komponenty/PasekStanow';
 import { Przelacznik } from '../komponenty/Przelacznik';
 import { rzymska } from '../komponenty/rzymskie';
 import { Szkielko } from '../komponenty/Szkielko';
+import { sierotki } from '../komponenty/typografia';
 import { idZBledem, kategoria, stanPreparatu, statystyki } from '../logika/postep';
 import type { DlugoscRundy } from '../logika/pytania';
 import { odmiana, preparatow } from '../logika/tekst';
@@ -179,11 +180,11 @@ export function Start() {
                   </span>
                   <span className="rozdzial__tresc">
                     <span className="rozdzial__wiersz">
-                      <span className="rozdzial__tytul">
+                      <span className="rozdzial__tytul z-prowadnica">
                         <span className="ukryte">Zajęcia {z.nr}: </span>
-                        {z.tytul}
+                        {sierotki(z.tytul)}
+                        <span className="prowadnica rozdzial__kropki" aria-hidden="true" />
                       </span>
-                      <span className="rozdzial__kropki" aria-hidden="true" />
                       <span className="rozdzial__ile">
                         {prep.length}
                         <span className="ukryte"> {odmiana(prep.length, 'preparat', 'preparaty', 'preparatów')}</span>
@@ -191,7 +192,7 @@ export function Start() {
                     </span>
                     {prep.length > 0 && (
                       <span className="rozdzial__lista" aria-hidden="true">
-                        {prep.map((p) => p.nazwa).join(' · ')}
+                        {sierotki(prep.map((p) => p.nazwa).join(' · '))}
                       </span>
                     )}
                     <span className="rozdzial__stopka" aria-hidden="true">

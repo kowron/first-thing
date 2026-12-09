@@ -9,6 +9,7 @@ import { Pieczec } from '../komponenty/Pieczec';
 import { rzymska } from '../komponenty/rzymskie';
 import { Miniatury } from '../komponenty/Miniatury';
 import { Podglad } from '../komponenty/Podglad';
+import { sierotki } from '../komponenty/typografia';
 import { sprawdzWpisanaOdpowiedz } from '../logika/odpowiedzi';
 import { useStan, type OdpowiedzWRundzie, type Runda } from '../stan';
 import { Podsumowanie } from './Podsumowanie';
@@ -209,7 +210,7 @@ function RundaWToku({ runda }: { runda: Runda }) {
                 <span className="ryc">Ryc. {nr + 1}.</span>{' '}
                 {odpowiedziano ? (
                   <>
-                    <span className="ryc__nazwa">{prep.nazwa}.</span> {podpisZrodla(obraz)}.
+                    <span className="ryc__nazwa">{sierotki(prep.nazwa)}.</span> {podpisZrodla(obraz)}.
                   </>
                 ) : (
                   <>
@@ -265,10 +266,10 @@ function RundaWToku({ runda }: { runda: Runda }) {
                         <span className="odpowiedz__litera" aria-hidden="true">
                           {LITERY[i].toLowerCase()}
                         </span>
-                        <span className="odpowiedz__tekst">
-                          <span className="odpowiedz__nazwa">{p.nazwa}</span>
+                        <span className="odpowiedz__tekst z-prowadnica">
+                          <span className="odpowiedz__nazwa">{sierotki(p.nazwa)}</span>
+                          <span className="prowadnica odpowiedz__kropki" aria-hidden="true" />
                         </span>
-                        <span className="odpowiedz__kropki" aria-hidden="true" />
                         <span className="odpowiedz__koniec" aria-hidden="true">
                           {stan === 'dobra' ? (
                             <IkonaPtaszek rozmiar={24} strokeWidth={2.2} />
@@ -386,7 +387,7 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
         </p>
       )}
       <h2 id="wyjasnienie-nazwa" className="wyjasnienie__nazwa">
-        {prep.nazwa}
+        {sierotki(prep.nazwa)}
       </h2>
       <ul className="chipy">
         {prep.barwienie && <li className="chip">barwienie {prep.barwienie}</li>}

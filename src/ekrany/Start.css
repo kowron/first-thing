@@ -451,7 +451,11 @@
   gap: 12px;
 }
 
+/* Tytuł z kropkami prowadzącymi: kropki zaczynają się tam, gdzie kończy się ostatni wiersz. */
 .rozdzial__tytul {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-right: 26px;
   font-family: var(--szeryf);
   font-weight: 500;
   font-size: 32px;
@@ -464,20 +468,12 @@
   font-style: italic;
 }
 
-/* Kropki prowadzące do liczby preparatów, jak w spisie treści książki. */
 .rozdzial__kropki {
-  flex: 1 1 24px;
-  min-width: 24px;
-  height: 6px;
-  background-image: radial-gradient(circle, var(--tusz-3) 0.95px, transparent 1.3px);
-  background-size: 9px 6px;
-  background-position: 0 100%;
-  background-repeat: repeat-x;
   opacity: 0.8;
 }
 
 .rozdzial--wybrany .rozdzial__kropki {
-  background-image: radial-gradient(circle, var(--karmin) 1.05px, transparent 1.4px);
+  --kolor-kropek: var(--karmin);
   opacity: 1;
 }
 

@@ -1,120 +1,432 @@
 /* ===== Atlas: indeks tablic ========================================= */
 
+.atlas {
+  padding-top: 44px;
+}
+
+/* Karta tytułowa indeksu: wielki tytuł, z boku licznik tablic w roli folio i krótki opis. */
+.atlas__glowa {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+  align-items: end;
+  gap: 20px 48px;
+  padding-bottom: 28px;
+}
+
+.atlas__glowa::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  border-top: 1.25px solid var(--tusz);
+  border-bottom: 0.75px solid var(--linia-mocna);
+  transform-origin: 0 50%;
+  animation: rysuj 1200ms var(--krzywa) both 120ms;
+}
+
+.atlas__kicker {
+  margin-bottom: 16px;
+}
+
+.atlas__tytul {
+  font-family: var(--szeryf);
+  font-weight: 500;
+  font-size: clamp(58px, 8.6vw, 128px);
+  line-height: 0.84;
+  letter-spacing: -0.03em;
+  animation: wynurz 1000ms var(--krzywa) backwards;
+}
+
+.atlas__tytul em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--karmin);
+}
+
+.atlas__bok {
+  padding-bottom: 4px;
+  animation: pojaw 900ms var(--krzywa) backwards 220ms;
+}
+
 .atlas__licznik {
   display: flex;
-  align-items: baseline;
-  gap: 10px;
-  font-family: var(--szeryf);
+  align-items: flex-end;
+  gap: 14px;
 }
 
 .atlas__licznik-liczba {
-  font-size: 64px;
+  font-family: var(--szeryf);
   font-style: italic;
   font-weight: 500;
-  line-height: 0.8;
+  font-size: 96px;
+  line-height: 0.74;
+  letter-spacing: -0.03em;
   color: var(--karmin);
-  font-variant-numeric: oldstyle-nums;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .atlas__licznik-opis {
-  font-size: 12px;
-  font-family: var(--bezszeryf);
-  font-weight: 600;
+  padding-bottom: 2px;
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 560;
   letter-spacing: 0.16em;
+  line-height: 1.6;
   text-transform: uppercase;
   color: var(--tusz-2);
 }
+
+.atlas__opis {
+  max-width: 32ch;
+  margin-top: 16px;
+  font-family: var(--tekst);
+  font-style: italic;
+  font-size: 17.5px;
+  line-height: 1.42;
+  color: var(--tusz-2);
+  text-wrap: pretty;
+}
+
+/* ===== Narzędzia: szukajka i przełącznik ============================ */
 
 .atlas__narzedzia {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
-  gap: 16px 48px;
+  justify-content: space-between;
+  gap: 12px 48px;
+  margin-top: 20px;
 }
 
 .atlas__narzedzia .szukajka {
-  max-width: 560px;
+  flex: 0 1 560px;
   min-width: min(100%, 260px);
 }
 
-.filtry {
-  display: grid;
-  gap: 2px;
-  margin-top: 28px;
-  padding: 10px 0;
-  border-top: 1px solid var(--linia);
-  border-bottom: 1px solid var(--linia);
+/*
+ * Indeks kciukowy: półokrągłe wycięcia zwisające spod krawędzi strony, jak na
+ * brzegu grubego atlasu. Każdy wiersz zakładek ma własną krawędź (tło listy).
+ */
+.kciuki {
+  margin-top: 26px;
 }
 
-.filtry__wiersz {
-  display: grid;
-  grid-template-columns: 96px minmax(0, 1fr);
-  align-items: baseline;
-  gap: 12px;
+.kciuki__lista {
+  --wiersz: 52px;
+  --odstep: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--odstep) 6px;
+  background-image: linear-gradient(var(--tusz) 0 1.25px, transparent 1.25px);
+  background-size: 100% calc(var(--wiersz) + var(--odstep));
 }
 
-.filtry__etykieta {
-  font-size: 11.5px;
+.kciuk {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  height: var(--wiersz);
+  padding: 2px 12px 8px;
+  border: 0;
+  background: none;
+  color: var(--tusz-2);
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 23px;
+  line-height: 1;
+  isolation: isolate;
+  transition: color var(--ruch);
+}
+
+.kciuk::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 1.25px;
+  left: 0;
+  right: 0;
+  bottom: 6px;
+  border-radius: 0 0 28px 28px / 0 0 22px 22px;
+  background: linear-gradient(180deg, #e2d5c2, #ece2d3 62%, #f1e9dd);
+  box-shadow:
+    inset 0 4px 5px -3px rgba(70, 45, 35, 0.3),
+    inset 0 0 0 0.75px rgba(150, 125, 100, 0.45);
+  transition:
+    bottom 420ms var(--krzywa),
+    box-shadow var(--ruch);
+}
+
+.kciuk:hover {
+  color: var(--tusz);
+}
+
+.kciuk:hover::before {
+  bottom: 2px;
+}
+
+.kciuk:active::before {
+  box-shadow:
+    inset 0 6px 8px -4px rgba(70, 45, 35, 0.4),
+    inset 0 0 0 0.75px rgba(150, 125, 100, 0.5);
+}
+
+/* Wybrana zakładka: karminowa, jak wstążka-zakładka w grzbiecie. */
+.kciuk[aria-pressed='true'] {
+  color: #fff8f1;
   font-weight: 600;
+}
+
+.kciuk[aria-pressed='true']::before {
+  bottom: 0;
+  background: linear-gradient(90deg, var(--karmin-ciemny), var(--karmin) 45%, #b8204f 70%, var(--karmin-ciemny));
+  box-shadow:
+    inset 0 4px 5px -3px rgba(40, 0, 15, 0.5),
+    inset 0 0 0 3px var(--karmin),
+    inset 0 0 0 3.75px rgba(255, 236, 228, 0.35),
+    0 6px 10px -8px rgba(133, 13, 51, 0.7);
+}
+
+.kciuk--wszystkie {
+  padding: 2px 20px 8px;
+  font-family: var(--tekst);
+  font-style: normal;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.kciuk--wszystkie::before {
+  border-radius: 0 0 24px 24px / 0 0 20px 20px;
+}
+
+/* Grupa tkanek: jedna linijka kursywy, jak hasła w indeksie rzeczowym. */
+.grupy {
+  display: flex;
+  align-items: baseline;
+  gap: 0 12px;
+  margin-top: 14px;
+}
+
+.grupy__etykieta {
+  flex: none;
+  font-family: var(--tekst);
+  font-size: 12px;
+  font-weight: 560;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--tusz-3);
 }
 
-.chip-filtr__nr {
-  font-style: italic;
-  color: var(--karmin);
+/*
+ * Kropka rozdzielająca stoi przed każdą pozycją, w ujemnym marginesie; ta na
+ * początku wiersza wypada poza lewą krawędź listy i jest ucinana — żaden wiersz
+ * nie zaczyna się od kropki, a obwódki fokusu zostają widoczne.
+ */
+.grupy__lista {
+  --kropka: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: var(--kropka);
+  min-width: 0;
+  clip-path: inset(-10px -10px -10px -6px);
 }
 
+.grupy__lista > li {
+  position: relative;
+  margin-left: calc(-1 * var(--kropka));
+  padding-left: var(--kropka);
+  white-space: nowrap;
+}
+
+.grupy__lista > li::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: calc(var(--kropka) / 2 - 2px);
+  width: 3.5px;
+  height: 3.5px;
+  border-radius: 50%;
+  background: var(--linia-mocna);
+  pointer-events: none;
+}
+
+.grupy .chip-filtr {
+  padding: 0 5px;
+  font-size: 19px;
+  white-space: nowrap;
+  background-position: 5px calc(100% - 10px);
+}
+
+.grupy .chip-filtr[aria-pressed='true'] {
+  background-size: calc(100% - 10px) 1.5px;
+}
+
+/* Wsunięta kartka z informacją o ukrytych nazwach. */
 .atlas__info {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-top: 24px;
-  font-family: var(--szeryf);
+  gap: 12px;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 28px;
+  padding: 12px 22px 12px 16px;
+  background: var(--papier-jasny);
+  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.35);
+  transform: rotate(-0.4deg);
+  font-family: var(--tekst);
   font-style: italic;
-  font-size: 19px;
+  font-size: 17.5px;
+  line-height: 1.4;
+  color: var(--tusz-2);
+  animation: wsun-kartke 620ms var(--krzywa) backwards;
+}
+
+.atlas__info svg {
+  flex: none;
   color: var(--karmin);
 }
 
-.pusto {
-  margin-top: 56px;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-size: 28px;
-  color: var(--tusz-2);
+@keyframes wsun-kartke {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) rotate(-1.6deg);
+  }
 }
 
-/* Siatka tablic z przesuniętą środkową kolumną — jak rozkładówka. */
+/* Pusty stan: czysty karton z odciśniętym śladem płyty, bez tablicy. */
+.pusto {
+  position: relative;
+  max-width: 560px;
+  margin: 64px auto 0;
+  padding: 52px 40px 50px;
+  text-align: center;
+  background:
+    radial-gradient(120% 90% at 18% 0%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 60%),
+    var(--papier-jasny);
+  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.3);
+  animation: pojaw 700ms var(--krzywa) backwards;
+}
+
+.pusto::before {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 5px;
+  margin: 0 auto 24px;
+  border-top: 1.25px solid var(--karmin);
+  border-bottom: 0.75px solid var(--karmin);
+  opacity: 0.8;
+}
+
+.pusto::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border-radius: 3px;
+  pointer-events: none;
+  box-shadow:
+    inset 1px 1px 0 rgba(120, 95, 75, 0.2),
+    inset -1px -1px 0 rgba(255, 255, 255, 0.95),
+    1px 1px 0 rgba(255, 255, 255, 0.9),
+    -1px -1px 0 rgba(120, 95, 75, 0.1);
+}
+
+.pusto__tytul {
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 1.1;
+  color: var(--tusz);
+  text-wrap: balance;
+}
+
+.pusto__opis {
+  margin-top: 10px;
+  font-size: 17.5px;
+  line-height: 1.45;
+  color: var(--tusz-2);
+  text-wrap: balance;
+}
+
+/* ===== Rozdziały: nagłówek jak pozycja spisu treści ================= */
+
+.rozdzial-atlasu {
+  margin-top: 56px;
+}
+
+/*
+ * Numer trzyma się pierwszego wiersza tytułu (ten sam stopień i interlinia,
+ * więc wyrównanie do góry daje wspólną linię pisma), a kropki i liczba tablic —
+ * ostatniego.
+ */
+.rozdzial-atlasu__glowa {
+  --rozmiar-rozdzialu: clamp(30px, 3vw, 42px);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: last baseline;
+  gap: 0 16px;
+  margin-bottom: 30px;
+  padding-bottom: 14px;
+  border-bottom: 0.75px solid var(--linia-mocna);
+}
+
+.rozdzial-atlasu__numer {
+  align-self: start;
+  min-width: 1.4em;
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-weight: 500;
+  font-size: var(--rozmiar-rozdzialu);
+  line-height: 1.04;
+  color: var(--karmin);
+}
+
+.rozdzial-atlasu__tytul {
+  min-width: 0;
+  padding-right: 32px;
+  font-family: var(--szeryf);
+  font-weight: 500;
+  font-size: var(--rozmiar-rozdzialu);
+  line-height: 1.04;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+.rozdzial-atlasu__kropki {
+  opacity: 0.8;
+}
+
+.rozdzial-atlasu__ile {
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--tusz-2);
+  white-space: nowrap;
+}
+
+/* ===== Siatka tablic ================================================ */
+
 .siatka-atlasu {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 56px 48px;
-  margin-top: 48px;
-  padding-bottom: 64px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 48px 32px;
 }
 
 .siatka-atlasu > li {
-  animation: wiersz-wejscie 700ms var(--krzywa) both;
-}
-
-.siatka-atlasu > li:nth-child(3n + 2) {
-  position: relative;
-  top: 64px;
-}
-
-.siatka-atlasu > li:nth-child(2) { animation-delay: 60ms; }
-.siatka-atlasu > li:nth-child(3) { animation-delay: 120ms; }
-.siatka-atlasu > li:nth-child(4) { animation-delay: 180ms; }
-.siatka-atlasu > li:nth-child(5) { animation-delay: 240ms; }
-.siatka-atlasu > li:nth-child(6) { animation-delay: 300ms; }
-.siatka-atlasu > li:nth-child(n + 7) { animation-delay: 360ms; }
-
-@keyframes wiersz-wejscie {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
+  display: flex;
+  min-width: 0;
+  animation: pojaw 700ms var(--krzywa) backwards;
 }
 
 .karta-prep {
@@ -133,245 +445,714 @@
   color: var(--tusz);
 }
 
-.karta-prep__glowa {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 8px;
-  margin-bottom: 10px;
-  border-bottom: 1px solid var(--tusz);
-}
-
-.karta-prep__tab em {
-  font-family: var(--szeryf);
-  font-size: 30px;
-  font-weight: 500;
-  line-height: 0.8;
-  letter-spacing: 0;
-  margin-left: 2px;
-}
-
-.karta-prep__tab {
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.04em;
-  color: var(--karmin);
-}
-
+/* Karton z ryciną: jasny arkusz, ślad płyty i passe-partout wokół zdjęcia. */
 .karta-prep__obraz {
   position: relative;
   display: block;
-  padding: 8px;
-  border: 1px solid var(--tusz);
-  background: var(--papier-jasny);
-  box-shadow: 0 18px 36px -26px rgba(62, 36, 112, 0.35);
-  transition: transform 600ms var(--krzywa), box-shadow 600ms var(--krzywa);
+  padding: 11px;
+  border-radius: 2px;
+  background:
+    radial-gradient(120% 90% at 18% 0%, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 60%),
+    var(--papier-jasny);
+  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.28);
+  transition:
+    transform 600ms var(--krzywa),
+    box-shadow 600ms var(--krzywa);
 }
 
-.karta-prep__obraz > .pusty-obraz,
-.karta-prep__obraz > img {
+.karta-prep__obraz::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border-radius: 2px;
+  pointer-events: none;
+  box-shadow:
+    inset 1px 1px 0 rgba(120, 95, 75, 0.17),
+    inset -1px -1px 0 rgba(255, 255, 255, 0.95),
+    1px 1px 0 rgba(255, 255, 255, 0.9),
+    -1px -1px 0 rgba(120, 95, 75, 0.08);
+}
+
+/* Odblask szkiełka nakrywkowego przebiega po zdjęciu przy najechaniu. */
+.karta-prep__obraz::after {
+  content: '';
+  position: absolute;
+  inset: 11px;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(112deg, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0.4) 49%, rgba(255, 255, 255, 0) 60%) no-repeat;
+  background-size: 260% 100%;
+  background-position: 100% 0;
+  opacity: 0;
+  transition:
+    background-position 1000ms var(--krzywa),
+    opacity 300ms var(--krzywa);
+}
+
+.karta-prep:hover .karta-prep__obraz::after {
+  opacity: 1;
+  background-position: 0 0;
+}
+
+.karta-prep__obraz > img,
+.karta-prep__obraz > .pusty-obraz {
   position: relative;
-  display: flex;
+  z-index: 1;
+  inset: auto;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
-  outline: 1px solid var(--linia-mocna);
+  background: #fdfcf9;
+  box-shadow:
+    0 0 0 3px #f6f0e6,
+    0 0 0 3.75px rgba(150, 125, 100, 0.32);
+}
+
+.karta-prep__obraz > img {
+  display: block;
 }
 
 .karta-prep:hover .karta-prep__obraz {
-  transform: translateY(-4px) rotate(-0.6deg);
-  box-shadow: 0 30px 50px -28px rgba(163, 18, 63, 0.4);
+  transform: translateY(-5px);
+  box-shadow: var(--cien-wysoki), 0 0 0 0.75px rgba(150, 125, 100, 0.34);
 }
 
-.karta-prep__tresc {
+/* Wciśnięcie: karton opada z powrotem na stronę. */
+.karta-prep:active .karta-prep__obraz {
+  transform: translateY(-1px);
+  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.34);
+  transition-duration: 140ms;
+}
+
+.karta-prep:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.karta-prep:focus-visible .karta-prep__obraz {
+  outline: 2px solid var(--karmin);
+  outline-offset: 4px;
+}
+
+.karta-prep__podpis {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding-top: 14px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.karta-prep__tab {
+  font-family: var(--tekst);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--karmin);
+  white-space: nowrap;
+}
+
+.karta-prep__tab .liczby {
+  margin-left: 1px;
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0;
 }
 
 .karta-prep__nazwa {
+  display: block;
+  margin-top: 6px;
   font-family: var(--szeryf);
   font-style: italic;
   font-weight: 500;
-  font-size: 26px;
-  line-height: 1.08;
+  font-size: 23px;
+  line-height: 1.12;
+  letter-spacing: -0.004em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
 }
 
 .karta-prep__nazwa-tekst {
   background-image: linear-gradient(var(--karmin), var(--karmin));
   background-repeat: no-repeat;
-  background-size: 0% 1.5px;
-  background-position: 0 100%;
+  background-size: 0% 1.25px;
+  background-position: 0 92%;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
   transition: background-size 600ms var(--krzywa);
 }
 
-.karta-prep:hover .karta-prep__nazwa-tekst {
-  background-size: 100% 1.5px;
+.karta-prep:hover .karta-prep__nazwa-tekst,
+.karta-prep:focus-visible .karta-prep__nazwa-tekst {
+  background-size: 100% 1.25px;
 }
 
-.karta-prep__nazwa--ukryta {
-  display: flex;
-  align-items: baseline;
-  gap: 14px;
+.karta-prep__meta {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--tekst);
+  font-size: 11.5px;
+  font-weight: 560;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
   color: var(--tusz-3);
 }
 
+/* Ukryta nazwa: wykropkowane miejsce do wpisania, jak w zeszycie ćwiczeń. */
+.karta-prep__nazwa--ukryta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.karta-prep__luka {
+  display: block;
+  align-self: stretch;
+  height: 1.05em;
+  background-image: radial-gradient(circle, var(--tusz-3) 0.9px, transparent 1.25px);
+  background-size: 7px 4px;
+  background-position: 0 100%;
+  background-repeat: repeat-x;
+  opacity: 0.75;
+  transition: opacity var(--ruch);
+}
+
+.karta-prep:hover .karta-prep__luka {
+  background-image: radial-gradient(circle, var(--karmin) 0.95px, transparent 1.3px);
+  opacity: 1;
+}
+
 .karta-prep__odslon {
-  font-family: var(--bezszeryf);
+  font-family: var(--tekst);
   font-style: normal;
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--karmin);
 }
 
-.karta-prep__meta {
-  display: flex;
-  gap: 14px;
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--tusz-3);
+/* ===== Szczegóły tablicy: rozkładówka ============================== */
+
+.szczegoly {
+  padding-top: 24px;
 }
 
-/* ===== Szczegóły tablicy ============================================ */
-
-.szczegoly__nawigacja {
+/* Żywa pagina tablicy: powrót do indeksu, strzałki i folio. */
+.szczegoly__pagina {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  margin-bottom: 28px;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 30px;
+  padding-bottom: 10px;
+  border-bottom: 0.75px solid var(--linia-mocna);
 }
 
 .szczegoly__strzalki {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
+}
+
+.przycisk-ikona--pusty {
+  visibility: hidden;
 }
 
 .szczegoly__folio {
-  font-family: var(--mono);
+  min-width: 10em;
+  text-align: center;
+  font-family: var(--tekst);
   font-size: 12.5px;
-  color: var(--tusz-3);
+  font-weight: 560;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--tusz-2);
+  white-space: nowrap;
+}
+
+.szczegoly__folio em {
+  margin: 0 2px;
+  font-family: var(--szeryf);
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: none;
+  color: var(--karmin);
+  font-variant-numeric: lining-nums;
 }
 
 .szczegoly__uklad {
   display: grid;
-  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
-  gap: 72px;
+  grid-template-columns: minmax(0, 1.42fr) 96px minmax(0, 1fr);
   align-items: start;
 }
 
 .szczegoly__zdjecie {
+  grid-column: 1;
+  grid-row: 1;
   position: sticky;
-  top: calc(var(--wysokosc-naglowka) + 28px);
+  top: calc(var(--wysokosc-naglowka) + 24px);
+}
+
+.szczegoly__opis {
+  grid-column: 3;
+  grid-row: 1;
+  min-width: 0;
+  padding-top: 2px;
+  animation: pojaw 800ms var(--krzywa) backwards 180ms;
 }
 
 .szczegoly__rozdzial {
-  font-family: var(--mono);
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 0.75px solid var(--linia-mocna);
+  font-family: var(--tekst);
   font-size: 12.5px;
-  color: var(--tusz-3);
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--linia);
-}
-
-.szczegoly__rozdzial em {
-  font-family: var(--szeryf);
-  font-size: 18px;
+  font-weight: 560;
+  letter-spacing: 0.16em;
+  line-height: 1.35;
+  text-transform: uppercase;
   color: var(--tusz-2);
 }
 
+.szczegoly__rozdzial-nr {
+  flex: none;
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 0.9;
+  color: var(--karmin);
+}
+
 .szczegoly__nazwa {
-  margin-top: 22px;
+  margin-top: 24px;
+  animation: wynurz 1000ms var(--krzywa) backwards 140ms;
   font-family: var(--szeryf);
   font-weight: 500;
-  font-size: clamp(44px, 4.8vw, 68px);
-  line-height: 0.95;
+  line-height: 0.96;
   letter-spacing: -0.02em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+
+.szczegoly__nazwa--krotka {
+  font-size: clamp(52px, 5.4vw, 80px);
+}
+
+.szczegoly__nazwa--srednia {
+  font-size: clamp(42px, 4.1vw, 60px);
+}
+
+.szczegoly__nazwa--dluga {
+  font-size: clamp(34px, 3.3vw, 48px);
+  line-height: 1.02;
 }
 
 .szczegoly__aliasy {
-  margin-top: 10px;
-  font-family: var(--szeryf);
+  margin-top: 12px;
+  font-family: var(--tekst);
   font-style: italic;
-  font-size: 20px;
+  font-size: 19px;
+  line-height: 1.4;
   color: var(--tusz-2);
 }
 
 .szczegoly__chipy {
-  margin-top: 16px;
+  margin-top: 20px;
 }
 
 .szczegoly__stan {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-top: 18px;
-  font-family: var(--szeryf);
+  gap: 14px;
+  margin-top: 20px;
+  font-family: var(--tekst);
   font-style: italic;
-  font-size: 19px;
-}
-
-.szczegoly__proby {
+  font-size: 17.5px;
+  line-height: 1.4;
   color: var(--tusz-2);
 }
 
+.szczegoly__stan-nazwa {
+  font-style: normal;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--tusz);
+}
+
+.szczegoly__stan--nauka .szczegoly__stan-nazwa {
+  color: var(--zloto-tusz);
+}
+
+.szczegoly__stan--opanowany .szczegoly__stan-nazwa {
+  color: var(--zielen);
+}
+
+.szczegoly__opis .podtytul {
+  margin-top: 34px;
+}
+
+/* Sąsiednie tablice: stopka strony z nazwami, jak odsyłacze w atlasie. */
+.sasiedzi {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 0.75px solid var(--linia-mocna);
+}
+
+.sasiedzi__link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--tusz);
+  text-decoration: none;
+}
+
+.sasiedzi__link:hover {
+  color: var(--karmin);
+}
+
+.sasiedzi__link--dalej {
+  grid-column: 2;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.sasiedzi__etykieta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--tekst);
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--tusz-2);
+}
+
+.sasiedzi__etykieta svg {
+  transition: transform var(--ruch-wolny) var(--krzywa);
+}
+
+.sasiedzi__link--wstecz:hover svg {
+  transform: translateX(-4px);
+}
+
+.sasiedzi__link--dalej:hover svg {
+  transform: translateX(4px);
+}
+
+.sasiedzi__nazwa {
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1.15;
+  text-wrap: balance;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--ruch);
+}
+
+.sasiedzi__link:hover .sasiedzi__nazwa {
+  text-decoration-color: currentColor;
+}
+
+/* Nieznana tablica. */
+.szczegoly-brak {
+  padding-top: 96px;
+  text-align: center;
+}
+
+.szczegoly-brak__tytul {
+  margin-top: 18px;
+  font-family: var(--szeryf);
+  font-weight: 500;
+  font-size: clamp(48px, 6vw, 84px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.szczegoly-brak__tytul em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--karmin);
+}
+
+.szczegoly-brak__opis {
+  margin-top: 18px;
+  font-style: italic;
+  font-size: 19px;
+  color: var(--tusz-2);
+}
+
+/* ===== Węższe ekrany ================================================ */
+
 @media (max-width: 1099px) {
   .siatka-atlasu {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .siatka-atlasu > li:nth-child(3n + 2) {
-    top: 0;
-  }
-  .siatka-atlasu > li:nth-child(2n) {
-    position: relative;
-    top: 56px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 44px 28px;
   }
   .szczegoly__uklad {
-    gap: 48px;
+    grid-template-columns: minmax(0, 1.3fr) 64px minmax(0, 1fr);
   }
 }
 
 @media (max-width: 899px) {
+  .atlas__glowa {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .atlas__bok {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px 32px;
+  }
+  .atlas__opis {
+    margin-top: 0;
+  }
   .szczegoly__uklad {
     grid-template-columns: minmax(0, 1fr);
-    gap: 32px;
+    row-gap: 36px;
   }
   .szczegoly__zdjecie {
     position: relative;
     top: auto;
   }
+  .szczegoly__opis {
+    grid-column: 1;
+    grid-row: 2;
+  }
 }
 
 @media (max-width: 719px) {
-  .atlas__licznik-liczba {
-    font-size: 44px;
+  .atlas {
+    padding-top: 26px;
   }
-  .filtry__wiersz {
+  /* Telefon: licznik tablic jak folio w górnym rogu strony, nad tytułem. */
+  .atlas__glowa {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'kicker licznik'
+      'tytul tytul'
+      'opis opis';
+    align-items: end;
+    gap: 14px 16px;
+    padding-bottom: 22px;
+  }
+  .atlas__tytulowa,
+  .atlas__bok {
+    display: contents;
+  }
+  .atlas__kicker {
+    grid-area: kicker;
+    margin: 0;
+    padding-bottom: 3px;
+  }
+  .atlas__tytul {
+    grid-area: tytul;
+  }
+  .atlas__licznik {
+    grid-area: licznik;
+    gap: 10px;
+    animation: pojaw 900ms var(--krzywa) backwards 220ms;
+  }
+  .atlas__licznik-liczba {
+    font-size: 54px;
+  }
+  .atlas__licznik-opis {
+    font-size: 11.5px;
+    padding-bottom: 0;
+  }
+  .atlas__opis {
+    grid-area: opis;
+    max-width: 34ch;
+    margin-top: 2px;
+    font-size: 17px;
+  }
+  .atlas__narzedzia {
+    margin-top: 18px;
+  }
+  .kciuki {
+    margin-top: 24px;
+  }
+  .kciuki__lista {
+    --wiersz: 50px;
+    --odstep: 10px;
+    gap: var(--odstep) 5px;
+  }
+  .kciuk {
+    min-width: 48px;
+    padding: 2px 8px 8px;
+    font-size: 21px;
+  }
+  .kciuk--wszystkie {
+    padding: 2px 14px 8px;
+    font-size: 12px;
+  }
+  /* Grupy: jedna przewijana linijka zamiast kilku wierszy. */
+  .grupy {
+    margin-right: calc(-1 * var(--margines));
+  }
+  .grupy__lista {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    padding-right: 48px;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent);
+  }
+  .grupy__lista::-webkit-scrollbar {
+    display: none;
+  }
+  .grupy__lista > li {
+    flex: none;
+  }
+  .grupy .chip-filtr {
+    font-size: 18.5px;
+  }
+  .atlas__info {
+    font-size: 16.5px;
+  }
+  .rozdzial-atlasu {
+    margin-top: 48px;
+  }
+  /* Rozdział na telefonie: numer i tytuł w jednym wierszu, liczba tablic pod tytułem. */
+  .rozdzial-atlasu__glowa {
+    --rozmiar-rozdzialu: 28px;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: 2px 12px;
+    margin-bottom: 6px;
+    padding-bottom: 12px;
+  }
+  .rozdzial-atlasu__numer {
+    min-width: 0;
+  }
+  .rozdzial-atlasu__tytul {
+    padding-right: 0;
+  }
+  .rozdzial-atlasu__kropki {
+    display: none;
+  }
+  .rozdzial-atlasu__ile {
+    grid-column: 2;
+    font-size: 12px;
+  }
+  .pusto {
+    margin-top: 44px;
+    padding: 44px 24px 42px;
+  }
+  .pusto__tytul {
+    font-size: 28px;
+  }
+  .szczegoly {
+    padding-top: 12px;
+  }
+  .szczegoly__pagina {
+    margin-bottom: 18px;
+    padding-bottom: 6px;
+  }
+  .szczegoly__strzalki {
+    gap: 6px;
+  }
+  .szczegoly__folio {
+    min-width: 0;
+    font-size: 11.5px;
+  }
+  .szczegoly__folio em {
+    font-size: 22px;
+  }
+  .szczegoly__nazwa {
+    margin-top: 18px;
+  }
+  .szczegoly__nazwa--krotka {
+    font-size: 50px;
+  }
+  .szczegoly__nazwa--srednia {
+    font-size: 40px;
+  }
+  .szczegoly__nazwa--dluga {
+    font-size: 33px;
+  }
+  .sasiedzi {
+    gap: 16px;
+    margin-top: 40px;
+  }
+  .sasiedzi__nazwa {
+    font-size: 19px;
+  }
+}
+
+/* Telefon: indeks jako lista — mała rycina po lewej, opis po prawej. */
+@media (max-width: 599px) {
+  .siatka-atlasu {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
   }
-  .filtry__etykieta {
-    padding-top: 8px;
+  .siatka-atlasu > li + li {
+    border-top: 0.75px solid var(--linia);
   }
-  .chip-filtr {
-    font-size: 19px;
-    padding: 0 8px;
+  .karta-prep {
+    display: grid;
+    grid-template-columns: 116px minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    align-content: start;
+    column-gap: 16px;
+    padding: 16px 0;
   }
-  .chipy-filtr li:first-child .chip-filtr {
-    padding-left: 0;
-    background-position: 0 calc(100% - 8px);
+  .karta-prep__obraz {
+    grid-row: 1 / span 3;
+    align-self: start;
+    padding: 5px;
   }
-  .siatka-atlasu {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 44px;
-    margin-top: 36px;
-    padding-bottom: 0;
+  .karta-prep__obraz::before {
+    display: none;
   }
-  .siatka-atlasu > li:nth-child(2n) {
-    top: 0;
+  .karta-prep__obraz::after {
+    inset: 5px;
+  }
+  .karta-prep__obraz > img,
+  .karta-prep__obraz > .pusty-obraz {
+    box-shadow:
+      0 0 0 2px #f6f0e6,
+      0 0 0 2.75px rgba(150, 125, 100, 0.32);
+  }
+  .karta-prep:hover .karta-prep__obraz {
+    transform: none;
+  }
+  .karta-prep__podpis {
+    margin-top: 0;
+  }
+  .karta-prep__nazwa {
+    margin-top: 2px;
+    font-size: 21px;
+    line-height: 1.1;
+    text-wrap: pretty;
+  }
+  .karta-prep__meta {
+    margin-top: 6px;
+  }
+  .karta-prep__nazwa--ukryta {
+    gap: 8px;
   }
 }

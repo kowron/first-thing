@@ -1,14 +1,17 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
-import { adresObrazu, GRUPY, tytulZajec } from '../dane/indeks';
+import { adresObrazu, GRUPY } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { ZAJECIA } from '../dane/zajecia';
+import type { Preparat } from '../dane/typy';
 import { IkonaOko, IkonaSzukaj, IkonaZamknij } from '../komponenty/Ikony';
+import { Liczba } from '../komponenty/Liczba';
 import { Szkielko } from '../komponenty/Szkielko';
+import { sierotki } from '../komponenty/typografia';
 import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { normalizuj } from '../logika/odpowiedzi';
 import { kategoria, stanPreparatu } from '../logika/postep';
-import { odmiana, wersji } from '../logika/tekst';
+import { odmiana } from '../logika/tekst';
 import { rzymska } from '../komponenty/rzymskie';
 import { useStan } from '../stan';
 import './Atlas.css';
@@ -22,6 +25,9 @@ function czytajUkryj(): boolean {
     return false;
   }
 }
+
+const tablic = (n: number) => `${n} ${odmiana(n, 'tablica', 'tablice', 'tablic')}`;
+const rycin = (n: number) => `${n} ${odmiana(n, 'rycina', 'ryciny', 'rycin')}`;
 
 export function Atlas() {
   const { postep } = useStan();
@@ -47,24 +53,47 @@ export function Atlas() {
       (p) =>
         (zajecia === null || p.zajecia === zajecia) &&
         (grupa === null || p.grupa === grupa) &&
-        (!fraza ||
-          [p.nazwa, ...(p.aliasy ?? []), p.grupa].some((t) => normalizuj(t).includes(fraza))),
+        (!fraza || [p.nazwa, ...(p.aliasy ?? []), p.grupa].some((t) => normalizuj(t).includes(fraza))),
     );
   }, [zajecia, grupa, szukaj]);
 
+  // Rozdziały: kolejne zajęcia z pasującymi tablicami (i ewentualne bez przypisanych zajęć).
+  const rozdzialy = useMemo(() => {
+    const lista: { klucz: string; nr: number | null; tytul: string; prep: Preparat[] }[] = ZAJECIA.map((z) => ({
+      klucz: String(z.nr),
+      nr: z.nr,
+      tytul: z.tytul,
+      prep: widoczne.filter((p) => p.zajecia === z.nr),
+    }));
+    const reszta = widoczne.filter((p) => !ZAJECIA.some((z) => z.nr === p.zajecia));
+    if (reszta.length) lista.push({ klucz: 'inne', nr: null, tytul: 'Pozostałe tablice', prep: reszta });
+    return lista.filter((r) => r.prep.length > 0);
+  }, [widoczne]);
+
+  let kolejna = 0;
+
   return (
     <div className="atlas strona">
-      <header className="tytulowa">
-        <div className="tytulowa__rzad">
-          <h1 className="tytulowa__tytul">
+      <header className="atlas__glowa">
+        <div className="atlas__tytulowa">
+          <p className="atlas__kicker kapitaliki">Indeks tablic</p>
+          <h1 className="atlas__tytul">
             Atlas <em>preparatów</em>
           </h1>
+        </div>
+        <div className="atlas__bok">
           <p className="atlas__licznik" aria-hidden="true">
-            <span className="atlas__licznik-liczba">{PREPARATY.length}</span>
-            <span className="atlas__licznik-opis">{odmiana(PREPARATY.length, 'tablica', 'tablice', 'tablic')}</span>
+            <Liczba wartosc={PREPARATY.length} className="atlas__licznik-liczba" czas={1100} />
+            <span className="atlas__licznik-opis">
+              {odmiana(PREPARATY.length, 'tablica', 'tablice', 'tablic')}
+              <br />
+              {ZAJECIA.length} {odmiana(ZAJECIA.length, 'rozdział', 'rozdziały', 'rozdziałów')}
+            </span>
+          </p>
+          <p className="atlas__opis">
+            Wszystkie preparaty w&nbsp;jednym miejscu&nbsp;— do spokojnego przeglądania i&nbsp;samodzielnej powtórki.
           </p>
         </div>
-        <p className="tytulowa__opis">Wszystkie preparaty w jednym miejscu — do spokojnego przeglądania i samodzielnej powtórki.</p>
       </header>
 
       <div className="atlas__narzedzia">
@@ -92,121 +121,131 @@ export function Atlas() {
         </label>
       </div>
 
-      <div className="filtry">
-        <div className="filtry__wiersz">
-          <span className="filtry__etykieta" aria-hidden="true">
-            Zajęcia
-          </span>
-          <ul className="chipy-filtr" aria-label="Filtr zajęć">
-            <li>
-              <button type="button" className="chip-filtr" aria-pressed={zajecia === null} onClick={() => setZajecia(null)}>
-                wszystkie
+      {/* Indeks kciukowy: zakładki z numerami rozdziałów, jak wycięcia na brzegu atlasu. */}
+      <div className="kciuki">
+        <ul className="kciuki__lista" aria-label="Filtr zajęć">
+          <li>
+            <button
+              type="button"
+              className="kciuk kciuk--wszystkie"
+              aria-pressed={zajecia === null}
+              onClick={() => setZajecia(null)}
+            >
+              Wszystkie
+            </button>
+          </li>
+          {ZAJECIA.map((z) => (
+            <li key={z.nr}>
+              <button
+                type="button"
+                className="kciuk"
+                aria-pressed={zajecia === z.nr}
+                onClick={() => setZajecia(zajecia === z.nr ? null : z.nr)}
+                aria-label={`Zajęcia ${z.nr}: ${z.tytul}`}
+                title={z.tytul}
+              >
+                <span aria-hidden="true">{rzymska(z.nr)}</span>
               </button>
             </li>
-            {ZAJECIA.map((z) => (
-              <li key={z.nr}>
-                <button
-                  type="button"
-                  className="chip-filtr"
-                  aria-pressed={zajecia === z.nr}
-                  onClick={() => setZajecia(zajecia === z.nr ? null : z.nr)}
-                  aria-label={`Zajęcia ${z.nr}: ${z.tytul}`}
-                >
-                  <span className="chip-filtr__nr" aria-hidden="true">
-                    {rzymska(z.nr)}.
-                  </span>{' '}
-                  {z.tytul}
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="filtry__wiersz">
-          <span className="filtry__etykieta" aria-hidden="true">
-            Grupa
-          </span>
-          <ul className="chipy-filtr" aria-label="Filtr grupy tkanek">
-            <li>
-              <button type="button" className="chip-filtr" aria-pressed={grupa === null} onClick={() => setGrupa(null)}>
-                wszystkie
+          ))}
+        </ul>
+      </div>
+
+      <div className="grupy">
+        <span className="grupy__etykieta" aria-hidden="true">
+          Grupa
+        </span>
+        <ul className="grupy__lista" aria-label="Filtr grupy tkanek">
+          <li>
+            <button type="button" className="chip-filtr" aria-pressed={grupa === null} onClick={() => setGrupa(null)}>
+              wszystkie
+            </button>
+          </li>
+          {GRUPY.map((g) => (
+            <li key={g}>
+              <button type="button" className="chip-filtr" aria-pressed={grupa === g} onClick={() => setGrupa(grupa === g ? null : g)}>
+                {g}
               </button>
             </li>
-            {GRUPY.map((g) => (
-              <li key={g}>
-                <button type="button" className="chip-filtr" aria-pressed={grupa === g} onClick={() => setGrupa(grupa === g ? null : g)}>
-                  {g}
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
+          ))}
+        </ul>
       </div>
 
       {ukryj && (
         <p className="atlas__info">
-          <IkonaOko rozmiar={18} />
-          Nazwy są ukryte. Kliknij tablicę, żeby sprawdzić, czy dobrze rozpoznajesz.
+          <IkonaOko rozmiar={20} />
+          <span>
+            Nazwy są ukryte. Kliknij tablicę, żeby sprawdzić, czy dobrze rozpoznajesz.
+          </span>
         </p>
       )}
 
       {widoczne.length === 0 ? (
-        <p className="pusto">Nic nie pasuje do tych filtrów.</p>
+        <div className="pusto">
+          <p className="pusto__tytul">Nic nie pasuje do tych filtrów.</p>
+          <p className="pusto__opis">Zmień zajęcia lub grupę albo wyczyść wyszukiwanie.</p>
+        </div>
       ) : (
-        <ul className="siatka-atlasu">
-          {widoczne.map((p) => {
-            const s = stanPreparatu(postep, p.id);
-            const schowana = ukryj && !odsloniete.has(p.id);
-            const tab = PREPARATY.indexOf(p) + 1;
-            const tresc = (
-              <>
-                <span className="karta-prep__glowa">
-                  <span className="karta-prep__tab">
-                    Tab. <em>{tab}</em>
-                  </span>
-                  <Szkielko stan={kategoria(s.poziom)} blad={s.ostatniBlad} szerokosc={33} etykieta="Stan" />
-                </span>
-                <span className="karta-prep__obraz">
-                  <ZdjeciePreparatu src={adresObrazu(p.obrazy[0])} alt="" loading="lazy" maly />
-                </span>
-                <span className="karta-prep__tresc">
-                  {schowana ? (
-                    <span className="karta-prep__nazwa karta-prep__nazwa--ukryta">
-                      <span className="karta-prep__kreski" aria-hidden="true">
-                        — ? —
+        rozdzialy.map((r) => (
+          <section key={r.klucz} className="rozdzial-atlasu" aria-labelledby={`rozdzial-${r.klucz}`}>
+            <h2 id={`rozdzial-${r.klucz}`} className="rozdzial-atlasu__glowa">
+              <span className="rozdzial-atlasu__numer" aria-hidden="true">
+                {r.nr !== null ? `${rzymska(r.nr)}.` : '·'}
+              </span>
+              <span className="rozdzial-atlasu__tytul z-prowadnica">
+                {r.nr !== null && <span className="ukryte">Zajęcia {r.nr}: </span>}
+                {sierotki(r.tytul)}
+                <span className="prowadnica rozdzial-atlasu__kropki" aria-hidden="true" />
+              </span>
+              <span className="rozdzial-atlasu__ile">{tablic(r.prep.length)}</span>
+            </h2>
+            <ul className="siatka-atlasu">
+              {r.prep.map((p) => {
+                const s = stanPreparatu(postep, p.id);
+                const schowana = ukryj && !odsloniete.has(p.id);
+                const tab = PREPARATY.indexOf(p) + 1;
+                const opoznienie = Math.min(kolejna++, 11) * 45;
+                const tresc = (
+                  <>
+                    <span className="karta-prep__obraz">
+                      <ZdjeciePreparatu src={adresObrazu(p.obrazy[0])} alt="" loading="lazy" maly />
+                    </span>
+                    <span className="karta-prep__podpis">
+                      <span className="karta-prep__tab">
+                        Tab. <span className="liczby">{tab}</span>
                       </span>
-                      <span className="karta-prep__odslon">Pokaż nazwę</span>
+                      <Szkielko stan={kategoria(s.poziom)} blad={s.ostatniBlad} szerokosc={33} etykieta="Stan" />
                     </span>
-                  ) : (
-                    <span className="karta-prep__nazwa">
-                      <span className="karta-prep__nazwa-tekst">{p.nazwa}</span>
-                    </span>
-                  )}
-                  <span className="karta-prep__meta">
-                    <span title={tytulZajec(p.zajecia)}>zajęcia {rzymska(p.zajecia)}</span>
-                    <span className="karta-prep__wersje">{wersji(p.obrazy.length)}</span>
-                  </span>
-                </span>
-              </>
-            );
-            return (
-              <li key={p.id}>
-                {schowana ? (
-                  <button
-                    type="button"
-                    className="karta-prep"
-                    onClick={() => setOdsloniete((o) => new Set(o).add(p.id))}
-                  >
-                    {tresc}
-                  </button>
-                ) : (
-                  <Link to={`/atlas/${p.id}`} className="karta-prep">
-                    {tresc}
-                  </Link>
-                )}
-              </li>
-            );
-          })}
-        </ul>
+                    {schowana ? (
+                      <span className="karta-prep__nazwa karta-prep__nazwa--ukryta">
+                        <span className="karta-prep__luka" aria-hidden="true" />
+                        <span className="karta-prep__odslon">Pokaż nazwę</span>
+                      </span>
+                    ) : (
+                      <span className="karta-prep__nazwa">
+                        <span className="karta-prep__nazwa-tekst">{sierotki(p.nazwa)}</span>
+                      </span>
+                    )}
+                    <span className="karta-prep__meta">{rycin(p.obrazy.length)}</span>
+                  </>
+                );
+                return (
+                  <li key={p.id} style={{ animationDelay: `${opoznienie}ms` }}>
+                    {schowana ? (
+                      <button type="button" className="karta-prep" onClick={() => setOdsloniete((o) => new Set(o).add(p.id))}>
+                        {tresc}
+                      </button>
+                    ) : (
+                      <Link to={`/atlas/${p.id}`} className="karta-prep">
+                        {tresc}
+                      </Link>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ))
       )}
     </div>
   );
