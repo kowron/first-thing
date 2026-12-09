@@ -6,3 +6,6 @@ coverage/
 
 # Tymczasowo: obrazy preparatów trzymamy poza repozytorium, dopóki właściciel nie zdecyduje o prawach do nich.
 public/preparaty/*/
+
+# lokalne kopie robocze agentów
+.claude/worktrees/
