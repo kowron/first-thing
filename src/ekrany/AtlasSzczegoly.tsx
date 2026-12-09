@@ -4,6 +4,7 @@ import { adresObrazu, podpisZrodla, preparat as znajdz, tytulZajec } from '../da
 import { PREPARATY } from '../dane/preparaty';
 import { IkonaDalej, IkonaWstecz } from '../komponenty/Ikony';
 import { Miniatury } from '../komponenty/Miniatury';
+import { Narzad, powtarzaNazwe } from '../komponenty/Narzad';
 import { Podglad } from '../komponenty/Podglad';
 import { Szkielko } from '../komponenty/Szkielko';
 import { sierotki } from '../komponenty/typografia';
@@ -123,6 +124,11 @@ function Szczegoly({ id }: { id: string }) {
             </span>
           </p>
           <h1 className={`szczegoly__nazwa szczegoly__nazwa--${dlugoscNazwy(prep.nazwa)}`}>{sierotki(prep.nazwa)}</h1>
+          {prep.narzad && !powtarzaNazwe(prep.narzad, prep.nazwa) && (
+            <p className="szczegoly__narzad">
+              <Narzad narzad={prep.narzad} />
+            </p>
+          )}
           {prep.aliasy && prep.aliasy.length > 0 && <p className="szczegoly__aliasy">także: {prep.aliasy.join(', ')}</p>}
           {/* Grupa powtarzająca tytuł rozdziału nie jest pokazywana drugi raz. */}
           {(grupaInna || prep.barwienie) && (

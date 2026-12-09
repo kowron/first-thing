@@ -18,6 +18,7 @@ import type { Preparat } from './typy';
  *   {
  *     id: 'nablonek-jednowarstwowy-szescienny',
  *     nazwa: 'Nabłonek jednowarstwowy sześcienny',
+ *     narzad: 'nerka',
  *     aliasy: ['…'],
  *     zajecia: 1,
  *     grupa: 'Tkanka nabłonkowa',
@@ -29,7 +30,8 @@ import type { Preparat } from './typy';
  *     ],
  *   },
  *
- * Pola aliasy, barwienie, cechy, mylone i powiekszenie są opcjonalne. Jeśli pliku
+ * Pola narzad, aliasy, barwienie, cechy, mylone i powiekszenie są opcjonalne. Narząd
+ * wpisujemy tylko wtedy, gdy podaje go przewodnik (mianownik, małą literą). Jeśli pliku
  * obrazu brakuje, aplikacja pokazuje pusty stan.
  */
 
@@ -47,6 +49,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'nablonek-jednowarstwowy-szescienny',
     nazwa: 'Nabłonek jednowarstwowy sześcienny',
+    narzad: 'nerka', // s. 12 (opis Ryc. 1); 15 (Ryc. 1c)
     zajecia: 1,
     grupa: GRUPA_NABLONKOWA,
     obrazy: [
@@ -58,6 +61,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'nablonek-jednowarstwowy-walcowaty',
     nazwa: 'Nabłonek jednowarstwowy walcowaty',
+    narzad: 'jelito', // s. 16 (opis Ryc. 2); 17 (Ryc. 2a)
     zajecia: 1,
     grupa: GRUPA_NABLONKOWA,
     obrazy: [
@@ -69,6 +73,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'nablonek-wielorzedowy',
     nazwa: 'Nabłonek wielorzędowy',
+    narzad: 'tchawica', // s. 20 (opis Ryc. 3)
     zajecia: 1,
     grupa: GRUPA_NABLONKOWA,
     obrazy: [
@@ -82,6 +87,7 @@ export const PREPARATY: Preparat[] = [
     // Podpis ryciny: „Nabłonek wielowarstwowy sześcienny (nabłonek przejściowy)”;
     // w liście preparatów ćwiczenia i w opisach na zdjęciach: „Nabłonek przejściowy”.
     nazwa: 'Nabłonek wielowarstwowy sześcienny (nabłonek przejściowy)',
+    narzad: 'moczowód', // s. 25 (Ryc. 4a)
     aliasy: ['Nabłonek wielowarstwowy sześcienny', 'Nabłonek przejściowy'],
     zajecia: 1,
     grupa: GRUPA_NABLONKOWA,
@@ -94,6 +100,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'nablonek-wielowarstwowy-plaski',
     nazwa: 'Nabłonek wielowarstwowy płaski',
+    narzad: 'rogówka', // s. 28 (opis Ryc. 5); 29 (Ryc. 5a)
     zajecia: 1,
     grupa: GRUPA_NABLONKOWA,
     obrazy: [
@@ -106,6 +113,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-embrionalna-dojrzala',
     nazwa: 'Tkanka embrionalna dojrzała',
+    narzad: 'sznur pępowinowy', // s. 38 (opis Ryc. 6); 39 (Ryc. 6a)
+    aliasy: ['Tkanka galaretowata dojrzała', 'Tkanka śluzowa dojrzała', 'Galareta Whartona'],
     zajecia: 2,
     grupa: GRUPA_LACZNA,
     obrazy: [
@@ -116,6 +125,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-tluszczowa-zolta',
     nazwa: 'Tkanka tłuszczowa żółta',
+    // narzad: przewodnik nie podaje
     zajecia: 2,
     grupa: GRUPA_LACZNA,
     obrazy: [
@@ -126,6 +136,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-tluszczowa-brunatna',
     nazwa: 'Tkanka tłuszczowa brunatna',
+    // narzad: przewodnik nie podaje
     zajecia: 2,
     grupa: GRUPA_LACZNA,
     obrazy: [
@@ -137,6 +148,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-chrzestna-szklista',
     nazwa: 'Tkanka chrzęstna szklista',
+    narzad: 'tchawica', // s. 55 (Ryc. 9a)
+    aliasy: ['Chrząstka szklista'],
     zajecia: 3,
     grupa: GRUPA_PODPOROWE,
     obrazy: [
@@ -147,6 +160,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-kostna-szlif-podluzny',
     nazwa: 'Tkanka kostna – szlif podłużny',
+    // narzad: przewodnik nie podaje
     aliasy: ['Tkanka kostna'], // podpisy rycin 10a i 10b: „Tkanka kostna.”
     zajecia: 3,
     grupa: GRUPA_PODPOROWE,
@@ -158,6 +172,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'kostnienie-na-podlozu-lacznotkankowym',
     nazwa: 'Kostnienie na podłożu łącznotkankowym',
+    // narzad: przewodnik nie podaje
     zajecia: 3,
     grupa: GRUPA_PODPOROWE,
     obrazy: [
@@ -169,6 +184,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'kostnienie-na-podlozu-chrzestnym',
     nazwa: 'Kostnienie na podłożu chrzęstnym',
+    // narzad: przewodnik nie podaje
     zajecia: 3,
     grupa: GRUPA_PODPOROWE,
     obrazy: [
@@ -181,6 +197,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'krew-zaby',
     nazwa: 'Krew żaby',
+    // narzad: przewodnik nie podaje
     zajecia: 4,
     grupa: GRUPA_KREW,
     obrazy: [
@@ -192,6 +209,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'krew-czlowieka',
     nazwa: 'Krew człowieka',
+    // narzad: przewodnik nie podaje
     zajecia: 4,
     grupa: GRUPA_KREW,
     obrazy: [
@@ -204,6 +222,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-miesniowa-gladka',
     nazwa: 'Tkanka mięśniowa gładka',
+    narzad: 'jelito cienkie', // s. 90 (opis Ryc. 15); 91 (Ryc. 15a)
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -215,6 +234,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-miesniowa-poprzecznie-prazkowana-szkieletowa',
     nazwa: 'Tkanka mięśniowa poprzecznie prążkowana szkieletowa',
+    // narzad: przewodnik nie podaje
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -228,6 +248,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'tkanka-miesniowa-poprzecznie-prazkowana-serca',
     nazwa: 'Tkanka mięśniowa poprzecznie prążkowana serca',
+    narzad: 'serce', // s. 98 (opis Ryc. 17)
+    aliasy: ['Mięsień sercowy'],
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -239,6 +261,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'wrzeciono-miesniowe',
     nazwa: 'Wrzeciono mięśniowe',
+    // narzad: przewodnik nie podaje
+    aliasy: ['Wrzeciono nerwowo-mięśniowe'],
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -250,6 +274,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'uklad-bodzco-przewodzacy-serca',
     nazwa: 'Układ bodźco-przewodzący serca',
+    narzad: 'serce', // s. 106 (opis Ryc. 19); 107 (Ryc. 19a)
+    aliasy: ['Układ przewodzący serca'],
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -261,6 +287,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'pien-nerwowy',
     nazwa: 'Pień nerwowy',
+    narzad: 'pień nerwowy', // s. 110 (opis Ryc. 20); 111 (Ryc. 20a)
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -272,6 +299,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'rdzen-kregowy',
     nazwa: 'Rdzeń kręgowy',
+    narzad: 'rdzeń kręgowy', // s. 114 (opis Ryc. 21); 115 (Ryc. 21a); 176 (opis Ryc. 32)
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -288,6 +316,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'cialko-blaszkowate-vatera-pacciniego',
     nazwa: 'Ciałko blaszkowate Vatera-Pacciniego',
+    narzad: 'skóra nieowłosiona', // s. 119 (Ryc. 22a); 121 (Ryc. 22c)
     zajecia: 5,
     grupa: GRUPA_MIESNIOWA_NERWOWA,
     obrazy: [
@@ -300,6 +329,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'aorta-wlokna-sprezyste',
     nazwa: 'Aorta – włókna sprężyste',
+    narzad: 'aorta', // s. 127 (opis Ryc. 23); 128 (Ryc. 23a)
     zajecia: 6,
     grupa: GRUPA_KRWIONOSNY,
     obrazy: [
@@ -311,6 +341,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'zyla-i-tetnica',
     nazwa: 'Żyła i tętnica',
+    narzad: 'żyła i tętnica', // s. 131 (opis Ryc. 24); 132 (Ryc. 24a)
     zajecia: 6,
     grupa: GRUPA_KRWIONOSNY,
     obrazy: [
@@ -324,6 +355,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'grasica',
     nazwa: 'Grasica',
+    narzad: 'grasica', // s. 141 (opis Ryc. 25)
     zajecia: 7,
     grupa: GRUPA_LIMFATYCZNY,
     obrazy: [
@@ -335,6 +367,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'grasica-inwolucyjna',
     nazwa: 'Grasica inwolucyjna',
+    narzad: 'grasica', // s. 145 (opis Ryc. 26)
+    aliasy: ['Grasica po inwolucji'],
     zajecia: 7,
     grupa: GRUPA_LIMFATYCZNY,
     obrazy: [
@@ -346,6 +380,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'wezel-chlonny',
     nazwa: 'Węzeł chłonny',
+    narzad: 'węzeł chłonny', // s. 149 (opis Ryc. 27)
+    aliasy: ['Węzeł limfatyczny'],
     zajecia: 7,
     grupa: GRUPA_LIMFATYCZNY,
     obrazy: [
@@ -357,6 +393,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'sledziona',
     nazwa: 'Śledziona',
+    narzad: 'śledziona', // s. 153 (opis Ryc. 28)
     zajecia: 7,
     grupa: GRUPA_LIMFATYCZNY,
     obrazy: [
@@ -367,6 +404,8 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'migdalek',
     nazwa: 'Migdałek',
+    narzad: 'migdałek podniebienny', // s. 156 (opis Ryc. 29)
+    aliasy: ['Migdałek podniebienny'],
     zajecia: 7,
     grupa: GRUPA_LIMFATYCZNY,
     obrazy: [
@@ -379,6 +418,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'kora-mozgu',
     nazwa: 'Kora mózgu',
+    narzad: 'mózg', // s. 168 (opis Ryc. 30); 171 (Ryc. 30c)
     zajecia: 8,
     grupa: GRUPA_NERWOWY_ZMYSLY,
     obrazy: [
@@ -391,6 +431,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'kora-mozdzku',
     nazwa: 'Kora móżdżku',
+    narzad: 'móżdżek', // s. 172 (opis Ryc. 31)
     zajecia: 8,
     grupa: GRUPA_NERWOWY_ZMYSLY,
     obrazy: [
@@ -402,6 +443,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'oko',
     nazwa: 'Oko',
+    narzad: 'oko', // s. 180 (opis Ryc. 33)
     zajecia: 8,
     grupa: GRUPA_NERWOWY_ZMYSLY,
     obrazy: [
@@ -413,6 +455,7 @@ export const PREPARATY: Preparat[] = [
   {
     id: 'powieka',
     nazwa: 'Powieka',
+    narzad: 'powieka', // s. 184 (opis Ryc. 34); 185 (Ryc. 34a)
     zajecia: 8,
     grupa: GRUPA_NERWOWY_ZMYSLY,
     obrazy: [

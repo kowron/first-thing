@@ -16,6 +16,11 @@ export type Preparat = {
   nazwa: string;
   /** Inne akceptowane odpowiedzi w trybie wpisywania. */
   aliasy?: string[];
+  /**
+   * Narząd (miejsce), z którego pochodzi preparat, w mianowniku, małą literą, tak jak
+   * podaje go przewodnik, np. „sznur pępowinowy”. Brak pola = przewodnik go nie podaje.
+   */
+  narzad?: string;
   /** Numer zajęć z pliku zajecia.ts. */
   zajecia: number;
   /** Np. „Tkanka nabłonkowa”. */

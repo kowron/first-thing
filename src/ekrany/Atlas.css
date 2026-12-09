@@ -1155,3 +1155,30 @@
     gap: 8px;
   }
 }
+
+/* Narząd: druga linia podpisu karty i nagłówka tablicy. */
+.karta-prep__narzad {
+  margin-top: 5px;
+  font-size: 15px;
+}
+
+.szczegoly__narzad {
+  margin-top: 14px;
+  font-size: 20px;
+  animation: wynurz 1000ms var(--krzywa) backwards 200ms;
+}
+
+.szczegoly__narzad .narzad__etykieta {
+  font-size: 12.5px;
+}
+
+@media (max-width: 719px) {
+  .karta-prep__narzad {
+    margin-top: 3px;
+    font-size: 14px;
+  }
+  .szczegoly__narzad {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+}

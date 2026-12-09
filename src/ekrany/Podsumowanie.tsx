@@ -5,6 +5,7 @@ import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { sierotki } from '../komponenty/typografia';
 import { IkonaPowtorz, IkonaStrzalka } from '../komponenty/Ikony';
 import { Liczba } from '../komponenty/Liczba';
+import { Narzad } from '../komponenty/Narzad';
 import { odmiana } from '../logika/tekst';
 import { useStan, type OdpowiedzWRundzie, type Runda } from '../stan';
 import './Podsumowanie.css';
@@ -205,6 +206,7 @@ export function Podsumowanie({ runda }: { runda: Runda }) {
                       </td>
                       <td className="erratum__winno" data-etykieta="powinno być">
                         {sierotki(p.nazwa)}
+                        <Narzad narzad={p.narzad} nazwa={p.nazwa} className="erratum__narzad" />
                       </td>
                     </tr>
                   );

@@ -6,6 +6,7 @@ import { ZAJECIA } from '../dane/zajecia';
 import type { Preparat } from '../dane/typy';
 import { IkonaOko, IkonaSzukaj, IkonaZamknij } from '../komponenty/Ikony';
 import { Liczba } from '../komponenty/Liczba';
+import { Narzad } from '../komponenty/Narzad';
 import { Szkielko } from '../komponenty/Szkielko';
 import { sierotki } from '../komponenty/typografia';
 import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
@@ -226,6 +227,8 @@ export function Atlas() {
                         <span className="karta-prep__nazwa-tekst">{sierotki(p.nazwa)}</span>
                       </span>
                     )}
+                    {/* Narząd odsłania się razem z nazwą. */}
+                    {!schowana && <Narzad narzad={p.narzad} nazwa={p.nazwa} className="karta-prep__narzad" />}
                     <span className="karta-prep__meta">{rycin(p.obrazy.length)}</span>
                   </>
                 );

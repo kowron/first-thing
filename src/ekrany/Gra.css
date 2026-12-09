@@ -956,3 +956,9 @@
     display: none;
   }
 }
+
+/* Narząd pod nazwą w objaśnieniu — pojawia się dopiero po odpowiedzi. */
+.wyjasnienie__narzad {
+  margin: 0 0 10px;
+  font-size: 18px;
+}

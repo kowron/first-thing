@@ -8,6 +8,7 @@ import { IkonaPtaszek, IkonaSeria, IkonaStrzalka, IkonaZamknij } from '../kompon
 import { Pieczec } from '../komponenty/Pieczec';
 import { rzymska } from '../komponenty/rzymskie';
 import { Miniatury } from '../komponenty/Miniatury';
+import { Narzad, powtarzaNazwe } from '../komponenty/Narzad';
 import { Podglad } from '../komponenty/Podglad';
 import { sierotki } from '../komponenty/typografia';
 import { sprawdzWpisanaOdpowiedz } from '../logika/odpowiedzi';
@@ -389,6 +390,11 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
       <h2 id="wyjasnienie-nazwa" className="wyjasnienie__nazwa">
         {sierotki(prep.nazwa)}
       </h2>
+      {prep.narzad && !powtarzaNazwe(prep.narzad, prep.nazwa) && (
+        <p className="wyjasnienie__narzad">
+          <Narzad narzad={prep.narzad} />
+        </p>
+      )}
       <ul className="chipy">
         {prep.barwienie && <li className="chip">barwienie {prep.barwienie}</li>}
         <li className="chip">zajęcia {rzymska(prep.zajecia)}</li>

@@ -633,3 +633,20 @@ td.erratum__ryc {
     margin-right: 6px;
   }
 }
+
+/* Narząd pod poprawną nazwą w erracie — w kolorze poprawnej odpowiedzi. */
+.erratum__narzad {
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 420;
+}
+
+.erratum__narzad .narzad__nazwa {
+  color: inherit;
+  font-weight: 560;
+}
+
+.erratum__narzad .narzad__etykieta {
+  font-style: normal;
+  font-size: 10.5px;
+}
