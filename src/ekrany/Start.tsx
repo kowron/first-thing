@@ -60,7 +60,7 @@ export function Start() {
       <section className="tytul" aria-labelledby="powitanie-tytul">
         <p className="tytul__kicker">
           <span className="kapitaliki">Tablice do ćwiczeń z&nbsp;histologii</span>
-          {CZY_DEMO && <span className="tytul__demo">Wersja demonstracyjna — dane przykładowe</span>}
+          {CZY_DEMO && <span className="tytul__demo">Wersja demonstracyjna&nbsp;— dane przykładowe</span>}
         </p>
 
         <div className="tytul__glowa" ref={glowa}>
@@ -142,7 +142,7 @@ export function Start() {
               </span>
               <span aria-hidden="true">
                 {odmiana(st.opanowane, 'preparat opanowany', 'preparaty opanowane', 'preparatów opanowanych')}
-                {st.opanowane < st.wszystkie ? ' — reszta czeka w spisie.' : ' — cały atlas w oku.'}
+                {st.opanowane < st.wszystkie ? '\u00a0— reszta czeka w\u00a0spisie.' : '\u00a0— cały atlas w\u00a0oku.'}
               </span>
             </p>
             <PasekStanow opanowane={st.opanowane} wNauce={st.wNauce} wszystkie={st.wszystkie} />
@@ -156,7 +156,7 @@ export function Start() {
             Spis treści
           </h2>
           <p className="spis__opis">
-            Zaznacz zajęcia, z&nbsp;których chcesz ćwiczyć — zaznaczone dostają zakładkę. Bez zaznaczenia runda obejmuje cały
+            Zaznacz zajęcia, z&nbsp;których chcesz ćwiczyć&nbsp;— zaznaczone dostają zakładkę. Bez zaznaczenia runda obejmuje cały
             atlas.
           </p>
         </header>
@@ -192,7 +192,7 @@ export function Start() {
                     </span>
                     {prep.length > 0 && (
                       <span className="rozdzial__lista" aria-hidden="true">
-                        {sierotki(prep.map((p) => p.nazwa).join(' · '))}
+                        {sierotki(prep.map((p) => p.nazwa).join('\u00a0· '))}
                       </span>
                     )}
                     <span className="rozdzial__stopka" aria-hidden="true">
@@ -221,7 +221,7 @@ export function Start() {
           <span className="pasek-wyboru__wstazka" aria-hidden="true" />
           <p className="pasek-wyboru__tekst">
             <span className="pasek-wyboru__rzymskie" aria-hidden="true">
-              {wybrane.map(rzymska).join(' · ')}
+              {wybrane.map(rzymska).join('\u00a0· ')}
             </span>
             <span className="pasek-wyboru__opis">
               <span className="ukryte">Wybrane zajęcia: {wybrane.length}, </span>

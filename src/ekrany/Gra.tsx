@@ -368,7 +368,7 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
   const obraz = prep.obrazy[obrazIndex] ?? prep.obrazy[0];
   let werdykt: string;
   if (odp.poprawna) werdykt = 'Dobrze rozpoznane.';
-  else if (odp.nieWiem) werdykt = 'Nic straconego — tak wygląda ten preparat.';
+  else if (odp.nieWiem) werdykt = 'Nic straconego\u00a0— tak wygląda ten preparat.';
   else if (odp.wpis !== undefined) werdykt = pomylony ? `To nie ${pomylony.nazwa.toLocaleLowerCase('pl')}.` : 'Tym razem nie.';
   else werdykt = 'Tym razem nie.';
 
