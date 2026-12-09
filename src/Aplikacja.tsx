@@ -41,6 +41,7 @@ export function Aplikacja() {
             <NavLink to="/" className="naglowek__logo" aria-label="Szkiełko — strona startowa">
               <Logo />
             </NavLink>
+            <p className="naglowek__motto">Atlas preparatów histologicznych do ćwiczeń</p>
             <nav className="nawigacja" aria-label="Główna">
               {LINKI.map(({ do: cel, tekst, Ikona }) => (
                 <NavLink key={cel} to={cel} end={cel === '/'} className="nawigacja__link">
@@ -53,6 +54,7 @@ export function Aplikacja() {
         </header>
       )}
       <main id="tresc" tabIndex={-1} className="tresc">
+        <div key={wGrze ? 'gra' : pathname} className="kartka">
         <Routes>
           <Route path="/" element={<Start />} />
           <Route path="/gra" element={<Gra />} />
@@ -61,6 +63,7 @@ export function Aplikacja() {
           <Route path="/postep" element={<Postep />} />
           <Route path="*" element={<Start />} />
         </Routes>
+        </div>
       </main>
     </div>
   );

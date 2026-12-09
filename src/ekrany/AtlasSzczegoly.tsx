@@ -7,6 +7,7 @@ import { Miniatury } from '../komponenty/Miniatury';
 import { Podglad } from '../komponenty/Podglad';
 import { Szkielko } from '../komponenty/Szkielko';
 import { kategoria, stanPreparatu } from '../logika/postep';
+import { rzymska } from '../komponenty/rzymskie';
 import { useStan } from '../stan';
 import './Atlas.css';
 import './Gra.css';
@@ -19,8 +20,8 @@ export function AtlasSzczegoly() {
   if (!prep) {
     return (
       <div className="strona strona--waska">
-        <h1 className="strona__tytul">Nie ma takiego preparatu</h1>
-        <p className="strona__opis">
+        <h1 className="tytulowa__tytul">Nie ma <em>takiej tablicy</em></h1>
+        <p className="tytulowa__opis">
           Być może zmienił nazwę. <Link to="/atlas">Wróć do atlasu</Link>.
         </p>
       </div>
@@ -53,6 +54,9 @@ function Szczegoly({ id }: { id: string }) {
               <IkonaWstecz />
             </Link>
           )}
+          <span className="szczegoly__folio" aria-hidden="true">
+            {i + 1} / {PREPARATY.length}
+          </span>
           {nastepny && (
             <Link to={`/atlas/${nastepny.id}`} className="przycisk-ikona" aria-label={`Następny: ${nastepny.nazwa}`} title={nastepny.nazwa}>
               <IkonaDalej />
@@ -62,20 +66,37 @@ function Szczegoly({ id }: { id: string }) {
       </nav>
       <div className="szczegoly__uklad">
         <div className="szczegoly__zdjecie">
-          <Podglad src={adresObrazu(obraz)} alt={`${prep.nazwa} — ${podpisZrodla(obraz)}`} podpis={podpisZrodla(obraz)} />
+          <Podglad
+            src={adresObrazu(obraz)}
+            alt={`${prep.nazwa} — ${podpisZrodla(obraz)}`}
+            naglowek={
+              <>
+                <span className="tablica">
+                  Tablica <em>{rzymska(i + 1)}</em>
+                </span>
+                <span className="tablica__meta">wersja {String.fromCharCode(97 + obrazIndex)}</span>
+              </>
+            }
+            podpis={
+              <>
+                <span className="ryc">Ryc. {i + 1}{String.fromCharCode(97 + obrazIndex)}.</span>{' '}
+                <span className="ryc__nazwa">{prep.nazwa}.</span> {podpisZrodla(obraz)}.
+              </>
+            }
+          />
         </div>
         <section className="szczegoly__opis">
-          <ul className="chipy">
-            <li className="chip">
-              Zajęcia {prep.zajecia} · {tytulZajec(prep.zajecia)}
-            </li>
-            <li className="chip">{prep.grupa}</li>
-            {prep.barwienie && <li className="chip">Barwienie {prep.barwienie}</li>}
-          </ul>
+          <p className="szczegoly__rozdzial">
+            Zajęcia {rzymska(prep.zajecia)} · <em>{tytulZajec(prep.zajecia)}</em>
+          </p>
           <h1 className="szczegoly__nazwa">{prep.nazwa}</h1>
           {prep.aliasy && prep.aliasy.length > 0 && (
-            <p className="szczegoly__aliasy">Także: {prep.aliasy.join(', ')}</p>
+            <p className="szczegoly__aliasy">także: {prep.aliasy.join(', ')}</p>
           )}
+          <ul className="chipy szczegoly__chipy">
+            <li className="chip">{prep.grupa}</li>
+            {prep.barwienie && <li className="chip">barwienie {prep.barwienie}</li>}
+          </ul>
           <p className="szczegoly__stan">
             <Szkielko stan={k} blad={s.ostatniBlad} szerokosc={42} />
             <span>
@@ -90,15 +111,15 @@ function Szczegoly({ id }: { id: string }) {
           </p>
           {prep.cechy && prep.cechy.length > 0 && (
             <>
-              <h2 className="wyjasnienie__podtytul">Po czym poznać</h2>
-              <ul className="cechy">
+              <h2 className="podtytul">Po czym poznać</h2>
+              <ol className="cechy">
                 {prep.cechy.map((c) => (
                   <li key={c}>{c}</li>
                 ))}
-              </ul>
+              </ol>
             </>
           )}
-          <h2 className="wyjasnienie__podtytul">
+          <h2 className="podtytul">
             {prep.obrazy.length > 1 ? `Wersje zdjęcia (${prep.obrazy.length})` : 'Zdjęcie'}
           </h2>
           <Miniatury prep={prep} wybrany={obrazIndex} onWybor={setObrazIndex} />

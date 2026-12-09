@@ -1,4 +1,5 @@
 import {
+  type ReactNode,
   useCallback,
   useEffect,
   useRef,
@@ -20,14 +21,18 @@ type Props = {
   src: string;
   alt: string;
   /** Podpis pod zdjęciem (np. źródło); pominięty, gdy undefined. */
-  podpis?: string;
+  podpis?: ReactNode;
+  /** Linia nad oprawą tablicy, np. „Tablica III · Ryc. 4”. */
+  naglowek?: ReactNode;
+  /** Element nałożony na oprawę (np. pieczęć po odpowiedzi). */
+  nakladka?: ReactNode;
 };
 
 /**
- * Podgląd preparatu: karta 4:3, zdjęcie „contain” na tle --papier-2.
+ * Podgląd preparatu jako oprawiona tablica: podwójna ramka 4:3, zdjęcie „contain”.
  * Powiększanie kółkiem, uszczypnięciem, przyciskami i dwuklikiem; przeciąganie przesuwa.
  */
-export function Podglad({ src, alt, podpis }: Props) {
+export function Podglad({ src, alt, podpis, naglowek, nakladka }: Props) {
   const ramka = useRef<HTMLDivElement>(null);
   const [widok, setWidok] = useState<Widok>(START);
   const [ruch, setRuch] = useState(false);
@@ -142,6 +147,8 @@ export function Podglad({ src, alt, podpis }: Props) {
 
   return (
     <figure className="podglad">
+      {naglowek !== undefined && <div className="podglad__naglowek">{naglowek}</div>}
+      <div className="podglad__oprawa">
       <div
         ref={ramka}
         className={`podglad__ramka${brak ? ' podglad__ramka--pusta' : ''}${powiekszone ? ' podglad__ramka--powiekszone' : ''}${ruch ? ' podglad__ramka--ruch' : ''}`}
@@ -197,6 +204,8 @@ export function Podglad({ src, alt, podpis }: Props) {
             {Math.round(widok.s * 10) / 10}×
           </span>
         )}
+      </div>
+      {nakladka}
       </div>
       {podpis !== undefined && <figcaption className="podglad__podpis">{podpis}</figcaption>}
     </figure>

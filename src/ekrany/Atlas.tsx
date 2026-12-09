@@ -8,7 +8,8 @@ import { Szkielko } from '../komponenty/Szkielko';
 import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { normalizuj } from '../logika/odpowiedzi';
 import { kategoria, stanPreparatu } from '../logika/postep';
-import { wersji } from '../logika/tekst';
+import { odmiana, wersji } from '../logika/tekst';
+import { rzymska } from '../komponenty/rzymskie';
 import { useStan } from '../stan';
 import './Atlas.css';
 
@@ -53,9 +54,17 @@ export function Atlas() {
 
   return (
     <div className="atlas strona">
-      <header className="strona__naglowek">
-        <h1 className="strona__tytul">Atlas</h1>
-        <p className="strona__opis">Wszystkie preparaty w jednym miejscu — do spokojnego przeglądania i samodzielnej powtórki.</p>
+      <header className="tytulowa">
+        <div className="tytulowa__rzad">
+          <h1 className="tytulowa__tytul">
+            Atlas <em>preparatów</em>
+          </h1>
+          <p className="atlas__licznik" aria-hidden="true">
+            <span className="atlas__licznik-liczba">{PREPARATY.length}</span>
+            <span className="atlas__licznik-opis">{odmiana(PREPARATY.length, 'tablica', 'tablice', 'tablic')}</span>
+          </p>
+        </div>
+        <p className="tytulowa__opis">Wszystkie preparaty w jednym miejscu — do spokojnego przeglądania i samodzielnej powtórki.</p>
       </header>
 
       <div className="atlas__narzedzia">
@@ -65,7 +74,7 @@ export function Atlas() {
           <input
             type="search"
             className="pole szukajka__pole"
-            placeholder="Szukaj po nazwie…"
+            placeholder="Szukaj w indeksie…"
             value={szukaj}
             onChange={(e) => setSzukaj(e.target.value)}
             disabled={ukryj}
@@ -84,46 +93,59 @@ export function Atlas() {
       </div>
 
       <div className="filtry">
-        <ul className="chipy-filtr" aria-label="Filtr zajęć">
-          <li>
-            <button type="button" className="chip-filtr" aria-pressed={zajecia === null} onClick={() => setZajecia(null)}>
-              Wszystkie zajęcia
-            </button>
-          </li>
-          {ZAJECIA.map((z) => (
-            <li key={z.nr}>
-              <button
-                type="button"
-                className="chip-filtr"
-                aria-pressed={zajecia === z.nr}
-                onClick={() => setZajecia(zajecia === z.nr ? null : z.nr)}
-                title={z.tytul}
-              >
-                Zajęcia {z.nr}
+        <div className="filtry__wiersz">
+          <span className="filtry__etykieta" aria-hidden="true">
+            Zajęcia
+          </span>
+          <ul className="chipy-filtr" aria-label="Filtr zajęć">
+            <li>
+              <button type="button" className="chip-filtr" aria-pressed={zajecia === null} onClick={() => setZajecia(null)}>
+                wszystkie
               </button>
             </li>
-          ))}
-        </ul>
-        <ul className="chipy-filtr" aria-label="Filtr grupy tkanek">
-          <li>
-            <button type="button" className="chip-filtr" aria-pressed={grupa === null} onClick={() => setGrupa(null)}>
-              Wszystkie grupy
-            </button>
-          </li>
-          {GRUPY.map((g) => (
-            <li key={g}>
-              <button type="button" className="chip-filtr" aria-pressed={grupa === g} onClick={() => setGrupa(grupa === g ? null : g)}>
-                {g}
+            {ZAJECIA.map((z) => (
+              <li key={z.nr}>
+                <button
+                  type="button"
+                  className="chip-filtr"
+                  aria-pressed={zajecia === z.nr}
+                  onClick={() => setZajecia(zajecia === z.nr ? null : z.nr)}
+                  aria-label={`Zajęcia ${z.nr}: ${z.tytul}`}
+                >
+                  <span className="chip-filtr__nr" aria-hidden="true">
+                    {rzymska(z.nr)}.
+                  </span>{' '}
+                  {z.tytul}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="filtry__wiersz">
+          <span className="filtry__etykieta" aria-hidden="true">
+            Grupa
+          </span>
+          <ul className="chipy-filtr" aria-label="Filtr grupy tkanek">
+            <li>
+              <button type="button" className="chip-filtr" aria-pressed={grupa === null} onClick={() => setGrupa(null)}>
+                wszystkie
               </button>
             </li>
-          ))}
-        </ul>
+            {GRUPY.map((g) => (
+              <li key={g}>
+                <button type="button" className="chip-filtr" aria-pressed={grupa === g} onClick={() => setGrupa(grupa === g ? null : g)}>
+                  {g}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
 
       {ukryj && (
         <p className="atlas__info">
           <IkonaOko rozmiar={18} />
-          Nazwy są ukryte. Kliknij kartę, żeby sprawdzić, czy dobrze rozpoznajesz.
+          Nazwy są ukryte. Kliknij tablicę, żeby sprawdzić, czy dobrze rozpoznajesz.
         </p>
       )}
 
@@ -134,25 +156,34 @@ export function Atlas() {
           {widoczne.map((p) => {
             const s = stanPreparatu(postep, p.id);
             const schowana = ukryj && !odsloniete.has(p.id);
+            const tab = PREPARATY.indexOf(p) + 1;
             const tresc = (
               <>
+                <span className="karta-prep__glowa">
+                  <span className="karta-prep__tab">
+                    Tab. <em>{tab}</em>
+                  </span>
+                  <Szkielko stan={kategoria(s.poziom)} blad={s.ostatniBlad} szerokosc={33} etykieta="Stan" />
+                </span>
                 <span className="karta-prep__obraz">
                   <ZdjeciePreparatu src={adresObrazu(p.obrazy[0])} alt="" loading="lazy" maly />
                 </span>
                 <span className="karta-prep__tresc">
                   {schowana ? (
                     <span className="karta-prep__nazwa karta-prep__nazwa--ukryta">
+                      <span className="karta-prep__kreski" aria-hidden="true">
+                        — ? —
+                      </span>
                       <span className="karta-prep__odslon">Pokaż nazwę</span>
                     </span>
                   ) : (
-                    <span className="karta-prep__nazwa">{p.nazwa}</span>
+                    <span className="karta-prep__nazwa">
+                      <span className="karta-prep__nazwa-tekst">{p.nazwa}</span>
+                    </span>
                   )}
                   <span className="karta-prep__meta">
-                    <span className="pigulka" title={tytulZajec(p.zajecia)}>
-                      Zajęcia {p.zajecia}
-                    </span>
+                    <span title={tytulZajec(p.zajecia)}>zajęcia {rzymska(p.zajecia)}</span>
                     <span className="karta-prep__wersje">{wersji(p.obrazy.length)}</span>
-                    <Szkielko stan={kategoria(s.poziom)} blad={s.ostatniBlad} szerokosc={36} etykieta="Stan" />
                   </span>
                 </span>
               </>
