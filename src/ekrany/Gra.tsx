@@ -210,7 +210,7 @@ function RundaWToku({ runda }: { runda: Runda }) {
                 <span className="ryc">Ryc. {nr + 1}.</span>{' '}
                 {odpowiedziano ? (
                   <>
-                    <span className="ryc__nazwa">{sierotki(prep.nazwa)}.</span> {podpisZrodla(obraz)}.
+                    <span className="ryc__nazwa">{sierotki(prep.nazwa)}.</span> {sierotki(podpisZrodla(obraz))}.
                   </>
                 ) : (
                   <>

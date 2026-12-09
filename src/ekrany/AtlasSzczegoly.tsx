@@ -104,7 +104,7 @@ function Szczegoly({ id }: { id: string }) {
                   Ryc. {i + 1}
                   {litera}.
                 </span>{' '}
-                <span className="ryc__nazwa">{sierotki(prep.nazwa)}.</span> {podpisZrodla(obraz)}.
+                <span className="ryc__nazwa">{sierotki(prep.nazwa)}.</span> {sierotki(podpisZrodla(obraz))}.
               </>
             }
           />

@@ -1,7 +1,7 @@
 /*
  * Szkiełko — kierunek „Atlas”.
  * Drukowany atlas naukowy: kość słoniowa z ziarnem i światłem, mocne atramenty
- * (karmin, fiolet hematoksyliny, zieleń botaniczna, złoto) w kilku pewnych miejscach,
+ * (śliwkowa czerń, karmin, zieleń botaniczna, złoto) w kilku pewnych miejscach,
  * typografia jako bohater: Cormorant Garamond do tytułów, EB Garamond do tekstu.
  */
 
@@ -11,8 +11,6 @@
   --papier-jasny: #fffdf8;
   --papier-2: #f3ebdf;
   --papier-3: #e9dfd0;
-  --papier-cien: #dccfbd;
-  --roz: #f6e3df;
 
   /* Atramenty */
   --tusz: #231828;
@@ -24,15 +22,12 @@
   --karmin: #a3123f;
   --karmin-ciemny: #850d33;
   --karmin-mgla: #f6dfe3;
-  --fiolet: #3b2672;
-  --fiolet-mgla: #e9e3f1;
   --zielen: #23634a;
-  --zielen-mgla: #e0ede5;
   --zloto: #b4862c;
   --zloto-tusz: #7a560e;
   --zloto-mgla: #f5e9cf;
 
-  /* Złocenie — tylko w kilku miejscach (lupa, seria, pieczęć wyniku). */
+  /* Złocenie — tylko w trzech miejscach: obręcz lupy, medal wyniku, licznik pełnego pudełka. */
   --folia: linear-gradient(115deg, #7a5513 0%, #c99d43 22%, #f3dfa2 38%, #b88a2f 52%, #7f5a16 66%, #d9b866 84%, #8a6418 100%);
   --folia-obrecz: conic-gradient(from 210deg, #9a7226, #dcbd6e 10%, #fbf0c6 17%, #d4ad56 27%, #9b7427 40%, #c79c42 54%, #f6e6ae 65%, #d9b562 76%, #a57c2c 90%, #9a7226 100%);
 

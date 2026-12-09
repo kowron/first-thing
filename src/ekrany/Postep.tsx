@@ -25,7 +25,7 @@ export function Postep() {
 
   const glowne = [
     { etykieta: 'Opanowane', wartosc: st.opanowane, stan: 'opanowany' as const },
-    { etykieta: 'W nauce', wartosc: st.wNauce, stan: 'nauka' as const },
+    { etykieta: 'W\u00a0nauce', wartosc: st.wNauce, stan: 'nauka' as const },
     { etykieta: 'Nowe', wartosc: st.nowe, stan: 'nowy' as const },
   ];
 
@@ -194,7 +194,7 @@ export function Postep() {
           <p className="zerowanie__opis" aria-live="polite">
             {wyzerowano
               ? 'Postęp został wyzerowany.'
-              : 'Wyzerowanie usuwa poziomy opanowania, statystyki i historię pomyłek.'}
+              : 'Wyzerowanie usuwa poziomy opanowania, statystyki i\u00a0historię pomyłek.'}
           </p>
         </div>
         <button type="button" className="przycisk przycisk--drugi" onClick={() => setPotwierdz(true)}>
