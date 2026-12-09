@@ -150,7 +150,7 @@ function RundaWToku({ runda }: { runda: Runda }) {
   const wszystkich = runda.pytania.length;
 
   return (
-    <div className="gra">
+    <div className={`gra gra--${runda.tryb}`}>
       <header className="gra-pasek">
         <div className="gra-pasek__wnetrze">
           <button type="button" className="gra-pasek__wyjscie" onClick={() => setWyjscie(true)} aria-label="Zakończ rundę">
@@ -190,11 +190,12 @@ function RundaWToku({ runda }: { runda: Runda }) {
         </div>
       </header>
 
-      <div className="gra__uklad" key={nr}>
+      <div className={`gra__uklad${odpowiedziano ? ' gra__uklad--po' : ''}`} key={nr}>
         <div className="gra__zdjecie">
           <Podglad
             src={adresObrazu(obraz)}
             alt={odpowiedziano ? `${prep.nazwa} — ${podpisZrodla(obraz)}` : 'Zdjęcie preparatu do rozpoznania'}
+            bibulka={`Tablica ${rzymska(nr + 1)}`}
             naglowek={
               <>
                 <span className="tablica">
@@ -211,7 +212,10 @@ function RundaWToku({ runda }: { runda: Runda }) {
                     <span className="ryc__nazwa">{prep.nazwa}.</span> {podpisZrodla(obraz)}.
                   </>
                 ) : (
-                  'Preparat do rozpoznania. Źródło zdjęcia pojawi się po odpowiedzi.'
+                  <>
+                    Preparat do rozpoznania.
+                    <span className="gra__dopisek"> Źródło zdjęcia pojawi się po odpowiedzi.</span>
+                  </>
                 )}
               </>
             }
@@ -225,6 +229,8 @@ function RundaWToku({ runda }: { runda: Runda }) {
           />
         </div>
 
+        <span className="gra__grzbiet" aria-hidden="true" />
+
         <section className="gra__pytanie" aria-labelledby="pytanie-tytul">
           <p className="gra__etykieta">
             <span>Pytanie {nr + 1}</span>
@@ -235,7 +241,9 @@ function RundaWToku({ runda }: { runda: Runda }) {
 
           {runda.tryb === 'wybor' ? (
             <>
-              <p className="gra__podpowiedz">Wybierz odpowiedź albo naciśnij klawisz 1–4.</p>
+              <p className="gra__podpowiedz">
+                Wybierz odpowiedź albo naciśnij klawisz <span className="liczby">1–4</span>.
+              </p>
               <ol className="odpowiedzi">
                 {pytanie.opcje.map((id, i) => {
                   const p = znajdz(id)!;
@@ -260,13 +268,14 @@ function RundaWToku({ runda }: { runda: Runda }) {
                         <span className="odpowiedz__tekst">
                           <span className="odpowiedz__nazwa">{p.nazwa}</span>
                         </span>
+                        <span className="odpowiedz__kropki" aria-hidden="true" />
                         <span className="odpowiedz__koniec" aria-hidden="true">
                           {stan === 'dobra' ? (
                             <IkonaPtaszek rozmiar={24} strokeWidth={2.2} />
                           ) : stan === 'zla' ? (
                             <IkonaZamknij rozmiar={20} strokeWidth={2.2} />
                           ) : (
-                            <kbd>{i + 1}</kbd>
+                            <span className="odpowiedz__klawisz">{i + 1}</span>
                           )}
                         </span>
                         {stan === 'dobra' && <span className="ukryte"> — poprawna odpowiedź</span>}
@@ -364,9 +373,7 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
 
   return (
     <section ref={ref} className={`wyjasnienie wyjasnienie--${odp.poprawna ? 'dobrze' : 'zle'}`} aria-live="polite" aria-labelledby="wyjasnienie-nazwa">
-      <p className="wyjasnienie__glowa">
-        <span>Objaśnienie do ryc. {nr + 1}</span>
-      </p>
+      <p className="wyjasnienie__glowa">Objaśnienie do ryc. {nr + 1}</p>
       <p className="wyjasnienie__werdykt">
         <span className="wyjasnienie__ikona" aria-hidden="true">
           {odp.poprawna ? <IkonaPtaszek rozmiar={16} strokeWidth={2.4} /> : <IkonaZamknij rozmiar={14} strokeWidth={2.4} />}
@@ -397,10 +404,10 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
         </>
       )}
       {prep.obrazy.length > 1 && (
-        <>
-          <h3 className="podtytul">Inne wersje</h3>
+        <div className="wyjasnienie__ryciny">
+          <h3 className="wyjasnienie__ryciny-tytul">Inne ryciny</h3>
           <Miniatury prep={prep} wybrany={obrazIndex} onWybor={onObraz} />
-        </>
+        </div>
       )}
       <div className="wyjasnienie__dol">
         <button ref={dalejRef} type="button" className="przycisk przycisk--glowny przycisk--szeroki przycisk--duzy" onClick={onDalej}>

@@ -1,17 +1,17 @@
-/* ===== Gra: tablica i pytanie ======================================= */
+/* ===== Gra: rozłożona książka — tablica po lewej, pytanie po prawej ===== */
 
 .gra {
   overflow-x: clip;
 }
 
-/* Żywa pagina rundy. */
+/* Żywa pagina rundy: wyjście, podziałka pytań, numer strony. */
 .gra-pasek {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(251, 247, 240, 0.9);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  background: rgba(250, 245, 236, 0.86);
+  -webkit-backdrop-filter: blur(12px) saturate(1.05);
+  backdrop-filter: blur(12px) saturate(1.05);
 }
 
 .gra-pasek__wnetrze {
@@ -22,16 +22,7 @@
   height: 72px;
   display: flex;
   align-items: center;
-  gap: 28px;
-}
-
-.gra-pasek__wnetrze::before {
-  content: '';
-  position: absolute;
-  left: var(--margines);
-  right: var(--margines);
-  bottom: 0;
-  border-bottom: 1px solid var(--tusz);
+  gap: 32px;
 }
 
 .gra-pasek__wnetrze::after {
@@ -39,206 +30,274 @@
   position: absolute;
   left: var(--margines);
   right: var(--margines);
-  bottom: -4px;
-  border-bottom: 1px solid var(--linia);
+  bottom: 0;
+  height: 4px;
+  border-top: 1.25px solid var(--tusz);
+  border-bottom: 0.75px solid var(--linia-mocna);
+  transform: translateY(4px);
 }
 
 .gra-pasek__wyjscie {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   min-height: 44px;
-  padding: 0 2px;
+  padding: 0 4px 0 0;
   border: 0;
   background: none;
   color: var(--tusz-2);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
+  font-family: var(--tekst);
+  font-size: 13px;
+  font-weight: 560;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
+  transition: color var(--ruch);
+}
+
+.gra-pasek__wyjscie svg {
+  transition: transform var(--ruch-wolny) var(--krzywa);
 }
 
 .gra-pasek__wyjscie:hover {
   color: var(--karmin);
 }
 
+.gra-pasek__wyjscie:hover svg {
+  transform: rotate(90deg);
+}
+
+/* Podziałka: jedna kreska na tablicę; bieżąca jest gruba, oceniona — w kolorze werdyktu. */
 .folio {
   flex: 1;
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
   min-width: 0;
+  height: 20px;
 }
 
 .folio__kreska {
   flex: 1 1 0;
-  max-width: 44px;
+  max-width: 48px;
   min-width: 2px;
-  height: 1px;
+  height: 1.5px;
+  border-radius: 1px;
   background: var(--linia-mocna);
-  transition: background-color var(--ruch), height var(--ruch) var(--krzywa);
+  transition:
+    background-color 400ms var(--krzywa),
+    height 400ms var(--krzywa);
 }
 
 .folio__kreska--biezace {
-  height: 5px;
+  height: 6px;
   background: var(--tusz);
 }
 
 .folio__kreska--dobrze {
-  height: 3px;
+  height: 4px;
   background: var(--zielen);
 }
 
 .folio__kreska--zle {
-  height: 3px;
+  height: 4px;
   background: var(--karmin);
 }
 
 .gra-pasek__licznik {
   display: flex;
   align-items: baseline;
-  gap: 6px;
+  gap: 7px;
   font-family: var(--szeryf);
   white-space: nowrap;
 }
 
 .gra-pasek__nr {
-  font-size: 36px;
+  font-size: 40px;
   font-style: italic;
   font-weight: 500;
   line-height: 1;
   color: var(--karmin);
   font-variant-numeric: lining-nums;
+  letter-spacing: -0.02em;
 }
 
 .gra-pasek__z {
-  font-size: 19px;
+  font-size: 20px;
   font-style: italic;
   color: var(--tusz-2);
+  font-variant-numeric: lining-nums;
 }
 
+/* Seria trafień: złocony znak i kapitaliki — pojawia się od trzech z rzędu. */
 .seria {
   display: none;
   align-items: center;
-  gap: 6px;
-  font-family: var(--mono);
-  font-size: 13px;
+  gap: 8px;
+  padding: 6px 12px 6px 8px;
+  border-radius: 20px;
+  background: var(--zloto-mgla);
+  box-shadow: inset 0 0 0 1px rgba(180, 134, 44, 0.45);
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   color: var(--zloto-tusz);
+  white-space: nowrap;
+}
+
+.seria .liczby {
+  font-family: var(--szeryf);
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
 }
 
 .seria--widoczna {
   display: inline-flex;
-  animation: znak-odbicie 420ms var(--krzywa-pieczec);
+  animation: znak-odbicie 520ms var(--krzywa-pieczec);
 }
 
 .seria__ikona {
   color: var(--zloto);
 }
 
-/* ===== Układ ======================================================== */
+/* ===== Układ rozkładówki ============================================== */
 
 .gra__uklad {
   max-width: calc(var(--szerokosc) + 2 * var(--margines));
   margin: 0 auto;
-  padding: 44px var(--margines) 0;
+  padding: 40px var(--margines) 0;
   display: grid;
-  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
-  gap: 72px;
+  grid-template-columns: minmax(0, 1.42fr) 96px minmax(0, 1fr);
   align-items: start;
-  animation: kartka-wejscie 560ms var(--krzywa) both;
+  animation: kartka-wejscie 780ms var(--krzywa-strony) backwards;
 }
 
 .gra__zdjecie {
   position: sticky;
-  top: 100px;
+  top: 104px;
+  grid-column: 1;
+  grid-row: 1;
 }
 
-/* Nagłówek tablicy. */
+/* Grzbiet: płytka dolina między stronami z jasnym brzegiem kartki. */
+.gra__grzbiet {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: stretch;
+  min-height: 560px;
+  margin: -12px 0 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(110, 76, 60, 0) 0%,
+      rgba(110, 76, 60, 0.035) 30%,
+      rgba(110, 76, 60, 0.1) 48%,
+      rgba(110, 76, 60, 0.16) 49.6%,
+      rgba(255, 253, 248, 0.95) 50.2%,
+      rgba(110, 76, 60, 0.07) 51.5%,
+      rgba(110, 76, 60, 0.03) 66%,
+      rgba(110, 76, 60, 0) 100%
+    );
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 78%, transparent 100%);
+  pointer-events: none;
+}
+
+.gra__pytanie {
+  grid-column: 3;
+  grid-row: 1;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+/* Nagłówek tablicy nad kartonem. */
 .tablica {
   font-family: var(--szeryf);
-  font-size: 24px;
+  font-size: 26px;
   font-weight: 500;
-  letter-spacing: 0.01em;
+  line-height: 1;
   color: var(--tusz);
 }
 
 .tablica em {
   font-style: italic;
+  font-weight: 600;
   color: var(--karmin);
 }
 
 .tablica__meta {
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.04em;
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
   color: var(--tusz-3);
 }
 
-.ryc {
-  font-family: var(--mono);
-  font-style: normal;
-  font-size: 12.5px;
-  letter-spacing: 0.04em;
-  color: var(--karmin);
-}
-
 .ryc__nazwa {
+  font-style: normal;
+  font-family: var(--szeryf);
+  font-weight: 600;
+  font-size: 1.12em;
   color: var(--tusz);
 }
 
-/* Pieczęć odbita na rogu oprawy. */
+/* Pieczęć odbita na rogu kartonu. */
 .gra__pieczec {
   position: absolute;
-  top: 34px;
-  right: -58px;
-  width: 172px;
+  top: 22px;
+  right: -64px;
   z-index: 4;
+  width: 176px;
   pointer-events: none;
   mix-blend-mode: multiply;
-  opacity: 0.92;
+  opacity: 0.9;
   transform: rotate(-14deg);
-  animation: pieczec-odbicie 560ms var(--krzywa-pieczec) both 80ms;
+  animation: pieczec-odbicie 620ms var(--krzywa-pieczec) both 60ms;
 }
 
 @keyframes pieczec-odbicie {
   0% {
     opacity: 0;
-    transform: rotate(-4deg) scale(1.7);
+    transform: rotate(-2deg) scale(1.9);
+    filter: blur(2px);
   }
   55% {
-    opacity: 0.95;
+    opacity: 0.96;
+    filter: blur(0);
   }
   100% {
-    opacity: 0.92;
+    opacity: 0.9;
     transform: rotate(-14deg) scale(1);
   }
 }
 
-/* Tablica lekko „przysiada” pod pieczęcią. */
-.gra__zdjecie:has(.gra__pieczec) .podglad__oprawa {
-  animation: docisk 420ms var(--krzywa) 260ms;
+/* Karton lekko „przysiada” pod uderzeniem pieczątki. */
+.gra__zdjecie:has(.gra__pieczec) .podglad__karton {
+  animation: docisk 440ms var(--krzywa) 230ms;
 }
 
 @keyframes docisk {
-  40% {
-    transform: translateY(2px) scale(0.997);
+  35% {
+    transform: translateY(2px) scale(0.996);
+    box-shadow: var(--cien-kartka);
   }
 }
 
-/* ===== Pytanie ====================================================== */
-
-.gra__pytanie {
-  padding-top: 4px;
-  min-width: 0;
-}
+/* ===== Strona pytania ================================================= */
 
 .gra__etykieta {
   display: flex;
   align-items: center;
-  gap: 14px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
+  gap: 16px;
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--tusz-2);
 }
@@ -246,54 +305,73 @@
 .gra__etykieta::after {
   content: '';
   flex: 1;
-  border-top: 1px solid var(--linia);
+  border-top: 0.75px solid var(--linia-mocna);
 }
 
 .gra__tytul {
-  margin-top: 18px;
+  margin-top: 16px;
   font-family: var(--szeryf);
   font-weight: 500;
-  font-size: clamp(46px, 5.2vw, 76px);
+  font-size: clamp(48px, 5vw, 72px);
   line-height: 0.92;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.026em;
+  transition: font-size 460ms var(--krzywa);
 }
 
 .gra__tytul em {
   display: block;
+  padding-left: 0.62em;
   font-style: italic;
   font-weight: 400;
   color: var(--karmin);
-  padding-left: 0.6em;
+}
+
+.gra__uklad--po .gra__tytul {
+  font-size: clamp(34px, 3.1vw, 44px);
 }
 
 .gra__podpowiedz {
   margin-top: 18px;
-  font-family: var(--szeryf);
+  font-family: var(--tekst);
   font-style: italic;
   font-size: 18px;
   color: var(--tusz-2);
 }
 
-/* ===== Odpowiedzi jak hasła indeksu ================================= */
+.gra__uklad--po .gra__podpowiedz {
+  display: none;
+}
+
+/* ===== Odpowiedzi jak hasła spisu: litera, nazwa, kropki, numer klawisza ===== */
 
 .odpowiedzi {
-  margin-top: 26px;
-  border-top: 1px solid var(--tusz);
+  position: relative;
+  margin-top: 24px;
+  border-top: 1.25px solid var(--tusz);
+}
+
+.odpowiedzi::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 3px;
+  border-top: 0.75px solid var(--linia-mocna);
 }
 
 .odpowiedzi li {
-  border-bottom: 1px solid var(--linia-mocna);
-  animation: wiersz-wejscie 520ms var(--krzywa) both;
+  border-bottom: 0.75px solid var(--linia-mocna);
+  animation: wiersz-wejscie 620ms var(--krzywa) backwards 260ms;
 }
 
 .odpowiedzi li:nth-child(2) {
-  animation-delay: 60ms;
+  animation-delay: 330ms;
 }
 .odpowiedzi li:nth-child(3) {
-  animation-delay: 120ms;
+  animation-delay: 400ms;
 }
 .odpowiedzi li:nth-child(4) {
-  animation-delay: 180ms;
+  animation-delay: 470ms;
 }
 
 @keyframes wiersz-wejscie {
@@ -305,31 +383,36 @@
 
 .odpowiedz {
   position: relative;
-  display: grid;
-  grid-template-columns: 34px minmax(0, 1fr) 36px;
-  align-items: center;
-  gap: 10px;
+  display: flex;
+  align-items: last baseline;
+  gap: 0 12px;
   width: 100%;
   min-height: 72px;
-  padding: 14px 4px 14px 0;
+  padding: 19px 2px 17px 0;
   border: 0;
   background: none;
   text-align: left;
   color: var(--tusz);
   isolation: isolate;
-  transition: opacity 400ms var(--krzywa);
+  transition:
+    opacity 500ms var(--krzywa),
+    padding 400ms var(--krzywa),
+    min-height 400ms var(--krzywa);
 }
 
+/* Różowe światło przesuwa się od lewej, jak przy rozdziałach spisu. */
 .odpowiedz::before {
   content: '';
   position: absolute;
-  inset: 0 -12px;
+  inset: 0 -14px;
   z-index: -1;
-  background: linear-gradient(90deg, var(--roz), rgba(248, 231, 226, 0));
+  background: linear-gradient(90deg, rgba(246, 223, 227, 0.8), rgba(246, 223, 227, 0) 88%);
   opacity: 0;
-  transform: scaleX(0.6);
+  transform: scaleX(0.5);
   transform-origin: 0 50%;
-  transition: opacity 300ms, transform 600ms var(--krzywa);
+  transition:
+    opacity 320ms var(--krzywa),
+    transform 640ms var(--krzywa);
 }
 
 .odpowiedz:hover:not(:disabled)::before {
@@ -337,18 +420,30 @@
   transform: scaleX(1);
 }
 
+.odpowiedz:active:not(:disabled)::before {
+  background: linear-gradient(90deg, rgba(240, 205, 212, 0.95), rgba(246, 223, 227, 0) 88%);
+}
+
 .odpowiedz:disabled {
   cursor: default;
 }
 
+.gra__uklad--po .odpowiedz {
+  min-height: 60px;
+  padding: 13px 2px 12px 0;
+}
+
 .odpowiedz__litera {
+  flex: none;
+  align-self: flex-start;
+  width: 28px;
   font-family: var(--szeryf);
   font-style: italic;
-  font-size: 28px;
+  font-size: 27px;
   font-weight: 500;
-  line-height: 1;
+  line-height: 1.12;
   color: var(--karmin);
-  transition: transform 400ms var(--krzywa);
+  transition: transform 420ms var(--krzywa);
 }
 
 .odpowiedz:hover:not(:disabled) .odpowiedz__litera {
@@ -356,11 +451,14 @@
 }
 
 .odpowiedz__tekst {
+  flex: 0 1 auto;
+  min-width: 0;
   font-family: var(--szeryf);
   font-size: 27px;
   font-weight: 500;
   line-height: 1.12;
-  letter-spacing: -0.005em;
+  letter-spacing: -0.004em;
+  text-wrap: pretty;
 }
 
 /* Kreska atramentu pod nazwą — rysuje się przy najechaniu i po trafieniu. */
@@ -371,21 +469,57 @@
   background-position: 0 100%;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
-  transition: background-size 520ms var(--krzywa);
+  transition: background-size 560ms var(--krzywa);
 }
 
 .odpowiedz:hover:not(:disabled) .odpowiedz__nazwa {
   background-size: 100% 1.5px;
 }
 
-.odpowiedz__koniec {
-  display: inline-flex;
-  justify-content: flex-end;
-  color: var(--tusz-3);
+.odpowiedz__kropki {
+  flex: 1 1 28px;
+  min-width: 28px;
+  height: 4px;
+  margin-bottom: 1px;
+  background-image: radial-gradient(circle, var(--tusz-3) 0.95px, transparent 1.35px);
+  background-size: 9px 4px;
+  background-position: 0 100%;
+  background-repeat: repeat-x;
+  opacity: 0.75;
+  transition: opacity var(--ruch);
 }
 
-.odpowiedz__koniec kbd {
-  opacity: 0.8;
+.odpowiedz:hover:not(:disabled) .odpowiedz__kropki {
+  opacity: 1;
+}
+
+.odpowiedz__koniec {
+  flex: none;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  min-width: 24px;
+  color: var(--tusz-2);
+}
+
+.odpowiedz__koniec svg {
+  align-self: center;
+}
+
+/* Numer klawisza złożony jak numer strony w spisie. */
+.odpowiedz__klawisz {
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1;
+  font-variant-numeric: oldstyle-nums;
+  color: var(--tusz-2);
+  transition: color var(--ruch);
+}
+
+.odpowiedz:hover:not(:disabled) .odpowiedz__klawisz {
+  color: var(--karmin);
 }
 
 .odpowiedz--dobra {
@@ -399,16 +533,28 @@
 
 .odpowiedz--dobra .odpowiedz__tekst {
   font-style: italic;
+  font-weight: 600;
 }
 
 .odpowiedz--dobra .odpowiedz__nazwa {
   background-size: 100% 2px;
-  animation: kreska-rysuj 700ms var(--krzywa) both 120ms;
+  animation: kreska-rysuj 760ms var(--krzywa) both 140ms;
+}
+
+.odpowiedz--dobra .odpowiedz__kropki {
+  background-image: radial-gradient(circle, var(--zielen) 1.05px, transparent 1.45px);
+  opacity: 1;
+}
+
+.odpowiedz--dobra::before {
+  opacity: 1;
+  transform: none;
+  background: linear-gradient(90deg, rgba(224, 237, 229, 0.95), rgba(224, 237, 229, 0) 90%);
 }
 
 .odpowiedz--dobra .odpowiedz__koniec svg,
 .odpowiedz--zla .odpowiedz__koniec svg {
-  animation: znak-odbicie 460ms var(--krzywa-pieczec) both 200ms;
+  animation: znak-odbicie 480ms var(--krzywa-pieczec) both 220ms;
 }
 
 .odpowiedz--zla {
@@ -420,11 +566,15 @@
   color: var(--karmin);
 }
 
-/* Przekreślenie atramentem. */
+/* Przekreślenie atramentem — od lewej do prawej, jak pióro. */
 .odpowiedz--zla .odpowiedz__nazwa {
   background-size: 100% 2px;
-  background-position: 0 58%;
-  animation: kreska-rysuj 560ms var(--krzywa) both 60ms;
+  background-position: 0 60%;
+  animation: kreska-rysuj 600ms var(--krzywa) both 60ms;
+}
+
+.odpowiedz--zla .odpowiedz__kropki {
+  opacity: 0.35;
 }
 
 @keyframes kreska-rysuj {
@@ -434,17 +584,17 @@
 }
 
 .odpowiedz--wyblakla {
-  opacity: 0.42;
+  opacity: 0.4;
 }
 
 @keyframes znak-odbicie {
   from {
-    transform: scale(1.6);
+    transform: scale(1.7);
     opacity: 0;
   }
 }
 
-/* ===== Wpisywanie =================================================== */
+/* ===== Wpisywanie ===================================================== */
 
 .wpisz {
   margin-top: 30px;
@@ -452,61 +602,80 @@
 
 .wpisz__etykieta {
   display: block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
+  font-family: var(--tekst);
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--tusz-2);
+}
+
+.wpisz .pole {
+  font-size: 34px;
+  padding-top: 6px;
 }
 
 .wpisz__przyciski {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px 24px;
-  margin-top: 22px;
+  gap: 12px 26px;
+  margin-top: 24px;
 }
 
 .wpisz__podpowiedz {
   margin-top: 14px;
-  font-family: var(--szeryf);
+  font-family: var(--tekst);
   font-style: italic;
   font-size: 17px;
   color: var(--tusz-2);
 }
 
-/* ===== Objaśnienie ================================================== */
+.gra__uklad--po .wpisz__podpowiedz {
+  display: none;
+}
+
+/* ===== Objaśnienie ==================================================== */
 
 .wyjasnienie {
-  margin-top: 40px;
-  padding-top: 20px;
-  border-top: 1px solid var(--tusz);
-  animation: wyjasnienie-wejscie 640ms var(--krzywa) both;
-  scroll-margin-top: 100px;
+  margin-top: 30px;
+  animation: wyjasnienie-wejscie 700ms var(--krzywa) backwards 120ms;
+  scroll-margin-top: 104px;
 }
 
 @keyframes wyjasnienie-wejscie {
   from {
     opacity: 0;
-    transform: translateY(18px);
+    transform: translateY(16px);
   }
 }
 
 .wyjasnienie__glowa {
-  font-family: var(--mono);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--tekst);
   font-size: 12px;
-  letter-spacing: 0.04em;
+  font-weight: 560;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
   color: var(--tusz-3);
+}
+
+.wyjasnienie__glowa::after {
+  content: '';
+  flex: 1;
+  border-top: 0.75px solid var(--linia-mocna);
 }
 
 .wyjasnienie__werdykt {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-top: 16px;
+  margin-top: 14px;
   font-family: var(--szeryf);
   font-style: italic;
-  font-size: 26px;
+  font-size: 27px;
   font-weight: 500;
   line-height: 1.15;
 }
@@ -524,32 +693,74 @@
   align-items: center;
   justify-content: center;
   flex: none;
-  width: 28px;
-  height: 28px;
-  border: 1.5px solid currentColor;
+  width: 30px;
+  height: 30px;
+  border: 1.25px solid currentColor;
   border-radius: 50%;
+  animation: znak-odbicie 480ms var(--krzywa-pieczec) both 260ms;
 }
 
 .wyjasnienie__twoja {
   margin-top: 6px;
+  font-size: 17px;
   color: var(--tusz-2);
-  font-size: 15px;
 }
 
 .wyjasnienie__nazwa {
-  margin: 14px 0 12px;
+  margin: 10px 0 8px;
   font-family: var(--szeryf);
-  font-weight: 500;
-  font-size: clamp(34px, 3.4vw, 46px);
-  line-height: 1;
-  letter-spacing: -0.015em;
+  font-weight: 600;
+  font-size: clamp(32px, 3vw, 40px);
+  line-height: 1.02;
+  letter-spacing: -0.014em;
+  text-wrap: balance;
+}
+
+.wyjasnienie .cechy {
+  margin-top: 4px;
+}
+
+.wyjasnienie .podtytul {
+  margin: 22px 0 12px;
+}
+
+/* Inne ryciny: etykieta i miniatury w jednym wierszu. */
+.wyjasnienie__ryciny {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 20px;
+}
+
+.wyjasnienie__ryciny-tytul {
+  font-family: var(--tekst);
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--tusz-2);
+}
+
+.wyjasnienie__ryciny .miniatury {
+  gap: 12px;
+}
+
+.wyjasnienie__ryciny .miniatura {
+  width: 88px;
+  padding: 4px 4px 0;
+}
+
+.wyjasnienie__ryciny .miniatura__litera {
+  padding: 3px 0 4px;
+  font-size: 16px;
 }
 
 .wyjasnienie__dol {
   display: flex;
   align-items: center;
-  gap: 18px;
-  margin-top: 32px;
+  gap: 20px;
+  margin-top: 24px;
 }
 
 .wyjasnienie__dol .przycisk {
@@ -557,100 +768,164 @@
 }
 
 .wyjasnienie__klawisz {
-  font-family: var(--szeryf);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--tekst);
   font-style: italic;
   font-size: 17px;
-  color: var(--tusz-3);
+  color: var(--tusz-2);
   white-space: nowrap;
 }
 
-/* ===== Szczegóły atlasu korzystają z tych samych klas =============== */
+/* ===== Węższe ekrany ================================================== */
 
 @media (max-width: 1099px) {
   .gra__uklad {
-    gap: 48px;
+    grid-template-columns: minmax(0, 1.3fr) 64px minmax(0, 1fr);
+  }
+  .gra__pieczec {
+    right: -40px;
+    width: 150px;
   }
 }
 
 @media (max-width: 899px) {
   .gra__uklad {
     grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
-    padding-top: 24px;
+    row-gap: 36px;
+    padding-top: 28px;
   }
   .gra__zdjecie {
     position: relative;
     top: auto;
   }
+  .gra__grzbiet {
+    display: none;
+  }
+  .gra__pytanie {
+    grid-column: 1;
+    grid-row: 2;
+  }
   .gra__pieczec {
-    width: 128px;
-    top: 20px;
-    right: -6px;
+    width: 132px;
+    top: 14px;
+    right: -10px;
   }
 }
 
 @media (max-width: 719px) {
+  .gra-pasek {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--papier);
+  }
   .gra-pasek__wnetrze {
-    height: 60px;
-    gap: 16px;
+    height: 58px;
+    gap: 14px;
+  }
+  .gra-pasek__wyjscie {
+    width: 44px;
+    justify-content: center;
+    padding: 0;
   }
   .gra-pasek__wyjscie span {
     display: none;
   }
+  .folio {
+    gap: 3px;
+  }
+  .folio__kreska--biezace {
+    height: 5px;
+  }
   .gra-pasek__nr {
-    font-size: 30px;
+    font-size: 32px;
   }
   .gra-pasek__z {
-    font-size: 16px;
+    font-size: 17px;
+  }
+  .seria {
+    padding: 4px 9px 4px 6px;
   }
   .seria__opis {
     display: none;
   }
   .gra__uklad {
-    padding-top: 18px;
-    gap: 28px;
+    padding-top: 14px;
+    row-gap: 18px;
   }
-  .podglad__oprawa {
-    padding: 7px;
+  /* Na telefonie tablica bez nagłówka: numer jest w żywej paginie. */
+  .gra .podglad__naglowek {
+    display: none;
   }
-  .podglad__naglowek {
-    margin-bottom: 10px;
-    padding-bottom: 8px;
-  }
-  .tablica {
-    font-size: 21px;
+  .gra__dopisek {
+    display: none;
   }
   .gra__pieczec {
-    width: 100px;
-    top: 10px;
-    right: -2px;
+    width: 104px;
+    top: 4px;
+    right: -6px;
   }
-  .gra__tytul {
-    font-size: 46px;
-    margin-top: 12px;
+  .gra__etykieta {
+    display: none;
+  }
+  .gra__tytul,
+  .gra__uklad--po .gra__tytul {
+    margin-top: 0;
+    font-size: 36px;
+    line-height: 1;
+  }
+  .gra__tytul em {
+    display: inline;
+    padding-left: 0;
   }
   .gra__podpowiedz {
     display: none;
   }
   .odpowiedzi {
-    margin-top: 18px;
+    margin-top: 14px;
   }
-  .odpowiedz {
-    min-height: 60px;
-    grid-template-columns: 26px minmax(0, 1fr) 28px;
-    padding: 12px 0;
+  .odpowiedz,
+  .gra__uklad--po .odpowiedz {
+    min-height: 58px;
+    padding: 14px 0 13px;
+    gap: 0 10px;
   }
-  .odpowiedz__tekst {
-    font-size: 23px;
+  .odpowiedz::before {
+    inset: 0 calc(-1 * var(--margines));
   }
   .odpowiedz__litera {
-    font-size: 24px;
+    width: 22px;
+    font-size: 22px;
   }
-  .odpowiedz__koniec kbd {
+  .odpowiedz__tekst {
+    flex: 1 1 auto;
+    font-size: 22px;
+  }
+  .odpowiedz__kropki,
+  .odpowiedz__klawisz {
     display: none;
   }
-  .pole {
-    font-size: 26px;
+  .wpisz {
+    margin-top: 18px;
+  }
+  .wpisz .pole {
+    font-size: 27px;
+  }
+  .wpisz__przyciski .przycisk {
+    flex: 1;
+  }
+  .wyjasnienie {
+    margin-top: 24px;
+  }
+  .wyjasnienie__werdykt {
+    font-size: 24px;
+  }
+  .wyjasnienie__nazwa {
+    font-size: 32px;
+  }
+  .wyjasnienie__ryciny .miniatura {
+    width: 84px;
   }
   .wyjasnienie__klawisz {
     display: none;

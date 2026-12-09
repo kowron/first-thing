@@ -238,7 +238,11 @@ export function Podglad({ src, alt, podpis, naglowek, nakladka, bibulka }: Props
           </div>
         )}
         {nakladka}
-        {podpis !== undefined && <figcaption className="podglad__podpis">{podpis}</figcaption>}
+        {podpis !== undefined && (
+          <figcaption className="podglad__podpis">
+            <span className="podglad__podpis-tekst">{podpis}</span>
+          </figcaption>
+        )}
       </figure>
     </div>
   );

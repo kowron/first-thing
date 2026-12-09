@@ -441,7 +441,8 @@
   position: relative;
   aspect-ratio: var(--proporcja, 4 / 3);
   overflow: hidden;
-  background: #eee3d6;
+  /* Białe jak szkiełko: zdjęcia z jasnym tłem zlewają się z oknem bez widocznych pasów. */
+  background: #fdfcf9;
   box-shadow: inset 0 1px 3px rgba(60, 35, 30, 0.35);
   cursor: grab;
   touch-action: none;
@@ -552,8 +553,9 @@
   color: var(--tusz-2);
 }
 
-.podglad__podpis > span {
+.podglad__podpis-tekst {
   display: block;
+  text-wrap: pretty;
 }
 
 .podglad__podpis .ryc {
@@ -641,17 +643,26 @@
   font-weight: 500;
 }
 
+/* Telefon: podpis pełną szerokością pod zdjęciem, sterowanie w osobnym wierszu. */
 @media (max-width: 719px) {
   .podglad__karton {
-    column-gap: 10px;
+    --pole-kartonu: 12px;
+    grid-template-columns: minmax(0, 1fr);
   }
   .podglad__podpis {
-    min-height: 54px;
-    padding: 8px 0 10px;
+    grid-column: 1;
+    grid-row: 2;
+    min-height: 0;
+    padding: 10px 0 0;
     font-size: 15.5px;
+    line-height: 1.35;
   }
   .podglad__sterowanie {
-    padding: 6px 0 8px;
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: end;
+    margin-right: -8px;
+    padding: 2px 0 4px;
   }
   .podglad__skala {
     min-width: 40px;

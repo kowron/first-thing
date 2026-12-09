@@ -6,7 +6,8 @@ import type { Preparat } from './typy';
  * Dane pochodzą z książki „Przewodnik do ćwiczeń z histologii. Semestr I”
  * (M. Brzozowa-Zasada, M. Michalski, Ł. Mielańczyk, A. Piecuch; Śląski Uniwersytet
  * Medyczny w Katowicach, licencja CC BY 4.0). Zajęcia to „Ćwiczenia” z tej książki,
- * a wpis to jedna rycina z preparatem (Ryc. 1–34). Nazwy, numery zajęć i grupy
+ * a wpis to jedna rycina z preparatem (Ryc. 1–34; wyjątek: Ryc. 21 i 32, oba „Rdzeń
+ * kręgowy”, są jednym wpisem). Nazwy, numery zajęć i grupy
  * są przepisane z książki; opis zdjęcia to numer ryciny i numer strony książki.
  * Zdjęcia leżą w public/preparaty/<id>/ (ten katalog nie trafia do repozytorium).
  *
@@ -78,8 +79,10 @@ export const PREPARATY: Preparat[] = [
   },
   {
     id: 'nablonek-wielowarstwowy-szescienny',
-    nazwa: 'Nabłonek wielowarstwowy sześcienny',
-    aliasy: ['nabłonek przejściowy'], // w podpisie: „(nabłonek przejściowy)”
+    // Podpis ryciny: „Nabłonek wielowarstwowy sześcienny (nabłonek przejściowy)”;
+    // w liście preparatów ćwiczenia i w opisach na zdjęciach: „Nabłonek przejściowy”.
+    nazwa: 'Nabłonek wielowarstwowy sześcienny (nabłonek przejściowy)',
+    aliasy: ['Nabłonek wielowarstwowy sześcienny', 'Nabłonek przejściowy'],
     zajecia: 1,
     grupa: GRUPA_NABLONKOWA,
     obrazy: [
@@ -275,6 +278,11 @@ export const PREPARATY: Preparat[] = [
       { plik: 'rdzen-kregowy/1.jpg', zrodlo: 'zabrze', opis: 'Ryc. 21a, s. 115' },
       { plik: 'rdzen-kregowy/2.jpg', zrodlo: 'zabrze', opis: 'Ryc. 21b, s. 116' },
       { plik: 'rdzen-kregowy/3.jpg', zrodlo: 'zabrze', opis: 'Ryc. 21c, s. 117' },
+      // Ten sam preparat wraca w Ćwiczeniu 8 jako Ryc. 32 „Rdzeń kręgowy” — książka
+      // nie odróżnia ich nazwą, więc to jeden wpis (zajęcia 5, pierwsze wystąpienie).
+      { plik: 'rdzen-kregowy/4.jpg', zrodlo: 'zabrze', opis: 'Ryc. 32a, s. 177' },
+      { plik: 'rdzen-kregowy/5.jpg', zrodlo: 'zabrze', opis: 'Ryc. 32b, s. 178' },
+      { plik: 'rdzen-kregowy/6.jpg', zrodlo: 'zabrze', opis: 'Ryc. 32c, s. 179' },
     ],
   },
   {
@@ -367,7 +375,7 @@ export const PREPARATY: Preparat[] = [
       { plik: 'migdalek/3.jpg', zrodlo: 'zabrze', opis: 'Ryc. 29c, s. 159' },
     ],
   },
-  // Ćwiczenie 8 — Układ nerwowy i narządy zmysłów (Ryc. 30–34)
+  // Ćwiczenie 8 — Układ nerwowy i narządy zmysłów (Ryc. 30–34; Ryc. 32 jest we wpisie rdzen-kregowy)
   {
     id: 'kora-mozgu',
     nazwa: 'Kora mózgu',
@@ -389,17 +397,6 @@ export const PREPARATY: Preparat[] = [
       { plik: 'kora-mozdzku/1.jpg', zrodlo: 'zabrze', opis: 'Ryc. 31a, s. 173' },
       { plik: 'kora-mozdzku/2.jpg', zrodlo: 'zabrze', opis: 'Ryc. 31b, s. 174' },
       { plik: 'kora-mozdzku/3.jpg', zrodlo: 'zabrze', opis: 'Ryc. 31c, s. 175' },
-    ],
-  },
-  {
-    id: 'rdzen-kregowy-cw8',
-    nazwa: 'Rdzeń kręgowy',
-    zajecia: 8,
-    grupa: GRUPA_NERWOWY_ZMYSLY,
-    obrazy: [
-      { plik: 'rdzen-kregowy-cw8/1.jpg', zrodlo: 'zabrze', opis: 'Ryc. 32a, s. 177' },
-      { plik: 'rdzen-kregowy-cw8/2.jpg', zrodlo: 'zabrze', opis: 'Ryc. 32b, s. 178' },
-      { plik: 'rdzen-kregowy-cw8/3.jpg', zrodlo: 'zabrze', opis: 'Ryc. 32c, s. 179' },
     ],
   },
   {
