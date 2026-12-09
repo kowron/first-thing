@@ -1,9 +1,9 @@
-import { useMemo } from 'react';
+import { useMemo, useRef } from 'react';
 import { useNavigate } from 'react-router';
 import { CZY_DEMO, preparatyZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { ZAJECIA } from '../dane/zajecia';
-import { IkonaPowtorz, IkonaPtaszek, IkonaStrzalka, IkonaZamknij } from '../komponenty/Ikony';
+import { IkonaPowtorz, IkonaStrzalka, IkonaZamknij } from '../komponenty/Ikony';
 import { Liczba } from '../komponenty/Liczba';
 import { Okular } from '../komponenty/Okular';
 import { PasekStanow } from '../komponenty/PasekStanow';
@@ -17,9 +17,26 @@ import type { Tryb } from '../logika/ustawienia';
 import { useStan } from '../stan';
 import './Start.css';
 
+/** Tytuł strony tytułowej; w kopii pod lupą bez animacji i znaczników pomiaru. */
+function Tytul({ klon = false }: { klon?: boolean }) {
+  return (
+    <>
+      <span className={`tytul__linia${klon ? '' : ' wynurz'}`} data-linia={klon ? undefined : ''}>
+        Co widać
+      </span>
+      <span className={`tytul__linia tytul__linia--wciecie${klon ? '' : ' wynurz'}`} data-linia={klon ? undefined : ''}>
+        <em>
+          pod mikro<span data-lupa={klon ? undefined : ''}>skope</span>m?
+        </em>
+      </span>
+    </>
+  );
+}
+
 export function Start() {
   const { postep, ustawienia, zmienUstawienia, rozpocznijRunde } = useStan();
   const navigate = useNavigate();
+  const glowa = useRef<HTMLDivElement>(null);
   const wybrane = ustawienia.wybraneZajecia.filter((nr) => ZAJECIA.some((z) => z.nr === nr));
   const st = statystyki(postep, PREPARATY);
   const bledy = useMemo(() => idZBledem(postep, PREPARATY), [postep]);
@@ -40,21 +57,27 @@ export function Start() {
   return (
     <div className={`start strona${wybrane.length ? ' start--z-paskiem' : ''}`}>
       <section className="tytul" aria-labelledby="powitanie-tytul">
-        <div className="tytul__tekst">
-          <p className="tytul__kicker">
-            <span className="kapitaliki">Tablice do ćwiczeń</span>
-            {CZY_DEMO && <span className="tytul__demo">Wersja demonstracyjna — dane przykładowe</span>}
-          </p>
+        <p className="tytul__kicker">
+          <span className="kapitaliki">Tablice do ćwiczeń z&nbsp;histologii</span>
+          {CZY_DEMO && <span className="tytul__demo">Wersja demonstracyjna — dane przykładowe</span>}
+        </p>
+
+        <div className="tytul__glowa" ref={glowa}>
           <h1 id="powitanie-tytul" className="tytul__naglowek">
-            <span className="tytul__linia">Co widać</span>
-            <span className="tytul__linia tytul__linia--wciecie">
-              <em>pod mikroskopem?</em>
-            </span>
+            <Tytul />
           </h1>
-          <div className="tytul__dol">
+          <Okular kontener={glowa}>
+            <p className="tytul__naglowek">
+              <Tytul klon />
+            </p>
+          </Okular>
+        </div>
+
+        <div className="tytul__dol">
+          <div className="tytul__lewa" data-omin-lupe="">
             <p className="tytul__opis">
-              Patrzysz na preparat i rozpoznajesz, co to jest. Krótkie rundy, spokojne tempo — postęp
-              zapisuje się sam, w tej przeglądarce.
+              Patrzysz na preparat i&nbsp;rozpoznajesz, co to jest. Krótkie rundy, spokojne tempo&nbsp;— postęp zapisuje
+              się sam, w&nbsp;tej przeglądarce.
             </p>
             <div className="tytul__przyciski">
               <button
@@ -77,106 +100,112 @@ export function Start() {
                 {bledy.length > 0 && <span className="licznik">{bledy.length}</span>}
               </button>
             </div>
+            <div className="ustawienia" aria-label="Ustawienia rundy">
+              <Przelacznik<Tryb>
+                etykieta="Tryb"
+                wartosc={ustawienia.tryb}
+                opcje={[
+                  { wartosc: 'wybor', tekst: 'Wybór z 4' },
+                  { wartosc: 'wpisz', tekst: 'Wpisz nazwę' },
+                ]}
+                onZmiana={(tryb) => zmienUstawienia({ tryb })}
+              />
+              <Przelacznik<DlugoscRundy>
+                etykieta="Długość rundy"
+                wartosc={ustawienia.dlugosc}
+                opcje={[
+                  { wartosc: 10, tekst: '10' },
+                  { wartosc: 20, tekst: '20' },
+                  { wartosc: 'wszystkie', tekst: 'wszystkie' },
+                ]}
+                onZmiana={(dlugosc) => zmienUstawienia({ dlugosc })}
+              />
+            </div>
           </div>
-        </div>
 
-        <figure className="tytul__frontyspis">
-          <Okular />
-          <figcaption className="tytul__ryc">
-            <span className="tytul__ryc-nr">Ryc. 1.</span> Pole widzenia okularu — czyste, gotowe na pierwszy preparat.
-          </figcaption>
-        </figure>
-      </section>
-
-      <section className="bilans" aria-label="Postęp ogólny">
-        <p className="bilans__liczba" aria-hidden="true">
-          <Liczba wartosc={st.opanowane} className="bilans__duza" />
-          <span className="bilans__z">
-            z <span className="liczby">{st.wszystkie}</span>
-          </span>
-        </p>
-        <div className="bilans__opis">
-          <p className="bilans__zdanie">
-            <span className="ukryte">
-              Opanowane {st.opanowane} z {st.wszystkie} preparatów.
-            </span>
-            <span aria-hidden="true">
-              {odmiana(st.opanowane, 'preparat opanowany', 'preparaty opanowane', 'preparatów opanowanych')} — reszta czeka w
-              spisie poniżej.
-            </span>
-          </p>
-          <PasekStanow opanowane={st.opanowane} wNauce={st.wNauce} wszystkie={st.wszystkie} />
+          <aside className="bilans" aria-label="Postęp ogólny" data-omin-lupe="">
+            <p className="bilans__glowa kapitaliki">Stan opanowania</p>
+            <p className="bilans__liczba" aria-hidden="true">
+              <Liczba
+                wartosc={st.opanowane}
+                className={`bilans__duza${st.opanowane === 0 ? ' bilans__duza--zero' : ''}`}
+                czas={1200}
+              />
+              <span className="bilans__z">
+                z&nbsp;<span className="liczby">{st.wszystkie}</span>
+              </span>
+            </p>
+            <p className="bilans__zdanie">
+              <span className="ukryte">
+                Opanowane {st.opanowane} z {st.wszystkie} preparatów.
+              </span>
+              <span aria-hidden="true">
+                {odmiana(st.opanowane, 'preparat opanowany', 'preparaty opanowane', 'preparatów opanowanych')}
+                {st.opanowane < st.wszystkie ? ' — reszta czeka w spisie.' : ' — cały atlas w oku.'}
+              </span>
+            </p>
+            <PasekStanow opanowane={st.opanowane} wNauce={st.wNauce} wszystkie={st.wszystkie} />
+          </aside>
         </div>
       </section>
 
       <section className="spis" aria-labelledby="zajecia-tytul">
-        <div className="spis__glowa">
-          <div>
-            <h2 id="zajecia-tytul" className="sekcja-tytul">
-              Spis <em>treści</em>
-            </h2>
-            <p className="sekcja-opis">Zaznacz zajęcia, z których chcesz ćwiczyć. Bez zaznaczenia gra obejmuje wszystkie.</p>
-          </div>
-          <div className="ustawienia" aria-label="Ustawienia rundy">
-            <Przelacznik<Tryb>
-              etykieta="Tryb"
-              wartosc={ustawienia.tryb}
-              opcje={[
-                { wartosc: 'wybor', tekst: 'Wybór z 4' },
-                { wartosc: 'wpisz', tekst: 'Wpisz nazwę' },
-              ]}
-              onZmiana={(tryb) => zmienUstawienia({ tryb })}
-            />
-            <Przelacznik<DlugoscRundy>
-              etykieta="Długość rundy"
-              wartosc={ustawienia.dlugosc}
-              opcje={[
-                { wartosc: 10, tekst: '10' },
-                { wartosc: 20, tekst: '20' },
-                { wartosc: 'wszystkie', tekst: 'wszystkie' },
-              ]}
-              onZmiana={(dlugosc) => zmienUstawienia({ dlugosc })}
-            />
-          </div>
-        </div>
+        <header className="spis__glowa">
+          <h2 id="zajecia-tytul" className="spis__tytul">
+            Spis treści
+          </h2>
+          <p className="spis__opis">
+            Zaznacz zajęcia, z&nbsp;których chcesz ćwiczyć — zaznaczone dostają zakładkę. Bez zaznaczenia runda obejmuje cały
+            atlas.
+          </p>
+        </header>
 
         <ol className="rozdzialy">
           {ZAJECIA.map((z, i) => {
             const prep = preparatyZajec(z.nr);
             const zaznaczone = wybrane.includes(z.nr);
+            const opanowane = prep.filter((p) => stanPreparatu(postep, p.id).poziom >= 3).length;
             return (
-              <li key={z.nr} style={{ animationDelay: `${120 + i * 90}ms` }}>
+              <li key={z.nr} style={{ animationDelay: `${160 + Math.min(i, 12) * 60}ms` }}>
                 <button
                   type="button"
                   className={`rozdzial${zaznaczone ? ' rozdzial--wybrany' : ''}`}
                   aria-pressed={zaznaczone}
                   onClick={() => przelacz(z.nr)}
                 >
-                  <span className="rozdzial__znak" aria-hidden="true">
-                    <IkonaPtaszek rozmiar={18} strokeWidth={2.2} />
-                  </span>
+                  <span className="rozdzial__wstazka" aria-hidden="true" />
                   <span className="rozdzial__numer" aria-hidden="true">
-                    {rzymska(z.nr)}
+                    {rzymska(z.nr)}.
                   </span>
                   <span className="rozdzial__tresc">
-                    <span className="rozdzial__etykieta">Zajęcia {z.nr}</span>
-                    <span className="rozdzial__tytul">
-                      <span className="rozdzial__tytul-tekst">{z.tytul}</span>
+                    <span className="rozdzial__wiersz">
+                      <span className="rozdzial__tytul">
+                        <span className="ukryte">Zajęcia {z.nr}: </span>
+                        {z.tytul}
+                      </span>
+                      <span className="rozdzial__kropki" aria-hidden="true" />
+                      <span className="rozdzial__ile">
+                        {prep.length}
+                        <span className="ukryte"> {odmiana(prep.length, 'preparat', 'preparaty', 'preparatów')}</span>
+                      </span>
                     </span>
-                    <span className="rozdzial__lista" aria-hidden="true">
-                      {prep.map((p) => p.nazwa).join(' · ')}
-                    </span>
-                  </span>
-                  <span className="rozdzial__prawa">
-                    <span className="rozdzial__liczba">
-                      <span className="rozdzial__ile">{prep.length}</span>
-                      <span className="rozdzial__ile-opis">{odmiana(prep.length, 'preparat', 'preparaty', 'preparatów')}</span>
-                    </span>
-                    <span className="pudelko" aria-hidden="true">
-                      {prep.map((p) => {
-                        const s = stanPreparatu(postep, p.id);
-                        return <Szkielko key={p.id} stan={kategoria(s.poziom)} blad={s.ostatniBlad} szerokosc={36} />;
-                      })}
+                    {prep.length > 0 && (
+                      <span className="rozdzial__lista" aria-hidden="true">
+                        {prep.map((p) => p.nazwa).join(' · ')}
+                      </span>
+                    )}
+                    <span className="rozdzial__stopka" aria-hidden="true">
+                      <span className="pudelko">
+                        {prep.map((p) => {
+                          const s = stanPreparatu(postep, p.id);
+                          return <Szkielko key={p.id} stan={kategoria(s.poziom)} blad={s.ostatniBlad} szerokosc={30} />;
+                        })}
+                      </span>
+                      {opanowane > 0 && (
+                        <span className="rozdzial__opanowane">
+                          {opanowane}/{prep.length} opanowane
+                        </span>
+                      )}
                     </span>
                   </span>
                 </button>
@@ -188,15 +217,7 @@ export function Start() {
 
       <div className={`pasek-wyboru${wybrane.length ? ' pasek-wyboru--widoczny' : ''}`} aria-hidden={!wybrane.length}>
         <div className="pasek-wyboru__wnetrze">
-          <button
-            type="button"
-            className="pasek-wyboru__wyczysc"
-            onClick={() => zmienUstawienia({ wybraneZajecia: [] })}
-            aria-label="Wyczyść wybór zajęć"
-            tabIndex={wybrane.length ? 0 : -1}
-          >
-            <IkonaZamknij rozmiar={18} />
-          </button>
+          <span className="pasek-wyboru__wstazka" aria-hidden="true" />
           <p className="pasek-wyboru__tekst">
             <span className="pasek-wyboru__rzymskie" aria-hidden="true">
               {wybrane.map(rzymska).join(' · ')}
@@ -206,6 +227,16 @@ export function Start() {
               <span className="liczby">{preparatow(pulaWybranych.length)}</span>
             </span>
           </p>
+          <button
+            type="button"
+            className="pasek-wyboru__wyczysc"
+            onClick={() => zmienUstawienia({ wybraneZajecia: [] })}
+            aria-label="Wyczyść wybór zajęć"
+            title="Wyczyść wybór"
+            tabIndex={wybrane.length ? 0 : -1}
+          >
+            <IkonaZamknij rozmiar={18} />
+          </button>
           <button
             type="button"
             className="przycisk przycisk--glowny"

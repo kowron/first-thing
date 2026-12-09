@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { NavLink, Route, Routes, useLocation } from 'react-router';
-import { IkonaAtlas, IkonaGraj, IkonaPostep } from './komponenty/Ikony';
 import { Logo } from './komponenty/Szkielko';
 import { Atlas } from './ekrany/Atlas';
 import { AtlasSzczegoly } from './ekrany/AtlasSzczegoly';
@@ -9,9 +8,9 @@ import { Postep } from './ekrany/Postep';
 import { Start } from './ekrany/Start';
 
 const LINKI = [
-  { do: '/', tekst: 'Graj', Ikona: IkonaGraj },
-  { do: '/atlas', tekst: 'Atlas', Ikona: IkonaAtlas },
-  { do: '/postep', tekst: 'Postęp', Ikona: IkonaPostep },
+  { do: '/', tekst: 'Graj' },
+  { do: '/atlas', tekst: 'Atlas' },
+  { do: '/postep', tekst: 'Postęp' },
 ];
 
 const TYTULY: Record<string, string> = {
@@ -41,11 +40,12 @@ export function Aplikacja() {
             <NavLink to="/" className="naglowek__logo" aria-label="Szkiełko — strona startowa">
               <Logo />
             </NavLink>
-            <p className="naglowek__motto">Atlas preparatów histologicznych do ćwiczeń</p>
+            <p className="naglowek__motto" aria-hidden="true">
+              Atlas preparatów histologicznych
+            </p>
             <nav className="nawigacja" aria-label="Główna">
-              {LINKI.map(({ do: cel, tekst, Ikona }) => (
+              {LINKI.map(({ do: cel, tekst }) => (
                 <NavLink key={cel} to={cel} end={cel === '/'} className="nawigacja__link">
-                  <Ikona rozmiar={22} className="nawigacja__ikona" />
                   <span>{tekst}</span>
                 </NavLink>
               ))}
@@ -55,14 +55,14 @@ export function Aplikacja() {
       )}
       <main id="tresc" tabIndex={-1} className="tresc">
         <div key={wGrze ? 'gra' : pathname} className="kartka">
-        <Routes>
-          <Route path="/" element={<Start />} />
-          <Route path="/gra" element={<Gra />} />
-          <Route path="/atlas" element={<Atlas />} />
-          <Route path="/atlas/:id" element={<AtlasSzczegoly />} />
-          <Route path="/postep" element={<Postep />} />
-          <Route path="*" element={<Start />} />
-        </Routes>
+          <Routes>
+            <Route path="/" element={<Start />} />
+            <Route path="/gra" element={<Gra />} />
+            <Route path="/atlas" element={<Atlas />} />
+            <Route path="/atlas/:id" element={<AtlasSzczegoly />} />
+            <Route path="/postep" element={<Postep />} />
+            <Route path="*" element={<Start />} />
+          </Routes>
         </div>
       </main>
     </div>

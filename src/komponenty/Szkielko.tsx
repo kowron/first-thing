@@ -22,8 +22,8 @@ type Props = {
 };
 
 /**
- * Mały znacznik stanu rysowany cienką kreską: szkiełko 3:1 z etykietą
- * i okrągłą plamką atramentu w kolorze opanowania.
+ * Mały znacznik stanu: szkiełko podstawowe 3:1 z matową etykietą, szkiełkiem
+ * nakrywkowym i okrągłą plamką atramentu w kolorze opanowania.
  */
 export function Szkielko({ stan, blad, szerokosc = 42, etykieta }: Props) {
   const opis = etykieta ? `${etykieta} — ${OPIS_STANU[stan]}${blad ? ', ostatnio błąd' : ''}` : undefined;
@@ -38,31 +38,36 @@ export function Szkielko({ stan, blad, szerokosc = 42, etykieta }: Props) {
       aria-hidden={opis ? undefined : true}
     >
       {opis && <title>{opis}</title>}
-      <rect x="0.6" y="0.6" width="58.8" height="18.8" fill="var(--papier-jasny)" stroke="var(--linia-mocna)" strokeWidth="1.2" />
-      <rect x="3" y="3" width="13" height="14" fill="var(--papier-3)" />
-      <path d="M5 7h9M5 10h6M5 13h8" stroke="var(--linia-mocna)" strokeWidth="0.9" />
+      <rect x="0.6" y="0.6" width="58.8" height="18.8" rx="1.4" fill="var(--papier-jasny)" stroke="var(--tusz-3)" strokeWidth="0.9" />
+      <rect x="2.6" y="2.6" width="14" height="14.8" rx="0.6" fill="var(--papier-3)" />
+      <path d="M4.6 6.6h10M4.6 9.6h7M4.6 12.6h9" stroke="var(--linia-mocna)" strokeWidth="0.8" />
+      <rect x="25" y="2.4" width="26" height="15.2" fill="none" stroke="var(--linia)" strokeWidth="0.7" />
       <circle
         cx="38"
         cy="10"
-        r="5.6"
+        r="5.4"
         fill={KOLOR_PLAMKI[stan]}
-        stroke={stan === 'nowy' ? 'var(--linia-mocna)' : 'none'}
-        strokeWidth="0.9"
-        strokeDasharray={stan === 'nowy' ? '1.6 1.4' : undefined}
+        stroke={stan === 'nowy' ? 'var(--tusz-3)' : 'none'}
+        strokeWidth="0.8"
+        strokeDasharray={stan === 'nowy' ? '1.5 1.5' : undefined}
       />
-      {blad && <circle cx="53.5" cy="5.6" r="2.7" fill="var(--karmin)" />}
+      {blad && <circle cx="54.6" cy="5.2" r="2.6" fill="var(--karmin)" stroke="var(--papier-jasny)" strokeWidth="0.8" />}
     </svg>
   );
 }
 
-/** Znak okularu: okrąg z krzyżem nici. */
-export function ZnakOkularu({ rozmiar = 26 }: { rozmiar?: number }) {
+/** Podziałka mikrometru okularowego: dziewięć kresek, co czwarta najdłuższa. */
+const MIKROMETR =
+  'M6.4 16h19.2' +
+  Array.from({ length: 9 }, (_, i) => `M${(7 + i * 2.25).toFixed(2)} 16v-${i % 4 === 0 ? 3.4 : i % 2 === 0 ? 2.3 : 1.4}`).join('');
+
+/** Znak: pole widzenia okularu z mikrometrem — obrót o ćwierć przy najechaniu. */
+export function ZnakOkularu({ rozmiar = 30 }: { rozmiar?: number }) {
   return (
     <svg className="logo__znak" width={rozmiar} height={rozmiar} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-      <circle cx="16" cy="16" r="14.6" fill="none" stroke="currentColor" strokeWidth="1.6" />
-      <circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" strokeWidth="0.8" />
-      <path d="M16 6.5v19M6.5 16h19" stroke="var(--tusz)" strokeWidth="0.8" />
-      <circle cx="16" cy="16" r="2.2" fill="currentColor" />
+      <circle cx="16" cy="16" r="14.6" fill="var(--karmin-mgla)" stroke="currentColor" strokeWidth="1.6" />
+      <circle cx="16" cy="16" r="11.6" fill="var(--papier-jasny)" stroke="currentColor" strokeWidth="0.6" />
+      <path d={MIKROMETR} stroke="var(--tusz)" strokeWidth="0.75" strokeLinecap="round" fill="none" />
     </svg>
   );
 }

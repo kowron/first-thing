@@ -1,22 +1,25 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 
-/** Puste pole widzenia: okrąg z krzyżem nici i krótką skalą. */
+/** Puste pole widzenia: krąg z cienką obwódką i krótką podziałką okularu. */
 function PolePuste({ maly }: { maly: boolean }) {
-  const skala = Array.from({ length: maly ? 11 : 21 }, (_, i) => i);
+  const skala = Array.from({ length: 21 }, (_, i) => i);
   return (
     <svg className="pusty-obraz__pole" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-      <circle cx="100" cy="100" r="96" fill="var(--papier-jasny)" stroke="var(--linia-mocna)" strokeWidth={maly ? 2 : 1} />
-      <circle cx="100" cy="100" r="90" fill="none" stroke="var(--karmin)" strokeWidth={maly ? 1.6 : 0.8} opacity="0.75" />
-      <g stroke="var(--tusz)" strokeWidth={maly ? 1.4 : 0.6} opacity="0.4">
-        <line x1="100" y1="14" x2="100" y2="186" />
-        <line x1="14" y1="100" x2="186" y2="100" />
-      </g>
+      <circle cx="100" cy="100" r="97" fill="none" stroke="var(--linia-mocna)" strokeWidth={maly ? 2.2 : 1} />
+      <circle cx="100" cy="100" r="91" fill="none" stroke="var(--karmin)" strokeWidth={maly ? 1.8 : 0.7} opacity="0.55" />
       {!maly && (
-        <g stroke="var(--karmin)" opacity="0.8">
+        <g stroke="var(--karmin)" opacity="0.75">
           {skala.map((s) => (
-            <line key={s} x1={60 + s * 4} x2={60 + s * 4} y1={s % 10 === 0 ? 124 : s % 5 === 0 ? 127 : 129} y2="132" strokeWidth={s % 5 === 0 ? 0.9 : 0.6} />
+            <line
+              key={s}
+              x1={60 + s * 4}
+              x2={60 + s * 4}
+              y1={s % 10 === 0 ? 92 : s % 5 === 0 ? 95 : 97}
+              y2="100"
+              strokeWidth={s % 5 === 0 ? 0.9 : 0.6}
+            />
           ))}
-          <line x1="60" x2="140" y1="132" y2="132" strokeWidth="0.7" />
+          <line x1="60" x2="140" y1="100" y2="100" strokeWidth="0.7" />
         </g>
       )}
     </svg>
@@ -26,8 +29,8 @@ function PolePuste({ maly }: { maly: boolean }) {
 type PustyProps = { maly?: boolean; className?: string };
 
 /**
- * Pusty stan w miejscu brakującego zdjęcia: oprawiona, czysta tablica
- * z pustym polem widzenia i podpisem, jak w atlasie czekającym na rycinę.
+ * Pusty stan w miejscu brakującego zdjęcia: krąg światła na matowym papierze,
+ * jak pole widzenia przed włożeniem preparatu.
  */
 export function PustyObraz({ maly = false, className = '' }: PustyProps) {
   return (
@@ -57,10 +60,12 @@ type Props = {
   loading?: 'lazy' | 'eager';
   /** Informuje rodzica, czy zdjęcia brakuje (plik nie istnieje lub nie dał się wczytać). */
   onBrak?: (brak: boolean) => void;
+  /** Naturalne wymiary wczytanego zdjęcia (do dopasowania okna tablicy). */
+  onWymiary?: (szerokosc: number, wysokosc: number) => void;
 };
 
 /** Zdjęcie preparatu z obsługą braku pliku (onError → pusty stan). */
-export function ZdjeciePreparatu({ src, alt, maly, className, style, loading, onBrak }: Props) {
+export function ZdjeciePreparatu({ src, alt, maly, className, style, loading, onBrak, onWymiary }: Props) {
   const [brakSrc, setBrakSrc] = useState<string | null>(null);
   const brak = brakSrc === src;
 
@@ -76,7 +81,9 @@ export function ZdjeciePreparatu({ src, alt, maly, className, style, loading, on
       src={src}
       alt={alt}
       loading={loading}
+      decoding="async"
       draggable={false}
+      onLoad={(e) => onWymiary?.(e.currentTarget.naturalWidth, e.currentTarget.naturalHeight)}
       onError={() => setBrakSrc(src)}
     />
   );
