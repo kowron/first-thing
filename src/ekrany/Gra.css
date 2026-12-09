@@ -1,169 +1,340 @@
-/* --- Pasek rundy --- */
+/* ===== Gra: tablica i pytanie ======================================= */
 
+.gra {
+  overflow-x: clip;
+}
+
+/* Żywa pagina rundy. */
 .gra-pasek {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(253, 250, 247, 0.8);
-  -webkit-backdrop-filter: saturate(1.4) blur(14px);
-  backdrop-filter: saturate(1.4) blur(14px);
-  border-bottom: 1px solid var(--linia);
+  background: rgba(251, 247, 240, 0.9);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
 }
 
 .gra-pasek__wnetrze {
+  position: relative;
   max-width: calc(var(--szerokosc) + 2 * var(--margines));
   margin: 0 auto;
   padding: 0 var(--margines);
-  height: var(--wysokosc-naglowka);
+  height: 72px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 28px;
 }
 
-.kropki {
+.gra-pasek__wnetrze::before {
+  content: '';
+  position: absolute;
+  left: var(--margines);
+  right: var(--margines);
+  bottom: 0;
+  border-bottom: 1px solid var(--tusz);
+}
+
+.gra-pasek__wnetrze::after {
+  content: '';
+  position: absolute;
+  left: var(--margines);
+  right: var(--margines);
+  bottom: -4px;
+  border-bottom: 1px solid var(--linia);
+}
+
+.gra-pasek__wyjscie {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: var(--tusz-2);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.gra-pasek__wyjscie:hover {
+  color: var(--karmin);
+}
+
+.folio {
   flex: 1;
   display: flex;
-  gap: 6px;
+  align-items: center;
+  gap: 4px;
   min-width: 0;
 }
 
-.kropki__kropka {
-  flex: 1;
-  max-width: 56px;
-  height: 8px;
-  border-radius: 999px;
-  background: var(--linia);
-  transition: background-color var(--ruch) ease-out, box-shadow var(--ruch) ease-out;
+.folio__kreska {
+  flex: 1 1 0;
+  max-width: 44px;
+  min-width: 2px;
+  height: 1px;
+  background: var(--linia-mocna);
+  transition: background-color var(--ruch), height var(--ruch) var(--krzywa);
 }
 
-.kropki__kropka--dobrze {
-  background: var(--trichrom);
+.folio__kreska--biezace {
+  height: 5px;
+  background: var(--tusz);
 }
 
-.kropki__kropka--zle {
-  background: var(--koral);
+.folio__kreska--dobrze {
+  height: 3px;
+  background: var(--zielen);
 }
 
-.kropki__kropka--biezace {
-  background: var(--biel);
-  box-shadow: inset 0 0 0 2px var(--hema);
+.folio__kreska--zle {
+  height: 3px;
+  background: var(--karmin);
 }
 
 .gra-pasek__licznik {
-  flex: none;
-  font-size: 15px;
-  font-weight: 600;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: var(--szeryf);
+  white-space: nowrap;
+}
+
+.gra-pasek__nr {
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--karmin);
+  font-variant-numeric: lining-nums;
+}
+
+.gra-pasek__z {
+  font-size: 19px;
+  font-style: italic;
   color: var(--tusz-2);
-  min-width: 4.5em;
-  text-align: right;
 }
 
 .seria {
-  flex: none;
-  display: inline-flex;
+  display: none;
   align-items: center;
-  gap: 4px;
-  min-width: 52px;
-  height: 32px;
-  font-size: 15px;
-  font-weight: 700;
-  color: var(--tusz);
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--zloto-tusz);
 }
 
 .seria--widoczna {
-  padding: 0 10px 0 8px;
-  border-radius: 999px;
-  background: #fef5e2;
-  box-shadow: inset 0 0 0 1px rgba(245, 185, 66, 0.45);
-  animation: wysun 220ms var(--ruch-krzywa);
+  display: inline-flex;
+  animation: znak-odbicie 420ms var(--krzywa-pieczec);
 }
 
 .seria__ikona {
   color: var(--zloto);
 }
 
-/* --- Układ --- */
+/* ===== Układ ======================================================== */
 
 .gra__uklad {
   max-width: calc(var(--szerokosc) + 2 * var(--margines));
   margin: 0 auto;
-  padding: 32px var(--margines) 0;
+  padding: 44px var(--margines) 0;
   display: grid;
-  grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
-  gap: 40px;
+  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+  gap: 72px;
   align-items: start;
+  animation: kartka-wejscie 560ms var(--krzywa) both;
 }
 
 .gra__zdjecie {
   position: sticky;
-  top: calc(var(--wysokosc-naglowka) + 24px);
+  top: 100px;
 }
 
-.gra__etykieta {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+/* Nagłówek tablicy. */
+.tablica {
+  font-family: var(--szeryf);
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--tusz);
+}
+
+.tablica em {
+  font-style: italic;
+  color: var(--karmin);
+}
+
+.tablica__meta {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
   color: var(--tusz-3);
 }
 
-.gra__tytul {
-  margin-top: 4px;
-  font-family: var(--szeryf);
-  font-size: 34px;
-  font-weight: 560;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
-  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+.ryc {
+  font-family: var(--mono);
+  font-style: normal;
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  color: var(--karmin);
 }
 
-.gra__podpowiedz {
-  margin-top: 8px;
-  font-size: 13px;
+.ryc__nazwa {
+  color: var(--tusz);
+}
+
+/* Pieczęć odbita na rogu oprawy. */
+.gra__pieczec {
+  position: absolute;
+  top: 34px;
+  right: -58px;
+  width: 172px;
+  z-index: 4;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0.92;
+  transform: rotate(-14deg);
+  animation: pieczec-odbicie 560ms var(--krzywa-pieczec) both 80ms;
+}
+
+@keyframes pieczec-odbicie {
+  0% {
+    opacity: 0;
+    transform: rotate(-4deg) scale(1.7);
+  }
+  55% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0.92;
+    transform: rotate(-14deg) scale(1);
+  }
+}
+
+/* Tablica lekko „przysiada” pod pieczęcią. */
+.gra__zdjecie:has(.gra__pieczec) .podglad__oprawa {
+  animation: docisk 420ms var(--krzywa) 260ms;
+}
+
+@keyframes docisk {
+  40% {
+    transform: translateY(2px) scale(0.997);
+  }
+}
+
+/* ===== Pytanie ====================================================== */
+
+.gra__pytanie {
+  padding-top: 4px;
+  min-width: 0;
+}
+
+.gra__etykieta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
   color: var(--tusz-2);
 }
 
-/* --- Odpowiedzi --- */
+.gra__etykieta::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--linia);
+}
+
+.gra__tytul {
+  margin-top: 18px;
+  font-family: var(--szeryf);
+  font-weight: 500;
+  font-size: clamp(46px, 5.2vw, 76px);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+}
+
+.gra__tytul em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--karmin);
+  padding-left: 0.6em;
+}
+
+.gra__podpowiedz {
+  margin-top: 18px;
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--tusz-2);
+}
+
+/* ===== Odpowiedzi jak hasła indeksu ================================= */
 
 .odpowiedzi {
-  display: grid;
-  gap: 12px;
-  margin-top: 24px;
+  margin-top: 26px;
+  border-top: 1px solid var(--tusz);
+}
+
+.odpowiedzi li {
+  border-bottom: 1px solid var(--linia-mocna);
+  animation: wiersz-wejscie 520ms var(--krzywa) both;
+}
+
+.odpowiedzi li:nth-child(2) {
+  animation-delay: 60ms;
+}
+.odpowiedzi li:nth-child(3) {
+  animation-delay: 120ms;
+}
+.odpowiedzi li:nth-child(4) {
+  animation-delay: 180ms;
+}
+
+@keyframes wiersz-wejscie {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
 }
 
 .odpowiedz {
-  width: 100%;
-  display: flex;
+  position: relative;
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 36px;
   align-items: center;
-  gap: 16px;
-  min-height: 64px;
-  padding: 12px 20px 12px 14px;
+  gap: 10px;
+  width: 100%;
+  min-height: 72px;
+  padding: 14px 4px 14px 0;
+  border: 0;
+  background: none;
   text-align: left;
-  background: var(--biel);
-  border: 1.5px solid var(--linia);
-  border-radius: var(--r-przycisk);
-  box-shadow: var(--cien-maly);
-  font-size: 17px;
-  font-weight: 500;
-  line-height: 1.3;
   color: var(--tusz);
-  transition:
-    background-color var(--ruch) ease-out,
-    border-color var(--ruch) ease-out,
-    box-shadow var(--ruch) ease-out,
-    opacity var(--ruch) ease-out,
-    transform var(--ruch) ease-out;
+  isolation: isolate;
+  transition: opacity 400ms var(--krzywa);
 }
 
-.odpowiedz:hover:not(:disabled) {
-  border-color: #cdbff0;
-  background: #fbfaff;
-  transform: translateY(-1px);
-  box-shadow: var(--cien-sredni);
+.odpowiedz::before {
+  content: '';
+  position: absolute;
+  inset: 0 -12px;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--roz), rgba(248, 231, 226, 0));
+  opacity: 0;
+  transform: scaleX(0.6);
+  transform-origin: 0 50%;
+  transition: opacity 300ms, transform 600ms var(--krzywa);
 }
 
-.odpowiedz:active:not(:disabled) {
-  transform: none;
+.odpowiedz:hover:not(:disabled)::before {
+  opacity: 1;
+  transform: scaleX(1);
 }
 
 .odpowiedz:disabled {
@@ -171,380 +342,316 @@
 }
 
 .odpowiedz__litera {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: var(--papier-2);
-  color: var(--tusz-2);
-  font-size: 15px;
-  font-weight: 700;
-  transition: background-color var(--ruch) ease-out, color var(--ruch) ease-out;
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--karmin);
+  transition: transform 400ms var(--krzywa);
 }
 
 .odpowiedz:hover:not(:disabled) .odpowiedz__litera {
-  background: var(--hema-mgla);
-  color: var(--hema-ciemna);
+  transform: translateX(4px);
+}
+
+.odpowiedz__tekst {
+  font-family: var(--szeryf);
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.005em;
+}
+
+/* Kreska atramentu pod nazwą — rysuje się przy najechaniu i po trafieniu. */
+.odpowiedz__nazwa {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-size: 0% 1.5px;
+  background-position: 0 100%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 520ms var(--krzywa);
+}
+
+.odpowiedz:hover:not(:disabled) .odpowiedz__nazwa {
+  background-size: 100% 1.5px;
+}
+
+.odpowiedz__koniec {
+  display: inline-flex;
+  justify-content: flex-end;
+  color: var(--tusz-3);
+}
+
+.odpowiedz__koniec kbd {
+  opacity: 0.8;
 }
 
 .odpowiedz--dobra {
-  background: var(--trichrom-mgla);
-  border-color: var(--trichrom);
+  color: var(--zielen);
 }
 
-.odpowiedz--dobra .odpowiedz__litera {
-  background: var(--trichrom);
-  color: #fff;
+.odpowiedz--dobra .odpowiedz__litera,
+.odpowiedz--dobra .odpowiedz__koniec {
+  color: var(--zielen);
+}
+
+.odpowiedz--dobra .odpowiedz__tekst {
+  font-style: italic;
+}
+
+.odpowiedz--dobra .odpowiedz__nazwa {
+  background-size: 100% 2px;
+  animation: kreska-rysuj 700ms var(--krzywa) both 120ms;
+}
+
+.odpowiedz--dobra .odpowiedz__koniec svg,
+.odpowiedz--zla .odpowiedz__koniec svg {
+  animation: znak-odbicie 460ms var(--krzywa-pieczec) both 200ms;
 }
 
 .odpowiedz--zla {
-  background: var(--koral-mgla);
-  border-color: var(--koral);
+  color: var(--karmin);
 }
 
-.odpowiedz--zla .odpowiedz__litera {
-  background: var(--koral);
-  color: #fff;
+.odpowiedz--zla .odpowiedz__litera,
+.odpowiedz--zla .odpowiedz__koniec {
+  color: var(--karmin);
+}
+
+/* Przekreślenie atramentem. */
+.odpowiedz--zla .odpowiedz__nazwa {
+  background-size: 100% 2px;
+  background-position: 0 58%;
+  animation: kreska-rysuj 560ms var(--krzywa) both 60ms;
+}
+
+@keyframes kreska-rysuj {
+  from {
+    background-size: 0% 2px;
+  }
 }
 
 .odpowiedz--wyblakla {
-  opacity: 0.45;
-  box-shadow: none;
+  opacity: 0.42;
 }
 
-/* --- Tryb wpisywania --- */
+@keyframes znak-odbicie {
+  from {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+/* ===== Wpisywanie =================================================== */
 
 .wpisz {
-  margin-top: 24px;
+  margin-top: 30px;
 }
 
 .wpisz__etykieta {
   display: block;
-  margin-bottom: 8px;
-  font-size: 15px;
+  font-size: 12px;
   font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--tusz-2);
 }
 
 .wpisz__przyciski {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-top: 12px;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 22px;
 }
 
 .wpisz__podpowiedz {
-  margin-top: 12px;
-  font-size: 13px;
+  margin-top: 14px;
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 17px;
   color: var(--tusz-2);
 }
 
-.pole--dobrze,
-.pole--dobrze:focus {
-  border-color: var(--trichrom);
-  background: var(--trichrom-mgla);
-}
-
-.pole--zle,
-.pole--zle:focus {
-  border-color: var(--koral);
-  background: var(--koral-mgla);
-}
-
-/* --- Panel wyjaśnienia --- */
+/* ===== Objaśnienie ================================================== */
 
 .wyjasnienie {
-  margin-top: 24px;
-  padding: 24px;
-  background: var(--biel);
-  border: 1px solid var(--linia);
-  border-radius: var(--r-karta);
-  box-shadow: var(--cien-sredni);
-  animation: wysun 240ms var(--ruch-krzywa);
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--tusz);
+  animation: wyjasnienie-wejscie 640ms var(--krzywa) both;
+  scroll-margin-top: 100px;
+}
+
+@keyframes wyjasnienie-wejscie {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+.wyjasnienie__glowa {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--tusz-3);
 }
 
 .wyjasnienie__werdykt {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--tusz);
+  gap: 12px;
+  margin-top: 16px;
+  font-family: var(--szeryf);
+  font-style: italic;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.wyjasnienie--dobrze .wyjasnienie__werdykt {
+  color: var(--zielen);
+}
+
+.wyjasnienie--zle .wyjasnienie__werdykt {
+  color: var(--karmin);
 }
 
 .wyjasnienie__ikona {
-  display: grid;
-  place-items: center;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex: none;
-}
-
-.wyjasnienie--dobrze .wyjasnienie__ikona {
-  background: var(--trichrom);
-}
-
-.wyjasnienie--zle .wyjasnienie__ikona {
-  background: var(--koral);
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
 }
 
 .wyjasnienie__twoja {
-  margin-top: 4px;
-  font-size: 15px;
+  margin-top: 6px;
   color: var(--tusz-2);
+  font-size: 15px;
 }
 
 .wyjasnienie__nazwa {
-  margin-top: 16px;
+  margin: 14px 0 12px;
   font-family: var(--szeryf);
-  font-size: 26px;
-  font-weight: 560;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
-  font-variation-settings: 'SOFT' 100, 'WONK' 0;
-}
-
-.wyjasnienie .chipy {
-  margin-top: 12px;
-}
-
-.wyjasnienie__podtytul {
-  margin: 24px 0 12px;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--tusz-2);
-}
-
-.wyjasnienie .miniatura {
-  width: 84px;
+  font-weight: 500;
+  font-size: clamp(34px, 3.4vw, 46px);
+  line-height: 1;
+  letter-spacing: -0.015em;
 }
 
 .wyjasnienie__dol {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-top: 24px;
-}
-
-.wyjasnienie__klawisz {
-  flex: none;
-}
-
-/* --- Podsumowanie --- */
-
-.podsumowanie__wynik {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 48px 32px 40px;
-}
-
-.pierscien {
-  position: relative;
-  width: 200px;
-  height: 200px;
-}
-
-.pierscien svg {
-  width: 100%;
-  height: 100%;
-}
-
-.pierscien__luk {
-  transition: stroke-dasharray 600ms var(--ruch-krzywa);
-}
-
-.pierscien__wynik {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  font-family: var(--szeryf);
-  font-size: 48px;
-  font-weight: 560;
-  letter-spacing: -0.02em;
-  font-variation-settings: 'SOFT' 100, 'WONK' 0;
-  white-space: nowrap;
-}
-
-.pierscien__z {
-  font-size: 26px;
-  color: var(--tusz-3);
-  margin-left: 4px;
-}
-
-.podsumowanie__komentarz {
-  margin-top: 24px;
-  max-width: 30em;
-  font-size: 17px;
-  color: var(--tusz-2);
-  text-wrap: balance;
-}
-
-.podsumowanie__przyciski {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
+  gap: 18px;
   margin-top: 32px;
 }
 
-.pomylki {
-  margin-top: 48px;
+.wyjasnienie__dol .przycisk {
+  flex: 1;
 }
 
-.pomylki__lista {
-  display: grid;
-  gap: 12px;
-  margin-top: 16px;
-}
-
-.pomylka {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  padding: 12px;
-  background: var(--biel);
-  border: 1px solid var(--linia);
-  border-radius: var(--r-karta);
-  box-shadow: var(--cien-maly);
-}
-
-.pomylka__miniatura {
-  display: block;
-  flex: none;
-  width: 120px;
-  aspect-ratio: 4 / 3;
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--papier-2);
-}
-
-.pomylka__miniatura img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.pomylka__tresc {
-  display: grid;
-  gap: 8px;
-  min-width: 0;
-}
-
-.pomylka__wiersz dt {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--tusz-2);
-}
-
-.pomylka__wiersz dd {
-  margin-top: 2px;
-  padding-left: 24px;
+.wyjasnienie__klawisz {
+  font-family: var(--szeryf);
+  font-style: italic;
   font-size: 17px;
-  font-weight: 500;
-  color: var(--tusz);
-  overflow-wrap: anywhere;
+  color: var(--tusz-3);
+  white-space: nowrap;
 }
 
-.pomylka__ikona {
-  display: grid;
-  place-items: center;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  color: #fff;
-}
+/* ===== Szczegóły atlasu korzystają z tych samych klas =============== */
 
-.pomylka__wiersz--zla .pomylka__ikona {
-  background: var(--koral);
+@media (max-width: 1099px) {
+  .gra__uklad {
+    gap: 48px;
+  }
 }
-
-.pomylka__wiersz--dobra .pomylka__ikona {
-  background: var(--trichrom);
-}
-
-/* --- Responsywność --- */
 
 @media (max-width: 899px) {
   .gra__uklad {
-    grid-template-columns: 1fr;
-    gap: 24px;
-    padding-top: 16px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+    padding-top: 24px;
   }
   .gra__zdjecie {
-    position: static;
+    position: relative;
+    top: auto;
+  }
+  .gra__pieczec {
+    width: 128px;
+    top: 20px;
+    right: -6px;
   }
 }
 
 @media (max-width: 719px) {
   .gra-pasek__wnetrze {
-    gap: 12px;
+    height: 60px;
+    gap: 16px;
   }
-  .kropki {
-    gap: 4px;
+  .gra-pasek__wyjscie span {
+    display: none;
   }
-  .gra-pasek__licznik {
-    min-width: 0;
-    font-size: 13px;
+  .gra-pasek__nr {
+    font-size: 30px;
   }
-  .seria {
-    min-width: 0;
+  .gra-pasek__z {
+    font-size: 16px;
+  }
+  .seria__opis {
+    display: none;
+  }
+  .gra__uklad {
+    padding-top: 18px;
+    gap: 28px;
+  }
+  .podglad__oprawa {
+    padding: 7px;
+  }
+  .podglad__naglowek {
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+  }
+  .tablica {
+    font-size: 21px;
+  }
+  .gra__pieczec {
+    width: 100px;
+    top: 10px;
+    right: -2px;
   }
   .gra__tytul {
-    font-size: 26px;
+    font-size: 46px;
+    margin-top: 12px;
   }
   .gra__podpowiedz {
     display: none;
   }
   .odpowiedzi {
-    margin-top: 16px;
-    gap: 8px;
+    margin-top: 18px;
   }
   .odpowiedz {
-    min-height: 56px;
-    font-size: 15px;
-    gap: 12px;
+    min-height: 60px;
+    grid-template-columns: 26px minmax(0, 1fr) 28px;
+    padding: 12px 0;
   }
-  .wyjasnienie {
-    padding: 20px;
+  .odpowiedz__tekst {
+    font-size: 23px;
   }
-  .wyjasnienie__klawisz {
+  .odpowiedz__litera {
+    font-size: 24px;
+  }
+  .odpowiedz__koniec kbd {
     display: none;
   }
-  .podsumowanie__wynik {
-    padding: 32px 20px;
+  .pole {
+    font-size: 26px;
   }
-  .podsumowanie__przyciski {
-    flex-direction: column;
-    width: 100%;
-  }
-  .podsumowanie__przyciski .przycisk {
-    width: 100%;
-  }
-  .pomylka {
-    gap: 12px;
-    align-items: flex-start;
-  }
-  .pomylka__miniatura {
-    width: 88px;
-  }
-  .pomylka__wiersz dd {
-    font-size: 15px;
-  }
-}
-
-@media (hover: none) {
-  .gra__podpowiedz,
   .wyjasnienie__klawisz {
     display: none;
   }

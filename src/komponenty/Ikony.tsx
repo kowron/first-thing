@@ -10,7 +10,7 @@ function Ikona({ rozmiar = 20, children, ...reszta }: P) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth={1.9}
+      strokeWidth={1.6}
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
@@ -56,15 +56,19 @@ export const IkonaSzukaj = (p: P) => (
 export const IkonaGraj = (p: P) => (
   <Ikona {...p}>
     <circle cx="12" cy="12" r="8.5" />
-    <path d="M10.2 8.8l5 3.2-5 3.2z" fill="currentColor" stroke="none" />
+    <circle cx="12" cy="12" r="5" strokeWidth={1} />
+    <path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3" />
   </Ikona>
 );
 export const IkonaAtlas = (p: P) => (
   <Ikona {...p}>
-    <rect x="3.5" y="4.5" width="7" height="7" rx="2" />
-    <rect x="13.5" y="4.5" width="7" height="7" rx="2" />
-    <rect x="3.5" y="14.5" width="7" height="5" rx="2" />
-    <rect x="13.5" y="14.5" width="7" height="5" rx="2" />
+    <path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z" />
+    <path d="M12 6.5v13" />
+  </Ikona>
+);
+export const IkonaStrzalka = (p: P) => (
+  <Ikona {...p}>
+    <path d="M4 12h15M14 6.5l5.5 5.5-5.5 5.5" />
   </Ikona>
 );
 export const IkonaPostep = (p: P) => (

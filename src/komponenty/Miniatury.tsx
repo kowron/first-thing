@@ -17,6 +17,9 @@ export function Miniatury({ prep, wybrany, onWybor }: { prep: Preparat; wybrany:
             title={podpisZrodla(o)}
           >
             <ZdjeciePreparatu src={adresObrazu(o)} alt="" loading="lazy" maly />
+            <span className="miniatura__litera" aria-hidden="true">
+              {String.fromCharCode(97 + i)}
+            </span>
           </button>
         </li>
       ))}
