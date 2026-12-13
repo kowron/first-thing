@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 810" role="img" aria-label="Tętnica podkolanowa, tętnice goleni i stopy – schemat gałęzi">
+<title>Tętnica podkolanowa, tętnice goleni i stopy – schemat gałęzi</title>
+<path d="M10 34L370 34" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 232L370 232" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 450L370 450" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M178 12L178 232" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 232C178 250 126 244 126 264L126 478" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 232C182 248 262 242 262 266L262 630" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 50C180.2 52.2 187.9 54 196 54L204 54" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 84C180.2 86.2 187.9 88 196 88L204 88" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 106C184.6 112.6 187.9 118 196 118L204 118" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 178C184.6 184.6 187.9 190 196 190L204 190" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 80C170.3 87.7 170.3 100 164 100L156 100" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 128C171.4 134.6 170.3 140 164 140L156 140" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M178 166C170.3 173.7 170.3 180 164 180L156 180" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 278C130 290 196 286 196 304L196 372" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 282C266.4 277.6 269.7 274 276 274L284 274" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 408C258.7 411.3 255.4 414 250 414L246 414" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 402C266.4 406.4 269.7 410 276 410L284 410" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 512C256.5 517.5 254.3 522 248 522L240 522" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 520C267.5 525.5 269.7 530 276 530L284 530" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 552C268 574 274 574 286 574L348 574" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M304 574L304 590" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M326 574L326 590" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M348 574L348 590" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 630C256.5 635.5 249.9 640 240 640L232 640" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M262 630L262 714" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 478L126 758C126 774 132 780 148 780L334 780C350 780 356 774 356 758L356 736C356 720 350 714 334 714L262 714" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M282 714L282 730" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M302 714L302 730" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M322 714L322 730" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M342 714L342 730" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 478C126 518 62 516 62 550L62 562" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<circle cx="262" cy="500" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="126" cy="478" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="262" cy="714" r="3.4" fill="currentColor"/>
+<circle cx="22" cy="762" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<text x="370" y="28" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">rozwór ścięgnisty przywodzicieli</text>
+<text x="166" y="58" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. podkolanowa</text>
+<text x="166" y="73" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">tętno niewyczuwalne</text>
+<text x="210" y="58.4" font-size="12.5" font-weight="500" fill="currentColor">gg. mięśniowe górne</text>
+<text x="210" y="92.4" font-size="12.5" font-weight="500" fill="currentColor">t. górna boczna kolana</text>
+<text x="210" y="122.4" font-size="12.5" font-weight="500" fill="currentColor">t. środkowa kolana</text>
+<text x="210" y="139" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">wnika od tyłu do stawu</text>
+<text x="210" y="194.4" font-size="12.5" font-weight="500" fill="currentColor">t. dolna boczna kolana</text>
+<text x="150" y="97.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="150">t. górna przyśrodkowa</tspan><tspan x="150" dy="14">kolana</tspan></text>
+<text x="150" y="144.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">tt. łydkowe</text>
+<text x="150" y="177.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="150">t. dolna przyśrodkowa</tspan><tspan x="150" dy="14">kolana</tspan></text>
+<text x="370" y="226" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">łuk ścięgnisty m. płaszczkowatego</text>
+<text x="118" y="330" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="118">t. piszczelowa</tspan><tspan x="118" dy="14">tylna</tspan></text>
+<text x="270" y="330" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="270">t. piszczelowa</tspan><tspan x="270" dy="14">przednia</tspan></text>
+<text x="270" y="362" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75"><tspan x="270">tętno</tspan><tspan x="270" dy="13">niewyczuwalne</tspan></text>
+<text x="196" y="387.5" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">t. strzałkowa</text>
+<text x="290" y="271.4" font-size="12.5" font-weight="500" fill="currentColor">tt. wsteczne</text>
+<text x="290" y="288" font-size="12.5" font-weight="500" fill="currentColor">piszczelowe</text>
+<text x="290" y="305" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">tylna i przednia</text>
+<text x="290" y="407.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="290">tt. kostkowe</tspan><tspan x="290" dy="14">przednie</tspan></text>
+<text x="196" y="428" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".75"><tspan x="196">troczek dolny</tspan><tspan x="196" dy="13">prostowników</tspan></text>
+<text x="114" y="470" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="114">za kostką</tspan><tspan x="114" dy="13">przyśrodkową</tspan></text>
+<text x="270" y="470" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="270">t. grzbietowa</tspan><tspan x="270" dy="14">stopy</tspan></text>
+<text x="234" y="519.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="234">tt. przyśrodkowe</tspan><tspan x="234" dy="14">stępu</tspan></text>
+<text x="290" y="527.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="290">t. boczna</tspan><tspan x="290" dy="14">stępu</tspan></text>
+<text x="292" y="565" font-size="12.5" font-weight="500" fill="currentColor">t. łukowata</text>
+<text x="322" y="608" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="322">tt. grzbietowe</tspan><tspan x="322" dy="14">śródstopia</tspan></text>
+<text x="226" y="637.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="226">t. grzbietowa</tspan><tspan x="226" dy="14">I śródstopia</tspan></text>
+<text x="254" y="684" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="254">gałąź podeszwowa</tspan><tspan x="254" dy="14">głęboka</tspan></text>
+<text x="270" y="705" font-size="12.5" font-weight="500" fill="currentColor">łuk podeszwowy</text>
+<text x="300" y="748" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="300">tt. podeszwowe</tspan><tspan x="300" dy="14">śródstopia I–IV</tspan></text>
+<text x="240" y="799" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">t. podeszwowa boczna</text>
+<text x="62" y="577.5" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="62">t. podeszwowa</tspan><tspan x="62" dy="14">przyśrodkowa</tspan></text>
+<text x="62" y="610" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".75">ku paluchowi</text>
+<text x="36" y="758" font-size="11" font-weight="500" fill="currentColor"><tspan x="36">miejsce</tspan><tspan x="36" dy="13">badania tętna</tspan></text>
+</svg>

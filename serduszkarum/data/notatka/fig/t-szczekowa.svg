@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 924" role="img" aria-label="Tętnica szczękowa: trzy części i trzynaście gałęzi">
+<title>Tętnica szczękowa: trzy części i trzynaście gałęzi</title>
+<rect x="8" y="112" width="364" height="254" rx="10" stroke="currentColor" stroke-opacity=".3" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<rect x="8" y="374" width="364" height="215" rx="10" stroke="currentColor" stroke-opacity=".3" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<rect x="8" y="597" width="364" height="318.5" rx="10" stroke="currentColor" stroke-opacity=".3" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M340 100L340 46" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M340 46L340 12" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 182L52 182" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 233.5L52 233.5" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 272L52 272" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 323.5L52 323.5" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 444L52 444" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 482.5L52 482.5" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 521L52 521" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 559.5L52 559.5" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 667L52 667" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 718.5L52 718.5" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 770L52 770" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M30 821.5L52 821.5" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M340 46L46 46Q30 46 30 62L30 863Q30 873 40 873L52 873" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<circle cx="340" cy="46" r="3.2" fill="currentColor"/>
+<circle cx="63" cy="182" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="233.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="272" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="323.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="444" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="482.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="521" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="559.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="667" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="718.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="770" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="821.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<circle cx="63" cy="873" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<text x="330" y="22" font-size="11.5" font-weight="400" fill="currentColor" text-anchor="end" fill-opacity=".8">t. skroniowa powierzchowna</text>
+<text x="330" y="98" font-size="12" font-weight="500" fill="currentColor" text-anchor="end">t. szyjna zewnętrzna</text>
+<text x="52" y="37" font-size="14" font-weight="700" fill="currentColor">t. szczękowa</text>
+<text x="52" y="63" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".85"><tspan x="52">początek: dół zażuchwowy, w śliniance</tspan><tspan x="52" dy="13">przyusznej, ku tyłowi od szyjki żuchwy</tspan></text>
+<text x="330" y="39" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">← ku przodowi</text>
+<text x="53" y="131" font-size="13.5" font-weight="700" fill="currentColor">1. Część żuchwowa</text>
+<text x="366" y="131" font-size="12" font-weight="700" text-anchor="end" style="fill:var(--fig-art,#b5443a)">4 gałęzie</text>
+<text x="53" y="146" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".85"><tspan x="53">przykryta od boku szyjką żuchwy;</tspan><tspan x="53" dy="13">gałęzie biegną prawie wyłącznie w kanałach kostnych</tspan></text>
+<text x="63" y="186.2" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">1</text>
+<text x="79" y="186.5" font-size="12.8" font-weight="700" fill="currentColor">t. uszna głęboka</text>
+<text x="79" y="200.5" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">ku tyłowi: staw skroniowo-żuchwowy,</tspan><tspan x="79" dy="13">przewód słuchowy zewnętrzny, błona bębenkowa</tspan></text>
+<text x="63" y="237.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+<text x="79" y="238" font-size="12.8" font-weight="700" fill="currentColor">t. bębenkowa przednia</text>
+<text x="79" y="252" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9">szczelina skalisto-bębenkowa → jama bębenkowa</text>
+<text x="63" y="276.2" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">3</text>
+<text x="79" y="276.5" font-size="12.8" font-weight="700" fill="currentColor">t. oponowa środkowa</text>
+<text x="79" y="290.5" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">otwór kolcowy → środkowy dół czaszki (opona twarda);</tspan><tspan x="79" dy="13">końcowe: g. czołowa i g. ciemieniowa</tspan></text>
+<text x="63" y="327.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">4</text>
+<text x="79" y="328" font-size="12.8" font-weight="700" fill="currentColor">t. zębodołowa dolna</text>
+<text x="79" y="342" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">otwór żuchwy → kanał żuchwy;</tspan><tspan x="79" dy="13">g. żuchwowo-gnykowa, t. bródkowa, gg. zębowe</tspan></text>
+<text x="53" y="393" font-size="13.5" font-weight="700" fill="currentColor">2. Część skrzydłowa</text>
+<text x="366" y="393" font-size="12" font-weight="700" text-anchor="end" style="fill:var(--fig-art,#b5443a)">4 gałęzie</text>
+<text x="53" y="408" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".85"><tspan x="53">w dole podskroniowym, przeważnie bocznie od</tspan><tspan x="53" dy="13">m. skrzydłowego bocznego; gałęzie do mięśni żwaczowych</tspan></text>
+<text x="63" y="448.2" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">5</text>
+<text x="79" y="448.5" font-size="12.8" font-weight="700" fill="currentColor">t. żwaczowa</text>
+<text x="79" y="462.5" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9">przez wcięcie żuchwy → m. żwacz</text>
+<text x="63" y="486.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">6</text>
+<text x="79" y="487" font-size="12.8" font-weight="700" fill="currentColor">tt. skroniowe głębokie</text>
+<text x="79" y="501" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9">przednia i tylna, ku górze → m. skroniowy</text>
+<text x="63" y="525.2" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">7</text>
+<text x="79" y="525.5" font-size="12.8" font-weight="700" fill="currentColor">gałązki skrzydłowe</text>
+<text x="79" y="539.5" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9">→ oba mm. skrzydłowe</text>
+<text x="63" y="563.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">8</text>
+<text x="79" y="564" font-size="12.8" font-weight="700" fill="currentColor">t. policzkowa</text>
+<text x="79" y="578" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9">ku dołowi i do przodu → m. policzkowy</text>
+<text x="53" y="616" font-size="13.5" font-weight="700" fill="currentColor">3. Część skrzydłowo-podniebienna</text>
+<text x="366" y="616" font-size="12" font-weight="700" text-anchor="end" style="fill:var(--fig-art,#b5443a)">5 gałęzi</text>
+<text x="53" y="631" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".85"><tspan x="53">w dole skrzydłowo-podniebiennym; gałęzie wnikają</tspan><tspan x="53" dy="13">do kanałów kostnych → jama nosowa i jama ustna</tspan></text>
+<text x="63" y="671.2" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">9</text>
+<text x="79" y="671.5" font-size="12.8" font-weight="700" fill="currentColor">t. zębodołowa górna tylna</text>
+<text x="79" y="685.5" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">na guzie szczęki → otwory zębodołowe → zatoka</tspan><tspan x="79" dy="13">szczękowa, górne zęby trzonowe i przedtrzonowe</tspan></text>
+<text x="63" y="722.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">10</text>
+<text x="79" y="723" font-size="12.8" font-weight="700" fill="currentColor">t. podoczodołowa</text>
+<text x="79" y="737" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">szczelina oczodołowa dolna → bruzda i kanał</tspan><tspan x="79" dy="13">podoczodołowy → otwór podoczodołowy → twarz</tspan></text>
+<text x="63" y="774.2" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">11</text>
+<text x="79" y="774.5" font-size="12.8" font-weight="700" fill="currentColor">t. podniebienna zstępująca</text>
+<text x="79" y="788.5" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">kanał skrzydłowo-podniebienny → t. podniebienna</tspan><tspan x="79" dy="13">większa i tt. podniebienne mniejsze</tspan></text>
+<text x="63" y="825.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">12</text>
+<text x="79" y="826" font-size="12.8" font-weight="700" fill="currentColor">t. kanału skrzydłowego</text>
+<text x="79" y="840" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">kanał skrzydłowy, ku tyłowi → górna część gardła,</tspan><tspan x="79" dy="13">trąbka słuchowa, jama bębenkowa</tspan></text>
+<text x="63" y="877.2" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">13</text>
+<text x="79" y="877.5" font-size="12.8" font-weight="700" fill="currentColor">t. klinowo-podniebienna</text>
+<text x="79" y="891.5" font-size="11" font-weight="400" fill="currentColor" fill-opacity=".9"><tspan x="79">otwór klinowo-podniebienny → jama nosowa:</tspan><tspan x="79" dy="13">tt. nosowe tylne boczne i tylne przegrody</tspan></text>
+</svg>

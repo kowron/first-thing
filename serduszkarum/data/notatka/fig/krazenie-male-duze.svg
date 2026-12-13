@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 762" role="img" aria-label="Krążenie małe i duże – obieg krwi">
+<title>Krążenie małe i duże – obieg krwi</title>
+<rect x="26" y="340" width="126" height="48" rx="9" stroke="currentColor" stroke-opacity=".35" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<rect x="96" y="396" width="84" height="56" rx="9" stroke="currentColor" stroke-opacity=".35" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<rect x="204" y="340" width="112" height="48" rx="9" stroke="currentColor" stroke-opacity=".35" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<rect x="204" y="396" width="96" height="56" rx="9" stroke="currentColor" stroke-opacity=".35" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<ellipse cx="102" cy="220" rx="44" ry="44" stroke="currentColor" stroke-opacity=".35" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<ellipse cx="286" cy="220" rx="44" ry="44" stroke="currentColor" stroke-opacity=".35" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M166 396L166 164" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M166 164C154 150 128 150 124 176L124 208" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M166 164C190 146 254 146 264 176L264 208" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M111 216L111 230M124 216L124 230M137 216L137 230M111 216L124 230M124 216L111 230M124 216L137 230M137 216L124 230M124 208L111 216M124 208L124 216M124 208L137 216" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M111 230L111 244M124 230L124 244M137 230L137 244M111 230L124 244M124 230L111 244M124 230L137 244M137 230L124 244M111 244L124 252M124 244L124 252M137 244L124 252" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M251 216L251 230M264 216L264 230M277 216L277 230M251 216L264 230M264 216L251 230M264 216L277 230M277 216L264 230M264 208L251 216M264 208L264 216M264 208L277 216" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M251 230L251 244M264 230L264 244M277 230L277 244M251 230L264 244M264 230L251 244M264 230L277 244M277 230L264 244M251 244L264 252M264 244L264 252M277 244L264 252" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M119 252C119 270 126 272 136 272L212 272C218 272 220 276 220 282L220 340" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M129 252C129 262 133 262 140 262L224 262C230 262 232 266 232 272L232 340" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M258 252L258 340" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M270 252L270 340" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M300 424L318 424C346 424 358 412 358 392L358 60C358 50 354 46 344 46L262 46" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M250 36L226 36M226 36L202 36M250 46L226 46M226 46L202 46M250 56L226 56M226 56L202 56M250 36L226 46M250 46L226 36M250 46L226 56M250 56L226 46M226 36L202 46M226 46L202 36M226 46L202 56M226 56L202 46M259 46L250 36M259 46L250 46M259 46L250 56" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M202 36L178 36M178 36L154 36M154 36L130 36M202 46L178 46M178 46L154 46M154 46L130 46M202 56L178 56M178 56L154 56M154 56L130 56M202 36L178 46M202 46L178 36M202 46L178 56M202 56L178 46M178 36L154 46M178 46L154 36M178 46L154 56M178 56L154 46M154 36L130 46M154 46L130 36M154 46L130 56M154 56L130 46M130 36L121 46M130 46L121 46M130 56L121 46" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M118 46L58 46C48 46 44 50 44 60L44 340" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M318 424C326 424 330 430 330 444L330 654C330 664 326 668 316 668L250 668" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M300 424L322 424" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M250 658L227.5 658M227.5 658L205 658M250 668L227.5 668M227.5 668L205 668M250 678L227.5 678M227.5 678L205 678M250 658L227.5 668M250 668L227.5 658M250 668L227.5 678M250 678L227.5 668M227.5 658L205 668M227.5 668L205 658M227.5 668L205 678M227.5 678L205 668M259 668L250 658M259 668L250 668M259 668L250 678" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M205 658L182.5 658M182.5 658L160 658M205 668L182.5 668M182.5 668L160 668M205 678L182.5 678M182.5 678L160 678M205 658L182.5 668M205 668L182.5 658M205 668L182.5 678M205 678L182.5 668M182.5 658L160 668M182.5 668L160 658M182.5 668L160 678M182.5 678L160 668M160 658L151 668M160 668L151 668M160 678L151 668" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M150 668L58 668C48 668 44 664 44 654L44 388" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M330 540L321 540" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M312 530L293.3 530M312 540L293.3 540M312 550L293.3 550M312 530L293.3 540M312 540L293.3 530M312 540L293.3 550M312 550L293.3 540M321 540L312 530M321 540L312 540M321 540L312 550" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M293.3 530L274.7 530M274.7 530L256 530M293.3 540L274.7 540M274.7 540L256 540M293.3 550L274.7 550M274.7 550L256 550M293.3 530L274.7 540M293.3 540L274.7 530M293.3 540L274.7 550M293.3 550L274.7 540M274.7 530L256 540M274.7 540L256 530M274.7 540L256 550M274.7 550L256 540M256 530L247 540M256 540L247 540M256 550L247 540" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M247 540L215 540" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M206 530L187.3 530M206 540L187.3 540M206 550L187.3 550M206 530L187.3 540M206 540L187.3 530M206 540L187.3 550M206 550L187.3 540M215 540L206 530M215 540L206 540M215 540L206 550" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M187.3 530L168.7 530M168.7 530L150 530M187.3 540L168.7 540M168.7 540L150 540M187.3 550L168.7 550M168.7 550L150 550M187.3 530L168.7 540M187.3 540L168.7 530M187.3 540L168.7 550M187.3 550L168.7 540M168.7 530L150 540M168.7 540L150 530M168.7 540L150 550M168.7 550L150 540M150 530L141 540M150 540L141 540M150 550L141 540" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M141 540L44 540" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M96 430C78 430 74 424 74 414L74 400" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M166 300L172 311.2L160 311.2Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M124 198L119.6 189.8L128.4 189.8Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M226 149.5L218 154.3L217.5 145.5Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M264 198L259.6 189.8L268.4 189.8Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M194 272L187.7 275.4L187.7 268.6Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M204 262L197.7 265.4L197.7 258.6Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M220 330L216.6 323.7L223.4 323.7Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M232 330L228.6 323.7L235.4 323.7Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M258 318L254.6 311.7L261.4 311.7Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M270 318L266.6 311.7L273.4 311.7Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M232 239L249 234" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".5" stroke-linecap="round"/>
+<path d="M358 200L362.4 208.2L353.6 208.2Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M292 46L300.2 41.6L300.2 50.4Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M84 46L95.2 40L95.2 52Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M44 250L38 238.8L50 238.8Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M330 492L324 480.8L336 480.8Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M330 610L324 598.8L336 598.8Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M280 668L291.2 662L291.2 674Z" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M92 668L103.2 662L103.2 674Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M44 600L50 611.2L38 611.2Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M44 470L50 481.2L38 481.2Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M226 540L234.2 535.6L234.2 544.4Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M84 540L92.2 535.6L92.2 544.4Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M74 389L77.7 395.9L70.3 395.9Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M80 461L78 432" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".5" stroke-linecap="round"/>
+<path d="M8 744L24 744" fill="none" stroke-width="5" stroke-linecap="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M218 744L234 744" fill="none" stroke-width="5" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<text x="89" y="361.9" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle"><tspan x="89">przedsionek</tspan><tspan x="89" dy="14">prawy</tspan></text>
+<text x="138" y="421.9" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle"><tspan x="138">komora</tspan><tspan x="138" dy="14">prawa</tspan></text>
+<text x="260" y="361.9" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle"><tspan x="260">przedsionek</tspan><tspan x="260" dy="14">lewy</tspan></text>
+<text x="252" y="421.9" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle"><tspan x="252">komora</tspan><tspan x="252" dy="14">lewa</tspan></text>
+<text x="85" y="219" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle"><tspan x="85">płuco</tspan><tspan x="85" dy="15">prawe</tspan></text>
+<text x="303" y="219" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle"><tspan x="303">płuco</tspan><tspan x="303" dy="15">lewe</tspan></text>
+<text x="190" y="122" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle">krążenie małe (płucne)</text>
+<text x="156" y="143" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. płucna prawa</text>
+<text x="178" y="141" font-size="12.5" font-weight="500" fill="currentColor">t. płucna lewa</text>
+<text x="175" y="192" font-size="13.5" font-weight="700" fill="currentColor"><tspan x="175">pień</tspan><tspan x="175" dy="15">płucny</tspan></text>
+<text x="175" y="236" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="175">naczynia</tspan><tspan x="175" dy="14">włosowate</tspan></text>
+<text x="56" y="294" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="56">żż. płucne</tspan><tspan x="56" dy="14">(po 2 z każdej</tspan><tspan x="56" dy="14">strony)</tspan></text>
+<text x="190" y="78" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="190">głowa, kończyny górne,</tspan><tspan x="190" dy="14">klatka piersiowa</tspan></text>
+<text x="54" y="104" font-size="12.5" font-weight="500" fill="currentColor">ż. główna górna</text>
+<text x="320" y="474" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">aorta</text>
+<text x="294" y="656" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">tętnice</text>
+<text x="104" y="656" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">żyły</text>
+<text x="205" y="696" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">naczynia włosowate narządów</text>
+<text x="205" y="715" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="205">brzuch, miednica,</tspan><tspan x="205" dy="14">kończyny dolne</tspan></text>
+<text x="54" y="606" font-size="12.5" font-weight="500" fill="currentColor">ż. główna dolna</text>
+<text x="226" y="612" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle">krążenie duże</text>
+<text x="204" y="507" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle">krążenie wrotne</text>
+<text x="231" y="525" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">ż. wrotna</text>
+<text x="54" y="528" font-size="12.5" font-weight="500" fill="currentColor">żż. wątrobowe</text>
+<text x="178" y="568" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">wątroba</text>
+<text x="322" y="568" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="322">żołądek, jelita,</tspan><tspan x="322" dy="14">śledziona, trzustka</tspan></text>
+<text x="56" y="474" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="56">zatoka wieńcowa</tspan><tspan x="56" dy="14">(żyły serca)</tspan></text>
+<text x="31" y="748" font-size="12.5" font-weight="500" fill="currentColor">czerwony – krew utlenowana</text>
+<text x="241" y="748" font-size="12.5" font-weight="500" fill="currentColor">niebieski – krew żylna</text>
+</svg>

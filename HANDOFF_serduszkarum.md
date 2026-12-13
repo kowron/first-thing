@@ -1,0 +1,69 @@
+# Handoff: Serduszkarum (krwionośny + oddechowy) → Brzuszek (pokarmowy + moczowo-płciowy)
+
+Notatka dla kolejnej sesji. Wszystko, co potrzebne do dalszej pracy bez historii czatu.
+
+## 1. Co jest gdzie
+
+| Co | Gdzie |
+|---|---|
+| Serduszkarum – opublikowana strona | https://claude.ai/artifact/2KNo9qSEC8jpVu71tZj3zr (publikacja: `site/index.html` + `fonts.css`) |
+| Czaszkarum (poprzedni projekt) | https://claude.ai/artifact/W5xh5Vxd9EMYANLN4iKy4K |
+| Źródła Serduszkarum | `serduszkarum/` w tym repozytorium (kopia z katalogu roboczego sesji) |
+| Skany Bochenka, bajers, Netter | Dropbox użytkownika (link podaje użytkownik); **nie ma ich w repozytorium i nie wolno ich tu dodawać** |
+
+Repozytorium jest **publiczne**: nie zapisywać skanów podręczników, tekstu z rozpoznania skanów (OCR), bajersa, zdjęć preparatów, bazy pytań z cudzymi odpowiedziami ani danych osobowych. Pracować tylko na gałęzi `ccr-79d058ec-io05az`, bez PR, chyba że użytkownik poprosi.
+
+## 2. Budowanie i publikacja
+
+```
+cd serduszkarum
+python3 -I tools/build_site.py --out site      # musi zakończyć się: "Latin terms in Bazum without English: 0", "MISSING ENGLISH … +0", bez WARNINGS
+```
+- Publikacja: narzędzie Artifact, `site/index.html` + `files: {"fonts.css": "site/fonts.css"}`, ten sam `url` (aktualizacja w miejscu). Strona ma zadeklarowane możliwości `db` + `user` (zapis postępu na koncie) – deklaracja przechodzi sama.
+- Atlas (mapa naczyń / oddechowy): źródła silnika w `atlas/src/*.js`, składane przez `atlas/asm.sh` do `tools/app_mapa_tetnic.js|css` (ścieżki w skrypcie zakładają układ katalogu roboczego `work_mapa/max/`; po zmianie danych `data/mapa_*.json` trzeba złożyć ponownie).
+- Testy w `tests/` (Playwright, ładują `file://…/site/index.html`; przy pierwszym wejściu trzeba kliknąć `#langbox [data-v=la]`).
+
+## 3. Formaty danych
+
+**`data/bazum_src.md`** – pytania z bazy z własnymi odpowiedziami.
+- Nagłówek: `@cat id | nazwa | kolor`, `@sys id | Nazwa | cat,cat…` (osobna zakładka Bazum na układ), `@vol cat… | etykieta tomu`.
+- Pytanie: `=== id`, potem `t:`, `cat:`, `pri:` (0–3), `grp:`, `read: strony | etykieta`, opcjonalnie `note:`, `en: łacina = English`.
+- Treść: `## Nagłówek | s. X` i punkty `1. **hasło** – tekst`, zagnieżdżenia `   - …` (3 spacje na poziom); łacina w `*…*` (każda musi mieć angielski w `data/en_terms.json`, własne tłumaczenia z `~`).
+- Nagłówek sekcji z `{drzewko}` na końcu rysuje zagnieżdżoną listę jako diagram drzewa.
+- Kategorie `analog-*` = pytania analogiczne (na końcu listy, plakietka „analogiczne”).
+
+**`data/notatka/*.md`** – notatki: `# Tytuł – podtytuł`, `@vol`, `## Dział (s. X–Y)`, `###`/`####` jednostki do odhaczania, punkty `- ! ważne / - zwykłe / - ~ szczegół`, `**hasło** – tekst`, łacina `*…*`.
+
+**`data/lacina.json`** – słownictwo: `worlds[] → sections[] → items[{pl, la, en, spl?, sla?, sen?}]`. Klucz postępu = `pl|la`, więc ta sama para w dwóch trybach ma wspólny postęp. Tryb `preparaty` = „Na preparatach (źródło: bajers)”.
+
+## 4. Zasady użytkownika (obowiązują dalej)
+
+- Odpowiedzi krótkie, po polsku. Użytkownik jest studentem medycyny, uczy się głównie na telefonie/tablecie.
+- **Tylko Bochenek.** Treść bezpośrednio z tekstu książki, nie z notatek (notatki tylko jako spis). Żadnych informacji z zewnątrz; błędów Bochenka nie poprawiać, chyba że użytkownik powie, że prowadzący wskazał błąd.
+- Polskich nazw nie wymyślać. Łacina tak, jak podaje Bochenek (pisownia współczesna). Angielski tylko z FIPAT; własne tłumaczenia oznaczone `~`.
+- Skany użytkownika to stare wydanie – nazwy mogą się różnić od jego książki (np. fałd kieszonki krtaniowej = fałd przedsionkowy). Gdy użytkownik cytuje nowe wydanie, przyjąć jego nazwy i dopisać starą w nawiasie.
+- Zmienności/odmiany zawsze pomijać. Bez unerwienia (nerwy są po układzie nerwowym). Topografia tylko wtedy, gdy kluczowa i nie czysto topograficzna. Śródpiersie pominąć.
+- W mięśniach krtani: bez przyczepów, za to dokładna czynność.
+- Bazum = fiszka, nie notatka; odpowiedź ma jednak pokrywać zakres pytania (nie 7 zdań na 7 stron).
+- Odpowiedzi z bazy pytań przygotowanych przez inne narzędzie (plik `baza.txt`, PDF-y bazy) – nie czytać.
+- Podział pracy: Fable – merytoryka notatek i wygląd; Opus – łacina/angielski, ryciny, mechaniczne zmiany w kodzie; Sonnet – zadania czysto mechaniczne. Limity agentów: Sonnet do 6 naraz, Opus do 2, Fable 1 (nigdy dwóch Fable jednocześnie).
+- Przed większą pracą pokazać plan i czekać na zatwierdzenie. Zatrzymywać się w czystych punktach.
+
+## 5. Stan Serduszkarum (wersja 42)
+
+- Bazum: 47 pytań krwionośny (42 + 5 analogicznych), 50 oddechowy (32 + 18 analogicznych). Stany pytania: nowe → „do powtórzenia” (znaczek) → „umiem” po drugim przerobieniu przy kolejnym otwarciu. Postęp Bazum jest tylko w przeglądarce (bez zapisu na koncie).
+- Łacina: 5 trybów (serce, tętnice, żyły, oddechowy, na preparatach), szufladka = każda nazwa nietrafiona za pierwszym razem.
+- Notatki: serce, naczynia, oddechowy; jednostki do odhaczania, „Rozwiń wszystkie”, dopiski rysikiem/tekstem.
+- Wymienianka, Atlas (tętnice, żyły, oddechowy).
+- Otwarte: postęp Bazum na koncie (zaproponowane, bez decyzji); nazwy z nowego wydania w notatce oddechowej; przyczepy mięśni w pytaniach analogicznych o chrząstkach krtani.
+
+## 6. Następny projekt: „Brzuszek” – układ pokarmowy i moczowo-płciowy (zatwierdzony plan)
+
+Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama ustna (wargi, policzki, zęby, język, okolica podjęzykowa), podniebienie, gruczoły jamy ustnej; gardło; przełyk; żołądek; jelito cienkie; jelito grube; wątroba, trzustka, drogi żółciowe; otrzewna; schemat układu moczowego, nerka, nefron, osłonki nerki, drogi wyprowadzające mocz, cewka moczowa męska i żeńska; narządy płciowe żeńskie i męskie.
+
+- Osobna strona (nowy link), ten sam silnik, nowa nazwa bez „-rum” i nowa kolorystyka – ma być ładniejsza niż Serduszkarum (wygląd robi Fable).
+- Zakładki: Bazum (pusta, pytań jeszcze nie ma), Łacina, Notatki. Wymienianka i Atlas – nie teraz.
+- **Notatki = główny cel**: forma podręcznika do nauki bez książki, ok. 40% krótsza od Bochenka, z prawdziwym tłumaczeniem, przejrzysta, z jednostkami do chowania i dopiskami. Pomijać: histologię i cytologię (nabłonki itd.), zmienności, rozwój, unerwienie, większość przyczepów mięśni, większość „stosunków ogólnych”. Układ według tematów ćwiczeń. Najpierw rozdział próbny (żołądek) do akceptacji stylu.
+- Ryciny: własne schematy (nie skany – prawa autorskie), rysuje Opus; treść ryciny ustala Fable.
+- Łacina z podziałem na działy + tryb „Na preparatach (źródło: bajers)” dla obu układów: całość robi Opus (podpisy z bajersa → nazwy z Bochenka → angielski z FIPAT).
+- Źródła: tom o układzie trawiennym (Dropbox: „Anatomia Człowieka - II - Układ Trawienny.pdf”) i część moczowo-płciowa tomu IV (ten sam plik co oddechowy).

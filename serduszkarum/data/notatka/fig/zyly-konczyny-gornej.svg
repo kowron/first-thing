@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 664" role="img" aria-label="Żyły powierzchowne kończyny górnej">
+<title>Żyły powierzchowne kończyny górnej</title>
+<path d="M30 10L350 10C350 200 346 360 340 400C334 450 330 500 326 548C342 570 344 600 330 618Q190 640 50 618C36 600 38 570 54 548C50 500 46 450 40 400C34 360 30 200 30 10Z" stroke="currentColor" stroke-width="1" stroke-opacity=".3" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M10 58L370 58" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 128L370 128" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 258L370 258" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 384L370 384" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M190 88L190 22" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M190 132L190 88" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M60 568C52 528 52 488 52 448L52 170C52 130 130 104 186 98" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M310 568C318 528 318 488 318 448L318 258C318 238 250 224 197 222" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M184 380L184 142C184 136 190 136 190 130" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M196 380L196 142C196 136 190 136 190 130" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M52 414C140 406 240 388 318 372" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M190 556L190 397" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M70 572C110 560 150 590 190 576S270 560 310 572" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M76 592C120 582 160 606 200 594S280 584 304 594" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M110 566C116 580 118 592 112 604" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M160 578C166 588 166 598 160 608" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M220 572C226 584 228 594 222 604" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M268 566C272 578 274 590 270 602" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M190 16L194.9 25L185.1 25Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="318" cy="258" r="5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-opacity=".8"/>
+<path d="M52 330L56.4 338L47.6 338Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M52 520L56.4 528L47.6 528Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M318 330L322.4 338L313.6 338Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M318 520L322.4 528L313.6 528Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M184 300L188.4 308L179.6 308Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M196 300L200.4 308L191.6 308Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M190 424L194.4 432L185.6 432Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<text x="370" y="52" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">I żebro</text>
+<text x="370" y="109" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="370">dolny brzeg m.</tspan><tspan x="370" dy="14">piersiowego większego</tspan></text>
+<text x="76" y="252" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">połowa ramienia</text>
+<text x="76" y="378" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">zgięcie łokciowe</text>
+<text x="181" y="40" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. podobojczykowa</text>
+<text x="199" y="84" font-size="12.5" font-weight="500" fill="currentColor">ż. pachowa</text>
+<text x="203" y="196" font-size="12.5" font-weight="500" fill="currentColor">żż. ramienne</text>
+<text x="61" y="490" font-size="12.5" font-weight="500" fill="currentColor">ż. odpromieniowa</text>
+<text x="59" y="182" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75"><tspan x="59">bruzda</tspan><tspan x="59" dy="13">naramienno-piersiowa</tspan></text>
+<text x="180" y="88" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">→ ż. pachowa</text>
+<text x="309" y="320" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. odłokciowa</text>
+<text x="300" y="212" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">→ ż. ramienna</text>
+<text x="64" y="434" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="64">ż. pośrodkowa</tspan><tspan x="64" dy="14">łokcia</tspan></text>
+<text x="199" y="488" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="199">ż. pośrodkowa</tspan><tspan x="199" dy="14">przedramienia</tspan></text>
+<text x="190" y="632" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">sieć żylna grzbietowa ręki</text>
+<text x="14" y="656" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">strona promieniowa</text>
+<text x="366" y="656" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">strona łokciowa</text>
+</svg>

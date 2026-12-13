@@ -1,0 +1,2034 @@
+{
+ "secs": [
+  {
+   "id": "serce",
+   "name": "Serce",
+   "pc": "m",
+   "lead": "Jamy, zastawki, ściana, naczynia i osierdzie.",
+   "decks": [
+    {
+     "id": "s-jamy",
+     "name": "Jamy i zastawki",
+     "cards": [
+      {
+       "id": "s-pp",
+       "t": "Prawy przedsionek",
+       "w": "co do niego uchodzi",
+       "items": [
+        [
+         "żyła główna górna",
+         "v. cava superior",
+         "ściana górna, bez zastawki"
+        ],
+        [
+         "żyła główna dolna",
+         "v. cava inferior",
+         "ściana tylna, z zastawką"
+        ],
+        [
+         "zatoka wieńcowa",
+         "sinus coronarius",
+         "ściana tylna, z zastawką"
+        ],
+        [
+         "żyły przednie serca",
+         "vv. cordis anteriores",
+         "ściana boczna"
+        ],
+        [
+         "żyły najmniejsze serca",
+         "vv. cordis minimae",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-lp",
+       "t": "Lewy przedsionek",
+       "w": "co do niego uchodzi",
+       "items": [
+        [
+         "żyła płucna prawa górna",
+         "v. pulmonalis dextra superior",
+         ""
+        ],
+        [
+         "żyła płucna prawa dolna",
+         "v. pulmonalis dextra inferior",
+         ""
+        ],
+        [
+         "żyła płucna lewa górna",
+         "v. pulmonalis sinistra superior",
+         ""
+        ],
+        [
+         "żyła płucna lewa dolna",
+         "v. pulmonalis sinistra inferior",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-ztr",
+       "t": "Zastawka trójdzielna",
+       "w": "płatki",
+       "items": [
+        [
+         "płatek przedni",
+         "cuspis anterior",
+         ""
+        ],
+        [
+         "płatek tylny",
+         "cuspis posterior",
+         ""
+        ],
+        [
+         "płatek przegrodowy",
+         "cuspis septalis",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-zdw",
+       "t": "Zastawka dwudzielna",
+       "w": "płatki",
+       "items": [
+        [
+         "płatek przedni",
+         "cuspis anterior",
+         ""
+        ],
+        [
+         "płatek tylny",
+         "cuspis posterior",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-zao",
+       "t": "Zastawka aorty",
+       "w": "płatki półksiężycowate",
+       "items": [
+        [
+         "płatek półksiężycowaty tylny",
+         "valvula semilunaris posterior",
+         ""
+        ],
+        [
+         "płatek półksiężycowaty prawy",
+         "valvula semilunaris dextra",
+         "nad nim odchodzi t. wieńcowa prawa"
+        ],
+        [
+         "płatek półksiężycowaty lewy",
+         "valvula semilunaris sinistra",
+         "nad nim odchodzi t. wieńcowa lewa"
+        ]
+       ]
+      },
+      {
+       "id": "s-zpp",
+       "t": "Zastawka pnia płucnego",
+       "w": "płatki półksiężycowate",
+       "items": [
+        [
+         "płatek półksiężycowaty przedni",
+         "valvula semilunaris anterior",
+         ""
+        ],
+        [
+         "płatek półksiężycowaty prawy",
+         "valvula semilunaris dextra",
+         ""
+        ],
+        [
+         "płatek półksiężycowaty lewy",
+         "valvula semilunaris sinistra",
+         ""
+        ]
+       ]
+      }
+     ],
+     "la": "cor"
+    },
+    {
+     "id": "s-sciana",
+     "name": "Ściana i układ przewodzący",
+     "cards": [
+      {
+       "id": "s-warstwy",
+       "t": "Ściana serca",
+       "w": "warstwy od wewnątrz",
+       "items": [
+        [
+         "wsierdzie",
+         "endocardium",
+         ""
+        ],
+        [
+         "śródsierdzie",
+         "myocardium",
+         "szkielet serca, mięsień sercowy, układ przewodzący"
+        ],
+        [
+         "nasierdzie",
+         "epicardium",
+         "blaszka trzewna osierdzia surowiczego"
+        ]
+       ]
+      },
+      {
+       "id": "s-szkielet",
+       "t": "Szkielet serca",
+       "w": "składniki",
+       "items": [
+        [
+         "pierścienie włókniste",
+         "anuli fibrosi",
+         "cztery – dokoła ujść"
+        ],
+        [
+         "trójkąt włóknisty prawy",
+         "trigonum fibrosum dextrum",
+         "przechodzi przez niego pęczek przedsionkowo-komorowy"
+        ],
+        [
+         "trójkąt włóknisty lewy",
+         "trigonum fibrosum sinistrum",
+         ""
+        ],
+        [
+         "część błoniasta przegrody międzykomorowej",
+         "pars membranacea septi interventricularis",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-przew",
+       "t": "Układ przewodzący serca",
+       "w": "części po kolei",
+       "items": [
+        [
+         "węzeł zatokowo-przedsionkowy",
+         "nodus sinuatrialis",
+         "przedni brzeg ujścia żyły głównej górnej"
+        ],
+        [
+         "węzeł przedsionkowo-komorowy",
+         "nodus atrioventricularis",
+         "dno prawego przedsionka, nad trójkątem włóknistym prawym"
+        ],
+        [
+         "pęczek przedsionkowo-komorowy – pień",
+         "truncus fasciculi atrioventricularis",
+         "przez trójkąt włóknisty prawy"
+        ],
+        [
+         "odnoga prawa",
+         "crus dextrum",
+         "do beleczki przegrodowo-brzeżnej"
+        ],
+        [
+         "odnoga lewa",
+         "crus sinistrum",
+         "odgałęzienie przednie i tylne"
+        ],
+        [
+         "włókna Purkinjego",
+         "",
+         "rozgałęzienia końcowe; przez beleczki mięśniowe ku podstawie komór"
+        ]
+       ]
+      }
+     ],
+     "la": "myocardium"
+    },
+    {
+     "id": "s-nacz",
+     "name": "Naczynia serca i osierdzie",
+     "cards": [
+      {
+       "id": "s-twl",
+       "t": "Tętnica wieńcowa lewa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "gałąź międzykomorowa przednia",
+         "r. interventricularis anterior",
+         "do koniuszka"
+        ],
+        [
+         "gałąź okalająca",
+         "r. circumflexus",
+         "w bruździe wieńcowej w lewo"
+        ]
+       ]
+      },
+      {
+       "id": "s-twp",
+       "t": "Tętnica wieńcowa prawa",
+       "w": "gałąź końcowa i co unaczynia",
+       "items": [
+        [
+         "gałąź międzykomorowa tylna",
+         "r. interventricularis posterior",
+         ""
+        ],
+        [
+         "prawa połowa serca i tylna 1/3 przegrody",
+         "",
+         ""
+        ],
+        [
+         "węzeł zatokowo-przedsionkowy i większość układu przewodzącego",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-zatw",
+       "t": "Zatoka wieńcowa",
+       "w": "dopływy",
+       "items": [
+        [
+         "żyła wielka serca",
+         "v. cordis magna",
+         "bruzda międzykomorowa przednia"
+        ],
+        [
+         "żyła mała serca",
+         "v. cordis parva",
+         "prawa część bruzdy wieńcowej"
+        ],
+        [
+         "żyła średnia serca",
+         "v. cordis media",
+         "bruzda międzykomorowa tylna"
+        ],
+        [
+         "żyła tylna komory lewej",
+         "v. posterior ventriculi sinistri",
+         ""
+        ],
+        [
+         "żyła skośna przedsionka lewego",
+         "v. obliqua atrii sinistri",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-osierdzie",
+       "t": "Osierdzie",
+       "w": "warstwy i zatoki",
+       "items": [
+        [
+         "osierdzie włókniste",
+         "pericardium fibrosum",
+         ""
+        ],
+        [
+         "osierdzie surowicze – blaszka ścienna",
+         "lamina parietalis",
+         ""
+        ],
+        [
+         "osierdzie surowicze – blaszka trzewna",
+         "lamina visceralis",
+         "nasierdzie"
+        ],
+        [
+         "jama osierdzia",
+         "cavum pericardii",
+         ""
+        ],
+        [
+         "zatoka poprzeczna osierdzia",
+         "sinus transversus pericardii",
+         "za aortą i pniem płucnym, przed przedsionkami"
+        ],
+        [
+         "zatoka skośna osierdzia",
+         "sinus obliquus pericardii",
+         "za lewym przedsionkiem"
+        ]
+       ]
+      }
+     ],
+     "la": "vasa cordis, pericardium"
+    }
+   ]
+  },
+  {
+   "id": "tetnice",
+   "name": "Tętnice",
+   "pc": "t",
+   "lead": "Pień główny i to, co od niego odchodzi – po kolei.",
+   "decks": [
+    {
+     "id": "t-aorta",
+     "name": "Aorta",
+     "cards": [
+      {
+       "id": "t-luk",
+       "t": "Łuk aorty",
+       "w": "gałęzie",
+       "items": [
+        [
+         "pień ramienno-głowowy",
+         "truncus brachiocephalicus",
+         "→ t. szyjna wspólna prawa i podobojczykowa prawa"
+        ],
+        [
+         "tętnica szyjna wspólna lewa",
+         "a. carotis communis sinistra",
+         ""
+        ],
+        [
+         "tętnica podobojczykowa lewa",
+         "a. subclavia sinistra",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "t-aop",
+       "t": "Aorta piersiowa",
+       "w": "gałęzie trzewne i ścienne",
+       "items": [
+        [
+         "gałęzie oskrzelowe",
+         "rr. bronchiales",
+         "trzewne"
+        ],
+        [
+         "gałęzie przełykowe",
+         "rr. esophagei",
+         "trzewne"
+        ],
+        [
+         "gałęzie śródpiersiowe",
+         "rr. mediastinales",
+         "trzewne"
+        ],
+        [
+         "gałęzie osierdziowe",
+         "rr. pericardiaci",
+         "trzewne"
+        ],
+        [
+         "tętnice przeponowe górne",
+         "aa. phrenicae superiores",
+         "ścienne"
+        ],
+        [
+         "tętnice międzyżebrowe tylne",
+         "aa. intercostales posteriores",
+         "ścienne, III–XI"
+        ],
+        [
+         "tętnica podżebrowa",
+         "a. subcostalis",
+         "ścienna"
+        ]
+       ]
+      },
+      {
+       "id": "t-aob",
+       "t": "Aorta brzuszna",
+       "w": "gałęzie w grupach",
+       "items": [
+        [
+         "tętnice przeponowe dolne",
+         "aa. phrenicae inferiores",
+         "ścienne"
+        ],
+        [
+         "tętnice lędźwiowe",
+         "aa. lumbales",
+         "ścienne, 4 pary"
+        ],
+        [
+         "tętnice nadnerczowe środkowe",
+         "aa. suprarenales mediae",
+         "trzewne parzyste"
+        ],
+        [
+         "tętnice nerkowe",
+         "aa. renales",
+         "trzewne parzyste"
+        ],
+        [
+         "tętnice jądrowe albo jajnikowe",
+         "aa. testiculares / ovaricae",
+         "trzewne parzyste"
+        ],
+        [
+         "pień trzewny",
+         "truncus coeliacus",
+         "trzewna nieparzysta"
+        ],
+        [
+         "tętnica krezkowa górna",
+         "a. mesenterica superior",
+         "trzewna nieparzysta"
+        ],
+        [
+         "tętnica krezkowa dolna",
+         "a. mesenterica inferior",
+         "trzewna nieparzysta"
+        ],
+        [
+         "tętnice biodrowe wspólne",
+         "aa. iliacae communes",
+         "końcowe"
+        ],
+        [
+         "tętnica krzyżowa pośrodkowa",
+         "a. sacralis mediana",
+         "końcowa"
+        ]
+       ]
+      },
+      {
+       "id": "t-trz",
+       "t": "Pień trzewny",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica żołądkowa lewa",
+         "a. gastrica sinistra",
+         ""
+        ],
+        [
+         "tętnica wątrobowa wspólna",
+         "a. hepatica communis",
+         ""
+        ],
+        [
+         "tętnica śledzionowa",
+         "a. lienalis",
+         ""
+        ]
+       ]
+      }
+     ],
+     "la": "aorta"
+    },
+    {
+     "id": "t-glowa",
+     "name": "Głowa i szyja",
+     "cards": [
+      {
+       "id": "t-sz-zewn",
+       "t": "Tętnica szyjna zewnętrzna",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica tarczowa górna",
+         "a. thyroidea superior",
+         "przednia"
+        ],
+        [
+         "tętnica językowa",
+         "a. lingualis",
+         "przednia"
+        ],
+        [
+         "tętnica twarzowa",
+         "a. facialis",
+         "przednia"
+        ],
+        [
+         "tętnica gardłowa wstępująca",
+         "a. pharyngea ascendens",
+         "przyśrodkowa"
+        ],
+        [
+         "tętnica potyliczna",
+         "a. occipitalis",
+         "tylna"
+        ],
+        [
+         "tętnica uszna tylna",
+         "a. auricularis posterior",
+         "tylna"
+        ],
+        [
+         "tętnica skroniowa powierzchowna",
+         "a. temporalis superficialis",
+         "końcowa"
+        ],
+        [
+         "tętnica szczękowa",
+         "a. maxillaris",
+         "końcowa"
+        ]
+       ]
+      },
+      {
+       "id": "t-twarz",
+       "t": "Tętnica twarzowa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica podniebienna wstępująca",
+         "a. palatina ascendens",
+         "na szyi"
+        ],
+        [
+         "gałąź migdałkowa",
+         "r. tonsillaris",
+         "na szyi"
+        ],
+        [
+         "tętnica podbródkowa",
+         "a. submentalis",
+         "na szyi"
+        ],
+        [
+         "gałęzie gruczołowe",
+         "rr. glandulares",
+         "na szyi"
+        ],
+        [
+         "tętnica wargowa dolna",
+         "a. labialis inferior",
+         "na twarzy"
+        ],
+        [
+         "tętnica wargowa górna",
+         "a. labialis superior",
+         "na twarzy"
+        ],
+        [
+         "tętnica kątowa",
+         "a. angularis",
+         "końcowa"
+        ]
+       ]
+      },
+      {
+       "id": "t-szczek",
+       "t": "Tętnica szczękowa",
+       "w": "gałęzie w trzech częściach",
+       "items": [
+        [
+         "tętnica uszna głęboka",
+         "a. auricularis profunda",
+         "część żuchwowa"
+        ],
+        [
+         "tętnica bębenkowa przednia",
+         "a. tympanica anterior",
+         "część żuchwowa"
+        ],
+        [
+         "tętnica oponowa środkowa",
+         "a. meningea media",
+         "część żuchwowa"
+        ],
+        [
+         "tętnica zębodołowa dolna",
+         "a. alveolaris inferior",
+         "część żuchwowa"
+        ],
+        [
+         "tętnica żwaczowa",
+         "a. masseterica",
+         "część podskroniowa"
+        ],
+        [
+         "tętnice skroniowe głębokie",
+         "aa. temporales profundae",
+         "część podskroniowa"
+        ],
+        [
+         "gałęzie skrzydłowe",
+         "rr. pterygoidei",
+         "część podskroniowa"
+        ],
+        [
+         "tętnica policzkowa",
+         "a. buccalis",
+         "część podskroniowa"
+        ],
+        [
+         "tętnica zębodołowa górna tylna",
+         "a. alveolaris superior posterior",
+         "część skrzydłowo-podniebienna"
+        ],
+        [
+         "tętnica podoczodołowa",
+         "a. infraorbitalis",
+         "część skrzydłowo-podniebienna"
+        ],
+        [
+         "tętnica podniebienna zstępująca",
+         "a. palatina descendens",
+         "część skrzydłowo-podniebienna"
+        ],
+        [
+         "tętnica kanału skrzydłowego",
+         "a. canalis pterygoidei",
+         "część skrzydłowo-podniebienna"
+        ],
+        [
+         "tętnica klinowo-podniebienna",
+         "a. sphenopalatina",
+         "część skrzydłowo-podniebienna"
+        ]
+       ]
+      },
+      {
+       "id": "t-podob",
+       "t": "Tętnica podobojczykowa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica kręgowa",
+         "a. vertebralis",
+         ""
+        ],
+        [
+         "tętnica piersiowa wewnętrzna",
+         "a. thoracica interna",
+         ""
+        ],
+        [
+         "pień tarczowo-szyjny",
+         "truncus thyrocervicalis",
+         "→ tarczowa dolna, poprzeczna szyi, nadłopatkowa"
+        ],
+        [
+         "pień żebrowo-szyjny",
+         "truncus costocervicalis",
+         "→ szyjna głęboka, międzyżebrowa najwyższa"
+        ]
+       ]
+      }
+     ],
+     "la": "caput et collum"
+    },
+    {
+     "id": "t-gorna",
+     "name": "Kończyna górna",
+     "cards": [
+      {
+       "id": "t-pach",
+       "t": "Tętnica pachowa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica piersiowa najwyższa",
+         "a. thoracica suprema",
+         ""
+        ],
+        [
+         "tętnica piersiowo-barkowa",
+         "a. thoracoacromialis",
+         ""
+        ],
+        [
+         "tętnica piersiowa boczna",
+         "a. thoracica lateralis",
+         ""
+        ],
+        [
+         "tętnica podłopatkowa",
+         "a. subscapularis",
+         "→ piersiowo-grzbietowa, okalająca łopatkę"
+        ],
+        [
+         "tętnica okalająca ramię przednia",
+         "a. circumflexa humeri anterior",
+         ""
+        ],
+        [
+         "tętnica okalająca ramię tylna",
+         "a. circumflexa humeri posterior",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "t-ram",
+       "t": "Tętnica ramienna",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica głęboka ramienia",
+         "a. profunda brachii",
+         "z nerwem promieniowym"
+        ],
+        [
+         "tętnica poboczna łokciowa górna",
+         "a. collateralis ulnaris superior",
+         ""
+        ],
+        [
+         "tętnica poboczna łokciowa dolna",
+         "a. collateralis ulnaris inferior",
+         ""
+        ],
+        [
+         "tętnica promieniowa",
+         "a. radialis",
+         "końcowa"
+        ],
+        [
+         "tętnica łokciowa",
+         "a. ulnaris",
+         "końcowa"
+        ]
+       ]
+      },
+      {
+       "id": "t-prom",
+       "t": "Tętnica promieniowa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica wsteczna promieniowa",
+         "a. recurrens radialis",
+         ""
+        ],
+        [
+         "gałąź dłoniowa powierzchowna",
+         "r. palmaris superficialis",
+         "do łuku dłoniowego powierzchownego"
+        ],
+        [
+         "tętnica główna kciuka",
+         "a. princeps pollicis",
+         ""
+        ],
+        [
+         "łuk dłoniowy głęboki",
+         "arcus palmaris profundus",
+         "zakończenie"
+        ]
+       ]
+      },
+      {
+       "id": "t-lok",
+       "t": "Tętnica łokciowa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica wsteczna łokciowa",
+         "a. recurrens ulnaris",
+         ""
+        ],
+        [
+         "tętnica międzykostna wspólna",
+         "a. interossea communis",
+         "→ przednia i tylna"
+        ],
+        [
+         "gałąź dłoniowa głęboka",
+         "r. palmaris profundus",
+         "do łuku dłoniowego głębokiego"
+        ],
+        [
+         "łuk dłoniowy powierzchowny",
+         "arcus palmaris superficialis",
+         "zakończenie"
+        ]
+       ]
+      },
+      {
+       "id": "t-luki",
+       "t": "Łuki dłoniowe",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnice dłoniowe wspólne palców",
+         "aa. digitales palmares communes",
+         "od łuku powierzchownego, trzy"
+        ],
+        [
+         "tętnice dłoniowe właściwe palców",
+         "aa. digitales palmares propriae",
+         "po dwie od każdej wspólnej"
+        ],
+        [
+         "tętnice dłoniowe śródręcza",
+         "aa. metacarpeae palmares",
+         "od łuku głębokiego, trzy"
+        ],
+        [
+         "gałęzie przeszywające",
+         "rr. perforantes",
+         "od tętnic dłoniowych śródręcza, do tętnic grzbietowych śródręcza"
+        ]
+       ]
+      }
+     ],
+     "la": "membrum superius"
+    },
+    {
+     "id": "t-dolna",
+     "name": "Miednica i kończyna dolna",
+     "cards": [
+      {
+       "id": "t-bw",
+       "t": "Tętnica biodrowa wewnętrzna",
+       "w": "gałęzie ścienne i trzewne",
+       "items": [
+        [
+         "tętnica biodrowo-lędźwiowa",
+         "a. iliolumbalis",
+         "ścienna"
+        ],
+        [
+         "tętnice krzyżowe boczne",
+         "aa. sacrales laterales",
+         "ścienne"
+        ],
+        [
+         "tętnica zasłonowa",
+         "a. obturatoria",
+         "ścienna"
+        ],
+        [
+         "tętnica pośladkowa górna",
+         "a. glutea superior",
+         "ścienna"
+        ],
+        [
+         "tętnica pośladkowa dolna",
+         "a. glutea inferior",
+         "ścienna"
+        ],
+        [
+         "tętnica pępkowa",
+         "a. umbilicalis",
+         "trzewna"
+        ],
+        [
+         "tętnica pęcherzowa dolna",
+         "a. vesicalis inferior",
+         "trzewna"
+        ],
+        [
+         "tętnica nasieniowodu albo maciczna",
+         "a. ductus deferentis / a. uterina",
+         "trzewna"
+        ],
+        [
+         "tętnica odbytnicza środkowa",
+         "a. rectalis media",
+         "trzewna"
+        ],
+        [
+         "tętnica sromowa wewnętrzna",
+         "a. pudenda interna",
+         "trzewna"
+        ]
+       ]
+      },
+      {
+       "id": "t-bz",
+       "t": "Tętnica biodrowa zewnętrzna",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica nabrzuszna dolna",
+         "a. epigastrica inferior",
+         ""
+        ],
+        [
+         "tętnica okalająca biodro głęboka",
+         "a. circumflexa ilium profunda",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "t-udowa",
+       "t": "Tętnica udowa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica nabrzuszna powierzchowna",
+         "a. epigastrica superficialis",
+         ""
+        ],
+        [
+         "tętnica okalająca biodro powierzchowna",
+         "a. circumflexa ilium superficialis",
+         ""
+        ],
+        [
+         "tętnice sromowe zewnętrzne",
+         "aa. pudendae externae",
+         ""
+        ],
+        [
+         "tętnica głęboka uda",
+         "a. profunda femoris",
+         "→ okalające udo, przeszywające"
+        ],
+        [
+         "tętnica zstępująca kolana",
+         "a. genus descendens",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "t-podkol",
+       "t": "Tętnica podkolanowa",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnice kolana",
+         "aa. genus",
+         "pięć: dwie górne, środkowa, dwie dolne"
+        ],
+        [
+         "tętnice łydkowe",
+         "aa. surales",
+         ""
+        ],
+        [
+         "tętnica piszczelowa przednia",
+         "a. tibialis anterior",
+         "końcowa; → tętnica grzbietowa stopy"
+        ],
+        [
+         "tętnica piszczelowa tylna",
+         "a. tibialis posterior",
+         "końcowa; → tętnice podeszwowe"
+        ]
+       ]
+      },
+      {
+       "id": "t-pt",
+       "t": "Tętnica piszczelowa tylna",
+       "w": "gałęzie",
+       "items": [
+        [
+         "tętnica strzałkowa",
+         "a. peronea",
+         ""
+        ],
+        [
+         "tętnica podeszwowa przyśrodkowa",
+         "a. plantaris medialis",
+         "końcowa"
+        ],
+        [
+         "tętnica podeszwowa boczna",
+         "a. plantaris lateralis",
+         "końcowa; tworzy łuk podeszwowy"
+        ]
+       ]
+      }
+     ],
+     "la": "pelvis, membrum inferius"
+    }
+   ]
+  },
+  {
+   "id": "zyly",
+   "name": "Żyły i krążenia",
+   "pc": "w",
+   "lead": "Żyła główna i jej dopływy; krążenie wrotne i płodowe; chłonka.",
+   "decks": [
+    {
+     "id": "z-glowne",
+     "name": "Żyły główne",
+     "cards": [
+      {
+       "id": "z-vcs",
+       "t": "Żyła główna górna",
+       "w": "z czego powstaje i dopływ",
+       "items": [
+        [
+         "żyła ramienno-głowowa prawa",
+         "v. brachiocephalica dextra",
+         "korzeń"
+        ],
+        [
+         "żyła ramienno-głowowa lewa",
+         "v. brachiocephalica sinistra",
+         "korzeń"
+        ],
+        [
+         "żyła nieparzysta",
+         "v. azygos",
+         "dopływ"
+        ]
+       ]
+      },
+      {
+       "id": "z-brc",
+       "t": "Żyła ramienno-głowowa",
+       "w": "z czego powstaje i dopływy",
+       "items": [
+        [
+         "żyła szyjna wewnętrzna",
+         "v. jugularis interna",
+         "korzeń"
+        ],
+        [
+         "żyła podobojczykowa",
+         "v. subclavia",
+         "korzeń"
+        ],
+        [
+         "żyły tarczowe dolne",
+         "vv. thyroideae inferiores",
+         ""
+        ],
+        [
+         "żyła kręgowa",
+         "v. vertebralis",
+         ""
+        ],
+        [
+         "żyła szyjna głęboka",
+         "v. cervicalis profunda",
+         ""
+        ],
+        [
+         "żyła piersiowa wewnętrzna",
+         "v. thoracica interna",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "z-az",
+       "t": "Żyła nieparzysta",
+       "w": "z czego powstaje i dopływy",
+       "items": [
+        [
+         "żyła lędźwiowa wstępująca prawa",
+         "v. lumbalis ascendens",
+         "początek – korzeń stały"
+        ],
+        [
+         "żyły międzyżebrowe tylne prawe",
+         "vv. intercostales posteriores dextrae",
+         "IV–XI"
+        ],
+        [
+         "żyła podżebrowa prawa",
+         "v. subcostalis dextra",
+         ""
+        ],
+        [
+         "żyła międzyżebrowa górna prawa",
+         "v. intercostalis superior dextra",
+         "z trzech górnych przestrzeni"
+        ],
+        [
+         "żyła nieparzysta krótka",
+         "v. hemiazygos",
+         ""
+        ],
+        [
+         "żyła nieparzysta krótka dodatkowa",
+         "v. hemiazygos accessoria",
+         ""
+        ],
+        [
+         "żyły przełykowe",
+         "vv. esophageae",
+         ""
+        ],
+        [
+         "żyły oskrzelowe",
+         "vv. bronchiales",
+         ""
+        ],
+        [
+         "żyły osierdziowe",
+         "vv. pericardiacae",
+         ""
+        ],
+        [
+         "żyły śródpiersiowe",
+         "vv. mediastinales",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "z-vci",
+       "t": "Żyła główna dolna",
+       "w": "z czego powstaje i dopływy",
+       "items": [
+        [
+         "żyły biodrowe wspólne",
+         "vv. iliacae communes",
+         "korzenie"
+        ],
+        [
+         "żyły przeponowe dolne",
+         "vv. phrenicae inferiores",
+         "ścienne"
+        ],
+        [
+         "żyły lędźwiowe",
+         "vv. lumbales",
+         "ścienne"
+        ],
+        [
+         "żyły wątrobowe",
+         "vv. hepaticae",
+         "trzewne"
+        ],
+        [
+         "żyły nerkowe",
+         "vv. renales",
+         "trzewne"
+        ],
+        [
+         "żyła nadnerczowa prawa",
+         "v. suprarenalis dextra",
+         "trzewna; lewa → żyła nerkowa lewa"
+        ],
+        [
+         "żyła jądrowa albo jajnikowa prawa",
+         "v. testicularis / ovarica dextra",
+         "trzewna; lewa → żyła nerkowa lewa"
+        ]
+       ]
+      }
+     ],
+     "la": "venae cavae"
+    },
+    {
+     "id": "z-glowa",
+     "name": "Głowa, szyja, kończyny",
+     "cards": [
+      {
+       "id": "z-ji",
+       "t": "Żyła szyjna wewnętrzna",
+       "w": "dopływy",
+       "items": [
+        [
+         "zatoka skalista dolna",
+         "sinus petrosus inferior",
+         ""
+        ],
+        [
+         "żyły gardłowe",
+         "vv. pharyngeae",
+         ""
+        ],
+        [
+         "żyła językowa",
+         "v. lingualis",
+         ""
+        ],
+        [
+         "żyła twarzowa",
+         "v. facialis",
+         ""
+        ],
+        [
+         "żyła potyliczna",
+         "v. occipitalis",
+         "częściowo"
+        ],
+        [
+         "żyły tarczowe górne",
+         "vv. thyroideae superiores",
+         ""
+        ],
+        [
+         "żyła tarczowa środkowa",
+         "v. thyroidea media",
+         "niestała"
+        ]
+       ]
+      },
+      {
+       "id": "z-je",
+       "t": "Żyła szyjna zewnętrzna",
+       "w": "z czego powstaje i dopływy",
+       "items": [
+        [
+         "żyła uszna tylna",
+         "v. auricularis posterior",
+         "korzeń tylny"
+        ],
+        [
+         "żyła potyliczna",
+         "v. occipitalis",
+         "korzeń tylny"
+        ],
+        [
+         "gałąź od żyły zażuchwowej",
+         "",
+         "korzeń przedni"
+        ],
+        [
+         "żyła nadłopatkowa",
+         "v. suprascapularis",
+         ""
+        ],
+        [
+         "żyły poprzeczne szyi",
+         "vv. transversae colli",
+         ""
+        ],
+        [
+         "żyła szyjna przednia",
+         "v. jugularis anterior",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "z-kg",
+       "t": "Żyły powierzchowne kończyny górnej",
+       "w": "wymienić",
+       "items": [
+        [
+         "sieć żylna grzbietowa ręki",
+         "rete venosum dorsale manus",
+         "początek"
+        ],
+        [
+         "żyła odpromieniowa",
+         "v. cephalica",
+         "→ żyła pachowa"
+        ],
+        [
+         "żyła odłokciowa",
+         "v. basilica",
+         "→ jedna z żył ramiennych"
+        ],
+        [
+         "żyła pośrodkowa łokcia",
+         "v. mediana cubiti",
+         ""
+        ],
+        [
+         "żyła pośrodkowa przedramienia",
+         "v. mediana antebrachii",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "z-sm",
+       "t": "Żyła odpiszczelowa",
+       "w": "dopływy",
+       "items": [
+        [
+         "żyła odpiszczelowa dodatkowa",
+         "v. saphena accessoria",
+         "na udzie"
+        ],
+        [
+         "żyła nabrzuszna powierzchowna",
+         "v. epigastrica superficialis",
+         "przy ujściu"
+        ],
+        [
+         "żyła okalająca biodro powierzchowna",
+         "v. circumflexa ilium superficialis",
+         "przy ujściu"
+        ],
+        [
+         "żyły sromowe zewnętrzne",
+         "vv. pudendae externae",
+         "przy ujściu"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "z-krazenia",
+     "name": "Krążenie wrotne, płodowe, chłonka",
+     "cards": [
+      {
+       "id": "z-wrotna",
+       "t": "Żyła wrotna",
+       "w": "korzenie i dopływy",
+       "items": [
+        [
+         "żyła krezkowa górna",
+         "v. mesenterica superior",
+         "korzeń"
+        ],
+        [
+         "żyła śledzionowa",
+         "v. lienalis",
+         "korzeń"
+        ],
+        [
+         "żyła krezkowa dolna",
+         "v. mesenterica inferior",
+         "zwykle do żyły śledzionowej"
+        ],
+        [
+         "żyła żołądkowa lewa",
+         "v. gastrica sinistra",
+         ""
+        ],
+        [
+         "żyła żołądkowa prawa",
+         "v. gastrica dextra",
+         ""
+        ],
+        [
+         "żyła pęcherzykowa",
+         "v. cystica",
+         ""
+        ],
+        [
+         "żyły przypępkowe",
+         "vv. paraumbilicales",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "z-zesp",
+       "t": "Zespolenia żyły wrotnej z żyłami głównymi",
+       "w": "gdzie",
+       "items": [
+        [
+         "przełyk",
+         "",
+         "żyła żołądkowa lewa ↔ żyły przełykowe → żyła nieparzysta"
+        ],
+        [
+         "odbytnica",
+         "",
+         "żyła odbytnicza górna ↔ żyły odbytnicze środkowe i dolne"
+        ],
+        [
+         "okolica pępka",
+         "",
+         "żyły przypępkowe ↔ żyły nabrzuszne"
+        ],
+        [
+         "przestrzeń zaotrzewnowa",
+         "",
+         "żyły okrężnicy ↔ żyły ścienne"
+        ]
+       ]
+      },
+      {
+       "id": "z-plod",
+       "t": "Krążenie płodowe",
+       "w": "połączenia po kolei",
+       "items": [
+        [
+         "żyła pępkowa",
+         "v. umbilicalis",
+         "łożysko → lewa gałąź żyły wrotnej"
+        ],
+        [
+         "przewód żylny",
+         "ductus venosus",
+         "mniejszy strumień, wprost → żyła główna dolna"
+        ],
+        [
+         "otwór owalny",
+         "foramen ovale",
+         "prawy → lewy przedsionek"
+        ],
+        [
+         "przewód tętniczy",
+         "ductus arteriosus",
+         "pień płucny → aorta"
+        ],
+        [
+         "tętnice pępkowe",
+         "aa. umbilicales",
+         "od tętnic biodrowych wewnętrznych → łożysko"
+        ]
+       ]
+      },
+      {
+       "id": "z-pozost",
+       "t": "Pozostałości krążenia płodowego",
+       "w": "co po czym zostaje",
+       "items": [
+        [
+         "więzadło obłe wątroby",
+         "lig. teres hepatis",
+         "po żyle pępkowej"
+        ],
+        [
+         "więzadło żylne",
+         "lig. venosum",
+         "po przewodzie żylnym"
+        ],
+        [
+         "dół owalny",
+         "fossa ovalis",
+         "po otworze owalnym"
+        ],
+        [
+         "więzadło tętnicze",
+         "lig. arteriosum",
+         "po przewodzie tętniczym"
+        ],
+        [
+         "więzadła pępkowe przyśrodkowe",
+         "ligg. umbilicalia medialia",
+         "po tętnicach pępkowych"
+        ]
+       ]
+      },
+      {
+       "id": "z-ductus",
+       "t": "Przewód piersiowy",
+       "w": "korzenie i pnie przy ujściu",
+       "items": [
+        [
+         "pień lędźwiowy prawy",
+         "truncus lumbalis dexter",
+         "korzeń"
+        ],
+        [
+         "pień lędźwiowy lewy",
+         "truncus lumbalis sinister",
+         "korzeń"
+        ],
+        [
+         "pień jelitowy",
+         "truncus intestinalis",
+         "korzeń"
+        ],
+        [
+         "pień szyjny lewy",
+         "truncus jugularis sinister",
+         "przy ujściu"
+        ],
+        [
+         "pień podobojczykowy lewy",
+         "truncus subclavius sinister",
+         "przy ujściu"
+        ],
+        [
+         "pień oskrzelowo-śródpiersiowy przedni lewy",
+         "truncus bronchomediastinalis anterior",
+         "przy ujściu; tylny uchodzi poniżej kąta żylnego"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oddech",
+   "name": "Układ oddechowy",
+   "pc": "s",
+   "lead": "Nos, krtań, płuca i opłucna.",
+   "decks": [
+    {
+     "id": "o-nos",
+     "name": "Jama nosowa",
+     "cards": [
+      {
+       "id": "o-sciana",
+       "t": "Ściana boczna jamy nosowej",
+       "w": "twory",
+       "items": [
+        [
+         "małżowina nosowa górna",
+         "concha nasalis superior",
+         ""
+        ],
+        [
+         "małżowina nosowa środkowa",
+         "concha nasalis media",
+         ""
+        ],
+        [
+         "małżowina nosowa dolna",
+         "concha nasalis inferior",
+         ""
+        ],
+        [
+         "przewód nosowy górny",
+         "meatus nasi superior",
+         ""
+        ],
+        [
+         "przewód nosowy środkowy",
+         "meatus nasi medius",
+         ""
+        ],
+        [
+         "przewód nosowy dolny",
+         "meatus nasi inferior",
+         ""
+        ],
+        [
+         "zachyłek klinowo-sitowy",
+         "recessus sphenoethmoidalis",
+         ""
+        ],
+        [
+         "puszka sitowa",
+         "bulla ethmoidalis",
+         "przewód środkowy"
+        ],
+        [
+         "wyrostek haczykowaty",
+         "processus uncinatus",
+         "przewód środkowy"
+        ],
+        [
+         "rozwór półksiężycowaty",
+         "hiatus semilunaris",
+         "między puszką a wyrostkiem"
+        ]
+       ]
+      },
+      {
+       "id": "o-ujscia",
+       "t": "Zatoki przynosowe",
+       "w": "dokąd uchodzą",
+       "items": [
+        [
+         "zatoka szczękowa",
+         "sinus maxillaris",
+         "→ przewód nosowy środkowy"
+        ],
+        [
+         "zatoka czołowa",
+         "sinus frontalis",
+         "→ przewód nosowy środkowy"
+        ],
+        [
+         "komórki sitowe przednie",
+         "cellulae ethmoidales anteriores",
+         "→ przewód nosowy środkowy"
+        ],
+        [
+         "komórki sitowe tylne",
+         "cellulae ethmoidales posteriores",
+         "→ przewód nosowy górny"
+        ],
+        [
+         "zatoka klinowa",
+         "sinus sphenoidalis",
+         "→ zachyłek klinowo-sitowy"
+        ],
+        [
+         "przewód nosowo-łzowy",
+         "ductus nasolacrimalis",
+         "→ przewód nosowy dolny"
+        ]
+       ]
+      },
+      {
+       "id": "o-tnos",
+       "t": "Jama nosowa",
+       "w": "tętnice",
+       "items": [
+        [
+         "tętnica sitowa przednia",
+         "a. ethmoidalis anterior",
+         "od t. ocznej"
+        ],
+        [
+         "tętnica sitowa tylna",
+         "a. ethmoidalis posterior",
+         "od t. ocznej"
+        ],
+        [
+         "tętnica klinowo-podniebienna",
+         "a. sphenopalatina",
+         "od t. szczękowej"
+        ],
+        [
+         "tętnice nosowe tylne boczne",
+         "aa. nasales posteriores laterales",
+         "od t. klinowo-podniebiennej"
+        ],
+        [
+         "tętnice nosowe tylne przegrody",
+         "",
+         "od t. klinowo-podniebiennej; zespolenie z t. podniebienną większą"
+        ]
+       ]
+      }
+     ],
+     "la": "cavum nasi"
+    },
+    {
+     "id": "o-krtan",
+     "name": "Krtań",
+     "cards": [
+      {
+       "id": "o-chrz",
+       "t": "Chrząstki krtani",
+       "w": "nieparzyste i parzyste",
+       "items": [
+        [
+         "chrząstka tarczowata",
+         "cartilago thyroidea",
+         "nieparzysta"
+        ],
+        [
+         "chrząstka pierścieniowata",
+         "cartilago cricoidea",
+         "nieparzysta"
+        ],
+        [
+         "chrząstka nagłośniowa",
+         "cartilago epiglottica",
+         "nieparzysta"
+        ],
+        [
+         "chrząstka nalewkowata",
+         "cartilago arytenoidea",
+         "parzysta"
+        ],
+        [
+         "chrząstka rożkowata",
+         "cartilago corniculata",
+         "parzysta"
+        ],
+        [
+         "chrząstka klinowata",
+         "cartilago cuneiformis",
+         "parzysta"
+        ]
+       ]
+      },
+      {
+       "id": "o-mm",
+       "t": "Mięśnie krtani",
+       "w": "według czynności",
+       "items": [
+        [
+         "mięsień pierścienno-nalewkowy tylny",
+         "m. cricoarytenoideus posterior",
+         "jedyny rozwieracz szpary głośni"
+        ],
+        [
+         "mięsień pierścienno-nalewkowy boczny",
+         "m. cricoarytenoideus lateralis",
+         "zwieracz"
+        ],
+        [
+         "mięsień tarczowo-nalewkowy",
+         "m. thyroarytenoideus",
+         "zwieracz; część wewnętrzna to m. głosowy"
+        ],
+        [
+         "mięsień nalewkowy poprzeczny",
+         "m. arytenoideus transversus",
+         "zwieracz; jedyny nieparzysty"
+        ],
+        [
+         "mięsień nalewkowy skośny",
+         "m. arytenoideus obliquus",
+         "zwieracz"
+        ],
+        [
+         "mięsień pierścienno-tarczowy",
+         "m. cricothyroideus",
+         "napina wargi głosowe"
+        ],
+        [
+         "mięsień głosowy",
+         "m. vocalis",
+         "napina wargi głosowe"
+        ],
+        [
+         "mięsień nalewkowo-nagłośniowy",
+         "m. aryepiglotticus",
+         "wejście do krtani"
+        ],
+        [
+         "mięsień tarczowo-nagłośniowy",
+         "m. thyroepiglotticus",
+         "wejście do krtani"
+        ]
+       ]
+      },
+      {
+       "id": "o-pietra",
+       "t": "Jama krtani",
+       "w": "piętra",
+       "items": [
+        [
+         "przedsionek krtani",
+         "vestibulum laryngis",
+         "do fałdów przedsionkowych"
+        ],
+        [
+         "jama pośrednia krtani",
+         "",
+         "między fałdami; kieszonka krtaniowa"
+        ],
+        [
+         "jama podgłośniowa",
+         "cavum infraglotticum",
+         "do pierwszej chrząstki tchawiczej"
+        ]
+       ]
+      },
+      {
+       "id": "o-tkrt",
+       "t": "Krtań",
+       "w": "tętnice",
+       "items": [
+        [
+         "tętnica krtaniowa górna",
+         "a. laryngea superior",
+         "od t. tarczowej górnej"
+        ],
+        [
+         "gałąź pierścienno-tarczowa",
+         "r. cricothyroideus",
+         "od t. tarczowej górnej"
+        ],
+        [
+         "tętnica krtaniowa dolna",
+         "a. laryngea inferior",
+         "od t. tarczowej dolnej"
+        ]
+       ]
+      }
+     ],
+     "la": "larynx"
+    },
+    {
+     "id": "o-pluca",
+     "name": "Płuca i opłucna",
+     "cards": [
+      {
+       "id": "o-segp",
+       "t": "Płuco prawe",
+       "w": "segmenty 1–10",
+       "items": [
+        [
+         "szczytowy",
+         "segmentum apicale",
+         "płat górny"
+        ],
+        [
+         "tylny",
+         "segmentum posterius",
+         "płat górny"
+        ],
+        [
+         "przedni",
+         "segmentum anterius",
+         "płat górny"
+        ],
+        [
+         "boczny",
+         "segmentum laterale",
+         "płat środkowy"
+        ],
+        [
+         "przyśrodkowy",
+         "segmentum mediale",
+         "płat środkowy"
+        ],
+        [
+         "górny",
+         "segmentum superius",
+         "płat dolny"
+        ],
+        [
+         "podstawny przyśrodkowy",
+         "segmentum basale mediale",
+         "płat dolny"
+        ],
+        [
+         "podstawny przedni",
+         "segmentum basale anterius",
+         "płat dolny"
+        ],
+        [
+         "podstawny boczny",
+         "segmentum basale laterale",
+         "płat dolny"
+        ],
+        [
+         "podstawny tylny",
+         "segmentum basale posterius",
+         "płat dolny"
+        ]
+       ]
+      },
+      {
+       "id": "o-segl",
+       "t": "Płuco lewe",
+       "w": "segmenty płata górnego",
+       "items": [
+        [
+         "szczytowy",
+         "segmentum apicale",
+         "1"
+        ],
+        [
+         "tylny",
+         "segmentum posterius",
+         "2"
+        ],
+        [
+         "przedni",
+         "segmentum anterius",
+         "3"
+        ],
+        [
+         "języczkowy górny",
+         "segmentum lingulare superius",
+         "4"
+        ],
+        [
+         "języczkowy dolny",
+         "segmentum lingulare inferius",
+         "5"
+        ]
+       ]
+      },
+      {
+       "id": "o-korzen",
+       "t": "Korzeń płuca",
+       "w": "składniki",
+       "items": [
+        [
+         "oskrzele główne",
+         "bronchus principalis",
+         "najbardziej z tyłu"
+        ],
+        [
+         "tętnica płucna",
+         "a. pulmonalis",
+         "pośrodku"
+        ],
+        [
+         "żyły płucne",
+         "vv. pulmonales",
+         "dwie; górna najbardziej z przodu, dolna najniżej"
+        ],
+        [
+         "gałęzie i żyły oskrzelowe",
+         "rr. et vv. bronchiales",
+         ""
+        ],
+        [
+         "naczynia i węzły chłonne",
+         "",
+         ""
+        ],
+        [
+         "splot płucny",
+         "plexus pulmonalis",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "o-unacz",
+       "t": "Unaczynienie płuc",
+       "w": "czynnościowe i odżywcze",
+       "items": [
+        [
+         "pień płucny",
+         "truncus pulmonalis",
+         "czynnościowe"
+        ],
+        [
+         "tętnica płucna prawa",
+         "a. pulmonalis dextra",
+         "czynnościowe"
+        ],
+        [
+         "tętnica płucna lewa",
+         "a. pulmonalis sinistra",
+         "czynnościowe"
+        ],
+        [
+         "żyły płucne",
+         "vv. pulmonales",
+         "czynnościowe, cztery"
+        ],
+        [
+         "gałęzie oskrzelowe",
+         "rr. bronchiales",
+         "odżywcze; tylne od aorty piersiowej, przednie od t. piersiowej wewnętrznej"
+        ],
+        [
+         "żyły oskrzelowe",
+         "vv. bronchiales",
+         "odżywcze, do żyły nieparzystej i nieparzystej krótkiej"
+        ]
+       ]
+      },
+      {
+       "id": "o-opl",
+       "t": "Opłucna ścienna",
+       "w": "części",
+       "items": [
+        [
+         "opłucna żebrowa",
+         "pleura costalis",
+         ""
+        ],
+        [
+         "opłucna przeponowa",
+         "pleura diaphragmatica",
+         ""
+        ],
+        [
+         "opłucna śródpiersiowa",
+         "pleura mediastinalis",
+         ""
+        ],
+        [
+         "osklepek opłucnej",
+         "cupula pleurae",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "o-zach",
+       "t": "Opłucna",
+       "w": "zachyłki",
+       "items": [
+        [
+         "zachyłek żebrowo-przeponowy",
+         "recessus costodiaphragmaticus",
+         "głębokość do 8–9 cm"
+        ],
+        [
+         "zachyłek żebrowo-śródpiersiowy",
+         "recessus costomediastinalis",
+         "przedni i tylny"
+        ],
+        [
+         "zachyłek przeponowo-śródpiersiowy",
+         "recessus phrenicomediastinalis",
+         ""
+        ]
+       ]
+      }
+     ],
+     "la": "pulmones, pleura"
+    }
+   ]
+  }
+ ]
+}

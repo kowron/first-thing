@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 460" role="img" aria-label="Gałęzie tętnicy szyjnej zewnętrznej">
+<title>Gałęzie tętnicy szyjnej zewnętrznej</title>
+<path d="M184 100L370 100" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 150L300 150" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 392L370 392" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M176 100L176 352C176 372 200 372 200 392" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 392L200 452" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 100L176 61" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 100L148 100" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 124C180.4 119.6 184.8 116 192 116L204 116" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 196C178.2 193.8 184.8 192 192 192L204 192" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 196C169.4 189.4 167.2 184 160 184L148 184" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 298L148 298" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 330C167.2 338.8 167.2 348 160 348L148 348" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 392C200 368 232 372 232 350L232 300" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 298C185.3 288.7 193 284.8 193 274L193 254" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M45 35L45 30L265.8 30L265.8 35" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308.6 109.9L312.6 109.9L312.6 200.4L308.6 200.4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M14.9 177.9L10.9 177.9L10.9 356.4L14.9 356.4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77.2" cy="48.2" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="135.5" cy="100" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="216.5" cy="116" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="216.5" cy="192" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="135.5" cy="184" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="135.5" cy="298" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="205.5" cy="254" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="135.5" cy="348" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<text x="14" y="22" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">przód</text>
+<text x="366" y="22" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">tył</text>
+<text x="176" y="52" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">t. skroniowa powierzchowna</text>
+<text x="77.2" y="52.1" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">7</text>
+<text x="135.5" y="103.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">8</text>
+<text x="124" y="104.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. szczękowa</text>
+<text x="155.4" y="22" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle" fill-opacity=".8">gałęzie końcowe (2)</text>
+<text x="370" y="95" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">szyjka żuchwy</text>
+<text x="216.5" y="119.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">6</text>
+<text x="228" y="120.4" font-size="12.5" font-weight="500" fill="currentColor">t. uszna tylna</text>
+<text x="14" y="144" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">dół zażuchwowy</text>
+<text x="14" y="165" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">trójkąt t. szyjnej</text>
+<text x="216.5" y="195.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">5</text>
+<text x="228" y="196.4" font-size="12.5" font-weight="500" fill="currentColor">t. potyliczna</text>
+<text x="318.6" y="154.1" font-size="11" font-weight="700" fill="currentColor" fill-opacity=".8"><tspan x="318.6">gałęzie</tspan><tspan x="318.6" dy="14">tylne (2)</tspan></text>
+<text x="135.5" y="187.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">3</text>
+<text x="124" y="188.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. twarzowa</text>
+<text x="186" y="224" font-size="13.5" font-weight="700" fill="currentColor">t. szyjna zewnętrzna</text>
+<text x="135.5" y="301.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+<text x="124" y="302.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. językowa</text>
+<text x="205.5" y="257.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">4</text>
+<text x="217" y="258.4" font-size="12.5" font-weight="500" fill="currentColor">t. gardłowa wstępująca</text>
+<text x="217" y="274.4" font-size="11" font-weight="700" fill="currentColor" fill-opacity=".8">gałąź przyśrodkowa (1)</text>
+<text x="135.5" y="351.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">1</text>
+<text x="124" y="352.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. tarczowa górna</text>
+<text x="8.9" y="370.4" font-size="11" font-weight="700" fill="currentColor" fill-opacity=".8">gałęzie przednie (3)</text>
+<text x="238" y="303.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="238">t. szyjna wewnętrzna –</tspan><tspan x="238" dy="14">na szyi bez gałęzi</tspan></text>
+<text x="370" y="407" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="370">górny brzeg chrząstki</tspan><tspan x="370" dy="14">tarczowatej</tspan></text>
+<text x="190" y="446" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. szyjna wspólna</text>
+</svg>
