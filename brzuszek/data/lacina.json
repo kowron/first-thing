@@ -4,7 +4,7 @@
    "id": "ustna",
    "name": "Jama ustna i gardło",
    "icon": "tooth",
-   "color": "w",
+   "color": "m",
    "h": "zęby, język, podniebienie, gardło",
    "lead": "Ściana przewodu pokarmowego, jama ustna, zęby, ślinianki, język, podniebienie i gardło.",
    "sections": [
@@ -3576,7 +3576,7 @@
    "id": "plciowy",
    "name": "Narządy płciowe",
    "icon": "sexes",
-   "color": "m",
+   "color": "w",
    "h": "męskie i żeńskie",
    "lead": "Narządy płciowe męskie i żeńskie, krocze i dno miednicy.",
    "sections": [

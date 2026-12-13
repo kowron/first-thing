@@ -4,6 +4,5 @@
 @cat gruczoly | Wątroba, trzustka, otrzewna | p
 @cat moczowy | Układ moczowy | s
 @cat plciowy | Narządy płciowe | w
-# (po dodaniu pytań przywrócić:)
-# @sys pok | Układ pokarmowy | ustna, przewod, gruczoly
-# @sys mp | Układ moczowo-płciowy | moczowy, plciowy
+@sys pok | Układ pokarmowy | ustna, przewod, gruczoly
+@sys mp | Układ moczowo-płciowy | moczowy, plciowy

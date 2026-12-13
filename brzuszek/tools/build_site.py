@@ -38,7 +38,7 @@ PC_ALIAS = {'ochra': 'k', 'ochre': 'k', 'sand': 'k', 'piasek': 'k', 'ceglasty': 
             'oliwka': 'p', 'olive': 'p', 'terakota': 't', 'terracotta': 't', 'terra': 't', 'szalwia': 's', 'szałwia': 's',
             'sage': 's', 'sliwka': 'w', 'śliwka': 'w', 'plum': 'w'}
 ICONS = ['heart', 'artery', 'vein', 'lungs', 'lymph', 'drop', 'photo', 'tooth', 'stomach', 'liver', 'kidney', 'sexes']
-GFX_SLOTS = ['hero-bazum', 'hero-lacina', 'hero-wym', 'logo']
+GFX_SLOTS = ['hero-zoladek', 'hero-watroba', 'hero-nerka', 'logo']
 ID_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_.-]*$')
 QKEYS = {'t', 'cat', 'pri', 'read', 'note', 'grp', 'vol', 'en'}
 

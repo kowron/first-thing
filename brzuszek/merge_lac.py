@@ -1,11 +1,11 @@
 import json,sys,re
 pok=json.load(open('work/lacina_pok.json')); mp=json.load(open('work/lacina_mp.json'))
 W={w['id']:w for w in pok['worlds']+mp['worlds']}
-META=[('ustna','Jama ustna i gardło','tooth','w','zęby, język, podniebienie, gardło','Ściana przewodu pokarmowego, jama ustna, zęby, ślinianki, język, podniebienie i gardło.'),
+META=[('ustna','Jama ustna i gardło','tooth','m','zęby, język, podniebienie, gardło','Ściana przewodu pokarmowego, jama ustna, zęby, ślinianki, język, podniebienie i gardło.'),
 ('przewod','Przełyk, żołądek, jelita','stomach','t','od przełyku po odbytnicę','Przełyk, żołądek, jelito cienkie i jelito grube.'),
 ('gruczoly','Wątroba, trzustka, otrzewna','liver','k','wielkie gruczoły i otrzewna','Wątroba z drogami żółciowymi, trzustka i otrzewna.'),
 ('moczowy','Układ moczowy','kidney','s','nerka i drogi moczowe','Nerka, jej osłonki i naczynia, moczowód, pęcherz moczowy i cewka moczowa.'),
-('plciowy','Narządy płciowe','sexes','m','męskie i żeńskie','Narządy płciowe męskie i żeńskie, krocze i dno miednicy.')]
+('plciowy','Narządy płciowe','sexes','w','męskie i żeńskie','Narządy płciowe męskie i żeńskie, krocze i dno miednicy.')]
 out={'worlds':[]}
 for wid,name,icon,col,h,lead in META:
     w=W[wid]; secs=w['sections']
