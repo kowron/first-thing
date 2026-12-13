@@ -17,7 +17,7 @@ Najłatwiej zapamiętać żołądek jako spłaszczony worek. Dwie płaskie stron
 ### Ściany i krzywizny
 - ! **Ściana przednia** (*paries anterior*) – zwrócona do przodu i nieco ku górze
 - ! **Ściana tylna** (*paries posterior*) – zwrócona do tyłu i nieco ku dołowi
-- ! **Krzywizna większa** (*curvatura ventriculi maior*) – wypukła i znacznie dłuższa; zwrócona w lewo i do przodu, ku łukowi żebrowemu
+- ! **Krzywizna większa** (*curvatura ventriculi major*) – wypukła i znacznie dłuższa; zwrócona w lewo i do przodu, ku łukowi żebrowemu
 - ! **Krzywizna mniejsza** (*curvatura ventriculi minor*) – wklęsła i krótka; zwrócona w prawo i ku tyłowi, ku kręgosłupowi
 >? [Jak odróżnić pusty żołądek od jelita] Pusty, obkurczony żołądek jest mały, wydłużony i przypomina jelito. Zdradza go krezka: żołądek ma przyczep krezki i naczynia **na obu brzegach** (na obu krzywiznach), a jelito tylko z jednej strony.
 ### Wpust i dno

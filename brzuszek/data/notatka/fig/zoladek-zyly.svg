@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 640" role="img" aria-label="Żyły żołądka – trzy drogi do żyły wrotnej">
+<title>Żyły żołądka – trzy drogi do żyły wrotnej</title>
+<path d="M56 404L56 84" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M56 66L49.2 77L62.8 77Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<rect x="12" y="126" width="88" height="30" rx="9" stroke-width="2" style="fill:var(--fig-soft,#f3e7df);stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M246 214L61 214" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M64 214L73 208.4L73 219.6Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M246 290L61 290" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M64 290L73 284.4L73 295.6Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M150 214L157.5 209.3L157.5 218.7Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M150 290L157.5 285.4L157.5 294.6Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="268" cy="252" r="9.5" stroke="currentColor" stroke-width="1.6" style="fill:var(--fig-soft,#f3e7df)"/><text x="268" y="256.5" font-size="12.5" font-weight="750" fill="currentColor" text-anchor="middle">3</text>
+<path d="M240 212L240 112" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<rect x="138" y="30" width="236" height="80" rx="9" stroke="currentColor" stroke-width="1.5" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M344 404L60 404" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M110 404L119 398.4L119 409.6Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M314 354L314 400" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M314 394L310.3 388L317.7 388Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M328 350L328 400" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M328 394L324.3 388L331.7 388Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M342 354L342 400" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M342 394L338.3 388L345.7 388Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M270 466L270 408" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M270 416L265 424L275 424Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="86" cy="430" r="9.5" stroke="currentColor" stroke-width="1.6" style="fill:var(--fig-soft,#f3e7df)"/><text x="86" y="434.5" font-size="12.5" font-weight="750" fill="currentColor" text-anchor="middle">1</text>
+<path d="M56 630L56 404" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M56 514L50.4 523L61.6 523Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M246 556L60 556" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M64 556L73 550.4L73 561.6Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M150 556L157.5 551.4L157.5 560.6Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="86" cy="596" r="9.5" stroke="currentColor" stroke-width="1.6" style="fill:var(--fig-soft,#f3e7df)"/><text x="86" y="600.5" font-size="12.5" font-weight="750" fill="currentColor" text-anchor="middle">2</text>
+<text x="56" y="54" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".9">do wątroby</text>
+<text x="56" y="146" font-size="14" font-weight="750" fill="currentColor" text-anchor="middle">ż. wrotna</text>
+<text x="80" y="204" font-size="13" font-weight="650" fill="currentColor">ż. wieńcowa żołądka</text>
+<text x="80" y="234" font-size="11.5" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".85">biegnie z t. żołądkową lewą</text>
+<text x="80" y="280" font-size="13" font-weight="650" fill="currentColor">ż. odźwiernikowa</text>
+<text x="80" y="310" font-size="11.5" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".85">biegnie z t. żołądkową prawą</text>
+<text x="283" y="256.5" font-size="12.5" font-weight="600" fill="currentColor">bezpośrednio</text>
+<text x="256" y="54" font-size="12.5" font-weight="600" fill="currentColor" text-anchor="middle">żyły przełyku</text>
+<text x="256" y="74" font-size="12.5" font-weight="600" fill="currentColor" text-anchor="middle">→ żż. nieparzyste</text>
+<text x="256" y="94" font-size="12.5" font-weight="600" fill="currentColor" text-anchor="middle">→ ż. główna górna</text>
+<text x="250" y="150" font-size="12" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".9"><tspan x="250">zespolenie</tspan><tspan x="250" dy="14.2">przy wpuście</tspan></text>
+<text x="200" y="392" font-size="13" font-weight="650" fill="currentColor">ż. śledzionowa</text>
+<text x="372" y="340" font-size="12.5" font-weight="600" fill="currentColor" text-anchor="end">żż. żołądkowe krótkie</text>
+<text x="270" y="484" font-size="12.5" font-weight="600" fill="currentColor" text-anchor="middle"><tspan x="270">ż. żołądkowo-</tspan><tspan x="270" dy="14.8">-sieciowa lewa</tspan></text>
+<text x="101" y="434.5" font-size="12.5" font-weight="600" fill="currentColor">przez ż. śledzionową</text>
+<text x="70" y="482" font-size="13" font-weight="650" fill="currentColor"><tspan x="70">ż. krezkowa</tspan><tspan x="70" dy="15.3">górna</tspan></text>
+<text x="80" y="546" font-size="13" font-weight="650" fill="currentColor">ż. żołądkowo-sieciowa prawa</text>
+<text x="101" y="600.5" font-size="12.5" font-weight="600" fill="currentColor">przez ż. krezkową górną</text>
+</svg>

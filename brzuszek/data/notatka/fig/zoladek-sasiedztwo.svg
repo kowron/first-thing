@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 576" role="img" aria-label="Sąsiedztwo żołądka – ściana przednia i tylna">
+<title>Sąsiedztwo żołądka – ściana przednia i tylna</title>
+<defs><pattern id="zoladek-sasiedztwo-hw" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V5" fill="none" stroke-width="1.1" style="stroke:currentColor"/></pattern><pattern id="zoladek-sasiedztwo-hn" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0V4.5" fill="none" stroke-width="1.5" style="stroke:var(--fig-ven,#3f6c9c)"/></pattern><pattern id="zoladek-sasiedztwo-hs" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V3.6" fill="none" stroke-width="1.5" style="stroke:var(--fig-oth,#6f7f4f)"/></pattern><clipPath id="zoladek-sasiedztwo-k1"><path d="M177.6 94.6C180.1 124 182.7 168.8 185.2 199.5C186.5 214.9 182.7 223.8 173.1 220.6C162.2 215.5 152 198.2 143 186.7C139.2 181 135.3 177.1 131.5 175.8L131.5 197.6C136.6 198.2 141.1 204 145.6 212.3C159.6 241.8 181.4 266.1 213.4 266.1C240.3 266.1 251.8 245.6 251.8 212.3C251.8 168.8 250.5 124 246.7 99.7C243.5 75.4 230 60 213.4 60.6C204.4 61.3 198 69 195.5 92Z"/></clipPath><clipPath id="zoladek-sasiedztwo-k2"><path d="M177.6 368.6C180.1 398 182.7 442.8 185.2 473.5C186.5 488.9 182.7 497.8 173.1 494.6C162.2 489.5 152 472.2 143 460.7C139.2 455 135.3 451.1 131.5 449.8L131.5 471.6C136.6 472.2 141.1 478 145.6 486.3C159.6 515.8 181.4 540.1 213.4 540.1C240.3 540.1 251.8 519.6 251.8 486.3C251.8 442.8 250.5 398 246.7 373.7C243.5 349.4 230 334 213.4 334.6C204.4 335.3 198 343 195.5 366Z"/></clipPath></defs>
+<text x="190" y="18" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">ściana przednia</text>
+<path d="M126.4 176.5C113.6 175.2 100.8 177.1 88 179.7L88 203.4C100.8 200.8 113.6 198.2 126.4 197Z" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M126.4 176.5C113.6 175.2 100.8 177.1 88 179.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M126.4 197C113.6 198.2 100.8 200.8 88 203.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M164.8 37L177.6 98.4L195.5 95.8L181.4 37Z" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M177.6 94.6C180.1 124 182.7 168.8 185.2 199.5C186.5 214.9 182.7 223.8 173.1 220.6C162.2 215.5 152 198.2 143 186.7C139.2 181 135.3 177.1 131.5 175.8L131.5 197.6C136.6 198.2 141.1 204 145.6 212.3C159.6 241.8 181.4 266.1 213.4 266.1C240.3 266.1 251.8 245.6 251.8 212.3C251.8 168.8 250.5 124 246.7 99.7C243.5 75.4 230 60 213.4 60.6C204.4 61.3 198 69 195.5 92Z" fill-rule="evenodd" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M177.6 94.6C180.1 124 182.7 168.8 185.2 199.5C186.5 214.9 182.7 223.8 173.1 220.6C162.2 215.5 152 198.2 143 186.7C139.2 181 135.3 177.1 131.5 175.8M131.5 197.6C136.6 198.2 141.1 204 145.6 212.3C159.6 241.8 181.4 266.1 213.4 266.1C240.3 266.1 251.8 245.6 251.8 212.3C251.8 168.8 250.5 124 246.7 99.7C243.5 75.4 230 60 213.4 60.6C204.4 61.3 198 69 195.5 92" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164.8 37L177.6 94.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M181.4 37L195.5 92" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="125.4" y="179.7" width="7.1" height="14.1" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M131.5 175.8L131.5 179.7M131.5 197.6L131.5 193.8M126.4 176.5L126.4 179.7M126.4 197L126.4 193.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M126.4 179.7h5.1v3.8h-5.1ZM126.4 189.9h5.1v3.9h-5.1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" style="fill:currentColor" fill-opacity=".6"/>
+<g clip-path="url(#zoladek-sasiedztwo-k1)">
+<path d="M192.9 92L203.2 124L205.7 176.5L207 214.9L200.6 243L189.1 271.2L104.6 284L79 194.4L155.8 53.6Z" style="fill:var(--fig-art,#b5443a);fill-opacity:.3"/>
+<path d="M192.9 92L203.2 124L205.7 176.5L271 220L290.2 28L175 28Z" style="fill:var(--fig-ven,#3f6c9c);fill-opacity:.3"/>
+<path d="M205.7 176.5L271 220L271 296.8L189.1 271.2L200.6 243L207 214.9Z" style="fill:url(#zoladek-sasiedztwo-hw)"/>
+<path d="M192.9 92L203.2 124L205.7 176.5L207 214.9L200.6 243L189.1 271.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M205.7 176.5L271 220" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".7" stroke-linejoin="round"/>
+</g>
+<path d="M177.6 94.6C180.1 124 182.7 168.8 185.2 199.5C186.5 214.9 182.7 223.8 173.1 220.6C162.2 215.5 152 198.2 143 186.7C139.2 181 135.3 177.1 131.5 175.8M131.5 197.6C136.6 198.2 141.1 204 145.6 212.3C159.6 241.8 181.4 266.1 213.4 266.1C240.3 266.1 251.8 245.6 251.8 212.3C251.8 168.8 250.5 124 246.7 99.7C243.5 75.4 230 60 213.4 60.6C204.4 61.3 198 69 195.5 92" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="132.8" cy="165" rx="7.5" ry="4.8" transform="rotate(-35 132.8 165)" stroke="currentColor" stroke-width="1.4" style="fill:var(--fig-oth,#6f7f4f)"/>
+<path d="M257.5 192.7L257.4 189.4L257.4 186.2L257.4 182.9L257.3 179.7L257.2 176.5L257.2 173.3L257.1 170.1L257 166.9L257 163.8L256.9 160.7L256.8 157.6L256.7 154.6L256.6 151.6L256.4 148.6L256.3 145.6L256.2 142.7L256 139.8L255.9 137L255.7 134.2L255.6 131.5L255.4 128.8L255.2 126.1L255 123.5L254.8 121" fill="none" stroke-width="5" stroke-linecap="round" style="stroke:var(--fig-oth,#6f7f4f)"/>
+<text x="190" y="292" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">ściana tylna – przez torbę sieciową</text>
+<path d="M126.4 450.5C113.6 449.2 100.8 451.1 88 453.7L88 477.4C100.8 474.8 113.6 472.2 126.4 471Z" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M126.4 450.5C113.6 449.2 100.8 451.1 88 453.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M126.4 471C113.6 472.2 100.8 474.8 88 477.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M164.8 311L177.6 372.4L195.5 369.8L181.4 311Z" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M177.6 368.6C180.1 398 182.7 442.8 185.2 473.5C186.5 488.9 182.7 497.8 173.1 494.6C162.2 489.5 152 472.2 143 460.7C139.2 455 135.3 451.1 131.5 449.8L131.5 471.6C136.6 472.2 141.1 478 145.6 486.3C159.6 515.8 181.4 540.1 213.4 540.1C240.3 540.1 251.8 519.6 251.8 486.3C251.8 442.8 250.5 398 246.7 373.7C243.5 349.4 230 334 213.4 334.6C204.4 335.3 198 343 195.5 366Z" fill-rule="evenodd" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M177.6 368.6C180.1 398 182.7 442.8 185.2 473.5C186.5 488.9 182.7 497.8 173.1 494.6C162.2 489.5 152 472.2 143 460.7C139.2 455 135.3 451.1 131.5 449.8M131.5 471.6C136.6 472.2 141.1 478 145.6 486.3C159.6 515.8 181.4 540.1 213.4 540.1C240.3 540.1 251.8 519.6 251.8 486.3C251.8 442.8 250.5 398 246.7 373.7C243.5 349.4 230 334 213.4 334.6C204.4 335.3 198 343 195.5 366" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164.8 311L177.6 368.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M181.4 311L195.5 366" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="125.4" y="453.7" width="7.1" height="14.1" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M131.5 449.8L131.5 453.7M131.5 471.6L131.5 467.8M126.4 450.5L126.4 453.7M126.4 471L126.4 467.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M126.4 453.7h5.1v3.8h-5.1ZM126.4 463.9h5.1v3.9h-5.1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" style="fill:currentColor" fill-opacity=".6"/>
+<g clip-path="url(#zoladek-sasiedztwo-k2)">
+<path d="M79 302L322.2 302L322.2 418.5L240.3 418.5L187.8 414.6L143 398L79 378.8Z" style="fill:var(--fig-ven,#3f6c9c);fill-opacity:.3"/>
+<path d="M143 398L187.8 414.6L240.3 418.5L240.3 467.1L191.6 465.8L168.6 453L117.4 427.4L79 404.4L79 378.8Z" style="fill:url(#zoladek-sasiedztwo-hn)"/>
+<path d="M117.4 427.4L168.6 453L191.6 465.8L240.3 467.1L240.3 508.1L209.6 520.9L175 508.1L150.7 483.8L123.8 453Z" style="fill:var(--fig-art,#b5443a);fill-opacity:.26"/>
+<path d="M240.3 418.5L322.2 418.5L322.2 495.3L271 495.3L240.3 508.1Z" style="fill:url(#zoladek-sasiedztwo-hs)"/>
+<path d="M123.8 453L150.7 483.8L175 508.1L209.6 520.9L240.3 508.1L271 495.3L322.2 495.3L322.2 570.8L79 570.8L79 453Z" style="fill:var(--fig-oth,#6f7f4f);fill-opacity:.36"/>
+<path d="M123.8 453L150.7 483.8L175 508.1L209.6 520.9L240.3 508.1L271 495.3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M117.4 427.4L168.6 453L191.6 465.8L240.3 467.1" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M143 398L187.8 414.6L240.3 418.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M240.3 418.5L240.3 508.1" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".7" stroke-linejoin="round"/>
+</g>
+<path d="M177.6 368.6C180.1 398 182.7 442.8 185.2 473.5C186.5 488.9 182.7 497.8 173.1 494.6C162.2 489.5 152 472.2 143 460.7C139.2 455 135.3 451.1 131.5 449.8M131.5 471.6C136.6 472.2 141.1 478 145.6 486.3C159.6 515.8 181.4 540.1 213.4 540.1C240.3 540.1 251.8 519.6 251.8 486.3C251.8 442.8 250.5 398 246.7 373.7C243.5 349.4 230 334 213.4 334.6C204.4 335.3 198 343 195.5 366" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="14" y="102" font-size="13" font-weight="650" fill="currentColor">wątroba</text>
+<path d="M72 98L189.1 136.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="189.1" cy="136.8" r="2.2" style="fill:currentColor"/>
+<text x="14" y="164" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="14">pęcherzyk</tspan><tspan x="14" dy="14.8">żółciowy</tspan></text>
+<path d="M80 160L128.8 163" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128.8" cy="163" r="2.2" style="fill:currentColor"/>
+<text x="268" y="62" font-size="13" font-weight="650" fill="currentColor">przepona</text>
+<path d="M266 58L231.3 99.7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="231.3" cy="99.7" r="2.2" style="fill:currentColor"/>
+<text x="272" y="126" font-size="12.5" font-weight="500" fill="currentColor">śledziona</text>
+<path d="M270 122L259.7 154.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="259.7" cy="154.6" r="2.2" style="fill:currentColor"/>
+<text x="264" y="196" font-size="12.5" font-weight="650" fill="currentColor"><tspan x="264">przednia ściana</tspan><tspan x="264" dy="14.8">brzucha</tspan><tspan x="264" dy="14.8">(pole żołądkowe)</tspan></text>
+<path d="M262 200L223.6 231.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="223.6" cy="231.5" r="2.2" style="fill:currentColor"/>
+<text x="268" y="332" font-size="13" font-weight="650" fill="currentColor">przepona</text>
+<path d="M266 328L231.3 373.7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="231.3" cy="373.7" r="2.2" style="fill:currentColor"/>
+<text x="14" y="396" font-size="12.5" font-weight="650" fill="currentColor"><tspan x="14">lewa nerka</tspan><tspan x="14" dy="14.8">i lewe</tspan><tspan x="14" dy="14.8">nadnercze</tspan></text>
+<path d="M80 410L210.8 439" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="210.8" cy="439" r="2.2" style="fill:currentColor"/>
+<text x="272" y="434" font-size="13" font-weight="650" fill="currentColor">śledziona</text>
+<path d="M270 430L246 453" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="246" cy="453" r="2.2" style="fill:currentColor"/>
+<text x="214" y="496.6" font-size="12" font-weight="650" fill="currentColor" text-anchor="middle">trzustka</text>
+<text x="264" y="506" font-size="12.5" font-weight="650" fill="currentColor"><tspan x="264">okrężnica</tspan><tspan x="264" dy="14.8">poprzeczna</tspan><tspan x="264" dy="14.8">i jej krezka</tspan></text>
+<path d="M262 518L227.5 526" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="227.5" cy="526" r="2.2" style="fill:currentColor"/>
+</svg>

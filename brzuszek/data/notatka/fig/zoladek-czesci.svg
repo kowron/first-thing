@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 440" role="img" aria-label="Części żołądka">
+<title>Części żołądka</title>
+<path d="M78 242C58 240 38 243 18 247L18 284C38 280 58 276 78 274Z" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M78 242C58 240 38 243 18 247" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M78 274C58 276 38 280 18 284" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M138 24L158 120L186 116L164 24Z" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M158 114C162 160 166 230 170 278C172 302 166 316 151 311C134 303 118 276 104 258C98 249 92 243 86 241L86 275C94 276 101 285 108 298C130 344 164 382 214 382C256 382 274 350 274 298C274 230 272 160 266 122C261 84 240 60 214 61C200 62 190 74 186 110ZM215 86a15 8.5 0 1 0 30 0a15 8.5 0 1 0 -30 0Z" fill-rule="evenodd" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M158 114C162 160 166 230 170 278C172 302 166 316 151 311C134 303 118 276 104 258C98 249 92 243 86 241M86 275C94 276 101 285 108 298C130 344 164 382 214 382C256 382 274 350 274 298C274 230 272 160 266 122C261 84 240 60 214 61C200 62 190 74 186 110" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138 24L158 114" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M164 24L186 110" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="77" y="247" width="10" height="22" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M86 241L86 247M86 275L86 269M78 242L78 247M78 274L78 269" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M78 247h8v6h-8ZM78 263h8v6h-8Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" style="fill:currentColor" fill-opacity=".6"/>
+<ellipse cx="230" cy="86" rx="15" ry="8.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 2.5"/>
+<path d="M161.5 146C176 149 188 138 189 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" stroke-opacity=".8"/>
+<path d="M156 312L188 380" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" stroke-opacity=".8"/>
+<circle cx="214" cy="61" r="3.8" stroke="currentColor" stroke-width="1.5" style="fill:var(--fig-oth,#6f7f4f)"/>
+<circle cx="214" cy="382" r="3.8" stroke="currentColor" stroke-width="1.5" style="fill:var(--fig-oth,#6f7f4f)"/>
+<path d="M284 192h6V336h-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105 310L99.7 312.7L101.4 316L103.2 319.2L105.1 322.5L107 325.7L108.9 328.9L110.9 332L113 335.1L115.1 338.2L117.2 341.2L119.4 344.1L121.7 347L124 349.9L126.3 352.7L128.7 355.4L131.2 358.1L133.7 360.7L136.3 363.3L139 365.7L141.7 368.1L144.5 370.5L147.3 372.7L150.2 374.9L153.2 377L156.2 379L159.5 374" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="223" y="51" font-size="12" font-weight="500" fill="currentColor" fill-opacity=".85">biegun górny</text>
+<text x="170" y="18" font-size="12.5" font-weight="500" fill="currentColor">wcięcie wpustowe</text>
+<path d="M178 23L180 60L186 106" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="186" cy="106" r="2.2" style="fill:currentColor"/>
+<text x="16" y="44" font-size="13" font-weight="650" fill="currentColor">przełyk</text>
+<path d="M70 40L145 52" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="145" cy="52" r="2.2" style="fill:currentColor"/>
+<text x="16" y="112" font-size="13" font-weight="650" fill="currentColor">wpust</text>
+<path d="M60 108L170 114" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="170" cy="114" r="2.2" style="fill:currentColor"/>
+<text x="16" y="146" font-size="12.5" font-weight="500" fill="currentColor">część wpustowa</text>
+<path d="M124 142L169 135" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="169" cy="135" r="2.2" style="fill:currentColor"/>
+<text x="16" y="172" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="16">krzywizna</tspan><tspan x="16" dy="14.8">mniejsza</tspan></text>
+<path d="M80 177L163.5 182" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="163.5" cy="182" r="2.2" style="fill:currentColor"/>
+<text x="16" y="212" font-size="12.5" font-weight="650" fill="currentColor">odźwiernik (zwieracz)</text>
+<path d="M80 218L82 243" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="82" cy="243" r="2.2" style="fill:currentColor"/>
+<text x="10" y="308" font-size="12.5" font-weight="500" fill="currentColor">dwunastnica</text>
+<path d="M30 296L32 281.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="281.5" r="2.2" style="fill:currentColor"/>
+<text x="229" y="108" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" fill-opacity=".9"><tspan x="229">bańka</tspan><tspan x="229" dy="13.0">powietrzna</tspan></text>
+<text x="222" y="228" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">trzon</text>
+<text x="178" y="297" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="178">wcięcie</tspan><tspan x="178" dy="14.8">kątowe</tspan></text>
+<path d="M176 302L164 312" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="164" cy="312" r="2.2" style="fill:currentColor"/>
+<text x="284" y="84" font-size="13" font-weight="650" fill="currentColor"><tspan x="284">dno</tspan><tspan x="284" dy="15.3">(sklepienie)</tspan></text>
+<path d="M282 88L259 92" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="259" cy="92" r="2.2" style="fill:currentColor"/>
+<text x="286" y="150" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="286">krzywizna</tspan><tspan x="286" dy="14.8">większa</tspan></text>
+<path d="M284 154L273.5 160" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="273.5" cy="160" r="2.2" style="fill:currentColor"/>
+<text x="297" y="248" font-size="12.5" font-weight="600" fill="currentColor"><tspan x="297">ramię</tspan><tspan x="297" dy="14.8">zstępujące</tspan><tspan x="297" dy="14.8">– miesza</tspan></text>
+<text x="286" y="372" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="286">kolano</tspan><tspan x="286" dy="14.8">żołądka</tspan></text>
+<path d="M284 370L260 362" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="260" cy="362" r="2.2" style="fill:currentColor"/>
+<text x="224" y="404" font-size="12" font-weight="500" fill="currentColor" fill-opacity=".85">biegun dolny</text>
+<text x="10" y="332" font-size="13" font-weight="650" fill="currentColor"><tspan x="10">część</tspan><tspan x="10" dy="15.3">odźwiernikowa</tspan></text>
+<text x="10" y="374" font-size="12.5" font-weight="600" fill="currentColor"><tspan x="10">ramię wstępujące</tspan><tspan x="10" dy="14.8">– opróżnia</tspan></text>
+</svg>
