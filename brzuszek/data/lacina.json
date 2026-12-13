@@ -1,0 +1,32 @@
+{
+ "worlds": [
+  {
+   "id": "pokarmowy",
+   "name": "Układ pokarmowy",
+   "icon": "drop",
+   "h": "od jamy ustnej po otrzewną",
+   "lead": "",
+   "sections": [
+    {
+     "id": "pok-tmp",
+     "name": "Wkrótce",
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "moczowo-plciowy",
+   "name": "Układ moczowo-płciowy",
+   "icon": "drop",
+   "h": "nerka, drogi moczowe, narządy płciowe",
+   "lead": "",
+   "sections": [
+    {
+     "id": "mp-tmp",
+     "name": "Wkrótce",
+     "items": []
+    }
+   ]
+  }
+ ]
+}
