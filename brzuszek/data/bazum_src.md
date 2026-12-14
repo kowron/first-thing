@@ -444,6 +444,445 @@ note: Bochenek (1958) nie wylicza zwężeń cewki żeńskiej tak jak męskiej; p
 4. **Kształt** – nieregularna, okrągława lub podłużna szczelina
 5. **Przewody przycewkowe** (*ductus paraurethrales*) – ich ujścia na brodawce lub obok niej
 
+# --- mp-03-meskie.md
+=== oslonki-jadra
+t: Osłonki jądra (po łacinie; tabelka)
+cat: meskie
+pri: 3
+grp: W bazie: 8×
+read: 272–276 | Moszna i osłonki jądra oraz powrózka nasiennego
+read: 239 | Błona surowicza jądra, jama surowicza moszny
+## Tabelka – od zewnątrz do wewnątrz | s. 272–273
+1. **Skóra** – *cutis*
+2. **Błona kurczliwa** – *tunica dartos*
+3. **Powięź nasienna zewnętrzna** – *fascia spermatica externa*
+4. **Powięź dźwigacza jądra** – *fascia cremasterica*
+5. **Dźwigacz jądra** – *m. cremaster*
+6. **Powięź nasienna wewnętrzna** – *fascia spermatica interna*
+7. **Osłonka pochwowa jądra** – *tunica vaginalis testis*
+   - blaszka ścienna – *lamina parietalis*
+   - blaszka trzewna – *lamina visceralis*
+## Trzy grupy | s. 273–275
+1. **Osłona skórna** – skóra, błona kurczliwa, powięź nasienna zewnętrzna; to właściwa ściana moszny
+2. **Osłona mięśniowo-powięziowa** – powięź dźwigacza jądra, dźwigacz jądra, powięź nasienna wewnętrzna; wspólna dla jądra i powrózka nasiennego
+3. **Osłona surowicza** – osłonka pochwowa jądra; z otrzewnej; obejmuje tylko jądro i najądrze
+## Osłonka pochwowa jądra | s. 239, 274
+1. **Blaszka trzewna** – zrośnięta z błoną białawą; pokrywa jądro i większą część najądrza
+2. **Blaszka ścienna** – wyściela worek mosznowy od wewnątrz
+3. **Jama surowicza moszny** (*cavum serosum scroti*) – włosowata szczelina między blaszkami; trochę płynu surowiczego
+4. **Krezka jądra** (*mesorchium*) – przejście blaszki trzewnej w ścienną przy brzegu tylnym; droga naczyń i nerwów
+5. **Zatoka najądrza** (*sinus epididymidis*) – wpuklenie blaszki trzewnej między jądro a trzon najądrza, od boku
+## Co robią | s. 274–276
+1. **Dźwigacz jądra** – prążkowany, z mięśnia skośnego wewnętrznego i poprzecznego brzucha; unosi jądro (odruch dźwigacza jądra)
+2. **Błona kurczliwa** – mięśniówka gładka; kurczy się na zimnie, marszczy skórę i zmniejsza oddawanie ciepła
+3. **Powięź nasienna zewnętrzna** – luźno łączy skórę z głębszymi osłonkami; skóra moszny jest dzięki temu przesuwalna
+4. **Więzadło mosznowe** (*lig. scrotale*) – łączy dolny koniec jądra i wszystkie osłonki z dnem worka; pozostałość jądrowodu
+
+=== analogie-oslonek
+t: Analogie osłonek jądra do warstw ściany brzucha
+cat: meskie
+pri: 1
+grp: W bazie: 2×
+read: 272–275 | Osłonki jądra a warstwy ściany brzucha
+## Dlaczego są analogie | s. 272
+1. **Zstępowanie jądra** – jądro przechodzi przez przednią ścianę brzucha w kanale pachwinowym
+2. **Kieszonka** – ściana brzucha uwypukla się przed jądrem wszystkimi warstwami i wędruje do worka mosznowego
+3. **Wynik** – w mosznie są wszystkie warstwy ściany brzucha, od skóry do otrzewnej
+## Warstwa ściany brzucha → osłonka | s. 273
+1. **Skóra** (*cutis*) → skóra moszny (*cutis*)
+2. **Tkanka podskórna** (*tela subcutanea*) → błona kurczliwa (*tunica dartos*)
+3. **Powięź podskórna** (*fascia subcutanea*) → powięź nasienna zewnętrzna (*fascia spermatica externa*)
+4. **Powięź powierzchowna brzucha i rozcięgno mięśnia skośnego zewnętrznego brzucha** → powięź dźwigacza jądra (*fascia cremasterica*)
+5. **Mięsień skośny wewnętrzny i poprzeczny brzucha** → dźwigacz jądra (*m. cremaster*)
+6. **Powięź poprzeczna** (*fascia transversalis*) → powięź nasienna wewnętrzna (*fascia spermatica interna*)
+7. **Otrzewna** → osłonka pochwowa jądra (*tunica vaginalis testis*)
+## Uwagi | s. 274–276
+1. **Tłuszcz** – tkanka podskórna brzucha ma tłuszcz; błona kurczliwa i skóra moszny go nie mają, za to jest tam mięśniówka gładka
+2. **Powięź nasienna wewnętrzna** – zaczyna się w pierścieniu pachwinowym głębokim jako wyrostek pochwowy powięzi poprzecznej
+3. **Osłonka pochwowa** – to dolny, niezarośnięty odcinek wyrostka pochwowego otrzewnej
+
+=== powrozek-sklad
+t: Powrózek nasienny – skład (po łacinie)
+cat: meskie
+pri: 3
+grp: W bazie: 7×
+read: 277–278 | Powrózek nasienny
+read: 251–252 | Naczynia jądra
+note: Sploty nerwowe powrózka pomijam – wrócą po układzie nerwowym.
+## Co to jest | s. 277
+1. **Powrózek nasienny** (*funiculus spermaticus*) – wszystkie twory przechodzące przez kanał pachwinowy, złączone tkanką łączną
+2. **Zasięg** – od pierścienia pachwinowego głębokiego do jądra; 15–20 cm; grubość małego palca
+3. **Odcinki** – pachwinowy (w kanale pachwinowym) i mosznowy (w worku mosznowym)
+## Część tylna | s. 278
+1. **Nasieniowód** (*ductus deferens*) – najważniejszy składnik; twardy, wyczuwalny przez skórę
+2. **Tętnica nasieniowodu** (*a. ductus deferentis*) – od tętnicy biodrowej wewnętrznej
+3. **Żyły nasieniowodu**
+## Część przednia | s. 251–252, 278
+1. **Tętnica jądrowa** (*a. testicularis*) – z aorty brzusznej
+2. **Splot wiciowaty** (*plexus pampiniformis*) – żyły jądra i najądrza oplatające tętnicę; największy składnik powrózka; powstaje z niego żyła jądrowa
+3. **Naczynia chłonne** jądra – 4–6 pni; do węzłów lędźwiowych
+## Ponadto | s. 278
+1. **Tętnica dźwigacza jądra** (*a. cremasterica*) – od tętnicy nabrzusznej dolnej; do osłonek
+2. **Pozostałość wyrostka pochwowego otrzewnej** (*vestigium processus vaginalis peritonei*) – pasmo łącznotkankowe
+3. **Pasemka mięśniówki gładkiej** – między naczyniami
+## Osłonki powrózka | s. 273, 277
+1. **Te same co jądra, bez surowiczej** – od wewnątrz:
+   - powięź nasienna wewnętrzna (*fascia spermatica interna*)
+   - dźwigacz jądra (*m. cremaster*)
+      - ze strachu podciąga jądra pod sam kanał pachwinowy; na egzaminie ustnym bywa, że już ich stamtąd nie oddaje
+   - powięź dźwigacza jądra (*fascia cremasterica*)
+   - powięź nasienna zewnętrzna (*fascia spermatica externa*)
+2. **W kanale pachwinowym** powrózek stopniowo traci osłonki
+## Dlaczego żylaki po lewej | s. 278
+1. **Żyły splotu nie mają zastawek** – łatwo o zastój
+2. **Żyła jądrowa lewa** uchodzi pod kątem prostym do żyły nerkowej lewej; prawa wprost do żyły głównej dolnej
+
+=== nasieniowod-odcinki
+t: Nasieniowód – odcinki (części), zgięcia, gdzie i jak uchodzi do cewki moczowej
+cat: meskie
+pri: 3
+grp: W bazie: 6×
+read: 257–259 | Nasieniowód – przebieg i podział
+read: 260–262 | Bańka nasieniowodu, przewód wytryskowy
+## Ogólnie | s. 257–258
+1. **Nasieniowód** (*ductus deferens*) – przedłużenie przewodu najądrza; 50–60 cm
+2. **Ściana** – bardzo gruba w stosunku do światła; dlatego twardy i wyczuwalny w powrózku
+## Części | s. 259
+1. **Część jądrowa** – wzdłuż tylnego brzegu jądra, po przyśrodkowej stronie najądrza; jeszcze wężowato skręcona
+2. **Część powrózkowa** – prosto ku górze w tylnej części powrózka nasiennego, do pierścienia pachwinowego powierzchownego
+3. **Część pachwinowa** – przez cały kanał pachwinowy, wzdłuż jego ściany dolnej
+4. **Część miedniczna** – ok. 15 cm; po bocznej ścianie miednicy małej, potem przyśrodkowo do dna pęcherza
+5. **Podział ogólny** – części jądrowa i powrózkowa to odcinek zewnątrzbrzuszny (w mosznie)
+## Zgięcia | s. 254, 259
+1. **Pierwsze** – przy końcu ogona najądrza; przewód najądrza ostro zawraca ku górze jako nasieniowód
+2. **Drugie** – po wyjściu z kanału pachwinowego przez pierścień pachwinowy głęboki; nasieniowód krzyżuje tu od góry naczynia nabrzuszne dolne
+3. **Trzecie** – w miednicy małej, gdy ze ściany bocznej zawraca przyśrodkowo do dna pęcherza
+## Co krzyżuje w miednicy | s. 259
+1. **Bocznie od niego** zostają: naczynia biodrowe zewnętrzne, więzadło pępkowe przyśrodkowe, naczynia i nerw zasłonowy
+2. **Moczowód** – nasieniowód krzyżuje go od przodu i od góry, tuż przy pęcherzu
+3. **Otrzewna** – przykrywa nasieniowód od pierścienia pachwinowego głębokiego do górnej części bańki
+## Koniec | s. 260–261
+1. **Bańka nasieniowodu** (*ampulla ductus deferentis*) – wrzecionowate rozszerzenie od skrzyżowania z moczowodem do gruczołu krokowego; na dnie pęcherza, przyśrodkowo od pęcherzyka nasiennego
+2. **Uchyłki bańki** (*diverticula ampullae*) – bańka jest też gruczołem
+3. **Połączenie** – u dołu bańki dochodzi przewód wydalający pęcherzyka nasiennego (*ductus excretorius*)
+## Gdzie i jak uchodzi | s. 261–262
+1. **Przewód wytryskowy** (*ductus ejaculatorius*) – tak nazywa się droga od połączenia z pęcherzykiem nasiennym; wąski
+2. **Przebieg** – przez tylno-górną część gruczołu krokowego, ku dołowi i do przodu; prawy i lewy tuż obok siebie
+3. **Ujście** – drobną szczelinką na wzgórku nasiennym (*colliculus seminalis*), w tylnej ścianie części sterczowej cewki moczowej
+4. **Między ujściami** – łagiewka sterczowa (*utriculus prostaticus*)
+5. **Dalej** – cewka jest wspólną drogą moczu i nasienia
+
+=== budowa-nasieniowodu
+t: Budowa nasieniowodu
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 258–260 | Nasieniowód – kształt, budowa ściany
+read: 260–261 | Bańka nasieniowodu
+## Kształt | s. 258–259
+1. **Nasieniowód** (*ductus deferens*) – walcowaty przewód; 50–60 cm
+2. **Twardość** – ściana bardzo gruba, światło wąskie
+3. **Bańka nasieniowodu** (*ampulla ductus deferentis*) – rozszerzony koniec z uchyłkami
+## Ściana – trzy warstwy | s. 260
+1. **Błona zewnętrzna** – tkanka łączna włóknista z włóknami sprężystymi; bogata w naczynia
+2. **Błona mięśniowa** – bardzo gruba; warstwa środkowa okrężna, od wewnątrz i od zewnątrz warstwa podłużna
+   - warstwy łączą się ze sobą śrubowato i nie dają się rozdzielić
+3. **Błona śluzowa** – blada; kilka niskich fałdów podłużnych; światło na przekroju gwiazdkowate
+   - nabłonek z pęczkami nieruchomych włosków
+## Jak działa mięśniówka | s. 260
+1. **Faza pierwsza** – pasma okrężne ustawiają się bardziej podłużnie; światło się powiększa; nasienie jest zasysane z najądrza
+2. **Faza druga** – pasma podłużne ustawiają się bardziej okrężnie; światło się zwęża; treść jest wytłaczana
+3. **Wniosek** – pompa ssąco-tłocząca, nie perystaltyka
+## Bańka | s. 260–261
+1. **Uchyłki bańki** (*diverticula ampullae*) – małe komory dokoła głównego światła; nabłonek wytwarza wydzielinę
+2. **Błona śluzowa** – fałdziki ułożone siatkowato
+3. **Wydzielina** – pobudza ruchliwość plemników
+
+=== unaczynienie-nasieniowodu
+t: Unaczynienie nasieniowodu; tętnica jądrowa i tętnica nasieniowodu – skąd odchodzą
+cat: meskie
+pri: 1
+grp: W bazie: 2×
+read: 262–263 | Naczynia nasieniowodu i bańki
+read: 251–252 | Naczynia jądra
+## Skąd odchodzą | s. 251, 262
+1. **Tętnica jądrowa** (*a. testicularis*) – z aorty brzusznej
+2. **Tętnica nasieniowodu** (*a. ductus deferentis*) – z tętnicy biodrowej wewnętrznej; często z jej gałęzi: tętnicy pępkowej lub pęcherzowej dolnej
+3. **Tętnica dźwigacza jądra** (*a. cremasterica*) – z tętnicy nabrzusznej dolnej (gałąź tętnicy biodrowej zewnętrznej)
+## Tętnica nasieniowodu | s. 262
+1. **Przebieg** – wzdłuż nasieniowodu, od miednicy aż do najądrza
+2. **Zespolenia** – w okolicy najądrza z tętnicą jądrową i z tętnicą dźwigacza jądra
+3. **Bańka i pęcherzyk nasienny** – dodatkowo gałązki tętnicy odbytniczej środkowej i pęcherzowej dolnej
+## Tętnica jądrowa | s. 251
+1. **Dlaczego z aorty** – jądro powstało wysoko na tylnej ścianie brzucha; zstępując, pociągnęło naczynie za sobą
+2. **Przebieg** – po mięśniu lędźwiowo-udowym; krzyżuje moczowód od przodu; przez kanał pachwinowy w powrózku nasiennym
+3. **Zaopatruje** – głowę najądrza i jądro (wchodzi przez śródjądrze do przegródek)
+## Żyły | s. 252, 263
+1. **Żyły nasieniowodu** – do splotu wiciowatego w powrózku oraz do splotu żylnego pęcherzowego w miednicy
+2. **Splot wiciowaty** (*plexus pampiniformis*) → żyła jądrowa: prawa do żyły głównej dolnej, lewa do żyły nerkowej lewej
+
+=== budowa-jadra
+t: Budowa jądra (zewnętrzna i wewnętrzna; także budowa wewnętrzna jajnika)
+cat: meskie
+pri: 3
+grp: W bazie: 5×
+read: 237–241 | Jądro – stosunki ogólne i budowa
+read: 252–253 | Jądro – streszczenie
+read: 319 | Budowa jajnika
+## Budowa zewnętrzna | s. 237–238
+1. **Jądro** (*testis*) – elipsoidalne, bocznie spłaszczone; 4–5 × 2,5–3,5 × 2 cm
+2. **Powierzchnia boczna** (*facies lateralis*) i **przyśrodkowa** (*facies medialis*)
+3. **Brzeg przedni** (*margo anterior*) – wolny
+4. **Brzeg tylny** (*margo posterior*) – przylega do niego najądrze; wchodzą naczynia
+5. **Koniec górny** (*extremitas superior*) – pod głową najądrza; **koniec dolny** (*extremitas inferior*)
+6. **Położenie** – w mosznie; długa oś skośnie z góry i przodu ku dołowi i tyłowi; lewe zwykle niżej
+## Osłony własne | s. 239
+1. **Błona surowicza** – blaszka trzewna osłonki pochwowej jądra (*lamina visceralis tunicae vaginalis testis*); nie pokrywa tylko brzegu tylnego i końca górnego
+2. **Błona biaława** (*tunica albuginea*) – gruba, włóknista, napięta torebka; warstwa wewnętrzna silnie unaczyniona
+## Budowa wewnętrzna | s. 238–241
+1. **Śródjądrze** (*mediastinum testis*) – klinowate zgrubienie błony białawej na brzegu tylnym
+2. **Przegródki jądra** (*septula testis*) – promieniście od śródjądrza do błony białawej; niecałkowite
+3. **Zraziki jądra** (*lobuli testis*) – ok. 200; stożki wierzchołkiem ku śródjądrzu
+4. **Miąższ jądra** (*parenchyma testis*) – wypełnia zraziki
+5. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – 1–4 w zraziku; grubość 0,1–0,3 mm, długość ok. 50 cm; tu powstają plemniki
+   - produkcja idzie bez przerwy, choć przez całe życie do celu trafia kilka sztuk; gorszą zdawalność ma tylko pierwszy termin z anatomii
+6. **Cewki nasienne proste** (*tubuli seminiferi recti*) – po jednej z każdego zrazika; tylko przewodzą
+7. **Siatka jądra** (*rete testis*) – w śródjądrzu; z niej wychodzą przewodziki odprowadzające do głowy najądrza
+8. **Komórki śródmiąższowe** – między cewkami; gruczoł dokrewny jądra
+## Budowa wewnętrzna jajnika – porównanie | s. 319
+1. **Kora** – zagęszczona część obwodowa; **rdzeń** – luźniejsza część środkowa
+2. **Nabłonek płciowy** – kostkowy; pokrywa jajnik z zewnątrz
+3. **Błona biaława** (*tunica albuginea*) – pod nabłonkiem; znacznie słabsza niż w jądrze
+4. **Podścielisko jajnika** (*stroma ovarii*) – łącznotkankowe; włókna błony białawej wnikają w nie w głąb kory
+5. **Różnica zasadnicza** – jądro ma układ przewodów wyprowadzających (cewki, siatka); jajnik go nie ma
+
+=== blona-bialawa
+t: Z czego powstaje błona biaława
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 234–235 | Rozwój jądra
+read: 239 | Błona biaława jądra
+## Odpowiedź | s. 234–235
+1. **Z mezenchymy** – tkanka mezenchymatyczna, która oddziela sznury płciowe, wnika pod nabłonek surowiczy pokrywający jądro i tworzy błonę białawą (*tunica albuginea*)
+2. **Ta sama tkanka** tworzy przegródki jądra, rozdzielające zraziki
+3. **Kiedy** – rozwój jądra zaczyna się w połowie 2. miesiąca życia zarodka
+## Czym jest u dorosłego | s. 239
+1. **Budowa** – gruba torebka z tkanki łącznej zbitej; głównie włókna klejodajne
+2. **Warstwa naczyniowa** – jej silnie unaczyniona warstwa wewnętrzna
+3. **Od zewnątrz** – zrośnięta z błoną surowiczą (blaszką trzewną osłonki pochwowej jądra)
+4. **Do wewnątrz** – na brzegu tylnym grubieje w śródjądrze (*mediastinum testis*), od którego odchodzą przegródki
+
+=== budowa-najadrza
+t: Budowa najądrza
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 253–257 | Najądrze
+## Ogólnie | s. 253–254
+1. **Najądrze** (*epididymis*) – wydłużone ciało na końcu górnym i brzegu tylnym jądra; ok. 5 cm długości, 12 mm szerokości, 5 mm grubości
+2. **Nie jest częścią jądra** – to samodzielny układ przewodów, magazyn nasienia
+   - plemniki czekają tu na wytrysk; te, które się nie doczekają, umierają na miejscu i są po cichu sprzątane – hospicjum z widokiem na jądro
+3. **Głowa** (*caput epididymidis*) – górna, najgrubsza; ściśle złączona z jądrem
+4. **Trzon** (*corpus epididymidis*) – na przekroju trójkątny; od jądra oddziela go zatoka najądrza
+5. **Ogon** (*cauda epididymidis*) – dolny; ostrym zgięciem przechodzi w nasieniowód
+## Przewody | s. 254–256
+1. **Przewodziki odprowadzające jądra** (*ductuli efferentes testis*) – 10–15; wychodzą z siatki jądra
+2. **Zraziki, stożki najądrza** (*lobuli s. coni epididymidis*) – skłębione przewodziki; razem tworzą głowę
+3. **Przewód najądrza** (*ductus epididymidis*) – jeden; zbiera przewodziki; tworzy trzon i ogon
+   - wyprostowany ok. 4 m; w najądrzu mieści się na ok. 4 cm
+4. **Ściana przewodzików** – nabłonek wysoki z migawkami na przemian z niskim; światło gwiazdkowate
+5. **Ściana przewodu najądrza** – nabłonek dwurzędowy wałeczkowaty z nieruchomymi włoskami; dokoła mięśniówka gładka okrężna
+## Osłony | s. 254
+1. **Błona surowicza** – blaszka trzewna osłonki pochwowej jądra; pokrywa najądrze poza powierzchnią przylegającą do jądra
+2. **Pod nią** – tylko cienka warstwa tkanki łącznej; błony białawej nie ma
+3. **Zatoka najądrza** (*sinus epididymidis*) – między jądrem a trzonem; ograniczają ją więzadło najądrza górne i dolne (*lig. epididymidis superius et inferius*)
+## Czynność | s. 256
+1. **Magazyn** – plemniki spoczywają tu do wytrysku
+2. **Dojrzewanie** – pod wpływem wydzieliny przewodu
+3. **Wytrysk** – skurcz mięśniówki przewodu przesuwa plemniki do nasieniowodu
+
+=== droga-plemnika
+t: Droga plemnika
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 240–242 | Cewki nasienne, siatka jądra
+read: 254–257 | Najądrze
+read: 257–262 | Nasieniowód, przewód wytryskowy
+read: 295–299 | Cewka moczowa męska
+## W jądrze | s. 240–242
+1. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – tu plemniki powstają
+2. **Cewki nasienne proste** (*tubuli seminiferi recti*)
+3. **Siatka jądra** (*rete testis*) – w śródjądrzu
+## W najądrzu | s. 254–256
+1. **Przewodziki odprowadzające jądra** (*ductuli efferentes testis*) – w głowie najądrza
+2. **Przewód najądrza** (*ductus epididymidis*) – trzon i ogon; plemniki dojrzewają i czekają
+## Do cewki | s. 257–262
+1. **Nasieniowód** (*ductus deferens*) – część jądrowa, powrózkowa, pachwinowa, miedniczna
+2. **Bańka nasieniowodu** (*ampulla ductus deferentis*)
+3. **Przewód wytryskowy** (*ductus ejaculatorius*) – przez gruczoł krokowy; ujście na wzgórku nasiennym
+## W cewce moczowej | s. 295–299
+1. **Część sterczowa** (*pars prostatica*) – od wzgórka nasiennego
+2. **Część błoniasta** (*pars membranacea*)
+3. **Część gąbczasta** (*pars spongiosa*)
+4. **Ujście zewnętrzne cewki** (*ostium urethrae externum*) – na szczycie żołędzi
+   - meta; zdecydowana większość zawodników kończy karierę w chusteczce albo w skarpecie i nikt nie zamawia za nich mszy
+## Co dołącza po drodze | s. 256, 261, 305–306
+1. **Bańka nasieniowodu** i **pęcherzyk nasienny** – wydzielina pobudzająca ruch plemników
+2. **Gruczoł krokowy** – 15–30% nasienia; zasadowa; plemniki uzyskują pełną ruchliwość
+3. **Gruczoły opuszkowo-cewkowe** – śluz; wydalany tuż przed nasieniem
+
+=== zstepowanie-jadra
+t: Rozwój osłonki pochwowej jądra; zstępowanie jądra
+cat: meskie
+pri: 1
+grp: W bazie: 2×
+read: 271–272 | Zstępowanie jąder
+read: 274 | Osłonka pochwowa jądra, pozostałość wyrostka pochwowego
+## Punkt wyjścia | s. 271–272
+1. **2. miesiąc** – jądro wrzecionowate, wysoko na tylnej ścianie jamy brzusznej; w fałdzie otrzewnej, z krezką jądra (*mesorchium*)
+2. **Jądrowód** (*gubernaculum testis*) – pasmo od dolnego bieguna jądra do okolicy pachwinowej, w miejscu późniejszego pierścienia pachwinowego głębokiego; drąży w wały płciowe (przyszłą mosznę)
+## Zstępowanie wewnętrzne | s. 272
+1. **3. miesiąc** – jądro skraca się; tylna ściana brzucha szybko rośnie, a jądro biernie przemieszcza się ku dołowi
+## Wyrostek pochwowy otrzewnej | s. 272
+1. **Wyrostek pochwowy otrzewnej** (*processus vaginalis peritonei*) – uchyłek otrzewnej; powstaje w 3. miesiącu przy przyszłym pierścieniu pachwinowym głębokim
+2. **7. miesiąc** – wydłuża się wzdłuż jądrowodu przez ścianę brzucha do moszny; wypycha przed sobą jej warstwy – stąd osłonki
+## Zstępowanie zewnętrzne | s. 272
+1. Jądrowód skraca się; jądro z najądrzem zstępuje wzdłuż tylnej ściany wyrostka pochwowego do moszny
+   - jeśli jądro nie zstąpi, czeka je chirurg; jeśli zstąpi, prędzej czy później i tak urolog – w tej bajce nie ma dobrego zakończenia
+2. **Pociąga za sobą** nasieniowód oraz naczynia i nerwy jądra
+3. **Koniec** – po lewej w 8. miesiącu; po prawej nieco później, czasem dopiero tuż po urodzeniu
+## Co z tego zostaje | s. 272, 274
+1. **Górny odcinek wyrostka** – zarasta; ślad: pozostałość wyrostka pochwowego otrzewnej (*vestigium processus vaginalis peritonei*) w powrózku
+2. **Dolny odcinek** – osłonka pochwowa jądra (*tunica vaginalis testis*): blaszka ścienna i trzewna, między nimi jama surowicza moszny
+3. **Jądrowód** – więzadło mosznowe (*lig. scrotale*)
+## Gdy coś zawiedzie | s. 272, 274
+1. **Wnętrostwo** (*kryptorchismus*) – jądro zostaje w jamie brzusznej lub w kanale pachwinowym
+2. **Niezarośnięty wyrostek** – otwarty przewód z jamy otrzewnej do moszny; przepuklina pachwinowa wrodzona
+
+=== sciana-moszny
+t: Ściana moszny
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 272–276 | Moszna i osłonki jądra
+read: 277 | Naczynia moszny
+## Warstwy | s. 273, 275
+1. **Moszna** (*scrotum*) – nieparzysty, zwisający worek; w ścisłym znaczeniu jej ścianę tworzą trzy warstwy
+2. **Skóra** (*cutis*) – cienka, ciemna, słabo owłosiona; bez tkanki tłuszczowej; liczne gruczoły łojowe i potowe
+3. **Błona kurczliwa** (*tunica dartos*) – tkanka podskórna z mięśniówką gładką
+   - obejmuje mosznę jak płaszcz; łączy się z mięśniówką podskórną prącia i krocza
+   - kurczy się pod wpływem zimna: worek maleje, skóra się marszczy
+   - preparat na stole w prosektorium marznie od kilku lat i dawno przestał się tym przejmować
+   - rozluźniona zwiększa powierzchnię i oddawanie ciepła
+4. **Powięź nasienna zewnętrzna** (*fascia spermatica externa*) – włóknista blaszka podskórna; bez tłuszczu; luźno łączy się z głębszymi osłonkami
+## Głębiej – osłonki jądra | s. 273–274
+1. **Powięź dźwigacza jądra** (*fascia cremasterica*)
+2. **Dźwigacz jądra** (*m. cremaster*)
+3. **Powięź nasienna wewnętrzna** (*fascia spermatica interna*)
+4. **Osłonka pochwowa jądra** (*tunica vaginalis testis*) – blaszka ścienna i trzewna
+## Przegroda i szew | s. 275
+1. **Przegroda moszny** (*septum scroti*) – dzieli worek na dwie komory; nieszczelna
+2. **Szew moszny** (*raphe scroti*) – na skórze, w linii pośrodkowej; ślad parzystego zawiązka (wały płciowe)
+## Po co | s. 276
+1. **Regulacja ciepła** – w worku mosznowym jest o 2,5–4° chłodniej niż w jamie brzusznej
+2. **Bez tego** – wytwarzanie plemników ustaje
+## Naczynia | s. 277
+1. **Gałęzie mosznowe tylne** – z tętnicy sromowej wewnętrznej
+2. **Gałęzie mosznowe przednie** – z tętnic sromowych zewnętrznych (od udowej)
+3. **Żyły** – do żyły sromowej wewnętrznej i do żyły odpiszczelowej
+
+=== przekroj-pracia
+t: Co widać na przekroju poprzecznym prącia
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 282–286 | Budowa prącia
+read: 286–288 | Osłonki prącia
+## Trzy ciała | s. 282–285
+1. **Ciała jamiste prącia** (*corpora cavernosa penis*) – dwa, u góry, obok siebie
+2. **Przegroda prącia** (*septum penis*) – między nimi; nieszczelna, ze szczelinami
+3. **Ciało gąbczaste prącia** (*corpus spongiosum penis*) – jedno, u dołu, w rowku między ciałami jamistymi
+4. **Cewka moczowa** – w osi ciała gąbczastego, nieco bliżej jego powierzchni górnej; szczelina poprzeczna
+## Budowa ciał | s. 283, 285
+1. **Błona biaława** (*tunica albuginea*) – gruba (ok. 2 mm) dokoła obu ciał jamistych; osobna, cienka dokoła ciała gąbczastego
+2. **Tkanka jamista** – beleczki (*trabeculae corporum cavernosorum*) i jamki (*cavernae corporum cavernosorum*) wypełnione krwią
+   - przekrój poprzeczny ogląda się na rycinie albo w prosektorium; każda inna okazja oznacza, że ktoś właśnie dzwoni jednocześnie po urologa i po adwokata
+3. **Tętnica głęboka prącia** (*a. profunda penis*) – w środku każdego ciała jamistego
+## Osłonki – od zewnątrz | s. 286–287
+1. **Skóra** – cienka; na stronie dolnej szew prącia (*raphe penis*)
+2. **Osłonka mięśniowa** – mięśniówka gładka pod skórą
+3. **Powięź powierzchowna prącia** (*fascia penis superficialis*) – wiotka
+4. **Powięź głęboka prącia** (*fascia penis profunda*) – włóknista; obejmuje wszystkie trzy ciała
+## Naczynia grzbietu | s. 282, 287
+1. **Żyły grzbietowe powierzchowne prącia** – w powięzi powierzchownej
+2. **Żyła grzbietowa prącia** – nieparzysta; pośrodku, pod powięzią głęboką, w rowku między ciałami jamistymi
+3. **Tętnica i nerw grzbietowy prącia** – po obu stronach żyły, także pod powięzią głęboką
+
+=== powiezie-pracia
+t: Powięzie prącia
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 286–287 | Osłonki prącia
+read: 280 | Więzadła prącia
+## Cztery osłonki trzonu – od zewnątrz | s. 286–287
+1. **Skóra**
+2. **Osłonka mięśniowa** – mięśniówka gładka; przedłużenie błony kurczliwej moszny
+3. **Powięź powierzchowna prącia** (*fascia penis superficialis*)
+4. **Powięź głęboka prącia** (*fascia penis profunda*)
+## Powięź powierzchowna | s. 286
+1. **Budowa** – wiotka tkanka łączna; bogata we włókna sprężyste; prawie bez tłuszczu
+2. **Przedłużenia** – na brzuchu powięź podskórna; w mosznie powięź nasienna zewnętrzna
+3. **Zawartość** – powierzchowne naczynia i nerwy; żyły grzbietowe powierzchowne prącia
+4. **Znaczenie** – skóra prącia jest dzięki niej sprężysta i bardzo przesuwalna
+## Powięź głęboka | s. 287
+1. **Budowa** – włóknista, sprężysta, rozciągliwa
+2. **Obejmuje** – ciała jamiste i ciało gąbczaste razem z ich błonami białawymi; spina je w całość
+3. **Ku tyłowi** – przechodzi w powięź powierzchowną krocza
+4. **Z przodu** – kończy się na tylnej granicy żołędzi
+5. **Pod nią** – żyła grzbietowa prącia; po bokach tętnice i nerwy grzbietowe prącia
+## Związek z więzadłami | s. 280, 287
+1. **Więzadło procowate prącia** (*lig. fundiforme penis*) – sprężyste; dwiema odnogami obejmuje prącie; przyczepia się do powięzi głębokiej
+2. **Więzadło wieszadłowe prącia** (*lig. suspensorium penis*) – od spojenia łonowego do błony białawej ciał jamistych
+
+=== gruczol-krokowy
+t: Gruczoł krokowy
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 300–303 | Gruczoł krokowy – stosunki ogólne, umocowanie
+read: 304–306 | Budowa, naczynia
+## Położenie | s. 300
+1. **Gruczoł krokowy, stercz** (*prostata*) – nieparzysty narząd mięśniowo-gruczołowy
+2. **Gdzie** – w miednicy małej; poniżej pęcherza, powyżej przepony moczowo-płciowej
+3. **Z przodu** – dolna część spojenia łonowego (ok. 1,5 cm; splot żylny)
+4. **Z tyłu** – bańka odbytnicy; gruczoł jest wyczuwalny palcem przez odbytnicę
+5. **W środku** – część sterczowa cewki moczowej; biegnie bliżej powierzchni przedniej
+## Kształt i części | s. 300–302
+1. **Kształt** – kasztana; wysokość ok. 3 cm, szerokość ok. 4 cm, grubość ok. 2,5 cm
+2. **Podstawa** (*basis*) – ku górze; przylega do dna pęcherza; w części tylnej wchodzą przewody wytryskowe, bocznie pęcherzyki nasienne
+3. **Wierzchołek** (*apex*) – ku dołowi i przodowi; na przeponie moczowo-płciowej
+4. **Powierzchnia przednia** (*facies anterior*), **tylna** (*facies posterior*) i dwie **dolno-boczne** (*facies inferolaterales*) – te przy dźwigaczu odbytu
+5. **Płat prawy i lewy** (*lobus dexter et sinister*) – rozdziela je płytki rowek na powierzchni tylnej
+6. **Cieśń, węzina, płat środkowy** (*isthmus prostatae*, *lobus medius*) – klin między cewką a przewodami wytryskowymi
+7. **Przerost płata środkowego** – w starszym wieku; uciska dno pęcherza i zwęża ujście wewnętrzne cewki
+   - jedyna rzecz, która u mężczyzny po sześćdziesiątce jeszcze rośnie; niestety do środka i w stronę cewki
+## Budowa | s. 304–305
+1. **Istota gruczołowa** (*substantia glandularis*) – 30–50 rozgałęzionych gruczołów cewkowo-pęcherzykowych; promieniście dokoła wzgórka nasiennego
+2. **Istota mięśniowa** (*substantia muscularis*) – pasma mięśniówki gładkiej z tkanką łączną między gruczołami
+3. **Przewodziki sterczowe** (*ductuli prostatici*) – 20–30; uchodzą do cewki na wzgórku nasiennym, po jego bokach i na ścianie przedniej
+4. **Powięź sterczu** (*fascia prostatae*) – torebka; splot żylny leży na zewnątrz od niej
+## Wydzielina | s. 305
+1. **Wygląd** – mętna, biaława, zasadowa; nadaje nasieniu zapach
+2. **Ile** – 15–30% nasienia
+3. **Wydalanie** – mięśniówka gruczołu napina się nagle podczas wytrysku
+## Umocowanie i naczynia | s. 303, 306
+1. **Umocowanie** – cewka moczowa, pasma do pęcherza i przepony moczowo-płciowej, więzadła łonowo-sterczowe
+2. **Tętnice** – gałązki tętnic pęcherzowych dolnych
+3. **Żyły** – do splotu sterczowego
+
 # --- pok-01-ogolnie.md
 === droga-pokarmowa-po-lacinie
 t: Cała droga pokarmowa po łacinie
@@ -2230,140 +2669,6 @@ read: 536–544 | Krążenie wrotne – t. V
 1. Cztery grupy: przełykowe, odbytnicze, pępkowe, zaotrzewnowe
 2. Działają, gdy rośnie opór w żyle wrotnej lub w wątrobie – krew omija wtedy wątrobę
 
-=== oslonki-jadra
-t: Osłonki jądra (po łacinie; tabelka)
-cat: meskie
-pri: 3
-grp: W bazie: 8×
-read: 272–276 | Moszna i osłonki jądra oraz powrózka nasiennego
-read: 279 | Streszczenie – osłonki jądra
-en: lamina parietalis = Parietal layer of tunica vaginalis testis
-en: lamina visceralis = Visceral layer of tunica vaginalis testis
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Skąd się biorą | s. 272–273
-1. **Zstępowanie jądra** – jądro przechodzi przez kanał pachwinowy; przednia ściana brzucha uwypukla się wszystkimi warstwami, a kieszonka wędruje przed jądrem do worka mosznowego
-2. **W mosznie** – wszystkie warstwy przedniej ściany brzucha, od skóry do otrzewnej, jako osłonki powrózka nasiennego i jądra (*tunicae funiculi spermatici et testis*)
-3. **Trzy osłony** (pod względem pochodzenia)
-   - wewnętrzna, surowicza – z otrzewnej ściennej; obejmuje tylko jądro
-   - mięśniowo-powięziowa – z warstw ściany brzucha; wspólna dla jądra i powrózka nasiennego
-   - zewnętrzna, skórna – właściwa ściana moszny
-## Tabelka: ściana brzucha – ściana moszny (od zewnątrz) | s. 273
-1. **Skóra** (*cutis*) – skóra (*cutis*)
-2. **Tkanka podskórna** (*tela subcutanea*) – błona kurczliwa (*tunica dartos*)
-3. **Powięź podskórna** (*fascia subcutanea*) – powięź nasienna zewnętrzna (*fascia spermatica externa*)
-4. **Powięź powierzchowna brzucha** (*fascia superficialis abdominis*) i rozcięgno m. skośnego zewnętrznego brzucha (*aponeurosis m. obliqui externi abdominis*) – powięź dźwigacza jądra (*fascia cremasterica*)
-5. **M. skośny wewnętrzny brzucha** (*m. obliquus internus abdominis*) i m. poprzeczny brzucha (*m. transversus abdominis*) – dźwigacz jądra (*m. cremaster*)
-6. **Powięź poprzeczna** (*fascia transversalis*) – powięź nasienna wewnętrzna (*fascia spermatica interna*)
-7. **Otrzewna** (*peritoneum*) – osłonka pochwowa jądra (*tunica vaginalis testis*): blaszka ścienna (*lamina parietalis*) i blaszka trzewna (*lamina visceralis*)
-## Osłona surowicza | s. 274
-1. **Osłonka pochwowa jądra** (*tunica vaginalis testis*) – przedłużenie otrzewnej
-   - blaszka trzewna (*lamina visceralis*) – ściśle zrośnięta z błoną białawą; pokrywa większą część jądra i najądrza
-   - blaszka ścienna (*lamina parietalis*) – wyściela powierzchnię wewnętrzną jamy worka mosznowego
-2. **Jama surowicza moszny** (*cavum serosum scroti*) – włosowata szczelina między blaszkami; sięga tylko 0,5–1 cm powyżej jądra
-3. **Krezka jądra** (*mesorchium*) – przejście jednej blaszki w drugą; przez nią dochodzą do jądra i najądrza naczynia i nerwy
-4. **Więzadło mosznowe** (*ligamentum scrotale*) – krótkie pasmo od dolnego końca jądra do dna worka mosznowego; łączy osłonki z sobą i z jądrem; pozostałość jądrowodu
-5. W blaszce ściennej pasma mięśniówki gładkiej – część dźwigacza wewnętrznego (*m. cremaster internus*)
-## Osłona mięśniowo-powięziowa | s. 274–275
-1. **Powięź nasienna wewnętrzna** (*fascia spermatica interna*) – mocna blaszka łącznotkankowa z pasmami mięśniówki gładkiej (dalszy składnik dźwigacza wewnętrznego)
-   - obejmuje całą zawartość worka: jądro z najądrzem i powrózek nasienny
-   - od osłonki pochwowej oddzielona wiotką tkanką łączną (poza okolicą więzadła mosznowego)
-   - pochodna powięzi poprzecznej brzucha
-2. **Dźwigacz jądra** (*m. cremaster*) – włókna prążkowane z m. skośnego wewnętrznego i m. poprzecznego brzucha; ciągną procowato od pierścienia pachwinowego powierzchownego dokoła powięzi nasiennej wewnętrznej
-   - zwany też dźwigaczem zewnętrznym – w odróżnieniu od gładkiego dźwigacza wewnętrznego
-   - u góry warstwa zbita, na mosznie luźne pasma w sieci
-3. **Powięź dźwigacza jądra** (*fascia cremasterica*) – dalszy ciąg powięzi powierzchownej brzucha i rozcięgna m. skośnego zewnętrznego; grubsza u góry
-## Osłona skórna | s. 275–276
-1. **Powięź nasienna zewnętrzna** (*fascia spermatica externa*) – przedłużenie powięzi podskórnej brzucha; włóknista warstwa podskórna bez tłuszczu; obejmuje jądro i powrózek
-2. **Błona kurczliwa** (*tunica dartos*) – odrębna warstwa mięśniówki gładkiej pod skórą; obejmuje mosznę jak płaszcz; kurczy się pod wpływem zimna
-3. **Skóra** (*cutis*) – cienka, słabo owłosiona, ciemniej zabarwiona; bez tkanki tłuszczowej, bogata we włókna sprężyste
-## Kolejność w streszczeniu Bochenka (od wewnątrz) | s. 279
-1. Blaszka ścienna i trzewna osłonki pochwowej jądra
-2. Powięź nasienna wewnętrzna (z dźwigaczem wewnętrznym jądra)
-3. Prążkowany dźwigacz jądra
-4. Powięź dźwigacza
-5. Powięź nasienna zewnętrzna
-6. Skóra wraz z błoną kurczliwą
-
-
-=== powrozek-sklad
-t: Powrózek nasienny – skład (po łacinie)
-cat: meskie
-pri: 3
-grp: W bazie: 7×
-read: 277–279 | Powrózek nasienny
-read: 252 | Splot wiciowaty, naczynia chłonne jądra
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Czym jest | s. 277–278
-1. **Powrózek nasienny** (*funiculus spermaticus*) – zespół tworów, które przechodzą przez kanał pachwinowy, złączonych tkanką łączną
-2. **Początek** – pierścień pachwinowy głęboki: spotykają się tu naczynia jądrowe zstępujące z góry i część miedniczna nasieniowodu
-3. **Odcinki** – mosznowy (podskórny) i pachwinowy (w kanale pachwinowym)
-4. **Wymiary** – grubość mniej więcej małego palca, długość ok. 15–20 cm
-## Osłonki | s. 277, 279
-1. Te same co jądra, z wyjątkiem blaszek surowiczych
-   - powięź nasienna zewnętrzna (*fascia spermatica externa*)
-   - powięź dźwigacza jądra (*fascia cremasterica*)
-   - dźwigacz jądra (*m. cremaster*)
-      - ze strachu podciąga jądra pod sam kanał pachwinowy; na egzaminie ustnym bywa, że już ich stamtąd nie oddaje
-   - powięź nasienna wewnętrzna (*fascia spermatica interna*)
-2. W kanale pachwinowym powrózek stopniowo traci osłonki
-## Zawartość – część przednia | s. 278
-1. **Tętnica jądrowa** (*a. testicularis*)
-2. **Splot wiciowaty** (*plexus pampiniformis*) – liczne żyły oplatające tętnice; największy składnik powrózka
-3. **Splot nerwowy jądrowy** (*plexus testicularis*)
-4. **Naczynia chłonne** jądra i najądrza – w powrózku 4–6 większych pni wzdłuż naczyń jądrowych, do węzłów lędźwiowych (s. 252)
-## Zawartość – część tylna | s. 278
-1. **Nasieniowód** (*ductus deferens*) – najważniejszy składnik; daje się wymacać przez skórę moszny
-2. **Tętnica i żyły nasieniowodu** (*a. et vv. ductus deferentis*)
-3. **Splot nasieniowodowy** (*plexus deferentialis*)
-## Pozostałe składniki | s. 278–279
-1. **Pozostałość wyrostka pochwowego otrzewnej** (*vestigium processus vaginalis peritonei*)
-2. **Tętnica i żyły dźwigacza jądra** (*a. et vv. cremastericae*) – tętnica z t. nabrzusznej dolnej (gałęzi t. biodrowej zewnętrznej); zaopatrują osłonki
-3. **Gałąź płciowa n. płciowo-udowego** – zaopatruje osłonki, także dźwigacz jądra
-4. **Włókna autonomiczne** splotu podbrzusznego dolnego – do mięśniówki gładkiej powrózka i osłonek
-5. **Pasemka gładkich komórek mięśniowych** między naczyniami
-
-
-=== nasieniowod-odcinki
-t: Nasieniowód – odcinki (części), zgięcia, gdzie i jak uchodzi do cewki moczowej
-cat: meskie
-pri: 3
-grp: W bazie: 6×
-read: 257–263 | Nasieniowód, bańka, przewód wytryskowy
-read: 254, 297 | Zgięcie przy ogonie najądrza; wzgórek nasienny
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 257–259
-1. **Nasieniowód** (*ductus deferens*) – przedłużenie przewodu najądrza; w czasie wytrysku szybko przeprowadza nasienie do cewki moczowej
-2. **Wymiary** – długość wyprostowanego 50–60 cm; droga, którą przebywa, ok. 2/3 tej długości (odcinek początkowy jest kręty)
-3. **Grubość** – wymiar poprzeczny ok. 3 mm, światło tylko 0,5 mm; ściana gruba i twarda
-## Odcinki | s. 259 {drzewko}
-- **Nasieniowód**
-   - **Odcinek zewnątrzbrzuszny** (*pars extraabdominalis*) – w obrębie moszny
-      - część jądrowa (*pars testicularis*) – ku górze wzdłuż tylnego brzegu jądra, silnie wężowato skręcona
-      - część powrózkowa (*pars funicularis*) – pionowo ku górze w powrózku do pierścienia pachwinowego powierzchownego; od niej przebieg prosty
-   - część pachwinowa (*pars inguinalis*) – przez cały kanał pachwinowy, wzdłuż jego dolnej ściany
-   - część miedniczna, wewnątrzbrzuszna (*pars pelvina s. intraabdominalis*) – ok. 15 cm, w miednicy małej
-      - bańka nasieniowodu (*ampulla ductus deferentis*) – odcinek końcowy na dnie pęcherza
-## Zgięcia | s. 254, 259
-1. **Zgięcie I** (*flexura I*) – przy końcu ogona najądrza: ostre, nagłe zgięcie; nasieniowód zawraca ku górze równolegle do najądrza
-2. **Zgięcie II** (*flexura II*) – po wyjściu z kanału pachwinowego (przez pierścień pachwinowy głęboki) ponowne ostre zgięcie
-3. **Zgięcie III** (*flexura III*) – na bocznej ścianie miednicy małej zawraca przyśrodkowo do dna pęcherza
-## Droga do cewki | s. 259–262
-1. **Część miedniczna** – krzyżuje od góry naczynia nabrzuszne dolne; po bocznej ścianie miednicy ku dołowi i do tyłu; przykryta otrzewną od pierścienia pachwinowego głębokiego do górnej części bańki
-2. **Przy pęcherzu** – przechodzi przez kąt między moczowodem a ścianą pęcherza, krzyżuje moczowód od przodu i od góry, zbliża się do nasieniowodu strony przeciwległej
-3. **Bańka** (*ampulla ductus deferentis*) – od skrzyżowania z moczowodem do wejścia do gruczołu krokowego; wrzecionowato rozszerzona, ma uchyłki (*diverticula ampullae*)
-   - leży przyśrodkowo od pęcherzyka nasiennego, między dnem pęcherza a odbytnicą; obie bańki biegną zbieżnie ku podstawie gruczołu krokowego
-4. **Połączenie z pęcherzykiem** – na końcu bańki łączy się z przewodem wydalającym pęcherzyka nasiennego (*ductus excretorius*)
-## Ujście do cewki | s. 261–262, 297
-1. **Przewód wytryskowy** (*ductus ejaculatorius*) – dalsza droga nasienia w obrębie gruczołu krokowego; przenika go w części tylno-górnej
-   - długość 2 cm (od ujścia przewodu wydalającego pęcherzyka do ujścia do cewki); światło zwęża się z 1 mm do 0,2 mm
-2. **Wejście do sterczu** – przez poprzeczną rynienkę w tylnej części podstawy gruczołu krokowego (s. 301)
-3. **Ujście** – każdy przewód uchodzi drobną szczelinką na wzgórku nasiennym (*colliculus seminalis*) w tylnej ścianie części sterczowej cewki moczowej
-   - oba przewody leżą tuż obok siebie i obejmują łagiewkę sterczową (*utriculus prostaticus*), która leży między ich ujściami
-   - ujścia oplecione splotami żylnymi i włóknami sprężystymi
-4. **Zamknięcie** – przez napięcie mięśniówki; w wytrysku rozluźnia się, a w zwężonym przewodzie nasienie uzyskuje większą szybkość
-5. Od wzgórka nasiennego cewka jest przewodem moczowo-nasiennym
-
-
 === wiezadla-macicy
 t: Więzadła macicy (po łacinie)
 cat: zenskie
@@ -2394,54 +2699,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Uwagi | s. 317, 351
 1. Szyjka macicy leży w punkcie środkowym trzech pierwszych par – jest najsilniej umocowaną częścią macicy
 2. Z górnego końca brzegu bocznego macicy odchodzą trzy twory: jajowód, więzadło właściwe jajnika (*ligamentum ovarii proprium*) i więzadło obłe macicy
-
-
-=== budowa-jadra
-t: Budowa jądra (zewnętrzna i wewnętrzna; także budowa wewnętrzna jajnika)
-cat: meskie
-pri: 3
-grp: W bazie: 5×
-read: 237–241, 252–253 | Jądro – stosunki ogólne, budowa, streszczenie
-read: 319–323 | Jajnik – budowa
-en: lamina visceralis = Visceral layer of tunica vaginalis testis
-en: tunica albuginea = Tunica albuginea of testis
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Jądro – budowa zewnętrzna | s. 237–238
-1. **Kształt** – elipsoidalny, nieco spłaszczony
-2. **Powierzchnie** – boczna (*facies lateralis testis*) i przyśrodkowa (*facies medialis testis*), bardziej spłaszczona
-3. **Brzegi** – przedni (*margo anterior testis*), wolny, i tylny (*margo posterior testis*), do którego przylega trzon najądrza
-4. **Końce** – górny (*extremitas superior testis*), przykryty głową najądrza, i dolny (*extremitas inferior testis*)
-5. **Wolna powierzchnia** – prawie cała; tylko koniec górny i brzeg tylny łączą się z najądrzem; do brzegu tylnego dochodzą naczynia i nerwy w krezce jądra (*mesorchium*)
-6. **Wymiary** – z najądrzem 20–30 g; wysokość 4–5 cm, szerokość 2,5–3,5 cm, grubość ok. 2 cm
-## Jądro – osłonki własne | s. 238–239
-1. **Błona surowicza** (*tunica serosa*) – blaszka trzewna (*lamina visceralis*) osłonki pochwowej jądra; ściśle zrośnięta z błoną białawą
-   - nie pokrywa brzegu tylnego i końca górnego, gdzie przylega najądrze
-   - między jądrem a trzonem najądrza tworzy zatokę najądrza (*sinus epididymidis*)
-2. **Błona biaława** (*tunica albuginea*) – gruba włóknista torebka z tkanki łącznej zbitej; głównie włókna klejodajne
-   - napięta; po jej przerwaniu cewki nasienne wydostają się jako białe, pokręcone włókna
-   - warstwa wewnętrzna silnie unaczyniona: warstwa naczyniowa (*stratum vasculosum*)
-## Jądro – budowa wewnętrzna | s. 238–241
-1. **Dwie części** – łącznotkankowy zrąb z błoną białawą oraz miąższ jądra (*parenchyma testis*)
-2. **Śródjądrze** (*mediastinum testis*) – na tylnym brzegu błona biaława grubieje i wpukla się klinem do wnętrza
-3. **Przegródki jądra** (*septula testis*) – promieniście od śródjądrza do błony białawej; niecałkowite; biegną w nich naczynia i nerwy
-4. **Zraziki jądra** (*lobuli testis*) – ok. 200, stożkowate; podstawa przy błonie białawej, wierzchołek przy śródjądrzu
-5. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – 1–4 w zraziku, razem ok. 400–450; grubość 0,1–0,3 mm, długość średnio 50 cm; wytwarzają plemniki
-   - produkcja idzie bez przerwy, choć przez całe życie do celu trafia kilka sztuk; gorszą zdawalność ma tylko pierwszy termin z anatomii
-6. **Cewki nasienne proste** (*tubuli seminiferi recti*) – po jednej z każdego zrazika; bardzo krótkie (0,2–0,4 mm); już nie wytwarzają plemników
-7. **Siatka jądra** (*rete testis*) – sieć cewek prostych w śródjądrzu, głównie w jego dolnej części
-8. **Przewodziki odprowadzające jądra** (*ductuli efferentes testis*) – wychodzą z siatki do głowy najądrza (s. 254)
-9. **Tkanka śródmiąższowa** – wiotka tkanka łączna między cewkami; komórki śródmiąższowe tworzą gruczoł o wydzielaniu wewnętrznym (hormon płciowy męski)
-## Jajnik – budowa wewnętrzna | s. 319–323
-1. **Nabłonek płciowy** – kostkowy; pokrywa jajnik, przekształcony nabłonek otrzewnej
-2. **Błona biaława** (*tunica albuginea*) – pod nabłonkiem; znacznie słabsza niż w jądrze; nadaje jajnikowi konsystencję
-3. **Podścielisko jajnika** (*stroma ovarii*) – łączy się z głęboką warstwą błony białawej
-4. **Kora** (*cortex ovarii*) – część obwodowa, zagęszczona; pęcherzyki jajnikowe, każdy z jednym jajem
-   - pęcherzyki pierwotne (*folliculi ovarici primarii*) – najmniejsze i najbardziej powierzchowne
-   - pęcherzyki wtórne, wzrastające (*folliculi ovarici secundarii*) – głębiej
-   - pęcherzyki dojrzewające (*folliculi ovarici vesiculosi*) – największe; uwypuklają powierzchnię jajnika
-   - ciałka żółte (*corpora lutea*) – gruczoły dokrewne z pękniętych pęcherzyków
-5. **Rdzeń** (*medulla ovarii*) – część środkowa, wiotka tkanka łączna z licznymi naczyniami
-   - przy wnęce przerywa korę; pasemka mięśniówki gładkiej i szczątkowe kanaliki sieci jajnika (*rete ovarii*)
 
 
 === srom-skladniki
@@ -2640,31 +2897,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. Rola mechaniczna (umocowanie) znacznie mniejsza niż więzadeł aparatu wieszadłowego
 
 
-=== analogie-oslonek
-t: Analogie osłonek jądra do warstw ściany brzucha
-cat: meskie
-pri: 1
-grp: W bazie: 2×
-read: 272–275 | Moszna i osłonki jądra – tabela i opis
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Skąd analogia | s. 272
-1. Jądro schodzi do moszny przez kanał pachwinowy; przednia ściana brzucha uwypukla się wszystkimi warstwami, kieszonka wędruje przed jądrem do worka mosznowego
-2. Dlatego w mosznie są wszystkie warstwy przedniej ściany brzucha – od skóry do otrzewnej
-## Warstwa ściany brzucha → osłonka (od zewnątrz) | s. 273
-1. **Skóra** (*cutis*) → skóra moszny (*cutis*)
-2. **Tkanka podskórna** (*tela subcutanea*) → błona kurczliwa (*tunica dartos*)
-3. **Powięź podskórna brzucha** (*fascia subcutanea*) → powięź nasienna zewnętrzna (*fascia spermatica externa*)
-4. **Powięź powierzchowna brzucha i rozcięgno m. skośnego zewnętrznego brzucha** (*fascia superficialis abdominis*, *aponeurosis m. obliqui externi abdominis*) → powięź dźwigacza jądra (*fascia cremasterica*)
-5. **M. skośny wewnętrzny i m. poprzeczny brzucha** (*m. obliquus internus abdominis*, *m. transversus abdominis*) → dźwigacz jądra (*m. cremaster*)
-6. **Powięź poprzeczna** (*fascia transversalis*) → powięź nasienna wewnętrzna (*fascia spermatica interna*)
-7. **Otrzewna** (*peritoneum*) → osłonka pochwowa jądra (*tunica vaginalis testis*) z blaszką ścienną i trzewną
-## Uwagi Bochenka do analogii | s. 274–276
-1. **Powięź nasienna wewnętrzna** – w rozwoju zaczyna się jako wyrostek pochwowy powięzi poprzecznej (*processus vaginalis fasciae transversalis*) w obrębie pierścienia pachwinowego głębokiego
-2. **Osłonka pochwowa** – oddzielona część jamy otrzewnej; jej pozostałością w powrózku jest pozostałość wyrostka pochwowego otrzewnej (*vestigium processus vaginalis peritonei*)
-3. **Dźwigacz jądra** – prążkowane włókna z m. skośnego wewnętrznego i m. poprzecznego brzucha; u kobiety podobne włókna dochodzą do więzadła obłego macicy (s. 352)
-4. **Trzy osłony wg pochodzenia** – surowicza (z otrzewnej), mięśniowo-powięziowa (z warstw ściany brzucha), skórna (właściwa ściana moszny)
-
-
 === czesci-jajowodu
 t: Części jajowodu
 cat: zenskie
@@ -2721,40 +2953,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 5. **U płodu i noworodka** – macica wyżej, przodopochylenie i przodozgięcie zaledwie zaznaczone
 
 
-=== zstepowanie-jadra
-t: Rozwój osłonki pochwowej jądra; zstępowanie jądra
-cat: meskie
-pri: 1
-grp: W bazie: 2×
-read: 271–272 | Zstępowanie jąder
-read: 274, 276 | Osłonka pochwowa, znaczenie osłonek
-read: 242–243 | Wnętrostwo
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Położenie wyjściowe | s. 271–272
-1. **2 miesiąc** – jądro wrzecionowate, od 6 kręgu piersiowego do okolicy krzyżowej; w fałdzie otrzewnej, oddzielone od pranercza krezką jądra (*mesorchium*)
-2. **Jądrowód** (*gubernaculum testis*) – od 2 miesiąca łączy dolny biegun jądra z dolnym odcinkiem ściany brzucha (miejsce późniejszego pierścienia pachwinowego głębokiego)
-   - część górna – z zanikającego dolnego odcinka jądra (więzadło płciowo-pachwinowe, *ligamentum genitoinguinale*)
-   - część dolna – wyrasta z okolicy pachwinowej; drąży w głąb wałów płciowych, z których powstaje moszna
-## Zstępowanie wewnętrzne | s. 272
-1. **3 miesiąc** – jądro skraca się (zanik górnego i dolnego odcinka), staje się elipsoidalne
-2. Z powodu szybkiego wzrostu tylnej ściany jamy brzusznej biernie przemieszcza się ku dołowi
-## Rozwój osłonki pochwowej | s. 272, 274
-1. **3 miesiąc** – w miejscu późniejszego pierścienia pachwinowego głębokiego powstaje uchyłek otrzewnej: wyrostek pochwowy otrzewnej (*processus vaginalis peritonei*)
-2. **7 miesiąc** – wyrostek wydłuża się wzdłuż struny jądrowodu przez ścianę brzucha do moszny, wypychając przed sobą jej warstwy (stąd osłonki)
-3. **Po zstąpieniu** – górny odcinek wyrostka pochwowego zarasta; dolny tworzy osłonę surowiczą jądra – osłonkę pochwową jądra (*tunica vaginalis testis*)
-4. **Jama surowicza moszny** (*cavum serosum scroti*) – rozwojowo oddzielona część jamy otrzewnej (s. 239)
-5. **Pozostałość** – pasmo w powrózku nasiennym (*vestigium processus vaginalis peritonei*); jeśli wyrostek zostaje drożny – przepuklina pachwinowa wrodzona
-## Zstępowanie zewnętrzne | s. 272
-1. Jądrowód skraca się; jądro z najądrzem zstępuje wzdłuż tylnej ściany wyrostka pochwowego do moszny
-   - jeśli jądro nie zstąpi, czeka je chirurg; jeśli zstąpi, prędzej czy później i tak urolog – w tej bajce nie ma dobrego zakończenia
-2. Pociąga nasieniowód oraz naczynia i nerwy jądra
-3. **Czas** – po stronie lewej kończy się w 8 miesiącu, po prawej nieco później lub dopiero wkrótce po urodzeniu
-4. **Jądrowód** – skrócony przekształca się w więzadło mosznowe (*ligamentum scrotale*)
-## Zaburzenia | s. 242–243, 272
-1. **Zatrzymanie jądra** (*retentio testis*) – w jamie brzusznej (*retentio abdominalis*) lub w kanale pachwinowym (*retentio inguinalis*); wnętrostwo (*kryptorchismus*)
-2. Jądro zatrzymane nie wytwarza plemników; w mosznie temperatura o 2,5–4° niższa niż w jamie brzusznej (s. 276)
-
-
 === unaczynienie-macicy
 t: Unaczynienie macicy; części tętnicy macicznej
 cat: zenskie
@@ -2790,33 +2988,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. Z dna i górnej części trzonu – wzdłuż gałęzi jajowodowej i jajnikowej do węzłów lędźwiowych
 2. Z dolnej części trzonu i szyjki – do węzłów przymacicznych i biodrowych wewnętrznych
 3. Czasem wzdłuż więzadła obłego do węzłów pachwinowych powierzchownych
-
-
-=== unaczynienie-nasieniowodu
-t: Unaczynienie nasieniowodu; tętnica jądrowa i tętnica nasieniowodu – skąd odchodzą
-cat: meskie
-pri: 1
-grp: W bazie: 2×
-read: 251, 262–263 | Naczynia jądra; naczynia nasieniowodu i bańki
-read: 371–372, 406 | t. V – t. jądrowa, t. nasieniowodu
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnica nasieniowodu (*a. ductus deferentis*) | s. 262
-1. **Skąd** – w miednicy małej od t. biodrowej wewnętrznej (z pnia przedniego, między t. pępkową a t. pęcherzową dolną) lub często z jej gałęzi: t. pępkowej albo t. pęcherzowej dolnej
-2. **Przebieg** – do przodu i ku dołowi, krzyżuje moczowód od przodu; dochodzi do nasieniowodu przy bocznej powierzchni pęcherza
-3. **Gałęzie** – zstępująca: koniec nasieniowodu z bańką i pęcherzyk nasienny; wstępująca: długa i cienka wzdłuż nasieniowodu do najądrza
-4. **Zespolenia** – w okolicy najądrza z t. jądrową i z t. dźwigacza jądra
-5. Odpowiada jej u kobiety t. maciczna
-## Tętnica jądrowa (*a. testicularis*) | s. 251
-1. **Skąd** – z aorty brzusznej: pod ostrym kątem z przedniego obwodu, poniżej tt. nerkowych, na wysokości 2 (rzadziej 3) kręgu lędźwiowego
-2. **Dlaczego tak wysoko** – naczynia gruczołów płciowych zaczynają się w miejscu ich pierwotnego położenia u zarodka
-3. **Przebieg** – na m. lędźwiowo-udowym ku dołowi, krzyżuje moczowód od przodu, przez kanał pachwinowy w powrózku nasiennym
-4. **Zasięg** – głowa najądrza oraz jądro (przez błonę białawą na brzegu tylnym do śródjądrza)
-## Inne tętnice bańki i pęcherzyków | s. 263
-1. Gałązki z t. odbytniczej środkowej i dolnej oraz z t. pęcherzowej dolnej
-2. T. dźwigacza jądra (*a. cremasterica*, z t. nabrzusznej dolnej) – zespala się z t. nasieniowodu
-## Żyły, chłonka | s. 263
-1. **Żyły** – do splotu wiciowatego (*plexus pampiniformis*) w powrózku i do splotu żylnego pęcherzowego w miednicy
-2. **Naczynia chłonne** – do węzłów lędźwiowych
 
 
 === douglas
@@ -2887,45 +3058,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Ciałko białawe** – po zaniku ciałka żółtego: menstruacyjne (*corpus albicans menstruationis*) lub ciążowe (*corpus albicans graviditatis*), po którym zostaje blizna
 
 
-=== budowa-najadrza
-t: Budowa najądrza
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 253–257 | Najądrze
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 253–254
-1. **Najądrze** (*epididymis*) – na tylno-górnym pasie powierzchni jądra, od końca górnego wzdłuż brzegu tylnego; jak grzebień hełmu
-2. **Nie jest częścią jądra** – samodzielny układ przewodów, magazyn nasienia
-   - plemniki czekają tu na wytrysk; te, które się nie doczekają, umierają na miejscu i są po cichu sprzątane – hospicjum z widokiem na jądro
-3. **Wymiary** – długość ok. 50 mm, szerokość 12 mm, grubość ok. 5 mm
-## Części | s. 254
-1. **Głowa najądrza** (*caput epididymidis*) – górna, najgrubsza; na końcu górnym jądra
-   - złączona z jądrem: blaszką trzewną osłonki pochwowej, tkanką łączną i przewodzikami odprowadzającymi
-2. **Trzon najądrza** (*corpus epididymidis*) – w przekroju trójkątny; przylega do tylnego brzegu jądra; częściowo oddzielony zatoką najądrza (*sinus epididymidis*)
-3. **Ogon najądrza** (*cauda epididymidis*) – zwężająca się część dolna; ostrym zgięciem (*flexura I*) przechodzi w nasieniowód
-## Osłonki | s. 254
-1. **Błona surowicza** – na głowie, na bocznej i częściowo przedniej powierzchni trzonu, na bocznej powierzchni ogona
-2. **Cienka warstwa tkanki łącznej** – błony białawej brak, dlatego w zapaleniu najądrze łatwo nabrzmiewa
-## Budowa wewnętrzna | s. 254–256
-1. **Przewodziki odprowadzające jądra** (*ductuli efferentes testis*) – wychodzą z siatki jądra; w głowie silnie się skręcają
-2. **Zraziki albo stożki najądrza** (*lobuli s. coni epididymidis*) – stożkowate, zwykle po dwa przewodziki w zraziku; 10–15; wierzchołkiem ku siatce jądra
-   - przewodzik długości 4–6 cm; zrazik ok. 1 cm
-   - tkanka łączna spaja zraziki w głowę najądrza
-3. **Przewód najądrza** (*ductus epididymidis*) – jeden, silnie pokręcony; tworzy trzon i ogon
-   - po wyprostowaniu ok. 4 m; w najądrzu tylko kilka cm
-   - przy końcu ogona ostro zagina się i przechodzi w nasieniowód
-## Ściana przewodów | s. 255–256
-1. **Przewodziki odprowadzające** – nabłonek wysoki z migawkami i zatoki z niskimi komórkami (gruczoły śródnabłonkowe); światło gwiazdowate
-2. **Przewód najądrza** – nabłonek wysoki dwurzędowy z nieruchomymi włoskami; mięśniówka gładka okrężna w 4–8 warstwach; na zewnątrz tkanka łączna
-## Czynność | s. 256–257
-1. Magazyn plemników i narząd wydzielniczy; plemniki dojrzewają tu i spoczywają do wytrysku
-2. Ponowne wypełnienie najądrza trwa ok. 2 dni
-## Naczynia | s. 257
-1. Tętnice i żyły – te same, które zaopatrują jądro
-2. Naczynia chłonne – głównie do powierzchownych węzłów pachwinowych
-
-
 === budowa-narzadow-plciowych
 t: Budowa narządów płciowych (jądro, macica)
 cat: meskie
@@ -2958,142 +3090,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. **Omacicze** (*perimetrium*) – błona surowicza
 2. **Mięsień maciczny** (*myometrium*) – najgrubszy (1–1,5 cm); warstwy nadnaczyniowa, naczyniowa, podnaczyniowa
 3. **Błona śluzowa** (*endometrium*) – bez tkanki podśluzowej; gruczoły maciczne (*glandulae uterinae*), w szyjce gruczoły szyjki (*glandulae cervicales*)
-
-
-=== budowa-nasieniowodu
-t: Budowa nasieniowodu
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 257–261 | Nasieniowód – stosunki ogólne, ściana, bańka
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 257–259
-1. **Nasieniowód** (*ductus deferens*) – przedłużenie przewodu najądrza; przeprowadza nasienie do cewki moczowej
-2. **Wymiary** – długość 50–60 cm; wymiar poprzeczny ok. 3 mm, światło 0,5 mm; ściana bardzo gruba i twarda – wyczuwalny w powrózku
-3. **Kształt** – walcowaty; tylko odcinek końcowy rozszerzony w bańkę
-4. **Części** – jądrowa (*pars testicularis*), powrózkowa (*pars funicularis*), pachwinowa (*pars inguinalis*), miedniczna (*pars pelvina*)
-## Ściana – trzy błony | s. 260
-1. **Błona zewnętrzna** – tkanka łączna włóknista bogata w naczynia; włókna sprężyste podłużne i komórki mięśniowe gładkie
-2. **Błona mięśniowa** – bardzo gruba, daje twardość ściany
-   - wg dawnego podziału: środkowa warstwa okrężna oraz wewnętrzna i zewnętrzna warstwa podłużna
-   - warstwy łączą się śrubowato, nie są samodzielne
-   - działa jak pompa ssąco-tłocząca, nie jak mechanizm perystaltyczny
-3. **Błona śluzowa** – blada, kilka niskich fałdów podłużnych (światło gwiazdowate przy zwężeniu)
-   - nabłonek dwurzędowy wałeczkowaty, podobny do nabłonka przewodu najądrza; na wolnej powierzchni pęczki nieruchomych włosków
-   - blaszka właściwa bogata we włókna sprężyste, z zewnątrz tkanka podśluzowa
-## Bańka nasieniowodu | s. 260–261
-1. **Bańka** (*ampulla ductus deferentis*) – od skrzyżowania z moczowodem do gruczołu krokowego; wrzecionowata
-2. **Budowa gruczołowa** – uchyłki bańki (*diverticula ampullae*), których nabłonek wytwarza wydzielinę pobudzającą ruchliwość plemników
-3. **Ściana** – te same warstwy; błona mięśniowa gruba (1,2–1,4 mm), pasemka głównie skośne i okrężne; błona zewnętrzna ma charakter torebki
-## Przewód wytryskowy | s. 261–262
-1. **Przewód wytryskowy** (*ductus ejaculatorius*) – po połączeniu z przewodem wydalającym pęcherzyka nasiennego; 2 cm; przez gruczoł krokowy do wzgórka nasiennego
-2. **Ściana** – drobne fałdziki, nabłonek przeważnie jednowarstwowy wałeczkowaty; mięśniówka początkowo okrężna (rodzaj zwieracza), dalej mięśniówka sterczu; błona zewnętrzna z gęstymi splotami żylnymi
-
-
-=== przekroj-pracia
-t: Co widać na przekroju poprzecznym prącia
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 282–288 | Budowa prącia, osłonki prącia; ryc. 151–153
-en: tunica albuginea = Tunica albuginea of corpora cavernosa penis
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Przekrój trzonu (ryc. 151) – od zewnątrz | s. 286–288
-1. **Skóra** (*cutis*) – cienka, bez tkanki tłuszczowej
-2. **Osłonka mięśniowa** (*tunica muscularis*), błona kurczliwa prącia (*tunica dartos penis*) – siatkowate wiązki mięśni gładkich
-3. **Powięź powierzchowna prącia** (*fascia penis superficialis*) – wiotka; w niej żyły grzbietowe powierzchowne prącia (*vv. dorsales penis superficiales*)
-4. **Powięź głęboka prącia** (*fascia penis profunda*) – włóknista; obejmuje ciała jamiste i ciało gąbczaste razem
-## Pod powięzią głęboką – grzbiet | s. 287, 291
-1. **Żyła grzbietowa prącia** (*v. dorsalis penis*) – nieparzysta, pośrodkowo w rowku między ciałami jamistymi
-2. **Tętnica i nerw grzbietowy prącia** (*a. et n. dorsalis penis*) – po obu stronach żyły; razem pięć tworów
-## Ciała jamiste | s. 282–283
-1. **Ciała jamiste prącia** (*corpora cavernosa penis*) – dwa, w części górnej
-2. **Błona biaława** (*tunica albuginea*) – gruba, wspólna osłonka obu ciał
-3. **Przegroda prącia** (*septum penis*) – między nimi; niecałkowita, ze szczelinami
-4. **Tętnica głęboka prącia** (*a. profunda penis*) – podłużnie w każdym ciele jamistym
-5. **Tkanka jamista** – beleczki (*trabeculae corporum cavernosorum*) i jamki (*cavernae corporum cavernosorum*)
-   - przekrój poprzeczny ogląda się na rycinie albo w prosektorium; każda inna okazja oznacza, że ktoś właśnie dzwoni jednocześnie po urologa i po adwokata
-## Ciało gąbczaste | s. 283–285
-1. **Ciało gąbczaste prącia** (*corpus spongiosum penis*) – nieparzyste, w rowku na dolnej powierzchni ciał jamistych
-2. **Własna błona biaława** – cieńsza, z licznymi włóknami sprężystymi
-3. **Cewka moczowa** (*urethra*) – w ciele gąbczastym, bliżej jego górnej powierzchni
-## Przekrój przez żołądź (ryc. 152–153) | s. 285, 288
-1. **Część bliższa żołędzi** – napletek (*preputium*), żołądź (*glans penis*) obejmująca przednie końce ciał jamistych, ciało gąbczaste z cewką
-2. **Część dalsza żołędzi** – skóra, cienka błona biaława, dół łódkowaty cewki (*fossa navicularis urethrae*) jako szczelina strzałkowa, przegroda żołędzi (*septum glandis*)
-
-
-=== droga-plemnika
-t: Droga plemnika
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 232–233 | Droga nasienia
-read: 239–241, 254–262, 297 | Jądro, najądrze, nasieniowód, przewód wytryskowy, wzgórek nasienny
-read: 337–338 | Zapłodnienie – plemniki w drogach rodnych kobiety
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## W jądrze | s. 240–241
-1. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – tu powstają plemniki
-2. **Cewki nasienne proste** (*tubuli seminiferi recti*) – pierwsze odcinki dróg wyprowadzających
-3. **Siatka jądra** (*rete testis*) – w śródjądrzu
-## Najądrze | s. 254–256
-1. **Przewodziki odprowadzające jądra** (*ductuli efferentes testis*) – w głowie najądrza
-2. **Przewód najądrza** (*ductus epididymidis*) – trzon i ogon; plemniki dojrzewają i spoczywają do wytrysku
-## Nasieniowód | s. 259–261
-1. **Nasieniowód** (*ductus deferens*) – część jądrowa, powrózkowa (w powrózku nasiennym), pachwinowa (przez kanał pachwinowy), miedniczna (łukowato przez miednicę małą do dna pęcherza)
-2. **Bańka nasieniowodu** (*ampulla ductus deferentis*) – na dnie pęcherza
-3. **Pęcherzyk nasienny** (*vesicula seminalis*) – jego wydzielina miesza się z nasieniem
-## Przewód wytryskowy i cewka | s. 261–262, 297
-1. **Przewód wytryskowy** (*ductus ejaculatorius*) – przez gruczoł krokowy; uchodzi na wzgórku nasiennym (*colliculus seminalis*)
-2. **Część sterczowa cewki** (*pars prostatica urethrae*) – dołącza się wydzielina gruczołu krokowego (*prostata*); od tego miejsca cewka jest wspólną drogą moczu i nasienia
-3. **Część błoniasta** (*pars membranacea urethrae*), **część gąbczasta** (*pars spongiosa urethrae*) – do dołu opuszki uchodzą gruczoły opuszkowo-cewkowe (*glandulae bulbourethrales*)
-4. **Ujście zewnętrzne cewki** (*ostium urethrae externum*)
-   - meta; zdecydowana większość zawodników kończy karierę w chusteczce albo w skarpecie i nikt nie zamawia za nich mszy
-## Uwaga Bochenka | s. 233
-1. Nasienie przebiega drogę okrężną, której początek leży blisko końca – tłumaczy to zstępowanie jądra w rozwoju
-## W drogach rodnych kobiety | s. 337–338
-1. Nasienie zdeponowane w sklepieniu pochwy; plemniki przenikają przez czop śluzowy szyjki macicy
-2. Wędrówka do jajowodu – ok. 2 godziny
-3. Zapłodnienie z reguły w bańce jajowodu; plemniki zdolne do zapłodnienia nie dłużej niż 2–3 dni
-
-
-=== gruczol-krokowy
-t: Gruczoł krokowy
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 300–305 | Gruczoł krokowy
-read: 306 | Naczynia gruczołu krokowego
-en: facies superior = Base of prostate
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 300
-1. **Gruczoł krokowy, stercz** (*prostata*) – nieparzysty narząd mięśniowo-gruczołowy; czynnościowo należy do układu płciowego
-2. **Położenie** – w miednicy małej, poniżej pęcherza, powyżej przepony moczowo-płciowej, za dolną częścią spojenia łonowego, przed bańką odbytnicy; obejmuje część sterczową cewki
-## Kształt i części | s. 300–303
-1. **Kształt** – krótki stożek spłaszczony przednio-tylnie (kasztan jadalny)
-2. **Wierzchołek** (*apex prostatae*) – do przodu i ku dołowi, na przeponie moczowo-płciowej
-3. **Podstawa** (*basis prostatae*), powierzchnia górna (*facies superior*) – przylega do szyjki pęcherza; z tyłu rynienka dla przewodów wytryskowych
-4. **Powierzchnia przednia** (*facies anterior prostatae*) – ok. 1,5 cm za spojeniem; więzadła łonowo-sterczowe (*ligamenta puboprostatica*)
-5. **Powierzchnie dolno-boczne** (*facies inferolaterales prostatae*) – przy dźwigaczu odbytu
-6. **Powierzchnia tylna** (*facies posterior prostatae*) – przy odbytnicy; wyczuwalna przez odbytnicę; płytki rowek między płatem prawym i lewym (*lobus dexter et sinister*)
-7. **Cieśń, węzina, płat środkowy** (*isthmus prostatae*, *lobus medius prostatae*) – klin między cewką a przewodami wytryskowymi; z wiekiem często przerasta
-   - jedyna rzecz, która u mężczyzny po sześćdziesiątce jeszcze rośnie; niestety do środka i w stronę cewki
-## Wymiary | s. 303
-1. Wysokość ok. 3 cm, szerokość ok. 4 cm, grubość ok. 2,5 cm; waga 20–25 g
-2. Pełny rozwój w 20–25 roku życia
-## Umocowanie i powięź | s. 303
-1. Połączenie z pęcherzem i przeponą moczowo-płciową; mięsień i więzadła łonowo-sterczowe (*m. puboprostaticus*)
-2. **Powięź sterczu** (*fascia prostatae*) – torebka z mięśniówką gładką; splot żylny głównie na zewnątrz od niej
-## Budowa | s. 304–305
-1. **Istota gruczołowa** (*substantia glandularis*) – większa część; 30–50 rozgałęzionych gruczołów cewkowo-pęcherzykowych
-2. **Istota mięśniowa** (*substantia muscularis*) – pasma mięśniówki gładkiej z tkanką łączną
-3. **Przewodziki sterczowe** (*ductuli prostatici*) – 20–30; uchodzą na wzgórku nasiennym, na przeciwległej ścianie i w rynienkach obok wzgórka
-4. **Wydzielina** – mętna, biaława, zasadowa; nadaje nasieniu zapach; 15–30% nasienia; wyciskana przy wytrysku
-## Przez gruczoł przechodzą | s. 300–302
-1. Część sterczowa cewki moczowej (*pars prostatica urethrae*) – przez przednią część, ekscentrycznie
-2. Przewody wytryskowe (*ductus ejaculatorii*) – przez część tylną
-## Naczynia | s. 306
-1. Tętnice – z tt. pęcherzowych dolnych, częściowo z t. odbytniczej dolnej
-2. Żyły – do splotu sterczowego
 
 
 === macica-calosc
@@ -3203,31 +3199,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Wałek cewkowy pochwy** (*carina urethralis vaginae*) – przedłużenie słupa przedniego do ujścia cewki
 ## Wydzielina | s. 375
 1. Kwaśna (kwas mlekowy z glikogenu złuszczonych komórek); chroni przed zarazkami
-
-
-=== powiezie-pracia
-t: Powięzie prącia
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 286–289 | Osłonki prącia
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Osłonki trzonu (od zewnątrz) | s. 286
-1. Skóra – osłonka mięśniowa – powięź powierzchowna prącia – powięź głęboka prącia (nie licząc błony białawej)
-## Powięź powierzchowna prącia (*fascia penis superficialis*) | s. 286–287
-1. **Czym jest** – osłonka łącznotkankowa wiotka, pod skórą i osłonką mięśniową
-2. **Ciągłość** – łączy się z powięzią podskórną okolic sąsiednich: w ścianie brzucha odpowiada powięzi podskórnej, w mosznie powięzi nasiennej zewnętrznej
-3. **Budowa** – bogata we włókna sprężyste, prawie bez tkanki tłuszczowej
-4. **Zawartość** – powierzchowne naczynia i nerwy; przeważnie parzyste żyły grzbietowe powierzchowne prącia (*vv. dorsales penis superficiales*)
-5. **Znaczenie** – sprężystość, ruchomość i przesuwalność skóry prącia; w napletku pozostaje warstwą pojedynczą (tu łatwo obrzęk)
-## Powięź głęboka prącia (*fascia penis profunda*) | s. 287
-1. **Czym jest** – osłonka łącznotkankowa włóknista, pod powięzią powierzchowną
-2. **Obejmuje** – ciała jamiste i ciało gąbczaste wraz z ich błoną białawą, łącząc je w jedną całość
-3. **Ciągłość** – ku tyłowi przedłuża się w powięź powierzchowną krocza; u nasady łączy się z więzadłem procowatym i wieszadłowym; z przodu kończy się na tylnej granicy żołędzi (nie wchodzi do napletka)
-4. **Budowa** – liczne składniki sprężyste, bardzo rozciągliwa
-5. **Pod nią** – żyła grzbietowa prącia (*v. dorsalis penis*) pośrodkowo, po bokach tętnica i nerw grzbietowy prącia
-## Osłonka mięśniowa | s. 286
-1. **Osłonka mięśniowa** (*tunica muscularis*), błona kurczliwa prącia (*tunica dartos penis*) – siatkowate wiązki mięśni gładkich pod skórą; przedłuża się w błonę kurczliwą moszny
 
 
 === przepona-miednicy
@@ -3375,51 +3346,3 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. T. jajnikowa i t. maciczna łączą się w krezce jajnika i krezce jajowodu – podwiązanie samych tt. macicznych nie daje zabiegu bezkrwawego
 2. T. jądrowa zespala się z t. nasieniowodu i t. dźwigacza jądra – podwiązanie t. jądrowej niekoniecznie prowadzi do zaniku jądra
 
-
-=== blona-bialawa
-t: Z czego powstaje błona biaława
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 234–235 | Rozwój jądra
-read: 309 | Rozwój jajnika
-note: Bochenek opisuje powstawanie błony białawej tylko w rozwoju jądra i jajnika; nie wiadomo, o którą błonę białawą chodzi w pytaniu. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-en: tunica albuginea = ~Tunica albuginea
-## Jądro | s. 234–235
-1. **Zawiązek** – sznury płciowe (z nabłonka jamy ciała z gonocytami) wrastają w mezenchymę; tworzą zraziki i cewki nasienne
-2. **Błona biaława** (*tunica albuginea*) – z tkanki mezenchymatycznej oddzielającej sznury płciowe: tworzy ona przegródki jądra i wnika pod nabłonek surowiczy pokrywający jądro, wytwarzając jego błonę białawą
-3. Z innych części tej mezenchymy – komórki śródmiąższowe i tkanka łączna śródjądrza
-## Jajnik | s. 309
-1. **Błona biaława** (*tunica albuginea*) – tkanka łączna wnika pod zewnętrzny nabłonek otrzewnowy jajnika i tworzy pod nim błonę białawą o luźnym utkaniu
-2. Dzieje się to równocześnie z powstawaniem licznych pęcherzyków pierwotnych w korze (ostatni miesiąc ciąży lub po urodzeniu)
-## Budowa (jądro, dla porównania) | s. 239
-1. Gruba włóknista torebka z tkanki łącznej zbitej, głównie włókna klejodajne; warstwa wewnętrzna – warstwa naczyniowa (*stratum vasculosum*)
-
-
-=== sciana-moszny
-t: Ściana moszny
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 266–267, 275–277 | Moszna – skóra, błona kurczliwa, naczynia
-read: 272–274 | Osłonki jądra
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Co tworzy ścianę | s. 266–267, 275
-1. **W ścisłym znaczeniu** – tylko szczególnie zbudowana skóra oraz tkanka podskórna: błona kurczliwa wraz z odgraniczającą ją blaszką podskórną, powięzią nasienną zewnętrzną
-2. **W szerszym znaczeniu** – także osłonki jądra, najądrza i powrózka nasiennego (*tunicae funiculi spermatici et testis*)
-## Warstwy ściany właściwej | s. 275–276
-1. **Skóra** (*cutis*) – cienka, słabo owłosiona, ciemniejsza; liczne duże gruczoły łojowe i potowe; bez tkanki tłuszczowej, bogata we włókna sprężyste
-2. **Błona kurczliwa** (*tunica dartos*) – odrębna warstwa mięśniówki gładkiej pod skórą
-   - łączy się z mięśniówką tkanki podskórnej prącia, krocza i pachwiny (mięśniówka płciowa, *muscularis genitalis*)
-   - kurczy się pod wpływem zimna (zmarszczki, moszna mniejsza); reguluje oddawanie ciepła
-   - preparat na stole w prosektorium marznie od kilku lat i dawno przestał się tym przejmować
-3. **Powięź nasienna zewnętrzna** (*fascia spermatica externa*) – przedłużenie powięzi podskórnej brzucha; włóknista warstwa podskórna bez tłuszczu; luźne połączenie – skóra łatwo przesuwalna
-## Twory pośrodkowe | s. 275
-1. **Szew moszny** (*raphe scroti*) – wąskie pasmo pośrodkowe; ślad parzystego pochodzenia z wałów płciowych
-2. **Przegroda moszny** (*septum scroti*) – dzieli worek na dwie komory; nie jest szczelna
-## Głębiej – osłonki (szersze znaczenie) | s. 273–274
-1. Powięź dźwigacza jądra (*fascia cremasterica*), dźwigacz jądra (*m. cremaster*), powięź nasienna wewnętrzna (*fascia spermatica interna*), osłonka pochwowa jądra (*tunica vaginalis testis*)
-## Naczynia | s. 277
-1. **Tętnice** – gałęzie mosznowe tylne (z t. sromowej wewnętrznej) i przednie (z tt. sromowych zewnętrznych)
-2. **Żyły** – do ż. sromowej wewnętrznej i ż. odpiszczelowej; **chłonka** – do węzłów pachwinowych
-3. Temperatura w mosznie o 2,5–4° niższa niż w jamie brzusznej (s. 276)

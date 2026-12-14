@@ -1,22 +1,52 @@
 [
- {"q": "droga-plemnika", "after": "4. **Ujście zewnętrzne cewki** (*ostium urethrae externum*)",
-  "line": "   - meta; zdecydowana większość zawodników kończy karierę w chusteczce albo w skarpecie i nikt nie zamawia za nich mszy"},
- {"q": "budowa-najadrza", "after": "2. **Nie jest częścią jądra** –",
-  "line": "   - plemniki czekają tu na wytrysk; te, które się nie doczekają, umierają na miejscu i są po cichu sprzątane – hospicjum z widokiem na jądro"},
- {"q": "sciana-moszny", "after": "   - kurczy się pod wpływem zimna",
-  "line": "   - preparat na stole w prosektorium marznie od kilku lat i dawno przestał się tym przejmować"},
- {"q": "przekroj-pracia", "after": "5. **Tkanka jamista** – beleczki",
-  "line": "   - przekrój poprzeczny ogląda się na rycinie albo w prosektorium; każda inna okazja oznacza, że ktoś właśnie dzwoni jednocześnie po urologa i po adwokata"},
- {"q": "gruczol-krokowy", "after": "7. **Cieśń, węzina, płat środkowy**",
-  "line": "   - jedyna rzecz, która u mężczyzny po sześćdziesiątce jeszcze rośnie; niestety do środka i w stronę cewki"},
- {"q": "douglas", "after": "4. **Dno** – najniższe miejsce",
-  "line": "   - niżej w jamie otrzewnej nie ma już nic; niżej są tylko Twoje wyniki z pierwszego terminu"},
- {"q": "czesci-jajowodu", "after": "   - wierzchołek obejmuje ujście brzuszne jajowodu",
-  "line": "   - jama otrzewnej kobiety ma więc otwarte drzwi na świat; anatom nazywa to ujściem, bakterie zaproszeniem, a chirurg dyżurem"},
- {"q": "zstepowanie-jadra", "after": "1. Jądrowód skraca się; jądro z najądrzem zstępuje",
-  "line": "   - jeśli jądro nie zstąpi, czeka je chirurg; jeśli zstąpi, prędzej czy później i tak urolog – w tej bajce nie ma dobrego zakończenia"},
- {"q": "budowa-jadra", "after": "5. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – 1–4 w zraziku",
-  "line": "   - produkcja idzie bez przerwy, choć przez całe życie do celu trafia kilka sztuk; gorszą zdawalność ma tylko pierwszy termin z anatomii"},
- {"q": "powrozek-sklad", "after": "   - dźwigacz jądra (*m. cremaster*)",
-  "line": "      - ze strachu podciąga jądra pod sam kanał pachwinowy; na egzaminie ustnym bywa, że już ich stamtąd nie oddaje"}
+ {
+  "q": "droga-plemnika",
+  "after": "4. **Ujście zewnętrzne cewki** (*ostium urethrae externum*)",
+  "line": "   - meta; zdecydowana większość zawodników kończy karierę w chusteczce albo w skarpecie i nikt nie zamawia za nich mszy"
+ },
+ {
+  "q": "budowa-najadrza",
+  "after": "2. **Nie jest częścią jądra** –",
+  "line": "   - plemniki czekają tu na wytrysk; te, które się nie doczekają, umierają na miejscu i są po cichu sprzątane – hospicjum z widokiem na jądro"
+ },
+ {
+  "q": "sciana-moszny",
+  "after": "   - kurczy się pod wpływem zimna",
+  "line": "   - preparat na stole w prosektorium marznie od kilku lat i dawno przestał się tym przejmować"
+ },
+ {
+  "q": "przekroj-pracia",
+  "after": "2. **Tkanka jamista** – beleczki",
+  "line": "   - przekrój poprzeczny ogląda się na rycinie albo w prosektorium; każda inna okazja oznacza, że ktoś właśnie dzwoni jednocześnie po urologa i po adwokata"
+ },
+ {
+  "q": "gruczol-krokowy",
+  "after": "7. **Przerost płata środkowego**",
+  "line": "   - jedyna rzecz, która u mężczyzny po sześćdziesiątce jeszcze rośnie; niestety do środka i w stronę cewki"
+ },
+ {
+  "q": "douglas",
+  "after": "4. **Dno** – najniższe miejsce",
+  "line": "   - niżej w jamie otrzewnej nie ma już nic; niżej są tylko Twoje wyniki z pierwszego terminu"
+ },
+ {
+  "q": "czesci-jajowodu",
+  "after": "   - wierzchołek obejmuje ujście brzuszne jajowodu",
+  "line": "   - jama otrzewnej kobiety ma więc otwarte drzwi na świat; anatom nazywa to ujściem, bakterie zaproszeniem, a chirurg dyżurem"
+ },
+ {
+  "q": "zstepowanie-jadra",
+  "after": "1. Jądrowód skraca się; jądro z najądrzem zstępuje",
+  "line": "   - jeśli jądro nie zstąpi, czeka je chirurg; jeśli zstąpi, prędzej czy później i tak urolog – w tej bajce nie ma dobrego zakończenia"
+ },
+ {
+  "q": "budowa-jadra",
+  "after": "5. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – 1–4 w zraziku",
+  "line": "   - produkcja idzie bez przerwy, choć przez całe życie do celu trafia kilka sztuk; gorszą zdawalność ma tylko pierwszy termin z anatomii"
+ },
+ {
+  "q": "powrozek-sklad",
+  "after": "   - dźwigacz jądra (*m. cremaster*)",
+  "line": "      - ze strachu podciąga jądra pod sam kanał pachwinowy; na egzaminie ustnym bywa, że już ich stamtąd nie oddaje"
+ }
 ]
