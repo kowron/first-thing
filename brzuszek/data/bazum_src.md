@@ -1084,6 +1084,361 @@ read: 374–390 | Pień trzewny, tętnice krezkowe – t. V
 1. Tętnica odbytnicza górna (krezkowa dolna) z odbytniczą środkową (biodrowa wewnętrzna) i dolną (sromowa wewnętrzna)
 2. Tu zespolenia są wydajne: podwiązanie nawet dużych naczyń na samej odbytnicy nie zaburza krążenia
 
+# --- pok-12-watroba.md
+=== watroba-przeponowa
+t: Wątroba – powierzchnia przeponowa, więzadła wątroby
+cat: watroba
+pri: 2
+grp: W bazie: 4×
+read: 300–301, 306 | Powierzchnia górna i tylna, brzeg przedni
+read: 308–310 | Stosunek do otrzewnej i więzadła wątroby
+note: W wydaniu z 1955 r. (mój skan) powierzchnia przeponowa to dwie powierzchnie: górna (facies superior) i tylna (facies posterior).
+## Powierzchnia przeponowa | s. 300–301, 306
+1. **Powierzchnia górna** (*facies superior*) – wypukła, skierowana ku górze i do przodu; przylega do dolnej strony przepony
+2. **Więzadło sierpowate** – jego przyczep, nieco na prawo od linii pośrodkowej, dzieli ją na płat prawy (*lobus dexter*) i płat lewy (*lobus sinister*)
+   - płat prawy wypełnia prawe sklepienie przepony
+   - płat lewy to ok. 1/5 wątroby; sięga do linii sutkowej lewej
+3. **Wycisk sercowy** (*impressio cardiaca*) – spłaszczenie w tylnej części, po obu stronach płaszczyzny pośrodkowej; serce spoczywa tu na wątrobie, oddzielone przeponą i osierdziem
+4. **Powierzchnia tylna** (*facies posterior*) – tylko na płacie prawym; wypukła, mniej więcej trójkątna
+   - nie ma otrzewnej; zrośnięta z przeponą (pole 7–8 cm szerokości)
+   - leży na niej dół żyły głównej (*fossa venae cavae*) i bocznie od niego wycisk nadnerczowy (*impressio suprarenalis*)
+   - granice: od góry blaszka przednia, od dołu blaszka tylna więzadła wieńcowego
+5. **Płat lewy** – nie ma powierzchni tylnej; powierzchnia górna i dolna stykają się wzdłuż brzegu tylnego (*margo posterior*)
+## Brzeg przedni | s. 301
+1. **Brzeg przedni** (*margo anterior*) – oddziela powierzchnię górną od dolnej
+2. **Wcięcie pępkowe** (*incisura umbilicalis*) – na granicy płata lewego i prawego; dochodzi tu więzadło sierpowate i więzadło obłe wątroby
+3. **Wcięcie pęcherzyka żółciowego** (*incisura vesicae felleae*) – 4–5 cm na prawo od pępkowego; wystaje tu dno pęcherzyka żółciowego
+## Więzadła wątroby | s. 308–310
+1. **Więzadło wieńcowe wątroby** (*lig. coronarium hepatis*) – niskie, czołowe; przejście otrzewnej ściennej z przepony na wątrobę; blaszka przednia i tylna
+   - po prawej blaszki rozsunięte – między nimi powierzchnia tylna
+   - po lewej przylegają do siebie; przyczep wzdłuż brzegu tylnego
+2. **Więzadło trójkątne lewe** (*lig. triangulare sinistrum*) – wolny, ostry, boczny brzeg więzadła wieńcowego po lewej
+3. **Więzadło trójkątne prawe** (*lig. triangulare dextrum*) – boczny koniec po prawej, gdzie obie blaszki się stykają
+4. **Więzadło wątrobno-przeponowe** (*lig. hepatophrenicum*) – blaszka przednia więzadła wieńcowego po prawej; przechodzi na przeponę
+5. **Więzadło wątrobno-nerkowe** (*lig. hepatorenale*) – blaszka tylna po prawej; przechodzi na przednią powierzchnię nerki
+6. **Więzadło sierpowate wątroby** (*lig. falciforme hepatis*) – z połączenia blaszek przednich obu stron na powierzchni górnej; z przedniego odcinka krezki brzusznej
+7. **Więzadło obłe wątroby** (*lig. teres hepatis*) – w dolnym, wolnym brzegu więzadła sierpowatego; pozostałość zarodkowej żyły pępkowej
+8. **Sieć mniejsza** (*omentum minus*) – przedłużenie blaszek tylnych; przyczep na powierzchni dolnej
+   - więzadło wątrobno-dwunastnicze (*lig. hepatoduodenale*) – do brzegów wnęki
+   - więzadło wątrobno-żołądkowe (*lig. hepatogastricum*) i wątrobno-przełykowe (*lig. hepatooesophageum*) – do brzegów dołu przewodu żylnego
+## Układ przyczepów i otrzewna | s. 308–310
+1. **Krzyż** – ramię strzałkowe: więzadło sierpowate (powierzchnia górna) i sieć mniejsza (powierzchnia dolna); ramię poprzeczne: więzadło wieńcowe
+2. **Bez otrzewnej** – powierzchnia tylna, wnęka, dół pęcherzyka żółciowego, dół żyły głównej, wąskie pasmo dołu strzałkowego lewego
+3. **Torebka Glissona** (*capsula Glissoni*) – łącznotkankowa błonka pod otrzewną, na całej wątrobie
+
+=== watroba-trzewna
+t: Wątroba – powierzchnia trzewna (płaty, naczynia)
+cat: watroba
+pri: 2
+grp: W bazie: 4×
+read: 301–306 | Powierzchnia dolna, wnęka, wyciski
+read: 306–307 | Płaty wątroby
+read: 318–321 | Naczynia wątroby
+note: W wydaniu z 1955 r. (mój skan) powierzchnia trzewna to powierzchnia dolna (facies inferior), a bruzdy litery H nazywają się dołami strzałkowymi.
+## Litera H | s. 301–303
+1. **Powierzchnia dolna** (*facies inferior*) – spłaszczona, nierówna; biegnie skośnie do przodu, ku dołowi i na prawo; leży na narządach jamy brzusznej
+2. **Dół strzałkowy lewy** (*fossa sagittalis sinistra*) – lewe ramię litery H
+   - przód: dół żyły pępkowej (*fossa venae umbilicalis*) – więzadło obłe wątroby
+   - tył: dół przewodu żylnego (*fossa ductus venosi*) – więzadło przewodu żylnego (*lig. venosum*)
+3. **Doły strzałkowe prawe** (*fossae sagittales dextrae*) – prawe ramię, 5–6 cm na prawo; oba bez otrzewnej
+   - przód: dół pęcherzyka żółciowego (*fossa vesicae felleae*) – pęcherzyk żółciowy
+   - tył: dół żyły głównej (*fossa venae cavae*) – żyła główna dolna; leży już na powierzchni tylnej
+4. **Wrota albo wnęka wątroby** (*porta s. hilus hepatis*) – ramię poprzeczne
+## Płaty | s. 303–304, 306–307
+1. **Płat prawy** (*lobus hepatis dexter*) – największy; na prawo od dołu pęcherzyka żółciowego i dołu żyły głównej
+2. **Płat lewy** (*lobus hepatis sinister*) – 1/5 wątroby; na lewo od dołu strzałkowego lewego
+3. **Płat czworoboczny** (*lobus quadratus*) – do przodu od wnęki; między dołem żyły pępkowej a dołem pęcherzyka żółciowego
+4. **Płat ogoniasty** (*lobus caudatus*) – do tyłu od wnęki; między dołem przewodu żylnego a dołem żyły głównej
+   - wyrostek ogoniasty (*processus caudatus*) – po prawej; pomost do płata prawego
+   - wyrostek brodawkowy (*processus papillaris*) – po lewej
+5. **Granice tylko z wierzchu** – w głębi płaty są zrośnięte; oddziela je jedynie układ naczyń
+## Wyciski | s. 305–306
+1. **Przełykowy** (*impressio oesophagea*) – tylny brzeg płata lewego
+2. **Żołądkowy** (*impressio gastrica*) – płat lewy; dno i trzon żołądka
+3. **Guz sieciowy** (*tuber omentale*) – płat lewy, przy dole strzałkowym lewym; przylega do sieci mniejszej
+4. **Odźwiernikowy** (*impressio pylorica*) – płat czworoboczny
+5. **Dwunastniczy** (*impressio duodenalis*) – płat prawy, tuż na prawo od wnęki i szyjki pęcherzyka
+6. **Okrężniczy** (*impressio colica*) – przedni odcinek płata prawego; zgięcie okrężnicy prawe
+7. **Nerkowy** (*impressio renalis*) – ku tyłowi od okrężniczego
+8. **Nadnerczowy** (*impressio suprarenalis*) – już na powierzchni tylnej, bocznie od żyły głównej dolnej
+## Naczynia we wnęce | s. 303–304, 318–320
+1. **Żyła wrotna** (*v. portae*) – wchodzi; najbardziej z tyłu; 15–20 mm; krew czynnościowa z żołądka, jelit, trzustki i śledziony
+   - gałąź prawa – płat prawy
+   - gałąź lewa – większość płata lewego; osobna odnoga do płata czworobocznego
+   - płat ogoniasty – zwykle wprost z pnia
+2. **Tętnica wątrobowa właściwa** (*a. hepatica propria*) – wchodzi; od tętnicy wątrobowej wspólnej (z tętnicy trzewnej); krew odżywcza
+   - gałąź lewa – płat lewy
+   - gałąź prawa – płat prawy i czworoboczny; zwykle oddaje tętnicę pęcherzyka żółciowego
+3. **Przewód wątrobowy** (*ductus hepaticus*) – wychodzi; najbardziej z przodu
+4. **Naczynia chłonne i nerwy** – część naczyń chłonnych wychodzi przez wnękę
+## Żyły wątrobowe – nie przez wnękę | s. 302, 321
+1. **Żyły wątrobowe** (*vv. hepaticae*) – 2 lub 3; krótkie, ok. 1 cm grubości, całe w miąższu
+2. **Ujście** – do żyły głównej dolnej w górnym końcu dołu żyły głównej, tuż pod przeponą
+3. **Obszary** – prawa: płat prawy; lewe: płat lewy i czworoboczny; żyły płata ogoniastego osobno, nieco niżej
+
+=== wneka-watroby
+t: Wnęka wątroby – układ tworów
+cat: watroba
+pri: 1
+grp: W bazie: 2×
+read: 303–304 | Wrota albo wnęka wątroby
+## Wnęka | s. 303
+1. **Wrota albo wnęka wątroby** (*porta s. hilus hepatis*) – głęboka, poprzeczna szczelina na powierzchni dolnej; poprzeczne ramię litery H
+2. **Położenie** – między płatem czworobocznym (z przodu) a ogoniastym (z tyłu)
+3. **Otrzewna** – wnęka nie jest nią pokryta; do jej brzegów przyczepia się więzadło wątrobno-dwunastnicze, w którym biegną twory wnęki
+## Układ tworów – od przodu ku tyłowi | s. 303–304
+1. **Przewód wątrobowy** (*ductus hepaticus*) – najbardziej z przodu i nieco na prawo; wychodzi
+2. **Tętnica wątrobowa właściwa** (*a. hepatica propria*) – ku tyłowi i na lewo od przewodu; wchodzi
+3. **Żyła wrotna** (*v. portae*) – najdalej ku tyłowi, nieco na prawo od tętnicy; wchodzi
+## Podział we wnęce | s. 303–304
+1. **Przewód wątrobowy** – powstaje z gałęzi prawej (płat prawy i czworoboczny) i lewej (płat lewy i ogoniasty), łączących się pod kątem rozwartym
+2. **Tętnica** – gałąź lewa i dłuższa prawa; prawa biegnie poprzecznie, zwykle między żyłą wrotną a przewodem wątrobowym
+3. **Skrzyżowanie** – przewód wątrobowy krzyżuje od przodu gałąź prawą tętnicy
+4. **Żyła wrotna** – gałąź prawa i lewa; od przodu przykrywają je gałęzie tętnicy i przewodu
+## Poza tym | s. 304
+1. **Naczynia chłonne** – część uchodzi już we wnęce do małych węzłów chłonnych
+2. **Nerwy** – splot otaczający tętnicę wątrobową
+
+=== segmenty-watroby
+t: Segmenty wątroby
+cat: watroba
+pri: 0
+grp: W bazie: 1×
+read: 304, 306–307 | Płaty wątroby, podział według naczyń
+read: 319–321 | Gałęzie żyły wrotnej i żyły wątrobowe
+note: Wydanie z 1955 r. (mój skan) nie zna jeszcze podziału na segmenty – opisuje tylko płaty i podział według naczyń. Numerowane segmenty weź ze swojego wydania i wpisz w dopisku.
+## Co Bochenek (1955) mówi o podziale naczyniowym | s. 304, 306
+1. **Płaty** – wyraźne tylko na powierzchni; w głębi granice wyznaczają wyłącznie rozgałęzienia naczyń
+2. **Płaszczyzna podziału** – strzałkowa, przez żyłę główną dolną i dno pęcherzyka żółciowego
+3. **Dzieli wątrobę** na dwie części prawie tej samej wagi
+4. **Rozgranicza** obszary prawych i lewych gałęzi żyły wrotnej, tętnicy wątrobowej i przewodu wątrobowego
+## Obszary gałęzi | s. 319–321
+1. **Żyła wrotna, gałąź prawa** – płat prawy
+2. **Żyła wrotna, gałąź lewa** – większość płata lewego; osobna odnoga do płata czworobocznego i przyległej części lewego
+3. **Płat ogoniasty** – zwykle wprost z pnia żyły wrotnej; własna gałązka tętnicza; własne żyły do żyły głównej dolnej
+4. **Tętnica wątrobowa właściwa** – gałąź lewa: płat lewy; gałąź prawa: płat prawy i czworoboczny
+5. **Drogi żółciowe** – gałąź prawa przewodu wątrobowego: płat prawy i czworoboczny; lewa: płat lewy i ogoniasty; obszary żółciowe nie zespalają się ze sobą
+
+=== wytwarzanie-zolci
+t: Gdzie jest wytwarzana żółć
+cat: watroba
+pri: 0
+grp: W bazie: 1×
+read: 316–318 | Komórki wątrobne, kanaliki żółciowe, czynność wątroby
+read: 325, 332 | Pęcherzyk żółciowy, żółć
+## Odpowiedź | s. 316–318
+1. **W wątrobie** – w komórkach wątrobowych, ułożonych w beleczki wątrobowe zrazika
+2. **Dokąd** – komórki wydzielają żółć do kanalików żółciowych, biegnących wewnątrz beleczek między komórkami
+3. **Ile** – ok. 1,5 l na dobę; wytwarzanie trwa bez przerwy
+## Pęcherzyk jej nie wytwarza | s. 325, 331
+1. **Pęcherzyk żółciowy** – tylko magazynuje żółć między okresami trawienia i zagęszcza ją 2–4-krotnie (nabłonek wchłania wodę i sole)
+2. **Jego nabłonek** wydziela jedynie śluz
+## Z czego | s. 332
+1. **Kwasy żółciowe** – gorzki smak
+2. **Barwniki żółciowe** (bilirubina) – z hemoglobiny rozpadłych krwinek czerwonych
+3. **Poza tym** – śluz, cholesterol, lipidy, sole
+4. **Fermentów nie zawiera** – pomaga trawić, emulgując tłuszcze
+
+=== drogi-zolciowe-wewnatrz
+t: Przewody żółciowe wewnątrzwątrobowe
+cat: watroba
+pri: 0
+grp: W bazie: 1×
+read: 317–318 | Kanaliki i przewody żółciowe
+read: 322–323 | Drogi żółciowe wewnątrzwątrobne
+## Kolejne odcinki | s. 317–318, 322–323
+1. **Kanaliki żółciowe** – włosowate; biegną wewnątrz beleczek, między komórkami wątrobowymi; światło 1–2 µm
+   - bez własnej ściany: tworzą je dwa rowki na przylegających do siebie komórkach
+   - w obrębie zrazika łączą się we własną siateczkę
+2. **Przewody żółciowe międzyzrazikowe** (*ductus biliferi*) – zaczynają się na krawędziach zrazików krótkimi przewodami początkowymi (wstawkami); mają już własną ścianę
+   - nabłonek kostkowy, w większych wałeczkowaty
+3. **Coraz większe przewody** – kierują się ku wnęce
+4. **Gałąź prawa i lewa przewodu wątrobowego** – powstają w pobliżu wnęki; we wnęce łączą się w przewód wątrobowy (*ductus hepaticus*)
+## Z czym biegną | s. 322–323
+1. **Zawsze razem** z tętnicami międzyzrazikowymi (gałązki tętnicy wątrobowej) i żyłami międzyzrazikowymi (gałązki żyły wrotnej), w tkance łącznej torebki Glissona
+2. **Osobno** biegną żyły podzrazikowe – początek żył wątrobowych
+3. **Bez zespoleń** – obszary żółciowe miąższu są od siebie niezależne
+
+# --- pok-13-drogi-zolciowe.md
+=== drogi-zolciowe-zewnatrz
+t: Drogi żółciowe zewnątrzwątrobowe
+cat: watroba
+pri: 3
+grp: W bazie: 5×
+read: 323–325 | Przewód wątrobny, przewód żółciowy wspólny
+read: 325–330 | Pęcherzyk żółciowy, przewód pęcherzykowy
+read: 330–333 | Budowa ściany, zwieracz Oddiego, odpływ żółci
+note: Nazwy według wydania z 1955 r. (mój skan): „przewód wątrobny”, „uchyłek Vatera”, „zastawka wężownicowata”. Jeśli w Twoim wydaniu brzmią inaczej, wpisz swoje w dopisku.
+## Schemat – drzewko | s. 323 {drzewko}
+- Drogi żółciowe zewnątrzwątrobowe
+   - **Droga główna**
+      - gałąź prawa przewodu wątrobowego – płat prawy i czworoboczny
+      - gałąź lewa przewodu wątrobowego – płat lewy i ogoniasty
+      - przewód wątrobowy (*ductus hepaticus*) – od wnęki do ujścia przewodu pęcherzykowego
+      - przewód żółciowy wspólny (*ductus choledochus*) – do brodawki dwunastnicy większej
+   - **Droga dodatkowa**
+      - przewód pęcherzykowy (*ductus cysticus*) – łączy pęcherzyk z drogą główną
+      - pęcherzyk żółciowy (*vesica fellea*) – zbiornik żółci
+## Przewód wątrobowy | s. 323–324
+1. **Powstaje** we wnęce z gałęzi prawej (krótszej) i lewej (dłuższej), łączących się pod kątem rozwartym
+2. **Wymiary** – średnica ok. 4 mm; długość 2–6 cm
+3. **Położenie** – w więzadle wątrobno-dwunastniczym; do przodu i nieco na prawo od żyły wrotnej
+4. **Skrzyżowanie** – we wnęce krzyżuje od przodu gałąź prawą tętnicy wątrobowej i tętnicę pęcherzykową
+## Przewód pęcherzykowy | s. 329–330
+1. **Przebieg** – od szyjki pęcherzyka skośnie w lewo, ku dołowi i nieco ku tyłowi; łączy się zwykle z prawą stroną przewodu wątrobowego
+2. **Wymiary** – długość ok. 4 cm; średnica ok. 3 mm
+3. **Zastawka wężownicowata** (*valvula spiralis*) – 5–12 skośnych, półksiężycowatych fałdzików błony śluzowej; tworzą jedną drogę spiralną
+## Przewód żółciowy wspólny | s. 324–325
+1. **Powstaje** z połączenia przewodu wątrobowego i pęcherzykowego
+2. **Wymiary** – długość ok. 7 cm; średnica ok. 5 mm
+3. **Część naddwunastnicza** – w brzegu więzadła wątrobno-dwunastniczego; na prawo od tętnicy wątrobowej, do przodu od żyły wrotnej
+4. **Część zadwunastnicza** – za częścią górną dwunastnicy; na prawo od żyły wrotnej, do przodu od żyły głównej dolnej
+5. **Część trzustkowa** – w bruździe między głową trzustki a częścią zstępującą dwunastnicy; często cała w miąższu trzustki
+6. **Część śródścienna** – 1–2 cm; skośnie przez tylno-przyśrodkową ścianę części zstępującej dwunastnicy
+7. **Ujście** – rozszerza się w uchyłek Vatera, który otwiera się na brodawce dwunastnicy większej (*papilla duodeni major*); zwykle razem z przewodem trzustkowym
+## Pęcherzyk żółciowy – krótko | s. 325–327
+1. **Położenie** – dół pęcherzyka żółciowego na powierzchni dolnej wątroby, między płatem prawym a czworobocznym
+2. **Części** – dno (*fundus*), trzon (*corpus*), szyjka (*collum*)
+3. **Wymiary** – ok. 10 × 4 cm; do ok. 60 ml
+4. **Czynność** – magazynuje i zagęszcza żółć
+## Ściana i zwieracz | s. 331–332
+1. **Przewody** – dwie warstwy: błona śluzowa (wysoki nabłonek wałeczkowaty, gruczoły przewodów żółciowych) i skąpa błona mięśniowa przemieszana z tkanką łączną
+2. **Pęcherzyk** – dochodzi błona surowicza, ale tylko na powierzchni wolnej
+3. **Zwieracz Oddiego** (*sphincter Oddi*) – pierścień włókien okrężnych przy ujściu przewodu żółciowego wspólnego; reguluje dopływ żółci do dwunastnicy
+## Odpływ żółci | s. 332–333
+1. **Podczas trawienia** – zwieracz otwarty; żółć z wątroby płynie wprost do dwunastnicy
+2. **Między posiłkami** – zwieracz zamknięty; żółć cofa się przewodem pęcherzykowym do pęcherzyka
+3. **Skurcz pęcherzyka** – wyrzuca żółć zagęszczoną; opróżnia go najwyżej o 35–50%
+## Naczynia | s. 333–334
+1. **Tętnica pęcherzykowa** (*a. cystica*) – zwykle od gałęzi prawej tętnicy wątrobowej właściwej; pęcherzyk i przewód pęcherzykowy
+2. **Przewód wątrobowy** – głównie z tętnicy wątrobowej
+3. **Przewód żółciowy wspólny** – z tętnicy wątrobowej, żołądkowo-dwunastniczej i trzustkowo-dwunastniczej górnej
+4. **Żyły pęcherzyka** – przeważnie wprost do wątroby (żyły wrotne dodatkowe); w 10% do żyły wrotnej
+5. **Chłonka** – węzeł przy szyjce pęcherzyka i węzły na przewodzie żółciowym wspólnym; dalej węzły trzewne
+
+=== pecherzyk-zolciowy
+t: Pęcherzyk żółciowy – budowa (warstwy, pofałdowanie błony śluzowej); co się w nim dzieje
+cat: watroba
+pri: 1
+grp: W bazie: 2×
+read: 325–329 | Pęcherzyk żółciowy
+read: 330–331 | Budowa ściany pęcherzyka
+read: 332–333 | Żółć, odpływ żółci
+## Budowa zewnętrzna | s. 325–327
+1. **Pęcherzyk żółciowy** (*vesica fellea*) – kształt gruszki; ok. 10 cm długości, ok. 4 cm szerokości; do ok. 60 ml
+2. **Położenie** – w dole pęcherzyka żółciowego na powierzchni dolnej wątroby, między płatem prawym a czworobocznym
+3. **Dno** (*fundus*) – do przodu i ku dołowi; wystaje 1–2 cm spod brzegu przedniego wątroby; całe pokryte otrzewną
+4. **Trzon** (*corpus*) – powierzchnia górna przyrośnięta do wątroby tkanką łączną; dolna pokryta otrzewną, leży na okrężnicy poprzecznej
+5. **Szyjka** (*collum*) – zwężona, wygięta w kształt litery S; przechodzi w przewód pęcherzykowy; w jej świetle sierpowaty fałd błony śluzowej
+## Warstwy ściany | s. 330–331
+1. **Ile** – trzy od strony wolnej (dolnej); dwie od strony wątroby
+2. **Błona śluzowa** – nabłonek jednowarstwowy wałeczkowaty z brzeżkiem prążkowanym; gruczoły śluzowe tylko w szyjce
+3. **Błona mięśniowa** – słaba, luźna, przerośnięta tkanką łączną; włókna gładkie w prawo- i lewoskrętnych spiralach
+4. **Błona surowicza** – otrzewna; tylko na powierzchni wolnej; pod nią wiotka tkanka podsurowicza
+5. **Od strony wątroby** – zamiast błony surowiczej tkanka łączna torebki Glissona
+## Pofałdowanie błony śluzowej | s. 330
+1. **Fałdy** – liczne; układają się siatkowato i ograniczają dołki, na których dnie widać niższe fałdziki
+2. **Zmienna wysokość** – zależy od wypełnienia pęcherzyka
+3. **Po co** – zwiększają powierzchnię błony śluzowej
+4. **W przewodzie pęcherzykowym** – fałdziki układają się w zastawkę wężownicowatą (*valvula spiralis*)
+## Co się w nim dzieje | s. 325, 331–333
+1. **Magazynuje żółć** – wątroba wytwarza ją bez przerwy, a jelito potrzebuje jej podczas trawienia
+2. **Zagęszcza** 2–4-krotnie – nabłonek wchłania wodę i sole
+3. **Wydziela śluz** – chroni nabłonek przed żółcią
+4. **Napełnianie** – gdy ujście przewodu żółciowego wspólnego jest zamknięte, żółć cofa się do pęcherzyka
+5. **Opróżnianie** – skurcz mięśniówki; najwyżej o 35–50% zawartości
+
+=== zwieracz-oddiego
+t: Zwieracz Oddiego
+cat: watroba
+pri: 0
+grp: W bazie: 1×
+read: 331–333 | Błona mięśniowa przewodów żółciowych, odpływ żółci
+read: 325, 340–341 | Uchyłek Vatera, ujście przewodu trzustkowego
+## Budowa i położenie | s. 331–332
+1. **Zwieracz Oddiego** (*sphincter Oddi*) – mięśniówka gładka, okrężna, końca przewodu żółciowego wspólnego
+2. **Gdzie** – 0,5–1 cm przed ujściem do dwunastnicy włókna okrężne tworzą zamknięty pierścień; przy samym ujściu, na uchyłku Vatera, silnie grubieje
+3. **Wyjątek** – poza tym miejscem mięśniówka dróg żółciowych nie tworzy pełnych warstw
+4. **Ujście** – brodawka dwunastnicy większa (*papilla duodeni major*), w części zstępującej dwunastnicy
+## Czynność | s. 332–333
+1. **Reguluje dopływ żółci** do dwunastnicy
+2. **Otwarty** podczas trawienia – żółć spływa z wątroby do jelita
+3. **Zamknięty** między posiłkami – żółć cofa się do pęcherzyka żółciowego
+## Sąsiad | s. 340–341
+1. **Zwieracz przewodu trzustkowego** – przewód trzustkowy ma u ujścia własne pasmo okrężnych włókien gładkich, krótsze
+2. **Rola** – przerywa odpływ soku trzustkowego; przypuszczalnie nie wpuszcza treści jelita do trzustki
+
+# --- pok-14-trzustka.md
+=== trzustka
+t: Trzustka – budowa, funkcje (część zewnątrz- i wewnątrzwydzielnicza, wyspy, hormony), przewody trzustki
+cat: watroba
+pri: 2
+grp: W bazie: 3×
+read: 334–337 | Trzustka – stosunki ogólne, budowa zewnętrzna
+read: 340–341 | Przewody trzustki
+read: 343–346 | Budowa drobnowidowa i czynność
+note: Wydanie z 1955 r. (mój skan) zna tylko jeden hormon trzustki – insulinę; nazywa wyspy „wysepkami Langerhansa”. Pozostałe hormony weź ze swojego wydania.
+## Położenie i części | s. 334–337
+1. **Trzustka** (*pancreas*) – poprzecznie na tylnej ścianie brzucha, za żołądkiem; na wysokości 1. i 2. kręgu lędźwiowego; zewnątrzotrzewnowo
+2. **Wymiary** – długość 12–20 cm; waga 70–100 g
+3. **Głowa** (*caput pancreatis*) – w pętli dwunastnicy; zrośnięta z jej częścią zstępującą
+   - wcięcie trzustki (*incisura pancreatis*) – tętnica i żyła krezkowa górna
+   - wyrostek haczykowaty (*processus uncinatus*)
+4. **Szyjka albo cieśń** (*collum s. isthmus pancreatis*) – ok. 2 cm
+5. **Trzon** (*corpus*) – trójścienny: powierzchnia przednia, tylna, dolna; guz sieciowy (*tuber omentale*)
+6. **Ogon** (*cauda*) – sięga śledziony
+## Część zewnątrzwydzielnicza | s. 343–346
+1. **Ile** – znaczna większość miąższu
+2. **Budowa** – pęcherzyki wydzielnicze, wstawki, przewody; przypomina surowiczą śliniankę przyuszną
+3. **Sok trzustkowy** (*succus pancreaticus*) – ok. 1 l na dobę; do dwunastnicy
+4. **Fermenty** – trypsyna (białka), amylaza (cukry złożone), lipaza (tłuszcze)
+5. **Profermenty** – wydzielane w postaci nieczynnej; uczynniane dopiero w dwunastnicy
+## Część wewnątrzwydzielnicza | s. 344–346
+1. **Wysepki Langerhansa** – ok. 2 000 000; średnica 0,1–0,2 mm; rozproszone wśród części zewnątrzwydzielniczej
+2. **Budowa** – pasma i gniazda komórek, między nimi sieć szerokich naczyń włosowatych
+3. **Bez przewodów** – nie łączą się z przewodami wyprowadzającymi; hormon oddają do krwi
+4. **Komórki B** – ok. 80%; wytwarzają insulinę
+5. **Komórki A** – ok. 20%
+6. **Insulina** – reguluje poziom cukru we krwi; jej brak to cukrzyca (cukier gromadzi się we krwi i przechodzi do moczu)
+## Przewody | s. 340–341
+1. **Przewód trzustkowy** (*ductus pancreaticus s. Wirsungi*) – od ogona wzdłuż całej trzustki, bliżej powierzchni tylnej; grubość 2–4 mm
+   - w głowie zbliża się do przewodu żółciowego wspólnego
+   - ujście: brodawka dwunastnicy większa – osobno albo wspólnie z przewodem żółciowym wspólnym na uchyłku Vatera
+   - u ujścia zwieracz przewodu trzustkowego
+2. **Przewód trzustkowy dodatkowy** (*ductus pancreaticus accessorius s. Santorini*) – ok. 5 cm; w głowie; z przedniej i górnej części głowy i z wyrostka haczykowatego
+   - zwykle dwa ujścia: do przewodu głównego i do dwunastnicy
+   - ujście: brodawka dwunastnicy mniejsza – 2–3 cm powyżej większej
+   - grubość do 1/3 przewodu głównego
+
+=== unaczynienie-trzustki
+t: Unaczynienie trzustki
+cat: naczynia-pok
+pri: 0
+grp: W bazie: 1×
+read: 346 | Naczynia trzustki
+read: 336–337, 339 | Bruzdy dla naczyń śledzionowych, sąsiedztwo naczyń
+## Tętnice – drzewko | s. 346 {drzewko}
+- Tętnice trzustki
+   - **Tętnica trzewna**
+      - t. wątrobowa wspólna
+         - t. żołądkowo-dwunastnicza
+            - t. trzustkowo-dwunastnicza górna – głowa; gałązki przednie i tylne
+      - t. śledzionowa – biegnie w bruździe na powierzchni tylnej, pod brzegiem górnym
+         - gałęzie trzustkowe (3–5) – trzon i ogon
+   - **Tętnica krezkowa górna**
+      - t. trzustkowo-dwunastnicza dolna – głowa; gałązki przednie i tylne
+## Wieniec tętniczy głowy | s. 346
+1. **Obie tętnice trzustkowo-dwunastnicze** obejmują głowę gałązkami przednimi i tylnymi
+2. **Zespalają się** ze sobą w silny, rozgałęziony wieniec tętniczy
+3. **Znaczenie** – łączy obszar tętnicy trzewnej z obszarem tętnicy krezkowej górnej
+## Żyły | s. 346
+1. **Żyły trzustkowo-dwunastnicze** – towarzyszą tętnicom; do żyły krezkowej górnej albo wprost do żyły wrotnej
+2. **Żyły trzustkowe** – kilka drobnych; do żyły śledzionowej
+3. **Razem** – cała krew trzustki płynie do żyły wrotnej
+## Chłonka | s. 346
+1. **Węzły okoliczne** – wzdłuż górnego brzegu trzustki aż do wnęki śledziony (*lymphonodi pancreaticolienales*) i wokół głowy
+2. **Dalej** – do węzłów trzewnych, wprost albo przez węzły przy tętnicy krezkowej górnej
+
 # --- pok-20-wrotna.md
 === zespolenia-wrotno-systemowe
 t: Zespolenia wrotno-systemowe (żyła wrotna – naczynia systemowe) – wymienić, opisać; którędy płynie krew przy zamknięciu żyły wrotnej
@@ -1174,47 +1529,6 @@ read: 536–544 | Krążenie wrotne – t. V
 1. Cztery grupy: przełykowe, odbytnicze, pępkowe, zaotrzewnowe
 2. Działają, gdy rośnie opór w żyle wrotnej lub w wątrobie – krew omija wtedy wątrobę
 
-=== drogi-zolciowe-zewnatrz
-t: Drogi żółciowe zewnątrzwątrobowe
-cat: watroba
-pri: 3
-grp: W bazie: 5×
-read: 323–331 | Drogi żółciowe zewnątrzwątrobne
-read: 332–334 | Ściana, zwieracz Oddiego, odpływ żółci, naczynia
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Podział | s. 323–324
-1. **Droga główna** – przewód wątrobny (*ductus hepaticus*) i przewód żółciowy wspólny (*ductus choledochus*); jej trwałe zamknięcie może spowodować śmierć
-2. **Droga dodatkowa** – przewód pęcherzykowy (*ductus cysticus*) i pęcherzyk żółciowy (*vesica fellea*)
-## Przewód wątrobny (*ductus hepaticus*) | s. 324
-1. **Początek** – gałąź prawa (płat prawy i czworoboczny) i lewa (płat lewy i ogoniasty) łączą się we wnęce pod kątem rozwartym; leży w prawej części wnęki, do przodu od ż. wrotnej
-2. **Wymiary** – średnica ok. 4 mm, długość 2–6 cm
-3. **Położenie** – w więzadle wątrobno-dwunastniczym; we wnęce zwykle krzyżuje od przodu gałąź prawą t. wątrobnej i t. pęcherzykową (w ok. 30% oba naczynia leżą do przodu od przewodu); poniżej po przednio-bocznej stronie ż. wrotnej
-## Przewód pęcherzykowy (*ductus cysticus*) | s. 329–330
-1. **Przebieg** – od szyjki pęcherzyka skośnie w lewo, ku dołowi i nieco ku tyłowi; łuk wklęsły ku dołowi i w prawo; zwykle do prawej strony przewodu wątrobnego
-2. **Wymiary** – grubość ok. 3 mm, długość ok. 4 cm
-3. **Zastawka wężownicowata** (*valvula spiralis*, Heistera) – 5–12 skośnych półksiężycowatych fałdzików błony śluzowej, razem z fałdem szyjki tworzą drogę spiralną; przypuszczalnie mechanizm zaporowy
-4. **Połączenie z przewodem wątrobnym – trzy typy** (podobnie częste): krótko pod kątem ostrym do prawego brzegu; długo równolegle; spiralnie od tyłu z ujściem na brzegu tylnym, lewym lub przednim
-## Przewód żółciowy wspólny (*ductus choledochus*) | s. 324–325
-1. **Powstanie** – z połączenia przewodu wątrobnego i pęcherzykowego
-2. **Wymiary** – średnica ok. 5 mm, długość ok. 7 cm
-3. **Części**
-   - naddwunastnicza – w brzegu więzadła wątrobno-dwunastniczego, na prawo od t. wątrobnej, do przodu od ż. wrotnej
-   - zadwunastnicza – za częścią górną dwunastnicy; na prawo od ż. wrotnej, do przodu od ż. głównej dolnej; z przodu krzyżuje ją t. żołądkowo-dwunastnicza
-   - trzustkowa – w bruździe między głową trzustki a częścią zstępującą dwunastnicy, często w tkance trzustki
-   - śródścienna – 1–2 cm, skośnie przez tylno-przyśrodkową ścianę części zstępującej; uchyłek Vatera, ujście na brodawce dwunastnicy większej (*papilla duodeni major*)
-4. **Zwieracz Oddiego** (*sphincter Oddi*) – pierścień mięśni okrężnych przy ujściu
-## Pęcherzyk żółciowy (*vesica fellea*) | s. 325–329
-1. **Położenie** – w dole pęcherzyka żółciowego na dolnej powierzchni wątroby, między płatem prawym a czworobocznym
-2. **Części** – dno (*fundus*), trzon (*corpus*), szyjka (*collum*); długość ok. 10 cm, do ok. 60 ml
-3. **Czynność** – magazynuje i zagęszcza żółć
-## Ściana przewodów | s. 331–332
-1. **Błona śluzowa** – wysoki nabłonek wałeczkowaty; gruczoły przewodów żółciowych
-2. **Błona mięśniowa** (włóknisto-mięśniowa) – włókna w sieciach, bez całkowitych warstw (poza ujściem przewodu żółciowego wspólnego)
-## Naczynia | s. 333–334
-1. **Tętnice** – pęcherzyk i przewód pęcherzykowy: t. pęcherzykowa (*a. cystica*); przewód wątrobny: t. wątrobna; przewód żółciowy wspólny: t. wątrobna, żołądkowo-dwunastnicza i trzustkowo-dwunastnicza górna
-2. **Żyły** – w ok. 10% do ż. wrotnej, zwykle bezpośrednio do wątroby (żyły wrotne dodatkowe)
-
-
 === wtornie-zewnatrzotrzewnowe
 t: Narządy wtórnie zewnątrzotrzewnowe – czym są, jak powstają, wymienić
 cat: otrzewna
@@ -1281,80 +1595,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 7. **Wrażliwość** – otrzewna ścienna jest wrażliwa na ból przy bodźcach mechanicznych (trzewna nie, tylko na rozciąganie)
 
 
-=== watroba-przeponowa
-t: Wątroba – powierzchnia przeponowa, więzadła wątroby
-cat: watroba
-pri: 2
-grp: W bazie: 4×
-read: 299–302 | Wątroba – położenie, powierzchnia górna
-read: 306 | Powierzchnia tylna
-read: 309–310 | Stosunek do otrzewnej i więzadła wątroby
-en: margo anterior = ~Anterior border of liver
-en: margo posterior = ~Posterior border of liver
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Powierzchnia przeponowa – u Bochenka powierzchnia górna i tylna | s. 301–302, 306
-1. **Powierzchnia górna** (*facies superior*) – wypukła, ku górze i do przodu, przylega do dolnej strony przepony
-   - przyczep więzadła sierpowatego dzieli ją na płat prawy (*lobus dexter*) i lewy (*lobus sinister*); płat lewy ok. 1/5 wątroby
-   - wycisk sercowy (*impressio cardiaca*) – spłaszczenie w tylnej części, pod sercem (oddzielonym przeponą i osierdziem)
-   - bruzdy przeponowe i żebrowe
-2. **Brzeg przedni** (*margo anterior*) – oddziela powierzchnię górną od dolnej; wcięcie pępkowe (*incisura umbilicalis*) z więzadłem obłym i wcięcie pęcherzyka żółciowego (*incisura vesicae felleae*)
-3. **Powierzchnia tylna** (*facies posterior*) – tylko na płacie prawym, trójkątna, niepowleczona otrzewną, zrośnięta z przeponą (pole ok. 7–8 cm); dół żyły głównej (*fossa venae cavae*), wycisk nadnerczowy (*impressio suprarenalis*)
-   - ograniczona blaszką przednią (więzadło wątrobno-przeponowe) i tylną (więzadło wątrobno-nerkowe) więzadła wieńcowego
-   - na płacie lewym brak powierzchni tylnej – brzeg tylny (*margo posterior*)
-## Więzadła wątroby | s. 309–310
-1. **Więzadło wieńcowe wątroby** (*ligamentum coronarium hepatis*) – niskie, czołowe przejście otrzewnej ściennej na wątrobę; na nim wątroba jest jak zawieszona
-   - po lewej blaszki przednia i tylna przylegają do siebie wzdłuż brzegu tylnego
-   - po prawej rozchodzą się – między nimi powierzchnia tylna zrośnięta z przeponą
-2. **Więzadło trójkątne lewe** (*ligamentum triangulare sinistrum*) – wolny boczny koniec więzadła wieńcowego po lewej
-3. **Więzadło trójkątne prawe** (*ligamentum triangulare dextrum*) – miejsce zetknięcia blaszek po prawej
-4. **Więzadło wątrobno-przeponowe** (*ligamentum hepatophrenicum*) – blaszka przednia więzadła wieńcowego po prawej, przechodzi na przeponę
-5. **Więzadło wątrobno-nerkowe** (*ligamentum hepatorenale*) – blaszka tylna po prawej, przechodzi na przednią powierzchnię nerki
-6. **Więzadło sierpowate wątroby** (*ligamentum falciforme hepatis*) – z połączenia blaszek przednich na powierzchni górnej; z odcinka przedniego krezki brzusznej; do przedniej ściany brzucha i przepony
-7. **Więzadło obłe wątroby** (*ligamentum teres hepatis*) – w dolnym wolnym brzegu więzadła sierpowatego; pozostałość żyły pępkowej
-8. **Sieć mniejsza** (*omentum minus*) – przedłużenie blaszek tylnych na powierzchni dolnej: więzadło wątrobno-dwunastnicze (*ligamentum hepatoduodenale*) do brzegów wnęki; więzadło wątrobno-przełykowe (*ligamentum hepatooesophageum*) i wątrobno-żołądkowe (*ligamentum hepatogastricum*) do dołu przewodu żylnego
-9. **Układ przyczepów** – krzyż: ramię strzałkowe – więzadło sierpowate i sieć mniejsza; ramię poprzeczne – więzadło wieńcowe
-## Bez otrzewnej | s. 310
-1. **Miejsca** – powierzchnia tylna, wnęka, dół pęcherzyka żółciowego, dół żyły głównej, wąskie pasmo dołu strzałkowego lewego
-## Umocowanie | s. 313
-1. **Czynniki** – więzadła nie odgrywają głównej roli; ważniejsze: połączenie powierzchni tylnej z przeponą i ż. główną dolną, ciśnienie trzew, napięcie ściany brzucha, zamknięcie jamy otrzewnej, podprzeponowe ssanie
-
-
-=== watroba-trzewna
-t: Wątroba – powierzchnia trzewna (płaty, naczynia)
-cat: watroba
-pri: 2
-grp: W bazie: 4×
-read: 302–307 | Powierzchnia dolna, wnęka, wyciski, płaty
-read: 318–321 | Naczynia wątroby
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Powierzchnia trzewna – u Bochenka powierzchnia dolna (*facies inferior*) | s. 302–305
-1. **Układ bruzd w kształcie litery H**
-   - dół strzałkowy lewy (*fossa sagittalis sinistra*) – przedni odcinek: dół żyły pępkowej (*fossa venae umbilicalis*) z więzadłem obłym; tylny: dół przewodu żylnego (*fossa ductus venosi*) z więzadłem przewodu żylnego (*ligamentum venosum*)
-   - doły strzałkowe prawe (*fossae sagittales dextrae*) – przedni: dół pęcherzyka żółciowego (*fossa vesicae felleae*); tylny: dół żyły głównej (*fossa venae cavae*)
-   - ramię poprzeczne – wnęka (wrota) wątroby (*porta hepatis*)
-2. **Wyciski**
-   - przełykowy (*impressio oesophagea*), żołądkowy (*impressio gastrica*) – płat lewy
-   - odźwiernikowy (*impressio pylorica*) – płat czworoboczny
-   - dwunastniczy (*impressio duodenalis*), okrężniczy (*impressio colica*), nerkowy (*impressio renalis*) – płat prawy
-   - nadnerczowy (*impressio suprarenalis*) – już na powierzchni tylnej
-   - guz sieciowy (*tuber omentale*) – płat lewy, przylega do sieci mniejszej
-## Płaty | s. 306–307
-1. **Płat prawy** (*lobus dexter*) – największy; na powierzchni dolnej odgraniczony dołem pęcherzyka żółciowego i dołem żyły głównej
-2. **Płat lewy** (*lobus sinister*) – ok. 1/5 wątroby; na powierzchni dolnej odgraniczony dołem strzałkowym lewym
-3. **Płat czworoboczny** (*lobus quadratus*) – tylko na powierzchni dolnej; między brzegiem przednim, wnęką, dołem żyły pępkowej i dołem pęcherzyka żółciowego
-4. **Płat ogoniasty** (*lobus caudatus*) – ku tyłowi od wnęki, między dołem przewodu żylnego a dołem żyły głównej; wyrostek ogoniasty (*processus caudatus*, po prawej) i brodawkowy (*processus papillaris*, po lewej)
-5. **Granice** – wyraźne tylko na powierzchni; w głębi płaty całkowicie zrośnięte, odgraniczalne tylko wg rozgałęzień naczyń
-## Naczynia we wnęce | s. 303–304
-1. **Wchodzą** – ż. wrotna (*vena portae*), t. wątrobna właściwa (*arteria hepatica propria*), splot nerwowy; **wychodzą** – przewód wątrobny (*ductus hepaticus*), część naczyń chłonnych
-2. **Układ od przodu** – przewód wątrobny (nieco na prawo), t. wątrobna (do tyłu i na lewo od przewodu), ż. wrotna (najdalej ku tyłowi)
-3. **Ż. wrotna** – w tylnej części wnęki, do przodu od płata ogoniastego; dzieli się na gałąź prawą (większa, krótsza) i lewą (mniejsza, dłuższa)
-4. **T. wątrobna właściwa** – gałąź lewa do płata lewego, prawa (dłuższa) do płata prawego; z prawej zwykle t. pęcherzykowa (*arteria cystica*)
-## Pozostałe naczynia | s. 303, 319–321
-1. **Żyły wątrobne** (*venae hepaticae*) – 2–3, uchodzą do ż. głównej dolnej w górnym końcu dołu żyły głównej
-2. **Ż. główna dolna** – w dole żyły głównej
-3. **Pęcherzyk żółciowy** – w dole pęcherzyka żółciowego
-
-
 === wewnatrzotrzewnowe
 t: Narządy (pierwotnie) wewnątrzotrzewnowe – co to jest, jakie
 cat: otrzewna
@@ -1379,40 +1619,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. **Dwunastnica** (bez części górnej), **okrężnica wstępująca i zstępująca**, **trzustka**
 
 
-=== trzustka
-t: Trzustka – budowa, funkcje (część zewnątrz- i wewnątrzwydzielnicza, wyspy, hormony), przewody trzustki
-cat: watroba
-pri: 2
-grp: W bazie: 3×
-read: 334–342 | Trzustka – stosunki ogólne, budowa zewnętrzna, przewody
-read: 343–347 | Budowa drobnowidowa, czynność
-en: processus uncinatus = Uncinate process of pancreas
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Budowa zewnętrzna | s. 334–337
-1. **Trzustka** (*pancreas*) – poprzecznie za żołądkiem, od pętli dwunastnicy do śledziony; na wysokości 1.–2. kręgu lędźwiowego; długość 12–20 cm, waga 70–100 g; bez własnej torebki, budowa zrazikowa
-2. **Głowa** (*caput pancreatis*) – objęta pętlą dwunastnicy; wcięcie trzustki (*incisura pancreatis*) z naczyniami krezkowymi górnymi; wyrostek haczykowaty (*processus uncinatus*)
-3. **Szyjka** (*collum pancreatis*) – ok. 2 cm, między głową a trzonem
-4. **Trzon** (*corpus*) – trójścienny: powierzchnia przednia, tylna, dolna; guz sieciowy (*tuber omentale*); do brzegu przedniego przyczepia się krezka okrężnicy poprzecznej
-5. **Ogon** (*cauda*) – do śledziony, w więzadle przeponowo-śledzionowym
-6. **Otrzewna** – wtórnie zaotrzewnowo; otrzewna tylko na powierzchni przedniej i dolnej
-## Część zewnątrzwydzielnicza | s. 343–346
-1. **Budowa** – przypomina surowiczą śliniankę przyuszną (bez cewek ślinowych); przewody → wstawki → pęcherzyki wydzielnicze; komórki śródpęcherzykowe
-2. **Wydzielina** – sok trzustkowy (*succus pancreaticus*), ok. 1 l na dobę
-3. **Enzymy** – trypsyna (białka), amylaza (cukry złożone), lipaza (tłuszcze); wydzielane jako nieczynne profermenty, aktywowane w dwunastnicy
-## Część wewnątrzwydzielnicza – wysepki Langerhansa | s. 343–346
-1. **Wysepki** – ok. 2 000 000, średnica 0,1–0,2 mm; rozproszone wśród części zewnątrzwydzielniczej; nie łączą się z przewodami; w wysepkach sieć szerokich naczyń zatokowych
-2. **Komórki B** – ok. 80%; wytwarzają insulinę – reguluje poziom cukru we krwi (jej brak: cukrzyca)
-3. **Komórki A** – ok. 20%; czynność niewyjaśniona, przypuszczalnie hormon o działaniu odmiennym od insuliny
-4. **Rozwój** – w 3. miesiącu z mniejszych przewodów wyrastają pasma nabłonkowe, które przekształcają się w wysepki
-## Przewody trzustki | s. 340–342
-1. **Przewód trzustkowy** (*ductus pancreaticus*, Wirsunga) – od ogona wzdłuż osi narządu, bliżej powierzchni tylnej; 2–4 mm
-   - w głowie zbliża się do przewodu żółciowego wspólnego; uchodzi na brodawce dwunastnicy większej (*papilla duodeni major*) samodzielnie lub wspólnie na uchyłku Vatera
-   - przy ujściu zwieracz przewodu trzustkowego (mięśnie okrężne gładkie)
-2. **Przewód trzustkowy dodatkowy** (*ductus pancreaticus accessorius*, Santoriniego) – ok. 5 cm, w głowie; zbiera z przedniej i górnej części głowy i wyrostka haczykowatego
-   - zwykle dwa ujścia: do przewodu głównego i na brodawce dwunastnicy mniejszej (*papilla duodeni minor*), 2–3 cm wyżej
-   - działa jak gałąź boczna przewodu głównego; grubość do 1/3 przewodu głównego
-
-
 === przestrzen-zaotrzewnowa
 t: Przestrzeń zaotrzewnowa – co to jest, ograniczenia
 cat: otrzewna
@@ -1430,55 +1636,6 @@ note: Bochenek nie wymienia osobno ograniczeń przestrzeni zaotrzewnowej (ścian
 3. **Nerki** i **moczowody** (na m. lędźwiowo-udowym); naczynia nasienne wewnętrzne krzyżują moczowód
 4. **Krzyżują aortę i ż. główną dolną od przodu** – trzustka, dwunastnica i nasada krezki jelita cienkiego
 5. **Uwypuklenia otrzewnej** – mięśnie lędźwiowo-udowe i nerki; czasem prześwieca n. udowy
-
-
-=== pecherzyk-zolciowy
-t: Pęcherzyk żółciowy – budowa (warstwy, pofałdowanie błony śluzowej); co się w nim dzieje
-cat: watroba
-pri: 1
-grp: W bazie: 2×
-read: 325–331 | Pęcherzyk żółciowy, ściana
-read: 332–333 | Odpływ żółci
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Budowa zewnętrzna | s. 325–327
-1. **Pęcherzyk żółciowy** (*vesica fellea*) – w dole pęcherzyka żółciowego (*fossa vesicae felleae*); gruszkowaty, ok. 10 × 4 cm, do ok. 60 ml
-2. **Dno** (*fundus*) – wystaje 1–2 cm spod brzegu przedniego wątroby; jedyna część całkowicie powleczona otrzewną
-3. **Trzon** (*corpus*) – powierzchnia górna bez otrzewnej, zrośnięta z wątrobą; dolna pokryta otrzewną, spoczywa na okrężnicy poprzecznej
-4. **Szyjka** (*collum*) – esowato wygięta, zwężona lejkowato w przewód pęcherzykowy; prawie całkowicie objęta otrzewną
-## Warstwy ściany | s. 330–331
-1. **Liczba warstw** – od strony wątroby dwie, od strony jelit trzy
-2. **Błona śluzowa**
-   - pofałdowanie – liczne fałdy ułożone siatkowato, ograniczają dołki z niższymi fałdzikami na dnie; wysokość fałdów zależy od wypełnienia; powiększają powierzchnię
-   - nabłonek – wysoki jednowarstwowy wałeczkowaty z brzeżkiem prążkowanym; gruczoły śluzowe tylko w szyjce
-3. **Błona mięśniowa** – mięśnie gładkie, słabo rozwinięte, luźne, przemieszane tkanką łączną; włókna w spiralach prawo- i lewostronnych
-4. **Błona surowicza** – z otrzewnej wątroby; brak jej na powierzchni przylegającej do wątroby (tam tkanka łączna torebki Glissona); pod nią wiotka tkanka podsurowicza
-## Co się w nim dzieje | s. 325, 331–333
-1. **Magazynowanie** – wątroba wytwarza żółć bez przerwy; w przerwach między trawieniem żółć gromadzi się w pęcherzyku
-2. **Zagęszczanie** – nabłonek wchłania wodę i sole; żółć zagęszcza się 2–4-krotnie; nabłonek wydziela śluz (chroni przed żółcią)
-3. **Napływ** – gdy ujście przewodu żółciowego wspólnego jest zamknięte, żółć cofa się przez przewód pęcherzykowy do pęcherzyka
-4. **Opróżnianie** – skurcz mięśniówki wzmaga ciśnienie; pęcherzyk opróżnia się najwyżej o 35–50%; pomaga tłocznia brzuszna i silny wdech
-5. **Dwie postacie żółci** – „wątrobna” (rzadsza, jaśniejsza, wprost do dwunastnicy) i „pęcherzykowa” (zagęszczona, ciemniejsza)
-
-
-=== wneka-watroby
-t: Wnęka wątroby – układ tworów
-cat: watroba
-pri: 1
-grp: W bazie: 2×
-read: 303–304 | Wrota wątroby
-read: 540 | Gałęzie końcowe ż. wrotnej – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Wnęka, czyli wrota wątroby (*porta hepatis*) | s. 303–304
-1. **Położenie** – poprzeczne ramię litery H na powierzchni dolnej, między płatem czworobocznym (z przodu) a ogoniastym (z tyłu); głęboka poprzeczna szczelina, niepowleczona otrzewną
-2. **Brzegi** – przyczepia się do nich więzadło wątrobno-dwunastnicze, obejmując wnękę podkowiasto od prawej
-3. **Wchodzą** – ż. wrotna (*vena portae*), t. wątrobna właściwa (*arteria hepatica propria*), splot nerwowy
-4. **Wychodzą** – przewód wątrobny (*ductus hepaticus*), część naczyń chłonnych
-5. **Spoiwo** – luźna tkanka łączna torebki Glissona
-## Układ tworów (od przodu do tyłu) (t. V: s. 540) | s. 304
-1. **Przewód wątrobny** – najbardziej z przodu i nieco na prawo; jego gałęzie prawa i lewa w planie przednim
-2. **T. wątrobna właściwa** – ku tyłowi i na lewo od przewodu; jej gałąź prawa krzyżuje przewód od tyłu (przewód leży do przodu od niej)
-3. **Ż. wrotna** – najdalej ku tyłowi, nieco na prawo od tętnicy; dzieli się prawie pod kątem 180° na gałąź prawą i lewą
-4. **Węzły chłonne** – kilka małych, do przodu od wszystkich tworów (t. V)
 
 
 === eponimy
@@ -1539,24 +1696,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. **Zespół Retziusa** – zaotrzewnowe zespolenia wrotno-systemowe
 
 
-=== wytwarzanie-zolci
-t: Gdzie jest wytwarzana żółć
-cat: watroba
-pri: 0
-grp: W bazie: 1×
-read: 315–318 | Budowa drobnowidowa i czynność wątroby
-read: 325, 332–333 | Pęcherzyk żółciowy, żółć, odpływ żółci
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Wytwarzanie żółci | s. 317–318, 325
-1. **Miejsce** – w wątrobie, w komórkach wątrobnych; wątroba wytwarza żółć bez przerwy
-2. **Komórki wątrobne** – tworzą beleczki wątrobne zrazików; wydalają barwniki żółciowe i inne składniki żółci (sole kwasów żółciowych, mydła, lipoidy, sole nieorganiczne) do kanalików żółciowych
-3. **Barwniki** – komórki Browicz-Kupfera przetwarzają produkty rozkładu hemoglobiny (ze śledziony) w barwniki żółciowe
-4. **Kanaliki żółciowe** – włosowate, między dwiema komórkami wątrobnymi wewnątrz beleczek; na obwodzie zrazika przechodzą w przewody żółciowe międzyzrazikowe
-5. **Ilość** – ok. 1,5 l na dobę
-## Czego nie robi pęcherzyk | s. 325, 331
-1. **Pęcherzyk żółciowy** – nie wytwarza żółci; tylko ją magazynuje i 2–4-krotnie zagęszcza
-
-
 === otrzewnowe-roznice
 t: Narządy wewnątrzotrzewnowe, zewnątrzotrzewnowe i wtórnie zewnątrzotrzewnowe – różnice
 cat: otrzewna
@@ -1614,36 +1753,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Sieć mniejsza** (*omentum minus*)
 
 
-=== drogi-zolciowe-wewnatrz
-t: Przewody żółciowe wewnątrzwątrobowe
-cat: watroba
-pri: 0
-grp: W bazie: 1×
-read: 317–318, 323 | Kanaliki i przewody żółciowe, drogi żółciowe wewnątrzwątrobne
-read: 324 | Gałęzie przewodu wątrobnego
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Drogi żółciowe wewnątrzwątrobne | s. 317–318, 323–324
-1. **Kanaliki żółciowe** – włosowate (międzykomórkowe, śródbeleczkowe), światło 1–2 µ tworzą rowki dwóch sąsiednich komórek wątrobnych; bez własnej ściany
-2. **Przewody żółciowe międzyzrazikowe** (*ductus biliferi*) – zaczynają się na krawędziach zrazików jako krótkie przewody początkowe (wstawki) z nabłonkiem kostkowym; dalej nabłonek wałeczkowaty
-3. **Przebieg** – razem z tętnicami międzyzrazikowymi (z t. wątrobnej) i żyłami międzyzrazikowymi (z ż. wrotnej), w tkance łącznej torebki Glissona; żyły podzrazikowe biegną osobno
-4. **Zbieganie** – przewody łączą się w coraz większe i przy wnęce tworzą gałąź prawą i lewą przewodu wątrobnego (*ductus hepaticus*)
-   - gałąź prawa – płat prawy i czworoboczny
-   - gałąź lewa – płat lewy i ogoniasty
-5. **Terytoria żółciowe** – bez ważniejszych gałęzi zespalających; niezależne od siebie
-6. **Naczynia zbaczające** (*vasa aberrantia hepatis*) – cienkie przewody tam, gdzie miąższ zanikł, zwłaszcza w więzadle trójkątnym lewym (przyczepek włóknisty)
-
-
-=== segmenty-watroby
-t: Segmenty wątroby
-cat: watroba
-pri: 0
-grp: W bazie: 1×
-read: 304, 306–307, 324 | Płaty wątroby, podział naczyń
-note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Najbliższy fragment | s. 304, 306
-1. **Podział wg naczyń** – Bochenek (wyd. 1955) nie opisuje segmentów; podaje, że płaty w głębi dają się odgraniczyć tylko wg rozgałęzień naczyń, a płaszczyzna strzałkowa przez ż. główną dolną i dno pęcherzyka żółciowego dzieli wątrobę na dwie części prawie tej samej wagi, rozgraniczając obręby prawych i lewych gałęzi ż. wrotnej, t. wątrobnej i przewodu wątrobnego
-
-
 === siec-mniejsza
 t: Sieć mniejsza – części
 cat: otrzewna
@@ -1665,48 +1774,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Fałdy odchodzące od więzadła wątrobno-dwunastniczego | s. 209
 1. **Więzadło wątrobno-okrężnicze** (*ligamentum hepatocolicum*) – od pęcherzyka żółciowego do części zstępującej dwunastnicy lub do okrężnicy poprzecznej
 2. **Więzadło dwunastniczo-nerkowe** (*ligamentum duodenorenale*) – do przedniej powierzchni nerki
-
-
-=== unaczynienie-trzustki
-t: Unaczynienie trzustki
-cat: naczynia-pok
-pri: 0
-grp: W bazie: 1×
-read: 346 | Naczynia trzustki
-read: 375–381, 538 | Tętnice i żyły trzustki – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice (t. V: s. 376–383) | s. 346
-1. **Głowa** – wieniec tętniczy z gałęzi przednich i tylnych:
-   - t. trzustkowo-dwunastnicza górna (przednia i tylna) – z t. żołądkowo-dwunastniczej (od t. wątrobnej wspólnej)
-   - t. trzustkowo-dwunastnicza dolna (gałąź przednia i tylna) – z t. krezkowej górnej (lub jej gałęzi jelitowej)
-   - tworzą łuk trzustkowo-dwunastniczy przedni i tylny
-2. **Trzon i ogon** – gałęzie trzustkowe (*rami pancreatici*) t. śledzionowej (3–5)
-   - jedna większa, blisko początku t. śledzionowej, dzieli się na gałąź do ogona i do głowy (t. trzustkowa wielka, *a. pancreatica magna*); często odchodzi z t. wątrobnej wspólnej
-3. **Górny brzeg** – drobne gałązki t. wątrobnej wspólnej
-4. **Zespolenia** – gałęzie trzustkowe licznie się zespalają; gałęzie t. trzustkowo-dwunastniczej górnej przedniej łączą się z gałęziami trzustkowymi t. śledzionowej
-## Żyły (t. V: s. 538–541) | s. 346
-1. **Żż. trzustkowo-dwunastnicze** – towarzyszą tętnicom; do ż. krezkowej górnej lub bezpośrednio do ż. wrotnej (górna tylna); górna przednia do ż. żołądkowo-sieciowej prawej
-2. **Żż. trzustkowe** (*vv. pancreaticae*) – do ż. śledzionowej i ż. krezkowej górnej
-## Chłonka | s. 346
-1. **Węzły** – wzdłuż górnego brzegu do wnęki śledziony (*lymphonodi pancreaticolienales*) i dokoła głowy → węzły trzewne; trzustka ma najbardziej rozgałęziony odpływ limfy w jamie brzusznej
-
-
-=== zwieracz-oddiego
-t: Zwieracz Oddiego
-cat: watroba
-pri: 0
-grp: W bazie: 1×
-read: 252 | Brodawka dwunastnicy większa, uchyłek Vatera
-read: 332–334 | Ściana przewodów żółciowych, odpływ żółci
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Zwieracz Oddiego (*sphincter Oddi*) | s. 252, 332–334
-1. **Budowa** – włókna mięśniowe okrężne przewodu żółciowego wspólnego tworzą 1/2–1 cm przed ujściem do dwunastnicy zamknięty pierścień, który przy samym ujściu na uchyłku Vatera silnie grubieje
-2. **Położenie** – obejmuje okrężnie uchyłek Vatera (*diverticulum Vateri*) w brodawce dwunastnicy większej
-3. **Czynność** – może zamykać ujście do dwunastnicy; reguluje dopływ żółci
-   - w czasie trawienia otwarty – żółć wątrobna odpływa do jelita
-   - między posiłkami zamknięty – żółć cofa się do pęcherzyka żółciowego
-4. **Unerwienie** – antagonistyczne włókna współczulne i przywspółczulne; u zwierząt podrażnienie n. błędnego rozkurcza zwieracz (i kurczy pęcherzyk), podrażnienie gałązek współczulnych – kurczy zwieracz
-5. **Uwaga** – mięśniówka dróg żółciowych poza ujściem nie tworzy całkowitych warstw; przewód trzustkowy ma u ujścia własny, nieco krótszy pierścień mięśniowy
 
 
 === szczelina-pierwsza
