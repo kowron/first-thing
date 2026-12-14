@@ -70,6 +70,7 @@ cat: ustna
 pri: 1
 grp: W bazie: 2×
 read: 30–31 | Cieśń gardła i łuki podniebienne
+read: 124–125 | Cieśń gardła, migdałek podniebienny
 ## Co to jest | s. 30
 1. **Cieśń gardzieli** (*isthmus faucium*; w skanie Bochenka: cieśń gardła) – tylny otwór jamy ustnej, którym łączy się ona z gardłem
 ## Ograniczenia | s. 30–31
@@ -78,6 +79,10 @@ read: 30–31 | Cieśń gardła i łuki podniebienne
    - przedni: łuk językowo-podniebienny (*arcus glossopalatinus*) – zaczyna się na podniebieniu, kończy w języku
    - tylny: łuk gardłowo-podniebienny (*arcus pharyngopalatinus*) – zaczyna się na podniebieniu, kończy w ścianie gardła
 3. **Z dołu** – nasada języka
+## Co leży w cieśni i jak działa | s. 124–125
+1. **Migdałek podniebienny** (*tonsilla palatina*) – z każdej strony we wgłębieniu między obu łukami; nad nim dół nadmigdałkowy (*fossa supratonsillaris*)
+2. **Ruchomość** – w łukach biegną mięśnie (językowo-podniebienny i gardłowo-podniebienny), więc cieśń może się zwężać, całkiem zamykać albo szeroko otwierać przy przechodzeniu kęsa
+3. **Granica jamy ustnej i gardła** – przyjmuje się tylne łuki podniebienne; cieśń i migdałki podniebienne należą wtedy do jamy ustnej
 
 # --- pok-03-zeby.md
 === wzor-uzebienia
@@ -233,6 +238,99 @@ read: 117–118 | Naczynia języka
 5. **Chłonka** – naczynia obu połów trzonu łączą się ze sobą; układ nasady jest prawie oddzielony od układu trzonu
    - ku przodowi do węzłów podżuchwowych i podbródkowych, ku tyłowi do głębokich węzłów szyi
 
+# --- pok-06-podniebienie.md
+=== podniebienie-miesnie
+t: Podniebienie – mięśnie (podniebienia miękkiego, po łacinie), budowa warstwowa
+cat: ustna
+pri: 2
+grp: W bazie: 3×
+read: 128–131 | Mięśnie podniebienia miękkiego
+read: 119–124 | Podniebienie twarde i miękkie – budowa
+## Mięśnie podniebienia miękkiego – drzewko | s. 128–131 {drzewko}
+- Mięśnie podniebienia miękkiego – 5 z każdej strony
+   - **Z góry, od podstawy czaszki**
+      - naprężacz podniebienia (*m. tensor veli palatini*) – napina podniebienie, rozwiera trąbkę słuchową
+      - dźwigacz podniebienia (*m. levator veli palatini*) – podnosi podniebienie
+   - **Z dołu, w łukach podniebiennych**
+      - m. językowo-podniebienny (*m. glossopalatinus*) – zwiera cieśń gardzieli, opuszcza podniebienie
+      - m. gardłowo-podniebienny (*m. pharyngopalatinus*) – zwęża cieśń gardzieli, opuszcza podniebienie, unosi krtań
+   - **Pośrodku**
+      - m. języczka (*m. uvulae*) – unosi i skraca języczek
+## Mięśnie – przyczepy i czynność | s. 128–131
+1. **Naprężacz podniebienia** (*m. tensor veli palatini*) – trójkątny, płaski, cienki
+   - początek: dół łódkowaty i tylny brzeg skrzydła wielkiego kości klinowej aż do kolca kątowego; przednio-boczna ściana trąbki słuchowej
+   - ścięgno owija się wokół haczyka skrzydłowego i kończy się wachlarzowato w rozcięgnie podniebiennym
+   - czynność: dźwiga opuszczone podniebienie do poziomu haczyków skrzydłowych; napina je między haczykami (podniebienie sztywnieje); najważniejszy rozwieracz trąbki słuchowej
+2. **Dźwigacz podniebienia** (*m. levator veli palatini*) – okrągławy
+   - początek: dolna powierzchnia piramidy kości skroniowej (przed otworem zewnętrznym kanału tętnicy szyjnej) i blaszka przyśrodkowa chrząstki trąbki słuchowej
+   - koniec: w podniebieniu miękkim; łączy się z mięśniem strony przeciwnej
+   - czynność: napina i podnosi podniebienie miękkie (najsilniejszy dźwigacz); unosi je do zetknięcia z tylną ścianą gardła i oddziela część nosową gardła
+   - poniżej ujścia gardłowego trąbki wpukla błonę śluzową w fałd (*plica m. levatoris*)
+3. **Mięsień językowo-podniebienny** (*m. glossopalatinus*) – wąski, długi; w łuku językowo-podniebiennym
+   - początek: brzeg boczny języka, w przedłużeniu m. poprzecznego języka; koniec: rozcięgno podniebienne
+   - czynność: z m. poprzecznym języka zwiera cieśń gardzieli (zbliża przednie łuki); przy ustalonym języku opuszcza podniebienie
+4. **Mięsień gardłowo-podniebienny** (*m. pharyngopalatinus*) – długi, cienki; w łuku gardłowo-podniebiennym
+   - początek: tylna ściana części krtaniowej gardła i tylny brzeg chrząstki tarczowatej; koniec: podniebienie miękkie i rozcięgno podniebienne
+   - czynność: zwęża cieśń gardzieli (zbliża tylne łuki); opuszcza podniebienie i unosi krtań, czyli skraca gardło
+5. **Mięsień języczka** (*m. uvulae*) – małe, podłużne pasmo po obu stronach linii pośrodkowej, na tylnej powierzchni podniebienia miękkiego
+   - początek: rozcięgno podniebienne i kolec nosowy tylny; koniec: wierzchołek języczka
+   - czynność: unosi i skraca języczek i podniebienie miękkie
+## Budowa warstwowa podniebienia miękkiego | s. 123–124
+1. **Błona śluzowa** – pokrywa obie powierzchnie: przednią (ustną) i tylną (nosową)
+2. **Gruczoły** – czysto śluzowe; szczególnie po stronie przedniej, warstwa do 5 mm
+3. **Mięśnie** – pięć par, jak wyżej
+4. **Rozcięgno podniebienne** (*aponeurosis palatina*) – ścięgnista płyta, przedłużenie okostnej; podstawa podniebienia miękkiego (ok. przedniej 1/3, mniej ruchomej)
+   - przyczepia się do tylnego brzegu podniebienia twardego i do haczyka skrzydłowego
+## Budowa warstwowa podniebienia twardego | s. 119–122
+1. **Podłoże kostne** – wyrostki podniebienne szczęk i blaszki poziome kości podniebiennych
+2. **Okostna** – błona śluzowa jest z nią ściśle i nieprzesuwalnie złączona
+3. **Gruczoły podniebienne** (*glandulae palatinae*) – między błoną śluzową a okostną; czysto śluzowe; brak ich w przednim polu za siekaczami
+4. **Błona śluzowa** – twarda, gruba, bladoróżowa
+   - brodawka przysieczna (*papilla incisiva*), szew podniebienia (*raphe palati*), fałdy podniebienne poprzeczne (*plicae palatinae transversae*) – 3–4 pary
+
+=== unaczynienie-podniebienia
+t: Unaczynienie podniebienia
+cat: ustna
+pri: 0
+grp: W bazie: 1×
+read: 132 | Naczynia podniebienia
+## Tętnice – 3 źródła | s. 132
+1. **Tętnica podniebienna zstępująca** – gałąź tętnicy szczękowej (w t. III: szczękowej wewnętrznej)
+   - tętnica podniebienna większa – przez otwór podniebienny większy do podniebienia twardego; gałęzie w rowkach podniebiennych
+   - tętnice podniebienne mniejsze – przez otwory podniebienne mniejsze do podniebienia miękkiego
+2. **Tętnica podniebienna wstępująca** – gałąź tętnicy twarzowej (w t. III: szczękowej zewnętrznej); zespala się z gałązkami poprzedniej
+3. **Tętnica gardłowa wstępująca** – gałąź tętnicy szyjnej zewnętrznej; kilka gałązek do łuku gardłowo-podniebiennego
+## Żyły i chłonka | s. 132
+1. **Żyły** – biegną z tętnicami; uchodzą do splotu skrzydłowego w dole podskroniowym, a ten przez żyły twarzowe do żyły szyjnej wewnętrznej
+2. **Naczynia chłonne** – do węzłów podżuchwowych i szyjnych głębokich górnych; liczne zespolenia z naczyniami chłonnymi dziąseł
+
+=== jama-ustna-sciany
+t: Jama ustna – ściana górna (podniebienie) i dolna (dno), co je tworzy
+cat: ustna
+pri: 1
+grp: W bazie: 2×
+read: 119–124 | Podniebienie
+read: 119 | Okolica podjęzykowa – dno jamy ustnej
+## Ściana górna – podniebienie | s. 119–123
+1. **Podniebienie** (*palatum*) – ściana górna jamy ustnej; wysklepione poprzecznie i strzałkowo; dwa odcinki
+2. **Podniebienie twarde** (*palatum durum*) – odcinek przedni, na podłożu kostnym; przegroda między jamą ustną a nosową
+   - kości: wyrostki podniebienne szczęk i blaszki poziome kości podniebiennych
+   - błona śluzowa gruba, twarda, nieprzesuwalnie zrośnięta z okostną; pod nią gruczoły podniebienne (*glandulae palatinae*)
+   - brodawka przysieczna (*papilla incisiva*), szew podniebienia (*raphe palati*), fałdy podniebienne poprzeczne (*plicae palatinae transversae*)
+3. **Podniebienie miękkie** (*palatum molle*) – odcinek tylny; fałd z błony śluzowej i mięśni; niecałkowita przegroda między jamą ustną a gardłem
+   - zwisa z tylnego brzegu podniebienia twardego; brzeg dolny wolny, z języczkiem (*uvula*)
+   - składniki: błona śluzowa, gruczoły, mięśnie, rozcięgno podniebienne (*aponeurosis palatina*)
+   - bocznie od języczka łuk językowo-podniebienny (*arcus glossopalatinus*) i gardłowo-podniebienny (*arcus pharyngopalatinus*)
+## Ściana dolna – dno jamy ustnej | s. 119
+1. **Okolica podjęzykowa** (*regio sublingualis*) – dno jamy ustnej; między dolną powierzchnią języka a żuchwą; widoczna po uniesieniu języka
+2. **Przepona jamy ustnej** (*diaphragma oris*) – podstawa dna: oba mięśnie żuchwowo-gnykowe
+3. **Wzmocnienie części środkowej przepony**
+   - od dołu (od strony szyi): przednie brzuśce obu mięśni dwubrzuścowych
+   - od góry (od strony jamy ustnej): oba mięśnie bródkowo-gnykowe i leżąca na nich mięśniówka języka
+4. **Gruczoły na przeponie** – pod nią ślinianka podszczękowa, nad nią ślinianka podjęzykowa, tuż pod błoną śluzową
+5. **Błona śluzowa dna** – cienka; fałd podjęzykowy (*plica sublingualis*) z ujściami ślinianek podjęzykowych mniejszych; na jego przednim końcu brodawka podjęzykowa (*caruncula s. papilla sublingualis*) z ujściem ślinianki podszczękowej i podjęzykowej większej
+6. **Od góry dno przykrywa** – język
+
 # --- pok-07-zoladek.md
 === unaczynienie-zoladka
 t: Unaczynienie żołądka (także: budowa żołądka)
@@ -294,6 +392,155 @@ read: 223–224, 231–237 | Budowa żołądka: części, otrzewna, ściana
    - włókien skośnych nie ma w paśmie wzdłuż krzywizny mniejszej; pogłębiają wcięcie wpustowe
    - wpust nie ma zwieracza; odźwiernik ma (zgrubienie warstwy okrężnej)
 4. **Błona surowicza** (*tunica serosa*) – otrzewna trzewna; ściśle zrośnięta z mięśniówką, luźniej wzdłuż krzywizn
+
+# --- pok-08-gardlo.md
+=== miesnie-gardla
+t: Mięśnie gardła (mięśniówka gardła)
+cat: ustna
+pri: 2
+grp: W bazie: 4×
+read: 144–148 | Błona mięśniowa gardła
+read: 148–149 | Czynność mięśni gardła
+## Podział – drzewko | s. 144–148 {drzewko}
+- Mięśnie gardła
+   - **Zwieracze gardła** (*constrictores pharyngis*) – zewnętrzne, okrężne; zwężają gardło
+      - zwieracz gardła górny (*m. constrictor pharyngis superior*) – od podstawy czaszki, żuchwy i języka
+      - zwieracz gardła środkowy (*m. constrictor pharyngis medius*) – od kości gnykowej
+      - zwieracz gardła dolny (*m. constrictor pharyngis inferior*) – od krtani
+   - **Dźwigacze gardła** – wewnętrzne, podłużne; skracają i unoszą gardło
+      - m. rylcowo-gardłowy (*m. stylopharyngeus*) – od wyrostka rylcowatego
+      - m. gardłowo-podniebienny (*m. pharyngopalatinus*) z m. trąbkowo-gardłowym (*m. salpingopharyngeus*) – opisywany z podniebieniem miękkim
+## Zasada budowy | s. 144
+1. **Mięśniówka poprzecznie prążkowana** – zaczyna się na pochodnych łuków skrzelowych: żuchwie, wyrostku rylcowatym, kości gnykowej, chrząstkach krtani
+2. **Układ warstw odwrotny niż w jelicie** – włókna zewnętrzne biegną okrężnie (zwieracze), wewnętrzne podłużnie (dźwigacze)
+3. **Zwieracze nie tworzą zamkniętego pierścienia** – mają przebieg podkowiasty; z przodu przyczepiają się do części szkieletowych, z tyłu kończą się na szwie gardła (*raphe pharyngis*), przyczepionym u góry do guzka gardłowego kości potylicznej
+4. **Układ dachówkowaty** – dolny przykrywa częściowo środkowy, środkowy górny; ściana ku dołowi coraz mocniejsza, zwieranie najsilniejsze u dołu
+## Zwieracze – 3 pary | s. 145–147
+1. **Zwieracz gardła górny** (*m. constrictor pharyngis superior*) – najgłębiej i najwyżej; górna 1/3 ściany gardła; 4 części początkowe
+   - m. skrzydłowo-gardłowy (*m. pterygopharyngeus*) – tylny brzeg blaszki przyśrodkowej wyrostka skrzydłowatego i haczyk skrzydłowy
+   - m. policzkowo-gardłowy (*m. buccopharyngeus*) – szew skrzydłowo-żuchwowy
+   - m. żuchwowo-gardłowy (*m. mylopharyngeus*) – tylna część kresy żuchwowo-gnykowej
+   - m. językowo-gardłowy (*m. glossopharyngeus*) – brzeg boczny nasady języka
+   - między jego górnym brzegiem a podstawą czaszki ściana bez mięśni: powięź gardłowo-podstawna
+   - przy łykaniu wpukla tylną ścianę gardła w poziomy wał, o który opiera się podniebienie miękkie
+2. **Zwieracz gardła środkowy** (*m. constrictor pharyngis medius*) – szeroki trójkąt, wierzchołkiem do kości gnykowej; 2 części
+   - m. chrząstkowo-gardłowy (*m. chondropharyngeus*) – róg mniejszy kości gnykowej
+   - m. rożkowo-gardłowy (*m. ceratopharyngeus*) – róg większy kości gnykowej
+   - koniec: środkowe 2/3 szwu gardła
+3. **Zwieracz gardła dolny** (*m. constrictor pharyngis inferior*) – trapez; najniżej i najbardziej powierzchownie; 2 części
+   - m. tarczowo-gardłowy (*m. thyreopharyngeus*) – kresa skośna chrząstki tarczowatej
+   - m. pierścienno-gardłowy (*m. cricopharyngeus*) – boczna powierzchnia chrząstki pierścieniowatej
+   - dolne włókna przechodzą w mięśniówkę przełyku
+## Dźwigacze | s. 147–148
+1. **Mięsień rylcowo-gardłowy** (*m. stylopharyngeus*) – od podstawy wyrostka rylcowatego; wnika w ścianę gardła między zwieraczem górnym a środkowym
+   - koniec: błona włóknista gardła, torebka migdałka podniebiennego, górny brzeg chrząstki tarczowatej i pierścieniowatej, przednia powierzchnia nagłośni
+2. **Mięsień gardłowo-podniebienny** (*m. pharyngopalatinus*) – łączy się z poprzednim; razem tworzą najgłębszą warstwę mięśniówki gardła
+3. **Mięsień trąbkowo-gardłowy** (*m. salpingopharyngeus*) – włókna od chrząstki trąbki słuchowej, w fałdzie trąbkowo-gardłowym
+## Czynność | s. 148–149
+1. **Zwieracze** – zwężają gardło; ich włókna skośne (zwłaszcza środkowego i dolnego) schodzą się na szwie pod kątem ostrym i działają też podłużnie, czyli skracają gardło
+2. **Dźwigacze** – słabsze; skracają gardło i unoszą je (punkt stały na czaszce)
+3. **Przy łykaniu** – kęsy twarde wymagają pracy dźwigaczy (gardło się skraca) i zwieraczy; przy porażeniu zwieracza górnego łykanie twardych kęsów jest bardzo utrudnione
+
+=== gardlo-sciany
+t: Gardło – ściany i granice (co na nich), budowa; ograniczenia wejścia do krtani (po łacinie)
+cat: ustna
+pri: 2
+grp: W bazie: 3×
+read: 134–142 | Gardło – stosunki ogólne, błona śluzowa
+read: 143–151 | Budowa ściany gardła
+## Położenie i granice | s. 134
+1. **Gardło** (*pharynx*) – nieparzyste; do przodu od kręgosłupa szyjnego; długość ok. 13 cm
+2. **Granica górna** – przyczep do podstawy czaszki; sklepienie gardła (*fornix pharyngis*)
+3. **Granica dolna** – przejście w przełyk na wysokości dolnej granicy krtani (chrząstki pierścieniowatej), mniej więcej 6. kręg szyjny
+## Ściany | s. 134
+1. **Tylna** – zamknięta, bez otworów; luźna tkanka pozagardłowa łączy ją z powięzią przedkręgową szyi
+2. **Przednia** – niezupełna, z trzema otworami
+   - górny: nozdrza tylne – do jamy nosowej
+   - środkowy: cieśń gardła – do jamy ustnej
+   - dolny: wejście do krtani – do krtani
+   - tworzą ją: przegroda nozdrzy tylnych, podniebienie miękkie, nasada języka, tylna ściana krtani
+3. **Boczne** – graniczą z tętnicami szyjnymi wspólnymi i wewnętrznymi, żyłami szyjnymi wewnętrznymi, rogami większymi kości gnykowej i płytkami chrząstki tarczowatej
+## Części – 3 piętra | s. 134–135
+1. **Część nosowa gardła** (*pars nasalis pharyngis*) – górna; od ustnej oddziela ją podniebienie miękkie
+2. **Część ustna gardła** (*pars oralis pharyngis*) – środkowa; najszersza (ok. 5 cm)
+3. **Część krtaniowa gardła** (*pars laryngea pharyngis*) – dolna; granica umowna z częścią ustną: płaszczyzna pozioma nieco powyżej trzonu kości gnykowej
+## Co widać na ścianach | s. 138–142
+1. **Część nosowa, ściana boczna** – ujście gardłowe trąbki słuchowej (*ostium pharyngeum tubae auditivae*)
+   - warga przednia (*labium anterius*) i fałd trąbkowo-podniebienny (*plica salpingopalatina*)
+   - warga tylna (*labium posterius*) = wał trąbkowy (*torus tubarius*); od niego w dół fałd trąbkowo-gardłowy (*plica salpingopharyngea*)
+   - fałd dźwigacza (*plica m. levatoris*) – od dołu
+   - zachyłek gardłowy (*recessus pharyngeus*) – za wałem trąbkowym
+2. **Część nosowa, sklepienie i ściana tylna** – migdałek gardłowy (*tonsilla pharyngea*); na wale trąbkowym migdałek trąbkowy (*tonsilla tubaria*)
+3. **Część ustna** – ściany boczna i tylna gładkie; ściana przednia to cieśń gardła
+4. **Część krtaniowa, ściana przednia** – wejście do krtani; bocznie od niego z każdej strony zachyłek gruszkowaty (*recessus piriformis*), a w jego przedniej ścianie fałd nerwu krtaniowego (*plica nervi laryngei*)
+   - z brzegu bocznego nagłośni fałd gardłowo-nagłośniowy (*plica pharyngoepiglottica*)
+## Ograniczenia wejścia do krtani | s. 142
+1. **Wejście do krtani** (*aditus laryngis*) – w przedniej ścianie części krtaniowej gardła
+2. **Z przodu i góry** – brzeg górny nagłośni
+3. **Z boków** – fałdy nalewkowo-nagłośniowe (*plicae aryepiglotticae*)
+4. **Z tyłu** – fałd błony śluzowej rozpięty między obiema chrząstkami nalewkowatymi
+## Budowa ściany – 4 warstwy | s. 138–151
+1. **Błona śluzowa** – przedłużenie błony śluzowej jamy nosowej i ustnej; gruczoły gardłowe (*glandulae pharyngeae*)
+2. **Błona włóknista** (*tunica fibrosa*) – tkanka podśluzowa; cienka, mocna; u góry gruba jako powięź gardłowo-podstawna (*fascia pharyngobasilaris*)
+3. **Błona mięśniowa** – zwieracze (okrężne, zewnętrzne) i dźwigacze (podłużne, wewnętrzne)
+4. **Błona zewnętrzna** (*tunica adventitia*), powięź gardłowa (*fascia pharyngea*) – okrywa mięśniówkę; z tyłu przechodzi w luźną tkankę przestrzeni pozagardłowej (*spatium retropharyngeale*)
+
+=== unaczynienie-gardla
+t: Unaczynienie gardła
+cat: ustna
+pri: 1
+grp: W bazie: 2×
+read: 152 | Naczynia gardła
+## Tętnice | s. 152
+1. **Tętnica gardłowa wstępująca** – główna tętnica gardła
+2. **Gałązki tętnicy podniebiennej wstępującej** – do górnej części gardła
+3. **Gałązki tętnicy podniebiennej zstępującej** – również do górnej części
+4. Wszystkie trzy należą do obszaru tętnicy szyjnej zewnętrznej
+5. **Gałązki tętnicy tarczowej dolnej** – do dolnej części gardła
+## Żyły | s. 152
+1. Tworzą sploty na zewnętrznej powierzchni gardła
+2. Uchodzą do żyły szyjnej wewnętrznej, na różnej wysokości i w różnej liczbie
+3. W przedniej i tylnej ścianie części krtaniowej pod błoną śluzową leżą sploty żylne (s. 143)
+## Naczynia chłonne | s. 152
+1. **Górna część gardła** – przez węzły pozagardłowe do węzłów szyjnych głębokich
+2. **Dolna część gardła** – bezpośrednio do węzłów szyjnych głębokich
+
+=== ujscie-trabki
+t: Ograniczenia ujścia gardłowego trąbki słuchowej
+cat: ustna
+pri: 0
+grp: W bazie: 1×
+read: 138–139 | Część nosowa gardła
+## Położenie | s. 138–139
+1. **Ujście gardłowe trąbki słuchowej** (*ostium pharyngeum tubae auditivae*) – w ścianie bocznej części nosowej gardła; kształt wydłużonego trójkąta, ok. 6 mm
+2. Leży na wysokości tylnego końca małżowiny nosowej dolnej; u dorosłego ok. 1 cm powyżej podniebienia
+## Ograniczenia | s. 139
+1. **Od przodu – warga przednia** (*labium anterius*) – tworzy ją haczykowato zagięta blaszka boczna chrząstki trąbki
+   - ku dołowi przedłuża się w fałd trąbkowo-podniebienny (*plica salpingopalatina*), w stronę podniebienia miękkiego
+2. **Od góry i tyłu – warga tylna** (*labium posterius*), czyli wał trąbkowy (*torus tubarius*) – wyższa i grubsza; uwypukla ją blaszka przyśrodkowa chrząstki trąbki
+   - ku dołowi przedłuża się w fałd trąbkowo-gardłowy (*plica salpingopharyngea*); jego podłożem jest m. trąbkowo-gardłowy
+3. **Od dołu – fałd dźwigacza** (*plica m. levatoris*) – wyniosłość błony śluzowej zwężająca dolną część ujścia; podłożem są włókna dźwigacza podniebienia
+## Otoczenie | s. 139–141
+1. **Zachyłek gardłowy** (*recessus pharyngeus*) – za wałem trąbkowym, między nim a tylną ścianą gardła
+2. **Migdałek trąbkowy** (*tonsilla tubaria*) – na wale trąbkowym; boczne przedłużenie migdałka gardłowego
+
+=== powiez-gardlowo-podstawna
+t: Powięź gardłowo-podstawna
+cat: ustna
+pri: 0
+grp: W bazie: 1×
+read: 143 | Błona włóknista gardła
+## Co to jest | s. 143
+1. **Błona albo powięź gardłowo-podstawna** (*membrana s. fascia pharyngobasilaris*) – górna, szczególnie gruba część błony włóknistej gardła (*tunica fibrosa*), czyli jego tkanki podśluzowej
+2. **Gdzie** – tuż pod podstawą czaszki, na przestrzeni 1–2 cm; w tym miejscu gardło nie ma mięśniówki i jego ścianę tworzy sama warstwa łącznotkankowa
+3. **Widoczna od tyłu** – między górnym brzegiem zwieracza gardła górnego a podstawą czaszki, po obu stronach szwu gardła (s. 146)
+## Przyczep do podstawy czaszki | s. 143
+1. **Kości** – potyliczna, klinowa i skroniowa
+2. **Linia przyczepu** – zaczyna się na guzku gardłowym; biegnie na części podstawnej kości potylicznej, przechodzi na dolną powierzchnię piramidy kości skroniowej (prawie do otworu zewnętrznego kanału tętnicy szyjnej), zawraca ku przodowi i dochodzi do podstawy blaszki przyśrodkowej wyrostka skrzydłowatego
+3. Przyczep obejmuje zachyłek gardłowy; biegnie tuż przy chrząstce trąbki słuchowej
+## Błona włóknista niżej | s. 143–144
+1. Na ogół cienka i mocna; ściśle łączy błonę śluzową z mięśniówką
+2. W części dolnej bogata we włókna sprężyste – powięź sprężysta (*fascia elastica*); dzięki niej ściana gardła jest bardzo rozciągliwa, zwłaszcza w części ustnej i krtaniowej
 
 === unaczynienie-jelita-grubego
 t: Unaczynienie jelita grubego (okrężnicy; także: budowa okrężnicy)
@@ -456,65 +703,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Okrężnica zstępująca** (*colon descendens*) – przesuwa się na lewo, przylega do tylnej ściany (krezka zlepia się w 5. miesiącu)
 4. **Trzustka** (*pancreas*) – rozwija się w krezce grzbietowej żołądka; ten odcinek krezki przylega do tylnej ściany, blaszka tylna zrasta się z otrzewną ścienną; warstwa po zlepieniu: blaszka Treitza
 5. **Bez zmiany** – okrężnica poprzeczna i esowata zachowują położenie wewnątrzotrzewnowe; jelito ślepe traci krezkę, ale nie przyrasta i zwykle zachowuje całkowitą powłokę surowiczą
-
-
-=== miesnie-gardla
-t: Mięśnie gardła (mięśniówka gardła)
-cat: ustna
-pri: 2
-grp: W bazie: 4×
-read: 144–152 | Błona mięśniowa gardła, czynność, łykanie
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Mięśniówka gardła – drzewko | s. 144–150 {drzewko}
-- Błona mięśniowa gardła (*tunica muscularis pharyngis*) – mięśnie poprzecznie prążkowane
-   - **Zwieracze gardła** (*constrictores pharyngis*) – warstwa zewnętrzna, włókna okrężne (podkowiaste)
-      - zwieracz gardła górny (*m. constrictor pharyngis superior*) – najgłębiej i najwyżej
-         - m. skrzydłowo-gardłowy (*m. pterygopharyngeus*)
-         - m. policzkowo-gardłowy (*m. buccopharyngeus*)
-         - m. żuchwowo-gardłowy (*m. mylopharyngeus*)
-         - m. językowo-gardłowy (*m. glossopharyngeus*)
-      - zwieracz gardła środkowy (*m. constrictor pharyngis medius*)
-         - m. chrząstkowo-gardłowy (*m. chondropharyngeus*)
-         - m. rożkowo-gardłowy (*m. ceratopharyngeus*)
-      - zwieracz gardła dolny (*m. constrictor pharyngis inferior*) – najniżej i najbardziej powierzchownie
-         - m. tarczowo-gardłowy (*m. thyreopharyngeus*)
-         - m. pierścienno-gardłowy (*m. cricopharyngeus*)
-   - **Dźwigacze gardła** (*levatores pharyngis*) – warstwa wewnętrzna, włókna podłużne
-      - m. rylcowo-gardłowy (*m. stylopharyngeus*)
-      - m. gardłowo-podniebienny (*m. pharyngopalatinus*) z m. trąbkowo-gardłowym (*m. salpingopharyngeus*)
-## Zwieracze – układ | s. 145
-1. **Przebieg** – nie tworzą zamkniętego pierścienia; podkowiaste, końcami przyczepione do części szkieletowych, z tyłu kończą się na szwie gardła (*raphe pharyngis*), przyczepionym u góry do guzka gardłowego kości potylicznej
-2. **Ułożenie dachówkowate** – dolny częściowo przykrywa środkowy, środkowy przykrywa górny; zwierające działanie najsilniejsze u dołu
-3. **Także dźwigacze** – włókna zbiegają się na szwie pod kątem ostrym, więc zwieracze również skracają gardło
-## Zwieracz gardła dolny | s. 145–146
-1. **Kształt** – trapez
-2. **Przyczepy** – część górna (m. tarczowo-gardłowy) na kresie skośnej chrząstki tarczowatej; część dolna (m. pierścienno-gardłowy) na powierzchni bocznej chrząstki pierścieniowatej i łuku ścięgnistym między chrząstkami → szew gardła
-3. **Położenie** – sięga ku górze nieco powyżej poziomu kątów żuchwy; najniższe włókna przechodzą w mięśniówkę przełyku
-## Zwieracz gardła środkowy | s. 146–148
-1. **Kształt** – szeroki trójkąt, wierzchołkiem do kości gnykowej
-2. **Przyczepy** – część górna (m. chrząstkowo-gardłowy) na rogu mniejszym kości gnykowej i więzadle rylcowo-gnykowym; część dolna (m. rożkowo-gardłowy) na rogu większym kości gnykowej → środkowe 2/3 szwu gardła
-3. **Położenie** – między nim a zwieraczem górnym szczelina, przez którą m. rylcowo-gardłowy wchodzi do ściany gardła; na zewnątrz przy kości gnykowej m. gnykowo-językowy, między nimi t. językowa
-## Zwieracz gardła górny | s. 148–149
-1. **Kształt** – czworoboczny; zajmuje górną 1/3 ściany gardła
-2. **Przyczepy – cztery części**
-   - skrzydłowo-gardłowa – tylny brzeg blaszki przyśrodkowej wyrostka skrzydłowatego i haczyk skrzydłowy
-   - policzkowo-gardłowa – szew skrzydłowo-żuchwowy
-   - żuchwowo-gardłowa – tylna część kresy żuchwowo-gnykowej
-   - językowo-gardłowa – brzeg boczny nasady języka (przedłużenie m. poprzecznego języka)
-   - koniec: szew gardła, prawie do guzka gardłowego
-3. **Położenie** – między górnymi włóknami a podstawą czaszki pozostaje 1–2 cm bez mięśni (widoczna powięź gardłowo-podstawna); dolna granica ok. poziomu kątów żuchwy
-4. **Czynność** – przy łykaniu wpukla ścianę tylną gardła w poziomy wał (Passavanta), o który opiera się podniebienie miękkie; odgranicza część nosową gardła od ustnej
-## Dźwigacze | s. 149–150
-1. **Ogólnie** – słabsze od zwieraczy; skracają gardło i unoszą je (punkt stały na czaszce)
-2. **M. rylcowo-gardłowy** (*m. stylopharyngeus*) – od podstawy wyrostka rylcowatego; między zwieraczem górnym a środkowym wnika w ścianę gardła i z m. gardłowo-podniebiennym tworzy najgłębszą warstwę mięśniówki
-   - koniec: błona włóknista, torebka migdałków podniebiennych, górny brzeg chrząstki tarczowatej i pierścieniowatej, przednia powierzchnia nagłośni
-3. **M. gardłowo-podniebienny** (*m. pharyngopalatinus*) z **m. trąbkowo-gardłowym** (*m. salpingopharyngeus*) – opisane przy podniebieniu miękkim
-## Czynność – łykanie | s. 150–152
-1. **Zwieracze** – zwężają gardło i skracają je
-2. **Faza 1 (przygotowawcza, zależna od woli)** – kęs przesunięty do cieśni; kość gnykowa z krtanią unoszą się i wsuwają pod język; podniebienie miękkie unosi się i styka z tylną ścianą gardła (fałd Passavanta)
-3. **Faza 2 (momentalna, odruchowa)** – nadciśnienie w jamie ustnej wpycha kęs do gardła; kęsy twarde wymagają pracy dźwigaczy i zwieraczy
-4. **Faza 3** – przełykowa
-5. **Zabezpieczenie dróg oddechowych** – przede wszystkim przesunięcie krtani pod język; dodatkowo nagłośnia przechyla się ku tyłowi
 
 
 === otrzewna-budowa
@@ -747,49 +935,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Żyły** – trzustkowo-dwunastnicze: górna tylna do ż. wrotnej, górna przednia do ż. żołądkowo-sieciowej prawej, dolna do ż. krezkowej górnej
 
 
-=== gardlo-sciany
-t: Gardło – ściany i granice (co na nich), budowa; ograniczenia wejścia do krtani (po łacinie)
-cat: ustna
-pri: 2
-grp: W bazie: 3×
-read: 134–137 | Gardło – położenie, ściany, podział
-read: 137–144 | Błona śluzowa i włóknista gardła
-read: 144–153 | Błona mięśniowa i zewnętrzna
-en: tunica adventitia = ~Adventitia of pharynx
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Granice i ściany | s. 134–135
-1. **Granica górna – sklepienie gardła** (*fornix pharyngis*) – przyczep gardła do podstawy czaszki, skierowany ku nozdrzom tylnym
-   - migdałek gardłowy (*tonsilla pharyngea*) – w przejściu sklepienia w ścianę tylną
-   - kaletka gardłowa (*bursa pharyngea*) – w tylnej części migdałka (u dzieci stale)
-   - przysadka gardłowa (*hypophysis pharyngea*) – u dziecka, do przodu od migdałka
-2. **Granica dolna** – przejście w przełyk (*oesophagus*) na wysokości dolnej granicy chrząstki pierścieniowatej, ok. 6. kręgu szyjnego
-3. **Ściana tylna** – zamknięta, bez otworów; luźna tkanka pozagardłowa łączy ją z powięzią przedkręgową
-4. **Ściana przednia – niezupełna, trzy otwory**
-   - nozdrza tylne – do jamy nosowej; przegroda nozdrzy tylnych (lemiesz)
-   - cieśń gardła (*isthmus faucium*) – do jamy ustnej; podniebienie miękkie (*palatum molle*), nasada języka
-   - wejście do krtani (*aditus laryngis*) – do krtani; ściana tylna krtani
-5. **Ściany boczne**
-   - w części nosowej – ujście gardłowe trąbki słuchowej (*ostium pharyngeum tubae auditivae*) z wargą przednią (*labium anterius*) i tylną – wałem trąbkowym (*torus tubarius*); fałd trąbkowo-podniebienny (*plica salpingopalatina*), trąbkowo-gardłowy (*plica salpingopharyngea*), fałd dźwigacza (*plica musculi levatoris*); zachyłek gardłowy (*recessus pharyngeus*); migdałek trąbkowy (*tonsilla tubaria*)
-   - w części krtaniowej – fałd gardłowo-nagłośniowy (*plica pharyngoepiglottica*), zachyłek gruszkowaty (*recessus piriformis*) z fałdem nerwu krtaniowego (*plica nervi laryngei*)
-   - z zewnątrz graniczą z tt. szyjnymi wspólnymi i wewnętrznymi, żż. szyjnymi wewnętrznymi, rogami większymi kości gnykowej i płytkami chrząstki tarczowatej
-## Podział | s. 135
-1. **Część nosowa** (*pars nasalis pharyngis*) – nozdrza tylne; od części ustnej oddziela ją napięte podniebienie miękkie
-2. **Część ustna** (*pars oralis pharyngis*) – cieśń gardła; ściany boczne i tylna gładkie
-3. **Część krtaniowa** (*pars laryngea pharyngis*) – wejście do krtani; umowna granica z częścią ustną: płaszczyzna pozioma nieco powyżej trzonu kości gnykowej
-4. **Wymiary** – długość ok. 13 cm (przy łykaniu skraca się o ok. 3 cm); największa szerokość w części ustnej (ok. 5 cm)
-## Wejście do krtani (*aditus laryngis*) – ograniczenia | s. 142
-1. **Z przodu** – brzeg górny nagłośni (*epiglottis*)
-2. **Z boków** – fałdy nalewkowo-nagłośniowe (*plicae aryepiglotticae*)
-3. **Z tyłu** – fałd błony śluzowej rozpięty między obiema chrząstkami nalewkowatymi
-4. **Obok** – z brzegów bocznych nagłośni fałd gardłowo-nagłośniowy (*plica pharyngoepiglottica*); poniżej zachyłek gruszkowaty (*recessus piriformis*) między fałdem nalewkowo-nagłośniowym a płytką chrząstki tarczowatej – uprzywilejowana droga pokarmowa
-## Budowa ściany – 4 warstwy | s. 137–153
-1. **Błona śluzowa** – w części nosowej nabłonek wielorzędowy migawkowy, w ustnej i krtaniowej wielowarstwowy płaski
-   - gruczoły gardłowe (*glandulae pharyngeae*) – w części nosowej mieszane, w ustnej i krtaniowej śluzowe
-2. **Błona włóknista** (*tunica fibrosa*) – tkanka podśluzowa; u góry, gdzie brak mięśni, tworzy błonę gardłowo-podstawną (*membrana pharyngobasilaris*); u dołu powięź sprężystą (*fascia elastica*)
-3. **Błona mięśniowa** – zwieracze gardła (*constrictores pharyngis*) zewnętrznie i dźwigacze gardła (*levatores pharyngis*) wewnętrznie
-4. **Błona zewnętrzna** (*tunica adventitia*), czyli powięź gardłowa (*fascia pharyngea*) – przechodzi w powięź policzkowo-gardłową (*fascia buccopharyngea*); z tyłu w tkankę przestrzeni pozagardłowej
-
-
 === wewnatrzotrzewnowe
 t: Narządy (pierwotnie) wewnątrzotrzewnowe – co to jest, jakie
 cat: otrzewna
@@ -846,56 +991,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. **Błona śluzowa** – nabłonek wielowarstwowy płaski, gruba blaszka mięśniowa błony śluzowej, fałdy podłużne; w tkance podśluzowej gruczoły przełykowe (*glandulae oesophageae*) i sploty żylne
 2. **Błona mięśniowa** – zewnętrzna podłużna i wewnętrzna okrężna; górna ćwierć prążkowana, dolna połowa gładka
 3. **Błona zewnętrzna** (*tunica adventitia*) – luźna tkanka łączna; część brzuszna w większości pokryta otrzewną
-
-
-=== podniebienie-miesnie
-t: Podniebienie – mięśnie (podniebienia miękkiego, po łacinie), budowa warstwowa
-cat: ustna
-pri: 2
-grp: W bazie: 3×
-read: 120–125 | Podniebienie twarde i miękkie – budowa
-read: 128–133 | Mięśnie podniebienia miękkiego
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Mięśnie podniebienia miękkiego – drzewko | s. 128 {drzewko}
-- Mięśnie podniebienia miękkiego – pięć z każdej strony
-   - **Z góry (od podstawy czaszki)**
-      - naprężacz podniebienia (*m. tensor veli palatini*)
-      - dźwigacz podniebienia (*m. levator veli palatini*)
-   - **Z dołu (w łukach podniebiennych)**
-      - m. językowo-podniebienny (*m. glossopalatinus*)
-      - m. gardłowo-podniebienny (*m. pharyngopalatinus*)
-   - **Pośrodku**
-      - m. języczka (*m. uvulae*)
-## Mięśnie – przyczepy i czynność | s. 128–133
-1. **Naprężacz podniebienia** (*m. tensor veli palatini*) – trójkątny, płaski, cienki
-   - przyczep: dół łódkowaty kości klinowej, tylny brzeg skrzydła wielkiego do kolca kątowego, blaszka boczna chrząstki i blaszka błoniasta trąbki słuchowej → ścięgno owija się dokoła haczyka skrzydłowego → rozcięgno podniebienne
-   - czynność: dźwiga podniebienie do poziomu haczyków skrzydłowych; napina je między haczykami (służą jako bloczki); najważniejszy rozwieracz trąbki słuchowej
-2. **Dźwigacz podniebienia** (*m. levator veli palatini*) – okrągławy
-   - przyczep: dolna powierzchnia piramidy kości skroniowej przed otworem zewnętrznym kanału tętnicy szyjnej i blaszka przyśrodkowa chrząstki trąbki → podniebienie miękkie, łączy się z mięśniem strony przeciwległej
-   - pod ujściem gardłowym trąbki wytwarza fałd dźwigacza (*plica m. levatoris*)
-   - czynność: napina i podnosi podniebienie miękkie (najsilniejszy dźwigacz); unosząc je do tylnej ściany gardła oddziela część nosową gardła; nieco zwęża ujście gardłowe trąbki, wzmaga działanie naprężacza na trąbkę
-3. **M. językowo-podniebienny** (*m. glossopalatinus*) – w łuku językowo-podniebiennym
-   - przyczep: brzeg boczny języka (przedłużenie m. poprzecznego) → rozcięgno podniebienne
-   - czynność: z m. poprzecznym języka zwiera cieśń gardła (zbliża przednie łuki), zatrzymuje kęs w jamie ustnej; przy ustalonym języku opuszcza podniebienie – antagonista dźwigacza i naprężacza
-4. **M. gardłowo-podniebienny** (*m. pharyngopalatinus*) – w łuku gardłowo-podniebiennym
-   - przyczep: tylna ściana części krtaniowej gardła i tylne brzegi chrząstki tarczowatej → podniebienie miękkie i rozcięgno; część włókien do haczyka skrzydłowego i do chrząstki trąbki (*m. salpingopharyngeus*)
-   - czynność: zwęża cieśń gardła (zbliża łuki gardłowo-podniebienne); opuszcza podniebienie i unosi krtań – skraca gardło
-5. **M. języczka** (*m. uvulae*) – parzyste pasmo na tylnej powierzchni podniebienia miękkiego
-   - przyczep: tylna powierzchnia rozcięgna podniebiennego i kolec nosowy tylny → wierzchołek języczka
-   - czynność: obustronnie unosi i skraca języczek i podniebienie; jednostronnie pociąga języczek w bok
-## Budowa warstwowa podniebienia miękkiego | s. 124–125
-1. **Błona śluzowa** – pokrywa obie powierzchnie
-   - przednia (ustna) – różowawa, gruba, nabłonek wielowarstwowy płaski
-   - tylna (nosowa) – czerwona, cienka, nabłonek wielorzędowy migawkowy
-2. **Tkanka podśluzowa** – zbitsza po stronie ustnej, luźna po nosowej; szczególnie luźna w języczku (łatwe obrzęki)
-3. **Gruczoły** – czysto śluzowe, zwłaszcza po stronie przedniej (warstwa do 5 mm)
-4. **Mięśnie** – poprzecznie prążkowane, przyczepione do rozcięgna
-5. **Rozcięgno podniebienne** (*aponeurosis palatina*) – płyta ścięgnista, przedłużenie okostnej; przednia 1/3 podniebienia miękkiego; przyczep do tylnego brzegu podniebienia twardego i do haczyka skrzydłowego
-## Podniebienie twarde – warstwy | s. 121–123
-1. **Podstawa kostna** – wyrostki podniebienne szczęki i blaszki poziome kości podniebiennych
-2. **Gruczoły podniebienne** (*glandulae palatinae*) – czysto śluzowe, między błoną śluzową a okostną; brak ich w polu siekaczy
-3. **Błona śluzowa** – nabłonek wielowarstwowy płaski; gruba, twarda, nieprzesuwalnie złączona z okostną
-   - brodawka przysieczna (*papilla incisiva*), szew podniebienia (*raphe palati*), 3–4 pary fałdów podniebiennych poprzecznych (*plicae palatinae transversae*)
 
 
 === trzustka
@@ -995,37 +1090,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
    - powyżej niego przełyk może się poszerzać (*ampulla oesophagi*)
 4. **Znaczenie** – zwężenia łatwo uszkadzają płyny żrące; tu przeważnie sadowią się nowotwory
 5. **Rozwór przełykowy przepony** – przy skurczu przepony może zwężać, a w głębokim wdechu zamykać przełyk
-
-
-=== jama-ustna-sciany
-t: Jama ustna – ściana górna (podniebienie) i dolna (dno), co je tworzy
-cat: ustna
-pri: 1
-grp: W bazie: 2×
-read: 31 | Granice jamy ustnej
-read: 119–123 | Okolica podjęzykowa, podniebienie
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Granice jamy ustnej | s. 31
-1. **Od przodu** – wargi; **z boków** – policzki; **z góry** – podniebienie; **z dołu** – język i okolica podjęzykowa (dno jamy ustnej)
-## Ściana górna – podniebienie (*palatum*) | s. 120–123
-1. **Podniebienie twarde** (*palatum durum*) – przednia część z podstawą kostną; przegroda między jamą ustną a nosową
-   - podstawa kostna – wyrostki podniebienne szczęki i blaszki poziome kości podniebiennych
-   - błona śluzowa gruba, ściśle zrośnięta z okostną; brodawka przysieczna (*papilla incisiva*), szew podniebienia (*raphe palati*), fałdy podniebienne poprzeczne (*plicae palatinae transversae*)
-   - gruczoły podniebienne (*glandulae palatinae*) między błoną śluzową a okostną
-2. **Podniebienie miękkie** (*palatum molle*) – tylna część, fałd z błony śluzowej i mięśni; niekompletna przegroda między jamą ustną a gardłem
-   - błona śluzowa, gruczoły, mięśnie i rozcięgno podniebienne (*aponeurosis palatina*)
-   - języczek (*uvula*), łuk językowo-podniebienny i gardłowo-podniebienny
-## Ściana dolna – okolica podjęzykowa (*regio sublingualis*) | s. 119–120
-1. **Położenie** – między powierzchnią dolną języka a żuchwą; widoczna po uniesieniu języka
-2. **Podstawa – przepona jamy ustnej** (*diaphragma oris*) – oba mięśnie żuchwowo-gnykowe; ku tyłowi do zębów mądrości i przedniego brzegu m. skrzydłowego wewnętrznego
-3. **Wzmocnienie części środkowej**
-   - od dołu – przednie brzuśce mięśni dwubrzuścowych
-   - od góry – mięśnie bródkowo-gnykowe i spoczywająca na nich mięśniówka języka
-4. **Części boczne przepony** – od dołu ślinianka podszczękowa, od góry ślinianka podjęzykowa (pod błoną śluzową dna)
-5. **Tylny brzeg przepony** – miejsce zamknięte tylko błoną śluzową, bez mięśni; tu gruczoł podżuchwowy zagina się na górną powierzchnię przepony
-6. **Błona śluzowa dna**
-   - fałdy podjęzykowe (*plica sublingualis*) – ujścia ślinianek podjęzykowych mniejszych
-   - brodawka podjęzykowa (*papilla sublingualis*) – ujście ślinianki podszczękowej i podjęzykowej większej; obok wędzidełka języka (*frenulum linguae*)
 
 
 === jelito-grube-cienkie
@@ -1183,30 +1247,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 5. **Budowa** – nie różni się od budowy ściany jelita
 6. **Koniec** – zwykle wolny; czasem łącznotkankowy powrózek do pępka (rzadziej do innej części ściany brzucha lub innej pętli) – może usposabiać do zadzierzgnięcia jelita
 7. **Gdy sięga do pępka** – wyjątkowo może przesączać się przez pępek zawartość jelita
-
-
-=== unaczynienie-gardla
-t: Unaczynienie gardła
-cat: naczynia-pok
-pri: 1
-grp: W bazie: 2×
-read: 154 | Naczynia i nerwy gardła
-read: 290–293 | T. podniebienna wstępująca, t. gardłowa wstępująca – t. V
-read: 485 | Żyły gardłowe – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice (t. V: s. 292) | s. 154
-1. **T. gardłowa wstępująca** (*a. pharyngea ascendens*) – główna tętnica gardła; gałąź t. szyjnej zewnętrznej, odchodzi przyśrodkowo mniej więcej na poziomie początku t. językowej
-   - biegnie między t. szyjną zewnętrzną a wewnętrzną, potem między t. szyjną wewnętrzną a ścianą gardła do podstawy czaszki
-   - gałęzie gardłowe (*rami pharyngei*) – 3–4, do gardła, podniebienia miękkiego i migdałka podniebiennego
-   - gałązki zespalają się z gałązkami t. podniebiennej wstępującej
-2. **T. podniebienna wstępująca** (gałąź t. szczękowej zewnętrznej) – do górnej części gardła
-3. **T. podniebienna zstępująca** (gałąź t. szczękowej wewnętrznej) – gałązki do górnej części gardła
-4. **T. tarczowa dolna** (z t. podobojczykowej) – gałązki do dolnej części gardła
-5. **Obszar** – wszystkie poza t. tarczową dolną należą do zakresu t. szyjnej zewnętrznej
-## Żyły i chłonka (t. V: s. 485) | s. 154
-1. **Żyły** – splot gardłowy (*plexus pharyngeus*) na zewnętrznej powierzchni gardła (od tyłu i z boków); żż. gardłowe uchodzą do ż. szyjnej wewnętrznej
-   - splot łączy się ze splotem skrzydłowym i splotami kręgowymi; żż. gardłowe nie mają zastawek
-2. **Naczynia chłonne** – z górnej części przez węzły pozagardłowe do węzłów szyjnych głębokich; z dolnej części bezpośrednio do szyjnych głębokich
 
 
 === unaczynienie-odbytnicy
@@ -1490,45 +1530,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Sieć mniejsza** (*omentum minus*)
 
 
-=== ujscie-trabki
-t: Ograniczenia ujścia gardłowego trąbki słuchowej
-cat: ustna
-pri: 0
-grp: W bazie: 1×
-read: 138–139 | Część nosowa gardła – ujście trąbki
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ujście gardłowe trąbki słuchowej (*ostium pharyngeum tubae auditivae*) | s. 138–139
-1. **Położenie** – ściana boczna części nosowej gardła, na wysokości tylnego końca małżowiny nosowej dolnej; u dorosłego ok. 1 cm powyżej podniebienia
-2. **Kształt** – wydłużony trójkąt (ok. 6 mm); od przodu, góry i tyłu objęte podkowiastą wyniosłością błony śluzowej
-3. **Od przodu – warga przednia** (*labium anterius*) – tworzy ją haczykowato zagięta blaszka boczna chrząstki trąbki
-   - przedłuża się ku dołowi w fałd trąbkowo-podniebienny (*plica salpingopalatina*)
-4. **Od góry i od tyłu – warga tylna** (*labium posterius*), czyli wał trąbkowy (*torus tubarius*) – wyższa i grubsza; uwypuklona blaszką przyśrodkową chrząstki trąbki
-   - przedłuża się ku dołowi w fałd trąbkowo-gardłowy (*plica salpingopharyngea*) – podłoże: m. trąbkowo-gardłowy
-   - na wale migdałek trąbkowy (*tonsilla tubaria*)
-   - oddziela ujście od zachyłka gardłowego (*recessus pharyngeus*) położonego do tyłu
-5. **Od dołu – fałd dźwigacza** (*plica musculi levatoris*) – zwęża ujście w części dolnej; podłoże: dźwigacz podniebienia
-
-
-=== powiez-gardlowo-podstawna
-t: Powięź gardłowo-podstawna
-cat: ustna
-pri: 0
-grp: W bazie: 1×
-read: 143–144 | Błona włóknista gardła
-read: 148 | Zwieracz gardła górny – położenie
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Powięź (błona) gardłowo-podstawna (*membrana pharyngobasilaris*) | s. 143–144, 148
-1. **Czym jest** – część błony włóknistej gardła (*tunica fibrosa*), czyli tkanki podśluzowej
-2. **Gdzie** – w małej górnej części gardła pod podstawą czaszki, gdzie nie ma mięśniówki; tu ściana gardła na przestrzeni 1–2 cm składa się wyłącznie z warstwy łącznotkankowej – dlatego błona jest szczególnie gruba i zbita
-   - widoczna między górnymi włóknami zwieracza górnego a podstawą czaszki po obu stronach szwu gardła
-3. **Przyczep do podstawy czaszki** – na kościach potylicznej, klinowej i skroniowej
-   - od guzka gardłowego, łukiem do przodu wypukłym dokoła przyczepów m. długiego głowy i prostego głowy przedniego (część podstawna kości potylicznej)
-   - przez chrząstkozrost skalisto-potyliczny na dolną powierzchnię piramidy prawie do otworu zewnętrznego kanału tętnicy szyjnej
-   - wzdłuż chrząstkozrostu klinowo-skalistego (przy chrząstce trąbki) do podstawy blaszki przyśrodkowej wyrostka skrzydłowatego
-   - przyczep obejmuje zachyłek gardłowy
-4. **Ku dołowi** – zbita tkanka błony włóknistej ustępuje włóknom sprężystym (powięź sprężysta, *fascia elastica*)
-
-
 === przejscia-jelito-cienkie
 t: Przejścia w jelicie cienkim
 cat: przewod
@@ -1658,24 +1659,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 4. **Rozwój** – jelito ślepe traci krezkę jak okrężnica wstępująca, ale nie przyrasta do otrzewnej ściennej i przeważnie zachowuje całkowitą powłokę surowiczą
 5. **Wyrostek robaczkowy** (*processus vermiformis*) – ma krezeczkę (*mesenteriolum processus vermiformis*) po stronie przyśrodkowej; wzdłuż jej brzegu t. wyrostka robaczkowego
 6. **Zachyłki w otoczeniu** – zachyłek krętniczo-kątniczy górny i dolny (*recessus ileocaecalis superior*, *recessus ileocaecalis inferior*), zachyłki zakątnicze (*recessus retrocaecales*)
-
-
-=== unaczynienie-podniebienia
-t: Unaczynienie podniebienia
-cat: naczynia-pok
-pri: 0
-grp: W bazie: 1×
-read: 133 | Naczynia i nerwy podniebienia
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice – trzy źródła | s. 133
-1. **T. podniebienna zstępująca** (gałąź t. szczękowej wewnętrznej)
-   - t. podniebienna większa – przez otwór podniebienny większy do podniebienia twardego; gałęzie w rowkach podniebiennych
-   - tt. podniebienne mniejsze – przez otwory podniebienne mniejsze do podniebienia miękkiego
-2. **T. podniebienna wstępująca** (gałąź t. szczękowej zewnętrznej) – gałązki zespalają się z poprzednią
-3. **T. gardłowa wstępująca** (gałąź t. szyjnej zewnętrznej) – para gałązek do łuku gardłowo-podniebiennego
-## Żyły i chłonka | s. 133
-1. **Żyły** – biegną z tętnicami do splotu skrzydłowego w dole podskroniowym; dalej przez żyły twarzowe do ż. szyjnej wewnętrznej
-2. **Naczynia chłonne** – do węzłów podżuchwowych i szyjnych głębokich górnych; liczne zespolenia z naczyniami chłonnymi dziąseł
 
 
 === unaczynienie-trzustki

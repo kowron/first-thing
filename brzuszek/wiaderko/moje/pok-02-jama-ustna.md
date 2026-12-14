@@ -25,6 +25,7 @@ cat: ustna
 pri: 1
 grp: W bazie: 2×
 read: 30–31 | Cieśń gardła i łuki podniebienne
+read: 124–125 | Cieśń gardła, migdałek podniebienny
 ## Co to jest | s. 30
 1. **Cieśń gardzieli** (*isthmus faucium*; w skanie Bochenka: cieśń gardła) – tylny otwór jamy ustnej, którym łączy się ona z gardłem
 ## Ograniczenia | s. 30–31
@@ -33,3 +34,7 @@ read: 30–31 | Cieśń gardła i łuki podniebienne
    - przedni: łuk językowo-podniebienny (*arcus glossopalatinus*) – zaczyna się na podniebieniu, kończy w języku
    - tylny: łuk gardłowo-podniebienny (*arcus pharyngopalatinus*) – zaczyna się na podniebieniu, kończy w ścianie gardła
 3. **Z dołu** – nasada języka
+## Co leży w cieśni i jak działa | s. 124–125
+1. **Migdałek podniebienny** (*tonsilla palatina*) – z każdej strony we wgłębieniu między obu łukami; nad nim dół nadmigdałkowy (*fossa supratonsillaris*)
+2. **Ruchomość** – w łukach biegną mięśnie (językowo-podniebienny i gardłowo-podniebienny), więc cieśń może się zwężać, całkiem zamykać albo szeroko otwierać przy przechodzeniu kęsa
+3. **Granica jamy ustnej i gardła** – przyjmuje się tylne łuki podniebienne; cieśń i migdałki podniebienne należą wtedy do jamy ustnej
