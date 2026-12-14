@@ -1389,7 +1389,7 @@ function bzHash(){return BZSYS.length>1?'#bazum-'+BZS:'#bazum'}
 function bzRestore(){var id=(BZ.ls&&BZ.ls[BZS])||BZ.last,row=id&&(document.querySelector('.bzr'+(BZY[BZS]&&BZY[BZS].rep?'.rep':':not(.rep)')+'[data-v="'+id+'"]')||document.querySelector('.bzr[data-v="'+id+'"]'));if(!row){window.scrollTo(0,0);return}
   var sv=BZY[BZS],want=sv&&sv.id===id?sv.top:Math.round(window.innerHeight*.4),y=row.getBoundingClientRect().top+window.scrollY-want;
   window.scrollTo(0,Math.max(0,Math.round(y)));row.classList.add('bzback');setTimeout(function(){row.classList.remove('bzback')},1400)}
-function bzAn(q){return !!q&&/^analog/.test(q.cat)}
+function bzAn(q){return !!q&&(/^analog/.test(q.cat)||/^(Analogiczne|Szeroko opisane)/.test(q.grp||''))}
 function bzFq(q){return bzAn(q)?'<span class="fq fa">analogiczne</span>':q.pri===3?'<span class="fq f3">szczególnie częste</span>':q.pri===2?'<span class="fq f2">częste</span>':''}
 function bzPages(q){return q.read.length?'s. '+q.read.map(function(r){return r[0]}).sort(function(a,b){return parseInt(a,10)-parseInt(b,10)}).join(', '):''}
 /* item = string | [html, children[, ordered]]; children are items again (any depth) */
@@ -1414,7 +1414,7 @@ function bazum(id,sys){view='bazum';tab='bazum';showBar('main');if(sys)bzSetSys(
    +'<h1>Pytania z bazy'+(SY?'<small class="bzsys">'+esc(SY.name)+'</small>':'')+'</h1>';
   if(!N){page2(lead+'<p>Pytania pojawią się wkrótce.</p></section>',plate('hero-bazum'),'');return}
   var NA=POOL.filter(bzAn).length,NB=N-NA;
-  lead+='<p><b>'+NB+' '+pl(NB,'pytanie','pytania','pytań')+'</b> z bazy – od najczęstszych'+(NA?', a na końcu <b>'+NA+' '+pl(NA,'pytanie analogiczne','pytania analogiczne','pytań analogicznych')+'</b>':'')+'. W każdym: <b>strony w Bochenku</b> do przeczytania i <b>odpowiedź w punktach</b>. Przerobione raz dostaje znaczek <b>do powtórzenia</b>; po drugim przerobieniu – <b>„Umiem”</b>.</p></section>';
+  lead+='<p><b>'+NB+' '+pl(NB,'pytanie','pytania','pytań')+'</b> z bazy – działami, w kolejności podręcznika'+(NA?'; między nimi <b>'+NA+' '+pl(NA,'pytanie analogiczne','pytania analogiczne','pytań analogicznych')+'</b>':'')+'. W każdym: <b>strony w Bochenku</b> do przeczytania i <b>odpowiedź w punktach</b>. Przerobione raz dostaje znaczek <b>do powtórzenia</b>; po drugim przerobieniu – <b>„Umiem”</b>.</p></section>';
   var cats=BZD.cats.filter(function(c){return !SY||c.sys===SY.id}).map(function(c){var qs=BZD.q.filter(function(q){return q.cat===c.id});return {c:c,qs:qs,k:qs.filter(function(q){return BZ.u[q.id]}).length,m:qs.filter(function(q){return bzSt(q.id)==='m'}).length}}).filter(function(x){return x.qs.length});
   lead+='<div class="bzp" role="img" aria-label="Umiem '+nu+' z '+N+(nm?', do powtórzenia '+nm:'')+'"><div class="bar"><b style="width:'+(nu/N*100).toFixed(1)+'%"></b><i style="width:'+(nm/N*100).toFixed(1)+'%"></i></div><span>Umiem <b>'+nu+'</b> z '+N+'</span>'+(nm?'<span class="m">'+I.rep+'Do powtórzenia <b>'+nm+'</b></span>':'')+'</div>';
   var lastId=SY?BZ.ls[SY.id]:BZ.last;

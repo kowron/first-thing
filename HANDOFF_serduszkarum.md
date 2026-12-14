@@ -103,3 +103,8 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 - 12 z 23 rozdziałów notatek w formie podręcznikowej (wątroba–otrzewna oraz cała część moczowo-płciowa); rozdziały 1–11 układu pokarmowego czekają na przepisanie przez Fable (od środy, po resecie limitu).
 - Słownik angielski uzupełniony (+151 haseł) – w trybie ANG nie zostaje już żaden termin bez tłumaczenia.
 - Pytania w Wiaderkach: działami, w kolejności podręcznika, ze znacznikiem „N× w bazie”.
+
+### Serduszkarum – wersja 43 (14.12)
+- Bazum krwionośnego i oddechowego: pytania działami, w kolejności podręcznika (`@sort file`); pytania analogiczne wplecione w swoje działy (odznaka zostaje po `grp:`), osobne kategorie analogiczne zniknęły.
+- Usunięte na prośbę: chłonka krtani, chłonka płuc, błona śluzowa krtani. Razem 94 pytania.
+- Skrypt: `serduszkarum/work/reorder_ksiazka.py`. `tests/analog_test.js` zakłada stary układ (osobna kategoria) – 18 „błędów” jest oczekiwanych.
