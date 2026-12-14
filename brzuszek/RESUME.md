@@ -192,3 +192,11 @@ Stan w chwili przerwania: narzady-meskie.md (stara forma) napisane, NIEopublikow
 - DALEJ (Fable, od środy): proza dla 11 rozdziałów 1–11 (przewod-ogolnie … jelito-grube; OCR S/ocr_traw). Rozpoczęte tylko czytanie pliku 10–16 (budowa ściany, podział układu trawiennego) – nic nie zapisano.
 - DECYZJA użytkownika (14.12): scalanie stron – CZEKAMY do skończenia Brzuszka. Forma: strona główna z wyborem; każda podstrona (tułów, czaszka, serduszkarum, brzuszek, potem nerwowy) zachowuje SWÓJ oryginalny wygląd. Rozmowy nie zmieniamy – zostajemy w tej sesji (kontekst i tak kompaktuje się wielokrotnie w ciągu dnia).
 - Strona główna – linki do podstron: Szkielet osiowy w 4 dni („tułów”) https://claude.ai/artifact/YaRhtFjX2TeEoygBGwY7HX ; Czaszka https://claude.ai/artifact/W5xh5Vxd9EMYANLN4iKy4K ; Serduszkarum https://claude.ai/artifact/2KNo9qSEC8jpVu71tZj3zr ; Brzuszek https://claude.ai/artifact/AK7cTFxL6G3ewKa94sLTJP. (Jest też starszy „Atlas Czaszki i Tułowia” 44jmgKQr4MRdVhPvJ59TL8 – nie ten.)
+
+## Wersja 23 (14.12) – pióro w dopiskach naprawione
+- Pole do pisania zajmuje całą szerokość ramki (wcześniej na tablecie prawe ~100 px w linie było „martwe” i przewijało stronę).
+- Płótno ma zawsze `touch-action:none` – rysik nigdy nie przewija strony (wcześniej po pierwszym użyciu rysika pole przechodziło na `pan-y` i pionowe kreski zamieniały się w przewijanie).
+- Palec na polu: przy rysiku przewija stronę skryptem (z wybiegiem); bez rysika pisze, a stronę przewija się dwoma palcami. Podpowiedź pod polem.
+- Dłoń: dopóki rysik pisze (i 0,7 s po) dotyk poza polem nie przewija i nie klika.
+- Kreska rysika nie znika przy `pointercancel`; rysowany tylko nowy odcinek (szybciej przy długich dopiskach); płótno nie jest przeliczane przy chowaniu paska adresu; pole rośnie, gdy pisze się przy dolnej krawędzi.
+- Testy: `brzuszek/tests/an_pen_test.js <site> 820 1180` (rysik/palec/dwa palce/dłoń, przez CDP) i `an_desk.js <site>` (mysz + tekst).
