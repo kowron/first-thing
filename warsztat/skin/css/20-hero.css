@@ -1,0 +1,62 @@
+
+/* ---------- plakat: pas koloru działu z wyciętą falbanką, na nim tytuł i żywe wycinanki (wstawia je dress()) ---------- */
+.lead{position:relative;padding:4px 0 46px}
+.v>.lead{animation:none}
+.lead>*{animation:rise .6s var(--ease) both}
+.lead>*:nth-child(3){animation-delay:.06s}.lead>*:nth-child(4){animation-delay:.12s}.lead>*:nth-child(n+5){animation-delay:.18s}
+.still .lead>*,.lead>.wyc{animation:none}
+.wyc{--sc:28px;position:absolute;z-index:-1;top:-300px;bottom:0;left:calc(50% - 50vw);width:100vw;overflow:hidden;pointer-events:none;background:var(--band) var(--grain);
+  -webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - var(--sc)/2 + .6px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--sc)/2 - .7px),transparent calc(var(--sc)/2)) 0 100%/var(--sc) calc(var(--sc)/2) repeat-x;
+  mask:linear-gradient(#000,#000) 0 0/100% calc(100% - var(--sc)/2 + .6px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--sc)/2 - .7px),transparent calc(var(--sc)/2)) 0 100%/var(--sc) calc(var(--sc)/2) repeat-x}
+.wyb{position:absolute;top:0;right:0}
+.wyp{position:absolute;overflow:visible;fill:var(--c);rotate:var(--r);translate:calc(var(--mx,0px) * var(--d,0)) calc(var(--my,0px) * var(--d,0) + var(--sy,0px) * (.3 - .26 * var(--d,0)));filter:var(--cut);animation:wy-sway var(--t) ease-in-out calc(var(--ph,0s) - var(--i)*1.7s) infinite alternate}
+.wyc:not(.still) .wyp{animation:wy-sway var(--t) ease-in-out calc(var(--ph,0s) - var(--i)*1.7s) infinite alternate,wy-grow .95s var(--spring) calc(var(--i)*70ms + 60ms) backwards}
+.wyp .st{fill:none;stroke:var(--c);stroke-linecap:round;stroke-linejoin:round}
+.wyp.q1{--c:var(--w1)}.wyp.q2{--c:var(--w2)}.wyp.q3{--c:var(--w3)}.wyp.q4{--c:var(--w4)}.wyp.q5{--c:var(--w5)}.wyp.q6{--c:#fffdf3}
+.wyp .eye{fill:var(--w1)}.wyp .dot{fill:var(--w5)}.wyp .stem{stroke:var(--w1)}.wyp .p2{fill:color-mix(in srgb,var(--c) 78%,#fff)}
+.wyp.k-bucket .eye{fill:color-mix(in srgb,var(--w1) 70%,#000)}.wyp.k-bucket .p2{fill:var(--w3)}
+.wyp.k-disk{filter:none;animation:wy-sun 9s ease-in-out infinite alternate}
+.wyc:not(.still) .wyp.k-disk{animation:wy-sun 9s ease-in-out infinite alternate,wy-grow 1.1s var(--spring) backwards}
+.wyp .bolus{stroke:var(--w5);stroke-dasharray:5 95;animation:wy-bolus 9s linear infinite}
+/* podstrony: te same wycinanki, ale ton w ton z pasem (ciszej, tekst może na nie wchodzić) */
+.wyc.cmp .wyp{filter:none}
+.wyc.cmp .wyp.q1,.wyc.cmp .wyp.q2{--c:color-mix(in srgb,var(--band) 76%,var(--w2))}
+.wyc.cmp .wyp.q3{--c:color-mix(in srgb,var(--band) 62%,var(--w3))}
+.wyc.cmp .wyp.q4{--c:color-mix(in srgb,var(--band) 45%,#fff)}
+.wyc.cmp .wyp.q5{--c:color-mix(in srgb,var(--band) 50%,var(--w5))}
+.wyc.cmp .wyp.q6{--c:color-mix(in srgb,var(--band) 35%,#fff)}
+.wyc.cmp .wyp .eye,.wyc.cmp .wyp.k-bucket .eye{fill:color-mix(in srgb,var(--band) 70%,var(--w2))}
+.wyc.cmp .wyp .dot{fill:color-mix(in srgb,var(--band) 50%,var(--w5))}
+.wyc.cmp .wyp .stem{stroke:color-mix(in srgb,var(--band) 76%,var(--w2))}
+.wyc.cmp .wyp .bolus{stroke:color-mix(in srgb,var(--band) 40%,#fff)}
+@keyframes wy-sway{from{rotate:calc(var(--r) - var(--a))}to{rotate:calc(var(--r) + var(--a))}}
+@keyframes wy-grow{from{scale:0}to{scale:1}}
+@keyframes wy-sun{from{scale:1}to{scale:1.05}}
+@keyframes wy-bolus{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+
+.eyebrow{display:inline-flex;align-items:flex-start;gap:7px;font:800 11.5px/1.2 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--w2)}
+.eyebrow svg{flex:none;margin-top:.4px;color:var(--w2)}
+.lead h1{margin-top:12px;font-size:clamp(50px,15.5vw,76px);line-height:.88;font-stretch:80%;letter-spacing:-.022em;color:var(--ink)}
+.lead h1 em{display:block;margin-top:.26em;font:italic 480 .42em/1.1 var(--serif);font-stretch:normal;letter-spacing:-.012em;color:var(--w2);text-wrap:balance}
+.lead p{margin-top:16px;font-size:16px;line-height:1.5;color:var(--ink2);max-width:35em;text-wrap:pretty}
+.lead p b{color:var(--ink);font-weight:750}
+/* pełny plakat: miejsce na wycinanki nad tytułem (telefon) albo obok (szeroki ekran) */
+.lead.pst{padding-top:clamp(80px,24vw,132px)}
+.lead.pst h1 em{max-width:15em}
+@media (max-width:699.9px){.lead.pst .eyebrow{max-width:60vw}}
+.lead.pst-c{padding-bottom:40px}
+.goback{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:38px;margin:0 0 4px -6px;padding:6px 14px 6px 8px;border:0;border-radius:999px;background:none;font:750 14px/1 var(--sans);color:var(--w1);transition:background .2s,transform .2s var(--spring)}
+.goback:hover{background:color-mix(in srgb,var(--w1) 9%,transparent)}
+.goback:active{transform:translateX(-3px)}
+@media (min-width:700px){
+  .lead.pst{padding-top:56px}
+  .lead.pst>:not(.wyc){max-width:min(560px,52%)}
+  .lead.pst h1{font-size:clamp(76px,9.6vw,128px)}
+  .lead.pst h1 em{font-size:.34em;margin-top:.16em}
+  .lead p{font-size:16.5px}
+}
+@media (min-width:1040px){
+  .wyc{--sc:34px}
+  .lead{padding-bottom:58px}
+  .lead.pst{padding-top:44px;padding-bottom:70px}
+}

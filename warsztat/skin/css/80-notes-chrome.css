@@ -1,0 +1,62 @@
+
+/* ---------- NOTATKI: oprawa strony (plakat, spis treści, stopka). Same karty notatek są niżej, w arkuszu „jak dawniej”. ---------- */
+.ntl h1{font-size:clamp(46px,14vw,70px);overflow-wrap:break-word}
+.lead .ntsrc{display:flex;align-items:flex-start;gap:8px;margin-top:14px;max-width:none;font:650 13px/1.4 var(--sans);color:var(--ink2)}
+.lead .ntsrc svg{flex:none;margin-top:1px;color:var(--w2)}
+.ntfoot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.ntfoot .btn{min-height:44px}
+.ntchs{display:flex;flex-direction:column}
+/* odstęp między kartami notatek jak dawniej */
+.duo>.rest:has(>.nts){gap:22px}
+/* spis treści: na telefonie przyklejona pigułka z rozwijaną listą, na szerokim ekranie otwarta lista w bocznej kolumnie */
+.nttoc{position:relative}
+.ntt-bar{display:flex;align-items:center;gap:8px}
+.ntt-tg{flex:1;min-width:0;display:flex;align-items:center;gap:9px;min-height:46px;padding:0 10px 0 16px;border:0;border-radius:999px;background:var(--paper);box-shadow:var(--sh1),inset 0 0 0 1px color-mix(in srgb,var(--w1) 7%,transparent);text-align:left;color:var(--ink)}
+.ntt-tg>svg{flex:none;color:var(--w2)}
+.ntt-tg>svg:last-child{width:26px;height:26px;padding:6px;border-radius:50%;background:var(--lime);color:var(--lime-ink);transition:transform .35s var(--spring)}
+.ntt-tg[aria-expanded="true"]>svg:last-child{transform:rotate(180deg)}
+.ntt-tg b{flex:none;font:800 11px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--w2)}
+.ntt-tg span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 14.5px/1.3 var(--sans);color:var(--ink)}
+.ntt-up{flex:none;width:46px;height:46px;border:0;border-radius:var(--blob);display:grid;place-items:center;background:var(--w1);color:var(--w5);box-shadow:var(--sh1);transition:transform .3s var(--spring)}
+.ntt-up svg{transform:rotate(90deg)}
+.ntt-up:active{transform:translateY(-3px) scale(.94)}
+.ntt-n{font:650 12.5px/1.3 var(--sans);color:var(--ink2)}.ntt-n b{color:var(--good);font-weight:800}
+.ntt-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.ntt-list button{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:11px;align-items:center;width:100%;min-height:46px;padding:8px 14px 8px 12px;border:0;border-radius:var(--leaf);background:none;text-align:left;font:650 15px/1.3 var(--sans);color:var(--ink);transition:background .2s,transform .3s var(--spring)}
+.ntt-list li:nth-child(even) button{border-radius:var(--leaf2)}
+.ntt-list .d{width:12px;height:12px;border-radius:0 70% 0 70%;background:var(--line2)}
+.ntt-list button.dn .d{background:var(--good)}
+.ntt-list button.pt .d{background:linear-gradient(90deg,var(--good) 50%,transparent 50%);box-shadow:inset 0 0 0 1.5px var(--good)}
+.ntt-list button.dn .t{color:var(--ink2)}
+.ntt-list small{font:700 12px/1 var(--sans);color:var(--ink3);white-space:nowrap}
+.ntt-list button[aria-current="true"]{background:var(--lime-pale);color:var(--w1);font-weight:800}
+.ntt-list button[aria-current="true"] small{color:var(--w1)}
+.ntt-ch{display:flex;align-items:center;gap:6px;width:100%;min-height:40px;margin:0 0 4px;padding:6px 12px;border:0;border-radius:999px;background:none;font:750 13.5px/1.2 var(--sans);color:var(--w1);text-align:left}
+.ntt-ch svg{flex:none}.ntt-ch small{margin-left:auto;font:700 12px/1 var(--sans);color:var(--ink3)}
+@media (hover:hover){.ntt-ch:hover{background:var(--lime-pale)}.ntt-list button:hover{background:color-mix(in srgb,var(--w1) 6%,transparent)}.ntt-list button[aria-current="true"]:hover{background:var(--lime-pale)}.ntt-up:hover{transform:translateY(-2px)}}
+@media (max-width:1039.9px){
+  .side.ntside{position:sticky;top:var(--top);z-index:6;margin:-10px -8px -8px;padding:8px}
+  /* tło pod przyklejonym spisem pojawia się dopiero po przewinięciu (u góry strony pigułka leży wprost na tle) */
+  .side.ntside:before,.side.ntside:after{content:"";position:absolute;left:0;right:0;pointer-events:none;opacity:0;transition:opacity .3s var(--ease)}
+  .side.ntside:before{top:0;bottom:0;z-index:-1;background:var(--page) var(--grain)}
+  .side.ntside:after{top:100%;height:12px;background:linear-gradient(var(--page),color-mix(in srgb,var(--page) 0%,transparent))}
+  html.scrolled .side.ntside:before,html.scrolled .side.ntside:after,html.noband .side.ntside:before,html.noband .side.ntside:after{opacity:1}
+  .ntt-pan{display:none;position:absolute;z-index:2;left:0;right:0;top:calc(100% + 8px);max-height:calc(100vh - var(--top) - 96px);max-height:calc(100dvh - var(--top) - 96px);overflow:auto;overscroll-behavior:contain;padding:10px;border-radius:var(--leaf);background:var(--paper);box-shadow:var(--sh2),0 0 0 1px color-mix(in srgb,var(--w1) 8%,transparent);animation:rise .25s var(--ease) both}
+  .nttoc.open .ntt-pan{display:block}
+  .ntt-n{padding:6px 12px 8px}
+}
+@media (max-width:675.9px){.side.ntside{margin:-10px calc(-1 * var(--gutr)) -8px calc(-1 * var(--gut));padding:8px var(--gutr) 8px var(--gut)}}
+/* wąski telefon: napis „Spis treści” ustępuje miejsca tytułowi bieżącego podrozdziału (zostaje dla czytników ekranu) */
+@media (max-width:379.9px){.ntt-tg b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+@media (min-width:1040px){
+  .ntt-bar{padding:0 2px 8px 12px}
+  .ntt-tg{min-height:36px;padding:0;background:none;box-shadow:none;pointer-events:none}
+  .ntt-tg>svg,.ntt-tg span{display:none}
+  .ntt-tg b{font:800 30px/1 var(--disp);font-stretch:80%;letter-spacing:-.012em;text-transform:none;color:var(--ink)}
+  .ntt-up{width:auto;height:34px;padding:0 14px 0 9px;border-radius:999px;display:inline-flex;align-items:center;gap:5px;font:750 12.5px/1 var(--sans);color:#fff;box-shadow:none}
+  .ntt-up:after{content:"Do góry"}
+  .ntt-up svg{width:14px;height:14px;color:var(--w5)}
+  .ntt-n{padding:0 12px 12px}
+  .ntt-list button{min-height:40px;padding:6px 14px 6px 12px;font-size:14.5px}
+  .lead.pst.ntl h1{font-size:clamp(70px,7.6vw,108px)}
+}

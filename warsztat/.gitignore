@@ -1,0 +1,4 @@
+# pliki generowane – odtwarza je: node tools/split.js && node tools/patch.js && node tools/build.js
+build/
+shots/
+node_modules/

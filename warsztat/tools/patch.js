@@ -1,4 +1,4 @@
-// Apply the documented template patches to the original app.js -> build/new/app.js
+// Apply the documented template patches (tools/patches.js) to the original app.js -> build/app.js
 const fs = require('fs');
 const patches = require('./patches.js');
 let js = fs.readFileSync('build/orig/app.js', 'utf8');
@@ -10,5 +10,5 @@ for (const p of patches) {
   js = js.split(p.find).join(p.replace);
 }
 if (!ok) process.exit(1);
-fs.writeFileSync('build/new/app.js', js);
+fs.writeFileSync('build/app.js', js);
 console.log('patched', patches.length, 'places');
