@@ -13,7 +13,288 @@
 @vol ustna, przewod, watroba, otrzewna, naczynia-pok | Anatomia człowieka, t. III – układ trawienny (skan z Dropboxa, wyd. 1955)
 @vol nerka, meskie, zenskie, miednica | Anatomia człowieka, t. IV – układ moczowo-płciowy (skan z Dropboxa, wyd. 1958)
 
-# ===================== UKŁAD POKARMOWY =====================
+# --- pok-01-ogolnie.md
+=== droga-pokarmowa-po-lacinie
+t: Cała droga pokarmowa po łacinie
+cat: przewod
+pri: 0
+grp: W bazie: 1×
+read: 20–21 | Podział układu trawiennego
+## Jelito głowowe | s. 20
+1. **Jama ustna** (*cavum oris*)
+   - przedsionek jamy ustnej (*vestibulum oris*)
+   - jama ustna właściwa (*cavum oris proprium*)
+2. **Gardło** (*pharynx*)
+   - część ustna gardła (*pars oralis pharyngis*)
+   - część krtaniowa gardła (*pars laryngea pharyngis*)
+## Jelito przednie | s. 20
+1. **Przełyk** (*oesophagus*)
+2. **Żołądek** (*ventriculus*) – od wpustu (*cardia*) do odźwiernika (*pylorus*)
+## Jelito środkowe – jelito cienkie | s. 20
+1. **Jelito cienkie** (*intestinum tenue*)
+   - dwunastnica (*duodenum*)
+   - jelito czcze (*intestinum jejunum*)
+   - jelito kręte (*intestinum ileum*)
+## Jelito tylne – jelito grube | s. 20
+1. **Jelito grube** (*intestinum crassum*)
+   - jelito ślepe (*intestinum caecum*)
+   - okrężnica (*colon*): wstępująca (*colon ascendens*), poprzeczna (*colon transversum*), zstępująca (*colon descendens*), esowata (*colon sigmoideum*)
+   - odbytnica (*rectum*)
+2. **Odbyt** (*anus*)
+
+# --- pok-02-jama-ustna.md
+=== przedsionek-jamy-ustnej
+t: Ograniczenia przedsionka jamy ustnej
+cat: ustna
+pri: 0
+grp: W bazie: 1×
+read: 31–33 | Przedsionek jamy ustnej
+## Co to jest | s. 32
+1. **Przedsionek jamy ustnej** (*vestibulum oris*) – zewnętrzna część jamy ustnej: podkowiasta, pionowo ustawiona szczelina
+## Ograniczenia | s. 31–33
+1. **Od zewnątrz** – wargi (z przodu) i policzki (z boków), wysłane błoną śluzową
+2. **Od wewnątrz** – wyrostki zębodołowe szczęk i część zębodołowa żuchwy z zębami oraz dziąsła; oddzielają przedsionek od jamy ustnej właściwej (*cavum oris proprium*)
+3. **U góry i u dołu** – sklepienie przedsionka górne i dolne (*fornix vestibuli superior et inferior*): rynienkowate zagięcie, którym błona śluzowa warg i policzków przechodzi w błonę śluzową dziąseł
+   - w płaszczyźnie pośrodkowej wędzidełko wargi górnej i dolnej (*frenulum labii superioris et inferioris*) niecałkowicie dzieli każde sklepienie na połowę prawą i lewą
+4. **Z przodu otwiera się** – szparą ust (*rima oris*)
+## Połączenie z jamą ustną właściwą | s. 32
+1. **Przy zwartych szczękach** – obie części prawie całkowicie oddzielone; łączy je z każdej strony przestrzeń zazębowa (*spatium retrodentale*), między ostatnim dolnym zębem trzonowym a gałęzią żuchwy
+2. **Przy otwartych szczękach** – przedsionek i jama ustna właściwa zlewają się w jedną całość
+## Co uchodzi do przedsionka | s. 33, 37
+1. Przewód ślinianki przyusznej – na brodawce ślinowej górnej (*papilla salivaris superior*), na wysokości drugiego górnego zęba trzonowego
+2. Drobne gruczoły ślinowe (wargowe, policzkowe, trzonowe)
+
+=== ciesn-gardzieli
+t: Cieśń gardzieli – co to jest, ograniczenia
+cat: ustna
+pri: 1
+grp: W bazie: 2×
+read: 30–31 | Cieśń gardła i łuki podniebienne
+## Co to jest | s. 30
+1. **Cieśń gardzieli** (*isthmus faucium*; w skanie Bochenka: cieśń gardła) – tylny otwór jamy ustnej, którym łączy się ona z gardłem
+## Ograniczenia | s. 30–31
+1. **Z góry** – tylny brzeg podniebienia miękkiego
+2. **Z boków** – dwa łukowate fałdy błony śluzowej po każdej stronie
+   - przedni: łuk językowo-podniebienny (*arcus glossopalatinus*) – zaczyna się na podniebieniu, kończy w języku
+   - tylny: łuk gardłowo-podniebienny (*arcus pharyngopalatinus*) – zaczyna się na podniebieniu, kończy w ścianie gardła
+3. **Z dołu** – nasada języka
+
+# --- pok-03-zeby.md
+=== wzor-uzebienia
+t: Wzór uzębienia stałego
+cat: ustna
+pri: 0
+grp: W bazie: 1×
+read: 38–41 | Zęby: rodzaje, wzór uzębienia
+## Wzór | s. 40–41
+1. **Połowa szczęki albo żuchwy** – 2 siekacze, 1 kieł, 2 zęby przedtrzonowe, 3 zęby trzonowe; krótko: 2, 1, 2, 3
+2. **Razem** – 8 zębów w każdej połowie, 16 w szczęce i 16 w żuchwie, czyli 32 zęby stałe
+3. **Zapis literowy** – rodzaj zęba oznacza się pierwszą literą nazwy łacińskiej, zęby stałe dużymi literami: I2 C1 P2 M3
+4. **Numeracja praktyczna** – zęby połowy szeregu liczy się od 1 do 8, od siekacza przyśrodkowego do trzeciego zęba trzonowego
+## Rodzaje zębów stałych – 4 | s. 40
+1. **Zęby sieczne, siekacze** (*dentes incisivi*)
+2. **Kły** (*dentes canini*)
+3. **Zęby przedtrzonowe** (*dentes praemolares*)
+4. **Zęby trzonowe** (*dentes molares*)
+## Dla porównania: uzębienie mleczne | s. 39–41
+1. **Wzór** – 2 siekacze, 1 kieł, 2 zęby trzonowe w każdej połowie (2, 1, 2); razem 20 zębów
+2. **Różnica** – nie ma zębów przedtrzonowych; w zapisie małe litery
+3. **Kiedy** – zęby mleczne (*dentes lactei s. decidui*) wyrastają od końca 6. do 30. miesiąca życia; zęby stałe (*dentes permanentes*) od 6. roku życia
+
+# --- pok-04-slinianki.md
+=== slinianki
+t: Ślinianki – dokładne omówienie, unaczynienie
+cat: ustna
+pri: 0
+grp: W bazie: 1×
+read: 84–88 | Ślinianka przyuszna
+read: 88–91 | Ślinianka podszczękowa (podżuchwowa)
+read: 92–93 | Ślinianka podjęzykowa
+## Podział gruczołów ślinowych | s. 84
+1. **Duże ślinianki – 3 pary:** przyuszna, podszczękowa (podżuchwowa), podjęzykowa
+2. **Małe gruczoły ślinowe** – w przedsionku: wargowe, policzkowe, trzonowe; w jamie ustnej właściwej: językowe (przednie, tylne, boczne) i podniebienne
+3. **Wydzielina** – czysto surowicza: przyusznica; mieszana: podszczękowa (głównie surowicza) i podjęzykowa (głównie śluzowa)
+## Ślinianka przyuszna | s. 84–88
+1. **Ślinianka przyuszna, przyusznica** (*glandula parotis*) – największa, 20–30 g; miękka, prawidłowo niewyczuwalna
+2. **Położenie** – przed uchem i przednim brzegiem mięśnia mostkowo-obojczykowo-sutkowego
+   - część powierzchowna: na gałęzi żuchwy i tylnym odcinku żwacza; ku górze prawie do łuku jarzmowego, ku dołowi do kąta żuchwy (*processus cervicalis*)
+   - część głęboka (*processus retromandibularis*): w dole zażuchwowym (*fossa retromandibularis*)
+3. **Torebka** – dość mocna powięź; przechodzi na mięsień żwacz; przegrody dzielą gruczoł na zraziki
+4. **Zawartość komory przyusznicy** – tętnica szyjna zewnętrzna (najgłębiej), żyła twarzowa tylna, nerw twarzowy ze splotem przyuszniczym (najbardziej powierzchownie), węzły chłonne
+5. **Przewód ślinianki przyusznej** (*ductus parotideus*) – 3–5 cm; wychodzi na przednim brzegu gruczołu, biegnie po żwaczu ok. 1 cm poniżej łuku jarzmowego, zagina się wokół poduszeczki tłuszczowej policzka i przebija mięsień policzkowy
+   - ujście: brodawka ślinowa górna (*papilla salivaris superior*) w przedsionku jamy ustnej, na wysokości 2. górnego zęba trzonowego
+6. **Unaczynienie** – tętnice: gałązki tętnicy szyjnej zewnętrznej i tętnicy skroniowej powierzchownej; żyły: do żyły twarzowej tylnej; chłonka: do węzłów szyjnych głębokich górnych i powierzchownych
+## Ślinianka podszczękowa (podżuchwowa) | s. 88–91
+1. **Ślinianka podszczękowa** (*glandula submaxillaris s. submandibularis*) – 10–15 g; twardsza od przyusznicy, wyczuwalna przez skórę i od strony jamy ustnej
+2. **Położenie** – tylna część trójkąta podżuchwowego (*trigonum submandibulare*), pod mięśniem żuchwowo-gnykowym; przylega do trzonu żuchwy (dołek podszczękowy, *fovea submaxillaris*)
+   - wyrostek górny okrąża tylny brzeg mięśnia żuchwowo-gnykowego i wchodzi do okolicy podjęzykowej
+3. **Przewód ślinianki podszczękowej** (*ductus submaxillaris*) – 5–6 cm; zagina się wokół tylnego brzegu mięśnia żuchwowo-gnykowego, biegnie nad nim ku przodowi, po przyśrodkowej stronie ślinianki podjęzykowej
+   - ujście: brodawka (mięsko) podjęzykowa (*papilla s. caruncula sublingualis*), za przyśrodkowym dolnym siekaczem; zwykle wspólnie z przewodem podjęzykowym większym
+4. **Unaczynienie** – tętnice: gałązki tętnicy twarzowej (w t. III: szczękowej zewnętrznej) i tętnicy językowej; żyły: głównie do żyły językowej; chłonka: węzły podżuchwowe (*nodi lymphatici submandibulares*) na torebce, dalej szyjne głębokie górne
+## Ślinianka podjęzykowa | s. 92–93
+1. **Ślinianka podjęzykowa** (*glandula sublingualis*) – najmniejsza, 3–5 g; na dnie jamy ustnej, na mięśniu żuchwowo-gnykowym, pod błoną śluzową; bez torebki
+2. **Fałd podjęzykowy** (*plica sublingualis*) – wywołany przez górny brzeg gruczołu
+3. **Części** – ślinianka podjęzykowa większa (*glandula sublingualis major*) i 5–20 ślinianek podjęzykowych mniejszych (*glandulae sublinguales minores*)
+4. **Przewody** – przewód podjęzykowy większy (*ductus sublingualis major*) uchodzi na brodawce podjęzykowej; przewody podjęzykowe mniejsze (*ductus sublinguales minores*) wzdłuż fałdu podjęzykowego
+5. **Unaczynienie** – tętnice: z tętnicy podjęzykowej (od tętnicy językowej); żyły: do żyły językowej; chłonka: do węzłów podżuchwowych, dalej szyjnych głębokich górnych
+
+# --- pok-05-jezyk.md
+=== miesnie-jezyka
+t: Mięśnie języka
+cat: ustna
+pri: 3
+grp: W bazie: 5×
+read: 111–117 | Mięśnie języka
+## Podział – drzewko | s. 111–117 {drzewko}
+- Mięśnie języka
+   - **Zewnętrzne** – zaczynają się na szkielecie; zmieniają położenie języka
+      - m. bródkowo-językowy (*m. genioglossus*) – wysuwa język, przyciska go do dna jamy ustnej
+      - m. gnykowo-językowy (*m. hyoglossus*) – pociąga grzbiet języka ku dołowi i cofa język
+      - m. rylcowo-językowy (*m. styloglossus*) – pociąga język ku tyłowi i ku górze
+   - **Wewnętrzne** – zaczynają się i kończą w języku; zmieniają jego kształt
+      - m. podłużny górny (*m. longitudinalis superior*) – skraca język
+      - m. podłużny dolny (*m. longitudinalis inferior*) – skraca język
+      - m. poprzeczny języka (*m. transversus linguae*) – zwęża i pogrubia język, zaostrza wierzchołek
+      - m. pionowy języka (*m. verticalis linguae*) – spłaszcza i poszerza język
+## Zasada podziału | s. 111
+1. **Mięśnie zewnętrzne** – zaczynają się na żuchwie, kości gnykowej i wyrostku rylcowatym; zmieniają położenie całego języka (wysuwanie, cofanie)
+2. **Mięśnie wewnętrzne** – zaczynają się i kończą w samym języku: na rozcięgnie języka, przegrodzie języka albo błonie śluzowej; zmieniają kształt języka (zgrubienie, spłaszczenie)
+3. **Rozcięgno języka** (*aponeurosis linguae*) – mocna warstwa łącznotkankowa pod błoną śluzową grzbietu i końca języka; przyczepia się do niej znaczna część mięśniówki
+4. **Przegroda języka** (*septum linguae*) – niecałkowita blaszka łącznotkankowa w płaszczyźnie pośrodkowej; dzieli mięśniówkę trzonu na połowę prawą i lewą
+## Mięśnie zewnętrzne – 3 | s. 112–115
+1. **Mięsień bródkowo-językowy** (*m. genioglossus*) – gruby, czworokątny, ustawiony pionowo tuż przy płaszczyźnie pośrodkowej
+   - początek: górny guzek kolca bródkowego żuchwy
+   - koniec: włókna dolne do trzonu kości gnykowej i do nagłośni; pozostałe wachlarzowato do grzbietu języka na całej jego długości
+   - czynność: włókna tylne (do nasady) wysuwają język do przodu; pozostałe odciągają język od podniebienia i przyciskają do dna jamy ustnej; włókna do kości gnykowej i nagłośni pociągają je do przodu
+   - napięcie obu mięśni utrzymuje język w prawidłowym położeniu; gdy zanika (głęboka narkoza), język opada ku tyłowi
+2. **Mięsień gnykowo-językowy** (*m. hyoglossus*) – płaski, cienki, czworokątny
+   - początek: górny brzeg trzonu i rogów większych kości gnykowej
+   - koniec: boczne części rozcięgna języka, od nasady do wierzchołka
+   - czynność: pociąga grzbiet języka ku dołowi (razem z bródkowo-językowym); włókna przednie cofają wysunięty język (przeciwnie do bródkowo-językowego)
+3. **Mięsień rylcowo-językowy** (*m. styloglossus*) – długi, wąski
+   - początek: wyrostek rylcowaty i więzadło rylcowo-gnykowe lub rylcowo-żuchwowe
+   - koniec: pęczek boczny wzdłuż brzegu języka do wierzchołka; pęczek przyśrodkowy przebija m. gnykowo-językowy i kończy się w trzonie
+   - czynność: oba mięśnie pociągają język ku tyłowi i ku górze; pracują we wstępnym akcie łykania
+## Mięśnie wewnętrzne – 4 | s. 115–117
+1. **Mięsień podłużny górny** (*m. longitudinalis superior*) – nieparzysty; pokrywa całą powierzchnię górną języka od wierzchołka do nasady; zaczyna się i kończy na rozcięgnie
+   - czynność: skraca język
+2. **Mięsień podłużny dolny** (*m. longitudinalis inferior*) – jedyny parzysty mięsień wewnętrzny; podłużne pasmo w głębi języka, między m. bródkowo-językowym a rylcowo-językowym (z przodu) i gnykowo-językowym (z tyłu)
+   - czynność: skraca język
+3. **Mięsień poprzeczny języka** (*m. transversus linguae*) – nieparzysty; główna masa umięśnienia wewnętrznego; włókna od przegrody języka do grzbietu, brzegów i powierzchni dolnej
+   - czynność: zaostrza wierzchołek, pogrubia i zwęża język
+4. **Mięsień pionowy języka** (*m. verticalis linguae*) – najsilniejszy na wierzchołku i brzegach; włókna z grzbietu na powierzchnię dolną
+   - czynność: spłaszcza język, poszerza i nieco wydłuża
+## Współdziałanie | s. 116–117
+1. Zwykle dwa mięśnie wewnętrzne współdziałają, a trzeci jest ich antagonistą
+2. **Skracanie** – oba mięśnie podłużne
+3. **Wydłużanie** – m. pionowy razem z poprzecznym
+4. **Porażenie jednostronne** – wysunięty wierzchołek języka zbacza w stronę porażoną
+
+=== jezyk-budowa
+t: Język – budowa i unaczynienie
+cat: ustna
+pri: 1
+grp: W bazie: 2×
+read: 101–110 | Budowa ogólna i błona śluzowa języka
+read: 111–117 | Mięśnie języka
+read: 117–118 | Naczynia języka
+## Części | s. 102–103
+1. **Język** (*lingua*) – gruby fałd mięśniowy pokryty błoną śluzową
+2. **Trzon** (*corpus linguae*) – ok. 2/3 długości; ku przodowi przechodzi w wierzchołek, czyli koniec języka (*apex linguae*)
+3. **Nasada języka** (*basis linguae*) – ok. 1/3 długości; przytwierdzona do dna jamy ustnej, zwrócona do gardła, ustawiona pionowo
+4. **Grzbiet języka** (*dorsum linguae*) – powierzchnia górna trzonu; powierzchnia dolna jest krótsza; łączą je brzegi boczne (*margines laterales linguae*)
+5. **Bruzda graniczna** (*sulcus terminalis*) – w kształcie litery V, szczytem ku tyłowi; granica trzonu i nasady
+   - w jej szczycie otwór ślepy (*foramen caecum linguae*)
+6. **Bruzda pośrodkowa języka** (*sulcus medianus linguae*) – dzieli grzbiet na dwie symetryczne połowy
+## Błona śluzowa | s. 104–110
+1. **Grzbiet** – szorstki, białawy; błona śluzowa mocna, ściśle złączona z podłożem przez rozcięgno języka (*aponeurosis linguae*); pokryta brodawkami
+2. **Brodawki językowe** (*papillae linguales*) – 4 rodzaje
+   - nitkowate (*papillae filiformes*) – najliczniejsze i najmniejsze; jedyne bez funkcji smakowej
+   - grzybowate (*papillae fungiformes*) – pojedyncze, czerwonawe; głównie na końcu i brzegach
+   - okolone (*papillae vallatae*) – 7–12, największe; w jednym szeregu przed bruzdą graniczną; główny narząd smaku
+   - liściaste (*papillae foliatae*) – na brzegach w tylnej części trzonu
+3. **Nasada** – bez brodawek, guzkowata; mieszki językowe (*folliculi linguales*) tworzą migdałek językowy (*tonsilla lingualis*)
+4. **Połączenie z nagłośnią** – fałdy językowo-nagłośniowe, pośrodkowy i boczne (*plicae glossoepiglotticae mediana et laterales*); między nimi dołek nagłośniowy (*vallecula epiglottica*)
+5. **Powierzchnia dolna** – błona śluzowa cienka i delikatna; wędzidełko języka (*frenulum linguae*) w linii pośrodkowej, bocznie od niego fałd strzępiasty (*plica fimbriata*)
+6. **Gruczoły języka** (*glandulae linguales*) – gruczoł językowy przedni (*glandula lingualis anterior*) na dolnej powierzchni końca języka; gruczoły językowe tylne i boczne na nasadzie i tylnej części brzegów
+## Mięśnie | s. 111–117
+1. **Zewnętrzne – 3:** bródkowo-językowy (*m. genioglossus*), gnykowo-językowy (*m. hyoglossus*), rylcowo-językowy (*m. styloglossus*) – zmieniają położenie języka
+2. **Wewnętrzne – 4:** podłużny górny (*m. longitudinalis superior*), podłużny dolny (*m. longitudinalis inferior*), poprzeczny (*m. transversus linguae*), pionowy (*m. verticalis linguae*) – zmieniają kształt języka
+3. **Przegroda języka** (*septum linguae*) – dzieli mięśniówkę trzonu na połowę prawą i lewą
+## Unaczynienie | s. 117–118
+1. **Tętnica językowa** – gałąź tętnicy szyjnej zewnętrznej; główne źródło
+   - tętnica głęboka języka – gałąź końcowa; biegnie podłużnie, oddaje gałązki do mięśni i błony śluzowej trzonu
+   - gałęzie grzbietowe języka – do nasady
+   - tętnica podjęzykowa – zespala się z tętnicą strony przeciwnej i z tętnicą podbródkową
+2. **Zespolenie stron** – prawa i lewa tętnica głęboka języka łączą się tylko małym zespoleniem w obrębie wędzidełka
+   - po podwiązaniu jednej tętnicy językowej można bezkrwawo operować po tej stronie; martwica nie występuje dzięki zespoleniom tętnicy podjęzykowej
+3. **Dodatkowo** – drobne gałązki tętnicy twarzowej (w t. III: szczękowej zewnętrznej) i gardłowej wstępującej
+4. **Żyły** – odpowiadają tętnicom; żyła językowa uchodzi do żyły szyjnej wewnętrznej albo do żyły twarzowej
+5. **Chłonka** – naczynia obu połów trzonu łączą się ze sobą; układ nasady jest prawie oddzielony od układu trzonu
+   - ku przodowi do węzłów podżuchwowych i podbródkowych, ku tyłowi do głębokich węzłów szyi
+
+# --- pok-07-zoladek.md
+=== unaczynienie-zoladka
+t: Unaczynienie żołądka (także: budowa żołądka)
+cat: przewod
+pri: 3
+grp: W bazie: 6×
+read: 242–244 | Naczynia żołądka
+read: 374–380, 538–539 | Pień trzewny, żyły żołądka – t. V
+read: 223–224, 231–237 | Budowa żołądka: części, otrzewna, ściana
+## Tętnice – dwa wieńce wzdłuż krzywizn | s. 242
+1. **Źródło** – wszystkie trzy gałęzie pnia trzewnego (*truncus coeliacus*; w t. III: tętnica trzewna): tętnica żołądkowa lewa, wątrobowa wspólna i śledzionowa
+2. **Wieniec krzywizny mniejszej** – tętnica żołądkowa lewa zespala się z prawą; biegną tuż przy krzywiźnie albo do niej przylegają
+   - tętnica żołądkowa lewa (*a. gastrica sinistra*) – z pnia trzewnego
+   - tętnica żołądkowa prawa (*a. gastrica dextra*) – z tętnicy wątrobowej właściwej
+3. **Wieniec krzywizny większej** – tętnica żołądkowo-sieciowa lewa zespala się z prawą; biegną 1–2 cm od krzywizny, między blaszkami przedniej ściany sieci większej
+   - tętnica żołądkowo-sieciowa prawa (*a. gastroepiploica dextra*) – z tętnicy żołądkowo-dwunastniczej (gałęzi tętnicy wątrobowej)
+   - tętnica żołądkowo-sieciowa lewa (*a. gastroepiploica sinistra*) – z tętnicy śledzionowej; dochodzi do żołądka w więzadle żołądkowo-śledzionowym
+4. **Dno żołądka** – tętnice żołądkowe krótkie (*aa. gastricae breves*); z końcowego odcinka tętnicy śledzionowej, w więzadle przeponowo-żołądkowym, powyżej tętnicy żołądkowo-sieciowej lewej
+5. **W ścianie – 2 sieci tętnicze** – gałązki leżą najpierw w tkance podsurowiczej, przebijają warstwę podłużną mięśniówki i tworzą sieć między nią a warstwą okrężną; druga, drobniejsza sieć leży w tkance podśluzowej
+   - stąd gałązki do błony śluzowej; sploty włosowate oplatają gruczoły aż do nabłonka
+## Żyły – wszystkie do żyły wrotnej | s. 242
+1. **Przebieg** – większe żyły biegną razem z tętnicami
+2. **Do żyły śledzionowej** – żyła żołądkowo-sieciowa lewa i żyły żołądkowe krótkie
+3. **Do żyły krezkowej górnej** – żyła żołądkowo-sieciowa prawa
+4. **Bezpośrednio do żyły wrotnej** – dwie żyły krzywizny mniejszej
+   - żyła żołądkowa lewa (*v. gastrica sinistra*; dawniej: żyła wieńcowa żołądka, tak w t. III) – biegnie z tętnicą żołądkową lewą
+   - żyła żołądkowa prawa (*v. gastrica dextra*; dawniej: żyła odźwiernikowa) – biegnie z tętnicą żołądkową prawą
+5. **Zespolenie przy wpuście** – żyła żołądkowa lewa łączy się z żyłami przełyku, a te przez żyły nieparzyste uchodzą do żyły głównej górnej
+   - to połączenie żyły wrotnej z układem żyły głównej górnej: w chorobie krew omija wątrobę, żyły błony śluzowej przełyku poszerzają się żylakowato i łatwo krwawią
+## Naczynia chłonne – 3 obszary | s. 242–244
+1. **Krzywizna mniejsza z przylegającą połową obu ścian** – węzły żołądkowe górne (*lymphonodi gastrici superiores*) wzdłuż krzywizny mniejszej; dalej wzdłuż tętnicy żołądkowej lewej do węzłów trzewnych
+2. **Krzywizna większa (bez części górnej) i odźwiernik** – węzły żołądkowe dolne (*lymphonodi gastrici inferiores*) wzdłuż krzywizny większej i za odźwiernikiem; dalej wzdłuż tętnicy wątrobowej do węzłów trzewnych
+3. **Dno i część trzonu** – w więzadle żołądkowo-śledzionowym do węzłów trzustkowo-śledzionowych (*lymphonodi pancreaticolienales*) wzdłuż tętnicy śledzionowej; dalej do węzłów trzewnych
+4. **Węzły trzewne** (*nodi coeliaci*) – druga zapora; z nich chłonka płynie do przewodu piersiowego
+## Budowa – części | s. 223–224
+1. **Ściany – 2:** przednia (*paries anterior*) i tylna (*paries posterior*)
+2. **Krzywizny – 2:** większa (*curvatura ventriculi major*) – wypukła, znacznie dłuższa, zwrócona w lewo i do przodu; mniejsza (*curvatura ventriculi minor*) – wklęsła, zwrócona w prawo i ku tyłowi
+3. **Wpust** (*cardia*) – otwór początkowy, połączenie z przełykiem; u górnego końca krzywizny mniejszej, poniżej najwyższego punktu żołądka
+   - po lewej stronie wcięcie wpustowe (*incisura cardiaca*); od wewnątrz odpowiada mu fałd (*plica cardiaca*)
+4. **Dno albo sklepienie żołądka** (*fundus s. fornix ventriculi*) – ślepe wypuklenie na lewo od wcięcia wpustowego; najwyższa część, biegun górny
+5. **Część wpustowa** (*pars cardiaca*) – niewielka, przy wpuście
+6. **Trzon** (*corpus ventriculi*) – największa, środkowa część
+7. **Kolano żołądka** (*genu ventriculi*) – zagięcie trzonu w prawo i ku górze; naprzeciw na krzywiźnie mniejszej wcięcie kątowe (*incisura angularis*) – granica trzonu i części odźwiernikowej
+8. **Część odźwiernikowa** (*pars pylorica ventriculi*) – końcowa, wstępująca
+9. **Odźwiernik** (*pylorus*) – otwór końcowy, połączenie z dwunastnicą; zastawka odźwiernika (*valvula pylori*) i zwieracz odźwiernika (*m. sphincter pylori*) – zgrubienie warstwy okrężnej mięśniówki
+## Budowa – stosunek do otrzewnej | s. 231
+1. **Położenie** – wewnątrzotrzewnowe; bez otrzewnej tylko wąskie pasma wzdłuż obu krzywizn i małe pole między wpustem a dnem (zrośnięte z przeponą)
+2. **Więzadła – 4:**
+   - wątrobno-żołądkowe (*lig. hepatogastricum*) – krzywizna mniejsza – wątroba; część sieci mniejszej
+   - przeponowo-żołądkowe (*lig. phrenicogastricum*) – dno – przepona; naczynia żołądkowe krótkie
+   - żołądkowo-śledzionowe (*lig. gastrolienale*) – trzon – śledziona; naczynia żołądkowo-sieciowe lewe
+   - żołądkowo-okrężnicze (*lig. gastrocolicum*) – reszta krzywizny większej – okrężnica poprzeczna; górny odcinek sieci większej
+## Budowa – ściana | s. 231–237
+1. **Grubość** – ok. 2–3 mm; 3 błony, od wewnątrz: śluzowa, mięśniowa, surowicza
+2. **Błona śluzowa** – razem z tkanką podśluzową (*tela submucosa*) ok. połowy grubości ściany
+   - fałdy błony śluzowej (*plicae mucosae*) – 8–10, podłużne; wzdłuż krzywizny mniejszej ograniczają drogę żołądkową
+   - pólka żołądkowe (*areae gastricae*), fałdy kosmkowate (*plicae villosae*), dołeczki żołądkowe (*foveolae gastricae*) – na ich dnie uchodzą gruczoły
+3. **Błona mięśniowa** – warstwa podłużna (*stratum longitudinale*), okrężna (*stratum circulare*) i włókna skośne
+   - włókien skośnych nie ma w paśmie wzdłuż krzywizny mniejszej; pogłębiają wcięcie wpustowe
+   - wpust nie ma zwieracza; odźwiernik ma (zgrubienie warstwy okrężnej)
+4. **Błona surowicza** (*tunica serosa*) – otrzewna trzewna; ściśle zrośnięta z mięśniówką, luźniej wzdłuż krzywizn
+
 === unaczynienie-jelita-grubego
 t: Unaczynienie jelita grubego (okrężnicy; także: budowa okrężnicy)
 cat: przewod
@@ -23,6 +304,7 @@ read: 276–277, 286–287 | Naczynia jelita ślepego i okrężnicy
 read: 296 | Naczynia odbytnicy
 read: 380–390 | T. krezkowa górna i dolna, zespolenia – t. V
 read: 277–286 | Okrężnica – cechy, ściana, części
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice – drzewko (t. V) | s. 380–388 {drzewko}
 - Tętnice jelita grubego
    - **T. krezkowa górna** (*a. mesenterica superior*) – jelito ślepe, wyrostek, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej
@@ -66,55 +348,6 @@ read: 277–286 | Okrężnica – cechy, ściana, części
 2. **Błona mięśniowa** – warstwa podłużna głównie w taśmach, poza nimi skąpa; warstwa okrężna cieńsza niż w jelicie cienkim
 3. **Błona śluzowa** – bez kosmków, nabłonek jednowarstwowy wałeczkowaty z rąbkiem prążkowanym; liczne gruczoły Lieberkühna z obfitymi komórkami kubkowymi; grudki chłonne samotne
 
-=== unaczynienie-zoladka
-t: Unaczynienie żołądka (także: budowa żołądka)
-cat: przewod
-pri: 3
-grp: W bazie: 6×
-read: 223–231 | Żołądek – części, stosunek do otrzewnej
-read: 231–237, 244 | Budowa ściany (w skanie brak s. 232–233; błona mięśniowa wg streszczenia s. 244)
-read: 242–244 | Naczynia żołądka
-read: 374–379, 538–541 | Pień trzewny, żyły – t. V
-## Tętnice – dwa łuki wzdłuż krzywizn (t. V: s. 374–379) | s. 242
-1. **Źródło** – wszystkie trzy gałęzie pnia trzewnego (*truncus coeliacus*): t. żołądkowa lewa, t. wątrobna wspólna, t. śledzionowa
-2. **Łuk krzywizny mniejszej** – tętnice przylegają do krzywizny lub są tuż przy niej
-   - t. żołądkowa lewa (*a. gastrica sinistra*) – z pnia trzewnego; wstępuje w fałdzie żołądkowo-trzustkowym, przy wpuście zatacza łuk i zstępuje wzdłuż krzywizny mniejszej w sieci mniejszej; gałęzie przełykowe (*rami oesophagei*), wpustowe, żołądkowe
-   - t. żołądkowa prawa (*a. gastrica dextra*) – z t. wątrobnej właściwej; słabsza, biegnie w sieci mniejszej naprzeciw lewej i łączy się z nią
-3. **Łuk krzywizny większej** – tętnice 1–2 cm od krzywizny, między przednimi blaszkami sieci większej
-   - t. żołądkowo-sieciowa prawa (*a. gastroepiploica dextra*) – z t. żołądkowo-dwunastniczej (od t. wątrobnej wspólnej)
-   - t. żołądkowo-sieciowa lewa (*a. gastroepiploica sinistra*) – z t. śledzionowej; dochodzi w więzadle żołądkowo-śledzionowym
-   - obie oddają gałęzie do ścian żołądka i do sieci większej
-4. **Dno żołądka** – tt. żołądkowe krótkie (*aa. gastricae breves*) z t. śledzionowej, w więzadle przeponowo-żołądkowym
-5. **W ścianie** – sieć tętnicza między warstwą podłużną a okrężną i druga, drobniejsza, w tkance podśluzowej
-## Żyły (t. V: s. 538–540) | s. 242
-1. **Do ż. śledzionowej** – ż. żołądkowo-sieciowa lewa, żż. żołądkowe krótkie
-2. **Do ż. krezkowej górnej** – ż. żołądkowo-sieciowa prawa
-3. **Bezpośrednio do ż. wrotnej** – ż. wieńcowa żołądka (*v. coronaria ventriculi*; w t. V: ż. żołądkowa lewa) z t. żołądkową lewą oraz ż. odźwiernikowa (*v. pylorica*) z t. żołądkową prawą
-4. **Zespolenie przy wpuście** – ż. wieńcowa żołądka łączy się z żyłami przełyku (→ żż. nieparzyste → ż. główna górna)
-## Chłonka | s. 242–244
-1. **Krzywizna mniejsza** – węzły żołądkowe górne (*lymphonodi gastrici superiores*) → węzły trzewne
-2. **Krzywizna większa i odźwiernik** – węzły żołądkowe dolne (*lymphonodi gastrici inferiores*) → wzdłuż t. wątrobnej do węzłów trzewnych
-3. **Dno i część trzonu** – węzły trzustkowo-śledzionowe (*lymphonodi pancreaticolienales*) → węzły trzewne
-## Budowa – części | s. 223–224
-1. **Ściany** – przednia (*paries anterior*) i tylna (*paries posterior*)
-2. **Krzywizny** – większa (*curvatura ventriculi major*): wypukła, w lewo; mniejsza (*curvatura ventriculi minor*): wklęsła, w prawo
-3. **Wpust** (*cardia*) – połączenie z przełykiem; po lewej wcięcie wpustowe (*incisura cardiaca*), od wewnątrz fałd (*plica cardiaca*)
-4. **Dno, czyli sklepienie** (*fundus ventriculi*) – najwyższa część, na lewo od wcięcia wpustowego; bańka powietrzna
-5. **Część wpustowa** (*pars cardiaca*) i **trzon** (*corpus ventriculi*)
-6. **Kolano żołądka** (*genu ventriculi*) i **wcięcie kątowe** (*incisura angularis*) – granica trzonu i części odźwiernikowej
-7. **Część odźwiernikowa** (*pars pylorica ventriculi*) i **odźwiernik** (*pylorus*) z zastawką odźwiernika (*valvula pylori*) i zwieraczem odźwiernika (*m. sphincter pylori*)
-## Budowa – stosunek do otrzewnej | s. 231
-1. **Wewnątrzotrzewnowo** – bez otrzewnej tylko wąskie pasma wzdłuż krzywizn i pole między wpustem a dnem (zrośnięte z przeponą)
-2. **Więzadła** – wątrobno-żołądkowe (*ligamentum hepatogastricum*), przeponowo-żołądkowe (*ligamentum phrenicogastricum*), żołądkowo-śledzionowe (*ligamentum gastrolienale*), żołądkowo-okrężnicze (*ligamentum gastrocolicum*)
-## Budowa – ściana (2–3 mm) | s. 231–237, 244
-1. **Błona surowicza** (*tunica serosa*) – otrzewna trzewna, ściśle zrośnięta z mięśniową, luźniej wzdłuż krzywizn
-2. **Błona mięśniowa** – trzy warstwy (wg streszczenia): zewnętrzna podłużna (głównie wzdłuż krzywizn), środkowa okrężna, wewnętrzna – włókna skośne
-   - napięcie mięśniówki trzonu (perystolika) utrzymuje treść; ruchy robaczkowe (perystaltyka) przesuwają ją ku odźwiernikowi
-   - wpust nie ma zwieracza
-3. **Tkanka podśluzowa** (*tela submucosa*) – wiotka; umożliwia przesuwanie i fałdowanie błony śluzowej
-4. **Błona śluzowa** – nabłonek jednowarstwowy wałeczkowaty; ostra zazębiona granica z przełykiem
-   - fałdy błony śluzowej (*plicae mucosae*) 8–10, podłużne; wzdłuż krzywizny mniejszej „droga żołądkowa”
-   - pólka żołądkowe (*areae gastricae*), fałdy kosmkowate (*plicae villosae*), dołeczki żołądkowe (*foveolae gastricae*) z ujściami gruczołów
 
 === zespolenia-wrotno-systemowe
 t: Zespolenia wrotno-systemowe (żyła wrotna – naczynia systemowe) – wymienić, opisać; którędy płynie krew przy zamknięciu żyły wrotnej
@@ -124,6 +357,7 @@ grp: W bazie: 6×
 read: 543–544 | Zespolenia między układem ż. wrotnej a układem żył głównych – t. V
 read: 536–542 | Ż. wrotna, żyły wrotne dodatkowe – t. V
 read: 166, 242, 296, 320–321 | Żyły przełyku, żołądka, odbytnicy, żyły przypępkowe
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zasada (t. V) | s. 543
 1. **Układ ż. wrotnej nie jest zamknięty** – łączy się z układem żył głównych licznymi zespoleniami na granicach obszarów drenowania
 2. **W warunkach prawidłowych** – zespolenia niewielkie, bez większego znaczenia
@@ -155,6 +389,7 @@ read: 166, 242, 296, 320–321 | Żyły przełyku, żołądka, odbytnicy, żyły
 4. **Zaotrzewnowo** – z dopływów ż. krezkowej górnej i dolnej przez żyły zaotrzewnowe do żż. nerkowych, jądrowych i jajnikowych → ż. główna dolna
 5. **Dodatkowo** – żyły wrotne dodatkowe (np. pęcherzyka żółciowego, przeponowe) mogą wytwarzać krążenie poboczne
 
+
 === drogi-zolciowe-zewnatrz
 t: Drogi żółciowe zewnątrzwątrobowe
 cat: watroba
@@ -162,6 +397,7 @@ pri: 3
 grp: W bazie: 5×
 read: 323–331 | Drogi żółciowe zewnątrzwątrobne
 read: 332–334 | Ściana, zwieracz Oddiego, odpływ żółci, naczynia
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Podział | s. 323–324
 1. **Droga główna** – przewód wątrobny (*ductus hepaticus*) i przewód żółciowy wspólny (*ductus choledochus*); jej trwałe zamknięcie może spowodować śmierć
 2. **Droga dodatkowa** – przewód pęcherzykowy (*ductus cysticus*) i pęcherzyk żółciowy (*vesica fellea*)
@@ -194,47 +430,6 @@ read: 332–334 | Ściana, zwieracz Oddiego, odpływ żółci, naczynia
 1. **Tętnice** – pęcherzyk i przewód pęcherzykowy: t. pęcherzykowa (*a. cystica*); przewód wątrobny: t. wątrobna; przewód żółciowy wspólny: t. wątrobna, żołądkowo-dwunastnicza i trzustkowo-dwunastnicza górna
 2. **Żyły** – w ok. 10% do ż. wrotnej, zwykle bezpośrednio do wątroby (żyły wrotne dodatkowe)
 
-=== miesnie-jezyka
-t: Mięśnie języka
-cat: ustna
-pri: 3
-grp: W bazie: 5×
-read: 111–117 | Mięśnie języka – zewnętrzne i wewnętrzne
-## Podział – drzewko | s. 111–116 {drzewko}
-- Mięśnie języka – poprzecznie prążkowane
-   - **Zewnętrzne** – zaczynają się na szkielecie trzewnym; zmieniają położenie całego języka
-      - m. bródkowo-językowy (*m. genioglossus*) – od żuchwy
-      - m. gnykowo-językowy (*m. hyoglossus*) – od kości gnykowej
-      - m. rylcowo-językowy (*m. styloglossus*) – od wyrostka rylcowatego
-   - **Wewnętrzne** – zaczynają się i kończą w języku; zmieniają jego kształt
-      - m. podłużny górny (*m. longitudinalis superior*)
-      - m. podłużny dolny (*m. longitudinalis inferior*) – jedyny parzysty mięsień wewnętrzny
-      - m. poprzeczny języka (*m. transversus linguae*)
-      - m. pionowy języka (*m. verticalis linguae*)
-## Zrąb łącznotkankowy | s. 112
-1. **Rozcięgno języka** (*aponeurosis linguae*) – mocna warstwa z przekształconej tkanki podśluzowej grzbietu i końca języka; przyczepia się do niego znaczna część mięśniówki trzonu
-2. **Przegroda języka** (*septum linguae*) – wąska blaszka w płaszczyźnie pośrodkowej, dzieli mięśniówkę trzonu na połowę prawą i lewą; nie sięga do powierzchni ani do końca języka
-## Mięśnie zewnętrzne | s. 112–115
-1. **M. bródkowo-językowy** (*m. genioglossus*) – gruby, czworokątny, ustawiony pionowo
-   - przyczep: górny guzek kolca bródkowego żuchwy → włókna dolne do trzonu kości gnykowej i do nagłośni; pozostałe wachlarzowato do grzbietu języka na całej długości
-   - czynność: włókna tylne wysuwają język do przodu; pozostałe odciągają język od podniebienia i przyciskają do dna jamy ustnej; włókna do kości gnykowej i nagłośni pociągają je do przodu
-   - napięcie obu mięśni utrzymuje język w prawidłowym położeniu; gdy zanika (głęboka narkoza), język opada ku tyłowi – grozi uduszeniem
-2. **M. gnykowo-językowy** (*m. hyoglossus*) – płaski, cienki, czworoboczny
-   - przyczep: brzeg górny trzonu i rogów większych kości gnykowej → części boczne rozcięgna języka od nasady do wierzchołka
-   - czynność: pociąga grzbiet języka ku dołowi (współdziała z m. bródkowo-językowym); włókna przednie cofają wysunięty język – w tym ruchu antagonista m. bródkowo-językowego
-3. **M. rylcowo-językowy** (*m. styloglossus*) – długi, wąski, delikatny
-   - przyczep: wyrostek rylcowaty i więzadło rylcowo-gnykowe lub rylcowo-żuchwowe → pęczek boczny wzdłuż brzegu języka do wierzchołka; pęczek przyśrodkowy przebija m. gnykowo-językowy i łączy się z m. poprzecznym
-   - czynność: oba mięśnie pociągają język ku tyłowi i ku górze; współpracują we wstępnym akcie łykania
-## Mięśnie wewnętrzne | s. 115–117
-1. **Zasada** – włókna biegną w trzech kierunkach przestrzeni i przyczepiają się do rozcięgna, przegrody lub błony śluzowej; mięśnie zewnętrzne tracą w języku samodzielność i łączą się z tymi układami
-2. **M. podłużny górny** (*m. longitudinalis superior*) – nieparzysta warstwa pod całą powierzchnią górną języka, od wierzchołka do nasady; najgrubszy z przodu; skraca język
-3. **M. podłużny dolny** (*m. longitudinalis inferior*) – parzyste pasmo w głębi języka od wierzchołka do nasady (z przodu między m. bródkowo- a rylcowo-językowym, z tyłu między m. bródkowo- a gnykowo-językowym); skraca język
-4. **M. poprzeczny języka** (*m. transversus linguae*) – nieparzysty, główna masa umięśnienia wewnętrznego; włókna od przegrody do grzbietu, brzegów i powierzchni dolnej
-   - przedłuża się w m. językowo-podniebienny i w ścianę mięśniową gardła
-   - zaostrza wierzchołek, pogrubia i zwęża język
-5. **M. pionowy języka** (*m. verticalis linguae*) – najsilniejszy na wierzchołku i brzegach; włókna z grzbietu na powierzchnię dolną; spłaszcza, poszerza i nieco wydłuża język
-6. **Współdziałanie** – mm. podłużne skracają język; m. pionowy z poprzecznym wydłużają go
-7. **Porażenie jednostronne** – wysunięty wierzchołek języka zbacza w stronę porażoną
 
 === wtornie-zewnatrzotrzewnowe
 t: Narządy wtórnie zewnątrzotrzewnowe – czym są, jak powstają, wymienić
@@ -244,6 +439,7 @@ grp: W bazie: 5×
 read: 170–172 | Narządy wewnątrz- i zewnątrzotrzewnowe
 read: 192–201 | Rozwój – zlepianie się jelit i krezek z tylną ścianą
 read: 212 | Krezka grzbietowa po ukończonym rozwoju
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Czym są | s. 170–171
 1. **Narząd wtórnie zewnątrzotrzewnowy** – pierwotnie wewnątrzotrzewnowy (całkowicie objęty otrzewną, na krezce), który w rozwoju utracił krezkę i ruchomość; otrzewna pokrywa go już tylko od przodu (lub od przodu i z boków)
 2. **Porównanie** – takie samo położenie inne narządy mają od początku, pierwotnie (np. nerki, nadnercza, moczowody)
@@ -261,12 +457,14 @@ read: 212 | Krezka grzbietowa po ukończonym rozwoju
 4. **Trzustka** (*pancreas*) – rozwija się w krezce grzbietowej żołądka; ten odcinek krezki przylega do tylnej ściany, blaszka tylna zrasta się z otrzewną ścienną; warstwa po zlepieniu: blaszka Treitza
 5. **Bez zmiany** – okrężnica poprzeczna i esowata zachowują położenie wewnątrzotrzewnowe; jelito ślepe traci krezkę, ale nie przyrasta i zwykle zachowuje całkowitą powłokę surowiczą
 
+
 === miesnie-gardla
 t: Mięśnie gardła (mięśniówka gardła)
 cat: ustna
 pri: 2
 grp: W bazie: 4×
 read: 144–152 | Błona mięśniowa gardła, czynność, łykanie
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Mięśniówka gardła – drzewko | s. 144–150 {drzewko}
 - Błona mięśniowa gardła (*tunica muscularis pharyngis*) – mięśnie poprzecznie prążkowane
    - **Zwieracze gardła** (*constrictores pharyngis*) – warstwa zewnętrzna, włókna okrężne (podkowiaste)
@@ -318,6 +516,7 @@ read: 144–152 | Błona mięśniowa gardła, czynność, łykanie
 4. **Faza 3** – przełykowa
 5. **Zabezpieczenie dróg oddechowych** – przede wszystkim przesunięcie krtani pod język; dodatkowo nagłośnia przechyla się ku tyłowi
 
+
 === otrzewna-budowa
 t: Otrzewna – budowa; części (ograniczenia) otrzewnej, otrzewna ścienna
 cat: otrzewna
@@ -326,6 +525,7 @@ grp: W bazie: 4×
 read: 168–172 | Otrzewna – uwagi wstępne
 read: 208–213 | Otrzewna po ukończeniu rozwoju, podział jamy otrzewnej
 read: 218–219 | Budowa otrzewnej
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Budowa | s. 168–170, 218
 1. **Otrzewna** (*peritoneum*) – największa błona surowicza ustroju; worek, którego część wyściela ściany jamy brzusznej i miednicy, a część pokrywa narządy
 2. **Dwie warstwy**
@@ -355,6 +555,7 @@ read: 218–219 | Budowa otrzewnej
 6. **Tętnice** – gałęzie tętnic zaopatrujących ściany brzucha i miednicy
 7. **Wrażliwość** – otrzewna ścienna jest wrażliwa na ból przy bodźcach mechanicznych (trzewna nie, tylko na rozciąganie)
 
+
 === jelito-czcze-krete
 t: Różnice między jelitem czczym a krętym
 cat: przewod
@@ -362,6 +563,7 @@ pri: 2
 grp: W bazie: 4×
 read: 252–256 | Jelito czcze i kręte – różnice, położenie
 read: 258–261 | Fałdy okrężne, kosmki, grudki
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Wspólne | s. 252–253
 1. **Jelito czcze** (*intestinum jejunum*) i **jelito kręte** (*intestinum ileum*) – przechodzą jedno w drugie bez ostrej granicy; razem jelito ruchome (krezkowe), wewnątrzotrzewnowo na krezce
 2. **Proporcja** – górne 2/5 jelita ruchomego to jelito czcze, dolne 3/5 – jelito kręte
@@ -377,6 +579,7 @@ read: 258–261 | Fałdy okrężne, kosmki, grudki
 9. **Wyczuwanie** – ściana czczego wydaje się grubsza (wyczuwalne fałdy okrężne)
 10. **Unaczynienie** (t. V) – tt. jelita czczego zwykle dłuższe, ale mniej liczne niż tt. jelita krętego
 
+
 === unaczynienie-dwunastnicy
 t: Unaczynienie dwunastnicy (i głowy trzustki); podział tętnicy trzustkowo-dwunastniczej górnej
 cat: naczynia-pok
@@ -385,6 +588,7 @@ grp: W bazie: 4×
 read: 249, 264 | Dwunastnica – sąsiedztwo, naczynia
 read: 375–381 | T. żołądkowo-dwunastnicza, tt. trzustkowo-dwunastnicze – t. V
 read: 538–542 | Żyły trzustkowo-dwunastnicze – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Źródła (t. V: s. 379) | s. 264
 1. **Pień trzewny** – przez t. wątrobną wspólną → t. żołądkowo-dwunastnicza (*a. gastroduodenalis*) → tt. trzustkowo-dwunastnicze górne
 2. **T. krezkowa górna** – t. trzustkowo-dwunastnicza dolna (*a. pancreaticoduodenalis inferior*)
@@ -412,6 +616,7 @@ read: 538–542 | Żyły trzustkowo-dwunastnicze – t. V
 3. **Ż. trzustkowo-dwunastnicza górna tylna** – w głowie trzustki lub za nią → samodzielnie do ż. wrotnej
 4. **Zespolenia żylne** – przebiegają analogicznie do tętniczych
 
+
 === watroba-przeponowa
 t: Wątroba – powierzchnia przeponowa, więzadła wątroby
 cat: watroba
@@ -422,6 +627,7 @@ read: 306 | Powierzchnia tylna
 read: 309–310 | Stosunek do otrzewnej i więzadła wątroby
 en: margo anterior = ~Anterior border of liver
 en: margo posterior = ~Posterior border of liver
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Powierzchnia przeponowa – u Bochenka powierzchnia górna i tylna | s. 301–302, 306
 1. **Powierzchnia górna** (*facies superior*) – wypukła, ku górze i do przodu, przylega do dolnej strony przepony
    - przyczep więzadła sierpowatego dzieli ją na płat prawy (*lobus dexter*) i lewy (*lobus sinister*); płat lewy ok. 1/5 wątroby
@@ -448,6 +654,7 @@ en: margo posterior = ~Posterior border of liver
 ## Umocowanie | s. 313
 1. **Czynniki** – więzadła nie odgrywają głównej roli; ważniejsze: połączenie powierzchni tylnej z przeponą i ż. główną dolną, ciśnienie trzew, napięcie ściany brzucha, zamknięcie jamy otrzewnej, podprzeponowe ssanie
 
+
 === watroba-trzewna
 t: Wątroba – powierzchnia trzewna (płaty, naczynia)
 cat: watroba
@@ -455,6 +662,7 @@ pri: 2
 grp: W bazie: 4×
 read: 302–307 | Powierzchnia dolna, wnęka, wyciski, płaty
 read: 318–321 | Naczynia wątroby
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Powierzchnia trzewna – u Bochenka powierzchnia dolna (*facies inferior*) | s. 302–305
 1. **Układ bruzd w kształcie litery H**
    - dół strzałkowy lewy (*fossa sagittalis sinistra*) – przedni odcinek: dół żyły pępkowej (*fossa venae umbilicalis*) z więzadłem obłym; tylny: dół przewodu żylnego (*fossa ductus venosi*) z więzadłem przewodu żylnego (*ligamentum venosum*)
@@ -482,6 +690,7 @@ read: 318–321 | Naczynia wątroby
 2. **Ż. główna dolna** – w dole żyły głównej
 3. **Pęcherzyk żółciowy** – w dole pęcherzyka żółciowego
 
+
 === zespolenie-przelykowe
 t: Zespolenie przełykowe – opis
 cat: naczynia-pok
@@ -490,6 +699,7 @@ grp: W bazie: 4×
 read: 166 | Naczynia przełyku
 read: 242 | Żyły żołądka
 read: 540, 543 | Ż. żołądkowa lewa, zespolenia przełykowe – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zespolenie przełykowe (t. V: s. 540, 543) | s. 166, 242
 1. **Miejsce** – dolny koniec przełyku i okolica wpustu żołądka; silne sploty żylne w tkance podśluzowej dolnej części przełyku
 2. **Strona wrotna** – ż. wieńcowa żołądka (*v. coronaria ventriculi*; w t. V: ż. żołądkowa lewa)
@@ -501,6 +711,7 @@ read: 540, 543 | Ż. żołądkowa lewa, zespolenia przełykowe – t. V
    - w t. V także żż. przeponowe → ż. główna dolna
 4. **Znaczenie** – połączenie układu ż. głównej górnej i ż. wrotnej; w przypadkach chorobowych (niedrożność ż. wrotnej) krew omija wątrobę, żyły błony śluzowej przełyku są żylakowato powiększone, łatwo krwawią, widoczne przez wziernik przełykowy
 
+
 === dwunastnica
 t: Dwunastnica – budowa, unaczynienie, stosunek do otrzewnej
 cat: przewod
@@ -509,6 +720,7 @@ grp: W bazie: 3×
 read: 246–252 | Dwunastnica
 read: 264 | Naczynia jelita cienkiego
 read: 376–381 | Tętnice dwunastnicy – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Budowa | s. 246–247
 1. **Dwunastnica** (*duodenum*) – 25–30 cm; kształt podkowy wypukłej w prawo, obejmuje głowę trzustki; od odźwiernika do zgięcia dwunastniczo-jelitowego
 2. **Część górna** (*pars superior*) – najkrótsza (4–5 cm), najszersza: opuszka (*bulbus duodeni*); poziomo ku tyłowi i w prawo do szyjki pęcherzyka żółciowego
@@ -534,6 +746,7 @@ read: 376–381 | Tętnice dwunastnicy – t. V
    - bliższa połowa: pień trzewny; dalsza połowa: t. krezkowa górna
 2. **Żyły** – trzustkowo-dwunastnicze: górna tylna do ż. wrotnej, górna przednia do ż. żołądkowo-sieciowej prawej, dolna do ż. krezkowej górnej
 
+
 === gardlo-sciany
 t: Gardło – ściany i granice (co na nich), budowa; ograniczenia wejścia do krtani (po łacinie)
 cat: ustna
@@ -543,6 +756,7 @@ read: 134–137 | Gardło – położenie, ściany, podział
 read: 137–144 | Błona śluzowa i włóknista gardła
 read: 144–153 | Błona mięśniowa i zewnętrzna
 en: tunica adventitia = ~Adventitia of pharynx
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Granice i ściany | s. 134–135
 1. **Granica górna – sklepienie gardła** (*fornix pharyngis*) – przyczep gardła do podstawy czaszki, skierowany ku nozdrzom tylnym
    - migdałek gardłowy (*tonsilla pharyngea*) – w przejściu sklepienia w ścianę tylną
@@ -575,6 +789,7 @@ en: tunica adventitia = ~Adventitia of pharynx
 3. **Błona mięśniowa** – zwieracze gardła (*constrictores pharyngis*) zewnętrznie i dźwigacze gardła (*levatores pharyngis*) wewnętrznie
 4. **Błona zewnętrzna** (*tunica adventitia*), czyli powięź gardłowa (*fascia pharyngea*) – przechodzi w powięź policzkowo-gardłową (*fascia buccopharyngea*); z tyłu w tkankę przestrzeni pozagardłowej
 
+
 === wewnatrzotrzewnowe
 t: Narządy (pierwotnie) wewnątrzotrzewnowe – co to jest, jakie
 cat: otrzewna
@@ -582,6 +797,7 @@ pri: 2
 grp: W bazie: 3×
 read: 170–171 | Narządy wewnątrz- i zewnątrzotrzewnowe
 read: 188–192, 212 | Pierwotne położenie cewy jelitowej; krezka po rozwoju
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Co to jest | s. 170–171
 1. **Położenie wewnątrzotrzewnowe** (*situs intraperitonealis*) – narząd całkowicie objęty otrzewną; ma krezkę, na której jest zawieszony; zachowuje mniejszą lub większą ruchomość
 2. **Pierwotnie** – u zarodka cała cewa jelitowa leży wewnątrzotrzewnowo, połączona krezką grzbietową z tylną, a powyżej pępka także krezką brzuszną z przednią ścianą brzucha
@@ -597,6 +813,7 @@ read: 188–192, 212 | Pierwotne położenie cewy jelitowej; krezka po rozwoju
 ## Pierwotnie, ale później wtórnie zewnątrzotrzewnowe | s. 171, 212
 1. **Dwunastnica** (bez części górnej), **okrężnica wstępująca i zstępująca**, **trzustka**
 
+
 === odbytnica-budowa
 t: Odbytnica – budowa (też: budowa przełyku)
 cat: przewod
@@ -605,6 +822,7 @@ grp: W bazie: 3×
 read: 287–296 | Odbytnica – części, otrzewna, ściana
 read: 161–165 | Budowa ściany przełyku
 en: tunica adventitia = Adventitia of oesophagus
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Odbytnica – części | s. 287–288
 1. **Odbytnica** (*rectum*) – od górnego brzegu 3. kręgu krzyżowego (koniec krezki esicy) do odbytu (*anus*); bez krezki
 2. **Część miedniczna** (*pars pelvina recti*) – 12–15 cm; wzdłuż kości krzyżowej i guzicznej; zgięcie krzyżowe (*flexura sacralis*); rozszerzona – bańka odbytnicy (*ampulla recti*); wygięcia boczne (2–4)
@@ -629,6 +847,7 @@ en: tunica adventitia = Adventitia of oesophagus
 2. **Błona mięśniowa** – zewnętrzna podłużna i wewnętrzna okrężna; górna ćwierć prążkowana, dolna połowa gładka
 3. **Błona zewnętrzna** (*tunica adventitia*) – luźna tkanka łączna; część brzuszna w większości pokryta otrzewną
 
+
 === podniebienie-miesnie
 t: Podniebienie – mięśnie (podniebienia miękkiego, po łacinie), budowa warstwowa
 cat: ustna
@@ -636,6 +855,7 @@ pri: 2
 grp: W bazie: 3×
 read: 120–125 | Podniebienie twarde i miękkie – budowa
 read: 128–133 | Mięśnie podniebienia miękkiego
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Mięśnie podniebienia miękkiego – drzewko | s. 128 {drzewko}
 - Mięśnie podniebienia miękkiego – pięć z każdej strony
    - **Z góry (od podstawy czaszki)**
@@ -677,6 +897,7 @@ read: 128–133 | Mięśnie podniebienia miękkiego
 3. **Błona śluzowa** – nabłonek wielowarstwowy płaski; gruba, twarda, nieprzesuwalnie złączona z okostną
    - brodawka przysieczna (*papilla incisiva*), szew podniebienia (*raphe palati*), 3–4 pary fałdów podniebiennych poprzecznych (*plicae palatinae transversae*)
 
+
 === trzustka
 t: Trzustka – budowa, funkcje (część zewnątrz- i wewnątrzwydzielnicza, wyspy, hormony), przewody trzustki
 cat: watroba
@@ -685,6 +906,7 @@ grp: W bazie: 3×
 read: 334–342 | Trzustka – stosunki ogólne, budowa zewnętrzna, przewody
 read: 343–347 | Budowa drobnowidowa, czynność
 en: processus uncinatus = Uncinate process of pancreas
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Budowa zewnętrzna | s. 334–337
 1. **Trzustka** (*pancreas*) – poprzecznie za żołądkiem, od pętli dwunastnicy do śledziony; na wysokości 1.–2. kręgu lędźwiowego; długość 12–20 cm, waga 70–100 g; bez własnej torebki, budowa zrazikowa
 2. **Głowa** (*caput pancreatis*) – objęta pętlą dwunastnicy; wcięcie trzustki (*incisura pancreatis*) z naczyniami krezkowymi górnymi; wyrostek haczykowaty (*processus uncinatus*)
@@ -709,6 +931,7 @@ en: processus uncinatus = Uncinate process of pancreas
    - zwykle dwa ujścia: do przewodu głównego i na brodawce dwunastnicy mniejszej (*papilla duodeni minor*), 2–3 cm wyżej
    - działa jak gałąź boczna przewodu głównego; grubość do 1/3 przewodu głównego
 
+
 === unaczynienie-jelita-cienkiego
 t: Unaczynienie jelita cienkiego
 cat: naczynia-pok
@@ -717,6 +940,7 @@ grp: W bazie: 3×
 read: 264 | Naczynia jelita cienkiego
 read: 380–384 | T. krezkowa górna – t. V
 read: 538 | Ż. krezkowa górna – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice (t. V: s. 380–384) | s. 264
 1. **Dwunastnica** – t. trzustkowo-dwunastnicza górna (z t. żołądkowo-dwunastniczej) i dolna (z t. krezkowej górnej)
 2. **T. krezkowa górna** (*a. mesenterica superior*) – odchodzi z aorty na wysokości 1. kręgu lędźwiowego, tuż poniżej pnia trzewnego; za trzustką, przez wcięcie trzustki, do przodu od części dolnej dwunastnicy do krezki jelita cienkiego
@@ -733,6 +957,7 @@ read: 538 | Ż. krezkowa górna – t. V
 ## Chłonka | s. 264
 1. **Naczynia mleczowe** (*vasa chylifera*) – od kosmków; węzły krezki (100–200) → pień jelitowy (*truncus intestinalis*) → zbiornik mleczu → przewód piersiowy (*ductus thoracicus*)
 
+
 === zespolenie-odbytnicze
 t: Zespolenie odbytnicze (zespolenia w odbycie)
 cat: naczynia-pok
@@ -740,6 +965,7 @@ pri: 2
 grp: W bazie: 3×
 read: 296 | Żyły odbytnicy
 read: 533–535, 539, 543 | Splot odbytniczy, ż. krezkowa dolna, zespolenia – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zespolenie odbytnicze (t. V: s. 535, 543) | s. 296
 1. **Miejsce** – sploty żylne odbytnicy
    - splot odbytniczy wewnętrzny – w tkance podśluzowej; kłębki żylne w obrębie pierścienia odbytniczego, u podstaw słupów odbytniczych
@@ -751,12 +977,14 @@ read: 533–535, 539, 543 | Splot odbytniczy, ż. krezkowa dolna, zespolenia –
 4. **Inne połączenia splotu** – z tyłu ze splotem krzyżowym; z przodu u mężczyzny ze splotem pęcherzowym i sterczowym, u kobiety z macicznym i pochwowym
 5. **Znaczenie** – sploty odbytnicze łączą układ ż. wrotnej z układem ż. głównej dolnej; przy zastoju krwi lub zaburzeniu krążenia wrotnego – guzy krwawnicze (żylaki odbytu)
 
+
 === zwezenia-przelyku
 t: Zwężenia przełyku – co je powoduje
 cat: przewod
 pri: 2
 grp: W bazie: 3×
 read: 159–161 | Przełyk – światło i zwężenia
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Trzy zwężenia | s. 160–161
 1. **Zwężenie górne** – w przejściu gardła w przełyk; najwęższe (narzędzia do 14 mm przekroju)
    - przyczyna: napięcie włókien mięśniowych okrężnych – czynnościowy zwieracz przełyku
@@ -768,25 +996,6 @@ read: 159–161 | Przełyk – światło i zwężenia
 4. **Znaczenie** – zwężenia łatwo uszkadzają płyny żrące; tu przeważnie sadowią się nowotwory
 5. **Rozwór przełykowy przepony** – przy skurczu przepony może zwężać, a w głębokim wdechu zamykać przełyk
 
-=== ciesn-gardzieli
-t: Cieśń gardzieli – co to jest, ograniczenia
-cat: ustna
-pri: 1
-grp: W bazie: 2×
-read: 30–31 | Budowa ogólna jamy ustnej
-read: 123–125 | Podniebienie miękkie, cieśń gardła
-## Cieśń gardła | s. 30–31, 125
-1. **Co to jest** – u Bochenka: cieśń gardła (*isthmus faucium*); otwór, którym jama ustna łączy się z gardłem ku tyłowi
-2. **Ograniczenia**
-   - z góry – tylny (wolny) brzeg podniebienia miękkiego
-   - z boków – łuki podniebienne
-   - z dołu – nasada języka
-3. **Łuki** – oba zaczynają się na podniebieniu
-   - przedni – łuk językowo-podniebienny (*arcus glossopalatinus*), kończy się w języku
-   - tylny – łuk gardłowo-podniebienny (*arcus pharyngopalatinus*), kończy się w ścianie gardła
-   - między łukami – migdałek podniebienny (*tonsilla palatina*)
-4. **Granica jamy ustnej i gardła** – wg jednych przednie łuki, wg innych tylne; Bochenek przyjmuje łuki tylne (cieśń i migdałki należą do jamy ustnej)
-5. **Ruchomość** – dzięki mięśniom w łukach cieśń może się zwężać, zamykać lub szeroko otwierać przy przesuwaniu kęsów
 
 === jama-ustna-sciany
 t: Jama ustna – ściana górna (podniebienie) i dolna (dno), co je tworzy
@@ -795,6 +1004,7 @@ pri: 1
 grp: W bazie: 2×
 read: 31 | Granice jamy ustnej
 read: 119–123 | Okolica podjęzykowa, podniebienie
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Granice jamy ustnej | s. 31
 1. **Od przodu** – wargi; **z boków** – policzki; **z góry** – podniebienie; **z dołu** – język i okolica podjęzykowa (dno jamy ustnej)
 ## Ściana górna – podniebienie (*palatum*) | s. 120–123
@@ -817,6 +1027,7 @@ read: 119–123 | Okolica podjęzykowa, podniebienie
    - fałdy podjęzykowe (*plica sublingualis*) – ujścia ślinianek podjęzykowych mniejszych
    - brodawka podjęzykowa (*papilla sublingualis*) – ujście ślinianki podszczękowej i podjęzykowej większej; obok wędzidełka języka (*frenulum linguae*)
 
+
 === jelito-grube-cienkie
 t: Jelito grube a cienkie – porównanie; cechy charakterystyczne jelita grubego
 cat: przewod
@@ -824,6 +1035,7 @@ pri: 1
 grp: W bazie: 2×
 read: 245–264 | Jelito cienkie
 read: 268–279 | Jelito grube – stosunki ogólne, cechy okrężnicy, ściana
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Cechy charakterystyczne jelita grubego | s. 177, 277–279
 1. **Taśmy okrężnicy** (*taeniae coli*) – trzy, z warstwy podłużnej mięśniówki
 2. **Wypuklenia** (*haustra coli*) i **fałdy półksiężycowate** (*plicae semilunares*)
@@ -842,47 +1054,6 @@ read: 268–279 | Jelito grube – stosunki ogólne, cechy okrężnicy, ściana
 10. **Czynność** – cienkie: trawienie i wchłanianie; grube: wydzielanie śluzu, wchłanianie wody, zagęszczanie treści w kał; obfita flora bakteryjna
 11. **Tętnice** – w cienkim wiele pięter arkad; w grubym przeważnie dwie arkady
 
-=== jezyk-budowa
-t: Język – budowa i unaczynienie
-cat: ustna
-pri: 1
-grp: W bazie: 2×
-read: 102–118 | Język – budowa ogólna, błona śluzowa, mięśnie, naczynia
-read: 287–289 | T. językowa – t. V
-en: sulcus terminalis = Terminal sulcus of tongue
-## Części języka | s. 102–104
-1. **Trzon** (*corpus linguae*) – ok. 2/3 długości; przechodzi do przodu w wierzchołek (*apex linguae*)
-   - grzbiet (*dorsum linguae*) – dłuższa powierzchnia górna; powierzchnia dolna krótsza; brzegi boczne (*margines laterales linguae*)
-2. **Nasada** (*basis linguae*) – ok. 1/3 długości, przytwierdzona do dna jamy ustnej, zwrócona do gardła, ustawiona pionowo
-3. **Bruzda graniczna** (*sulcus terminalis*) – w kształcie litery V, szczytem ku tyłowi; granica trzonu i nasady
-   - w szczycie otwór ślepy (*foramen caecum linguae*) – u zarodka ujście przewodu tarczowo-językowego
-4. **Bruzda pośrodkowa języka** (*sulcus medianus linguae*) – dzieli grzbiet na dwie połowy; droga odpływu śliny do gardła
-## Błona śluzowa | s. 104–111
-1. **Powierzchnia dolna** – cienka; wędzidełko języka (*frenulum linguae*), bocznie fałdy strzępiaste (*plicae fimbriatae*); prześwieca żyła głęboka języka
-2. **Grzbiet** – brak właściwej tkanki podśluzowej; rozcięgno języka (*aponeurosis linguae*); brodawki językowe (*papillae linguales*):
-   - nitkowate (*papillae filiformes*) – najliczniejsze i najmniejsze; dotyk, praca mechaniczna; jedyne bez funkcji smakowej (wraz ze stożkowatymi – *papillae conicae*)
-   - grzybowate (*papillae fungiformes*) – głównie na końcu i brzegach; kubki smakowe na powierzchni górnej
-   - okolone (*papillae vallatae*) – 7–12, przed bruzdą graniczną; największe, otoczone wałem i rowkiem; główne narządy smaku, kubki w ścianach rowka, do rowka uchodzą gruczoły surowicze (Ebnera)
-   - liściaste (*papillae foliatae*) – fałdy na brzegach w tylnej części trzonu
-3. **Nasada** – bez brodawek; mieszki językowe (*folliculi linguales*) – razem migdałek językowy (*tonsilla lingualis*)
-   - z nagłośnią łączą ją fałdy językowo-nagłośniowe: pośrodkowy (*plica glossoepiglottica mediana*) i boczne (*plica glossoepiglottica lateralis*); między nimi dołek nagłośniowy (*vallecula epiglottica*)
-4. **Gruczoły języka** (*glandulae linguales*)
-   - gruczoł językowy przedni (*glandula lingualis anterior*, Blandin-Nuhna) – mieszany, na dolnej powierzchni końca języka
-   - tylne i boczne – śluzowe (nasada, tylne odcinki brzegów) oraz surowicze Ebnera (przy brodawkach okolonych i liściastych)
-## Mięśnie i zrąb | s. 111–117
-1. **Zewnętrzne** – m. bródkowo-językowy (*m. genioglossus*), m. gnykowo-językowy (*m. hyoglossus*), m. rylcowo-językowy (*m. styloglossus*); zmieniają położenie języka
-2. **Wewnętrzne** – m. podłużny górny i dolny (*m. longitudinalis superior*, *m. longitudinalis inferior*), m. poprzeczny (*m. transversus linguae*), m. pionowy (*m. verticalis linguae*); zmieniają kształt
-3. **Rozcięgno** (*aponeurosis linguae*) i **przegroda języka** (*septum linguae*)
-## Unaczynienie (t. V: s. 287–289) | s. 117–118
-1. **T. językowa** (*a. lingualis*) – gałąź t. szyjnej zewnętrznej, odchodzi na wysokości rogu większego kości gnykowej; biegnie przyśrodkowo od m. gnykowo-językowego
-   - gałąź nadgnykowa (*ramus suprahyoideus*) – okolica nadgnykowa
-   - gałęzie grzbietowe języka (*rami dorsales linguae*) – 2–3, do nasady języka, cieśni gardła, nagłośni i migdałków podniebiennych
-   - t. podjęzykowa (*a. sublingualis*) – dno jamy ustnej, ślinianka podjęzykowa, dziąsła dolne; zespala się z drugostronną i z t. podbródkową
-   - t. głęboka języka (*a. profunda linguae*) – gałąź końcowa, kręta, między m. bródkowo-językowym a podłużnym dolnym do wierzchołka; zaopatruje główną część trzonu i wierzchołek
-2. **Zespolenia między stronami** – tt. głębokie łączą się nad wędzidełkiem tylko małym zespoleniem, więc wymiana krwi między stronami jest nieznaczna
-3. **Inne źródła** – drobne gałązki t. szczękowej zewnętrznej i t. gardłowej wstępującej
-4. **Żyły** – odpowiadają tętnicom; ż. językowa uchodzi do ż. szyjnej wewnętrznej albo do ż. twarzowej przedniej lub wspólnej
-5. **Naczynia chłonne** – obie połowy łączą się licznymi naczyniami (przerzuty raka po stronie przeciwnej); z przodu do węzłów podżuchwowych i podbródkowych, z tyłu do szyjnych głębokich górnych
 
 === tetnica-krezkowa
 t: Odgałęzienia tętnicy krezkowej
@@ -891,6 +1062,7 @@ pri: 1
 grp: W bazie: 2×
 read: 380–384 | T. krezkowa górna – t. V
 read: 387–388 | T. krezkowa dolna – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## T. krezkowa górna – drzewko (t. V) | s. 380–384 {drzewko}
 - T. krezkowa górna (*a. mesenterica superior*) – z aorty na wysokości 1. kręgu lędźwiowego, tuż poniżej pnia trzewnego
    - **Z prawego obwodu**
@@ -914,12 +1086,14 @@ read: 387–388 | T. krezkowa dolna – t. V
 1. **T. krezkowa górna** – za trzustką, przez wcięcie trzustki, do przodu od części dolnej dwunastnicy, do krezki jelita cienkiego; kończy się w dole biodrowym prawym, zespalając się z t. krętniczo-okrężniczą
 2. **T. krezkowa dolna** – zaotrzewnowo ku dołowi i w lewo; na wysokości wzgórka wchodzi w nasadę krezki esicy i przechodzi w t. odbytniczą górną
 
+
 === okreznica-polozenie
 t: Okrężnica – położenie (ograniczenia); okrężnica poprzeczna – części, przyczepy
 cat: przewod
 pri: 1
 grp: W bazie: 2×
 read: 280–286 | Okrężnica – części, położenie
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Położenie okrężnicy | s. 177, 281–286
 1. **Ogólnie** – okrężnica obejmuje pętle jelita cienkiego: wstępująca od prawej, poprzeczna od góry, zstępująca od lewej; esowata łączy się z odbytnicą
 2. **Okrężnica wstępująca** – od dołu biodrowego prawego do końca dolnego nerki prawej; tył na m. biodrowym, potem w rowku m. lędźwiowo-udowego i czworobocznego lędźwi; bocznie ściana brzucha, przyśrodkowo m. lędźwiowo-udowy i pętle jelita cienkiego
@@ -945,13 +1119,14 @@ read: 280–286 | Okrężnica – części, położenie
 3. **Więzadło przeponowo-okrężnicze** (*ligamentum phrenicocolicum*) – od zgięcia lewego do przepony (okolica 10.–11. żebra); podpora śledziony
 4. **Więzadło wątrobno-okrężnicze** (*ligamentum hepatocolicum*) – słabe, od wątroby do zgięcia prawego lub prawej części okrężnicy poprzecznej (często)
 
+
 === przestrzen-zaotrzewnowa
 t: Przestrzeń zaotrzewnowa – co to jest, ograniczenia
 cat: otrzewna
 pri: 1
 grp: W bazie: 2×
 read: 186–188 | Przestrzeń zaotrzewnowa
-note: Bochenek nie wymienia osobno ograniczeń przestrzeni zaotrzewnowej (ścian), podaje tylko jej położenie względem kręgosłupa i otrzewnej.
+note: Bochenek nie wymienia osobno ograniczeń przestrzeni zaotrzewnowej (ścian), podaje tylko jej położenie względem kręgosłupa i otrzewnej. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Co to jest | s. 186–187
 1. **Przestrzeń zaotrzewnowa** (*spatium retroperitoneale*) – okolica jamy brzusznej do przodu od kręgosłupa i po obu jego stronach, wypełniona luźną tkanką łączną
 2. **Położenie** – bezpośrednio ku tyłowi od otrzewnej; otrzewna pokrywa leżące tu narządy tylko od przodu, przez nią są widoczne i wyczuwalne
@@ -963,6 +1138,7 @@ note: Bochenek nie wymienia osobno ograniczeń przestrzeni zaotrzewnowej (ścian
 4. **Krzyżują aortę i ż. główną dolną od przodu** – trzustka, dwunastnica i nasada krezki jelita cienkiego
 5. **Uwypuklenia otrzewnej** – mięśnie lędźwiowo-udowe i nerki; czasem prześwieca n. udowy
 
+
 === pecherzyk-zolciowy
 t: Pęcherzyk żółciowy – budowa (warstwy, pofałdowanie błony śluzowej); co się w nim dzieje
 cat: watroba
@@ -970,6 +1146,7 @@ pri: 1
 grp: W bazie: 2×
 read: 325–331 | Pęcherzyk żółciowy, ściana
 read: 332–333 | Odpływ żółci
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Budowa zewnętrzna | s. 325–327
 1. **Pęcherzyk żółciowy** (*vesica fellea*) – w dole pęcherzyka żółciowego (*fossa vesicae felleae*); gruszkowaty, ok. 10 × 4 cm, do ok. 60 ml
 2. **Dno** (*fundus*) – wystaje 1–2 cm spod brzegu przedniego wątroby; jedyna część całkowicie powleczona otrzewną
@@ -989,6 +1166,7 @@ read: 332–333 | Odpływ żółci
 4. **Opróżnianie** – skurcz mięśniówki wzmaga ciśnienie; pęcherzyk opróżnia się najwyżej o 35–50%; pomaga tłocznia brzuszna i silny wdech
 5. **Dwie postacie żółci** – „wątrobna” (rzadsza, jaśniejsza, wprost do dwunastnicy) i „pęcherzykowa” (zagęszczona, ciemniejsza)
 
+
 === uchylek-meckela
 t: Uchyłek Meckela
 cat: przewod
@@ -996,6 +1174,7 @@ pri: 1
 grp: W bazie: 2×
 read: 256 | Uchyłek krętniczy Meckela
 read: 190 | Pętla pępkowa i przewód pępkowo-jelitowy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Uchyłek krętniczy Meckela (*diverticulum ilei*) | s. 190, 256, 268
 1. **Pochodzenie** – pozostałość płodowego przewodu pępkowo-jelitowego (*ductus omphaloentericus*), który u zarodka biegnie z wierzchołka pętli pępkowej przez pępek do pęcherzyka żółtkowego
 2. **Częstość** – ok. 2% przypadków
@@ -1005,6 +1184,7 @@ read: 190 | Pętla pępkowa i przewód pępkowo-jelitowy
 6. **Koniec** – zwykle wolny; czasem łącznotkankowy powrózek do pępka (rzadziej do innej części ściany brzucha lub innej pętli) – może usposabiać do zadzierzgnięcia jelita
 7. **Gdy sięga do pępka** – wyjątkowo może przesączać się przez pępek zawartość jelita
 
+
 === unaczynienie-gardla
 t: Unaczynienie gardła
 cat: naczynia-pok
@@ -1013,6 +1193,7 @@ grp: W bazie: 2×
 read: 154 | Naczynia i nerwy gardła
 read: 290–293 | T. podniebienna wstępująca, t. gardłowa wstępująca – t. V
 read: 485 | Żyły gardłowe – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice (t. V: s. 292) | s. 154
 1. **T. gardłowa wstępująca** (*a. pharyngea ascendens*) – główna tętnica gardła; gałąź t. szyjnej zewnętrznej, odchodzi przyśrodkowo mniej więcej na poziomie początku t. językowej
    - biegnie między t. szyjną zewnętrzną a wewnętrzną, potem między t. szyjną wewnętrzną a ścianą gardła do podstawy czaszki
@@ -1027,6 +1208,7 @@ read: 485 | Żyły gardłowe – t. V
    - splot łączy się ze splotem skrzydłowym i splotami kręgowymi; żż. gardłowe nie mają zastawek
 2. **Naczynia chłonne** – z górnej części przez węzły pozagardłowe do węzłów szyjnych głębokich; z dolnej części bezpośrednio do szyjnych głębokich
 
+
 === unaczynienie-odbytnicy
 t: Unaczynienie odbytnicy
 cat: naczynia-pok
@@ -1034,6 +1216,7 @@ pri: 1
 grp: W bazie: 2×
 read: 296 | Naczynia odbytnicy
 read: 388, 533–535 | T. odbytnicza górna, splot odbytniczy – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice (t. V: s. 388) | s. 296
 1. **T. odbytnicza górna** (*a. rectalis superior*) – nieparzysta, gałąź końcowa t. krezkowej dolnej; główny dopływ; część miedniczna, sięga do części kroczowej
    - między kością krzyżową a tylną powierzchnią odbytnicy dzieli się na 2–3 gałęzie na powierzchnie boczne
@@ -1053,6 +1236,7 @@ read: 388, 533–535 | T. odbytnicza górna, splot odbytniczy – t. V
 2. **Część kroczowa** – węzły podbrzuszne
 3. **Okolica odbytu** – węzły pachwinowe
 
+
 === wneka-watroby
 t: Wnęka wątroby – układ tworów
 cat: watroba
@@ -1060,6 +1244,7 @@ pri: 1
 grp: W bazie: 2×
 read: 303–304 | Wrota wątroby
 read: 540 | Gałęzie końcowe ż. wrotnej – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Wnęka, czyli wrota wątroby (*porta hepatis*) | s. 303–304
 1. **Położenie** – poprzeczne ramię litery H na powierzchni dolnej, między płatem czworobocznym (z przodu) a ogoniastym (z tyłu); głęboka poprzeczna szczelina, niepowleczona otrzewną
 2. **Brzegi** – przyczepia się do nich więzadło wątrobno-dwunastnicze, obejmując wnękę podkowiasto od prawej
@@ -1072,30 +1257,6 @@ read: 540 | Gałęzie końcowe ż. wrotnej – t. V
 3. **Ż. wrotna** – najdalej ku tyłowi, nieco na prawo od tętnicy; dzieli się prawie pod kątem 180° na gałąź prawą i lewą
 4. **Węzły chłonne** – kilka małych, do przodu od wszystkich tworów (t. V)
 
-=== droga-pokarmowa-lacina
-t: Cała droga pokarmowa po łacinie
-cat: przewod
-pri: 0
-grp: W bazie: 1×
-read: 20 | Podział układu trawiennego
-read: 30, 134–135, 157, 223–224, 245–247, 252, 268–269, 287 | Odcinki przewodu pokarmowego
-## Podział wg Bochenka | s. 20
-1. **Jelito głowowe** – jama ustna, gardło
-2. **Jelito tułowiowe** – jelito przednie (przełyk, żołądek), jelito środkowe = jelito cienkie, jelito tylne = jelito grube
-## Kolejne odcinki | s. 30–287
-1. **Jama ustna** (*cavum oris*) – szpara ustna (*rima oris*), przedsionek jamy ustnej (*vestibulum oris*), jama ustna właściwa (*cavum oris proprium*), cieśń gardła (*isthmus faucium*)
-2. **Gardło** (*pharynx*) – część nosowa (*pars nasalis pharyngis*), ustna (*pars oralis pharyngis*), krtaniowa (*pars laryngea pharyngis*)
-3. **Przełyk** (*oesophagus*)
-4. **Żołądek** (*ventriculus*) – wpust (*cardia*), dno (*fundus ventriculi*), trzon (*corpus ventriculi*), część odźwiernikowa (*pars pylorica ventriculi*), odźwiernik (*pylorus*)
-5. **Jelito cienkie** (*intestinum tenue*)
-   - dwunastnica (*duodenum*) – zgięcie dwunastniczo-jelitowe (*flexura duodenojejunalis*)
-   - jelito czcze (*intestinum jejunum*)
-   - jelito kręte (*intestinum ileum*) – zastawka okrężnicy (*valvula coli*)
-6. **Jelito grube** (*intestinum crassum*)
-   - jelito ślepe (*intestinum caecum*) z wyrostkiem robaczkowym (*processus vermiformis*)
-   - okrężnica (*colon*): wstępująca (*colon ascendens*), zgięcie prawe (*flexura coli dextra*), poprzeczna (*colon transversum*), zgięcie lewe (*flexura coli sinistra*), zstępująca (*colon descendens*), esowata (*colon sigmoideum*)
-   - odbytnica (*rectum*) – część miedniczna (*pars pelvina recti*) z bańką (*ampulla recti*), część kroczowa (*pars perinealis recti*)
-   - odbyt (*anus*)
 
 === czesci-przelyku
 t: Części przełyku
@@ -1103,6 +1264,7 @@ cat: przewod
 pri: 0
 grp: W bazie: 1×
 read: 157–159 | Przełyk – położenie, części, przebieg
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Części | s. 157
 1. **Część szyjna** – od chrząstki pierścieniowatej (6. kręg szyjny) do poziomu wcięcia szyjnego mostka (granica 2. i 3. kręgu piersiowego)
 2. **Część piersiowa** – przez śródpiersie tylne na całej długości klatki piersiowej, dalej przez rozwór przełykowy przepony
@@ -1113,6 +1275,7 @@ read: 157–159 | Przełyk – położenie, części, przebieg
 3. **Długość** – ok. 23–25 cm; od siekaczy do żołądka ok. 40 cm
 4. **Przebieg** – część szyjna i górna piersiowa nieco na lewo od linii pośrodkowej; na wysokości 4. kręgu piersiowego (łuk aorty) położenie pośrodkowe; od 6. kręgu piersiowego znów skośnie na lewo; część brzuszna prawie poprzecznie z prawa na lewo
 
+
 === eponimy
 t: Eponimy przewodu pokarmowego (uchyłek Meckela, zastawka Bauhina itd.)
 cat: przewod
@@ -1121,6 +1284,7 @@ grp: W bazie: 1×
 read: 36–139 | Jama ustna, ślinianki, język, gardło
 read: 149–302 | Gardło, żołądek, jelita, otrzewna, wątroba
 read: 306–341 | Wątroba, drogi żółciowe, trzustka
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Jama ustna, ślinianki, język | s. 36–111
 1. **Poduszeczka tłuszczowa Bichata** – ciało tłuszczowe policzka (*corpus adiposum buccae*)
 2. **Przewód Stenona** – przewód przyusznicy (*ductus parotideus*)
@@ -1169,6 +1333,7 @@ read: 306–341 | Wątroba, drogi żółciowe, trzustka
 ## Naczynia (t. V) | s. 543
 1. **Zespół Retziusa** – zaotrzewnowe zespolenia wrotno-systemowe
 
+
 === wytwarzanie-zolci
 t: Gdzie jest wytwarzana żółć
 cat: watroba
@@ -1176,6 +1341,7 @@ pri: 0
 grp: W bazie: 1×
 read: 315–318 | Budowa drobnowidowa i czynność wątroby
 read: 325, 332–333 | Pęcherzyk żółciowy, żółć, odpływ żółci
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Wytwarzanie żółci | s. 317–318, 325
 1. **Miejsce** – w wątrobie, w komórkach wątrobnych; wątroba wytwarza żółć bez przerwy
 2. **Komórki wątrobne** – tworzą beleczki wątrobne zrazików; wydalają barwniki żółciowe i inne składniki żółci (sole kwasów żółciowych, mydła, lipoidy, sole nieorganiczne) do kanalików żółciowych
@@ -1185,6 +1351,7 @@ read: 325, 332–333 | Pęcherzyk żółciowy, żółć, odpływ żółci
 ## Czego nie robi pęcherzyk | s. 325, 331
 1. **Pęcherzyk żółciowy** – nie wytwarza żółci; tylko ją magazynuje i 2–4-krotnie zagęszcza
 
+
 === granica-krezkowych
 t: Granica unaczynienia tętnicy krezkowej górnej i dolnej
 cat: naczynia-pok
@@ -1192,12 +1359,14 @@ pri: 0
 grp: W bazie: 1×
 read: 286–287 | Naczynia okrężnicy
 read: 380–388 | T. krezkowa górna i dolna – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Granica (t. V: s. 380–388) | s. 286–287
 1. **Miejsce** – w okrężnicy poprzecznej, między jej prawymi dwiema trzecimi a lewą trzecią częścią (blisko zgięcia lewego)
 2. **T. krezkowa górna** – całe jelito cienkie bez bliższej połowy dwunastnicy, jelito ślepe z wyrostkiem, okrężnica wstępująca, ok. 2/3 okrężnicy poprzecznej (t. okrężnicza środkowa)
 3. **T. krezkowa dolna** – końcowa 1/3 okrężnicy poprzecznej (t. okrężnicza lewa), okrężnica zstępująca i esowata, większość odbytnicy
 4. **Połączenie na granicy** – t. okrężnicza środkowa (z górnej) zespala się z gałęzią wstępującą t. okrężniczej lewej (z dolnej); łuki jelitowe w pobliżu zgięcia lewego łączą się z gałęzią t. krezkowej dolnej
 5. **Ta sama granica** – dla unerwienia przywspółczulnego (n. błędny po prawej, część krzyżowa po lewej)
+
 
 === galezie-esicze
 t: Ile jest gałęzi esiczych
@@ -1206,12 +1375,14 @@ pri: 0
 grp: W bazie: 1×
 read: 387–388 | T. krezkowa dolna – tt. okrężnicy esowatej – t. V
 read: 286 | Naczynia okrężnicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice okrężnicy esowatej (*aa. sigmoideae*) (t. V: s. 387–388) | s. 286
 1. **Liczba** – dwie lub trzy tętnice
 2. **Odmiana** – bardzo często tylko jedna t. okrężnicy esowatej (niektórzy autorzy przyjmują to za regułę); nieraz odchodzą wspólnym pniem z t. okrężniczą lewą
 3. **Pochodzenie** – gałęzie t. krezkowej dolnej
 4. **Przebieg** – zaotrzewnowo, skośnie ku dołowi i w lewo, do przodu od m. lędźwiowo-udowego, moczowodu i naczyń jądrowych (jajnikowych); wstępują do krezki esicy
 5. **Zespolenia** – łukami między sobą, u góry z t. okrężniczą lewą, u dołu z t. odbytniczą górną
+
 
 === krazenie-wrotne
 t: Krążenie wrotne wątroby – opis
@@ -1222,6 +1393,7 @@ read: 315, 318–321 | Naczynia wątroby
 read: 536–541 | Ż. wrotna – t. V
 en: vasa publica = ~Functional vessels of liver
 en: vasa privata = ~Nutritive vessels of liver
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Krążenie wrotne (t. V: s. 536–537) | s. 318, 320
 1. **Układ wrotny** – naczynie, które na obu końcach przechodzi w sieć naczyń włosowatych; ż. wrotna zaczyna się siecią włosowatą narządów i kończy drugą siecią w wątrobie
 2. **Obszar** – cały przewód pokarmowy podprzeponowy od wpustu do odbytnicy, śledziona, trzustka, pęcherzyk żółciowy
@@ -1237,6 +1409,7 @@ en: vasa privata = ~Nutritive vessels of liver
 ## Żyły wrotne dodatkowe (t. V: s. 542) | s. 320
 1. **Grupy** – żołądkowo-wątrobne (w sieci mniejszej), przeponowe, pęcherzykowe, przypępkowe (*venae parumbilicales*) – wnikają bezpośrednio do miąższu wątroby
 
+
 === zwieracze-odbytu
 t: Mięśnie zwieracze odbytu – rodzaje, różnice
 cat: przewod
@@ -1244,6 +1417,7 @@ pri: 0
 grp: W bazie: 1×
 read: 292–293 | Odbytnica – błona mięśniowa
 read: 291, 296–297 | Część kroczowa, oddawanie stolca
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Rodzaje | s. 293
 1. **Zwieracz odbytu wewnętrzny** (*m. sphincter ani internus*) – zgrubienie warstwy okrężnej błony mięśniowej w części kroczowej odbytnicy; pierścień ok. 1–2 cm szeroki, sięga do granicy skóry
 2. **Zwieracz odbytu zewnętrzny** (*m. sphincter ani externus*) – silny, okrężny, prążkowany; obejmuje z zewnątrz dolną część części kroczowej szerokim pierścieniem; należy do mięśni krocza
@@ -1258,6 +1432,7 @@ read: 291, 296–297 | Część kroczowa, oddawanie stolca
 2. **Zniesienie działania** – mimowolne oddawanie kału (nietrzymanie kału)
 3. **Fałdy kołoodbytowe** (*plicae circumanales*) – promieniste fałdy skóry odbytu wytwarzane przez mięśniówkę zwieraczy
 
+
 === otrzewnowe-roznice
 t: Narządy wewnątrzotrzewnowe, zewnątrzotrzewnowe i wtórnie zewnątrzotrzewnowe – różnice
 cat: otrzewna
@@ -1265,6 +1440,7 @@ pri: 0
 grp: W bazie: 1×
 read: 170–172 | Narządy wewnątrz- i zewnątrzotrzewnowe
 read: 212 | Krezka grzbietowa po ukończonym rozwoju
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Porównanie | s. 170–171
 1. **Pokrycie otrzewną**
    - wewnątrzotrzewnowy (*situs intraperitonealis*) – całkowicie objęty otrzewną
@@ -1285,6 +1461,7 @@ read: 212 | Krezka grzbietowa po ukończonym rozwoju
    - pierwotnie zewnątrzotrzewnowe – nerki, nadnercza, moczowody, aorta
    - wtórnie zewnątrzotrzewnowe – dwunastnica (bez części górnej), okrężnica wstępująca i zstępująca, trzustka
 
+
 === krezki-lacina
 t: Nazwy krezek po łacinie
 cat: otrzewna
@@ -1293,6 +1470,7 @@ grp: W bazie: 1×
 read: 169–170 | Krezka – definicja
 read: 190–191 | Rozwój – odcinki krezek
 read: 180–185, 212 | Krezki u dorosłego
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólne | s. 169–170
 1. **Krezka** (*mesenterium*) – krezka grzbietowa (*mesenterium dorsale*) i krezka brzuszna (*mesenterium ventrale*)
 2. **Nasada krezki** (*radix mesenterii*)
@@ -1311,23 +1489,6 @@ read: 180–185, 212 | Krezki u dorosłego
 1. **Więzadło sierpowate wątroby** (*ligamentum falciforme hepatis*)
 2. **Sieć mniejsza** (*omentum minus*)
 
-=== przedsionek-jamy-ustnej
-t: Ograniczenia przedsionka jamy ustnej
-cat: ustna
-pri: 0
-grp: W bazie: 1×
-read: 31–37 | Przedsionek jamy ustnej
-## Przedsionek jamy ustnej (*vestibulum oris*) | s. 32–37
-1. **Kształt** – zewnętrzna, podkowiasta, pionowo ustawiona szczelinowata przestrzeń
-2. **Od zewnątrz (z przodu i z boków)** – wargi (*labia oris*) i policzki (*buccae*)
-   - do przodu otwiera się szparą ustną (*rima oris*)
-3. **Od wewnątrz** – wyrostki zębodołowe szczęk i część zębodołowa żuchwy z zębami; oddzielają go od jamy ustnej właściwej (*cavum oris proprium*)
-4. **U góry i u dołu** – sklepienie przedsionka górne i dolne (*fornix vestibuli superior*, *fornix vestibuli inferior*) – zagięcie błony śluzowej warg i policzków w błonę śluzową dziąseł
-   - wędzidełko wargi górnej i dolnej (*frenulum labii superioris*, *frenulum labii inferioris*) – niekompletnie dzielą sklepienia na połowę prawą i lewą
-5. **Połączenie z jamą ustną właściwą** – przy zwartych szczękach przestrzeń zazębowa (*spatium retrodentale*) między ostatnim zębem trzonowym a gałęzią żuchwy; przy otwartych obie części zlewają się
-6. **Części boczne** – jama policzkowa (*cavum buccale*)
-7. **Ściana policzkowa – 6 warstw** – skóra, tkanka tłuszczowa (poduszeczka tłuszczowa), powięź policzkowo-gardłowa, m. policzkowy, warstwa gruczołów, błona śluzowa
-8. **Uchodzą tu** – przewód przyusznicy (brodawka ślinowa górna, na wysokości 2. górnego zęba trzonowego) i drobne gruczoły ślinowe
 
 === ujscie-trabki
 t: Ograniczenia ujścia gardłowego trąbki słuchowej
@@ -1335,6 +1496,7 @@ cat: ustna
 pri: 0
 grp: W bazie: 1×
 read: 138–139 | Część nosowa gardła – ujście trąbki
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ujście gardłowe trąbki słuchowej (*ostium pharyngeum tubae auditivae*) | s. 138–139
 1. **Położenie** – ściana boczna części nosowej gardła, na wysokości tylnego końca małżowiny nosowej dolnej; u dorosłego ok. 1 cm powyżej podniebienia
 2. **Kształt** – wydłużony trójkąt (ok. 6 mm); od przodu, góry i tyłu objęte podkowiastą wyniosłością błony śluzowej
@@ -1346,6 +1508,7 @@ read: 138–139 | Część nosowa gardła – ujście trąbki
    - oddziela ujście od zachyłka gardłowego (*recessus pharyngeus*) położonego do tyłu
 5. **Od dołu – fałd dźwigacza** (*plica musculi levatoris*) – zwęża ujście w części dolnej; podłoże: dźwigacz podniebienia
 
+
 === powiez-gardlowo-podstawna
 t: Powięź gardłowo-podstawna
 cat: ustna
@@ -1353,6 +1516,7 @@ pri: 0
 grp: W bazie: 1×
 read: 143–144 | Błona włóknista gardła
 read: 148 | Zwieracz gardła górny – położenie
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Powięź (błona) gardłowo-podstawna (*membrana pharyngobasilaris*) | s. 143–144, 148
 1. **Czym jest** – część błony włóknistej gardła (*tunica fibrosa*), czyli tkanki podśluzowej
 2. **Gdzie** – w małej górnej części gardła pod podstawą czaszki, gdzie nie ma mięśniówki; tu ściana gardła na przestrzeni 1–2 cm składa się wyłącznie z warstwy łącznotkankowej – dlatego błona jest szczególnie gruba i zbita
@@ -1364,6 +1528,7 @@ read: 148 | Zwieracz gardła górny – położenie
    - przyczep obejmuje zachyłek gardłowy
 4. **Ku dołowi** – zbita tkanka błony włóknistej ustępuje włóknom sprężystym (powięź sprężysta, *fascia elastica*)
 
+
 === przejscia-jelito-cienkie
 t: Przejścia w jelicie cienkim
 cat: przewod
@@ -1372,6 +1537,7 @@ grp: W bazie: 1×
 read: 223–224, 245 | Odźwiernik, jelito cienkie – stosunki ogólne
 read: 247, 252–253 | Zgięcie dwunastniczo-jelitowe, jelito czcze i kręte
 read: 269–270 | Zastawka okrężnicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Przejścia | s. 224–270
 1. **Żołądek → dwunastnica** – odźwiernik (*pylorus*) z zastawką odźwiernika (*valvula pylori*); fałd błony śluzowej wywołany zgrubieniem warstwy okrężnej – zwieracz odźwiernika (*m. sphincter pylori*); nie dozwala na cofanie się miazgi do żołądka
 2. **Dwunastnica → jelito czcze** – zgięcie dwunastniczo-jelitowe (*flexura duodenojejunalis*) na lewym obwodzie 2. kręgu lędźwiowego; ostre, wyraźna granica
@@ -1385,6 +1551,7 @@ read: 269–270 | Zastawka okrężnicy
    - zapobiega cofaniu się treści z jelita grubego
 5. **Miejsca przytwierdzenia jelita ruchomego** – zgięcie dwunastniczo-jelitowe i przejście jelita krętego w grube
 
+
 === drogi-zolciowe-wewnatrz
 t: Przewody żółciowe wewnątrzwątrobowe
 cat: watroba
@@ -1392,6 +1559,7 @@ pri: 0
 grp: W bazie: 1×
 read: 317–318, 323 | Kanaliki i przewody żółciowe, drogi żółciowe wewnątrzwątrobne
 read: 324 | Gałęzie przewodu wątrobnego
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Drogi żółciowe wewnątrzwątrobne | s. 317–318, 323–324
 1. **Kanaliki żółciowe** – włosowate (międzykomórkowe, śródbeleczkowe), światło 1–2 µ tworzą rowki dwóch sąsiednich komórek wątrobnych; bez własnej ściany
 2. **Przewody żółciowe międzyzrazikowe** (*ductus biliferi*) – zaczynają się na krawędziach zrazików jako krótkie przewody początkowe (wstawki) z nabłonkiem kostkowym; dalej nabłonek wałeczkowaty
@@ -1402,6 +1570,7 @@ read: 324 | Gałęzie przewodu wątrobnego
 5. **Terytoria żółciowe** – bez ważniejszych gałęzi zespalających; niezależne od siebie
 6. **Naczynia zbaczające** (*vasa aberrantia hepatis*) – cienkie przewody tam, gdzie miąższ zanikł, zwłaszcza w więzadle trójkątnym lewym (przyczepek włóknisty)
 
+
 === przelyk-budowa
 t: Przełyk – budowa i unaczynienie
 cat: przewod
@@ -1410,6 +1579,7 @@ grp: W bazie: 1×
 read: 157–161 | Przełyk – stosunki ogólne
 read: 161–165 | Budowa ściany przełyku
 read: 166 | Naczynia przełyku
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 157–161
 1. **Przełyk** (*oesophagus*) – przewód mięśniowo-błoniasty, 23–25 cm; od 6. kręgu szyjnego do wpustu żołądka (10.–11. kręg piersiowy)
 2. **Części** – szyjna, piersiowa, brzuszna (1–3 cm)
@@ -1438,15 +1608,17 @@ read: 166 | Naczynia przełyku
    - w dolnej części zespolenia między układem ż. głównej górnej i ż. wrotnej; żyły mogą być żylakowato rozszerzone
 3. **Naczynia chłonne** – do głębokich węzłów szyjnych, węzłów śródpiersia tylnego i węzłów przy wpuście żołądka
 
+
 === segmenty-watroby
 t: Segmenty wątroby
 cat: watroba
 pri: 0
 grp: W bazie: 1×
 read: 304, 306–307, 324 | Płaty wątroby, podział naczyń
-note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie.
+note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Najbliższy fragment | s. 304, 306
 1. **Podział wg naczyń** – Bochenek (wyd. 1955) nie opisuje segmentów; podaje, że płaty w głębi dają się odgraniczyć tylko wg rozgałęzień naczyń, a płaszczyzna strzałkowa przez ż. główną dolną i dno pęcherzyka żółciowego dzieli wątrobę na dwie części prawie tej samej wagi, rozgraniczając obręby prawych i lewych gałęzi ż. wrotnej, t. wątrobnej i przewodu wątrobnego
+
 
 === siec-mniejsza
 t: Sieć mniejsza – części
@@ -1455,6 +1627,7 @@ pri: 0
 grp: W bazie: 1×
 read: 174 | Sieć mniejsza
 read: 208–209 | Sieć mniejsza po ukończeniu rozwoju
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Sieć mniejsza (*omentum minus*) | s. 174, 208–209
 1. **Pochodzenie** – tylny odcinek krezki brzusznej; ustawiona czołowo
 2. **Rozpięcie** – podwójna blaszka między powierzchnią dolną wątroby (tylna część dołu strzałkowego lewego i wnęka) a częścią brzuszną przełyku, krzywizną żołądka mniejszą i częścią górną dwunastnicy
@@ -1469,6 +1642,7 @@ read: 208–209 | Sieć mniejsza po ukończeniu rozwoju
 1. **Więzadło wątrobno-okrężnicze** (*ligamentum hepatocolicum*) – od pęcherzyka żółciowego do części zstępującej dwunastnicy lub do okrężnicy poprzecznej
 2. **Więzadło dwunastniczo-nerkowe** (*ligamentum duodenorenale*) – do przedniej powierzchni nerki
 
+
 === katnica-otrzewna
 t: Stosunek kątnicy do otrzewnej
 cat: otrzewna
@@ -1476,6 +1650,7 @@ pri: 0
 grp: W bazie: 1×
 read: 272–273 | Jelito ślepe – stosunek do otrzewnej
 read: 196–197 | Rozwój jelita ślepego
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Jelito ślepe (*caecum*) a otrzewna | s. 180, 196–197, 272–273
 1. **Zwykle (92%)** – jelito ślepe, tak samo jak wyrostek robaczkowy, całkowicie pokryte otrzewną (wewnątrzotrzewnowo), przeważnie jednak bez krezki
 2. **Rzadko (8%)** – otrzewna trzewna tylnego obwodu zrośnięta z otrzewną ścienną; ściana tylna leży wtedy zaotrzewnowo (znaczenie: ropnie zakątnicze)
@@ -1484,12 +1659,14 @@ read: 196–197 | Rozwój jelita ślepego
 5. **Wyrostek robaczkowy** (*processus vermiformis*) – ma krezeczkę (*mesenteriolum processus vermiformis*) po stronie przyśrodkowej; wzdłuż jej brzegu t. wyrostka robaczkowego
 6. **Zachyłki w otoczeniu** – zachyłek krętniczo-kątniczy górny i dolny (*recessus ileocaecalis superior*, *recessus ileocaecalis inferior*), zachyłki zakątnicze (*recessus retrocaecales*)
 
+
 === unaczynienie-podniebienia
 t: Unaczynienie podniebienia
 cat: naczynia-pok
 pri: 0
 grp: W bazie: 1×
 read: 133 | Naczynia i nerwy podniebienia
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice – trzy źródła | s. 133
 1. **T. podniebienna zstępująca** (gałąź t. szczękowej wewnętrznej)
    - t. podniebienna większa – przez otwór podniebienny większy do podniebienia twardego; gałęzie w rowkach podniebiennych
@@ -1500,6 +1677,7 @@ read: 133 | Naczynia i nerwy podniebienia
 1. **Żyły** – biegną z tętnicami do splotu skrzydłowego w dole podskroniowym; dalej przez żyły twarzowe do ż. szyjnej wewnętrznej
 2. **Naczynia chłonne** – do węzłów podżuchwowych i szyjnych głębokich górnych; liczne zespolenia z naczyniami chłonnymi dziąseł
 
+
 === unaczynienie-trzustki
 t: Unaczynienie trzustki
 cat: naczynia-pok
@@ -1507,6 +1685,7 @@ pri: 0
 grp: W bazie: 1×
 read: 346 | Naczynia trzustki
 read: 375–381, 538 | Tętnice i żyły trzustki – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice (t. V: s. 376–383) | s. 346
 1. **Głowa** – wieniec tętniczy z gałęzi przednich i tylnych:
    - t. trzustkowo-dwunastnicza górna (przednia i tylna) – z t. żołądkowo-dwunastniczej (od t. wątrobnej wspólnej)
@@ -1522,20 +1701,6 @@ read: 375–381, 538 | Tętnice i żyły trzustki – t. V
 ## Chłonka | s. 346
 1. **Węzły** – wzdłuż górnego brzegu do wnęki śledziony (*lymphonodi pancreaticolienales*) i dokoła głowy → węzły trzewne; trzustka ma najbardziej rozgałęziony odpływ limfy w jamie brzusznej
 
-=== wzor-uzebienia
-t: Wzór uzębienia stałego
-cat: ustna
-pri: 0
-grp: W bazie: 1×
-read: 40–42 | Rodzaje zębów, wzór zębów
-## Uzębienie stałe | s. 40–42
-1. **Liczba** – 32 zęby (*dentes permanentes*), po 16 w szczęce i w żuchwie
-2. **W każdej ćwiartce** – 2 siekacze (*dentes incisivi*), 1 kieł (*dentes canini*), 2 zęby przedtrzonowe (*dentes praemolares*), 3 zęby trzonowe (*dentes molares*)
-3. **Zapis** – rodzaje zębów oznacza się pierwszą literą nazwy łacińskiej: zęby stałe dużymi literami, mleczne małymi z dodatkiem d
-4. **Wzór pełny** – M3 P2 C1 I2 | I2 C1 P2 M3, ten sam w górze i w dole
-5. **Wzór dla połowy** – I2 C1 P2 M3 (nad kreską i pod kreską), krócej: 2, 1, 2, 3
-6. **Dla porównania – mleczne** – id2 cd1 md2, czyli 2, 1, 2 (20 zębów)
-7. **Numeracja praktyczna** – zęby w połowie łuku oznacza się 1–8, od siekacza przyśrodkowego do trzeciego zęba trzonowego
 
 === mikrokosmki
 t: Z czego powstają mikrokosmki
@@ -1543,9 +1708,10 @@ cat: przewod
 pri: 0
 grp: W bazie: 1×
 read: 262 | Nabłonek jelita cienkiego
-note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie.
+note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Najbliższy fragment | s. 262
 1. **Brzeżek prążkowany** – Bochenek (wyd. 1955) nie opisuje mikrokosmków; podaje tylko, że wolne powierzchnie komórek wałeczkowatych nabłonka jelitowego pokrywa tzw. brzeżek prążkowany, charakterystyczny dla komórek wchłaniających pokarm
+
 
 === zespolenia-tetnicze
 t: Zespolenia tętnicze przewodu pokarmowego
@@ -1555,6 +1721,7 @@ grp: W bazie: 1×
 read: 242 | Naczynia żołądka
 read: 379–390 | Obszary pnia trzewnego i tt. krezkowych, zespolenia wzdłuż cewy pokarmowej – t. V
 read: 296 | Naczynia odbytnicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zasada (t. V) | s. 388–390
 1. **Jeden układ** – wzdłuż całej cewy pokarmowej obwodowe zespolenia tętnicze łączą obszary pnia trzewnego, t. krezkowej górnej i dolnej oraz tętnic odbytnicy w jeden łańcuch; ogniwa mogą się wzajemnie zastępować
 2. **Zasięg** – od gardła (sploty naczyń przełyku) do odbytnicy: krew t. szyjnej zewnętrznej może się mieszać z krwią t. biodrowej wewnętrznej
@@ -1572,6 +1739,7 @@ read: 296 | Naczynia odbytnicy
 1. **Tętnice czynnościowo końcowe** – ostatnie gałązki do jelita nie zespalają się; przerwanie głównego dopływu prowadzi do obumarcia
 2. **Wątroba i śledziona** – tętnice typu końcowego
 
+
 === zespolenie-pepkowe
 t: Zespolenie pępkowe
 cat: naczynia-pok
@@ -1579,6 +1747,7 @@ pri: 0
 grp: W bazie: 1×
 read: 320–321 | Żyły przypępkowe
 read: 542–544 | Ż. pępkowa, żyły przypępkowe, zespolenia pępkowe – t. V
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zespolenie pępkowe (t. V: s. 542–543) | s. 320–321
 1. **Strona wrotna – żyły przypępkowe** (*venae parumbilicales*, Sappeya) – zaczynają się w żyłach skórnych dokoła pępka (i w żż. nabrzusznych); przez pierścień pępkowy lub kresę białą nad pępkiem wchodzą do więzadła sierpowatego
    - łączą się w 2 pnie biegnące po bokach więzadła obłego; jeden (lewy – ż. Burowa) wchodzi do więzadła obłego, które od tego miejsca pozostaje drożne, i uchodzi do lewej gałęzi ż. wrotnej; pozostałe zwykle wprost do miąższu wątroby
@@ -1589,6 +1758,7 @@ read: 542–544 | Ż. pępkowa, żyły przypępkowe, zespolenia pępkowe – t. 
 3. **Przy utrudnionym odpływie z ż. wrotnej** (np. marskość wątroby) – krew płynie odwrotnie, od wątroby ku ścianie brzucha, i dalej do układu ż. głównej górnej i dolnej
    - żyły dokoła pępka silnie się rozszerzają, wężowato, promieniście – głowa meduzy (*caput medusae*)
 
+
 === zwieracz-oddiego
 t: Zwieracz Oddiego
 cat: watroba
@@ -1596,6 +1766,7 @@ pri: 0
 grp: W bazie: 1×
 read: 252 | Brodawka dwunastnicy większa, uchyłek Vatera
 read: 332–334 | Ściana przewodów żółciowych, odpływ żółci
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zwieracz Oddiego (*sphincter Oddi*) | s. 252, 332–334
 1. **Budowa** – włókna mięśniowe okrężne przewodu żółciowego wspólnego tworzą 1/2–1 cm przed ujściem do dwunastnicy zamknięty pierścień, który przy samym ujściu na uchyłku Vatera silnie grubieje
 2. **Położenie** – obejmuje okrężnie uchyłek Vatera (*diverticulum Vateri*) w brodawce dwunastnicy większej
@@ -1605,41 +1776,6 @@ read: 332–334 | Ściana przewodów żółciowych, odpływ żółci
 4. **Unerwienie** – antagonistyczne włókna współczulne i przywspółczulne; u zwierząt podrażnienie n. błędnego rozkurcza zwieracz (i kurczy pęcherzyk), podrażnienie gałązek współczulnych – kurczy zwieracz
 5. **Uwaga** – mięśniówka dróg żółciowych poza ujściem nie tworzy całkowitych warstw; przewód trzustkowy ma u ujścia własny, nieco krótszy pierścień mięśniowy
 
-=== slinianki
-t: Ślinianki – dokładne omówienie, unaczynienie
-cat: ustna
-pri: 0
-grp: W bazie: 1×
-read: 84–93 | Gruczoły ślinowe
-## Podział | s. 84
-1. **Wielkie ślinianki** – przyuszna, podszczękowa (podżuchwowa), podjęzykowa
-2. **Małe gruczoły** – w przedsionku: wargowe, policzkowe, trzonowe; w jamie ustnej właściwej: językowe i podniebienne
-3. **Rodzaj wydzieliny** – czysto surowicze: przyusznica i gruczoły Ebnera; czysto śluzowe: podniebienne i nasady języka; mieszane: pozostałe (w tym podszczękowa i podjęzykowa)
-## Ślinianka przyuszna (*glandula parotis*) | s. 84–89
-1. **Cechy** – największa (20–30 g), szarożółta, miękka; jedyna wielka ślinianka czysto surowicza
-2. **Położenie** – przed uchem i przed brzegiem m. mostkowo-obojczykowo-sutkowego
-   - część powierzchowna – na gałęzi żuchwy i tylnym odcinku m. żwacza, od łuku jarzmowego do kąta żuchwy
-   - część głęboka – w dole zażuchwowym; może sięgać do przestrzeni przygardłowej
-3. **Torebka i komora** – powięź przedłużająca się na m. żwacz; w komorze: t. szyjna zewnętrzna (najgłębiej), ż. twarzowa tylna, n. twarzowy (najpowierzchowniej, splot przyuszniczy), węzły chłonne
-4. **Przewód przyuszniczy** (*ductus parotideus*, Stenona) – 3–5 cm; poprzecznie na m. żwaczu ok. 1 cm poniżej łuku jarzmowego, zagina się przy poduszeczce tłuszczowej, przebija m. policzkowy
-   - ujście: brodawka ślinowa górna (*papilla salivaris superior*) w przedsionku, na wysokości 2. górnego zęba trzonowego
-5. **Ślinianka przyuszna dodatkowa** (*glandula parotis accessoria*) – zraziki przy przewodzie na m. żwaczu
-6. **Naczynia** – tętnice: gałązki t. szyjnej zewnętrznej i t. skroniowej powierzchownej; żyły do ż. twarzowej tylnej (→ ż. twarzowa wspólna → ż. szyjna wewnętrzna); chłonka do węzłów szyjnych powierzchownych i głębokich górnych
-## Ślinianka podszczękowa (*glandula submaxillaris*) | s. 88–92
-1. **Cechy** – 10–15 g; gruczoł mieszany, wydziela głównie ślinę surowiczą; twardsza od przyusznicy
-2. **Położenie** – tylna część trójkąta podżuchwowego, pod przeponą jamy ustnej (m. żuchwowo-gnykowym); górno-boczna powierzchnia przylega do żuchwy (dołek podszczękowy), przyśrodkowa do m. żuchwowo-gnykowego i gnykowo-językowego
-   - torebka z dwóch blaszek powięzi szyi powierzchownej
-   - wyrostek górny owija się dokoła tylnego brzegu m. żuchwowo-gnykowego i styka się ze ślinianką podjęzykową
-3. **Przewód** (*ductus submaxillaris*, Whartona) – 5–6 cm; okrąża tylny brzeg m. żuchwowo-gnykowego, biegnie nad nim do przodu wzdłuż ślinianki podjęzykowej; krzyżuje go n. językowy
-   - ujście: brodawka podjęzykowa (*papilla sublingualis*), zwykle wspólnie z przewodem podjęzykowym większym
-4. **Naczynia** – tętnice: gałązki t. szczękowej zewnętrznej (żłobi bruzdę na gruczole) i t. językowej; żyły głównie do ż. językowej (na powierzchni dolno-bocznej biegnie ż. twarzowa przednia); chłonka do węzłów podżuchwowych, dalej szyjnych głębokich górnych
-## Ślinianka podjęzykowa (*glandula sublingualis*) | s. 92–93
-1. **Cechy** – najmniejsza (3–5 g); mieszana, głównie śluzowa; bez grubej torebki
-2. **Położenie** – na dnie jamy ustnej, na m. żuchwowo-gnykowym, pod błoną śluzową; przylega do trzonu żuchwy (dołek podjęzykowy); wytwarza fałd podjęzykowy (*plica sublingualis*)
-3. **Części**
-   - ślinianki podjęzykowe mniejsze (*glandulae sublinguales minores*), 5–20 – przewody podjęzykowe mniejsze (*ductus sublinguales minores*) uchodzą wzdłuż fałdu podjęzykowego
-   - ślinianka podjęzykowa większa (*glandula sublingualis major*) – przewód podjęzykowy większy (*ductus sublingualis major*) uchodzi na brodawce podjęzykowej z przewodem podszczękowym lub obok
-4. **Naczynia** – tętnice z t. podjęzykowej (od t. językowej); żyły do ż. językowej; chłonka do węzłów podżuchwowych, dalej szyjnych głębokich górnych
 
 === szczelina-pierwsza
 t: „Szczelina pierwsza” – co to jest (określenie z bazy)
@@ -1647,11 +1783,10 @@ cat: ustna
 pri: 0
 grp: W bazie: 1×
 read: 27–29 | Rozwój gardła – kieszonki skrzelowe
-note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie.
+note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Najbliższy fragment | s. 28–29
 1. **Kieszonki skrzelowe** – Bochenek nie używa określenia „szczelina pierwsza”; opisuje kieszonki skrzelowe: z pierwszej kieszonki zewnętrznej zachowuje się boczny odcinek, który przekształca się w przewód słuchowy zewnętrzny; pierwsza kieszonka wewnętrzna wytwarza trąbkę słuchową i jamę bębenkową
 
-# ===================== UKŁAD MOCZOWO-PŁCIOWY =====================
 === oslonki-jadra
 t: Osłonki jądra (po łacinie; tabelka)
 cat: meskie
@@ -1661,6 +1796,7 @@ read: 272–276 | Moszna i osłonki jądra oraz powrózka nasiennego
 read: 279 | Streszczenie – osłonki jądra
 en: lamina parietalis = Parietal layer of tunica vaginalis testis
 en: lamina visceralis = Visceral layer of tunica vaginalis testis
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Skąd się biorą | s. 272–273
 1. **Zstępowanie jądra** – jądro przechodzi przez kanał pachwinowy; przednia ściana brzucha uwypukla się wszystkimi warstwami, a kieszonka wędruje przed jądrem do worka mosznowego
 2. **W mosznie** – wszystkie warstwy przedniej ściany brzucha, od skóry do otrzewnej, jako osłonki powrózka nasiennego i jądra (*tunicae funiculi spermatici et testis*)
@@ -1705,6 +1841,7 @@ en: lamina visceralis = Visceral layer of tunica vaginalis testis
 5. Powięź nasienna zewnętrzna
 6. Skóra wraz z błoną kurczliwą
 
+
 === powrozek-sklad
 t: Powrózek nasienny – skład (po łacinie)
 cat: meskie
@@ -1712,6 +1849,7 @@ pri: 3
 grp: W bazie: 7×
 read: 277–279 | Powrózek nasienny
 read: 252 | Splot wiciowaty, naczynia chłonne jądra
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Czym jest | s. 277–278
 1. **Powrózek nasienny** (*funiculus spermaticus*) – zespół tworów, które przechodzą przez kanał pachwinowy, złączonych tkanką łączną
 2. **Początek** – pierścień pachwinowy głęboki: spotykają się tu naczynia jądrowe zstępujące z góry i część miedniczna nasieniowodu
@@ -1741,6 +1879,7 @@ read: 252 | Splot wiciowaty, naczynia chłonne jądra
 4. **Włókna autonomiczne** splotu podbrzusznego dolnego – do mięśniówki gładkiej powrózka i osłonek
 5. **Pasemka gładkich komórek mięśniowych** między naczyniami
 
+
 === nasieniowod-odcinki
 t: Nasieniowód – odcinki (części), zgięcia, gdzie i jak uchodzi do cewki moczowej
 cat: meskie
@@ -1748,6 +1887,7 @@ pri: 3
 grp: W bazie: 6×
 read: 257–263 | Nasieniowód, bańka, przewód wytryskowy
 read: 254, 297 | Zgięcie przy ogonie najądrza; wzgórek nasienny
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 257–259
 1. **Nasieniowód** (*ductus deferens*) – przedłużenie przewodu najądrza; w czasie wytrysku szybko przeprowadza nasienie do cewki moczowej
 2. **Wymiary** – długość wyprostowanego 50–60 cm; droga, którą przebywa, ok. 2/3 tej długości (odcinek początkowy jest kręty)
@@ -1780,6 +1920,7 @@ read: 254, 297 | Zgięcie przy ogonie najądrza; wzgórek nasienny
 4. **Zamknięcie** – przez napięcie mięśniówki; w wytrysku rozluźnia się, a w zwężonym przewodzie nasienie uzyskuje większą szybkość
 5. Od wzgórka nasiennego cewka jest przewodem moczowo-nasiennym
 
+
 === oslonki-nerki
 t: Osłonki nerki (opis powięzi nerkowej)
 cat: nerka
@@ -1789,6 +1930,7 @@ read: 176–180 | Osłonki nerki; umocowanie nerki
 en: tunica fibrosa = ~Fibrous layer of renal capsule
 en: lamina anterior = Anterior layer of renal fascia
 en: lamina posterior = Posterior layer of renal fascia
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Trzy osłonki (od zewnątrz) | s. 176
 1. **Powięź nerkowa** (*fascia renalis*) – łącznotkankowa błonka obejmująca torebkę tłuszczową; z przodu przylega do niej otrzewna
 2. **Torebka tłuszczowa** (*capsula adiposa*) – wspólna dla nerki i nadnercza
@@ -1825,6 +1967,7 @@ en: lamina posterior = Posterior layer of renal fascia
 1. Krótkie pasma od powięzi nerkowej do błony włóknistej przyczyniają się do umocowania nerki
 2. Torebka tłuszczowa, a zwłaszcza powięź nerkowa – wśród czynników umocowania nerki
 
+
 === wiezadla-macicy
 t: Więzadła macicy (po łacinie)
 cat: zenskie
@@ -1832,6 +1975,7 @@ pri: 3
 grp: W bazie: 6×
 read: 349–352 | Więzadło szerokie, umocowanie i więzadła macicy
 read: 317 | Twory odchodzące z kąta macicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Więzadło szerokie macicy (*ligamentum latum uteri*) | s. 349–351
 1. **Czym jest** – fałd otrzewnej z brzegów macicy do ściany bocznej miednicy; oba więzadła z macicą dzielą jamę otrzewnej miednicy małej na część przednią i tylną
 2. **Części** – krezka jajowodu (*mesosalpinx*), krezka jajnika (*mesovarium*), krezka macicy (*mesometrium*) – część dolna, największa
@@ -1855,6 +1999,7 @@ read: 317 | Twory odchodzące z kąta macicy
 1. Szyjka macicy leży w punkcie środkowym trzech pierwszych par – jest najsilniej umocowaną częścią macicy
 2. Z górnego końca brzegu bocznego macicy odchodzą trzy twory: jajowód, więzadło właściwe jajnika (*ligamentum ovarii proprium*) i więzadło obłe macicy
 
+
 === budowa-jadra
 t: Budowa jądra (zewnętrzna i wewnętrzna; także budowa wewnętrzna jajnika)
 cat: meskie
@@ -1864,6 +2009,7 @@ read: 237–241, 252–253 | Jądro – stosunki ogólne, budowa, streszczenie
 read: 319–323 | Jajnik – budowa
 en: lamina visceralis = Visceral layer of tunica vaginalis testis
 en: tunica albuginea = Tunica albuginea of testis
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Jądro – budowa zewnętrzna | s. 237–238
 1. **Kształt** – elipsoidalny, nieco spłaszczony
 2. **Powierzchnie** – boczna (*facies lateralis testis*) i przyśrodkowa (*facies medialis testis*), bardziej spłaszczona
@@ -1901,12 +2047,14 @@ en: tunica albuginea = Tunica albuginea of testis
 5. **Rdzeń** (*medulla ovarii*) – część środkowa, wiotka tkanka łączna z licznymi naczyniami
    - przy wnęce przerywa korę; pasemka mięśniówki gładkiej i szczątkowe kanaliki sieci jajnika (*rete ovarii*)
 
+
 === cewka-m-rozszerzenia
 t: Rozszerzenia (i zwężenia) cewki moczowej męskiej
 cat: nerka
 pri: 3
 grp: W bazie: 5×
 read: 296–299 | Cewka moczowa męska – światło, zwężenia, poszerzenia
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Trzy zwężenia (cieśnie) | s. 296
 1. **Ujście zewnętrzne cewki** (*ostium urethrae externum*) – średnica 5 mm; obejmuje je pierścień włóknisto-sprężysty
 2. **Ujście wewnętrzne cewki** (*ostium urethrae internum*) – wyjście z pęcherza; rolę odgrywa gładki zwieracz wewnętrzny
@@ -1922,6 +2070,7 @@ read: 296–299 | Cewka moczowa męska – światło, zwężenia, poszerzenia
 1. Ściany pustej cewki przylegają do siebie – szczelina; w części sterczowej półksiężycowata, dalej poprzeczna, w żołędzi i ujściu zewnętrznym strzałkowa
 2. **Rozszerzenie fizjologiczne** – przy przepływie moczu lub nasienia, przeciętnie do 8 mm; ściana daje się rozciągnąć bardziej
 
+
 === srom-skladniki
 t: Srom niewieści – składniki
 cat: zenskie
@@ -1929,6 +2078,7 @@ pri: 3
 grp: W bazie: 5×
 read: 377–378 | Zewnętrzne części płciowe kobiece – przegląd
 read: 384–392 | Wzgórek łonowy, wargi, przedsionek, łechtaczka, opuszki
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Czym jest | s. 377–378
 1. **Srom niewieści** (*pudendum femininum*) – zewnętrzne części płciowe kobiety (*partes genitales externae*); wyniosłość jajowata, długą osią przednio-tylna
 2. **Granice** – do przodu ściana brzucha, ku tyłowi krocze, bocznie powierzchnie przyśrodkowe ud
@@ -1950,6 +2100,7 @@ read: 384–392 | Wzgórek łonowy, wargi, przedsionek, łechtaczka, opuszki
 ## Bariery ochronne (wg Bochenka) | s. 378
 1. Wargi większe – pierwsza zapora; wargi mniejsze – drugi wał; błona dziewicza – trzecia zapora
 
+
 === macica-warstwy
 t: Budowa warstwowa macicy (po łacinie), mięśniówka macicy, omacicze
 cat: zenskie
@@ -1957,6 +2108,7 @@ pri: 2
 grp: W bazie: 4×
 read: 353–356 | Warstwy ściany macicy
 read: 348–349 | Stosunek macicy do otrzewnej
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Trzy warstwy ściany | s. 353
 1. **Błona surowicza** (*tunica serosa*) = omacicze (*perimetrium*)
 2. **Błona mięśniowa** (*tunica muscularis*) = mięsień maciczny (*myometrium*)
@@ -1985,6 +2137,7 @@ read: 348–349 | Stosunek macicy do otrzewnej
    - warstwa podstawowa i warstwa czynnościowa (tylko ona zmienia się w cyklu)
 3. **Szyjka** – twardsza, pofałdowana; rozgałęzione gruczoły szyjki (*glandulae cervicales*); śluz tworzy czop śluzowy szyjki
 
+
 === cewka-m-calosc
 t: Cewka moczowa męska – odcinki (części), zwężenia, rozszerzenia, zgięcia
 cat: nerka
@@ -1994,6 +2147,7 @@ read: 294–299 | Cewka moczowa męska
 en: pars intramuralis = Intramural part of male urethra
 en: pars fixa = ~Fixed part of male urethra
 en: pars mobilis = ~Mobile part of male urethra
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 294, 296
 1. **Cewka moczowa męska** (*urethra masculina*) – od ujścia wewnętrznego (*ostium urethrae internum*) do ujścia zewnętrznego (*ostium urethrae externum*) na żołędzi
 2. **Długość** – ok. 15–20 cm, zależnie od stanu prącia
@@ -2022,6 +2176,7 @@ en: pars mobilis = ~Mobile part of male urethra
 2. **Krzywizna podłonowa** (*curvatura subpubica*) – bliższa, wklęsła ku górze; tam, gdzie cewka przebija przeponę moczowo-płciową; stała
 3. **Krzywizna przedłonowa** (*curvatura prepubica*) – dalsza, wypukła ku górze, do przodu od kości łonowej; znika przy uniesieniu prącia i we wzwodzie
 
+
 === przymacicze
 t: Przymacicze – ograniczenia, zawartość (po łacinie)
 cat: zenskie
@@ -2029,7 +2184,7 @@ pri: 2
 grp: W bazie: 4×
 read: 350–351 | Więzadło szerokie, przymacicze, więzadło podstawowe
 read: 421–423 | Łącznotkankowa płyta naczyniowo-nerwowa
-note: Bochenek nie wylicza osobno „ograniczeń” przymacicza – położenie podano tak, jak wynika z opisu krezki macicy i płyty naczyniowo-nerwowej.
+note: Bochenek nie wylicza osobno „ograniczeń” przymacicza – położenie podano tak, jak wynika z opisu krezki macicy i płyty naczyniowo-nerwowej. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Czym jest | s. 350, 421
 1. **Przymacicze** (*parametrium*) – tkanka łączna z tłuszczem między obiema blaszkami krezki macicy (*mesometrium*), zwłaszcza wzdłuż brzegów macicy
 2. **Pochodzenie tkanki** – z dna miednicy między blaszki krezki wnika tkanka łączna z tłuszczem, przetkana gładkimi komórkami mięśniowymi i włóknami sprężystymi
@@ -2051,6 +2206,7 @@ note: Bochenek nie wylicza osobno „ograniczeń” przymacicza – położenie 
 2. Główny element aparatu wieszadłowego (więzadło podstawowe)
 3. Droga szerzenia się zapaleń z macicy – zapalenie przymacicza (*parametritis*)
 
+
 === unaczynienie-jajnika
 t: Unaczynienie jajnika
 cat: zenskie
@@ -2059,6 +2215,7 @@ grp: W bazie: 4×
 read: 329–330 | Jajnik – naczynia i nerwy
 read: 371–373, 407 | t. V – t. jajnikowa, gałąź jajnikowa t. macicznej
 read: 530 | t. V – ż. jajnikowa
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice – dwa źródła | s. 329
 1. **Tętnica jajnikowa** (*a. ovarica*) – dopływ główny, większy
 2. **Gałąź jajnikowa tętnicy macicznej** (*ramus ovaricus a. uterinae*) – dopływ mniejszy
@@ -2083,6 +2240,7 @@ read: 530 | t. V – ż. jajnikowa
 1. Z otoczenia pęcherzyków przez wnękę i krezkę, wzdłuż naczyń jajnikowych w więzadle wieszadłowym do węzłów lędźwiowych na aorcie i żyle głównej dolnej
 2. Słabszy odpływ ku dołowi do węzłów przymacicznych i biodrowych wewnętrznych
 
+
 === unaczynienie-nerki
 t: Unaczynienie nerki
 cat: nerka
@@ -2092,6 +2250,7 @@ read: 203–205 | Naczynia i nerwy nerki
 read: 369–371 | t. V – t. nerkowa
 en: vasa afferentia = ~Afferent arterioles
 en: vasa efferentia = ~Efferent arterioles
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnica nerkowa (*a. renalis*) | s. 203
 1. **Początek** – z bocznego obwodu aorty brzusznej, 1–2 cm poniżej t. krezkowej górnej; u dorosłego na wysokości chrząstki między 1 a 2 kręgiem lędźwiowym, prawie pod kątem prostym
 2. **Wymiary** – bardzo silna, krótka; średnica 6–8 mm; prawa dłuższa od lewej (ok. 1 cm), leży ku tyłowi od ż. głównej dolnej
@@ -2122,6 +2281,7 @@ en: vasa efferentia = ~Efferent arterioles
 1. Sieć powierzchowna (pod torebką włóknistą) i głęboka (wzdłuż żył międzyzrazikowych i międzypłatowych)
 2. Do węzłów nerkowych w korzeniu nerki, dalej do węzłów lędźwiowych
 
+
 === cewka-zenska
 t: Cewka moczowa żeńska – części, zwężenia, ujście zewnętrzne
 cat: nerka
@@ -2129,7 +2289,7 @@ pri: 2
 grp: W bazie: 3×
 read: 379–381 | Cewka moczowa kobieca
 read: 389 | Ujście zewnętrzne cewki moczowej
-note: Bochenek nie wylicza zwężeń cewki kobiecej – podaje tylko średnicę i miejsca najmocniejszego zamknięcia światła.
+note: Bochenek nie wylicza zwężeń cewki kobiecej – podaje tylko średnicę i miejsca najmocniejszego zamknięcia światła. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 en: m. sphincter vesicae = ~Smooth sphincter of bladder
 en: m. sphincter urethrae = Female external urethral sphincter
 en: pars libera = ~Free part of female urethra
@@ -2156,6 +2316,7 @@ en: pars fixa = ~Fixed part of female urethra
 3. **Kształt** – nieregularna, okrągława lub podłużna szczelina ograniczona ścianami bocznymi brodawki
 4. **Otoczenie** – na brodawce lub obok uchodzą przewody przycewkowe (*ductus paraurethrales*)
 
+
 === moczowod-czesci
 t: Moczowód – części i granice (co je oddziela), unaczynienie
 cat: nerka
@@ -2163,6 +2324,7 @@ pri: 2
 grp: W bazie: 3×
 read: 210–214 | Moczowód – stosunki ogólne, topografia
 read: 215 | Naczynia i nerwy moczowodu
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 210
 1. **Moczowód** (*ureter*) – z miedniczki nerkowej do pęcherza moczowego
 2. **Długość** – 27–30 cm (po wyprostowaniu do 35 cm); lewy nieco dłuższy
@@ -2187,6 +2349,7 @@ read: 215 | Naczynia i nerwy moczowodu
 1. **Żyły** – luźne sploty; w jamie brzusznej do żył jądrowych lub jajnikowych, w miednicy małej do żył biodrowych wewnętrznych
 2. **Naczynia chłonne** – do węzłów biodrowych wewnętrznych, biodrowych i lędźwiowych
 
+
 === pecherz-miesniowka
 t: Pęcherz moczowy – mięśniówka (podział mięśni)
 cat: nerka
@@ -2194,6 +2357,7 @@ pri: 2
 grp: W bazie: 3×
 read: 225–228 | Budowa ściany pęcherza – błona mięśniowa
 read: 224 | Mięśnie więzadeł pęcherza
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Błona mięśniowa – warstwy | s. 225–226
 1. **Układ** – pasma siatkowato łączące się z sobą, z sieciami sprężystymi; wg dawnego podziału trzy warstwy, nie dające się ściśle oddzielić
 2. **Warstwa zewnętrzna podłużna** – najwyraźniejsza na powierzchni przedniej i tylnej; zaczyna się na szczycie, gdzie pęczki przechodzą w więzadło pępkowe pośrodkowe (*ligamentum umbilicale medianum*)
@@ -2224,12 +2388,14 @@ read: 224 | Mięśnie więzadeł pęcherza
 1. Możliwe tylko przy równoczesnym rozluźnieniu zwieracza gładkiego i prążkowanego
 2. Mocz można dowolnie zatrzymać (zwieracz prążkowany), ale nie można go dowolnie oddać (skurcz wypieracza jest odruchowy)
 
+
 === wiezadla-jajnika
 t: Więzadła jajnika; umocowanie jajnika
 cat: zenskie
 pri: 2
 grp: W bazie: 3×
 read: 316–318 | Umocowanie jajnika i jego więzadła; ruchomość
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Trzy więzadła (+ czwarte pasmo) | s. 316
 1. Więzadło właściwe jajnika, krezka jajnika, więzadło wieszadłowe jajnika; za czwarte pasmo może uchodzić strzępek jajnikowy
 ## Więzadło właściwe jajnika (*ligamentum ovarii proprium*) | s. 316–317
@@ -2257,6 +2423,7 @@ read: 316–318 | Umocowanie jajnika i jego więzadła; ruchomość
 1. Jajnik bardzo ruchomy – sprężyście zawieszony; ustawienie czynnie regulują więzadło właściwe i wieszadłowe
 2. Ruchy głównie wokół osi przez brzeg krezkowy, jak okiennica na zawiasach; przesuwa się razem z więzadłem szerokim
 
+
 === wiezadlo-szerokie
 t: Więzadło szerokie macicy – części (krezki), co je tworzy, składniki
 cat: zenskie
@@ -2265,6 +2432,7 @@ grp: W bazie: 3×
 read: 350, 421–422 | Więzadło szerokie; płyta naczyniowo-nerwowa
 read: 317, 333, 352, 377 | Krezka jajnika, krezka jajowodu, więzadło obłe, nadjajnik
 read: 184 | t. III – otrzewna w miednicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Co je tworzy | s. 350, 421
 1. **Więzadło szerokie macicy** (*ligamentum latum uteri*) – czołowy fałd otrzewnej, podwójna blaszka, z brzegów bocznych macicy do ściany bocznej miednicy małej
 2. **Blaszki** – przednia i tylna (*lamina anterior et posterior ligamenti lati*)
@@ -2285,6 +2453,7 @@ read: 184 | t. III – otrzewna w miednicy
 1. Przewodzi naczynia i nerwy: do macicy przez krezkę macicy, do jajnika przez krezkę jajnika, do jajowodu przez krezkę jajowodu
 2. Rola mechaniczna (umocowanie) znacznie mniejsza niż więzadeł aparatu wieszadłowego
 
+
 === cewka-m-zgiecia
 t: Zgięcia cewki moczowej męskiej (po łacinie)
 cat: nerka
@@ -2293,6 +2462,7 @@ grp: W bazie: 3×
 read: 294–295, 298 | Cewka moczowa – kierunek, krzywizny
 en: pars fixa = ~Fixed part of male urethra
 en: pars mobilis = ~Mobile part of male urethra
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Dwie krzywizny | s. 294
 1. **Kształt** – przy zwisającym prąciu cewka wygina się dwukrotnie w kształcie litery S; wygięcia określa się względem kości łonowej
 2. **Krzywizna podłonowa** (*curvatura subpubica*) – bliższa, wklęsła ku górze
@@ -2306,12 +2476,14 @@ en: pars mobilis = ~Mobile part of male urethra
 2. **Cewnikowanie** – prącie unosi się i przykłada do ściany brzucha; przy krzywiźnie podłonowej powoli się je opuszcza; w odcinku podprzeponowym cewnik musi zmienić kierunek
 3. **Podział na część ustaloną** (*pars fixa*) i ruchomą (*pars mobilis*) – granicą jest wierzchołek krzywizny przedłonowej (s. 296)
 
+
 === cewka-m-zwezenia
 t: Zwężenia cewki moczowej (męskiej)
 cat: nerka
 pri: 2
 grp: W bazie: 3×
 read: 296, 298 | Cewka moczowa męska – zwężenia (cieśnie)
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Trzy zwężenia (cieśnie) | s. 296
 1. **Ujście zewnętrzne cewki** (*ostium urethrae externum*) – średnica 5 mm
    - obejmuje je pierścień włóknisto-sprężysty, który przeciwstawia się silniejszemu poszerzeniu
@@ -2324,12 +2496,14 @@ read: 296, 298 | Cewka moczowa męska – zwężenia (cieśnie)
 1. Fizjologiczne rozszerzenie przy przepływie moczu lub nasienia – przeciętnie do 8 mm
 2. Ściana jest bardziej rozciągliwa – można wprowadzić narzędzie o większej średnicy
 
+
 === analogie-oslonek
 t: Analogie osłonek jądra do warstw ściany brzucha
 cat: meskie
 pri: 1
 grp: W bazie: 2×
 read: 272–275 | Moszna i osłonki jądra – tabela i opis
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Skąd analogia | s. 272
 1. Jądro schodzi do moszny przez kanał pachwinowy; przednia ściana brzucha uwypukla się wszystkimi warstwami, kieszonka wędruje przed jądrem do worka mosznowego
 2. Dlatego w mosznie są wszystkie warstwy przedniej ściany brzucha – od skóry do otrzewnej
@@ -2347,6 +2521,7 @@ read: 272–275 | Moszna i osłonki jądra – tabela i opis
 3. **Dźwigacz jądra** – prążkowane włókna z m. skośnego wewnętrznego i m. poprzecznego brzucha; u kobiety podobne włókna dochodzą do więzadła obłego macicy (s. 352)
 4. **Trzy osłony wg pochodzenia** – surowicza (z otrzewnej), mięśniowo-powięziowa (z warstw ściany brzucha), skórna (właściwa ściana moszny)
 
+
 === czesci-jajowodu
 t: Części jajowodu
 cat: zenskie
@@ -2354,6 +2529,7 @@ pri: 1
 grp: W bazie: 2×
 read: 331–333 | Jajowód – części składowe i wymiary
 en: pars intramuralis = Intramural part of uterine tube
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 331
 1. **Jajowód, trąbka maciczna** (*tuba uterina*) – parzysty przewód od końca jajowodowego jajnika do górnego kąta macicy
 2. **Długość** – 14–20 cm; grubość przy macicy 3–4 mm, u końca bocznego 8–9 mm
@@ -2370,12 +2546,14 @@ en: pars intramuralis = Intramural part of uterine tube
 ## Część wolna | s. 331
 1. **Część wolna** (*pars libera*) – lejek, bańka i cieśń; położona wewnątrzotrzewnowo, w górnym brzegu więzadła szerokiego (krezka jajowodu, *mesosalpinx*)
 
+
 === moczowod-zwezenia
 t: Moczowód – zwężenia, zgięcia
 cat: nerka
 pri: 1
 grp: W bazie: 2×
 read: 210–211 | Moczowód – kształt i światło
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zgięcia | s. 210
 1. **Zgięcie nerkowe albo pierwsze** (*flexura renalis s. prima*) – u początku, w przejściu miedniczki w moczowód; wyraźne przy wypełnieniu; może tu uwięznąć kamień
 2. **Zgięcie brzeżne albo drugie** (*flexura marginalis s. secunda*) – na granicy części brzusznej i miednicznej, odpowiednio do kąta między miednicą większą i mniejszą; wielkość bardzo zmienna
@@ -2390,12 +2568,14 @@ read: 210–211 | Moczowód – kształt i światło
 2. **„Szyjka moczowodu”** – opisywane zwężenie w przejściu miedniczki w moczowód w rzeczywistości nie występuje (pyelografia: światło równomierne)
 3. Szerokość moczowodu 0,5–0,8 cm; bardzo rozciągliwy
 
+
 === polozenie-macicy
 t: Położenie macicy – przodopochylenie i przodozgięcie
 cat: zenskie
 pri: 1
 grp: W bazie: 2×
 read: 345–348 | Statyka macicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Definicje | s. 346
 1. **Pochylenie** – kąt między długą osią macicy (lub trzonu) a pochwą
    - przodopochylenie (*anteversio uteri*) – pochylenie ku przodowi
@@ -2419,6 +2599,7 @@ read: 345–348 | Statyka macicy
 4. **Silne przodozgięcie** – już objaw chorobowy (kanał macicy niedrożny); tyłozgięcie z tyłopochyleniem – położenie patologiczne
 5. **U płodu i noworodka** – macica wyżej, przodopochylenie i przodozgięcie zaledwie zaznaczone
 
+
 === zstepowanie-jadra
 t: Rozwój osłonki pochwowej jądra; zstępowanie jądra
 cat: meskie
@@ -2427,6 +2608,7 @@ grp: W bazie: 2×
 read: 271–272 | Zstępowanie jąder
 read: 274, 276 | Osłonka pochwowa, znaczenie osłonek
 read: 242–243 | Wnętrostwo
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Położenie wyjściowe | s. 271–272
 1. **2 miesiąc** – jądro wrzecionowate, od 6 kręgu piersiowego do okolicy krzyżowej; w fałdzie otrzewnej, oddzielone od pranercza krezką jądra (*mesorchium*)
 2. **Jądrowód** (*gubernaculum testis*) – od 2 miesiąca łączy dolny biegun jądra z dolnym odcinkiem ściany brzucha (miejsce późniejszego pierścienia pachwinowego głębokiego)
@@ -2451,13 +2633,14 @@ read: 242–243 | Wnętrostwo
 1. **Zatrzymanie jądra** (*retentio testis*) – w jamie brzusznej (*retentio abdominalis*) lub w kanale pachwinowym (*retentio inguinalis*); wnętrostwo (*kryptorchismus*)
 2. Jądro zatrzymane nie wytwarza plemników; w mosznie temperatura o 2,5–4° niższa niż w jamie brzusznej (s. 276)
 
+
 === tetniczki-ludwiga
 t: Tętniczki Ludwiga
 cat: nerka
 pri: 1
 grp: W bazie: 2×
 read: 203 | Naczynia nerki – tętnice
-note: Bochenek nie podaje łacińskiej nazwy tętniczek Ludwiga.
+note: Bochenek nie podaje łacińskiej nazwy tętniczek Ludwiga. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 en: vasa afferentia = ~Afferent arterioles
 en: vasa efferentia = ~Efferent arterioles
 ## Co to jest | s. 203
@@ -2468,13 +2651,14 @@ en: vasa efferentia = ~Efferent arterioles
 2. Gdy z powodu zamknięcia tętniczek doprowadzających poszczególne kłębki są wyłączone, sieć włosowata jest zaopatrywana przez tętniczki Ludwiga
 3. Zamknięcie naczynia doprowadzającego – przez komórki „poduszeczki biegunowej” w jego ścianie, które pęczniejąc zamykają światło (s. 195–196)
 
+
 === tetniczki-proste
 t: Tętniczki proste prawdziwe i rzekome – nazwy łacińskie, z czego powstają, w co się przekształcają
 cat: nerka
 pri: 1
 grp: W bazie: 2×
 read: 203–204 | Naczynia nerki – tętniczki i żyłki proste
-note: Bochenek nie pisze wprost, „w co się przekształcają” tętniczki proste – podaje tylko, że zaopatrują rdzeń, a z naczyń włosowatych rdzenia powstają żyłki proste.
+note: Bochenek nie pisze wprost, „w co się przekształcają” tętniczki proste – podaje tylko, że zaopatrują rdzeń, a z naczyń włosowatych rdzenia powstają żyłki proste. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 en: vasa efferentia = ~Efferent arterioles
 ## Nazwy i pochodzenie | s. 203
 1. **Tętniczki proste** – zaopatrują rdzeń piramid
@@ -2486,6 +2670,7 @@ en: vasa efferentia = ~Efferent arterioles
 ## Uwaga | s. 196
 1. Naczynie odprowadzające kłębka jest znowu naczyniem tętniczym – kłębek tworzy „siatkę dziwną” (*rete mirabile*); stąd tętniczki od niego odchodzące są także tętniczkami
 
+
 === unaczynienie-macicy
 t: Unaczynienie macicy; części tętnicy macicznej
 cat: zenskie
@@ -2493,6 +2678,7 @@ pri: 1
 grp: W bazie: 2×
 read: 365–367 | Naczynia i nerwy macicy
 read: 406–407 | t. V – t. maciczna
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnica maciczna (*a. uterina*) | s. 365
 1. **Początek** – jedna z najsilniejszych gałęzi trzewnych t. biodrowej wewnętrznej; najczęściej samodzielnie z jej pnia przedniego
 2. **Zasięg** – zaopatruje macicę, w znacznym stopniu także jajnik, jajowód i pochwę; odpowiada t. nasieniowodu u mężczyzny
@@ -2521,6 +2707,7 @@ read: 406–407 | t. V – t. maciczna
 2. Z dolnej części trzonu i szyjki – do węzłów przymacicznych i biodrowych wewnętrznych
 3. Czasem wzdłuż więzadła obłego do węzłów pachwinowych powierzchownych
 
+
 === unaczynienie-nasieniowodu
 t: Unaczynienie nasieniowodu; tętnica jądrowa i tętnica nasieniowodu – skąd odchodzą
 cat: meskie
@@ -2528,6 +2715,7 @@ pri: 1
 grp: W bazie: 2×
 read: 251, 262–263 | Naczynia jądra; naczynia nasieniowodu i bańki
 read: 371–372, 406 | t. V – t. jądrowa, t. nasieniowodu
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnica nasieniowodu (*a. ductus deferentis*) | s. 262
 1. **Skąd** – w miednicy małej od t. biodrowej wewnętrznej (z pnia przedniego, między t. pępkową a t. pęcherzową dolną) lub często z jej gałęzi: t. pępkowej albo t. pęcherzowej dolnej
 2. **Przebieg** – do przodu i ku dołowi, krzyżuje moczowód od przodu; dochodzi do nasieniowodu przy bocznej powierzchni pęcherza
@@ -2546,6 +2734,7 @@ read: 371–372, 406 | t. V – t. jądrowa, t. nasieniowodu
 1. **Żyły** – do splotu wiciowatego (*plexus pampiniformis*) w powrózku i do splotu żylnego pęcherzowego w miednicy
 2. **Naczynia chłonne** – do węzłów lędźwiowych
 
+
 === douglas
 t: Zagłębienie odbytniczo-maciczne (Douglasa)
 cat: miednica
@@ -2554,6 +2743,7 @@ grp: W bazie: 2×
 read: 349–350, 353 | Stosunek macicy do otrzewnej
 read: 372–373 | Pochwa – stosunek do otrzewnej
 read: 184 | t. III – otrzewna w miednicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Czym jest | s. 349
 1. **Zagłębienie odbytniczo-maciczne** (*excavatio rectouterina s. Douglasi*) – tylne, głębsze z dwóch zagłębień, na które macica dzieli zagłębienie odbytniczo-pęcherzowe w miednicy kobiecej
 2. **Powstanie** – otrzewna z tylnej ściany pochwy przerzuca się na przednią ścianę odbytnicy, mniej więcej na wysokości 1 kręgu guzicznego (s. 349)
@@ -2573,6 +2763,7 @@ read: 184 | t. III – otrzewna w miednicy
 2. Przebicie tylnej ściany pochwy w obrębie sklepienia otwiera jamę otrzewnej
 3. Od góry prowadzi dostęp do przestrzeni odbytniczo-pochwowej (s. 423)
 
+
 === budowa-jajnika
 t: Budowa jajnika (pęcherzyki po łacinie)
 cat: zenskie
@@ -2583,6 +2774,7 @@ read: 319–326 | Budowa jajnika; dojrzewanie pęcherzyków
 en: tunica externa = ~Theca externa
 en: tunica interna = ~Theca interna
 en: tunica albuginea = Tunica albuginea of ovary
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Budowa zewnętrzna | s. 315
 1. **Jajnik** (*ovarium*) – kształt migdałowaty
 2. **Powierzchnie** – przyśrodkowa i boczna (*facies medialis et lateralis*)
@@ -2610,12 +2802,14 @@ en: tunica albuginea = Tunica albuginea of ovary
 2. **Ciałko żółte** (*corpus luteum*) – menstruacyjne lub ciążowe (*corpus luteum graviditatis*); wydziela progesteron
 3. **Ciałko białawe** – po zaniku ciałka żółtego: menstruacyjne (*corpus albicans menstruationis*) lub ciążowe (*corpus albicans graviditatis*), po którym zostaje blizna
 
+
 === budowa-najadrza
 t: Budowa najądrza
 cat: meskie
 pri: 0
 grp: W bazie: 1×
 read: 253–257 | Najądrze
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 253–254
 1. **Najądrze** (*epididymis*) – na tylno-górnym pasie powierzchni jądra, od końca górnego wzdłuż brzegu tylnego; jak grzebień hełmu
 2. **Nie jest częścią jądra** – samodzielny układ przewodów, magazyn nasienia
@@ -2647,6 +2841,7 @@ read: 253–257 | Najądrze
 1. Tętnice i żyły – te same, które zaopatrują jądro
 2. Naczynia chłonne – głównie do powierzchownych węzłów pachwinowych
 
+
 === budowa-narzadow-plciowych
 t: Budowa narządów płciowych (jądro, macica)
 cat: meskie
@@ -2655,6 +2850,7 @@ grp: W bazie: 1×
 read: 237–241 | Jądro – stosunki ogólne i budowa
 read: 340–343, 353–356 | Macica – części, jama, warstwy ściany
 en: lamina visceralis = Visceral layer of tunica vaginalis testis
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Jądro – budowa zewnętrzna | s. 237–238
 1. **Jądro** (*testis*) – elipsoidalne; powierzchnia boczna i przyśrodkowa, brzeg przedni i tylny, koniec górny i dolny
 2. **Najądrze** przylega do końca górnego i brzegu tylnego; tu też krezka jądra (*mesorchium*) z naczyniami i nerwami
@@ -2679,12 +2875,14 @@ en: lamina visceralis = Visceral layer of tunica vaginalis testis
 2. **Mięsień maciczny** (*myometrium*) – najgrubszy (1–1,5 cm); warstwy nadnaczyniowa, naczyniowa, podnaczyniowa
 3. **Błona śluzowa** (*endometrium*) – bez tkanki podśluzowej; gruczoły maciczne (*glandulae uterinae*), w szyjce gruczoły szyjki (*glandulae cervicales*)
 
+
 === budowa-nasieniowodu
 t: Budowa nasieniowodu
 cat: meskie
 pri: 0
 grp: W bazie: 1×
 read: 257–261 | Nasieniowód – stosunki ogólne, ściana, bańka
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 257–259
 1. **Nasieniowód** (*ductus deferens*) – przedłużenie przewodu najądrza; przeprowadza nasienie do cewki moczowej
 2. **Wymiary** – długość 50–60 cm; wymiar poprzeczny ok. 3 mm, światło 0,5 mm; ściana bardzo gruba i twarda – wyczuwalny w powrózku
@@ -2707,6 +2905,7 @@ read: 257–261 | Nasieniowód – stosunki ogólne, ściana, bańka
 1. **Przewód wytryskowy** (*ductus ejaculatorius*) – po połączeniu z przewodem wydalającym pęcherzyka nasiennego; 2 cm; przez gruczoł krokowy do wzgórka nasiennego
 2. **Ściana** – drobne fałdziki, nabłonek przeważnie jednowarstwowy wałeczkowaty; mięśniówka początkowo okrężna (rodzaj zwieracza), dalej mięśniówka sterczu; błona zewnętrzna z gęstymi splotami żylnymi
 
+
 === cewnikowanie
 t: Cewnikowanie
 cat: nerka
@@ -2714,7 +2913,7 @@ pri: 0
 grp: W bazie: 1×
 read: 294–298 | Cewka moczowa męska – kierunek, poszerzenia, odcinek podprzeponowy
 read: 380 | Cewka moczowa kobieca – kierunek
-note: Bochenek nie opisuje cewnikowania jako zabiegu – podaje tylko anatomiczne wskazówki przy opisie cewki.
+note: Bochenek nie opisuje cewnikowania jako zabiegu – podaje tylko anatomiczne wskazówki przy opisie cewki. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Cewka męska – na co zwrócić uwagę | s. 294–298
 1. **Kształt litery S** – krzywizna podłonowa (*curvatura subpubica*) stała, przedłonowa (*curvatura prepubica*) znika przy uniesieniu prącia
 2. **Sztywny cewnik** – musi być dostosowany do mniej więcej niezmiennej krzywizny podłonowej
@@ -2731,12 +2930,14 @@ note: Bochenek nie opisuje cewnikowania jako zabiegu – podaje tylko anatomiczn
 2. W położeniu na plecach układa się prawie poziomo – cewnik należy wprowadzać poziomo
 3. Ujście zewnętrzne na brodawce cewkowej w przedsionku pochwy, ok. 2,5 cm za łechtaczką (s. 389)
 
+
 === cialko-nerkowe
 t: Ciałko nerkowe – budowa (po łacinie)
 cat: nerka
 pri: 0
 grp: W bazie: 1×
 read: 194–196 | Budowa nefronu – ciałko nerkowe
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 194–195
 1. **Ciałko nerkowe** (*corpusculum renis s. Malpighi*) – kłębek z torebką; początek nefronu
 2. **Położenie** – w korze (część skłębiona), zgrupowane wokół tętnic międzyzrazikowych; 5–6 w 1 mm³
@@ -2757,6 +2958,7 @@ read: 194–196 | Budowa nefronu – ciałko nerkowe
 ## Czynność | s. 198–199
 1. Przez ścianę włośniczek kłębka jak przez ultrafiltr przesącza się do komory ciałka woda i drobnocząsteczkowe składniki osocza – „mocz pierwotny” (bez białka), ok. 20 litrów na dobę
 
+
 === przekroj-pracia
 t: Co widać na przekroju poprzecznym prącia
 cat: meskie
@@ -2764,6 +2966,7 @@ pri: 0
 grp: W bazie: 1×
 read: 282–288 | Budowa prącia, osłonki prącia; ryc. 151–153
 en: tunica albuginea = Tunica albuginea of corpora cavernosa penis
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Przekrój trzonu (ryc. 151) – od zewnątrz | s. 286–288
 1. **Skóra** (*cutis*) – cienka, bez tkanki tłuszczowej
 2. **Osłonka mięśniowa** (*tunica muscularis*), błona kurczliwa prącia (*tunica dartos penis*) – siatkowate wiązki mięśni gładkich
@@ -2787,6 +2990,7 @@ en: tunica albuginea = Tunica albuginea of corpora cavernosa penis
 1. **Część bliższa żołędzi** – napletek (*preputium*), żołądź (*glans penis*) obejmująca przednie końce ciał jamistych, ciało gąbczaste z cewką
 2. **Część dalsza żołędzi** – skóra, cienka błona biaława, dół łódkowaty cewki (*fossa navicularis urethrae*) jako szczelina strzałkowa, przegroda żołędzi (*septum glandis*)
 
+
 === droga-plemnika
 t: Droga plemnika
 cat: meskie
@@ -2795,6 +2999,7 @@ grp: W bazie: 1×
 read: 232–233 | Droga nasienia
 read: 239–241, 254–262, 297 | Jądro, najądrze, nasieniowód, przewód wytryskowy, wzgórek nasienny
 read: 337–338 | Zapłodnienie – plemniki w drogach rodnych kobiety
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## W jądrze | s. 240–241
 1. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – tu powstają plemniki
 2. **Cewki nasienne proste** (*tubuli seminiferi recti*) – pierwsze odcinki dróg wyprowadzających
@@ -2819,6 +3024,7 @@ read: 337–338 | Zapłodnienie – plemniki w drogach rodnych kobiety
 2. Wędrówka do jajowodu – ok. 2 godziny
 3. Zapłodnienie z reguły w bańce jajowodu; plemniki zdolne do zapłodnienia nie dłużej niż 2–3 dni
 
+
 === gruczol-krokowy
 t: Gruczoł krokowy
 cat: meskie
@@ -2827,6 +3033,7 @@ grp: W bazie: 1×
 read: 300–305 | Gruczoł krokowy
 read: 306 | Naczynia gruczołu krokowego
 en: facies superior = Base of prostate
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 300
 1. **Gruczoł krokowy, stercz** (*prostata*) – nieparzysty narząd mięśniowo-gruczołowy; czynnościowo należy do układu płciowego
 2. **Położenie** – w miednicy małej, poniżej pęcherza, powyżej przepony moczowo-płciowej, za dolną częścią spojenia łonowego, przed bańką odbytnicy; obejmuje część sterczową cewki
@@ -2857,6 +3064,7 @@ en: facies superior = Base of prostate
 1. Tętnice – z tt. pęcherzowych dolnych, częściowo z t. odbytniczej dolnej
 2. Żyły – do splotu sterczowego
 
+
 === procent-cialek
 t: Jaki procent ciałek nerkowych działa w zdrowej nerce
 cat: nerka
@@ -2864,11 +3072,12 @@ pri: 0
 grp: W bazie: 1×
 read: 195–196, 203 | Ciałko nerkowe – poduszeczka biegunowa; tętniczki Ludwiga
 read: 182 | Przerost nerki
-note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie.
+note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Najbliższe fragmenty | s. 182, 195–196, 203
 1. **Wyłączanie kłębków** – komórki poduszeczki biegunowej naczynia doprowadzającego mogą zamknąć jego światło i wyłączyć kłębek na pewien czas; sieć włosowatą kory zaopatrują wtedy tętniczki Ludwiga
 2. **Liczba** – 1–1,5 mln nefronów w każdej nerce; ciałka nerkowe 5–6 w 1 mm³ kory
 3. **Rezerwa** – u ssaków minimum tkanki nerkowej koniecznej do życia to ok. 1/2 nerki; człowiek może żyć z jedną nerką
+
 
 === macica-calosc
 t: Macica – budowa warstwowa (po łacinie), unaczynienie, więzadła
@@ -2878,6 +3087,7 @@ grp: W bazie: 1×
 read: 353–356 | Warstwy ściany macicy
 read: 365–367 | Naczynia macicy
 read: 349–352 | Więzadło szerokie, umocowanie i więzadła macicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Budowa warstwowa | s. 353–356
 1. **Błona surowicza** (*tunica serosa*), omacicze (*perimetrium*) – otrzewna; jednowarstwowy nabłonek płaski (*mesothelium*) na cienkiej tkance łącznej; nieprzesuwalnie złączona z mięśniówką
 2. **Błona mięśniowa** (*tunica muscularis*), mięsień maciczny (*myometrium*) – najgrubsza, 1–1,5 cm
@@ -2900,12 +3110,14 @@ read: 349–352 | Więzadło szerokie, umocowanie i więzadła macicy
 4. **Więzadło odbytniczo-maciczne** (*ligamentum rectouterinum*) – do kości krzyżowej (4 krąg krzyżowy); wypukla fałd odbytniczo-maciczny
 5. **Więzadło obłe macicy** (*ligamentum teres uteri*) – przez kanał pachwinowy do warg sromowych większych i wzgórka łonowego
 
+
 === nefron
 t: Nefron
 cat: nerka
 pri: 0
 grp: W bazie: 1×
 read: 194–199 | Budowa szczegółowa nerki – nefron, cewka zbiorcza
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Kanalik nerkowy | s. 194
 1. **Kanaliki nerkowe** (*tubuli renales*) – długość ok. 5 cm; jednowarstwowy nabłonek
 2. **Dwie części rozwojowo różne** – wydzielnicza: nefron; wyprowadzająca: cewka zbiorcza
@@ -2930,6 +3142,7 @@ read: 194–199 | Budowa szczegółowa nerki – nefron, cewka zbiorcza
 1. Kłębek – przesączanie „moczu pierwotnego” (bez białka), ok. 20 litrów na dobę
 2. Dalsze odcinki – wchłanianie zwrotne wody, cukru, jonów sodu, potasu i chloru; mocz ostateczny ok. 1,5 l na dobę
 
+
 === otrzewna
 t: Otrzewna
 cat: miednica
@@ -2938,6 +3151,7 @@ grp: W bazie: 1×
 read: 168–172 | t. III – Otrzewna, uwagi wstępne
 read: 218–219 | t. III – Budowa i znaczenie otrzewnej
 read: 184–185 | t. III – Otrzewna w miednicy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Czym jest | s. 168–169
 1. **Otrzewna** (*peritoneum*) – największa błona surowicza ustroju; worek wyściełający jamę brzuszną i jamę miednicy i pokrywający narządy
 2. **Otrzewna ścienna** (*peritoneum parietale*) – wyściela ściany jamy brzusznej i miednicy
@@ -2966,6 +3180,7 @@ read: 184–185 | t. III – Otrzewna w miednicy
 2. **Kobieta** – macica dzieli je na zagłębienie pęcherzowo-maciczne (*excavatio vesicouterina*) i odbytniczo-maciczne (*excavatio rectouterina*)
 3. **Więzadło szerokie macicy** (*ligamentum latum uteri*) – fałd z brzegów macicy do ściany miednicy
 
+
 === pochwa-budowa
 t: Pochwa – budowa
 cat: zenskie
@@ -2973,6 +3188,7 @@ pri: 0
 grp: W bazie: 1×
 read: 369–371 | Pochwa – stosunki ogólne
 read: 373–375 | Budowa pochwy
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 369
 1. **Pochwa** (*vagina*) – przewód mięśniowo-błoniasty, długi, szeroki, bardzo rozciągliwy i sprężysty; z połączonych dolnych odcinków przewodów przypranerczowych
 2. **Od macicy do przedsionka pochwy** (*vestibulum vaginae*)
@@ -3003,12 +3219,14 @@ read: 373–375 | Budowa pochwy
 ## Wydzielina | s. 375
 1. Kwaśna (kwas mlekowy z glikogenu złuszczonych komórek); chroni przed zarazkami
 
+
 === powiezie-pracia
 t: Powięzie prącia
 cat: meskie
 pri: 0
 grp: W bazie: 1×
 read: 286–289 | Osłonki prącia
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Osłonki trzonu (od zewnątrz) | s. 286
 1. Skóra – osłonka mięśniowa – powięź powierzchowna prącia – powięź głęboka prącia (nie licząc błony białawej)
 ## Powięź powierzchowna prącia (*fascia penis superficialis*) | s. 286–287
@@ -3026,6 +3244,7 @@ read: 286–289 | Osłonki prącia
 ## Osłonka mięśniowa | s. 286
 1. **Osłonka mięśniowa** (*tunica muscularis*), błona kurczliwa prącia (*tunica dartos penis*) – siatkowate wiązki mięśni gładkich pod skórą; przedłuża się w błonę kurczliwą moszny
 
+
 === przepona-miednicy
 t: Przepona miednicy
 cat: miednica
@@ -3033,6 +3252,7 @@ pri: 0
 grp: W bazie: 1×
 read: 396–403 | Przepona miedniczna, dźwigacz odbytu, m. guziczny
 read: 410, 413 | Mechanika dna miednicy; powięzie przepony miednicznej
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 396–397
 1. **Przepona miedniczna** (*diaphragma pelvis*) – większa z dwóch płyt mięśniowych dna miednicy
 2. **Kształt** – obszerny, krótki lejek; wąski wylot ku dołowi – rozwór odbytowy (*hiatus analis*) z kanałem odbytowym
@@ -3059,6 +3279,7 @@ read: 410, 413 | Mechanika dna miednicy; powięzie przepony miednicznej
 ## Unaczynienie | s. 402–403
 1. Dźwigacz – z t. sromowej wewnętrznej i t. pęcherzowej dolnej; m. guziczny – gałęzie z t. biodrowej wewnętrznej
 
+
 === przepona-moczowo-plciowa
 t: Przepona moczowo-płciowa
 cat: miednica
@@ -3067,6 +3288,7 @@ grp: W bazie: 1×
 read: 397–398 | Przepona moczowo-płciowa
 read: 404–405, 416 | Mięśnie przepony moczowo-płciowej; jej powięzie
 en: m. sphincter urethrae = ~External urethral sphincter
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Ogólnie | s. 397
 1. **Przepona moczowo-płciowa** (*diaphragma urogenitale*) – druga, mniejsza płyta dna miednicy; mięśniowo-włóknista
 2. **Kształt** – trójkąt, podstawą do tyłu i ku dołowi, stępionym wierzchołkiem do przodu i ku górze; grubość ok. 1 cm; równa
@@ -3090,12 +3312,14 @@ en: m. sphincter urethrae = ~External urethral sphincter
 1. Drugie zamknięcie dna miednicy – wzmacnia najsłabszy punkt, gdzie przechodzi przewód moczowo-płciowy
 2. U mężczyzny mocniejsza; u kobiety słabsza – możliwe wypadanie pochwy i macicy
 
+
 === ruchomosc-nerki
 t: Ruchomość nerki
 cat: nerka
 pri: 0
 grp: W bazie: 1×
 read: 180–182 | Umocowanie i ruchomość nerki
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Umocowanie | s. 180
 1. **Czynniki** – otrzewna częściowo pokrywająca powierzchnię przednią, przylegające trzewa, pnie naczyń nerkowych, torebka tłuszczowa, a zwłaszcza powięź nerkowa, jędrność przynerkowych warstw łącznotkankowych, napięcie powłok brzusznych
 2. Nerka lewa umocowana silniej niż prawa; umocowanie nie jest bezwzględne
@@ -3111,6 +3335,7 @@ read: 180–182 | Umocowanie i ruchomość nerki
 1. Nerka opadnięta jest ruchoma, ma normalny kształt; naczynia odchodzą z prawidłowych miejsc; moczowód ma zwykłą długość
 2. Nerka z wrodzoną zmianą położenia – stała, zwykle zmieniony kształt, naczynia z najbliższego odcinka aorty, krótki moczowód
 
+
 === umocowanie-macicy
 t: Umocowanie macicy – aparat podporowy i wieszadłowy
 cat: zenskie
@@ -3118,6 +3343,7 @@ pri: 0
 grp: W bazie: 1×
 read: 351–352 | Umocowanie i więzadła macicy
 read: 346–347, 420–422 | Czynniki położenia macicy; płyta naczyniowo-nerwowa
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Dwa rodzaje urządzeń | s. 351
 1. **Urządzenia podporowe** – podpierają macicę
 2. **Urządzenia wieszadłowe** – macica jest na nich sprężyście zawieszona
@@ -3136,6 +3362,7 @@ read: 346–347, 420–422 | Czynniki położenia macicy; płyta naczyniowo-nerw
 2. Napięcie mięśniówki macicy; stan wypełnienia pęcherza i odbytnicy
 3. Pasma łącznotkankowe i mięśniowe mają rolę drugorzędną – nie decydują o umocowaniu, tylko opierają się silniejszym przesunięciom
 
+
 === unaczynienie-jajowodu
 t: Unaczynienie jajowodu
 cat: zenskie
@@ -3143,6 +3370,7 @@ pri: 0
 grp: W bazie: 1×
 read: 339 | Jajowód – naczynia i nerwy
 read: 372–373, 407 | t. V – t. jajnikowa, t. maciczna
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Tętnice | s. 339
 1. **Te same źródła co jajnika** – zespalające się gałązki t. jajnikowej i t. macicznej, biegnące w krezce jajowodu (*mesosalpinx*)
 2. **Gałąź jajowodowa t. macicznej** (*ramus tubarius a. uterinae*) – gałąź końcowa t. macicznej; w krezce jajowodu równolegle do niego
@@ -3154,6 +3382,7 @@ read: 372–373, 407 | t. V – t. jajnikowa, t. maciczna
 1. Wzdłuż naczyń krwionośnych; przy końcu macicznym łączą się z naczyniami chłonnymi macicy
 2. Główny odpływ – razem z naczyniami chłonnymi jajnika do węzłów lędźwiowych
 
+
 === unaczynienie-plciowych
 t: Unaczynienie narządów płciowych (jądro, jajnik, macica, jajowód)
 cat: zenskie
@@ -3162,6 +3391,7 @@ grp: W bazie: 1×
 read: 251–252 | Naczynia jądra
 read: 329, 339, 365–366 | Naczynia jajnika, jajowodu, macicy
 read: 371–373, 406–407 | t. V – t. jądrowa, jajnikowa, nasieniowodu, maciczna
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Jądro | s. 251–252
 1. **T. jądrowa** (*a. testicularis*) – z aorty brzusznej poniżej tt. nerkowych (2–3 krąg lędźwiowy); przez kanał pachwinowy w powrózku; zaopatruje głowę najądrza i jądro
 2. **T. nasieniowodu** (*a. ductus deferentis*) – z t. biodrowej wewnętrznej (lub t. pępkowej, pęcherzowej dolnej); do głowy najądrza
@@ -3183,6 +3413,7 @@ read: 371–373, 406–407 | t. V – t. jądrowa, jajnikowa, nasieniowodu, maci
 1. T. jajnikowa i t. maciczna łączą się w krezce jajnika i krezce jajowodu – podwiązanie samych tt. macicznych nie daje zabiegu bezkrwawego
 2. T. jądrowa zespala się z t. nasieniowodu i t. dźwigacza jądra – podwiązanie t. jądrowej niekoniecznie prowadzi do zaniku jądra
 
+
 === blona-bialawa
 t: Z czego powstaje błona biaława
 cat: meskie
@@ -3190,7 +3421,7 @@ pri: 0
 grp: W bazie: 1×
 read: 234–235 | Rozwój jądra
 read: 309 | Rozwój jajnika
-note: Bochenek opisuje powstawanie błony białawej tylko w rozwoju jądra i jajnika; nie wiadomo, o którą błonę białawą chodzi w pytaniu.
+note: Bochenek opisuje powstawanie błony białawej tylko w rozwoju jądra i jajnika; nie wiadomo, o którą błonę białawą chodzi w pytaniu. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 en: tunica albuginea = ~Tunica albuginea
 ## Jądro | s. 234–235
 1. **Zawiązek** – sznury płciowe (z nabłonka jamy ciała z gonocytami) wrastają w mezenchymę; tworzą zraziki i cewki nasienne
@@ -3202,6 +3433,7 @@ en: tunica albuginea = ~Tunica albuginea
 ## Budowa (jądro, dla porównania) | s. 239
 1. Gruba włóknista torebka z tkanki łącznej zbitej, głównie włókna klejodajne; warstwa wewnętrzna – warstwa naczyniowa (*stratum vasculosum*)
 
+
 === sciana-moszny
 t: Ściana moszny
 cat: meskie
@@ -3209,6 +3441,7 @@ pri: 0
 grp: W bazie: 1×
 read: 266–267, 275–277 | Moszna – skóra, błona kurczliwa, naczynia
 read: 272–274 | Osłonki jądra
+note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Co tworzy ścianę | s. 266–267, 275
 1. **W ścisłym znaczeniu** – tylko szczególnie zbudowana skóra oraz tkanka podskórna: błona kurczliwa wraz z odgraniczającą ją blaszką podskórną, powięzią nasienną zewnętrzną
 2. **W szerszym znaczeniu** – także osłonki jądra, najądrza i powrózka nasiennego (*tunicae funiculi spermatici et testis*)
