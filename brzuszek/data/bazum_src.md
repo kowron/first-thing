@@ -800,6 +800,290 @@ note: W tym wydaniu Bochenka (1955) nie ma słowa „mikrokosmki”; jest tylko 
 2. **Brzeżek prążkowany** – pokrywa wolne powierzchnie tych komórek; charakterystyczny składnik komórki, której czynność polega na wchłanianiu pokarmów
 3. **Komórki kubkowe** – rozproszone między nimi; wydzielają śluz
 
+# --- pok-11-jelito-grube.md
+=== unaczynienie-jelita-grubego
+t: Unaczynienie jelita grubego (okrężnicy; także: budowa okrężnicy)
+cat: naczynia-pok
+pri: 3
+grp: W bazie: 9×
+read: 276, 286–287 | Naczynia jelita ślepego i okrężnicy
+read: 380–390 | Tętnice krezkowe – t. V
+read: 277–286 | Okrężnica – cechy, ściana, części
+## Tętnice – drzewko (t. V) | s. 380–390 {drzewko}
+- Tętnice jelita grubego
+   - **Tętnica krezkowa górna** (*a. mesenterica superior*) – jelito ślepe, wyrostek robaczkowy, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej
+      - t. krętniczo-okrężnicza (*a. ileocolica*) – do kąta między jelitem krętym a okrężnicą wstępującą
+         - gałąź przednia i tylna jelita ślepego
+         - t. wyrostka robaczkowego (*a. appendicularis*) – w krezeczce wyrostka
+         - gałąź okrężnicza – zespala się z t. okrężniczą prawą
+      - t. okrężnicza prawa (*a. colica dextra*) – zaotrzewnowo do okrężnicy wstępującej
+      - t. okrężnicza środkowa (*a. colica media*) – w krezce okrężnicy poprzecznej
+   - **Tętnica krezkowa dolna** (*a. mesenterica inferior*) – lewa 1/3 okrężnicy poprzecznej, okrężnica zstępująca i esowata, odbytnica
+      - t. okrężnicza lewa (*a. colica sinistra*) – zaotrzewnowo do okrężnicy zstępującej
+      - tt. okrężnicy esowatej (*aa. sigmoideae*) – 2 lub 3; w krezce esicy
+      - t. odbytnicza górna (*a. rectalis superior*) – gałąź końcowa
+## Granica i zespolenia | s. 286
+1. **Granica obszarów** – w okrężnicy poprzecznej, między jej prawymi 2/3 a lewą 1/3
+2. **Zespolenia** – wszystkie tętnice łączą się łukami: okrężnicza środkowa z prawą i z lewą; okrężnicza lewa z górną tętnicą esicy; dolna tętnica esicy z odbytniczą górną
+3. **Arkady** – jelito grube jest mniej ruchome niż cienkie, więc łuki są mniej liczne i dłuższe; zwykle tylko dwie arkady
+4. **Czynnościowo za słabe** – po podwiązaniu np. tętnicy okrężniczej środkowej zespolenia z prawą i lewą nie wystarczają i odcinek jelita obumiera
+## Żyły i chłonka | s. 276, 286–287
+1. **Żyły** – towarzyszą tętnicom; przez żyłę krezkową górną i dolną do żyły wrotnej
+2. **Naczynia chłonne** – układ podobny jak w jelicie cienkim, prostszy (brak kosmków)
+3. **Jelito ślepe i wyrostek** – węzły krętniczo-kątnicze (*lymphonodi ileocaecales*) wzdłuż tętnicy krętniczo-okrężniczej i zakątnicze (*lymphonodi retrocaecales*); dalej do węzłów trzewnych
+## Budowa okrężnicy – części | s. 269, 279–286
+1. **Okrężnica wstępująca** (*colon ascendens*) – 15–20 cm; od dołu biodrowego prawego do dolnego końca nerki prawej; zwykle zaotrzewnowo
+2. **Zgięcie okrężnicy wątrobne, prawe** (*flexura coli hepatica s. dextra*)
+3. **Okrężnica poprzeczna** (*colon transversum*) – 50–60 cm; na krezce (*mesocolon transversum*)
+4. **Zgięcie okrężnicy śledzionowe, lewe** (*flexura coli lienalis s. sinistra*) – wyżej, bardziej ku tyłowi, ostrzejsze; więzadło przeponowo-okrężnicze (*lig. phrenicocolicum*)
+5. **Okrężnica zstępująca** (*colon descendens*) – do lewego grzebienia biodrowego; zwykle zaotrzewnowo
+6. **Okrężnica esowata, esica** (*colon sigmoideum*) – ok. 40 cm; do granicy 2. i 3. kręgu krzyżowego; na krezce (*mesocolon sigmoideum*)
+## Budowa okrężnicy – cechy typowe | s. 277–279
+1. **Taśmy okrężnicy** (*taeniae coli*) – trzy pasma warstwy podłużnej mięśniówki; szerokość 0,5–1 cm; od ujścia wyrostka robaczkowego do odbytnicy
+   - taśma swobodna (*taenia libera*), krezkowa (*taenia mesocolica*), sieciowa (*taenia omentalis*)
+2. **Wypuklenia okrężnicy** (*haustra coli*) – między taśmami; oddzielone wcięciami (*incisurae semilunares*)
+3. **Fałdy półksiężycowate** (*plicae semilunares*) – wpuklenia do światła odpowiadające wcięciom; zajmują 1/3 obwodu; nietrwałe, znikają po rozkurczu
+4. **Przyczepki sieciowe** (*appendices epiploicae*) – wypustki błony surowiczej wypełnione tłuszczem
+## Budowa okrężnicy – ściana | s. 279
+1. **Błona surowicza** – otrzewna trzewna
+2. **Błona mięśniowa** – warstwa podłużna skupiona w taśmach; warstwa okrężna cieńsza niż w jelicie cienkim
+3. **Błona śluzowa** – bez kosmków
+
+=== jelito-grube-a-cienkie
+t: Jelito grube a cienkie – porównanie; cechy charakterystyczne jelita grubego
+cat: przewod
+pri: 1
+grp: W bazie: 2×
+read: 268–269, 277–279 | Jelito grube – stosunki ogólne, cechy okrężnicy
+read: 245–246, 258–259 | Jelito cienkie
+## Cechy charakterystyczne jelita grubego – 3 | s. 277–279
+1. **Taśmy okrężnicy** (*taeniae coli*) – warstwa podłużna mięśniówki skupiona w trzech pasmach
+2. **Wypuklenia okrężnicy** (*haustra coli*) i **fałdy półksiężycowate** (*plicae semilunares*) – ściana pofałdowana
+3. **Przyczepki sieciowe** (*appendices epiploicae*)
+4. Po tych cechach rozpoznaje się nawet mały odcinek jelita grubego
+## Porównanie – jelito cienkie / jelito grube | s. 245–246, 268–279
+1. **Długość** – 4–5 m u żywego / ok. 120–150 cm, czyli ok. 1/4 długości jelita cienkiego
+2. **Grubość** – światło 4–5 cm zwężające się do 2,5–3 cm / w rozkurczu 5–8 cm
+3. **Warstwa podłużna mięśniówki** – ciągła / skupiona w trzech taśmach
+4. **Powierzchnia zewnętrzna** – gładka / pofałdowana (wypuklenia, wcięcia)
+5. **Fałdy błony śluzowej** – fałdy okrężne: z błony śluzowej i tkanki podśluzowej, stałe / fałdy półksiężycowate: bierze w nich udział także warstwa okrężna mięśniówki; nietrwałe
+6. **Kosmki** – są / nie ma
+7. **Przyczepki sieciowe** – brak / są
+8. **Arkady tętnicze** – liczne, 3–5 pięter / mniej liczne i dłuższe, zwykle dwie
+9. **Czynność** – trawienie i wchłanianie pokarmu / wydzielanie śluzu, wchłanianie wody, zagęszczanie treści w kał; obfita flora bakteryjna
+## Podział jelita grubego | s. 269
+1. **Jelito ślepe** (*intestinum caecum*) z wyrostkiem robaczkowym (*processus vermiformis*)
+2. **Okrężnica** (*colon*) – wstępująca, poprzeczna, zstępująca, esowata
+3. **Odbytnica** (*rectum*)
+
+=== okreznica-polozenie
+t: Okrężnica – położenie (ograniczenia); okrężnica poprzeczna – części, przyczepy
+cat: przewod
+pri: 1
+grp: W bazie: 2×
+read: 279–286 | Okrężnica wstępująca, poprzeczna, zstępująca, esowata
+## Położenie czterech części | s. 279–286
+1. **Okrężnica wstępująca** (*colon ascendens*) – pionowo po prawej stronie: od dołu biodrowego prawego do dolnego końca nerki prawej
+   - z tyłu mięsień biodrowy, wyżej rowek między mięśniem lędźwiowo-udowym a czworobocznym lędźwi; bocznie ściana brzucha; przyśrodkowo pętle jelita cienkiego
+2. **Zgięcie okrężnicy wątrobne** (*flexura coli hepatica*) – na przedniej powierzchni dolnej 1/3 nerki prawej; pod wątrobą (wycisk okrężniczy)
+3. **Okrężnica poprzeczna** (*colon transversum*) – od podżebrza prawego łukiem wypukłym ku przodowi i dołowi do podżebrza lewego, do dolnego końca śledziony
+4. **Zgięcie okrężnicy śledzionowe** (*flexura coli lienalis*) – wyżej i bardziej ku tyłowi niż prawe; przy dolnym odcinku śledziony; kąt ostry
+5. **Okrężnica zstępująca** (*colon descendens*) – po lewej stronie, wzdłuż bocznego brzegu nerki lewej, do lewego grzebienia biodrowego
+6. **Okrężnica esowata** (*colon sigmoideum*) – od grzebienia biodrowego przez dół biodrowy lewy do miednicy małej; kończy się na granicy 2. i 3. kręgu krzyżowego
+## Stosunek do otrzewnej | s. 280–286
+1. **Wstępująca i zstępująca** – zwykle zaotrzewnowo: otrzewna tylko z przodu i z boków, tył przyrośnięty do tylnej ściany brzucha
+2. **Poprzeczna i esowata** – wewnątrzotrzewnowo, na krezkach; ruchome
+## Okrężnica poprzeczna – części | s. 282–283
+1. **Część ustalona** (*pars fixa*) – krótki prawy odcinek (kilka centymetrów); tylną powierzchnią przyrośnięty do części zstępującej dwunastnicy i głowy trzustki; wtórnie zaotrzewnowy
+2. **Część ruchoma** (*pars mobilis*) – reszta; wewnątrzotrzewnowo, zawieszona na krezce
+3. **Długość** – 50–60 cm, choć zgięcia dzieli ok. 30 cm; dlatego biegnie łukiem
+## Okrężnica poprzeczna – przyczepy | s. 283–284
+1. **Krezka okrężnicy poprzecznej** (*mesocolon transversum*) – poprzeczna płyta; nasada wzdłuż przedniego brzegu trzustki; najszersza pośrodku (10–16 cm); przyczepia się wzdłuż taśmy krezkowej
+2. **Więzadło żołądkowo-okrężnicze** (*lig. gastrocolicum*) – łączy okrężnicę poprzeczną z krzywizną większą żołądka; górny odcinek przedniej ściany sieci większej; przyczepia się wzdłuż taśmy sieciowej
+3. **Więzadło przeponowo-okrężnicze** (*lig. phrenicocolicum*) – łączy zgięcie lewe z przeponą w okolicy 10. lub 11. żebra; spoczywa na nim dolny koniec śledziony
+4. **Sąsiedztwo** – u góry wątroba, pęcherzyk żółciowy, krzywizna większa żołądka; u dołu pętle jelita cienkiego; z przodu sieć większa
+
+=== katnica-otrzewna
+t: Stosunek kątnicy do otrzewnej
+cat: otrzewna
+pri: 0
+grp: W bazie: 1×
+read: 273–275 | Jelito ślepe i wyrostek robaczkowy – stosunek do otrzewnej
+## Jelito ślepe (kątnica) | s. 273
+1. **W 92% przypadków** – całkowicie pokryte otrzewną (położenie wewnątrzotrzewnowe); dlatego jest ruchome
+2. **W 8% przypadków** – otrzewna trzewna tylnego obwodu zrasta się z otrzewną ścienną; ściana tylna leży wtedy zaotrzewnowo
+3. **Czasem** – zachowana krezka jelita ślepego: zdwojenie otrzewnej łączące je z tylną ścianą brzucha
+4. W otoczeniu liczne zachyłki otrzewnej ograniczone fałdami
+## Wyrostek robaczkowy | s. 274–275
+1. Powleczony otrzewną na całej powierzchni
+2. **Krezeczka wyrostka robaczkowego** (*mesenteriolum processus vermiformis*) – w 94% przypadków; sierpowata; zaczyna się na tylnej powierzchni końca krezki jelita krętego
+3. W krezeczce biegną naczynia i nerwy wyrostka; daje mu swobodę ruchów
+
+=== galezie-esicze
+t: Ile jest gałęzi esiczych
+cat: naczynia-pok
+pri: 0
+grp: W bazie: 1×
+read: 387–388 | Tętnica krezkowa dolna – t. V
+## Odpowiedź | s. 387–388
+1. **Tętnice okrężnicy esowatej** (*aa. sigmoideae*) – dwie lub trzy
+2. **Skąd** – gałęzie tętnicy krezkowej dolnej (*a. mesenterica inferior*)
+3. **Przebieg** – zaotrzewnowo, skośnie ku dołowi i w lewo; ich gałęzie wchodzą do krezki okrężnicy esowatej
+4. **Zespolenia** – łukami między sobą; u góry z tętnicą okrężniczą lewą, u dołu z tętnicą odbytniczą górną
+5. Nieraz odchodzą wspólnym pniem z tętnicą okrężniczą lewą
+
+=== odbytnica-budowa
+t: Odbytnica – budowa (też: budowa przełyku)
+cat: przewod
+pri: 2
+grp: W bazie: 3×
+read: 288–296 | Odbytnica
+read: 159–168 | Przełyk – budowa
+## Odbytnica – części i zgięcia | s. 288
+1. **Odbytnica** (*rectum*) – końcowy odcinek jelita grubego; od górnego brzegu 3. kręgu krzyżowego (koniec krezki esicy) do odbytu (*anus*)
+2. **Część miedniczna** (*pars pelvina recti*) – górna, 12–15 cm; jej dolny, wypuklony odcinek to bańka odbytnicy (*ampulla recti*)
+3. **Część kroczowa** (*pars perinealis s. analis recti*) – dolna, ok. 3 cm
+4. **Granica części** – przejście przez przeponę miednicy (*diaphragma pelvis*), między włóknami dźwigacza odbytu
+5. **Zgięcia** – krzyżowe (*flexura sacralis*), wypukłe ku tyłowi; kroczowe (*flexura perinealis*), wypukłe ku przodowi
+## Odbytnica – otrzewna | s. 289–290
+1. Otrzewna pokrywa tylko górne odcinki powierzchni przedniej i bocznych części miednicznej; powierzchnia tylna i cała część kroczowa bez otrzewnej; krezki nie ma
+2. **U mężczyzny** – zagłębienie odbytniczo-pęcherzowe (*excavatio rectovesicalis*)
+3. **U kobiety** – zagłębienie odbytniczo-maciczne (*excavatio rectouterina*)
+## Odbytnica – ściana | s. 292–295
+1. **Błona zewnętrzna** – częściowo otrzewna, poza nią tkanka łączna
+2. **Błona mięśniowa** – grubsza niż w innych częściach jelita; warstwa podłużna ciągła (bez taśm), warstwa okrężna
+   - zwieracz odbytu wewnętrzny (*m. sphincter ani internus*) – zgrubienie warstwy okrężnej w części kroczowej, 1–2 cm
+   - zwieracz odbytu zewnętrzny (*m. sphincter ani externus*) – poprzecznie prążkowany; otacza część kroczową z zewnątrz
+3. **Błona śluzowa części miednicznej** – fałdy poprzeczne (*plicae transversales recti*), najczęściej trzy; stałe, nie znikają przy rozszerzeniu
+4. **Błona śluzowa części kroczowej** – fałdy (słupy) odbytnicze (*columnae rectales*), 5–10, podłużne; między ich dolnymi końcami zatoki odbytnicze (*sinus rectales*)
+   - trzy pasy: pas fałdów odbytniczych (*zona columnaris*), pas pośredni (*zona intermedia*) z pierścieniem odbytniczym (*anulus haemorrhoidalis*), pas skórny (*zona cutanea*)
+5. **Tkanka podśluzowa** – leży w niej splot żylny odbytniczy wewnętrzny
+## Przełyk – budowa | s. 159–168
+1. **Przełyk** (*oesophagus*) – 23–25 cm; od 6. kręgu szyjnego do 10.–11. piersiowego; części: szyjna, piersiowa, brzuszna
+2. **Zwężenia – 3:** górne (przejście gardła w przełyk), środkowe (rozdwojenie tchawicy), dolne (ok. 3 cm nad wpustem)
+3. **Błona śluzowa** – biaława, w fałdach podłużnych; ma blaszkę mięśniową błony śluzowej; w tkance podśluzowej gruczoły przełykowe (*glandulae oesophageae*)
+4. **Błona mięśniowa** – warstwa zewnętrzna podłużna i wewnętrzna okrężna; górna ćwierć prążkowana, dolna połowa gładka
+5. **Błona zewnętrzna** (*tunica adventitia*) – luźna tkanka łączna; część brzuszna pokryta otrzewną
+
+=== unaczynienie-odbytnicy
+t: Unaczynienie odbytnicy
+cat: naczynia-pok
+pri: 1
+grp: W bazie: 2×
+read: 296–297 | Naczynia odbytnicy
+## Tętnice – trzy | s. 296
+1. **Tętnica odbytnicza górna** (*a. rectalis superior*) – nieparzysta; gałąź końcowa tętnicy krezkowej dolnej; główny dopływ: część miedniczna, aż do części kroczowej
+   - biegnie między kością krzyżową a tylną powierzchnią odbytnicy; dzieli się na 2–3 gałęzie
+   - u góry zespala się z tętnicami esicy; podwiązanie poniżej tego zespolenia grozi martwicą odbytnicy
+2. **Tętnica odbytnicza środkowa** – parzysta; od tętnicy biodrowej wewnętrznej (w t. III: podbrzusznej)
+3. **Tętnica odbytnicza dolna** – parzysta; od tętnicy sromowej wewnętrznej
+4. Dwie ostatnie zaopatrują dolny odcinek odbytnicy i skórę odbytu
+5. Gałęzie wszystkich trzech licznie się zespalają
+## Żyły | s. 296
+1. **Splot odbytniczy wewnętrzny** – w tkance podśluzowej; kłębki żylne w obrębie pierścienia odbytniczego, u podstaw fałdów odbytniczych
+2. **Splot odbytniczy zewnętrzny** – na zewnętrznej powierzchni błony mięśniowej; łączy się ze splotem wewnętrznym gałązkami przebijającymi
+3. **Żyła odbytnicza górna** – nieparzysta; przez żyłę krezkową dolną do żyły wrotnej
+4. **Żyły odbytnicze środkowe** – do żyły biodrowej wewnętrznej
+5. **Żyły odbytnicze dolne** – do żyły sromowej wewnętrznej, dalej do żyły biodrowej wewnętrznej i żyły głównej dolnej
+6. **Znaczenie** – sploty odbytnicze łączą układ żyły wrotnej z układem żyły głównej dolnej; powiększone kłębki żylne tworzą guzy krwawnicze
+## Naczynia chłonne – 3 kierunki | s. 296–297
+1. **Część miedniczna** – do węzłów krzyżowych i węzłów między pęcherzem, gruczołem krokowym i odbytnicą
+2. **Część kroczowa** – do węzłów podbrzusznych
+
+=== zwieracze-odbytu
+t: Mięśnie zwieracze odbytu – rodzaje, różnice
+cat: przewod
+pri: 0
+grp: W bazie: 1×
+read: 292–293 | Błona mięśniowa odbytnicy
+## Dwa zwieracze | s. 292–293
+1. **Zwieracz odbytu wewnętrzny** (*m. sphincter ani internus*) – mięśniówka gładka; pierścień szerokości 1–2 cm powstały ze zgrubienia warstwy okrężnej błony mięśniowej w części kroczowej; sięga do granicy skóry
+2. **Zwieracz odbytu zewnętrzny** (*m. sphincter ani externus*) – mięsień poprzecznie prążkowany; silny, okrężny; otacza część kroczową odbytnicy z zewnątrz, w dolnym odcinku
+## Różnice – wewnętrzny / zewnętrzny | s. 292–293
+1. **Rodzaj mięśniówki** – gładka / poprzecznie prążkowana
+2. **Pochodzenie** – część ściany jelita (warstwa okrężna) / mięsień krocza, poza ścianą jelita
+3. **Położenie** – wewnątrz / na zewnątrz; między nimi przechodzą ku skórze włókna warstwy podłużnej
+## Co jeszcze zamyka odbytnicę | s. 293
+1. **Dźwigacz odbytu** – jego włókna otaczają część kroczową powyżej zwieracza zewnętrznego
+2. **Zgrubienie warstwy okrężnej u podstawy środkowego fałdu poprzecznego** – nazywane niekiedy zwieraczem odbytu trzecim (*m. sphincter ani tertius*)
+## Czynność | s. 293
+1. Oba zwieracze napięciem spoczynkowym zamykają odbyt; kurcząc się, przeciwdziałają parciu na stolec
+2. Po zniesieniu ich działania oddawanie stolca nie podlega woli (nietrzymanie kału)
+
+=== odgalezienia-krezkowej
+t: Odgałęzienia tętnicy krezkowej
+cat: naczynia-pok
+pri: 1
+grp: W bazie: 2×
+read: 380–390 | Tętnice krezkowe – t. V
+## Tętnica krezkowa górna – drzewko | s. 380–386 {drzewko}
+- Tętnica krezkowa górna (*a. mesenterica superior*)
+   - t. trzustkowo-dwunastnicza dolna (*a. pancreaticoduodenalis inferior*) – gałąź przednia i tylna; zespalają się z tt. trzustkowo-dwunastniczymi górnymi
+   - tt. jelita czczego i krętego (*aa. jejunales et ilei*) – 10–18 (w t. III: 12–20), z lewego obwodu; arkady w krezce
+   - t. okrężnicza środkowa (*a. colica media*) – w krezce okrężnicy poprzecznej; gałąź prawa i lewa
+   - t. okrężnicza prawa (*a. colica dextra*) – zaotrzewnowo do okrężnicy wstępującej
+   - t. krętniczo-okrężnicza (*a. ileocolica*) – 5 gałęzi
+      - gałąź okrężnicza
+      - gałąź jelita krętego
+      - gałąź przednia jelita ślepego
+      - gałąź tylna jelita ślepego
+      - t. wyrostka robaczkowego (*a. appendicularis*)
+## Tętnica krezkowa górna – ogólnie | s. 380–381
+1. **Początek** – przedni obwód aorty, wysokość 1. kręgu lędźwiowego, tuż poniżej pnia trzewnego
+2. **Koniec** – dół biodrowy prawy; zespala się z własną gałęzią, tętnicą krętniczo-okrężniczą
+3. **Zakres** – jelito cienkie (bez bliższej połowy dwunastnicy), jelito ślepe, okrężnica wstępująca i ok. 2/3 poprzecznej
+## Tętnica krezkowa dolna – drzewko | s. 386–390 {drzewko}
+- Tętnica krezkowa dolna (*a. mesenterica inferior*)
+   - t. okrężnicza lewa (*a. colica sinistra*) – gałąź wstępująca (do zespolenia z okrężniczą środkową) i zstępująca
+   - tt. okrężnicy esowatej (*aa. sigmoideae*) – 2 lub 3
+   - t. odbytnicza górna (*a. rectalis superior*) – przedłużenie pnia
+## Tętnica krezkowa dolna – ogólnie | s. 386–387
+1. **Początek** – przedni obwód aorty, dolna połowa 3. kręgu lędźwiowego (ok. 4–5 cm powyżej rozdwojenia aorty)
+2. **Koniec** – powyżej górnego końca odbytnicy przechodzi w tętnicę odbytniczą górną
+3. **Zakres** – lewa część okrężnicy poprzecznej, okrężnica zstępująca i esowata, większość odbytnicy
+
+=== granica-krezkowych
+t: Granica unaczynienia tętnicy krezkowej górnej i dolnej
+cat: naczynia-pok
+pri: 0
+grp: W bazie: 1×
+read: 286–287 | Naczynia i nerwy okrężnicy
+## Granica | s. 286–287
+1. **Miejsce** – okrężnica poprzeczna: między jej prawymi 2/3 a lewą 1/3
+2. **Na prawo od granicy – tętnica krezkowa górna** – jelito ślepe, wyrostek robaczkowy, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej (tętnica okrężnicza prawa i środkowa)
+3. **Na lewo od granicy – tętnica krezkowa dolna** – lewa 1/3 okrężnicy poprzecznej, okrężnica zstępująca i esowata, odbytnica (tętnica okrężnicza lewa, tętnice esicy, odbytnicza górna)
+## Zespolenie na granicy | s. 286
+1. Tętnica okrężnicza środkowa (krezkowa górna) łączy się łukiem z gałęzią wstępującą tętnicy okrężniczej lewej (krezkowa dolna), w pobliżu zgięcia lewego okrężnicy
+2. Zespolenie jest anatomiczne, ale czynnościowo nie wystarcza do krążenia pobocznego
+## Ta sama granica dla unerwienia | s. 287
+1. Na prawo od niej jelito zaopatrują włókna przywspółczulne nerwu błędnego, na lewo – włókna części krzyżowej układu przywspółczulnego
+
+=== zespolenia-tetnicze
+t: Zespolenia tętnicze przewodu pokarmowego
+cat: naczynia-pok
+pri: 0
+grp: W bazie: 1×
+read: 242, 264, 286, 296 | Naczynia żołądka, jelit i odbytnicy – t. III
+read: 374–390 | Pień trzewny, tętnice krezkowe – t. V
+## Żołądek – dwa wieńce | s. 242
+1. **Krzywizna mniejsza** – tętnica żołądkowa lewa (pień trzewny) z prawą (tętnica wątrobowa właściwa)
+2. **Krzywizna większa** – tętnica żołądkowo-sieciowa prawa (żołądkowo-dwunastnicza) z lewą (śledzionowa)
+## Dwunastnica – pień trzewny z krezkową górną | s. 264
+1. Tętnice trzustkowo-dwunastnicze górne, przednia i tylna (z żołądkowo-dwunastniczej) z gałęzią przednią i tylną tętnicy trzustkowo-dwunastniczej dolnej (z krezkowej górnej)
+2. Zespolenie leży na wklęsłej stronie dwunastnicy, przy głowie trzustki
+## Jelito cienkie – arkady | s. 264
+1. Tętnice jelita czczego i krętego łączą się łukami w krezce, 3–5 pięter
+2. Koniec tętnicy krezkowej górnej zespala się z jej własną gałęzią, tętnicą krętniczo-okrężniczą
+3. Mimo zespoleń tętnice jelita cienkiego są czynnościowo końcowe
+## Jelito grube – krezkowa górna z dolną | s. 286
+1. Krętniczo-okrężnicza z okrężniczą prawą, okrężnicza prawa ze środkową
+2. Okrężnicza środkowa (krezkowa górna) z okrężniczą lewą (krezkowa dolna) – w okrężnicy poprzecznej, przy zgięciu lewym
+3. Okrężnicza lewa z górną tętnicą esicy; dolna tętnica esicy z odbytniczą górną
+4. Łuki mniej liczne i dłuższe niż w jelicie cienkim; zwykle dwie arkady
+## Odbytnica – krezkowa dolna z biodrową wewnętrzną | s. 296
+1. Tętnica odbytnicza górna (krezkowa dolna) z odbytniczą środkową (biodrowa wewnętrzna) i dolną (sromowa wewnętrzna)
+2. Tu zespolenia są wydajne: podwiązanie nawet dużych naczyń na samej odbytnicy nie zaburza krążenia
+
 # --- pok-20-wrotna.md
 === zespolenia-wrotno-systemowe
 t: Zespolenia wrotno-systemowe (żyła wrotna – naczynia systemowe) – wymienić, opisać; którędy płynie krew przy zamknięciu żyły wrotnej
@@ -889,60 +1173,6 @@ read: 536–544 | Krążenie wrotne – t. V
 ## Zespolenia z żyłami głównymi | s. 543
 1. Cztery grupy: przełykowe, odbytnicze, pępkowe, zaotrzewnowe
 2. Działają, gdy rośnie opór w żyle wrotnej lub w wątrobie – krew omija wtedy wątrobę
-
-=== unaczynienie-jelita-grubego
-t: Unaczynienie jelita grubego (okrężnicy; także: budowa okrężnicy)
-cat: przewod
-pri: 3
-grp: W bazie: 9×
-read: 276–277, 286–287 | Naczynia jelita ślepego i okrężnicy
-read: 296 | Naczynia odbytnicy
-read: 380–390 | T. krezkowa górna i dolna, zespolenia – t. V
-read: 277–286 | Okrężnica – cechy, ściana, części
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice – drzewko (t. V) | s. 380–388 {drzewko}
-- Tętnice jelita grubego
-   - **T. krezkowa górna** (*a. mesenterica superior*) – jelito ślepe, wyrostek, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej
-      - t. krętniczo-okrężnicza (*a. ileocolica*) – najniższa z prawego obwodu; koniec jelita krętego, jelito ślepe, początek okrężnicy wstępującej
-         - gałąź okrężnicza (*ramus colicus*) – wzdłuż okrężnicy wstępującej, zespala się z t. okrężniczą prawą
-         - gałąź jelita krętego (*ramus iliacus*) – zespala się z końcem t. krezkowej górnej
-         - gałąź przednia jelita ślepego (*ramus caecalis anterior*)
-         - gałąź tylna jelita ślepego (*ramus caecalis posterior*)
-         - t. wyrostka robaczkowego (*a. appendicularis*) – za końcem jelita krętego, w krezeczce wyrostka
-      - t. okrężnicza prawa (*a. colica dextra*) – zaotrzewnowo do okrężnicy wstępującej; gałąź wstępująca i zstępująca
-      - t. okrężnicza środkowa (*a. colica media*) – w krezce okrężnicy poprzecznej; gałąź prawa i lewa
-   - **T. krezkowa dolna** (*a. mesenterica inferior*) – lewa 1/3 okrężnicy poprzecznej, okrężnica zstępująca i esowata, odbytnica
-      - t. okrężnicza lewa (*a. colica sinistra*) – zaotrzewnowo; gałąź wstępująca (do zespolenia z t. okrężniczą środkową) i zstępująca
-      - tt. okrężnicy esowatej (*aa. sigmoideae*) – 2–3, w krezce esicy
-      - t. odbytnicza górna (*a. rectalis superior*) – gałąź końcowa, do odbytnicy
-## Obszary i zespolenia (t. V: s. 381–388) | s. 286
-1. **Granica obszarów** – w okrężnicy poprzecznej, między jej prawymi 2/3 a lewą 1/3 (ta sama granica dla unerwienia)
-2. **Łuki** – gałęzie zespalają się łukami; w jelicie grubym łuki są mniej liczne i dłuższe niż w cienkim, przeważnie tylko dwie arkady
-   - t. okrężnicza środkowa łączy się z t. okrężniczą prawą i z gałęzią wstępującą t. okrężniczej lewej
-   - gałąź zstępująca t. okrężniczej lewej łączy się z górną t. esowatą; dolna t. esowata – z t. odbytniczą górną
-   - u dołu zespolenia z tt. odbytniczymi środkową i dolną (od t. biodrowej wewnętrznej / sromowej wewnętrznej)
-3. **Znaczenie** – mimo zespoleń po podwiązaniu np. t. okrężniczej środkowej krążenie poboczne czynnościowo nie wystarcza (martwica odcinka)
-4. **W krezce okrężnicy poprzecznej** – obszerne pola bez naczyń
-## Żyły i chłonka (t. V: s. 538–539) | s. 276, 286–287
-1. **Żyły** – towarzyszą tętnicom; ż. krętniczo-okrężnicza, okrężnicza prawa i środkowa → ż. krezkowa górna; ż. okrężnicza lewa, żż. esowate, ż. odbytnicza górna → ż. krezkowa dolna; obie do ż. wrotnej
-2. **Naczynia chłonne** – układ podobny do jelita cienkiego, prostszy (brak kosmków); przy jelicie ślepym węzły krętniczo-kątnicze (*lymphonodi ileocaecales*) i zakątnicze (*lymphonodi retrocaecales*)
-## Budowa okrężnicy – części | s. 269, 279–286
-1. **Okrężnica wstępująca** (*colon ascendens*) – 15–20 cm, od jelita ślepego do wątroby; zwykle zaotrzewnowo
-2. **Zgięcie okrężnicy prawe, wątrobne** (*flexura coli dextra*)
-3. **Okrężnica poprzeczna** (*colon transversum*) – 50–60 cm; na krezce (*mesocolon transversum*); część ustalona (*pars fixa*) i ruchoma (*pars mobilis*)
-4. **Zgięcie okrężnicy lewe, śledzionowe** (*flexura coli sinistra*) – wyżej i bardziej ku tyłowi; więzadło przeponowo-okrężnicze (*ligamentum phrenicocolicum*)
-5. **Okrężnica zstępująca** (*colon descendens*) – do grzebienia biodrowego lewego; zwykle zaotrzewnowo
-6. **Okrężnica esowata** (*colon sigmoideum*) – ok. 40 cm, do granicy 2. i 3. kręgu krzyżowego; krezka (*mesocolon sigmoideum*)
-## Budowa okrężnicy – cechy typowe | s. 277–279
-1. **Taśmy okrężnicy** (*taeniae coli*) – trzy pasma warstwy podłużnej, 0,5–1 cm szerokie, od ujścia wyrostka do odbytnicy
-   - taśma swobodna (*taenia libera*), krezkowa (*taenia mesocolica*), sieciowa (*taenia omentalis*)
-2. **Wypuklenia okrężnicy** (*haustra coli*) – przedzielone wcięciami (*incisurae semilunares*); od wewnątrz fałdy półksiężycowate (*plicae semilunares*) – tworzy je też warstwa okrężna; nietrwałe, czynnościowo zmienne
-3. **Przyczepki sieciowe** (*appendices epiploicae*) – wypustki błony surowiczej z tłuszczem
-## Budowa okrężnicy – ściana | s. 279
-1. **Błona surowicza** – otrzewna trzewna, ok. 0,1 mm
-2. **Błona mięśniowa** – warstwa podłużna głównie w taśmach, poza nimi skąpa; warstwa okrężna cieńsza niż w jelicie cienkim
-3. **Błona śluzowa** – bez kosmków, nabłonek jednowarstwowy wałeczkowaty z rąbkiem prążkowanym; liczne gruczoły Lieberkühna z obfitymi komórkami kubkowymi; grudki chłonne samotne
-
 
 === drogi-zolciowe-zewnatrz
 t: Drogi żółciowe zewnątrzwątrobowe
@@ -1149,40 +1379,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. **Dwunastnica** (bez części górnej), **okrężnica wstępująca i zstępująca**, **trzustka**
 
 
-=== odbytnica-budowa
-t: Odbytnica – budowa (też: budowa przełyku)
-cat: przewod
-pri: 2
-grp: W bazie: 3×
-read: 287–296 | Odbytnica – części, otrzewna, ściana
-read: 161–165 | Budowa ściany przełyku
-en: tunica adventitia = Adventitia of oesophagus
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Odbytnica – części | s. 287–288
-1. **Odbytnica** (*rectum*) – od górnego brzegu 3. kręgu krzyżowego (koniec krezki esicy) do odbytu (*anus*); bez krezki
-2. **Część miedniczna** (*pars pelvina recti*) – 12–15 cm; wzdłuż kości krzyżowej i guzicznej; zgięcie krzyżowe (*flexura sacralis*); rozszerzona – bańka odbytnicy (*ampulla recti*); wygięcia boczne (2–4)
-3. **Część kroczowa** (*pars perinealis recti*) – ok. 3 cm, poniżej przepony miednicy (miejsce przejścia przez dźwigacz odbytu); zgięcie kroczowe (*flexura perinealis*)
-## Odbytnica a otrzewna | s. 289–290
-1. **Otrzewna** – górna część przedniej (ok. 2/3 części miednicznej) i górna 1/3 powierzchni bocznych; powierzchnia tylna i część kroczowa bez otrzewnej
-2. **Zagłębienia** – u mężczyzny odbytniczo-pęcherzowe (*excavatio rectovesicalis*, ok. 7,5 cm nad odbytem), u kobiety odbytniczo-maciczne (*excavatio rectouterina*, ok. 5,5 cm)
-## Ściana odbytnicy | s. 291–296
-1. **Błona zewnętrzna** – częściowo otrzewna, częściowo tkanka łączna
-2. **Błona mięśniowa** – grubsza niż w innych częściach jelita; mięśniówka gładka
-   - warstwa podłużna – ciągła, bez taśm (u góry dwa silniejsze pasma); m. odbytniczo-guziczny (*m. rectococcygeus*)
-   - warstwa okrężna – w części kroczowej zwieracz odbytu wewnętrzny (*m. sphincter ani internus*)
-   - z zewnątrz części kroczowej: dźwigacz odbytu i prążkowany zwieracz odbytu zewnętrzny (*m. sphincter ani externus*)
-3. **Błona śluzowa części miednicznej** – fałdy poprzeczne (*plicae transversales recti*), zwykle 3; środkowy, po prawej, 6–8 cm nad odbytem – fałd Kohlrauscha; nabłonek wałeczkowaty, gruczoły Lieberkühna
-4. **Błona śluzowa części kroczowej** – nabłonek wielowarstwowy płaski
-   - pas fałdów odbytniczych (*zona columnaris*) – słupy odbytnicze (*columnae rectales*), zatoki odbytnicze (*sinus rectales*)
-   - pas pośredni (*zona intermedia*) – pierścień odbytniczy (*anulus haemorrhoidalis*)
-   - pas skórny (*zona cutanea*) – gruczoły okołoodbytowe (*glandulae circumanales*)
-5. **Tkanka podśluzowa** – splot odbytniczy wewnętrzny
-## Przełyk – budowa ściany | s. 161–165
-1. **Błona śluzowa** – nabłonek wielowarstwowy płaski, gruba blaszka mięśniowa błony śluzowej, fałdy podłużne; w tkance podśluzowej gruczoły przełykowe (*glandulae oesophageae*) i sploty żylne
-2. **Błona mięśniowa** – zewnętrzna podłużna i wewnętrzna okrężna; górna ćwierć prążkowana, dolna połowa gładka
-3. **Błona zewnętrzna** (*tunica adventitia*) – luźna tkanka łączna; część brzuszna w większości pokryta otrzewną
-
-
 === trzustka
 t: Trzustka – budowa, funkcje (część zewnątrz- i wewnątrzwydzielnicza, wyspy, hormony), przewody trzustki
 cat: watroba
@@ -1215,98 +1411,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Przewód trzustkowy dodatkowy** (*ductus pancreaticus accessorius*, Santoriniego) – ok. 5 cm, w głowie; zbiera z przedniej i górnej części głowy i wyrostka haczykowatego
    - zwykle dwa ujścia: do przewodu głównego i na brodawce dwunastnicy mniejszej (*papilla duodeni minor*), 2–3 cm wyżej
    - działa jak gałąź boczna przewodu głównego; grubość do 1/3 przewodu głównego
-
-
-=== jelito-grube-cienkie
-t: Jelito grube a cienkie – porównanie; cechy charakterystyczne jelita grubego
-cat: przewod
-pri: 1
-grp: W bazie: 2×
-read: 245–264 | Jelito cienkie
-read: 268–279 | Jelito grube – stosunki ogólne, cechy okrężnicy, ściana
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Cechy charakterystyczne jelita grubego | s. 177, 277–279
-1. **Taśmy okrężnicy** (*taeniae coli*) – trzy, z warstwy podłużnej mięśniówki
-2. **Wypuklenia** (*haustra coli*) i **fałdy półksiężycowate** (*plicae semilunares*)
-3. **Przyczepki sieciowe** (*appendices epiploicae*)
-4. **Uwaga** – grubość nie jest cechą miarodajną: skurczone jelito grube bywa cieńsze od rozluźnionego cienkiego
-## Porównanie | s. 245–279
-1. **Długość** – cienkie: 4–5 m za życia (6–8 m na zwłokach); grube: ok. 120–150 cm na zwłokach
-2. **Szerokość** – cienkie: od 4–5 cm do 2,5–3 cm; grube: 5–8 cm w rozkurczu, najszersze jelito ślepe
-3. **Podział** – cienkie: dwunastnica, jelito czcze, kręte; grube: jelito ślepe z wyrostkiem, okrężnica, odbytnica
-4. **Warstwa podłużna mięśniówki** – cienkie: całkowicie obejmuje cewę; grube: skupiona w taśmy
-5. **Warstwa okrężna** – w grubym cieńsza niż w cienkim
-6. **Fałdy** – cienkie: fałdy okrężne (*plicae circulares*), stałe, z błony śluzowej i tkanki podśluzowej; grube: fałdy półksiężycowate, nietrwałe, z udziałem warstwy okrężnej mięśniówki
-7. **Kosmki** – cienkie: liczne (*villi intestinales*); grube: brak (u płodu giną)
-8. **Powierzchnia ściany** – cienkie gładkie z zewnątrz; grube z wypukleniami i przyczepkami
-9. **Krezka i otrzewna** – jelito czcze i kręte na długiej krezce; w grubym krezkę mają okrężnica poprzeczna i esowata, wstępująca i zstępująca zwykle zaotrzewnowo
-10. **Czynność** – cienkie: trawienie i wchłanianie; grube: wydzielanie śluzu, wchłanianie wody, zagęszczanie treści w kał; obfita flora bakteryjna
-11. **Tętnice** – w cienkim wiele pięter arkad; w grubym przeważnie dwie arkady
-
-
-=== tetnica-krezkowa
-t: Odgałęzienia tętnicy krezkowej
-cat: naczynia-pok
-pri: 1
-grp: W bazie: 2×
-read: 380–384 | T. krezkowa górna – t. V
-read: 387–388 | T. krezkowa dolna – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## T. krezkowa górna – drzewko (t. V) | s. 380–384 {drzewko}
-- T. krezkowa górna (*a. mesenterica superior*) – z aorty na wysokości 1. kręgu lędźwiowego, tuż poniżej pnia trzewnego
-   - **Z prawego obwodu**
-      - t. trzustkowo-dwunastnicza dolna (*a. pancreaticoduodenalis inferior*) – pierwsza; gałąź przednia i tylna; głowa trzustki, dolna połowa dwunastnicy
-      - t. okrężnicza środkowa (*a. colica media*) – w krezce okrężnicy poprzecznej; 2/3 okrężnicy poprzecznej
-      - t. okrężnicza prawa (*a. colica dextra*) – zaotrzewnowo do okrężnicy wstępującej
-      - t. krętniczo-okrężnicza (*a. ileocolica*) – najniższa; dzieli się na pięć gałęzi
-         - gałąź okrężnicza (*ramus colicus*)
-         - gałąź jelita krętego (*ramus iliacus*)
-         - gałąź przednia jelita ślepego (*ramus caecalis anterior*)
-         - gałąź tylna jelita ślepego (*ramus caecalis posterior*)
-         - t. wyrostka robaczkowego (*a. appendicularis*)
-   - **Z lewego obwodu**
-      - tt. jelita czczego i krętego (*aa. jejunales et ilei*) – 10–18, w krezce jelita cienkiego, łuki (arkady)
-## T. krezkowa dolna – drzewko (t. V) | s. 387–388 {drzewko}
-- T. krezkowa dolna (*a. mesenterica inferior*) – z aorty na wysokości dolnej połowy 3. kręgu lędźwiowego (4–5 cm nad rozdwojeniem)
-   - t. okrężnicza lewa (*a. colica sinistra*) – gałąź wstępująca i zstępująca; okrężnica zstępująca, lewa 1/3 poprzecznej
-   - tt. okrężnicy esowatej (*aa. sigmoideae*) – 2–3, okrężnica esowata
-   - t. odbytnicza górna (*a. rectalis superior*) – gałąź końcowa; prawie cała odbytnica
-## Przebieg (t. V) | s. 380, 387
-1. **T. krezkowa górna** – za trzustką, przez wcięcie trzustki, do przodu od części dolnej dwunastnicy, do krezki jelita cienkiego; kończy się w dole biodrowym prawym, zespalając się z t. krętniczo-okrężniczą
-2. **T. krezkowa dolna** – zaotrzewnowo ku dołowi i w lewo; na wysokości wzgórka wchodzi w nasadę krezki esicy i przechodzi w t. odbytniczą górną
-
-
-=== okreznica-polozenie
-t: Okrężnica – położenie (ograniczenia); okrężnica poprzeczna – części, przyczepy
-cat: przewod
-pri: 1
-grp: W bazie: 2×
-read: 280–286 | Okrężnica – części, położenie
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Położenie okrężnicy | s. 177, 281–286
-1. **Ogólnie** – okrężnica obejmuje pętle jelita cienkiego: wstępująca od prawej, poprzeczna od góry, zstępująca od lewej; esowata łączy się z odbytnicą
-2. **Okrężnica wstępująca** – od dołu biodrowego prawego do końca dolnego nerki prawej; tył na m. biodrowym, potem w rowku m. lędźwiowo-udowego i czworobocznego lędźwi; bocznie ściana brzucha, przyśrodkowo m. lędźwiowo-udowy i pętle jelita cienkiego
-3. **Zgięcie prawe** – na przedniej powierzchni dolnej 1/3 nerki prawej, na części zstępującej dwunastnicy; wycisk okrężniczy wątroby; w linii pachowej ok. 8. żebra
-4. **Zgięcie lewe** – wyżej i bardziej ku tyłowi; krzyżuje przednią powierzchnię nerki lewej; do dolnego odcinka śledziony; w linii pachowej ok. 7. żebra; więzadło przeponowo-okrężnicze
-5. **Okrężnica zstępująca** – wzdłuż bocznego brzegu nerki lewej, potem prosto ku dołowi; tył: m. czworoboczny lędźwi; przyśrodkowo m. lędźwiowo-udowy i pętle jelita cienkiego; bocznie ściana brzucha
-6. **Okrężnica esowata** – od grzebienia biodrowego lewego (ramię w dole biodrowym lewym) do miednicy małej; koniec na granicy 2. i 3. kręgu krzyżowego
-## Okrężnica poprzeczna (*colon transversum*) | s. 282–284
-1. **Przebieg** – od zgięcia prawego (podżebrze prawe, pod wątrobą) łukiem wypukłym ku przodowi i ku dołowi do zgięcia lewego (podżebrze lewe, przy śledzionie); długość 50–60 cm
-2. **Części**
-   - część ustalona (*pars fixa*) – krótki prawy odcinek, przylega i zrasta się z częścią zstępującą dwunastnicy i głową trzustki; wtórnie zaotrzewnowo
-   - część ruchoma (*pars mobilis*) – wewnątrzotrzewnowo, na krezce
-3. **Sąsiedztwo (ograniczenia)**
-   - góra – wycisk okrężniczy wątroby, pęcherzyk żółciowy, krzywizna żołądka większa
-   - tył – część zstępująca dwunastnicy i głowa trzustki (częściowy zrost), nerka lewa
-   - dół – pętle jelita cienkiego
-   - przód – sieć większa (oddziela od przedniej ściany tułowia i przepony)
-   - najniższy punkt zwykle w okolicy pępka
-## Przyczepy okrężnicy poprzecznej | s. 276–277, 284
-1. **Krezka okrężnicy poprzecznej** (*mesocolon transversum*) – nasada wzdłuż przedniego brzegu trzustki; przyczepia się do taśmy krezkowej (tylnej); najszersza w środku (10–16 cm)
-   - powierzchnia górna krezki zrasta się z tylną ścianą torby sieciowej
-2. **Więzadło żołądkowo-okrężnicze** (*ligamentum gastrocolicum*) – do krzywizny żołądka większej; górny odcinek przedniej ściany sieci większej; przyczepia się wzdłuż taśmy sieciowej (górny brzeg)
-3. **Więzadło przeponowo-okrężnicze** (*ligamentum phrenicocolicum*) – od zgięcia lewego do przepony (okolica 10.–11. żebra); podpora śledziony
-4. **Więzadło wątrobno-okrężnicze** (*ligamentum hepatocolicum*) – słabe, od wątroby do zgięcia prawego lub prawej części okrężnicy poprzecznej (często)
 
 
 === przestrzen-zaotrzewnowa
@@ -1354,34 +1458,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Napływ** – gdy ujście przewodu żółciowego wspólnego jest zamknięte, żółć cofa się przez przewód pęcherzykowy do pęcherzyka
 4. **Opróżnianie** – skurcz mięśniówki wzmaga ciśnienie; pęcherzyk opróżnia się najwyżej o 35–50%; pomaga tłocznia brzuszna i silny wdech
 5. **Dwie postacie żółci** – „wątrobna” (rzadsza, jaśniejsza, wprost do dwunastnicy) i „pęcherzykowa” (zagęszczona, ciemniejsza)
-
-
-=== unaczynienie-odbytnicy
-t: Unaczynienie odbytnicy
-cat: naczynia-pok
-pri: 1
-grp: W bazie: 2×
-read: 296 | Naczynia odbytnicy
-read: 388, 533–535 | T. odbytnicza górna, splot odbytniczy – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice (t. V: s. 388) | s. 296
-1. **T. odbytnicza górna** (*a. rectalis superior*) – nieparzysta, gałąź końcowa t. krezkowej dolnej; główny dopływ; część miedniczna, sięga do części kroczowej
-   - między kością krzyżową a tylną powierzchnią odbytnicy dzieli się na 2–3 gałęzie na powierzchnie boczne
-   - u góry zespala się z tt. esowatymi (podwiązanie poniżej tego zespolenia grozi martwicą)
-2. **T. odbytnicza środkowa** – parzysta, od t. podbrzusznej (biodrowej wewnętrznej)
-3. **T. odbytnicza dolna** – parzysta, od t. sromowej wewnętrznej
-4. **Zespolenia** – gałęzie wszystkich trzech licznie się łączą; podwiązanie dość dużych naczyń na odbytnicy nie zaburza silnie krążenia
-## Żyły (t. V: s. 535) | s. 296
-1. **Sploty** – splot odbytniczy wewnętrzny (tkanka podśluzowa; kłębki żylne w pierścieniu odbytniczym u podstaw słupów) i zewnętrzny (na błonie mięśniowej)
-2. **Odpływ**
-   - ż. odbytnicza górna → ż. krezkowa dolna → ż. wrotna (bez zastawek)
-   - żż. odbytnicze środkowe → ż. podbrzuszna (biodrowa wewnętrzna)
-   - żż. odbytnicze dolne → ż. sromowa wewnętrzna → ż. podbrzuszna → ż. główna dolna
-3. **Znaczenie** – sploty odbytnicze łączą układ ż. wrotnej z układem ż. głównej dolnej; zastój – guzy krwawnicze
-## Chłonka | s. 296
-1. **Część miedniczna** – węzły krzyżowe i węzły między pęcherzem, gruczołem krokowym a odbytnicą
-2. **Część kroczowa** – węzły podbrzuszne
-3. **Okolica odbytu** – węzły pachwinowe
 
 
 === wneka-watroby
@@ -1479,61 +1555,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 5. **Ilość** – ok. 1,5 l na dobę
 ## Czego nie robi pęcherzyk | s. 325, 331
 1. **Pęcherzyk żółciowy** – nie wytwarza żółci; tylko ją magazynuje i 2–4-krotnie zagęszcza
-
-
-=== granica-krezkowych
-t: Granica unaczynienia tętnicy krezkowej górnej i dolnej
-cat: naczynia-pok
-pri: 0
-grp: W bazie: 1×
-read: 286–287 | Naczynia okrężnicy
-read: 380–388 | T. krezkowa górna i dolna – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Granica (t. V: s. 380–388) | s. 286–287
-1. **Miejsce** – w okrężnicy poprzecznej, między jej prawymi dwiema trzecimi a lewą trzecią częścią (blisko zgięcia lewego)
-2. **T. krezkowa górna** – całe jelito cienkie bez bliższej połowy dwunastnicy, jelito ślepe z wyrostkiem, okrężnica wstępująca, ok. 2/3 okrężnicy poprzecznej (t. okrężnicza środkowa)
-3. **T. krezkowa dolna** – końcowa 1/3 okrężnicy poprzecznej (t. okrężnicza lewa), okrężnica zstępująca i esowata, większość odbytnicy
-4. **Połączenie na granicy** – t. okrężnicza środkowa (z górnej) zespala się z gałęzią wstępującą t. okrężniczej lewej (z dolnej); łuki jelitowe w pobliżu zgięcia lewego łączą się z gałęzią t. krezkowej dolnej
-5. **Ta sama granica** – dla unerwienia przywspółczulnego (n. błędny po prawej, część krzyżowa po lewej)
-
-
-=== galezie-esicze
-t: Ile jest gałęzi esiczych
-cat: naczynia-pok
-pri: 0
-grp: W bazie: 1×
-read: 387–388 | T. krezkowa dolna – tt. okrężnicy esowatej – t. V
-read: 286 | Naczynia okrężnicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice okrężnicy esowatej (*aa. sigmoideae*) (t. V: s. 387–388) | s. 286
-1. **Liczba** – dwie lub trzy tętnice
-2. **Odmiana** – bardzo często tylko jedna t. okrężnicy esowatej (niektórzy autorzy przyjmują to za regułę); nieraz odchodzą wspólnym pniem z t. okrężniczą lewą
-3. **Pochodzenie** – gałęzie t. krezkowej dolnej
-4. **Przebieg** – zaotrzewnowo, skośnie ku dołowi i w lewo, do przodu od m. lędźwiowo-udowego, moczowodu i naczyń jądrowych (jajnikowych); wstępują do krezki esicy
-5. **Zespolenia** – łukami między sobą, u góry z t. okrężniczą lewą, u dołu z t. odbytniczą górną
-
-
-=== zwieracze-odbytu
-t: Mięśnie zwieracze odbytu – rodzaje, różnice
-cat: przewod
-pri: 0
-grp: W bazie: 1×
-read: 292–293 | Odbytnica – błona mięśniowa
-read: 291, 296–297 | Część kroczowa, oddawanie stolca
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Rodzaje | s. 293
-1. **Zwieracz odbytu wewnętrzny** (*m. sphincter ani internus*) – zgrubienie warstwy okrężnej błony mięśniowej w części kroczowej odbytnicy; pierścień ok. 1–2 cm szeroki, sięga do granicy skóry
-2. **Zwieracz odbytu zewnętrzny** (*m. sphincter ani externus*) – silny, okrężny, prążkowany; obejmuje z zewnątrz dolną część części kroczowej szerokim pierścieniem; należy do mięśni krocza
-3. **Zwieracz odbytu trzeci** (*m. sphincter ani tertius*, Nelatona) – tak niektórzy nazywają zgrubienie warstwy okrężnej u podstawy fałdu poprzecznego Kohlrauscha
-4. **Powyżej zwieracza zewnętrznego** – część kroczową otaczają włókna dźwigacza odbytu
-## Różnice | s. 291–293
-1. **Tkanka** – wewnętrzny: mięśniówka gładka; zewnętrzny: mięśniówka poprzecznie prążkowana
-2. **Pochodzenie** – wewnętrzny: część ściany odbytnicy (warstwa okrężna błony mięśniowej); zewnętrzny: mięsień krocza, poza ścianą odbytnicy
-3. **Położenie** – wewnętrzny: w ścianie, wewnątrz; zewnętrzny: z zewnątrz, niżej; między nimi biegną włókna warstwy podłużnej do skóry
-## Wspólna czynność | s. 293
-1. **Zamykanie odbytu** – oba napięciem spoczynkowym zamykają odbyt, a kurcząc się przeciwdziałają parciu na stolec
-2. **Zniesienie działania** – mimowolne oddawanie kału (nietrzymanie kału)
-3. **Fałdy kołoodbytowe** (*plicae circumanales*) – promieniste fałdy skóry odbytu wytwarzane przez mięśniówkę zwieraczy
 
 
 === otrzewnowe-roznice
@@ -1646,23 +1667,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Więzadło dwunastniczo-nerkowe** (*ligamentum duodenorenale*) – do przedniej powierzchni nerki
 
 
-=== katnica-otrzewna
-t: Stosunek kątnicy do otrzewnej
-cat: otrzewna
-pri: 0
-grp: W bazie: 1×
-read: 272–273 | Jelito ślepe – stosunek do otrzewnej
-read: 196–197 | Rozwój jelita ślepego
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Jelito ślepe (*caecum*) a otrzewna | s. 180, 196–197, 272–273
-1. **Zwykle (92%)** – jelito ślepe, tak samo jak wyrostek robaczkowy, całkowicie pokryte otrzewną (wewnątrzotrzewnowo), przeważnie jednak bez krezki
-2. **Rzadko (8%)** – otrzewna trzewna tylnego obwodu zrośnięta z otrzewną ścienną; ściana tylna leży wtedy zaotrzewnowo (znaczenie: ropnie zakątnicze)
-3. **Czasem** – zachowana krezka jelita ślepego, łącząca je z tylną ścianą brzucha
-4. **Rozwój** – jelito ślepe traci krezkę jak okrężnica wstępująca, ale nie przyrasta do otrzewnej ściennej i przeważnie zachowuje całkowitą powłokę surowiczą
-5. **Wyrostek robaczkowy** (*processus vermiformis*) – ma krezeczkę (*mesenteriolum processus vermiformis*) po stronie przyśrodkowej; wzdłuż jej brzegu t. wyrostka robaczkowego
-6. **Zachyłki w otoczeniu** – zachyłek krętniczo-kątniczy górny i dolny (*recessus ileocaecalis superior*, *recessus ileocaecalis inferior*), zachyłki zakątnicze (*recessus retrocaecales*)
-
-
 === unaczynienie-trzustki
 t: Unaczynienie trzustki
 cat: naczynia-pok
@@ -1685,33 +1689,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Żż. trzustkowe** (*vv. pancreaticae*) – do ż. śledzionowej i ż. krezkowej górnej
 ## Chłonka | s. 346
 1. **Węzły** – wzdłuż górnego brzegu do wnęki śledziony (*lymphonodi pancreaticolienales*) i dokoła głowy → węzły trzewne; trzustka ma najbardziej rozgałęziony odpływ limfy w jamie brzusznej
-
-
-=== zespolenia-tetnicze
-t: Zespolenia tętnicze przewodu pokarmowego
-cat: naczynia-pok
-pri: 0
-grp: W bazie: 1×
-read: 242 | Naczynia żołądka
-read: 379–390 | Obszary pnia trzewnego i tt. krezkowych, zespolenia wzdłuż cewy pokarmowej – t. V
-read: 296 | Naczynia odbytnicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Zasada (t. V) | s. 388–390
-1. **Jeden układ** – wzdłuż całej cewy pokarmowej obwodowe zespolenia tętnicze łączą obszary pnia trzewnego, t. krezkowej górnej i dolnej oraz tętnic odbytnicy w jeden łańcuch; ogniwa mogą się wzajemnie zastępować
-2. **Zasięg** – od gardła (sploty naczyń przełyku) do odbytnicy: krew t. szyjnej zewnętrznej może się mieszać z krwią t. biodrowej wewnętrznej
-## Zespolenia kolejno (t. V: s. 375–390) | s. 242
-1. **Przełyk – żołądek** – gałęzie przełykowe t. żołądkowej lewej zespalają się z gałęziami przełykowymi aorty piersiowej; gałęzie wpustowe – z gałęziami żołądkowymi t. śledzionowej
-2. **Żołądek – łuk krzywizny mniejszej** – t. żołądkowa lewa + t. żołądkowa prawa
-3. **Żołądek – łuk krzywizny większej** – t. żołądkowo-sieciowa prawa + lewa; tt. żołądkowe krótkie łączą się z innymi gałęziami żołądka
-4. **Dwunastnica i głowa trzustki (pień trzewny – t. krezkowa górna)**
-   - łuk trzustkowo-dwunastniczy przedni – t. trzustkowo-dwunastnicza górna przednia + gałąź przednia t. trzustkowo-dwunastniczej dolnej
-   - łuk trzustkowo-dwunastniczy tylny – t. trzustkowo-dwunastnicza górna tylna + gałąź tylna t. trzustkowo-dwunastniczej dolnej
-5. **Jelito cienkie** – arkady tt. jelita czczego i krętego (2–5 pięter); ostatnia t. jelita krętego łączy się z t. krętniczo-okrężniczą
-6. **Jelito grube (t. krezkowa górna – dolna)** – t. okrężnicza prawa, środkowa i gałąź wstępująca t. okrężniczej lewej; t. okrężnicza lewa z tt. esowatymi; dolna t. esowata z t. odbytniczą górną
-7. **Odbytnica (t. krezkowa dolna – t. biodrowa wewnętrzna)** – t. odbytnicza górna z tt. odbytniczymi środkową i dolną
-## Uwagi (t. V) | s. 382, 379
-1. **Tętnice czynnościowo końcowe** – ostatnie gałązki do jelita nie zespalają się; przerwanie głównego dopływu prowadzi do obumarcia
-2. **Wątroba i śledziona** – tętnice typu końcowego
 
 
 === zwieracz-oddiego
