@@ -1,144 +1,184 @@
-# Otrzewna – krezki, sieci, torba sieciowa
+# Otrzewna
 @vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
 @order 15
 
-## Otrzewna – plan (s. 168–169)
->> Otrzewna (*peritonaeum*) to największa błona surowicza ustroju – zamknięty worek. Część wyścielająca ściany brzucha i miednicy to **otrzewna ścienna**, część pokrywająca narządy to **otrzewna trzewna**; przejście jednej w drugą to **krezka**. Między nimi jest **jama otrzewnej** – tylko szczelina z odrobiną płynu.
+## Pojęcia ogólne (s. 168–169)
+**Jama brzuszna** (*cavum abdominis*) jest największą jamą ustroju; ku dołowi łączy się bez wyraźnej granicy z jamą miednicy.
 
-- ! **Otrzewna ścienna** (*peritonaeum parietale*) – wyściela od wewnątrz ściany jamy brzusznej i jamy miednicy
-- ! **Otrzewna trzewna** (*peritonaeum viscerale*) – pokrywa narządy; zalicza się do niej także powłokę krezek
-- ! **Jama otrzewnej** (*cavum peritonaei*) – przestrzeń potencjalna; zawiera niewiele jasnego płynu surowiczego, dzięki któremu narządy ślizgają się bez tarcia
-- ! **U mężczyzny** worek jest szczelnie zamknięty; **u kobiety** łączy się ze światem zewnętrznym przez ujścia brzuszne jajowodów
-- **Powierzchnia** – ok. 2 m², mniej więcej tyle co powierzchnia ciała
-- ~ Puchlina brzuszna (*ascites*) – nadmiar płynu w jamie otrzewnej
+**Otrzewna** (*peritonaeum*) jest największą błoną surowiczą ustroju. Tworzy worek. Część, która wyściela od wewnątrz ściany jamy brzusznej i jamy miednicy, to **blaszka ścienna otrzewnej**, czyli **otrzewna ścienna** (*peritonaeum parietale*). Część, która pokrywa zawarte w nich narządy, to **blaszka trzewna otrzewnej**, czyli **otrzewna trzewna** (*peritonaeum viscerale*).
 
->! Jama brzuszna i jama otrzewnej to nie to samo. Nerki i aorta leżą w jamie brzusznej, ale poza workiem otrzewnej. I odwrotnie: żaden narząd nie leży „w jamie otrzewnej” – w niej jest tylko płyn; narząd jest w otrzewną wpuklony.
+Przestrzeń między obiema blaszkami stanowi **jamę otrzewnej** (*cavum peritonaei*). W warunkach prawidłowych jest to przestrzeń tylko potencjalna, bo trzewa przylegają do siebie i do ścian. Zawiera niewielką ilość jasnego płynu surowiczego, który zwilża powierzchnię narządów; dzięki niemu ślizgają się one bez tarcia.
 
-## Krezki i więzadła (s. 169, 182–183, 211–212)
-Krezka to podwójna blaszka otrzewnej łącząca ścianę brzucha z narządem. Mocuje narząd, a między jej blaszkami, w tkance łącznej i tłuszczu, biegną do niego naczynia i nerwy.
+U mężczyzny otrzewna jest workiem szczelnie zamkniętym. U kobiety jama otrzewnej łączy się ze światem zewnętrznym przez ujścia brzuszne jajowodów i światło przewodów płciowych.
 
-- ! **Krezka** (*mesenterium*) – przejście otrzewnej ściennej w trzewną
-- ! **Krezka grzbietowa** (*mesenterium dorsale*) – od tylnej ściany tułowia do cewy jelitowej
-- ! **Krezka brzuszna** (*mesenterium ventrale*) – od cewy do przedniej ściany; istnieje tylko powyżej pępka
-- ! **Nasada albo korzeń krezki** (*radix mesenterii*) – przyczep krezki do tylnej ściany brzucha
-- ! **Więzadło** – odcinek krezki, albo inna podwójna lub pojedyncza blaszka czy fałd otrzewnej; dochodzi do narządu i go umocowuje (to coś zupełnie innego niż więzadła stawów)
+- ~ W stanach chorobowych w jamie otrzewnej może się gromadzić dużo płynu – puchlina brzuszna (*ascites*).
+- ~ Jama brzuszna i jama otrzewnej nie są tym samym. Jelita, wątroba i śledziona, powleczone otrzewną trzewną, leżą wewnątrz przestrzeni objętej otrzewną ścienną. Nerki czy aorta leżą w jamie brzusznej, ale poza tą przestrzenią – zaotrzewnowo.
 
-| Krezka | Po łacinie | Nasada |
-| jelita cienkiego (czczego i krętego) | *mesenterium* | skośnie: od 2. kręgu lędźwiowego po lewej do prawego stawu krzyżowo-biodrowego |
-| okrężnicy poprzecznej | *mesocolon transversum* | poprzecznie, wzdłuż brzegu przedniego trzustki |
-| okrężnicy esowatej | *mesocolon sigmoideum* (*mesosigmoideum*) | zygzakiem; krzyżuje naczynia biodrowe wspólne lewe i lewy moczowód |
-| wyrostka robaczkowego | *mesenteriolum processus vermiformis* | krezeczka; w jej brzegu tętnica wyrostka robaczkowego |
+## Krezki i więzadła (s. 169)
+Przejście otrzewnej ściennej w trzewną nazywa się **krezką** (*mesenterium*). Jest to podwójna blaszka otrzewnej. Biegnie od grzbietowej ściany tułowia do cewy jelitowej jako **krezka grzbietowa** (*mesenterium dorsale*), a od cewy do brzusznej ściany tułowia jako **krezka brzuszna** (*mesenterium ventrale*). Krezka brzuszna istnieje tylko powyżej pępka. Powłokę surowiczą krezki zalicza się do otrzewnej trzewnej.
 
-- ~ U zarodka krezka grzbietowa jest ciągła i ma odcinki dla każdej części cewy: krezka grzbietowa żołądka (*mesogastrium dorsale*), dwunastnicy (*mesoduodenum dorsale*), okrężnicy wstępującej (*mesocolon ascendens*) i zstępującej (*mesocolon descendens*); część z nich potem przyrasta do tylnej ściany
+Krezka ma postać cienkiej, nieraz prześwitującej płyty, która ustala położenie trzew. Między jej blaszkami, w tkance łącznej i tłuszczowej, biegną do narządu naczynia i nerwy. Miejsce, w którym krezka grzbietowa przyczepia się do tylnej ściany brzucha i przechodzi w otrzewną ścienną, nazywa się **nasadą** albo **korzeniem krezki** (*radix mesenterii*).
 
-## Narząd a otrzewna – trzy położenia (s. 170–172, 211–212)
-| Położenie | Co to znaczy | Przykłady |
-| wewnątrzotrzewnowe (*situs intraperitonaealis*) | narząd całkowicie objęty otrzewną; ma krezkę, jest ruchomy | jelito czcze i kręte, okrężnica poprzeczna |
-| zewnątrzotrzewnowe, zaotrzewnowe (*situs extraperitonaealis s. retroperitonaealis*) | otrzewna pokrywa tylko jedną powierzchnię albo część obwodu; krezki nie ma; narząd nieruchomy lub mało ruchomy | nerki, nadnercza, moczowody |
-| wtórnie zewnątrzotrzewnowe | narząd miał krezkę, ale przyrósł z nią do tylnej ściany brzucha | dwunastnica, okrężnica wstępująca i zstępująca, trzustka |
+Odcinki krezki grzbietowej lub brzusznej często nazywa się **więzadłami**. Więzadłami nazywa się także inne podwójne albo pojedyncze blaszki i fałdy otrzewnej, które dochodzą do narządu i go umocowują. Mają one zupełnie inne pochodzenie niż więzadła stawów.
 
-- ! **Wewnątrzotrzewnowo** – żołądek, jelito czcze i kręte, okrężnica poprzeczna i esowata (zachowują krezkę); wątroba i śledziona; jelito ślepe (zwykle całe pokryte otrzewną, choć bez krezki); część górna dwunastnicy
-- ! **Wtórnie zewnątrzotrzewnowo** – dwunastnica z wyjątkiem części górnej, okrężnica wstępująca, okrężnica zstępująca, trzustka
-- ! **Pierwotnie zewnątrzotrzewnowo** – nerki, nadnercza, moczowody; także aorta
-- **Odbytnica** – nie ma krezki; otrzewna pokrywa tylko górne odcinki jej powierzchni przedniej i bocznych
+Wolną powierzchnię otrzewnej pokrywa warstwa płaskich komórek nabłonkowych, spoczywająca na tkance łącznej. Pod otrzewną leży **tkanka podsurowicza** (*tela subserosa*), która łączy ją ze ścianą albo z narządem.
 
->? Jak powstaje położenie wtórne? Narząd z krezką kładzie się na tylną ścianę brzucha. Stykające się blaszki – otrzewna trzewna narządu i otrzewna ścienna – zlepiają się, a ich nabłonek zanika. Zostaje tylko otrzewna na przedniej powierzchni narządu. Przednia blaszka przyrośniętej krezki przejmuje rolę otrzewnej ściennej (wtórna otrzewna ścienna), a naczynia biegną w niej do jelita jak dawniej.
+## Narządy wewnątrz- i zewnątrzotrzewnowe (s. 170–172)
+Otrzewną można sobie wyobrazić jako zamknięty worek, w który narząd został wpuklony w większym lub mniejszym stopniu.
 
->? Po co? Bochenek łączy to z pionową postawą ciała: narządy przyklejone do tylnej ściany są dużo mocniej umocowane. U czworonogów jelito wisi na ciągłej krezce grzbietowej.
+Jeżeli narząd jest całkowicie objęty otrzewną, mówimy o położeniu **wewnątrzotrzewnowym** (*situs intraperitonaealis*). Narząd taki ma krezkę, na której jest zawieszony, i zachowuje większą lub mniejszą ruchomość – jak ruchoma część jelita cienkiego.
+
+Jeżeli otrzewna pokrywa tylko jedną powierzchnię narządu (jak w nerce) albo tylko część jego obwodu – od przodu i z boków (jak w okrężnicy wstępującej i zstępującej) – narząd nie ma krezki. Położenie takie nazywa się **zewnątrzotrzewnowym** (*situs extraperitonaealis*) albo **zaotrzewnowym** (*situs retroperitonaealis*). Narząd jest wtedy nieruchomy lub mało ruchomy.
+
+### Położenie wtórnie zewnątrzotrzewnowe
+Narząd położony pierwotnie wewnątrzotrzewnowo może to położenie utracić. Dzieje się tak, gdy narząd zawieszony na krezce – na przykład dwunastnica, okrężnica wstępująca albo zstępująca – w rozwoju osobniczym zmienia położenie, zbliża się razem z krezką do tylnej ściany brzucha i do niej przylega. Jego pokrycie surowicze zlepia się wtedy z otrzewną ścienną. Stykające się blaszki sklejają się, a zwrócone ku sobie warstwy nabłonka zanikają. Pozostaje tylko otrzewna trzewna na przedniej części obwodu narządu. Narząd uzyskuje w ten sposób **wtórnie położenie zewnątrzotrzewnowe** – takie, jakie inne narządy, np. nerki, nadnercza i moczowody, mają od samego początku, pierwotnie.
+
+To samo dzieje się z krezką. Jej powierzchnia tylna przylega do otrzewnej ściennej tylnej ściany brzucha i z nią się zrasta; powierzchnia przednia przejmuje wtedy rolę otrzewnej ściennej i staje się **wtórną otrzewną ścienną**. Przyrośnięta krezka nadal prowadzi naczynia i nerwy do jelita, tyle że wzdłuż tylnej ściany tułowia.
+
+Zlepienie to łączy się przypuszczalnie z pionową postawą ciała: dzięki niemu jelita są znacznie mocniej przytwierdzone do tylnej ściany brzucha. U czworonożnych ssaków jelito wisi na krezce grzbietowej o nieprzerwanej nasadzie.
+
+| Położenie | Otrzewna | Krezka | Narządy |
+| wewnątrzotrzewnowe | obejmuje narząd całkowicie | jest | żołądek, jelito czcze i kręte, okrężnica poprzeczna i esowata; wątroba, śledziona; jelito ślepe (zwykle bez krezki) |
+| pierwotnie zewnątrzotrzewnowe | tylko od przodu | nigdy jej nie było | nerki, nadnercza, moczowody |
+| wtórnie zewnątrzotrzewnowe | tylko od przodu | była, przyrosła do tylnej ściany | dwunastnica z wyjątkiem części górnej, okrężnica wstępująca i zstępująca, trzustka |
+
+- ~ Ściśle biorąc, żaden narząd nie leży „wewnątrz jamy otrzewnej”: w jamie tej jest tylko trochę płynu surowiczego. Dlatego mówi się o położeniu wewnątrzotrzewnowym, a nie o położeniu wewnątrz jamy otrzewnej.
+
+## Otrzewna a narządy jamy brzusznej (s. 172–185)
+### Wątroba i żołądek
+Na granicy płata prawego i lewego wątroby przyczepia się do jej powierzchni górnej **więzadło sierpowate wątroby** (*lig. falciforme hepatis*), które dochodzi do przedniej ściany brzucha i do przepony; jest częścią krezki brzusznej. W jego dolnym, wolnym brzegu leży więzadło obłe wątroby. Ku górze blaszki więzadła sierpowatego rozchodzą się i tworzą blaszkę przednią **więzadła wieńcowego wątroby** (*lig. coronarium hepatis*), które kończy się obustronnie **więzadłem trójkątnym** (*lig. triangulare*). Między blaszkami więzadła wieńcowego po stronie prawej wątroba nie ma otrzewnej i zrasta się z przeponą.
+
+Żołądek jest pokryty otrzewną na obu ścianach. Wzdłuż krzywizny mniejszej dochodzi do niego sieć mniejsza, a z krzywizny większej zwisa sieć większa.
+
+### Śledziona
+Z krzywizny większej żołądka do wnęki śledziony biegnie **więzadło żołądkowo-śledzionowe** (*lig. gastrolienale*), a od przepony do wnęki śledziony – **więzadło przeponowo-śledzionowe** (*lig. phrenicolienale*). Ku górze od śledziony podwójna blaszka otrzewnej biegnie wprost z przepony do żołądka jako **więzadło przeponowo-żołądkowe** (*lig. phrenicogastricum*). Wszystkie te więzadła, a także więzadło żołądkowo-okrężnicze i sieć większa, są częściami krezki grzbietowej.
+
+### Jelito grube
+**Jelito ślepe** jest najczęściej całkowicie objęte otrzewną, ale zwykle nie ma krezki. **Wyrostek robaczkowy** ma małą krezeczkę (*mesenteriolum processus vermiformis*), w której wolnym brzegu biegnie jego tętnica.
+
+**Okrężnica wstępująca** i **zstępująca** są pokryte otrzewną tylko od przodu i z boków; z tyłu najczęściej zlepiają się z tylną ścianą brzucha. Bocznie od nich bywają płytkie zachyłki przyokrężnicze.
+
+**Okrężnica poprzeczna** jest zawieszona na **krezce okrężnicy poprzecznej** (*mesocolon transversum*). Nasada tej krezki biegnie poprzecznie, wznosząc się nieco w lewo, wzdłuż przedniego brzegu trzustki. Zgięcie okrężnicy lewe łączy z przeponą **więzadło przeponowo-okrężnicze** (*lig. phrenicocolicum*), na którym spoczywa dolny koniec śledziony.
+
+**Okrężnica esowata** jest objęta otrzewną i ma krezkę (*mesocolon sigmoideum*). Linia jej przyczepu biegnie zygzakiem, krzyżując mięsień lędźwiowo-udowy, naczynia biodrowe wspólne lewe i lewy moczowód.
+
+**Odbytnica** nie ma krezki; otrzewna pokrywa tylko górne odcinki jej powierzchni przedniej i bocznych.
+
+### Jelito cienkie
+**Dwunastnica** jest w większej części przytwierdzona do tylnej ściany brzucha. Tylko jej część górna jest objęta otrzewną; dochodzi do niej więzadło wątrobno-dwunastnicze. Część zstępująca i dolna są pokryte otrzewną tylko od przodu.
+
+Cała ruchoma część jelita cienkiego, od zgięcia dwunastniczo-jelitowego do ujścia do jelita grubego, jest zawieszona na wielkim zdwojeniu otrzewnej – **krezce jelita cienkiego** (*mesenterium*). Jej nasada (*radix mesenterii*) biegnie od 2. kręgu lędźwiowego po stronie lewej skośnie ku dołowi i na prawo, do prawego stawu krzyżowo-biodrowego, krzyżując wielkie naczynia. Między blaszkami krezki biegną naczynia i nerwy jelita. Długa krezka daje pętlom jelita znaczną swobodę ruchów.
+
+### Krezki po ukończeniu rozwoju
+Po ukończeniu rozwoju krezkę zachowują: żołądek, jelito czcze i kręte, okrężnica poprzeczna i okrężnica esowata. Dwunastnica (z wyjątkiem części górnej), okrężnica wstępująca i okrężnica zstępująca zwykle ją tracą i leżą wtórnie zaotrzewnowo.
+
+| Krezka | Nazwa łacińska |
+| krezka (ogólnie); krezka jelita cienkiego | *mesenterium* |
+| krezka grzbietowa, krezka brzuszna | *mesenterium dorsale*, *mesenterium ventrale* |
+| nasada krezki | *radix mesenterii* |
+| krezka okrężnicy poprzecznej | *mesocolon transversum* |
+| krezka okrężnicy esowatej | *mesocolon sigmoideum* |
+| krezeczka wyrostka robaczkowego | *mesenteriolum processus vermiformis* |
+| krezka macicy, jajowodu, jajnika | *mesometrium*, *mesosalpinx*, *mesovarium* |
+
+- ~ U zarodka krezka grzbietowa jest ciągła i ma odcinki odpowiadające częściom cewy: krezkę grzbietową żołądka (*mesogastrium dorsale*), dwunastnicy (*mesoduodenum dorsale*), okrężnicy wstępującej (*mesocolon ascendens*) i zstępującej (*mesocolon descendens*).
 
 ## Sieć mniejsza (s. 174, 208–209)
-Sieć mniejsza to podwójna blaszka otrzewnej między wątrobą a żołądkiem i dwunastnicą. Pochodzi z tylnego odcinka krezki brzusznej (przedni odcinek to więzadło sierpowate wątroby).
+**Sieć mniejsza** (*omentum minus*) pochodzi z tylnego odcinka krezki brzusznej. Jest podwójną blaszką otrzewnej rozpiętą między powierzchnią dolną wątroby – wnęką i tylną częścią dołu strzałkowego lewego – a częścią brzuszną przełyku, krzywizną mniejszą żołądka i częścią górną dwunastnicy. Jej blaszka przednia przechodzi na przednią powierzchnię tych narządów, tylna – na tylną.
 
-- ! **Sieć mniejsza** (*omentum minus*) – od powierzchni dolnej wątroby (wnęka i tylna część dołu strzałkowego lewego) do części brzusznej przełyku, krzywizny mniejszej żołądka i części górnej dwunastnicy
-- ! **Więzadło wątrobno-żołądkowe** (*lig. hepatogastricum*) – górna, większa część
-  - część zbita (*pars densa*) – u góry; do przełyku i górnego odcinka krzywizny mniejszej
-  - część wiotka (*pars flaccida*) – środkowa; prześwieca przez nią płat ogoniasty wątroby i guz sieciowy trzustki
-  - część dochodząca do przełyku: więzadło wątrobno-przełykowe (*lig. hepatooesophageum*)
-- ! **Więzadło wątrobno-dwunastnicze** (*lig. hepatoduodenale*) – dolna część; grube; kończy się po prawej wolnym brzegiem, który ogranicza otwór sieciowy
-- ! **Zawartość więzadła wątrobno-dwunastniczego** – przewód żółciowy wspólny po prawej, tętnica wątrobowa po lewej, żyła wrotna między nimi i nieco ku tyłowi; do tego naczynia chłonne i nerwy
-- ~ Więzadło wątrobno-okrężnicze (*lig. hepatocolicum*) – częsty fałd od pęcherzyka żółciowego do dwunastnicy lub okrężnicy poprzecznej
+W sieci mniejszej odróżnia się dwa więzadła.
+
+**Więzadło wątrobno-żołądkowe** (*lig. hepatogastricum*) jest częścią górną i większą. Jego odcinek górny, bardziej zbity (*pars densa*), dochodzi do przełyku i górnej części krzywizny mniejszej; część dochodzącą do przełyku nazywa się więzadłem wątrobno-przełykowym (*lig. hepatooesophageum*). Odcinek środkowy jest szczególnie wiotki (*pars flaccida*); prześwieca przez niego płat ogoniasty wątroby i guz sieciowy trzustki.
+
+**Więzadło wątrobno-dwunastnicze** (*lig. hepatoduodenale*) jest częścią dolną. Jest grube i kończy się po stronie prawej i od dołu wolnym, wklęsłym brzegiem, który ogranicza otwór sieciowy. Biegną w nim, otoczone tkanką łączną, wszystkie twory wnęki wątroby: **przewód żółciowy wspólny po stronie prawej, tętnica wątrobowa po stronie lewej, a żyła wrotna między nimi i nieco ku tyłowi**.
 
 ## Torba sieciowa (s. 174–176, 209–210)
-Torba sieciowa to wielki, szczelinowaty zachyłek jamy otrzewnej za żołądkiem i siecią mniejszą. Z resztą jamy otrzewnej łączy ją tylko jeden otwór.
+**Torba sieciowa** (*bursa omentalis*) jest wielkim, szczelinowatym zachyłkiem jamy otrzewnej, położonym za żołądkiem i siecią mniejszą. Powstaje w rozwoju przez wypuklenie się krezki grzbietowej żołądka w stronę lewą. Jest całkowicie wysłana otrzewną i tylko w jednym miejscu łączy się z właściwą jamą otrzewnej.
 
-- ! **Torba sieciowa** (*bursa omentalis*) – powstaje, gdy krezka grzbietowa żołądka wypukla się w lewo
-- ! **Otwór sieciowy** (*foramen epiploicum s. Winslowi*) – jedyne wejście; za więzadłem wątrobno-dwunastniczym
+### Otwór sieciowy
+**Otwór sieciowy** (*foramen epiploicum*) leży za więzadłem wątrobno-dwunastniczym.
 
-| Ograniczenie otworu sieciowego | Co |
+| Ograniczenie | Co je tworzy |
 | od przodu | wolny brzeg więzadła wątrobno-dwunastniczego (z żyłą wrotną) |
 | od góry | wyrostek ogoniasty wątroby |
 | od tyłu | żyła główna dolna |
 | od dołu | część górna dwunastnicy |
 
-- ! **Przedsionek torby sieciowej** (*vestibulum bursae omentalis*) – wąski przewód od otworu ku górze i w lewo; pod wyrostkiem ogoniastym, nad głową trzustki
-- ! **Fałd żołądkowo-trzustkowy** (*plica gastropancreatica*) – między trzustką a wpustem; biegnie w nim tętnica żołądkowa lewa; oddziela przedsionek od części głównej, zostawiając cieśń torby sieciowej (*isthmus bursae omentalis*)
-- ! **Część główna** – ściana przednia: tylna powierzchnia żołądka; ściana tylna: lewe nadnercze, górny odcinek lewej nerki, trzustka, a niżej krezka okrężnicy poprzecznej i okrężnica poprzeczna
-- **Zachyłek sieciowy górny** (*recessus superior omentalis*) – z przedsionka ku górze; między żyłą główną dolną a przełykiem
-- **Zachyłek śledzionowy** (*recessus lienalis*) – najdalej w lewo, do wnęki śledziony; między więzadłem żołądkowo-śledzionowym a przeponowo-śledzionowym
-- **Zachyłek sieciowy dolny** (*recessus inferior omentalis*) – w sieci większej; po urodzeniu zwykle zarasta
+### Części torby
+Od otworu sieciowego prowadzi ku górze i w lewo wąski przewód – **przedsionek torby sieciowej** (*vestibulum bursae omentalis*). Leży on pod wyrostkiem ogoniastym wątroby i nad głową trzustki; od tyłu ogranicza go otrzewna ścienna, od przodu sieć mniejsza.
 
-### Więzadła z krezki grzbietowej żołądka
-- ! **Więzadło żołądkowo-śledzionowe** (*lig. gastrolienale*) – od krzywizny większej do wnęki śledziony; naczynia żołądkowo-sieciowe lewe
-- ! **Więzadło przeponowo-śledzionowe** (*lig. phrenicolienale*) – od przepony do wnęki śledziony; ogon trzustki i naczynia śledzionowe
-- **Więzadło przeponowo-żołądkowe** (*lig. phrenicogastricum*) – od przepony do dna żołądka; naczynia żołądkowe krótkie
-- ! **Więzadło żołądkowo-okrężnicze** (*lig. gastrocolicum*) – od krzywizny większej do okrężnicy poprzecznej
-- **Więzadło przeponowo-okrężnicze** (*lig. phrenicocolicum*) – od przepony do zgięcia okrężnicy lewego; podpiera śledzionę
+Przedsionek kończy się przy sierpowatym **fałdzie żołądkowo-trzustkowym** (*plica gastropancreatica*), rozpiętym na tylnej ścianie jamy brzusznej między trzustką a wpustem żołądka. Biegnie w nim tętnica żołądkowa lewa. Fałd zwęża przejście do dalszej części torby – to **cieśń torby sieciowej** (*isthmus bursae omentalis*).
+
+Z przedsionka wstępuje ku górze **zachyłek sieciowy górny** (*recessus superior omentalis*), położony między żyłą główną dolną a przełykiem; od przodu ogranicza go więzadło wątrobno-żołądkowe i płat ogoniasty.
+
+Cieśń prowadzi w lewo do **głównej części torby**. Jej ścianę przednią tworzy tylna powierzchnia żołądka. Ścianę tylną tworzą, pokryte otrzewną: lewe nadnercze, górny odcinek lewej nerki, trzustka, a w części dolnej krezka okrężnicy poprzecznej i okrężnica poprzeczna.
+
+Najdalej w lewo torba kończy się **zachyłkiem śledzionowym** (*recessus lienalis*), który sięga wnęki śledziony. Leży on między więzadłem żołądkowo-śledzionowym od przodu a przeponowo-śledzionowym od tyłu. W więzadle żołądkowo-śledzionowym biegną naczynia żołądkowo-sieciowe lewe, w przeponowo-żołądkowym naczynia żołądkowe krótkie, a w przeponowo-śledzionowym – ogon trzustki i końcowe odcinki naczyń śledzionowych.
+
+Ku dołowi, poniżej krzywizny większej, torba przechodzi w **zachyłek sieciowy dolny** (*recessus inferior omentalis*), położony w obrębie sieci większej.
 
 ## Sieć większa (s. 174, 210–211, 219)
-- ! **Sieć większa** (*omentum maius*) – zwisa jak fartuszek z krzywizny większej żołądka; przykrywa okrężnicę poprzeczną i pętle jelita cienkiego
-- ! **Budowa** – spłaszczony worek z czterech blaszek surowiczych: dwie przednie i dwie tylne; zwykle zlepione
-- ! **Przyczep** – blaszki przednie przechodzą w błonę surowiczą żołądka; tylne zrastają się z okrężnicą poprzeczną (taśma sieciowa) i z jej krezką
-- **Zawartość** – naczynia, zraziki tłuszczu i plamy mleczne – skupiska tkanki limfatycznej wytwarzające limfocyty
-- ! **Rola** – narząd limfatyczny i obronny: otacza ognisko zapalne jak torebka; magazynuje tłuszcz; przytrzymuje jelita na miejscu
+**Sieć większa** (*omentum maius*) zwisa jak fartuszek z krzywizny większej żołądka i przykrywa od przodu okrężnicę poprzeczną i pętle jelita cienkiego. Jest spłaszczonym workiem, otwartym ku górze. Dobrze rozwinięta sięga spojenia łonowego, ale jej położenie bywa bardzo różne.
 
->? Chirurg wchodzi do torby sieciowej przez więzadło żołądkowo-okrężnicze, przecinając je parę centymetrów poniżej krzywizny większej. Widzi wtedy tylną ścianę torby – trzustkę.
+Pierwotnie sieć większa składa się z czterech blaszek surowiczych: dwie przednie tworzą jej ścianę przednią, dwie tylne – ścianę tylną. Blaszki przednie przechodzą wzdłuż krzywizny większej w błonę surowiczą przedniej i tylnej ściany żołądka. Blaszki tylne, wstępując ku górze, przylegają do górnego obwodu okrężnicy poprzecznej (do taśmy sieciowej) i do górnej blaszki jej krezki, z którymi się zlepiają. Dlatego okrężnica poprzeczna i górna powierzchnia jej krezki tworzą dolną część tylnej ściany torby sieciowej.
 
-## Podział jamy otrzewnej (s. 177, 212–213)
-- ! **Właściwa jama otrzewnej** (*cavum peritonaei proprium*) i **torba sieciowa** – połączone otworem sieciowym
-- ! **Piętro górne** – „brzuch gruczołowy” (*pars supracolica*): żołądek, dwunastnica, śledziona, wątroba, trzustka
-- ! **Piętro dolne** – „brzuch jelitowy” (*pars infracolica*): jelito cienkie i grube
-- ! **Granica pięter** – okrężnica poprzeczna z krezką
-- ! **Krezka jelita cienkiego** – dzieli piętro dolne na część prawą i lewą
-- **Jama otrzewnowa miednicy** (*cavum pelvis peritonaeale*) – poniżej kresy granicznej
-- ~ Więzadło sierpowate dzieli piętro górne na torbę wątrobową (*bursa hepatica*) i przedżołądkową (*bursa praegastrica*)
+Zachyłek sieciowy dolny sięga początkowo do samego dna sieci większej. Po urodzeniu zwykle zarasta od dołu aż do okrężnicy poprzecznej. Sieć większa tworzy wtedy od krzywizny większej żołądka do okrężnicy poprzecznej szeroką, jednolitą płytę – **więzadło żołądkowo-okrężnicze** (*lig. gastrocolicum*).
 
-## Zachyłki otrzewnej (s. 182, 213–217)
-Zachyłki to ślepe kieszonki otrzewnej tam, gdzie krezka lub jelito przyrasta do tylnej ściany brzucha. Znaczenie mają jedno: może w nie wejść i uwięznąć pętla jelita – przepuklina wewnętrzna.
+W blaszkach sieci większej biegną naczynia krwionośne, wzdłuż których układają się zraziki tkanki tłuszczowej i małe skupienia tkanki limfatycznej – plamy mleczne.
 
-- ! **Zachyłek dwunastniczo-jelitowy górny** (*recessus duodenojejunalis superior*) – na lewo od części wstępującej dwunastnicy; ogranicza go fałd dwunastniczo-jelitowy górny, w którym może biec żyła krezkowa dolna; przepuklina Treitza
-- ! **Zachyłek dwunastniczo-jelitowy dolny** (*recessus duodenojejunalis inferior*) – nieco niżej; częstszy
-- **Zachyłek krętniczo-kątniczy górny** (*recessus ileocaecalis superior*) i **dolny** (*recessus ileocaecalis inferior*) – nad i pod ujściem jelita krętego
-- **Dół kątniczy** (*fossa caecalis*) i zachyłki zakątnicze (*recessus retrocaecales*) – za jelitem ślepym; może tam leżeć wyrostek robaczkowy
-- **Zachyłki przyokrężnicze** (*recessus paracolici*) – bocznie od okrężnicy wstępującej i zstępującej
-- ! **Zachyłek międzyesowaty** (*recessus intersigmoideus*) – w nasadzie krezki okrężnicy esowatej, tam gdzie krzyżuje ona moczowód; skierowany ku górze
+Sieć większa ma znaczenie obronne i mechaniczne. Reakcje komórkowe przebiegają w niej szczególnie szybko; w stanach zapalnych otacza ognisko jak torebka i ogranicza jego szerzenie się. Gromadzi tłuszcz. Przylegając do jelit i do ściany brzucha, przytrzymuje trzewa w ich położeniu.
 
-## Otrzewna w miednicy (s. 184–185)
-- ! **U mężczyzny** – otrzewna schodzi z pęcherza moczowego na odbytnicę: zagłębienie odbytniczo-pęcherzowe (*excavatio rectovesicalis*)
-- ! **U kobiety** – między pęcherz a odbytnicę wchodzi macica i dzieli zagłębienie na dwa:
-  - zagłębienie pęcherzowo-maciczne (*excavatio vesicouterina*) – przednie, płytsze
-  - zagłębienie odbytniczo-maciczne (*excavatio rectouterina s. Douglasi*) – tylne, głębsze; sięga do tylnej ściany pochwy
-- **Więzadło szerokie macicy** (*lig. latum uteri*) – poprzeczny fałd otrzewnej od brzegu macicy do ściany miednicy
-- ~ Szczegóły – w rozdziałach o narządach płciowych
+- ~ Po przecięciu więzadła żołądkowo-okrężniczego kilka centymetrów poniżej krzywizny większej żołądka odsłania się tylna ściana torby sieciowej. Do torby można też wejść od dołu, przez krezkę okrężnicy poprzecznej.
 
-## Przestrzeń zaotrzewnowa (s. 186–187)
-- ! **Przestrzeń zaotrzewnowa** (*spatium retroperitonaeale*) – okolica jamy brzusznej do przodu od kręgosłupa i po obu jego stronach, bezpośrednio za otrzewną; wypełnia ją luźna tkanka łączna
-- ! **Ograniczenia** – od przodu otrzewna ścienna tylnej ściany brzucha; od tyłu kręgosłup i mięśnie tylnej ściany (lędźwiowo-udowe)
-- ! Otrzewna pokrywa leżące tu narządy **tylko od przodu**; widać je i czuć przez otrzewną
-- ! **Zawartość**:
-  - aorta – do 4. kręgu lędźwiowego, gdzie dzieli się na tętnice biodrowe wspólne; oddaje tętnicę trzewną, krezkową górną i krezkową dolną
-  - żyła główna dolna – na prawo od aorty
-  - nerki (i nadnercza), moczowody – biegną skośnie po mięśniu lędźwiowo-udowym
-  - trzustka i dwunastnica – krzyżują aortę i żyłę główną od przodu
-  - naczynia nasienne wewnętrzne – krzyżują moczowód od przodu
-- ~ W miednicy jej przedłużeniem jest przestrzeń podotrzewnowa miednicy (t. IV)
+## Podział jamy otrzewnej i zachyłki (s. 177, 212–217)
+### Podział
+Pod względem rozwojowym w jamie otrzewnej odróżnia się **właściwą jamę otrzewnej** (*cavum peritonaei proprium*) i jej wielki zachyłek – torbę sieciową; łączy je otwór sieciowy.
 
-## Budowa i znaczenie (s. 218–219)
-- ! **Dwie warstwy** – pojedyncza warstwa płaskich komórek nabłonkowych (*mesothelium*) i pod nią tkanka łączna włóknista z siecią włókien sprężystych
-- ! **Tkanka podsurowicza** (*tela subserosa*) – łączy otrzewną ze ścianą lub narządem; miejscami bogata w tłuszcz
-  - luźna pod otrzewną ścienną przedniej ściany brzucha; ścisła pod przeponą
-  - otrzewna trzewna jest zrośnięta np. z torebką wątroby i śledziony
-- **Grubość** – otrzewna ścienna 100–130 µm; trzewna o połowę cieńsza
-- ! **Wydziela** płyn surowiczy i **wchłania** – bardzo szybko; ciała obce po kilku minutach są już w naczyniach chłonnych
-- ! **Ból** – otrzewna ścienna jest wrażliwa na dotyk; trzewna i krezki nie – bolą dopiero przy rozciąganiu; sieć większa jest niewrażliwa
-- ! **Zrosty** – powstają tam, gdzie uszkodzono nabłonek dwóch stykających się powierzchni; dlatego chirurg starannie zeszywa otrzewną
-- **Zapalenie otrzewnej** (*peritonitis*) – groźne, bo szerzy się po wielkiej powierzchni, która wchłania toksyny
+Topograficznie jamę otrzewnej dzielą dwa wielkie zdwojenia otrzewnej. **Krezka okrężnicy poprzecznej** razem z okrężnicą poprzeczną dzieli ją na **piętro górne** – „brzuch gruczołowy” (*pars supracolica*), zawierające żołądek, dwunastnicę, śledzionę, wątrobę i trzustkę – oraz **piętro dolne** – „brzuch jelitowy” (*pars infracolica*), zawierające jelito cienkie i grube. **Krezka jelita cienkiego**, której nasada biegnie skośnie z góry ku dołowi i na prawo, dzieli piętro dolne na część prawą i lewą. Poniżej kresy granicznej leży **jama otrzewnowa miednicy** (*cavum pelvis peritonaeale*). Wszystkie te części szeroko się ze sobą łączą.
+
+### Zachyłki
+Tam, gdzie krezki i niektóre odcinki jelita przyrastają do tylnej ściany brzucha, powstają ślepo zakończone, kieszonkowate wgłębienia – **zachyłki otrzewnej** (*recessus peritonaei*), zwykle ograniczone sierpowatymi fałdami. Są ważne praktycznie: w niektóre z nich może wniknąć i uwięznąć pętla jelita – powstaje wtedy przepuklina wewnętrzna.
+
+- **Zachyłek dwunastniczo-jelitowy górny** (*recessus duodenojejunalis superior*) – po lewej stronie części wstępującej dwunastnicy; otwarty ku dołowi. Ogranicza go od góry fałd dwunastniczo-jelitowy górny, w którym może biec żyła krezkowa dolna.
+- **Zachyłek dwunastniczo-jelitowy dolny** (*recessus duodenojejunalis inferior*) – nieco niżej; otwarty ku górze.
+- **Zachyłek krętniczo-kątniczy górny i dolny** (*recessus ileocaecalis superior et inferior*) – powyżej i poniżej ujścia jelita krętego do jelita grubego.
+- **Dół kątniczy** (*fossa caecalis*) i **zachyłki zakątnicze** (*recessus retrocaecales*) – ku tyłowi od jelita ślepego; może się w nich układać wyrostek robaczkowy.
+- **Zachyłki przyokrężnicze** (*recessus paracolici*) – wzdłuż bocznego obwodu okrężnicy wstępującej i zstępującej.
+- **Zachyłek międzyesowaty** (*recessus intersigmoideus*) – w nasadzie krezki okrężnicy esowatej, tam gdzie krzyżuje ona moczowód; lejkowaty, skierowany ku górze.
+
+## Otrzewna w miednicy i przestrzeń zaotrzewnowa (s. 184–187)
+### Otrzewna w miednicy
+Otrzewna ścienna przekracza ku dołowi kresę graniczną i schodzi do miednicy małej. Powleka szczyt i tylną powierzchnię pęcherza moczowego.
+
+U mężczyzny pokrywa ponadto wierzchołki pęcherzyków nasiennych i przerzuca się na przednią powierzchnię odbytnicy. Zagłębienie między pęcherzem a odbytnicą to **zagłębienie odbytniczo-pęcherzowe** (*excavatio rectovesicalis*).
+
+U kobiety między pęcherzem a odbytnicą leży macica, w znacznej części powleczona otrzewną. Dzieli ona to zagłębienie na dwa: przednie, płytsze **zagłębienie pęcherzowo-maciczne** (*excavatio vesicouterina*) i tylne, głębsze **zagłębienie odbytniczo-maciczne** (*excavatio rectouterina*), które sięga aż na górną część tylnej ściany pochwy. Z brzegów macicy do ściany miednicy biegnie obustronnie poprzeczny fałd otrzewnej – **więzadło szerokie macicy** (*lig. latum uteri*).
+
+### Przestrzeń zaotrzewnowa
+**Przestrzeń zaotrzewnowa** (*spatium retroperitonaeale*) to okolica jamy brzusznej położona do przodu od kręgosłupa i po obu jego stronach, bezpośrednio ku tyłowi od otrzewnej. Wypełnia ją luźna tkanka łączna, w której leżą liczne narządy. Otrzewna pokrywa je tylko od przodu, tak że są przez nią widoczne i wyczuwalne. Od przodu ogranicza więc tę przestrzeń otrzewna ścienna tylnej ściany brzucha, od tyłu kręgosłup i mięśnie tylnej ściany; ku dołowi przechodzi ona w tkankę łączną miednicy.
+
+W przestrzeni zaotrzewnowej leżą:
+
+- **aorta** – przed kręgosłupem; na wysokości 4. kręgu lędźwiowego dzieli się na tętnice biodrowe wspólne. Oddaje tu tętnicę trzewną (na wysokości 12. kręgu piersiowego), nieco niżej tętnicę krezkową górną i tętnicę krezkową dolną (na wysokości 3. kręgu lędźwiowego);
+- **żyła główna dolna** – na prawo od aorty;
+- **nerki** z nadnerczami;
+- **moczowody** – biegną skośnie po mięśniu lędźwiowo-udowym; krzyżują je od przodu naczynia jądrowe albo jajnikowe;
+- **trzustka i dwunastnica**, które razem z nasadą krezki jelita cienkiego krzyżują aortę i żyłę główną dolną od przodu.
+
+- ~ Aortę można wymacać przez powłoki brzuszne i ucisnąć ją dla chwilowego zatamowania krwotoku.
+
+## Budowa i znaczenie otrzewnej (s. 218–219)
+Otrzewna jest zbudowana jak inne błony surowicze, z dwóch warstw. Jej wolną powierzchnię wyściela pojedyncza warstwa płaskich komórek nabłonkowych (*mesothelium*). Nabłonek spoczywa na warstwie tkanki łącznej włóknistej z licznymi włóknami sprężystymi.
+
+Pod otrzewną leży **tkanka podsurowicza** (*tela subserosa*), miejscami bogata w tłuszcz. Otrzewną ścienną łączy ona luźno z powięzią poprzeczną brzucha, a ściśle z powięzią dolnej powierzchni przepony. Otrzewna trzewna łączy się z podłożem na ogół luźno; z torebką wątroby i śledziony jest jednak zrośnięta.
+
+**Otrzewna ścienna** ma grubość 100–130 µm. Otrzewna trzewna jest o połowę cieńsza, a jej tkanka podsurowicza słabiej rozwinięta. Otrzewną ścienną zaopatrują gałęzie tętnic ścian brzucha i miednicy, trzewną – tętnice narządu, który pokrywa.
+
+Otrzewna jest gładka, lśniąca, przezroczysta, rozciągliwa i sprężysta. Wytwarza płyn surowiczy i ma zarazem zdolność szybkiego wchłaniania dużych ilości płynu; jej powierzchnia wynosi około 2 m², mniej więcej tyle, ile powierzchnia ciała.
+
+Otrzewna ścienna jest wrażliwa na ból pod wpływem bodźców mechanicznych, np. dotyku. Otrzewna trzewna i krezki nie są wrażliwe na dotyk ani przecinanie, są natomiast wrażliwe na rozciąganie. Sieć większa jest niewrażliwa.
+
+- ~ Jeżeli nabłonek dwóch stykających się powierzchni zostanie uszkodzony, powstają między nimi zrosty. Dlatego po operacjach brzusznych starannie zeszywa się otrzewną.
+- ~ Zapalenie otrzewnej (*peritonitis*) jest groźne: w wielkiej jamie szerzy się łatwo, a rozległa, wchłaniająca powierzchnia sprzyja zatruciu ustroju.
+
+>> Otrzewna ścienna wyściela ściany, trzewna pokrywa narządy; łączy je krezka. Narząd wewnątrzotrzewnowy jest objęty otrzewną w całości i ma krezkę; zewnątrzotrzewnowy jest pokryty tylko od przodu. Wtórnie zewnątrzotrzewnowo leżą: dwunastnica (bez części górnej), okrężnica wstępująca i zstępująca, trzustka. Sieć mniejsza = więzadło wątrobno-żołądkowe i wątrobno-dwunastnicze (przewód żółciowy wspólny, tętnica wątrobowa, żyła wrotna). Za nią leży torba sieciowa, do której prowadzi otwór sieciowy. Krezka okrężnicy poprzecznej dzieli jamę otrzewnej na piętro górne i dolne.
