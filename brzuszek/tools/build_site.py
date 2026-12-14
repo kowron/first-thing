@@ -70,6 +70,14 @@ def inline(s, where=''):
         buf = ''
     while i < len(s):
         c = s[i]
+        if c == '{' and s.startswith('{{', i):               # {{widoczny tekst||ukryty dopisek}} -> niewidoczne „jajko”, odsłaniane dotknięciem
+            j = s.find('}}', i + 2)
+            if j < 0 or '||' not in s[i + 2:j]:
+                raise SrcError('unclosed or malformed {{text||hidden}} in: %s%s' % (s[:80], where))
+            vis, hid = s[i + 2:j].split('||', 1)
+            flush()
+            out.append('<span class="egg" data-egg="%s">%s</span>' % (esc(hid.strip()).replace('"', '&quot;'), inline(vis, where)))
+            i = j + 2; continue
         if c == '\\' and i + 1 < len(s) and s[i + 1] == '*':
             buf += '*'; i += 2; continue
         if c != '*':

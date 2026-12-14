@@ -1178,6 +1178,7 @@ html.anpen .an-pad canvas{touch-action:pan-y}
 .intro .dots3 i{width:11px;height:11px;border-radius:0 70% 0 70%;background:var(--w5);animation:dot .6s var(--spring) both}
 .intro .dots3 i:nth-child(2){animation-delay:.08s;background:var(--w3);border-radius:70% 0 70% 0}.intro .dots3 i:nth-child(3){animation-delay:.16s;background:var(--w4)}
 .intro.out{animation:fade .3s ease reverse both}
+.toast.eggt{width:auto;max-width:min(calc(100vw - 32px),30em);white-space:normal;text-align:center;line-height:1.35}
 .toast{position:fixed;left:50%;bottom:calc(140px + env(safe-area-inset-bottom,0px));width:max-content;max-width:calc(100vw - 32px);z-index:70;transform:translateX(-50%);padding:12px 20px;border-radius:26px;background:var(--lime);color:var(--lime-ink);font:750 14.5px/1.25 var(--sans);text-align:center;text-wrap:balance;box-shadow:0 14px 30px -14px rgba(13,47,33,.6);animation:toast 2.2s var(--ease) both;pointer-events:none}
 @keyframes toast{0%{opacity:0;transform:translate(-50%,10px) scale(.95)}10%,82%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,0)}}
 canvas.fx{position:fixed;inset:0;width:100%;height:100%;z-index:80;pointer-events:none}
@@ -2246,6 +2247,12 @@ function confetti(x,y,count,spread,power){var cv=document.createElement('canvas'
     if(t-t0<2300)requestAnimationFrame(f);else cv.remove()})(t0)}
 function burstAt(el){if(RM||!el)return;var r=el.getBoundingClientRect();confetti(r.right-30,r.top+r.height/2,26,Math.PI*1.3,.6)}
 function celebrate(sec){setTimeout(function(){toast(sec.name+': wszystko opanowane');if(!RM)confetti(innerWidth/2,innerHeight*.18,70,Math.PI*.9,.8)},350)}
+/* „jajka”: ukryte dopiski w odpowiedziach ({{tekst||dopisek}} w źródle). Nic ich nie wyróżnia; dotknięcie słowa pokazuje dopisek. */
+var EGGK='brzuszek:eggs',EGGN=(JSON.stringify(BZD).match(/data-egg=/g)||[]).length;
+function eggShow(el){var tx=el.getAttribute('data-egg')||'',F={};try{F=JSON.parse(localStorage.getItem(EGGK)||'{}')||{}}catch(e){}
+  var k=0,i;for(i=0;i<tx.length;i++)k=(k*31+tx.charCodeAt(i))>>>0;F['e'+k]=1;try{localStorage.setItem(EGGK,JSON.stringify(F))}catch(e){}
+  $$('.toast').forEach(function(x){x.parentNode.removeChild(x)});var d=document.createElement('div');d.className='toast eggt';d.style.animationDuration='7s';
+  d.textContent=tx+'  \u00b7  '+Object.keys(F).length+'/'+EGGN;document.body.appendChild(d);setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},7000)}
 function toast(t){$$('.toast').forEach(function(x){x.remove()});var e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(function(){e.remove()},2300)}
 function softRefresh(){if(view==='home'){var y=window.scrollY;home(false,true);window.scrollTo(0,y)}else if(view==='list')renderListRes()}
 
@@ -2518,6 +2525,7 @@ function ntSpyNow(){var c=ntCur();if(!c||NTJ)return;var y=window.scrollY;
 
 /* ---------- zdarzenia ---------- */
 document.addEventListener('click',function(e){var pn=e.target.closest('.pl-art .pin');if(pn){pinSel(pn.closest('.plate'),pn.getAttribute('data-n'));return}
+  var eg=e.target.closest('.egg');if(eg&&!e.target.closest('button,a,[data-act]'))eggShow(eg);
   var el=e.target.closest('[data-act]');if(!el||el.disabled)return;var a=el.getAttribute('data-act'),v=el.getAttribute('data-v');
   switch(a){
   case 'tab':e.preventDefault();if(view==='ses'||view==='wses')return;go(v);break;
