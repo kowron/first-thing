@@ -70,7 +70,7 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 
 ## 7. Brzuszek – stan (13.12)
 
-- Opublikowany: https://claude.ai/artifact/AK7cTFxL6G3ewKa94sLTJP (wersja 10; publikacja `site/index.html` + `fonts.css`, możliwości `db` + `user`).
+- Opublikowany: https://claude.ai/artifact/AK7cTFxL6G3ewKa94sLTJP (wersja 11; publikacja `site/index.html` + `fonts.css`, możliwości `db` + `user`).
 - Źródła: `brzuszek/` (tools = silnik z nową kolorystyką, data = notatki, łacina, baza). Budowanie jak w p. 2.
 - Nowe w silniku notatek: akapity (zwykła linia; pusta linia kończy akapit), ramki `>> ` (W skrócie), `>! ` (Zapamiętaj), `>? ` (Dlaczego tak?), własna etykieta `>! [Etykieta] tekst`, tabele `| a | b |` (2–5 kolumn, pierwszy wiersz = nagłówek). Wymienianka i Atlas są opcjonalne (bez `wym.json` zakładka znika). Bez pytań w bazie strona otwiera się na Notatkach.
 - Gotowe: wygląd (śliwka + brzoskwinia, logo), rozdział próbny `data/notatka/zoladek.md` (czeka na akceptację stylu przez użytkownika), specyfikacje 4 rycin (`data/notatka/fig/specs.md`).
@@ -85,3 +85,4 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 - Wersja 8: moje odpowiedzi – 8 ze 115 (żołądek, droga pokarmowa po łacinie, przedsionek jamy ustnej, cieśń gardzieli, wzór uzębienia, ślinianki, mięśnie języka, język – budowa i unaczynienie); moje notatki: przewod-ogolnie, jama-ustna, zeby, slinianki, jezyk, zoladek. Dalej w kolejności książki: podniebienie, gardło, przełyk, jelita, wątroba, trzustka, otrzewna, potem t. IV.
 - Wersja 9: moje odpowiedzi 16/115 (doszły: podniebienie – mięśnie i budowa, unaczynienie podniebienia, ściany jamy ustnej, mięśnie gardła, gardło – ściany i wejście do krtani, unaczynienie gardła, ujście trąbki słuchowej, powięź gardłowo-podstawna); notatki: + podniebienie, gardlo. Następne: przełyk, jelita, wątroba, trzustka, otrzewna, potem t. IV.
 - Wersja 10: moje odpowiedzi 24/115 (doszły: zespolenie przełykowe, zwężenia przełyku, części przełyku, przełyk – budowa i unaczynienie, zespolenia wrotno-systemowe, zespolenie odbytnicze, zespolenie pępkowe, krążenie wrotne); notatki: + przelyk. Zespolenia żyły wrotnej pisane z własnej notatki naczyniowej Serduszkarum (t. V).
+- Wersja 11: moje odpowiedzi 31/115 (doszło jelito cienkie: różnice czcze/kręte, unaczynienie dwunastnicy, dwunastnica, unaczynienie jelita cienkiego, uchyłek Meckela, przejścia w jelicie cienkim, mikrokosmki); notatki: + jelito-cienkie.
