@@ -13,6 +13,437 @@
 @vol ustna, przewod, watroba, otrzewna, naczynia-pok | Anatomia człowieka, t. III – układ trawienny (skan z Dropboxa, wyd. 1955)
 @vol nerka, meskie, zenskie, miednica | Anatomia człowieka, t. IV – układ moczowo-płciowy (skan z Dropboxa, wyd. 1958)
 
+# --- mp-01-nerka.md
+=== oslonki-nerki
+t: Osłonki nerki (opis powięzi nerkowej)
+cat: nerka
+pri: 3
+grp: W bazie: 6×
+read: 176–180 | Osłonki nerki
+## Trzy osłonki – od nerki na zewnątrz | s. 176
+1. **Torebka włóknista** (*capsula fibrosa*) – właściwa osłonka; obejmuje tylko nerkę
+2. **Torebka tłuszczowa** (*capsula adiposa*) – wspólna dla nerki i nadnercza
+3. **Powięź nerkowa** (*fascia renalis*) – błoniasty worek dokoła torebki tłuszczowej; z przodu przylega do niej otrzewna
+## Torebka włóknista | s. 176–178
+1. **Błona włóknista** (*tunica fibrosa*) – warstwa zewnętrzna; zbita tkanka łączna (włókna klejodajne i sprężyste)
+   - luźno złączona z błoną mięśniową – daje się zdjąć z nerki (obłuszczenie, *decapsulatio*)
+   - ściślej zrośnięta tylko dokoła wnęki
+   - przy wnęce dzieli się na dwie blaszki: wewnętrzna wyściela zatokę, zewnętrzna otacza jej zawartość
+2. **Błona mięśniowa, czyli podwłóknista** (*tunica muscularis s. subfibrosa*) – warstwa wewnętrzna; cienka, zrośnięta z powierzchnią nerki
+   - zawiera sieć gładkich komórek mięśniowych; stawia opór rozciąganiu powierzchni
+   - przez wnękę wnika do zatoki; pierścienie mięśniowe dokoła brodawek
+## Torebka tłuszczowa | s. 178
+1. **Obejmuje** całkowicie nerkę z nadnerczem; łączy się z tłuszczem zatoki nerkowej
+2. **Grubość** – największa z tyłu (2–3 cm); z przodu miejscami jej brak
+3. **Rola** – miękkie podłoże nerki
+4. **Zmienność z wiekiem i odżywieniem** – u noworodka słaba; zanika przy silnym wychudzeniu
+## Powięź nerkowa – opis | s. 178–179
+1. **Blaszka przednia** (*lamina anterior*), powięź przednerkowa (*fascia prerenalis*) – podłoże otrzewnej lub przyrośniętych narządów zaotrzewnowych
+2. **Blaszka tylna** (*lamina posterior*), powięź zanerkowa (*fascia retrorenalis*) – oddzielona cienką warstwą tkanki łącznej od powięzi tylnej ściany brzucha
+3. **Ku górze** – nad nadnerczem blaszki łączą się i przechodzą w powięź przepony
+4. **Ku bokowi** – łączą się
+5. **Ku dołowi** – nie łączą się; torebka tłuszczowa przedłuża się w tkankę łączną dołu biodrowego
+6. **Przyśrodkowo** – przebijają ją naczynia nerkowe i moczowód; przechodzi w ich osłonkę łącznotkankową
+7. **Wynik** – niecałkowicie zamknięty worek powięziowy nerki
+8. **Tylna ściana worka** – łączy się u góry z powięzią przepony, niżej z powięzią mięśnia czworobocznego lędźwi i lędźwiowo-udowego
+9. **Pasma łącznotkankowe** – od powięzi przez torebkę tłuszczową do błony włóknistej; umocowują nerkę
+## Znaczenie | s. 179–180
+1. **Umocowanie** – powięź i torebka tłuszczowa to główne czynniki utrzymujące nerkę
+2. **Opadnięcie nerki** – gdy torebka tłuszczowa zanika, nerka obsuwa się w worku ku dołowi
+3. **Ropnie przynerkowe** – szerzą się w warstwie tłuszczowej i w przestrzeni zaotrzewnowej
+
+=== unaczynienie-nerki
+t: Unaczynienie nerki
+cat: nerka
+pri: 2
+grp: W bazie: 4×
+read: 203–205 | Naczynia i nerwy nerki
+read: 190 | Korzeń nerki – położenie naczyń
+## Tętnice – drzewko | s. 203 {drzewko}
+- Aorta brzuszna
+   - **Tętnica nerkowa** (*a. renalis*) – 6–8 mm; prawa dłuższa o ok. 1 cm
+      - gałązki do nadnercza, moczowodu i torebki tłuszczowej
+      - gałęzie przednie i tylne (względem miedniczki) – podział przy wnęce
+         - tt. międzypłatowe (*aa. interlobares*) – 4–5 z każdej strony; w słupach nerkowych
+            - tt. łukowate (*aa. arciformes*) – na podstawie piramidy; końcowe
+               - tt. międzyzrazikowe (*aa. interlobulares*) – przez korę ku powierzchni
+                  - naczynie doprowadzające (*vas afferens*) – do kłębka
+                  - tętniczki Ludwiga – do sieci włosowatej kory, z pominięciem kłębka
+                  - gałęzie torebkowe (*rami capsulares*) – do torebki włóknistej
+               - tętniczki proste właściwe (*arteriolae rectae verae*) – do rdzenia
+## Za kłębkiem | s. 203
+1. **Naczynie odprowadzające** (*vas efferens*) – wychodzi z kłębka; nadal tętnicze
+2. **Sieć włosowata** – naczynia odprowadzające rozpadają się na naczynia włosowate odżywiające korę i promienie rdzeniowe
+3. **Tętniczki proste rzekome** (*arteriolae rectae spuriae*) – od naczyń odprowadzających do rdzenia; znacznie liczniejsze od właściwych
+## Żyły | s. 203–204
+1. **Żyłki gwiazdowate** (*venulae stellatae*) – z torebki włóknistej i powierzchownych warstw kory
+2. **Żyły międzyzrazikowe** (*vv. interlobulares*) – z kory
+3. **Żyłki proste** (*venulae rectae*) – z rdzenia
+4. **Żyły łukowate** (*vv. arciformes*) – na podstawie piramid; prawdziwe arkady, łączą sąsiednie żyły międzypłatowe
+5. **Żyły międzypłatowe** (*vv. interlobares*) – w słupach nerkowych do zatoki
+6. **Żyła nerkowa** (*v. renalis*) – do żyły głównej dolnej; lewa dłuższa o ok. 3 cm
+   - do lewej uchodzi zwykle żyła nadnerczowa lewa i żyła jądrowa lub jajnikowa lewa
+## Położenie we wnęce | s. 190, 205
+1. **Od przodu do tyłu** – żyła nerkowa, tętnica nerkowa, miedniczka nerkowa z moczowodem
+2. **Żyła nerkowa lewa** – krzyżuje aortę od przodu, tuż poniżej początku tętnicy krezkowej górnej
+3. **Tętnica nerkowa prawa** – biegnie ku tyłowi od żyły głównej dolnej
+## Osobliwości | s. 203–204
+1. **Tętnice łukowate są końcowe** – nie łączą się ze sobą; żyły łukowate – łączą
+2. **Zespolenia tętniczo-żylne** – w ścianie kielichów, między tętnicą a żyłą międzyzrazikową, w torebce włóknistej
+3. **Krwiobieg niezamknięty** – gałązki tętnicy nerkowej zespalają się z tętnicami nadnerczowymi, lędźwiowymi, jądrowymi lub jajnikowymi
+## Chłonka | s. 205
+1. **Sieć powierzchowna** – pod torebką włóknistą; **głęboka** – wzdłuż żył międzyzrazikowych i międzypłatowych
+2. **Węzły nerkowe** – w korzeniu nerki; dalej węzły lędźwiowe
+
+=== tetniczki-ludwiga
+t: Tętniczki Ludwiga
+cat: nerka
+pri: 1
+grp: W bazie: 2×
+read: 203 | Tętnice nerki
+read: 195–196 | Kłębek, naczynie doprowadzające
+## Co to jest | s. 203
+1. **Tętniczki Ludwiga** – tętniczki kory nerki, które omijają kłębek
+2. **Odejście** – od naczyń doprowadzających (*vasa afferentia*) przed ich wejściem do ciałka nerkowego albo wprost od tętnic międzyzrazikowych (*aa. interlobulares*)
+3. **Dokąd** – do sieci włosowatej kory i promieni rdzeniowych; tej samej, którą tworzą naczynia odprowadzające (*vasa efferentia*)
+## Po co | s. 196, 203
+1. **Obejście kłębka** – jeżeli tętniczki doprowadzające się zamkną i kłębki są wyłączone, sieć włosowata dostaje krew przez tętniczki Ludwiga
+2. **Jak wyłącza się kłębek** – naczynie doprowadzające ma tuż przed kłębkiem „poduszeczkę biegunową”: komórki, które pęczniejąc zamykają światło
+
+=== tetniczki-proste
+t: Tętniczki proste prawdziwe i rzekome – nazwy łacińskie, z czego powstają, w co się przekształcają
+cat: nerka
+pri: 1
+grp: W bazie: 2×
+read: 203–204 | Tętnice i żyły nerki
+note: Bochenek nazywa tętniczki „prawdziwe” właściwymi.
+## Nazwy | s. 203
+1. **Tętniczki proste właściwe** – *arteriolae rectae verae*
+2. **Tętniczki proste rzekome** – *arteriolae rectae spuriae*
+3. **Co zaopatrują** – jedne i drugie rdzeń piramid
+## Z czego powstają | s. 203
+1. **Właściwe** – wprost od tętnic łukowatych (*aa. arciformes*) i międzyzrazikowych (*aa. interlobulares*); krew nie przeszła przez kłębek; znacznie mniej liczne
+2. **Rzekome** – od naczyń odprowadzających (*vasa efferentia*), czyli za kłębkiem; znacznie liczniejsze
+## W co się przekształcają | s. 203–204
+1. **Naczynia włosowate rdzenia**
+2. **Żyłki proste** (*venulae rectae*) – zbierają z nich krew
+3. **Żyły łukowate** (*vv. arciformes*) → żyły międzypłatowe (*vv. interlobares*) → żyła nerkowa
+
+=== cialko-nerkowe
+t: Ciałko nerkowe – budowa (po łacinie)
+cat: nerka
+pri: 0
+grp: W bazie: 1×
+read: 194–196 | Budowa nefronu – ciałko nerkowe
+## Całość | s. 194–195
+1. **Ciałko nerkowe** (*corpusculum renis s. Malpighii*) – początek nefronu; kłębek z torebką
+2. **Wielkość** – kuliste; średnica 100–300 µm; widoczne gołym okiem jako punkcik w korze
+3. **Położenie** – w części skłębionej kory, dokoła tętnic międzyzrazikowych
+4. **Biegun naczyniowy** – wchodzi naczynie doprowadzające, wychodzi odprowadzające
+5. **Biegun kanalikowy, czyli moczowy** – torebka przechodzi w część główną nefronu
+## Kłębek | s. 195–196
+1. **Kłębek** (*glomerulus*) – ok. 50 pętli naczyń włosowatych, zespalających się ze sobą
+2. **Naczynie doprowadzające** (*vas afferens*) – gałązka tętnicy międzyzrazikowej; przed kłębkiem „poduszeczka biegunowa”
+3. **Naczynie odprowadzające** (*vas efferens*) – nieco cieńsze; nadal tętnicze
+4. **Siatka dziwna** (*rete mirabile*) – sieć włosowata między dwiema tętniczkami
+5. **Ściana naczyń włosowatych** – bardzo cienka i porowata: śródbłonek, błonka podstawowa i komórki z blaszki wewnętrznej torebki
+## Torebka kłębka | s. 196
+1. **Torebka kłębka** (*capsula glomeruli*) – dwuścienny worek, w który wpuklony jest kłębek
+2. **Blaszka wewnętrzna** („trzewna”) – przylega do naczyń kłębka
+3. **Blaszka zewnętrzna** („ścienna”) – nabłonek jednowarstwowy płaski; obejmuje kłębek z zewnątrz
+4. **Światło** – szczelina między blaszkami; przechodzi w światło części głównej nefronu
+5. **Przejście blaszek** – na biegunie naczyniowym
+
+=== procent-cialek
+t: Jaki procent ciałek nerkowych działa w zdrowej nerce
+cat: nerka
+pri: 0
+grp: W bazie: 1×
+read: 195–196 | Ciałko nerkowe, kłębek
+read: 203 | Tętniczki Ludwiga
+note: Bochenek (1958) nie podaje żadnego procentu. Pisze tylko, że kłębki mogą być czasowo wyłączane. Liczbę weź z wykładu albo ze swojego wydania i wpisz w dopisku.
+## Co mówi Bochenek | s. 195–196, 203
+1. **Liczba** – 1–1,5 miliona nefronów (i ciałek nerkowych) w każdej nerce
+2. **Nie wszystkie pracują naraz** – cały kłębek może być na pewien czas wyłączony
+3. **Mechanizm** – „poduszeczka biegunowa” naczynia doprowadzającego: komórki pęcznieją i zamykają jego światło
+4. **Krew omija wtedy kłębek** – sieć włosowata kory dostaje ją przez tętniczki Ludwiga
+
+=== nefron
+t: Nefron
+cat: nerka
+pri: 0
+grp: W bazie: 1×
+read: 194–199 | Budowa nefronu
+read: 199–200 | Cewka zbiorcza
+## Co to jest | s. 194–195
+1. **Nefron** – wydzielnicza część kanalika nerkowego (*tubulus renalis*); druga część, wyprowadzająca, to cewka zbiorcza
+2. **Liczba** – 1–1,5 miliona w każdej nerce
+3. **Długość kanalika** – ok. 5 cm
+## Odcinki | s. 194–198
+1. **Ciałko nerkowe** (*corpusculum renis*) – kłębek (*glomerulus*) w torebce kłębka (*capsula glomeruli*); w korze
+2. **Część główna – odcinek kręty** – przy ciałku; dawniej kanalik kręty I rzędu (*tubulus contortus I ordinis*)
+   - długość części głównej ok. 14 mm; nabłonek z rąbkiem szczoteczkowym
+3. **Część główna – odcinek prosty** (*pars recta*) – początek pętli Henlego
+4. **Pętla Henlego** (*ansa Henlei*) – ramię zstępujące i wstępujące; w promieniu rdzeniowym i piramidzie
+   - część cienka – komórki płaskie
+   - część gruba – komórki kostkowe; wraca do własnego ciałka nerkowego
+   - pętle krótkie są co najmniej siedmiokrotnie liczniejsze od długich
+5. **Wstawka** – ostatni odcinek; kilka skrętów w korze; dawniej kanalik kręty II rzędu (*tubulus contortus II ordinis*)
+## Dalej – część wyprowadzająca | s. 199–200
+1. **Cewka zbiorcza, czyli prosta** (*tubulus rectus*) – w promieniu rdzeniowym, potem w piramidzie
+2. **Przewód brodawkowy** (*ductus papillaris*) – uchodzi otworem brodawkowym na polu sitowym brodawki
+## Czynność | s. 198–199
+1. **Kłębek** – ultrafiltr: woda i drobne składniki osocza przesączają się do torebki; powstaje mocz pierwotny, bez białka
+2. **Kanaliki** – wchłaniają z powrotem wodę, cukier i większą część jonów sodu, potasu i chloru
+3. **Wydalanie** – do moczu trafiają też substancje, których mocz pierwotny nie zawiera, np. amoniak
+4. **Mocz ostateczny** – ok. 1,5 l na dobę
+
+=== ruchomosc-nerki
+t: Ruchomość nerki
+cat: nerka
+pri: 0
+grp: W bazie: 1×
+read: 180–182 | Umocowanie i ruchomość nerki
+## Co umocowuje nerkę | s. 180
+1. **Powięź nerkowa i torebka tłuszczowa** – najważniejsze
+2. **Otrzewna** – częściowo pokrywa powierzchnię przednią
+3. **Przylegające trzewa** i **pnie naczyń nerkowych**
+4. **Napięcie powłok brzusznych** i jędrność tkanki łącznej przynerkowej
+5. **Nerka lewa** – umocowana silniej niż prawa
+## Ruchomość prawidłowa | s. 180
+1. **Oddychanie** – opuszcza się przy wdechu, unosi przy wydechu
+2. **Położenie ciała** – w postawie stojącej opada; w leżącej leży wyżej
+3. **Zakres** – 1/2 do 1 wysokości kręgu (1–3 cm); krańcowo do 2 wysokości kręgów
+## Opadnięcie nerki | s. 180–181
+1. **Opadnięcie nerki** (*ptosis renis*) – przesunięcie większe niż prawidłowe; nerka wędrująca, ruchoma (*ren mobilis*)
+2. **Przyczyny** – zmniejszone ciśnienie wewnątrzbrzuszne: osłabione powłoki, asteniczna budowa, liczne ciąże; zwłaszcza szybki zanik torebki tłuszczowej
+3. **Częściej** – nerka prawa (słabiej umocowana, obciążona wątrobą); częściej u kobiet
+4. **Dokąd** – nawet do dołu biodrowego lub miednicy małej
+5. **Nadnercze** – prawie nigdy nie opada; jest od nerki oddzielone i silniej umocowane
+6. **Naczynia** – tętnica nerkowa napina się i hamuje ruch; moczowód odchodzi pod coraz gorszym kątem
+
+# --- mp-02-drogi-moczowe.md
+=== moczowod-czesci
+t: Moczowód – części i granice (co je oddziela), unaczynienie
+cat: nerka
+pri: 2
+grp: W bazie: 3×
+read: 210–214 | Moczowód – stosunki ogólne i topograficzne
+read: 215–216 | Naczynia moczowodu, streszczenie
+## Części | s. 210–213
+1. **Część brzuszna** (*pars abdominalis*) – od miedniczki nerkowej do wejścia do miednicy małej; na mięśniu lędźwiowo-udowym
+   - odcinek przynerkowy i odcinek podnerkowy
+2. **Część miedniczna** (*pars pelvina*) – ok. połowy długości; krzywizna miedniczna (*curvatura pelvina*)
+   - odcinek ścienny – przy ścianie bocznej miednicy, do poziomu kolca kulszowego
+   - odcinek trzewny – przyśrodkowo i do przodu, do dna pęcherza
+3. **Część śródścienna** (*pars intramuralis*) – skośnie przez ścianę pęcherza; kończy się ujściem moczowodu (*ostium ureteris*)
+## Granice – co je oddziela | s. 210–213
+1. **Brzuszna | miedniczna** – skrzyżowanie moczowodu z kresą graniczną na wysokości stawu krzyżowo-biodrowego; tu moczowód krzyżuje od przodu naczynia biodrowe
+2. **Przynerkowy | podnerkowy** – wysokość dolnego bieguna nerki
+3. **Ścienny | trzewny** – poziom kolca kulszowego; tu moczowód odchodzi od ściany miednicy
+4. **Miedniczna | śródścienna** – wejście w ścianę pęcherza
+## Tętnice | s. 215
+1. **Część brzuszna** – gałązki tętnicy nerkowej, tętnicy jądrowej lub jajnikowej, aorty i tętnicy biodrowej wspólnej
+2. **Część miedniczna** – z tętnicy odbytniczej środkowej i tętnicy pęcherzowej dolnej; u kobiet także z tętnicy macicznej
+## Żyły i chłonka | s. 215
+1. **Żyły** – luźne sploty; w jamie brzusznej do żył jądrowych lub jajnikowych, w miednicy do żył biodrowych wewnętrznych
+2. **Naczynia chłonne** – do węzłów biodrowych wewnętrznych, biodrowych i lędźwiowych
+
+=== moczowod-zwezenia
+t: Moczowód – zwężenia, zgięcia
+cat: nerka
+pri: 1
+grp: W bazie: 2×
+read: 210–212 | Moczowód – kształt i światło
+## Zwężenia – cieśnie | s. 211
+1. **Cieśń górna** – przejście odcinka przynerkowego w podnerkowy; na wysokości dolnego bieguna nerki
+2. **Cieśń środkowa** – przejście części brzusznej w miedniczną; w obrębie zgięcia brzeżnego
+3. **Cieśń dolna** – część śródścienna (*pars intramuralis*); najwęższa i najmniej rozciągliwa; tu najczęściej więzną kamienie nerkowe
+4. **Czego nie ma** – „szyjka moczowodu” przy przejściu miedniczki w moczowód w rzeczywistości nie występuje; światło jest tam równomierne
+## Zgięcia | s. 210
+1. **Zgięcie nerkowe, pierwsze** (*flexura renalis s. prima*) – przejście miedniczki w moczowód; wyraźne przy silnym wypełnieniu
+2. **Zgięcie brzeżne, drugie** (*flexura marginalis s. secunda*) – na granicy części brzusznej i miednicznej; odpowiada kątowi między miednicą wielką a małą
+3. **Zgięcie trzecie** (*flexura tertia*) – krzywizna miedniczna (*curvatura pelvina*); łagodny łuk wypukły bocznie i ku tyłowi
+## Poszerzenie | s. 211
+1. **Bańka moczowodu** (*ampulla ureteris*) – wrzecionowate poszerzenie odcinka podnerkowego, poniżej cieśni górnej; przy silniejszym wypełnieniu
+## Wymiary | s. 210–211
+1. **Długość** – 27–30 cm
+2. **Szerokość** – 0,5–0,8 cm; światło poza cieśniami równomierne
+
+=== pecherz-miesniowka
+t: Pęcherz moczowy – mięśniówka (podział mięśni)
+cat: nerka
+pri: 2
+grp: W bazie: 3×
+read: 225–228 | Błona mięśniowa pęcherza, zwieracze
+read: 229–230 | Trójkąt pęcherzowy
+## Błona mięśniowa – trzy warstwy | s. 225–226
+1. **Układ** – pasma gładkie, siatkowato połączone; warstwy przechodzą jedna w drugą (przebieg esowaty) i nie dają się rozdzielić
+2. **Warstwa zewnętrzna podłużna** – najwyraźniejsza z przodu i z tyłu; zaczyna się na szczycie, przedłuża się w więzadło pępkowe pośrodkowe
+3. **Warstwa środkowa okrężna** – obejmuje pęcherz pierścieniem
+4. **Warstwa wewnętrzna podłużna** – najcieńsza; rozchodzi się ku górze z trójkąta pęcherzowego
+## Mięśnie | s. 226–227
+1. **Wypieracz moczu, wypieracz pęcherza** (*m. detrusor urinae s. vesicae*) – cała opisana mięśniówka ściany; kurcząc się, wypiera mocz
+2. **Mięsień trójkąta pęcherzowego** (*m. trigonalis s. m. trigoni vesicae*) – w dnie; utkanie delikatne i gęste; reguluje położenie ujść moczowodów i cewki; ku tyłowi przechodzi w mięśniówkę moczowodów
+3. **Zwieracz pęcherza, zwieracz wewnętrzny cewki moczowej** (*m. sphincter vesicae s. sphincter urethrae internus*) – gładki
+   - pętla włókien mięśnia trójkąta obejmująca początek cewki; ok. 1 cm wysokości
+   - wywołuje pierścień cewki moczowej (*anulus urethralis*)
+   - niezależny od woli; ma własne silne napięcie
+4. **Zwieracz cewki moczowej, zwieracz zewnętrzny** (*m. sphincter urethrae*) – prążkowany
+   - nie należy do pęcherza: pochodzi z mięśniówki krocza, leży w przeponie moczowo-płciowej
+   - zależny od woli
+## Pasma łączące z otoczeniem | s. 226
+1. **Mięsień łonowo-pęcherzowy** (*m. pubovesicalis*) – do przodu
+2. **Mięsień odbytniczo-pęcherzowy** (*m. rectovesicalis*) – ku tyłowi, u mężczyzny
+3. **Mięsień pęcherzowo-maciczny** (*m. vesicouterinus*) – ku tyłowi, u kobiety
+## Jak współpracują | s. 227
+1. **Zatrzymanie moczu** – zwieracz gładki zamyka cewkę własnym napięciem; zwieraczem prążkowanym można mocz zatrzymać dowolnie
+2. **Oddanie moczu** – wypieracz kurczy się tylko odruchowo, przy odpowiednim wypełnieniu; oba zwieracze muszą się rozluźnić
+3. **Tłocznia brzuszna** – pomaga w czynnym opróżnianiu
+
+=== cewka-m-calosc
+t: Cewka moczowa męska – odcinki (części), zwężenia, rozszerzenia, zgięcia
+cat: nerka
+pri: 2
+grp: W bazie: 4×
+read: 294–297 | Cewka moczowa męska – kierunek, podział, światło
+read: 297–299 | Części cewki
+## Całość | s. 294–296
+1. **Cewka moczowa męska** (*urethra masculina*) – od ujścia wewnętrznego (*ostium urethrae internum*) w dnie pęcherza do ujścia zewnętrznego (*ostium urethrae externum*) na żołędzi
+2. **Długość** – 15–20 cm
+3. **Rola** – od wzgórka nasiennego w dół także droga nasienia
+## Części | s. 295–299
+1. **Część śródścienna** (*pars intramuralis*) – krótki początek w ścianie pęcherza
+2. **Część sterczowa** (*pars prostatica*) – 3–4 cm; w gruczole krokowym; wzgórek nasienny (*colliculus seminalis*)
+3. **Część błoniasta** (*pars membranacea*) – 2–3 cm; najkrótsza
+   - odcinek przeponowy – przebija przeponę moczowo-płciową
+   - odcinek podprzeponowy – ok. 1 cm, swobodny w kroczu
+4. **Część gąbczasta** (*pars spongiosa*) – 10–15 cm; najdłuższa; w ciele gąbczastym prącia
+## Zgięcia | s. 294
+1. **Krzywizna podłonowa** (*curvatura subpubica*) – bliższa; wklęsła ku górze; stała
+2. **Krzywizna przedłonowa** (*curvatura prepubica*) – dalsza; wypukła ku górze; znika po uniesieniu prącia
+## Zwężenia | s. 296
+1. **Ujście zewnętrzne cewki** – średnica 5 mm
+2. **Cieśń cewki** (*isthmus urethrae*) – odcinek przeponowy części błoniastej
+3. **Ujście wewnętrzne cewki**
+## Rozszerzenia | s. 296–297
+1. **Dół łódkowaty cewki moczowej** (*fossa navicularis urethrae*) – w żołędzi
+2. **Dół opuszki** (*fossa bulbi*), bańka cewki (*ampulla urethrae*) – w opuszce prącia; ok. 13 mm
+3. **Część sterczowa**
+
+=== cewka-m-rozszerzenia
+t: Rozszerzenia (i zwężenia) cewki moczowej męskiej
+cat: nerka
+pri: 3
+grp: W bazie: 5×
+read: 296–297 | Światło cewki – cieśnie i poszerzenia
+read: 298–299 | Część błoniasta i gąbczasta
+## Rozszerzenia – 3 | s. 296–297, 299
+1. **Dół łódkowaty cewki moczowej** (*fossa navicularis urethrae*) – w żołędzi, tuż za ujściem zewnętrznym; szczelina strzałkowa
+   - w ścianie górnej często zastawka dołu łódkowatego (*valvula fossae navicularis*)
+2. **Dół opuszki** (*fossa bulbi*), czyli bańka cewki (*ampulla urethrae*) – w przednim odcinku opuszki prącia; uwypukla się głównie ściana dolna; średnica ok. 13 mm
+   - uchodzą tu gruczoły opuszkowo-cewkowe
+3. **Część sterczowa** (*pars prostatica*)
+## Zwężenia – 3 | s. 296
+1. **Ujście zewnętrzne cewki** (*ostium urethrae externum*) – średnica 5 mm; pierścień włóknisto-sprężysty
+2. **Cieśń cewki** (*isthmus urethrae*) – odcinek części błoniastej przebijający przeponę moczowo-płciową; prążkowany zwieracz zewnętrzny
+3. **Ujście wewnętrzne cewki** (*ostium urethrae internum*) – wyjście z pęcherza; gładki zwieracz wewnętrzny
+## Kolejność od pęcherza | s. 296–297
+1. Ujście wewnętrzne – **wąsko**
+2. Część sterczowa – **szeroko**
+3. Cieśń cewki – **wąsko**
+4. Dół opuszki – **szeroko**
+5. Dół łódkowaty – **szeroko**
+6. Ujście zewnętrzne – **wąsko**
+## Rozciągliwość | s. 296
+1. **Rozszerzenie fizjologiczne** – przy przepływie moczu lub nasienia; przeciętnie do 8 mm
+2. **Ściana** – rozciągliwa ponad tę wartość, więc można wprowadzić grubsze narzędzie
+
+=== cewka-m-zwezenia
+t: Zwężenia cewki moczowej (męskiej)
+cat: nerka
+pri: 2
+grp: W bazie: 3×
+read: 296 | Światło cewki – cieśnie
+read: 298 | Część błoniasta – cieśń cewki
+## Trzy zwężenia | s. 296
+1. **Ujście zewnętrzne cewki** (*ostium urethrae externum*) – na żołędzi; średnica 5 mm
+2. **Ujście wewnętrzne cewki** (*ostium urethrae internum*) – tam, gdzie cewka wychodzi z pęcherza
+3. **Cieśń cewki** (*isthmus urethrae*) – odcinek przebijający przeponę moczowo-płciową; najwęższa część cewki
+## Co zwęża | s. 296
+1. **Ujście zewnętrzne** – obejmujący je pierścień włóknisto-sprężysty
+2. **Ujście wewnętrzne** – gładki zwieracz wewnętrzny (zwieracz pęcherza)
+3. **Cieśń** – prążkowany zwieracz zewnętrzny (zwieracz cewki)
+## Cieśń cewki dokładniej | s. 298
+1. **Odcinek przeponowy** części błoniastej (*pars membranacea*)
+2. **Kierunek** – skośnie od tyłu i góry do przodu i dołu; poniżej więzadła poprzecznego krocza
+3. **Umocowanie** – przepona moczowo-płciowa sprężyście ustala tę część cewki
+
+=== cewka-m-zgiecia
+t: Zgięcia cewki moczowej męskiej (po łacinie)
+cat: nerka
+pri: 2
+grp: W bazie: 3×
+read: 294–295 | Cewka moczowa męska – kierunek
+## Dwa zgięcia – kształt litery S | s. 294
+1. **Krzywizna podłonowa** (*curvatura subpubica*) – bliższa; wklęsła ku górze; w miejscu, gdzie cewka przebija dno miednicy (przeponę moczowo-płciową)
+2. **Krzywizna przedłonowa** (*curvatura prepubica*) – dalsza; wypukła ku górze; do przodu od kości łonowej
+## Która jest stała | s. 294–295
+1. **Podłonowa** – mniej więcej niezmienna; do niej musi być dostosowany sztywny cewnik
+2. **Przedłonowa** – znika przy uniesieniu prącia ku górze i w chwili wzwodu
+3. **Szczyt krzywizny podłonowej** – tworzy go odcinek podprzeponowy części błoniastej; leży nie wyżej niż ujście wewnętrzne cewki
+
+=== cewnikowanie
+t: Cewnikowanie
+cat: nerka
+pri: 0
+grp: W bazie: 1×
+read: 294–295 | Kierunek cewki męskiej, wprowadzanie cewnika
+read: 296–298 | Cieśnie, poszerzenia, odcinek podprzeponowy
+read: 380 | Cewka moczowa kobieca – przebieg
+## U mężczyzny – kolejność | s. 294–295
+1. **Prącie do góry** – unosi się je i przykłada do ściany brzucha; znika krzywizna przedłonowa
+2. **Wsuwanie** – cewnik posuwa się w części gąbczastej; śledzi się go palcami wzdłuż dolnej powierzchni prącia
+3. **Przy krzywiźnie podłonowej** – prącie razem z cewnikiem powoli się opuszcza; cewnik pokonuje stałą krzywiznę i wchodzi do pęcherza
+## Miejsca, na które trzeba uważać | s. 296–298
+1. **Dół opuszki** (*fossa bulbi*) – wypuklenie dolnej ściany; cewnik może w nim uwięznąć
+2. **Odcinek podprzeponowy części błoniastej** – ok. 1 cm; cewnik musi tu zmienić kierunek, inaczej przebije ścianę cewki
+3. **Cieśń cewki** (*isthmus urethrae*) – najwęższe miejsce; zwieracz zewnętrzny
+4. **Ujście zewnętrzne** – średnica 5 mm, ale ściana cewki jest rozciągliwa
+## U kobiety | s. 379–380
+1. **Cewka** – krótka (3–5 cm), prawie prosta, bez stałych wygięć
+2. **Kierunek** – w pozycji stojącej prawie pionowo; w położeniu na plecach cewka układa się prawie poziomo i cewnik wprowadza się poziomo
+
+=== cewka-zenska
+t: Cewka moczowa żeńska – części, zwężenia, ujście zewnętrzne
+cat: nerka
+pri: 2
+grp: W bazie: 3×
+read: 379–381 | Cewka moczowa kobieca
+read: 388 | Ujście zewnętrzne cewki moczowej
+note: Bochenek (1958) nie wylicza zwężeń cewki żeńskiej tak jak męskiej; podaje tylko, gdzie zamknięcie jest najmocniejsze.
+## Ogólnie | s. 379
+1. **Cewka moczowa kobieca** (*urethra feminina*) – 3–5 cm; średnica 5–7 mm; ściana bardzo rozciągliwa
+2. **Rola** – wyłącznie przewód moczowy; odpowiada początkowemu odcinkowi cewki męskiej (do wzgórka nasiennego)
+3. **Przebieg** – prawie prosty; w tym samym kierunku co pochwa
+## Części | s. 379–380
+1. **Część śródścienna** (*pars intramuralis urethrae*) – w ścianie pęcherza; zaczyna się ujściem wewnętrznym (*ostium urethrae internum*)
+2. **Część miedniczna, nadprzeponowa** – najdłuższa; przylega do przedniej ściany pochwy
+   - odcinek górny (ok. 1 cm) połączony z pochwą luźno
+   - odcinek dolny ściśle z nią spojony
+3. **Część przeponowa** – razem z pochwą przebija przeponę moczowo-płciową
+4. **Część podprzeponowa** (*pars subdiaphragmatica*) – bardzo krótka, zewnątrzmiedniczna; z boków opuszki przedsionka
+## Zwężenia – miejsca zamknięcia | s. 381
+1. **Ujście wewnętrzne** – gładki zwieracz pęcherza (*m. sphincter vesicae*)
+2. **Ujście zewnętrzne** – drugie miejsce szczególnie mocnego zamknięcia
+3. **Zwieracz cewki moczowej** (*m. sphincter urethrae*) – prążkowany; wyżej obejmuje samą cewkę, w przeponie moczowo-płciowej – cewkę razem z pochwą
+## Ujście zewnętrzne | s. 379, 388
+1. **Ujście zewnętrzne cewki moczowej** (*ostium urethrae externum*) – w przedsionku pochwy
+2. **Brodawka cewkowa** (*papilla urethralis*) – niewielka wyniosłość, na której leży ujście
+3. **Położenie** – ok. 2,5 cm ku tyłowi od łechtaczki; do przodu od ujścia pochwy
+4. **Kształt** – nieregularna, okrągława lub podłużna szczelina
+5. **Przewody przycewkowe** (*ductus paraurethrales*) – ich ujścia na brodawce lub obok niej
+
 # --- pok-01-ogolnie.md
 === droga-pokarmowa-po-lacinie
 t: Cała droga pokarmowa po łacinie
@@ -1933,53 +2364,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 5. Od wzgórka nasiennego cewka jest przewodem moczowo-nasiennym
 
 
-=== oslonki-nerki
-t: Osłonki nerki (opis powięzi nerkowej)
-cat: nerka
-pri: 3
-grp: W bazie: 6×
-read: 176–180 | Osłonki nerki; umocowanie nerki
-en: tunica fibrosa = ~Fibrous layer of renal capsule
-en: lamina anterior = Anterior layer of renal fascia
-en: lamina posterior = Posterior layer of renal fascia
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Trzy osłonki (od zewnątrz) | s. 176
-1. **Powięź nerkowa** (*fascia renalis*) – łącznotkankowa błonka obejmująca torebkę tłuszczową; z przodu przylega do niej otrzewna
-2. **Torebka tłuszczowa** (*capsula adiposa*) – wspólna dla nerki i nadnercza
-3. **Torebka włóknista** (*capsula fibrosa*) – właściwa osłonka nerki, obejmuje tylko nerkę
-   - warstwa zewnętrzna: błona włóknista (*tunica fibrosa*)
-   - warstwa wewnętrzna: błona mięśniowa czyli podwłóknista (*tunica muscularis s. subfibrosa*)
-## Powięź nerkowa | s. 178–179
-1. **Blaszka przednia** (*lamina anterior*) = powięź przednerkowa (*fascia prerenalis*) – łącznotkankowe podłoże otrzewnej lub przylegających narządów zaotrzewnowych
-2. **Blaszka tylna** (*lamina posterior*) = powięź zanerkowa (*fascia retrorenalis*) – od powięzi mięśni tylnej ściany brzucha oddzielona cienką warstwą tkanki łącznej przestrzeni zaotrzewnowej (często z tłuszczem)
-3. **Połączenia blaszek**
-   - ku górze, powyżej nadnercza – łączą się i przechodzą w powięź przepony
-   - ku bokowi – łączą się
-   - ku dołowi – nie łączą się; torebka tłuszczowa może się przedłużać w podłoże dołu biodrowego
-   - przyśrodkowo, na poziomie wnęki – przebita przez naczynia nerkowe i moczowód, przechodzi w ich osłonkę
-4. **Worek powięziowy nerki** – niecałkowicie zamknięty
-5. **Ściana tylna worka** – łączy się u góry z powięzią przepony, u dołu z powięzią lędźwiową pokrywającą m. czworoboczny lędźwi i m. lędźwiowo-udowy
-6. **Pasma łącznotkankowe**
-   - krótkie pasma od powięzi nerkowej przebijają torebkę tłuszczową i dochodzą do błony włóknistej (s. 176)
-   - pasma łączące powięź z otoczeniem, zwłaszcza z przeponą – szczególnie ważne dla umocowania nerki (s. 179)
-   - gdy torebka tłuszczowa zanika lub jest rozluźniona, powięź tworzy luźny worek, w którym nerka obsuwa się ku dołowi
-## Torebka tłuszczowa | s. 178
-1. Całkowicie obejmuje nerkę wraz z nadnerczem
-2. U noworodka słabo rozwinięta; u dorosłego, zwłaszcza z tyłu, gruba na 2–3 cm
-3. Z przodu miejscami brak tłuszczu – tam otrzewna przez powięź przylega wprost do błony włóknistej
-4. Tworzy miękkie podłoże nerki
-## Torebka włóknista | s. 176–178
-1. **Błona mięśniowa (podwłóknista)** – ściśle zrośnięta z powierzchnią nerki, nie da się odpreparować bez uszkodzenia miąższu
-   - gęsta sieć włókienek klejodajnych i sieć gładkich komórek mięśniowych
-   - przez wnękę wnika do zatoki i tworzy pierścienie mięśniowe wokół brodawek
-2. **Błona włóknista** – zbita tkanka łączna (włókna klejodajne i sprężyste)
-   - luźno złączona z błoną mięśniową – łatwo się odpreparowuje (obłuszczenie, *decapsulatio*)
-   - ściślej złączona tylko przy wnęce; tu dzieli się na dwie blaszki: wewnętrzna wyściela ściany zatoki, zewnętrzna obejmuje miedniczkę i naczynia
-## Udział w umocowaniu | s. 176, 180
-1. Krótkie pasma od powięzi nerkowej do błony włóknistej przyczyniają się do umocowania nerki
-2. Torebka tłuszczowa, a zwłaszcza powięź nerkowa – wśród czynników umocowania nerki
-
-
 === wiezadla-macicy
 t: Więzadła macicy (po łacinie)
 cat: zenskie
@@ -2060,29 +2444,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
    - przy wnęce przerywa korę; pasemka mięśniówki gładkiej i szczątkowe kanaliki sieci jajnika (*rete ovarii*)
 
 
-=== cewka-m-rozszerzenia
-t: Rozszerzenia (i zwężenia) cewki moczowej męskiej
-cat: nerka
-pri: 3
-grp: W bazie: 5×
-read: 296–299 | Cewka moczowa męska – światło, zwężenia, poszerzenia
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Trzy zwężenia (cieśnie) | s. 296
-1. **Ujście zewnętrzne cewki** (*ostium urethrae externum*) – średnica 5 mm; obejmuje je pierścień włóknisto-sprężysty
-2. **Ujście wewnętrzne cewki** (*ostium urethrae internum*) – wyjście z pęcherza; rolę odgrywa gładki zwieracz wewnętrzny
-3. **Cieśń cewki** (*isthmus urethrae*) – odcinek przebijający przeponę moczowo-płciową (odcinek przeponowy części błoniastej); rolę odgrywa prążkowany zwieracz zewnętrzny
-## Trzy poszerzenia | s. 296–297, 299
-1. **Dół łódkowaty cewki moczowej** (*fossa navicularis urethrae*) – w żołędzi, tuż ku tyłowi od ujścia zewnętrznego; szczelina ustawiona strzałkowo
-   - w ścianie górnej często zastawka dołu łódkowatego (*valvula fossae navicularis*)
-2. **Dół opuszki** (*fossa bulbi*) albo bańka cewki (*ampulla urethrae*) – w przednim odcinku opuszki prącia, na początku części gąbczastej
-   - uwypukla się głównie dolna ściana; średnica ok. 13 mm
-   - uchodzą do niego gruczoły opuszkowo-cewkowe; ważny przy wprowadzaniu cewnika
-3. **Poszerzenie w części sterczowej** (*pars prostatica urethrae*)
-## Światło | s. 296
-1. Ściany pustej cewki przylegają do siebie – szczelina; w części sterczowej półksiężycowata, dalej poprzeczna, w żołędzi i ujściu zewnętrznym strzałkowa
-2. **Rozszerzenie fizjologiczne** – przy przepływie moczu lub nasienia, przeciętnie do 8 mm; ściana daje się rozciągnąć bardziej
-
-
 === srom-skladniki
 t: Srom niewieści – składniki
 cat: zenskie
@@ -2150,45 +2511,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Szyjka** – twardsza, pofałdowana; rozgałęzione gruczoły szyjki (*glandulae cervicales*); śluz tworzy czop śluzowy szyjki
 
 
-=== cewka-m-calosc
-t: Cewka moczowa męska – odcinki (części), zwężenia, rozszerzenia, zgięcia
-cat: nerka
-pri: 2
-grp: W bazie: 4×
-read: 294–299 | Cewka moczowa męska
-en: pars intramuralis = Intramural part of male urethra
-en: pars fixa = ~Fixed part of male urethra
-en: pars mobilis = ~Mobile part of male urethra
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 294, 296
-1. **Cewka moczowa męska** (*urethra masculina*) – od ujścia wewnętrznego (*ostium urethrae internum*) do ujścia zewnętrznego (*ostium urethrae externum*) na żołędzi
-2. **Długość** – ok. 15–20 cm, zależnie od stanu prącia
-3. Do wzgórka nasiennego wyłącznie przewód moczowy, dalej przewód moczowo-nasienny
-## Części (podział anatomiczny) | s. 295–298 {drzewko}
-- **Cewka moczowa męska**
-   - część sterczowa (*pars prostatica urethrae*) – 3–4 cm, w gruczole krokowym
-      - część śródścienna (*pars intramuralis*) – najwyższy odcinek, jeszcze w ścianie pęcherza
-   - **część błoniasta** (*pars membranacea urethrae*) – 2–3 cm, najkrótsza
-      - odcinek przeponowy (*portio diaphragmatica*) – przebija przeponę moczowo-płciową; najwęższy
-      - odcinek podprzeponowy (*portio subdiaphragmatica*) – ok. 1 cm, w kroczu pod spojeniem, przed wejściem do ciała gąbczastego
-   - część gąbczasta (*pars spongiosa urethrae*) – ok. 10–15 cm, najdłuższa; w ciele gąbczastym prącia
-## Inne podziały | s. 295–296
-1. **Wobec miednicy** – część śródmiedniczna (*pars intrapelvina*), ok. 4 cm, i zewnątrzmiedniczna (*pars extrapelvina*), ok. 14 cm
-2. **Wobec ruchomości** – część ustalona (*pars fixa*) do wierzchołka krzywizny przedłonowej i część ruchoma (*pars mobilis*) dalej
-## Zwężenia (cieśnie) | s. 296
-1. **Ujście zewnętrzne** – 5 mm; pierścień włóknisto-sprężysty
-2. **Ujście wewnętrzne** – gładki zwieracz wewnętrzny
-3. **Cieśń cewki** (*isthmus urethrae*) – w przeponie moczowo-płciowej; prążkowany zwieracz zewnętrzny
-## Rozszerzenia | s. 296–297
-1. **Dół łódkowaty** (*fossa navicularis urethrae*) – w żołędzi, tuż za ujściem zewnętrznym
-2. **Dół opuszki** (*fossa bulbi*), bańka cewki (*ampulla urethrae*) – w opuszce prącia; ok. 13 mm
-3. **Poszerzenie w części sterczowej**
-## Zgięcia (krzywizny) | s. 294
-1. **Kształt litery S** – przy zwisającym prąciu dwa wygięcia
-2. **Krzywizna podłonowa** (*curvatura subpubica*) – bliższa, wklęsła ku górze; tam, gdzie cewka przebija przeponę moczowo-płciową; stała
-3. **Krzywizna przedłonowa** (*curvatura prepubica*) – dalsza, wypukła ku górze, do przodu od kości łonowej; znika przy uniesieniu prącia i we wzwodzie
-
-
 === przymacicze
 t: Przymacicze – ograniczenia, zawartość (po łacinie)
 cat: zenskie
@@ -2251,154 +2573,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Naczynia chłonne | s. 329–330
 1. Z otoczenia pęcherzyków przez wnękę i krezkę, wzdłuż naczyń jajnikowych w więzadle wieszadłowym do węzłów lędźwiowych na aorcie i żyle głównej dolnej
 2. Słabszy odpływ ku dołowi do węzłów przymacicznych i biodrowych wewnętrznych
-
-
-=== unaczynienie-nerki
-t: Unaczynienie nerki
-cat: nerka
-pri: 2
-grp: W bazie: 4×
-read: 203–205 | Naczynia i nerwy nerki
-read: 369–371 | t. V – t. nerkowa
-en: vasa afferentia = ~Afferent arterioles
-en: vasa efferentia = ~Efferent arterioles
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnica nerkowa (*a. renalis*) | s. 203
-1. **Początek** – z bocznego obwodu aorty brzusznej, 1–2 cm poniżej t. krezkowej górnej; u dorosłego na wysokości chrząstki między 1 a 2 kręgiem lędźwiowym, prawie pod kątem prostym
-2. **Wymiary** – bardzo silna, krótka; średnica 6–8 mm; prawa dłuższa od lewej (ok. 1 cm), leży ku tyłowi od ż. głównej dolnej
-3. **Gałęzie boczne** – t. nadnerczowa dolna (*a. suprarenalis inferior*), gałęzie moczowodowe (*rami ureterici*), gałęzie torebki tłuszczowej
-## Podział w nerce | s. 203 {drzewko}
-- **Tętnica nerkowa** – przy wnęce „siedzi okrakiem na miedniczce”
-   - gałęzie przednie i tylne – jedna lub kilka do przodu i ku tyłowi od miedniczki
-      - tętnice międzypłatowe (*arteriae interlobares*) – 4–5 z każdej strony, w słupach nerkowych między piramidami
-         - tętnica łukowata (*arteria arciformis*) – na podstawie piramid; tętnice końcowe, bez połączeń z sąsiednimi
-            - tętnice międzyzrazikowe (*arteriae interlobulares*) – promieniście przez korę; granice zrazików
-               - naczynia doprowadzające (*vasa afferentia*) – do kłębków
-                  - naczynia odprowadzające (*vasa efferentia*) – sieć włosowata kory i promieni rdzeniowych
-                     - tętniczki proste rzekome (*arteriolae rectae spuriae*) – do rdzenia; znacznie liczniejsze
-               - tętniczki Ludwiga – do sieci włosowatej kory (od tt. międzyzrazikowych lub naczyń doprowadzających)
-               - gałęzie torebkowe (*rami capsulares*) – sieć w torebce włóknistej
-            - tętniczki proste właściwe (*arteriolae rectae verae*) – do rdzenia; nieliczne, od tt. łukowatych i międzyzrazikowych
-## Żyły | s. 203–204
-1. **Towarzyszą tętnicom** i mają przeważnie te same nazwy
-2. **Droga krwi** – żyły międzyzrazikowe (*venae interlobulares*) i żyłki proste (*venulae rectae*) → żyły łukowate (*venae arciformes*) → żyły międzypłatowe (*venae interlobares*) → w zatoce większe pnie → żyła nerkowa (*vena renalis*) → ż. główna dolna
-3. **Żyły łukowate** – w przeciwieństwie do tętnic tworzą prawdziwe arkady między sąsiednimi żyłami międzypłatowymi
-4. **Żyłki gwiazdowate** (*venulae stellatae*) – z torebki włóknistej i powierzchownej kory do żył międzyzrazikowych
-5. **Żyła nerkowa lewa** – dłuższa od prawej (ok. 3 cm); uchodzi do niej zwykle ż. nadnerczowa lewa i ż. jądrowa lub jajnikowa lewa
-## Zespolenia | s. 203–204
-1. **Krwiobieg nerki nie jest zamknięty** – gałązki do nadnercza, moczowodu i torebki tłuszczowej łączą się z tt. nadnerczowymi, lędźwiowymi, jądrowymi lub jajnikowymi
-2. **Łuk tętniczy okołonerkowy** – w torebce tłuszczowej, wokół brzegu bocznego nerki; mimo to t. nerkowa nie może być zastąpiona przez inne
-3. **Zespolenia tętniczo-żylne** – w ścianie kielichów, między tętnicą a żyłą międzyzrazikową, w torebce włóknistej
-## Naczynia chłonne | s. 205
-1. Sieć powierzchowna (pod torebką włóknistą) i głęboka (wzdłuż żył międzyzrazikowych i międzypłatowych)
-2. Do węzłów nerkowych w korzeniu nerki, dalej do węzłów lędźwiowych
-
-
-=== cewka-zenska
-t: Cewka moczowa żeńska – części, zwężenia, ujście zewnętrzne
-cat: nerka
-pri: 2
-grp: W bazie: 3×
-read: 379–381 | Cewka moczowa kobieca
-read: 389 | Ujście zewnętrzne cewki moczowej
-note: Bochenek nie wylicza zwężeń cewki kobiecej – podaje tylko średnicę i miejsca najmocniejszego zamknięcia światła. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-en: m. sphincter vesicae = ~Smooth sphincter of bladder
-en: m. sphincter urethrae = Female external urethral sphincter
-en: pars libera = ~Free part of female urethra
-en: pars fixa = ~Fixed part of female urethra
-## Ogólnie | s. 379
-1. **Cewka moczowa kobieca** (*urethra feminina*) – w całej długości przewód wyłącznie moczowy (*urethra propria*)
-2. **Odpowiednik** – początkowy odcinek cewki męskiej od ujścia wewnętrznego do wzgórka nasiennego
-3. **Wymiary** – długość 3–5 cm, średnica 5–7 mm; ściana bardzo rozciągliwa
-4. **Przebieg** – od ujścia wewnętrznego (*ostium urethrae internum*) w ścianie pęcherza; prawie prostolinijnie, w kierunku pochwy
-## Części | s. 379–380
-1. **Część śródścienna** (*pars intramuralis urethrae*) – w ścianie pęcherza
-2. **Część nadprzeponowa albo miedniczna** (*pars supradiaphragmatica s. pelvina*) – najdłuższa; przylega do przedniej ściany pochwy (część nadpochwowa)
-   - odcinek górny (ok. 1 cm) połączony z pochwą tylko wiotką tkanką (*pars libera*)
-   - odcinek dolny ściśle spojony tkanką przestrzeni cewkowo-pochwowej (*pars fixa*)
-3. **Część przeponowa** (*pars diaphragmatica*) – przebija przeponę moczowo-płciową wspólnie z pochwą; obejmują ją włókna prążkowanego zwieracza cewki moczowej
-4. **Część podprzeponowa** (*pars subdiaphragmatica*) – króciutka, zewnątrzmiedniczna; z boków przylegają opuszki przedsionka (s. 380, gdzie w tekście nazwana „przedprzeponową”)
-## Miejsca zamknięcia światła | s. 381
-1. **Skurcz mięśniówki okrężnej** może zamknąć światło na całej długości
-2. **Najmocniejsze zamknięcie** – w obrębie ujścia wewnętrznego (gładki zwieracz pęcherza, *m. sphincter vesicae*) i w obrębie ujścia zewnętrznego
-3. **Prążkowany zwieracz cewki moczowej** (*m. sphincter urethrae*) – obejmuje cewkę prawie do pęcherza; w przeponie jako zwieracz moczowo-płciowy (*m. sphincter urogenitalis*) obejmuje cewkę i pochwę
-## Ujście zewnętrzne | s. 379, 389
-1. **Ujście zewnętrzne cewki moczowej** (*ostium urethrae externum*) – w przedsionku pochwy, na niewielkiej brodawce cewkowej (*papilla urethralis*)
-2. **Położenie** – ok. 2,5 cm ku tyłowi od łechtaczki, do przodu od ujścia pochwy
-3. **Kształt** – nieregularna, okrągława lub podłużna szczelina ograniczona ścianami bocznymi brodawki
-4. **Otoczenie** – na brodawce lub obok uchodzą przewody przycewkowe (*ductus paraurethrales*)
-
-
-=== moczowod-czesci
-t: Moczowód – części i granice (co je oddziela), unaczynienie
-cat: nerka
-pri: 2
-grp: W bazie: 3×
-read: 210–214 | Moczowód – stosunki ogólne, topografia
-read: 215 | Naczynia i nerwy moczowodu
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 210
-1. **Moczowód** (*ureter*) – z miedniczki nerkowej do pęcherza moczowego
-2. **Długość** – 27–30 cm (po wyprostowaniu do 35 cm); lewy nieco dłuższy
-## Części i granice | s. 210–213 {drzewko}
-- **Moczowód**
-   - **Część brzuszna** (*pars abdominalis ureteris*) – od miedniczki do granicy z częścią miedniczną
-      - odcinek przynerkowy (*portio adrenalis*) – przy nerce
-      - odcinek podnerkowy (*portio infrarenalis*) – poniżej dolnego bieguna nerki
-   - **Część miedniczna** (*pars pelvina ureteris*) – ok. połowy długości; krzywizna miedniczna (*curvatura pelvina*)
-      - odcinek ścienny (*pars parietalis*) – na ścianie bocznej miednicy małej do kolca kulszowego
-      - odcinek trzewny (*pars visceralis*) – od kolca kulszowego przyśrodkowo do dna pęcherza
-      - część śródścienna (*pars intramuralis ureteris*) – skośnie w ścianie pęcherza
-## Co oddziela części | s. 210–213
-1. **Brzuszna / miedniczna** – miejsce skrzyżowania linii stawu krzyżowo-biodrowego z kresą graniczną; tu moczowód krzyżuje naczynia biodrowe wspólne (prawy często zewnętrzne)
-2. **Przynerkowy / podnerkowy** – wysokość dolnego bieguna nerki
-3. **Ścienny / trzewny** – poziom kolca kulszowego
-4. **Koniec** – ujście moczowodu (*ostium ureteris*), szczelinowate; kąt tylno-boczny trójkąta pęcherzowego (*trigonum vesicae*)
-## Tętnice | s. 215
-1. **Część brzuszna** – gałązki z t. nerkowej (gałęzie moczowodowe, *rami ureterici*), t. jądrowej lub jajnikowej, z aorty i t. biodrowej wspólnej
-2. **Część miedniczna** – z t. odbytniczej środkowej i t. pęcherzowej dolnej; u kobiet także z t. macicznej
-## Żyły i chłonka | s. 215
-1. **Żyły** – luźne sploty; w jamie brzusznej do żył jądrowych lub jajnikowych, w miednicy małej do żył biodrowych wewnętrznych
-2. **Naczynia chłonne** – do węzłów biodrowych wewnętrznych, biodrowych i lędźwiowych
-
-
-=== pecherz-miesniowka
-t: Pęcherz moczowy – mięśniówka (podział mięśni)
-cat: nerka
-pri: 2
-grp: W bazie: 3×
-read: 225–228 | Budowa ściany pęcherza – błona mięśniowa
-read: 224 | Mięśnie więzadeł pęcherza
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Błona mięśniowa – warstwy | s. 225–226
-1. **Układ** – pasma siatkowato łączące się z sobą, z sieciami sprężystymi; wg dawnego podziału trzy warstwy, nie dające się ściśle oddzielić
-2. **Warstwa zewnętrzna podłużna** – najwyraźniejsza na powierzchni przedniej i tylnej; zaczyna się na szczycie, gdzie pęczki przechodzą w więzadło pępkowe pośrodkowe (*ligamentum umbilicale medianum*)
-3. **Warstwa środkowa okrężna** – pierścieniem obejmuje pęcherz
-4. **Warstwa wewnętrzna podłużna** – szczególnie cienka; rozgałęzia się jak korona drzewa ku górze z trójkąta pęcherzowego
-5. Pasma przechodzą jedne w drugie – esowaty przebieg
-## Podział mięśni | s. 226–227 {drzewko}
-- **Mięśniówka pęcherza**
-   - wypieracz moczu albo pęcherza (*m. detrusor urinae s. vesicae*) – cała mięśniówka ściany (wg niektórych tylko warstwa zewnętrzna)
-   - **mięśniówka dna (trójkąta)**
-      - mięsień trójkąta pęcherzowego (*m. trigonalis s. m. trigoni vesicae*) – poduszeczkowate podłoże trójkąta
-         - zwieracz pęcherza = zwieracz wewnętrzny cewki moczowej (*m. sphincter vesicae s. sphincter urethrae internus*) – gładka pętla wokół początku cewki
-   - **mięśnie więzadeł**
-      - m. łonowo-sterczowy (*m. puboprostaticus*) / m. łonowo-pęcherzowy (*m. pubovesicalis*) – z przodu
-      - m. odbytniczo-pęcherzowy (*m. rectovesicalis*) / m. pęcherzowo-maciczny (*m. vesicouterinus*) – z tyłu
-## Wypieracz | s. 226
-1. Obejmuje pęcherz we wszystkich kierunkach; skurcz przy współpracy mięśni brzucha może całkowicie wyprzeć zawartość
-2. Kurczy się tylko odruchowo, pod wpływem parcia na mocz
-## Mięsień trójkąta i zwieracz pęcherza | s. 226–227
-1. **Mięsień trójkąta** – utkanie delikatniejsze, gęstsze; reguluje położenie ujść moczowodów i cewki
-   - ściśle złączony z błoną śluzową; ku górze i ku tyłowi przechodzi w mięśniówkę moczowodów
-   - do przodu łączy się z m. łonowo-pęcherzowym lub łonowo-sterczowym, ku tyłowi z m. pęcherzowo-macicznym (kobieta) lub odbytniczo-pęcherzowym (mężczyzna)
-2. **Zwieracz pęcherza** – włókna okrężne m. trójkąta przechodzą w pętlę, która procowato zstępuje i obejmuje początek cewki
-   - wysokość ok. 1 cm, grubość 0,5 cm; wywołuje pierścień cewki moczowej (*anulus urethralis*)
-   - antagonista wypieracza; własne silne napięcie zamyka cewkę
-3. **Zwieracz zewnętrzny cewki** (*m. sphincter urethrae s. sphincter urethrae externus*) – prążkowany, z mięśniówki krocza, w przeponie moczowo-płciowej; zależny od woli; nie należy do ściany pęcherza
-## Oddawanie moczu | s. 227
-1. Możliwe tylko przy równoczesnym rozluźnieniu zwieracza gładkiego i prążkowanego
-2. Mocz można dowolnie zatrzymać (zwieracz prążkowany), ale nie można go dowolnie oddać (skurcz wypieracza jest odruchowy)
 
 
 === wiezadla-jajnika
@@ -2466,49 +2640,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. Rola mechaniczna (umocowanie) znacznie mniejsza niż więzadeł aparatu wieszadłowego
 
 
-=== cewka-m-zgiecia
-t: Zgięcia cewki moczowej męskiej (po łacinie)
-cat: nerka
-pri: 2
-grp: W bazie: 3×
-read: 294–295, 298 | Cewka moczowa – kierunek, krzywizny
-en: pars fixa = ~Fixed part of male urethra
-en: pars mobilis = ~Mobile part of male urethra
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Dwie krzywizny | s. 294
-1. **Kształt** – przy zwisającym prąciu cewka wygina się dwukrotnie w kształcie litery S; wygięcia określa się względem kości łonowej
-2. **Krzywizna podłonowa** (*curvatura subpubica*) – bliższa, wklęsła ku górze
-   - tam, gdzie cewka przebija przeponę moczowo-płciową (*diaphragma urogenitale*)
-   - jej szczyt tworzy odcinek podprzeponowy części błoniastej (*portio subdiaphragmatica*), biegnący łukowato w kroczu (s. 298)
-   - mniej więcej niezmienna
-3. **Krzywizna przedłonowa** (*curvatura prepubica*) – dalsza, wypukła ku górze; leży do przodu od kości łonowej
-   - przy podniesieniu prącia lub we wzwodzie zanika – zostaje tylko krzywizna podłonowa
-## Znaczenie | s. 294–295, 298
-1. **Cewnik sztywny** – musi być dostosowany do stałej krzywizny podłonowej
-2. **Cewnikowanie** – prącie unosi się i przykłada do ściany brzucha; przy krzywiźnie podłonowej powoli się je opuszcza; w odcinku podprzeponowym cewnik musi zmienić kierunek
-3. **Podział na część ustaloną** (*pars fixa*) i ruchomą (*pars mobilis*) – granicą jest wierzchołek krzywizny przedłonowej (s. 296)
-
-
-=== cewka-m-zwezenia
-t: Zwężenia cewki moczowej (męskiej)
-cat: nerka
-pri: 2
-grp: W bazie: 3×
-read: 296, 298 | Cewka moczowa męska – zwężenia (cieśnie)
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Trzy zwężenia (cieśnie) | s. 296
-1. **Ujście zewnętrzne cewki** (*ostium urethrae externum*) – średnica 5 mm
-   - obejmuje je pierścień włóknisto-sprężysty, który przeciwstawia się silniejszemu poszerzeniu
-2. **Ujście wewnętrzne cewki** (*ostium urethrae internum*) – miejsce wyjścia cewki z pęcherza
-   - rolę odgrywa gładki zwieracz wewnętrzny (*m. sphincter vesicae*)
-3. **Cieśń cewki** (*isthmus urethrae*) – odcinek przebijający przeponę moczowo-płciową
-   - odcinek przeponowy części błoniastej (*portio diaphragmatica*) – najwęższa część cewki (s. 298)
-   - rolę odgrywa prążkowany zwieracz zewnętrzny (*m. sphincter urethrae*)
-## Światło | s. 296
-1. Fizjologiczne rozszerzenie przy przepływie moczu lub nasienia – przeciętnie do 8 mm
-2. Ściana jest bardziej rozciągliwa – można wprowadzić narzędzie o większej średnicy
-
-
 === analogie-oslonek
 t: Analogie osłonek jądra do warstw ściany brzucha
 cat: meskie
@@ -2557,28 +2688,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
    - kończy się ujściem macicznym jajowodu (*ostium uterinum tubae*) o średnicy 0,5 mm
 ## Część wolna | s. 331
 1. **Część wolna** (*pars libera*) – lejek, bańka i cieśń; położona wewnątrzotrzewnowo, w górnym brzegu więzadła szerokiego (krezka jajowodu, *mesosalpinx*)
-
-
-=== moczowod-zwezenia
-t: Moczowód – zwężenia, zgięcia
-cat: nerka
-pri: 1
-grp: W bazie: 2×
-read: 210–211 | Moczowód – kształt i światło
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Zgięcia | s. 210
-1. **Zgięcie nerkowe albo pierwsze** (*flexura renalis s. prima*) – u początku, w przejściu miedniczki w moczowód; wyraźne przy wypełnieniu; może tu uwięznąć kamień
-2. **Zgięcie brzeżne albo drugie** (*flexura marginalis s. secunda*) – na granicy części brzusznej i miednicznej, odpowiednio do kąta między miednicą większą i mniejszą; wielkość bardzo zmienna
-3. **Zgięcie trzecie** (*flexura tertia*) – niżej; odpowiada krzywiźnie miednicznej (*curvatura pelvina*); bez załamania, słaby łuk do pęcherza
-## Zwężenia (cieśnie) | s. 210–211
-1. **Cieśń dolna** – w części śródściennej (*pars intramuralis ureteris*); światło nie przekracza 2–3 mm; mniejsza rozciągliwość; najczęściej więzną tu kamienie
-2. **Cieśń środkowa** – czasem, w przejściu części brzusznej w miedniczną, w obrębie zgięcia brzeżnego
-3. **Cieśń górna** – czasem, w przejściu odcinka przynerkowego w podnerkowy, na wysokości dolnego bieguna nerki
-4. Poza cieśnią dolną właściwe cieśnie nie występują
-## Inne | s. 211
-1. **Bańka moczowodu** (*ampulla ureteris*) – poniżej cieśni górnej, przy silnym wypełnieniu odcinka podnerkowego, wrzecionowate poszerzenie
-2. **„Szyjka moczowodu”** – opisywane zwężenie w przejściu miedniczki w moczowód w rzeczywistości nie występuje (pyelografia: światło równomierne)
-3. Szerokość moczowodu 0,5–0,8 cm; bardzo rozciągliwy
 
 
 === polozenie-macicy
@@ -2644,43 +2753,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Zaburzenia | s. 242–243, 272
 1. **Zatrzymanie jądra** (*retentio testis*) – w jamie brzusznej (*retentio abdominalis*) lub w kanale pachwinowym (*retentio inguinalis*); wnętrostwo (*kryptorchismus*)
 2. Jądro zatrzymane nie wytwarza plemników; w mosznie temperatura o 2,5–4° niższa niż w jamie brzusznej (s. 276)
-
-
-=== tetniczki-ludwiga
-t: Tętniczki Ludwiga
-cat: nerka
-pri: 1
-grp: W bazie: 2×
-read: 203 | Naczynia nerki – tętnice
-note: Bochenek nie podaje łacińskiej nazwy tętniczek Ludwiga. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-en: vasa afferentia = ~Afferent arterioles
-en: vasa efferentia = ~Efferent arterioles
-## Co to jest | s. 203
-1. **Tętniczki Ludwiga** – tętniczki doprowadzające krew do sieci włosowatej kory nerki (tej samej, którą tworzą naczynia odprowadzające z kłębków)
-2. **Początek** – od naczyń doprowadzających (*vasa afferentia*) przed ich wejściem do ciałek nerkowych albo bezpośrednio od tętnic międzyzrazikowych (*arteriae interlobulares*)
-## Znaczenie | s. 203
-1. Sieć włosowatą kory i promieni rdzeniowych zasilają głównie naczynia odprowadzające (*vasa efferentia*) z kłębków
-2. Gdy z powodu zamknięcia tętniczek doprowadzających poszczególne kłębki są wyłączone, sieć włosowata jest zaopatrywana przez tętniczki Ludwiga
-3. Zamknięcie naczynia doprowadzającego – przez komórki „poduszeczki biegunowej” w jego ścianie, które pęczniejąc zamykają światło (s. 195–196)
-
-
-=== tetniczki-proste
-t: Tętniczki proste prawdziwe i rzekome – nazwy łacińskie, z czego powstają, w co się przekształcają
-cat: nerka
-pri: 1
-grp: W bazie: 2×
-read: 203–204 | Naczynia nerki – tętniczki i żyłki proste
-note: Bochenek nie pisze wprost, „w co się przekształcają” tętniczki proste – podaje tylko, że zaopatrują rdzeń, a z naczyń włosowatych rdzenia powstają żyłki proste. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-en: vasa efferentia = ~Efferent arterioles
-## Nazwy i pochodzenie | s. 203
-1. **Tętniczki proste** – zaopatrują rdzeń piramid
-2. **Tętniczki proste właściwe** (*arteriolae rectae verae*) – znacznie mniej liczne; odchodzą od tętnic łukowatych (*arteria arciformis*) i międzyzrazikowych (*arteriae interlobulares*)
-3. **Tętniczki proste rzekome** (*arteriolae rectae spuriae*) – znacznie liczniejsze; odchodzą od naczyń odprowadzających (*vasa efferentia*) kłębków
-## Dalsza droga krwi | s. 203–204
-1. Krew z naczyń włosowatych rdzenia zbierają żyłki proste (*venulae rectae*)
-2. Żyłki proste uchodzą przez żyły łukowate (*venae arciformes*) do żył międzypłatowych (*venae interlobares*)
-## Uwaga | s. 196
-1. Naczynie odprowadzające kłębka jest znowu naczyniem tętniczym – kłębek tworzy „siatkę dziwną” (*rete mirabile*); stąd tętniczki od niego odchodzące są także tętniczkami
 
 
 === unaczynienie-macicy
@@ -2918,59 +2990,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Ściana** – drobne fałdziki, nabłonek przeważnie jednowarstwowy wałeczkowaty; mięśniówka początkowo okrężna (rodzaj zwieracza), dalej mięśniówka sterczu; błona zewnętrzna z gęstymi splotami żylnymi
 
 
-=== cewnikowanie
-t: Cewnikowanie
-cat: nerka
-pri: 0
-grp: W bazie: 1×
-read: 294–298 | Cewka moczowa męska – kierunek, poszerzenia, odcinek podprzeponowy
-read: 380 | Cewka moczowa kobieca – kierunek
-note: Bochenek nie opisuje cewnikowania jako zabiegu – podaje tylko anatomiczne wskazówki przy opisie cewki. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Cewka męska – na co zwrócić uwagę | s. 294–298
-1. **Kształt litery S** – krzywizna podłonowa (*curvatura subpubica*) stała, przedłonowa (*curvatura prepubica*) znika przy uniesieniu prącia
-2. **Sztywny cewnik** – musi być dostosowany do mniej więcej niezmiennej krzywizny podłonowej
-3. **Odcinek podprzeponowy części błoniastej** (ok. 1 cm) – cewnik musi tu zmienić kierunek, żeby nie przebić ściany cewki
-4. **Dół opuszki, bańka cewki** (*fossa bulbi*, *ampulla urethrae*) – uwypuklenie dolnej ściany (ok. 13 mm); trzeba o nim pamiętać przy wprowadzaniu cewnika
-5. **Zwężenia** – ujście zewnętrzne (5 mm), ujście wewnętrzne, cieśń cewki (*isthmus urethrae*)
-6. **Rozciągliwość** – ściana pozwala wprowadzić narzędzie o średnicy większej niż fizjologiczne rozszerzenie (8 mm)
-## Technika wg Bochenka (mężczyzna) | s. 295
-1. Prącie unosi się do góry i przykłada do ściany brzucha
-2. Posuwanie się cewnika śledzi się wymacywaniem wzdłuż dolnej strony prącia
-3. Gdy cewnik zbliży się do krzywizny podłonowej, powoli opuszcza się prącie wraz z narzędziem
-## Cewka kobieca | s. 379–380
-1. Krótka (3–5 cm), prawie prostolinijna, w kierunku pochwy
-2. W położeniu na plecach układa się prawie poziomo – cewnik należy wprowadzać poziomo
-3. Ujście zewnętrzne na brodawce cewkowej w przedsionku pochwy, ok. 2,5 cm za łechtaczką (s. 389)
-
-
-=== cialko-nerkowe
-t: Ciałko nerkowe – budowa (po łacinie)
-cat: nerka
-pri: 0
-grp: W bazie: 1×
-read: 194–196 | Budowa nefronu – ciałko nerkowe
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 194–195
-1. **Ciałko nerkowe** (*corpusculum renis s. Malpighi*) – kłębek z torebką; początek nefronu
-2. **Położenie** – w korze (część skłębiona), zgrupowane wokół tętnic międzyzrazikowych; 5–6 w 1 mm³
-3. **Wielkość** – kuliste, średnica ok. 100–300 µ; widoczne gołym okiem
-## Składniki | s. 194–196
-1. **Kłębek** (*glomerulus*) – ok. 50 naczyń włosowatych w krętych pętlach, zespolonych w siatkę dziwną (*rete mirabile*)
-   - ściana włośniczek cienka i porowata: śródbłonek (syncytium), błonka podstawowa i komórki nabłonkowe blaszki wewnętrznej torebki
-2. **Torebka kłębka** (*capsula glomeruli*) – dwuścienny worek
-   - blaszka wewnętrzna, trzewna – przylega do naczyń kłębka
-   - blaszka zewnętrzna, ścienna – obejmuje kłębek; jednowarstwowy nabłonek płaski na błonie podstawowej, oplecionej włókienkami kratkowymi
-   - między blaszkami – szczelinowata komora ciałka nerkowego, przechodząca w światło części głównej
-## Dwa bieguny | s. 195
-1. **Biegun naczyniowy** – wchodzi naczynie doprowadzające (*vas afferens*, gałązka t. międzyzrazikowej), wychodzi cieńsze naczynie odprowadzające (*vas efferens*); blaszka trzewna przechodzi tu w ścienną
-2. **Biegun kanalikowy albo moczowy** – naprzeciw; torebka przechodzi w część główną nefronu (nabłonek płaski → kostkowy)
-## Urządzenia biegunowe | s. 195–196, 205
-1. **Poduszeczka biegunowa** – w zgrubiałej błonie środkowej naczynia doprowadzającego komórki mięśniowo-nabłonkowe; pęczniejąc mogą zamknąć światło i czasowo wyłączyć kłębek
-2. **Komórki Goormantigha** – na biegunie naczyniowym między naczyniem doprowadzającym a odprowadzającym; urządzenie regulujące
-## Czynność | s. 198–199
-1. Przez ścianę włośniczek kłębka jak przez ultrafiltr przesącza się do komory ciałka woda i drobnocząsteczkowe składniki osocza – „mocz pierwotny” (bez białka), ok. 20 litrów na dobę
-
-
 === przekroj-pracia
 t: Co widać na przekroju poprzecznym prącia
 cat: meskie
@@ -3077,20 +3096,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. Żyły – do splotu sterczowego
 
 
-=== procent-cialek
-t: Jaki procent ciałek nerkowych działa w zdrowej nerce
-cat: nerka
-pri: 0
-grp: W bazie: 1×
-read: 195–196, 203 | Ciałko nerkowe – poduszeczka biegunowa; tętniczki Ludwiga
-read: 182 | Przerost nerki
-note: W skanie Bochenka nie znalazłem odpowiedzi na to pytanie. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Najbliższe fragmenty | s. 182, 195–196, 203
-1. **Wyłączanie kłębków** – komórki poduszeczki biegunowej naczynia doprowadzającego mogą zamknąć jego światło i wyłączyć kłębek na pewien czas; sieć włosowatą kory zaopatrują wtedy tętniczki Ludwiga
-2. **Liczba** – 1–1,5 mln nefronów w każdej nerce; ciałka nerkowe 5–6 w 1 mm³ kory
-3. **Rezerwa** – u ssaków minimum tkanki nerkowej koniecznej do życia to ok. 1/2 nerki; człowiek może żyć z jedną nerką
-
-
 === macica-calosc
 t: Macica – budowa warstwowa (po łacinie), unaczynienie, więzadła
 cat: zenskie
@@ -3121,38 +3126,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Więzadło pęcherzowo-maciczne** (*ligamentum vesicouterinum*) – do dna pęcherza
 4. **Więzadło odbytniczo-maciczne** (*ligamentum rectouterinum*) – do kości krzyżowej (4 krąg krzyżowy); wypukla fałd odbytniczo-maciczny
 5. **Więzadło obłe macicy** (*ligamentum teres uteri*) – przez kanał pachwinowy do warg sromowych większych i wzgórka łonowego
-
-
-=== nefron
-t: Nefron
-cat: nerka
-pri: 0
-grp: W bazie: 1×
-read: 194–199 | Budowa szczegółowa nerki – nefron, cewka zbiorcza
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Kanalik nerkowy | s. 194
-1. **Kanaliki nerkowe** (*tubuli renales*) – długość ok. 5 cm; jednowarstwowy nabłonek
-2. **Dwie części rozwojowo różne** – wydzielnicza: nefron; wyprowadzająca: cewka zbiorcza
-3. **Liczba** – 1–1,5 mln nefronów w każdej nerce (s. 195)
-## Odcinki nefronu | s. 194–198 {drzewko}
-- **Nefron**
-   - ciałko nerkowe (*corpusculum renis*) – kłębek (*glomerulus*) w torebce kłębka (*capsula glomeruli*); w korze
-   - **część główna** (*pars principalis*) – ok. 14 mm, grubość 40–60 µ; komórki z rąbkiem szczoteczkowym
-      - odcinek kręty – kanalik kręty I rzędu (*tubulus contortus I ordinis*), przy ciałku
-      - odcinek prosty (*pars recta*) – początek pętli Henlego
-   - **pętla Henlego** (*ansa Henlei*) – kształt szpilki do włosów; ramię zstępujące i wstępujące w rdzeniu
-      - część cienka – średnica ok. 15 µ; komórki płaskie; w pętli krótkiej kilka mm, w długiej do 8 mm
-      - część gruba – ok. 9 mm, 30–40 µ; komórki kostkowe z mitochondriami
-   - wstawka – kanalik kręty II rzędu (*tubulus contortus II ordinis*); ok. 4,5 mm, 50 µ; przy ciałku nerkowym, przechodzi w cewkę zbiorczą
-## Pętle | s. 194
-1. Pętle długie i krótkie – krótkie co najmniej siedmiokrotnie liczniejsze
-2. Odcinki kręte leżą w korze (labirynt), proste – w rdzeniu i promieniach rdzeniowych
-## Cewka zbiorcza | s. 199
-1. **Cewka zbiorcza czyli prosta** (*tubulus rectus*) – przedłużenie wstawki; prostolinijnie w promieniu rdzeniowym i piramidzie; łączy się po dwie ok. siedmiokrotnie
-2. **Przewód brodawkowy** (*ductus papillaris*) – na szczycie brodawki, średnica 200–300 µ; otworami brodawkowymi (*foramina papillaria*) w polu sitowym (*area cribrosa*) do kielicha mniejszego
-## Znaczenie | s. 198–199
-1. Kłębek – przesączanie „moczu pierwotnego” (bez białka), ok. 20 litrów na dobę
-2. Dalsze odcinki – wchłanianie zwrotne wody, cukru, jonów sodu, potasu i chloru; mocz ostateczny ok. 1,5 l na dobę
 
 
 === otrzewna
@@ -3323,29 +3296,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Znaczenie | s. 397–398
 1. Drugie zamknięcie dna miednicy – wzmacnia najsłabszy punkt, gdzie przechodzi przewód moczowo-płciowy
 2. U mężczyzny mocniejsza; u kobiety słabsza – możliwe wypadanie pochwy i macicy
-
-
-=== ruchomosc-nerki
-t: Ruchomość nerki
-cat: nerka
-pri: 0
-grp: W bazie: 1×
-read: 180–182 | Umocowanie i ruchomość nerki
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Umocowanie | s. 180
-1. **Czynniki** – otrzewna częściowo pokrywająca powierzchnię przednią, przylegające trzewa, pnie naczyń nerkowych, torebka tłuszczowa, a zwłaszcza powięź nerkowa, jędrność przynerkowych warstw łącznotkankowych, napięcie powłok brzusznych
-2. Nerka lewa umocowana silniej niż prawa; umocowanie nie jest bezwzględne
-## Ruchomość prawidłowa | s. 180
-1. **Oddech** – nerka opuszcza się przy wdechu, unosi przy wydechu
-2. **Położenie ciała** – w postawie stojącej opada, w leżeniu wyżej
-3. **Zakres** – ok. 1/2–1 wysokości kręgu (1–3 cm); w krańcowych przypadkach do 2 wysokości kręgów
-## Opadnięcie nerki (*ptosis renis*) | s. 180
-1. **Przyczyna główna** – zmniejszenie ciśnienia wewnątrzbrzusznego; osłabienie powłok, osłabienie aparatu łącznotkankowego, liczne ciąże, zwłaszcza szybki zanik torebki tłuszczowej
-2. **Nerka wędrująca, ruchoma** (*ren mobilis*) – częściej prawa (słabsze umocowanie, ucisk wątroby), częściej u kobiet; może zstąpić do dołu biodrowego lub miednicy małej
-3. **Mechanika** – nerka ustawia się równolegle do kręgosłupa, potem końce dolne zbliżają się (obrót wokół osi strzałkowej); t. nerkowa napina się i hamuje ruch; przy opadnięciu o 1 krąg naczynia wydłużają się o ok. 2 cm
-## Odróżnienie od wrodzonej zmiany położenia | s. 182
-1. Nerka opadnięta jest ruchoma, ma normalny kształt; naczynia odchodzą z prawidłowych miejsc; moczowód ma zwykłą długość
-2. Nerka z wrodzoną zmianą położenia – stała, zwykle zmieniony kształt, naczynia z najbliższego odcinka aorty, krótki moczowód
 
 
 === umocowanie-macicy
