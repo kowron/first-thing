@@ -542,6 +542,190 @@ read: 143 | Błona włóknista gardła
 1. Na ogół cienka i mocna; ściśle łączy błonę śluzową z mięśniówką
 2. W części dolnej bogata we włókna sprężyste – powięź sprężysta (*fascia elastica*); dzięki niej ściana gardła jest bardzo rozciągliwa, zwłaszcza w części ustnej i krtaniowej
 
+# --- pok-09-przelyk.md
+=== zespolenie-przelykowe
+t: Zespolenie przełykowe – opis
+cat: naczynia-pok
+pri: 2
+grp: W bazie: 4×
+read: 172 | Żyły przełyku
+read: 242 | Żyły żołądka – zespolenie przy wpuście
+read: 538–541 | Żyła wrotna i jej zespolenia – t. V
+## Co się z czym łączy | s. 172, 242
+1. **Miejsce** – dolna część przełyku i okolica wpustu żołądka
+2. **Strona żyły wrotnej** – żyła żołądkowa lewa (*v. gastrica sinistra*; dawniej: żyła wieńcowa żołądka); biegnie wzdłuż krzywizny mniejszej i uchodzi do żyły wrotnej
+3. **Strona żyły głównej górnej** – żyły przełykowe; uchodzą do żyły nieparzystej i nieparzystej krótkiej, a te do żyły głównej górnej
+4. **Zespolenie** – w okolicy wpustu żyła żołądkowa lewa łączy się z żyłami przełyku; żyły przełykowe tworzą silne sploty w tkance podśluzowej, szczególnie w dolnej części przełyku
+## Dokąd uchodzą żyły przełykowe | s. 172
+1. **Część górna** – do żyły tarczowej dolnej
+2. **Część piersiowa** – do żyły nieparzystej i nieparzystej krótkiej (dalej do żyły głównej górnej)
+3. **Część dolna** – częściowo do żyły żołądkowej lewej (dalej do żyły wrotnej)
+## Znaczenie | s. 172, 242
+1. Zespolenie łączy układ żyły wrotnej z układem żyły głównej górnej
+2. W chorobie krew z żyły wrotnej omija wątrobę: płynie przez żyłę żołądkową lewą do żył przełykowych, dalej żyłami nieparzystymi do żyły głównej górnej
+3. Żyły błony śluzowej przełyku poszerzają się wtedy żylakowato, łatwo krwawią i są widoczne przez wziernik przełykowy
+
+=== zwezenia-przelyku
+t: Zwężenia przełyku – co je powoduje
+cat: przewod
+pri: 2
+grp: W bazie: 3×
+read: 162–163 | Światło i zwężenia przełyku
+## Trzy zwężenia | s. 162–163
+1. **Zwężenie górne** – w przejściu gardła w przełyk; najwęższe miejsce (narzędzia do 14 mm przekroju)
+   - przyczyna: napięcie włókien mięśniowych okrężnych – czynnościowy zwieracz przełyku
+2. **Zwężenie środkowe** – na wysokości rozdwojenia tchawicy
+   - przyczyna: przyleganie sąsiednich narządów – aorta zstępująca obejmuje przełyk od strony lewej i od tyłu, oskrzele lewe od przodu (*impressio aortica*); nie zależy od budowy ściany przełyku
+3. **Zwężenie dolne** – ok. 3 cm powyżej wpustu żołądka; w rozworze przełykowym przepony albo nieco powyżej
+   - przyczyna: napięcie mięśniówki okrężnej – zwężenie czynnościowe, jak górne
+   - powyżej przełyk może się silnie poszerzać (*ampulla oesophagi*); pokarm może się tu na krótko zatrzymać
+## Co jeszcze zwęża przełyk | s. 163
+1. **Rozwór przełykowy przepony** – przy skurczu przepony (wdech) zwęża przełyk, przy głębokim wdechu może go zupełnie zamknąć
+2. **Wpust żołądka** – nie ma osobnego zwieracza; w spoczynku jest luźno zamknięty napięciem mięśniówki przełyku i włókien skośnych żołądka
+## Znaczenie | s. 163
+1. W zwężeniach ściana jest mniej rozciągliwa; płyny żrące uszkadzają je najłatwiej
+2. W tych miejscach najczęściej umiejscawiają się nowotwory przełyku
+
+=== czesci-przelyku
+t: Części przełyku
+cat: przewod
+pri: 0
+grp: W bazie: 1×
+read: 159–160 | Przełyk – położenie i części
+## Trzy części | s. 159–160
+1. **Część szyjna** – od chrząstki pierścieniowatej (6. kręg szyjny) do poziomu wcięcia szyjnego mostka (granica 2. i 3. kręgu piersiowego)
+   - przylega do kręgosłupa; z przodu tchawica; zbacza nieco w lewo
+2. **Część piersiowa** – przez całe śródpiersie tylne i przez rozwór przełykowy przepony
+   - ku dołowi coraz bardziej oddala się od kręgosłupa; od 4. kręgu piersiowego towarzyszy jej aorta piersiowa
+3. **Część brzuszna** – między przeponą a żołądkiem; najkrótsza, średnio 1–3 cm; biegnie prawie poprzecznie z prawa na lewo; prawie całkowicie pokryta otrzewną
+## Początek, koniec, długość | s. 159–162
+1. **Przełyk** (*oesophagus*) – zaczyna się za chrząstką pierścieniowatą krtani, na wysokości 6. kręgu szyjnego
+2. Kończy się wpustem żołądka na wysokości 10. lub 11. kręgu piersiowego
+3. Długość ok. 23–25 cm; od siekaczy do żołądka ok. 40 cm
+
+=== przelyk-budowa
+t: Przełyk – budowa i unaczynienie
+cat: przewod
+pri: 0
+grp: W bazie: 1×
+read: 159–163 | Przełyk – położenie, części, zwężenia
+read: 163–168 | Budowa ściany przełyku
+read: 172 | Naczynia przełyku
+## Ogólnie | s. 159–162
+1. **Przełyk** (*oesophagus*) – przewód mięśniowo-błoniasty; łączy gardło z żołądkiem; nie wchłania i nie zmienia pokarmu
+2. **Przebieg** – od 6. kręgu szyjnego do 10. lub 11. kręgu piersiowego; długość 23–25 cm
+3. **Części – 3:** szyjna, piersiowa (w śródpiersiu tylnym), brzuszna (1–3 cm, poniżej rozworu przełykowego przepony)
+4. **Zwężenia – 3:** górne (przejście gardła w przełyk), środkowe (rozdwojenie tchawicy), dolne (ok. 3 cm nad wpustem)
+5. **Światło** – w części szyjnej i brzusznej ściany przylegają do siebie; w części piersiowej światło taśmowate, otwarte
+## Ściana – 3 warstwy | s. 163–168
+1. **Błona śluzowa** (*tunica mucosa*) – gładka, mocna, biaława; układa się w fałdy podłużne (światło gwiazdkowate na przekroju)
+   - ma blaszkę mięśniową błony śluzowej (*lamina muscularis mucosae*) – pojawia się tu po raz pierwszy w przewodzie pokarmowym
+   - ostra, ząbkowana granica z różową błoną śluzową żołądka
+2. **Tkanka podśluzowa** (*tela submucosa*) – gruba, luźna; pozwala błonie śluzowej układać się w fałdy; leżą w niej gruczoły przełykowe (*glandulae oesophageae*) i sploty żylne
+3. **Błona mięśniowa** (*tunica muscularis*) – warstwa zewnętrzna podłużna i wewnętrzna okrężna, mniej więcej równej grubości
+   - górna ćwierć: mięśniówka poprzecznie prążkowana; druga ćwierć: stopniowa zamiana; dolna połowa: tylko gładka
+   - warstwa podłużna u góry przyczepia się dwoma pasmami do chrząstki pierścieniowatej; okrężna łączy się z mięśniówką gardła
+4. **Błona zewnętrzna** (*tunica externa s. adventitia*) – luźna tkanka łączna; część brzuszna jest w większości pokryta otrzewną
+## Unaczynienie | s. 172
+1. **Tętnice – wzdłuż całego przebiegu**
+   - na szyi: z tętnicy tarczowej dolnej (od tętnicy podobojczykowej)
+   - w klatce piersiowej: 4–5 gałązek bezpośrednio z aorty piersiowej oraz z tętnic oskrzelowych
+   - w jamie brzusznej: z tętnicy żołądkowej lewej i przeponowej dolnej lewej
+2. **Żyły** – silne sploty w tkance podśluzowej, zwłaszcza u dołu
+   - do żyły tarczowej dolnej, żyły nieparzystej i nieparzystej krótkiej (do żyły głównej górnej)
+   - częściowo do żyły żołądkowej lewej (do żyły wrotnej) – zespolenie obu układów
+3. **Naczynia chłonne** – do głębokich węzłów szyjnych, węzłów śródpiersia tylnego i węzłów przy wpuście żołądka
+
+# --- pok-20-wrotna.md
+=== zespolenia-wrotno-systemowe
+t: Zespolenia wrotno-systemowe (żyła wrotna – naczynia systemowe) – wymienić, opisać; którędy płynie krew przy zamknięciu żyły wrotnej
+cat: naczynia-pok
+pri: 3
+grp: W bazie: 6×
+read: 543–544 | Zespolenia żyły wrotnej z żyłami głównymi – t. V
+read: 172, 242 | Żyły przełyku i żołądka – t. III
+## Cztery grupy zespoleń | s. 543
+1. **Przełykowe** – żyła żołądkowa lewa (*v. gastrica sinistra*; do żyły wrotnej) łączy się przy wpuście z dolnymi żyłami przełykowymi (do żył nieparzystych, dalej do żyły głównej górnej)
+2. **Odbytnicze** – żyła odbytnicza górna (*v. rectalis superior*; do żyły krezkowej dolnej) łączy się przez splot odbytniczy z żyłami odbytniczymi środkowymi i dolnymi (do żyły biodrowej wewnętrznej, dalej do żyły głównej dolnej)
+3. **Pępkowe** – żyły przypępkowe (*vv. paraumbilicales*; w więzadle obłym do lewej gałęzi żyły wrotnej) łączą się z żyłami skórnymi okolicy pępka i z żyłami nabrzusznymi
+4. **Zaotrzewnowe (ścienne)** – żyły okrężnicy wstępującej, zstępującej i dwunastnicy łączą się z żyłami zaotrzewnowymi (do żył nerkowych, jądrowych, jajnikowych)
+## Którędy płynie krew przy zamknięciu żyły wrotnej | s. 543–544
+1. **Zasada** – gdy opór w żyle wrotnej albo w wątrobie rośnie (np. marskość), krew omija wątrobę i przez zespolenia dostaje się wprost do żył głównych
+2. **Droga przełykowa** – żyła wrotna → żyła żołądkowa lewa → żyły przełykowe → żyła nieparzysta i nieparzysta krótka → żyła główna górna
+3. **Droga odbytnicza** – żyła krezkowa dolna → żyła odbytnicza górna → splot odbytniczy → żyły odbytnicze środkowe i dolne → żyła biodrowa wewnętrzna → żyła główna dolna
+4. **Droga pępkowa** – lewa gałąź żyły wrotnej → żyły przypępkowe → żyły skórne okolicy pępka → żyła nabrzuszna powierzchowna, górna i dolna, żyły piersiowo-nabrzuszne → żyły główne
+5. **Droga zaotrzewnowa** – żyły okrężnicy i dwunastnicy → żyły zaotrzewnowe → żyły nerkowe, jądrowe (jajnikowe) → żyła główna dolna
+## Skutki poszerzenia zespoleń | s. 543
+1. **Żylaki przełyku** – poszerzone żyły błony śluzowej przełyku; łatwo krwawią
+2. **Guzy krwawnicze** – poszerzony splot odbytniczy
+3. **Głowa meduzy** (*caput medusae*) – poszerzone żyły dokoła pępka
+## Żyła wrotna w skrócie | s. 537–540
+1. **Żyła wrotna** (*v. portae*) – zbiera krew z nieparzystych narządów jamy brzusznej: przewód pokarmowy od wpustu do odbytnicy, śledziona, trzustka, pęcherzyk żółciowy
+2. **Korzenie – 3:** żyła krezkowa górna, śledzionowa, krezkowa dolna
+3. Żyły układu wrotnego nie mają zastawek
+
+=== zespolenie-odbytnicze
+t: Zespolenie odbytnicze (zespolenia w odbycie)
+cat: naczynia-pok
+pri: 2
+grp: W bazie: 3×
+read: 543 | Zespolenia żyły wrotnej – t. V
+## Co się z czym łączy | s. 543
+1. **Miejsce** – splot odbytniczy w ścianie odbytnicy
+2. **Strona żyły wrotnej** – żyła odbytnicza górna (*v. rectalis superior*) → żyła krezkowa dolna → żyła wrotna
+3. **Strona żyły głównej dolnej** – żyły odbytnicze środkowe i dolne → żyła biodrowa wewnętrzna → żyła główna dolna
+4. **Zespolenie** – wszystkie trzy grupy żył łączą się ze sobą przez splot odbytniczy
+## Znaczenie | s. 543
+1. Jedno z czterech zespoleń żyły wrotnej z żyłami głównymi (obok przełykowego, pępkowego i zaotrzewnowego)
+2. Przy zastoju w żyle wrotnej krew odpływa tędy do żyły głównej dolnej z ominięciem wątroby
+3. Poszerzenie splotu odbytniczego – guzy krwawnicze
+
+=== zespolenie-pepkowe
+t: Zespolenie pępkowe
+cat: naczynia-pok
+pri: 0
+grp: W bazie: 1×
+read: 542–543 | Żyły przypępkowe – t. V
+## Żyły przypępkowe | s. 542–543
+1. **Żyły przypępkowe** (*vv. paraumbilicales*) – zaczynają się z żył skórnych ściany brzucha dokoła pępka
+2. **Przebieg** – przez pierścień pępkowy albo kresę białą do więzadła sierpowatego wątroby
+3. **Ujście** – jeden pień wnika do zachowanego przewodu w więzadle obłym (resztka żyły pępkowej) i uchodzi do lewej gałęzi żyły wrotnej; pozostałe wprost do miąższu wątroby
+## Co się z czym łączy | s. 543
+1. **Strona żyły wrotnej** – lewa gałąź żyły wrotnej (przez żyły przypępkowe)
+2. **Strona żył głównych** – żyły skórne okolicy pępka; dalej żyła nabrzuszna powierzchowna, górna i dolna oraz żyły piersiowo-nabrzuszne
+## Znaczenie | s. 543
+1. Przy zastoju w żyle wrotnej (marskość wątroby) krew odpływa tą drogą do żył głównych
+2. Poszerzone żyły dokoła pępka tworzą głowę meduzy (*caput medusae*)
+
+=== krazenie-wrotne
+t: Krążenie wrotne wątroby – opis
+cat: naczynia-pok
+pri: 0
+grp: W bazie: 1×
+read: 536–544 | Krążenie wrotne – t. V
+## Zasada | s. 536–537
+1. **Układ wrotny** – naczynie, które na obu końcach przechodzi w sieć naczyń włosowatych
+2. **Żyła wrotna** (*v. portae*) – zbiera krew z nieparzystych narządów jamy brzusznej (przewód pokarmowy od wpustu do odbytnicy, śledziona, trzustka, pęcherzyk żółciowy) i prowadzi ją do wątroby
+3. **Droga krwi** – sieć włosowata narządów → żyła wrotna → sieć włosowata wątroby → żyły wątrobowe → żyła główna dolna
+## Korzenie żyły wrotnej – 3 | s. 537–539
+1. **Żyła krezkowa górna** (*v. mesenterica superior*) – największa
+   - dopływy: żyły jelita czczego i krętego, krętniczo-okrężnicza, okrężnicza prawa i środkowa, trzustkowe, żołądkowo-sieciowa prawa, trzustkowo-dwunastnicza dolna
+2. **Żyła śledzionowa** (*v. lienalis*) – biegnie prawie poziomo za trzustką
+   - dopływy: żyły trzustkowe, żołądkowe krótkie, żołądkowo-sieciowa lewa
+3. **Żyła krezkowa dolna** (*v. mesenterica inferior*) – najsłabsza; zaczyna się jako żyła odbytnicza górna; najczęściej uchodzi do żyły śledzionowej
+   - dopływy: żyły okrężnicy esowatej, żyła okrężnicza lewa
+## Pień | s. 539–540
+1. **Powstaje** – za szyjką trzustki, zwykle z połączenia żyły krezkowej górnej ze śledzionową
+2. **Przebieg** – za trzustką i za częścią górną dwunastnicy; dalej w więzadle wątrobowo-dwunastniczym, ku tyłowi od przewodu żółciowego wspólnego i tętnicy wątrobowej
+3. **Wymiary** – długość ok. 8–10 cm, średnica 15–20 mm; bez zastawek
+4. **Dopływy boczne pnia** – żyła żołądkowa lewa (*v. gastrica sinistra*), żołądkowa prawa (*v. gastrica dextra*), przedodźwiernikowa (*v. prepylorica*), trzustkowo-dwunastnicza górna tylna, żyły przypępkowe (*vv. paraumbilicales*)
+## Koniec | s. 540
+1. **We wnęce wątroby** – dzieli się na gałąź prawą (obszerniejszą i krótszą; płat prawy) i lewą (większa część płata lewego)
+2. We wnęce od przodu do tyłu: przewody wątrobowe, tętnica, żyła
+## Zespolenia z żyłami głównymi | s. 543
+1. Cztery grupy: przełykowe, odbytnicze, pępkowe, zaotrzewnowe
+2. Działają, gdy rośnie opór w żyle wrotnej lub w wątrobie – krew omija wtedy wątrobę
+
 === unaczynienie-jelita-grubego
 t: Unaczynienie jelita grubego (okrężnicy; także: budowa okrężnicy)
 cat: przewod
@@ -594,47 +778,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 1. **Błona surowicza** – otrzewna trzewna, ok. 0,1 mm
 2. **Błona mięśniowa** – warstwa podłużna głównie w taśmach, poza nimi skąpa; warstwa okrężna cieńsza niż w jelicie cienkim
 3. **Błona śluzowa** – bez kosmków, nabłonek jednowarstwowy wałeczkowaty z rąbkiem prążkowanym; liczne gruczoły Lieberkühna z obfitymi komórkami kubkowymi; grudki chłonne samotne
-
-
-=== zespolenia-wrotno-systemowe
-t: Zespolenia wrotno-systemowe (żyła wrotna – naczynia systemowe) – wymienić, opisać; którędy płynie krew przy zamknięciu żyły wrotnej
-cat: naczynia-pok
-pri: 3
-grp: W bazie: 6×
-read: 543–544 | Zespolenia między układem ż. wrotnej a układem żył głównych – t. V
-read: 536–542 | Ż. wrotna, żyły wrotne dodatkowe – t. V
-read: 166, 242, 296, 320–321 | Żyły przełyku, żołądka, odbytnicy, żyły przypępkowe
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Zasada (t. V) | s. 543
-1. **Układ ż. wrotnej nie jest zamknięty** – łączy się z układem żył głównych licznymi zespoleniami na granicach obszarów drenowania
-2. **W warunkach prawidłowych** – zespolenia niewielkie, bez większego znaczenia
-3. **Przy wzroście oporu w ż. wrotnej lub w wątrobie** – zespolenia powiększają się pod wpływem wzmożonego ciśnienia i kierują część krwi ż. wrotnej bezpośrednio do układu żył głównych, z ominięciem wątroby
-4. **Cztery główne grupy** – przełykowe, odbytnicze, pępkowe, zaotrzewnowe (ścienne)
-## Zespolenia – drzewko (t. V) | s. 543 {drzewko}
-- Zespolenia wrotno-systemowe
-   - **Przełykowe** – dolny koniec przełyku
-      - strona wrotna – ż. żołądkowa lewa (ż. wieńcowa żołądka) → ż. wrotna
-      - strona systemowa – dolne żż. przełykowe → żż. nieparzyste → ż. główna górna; żż. przeponowe → ż. główna dolna
-   - **Odbytnicze** – splot odbytniczy
-      - strona wrotna – ż. odbytnicza górna → ż. krezkowa dolna → ż. wrotna
-      - strona systemowa – żż. odbytnicze środkowe i dolne → ż. biodrowa wewnętrzna → ż. główna dolna
-   - **Pępkowe** – okolica pępka
-      - strona wrotna – żż. przypępkowe (*venae parumbilicales*) → przewód w więzadle obłym → lewa gałąź ż. wrotnej (lub wprost do wątroby)
-      - strona systemowa – żyły skórne i podpowięziowe dokoła pępka: ż. nabrzuszna powierzchowna, żż. piersiowo-nabrzuszne, ż. nabrzuszna górna i dolna
-   - **Zaotrzewnowe (ścienne)** – zespół Retziusa
-      - strona wrotna – żyły w ścianie okrężnicy wstępującej, zstępującej i dwunastnicy (obszar ż. krezkowej górnej i dolnej)
-      - strona systemowa – żyły zaotrzewnowe → żż. nerkowe, jądrowe lub jajnikowe → ż. główna dolna
-## Którędy płynie krew przy zamknięciu ż. wrotnej (t. V: s. 543) | s. 166, 242, 296, 320–321
-1. **Przez przełyk** – ż. żołądkowa lewa → żż. przełykowe → ż. nieparzysta i nieparzysta krótka → ż. główna górna
-   - żyły przełyku mogą się silnie powiększać; żylaki przełyku (z łatwością krwawią)
-2. **Przez odbytnicę** – ż. krezkowa dolna → ż. odbytnicza górna → splot odbytniczy → żż. odbytnicze środkowe (→ ż. biodrowa wewnętrzna) i dolne (→ ż. sromowa wewnętrzna → ż. biodrowa wewnętrzna) → ż. główna dolna
-   - mogą powstawać guzy krwawnicze
-3. **Przez pępek** – z ż. wrotnej przez żż. przypępkowe do żył skórnych i podpowięziowych dokoła pępka; kierunek prądu w żyłach przypępkowych odwraca się – od wątroby ku ścianie brzucha
-   - ku górze → ż. główna górna: żż. piersiowo-nabrzuszne → ż. pachowa; ż. nabrzuszna górna → ż. piersiowa wewnętrzna → ż. ramienno-głowowa
-   - ku dołowi → ż. główna dolna: ż. nabrzuszna powierzchowna → ż. udowa; ż. nabrzuszna dolna → ż. biodrowa zewnętrzna
-   - zgrubiałe, wężowate żyły skórne dokoła pępka – głowa meduzy (*caput medusae*)
-4. **Zaotrzewnowo** – z dopływów ż. krezkowej górnej i dolnej przez żyły zaotrzewnowe do żż. nerkowych, jądrowych i jajnikowych → ż. główna dolna
-5. **Dodatkowo** – żyły wrotne dodatkowe (np. pęcherzyka żółciowego, przeponowe) mogą wytwarzać krążenie poboczne
 
 
 === drogi-zolciowe-zewnatrz
@@ -879,27 +1022,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Pęcherzyk żółciowy** – w dole pęcherzyka żółciowego
 
 
-=== zespolenie-przelykowe
-t: Zespolenie przełykowe – opis
-cat: naczynia-pok
-pri: 2
-grp: W bazie: 4×
-read: 166 | Naczynia przełyku
-read: 242 | Żyły żołądka
-read: 540, 543 | Ż. żołądkowa lewa, zespolenia przełykowe – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Zespolenie przełykowe (t. V: s. 540, 543) | s. 166, 242
-1. **Miejsce** – dolny koniec przełyku i okolica wpustu żołądka; silne sploty żylne w tkance podśluzowej dolnej części przełyku
-2. **Strona wrotna** – ż. wieńcowa żołądka (*v. coronaria ventriculi*; w t. V: ż. żołądkowa lewa)
-   - biegnie z t. żołądkową lewą wzdłuż krzywizny mniejszej, przy wpuście skręca, przez fałd żołądkowo-trzustkowy uchodzi do pnia ż. wrotnej
-   - przy wpuście zespala się z żyłami przełyku
-3. **Strona systemowa** – żyły przełykowe (*vv. oesophageae*)
-   - do ż. nieparzystej i nieparzystej krótkiej → ż. główna górna
-   - wyżej do ż. tarczowej dolnej
-   - w t. V także żż. przeponowe → ż. główna dolna
-4. **Znaczenie** – połączenie układu ż. głównej górnej i ż. wrotnej; w przypadkach chorobowych (niedrożność ż. wrotnej) krew omija wątrobę, żyły błony śluzowej przełyku są żylakowato powiększone, łatwo krwawią, widoczne przez wziernik przełykowy
-
-
 === dwunastnica
 t: Dwunastnica – budowa, unaczynienie, stosunek do otrzewnej
 cat: przewod
@@ -1051,45 +1173,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 2. **Odpływ** – żż. jelita czczego i krętego (*vv. jejunales et ilei*) → ż. krezkowa górna (*v. mesenterica superior*) → ż. wrotna
 ## Chłonka | s. 264
 1. **Naczynia mleczowe** (*vasa chylifera*) – od kosmków; węzły krezki (100–200) → pień jelitowy (*truncus intestinalis*) → zbiornik mleczu → przewód piersiowy (*ductus thoracicus*)
-
-
-=== zespolenie-odbytnicze
-t: Zespolenie odbytnicze (zespolenia w odbycie)
-cat: naczynia-pok
-pri: 2
-grp: W bazie: 3×
-read: 296 | Żyły odbytnicy
-read: 533–535, 539, 543 | Splot odbytniczy, ż. krezkowa dolna, zespolenia – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Zespolenie odbytnicze (t. V: s. 535, 543) | s. 296
-1. **Miejsce** – sploty żylne odbytnicy
-   - splot odbytniczy wewnętrzny – w tkance podśluzowej; kłębki żylne w obrębie pierścienia odbytniczego, u podstaw słupów odbytniczych
-   - splot odbytniczy zewnętrzny – na zewnętrznej powierzchni błony mięśniowej; łączy się z wewnętrznym gałązkami przebijającymi
-2. **Strona wrotna** – ż. odbytnicza górna (*v. rectalis superior*), nieparzysta, z górnej części splotu → początek ż. krezkowej dolnej → ż. wrotna; nie ma zastawek
-3. **Strona systemowa**
-   - żż. odbytnicze środkowe (*vv. rectales mediae*) – ze środkowej części splotu → ż. podbrzuszna (biodrowa wewnętrzna)
-   - żż. odbytnicze dolne (*vv. rectales inferiores*) – z dolnej części splotu → ż. sromowa wewnętrzna → ż. podbrzuszna → ż. główna dolna
-4. **Inne połączenia splotu** – z tyłu ze splotem krzyżowym; z przodu u mężczyzny ze splotem pęcherzowym i sterczowym, u kobiety z macicznym i pochwowym
-5. **Znaczenie** – sploty odbytnicze łączą układ ż. wrotnej z układem ż. głównej dolnej; przy zastoju krwi lub zaburzeniu krążenia wrotnego – guzy krwawnicze (żylaki odbytu)
-
-
-=== zwezenia-przelyku
-t: Zwężenia przełyku – co je powoduje
-cat: przewod
-pri: 2
-grp: W bazie: 3×
-read: 159–161 | Przełyk – światło i zwężenia
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Trzy zwężenia | s. 160–161
-1. **Zwężenie górne** – w przejściu gardła w przełyk; najwęższe (narzędzia do 14 mm przekroju)
-   - przyczyna: napięcie włókien mięśniowych okrężnych – czynnościowy zwieracz przełyku
-2. **Zwężenie środkowe** – na wysokości rozdwojenia tchawicy
-   - przyczyna: przyleganie sąsiednich narządów – aorta zstępująca od strony lewej i od tyłu, oskrzele lewe od przodu (wycisk aortowy, *impressio aortica*); przypuszczalnie nie zależy od budowy samej ściany
-3. **Zwężenie dolne** – ok. 3 cm powyżej wpustu żołądka; nieco powyżej rozworu przełykowego lub w nim
-   - przyczyna: czynnościowe – napięcie mięśniówki okrężnej
-   - powyżej niego przełyk może się poszerzać (*ampulla oesophagi*)
-4. **Znaczenie** – zwężenia łatwo uszkadzają płyny żrące; tu przeważnie sadowią się nowotwory
-5. **Rozwór przełykowy przepony** – przy skurczu przepony może zwężać, a w głębokim wdechu zamykać przełyk
 
 
 === jelito-grube-cienkie
@@ -1298,24 +1381,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 4. **Węzły chłonne** – kilka małych, do przodu od wszystkich tworów (t. V)
 
 
-=== czesci-przelyku
-t: Części przełyku
-cat: przewod
-pri: 0
-grp: W bazie: 1×
-read: 157–159 | Przełyk – położenie, części, przebieg
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Części | s. 157
-1. **Część szyjna** – od chrząstki pierścieniowatej (6. kręg szyjny) do poziomu wcięcia szyjnego mostka (granica 2. i 3. kręgu piersiowego)
-2. **Część piersiowa** – przez śródpiersie tylne na całej długości klatki piersiowej, dalej przez rozwór przełykowy przepony
-3. **Część brzuszna** – krótka (średnio ok. 1–3 cm), między przeponą a żołądkiem; długość zależy od położenia przepony i postawy ciała
-## Dane ogólne | s. 157–159
-1. **Początek** – ku tyłowi od chrząstki pierścieniowatej, na wysokości 6. kręgu szyjnego
-2. **Koniec** – wpust żołądka na wysokości 10. lub 11. kręgu piersiowego
-3. **Długość** – ok. 23–25 cm; od siekaczy do żołądka ok. 40 cm
-4. **Przebieg** – część szyjna i górna piersiowa nieco na lewo od linii pośrodkowej; na wysokości 4. kręgu piersiowego (łuk aorty) położenie pośrodkowe; od 6. kręgu piersiowego znów skośnie na lewo; część brzuszna prawie poprzecznie z prawa na lewo
-
-
 === eponimy
 t: Eponimy przewodu pokarmowego (uchyłek Meckela, zastawka Bauhina itd.)
 cat: przewod
@@ -1422,32 +1487,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 3. **Pochodzenie** – gałęzie t. krezkowej dolnej
 4. **Przebieg** – zaotrzewnowo, skośnie ku dołowi i w lewo, do przodu od m. lędźwiowo-udowego, moczowodu i naczyń jądrowych (jajnikowych); wstępują do krezki esicy
 5. **Zespolenia** – łukami między sobą, u góry z t. okrężniczą lewą, u dołu z t. odbytniczą górną
-
-
-=== krazenie-wrotne
-t: Krążenie wrotne wątroby – opis
-cat: naczynia-pok
-pri: 0
-grp: W bazie: 1×
-read: 315, 318–321 | Naczynia wątroby
-read: 536–541 | Ż. wrotna – t. V
-en: vasa publica = ~Functional vessels of liver
-en: vasa privata = ~Nutritive vessels of liver
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Krążenie wrotne (t. V: s. 536–537) | s. 318, 320
-1. **Układ wrotny** – naczynie, które na obu końcach przechodzi w sieć naczyń włosowatych; ż. wrotna zaczyna się siecią włosowatą narządów i kończy drugą siecią w wątrobie
-2. **Obszar** – cały przewód pokarmowy podprzeponowy od wpustu do odbytnicy, śledziona, trzustka, pęcherzyk żółciowy
-3. **Krew czynnościowa** – przynosi produkty trawienia (cukry proste, aminokwasy) i produkty ze śledziony; służy przemianie materii (*vasa publica*); krew odżywczą daje t. wątrobna właściwa (*vasa privata*)
-4. **Ciśnienie** – większe niż w układzie ż. głównej dolnej na tej samej wysokości; pozwala pokonać opór krążenia wątrobowego
-## Droga krwi (t. V: s. 537–540) | s. 315, 319–321
-1. **Korzenie** – ż. krezkowa górna, ż. krezkowa dolna (zwykle do śledzionowej) i ż. śledzionowa łączą się za szyjką trzustki w ż. wrotną (*vena portae*)
-2. **Pień** – 8–10 cm, średnica 15–20 mm; część zatrzustkowa, zadwunastnicza, sieciowa (w więzadle wątrobno-dwunastniczym, ku tyłowi od przewodu żółciowego wspólnego i t. wątrobnej)
-3. **Dopływy boczne pnia** – ż. żołądkowa lewa (wieńcowa żołądka), ż. żołądkowa prawa, ż. przedodźwiernikowa, ż. trzustkowo-dwunastnicza górna tylna
-4. **Wnęka** – podział na gałąź prawą i lewą
-5. **W wątrobie** – żyły międzyzrazikowe → naczynia włosowate zrazika (biegną promieniście) → ż. śródzrazikowa (centralna) → żyły podzrazikowe → żyły wątrobne (*venae hepaticae*, 2–3) → ż. główna dolna
-6. **Zastawki** – żyły układu wrotnego ich nie mają (z wyjątkiem drobnych gałązek tuż przy narządzie)
-## Żyły wrotne dodatkowe (t. V: s. 542) | s. 320
-1. **Grupy** – żołądkowo-wątrobne (w sieci mniejszej), przeponowe, pęcherzykowe, przypępkowe (*venae parumbilicales*) – wnikają bezpośrednio do miąższu wątroby
 
 
 === zwieracze-odbytu
@@ -1572,44 +1611,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 6. **Naczynia zbaczające** (*vasa aberrantia hepatis*) – cienkie przewody tam, gdzie miąższ zanikł, zwłaszcza w więzadle trójkątnym lewym (przyczepek włóknisty)
 
 
-=== przelyk-budowa
-t: Przełyk – budowa i unaczynienie
-cat: przewod
-pri: 0
-grp: W bazie: 1×
-read: 157–161 | Przełyk – stosunki ogólne
-read: 161–165 | Budowa ściany przełyku
-read: 166 | Naczynia przełyku
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 157–161
-1. **Przełyk** (*oesophagus*) – przewód mięśniowo-błoniasty, 23–25 cm; od 6. kręgu szyjnego do wpustu żołądka (10.–11. kręg piersiowy)
-2. **Części** – szyjna, piersiowa, brzuszna (1–3 cm)
-3. **Zwężenia** – górne (przejście gardła w przełyk), środkowe (rozdwojenie tchawicy), dolne (ok. 3 cm nad wpustem)
-## Budowa ściany – 3 warstwy | s. 161–165
-1. **Błona śluzowa** (*tunica mucosa*)
-   - nabłonek wielowarstwowy płaski; ostra, ząbkowana granica z nabłonkiem żołądka
-   - blaszka mięśniowa błony śluzowej – gruba, pęczki podłużne; tu pojawia się po raz pierwszy w przewodzie pokarmowym
-   - fałdy podłużne – na zwłokach gwiazdkowate światło
-   - tkanka podśluzowa gruba, luźna; w niej gruczoły przełykowe (*glandulae oesophageae*, śluzowe) i sploty żylne
-2. **Błona mięśniowa** (*tunica muscularis*)
-   - zewnętrzna warstwa podłużna i wewnętrzna okrężna, podobnej grubości
-   - górna ćwierć – poprzecznie prążkowana; druga ćwierć – mieszana; dolna połowa – tylko gładka
-   - warstwa podłużna u góry przyczepia się dwoma pasmami do chrząstki pierścieniowatej, u dołu przechodzi w mięśniówkę żołądka; okrężna łączy się z mięśniówką gardła i żołądka
-   - pasma do narządów sąsiednich: m. opłucnowo-przełykowy (*m. pleurooesophageus*), oskrzelowo-przełykowy (*m. bronchooesophageus*), przeponowo-przełykowy (*m. phrenicooesophageus*)
-   - najsłabsze miejsce: ściana tylna tuż poniżej gardła (uchyłki)
-3. **Błona zewnętrzna** (*tunica externa s. adventitia*) – luźna tkanka łączna; część brzuszna w większości pokryta otrzewną
-## Unaczynienie | s. 166
-1. **Tętnice**
-   - szyja – t. tarczowa dolna (od t. podobojczykowej)
-   - klatka piersiowa – bezpośrednio z aorty piersiowej (4–5 gałązek) i z tt. oskrzelowych
-   - jama brzuszna – t. żołądkowa lewa i t. przeponowa dolna lewa
-2. **Żyły** – silne sploty w tkance podśluzowej, zwłaszcza w dolnej części
-   - do ż. tarczowej dolnej oraz do ż. nieparzystej i nieparzystej krótkiej (→ ż. główna górna)
-   - do ż. wieńcowej żołądka (→ ż. wrotna)
-   - w dolnej części zespolenia między układem ż. głównej górnej i ż. wrotnej; żyły mogą być żylakowato rozszerzone
-3. **Naczynia chłonne** – do głębokich węzłów szyjnych, węzłów śródpiersia tylnego i węzłów przy wpuście żołądka
-
-
 === segmenty-watroby
 t: Segmenty wątroby
 cat: watroba
@@ -1721,25 +1722,6 @@ note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
 ## Uwagi (t. V) | s. 382, 379
 1. **Tętnice czynnościowo końcowe** – ostatnie gałązki do jelita nie zespalają się; przerwanie głównego dopływu prowadzi do obumarcia
 2. **Wątroba i śledziona** – tętnice typu końcowego
-
-
-=== zespolenie-pepkowe
-t: Zespolenie pępkowe
-cat: naczynia-pok
-pri: 0
-grp: W bazie: 1×
-read: 320–321 | Żyły przypępkowe
-read: 542–544 | Ż. pępkowa, żyły przypępkowe, zespolenia pępkowe – t. V
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Zespolenie pępkowe (t. V: s. 542–543) | s. 320–321
-1. **Strona wrotna – żyły przypępkowe** (*venae parumbilicales*, Sappeya) – zaczynają się w żyłach skórnych dokoła pępka (i w żż. nabrzusznych); przez pierścień pępkowy lub kresę białą nad pępkiem wchodzą do więzadła sierpowatego
-   - łączą się w 2 pnie biegnące po bokach więzadła obłego; jeden (lewy – ż. Burowa) wchodzi do więzadła obłego, które od tego miejsca pozostaje drożne, i uchodzi do lewej gałęzi ż. wrotnej; pozostałe zwykle wprost do miąższu wątroby
-   - więzadło obłe wątroby – pozostałość ż. pępkowej; w końcowym odcinku (6–10 cm) zwykle zachowuje wąski przewód łączący się z lewą gałęzią ż. wrotnej
-2. **Strona systemowa – żyły ściany brzucha**
-   - skórne: ż. nabrzuszna powierzchowna → ż. udowa (ku dołowi); żż. piersiowo-nabrzuszne → ż. pachowa / podobojczykowa (ku górze)
-   - podpowięziowe: ż. nabrzuszna górna i dolna
-3. **Przy utrudnionym odpływie z ż. wrotnej** (np. marskość wątroby) – krew płynie odwrotnie, od wątroby ku ścianie brzucha, i dalej do układu ż. głównej górnej i dolnej
-   - żyły dokoła pępka silnie się rozszerzają, wężowato, promieniście – głowa meduzy (*caput medusae*)
 
 
 === zwieracz-oddiego

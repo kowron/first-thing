@@ -1,6 +1,6 @@
 # Żołądek – najszersza część przewodu pokarmowego
 @vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
-@order 8
+@order 9
 
 ## Żołądek w pigułce (s. 222–223)
 >> Żołądek to zbiornik między przełykiem a jelitem cienkim. Ma **2 ściany**, **2 krzywizny** i **2 otwory** (wpust i odźwiernik). Dłuższa część zstępująca miesza pokarm z sokiem żołądkowym, krótsza część wstępująca wypycha go do dwunastnicy.
