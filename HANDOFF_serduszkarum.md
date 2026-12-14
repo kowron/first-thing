@@ -98,3 +98,8 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 - Notatki mają układ podręcznikowy (spis treści z boku, szeroka kolumna tekstu, arkusz do druku) – `brzuszek/tools/template.html`, `build_site.py`.
 - W formie podręcznikowej (proza) są na razie 2 rozdziały: `narzady-meskie.md`, `meskie-zewnetrzne.md`; pozostałe 17 czeka na przepisanie, a narządy żeńskie i dno miednicy na napisanie.
 - Wytyczne użytkownika do notatek: podręcznik, szczegółowość jak Bochenek, bez unerwienia, zmienności, układu chłonnego, histologii i rozwoju; wszystko, o co pyta baza, musi być w tekście.
+
+### Brzuszek – wersja 22 (14.12, wieczór)
+- 12 z 23 rozdziałów notatek w formie podręcznikowej (wątroba–otrzewna oraz cała część moczowo-płciowa); rozdziały 1–11 układu pokarmowego czekają na przepisanie przez Fable (od środy, po resecie limitu).
+- Słownik angielski uzupełniony (+151 haseł) – w trybie ANG nie zostaje już żaden termin bez tłumaczenia.
+- Pytania w Wiaderkach: działami, w kolejności podręcznika, ze znacznikiem „N× w bazie”.
