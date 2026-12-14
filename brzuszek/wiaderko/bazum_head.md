@@ -12,3 +12,4 @@
 @sys mp | Układ moczowo-płciowy | nerka, meskie, zenskie, miednica
 @vol ustna, przewod, watroba, otrzewna, naczynia-pok | Anatomia człowieka, t. III – układ trawienny (skan z Dropboxa, wyd. 1955)
 @vol nerka, meskie, zenskie, miednica | Anatomia człowieka, t. IV – układ moczowo-płciowy (skan z Dropboxa, wyd. 1958)
+@sort file
