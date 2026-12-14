@@ -70,7 +70,7 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 
 ## 7. Brzuszek – stan (13.12)
 
-- Opublikowany: https://claude.ai/artifact/AK7cTFxL6G3ewKa94sLTJP (wersja 4; publikacja `site/index.html` + `fonts.css`, możliwości `db` + `user`).
+- Opublikowany: https://claude.ai/artifact/AK7cTFxL6G3ewKa94sLTJP (wersja 5; publikacja `site/index.html` + `fonts.css`, możliwości `db` + `user`).
 - Źródła: `brzuszek/` (tools = silnik z nową kolorystyką, data = notatki, łacina, baza). Budowanie jak w p. 2.
 - Nowe w silniku notatek: akapity (zwykła linia; pusta linia kończy akapit), ramki `>> ` (W skrócie), `>! ` (Zapamiętaj), `>? ` (Dlaczego tak?), własna etykieta `>! [Etykieta] tekst`, tabele `| a | b |` (2–5 kolumn, pierwszy wiersz = nagłówek). Wymienianka i Atlas są opcjonalne (bez `wym.json` zakładka znika). Bez pytań w bazie strona otwiera się na Notatkach.
 - Gotowe: wygląd (śliwka + brzoskwinia, logo), rozdział próbny `data/notatka/zoladek.md` (czeka na akceptację stylu przez użytkownika), specyfikacje 4 rycin (`data/notatka/fig/specs.md`).
@@ -78,3 +78,5 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 - Wersja 3: Łacina 947 nazw w 6 działach (5 z Bochenka + „Na preparatach (źródło: bajers)”, 213 nazw), 4 ryciny żołądka (`data/notatka/fig/`, generator `brzuszek/figs/gen.py`), angielski dla notatki żołądka w `data/en_terms.json`.
 - Do zrobienia: decyzja użytkownika co do stylu rozdziału próbnego i starych nazw łacińskich; pozostałe rozdziały notatek (Fable) + po każdym przebieg łaciny/angielskiego i ryciny (Opus); tablice tytułowe (hero-bazum, hero-lacina).
 - Wersja 4 (wystrój po uwagach użytkownika): paleta zielona (kość słoniowa + zieleń sosnowa, `retheme2.py` → `retheme3.py`, jednorazowe), ryciny ozdobne bez numerów w stylu barwionego sztychu (`tools/gfx_brz.py` → `data/gfx/hero-zoladek|watroba|nerka.svg`, logo), zakładki „Wiaderko z brzuszka” i „Wiaderko z 😏” zamiast Bazum (mapa `BZTAB` w szablonie; `@sys pok`, `@sys mp`). Użytkownik: wystrój robi wyłącznie Fable, ma być „majstersztyk”, nie różowo-fioletowy (kojarzy się z Czaszkarum), najlepiej zielenie; te same rysunki później z podpisami do notatek. Notatki – kolejny dzień.
+- Wersja 5 (14.12): wystrój „Wycinanki” zrobiony przez inną sesję na prośbę użytkownika (plik strony → `tools/template.html` + `tools/fonts.css`, skrypt `port_new.py`). Ten wystrój nie używa `data/gfx`; ryciny sztychowe z wersji 4 leżą w `gfx_v4/` (do wykorzystania z podpisami w notatkach). `WYSTROJ.md` jest nieaktualny co do kolorów – wygląd definiuje szablon.
+- W toku: „Wiaderko” – odpowiedzi do 115 pytań z listy „Pytania Karmańskiego” (pokarmowy 62, moczowo-płciowy 53); zlecenie: `brief_bazum.md`. Bez pytań analogicznych i bez nowych notatek do odwołania. W części płciowej do 15 ukrytych dwuznacznych żartów (życzenie użytkownika).
