@@ -883,6 +883,582 @@ read: 304–306 | Budowa, naczynia
 2. **Tętnice** – gałązki tętnic pęcherzowych dolnych
 3. **Żyły** – do splotu sterczowego
 
+# --- mp-04-zenskie.md
+=== wiezadla-macicy
+t: Więzadła macicy (po łacinie)
+cat: zenskie
+pri: 3
+grp: W bazie: 6×
+read: 350–352 | Więzadło szerokie, umocowanie i więzadła macicy
+## Aparat wieszadłowy – 4 pary | s. 351–352
+1. **Więzadło podstawowe macicy** (*lig. cardinale uteri*), troczek macicy (*retinaculum uteri*) – tkanka łączna przymacicza wzmocniona mięśniówką gładką, naczyniami i nerwami; od szyjki macicy do ściany bocznej miednicy; główne; hamuje przesunięcia boczne
+2. **Więzadło pęcherzowo-maciczne** (*lig. vesicouterinum*) – od szyjki do przodu, do dna pęcherza; słabe; zawiera mięsień pęcherzowo-maciczny (*m. vesicouterinus*)
+3. **Więzadło odbytniczo-maciczne** (*lig. rectouterinum*) – od tylnej powierzchni szyjki, obok odbytnicy, do kości krzyżowej na wysokości 4. kręgu krzyżowego; silne; zawiera mięsień odbytniczo-maciczny (*m. rectouterinus*); wypukla fałd odbytniczo-maciczny (*plica rectouterina*)
+4. **Więzadło obłe macicy** (*lig. teres uteri*) – od brzegu trzonu, poniżej i do przodu od jajowodu, przez kanał pachwinowy do wargi sromowej większej i wzgórka łonowego
+## Więzadło obłe dokładniej | s. 352
+1. **Wymiary** – 12–14 cm długości, ok. 0,5 cm grubości
+2. **Przebieg** – w więzadle szerokim, pod jego blaszką przednią; potem zaotrzewnowo po ścianie miednicy do pierścienia pachwinowego głębokiego; przez cały kanał pachwinowy
+3. **Odpowiednik** – leży jak nasieniowód u mężczyzny; pochodzi z dolnej części płodowego więzadła płciowo-pachwinowego
+4. **Znaczenie mechaniczne** – niewielkie; w prawidłowym położeniu macicy jest rozluźnione
+## Więzadło szerokie macicy | s. 350
+1. **Więzadło szerokie macicy** (*lig. latum uteri*) – fałd otrzewnej od brzegu macicy do ściany bocznej miednicy
+2. **Części** – krezka jajowodu (*mesosalpinx*), krezka jajnika (*mesovarium*), krezka macicy (*mesometrium*)
+## Punkt środkowy | s. 351
+1. **Szyjka macicy** – leży w środku trzech par więzadeł (podstawowych, pęcherzowo-macicznych, odbytniczo-macicznych); to najsilniej umocowana część macicy
+2. **Trzon** – ruchomy względem szyjki
+
+=== umocowanie-macicy
+t: Umocowanie macicy – aparat podporowy i wieszadłowy
+cat: zenskie
+pri: 0
+grp: W bazie: 1×
+read: 351–352 | Umocowanie i więzadła macicy
+## Dwa rodzaje urządzeń | s. 351
+1. **Aparat wieszadłowy** – więzadła, na których macica jest sprężyście zawieszona
+2. **Aparat podporowy** – dno miednicy, które podpiera macicę od dołu
+## Aparat wieszadłowy | s. 351–352
+1. **Więzadło podstawowe macicy** (*lig. cardinale uteri*) – od szyjki do ściany bocznej miednicy; główne
+2. **Więzadło pęcherzowo-maciczne** (*lig. vesicouterinum*) – do przodu
+3. **Więzadło odbytniczo-maciczne** (*lig. rectouterinum*) – ku tyłowi; ma pomagać utrzymać przodopochylenie
+4. **Więzadło obłe macicy** (*lig. teres uteri*) – przez kanał pachwinowy; znaczenie niewielkie
+5. **Wspólna cecha** – więzadła zawierają mięśniówkę gładką, są więc rozciągliwe i kurczliwe; wyciągnięta szyjka wraca na miejsce
+## Aparat podporowy | s. 352
+1. **Dno miednicy** – dźwiga znaczną część ciężaru macicy
+2. **Pośrednictwo pochwy** – macica nie dotyka dna miednicy; szyjka wchodzi do pochwy, a ta spoczywa na dnie
+3. **Co dźwiga** – głównie dźwigacz odbytu (jego przyśrodkowe brzegi, ramiona dźwigacza) oraz odcinek między odbytnicą a pochwą
+## Gdy zawiedzie | s. 352
+1. **Osłabienie lub rozerwanie dna miednicy** – macica opuszcza się w głąb pochwy
+2. **Sprzyja temu** – rozciągnięta pochwa i tyłopochylenie, w którym macica ustawia się w osi pochwy
+
+=== polozenie-macicy
+t: Położenie macicy – przodopochylenie i przodozgięcie
+cat: zenskie
+pri: 1
+grp: W bazie: 2×
+read: 345–347 | Statyka macicy
+## Położenie prawidłowe | s. 347
+1. **Pośrodkowe i osiowe** – macica leży pośrodku miednicy małej; jej długa oś odpowiada mniej więcej osi miednicy
+2. **Przodopochylenie** (*anteversio*) – długa oś całej macicy pochylona do przodu względem długiej osi pochwy; kąt otwarty ku przodowi
+3. **Przodozgięcie** (*anteflexio*) – trzon zgięty do przodu względem szyjki; w obrębie cieśni osie trzonu i szyjki tworzą kąt rozwarty, otwarty ku przodowi i dołowi
+4. **Skutek** – trzon przylega przednią powierzchnią do pęcherza
+## Różnica | s. 346
+1. **Pochylenie** (*versio*) – dotyczy całej macicy względem pochwy
+2. **Zgięcie** (*flexio*) – dotyczy trzonu względem szyjki
+## Położenia nieprawidłowe | s. 346, 368
+1. **Tyłopochylenie** (*retroversio*) i **tyłozgięcie** (*retroflexio*)
+2. **Pochylenie i zgięcie boczne** (*lateroversio*, *lateroflexio*)
+3. **Przesunięcie całej macicy** – ku przodowi (*antepositio*), ku tyłowi (*retropositio*), w bok (*lateropositio*)
+4. **Uniesienie** (*elevatio uteri*) i **opuszczenie** (*descensus uteri*)
+## Od czego zależy | s. 346
+1. **Umocowanie** – więzadła i dno miednicy
+2. **Napięcie mięśniówki macicy**
+3. **Ciśnienie wewnątrzbrzuszne** i stan wypełnienia pęcherza oraz odbytnicy: pełny pęcherz ustawia macicę bardziej w osi pochwy
+
+=== macica-warstwy
+t: Budowa warstwowa macicy (po łacinie), mięśniówka macicy, omacicze
+cat: zenskie
+pri: 2
+grp: W bazie: 4×
+read: 353–356 | Warstwy ściany macicy
+read: 348–349 | Stosunek macicy do otrzewnej
+## Trzy warstwy – od zewnątrz | s. 353
+1. **Błona surowicza** (*tunica serosa*) – omacicze (*perimetrium*)
+2. **Błona mięśniowa** (*tunica muscularis*) – mięsień maciczny (*myometrium*)
+3. **Błona śluzowa** (*tunica mucosa*) – *endometrium*
+## Omacicze | s. 348–349, 353
+1. **Co to jest** – otrzewna trzewna macicy
+2. **Z tyłu** – pokrywa trzon, cieśń, odcinek nadpochwowy szyjki i schodzi na tylne sklepienie pochwy
+3. **Z przodu** – tylko trzon; na wysokości cieśni przechodzi na pęcherz; przednia powierzchnia szyjki nie ma otrzewnej
+4. **Na brzegach** – przechodzi w więzadło szerokie macicy
+5. **Połączenie** – nieprzesuwalnie zrośnięte z mięśniówką; tylko z przodu przy cieśni jest pod nim wiotka tkanka podsurowicza
+## Mięśniówka macicy | s. 354
+1. **Grubość** – 1–1,5 cm; najgrubsza warstwa ściany
+2. **Budowa** – zwarty układ pęczków mięśniówki gładkiej z licznymi naczyniami; jest zarazem błoną naczyniową
+3. **Warstwa nadnaczyniowa** (*stratum supravasculare*) – zewnętrzna
+4. **Warstwa naczyniowa** (*stratum vasculare*) – środkowa, najgrubsza; z rozgałęzieniami naczyń
+5. **Warstwa podnaczyniowa** (*stratum subvasculare*) – wewnętrzna; przylega do błony śluzowej
+6. **Układ pęczków** – dwa symetryczne, skośne, krzyżujące się układy spiralne, prawy i lewy; przedłużenie mięśniówki jajowodów
+7. **W ciąży** – komórki mięśniowe wydłużają się wielokrotnie
+## Błona śluzowa | s. 356, 368
+1. **Bez tkanki podśluzowej** – przylega wprost do mięśniówki
+2. **Gruczoły maciczne** (*glandulae uterinae*) – w trzonie; **gruczoły szyjki** (*glandulae cervicales*) – w szyjce
+3. **Trzon i cieśń** – błona śluzowa gładka
+4. **Szyjka** – fałdy pierzaste (*plicae palmatae*) na ścianie przedniej i tylnej
+
+=== macica-calosc
+t: Macica – budowa warstwowa (po łacinie), unaczynienie, więzadła
+cat: zenskie
+pri: 0
+grp: W bazie: 1×
+read: 340–342 | Macica – kształt i części
+read: 353–356 | Warstwy ściany
+read: 365–366 | Naczynia macicy
+read: 351–352 | Więzadła
+## Części | s. 340–342
+1. **Trzon macicy** (*corpus uteri*) z **dnem** (*fundus uteri*) – powyżej ujść jajowodów
+2. **Cieśń macicy** (*isthmus uteri*)
+3. **Szyjka macicy** (*cervix uteri*) – odcinek nadpochwowy (*portio supravaginalis*) i pochwowy (*portio vaginalis*)
+4. **Jama macicy** (*cavum uteri*), **kanał szyjki** (*canalis cervicis uteri*), **ujście macicy** (*ostium uteri*) z wargą przednią i tylną
+## Warstwy | s. 353–356
+1. **Omacicze** (*perimetrium*) – błona surowicza
+2. **Mięsień maciczny** (*myometrium*) – warstwa nadnaczyniowa, naczyniowa, podnaczyniowa
+3. **Błona śluzowa** (*endometrium*)
+## Unaczynienie | s. 365–366
+1. **Tętnica maciczna** (*a. uterina*) – od tętnicy biodrowej wewnętrznej; krzyżuje moczowód od góry i z przodu ok. 2 cm od szyjki; wężowato wzdłuż brzegu macicy
+2. **Gałęzie** – tętnica pochwowa; 9–14 gałęzi do trzonu; gałąź jajowodowa i jajnikowa
+3. **Zespolenie** – z tętnicą jajnikową w krezce jajowodu
+4. **Żyły** – splot żylny maciczny wzdłuż brzegów; żyły maciczne do żyły biodrowej wewnętrznej
+## Więzadła | s. 351–352
+1. **Więzadło podstawowe macicy** (*lig. cardinale uteri*)
+2. **Więzadło pęcherzowo-maciczne** (*lig. vesicouterinum*)
+3. **Więzadło odbytniczo-maciczne** (*lig. rectouterinum*)
+4. **Więzadło obłe macicy** (*lig. teres uteri*)
+5. **Więzadło szerokie macicy** (*lig. latum uteri*) – fałd otrzewnej
+
+=== budowa-narzadow-plciowych
+t: Budowa narządów płciowych (jądro, macica)
+cat: meskie
+pri: 0
+grp: W bazie: 1×
+read: 237–241 | Jądro – budowa
+read: 340–342, 353–356 | Macica – części i warstwy
+## Jądro – z zewnątrz | s. 237–239
+1. **Jądro** (*testis*) – elipsoidalne; powierzchnia boczna i przyśrodkowa, brzeg przedni i tylny, koniec górny i dolny
+2. **Błona surowicza** – blaszka trzewna osłonki pochwowej jądra
+3. **Błona biaława** (*tunica albuginea*) – gruba torebka włóknista
+## Jądro – wewnątrz | s. 238–241
+1. **Śródjądrze** (*mediastinum testis*) i **przegródki** (*septula testis*)
+2. **Zraziki** (*lobuli testis*) – ok. 200
+3. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) – wytwarzają plemniki
+4. **Cewki nasienne proste** (*tubuli seminiferi recti*) i **siatka jądra** (*rete testis*) – wyprowadzają
+5. **Komórki śródmiąższowe** – gruczoł dokrewny
+## Macica – z zewnątrz | s. 340–342
+1. **Macica** (*uterus*) – gruszkowata; ok. 7,5 cm długości; powierzchnia pęcherzowa (*facies vesicalis*) i jelitowa (*facies intestinalis*), brzeg prawy i lewy
+2. **Trzon** (*corpus uteri*) z **dnem** (*fundus uteri*), **cieśń** (*isthmus uteri*), **szyjka** (*cervix uteri*)
+3. **Szyjka** – odcinek nadpochwowy (*portio supravaginalis*) i pochwowy (*portio vaginalis*) z ujściem macicy (*ostium uteri*)
+## Macica – wewnątrz i ściana | s. 342, 353–356
+1. **Jama macicy** (*cavum uteri*) – w trzonie trójkątna; w kątach górnych ujścia maciczne jajowodów
+2. **Kanał szyjki macicy** (*canalis cervicis uteri*) – wrzecionowaty
+3. **Ściana** – omacicze (*perimetrium*), mięsień maciczny (*myometrium*), błona śluzowa (*endometrium*)
+## Podobieństwo i różnica | s. 238, 353
+1. **Oba narządy** mają powłokę surowiczą pochodzącą z otrzewnej
+2. **Jądro** – narząd miąższowy z układem cewek; **macica** – narząd jamisty o grubej ścianie mięśniowej
+
+=== przymacicze
+t: Przymacicze – ograniczenia, zawartość (po łacinie)
+cat: zenskie
+pri: 2
+grp: W bazie: 4×
+read: 350–351 | Więzadło szerokie macicy, przymacicze
+read: 365–366 | Tętnica maciczna
+## Co to jest | s. 350
+1. **Przymacicze** (*parametrium*) – tkanka łączna z zawartością, leżąca między blaszkami krezki macicy (*mesometrium*), czyli dolnej części więzadła szerokiego, i wzdłuż brzegów macicy
+2. **Budowa** – tkanka łączna z tłuszczem, bogato przetkana gładkimi komórkami mięśniowymi i włóknami sprężystymi
+## Ograniczenia | s. 350–351
+1. **Z przodu i z tyłu** – blaszka przednia i tylna więzadła szerokiego macicy (*lig. latum uteri*)
+2. **Przyśrodkowo** – brzeg macicy, głównie szyjka
+3. **Bocznie** – ściana boczna miednicy małej
+4. **Od dołu** – dno miednicy; stąd tkanka łączna wnika między blaszki
+5. **Dalej** – przechodzi bez granicy w podotrzewnową tkankę łączną miednicy
+## Zawartość | s. 350–351
+1. **Tętnica maciczna** (*a. uterina*)
+2. **Splot żylny maciczny i pochwowy**
+3. **Moczowód** (*ureter*) – końcowy odcinek; krzyżuje tętnicę maciczną od dołu, ok. 2 cm od szyjki macicy
+4. **Naczynia chłonne i nerwy**
+5. **Więzadło podstawowe macicy** (*lig. cardinale uteri*) – zagęszczenie tkanki łącznej przymacicza
+## Znaczenie | s. 351
+1. **Płyta naczyniowo-nerwowa** – droga naczyń i nerwów do macicy i innych narządów miednicy
+2. **Zapalenie przymacicza** (*parametritis*) – szerzy się tędy z macicy
+3. **Operacje** – przy usuwaniu macicy trzeba pamiętać o moczowodzie pod tętnicą maciczną
+
+=== wiezadlo-szerokie
+t: Więzadło szerokie macicy – części (krezki), co je tworzy, składniki
+cat: zenskie
+pri: 2
+grp: W bazie: 3×
+read: 350–351 | Więzadło szerokie macicy
+read: 317, 333 | Krezka jajnika, krezka jajowodu
+## Co je tworzy | s. 350
+1. **Więzadło szerokie macicy** (*lig. latum uteri*) – fałd otrzewnej wypuklony przez macicę i jajowód
+2. **Blaszki** – przednia i tylna; od brzegu macicy do ściany bocznej miednicy
+3. **Przegroda** – oba więzadła z macicą dzielą jamę otrzewnej miednicy małej kobiety na część przednią i tylną
+## Części – krezki | s. 317, 333, 350
+1. **Krezka jajowodu** (*mesosalpinx*) – górna, cienka; między jajowodem a krezką jajnika i więzadłem właściwym jajnika
+2. **Krezka jajnika** (*mesovarium*) – krótkie uwypuklenie blaszki tylnej; na niej wisi jajnik
+3. **Krezka macicy** (*mesometrium*) – dolna, większa, grubsza; sięga do dna miednicy
+## Składniki – co leży między blaszkami | s. 316–317, 333, 350–352
+1. **Jajowód** (*tuba uterina*) – w brzegu górnym
+2. **Więzadło właściwe jajnika** (*lig. ovarii proprium*) – uwypukla blaszkę tylną
+3. **Więzadło obłe macicy** (*lig. teres uteri*) – uwypukla blaszkę przednią
+4. **Przymacicze** (*parametrium*) – tkanka łączna z tętnicą maciczną, splotem żylnym macicznym i końcowym odcinkiem moczowodu
+5. **Gałęzie jajowodowa i jajnikowa tętnicy macicznej** oraz ich zespolenia z tętnicą jajnikową – w krezce jajowodu
+6. **Pozostałości zarodkowe** – nadjajnik i przyjajnik, w krezce jajowodu
+## Przedłużenia | s. 317–318
+1. **Więzadło wieszadłowe jajnika** (*lig. suspensorium ovarii*) – fałd więzadła szerokiego ku górze, do wejścia miednicy; naczynia jajnikowe
+2. **Fałd odbytniczo-maciczny** (*plica rectouterina*) – ku tyłowi
+
+=== wiezadla-jajnika
+t: Więzadła jajnika; umocowanie jajnika
+cat: zenskie
+pri: 2
+grp: W bazie: 3×
+read: 316–318 | Umocowanie jajnika i jego więzadła
+## Trzy pasma i strzępek | s. 316
+1. **Więzadło właściwe jajnika** (*lig. ovarii proprium*)
+2. **Krezka jajnika** (*mesovarium*)
+3. **Więzadło wieszadłowe jajnika** (*lig. suspensorium ovarii*)
+4. **Strzępek jajnikowy** (*fimbria ovarica*) – za czwarte pasmo
+## Więzadło właściwe jajnika | s. 316–317
+1. **Budowa** – okrągły powrózek 3–5 cm; tkanka łączna i mięśniówka gładka
+2. **Przebieg** – od górnego końca brzegu bocznego macicy, tuż poniżej jajowodu, do końca macicznego jajnika; w więzadle szerokim, uwypukla jego blaszkę tylną
+3. **Naczynie** – wzdłuż niego gałąź jajnikowa tętnicy macicznej
+4. **Rola** – nie tyle mocuje, ile sprężyście reguluje ustawienie jajnika
+## Krezka jajnika | s. 317
+1. **Co to jest** – krótkie uwypuklenie blaszki tylnej więzadła szerokiego macicy, obejmujące jajnik
+2. **Przyczep** – do brzegu krezkowego jajnika (*margo mesovaricus*), czyli do wnęki
+3. **Zawartość** – naczynia i nerwy jajnika
+## Więzadło wieszadłowe jajnika | s. 317–318
+1. **Co to jest** – fałd otrzewnej; od końca jajowodowego jajnika ku górze do wejścia miednicy, w okolicy tętnicy biodrowej wspólnej
+2. **Zawartość** – tętnica jajnikowa (z aorty brzusznej), żyła jajnikowa (prawa do żyły głównej dolnej, lewa do żyły nerkowej), naczynia chłonne i splot nerwowy
+3. **Rola** – reguluje ustawienie jajnika; nie dźwiga go jak sztywny powrózek
+## Strzępek jajnikowy | s. 318
+1. **Przebieg** – łączy lejek jajowodu z końcem jajowodowym jajnika; wzdłuż wolnego brzegu krezki jajowodu (więzadło lejkowo-jajnikowe, *lig. infundibulo-ovaricum*)
+2. **Rola** – nie mocuje; zapewnia styczność jajnika z lejkiem jajowodu
+## Ruchomość | s. 318
+1. **Jajnik jest bardzo ruchomy** – porusza się wokół osi brzegu krezkowego, jak okiennica na zawiasach
+2. **Podąża** za macicą i więzadłem szerokim; w ciąży unosi się z macicą do jamy brzusznej
+
+=== budowa-jajnika
+t: Budowa jajnika (pęcherzyki po łacinie)
+cat: zenskie
+pri: 0
+grp: W bazie: 1×
+read: 314–316 | Jajnik – stosunki ogólne
+read: 319, 322–323 | Budowa jajnika
+read: 330 | Streszczenie
+## Budowa zewnętrzna | s. 315
+1. **Jajnik** (*ovarium*) – kształt migdała; 25–50 mm długości, 15–30 mm szerokości, 5–15 mm grubości; 6–8 g
+2. **Powierzchnia przyśrodkowa i boczna** (*facies medialis et lateralis*)
+3. **Koniec jajowodowy** (*extremitas tubaria*) – górny; **koniec maciczny** (*extremitas uterina*) – dolny
+4. **Brzeg wolny** (*margo liber*) – tylny; **brzeg krezkowy** (*margo mesovaricus*) – przedni
+5. **Wnęka jajnika** (*hilus ovarii*) – na brzegu krezkowym
+## Budowa wewnętrzna | s. 319, 322–323
+1. **Nabłonek płciowy** – kostkowy; pokrywa jajnik zamiast zwykłego nabłonka otrzewnej; dlatego powierzchnia jest matowa
+2. **Błona biaława** (*tunica albuginea*) – pod nabłonkiem; słabsza niż w jądrze
+3. **Kora** (*cortex*) – obwodowa, zagęszczona; w jej podścielisku (*stroma ovarii*) leżą pęcherzyki jajnikowe
+4. **Rdzeń** (*medulla*) – środkowy, luźny; liczne naczynia; dochodzi do powierzchni tylko we wnęce
+## Pęcherzyki – po łacinie | s. 322–323, 330
+1. **Pęcherzyki jajnikowe pierwotne** (*folliculi ovarici primarii*) – najmniejsze, najbardziej powierzchowne
+2. **Pęcherzyki jajnikowe wtórne, wzrastające** (*folliculi ovarici secundarii*) – głębiej
+3. **Pęcherzyki jajnikowe dojrzewające, trzeciego okresu** (*folliculi ovarici vesiculosi*) – największe, do 1,5–2,5 cm; dawniej pęcherzyki Graafa; wypuklają powierzchnię jajnika
+4. **Ciałko żółte** (*corpus luteum*) – gruczoł dokrewny powstały z pękniętego pęcherzyka
+5. **Ciałko białawe** (*corpus albicans*) – blizna po ciałku żółtym
+## W pęcherzyku dojrzewającym | s. 330
+1. **Osłonka pęcherzyka** (*theca folliculi*) – błona zewnętrzna (*tunica externa*) i wewnętrzna (*tunica interna*)
+2. **Warstwa ziarnista** (*stratum granulosum*)
+3. **Wzgórek jajonośny** (*cumulus oophorus*) – z komórką jajową
+4. **Ciecz pęcherzykowa** (*liquor folliculi*) – w jamie pęcherzyka
+
+=== unaczynienie-jajnika
+t: Unaczynienie jajnika
+cat: zenskie
+pri: 2
+grp: W bazie: 4×
+read: 329–330 | Naczynia jajnika
+read: 317–318 | Więzadła jajnika – przebieg naczyń
+## Dwa źródła tętnicze | s. 329
+1. **Tętnica jajnikowa** (*a. ovarica*) – główny dopływ; z aorty brzusznej, wysoko, tak jak tętnica jądrowa
+2. **Gałąź jajnikowa tętnicy macicznej** – mniejszy dopływ; tętnica maciczna odchodzi od tętnicy biodrowej wewnętrznej
+## Tętnica jajnikowa – droga | s. 318, 329
+1. **Krzyżuje** naczynia biodrowe zewnętrzne i kresę graniczną
+2. **Więzadło wieszadłowe jajnika** (*lig. suspensorium ovarii*) – w nim zstępuje do miednicy
+3. **Dochodzi** do końca jajowodowego jajnika i biegnie dalej w krezce jajnika
+## Gałąź jajnikowa tętnicy macicznej – droga | s. 317, 329
+1. **Więzadło właściwe jajnika** (*lig. ovarii proprium*) – biegnie wzdłuż niego
+2. **Dochodzi** do końca macicznego jajnika
+## Zespolenie | s. 329
+1. **W krezce jajnika** (*mesovarium*) obie tętnice łączą się silnym zespoleniem
+2. **Stąd** drobne gałązki wchodzą przez wnękę do rdzenia jajnika
+## Żyły | s. 318, 329
+1. **Splot żylny jajnika** – we wnęce i krezce
+2. **Żyła jajnikowa** – w więzadle wieszadłowym; prawa do żyły głównej dolnej, lewa do żyły nerkowej lewej
+3. **Połączenie** ze splotem żylnym macicznym
+
+=== czesci-jajowodu
+t: Części jajowodu
+cat: zenskie
+pri: 1
+grp: W bazie: 2×
+read: 331–333 | Jajowód – części składowe, przebieg
+## Cztery części – od boku ku macicy | s. 331–332
+1. **Lejek jajowodu** (*infundibulum tubae uterinae*) – najbardziej ruchomy; z podstawy zwisają strzępki jajowodu (*fimbriae tubae*), przeciętnie 10–15
+   - wierzchołek obejmuje ujście brzuszne jajowodu (*ostium abdominale tubae uterinae*), otwarte do jamy otrzewnej
+   - jama otrzewnej kobiety ma więc otwarte drzwi na świat; anatom nazywa to ujściem, bakterie zaproszeniem, a chirurg dyżurem
+   - strzępek jajnikowy (*fimbria ovarica*) – najdłuższy; sięga jajnika
+2. **Bańka jajowodu** (*ampulla tubae uterinae*) – ok. 2/3 długości; grubość 8–9 mm; ściana cienka, światło obszerne; przebieg wężowaty
+3. **Cieśń jajowodu** (*isthmus tubae uterinae*) – 3–6 cm; grubość 3–4 mm; ściana gruba, światło wąskie; biegnie prosto
+4. **Część maciczna** (*pars uterina*) – w ścianie macicy; ok. 1,5 cm; najwęższa; kończy się ujściem macicznym jajowodu (*ostium uterinum tubae*)
+## Wymiary i podział | s. 331
+1. **Długość** – 14–20 cm
+2. **Część wolna** – lejek, bańka i cieśń; wewnątrzotrzewnowo
+3. **Część śródścienna** – część maciczna
+## Przebieg | s. 332–333
+1. **Cieśń** – poziomo, do końca macicznego jajnika
+2. **Bańka** – ramię wstępujące wzdłuż brzegu krezkowego jajnika, zagięcie przy końcu jajowodowym, ramię zstępujące
+3. **Lejek** – przylega do brzegu wolnego i powierzchni przyśrodkowej jajnika
+## Umocowanie | s. 333
+1. **Krezka jajowodu** (*mesosalpinx*) – górny odcinek więzadła szerokiego macicy
+2. **Ruchomość** – duża, zwłaszcza bańki i lejka
+
+=== unaczynienie-jajowodu
+t: Unaczynienie jajowodu
+cat: zenskie
+pri: 0
+grp: W bazie: 1×
+read: 338 | Naczynia jajowodu
+read: 365–366 | Tętnica maciczna – gałąź jajowodowa
+## Tętnice | s. 338, 366
+1. **Te same źródła co jajnik** – tętnica jajnikowa i tętnica maciczna
+2. **Gałąź jajowodowa tętnicy macicznej** – jedna z dwóch gałęzi końcowych, przy dnie macicy
+3. **Gałązki tętnicy jajnikowej** (*a. ovarica*)
+4. **Zespolenie** – obie zespalają się w krezce jajowodu (*mesosalpinx*)
+## Żyły | s. 338
+1. **Towarzyszą tętnicom**
+2. **Ujście** – częściowo do splotu żylnego jajnika, częściowo do splotu żylnego macicznego
+## Znaczenie zespolenia | s. 366
+1. **Podwiązanie samych tętnic macicznych** nie odcina dopływu krwi – macica dostaje ją nadal z tętnicy jajnikowej przez krezkę jajowodu
+
+=== unaczynienie-macicy
+t: Unaczynienie macicy; części tętnicy macicznej
+cat: zenskie
+pri: 1
+grp: W bazie: 2×
+read: 365–366 | Naczynia macicy
+## Tętnica maciczna – trzy odcinki | s. 365–366
+1. **Tętnica maciczna** (*a. uterina*) – gałąź tętnicy biodrowej wewnętrznej
+2. **Odcinek pierwszy** – zaotrzewnowo po ścianie miednicy małej, ku dołowi i do przodu
+3. **Odcinek drugi** – skręca przyśrodkowo przez przymacicze; ok. 2 cm od szyjki macicy krzyżuje moczowód od góry i z przodu
+4. **Odcinek trzeci** – zawraca ku górze przy cieśni macicy; biegnie silnie wężowato wzdłuż brzegu macicy, między blaszkami więzadła szerokiego
+## Gałęzie | s. 366
+1. **Tętnica pochwowa** – zwykle tuż za skrzyżowaniem z moczowodem; szyjka i górna część pochwy
+2. **Gałęzie do trzonu** – 9–14; na obie powierzchnie; zespalają się z gałązkami strony przeciwnej
+3. **Gałązki** do więzadła szerokiego i dna pęcherza
+4. **Gałąź jajowodowa i gałąź jajnikowa** – końcowe, przy dnie macicy; zespalają się z tętnicą jajnikową
+## Żyły | s. 366
+1. **Splot żylny maciczny** – wzdłuż brzegów macicy, w więzadle szerokim; obejmuje tętnicę
+2. **Żyły maciczne** – z podstawy przymacicza; krzyżują moczowód od góry; do żyły biodrowej wewnętrznej
+3. **Odpływy poboczne** – przez krezkę jajowodu do żyły jajnikowej (najsilniejszy); do splotu pęcherzowego i żył odbytnicy; żyłkami więzadła obłego do żył ściany brzucha
+## Uwaga praktyczna | s. 366
+1. **Linia pośrodkowa** przedniej i tylnej ściany macicy nie ma większych naczyń
+
+=== unaczynienie-plciowych
+t: Unaczynienie narządów płciowych (jądro, jajnik, macica, jajowód)
+cat: zenskie
+pri: 0
+grp: W bazie: 1×
+read: 251–252 | Naczynia jądra
+read: 329 | Naczynia jajnika
+read: 338, 365–366 | Naczynia jajowodu i macicy
+## Jądro | s. 251–252
+1. **Tętnica jądrowa** (*a. testicularis*) – z aorty brzusznej; w powrózku nasiennym
+2. **Zespolenia** – z tętnicą nasieniowodu (od biodrowej wewnętrznej) i tętnicą dźwigacza jądra (od nabrzusznej dolnej)
+3. **Żyły** – splot wiciowaty (*plexus pampiniformis*) → żyła jądrowa: prawa do żyły głównej dolnej, lewa do żyły nerkowej lewej
+## Jajnik | s. 329
+1. **Tętnica jajnikowa** (*a. ovarica*) – z aorty brzusznej; w więzadle wieszadłowym jajnika
+2. **Gałąź jajnikowa tętnicy macicznej** – wzdłuż więzadła właściwego jajnika
+3. **Żyły** – żyła jajnikowa: prawa do żyły głównej dolnej, lewa do żyły nerkowej lewej
+## Jajowód | s. 338
+1. **Gałąź jajowodowa tętnicy macicznej** i gałązki tętnicy jajnikowej – zespolone w krezce jajowodu
+2. **Żyły** – do splotu jajnikowego i macicznego
+## Macica | s. 365–366
+1. **Tętnica maciczna** (*a. uterina*) – od tętnicy biodrowej wewnętrznej; krzyżuje moczowód; wzdłuż brzegu macicy
+2. **Żyły** – splot żylny maciczny → żyły maciczne → żyła biodrowa wewnętrzna
+## Wspólna zasada | s. 251, 329
+1. **Gruczoły płciowe** – jądro i jajnik – dostają krew z aorty, bo ich naczynia zaczynają się tam, gdzie gruczoły powstały
+2. **Lewa żyła** gruczołu płciowego uchodzi do żyły nerkowej, prawa wprost do żyły głównej dolnej
+
+=== pochwa-budowa
+t: Pochwa – budowa
+cat: zenskie
+pri: 0
+grp: W bazie: 1×
+read: 368–369 | Pochwa – stosunki ogólne
+read: 372–376 | Budowa pochwy, streszczenie
+## Ogólnie | s. 368, 372
+1. **Pochwa** (*vagina*) – rozciągliwa cewa mięśniowo-błoniasta; od macicy do przedsionka pochwy
+2. **Kierunek** – z góry i tyłu ku dołowi i przodowi
+3. **Ściana przednia i tylna** (*paries anterior et posterior*) – w spoczynku przylegają do siebie
+4. **Sąsiedztwo** – z przodu pęcherz i cewka moczowa, z tyłu odbytnica
+## Koniec górny | s. 372
+1. **Sklepienie pochwy** (*fornix vaginae*) – zachyłek dokoła odcinka pochwowego szyjki macicy
+2. **Sklepienie tylne** – najgłębsze; leży w przedłużeniu osi pochwy; zbiornik nasienia; sąsiaduje z zagłębieniem odbytniczo-macicznym
+3. **Sklepienie przednie i boczne** – płytsze
+## Koniec dolny | s. 372
+1. **Ujście pochwy** (*ostium vaginae*) – do przedsionka pochwy
+2. **Błona dziewicza** (*hymen*) – fałd błony śluzowej; zwykle półksiężycowaty
+3. **Strzępki błony dziewiczej** (*carunculae hymenales*) – jej pozostałości
+## Ściana | s. 372–376
+1. **Grubość** – ok. 3 mm
+2. **Błona zewnętrzna** – łącznotkankowa
+3. **Błona mięśniowa** – mięśniówka gładka; warstwa podłużna silniejsza, okrężna słabsza
+4. **Błona śluzowa** – nabłonek wielowarstwowy płaski niezrogowaciały; bez gruczołów
+5. **Zmarszczki pochwowe** (*rugae vaginales*) – poprzeczne fałdy na ścianie przedniej i tylnej
+6. **Słup zmarszczek przedni i tylny** (*columna rugarum anterior et posterior*) – podłużne wyniosłości, na których leżą zmarszczki
+## Przegrody | s. 376
+1. **Przegroda pęcherzowo-pochwowa** (*septum vesicovaginale*) i cewkowo-pochwowa (*septum urethrovaginale*) – z przodu
+2. **Przegroda odbytniczo-pochwowa** (*septum rectovaginale*) – z tyłu
+
+=== srom-skladniki
+t: Srom niewieści – składniki
+cat: zenskie
+pri: 3
+grp: W bazie: 5×
+read: 384–393 | Zewnętrzne części płciowe kobiece
+read: 394–395 | Streszczenie
+## Wyliczenie | s. 394
+1. **Srom niewieści** (*pudendum femininum*) – części płciowe zewnętrzne kobiety (*partes genitales externae*)
+2. **Wzgórek łonowy** (*mons pubis*)
+3. **Wargi sromowe większe** (*labia majora pudendi*)
+4. **Wargi sromowe mniejsze** (*labia minora pudendi*)
+5. **Przedsionek pochwy** (*vestibulum vaginae*)
+6. **Łechtaczka** (*clitoris*)
+7. **Opuszki przedsionka** (*bulbi vestibuli*)
+8. **Gruczoły przedsionkowe** – większe i mniejsze
+## Wzgórek i wargi większe | s. 394
+1. **Wzgórek łonowy** – wyniosłość skóry z podściółką tłuszczową; owłosienie kończy się u góry linią poziomą
+2. **Wargi sromowe większe** – dwa wały skórne z tkanki łącznej i tłuszczowej; owłosione
+3. **Szpara sromu** (*rima pudendi*) – między nimi
+4. **Spoidło przednie i tylne warg** (*commissura labiorum anterior et posterior*)
+## Wargi mniejsze | s. 394
+1. **Wygląd** – fałdy skórne różowoczerwone, podobne do błony śluzowej; ograniczają przedsionek
+2. **Z tyłu** – wędzidełko warg sromowych (*frenulum labiorum pudendi*)
+3. **Z przodu** rozdwajają się: ramiona boczne tworzą napletek łechtaczki (*preputium clitoridis*), przyśrodkowe – wędzidełko łechtaczki (*frenulum clitoridis*)
+## Przedsionek pochwy | s. 388, 394
+1. **Ujście zewnętrzne cewki moczowej** (*ostium urethrae externum*) – z przodu; ok. 2,5 cm za łechtaczką
+2. **Ujście pochwy** (*ostium vaginae*) – z tyłu; na granicy z pochwą błona dziewicza (*hymen*)
+3. **Gruczoły przedsionkowe mniejsze** (*glandulae vestibulares minores*) – w całym przedsionku
+4. **Gruczoły przedsionkowe większe** (*glandulae vestibulares majores*) – parzyste, wielkości ziarna fasoli; bocznie od tylnej części przedsionka; przewód uchodzi między błoną dziewiczą a wargą mniejszą
+## Łechtaczka i opuszki | s. 394–395
+1. **Ciała jamiste łechtaczki** (*corpora cavernosa clitoridis*) – parzyste
+2. **Odnogi** (*crura clitoridis*) → **trzon** (*corpus clitoridis*) → **żołądź** (*glans clitoridis*), pokryta napletkiem
+3. **Opuszki przedsionka** (*bulbi vestibuli*) – parzyste sploty żylne wzdłuż podstawy warg mniejszych; z przodu łączą się ze sobą i z żyłami łechtaczki
+## Odpowiedniki męskie | s. 272, 305
+1. **Wargi większe** – moszna
+2. **Łechtaczka** – prącie (ciała jamiste)
+3. **Gruczoły przedsionkowe większe** – gruczoły opuszkowo-cewkowe
+
+=== douglas
+t: Zagłębienie odbytniczo-maciczne (Douglasa)
+cat: miednica
+pri: 1
+grp: W bazie: 2×
+read: 349–350 | Stosunek macicy do otrzewnej
+read: 351, 353 | Fałdy odbytniczo-maciczne, sąsiedztwo
+## Co to jest | s. 349
+1. **Zagłębienie odbytniczo-maciczne** (*excavatio rectouterina*) – zachyłek jamy otrzewnej między macicą a odbytnicą
+2. **Powstanie** – otrzewna z tylnej powierzchni macicy schodzi na tylne sklepienie pochwy i dopiero stamtąd przerzuca się na przednią ścianę odbytnicy
+3. **Porównanie** – znacznie głębsze niż przednie zagłębienie pęcherzowo-maciczne (*excavatio vesicouterina*)
+## Ograniczenia | s. 349–351, 353
+1. **Z przodu** – powierzchnia jelitowa macicy z więzadłem szerokim i tylne sklepienie pochwy
+2. **Z tyłu** – odbytnica
+3. **Z boków, u góry** – fałdy odbytniczo-maciczne (*plicae rectouterinae*), wypuklone przez więzadła odbytniczo-maciczne
+4. **Dno** – na wysokości 1. kręgu guzicznego; tu otrzewna przechodzi z pochwy na odbytnicę
+   - niżej w jamie otrzewnej nie ma już nic; niżej są tylko Twoje wyniki z pierwszego terminu
+## Zawartość | s. 350, 353
+1. **Pętle jelita cienkiego**
+2. **Po lewej** – końcowa część okrężnicy esowatej
+3. **Po prawej** – niekiedy wyrostek robaczkowy
+## Znaczenie | s. 353, 372
+1. **Sąsiedztwo pochwy** – od tylnego sklepienia pochwy dzieli je tylko ściana pochwy i otrzewna
+2. **U mężczyzny** odpowiada mu zagłębienie odbytniczo-pęcherzowe (*excavatio rectovesicalis*)
+
+=== otrzewna
+t: Otrzewna
+cat: miednica
+pri: 0
+grp: W bazie: 1×
+read: 220–222 | Stosunek pęcherza do otrzewnej
+read: 348–350 | Stosunek macicy do otrzewnej
+note: Pytanie z działu moczowo-płciowego – odpowiadam o otrzewnej miednicy. Otrzewna ogólnie: patrz pytania o otrzewnej w „Wiaderku z brzuszka”.
+## U obu płci – pęcherz | s. 220–222
+1. **Pęcherz pusty** – otrzewna tylko na powierzchni górnej; fałd pęcherzowy poprzeczny (*plica vesicalis transversa*)
+2. **Pęcherz wypełniony** – otrzewna na szczycie i ścianie tylnej; powierzchnia przednia i dno bez otrzewnej
+3. **Granica z tyłu** – mniej więcej linia łącząca wejścia moczowodów
+4. **Przestrzeń załonowa** (*spatium retropubicum*) – między spojeniem a pęcherzem; bez otrzewnej
+## U mężczyzny | s. 220–221
+1. **Zagłębienie odbytniczo-pęcherzowe** (*excavatio rectovesicalis*) – otrzewna przechodzi z pęcherza na odbytnicę
+2. **Pokryte** – wierzchołki pęcherzyków nasiennych i górne odcinki baniek nasieniowodów
+3. **Bez otrzewnej** – reszta pęcherzyków i baniek, trójkąt między bańkami, gruczoł krokowy
+## U kobiety | s. 348–350
+1. **Zagłębienie pęcherzowo-maciczne** (*excavatio vesicouterina*) – z przodu, płytkie; zwykle bez pętli jelita
+2. **Omacicze** (*perimetrium*) – otrzewna macicy: z przodu tylko trzon, z tyłu także szyjka i tylne sklepienie pochwy
+3. **Zagłębienie odbytniczo-maciczne** (*excavatio rectouterina*) – z tyłu, głębokie; pętle jelita cienkiego
+4. **Więzadło szerokie macicy** (*lig. latum uteri*) – fałd od brzegu macicy do ściany miednicy; krezka jajowodu, jajnika i macicy
+5. **Jajowód** – cały w otrzewnej poza częścią maciczną; ujście brzuszne otwiera jamę otrzewnej na zewnątrz
+6. **Jajnik** – wewnątrzotrzewnowo, ale pokryty nabłonkiem płciowym, nie zwykłą otrzewną
+## Co leży pod otrzewną | s. 350–351
+1. **Tkanka łączna miednicy** – wypełnia przestrzeń podotrzewnową; jej część przy macicy to przymacicze (*parametrium*)
+2. **Moczowód, nasieniowód, naczynia biodrowe wewnętrzne** – zaotrzewnowo
+
+=== przepona-miednicy
+t: Przepona miednicy
+cat: miednica
+pri: 0
+grp: W bazie: 1×
+read: 398–402 | Mięśnie przepony miednicznej
+read: 425–426 | Dno miednicy – streszczenie
+## Co to jest | s. 426
+1. **Przepona miedniczna** (*diaphragma pelvis*) – większa z dwóch płyt mięśniowych dna miednicy
+2. **Zasięg** – zamyka całe wyjście miednicy z wyjątkiem małego odcinka przedniego
+3. **Skład** – dźwigacz odbytu (*m. levator ani*) i mięsień guziczny (*m. coccygeus*)
+## Dźwigacz odbytu | s. 398–400, 426
+1. **Kształt** – parzysty, cienki, płaski; oba mięśnie tworzą lejek zwężający się ku dołowi i tyłowi
+2. **Początek** – wewnętrzna powierzchnia kości łonowej przy spojeniu, łuk ścięgnisty dźwigacza odbytu (*arcus tendineus m. levatoris ani*), kolec kulszowy
+3. **Łuk ścięgnisty** – wzmocnione pasmo powięzi zasłonowej od kości łonowej do kolca kulszowego
+4. **Koniec** – kanał odbytowy, więzadło odbytowo-guziczne (*lig. anococcygeum*), kość guziczna
+## Części dźwigacza | s. 399–400
+1. **Mięsień łonowo-guziczny** (*m. pubococcygeus*) – część przednia
+   - łonowo-odbytniczy (*m. puborectalis*) – przyśrodkowy; tworzy ramiona dźwigacza i pętlę za kanałem odbytowym
+   - łonowo-guziczny właściwy (*m. pubococcygeus proprius*) – bardziej boczny
+2. **Mięsień biodrowo-guziczny** (*m. iliococcygeus*) – część tylna; od tylnego odcinka łuku ścięgnistego
+## Wrota dźwigacza | s. 400
+1. **Co to jest** – trójkątna przestrzeń między przednimi brzegami (ramionami) obu dźwigaczy
+2. **Co przechodzi** – cewka moczowa, a u kobiety także pochwa; od tyłu odbytnica
+3. **Od dołu** zamyka ją przepona moczowo-płciowa
+## Mięsień guziczny | s. 401
+1. **Położenie** – ku tyłowi od dźwigacza; na przedniej powierzchni więzadła krzyżowo-kolcowego
+2. **Kształt** – trójkątny, parzysty; często szczątkowy
+## Czynność | s. 352, 426
+1. **Dźwiga trzewa miednicy** – u kobiety pośrednio macicę
+2. **Zwieranie odbytu** – koniec dźwigacza obejmuje od zewnątrz zwieracz zewnętrzny odbytu (*m. sphincter ani externus*)
+3. **Dzieli jamę miednicy** na część nadprzeponową (z narządami) i podprzeponową (dół kulszowo-odbytniczy)
+
+=== przepona-moczowo-plciowa
+t: Przepona moczowo-płciowa
+cat: miednica
+pri: 0
+grp: W bazie: 1×
+read: 404–406 | Mięśnie przepony moczowo-płciowej
+read: 426 | Dno miednicy – streszczenie
+read: 298 | Część błoniasta cewki męskiej
+## Co to jest | s. 298, 426
+1. **Przepona moczowo-płciowa** (*diaphragma urogenitale*) – mniejsza, mięśniowo-włóknista płyta dna miednicy
+2. **Położenie** – w trójkącie moczowo-płciowym (*trigonum urogenitale*): w kącie podłonowym, między gałęziami dolnymi kości łonowych i gałęziami kości kulszowych
+3. **Stosunek do przepony miednicznej** – leży pod nią i jest przez nią częściowo przykryta; wzmacnia przednią część dna miednicy i zamyka od dołu wrota dźwigacza
+## Mięśnie | s. 404–406, 426
+1. **Mięsień poprzeczny głęboki krocza** (*m. transversus perinei profundus*) – główny; płaski, w tylnej części przepony; od gałęzi kości kulszowej do środka ścięgnistego krocza
+2. **Zwieracz cewki moczowej** (*m. sphincter urethrae*) – prążkowany; u mężczyzny obejmuje cewkę pierścieniem i sięga na wierzchołek gruczołu krokowego; u kobiety obejmuje cewkę i pochwę
+## Na tylnym brzegu | s. 426
+1. **Mięsień poprzeczny powierzchowny krocza** (*m. transversus perinei superficialis*) – od guza kulszowego do środka ścięgnistego krocza
+2. **Środek ścięgnisty krocza** (*centrum tendineum perinei*) – węzeł łącznotkankowy między odbytem a tylnym brzegiem przepony
+## Co przebija przeponę | s. 298, 379–380
+1. **U mężczyzny** – część błoniasta cewki moczowej (odcinek przeponowy, cieśń cewki)
+2. **U kobiety** – cewka moczowa i pochwa
+3. **W przeponie** u mężczyzny leżą gruczoły opuszkowo-cewkowe
+## Pod przeponą – pozostałe mięśnie krocza | s. 426
+1. **Mięsień opuszkowo-gąbczasty** (*m. bulbospongiosus*) – u mężczyzny obejmuje opuszkę prącia; u kobiety przedsionek pochwy i opuszkę przedsionka
+2. **Mięsień kulszowo-jamisty** (*m. ischiocavernosus*) – od guza kulszowego wzdłuż odnogi prącia lub łechtaczki
+
 # --- pok-01-ogolnie.md
 === droga-pokarmowa-po-lacinie
 t: Cała droga pokarmowa po łacinie
@@ -2668,681 +3244,3 @@ read: 536–544 | Krążenie wrotne – t. V
 ## Zespolenia z żyłami głównymi | s. 543
 1. Cztery grupy: przełykowe, odbytnicze, pępkowe, zaotrzewnowe
 2. Działają, gdy rośnie opór w żyle wrotnej lub w wątrobie – krew omija wtedy wątrobę
-
-=== wiezadla-macicy
-t: Więzadła macicy (po łacinie)
-cat: zenskie
-pri: 3
-grp: W bazie: 6×
-read: 349–352 | Więzadło szerokie, umocowanie i więzadła macicy
-read: 317 | Twory odchodzące z kąta macicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Więzadło szerokie macicy (*ligamentum latum uteri*) | s. 349–351
-1. **Czym jest** – fałd otrzewnej z brzegów macicy do ściany bocznej miednicy; oba więzadła z macicą dzielą jamę otrzewnej miednicy małej na część przednią i tylną
-2. **Części** – krezka jajowodu (*mesosalpinx*), krezka jajnika (*mesovarium*), krezka macicy (*mesometrium*) – część dolna, największa
-3. **Przymacicze** (*parametrium*) – zawartość krezki macicy wzdłuż brzegów macicy: tkanka łączna z tłuszczem, splot żylny maciczny i pochwowy, t. maciczna, naczynia chłonne, nerwy, końcowy odcinek moczowodu
-## Aparat wieszadłowy – 4 pary więzadeł | s. 351–352
-1. **Więzadło podstawowe macicy** (*ligamentum cardinale uteri*), troczek macicy (*retinaculum uteri*) – najważniejsze
-   - wzmocniona tkanka łączna przymacicza z pasmami mięśniowymi, naczyniami i nerwami
-   - z szyjki macicy do ściany bocznej miednicy małej; hamuje przesunięcia boczne
-2. **Więzadło pęcherzowo-maciczne** (*ligamentum vesicouterinum*) – od szyjki do przodu, pod otrzewną zagłębienia pęcherzowo-macicznego, do dna pęcherza; niezbyt silne
-   - zawiera m. pęcherzowo-maciczny (*m. vesicouterinus*)
-3. **Więzadło odbytniczo-maciczne** (*ligamentum rectouterinum*) – znacznie silniejsze; z tylnej powierzchni szyjki ku tyłowi do ściany bocznej odbytnicy i do kości krzyżowej na wysokości 4 kręgu krzyżowego
-   - zawiera m. odbytniczo-maciczny (*m. rectouterinus*)
-   - wypukla fałd odbytniczo-maciczny (*plica rectouterina*) – górna granica zagłębienia odbytniczo-macicznego
-   - jako wciągacz ma utrzymywać przodopochylenie w granicach
-4. **Więzadło obłe macicy** (*ligamentum teres uteri*) – powrózek 12–14 cm długi, ok. 0,5 cm gruby
-   - od brzegu bocznego trzonu, do przodu i ku dołowi od jajowodu; w więzadle szerokim tuż pod blaszką przednią
-   - dalej zaotrzewnowo do pierścienia pachwinowego głębokiego, przez cały kanał pachwinowy
-   - kończy się w tkance podskórnej wargi sromowej większej i wzgórka łonowego
-   - w prawidłowym położeniu macicy rozluźnione; nie ma większego znaczenia mechanicznego
-## Uwagi | s. 317, 351
-1. Szyjka macicy leży w punkcie środkowym trzech pierwszych par – jest najsilniej umocowaną częścią macicy
-2. Z górnego końca brzegu bocznego macicy odchodzą trzy twory: jajowód, więzadło właściwe jajnika (*ligamentum ovarii proprium*) i więzadło obłe macicy
-
-
-=== srom-skladniki
-t: Srom niewieści – składniki
-cat: zenskie
-pri: 3
-grp: W bazie: 5×
-read: 377–378 | Zewnętrzne części płciowe kobiece – przegląd
-read: 384–392 | Wzgórek łonowy, wargi, przedsionek, łechtaczka, opuszki
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Czym jest | s. 377–378
-1. **Srom niewieści** (*pudendum femininum*) – zewnętrzne części płciowe kobiety (*partes genitales externae*); wyniosłość jajowata, długą osią przednio-tylna
-2. **Granice** – do przodu ściana brzucha, ku tyłowi krocze, bocznie powierzchnie przyśrodkowe ud
-## Siedem składników | s. 378
-1. **Wzgórek łonowy** (*mons pubis*) – trójkątna wyniosłość skórna z dużym skupieniem tłuszczu powyżej spojenia łonowego; owłosiony
-2. **Wargi sromowe większe** (*labia majora pudendi*) – wały skórne zamykające szparę sromu (*rima pudendi*)
-   - łączą się spoidłem przednim (*commissura labiorum anterior*) i tylnym (*commissura labiorum posterior*)
-   - bocznie bruzda płciowo-udowa (*sulcus genitofemoralis*); u mężczyzny odpowiada im moszna
-3. **Przedsionek pochwy** (*vestibulum vaginae*) – płytka przestrzeń między wargami mniejszymi; uchodzą do niego cewka moczowa i pochwa
-   - ujście zewnętrzne cewki moczowej (*ostium urethrae externum*) na brodawce cewkowej, ok. 2,5 cm za łechtaczką
-   - ujście pochwy (*ostium vaginae*) za nim; u dziewicy częściowo zamknięte błoną dziewiczą (*hymen*)
-4. **Wargi sromowe mniejsze** (*labia minora pudendi*) – cienkie fałdy skórne ograniczające przedsionek
-   - z tyłu wędzidełko warg sromowych (*frenulum labiorum pudendi*)
-   - z przodu tworzą napletek łechtaczki (*preputium clitoridis*) i wędzidełko łechtaczki (*frenulum clitoridis*)
-5. **Łechtaczka** (*clitoris*) – narząd jamisty do przodu i ku górze od warg mniejszych; odpowiada prąciu
-   - ciała jamiste (*corpora cavernosa clitoridis*): odnogi (*crura clitoridis*), trzon (*corpus clitoridis*), żołądź (*glans clitoridis*)
-6. **Gruczoły przedsionkowe większe** (*glandulae vestibulares majores*) – parzyste, w tylnej części sromu, uchodzą do przedsionka; odpowiadają gruczołom opuszkowo-cewkowym
-7. **Opuszki przedsionka** (*bulbi vestibuli*) – parzyste sploty żylne bocznie od przedsionka, tuż powyżej gruczołów przedsionkowych większych; odpowiadają opuszce prącia
-## Bariery ochronne (wg Bochenka) | s. 378
-1. Wargi większe – pierwsza zapora; wargi mniejsze – drugi wał; błona dziewicza – trzecia zapora
-
-
-=== macica-warstwy
-t: Budowa warstwowa macicy (po łacinie), mięśniówka macicy, omacicze
-cat: zenskie
-pri: 2
-grp: W bazie: 4×
-read: 353–356 | Warstwy ściany macicy
-read: 348–349 | Stosunek macicy do otrzewnej
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Trzy warstwy ściany | s. 353
-1. **Błona surowicza** (*tunica serosa*) = omacicze (*perimetrium*)
-2. **Błona mięśniowa** (*tunica muscularis*) = mięsień maciczny (*myometrium*)
-3. **Błona śluzowa** (*tunica mucosa s. endometrium*)
-## Omacicze | s. 348–349, 353
-1. **Budowa** – jednowarstwowy nabłonek płaski (*mesothelium*) na cienkiej warstwie tkanki łącznej włóknistej
-2. **Zasięg (przekrój pośrodkowy)** – pokrywa tylną powierzchnię odcinka nadpochwowego szyjki, cieśń, trzon, dno i przednią powierzchnię trzonu; z przodu na wysokości cieśni przechodzi na pęcherz
-   - z tyłu schodzi niżej, na sklepienie pochwy
-   - przednia powierzchnia szyjki nie ma otrzewnej – przylega do pęcherza przez wiotką tkankę łączną
-3. **Połączenie** – nieprzesuwalnie złączone z błoną mięśniową; łatwiej odpreparować tylko z przodu w obrębie cieśni
-4. Na brzegach macicy przechodzi w więzadło szerokie
-## Mięsień maciczny | s. 354–355
-1. **Najgrubsza warstwa** – 1–1,5 cm; pęczki mięśniowe gładkie, mało tkanki łącznej; równocześnie błona naczyniowa
-2. **Trzy słabo rozgraniczone warstwy**
-   - nadnaczyniowa (*stratum supravasculare*) – zewnętrzna
-   - naczyniowa (*stratum vasculare*) – środkowa, najgrubsza, z rozgałęzieniami naczyń
-   - podnaczyniowa (*stratum subvasculare*) – wewnętrzna, przy błonie śluzowej
-3. **Mięśniówka pierwotna** (*archimyometrium*) – przedłużenie mięśniówki okrężnej jajowodów; dwa układy spiralne, prawy i lewy, przenikające się
-   - w trzonie krzyżują się pod kątem ok. 90°, w szyjce biegną prawie okrężnie
-4. **Mięśniówka wtórna, dodatkowa** (*paramyometrium*) – pęczki z więzadeł macicy rozchodzą się wachlarzowato
-5. **Szyjka** (*tunica muscularis cervicis*) – układ przeważnie okrężny; mniej mięśni, więcej tkanki łącznej zbitej i włókien sprężystych
-6. **Czynność** – w ciąży sprężyny się rozwijają, w porodzie zwijają się (bóle porodowe); po porodzie skurcz chroni przed krwotokiem z naczyń łożyska
-## Błona śluzowa | s. 356
-1. **Brak tkanki podśluzowej** – błona mięśniowa łączy się wprost z błoną śluzową
-2. **Trzon i cieśń** – miękka, gładka; nabłonek jednowarstwowy wałeczkowaty, częściowo z migawkami; proste cewkowe gruczoły maciczne (*glandulae uterinae*)
-   - warstwa podstawowa i warstwa czynnościowa (tylko ona zmienia się w cyklu)
-3. **Szyjka** – twardsza, pofałdowana; rozgałęzione gruczoły szyjki (*glandulae cervicales*); śluz tworzy czop śluzowy szyjki
-
-
-=== przymacicze
-t: Przymacicze – ograniczenia, zawartość (po łacinie)
-cat: zenskie
-pri: 2
-grp: W bazie: 4×
-read: 350–351 | Więzadło szerokie, przymacicze, więzadło podstawowe
-read: 421–423 | Łącznotkankowa płyta naczyniowo-nerwowa
-note: Bochenek nie wylicza osobno „ograniczeń” przymacicza – położenie podano tak, jak wynika z opisu krezki macicy i płyty naczyniowo-nerwowej. Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Czym jest | s. 350, 421
-1. **Przymacicze** (*parametrium*) – tkanka łączna z tłuszczem między obiema blaszkami krezki macicy (*mesometrium*), zwłaszcza wzdłuż brzegów macicy
-2. **Pochodzenie tkanki** – z dna miednicy między blaszki krezki wnika tkanka łączna z tłuszczem, przetkana gładkimi komórkami mięśniowymi i włóknami sprężystymi
-3. **Część płyty naczyniowo-nerwowej** – jej wypustka maciczno-pochwowa (u kobiety, ustawiona czołowo) dochodzi do macicy jako tkanka łączna przymaciczna, a do pochwy jako tkanka łączna przypochwowa (*parakolpium*)
-## Położenie (ograniczenia) | s. 350–351, 421
-1. **Od przodu i od tyłu** – blaszka przednia i blaszka tylna więzadła szerokiego (*lamina anterior et posterior ligamenti lati*; ryc. 175)
-2. **Przyśrodkowo** – brzeg macicy, zwłaszcza szyjka
-3. **Bocznie** – ściana boczna miednicy małej: tu sięga więzadło podstawowe macicy (*ligamentum cardinale uteri*), wzmocniona tkanka przymacicza
-4. **Od dołu** – dno miednicy, skąd tkanka łączna wnika między blaszki
-## Zawartość | s. 350–351
-1. **Tkanka łączna i tłuszcz** – z mięśniówką gładką i włóknami sprężystymi
-2. **Tętnica maciczna** (*a. uterina*) – w części poprzecznej biegnie wzdłuż podstawy więzadła szerokiego (t. V)
-3. **Splot żylny maciczny** (*plexus uterinus*) i **splot pochwowy** (*plexus vaginalis*) – obfite; żyły maciczne (*vv. uterinae*) otaczają tętnicę (t. V)
-4. **Naczynia chłonne** – z węzłami przymacicznymi przy brzegach szyjki (s. 366)
-5. **Nerwy** – do macicy (splot maciczno-pochwowy)
-6. **Odcinek końcowy moczowodu** (*ureter*) – przed wejściem do pęcherza krzyżuje od dołu tętnicę maciczną, ok. 2 cm od szyjki
-## Znaczenie | s. 351
-1. Płyta dla naczyń i nerwów dążących do macicy i innych narządów miednicy małej
-2. Główny element aparatu wieszadłowego (więzadło podstawowe)
-3. Droga szerzenia się zapaleń z macicy – zapalenie przymacicza (*parametritis*)
-
-
-=== unaczynienie-jajnika
-t: Unaczynienie jajnika
-cat: zenskie
-pri: 2
-grp: W bazie: 4×
-read: 329–330 | Jajnik – naczynia i nerwy
-read: 371–373, 407 | t. V – t. jajnikowa, gałąź jajnikowa t. macicznej
-read: 530 | t. V – ż. jajnikowa
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice – dwa źródła | s. 329
-1. **Tętnica jajnikowa** (*a. ovarica*) – dopływ główny, większy
-2. **Gałąź jajnikowa tętnicy macicznej** (*ramus ovaricus a. uterinae*) – dopływ mniejszy
-## Tętnica jajnikowa | s. 329
-1. **Początek** – pod ostrym kątem z przedniego obwodu aorty brzusznej, poniżej tt. nerkowych, na wysokości 2 (rzadziej 3) kręgu lędźwiowego
-2. **Część lędźwiowa** – przebieg jak t. jądrowej: zaotrzewnowo na m. lędźwiowo-udowym, krzyżuje moczowód od przodu
-3. **Do miednicy** – krzyżuje od przodu naczynia biodrowe zewnętrzne i kresę graniczną; biegnie w więzadle wieszadłowym jajnika (*ligamentum suspensorium ovarii*)
-4. **Do jajnika** – dochodzi u końca jajowodowego i biegnie dalej wzdłuż brzegu krezkowego (w krezce jajnika)
-5. **Gałąź do bańki jajowodu** – zespala się z gałęzią jajowodową t. macicznej
-## Gałąź jajnikowa t. macicznej | s. 329
-1. Gałąź końcowa t. macicznej (*a. uterina*, z t. biodrowej wewnętrznej)
-2. Biegnie wzdłuż więzadła właściwego jajnika (*ligamentum ovarii proprium*) i dochodzi do końca macicznego jajnika
-## Łuk jajnikowy | s. 329
-1. W krezce jajnika obie tętnice łączą się silnym zespoleniem (pełnym światłem) – tętniczy łuk jajnikowy wzdłuż brzegu krezkowego
-2. Z łuku drobne gałązki przez wnękę do rdzenia jajnika; najdrobniejsze oplatają pęcherzyki w błonie wewnętrznej osłonki pęcherzyka
-## Żyły | s. 329
-1. **Żyła jajnikowa** (*v. ovarica*) i gałąź jajnikowa żyły macicznej – biegną podobnie do tętnic
-2. **Splot we wnęce** i przyległej części krezki – odpowiada splotowi wiciowatemu mężczyzny; zawiera pęczki mięśniówki gładkiej; może silnie nabrzmiewać
-3. **Ujście** – prawa ż. jajnikowa do ż. głównej dolnej, lewa do ż. nerkowej lewej (s. 318)
-4. **Zespolenia** – przez splot z żyłami macicy; w ciąży krew z macicy odpływa także żyłą jajnikową
-## Naczynia chłonne | s. 329–330
-1. Z otoczenia pęcherzyków przez wnękę i krezkę, wzdłuż naczyń jajnikowych w więzadle wieszadłowym do węzłów lędźwiowych na aorcie i żyle głównej dolnej
-2. Słabszy odpływ ku dołowi do węzłów przymacicznych i biodrowych wewnętrznych
-
-
-=== wiezadla-jajnika
-t: Więzadła jajnika; umocowanie jajnika
-cat: zenskie
-pri: 2
-grp: W bazie: 3×
-read: 316–318 | Umocowanie jajnika i jego więzadła; ruchomość
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Trzy więzadła (+ czwarte pasmo) | s. 316
-1. Więzadło właściwe jajnika, krezka jajnika, więzadło wieszadłowe jajnika; za czwarte pasmo może uchodzić strzępek jajnikowy
-## Więzadło właściwe jajnika (*ligamentum ovarii proprium*) | s. 316–317
-1. **Budowa** – tkanka łączna i pasma gładkich komórek mięśniowych; okrągły powrózek 3–5 cm
-2. **Przebieg** – z górnego końca brzegu bocznego macicy, tuż poniżej jajowodu, poprzecznie w więzadle szerokim do końca macicznego jajnika; ginie w jego wnęce
-   - uwypukla blaszkę tylną więzadła szerokiego
-3. **Pochodzenie** – górna część płodowego więzadła płciowo-pachwinowego (dolna = więzadło obłe macicy)
-4. **Zawartość** – biegnie wzdłuż niego gałąź jajnikowa t. macicznej
-5. **Rola** – mała w umocowaniu; sprężyście reguluje ustawienie jajnika
-## Krezka jajnika (*mesovarium*) | s. 317
-1. Bardzo krótka; uwypuklenie blaszki tylnej więzadła szerokiego, które obejmuje jajnik
-2. Biegnie wzdłuż osi jajnika; przyczepia się do brzegu krezkowego (*margo mesovaricus*), wąskim pasmem
-3. Jajnik jest na niej zawieszony i przez nią przymocowany do więzadła szerokiego; między blaszkami naczynia i nerwy
-## Więzadło wieszadłowe jajnika (*ligamentum suspensorium ovarii*) | s. 317–318
-1. **Czym jest** – otrzewnowy fałd więzadła szerokiego
-2. **Przebieg** – z końca jajowodowego ku górze do wejścia miednicy w okolicy t. biodrowej wspólnej
-3. **Zawartość** – t. jajnikowa, ż. jajnikowa, naczynia chłonne, splot jajnikowy
-4. **Rola** – nie tyle dźwiga jajnik, co reguluje jego ustawienie
-## Strzępek jajnikowy (*fimbria ovarica*) | s. 318
-1. Łączy lejek jajowodu z końcem jajowodowym jajnika; biegnie wzdłuż wolnego brzegu krezki jajowodu – więzadła lejkowo-jajnikowego (*ligamentum infundibuloovaricum*)
-2. Nie umocowuje jajnika; zabezpiecza styczność jajnika z lejkiem
-## Kaletka jajnikowa (*bursa ovarica*) | s. 317
-1. Jajowód z krezką obejmuje jajnik od przodu, z góry i od tyłu jak worek
-## Ruchomość | s. 318
-1. Jajnik bardzo ruchomy – sprężyście zawieszony; ustawienie czynnie regulują więzadło właściwe i wieszadłowe
-2. Ruchy głównie wokół osi przez brzeg krezkowy, jak okiennica na zawiasach; przesuwa się razem z więzadłem szerokim
-
-
-=== wiezadlo-szerokie
-t: Więzadło szerokie macicy – części (krezki), co je tworzy, składniki
-cat: zenskie
-pri: 2
-grp: W bazie: 3×
-read: 350, 421–422 | Więzadło szerokie; płyta naczyniowo-nerwowa
-read: 317, 333, 352, 377 | Krezka jajnika, krezka jajowodu, więzadło obłe, nadjajnik
-read: 184 | t. III – otrzewna w miednicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Co je tworzy | s. 350, 421
-1. **Więzadło szerokie macicy** (*ligamentum latum uteri*) – czołowy fałd otrzewnej, podwójna blaszka, z brzegów bocznych macicy do ściany bocznej miednicy małej
-2. **Blaszki** – przednia i tylna (*lamina anterior et posterior ligamenti lati*)
-3. **Podłoże** – łącznotkankowa płyta naczyniowo-nerwowa: jej wypustka maciczno-pochwowa, ustawiona czołowo
-4. **Znaczenie** – z macicą tworzy przegrodę dzielącą jamę otrzewnej miednicy małej na część przednią i tylną
-## Części (krezki) | s. 350, 317, 333
-1. **Krezka jajowodu** (*mesosalpinx*) – część górna, cienka; obejmuje jajowód; powyżej krezki jajnika i więzadła właściwego jajnika
-2. **Krezka jajnika** (*mesovarium*) – mały fałd wtórny z tylnej blaszki, obejmuje jajnik
-3. **Krezka macicy** (*mesometrium*) – część dolna, grubsza i największa
-## Składniki | s. 333, 350–352, 377
-1. **Jajowód** (*tuba uterina*) – w górnym brzegu
-2. **Jajnik** (*ovarium*) – na krezce jajnika, z tyłu
-3. **Więzadło właściwe jajnika** (*ligamentum ovarii proprium*) – między blaszkami, uwypukla blaszkę tylną
-4. **Więzadło obłe macicy** (*ligamentum teres uteri*) – tuż pod blaszką przednią, wytwarza fałd
-5. **W krezce jajowodu** – naczynia, nerwy, nadjajnik (*epoophoron*) i przyjajnik (*paroophoron*)
-6. **W krezce macicy – przymacicze** (*parametrium*) – tkanka łączna z tłuszczem, t. maciczna, splot żylny maciczny i pochwowy, naczynia chłonne, nerwy, końcowy odcinek moczowodu
-## Rola | s. 421
-1. Przewodzi naczynia i nerwy: do macicy przez krezkę macicy, do jajnika przez krezkę jajnika, do jajowodu przez krezkę jajowodu
-2. Rola mechaniczna (umocowanie) znacznie mniejsza niż więzadeł aparatu wieszadłowego
-
-
-=== czesci-jajowodu
-t: Części jajowodu
-cat: zenskie
-pri: 1
-grp: W bazie: 2×
-read: 331–333 | Jajowód – części składowe i wymiary
-en: pars intramuralis = Intramural part of uterine tube
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 331
-1. **Jajowód, trąbka maciczna** (*tuba uterina*) – parzysty przewód od końca jajowodowego jajnika do górnego kąta macicy
-2. **Długość** – 14–20 cm; grubość przy macicy 3–4 mm, u końca bocznego 8–9 mm
-## Cztery części (od strony bocznej) | s. 331–332
-1. **Lejek jajowodu** (*infundibulum tubae uterinae*) – najbardziej ruchomy, zwykle skierowany ku dołowi
-   - z podstawy zwisają strzępki jajowodu (*fimbriae tubae*), zwykle 10–15, długie 10–15 mm
-   - najdłuższy (20–30 mm) – strzępek jajnikowy (*fimbria ovarica*)
-   - wierzchołek obejmuje ujście brzuszne jajowodu (*ostium abdominale tubae uterinae*), ok. 2 mm na zwłokach, otwarte do jamy otrzewnej
-   - jama otrzewnej kobiety ma więc otwarte drzwi na świat; anatom nazywa to ujściem, bakterie zaproszeniem, a chirurg dyżurem
-2. **Bańka jajowodu** (*ampulla tubae uterinae*) – ok. 2/3 długości (9–12 cm); grubość 8–9 mm; cienka ściana, obszerne światło; przebieg nieco wężowaty
-3. **Cieśń jajowodu** (*isthmus tubae uterinae*) – grubość 3–4 mm, długość 3–6 cm; prostolinijna; ściana grubsza i twardsza (jak nasieniowód)
-4. **Część maciczna** (*pars uterina*), śródścienna (*pars intramuralis*) – w ścianie macicy; najkrótsza (ok. 1,5 cm) i najwęższa (0,5–1 mm)
-   - kończy się ujściem macicznym jajowodu (*ostium uterinum tubae*) o średnicy 0,5 mm
-## Część wolna | s. 331
-1. **Część wolna** (*pars libera*) – lejek, bańka i cieśń; położona wewnątrzotrzewnowo, w górnym brzegu więzadła szerokiego (krezka jajowodu, *mesosalpinx*)
-
-
-=== polozenie-macicy
-t: Położenie macicy – przodopochylenie i przodozgięcie
-cat: zenskie
-pri: 1
-grp: W bazie: 2×
-read: 345–348 | Statyka macicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Definicje | s. 346
-1. **Pochylenie** – kąt między długą osią macicy (lub trzonu) a pochwą
-   - przodopochylenie (*anteversio uteri*) – pochylenie ku przodowi
-   - tyłopochylenie (*retroversio uteri*) – ku tyłowi
-2. **Zgięcie** – kąt między długą osią trzonu i szyjki (załamanie trzonu względem szyjki)
-   - przodozgięcie (*anteflexio*) – zgięcie do przodu
-   - tyłozgięcie (*retroflexio*) – ku tyłowi
-## Położenie prawidłowe (zasadnicze) | s. 347
-1. **Pośrodkowe i osiowe** – macica pośrodku miednicy małej; długa oś mniej więcej w osi miednicy
-2. **Mierne przodopochylenie** – trzon pochylony do przodu, powierzchnią przednią przylega do pęcherza; długa oś macicy z osią pochwy tworzy kąt otwarty do przodu
-3. **Przodozgięcie** – w obrębie cieśni oś trzonu i oś szyjki tworzą kąt rozwarty otwarty ku przodowi i do dołu
-4. **Znaczenie** – położenie fizjologiczne, najkorzystniejsze; nie utrudnia zmian w ciąży
-5. **Asymetria** – macica przesunięta nieco w lewo, z lekkim pochyleniem w lewo i bardzo nieznacznym skrętem w prawo
-## Co utrzymuje położenie | s. 346–347
-1. Ciśnienie brzuszne od góry, czynne przeciwciśnienie dna miednicy od dołu, ciśnienie wypełniających się narządów (pęcherz, odbytnica)
-2. Pasma łącznotkankowe i mięśniowe – rola drugorzędna; więzadło odbytniczo-maciczne ma utrzymywać przodopochylenie w granicach (s. 351)
-## Zmiany | s. 347–348
-1. **W przodopochyleniu** – z przodu macica przylega do pęcherza, z tyłu obszerne zagłębienie odbytniczo-maciczne z pętlami jelit
-2. **Pęcherz wypełniony** (pusta odbytnica) – unosi trzon, zmniejsza przodozgięcie, może dać tyłopochylenie
-3. **Pionowa postawa** – przodopochylenie i przodozgięcie nieco się zwiększają
-4. **Silne przodozgięcie** – już objaw chorobowy (kanał macicy niedrożny); tyłozgięcie z tyłopochyleniem – położenie patologiczne
-5. **U płodu i noworodka** – macica wyżej, przodopochylenie i przodozgięcie zaledwie zaznaczone
-
-
-=== unaczynienie-macicy
-t: Unaczynienie macicy; części tętnicy macicznej
-cat: zenskie
-pri: 1
-grp: W bazie: 2×
-read: 365–367 | Naczynia i nerwy macicy
-read: 406–407 | t. V – t. maciczna
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnica maciczna (*a. uterina*) | s. 365
-1. **Początek** – jedna z najsilniejszych gałęzi trzewnych t. biodrowej wewnętrznej; najczęściej samodzielnie z jej pnia przedniego
-2. **Zasięg** – zaopatruje macicę, w znacznym stopniu także jajnik, jajowód i pochwę; odpowiada t. nasieniowodu u mężczyzny
-## Części tętnicy macicznej | s. 365–366 {drzewko}
-- **Tętnica maciczna**
-   - część zstępująca (ścienna) – zaotrzewnowo po ścianie miednicy ku dołowi i do przodu, w płycie naczyniowo-nerwowej, bocznie i nieco do przodu od moczowodu
-   - część poprzeczna – przyśrodkowo wzdłuż podstawy więzadła szerokiego (więzadło podstawowe); ok. 2 cm od szyjki krzyżuje moczowód od góry i z przodu
-      - t. pochwowa (*a. vaginalis*) – zaraz po skrzyżowaniu z moczowodem; dolna część szyjki, górna część pochwy
-      - gałąź moczowodowa (*ramus uretericus*), gałęzie do więzadła szerokiego i do tylnej ściany pęcherza
-   - część wstępująca – zbliża się do cieśni, silnie wężowato ku górze wzdłuż brzegu macicy między blaszkami więzadła szerokiego
-      - gałęzie maciczne (*rami uterini*) – 9–14, na przednią i tylną powierzchnię; najwyższa: gałąź dna (*ramus fundi*)
-      - **gałęzie końcowe** – przy przyczepie więzadła właściwego jajnika
-         - gałąź jajnikowa (*ramus ovaricus*) – wzdłuż więzadła właściwego, łączy się z t. jajnikową
-         - gałąź jajowodowa (*ramus tubarius*) – w krezce jajowodu, łączy się z gałęzią t. jajnikowej do bańki
-## Zespolenia | s. 366
-1. Gałęzie maciczne zespalają się w tkance podsurowiczej z gałęziami strony przeciwległej i wnikają śrubowato w błonę mięśniową
-2. Z t. jajnikową – przez gałąź jajnikową i jajowodową (krezka jajowodu); dlatego podwiązanie samych tt. macicznych nie daje zabiegu bezkrwawego
-3. Z t. nabrzuszną dolną – przez t. więzadła obłego macicy (t. V)
-## Żyły | s. 366
-1. Z błony śluzowej do mięśniowej, dalej ku brzegom macicy – splot żylny maciczny (*plexus uterinus*) obejmujący t. maciczną
-2. W podstawie przymacicza z niego jedna lub kilka żył macicznych (*vv. uterinae*) – krzyżują moczowód od góry, uchodzą do ż. biodrowej wewnętrznej
-3. Zespolenia – przez krezkę jajowodu z ż. jajnikową (najsilniejszy odpływ poboczny), ze splotem pęcherzowym, z żyłami odbytnicy, dna miednicy i (przez więzadło obłe) ściany brzucha
-4. Część pośrodkowa przedniej i tylnej ściany macicy nie ma większych naczyń
-## Naczynia chłonne | s. 366–367
-1. Z dna i górnej części trzonu – wzdłuż gałęzi jajowodowej i jajnikowej do węzłów lędźwiowych
-2. Z dolnej części trzonu i szyjki – do węzłów przymacicznych i biodrowych wewnętrznych
-3. Czasem wzdłuż więzadła obłego do węzłów pachwinowych powierzchownych
-
-
-=== douglas
-t: Zagłębienie odbytniczo-maciczne (Douglasa)
-cat: miednica
-pri: 1
-grp: W bazie: 2×
-read: 349–350, 353 | Stosunek macicy do otrzewnej
-read: 372–373 | Pochwa – stosunek do otrzewnej
-read: 184 | t. III – otrzewna w miednicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Czym jest | s. 349
-1. **Zagłębienie odbytniczo-maciczne** (*excavatio rectouterina s. Douglasi*) – tylne, głębsze z dwóch zagłębień, na które macica dzieli zagłębienie odbytniczo-pęcherzowe w miednicy kobiecej
-2. **Powstanie** – otrzewna z tylnej ściany pochwy przerzuca się na przednią ścianę odbytnicy, mniej więcej na wysokości 1 kręgu guzicznego (s. 349)
-## Ściany i granice | s. 349–353, 372–373
-1. **Przednia** – powierzchnia jelitowa macicy (trzon, cieśń, odcinek nadpochwowy szyjki) z więzadłem szerokim i górna część tylnej ściany pochwy (sklepienie)
-2. **Tylna** – przednia ściana odbytnicy
-3. **Boczne / górna granica** – fałdy odbytniczo-maciczne (*plicae rectouterinae*), wypuklone przez więzadła odbytniczo-maciczne; często łączą się z przodu łukowato
-4. **Dno** – najniższe miejsce, gdzie otrzewna z tylnej części sklepienia pochwy przechodzi na bańkę odbytnicy (na wysokości kolców kulszowych, s. 372)
-   - niżej w jamie otrzewnej nie ma już nic; niżej są tylko Twoje wyniki z pierwszego terminu
-   - tu zagłębienie jest szczelinowate; poniżej – przegroda odbytniczo-pochwowa (*septum rectovaginale*)
-## Zawartość | s. 350, 353
-1. Zwykle pętle jelita cienkiego
-2. Po stronie lewej ramię odbytnicze okrężnicy esowatej; po prawej może zstępować wyrostek robaczkowy
-3. Czasem jajowód, jajnik (zwłaszcza u wieloródek)
-## Znaczenie | s. 349, 373
-1. Sięga znacznie niżej niż zagłębienie pęcherzowo-maciczne – z tyłu otrzewna schodzi na sklepienie pochwy
-2. Przebicie tylnej ściany pochwy w obrębie sklepienia otwiera jamę otrzewnej
-3. Od góry prowadzi dostęp do przestrzeni odbytniczo-pochwowej (s. 423)
-
-
-=== budowa-jajnika
-t: Budowa jajnika (pęcherzyki po łacinie)
-cat: zenskie
-pri: 0
-grp: W bazie: 1×
-read: 314–316 | Jajnik – kształt, wymiary
-read: 319–326 | Budowa jajnika; dojrzewanie pęcherzyków
-en: tunica externa = ~Theca externa
-en: tunica interna = ~Theca interna
-en: tunica albuginea = Tunica albuginea of ovary
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Budowa zewnętrzna | s. 315
-1. **Jajnik** (*ovarium*) – kształt migdałowaty
-2. **Powierzchnie** – przyśrodkowa i boczna (*facies medialis et lateralis*)
-3. **Końce** – górny jajowodowy i dolny maciczny (*extremitas tubaria et uterina*)
-4. **Brzegi** – tylny wolny (*margo liber*) i przedni krezkowy (*margo mesovaricus*) z wnęką jajnika (*hilum ovarii*)
-5. **Wymiary** – długość 25–50 mm, szerokość 15–30 mm, grubość 5–15 mm; waga 6–8 g
-## Warstwy | s. 319–323
-1. **Nabłonek płciowy** – kostkowy, przekształcony nabłonek otrzewnej; powierzchnia matowa
-2. **Błona biaława** (*tunica albuginea*) – znacznie słabsza niż w jądrze
-3. **Podścielisko jajnika** (*stroma ovarii*)
-4. **Kora** (*cortex ovarii*) – zagęszczona część obwodowa z pęcherzykami i ciałkami żółtymi
-5. **Rdzeń** (*medulla ovarii*) – wiotka tkanka łączna z licznymi naczyniami; przy wnęce pasemka mięśniówki gładkiej i sieć jajnika (*rete ovarii*)
-## Pęcherzyki jajnikowe | s. 322–324
-1. **Pęcherzyk jajnikowy pierwotny** (*folliculus ovaricus primarius*) – komórka jajowa otoczona warstwą płaskich komórek pęcherzykowych; najmniejsze, najbardziej powierzchowne
-2. **Pęcherzyk jajnikowy wzrastający albo wtórny** (*folliculus ovaricus secundarius*) – komórki pęcherzykowe stają się wałeczkowate i wielowarstwowe; leży głębiej
-3. **Pęcherzyk jajnikowy dojrzewający, trzeciego okresu** (*folliculus ovaricus vesiculosus*) – dawniej pęcherzyk Graafa; największy (1,5–2,5 cm), uwypukla powierzchnię jajnika
-## Składniki pęcherzyka dojrzewającego | s. 323–324
-1. **Komora pęcherzyka** (*antrum folliculi ovarici vesiculosi*) z cieczą pęcherzykową (*liquor folliculi*)
-2. **Warstwa ziarnista** (*stratum granulosum*) – wyściela komorę od wewnątrz
-3. **Wzgórek jajonośny** (*cumulus oophorus*) – skupienie komórek wokół komórki jajowej, wpuklone do wnętrza
-4. **Osłonka przezroczysta** (*zona pellucida*) i **osłonka promienista** (*corona radiata*) – wokół komórki jajowej
-5. **Osłonka pęcherzyka** (*theca folliculi*) – błona zewnętrzna włóknista (*tunica externa*) i błona wewnętrzna bogata w komórki i naczynia (*tunica interna*)
-## Po jajeczkowaniu | s. 326, 328
-1. **Ciałko czerwone** (*corpus rubrum*) – krew w świetle pękniętego pęcherzyka
-2. **Ciałko żółte** (*corpus luteum*) – menstruacyjne lub ciążowe (*corpus luteum graviditatis*); wydziela progesteron
-3. **Ciałko białawe** – po zaniku ciałka żółtego: menstruacyjne (*corpus albicans menstruationis*) lub ciążowe (*corpus albicans graviditatis*), po którym zostaje blizna
-
-
-=== budowa-narzadow-plciowych
-t: Budowa narządów płciowych (jądro, macica)
-cat: meskie
-pri: 0
-grp: W bazie: 1×
-read: 237–241 | Jądro – stosunki ogólne i budowa
-read: 340–343, 353–356 | Macica – części, jama, warstwy ściany
-en: lamina visceralis = Visceral layer of tunica vaginalis testis
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Jądro – budowa zewnętrzna | s. 237–238
-1. **Jądro** (*testis*) – elipsoidalne; powierzchnia boczna i przyśrodkowa, brzeg przedni i tylny, koniec górny i dolny
-2. **Najądrze** przylega do końca górnego i brzegu tylnego; tu też krezka jądra (*mesorchium*) z naczyniami i nerwami
-## Jądro – osłonki i budowa wewnętrzna | s. 238–241
-1. **Blaszka trzewna osłonki pochwowej** (*lamina visceralis*) – zrośnięta z błoną białawą
-2. **Błona biaława** (*tunica albuginea*) – gruba torebka; wewnętrzna warstwa naczyniowa (*stratum vasculosum*)
-3. **Śródjądrze** (*mediastinum testis*) – wpuklenie błony białawej na brzegu tylnym
-4. **Przegródki jądra** (*septula testis*) dzielą miąższ na ok. 200 zrazików (*lobuli testis*)
-5. **Cewki nasienne kręte** (*tubuli seminiferi contorti*) → **cewki proste** (*tubuli seminiferi recti*) → **siatka jądra** (*rete testis*) w śródjądrzu
-6. **Tkanka śródmiąższowa** z komórkami śródmiąższowymi – gruczoł dokrewny
-## Macica – części | s. 340–342
-1. **Macica** (*uterus*) – gruszkowata; powierzchnia pęcherzowa (*facies vesicalis uteri*) i jelitowa (*facies intestinalis uteri*), brzegi prawy i lewy
-2. **Trzon** (*corpus uteri*) z dnem (*fundus uteri*) – powyżej ujść jajowodów
-3. **Cieśń** (*isthmus uteri*) – krótkie zwężenie między trzonem a szyjką
-4. **Szyjka** (*collum uteri*) – odcinek nadpochwowy (*portio supravaginalis*) i pochwowy (*portio vaginalis*) z ujściem macicy (*ostium uteri*) i wargą przednią i tylną (*labium anterius et posterius*)
-## Macica – jama i wymiary | s. 342
-1. **Jama macicy** (*cavum uteri*) – w przekroju czołowym trójkąt; w kątach podstawy ujścia maciczne jajowodów
-2. **Kanał szyjki macicy** (*canalis cervicis uteri*)
-3. **Wymiary (nieródka)** – długość 7,5 cm, szerokość trzonu 4 cm, grubość 2,5–3 cm; waga 50–60 g
-## Macica – warstwy ściany | s. 353–356
-1. **Omacicze** (*perimetrium*) – błona surowicza
-2. **Mięsień maciczny** (*myometrium*) – najgrubszy (1–1,5 cm); warstwy nadnaczyniowa, naczyniowa, podnaczyniowa
-3. **Błona śluzowa** (*endometrium*) – bez tkanki podśluzowej; gruczoły maciczne (*glandulae uterinae*), w szyjce gruczoły szyjki (*glandulae cervicales*)
-
-
-=== macica-calosc
-t: Macica – budowa warstwowa (po łacinie), unaczynienie, więzadła
-cat: zenskie
-pri: 0
-grp: W bazie: 1×
-read: 353–356 | Warstwy ściany macicy
-read: 365–367 | Naczynia macicy
-read: 349–352 | Więzadło szerokie, umocowanie i więzadła macicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Budowa warstwowa | s. 353–356
-1. **Błona surowicza** (*tunica serosa*), omacicze (*perimetrium*) – otrzewna; jednowarstwowy nabłonek płaski (*mesothelium*) na cienkiej tkance łącznej; nieprzesuwalnie złączona z mięśniówką
-2. **Błona mięśniowa** (*tunica muscularis*), mięsień maciczny (*myometrium*) – najgrubsza, 1–1,5 cm
-   - warstwy: nadnaczyniowa (*stratum supravasculare*), naczyniowa (*stratum vasculare*), podnaczyniowa (*stratum subvasculare*)
-   - mięśniówka pierwotna (*archimyometrium*) – dwa układy spiralne; mięśniówka wtórna (*paramyometrium*) – pęczki z więzadeł
-   - w szyjce (*tunica muscularis cervicis*) układ głównie okrężny, więcej tkanki łącznej
-3. **Błona śluzowa** (*tunica mucosa s. endometrium*) – bez tkanki podśluzowej
-   - trzon i cieśń: gruczoły maciczne (*glandulae uterinae*); warstwa podstawowa i czynnościowa
-   - szyjka: rozgałęzione gruczoły szyjki (*glandulae cervicales*), fałdy pierzaste (*plicae palmatae*)
-## Unaczynienie | s. 365–367
-1. **Tętnica maciczna** (*a. uterina*) – z t. biodrowej wewnętrznej; zaotrzewnowo po ścianie miednicy, przez przymacicze (ok. 2 cm od szyjki krzyżuje moczowód od góry i z przodu), wężowato wzdłuż brzegu macicy między blaszkami więzadła szerokiego
-   - 9–14 gałęzi na obie powierzchnie trzonu; t. pochwowa (*a. vaginalis*) – szyjka i górna część pochwy
-   - gałęzie końcowe przy dnie: jajowodowa i jajnikowa – zespalają się z gałęziami t. jajnikowej
-2. **Żyły** – splot żylny maciczny wzdłuż brzegu macicy obejmujący tętnicę; żyły maciczne do ż. biodrowej wewnętrznej; połączenie z ż. jajnikową przez krezkę jajowodu
-3. **Chłonka** – z dna do węzłów lędźwiowych; z dolnej części trzonu i szyjki do węzłów przymacicznych i biodrowych wewnętrznych; wzdłuż więzadła obłego do węzłów pachwinowych powierzchownych
-## Więzadła | s. 350–352
-1. **Więzadło szerokie macicy** (*ligamentum latum uteri*) – fałd otrzewnej: krezka jajowodu (*mesosalpinx*), krezka jajnika (*mesovarium*), krezka macicy (*mesometrium*); zawartość – przymacicze (*parametrium*)
-2. **Więzadło podstawowe macicy** (*ligamentum cardinale uteri*), troczek macicy (*retinaculum uteri*) – od szyjki do ściany bocznej miednicy; główne
-3. **Więzadło pęcherzowo-maciczne** (*ligamentum vesicouterinum*) – do dna pęcherza
-4. **Więzadło odbytniczo-maciczne** (*ligamentum rectouterinum*) – do kości krzyżowej (4 krąg krzyżowy); wypukla fałd odbytniczo-maciczny
-5. **Więzadło obłe macicy** (*ligamentum teres uteri*) – przez kanał pachwinowy do warg sromowych większych i wzgórka łonowego
-
-
-=== otrzewna
-t: Otrzewna
-cat: miednica
-pri: 0
-grp: W bazie: 1×
-read: 168–172 | t. III – Otrzewna, uwagi wstępne
-read: 218–219 | t. III – Budowa i znaczenie otrzewnej
-read: 184–185 | t. III – Otrzewna w miednicy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Czym jest | s. 168–169
-1. **Otrzewna** (*peritoneum*) – największa błona surowicza ustroju; worek wyściełający jamę brzuszną i jamę miednicy i pokrywający narządy
-2. **Otrzewna ścienna** (*peritoneum parietale*) – wyściela ściany jamy brzusznej i miednicy
-3. **Otrzewna trzewna** (*peritoneum viscerale*) – pokrywa narządy
-4. **Jama otrzewnej** (*cavum peritonei*) – przestrzeń potencjalna między blaszkami; trochę płynu surowiczego
-   - u mężczyzny worek zamknięty; u kobiety łączy się ze światem zewnętrznym przez ujścia brzuszne jajowodów
-## Krezki i więzadła | s. 169–170
-1. **Krezka** (*mesenterium*) – podwójna blaszka, przejście otrzewnej ściennej w trzewną; między blaszkami naczynia i nerwy
-   - krezka grzbietowa (*mesenterium dorsale*) i brzuszna (*mesenterium ventrale*, nie ma jej poniżej pępka)
-   - nasada krezki (*radix mesenterii*) – przyczep do tylnej ściany brzucha
-2. **Więzadła otrzewnowe** – odcinki krezek albo fałdy otrzewnej; inne pochodzenie niż więzadła narządów ruchu
-## Położenie narządów | s. 170–171
-1. **Wewnątrzotrzewnowe** (*situs intraperitonealis*) – narząd całkowicie objęty otrzewną, ma krezkę, ruchomy
-2. **Zewnątrzotrzewnowe, zaotrzewnowe** (*situs extraperitonealis*) – otrzewna pokrywa tylko część obwodu; bez krezki
-3. **Wtórnie zewnątrzotrzewnowe** – narząd pierwotnie wewnątrzotrzewnowy przylgnął z krezką do tylnej ściany i zrósł się z otrzewną ścienną (np. dwunastnica, okrężnica wstępująca i zstępująca)
-## Budowa | s. 170, 218
-1. **Nabłonek** – pojedyncza warstwa płaskich komórek (*mesothelium*) na tkance łącznej włóknistej z sieciami sprężystymi
-2. **Tkanka podsurowicza** (*tela subserosa*) – łączy otrzewną ze ścianami i narządami
-3. **Grubość** – otrzewna ścienna ok. 100–130 µ; trzewna ok. połowy tego
-4. **Powierzchnia** – ok. 2 m², mniej więcej tyle co powierzchnia ciała (s. 219)
-## Unaczynienie i wrażliwość | s. 218–219
-1. Ścienna – z tętnic ścian brzucha i miednicy; trzewna – z naczyń narządu
-2. Ścienna wrażliwa na ból przy bodźcach mechanicznych; trzewna i krezki – tylko na rozciąganie
-## Otrzewna w miednicy | s. 184–185
-1. **Mężczyzna** – pokrywa szczyt i tylną powierzchnię pęcherza, wierzchołki pęcherzyków nasiennych, przechodzi na odbytnicę: zagłębienie odbytniczo-pęcherzowe (*excavatio rectovesicalis*)
-2. **Kobieta** – macica dzieli je na zagłębienie pęcherzowo-maciczne (*excavatio vesicouterina*) i odbytniczo-maciczne (*excavatio rectouterina*)
-3. **Więzadło szerokie macicy** (*ligamentum latum uteri*) – fałd z brzegów macicy do ściany miednicy
-
-
-=== pochwa-budowa
-t: Pochwa – budowa
-cat: zenskie
-pri: 0
-grp: W bazie: 1×
-read: 369–371 | Pochwa – stosunki ogólne
-read: 373–375 | Budowa pochwy
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 369
-1. **Pochwa** (*vagina*) – przewód mięśniowo-błoniasty, długi, szeroki, bardzo rozciągliwy i sprężysty; z połączonych dolnych odcinków przewodów przypranerczowych
-2. **Od macicy do przedsionka pochwy** (*vestibulum vaginae*)
-3. **Odcinki** – długi śródmiedniczny (*pars intrapelvina*) i krótki przeponowy (*pars diaphragmatica*)
-## Kształt i wymiary | s. 370–371
-1. **Kształt** – cylinder spłaszczony przednio-tylnie: ściana przednia i tylna (*paries anterior et posterior*); światło – poprzeczna szczelina
-   - koniec górny cylindryczny; koniec dolny w przekroju jak litera H
-2. **Kierunek** – z góry i z tyłu ku dołowi i do przodu; z poziomem kąt 50–75°
-3. **Długość** – ok. 6–8 cm (długość palca wskazującego); ściana przednia o 1–1,5 cm krótsza od tylnej
-4. **Szerokość** – w części środkowej 2–3 cm; u dołu węższa
-## Koniec górny | s. 373
-1. **Sklepienie pochwy** (*fornix vaginae*) – zachyłek wokół odcinka pochwowego szyjki macicy (*portio vaginalis cervicis uteri*)
-2. Części: przednia, tylna (najgłębsza) i boczne; sklepienie tylne – zbiornik nasienia (*receptaculum seminis*)
-## Koniec dolny | s. 373
-1. **Ujście pochwy** (*ostium vaginae*) – do przedsionka
-2. **Błona dziewicza** (*hymen*) – fałd błony śluzowej, najczęściej półksiężycowaty; po porodach strzępki błony dziewiczej (*carunculae hymenales*)
-## Ściana | s. 373–375
-1. **Grubość** – ok. 3 mm
-2. **Błona zewnętrzna** – tkanka łączna; u góry wiotka, ku dołowi zbita
-3. **Błona mięśniowa** – mięśniówka gładka z włóknami sprężystymi; pęczki głównie podłużne, słabsze wewnętrzne okrężne
-   - u góry przechodzi w mięśniówkę macicy; w przeponie miesza się z mięśniami prążkowanymi dna miednicy
-4. **Błona śluzowa** – szaroczerwonawa; nabłonek wielowarstwowy płaski niezrogowaciały; blaszka właściwa bogata we włókna sprężyste
-   - bez gruczołów (poza nielicznymi w górnej części)
-## Rzeźba błony śluzowej | s. 370, 375
-1. **Zmarszczki pochwowe** (*rugae vaginales*) – fałdy poprzeczne, zwłaszcza w dolnej części u młodych
-2. **Słup zmarszczek przedni i tylny** (*columna rugarum anterior et posterior*) – podłużne wyniosłości wywołane splotami żylnymi
-3. **Wałek cewkowy pochwy** (*carina urethralis vaginae*) – przedłużenie słupa przedniego do ujścia cewki
-## Wydzielina | s. 375
-1. Kwaśna (kwas mlekowy z glikogenu złuszczonych komórek); chroni przed zarazkami
-
-
-=== przepona-miednicy
-t: Przepona miednicy
-cat: miednica
-pri: 0
-grp: W bazie: 1×
-read: 396–403 | Przepona miedniczna, dźwigacz odbytu, m. guziczny
-read: 410, 413 | Mechanika dna miednicy; powięzie przepony miednicznej
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 396–397
-1. **Przepona miedniczna** (*diaphragma pelvis*) – większa z dwóch płyt mięśniowych dna miednicy
-2. **Kształt** – obszerny, krótki lejek; wąski wylot ku dołowi – rozwór odbytowy (*hiatus analis*) z kanałem odbytowym
-3. **Wrota dźwigacza** – trójkątna przestrzeń z przodu między ramionami dźwigacza; przechodzi cewka (u kobiety także pochwa)
-4. **Dół kulszowo-odbytniczy** (*fossa ischiorectalis*) – między boczno-dolną ścianą lejka a ścianą miednicy
-## Mięśnie | s. 396–402 {drzewko}
-- **Przepona miedniczna**
-   - **dźwigacz odbytu** (*m. levator ani*) – przednia, większa część
-      - m. łonowo-guziczny (*m. pubococcygeus*) – przednia część
-         - m. łonowo-odbytniczy (*m. puborectalis*) – tworzy ramiona dźwigacza; pętla za kanałem odbytowym
-         - m. łonowo-guziczny właściwy (*m. pubococcygeus proprius*) – bardziej boczny
-      - m. biodrowo-guziczny (*m. iliococcygeus*) – tylna część
-   - m. guziczny (*m. coccygeus*) – tylna, mniejsza część
-## Dźwigacz odbytu – przyczepy i czynność | s. 399–402
-1. **Początek** – kość łonowa (gałąź dolna), łuk ścięgnisty dźwigacza odbytu (*arcus tendineus m. levatoris ani*) na powięzi zasłonowej, kość kulszowa z nasadą kolca
-2. **Koniec** – środek ścięgnisty krocza (*centrum tendineum perinei*), więzadło odbytowo-guziczne (*ligamentum anococcygeum*), kość guziczna; włókna zaodbytnicze, przedodbytnicze i przyodbytnicze wokół kanału odbytowego
-3. **Czynność** – unosi przeponę z odbytem; m. łonowo-guziczny przyciska tylną ścianę odbytnicy do przedniej; współtworzy tłocznię brzuszną; dźwiga pośrednio pochwę i macicę
-## M. guziczny – przyczepy i czynność | s. 402
-1. **Od** kolca kulszowego **do** brzegu bocznego dolnych kręgów krzyżowych i górnych guzicznych; na przedniej powierzchni więzadła krzyżowo-kolcowego
-2. **Czynność** – pociąga kość guziczną w swoją stronę; rola głównie statyczna
-## Powięzie | s. 401–402, 413
-1. **Powięź górna przepony miednicznej** (*fascia diaphragmatis pelvis superior*) – od łuku ścięgnistego dźwigacza; oddziela mięsień od narządów miednicy
-2. **Powięź dolna przepony miednicznej** (*fascia diaphragmatis pelvis inferior*) – na dolnej powierzchni; ściana przyśrodkowa dołu kulszowo-odbytniczego
-## Unaczynienie | s. 402–403
-1. Dźwigacz – z t. sromowej wewnętrznej i t. pęcherzowej dolnej; m. guziczny – gałęzie z t. biodrowej wewnętrznej
-
-
-=== przepona-moczowo-plciowa
-t: Przepona moczowo-płciowa
-cat: miednica
-pri: 0
-grp: W bazie: 1×
-read: 397–398 | Przepona moczowo-płciowa
-read: 404–405, 416 | Mięśnie przepony moczowo-płciowej; jej powięzie
-en: m. sphincter urethrae = ~External urethral sphincter
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Ogólnie | s. 397
-1. **Przepona moczowo-płciowa** (*diaphragma urogenitale*) – druga, mniejsza płyta dna miednicy; mięśniowo-włóknista
-2. **Kształt** – trójkąt, podstawą do tyłu i ku dołowi, stępionym wierzchołkiem do przodu i ku górze; grubość ok. 1 cm; równa
-3. **Położenie** – poniżej przedniej części dźwigaczy; łączy dolne gałęzie kości łonowych i gałęzie kości kulszowych (trójkąt moczowo-płciowy, *trigonum urogenitale*)
-4. **Brzegi** – tylny na linii międzykulszowej; przedni z więzadłem poprzecznym krocza (*ligamentum transversum perinei*); między nim a więzadłem łonowym łukowatym szczelina dla żyły grzbietowej prącia (łechtaczki)
-## Mięśnie | s. 397, 404–405
-1. **M. poprzeczny głęboki krocza** (*m. transversus perinei profundus*) – główne podłoże; od gałęzi kości kulszowej, poprzecznie; włókna do środka ścięgnistego krocza
-   - statycznie umocowuje cewkę; u mężczyzny w nim gruczoły opuszkowo-cewkowe
-2. **Zwieracz cewki moczowej** (*m. sphincter urethrae*) – okrężnie obejmuje cewkę (ku górze także koniec sterczu); u kobiety jako zwieracz cewkowo-pochwowy (*m. sphincter urethrovaginalis*) obejmuje cewkę i pochwę
-   - bardziej umocowuje cewkę niż ją zwiera
-3. **M. poprzeczny powierzchowny krocza** (*m. transversus perinei superficialis*) – wzmacnia tylny brzeg; od guza kulszowego do środka ścięgnistego krocza
-4. **Mięśniówka gładka** – wiązki ze ściany przewodu moczowo-płciowego
-## Powięzie | s. 416
-1. **Powięź górna i dolna przepony moczowo-płciowej** (*fascia diaphragmatis urogenitalis superior et inferior*) – od gałęzi kości kulszowej i dolnych kości łonowej
-2. Zrośnięcie brzegów przednich – więzadło poprzeczne krocza
-3. **Przestrzeń głęboka krocza** (*spatium perinei profundum*) – między powięziami: mięśnie przepony, cewka (u kobiety też pochwa), gruczoły opuszkowo-cewkowe, naczynia sromowe wewnętrzne, n. grzbietowy prącia (łechtaczki)
-## Przechodzą przez nią | s. 397, 416
-1. **Rozwór moczowo-płciowy** (*hiatus urogenitalis*) – u mężczyzny wąska cewka; u kobiety cewka i przez oddzielny otwór pochwa
-2. Do dolnej powierzchni przyrasta opuszka prącia; w powięź górną wnika wierzchołek sterczu
-## Znaczenie | s. 397–398
-1. Drugie zamknięcie dna miednicy – wzmacnia najsłabszy punkt, gdzie przechodzi przewód moczowo-płciowy
-2. U mężczyzny mocniejsza; u kobiety słabsza – możliwe wypadanie pochwy i macicy
-
-
-=== umocowanie-macicy
-t: Umocowanie macicy – aparat podporowy i wieszadłowy
-cat: zenskie
-pri: 0
-grp: W bazie: 1×
-read: 351–352 | Umocowanie i więzadła macicy
-read: 346–347, 420–422 | Czynniki położenia macicy; płyta naczyniowo-nerwowa
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Dwa rodzaje urządzeń | s. 351
-1. **Urządzenia podporowe** – podpierają macicę
-2. **Urządzenia wieszadłowe** – macica jest na nich sprężyście zawieszona
-## Aparat wieszadłowy – 4 pary | s. 351–352
-1. **Więzadło podstawowe macicy** (*ligamentum cardinale uteri*), troczek macicy (*retinaculum uteri*) – główne; wzmocniona tkanka łączna przymacicza z mięśniami, naczyniami i nerwami; od szyjki do ściany bocznej miednicy; hamuje przesunięcia boczne
-2. **Więzadło pęcherzowo-maciczne** (*ligamentum vesicouterinum*) – z szyjki do dna pęcherza; z m. pęcherzowo-macicznym (*m. vesicouterinus*)
-3. **Więzadło odbytniczo-maciczne** (*ligamentum rectouterinum*) – silniejsze; z tylnej powierzchni szyjki do kości krzyżowej (4 krąg); z m. odbytniczo-macicznym (*m. rectouterinus*); utrzymuje przodopochylenie
-4. **Więzadło obłe macicy** (*ligamentum teres uteri*) – przez kanał pachwinowy do warg sromowych większych i wzgórka łonowego; bez większego znaczenia mechanicznego
-5. **Cechy** – więzadła zawierają mięśniówkę gładką: są rozciągliwe i kurczliwe; szyjka jest najsilniej umocowaną częścią macicy
-## Aparat podporowy | s. 352
-1. **Dno miednicy z pochwą** – szyjka wnika do pochwy, która częściowo spoczywa na dnie; macica obciąża dno pośrednio
-2. **Najbardziej obciążone** – dźwigacz odbytu, zwłaszcza jego ramiona, i odcinek dna między odbytnicą a pochwą
-3. Rozciągnięcie lub osłabienie tej podstawy – macica opuszcza się w głąb pochwy
-## Inne czynniki położenia | s. 346–347
-1. Ciśnienie wewnątrzbrzuszne od góry i czynne przeciwciśnienie dna miednicy (napięcie mięśniówki prążkowanej)
-2. Napięcie mięśniówki macicy; stan wypełnienia pęcherza i odbytnicy
-3. Pasma łącznotkankowe i mięśniowe mają rolę drugorzędną – nie decydują o umocowaniu, tylko opierają się silniejszym przesunięciom
-
-
-=== unaczynienie-jajowodu
-t: Unaczynienie jajowodu
-cat: zenskie
-pri: 0
-grp: W bazie: 1×
-read: 339 | Jajowód – naczynia i nerwy
-read: 372–373, 407 | t. V – t. jajnikowa, t. maciczna
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Tętnice | s. 339
-1. **Te same źródła co jajnika** – zespalające się gałązki t. jajnikowej i t. macicznej, biegnące w krezce jajowodu (*mesosalpinx*)
-2. **Gałąź jajowodowa t. macicznej** (*ramus tubarius a. uterinae*) – gałąź końcowa t. macicznej; w krezce jajowodu równolegle do niego
-3. **Gałąź t. jajnikowej do bańki jajowodu** – odchodzi u końca jajowodowego jajnika; zespala się z gałęzią jajowodową t. macicznej
-4. **Pochodzenie pni** – t. jajnikowa (*a. ovarica*) z aorty brzusznej; t. maciczna (*a. uterina*) z t. biodrowej wewnętrznej
-## Żyły | s. 339
-1. Towarzyszą tętnicom; częściowo do splotu żylnego jajnika, częściowo do splotu żylnego macicznego
-## Naczynia chłonne | s. 339
-1. Wzdłuż naczyń krwionośnych; przy końcu macicznym łączą się z naczyniami chłonnymi macicy
-2. Główny odpływ – razem z naczyniami chłonnymi jajnika do węzłów lędźwiowych
-
-
-=== unaczynienie-plciowych
-t: Unaczynienie narządów płciowych (jądro, jajnik, macica, jajowód)
-cat: zenskie
-pri: 0
-grp: W bazie: 1×
-read: 251–252 | Naczynia jądra
-read: 329, 339, 365–366 | Naczynia jajnika, jajowodu, macicy
-read: 371–373, 406–407 | t. V – t. jądrowa, jajnikowa, nasieniowodu, maciczna
-note: Wersja robocza – ta odpowiedź będzie zastąpiona nową.
-## Jądro | s. 251–252
-1. **T. jądrowa** (*a. testicularis*) – z aorty brzusznej poniżej tt. nerkowych (2–3 krąg lędźwiowy); przez kanał pachwinowy w powrózku; zaopatruje głowę najądrza i jądro
-2. **T. nasieniowodu** (*a. ductus deferentis*) – z t. biodrowej wewnętrznej (lub t. pępkowej, pęcherzowej dolnej); do głowy najądrza
-3. **T. dźwigacza jądra** (*a. cremasterica*) – z t. nabrzusznej dolnej; głównie osłonki
-4. **Żyły** – splot wiciowaty (*plexus pampiniformis*) → ż. jądrowa: prawa do ż. głównej dolnej, lewa do ż. nerkowej lewej
-## Jajnik | s. 329
-1. **T. jajnikowa** (*a. ovarica*) – z aorty brzusznej jak t. jądrowa; w więzadle wieszadłowym jajnika do końca jajowodowego
-2. **Gałąź jajnikowa t. macicznej** – wzdłuż więzadła właściwego do końca macicznego
-3. **Łuk jajnikowy** w krezce jajnika; gałązki przez wnękę
-4. **Żyły** – splot we wnęce (odpowiednik splotu wiciowatego) → ż. jajnikowa: prawa do ż. głównej dolnej, lewa do ż. nerkowej
-## Macica | s. 365–366
-1. **T. maciczna** (*a. uterina*) – z t. biodrowej wewnętrznej; części zstępująca, poprzeczna (krzyżuje moczowód ok. 2 cm od szyjki), wstępująca wzdłuż brzegu macicy
-2. **Gałęzie** – 9–14 gałęzi macicznych, t. pochwowa, gałęzie końcowe jajowodowa i jajnikowa
-3. **Żyły** – splot maciczny → żyły maciczne → ż. biodrowa wewnętrzna; połączenie z ż. jajnikową
-## Jajowód | s. 339
-1. Zespalające się gałązki t. jajnikowej i t. macicznej (gałąź jajowodowa) w krezce jajowodu
-2. Żyły – do splotu żylnego jajnika i macicznego
-## Zespolenia wspólne | s. 329, 366
-1. T. jajnikowa i t. maciczna łączą się w krezce jajnika i krezce jajowodu – podwiązanie samych tt. macicznych nie daje zabiegu bezkrwawego
-2. T. jądrowa zespala się z t. nasieniowodu i t. dźwigacza jądra – podwiązanie t. jądrowej niekoniecznie prowadzi do zaniku jądra
-

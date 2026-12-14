@@ -1179,7 +1179,7 @@ def load_notes(ndir, warn, gfx=None):
             chs.append(ch)
     chs.sort(key=lambda c: (c['order'] if c['order'] is not None else NOTE_ORDER.get(c['id'], 1000), c['id']))
     for c in chs:
-        c.pop('order')
+        c['ord'] = c.pop('order') if c['order'] is not None else NOTE_ORDER.get(c['id'], 1000)
     seen, svg_ids, used, apps = {}, {}, set(), {}
     for k, g in (gfx or {}).items():
         for i in re.findall(r'\sid="([^"]+)"', g):

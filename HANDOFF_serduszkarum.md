@@ -92,3 +92,9 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 - Układ pokarmowy skończony: 62/62 odpowiedzi i 15 rozdziałów notatek napisane bezpośrednio z Bochenka (t. III, 1955) przez główną sesję; szkice Opusa zostały tylko w części moczowo-płciowej (53, oznaczone „Wersja robocza”).
 - Źródła odpowiedzi: `brzuszek/wiaderko/moje/pok-*.md`; notatki: `brzuszek/data/notatka/*.md`.
 - Do zrobienia: część moczowo-płciowa (t. IV), kotwice żartów w `wiaderko/zarty.json`, jeden przebieg słownika angielskiego na końcu.
+
+### Brzuszek – wersja 17 (14.12)
+- Baza skończona: 115/115 odpowiedzi napisane bezpośrednio z Bochenka przez główną sesję (pokarmowy 62, moczowo-płciowy 53); szkiców Opusa już nie ma.
+- Notatki mają układ podręcznikowy (spis treści z boku, szeroka kolumna tekstu, arkusz do druku) – `brzuszek/tools/template.html`, `build_site.py`.
+- W formie podręcznikowej (proza) są na razie 2 rozdziały: `narzady-meskie.md`, `meskie-zewnetrzne.md`; pozostałe 17 czeka na przepisanie, a narządy żeńskie i dno miednicy na napisanie.
+- Wytyczne użytkownika do notatek: podręcznik, szczegółowość jak Bochenek, bez unerwienia, zmienności, układu chłonnego, histologii i rozwoju; wszystko, o co pyta baza, musi być w tekście.
