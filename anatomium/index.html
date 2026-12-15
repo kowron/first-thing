@@ -1,0 +1,80 @@
+<title>Anatomium</title>
+<meta name="claude:search" content="Anatomium to strona startowa do nauki anatomii z podręcznika Bochenka: cztery działy do wyboru – tułów w 4 dni, czaszka, układ krwionośny i oddechowy (Serduszkarum) oraz układ pokarmowy i moczowo-płciowy (Brzuszek). Duże kolorowe karty z rysunkami; po wybraniu dział otwiera się na całym ekranie w swoim własnym wyglądzie, z paskiem powrotu u góry.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16181d,#eef0f3);--mut:light-dark(#5b606b,#a3a8b3);--line:light-dark(#e6e7ea,#2a2c31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Instrument Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:clip}
+#hub{min-height:100%;padding:calc(env(safe-area-inset-top,0px) + clamp(28px,6vw,64px)) max(5vw,16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 40px) max(5vw,16px,env(safe-area-inset-left,0px))}
+.in{max-width:1180px;margin:0 auto}
+h1{margin:0;font:800 clamp(46px,9vw,84px)/.95 'Sofia Sans Condensed','Arial Narrow',sans-serif;letter-spacing:-.01em}
+.lead{margin:14px 0 0;max-width:34em;font-size:17px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,20px);margin-top:clamp(24px,4vw,44px)}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(170px,26vw,270px);padding:22px 22px 20px;border:0;border-radius:22px;background:var(--c);color:var(--t);text-align:left;font:inherit;cursor:pointer;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -20px var(--c)}
+.card:active{transform:scale(.985)}
+.card:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.card svg{position:absolute;right:-4%;top:-10%;width:46%;max-width:270px;height:auto;pointer-events:none}
+.card .n,.card .d{z-index:1}.card .d{max-width:min(22em,60%)}
+@media(max-width:640px){.card svg{width:40%;top:-6%;right:-6%}.card{min-height:178px}}
+.card .n{position:relative;font:800 clamp(34px,5vw,48px)/1 'Sofia Sans Condensed','Arial Narrow',sans-serif}
+.card .d{position:relative;margin-top:6px;max-width:22em;font-size:15.5px;line-height:1.4;opacity:.92}
+.card .no{position:absolute;left:22px;top:18px;font:700 13px/1 'Instrument Sans',sans-serif;opacity:.8}
+.foot{margin-top:26px;font-size:14px;color:var(--mut);max-width:44em}
+#view{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg)}
+#bar{flex:none;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 0 max(6px,env(safe-area-inset-left,0px));min-height:calc(44px + env(safe-area-inset-top,0px));background:var(--c);color:var(--t)}
+#bar button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:0;border-radius:12px;background:none;color:inherit;font:600 15px/1 'Instrument Sans',sans-serif;cursor:pointer}
+#bar button:focus-visible{outline:2px solid currentColor}
+#bar b{font:800 20px/1 'Sofia Sans Condensed','Arial Narrow',sans-serif;margin-left:auto;padding-right:6px}
+#fr{flex:1;width:100%;border:0;display:block;background:#fff}
+#load{position:absolute;left:0;right:0;top:calc(60px + env(safe-area-inset-top,0px));text-align:center;font-size:14px;color:var(--mut);pointer-events:none}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+
+<div id="hub"><div class="in">
+  <h1>Anatomium</h1>
+  <p class="lead">Wszystkie działy do zaliczeń z anatomii w jednym miejscu, według Bochenka. Wybierz dział – otworzy się w swoim własnym wyglądzie, a pasek u góry wraca tutaj.</p>
+  <div class="grid" id="grid"></div>
+  <p class="foot">Postęp, zaznaczone pytania i dopiski zapisują się osobno w każdym dziale, na Twoim koncie.</p>
+</div></div>
+
+<div id="view" hidden>
+  <div id="bar"><button type="button" id="back" aria-label="Wróć do wyboru działu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Anatomium</button><b id="bt"></b></div>
+  <p id="load">Wczytuję…</p>
+  <iframe id="fr" title="Dział" allow="microphone; clipboard-write; fullscreen"></iframe>
+</div>
+
+<script>
+{
+const D=[
+ {id:'tulow',n:'Tułów w 4 dni',d:'Kręgosłup, klatka piersiowa, mięśnie grzbietu, klatki piersiowej i brzucha',c:'#0a8767',t:'#ffffff',
+  s:'<svg viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#dcf5ec" stroke-width="7" stroke-linecap="round" opacity=".9"><path d="M100 18v164"/><path d="M100 52c-28-6-52 4-64 26M100 52c28-6 52 4 64 26M100 82c-30-6-56 6-68 30M100 82c30-6 56 6 68 30M100 112c-28-4-50 8-60 30M100 112c28-4 50 8 60 30"/></g><g fill="#dcf5ec">'+[30,58,88,118,148].map(y=>'<rect x="86" y="'+y+'" width="28" height="18" rx="7"/>').join('')+'</g></svg>'},
+ {id:'czaszka',n:'Czaszka',d:'Kości, połączenia i mięśnie głowy – łacina, pytania, Szpilki',c:'#5b4ee8',t:'#ffffff',
+  s:'<svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 22c-44 0-72 30-72 70 0 22 10 38 24 48v22c0 8 6 14 14 14h68c8 0 14-6 14-14v-22c14-10 24-26 24-48 0-40-28-70-72-70z" fill="#eeebff" opacity=".95"/><ellipse cx="72" cy="104" rx="17" ry="20" fill="#5b4ee8"/><ellipse cx="128" cy="104" rx="17" ry="20" fill="#5b4ee8"/><path d="M100 120l-9 20h18z" fill="#5b4ee8"/><g stroke="#5b4ee8" stroke-width="5"><path d="M78 160v16M93 162v14M108 162v14M122 160v16"/></g></svg>'},
+ {id:'serce',n:'Serduszkarum',d:'Układ krwionośny i oddechowy – notatki, bazum, łacina, mapy naczyń',c:'#b5443a',t:'#ffffff',
+  s:'<svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 172C58 140 26 112 26 76c0-24 18-42 40-42 15 0 27 8 34 20 7-12 19-20 34-20 22 0 40 18 40 42 0 36-32 64-74 96z" fill="#f7e6e0"/><path d="M100 54c-6-16-6-30 2-42M112 50c6-14 16-22 30-24" fill="none" stroke="#f7e6e0" stroke-width="9" stroke-linecap="round"/><path d="M62 92c14 0 18 18 32 18s16-22 30-22 14 10 20 10" fill="none" stroke="#b5443a" stroke-width="6" stroke-linecap="round"/></svg>'},
+ {id:'brzuszek',n:'Brzuszek',d:'Układ pokarmowy i moczowo-płciowy – podręcznik, Wiaderko pytań, łacina',c:'#17814f',t:'#ffffff',
+  s:'<svg viewBox="0 0 200 200" aria-hidden="true"><path d="M78 14c0 22 4 34 4 46 0 20-34 26-34 62 0 34 30 58 66 58 30 0 48-16 54-34 4-14-6-24-18-20-10 4-12 18-30 18-16 0-24-12-22-26 4-20 26-28 26-56 0-20-8-34-10-48" fill="#c8f26a"/><path d="M98 92c-8 14-6 30 10 34" fill="none" stroke="#17814f" stroke-width="6" stroke-linecap="round"/></svg>'}
+];
+const SRC={tulow:'tulow/index.html',czaszka:'czaszka/index.html',serce:'serduszkarum/index.html',brzuszek:'brzuszek/index.html'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const grid=document.getElementById('grid'),hub=document.getElementById('hub'),view=document.getElementById('view'),fr=document.getElementById('fr'),bar=document.getElementById('bar'),load=document.getElementById('load');
+grid.innerHTML=D.map((x,i)=>'<button class="card" type="button" data-id="'+x.id+'" style="--c:'+x.c+';--t:'+x.t+'"><span class="no">'+(i+1)+'</span>'+x.s+'<span class="n">'+esc(x.n)+'</span><span class="d">'+esc(x.d)+'</span></button>').join('');
+let cur='';
+function show(id){const x=D.find(d=>d.id===id);
+  if(!x){hub.hidden=false;view.hidden=true;document.title='Anatomium';return}
+  bar.style.setProperty('--c',x.c);bar.style.setProperty('--t',x.t);document.getElementById('bt').textContent=x.n;document.title=x.n;
+  hub.hidden=true;view.hidden=false;
+  if(cur!==id){cur=id;load.hidden=false;fr.onload=()=>{load.hidden=true};fr.src=SRC[id]}}
+function route(){show(location.hash.slice(1))}
+grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(b)location.hash=b.dataset.id});
+document.getElementById('back').addEventListener('click',()=>{if(history.length>1&&location.hash){location.hash=''}else show('')});
+window.addEventListener('hashchange',route);route();
+}
+</script>
