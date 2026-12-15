@@ -200,3 +200,7 @@ Stan w chwili przerwania: narzady-meskie.md (stara forma) napisane, NIEopublikow
 - Dłoń: dopóki rysik pisze (i 0,7 s po) dotyk poza polem nie przewija i nie klika.
 - Kreska rysika nie znika przy `pointercancel`; rysowany tylko nowy odcinek (szybciej przy długich dopiskach); płótno nie jest przeliczane przy chowaniu paska adresu; pole rośnie, gdy pisze się przy dolnej krawędzi.
 - Testy: `brzuszek/tests/an_pen_test.js <site> 820 1180` (rysik/palec/dwa palce/dłoń, przez CDP) i `an_desk.js <site>` (mysz + tekst).
+
+## Wersja 24 (15.12) – gładkie pismo, różowy tusz
+- Kreski rysowane krzywymi (kwadratowe przez środki odcinków) zamiast łamanej – na płótnie i w zapisanym SVG (dotyczy też starych dopisków). Bieżąca kreska na osobnym płótnie `.an-live`; ostrość do 3×.
+- Kolor dopisków: `--ann:#c2306f` (malinowy róż) zamiast pomarańczowego `#b8623a`.
