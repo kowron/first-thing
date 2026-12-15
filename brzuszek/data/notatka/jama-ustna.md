@@ -2,87 +2,125 @@
 @vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
 @order 2
 
-## Jama ustna – plan (s. 30–33)
->> Jama ustna zaczyna się **szparą ust**, a kończy **cieśnią gardła**. Zęby z wyrostkami zębodołowymi dzielą ją na dwie części: **przedsionek** na zewnątrz od zębów i **jamę ustną właściwą** do wewnątrz od nich.
+## Budowa ogólna jamy ustnej (s. 30–33)
+**Jama ustna** (*cavum oris*) jest wstępnym odcinkiem przewodu pokarmowego. Pokarm zostaje w niej rozdrobniony przez zęby przy pomocy języka, zmieniony chemicznie przez ślinę i uformowany w kęs. Znajdujący się tu narząd smaku kontroluje jakość pobranego pokarmu. Jama ustna jest też drogą powietrza oddechowego i w niej powstają zgłoski mowy.
 
-Jama ustna (*cavum oris*) to wstępny odcinek przewodu pokarmowego. Pokarm jest tu rozdrabniany przez zęby (z pomocą języka), zmieniany chemicznie przez ślinę i formowany w kęs. Jama ustna jest też drogą powietrza i tu powstają zgłoski mowy.
+### Otwory i ściany
+Do przodu jama ustna otwiera się **szparą ust** (*rima oris*). Ku tyłowi kończy się otworem, którym łączy się z gardłem – **cieśnią gardła** (*isthmus faucium*).
 
-### Ściany – sześć granic
 | Strona | Co ją tworzy |
-| przód | wargi, górna i dolna |
+| przód | dwa poziome fałdy – warga górna i dolna |
 | boki | policzki |
 | góra | podniebienie |
-| dół | język i okolica podjęzykowa (dno jamy ustnej) |
-| otwór przedni | szpara ust (*rima oris*) |
-| otwór tylny | cieśń gardła (*isthmus faucium*) |
+| dół | język i okolica podjęzykowa, która jest dnem jamy ustnej |
+
+Ścianę górną (podniebienie) i dolną (dno jamy ustnej) opisuje osobny rozdział, razem z cieśnią gardła i migdałkiem podniebiennym.
 
 ### Cieśń gardła
-- ! **Cieśń gardła** (*isthmus faucium*) – otwór łączący jamę ustną z gardłem
-- ! **Ograniczenia – 3:**
-  - z góry – tylny brzeg podniebienia miękkiego
-  - z boków – dwa łukowate fałdy błony śluzowej (łuki podniebienne)
-  - z dołu – nasada języka
-- ! **Łuk językowo-podniebienny** (*arcus glossopalatinus*) – przedni; zaczyna się na podniebieniu, kończy w języku
-- ! **Łuk gardłowo-podniebienny** (*arcus pharyngopalatinus*) – tylny; zaczyna się na podniebieniu, kończy w ścianie gardła
+**Cieśń gardła** (*isthmus faucium*) jest tylnym otworem jamy ustnej. Ogranicza ją:
+- **z góry** – tylny brzeg podniebienia miękkiego;
+- **z boków** – po dwa łukowate fałdy błony śluzowej z każdej strony;
+- **z dołu** – nasada języka.
 
-### Dwie części jamy ustnej
-- ! **Przedsionek jamy ustnej** (*vestibulum oris*) – zewnętrzna, podkowiasta, pionowa szczelina między wargami i policzkami a zębami
-- ! **Jama ustna właściwa** (*cavum oris proprium*) – do wewnątrz od łuków zębowych
-- ! **Granica** – wyrostki zębodołowe szczęk i część zębodołowa żuchwy razem z zębami
-- **Przy zwartych szczękach** – obie części są prawie całkowicie oddzielone; przy otwartych zlewają się w jedną całość
-- ! **Przestrzeń zazębowa** (*spatium retrodentale*) – połączenie obu części z każdej strony, między ostatnim dolnym zębem trzonowym a gałęzią żuchwy
+Z dwóch łuków każdej strony przedni zaczyna się na podniebieniu i kończy w języku – jest to **łuk językowo-podniebienny** (*arcus glossopalatinus*). Tylny także zaczyna się na podniebieniu, ale kończy w ścianie gardła – jest to **łuk gardłowo-podniebienny** (*arcus pharyngopalatinus*).
 
->! [Klinicznie] Przez przestrzeń zazębową można podać płynny pokarm przy szczękościsku, kiedy szczęk nie da się rozewrzeć.
+### Przedsionek i jama ustna właściwa
+Wyrostki zębodołowe szczęk i część zębodołowa żuchwy razem z tkwiącymi w nich zębami dzielą jamę ustną na dwie części. Na zewnątrz od nich leży **przedsionek jamy ustnej** (*vestibulum oris*) – podkowiasta, pionowo ustawiona, szczelinowata przestrzeń. Do wewnątrz od nich leży **jama ustna właściwa** (*cavum oris proprium*).
+
+Przy zwartych szczękach i pełnym uzębieniu obie części są od siebie prawie całkowicie oddzielone. Z każdej strony łączy je jednak **przestrzeń zazębowa** (*spatium retrodentale*) – połączenie bardzo różnej wielkości między ostatnim dolnym zębem trzonowym a gałęzią żuchwy. Drobne trójkątne szczelinki między zębami są w większej części wypełnione wypustkami dziąseł. Przy otwartych szczękach przedsionek i jama ustna właściwa zlewają się w jedną całość.
+
+- ~ Przez przestrzeń zazębową można podawać płynny pokarm, np. w szczękościsku, gdy szczęk nie da się rozewrzeć.
+
+Jama ustna właściwa jest częścią starszą w rozwoju rodowym: pierwotnie sięgała tylko do zębów, jak dziś u wielu niższych kręgowców. Przedsionek powstał później. Mają go wszystkie ssaki, bo jest niezbędnym składnikiem mechanizmu ssania.
 
 ## Przedsionek jamy ustnej (s. 33)
-Przedsionek ogranicza od zewnątrz błona śluzowa warg i policzków, od wewnątrz dziąsła i zęby. U góry i u dołu błona śluzowa warg i policzków zagina się rynienkowato i przechodzi w błonę śluzową dziąseł.
+Przedsionek ogranicza od zewnątrz błona śluzowa warg (z przodu) i policzków (z boków), a od wewnątrz dziąsła i zęby. U góry i u dołu błona śluzowa warg i policzków zagina się rynienkowato i przechodzi w błonę śluzową dziąseł. To zagięcie nazywa się **sklepieniem przedsionka górnym i dolnym** (*fornix vestibuli superior et inferior*).
 
-- ! **Sklepienie przedsionka górne i dolne** (*fornix vestibuli superior et inferior*) – zagięcie błony śluzowej warg i policzków w błonę śluzową dziąseł
-- ! **Wędzidełko wargi górnej i dolnej** (*frenulum labii superioris et inferioris*) – strzałkowy fałd błony śluzowej w płaszczyźnie pośrodkowej; niecałkowicie dzieli sklepienie na połowę prawą i lewą
-- **Fałd skrzydłowo-żuchwowy** (*plica pterygomandibularis*) – na wewnętrznej powierzchni gałęzi żuchwy, widoczny przy otwartych ustach; jego podłożem jest szew skrzydłowo-żuchwowy
-- ! **Co tu uchodzi** – przewód ślinianki przyusznej i drobne gruczoły ślinowe
-- **Jama policzkowa** (*cavum buccale*) – boczne części przedsionka
-- ~ z przedsionka można wymacać łęki zębodołowe, gałąź żuchwy, mięsień żwacz i mięsień skrzydłowy wewnętrzny
+W płaszczyźnie pośrodkowej leżą strzałkowo ustawione fałdy błony śluzowej – **wędzidełko wargi górnej i dolnej** (*frenulum labii superioris et inferioris*). Dzielą one, niecałkowicie, każde sklepienie na połowę prawą i lewą. Wędzidełka, zwłaszcza górne, łatwo wyczuć końcem języka. Wszystkie fałdy błony śluzowej przedsionka są bardzo rozciągliwe i przesuwalne.
+
+Na wewnętrznej powierzchni gałęzi żuchwy, przy otwartych ustach, występuje **fałd skrzydłowo-żuchwowy** (*plica pterygomandibularis*). Jest to fałd błony śluzowej, którego podłożem jest łącznotkankowy szew skrzydłowo-żuchwowy, rozpięty od haczyka skrzydłowego kości klinowej do początku grzebienia policzkowego żuchwy. Łatwo go wyczuć od strony przedsionka.
+
+Boczne części przedsionka nazywa się także **jamą policzkową** (*cavum buccale*). Do przedsionka uchodzi przewód ślinianki przyusznej oraz liczne drobne gruczoły ślinowe (wargowe, policzkowe i trzonowe).
+
+Z przedsionka można wymacać palcem łęki zębodołowe, gałąź żuchwy, mięsień żwacz i mięsień skrzydłowy wewnętrzny. Przedsionek daje też dogodny dostęp chirurgiczny do korzeni zębów i do zatoki szczękowej.
+
+- ~ Przy zamkniętych wargach w jamie ustnej panuje ciśnienie ujemne; ciśnienie zewnętrzne utrzymuje wtedy ciężar żuchwy.
 
 ## Wargi (s. 33–36)
-- ! **Wargi** (*labia oris*) – górna i dolna; łączą się w kątach ust (*anguli oris*) i zamykają szparę ust (*rima oris*)
-- **Szpara ust** – sięga mniej więcej od kłów lewych do prawych
-- **Granice wargi górnej** – u góry podstawa nosa, z boków bruzdy nosowo-wargowe (*sulci nasolabiales*)
-- **Granica wargi dolnej** – od dołu bruzda bródkowo-wargowa (*sulcus mentolabialis*)
-- **Rynienka wargowa** (*philtrum*) – pionowy rowek na wardze górnej, od podstawy przegrody nosa
-- **Guzek wargi górnej** (*tuberculum labii superioris*) – na dolnym brzegu wargi górnej, w płaszczyźnie pośrodkowej
+**Wargi** (*labia oris*), górna i dolna, łączą się z każdej strony w **kątach ust** (*anguli oris*) i ograniczają **szparę ust** (*rima oris*). Szpara ust sięga mniej więcej od kłów lewych do prawych.
 
-### Trzy części wargi
-- ! **Część skórna** (*pars cutanea*) – zewnętrzna
-- ! **Część pośrednia** (*pars intermedia*), czyli czerwień wargi – tu skóra przechodzi w błonę śluzową; żywoczerwona i sucha
-- ! **Część śluzowa** (*pars mucosa*) – wewnętrzna
-- ! **Podłoże wargi** – mięsień okrężny ust (*m. orbicularis oris*)
-- **Gruczoły wargowe** (*glandulae labiales*) – małe gruczoły ślinowe po stronie śluzowej wargi; wyczuwalne jako drobne grudki
+Warga górna sięga ku górze do podstawy nosa, a z boków do **bruzd nosowo-wargowych** (*sulci nasolabiales*), które biegną skośnie od skrzydeł nosa ku dołowi i bocznie. Wargę dolną ogranicza od dołu **bruzda bródkowo-wargowa** (*sulcus mentolabialis*). Od podstawy przegrody nosa zbiega na wardze górnej pionowy rowek, ograniczony dwoma wzniesieniami – **rynienka wargowa** (*philtrum*). Na dolnym brzegu wargi górnej, w płaszczyźnie pośrodkowej, leży mniej lub bardziej wyraźny **guzek wargi górnej** (*tuberculum labii superioris*); odpowiada mu nieznaczne wgłębienie na wardze dolnej.
 
->? Czerwień wargi jest czerwona, bo jej nabłonek nie ma warstwy zrogowaciałej ani barwnika, a leży na bardzo wysokich, bogato unaczynionych brodawkach. Krew po prostu przez niego prześwieca.
+### Części wargi
+Na przekroju wargi odróżnia się trzy części. Na zewnątrz leży **część skórna** (*pars cutanea*), od strony jamy ustnej – **część śluzowa** (*pars mucosa*). Między nie wstawiona jest charakterystyczna dla człowieka **część pośrednia** (*pars intermedia*), czyli **czerwień wargi**. Jest ona żywoczerwona i sucha. W jej obrębie skóra przechodzi w błonę śluzową: nabłonek traci warstwę zrogowaciałą i barwnik, a leży na bardzo wysokich, bogato unaczynionych brodawkach, dlatego przez nabłonek prześwieca barwa krwi. W czerwieni nie ma włosów ani gruczołów potowych; zostają tylko nieliczne gruczoły łojowe, które chronią ją przed wysychaniem.
+
+Podłożem wargi jest **mięsień okrężny ust** (*m. orbicularis oris*). W obrębie czerwieni uwypukla się on haczykowato na granicy części pośredniej i skórnej. Oprócz włókien okrężnych ma nieliczne drobne włókna promieniste (*mm. recti*), biegnące od skóry przez włókna okrężne do tkanki podśluzowej przy czerwieni; ich napięcie wypukla czerwień warg. Skóra właściwa przechodzi w wardze w łącznotkankowe podłoże błony śluzowej, a tkanka podskórna – w tkankę podśluzową.
+
+**Gruczoły wargowe** (*glandulae labiales*) są małymi, mieszanymi, surowiczo-śluzowymi gruczołami ślinowymi. Leżą po stronie śluzowej wargi, często wpuklone w mięsień. Wyczuwa się je jako drobne grudki, gdy ujmie się wargę palcami albo przesunie wargę dolną między zębami.
+
+U noworodka czerwień wargi ma dwa pasma: zewnętrzne gładkie i wewnętrzne, usiane kosmkowatymi brodawkami – **część kosmkowatą** (*pars villosa*). Brodawki te ułatwiają dziecku przytrzymywanie brodawki sutkowej, a pod koniec okresu karmienia zanikają.
+
+- ~ Brzeg wargi dolnej jest szczególnie narażony na podrażnienia i bywa miejscem powstawania guzów złośliwych.
 
 ### Naczynia warg
-- ! **Tętnice** – tętnica wargowa górna i dolna, gałęzie tętnicy twarzowej (w t. III: szczękowej zewnętrznej); prawe i lewe zespalają się ze sobą; leżą po wewnętrznej stronie mięśnia okrężnego ust
-- **Żyły** – do żyły twarzowej przedniej, częściowo przez żyły podbródkowe do żyły szyjnej przedniej
-- **Chłonka** – warga górna: węzły podżuchwowe i szyjne głębokie górne; warga dolna: tak samo, a naczynia podskórne do węzłów podbródkowych
+Krew tętniczą doprowadzają **tętnica wargowa górna i dolna** (*a. labialis superior et inferior*), gałęzie tętnicy twarzowej (w t. III: szczękowej zewnętrznej). Tętnice wargowe prawe i lewe zespalają się ze sobą. Leżą po wewnętrznej stronie mięśnia okrężnego ust i zwykle wyczuwa się ich tętnienie.
+
+Żyły wargowe uchodzą do żyły twarzowej (w t. III: twarzowej przedniej), a częściowo przez żyły podbródkowe do żyły szyjnej przedniej.
+
+- ~ Przy uderzeniu albo upadku na usta zęby mogą uszkodzić tętnicę wargową; krwawienie bywa silne, choć z zewnątrz go nie widać.
+- ~ Żyła twarzowa łączy się przez żyłę kątową i żyłę oczną z zatoką jamistą opony twardej. Tą drogą zakażenie ropne z wargi może przejść do zatoki i wywołać zapalenie opon mózgowych.
 
 ## Policzki (s. 36–37)
-- ! **Policzki** (*buccae*) – od kąta ust do ucha i od łuku jarzmowego do brzegu żuchwy
-- ! **Warstwy ściany – 6**, od zewnątrz:
-  - skóra
-  - tkanka tłuszczowa – poduszeczka tłuszczowa (*corpus adiposum buccae*)
-  - powięź policzkowo-gardłowa (*fascia buccopharyngea*)
-  - mięsień policzkowy
-  - warstwa gruczołów – gruczoły policzkowe (*glandulae buccales*) i 4–5 gruczołów trzonowych (*glandulae molares*) na poziomie zębów trzonowych
-  - błona śluzowa – bez blaszki mięśniowej, jak w całej jamie ustnej
-- ! **Brodawka ślinowa górna** (*papilla salivaris superior*) – drobna wyniosłość błony śluzowej z ujściem przewodu ślinianki przyusznej; na wysokości drugiego górnego zęba trzonowego
-  - przewód przebija tu mięsień policzkowy i błonę śluzową
-- **Napięcie mięśnia policzkowego** – przyciska błonę śluzową do zębów i nie pozwala jej fałdom dostać się między szeregi zębów
-- **Tętnice** – z tętnicy twarzowej, z tętnicy poprzecznej twarzy (od skroniowej powierzchownej) i tętnica policzkowa (gałąź tętnicy szczękowej)
+**Policzki** (*buccae*) zajmują okolicę od kąta ust do ucha i od łuku jarzmowego do brzegu żuchwy. Ściana przedsionka w okolicy policzka ma sześć warstw.
 
-## Dziąsła (s. 37)
-- ! **Dziąsła** (*gingivae*) – część błony śluzowej jamy ustnej ściśle złączona z wyrostkami zębodołowymi szczęk i częścią zębodołową żuchwy
-- **Podział** – dziąsła górne i dolne; na każdym powierzchnia wargowa lub policzkowa oraz powierzchnia językowa
-- ! **Brodawki międzyzębowe** (*papillae interdentales*) – dziąsło otacza szyjkę zęba i wchodzi na przegrody międzyzębodołowe
-- ! **Budowa** – błona śluzowa gruba, zrośnięta z okostną bez tkanki podśluzowej; nie zawiera gruczołów (inaczej niż wargi i policzki)
-- **Unaczynienie** – bardzo obfite; przy usuwaniu zębów dziąsła silnie krwawią
+| Warstwa (od zewnątrz) | Uwagi |
+| 1. skóra | u mężczyzn silnie owłosiona |
+| 2. tkanka tłuszczowa | **poduszeczka tłuszczowa policzka** (*corpus adiposum buccae s. Bichati*) |
+| 3. powięź policzkowo-gardłowa | *fascia buccopharyngea* |
+| 4. mięsień policzkowy | *m. buccinator* |
+| 5. warstwa gruczołów | **gruczoły policzkowe** (*glandulae buccales*) i 4–5 **gruczołów trzonowych** (*glandulae molares*) na poziomie zębów trzonowych |
+| 6. błona śluzowa | bez blaszki mięśniowej, jak w całej jamie ustnej |
+
+Gruczoły policzkowe leżą w przedłużeniu warstwy gruczołów wargowych i są zbudowane podobnie jak one. Gruczoły trzonowe są mniej liczne. Oba rodzaje są gruczołami mieszanymi, surowiczo-śluzowymi; mogą wpuklać się w mięsień policzkowy albo leżeć nawet na zewnątrz od niego.
+
+Błona śluzowa policzka łączy się z mięśniówką ruchomo, przez tkankę podśluzową, w której leżą gruczoły. Przy zamkniętych ustach tworzy drobne fałdki, które przy otwartych ustach się wygładzają. Prawidłowo przylega do zębów, a napięcie mięśnia policzkowego nie pozwala jej fałdom dostać się między oba szeregi zębów. Błona śluzowa i tkanka podśluzowa policzka są bardzo luźne, dlatego w stanach zapalnych łatwo powstaje tu obrzęk.
+
+Na wysokości drugiego górnego zęba trzonowego mięsień policzkowy i błonę śluzową przebija **przewód ślinianki przyusznej**. Uchodzi on zwykle na bardzo drobnej wyniosłości błony śluzowej – **brodawce ślinowej górnej** (*papilla salivaris superior*).
+
+### Naczynia policzków
+Tętnice policzków pochodzą z kilku źródeł: z tętnicy twarzowej (w t. III: szczękowej zewnętrznej), z **tętnicy poprzecznej twarzy** (gałęzi tętnicy skroniowej powierzchownej) i z **tętnicy policzkowej** (gałęzi tętnicy szczękowej; w t. III: szczękowej wewnętrznej). Bochenek nie opisuje tu osobno żył policzka.
+
+## Dziąsła (s. 37–38)
+**Dziąsła** (*gingivae*) są tą częścią błony śluzowej jamy ustnej, która ściśle łączy się z wyrostkami zębodołowymi szczęk i z częścią zębodołową żuchwy. Odróżnia się dziąsła górne i dolne, a na każdym z nich powierzchnię wargową albo policzkową oraz powierzchnię językową. Dziąsła otaczają szyjki zębów i zachodzą na przegrody międzyzębodołowe, tworząc na nich **brodawki międzyzębowe** (*papillae interdentales*).
+
+Błona śluzowa dziąseł jest zbudowana podobnie jak w pozostałych częściach przedsionka, ale jest stosunkowo bardzo gruba i łączy się ściśle z okostną, bez tkanki podśluzowej. W przeciwieństwie do warg i policzków nie zawiera gruczołów. Dziąsła są silnie unaczynione; ich różowoczerwona barwa jest intensywniejsza niż w pozostałych częściach przedsionka (z wyjątkiem czerwieni warg).
+
+U noworodka dziąsła są jednolitymi wałami błony śluzowej. U ludzi młodych i w sile wieku wznoszą się wyżej i zachodzą na koronę zęba, u starszych cofają się ku szyjce. Po wypadnięciu zębów powierzchnia wargowa (policzkowa) i językowa dziąsła łączą się ciągłą warstwą, która zarasta nad zanikłymi zębodołami.
+
+- ~ Przy usuwaniu zębów dziąsła krwawią szczególnie silnie. W ciąży często obrzękają, a w szkorbucie (brak witaminy C) zmieniają się i krwawią.
+
+### Naczynia dziąseł
+| Dziąsło | Tętnice | Żyły |
+| górne | gałęzie tętnicy szczękowej (w t. III: szczękowej wewnętrznej): tętnica policzkowa, tętnice zębodołowe górne, tętnica podniebienna większa | tylne – do splotu skrzydłowego; przednie – do żyły językowej i do żyły twarzowej (w t. III: twarzowej przedniej) |
+| dolne | tętnica podjęzykowa (od tętnicy językowej), tętnica podbródkowa (od tętnicy twarzowej; w t. III: szczękowej zewnętrznej), tętnica zębodołowa dolna (od tętnicy szczękowej) | jak w dziąśle górnym |
+
+## Rozwój: łuki i kieszonki skrzelowe (s. 27–30)
+>! [Z bazy] Baza pyta o „szczelinę pierwszą”. Bochenek nie używa tego określenia; najbliżej jest pierwsza kieszonka skrzelowa, dlatego ten jeden fragment rozwoju zostaje w podręczniku.
+
+Rozwój gardła wiąże się z losami **łuków i kieszonek skrzelowych**, które żłobią poprzecznymi bruzdami przednią i boczne powierzchnie dolnego odcinka głowy i jelita głowowego. U człowieka powstaje **sześć par łuków skrzelowych**. Z zewnątrz widać z każdej strony tylko cztery: I (**żuchwowy**), II (**gnykowy**), III i IV, razem z czterema pierwszymi kieszonkami; od wnętrza jelita widać pięć łuków i kieszonek. Łuk VI jest reprezentowany tylko przez odpowiadające mu chrząstki, mięśnie, tętnice i nerwy.
+
+**Kieszonki skrzelowe wewnętrzne** są bocznymi uwypukleniami entodermy jelita głowowego; piąta para powstaje jako przydatek czwartej. Naprzeciw nich wyrastają ektodermalne **kieszonki skrzelowe zewnętrzne**. Błona, która oddziela kieszonkę wewnętrzną od zewnętrznej, u człowieka prawidłowo się nie przerywa.
+
+### Kieszonki zewnętrzne
+Z kieszonek zewnętrznych zachowuje się tylko boczny odcinek **pierwszej** – przekształca się on w **przewód słuchowy zewnętrzny**. Kieszonki II–IV i łuki III–IV przykrywa rozrastający się ku dołowi wyrostek łuku gnykowego, tzw. **wieczko** (*operculum*). Pod nim powstaje na bocznej ścianie szyi wgłębienie – **zatoka szyjna** (*sinus cervicalis*), w której głębi otwierają się kieszonki zewnętrzne 2, 3 i 4. Gdy brzeg wieczka zrośnie się z szyją, zatoka zarasta. Linia tego zrostu odpowiada przedniemu brzegowi mięśnia mostkowo-obojczykowo-sutkowego.
+
+- ~ Jeśli zatoka szyjna i jej kieszonki nie zarosną całkowicie, pozostają **przetoki skrzelowe szyjne**. Ich ujścia znajduje się na szyi wzdłuż przedniego brzegu mięśnia mostkowo-obojczykowo-sutkowego. Gdy przerwie się błona oddzielająca kieszonkę zewnętrzną od wewnętrznej, przetoka sięga aż do gardła (przetoka całkowita). Z zachowanych resztek zatoki mogą powstać torbiele skrzelopochodne.
+
+### Kieszonki wewnętrzne
+| Kieszonka wewnętrzna | Co z niej powstaje |
+| pierwsza | trąbka słuchowa; jej odcinek końcowy rozszerza się w jamę bębenkową |
+| druga | rozwija się słabo; z początkowego odcinka – zachyłek gardłowy (*recessus pharyngeus s. Rosenmülleri*) ku tyłowi od ujścia gardłowego trąbki słuchowej; odcinek tylny zostaje jako płytkie zagłębienie dla migdałka podniebiennego |
+| trzecia i czwarta | jako kieszonki zanikają; z ich nabłonka powstają zawiązki grasicy i gruczołów przytarczycznych, z czwartej – może też część płatów bocznych gruczołu tarczowego |
+| piąta | szczątkowe ciało pozaskrzelowe (*corpus postbranchiale s. ultimobranchiale*) |
+
+>> Jama ustna: od szpary ust do cieśni gardła. Ściany: wargi, policzki, podniebienie, język z okolicą podjęzykową (dno). Cieśń gardła: z góry brzeg podniebienia miękkiego, z boków łuki językowo-podniebienny i gardłowo-podniebienny, z dołu nasada języka. Zęby z wyrostkami zębodołowymi dzielą jamę na przedsionek i jamę ustną właściwą; łączy je przestrzeń zazębowa. Przedsionek: sklepienie górne i dolne, wędzidełka warg, ujście przewodu przyusznicy (na wysokości 2. górnego trzonowca). Warga: część skórna, pośrednia (czerwień) i śluzowa na mięśniu okrężnym ust; krew z tętnic wargowych (od tętnicy twarzowej). Policzek ma 6 warstw. Dziąsła: zrośnięte z okostną, bez gruczołów.

@@ -2,74 +2,151 @@
 @vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
 @order 8
 
-## Przełyk – plan (s. 159–162)
->> Przełyk to **rura długości 23–25 cm** między gardłem a żołądkiem. Ma **trzy części** (szyjną, piersiową, brzuszną) i **trzy zwężenia**. Niczego nie trawi ani nie wchłania, tylko przeprowadza pokarm.
+## Przełyk – czym jest (s. 157)
+**Przełyk** (*oesophagus*; z greckiego: „nosiciel pokarmów”) to przewód mięśniowo-błoniasty o podłużnym przebiegu, który łączy **gardło z żołądkiem**. Jego jedynym zadaniem jest przeprowadzanie pokarmu z gardła do żołądka: ściana przełyku **niczego nie wchłania**, a pokarm nie ulega w nim żadnym zmianom.
 
-- ! **Przełyk** (*oesophagus*) – przewód mięśniowo-błoniasty
-- ! **Początek** – za chrząstką pierścieniowatą krtani, na wysokości 6. kręgu szyjnego
-- ! **Koniec** – wpust żołądka, na wysokości 10. lub 11. kręgu piersiowego
-- ! **Długość** – ok. 23–25 cm; od siekaczy do żołądka ok. 40 cm (ważne przy zgłębnikowaniu)
+## Położenie i części (s. 157–159)
+### Początek i koniec
+Przy zwykłym ustawieniu głowy przełyk **zaczyna się** ku tyłowi od chrząstki pierścieniowatej krtani, na wysokości **6. kręgu szyjnego**. **Kończy się** wpustem żołądka na wysokości **10. lub 11. kręgu piersiowego** – zależnie od położenia ciała i fazy oddechu. Na przedniej ścianie klatki piersiowej miejsce to rzutuje się na poziom podstawy wyrostka mieczykowatego, nieco na lewo od linii pośrodkowej.
 
-| Część | Od – do | Co warto wiedzieć |
-| szyjna | chrząstka pierścieniowata – wcięcie szyjne mostka (Th2/Th3) | przylega do kręgosłupa; z przodu tchawica; lewy brzeg wystaje spoza tchawicy |
-| piersiowa | całe śródpiersie tylne i rozwór przełykowy przepony | ku dołowi oddala się od kręgosłupa; od Th4 towarzyszy jej aorta |
-| brzuszna | przepona – wpust | najkrótsza, 1–3 cm; prawie poprzecznie w lewo; pokryta otrzewną |
+### Długość
+Przełyk ma średnio **23–25 cm** długości. Odległość od siekaczy do żołądka wynosi około **40 cm**.
 
-- **Przebieg w płaszczyźnie czołowej** – u góry bardziej po lewej stronie; na poziomie 4. kręgu piersiowego pośrodku (łuk aorty przylega od lewej); od 6. kręgu piersiowego znowu w lewo
-- **Światło** – w części szyjnej i brzusznej ściany przylegają do siebie; w części piersiowej taśmowate, otwarte, z powietrzem
+- ~ Liczbę 40 cm trzeba pamiętać przy sondowaniu żołądka.
 
-## Zwężenia (s. 162–163)
-Ściana przełyku jest rozciągliwa, ale w trzech miejscach rozciąga się gorzej. Dwa z tych zwężeń tworzy sam przełyk (napięcie mięśniówki okrężnej), jedno jest tylko odciskiem sąsiadów.
+### Trzy części
+| Część | Od – do | Co trzeba wiedzieć |
+| szyjna | od chrząstki pierścieniowatej (6. kręg szyjny) do poziomu wcięcia szyjnego mostka (granica 2. i 3. kręgu piersiowego) | w dolnym odcinku szyi; przylega do kręgosłupa |
+| piersiowa | przez całą długość śródpiersia tylnego i przez rozwór przełykowy przepony | ku dołowi coraz bardziej odsuwa się od kręgosłupa |
+| brzuszna | od przepony do wpustu żołądka | najkrótsza, średnio 1–3 cm; biegnie prawie poprzecznie z prawa na lewo |
+
+Długość części brzusznej zależy od położenia przepony i postawy ciała. Wpust może sięgać aż do rozworu przełykowego i wtedy części brzusznej w ogóle nie ma; w pozycji na plecach żołądek opada głębiej po lewej stronie kręgosłupa i część brzuszna się wydłuża.
+
+### Przebieg i wygięcia
+Na całej długości przełyk odpowiada kręgosłupowi, ale nie przylega do niego wszędzie i nie powtarza dokładnie jego kierunku: ma wygięcia zarówno w płaszczyźnie czołowej, jak i – przede wszystkim – w strzałkowej.
+
+**W płaszczyźnie czołowej** (patrząc od przodu) część szyjna i górny odcinek części piersiowej leżą bardziej po lewej stronie linii pośrodkowej, tak że **lewy brzeg przełyku wystaje spoza tchawicy**. Na poziomie **4. kręgu piersiowego**, gdzie od lewej strony przylega łuk aorty, przełyk leży pośrodkowo. Od **6. kręgu piersiowego** znów zbacza skośnie w lewo, a część brzuszna biegnie prawie poprzecznie w lewo.
+
+**W płaszczyźnie strzałkowej** część szyjna, podobnie jak gardło, przylega do kręgosłupa i łączy się z nim luźną, przesuwalną tkanką łączną. Od wysokości 1. lub 2. kręgu piersiowego przełyk stopniowo odsuwa się od kręgosłupa do przodu; nad przeponą dzieli go od kręgosłupa kilka centymetrów. Część piersiowa tworzy więc płaski łuk wklęsły ku przodowi. Na zwłokach jest inaczej: po śmierci napięcie mięśni ustaje i przełyk, przygnieciony sąsiednimi narządami, opada na kręgosłup.
+
+### Umocowanie
+Przełyk utrzymują w położeniu:
+
+1. **u góry** – połączenie z gardłem i przyczep podłużnej warstwy mięśniowej do tylnej powierzchni chrząstki pierścieniowatej; dlatego gdy krtań się unosi (przy łykaniu), przełyk jest pociągany ku górze i wydłuża się;
+2. **u dołu** – połączenie z żołądkiem i fałdy otrzewnej dochodzące do przełyku;
+3. **na całej długości** – pęczki tkanki łącznej i pasma mięśniowe łączące go z narządami sąsiednimi.
+
+Mimo to przełyk może zmieniać położenie: przy oddychaniu przesuwa się nieznacznie, ale przy silnych zmianach ciśnienia w jednej z jam opłucnych (np. w odmie) wykonuje wyraźne ruchy boczne.
+
+## Światło i zwężenia (s. 159–161)
+### Światło w spoczynku
+W spoczynku światło przełyku jest różne w różnych częściach. W **części szyjnej i brzusznej** ściana przednia i tylna przylegają do siebie. W **części piersiowej** światło jest **taśmowate, otwarte i zawiera powietrze**. Przyczyniają się do tego ciśnienie ujemne w jamie opłucnej, napięcie płuc i podłużne napięcie mięśniówki przełyku. Błona śluzowa układa się w podłużne fałdy.
+
+### Trzy zwężenia
+Ściana przełyku jest na ogół rozciągliwa, ale w trzech miejscach rozciąga się trudniej – są to **zwężenia przełyku**. Dwa z nich wytwarza sam przełyk (napięciem mięśniówki okrężnej), jedno jest wynikiem ucisku sąsiednich narządów.
+
+**Zwężenie górne** leży w przejściu gardła w przełyk. Jest to **najwęższe miejsce przełyku** – przechodzą przez nie narzędzia o przekroju najwyżej 14 mm. Wytwarzają je **napięte włókna mięśniowe okrężne**, które tworzą tu czynnościowy zwieracz przełyku.
+
+**Zwężenie środkowe** leży na wysokości **rozdwojenia tchawicy**. Tutaj przełyk obejmują **aorta zstępująca** – od strony lewej i od tyłu – i **oskrzele lewe** od przodu. Najwyraźniej daje się tu stwierdzić tętnienie aorty (*impressio aortica*). Zwężenie to zależy nie od budowy ściany przełyku, lecz od przylegania obu sąsiednich narządów.
+
+**Zwężenie dolne** leży około **3 cm powyżej wpustu żołądka**. Podobnie jak górne jest **czynnościowe** – powoduje je napięcie mięśniówki okrężnej. Przełyk jest w rozworze przeponowym przesuwalny, więc zwężenie dolne leży albo w samym rozworze, albo nieco powyżej. Powyżej zwężenia dolnego przełyk może się silnie poszerzać (*ampulla oesophagi s. phrenica*); pokarm może się tu na krótko zatrzymać przed przejściem do żołądka.
 
 | Zwężenie | Gdzie | Co je powoduje |
-| górne | przejście gardła w przełyk | napięcie włókien okrężnych – czynnościowy zwieracz przełyku; najwęższe miejsce (do 14 mm) |
-| środkowe | rozdwojenie tchawicy | aorta z lewej strony i od tyłu, oskrzele lewe od przodu |
-| dolne | ok. 3 cm nad wpustem | napięcie mięśniówki okrężnej; leży w rozworze przełykowym albo tuż nad nim |
+| górne – najwęższe (do 14 mm) | przejście gardła w przełyk | napięcie mięśniówki okrężnej – czynnościowy zwieracz przełyku |
+| środkowe | rozdwojenie tchawicy | ucisk sąsiadów: aorta zstępująca (z lewej i od tyłu), oskrzele lewe (od przodu) |
+| dolne | ok. 3 cm nad wpustem, w rozworze przełykowym albo tuż nad nim | napięcie mięśniówki okrężnej (zwężenie czynnościowe) |
 
-- **Nad zwężeniem dolnym** – przełyk może się silnie poszerzać (*ampulla oesophagi*); pokarm zatrzymuje się tu na chwilę przed wejściem do żołądka
-- ! **Rozwór przełykowy przepony** – przy wdechu zwęża przełyk, przy głębokim wdechu może go zamknąć
-- ! **Wpust** – bez osobnego zwieracza; w spoczynku zamyka go luźno napięcie mięśniówki przełyku i włókien skośnych żołądka
+- ~ W miejscach zwężeń ściana najłatwiej ulega oparzeniu płynami żrącymi i tu najczęściej rozwijają się nowotwory przełyku.
 
->! [Klinicznie] W zwężeniach najłatwiej o oparzenie płynem żrącym i tu najczęściej umiejscawiają się nowotwory przełyku.
+### Przepona i wpust
+Mięśniówka przepony tworzy dokoła rozworu przełykowego rodzaj zwieracza. Przy skurczu przepony (wdech) **rozwór przełykowy zwęża przełyk**, a przy głębokim wdechu może go zupełnie zamknąć – ma to powstrzymywać wymioty. Po porażeniu przepony to zwierające działanie ustaje.
 
-## Budowa ściany (s. 163–168)
->> Trzy warstwy: **błona śluzowa**, **błona mięśniowa**, **błona zewnętrzna**. Przełyk nie leży w jamie otrzewnej, więc zamiast błony surowiczej ma błonę zewnętrzną (poza krótką częścią brzuszną).
+**Wpust żołądka nie ma osobnego zwieracza.** W spoczynku jest luźno zamknięty napięciem mięśniówki przełyku i włókien skośnych mięśniówki żołądka. Otwiera się pod wpływem słabych bodźców, a silne podrażnienie (np. zimna woda, płyny żrące) go zamyka.
 
-### Błona śluzowa i tkanka podśluzowa
-- ! **Błona śluzowa** (*tunica mucosa*) – gładka, mocna, biaława; układa się w fałdy podłużne, dlatego na przekroju światło jest gwiazdkowate
-- ! **Granica z żołądkiem** – ostra, ząbkowana linia; widoczna gołym okiem
-- ! **Blaszka mięśniowa błony śluzowej** (*lamina muscularis mucosae*) – gruba; pojawia się tu po raz pierwszy i biegnie dalej wzdłuż całej cewy żołądkowo-jelitowej
-- ! **Tkanka podśluzowa** (*tela submucosa*) – gruba, luźna; pozwala błonie śluzowej fałdować się
-- ! **Gruczoły przełykowe** (*glandulae oesophageae*) – śluzowe; leżą w tkance podśluzowej, głównie na początku i na końcu przełyku
-- **Sploty żylne** – w tkance podśluzowej części piersiowej, powyżej przepony
+- ~ Gdy ten mechanizm jest zaburzony, może wystąpić chorobowy skurcz wpustu (*cardiospasmus*); łykanie jest wtedy bardzo utrudnione albo niemożliwe.
 
->? Połknięta szpilka zwykle przechodzi przez cały przewód pokarmowy bez szkody. Blaszka mięśniowa błony śluzowej cofa się przed ostrzem, a sąsiednie komórki obejmują je i przytrzymują. Następne kęsy obracają szpilkę i dalej sunie już tępym końcem do przodu.
+## Budowa ściany (s. 161–165)
+Ściana przełyku ma **trzy warstwy**. Licząc od wewnątrz są to: **błona śluzowa**, **błona mięśniowa** i **błona zewnętrzna**. Między błoną śluzową a mięśniową leży gruba tkanka podśluzowa.
+
+| Warstwa (od wewnątrz) | Nazwa łacińska | Co trzeba wiedzieć |
+| błona śluzowa | *tunica mucosa* | biaława, gładka, mocna; fałdy podłużne; gruba blaszka mięśniowa błony śluzowej |
+| tkanka podśluzowa | *tela submucosa* | gruba, luźna; gruczoły przełykowe i sploty żylne |
+| błona mięśniowa | *tunica muscularis* | zewnętrzna podłużna, wewnętrzna okrężna, równej grubości; u góry prążkowana, u dołu gładka |
+| błona zewnętrzna | *tunica externa s. adventitia* | luźna tkanka łączna; miejscami opłucna, w części brzusznej otrzewna |
+
+### Błona śluzowa
+Błona śluzowa przełyku jest **gładka, mocna i odporna**, barwy **białawej** – inaczej niż różowa błona śluzowa żołądka. Układa się w **podłużne fałdy**, dlatego na przekroju poprzecznym (na zwłokach) światło przełyku ma kształt gwiazdki. Granica błony śluzowej przełyku i żołądka jest zawsze ostra: widać ją gołym okiem jako **linię ząbkowaną**.
+
+Na zewnątrz błona śluzowa ma warstwę podłużnych pęczków mięśni gładkich – grubą **blaszkę mięśniową błony śluzowej** (*lamina muscularis mucosae*), która oddziela ją od tkanki podśluzowej. W przewodzie pokarmowym spotyka się ją tu **po raz pierwszy**; odtąd występuje stale wzdłuż całej cewy żołądkowo-jelitowej. Blaszka ta pozwala błonie śluzowej układać się w fałdy i broni ścianę przed ostrymi przedmiotami.
+
+- ~ Gdy błona śluzowa zetknie się z ostrym przedmiotem (np. połkniętą szpilką), blaszka mięśniowa miejscowo się rozluźnia i cofa przed ostrzem. Jeśli ostrze mimo to wbije się w błonę śluzową, sąsiednie komórki mięśniowe kurczą się, obejmują je i przytrzymują. Następne kęsy obracają szpilkę tak, że posuwa się dalej tępym końcem naprzód. Dlatego małe ostre przedmioty zwykle przechodzą przez cały przewód pokarmowy bez poważnego zranienia.
+
+### Tkanka podśluzowa i gruczoły
+**Tkanka podśluzowa** (*tela submucosa*) jest stosunkowo gruba, luźna i bogata we włókna sprężyste. Dzięki niej błona śluzowa może się fałdować, podczas gdy błona mięśniowa pozostaje gładka zarówno w skurczu, jak i w rozkurczu. W części piersiowej, powyżej przepony, leżą w niej **obfite sploty żylne**.
+
+W tkance podśluzowej, głównie w początkowej i końcowej części przełyku, leżą **gruczoły przełykowe** (*glandulae oesophageae*) – gruczoły śluzowe, których ujścia leżą w głębi między fałdami. Śluz wygładza wewnętrzną powierzchnię przełyku. Liczba gruczołów bywa bardzo różna; nawet niewielka nie szkodzi, bo połykana ślina też zwilża i wygładza ściany.
 
 ### Błona mięśniowa
-- ! **Błona mięśniowa** (*tunica muscularis*) – warstwa zewnętrzna podłużna i wewnętrzna okrężna, mniej więcej równej grubości
-- ! **Rodzaj mięśniówki zmienia się z wysokością:**
-  - górna ćwierć – wyłącznie poprzecznie prążkowana
-  - druga ćwierć (powyżej rozdwojenia tchawicy) – stopniowa zamiana
-  - dolna połowa – wyłącznie gładka
-- **Warstwa podłużna** – u góry dwoma pasmami przyczepia się do chrząstki pierścieniowatej; u dołu przechodzi w pasma podłużne żołądka
-- **Warstwa okrężna** – u góry łączy się z mięśniówką gardła, u dołu z włóknami okrężnymi i skośnymi żołądka
-- ~ najsłabsze miejsce mięśniówki: tylna ściana tuż poniżej gardła; tu najczęściej powstają uchyłki przełyku
+**Błona mięśniowa** (*tunica muscularis*) nadaje przełykowi napięcie i wykonuje jego ruchy. Ma dwie warstwy:
 
->? W górnej części przełyku skurcze są szybkie, w dolnej powolne, bo tak właśnie pracują oba rodzaje mięśni. Na stojąco płyny i miękkie kęsy spadają do dolnego zwężenia siłą ciężkości. Im bardziej ciało odchyla się od pionu i im twardszy kęs, tym więcej musi zrobić perystaltyka.
+- **zewnętrzną – podłużną**,
+- **wewnętrzną – okrężną**.
+
+W przełyku obie warstwy mają **mniej więcej tę samą grubość**; w dalszych odcinkach przewodu pokarmowego warstwa okrężna jest zawsze grubsza.
+
+**Warstwa podłużna** u góry dzieli się na dwa taśmowate pasma, prawe i lewe, które przyczepiają się do **chrząstki pierścieniowatej krtani** i nie przechodzą w mięśniówkę gardła. U dołu bez wyraźnej granicy przechodzi w pasma podłużne mięśniówki żołądka. Jest szczególnie gruba i utrzymuje przełyk w **napięciu podłużnym**: przecięty od żołądka przełyk cofnąłby się do klatki piersiowej. To napięcie jest jedną z przyczyn, dla których światło części piersiowej jest otwarte.
+
+**Warstwa okrężna** u góry łączy się bezpośrednio z mięśniówką gardła, u dołu – z włóknami okrężnymi i skośnymi żołądka. Jej pasma nie biegną ściśle okrężnie, lecz obejmują przełyk śrubowato.
+
+Rodzaj mięśniówki zmienia się z wysokością:
+
+| Odcinek przełyku | Mięśniówka |
+| górna ćwierć | wyłącznie poprzecznie prążkowana (jak w gardle) |
+| druga ćwierć – powyżej rozdwojenia tchawicy | prążkowana stopniowo zastępowana gładką; mięśniówka okrężna zmienia się wcześniej niż podłużna |
+| dolna połowa – od rozdwojenia tchawicy w dół | wyłącznie gładka |
+
+Dlatego w górnej części przełyku skurcze są szybkie, w dolnej powolne.
+
+Od przełyku do większości narządów sąsiednich odchodzą delikatne pęczki mięśni gładkich z włóknami sprężystymi: do opłucnej (*m. pleurooesophageus*), do tchawicy, do lewego oskrzela (*m. bronchooesophageus*), do aorty, osierdzia i przepony (*m. phrenicooesophageus*). Dzięki nim przełyk może zmieniać ustawienie względem sąsiadów, zachowując swoje zasadnicze położenie.
+
+- ~ Najsłabsze miejsce mięśniówki leży w tylnej ścianie, tuż poniżej gardła; tutaj najczęściej powstają uchyłki przełyku (*diverticula oesophagi*).
+
+### Czynność – trzecia faza łykania
+Mięśniówka przełyku wykonuje **trzecią, przełykową fazę łykania**. Dwie pierwsze fazy (akt policzkowo-gardłowy) przeprowadzają kęs, w każdym położeniu ciała, do górnej części przełyku – do okolicy, gdzie zmienia się rodzaj mięśniówki. Dalszy transport zależy od postawy i od konsystencji pokarmu. W postawie pionowej płyny i miękkie kęsy spadają pod wpływem ciężaru od razu do dolnego zwężenia albo nawet do wpustu, bez udziału mięśni. Im bardziej ciało odchyla się od pionu (np. w pozycji na plecach), tym silniej pracują ruchy robaczkowe; kęsy twarde nawet w pozycji stojącej wymagają perystaltyki.
 
 ### Błona zewnętrzna
-- ! **Błona zewnętrzna** (*tunica externa s. adventitia*) – luźna tkanka łączna; bez wyraźnej granicy łączy się z otoczeniem
-- **Część piersiowa** – miejscami pokryta z boków opłucną
-- **Część brzuszna** – w większości pokryta otrzewną
+**Błona zewnętrzna** (*tunica externa s. adventitia*) to luźna tkanka łączna otaczająca błonę mięśniową, która bez wyraźnej granicy łączy się z tkanką łączną sąsiednich narządów. W niektórych miejscach części piersiowej przełyk jest pokryty z prawej i lewej strony gładką, lśniącą blaszką **opłucnej**. Część brzuszna jest w większości pokryta **otrzewną**.
 
-## Naczynia przełyku (s. 172)
-- ! **Tętnice – z każdego piętra osobno:**
-  - szyja – tętnica tarczowa dolna
-  - klatka piersiowa – 4–5 gałązek z aorty piersiowej i gałązki tętnic oskrzelowych
-  - jama brzuszna – tętnica żołądkowa lewa i przeponowa dolna lewa
-- ! **Żyły** – silne sploty w tkance podśluzowej, zwłaszcza w dolnej części
-  - do żyły tarczowej dolnej, żyły nieparzystej i nieparzystej krótkiej, czyli do żyły głównej górnej
-  - częściowo do żyły żołądkowej lewej, czyli do żyły wrotnej
-- **Chłonka** – do głębokich węzłów szyjnych, węzłów śródpiersia tylnego i węzłów przy wpuście
+## Sąsiedztwo (s. 165–166)
+| Część | Z przodu | Z tyłu i z boków |
+| szyjna (od 6. kręgu szyjnego do 2. piersiowego) | tchawica; lewy brzeg przełyku wysuwa się spod niej | powięź przedkręgowa (luźna tkanka łączna); z boków u góry płaty boczne gruczołu tarczowego; tętnice szyjne wspólne – im wyżej, tym dalej od przełyku |
+| piersiowa | do 4. kręgu piersiowego tchawica i początek oskrzela lewego; poniżej rozdwojenia tchawicy – osierdzie | aorta piersiowa – najpierw wzdłuż lewego brzegu, niżej wciska się między przełyk a kręgosłup; na wysokości 4. kręgu z lewej łuk aorty; z tyłu po prawej żyła nieparzysta; z boków częściowo opłucna śródpiersiowa |
+| brzuszna | lewy płat wątroby (wycisk przełykowy) | z tyłu na małej przestrzeni zrasta się z lewą odnogą przepony; prawie cała pokryta otrzewną |
 
->! [Zespolenie przełykowe] W dolnej części przełyku łączą się dwa układy żylne: żyły głównej górnej i żyły wrotnej. Gdy krew nie może przepłynąć przez wątrobę, omija ją tą drogą, a żyły błony śluzowej przełyku zamieniają się w żylaki, które łatwo krwawią.
+Po przejściu przez przeponę przełyk oddala się w lewo od aorty i łączy się z wpustem żołądka.
+
+## Naczynia przełyku (s. 166)
+### Tętnice
+Przełyk otrzymuje liczne drobne gałązki wzdłuż całego przebiegu – z naczyń każdego piętra, przez które przechodzi:
+
+| Część | Tętnice |
+| szyjna | tętnica tarczowa dolna (z tętnicy podobojczykowej) |
+| piersiowa | 4–5 gałązek bezpośrednio z aorty piersiowej oraz gałązki tętnic oskrzelowych (od aorty) |
+| brzuszna | tętnica żołądkowa lewa i tętnica przeponowa dolna lewa |
+
+### Żyły
+Żyły przełyku tworzą **silne sploty w tkance podśluzowej**, zwłaszcza w dolnej części przełyku. Odpływają w dwóch kierunkach:
+
+- do **żyły tarczowej dolnej** oraz do **żyły nieparzystej** i **nieparzystej krótkiej**, a przez nie do **żyły głównej górnej**;
+- częściowo do **żyły żołądkowej lewej** (w t. III: żyły wieńcowej żołądka), a przez nią do **żyły wrotnej**.
+
+### Zespolenie przełykowe
+W dolnej części przełyku i w okolicy wpustu żołądka spotykają się więc dwa układy żylne: **żyły głównej górnej** i **żyły wrotnej**. Żyła żołądkowa lewa (w t. III: wieńcowa żołądka) biegnie razem z tętnicą żołądkową lewą i uchodzi do żyły wrotnej; w okolicy wpustu zespala się z żyłami przełyku, które przez żyły nieparzyste uchodzą do żyły głównej górnej (s. 242). Jest to jedno z zespoleń żyły wrotnej z żyłami głównymi; t. V wymienia cztery ich grupy: przełykowe, odbytnicze, pępkowe i zaotrzewnowe.
+
+| Strona zespolenia | Naczynie | Dokąd odprowadza krew |
+| układ żyły wrotnej | żyła żołądkowa lewa | do żyły wrotnej |
+| układ żyły głównej górnej | żyły przełykowe | do żyły nieparzystej i nieparzystej krótkiej, dalej do żyły głównej górnej |
+
+- ~ Gdy przepływ krwi przez wątrobę jest utrudniony, krew z układu żyły wrotnej omija wątrobę: płynie żyłą żołądkową lewą do żył przełyku, a dalej żyłami nieparzystymi do żyły głównej górnej. Żyły błony śluzowej przełyku poszerzają się wtedy żylakowato, łatwo krwawią i są widoczne przez wziernik przełykowy.
+
+>> Przełyk: od chrząstki pierścieniowatej (C6) do wpustu (Th10–Th11), 23–25 cm; od siekaczy do żołądka ok. 40 cm. Części: szyjna (do wcięcia szyjnego mostka), piersiowa (śródpiersie tylne i rozwór przełykowy), brzuszna (1–3 cm, pod otrzewną). Zwężenia: górne – najwęższe, czynnościowy zwieracz (mięśniówka okrężna); środkowe – rozdwojenie tchawicy, ucisk aorty i oskrzela lewego; dolne – ok. 3 cm nad wpustem, czynnościowe. Ściana: błona śluzowa (fałdy podłużne, blaszka mięśniowa po raz pierwszy w przewodzie), tkanka podśluzowa (gruczoły, sploty żylne), błona mięśniowa (podłużna zewnętrzna, okrężna wewnętrzna; u góry prążkowana, w dolnej połowie gładka), błona zewnętrzna. Tętnice: tarczowa dolna, gałązki aorty i tętnic oskrzelowych, żołądkowa lewa i przeponowa dolna lewa. Żyły: do żył nieparzystych (żyła główna górna) i do żyły żołądkowej lewej (żyła wrotna) – zespolenie przełykowe, przy zastoju żylaki przełyku.

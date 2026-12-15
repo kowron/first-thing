@@ -2,211 +2,233 @@
 @vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
 @order 9
 
-## Żołądek w pigułce (s. 222–223)
->> Żołądek to zbiornik między przełykiem a jelitem cienkim. Ma **2 ściany**, **2 krzywizny** i **2 otwory** (wpust i odźwiernik). Dłuższa część zstępująca miesza pokarm z sokiem żołądkowym, krótsza część wstępująca wypycha go do dwunastnicy.
-Żołądek (*ventriculus*, *gaster*) jest najszerszą częścią przewodu pokarmowego. Łączy koniec przełyku z początkiem jelita cienkiego i leży w **podżebrzu lewym i nadpępczu**. Do przedniej ściany brzucha przylega bezpośrednio tylko małym polem ściany przedniej, między lewym łukiem żebrowym, wątrobą i okrężnicą poprzeczną.
+## Stosunki ogólne (s. 222–223)
+**Żołądek** (*ventriculus*, *gaster*) jest najszerszą częścią przewodu pokarmowego. Od góry łączy się z końcem przełyku, od dołu przechodzi w początek jelita cienkiego. Leży w **podżebrzu lewym i w nadpępczu**. Bezpośrednio do przedniej ściany brzucha przylega tylko niewielkim polem swojej ściany przedniej, zawartym między lewym łukiem żebrowym, wątrobą a okrężnicą poprzeczną.
 
-U żywego człowieka w postawie stojącej średnio wypełniony żołądek ma **kształt haka**. Hak ma dwa ramiona i każde robi co innego, dlatego są też inaczej zbudowane:
-- ! **Ramię zstępujące** (*pars digestoria*) – dłuższe; miesza treść pokarmową z sokiem żołądkowym (*succus gastricus*)
-- ! **Ramię wstępujące** (*pars egestoria*) – krótsze; opróżnia żołądek
->? Na zwłokach żołądek wygląda inaczej niż u żywego: zanika napięcie mięśniówki, wypełniają go gazy i robi się z niego **worek** wypuklony w lewo i ku górze, zwężony w prawo i ku dołowi. Prawdziwy kształt pracującego żołądka pokazuje dopiero zdjęcie rentgenowskie ze środkiem cieniującym.
+Kształt żołądka jest niezwykle zmienny. Na zwłokach mięśniówka traci napięcie, a żołądek wypełnia się gazami gnilnymi; przybiera wtedy zwykle postać worka, silniej wypuklonego w lewo i ku górze, a zwężającego się w prawo i ku dołowi. Prawdziwy kształt żywego, pracującego żołądka pokazuje dopiero „cień żołądka” na zdjęciu rentgenowskim, wykonanym po wypełnieniu go środkiem cieniującym.
+
+W postawie stojącej średnio wypełniony żołądek ma kształt **haka**. Odróżnia się w nim dłuższe **ramię zstępujące** i krótsze **ramię wstępujące**. Oba ramiona mają inne zadania i dlatego są też inaczej zbudowane. Część zstępująca (*pars digestoria*) służy głównie do mieszania treści z sokiem żołądkowym (*succus gastricus*), część wstępująca – głównie do opróżniania żołądka.
 
 ## Części żołądka (s. 223–224)
-Najłatwiej zapamiętać żołądek jako spłaszczony worek. Dwie płaskie strony to **ściany**, dwa brzegi, którymi ściany przechodzą jedna w drugą, to **krzywizny**, a na końcach są dwa **otwory**. Części wymienia się po kolei, tak jak wędruje pokarm: wpust → dno i trzon → część odźwiernikowa → odźwiernik.
-@fig zoladek-czesci | Części żołądka: od wpustu (*cardia*) do odźwiernika (*pylorus*)
 ### Ściany i krzywizny
-- ! **Ściana przednia** (*paries anterior*) – zwrócona do przodu i nieco ku górze
-- ! **Ściana tylna** (*paries posterior*) – zwrócona do tyłu i nieco ku dołowi
-- ! **Krzywizna większa** (*curvatura ventriculi major*) – wypukła i znacznie dłuższa; zwrócona w lewo i do przodu, ku łukowi żebrowemu
-- ! **Krzywizna mniejsza** (*curvatura ventriculi minor*) – wklęsła i krótka; zwrócona w prawo i ku tyłowi, ku kręgosłupowi
->? [Jak odróżnić pusty żołądek od jelita] Pusty, obkurczony żołądek jest mały, wydłużony i przypomina jelito. Zdradza go krezka: żołądek ma przyczep krezki i naczynia **na obu brzegach** (na obu krzywiznach), a jelito tylko z jednej strony.
+Żołądek ma dwie ściany. **Ściana przednia** (*paries anterior*) jest zwrócona do przodu i jednocześnie nieco ku górze, **ściana tylna** (*paries posterior*) – do tyłu i jednocześnie nieco ku dołowi. Obie ściany przechodzą jedna w drugą wzdłuż swoich brzegów bocznych, które nazywa się krzywiznami.
+
+**Krzywizna żołądka większa** (*curvatura ventriculi major*) jest wypukła, znacznie dłuższa i skierowana w lewo i do przodu, ku łukowi żebrowemu. **Krzywizna żołądka mniejsza** (*curvatura ventriculi minor*) jest wklęsła, krótsza i skierowana w prawo i ku tyłowi, ku kręgosłupowi.
+
+@fig zoladek-czesci | Części żołądka: od wpustu (*cardia*) do odźwiernika (*pylorus*)
 ### Wpust i dno
-Przełyk nie wchodzi do żołądka na samym szczycie, tylko nieco niżej, z boku. Dlatego nad ujściem przełyku zostaje ślepa „czapka” żołądka, czyli dno.
-- ! **Wpust** (*cardia*) – otwór początkowy żołądka, miejsce połączenia z przełykiem
-  - leży u górnego końca krzywizny mniejszej, poniżej najwyższego punktu żołądka
-  - prawy obwód przełyku przechodzi łukiem prosto w krzywiznę mniejszą
-- ! **Wcięcie wpustowe** (*incisura cardiaca*) – dość głębokie wcięcie po lewej stronie przełyku, między przełykiem a dnem
-- ! **Dno albo sklepienie żołądka** (*fundus s. fornix ventriculi*) – workowate, ślepo zakończone wypuklenie na lewo od wcięcia wpustowego
-  - najwyższa część żołądka, tworzy jego **biegun górny**
-- **Fałd** (*plica cardiaca*) – niewielki fałd na wewnętrznej powierzchni żołądka; odpowiada wcięciu wpustowemu i odgranicza wpust od lewej strony
-  - zamyka wpust tylko słabo i częściowo, łatwo go pokonać
-- **Bańka powietrzna żołądka** – w postawie stojącej w dnie zbiera się połknięte powietrze; na zdjęciu rentgenowskim to jasne, okrągławe pole pod lewą kopułą przepony
-- ~ w pozycji leżącej bańki zwykle nie widać, bo zasłania ją cień treści żołądka
-### Trzon i część odźwiernikowa
-- **Część wpustowa** (*pars cardiaca*) – niewielka część żołądka przylegająca do wpustu
-- ! **Trzon albo ciało żołądka** (*corpus ventriculi*) – największa, środkowa część
-  - ku górze przechodzi w część wpustową i w dno bez widocznej granicy
-- ! **Kolano żołądka** (*genu ventriculi*) – miejsce, w którym trzon zagina się w prawo i ku górze
-  - dolny punkt kolana to **biegun dolny** żołądka
-- ! **Wcięcie kątowe** (*incisura angularis*) – często głębokie wcięcie na krzywiźnie mniejszej, naprzeciw kolana; **granica trzonu i części odźwiernikowej**
-  - ~ nie mylić z przewężeniami widocznymi na zdjęciu rentgenowskim podczas skurczów mięśniówki
-- ! **Część odźwiernikowa** (*pars pylorica ventriculi s. pars egestoria*) – końcowa, krótsza, wstępująca część; kieruje się ku górze i nieco w prawo
+Przełyk przechodzi w żołądek u górnego końca krzywizny mniejszej, ale **poniżej** najwyższego punktu żołądka. To miejsce połączenia, czyli otwór początkowy żołądka, nazywa się **wpustem** (*cardia*). Prawy obwód przełyku przechodzi łagodnym łukiem wprost w krzywiznę mniejszą. Po stronie lewej przejście przełyku w żołądek tworzy natomiast dość głębokie **wcięcie wpustowe** (*incisura cardiaca*).
+
+Od strony lewej wcięcie wpustowe ogranicza ślepo zakończone, workowate wypuklenie – **dno**, czyli **sklepienie żołądka** (*fundus s. fornix ventriculi*). Jest to najwyższa część żołądka; tworzy ona jego **biegun górny**.
+
+Na wewnętrznej powierzchni żołądka wcięciu wpustowemu odpowiada niewielki fałd (*plica cardiaca*), który odgranicza wpust od strony lewej. Zamyka on wpust słabo i tylko częściowo, a jego opór łatwo pokonać.
+
+W postawie stojącej w dnie żołądka zbiera się połknięte powietrze. Na zdjęciu rentgenowskim daje ono jasne, okrągławe pole pod lewą kopułą przepony, które rentgenolodzy nazywają **bańką powietrzną żołądka**.
+
+### Trzon, kolano i część odźwiernikowa
+Niewielka część żołądka przylegająca do wpustu to **część wpustowa** (*pars cardiaca*). Największą, środkową część stanowi **trzon**, czyli **ciało żołądka** (*corpus ventriculi*). Ku górze łączy się on z częścią wpustową i z dnem bez widocznej granicy.
+
+Zstępując ku dołowi, trzon zagina się w prawo i ku górze i przechodzi w końcową część żołądka – **część odźwiernikową** (*pars pylorica ventriculi s. pars egestoria*). Miejsce zagięcia tworzy **kolano żołądka** (*genu ventriculi*), a jego najniższy punkt to **biegun dolny** żołądka. Naprzeciw kolana, na krzywiźnie mniejszej, leży często głębokie **wcięcie kątowe** (*incisura angularis*), które wyznacza granicę między trzonem a częścią odźwiernikową. Wcięcia kątowego nie należy mylić z przewężeniami, które widać na zdjęciu rentgenowskim w czasie skurczów mięśniówki żołądka.
+
+Część odźwiernikowa jest krótsza, wstępująca. Kieruje się ku górze i nieco w prawo i otworem końcowym żołądka łączy się z początkową częścią dwunastnicy.
+
 ### Odźwiernik
-Odźwiernik to „wrota” żołądka (*pylor* = wrota): miejsce, w którym żołądek kończy się i zaczyna dwunastnica. Rozpoznaje się go z zewnątrz, od środka i dotykiem.
-- ! **Odźwiernik** (*pylorus*) – otwór końcowy żołądka; łączy część odźwiernikową z początkową częścią dwunastnicy
-- **Z zewnątrz** – słaby pierścieniowaty rowek, w którym często biegnie drobna żyła (*v. pylorica*)
-- ! **Zastawka odźwiernika** (*valvula pylori*) – fałd błony śluzowej wpuklony do światła; odgranicza żołądek od dwunastnicy
-- ! **Zwieracz odźwiernika** (*m. sphincter pylori*) – silne zgrubienie warstwy okrężnej mięśniówki; to on wpukla błonę śluzową w zastawkę
-  - jest tak gruby, że odźwiernik łatwo wyczuć, obejmując go palcami
-| Część | Gdzie leży | Po czym ją poznać |
+Otwór końcowy żołądka nazywa się **odźwiernikiem** (*pylorus*; *pylor* = wrota). Z zewnątrz zaznacza się on nieraz słabym, pierścieniowatym rowkiem, w którym często biegnie drobna żyła (*v. pylorica s. Mayo*).
+
+Od wewnątrz odźwiernikowi odpowiada **zastawka odźwiernika** (*valvula pylori*), która oddziela żołądek od dwunastnicy. Tworzy ją fałd błony śluzowej wpuklony do światła. Fałd ten wywołuje silne zgrubienie warstwy okrężnej mięśniówki – **zwieracz odźwiernika** (*m. sphincter pylori*). Mięśniówka jest tu tak gruba, że odźwiernik łatwo wyczuć, obejmując go palcami.
+
+| Część | Położenie | Cechy rozpoznawcze |
 | wpust (*cardia*) | górny koniec krzywizny mniejszej | ujście przełyku; po lewej wcięcie wpustowe |
-| dno (*fundus*) | na lewo i powyżej wpustu | najwyższy punkt, bańka powietrzna |
-| trzon (*corpus*) | środek, ramię zstępujące | największa część, do kolana i wcięcia kątowego |
+| dno (*fundus*) | na lewo od wcięcia wpustowego | najwyższa część, biegun górny; bańka powietrzna |
+| część wpustowa (*pars cardiaca*) | wokół wpustu | niewielka, bez wyraźnych granic |
+| trzon (*corpus*) | ramię zstępujące | największa część; sięga do kolana i wcięcia kątowego |
 | część odźwiernikowa (*pars pylorica*) | ramię wstępujące | od wcięcia kątowego do odźwiernika |
 | odźwiernik (*pylorus*) | przejście w dwunastnicę | rowek z żyłą, zastawka, gruby zwieracz |
 
 ## Wielkość i kształt (s. 225–227)
-Wymiary żołądka mają znaczenie tylko orientacyjne, bo zależą od budowy, trybu życia i tego, jak obfite są posiłki. Kształt też nie jest stały: zmienia się z wypełnieniem, pozycją ciała i napięciem mięśniówki.
-- **Długość** – ok. 25–30 cm przy średnim wypełnieniu
-- **Szerokość** – 12–14 cm
-- **Pojemność** – od 1000 do 3000 ml
-- ~ noworodek i niemowlę: 20–30 ml (stąd częste, małe posiłki)
-- ! **Kształt u żywego, na stojąco** – hak (haczyk)
-  - ramię dłuższe, zstępujące = dno i trzon; biegnie pionowo w dół, na lewo od linii pośrodkowej
-  - ramię krótsze, wstępujące = część odźwiernikowa; biegnie ku górze i w prawo
-- **Na leżąco (na grzbiecie)** – żołądek krótszy, ułożony bardziej poprzecznie i słabiej zagięty; odźwiernik stoi wyżej; kształt rogu
-- **Jak się wypełnia** – głównie w lewo i do przodu; sylwetka zmienia się niewiele, oś ustawia się bardziej pionowo, a kolano zaznacza się wyraźniej
-- **Żołądek pusty i rozkurczony** – ściana przednia i tylna przylegają do siebie
+### Wielkość
+Wielkość żołądka zależy od budowy ciała, trybu życia i obfitości pokarmów, dlatego jego wymiary mają tylko znaczenie orientacyjne. Przy średnim wypełnieniu największa długość wynosi u człowieka około **25–30 cm**, a największa szerokość **12–14 cm**. Pojemność waha się od **1000 do 3000 ml**. Żołądek o pojemności około 1300 ml ma błonę śluzową o powierzchni 600–800 cm².
+
+- ~ Żołądek noworodka i niemowlęcia mieści tylko 20–30 ml; stąd potrzeba częstych, ale małych posiłków.
+
+### Kształt na zwłokach
+Niewiele narządów ma na zwłokach kształt tak różny od kształtu za życia jak żołądek. Najmniej zmieniony jest żołądek pusty, całkowicie obkurczony, zbadany zaraz po śmierci. Jest wtedy mały, wydłużony i przypomina odcinek jelita. Łatwo go jednak od jelita odróżnić: żołądek ma przyczep krezki i biegnące w niej naczynia **na obu brzegach**, a do jelita krezka dochodzi tylko z jednej strony. Wkrótce po śmierci mięśniówka traci napięcie, żołądek wypełnia się gazami i staje się zakrzywionym workiem.
+
+- ~ Na świeżych zwłokach niektóre odcinki żołądka pozostają jeszcze w skurczu, a inne są już rozluźnione. Żołądek bywa wtedy przewężony pośrodku na kształt klepsydry albo ma silnie obkurczoną część dolną. Przyczyną są przypuszczalnie pierścieniowate skurcze mięśniówki w czasie agonii.
+
+### Kształt u żywego
+W postawie stojącej średnio wypełniony żołądek ma kształt haczyka. Dłuższa odnoga, **zstępująca**, odpowiada dnu i trzonowi; biegnie pionowo ku dołowi, na lewo od linii pośrodkowej. Krótsza odnoga, **wstępująca**, odpowiada części odźwiernikowej i kieruje się ku górze i w prawo. W dnie, pod lewą kopułą przepony, leży pęcherz powietrza.
+
+Kształt zmienia się z położeniem ciała:
+
+| Położenie ciała | Kształt i ustawienie żołądka |
+| stojące | haczyk; widoczna bańka powietrzna |
+| na grzbiecie | żołądek krótszy, ułożony bardziej poprzecznie i słabiej zagięty; odźwiernik wyżej niż na stojąco; treść silniej uwypukla dno – kształt rogu; bańki powietrznej zwykle nie widać, bo zakrywa ją cień treści |
+| na prawym boku | żołądek przesuwa się w prawo, krzywizna większa zwraca się do przodu; wcięcia kątowego nie widać na zdjęciu |
+| na lewym boku | żołądek przesuwa się bardziej w lewo i jest silniej zakrzywiony |
+
+U noworodka i niemowlęcia żołądek leży wysoko i bardziej poprzecznie. U kobiet jest bardziej wydłużony i ustawiony bardziej pionowo niż u mężczyzn.
+
+### Kształt a wypełnienie i napięcie
+Żołądek pusty, w stanie najsilniejszego skurczu, przypomina jelito, a fałdy jego błony śluzowej całkowicie wypełniają światło; jest to **rzeźba początkowa**, czyli spoczynkowa. W żołądku pustym, ale rozkurczonym, ściana przednia i tylna przylegają do siebie.
+
+Pierwszy łyk środka cieniującego zatrzymuje się tuż poniżej wpustu i daje na ekranie trójkątny cień, zwrócony wierzchołkiem ku dołowi; potem powoli spływa wzdłuż krzywizny mniejszej. Następne łyki nawarstwiają się na poprzednich i przesuwają je ku krzywiźnie większej, aż powstaje kształt haczyka. Żołądek wypełnia się głównie **w lewo i do przodu**, a jego sylwetka zmienia się przy tym niewiele: słabo i silnie wypełniony żołądek zachowuje kształt haczyka, tylko jego oś ustawia się bardziej pionowo, a kolano zaznacza się wyraźniej. Już 400 g zawiesiny barytowej całkowicie wygładza fałdy błony śluzowej, choć pojemność żołądka jest znacznie większa.
+
+- ~ Na kształt wpływa też napięcie (*tonus*) mięśniówki. Przy silnym napięciu żołądek przypomina róg, szerszy u góry, a odźwiernik jest jego najniższym miejscem (typ hipertoniczny). Przy słabym napięciu żołądek jest wydłużony, bez wyraźnej granicy między trzonem a częścią odźwiernikową, z silnie wypukloną częścią dolną, a odźwiernik leży wysoko (typ hipotoniczny). Kształt haczykowaty odpowiada średniemu napięciu (typ ortotoniczny).
 
 ## Położenie (s. 228–229)
->> Prawie cały żołądek leży **na lewo** od linii pośrodkowej; na prawą stronę przechodzi tylko odźwiernik. W pozycji stojącej wszystko opuszcza się o 1–2 kręgi.
-Miejsce, które zajmuje żołądek, nazywa się **komorą żołądka**. Komora powiększa się i zmniejsza razem z wypełnieniem żołądka (jej ruchomą ścianą jest okrężnica poprzeczna), a przy oddychaniu przesuwa się w całości razem z żołądkiem.
-- ! **Okolice** – podżebrze lewe i nadpępcze
-- ! **Oś długa** – od góry, strony lewej i tyłu ku dołowi, w prawo i do przodu
-  - krzywizna mniejsza patrzy bardziej ku tyłowi, większa bardziej do przodu
-  - kolano żołądka (wzdłuż krzywizny większej) przylega do przedniej ściany brzucha
-| Punkt | Na leżąco (na grzbiecie) | Na stojąco |
-| wpust | Th10, na lewo od linii pośrodkowej | Th11 |
-| odźwiernik | po prawej stronie L1 | o 1, najwyżej 2 kręgi niżej |
-| najniższy punkt | L2 | L3 lub L4 |
-| dno | do 5. przestrzeni międzyżebrowej lub 6. chrząstki żebrowej (nieco poniżej wierzchołka serca) | – |
-- **Rzut wpustu na ścianę klatki piersiowej** – nasada wyrostka mieczykowatego, ok. 1,5 szerokości palca na lewo od mostka
-- **Odźwiernik a żebra** – ok. 2–3 szerokości palca poniżej przyczepu mostkowego 7. żebra prawego
-- **Krzywizna mniejsza** – w górnej części biegnie przeważnie równolegle do kręgosłupa, na lewo od linii pośrodkowej
->? [Żołądek a serce] Dno żołądka podchodzi pod lewą kopułę przepony i leży ku tyłowi i bocznie od miejsca, w którym serce spoczywa na przeponie. Dlatego mocno wypełniony żołądek, uciskając przeponę, może wpływać na pracę serca. Przez przeponę dno sąsiaduje też z lewą zatoką żebrowo-przeponową opłucnej.
-### Co trzyma żołądek w miejscu
-- ! **Wpust** – najmniej ruchoma część żołądka; małe pole między wpustem a dnem (siodło dna) nie ma otrzewnej i zrasta się z przeponą
-- **Odźwiernik** – nieco bardziej umocowany, bo dwunastnica jest przytwierdzona do tylnej ściany brzucha
-- **Reszta** – ruchoma: żołądek unosi się i opada z przeponą przy oddychaniu
+Żołądek wypełnia znaczną część **podżebrza lewego i nadpępcza**. Jego położenie, podobnie jak kształt, zależy od stopnia wypełnienia, pozycji ciała, wieku i stanu sąsiednich narządów.
+
+Przestrzeń, którą zajmuje żołądek, nazywa się **komorą żołądka**. Komora powiększa się albo zmniejsza zależnie od wypełnienia żołądka; jej ruchomą częścią jest sąsiadująca z żołądkiem okrężnica poprzeczna. Przy oddychaniu i przy zmianie pozycji ciała cała komora przesuwa się razem z żołądkiem.
+
+Większa część żołądka leży **na lewo od linii pośrodkowej**; na stronę prawą przechodzi tylko odźwiernik. Oś długa żołądka biegnie od góry, od strony lewej i od tyłu – ku dołowi, w prawo i do przodu. Dlatego krzywizna mniejsza zwraca się bardziej ku tyłowi, a krzywizna większa bardziej do przodu. Dolna część żołądka wzdłuż krzywizny większej, czyli kolano, przylega do przedniej ściany brzucha.
+
+| Punkt | Na grzbiecie | W postawie stojącej |
+| wpust | na lewo od linii pośrodkowej, na wysokości 10. kręgu piersiowego | 11. kręg piersiowy |
+| odźwiernik | po prawej stronie 1. kręgu lędźwiowego | o jeden, najwyżej dwa kręgi niżej |
+| najniższy punkt | 2. kręg lędźwiowy | 3. lub 4. kręg lędźwiowy |
+| dno | do 5. przestrzeni międzyżebrowej albo 6. chrząstki żebrowej, nieco poniżej wierzchołka serca | – |
+
+Na przednią ścianę klatki piersiowej wpust rzutuje się na nasadę wyrostka mieczykowatego, mniej więcej o szerokość półtora palca na lewo od mostka. Odźwiernik leży 2–3 szerokości palca poniżej przyczepu mostkowego prawego 7. żebra. Górna część krzywizny mniejszej biegnie przeważnie równolegle do kręgosłupa, na lewo od linii pośrodkowej.
+
+Dno żołądka podchodzi pod lewą kopułę przepony i leży ku tyłowi i bocznie od miejsca, w którym serce spoczywa na przeponie. To bliskie sąsiedztwo tłumaczy, dlaczego silnie wypełniony żołądek, uciskając przeponę, może wpływać na pracę serca. Przez przeponę dno sąsiaduje także z lewą zatoką żebrowo-przeponową opłucnej.
+
+- ~ W ułożeniu na brzuchu żołądek przesuwa się ku przedniej ścianie brzucha, na grzbiecie – odsuwa się od niej. Dolny biegun żołądka leży kilka szerokości palca powyżej albo poniżej pępka. U kobiet żołądek zstępuje o 1–2 szerokości palca niżej niż u mężczyzn. W wieku starczym, głównie odźwiernik, leży o 4–6 cm niżej niż w wieku średnim; podobne jest chorobowe opadnięcie żołądka (*gastroptosis*).
 
 ## Sąsiedztwo (s. 229–231)
->> Ściana przednia dotyka **wątroby, przepony i przedniej ściany brzucha**. Ściana tylna patrzy do **torby sieciowej** i przez nią leży na okrężnicy poprzecznej, trzustce, lewej nerce z nadnerczem i śledzionie.
-Pola, którymi żołądek przylega do sąsiadów, zmieniają wielkość i położenie (z pozycją ciała, oddechem, wypełnieniem), ale są wyraźnie zaznaczone i mają nazwy.
+Ściana przednia i tylna żołądka, pokryte otrzewną, graniczą z wieloma narządami. Położenie i wielkość pól stycznych zmieniają się z pozycją ciała, oddechem i kształtem żołądka, ale same pola są wyraźnie zaznaczone i mają swoje nazwy.
+
 @fig zoladek-sasiedztwo | Sąsiedztwo żołądka: ściana przednia i ściana tylna
-### Ściana przednia – 3 sąsiadów
-- ! **Wątroba** (*facies hepatica*) – wzdłuż całej krzywizny mniejszej, na znacznej przestrzeni; płat lewy i płat czworoboczny
-  - pęcherzyk żółciowy przylega do odźwiernika
-- ! **Przepona** (*facies diaphragmatica*) – przylega do niej dno i znaczna część trzonu po stronie lewej
-- ! **Przednia ściana brzucha** (*facies libera*), czyli **pole żołądkowe** – niewielki trójkąt wzdłuż krzywizny większej, między przednim brzegiem wątroby a lewym łukiem żebrowym; jedyne miejsce, gdzie żołądek dotyka bezpośrednio przedniej ściany brzucha
-  - granice: linia pozioma łącząca dolne punkty obu łuków żebrowych (końce 10. żeber) i linia skośna od dolnego punktu prawego łuku żebrowego do środka lewego łuku
-  - tędy chirurg dochodzi do żołądka
-  - pusty, obkurczony żołądek może się stąd całkiem odsunąć; jego miejsce zajmuje wtedy okrężnica poprzeczna
-- **Śledziona** – styka się z krzywizną większą po stronie lewej
-- ~ **Przestrzeń półksiężycowata Traubego** – pole opukowe ściany przedniej żołądka sięgające w lewo aż do śledziony; granice: z prawej wątroba, z lewej śledziona, z dołu okrężnica poprzeczna, z góry (przez przeponę) dolny brzeg lewego płuca; odgłos opukowy bębenkowy
-### Ściana tylna – przez torbę sieciową
-Tylna ściana żołądka jest zwrócona do torby sieciowej. Szczelinowata jama torby oddziela żołądek od narządów leżących za nim i **dzięki temu żołądek może się swobodnie poruszać**. Sąsiadów wymienia się od dołu ku górze:
-- ! **Okrężnica poprzeczna i jej krezka** (*facies colica et mesocolica*) – spoczywa na nich dolny odcinek ściany tylnej, wzdłuż krzywizny większej
-- ! **Trzustka** (*facies pancreatica*) – przylega do niej środkowa część trzonu
-- ! **Lewa nerka i lewe nadnercze** (*facies renalis et suprarenalis*) – powyżej trzustki; górna część lewej nerki i lewe nadnercze
-- ! **Śledziona** (*facies lienalis*) – na lewo od poprzednich, wzdłuż krzywizny większej
-- **Przepona** – na niej spoczywa pozostała, górna część ściany tylnej
-- ~ **Łoże żołądka** – odcisk tylnej ściany żołądka na narządach sąsiednich (widoczny na utrwalonych zwłokach)
->! [Klinicznie] Wrzód tylnej ściany żołądka może przejść na trzustkę (jeśli oba narządy wcześniej się zlepiły). Wzdłuż górnego brzegu trzustki biegną naczynia śledzionowe, więc grozi to ich nadżarciem i śmiertelnym krwotokiem z tętnicy śledzionowej.
+### Ściana przednia
+Ściana przednia przylega do trzech sąsiadów:
+
+| Pole | Sąsiad | Opis |
+| *facies hepatica* | wątroba | wzdłuż całej krzywizny mniejszej, na znacznej przestrzeni; płat lewy i płat czworoboczny; do odźwiernika przylega pęcherzyk żółciowy |
+| *facies diaphragmatica* | przepona | dno i znaczny odcinek trzonu po stronie lewej |
+| *facies libera* | przednia ściana brzucha | niewielki trójkąt wzdłuż krzywizny większej, między brzegiem przednim wątroby a lewym łukiem żebrowym – **pole żołądkowe** |
+
+Przez sąsiedztwo z wątrobą choroby mogą łatwo przechodzić z żołądka na wątrobę i odwrotnie. Po stronie lewej krzywizna większa graniczy ponadto ze śledzioną.
+
+**Pole żołądkowe** jest jedynym miejscem, w którym żołądek przylega bezpośrednio do przedniej ściany brzucha; można go tu wymacać przez drugi segment mięśnia prostego brzucha. Ograniczają je dwie linie: pozioma, łącząca najniższe punkty obu łuków żebrowych (końce 10. żeber), i skośna, łącząca najniższy punkt prawego łuku żebrowego ze środkiem lewego łuku. Tędy chirurg przecina ścianę brzucha, aby dotrzeć do żołądka. Pusty, obkurczony żołądek może się jednak całkowicie odsunąć od ściany brzucha; pole żołądkowe zajmuje wtedy wstępująca ku górze okrężnica poprzeczna.
+
+- ~ Znaczenie kliniczne ma **przestrzeń półksiężycowata Traubego**. Podobnie jak pole żołądkowe odpowiada ona ścianie przedniej żołądka przylegającej do ściany brzucha, ale sięga dalej w lewo, aż do śledziony. Wyznacza się ją opukiwaniem; ograniczają ją z prawej wątroba, z lewej śledziona, od dołu okrężnica poprzeczna, a od góry, przez przeponę, dolny brzeg lewego płuca. Odgłos opukowy jest tu jawny (bębenkowy). Płyn w lewej jamie opłucnej albo zapalenie płuc zmniejszają tę przestrzeń lub ją znoszą.
+
+### Ściana tylna
+Ściana tylna jest zwrócona do **torby sieciowej**. Szczelinowata jama torby oddziela ją od narządów leżących za żołądkiem i dzięki temu żołądek zachowuje swobodę ruchów. Przez torbę sieciową ściana tylna sąsiaduje, licząc od dołu ku górze, z następującymi narządami:
+
+| Pole | Sąsiad | Opis |
+| *facies colica et mesocolica* | okrężnica poprzeczna i jej krezka | dolny odcinek ściany tylnej, wzdłuż krzywizny większej |
+| *facies pancreatica* | trzustka | środkowa część trzonu |
+| *facies renalis et suprarenalis* | górna część lewej nerki i lewe nadnercze | powyżej pola trzustkowego |
+| *facies lienalis* | śledziona | na lewo od poprzednich, wzdłuż krzywizny większej |
+| – | przepona | pozostała, górna część ściany tylnej |
+
+Na zwłokach silnie utrwalonych formaliną ściana tylna żołądka odciska się wyraźnie na powierzchni sąsiednich narządów. To odbicie nazywa się **łożem żołądka**.
+
+>! [Klinicznie] Wrzód tylnej ściany żołądka może przejść na trzustkę, jeśli oba narządy wcześniej się zlepiły. Wzdłuż górnego brzegu trzustki biegną naczynia śledzionowe, więc wrzód może je nadżerać i wywołać śmiertelny krwotok z tętnicy śledzionowej.
 
 ## Otrzewna i więzadła (s. 231)
-Żołądek leży **wewnątrzotrzewnowo**: otrzewna pokrywa i ścianę przednią, i tylną. Wolne od otrzewnej są tylko miejsca, w których do żołądka coś dochodzi albo w których żołądek jest przyrośnięty.
-- ! **Miejsca bez otrzewnej – 2:**
-  - wąskie pasma wzdłuż krzywizny większej i mniejszej, między przyczepami krezek (tędy dochodzą naczynia i nerwy)
-  - **siodło dna** – małe trójkątne pole między wpustem a dnem, objęte blaszkami więzadła przeponowo-żołądkowego; zrasta się z przeponą
-Więzadła żołądka to po prostu fałdy otrzewnej łączące go z sąsiadami. Z krzywizny mniejszej odchodzi jedno (do wątroby), z krzywizny większej trzy, kolejno od góry: do przepony, do śledziony i do okrężnicy.
-| Więzadło | Skąd – dokąd | Co warto wiedzieć |
+Żołądek leży **wewnątrzotrzewnowo**: otrzewna pokrywa zarówno ścianę przednią, jak i tylną. Bez otrzewnej pozostają tylko dwa miejsca. Pierwsze to wąskie pasma wzdłuż krzywizny większej i mniejszej, między przyczepami krezek; tędy dochodzą do żołądka naczynia i nerwy. Drugie to niewielkie trójkątne pole między wpustem a dnem, zwane **siodłem dna**, ograniczone przyczepami obu blaszek więzadła przeponowo-żołądkowego. Pole to zrasta się z przeponą, dlatego **wpust jest najmniej ruchomą częścią żołądka**. Nieco silniej umocowany jest również odźwiernik, ponieważ dwunastnica jest przytwierdzona do tylnej ściany brzucha.
+
+Więzadła żołądka to fałdy otrzewnej, które łączą go z sąsiednimi narządami. Od krzywizny mniejszej odchodzi jedno więzadło – do wątroby. Od krzywizny większej odchodzą trzy, wszystkie pochodzące z krezki grzbietowej żołądka.
+
+| Więzadło | Przebieg | Uwagi |
 | wątrobno-żołądkowe (*lig. hepatogastricum*) | krzywizna mniejsza – wątroba | razem z więzadłem wątrobno-dwunastniczym tworzy **sieć mniejszą** |
-| przeponowo-żołądkowe (*lig. phrenicogastricum*) | dno – przepona | biegną w nim naczynia żołądkowe krótkie |
-| żołądkowo-śledzionowe (*lig. gastrolienale*) | trzon (krzywizna większa) – śledziona | biegną w nim naczynia żołądkowo-sieciowe lewe |
-| żołądkowo-okrężnicze (*lig. gastrocolicum*) | pozostała część krzywizny większej – okrężnica poprzeczna | górny odcinek **sieci większej** |
-- ~ trzy więzadła krzywizny większej pochodzą z krezki grzbietowej żołądka
+| przeponowo-żołądkowe (*lig. phrenicogastricum*) | dno – przepona | obejmuje naczynia żołądkowe krótkie |
+| żołądkowo-śledzionowe (*lig. gastrolienale*) | trzon – śledziona | biegną w nim do krzywizny naczynia żołądkowo-sieciowe lewe |
+| żołądkowo-okrężnicze (*lig. gastrocolicum*) | pozostała część krzywizny większej – okrężnica poprzeczna | górny odcinek **sieci większej**, która zstępuje stąd ku dołowi |
 
 ## Budowa ściany (s. 231–237)
->> Ściana ma ok. 2–3 mm grubości (cieńsza niż ściana przełyku, grubsza niż jelita) i **3 błony**, licząc od środka: śluzową, mięśniową i surowiczą.
+Ściana żołądka ma grubość około **2–3 mm**: jest cieńsza niż ściana przełyku, a grubsza niż ściana jelita. Składa się z trzech błon, licząc od wewnątrz: **błony śluzowej**, **błony mięśniowej** i **błony surowiczej**.
+
 ### Błona surowicza
-- **Błona surowicza** (*tunica serosa*) – gładka i lśniąca; to otrzewna trzewna
-  - na ogół ściśle zrośnięta z błoną mięśniową; luźniej tylko wzdłuż krzywizn
-### Błona mięśniowa (s. 224, 234)
-- ! **Warstwy** – podłużna (*stratum longitudinale*) i okrężna (*stratum circulare*) oraz **włókna skośne**
-- ! **Zwieracz odźwiernika** (*m. sphincter pylori*) – zgrubienie warstwy okrężnej
-- ! **Włókna skośne** – nie ma ich w szerszym paśmie ściany wzdłuż krzywizny mniejszej
-  - pogłębiają wcięcie wpustowe, które od środka wpukla się jako fałd (*plica cardiaca*) i odgranicza wpust
-- ! **Wpust nie ma zwieracza** – jego opór łatwo pokonać (odbijanie); przy wymiotach tłocznia brzuszna kieruje treść tam, gdzie opór jest najmniejszy, czyli do wpustu
-#### Jak pracuje mięśniówka
-Mięśniówka żołądka robi dwie różne rzeczy. Po pierwsze **obejmuje** pokarm, po drugie **przesuwa** go ku odźwiernikowi.
-- ! **Perystolika** – stałe napięcie mięśniówki: ściany trzonu pod małym ciśnieniem obejmują treść, więc utrzymuje się ona w żołądku mimo siły ciężkości
-  - gdy perystolika jest za słaba, treść opada ku kolanu żołądka
-- ! **Perystaltyka (ruchy robaczkowe)** – pierścieniowate zwężenia, które powoli przesuwają się ku odźwiernikowi jako fala perystaltyczna
-  - zaczynają się mniej więcej w połowie długości trzonu
-  - naraz widać 2–3 fale; lepiej zaznaczają się na krzywiźnie większej
-  - fala pogłębia się w stronę odźwiernika; najgłębsza jest w końcowym odcinku części odźwiernikowej, ok. 2 szerokości palca przed odźwiernikiem
-- **Jama (przedsionek) odźwiernika** (*antrum pylori*) – końcowy odcinek części odźwiernikowej, który to najgłębsze zwężenie chwilowo odcina jako pęcherzykowate wypuklenie; granicę stanowi *sulcus intermedius*
-  - gdy odźwiernik się otwiera, skurcz przedsionka wstrzykuje treść do dwunastnicy
-- ! **Kiedy odźwiernik się otwiera** – decyduje odruch chemiczny z błony śluzowej dwunastnicy: kwaśna treść w dwunastnicy zamyka odźwiernik, zasadowa go otwiera
->? Odźwiernik pozostaje zamknięty, dopóki kwaśna porcja z żołądka nie zostanie w dwunastnicy zobojętniona. Dzięki temu żołądek oddaje papkę pokarmową **małymi porcjami**, a nie całą naraz.
-### Błona śluzowa (s. 235–237)
-Błona śluzowa razem z tkanką podśluzową stanowi około połowy grubości ściany. Jej powierzchnia nie jest gładka: ma rzeźbę na trzech poziomach, od fałdów widocznych gołym okiem po fałdziki widoczne dopiero przez lupę. Im drobniejsza rzeźba, tym większa powierzchnia wydzielnicza.
-- ! **Tkanka podśluzowa** (*tela submucosa*) – wiotka tkanka łączna; pozwala błonie śluzowej przesuwać się względem mięśniówki i układać w fałdy
-  - błona mięśniowa nigdy nie wnika w fałdy
-  - biegną w niej większe naczynia krwionośne i limfatyczne
-- **Barwa** – u żywego różowawa z szarawym odcieniem
-- **Grubość** – największa w części odźwiernikowej, najmniejsza na dnie
-- ! **Granica z przełykiem** – na wpuście ostra, zazębiona linia oddziela błonę śluzową żołądka od białawej błony śluzowej przełyku
-- ! **Fałdy błony śluzowej** (*plicae mucosae*) – 8–10 wysokich, wężykowatych fałdów podłużnych na ścianie przedniej i tylnej; tworzy je błona śluzowa razem z tkanką podśluzową
-  - ku krzywiźnie większej coraz niższe i połączone krótkimi fałdami bocznymi
-  - w miarę wypełniania żołądka obniżają się (**rzeźba robocza**) i w końcu znikają
-  - w pustym, obkurczonym żołądku wypełniają całe światło (**rzeźba początkowa**, spoczynkowa)
-- ! **Droga żołądkowa** – wzdłuż krzywizny mniejszej, od wpustu do odźwiernika; ograniczają ją najwyższe fałdy, równoległe i niepołączone z sąsiednimi
-  - przypuszczalnie tą najkrótszą drogą spływają do jelita śluz i ślina
-- **Pólka żołądkowe** (*areae gastricae*) – drobne wyniosłości (1–6 mm) oddzielone wąskimi rowkami; leżą i na fałdach, i między nimi
-  - zależą tylko od blaszki mięśniowej błony śluzowej (*lamina muscularis mucosae*)
-- **Fałdy kosmkowate** (*plicae villosae*) – najdrobniejsza rzeźba, niewidoczna gołym okiem; pokrywają pólka żołądkowe, najwyraźniejsze w części odźwiernikowej
-- **Dołeczki żołądkowe** (*foveolae gastricae*) – drobne otworki między fałdami kosmkowatymi; na dnie każdego uchodzą gruczoły błony śluzowej
-- ~ **Gruczoły – 3 rodzaje:** wpustowe (*glandulae cardiacae*) w wąskim pasie przy wpuście; dna, czyli żołądkowe właściwe (*glandulae fundi s. gastricae propriae*) w przeważającej części błony śluzowej; odźwiernikowe (*glandulae pyloricae*) od odźwiernika do wcięcia kątowego
->? [Dlaczego żołądek prawie nie wchłania] Fałdy kosmkowate przypominają kosmki jelita, ale nie wpuklają się do światła. Kosmki jelita zanurzają się w treści pokarmowej i to one są właściwym narządem wchłaniania. Żołądek takiego narządu nie ma.
+**Błona surowicza** (*tunica serosa*) pokrywa żołądek od zewnątrz. Jest gładka i lśniąca i odpowiada otrzewnej trzewnej. Na ogół jest ściśle zrośnięta z błoną mięśniową; luźniej łączy się z nią tylko wzdłuż krzywizn, gdzie przechodzi w krezki.
+
+### Błona mięśniowa
+>! [Brak stron] W skanie, z którego korzystam, brakuje s. 232–233, na których Bochenek opisuje błonę mięśniową żołądka. Poniżej jest to, co podaje na s. 224, 234 i w streszczeniu rozdziału (s. 244). Jeśli masz książkę, uzupełnij opis warstw w dopisku.
+
+Błona mięśniowa ma **trzy warstwy**. Warstwa zewnętrzna biegnie **podłużnie** (*stratum longitudinale*), głównie wzdłuż obu krzywizn. Warstwa środkowa układa się **okrężnie** (*stratum circulare*); jej silne zgrubienie przy odźwierniku tworzy zwieracz odźwiernika. Warstwę wewnętrzną tworzą pasma **włókien skośnych**. Szersze pasmo ściany wzdłuż krzywizny mniejszej włókien skośnych nie zawiera.
+
+Włókna skośne biorą udział w ogólnej pracy mięśniówki, a ponadto pogłębiają wcięcie wpustowe. Wcięcie to wpukla się do wnętrza żołądka jako opisany wyżej fałd (*plica cardiaca*) i odgranicza wpust. W przeciwieństwie do odźwiernika **wpust nie ma zwieracza**, więc jego opór łatwo pokonać, np. przy odbijaniu. Przy wymiotach działa tłocznia brzuszna, która kieruje treść żołądka tam, gdzie opór jest najmniejszy – do wpustu.
+
+### Jak pracuje mięśniówka
+Mięśniówka żołądka wykonuje dwa rodzaje pracy.
+
+**Perystolika** to stałe napięcie mięśniówki trzonu. Dzięki niemu ściany żołądka obejmują treść pod niewielkim ciśnieniem, tak że nie stykają się ze sobą, a treść utrzymuje się w żołądku mimo działania siły ciężkości. Gdy perystolika jest niedostateczna, treść opada ku kolanu żołądka. W trzonie ta czynność odgrywa rolę główną.
+
+**Perystaltyka**, czyli ruchy robaczkowe, przesuwa treść ku odźwiernikowi. Ruchy zaczynają się mniej więcej w połowie długości trzonu jako pierścieniowate zwężenia, które powoli wędrują w stronę odźwiernika – jest to **fala perystaltyczna**. Na zdjęciu rentgenowskim widać jednocześnie dwie lub trzy fale; więcej niż trzy uważa się za objaw chorobowy. Fale są zwykle znacznie wyraźniejsze na krzywiźnie większej niż na mniejszej.
+
+Fala pogłębia się w miarę zbliżania do odźwiernika i najgłębsza jest w końcowym odcinku części odźwiernikowej, mniej więcej dwa palce przed odźwiernikiem. To najgłębsze pierścieniowate zwężenie odcina na chwilę końcowy odcinek części odźwiernikowej jako pęcherzykowate wypuklenie – **jamę**, czyli **przedsionek odźwiernika** (*antrum pylori*), wyraźnie oddzielony od odcinka bliższego (*sulcus intermedius*). Gdy odźwiernik się otworzy, skurcz przedsionka wstrzykuje jego treść do dwunastnicy.
+
+O otwieraniu odźwiernika decyduje **odruch chemiczny** z błony śluzowej dwunastnicy. Odźwiernik pozostaje zamknięty, dopóki kwaśna treść żołądka nie zostanie w dwunastnicy zobojętniona: kwaśny odczyn treści dwunastnicy zamyka odźwiernik, zasadowy – otwiera go.
+
+### Błona śluzowa i tkanka podśluzowa
+Najgłębsza warstwa ściany stanowi około **połowy jej grubości**. Składa się z błony śluzowej właściwej i z tkanki podśluzowej.
+
+**Tkanka podśluzowa** (*tela submucosa*) zbudowana jest z wiotkiej tkanki łącznej. Pozwala błonie śluzowej znacznie przesuwać się względem mięśniówki i układać się w fałdy; błona mięśniowa nigdy w te fałdy nie wnika. W tkance podśluzowej biegną większe naczynia krwionośne.
+
+**Błona śluzowa** jest u żywego różowawa, z szarawym odcieniem; po śmierci ciemnieje i mięknie. Najgrubsza jest w części odźwiernikowej, najcieńsza na dnie, gdzie najwcześniej pojawiają się zmiany pośmiertne. Na wpuście od białawej błony śluzowej przełyku oddziela ją ostra, zazębiona linia.
+
+Rzeźba błony śluzowej jest bogata i występuje na trzech poziomach: od wysokich fałdów widocznych gołym okiem, przez drobniejsze wyniosłości, aż po fałdki widoczne dopiero przez lupę. Każdy kolejny poziom powiększa powierzchnię wydzielniczą.
+
+**Fałdy błony śluzowej** (*plicae mucosae*) tworzy błona śluzowa razem z tkanką podśluzową. Jest ich 8–10; biegną wężykowato, podłużnie, na ścianie przedniej i tylnej. Najwyższe z nich leżą wzdłuż krzywizny mniejszej, równolegle do siebie i bez połączeń z sąsiednimi; ograniczają one od wpustu do odźwiernika tzw. **drogę żołądkową**. Jej znaczenie jako drogi pokarmów jest sporne; przypuszczalnie tą najkrótszą drogą spływają do jelita śluz i ślina. Ku krzywiźnie większej fałdy stają się coraz niższe i łączą się krótkimi fałdami bocznymi, skośnymi lub poprzecznymi. W miarę wypełniania się żołądka fałdy obniżają się (**rzeźba robocza**) i wreszcie znikają. W żołądku pustym i maksymalnie obkurczonym wypełniają całe jego światło (**rzeźba początkowa**).
+
+**Pólka żołądkowe** (*areae gastricae*) to drobne wyniosłości błony śluzowej właściwej, o średnicy 1–6 mm, oddzielone wąskimi rowkami różnej głębokości. Leżą zarówno na fałdach, jak i między nimi. Grubsza rzeźba fałdów powstaje głównie pod wpływem błony mięśniowej, natomiast pólka zależą wyłącznie od blaszki mięśniowej błony śluzowej (*lamina muscularis mucosae*).
+
+- ~ W niektórych chorobach pólka żołądkowe występują znacznie wyraźniej i nadają wnętrzu żołądka wygląd guzkowaty (groszkowanie).
+
+**Fałdy kosmkowate** (*plicae villosae*) to najdrobniejsza rzeźba, niewidoczna gołym okiem. Pokrywają powierzchnię pólek i są szczególnie wyraźne w części odźwiernikowej. Na przekroju przypominają kosmki jelita, ale – inaczej niż kosmki – nie wpuklają się do światła.
+
+**Dołeczki żołądkowe** (*foveolae gastricae*) to gęsto rozmieszczone otworki między fałdami kosmkowatymi, widoczne przez lupę na całej błonie śluzowej. Mają około 0,2 mm średnicy, a na dnie każdego z nich uchodzą gruczoły błony śluzowej. W części odźwiernikowej leżą szczególnie gęsto i powierzchnia błony śluzowej przypomina tam zakręty i bruzdy półkul mózgu.
+
+- ~ Gruczoły żołądka są trojakie i nazywa się je od okolic, w których przeważają: **gruczoły wpustowe** (*glandulae cardiacae*) w wąskim pasie przy wpuście, **gruczoły dna**, czyli żołądkowe właściwe (*glandulae fundi s. gastricae propriae*), w przeważającej części błony śluzowej, oraz **gruczoły odźwiernikowe** (*glandulae pyloricae*), sięgające wzdłuż krzywizny mniejszej od odźwiernika do wcięcia kątowego.
+
+>? [Dlaczego żołądek prawie nie wchłania] Kosmki jelita zanurzają się w treści pokarmowej i są właściwym narządem wchłaniania. Fałdy kosmkowate żołądka tylko je przypominają, bo nie wnikają w światło. Już z tej różnicy widać, że wchłanianie ma w żołądku znacznie mniejsze znaczenie niż w jelicie.
 
 ## Czynność żołądka (s. 239–242)
-Żołądek jest przede wszystkim **zbiornikiem**: powiększa się i zmniejsza w miarę potrzeby, a ciśnienie w jego wnętrzu na ogół się nie zmienia. Pokarm rozdrobniony i zmieszany ze śliną zamienia się tu stopniowo w **papkę pokarmową** (*chymus*).
-- ! **Czynność mechaniczna** – mięśniówka obejmuje treść (perystolika) i przesuwa ją ku odźwiernikowi (perystaltyka)
-  - sok żołądkowy przesiąka najpierw warstwy pokarmu leżące przy ścianie; one pierwsze są przesuwane ku odźwiernikowi, potem warstwy głębsze
-- ! **Czynność chemiczna** – w żołądku zaczyna się trawienie głównie **białek**
-  - sok żołądkowy (*succus gastricus*): pepsyna (trawi białka) i kwas solny (niezbędny do działania pepsyny, poza tym bakteriobójczy)
-  - śluz chroni błonę śluzową przed trawiącym działaniem soku
-- **Czas** – pokarm pozostaje w żołądku 2–4 godziny; płyny krócej
-- ~ żołądek można usunąć: trawienie przejmuje jelito, jeśli pokarm podaje się papkowaty i w małych porcjach; brakuje wtedy bakteriobójczego działania kwasu solnego
+Żołądek jest przede wszystkim **zbiornikiem**. Powiększa się lub zmniejsza zależnie od potrzeby, a ciśnienie w jego wnętrzu na ogół się przy tym nie zmienia. Pokarm, rozdrobniony i przepojony śliną w jamie ustnej, przekształca się tu stopniowo w **papkę pokarmową** (*chymus*). Czynność żołądka jest dwojaka: mechaniczna i chemiczna.
+
+**Czynność mechaniczna.** Dzięki perystolice ściana obejmuje treść, a sok żołądkowy przenika najpierw warstwy pokarmu leżące przy ścianie. Te pierwsze są przesuwane ruchami perystaltycznymi ku odźwiernikowi, a po nich warstwy głębsze. W końcu cała zawartość żołądka jest przepojona sokiem, a papka pokarmowa przechodzi przez odźwiernik **małymi porcjami**. Pokarmy pozostają w żołądku zwykle **2–4 godziny**; płyny opuszczają go szybciej.
+
+**Czynność chemiczna.** W jamie ustnej zasadowa ślina umożliwia, dzięki ptyalinie, trawienie tylko węglowodanów. W żołądku zaczyna się trawienie przede wszystkim **białek**. Żołądek czynny wydziela **sok żołądkowy** (*succus gastricus*), którego głównymi składnikami są **pepsyna** – ferment trawiący białka – oraz niezbędny do jej działania **kwas solny** (w roztworze 0,5%), który poza tym działa bakteriobójczo. Gruczoły żołądka wydzielają też ferment rozkładający białko mleka (kazeinę) i lipazę rozkładającą tłuszcze. W czasie spoczynku nabłonek błony śluzowej wydziela śluz, który chroni ją przed trawiącym działaniem soku.
+
+- ~ Czynność trawienną żołądka może przejąć jelito, jeśli doprowadza się do niego pokarmy papkowate i w małych porcjach, tak jak robi to żołądek. Żołądek można więc usunąć. Brakuje wtedy jednak bakteriobójczego działania kwasu solnego, a ponadto żołądek wydziela substancje niezbędne do czynności narządów krwiotwórczych.
 
 ## Naczynia żołądka (s. 242–244)
->> Tętnice biegną wzdłuż krzywizn i tworzą **dwa wieńce**: na krzywiźnie mniejszej tętnice żołądkowe, na większej żołądkowo-sieciowe. Wszystkie pochodzą z trzech gałęzi tętnicy trzewnej. Cała krew żylna odpływa do **żyły wrotnej**.
 ### Tętnice
+Tętnice żołądka pochodzą ze wszystkich trzech gałęzi **pnia trzewnego** (*truncus coeliacus*; w t. III: tętnica trzewna): tętnicy żołądkowej lewej, tętnicy wątrobowej wspólnej (w t. III: tętnica wątrobna) i tętnicy śledzionowej. Biegną wzdłuż krzywizn i tworzą na nich **dwa wieńce tętnicze**.
+
 @fig zoladek-tetnice | Tętnice żołądka: dwa wieńce wzdłuż krzywizn
 | Tętnica | Gdzie biegnie | Skąd odchodzi |
-| żołądkowa lewa | krzywizna mniejsza | tętnica trzewna |
-| żołądkowa prawa | krzywizna mniejsza | tętnica wątrobna |
-| żołądkowo-sieciowa prawa | krzywizna większa | tętnica żołądkowo-dwunastnicza (od wątrobnej) |
-| żołądkowo-sieciowa lewa | krzywizna większa | tętnica śledzionowa |
-| żołądkowe krótkie | dno | końcowy odcinek tętnicy śledzionowej |
-- ! **Wieniec krzywizny mniejszej** – tętnica żołądkowa lewa zespala się z prawą; biegną tuż przy krzywiźnie
-- ! **Wieniec krzywizny większej** – tętnica żołądkowo-sieciowa lewa zespala się z prawą; biegną 1–2 cm od krzywizny, między blaszkami przedniej ściany sieci większej
-- **Tętnica żołądkowo-sieciowa lewa** – dochodzi do żołądka w więzadle żołądkowo-śledzionowym
-- **Tętnice żołądkowe krótkie** – biegną w więzadle przeponowo-żołądkowym, powyżej tętnicy żołądkowo-sieciowej lewej
->? Tętnice krzywizny większej trzymają się od niej dalej (1–2 cm) niż tętnice krzywizny mniejszej, bo krzywizna większa znacznie bardziej zmienia kształt przy wypełnianiu żołądka.
+| żołądkowa lewa (*a. gastrica sinistra*) | krzywizna mniejsza | pień trzewny |
+| żołądkowa prawa (*a. gastrica dextra*) | krzywizna mniejsza | tętnica wątrobowa właściwa (w t. III: „od tętnicy wątrobnej”) |
+| żołądkowo-sieciowa prawa (*a. gastroepiploica dextra*) | krzywizna większa | tętnica żołądkowo-dwunastnicza, gałąź tętnicy wątrobowej wspólnej |
+| żołądkowo-sieciowa lewa (*a. gastroepiploica sinistra*) | krzywizna większa | tętnica śledzionowa |
+| żołądkowe krótkie (*aa. gastricae breves*) | dno | końcowy odcinek tętnicy śledzionowej |
+
+**Wieniec krzywizny mniejszej** tworzą tętnica żołądkowa lewa i prawa, które się ze sobą zespalają. **Wieniec krzywizny większej** tworzą tętnica żołądkowo-sieciowa lewa i prawa, również zespolone. Tętnica żołądkowo-sieciowa lewa dochodzi do żołądka w więzadle żołądkowo-śledzionowym, a dalej biegnie, podobnie jak prawa, między obiema blaszkami przedniej ściany sieci większej.
+
+Odległość tętnic od krzywizn zależy od wypełnienia żołądka. Tętnice żołądkowe leżą tuż przy krzywiźnie mniejszej albo nawet do niej przylegają. Tętnice żołądkowo-sieciowe biegną 1–2 cm od krzywizny większej, ponieważ krzywizna ta znacznie silniej zmienia kształt.
+
+Dno żołądka zaopatrują **tętnice żołądkowe krótkie**. Odchodzą w zmiennej liczbie od końcowego odcinka tętnicy śledzionowej i biegną w więzadle przeponowo-żołądkowym, powyżej tętnicy żołądkowo-sieciowej lewej.
+
+W ścianie żołądka wszystkie gałązki tętnicze leżą najpierw w tkance podsurowiczej. Następnie przebijają warstwę podłużną mięśniówki i tworzą między nią a warstwą okrężną sieć o szerokich oczkach. Druga, drobniejsza sieć leży w tkance podśluzowej; z niej liczne drobne gałązki biegną do błony śluzowej i splotami włosowatymi oplatają gruczoły aż do nabłonka.
+
+- ~ Dobre ukrwienie błony śluzowej jest warunkiem jej prawidłowej czynności; znaczne zmniejszenie dopływu krwi osłabia odporność nabłonka na trawiące działanie soku. Nie ustalono z pewnością, czy sieć tętnicza krzywizny mniejszej i ściany tylnej jest rzadsza niż w pozostałych częściach żołądka; sprawa ta zasługuje na uwagę, bo właśnie tam wrzody występują częściej.
+
 ### Żyły
 @fig zoladek-zyly | Żyły żołądka: trzy drogi do żyły wrotnej
-Większe żyły towarzyszą tętnicom. Wszystkie kończą się w żyle wrotnej, ale trzema różnymi drogami:
-- ! **Do żyły śledzionowej** – żyła żołądkowo-sieciowa lewa i żyły żołądkowe krótkie
-- ! **Do żyły krezkowej górnej** – żyła żołądkowo-sieciowa prawa
-- ! **Bezpośrednio do żyły wrotnej** – żyła wieńcowa żołądka (biegnie z tętnicą żołądkową lewą) i żyła odźwiernikowa (biegnie z tętnicą żołądkową prawą)
->! [Połączenie żyły wrotnej z żyłą główną górną] Żyła wieńcowa żołądka zespala się w okolicy wpustu z żyłami przełyku, a te przez żyły nieparzyste uchodzą do żyły głównej górnej. W chorobie krew może tędy omijać wątrobę. Żyły błony śluzowej przełyku są wtedy żylakowato poszerzone i łatwo krwawią.
-### Naczynia chłonne
-Chłonka odpływa wzdłuż tętnic. Żołądek dzieli się na **3 obszary**, każdy ze swoimi pierwszymi węzłami; wszystkie trzy drogi spotykają się w węzłach trzewnych.
-| Obszar | Pierwsze węzły | Dalej |
-| krzywizna mniejsza z przylegającą połową obu ścian | żołądkowe górne (*lymphonodi gastrici superiores*), wzdłuż krzywizny mniejszej | wzdłuż tętnicy żołądkowej lewej do węzłów trzewnych |
-| krzywizna większa (bez części górnej) i odźwiernik | żołądkowe dolne (*lymphonodi gastrici inferiores*), wzdłuż krzywizny większej i za odźwiernikiem | wzdłuż tętnicy wątrobnej do węzłów trzewnych |
-| dno i część trzonu | trzustkowo-śledzionowe (*lymphonodi pancreaticolienales*), wzdłuż tętnicy śledzionowej | do węzłów trzewnych |
-- ! **Węzły trzewne** (*nodi coeliaci*) – wokół tętnicy trzewnej; druga zapora; z nich chłonka płynie do przewodu piersiowego
-- **Znaczenie** – tymi drogami szerzą się przerzuty raka żołądka
+Żyły zaczynają się naczyniami włosowatymi, które otaczają dołeczki żołądkowe i oplatają gruczoły. Większe żyły biegną razem z tętnicami. Cała krew żylna żołądka trafia do **żyły wrotnej**, ale trzema drogami:
+
+| Żyła | Biegnie z | Uchodzi do |
+| żołądkowo-sieciowa lewa | tętnicą żołądkowo-sieciową lewą | żyły śledzionowej |
+| żołądkowe krótkie | tętnicami żołądkowymi krótkimi | żyły śledzionowej |
+| żołądkowo-sieciowa prawa | tętnicą żołądkowo-sieciową prawą | żyły krezkowej górnej |
+| żołądkowa lewa (*v. gastrica sinistra*; w t. III: żyła wieńcowa żołądka) | tętnicą żołądkową lewą | bezpośrednio do żyły wrotnej |
+| żołądkowa prawa (*v. gastrica dextra*; w t. III: żyła odźwiernikowa) | tętnicą żołądkową prawą | bezpośrednio do żyły wrotnej |
+
+Żyła śledzionowa i żyła krezkowa górna uchodzą z kolei do żyły wrotnej.
+
+>! [Połączenie żyły wrotnej z żyłą główną górną] W okolicy wpustu żyła żołądkowa lewa zespala się z żyłami przełyku, które przez żyły nieparzyste uchodzą do żyły głównej górnej. Powstaje w ten sposób połączenie układu żyły wrotnej z układem żyły głównej górnej. W stanach chorobowych krew omija tędy wątrobę; żyły błony śluzowej przełyku są wtedy żylakowato poszerzone, łatwo krwawią i widać je przez wziernik przełykowy.
+
+>> Żołądek ma dwie ściany (przednią i tylną), dwie krzywizny (większą i mniejszą) i dwa otwory: wpust (*cardia*) i odźwiernik (*pylorus*). Części: część wpustowa, dno (biegun górny, bańka powietrzna), trzon, część odźwiernikowa; granicę trzonu i części odźwiernikowej wyznacza wcięcie kątowe, a naprzeciw niego kolano. U żywego w postawie stojącej żołądek ma kształt haka. Leży w podżebrzu lewym i nadpępczu, wewnątrzotrzewnowo; bez otrzewnej są pasma wzdłuż krzywizn i siodło dna. Więzadła: wątrobno-żołądkowe, przeponowo-żołądkowe, żołądkowo-śledzionowe i żołądkowo-okrężnicze. Ściana: błona śluzowa (fałdy, pólka, fałdy kosmkowate, dołeczki), mięśniowa (podłużna, okrężna, skośna; zwieracz odźwiernika, wpust bez zwieracza) i surowicza. Tętnice z trzech gałęzi pnia trzewnego tworzą dwa wieńce wzdłuż krzywizn; żyły uchodzą do żyły wrotnej, a żyła żołądkowa lewa łączy się przy wpuście z żyłami przełyku.

@@ -204,3 +204,11 @@ Stan w chwili przerwania: narzady-meskie.md (stara forma) napisane, NIEopublikow
 ## Wersja 24 (15.12) – gładkie pismo, różowy tusz
 - Kreski rysowane krzywymi (kwadratowe przez środki odcinków) zamiast łamanej – na płótnie i w zapisanym SVG (dotyczy też starych dopisków). Bieżąca kreska na osobnym płótnie `.an-live`; ostrość do 3×.
 - Kolor dopisków: `--ann:#c2306f` (malinowy róż) zamiast pomarańczowego `#b8623a`.
+
+## 15.12 – rozdziały 1–11 prozą (OPUS – wyjątek zatwierdzony przez użytkownika) – v25
+- Użytkownik: „potrzebuję tego teraz, więc ma to zrobić 3 agentów Opus, a Fable je jutro zweryfikuje”. Limit Fable odnowi się 16.12 ok. 18:00 (17:00 UTC).
+- Opus (3 agentów) przepisał na prozę: przewod-ogolnie, jama-ustna, zeby, slinianki (A); jezyk, podniebienie, gardlo, przelyk (B); zoladek, jelito-cienkie, jelito-grube (C). Zlecenie: work/brief_proza_1_11.md.
+- **ZADANIE DLA FABLE (16.12): zweryfikować te 11 rozdziałów z Bochenkiem** – raporty z wątpliwościami: work/raport_proza_opus_A.md, _B.md, _C.md (kopie w repo: brzuszek/raporty/).
+- Słownik EN: +75 haseł (work/en/add_opus2.py → work/en_add_opus2.json); build: 0 brakujących.
+- Wszystkie 23 rozdziały są teraz prozą. Testy: smoke OK, bz_all OK (115 pytań), work/chk_rozdz.js – 11 rozdziałów × 320/390/1280: 0 przewijania w bok, 0 błędów.
+- Strona wspólna „Anatomium” (artefakt https://claude.ai/artifact/UuHh1myMZ3dN9u5NG8xr1z; źródła scratchpad/hub, repo anatomium/): po każdej publikacji Brzuszka uruchomić `python3 -I hub/build_hub.py` i opublikować hub z files {"brzuszek/index.html": hub/out/brzuszek/index.html}. Klucze zapisu Brzuszka w hubie: „brzuszek:*” (zamiana z „naczyniarum”).

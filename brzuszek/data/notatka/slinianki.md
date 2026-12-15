@@ -2,98 +2,144 @@
 @vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
 @order 4
 
-## Gruczoły jamy ustnej – przegląd (s. 84)
->> Są **trzy pary dużych ślinianek** (przyuszna, podżuchwowa, podjęzykowa) i liczne **małe gruczoły** w błonie śluzowej. Każdą dużą śliniankę opisuje się tak samo: położenie, przewód i miejsce ujścia, naczynia.
+## Gruczoły ślinowe – przegląd (s. 84)
+Do jamy ustnej uchodzi wiele gruczołów, zwanych **śliniankami** albo **gruczołami ślinowymi**; ich wydzielinę nazywa się śliną. Trzy pary są szczególnie duże: **ślinianki przyuszne**, **ślinianki podszczękowe**, czyli podżuchwowe, oraz **ślinianki podjęzykowe**. Leżą one poza ścianą jamy ustnej i łączą się z nią długimi przewodami. Przeciwstawia się im liczne **małe gruczoły ślinowe** – grudki zwykle nie większe od ziarna grochu, rozsiane w błonie śluzowej jamy ustnej.
+
+Małe gruczoły dzieli się według miejsca występowania:
+- **w przedsionku jamy ustnej** – gruczoły wargowe, policzkowe i trzonowe;
+- **w jamie ustnej właściwej** – gruczoły językowe (przednie, tylne i boczne) oraz gruczoły podniebienne.
+
+Gruczoły ślinowe wydzielają ślinę śluzową albo surowiczą, bogatą w białko, albo oba rodzaje naraz. Według rodzaju wydzieliny dzieli się je na trzy grupy.
+
+| Wydzielina | Gruczoły |
+| czysto surowicza | przyusznica, gruczoły językowe Ebnera |
+| czysto śluzowa | gruczoły podniebienne, gruczoły nasady języka |
+| mieszana | gruczoły wargowe, policzkowe i trzonowe, gruczoł językowy przedni (Blandin-Nuhna), ślinianka podjęzykowa i podszczękowa |
 
 | Ślinianka | Waga | Gdzie leży | Przewód uchodzi | Wydzielina |
 | przyuszna | 20–30 g | przed uchem, na gałęzi żuchwy i w dole zażuchwowym | w przedsionku, na wysokości 2. górnego zęba trzonowego | wyłącznie surowicza |
-| podżuchwowa (podszczękowa) | 10–15 g | w trójkącie podżuchwowym, pod mięśniem żuchwowo-gnykowym | na brodawce podjęzykowej | mieszana, głównie surowicza |
-| podjęzykowa | 3–5 g | na dnie jamy ustnej, nad mięśniem żuchwowo-gnykowym | na brodawce podjęzykowej i wzdłuż fałdu podjęzykowego | mieszana, głównie śluzowa |
-
-### Małe gruczoły ślinowe
-- ! **W przedsionku jamy ustnej** – gruczoły wargowe, policzkowe i trzonowe
-- ! **W jamie ustnej właściwej** – gruczoły językowe (przednie, tylne i boczne) oraz gruczoły podniebienne
-- ~ wielkość: zwykle nie większe od ziarna grochu
+| podszczękowa (podżuchwowa) | 10–15 g | w tylnej części trójkąta podżuchwowego, pod mięśniem żuchwowo-gnykowym | na brodawce podjęzykowej | mieszana, głównie surowicza |
+| podjęzykowa | 3–5 g | na dnie jamy ustnej, na mięśniu żuchwowo-gnykowym, pod błoną śluzową | na brodawce podjęzykowej i wzdłuż fałdu podjęzykowego | mieszana, głównie śluzowa |
 
 ## Ślinianka przyuszna (s. 84–88)
-Ślinianka przyuszna, czyli przyusznica (*glandula parotis*), jest największą ślinianką. Jest miękka i w warunkach prawidłowych nie da się jej wyczuć, nawet w części leżącej powierzchownie na twarzy.
+**Ślinianka przyuszna**, czyli **przyusznica** (*glandula parotis*), jest największą ślinianką (20–30 g). Ma barwę szarożółtą, niewiele różniącą się od otaczającej tkanki tłuszczowej. Jest miękka i prawidłowo nie daje się wyczuć, nawet w części leżącej powierzchownie na twarzy. Jest jedynym dużym gruczołem ślinowym o wydzielinie wyłącznie surowiczej.
+
+- ~ W niektórych chorobach, np. w śwince (zapaleniu przyusznicy), gruczoł obrzmiewa i nadaje twarzy charakterystyczny wygląd.
 
 ### Położenie i części
-- ! **Położenie** – na bocznej stronie głowy, bezpośrednio przed uchem i przednim brzegiem mięśnia mostkowo-obojczykowo-sutkowego
-- ! **Część powierzchowna** – spłaszczona, trójkątna; leży na gałęzi żuchwy i tylnym odcinku mięśnia żwacza
-  - podstawa trójkąta sięga prawie do łuku jarzmowego, wierzchołek (*processus cervicalis*) do okolicy kąta żuchwy
-- ! **Część głęboka** (*processus retromandibularis*) – ukryta w dole zażuchwowym
-- **Torebka** – dość mocna powięź; ku przodowi przechodzi na mięsień żwacz; jej przegrody dzielą gruczoł na zraziki
+Przyusznica leży na bocznej stronie głowy, bezpośrednio przed uchem i przed przednim brzegiem mięśnia mostkowo-obojczykowo-sutkowego. Odróżnia się w niej dwie części:
+- **część powierzchowną** – spłaszczoną, lekko wypukłą, trójkątną, leżącą na gałęzi żuchwy i na tylnym odcinku mięśnia żwacza; podstawa trójkąta sięga ku górze prawie do łuku jarzmowego, a wierzchołek, czyli **wyrostek szyjny** (*processus cervicalis*), schodzi do okolicy kąta żuchwy, gdzie nieraz styka się ze ślinianką podszczękową; jest to najstarsza rozwojowo część gruczołu;
+- **część głęboką** (*processus retromandibularis*) – ukrytą w dole zażuchwowym.
 
-### Dół zażuchwowy
-- ! **Dół zażuchwowy** (*fossa retromandibularis*) – zagłębienie za gałęzią żuchwy, w którym leży głęboka część przyusznicy
-- **Z przodu** – gałąź żuchwy i mięsień skrzydłowy wewnętrzny
-- **Z tyłu** – wyrostek sutkowaty i mięsień mostkowo-obojczykowo-sutkowy
-- **Z góry** – przewód słuchowy zewnętrzny
-- **Przyśrodkowo** – wyrostek rylcowaty z mięśniami, które się na nim zaczynają; dalej przestrzeń przygardłowa (*spatium parapharyngeum*)
+Przy otwieraniu ust, zwłaszcza w czasie mowy i żucia, kąt żuchwy uciska gruczoł i jakby go masuje; ślina może wtedy wydostawać się z przewodu „wystrzałowo”.
+
+### Dół zażuchwowy i przestrzeń przygardłowa
+**Dół zażuchwowy** (*fossa retromandibularis*) ograniczają:
+- **z przodu** – gałąź żuchwy i mięsień skrzydłowy wewnętrzny;
+- **z tyłu** – wyrostek sutkowaty i mięsień mostkowo-obojczykowo-sutkowy;
+- **z góry** – przewód słuchowy zewnętrzny;
+- **przyśrodkowo** – wyrostek rylcowaty kości skroniowej z mięśniami, które się na nim zaczynają.
+
+Przyusznica często przekracza tę granicę i wysyła przyśrodkowo wyrostek, który sięga prawie do bocznej ściany gardła, wchodząc do **przestrzeni przygardłowej** (*spatium parapharyngeum*). Przestrzeń ta graniczy z tyłu z powięzią przedkręgową, przyśrodkowo z gardłem, z przodu z mięśniem skrzydłowym wewnętrznym i gałęzią żuchwy, a bocznie z torebką przyusznicy i z wyrostkiem rylcowatym oraz jego mięśniami.
+
+### Torebka i komora przyusznicy
+Przyusznicę obejmuje dość mocna powięź – **torebka**, która ku przodowi przechodzi na mięsień żwacz. Od torebki wnikają w głąb liczne przegrody, dzielące gruczoł na zraziki. Torebka ogranicza **komorę przyusznicy** i łączy się z powięziami sąsiednich mięśni. Na przekroju poziomym komora jest nieregularnie czworokątna.
+
+| Ściana komory | Z czym graniczy |
+| przednia | boczna powierzchnia mięśnia żwacza, gałąź żuchwy za nim, tylny brzeg mięśnia skrzydłowego wewnętrznego |
+| tylna | mięsień mostkowo-obojczykowo-sutkowy i tylny brzusiec mięśnia dwubrzuścowego; sięga do wyrostka sutkowatego |
+| przyśrodkowa | wyrostek rylcowaty z jego mięśniami; łączy się z przestrzenią przygardłową |
+| boczna | leży powierzchownie, pod tkanką tłuszczową podskórną; powięź jest tu słabsza |
+| górne zamknięcie | przed małżowiną sięga prawie do łuku jarzmowego; z tyłu przylega do torebki stawu żuchwowego i do przewodu słuchowego zewnętrznego |
+| dolne zamknięcie | oddziela komorę przyusznicy od komory ślinianki podszczękowej |
+
+- ~ Przy przewodzie słuchowym torebka jest bardzo cienka: powiększona przyusznica może uciskać chrzęstny przewód słuchowy, a choroby gruczołu mogą przechodzić na staw żuchwowy.
 
 ### Co przechodzi przez przyusznicę
-- ! **Zawartość komory przyusznicy – 4**, od głębi ku powierzchni:
-  - tętnica szyjna zewnętrzna – najgłębiej; w miąższu oddaje gałęzie
-  - żyła twarzowa tylna – bocznie od tętnicy
-  - nerw twarzowy – najbardziej powierzchownie; jego gałęzie tworzą w gruczole splot przyuszniczy
-  - liczne węzły i naczynia chłonne
+Gruczoł wypełnia komorę prawie całkowicie. Oprócz niego w komorze leżą, od głębi ku powierzchni:
+- **tętnica szyjna zewnętrzna** – najgłębiej; w miąższu gruczołu oddaje tętnicę uszną tylną, tętnicę poprzeczną twarzy, tętnicę skroniową powierzchowną i tętnicę szczękową (w t. III: szczękową wewnętrzną);
+- **żyła zażuchwowa** (w t. III: twarzowa tylna) – bocznie od tętnicy; biegnie ku dołowi za gałęzią żuchwy;
+- **nerw twarzowy** – najbardziej powierzchownie; jego gałęzie końcowe tworzą w gruczole **splot przyuszniczy**.
 
->! [Klinicznie] Gałęzie nerwu twarzowego rozchodzą się w gruczole promieniście od małżowiny usznej. Usunięcie przyusznicy bez uszkodzenia splotu jest niewykonalne, a cięcia prowadzi się wzdłuż tych promieni.
+Leżą tu także węzły chłonne (układu chłonnego w tym podręczniku nie omawiamy).
+
+>! [Klinicznie] Usunięcie przyusznicy bez uszkodzenia splotu nerwu twarzowego jest niewykonalne. Gałęzie splotu rozchodzą się promieniście od małżowiny usznej, dlatego cięcia prowadzi się wzdłuż tych promieni.
 
 ### Przewód ślinianki przyusznej
-- ! **Przewód ślinianki przyusznej** (*ductus parotideus*) – długość 3–5 cm, grubość 2–4 mm; wąskie światło, gruba ściana bez włókien mięśniowych
-- ! **Przebieg – 4 etapy:**
-  - wychodzi na przednim brzegu gruczołu
-  - biegnie poprzecznie ku przodowi po mięśniu żwaczu, ok. 1 cm poniżej łuku jarzmowego
-  - zagina się prawie pod kątem prostym w głąb, wokół przedniego obwodu poduszeczki tłuszczowej policzka
-  - przebija skośnie mięsień policzkowy i wchodzi pod błonę śluzową przedsionka
-- ! **Ujście** – brodawka ślinowa górna (*papilla salivaris superior*), na wysokości 2. górnego zęba trzonowego
-- ~ **Ślinianka przyuszna dodatkowa** (*glandula parotis accessoria*) – kilka lub kilkanaście zrazików przy odcinku przewodu leżącym na żwaczu
+**Przewód ślinianki przyusznej**, czyli **przewód przyuszniczy** (*ductus parotideus s. Stenoni*), czyli przewód Stenona, łączy gruczoł z jamą ustną. Ma 3–5 cm długości i 2–4 mm grubości, wąskie światło i grubą ścianę, która – jak ściany przewodów wszystkich dużych ślinianek – nie zawiera włókien mięśniowych.
 
-### Naczynia
-- ! **Tętnice** – gałązki tętnicy szyjnej zewnętrznej i tętnicy skroniowej powierzchownej
-- **Żyły** – do żyły twarzowej tylnej; ta zwykle łączy się z żyłą twarzową przednią we wspólny pień uchodzący do żyły szyjnej wewnętrznej
-- **Chłonka** – do węzłów szyjnych głębokich górnych i powierzchownych
+Przewód wychodzi z gruczołu na jego brzegu przednim i biegnie poprzecznie do przodu po mięśniu żwaczu, mniej więcej 1 cm poniżej łuku jarzmowego. Przy przednim brzegu żwacza zagina się prawie pod kątem prostym w głąb, okrąża przedni obwód poduszeczki tłuszczowej policzka (Bichata), przebija skośnie ku przodowi mięsień policzkowy i dostaje się pod błonę śluzową przedsionka. Uchodzi na małej wyniosłości błony śluzowej – **brodawce ślinowej górnej** (*papilla salivaris superior*) – na wysokości drugiego górnego zęba trzonowego.
 
-## Ślinianka podżuchwowa (s. 88–91)
-Ślinianka podszczękowa albo podżuchwowa (*glandula submaxillaris s. submandibularis*) jest znacznie mniejsza od przyusznicy, za to wyraźnie twardsza. Dlatego da się ją wyczuć zarówno przez skórę, jak i palcem włożonym między język a żuchwę.
+Przy odcinku przewodu leżącym na żwaczu bywa kilka lub kilkanaście oddzielnych zrazików o budowie przyusznicy – **ślinianka przyuszna dodatkowa** (*glandula parotis accessoria*).
 
-- ! **Położenie** – w tylnej części trójkąta podżuchwowego (*trigonum submandibulare*), między żuchwą a oboma brzuścami mięśnia dwubrzuścowego; pod mięśniem żuchwowo-gnykowym
-- **Pokrycie** – skóra, mięsień szeroki szyi, powięź szyi powierzchowna (blaszka zewnętrzna)
-- **Komora** – od góry i boku kostna ściana trzonu żuchwy (dołek podszczękowy, *fovea submaxillaris*), od dołu i od strony przyśrodkowej blaszki powięzi szyi
-- **Powierzchnia przyśrodkowa** – przylega do mięśnia żuchwowo-gnykowego i gnykowo-językowego
-- ! **Wyrostek górny** – wypustka gruczołu, która razem z przewodem okrąża tylny brzeg mięśnia żuchwowo-gnykowego i wchodzi do okolicy podjęzykowej
+### Naczynia przyusznicy
+Tętnice przyusznicy są gałązkami **tętnicy szyjnej zewnętrznej** i jej gałęzi – **tętnicy skroniowej powierzchownej**. Żyły uchodzą do **żyły zażuchwowej** (w t. III: twarzowej tylnej), która zwykle łączy się z żyłą twarzową (w t. III: twarzową przednią) i wspólnym pniem (w t. III: żyła twarzowa wspólna) uchodzi do żyły szyjnej wewnętrznej.
 
->? Ślinianka podżuchwowa i podjęzykowa tworzą jedną masę gruczołową w kształcie leżącej litery U, zagiętą wokół tylnego brzegu mięśnia żuchwowo-gnykowego. Nad mięśniem leży ślinianka podjęzykowa z wyrostkiem górnym podżuchwowej, pod mięśniem główna część podżuchwowej.
+## Ślinianka podszczękowa (s. 88–92)
+**Ślinianka podszczękowa** albo **podżuchwowa** (*glandula submaxillaris s. submandibularis*) jest znacznie mniejsza od przyusznicy (10–15 g). Ma kształt nieregularnego, trójściennego graniastosłupa, spłaszczonego od strony bocznej, o długiej osi biegnącej mniej więcej równolegle do żuchwy. W spoczynku jest szarożółtawa, w czasie pracy szaroróżowa, a przy silnym ukrwieniu czerwona. Jest wyraźnie twardsza od przyusznicy, dlatego można ją wyczuć przez skórę, a także palcem wprowadzonym do jamy ustnej między język a żuchwę, w kierunku kąta żuchwy, przy jednoczesnym ucisku skóry od dołu drugą ręką. Jest gruczołem mieszanym, wydzielającym głównie ślinę surowiczą.
 
-### Przewód ślinianki podżuchwowej
-- ! **Przewód ślinianki podszczękowej** (*ductus submaxillaris*) – długi, 5–6 cm; ściany znacznie cieńsze niż przewodu przyuszniczego
-- ! **Przebieg** – wychodzi z wewnętrznej powierzchni tylnej połowy gruczołu, zagina się wokół tylnego brzegu mięśnia żuchwowo-gnykowego, biegnie nad tym mięśniem ku przodowi, po przyśrodkowej stronie ślinianki podjęzykowej
-- ! **Ujście** – brodawka albo mięsko podjęzykowe (*papilla s. caruncula sublingualis*), na dnie jamy ustnej, za przyśrodkowym dolnym siekaczem; zwykle wspólnie z przewodem podjęzykowym większym
+### Położenie i komora
+Ślinianka wypełnia tylną część **trójkąta podżuchwowego** (*trigonum submandibulare*) – wgłębienia między żuchwą a oboma brzuścami mięśnia dwubrzuścowego. Leży pod przeponą jamy ustnej, czyli pod mięśniem żuchwowo-gnykowym. Z zewnątrz pokrywają ją powięź szyi powierzchowna (blaszka zewnętrzna), mięsień szeroki szyi i skóra. Na przekroju czołowym jest trójkątna: podstawa zwraca się ku żuchwie, wierzchołek ku kości gnykowej.
 
-### Naczynia
-- ! **Tętnice** – gałązki tętnicy twarzowej (w t. III: szczękowej zewnętrznej) i tętnicy językowej
-  - tętnica twarzowa żłobi głęboką bruzdę na powierzchni gruczołu zwróconej do żuchwy
-- **Żyły** – głównie do żyły językowej
-- ! **Chłonka** – węzły podżuchwowe (*nodi lymphatici submandibulares*) na torebce gruczołu; dalej do węzłów szyjnych głębokich górnych
+| Powierzchnia | Z czym graniczy |
+| górno-boczna | wewnętrzna powierzchnia trzonu żuchwy poniżej kresy żuchwowo-gnykowej; wyciska na niej słaby **dołek podszczękowy** (*fovea submaxillaris*) |
+| dolno-boczna | blaszka zewnętrzna powięzi szyi powierzchownej |
+| przyśrodkowa | mięsień żuchwowo-gnykowy i mięsień gnykowo-językowy; pokryta cienką blaszką wewnętrzną powięzi szyi powierzchownej |
+
+Ślinianka leży więc w **komorze kostno-włóknistej**: od góry i z boku ogranicza ją kość trzonu żuchwy, od dołu i przyśrodkowo – obie blaszki powięzi szyi powierzchownej, które ją obejmują i tworzą jej torebkę. Duży gruczoł może przekraczać granice trójkąta: przykrywa wtedy część tylnego brzuśca mięśnia dwubrzuścowego i róg większy kości gnykowej i sięga do wyrostka szyjnego przyusznicy.
+
+### Wyrostek górny i połączenie ze ślinianką podjęzykową
+W przyśrodkowej ścianie komory, przy tylnym brzegu mięśnia żuchwowo-gnykowego, na mięśniu gnykowo-językowym, jest szczelina, która łączy komorę ślinianki z okolicą podjęzykową. Przez tę szczelinę wnika wypustka ślinianki – **wyrostek górny** – razem z przewodem gruczołu. Okrąża ona tylny brzeg mięśnia żuchwowo-gnykowego, dochodzi do okolicy podjęzykowej i przylega do tylnego końca ślinianki podjęzykowej.
+
+Ślinianka podszczękowa i podjęzykowa tworzą więc jedną masę gruczołową, zagiętą haczykowato, w kształcie leżącej litery U, wokół tylnego brzegu mięśnia żuchwowo-gnykowego. Powyżej mięśnia leży ślinianka podjęzykowa z wyrostkiem górnym ślinianki podszczękowej, poniżej – główna część ślinianki podszczękowej.
+
+### Przewód ślinianki podszczękowej
+**Przewód ślinianki podszczękowej** (*ductus submaxillaris s. Whartoni*), czyli przewód Whartona, wychodzi z powierzchni przyśrodkowej tylnej połowy gruczołu i zagina się wokół tylnego brzegu mięśnia żuchwowo-gnykowego. Dalej biegnie nad tym mięśniem, bocznie od mięśnia gnykowo-językowego i bródkowo-językowego, a potem do przodu wzdłuż przyśrodkowej strony ślinianki podjęzykowej. Uchodzi czasem samodzielnie, zwykle jednak wspólnie z przewodem podjęzykowym większym, na **brodawce**, czyli **mięsku podjęzykowym** (*papilla s. caruncula sublingualis*). Brodawka leży na dnie jamy ustnej, ku tyłowi od dolnego siekacza przyśrodkowego.
+
+Przewód ma 5–6 cm długości; ta długa droga odzwierciedla drogę rozwojową gruczołu. Jego ściany są znacznie cieńsze niż ściany przewodu przyuszniczego. Na mięśniu gnykowo-językowym przewód leży między nerwem językowym a nerwem podjęzykowym; przy przednim brzegu tego mięśnia nerw językowy okrąża go od strony bocznej i od dołu.
+
+### Naczynia ślinianki podszczękowej
+**Tętnice** są gałązkami **tętnicy twarzowej** (w t. III: szczękowej zewnętrznej) i **tętnicy językowej**. Tętnica twarzowa, przechodząc z trójkąta podżuchwowego na przedni brzeg mięśnia żwacza, żłobi głęboką bruzdę na powierzchni gruczołu zwróconej do żuchwy.
+
+**Żyły.** Na powierzchni dolno-bocznej gruczołu, między torebką a mięśniem szerokim szyi, zstępuje z twarzy na szyję **żyła twarzowa** (w t. III: twarzowa przednia). Na powierzchni przyśrodkowej, między torebką a mięśniem gnykowo-językowym, leży zwykle **żyła językowa** – do niej odpływa większość krwi żylnej gruczołu. Żyła językowa uchodzi do żyły szyjnej wewnętrznej.
 
 ## Ślinianka podjęzykowa (s. 92–93)
-- ! **Ślinianka podjęzykowa** (*glandula sublingualis*) – najmniejsza z dużych ślinianek; leży na dnie jamy ustnej, na mięśniu żuchwowo-gnykowym, pod błoną śluzową
-- ! **Fałd podjęzykowy** (*plica sublingualis*) – podłużny fałd błony śluzowej dna jamy ustnej, który wywołuje górny brzeg gruczołu
-- **Sąsiedztwo** – bocznie trzon żuchwy (*fovea sublingualis*); przyśrodkowo mięsień bródkowo-językowy, od którego oddziela ją przewód ślinianki podżuchwowej
-- **Torebka** – brak; tylko luźna tkanka łączna
-- ! **Składa się z dwóch części:**
-  - ślinianka podjęzykowa większa (*glandula sublingualis major*) – część przednia, gruczoł główny
-  - ślinianki podjęzykowe mniejsze (*glandulae sublinguales minores*) – 5–20 oddzielnych gruczołków z własnymi przewodami
+**Ślinianka podjęzykowa** (*glandula sublingualis*) jest najmniejszą z trzech dużych ślinianek (3–5 g). Leży na dnie jamy ustnej, na mięśniu żuchwowo-gnykowym, przykryta od góry błoną śluzową, i przylega bezpośrednio do trzonu żuchwy po obu stronach spojenia. Jest wydłużona od przodu do tyłu, nieco spłaszczona z boków; jej długa oś biegnie równolegle do trzonu żuchwy. Jest gruczołem mieszanym, ale – odwrotnie niż podszczękowa – wydziela głównie śluz.
+
+### Części
+Ślinianka podjęzykowa jest zespołem gruczołów:
+- **ślinianka podjęzykowa większa** (*glandula sublingualis major*) – gruczoł główny, tworzący przednią część; jest tym większa, im mniej jest gruczołów mniejszych;
+- **ślinianki podjęzykowe mniejsze** (*glandulae sublinguales minores*) – 5–20 małych, oddzielnych gruczołków z własnymi przewodami, położonych bocznie i ku tyłowi od gruczołu głównego; są prawie czysto śluzowe.
+
+### Położenie
+Ślinianka nie ma mocnej torebki, jak dwie poprzednie; obejmuje ją tylko luźna tkanka łączna, połączona z tkanką otoczenia.
+
+| Część ślinianki | Z czym graniczy |
+| powierzchnia zewnętrzna | trzon żuchwy; wyciska na nim nieznaczny **dołek podjęzykowy** (*fovea sublingualis*) |
+| powierzchnia wewnętrzna | mięsień bródkowo-językowy i podłużny dolny języka; oddzielają ją od nich przewód ślinianki podszczękowej i nerw językowy |
+| brzeg dolny | spoczywa na mięśniu żuchwowo-gnykowym |
+| brzeg górny | pod błoną śluzową; wywołuje **fałd podjęzykowy** (*plica sublingualis*) |
+| koniec tylny | może łączyć się z wyrostkiem górnym ślinianki podszczękowej |
+| koniec przedni | sięga do kolca bródkowego żuchwy; tu ślinianka prawa i lewa mogą się stykać |
 
 ### Przewody
-- ! **Przewód podjęzykowy większy** (*ductus sublingualis major*) – jeden; uchodzi na brodawce podjęzykowej, wspólnie z przewodem ślinianki podżuchwowej albo tuż obok
-- ! **Przewody podjęzykowe mniejsze** (*ductus sublinguales minores*) – krótkie; uchodzą wzdłuż wolnego brzegu fałdu podjęzykowego
+- **Przewody podjęzykowe mniejsze** (*ductus sublinguales minores s. Rivini*) – krótkie; uchodzą z gruczołów mniejszych wzdłuż wolnego brzegu fałdu podjęzykowego.
+- **Przewód podjęzykowy większy** (*ductus sublingualis major s. Bartholini*), czyli przewód Bartholina – jeden, z gruczołu głównego; uchodzi wspólnie z przewodem ślinianki podszczękowej albo tuż obok niego na brodawce podjęzykowej.
 
->? Ślinianka podjęzykowa ma najbardziej kleistą wydzielinę ze wszystkich ślinianek. Podział na wiele gruczołków z własnymi krótkimi przewodami skraca drogę wydzieliny do ujścia i ułatwia jej odpływ.
+Podział gruczołu na wiele jednostek z osobnymi przewodami skraca drogę wydzieliny od miejsca wytwarzania do ujścia. Ma to znaczenie dla jej odpływu, bo ślinianka podjęzykowa ma najbardziej kleistą wydzielinę ze wszystkich ślinianek.
 
-### Naczynia
-- ! **Tętnice** – z tętnicy podjęzykowej (od tętnicy językowej)
-- **Żyły** – do żyły językowej
-- **Chłonka** – do węzłów podżuchwowych, dalej do szyjnych głębokich górnych
+### Naczynia ślinianki podjęzykowej
+Tętnice pochodzą z **tętnicy podjęzykowej**, gałęzi tętnicy językowej. Żyły uchodzą do **żyły językowej**.
+
+## Ślina (s. 98–99)
+Ślinianki człowieka są stale, choć w niewielkim stopniu, czynne. Ilość ich wydzieliny wzrasta pod wpływem bodźców z ośrodkowego układu nerwowego, który pobudza jedne albo drugie gruczoły i reguluje ilość i rodzaj śliny. Zdrowy człowiek wydziela przeciętnie 1–1,5 litra śliny na dobę. Ilość ta zależy od rodzaju pokarmu; np. substancje kwaśne wywołują obfite wydzielanie.
+
+Odróżnia się dwa rodzaje śliny, które powstają oddzielnie, a w jamie ustnej mieszają się w jednolity płyn:
+- **ślinę rzadką, płynną** – przepaja kęsy i nadaje im właściwą konsystencję;
+- **ślinę kleistą, gęstą** – pokrywa kęsy i ściany cieśni gardła śliską warstwą, ułatwiając przesuwanie się kęsów.
+
+Ślina chroni też błonę śluzową przed drobnoustrojami; rany błony śluzowej, zwłaszcza języka, goją się zwykle szybko. Ślina surowicza zawiera ponadto enzym **ptyalinę** (amylazę), który rozkłada skrobię na prostsze węglowodany i rozpoczyna trawienie węglowodanów.
+
+Ślina jest płynem przejrzystym, bezbarwnym, lekko opalizującym. Oprócz wody zawiera około 0,5% związków nieorganicznych i organicznych, głównie białek (albuminy i mucyny) oraz ptyalinę. Są w niej także złuszczone komórki nabłonka jamy ustnej, ciałka ślinowe (białe ciałka krwi, głównie limfocyty z migdałków) i drobnoustroje.
+
+>> Trzy pary dużych ślinianek. Przyusznica (20–30 g, czysto surowicza): część powierzchowna na żwaczu i gałęzi żuchwy, część głęboka w dole zażuchwowym; przez nią biegną tętnica szyjna zewnętrzna, żyła zażuchwowa i nerw twarzowy; przewód przyuszniczy (3–5 cm) po żwaczu, przez mięsień policzkowy do przedsionka na wysokości 2. górnego trzonowca; krew z tętnicy szyjnej zewnętrznej i skroniowej powierzchownej. Podszczękowa (10–15 g, mieszana, głównie surowicza): tylna część trójkąta podżuchwowego pod mięśniem żuchwowo-gnykowym; wyrostek górny i przewód (5–6 cm) okrążają tylny brzeg tego mięśnia; ujście na brodawce podjęzykowej; krew z tętnicy twarzowej i językowej, żyły do żyły językowej. Podjęzykowa (3–5 g, głównie śluzowa): na mięśniu żuchwowo-gnykowym pod fałdem podjęzykowym; gruczoł większy (przewód na brodawce podjęzykowej) i 5–20 mniejszych (przewody wzdłuż fałdu); krew z tętnicy podjęzykowej.

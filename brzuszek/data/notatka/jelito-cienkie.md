@@ -2,102 +2,220 @@
 @vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
 @order 10
 
-## Jelito cienkie – plan (s. 245–246)
->> Najdłuższa część przewodu pokarmowego: **4–5 m u żywego**. Zamknięta dwiema zastawkami, odźwiernika u góry i okrężnicy u dołu. Trzy części: **dwunastnica** (przyrośnięta, zaotrzewnowa) oraz **jelito czcze i kręte** (ruchome, na krezce).
+## Stosunki ogólne (s. 245–246)
+**Jelito cienkie** (*intestinum tenue*) jest najdłuższą częścią przewodu pokarmowego. Ciągnie się od żołądka do jelita grubego, a jego początek i koniec zamykają zastawki. U góry jest to **zastawka odźwiernika**, która nie pozwala miazdze pokarmowej cofać się do żołądka; u dołu – **zastawka okrężnicy**, która nie przepuszcza treści z okrężnicy z powrotem do jelita cienkiego.
 
-Jelito cienkie (*intestinum tenue*) robi trzy rzeczy: trawi miazgę pokarmową, wchłania strawiony pokarm i przesuwa resztę dalej. Chemię wykonuje błona śluzowa, mechanikę błona mięśniowa.
+Jelito cienkie wykonuje trzy zadania: poddaje miazgę pokarmową działaniu fermentów (**trawienie**), przeprowadza strawione pokarmy przez nabłonek (**wchłanianie**) i przesuwa pozostałą treść dalej. Część chemiczną tej pracy wykonuje błona śluzowa, część mechaniczną – mieszanie i przesuwanie treści – błona mięśniowa.
 
-- ! **Długość** – u żywego 4–5 m; na zwłokach 6–8 m, bo zanika napięcie mięśniówki
-- ! **Światło** – zwęża się stopniowo od 4–5 cm przy żołądku do 2,5–3 cm przy zastawce okrężnicy
-- ! **Zastawka odźwiernika** – nie pozwala miazdze cofać się do żołądka
-- ! **Zastawka okrężnicy** – nie przepuszcza treści z jelita grubego z powrotem
-- ~ bez zagrożenia życia można usunąć 3 m jelita czczego lub krętego
+### Jak jelito powiększa swoją powierzchnię
+Do trawienia i wchłaniania potrzebna jest jak największa powierzchnia, a najdogodniejszy jest do tego kształt cewy. Im dłuższa cewa, tym większa jej powierzchnia wchłaniająca i tym więcej gruczołów może wytwarzać soki trawienne. Gdyby jelito było szersze, traciłoby na powierzchni w stosunku do objętości. Prócz długości jelito ma jeszcze dwa sposoby powiększenia powierzchni na małej przestrzeni: błona śluzowa tworzy **fałdy okrężne** (*plicae circulares*), wysokie na około 5 mm, a na nich gęsto ustawione drobne wypustki – **kosmki jelitowe** (*villi intestinales*), wysokie na około 0,7 mm, które wpuklają się do światła.
 
->? Wchłanianie wymaga jak największej powierzchni. Jelito zdobywa ją na trzy sposoby: jest długie, błona śluzowa układa się w fałdy okrężne (ok. 5 mm wysokości), a na fałdach stoją gęsto kosmki (ok. 0,7 mm).
+### Długość i światło
+Długość jelita cienkiego zależy od wieku i od skurczu mięśniówki, stąd bardzo różne liczby w piśmiennictwie. U żywego przyjmuje się **4–5 m**. Na zwłokach jelito jest dłuższe (**6–8 m**), bo zanika napięcie mięśniówki. W razie potrzeby można bez niebezpieczeństwa dla życia usunąć 3 m jelita czczego lub krętego.
 
-## Dwunastnica (s. 246–252)
-Dwunastnica (*duodenum*) ma 25–30 cm i kształt podkowy otwartej w lewo. W jej wklęsłości leży głowa trzustki. Tu do pokarmu dołącza żółć i sok trzustkowy, więc zaczyna się nowa faza trawienia.
+- ~ U noworodka i dziecka jelito jest stosunkowo dłuższe niż u dorosłego. Pożywienie ciężkostrawne wymaga długiej cewy: zwierzęta roślinożerne mają jelito wielokrotnie dłuższe niż mięsożerne. Człowiek zajmuje miejsce pośrednie, co odpowiada pokarmom mieszanym.
+
+**Światło** jelita cienkiego zwęża się stopniowo od żołądka ku zastawce okrężnicy – z **4–5 cm do 2,5–3 cm**. Najobszerniejsze jest w dwunastnicy.
+
+### Podział
+Jelito cienkie dzieli się na trzy części: **dwunastnicę**, **jelito czcze** i **jelito kręte**, czyli krętnicę (dawniej: jelito biodrowe). Dwunastnicę daje się odgraniczyć stosunkowo ściśle; jelito czcze przechodzi natomiast w jelito kręte bez wyraźnej granicy.
+
+## Dwunastnica (s. 246–248)
+**Dwunastnica** (*duodenum*) jest początkowym odcinkiem jelita cienkiego i ma **25–30 cm** długości. Uchodzi do niej wydzielina wątroby i trzustki, dzięki czemu zaczyna się tu nowa faza trawienia. Górny koniec dwunastnicy łączy się z odźwiernikiem, dolny przechodzi w jelito czcze. Ma kształt **podkowy** zwróconej wypukłością w prawo; jej wklęsły obwód obejmuje **głowę trzustki**.
+
+- ~ Nazwę wprowadził Herofilos, według którego odcinek ten miał długość około dwunastu szerokości palca; w rzeczywistości jest dłuższy.
+
+### Części i zgięcia
+Dwunastnica ma trzy części: górną, zstępującą i dolną; w części dolnej odróżnia się odcinek poziomy i wstępujący.
 
 | Część | Długość | Przebieg |
-| górna (*pars superior*), opuszka (*bulbus duodeni*) | 4–5 cm | poziomo ku tyłowi i w prawo, do szyjki pęcherzyka żółciowego; najszersza |
-| zstępująca (*pars descendens*) | 8–10 cm | w dół po prawej stronie kręgosłupa, do dolnej części głowy trzustki |
-| dolna (*pars inferior*): pozioma (*pars horizontalis*) | ok. 6 cm | w poprzek kręgosłupa z prawa w lewo, do naczyń krezkowych górnych |
-| dolna: wstępująca (*pars ascendens*) | ok. 6 cm | w górę, do zgięcia dwunastniczo-jelitowego |
+| górna (*pars superior*) – opuszka (*bulbus duodeni*) | 4–5 cm; najkrótsza i najszersza | poziomo ku tyłowi i w prawo, do szyjki pęcherzyka żółciowego |
+| zstępująca (*pars descendens*) | 8–10 cm | od szyjki pęcherzyka żółciowego ku dołowi, do dolnej części głowy trzustki |
+| dolna (*pars inferior*): pozioma (*pars horizontalis*) | ok. 6 cm | poziomo przez kręgosłup z prawa w lewo, do naczyń krezkowych górnych |
+| dolna (*pars inferior*): wstępująca (*pars ascendens*) | ok. 6 cm | od naczyń krezkowych górnych ku górze, do zgięcia dwunastniczo-jelitowego |
 
-- ! **Zgięcie dwunastnicy górne** (*flexura duodeni superior*) i **dolne** (*flexura duodeni inferior*) – między częściami
-- ! **Zgięcie dwunastniczo-jelitowe** (*flexura duodenojejunalis*) – ostre przejście w jelito czcze, na lewym obwodzie 2. kręgu lędźwiowego
-- ! **Mięsień wieszadłowy dwunastnicy** (*m. suspensorius duodeni*) – wiązki mięśni gładkich od lewej odnogi przepony do górnego brzegu zgięcia; umocowuje je
-- **Położenie (na leżąco)** – część górna na prawo od L1, zstępująca przy L2, zgięcie dolne i część pozioma na wysokości L3; na stojąco o 1–2 kręgi niżej
+**Część górna** przyjmuje miazgę pokarmową z odźwiernika. Wypełniona środkiem cieniującym daje na ekranie rentgenowskim wyraźny, okrągły, owalny albo trójkątny cień. Żołądek nie przechodzi więc nagle w wąskie, unieruchomione jelito, lecz w rozszerzony, bardziej ruchomy odcinek początkowy.
 
-### Błona śluzowa dwunastnicy
-- ! **Fałdy okrężne** (*plicae circulares*) – zaczynają się 2–5 cm od odźwiernika
-- ! **Fałd podłużny dwunastnicy** (*plica longitudinalis duodeni*) – w części zstępującej, na granicy ściany tylnej i przyśrodkowej; wpukla go przewód żółciowy wspólny
-- ! **Brodawka dwunastnicy większa** (*papilla duodeni major*) – na końcu fałdu, 10–12 cm od odźwiernika; wspólne ujście przewodu żółciowego wspólnego i przewodu trzustkowego
-- ! **Brodawka dwunastnicy mniejsza** (*papilla duodeni minor*) – 2–3 cm powyżej; ujście przewodu trzustkowego dodatkowego
-- **Gruczoły dwunastnicze** (*glandulae duodenales*) – w tkance podśluzowej, głównie w górnym odcinku; jedyne miejsce jelita z gruczołami w tkance podśluzowej
+Między częściami leżą zgięcia. Część górna przechodzi w zstępującą **zgięciem dwunastnicy górnym** (*flexura duodeni superior*), często ostro zarysowanym i zwróconym wypukłością raczej ku tyłowi niż w prawo. Część zstępująca przechodzi w dolną **zgięciem dwunastnicy dolnym** (*flexura duodeni inferior*). Granicą między odcinkiem poziomym a wstępującym części dolnej są naczynia krezkowe górne, które krzyżują ją od przodu.
 
-### Otrzewna i umocowanie
-- ! **Część górna** – jedyna pokryta otrzewną ze wszystkich stron; ruchoma
-- ! **Pozostałe części** – zaotrzewnowo; otrzewna tylko od przodu
-- **Część zstępująca** – bez otrzewnej tam, gdzie przylega do początku okrężnicy poprzecznej
+### Zgięcie dwunastniczo-jelitowe
+Na wysokości 2. kręgu lędźwiowego, po jego lewej stronie, dwunastnica przechodzi ostrym **zgięciem dwunastniczo-jelitowym** (*flexura duodenojejunalis*) w jelito czcze.
 
->? Dwunastnica musi być nieruchoma, bo uchodzą do niej przewody wątroby i trzustki. Gdyby poruszała się swobodnie jak reszta jelita cienkiego, pociągałaby je i załamywała.
+Do górnego brzegu zgięcia dochodzą wiązki mięśni gładkich, szczególnie silne u dzieci. Tworzą one mały, trójkątny, płaski mięsień, który zaczyna się na lewej odnodze przepony, w pobliżu początku pnia trzewnego i tętnicy krezkowej górnej, biegnie rozbieżnie do tyłu od trzustki i na zgięciu przechodzi w mięśniówkę podłużną i okrężną dwunastnicy. Jest to **mięsień wieszadłowy dwunastnicy** (*m. suspensorius duodeni s. Treitzi*); przyczynia się on do umocowania zgięcia dwunastniczo-jelitowego.
+
+### Położenie
+| Odcinek | Na grzbiecie | W postawie stojącej |
+| część górna | zaczyna się nieco na prawo od trzonu 1. kręgu lędźwiowego | 2. kręg lędźwiowy albo połowa 3. |
+| część zstępująca | po prawej stronie kręgosłupa, na wysokości 2. kręgu lędźwiowego | o 1–2 kręgi niżej |
+| zgięcie dolne i część pozioma | 3. kręg lędźwiowy | część pozioma do 4. lub nawet 5. kręgu |
+| zgięcie dwunastniczo-jelitowe | lewy obwód 2. kręgu lędźwiowego; tu zaczyna się nasada krezki jelita cienkiego | zmienia położenie najmniej, schodzi nieznacznie poniżej 2. kręgu |
+
+W pozycji leżącej dwunastnica obejmuje więc 1. i 2. kręg lędźwiowy. Kierunek części górnej zależy od wypełnienia żołądka: przy żołądku średnio lub silnie wypełnionym biegnie ona prawie strzałkowo, od przodu do tyłu, przy pustym – bardziej poprzecznie.
+
+- ~ Przy oddychaniu dwunastnica przesuwa się, w skrajnych przypadkach nawet o dwa kręgi. W wieku starczym obniża się razem z naczyniami, a dolny punkt jej pętli może sięgać do wzgórka.
+
+## Dwunastnica – otrzewna i sąsiedztwo (s. 248–251)
+### Stosunek do otrzewnej i umocowanie
+U dorosłego **tylko część górna** ma całkowitą powłokę surowiczą: od góry dochodzi do niej więzadło wątrobno-dwunastnicze sieci mniejszej, a od dołu zachowany odcinek krezki grzbietowej, przedłużający sieć większą. Część górna jest więc **ruchoma** i przesuwa się razem z żołądkiem, zależnie od jego wypełnienia i od położenia ciała.
+
+Pozostałe części, leżące poniżej więzadła wątrobno-dwunastniczego, leżą **zaotrzewnowo**. Otrzewna pokrywa je tylko od przodu i przytwierdza do tylnej ściany brzucha, a ich powierzchnia tylna jest przymocowana do tej ściany tkanką łączną. W części zstępującej otrzewna nie pokrywa tego odcinka powierzchni przedniej, który przylega do początku okrężnicy poprzecznej; ściana dwunastnicy łączy się tu bezpośrednio ze ścianą jelita grubego wiotką tkanką łączną. Część wstępująca leży w zasadzie zaotrzewnowo.
+
+Takie umocowanie pozwala dwunastnicy (poza częścią górną) tylko na przesuwanie się w płaszczyźnie.
+
+>? [Dlaczego dwunastnica jest unieruchomiona] Do dwunastnicy uchodzą przewody wyprowadzające wątroby i trzustki. Gdyby poruszała się swobodnie, tak jak jelito czcze i kręte, pociągałaby te przewody i załamywała je.
 
 ### Sąsiedztwo
-- ! **Wklęsły obwód** – głowa trzustki, ściśle złączona
-- **Część górna** – od przodu płat czworoboczny wątroby i szyjka pęcherzyka żółciowego; od tyłu twory więzadła wątrobno-dwunastniczego
-- **Część zstępująca** – od przodu płat prawy wątroby, pęcherzyk żółciowy, okrężnica poprzeczna; od tyłu prawa nerka z miedniczką i początek moczowodu
-- ! **Część dolna** – od przodu krzyżują ją naczynia krezkowe górne (żyła po prawej, tętnica po lewej); od tyłu żyła główna dolna i aorta brzuszna
+Wklęsły obwód podkowy obejmuje **głowę trzustki** i jest z nią ściśle złączony. Poza tym dwunastnica przylega do narządów położonych częściowo zaotrzewnowo, częściowo wewnątrzotrzewnowo.
 
-## Jelito czcze i jelito kręte (s. 252–256)
-- ! **Jelito czcze** (*intestinum jejunum*) – górne 2/5; zaczyna się przy zgięciu dwunastniczo-jelitowym
-- ! **Jelito kręte** (*intestinum ileum*) – dolne 3/5; uchodzi do jelita grubego na granicy jelita ślepego i okrężnicy wstępującej
-- ! **Położenie wewnątrzotrzewnowe** – na długiej krezce; stąd duża ruchomość pętli
-- ! **Brzeg krezkowy** (*margo mesenterialis*) i **brzeg wolny** (*margo liber*)
+| Część | Od przodu | Od tyłu |
+| górna | płat czworoboczny wątroby (wycisk dwunastniczy), szyjka pęcherzyka żółciowego | twory więzadła wątrobno-dwunastniczego: przewód żółciowy wspólny, tętnica wątrobowa, żyła wrotna |
+| zstępująca | w górnej połowie płat prawy wątroby i pęcherzyk żółciowy, w dolnej okrężnica poprzeczna | dolny odcinek prawego nadnercza, wnęka nerki prawej z miedniczką, prawa żyła nerkowa, początek prawego moczowodu |
+| dolna | naczynia krezkowe górne (żyła po prawej, tętnica po lewej), pętle jelita cienkiego, okrężnica poprzeczna; część wstępującą krzyżuje zwykle nasada krezki jelita cienkiego | żyła główna dolna, aorta brzuszna, lewy mięsień lędźwiowo-udowy |
 
+W rynience między głową trzustki a częścią zstępującą leży z tyłu **przewód żółciowy wspólny**. Łączy się on z przewodem trzustkowym i uchodzi do części zstępującej mniej więcej w połowie jej wysokości. Z przodu, w rowku między głową trzustki a częścią zstępującą, biegnie tętnica trzustkowo-dwunastnicza górna, która zespala się tu z tętnicą trzustkowo-dwunastniczą dolną.
+
+- ~ Przylegając do szyjki pęcherzyka żółciowego, część górna stwarza możliwość przebicia się kamieni żółciowych do dwunastnicy.
+- ~ Od przodu łatwo odnaleźć część górną, leżącą w przedłużeniu odźwiernika, i część wstępującą, leżącą na lewym obwodzie 2. kręgu lędźwiowego. Część zstępująca i pozioma, przykryte okrężnicą poprzeczną i jej krezką, są znacznie trudniej dostępne. Od tyłu dostęp do dwunastnicy nie jest możliwy bez usunięcia prawej nerki.
+
+## Dwunastnica – błona śluzowa (s. 251–252)
+Błonę śluzową jelita cienkiego znamionują **fałdy okrężne** (*plicae circulares s. Kerckringi*) i liczne **kosmki jelitowe** (*villi intestinales*). W dwunastnicy fałdy okrężne zaczynają się **2–5 cm od odźwiernika** i, ustawione gęsto obok siebie, szybko osiągają znaczną wysokość. Kosmki mają tu kształt niskich, szerokich, zazębionych listków.
+
+Przewód żółciowy wspólny biegnie z góry ku dołowi na granicy ściany tylnej i przyśrodkowej części zstępującej, wpukla błonę śluzową i tworzy **fałd podłużny dwunastnicy** (*plica longitudinalis duodeni*). Fałd ten kończy się **10–12 cm od odźwiernika** stożkowatą **brodawką dwunastnicy większą** (*papilla duodeni major s. Vateri*), długą na 5–10 mm i szeroką na 5–6 mm. Na jej szczycie, małym otworem, uchodzą przewód żółciowy wspólny i przewód trzustkowy; przewód żółciowy wspólny uchodzi stale powyżej trzustkowego.
+
+Często 2–3 cm powyżej i nieco do przodu od brodawki większej leży podobna, mniejsza **brodawka dwunastnicy mniejsza** (*papilla duodeni minor s. Santorini*); uchodzi na niej przewód trzustkowy dodatkowy.
+
+Cechą charakterystyczną ściany dwunastnicy są **gruczoły dwunastnicze** (*glandulae duodenales s. Brunneri*). Występują głównie w górnym odcinku, aż do ujścia przewodów żółciowego wspólnego i trzustkowego, i – jako jedyne gruczoły jelita – leżą w **tkance podśluzowej**, na zewnątrz od blaszki mięśniowej błony śluzowej. W dwunastnicy tkanka podśluzowa jest też najgrubsza.
+
+## Jelito czcze i jelito kręte (s. 252–255)
+**Jelito czcze** (*intestinum jejunum*) zaczyna się przy zgięciu dwunastniczo-jelitowym. **Jelito kręte**, czyli krętnica (*intestinum ileum*), kończy się ujściem do jelita grubego na granicy jelita ślepego i okrężnicy wstępującej. Jelito czcze przechodzi w kręte bez ostrej granicy; zwykle przyjmuje się, że górne **2/5** tej części jelita to jelito czcze, a dolne **3/5** – jelito kręte.
+
+Od dwunastnicy oba odcinki różnią się m.in. stosunkiem do otrzewnej. Leżą **wewnątrzotrzewnowo**, osadzone na długiej krezce; dlatego nazywa się je razem **jelitem krezkowym** (*intestinum mesenteriale*), a ich pętle są bardzo ruchome (*intestinum mobile*). Brzeg jelita, wzdłuż którego przyczepia się krezka, to **brzeg krezkowy** (*margo mesenterialis*); brzeg przeciwległy to **brzeg wolny** (*margo liber s. antimesenterialis*).
+
+- ~ Po śmierci jelito cienkie traci napięcie i całkowicie się rozluźnia. Jeśli jest puste – co dotyczy przeważnie jelita czczego – jego ściany przylegają płasko do siebie jak w pustym wężu strażackim. Porażenie albo kurcz ściany mogą prowadzić do niedrożności jelit (*ileus*). We wgłobieniu (*invaginatio*) odcinek jelita wpukla się do światła odcinka sąsiedniego, który ma wtedy potrójną ścianę.
+
+### Różnice między jelitem czczym a krętym
 | Cecha | Jelito czcze | Jelito kręte |
+| udział w jelicie krezkowym | górne 2/5 | dolne 3/5 |
 | światło | szersze | węższe |
-| błona mięśniowa | grubsza | słabsza |
-| błona śluzowa | czerwieńsza | bledsza |
-| fałdy okrężne | liczne, wysokie | rzadsze, niższe; w dolnej połowie zanikają |
-| kosmki | szerokie, bardzo liczne | wysmukłe, mniej liczne |
-| tkanka limfatyczna | grudki samotne | także grudki skupione, przy brzegu wolnym |
-| położenie pętli | lewa strona, góra okolicy pępkowej | prawa strona, miednica mała |
+| błona mięśniowa | grubsza | nieco słabsza; warstwa okrężna nadal przeważa nad podłużną |
+| błona śluzowa | czerwieńsza, silniej unaczyniona | bledsza, słabiej unaczyniona |
+| fałdy okrężne | liczne i wysokie | rzadsze i niższe; w dolnej połowie zwykle zupełnie zanikają |
+| kosmki | szerokie, bardzo liczne, wysokie do 1 mm | wysmukłe, mniej liczne |
+| tkanka limfatyczna | głównie grudki limfatyczne samotne (*noduli lymphatici solitarii*) wielkości ziarna prosa | prócz grudek samotnych grudki limfatyczne skupione (*noduli lymphatici aggregati*), ułożone wzdłuż brzegu wolnego |
+| na zwłokach | przeważnie bez treści | częściej wypełnione treścią |
+| położenie pętli | po lewej stronie i w górnej części okolicy pępkowej | po prawej stronie kręgosłupa i w miednicy małej |
 
-### Krezka jelita cienkiego
-- ! **Nasada krezki** – 15–17 cm; biegnie skośnie od lewego obwodu 2. kręgu lędźwiowego do prawego stawu krzyżowo-biodrowego albo dołu biodrowego prawego
-- ! **Przyczep jelitowy** – 20–25 razy dłuższy od nasady, dlatego krezka układa się w fałdy
-- **Szerokość** – największa w części środkowej jelita, 20–25 cm; ta część jest najbardziej ruchoma
-- **Zawartość** – gałęzie naczyń krezkowych górnych, naczynia i węzły chłonne, nerwy, tłuszcz
-- **Nasada krzyżuje** – część wstępującą dwunastnicy, aortę brzuszną, żyłę główną dolną, mięsień lędźwiowo-udowy prawy, moczowód prawy
+**Grudki limfatyczne skupione**, czyli kępy Peyera (*noduli lymphatici aggregati s. agmina Peyeri*), to gromady 25–350 gęsto ułożonych grudek. Występują przede wszystkim w jelicie krętym, rzadko w dolnym odcinku jelita czczego. Tworzą w błonie śluzowej wydłużone pola, szerokie na 1–2 cm i długie na 3–4 cm (czasem 10–12 cm), ułożone wzdłuż osi jelita, po stronie przeciwległej przyczepowi krezki. Grudki samotne występują w całym jelicie.
 
-### Uchyłek krętniczy
-- ! **Uchyłek krętniczy Meckela** (*diverticulum ilei*) – pozostałość płodowego przewodu pępkowo-jelitowego; ok. 2% ludzi
-- ! **Gdzie** – końcowe pętle jelita krętego, 50–100 cm od zastawki okrężnicy; zwykle na brzegu wolnym
-- **Wygląd** – jak palec rękawiczki, 3–10 cm; budowa jak ściany jelita
+### Położenie pętli
+Pętle jelita cienkiego wypełniają przestrzeń ograniczoną od góry i z obu boków okrężnicą wstępującą, poprzeczną (z jej krezką) i zstępującą; zależnie od wypełnienia narządów miednicy leżą także w miednicy małej. Zwykle przykrywają też jelito ślepe, okrężnicę wstępującą i zstępującą, rzadziej okrężnicę poprzeczną. Od przodu i z boków w różnym stopniu przykrywa je sieć większa.
 
-## Ściana jelita cienkiego (s. 257–259)
-- ! **Błona surowicza** (*tunica serosa*) – otrzewna trzewna
-- ! **Błona mięśniowa** (*tunica muscularis*) – cieńsza zewnętrzna warstwa podłużna i grubsza wewnętrzna okrężna
-- ! **Błona śluzowa** – fałdy okrężne i kosmki jelitowe (*villi intestinales*)
+W miednicy małej pętle leżą u mężczyzny między pęcherzem a odbytnicą, u kobiety między macicą a odbytnicą. Przylegają też do pozostałych narządów miednicy: do jajników, do okrężnicy esowatej po stronie lewej i do wyrostka robaczkowego po stronie prawej.
 
-### Ruchy jelita – 3 rodzaje
-- ! **Wahadłowe** – odcinek pętli skraca się i wydłuża; pracuje warstwa podłużna
-- ! **Odcinkowe** – kilka pierścieniowatych zwężeń naraz dzieli jelito na segmenty; pracuje warstwa okrężna
-- ! **Robaczkowe, czyli perystaltyczne** – zwężenie poprzedzone rozszerzeniem wędruje w stronę odbytu; pracują obie warstwy
-- **Po co** – dwa pierwsze mieszają treść, trzeci ją przesuwa
+Układ pętli jest osobniczo różny i zmienia się z położeniem ciała, oddechem i stanem sąsiednich narządów. Pętle leżące przy okrężnicy poprzecznej biegną zwykle poziomo i poprzecznie, a pętle po obu stronach kręgosłupa – bardziej podłużnie; najbardziej zmienny jest przebieg pętli w okolicy pępkowej.
+
+Jelito krezkowe jest przytwierdzone bezpośrednio do tylnej ściany brzucha tylko w dwóch miejscach: przy przejściu dwunastnicy w jelito czcze (zgięcie dwunastniczo-jelitowe na lewym obwodzie 2. kręgu lędźwiowego) i przy przejściu jelita krętego w jelito grube w prawym dole biodrowym.
+
+## Krezka i ruchomość (s. 255–256)
+Jelito czcze i kręte są zawieszone na **krezce** (*mesenterium*). Jej **nasada** przyczepia się do tylnej ściany brzucha i biegnie skośnie z góry i od strony lewej – ku dołowi i w prawo. Zaczyna się przy zgięciu dwunastniczo-jelitowym na lewym obwodzie 2. kręgu lędźwiowego, a kończy na wysokości prawego stawu krzyżowo-biodrowego albo w prawym dole biodrowym, przy przejściu jelita krętego w jelito grube.
+
+Skośna linia nasady krzyżuje kolejno:
+
+- część wstępującą dwunastnicy (w większości przypadków),
+- aortę brzuszną powyżej jej podziału,
+- żyłę główną dolną,
+- prawy mięsień lędźwiowo-udowy,
+- prawy moczowód,
+- prawe naczynia nasienne wewnętrzne.
+
+Krezka składa się z dwóch blaszek surowiczych połączonych warstwą tkanki łącznej. Zawiera gałęzie tętnicze i żylne naczyń krezkowych górnych, nerwy oraz mniejsze lub większe skupienia tkanki tłuszczowej. Dlatego jest dość gruba, szczególnie u nasady, a ku przyczepowi jelitowemu stopniowo cienieje. U nasady obie blaszki przechodzą w otrzewną ścienną tylnej ściany brzucha, u przyczepu jelitowego – w otrzewną trzewną powlekającą jelito.
+
+Nasada krezki ma około **15–17 cm** długości, a przyczep jelitowy jest **20–25 razy dłuższy**; dlatego krezka układa się w liczne fałdy. Szerokość krezki, mierzona od nasady do jelita, jest na początku niewielka, potem szybko rośnie do **20–25 cm** w środkowej części jelita i ku końcowi znowu maleje.
+
+Najbardziej ruchoma jest **środkowa część** jelita cienkiego: może się poruszać we wszystkich kierunkach. Pętle przesuwają się czynnie, dzięki perystaltyce, między innymi pętlami, a także biernie.
+
+- ~ We wzdęciu brzucha pętle unoszą się i uciskają okrężnicę i żołądek. W postawie stojącej jelita wypełnione treścią opuszczają się głębiej do miednicy, w leżącej przesuwają się bocznie. W opadnięciu trzew pętle leżą niżej, a powiększone narządy miednicy (wypełniony pęcherz, odbytnica, ciężarna macica) wypychają je z miednicy ku górze. Pętle mogą też wejść do worka przepuklinowego.
+
+### Uchyłek krętniczy Meckela
+**Uchyłek krętniczy Meckela** (*diverticulum ilei s. Meckeli*) jest pozostałością płodowego **przewodu pępkowo-jelitowego**. Zachowuje się mniej więcej w **2%** przypadków, w końcowych pętlach jelita krętego, w odległości **50–100 cm od zastawki okrężnicy**. Ma zwykle 3–10 cm długości, ale może być znacznie dłuższy (do 30 cm). Przypomina palec rękawiczki i sadowi się najczęściej na **brzegu wolnym** jelita. Jego ściana jest zbudowana tak samo jak ściana jelita.
+
+Koniec uchyłka jest zwykle wolny. Czasem jednak odchodzi od niego cienki łącznotkankowy powrózek, przyczepiony drugim końcem do pępka, rzadziej do innej części ściany brzucha albo do innej pętli jelita; powrózek taki może usposabiać do zadzierzgnięcia jelita. Wyjątkowo uchyłek sięga do samego pępka i może się z niego sączyć treść jelita.
+
+- ~ Zdarzają się też inne uchyłki ściany jelita cienkiego, pojedyncze albo liczne, w kształcie zaokrąglonych lub gruszkowatych kieszonek, średnio około 4 cm. Najczęściej występują w dwunastnicy, zwłaszcza w części zstępującej. Są zwykle wrodzone, czasem powstają w chorobie.
+
+## Budowa ściany (s. 257–262)
+Ściana jelita cienkiego, tak jak ściana żołądka, ma trzy warstwy. Od zewnątrz są to: **błona surowicza**, **błona mięśniowa** i **błona śluzowa** z tkanką podśluzową.
+
+### Błona surowicza
+**Błona surowicza** (*tunica serosa*) odpowiada otrzewnej trzewnej i nie różni się budową od takiej samej błony innych trzew. Jest silnie unaczyniona siecią podsurowiczą.
+
+### Błona mięśniowa i ruchy jelita
+**Błona mięśniowa** (*tunica muscularis*) składa się z cieńszej, zewnętrznej **warstwy podłużnej** (*stratum longitudinale*) i grubszej, wewnętrznej **warstwy okrężnej** (*stratum circulare*); obie obejmują całą cewę. Warstwa okrężna tworzy pierścieniowate pęczki, które zachodzą na siebie dachówkowato.
+
+Ruchy jelita są trojakie:
+
+| Ruch | Na czym polega | Która warstwa | Po co |
+| wahadłowy | odcinek pętli na przemian skraca się i wydłuża, treść przesuwa się to w jedną, to w drugą stronę | podłużna (skraca); wydłużanie jest bierne | mieszanie |
+| odcinkowy (segmentalny) | jednocześnie powstaje kilka pierścieniowatych zwężeń, które dzielą jelito na odcinki, znikają i pojawiają się między nimi nowe | okrężna | mieszanie |
+| robaczkowy (perystaltyczny) | pierścieniowate zwężenie poprzedzone rozszerzeniem cewy wędruje w stronę odbytu jako fala perystaltyczna | obie warstwy | przesuwanie treści |
+
+Ruchy odcinkowe są znacznie intensywniejsze od wahadłowych. Ruchy mieszające są częstsze w górnej części jelita (co 3–4 sekundy) niż w dolnej (co 4–12 sekund); porcja miazgi zostaje wymieszana około 500 razy. W ruchu robaczkowym rozszerzony odcinek jest gotów przyjąć treść z odcinka zwężonego; obok jednego zwężenia powstaje następne, poprzedzone dalszym rozszerzeniem, a fala przesuwa treść o mniej więcej 12 cm. Ruchy jelit pobudzają przypuszczalnie substancje chemiczne i wzrost ciśnienia w wypełnionym jelicie, a reguluje je układ nerwowy.
+
+- ~ W chorobie ruchy robaczkowe mogą się wzmagać, zwalniać albo ustawać zupełnie (porażenie jelit), a nawet odwracać kierunek – od dolnej części jelita ku górze (antyperystaltyka).
+
+### Tkanka podśluzowa
+**Tkanka podśluzowa** zawiera, tak jak w innych odcinkach przewodu pokarmowego, liczne naczynia krwionośne. Tylko w jednym odcinku – w **dwunastnicy** – leżą w niej gruczoły (gruczoły dwunastnicze); tam też tkanka podśluzowa jest najgrubsza.
 
 ### Fałdy okrężne
-- ! **Fałdy okrężne** (*plicae circulares*) – z błony śluzowej i tkanki podśluzowej; 6–8 mm wysokości
-- ! **Nie znikają przy wypełnieniu jelita** – inaczej niż fałdy żołądka i jelita grubego
-- **Gdzie** – od 2–5 cm za odźwiernikiem; najgęstsze do połowy jelita czczego; poniżej połowy jelita krętego przestają występować
-- ~ powiększają powierzchnię jelita o ok. 35%
+Błonę śluzową jelita cienkiego znamionują obfite fałdy okrężne i niezliczone kosmki.
+
+**Fałdy okrężne** (*plicae circulares s. Kerckringi*) tworzy błona śluzowa razem z tkanką podśluzową; w ich wytwarzaniu bierze też udział blaszka mięśniowa błony śluzowej. Mają **6–8 mm** wysokości, miejscami do 1 cm. Biegną śrubowato dokoła całego obwodu światła albo bardziej poprzecznie, zajmując jedną lub dwie trzecie obwodu; często łączą się ze sobą, a ich końce bywają rozdwojone.
+
+W przeciwieństwie do fałdów żołądka i jelita grubego fałdy okrężne **nie znikają** przy silnym wypełnieniu jelita – tylko się obniżają. Błona śluzowa czynnie przylega wtedy do treści, tworząc **rzeźbę roboczą**; w największym skurczu puste światło prawie zanika (**rzeźba początkowa**).
+
+Fałdy zaczynają się w dwunastnicy **2–5 cm od odźwiernika**, szybko osiągają pełny rozwój i aż do **połowy jelita czczego** stoją gęsto obok siebie. Dalej stają się coraz rzadsze i niższe, a **poniżej połowy jelita krętego** przestają występować; pojedyncze fałdy zachowują się jednak aż do zastawki okrężnicy. Nie licząc kosmków, fałdy okrężne powiększają powierzchnię wewnętrzną jelita mniej więcej o 35%, do około 0,6–1 m².
+
+- ~ Fałdy okrężne można wyczuć z zewnątrz, przesuwając opróżnione jelito między palcami; w jelicie silnie wzdętym gazami przeświecają przez ścianę.
+
+### Kosmki jelitowe
+**Kosmki jelitowe** (*villi intestinales*) to wyniosłości błony śluzowej wysokie na **0,3–1,5 mm**. Stoją gęsto, po 10–40 na 1 mm², i nadają błonie śluzowej wygląd aksamitu; jest ich około 5 milionów. Powiększają powierzchnię wewnętrzną mniej więcej o 600%, tak że cała powierzchnia jelita wynosi 4–7 m² i jest kilkakrotnie większa niż powierzchnia ciała. Bez kosmków jelito musiałoby mieć 30–40 m długości, aby zachować tę samą powierzchnię.
+
+U zarodka kosmki występują w całym jelicie; po zakończeniu rozwoju zachowują się **tylko w jelicie cienkim**, aż do zastawki okrężnicy. W górnej części jelita stoją gęściej, w jelicie krętym rzadziej. W dwunastnicy są niskie, listkowate lub grzebieniaste i ustawione poprzecznie, dalej mają kształt małych stożków lub wałeczków.
+
+Każdy kosmek jest odrębną jednostką czynnościową. Ma własne włókna mięśniowe, odgałęzienia blaszki mięśniowej błony śluzowej, które biegną w jego osi ku wierzchołkowi. Kosmki mogą się rytmicznie kurczyć i skracać, działając na krew i limfę kosmka jak pompa tłocząca. Kosmki wydzielają śluz i są narządami wchłaniającymi.
+
+>! [Mikrokosmki] W wydaniu z 1955 r. nie ma słowa „mikrokosmki” i Bochenek nie pisze, z czego powstają. Opisuje tylko **brzeżek prążkowany**, który pokrywa wolne powierzchnie komórek wałeczkowatych nabłonka jelitowego i jest charakterystycznym składnikiem komórki wchłaniającej pokarmy. Jeśli Twoje wydanie lub wykład mówi o mikrokosmkach, dopisz to tutaj.
+
+## Czynność błony śluzowej (s. 263–264)
+**Trawienie.** Wydzielina gruczołów jelita cienkiego zawiera fermenty trawiące węglowodany (diastazę, maltazę i – nie zawsze – laktazę), ferment rozkładający białka (erepsynę) oraz lipazę trawiącą tłuszcze. Ta własna czynność trawienna jelita nie odgrywa jednak głównej roli: ważniejsze są fermenty trzustki wydzielane do dwunastnicy, a w trawieniu tłuszczów pomaga żółć. Błona śluzowa jelita cienkiego wytwarza ponadto hormon **sekretynę**, pobudzający wydzielanie trzustki, oraz **enterokinazę**, która uczynnia trypsynę trzustki.
+
+**Wchłanianie** produktów trawienia odbywa się głównie w jelicie cienkim i do tego jest przystosowana jego błona śluzowa: fałdy okrężne i kosmki ogromnie powiększają powierzchnię wchłaniającą, a ruchy blaszki mięśniowej błony śluzowej i kosmków ułatwiają pracę. Wchłonięte substancje idą dwiema drogami. Woda, białka rozłożone na aminokwasy, węglowodany w postaci cukrów prostych i sole dostają się do gęstej sieci naczyń włosowatych krwionośnych pod nabłonkiem, a dalej układem żyły wrotnej do wątroby. Tłuszcze przechodzą w postaci subtelnej emulsji do naczyń chłonnych kosmków.
 
 ## Naczynia jelita cienkiego (s. 264–265)
-- ! **Dwunastnica** – tętnica trzustkowo-dwunastnicza górna (z żołądkowo-dwunastniczej) i dolna (z krezkowej górnej); zespalają się przy głowie trzustki
-- ! **Jelito czcze i kręte** – 12–20 tętnic jelita czczego i krętego (*aa. jejunales et ilei*) z lewego obwodu tętnicy krezkowej górnej
-- ! **Arkady** – 3–5 pięter łukowatych zespoleń w krezce; z ostatniej arkady gałązki prostopadłe do jelita
-- ! **Żyły** – do żyły krezkowej górnej, dalej do żyły wrotnej
-- ! **Naczynia mleczowe** (*vasa chylifera*) – zaczynają się w kosmkach; przez węzły krezki (100–200) do pnia jelitowego (*truncus intestinalis*) i przewodu piersiowego
+### Dwunastnica
+Dwunastnicę zaopatrują dwa źródła, które spotykają się na jej wklęsłej stronie, przy głowie trzustki:
 
->? Arkady chronią tętnice przed uciskiem i rozciąganiem, kiedy pętla zmienia długość. Im ruchliwszy odcinek, tym arkad więcej. Mimo tylu zespoleń tętnice jelita są czynnościowo końcowe: pętla odcięta od dopływu obumiera.
+- **tętnica trzustkowo-dwunastnicza górna** – gałąź tętnicy żołądkowo-dwunastniczej, odchodzącej od tętnicy wątrobowej wspólnej (w t. III: tętnica wątrobna), a więc z obszaru pnia trzewnego;
+- **tętnica trzustkowo-dwunastnicza dolna** (*a. pancreaticoduodenalis inferior*) – gałąź tętnicy krezkowej górnej.
+
+Obie zespalają się ze sobą i oddają liczne, równolegle biegnące gałązki do pętli dwunastnicy i do głowy trzustki. Tętnica górna biegnie z przodu, w rowku między głową trzustki a częścią zstępującą dwunastnicy.
+
+Tom V opisuje te tętnice dokładniej. Tętnice trzustkowo-dwunastnicze górne są **dwie – przednia i tylna**; obie odchodzą od tętnicy żołądkowo-dwunastniczej, która biegnie za częścią górną dwunastnicy. Tętnica trzustkowo-dwunastnicza dolna jest pierwszą gałęzią prawego obwodu tętnicy krezkowej górnej i zwykle od razu dzieli się na **gałąź przednią i tylną**. Gałąź przednia łączy się z przednią tętnicą górną w **łuk trzustkowo-dwunastniczy przedni**, gałąź tylna z tylną tętnicą górną – w **łuk tylny**. Łuki biegną między głową trzustki a przednio-przyśrodkowym i tylno-przyśrodkowym obwodem dwunastnicy. Stąd wniosek: **bliższą połowę dwunastnicy zaopatruje pień trzewny, dalszą – tętnica krezkowa górna**, a łuki trzustkowo-dwunastnicze łączą obszary obu tych tętnic.
+
+Żyły trzustkowo-dwunastnicze towarzyszą tętnicom i odprowadzają krew do żyły krezkowej górnej albo bezpośrednio do żyły wrotnej.
+
+### Jelito czcze i kręte
+**Tętnica krezkowa górna** (*a. mesenterica superior*; dane z t. V) odchodzi z przedniego obwodu aorty na wysokości 1. kręgu lędźwiowego, nieznacznie poniżej pnia trzewnego. Biegnie ku dołowi za trzustką, przechodzi przez wcięcie trzustki i do przodu od części dolnej dwunastnicy, wchodzi między blaszki krezki jelita cienkiego i kończy się w prawym dole biodrowym, gdzie zespala się z własną gałęzią – tętnicą krętniczo-okrężniczą. Zaopatruje całe jelito cienkie z wyjątkiem bliższej połowy dwunastnicy, a ponadto prawą część jelita grubego.
+
+Jelito krezkowe otrzymuje z **lewego obwodu** tętnicy krezkowej górnej **12–20** (według t. V: 10–18) **tętnic jelita czczego i krętego** (*aa. jejunales et ilei*). W krezce łączą się one łukowatymi zespoleniami, które układają się w **3–5 pięter arkad**. Z wypukłości ostatniej arkady odchodzą **prostopadle do ściany jelita** krótkie gałązki, które się już ze sobą nie zespalają; u przyczepu krezki rozdwajają się i obejmują cewę jelitową. Ostatnia tętnica jelita krętego łączy się z tętnicą krętniczo-okrężniczą, a koniec jelita krętego zaopatruje gałąź jelita krętego tej tętnicy.
+
+W ścianie jelita tętnice zaopatrują wszystkie warstwy według ich potrzeb. W tkance podśluzowej tworzą sieć o większych oczkach, a w błonie śluzowej właściwej – sieć gęstszą. Z tej ostatniej do każdego kosmka wstępują dwie lub trzy tętniczki, które zaopatrują jego sieć włosowatą, a częściowo przechodzą bezpośrednio w żyły (zespolenia tętniczo-żylne).
+
+>? [Po co arkady] Gdyby główne naczynia biegły równolegle do pętli, przy jej skracaniu i wydłużaniu byłyby uciskane albo rozciągane. Układ łuków temu zapobiega, dlatego arkad jest tym więcej, im bardziej ruchomy jest odcinek jelita. Mimo tylu zespoleń tętnice jelita cienkiego są **czynnościowo końcowe**: pętla pozbawiona dopływu albo niedostatecznie odżywiana, np. wskutek zagięcia, może ulec obumarciu (*necrosis*).
+
+### Żyły
+Żyły towarzyszą tętnicom, zespalają się ze sobą jeszcze liczniej niż one i tworzą podobne sieci. Uchodzą do **żyły krezkowej górnej**, która prowadzi krew do **żyły wrotnej**.
+
+- ~ Naczynia krwionośne jelit mają razem wielką pojemność. Przy całkowitym rozkurczu mogłyby pomieścić tyle krwi, że dla reszty ustroju by jej zabrakło – człowiek „wykrwawiłby się” do własnych naczyń jamy brzusznej. W warunkach prawidłowych zapobiega temu napięcie mięśniówki naczyń.
+
+>> Jelito cienkie ma 4–5 m i trzy części. Dwunastnica (25–30 cm) obejmuje głowę trzustki: część górna (opuszka; jedyna ruchoma, z pełną otrzewną), zgięcie górne, część zstępująca (fałd podłużny, brodawka większa 10–12 cm od odźwiernika, brodawka mniejsza 2–3 cm wyżej), zgięcie dolne, część dolna z odcinkiem poziomym i wstępującym, zgięcie dwunastniczo-jelitowe na lewym obwodzie 2. kręgu lędźwiowego z mięśniem wieszadłowym. Poza częścią górną dwunastnica leży zaotrzewnowo. Jelito czcze (górne 2/5) i kręte (dolne 3/5) leżą wewnątrzotrzewnowo na krezce; czcze jest szersze, grubsze, czerwieńsze, ma liczne wysokie fałdy i grudki samotne, kręte – węższe, bledsze, z rzadkimi fałdami i kępami Peyera. Uchyłek Meckela leży 50–100 cm od zastawki okrężnicy. Dwunastnicę zaopatrują tętnice trzustkowo-dwunastnicze górne (pień trzewny) i dolna (krezkowa górna), jelito krezkowe – tętnice jelita czczego i krętego z arkadami; żyły uchodzą do żyły krezkowej górnej i wrotnej.
