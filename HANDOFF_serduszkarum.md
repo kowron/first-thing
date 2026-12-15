@@ -109,7 +109,8 @@ Tematy (ćwiczenia 19–22): schemat i budowa ogólna przewodu pokarmowego; jama
 - Usunięte na prośbę: chłonka krtani, chłonka płuc, błona śluzowa krtani. Razem 94 pytania.
 - Skrypt: `serduszkarum/work/reorder_ksiazka.py`. `tests/analog_test.js` zakłada stary układ (osobna kategoria) – 18 „błędów” jest oczekiwanych.
 
-### DO POPRAWIENIA PRZEZ FABLE (zgłoszone 15.12) – `a-naglosnia` (Chrząstka nagłośniowa i nagłośnia)
+### Wersja 44 (15.12): pytanie `a-naglosnia` (Chrząstka nagłośniowa i nagłośnia) USUNIĘTE ze strony na prośbę – 93 pytania.
+Treść zmienia Fable; uwagi, gdyby pytanie miało wrócić:
 - We wstępie najpierw powiedzieć, że chrząstka nagłośniowa ma część nadgnykową i podgnykową.
 - W „Części nadgnykowej” fałdy (nalewkowo-, gardłowo-, językowo-nagłośniowe) i dołki stoją jak elementy chrząstki – a to fałdy błony śluzowej. Rozdzielić: chrząstka osobno, błona śluzowa nagłośni i jej fałdy osobno, wyraźnie nazwane jako błona śluzowa.
 - Fałdy należące do gardła/układu pokarmowego (gardłowo-, językowo-nagłośniowe, dołki) – według zgłoszenia nie są na to zaliczenie; zostawić tylko to, co Bochenek opisuje w rozdziale o krtani i co potrzebne do pytania (fałd nalewkowo-nagłośniowy jako brzeg wejścia do krtani).

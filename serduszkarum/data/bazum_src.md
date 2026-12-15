@@ -1466,41 +1466,6 @@ note: Bochenek nie podaje osobnej definicji nagłośni – nazywa chrząstkę na
 1. **Chrząstka nagłośniowa** (*cartilago epiglottica*) – sama chrząstka sprężysta; chrzęstne podłoże (podpora) nagłośni
 2. **Nagłośnia** (*epiglottis*) – całość: chrząstka nagłośniowa pokryta błoną śluzową
 
-=== a-naglosnia
-t: Chrząstka nagłośniowa i nagłośnia – budowa, fałdy, więzadła; zamykanie wejścia do krtani
-cat: krtan
-pri: 0
-grp: Szeroko opisane w Bochenku; analogiczne do „Czym się różni nagłośnia od chrząstki nagłośniowej” (1×)
-read: 36 | Chrząstka nagłośniowa
-read: 39–40 | Więzadła nagłośni, ciało tłuszczowe krtani
-read: 53–54 | Ochrona drogi powietrza – zamykanie wejścia do krtani
-## Chrząstka nagłośniowa (*cartilago epiglottica*) | s. 36
-1. Nieparzysta, sprężysta płytka – chrzęstne podłoże nagłośni (*epiglottis*)
-2. Kształt siodełka roweru; leży ku tyłowi od nasady języka, kości gnykowej i błony tarczowo-gnykowej
-3. **Powierzchnia przednia** (językowa) – lekko wypukła; **tylna** (krtaniowa) – wklęsła z boku na bok
-4. Powierzchnie, zwłaszcza tylna, są usiane dołkami z gruczołami; chrząstkę przebijają otworki
-## Część nadgnykowa | s. 36
-1. Mniejsza, górna; wnika w obręb gardła – przednio-górne ograniczenie wejścia do krtani
-2. **Fałdy nalewkowo-nagłośniowe** (*plicae aryepiglotticae*) – od brzegów bocznych ku tyłowi i do dołu, do chrząstek nalewkowatych
-3. **Fałdy gardłowo-nagłośniowe** – bocznie, do ściany bocznej gardła
-4. **Fałd językowo-nagłośniowy pośrodkowy** i **fałdy językowo-nagłośniowe boczne** – z powierzchni przedniej na nasadę języka
-5. **Dołki nagłośniowe** (*valleculae epiglotticae*) – między tymi fałdami, po jednym z każdej strony
-6. Tkanka podśluzowa fałdów jest bardzo luźna – ta część nagłośni ma dużą ruchomość
-## Część podgnykowa | s. 36
-1. Większa, dolna; leży ku tyłowi i poniżej kości gnykowej
-2. **Szypułka nagłośni** (*petiolus epiglottidis*) – zwężony dolny koniec chrząstki
-3. **Guzek nagłośniowy** (*tuberculum epiglotticum*) – wyniosłość błony śluzowej na tylnej powierzchni, wywołana szypułką i więzadłem tarczowo-nagłośniowym
-4. Powierzchnia przednia graniczy z ciałem tłuszczowym krtani
-## Więzadła | s. 36, 39–40
-1. **Gnykowo-nagłośniowe** (*ligamentum hyoepiglotticum*) – z przedniej powierzchni chrząstki poziomo do trzonu kości gnykowej
-2. **Językowo-nagłośniowe** – do nasady języka, tuż nad poprzednim
-3. **Tarczowo-nagłośniowe** (*ligamentum thyroepiglotticum*) – od szypułki do tylnej powierzchni kąta chrząstki tarczowatej, poniżej wcięcia górnego
-## Zamykanie wejścia do krtani | s. 40, 53–54
-1. Przy łykaniu krtań unosi się i przesuwa pod nasadę języka; nasada języka uciska nagłośnię, która przechyla się ku tyłowi
-2. Ciało tłuszczowe krtani skraca się i pogrubia – przesuwa część podgnykową nagłośni ku tyłowi
-3. Mięśnie nagłośni (tarczowo-nagłośniowy i nalewkowo-nagłośniowy) przeginają ją ku tyłowi; w pełnym zamknięciu nagłośnia styka się z guzkami fałdu nalewkowo-nagłośniowego
-4. Gdy ucisk ustaje, nagłośnia wraca do pionu dzięki sprężystości chrząstki
-
 === a-polaczenia-krtani
 t: Więzadła i błony łączące krtań z otoczeniem – kość gnykowa, język, gardło, tchawica
 cat: krtan
