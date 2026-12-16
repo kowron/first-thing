@@ -345,6 +345,14 @@ footer.site .wish{display:flex;align-items:center;gap:8px;color:#f0dca8;font-fam
 .card .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,.7,.2,1)}
 .card.flip .in{transform:rotateY(180deg)}
 .card.instant .in{transition:none}
+.card{touch-action:pan-y;user-select:none;-webkit-user-select:none;will-change:transform}
+.card.drag{cursor:grabbing}
+.pile .cbar{transition:opacity .15s}.pile.sw .cbar{opacity:0;pointer-events:none}
+.swt{position:absolute;inset:0;border-radius:20px;pointer-events:none;opacity:0;z-index:2;background:var(--swc,#2e9e66);mix-blend-mode:normal}
+.swl{position:absolute;top:22px;z-index:3;display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:14px;border:3px solid currentColor;background:rgba(255,253,246,.94);font:italic 700 clamp(18px,4.6cqi,26px)/1.1 "Playfair Display",Georgia,serif;pointer-events:none;opacity:0;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.swl .ic{width:1.1em;height:1.1em}
+.swl.k{left:22px;color:#1d7a4c;transform:rotate(-10deg)}
+.swl.l{right:22px;color:#c4620f;transform:rotate(9deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(20px,5.8cqi,32px);box-shadow:0 26px 50px -10px rgba(0,0,0,.55);overflow:hidden}
 .face::before,.face::after{content:"";position:absolute;pointer-events:none}
 .face header,.face footer,.word{position:relative;z-index:1}
@@ -864,7 +872,7 @@ dialog.dlg[open]>.paper{animation:pop .22s ease-out}
        <div class="face front" id="fcFront">
         <header><span class="tag" id="fcFL">Polski</span><svg class="stampu" aria-hidden="true"><use href="#stamp"/></svg></header>
         <div class="word" id="fcFW"></div>
-        <footer><svg class="holly" aria-hidden="true"><use href="#holly"/></svg><span>Kliknij lub naciśnij spację, aby odwrócić</span></footer>
+        <footer><svg class="holly" aria-hidden="true"><use href="#holly"/></svg><span id="fcHint">Kliknij, aby odwrócić · przesuń w bok</span></footer>
        </div>
        <div class="face back" id="fcBack">
         <svg class="flake" viewBox="-50 -50 100 100" aria-hidden="true"><g stroke="#f2c14e" stroke-width="3" stroke-linecap="round" fill="none"><path d="M0 -46V46M-40 -23L40 23M-40 23L40 -23"/><path d="M-8 -38L0 -30 8 -38M-8 38L0 30 8 38M-37 -12L-26 -15 -29 -26M37 12L26 15 29 26M-37 12L-26 15 -29 26M37 -12L26 -15 29 -26"/></g></svg>
@@ -873,6 +881,9 @@ dialog.dlg[open]>.paper{animation:pop .22s ease-out}
         <footer id="fcBF"></footer>
        </div>
       </div>
+      <div class="swt" id="fcSwT" aria-hidden="true"></div>
+      <div class="swl l" id="fcSwL" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg><span id="fcSwLT">Jeszcze się uczę</span></div>
+      <div class="swl k" id="fcSwK" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg><span id="fcSwKT">Umiem</span></div>
      </div>
      <div class="cbar">
       <button class="icb tts" id="fcSay" aria-label="Odsłuchaj widoczną stronę"><svg class="ic" aria-hidden="true"><use href="#i-sound"/></svg></button>
@@ -1615,18 +1626,58 @@ function fcFlip(byUser){
  if(!fcCur())return;setFlip(!F.flipped);
  if(byUser&&F.flipped&&FOPT.read){const c=fcCur();fcSayC(c,true)}
 }
-function fcAnim(dir,cb){
- const el=$('fcPile');
- if(reduced()||!el.animate){cb();return}
- fBusy=true;
- const a=el.animate([{transform:'none',opacity:1},{transform:`translateX(${dir*110}px) rotate(${dir*7}deg)`,opacity:0}],{duration:230,easing:'ease-in'});
- a.onfinish=()=>{cb();const b=el.animate([{transform:`translateX(${-dir*24}px)`,opacity:0},{transform:'none',opacity:1}],{duration:200,easing:'ease-out'});b.onfinish=()=>{fBusy=false}};
+/* swipe + fly-out animation on the card itself; the stack behind stays put */
+function fcW(){return $('fcPile').clientWidth||400}
+function fcOver(dx){
+ const w=fcW(),p=Math.max(-1,Math.min(1,dx/(w*.32)));
+ $('fcSwK').style.opacity=p>0?Math.min(1,p*1.25):0;
+ $('fcSwL').style.opacity=p<0?Math.min(1,-p*1.25):0;
+ const t=$('fcSwT');t.style.setProperty('--swc',p>0?'#2e9e66':'#e07a1f');t.style.opacity=Math.abs(p)*.16;
 }
-function fcMark(k){
+function fcClear(){$('fcPile').classList.remove('sw');const c=$('fcCard');c.style.transform='';c.classList.remove('drag');fcOver(0)}
+function fcAnim(dir,cb,fromX){
+ const el=$('fcCard');
+ if(reduced()||!el.animate){fcClear();cb();return}
+ fBusy=true;$('fcPile').classList.add('sw');const w=fcW(),x0=fromX||0;
+ if(FOPT.track)fcOver(dir*w);
+ const a=el.animate([{transform:`translateX(${x0}px) rotate(${x0*.05}deg)`},{transform:`translateX(${dir*w*1.25}px) translateY(-30px) rotate(${dir*20}deg)`,opacity:0}],{duration:fromX?220:300,easing:'cubic-bezier(.4,0,.9,.6)'});
+ a.onfinish=()=>{fcClear();cb();
+  const b=el.animate([{transform:'translateY(18px) scale(.93)',opacity:0},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.2,.9,.3,1.15)'});
+  b.onfinish=()=>{fBusy=false}};
+}
+let SW=null,swJust=false;
+{
+ const card=$('fcCard');
+ card.addEventListener('pointerdown',e=>{if(fBusy||!fcCur()||e.button>0||e.target.closest('button'))return;SW={x:e.clientX,y:e.clientY,t:performance.now(),dx:0,on:false,id:e.pointerId,vx:0,lt:performance.now(),lx:e.clientX}});
+ card.addEventListener('pointermove',e=>{
+  if(!SW||e.pointerId!==SW.id)return;
+  const dx=e.clientX-SW.x,dy=e.clientY-SW.y;
+  if(!SW.on){if(Math.abs(dx)<8)return;if(Math.abs(dy)>Math.abs(dx)){SW=null;return}SW.on=true;card.classList.add('drag');$('fcPile').classList.add('sw');try{card.setPointerCapture(e.pointerId)}catch(_){}}
+  const now=performance.now();SW.vx=(e.clientX-SW.lx)/Math.max(1,now-SW.lt);SW.lx=e.clientX;SW.lt=now;
+  SW.dx=dx;card.style.transform=`translateX(${dx}px) translateY(${Math.abs(dx)*-.04}px) rotate(${dx*.05}deg)`;
+  if(FOPT.track)fcOver(dx);
+ });
+ const end=e=>{
+  if(!SW||e.pointerId!==SW.id)return;const s=SW;SW=null;if(!s.on)return;
+  swJust=true;setTimeout(()=>{swJust=false},60);
+  const w=fcW(),go=Math.abs(s.dx)>w*.28||(Math.abs(s.vx)>.55&&Math.abs(s.dx)>40);
+  if(go&&e.type!=='pointercancel'){
+   const dir=s.dx>0?1:-1;
+   if(FOPT.track)fcMark(dir>0,s.dx);else fcMove(-dir,s.dx);
+  }else{
+   card.classList.remove('drag');$('fcPile').classList.remove('sw');
+   if(reduced()||!card.animate){fcClear();return}
+   const from=card.style.transform;card.style.transform='';fcOver(0);
+   card.animate([{transform:from},{transform:'none'}],{duration:320,easing:'cubic-bezier(.2,1.5,.4,1)'});
+  }
+ };
+ card.addEventListener('pointerup',end);card.addEventListener('pointercancel',end);
+}
+function fcMark(k,fromX){
  const c=fcCur();if(!c||fBusy)return;
  F.hist.push({idx:F.idx,id:c.id,prev:FCS[c.id]??null,k});
  FCS[c.id]=k?'k':'l';saveFCS();(k?F.know:F.learn).push(c.id);
- fcAnim(k?1:-1,()=>{F.idx++;if(F.idx>=F.order.length)F.done=true;fcRender(true)});
+ fcAnim(k?1:-1,()=>{F.idx++;if(F.idx>=F.order.length)F.done=true;fcRender(true)},fromX);
 }
 function fcUndo(){
  if(!F||!F.hist.length||fBusy)return;
@@ -1635,10 +1686,10 @@ function fcUndo(){
  const arr=h.k?F.know:F.learn;const i=arr.lastIndexOf(h.id);if(i>=0)arr.splice(i,1);
  F.idx=h.idx;F.done=false;fcRender(true);
 }
-function fcMove(d){
- if(!F||!F.order.length||F.done)return;
+function fcMove(d,fromX){
+ if(!F||!F.order.length||F.done||fBusy)return;
  F.idx=(F.idx+d+F.order.length)%F.order.length;
- if(reduced()||!$('fcPile').animate)fcRender(true);else fcAnim(d,()=>fcRender(true));
+ fcAnim(fromX?(fromX>0?1:-1):-d,()=>fcRender(true),fromX);
 }
 function fcSummary(){
  const k=F.know.length,l=F.learn.length,skip=F.order.length-k-l;
@@ -1676,7 +1727,7 @@ function apStep(){
 document.addEventListener('pointerdown',e=>{if(AP&&!e.target.closest('#fcAuto'))apStop()},true);
 document.addEventListener('keydown',e=>{if(AP&&!(e.target.id==='fcAuto'&&(e.key==='Enter'||e.key===' ')))apStop()},true);
 
-$('fcCard').addEventListener('click',()=>fcFlip(true));
+$('fcCard').addEventListener('click',e=>{if(swJust||e.target.closest('button'))return;fcFlip(true)});
 $('fcCard').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();fcFlip(true)}});
 $('fcFlipBtn').onclick=()=>fcFlip(true);
 $('fcLearnBtn').onclick=()=>fcMark(false);
