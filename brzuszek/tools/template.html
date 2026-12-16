@@ -671,6 +671,7 @@ mark{background:var(--lime);color:inherit;border-radius:4px;padding:0 2px}
 .bzsw{display:none;width:max-content;margin:12px 0 0;padding:4px;gap:2px;border-radius:999px;background:color-mix(in srgb,var(--paper) 72%,transparent);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--w1) 16%,transparent)}
 .bzsw button{min-height:34px;padding:6px 14px;border:0;border-radius:999px;background:none;font:750 13.5px/1.2 var(--sans);color:var(--ink2);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .25s,color .25s}
 .bzsw button[aria-pressed="true"]{background:var(--w1);color:#fff}
+.seg.bzord{max-width:460px;margin-top:16px}.seg.bzord button{min-height:44px;padding:9px 8px;line-height:1.2}
 html.bz1 .bzsw{display:flex}
 .bzp{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 18px;border-radius:var(--leaf);background:var(--paper);box-shadow:var(--sh1)}
 .bzp .bar{flex:1;display:flex;height:11px;border-radius:99px;background:var(--line);overflow:hidden}
@@ -2002,8 +2003,8 @@ function renderListRes(){if(!$('#lres'))return;var k=curKind(),sel=U.sel[k.id],q
 
 /* --- BAZUM --- */
 /* angielskie nazwy dla trybu angielskiego: po jednej na każde <i class="la"> w odpowiedzi (w kolejności); ~ na początku = tłumaczenie własne; '' = powtórzona nazwa; null = zostaje bez zmian */
-var BZK='naczyniarum:bazum:v1',BZ={u:{},p:{},last:null,ls:{},sys:null};
-try{var bz0=JSON.parse(localStorage.getItem(BZK)||'null');if(bz0&&typeof bz0==='object'){BZ.u=bz0.u&&typeof bz0.u==='object'?bz0.u:{};BZ.last=bz0.last||null;BZ.ls=bz0.ls&&typeof bz0.ls==='object'?bz0.ls:{};BZ.sys=bz0.sys||null;BZ.p=bz0.p&&typeof bz0.p==='object'?bz0.p:{}}}catch(e){}
+var BZK='naczyniarum:bazum:v1',BZ={u:{},p:{},last:null,ls:{},sys:null,ord:'k'};
+try{var bz0=JSON.parse(localStorage.getItem(BZK)||'null');if(bz0&&typeof bz0==='object'){BZ.u=bz0.u&&typeof bz0.u==='object'?bz0.u:{};BZ.last=bz0.last||null;BZ.ls=bz0.ls&&typeof bz0.ls==='object'?bz0.ls:{};BZ.sys=bz0.sys||null;BZ.ord=bz0.ord==='f'?'f':'k';BZ.p=bz0.p&&typeof bz0.p==='object'?bz0.p:{}}}catch(e){}
 function bzSave(){try{localStorage.setItem(BZK,JSON.stringify(BZ))}catch(e){}}
 /* stan pytania: n – nowe, m – do powtórzenia (przerobione raz), k – umiem (przerobione dwa razy).
    BZJ = pytanie oznaczone „przerobione” w tym otwarciu: wtedy przycisk cofa; drugie przerobienie liczy się dopiero przy kolejnym otwarciu */
@@ -2046,6 +2047,12 @@ function bzTn(it,d,pk){var h=typeof it==='string'?it:it[0],k=typeof it==='string
    +(k.length?'<ul>'+k.map(function(x){return bzTn(x,d+1,kd)}).join('')+'</ul>':'')+'</li>'}
 function bzTree(s){return '<ul class="bzt">'+s.li.map(function(x){return bzTn(x,0,'')}).join('')+'</ul>'}
 function bzSh(s){var n=s.ol&&!s.tr?s.li.length:0,ch=(n>1?'<span class="pgt bzc" title="'+n+' '+pl(n,'punkt','punkty','punktów')+'" aria-label="'+n+' '+pl(n,'punkt','punkty','punktów')+'">'+n+'</span>':'')+(s.s?'<span class="pgt">s. '+s.s+'</span>':'');return s.h?'<h3><span>'+s.h+'</span>'+(ch?'<span class="bzcs">'+ch+'</span>':'')+'</h3>':(ch?'<div class="bzcs bzr0">'+ch+'</div>':'')}
+/* kolejność pytań w działach: 'k' = jak w książce (kolejność danych), 'f' = od najczęstszych; analogiczne wtedy na końcu działu */
+function bzCntQ(q){var m=/W bazie:\s*(\d+)\s*×/.exec(q.grp||'');return m?+m[1]:0}
+function bzOrdQs(qs){if(BZ.ord!=='f')return qs;var ix={};qs.forEach(function(q,i){ix[q.id]=i});
+  return qs.slice().sort(function(a,b){var x=bzAn(a)?1:0,y=bzAn(b)?1:0;if(x!==y)return x-y;if(x)return ix[a.id]-ix[b.id];return (bzCntQ(b)-bzCntQ(a))||((b.pri||0)-(a.pri||0))||(ix[a.id]-ix[b.id])})}
+function bzSeq(sys){var one=BZSYS.length>1?sys:null,out=[];BZD.cats.forEach(function(c){if(one&&c.sys!==one)return;out=out.concat(bzOrdQs(BZD.q.filter(function(q){return q.cat===c.id})))});return out}
+function bzOrdSw(){return '<div class="seg bzord" role="group" aria-label="Kolejność pytań w działach"><button type="button" data-act="bzord" data-v="k" aria-pressed="'+(BZ.ord!=='f')+'">Kolejność w książce</button><button type="button" data-act="bzord" data-v="f" aria-pressed="'+(BZ.ord==='f')+'">Kolejność częstości</button></div>'}
 function bazum(id,sys){view='bazum';tab='bazum';showBar('main');if(sys)bzSetSys(sys);
   if(id&&BZQ[id]){bzSetSys(bzSysOf(BZQ[id]));BZV='q';bzQ(BZQ[id]);return}
   var back=BZV==='q';BZV='list';
@@ -2057,8 +2064,8 @@ function bazum(id,sys){view='bazum';tab='bazum';showBar('main');if(sys)bzSetSys(
     +'<section class="bzsoon"><span class="bzsoon-i" aria-hidden="true">'+BUCKET+'</span><h2>Na razie ucz się z notatek</h2><p>Notatki są napisane jak krótki podręcznik: z wyjaśnieniami, tabelami i rycinami. Nazwy przećwiczysz w zakładce Łacina.</p>'
     +'<div class="bzsoon-b">'+(NTD.ch.length?'<button class="btn pri" style="flex:none" data-act="tab" data-v="notatki">Otwórz notatki</button>':'')+'<button class="btn ghost" data-act="tab" data-v="lacina">Łacina</button></div></section>',plate(BZS==='mp'?'hero-nerka':'hero-zoladek'),'');return}
   var NA=POOL.filter(bzAn).length,NB=N-NA;
-  lead+='<p><b>'+NB+' '+pl(NB,'pytanie','pytania','pytań')+'</b> z bazy – działami, w kolejności podręcznika; przy każdym znaczek, <b>ile razy padło</b>'+(NA?', a na końcu <b>'+NA+' '+pl(NA,'pytanie analogiczne','pytania analogiczne','pytań analogicznych')+'</b>':'')+'. W każdym: <b>strony w Bochenku</b> do przeczytania i <b>odpowiedź w punktach</b>. Przerobione raz dostaje znaczek <b>do powtórzenia</b>; po drugim przerobieniu – <b>„Umiem”</b>.</p></section>';
-  var cats=BZD.cats.filter(function(c){return !SY||c.sys===SY.id}).map(function(c){var qs=BZD.q.filter(function(q){return q.cat===c.id});return {c:c,qs:qs,k:qs.filter(function(q){return BZ.u[q.id]}).length,m:qs.filter(function(q){return bzSt(q.id)==='m'}).length}}).filter(function(x){return x.qs.length});
+  lead+='<p><b>'+NB+' '+pl(NB,'pytanie','pytania','pytań')+'</b> z bazy – działami, '+(BZ.ord==='f'?'od najczęstszych':'w kolejności podręcznika')+'; przy każdym znaczek, <b>ile razy padło</b>'+(NA?', a na końcu <b>'+NA+' '+pl(NA,'pytanie analogiczne','pytania analogiczne','pytań analogicznych')+'</b>':'')+'. W każdym: <b>strony w Bochenku</b> do przeczytania i <b>odpowiedź w punktach</b>. Przerobione raz dostaje znaczek <b>do powtórzenia</b>; po drugim przerobieniu – <b>„Umiem”</b>.</p>'+bzOrdSw()+'</section>';
+  var cats=BZD.cats.filter(function(c){return !SY||c.sys===SY.id}).map(function(c){var qs=bzOrdQs(BZD.q.filter(function(q){return q.cat===c.id}));return {c:c,qs:qs,k:qs.filter(function(q){return BZ.u[q.id]}).length,m:qs.filter(function(q){return bzSt(q.id)==='m'}).length}}).filter(function(x){return x.qs.length});
   lead+='<div class="bzp" role="img" aria-label="Umiem '+nu+' z '+N+(nm?', do powtórzenia '+nm:'')+'"><div class="bar"><b style="width:'+(nu/N*100).toFixed(1)+'%"></b><i style="width:'+(nm/N*100).toFixed(1)+'%"></i></div><span>Umiem <b>'+nu+'</b> z '+N+'</span>'+(nm?'<span class="m">'+I.rep+'Do powtórzenia <b>'+nm+'</b></span>':'')+'</div>';
   var lastId=SY?BZ.ls[SY.id]:BZ.last;
   if(lastId&&BZQ[lastId]&&(!SY||bzSysOf(BZQ[lastId])===SY.id))lead+='<button class="bzlast" data-act="bzq" data-v="'+lastId+'"><small>Wróć tam, gdzie skończyłeś</small><span>'+esc(BZQ[lastId].t)+'</span>'+I.arrow+'</button>';
@@ -2081,8 +2088,8 @@ function bzEn(html,id){var a=BZE[id]||[],i=0;
   html=html.replace(/<i class="la">([\s\S]*?)<\/i>/g,function(m){var e=a[i++];if(e===null||e===undefined)return m;if(!e)return '\u0000';return e.charAt(0)==='~'?'<i class="la en">'+esc(e.slice(1))+'</i>'+OWNM:'<i class="la en">'+esc(e)+'</i>'});
   return html.replace(/ ?\(\u0000\)/g,'').split(', \u0000').join('').split('\u0000, ').join('')}
 function bzQ(q,soft){setWorld(q.pc);if(BZJ!==q.id)BZJ=null;var qs=bzSysOf(q);if(BZ.last!==q.id||(qs&&BZ.ls[qs]!==q.id)){BZ.last=q.id;if(qs)BZ.ls[qs]=q.id;bzSave()}
-  var c=BZC[q.cat],POOL=bzPool(qs),pi=POOL.indexOf(q),pv=POOL[pi-1],nx=POOL[pi+1],st=bzSt(q.id),on=st==='k',just=st==='m'&&BZJ===q.id,vol=q.vol||c.vol||'Anatomia człowieka';
-  var inCat=BZD.q.filter(function(x){return x.cat===q.cat}),pos=inCat.indexOf(q)+1,nu=POOL.filter(function(x){return BZ.u[x.id]}).length,nm=POOL.filter(function(x){return bzSt(x.id)==='m'}).length;
+  var c=BZC[q.cat],POOL=bzPool(qs),SQ=bzSeq(qs),pi=SQ.indexOf(q),pv=SQ[pi-1],nx=SQ[pi+1],st=bzSt(q.id),on=st==='k',just=st==='m'&&BZJ===q.id,vol=q.vol||c.vol||'Anatomia człowieka';
+  var inCat=bzOrdQs(BZD.q.filter(function(x){return x.cat===q.cat})),pos=inCat.indexOf(q)+1,nu=POOL.filter(function(x){return BZ.u[x.id]}).length,nm=POOL.filter(function(x){return bzSt(x.id)==='m'}).length;
   var lead='<section class="lead bzh"><button class="goback" data-act="bzhome">'+I.back+'Pytania</button><div><span class="eyebrow pc-'+q.pc+'"><i class="cd"></i>'+esc(c.name)+'</span></div><h1>'+esc(q.t)+'</h1>'
    +(bzFq(q)||q.grp?'<div class="bzm">'+bzFq(q)+(q.grp&&!bzN(q)?'<span>'+esc(q.grp)+'</span>':'')+'</div>':'')+'</section>';
   var side=(q.read.length?'<section class="rd pc-'+q.pc+'"><div class="rd-h">'+I.book+'Przeczytaj w Bochenku</div><div class="rd-s">'+esc(vol)+' – '+(q.read.length>1?'wszystkie miejsca, gdzie jest odpowiedź':'tu jest cała odpowiedź')+'</div>'
@@ -2810,6 +2817,7 @@ document.addEventListener('click',function(e){var pn=e.target.closest('.pl-art .
   case 'bzq':if(!v)break;if(view==='bazum'&&BZV==='list'){var br=el.classList.contains('bzr')?el:document.querySelector('.bzr[data-v="'+v+'"]');if(br)BZY[BZS]={id:v,rep:br===el&&el.classList.contains('rep'),top:br===el?el.getBoundingClientRect().top:Math.round(window.innerHeight*.4)}}location.hash='#bazum/'+v;break;
   case 'bzhome':location.hash=bzHash();break;
   case 'bzu':var bs=bzSt(v),bt;if(bs==='k'){delete BZ.u[v];delete BZ.p[v];BZJ=null;bt='Wróciło do nauki'}else if(bs==='m'&&BZJ===v){delete BZ.p[v];BZJ=null;bt='Cofnięto'}else if(bs==='m'){BZ.u[v]=Date.now();delete BZ.p[v];BZJ=null;bt='Drugi raz przerobione – umiem';buzz(12)}else{BZ.p[v]=Date.now();BZJ=v;bt='Oznaczono: do powtórzenia';buzz(8)}bzSave();bzQ(BZQ[v],true);toast(bt);break;
+  case 'bzord':var o2=v==='f'?'f':'k';if(o2!==BZ.ord){BZ.ord=o2;bzSave();var yy=window.scrollY;bazum();window.scrollTo(0,yy)}break;
   case 'cat':catGo(v);break;
   case 'pin':pinSel(el.closest('.plate'),v);break;
   case 'plleg':var pf=el.closest('.plate'),po=!pf.classList.contains('lgo');UIP.leg[pf.getAttribute('data-k')]=po?1:0;uipSave();$$('.plate[data-k="'+pf.getAttribute('data-k')+'"]').forEach(function(f){f.classList.toggle('lgo',po);var b=$('.pl-b.lg',f);if(b)b.setAttribute('aria-expanded',po)});break;
