@@ -6,7 +6,7 @@
 **Jama ustna** (*cavum oris*) jest wstępnym odcinkiem przewodu pokarmowego. Pokarm zostaje w niej rozdrobniony przez zęby przy pomocy języka, zmieniony chemicznie przez ślinę i uformowany w kęs. Znajdujący się tu narząd smaku kontroluje jakość pobranego pokarmu. Jama ustna jest też drogą powietrza oddechowego i w niej powstają zgłoski mowy.
 
 ### Otwory i ściany
-Do przodu jama ustna otwiera się **szparą ust** (*rima oris*). Ku tyłowi kończy się otworem, którym łączy się z gardłem – **cieśnią gardła** (*isthmus faucium*).
+Do przodu jama ustna otwiera się **szparą ustną** (*rima oris*). Ku tyłowi kończy się otworem, którym łączy się z gardłem – **cieśnią gardła** (*isthmus faucium*).
 
 | Strona | Co ją tworzy |
 | przód | dwa poziome fałdy – warga górna i dolna |
@@ -44,15 +44,15 @@ Boczne części przedsionka nazywa się także **jamą policzkową** (*cavum buc
 
 Z przedsionka można wymacać palcem łęki zębodołowe, gałąź żuchwy, mięsień żwacz i mięsień skrzydłowy wewnętrzny. Przedsionek daje też dogodny dostęp chirurgiczny do korzeni zębów i do zatoki szczękowej.
 
-- ~ Przy zamkniętych wargach w jamie ustnej panuje ciśnienie ujemne; ciśnienie zewnętrzne utrzymuje wtedy ciężar żuchwy.
+- ~ Gdy wargi są zamknięte, a w jamie ustnej panuje ciśnienie ujemne, ciężar żuchwy utrzymuje ciśnienie zewnętrzne.
 
 ## Wargi (s. 33–36)
-**Wargi** (*labia oris*), górna i dolna, łączą się z każdej strony w **kątach ust** (*anguli oris*) i ograniczają **szparę ust** (*rima oris*). Szpara ust sięga mniej więcej od kłów lewych do prawych.
+**Wargi** (*labia oris*), górna i dolna, łączą się z każdej strony w **kątach ust** (*anguli oris*) i zamykają bocznie **szparę ustną** (*rima oris*). Szpara ustna sięga mniej więcej od kłów lewych do prawych.
 
 Warga górna sięga ku górze do podstawy nosa, a z boków do **bruzd nosowo-wargowych** (*sulci nasolabiales*), które biegną skośnie od skrzydeł nosa ku dołowi i bocznie. Wargę dolną ogranicza od dołu **bruzda bródkowo-wargowa** (*sulcus mentolabialis*). Od podstawy przegrody nosa zbiega na wardze górnej pionowy rowek, ograniczony dwoma wzniesieniami – **rynienka wargowa** (*philtrum*). Na dolnym brzegu wargi górnej, w płaszczyźnie pośrodkowej, leży mniej lub bardziej wyraźny **guzek wargi górnej** (*tuberculum labii superioris*); odpowiada mu nieznaczne wgłębienie na wardze dolnej.
 
 ### Części wargi
-Na przekroju wargi odróżnia się trzy części. Na zewnątrz leży **część skórna** (*pars cutanea*), od strony jamy ustnej – **część śluzowa** (*pars mucosa*). Między nie wstawiona jest charakterystyczna dla człowieka **część pośrednia** (*pars intermedia*), czyli **czerwień wargi**. Jest ona żywoczerwona i sucha. W jej obrębie skóra przechodzi w błonę śluzową: nabłonek traci warstwę zrogowaciałą i barwnik, a leży na bardzo wysokich, bogato unaczynionych brodawkach, dlatego przez nabłonek prześwieca barwa krwi. W czerwieni nie ma włosów ani gruczołów potowych; zostają tylko nieliczne gruczoły łojowe, które chronią ją przed wysychaniem.
+Na przekroju wargi odróżnia się trzy części. Na zewnątrz leży **część skórna** (*pars cutanea*), od strony jamy ustnej – **część śluzowa** (*pars mucosa*). Między nie wstawiona jest charakterystyczna dla człowieka **część pośrednia** (*pars intermedia*), czyli **czerwień wargi**. Jest ona żywoczerwona i sucha. W jej obrębie skóra przechodzi w błonę śluzową: nabłonek traci warstwę zrogowaciałą i barwnik, a leży na bardzo wysokich, bogato unaczynionych brodawkach, dlatego przez nabłonek prześwieca barwa krwi. W czerwieni nie ma włosów ani gruczołów potowych; zostają tylko niewielkie gruczoły łojowe, które zapewne chronią ją przed wysychaniem.
 
 Podłożem wargi jest **mięsień okrężny ust** (*m. orbicularis oris*). W obrębie czerwieni uwypukla się on haczykowato na granicy części pośredniej i skórnej. Oprócz włókien okrężnych ma nieliczne drobne włókna promieniste (*mm. recti*), biegnące od skóry przez włókna okrężne do tkanki podśluzowej przy czerwieni; ich napięcie wypukla czerwień warg. Skóra właściwa przechodzi w wardze w łącznotkankowe podłoże błony śluzowej, a tkanka podskórna – w tkankę podśluzową.
 
@@ -114,7 +114,7 @@ Rozwój gardła wiąże się z losami **łuków i kieszonek skrzelowych**, któr
 ### Kieszonki zewnętrzne
 Z kieszonek zewnętrznych zachowuje się tylko boczny odcinek **pierwszej** – przekształca się on w **przewód słuchowy zewnętrzny**. Kieszonki II–IV i łuki III–IV przykrywa rozrastający się ku dołowi wyrostek łuku gnykowego, tzw. **wieczko** (*operculum*). Pod nim powstaje na bocznej ścianie szyi wgłębienie – **zatoka szyjna** (*sinus cervicalis*), w której głębi otwierają się kieszonki zewnętrzne 2, 3 i 4. Gdy brzeg wieczka zrośnie się z szyją, zatoka zarasta. Linia tego zrostu odpowiada przedniemu brzegowi mięśnia mostkowo-obojczykowo-sutkowego.
 
-- ~ Jeśli zatoka szyjna i jej kieszonki nie zarosną całkowicie, pozostają **przetoki skrzelowe szyjne**. Ich ujścia znajduje się na szyi wzdłuż przedniego brzegu mięśnia mostkowo-obojczykowo-sutkowego. Gdy przerwie się błona oddzielająca kieszonkę zewnętrzną od wewnętrznej, przetoka sięga aż do gardła (przetoka całkowita). Z zachowanych resztek zatoki mogą powstać torbiele skrzelopochodne.
+- ~ Jeśli zatoka szyjna i jej kieszonki nie zarosną całkowicie, pozostają **przetoki skrzelowe szyjne**. Ich ujścia zewnętrzne znajduje się na szyi wzdłuż przyśrodkowego (przedniego) brzegu mięśnia mostkowo-obojczykowo-sutkowego. Gdy przerwie się błona oddzielająca kieszonkę zewnętrzną od wewnętrznej, przetoka sięga aż do gardła (przetoka całkowita). Z zachowanych resztek zatoki mogą powstać torbiele skrzelopochodne.
 
 ### Kieszonki wewnętrzne
 | Kieszonka wewnętrzna | Co z niej powstaje |
@@ -123,4 +123,4 @@ Z kieszonek zewnętrznych zachowuje się tylko boczny odcinek **pierwszej** – 
 | trzecia i czwarta | jako kieszonki zanikają; z ich nabłonka powstają zawiązki grasicy i gruczołów przytarczycznych, z czwartej – może też część płatów bocznych gruczołu tarczowego |
 | piąta | szczątkowe ciało pozaskrzelowe (*corpus postbranchiale s. ultimobranchiale*) |
 
->> Jama ustna: od szpary ust do cieśni gardła. Ściany: wargi, policzki, podniebienie, język z okolicą podjęzykową (dno). Cieśń gardła: z góry brzeg podniebienia miękkiego, z boków łuki językowo-podniebienny i gardłowo-podniebienny, z dołu nasada języka. Zęby z wyrostkami zębodołowymi dzielą jamę na przedsionek i jamę ustną właściwą; łączy je przestrzeń zazębowa. Przedsionek: sklepienie górne i dolne, wędzidełka warg, ujście przewodu przyusznicy (na wysokości 2. górnego trzonowca). Warga: część skórna, pośrednia (czerwień) i śluzowa na mięśniu okrężnym ust; krew z tętnic wargowych (od tętnicy twarzowej). Policzek ma 6 warstw. Dziąsła: zrośnięte z okostną, bez gruczołów.
+>> Jama ustna: od szpary ustnej do cieśni gardła. Ściany: wargi, policzki, podniebienie, język z okolicą podjęzykową (dno). Cieśń gardła: z góry brzeg podniebienia miękkiego, z boków łuki językowo-podniebienny i gardłowo-podniebienny, z dołu nasada języka. Zęby z wyrostkami zębodołowymi dzielą jamę na przedsionek i jamę ustną właściwą; łączy je przestrzeń zazębowa. Przedsionek: sklepienie górne i dolne, wędzidełka warg, ujście przewodu przyusznicy (na wysokości 2. górnego trzonowca). Warga: część skórna, pośrednia (czerwień) i śluzowa na mięśniu okrężnym ust; krew z tętnic wargowych (od tętnicy twarzowej). Policzek ma 6 warstw. Dziąsła: zrośnięte z okostną, bez gruczołów.

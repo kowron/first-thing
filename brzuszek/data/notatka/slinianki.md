@@ -89,7 +89,7 @@ Tętnice przyusznicy są gałązkami **tętnicy szyjnej zewnętrznej** i jej ga�
 Ślinianka leży więc w **komorze kostno-włóknistej**: od góry i z boku ogranicza ją kość trzonu żuchwy, od dołu i przyśrodkowo – obie blaszki powięzi szyi powierzchownej, które ją obejmują i tworzą jej torebkę. Duży gruczoł może przekraczać granice trójkąta: przykrywa wtedy część tylnego brzuśca mięśnia dwubrzuścowego i róg większy kości gnykowej i sięga do wyrostka szyjnego przyusznicy.
 
 ### Wyrostek górny i połączenie ze ślinianką podjęzykową
-W przyśrodkowej ścianie komory, przy tylnym brzegu mięśnia żuchwowo-gnykowego, na mięśniu gnykowo-językowym, jest szczelina, która łączy komorę ślinianki z okolicą podjęzykową. Przez tę szczelinę wnika wypustka ślinianki – **wyrostek górny** – razem z przewodem gruczołu. Okrąża ona tylny brzeg mięśnia żuchwowo-gnykowego, dochodzi do okolicy podjęzykowej i przylega do tylnego końca ślinianki podjęzykowej.
+Przyśrodkowa ściana komory, utworzona przez blaszkę wewnętrzną powięzi szyi powierzchownej, ma szczelinowaty otwór przy tylnym brzegu mięśnia żuchwowo-gnykowego, między tym mięśniem a mięśniem gnykowo-językowym. Otwór ten łączy komorę ślinianki z okolicą podjęzykową. Przez tę szczelinę wnika wypustka ślinianki – **wyrostek górny** – razem z przewodem gruczołu. Okrąża ona tylny brzeg mięśnia żuchwowo-gnykowego, dochodzi do okolicy podjęzykowej i przylega do tylnego końca ślinianki podjęzykowej.
 
 Ślinianka podszczękowa i podjęzykowa tworzą więc jedną masę gruczołową, zagiętą haczykowato, w kształcie leżącej litery U, wokół tylnego brzegu mięśnia żuchwowo-gnykowego. Powyżej mięśnia leży ślinianka podjęzykowa z wyrostkiem górnym ślinianki podszczękowej, poniżej – główna część ślinianki podszczękowej.
 

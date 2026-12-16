@@ -126,7 +126,7 @@ Skośna linia nasady krzyżuje kolejno:
 - żyłę główną dolną,
 - prawy mięsień lędźwiowo-udowy,
 - prawy moczowód,
-- prawe naczynia nasienne wewnętrzne.
+- prawe naczynia jądrowe albo jajnikowe (w t. III: naczynia nasienne wewnętrzne).
 
 Krezka składa się z dwóch blaszek surowiczych połączonych warstwą tkanki łącznej. Zawiera gałęzie tętnicze i żylne naczyń krezkowych górnych, nerwy oraz mniejsze lub większe skupienia tkanki tłuszczowej. Dlatego jest dość gruba, szczególnie u nasady, a ku przyczepowi jelitowemu stopniowo cienieje. U nasady obie blaszki przechodzą w otrzewną ścienną tylnej ściany brzucha, u przyczepu jelitowego – w otrzewną trzewną powlekającą jelito.
 

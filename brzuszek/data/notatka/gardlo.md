@@ -102,7 +102,7 @@ W przedniej ścianie części krtaniowej leży **wejście do krtani** (*aditus l
 - **z boków** – fałdy nalewkowo-nagłośniowe (*plicae aryepiglotticae*);
 - **od tyłu** – fałd błony śluzowej rozpięty między obiema chrząstkami nalewkowatymi.
 
-Od brzegów bocznych nagłośni biegnie poprzecznie, z każdej strony, niski **fałd gardłowo-nagłośniowy** (*plica pharyngoepiglottica*), zawierający włókna mięśnia rylcowo-gardłowego. Poniżej niego, po obu stronach wejścia do krtani, jest głębokie, zwężające się ku dołowi zagłębienie błony śluzowej – **zachyłek gruszkowaty** (*recessus piriformis*). Leży on między fałdem nalewkowo-nagłośniowym a płytką chrząstki tarczowatej. W jego przedniej ścianie biegnie skośnie ku dołowi i przyśrodkowo niewielki **fałd nerwu krtaniowego** (*plica nervi laryngei*), wywołany przez gałąź wewnętrzną nerwu krtaniowego górnego.
+Od brzegów bocznych nagłośni biegnie poprzecznie, z każdej strony, niski **fałd gardłowo-nagłośniowy** (*plica pharyngoepiglottica*), zawierający włókna mięśnia rylcowo-gardłowego. Poniżej niego, po obu stronach wejścia do krtani, jest głębokie, zwężające się ku dołowi zagłębienie błony śluzowej – **zachyłek gruszkowaty** (*recessus piriformis*). Leży on między fałdem nalewkowo-nagłośniowym a płytką chrząstki tarczowatej. W jego przedniej ścianie biegnie skośnie ku dołowi i przyśrodkowo niewielki fałd błony śluzowej – **fałd nerwu krtaniowego** (*plica nervi laryngei*); unosi go przebiegająca pod błoną śluzową gałąź wewnętrzna nerwu krtaniowego górnego.
 
 Zachyłki gruszkowate są **uprzywilejowaną drogą pokarmu**: kęs omija wejście do krtani z prawej albo z lewej strony.
 
@@ -239,9 +239,9 @@ Przestrzeń pozagardłowa leży między gardłem a **powięzią przedkręgową s
 Najważniejsze jest sąsiedztwo ścian bocznych z wielkimi naczyniami szyi. Ogólnie: im wyżej na ścianie bocznej, tym więcej tworów się tu skupia, ale tym dalej leżą one od gardła.
 
 | Część gardła | Sąsiedztwo ściany bocznej |
-| krtaniowa | tętnica szyjna wspólna dochodzi do samej ściany i oddziela ją od żyły szyjnej wewnętrznej; tylny obwód płatów gruczołu tarczowego |
-| ustna | tętnica szyjna wewnętrzna u początku zagina się nieco przyśrodkowo, ale leży ku tyłowi od migdałka, 1–2 cm od niego; bocznie od niej żyła szyjna wewnętrzna; tętnica językowa na zwieraczu środkowym |
-| nosowa | przestrzeń przygardłowa: tętnica szyjna wewnętrzna (nie przylega do ściany) nieco do przodu i przyśrodkowo od żyły szyjnej wewnętrznej |
+| krtaniowa | tętnica szyjna wspólna dochodzi do samej ściany i oddziela ją od żyły szyjnej wewnętrznej; ku tyłowi od tych naczyń leży nerw błędny; do gardła przylega też tylny obwód obu płatów gruczołu tarczowego |
+| ustna | tętnica szyjna wewnętrzna u początku zagina się nieco przyśrodkowo, ale leży ku tyłowi od migdałka, 1–2 cm od niego; bocznie od niej żyła szyjna wewnętrzna, a między nimi nerw błędny; tętnica językowa przylega do zwieracza środkowego |
+| nosowa | przestrzeń przygardłowa: tętnica szyjna wewnętrzna (nie przylega do ściany) nieco do przodu i przyśrodkowo od żyły szyjnej wewnętrznej; dokoła tętnicy układają się cztery ostatnie nerwy mózgowe (językowo-gardłowy, błędny, dodatkowy, podjęzykowy), a ku tyłowi od niej biegnie pień współczulny |
 
 ## Naczynia gardła (s. 154)
 ### Tętnice

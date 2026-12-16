@@ -212,3 +212,7 @@ Stan w chwili przerwania: narzady-meskie.md (stara forma) napisane, NIEopublikow
 - Słownik EN: +75 haseł (work/en/add_opus2.py → work/en_add_opus2.json); build: 0 brakujących.
 - Wszystkie 23 rozdziały są teraz prozą. Testy: smoke OK, bz_all OK (115 pytań), work/chk_rozdz.js – 11 rozdziałów × 320/390/1280: 0 przewijania w bok, 0 błędów.
 - Strona wspólna „Anatomium” (artefakt https://claude.ai/artifact/UuHh1myMZ3dN9u5NG8xr1z; źródła scratchpad/hub, repo anatomium/): po każdej publikacji Brzuszka uruchomić `python3 -I hub/build_hub.py` i opublikować hub z files {"brzuszek/index.html": hub/out/brzuszek/index.html}. Klucze zapisu Brzuszka w hubie: „brzuszek:*” (zamiana z „naczyniarum”).
+
+## 16.12 – v27: Fable zweryfikował rozdziały 1–11 (Opus) z Bochenkiem
+- ok. 35 poprawionych linii w 10 plikach (język bez zmian): komora ślinianki podszczękowej (ze skanu), pierścień odbytniczy, zastawka odźwiernika, ciśnienie w jamie ustnej, nazwy (szpara ustna, części poziome kości podniebiennych, naczynia jądrowe/jajnikowe), luka OCR s. 121 uzupełniona ze skanu; przełyk i gardło: nerwy i przewód piersiowy jako sąsiedztwo.
+- Do poprawy kiedyś: linie read: w bazum_src.md dla gardła i przełyku mają strony przesunięte względem skanu (np. naczynia przełyku 172 → 166).

@@ -63,7 +63,7 @@ Mięśniówka przepony tworzy dokoła rozworu przełykowego rodzaj zwieracza. Pr
 
 **Wpust żołądka nie ma osobnego zwieracza.** W spoczynku jest luźno zamknięty napięciem mięśniówki przełyku i włókien skośnych mięśniówki żołądka. Otwiera się pod wpływem słabych bodźców, a silne podrażnienie (np. zimna woda, płyny żrące) go zamyka.
 
-- ~ Gdy ten mechanizm jest zaburzony, może wystąpić chorobowy skurcz wpustu (*cardiospasmus*); łykanie jest wtedy bardzo utrudnione albo niemożliwe.
+- ~ Gdy ten mechanizm jest zaburzony, może wystąpić chorobowy skurcz (*cardiospasmus*); łykanie jest wtedy bardzo utrudnione albo niemożliwe.
 
 ## Budowa ściany (s. 161–165)
 Ściana przełyku ma **trzy warstwy**. Licząc od wewnątrz są to: **błona śluzowa**, **błona mięśniowa** i **błona zewnętrzna**. Między błoną śluzową a mięśniową leży gruba tkanka podśluzowa.
@@ -121,9 +121,18 @@ Mięśniówka przełyku wykonuje **trzecią, przełykową fazę łykania**. Dwie
 | Część | Z przodu | Z tyłu i z boków |
 | szyjna (od 6. kręgu szyjnego do 2. piersiowego) | tchawica; lewy brzeg przełyku wysuwa się spod niej | powięź przedkręgowa (luźna tkanka łączna); z boków u góry płaty boczne gruczołu tarczowego; tętnice szyjne wspólne – im wyżej, tym dalej od przełyku |
 | piersiowa | do 4. kręgu piersiowego tchawica i początek oskrzela lewego; poniżej rozdwojenia tchawicy – osierdzie | aorta piersiowa – najpierw wzdłuż lewego brzegu, niżej wciska się między przełyk a kręgosłup; na wysokości 4. kręgu z lewej łuk aorty; z tyłu po prawej żyła nieparzysta; z boków częściowo opłucna śródpiersiowa |
-| brzuszna | lewy płat wątroby (wycisk przełykowy) | z tyłu na małej przestrzeni zrasta się z lewą odnogą przepony; prawie cała pokryta otrzewną |
+| brzuszna | płat ogoniasty i lewy płat wątroby (na tylnej powierzchni lewego płata – wycisk przełykowy) | z tyłu na małej przestrzeni zrasta się z lewą odnogą przepony; prawie cała pokryta otrzewną |
 
 Po przejściu przez przeponę przełyk oddala się w lewo od aorty i łączy się z wpustem żołądka.
+
+Opłucna śródpiersiowa przykrywa boczne ściany części piersiowej tylko miejscami: po stronie lewej na niewielkiej przestrzeni powyżej łuku aorty i na małej przestrzeni tuż nad rozworem przełykowym, po stronie prawej – poniżej „trzonu płuc” (tak w t. III).
+
+### Nerwy i przewód piersiowy w sąsiedztwie przełyku
+W części szyjnej, w rowku między przełykiem a tchawicą, biegną z obu stron **nerwy wsteczne** (gałęzie nerwów błędnych): lewy nieco bardziej powierzchownie, prawy przykryty tchawicą.
+
+W części piersiowej wzdłuż tylnej ściany przełyku, w rowku między nim a aortą, do przodu od kręgosłupa, leży **przewód piersiowy**. Wyżej biegnie on między przełykiem a tętnicą podobojczykową lewą, skręca w lewo i uchodzi do kąta żylnego, utworzonego przez żyłę podobojczykową lewą i żyłę szyjną wewnętrzną lewą.
+
+Poniżej rozdwojenia tchawicy do przełyku dochodzą oba **nerwy błędne**. Prawy biegnie ku dołowi po tylnej powierzchni przełyku i razem z nim przechodzi przez rozwór przełykowy na tylną ścianę żołądka. Lewy przechodzi na przednią powierzchnię przełyku i dalej na przednią ścianę żołądka.
 
 ## Naczynia przełyku (s. 166)
 ### Tętnice

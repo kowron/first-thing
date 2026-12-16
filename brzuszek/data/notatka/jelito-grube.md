@@ -339,7 +339,7 @@ Błona śluzowa części kroczowej ma trzy pasy:
 
 | Pas | Położenie i cechy |
 | pas fałdów odbytniczych (*zona columnaris*) | górny odcinek części kroczowej, z fałdami odbytniczymi; od błony śluzowej części miednicznej oddziela go wyraźna, zazębiona linia |
-| pas pośredni (*zona intermedia*) | wysoki na około 1 cm, tuż poniżej fałdów i zatok; tworzy **pierścień odbytniczy** (*anulus haemorrhoidalis*), który ogranicza odbyt od góry; pod działaniem zwieraczy jest wypuklony i pofałdowany |
+| pas pośredni (*zona intermedia*) | wysoki na około 1 cm, tuż poniżej fałdów i zatok; tworzy **pierścień odbytniczy** (*anulus haemorrhoidalis*), który od dołu graniczy z odbytem; pod działaniem zwieraczy jest wypuklony i pofałdowany |
 | pas skórny (*zona cutanea*) | poniżej pierścienia rozszerza się lejkowato i przechodzi w skórę; ma barwnik, włosy, gruczoły potowe i łojowe – gruczoły kołoodbytowe (*glandulae circumanales*) |
 
 - ~ Z zatok lub fałdów odbytniczych wnikają w głąb długie, cewkowate przewody – kieszonki Morgagniego. Ich znaczenie nie jest znane; odgrywają rolę w powstawaniu przetok i ropni wokół odbytu.

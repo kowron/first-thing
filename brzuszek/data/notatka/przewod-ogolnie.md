@@ -3,7 +3,7 @@
 @order 1
 
 ## Podział układu trawiennego (s. 20–21)
-Układ trawienny składa się z trzech części. Pierwszą jest **przewód pokarmowy** – rura, która zaczyna się szparą ust, a kończy odbytem. Drugą są **gruczoły położone na zewnątrz ściany przewodu**: duże gruczoły ślinowe, wątroba i trzustka. Trzecią jest **otrzewna**, która obejmuje żołądek, większą część jelita środkowego i tylnego oraz wątrobę.
+Układ trawienny składa się z trzech części. Pierwszą jest **przewód pokarmowy** – rura, która zaczyna się szparą ustną, a kończy odbytem. Drugą są **gruczoły położone na zewnątrz ściany przewodu**: duże gruczoły ślinowe, wątroba i trzustka. Trzecią jest **otrzewna**, która obejmuje żołądek, większą część jelita środkowego i tylnego oraz wątrobę.
 
 Przewód pokarmowy dzieli się na **jelito głowowe** i **jelito tułowiowe**. Do jelita głowowego należą jama ustna i gardło. Jelito tułowiowe ma trzy odcinki: przedni, środkowy i tylny. Ten podział warto zapamiętać od razu, bo wraca on przy unaczynieniu jelit i przy otrzewnej.
 
@@ -16,7 +16,7 @@ Przewód pokarmowy dzieli się na **jelito głowowe** i **jelito tułowiowe**. D
 Żołądek, jelito cienkie i jelito grube razem nazywa się **cewą żołądkowo-jelitową**. Samo jelito cienkie i grube tworzą **jelita w ścisłym znaczeniu**.
 
 ### Droga pokarmu po kolei
-Pokarm wchodzi szparą ust do **jamy ustnej** (*cavum oris*). Jej zewnętrzną częścią jest **przedsionek jamy ustnej** (*vestibulum oris*), leżący między wargami i policzkami a zębami; do wewnątrz od zębów leży **jama ustna właściwa** (*cavum oris proprium*). Przez cieśń gardła kęs przechodzi do **gardła** (*pharynx*): najpierw do jego **części ustnej** (*pars oralis pharyngis*), potem do **części krtaniowej** (*pars laryngea pharyngis*). Górna, nosowa część gardła należy do drogi powietrza. Z gardła pokarm trafia do **przełyku** (*oesophagus*), a nim do **żołądka** (*ventriculus*), do którego wchodzi przez **wpust** (*cardia*) i z którego wychodzi przez **odźwiernik** (*pylorus*).
+Pokarm wchodzi szparą ustną do **jamy ustnej** (*cavum oris*). Jej zewnętrzną częścią jest **przedsionek jamy ustnej** (*vestibulum oris*), leżący między wargami i policzkami a zębami; do wewnątrz od zębów leży **jama ustna właściwa** (*cavum oris proprium*). Przez cieśń gardła kęs przechodzi do **gardła** (*pharynx*): najpierw do jego **części ustnej** (*pars oralis pharyngis*), potem do **części krtaniowej** (*pars laryngea pharyngis*). Górna, nosowa część gardła należy do drogi powietrza. Z gardła pokarm trafia do **przełyku** (*oesophagus*), a nim do **żołądka** (*ventriculus*), do którego wchodzi przez **wpust** (*cardia*) i z którego wychodzi przez **odźwiernik** (*pylorus*).
 
 Dalej biegnie **jelito cienkie** (*intestinum tenue*): **dwunastnica** (*duodenum*), **jelito czcze** (*intestinum jejunum*) i **jelito kręte** (*intestinum ileum*). Ostatnim odcinkiem jest **jelito grube** (*intestinum crassum*): **jelito ślepe** (*intestinum caecum*), **okrężnica** (*colon*) i **odbytnica** (*rectum*), która kończy się **odbytem** (*anus*). Okrężnica ma cztery kolejne części.
 
@@ -30,7 +30,7 @@ Dalej biegnie **jelito cienkie** (*intestinum tenue*): **dwunastnica** (*duodenu
 Każdy odcinek przewodu pokarmowego jest zbudowany według tego samego planu. Licząc od światła ku obwodowi, ściana ma **trzy warstwy**: błonę śluzową razem z tkanką podśluzową, błonę mięśniową oraz – w jamie brzusznej – błonę surowiczą z tkanką podsurowiczą, a poza jamą brzuszną błonę zewnętrzną. Przy kolejnych narządach wystarczy więc pamiętać, czym dany odcinek od tego planu odbiega.
 
 ### Błona śluzowa
-Skóra pokrywa powierzchnię zewnętrzną ciała, **błona śluzowa** (*tunica mucosa*) – powierzchnię wewnętrzną przewodu pokarmowego, a także dróg oddechowych i moczowo-płciowych. Przy szparze ust i przy odbycie jedna przechodzi bezpośrednio w drugą. Błona śluzowa ma, zależnie od ukrwienia, barwę od bladoróżowej do czerwonej. Wydziela płyn, przeważnie śluzowy, i dlatego jest wilgotna, błyszcząca i śliska.
+Skóra pokrywa powierzchnię zewnętrzną ciała, **błona śluzowa** (*tunica mucosa*) – powierzchnię wewnętrzną przewodu pokarmowego, a także dróg oddechowych i moczowo-płciowych. Przy szparze ustnej i przy odbycie jedna przechodzi bezpośrednio w drugą. Błona śluzowa ma, zależnie od ukrwienia, barwę od bladoróżowej do czerwonej. Wydziela płyn, przeważnie śluzowy, i dlatego jest wilgotna, błyszcząca i śliska.
 
 W jednych odcinkach przewodu błona śluzowa jest gładka, w innych układa się w **fałdy** – podłużne (jak w przełyku) albo poprzeczne. Fałdy są dwojakiego rodzaju:
 - **stałe** – nie zależą od stanu skurczu mięśniówki, np. fałdy okrężne (Kerckringa) jelita cienkiego; powiększają powierzchnię wchłaniania;

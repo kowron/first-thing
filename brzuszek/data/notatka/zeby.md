@@ -65,7 +65,7 @@ Korona ma sześć powierzchni: jedną łączącą się z korzeniem i pięć woln
 | powierzchnia wewnętrzna | *facies interna* | do jamy ustnej właściwej; na zębach górnych – **powierzchnia podniebienna** (*facies palatina*), na dolnych – **powierzchnia językowa** (*facies lingualis*); w uproszczeniu wszędzie „językowa” |
 | powierzchnie styczne | *facies contactus* | do sąsiednich zębów; dwie na każdym zębie |
 
-Powierzchnię styczną zwróconą ku linii pośrodkowej łuku zębowego (kierunek bliższy) nazywa się na zębach przednich **powierzchnią przyśrodkową** (*facies medialis*), na tylnych – **powierzchnią przednią** (*facies anterior*). Powierzchnię zwróconą ku wolnemu końcowi łuku (kierunek dalszy) nazywa się na siekaczach i kłach **powierzchnią boczną** (*facies lateralis*), a na przedtrzonowcach i trzonowcach – **powierzchnią tylną** albo **dalszą** (*facies distalis*).
+Powierzchnię styczną zwróconą ku linii pośrodkowej łuku zębowego (kierunek bliższy) nazywa się na zębach przednich **powierzchnią przyśrodkową** (*facies medialis*), na tylnych – **powierzchnią przednią** (*facies anterior*). Powierzchnię zwróconą ku wolnemu końcowi łuku (kierunek dalszy) nazywa się na siekaczach i kłach **powierzchnią boczną** (*facies lateralis*), a na przedtrzonowcach i trzonowcach – **powierzchnią tylną** (*facies posterior*) albo **dalszą** (*facies distalis*).
 
 ### Jak odróżnić ząb prawy od lewego
 Gdyby łuk zębowy był wycinkiem koła, a każdy ząb był zbudowany i ustawiony symetrycznie, zębów prawych i lewych nie dałoby się odróżnić. Pozwalają na to trzy cechy:
@@ -130,7 +130,7 @@ Wierzchołki korzeni górnych trzonowców leżą blisko zatoki szczękowej. Oddz
 ## Zęby mleczne (s. 63–66)
 W każdej połowie szczęki i żuchwy uzębienie mleczne ma 2 siekacze, 1 kieł i 2 zęby trzonowe. Pierwsze zęby mleczne wyrzynają się w drugiej połowie pierwszego roku życia, wszystkie – do 30. miesiąca. Do 6. roku życia są jedynym uzębieniem. Od 7. do 12. roku życia uzębienie składa się częściowo z zębów mlecznych, częściowo ze stałych. Przy zmianie zębów korzenie zębów mlecznych w większej części zanikają, dlatego ząb mleczny rozluźnia się w zębodole i wypada prawie bez bólu i krwawienia.
 
-Zęby mleczne – z wyjątkiem zębów trzonowych mlecznych – mają kształt podobny do zębów stałych, ale są znacznie mniejsze i delikatniejsze. Różnią się od stałych następującymi cechami:
+Zęby mleczne – z wyjątkiem zębów trzonowych, zwłaszcza pierwszych – mają kształt podobny do zębów stałych, ale są znacznie mniejsze i delikatniejsze. Różnią się od stałych następującymi cechami:
 - szkliwo jest białe z odcieniem niebieskawym;
 - przed przejściem w szyjkę szkliwo jest wyraźnie zgrubiałe, więc szyjka jest dobrze odgraniczona;
 - korony siekaczy i kłów są stosunkowo szersze i krótsze, dlatego uzębienie mleczne widziane z przodu wydaje się niższe;
@@ -203,7 +203,7 @@ Przy pełnym uzębieniu człowiek ma **zamknięte** oba szeregi zębów: zęby p
 - ~ W szczelinach międzyzębowych zbierają się resztki pokarmu, które sprzyjają drobnoustrojom niebezpiecznym dla zębów.
 
 ### Łuki zębowe i zwarcie
-Zęby każdego szeregu ustawione są łukowato. Łuk dolny przypomina parabolę, górny – połowę elipsy. Ponieważ zęby górne i dolne różnią się kształtem i wielkością, jednoimienne zęby nie stykają się tymi samymi miejscami, lecz są nieco przesunięte. Wzajemny stosunek zębów szczęki i żuchwy w spoczynku, przy zetknięciu, nazywa się **zwarciem zębów** (*occlusio dentis*), a w ruchu, np. przy żuciu – **zgryzem**.
+Zęby każdego szeregu ustawione są łukowato. Łuk dolny przypomina parabolę, górny – połowę elipsy. Ponieważ zęby górne i dolne różnią się kształtem i wielkością, jednoimienne zęby nie stykają się tymi samymi miejscami, lecz są nieco przesunięte. Wzajemny stosunek zębów szczęki i żuchwy w spoczynku, przy zetknięciu, nazywa się **zwarciem zębów** (*occlusio dentis*), a w ruchu, np. przy żuciu – **zgryzem**. Zwarcie jest więc stanem statycznym szczęk, zgryz – dynamicznym.
 
 W prawidłowym zwarciu oś długa zębów górnych biegnie nieco skośnie na zewnątrz i ku dołowi, więc wystają one na zewnątrz nad zębami dolnymi. Siekacze i kły górne przykrywają od przodu zęby dolne; guzki policzkowe górnych zębów tylnych leżą na zewnątrz od guzków zębów dolnych, a ich guzki podniebienne leżą w bruździe między guzkami policzkowymi i językowymi zębów dolnych. Szeregi są przesunięte także w kierunku przednio-tylnym: siekacze górne są szersze od dolnych, więc np. kieł górny trafia między kieł dolny a pierwszy dolny przedtrzonowiec. Tylko górny ząb mądrości, mniejszy od dolnego, nie wystaje dalej ku tyłowi.
 

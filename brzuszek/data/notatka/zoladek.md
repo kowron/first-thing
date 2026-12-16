@@ -35,7 +35,7 @@ Część odźwiernikowa jest krótsza, wstępująca. Kieruje się ku górze i ni
 ### Odźwiernik
 Otwór końcowy żołądka nazywa się **odźwiernikiem** (*pylorus*; *pylor* = wrota). Z zewnątrz zaznacza się on nieraz słabym, pierścieniowatym rowkiem, w którym często biegnie drobna żyła (*v. pylorica s. Mayo*).
 
-Od wewnątrz odźwiernikowi odpowiada **zastawka odźwiernika** (*valvula pylori*), która oddziela żołądek od dwunastnicy. Tworzy ją fałd błony śluzowej wpuklony do światła. Fałd ten wywołuje silne zgrubienie warstwy okrężnej mięśniówki – **zwieracz odźwiernika** (*m. sphincter pylori*). Mięśniówka jest tu tak gruba, że odźwiernik łatwo wyczuć, obejmując go palcami.
+Od wewnątrz odźwiernikowi odpowiada **zastawka odźwiernika** (*valvula pylori*), która oddziela żołądek od dwunastnicy. Tworzy ją fałd błony śluzowej wpuklony do światła. Przyczyną tego fałdu jest silne zgrubienie warstwy okrężnej mięśniówki – **zwieracz odźwiernika** (*m. sphincter pylori*). Mięśniówka jest tu tak gruba, że odźwiernik łatwo wyczuć, obejmując go palcami.
 
 | Część | Położenie | Cechy rozpoznawcze |
 | wpust (*cardia*) | górny koniec krzywizny mniejszej | ujście przełyku; po lewej wcięcie wpustowe |

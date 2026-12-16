@@ -35,10 +35,10 @@ O podniebienie twarde opiera się język, co ma znaczenie przy wytwarzaniu zgło
 
 ## Podniebienie twarde (s. 120–123)
 ### Podłoże kostne
-Kostną podstawę podniebienia twardego tworzą **wyrostki podniebienne szczęk** i **blaszki poziome kości podniebiennych**. Od kształtu tych kości zależy kształt podniebienia: może ono być szerokie i płaskie albo wydłużone i wysoko wysklepione („gotyckie”).
+Kostną podstawę podniebienia twardego tworzą **wyrostki podniebienne szczęk** i **części poziome kości podniebiennych**. Od kształtu tych kości zależy kształt podniebienia: może ono być szerokie i płaskie albo wydłużone i wysoko wysklepione („gotyckie”). Z przodu, w obrębie kości przysiecznych, podniebienie przechodzi w wyrostki zębodołowe szczęk stopniowo, a dalej ku tyłowi, w okolicy zębów przedtrzonowych i trzonowych – mniej więcej pod kątem prostym. W tej tylnej części, wzdłuż bocznych brzegów podniebienia twardego, biegną ku przodowi naczynia i nerwy wychodzące z otworu podniebiennego większego.
 
 ### Błona śluzowa
-Kostne podłoże pokrywa błona śluzowa – bladoróżowa, twarda, oporna i gruba (w części przedniej do 1 cm i więcej, w linii pośrodkowej cienka). Jest **ściśle i nieprzesuwalnie złączona z okostną**, dzięki czemu tworzy pokrywę odporną na ucisk języka i kęsów. Wytwarza trzy twory:
+Kostne podłoże pokrywa błona śluzowa, która ku przodowi i bocznie przechodzi w dziąsła, a ku tyłowi w błonę śluzową podniebienia miękkiego. Jest bladoróżowa, twarda, oporna i gruba (w części przedniej do 1 cm i więcej, w linii pośrodkowej cienka). Jest **ściśle i nieprzesuwalnie złączona z okostną**, dzięki czemu tworzy pokrywę odporną na ucisk języka i kęsów. Wytwarza trzy twory:
 
 **Brodawka przysieczna** (*papilla incisiva*) to małe wzniesienie w linii pośrodkowej, ku tyłowi od siekaczy przyśrodkowych, położone na otworze przysiecznym podniebienia kostnego. Na niej albo obok niej uchodzą dwa delikatne, często niedrożne przewody przysieczne (*ductus incisivi*), które biegną przez kanał przysieczny ku górze, do jamy nosowej.
 
@@ -58,7 +58,7 @@ Górną powierzchnię podniebienia twardego – dno jamy nosowej – pokrywa bł
 | błona śluzowa | bladoróżowa, gruba, twarda; brodawka przysieczna, szew, fałdy poprzeczne |
 | gruczoły podniebienne | czysto śluzowe; między błoną śluzową a okostną; brak ich za siekaczami |
 | okostna | ściśle i nieprzesuwalnie zrośnięta z błoną śluzową |
-| kość | wyrostki podniebienne szczęk, blaszki poziome kości podniebiennych |
+| kość | wyrostki podniebienne szczęk, części poziome kości podniebiennych |
 
 ## Podniebienie miękkie (s. 123–125)
 ### Kształt i ustawienie
@@ -211,4 +211,4 @@ Tętnice podniebienia pochodzą z trzech źródeł:
 ### Żyły
 Żyły biegną z tętnicami i uchodzą do **splotu skrzydłowego** w dole podskroniowym, a ten przez żyły twarzowe do **żyły szyjnej wewnętrznej**.
 
->> Dno jamy ustnej: przepona jamy ustnej z dwóch mięśni żuchwowo-gnykowych, wzmocniona od dołu przednimi brzuścami mięśni dwubrzuścowych, od góry mięśniami bródkowo-gnykowymi i językiem; na niej fałdy podjęzykowe i brodawki podjęzykowe. Podniebienie twarde: wyrostki podniebienne szczęk i blaszki poziome kości podniebiennych, okostna zrośnięta z błoną śluzową, gruczoły śluzowe; brodawka przysieczna, szew, fałdy poprzeczne. Podniebienie miękkie: rozcięgno, mięśnie, gruczoły, błona śluzowa; języczek i dwa łuki. Cieśń gardła (gardzieli): od góry podniebienie miękkie, z boków łuki podniebienne, od dołu nasada języka. Migdałek podniebienny między łukami, z dołem nadmigdałkowym nad nim. Mięśnie: naprężacz i dźwigacz (z góry – podnoszą, otwierają trąbkę), językowo- i gardłowo-podniebienny (z dołu – opuszczają, zwężają cieśń), mięsień języczka. Tętnice: podniebienna zstępująca (większa i mniejsze), podniebienna wstępująca, gardłowa wstępująca; żyły do splotu skrzydłowego.
+>> Dno jamy ustnej: przepona jamy ustnej z dwóch mięśni żuchwowo-gnykowych, wzmocniona od dołu przednimi brzuścami mięśni dwubrzuścowych, od góry mięśniami bródkowo-gnykowymi i językiem; na niej fałdy podjęzykowe i brodawki podjęzykowe. Podniebienie twarde: wyrostki podniebienne szczęk i części poziome kości podniebiennych, okostna zrośnięta z błoną śluzową, gruczoły śluzowe; brodawka przysieczna, szew, fałdy poprzeczne. Podniebienie miękkie: rozcięgno, mięśnie, gruczoły, błona śluzowa; języczek i dwa łuki. Cieśń gardła (gardzieli): od góry podniebienie miękkie, z boków łuki podniebienne, od dołu nasada języka. Migdałek podniebienny między łukami, z dołem nadmigdałkowym nad nim. Mięśnie: naprężacz i dźwigacz (z góry – podnoszą, otwierają trąbkę), językowo- i gardłowo-podniebienny (z dołu – opuszczają, zwężają cieśń), mięsień języczka. Tętnice: podniebienna zstępująca (większa i mniejsze), podniebienna wstępująca, gardłowa wstępująca; żyły do splotu skrzydłowego.
