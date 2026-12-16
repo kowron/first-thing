@@ -1283,8 +1283,9 @@ read: 15–19 | Jama nosowa: ściana boczna, małżowiny i przewody nosowe
 3. **Przewód nosowy środkowy** (*meatus nasi medius*) – pod małżowiną środkową; najobszerniejszy
    - puszka sitowa (*bulla ethmoidalis*)
    - wyrostek haczykowaty (*processus uncinatus*) – do przodu i poniżej puszki
-   - rozwór półksiężycowaty (*hiatus semilunaris*) – między nimi; prowadzi do lejka sitowego (*infundibulum ethmoidale*)
-   - w lejku ujścia: zatoki szczękowej, komórek sitowych przednich i – w połowie przypadków – zatoki czołowej
+   - rozwór półksiężycowaty (*hiatus semilunaris*) – szczelina między nimi; za nią, głębiej i bocznie, leży lejek sitowy (*infundibulum ethmoidale*)
+   - do lejka uchodzą: zatoka szczękowa, komórki sitowe przednie i – w połowie przypadków – zatoka czołowa
+   - droga wydzieliny: zatoka → lejek sitowy → rozwór półksiężycowaty → przewód nosowy środkowy
 4. **Przewód nosowy dolny** (*meatus nasi inferior*) – między przyczepem małżowiny dolnej a dnem jamy nosowej
    - ujście przewodu nosowo-łzowego, ok. 2,5 cm za nozdrzami przednimi
 5. **Zachyłek klinowo-sitowy** (*recessus sphenoethmoidalis*) – pod sklepieniem, powyżej i do tyłu od małżowiny górnej (albo najwyższej), do przodu od trzonu kości klinowej
