@@ -1073,7 +1073,7 @@ dialog.dlg[open]>.paper{animation:pop .22s ease-out}
   <div class="dh2"><h2 id="lDlgT">Opcje nauki</h2><button class="icb" id="lDlgX" data-close aria-label="Zamknij"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
   <div class="db">
    <div class="fs" id="lAnsFs"><span class="lab" id="lAnsL">Odpowiadaj</span><div class="seg" role="group" aria-labelledby="lAnsL" id="lAns"><button data-v="en" id="lAnsEn">Po angielsku (termin)</button><button data-v="pl" id="lAnsPl">Definicją (po polsku)</button><button data-v="both" id="lAnsBoth">Oba kierunki</button></div><span class="hint">Domyślnie widzisz polskie znaczenie i odpowiadasz po angielsku – tak jak na kolokwium.</span><span class="hint" id="lAnsExHint" hidden>W zestawach ćwiczeń kierunek wynika z samego ćwiczenia (np. słowo → rzeczownik, l. pojedyncza → mnoga), więc to ustawienie ich nie dotyczy.</span></div>
-   <div class="fs"><span class="lab" id="lTypesL">Typy pytań</span><div class="seg" role="group" aria-labelledby="lTypesL" id="lTypes"><button data-t="mc" id="lTmc"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Wielokrotny wybór</button><button data-t="tf" id="lTtf"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Prawda / fałsz</button><button data-t="written" id="lTwr"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pisemne</button><button data-t="flash" id="lTfl"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Fiszki</button></div><span class="hint" id="lTypesHint">Wybierz co najmniej jeden typ.</span></div>
+   <div class="fs"><span class="lab" id="lTypesL">Typy pytań</span><div class="seg" role="group" aria-labelledby="lTypesL" id="lTypes"><button data-t="mc" id="lTmc"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Wielokrotny wybór</button><button data-t="written" id="lTwr"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pisemne</button></div><span class="hint" id="lTypesHint">Wybierz co najmniej jeden typ.</span></div>
    <div class="fs">
     <button class="sw" role="switch" aria-checked="false" id="lOStar"><span class="trk"></span>Tylko oznaczone gwiazdką</button>
     <button class="sw" role="switch" aria-checked="true" id="lOShuf"><span class="trk"></span>Tasuj terminy</button>
@@ -1861,7 +1861,8 @@ $('fcORead').onclick=()=>{FOPT.read=!FOPT.read;saveFOPT();setSw($('fcORead'),FOP
 $('fcReset').onclick=()=>{$('fcDlg').close();fcRestart()};
 
 /* ================= learn ================= */
-const LOPT=Object.assign({ans:'en',types:{mc:true,tf:true,written:true,flash:false},shuffle:true,retype:true,smart:true,sound:false},store.get('fm-lopt',{}));
+const LOPT=Object.assign({ans:'en',types:{mc:true,written:true},shuffle:true,retype:true,smart:true,sound:false},store.get('fm-lopt',{}));
+LOPT.types={mc:LOPT.types.mc!==false,written:LOPT.types.written!==false};/* only multiple choice + written */
 if(!Object.values(LOPT.types).some(Boolean))LOPT.types.mc=true;
 const saveLOPT=()=>store.set('fm-lopt',LOPT);
 const PRAISE=['Świetnie!','Brawo!','Tak trzymaj!','Doskonale!','Znakomicie!'];
@@ -1881,7 +1882,7 @@ function lNext(){
  const id=L.queue.shift();L.cur=lMakeQ(CARDS[id]);L.phase='q';
 }
 function lMakeQ(c){
- const T=LOPT.types,easy=['mc','tf','flash'].filter(t=>T[t]);
+ const T=LOPT.types,easy=['mc'].filter(t=>T[t]);
  const l=lv(c.id);let type;
  if(l===0)type=easy.length?pick(easy):'written';
  else type=T.written?'written':pick(easy);
