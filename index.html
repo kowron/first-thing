@@ -1015,8 +1015,7 @@ dialog.dlg[open]>.paper{animation:pop .22s ease-out}
    <div class="fs">
     <button class="sw" role="switch" aria-checked="false" id="lOStar"><span class="trk"></span>Tylko oznaczone gwiazdką</button>
     <button class="sw" role="switch" aria-checked="true" id="lOShuf"><span class="trk"></span>Tasuj terminy</button>
-    <button class="sw" role="switch" aria-checked="true" id="lORetype"><span class="trk"></span>Przepisz poprawną odpowiedź po błędzie</button>
-    <button class="sw" role="switch" aria-checked="true" id="lOSmart"><span class="trk"></span>Inteligentne ocenianie (literówki, ogonki, przedimki)</button>
+    <button class="sw" role="switch" aria-checked="false" id="lORetype"><span class="trk"></span>Przepisz poprawną odpowiedź po błędzie</button>
     <button class="sw" role="switch" aria-checked="false" id="lOSound"><span class="trk"></span>Efekty dźwiękowe</button>
    </div>
   </div>
@@ -1113,16 +1112,10 @@ function beep(ok){
   (ok?[660,990]:[240,190]).forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=ok?'sine':'triangle';o.frequency.value=f;const s=t+i*.1;g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(.14,s+.02);g.gain.exponentialRampToValueAtTime(.0001,s+.28);o.connect(g);g.connect(AC.destination);o.start(s);o.stop(s+.3)})}catch(e){}
 }
 
-/* ================= smart grading ================= */
+/* ================= grading ================= */
 const deacc=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l').replace(/Ł/g,'L');
 function norm(s){
  return String(s).toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"„”“«»()\[\]{}\/\\·=+*~_–—-]/g,' ').replace(/'/g,'').replace(/\s+/g,' ').trim().replace(/^(to|a|an|the)\s+/,'');
-}
-function lev(a,b){
- if(a===b)return 0;if(!a.length)return b.length;if(!b.length)return a.length;
- let prev=Array.from({length:b.length+1},(_,i)=>i);
- for(let i=1;i<=a.length;i++){const cur=[i];for(let j=1;j<=b.length;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=cur}
- return prev[b.length];
 }
 function candidates(correct){
  const out=new Set();
@@ -1139,24 +1132,13 @@ function candidates(correct){
  }
  return [...out];
 }
-function grade(input,correct,smart){
+/* strict: no typos, no missing Polish letters – only exact spelling (case, spacing and punctuation ignored) */
+function grade(input,correct){
  const raw=String(input||'').trim();
  if(!raw)return{ok:false,empty:true};
- if(!smart){
-  const a=raw.toLowerCase().replace(/\s+/g,' '),b=String(correct).trim().toLowerCase().replace(/\s+/g,' ');
-  return{ok:a===b,exact:a===b};
- }
  const u=norm(raw);if(!u)return{ok:false};
- const du=deacc(u);let best=null;
- for(const c of candidates(correct)){
-  if(u===c)return{ok:true,exact:true};
-  const dc=deacc(c);
-  if(du===dc){best={ok:true,why:'acc'};continue}
-  if(c.length<=2)continue;
-  const d=lev(du,dc),lim=dc.length<=6?1:2;
-  if(d<=lim&&(!best||best.why!=='acc'))best={ok:true,why:'typo'};
- }
- return best||{ok:false};
+ for(const c of candidates(correct))if(u===c)return{ok:true,exact:true};
+ return{ok:false};
 }
 
 /* every accepted answer for card c on side "as": its own plus those of cards with the same prompt (e.g. mostek -> breastbone / sternum) */
@@ -1165,10 +1147,10 @@ function answers(c,as){
  for(const d of ALL)if(d!==c&&d.set.enDef===c.set.enDef&&!out.includes(d[as])&&norm(d[ps])===k)out.push(d[as]);
  return out;
 }
-function gradeCard(input,c,as,smart){
+function gradeCard(input,c,as){
  let best={ok:false};
  for(const a of answers(c,as)){
-  const g=grade(input,a,smart);if(!g.ok){if(g.empty)return g;continue}
+  const g=grade(input,a);if(!g.ok){if(g.empty)return g;continue}
   if(a!==c[as]){if(!best.ok)best={ok:true,why:'alt',alt:a};continue}
   if(g.exact)return g;
   if(!best.ok||best.why==='alt')best=g;
@@ -1313,8 +1295,7 @@ EX.family.forEach(x=>{x.forms=x.forms.slice().sort((a,b)=>(POSORD[a.pos]??9)-(PO
 (EXD.wf||[]).forEach(x=>{if(x.kind==='suffix'){const vs=x.suffix.split('/').map(t=>t.trim());x.vars=vs}});
 /* ---------- grading for exercises ---------- */
 /* q.ans = answers from the materials, q.alt = also-correct variants (accepted with a note) */
-const spellVar=s=>s.replace(/ae/g,'e').replace(/oe/g,'e').replace(/iz(?=e|ed|es|ing|ation)/g,'is').replace(/yz(?=e)/g,'ys');
-function exGrade(input,q,forceSmart){
+function exGrade(input,q){
  const raw=String(input||'').trim();if(!raw)return{ok:false,empty:true};
  const u=norm(raw);if(!u)return{ok:false};
  /* "pre operative" = "pre-operative" = "preoperative", but "break down" (verb) is not "breakdown" (noun) */
@@ -1322,17 +1303,8 @@ function exGrade(input,q,forceSmart){
  const main=q.ans.filter(a=>norm(a)),alt=(q.alt||[]).filter(a=>norm(a));
  for(const a of main)if(same(norm(a),a.replace(/-/g,' ')))return{ok:true,exact:true};
  for(const a of alt)if(same(norm(a),a.replace(/-/g,' ')))return{ok:true,why:'alt'};
- if(!(forceSmart||LOPT.smart))return{ok:false};
- const du=deacc(u);let best=null;
- for(const c of main.map(norm)){
-  const dc=deacc(c);
-  if(du===dc){best={ok:true,why:'acc'};continue}
-  /* British/American spelling (oesophageal/esophageal, -ise/-ize) – but never for plural endings (-ae!) */
-  if(q.c.x.set!=='plural'&&spellVar(du)===spellVar(dc)){best=best||{ok:true,why:'var'};continue}
-  /* endings matter: only long words may have one slip, and never in the last 4 letters */
-  if(dc.length>12&&lev(du,dc)<=1&&du.slice(-4)===dc.slice(-4))best=best||{ok:true,why:'typo'};
- }
- return best||{ok:false};
+ /* strict: no typos, no other spellings than the materials give */
+ return{ok:false};
 }
 
 /* ---------- question builders ----------
@@ -1813,7 +1785,9 @@ $('fcORead').onclick=()=>{FOPT.read=!FOPT.read;saveFOPT();setSw($('fcORead'),FOP
 $('fcReset').onclick=()=>{softClose($('fcDlg'));fcRestart()};
 
 /* ================= learn ================= */
-const LOPT=Object.assign({ans:'en',types:{mc:true,written:true},shuffle:true,retype:true,smart:true,sound:false},store.get('fm-lopt',{}));
+const LOPT=Object.assign({ans:'en',types:{mc:true,written:true},shuffle:true,retype:false,sound:false},store.get('fm-lopt',{}));
+/* retyping after a mistake is opt-in now; typo-tolerant grading is gone */
+if(LOPT.v!==2){LOPT.retype=false;LOPT.v=2}delete LOPT.smart;
 LOPT.types={mc:LOPT.types.mc!==false,written:LOPT.types.written!==false};/* only multiple choice + written */
 if(!Object.values(LOPT.types).some(Boolean))LOPT.types.mc=true;
 const saveLOPT=()=>store.set('fm-lopt',LOPT);
@@ -1906,7 +1880,7 @@ function exLQHTML(q){
 }
 function exLFb(q){
  if(q.ok){
-  const extra=q.why==='alt'?`<p>Też poprawne. Na kolokwium pisz: <b>${esc(q.show)}</b></p>`:q.why==='var'?`<p>Zaliczone – inny wariant pisowni. W materiałach: <b>${esc(q.show)}</b></p>`:q.why==='acc'||q.why==='typo'?`<p>Zaliczone mimo literówki. Poprawnie: <b>${esc(q.show)}</b></p>`:q.over?'<p>Zaliczono po nadpisaniu odpowiedzi.</p>':'';
+  const extra=q.why==='alt'?`<p>Też poprawne. Na kolokwium pisz: <b>${esc(q.show)}</b></p>`:q.over?'<p>Zaliczono po nadpisaniu odpowiedzi.</p>':'';
   return `<div class="fb good" role="status"><div class="fbt">${ic('check')}${esc(q.praise)}</div>${extra}<div class="xnote">${q.note||''}</div>${extra||q.over?`<div class="btns" style="justify-content:flex-end"><button class="btn pine" id="lCont">Dalej</button></div>`:''}</div>`;
  }
  const mine=q.type==='written'?(q.input?esc(q.input):'<i>(brak odpowiedzi)</i>'):(q.pick!=null?esc(q.opts[q.pick].t):'<i>(nie wiem)</i>');
@@ -1943,7 +1917,7 @@ function lQHTML(q){
 function lFb(q){
  const c=q.c;
  if(q.ok){
-  const extra=q.why==='alt'?`<p>Zaliczone – to też poprawne tłumaczenie. Na tej karcie: <b>${esc(c[q.as])}</b></p>`:q.why==='acc'?`<p>Zaliczone. Pisownia z polskimi znakami: <b>${esc(c[q.as])}</b></p>`:q.why==='typo'?`<p>Zaliczone mimo literówki. Poprawnie: <b>${esc(c[q.as])}</b></p>`:q.over?'<p>Zaliczono po nadpisaniu odpowiedzi.</p>':'';
+  const extra=q.why==='alt'?`<p>Zaliczone – to też poprawne tłumaczenie. Na tej karcie: <b>${esc(c[q.as])}</b></p>`:q.over?'<p>Zaliczono po nadpisaniu odpowiedzi.</p>':'';
   return `<div class="fb good" role="status"><div class="fbt">${ic('check')}${esc(q.praise)}</div>${extra}${c.note&&q.type!=='flash'?`<p class="pmute">${esc(c.note)}</p>`:''}${extra||q.over?`<div class="btns" style="justify-content:flex-end"><button class="btn pine" id="lCont">Dalej</button></div>`:''}</div>`;
  }
  const mine=q.type==='written'?(q.input?esc(q.input):'<i>(brak odpowiedzi)</i>'):q.type==='mc'?(q.pickId?esc(CARDS[q.pickId][q.as]):'<i>(nie wiem)</i>'):q.type==='tf'?(q.pickTf?'Prawda':'Fałsz'):'Nie wiedziałem';
@@ -1960,7 +1934,7 @@ function lAnswer(ok,extra){
  const id=q.c.id;
  if(!(id in L.res))L.res[id]=ok;
  if(ok)LV[id]=Math.min(q.ex&&q.type!=='written'?Math.max(1,q.prev):2,q.prev+1);
- else{LV[id]=Math.max(0,q.prev-1);L.queue.splice(Math.min(L.queue.length,2+rnd(2)),0,id);q.requeued=true}
+ else{LV[id]=q.type==='written'?q.prev:Math.max(0,q.prev-1);L.queue.splice(Math.min(L.queue.length,2+rnd(2)),0,id);q.requeued=true}
  saveLV();beep(ok);lRender();
  if(ok&&!q.why&&!q.over)lTimer=setTimeout(()=>{if(L.cur===q&&view==='learn')lContinue()},reduced()?1400:850);
 }
@@ -1980,7 +1954,7 @@ function lSubmitWritten(){
  const q=L.cur;if(!q||q.done||q.type!=='written')return;
  const v=$('lInput').value;q.input=v.trim();
  if(!q.input){lAnswer(false,{input:''});return}
- const g=q.ex?exGrade(v,q):gradeCard(v,q.c,q.as,LOPT.smart);
+ const g=q.ex?exGrade(v,q):gradeCard(v,q.c,q.as);
  lAnswer(g.ok,{input:q.input,why:g.ok&&!g.exact?g.why:undefined});
 }
 function lSumHTML(){
@@ -2024,14 +1998,14 @@ $('lStage').addEventListener('keydown',e=>{
  if(e.target.id==='lRetype'&&e.key==='Enter'){e.preventDefault();e.stopPropagation();if(!$('lCont').disabled)lContinue()}
 });
 $('lStage').addEventListener('input',e=>{
- if(e.target.id==='lRetype'){const q=L.cur;const ok=q.ex?exGrade(e.target.value,q,true).ok:gradeCard(e.target.value,q.c,q.as,true).ok;q.retyped=ok;$('lCont').disabled=!ok;e.target.style.borderColor=ok?'#1f7a4d':''}
+ if(e.target.id==='lRetype'){const q=L.cur;const ok=q.ex?exGrade(e.target.value,q).ok:gradeCard(e.target.value,q.c,q.as).ok;q.retyped=ok;$('lCont').disabled=!ok;e.target.style.borderColor=ok?'#1f7a4d':''}
 });
 /* settings dialog */
 function lSyncDlg(){
  $('lAns').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===LOPT.ans));
  $('lTypes').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',!!LOPT.types[b.dataset.t]));
  const lp=pool(),allEx=lp.length&&lp.every(isEx),anyEx=lp.some(isEx);$('lAns').hidden=allEx;$('lAnsExHint').hidden=!anyEx;
- setSw($('lOStar'),scope.starred);$('lOStar').disabled=!!custom;setSw($('lOShuf'),LOPT.shuffle);setSw($('lORetype'),LOPT.retype);setSw($('lOSmart'),LOPT.smart);setSw($('lOSound'),LOPT.sound);
+ setSw($('lOStar'),scope.starred);$('lOStar').disabled=!!custom;setSw($('lOShuf'),LOPT.shuffle);setSw($('lORetype'),LOPT.retype);setSw($('lOSound'),LOPT.sound);
 }
 let lDirty=false;
 $('lOptsBtn').onclick=()=>{lSyncDlg();lDirty=false;$('lDlg').showModal()};
@@ -2042,7 +2016,6 @@ $('lTypes').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if
 $('lOStar').onclick=()=>{scope.starred=!scope.starred;saveScope();lDirty=true;lSyncDlg()};
 $('lOShuf').onclick=()=>{LOPT.shuffle=!LOPT.shuffle;saveLOPT();lDirty=true;lSyncDlg()};
 $('lORetype').onclick=()=>{LOPT.retype=!LOPT.retype;saveLOPT();lSyncDlg()};
-$('lOSmart').onclick=()=>{LOPT.smart=!LOPT.smart;saveLOPT();lSyncDlg()};
 $('lOSound').onclick=()=>{LOPT.sound=!LOPT.sound;saveLOPT();lSyncDlg();if(LOPT.sound)beep(true)};
 $('lReset').onclick=()=>{softClose($('lDlg'));if(!L)lInit();lResetLevels()};
 $('lDlg').addEventListener('close',()=>{if(lDirty&&view==='learn'){lDirty=false;L=null;lEnter()}});
