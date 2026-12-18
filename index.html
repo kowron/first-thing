@@ -92,6 +92,24 @@ button:disabled{cursor:not-allowed;opacity:.5}
 .chip[aria-pressed=true]{background:linear-gradient(#cf2a35,#9c1923);color:#fff4d8;border-color:transparent;box-shadow:inset 0 0 0 1px rgba(255,220,150,.55),0 6px 16px -6px rgba(200,35,46,.7)}
 .chip[aria-pressed=true]::before{background:repeating-linear-gradient(45deg,#fff3c8 0 2.5px,#f2c14e 2.5px 5px);box-shadow:0 0 0 1.5px #fff3c8}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
+/* ---------- soft interaction layer ---------- */
+html{scroll-behavior:smooth}
+:where(button,a,input,select,textarea,summary,label,[role=button],.chip,.gt,.trow,.paper,.icb,.sw .trk){transition:background-color .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease,opacity .25s ease,transform .2s cubic-bezier(.2,.8,.2,1)}
+:where(button,a,[role=button]):not(.card):not(.opt):active:not(:disabled){transform:scale(.97)}
+.btn:active:not(:disabled){transform:scale(.97) translateY(1px)}
+:where(.btn,.chip,.seg button,.icb,.lnk):focus-visible{transition:outline-offset .2s}
+.gt{transition:transform .25s cubic-bezier(.2,.8,.2,1),filter .25s}
+@media (hover:hover){.gt:hover{transform:translateY(-3px)}.btn:hover:not(:disabled){transform:translateY(-1px)}.chip:hover{transform:translateY(-1px)}}
+.sw .trk::after{transition:transform .3s cubic-bezier(.3,1.4,.5,1)!important}
+[aria-pressed=true]>.ic,.star[aria-pressed=true] .ic{animation:softpop .4s cubic-bezier(.2,.9,.3,1.3)}
+@keyframes softpop{0%{transform:scale(.7)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.trow{animation:rowin .35s ease both}
+@keyframes rowin{from{opacity:0}to{opacity:1}}
+.paper.sumw,.emptyp{animation:fbin .4s cubic-bezier(.2,.8,.2,1) both}
+dialog.dlg[open]::backdrop{animation:bdin .25s ease}
+@keyframes bdin{from{opacity:0}to{opacity:1}}
+button:disabled{transition:opacity .25s}
+.card{transition:none}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;min-width:48px;padding:10px 20px;border-radius:14px;border:0;font-weight:800;color:#fff;text-decoration:none;transition:transform .15s ease,background-color .2s,color .2s,border-color .2s,box-shadow .2s,opacity .2s;line-height:1.2;text-align:center}
@@ -1192,6 +1210,9 @@ function morph(a,b){
  for(let i=an.length-1;i>=bn.length;i--)if(an[i].parentNode===a)a.removeChild(an[i]);
 }
 function morphHTML(el,html){const t=document.createElement('template');t.innerHTML=html;morph(el,t.content)}
+Object.defineProperty(Element.prototype,'soft',{set(v){morphHTML(this,v)},configurable:true});
+/* dialogs: fade in, fade out instead of vanishing */
+function softClose(dl){if(!dl.open||dl.dataset.closing)return;if(reduced()||!dl.animate){dl.close();return}dl.dataset.closing='1';const p=dl.firstElementChild;const a=dl.animate([{opacity:1},{opacity:0}],{duration:180,easing:'ease-in'});if(p&&p.animate)p.animate([{transform:'none'},{transform:'translateY(10px) scale(.98)'}],{duration:180,easing:'ease-in'});a.onfinish=()=>{dl.close();delete dl.dataset.closing}}
 function mbar(ct){const n=ct.n||1;return `<b class="m2" style="width:${ct.n2/n*100}%"></b><b class="m1" style="width:${ct.n1/n*100}%"></b>`}
 function donut(parts,center,sub,dark){
  const R=52,C=2*Math.PI*R;let off=0;const tot=parts.reduce((a,p)=>a+p.v,0)||1;
@@ -1203,15 +1224,16 @@ function emptyBox(msg){
  return `<div class="paper emptyp"><span class="ptag red">Brak kart</span><h2>Nic tu jeszcze nie ma</h2><p>${msg}</p><div class="btns">${scope.starred&&!custom?`<button class="btn ok" data-act="unstar">Pokaż wszystkie terminy</button>`:''}<a class="btn line" href="#zestawy">Wybierz zestawy</a></div></div>`;
 }
 function bannerHTML(){return custom?`<span>Ćwiczysz: ${esc(custom.label)} (${plTerm(custom.ids.length)})</span><button class="btn ghost sm" data-act="uncustom">Wróć do wybranych zestawów</button>`:''}
-function syncBanner(id){const b=$(id);b.hidden=!custom;b.innerHTML=bannerHTML()}
+function syncBanner(id){const b=$(id);b.hidden=!custom;b.soft=bannerHTML()}
 document.addEventListener('click',e=>{
  const a=e.target.closest('[data-act]');if(!a)return;
  if(a.dataset.act==='unstar'){scope.starred=false;saveScope();rerender()}
  else if(a.dataset.act==='uncustom'){custom=null;rerender()}
 });
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(!g)return;go(g.dataset.go)});
-document.querySelectorAll('dialog [data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
-document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+document.querySelectorAll('dialog [data-close]').forEach(b=>b.addEventListener('click',()=>softClose(b.closest('dialog'))));
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('cancel',e=>{e.preventDefault();softClose(d)}));
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)softClose(d)}));
 function setSw(el,v){el.setAttribute('aria-checked',v?'true':'false')}
 const swOn=el=>el.getAttribute('aria-checked')==='true';
 
@@ -1504,17 +1526,17 @@ function renderHome(){
  custom=null;
  const allSel=scope.sets.length===SETS.length;
  const ss=new Set(scope.sets);
- $('tags').innerHTML=tagHTML('all','Wszystkie zestawy','Cała talia: działy 1–4 i wszystkie listy dodatkowe',ALL,allSel,'#f2c14e',true)+
+ $('tags').soft=tagHTML('all','Wszystkie zestawy','Cała talia: działy 1–4 i wszystkie listy dodatkowe',ALL,allSel,'#f2c14e',true)+
   SETS.map(s=>tagHTML(s.id,s.name,s.ex?EXINFO[s.id].short:s.sub,s.cards,ss.has(s.id),s.orn,false,s.ex)).join('');
  const ct=counts(ALL);
  $('postTitle').textContent=`${ct.n2} z ${ct.n} opanowanych`;
- $('postBar').innerHTML=mbar(ct);
- $('postNums').innerHTML=`<div class="g"><b>${ct.n2}</b><span>Opanowane</span></div><div class="y"><b>${ct.n1}</b><span>W trakcie nauki</span></div><div><b>${ct.n0}</b><span>Nierozpoczęte</span></div>`;
+ $('postBar').soft=mbar(ct);
+ $('postNums').soft=`<div class="g"><b>${ct.n2}</b><span>Opanowane</span></div><div class="y"><b>${ct.n1}</b><span>W trakcie nauki</span></div><div><b>${ct.n0}</b><span>Nierozpoczęte</span></div>`;
  $('learnAllSub').textContent=`${plTerm(ALL.length)} z ${SETS.length} zestawów · rundy po 7 terminów`;
  const p=pool();
- $('pickSub').innerHTML=scope.sets.length?scopeLine():'Zaznacz co najmniej jeden zestaw po prawej.';
+ $('pickSub').soft=scope.sets.length?scopeLine():'Zaznacz co najmniej jeden zestaw po prawej.';
  const units=[...new Set(ALL.filter(c=>ss.has(c.set.id)).map(c=>c.unit))].sort();
- $('pickUnits').innerHTML=[0,...units].map(u=>`<button class="chip" data-unit="${u}" id="pu-${u}" aria-pressed="${scope.unit===u}" ${u?`title="${esc(UNITS[u])}"`:''}>${u?'Dział '+u:'Wszystkie działy'}</button>`).join('');
+ $('pickUnits').soft=[0,...units].map(u=>`<button class="chip" data-unit="${u}" id="pu-${u}" aria-pressed="${scope.unit===u}" ${u?`title="${esc(UNITS[u])}"`:''}>${u?'Dział '+u:'Wszystkie działy'}</button>`).join('');
  const nStar=Object.keys(STAR).filter(id=>STAR[id]&&CARDS[id]).length;
  setSw($('pickStar'),scope.starred);$('pickStarL').textContent=`Tylko oznaczone gwiazdką (${nStar})`;
  $('pickModes').querySelectorAll('button').forEach(b=>b.disabled=!p.length);$('pmList').disabled=!scope.sets.length;
@@ -1543,13 +1565,13 @@ function renderSet(){
  syncBanner('sBanner');
  $('sTitle').textContent=scopeTitle();
  const lead=single?single.sub:custom?'Wybrane terminy do powtórki':(scope.sets.length===SETS.length?'Cała talia: działy 1–4 i listy dodatkowe':scope.sets.map(id=>SETBY[id].name).join(' · '));
- $('sLead').innerHTML=esc(lead)+' · <b>'+plTerm(p.length)+'</b>'+(scope.starred&&!custom?' z gwiazdką':'');
- if(custom){$('sUnits').innerHTML=''}else{
+ $('sLead').soft=esc(lead)+' · <b>'+plTerm(p.length)+'</b>'+(scope.starred&&!custom?' z gwiazdką':'');
+ if(custom){$('sUnits').soft=''}else{
   const ss=new Set(scope.sets);const units=[...new Set(ALL.filter(c=>ss.has(c.set.id)).map(c=>c.unit))].sort();
-  $('sUnits').innerHTML=units.length>1||scope.unit?[0,...units].map(u=>`<button class="chip" data-unit="${u}" id="su-${u}" aria-pressed="${scope.unit===u}" ${u?`title="${esc(UNITS[u])}"`:''}>${u?'Dział '+u:'Wszystkie działy'}</button>`).join(''):'';
+  $('sUnits').soft=units.length>1||scope.unit?[0,...units].map(u=>`<button class="chip" data-unit="${u}" id="su-${u}" aria-pressed="${scope.unit===u}" ${u?`title="${esc(UNITS[u])}"`:''}>${u?'Dział '+u:'Wszystkie działy'}</button>`).join(''):'';
  }
  const ct=counts(p);let fk=0,fl=0;p.forEach(c=>{if(FCS[c.id]==='k')fk++;else if(FCS[c.id]==='l')fl++});
- $('sProg').innerHTML=`<header class="prow" style="justify-content:space-between"><span class="ptag">Postęp nauki</span><svg class="stampu" style="width:96px;height:52px;margin:-8px -6px -6px 0" aria-hidden="true"><use href="#stamp"/></svg></header>
+ $('sProg').soft=`<header class="prow" style="justify-content:space-between"><span class="ptag">Postęp nauki</span><svg class="stampu" style="width:96px;height:52px;margin:-8px -6px -6px 0" aria-hidden="true"><use href="#stamp"/></svg></header>
  <div class="nums"><div><b>${ct.n0}</b><span>Nierozpoczęte</span></div><div class="y"><b>${ct.n1}</b><span>W trakcie nauki</span></div><div class="g"><b>${ct.n2}</b><span>Opanowane</span></div></div>
  <div class="mbar" aria-hidden="true">${mbar(ct)}</div>
  <p class="fcs">Fiszki: umiem ${fk} · jeszcze się uczę ${fl} · nieprzejrzane ${p.length-fk-fl}</p>
@@ -1557,7 +1579,7 @@ function renderSet(){
  const exSet=single&&single.ex?single:null,exOnly=p.length>0&&p.every(isEx);
  const exIds=custom?[]:scope.sets.filter(id=>SETBY[id]&&SETBY[id].ex);
  const ne=$('sExNote');ne.hidden=!exOnly;
- if(exOnly)ne.innerHTML=exSet?`<b>Co ćwiczysz:</b> ${esc(EXINFO[exSet.id].long)}`:`<b>Co ćwiczysz:</b> ${exIds.length?exIds.map(id=>esc(EXINFO[id].short.toLowerCase())).join(' · '):'ćwiczenia z wybranych zestawów'}. W „Ucz się” najpierw wybierasz odpowiedź, a potem piszesz ją samodzielnie, jak na kolokwium.`;
+ if(exOnly)ne.soft=exSet?`<b>Co ćwiczysz:</b> ${esc(EXINFO[exSet.id].long)}`:`<b>Co ćwiczysz:</b> ${exIds.length?exIds.map(id=>esc(EXINFO[id].short.toLowerCase())).join(' · '):'ćwiczenia z wybranych zestawów'}. W „Ucz się” najpierw wybierasz odpowiedź, a potem piszesz ją samodzielnie, jak na kolokwium.`;
  document.querySelectorAll('#v-set .bm').forEach(b=>b.disabled=!p.length);
  TL.limit=200;renderTerms();
 }
@@ -1579,7 +1601,7 @@ function renderTerms(){
  else if(TL.sort==='lvl')p=p.slice().sort((a,b)=>lv(a.id)-lv(b.id));
  $('tlTitle').textContent='Terminy';
  $('tlSub').textContent=`${plTerm(p.length)}${q||TL.star?' po filtrowaniu':''} · gwiazdka dodaje termin do powtórek`;
- $('tlList').innerHTML=p.length?p.slice(0,TL.limit).map(termRow).join(''):`<p class="empty">${q?`Nic nie znaleziono dla „${esc(TL.q)}”.`:'Brak terminów do pokazania.'}</p>`;
+ $('tlList').soft=p.length?p.slice(0,TL.limit).map(termRow).join(''):`<p class="empty">${q?`Nic nie znaleziono dla „${esc(TL.q)}”.`:'Brak terminów do pokazania.'}</p>`;
  $('tlMore').hidden=p.length<=TL.limit;$('tlMoreBtn').textContent=`Pokaż więcej (${p.length-TL.limit})`;
  $('tlStar').setAttribute('aria-pressed',TL.star);$('tlSort').value=TL.sort;
 }
@@ -1605,7 +1627,7 @@ function fcInit(ids){
 function fcEnter(){
  syncBanner('fcBanner');
  if(!F||F.key!==scopeKey())fcInit();
- $('fcScope').innerHTML=scopeLine();
+ $('fcScope').soft=scopeLine();
  fcRender(true);
 }
 ENTER.fc=fcEnter;
@@ -1647,7 +1669,7 @@ function fcRender(instant){
  $('fcNL').textContent=F.learn.length;$('fcNK').textContent=F.know.length;
  $('fcUndo').disabled=!F.hist.length;
  garland($('fcGarland'),F.order.length,FOPT.track?F.know.length+F.learn.length:F.idx+1);
- $('fcKeys').innerHTML=FOPT.track?'Klawiatura: <kbd>spacja</kbd> – odwróć · <kbd>←</kbd> – jeszcze się uczę · <kbd>→</kbd> – umiem · <kbd>S</kbd> – gwiazdka · <kbd>Ctrl</kbd>+<kbd>Z</kbd> – cofnij'
+ $('fcKeys').soft=FOPT.track?'Klawiatura: <kbd>spacja</kbd> – odwróć · <kbd>←</kbd> – jeszcze się uczę · <kbd>→</kbd> – umiem · <kbd>S</kbd> – gwiazdka · <kbd>Ctrl</kbd>+<kbd>Z</kbd> – cofnij'
   :'Klawiatura: <kbd>spacja</kbd> – odwróć · <kbd>←</kbd> <kbd>→</kbd> – poprzednia/następna · <kbd>S</kbd> – gwiazdka';
 }
 function fcFlip(byUser){
@@ -1786,9 +1808,9 @@ $('fcOptsBtn').onclick=()=>{
  $('fcDlg').showModal();
 };
 $('fcFront2').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;FOPT.front=b.dataset.v;saveFOPT();$('fcFront2').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));fcRender(true)});
-$('fcOStar').onclick=()=>{scope.starred=!scope.starred;saveScope();setSw($('fcOStar'),scope.starred);fcInit();$('fcScope').innerHTML=scopeLine();fcRender(true)};
+$('fcOStar').onclick=()=>{scope.starred=!scope.starred;saveScope();setSw($('fcOStar'),scope.starred);fcInit();$('fcScope').soft=scopeLine();fcRender(true)};
 $('fcORead').onclick=()=>{FOPT.read=!FOPT.read;saveFOPT();setSw($('fcORead'),FOPT.read)};
-$('fcReset').onclick=()=>{$('fcDlg').close();fcRestart()};
+$('fcReset').onclick=()=>{softClose($('fcDlg'));fcRestart()};
 
 /* ================= learn ================= */
 const LOPT=Object.assign({ans:'en',types:{mc:true,written:true},shuffle:true,retype:true,smart:true,sound:false},store.get('fm-lopt',{}));
@@ -1828,7 +1850,7 @@ function lMakeQ(c){
 function lEnter(){
  syncBanner('lBanner');
  if(!L||L.key!==scopeKey())lInit();
- $('lScope').innerHTML=scopeLine();
+ $('lScope').soft=scopeLine();
  lRender();
 }
 ENTER.learn=lEnter;
@@ -2022,7 +2044,7 @@ $('lOShuf').onclick=()=>{LOPT.shuffle=!LOPT.shuffle;saveLOPT();lDirty=true;lSync
 $('lORetype').onclick=()=>{LOPT.retype=!LOPT.retype;saveLOPT();lSyncDlg()};
 $('lOSmart').onclick=()=>{LOPT.smart=!LOPT.smart;saveLOPT();lSyncDlg()};
 $('lOSound').onclick=()=>{LOPT.sound=!LOPT.sound;saveLOPT();lSyncDlg();if(LOPT.sound)beep(true)};
-$('lReset').onclick=()=>{$('lDlg').close();if(!L)lInit();lResetLevels()};
+$('lReset').onclick=()=>{softClose($('lDlg'));if(!L)lInit();lResetLevels()};
 $('lDlg').addEventListener('close',()=>{if(lDirty&&view==='learn'){lDirty=false;L=null;lEnter()}});
 /* ================= keyboard ================= */
 document.addEventListener('keydown',e=>{
