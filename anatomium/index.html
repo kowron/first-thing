@@ -77,7 +77,7 @@ h1{margin:0;font:600 clamp(56px,11vw,84px)/.92 var(--disp);font-variation-settin
 .lat{font:italic 450 17px/1.2 var(--disp);opacity:.9}
 .go{flex:none;display:grid;place-items:center;width:40px;height:40px;margin-left:auto;border-radius:50%;background:var(--l);color:var(--dk)}
 .go svg{width:20px;height:20px}
-.n{grid-area:n;margin:4px 0 8px;font:600 clamp(32px,8.6vw,40px)/1 var(--disp);font-variation-settings:'SOFT' 100,'opsz' 144;letter-spacing:-.015em;overflow-wrap:anywhere}
+.n{grid-area:n;margin:4px 0 8px;font:600 clamp(32px,8.6vw,40px)/1 var(--disp);font-variation-settings:'SOFT' 100,'opsz' 144;letter-spacing:-.015em;overflow-wrap:normal;word-break:keep-all;hyphens:none}
 .d{grid-area:d;font-size:16px;line-height:1.45;align-self:start}
 .k{grid-area:k;margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.28);font-size:14px;line-height:1.5;opacity:.92}
 .k span:not(:last-child)::after{content:" · ";opacity:.7}
@@ -91,7 +91,7 @@ h1{margin:0;font:600 clamp(56px,11vw,84px)/.92 var(--disp);font-variation-settin
   .card{--gx:50%;--gy:24%;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto 1fr auto;grid-template-areas:"art" "top" "n" "d" "k";padding-top:0}
   .art{min-height:0;aspect-ratio:1/1.08;margin:0 calc(-1*var(--p)) 4px}
   .art svg,.art[data-art] svg{left:0;top:0;width:100%}
-  .n{font-size:clamp(30px,2.7vw,38px)}
+  .n{font-size:clamp(26px,2.5vw,38px)}
 }
 
 /* śnieżny pejzaż na dole */

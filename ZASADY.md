@@ -1,0 +1,71 @@
+# Ciałko – zasady pracy i uwagi anatomiczne
+
+Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) są w historii gita: commit `34de75b`.
+
+## Strony (artefakty użytkownika)
+- Ciałko (strona wspólna): https://claude.ai/artifact/UuHh1myMZ3dN9u5NG8xr1z
+- Brzuszek: https://claude.ai/artifact/AK7cTFxL6G3ewKa94sLTJP
+- Serduszkarum: https://claude.ai/artifact/2KNo9qSEC8jpVu71tZj3zr
+- Czaszka: https://claude.ai/artifact/W5xh5Vxd9EMYANLN4iKy4K
+- Tułów („Szkielet osiowy w 4 dni”): https://claude.ai/artifact/YaRhtFjX2TeEoygBGwY7HX – niczego nie zmieniać.
+
+## Zasady treści
+- Odpowiedzi w czacie krótkie, po polsku. Użytkownik: student 1. roku medycyny, telefon/tablet.
+- **Tylko Bochenek**, wprost z tekstu książki. Nic z zewnątrz, nic z głowy. Błędów Bochenka nie poprawiać, chyba że prowadzący wskazał błąd.
+- Polskich nazw nie wymyślać. Łacina tak, jak podaje Bochenek (pisownia współczesna). Angielski tylko z FIPAT (pisownia brytyjska); własne tłumaczenie oznaczyć `~`.
+- Gdy Bochenek nie odpowiada na pytanie: linia `note:`, bez dopisywania.
+- **Zmienności pomijać zawsze.** Bez unerwienia, układu chłonnego, histologii i cytologii, rozwoju (rozwój tylko, gdy pyta o niego baza). Topografia tylko, gdy pytanie o nią pyta. Śródpiersie pominąć.
+- Mięśnie krtani: bez przyczepów, za to dokładna czynność.
+- Pytania (Bazum, Wiaderko) = fiszka pokrywająca cały zakres pytania. Pytań analogicznych nie dopisywać – zostają tylko te, które są.
+- Notatki Brzuszka = podręcznik prozą, szczegółowość jak Bochenek, własnymi słowami. Każde pytanie z bazy musi mieć pokrycie w tekście.
+- Treść (notatki, odpowiedzi) pisze model główny sam; pomocnikom wolno zlecić tylko słownik angielski i ryciny.
+- Odpowiedzi z bazy przygotowanej przez inne narzędzie (`baza.txt`, PDF-y bazy) – nie czytać.
+- Ryciny: wyłącznie własne rysunki; nic z Bochenka, Nettera ani bajersa. Źródłem ryciny jest tekst notatki.
+- Repozytorium jest publiczne: nie zapisywać skanów, tekstu OCR, bajersa, zdjęć preparatów ani danych osobowych. Gałąź `ccr-79d058ec-io05az`, bez PR.
+
+## Źródła i stare nazwy
+- t. III (trawienny) – wydanie 1955; t. IV – 1958; naczynia wg t. V. W skanie t. III brak s. 232–233 (błona mięśniowa żołądka).
+- Skany to stare wydania. Gdy użytkownik cytuje nowe wydanie, przyjąć jego nazwę i starą dać w nawiasie (np. fałd kieszonki krtaniowej = fałd przedsionkowy).
+- Naczynia: pisać nazwę z t. V, a w nawiasie „w t. III: …”:
+  - t. szczękowa zewnętrzna = t. twarzowa; t. szczękowa wewnętrzna = t. szczękowa
+  - ż. wieńcowa żołądka = ż. żołądkowa lewa; ż. odźwiernikowa = ż. żołądkowa prawa (przypis t. V s. 539)
+  - t./ż. podbrzuszna = biodrowa wewnętrzna (tylko naczynia, nie węzły)
+  - t. trzewna – nazwa stara (z t. III)
+- W t. III ok. 70 nazw łacińskich sprzed nowego mianownictwa (np. *glandula submaxillaris*, *arcus glossopalatinus*, *substantia adamantina*).
+- OCR t. IV ma ucięte końce wierszy – liczby niepewne pomijać.
+- Ogólne hasła słownika angielskiego dopasowane do kontekstu (basis/apex = prostata, cortex/medulla = jajnik, margo lateralis/medialis = nerka, pars abdominalis = moczowód) – w nowym kontekście sprawdzić.
+
+## Mapa stron (pliki OCR → strony książki)
+- t. III `ocr_traw/N.txt`: ściana 11; jama ustna 15–23; zęby 24–46; ślinianki 47–55; język 55–66; podniebienie 67–73; gardło 74–85; przełyk 85–90; otrzewna 90–118 (s. 166–222; rozwój 101–110); żołądek 118–128 (s. 222–244); jelito cienkie 128–141; jelito grube 142–157; wątroba 157–172 (s. 298–322); drogi żółciowe s. 322–334; trzustka s. 334–347.
+- t. IV `ocr_odd/N.txt`, strona = 2N−20 (N 92–130), 2N−22 (132–167), 2N−24 (169–193), 2N−28 (197–227); 196 = s. 364–365. Rozdziały wg plików: nerka 96–112; miedniczka 113–114; moczowód 115–118; pęcherz 118–125; jądro 128–137; najądrze 137–139; nasieniowód 139–142; pęcherzyk nasienny 142–143; zstępowanie jąder 144–147; moszna i osłonki 147–150; prącie 150–157; cewka męska 158–161; gruczoł krokowy 161–164; jajnik 169–177; jajowód 177–181; macica 181–197; pochwa 198–202; cewka żeńska 203–205; srom 206–211; dno miednicy 211–226.
+- t. V: `python3 -I zrodla_prywatne/krw/work_odd_note/boch.py A B [słowo]` (strony A–B).
+- Tekst OCR, mapy stron i lista pytań są tylko w paczce zip (`zrodla_prywatne/`), nie w repozytorium. Skany PDF, bajers i zdjęcia preparatów ma użytkownik (Dropbox).
+
+## Uwagi anatomiczne użytkownika
+- **Chrząstka nagłośniowa** (pytanie usunięte z Serduszkarum; gdyby wróciło): najpierw podział na część nadgnykową i podgnykową. Fałdy (nalewkowo-, gardłowo-, językowo-nagłośniowe) i dołki to fałdy błony śluzowej, nie części chrząstki – opisać osobno. Fałdy gardła i języka nie należą do zaliczenia z oddechowego; zostaje fałd nalewkowo-nagłośniowy jako brzeg wejścia do krtani.
+- **Lejek sitowy i rozwór półksiężycowaty**: opis ma być jednoznaczny (kto do czego uchodzi), bez sprzecznych zdań.
+- **Dno jamy ustnej**: przepona jamy ustnej = mm. żuchwowo-gnykowe; od dołu wzmacniają ją przednie brzuśce mm. dwubrzuścowych, od góry mm. bródkowo-gnykowe i język.
+- **Tętnice krezkowe**: górna – jelito ślepe, okrężnica wstępująca, prawe 2/3 poprzecznej; dolna – lewa 1/3 poprzecznej, reszta okrężnicy i większość odbytnicy.
+- **Zęby**: w notatce tylko budowa ogólna i wzór uzębienia (kształt zębów, osadzenie i wyrzynanie – nieopisane).
+- Cewka moczowa męska i żeńska są w rozdziale „drogi moczowe”.
+- Preparaty (szpilki): nie podpisywać dużych, ogólnych części („część skalista”), tylko konkretne małe struktury; tylko to, co widać na zdjęciu. Kość skroniowa, powierzchnia tylna: wymagane do otworu słuchowego wewnętrznego włącznie (otwór, dół podłukowy, otwór zewnętrzny wodociągu przedsionka); dno przewodu – nie.
+
+## Ryciny Brzuszka – poprawione niezgodności (nie cofać)
+- Odbytnica zaczyna się na górnym brzegu S3; zagłębienie odbytniczo-maciczne sięga górnej części tylnej ściany pochwy.
+- Wnęka wątroby od przodu ku tyłowi: przewód wątrobowy, tętnica wątrobowa właściwa, żyła wrotna. Gałąź lewa żyły wrotnej cieńsza i dłuższa. Żyły przypępkowe wchodzą do miąższu osobno.
+- Część trzustkowa przewodu żółciowego wspólnego biegnie przy części zstępującej dwunastnicy.
+- Ujście przewodu przyusznicy – w przedsionku jamy ustnej. Ślinianka podszczękowa zagina się wokół tylnego brzegu m. żuchwowo-gnykowego.
+- Wnęka nerki od przodu ku tyłowi: żyła, tętnica, miedniczka. Omacicze w przekroju czołowym tylko na dnie; na brzegach macicy otrzewna przechodzi w więzadło szerokie.
+- Kostniwo = osobna cienka warstwa na szyjce i korzeniu. Mięśnie łuków podniebiennych opuszczają podniebienie.
+- Pominięte uwagi o samej czytelności: trzustka, odbytnica, miednica żeńska, srom, więzadło szerokie.
+
+## Otwarte sprawy merytoryczne
+- Wiaderko: strony w liniach `read:` dla gardła i przełyku są przesunięte względem skanu (np. naczynia przełyku 172 → 166).
+- Serduszkarum: nazwy z nowego wydania w notatce oddechowej.
+- 11 pytań Wiaderka ma `note:` (Bochenek nie odpowiada w całości).
+
+## Minimum techniczne
+- Budowa: `cd brzuszek && python3 -I tools/build_site.py --out site` (Serduszkarum: `--data data --out site`). Ma być 0 brakujących terminów angielskich.
+- Ciałko: najpierw zbudować `brzuszek/site` i `serduszkarum/site`, potem `python3 -I anatomium/build_hub.py` (źródła tułowia i czaszki: `anatomium/src/`, tylko w paczce zip), potem publikacja `index.html` z `files` tylko dla zmienionego działu. Przy publikacji podać `url`, nie podawać `capabilities`.
+- Angielski z FIPAT: `fipat/ta2_rows.json` (w paczce zip).
+- Ryciny: `brzuszek/ryciny/` (`figtool.js` sprawdza kontrakt, `wstaw_ryciny.py` wstawia linie `@fig`).
