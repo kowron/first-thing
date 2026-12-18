@@ -15,6 +15,7 @@ Noworodek jest bezzębny. Pod koniec 6. miesiąca życia nad dziąsła zaczynaj�
 ## Budowa ogólna zęba (s. 40–41)
 ### Części zęba
 Ponad dziąsło wystaje tylko górny, najgrubszy odcinek zęba – **korona zęba** (*corona dentis*). Najdłuższa część zęba kryje się w zębodole: jest to **korzeń zęba** (*radix dentis*), a jego koniec nazywa się **wierzchołkiem**, czyli szczytem korzenia (*apex radicis dentis*). Korzeń bywa pojedynczy albo rozdziela się na dwa lub trzy ramiona – mówi się wtedy o zębach jedno-, dwu- i trójkorzeniowych. Między koroną a korzeniem leży nieznaczne zwężenie – **szyjka zęba** (*collum dentis*). Szyjka wystaje ponad zębodół i jest objęta przez dziąsło.
+@fig zab-budowa | Ząb trzonowy dolny w przekroju podłużnym, osadzony w zębodole: korona (*corona dentis*), szyjka (*collum dentis*) i korzeń (*radix dentis*), szkliwo, zębina i kostniwo, jama zęba (komora i kanał korzenia) wypełniona miazgą (*pulpa dentis*), otwór szczytowy oraz ozębna (*periodontium*), zębodół i dziąsło.
 
 ### Twarde istoty zęba
 | Istota | Nazwa łacińska | Gdzie | Cechy |
@@ -29,6 +30,7 @@ Jamę zęba wypełnia **miazga zęba** (*pulpa dentis*) – wiotka tkanka łącz
 
 ## Rodzaje zębów i wzór uzębienia (s. 41–42)
 W uzębieniu stałym odróżnia się **cztery rodzaje zębów**:
+@fig wzor-uzebienia | Łuki zębowe uzębienia stałego od strony powierzchni żucia: szczęka (łuk – połowa elipsy) i żuchwa (łuk – parabola), z siekaczami, kłami, zębami przedtrzonowymi i trzonowymi wyróżnionymi kolorami i ponumerowanymi od 1 do 8, oraz wzór zębowy (M P C I | I C P M = 3 2 1 2 | 2 1 2 3, 8 × 4 = 32); niżej mniejszy schemat uzębienia mlecznego (id2 cd1 md2, 5 × 4 = 20).
 - **zęby sieczne**, czyli siekacze (*dentes incisivi*);
 - **kły** (*dentes canini*);
 - **zęby przedtrzonowe**, czyli przedtrzonowce (*dentes praemolares*);

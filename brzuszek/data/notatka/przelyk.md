@@ -44,6 +44,7 @@ W spoczynku światło przełyku jest różne w różnych częściach. W **częś
 
 ### Trzy zwężenia
 Ściana przełyku jest na ogół rozciągliwa, ale w trzech miejscach rozciąga się trudniej – są to **zwężenia przełyku**. Dwa z nich wytwarza sam przełyk (napięciem mięśniówki okrężnej), jedno jest wynikiem ucisku sąsiednich narządów.
+@fig przelyk-zwezenia | Przełyk (*oesophagus*) w widoku od przodu: część szyjna, piersiowa i brzuszna z poziomami kręgów, wygięcia (we wstawce: odsuwanie się od kręgosłupa ku przodowi) oraz trzy zwężenia – górne i dolne czynnościowe, środkowe wywołane uciskiem aorty zstępującej i oskrzela lewego.
 
 **Zwężenie górne** leży w przejściu gardła w przełyk. Jest to **najwęższe miejsce przełyku** – przechodzą przez nie narzędzia o przekroju najwyżej 14 mm. Wytwarzają je **napięte włókna mięśniowe okrężne**, które tworzą tu czynnościowy zwieracz przełyku.
 

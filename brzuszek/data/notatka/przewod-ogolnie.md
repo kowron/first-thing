@@ -17,6 +17,7 @@ Przewód pokarmowy dzieli się na **jelito głowowe** i **jelito tułowiowe**. D
 
 ### Droga pokarmu po kolei
 Pokarm wchodzi szparą ustną do **jamy ustnej** (*cavum oris*). Jej zewnętrzną częścią jest **przedsionek jamy ustnej** (*vestibulum oris*), leżący między wargami i policzkami a zębami; do wewnątrz od zębów leży **jama ustna właściwa** (*cavum oris proprium*). Przez cieśń gardła kęs przechodzi do **gardła** (*pharynx*): najpierw do jego **części ustnej** (*pars oralis pharyngis*), potem do **części krtaniowej** (*pars laryngea pharyngis*). Górna, nosowa część gardła należy do drogi powietrza. Z gardła pokarm trafia do **przełyku** (*oesophagus*), a nim do **żołądka** (*ventriculus*), do którego wchodzi przez **wpust** (*cardia*) i z którego wychodzi przez **odźwiernik** (*pylorus*).
+@fig przewod-schemat | Schemat przewodu pokarmowego: odcinki, przez które kolejno przechodzi pokarm od jamy ustnej (*cavum oris*) do odbytu (*anus*), z podziałem na jelito głowowe, przednie, środkowe i tylne, oraz duże gruczoły (ślinianki, wątroba, trzustka) z miejscami ujścia ich przewodów.
 
 Dalej biegnie **jelito cienkie** (*intestinum tenue*): **dwunastnica** (*duodenum*), **jelito czcze** (*intestinum jejunum*) i **jelito kręte** (*intestinum ileum*). Ostatnim odcinkiem jest **jelito grube** (*intestinum crassum*): **jelito ślepe** (*intestinum caecum*), **okrężnica** (*colon*) i **odbytnica** (*rectum*), która kończy się **odbytem** (*anus*). Okrężnica ma cztery kolejne części.
 
@@ -28,6 +29,7 @@ Dalej biegnie **jelito cienkie** (*intestinum tenue*): **dwunastnica** (*duodenu
 
 ## Budowa ogólna ściany (s. 13–20)
 Każdy odcinek przewodu pokarmowego jest zbudowany według tego samego planu. Licząc od światła ku obwodowi, ściana ma **trzy warstwy**: błonę śluzową razem z tkanką podśluzową, błonę mięśniową oraz – w jamie brzusznej – błonę surowiczą z tkanką podsurowiczą, a poza jamą brzuszną błonę zewnętrzną. Przy kolejnych narządach wystarczy więc pamiętać, czym dany odcinek od tego planu odbiega.
+@fig sciana-warstwy | Warstwy ściany przewodu pokarmowego odsłonięte schodkowo, od światła ku obwodowi: błona śluzowa (*tunica mucosa*) z tkanką podśluzową (*tela submucosa*), błona mięśniowa (*tunica muscularis*) z warstwą okrężną i podłużną oraz błona surowicza (*tunica serosa*) z tkanką podsurowiczą (*tela subserosa*).
 
 ### Błona śluzowa
 Skóra pokrywa powierzchnię zewnętrzną ciała, **błona śluzowa** (*tunica mucosa*) – powierzchnię wewnętrzną przewodu pokarmowego, a także dróg oddechowych i moczowo-płciowych. Przy szparze ustnej i przy odbycie jedna przechodzi bezpośrednio w drugą. Błona śluzowa ma, zależnie od ukrwienia, barwę od bladoróżowej do czerwonej. Wydziela płyn, przeważnie śluzowy, i dlatego jest wilgotna, błyszcząca i śliska.

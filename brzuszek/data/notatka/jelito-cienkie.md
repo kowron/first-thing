@@ -27,6 +27,7 @@ Jelito cienkie dzieli się na trzy części: **dwunastnicę**, **jelito czcze** 
 
 ### Części i zgięcia
 Dwunastnica ma trzy części: górną, zstępującą i dolną; w części dolnej odróżnia się odcinek poziomy i wstępujący.
+@fig dwunastnica | Dwunastnica (*duodenum*) od przodu: podkowa obejmująca głowę trzustki, jej części i zgięcia, brodawki w otwartej części zstępującej, mięsień wieszadłowy oraz naczynia krezkowe górne krzyżujące część dolną; poziomy kręgów – w położeniu na grzbiecie, trzon trzustki odcięty.
 
 | Część | Długość | Przebieg |
 | górna (*pars superior*) – opuszka (*bulbus duodeni*) | 4–5 cm; najkrótsza i najszersza | poziomo ku tyłowi i w prawo, do szyjki pęcherzyka żółciowego |
@@ -94,6 +95,7 @@ Od dwunastnicy oba odcinki różnią się m.in. stosunkiem do otrzewnej. Leżą 
 - ~ Po śmierci jelito cienkie traci napięcie i całkowicie się rozluźnia. Jeśli jest puste – co dotyczy przeważnie jelita czczego – jego ściany przylegają płasko do siebie jak w pustym wężu strażackim. Porażenie albo kurcz ściany mogą prowadzić do niedrożności jelit (*ileus*). We wgłobieniu (*invaginatio*) odcinek jelita wpukla się do światła odcinka sąsiedniego, który ma wtedy potrójną ścianę.
 
 ### Różnice między jelitem czczym a krętym
+@fig czcze-krete | Jelito czcze (*intestinum jejunum*) i jelito kręte (*intestinum ileum*) obok siebie: odcinki z krezką, otwarte okienkiem, pokazują różnice w szerokości światła, grubości błony mięśniowej, fałdach okrężnych, zabarwieniu i unaczynieniu błony śluzowej, grudkach chłonnych i kosmkach, a piktogramy – typowe położenie pętli.
 | Cecha | Jelito czcze | Jelito kręte |
 | udział w jelicie krezkowym | górne 2/5 | dolne 3/5 |
 | światło | szersze | węższe |
@@ -192,6 +194,7 @@ Każdy kosmek jest odrębną jednostką czynnościową. Ma własne włókna mię
 **Wchłanianie** produktów trawienia odbywa się głównie w jelicie cienkim i do tego jest przystosowana jego błona śluzowa: fałdy okrężne i kosmki ogromnie powiększają powierzchnię wchłaniającą, a ruchy blaszki mięśniowej błony śluzowej i kosmków ułatwiają pracę. Wchłonięte substancje idą dwiema drogami. Woda, białka rozłożone na aminokwasy, węglowodany w postaci cukrów prostych i sole dostają się do gęstej sieci naczyń włosowatych krwionośnych pod nabłonkiem, a dalej układem żyły wrotnej do wątroby. Tłuszcze przechodzą w postaci subtelnej emulsji do naczyń chłonnych kosmków.
 
 ## Naczynia jelita cienkiego (s. 264–265)
+@fig jelito-cienkie-tetnice | Tętnice jelita cienkiego: łuki trzustkowo-dwunastnicze łączą obszar pnia trzewnego z obszarem tętnicy krezkowej górnej (*a. mesenterica superior*), a tętnice jelita czczego i krętego (*aa. jejunales et ilei*) tworzą w krezce 3–5 pięter arkad, z których ostatnia oddaje krótkie gałązki prostopadłe do ściany jelita (powiększenie).
 ### Dwunastnica
 Dwunastnicę zaopatrują dwa źródła, które spotykają się na jej wklęsłej stronie, przy głowie trzustki:
 

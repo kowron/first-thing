@@ -68,6 +68,7 @@ Gdy taśmy są skrócone, ściana okrężnicy i jelita ślepego wypukla się na 
 
 ### Zastawka okrężnicy
 Dolny koniec jelita krętego wsuwa się od strony lewej w ścianę jelita grubego. To wpuklenie tworzy **zastawkę okrężnicy** (*valvula coli s. ileocaecalis s. Bauhini*), która zamyka jelito cienkie.
+@fig katnica-zastawka | Jelito ślepe otwarte od przodu: zastawka okrężnicy (*valvula coli s. ileocaecalis s. Bauhini*) z wargą górną, wargą dolną i wędzidełkiem tylnym, małe ujście wyrostka robaczkowego, wyrostek z krezeczką oraz taśmy okrężnicy zbiegające się u nasady wyrostka.
 
 Zastawkę budują **błona śluzowa** z tkanką podśluzową – od strony jelita cienkiego jeszcze z kosmkami, od strony jelita grubego gładka – oraz silnie rozwinięta **warstwa okrężna** mięśniówki (*sphincter valvulae coli s. ileocaecalis*). Warstwa podłużna i błona surowicza nie biorą w niej udziału.
 
@@ -182,6 +183,7 @@ Ruchy robaczkowe przebiegają tu podobnie jak w jelicie cienkim, ale w okrężni
 
 ## Naczynia jelita ślepego i okrężnicy (s. 276, 286–287)
 Całe jelito grube zaopatrują dwie tętnice: **krezkowa górna** i **krezkowa dolna**. Szczegóły przebiegu podaję według t. V (s. 380–390).
+@fig jelito-grube-tetnice | Tętnice jelita grubego: gałęzie tętnicy krezkowej górnej (*a. mesenterica superior*) i dolnej (*a. mesenterica inferior*) łączą się łukami w jeden ciąg wzdłuż okrężnicy, a granica obu obszarów przypada między prawymi 2/3 a lewą 1/3 okrężnicy poprzecznej.
 
 | Tętnica | Zaopatruje | Gałęzie do jelita grubego |
 | krezkowa górna (*a. mesenterica superior*) | jelito ślepe, wyrostek robaczkowy, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej | t. krętniczo-okrężnicza, t. okrężnicza prawa, t. okrężnicza środkowa |
@@ -297,6 +299,7 @@ Po obu stronach otrzewna, przechodząc na ścianę miednicy, tworzy ku tyłowi k
 
 ## Odbytnica – budowa ściany (s. 291–296)
 Ściana odbytnicy, jak ściana całej cewy jelitowej, ma trzy warstwy. **Błonę zewnętrzną** tworzy częściowo otrzewna, a tam, gdzie jej nie ma – tkanka łączna, w której biegną naczynia krwionośne odbytnicy, zanim wejdą do błony mięśniowej.
+@fig odbytnica | Odbytnica w przekroju czołowym: bańka odbytnicy (*ampulla recti*) z trzema fałdami poprzecznymi, część kroczowa ze słupami i zatokami odbytniczymi oraz pierścieniem odbytniczym, oba zwieracze, dźwigacz odbytu i otrzewna pokrywająca tylko górną 1/3 powierzchni bocznych.
 
 ### Błona mięśniowa
 **Błona mięśniowa** jest znacznie grubsza niż w innych częściach jelita i składa się, jak w całym jelicie, z gładkiej warstwy zewnętrznej podłużnej i wewnętrznej okrężnej.

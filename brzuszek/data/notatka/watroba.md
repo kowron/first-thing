@@ -28,6 +28,7 @@ W tylnej części powierzchni górnej, po obu stronach płaszczyzny pośrodkowej
 
 ## Powierzchnia dolna (s. 301–304)
 **Powierzchnia dolna** (*facies inferior*) jest spłaszczona i nierówna, biegnie skośnie do przodu, ku dołowi i na prawo. Spoczywa na narządach jamy brzusznej. Biegną na niej dwie bruzdy strzałkowe, zwane dołami, połączone krótszą bruzdą poprzeczną; razem układają się w literę **H**. Między ramionami strzałkowymi, do przodu od poprzeczki, leży **płat czworoboczny** (*lobus quadratus*), a do tyłu od niej **płat ogoniasty** (*lobus caudatus*).
+@fig watroba-dolna | Powierzchnia dolna wątroby (*facies inferior*) widziana od dołu: bruzdy układają się w literę H – dół strzałkowy lewy z więzadłem obłym i więzadłem przewodu żylnego, doły strzałkowe prawe z pęcherzykiem żółciowym i żyłą główną dolną oraz wnęka wątroby w poprzeczce; między ramionami płat czworoboczny i ogoniasty.
 
 | Ramię litery H | Odcinek przedni | Odcinek tylny |
 | lewe – dół strzałkowy lewy (*fossa sagittalis sinistra*) | dół żyły pępkowej (*fossa venae umbilicalis*) z więzadłem obłym | dół przewodu żylnego (*fossa ductus venosi*) z więzadłem przewodu żylnego |
@@ -121,6 +122,7 @@ W umocowaniu wątroby więzadła nie odgrywają głównej roli. Większe znaczen
 
 ## Zrazik i czynność (s. 314–318)
 Budowy drobnowidowej nie omawiamy, ale bez zrazika nie można zrozumieć ani krążenia w wątrobie, ani drogi żółci.
+@fig zrazik-krazenie | Zrazik wątroby: krew z żył i tętnic międzyzrazikowych płynie naczyniami włosowatymi od obwodu do żyły śródzrazikowej (*v. centralis*), a dalej do żyły podzrazikowej (*v. sublobularis*) i żył wątrobowych, a żółć płynie kanalikami żółciowymi w przeciwną stronę, do przewodów żółciowych międzyzrazikowych na obwodzie.
 
 **Zraziki wątroby** (*lobuli hepatis*) mają kształt graniastosłupów o podstawie 1–2 mm. U człowieka nie oddzielają ich przegrody; tkanka łączna występuje głównie wzdłuż ich krawędzi, w otoczeniu naczyń i przewodów żółciowych.
 
@@ -140,6 +142,7 @@ We wnęce dzieli się na dwie gałęzie. Gałąź lewa zaopatruje płat lewy, ga
 
 ### Żyła wrotna
 **Żyła wrotna** (*v. portae*) ma 15–20 mm średnicy i doprowadza do wątroby znacznie więcej krwi niż tętnica. Powstaje ku tyłowi od głowy trzustki z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej. Krzyżuje tylną powierzchnię części górnej dwunastnicy, biegnie w więzadle wątrobno-dwunastniczym i we wnęce dzieli się na gałąź prawą i lewą.
+@fig zyla-wrotna | Żyła wrotna (*v. portae*) powstaje z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej; żółte pola 1–4 to zespolenia z układem żył głównych: przełykowe, odbytnicze, pępkowe i zaotrzewnowe.
 
 Gałąź prawa zaopatruje płat prawy, lewa – większość płata lewego. Płat ogoniasty otrzymuje dopływy zwykle wprost z pnia żyły wrotnej. Płat czworoboczny i przylegający odcinek płata lewego mają osobną odnogę gałęzi lewej; jest ona pozostałością żyły pępkowej, która w tym końcowym odcinku zachowuje światło.
 

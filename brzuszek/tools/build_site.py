@@ -774,7 +774,7 @@ NOTE_ORDER = {'serce': 1, 'naczynia': 2}   # default chapter order (by file name
 FIG_W = 380                  # figure contract: viewBox="0 0 380 H"
 FIG_MIN_FS = 11
 FIG_ID_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_-]*$')
-FIG_CSS_VARS = ('--fig-art', '--fig-ven', '--fig-mix', '--fig-oth', '--fig-soft')
+FIG_CSS_VARS = ('--fig-art', '--fig-ven', '--fig-mix', '--fig-oth', '--fig-soft', '--fig-soft2', '--fig-soft3', '--fig-soft4', '--fig-musc', '--fig-bone', '--fig-grn', '--fig-yel', '--fig-teal', '--fig-hi', '--fig-bg')
 # interactive apps embedded in the notes with "@app <id> | caption": data file (in DATA), code (next to this script), validator name
 NOTE_APPS = {'mapa-tetnic': {'data': 'mapa_tetnic.json', 'js': 'app_mapa_tetnic.js', 'css': 'app_mapa_tetnic.css', 'check': 'check_mapa'}}
 

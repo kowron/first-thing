@@ -216,3 +216,10 @@ Stan w chwili przerwania: narzady-meskie.md (stara forma) napisane, NIEopublikow
 ## 16.12 – v27: Fable zweryfikował rozdziały 1–11 (Opus) z Bochenkiem
 - ok. 35 poprawionych linii w 10 plikach (język bez zmian): komora ślinianki podszczękowej (ze skanu), pierścień odbytniczy, zastawka odźwiernika, ciśnienie w jamie ustnej, nazwy (szpara ustna, części poziome kości podniebiennych, naczynia jądrowe/jajnikowe), luka OCR s. 121 uzupełniona ze skanu; przełyk i gardło: nerwy i przewód piersiowy jako sąsiedztwo.
 - Do poprawy kiedyś: linie read: w bazum_src.md dla gardła i przełyku mają strony przesunięte względem skanu (np. naczynia przełyku 172 → 166).
+
+## 17–18.12 – v28: ryciny w notatkach (44 nowe, razem 48)
+- Podział: Fable 21 bardziej złożonych (medium), Opus 23 prostsze (xhigh) – wyjątek zatwierdzony przez użytkownika. Kryteria: merytoryka, poprawność rysunku, efekt wizualny.
+- Zasady i narzędzia: brzuszek/ryciny/ (RYCINY.md – kontrakt i paleta; figtool.js – kontrola + zrzuty; figsheet.js – arkusz; wstaw_ryciny.py + ryciny_plan.json – wstawia linie `@fig`; fig_src/ – generatory części rycin). Paleta rozszerzona w tools/template.html i FIG_CSS_VARS w tools/build_site.py.
+- Recenzja krzyżowa (Opus ↔ Fable), potem poprawki. 18.12 użytkownik: „nie poprawiaj szczegółów które nie mają znaczenia merytorycznego” – poprawiono tylko niezgodności z notatką (17 rycin); uwagi o samej czytelności pominięto (trzustka, odbytnica, miednica-zenska, srom, wiezadlo-szerokie i usterki „niskie” w pozostałych).
+- Testy: 48/48 kontrakt OK i bez kolizji napisów; smoke OK; bz_all OK (115 pytań); chk_rozdz 23 rozdziały × 320/390/1280 OK; 0 brakujących EN. Strona ok. 6,0 MB (kilka SVG po 150–370 KB – można kiedyś zminimalizować współrzędne).
+- Opublikowane: Brzuszek v28 i hub „Ciałko” v9.

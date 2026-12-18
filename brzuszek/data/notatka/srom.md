@@ -4,6 +4,7 @@
 
 ## Składniki sromu (s. 384, 394)
 Części płciowe zewnętrzne kobiety (*partes genitales externae*) obejmuje się wspólną nazwą **sromu niewieściego** (*pudendum femininum*). Należą do niego:
+@fig srom | Srom niewieści (*pudendum femininum*) w widoku od dołu: po prawej stronie ciała powierzchnia z wzgórkiem łonowym, wargami sromowymi większymi i mniejszymi, łechtaczką oraz przedsionkiem pochwy z ujściem cewki moczowej i ujściem pochwy, a po lewej, po usunięciu wargi większej i mięśni, odnoga łechtaczki na gałęzi kości, opuszka przedsionka i gruczoł przedsionkowy większy.
 
 - **wzgórek łonowy** (*mons pubis*);
 - **wargi sromowe większe** (*labia majora pudendi*);

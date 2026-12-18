@@ -26,6 +26,7 @@ Czynnościowo gardło jest **przewodem mieszanym**: na przemian, ale nigdy równ
 
 ### Trzy części
 Odpowiednio do trzech otworów ściany przedniej gardło dzieli się schematycznie na trzy piętra.
+@fig gardlo-przekroj | Przekrój strzałkowy głowy i szyi: trzy części gardła – nosowa, ustna i krtaniowa – z odpowiadającymi im otworami ściany przedniej (nozdrza tylne, cieśń gardła, wejście do krtani) oraz skrzyżowanie drogi oddechowej z pokarmową.
 
 | Część | Nazwa łacińska | Otwór w ścianie przedniej | Dokąd prowadzi |
 | nosowa – górna | *pars nasalis pharyngis* (*epipharynx*) | nozdrza tylne | jama nosowa |
@@ -135,6 +136,7 @@ Niżej błona włóknista zawiera dużo włókien sprężystych, które przekszt
 ## Błona mięśniowa (s. 144–150)
 ### Zasada budowy
 Mięśnie gardła są **poprzecznie prążkowane**. Zaczynają się głównie na częściach pochodzących z łuków skrzelowych: na **żuchwie**, **wyrostku rylcowatym**, **kości gnykowej** i **chrząstkach krtani**.
+@fig gardlo-miesnie | Mięśnie gardła widziane od tyłu: pod podstawą czaszki błona gardłowo-podstawna, niżej trzy zwieracze zachodzące na siebie dachówkowato i schodzące się na szwie gardła (*raphe pharyngis*), mięsień rylcowo-gardłowy wnikający między zwieracz górny a środkowy oraz przejście w przełyk.
 
 Podział mięśniówki przewodu pokarmowego na warstwę okrężną i podłużną zaznacza się już w gardle, ale odwrotnie niż w jelitach:
 
@@ -205,6 +207,7 @@ Z przodu w układ zwieraczy są włączone ruchome części szkieletu szyi: koś
 
 ### Łykanie
 Łykanie przebiega w trzech fazach.
+@fig gardlo-lykanie | Łykanie w kolejnych kadrach tego samego uproszczonego przekroju strzałkowego: przed łykaniem (oddychanie), faza przygotowawcza (język pcha kęs ku cieśni, kość gnykowa z krtanią unosi się pod język, podniebienie miękkie dochodzi do wału Passavanta), faza druga (kęs ześlizguje się po podniebieniu miękkim i tylnej ścianie gardła, nagłośnia zamyka wejście do krtani) i faza przełykowa.
 
 **Faza pierwsza – przygotowawcza** – trwa stosunkowo długo i podlega woli. Po rozdrobnieniu i przepojeniu kęsa śliną:
 

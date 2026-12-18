@@ -101,6 +101,7 @@ W krezce jajnika obie tętnice łączą się silnym zespoleniem. Z niego drobne 
 
 ### Części
 Od strony bocznej ku przyśrodkowej odróżnia się cztery części.
+@fig jajnik-jajowod | Macica, jajowód i jajnik widziane od tyłu, jajowód i macica w przekroju: cztery części jajowodu (*tuba uterina*), umocowanie jajnika w więzadle szerokim macicy oraz droga jaja z powierzchni jajnika przez lejek, bańkę i cieśń do jamy macicy.
 
 | Część | Nazwa łacińska | Cechy |
 | lejek | *infundibulum tubae uterinae* | najbardziej ruchomy; z jego podstawy zwisają strzępki |

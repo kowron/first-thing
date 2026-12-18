@@ -13,6 +13,7 @@ Od strony skóry dnu miednicy odpowiada **okolica kroczowa** (*regio perinealis*
 
 ## Układ mięśni dna miednicy (s. 396–397)
 Dolny otwór miednicy zamykają mięśnie poprzecznie prążkowane, nazywane razem **mięśniami krocza** (*musculi perinei*). Zamknięcie to nie jest jedną przeponą, jak górne zamknięcie jamy brzusznej, lecz składa się z dwóch płyt, z których żadna nie zamyka dna miednicy całkowicie. Płyty częściowo zachodzą na siebie i wzajemnie się uzupełniają.
+@fig przepony-miednicy | Przekrój czołowy miednicy w płaszczyźnie przewodu moczowo-płciowego: dźwigacz odbytu (przepona miedniczna, *diaphragma pelvis*) biegnie od łuku ścięgnistego na powięzi zasłonowej i dzieli jamę miednicy na część nadprzeponową z narządami oraz podprzeponową z dołami kulszowo-odbytniczymi, a pod przednią częścią dźwigaczy wrota dźwigacza zamyka przepona moczowo-płciowa (*diaphragma urogenitale*), przez którą przechodzi cewka moczowa (u kobiety także pochwa).
 
 | Płyta | Położenie | Mięśnie |
 | przepona miedniczna (*diaphragma pelvis*) | większa; zamyka prawie całe wyjście miednicy | dźwigacz odbytu, mięsień guziczny |
@@ -22,6 +23,7 @@ Poza obiema przeponami do mięśni krocza należą: zwieracz zewnętrzny odbytu,
 
 ## Przepona miedniczna (s. 396–402)
 **Przepona miedniczna** (*diaphragma pelvis*) składa się z dwóch par mięśni: większą, przednią jej część tworzy **dźwigacz odbytu**, mniejszą, tylną – **mięsień guziczny**. Nie jest płaska: ma postać obszernego, krótkiego lejka. Wąski wylot lejka zwraca się ku dołowi i obejmuje kanał odbytowy; z zewnątrz otaczają go włókna zwieracza zewnętrznego odbytu.
+@fig dno-miednicy | Przepona miedniczna (*diaphragma pelvis*) widziana od góry: dźwigacz odbytu odchodzi od kości łonowej, łuku ścięgnistego i kolca kulszowego, jego części – łonowo-guziczna (z mięśniem łonowo-odbytniczym) i biodrowo-guziczna – zbiegają się ku kanałowi odbytowemu, więzadłu odbytowo-guzicznemu i kości guzicznej, ku tyłowi leży mięsień guziczny, a między ramionami dźwigaczy pozostają wrota dźwigacza z cewką moczową i pochwą.
 
 Przepona miedniczna nie zamyka dna miednicy w całości. W jej przedniej części, między wolnymi, przyśrodkowymi brzegami obu dźwigaczy – **ramionami dźwigacza** – pozostaje trójkątna przestrzeń, **wrota dźwigacza**. Leżą one między dolnymi gałęziami kości łonowych, a od przodu ogranicza je więzadło łonowe łukowate. Przez wrota przechodzi przewód moczowo-płciowy: cewka moczowa, a u kobiety także pochwa. Inaczej niż odbytnica, przewód ten nie łączy się z przeponą włóknami mięśniowymi – tylko się o nią opiera.
 

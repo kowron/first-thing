@@ -4,6 +4,7 @@
 
 ## Droga żółci (s. 322–323)
 Żółć jest wydzieliną zewnętrzną wątroby. Powstaje w komórkach wątrobowych i odpływa do jelita **drogami żółciowymi**. Dzieli się je na wewnątrzwątrobowe i zewnątrzwątrobowe.
+@fig drogi-zolciowe | Drogi żółciowe zewnątrzwątrobowe: przewód wątrobowy (*ductus hepaticus*) łączy się z przewodem pęcherzykowym (*ductus cysticus*) w przewód żółciowy wspólny (*ductus choledochus*), który razem z przewodem trzustkowym uchodzi na brodawce dwunastnicy większej (*papilla duodeni major*); u dołu powiększenie ujścia ze zwieraczem Oddiego (*sphincter Oddi*).
 
 >! [Nazwy] Wydanie z 1955 r. pisze „przewód wątrobny”, „drogi żółciowe wewnątrzwątrobne i zewnątrzwątrobne”; używa też nazw „uchyłek Vatera”, „zwieracz Oddiego”, „zastawka wężownicowata”. Przymiotnik piszę po nowemu (wątrobowy). Jeśli Twoje wydanie nazywa te twory inaczej, zapisz to w dopisku.
 
@@ -101,6 +102,7 @@ Również przewód trzustkowy ma u ujścia własny pierścień mięśniowy, tylk
 
 ## Żółć i jej odpływ (s. 332–333)
 **Żółć** (*bilis*) jest płynem ciągnącym się, słabo zasadowym, barwy od żółtobrunatnej do zielonawej. Gorzki smak nadają jej kwasy żółciowe, barwę – barwniki żółciowe, pochodne hemoglobiny rozpadłych krwinek czerwonych, a ciągliwość – śluz. Żółć nie zawiera fermentów trawiennych, ale bierze udział w trawieniu: emulguje tłuszcze, ułatwiając działanie lipazy i wchłanianie kwasów tłuszczowych, oraz zobojętnia kwaśną miazgę pokarmową. Wątroba wytwarza jej około 1,5 litra na dobę.
+@fig droga-zolci | Odpływ żółci: między posiłkami zwieracz Oddiego (*sphincter Oddi*) jest zamknięty i żółć wątrobowa cofa się przewodem pęcherzykowym do pęcherzyka, gdzie jest magazynowana i zagęszczana; podczas trawienia zwieracz jest otwarty, pęcherzyk się kurczy, a żółć wątrobowa i pęcherzykowa płyną przewodem żółciowym wspólnym do dwunastnicy.
 
 Wydzielanie żółci w wątrobie i jej odpływ do jelita to dwie różne rzeczy. Żółć odpływa w dwóch postaciach: jako rzadka, jasna żółć „wątrobowa”, która przewodem wątrobowym i żółciowym wspólnym dostaje się wprost do dwunastnicy, oraz jako gęsta, ciemna żółć „pęcherzykowa”, która najpierw zawróciła przewodem pęcherzykowym do pęcherzyka.
 

@@ -25,6 +25,7 @@ Wolną powierzchnię otrzewnej pokrywa warstwa płaskich komórek nabłonkowych,
 
 ## Narządy wewnątrz- i zewnątrzotrzewnowe (s. 170–172)
 Otrzewną można sobie wyobrazić jako zamknięty worek, w który narząd został wpuklony w większym lub mniejszym stopniu.
+@fig otrzewna-polozenie | Położenie narządów względem otrzewnej na schematycznych przekrojach poprzecznych: wewnątrzotrzewnowe (*situs intraperitonaealis*) – narząd objęty otrzewną i zawieszony na krezce, zewnątrzotrzewnowe (*situs retroperitonaealis*) – otrzewna tylko od przodu, oraz wtórnie zewnątrzotrzewnowe – krezka przyrosła do tylnej ściany, a jej przednia powierzchnia stała się wtórną otrzewną ścienną.
 
 Jeżeli narząd jest całkowicie objęty otrzewną, mówimy o położeniu **wewnątrzotrzewnowym** (*situs intraperitonaealis*). Narząd taki ma krezkę, na której jest zawieszony, i zachowuje większą lub mniejszą ruchomość – jak ruchoma część jelita cienkiego.
 
@@ -94,6 +95,7 @@ W sieci mniejszej odróżnia się dwa więzadła.
 
 ## Torba sieciowa (s. 174–176, 209–210)
 **Torba sieciowa** (*bursa omentalis*) jest wielkim, szczelinowatym zachyłkiem jamy otrzewnej, położonym za żołądkiem i siecią mniejszą. Powstaje w rozwoju przez wypuklenie się krezki grzbietowej żołądka w stronę lewą. Jest całkowicie wysłana otrzewną i tylko w jednym miejscu łączy się z właściwą jamą otrzewnej.
+@fig otrzewna-strzalkowy | Otrzewna na przekroju strzałkowym jamy brzusznej i miednicy kobiety: otrzewna ścienna i trzewna, sieć mniejsza i większa, krezki, torba sieciowa (*bursa omentalis*) za żołądkiem oraz zagłębienia pęcherzowo-maciczne i odbytniczo-maciczne.
 
 ### Otwór sieciowy
 **Otwór sieciowy** (*foramen epiploicum*) leży za więzadłem wątrobno-dwunastniczym.

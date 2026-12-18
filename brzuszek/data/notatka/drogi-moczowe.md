@@ -4,6 +4,7 @@
 
 ## Droga moczu (s. 207)
 Drogi wyprowadzające mocz zaczynają się właściwie już w miąższu nerki: cewki zbiorcze łączą się w przewody brodawkowe, które uchodzą na brodawkach nerkowych. Stąd mocz ścieka do **kielichów nerkowych mniejszych**, z nich do **kielichów większych** i do **miedniczki nerkowej**. Z miedniczki odpływa **moczowodem** do **pęcherza moczowego**, a z pęcherza, co pewien czas, **cewką moczową** na zewnątrz.
+@fig drogi-moczowe-schemat | Droga moczu widziana od przodu: kielichy mniejsze i większe, miedniczka nerkowa, moczowód z częścią brzuszną i miedniczną, trzema zgięciami i trzema cieśniami, pęcherz moczowy z trójkątem pęcherzowym oraz cewka moczowa ze zwieraczami.
 
 Mocz ścieka do pęcherza rytmicznie, kroplami: 8–10 kropli, przerwa, znowu 8–10 kropli. W pęcherzu zatrzymuje go silne zamknięcie między pęcherzem a cewką.
 
@@ -145,6 +146,7 @@ Gdy prącie zwisa, cewka jest wygięta w kształt litery S. Wygięcie bliższe, 
 - ~ Przy cewnikowaniu unosi się więc prącie ku ścianie brzucha, a gdy cewnik dojdzie do krzywizny podłonowej, powoli opuszcza się je razem z cewnikiem.
 
 ### Części
+@fig miednica-meska | Przekrój strzałkowy miednicy męskiej: pęcherz moczowy, gruczoł krokowy i cewka moczowa męska (*urethra masculina*) z trzema częściami, dwiema krzywiznami, trzema zwężeniami i trzema rozszerzeniami.
 | Część | Nazwa łacińska | Długość | Położenie |
 | sterczowa | *pars prostatica* | 3–4 cm | w gruczole krokowym |
 | błoniasta | *pars membranacea* | 2–3 cm; najkrótsza | w przeponie moczowo-płciowej i tuż pod nią |
