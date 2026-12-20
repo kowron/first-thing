@@ -1736,11 +1736,11 @@ function fcAnim(dir,cb,fromX){
  fBusy=true;$('fcPile').classList.add('sw');const w=fcW(),x0=fromX||0,y0=fromX?Math.abs(x0)*-.04:0;
  if(FOPT.track)fcOver(dir*w);
  const left=w*1.3-Math.abs(x0),v=Math.max(1.4,Math.abs(SWV)*1.1);
- const dur=fromX?Math.max(120,Math.min(240,left/v)):200;
+ const dur=fromX?Math.max(160,Math.min(280,left/v)):260;
  const a=el.animate([{transform:`translate(${x0}px,${y0}px) rotate(${x0*.05}deg)`,opacity:1},{transform:`translate(${dir*w*1.3}px,${y0-40}px) rotate(${dir*24}deg)`,opacity:0}],{duration:dur,easing:fromX?'cubic-bezier(.3,.6,.6,1)':'cubic-bezier(.5,0,.75,.4)'});
  fPend={a,cb};
  a.onfinish=()=>{if(!fPend||fPend.a!==a)return;fPend=null;fcClear();cb();
-  fBusy=false;el.animate([{transform:'translate(-6px,10px) rotate(-3.4deg) scale(.985)',opacity:.35},{transform:'none',opacity:1}],{duration:200,easing:'cubic-bezier(.2,.85,.25,1)'})};
+  fBusy=false;el.animate([{transform:'translate(-6px,10px) rotate(-3.4deg) scale(.985)',opacity:.35},{transform:'none',opacity:1}],{duration:280,easing:'cubic-bezier(.2,.85,.25,1)'})};
 }
 let SW=null,swJust=false;
 {
@@ -1926,7 +1926,7 @@ function lSwap(paint){
  if(lSwapA){lSwapA.cancel();lSwapA=null}
  paint();
  if(reduced()||!st.animate||st.offsetParent===null)return;
- st.animate([{opacity:.25,transform:'translateX(14px)'},{opacity:1,transform:'none'}],{duration:150,easing:'cubic-bezier(.2,.8,.2,1)'});
+ st.animate([{opacity:0,transform:'translateX(32px)'},{opacity:1,transform:'none'}],{duration:260,easing:'cubic-bezier(.2,.8,.2,1)'});
 }
 function lRender(){
  lProgress();
