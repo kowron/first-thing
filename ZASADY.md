@@ -80,3 +80,9 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 ## Saszetki łacińskie (zasada użytkownika, 21.12.2026)
 
 Każda saszetka (sekcja w `lacina.json`) ma 25–65 nazw. Mniejsze scala się z sąsiednią w tym samym świecie.
+
+## Każda następna strona jest nowa (zasada użytkownika, 21.12.2026)
+
+Każdy następny dział ma być zupełnie inny od wszystkich poprzednich: inny układ strony, inne kolory, inny styl, inny wystrój. Wspólne zostają tylko tryby (Bazum, Łacina, fiszki itd.).
+Brzuszek jest kompletnie inny od Serduszkarum; układ nerwowy ma się różnić jeszcze bardziej, bo zmienia się także układ strony, nie tylko wystrój.
+Kończyny to wyjątek: to „stara" strona, dorobiona później w stylu Czaszki i Tułowia, i nie jest wzorem dla następnych działów.
