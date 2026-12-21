@@ -16,9 +16,9 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Gdy Bochenek nie odpowiada na pytanie: linia `note:`, bez dopisywania.
 - **Zmienności pomijać zawsze.** Bez unerwienia, układu chłonnego, histologii i cytologii, rozwoju (rozwój tylko, gdy pyta o niego baza). Topografia tylko, gdy pytanie o nią pyta. Śródpiersie pominąć.
 - Mięśnie krtani: bez przyczepów, za to dokładna czynność.
-- Pytania (Bazum, Wiaderko) = fiszka pokrywająca cały zakres pytania. Pytań analogicznych nie dopisywać – zostają tylko te, które są.
+- Pytania (Bazum, Wiaderko) = fiszka pokrywająca cały zakres pytania. Pytania analogiczne (ok. 20%, dodane 21.12.2026 na prośbę użytkownika) mają `pri: 0` i `grp: Analogiczne do: „…” (N×)`; na stronie dostają znaczek „analogiczne”.
 - Notatki Brzuszka = podręcznik prozą, szczegółowość jak Bochenek, własnymi słowami. Każde pytanie z bazy musi mieć pokrycie w tekście.
-- Treść (notatki, odpowiedzi) pisze model główny sam; pomocnikom wolno zlecić tylko słownik angielski i ryciny.
+- Treść (notatki, odpowiedzi) pisze i sprawdza Opus 5.6 (redaktor + osobny recenzent), zawsze ze stron Bochenka czytanych jako obrazy, nie z tekstu OCR (OCR t. IV ma ucięte końce wierszy).
 - Odpowiedzi z bazy przygotowanej przez inne narzędzie (`baza.txt`, PDF-y bazy) – nie czytać.
 - Ryciny: wyłącznie własne rysunki; nic z Bochenka, Nettera ani bajersa. Źródłem ryciny jest tekst notatki.
 - Repozytorium jest publiczne: nie zapisywać skanów, tekstu OCR, bajersa, zdjęć preparatów ani danych osobowych. Gałąź `ccr-79d058ec-io05az`, bez PR.
@@ -70,12 +70,14 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Angielski z FIPAT: `fipat/ta2_rows.json` (w paczce zip).
 - Ryciny: `brzuszek/ryciny/` (`figtool.js` sprawdza kontrakt, `wstaw_ryciny.py` wstawia linie `@fig`).
 
-## Agenci – limity i nazwy (zasada użytkownika, 21.12.2026)
+## Agenci – nazwy, stopnie i limity (zasada użytkownika, 21.12.2026, wieczór – zastępuje poprzednią)
+- Wszystko na modelach 5.6. **Fable nie używać wcale.** Diamentowy = Opus 5.6, złoty = Sonnet 5.6.
+- Stopień (effort): marszałek = max, generał = xhigh, pułkownik = high, chorąży = medium, szeregowy = low.
+- Opus: merytoryka, ryciny, wygląd, weryfikacja. Sonnet: zadania mechaniczne (wstawianie, słownik z FIPAT, testy, zrzuty).
 - Nie przerywać pracy uruchomionych agentów (przerwanie marnuje kredyty).
-- Jednocześnie pracuje najwyżej: 1 Fable + 2 Opusy, albo 3 Opusy, albo 2 Fable, albo 1 Fable + 5 Sonnetów, albo 10 Sonnetów (i podobne kombinacje tej wagi). Nigdy więcej naraz.
-- Model: diamentowy = Fable, złoty = Opus, srebrny = Sonnet.
-- Stopień (effort): marszałek = Fable xhigh, Opus/Sonnet max (Fable na max raczej nigdy); generał = Fable high, Opus/Sonnet xhigh; pułkownik = Fable medium, Opus/Sonnet high; chorąży = Fable low, Opus/Sonnet medium; kapral = Opus low; szeregowy = Sonnet low.
-- Limit Fable jest ważniejszy niż limit tygodniowy: merytorykę robi Fable, resztę (kod, design, listy słów) Opus, a Fable weryfikuje.
+- Pilnować limitu **5-godzinnego** (tygodniowy jest mniej ważny). Pracować seriami: puścić serię, poczekać aż wszyscy skończą, nie dokładać nowych po drodze; druga seria mniejsza od pierwszej.
+- Konkurs wystrojów = kilka NIEDOKOŃCZONYCH prototypów (razem najwyżej ok. 30% kredytów na wygląd), potem dopracowanie tylko na bazie zwycięzcy.
+- Oszczędność: strony Bochenka czytać z dobrego tekstu (nowe rozpoznanie z oczyszczonych skanów), obrazy tylko w miejscach wątpliwych i do rycin – obrazy są kilka razy droższe.
 
 ## Saszetki łacińskie (zasada użytkownika, 21.12.2026)
 
@@ -106,4 +108,4 @@ W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o pro
 - Duże naczynie, o które nigdy nie pytano, a Bochenek opisuje je szeroko, dostaje przynajmniej jedną fiszkę z głównymi gałęziami.
 - 5–10% fiszek to ważne fakty (np. dwie kręgowe łączą się w podstawną). Żadnych przebiegów.
 - Fiszki z bazy mają znacznik „w bazie". Całość (tętnice i żyły) ma być do przerobienia w ok. 4 dni.
-- Podział robi Fable, kod i wkładanie na stronę Opus.
+- Podział i kod: Opus 5.6.
