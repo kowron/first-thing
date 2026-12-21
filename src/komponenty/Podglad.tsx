@@ -15,7 +15,7 @@ const MIN = 1;
 const MAX = 6;
 const KROK = 1.5;
 
-/** Okno tablicy dopasowuje się do proporcji zdjęcia, ale w rozsądnych granicach. */
+/** Okno stolika dopasowuje się do proporcji zdjęcia, ale w rozsądnych granicach. */
 const PROPORCJA_MIN = 1.2;
 const PROPORCJA_MAX = 1.9;
 
@@ -25,14 +25,11 @@ const START: Widok = { s: 1, x: 0, y: 0 };
 type Props = {
   src: string;
   alt: string;
-  /** Podpis ryciny na kartonie tablicy; pominięty, gdy undefined. */
+  /** Podpis pod zdjęciem, po lewej stronie listwy z powiększeniem. */
   podpis?: ReactNode;
-  /** Żywa pagina nad tablicą, np. „Tablica III · wybór z czterech”. */
-  naglowek?: ReactNode;
-  /** Element nałożony na karton (np. pieczęć po odpowiedzi). */
+  /** Element nałożony na okno (np. werdykt po odpowiedzi). */
   nakladka?: ReactNode;
-  /** Napis na bibułce ochronnej, która unosi się przy pojawieniu tablicy. */
-  bibulka?: ReactNode;
+  className?: string;
 };
 
 function powiekszenieTekst(s: number): string {
@@ -40,12 +37,11 @@ function powiekszenieTekst(s: number): string {
 }
 
 /**
- * Podgląd preparatu jako tablica atlasu: jasny karton ze śladem płyty, passe-partout,
- * okno o proporcjach zdjęcia („contain”), podpis ryciny i sterowanie powiększeniem
- * na listwie pod zdjęciem. Powiększanie kółkiem, uszczypnięciem, przyciskami
- * i dwuklikiem; przeciąganie przesuwa.
+ * Stolik mikroskopu: okno o proporcjach zdjęcia („contain”), w którym zdjęcie łapie
+ * ostrość przy każdej zmianie. Powiększanie kółkiem, uszczypnięciem, przyciskami
+ * i dwuklikiem; przeciąganie przesuwa. Listwa pod oknem: podpis i powiększenie.
  */
-export function Podglad({ src, alt, podpis, naglowek, nakladka, bibulka }: Props) {
+export function Podglad({ src, alt, podpis, nakladka, className }: Props) {
   const ramka = useRef<HTMLDivElement>(null);
   const [widok, setWidok] = useState<Widok>(START);
   const [ruch, setRuch] = useState(false);
@@ -59,7 +55,7 @@ export function Podglad({ src, alt, podpis, naglowek, nakladka, bibulka }: Props
     setWidok(START);
   }, [src]);
 
-  /** Ogranicza przesunięcie tak, by zdjęcie nie uciekło z ramki. */
+  /** Ogranicza przesunięcie tak, by zdjęcie nie uciekło z okna. */
   const ogranicz = useCallback((w: Widok): Widok => {
     const el = ramka.current;
     const s = Math.min(MAX, Math.max(MIN, w.s));
@@ -69,7 +65,7 @@ export function Podglad({ src, alt, podpis, naglowek, nakladka, bibulka }: Props
     return { s, x: Math.min(mx, Math.max(-mx, w.x)), y: Math.min(my, Math.max(-my, w.y)) };
   }, []);
 
-  /** Powiększa wokół punktu (współrzędne względem środka ramki). */
+  /** Powiększa wokół punktu (współrzędne względem środka okna). */
   const powieksz = useCallback(
     (w: Widok, nowaSkala: number, px = 0, py = 0): Widok => {
       const s2 = Math.min(MAX, Math.max(MIN, nowaSkala));
@@ -166,84 +162,75 @@ export function Podglad({ src, alt, podpis, naglowek, nakladka, bibulka }: Props
 
   const powiekszone = widok.s > 1.001;
   const p = proporcja?.src === src ? proporcja.p : undefined;
-  const stylRamki = p ? ({ '--proporcja': String(p) } as CSSProperties) : undefined;
+  const stylOkna = p ? ({ '--proporcja': String(p) } as CSSProperties) : undefined;
 
   return (
-    <div className="podglad">
-      {naglowek !== undefined && <div className="podglad__naglowek">{naglowek}</div>}
-      <figure className="podglad__karton">
-        <div className="podglad__passe">
-          <div
-            ref={ramka}
-            className={`podglad__ramka${brak ? ' podglad__ramka--pusta' : ''}${powiekszone ? ' podglad__ramka--powiekszone' : ''}${ruch ? ' podglad__ramka--ruch' : ''}`}
-            style={stylRamki}
-            onPointerDown={onPointerDown}
-            onPointerMove={onPointerMove}
-            onPointerUp={onPointerUp}
-            onPointerCancel={onPointerUp}
-            onDoubleClick={onDoubleClick}
-          >
-            <ZdjeciePreparatu
-              key={src}
-              className="podglad__obraz"
-              src={src}
-              alt={alt}
-              onBrak={setBrak}
-              onWymiary={onWymiary}
-              style={{ transform: `translate3d(${widok.x}px, ${widok.y}px, 0) scale(${widok.s})` }}
-            />
-            {!brak && <span className="podglad__polysk" aria-hidden="true" />}
-            {bibulka !== undefined && (
-              <span className="podglad__bibulka" aria-hidden="true">
-                <span>{bibulka}</span>
-              </span>
-            )}
-          </div>
+    <figure className={`stolik${className ? ` ${className}` : ''}`}>
+      <div
+        ref={ramka}
+        className={`stolik__okno${brak ? ' stolik__okno--puste' : ''}${powiekszone ? ' stolik__okno--powiekszone' : ''}${ruch ? ' stolik__okno--ruch' : ''}`}
+        style={stylOkna}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerUp}
+        onPointerCancel={onPointerUp}
+        onDoubleClick={onDoubleClick}
+      >
+        {/* Warstwa ostrości: każde nowe zdjęcie łapie ostrość, niezależnie od powiększenia. */}
+        <div key={src} className="stolik__ostrosc ostrzenie">
+          <ZdjeciePreparatu
+            className="stolik__obraz"
+            src={src}
+            alt={alt}
+            onBrak={setBrak}
+            onWymiary={onWymiary}
+            style={{ transform: `translate3d(${widok.x}px, ${widok.y}px, 0) scale(${widok.s})` }}
+          />
         </div>
-        {!brak && (
-          <div className="podglad__sterowanie" role="group" aria-label="Powiększenie">
-            <button
-              type="button"
-              className="podglad__przycisk"
-              onClick={przycisk((w) => powieksz(w, w.s / KROK))}
-              disabled={!powiekszone}
-              aria-label="Pomniejsz"
-              title="Pomniejsz"
-            >
-              <IkonaMinus rozmiar={18} />
-            </button>
-            <span className={`podglad__skala${powiekszone ? '' : ' podglad__skala--spoczynek'}`} aria-live="polite">
-              {powiekszenieTekst(widok.s)}
-            </span>
-            <button
-              type="button"
-              className="podglad__przycisk"
-              onClick={przycisk((w) => powieksz(w, w.s * KROK))}
-              disabled={widok.s >= MAX}
-              aria-label="Powiększ"
-              title="Powiększ"
-            >
-              <IkonaPlus rozmiar={18} />
-            </button>
-            <button
-              type="button"
-              className="podglad__przycisk"
-              onClick={przycisk(() => START)}
-              disabled={!powiekszone}
-              aria-label="Dopasuj do ramki"
-              title="Dopasuj"
-            >
-              <IkonaDopasuj rozmiar={18} />
-            </button>
-          </div>
-        )}
         {nakladka}
-        {podpis !== undefined && (
-          <figcaption className="podglad__podpis">
-            <span className="podglad__podpis-tekst">{podpis}</span>
-          </figcaption>
-        )}
-      </figure>
-    </div>
+      </div>
+      {(podpis !== undefined || !brak) && (
+        <div className="stolik__listwa">
+          {podpis !== undefined ? <figcaption className="stolik__podpis">{podpis}</figcaption> : <span />}
+          {!brak && (
+            <div className="stolik__sterowanie" role="group" aria-label="Powiększenie">
+              <button
+                type="button"
+                className="stolik__przycisk"
+                onClick={przycisk((w) => powieksz(w, w.s / KROK))}
+                disabled={!powiekszone}
+                aria-label="Pomniejsz"
+                title="Pomniejsz"
+              >
+                <IkonaMinus rozmiar={18} />
+              </button>
+              <span className={`stolik__skala liczby${powiekszone ? '' : ' stolik__skala--spoczynek'}`} aria-live="polite">
+                {powiekszenieTekst(widok.s)}
+              </span>
+              <button
+                type="button"
+                className="stolik__przycisk"
+                onClick={przycisk((w) => powieksz(w, w.s * KROK))}
+                disabled={widok.s >= MAX}
+                aria-label="Powiększ"
+                title="Powiększ"
+              >
+                <IkonaPlus rozmiar={18} />
+              </button>
+              <button
+                type="button"
+                className="stolik__przycisk"
+                onClick={przycisk(() => START)}
+                disabled={!powiekszone}
+                aria-label="Dopasuj do okna"
+                title="Dopasuj"
+              >
+                <IkonaDopasuj rozmiar={18} />
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+    </figure>
   );
 }

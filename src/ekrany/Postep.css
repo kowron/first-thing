@@ -1,725 +1,317 @@
-/* ===== Postęp: rejestr nauki ======================================== */
+/* ===== Postęp =========================================================== */
 
-.postep {
-  padding-top: 44px;
-}
-
-/* Karta tytułowa: tytuł po lewej, krótka nota po prawej, podwójna linia. */
-.postep__glowa {
-  position: relative;
+.bilans {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
-  align-items: end;
-  gap: 20px 48px;
-  padding-bottom: 28px;
-}
-
-.postep__glowa::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 5px;
-  border-top: 1.25px solid var(--tusz);
-  border-bottom: 0.75px solid var(--linia-mocna);
-  transform-origin: 0 50%;
-  animation: rysuj 1200ms var(--krzywa) both 120ms;
-}
-
-.postep__kicker {
-  margin-bottom: 16px;
-}
-
-.postep__tytul {
-  font-family: var(--szeryf);
-  font-weight: 500;
-  font-size: clamp(58px, 8.6vw, 128px);
-  line-height: 0.84;
-  letter-spacing: -0.03em;
-  animation: wynurz 1000ms var(--krzywa) backwards;
-}
-
-.postep__tytul em {
-  font-style: italic;
-  font-weight: 400;
-  color: var(--karmin);
-}
-
-.postep__opis {
-  padding-bottom: 6px;
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 17.5px;
-  line-height: 1.42;
-  color: var(--tusz-2);
-  text-wrap: pretty;
-  animation: pojaw 900ms var(--krzywa) backwards 220ms;
-}
-
-/* ===== Rejestr: trzy wielkie liczby i księgowa kolumna ============== */
-
-.rejestr {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
-  gap: 0 64px;
-  margin-top: 48px;
-}
-
-.rejestr__glowne {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.rejestr__pozycja {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  padding: 2px 28px 0;
-  border-left: 0.75px solid var(--linia-mocna);
-  animation: pojaw 800ms var(--krzywa) backwards;
-}
-
-.rejestr__pozycja:first-child {
-  padding-left: 0;
-  border-left: 0;
-}
-
-.rejestr__etykieta {
-  display: flex;
-  align-items: center;
   gap: 10px;
-  font-family: var(--tekst);
-  font-size: 12.5px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  max-width: 56rem;
+  margin-bottom: 56px;
+}
+
+.bilans__zdanie {
+  font-size: var(--t2);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  font-variation-settings: 'SHRP' 70;
+}
+
+.bilans__zdanie strong {
+  font-weight: 800;
+  font-variation-settings: 'SHRP' 100;
+}
+
+.bilans__fiszki {
+  font-size: var(--t1);
   color: var(--tusz-2);
 }
-
-.rejestr__liczba {
-  font-family: var(--szeryf);
-  font-size: clamp(88px, 10.4vw, 156px);
-  font-weight: 500;
-  font-style: italic;
-  line-height: 0.78;
-  letter-spacing: -0.04em;
-  font-variant-numeric: lining-nums;
-}
-
-.rejestr__pozycja--opanowany .rejestr__liczba {
-  color: var(--zielen);
-}
-
-.rejestr__pozycja--nauka .rejestr__liczba {
-  color: var(--zloto-tusz);
-}
-
-.rejestr__pozycja--nowy .rejestr__liczba {
-  color: var(--tusz);
-}
-
-/* Zero pisane cienko i blado — jeszcze nie wpisane do rejestru. */
-.rejestr__pozycja .rejestr__liczba--zero {
-  font-weight: 300;
-  color: var(--tusz-3);
-}
-
-/* Kolumna księgowa: pozycje z kropkami prowadzącymi do liczby. */
-.rejestr__poboczne {
-  align-self: end;
-  margin: 0;
-  border-top: 1.25px solid var(--tusz);
-  animation: pojaw 800ms var(--krzywa) backwards 380ms;
-}
-
-.rejestr__poboczne > div {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  padding: 13px 0 11px;
-  border-bottom: 0.75px solid var(--linia);
-}
-
-.rejestr__poboczne > div::after {
-  content: '';
-  order: 1;
-  flex: 1 1 16px;
-  min-width: 16px;
-  height: 5px;
-  background-image: radial-gradient(circle, var(--tusz-3) 0.85px, transparent 1.2px);
-  background-size: 8px 5px;
-  background-position: 0 100%;
-  background-repeat: repeat-x;
-  opacity: 0.75;
-}
-
-.rejestr__poboczne dt {
-  order: 0;
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 17.5px;
-  color: var(--tusz-2);
-}
-
-.rejestr__poboczne dd {
-  order: 2;
-  font-family: var(--szeryf);
-  font-size: 30px;
-  font-weight: 500;
-  line-height: 1;
-  color: var(--tusz);
-}
-
-/* Podziałka: tor z kreską na każdą tablicę i skala pod spodem. */
-.rejestr__pasek {
-  grid-column: 1 / -1;
-  margin-top: 44px;
-}
-
-.rejestr__pasek .pasek-stanow__tor {
-  height: 14px;
-}
-
-.rejestr__skala {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 8px;
-  font-family: var(--tekst);
-  font-size: 12px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--tusz-2);
-  font-variant-numeric: lining-nums;
-}
-
-/* Pusty rejestr: nota na marginesie, z karminową kreską. */
-.rejestr__pusto {
-  grid-column: 1 / -1;
-  max-width: 46em;
-  margin-top: 26px;
-  padding-left: 18px;
-  border-left: 2px solid var(--karmin);
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 18px;
-  line-height: 1.45;
-  color: var(--tusz-2);
-  text-wrap: pretty;
-}
-
-/* ===== Sekcje ======================================================== */
 
 .postep__sekcja {
-  margin-top: 104px;
-}
-
-.postep__sekcja-glowa {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
-  align-items: end;
-  gap: 12px 48px;
+  gap: 20px;
+  margin-bottom: 64px;
 }
 
-.postep__sekcja-glowa .sekcja-opis {
-  margin: 0;
-  padding-bottom: 4px;
-  font-style: italic;
-  text-wrap: pretty;
-}
-
-/* ===== Pudełka: kartonowe tace z dołkami na szkiełka ================= */
-
-.pudelka {
-  margin-top: 30px;
-  border-top: 1.25px solid var(--tusz);
-}
-
-.pudelko-zajec {
+.postep__glowa-sekcji {
   display: grid;
-  grid-template-columns: 64px minmax(0, 290px) minmax(0, 1fr) 112px;
-  align-items: center;
-  gap: 0 28px;
-  padding: 20px 0;
-  border-bottom: 0.75px solid var(--linia-mocna);
-}
-
-.pudelko-zajec__numer {
-  text-align: right;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 34px;
-  line-height: 1;
-  color: var(--karmin);
-}
-
-.pudelko-zajec__tytul {
-  font-family: var(--szeryf);
-  font-weight: 500;
-  font-size: 28px;
-  line-height: 1.08;
-  letter-spacing: -0.008em;
-  text-wrap: balance;
-}
-
-/* Taca: wgłębiony karton; każdy dołek mieści jedno szkiełko. */
-.taca {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 6px;
-  width: fit-content;
-  max-width: 100%;
-  padding: 0 7px;
-  border-radius: 4px;
-  background: linear-gradient(180deg, #ede4d6, #e7dccb);
-  box-shadow:
-    inset 0 1px 3px rgba(70, 45, 35, 0.2),
-    inset 0 0 0 0.75px rgba(150, 125, 100, 0.45),
-    0 1px 0 rgba(255, 255, 255, 0.9);
-}
-
-.taca__dolek {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 66px;
-  height: 46px;
-  isolation: isolate;
-}
-
-.taca__dolek::before {
-  content: '';
-  position: absolute;
-  inset: 9px 0;
-  z-index: -1;
-  border-radius: 2px;
-  background: linear-gradient(180deg, #ddd0bc, #e4d9c8);
-  box-shadow:
-    inset 0 1.5px 2px rgba(70, 45, 35, 0.32),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.55);
-}
-
-.taca__dolek .szkielko {
-  filter: drop-shadow(0 1px 0.5px rgba(70, 45, 35, 0.3));
-  transition:
-    transform 420ms var(--krzywa),
-    filter 420ms var(--krzywa);
-}
-
-.taca__dolek:hover .szkielko {
-  transform: translateY(-4px) rotate(-1.5deg);
-  filter: drop-shadow(0 6px 5px rgba(70, 45, 35, 0.28));
-}
-
-.taca__dolek:active .szkielko {
-  transform: translateY(-1px);
-  transition-duration: 120ms;
-}
-
-.taca__dolek:focus-visible {
-  outline-offset: -1px;
-  box-shadow: none;
-}
-
-.taca--pusta {
-  padding: 12px 16px;
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 16px;
-  color: var(--tusz-2);
-}
-
-.pudelko-zajec__licznik {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
   gap: 6px;
-  text-align: right;
 }
 
-.pudelko-zajec__ulamek {
-  display: flex;
-  align-items: baseline;
-  gap: 4px;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-variant-numeric: lining-nums;
-}
-
-.pudelko-zajec__ile {
-  font-size: 46px;
-  font-weight: 500;
-  line-height: 0.8;
-  color: var(--zielen);
-}
-
-.pudelko-zajec__ile--zero {
-  font-weight: 300;
-  color: var(--tusz-3);
-}
-
-.pudelko-zajec__z {
-  font-size: 22px;
-  color: var(--tusz-2);
-}
-
-.pudelko-zajec__opis {
-  font-family: var(--tekst);
-  font-size: 11.5px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--tusz-2);
-}
-
-/* Pełne pudełko: złocony ułamek — jedno z niewielu miejsc ze złotem. */
-.pudelko-zajec--pelne .pudelko-zajec__ile,
-.pudelko-zajec--pelne .pudelko-zajec__z {
-  background: var(--folia);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  font-weight: 600;
-}
-
-.pudelko-zajec--pelne .pudelko-zajec__opis {
-  color: var(--zloto-tusz);
-}
-
-/* ===== Najczęściej mylone: przypisy z ryciną ======================== */
-
-.mylone {
-  margin-top: 30px;
-  border-top: 1.25px solid var(--tusz);
-}
-
-.mylone > li {
-  animation: pojaw 700ms var(--krzywa) backwards;
-}
-
-.mylony {
+/* Preparaty według ćwiczeń: ostrość zdjęcia = poziom opanowania. */
+.ostrosci {
   display: grid;
-  grid-template-columns: 36px 128px minmax(0, 1fr) auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1.5px solid var(--tusz);
+}
+
+.ostrosci__wiersz {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--linia);
+}
+
+.ostrosci__zajecia {
+  display: grid;
+  grid-template-columns: 2.1ch minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+
+.ostrosci__nr {
+  font-size: var(--t2);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variation-settings: 'SHRP' 100;
+  font-variant-numeric: tabular-nums;
+}
+
+.ostrosci__tytul {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.ostrosci__ile {
+  margin-top: 4px;
+  font-size: 0.9375rem;
+  color: var(--tusz-2);
+}
+
+.ostrosci__preparaty {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 16px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.preparat-ostrosc {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  color: var(--tusz);
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.preparat-ostrosc:focus-visible {
+  outline-offset: 4px;
+}
+
+.preparat-ostrosc__zdjecie {
+  aspect-ratio: 4 / 3;
+  border-radius: 3px;
+}
+
+.preparat-ostrosc__zdjecie img {
+  mix-blend-mode: multiply;
+}
+
+.preparat-ostrosc__nazwa {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  hyphens: auto;
+}
+
+.preparat-ostrosc:hover .preparat-ostrosc__nazwa {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.2em;
+}
+
+.preparat-ostrosc__blad {
+  justify-self: start;
+  padding: 2px 6px;
+  border-radius: 2px;
+  background: var(--eozyna-mgla);
+  color: var(--eozyna);
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+/* Fiszki. */
+.postep-talie {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.postep-talia {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
-  gap: 0 26px;
-  padding: 16px 0;
-  border-bottom: 0.75px solid var(--linia-mocna);
+  gap: 18px;
+  min-height: 76px;
+  padding: 8px 10px;
+  border-radius: 3px;
   color: var(--tusz);
   text-decoration: none;
 }
 
-.mylony:hover {
-  color: var(--tusz);
+.postep-talia:hover {
+  background: var(--szklo-jasne);
 }
 
-.mylony__nr {
-  align-self: start;
-  padding-top: 4px;
-  text-align: right;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 600;
-  font-size: 26px;
-  line-height: 1;
-  color: var(--karmin);
-  font-variant-numeric: lining-nums;
+.postep-talia__tekst {
+  display: grid;
+  gap: 2px;
+}
+
+.postep-talia__tytul {
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.postep-talia__stan {
+  font-size: 0.9375rem;
+  color: var(--tusz-2);
+}
+
+/* Najczęściej mylone. */
+.mylone {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1.5px solid var(--tusz);
+}
+
+.mylony {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--linia);
+  color: var(--tusz);
+  text-decoration: none;
+}
+
+.mylony:hover .mylony__nazwa {
+  text-decoration: underline;
 }
 
 .mylony__miniatura {
   position: relative;
   display: block;
-  padding: 5px;
-  border-radius: 2px;
-  background: var(--papier-jasny);
-  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.3);
-  transition:
-    transform 500ms var(--krzywa),
-    box-shadow 500ms var(--krzywa);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--szklo-jasne);
 }
 
-.mylony__miniatura > .pusty-obraz,
-.mylony__miniatura > img {
-  position: relative;
-  inset: auto;
+.mylony__miniatura img {
   width: 100%;
-  aspect-ratio: 3 / 2;
+  height: 100%;
   object-fit: cover;
-  box-shadow: 0 0 0 1px rgba(60, 35, 30, 0.14);
-}
-
-.mylony__miniatura > img {
-  display: block;
-}
-
-.mylony:hover .mylony__miniatura {
-  transform: translateY(-3px);
-  box-shadow: var(--cien-wysoki), 0 0 0 0.75px rgba(150, 125, 100, 0.34);
+  mix-blend-mode: multiply;
 }
 
 .mylony__tresc {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+  display: grid;
+  gap: 2px;
   min-width: 0;
 }
 
 .mylony__nazwa {
-  font-family: var(--szeryf);
-  font-size: 26px;
-  font-weight: 500;
-  line-height: 1.1;
-  text-wrap: balance;
-  transition: color var(--ruch);
-}
-
-.mylony:hover .mylony__nazwa {
-  color: var(--karmin);
+  font-weight: 700;
+  line-height: 1.3;
 }
 
 .mylony__z {
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 16.5px;
-  line-height: 1.35;
+  font-size: 0.9375rem;
+  line-height: 1.4;
   color: var(--tusz-2);
 }
 
 .mylony__licznik {
-  display: flex;
-  align-items: baseline;
-  gap: 7px;
-  font-family: var(--tekst);
-  font-size: 12px;
-  font-weight: 560;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--tusz-2);
+  font-weight: 650;
+  color: var(--eozyna);
   white-space: nowrap;
 }
 
-.mylony__ile {
-  font-family: var(--szeryf);
-  font-size: 32px;
-  font-style: italic;
-  font-weight: 600;
-  letter-spacing: 0;
-  line-height: 1;
-  color: var(--karmin);
-  font-variant-numeric: lining-nums;
-}
-
-/* Pusta lista pomyłek: spokojna nota zamiast tabeli. */
-.mylone-pusto {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 18px;
-  margin-top: 30px;
-  padding-top: 22px;
-  border-top: 1.25px solid var(--tusz);
-}
-
-.mylone-pusto__tytul {
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 30px;
-  line-height: 1.1;
-  color: var(--tusz);
-}
-
-.mylone-pusto__opis {
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 18px;
-  color: var(--tusz-2);
-}
-
-/* ===== Zerowanie: cicha stopka strony ================================ */
-
+/* Zerowanie. */
 .zerowanie {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 20px 40px;
-  margin-top: 112px;
-  padding-top: 26px;
-  border-top: 0.75px solid var(--linia-mocna);
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding: 24px 0 0;
+  border-top: 1.5px solid var(--linia);
+}
+
+.zerowanie__tekst {
+  display: grid;
+  gap: 6px;
+  max-width: 40rem;
 }
 
 .zerowanie__tytul {
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 30px;
-  line-height: 1.1;
+  font-size: var(--t1);
 }
-
-.zerowanie__opis {
-  margin-top: 6px;
-  font-size: 17px;
-  line-height: 1.45;
-  color: var(--tusz-2);
-}
-
-/* ===== Węższe ekrany ================================================ */
 
 @media (max-width: 1099px) {
-  .rejestr {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
-  }
-  .rejestr__pasek {
-    margin-top: 0;
-  }
-  .rejestr__poboczne {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0 28px;
-  }
-  .pudelko-zajec {
-    grid-template-columns: 56px minmax(0, 1fr) 104px;
-    gap: 14px 24px;
-  }
-  .pudelko-zajec__numer {
-    align-self: start;
-    padding-top: 2px;
-  }
-  .taca {
-    grid-column: 2 / 4;
-    grid-row: 2;
-  }
-  .pudelko-zajec__licznik {
-    grid-column: 3;
-    grid-row: 1;
-  }
-}
-
-@media (max-width: 899px) {
-  .postep__glowa,
-  .postep__sekcja-glowa {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .postep__opis {
-    max-width: 36em;
+  .ostrosci__wiersz {
+    grid-template-columns: 200px minmax(0, 1fr);
   }
 }
 
 @media (max-width: 719px) {
-  .postep {
-    padding-top: 26px;
+  .bilans {
+    margin-bottom: 44px;
   }
-  .postep__glowa {
-    gap: 14px;
-    padding-bottom: 22px;
+
+  .bilans__zdanie {
+    font-size: var(--t1);
   }
-  .postep__opis {
-    font-size: 17px;
+
+  .bilans__fiszki {
+    font-size: 1.0625rem;
   }
-  .rejestr {
-    margin-top: 30px;
-    gap: 28px;
-  }
-  .rejestr__glowne {
-    grid-template-columns: minmax(0, 1fr);
-    border-top: 1.25px solid var(--tusz);
-  }
-  .rejestr__pozycja {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px 0;
-    border-left: 0;
-  }
-  .rejestr__pozycja + .rejestr__pozycja {
-    border-top: 0.75px solid var(--linia-mocna);
-  }
-  .rejestr__liczba {
-    font-size: 68px;
-  }
-  .rejestr__poboczne {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .rejestr__poboczne dd {
-    font-size: 26px;
-  }
-  .rejestr__pusto {
-    margin-top: 0;
-    font-size: 17px;
-  }
+
   .postep__sekcja {
-    margin-top: 72px;
+    margin-bottom: 48px;
   }
-  .pudelka {
-    margin-top: 22px;
+
+  .ostrosci__wiersz {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 18px 0;
   }
-  .pudelko-zajec {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    align-items: baseline;
-    gap: 12px 12px;
-    padding: 16px 0 18px;
+
+  .ostrosci__preparaty {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 8px;
   }
-  .pudelko-zajec__numer {
-    min-width: 1.3em;
-    padding-top: 0;
-    font-size: 28px;
+
+  .preparat-ostrosc__nazwa {
+    font-size: 0.8125rem;
   }
-  .pudelko-zajec__tytul {
-    font-size: 24px;
+
+  .postep-talie {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .taca {
-    grid-column: 1 / -1;
-    padding: 0 5px;
-    gap: 0 4px;
-  }
-  .taca__dolek {
-    width: 60px;
-  }
-  .pudelko-zajec__licznik {
-    grid-column: 3;
-  }
-  .pudelko-zajec__ile {
-    font-size: 36px;
-  }
-  .pudelko-zajec__z {
-    font-size: 19px;
-  }
-  .pudelko-zajec__opis {
-    display: none;
-  }
+
   .mylony {
-    grid-template-columns: 22px 92px minmax(0, 1fr);
-    gap: 4px 14px;
-    padding: 14px 0;
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 6px 14px;
   }
-  .mylony__nr {
-    font-size: 22px;
-  }
-  .mylony__tresc {
-    grid-column: 3;
-  }
+
   .mylony__licznik {
-    grid-column: 3;
+    grid-column: 2;
+    font-size: 0.9375rem;
   }
-  .mylony__ile {
-    font-size: 24px;
-  }
-  .mylony__nazwa {
-    font-size: 21px;
-  }
-  .mylony__z {
-    font-size: 15.5px;
-  }
-  .mylone-pusto__tytul {
-    font-size: 26px;
-  }
-  .zerowanie {
-    margin-top: 80px;
-  }
+
   .zerowanie .przycisk {
     width: 100%;
   }

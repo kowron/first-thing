@@ -10,7 +10,7 @@ function Ikona({ rozmiar = 20, children, ...reszta }: P) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1.8}
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
@@ -21,6 +21,39 @@ function Ikona({ rozmiar = 20, children, ...reszta }: P) {
     </svg>
   );
 }
+
+/** Rozpoznawanie: narożniki kadru z punktem ostrości. */
+export const IkonaRozpoznawanie = (p: P) => (
+  <Ikona {...p}>
+    <path d="M4 8.5V5.5A1.5 1.5 0 015.5 4h3M15.5 4h3A1.5 1.5 0 0120 5.5v3M20 15.5v3a1.5 1.5 0 01-1.5 1.5h-3M8.5 20h-3A1.5 1.5 0 014 18.5v-3" />
+    <circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none" />
+  </Ikona>
+);
+
+/** Fiszki: dwie karty, jedna na drugiej. */
+export const IkonaFiszki = (p: P) => (
+  <Ikona {...p}>
+    <rect x="3.5" y="7.5" width="13" height="12" rx="1.5" />
+    <path d="M7.5 4.5h11a2 2 0 012 2v9" />
+  </Ikona>
+);
+
+/** Atlas: siatka preparatów. */
+export const IkonaAtlas = (p: P) => (
+  <Ikona {...p}>
+    <rect x="4" y="4" width="7" height="7" rx="1" />
+    <rect x="13" y="4" width="7" height="7" rx="1" />
+    <rect x="4" y="13" width="7" height="7" rx="1" />
+    <rect x="13" y="13" width="7" height="7" rx="1" />
+  </Ikona>
+);
+
+/** Postęp: trzy kreski rosnące jak ostrość. */
+export const IkonaPostep = (p: P) => (
+  <Ikona {...p}>
+    <path d="M5 19.5v-5M12 19.5V9.5M19 19.5V4.5" />
+  </Ikona>
+);
 
 export const IkonaZamknij = (p: P) => (
   <Ikona {...p}>
@@ -53,39 +86,6 @@ export const IkonaSzukaj = (p: P) => (
     <path d="M20 20l-4.2-4.2" />
   </Ikona>
 );
-export const IkonaGraj = (p: P) => (
-  <Ikona {...p}>
-    <circle cx="12" cy="12" r="8.5" />
-    <circle cx="12" cy="12" r="5" strokeWidth={1} />
-    <path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3" />
-  </Ikona>
-);
-export const IkonaAtlas = (p: P) => (
-  <Ikona {...p}>
-    <path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z" />
-    <path d="M12 6.5v13" />
-  </Ikona>
-);
-export const IkonaStrzalka = (p: P) => (
-  <Ikona {...p}>
-    <path d="M4 12h15M14 6.5l5.5 5.5-5.5 5.5" />
-  </Ikona>
-);
-export const IkonaPostep = (p: P) => (
-  <Ikona {...p}>
-    <path d="M5 19V13M12 19V8M19 19V4.5" />
-  </Ikona>
-);
-export const IkonaSeria = (p: P) => (
-  <Ikona {...p}>
-    <path
-      d="M12 3.5l2.35 4.9 5.15.65-3.8 3.6.95 5.1L12 15.3l-4.65 2.45.95-5.1-3.8-3.6 5.15-.65z"
-      fill="currentColor"
-      stroke="currentColor"
-      strokeWidth={1.2}
-    />
-  </Ikona>
-);
 export const IkonaWstecz = (p: P) => (
   <Ikona {...p}>
     <path d="M14.5 6l-6 6 6 6" />
@@ -106,5 +106,12 @@ export const IkonaOko = (p: P) => (
   <Ikona {...p}>
     <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" />
     <circle cx="12" cy="12" r="3" />
+  </Ikona>
+);
+/** Odwracanie karty: łuk ze strzałką. */
+export const IkonaObroc = (p: P) => (
+  <Ikona {...p}>
+    <path d="M4.5 13.5a7.5 7.5 0 0012.9 3.4M19.5 10.5A7.5 7.5 0 006.6 7.1" />
+    <path d="M17.6 20.6l-.2-3.7 3.7-.2M6.4 3.4l.2 3.7-3.7.2" />
   </Ikona>
 );

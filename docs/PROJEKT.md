@@ -1,7 +1,7 @@
-# Szkiełko — gra w rozpoznawanie preparatów histologicznych
+# Szkiełko — rozpoznawanie preparatów histologicznych i fiszki
 
 Plan projektu. Ten dokument jest źródłem prawdy dla wyglądu i zachowania aplikacji.
-Nazwa „Szkiełko" jest robocza.
+Nazwa „Szkiełko” jest robocza.
 
 ## 1. Cel
 
@@ -33,202 +33,290 @@ obrazów + dopisanie wpisu w jednym pliku danych.
 
 ## 3. Język wizualny
 
-### Idea
+### Idea: ostrość
 
-Szkiełko wygląda jak drukowany atlas naukowy: arkusze w kolorze kości słoniowej z ziarnem
-i miękkim światłem, typografia w roli głównej, kilka mocnych atramentów użytych oszczędnie
-i zdjęcia preparatów oprawione jak tablice w książce. Jedyne fotografie w aplikacji to zdjęcia
-preparatów z `public/preparaty/`. Poza nimi materiałem są wyłącznie krój pisma, papier, kolor,
-linie, ramki, abstrakcyjne światło i ruch — żadnych ilustracji ani rysunków udających tkanki.
-Paleta jest jasna; trybu ciemnego nie ma.
+Histologii uczy się przy śrubie mikrometrycznej: na początku każdy preparat to różowa plama,
+a z czasem ta sama plama robi się tkanką. Szkiełko jest zbudowane na tym jednym ruchu —
+łapaniu ostrości.
+
+- **Zdjęcie łapie ostrość**, kiedy się pojawia: klasa `.ostrzenie` w `src/style/podstawy.css`
+  (rozmycie 14 px → 0 i lekkie przybliżenie, 900 ms). Tak wchodzi każde nowe zdjęcie w grze
+  i w atlasie, każda nowa fiszka i oba kadry na Starcie. Tytuł Startu, wynik rundy i koniec
+  sesji fiszek robią to samo z pismem (`.ostrzenie-pisma`: rozmycie i oś SHRP od 0 do 100).
+- **Ostrość znaczy opanowanie.** Tam, gdzie zdjęcie jest znacznikiem postępu, jego ostrość
+  mówi, jak pewnie rozpoznajesz preparat: poziom 0–3 to rozmycie 6 / 3,2 / 1,4 / 0 px
+  (`--rozmycie-0` … `--rozmycie-3`). Tak działają: pasek ostrości na Starcie (jeden pasek
+  na preparat), kafle ćwiczeń w Rozpoznawaniu, miniatury w Postępie, wierzch talii fiszek
+  (ostrzejszy, gdy umiesz więcej kart) i pasek rundy w podsumowaniu (ostre — trafienia,
+  rozmyte — pomyłki). Tam, gdzie się uczysz (gra, atlas, fiszka), zdjęcie jest zawsze ostre.
+  Ostrość nigdy nie jest jedynym nośnikiem informacji: obok stoi liczba, słowo albo miernik
+  z trzech kresek.
+- **Zdjęcia są gwiazdą i źródłem koloru.** Interfejs jest biały, z granatowym atramentem
+  i jednym jaskrawym kolorem — żółtym światłem lampy. Zdjęcie leży na „stoliku”
+  (`--szklo-jasne`) z mieszaniem `multiply`, więc białe tło zdjęcia zlewa się ze stolikiem,
+  a barwienie zostaje.
+- **Ton**: jasno i z przymrużeniem oka („Na początku wszystko jest różowe.”, „Pudło”,
+  „Tym razem nie.”), ale bez infantylizmu.
+- Jedyne fotografie w aplikacji to pliki z `public/preparaty/`. Żadnych ilustracji, rysunków
+  udających tkanki czy komórki, zdjęć stockowych ani obrazów z zewnętrznych adresów. Wolno:
+  proste ikony funkcyjne i abstrakcyjne kształty (np. znak szkiełka w logo i favikonie:
+  prostokąt, żółta etykieta, różowa plamka). Zdjęć nie przycina się, nie przerabia ani nie
+  zmienia im nazw na dysku. Wiele ma nadrukowane opisy struktur — to znana sprawa.
+- Tylko jasny motyw; trybu ciemnego nie ma.
 
 ### Kolory (zmienne CSS w `:root`, `src/style/podstawy.css`)
 
 | Zmienna | Wartość | Zastosowanie |
 |---|---|---|
-| `--papier` | `#faf5ec` | kolor papieru (tło `html`, wypełnienia) |
-| `--papier-tlo` | `#faf6ee` | podkład „światła na papierze” pod stroną i pod listwami |
-| `--papier-jasny` | `#fffdf8` | karton passe-partout, arkusze, wklejki, szkiełka |
-| `--papier-2` | `#f3ebdf` | tor przełącznika, pola nieaktywne |
-| `--papier-3` | `#e9dfd0` | etykieta na znaczniku szkiełka |
-| `--tusz` | `#231828` | tekst główny — śliwkowa czerń, nigdy czysta czerń |
-| `--tusz-2` | `#54445a` | tekst pomocniczy, kapitaliki |
-| `--tusz-3` | `#6b5b68` | podpisy, kropki prowadzące (kontrast ≥ 4,5:1 na papierze) |
-| `--linia` | `#ddd0c2` | cienkie linie podziału |
-| `--linia-mocna` | `#b5a291` | druga kreska podwójnej linii, obwódki tablic |
-| `--karmin` | `#a3123f` | kolor główny: przyciski, numery rozdziałów, zaznaczenie, fokus, „do powtórki” |
-| `--karmin-ciemny` | `#850d33` | najechanie i wciśnięcie |
-| `--karmin-mgla` | `#f6dfe3` | zaznaczenie tekstu, jasne tła |
-| `--zielen` | `#23634a` | dobra odpowiedź, „opanowane” |
-| `--zloto`, `--zloto-tusz`, `--zloto-mgla` | `#b4862c`, `#7a560e`, `#f5e9cf` | „w nauce” i seria trafień (`--zloto-tusz` dla tekstu) |
-| `--folia`, `--folia-obrecz` | gradienty złota | złocenie — tylko obręcz lupy, medal wyniku i licznik pełnego pudełka |
+| `--pole` | `#ffffff` | tło strony i kart |
+| `--tusz` | `#241a57` | tekst, główne przyciski, kontur fokusu (na bieli 15,4:1) |
+| `--tusz-2` | `#5c5683` | tekst pomocniczy, nieaktywne pozycje nawigacji (6,7:1) |
+| `--tusz-wcisniety` | `#3a2f7c` | najechanie na główny przycisk |
+| `--lampa` | `#ffdc4a` | światło lampy: „to jest teraz oświetlone” (zob. zasady) |
+| `--lampa-jasna` | `#ffe98c` | spokojniejsze światło: notka „Nazwy są ukryte” w atlasie |
+| `--eozyna` | `#be1f57` | zła odpowiedź, „jeszcze nie”, „ostatnio pomyłka” (6,0:1) |
+| `--eozyna-mgla` | `#fde6ee` | tło złej odpowiedzi |
+| `--zielen` | `#0f7a50` | dobra odpowiedź, „umiem” (5,4:1) |
+| `--zielen-mgla` | `#e3f6ec` | tło dobrej odpowiedzi |
+| `--szklo` | `#ecebf5` | puste segmenty pasków, tory |
+| `--szklo-jasne` | `#f6f5fb` | stolik pod zdjęciem, najechanie na wiersz |
+| `--linia` | `#dedcec` | linie podziału, obwódki kart |
+| `--linia-mocna` | `#8e89ae` | obwódki pól i przycisków drugiego rzędu, przerywana ramka pustego miejsca |
 
 Zasady:
-- Nasycony kolor tylko w akcjach, numerach i informacji zwrotnej; zdjęcie preparatu zawsze
-  wygrywa kolorem. Jasny tekst tylko na karminie (i na tuszu w odnośniku „przejdź do treści”).
-- Kontrast tekstu min. 4,5:1, widoczny fokus (`:focus-visible`: karminowy kontur 2 px
-  z odstępem i jasną obwódką), cele dotyku min. 44 px.
+- **Lampa = „oświetlone”**: aktywna pozycja nawigacji, wybrany filtr i kafel, bieżący segment
+  w pasku rundy i sesji, wybrana miniatura, tył fiszki, zaznaczenie tekstu. Zawsze razem
+  z drugim sygnałem (atramentowa kreska u dołu, obwódka, ptaszek, `aria-current` /
+  `aria-pressed`), nigdy jako jedyna informacja. Na lampie tylko atrament (11,5:1).
+- **Eozyna i zieleń tylko w informacji zwrotnej** (dobrze / źle, umiem / jeszcze nie,
+  ostatnio pomyłka), zawsze z ikoną (✓ / ×) i słowem.
+- Biały tekst tylko na atramencie, eozynie i zieleni.
+- Kontrast tekstu min. 4,5:1. Fokus z klawiatury: atramentowy kontur 2,5 px z odstępem 3 px
+  (`:focus-visible`), widoczny na bieli, lampie i zdjęciach.
 
 ### Typografia
 
-- **Cormorant Garamond** (`--szeryf`, zmienna, z kursywą): tytuły w dużych stopniach, numery
-  rozdziałów, liczby w statystykach, odpowiedzi i nazwy preparatów. Drugie słowo tytułu
-  kursywą w karminie („Atlas *preparatów*”, „Rejestr *postępu*”, „Errata *do powtórki*”).
-- **EB Garamond** (`--tekst`, zmienna, z kursywą): tekst, podpisy rycin, kapitaliki
-  (wersaliki 12,5 px, rozstrzelone 0,16 em, waga 560).
-- Obie hostowane lokalnie przez `@fontsource-variable/*`.
-- Cyfry nautyczne (`oldstyle-nums`) w tekście i spisie, tabelaryczne w statystykach.
-- Elementy książki: inicjał na starcie, żywa pagina z podwójną linią, folio „Tablica 12 z 33”,
-  podpisy „Ryc. 1a.” z numerem kapitalikami, liczby rzymskie rozdziałów.
-- Polska drobna typografia: cudzysłowy „ ”, półpauza i pauza, twarda spacja po
-  jednoliterowych słowach. Teksty z danych przechodzą przez `sierotki()`
-  (`src/komponenty/typografia.ts`): myślnik i kropka środkowa nie zaczynają wiersza, skrót
-  trzyma się liczby („s. 65”), liczba rzymska — poprzedniego słowa, złożenia z łącznikiem
-  („Vatera-Pacciniego”) nie łamią się na łączniku.
+- Jeden krój: **Geologica** (zmienny, `@fontsource-variable/geologica`). Własna deklaracja
+  `@font-face` w `src/style/pismo.css` sprawia, że do `dist/` trafiają tylko podzbiory latin
+  i latin-ext. Używane osie: grubość i **SHRP** (ostrość kształtu liter).
+- Oś SHRP to typograficzne echo idei: tytuły i liczby mają `SHRP 100` (ostre zakończenia),
+  drobne etykiety i klawisze — mniej, tekst ciągły — miękki krój.
+- Skala typograficzna 1,25: `--t-1` … `--t7` (13,6–81 px). Tytuły stron grube (800),
+  z ciasnym rozstrzałem; liczby w licznikach tabelaryczne (`.liczby`).
+- Polska drobna typografia: cudzysłowy „ ”, półpauza, twarde spacje po jednoliterowych
+  słowach. Teksty z danych przechodzą przez `sierotki()` (`src/komponenty/typografia.ts`).
+  Nazwa wstawiona w środek zdania dostaje małą tylko pierwszą literę (`malaPierwsza()`),
+  więc nazwiska zostają wielką literą („Vatera-Pacciniego”).
 
-### Materiały
+### Kształty
 
-- **Papier.** `body::before` to światło (`--swiatlo`: ciepła jasność z lewej góry, fiolet,
-  róż i słoma w odległych rogach) na `--papier-tlo`; `body::after` to faktura (`--chmury`
-  i `--ziarno`, szum SVG, mnożenie). Listwy przyklejone do brzegu okna (żywa pagina, pasek
-  rundy, dolna nawigacja) mają ten sam papier w skali okna, więc treść chowa się pod nimi
-  bez smug.
-- **Linie.** Podwójna linia (1,25 px tuszu + 0,75 px `--linia-mocna`) pod paginą i tytułami;
-  kropki prowadzące jak w spisie treści — zaczynają się tam, gdzie kończy się ostatni wiersz
-  tytułu (`.prowadnica` w rodzicu `.z-prowadnica`).
-- **Tablice.** Zdjęcie naklejone na karton `--papier-jasny` z wytłoczonym śladem płyty
-  i passe-partout; warstwowe cienie `--cien-kartka` / `--cien-wysoki` (światło z lewej góry).
-  Prawie bez zaokrągleń — to arkusze, nie karty aplikacji.
-- **Zakładki i wstążki.** Indeks na krawędzi (zakładki z liczbami rzymskimi) w atlasie,
-  karminowa wstążka nad aktywną pozycją nawigacji i przy zaznaczonych rozdziałach.
-- **Szkiełko** (komponent `Szkielko`): szkiełko mikroskopowe 3:1 z etykietą i plamką
-  w kolorze stanu (zielona — opanowany, złota — w nauce, pusta — nowy; karminowa kropka —
-  ostatnia pomyłka). Służy jako znacznik postępu i wypełnia „pudełka”.
+- Promień 3 px wszędzie — przyciski, pola, kafle, stolik. Jedyny wyjątek to fiszka: 12 px
+  i miękki cień, bo to jedyny przedmiot, który bierze się do ręki (stosy talii: 6 px).
+- Linie: 1 px `--linia` między wierszami, 1,5 px atramentu pod nagłówkami tabel.
+- Pusty stan (np. kolumna pytań bez treści): przerywana ramka `--linia-mocna` i dwa zdania.
 
 ### Ruch
 
-- Przejście między ekranami: kartka odsłania się od prawego brzegu, a wzdłuż krawędzi
-  przesuwa się miękki cień (`kartka-wejscie`, `kartka-cien`).
-- Wejścia etapami: tytuły wynurzają się (`wynurz`), linie rysują się (`rysuj`), wiersze
-  i tablice pojawiają się po kolei; liczby odliczają do wartości (`Liczba`).
-- Gra: bibułka unosi się znad tablicy przy nowym pytaniu (`bibulka`), atrament podkreśla
-  lub przekreśla odpowiedź (`kreska-rysuj`), pieczęć spada z dociskiem kartonu
-  (`pieczec-odbicie`, `docisk`).
-- Podsumowanie: medal osiada (`medal-wejscie`), łuki pytań rysują się (`luk-rysuj`),
-  errata zostaje wklejona (`wklejka`). Start: lupa wjeżdża i łapie ostrość (`lupa-ostrosc`),
-  na precyzyjnym wskaźniku idzie za kursorem.
-- Dotyk: tablice unoszą się z głębszym cieniem i błyskiem światła, przyciski się wciskają.
-  Efekty najechania tylko dla `(hover: hover)`, z odpowiednikiem przy `:focus-visible`.
-- `prefers-reduced-motion: reduce`: animacje i przejścia skrócone do 1 ms, bez cienia
-  kartki, liczby od razu w wartości końcowej, lupa nieruchoma.
+- Najechanie i wciśnięcie: 180 ms (`--ruch`, `--krzywa`).
+- Fiszka odwraca się w 3D (`rotateY`, perspektywa 1800 px, 620 ms z lekkim przestrzeleniem).
+  Po zaznaczeniu odjeżdża w prawo („umiem”) albo w lewo („jeszcze nie”) w 280 ms, a następna
+  łapie ostrość.
+- Gra: znak werdyktu na zdjęciu (`znak-wejscie`), panel wyjaśnienia wsuwa się
+  (`wyjasnienie-wejscie`), seria trafień wskakuje (`seria-wejscie`). Okna potwierdzenia:
+  `dialog-wejscie`.
+- `prefers-reduced-motion: reduce`: wszystkie animacje i przejścia skrócone do 1 ms (zdjęcia
+  od razu ostre, fiszka odwraca się bez obrotu i nie odjeżdża), bez płynnego przewijania.
+
+### Układ i nawigacja
+
+- Treść do 1280 px (`--szerokosc`), marginesy 48 / 32 / 16 px (`--margines`) dla szerokości
+  od 1100 px, 720–1099 px i do 719 px. Bez poziomego przewijania od 360 do 1440 px.
+- Górny pasek (64 px): znak szkiełka i „Szkiełko”, zaraz obok **para** — „Rozpoznawanie”
+  i „Fiszki”, z ikonami, pogrubione; „Atlas” i „Postęp” po prawej, lżejsze. Aktywna pozycja:
+  lampa, atramentowa kreska u dołu i `aria-current="page"`.
+- Do 719 px nawigacja schodzi do dolnej listwy: cztery ikony z podpisami, para pierwsza.
+- **Tryb skupienia**: w trakcie rundy (do podsumowania) i podczas nauki z fiszek nawigacja
+  znika, a jej miejsce zajmuje pasek tej czynności (wyjście, postęp, licznik).
+- Cele dotyku min. 44 px. Podpowiedzi klawiszy (`kbd`) tylko na ekranach z myszą — na
+  dotykowych i do 719 px są ukryte.
 
 ### Motyw każdego ekranu
 
-- **Start** — tytuł „Co widać pod mikroskopem?” ze złoconą lupą powiększającą „skope”;
-  „Spis treści” rozdziałów z kropkami prowadzącymi, wyliczeniem preparatów i rzędem szkiełek;
-  zaznaczony rozdział dostaje wstążkę, a u dołu pojawia się pasek wyboru.
-- **Gra** — otwarta książka: na lewej stronie tablica z ryciną, podpisem i przyciskami
-  powiększenia w ramie, pośrodku grzbiet; na prawej pytanie i odpowiedzi złożone jak hasła
-  spisu (litera, kropki, numer klawisza). Werdykt to pieczęć „Rozpoznano” albo „Do powtórki”.
-- **Podsumowanie** — złocony medal z napisem na obwodzie i łukiem na każde pytanie;
-  pod nim wklejona errata „jest / powinno być”.
-- **Atlas** — indeks książki: wielki tytuł z odliczaną liczbą tablic, zakładki rozdziałów,
-  filtr grup jako wiersz indeksu, nagłówki rozdziałów jak pozycje spisu i katalog naklejonych
-  tablic. „Ukryj nazwy” zamienia go w sprawdzian (luka zamiast nazwy).
-- **Szczegóły tablicy** — rozkładówka z folio i strzałkami do sąsiednich tablic; po lewej
-  przyklejona tablica, po prawej rozdział, nazwa w dużym stopniu (zależnym od długości),
-  stan ze szkiełkiem, „Po czym poznać” (tylko gdy są cechy) i ryciny a, b, c.
-- **Postęp** — rejestr: duże odliczane liczby, statystyki z kropkami prowadzącymi, podziałka
-  stanów, „Pudełka z preparatami” jako wgłębione tace szkiełek (pełne pudełko — złocony
-  licznik), „Najczęściej mylone” i zerowanie za oknem potwierdzenia.
-
-Układ: treść do 1240 px (`--szerokosc`), marginesy 56 / 40 / 20 px (`--margines`). Od 719 px
-w dół nawigacja schodzi do dolnej listwy. Bez poziomego przewijania od 360 do 1440 px.
+- **Start** — wielki tytuł „Na początku wszystko jest różowe.”, pod nim para dwóch równych
+  pól: zdjęcie z pytaniem „Co to za preparat?” i prawdziwa fiszka do odwrócenia; na dole
+  pasek ostrości wszystkich preparatów.
+- **Rozpoznawanie** — runda po lewej (przełączniki, opis słowami, „Zacznij rundę”), po prawej
+  kafle ćwiczeń z paskami ostrości.
+- **Gra** — stolik ze zdjęciem (stały kadr 4:3) i pytanie obok; po odpowiedzi znak „Dobrze” /
+  „Pudło” na zdjęciu, kolor tylko w odpowiedziach.
+- **Podsumowanie** — „Rozpoznane: 4 z 10”, pasek rundy z ostrych i rozmytych miniatur, lista
+  „Do powtórki”.
+- **Fiszki** — tabela talii według ćwiczeń, talia jako stos kart z wyostrzającym się wierzchem;
+  nauka to jedna duża karta na środku.
+- **Atlas** — siatka zdjęć według ćwiczeń z wyszukiwarką i „Ukryj nazwy”; szczegóły to duży
+  stolik z powiększaniem i nazwa obok.
+- **Postęp** — jedno zdanie z liczbami, miniatury preparatów rozmyte według opanowania,
+  talie fiszek, „Najczęściej mylone”, zerowanie.
 
 ## 4. Ekrany
 
-Nawigacja: górny pasek (logo po lewej; „Graj", „Atlas", „Postęp" po prawej); na telefonie
-dolny pasek z trzema ikonami. Pasek jest lekki: przezroczyste tło z rozmyciem, cienka linia u dołu.
+Adresy: `/` Start, `/rozpoznawanie` ustawienia rundy, `/gra` runda i jej podsumowanie,
+`/fiszki` przegląd talii, `/fiszki/:id` nauka z talii, `/atlas`, `/atlas/:id`, `/postep`.
+Nieznany adres pokazuje Start. Nawigację opisuje sekcja 3 („Układ i nawigacja”).
 
 ### 4.1 Start (`/`)
 
-1. Powitanie: duży nagłówek Frauncesem („Co widać pod mikroskopem?"), zdanie opisu,
-   główny przycisk **„Zacznij rundę"** oraz obok drugorzędny „Powtórz moje błędy"
-   (nieaktywny, jeśli nie ma błędów). Po prawej dekoracyjna kompozycja z 2–3 szkiełek
-   pod lekkim kątem (SVG) — na telefonie pod spodem, mniejsza.
-2. Pasek ogólnego postępu: „Opanowane 12 z 84 preparatów" + cienki pasek w trzech kolorach stanów.
-3. **Zajęcia** — siatka kart (3 kolumny desktop, 2 tablet, 1 telefon). Karta zajęć:
-   numer („Zajęcia 3") małą pigułką, tytuł tematu Frauncesem, pod spodem rząd szkiełek —
-   po jednym na preparat, w kolorze stanu. Karty są zaznaczalne (kliknięcie = wybór,
-   stan zaznaczenia: obramowanie `--hema`, tło `--hema-mgla`, znaczek ✓ w rogu).
-   Gdy coś jest zaznaczone, u dołu ekranu pojawia się pływający pasek:
-   „Wybrano 3 zajęć · 18 preparatów — **Graj z wybranych**".
-4. Ustawienia rundy (lekka sekcja nad lub pod siatką): tryb (segmentowany przełącznik:
-   „Wybór z 4" / „Wpisz nazwę"), długość rundy (10 / 20 / wszystkie).
+1. Tytuł „Na początku wszystko jest różowe.” i dwa zdania wstępu.
+2. **Para** — dwa równe pola obok siebie (na telefonie też obok siebie, węższe):
+   - **Rozpoznawanie**: losowe zdjęcie bez nadrukowanych opisów z etykietą „Co to za
+     preparat?”, jedno zdanie opisu, „Zacznij rundę” (od razu, z zapisanymi ustawieniami)
+     i „Ustaw rundę” (→ `/rozpoznawanie`); pod spodem ustawienia słowami („10 pytań, wybór
+     z czterech, wszystkie ćwiczenia”).
+   - **Fiszki**: prawdziwa fiszka ze zdjęciem, którą można odwrócić kliknięciem, spacją albo
+     Enterem („Kliknij, żeby odwrócić”), „Zacznij naukę” / „Ucz się dalej” (talia do nauki,
+     zob. 5.1) i „Wszystkie talie”; pod spodem stan tej talii.
+3. **Pasek ostrości**: jeden pasek na preparat, pogrupowany według ćwiczeń 1–8 i rozmyty według
+   poziomu; zdanie z liczbami („Ostre: 7 z 33, w nauce: 9.”) i link „Zobacz postęp”.
 
-### 4.2 Gra (`/gra`)
+### 4.2 Rozpoznawanie (`/rozpoznawanie`)
 
-Układ desktop: dwie kolumny — po lewej (ok. 62%) zdjęcie, po prawej pytanie i odpowiedzi.
-Telefon: zdjęcie na górze (pełna szerokość), odpowiedzi pod spodem.
+- „Twoja runda”: tryb („Wybór z 4” / „Wpisuję nazwę”), długość (10 / 20 / wszystkie), opis
+  rundy słowami, **„Zacznij rundę”** i „Powtórz błędy” z licznikiem (nieaktywne, gdy nie ma
+  błędów).
+- „Z których ćwiczeń?”: osiem kafli-przełączników (`aria-pressed`) z numerem, tytułem, liczbą
+  preparatów i paskiem ostrości. Bez zaznaczenia pytania są ze wszystkich ćwiczeń.
+  „Wyczyść wybór”. Na telefonie przy zaznaczeniu u dołu pojawia się pasek z „Zacznij rundę”.
 
-- Górny pasek rundy: przycisk wyjścia (×), postęp jako rząd kropek/segmentów
-  (zielona = dobrze, koralowa = źle, fioletowa obwódka = bieżące), licznik „4 / 10",
-  seria poprawnych z ikonką w kolorze `--zloto` (gdy ≥ 3).
-- **Podgląd preparatu**: biała karta, promień 24 px, zdjęcie wypełnia kartę (`object-fit: contain`
-  na tle `--papier-2`), proporcje 4:3. Powiększanie: kółko myszy / uszczypnięcie / przyciski
-  + i − oraz „dopasuj" w rogu; przeciąganie przesuwa. Dwuklik = powiększ ×2.
-  Podpis źródła (np. „Atlas Zabrze") jest **ukryty do czasu odpowiedzi**, jeśli mógłby
-  zdradzić odpowiedź — pokazujemy go dopiero w panelu wyjaśnienia.
-- Pytanie: „Co to za preparat?" (Fraunces 26 px).
-- Tryb „Wybór z 4": cztery duże przyciski odpowiedzi (jedna kolumna), każdy z literą A–D
-  w kółku. Klawisze 1–4 lub A–D wybierają odpowiedź.
-- Tryb „Wpisz nazwę": pole tekstowe + przycisk „Sprawdź" (Enter). Porównanie odpowiedzi
-  ignoruje wielkość liter, polskie znaki, nadmiarowe spacje i myślniki; akceptuje aliasy
-  z danych; dopuszcza drobną literówkę (odległość edycyjna ≤ 2 przy nazwach ≥ 8 znaków).
-  Jest też link „Nie wiem" (liczy się jako błąd).
-- Po odpowiedzi:
-  - dobra: wybrany przycisk → tło `--trichrom-mgla`, obramowanie `--trichrom`, ikona ✓;
-  - zła: wybrany → `--koral-mgla` / `--koral` z ikoną ×, poprawny → jak wyżej na zielono;
-    pozostałe przyciski bledną;
-  - pojawia się **panel wyjaśnienia** (wsuwa się od dołu kolumny): nazwa preparatu
-    (Fraunces 26), chipy: barwienie, zajęcia, źródło obrazu; lista „Po czym poznać"
-    (2–4 punkty z danych); miniatury pozostałych wersji tego preparatu (kliknięcie
-    podmienia zdjęcie w podglądzie); przycisk **„Dalej"** (Enter / spacja).
-- Wybór fałszywych odpowiedzi: najpierw preparaty wskazane w danych jako „mylone",
-  potem z tej samej grupy tkanek, potem z tych samych zajęć, na końcu losowe.
+### 4.3 Gra (`/gra`)
+
+Układ od 1100 px: dwie kolumny — po lewej zdjęcie (przyklejone przy przewijaniu), po prawej
+pytanie i odpowiedzi. Tablet w pionie i telefon: zdjęcie na całą szerokość, pytanie pod nim.
+
+- Pasek rundy: „Zakończ” (Esc; z potwierdzeniem), segment na pytanie (zieleń — dobrze,
+  eozyna — źle, lampa z obwódką — bieżące), licznik „4 z 10”, seria trafień od 3 z rzędu.
+- **Podgląd preparatu** (`Podglad`): stolik w stałym kadrze 4:3, zdjęcie `object-fit: contain`.
+  Powiększanie: kółko myszy / uszczypnięcie / przyciski + i −, „dopasuj”; przeciąganie
+  przesuwa; dwuklik = powiększ ×2. Podpis źródła jest **ukryty do czasu odpowiedzi**
+  („Źródło zdjęcia zobaczysz po odpowiedzi.”).
+- Pytanie: „Co to za preparat?”.
+- Tryb „Wybór z 4”: cztery duże przyciski w jednej kolumnie, każdy z numerem klawisza.
+  Klawisze 1–4 lub A–D wybierają odpowiedź.
+- Tryb „Wpisz nazwę”: pole tekstowe + „Sprawdź” (Enter) i „Nie wiem” (liczy się jako błąd).
+  Porównanie ignoruje wielkość liter, polskie znaki, nadmiarowe spacje i myślniki; akceptuje
+  aliasy z danych; dopuszcza drobną literówkę (odległość edycyjna ≤ 2 przy nazwach ≥ 8 znaków).
+- Po odpowiedzi: wybrana odpowiedź na zielono z ✓ albo na różowo z ×, poprawna na zielono,
+  pozostałe bledną; na zdjęciu znak „Dobrze” / „Pudło”. Panel wyjaśnienia: werdykt, nazwa,
+  **„Narząd: …” (dopiero teraz)**, ćwiczenie i barwienie, „Po czym poznać” (gdy są cechy),
+  miniatury pozostałych zdjęć preparatu (kliknięcie podmienia zdjęcie) i **„Dalej”** (Enter).
+  Gdy panel jest poniżej ekranu, strona sama do niego przewija.
+- Wybór fałszywych odpowiedzi: najpierw preparaty wskazane w danych jako „mylone”, potem
+  z tej samej grupy tkanek, potem z tych samych zajęć, na końcu losowe.
 - Dobór pytań: losowo spośród wybranego zakresu, z większą wagą dla preparatów słabo
   opanowanych; ta sama pozycja nie powtarza się w rundzie; wersja zdjęcia losowana.
 
-### 4.3 Podsumowanie rundy (`/gra` po ostatnim pytaniu)
+### 4.4 Podsumowanie rundy (`/gra` po ostatnim pytaniu)
 
-Duży wynik („8 / 10") Frauncesem w pierścieniu postępu, jedno zdanie komentarza
-(spokojne, bez infantylizmu), lista pomyłek: miniatura, „Twoja odpowiedź" (koral),
-„Poprawna" (zieleń). Przyciski: **„Powtórz błędy"**, „Nowa runda", „Wróć na start".
+Wraca nawigacja (pozycja „Rozpoznawanie”). Wynik „Rozpoznane: 8 z 10” z trybem rundy, jedno
+zdanie, przyciski **„Powtórz błędy”** (z licznikiem), „Nowa runda”, „Wróć na start”. „Runda
+po kolei”: miniatury pytań — ostre trafienia, rozmyte pomyłki — z numerem i ✓ / ×. „Do
+powtórki”: miniatura, „Twoja odpowiedź” (przekreślona), poprawna nazwa i „Zobacz w atlasie”.
 
-### 4.4 Atlas (`/atlas`)
+### 4.5 Atlas (`/atlas`, `/atlas/:id`)
 
-Galeria wszystkich preparatów do spokojnego przeglądania: filtry-chipy (zajęcia, grupa
-tkanek), wyszukiwarka, przełącznik **„Ukryj nazwy"** (wtedy karta pokazuje nazwę dopiero
-po kliknięciu — samodzielna powtórka). Karta: miniatura 4:3, nazwa, chip zajęć, liczba wersji.
-Kliknięcie otwiera widok szczegółów (modal lub podstrona `/atlas/:id`) z tym samym
-podglądem z powiększaniem, wszystkimi wersjami i cechami rozpoznawczymi.
+Wyszukiwarka (nazwa albo narząd), przełącznik **„Ukryj nazwy”** (wtedy nazwy znikają,
+wyszukiwanie jest wyłączone, a kliknięcie zdjęcia odsłania nazwę — samodzielna powtórka;
+wybór zapamiętuje przeglądarka), filtr ćwiczeń („Wszystkie”, 1–8). Filtr grup tkanek pokazuje
+się tylko wtedy, gdy grupy w danych różnią się od tytułów ćwiczeń — w obecnych danych są takie
+same, więc go nie ma. Sekcje według ćwiczeń; kafel: zdjęcie, nazwa, „Narząd: …”, miernik
+opanowania i liczba zdjęć.
 
-### 4.5 Postęp (`/postep`)
+Szczegóły (`/atlas/:id`): „← Atlas”, strzałki do sąsiednich preparatów („3 z 33”), ten sam
+podgląd z powiększaniem i podpisem źródła, ćwiczenie, nazwa, narząd, stan („W nauce. Prób: 6,
+błędów: 4.”), „Po czym poznać” (gdy są cechy) i zdjęcia a, b, c.
 
-Liczby ogólne (opanowane / w nauce / nowe, skuteczność, liczba rund), „pudełka" wszystkich
-zajęć ze szkiełkami, lista „Najczęściej mylone" (5–10 pozycji), przycisk „Wyzeruj postęp"
-(z potwierdzeniem).
+### 4.6 Postęp (`/postep`)
 
-## 5. Dane i logika
+Zdanie z liczbami („Ostre: 8 z 33. W nauce: 16. Skuteczność: 63%, ukończone rundy: 7.”)
+i stan fiszek („Fiszki: umiesz 12 z 100 kart.”). „Preparaty według ćwiczeń”: miniatury
+rozmyte według poziomu (kliknięcie otwiera atlas), z oznaczeniem „ostatnio pomyłka”. „Fiszki”:
+talie ze stosami i stanem. „Najczęściej mylone”. „Wyzeruj postęp” — po potwierdzeniu czyści
+poziomy, statystyki rund, historię pomyłek i zaznaczenia w fiszkach.
 
-### 5.1 Pliki
+## 5. Fiszki
+
+Fiszki są drugą, równorzędną czynnością obok Rozpoznawania: osobna pozycja w nawigacji
+i osobne pole na Starcie. Fiszka z tyłu mówi wprost to, czego w grze trzeba się domyślić.
+
+### 5.1 Przegląd talii (`/fiszki`)
+
+- Wstęp i pole „Na początek” albo „Ostatnio otwarta talia”: wierzch talii, nazwa, stan
+  („Zdjęcia preparatów, 15 kart, umiesz 6”) i „Zacznij naukę” / „Ucz się dalej”. Talia do
+  nauki to ta, w której ostatnio zaznaczono kartę, o ile nie jest cała umiana; inaczej
+  pierwsza po kolei talia z kartami, których jeszcze nie umiesz.
+- „Talie według ćwiczeń”: tabela, wiersz = ćwiczenie 1–8, kolumny „Zdjęcia preparatów”
+  i „Pytania”. Talia to stos kart (wierzch ostrzejszy, gdy umiesz więcej), liczba kart
+  i stan („Jeszcze nie zaczęta”, „Umiesz 6 z 15”, „Umiesz wszystkie”); cały wiersz jest
+  linkiem. Na telefonie tabela zamienia się w listę, a przy talii stoi jej rodzaj
+  („Zdjęcia preparatów:”, „Pytania:”).
+- Dopóki w `src/dane/fiszki.ts` nie ma talii, kolumna „Pytania” to jedna notka „Tu pojawią się
+  fiszki z pytaniami.” — na szerokim ekranie u góry kolumny (przy przewijaniu jedzie razem
+  z listą), na tablecie i telefonie nad listą. Gdy talie z pytaniami są, ćwiczenie bez nich ma
+  w tej kolumnie „Bez pytań” (na telefonie ukryte), a talia bez kart — stan „Na razie pusta”
+  i po otwarciu zwykły pusty stan. Nigdy nie pokazujemy udawanych kart.
+
+### 5.2 Nauka (`/fiszki/:id`)
+
+- Tryb skupienia: pasek z „← Fiszki”, nazwą talii i „Zacznij od nowa” (po potwierdzeniu
+  zeruje tylko tę talię).
+- Pasek sesji: segment na kartę (zieleń — umiem, eozyna — jeszcze nie, lampa — bieżąca)
+  i „Karta 2 z 9”.
+- Sesja to karty, których jeszcze nie umiesz, w losowej kolejności; gdy umiesz wszystkie —
+  cała talia.
+- Karta: przód — zdjęcie preparatu (talie ze zdjęć) albo pytanie, z opcjonalnym zdjęciem
+  (talie z pytaniami); tył na lampie — ćwiczenie, nazwa tkanki i „Narząd: …” albo odpowiedź.
+  Wielkość pisma zależy od szerokości karty (jednostki `cqi`).
+- Najpierw „Pokaż odpowiedź”, po odwróceniu „Jeszcze nie” i „Umiem”. Kliknięcie karty też
+  ją odwraca. Pod kartą: ile kart z talii już umiesz.
+- Klawiatura: spacja / Enter — odwraca (w obie strony); po odwróceniu 1 albo ← — „jeszcze
+  nie”, 2 albo → — „umiem”. Karta jest przełącznikiem (`role="button"`, `aria-pressed`);
+  kiedy przycisk pod fokusem znika, fokus trafia na kartę, więc druga spacja odwraca ją
+  z powrotem, a nie zaznacza odpowiedzi.
+- Na telefonie karta stoi pośrodku wolnego miejsca, a przyciski u dołu ekranu, pod kciukiem.
+- Koniec sesji: „Koniec sesji.” albo „Cała talia umiana.”, wynik, „Powtórz „jeszcze nie””
+  z liczbą kart albo „Przejrzyj całą talię jeszcze raz”, link do następnej talii i do
+  wszystkich talii.
+
+### 5.3 Dane i postęp
+
+- **Talie ze zdjęć** tworzą się same z `src/dane/preparaty.ts` (`src/fiszki/talie.ts`): jedna
+  talia na ćwiczenie (id `preparaty-<nr>`), jedna karta na zdjęcie; id karty to ścieżka pliku.
+- **Talie z pytaniami** są w `src/dane/fiszki.ts` (`TALIE_FISZEK`, na razie pusta lista; wzór
+  wpisu jest w komentarzu na początku pliku, instrukcja w `README.md`):
+
+  ```ts
+  type Fiszka = { przod: string; tyl: string; obraz?: string; zajecia: number };
+  type TaliaFiszek = { id: string; tytul: string; zajecia: number; karty: Fiszka[] };
+  ```
+
+  `obraz` to ścieżka względem `public/preparaty/`. Id karty to skrót (djb2) treści przodu,
+  więc poprawka odpowiedzi nie kasuje postępu, a zmiana pytania — tak.
+- **Postęp** — `src/fiszki/postep.ts`, klucz `szkielko:fiszki:v1`, osobno od postępu
+  rozpoznawania (logika gry w `src/logika` jest nietknięta). Dla każdej talii: lista kart
+  „umiem” i czas ostatniego zaznaczenia; do tego talia, w której zaznaczono ostatnio. Odczyt
+  odporny na brak i uszkodzenie danych; testy w `src/fiszki/postep.test.ts`.
+
+## 6. Dane i logika
+
+### 6.1 Pliki
 
 - `src/dane/zajecia.ts` — lista zajęć `{ nr, tytul }`.
-- `src/dane/preparaty.ts` — lista preparatów (typowana).
-- `public/preparaty/<id>/<plik>` — obrazy (docelowo WebP/JPEG, dłuższy bok ok. 1600 px).
-- `README.md` — krótka instrukcja po polsku: jak uruchomić, jak dodać preparat.
+- `src/dane/preparaty.ts` — lista preparatów (typowana, typy w `src/dane/typy.ts`).
+- `src/dane/fiszki.ts` — talie fiszek z pytaniami (zob. 5.3).
+- `public/preparaty/<id>/<plik>` — obrazy (JPEG lub WebP, dłuższy bok do ok. 1800 px).
+- `src/logika/` — reguły gry i postęp rozpoznawania; `src/fiszki/` — talie i postęp fiszek.
+- `README.md` — krótka instrukcja po polsku: jak uruchomić, jak dodać preparat i fiszkę.
 
-### 5.2 Typy
+### 6.2 Typy
 
 ```ts
 type Zrodlo = 'junqueira' | 'zabrze' | 'zeszyt' | 'inne';
@@ -244,6 +332,7 @@ type Preparat = {
   id: string;              // slug, np. „nablonek-jednowarstwowy-plaski"
   nazwa: string;
   aliasy?: string[];       // inne akceptowane odpowiedzi w trybie wpisywania
+  narzad?: string;         // narząd, z którego pochodzi preparat (pokazywany po odpowiedzi)
   zajecia: number;
   grupa: string;           // np. „Tkanka nabłonkowa"
   barwienie?: string;      // np. „HE"
@@ -253,27 +342,26 @@ type Preparat = {
 };
 ```
 
-### 5.3 Stan opanowania (na preparat, w `localStorage`)
+### 6.3 Stan opanowania (na preparat, w `localStorage`)
 
-Poziom 0–3: `0` nowy (plamka `--linia`), `1`–`2` w nauce (`--alcjan`), `3` opanowany
-(`--trichrom`). Dobra odpowiedź: +1 (maks. 3). Zła: spadek do 1 i licznik błędów +1
-(ostatni błąd oznacza szkiełko kropką `--koral`). Zapisywane też: liczba prób, liczba
-błędów, data ostatniej próby, z czym pomylono. Klucz `szkielko:v1`; odczyt odporny na
-brak/uszkodzenie danych.
+Poziom 0–3: `0` nowy, `1`–`2` w nauce, `3` opanowany. W interfejsie poziom to ostrość
+zdjęcia (zob. 3) i miernik z trzech kresek. Dobra odpowiedź: +1 (maks. 3). Zła: spadek do 1
+i licznik błędów +1 (ostatni błąd daje oznaczenie „ostatnio pomyłka” w eozynie). Zapisywane
+też: liczba prób, liczba błędów, data ostatniej próby, z czym pomylono. Klucz `szkielko:v1`;
+odczyt odporny na brak/uszkodzenie danych.
 
-### 5.4 Dane demonstracyjne
+### 6.4 Brak zdjęć
 
-Do czasu dostarczenia prawdziwych zdjęć: ok. 12 pozycji w 3 przykładowych zajęciach,
-**bez żadnych obrazów**. W aplikacji nie ma i nie będzie generowanych rycin — jedyne
-obrazy preparatów to pliki dostarczone przez właściciela (atlas z Zabrza, Junqueira,
-rysunki z grupy seminaryjnej). Tam, gdzie pliku brakuje, widać spokojny pusty stan:
-płaskie tło `--papier-2`, cienka przerywana ramka, mała ikona i napis „Miejsce na
-zdjęcie preparatu". Na stronie startowej dyskretna pigułka „Wersja demonstracyjna —
-dane przykładowe". Dane demo nie zawierają treści merytorycznych z podręczników.
+W aplikacji nie ma i nie będzie generowanych rycin — jedyne obrazy preparatów to pliki
+dostarczone przez właściciela. Tam, gdzie pliku brakuje albo nie da się go wczytać, widać
+spokojny pusty stan „Miejsce na zdjęcie preparatu”. Dane nie zawierają treści merytorycznych
+spoza przewodnika.
 
-## 6. Jakość
+## 7. Jakość
 
 - Responsywność: 360 px → 1440 px bez poziomego przewijania; cele dotykowe ≥ 44 px.
-- Pełna obsługa klawiatury w grze (1–4 / A–D, Enter, Esc = wyjście z potwierdzeniem).
+- Pełna obsługa klawiatury w grze (1–4 / A–D, Enter, Esc = wyjście z potwierdzeniem)
+  i w fiszkach (spacja / Enter, 1 / 2, strzałki).
+- Kontrast tekstu ≥ 4,5:1, widoczny fokus, `prefers-reduced-motion` szanowane.
 - Semantyczny HTML, `alt` na obrazach nie zdradza odpowiedzi w trakcie pytania.
 - `npm run build` bez błędów i ostrzeżeń TypeScript; `npm test` zielone.

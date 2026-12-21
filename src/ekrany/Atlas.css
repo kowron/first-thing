@@ -1,1184 +1,536 @@
-/* ===== Atlas: indeks tablic ========================================= */
-
-.atlas {
-  padding-top: 44px;
-}
-
-/* Karta tytułowa indeksu: wielki tytuł, z boku licznik tablic w roli folio i krótki opis. */
-.atlas__glowa {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
-  align-items: end;
-  gap: 20px 48px;
-  padding-bottom: 28px;
-}
-
-.atlas__glowa::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 5px;
-  border-top: 1.25px solid var(--tusz);
-  border-bottom: 0.75px solid var(--linia-mocna);
-  transform-origin: 0 50%;
-  animation: rysuj 1200ms var(--krzywa) both 120ms;
-}
-
-.atlas__kicker {
-  margin-bottom: 16px;
-}
-
-.atlas__tytul {
-  font-family: var(--szeryf);
-  font-weight: 500;
-  font-size: clamp(58px, 8.6vw, 128px);
-  line-height: 0.84;
-  letter-spacing: -0.03em;
-  animation: wynurz 1000ms var(--krzywa) backwards;
-}
-
-.atlas__tytul em {
-  font-style: italic;
-  font-weight: 400;
-  color: var(--karmin);
-}
-
-.atlas__bok {
-  padding-bottom: 4px;
-  animation: pojaw 900ms var(--krzywa) backwards 220ms;
-}
-
-.atlas__licznik {
-  display: flex;
-  align-items: flex-end;
-  gap: 14px;
-}
-
-.atlas__licznik-liczba {
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 96px;
-  line-height: 0.74;
-  letter-spacing: -0.03em;
-  color: var(--karmin);
-  font-variant-numeric: lining-nums tabular-nums;
-}
-
-.atlas__licznik-opis {
-  padding-bottom: 2px;
-  font-family: var(--tekst);
-  font-size: 12.5px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  line-height: 1.6;
-  text-transform: uppercase;
-  color: var(--tusz-2);
-}
-
-.atlas__opis {
-  max-width: 32ch;
-  margin-top: 16px;
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 17.5px;
-  line-height: 1.42;
-  color: var(--tusz-2);
-  text-wrap: pretty;
-}
-
-/* ===== Narzędzia: szukajka i przełącznik ============================ */
+/* ===== Atlas: przegląd ================================================== */
 
 .atlas__narzedzia {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 12px 48px;
-  margin-top: 20px;
-}
-
-.atlas__narzedzia .szukajka {
-  flex: 0 1 560px;
-  min-width: min(100%, 260px);
-}
-
-/*
- * Indeks kciukowy: półokrągłe wycięcia zwisające spod krawędzi strony, jak na
- * brzegu grubego atlasu. Każdy wiersz zakładek ma własną krawędź (tło listy).
- */
-.kciuki {
-  margin-top: 26px;
-}
-
-.kciuki__lista {
-  --wiersz: 52px;
-  --odstep: 12px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--odstep) 6px;
-  background-image: linear-gradient(var(--tusz) 0 1.25px, transparent 1.25px);
-  background-size: 100% calc(var(--wiersz) + var(--odstep));
-}
-
-.kciuk {
-  position: relative;
-  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-width: 56px;
-  height: var(--wiersz);
-  padding: 2px 12px 8px;
-  border: 0;
-  background: none;
-  color: var(--tusz-2);
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 23px;
-  line-height: 1;
-  isolation: isolate;
-  transition: color var(--ruch);
+  gap: 12px 32px;
+  margin-bottom: 18px;
 }
 
-.kciuk::before {
-  content: '';
-  position: absolute;
-  z-index: -1;
-  top: 1.25px;
-  left: 0;
-  right: 0;
-  bottom: 6px;
-  border-radius: 0 0 28px 28px / 0 0 22px 22px;
-  background: linear-gradient(180deg, #e2d5c2, #ece2d3 62%, #f1e9dd);
-  box-shadow:
-    inset 0 4px 5px -3px rgba(70, 45, 35, 0.3),
-    inset 0 0 0 0.75px rgba(150, 125, 100, 0.45);
-  transition:
-    bottom 420ms var(--krzywa),
-    box-shadow var(--ruch);
-}
-
-.kciuk:hover {
-  color: var(--tusz);
-}
-
-.kciuk:hover::before {
-  bottom: 2px;
-}
-
-.kciuk:active::before {
-  box-shadow:
-    inset 0 6px 8px -4px rgba(70, 45, 35, 0.4),
-    inset 0 0 0 0.75px rgba(150, 125, 100, 0.5);
-}
-
-/* Wybrana zakładka: karminowa, jak wstążka-zakładka w grzbiecie. */
-.kciuk[aria-pressed='true'] {
-  color: #fff8f1;
-  font-weight: 600;
-}
-
-.kciuk[aria-pressed='true']::before {
-  bottom: 0;
-  background: linear-gradient(90deg, var(--karmin-ciemny), var(--karmin) 45%, #b8204f 70%, var(--karmin-ciemny));
-  box-shadow:
-    inset 0 4px 5px -3px rgba(40, 0, 15, 0.5),
-    inset 0 0 0 3px var(--karmin),
-    inset 0 0 0 3.75px rgba(255, 236, 228, 0.35),
-    0 6px 10px -8px rgba(133, 13, 51, 0.7);
-}
-
-.kciuk--wszystkie {
-  padding: 2px 20px 8px;
-  font-family: var(--tekst);
-  font-style: normal;
-  font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
-.kciuk--wszystkie::before {
-  border-radius: 0 0 24px 24px / 0 0 20px 20px;
-}
-
-/* Grupa tkanek: jedna linijka kursywy, jak hasła w indeksie rzeczowym. */
-.grupy {
-  display: flex;
-  align-items: baseline;
-  gap: 0 12px;
-  margin-top: 14px;
-}
-
-.grupy__etykieta {
-  flex: none;
-  font-family: var(--tekst);
-  font-size: 12px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--tusz-3);
-}
-
-/*
- * Kropka rozdzielająca stoi przed każdą pozycją, w ujemnym marginesie; ta na
- * początku wiersza wypada poza lewą krawędź listy i jest ucinana — żaden wiersz
- * nie zaczyna się od kropki, a obwódki fokusu zostają widoczne.
- */
-.grupy__lista {
-  --kropka: 18px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: var(--kropka);
-  min-width: 0;
-  clip-path: inset(-10px -10px -10px -6px);
-}
-
-.grupy__lista > li {
+.szukajka {
   position: relative;
-  margin-left: calc(-1 * var(--kropka));
-  padding-left: var(--kropka);
-  white-space: nowrap;
+  display: block;
+  flex: 1 1 360px;
+  max-width: 540px;
 }
 
-.grupy__lista > li::before {
-  content: '';
+.szukajka__ikona {
   position: absolute;
+  left: 15px;
   top: 50%;
-  left: calc(var(--kropka) / 2 - 2px);
-  width: 3.5px;
-  height: 3.5px;
-  border-radius: 50%;
-  background: var(--linia-mocna);
+  transform: translateY(-50%);
+  color: var(--tusz-2);
   pointer-events: none;
 }
 
-.grupy .chip-filtr {
-  padding: 0 5px;
-  font-size: 19px;
-  white-space: nowrap;
-  background-position: 5px calc(100% - 10px);
+.szukajka__pole {
+  padding-left: 46px;
+  padding-right: 50px;
+  text-overflow: ellipsis;
 }
 
-.grupy .chip-filtr[aria-pressed='true'] {
-  background-size: calc(100% - 10px) 1.5px;
+.szukajka__pole::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
-/* Wsunięta kartka z informacją o ukrytych nazwach. */
+.szukajka__wyczysc {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: var(--tusz);
+}
+
+.szukajka__wyczysc:hover {
+  background: var(--szklo);
+}
+
+.atlas__filtry {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filtry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.filtry__etykieta {
+  min-width: 6.2em;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  color: var(--tusz-2);
+}
+
+.filtry__lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.filtr--nr {
+  padding: 0;
+  font-weight: 750;
+  font-variation-settings: 'SHRP' 100;
+  font-variant-numeric: tabular-nums;
+}
+
 .atlas__info {
   display: flex;
   align-items: center;
   gap: 12px;
-  width: fit-content;
-  max-width: 100%;
-  margin-top: 28px;
-  padding: 12px 22px 12px 16px;
-  background: var(--papier-jasny);
-  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.35);
-  transform: rotate(-0.4deg);
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 17.5px;
-  line-height: 1.4;
-  color: var(--tusz-2);
-  animation: wsun-kartke 620ms var(--krzywa) backwards;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border-radius: 3px;
+  background: var(--lampa-jasna);
+  box-shadow: inset 3px 0 0 var(--tusz);
+  font-weight: 550;
 }
 
 .atlas__info svg {
   flex: none;
-  color: var(--karmin);
 }
 
-@keyframes wsun-kartke {
-  from {
-    opacity: 0;
-    transform: translateY(-10px) rotate(-1.6deg);
-  }
+.atlas__pusto {
+  margin-top: 32px;
 }
 
-/* Pusty stan: czysty karton z odciśniętym śladem płyty, bez tablicy. */
-.pusto {
-  position: relative;
-  max-width: 560px;
-  margin: 64px auto 0;
-  padding: 52px 40px 50px;
-  text-align: center;
-  background:
-    radial-gradient(120% 90% at 18% 0%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 60%),
-    var(--papier-jasny);
-  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.3);
-  animation: pojaw 700ms var(--krzywa) backwards;
+.atlas-sekcja {
+  margin-top: 44px;
 }
 
-.pusto::before {
-  content: '';
-  display: block;
-  width: 56px;
-  height: 5px;
-  margin: 0 auto 24px;
-  border-top: 1.25px solid var(--karmin);
-  border-bottom: 0.75px solid var(--karmin);
-  opacity: 0.8;
+.atlas-sekcja__glowa {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid var(--tusz);
 }
 
-.pusto::after {
-  content: '';
-  position: absolute;
-  inset: 12px;
-  border-radius: 3px;
-  pointer-events: none;
-  box-shadow:
-    inset 1px 1px 0 rgba(120, 95, 75, 0.2),
-    inset -1px -1px 0 rgba(255, 255, 255, 0.95),
-    1px 1px 0 rgba(255, 255, 255, 0.9),
-    -1px -1px 0 rgba(120, 95, 75, 0.1);
+.atlas-sekcja__nr {
+  font-size: var(--t3);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
 }
 
-.pusto__tytul {
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 34px;
-  line-height: 1.1;
-  color: var(--tusz);
-  text-wrap: balance;
-}
-
-.pusto__opis {
-  margin-top: 10px;
-  font-size: 17.5px;
-  line-height: 1.45;
-  color: var(--tusz-2);
-  text-wrap: balance;
-}
-
-/* ===== Rozdziały: nagłówek jak pozycja spisu treści ================= */
-
-.rozdzial-atlasu {
-  margin-top: 56px;
-}
-
-/*
- * Numer trzyma się pierwszego wiersza tytułu (ten sam stopień i interlinia,
- * więc wyrównanie do góry daje wspólną linię pisma), a kropki i liczba tablic —
- * ostatniego.
- */
-.rozdzial-atlasu__glowa {
-  --rozmiar-rozdzialu: clamp(30px, 3vw, 42px);
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: last baseline;
-  gap: 0 16px;
-  margin-bottom: 30px;
-  padding-bottom: 14px;
-  border-bottom: 0.75px solid var(--linia-mocna);
-}
-
-.rozdzial-atlasu__numer {
-  align-self: start;
-  /* Kolumna na najszerszy numer (VIII., XIII.): kropki numerów i tytuły trzymają jedną linię. */
-  min-width: 1.85em;
-  text-align: right;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: var(--rozmiar-rozdzialu);
-  line-height: 1.04;
-  color: var(--karmin);
-}
-
-.rozdzial-atlasu__tytul {
+.atlas-sekcja__tytul {
+  flex: 1;
   min-width: 0;
-  padding-right: 32px;
-  font-family: var(--szeryf);
+  font-size: var(--t2);
+  letter-spacing: -0.03em;
+}
+
+.atlas-sekcja__ile {
+  flex: none;
+  font-size: 0.9375rem;
   font-weight: 500;
-  font-size: var(--rozmiar-rozdzialu);
-  line-height: 1.04;
-  letter-spacing: -0.012em;
-  text-wrap: balance;
-}
-
-.rozdzial-atlasu__kropki {
-  opacity: 0.8;
-}
-
-.rozdzial-atlasu__ile {
-  font-family: var(--tekst);
-  font-size: 12.5px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   color: var(--tusz-2);
-  white-space: nowrap;
+  font-variation-settings: 'SHRP' 0;
 }
-
-/* ===== Siatka tablic ================================================ */
 
 .siatka-atlasu {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 48px 32px;
+  gap: 32px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.siatka-atlasu > li {
+.siatka-atlasu li {
   display: flex;
-  min-width: 0;
-  animation: pojaw 700ms var(--krzywa) backwards;
 }
 
 .karta-prep {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: none;
-  text-align: left;
-  color: var(--tusz);
-  text-decoration: none;
-}
-
-.karta-prep:hover {
-  color: var(--tusz);
-}
-
-/* Karton z ryciną: jasny arkusz, ślad płyty i passe-partout wokół zdjęcia. */
-.karta-prep__obraz {
-  position: relative;
-  display: block;
-  padding: 11px;
-  border-radius: 2px;
-  background:
-    radial-gradient(120% 90% at 18% 0%, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 60%),
-    var(--papier-jasny);
-  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.28);
-  transition:
-    transform 600ms var(--krzywa),
-    box-shadow 600ms var(--krzywa);
-}
-
-.karta-prep__obraz::before {
-  content: '';
-  position: absolute;
-  inset: 5px;
-  border-radius: 2px;
-  pointer-events: none;
-  box-shadow:
-    inset 1px 1px 0 rgba(120, 95, 75, 0.17),
-    inset -1px -1px 0 rgba(255, 255, 255, 0.95),
-    1px 1px 0 rgba(255, 255, 255, 0.9),
-    -1px -1px 0 rgba(120, 95, 75, 0.08);
-}
-
-/* Odblask szkiełka nakrywkowego przebiega po zdjęciu przy najechaniu. */
-.karta-prep__obraz::after {
-  content: '';
-  position: absolute;
-  inset: 11px;
-  z-index: 2;
-  pointer-events: none;
-  background: linear-gradient(112deg, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0.4) 49%, rgba(255, 255, 255, 0) 60%) no-repeat;
-  background-size: 260% 100%;
-  background-position: 100% 0;
-  opacity: 0;
-  transition:
-    background-position 1000ms var(--krzywa),
-    opacity 300ms var(--krzywa);
-}
-
-.karta-prep:hover .karta-prep__obraz::after {
-  opacity: 1;
-  background-position: 0 0;
-}
-
-.karta-prep__obraz > img,
-.karta-prep__obraz > .pusty-obraz {
-  position: relative;
-  z-index: 1;
-  inset: auto;
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  background: #fdfcf9;
-  box-shadow:
-    0 0 0 3px #f6f0e6,
-    0 0 0 3.75px rgba(150, 125, 100, 0.32);
-}
-
-.karta-prep__obraz > img {
-  display: block;
-}
-
-.karta-prep:hover .karta-prep__obraz {
-  transform: translateY(-5px);
-  box-shadow: var(--cien-wysoki), 0 0 0 0.75px rgba(150, 125, 100, 0.34);
-}
-
-/* Wciśnięcie: karton opada z powrotem na stronę. */
-.karta-prep:active .karta-prep__obraz {
-  transform: translateY(-1px);
-  box-shadow: var(--cien-kartka), 0 0 0 0.75px rgba(150, 125, 100, 0.34);
-  transition-duration: 140ms;
-}
-
-.karta-prep:focus-visible {
-  outline: none;
-  box-shadow: none;
-}
-
-.karta-prep:focus-visible .karta-prep__obraz {
-  outline: 2px solid var(--karmin);
-  outline-offset: 4px;
-}
-
-.karta-prep__podpis {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-top: 16px;
-}
-
-.karta-prep__tab {
-  font-family: var(--tekst);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--karmin);
-  white-space: nowrap;
-}
-
-.karta-prep__tab .liczby {
-  margin-left: 1px;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-size: 19px;
-  font-weight: 600;
-  letter-spacing: 0;
-}
-
-.karta-prep__nazwa {
-  display: block;
-  margin-top: 6px;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 23px;
-  line-height: 1.12;
-  letter-spacing: -0.004em;
-  text-wrap: balance;
-  overflow-wrap: break-word;
-}
-
-.karta-prep__nazwa-tekst {
-  background-image: linear-gradient(var(--karmin), var(--karmin));
-  background-repeat: no-repeat;
-  background-size: 0% 1.25px;
-  background-position: 0 92%;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-  transition: background-size 600ms var(--krzywa);
-}
-
-.karta-prep:hover .karta-prep__nazwa-tekst,
-.karta-prep:focus-visible .karta-prep__nazwa-tekst {
-  background-size: 100% 1.25px;
-}
-
-.karta-prep__meta {
-  display: block;
-  margin-top: 8px;
-  font-family: var(--tekst);
-  font-size: 11.5px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--tusz-3);
-}
-
-/* Ukryta nazwa: wykropkowane miejsce do wpisania, jak w zeszycie ćwiczeń. */
-.karta-prep__nazwa--ukryta {
+  flex: 1;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 10px;
+  gap: 6px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: var(--tusz);
+  text-align: left;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.karta-prep__luka {
+.karta-prep:focus-visible {
+  outline-offset: 6px;
+}
+
+.karta-prep__obraz {
+  position: relative;
   display: block;
-  align-self: stretch;
-  height: 1.05em;
-  background-image: radial-gradient(circle, var(--tusz-3) 0.9px, transparent 1.25px);
-  background-size: 7px 4px;
-  background-position: 0 100%;
-  background-repeat: repeat-x;
-  opacity: 0.75;
-  transition: opacity var(--ruch);
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  margin-bottom: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--szklo-jasne);
 }
 
-.karta-prep:hover .karta-prep__luka {
-  background-image: radial-gradient(circle, var(--karmin) 0.95px, transparent 1.3px);
-  opacity: 1;
+.karta-prep__obraz img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+  transition: transform 500ms var(--krzywa);
 }
 
-.karta-prep__odslon {
-  font-family: var(--tekst);
-  font-style: normal;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--karmin);
+.karta-prep:hover .karta-prep__obraz img {
+  transform: scale(1.05);
 }
 
-/* ===== Szczegóły tablicy: rozkładówka ============================== */
+.karta-prep__nazwa {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  font-variation-settings: 'SHRP' 90;
+  hyphens: auto;
+}
+
+.karta-prep:hover .karta-prep__nazwa:not(.karta-prep__nazwa--ukryta) {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.2em;
+}
+
+.karta-prep__nazwa--ukryta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 10px;
+  border: 1.5px solid var(--tusz);
+  border-radius: 3px;
+  font-weight: 650;
+}
+
+.karta-prep:hover .karta-prep__nazwa--ukryta {
+  background: var(--lampa);
+}
+
+.karta-prep__narzad {
+  font-size: 0.9375rem;
+}
+
+.karta-prep__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2px;
+  font-size: 0.875rem;
+  color: var(--tusz-2);
+}
+
+@media (max-width: 1099px) {
+  .siatka-atlasu {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 719px) {
+  .atlas__narzedzia {
+    gap: 8px 20px;
+  }
+
+  .szukajka {
+    flex-basis: 100%;
+  }
+
+  .filtry__etykieta {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+
+  .filtry__lista {
+    gap: 5px;
+  }
+
+  .atlas-sekcja {
+    margin-top: 36px;
+  }
+
+  .atlas-sekcja__nr {
+    font-size: var(--t2);
+  }
+
+  .atlas-sekcja__tytul {
+    font-size: 1.1875rem;
+  }
+
+  .atlas-sekcja__ile {
+    font-size: 0.8125rem;
+  }
+
+  .siatka-atlasu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  .karta-prep__nazwa {
+    font-size: 0.9375rem;
+  }
+
+  .karta-prep__narzad {
+    font-size: 0.875rem;
+  }
+
+  .karta-prep__nazwa--ukryta {
+    padding: 4px 8px 4px 6px;
+    font-size: 0.875rem;
+  }
+}
+
+/* ===== Atlas: preparat ================================================== */
 
 .szczegoly {
-  padding-top: 24px;
+  padding-top: 20px;
 }
 
-/* Żywa pagina tablicy: powrót do indeksu, strzałki i folio. */
-.szczegoly__pagina {
+.szczegoly__pasek {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 30px;
-  padding-bottom: 10px;
-  border-bottom: 0.75px solid var(--linia-mocna);
+  margin-bottom: 20px;
+}
+
+.szczegoly__wstecz {
+  gap: 6px;
+  text-decoration: none;
+}
+
+.szczegoly__wstecz:hover {
+  text-decoration: underline;
 }
 
 .szczegoly__strzalki {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
 }
 
-.przycisk-ikona--pusty {
-  visibility: hidden;
-}
-
-.szczegoly__folio {
-  min-width: 10em;
-  text-align: center;
-  font-family: var(--tekst);
-  font-size: 12.5px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--tusz-2);
-  white-space: nowrap;
-}
-
-.szczegoly__folio em {
-  margin: 0 2px;
-  font-family: var(--szeryf);
-  font-size: 25px;
+.szczegoly__ktory {
+  min-width: 4.5em;
+  font-size: 0.9375rem;
   font-weight: 600;
-  letter-spacing: 0;
-  line-height: 1;
-  text-transform: none;
-  color: var(--karmin);
-  font-variant-numeric: lining-nums;
+  text-align: center;
 }
 
 .szczegoly__uklad {
   display: grid;
-  grid-template-columns: minmax(0, 1.42fr) 96px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
+  gap: 48px;
   align-items: start;
 }
 
 .szczegoly__zdjecie {
-  grid-column: 1;
-  grid-row: 1;
   position: sticky;
-  top: calc(var(--wysokosc-naglowka) + 24px);
+  top: calc(var(--wysokosc-paska) + 20px);
+  min-width: 0;
 }
 
 .szczegoly__opis {
-  grid-column: 3;
-  grid-row: 1;
+  display: grid;
+  gap: 14px;
   min-width: 0;
-  padding-top: 2px;
-  animation: pojaw 800ms var(--krzywa) backwards 180ms;
 }
 
-.szczegoly__rozdzial {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
-  padding-bottom: 14px;
-  border-bottom: 0.75px solid var(--linia-mocna);
-  font-family: var(--tekst);
-  font-size: 12.5px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  line-height: 1.35;
-  text-transform: uppercase;
+.szczegoly__zajecia {
+  font-weight: 550;
   color: var(--tusz-2);
-}
-
-.szczegoly__rozdzial-nr {
-  flex: none;
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-size: 28px;
-  font-weight: 500;
-  letter-spacing: 0;
-  line-height: 0.9;
-  color: var(--karmin);
 }
 
 .szczegoly__nazwa {
-  margin-top: 24px;
-  animation: wynurz 1000ms var(--krzywa) backwards 140ms;
-  font-family: var(--szeryf);
-  font-weight: 500;
-  line-height: 0.96;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
-  overflow-wrap: break-word;
-  hyphens: manual;
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  hyphens: auto;
 }
 
 .szczegoly__nazwa--krotka {
-  font-size: clamp(52px, 5.4vw, 80px);
+  font-size: var(--t5);
 }
 
 .szczegoly__nazwa--srednia {
-  font-size: clamp(42px, 4.1vw, 60px);
+  font-size: var(--t4);
 }
 
 .szczegoly__nazwa--dluga {
-  font-size: clamp(34px, 3.3vw, 48px);
-  line-height: 1.02;
+  font-size: var(--t3);
+}
+
+.szczegoly__narzad {
+  font-size: var(--t1);
+  line-height: 1.3;
 }
 
 .szczegoly__aliasy {
-  margin-top: 12px;
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 19px;
-  line-height: 1.4;
   color: var(--tusz-2);
-}
-
-.szczegoly__chipy {
-  margin-top: 20px;
 }
 
 .szczegoly__stan {
   display: flex;
   align-items: center;
-  gap: 14px;
-  margin-top: 20px;
-  font-family: var(--tekst);
-  font-style: italic;
-  font-size: 17.5px;
-  line-height: 1.4;
-  color: var(--tusz-2);
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--linia);
+  border-bottom: 1px solid var(--linia);
 }
 
-.szczegoly__stan-nazwa {
-  font-style: normal;
-  font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--tusz);
+.szczegoly__stan strong {
+  font-weight: 700;
 }
 
-.szczegoly__stan--nauka .szczegoly__stan-nazwa {
-  color: var(--zloto-tusz);
+.szczegoly__blok {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
 }
 
-.szczegoly__stan--opanowany .szczegoly__stan-nazwa {
-  color: var(--zielen);
-}
-
-.szczegoly__opis .podtytul {
-  margin-top: 34px;
-}
-
-/* Sąsiednie tablice: stopka strony z nazwami, jak odsyłacze w atlasie. */
 .sasiedzi {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  margin-top: 48px;
-  padding-top: 16px;
-  border-top: 0.75px solid var(--linia-mocna);
+  gap: 12px;
+  margin-top: 20px;
 }
 
 .sasiedzi__link {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
+  display: grid;
+  gap: 4px;
+  align-content: start;
   min-height: 44px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--linia);
+  border-radius: 3px;
   color: var(--tusz);
   text-decoration: none;
+  transition: border-color var(--ruch) var(--krzywa);
 }
 
 .sasiedzi__link:hover {
-  color: var(--karmin);
+  border-color: var(--tusz);
 }
 
 .sasiedzi__link--dalej {
-  grid-column: 2;
-  align-items: flex-end;
   text-align: right;
 }
 
 .sasiedzi__etykieta {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-family: var(--tekst);
-  font-size: 12px;
-  font-weight: 560;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  gap: 4px;
+  font-size: 0.875rem;
   color: var(--tusz-2);
 }
 
-.sasiedzi__etykieta svg {
-  transition: transform var(--ruch-wolny) var(--krzywa);
-}
-
-.sasiedzi__link--wstecz:hover svg {
-  transform: translateX(-4px);
-}
-
-.sasiedzi__link--dalej:hover svg {
-  transform: translateX(4px);
+.sasiedzi__link--dalej .sasiedzi__etykieta {
+  justify-content: flex-end;
 }
 
 .sasiedzi__nazwa {
-  font-family: var(--szeryf);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 21px;
-  line-height: 1.15;
-  text-wrap: balance;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-  transition: text-decoration-color var(--ruch);
+  font-weight: 650;
+  line-height: 1.3;
+  hyphens: auto;
 }
 
-.sasiedzi__link:hover .sasiedzi__nazwa {
-  text-decoration-color: currentColor;
-}
-
-/* Nieznana tablica. */
 .szczegoly-brak {
-  padding-top: 96px;
-  text-align: center;
+  display: grid;
+  gap: 16px;
 }
-
-.szczegoly-brak__tytul {
-  margin-top: 18px;
-  font-family: var(--szeryf);
-  font-weight: 500;
-  font-size: clamp(48px, 6vw, 84px);
-  line-height: 0.95;
-  letter-spacing: -0.02em;
-}
-
-.szczegoly-brak__tytul em {
-  font-style: italic;
-  font-weight: 400;
-  color: var(--karmin);
-}
-
-.szczegoly-brak__opis {
-  margin-top: 18px;
-  font-style: italic;
-  font-size: 19px;
-  color: var(--tusz-2);
-}
-
-/* ===== Węższe ekrany ================================================ */
 
 @media (max-width: 1099px) {
-  .siatka-atlasu {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 44px 28px;
-  }
   .szczegoly__uklad {
-    grid-template-columns: minmax(0, 1.3fr) 64px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 1fr);
+    gap: 32px;
   }
-}
 
-@media (max-width: 899px) {
-  .atlas__glowa {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .atlas__bok {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    gap: 12px 32px;
-  }
-  .atlas__opis {
-    margin-top: 0;
-  }
-  .szczegoly__uklad {
-    grid-template-columns: minmax(0, 1fr);
-    row-gap: 36px;
-  }
-  .szczegoly__zdjecie {
-    position: relative;
-    top: auto;
-  }
-  .szczegoly__opis {
-    grid-column: 1;
-    grid-row: 2;
-  }
-}
-
-@media (max-width: 719px) {
-  .atlas {
-    padding-top: 26px;
-  }
-  /* Telefon: licznik tablic jak folio w górnym rogu strony, nad tytułem. */
-  .atlas__glowa {
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-      'kicker licznik'
-      'tytul tytul'
-      'opis opis';
-    align-items: end;
-    gap: 14px 16px;
-    padding-bottom: 22px;
-  }
-  .atlas__tytulowa,
-  .atlas__bok {
-    display: contents;
-  }
-  .atlas__kicker {
-    grid-area: kicker;
-    margin: 0;
-    padding-bottom: 3px;
-  }
-  .atlas__tytul {
-    grid-area: tytul;
-  }
-  .atlas__licznik {
-    grid-area: licznik;
-    gap: 10px;
-    animation: pojaw 900ms var(--krzywa) backwards 220ms;
-  }
-  .atlas__licznik-liczba {
-    font-size: 54px;
-  }
-  .atlas__licznik-opis {
-    font-size: 11.5px;
-    padding-bottom: 0;
-  }
-  .atlas__opis {
-    grid-area: opis;
-    max-width: 34ch;
-    margin-top: 2px;
-    font-size: 17px;
-  }
-  .atlas__narzedzia {
-    margin-top: 18px;
-  }
-  .kciuki {
-    margin-top: 24px;
-  }
-  .kciuki__lista {
-    --wiersz: 50px;
-    --odstep: 10px;
-    gap: var(--odstep) 5px;
-  }
-  .kciuk {
-    min-width: 48px;
-    padding: 2px 8px 8px;
-    font-size: 21px;
-  }
-  .kciuk--wszystkie {
-    padding: 2px 14px 8px;
-    font-size: 12px;
-  }
-  /* Grupy: jedna przewijana linijka zamiast kilku wierszy. */
-  .grupy {
-    margin-right: calc(-1 * var(--margines));
-  }
-  .grupy__lista {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    padding-right: 48px;
-    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent);
-    mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent);
-  }
-  .grupy__lista::-webkit-scrollbar {
-    display: none;
-  }
-  .grupy__lista > li {
-    flex: none;
-  }
-  .grupy .chip-filtr {
-    font-size: 18.5px;
-  }
-  .atlas__info {
-    font-size: 16.5px;
-  }
-  .rozdzial-atlasu {
-    margin-top: 48px;
-  }
-  /* Rozdział na telefonie: numer i tytuł w jednym wierszu, liczba tablic pod tytułem. */
-  .rozdzial-atlasu__glowa {
-    --rozmiar-rozdzialu: 28px;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: start;
-    gap: 2px 12px;
-    margin-bottom: 6px;
-    padding-bottom: 12px;
-  }
-  .rozdzial-atlasu__tytul {
-    padding-right: 0;
-  }
-  .rozdzial-atlasu__kropki {
-    display: none;
-  }
-  .rozdzial-atlasu__ile {
-    grid-column: 2;
-    font-size: 12px;
-  }
-  .pusto {
-    margin-top: 44px;
-    padding: 44px 24px 42px;
-  }
-  .pusto__tytul {
-    font-size: 28px;
-  }
-  .szczegoly {
-    padding-top: 12px;
-  }
-  .szczegoly__pagina {
-    margin-bottom: 18px;
-    padding-bottom: 6px;
-  }
-  .szczegoly__strzalki {
-    gap: 6px;
-  }
-  .szczegoly__folio {
-    min-width: 0;
-    font-size: 11.5px;
-  }
-  .szczegoly__folio em {
-    font-size: 22px;
-  }
-  .szczegoly__nazwa {
-    margin-top: 18px;
-  }
   .szczegoly__nazwa--krotka {
-    font-size: 50px;
+    font-size: var(--t4);
   }
+
   .szczegoly__nazwa--srednia {
-    font-size: 40px;
+    font-size: var(--t3);
   }
+
   .szczegoly__nazwa--dluga {
-    font-size: 33px;
+    font-size: var(--t2);
   }
-  .sasiedzi {
-    gap: 16px;
-    margin-top: 40px;
-  }
-  .sasiedzi__nazwa {
-    font-size: 19px;
-  }
-}
-
-/* Telefon: indeks jako lista — mała rycina po lewej, opis po prawej. */
-@media (max-width: 599px) {
-  .siatka-atlasu {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
-  }
-  .siatka-atlasu > li + li {
-    border-top: 0.75px solid var(--linia);
-  }
-  .karta-prep {
-    display: grid;
-    grid-template-columns: 116px minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr;
-    align-content: start;
-    column-gap: 16px;
-    padding: 16px 0;
-  }
-  .karta-prep__obraz {
-    grid-row: 1 / span 3;
-    align-self: start;
-    padding: 5px;
-  }
-  .karta-prep__obraz::before {
-    display: none;
-  }
-  .karta-prep__obraz::after {
-    inset: 5px;
-  }
-  .karta-prep__obraz > img,
-  .karta-prep__obraz > .pusty-obraz {
-    box-shadow:
-      0 0 0 2px #f6f0e6,
-      0 0 0 2.75px rgba(150, 125, 100, 0.32);
-  }
-  .karta-prep:hover .karta-prep__obraz {
-    transform: none;
-  }
-  .karta-prep__podpis {
-    margin-top: 0;
-  }
-  .karta-prep__nazwa {
-    margin-top: 2px;
-    font-size: 21px;
-    line-height: 1.1;
-    text-wrap: pretty;
-  }
-  .karta-prep__meta {
-    margin-top: 6px;
-  }
-  .karta-prep__nazwa--ukryta {
-    gap: 8px;
-  }
-}
-
-/* Narząd: druga linia podpisu karty i nagłówka tablicy. */
-.karta-prep__narzad {
-  margin-top: 5px;
-  font-size: 15px;
-}
-
-.szczegoly__narzad {
-  margin-top: 14px;
-  font-size: 20px;
-  animation: wynurz 1000ms var(--krzywa) backwards 200ms;
-}
-
-.szczegoly__narzad .narzad__etykieta {
-  font-size: 12.5px;
 }
 
 @media (max-width: 719px) {
-  .karta-prep__narzad {
-    margin-top: 3px;
-    font-size: 14px;
+  .szczegoly {
+    padding-top: 8px;
   }
-  .szczegoly__narzad {
-    margin-top: 10px;
-    font-size: 18px;
+
+  .szczegoly__pasek {
+    margin-bottom: 12px;
+  }
+
+  .szczegoly__uklad {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .szczegoly__zdjecie {
+    position: static;
+    margin: 0 calc(-1 * var(--margines));
+  }
+
+  .szczegoly__zdjecie .stolik__okno {
+    border-radius: 0;
+  }
+
+  .szczegoly__zdjecie .stolik__listwa {
+    padding: 0 var(--margines);
+  }
+
+  .szczegoly__nazwa--krotka {
+    font-size: var(--t4);
+  }
+
+  .szczegoly__nazwa--srednia {
+    font-size: var(--t3);
+  }
+
+  .szczegoly__nazwa--dluga {
+    font-size: var(--t2);
+  }
+
+  .sasiedzi {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sasiedzi__link--dalej {
+    text-align: left;
+  }
+
+  .sasiedzi__link--dalej .sasiedzi__etykieta {
+    justify-content: flex-start;
   }
 }

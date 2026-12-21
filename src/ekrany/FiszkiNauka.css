@@ -1,0 +1,297 @@
+/* ===== Fiszki: nauka z talii =========================================== */
+
+.nauka-pasek {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--pole);
+  box-shadow: 0 1px 0 var(--linia);
+}
+
+.nauka-pasek__wnetrze {
+  max-width: calc(var(--szerokosc) + 2 * var(--margines));
+  height: var(--wysokosc-paska);
+  margin: 0 auto;
+  padding: 0 var(--margines);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nauka-pasek__wstecz {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  min-height: 44px;
+  padding: 0 14px 0 8px;
+  border: 1.5px solid var(--linia);
+  border-radius: 3px;
+  color: var(--tusz);
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color var(--ruch) var(--krzywa);
+}
+
+.nauka-pasek__wstecz:hover {
+  border-color: var(--tusz);
+}
+
+.nauka-pasek__tytul {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-variation-settings: 'SHRP' 90;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.nauka-pasek__reset {
+  flex: none;
+  font-size: 0.9375rem;
+}
+
+/* Stół: karta na środku, akcje pod nią. */
+.nauka__stol {
+  max-width: calc(760px + 2 * var(--margines));
+  display: grid;
+  justify-items: center;
+  gap: 22px;
+  padding-top: 24px;
+  padding-bottom: 64px;
+  --wysokosc-fiszki-tekstu: 400px;
+}
+
+.nauka__postep {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.nauka__licznik {
+  flex: none;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.nauka__karta {
+  width: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.nauka__karta:focus-visible {
+  outline-offset: 5px;
+}
+
+.nauka__akcje {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.nauka__akcje .przycisk {
+  flex: 1 1 0;
+  max-width: 280px;
+}
+
+.nauka__pokaz {
+  max-width: 360px !important;
+}
+
+.nauka__nie {
+  border-color: var(--eozyna);
+  background: var(--pole);
+  color: var(--eozyna);
+}
+
+.nauka__nie:hover {
+  background: var(--eozyna-mgla);
+}
+
+.nauka__umiem {
+  background: var(--zielen);
+  color: #fff;
+}
+
+.nauka__umiem:hover {
+  background: #0b6a45;
+}
+
+.nauka__umiem .klawisz {
+  border-color: rgba(255, 255, 255, 0.75);
+  opacity: 0.95;
+}
+
+.nauka__stan {
+  max-width: 34rem;
+  font-size: 0.9375rem;
+  color: var(--tusz-2);
+  text-align: center;
+}
+
+.nauka__pusto,
+.nauka-brak {
+  padding-top: 48px;
+}
+
+.nauka-brak {
+  display: grid;
+  gap: 16px;
+}
+
+.nauka-brak__wstecz {
+  justify-self: start;
+  gap: 6px;
+}
+
+/* Koniec sesji. */
+.koniec-sesji {
+  display: grid;
+  gap: 24px;
+  padding-top: 52px;
+}
+
+.koniec-sesji__glowa {
+  display: grid;
+  gap: 14px;
+}
+
+.koniec-sesji__tytul {
+  font-size: clamp(2.4rem, 1.4rem + 3.4vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  outline: none;
+}
+
+.koniec-sesji__wynik {
+  max-width: 44rem;
+  font-size: var(--t1);
+  line-height: 1.45;
+  color: var(--tusz-2);
+}
+
+.koniec-sesji__klatki {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.klatka-fiszki {
+  display: block;
+}
+
+.klatka-fiszki__zdjecie,
+.klatka-fiszki__tekst {
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+  box-shadow:
+    0 0 0 1px rgba(36, 26, 87, 0.14),
+    0 6px 12px -8px rgba(36, 26, 87, 0.4);
+}
+
+.klatka-fiszki__zdjecie {
+  background: var(--pole);
+}
+
+.klatka-fiszki__tekst {
+  display: block;
+  overflow: hidden;
+  padding: 8px;
+  background: var(--pole);
+  font-size: 0.75rem;
+  line-height: 1.3;
+}
+
+.klatka-fiszki--nie .klatka-fiszki__tekst {
+  filter: blur(1.6px);
+}
+
+.koniec-sesji__legenda {
+  font-size: 0.9375rem;
+  color: var(--tusz-2);
+}
+
+.koniec-sesji__przyciski {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 14px;
+  margin-top: 8px;
+}
+
+@media (max-width: 719px) {
+  .nauka-pasek__wnetrze {
+    gap: 10px;
+  }
+
+  .nauka-pasek__wstecz {
+    padding: 0 10px 0 6px;
+  }
+
+  .nauka-pasek__tytul {
+    font-size: 0.9375rem;
+  }
+
+  .nauka-pasek__reset {
+    font-size: 0.875rem;
+    padding: 0 2px;
+  }
+
+  /* Telefon: karta na środku wolnego miejsca, przyciski nisko, pod kciukiem. */
+  .nauka__stol {
+    min-height: calc(100dvh - var(--wysokosc-paska));
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    gap: 16px;
+    padding-top: 14px;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom));
+    --wysokosc-fiszki-tekstu: 300px;
+  }
+
+  .nauka__karta {
+    align-self: center;
+  }
+
+  .nauka__akcje {
+    gap: 10px;
+  }
+
+  .nauka__akcje .przycisk {
+    min-height: 60px;
+    padding: 0 12px;
+  }
+
+  .koniec-sesji {
+    padding-top: 28px;
+  }
+
+  .koniec-sesji__wynik {
+    font-size: 1.0625rem;
+  }
+
+  .koniec-sesji__klatki {
+    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+    gap: 8px;
+  }
+
+  .koniec-sesji__przyciski .przycisk {
+    flex: 1 1 100%;
+  }
+}
+
+/* Bez klawiatury (dotyk, wąski ekran) podpowiedzi o klawiszach nic nie dają. */
+@media (hover: none), (max-width: 719px) {
+  .nauka__akcje .klawisz,
+  .nauka__klawisze {
+    display: none;
+  }
+}

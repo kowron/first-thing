@@ -1,0 +1,364 @@
+/* ===== Fiszki: przegląd talii ========================================== */
+
+/* Stos kart: wierzch talii. Zdjęcie ostrzejsze, gdy umiesz więcej kart. */
+.stos {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 88px;
+  aspect-ratio: 4 / 3;
+}
+
+.stos--duzy {
+  width: 156px;
+}
+
+.stos__karta {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background: var(--pole);
+  box-shadow:
+    0 0 0 1px rgba(36, 26, 87, 0.16),
+    0 6px 12px -8px rgba(36, 26, 87, 0.45);
+}
+
+.stos__karta--3 {
+  transform: rotate(-7deg) translate(-3px, 2px);
+}
+
+.stos__karta--2 {
+  transform: rotate(4deg) translate(3px, 1px);
+}
+
+.stos__karta--1 {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.stos__karta--1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(var(--rozmycie-talii, 0px));
+  transform: scale(1.1);
+}
+
+.stos__litery {
+  font-size: 1.25rem;
+  font-weight: 800;
+  font-variation-settings: 'SHRP' 100;
+  color: var(--tusz-2);
+}
+
+/* Ucz się dalej. */
+.dalej {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 64px;
+  padding: 26px 28px 26px 34px;
+  border: 1.5px solid var(--tusz);
+  border-radius: 3px;
+}
+
+.dalej__tekst {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.dalej__etykieta {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--tusz-2);
+}
+
+.dalej__tytul {
+  font-size: var(--t2);
+  letter-spacing: -0.03em;
+}
+
+.dalej__stan {
+  color: var(--tusz-2);
+}
+
+/* Macierz: wiersze to ćwiczenia, kolumny to rodzaje talii. */
+.talie {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) minmax(0, 1.5fr) minmax(0, 1.05fr);
+  column-gap: 36px;
+}
+
+.talie__tytul {
+  grid-column: 1 / -1;
+  margin-bottom: 18px;
+}
+
+.talie__naglowki {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+  padding-bottom: 10px;
+  border-bottom: 1.5px solid var(--tusz);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  color: var(--tusz-2);
+}
+
+.talie__wiersze {
+  grid-column: 1 / 3;
+  grid-row: 3;
+  display: grid;
+  grid-template-columns: subgrid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.talie--z-pytaniami .talie__wiersze {
+  grid-column: 1 / -1;
+}
+
+.talie__wiersz {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--linia);
+}
+
+.talie__zajecia {
+  display: grid;
+  grid-template-columns: 2.2ch minmax(0, 1fr);
+  align-items: baseline;
+  gap: 12px;
+}
+
+.talie__nr {
+  font-size: var(--t2);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variation-settings: 'SHRP' 100;
+  font-variant-numeric: tabular-nums;
+}
+
+.talie__nazwa {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.talie__komorka {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.talie__brak {
+  color: var(--tusz-2);
+}
+
+/* Talia w komórce: cały wiersz jest linkiem. */
+.talia {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  min-height: 84px;
+  padding: 10px 12px 10px 16px;
+  border-radius: 3px;
+  color: var(--tusz);
+  text-decoration: none;
+  transition: background-color var(--ruch) var(--krzywa);
+}
+
+.talia:hover {
+  background: var(--szklo-jasne);
+}
+
+.talia:hover .talia__tytul {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.talia__tekst {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.talia__tytul {
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+/* Rodzaj talii: na szerokim ekranie mówi go nagłówek kolumny, więc tylko dla czytnika. */
+.talia__rodzaj {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.talia__stan {
+  font-size: 0.9375rem;
+  color: var(--tusz-2);
+}
+
+/* Pusta kolumna pytań: jedna notka na górze kolumny, która przy przewijaniu jedzie razem z listą. */
+.pytania-wkrotce {
+  grid-column: 3;
+  grid-row: 3;
+  align-self: start;
+  position: sticky;
+  top: calc(var(--wysokosc-paska) + 24px);
+  display: grid;
+  gap: 10px;
+  margin: 14px 0;
+  padding: 28px;
+  border: 1.5px dashed var(--linia-mocna);
+  border-radius: 3px;
+}
+
+.pytania-wkrotce__tytul {
+  font-size: var(--t1);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-variation-settings: 'SHRP' 100;
+}
+
+.pytania-wkrotce__opis {
+  color: var(--tusz-2);
+}
+
+@media (max-width: 1099px) {
+  .talie {
+    grid-template-columns: minmax(180px, 0.8fr) minmax(0, 1.4fr) minmax(0, 1fr);
+    column-gap: 24px;
+  }
+
+  .dalej {
+    gap: 24px;
+    padding: 22px 24px;
+  }
+}
+
+/* Tablet bez talii z pytaniami: pusta kolumna byłaby wąskim paskiem, więc notka idzie nad listę. */
+@media (min-width: 720px) and (max-width: 1099px) {
+  .talie:not(.talie--z-pytaniami) {
+    grid-template-columns: minmax(180px, 0.8fr) minmax(0, 2.4fr);
+  }
+
+  .talie:not(.talie--z-pytaniami) .pytania-wkrotce {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    position: static;
+    margin: 0 0 28px;
+    padding: 22px 24px;
+  }
+
+  .talie:not(.talie--z-pytaniami) .talie__naglowki {
+    grid-row: 3;
+  }
+
+  .talie:not(.talie--z-pytaniami) .talie__naglowki span:last-child {
+    display: none;
+  }
+
+  .talie:not(.talie--z-pytaniami) .talie__wiersze {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+}
+
+@media (max-width: 719px) {
+  .dalej {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 16px 18px;
+    margin-bottom: 44px;
+    padding: 18px 16px 16px;
+  }
+
+  .stos--duzy {
+    width: 96px;
+  }
+
+  .dalej__tytul {
+    font-size: 1.25rem;
+  }
+
+  .dalej__przycisk {
+    grid-column: 1 / -1;
+  }
+
+  .talie {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .talie__tytul {
+    margin-bottom: 14px;
+  }
+
+  .talie__naglowki {
+    display: none;
+  }
+
+  .pytania-wkrotce {
+    position: static;
+    margin: 0 0 18px;
+    padding: 20px 18px;
+  }
+
+  .pytania-wkrotce__tytul {
+    font-size: 1.125rem;
+  }
+
+  .talie__wiersz {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding: 16px 0 10px;
+  }
+
+  .talie__wiersz:first-child {
+    border-top: 1.5px solid var(--tusz);
+  }
+
+  .talia {
+    gap: 16px;
+    min-height: 72px;
+    margin: 0 -8px;
+    padding: 8px;
+  }
+
+  .talie__komorka--pytania .talie__brak {
+    display: none;
+  }
+
+  .talia__rodzaj {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--tusz-2);
+  }
+
+  .stos {
+    width: 76px;
+  }
+}

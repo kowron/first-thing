@@ -1,20 +1,17 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
-import { adresObrazu, podpisZrodla, preparat as znajdz, tytulZajec } from '../dane/indeks';
+import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { IkonaDalej, IkonaWstecz } from '../komponenty/Ikony';
+import { Miernik, OPIS_POZIOMU } from '../komponenty/Miernik';
 import { Miniatury } from '../komponenty/Miniatury';
 import { Narzad, powtarzaNazwe } from '../komponenty/Narzad';
+import { literaZdjecia, opisZdjecia } from '../komponenty/opisy';
 import { Podglad } from '../komponenty/Podglad';
-import { Szkielko } from '../komponenty/Szkielko';
 import { sierotki } from '../komponenty/typografia';
 import { kategoria, stanPreparatu } from '../logika/postep';
-import { rzymska } from '../komponenty/rzymskie';
 import { useStan } from '../stan';
 import './Atlas.css';
-import './Gra.css';
-
-const OPIS_STANU = { nowy: 'Nowy', nauka: 'W nauce', opanowany: 'Opanowany' } as const;
 
 /** Stopień tytułu zależy od długości nazwy — długie nazwy nie mogą rozsadzić strony. */
 function dlugoscNazwy(nazwa: string): 'krotka' | 'srednia' | 'dluga' {
@@ -28,13 +25,10 @@ export function AtlasSzczegoly() {
   const prep = znajdz(id);
   if (!prep) {
     return (
-      <div className="strona strona--waska szczegoly-brak">
-        <p className="kapitaliki">Atlas · tablica nieznana</p>
-        <h1 className="szczegoly-brak__tytul">
-          Nie ma <em>takiej tablicy</em>
-        </h1>
-        <p className="szczegoly-brak__opis">
-          Być może zmieniła nazwę. <Link to="/atlas">Wróć do atlasu</Link>.
+      <div className="strona szczegoly-brak">
+        <h1 className="tytul-strony">Nie ma takiego preparatu</h1>
+        <p className="wstep">
+          Może zmienił nazwę. <Link to="/atlas">Wróć do atlasu</Link>.
         </p>
       </div>
     );
@@ -52,13 +46,12 @@ function Szczegoly({ id }: { id: string }) {
   const i = PREPARATY.findIndex((p) => p.id === prep.id);
   const poprzedni = PREPARATY[i - 1];
   const nastepny = PREPARATY[i + 1];
-  const litera = String.fromCharCode(97 + obrazIndex);
   const grupaInna = prep.grupa !== tytulZajec(prep.zajecia);
 
   return (
     <div className="szczegoly strona">
-      <nav className="szczegoly__pagina" aria-label="Nawigacja atlasu">
-        <Link to="/atlas" className="link-wstecz">
+      <nav className="szczegoly__pasek" aria-label="Nawigacja atlasu">
+        <Link to="/atlas" className="link szczegoly__wstecz">
           <IkonaWstecz rozmiar={18} />
           Atlas
         </Link>
@@ -70,8 +63,8 @@ function Szczegoly({ id }: { id: string }) {
           ) : (
             <span className="przycisk-ikona przycisk-ikona--pusty" aria-hidden="true" />
           )}
-          <span className="szczegoly__folio" aria-hidden="true">
-            Tablica <em>{i + 1}</em> z&nbsp;{PREPARATY.length}
+          <span className="szczegoly__ktory" aria-hidden="true">
+            <span className="liczby">{i + 1}</span> z&nbsp;<span className="liczby">{PREPARATY.length}</span>
           </span>
           {nastepny ? (
             <Link to={`/atlas/${nastepny.id}`} className="przycisk-ikona" aria-label={`Następny: ${nastepny.nazwa}`} title={nastepny.nazwa}>
@@ -87,41 +80,19 @@ function Szczegoly({ id }: { id: string }) {
         <div className="szczegoly__zdjecie">
           <Podglad
             src={adresObrazu(obraz)}
-            alt={`${prep.nazwa} — ${podpisZrodla(obraz)}`}
-            naglowek={
-              <>
-                <span className="tablica">
-                  Tablica <em>{i + 1}</em>
-                </span>
-                <span className="tablica__meta">
-                  rycina {litera}
-                  {prep.obrazy.length > 1 ? ` z ${prep.obrazy.length}` : ''}
-                </span>
-              </>
-            }
+            alt={`${prep.nazwa}. ${opisZdjecia(obraz)}`}
             podpis={
               <>
-                <span className="ryc">
-                  Ryc. {i + 1}
-                  {litera}.
-                </span>{' '}
-                <span className="ryc__nazwa">{sierotki(prep.nazwa)}.</span> {sierotki(podpisZrodla(obraz))}.
+                Zdjęcie {literaZdjecia(obrazIndex)}
+                {prep.obrazy.length > 1 ? ` z ${prep.obrazy.length}` : ''}. {sierotki(opisZdjecia(obraz))}.
               </>
             }
           />
         </div>
 
-        <span className="gra__grzbiet" aria-hidden="true" />
-
         <section className="szczegoly__opis">
-          <p className="szczegoly__rozdzial">
-            <span className="szczegoly__rozdzial-nr" aria-hidden="true">
-              {rzymska(prep.zajecia)}.
-            </span>
-            <span>
-              <span className="ukryte">Zajęcia {prep.zajecia}: </span>
-              {sierotki(tytulZajec(prep.zajecia))}
-            </span>
+          <p className="szczegoly__zajecia">
+            Ćwiczenie {prep.zajecia}: {tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}
           </p>
           <h1 className={`szczegoly__nazwa szczegoly__nazwa--${dlugoscNazwy(prep.nazwa)}`}>{sierotki(prep.nazwa)}</h1>
           {prep.narzad && !powtarzaNazwe(prep.narzad, prep.nazwa) && (
@@ -129,45 +100,49 @@ function Szczegoly({ id }: { id: string }) {
               <Narzad narzad={prep.narzad} />
             </p>
           )}
-          {prep.aliasy && prep.aliasy.length > 0 && <p className="szczegoly__aliasy">także: {prep.aliasy.join(', ')}</p>}
-          {/* Grupa powtarzająca tytuł rozdziału nie jest pokazywana drugi raz. */}
-          {(grupaInna || prep.barwienie) && (
-            <ul className="chipy szczegoly__chipy">
-              {grupaInna && <li className="chip">{prep.grupa}</li>}
-              {prep.barwienie && <li className="chip">barwienie {prep.barwienie}</li>}
-            </ul>
+          {prep.aliasy && prep.aliasy.length > 0 && (
+            <p className="szczegoly__aliasy">Inne nazwy: {prep.aliasy.join(', ')}</p>
           )}
-          <p className={`szczegoly__stan szczegoly__stan--${k}`}>
-            <Szkielko stan={k} blad={s.ostatniBlad} szerokosc={48} />
+          {/* Grupa powtarzająca tytuł ćwiczenia nie jest pokazywana drugi raz. */}
+          {(grupaInna || prep.barwienie) && (
+            <p className="szczegoly__aliasy">
+              {[grupaInna ? prep.grupa : null, prep.barwienie ? `barwienie ${prep.barwienie}` : null].filter(Boolean).join(', ')}
+            </p>
+          )}
+          <p className="szczegoly__stan">
+            <Miernik poziom={s.poziom} etykieta={false} />
             <span>
-              <span className="szczegoly__stan-nazwa">{OPIS_STANU[k]}</span>
-              {s.proby > 0 && (
-                <span className="szczegoly__proby">
-                  {' '}
-                  · prób: <span className="liczby">{s.proby}</span>, błędów: <span className="liczby">{s.bledy}</span>
-                </span>
+              <strong>{OPIS_POZIOMU[k]}</strong>
+              {s.proby > 0 ? (
+                <>
+                  . Prób: <span className="liczby">{s.proby}</span>, błędów: <span className="liczby">{s.bledy}</span>.
+                </>
+              ) : (
+                '. Jeszcze nie było w rundzie.'
               )}
             </span>
           </p>
           {prep.cechy && prep.cechy.length > 0 && (
-            <>
+            <div className="szczegoly__blok">
               <h2 className="podtytul">Po czym poznać</h2>
               <ol className="cechy">
                 {prep.cechy.map((c) => (
                   <li key={c}>{c}</li>
                 ))}
               </ol>
-            </>
+            </div>
           )}
-          <h2 className="podtytul">{prep.obrazy.length > 1 ? `Ryciny (${prep.obrazy.length})` : 'Rycina'}</h2>
-          <Miniatury prep={prep} wybrany={obrazIndex} onWybor={setObrazIndex} />
+          <div className="szczegoly__blok">
+            <h2 className="podtytul">{prep.obrazy.length > 1 ? `Zdjęcia (${prep.obrazy.length})` : 'Zdjęcie'}</h2>
+            <Miniatury prep={prep} wybrany={obrazIndex} onWybor={setObrazIndex} />
+          </div>
 
           {(poprzedni || nastepny) && (
-            <nav className="sasiedzi" aria-label="Sąsiednie tablice">
+            <nav className="sasiedzi" aria-label="Sąsiednie preparaty">
               {poprzedni ? (
-                <Link to={`/atlas/${poprzedni.id}`} className="sasiedzi__link sasiedzi__link--wstecz">
+                <Link to={`/atlas/${poprzedni.id}`} className="sasiedzi__link">
                   <span className="sasiedzi__etykieta">
-                    <IkonaWstecz rozmiar={15} /> Poprzednia
+                    <IkonaWstecz rozmiar={16} /> Poprzedni
                   </span>
                   <span className="sasiedzi__nazwa">{sierotki(poprzedni.nazwa)}</span>
                 </Link>
@@ -177,7 +152,7 @@ function Szczegoly({ id }: { id: string }) {
               {nastepny && (
                 <Link to={`/atlas/${nastepny.id}`} className="sasiedzi__link sasiedzi__link--dalej">
                   <span className="sasiedzi__etykieta">
-                    Następna <IkonaDalej rozmiar={15} />
+                    Następny <IkonaDalej rozmiar={16} />
                   </span>
                   <span className="sasiedzi__nazwa">{sierotki(nastepny.nazwa)}</span>
                 </Link>

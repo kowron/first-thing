@@ -1,7 +1,7 @@
 # Szkiełko
 
-Spokojna gra w rozpoznawanie preparatów histologicznych. Strona w pełni statyczna
-(Vite + React + TypeScript), postęp zapisuje się w `localStorage` przeglądarki.
+Rozpoznawanie preparatów histologicznych i fiszki przed egzaminem praktycznym. Strona
+w pełni statyczna (Vite + React + TypeScript), postęp zapisuje się w `localStorage` przeglądarki.
 Plan wyglądu i zachowania: [`docs/PROJEKT.md`](docs/PROJEKT.md).
 
 ## Uruchomienie
@@ -9,7 +9,7 @@ Plan wyglądu i zachowania: [`docs/PROJEKT.md`](docs/PROJEKT.md).
 ```bash
 npm install
 npm run dev       # serwer deweloperski
-npm test          # testy logiki gry (Vitest)
+npm test          # testy logiki gry i postępu fiszek (Vitest)
 npm run build     # wersja produkcyjna w dist/
 npm run preview   # podgląd wersji produkcyjnej
 ```
@@ -28,6 +28,34 @@ Nowe zajęcia dopisuje się w `src/dane/zajecia.ts`.
 
 Jeśli pliku obrazu brakuje (albo nie da się go wczytać), aplikacja pokazuje w jego
 miejscu pusty stan „Miejsce na zdjęcie preparatu” — nic się nie psuje.
+
+## Jak dodać fiszkę
+
+Fiszek ze zdjęciami preparatów (zdjęcie z przodu, nazwa i narząd z tyłu) nie trzeba
+dopisywać: aplikacja robi je sama z `src/dane/preparaty.ts`, po jednej talii na ćwiczenie.
+Ręcznie dopisuje się tylko fiszki z pytaniami — w `src/dane/fiszki.ts`, na liście
+`TALIE_FISZEK` (na razie pustej):
+
+```ts
+export const TALIE_FISZEK: TaliaFiszek[] = [
+  {
+    id: 'cw1-nablonki',   // unikalny; małe litery, cyfry i myślniki — trafia do adresu #/fiszki/cw1-nablonki
+    tytul: 'Nabłonki',
+    zajecia: 1,           // numer ćwiczenia z src/dane/zajecia.ts (1–8)
+    karty: [
+      { zajecia: 1, przod: 'Treść pytania', tyl: 'Odpowiedź' },
+      { zajecia: 1, przod: 'Pytanie do zdjęcia', tyl: 'Odpowiedź', obraz: 'nablonek-wielorzedowy/2.jpg' },
+    ],
+  },
+];
+```
+
+- Talia pojawia się w zakładce Fiszki w wierszu swojego ćwiczenia, w kolumnie „Pytania”.
+  Nową kartę dopisuje się do `karty` istniejącej talii.
+- `obraz` jest opcjonalny: ścieżka względem `public/preparaty/`, tak jak w `preparaty.ts`.
+- Postęp („umiem” / „jeszcze nie”) zapamiętuje się po treści przodu karty: poprawka
+  odpowiedzi (`tyl`) go nie kasuje, zmiana pytania (`przod`) — tak.
+- Talia z pustą listą `karty` pokazuje się jako „Na razie pusta”.
 
 ## Dane
 

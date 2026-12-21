@@ -1,16 +1,16 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent, type Ref } from 'react';
 import { useNavigate } from 'react-router';
-import { adresObrazu, podpisZrodla, preparat as znajdz } from '../dane/indeks';
+import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
-import { NAZWY_ZRODEL, type Preparat } from '../dane/typy';
+import type { Preparat } from '../dane/typy';
 import { Dialog } from '../komponenty/Dialog';
-import { IkonaPtaszek, IkonaSeria, IkonaStrzalka, IkonaZamknij } from '../komponenty/Ikony';
-import { Pieczec } from '../komponenty/Pieczec';
-import { rzymska } from '../komponenty/rzymskie';
+import { IkonaPtaszek, IkonaZamknij } from '../komponenty/Ikony';
 import { Miniatury } from '../komponenty/Miniatury';
 import { Narzad, powtarzaNazwe } from '../komponenty/Narzad';
+import { opisZdjecia } from '../komponenty/opisy';
 import { Podglad } from '../komponenty/Podglad';
-import { sierotki } from '../komponenty/typografia';
+import { pulaRundy } from '../komponenty/runda';
+import { malaPierwsza, sierotki } from '../komponenty/typografia';
 import { sprawdzWpisanaOdpowiedz } from '../logika/odpowiedzi';
 import { useStan, type OdpowiedzWRundzie, type Runda } from '../stan';
 import { Podsumowanie } from './Podsumowanie';
@@ -24,11 +24,8 @@ export function Gra() {
   // Wejście bezpośrednio na /gra (np. odświeżenie) — nowa runda z zapisanych ustawień.
   useEffect(() => {
     if (runda) return;
-    const zakres = ustawienia.wybraneZajecia.length
-      ? PREPARATY.filter((p) => ustawienia.wybraneZajecia.includes(p.zajecia))
-      : PREPARATY;
-    rozpocznijRunde((zakres.length ? zakres : PREPARATY).map((p) => p.id));
-  }, [runda, ustawienia.wybraneZajecia, rozpocznijRunde]);
+    rozpocznijRunde(pulaRundy(ustawienia).map((p) => p.id));
+  }, [runda, ustawienia, rozpocznijRunde]);
 
   if (!runda) return null;
   if (runda.zakonczona) return <Podsumowanie runda={runda} />;
@@ -155,17 +152,19 @@ function RundaWToku({ runda }: { runda: Runda }) {
     <div className={`gra gra--${runda.tryb}`}>
       <header className="gra-pasek">
         <div className="gra-pasek__wnetrze">
-          <button type="button" className="gra-pasek__wyjscie" onClick={() => setWyjscie(true)} aria-label="Zakończ rundę">
-            <IkonaZamknij rozmiar={18} />
-            <span aria-hidden="true">Zakończ</span>
+          <button type="button" className="gra-pasek__wyjscie" onClick={() => setWyjscie(true)}>
+            <IkonaZamknij rozmiar={18} strokeWidth={2.2} />
+            <span>
+              Zakończ<span className="ukryte"> rundę</span>
+            </span>
           </button>
-          <ol className="folio" aria-label="Postęp rundy">
+          <ol className="kreski" aria-label="Postęp rundy">
             {runda.pytania.map((p, i) => {
               const o = runda.odpowiedzi[i];
-              const stan = o ? (o.poprawna ? 'dobrze' : 'zle') : i === nr ? 'biezace' : 'czeka';
+              const stan = o ? (o.poprawna ? 'dobrze' : 'zle') : i === nr ? 'teraz' : 'czeka';
               const opis = o ? (o.poprawna ? 'dobrze' : 'źle') : i === nr ? 'bieżące' : 'przed tobą';
               return (
-                <li key={p.preparatId} className={`folio__kreska folio__kreska--${stan}`}>
+                <li key={p.preparatId} className={`kreski__kreska kreski__kreska--${stan}`}>
                   <span className="ukryte">
                     Pytanie {i + 1}: {opis}
                   </span>
@@ -173,78 +172,55 @@ function RundaWToku({ runda }: { runda: Runda }) {
               );
             })}
           </ol>
-          <p className="gra-pasek__licznik" aria-label={`Pytanie ${nr + 1} z ${wszystkich}`}>
-            <span className="gra-pasek__nr">{nr + 1}</span>
-            <span className="gra-pasek__z">z {wszystkich}</span>
+          <p className="gra-pasek__licznik">
+            <span className="ukryte">Pytanie </span>
+            <span className="liczby gra-pasek__nr">{nr + 1}</span> z&nbsp;<span className="liczby">{wszystkich}</span>
           </p>
           <p className={`seria${biezacaSeria >= 3 ? ' seria--widoczna' : ''}`} aria-live="polite">
             {biezacaSeria >= 3 && (
               <>
-                <IkonaSeria rozmiar={15} className="seria__ikona" />
-                <span className="liczby">{biezacaSeria}</span>
-                <span className="seria__opis" aria-hidden="true">
-                  z rzędu
-                </span>
-                <span className="ukryte"> poprawnych odpowiedzi z rzędu</span>
+                <span className="liczby">{biezacaSeria}</span> z&nbsp;rzędu
+                <span className="ukryte"> poprawnych odpowiedzi</span>
               </>
             )}
           </p>
         </div>
       </header>
 
-      <div className={`gra__uklad${odpowiedziano ? ' gra__uklad--po' : ''}`} key={nr}>
+      <div className={`gra__uklad strona${odpowiedziano ? ' gra__uklad--po' : ''}`} key={nr}>
         <div className="gra__zdjecie">
           <Podglad
             src={adresObrazu(obraz)}
-            alt={odpowiedziano ? `${prep.nazwa} — ${podpisZrodla(obraz)}` : 'Zdjęcie preparatu do rozpoznania'}
-            bibulka={`Tablica ${rzymska(nr + 1)}`}
-            naglowek={
-              <>
-                <span className="tablica">
-                  Tablica <em>{rzymska(nr + 1)}</em>
-                </span>
-                <span className="tablica__meta">{runda.tryb === 'wybor' ? 'wybór z czterech' : 'wpisz nazwę'}</span>
-              </>
-            }
+            alt={odpowiedziano ? `${prep.nazwa}. ${opisZdjecia(obraz)}` : 'Zdjęcie preparatu do rozpoznania'}
             podpis={
-              <>
-                <span className="ryc">Ryc. {nr + 1}.</span>{' '}
-                {odpowiedziano ? (
-                  <>
-                    <span className="ryc__nazwa">{sierotki(prep.nazwa)}.</span> {sierotki(podpisZrodla(obraz))}.
-                  </>
-                ) : (
-                  <>
-                    Preparat do rozpoznania.
-                    <span className="gra__dopisek"> Źródło zdjęcia pojawi się po odpowiedzi.</span>
-                  </>
-                )}
-              </>
+              odpowiedziano ? (
+                <>
+                  <strong>{sierotki(prep.nazwa)}</strong>. {sierotki(opisZdjecia(obraz))}.
+                </>
+              ) : (
+                'Źródło zdjęcia zobaczysz po odpowiedzi.'
+              )
             }
             nakladka={
               odpowiedziano ? (
-                <span className="gra__pieczec">
-                  <Pieczec rodzaj={odp.poprawna ? 'dobrze' : 'zle'} dopisek={`ryc. ${nr + 1}`} />
+                <span className={`werdykt-znak werdykt-znak--${odp.poprawna ? 'dobrze' : 'zle'}`} aria-hidden="true">
+                  {odp.poprawna ? <IkonaPtaszek rozmiar={18} strokeWidth={2.6} /> : <IkonaZamknij rozmiar={16} strokeWidth={2.6} />}
+                  {odp.poprawna ? 'Dobrze' : 'Pudło'}
                 </span>
               ) : null
             }
           />
         </div>
 
-        <span className="gra__grzbiet" aria-hidden="true" />
-
         <section className="gra__pytanie" aria-labelledby="pytanie-tytul">
-          <p className="gra__etykieta">
-            <span>Pytanie {nr + 1}</span>
-          </p>
           <h1 id="pytanie-tytul" className="gra__tytul">
-            Co to za <em>preparat?</em>
+            Co to za preparat?
           </h1>
 
           {runda.tryb === 'wybor' ? (
             <>
               <p className="gra__podpowiedz">
-                Wybierz odpowiedź albo naciśnij klawisz <span className="liczby">1–4</span>.
+                Kliknij odpowiedź albo naciśnij klawisz <kbd>1</kbd>–<kbd>4</kbd>.
               </p>
               <ol className="odpowiedzi">
                 {pytanie.opcje.map((id, i) => {
@@ -264,22 +240,16 @@ function RundaWToku({ runda }: { runda: Runda }) {
                         disabled={odpowiedziano}
                         aria-keyshortcuts={`${i + 1} ${LITERY[i]}`}
                       >
-                        <span className="odpowiedz__litera" aria-hidden="true">
-                          {LITERY[i].toLowerCase()}
-                        </span>
-                        <span className="odpowiedz__tekst z-prowadnica">
-                          <span className="odpowiedz__nazwa">{sierotki(p.nazwa)}</span>
-                          <span className="prowadnica odpowiedz__kropki" aria-hidden="true" />
-                        </span>
-                        <span className="odpowiedz__koniec" aria-hidden="true">
+                        <span className="odpowiedz__klawisz" aria-hidden="true">
                           {stan === 'dobra' ? (
-                            <IkonaPtaszek rozmiar={24} strokeWidth={2.2} />
+                            <IkonaPtaszek rozmiar={18} strokeWidth={2.6} />
                           ) : stan === 'zla' ? (
-                            <IkonaZamknij rozmiar={20} strokeWidth={2.2} />
+                            <IkonaZamknij rozmiar={16} strokeWidth={2.6} />
                           ) : (
-                            <span className="odpowiedz__klawisz">{i + 1}</span>
+                            i + 1
                           )}
                         </span>
+                        <span className="odpowiedz__nazwa">{sierotki(p.nazwa)}</span>
                         {stan === 'dobra' && <span className="ukryte"> — poprawna odpowiedź</span>}
                         {stan === 'zla' && <span className="ukryte"> — twoja odpowiedź, błędna</span>}
                       </button>
@@ -296,7 +266,7 @@ function RundaWToku({ runda }: { runda: Runda }) {
               <input
                 ref={poleRef}
                 id="pole-odpowiedzi"
-                className={`pole${odpowiedziano ? (odp.poprawna ? ' pole--dobrze' : ' pole--zle') : ''}`}
+                className={`pole wpisz__pole${odpowiedziano ? (odp.poprawna ? ' pole--dobrze' : ' pole--zle') : ''}`}
                 type="text"
                 value={odpowiedziano && odp.nieWiem ? '' : wpis}
                 onChange={(e) => setWpis(e.target.value)}
@@ -318,7 +288,7 @@ function RundaWToku({ runda }: { runda: Runda }) {
                   </button>
                 </div>
               )}
-              <p className="wpisz__podpowiedz">Wielkość liter i polskie znaki nie mają znaczenia.</p>
+              <p className="wpisz__podpowiedz">Wielkość liter i&nbsp;polskie znaki nie mają znaczenia.</p>
             </form>
           )}
 
@@ -332,7 +302,6 @@ function RundaWToku({ runda }: { runda: Runda }) {
               onObraz={setObrazIndex}
               onDalej={dalej}
               ostatnie={ostatnie}
-              nr={nr}
             />
           )}
         </section>
@@ -346,7 +315,7 @@ function RundaWToku({ runda }: { runda: Runda }) {
         onPotwierdz={wyjdz}
         onZamknij={() => setWyjscie(false)}
       >
-        Dotychczasowe odpowiedzi zostały już zapisane w postępie.
+        Odpowiedzi, których już udzielono, są zapisane w&nbsp;postępie.
       </Dialog>
     </div>
   );
@@ -361,24 +330,26 @@ type PanelProps = {
   onObraz: (i: number) => void;
   onDalej: () => void;
   ostatnie: boolean;
-  nr: number;
 };
 
-function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDalej, ostatnie, nr }: PanelProps) {
+function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDalej, ostatnie }: PanelProps) {
   const pomylony = odp.wybranyId ? znajdz(odp.wybranyId) : undefined;
-  const obraz = prep.obrazy[obrazIndex] ?? prep.obrazy[0];
   let werdykt: string;
   if (odp.poprawna) werdykt = 'Dobrze rozpoznane.';
-  else if (odp.nieWiem) werdykt = 'Nic straconego\u00a0— tak wygląda ten preparat.';
-  else if (odp.wpis !== undefined) werdykt = pomylony ? `To nie ${pomylony.nazwa.toLocaleLowerCase('pl')}.` : 'Tym razem nie.';
+  else if (odp.nieWiem) werdykt = 'Nic straconego. Tak wygląda ten preparat.';
+  else if (odp.wpis !== undefined) werdykt = pomylony ? `To nie ${malaPierwsza(pomylony.nazwa)}.` : 'Tym razem nie.';
   else werdykt = 'Tym razem nie.';
 
   return (
-    <section ref={ref} className={`wyjasnienie wyjasnienie--${odp.poprawna ? 'dobrze' : 'zle'}`} aria-live="polite" aria-labelledby="wyjasnienie-nazwa">
-      <p className="wyjasnienie__glowa">Objaśnienie do ryc. {nr + 1}</p>
+    <section
+      ref={ref}
+      className={`wyjasnienie wyjasnienie--${odp.poprawna ? 'dobrze' : 'zle'}`}
+      aria-live="polite"
+      aria-labelledby="wyjasnienie-nazwa"
+    >
       <p className="wyjasnienie__werdykt">
         <span className="wyjasnienie__ikona" aria-hidden="true">
-          {odp.poprawna ? <IkonaPtaszek rozmiar={16} strokeWidth={2.4} /> : <IkonaZamknij rozmiar={14} strokeWidth={2.4} />}
+          {odp.poprawna ? <IkonaPtaszek rozmiar={16} strokeWidth={2.6} /> : <IkonaZamknij rozmiar={14} strokeWidth={2.6} />}
         </span>
         {werdykt}
       </p>
@@ -395,35 +366,31 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
           <Narzad narzad={prep.narzad} />
         </p>
       )}
-      <ul className="chipy">
-        {prep.barwienie && <li className="chip">barwienie {prep.barwienie}</li>}
-        <li className="chip">zajęcia {rzymska(prep.zajecia)}</li>
-        <li className="chip">{NAZWY_ZRODEL[obraz.zrodlo]}</li>
-      </ul>
+      <p className="wyjasnienie__zajecia">
+        Ćwiczenie {prep.zajecia}: {tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}
+        {prep.barwienie ? `, barwienie ${prep.barwienie}` : ''}.
+      </p>
       {prep.cechy && prep.cechy.length > 0 && (
-        <>
+        <div className="wyjasnienie__cechy">
           <h3 className="podtytul">Po czym poznać</h3>
           <ol className="cechy">
             {prep.cechy.map((c) => (
               <li key={c}>{c}</li>
             ))}
           </ol>
-        </>
+        </div>
       )}
       {prep.obrazy.length > 1 && (
-        <div className="wyjasnienie__ryciny">
-          <h3 className="wyjasnienie__ryciny-tytul">Inne ryciny</h3>
+        <div className="wyjasnienie__zdjecia">
+          <h3 className="podtytul">Inne zdjęcia tego preparatu</h3>
           <Miniatury prep={prep} wybrany={obrazIndex} onWybor={onObraz} />
         </div>
       )}
       <div className="wyjasnienie__dol">
-        <button ref={dalejRef} type="button" className="przycisk przycisk--glowny przycisk--szeroki przycisk--duzy" onClick={onDalej}>
+        <button ref={dalejRef} type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={onDalej}>
           {ostatnie ? 'Zobacz wynik' : 'Dalej'}
-          <IkonaStrzalka rozmiar={18} className="przycisk__strzalka" />
+          <kbd className="klawisz">Enter</kbd>
         </button>
-        <span className="wyjasnienie__klawisz" aria-hidden="true">
-          albo <kbd>Enter</kbd>
-        </span>
       </div>
     </section>
   );

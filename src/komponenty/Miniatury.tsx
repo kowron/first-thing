@@ -1,8 +1,9 @@
-import { adresObrazu, podpisZrodla } from '../dane/indeks';
+import { adresObrazu } from '../dane/indeks';
 import type { Preparat } from '../dane/typy';
+import { literaZdjecia, opisZdjecia } from './opisy';
 import { ZdjeciePreparatu } from './ZdjeciePreparatu';
 
-/** Miniatury wszystkich wersji zdjęcia; kliknięcie wybiera wersję w podglądzie. */
+/** Miniatury wszystkich zdjęć preparatu; kliknięcie wybiera zdjęcie w podglądzie. */
 export function Miniatury({ prep, wybrany, onWybor }: { prep: Preparat; wybrany: number; onWybor: (i: number) => void }) {
   return (
     <ul className="miniatury">
@@ -13,12 +14,12 @@ export function Miniatury({ prep, wybrany, onWybor }: { prep: Preparat; wybrany:
             className={`miniatura${i === wybrany ? ' miniatura--wybrana' : ''}`}
             onClick={() => onWybor(i)}
             aria-pressed={i === wybrany}
-            aria-label={`Wersja ${i + 1}: ${podpisZrodla(o)}`}
-            title={podpisZrodla(o)}
+            aria-label={`Zdjęcie ${literaZdjecia(i)}: ${opisZdjecia(o)}`}
+            title={opisZdjecia(o)}
           >
             <ZdjeciePreparatu src={adresObrazu(o)} alt="" loading="lazy" maly />
             <span className="miniatura__litera" aria-hidden="true">
-              {String.fromCharCode(97 + i)}
+              {literaZdjecia(i)}
             </span>
           </button>
         </li>

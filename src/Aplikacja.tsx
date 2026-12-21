@@ -1,52 +1,85 @@
-import { useEffect } from 'react';
+import { useEffect, type ComponentType } from 'react';
 import { NavLink, Route, Routes, useLocation } from 'react-router';
-import { Logo } from './komponenty/Szkielko';
+import { IkonaAtlas, IkonaFiszki, IkonaPostep, IkonaRozpoznawanie } from './komponenty/Ikony';
+import { Logo } from './komponenty/Znak';
 import { Atlas } from './ekrany/Atlas';
 import { AtlasSzczegoly } from './ekrany/AtlasSzczegoly';
+import { Fiszki } from './ekrany/Fiszki';
+import { FiszkiNauka } from './ekrany/FiszkiNauka';
 import { Gra } from './ekrany/Gra';
 import { Postep } from './ekrany/Postep';
+import { Rozpoznawanie } from './ekrany/Rozpoznawanie';
 import { Start } from './ekrany/Start';
+import { useStan } from './stan';
 
-const LINKI = [
-  { do: '/', tekst: 'Graj' },
-  { do: '/atlas', tekst: 'Atlas' },
-  { do: '/postep', tekst: 'Postęp' },
+type Link = {
+  do: string;
+  tekst: string;
+  ikona: ComponentType<{ rozmiar?: number }>;
+  glowny: boolean;
+};
+
+/** Para głównych zajęć zawsze pierwsza i równa; Atlas i Postęp — pomocnicze. */
+const LINKI: Link[] = [
+  { do: '/rozpoznawanie', tekst: 'Rozpoznawanie', ikona: IkonaRozpoznawanie, glowny: true },
+  { do: '/fiszki', tekst: 'Fiszki', ikona: IkonaFiszki, glowny: true },
+  { do: '/atlas', tekst: 'Atlas', ikona: IkonaAtlas, glowny: false },
+  { do: '/postep', tekst: 'Postęp', ikona: IkonaPostep, glowny: false },
 ];
 
-const TYTULY: Record<string, string> = {
-  '/': 'Szkiełko',
-  '/gra': 'Gra · Szkiełko',
-  '/atlas': 'Atlas · Szkiełko',
-  '/postep': 'Postęp · Szkiełko',
-};
+function tytulStrony(sciezka: string): string {
+  if (sciezka === '/gra' || sciezka.startsWith('/rozpoznawanie')) return 'Rozpoznawanie – Szkiełko';
+  if (sciezka.startsWith('/fiszki')) return 'Fiszki – Szkiełko';
+  if (sciezka.startsWith('/atlas')) return 'Atlas – Szkiełko';
+  if (sciezka.startsWith('/postep')) return 'Postęp – Szkiełko';
+  return 'Szkiełko';
+}
 
 export function Aplikacja() {
   const { pathname } = useLocation();
-  const wGrze = pathname === '/gra';
+  const { runda } = useStan();
+  // Trwająca runda i nauka z talii mają własny pasek — bez nawigacji, żeby nic nie rozpraszało.
+  // Podsumowanie rundy (ta sama ścieżka /gra) znowu pokazuje nawigację.
+  const skupienie = (pathname === '/gra' && !runda?.zakonczona) || /^\/fiszki\/.+/.test(pathname);
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = TYTULY[pathname] ?? (pathname.startsWith('/atlas/') ? 'Atlas · Szkiełko' : 'Szkiełko');
+    document.title = tytulStrony(pathname);
   }, [pathname]);
 
   return (
-    <div className={`uklad${wGrze ? ' uklad--gra' : ''}`}>
-      <a className="pomin" href="#tresc" onClick={(e) => { e.preventDefault(); document.getElementById('tresc')?.focus(); }}>
+    <div className={`uklad${skupienie ? ' uklad--skupienie' : ''}`}>
+      <a
+        className="pomin"
+        href="#tresc"
+        onClick={(e) => {
+          e.preventDefault();
+          document.getElementById('tresc')?.focus();
+        }}
+      >
         Przejdź do treści
       </a>
-      {!wGrze && (
-        <header className="naglowek">
-          <div className="naglowek__wnetrze">
-            <NavLink to="/" className="naglowek__logo" aria-label="Szkiełko — strona startowa">
+      {!skupienie && (
+        <header className="pasek">
+          <div className="pasek__wnetrze">
+            <NavLink to="/" end className="pasek__logo" aria-label="Szkiełko, strona startowa">
               <Logo />
             </NavLink>
-            <p className="naglowek__motto" aria-hidden="true">
-              Atlas preparatów histologicznych
-            </p>
             <nav className="nawigacja" aria-label="Główna">
-              {LINKI.map(({ do: cel, tekst }) => (
-                <NavLink key={cel} to={cel} end={cel === '/'} className="nawigacja__link">
-                  <span>{tekst}</span>
+              {LINKI.map(({ do: cel, tekst, ikona: Ikona, glowny }) => (
+                <NavLink
+                  key={cel}
+                  to={cel}
+                  className={({ isActive }) =>
+                    `nawigacja__link nawigacja__link--${glowny ? 'glowny' : 'pomocniczy'}${
+                      isActive || (cel === '/rozpoznawanie' && pathname === '/gra') ? ' nawigacja__link--tu' : ''
+                    }`
+                  }
+                >
+                  <span className="nawigacja__ikona" aria-hidden="true">
+                    <Ikona rozmiar={22} />
+                  </span>
+                  <span className="nawigacja__tekst">{tekst}</span>
                 </NavLink>
               ))}
             </nav>
@@ -54,16 +87,17 @@ export function Aplikacja() {
         </header>
       )}
       <main id="tresc" tabIndex={-1} className="tresc">
-        <div key={wGrze ? 'gra' : pathname} className="kartka">
-          <Routes>
-            <Route path="/" element={<Start />} />
-            <Route path="/gra" element={<Gra />} />
-            <Route path="/atlas" element={<Atlas />} />
-            <Route path="/atlas/:id" element={<AtlasSzczegoly />} />
-            <Route path="/postep" element={<Postep />} />
-            <Route path="*" element={<Start />} />
-          </Routes>
-        </div>
+        <Routes>
+          <Route path="/" element={<Start />} />
+          <Route path="/rozpoznawanie" element={<Rozpoznawanie />} />
+          <Route path="/gra" element={<Gra />} />
+          <Route path="/fiszki" element={<Fiszki />} />
+          <Route path="/fiszki/:id" element={<FiszkiNauka />} />
+          <Route path="/atlas" element={<Atlas />} />
+          <Route path="/atlas/:id" element={<AtlasSzczegoly />} />
+          <Route path="/postep" element={<Postep />} />
+          <Route path="*" element={<Start />} />
+        </Routes>
       </main>
     </div>
   );

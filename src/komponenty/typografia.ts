@@ -11,6 +11,16 @@
 const TWARDA = '\u00a0';
 const LACZNIK = '\u2060';
 
+/**
+ * Mała pierwsza litera dla nazwy wstawionej w środek zdania („To nie krew żaby.”).
+ * Reszta zostaje bez zmian, więc nazwiska („Vatera-Pacciniego”) i skróty („PAS”) przetrwają.
+ */
+export function malaPierwsza(tekst: string): string {
+  const pierwszeSlowo = tekst.split(/\s/, 1)[0] ?? '';
+  if (pierwszeSlowo.length > 1 && pierwszeSlowo === pierwszeSlowo.toLocaleUpperCase('pl')) return tekst;
+  return tekst.charAt(0).toLocaleLowerCase('pl') + tekst.slice(1);
+}
+
 export function sierotki(tekst: string): string {
   return tekst
     .replace(/(?<=^|[\s(„])([aiouwzAIOUWZ]) /g, `$1${TWARDA}`)

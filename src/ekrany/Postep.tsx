@@ -3,181 +3,162 @@ import { Link } from 'react-router';
 import { adresObrazu, preparatyZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { ZAJECIA } from '../dane/zajecia';
+import { nazwaTalii, stanTalii } from '../fiszki/opis';
+import { ileUmiem } from '../fiszki/postep';
+import { useFiszki } from '../fiszki/StanFiszek';
+import { idsKart, TALIE_PO_KOLEI } from '../fiszki/talie';
 import { Dialog } from '../komponenty/Dialog';
-import { PasekStanow } from '../komponenty/PasekStanow';
-import { Szkielko } from '../komponenty/Szkielko';
-import { sierotki } from '../komponenty/typografia';
+import { OPIS_POZIOMU } from '../komponenty/Miernik';
+import { Stos } from '../komponenty/Stos';
+import { malaPierwsza, sierotki } from '../komponenty/typografia';
 import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { kategoria, najczesciejMylone, stanPreparatu, statystyki } from '../logika/postep';
 import { odmiana, procent } from '../logika/tekst';
-import { Liczba } from '../komponenty/Liczba';
-import { rzymska } from '../komponenty/rzymskie';
 import { useStan } from '../stan';
 import './Postep.css';
 
 export function Postep() {
   const { postep, wyzerujPostep } = useStan();
+  const { postep: postepFiszek, wyzerujFiszki } = useFiszki();
   const [potwierdz, setPotwierdz] = useState(false);
   const [wyzerowano, setWyzerowano] = useState(false);
   const st = statystyki(postep, PREPARATY);
   const mylone = najczesciejMylone(postep, PREPARATY, 8);
   const pusty = st.proby === 0 && st.rundy === 0;
-
-  const glowne = [
-    { etykieta: 'Opanowane', wartosc: st.opanowane, stan: 'opanowany' as const },
-    { etykieta: 'W\u00a0nauce', wartosc: st.wNauce, stan: 'nauka' as const },
-    { etykieta: 'Nowe', wartosc: st.nowe, stan: 'nowy' as const },
-  ];
+  const kartWszystkich = TALIE_PO_KOLEI.reduce((s, t) => s + t.karty.length, 0);
+  const kartUmianych = TALIE_PO_KOLEI.reduce((s, t) => s + ileUmiem(postepFiszek, t.id, idsKart(t)), 0);
 
   return (
     <div className="postep strona">
-      <header className="postep__glowa">
-        <div>
-          <p className="postep__kicker kapitaliki">Księga nauki</p>
-          <h1 className="postep__tytul">
-            Rejestr <em>postępu</em>
-          </h1>
-        </div>
-        <p className="postep__opis">
-          Każda dobra odpowiedź przybliża preparat do opanowania, a&nbsp;pomyłka cofa go do nauki. Postęp jest zapisany tylko
-          w&nbsp;tej przeglądarce.
+      <header className="naglowek-strony">
+        <h1 className="tytul-strony">Postęp</h1>
+        <p className="wstep">
+          Im pewniej rozpoznajesz preparat, tym ostrzejsze jest jego zdjęcie. Dobra odpowiedź wyostrza, pomyłka rozmywa. Postęp
+          zapisuje się tylko w&nbsp;tej przeglądarce.
         </p>
       </header>
 
-      <section className="rejestr" aria-label="Liczby ogólne">
-        <ul className="rejestr__glowne">
-          {glowne.map((k, i) => (
-            <li
-              key={k.etykieta}
-              className={`rejestr__pozycja rejestr__pozycja--${k.stan}`}
-              style={{ animationDelay: `${120 + i * 90}ms` }}
-            >
-              <span className="rejestr__etykieta">
-                <Szkielko stan={k.stan} szerokosc={30} />
-                {k.etykieta}
-              </span>
-              <Liczba
-                wartosc={k.wartosc}
-                className={`rejestr__liczba${k.wartosc === 0 ? ' rejestr__liczba--zero' : ''}`}
-                czas={1100}
-              />
-            </li>
-          ))}
-        </ul>
-        <dl className="rejestr__poboczne">
-          <div>
-            <dt>Skuteczność</dt>
-            <dd className="liczby">{procent(st.skutecznosc)}</dd>
-          </div>
-          <div>
-            <dt>Rozegrane rundy</dt>
-            <dd className="liczby">{st.rundy}</dd>
-          </div>
-          <div>
-            <dt>Wszystkie preparaty</dt>
-            <dd className="liczby">{st.wszystkie}</dd>
-          </div>
-        </dl>
-        <div className="rejestr__pasek">
-          <PasekStanow opanowane={st.opanowane} wNauce={st.wNauce} wszystkie={st.wszystkie} legenda={false} />
-          <p className="rejestr__skala" aria-hidden="true">
-            <span>0</span>
-            <span>
-              {st.wszystkie} {odmiana(st.wszystkie, 'tablica', 'tablice', 'tablic')}
-            </span>
-          </p>
-        </div>
-        {pusty && (
-          <p className="rejestr__pusto">
-            Rejestr czeka na pierwszy wpis. Po pierwszej rundzie pojawią się tu liczby, a&nbsp;szkiełka w&nbsp;pudełkach nabiorą
-            barw.
+      <section className="bilans" aria-label="Podsumowanie">
+        {pusty ? (
+          <p className="bilans__zdanie">Na razie wszystko jest rozmyte. Po pierwszej rundzie zdjęcia zaczną się wyostrzać.</p>
+        ) : (
+          <p className="bilans__zdanie">
+            Ostre: <strong className="liczby">{st.opanowane}</strong> z&nbsp;{st.wszystkie}. W&nbsp;nauce:{' '}
+            <strong className="liczby">{st.wNauce}</strong>. Skuteczność: <strong className="liczby">{procent(st.skutecznosc)}</strong>
+            {st.rundy > 0 && (
+              <>
+                , ukończone rundy: <span className="liczby">{st.rundy}</span>
+              </>
+            )}
+            .
           </p>
         )}
+        <p className="bilans__fiszki">
+          Fiszki: umiesz <span className="liczby">{kartUmianych}</span> z&nbsp;<span className="liczby">{kartWszystkich}</span>{' '}
+          {odmiana(kartWszystkich, 'karty', 'kart', 'kart')}.
+        </p>
       </section>
 
-      <section aria-labelledby="pudelka-tytul" className="postep__sekcja">
-        <div className="postep__sekcja-glowa">
-          <h2 id="pudelka-tytul" className="sekcja-tytul">
-            Pudełka <em>z&nbsp;preparatami</em>
+      <section className="postep__sekcja" aria-labelledby="ostrosc-tytul">
+        <div className="postep__glowa-sekcji">
+          <h2 id="ostrosc-tytul" className="sekcja-tytul">
+            Preparaty według ćwiczeń
           </h2>
-          <p className="sekcja-opis">
-            Plamka na szkiełku pokazuje stan: złota&nbsp;— w&nbsp;nauce, zielona&nbsp;— opanowany. Karminowa kropka to ostatnia
-            pomyłka.
-          </p>
+          <p className="drobny">Kliknij zdjęcie, żeby otworzyć preparat w&nbsp;atlasie.</p>
         </div>
-        <ol className="pudelka">
+        <ol className="ostrosci">
           {ZAJECIA.map((z) => {
             const prep = preparatyZajec(z.nr);
-            const opanowane = prep.filter((p) => stanPreparatu(postep, p.id).poziom >= 3).length;
-            const pelne = prep.length > 0 && opanowane === prep.length;
+            const ostre = prep.filter((p) => stanPreparatu(postep, p.id).poziom >= 3).length;
             return (
-              <li key={z.nr} className={`pudelko-zajec${pelne ? ' pudelko-zajec--pelne' : ''}`}>
-                <span className="pudelko-zajec__numer" aria-hidden="true">
-                  {rzymska(z.nr)}.
-                </span>
-                <h3 className="pudelko-zajec__tytul">
-                  <span className="ukryte">Zajęcia {z.nr}: </span>
-                  {sierotki(z.tytul)}
-                </h3>
-                {prep.length > 0 ? (
-                  <ul className="taca">
-                    {prep.map((p) => {
-                      const s = stanPreparatu(postep, p.id);
-                      return (
-                        <li key={p.id}>
-                          <Link to={`/atlas/${p.id}`} className="taca__dolek" title={p.nazwa}>
-                            <Szkielko stan={kategoria(s.poziom)} blad={s.ostatniBlad} szerokosc={54} etykieta={p.nazwa} />
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                ) : (
-                  <p className="taca taca--pusta">Brak tablic w&nbsp;tym rozdziale.</p>
-                )}
-                <span className="pudelko-zajec__licznik">
-                  <span className="pudelko-zajec__ulamek">
-                    <span className={`pudelko-zajec__ile${opanowane === 0 ? ' pudelko-zajec__ile--zero' : ''}`}>{opanowane}</span>
-                    <span className="pudelko-zajec__z">/&thinsp;{prep.length}</span>
+              <li key={z.nr} className="ostrosci__wiersz">
+                <div className="ostrosci__zajecia">
+                  <span className="ostrosci__nr" aria-hidden="true">
+                    {z.nr}
                   </span>
-                  <span className="pudelko-zajec__opis">opanowane</span>
-                </span>
+                  <div>
+                    <h3 className="ostrosci__tytul">
+                      <span className="ukryte">Ćwiczenie {z.nr}: </span>
+                      {z.tytul}
+                    </h3>
+                    <p className="ostrosci__ile">
+                      ostre: <span className="liczby">{ostre}</span> z&nbsp;<span className="liczby">{prep.length}</span>
+                    </p>
+                  </div>
+                </div>
+                <ul className="ostrosci__preparaty">
+                  {prep.map((p) => {
+                    const s = stanPreparatu(postep, p.id);
+                    return (
+                      <li key={p.id}>
+                        <Link to={`/atlas/${p.id}`} className="preparat-ostrosc">
+                          <span className="ostrosc preparat-ostrosc__zdjecie" data-poziom={s.poziom}>
+                            <ZdjeciePreparatu src={adresObrazu(p.obrazy[0])} alt="" loading="lazy" maly />
+                          </span>
+                          <span className="preparat-ostrosc__nazwa">{sierotki(p.nazwa)}</span>
+                          <span className="ukryte">, {OPIS_POZIOMU[kategoria(s.poziom)].toLocaleLowerCase('pl')}</span>
+                          {s.ostatniBlad && <span className="preparat-ostrosc__blad">ostatnio pomyłka</span>}
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
               </li>
             );
           })}
         </ol>
       </section>
 
-      <section aria-labelledby="mylone-tytul" className="postep__sekcja">
-        <div className="postep__sekcja-glowa">
+      <section className="postep__sekcja" aria-labelledby="fiszki-tytul">
+        <div className="postep__glowa-sekcji">
+          <h2 id="fiszki-tytul" className="sekcja-tytul">
+            Fiszki
+          </h2>
+          <p className="drobny">Zdjęcie na wierzchu talii też się wyostrza, gdy umiesz więcej kart.</p>
+        </div>
+        <ul className="postep-talie">
+          {TALIE_PO_KOLEI.filter((t) => t.karty.length > 0).map((t) => (
+            <li key={t.id}>
+              <Link to={`/fiszki/${t.id}`} className="postep-talia">
+                <Stos talia={t} postep={postepFiszek} />
+                <span className="postep-talia__tekst">
+                  <span className="postep-talia__tytul">
+                    Ćwiczenie {t.zajecia}: {malaPierwsza(nazwaTalii(t))}
+                  </span>
+                  <span className="postep-talia__stan">{stanTalii(postepFiszek, t)}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="postep__sekcja" aria-labelledby="mylone-tytul">
+        <div className="postep__glowa-sekcji">
           <h2 id="mylone-tytul" className="sekcja-tytul">
-            Najczęściej <em>mylone</em>
+            Najczęściej mylone
           </h2>
         </div>
         {mylone.length === 0 ? (
-          <div className="mylone-pusto">
-            <p className="mylone-pusto__tytul">Na razie nic.</p>
-            <p className="mylone-pusto__opis">Gdy coś zacznie się mylić, pojawi się tutaj.</p>
-          </div>
+          <p className="drobny">Na razie nic. Gdy coś zacznie się mylić, pojawi się tutaj.</p>
         ) : (
           <ol className="mylone">
-            {mylone.map((m, i) => (
-              <li key={m.preparat.id} style={{ animationDelay: `${i * 70}ms` }}>
+            {mylone.map((m) => (
+              <li key={m.preparat.id}>
                 <Link to={`/atlas/${m.preparat.id}`} className="mylony">
-                  <span className="mylony__nr" aria-hidden="true">
-                    {i + 1}
-                  </span>
                   <span className="mylony__miniatura">
                     <ZdjeciePreparatu src={adresObrazu(m.preparat.obrazy[0])} alt="" loading="lazy" maly />
                   </span>
                   <span className="mylony__tresc">
                     <span className="mylony__nazwa">{sierotki(m.preparat.nazwa)}</span>
                     {m.zCzym.length > 0 && (
-                      <span className="mylony__z">mylony z: {sierotki(m.zCzym.slice(0, 2).map((p) => p.nazwa).join(', '))}</span>
+                      <span className="mylony__z">
+                        mylony z: {sierotki(m.zCzym.slice(0, 2).map((p) => malaPierwsza(p.nazwa)).join(', '))}
+                      </span>
                     )}
                   </span>
                   <span className="mylony__licznik">
-                    <span className="mylony__ile">{m.bledy}</span> {odmiana(m.bledy, 'błąd', 'błędy', 'błędów')}
+                    <span className="liczby">{m.bledy}</span> {odmiana(m.bledy, 'błąd', 'błędy', 'błędów')}
                   </span>
                 </Link>
               </li>
@@ -191,10 +172,10 @@ export function Postep() {
           <h2 id="zerowanie-tytul" className="zerowanie__tytul">
             Zacząć od nowa?
           </h2>
-          <p className="zerowanie__opis" aria-live="polite">
+          <p className="drobny" aria-live="polite">
             {wyzerowano
-              ? 'Postęp został wyzerowany.'
-              : 'Wyzerowanie usuwa poziomy opanowania, statystyki i\u00a0historię pomyłek.'}
+              ? 'Gotowe, postęp jest wyzerowany.'
+              : 'Wyzerowanie czyści poziomy opanowania, statystyki rund, historię pomyłek i\u00a0zaznaczenia w\u00a0fiszkach.'}
           </p>
         </div>
         <button type="button" className="przycisk przycisk--drugi" onClick={() => setPotwierdz(true)}>
@@ -204,16 +185,17 @@ export function Postep() {
 
       <Dialog
         otwarty={potwierdz}
-        tytul="Wyzerować postęp?"
+        tytul="Wyzerować cały postęp?"
         potwierdz="Tak, wyzeruj"
         onPotwierdz={() => {
           wyzerujPostep();
+          wyzerujFiszki();
           setPotwierdz(false);
           setWyzerowano(true);
         }}
         onZamknij={() => setPotwierdz(false)}
       >
-        Wszystkie preparaty wrócą do stanu „nowy”. Tej operacji nie da się cofnąć.
+        Wszystkie preparaty znów będą rozmyte, a&nbsp;wszystkie fiszki wrócą do nauki. Tego nie da się cofnąć.
       </Dialog>
     </div>
   );
