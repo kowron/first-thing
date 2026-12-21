@@ -94,3 +94,7 @@ Użytkownik nie jest informatykiem („totalny vibe coder"). Nie zna słów taki
 - Pisać zwykłym językiem, bez żargonu. Jeśli techniczne słowo jest konieczne, wyjaśnić je w tym samym zdaniu.
 - Instrukcje podawać krok po kroku: gdzie dokładnie kliknąć, z pełnym linkiem do kliknięcia, bez skrótów typu „wejdź do repo".
 - Jeśli coś da się zrobić za użytkownika, zrobić to samemu zamiast tłumaczyć, jak to zrobić.
+
+## Skill do wyglądu stron
+
+W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o projektowaniu stron (dodana 21.12.2026). Używać jej przy projektowaniu każdego nowego działu, zaczynając od układu nerwowego.
