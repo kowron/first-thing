@@ -80,6 +80,7 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 ## Saszetki łacińskie (zasada użytkownika, 21.12.2026)
 
 Każda saszetka (sekcja w `lacina.json`) ma 25–65 nazw. Mniejsze scala się z sąsiednią w tym samym świecie.
+W Brzuszku i Serduszkarum (działy w użyciu) scalone zostały tylko saszetki poniżej 20 nazw; tam dolna granica to 20.
 
 ## Każda następna strona jest nowa (zasada użytkownika, 21.12.2026)
 

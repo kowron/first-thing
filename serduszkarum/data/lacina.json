@@ -170,8 +170,8 @@
     },
     {
      "id": "serce-przedsionki",
-     "name": "Przedsionki",
-     "src": "s. 140–148",
+     "name": "Przedsionki, komory i zastawki",
+     "src": "s. 132–153",
      "items": [
       {
        "pl": "zatoka żył głównych",
@@ -246,14 +246,7 @@
        "pl": "ujście przedsionkowo-komorowe lewe",
        "la": "ostium atrioventriculare sinistrum",
        "en": "Left atrioventricular orifice"
-      }
-     ]
-    },
-    {
-     "id": "serce-komory",
-     "name": "Komory i zastawki",
-     "src": "s. 132–140, 144–153",
-     "items": [
+      },
       {
        "pl": "stożek tętniczy",
        "la": "conus arteriosus",
@@ -494,8 +487,8 @@
     },
     {
      "id": "serce-sciana",
-     "name": "Ściana serca i układ przewodzący",
-     "src": "s. 154–171",
+     "name": "Ściana serca, układ przewodzący, naczynia serca",
+     "src": "s. 154–179",
      "items": [
       {
        "pl": "wsierdzie",
@@ -588,14 +581,7 @@
        "sen": [
         "Left branch of atrioventricular bundle"
        ]
-      }
-     ]
-    },
-    {
-     "id": "serce-naczynia",
-     "name": "Naczynia serca",
-     "src": "s. 171–179",
-     "items": [
+      },
       {
        "pl": "tętnica wieńcowa prawa",
        "la": "arteria coronaria dextra",
@@ -752,8 +738,8 @@
     },
     {
      "id": "osierdzie",
-     "name": "Worek osierdziowy",
-     "src": "s. 181–191",
+     "name": "Worek osierdziowy; naczynia – budowa ogólna",
+     "src": "s. 181–191, 204–229",
      "items": [
       {
        "pl": "osierdzie",
@@ -809,14 +795,7 @@
        "la": "ligamenta sternopericardiaca",
        "m": 1,
        "en": "Sternopericardiac ligaments"
-      }
-     ]
-    },
-    {
-     "id": "naczynia-ogolne",
-     "name": "Naczynia – budowa ogólna",
-     "src": "s. 204–229",
-     "items": [
+      },
       {
        "pl": "tętnica",
        "la": "arteria",
@@ -932,8 +911,8 @@
    "sections": [
     {
      "id": "aorta",
-     "name": "Aorta i jej gałęzie pierwszorzędowe",
-     "src": "s. 240–255",
+     "name": "Aorta, tętnice szyi i głowy",
+     "src": "s. 240–301",
      "items": [
       {
        "pl": "pień płucny",
@@ -1037,14 +1016,7 @@
        "pl": "tętnica krzyżowa pośrodkowa",
        "la": "arteria sacralis mediana",
        "en": "Median sacral artery"
-      }
-     ]
-    },
-    {
-     "id": "szyja-glowa",
-     "name": "Tętnice szyi i głowy",
-     "src": "s. 256–301",
-     "items": [
+      },
       {
        "pl": "zatoka tętnicy szyjnej",
        "la": "sinus caroticus",
@@ -1167,8 +1139,8 @@
     },
     {
      "id": "podobojczykowa",
-     "name": "Tętnica podobojczykowa",
-     "src": "s. 302–319",
+     "name": "Tętnica podobojczykowa i tętnice kończyny górnej",
+     "src": "s. 302–359",
      "items": [
       {
        "pl": "tętnica kręgowa",
@@ -1255,14 +1227,7 @@
        "sen": [
         "Highest intercostal artery"
        ]
-      }
-     ]
-    },
-    {
-     "id": "konczyna-gorna-t",
-     "name": "Tętnice kończyny górnej",
-     "src": "s. 320–359",
-     "items": [
+      },
       {
        "pl": "tętnica pachowa",
        "la": "arteria axillaris",
@@ -1422,8 +1387,8 @@
     },
     {
      "id": "tulow-sciany",
-     "name": "Ściany tułowia",
-     "src": "s. 360–368",
+     "name": "Ściany tułowia i gałęzie trzewne aorty brzusznej",
+     "src": "s. 360–391",
      "items": [
       {
        "pl": "tętnice międzyżebrowe tylne",
@@ -1486,14 +1451,7 @@
        "la": "arteriae lumbales",
        "m": 1,
        "en": "Lumbar arteries"
-      }
-     ]
-    },
-    {
-     "id": "aorta-brzuszna",
-     "name": "Gałęzie trzewne aorty brzusznej",
-     "src": "s. 368–391",
-     "items": [
+      },
       {
        "pl": "tętnica nerkowa",
        "la": "arteria renalis",
@@ -1650,8 +1608,8 @@
     },
     {
      "id": "miednica-t",
-     "name": "Tętnice miednicy",
-     "src": "s. 392–416",
+     "name": "Tętnice miednicy i kończyny dolnej",
+     "src": "s. 392–453",
      "items": [
       {
        "pl": "tętnica biodrowa wewnętrzna",
@@ -1742,14 +1700,7 @@
         "tętnica głęboka okalająca biodro"
        ],
        "en": "Deep circumflex iliac artery"
-      }
-     ]
-    },
-    {
-     "id": "konczyna-dolna-t",
-     "name": "Tętnice kończyny dolnej",
-     "src": "s. 417–453",
-     "items": [
+      },
       {
        "pl": "tętnica udowa",
        "la": "arteria femoralis",
@@ -1902,8 +1853,8 @@
    "sections": [
     {
      "id": "zyla-glowna-gorna",
-     "name": "Żyła główna górna i jej dopływy",
-     "src": "s. 462–487, 500–512",
+     "name": "Żyła główna górna i żyły kończyny górnej",
+     "src": "s. 462–512",
      "items": [
       {
        "pl": "żyła główna górna",
@@ -2047,14 +1998,7 @@
        "pl": "żyła lędźwiowa wstępująca",
        "la": "vena lumbalis ascendens",
        "en": "Ascending lumbar vein"
-      }
-     ]
-    },
-    {
-     "id": "konczyna-gorna-z",
-     "name": "Żyły kończyny górnej",
-     "src": "s. 488–500",
-     "items": [
+      },
       {
        "pl": "sieć żylna grzbietowa ręki",
        "la": "rete venosum dorsale manus",
@@ -2120,8 +2064,8 @@
     },
     {
      "id": "zyla-glowna-dolna",
-     "name": "Żyła główna dolna i jej dopływy",
-     "src": "s. 526–536",
+     "name": "Żyła główna dolna i żyły kończyny dolnej",
+     "src": "s. 513–536",
      "items": [
       {
        "pl": "żyła główna dolna",
@@ -2219,14 +2163,7 @@
        "sen": [
         "Rectal venous plexus"
        ]
-      }
-     ]
-    },
-    {
-     "id": "konczyna-dolna-z",
-     "name": "Żyły kończyny dolnej",
-     "src": "s. 513–526",
-     "items": [
+      },
       {
        "pl": "łuk żylny grzbietowy stopy",
        "la": "arcus venosus dorsalis pedis",
@@ -2322,8 +2259,8 @@
     },
     {
      "id": "wrotna",
-     "name": "Krążenie wrotne",
-     "src": "s. 536–544",
+     "name": "Krążenie wrotne, krążenie płodowe, główne pnie chłonne",
+     "src": "s. 458–459, 536–570",
      "items": [
       {
        "pl": "żyła wrotna",
@@ -2431,14 +2368,7 @@
        "sen": [
         "Esophageal veins"
        ]
-      }
-     ]
-    },
-    {
-     "id": "plodowe",
-     "name": "Krążenie płodowe",
-     "src": "s. 458–459",
-     "items": [
+      },
       {
        "pl": "łożysko",
        "la": "placenta",
@@ -2506,14 +2436,7 @@
        "sen": [
         "Cord of umbilical artery"
        ]
-      }
-     ]
-    },
-    {
-     "id": "chlonka",
-     "name": "Główne pnie chłonne",
-     "src": "s. 545–570",
-     "items": [
+      },
       {
        "pl": "zbiornik mleczu",
        "la": "cisterna chyli",
@@ -2618,8 +2541,8 @@
    "sections": [
     {
      "id": "nos",
-     "name": "Nos zewnętrzny i jama nosowa",
-     "src": "s. 4–17",
+     "name": "Nos, jama nosowa, zatoki przynosowe",
+     "src": "s. 4–25",
      "items": [
       {
        "pl": "nos zewnętrzny",
@@ -2793,14 +2716,7 @@
        "sen": [
         "Uncinate process"
        ]
-      }
-     ]
-    },
-    {
-     "id": "zatoki",
-     "name": "Zatoki przynosowe i naczynia nosa",
-     "src": "s. 18–25",
-     "items": [
+      },
       {
        "pl": "zatoki przynosowe",
        "la": "sinus paranasales",
@@ -3114,8 +3030,8 @@
     },
     {
      "id": "krtan-jama",
-     "name": "Jama krtani",
-     "src": "s. 43–50",
+     "name": "Krtań – jama, mięśnie, naczynia i nerwy",
+     "src": "s. 43–65, 81",
      "items": [
       {
        "pl": "jama krtani",
@@ -3246,14 +3162,7 @@
         "cavitas infraglottica"
        ],
        "en": "Infraglottic cavity"
-      }
-     ]
-    },
-    {
-     "id": "krtan-miesnie",
-     "name": "Mięśnie krtani",
-     "src": "s. 50–64",
-     "items": [
+      },
       {
        "pl": "mięsień pierścienno-tarczowy",
        "la": "musculus cricothyroideus",
@@ -3341,14 +3250,7 @@
         "Thyroepiglottic muscle",
         "Thyro-epiglottic muscle"
        ]
-      }
-     ]
-    },
-    {
-     "id": "krtan-naczynia",
-     "name": "Naczynia i nerwy krtani i tchawicy",
-     "src": "s. 64–65, 81",
-     "items": [
+      },
       {
        "pl": "tętnica krtaniowa górna",
        "la": "arteria laryngea superior",
@@ -3775,8 +3677,8 @@
     },
     {
      "id": "pluca-naczynia",
-     "name": "Unaczynienie płuc",
-     "src": "s. 118–128",
+     "name": "Unaczynienie płuc i opłucna",
+     "src": "s. 118–128, 136–160",
      "note": "Czynnościowe: tętnice i żyły płucne; odżywcze: gałęzie i żyły oskrzelowe.",
      "items": [
       {
@@ -3843,14 +3745,7 @@
        "sen": [
         "Superior tracheobronchial lymph nodes"
        ]
-      }
-     ]
-    },
-    {
-     "id": "oplucna",
-     "name": "Opłucna",
-     "src": "s. 136–160",
-     "items": [
+      },
       {
        "pl": "opłucna",
        "la": "pleura",
@@ -3979,8 +3874,8 @@
    "sections": [
     {
      "id": "prep-serce",
-     "name": "Serce – jamy, zastawki, ściana",
-     "src": "bajers, s. 2–6, 8–17",
+     "name": "Serce, naczynia serca i osierdzie",
+     "src": "bajers, s. 2–6, 8–17, 88–89",
      "items": [
       {
        "pl": "przedsionek prawy",
@@ -4159,14 +4054,7 @@
        "pl": "nasierdzie",
        "la": "epicardium",
        "en": "Epicardium"
-      }
-     ]
-    },
-    {
-     "id": "prep-serce-nacz",
-     "name": "Naczynia serca i osierdzie",
-     "src": "bajers, s. 2, 4, 6, 9–10, 12–13, 16, 88–89",
-     "items": [
+      },
       {
        "pl": "tętnica wieńcowa lewa",
        "la": "arteria coronaria sinistra",
@@ -4404,8 +4292,8 @@
     },
     {
      "id": "prep-glowa-t",
-     "name": "Tętnice głowy i szyi",
-     "src": "bajers, s. 4, 53–58, 60–62, 64–68, 74–76, 78–81, 83–85, 88–89, 93",
+     "name": "Tętnice i żyły głowy i szyi, zatoki opony twardej",
+     "src": "bajers, s. 4, 53–58, 60–62, 64–68, 74–76, 78–81, 83–85, 87–89, 93, 95",
      "items": [
       {
        "pl": "tętnica szyjna wspólna",
@@ -4474,14 +4362,7 @@
        "pl": "tętnica podstawna",
        "la": "arteria basilaris",
        "en": "Basilar artery"
-      }
-     ]
-    },
-    {
-     "id": "prep-glowa-z",
-     "name": "Żyły głowy i szyi, zatoki opony twardej",
-     "src": "bajers, s. 53–55, 58, 61, 65, 67, 85, 87, 95",
-     "items": [
+      },
       {
        "pl": "żyła twarzowa",
        "la": "vena facialis",
@@ -4857,8 +4738,8 @@
     },
     {
      "id": "prep-krtan-szk",
-     "name": "Krtań – chrząstki, więzadła, błony",
-     "src": "bajers, s. 33, 35, 40, 44, 46, 50–53, 58, 93–94",
+     "name": "Krtań",
+     "src": "bajers, s. 33, 35–46, 49–53, 58, 93–95",
      "items": [
       {
        "pl": "chrząstka tarczowata",
@@ -4984,14 +4865,7 @@
        "sen": [
         "Cricovocal membrane"
        ]
-      }
-     ]
-    },
-    {
-     "id": "prep-krtan-jama",
-     "name": "Krtań – wejście, jama, mięśnie",
-     "src": "bajers, s. 33, 35–39, 41–43, 45–46, 49–53, 58, 95",
-     "items": [
+      },
       {
        "pl": "nagłośnia",
        "la": "epiglottis",
@@ -5143,8 +5017,8 @@
     },
     {
      "id": "prep-tchawica",
-     "name": "Tchawica i oskrzela",
-     "src": "bajers, s. 19–21, 23–25, 27, 30, 34–35, 47–48, 88–89",
+     "name": "Tchawica, oskrzela, płuca i opłucna",
+     "src": "bajers, s. 19–31, 34–35, 47–48, 88–89",
      "items": [
       {
        "pl": "tchawica",
@@ -5261,14 +5135,7 @@
        "sen": [
         "Tertiary bronchi"
        ]
-      }
-     ]
-    },
-    {
-     "id": "prep-pluca",
-     "name": "Płuca i opłucna",
-     "src": "bajers, s. 19–20, 22–24, 26, 28–31, 88–89",
-     "items": [
+      },
       {
        "pl": "płuco prawe",
        "la": "pulmo dexter",

@@ -10,8 +10,8 @@
    "sections": [
     {
      "id": "ustna-sciana",
-     "name": "Ściana przewodu pokarmowego",
-     "src": "Bochenek, t. III, s. 13–15, 18–20",
+     "name": "Ściana przewodu pokarmowego, jama ustna, wargi, policzki, dziąsła",
+     "src": "Bochenek, t. III, s. 13–15, 18–20, 30–37",
      "items": [
       {
        "pl": "błona śluzowa",
@@ -60,14 +60,7 @@
         "tunica adventitia"
        ],
        "en": "~Adventitia"
-      }
-     ]
-    },
-    {
-     "id": "ustna-jama",
-     "name": "Jama ustna – budowa ogólna i przedsionek",
-     "src": "Bochenek, t. III, s. 30–33",
-     "items": [
+      },
       {
        "pl": "jama ustna",
        "la": "cavum oris",
@@ -134,14 +127,7 @@
        "pl": "jama policzkowa",
        "la": "cavum buccale",
        "en": "~Buccal cavity"
-      }
-     ]
-    },
-    {
-     "id": "ustna-wargi",
-     "name": "Wargi, policzki, dziąsła",
-     "src": "Bochenek, t. III, s. 33–37",
-     "items": [
+      },
       {
        "pl": "wargi",
        "la": "labia oris",
@@ -243,8 +229,8 @@
     },
     {
      "id": "ustna-zeby",
-     "name": "Zęby – budowa",
-     "src": "Bochenek, t. III, s. 38–41, 67",
+     "name": "Zęby",
+     "src": "Bochenek, t. III, s. 38–41, 52–54, 67, 72–73, 82",
      "items": [
       {
        "pl": "zęby",
@@ -377,14 +363,7 @@
        "pl": "więzadło zębodołowo-zębowe",
        "la": "ligamentum alveolodentale",
        "en": "~Alveolodental ligament"
-      }
-     ]
-    },
-    {
-     "id": "ustna-zeby2",
-     "name": "Zęby – rodzaje i powierzchnie",
-     "src": "Bochenek, t. III, s. 41, 52–54, 72–73, 82",
-     "items": [
+      },
       {
        "pl": "zęby sieczne",
        "la": "dentes incisivi",
@@ -508,8 +487,8 @@
     },
     {
      "id": "ustna-sliniaki",
-     "name": "Gruczoły ślinowe",
-     "src": "Bochenek, t. III, s. 84–93",
+     "name": "Gruczoły ślinowe i język",
+     "src": "Bochenek, t. III, s. 84–93, 99, 102–116",
      "items": [
       {
        "pl": "ślinianka przyuszna",
@@ -594,14 +573,7 @@
        "pl": "przewód podjęzykowy większy",
        "la": "ductus sublingualis major",
        "en": "Major sublingual duct"
-      }
-     ]
-    },
-    {
-     "id": "ustna-jezyk",
-     "name": "Język – budowa zewnętrzna",
-     "src": "Bochenek, t. III, s. 99, 102–105, 112–113",
-     "items": [
+      },
       {
        "pl": "język",
        "la": "lingua",
@@ -691,14 +663,7 @@
        "pl": "przegroda języka",
        "la": "septum linguae",
        "en": "Lingual septum"
-      }
-     ]
-    },
-    {
-     "id": "ustna-jezyk2",
-     "name": "Język – brodawki, migdałek, gruczoły, mięśnie",
-     "src": "Bochenek, t. III, s. 106–116",
-     "items": [
+      },
       {
        "pl": "brodawki językowe",
        "la": "papillae linguales",
@@ -827,8 +792,8 @@
     },
     {
      "id": "ustna-podniebienie",
-     "name": "Okolica podjęzykowa i podniebienie",
-     "src": "Bochenek, t. III, s. 119–124",
+     "name": "Okolica podjęzykowa, podniebienie, migdałek podniebienny",
+     "src": "Bochenek, t. III, s. 119–126, 129–132",
      "items": [
       {
        "pl": "okolica podjęzykowa",
@@ -914,14 +879,7 @@
        "pl": "rozcięgno podniebienne",
        "la": "aponeurosis palatina",
        "en": "Palatine aponeurosis"
-      }
-     ]
-    },
-    {
-     "id": "ustna-migdalek",
-     "name": "Migdałek podniebienny i mięśnie podniebienia",
-     "src": "Bochenek, t. III, s. 124–126, 129–132",
-     "items": [
+      },
       {
        "pl": "migdałek podniebienny",
        "la": "tonsilla palatina",
@@ -980,8 +938,8 @@
     },
     {
      "id": "ustna-gardlo",
-     "name": "Gardło – części i ściany",
-     "src": "Bochenek, t. III, s. 134–135, 138–143",
+     "name": "Gardło",
+     "src": "Bochenek, t. III, s. 134–135, 138–149, 153",
      "items": [
       {
        "pl": "gardło",
@@ -1112,14 +1070,7 @@
        "pl": "fałd nerwu krtaniowego",
        "la": "plica nervi laryngei",
        "en": "Fold of superior laryngeal nerve"
-      }
-     ]
-    },
-    {
-     "id": "ustna-gardlo2",
-     "name": "Gardło – budowa ściany i mięśnie",
-     "src": "Bochenek, t. III, s. 142–149, 153",
-     "items": [
+      },
       {
        "pl": "gruczoły gardłowe",
        "la": "glandulae pharyngeae",
@@ -1226,8 +1177,8 @@
    "sections": [
     {
      "id": "przewod-zoladek",
-     "name": "Przełyk i żołądek – części",
-     "src": "Bochenek, t. III, s. 157, 163, 222–225",
+     "name": "Przełyk i żołądek",
+     "src": "Bochenek, t. III, s. 157, 163, 222–225, 230–231, 236, 242–244",
      "items": [
       {
        "pl": "przełyk",
@@ -1358,14 +1309,7 @@
        "pl": "zwieracz odźwiernika",
        "la": "musculus sphincter pylori",
        "en": "Pyloric sphincter"
-      }
-     ]
-    },
-    {
-     "id": "przewod-zoladek2",
-     "name": "Żołądek – więzadła, błona śluzowa, węzły chłonne",
-     "src": "Bochenek, t. III, s. 230–231, 236, 242–244",
-     "items": [
+      },
       {
        "pl": "więzadło wątrobno-żołądkowe",
        "la": "ligamentum hepatogastricum",
@@ -1586,8 +1530,8 @@
     },
     {
      "id": "przewod-slepe",
-     "name": "Jelito grube – jelito ślepe i wyrostek robaczkowy",
-     "src": "Bochenek, t. III, s. 268–269, 273–276",
+     "name": "Jelito ślepe, wyrostek robaczkowy, okrężnica",
+     "src": "Bochenek, t. III, s. 268–269, 273–279, 282–286, 298",
      "items": [
       {
        "pl": "jelito grube",
@@ -1666,14 +1610,7 @@
        "pl": "tętnica wyrostka robaczkowego",
        "la": "arteria appendicularis",
        "en": "Appendicular artery"
-      }
-     ]
-    },
-    {
-     "id": "przewod-okreznica",
-     "name": "Okrężnica",
-     "src": "Bochenek, t. III, s. 276–279, 282–286, 298",
-     "items": [
+      },
       {
        "pl": "okrężnica",
        "la": "colon",
@@ -1958,8 +1895,8 @@
    "sections": [
     {
      "id": "watroba-powierzchnie",
-     "name": "Wątroba – powierzchnie, brzegi, doły",
-     "src": "Bochenek, t. III, s. 298–303, 306–307",
+     "name": "Wątroba – powierzchnie, brzegi, płaty, więzadła",
+     "src": "Bochenek, t. III, s. 172–173, 208–209, 298–309",
      "items": [
       {
        "pl": "wątroba",
@@ -2060,14 +1997,7 @@
        "pl": "guz sieciowy",
        "la": "tuber omentale",
        "en": "Omental tuberosity of liver"
-      }
-     ]
-    },
-    {
-     "id": "watroba-platy",
-     "name": "Wątroba – wyciski, płaty, więzadła",
-     "src": "Bochenek, t. III, s. 172–173, 208–209, 301–309",
-     "items": [
+      },
       {
        "pl": "wycisk przełykowy",
        "la": "impressio oesophagea",
@@ -2191,8 +2121,8 @@
     },
     {
      "id": "watroba-naczynia",
-     "name": "Wątroba – naczynia i drogi żółciowe",
-     "src": "Bochenek, t. III, s. 303–305, 320–321, 324–333",
+     "name": "Naczynia wątroby, drogi żółciowe, trzustka",
+     "src": "Bochenek, t. III, s. 303–305, 320–321, 324–337, 340",
      "items": [
       {
        "pl": "żyła wrotna",
@@ -2267,14 +2197,7 @@
        "pl": "tętnica pęcherzykowa",
        "la": "arteria cystica",
        "en": "Cystic artery"
-      }
-     ]
-    },
-    {
-     "id": "trzustka",
-     "name": "Trzustka",
-     "src": "Bochenek, t. III, s. 334–337, 340",
-     "items": [
+      },
       {
        "pl": "trzustka",
        "la": "pancreas",
@@ -2325,8 +2248,8 @@
     },
     {
      "id": "otrzewna-ogolne",
-     "name": "Otrzewna – budowa ogólna i sieci",
-     "src": "Bochenek, t. III, s. 167–171, 174, 177, 186, 208–209",
+     "name": "Otrzewna – budowa ogólna, sieci, torba sieciowa",
+     "src": "Bochenek, t. III, s. 167–171, 174–177, 186, 208–213",
      "items": [
       {
        "pl": "jama brzuszna",
@@ -2441,14 +2364,7 @@
        "pl": "przestrzeń zaotrzewnowa",
        "la": "spatium retroperitoneale",
        "en": "Retroperitoneal space"
-      }
-     ]
-    },
-    {
-     "id": "otrzewna-torba",
-     "name": "Otrzewna – torba sieciowa i piętra jamy otrzewnej",
-     "src": "Bochenek, t. III, s. 174–177, 209–213",
-     "items": [
+      },
       {
        "pl": "torba sieciowa",
        "la": "bursa omentalis",
@@ -2678,8 +2594,8 @@
    "sections": [
     {
      "id": "nerka-zewn",
-     "name": "Nerka – budowa zewnętrzna i osłonki",
-     "src": "Bochenek, t. IV, s. 173–178",
+     "name": "Nerka – budowa zewnętrzna i wewnętrzna",
+     "src": "Bochenek, t. IV, s. 173–178, 191–194",
      "items": [
       {
        "pl": "nerka",
@@ -2807,14 +2723,7 @@
        "sen": [
         "Posterior perirenal fascia"
        ]
-      }
-     ]
-    },
-    {
-     "id": "nerka-wewn",
-     "name": "Nerka – budowa wewnętrzna",
-     "src": "Bochenek, t. IV, s. 191–194",
-     "items": [
+      },
       {
        "pl": "kora nerki",
        "la": "cortex renis",
@@ -2898,7 +2807,7 @@
     },
     {
      "id": "nefron",
-     "name": "Nefron i kanaliki nerkowe",
+     "name": "Nefron i naczynia nerki",
      "src": "Bochenek, t. IV, s. 170, 194–206",
      "items": [
       {
@@ -2963,14 +2872,7 @@
        "pl": "przewód brodawkowy",
        "la": "ductus papillaris",
        "en": "~Papillary duct"
-      }
-     ]
-    },
-    {
-     "id": "nerka-naczynia",
-     "name": "Naczynia nerki",
-     "src": "Bochenek, t. IV, s. 203–204",
-     "items": [
+      },
       {
        "pl": "tętnica nerkowa",
        "la": "arteria renalis",
@@ -3178,8 +3080,8 @@
     },
     {
      "id": "pecherz",
-     "name": "Pęcherz moczowy – części i umocowanie",
-     "src": "Bochenek, t. IV, s. 173, 216–224",
+     "name": "Pęcherz moczowy",
+     "src": "Bochenek, t. IV, s. 173, 216–230",
      "items": [
       {
        "pl": "pęcherz moczowy",
@@ -3301,14 +3203,7 @@
         "musculus vesico-uterinus"
        ],
        "en": "~Vesico-uterine muscle"
-      }
-     ]
-    },
-    {
-     "id": "pecherz-sciana",
-     "name": "Pęcherz moczowy – ściana i trójkąt",
-     "src": "Bochenek, t. IV, s. 225–230",
-     "items": [
+      },
       {
        "pl": "błona surowicza",
        "la": "tunica serosa",
@@ -3582,8 +3477,8 @@
    "sections": [
     {
      "id": "jadro-zewn",
-     "name": "Jądro – budowa zewnętrzna i osłonka pochwowa",
-     "src": "Bochenek, t. IV, s. 237–239, 252",
+     "name": "Jądro",
+     "src": "Bochenek, t. IV, s. 237–241, 252–254",
      "items": [
       {
        "pl": "jądro",
@@ -3674,14 +3569,7 @@
        "pl": "więzadło najądrza dolne",
        "la": "ligamentum epididymidis inferius",
        "en": "Inferior ligament of epididymis"
-      }
-     ]
-    },
-    {
-     "id": "jadro-wewn",
-     "name": "Jądro – budowa wewnętrzna",
-     "src": "Bochenek, t. IV, s. 238–241, 252–254",
-     "items": [
+      },
       {
        "pl": "błona biaława",
        "la": "tunica albuginea",
@@ -3747,8 +3635,8 @@
     },
     {
      "id": "najadrze",
-     "name": "Najądrze i pozostałości embrionalne u mężczyzny",
-     "src": "Bochenek, t. IV, s. 253–256, 266",
+     "name": "Najądrze, nasieniowód, moszna i powrózek nasienny",
+     "src": "Bochenek, t. IV, s. 237, 253–264, 266, 274–277",
      "items": [
       {
        "pl": "najądrze",
@@ -3811,14 +3699,7 @@
        "pl": "przewodziki zbaczające",
        "la": "ductuli aberrantes",
        "en": "Aberrant ductules"
-      }
-     ]
-    },
-    {
-     "id": "nasieniowod",
-     "name": "Nasieniowód i pęcherzyk nasienny",
-     "src": "Bochenek, t. IV, s. 257–264",
-     "items": [
+      },
       {
        "pl": "nasieniowód",
        "la": "ductus deferens",
@@ -3914,14 +3795,7 @@
         "Uterus masculinus",
         "Vagina masculina"
        ]
-      }
-     ]
-    },
-    {
-     "id": "moszna",
-     "name": "Moszna i powrózek nasienny",
-     "src": "Bochenek, t. IV, s. 237, 274–277",
-     "items": [
+      },
       {
        "pl": "moszna",
        "la": "scrotum",
@@ -3987,8 +3861,8 @@
     },
     {
      "id": "pracie-zewn",
-     "name": "Prącie – budowa zewnętrzna",
-     "src": "Bochenek, t. IV, s. 279–289",
+     "name": "Prącie, gruczoł krokowy, gruczoły opuszkowo-cewkowe",
+     "src": "Bochenek, t. IV, s. 279–291, 300–306",
      "items": [
       {
        "pl": "prącie",
@@ -4091,14 +3965,7 @@
        "pl": "mastka napletka",
        "la": "smegma preputii",
        "en": "~Smegma of prepuce"
-      }
-     ]
-    },
-    {
-     "id": "pracie-budowa",
-     "name": "Prącie – ciała jamiste i osłonki",
-     "src": "Bochenek, t. IV, s. 282–291",
-     "items": [
+      },
       {
        "pl": "ciała jamiste prącia",
        "la": "corpora cavernosa penis",
@@ -4195,14 +4062,7 @@
        "pl": "żyła grzbietowa prącia",
        "la": "vena dorsalis penis",
        "en": "Deep dorsal vein of penis"
-      }
-     ]
-    },
-    {
-     "id": "stercz",
-     "name": "Gruczoł krokowy i gruczoły opuszkowo-cewkowe",
-     "src": "Bochenek, t. IV, s. 300–306",
-     "items": [
+      },
       {
        "pl": "gruczoł krokowy",
        "la": "prostata",
@@ -4318,8 +4178,8 @@
     },
     {
      "id": "jajnik",
-     "name": "Jajnik i jego więzadła",
-     "src": "Bochenek, t. IV, s. 314–323",
+     "name": "Jajnik i jajowód",
+     "src": "Bochenek, t. IV, s. 314–323, 331–337, 377",
      "items": [
       {
        "pl": "jajnik",
@@ -4434,14 +4294,7 @@
        "pl": "dołek jajnikowy",
        "la": "fossa ovarica",
        "en": "Ovarian fossa"
-      }
-     ]
-    },
-    {
-     "id": "jajowod",
-     "name": "Jajowód i pozostałości embrionalne u kobiety",
-     "src": "Bochenek, t. IV, s. 318, 331–337, 377",
-     "items": [
+      },
       {
        "pl": "jajowód",
        "la": "tuba uterina",
@@ -4549,8 +4402,8 @@
     },
     {
      "id": "macica",
-     "name": "Macica – części i ściana",
-     "src": "Bochenek, t. IV, s. 340–359",
+     "name": "Macica",
+     "src": "Bochenek, t. IV, s. 317, 340–359",
      "items": [
       {
        "pl": "macica",
@@ -4673,14 +4526,7 @@
        "pl": "gruczoły szyjki macicy",
        "la": "glandulae cervicales",
        "en": "Cervical glands"
-      }
-     ]
-    },
-    {
-     "id": "macica-wiezadla",
-     "name": "Macica – położenie, otrzewna i więzadła",
-     "src": "Bochenek, t. IV, s. 317, 346–352",
-     "items": [
+      },
       {
        "pl": "pochylenie macicy ku przodowi",
        "la": "anteversio uteri",
@@ -4783,8 +4629,8 @@
     },
     {
      "id": "pochwa",
-     "name": "Pochwa",
-     "src": "Bochenek, t. IV, s. 369–375",
+     "name": "Pochwa, srom i łechtaczka",
+     "src": "Bochenek, t. IV, s. 369–375, 378–392",
      "items": [
       {
        "pl": "pochwa",
@@ -4857,14 +4703,7 @@
        "sen": [
         "Rectovaginal septum"
        ]
-      }
-     ]
-    },
-    {
-     "id": "srom",
-     "name": "Srom i łechtaczka",
-     "src": "Bochenek, t. IV, s. 369, 378–392",
-     "items": [
+      },
       {
        "pl": "srom niewieści",
        "la": "pudendum femininum",
@@ -4990,7 +4829,7 @@
     {
      "id": "krocze",
      "name": "Krocze i dno miednicy",
-     "src": "Bochenek, t. IV, s. 395–399, 416",
+     "src": "Bochenek, t. IV, s. 395–408, 416",
      "items": [
       {
        "pl": "krocze",
@@ -5072,14 +4911,7 @@
        "sen": [
         "Tendinous arch of levator ani muscle"
        ]
-      }
-     ]
-    },
-    {
-     "id": "krocze-miesnie",
-     "name": "Mięśnie dna miednicy",
-     "src": "Bochenek, t. IV, s. 396–408",
-     "items": [
+      },
       {
        "pl": "dźwigacz odbytu",
        "la": "musculus levator ani",
@@ -5165,8 +4997,8 @@
    "sections": [
     {
      "id": "prep-jama-ustna",
-     "name": "Jama ustna, język i ślinianki",
-     "src": "bajers, s. 166, 168, 169, 171, 172, 175, 178, 182, 185, 187–189, 192, 198, 200, 201, 217, 224, 236, 238, 244–247, 252–254, 260, 263, 270, 271, 366",
+     "name": "Jama ustna, język, ślinianki, gardło i przełyk",
+     "src": "bajers, s. 97, 166–172, 174–175, 178, 182, 185, 187–189, 192, 197–198, 200–201, 217, 224, 236, 238, 243–247, 252–254, 260, 263, 270–271, 360, 366–367",
      "items": [
       {
        "pl": "język",
@@ -5298,14 +5130,7 @@
        "pl": "ślinianka podjęzykowa",
        "la": "glandula sublingualis",
        "en": "Sublingual gland"
-      }
-     ]
-    },
-    {
-     "id": "prep-gardlo",
-     "name": "Gardło i przełyk",
-     "src": "bajers, s. 97, 166–170, 172, 174, 182, 187, 197, 198, 201, 243–246, 252–254, 260, 270, 271, 360, 366, 367",
-     "items": [
+      },
       {
        "pl": "ujście gardłowe trąbki słuchowej",
        "la": "ostium pharyngeum tubae auditivae",
@@ -5379,8 +5204,8 @@
     },
     {
      "id": "prep-zoladek",
-     "name": "Żołądek",
-     "src": "bajers, s. 82, 92, 95, 97, 99, 100, 359",
+     "name": "Żołądek, dwunastnica i jelito cienkie",
+     "src": "bajers, s. 75, 77–79, 81–82, 92–100, 359–360",
      "items": [
       {
        "pl": "wpust",
@@ -5477,14 +5302,7 @@
        "pl": "więzadło żołądkowo-śledzionowe",
        "la": "ligamentum gastrolienale",
        "en": "Gastrosplenic ligament"
-      }
-     ]
-    },
-    {
-     "id": "prep-jelito-cienkie",
-     "name": "Dwunastnica i jelito cienkie",
-     "src": "bajers, s. 75, 77–79, 81, 93, 94, 96, 98, 360",
-     "items": [
+      },
       {
        "pl": "jelito cienkie",
        "la": "intestinum tenue",
@@ -5564,8 +5382,8 @@
     },
     {
      "id": "prep-jelito-grube",
-     "name": "Jelito ślepe i okrężnica",
-     "src": "bajers, s. 93, 94, 98, 360, 362",
+     "name": "Jelito grube",
+     "src": "bajers, s. 93–94, 98, 107, 109–110, 112, 360, 362",
      "items": [
       {
        "pl": "jelito ślepe",
@@ -5674,14 +5492,7 @@
         "colon s-romanum"
        ],
        "en": "Sigmoid colon"
-      }
-     ]
-    },
-    {
-     "id": "prep-odbytnica",
-     "name": "Odbytnica i odbyt",
-     "src": "bajers, s. 107, 109, 110, 112, 360",
-     "items": [
+      },
       {
        "pl": "odbytnica",
        "la": "rectum",
@@ -5739,8 +5550,8 @@
     },
     {
      "id": "prep-watroba",
-     "name": "Wątroba – płaty, więzadła, doły",
-     "src": "bajers, s. 64–68, 72, 74–79, 81",
+     "name": "Wątroba, drogi żółciowe, trzustka i otrzewna",
+     "src": "bajers, s. 64–79, 81–83, 92, 95, 100, 360–361",
      "items": [
       {
        "pl": "płat prawy",
@@ -5840,14 +5651,7 @@
        "pl": "torebka Glissona",
        "la": "capsula Glissoni",
        "en": "~Glisson's capsule"
-      }
-     ]
-    },
-    {
-     "id": "prep-drogi-zolciowe",
-     "name": "Pęcherzyk żółciowy, drogi żółciowe, naczynia wątroby",
-     "src": "bajers, s. 64–79, 81–83, 360, 361",
-     "items": [
+      },
       {
        "pl": "pęcherzyk żółciowy",
        "la": "vesica fellea",
@@ -5908,14 +5712,7 @@
        "pl": "tętnica pęcherzykowa",
        "la": "arteria cystica",
        "en": "Cystic artery"
-      }
-     ]
-    },
-    {
-     "id": "prep-trzustka",
-     "name": "Trzustka i otrzewna",
-     "src": "bajers, s. 76, 92, 95, 100, 360",
-     "items": [
+      },
       {
        "pl": "głowa trzustki",
        "la": "caput pancreatis",
@@ -5967,8 +5764,8 @@
     },
     {
      "id": "prep-nerka",
-     "name": "Nerka",
-     "src": "bajers, s. 64–67, 75, 76, 78, 80, 81, 85–90, 361",
+     "name": "Nerka i drogi moczowe",
+     "src": "bajers, s. 64–67, 75–76, 78, 80–81, 85–90, 107–113, 360–361, 365",
      "items": [
       {
        "pl": "koniec górny nerki",
@@ -6085,14 +5882,7 @@
        "pl": "żyła nerkowa",
        "la": "vena renalis",
        "en": "~Renal vein"
-      }
-     ]
-    },
-    {
-     "id": "prep-drogi-moczowe",
-     "name": "Kielichy, moczowód, pęcherz i cewka moczowa",
-     "src": "bajers, s. 64, 80, 81, 85–90, 107–113, 360, 365",
-     "items": [
+      },
       {
        "pl": "kielichy nerkowe mniejsze",
        "la": "calices renales minores",
@@ -6223,8 +6013,8 @@
     },
     {
      "id": "prep-jadro",
-     "name": "Jądro, najądrze, moszna, gruczoł krokowy",
-     "src": "bajers, s. 107–109, 112, 113, 360, 365",
+     "name": "Męskie narządy płciowe i mięśnie krocza",
+     "src": "bajers, s. 107–109, 112–113, 360, 365",
      "items": [
       {
        "pl": "błona biaława",
@@ -6343,14 +6133,7 @@
         "Uterus masculinus",
         "Vagina masculina"
        ]
-      }
-     ]
-    },
-    {
-     "id": "prep-pracie",
-     "name": "Prącie i mięśnie krocza",
-     "src": "bajers, s. 107–109, 112, 113",
-     "items": [
+      },
       {
        "pl": "ciała jamiste prącia",
        "la": "corpora cavernosa penis",
@@ -6460,7 +6243,7 @@
     },
     {
      "id": "prep-macica",
-     "name": "Macica i pochwa",
+     "name": "Żeńskie narządy płciowe",
      "src": "bajers, s. 102–105",
      "items": [
       {
@@ -6557,14 +6340,7 @@
         "Vault of vagina",
         "Vaginal vault"
        ]
-      }
-     ]
-    },
-    {
-     "id": "prep-jajnik",
-     "name": "Jajowód i jajnik",
-     "src": "bajers, s. 102–104",
-     "items": [
+      },
       {
        "pl": "jajowód",
        "la": "tuba uterina",
@@ -6628,14 +6404,7 @@
        "sen": [
         "Anterior border of ovary"
        ]
-      }
-     ]
-    },
-    {
-     "id": "prep-wiezadla",
-     "name": "Krezki i więzadła macicy i przydatków",
-     "src": "bajers, s. 102–105",
-     "items": [
+      },
       {
        "pl": "krezka jajnika",
        "la": "mesovarium",
