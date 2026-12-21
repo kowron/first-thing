@@ -22,3 +22,8 @@ Kolor oznacza model, stopień oznacza poziom wysiłku (effort).
 | szeregowy | – | – | low |
 
 Przykład: „diamentowy generał” = Fable na high, „złoty pułkownik” = Opus na high.
+
+## Limit agentów
+
+Naraz może pracować najwyżej 1 agent Fable i najwyżej 2 agentów Opus. Większą pracę dziel na kolejkę,
+nie na równoległe uruchomienia.
