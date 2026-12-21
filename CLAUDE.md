@@ -4,26 +4,24 @@ Odpowiadaj po polsku.
 
 ## Nazwy agentów
 
-Kolor oznacza model, stopień oznacza poziom wysiłku (effort).
+Kolor oznacza model, stopień oznacza poziom wysiłku (effort). Używamy modeli w wersji 5.6. Fable nie używamy.
 
 | Kolor | Model |
 |---|---|
-| diamentowy | Fable |
-| złoty | Opus |
-| srebrny | Sonnet |
+| diamentowy | Opus 5.6 |
+| złoty | Sonnet 5.6 |
 
-| Stopień | Fable | Opus | Sonnet |
-|---|---|---|---|
-| marszałek | xhigh (extra) | max | max |
-| generał | high | xhigh (extra) | xhigh (extra) |
-| pułkownik | medium | high | high |
-| chorąży | low | medium | medium |
-| kapral | – | low | – |
-| szeregowy | – | – | low |
+| Stopień | Effort (oba modele) |
+|---|---|
+| marszałek | max |
+| generał | xhigh |
+| pułkownik | high |
+| chorąży | medium |
+| szeregowy | low |
 
-Przykład: „diamentowy generał” = Fable na high, „złoty pułkownik” = Opus na high.
+Przykład: „diamentowy generał” = Opus na xhigh, „złoty pułkownik” = Sonnet na high.
 
 ## Limit agentów
 
-Naraz może pracować najwyżej 1 agent Fable i najwyżej 2 agentów Opus. Większą pracę dziel na kolejkę,
-nie na równoległe uruchomienia.
+Naraz może pracować najwyżej 2 agentów Opus. Dla Sonneta właściciel nie podał limitu: domyślnie 1 naraz.
+Większą pracę dziel na kolejkę, nie na równoległe uruchomienia.
