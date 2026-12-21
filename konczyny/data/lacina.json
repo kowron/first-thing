@@ -10,7 +10,7 @@
    "sections": [
     {
      "id": "kg-kosci-obojczyk",
-     "name": "Obręcz kończyny górnej – obojczyk",
+     "name": "Obojczyk i łopatka",
      "src": "Bochenek, t. I, s. 438–447",
      "items": [
       {
@@ -67,14 +67,7 @@
        "pl": "powierzchnia stawowa barkowa",
        "la": "facies articularis acromialis",
        "en": "Acromial facet"
-      }
-     ]
-    },
-    {
-     "id": "kg-kosci-lopatka",
-     "name": "Łopatka",
-     "src": "Bochenek, t. I, s. 440–445",
-     "items": [
+      },
       {
        "pl": "łopatka",
        "la": "scapula",
@@ -334,7 +327,7 @@
     },
     {
      "id": "kg-kosci-lokciowa",
-     "name": "Kość łokciowa",
+     "name": "Kości przedramienia; nawracanie i odwracanie",
      "src": "Bochenek, t. I, s. 454–465",
      "items": [
       {
@@ -425,14 +418,7 @@
        "pl": "wyrostek rylcowaty",
        "la": "processus styloideus",
        "en": "Ulnar styloid process"
-      }
-     ]
-    },
-    {
-     "id": "kg-kosci-promieniowa",
-     "name": "Kość promieniowa; nawracanie i odwracanie",
-     "src": "Bochenek, t. I, s. 454–465",
-     "items": [
+      },
       {
        "pl": "kość promieniowa",
        "la": "radius",
@@ -510,8 +496,8 @@
     },
     {
      "id": "kg-kosci-nadgarstek",
-     "name": "Kości ręki – nadgarstek",
-     "src": "Bochenek, t. I, s. 464–477",
+     "name": "Kości ręki – nadgarstek, śródręcze, palce",
+     "src": "Bochenek, t. I, s. 464–479",
      "items": [
       {
        "pl": "kościec ręki",
@@ -619,14 +605,7 @@
        "pl": "kanał nadgarstka",
        "la": "canalis carpi",
        "en": "Carpal tunnel"
-      }
-     ]
-    },
-    {
-     "id": "kg-kosci-srodrecze",
-     "name": "Kości śródręcza i palców ręki",
-     "src": "Bochenek, t. I, s. 470–479",
-     "items": [
+      },
       {
        "pl": "kości śródręcza",
        "la": "ossa metacarpalia",
@@ -768,8 +747,8 @@
    "sections": [
     {
      "id": "kg-stawy-obrecz",
-     "name": "Stawy obręczy kończyny górnej",
-     "src": "Bochenek, t. I, s. 478–485",
+     "name": "Stawy obręczy, ramienny, łokciowy i połączenia kości przedramienia",
+     "src": "Bochenek, t. I, s. 478–501",
      "items": [
       {
        "pl": "staw mostkowo-obojczykowy",
@@ -859,14 +838,7 @@
        "pl": "więzadło poprzeczne dolne łopatki",
        "la": "ligamentum transversum scapulae inferius",
        "en": "Inferior transverse scapular ligament"
-      }
-     ]
-    },
-    {
-     "id": "kg-stawy-ramienny",
-     "name": "Staw ramienny",
-     "src": "Bochenek, t. I, s. 484–489",
-     "items": [
+      },
       {
        "pl": "staw ramienny",
        "la": "articulatio humeri",
@@ -911,14 +883,7 @@
        "pl": "kaletka mięśnia kruczo-ramiennego",
        "la": "bursa musculi coracobrachialis",
        "en": "Coracobrachial bursa"
-      }
-     ]
-    },
-    {
-     "id": "kg-stawy-lokciowy",
-     "name": "Staw łokciowy i połączenia kości przedramienia",
-     "src": "Bochenek, t. I, s. 488–501",
-     "items": [
+      },
       {
        "pl": "staw łokciowy",
        "la": "articulatio cubiti",
@@ -988,8 +953,8 @@
     },
     {
      "id": "kg-stawy-nadgarstek",
-     "name": "Stawy i więzadła nadgarstka",
-     "src": "Bochenek, t. I, s. 502–509",
+     "name": "Stawy i więzadła ręki",
+     "src": "Bochenek, t. I, s. 502–515",
      "items": [
       {
        "pl": "staw promieniowo-nadgarstkowy",
@@ -1080,14 +1045,7 @@
        "pl": "więzadło promieniste nadgarstka",
        "la": "ligamentum carpi radiatum",
        "en": "Radiate carpal ligament"
-      }
-     ]
-    },
-    {
-     "id": "kg-stawy-srodrecze",
-     "name": "Więzadła śródręcza, ruchy kciuka, stawy palców",
-     "src": "Bochenek, t. I, s. 508–515",
-     "items": [
+      },
       {
        "pl": "więzadła nadgarstkowo-śródręczne dłoniowe",
        "la": "ligamenta carpometacarpea palmaria",
@@ -1224,8 +1182,8 @@
    "sections": [
     {
      "id": "kg-miesnie-obrecz",
-     "name": "Mięśnie obręczy kończyny górnej i powięzie barku",
-     "src": "Bochenek, t. I, s. 782–793",
+     "name": "Mięśnie obręczy i ramienia, jama pachowa",
+     "src": "Bochenek, t. I, s. 782–801",
      "items": [
       {
        "pl": "mięsień naramienny",
@@ -1286,14 +1244,7 @@
        "pl": "powięź podłopatkowa",
        "la": "fascia subscapularis",
        "en": "~Subscapular fascia"
-      }
-     ]
-    },
-    {
-     "id": "kg-miesnie-pacha",
-     "name": "Powięź pachowa, dół i jama pachowa",
-     "src": "Bochenek, t. I, s. 790–793",
-     "items": [
+      },
       {
        "pl": "powięź pachowa",
        "la": "fascia axillaris",
@@ -1350,14 +1301,7 @@
        "sla": [
         "foramen triangulare"
        ]
-      }
-     ]
-    },
-    {
-     "id": "kg-miesnie-ramie",
-     "name": "Mięśnie i powięź ramienia",
-     "src": "Bochenek, t. I, s. 790–801",
-     "items": [
+      },
       {
        "pl": "mięsień kruczo-ramienny",
        "la": "musculus coracobrachialis",
@@ -1464,8 +1408,8 @@
     },
     {
      "id": "kg-miesnie-przedramie-przod",
-     "name": "Przedramię – grupa przednia",
-     "src": "Bochenek, t. I, s. 804–813",
+     "name": "Mięśnie przedramienia",
+     "src": "Bochenek, t. I, s. 804–823",
      "items": [
       {
        "pl": "bruzda promieniowa przedramienia",
@@ -1569,14 +1513,7 @@
        "pl": "mięsień nawrotny czworoboczny",
        "la": "musculus pronator quadratus",
        "en": "Pronator quadratus"
-      }
-     ]
-    },
-    {
-     "id": "kg-miesnie-przedramie-tyl",
-     "name": "Przedramię – grupa boczna i tylna",
-     "src": "Bochenek, t. I, s. 814–823",
-     "items": [
+      },
       {
        "pl": "mięsień ramienno-promieniowy",
        "la": "musculus brachioradialis",
@@ -1644,8 +1581,8 @@
     },
     {
      "id": "kg-miesnie-przedramie-powiezi",
-     "name": "Powięź przedramienia i pochewki ścięgien ręki",
-     "src": "Bochenek, t. I, s. 824–837",
+     "name": "Ręka – mięśnie, powięzie i pochewki ścięgien",
+     "src": "Bochenek, t. I, s. 824–849",
      "items": [
       {
        "pl": "dołek promieniowy",
@@ -1710,14 +1647,7 @@
        "pl": "więzadła pochwowe",
        "la": "ligamenta vaginalia",
        "en": "Fibrous sheaths of digits of hand"
-      }
-     ]
-    },
-    {
-     "id": "kg-miesnie-reka",
-     "name": "Ręka – okolice i mięśnie",
-     "src": "Bochenek, t. I, s. 836–843",
-     "items": [
+      },
       {
        "pl": "grzbiet ręki",
        "la": "dorsum manus",
@@ -1845,14 +1775,7 @@
        "spl": [
         "mięśnie międzykostne grzbietowe"
        ]
-      }
-     ]
-    },
-    {
-     "id": "kg-miesnie-reka-powiezi",
-     "name": "Powięzie ręki i rozcięgno dłoniowe",
-     "src": "Bochenek, t. I, s. 846–849",
-     "items": [
+      },
       {
        "pl": "powięź dłoniowa głęboka ręki",
        "la": "fascia palmaris manus profunda",
@@ -1930,8 +1853,8 @@
    "sections": [
     {
      "id": "kd-kosci-biodrowa",
-     "name": "Obręcz kończyny dolnej – kość miedniczna i biodrowa",
-     "src": "Bochenek, t. I, s. 518–523",
+     "name": "Kość miedniczna",
+     "src": "Bochenek, t. I, s. 518–527",
      "items": [
       {
        "pl": "obręcz kończyny dolnej",
@@ -2085,14 +2008,7 @@
        "pl": "wcięcie kulszowe większe",
        "la": "incisura ischiadica major",
        "en": "Greater sciatic notch"
-      }
-     ]
-    },
-    {
-     "id": "kd-kosci-kulszowa-lonowa",
-     "name": "Kość kulszowa, kość łonowa, panewka",
-     "src": "Bochenek, t. I, s. 522–527",
-     "items": [
+      },
       {
        "pl": "kość kulszowa",
        "la": "os ischii",
@@ -2356,7 +2272,7 @@
     },
     {
      "id": "kd-kosci-piszczel",
-     "name": "Kość piszczelowa",
+     "name": "Kości goleni",
      "src": "Bochenek, t. I, s. 552–563",
      "items": [
       {
@@ -2488,14 +2404,7 @@
        "pl": "skręcenie piszczeli",
        "la": "torsio tibiae",
        "en": "~Torsion of tibia"
-      }
-     ]
-    },
-    {
-     "id": "kd-kosci-strzalka",
-     "name": "Strzałka",
-     "src": "Bochenek, t. I, s. 560–561",
-     "items": [
+      },
       {
        "pl": "strzałka",
        "la": "fibula",
@@ -2551,8 +2460,8 @@
     },
     {
      "id": "kd-kosci-skokowa",
-     "name": "Stęp – kość skokowa",
-     "src": "Bochenek, t. I, s. 562–565",
+     "name": "Kości stopy",
+     "src": "Bochenek, t. I, s. 562–577",
      "items": [
       {
        "pl": "stęp",
@@ -2671,14 +2580,7 @@
        "pl": "powierzchnia stawowa łódkowa",
        "la": "facies articularis navicularis",
        "en": "Navicular articular surface"
-      }
-     ]
-    },
-    {
-     "id": "kd-kosci-pietowa",
-     "name": "Stęp – kość piętowa, łódkowata, klinowate, sześcienna",
-     "src": "Bochenek, t. I, s. 566–573",
-     "items": [
+      },
       {
        "pl": "kość piętowa",
        "la": "calcaneus",
@@ -2789,14 +2691,7 @@
        "pl": "bruzda ścięgna mięśnia strzałkowego długiego",
        "la": "sulcus tendinis musculi peronei longi",
        "en": "Groove for tendon of fibularis longus muscle of cuboid bone"
-      }
-     ]
-    },
-    {
-     "id": "kd-kosci-srodstopie",
-     "name": "Śródstopie i palce stopy",
-     "src": "Bochenek, t. I, s. 562–577",
-     "items": [
+      },
       {
        "pl": "śródstopie",
        "la": "metatarsus",
@@ -2862,7 +2757,7 @@
    "sections": [
     {
      "id": "kd-stawy-miednica",
-     "name": "Połączenia miednicy",
+     "name": "Połączenia miednicy i miednica jako całość",
      "src": "Bochenek, t. I, s. 526–541",
      "items": [
       {
@@ -2984,14 +2879,7 @@
        "pl": "rozstęp wspólny",
        "la": "lacuna communis",
        "en": "~Common lacuna"
-      }
-     ]
-    },
-    {
-     "id": "kd-stawy-miednica-calosc",
-     "name": "Miednica jako całość – części, płaszczyzny, wymiary",
-     "src": "Bochenek, t. I, s. 532–537",
-     "items": [
+      },
       {
        "pl": "miednica",
        "la": "pelvis",
@@ -3139,8 +3027,8 @@
     },
     {
      "id": "kd-stawy-biodrowy",
-     "name": "Staw biodrowy",
-     "src": "Bochenek, t. I, s. 580–583",
+     "name": "Staw biodrowy i kolanowy",
+     "src": "Bochenek, t. I, s. 580–597",
      "items": [
       {
        "pl": "staw biodrowy",
@@ -3192,14 +3080,7 @@
        "sla": [
         "ligamentum teres femoris"
        ]
-      }
-     ]
-    },
-    {
-     "id": "kd-stawy-kolanowy",
-     "name": "Staw kolanowy – łąkotki i więzadła",
-     "src": "Bochenek, t. I, s. 586–593",
-     "items": [
+      },
       {
        "pl": "staw kolanowy",
        "la": "articulatio genus",
@@ -3299,14 +3180,7 @@
        "pl": "więzadło łąkotkowo-udowe przednie",
        "la": "ligamentum meniscofemorale anterius",
        "en": "Anterior meniscofemoral ligament"
-      }
-     ]
-    },
-    {
-     "id": "kd-stawy-kolanowy-kaletki",
-     "name": "Staw kolanowy – fałdy, zachyłki i kaletki",
-     "src": "Bochenek, t. I, s. 590–597",
-     "items": [
+      },
       {
        "pl": "ciało tłuszczowe podrzepkowe",
        "la": "corpus adiposum infrapatellare",
@@ -3371,7 +3245,7 @@
     },
     {
      "id": "kd-stawy-golen",
-     "name": "Połączenia kości goleni i staw skokowo-goleniowy",
+     "name": "Połączenia goleni i stopy",
      "src": "Bochenek, t. I, s. 600–617",
      "items": [
       {
@@ -3463,14 +3337,7 @@
        "pl": "więzadło piętowo-strzałkowe",
        "la": "ligamentum calcaneofibulare",
        "en": "Calcaneofibular ligament"
-      }
-     ]
-    },
-    {
-     "id": "kd-stawy-stepu",
-     "name": "Stawy stępu",
-     "src": "Bochenek, t. I, s. 602–611",
-     "items": [
+      },
       {
        "pl": "staw skokowo-piętowy",
        "la": "articulatio subtalaris",
@@ -3566,14 +3433,7 @@
        "pl": "staw klinowo-łódkowy",
        "la": "articulatio cuneonavicularis",
        "en": "Cuneonavicular joint"
-      }
-     ]
-    },
-    {
-     "id": "kd-stawy-srodstopie",
-     "name": "Więzadła stępu i śródstopia, stawy palców stopy",
-     "src": "Bochenek, t. I, s. 612–617",
-     "items": [
+      },
       {
        "pl": "więzadła klinowo-łódkowe grzbietowe",
        "la": "ligamenta cuneonavicularia dorsalia",
@@ -3838,8 +3698,8 @@
     },
     {
      "id": "kd-miesnie-udo-przod",
-     "name": "Mięśnie przednie uda",
-     "src": "Bochenek, t. I, s. 868–873",
+     "name": "Udo – mięśnie, powięzie, topografia",
+     "src": "Bochenek, t. I, s. 868–911",
      "items": [
       {
        "pl": "mięsień krawiecki",
@@ -3885,14 +3745,7 @@
        "pl": "kaletka mięśnia prostego uda",
        "la": "bursa musculi recti femoris",
        "en": "~Bursa of rectus femoris muscle"
-      }
-     ]
-    },
-    {
-     "id": "kd-miesnie-udo-tyl",
-     "name": "Mięśnie przyśrodkowe i tylne uda",
-     "src": "Bochenek, t. I, s. 874–883",
-     "items": [
+      },
       {
        "pl": "mięsień grzebieniowy",
        "la": "musculus pectineus",
@@ -3952,14 +3805,7 @@
        "pl": "kaletka podścięgnowa dolna mięśnia dwugłowego uda",
        "la": "bursa subtendinea musculi bicipitis femoris inferior",
        "en": "Inferior subtendinous bursa of biceps femoris muscle"
-      }
-     ]
-    },
-    {
-     "id": "kd-miesnie-udo-powiezi",
-     "name": "Powięzie biodra i uda",
-     "src": "Bochenek, t. I, s. 882–889",
-     "items": [
+      },
       {
        "pl": "powięź biodrowa",
        "la": "fascia iliaca",
@@ -4047,14 +3893,7 @@
        "pl": "przegroda międzymięśniowa boczna uda",
        "la": "septum intermusculare femoris laterale",
        "en": "Lateral femoral intermuscular septum"
-      }
-     ]
-    },
-    {
-     "id": "kd-miesnie-udo-topografia",
-     "name": "Topografia uda",
-     "src": "Bochenek, t. I, s. 886–911",
-     "items": [
+      },
       {
        "pl": "trójkąt udowy",
        "la": "trigonum femorale",
@@ -4102,8 +3941,8 @@
     },
     {
      "id": "kd-miesnie-golen",
-     "name": "Mięśnie goleni",
-     "src": "Bochenek, t. I, s. 892–909",
+     "name": "Goleń – mięśnie, powięź i troczki",
+     "src": "Bochenek, t. I, s. 892–919",
      "items": [
       {
        "pl": "mięsień piszczelowy przedni",
@@ -4204,14 +4043,7 @@
        "pl": "zginacz długi palucha",
        "la": "musculus flexor hallucis longus",
        "en": "Flexor hallucis longus"
-      }
-     ]
-    },
-    {
-     "id": "kd-miesnie-golen-powiezi",
-     "name": "Powięź goleni i troczki",
-     "src": "Bochenek, t. I, s. 910–919",
-     "items": [
+      },
       {
        "pl": "powięź goleni",
        "la": "fascia cruris",
@@ -4295,8 +4127,8 @@
     },
     {
      "id": "kd-miesnie-pochewki",
-     "name": "Pochewki ścięgien stopy",
-     "src": "Bochenek, t. I, s. 912–919",
+     "name": "Stopa – mięśnie, powięzie i pochewki ścięgien",
+     "src": "Bochenek, t. I, s. 912–933",
      "items": [
       {
        "pl": "pochewka maziowa ścięgna mięśnia piszczelowego przedniego",
@@ -4359,14 +4191,7 @@
        "spl": [
         "pochewki włókniste"
        ]
-      }
-     ]
-    },
-    {
-     "id": "kd-miesnie-stopa",
-     "name": "Mięśnie stopy",
-     "src": "Bochenek, t. I, s. 918–929",
-     "items": [
+      },
       {
        "pl": "wyniosłość podeszwowa przyśrodkowa",
        "la": "eminentia plantaris medialis",
@@ -4467,14 +4292,7 @@
        "spl": [
         "mięśnie międzykostne grzbietowe"
        ]
-      }
-     ]
-    },
-    {
-     "id": "kd-miesnie-stopa-powiezi",
-     "name": "Powięzie stopy i rozcięgno podeszwowe",
-     "src": "Bochenek, t. I, s. 930–933",
-     "items": [
+      },
       {
        "pl": "powięź grzbietowa powierzchowna stopy",
        "la": "fascia dorsalis pedis superficialis",

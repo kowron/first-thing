@@ -76,3 +76,7 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Model: diamentowy = Fable, złoty = Opus, srebrny = Sonnet.
 - Stopień (effort): marszałek = Fable xhigh, Opus/Sonnet max (Fable na max raczej nigdy); generał = Fable high, Opus/Sonnet xhigh; pułkownik = Fable medium, Opus/Sonnet high; chorąży = Fable low, Opus/Sonnet medium; kapral = Opus low; szeregowy = Sonnet low.
 - Limit Fable jest ważniejszy niż limit tygodniowy: merytorykę robi Fable, resztę (kod, design, listy słów) Opus, a Fable weryfikuje.
+
+## Saszetki łacińskie (zasada użytkownika, 21.12.2026)
+
+Każda saszetka (sekcja w `lacina.json`) ma 25–65 nazw. Mniejsze scala się z sąsiednią w tym samym świecie.
