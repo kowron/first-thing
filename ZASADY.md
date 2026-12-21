@@ -87,3 +87,10 @@ W Brzuszku i Serduszkarum (działy w użyciu) scalone zostały tylko saszetki po
 Każdy następny dział ma być zupełnie inny od wszystkich poprzednich: inny układ strony, inne kolory, inny styl, inny wystrój. Wspólne zostają tylko tryby (Bazum, Łacina, fiszki itd.).
 Brzuszek jest kompletnie inny od Serduszkarum; układ nerwowy ma się różnić jeszcze bardziej, bo zmienia się także układ strony, nie tylko wystrój.
 Kończyny to wyjątek: to „stara" strona, dorobiona później w stylu Czaszki i Tułowia, i nie jest wzorem dla następnych działów.
+
+## Jak pisać do użytkownika (zasada użytkownika, 21.12.2026)
+
+Użytkownik nie jest informatykiem („totalny vibe coder"). Nie zna słów takich jak repozytorium, GitHub, commit, branch, folder skilla, terminal.
+- Pisać zwykłym językiem, bez żargonu. Jeśli techniczne słowo jest konieczne, wyjaśnić je w tym samym zdaniu.
+- Instrukcje podawać krok po kroku: gdzie dokładnie kliknąć, z pełnym linkiem do kliknięcia, bez skrótów typu „wejdź do repo".
+- Jeśli coś da się zrobić za użytkownika, zrobić to samemu zamiast tłumaczyć, jak to zrobić.
