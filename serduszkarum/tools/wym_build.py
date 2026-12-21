@@ -1,4 +1,7 @@
-import json,sys
+import json,re,sys
+# karta: "> id | tytuł | co wymienić"                    – stara karta, zawsze z bazy (bz: 1)
+#        "> id | tytuł | co wymienić | strony | znacznik" – strony -> pg (bez początkowego „s.”, strona dopisuje „s.” sama);
+#        znacznik: „baza” -> bz: 1 (pytanie z bazy), „fakt” -> fk: 1 (karta teoretyczna, spoza bazy), puste -> wyliczenie spoza bazy
 src,out=sys.argv[1],sys.argv[2]
 secs=[];deck=card=None
 for ln,l in enumerate(open(src,encoding='utf-8'),1):
@@ -12,10 +15,21 @@ for ln,l in enumerate(open(src,encoding='utf-8'),1):
         if len(p)>2 and p[2]: deck['la']=p[2]
         secs[-1]['decks'].append(deck)
     elif l[0]=='>':
-        card={'id':p[0],'t':p[1],'w':p[2],'items':[]}
+        assert len(p) in (3,5),(ln,'karta: 3 albo 5 pól',l)
+        card={'id':p[0],'t':p[1],'w':p[2]}
+        if len(p)==5:
+            assert p[4] in ('','baza','fakt'),(ln,'5. pole karty: „baza”, „fakt” albo puste',l)
+            pg=re.sub(r'^s\.\s*','',p[3])
+            if pg: card['pg']=pg
+            if p[4]=='baza': card['bz']=1
+            if p[4]=='fakt': card['fk']=1
+        else:
+            card['bz']=1
+        card['items']=[]
         deck['cards'].append(card)
     else:
         assert len(p)==3,(ln,l)
         card['items'].append(p)
+cards=[c for s in secs for d in s['decks'] for c in d['cards']]
 json.dump({'secs':secs},open(out,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
-print(sum(len(d['cards']) for s in secs for d in s['decks']),'cards',sum(len(c['items']) for s in secs for d in s['decks'] for c in d['cards']),'items')
+print(len(cards),'cards',sum(len(c['items']) for c in cards),'items',sum(1 for c in cards if c.get('bz')),'z bazy',sum(1 for c in cards if c.get('fk')),'fakt')

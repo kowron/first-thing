@@ -661,6 +661,28 @@ canvas.fx{position:fixed;inset:0;width:100%;height:100%;z-index:80;pointer-event
 .wl small{font:500 13.5px/1.4 var(--sans);color:var(--ink2)}
 .wq .wnote{padding:11px 13px;border-radius:14px;background:var(--pgbg);font:500 14px/1.45 var(--sans);color:var(--ink2)}
 .wq .wpg{font:800 13.5px/1.2 var(--sans);color:var(--pg)}
+/* znacznik „w bazie” (karta jest pytaniem z bazy), lista kart w talii, części tętnicy w uwadze */
+.fq.wbz{display:inline-flex;flex-direction:row;align-items:center;gap:5px;padding:3px 8px 2px 7px;background:var(--surface);box-shadow:inset 0 0 0 1.25px var(--pgln);color:var(--pg);font-size:10px;vertical-align:1px}
+.fq.wbz:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--pgb)}
+.fq.wfk{padding:3px 8px 2px;background:var(--pgch);color:var(--pg);font-size:10px;vertical-align:1px}
+.wq .cr .fq.wbz,.wq .cr .fq.wfk{margin-left:8px;letter-spacing:.06em}
+.wz-list li span .fq.wbz,.wcl .fq.wbz,.wz-list li span .fq.wfk,.wcl .fq.wfk{margin-left:6px}
+.wdk .t small .wbzn{color:var(--pg2);font-weight:700}
+.lsec h3 small .wbzn{white-space:nowrap}
+.wdl{border-top:1px dashed var(--line);padding:0 16px}
+.wdl>summary{display:flex;align-items:center;gap:6px;min-height:40px;list-style:none;cursor:pointer;font:700 12.5px/1.2 var(--sans);color:var(--ink3)}
+.wdl>summary::-webkit-details-marker{display:none}
+.wdl>summary:before{content:"";width:6px;height:6px;margin:0 3px 0 1px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+.wdl[open]>summary:before{transform:rotate(45deg) translate(-1px,-1px)}
+.wdl>summary:hover{color:var(--ink2)}
+.wdl ul{list-style:none;margin:0 0 10px;padding:0}
+.wcl{display:grid;grid-template-columns:9px minmax(0,1fr);gap:10px;align-items:baseline;width:100%;padding:8px 0;border:0;border-top:1px solid var(--line);background:none;text-align:left;font:600 14.5px/1.3 var(--sans);color:var(--ink)}
+.wcl>i{width:8px;height:8px;border-radius:2.5px;background:var(--line2);transform:translateY(-1px)}
+.wcl>i.k{background:linear-gradient(135deg,var(--good),var(--good2))}.wcl>i.m{background:#e6b45c}
+.wcl em{font-style:normal;color:var(--ink3);font-weight:600}
+.wcl:hover{background:rgba(255,252,245,.6)}
+.wopt .mini.bzf[aria-pressed="true"]{background:var(--pgch);color:var(--pg)}
+.wl small .wpt{display:inline-block;margin-right:6px;padding:2px 7px 1px;border-radius:7px;background:var(--pgch);color:var(--pg);font:750 11.5px/1.35 var(--sans);letter-spacing:.01em}
 .wpad{height:10px}
 .wres h1{font-size:clamp(34px,9vw,46px)}
 .wres-st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -1462,14 +1484,22 @@ function bzQ(q,soft){setWorld(q.pc);if(BZJ!==q.id)BZJ=null;var qs=bzSysOf(q);if(
   page2(lead,side,h,!!soft,!!soft,'na')}
 /* --- WYMIENIANKA: fiszki „na głos” (lista do wymienienia, samoocena) --- */
 /* angielskie nazwy: WE – pozycje kart, WDE – talie, WN – notatki z nazwą w nawiasie; ~ i ⟦tw⟧ = tłumaczenie własne */
-var WK='naczyniarum:wym:v1',W={v:1,s:{},z:{},ses:null,rand:0},WR=null;
-try{var w0=JSON.parse(localStorage.getItem(WK)||'null');if(w0&&typeof w0==='object'){W.s=w0.s&&typeof w0.s==='object'?w0.s:{};W.z=w0.z&&typeof w0.z==='object'?w0.z:{};W.ses=w0.ses&&typeof w0.ses==='object'?w0.ses:null;W.rand=w0.rand?1:0}}catch(e){}
+var WK='naczyniarum:wym:v1',W={v:1,s:{},z:{},ses:null,rand:0,bz:0},WR=null;
+try{var w0=JSON.parse(localStorage.getItem(WK)||'null');if(w0&&typeof w0==='object'){W.s=w0.s&&typeof w0.s==='object'?w0.s:{};W.z=w0.z&&typeof w0.z==='object'?w0.z:{};W.ses=w0.ses&&typeof w0.ses==='object'?w0.ses:null;W.rand=w0.rand?1:0;W.bz=w0.bz?1:0}}catch(e){}
 function wSave(){try{localStorage.setItem(WK,JSON.stringify(W))}catch(e){}}
 var WC={},WDK={},WSEC={},WALL=[];
 WYD.secs.forEach(function(s){WSEC[s.id]=s;s.decks.forEach(function(d){WDK[d.id]=d;d.sec=s;d.cards.forEach(function(c){c.deck=d;WC[c.id]=c;WALL.push(c)})})});
 (function(){var ch=0;[W.s,W.z].forEach(function(o){Object.keys(o).forEach(function(k){if(!WC[k]){delete o[k];ch=1}})});
-  if(W.ses){W.ses.q=(W.ses.q||[]).filter(function(k){return WC[k]});if(!W.ses.q.length){W.ses=null;ch=1}}if(ch)wSave()})();
+  if(W.ses){var S0=W.ses;S0.q=(Array.isArray(S0.q)?S0.q:[]).filter(function(k){return WC[k]});if(!S0.q.length){W.ses=null;ch=1}
+    else{['fails','att'].forEach(function(k){if(!S0[k]||typeof S0[k]!=='object')S0[k]={}});['toZ','outZ','miss'].forEach(function(k){S0[k]=Array.isArray(S0[k])?S0[k].filter(function(x){return WC[x]}):[]});
+      if(typeof S0.label!=='string')S0.label='Wymienianka';if(typeof S0.scope!=='string')S0.scope='all';S0.total=Math.max(+S0.total||0,S0.q.length);S0.done=Math.min(+S0.done||0,S0.total);S0.first=+S0.first||0}}if(ch)wSave()})();
 function wSt(id){return W.s[id]||'n'}
+/* bz: karta jest pytaniem z bazy; W.bz = przełącznik „tylko z bazy” (tablica, działy, talie; „Nie umiem” i pojedyncza karta bez filtra) */
+function wVis(cards){return W.bz?cards.filter(function(c){return c.bz}):cards}
+function wNb(cards){var n=0;cards.forEach(function(c){if(c.bz)n++});return n}
+function wBz(c){return (c.bz?'<span class="fq wbz" title="Ta karta jest pytaniem z bazy">w bazie</span>':'')+(c.fk?'<span class="fq wfk" title="Karta teoretyczna: ważny fakt z Bochenka, a nie lista gałęzi">fakt</span>':'')}
+/* uwaga pozycji: „część …” / „odcinek …” na początku = część tętnicy, z której odchodzi gałąź – jako etykieta */
+function wPart(h){var m=/^((?:część|odcinek) [^;]+)(?:;\s*)?/.exec(h);return m?'<span class="wpt">'+m[1]+'</span>'+h.slice(m[0].length):h}
 function wOwn(h){return h.split(' \u27e6tw\u27e7').join(' <span class="own">tłumaczenie własne</span>')}
 function wCnt(cards){var c={k:0,m:0,n:0,t:cards.length};cards.forEach(function(x){c[wSt(x.id)]++});c.left=c.t-c.k;return c}
 function wSecCards(s){var a=[];s.decks.forEach(function(d){a=a.concat(d.cards)});return a}
@@ -1479,30 +1509,32 @@ function wBar(c,sm){var t=c.t||1;return '<div class="wbar'+(sm?' sm':'')+'">'+(c
 function wCrumb(c){var d=c.deck;return esc(d.name)+(c.g&&c.g!==d.name?' · '+esc(c.g):'')}
 function wym(){view='wym';tab='wym';showBar('main');setWorld('m');WR=null;
   if(!WALL.length){page2('<section class="lead bzl"><span class="eyebrow">'+I.spark+'Wymienianka</span><h1>Wymień na głos</h1><p>Karty pojawią się wkrótce.</p></section>',plate('hero-wym'),'');return}
-  var c=wCnt(WALL),zs=wZ(),z=zs.length;
+  var c=wCnt(wVis(WALL)),zs=wZ(),z=zs.length;
   var lead='<section class="lead bzl"><span class="eyebrow">'+I.spark+'Wymienianka</span><h1>Wymień na głos</h1>'
    +'<p>Na karcie jest, <b>co wymienić i ile tego jest</b>. Mówisz na głos, odsłaniasz listę i sam oceniasz, czy było wszystko.</p></section>',h='';
   if(W.ses&&W.ses.q.length)lead+='<button class="bzlast" data-act="wresume"><small>Wróć do przerwanej sesji</small><span>'+esc(W.ses.label)+' · '+(W.ses.q.length===1?'została 1 karta':'zostało: '+W.ses.q.length)+'</span>'+I.arrow+'</button>';
   lead+='<section class="card wboard" aria-label="Tablica postępu"><div class="wb-h"><h2>Tablica postępu</h2><span class="chip">umiem '+c.k+' z '+c.t+'</span></div>'
    +'<div class="wb-big"><b>'+c.left+'</b><span>'+pl(c.left,'karta została','karty zostały','kart zostało')+'<br>do wymienienia bez błędu</span></div>'+wBar(c)
    +'<div class="wb-st"><div class="k"><b>'+c.k+'</b><span>umiem</span></div><div class="m"><b>'+c.m+'</b><span>do powtórki</span></div><div><b>'+c.n+'</b><span>nowe</span></div><div class="z"><b>'+z+'</b><span>nie umiem</span></div></div>'
-   +'<div class="wb-rows">'+WYD.secs.map(function(s){var cs=wSecCards(s),x=wCnt(cs);
+   +'<div class="wb-rows">'+WYD.secs.map(function(s){var cs=wVis(wSecCards(s)),x=wCnt(cs);if(!cs.length)return '';
       return '<div class="wb-row pc-'+s.pc+'"><span class="nm">'+esc(s.name)+'</span><span class="lf">'+(x.left?'zostało <b>'+x.left+'</b> z '+x.t:'<b>wszystko</b> · '+x.t)+'</span>'
        +'<div class="matrix" role="img" aria-label="'+esc(s.name)+': umiem '+x.k+' z '+x.t+'">'+cs.map(function(k){return '<i class="'+wSt(k.id)+'"></i>'}).join('')+'</div></div>'}).join('')+'</div>'
-   +'<div class="wopt"><button class="mini" data-act="wrand" aria-pressed="'+(W.rand?'true':'false')+'">Kolejność: '+(W.rand?'losowa':'jak u Bochenka')+'</button><span class="hint">Każda kratka to jedna karta.</span></div>'
+   +'<div class="wopt"><button class="mini" data-act="wrand" aria-pressed="'+(W.rand?'true':'false')+'">Kolejność: '+(W.rand?'losowa':'jak u Bochenka')+'</button><button class="mini bzf pc-t" data-act="wbz" aria-pressed="'+(W.bz?'true':'false')+'">Karty: '+(W.bz?'tylko z bazy':'wszystkie')+'</button><span class="hint">Każda kratka to jedna karta.</span></div>'
    +'<button class="btn pri" data-act="wstart" data-v="all"><span>'+(c.left?'Ćwicz wszystko, co zostało':'Powtórz wszystko')+'</span><span class="n">'+(c.left||c.t)+'</span>'+I.arrow+'</button></section>';
   h+='<section class="card zcard"><div class="zhead"><span class="zic">'+ZIC+'</span><div><h2>Nie umiem</h2><p>karty źle wymienione dwa razy</p></div><div class="zn"><b>'+z+'</b><span>'+wKart(z)+'</span></div></div>'
-   +(z?'<ul class="wz-list">'+zs.map(function(k){return '<li class="pc-'+k.deck.sec.pc+'"><small>'+wCrumb(k)+'</small><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+k.n+')</em></span></li>'}).join('')+'</ul>'
+   +(z?'<ul class="wz-list">'+zs.map(wRow).join('')+'</ul>'
        +'<button class="btn zb" data-act="wstart" data-v="Z"><span>Ćwicz „Nie umiem”</span><span class="n">'+z+'</span>'+I.arrow+'</button>'
       :'<p class="zempty">Tu zbierają się karty, przy których <b>dwa razy</b> w jednej sesji nie wymienisz wszystkiego. Karta wychodzi stąd, gdy w tym zestawie wymienisz wszystko za pierwszym razem.</p>')+'</section>';
-  WYD.secs.forEach(function(s){var cs=wSecCards(s),x=wCnt(cs);
-    h+='<section class="lsec pc-'+s.pc+'"><h3><i class="cd"></i>'+esc(s.name)+'<small>'+x.t+' '+wKart(x.t)+' · '+(x.left?'zostało '+x.left:'wszystko umiesz')+'</small></h3>'+(s.lead?'<p class="bzan">'+esc(s.lead)+'</p>':'')+'<div class="lcard">'
-     +s.decks.map(function(d){var y=wCnt(d.cards);
+  WYD.secs.forEach(function(s){var cs=wVis(wSecCards(s)),x=wCnt(cs),nb=wNb(cs);if(!cs.length)return;
+    h+='<section class="lsec pc-'+s.pc+'"><h3><i class="cd"></i>'+esc(s.name)+'<small>'+x.t+' '+wKart(x.t)+(W.bz?' z bazy':(nb?' · <span class="wbzn">'+(nb===x.t?'wszystkie z bazy':nb+' z bazy')+'</span>':''))+' · '+(x.left?'zostało '+x.left:'wszystko umiesz')+'</small></h3>'+(s.lead?'<p class="bzan">'+esc(s.lead)+'</p>':'')+'<div class="lcard">'
+     +s.decks.map(function(d){var dc=wVis(d.cards),y=wCnt(dc),nd=wNb(dc);if(!dc.length)return '';
         var dl=isF()?(WYE.WDE[d.id]||d.la):d.la,dow=dl&&dl.charAt(0)==='~';if(dow)dl=dl.slice(1);
-        return '<button class="wdk" data-act="wstart" data-v="deck:'+d.id+'"><span class="t"><b>'+esc(d.name)+'</b><small>'+(dl?'<em'+(isF()&&WYE.WDE[d.id]?' class="en"':'')+'>'+esc(dl)+(dow?OWNM:'')+'</em> · ':'')+(d.pg?'s. '+esc(d.pg)+' · ':'')+y.t+' '+wKart(y.t)+'</small>'+wBar(y,true)+'</span>'
-         +(y.left?'<span class="lf"><b>'+y.left+'</b><span>zostało</span></span>':'<span class="lf ok"><b>✓</b><span>umiem</span></span>')+I.arrow+'</button>'}).join('')
+        return '<button class="wdk" data-act="wstart" data-v="deck:'+d.id+'"><span class="t"><b>'+esc(d.name)+'</b><small>'+(dl?'<em'+(isF()&&WYE.WDE[d.id]?' class="en"':'')+'>'+esc(dl)+(dow?OWNM:'')+'</em> · ':'')+(d.pg?'s. '+esc(d.pg)+' · ':'')+y.t+' '+wKart(y.t)+(!W.bz&&nd&&nd<y.t?' · <span class="wbzn">'+nd+' z bazy</span>':'')+'</small>'+wBar(y,true)+'</span>'
+         +(y.left?'<span class="lf"><b>'+y.left+'</b><span>zostało</span></span>':'<span class="lf ok"><b>✓</b><span>umiem</span></span>')+I.arrow+'</button>'
+         +'<details class="wdl"><summary>Karty w talii ('+dc.length+')</summary><ul>'+dc.map(function(k){return '<li><button class="wcl" data-act="wstart" data-v="card:'+k.id+'"><i class="'+wSt(k.id)+'"></i><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+k.n+')</em>'+wBz(k)+'</span></button></li>'}).join('')+'</ul></details>'}).join('')
      +'</div><button class="mini wsec-b" data-act="wstart" data-v="sec:'+s.id+'">Ćwicz cały dział ('+(x.left||x.t)+')</button></section>'});
   h+='<section class="foot"><ul><li>'+I.book+'<span>Wszystko według Bochenka; przy każdej karcie są strony. Liczba na karcie to liczba pozycji na liście.</span></li>'
+   +'<li>'+smIc(I.list)+'<span>Znaczek <span class="pc-t"><span class="fq wbz">w bazie</span></span> mają karty, które są pytaniami z bazy. Pozostałe to pełny podział z Bochenka; <span class="pc-t"><span class="fq wfk">fakt</span></span> to kilka kart teoretycznych (np. z czego powstaje tętnica podstawna). Przełącznik „Karty: tylko z bazy” zostawia na tablicy i w ćwiczeniu same karty z bazy.</span></li>'
    +'<li>'+smIc(I.list)+'<span>Karta, której nie wymienisz w całości, wraca po kilku następnych. Druga pomyłka w tej samej sesji przenosi ją do „Nie umiem”.</span></li></ul>'
    +'<div class="row"><span class="chip">'+I.phone+'Postęp w tej przeglądarce</span><button class="linkb" data-act="wreset">Wyzeruj postęp wymienianki</button></div></section>'+colo();
   page2(lead,plate('hero-wym',window.innerWidth>=1040),h)}
@@ -1510,19 +1542,22 @@ function wStart(scope){var cards,label,drawer=false;
   if(scope==='Z'){cards=wZ();label='Nie umiem';drawer=true}
   else if(scope==='all'){cards=WALL;label='Wszystko'}
   else if(scope.indexOf('sec:')===0){var s=WSEC[scope.slice(4)];if(!s)return;cards=wSecCards(s);label=s.name}
+  else if(scope.indexOf('card:')===0){var k1=WC[scope.slice(5)];if(!k1)return;cards=[k1];label=k1.t}
   else{var d=WDK[scope.slice(5)];if(!d)return;cards=d.cards;label=d.name}
+  var one=scope.indexOf('card:')===0;
+  if(!drawer&&!one&&W.bz){cards=wVis(cards);label+=' · z bazy'}
   var todo=drawer?cards:cards.filter(function(x){return wSt(x.id)!=='k'}),rep=0;
   if(!todo.length){todo=cards;rep=1}if(!todo.length)return;
   var q=todo.map(function(x){return x.id});if(W.rand)shuffle(q);
   W.ses={label:label,scope:scope,q:q,fails:{},att:{},done:0,total:q.length,first:0,toZ:[],outZ:[],miss:[],drawer:drawer?1:0,rep:rep,open:0};wSave();
-  if(rep)toast('Wszystko tu umiesz – powtórka całości');wSes()}
+  if(rep&&!one)toast('Wszystko tu umiesz – powtórka całości');wSes()}
 function wSes(keep){var X=W.ses;if(!X||!X.q.length){wResult();return}view='wses';tab='wym';showBar('ses');
   var c=WC[X.q[0]],s=c.deck.sec;setWorld(s.pc);
   $('#rnd').textContent=X.drawer?'Nie umiem':'Wymienianka';$('#pb').style.width=(X.total?X.done/X.total*100:0).toFixed(1)+'%';$('#pc').textContent=Math.min(X.done+1,X.total)+' / '+X.total;
-  var h='<article class="wq pc-'+s.pc+'"><div class="cr">'+wCrumb(c)+'</div>'+(X.fails[c.id]?'<span class="fq f3">wraca · poprzednio nie wszystko</span>':'')
-   +'<h1>'+esc(c.t)+'</h1><p class="ww">Wymień: <b>'+esc(c.w)+'</b></p><div class="wn"><b>'+c.n+'</b><span>'+pl(c.n,'pozycja','pozycje','pozycji')+'</span></div>';
+  var h='<article class="wq pc-'+s.pc+'"><div class="cr">'+wCrumb(c)+wBz(c)+'</div>'+(X.fails[c.id]?'<span class="fq f3">wraca · poprzednio nie wszystko</span>':'')
+   +'<h1>'+esc(c.t)+'</h1><p class="ww">'+(c.fk?'Pytanie':'Wymień')+': <b>'+esc(c.w)+'</b></p><div class="wn"><b>'+c.n+'</b><span>'+pl(c.n,'pozycja','pozycje','pozycji')+'</span></div>';
   if(X.open){var en=isF(),wn=en?(WYE.WN[c.id]||{}):{},note=en&&wn.n?wn.n:c.note;
-    var wl='<ol class="wl">'+c.items.map(function(it,i){var la=en?((WYE.WE[c.id]||[])[i]||''):it[1],nt=en&&wn.i&&wn.i[i]!=null?wn.i[i]:it[2],ow=la.charAt(0)==='~',isen=en&&la!==it[1];if(ow)la=la.slice(1);return '<li style="--i:'+i+'"><span><b>'+esc(it[0])+'</b>'+(la?'<i'+(isen?' class="en"':'')+'>'+esc(la)+(ow?OWNM:'')+'</i>':'')+(nt?'<small>'+wOwn(esc(nt))+'</small>':'')+'</span></li>'}).join('')+'</ol>';h+=wl+ownLeg(wl)
+    var wl='<ol class="wl">'+c.items.map(function(it,i){var la=en?((WYE.WE[c.id]||[])[i]||''):it[1],nt=en&&wn.i&&wn.i[i]!=null?wn.i[i]:it[2],ow=la.charAt(0)==='~',isen=en&&la!==it[1];if(ow)la=la.slice(1);return '<li style="--i:'+i+'"><span><b>'+esc(it[0])+'</b>'+(la?'<i'+(isen?' class="en"':'')+'>'+esc(la)+(ow?OWNM:'')+'</i>':'')+(nt?'<small>'+wPart(wOwn(esc(nt)))+'</small>':'')+'</span></li>'}).join('')+'</ol>';h+=wl+ownLeg(wl)
      +(note?'<p class="wnote">'+wOwn(esc(note))+'</p>':'')+(c.pg?'<span class="wpg">Bochenek, s. '+esc(c.pg)+'</span>':'')}
   else h+='<p class="wtip">Powiedz wszystko na głos. Potem odsłoń listę i sprawdź.</p>';
   h+='</article><div class="wpad"></div><div class="dock"><div class="wrap"><div class="row">'
@@ -1537,9 +1572,9 @@ function wGrade(ok){var X=W.ses;if(!X||!X.open||view!=='wses')return;var id=X.q.
     else{if(X.miss.indexOf(id)<0)X.miss.push(id);X.q.splice(Math.min(X.q.length,4),0,id);toast('Wróci za chwilę')}}
   wSave();if(X.q.length)wSes();else wResult()}
 function wExit(){var X=W.ses;if(X){X.open=0;wSave()}location.hash='#wym';wym();moveInd();if(X&&(X.done||Object.keys(X.att).length))toast('Sesja zapisana – wrócisz do niej z tablicy')}
-function wRow(id){var k=WC[id];return k?'<li class="pc-'+k.deck.sec.pc+'"><small>'+wCrumb(k)+'</small><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+k.n+')</em></span></li>':''}
+function wRow(id){var k=typeof id==='string'?WC[id]:id;return k?'<li class="pc-'+k.deck.sec.pc+'"><small>'+wCrumb(k)+'</small><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+k.n+')</em>'+wBz(k)+'</span></li>':''}
 function wResult(){var X=W.ses||WR;if(!X){wym();return}W.ses=null;wSave();WR=X;view='wres';tab='wym';showBar('main');moveInd();setWorld('m');
-  var second=X.miss.filter(function(id){return X.toZ.indexOf(id)<0&&!(X.drawer&&X.fails[id]>=2)}),z=wZ().length,c=wCnt(WALL);
+  var second=X.miss.filter(function(id){return X.toZ.indexOf(id)<0&&!(X.drawer&&X.fails[id]>=2)}),z=wZ().length,c=wCnt(wVis(WALL));
   var stay=X.drawer?Object.keys(X.fails).filter(function(id){return W.z[id]}):[];
   var h='<section class="lead wres"><span class="eyebrow">'+I.spark+esc(X.label)+'</span><h1>'+(X.first===X.total?'Wszystko od razu':'Sesja skończona')+'</h1>'
    +'<p>Od razu w całości: <b>'+X.first+' z '+X.total+'</b>.'+(second.length?' Za drugim podejściem: <b>'+second.length+'</b>.':'')+(X.toZ.length?' Do „Nie umiem” trafiło: <b>'+X.toZ.length+'</b>.':'')+(X.outZ.length?' Z „Nie umiem” wyszło: <b>'+X.outZ.length+'</b>.':'')+'</p></section>'
@@ -2095,7 +2130,8 @@ document.addEventListener('click',function(e){var pn=e.target.closest('.pl-art .
   case 'ntch':location.hash='#notatki/'+v;break;
   case 'nthome':ntSetLast(null);if(location.hash==='#notatki'){notes()}else location.hash='#notatki';break;
   case 'wrand':W.rand=W.rand?0:1;wSave();var yw=window.scrollY;wym();window.scrollTo(0,yw);break;
-  case 'wreset':if(armBtn(el))break;W={v:1,s:{},z:{},ses:null,rand:W.rand};wSave();toast('Postęp wymienianki wyzerowany');wym();break;
+  case 'wbz':W.bz=W.bz?0:1;wSave();var yz=window.scrollY;wym();window.scrollTo(0,yz);toast(W.bz?'Tylko karty z bazy':'Wszystkie karty');break;
+  case 'wreset':if(armBtn(el))break;W={v:1,s:{},z:{},ses:null,rand:W.rand,bz:W.bz};wSave();toast('Postęp wymienianki wyzerowany');wym();break;
   case 'bzq':if(!v)break;if(view==='bazum'&&BZV==='list'){var br=el.classList.contains('bzr')?el:document.querySelector('.bzr[data-v="'+v+'"]');if(br)BZY[BZS]={id:v,rep:br===el&&el.classList.contains('rep'),top:br===el?el.getBoundingClientRect().top:Math.round(window.innerHeight*.4)}}location.hash='#bazum/'+v;break;
   case 'bzhome':location.hash=bzHash();break;
   case 'bzu':var bs=bzSt(v),bt;if(bs==='k'){delete BZ.u[v];delete BZ.p[v];BZJ=null;bt='Wróciło do nauki'}else if(bs==='m'&&BZJ===v){delete BZ.p[v];BZJ=null;bt='Cofnięto'}else if(bs==='m'){BZ.u[v]=Date.now();delete BZ.p[v];BZJ=null;bt='Drugi raz przerobione – umiem';buzz(12)}else{BZ.p[v]=Date.now();BZJ=v;bt='Oznaczono: do powtórzenia';buzz(8)}bzSave();bzQ(BZQ[v],true);toast(bt);break;

@@ -1,4 +1,4 @@
-# sec: "§ id | nazwa | pc | lead"; talia: "@ id | nazwa | łacina"; karta: "> id | tytuł | co wymienić"; pozycja: "pl | la | uwaga"
+# sec: "§ id | nazwa | pc | lead"; talia: "@ id | nazwa | łacina"; karta: "> id | tytuł | co wymienić" (stara karta = z bazy) albo "> id | tytuł | co wymienić | strony | znacznik" (znacznik: „baza” = pytanie z bazy, „fakt” = karta teoretyczna spoza bazy, puste = wyliczenie spoza bazy); pozycja: "pl | la | uwaga"
 § serce | Serce | m | Jamy, zastawki, ściana, naczynia i osierdzie.
 @ s-jamy | Jamy i zastawki | cor
 > s-pp | Prawy przedsionek | co do niego uchodzi
@@ -66,36 +66,40 @@ jama osierdzia | cavum pericardii |
 zatoka poprzeczna osierdzia | sinus transversus pericardii | za aortą i pniem płucnym, przed przedsionkami
 zatoka skośna osierdzia | sinus obliquus pericardii | za lewym przedsionkiem
 § tetnice | Tętnice | t | Pień główny i to, co od niego odchodzi – po kolei.
-@ t-aorta | Aorta | aorta
-> t-luk | Łuk aorty | gałęzie
+@ t-aorta | Pień płucny, aorta i jej łuk | truncus pulmonalis, aorta
+> t-pien-pluc | Pień płucny | gałęzie końcowe | s. 238–239 |
+tętnica płucna prawa | a. pulmonalis dextra |
+tętnica płucna lewa | a. pulmonalis sinistra |
+> t-ao-wst | Aorta wstępująca | gałęzie | s. 245, 254 |
+tętnica wieńcowa prawa | a. coronaria dextra |
+tętnica wieńcowa lewa | a. coronaria sinistra |
+> t-luk | Łuk aorty | gałęzie | s. 249, 254, 264 | baza
 pień ramienno-głowowy | truncus brachiocephalicus | → t. szyjna wspólna prawa i podobojczykowa prawa
 tętnica szyjna wspólna lewa | a. carotis communis sinistra |
 tętnica podobojczykowa lewa | a. subclavia sinistra |
-> t-aop | Aorta piersiowa | gałęzie trzewne i ścienne
-gałęzie oskrzelowe | rr. bronchiales | trzewne
-gałęzie przełykowe | rr. esophagei | trzewne
-gałęzie śródpiersiowe | rr. mediastinales | trzewne
-gałęzie osierdziowe | rr. pericardiaci | trzewne
-tętnice przeponowe górne | aa. phrenicae superiores | ścienne
-tętnice międzyżebrowe tylne | aa. intercostales posteriores | ścienne, III–XI
-tętnica podżebrowa | a. subcostalis | ścienna
-> t-aob | Aorta brzuszna | gałęzie w grupach
-tętnice przeponowe dolne | aa. phrenicae inferiores | ścienne
-tętnice lędźwiowe | aa. lumbales | ścienne, 4 pary
-tętnice nadnerczowe środkowe | aa. suprarenales mediae | trzewne parzyste
-tętnice nerkowe | aa. renales | trzewne parzyste
-tętnice jądrowe albo jajnikowe | aa. testiculares / ovaricae | trzewne parzyste
-pień trzewny | truncus coeliacus | trzewna nieparzysta
-tętnica krezkowa górna | a. mesenterica superior | trzewna nieparzysta
-tętnica krezkowa dolna | a. mesenterica inferior | trzewna nieparzysta
-tętnice biodrowe wspólne | aa. iliacae communes | końcowe
-tętnica krzyżowa pośrodkowa | a. sacralis mediana | końcowa
-> t-trz | Pień trzewny | gałęzie
-tętnica żołądkowa lewa | a. gastrica sinistra |
-tętnica wątrobowa wspólna | a. hepatica communis |
-tętnica śledzionowa | a. lienalis |
+> t-pien-rg | Pień ramienno-głowowy | gałęzie końcowe | s. 254–255, 264 |
+tętnica szyjna wspólna prawa | a. carotis communis dextra | wstępująca
+tętnica podobojczykowa prawa | a. subclavia dextra | poprzeczna
 @ t-glowa | Głowa i szyja | caput et collum
-> t-sz-zewn | Tętnica szyjna zewnętrzna | gałęzie
+> t-sz-wsp | Tętnica szyjna wspólna | gałęzie końcowe | s. 255–260, 264 |
+tętnica szyjna zewnętrzna | a. carotis externa | podział na poziomie górnego brzegu chrząstki tarczowatej
+tętnica szyjna wewnętrzna | a. carotis interna |
+> t-sz-wewn | Tętnica szyjna wewnętrzna | gałęzie | s. 269–276, 280 |
+gałąź szyjno-bębenkowa | r. caroticotympanicus | część głowowa; w kanale t. szyjnej
+gałąź kanału skrzydłowego | r. canalis pterygoidei | część głowowa; w kanale t. szyjnej; niestała
+gałęzie zatoki jamistej | rr. sinus cavernosi | część głowowa; w zatoce jamistej
+tętnica oczna | a. ophthalmica | część głowowa; odcinek końcowy
+tętnica łącząca tylna | a. communicans posterior | część głowowa; gałąź mózgowa
+tętnica naczyniówkowa | a. chorioidea | część głowowa; gałąź mózgowa
+tętnica przednia mózgu | a. cerebri anterior | część głowowa; gałąź mózgowa, końcowa
+tętnica środkowa mózgu | a. cerebri media | część głowowa; gałąź mózgowa, końcowa
+> t-kolo | Koło tętnicze mózgu | naczynia, które je tworzą | s. 276, 280 | fakt
+tętnice przednie mózgu | aa. cerebri anteriores | z przodu; z t. szyjnej wewnętrznej
+tętnica łącząca przednia | a. communicans anterior | z przodu; łączy obie tt. przednie mózgu
+tętnice tylne mózgu | aa. cerebri posteriores | z tyłu; z t. podstawnej
+tętnica szyjna wewnętrzna | a. carotis interna |
+tętnica łącząca tylna | a. communicans posterior | łączy t. szyjną wewnętrzną z t. tylną mózgu
+> t-sz-zewn | Tętnica szyjna zewnętrzna | gałęzie | s. 284–285, 300 | baza
 tętnica tarczowa górna | a. thyroidea superior | przednia
 tętnica językowa | a. lingualis | przednia
 tętnica twarzowa | a. facialis | przednia
@@ -104,92 +108,219 @@ tętnica potyliczna | a. occipitalis | tylna
 tętnica uszna tylna | a. auricularis posterior | tylna
 tętnica skroniowa powierzchowna | a. temporalis superficialis | końcowa
 tętnica szczękowa | a. maxillaris | końcowa
-> t-twarz | Tętnica twarzowa | gałęzie
-tętnica podniebienna wstępująca | a. palatina ascendens | na szyi
-gałąź migdałkowa | r. tonsillaris | na szyi
-tętnica podbródkowa | a. submentalis | na szyi
-gałęzie gruczołowe | rr. glandulares | na szyi
-tętnica wargowa dolna | a. labialis inferior | na twarzy
-tętnica wargowa górna | a. labialis superior | na twarzy
-tętnica kątowa | a. angularis | końcowa
-> t-szczek | Tętnica szczękowa | gałęzie w trzech częściach
+> t-tarcz-g | Tętnica tarczowa górna | gałęzie | s. 286–287, 300 |
+gałęzie gruczołowe | | do tarczycy: przednia, tylna i boczna
+gałąź podgnykowa | r. infrahyoideus |
+gałąź mostkowo-obojczykowo-sutkowa | r. sternocleidomastoideus |
+tętnica krtaniowa górna | a. laryngea superior |
+gałąź pierścienno-tarczowa | r. cricothyroideus |
+> t-jezykowa | Tętnica językowa | gałęzie | s. 288, 300 |
+gałąź nadgnykowa | r. suprahyoideus |
+gałęzie grzbietowe języka | rr. dorsales linguae |
+tętnica podjęzykowa | a. sublingualis |
+tętnica głęboka języka | a. profunda linguae | końcowy odcinek t. językowej
+> t-twarz | Tętnica twarzowa | gałęzie | s. 289–292, 300 | baza
+tętnica podniebienna wstępująca | a. palatina ascendens | część szyjna
+gałąź migdałkowa | r. tonsillaris | część szyjna
+tętnica podbródkowa | a. submentalis | część szyjna
+gałęzie gruczołowe | rr. glandulares | część szyjna
+tętnica wargowa dolna | a. labialis inferior | część twarzowa
+tętnica wargowa górna | a. labialis superior | część twarzowa
+tętnica kątowa | a. angularis | część twarzowa; gałąź końcowa
+> t-gardl-wst | Tętnica gardłowa wstępująca | gałęzie | s. 292, 300 |
+gałęzie gardłowe | rr. pharyngei |
+tętnica oponowa tylna | a. meningea posterior |
+tętnica bębenkowa dolna | a. tympanica inferior |
+> t-potyl | Tętnica potyliczna | gałęzie | s. 292–293, 300 |
+gałęzie mostkowo-obojczykowo-sutkowe | rr. sternocleidomastoidei |
+gałąź sutkowa | r. mastoideus |
+gałąź uszna | r. auricularis |
+gałąź zstępująca | r. descendens | największa
+gałęzie potyliczne | rr. occipitales | końcowe
+> t-uszna-t | Tętnica uszna tylna | gałęzie | s. 294, 300 |
+tętnica rylcowo-sutkowa | a. stylomastoidea |
+gałąź uszna | r. auricularis | końcowa
+gałąź potyliczna | r. occipitalis | końcowa
+> t-skron-pow | Tętnica skroniowa powierzchowna | gałęzie | s. 294–295, 300 |
+gałęzie przyusznicze | rr. parotidei |
+tętnica poprzeczna twarzy | a. transversa faciei |
+gałęzie uszne przednie | rr. auriculares anteriores |
+tętnica jarzmowo-oczodołowa | a. zygomatico-orbitalis |
+tętnica skroniowa środkowa | a. temporalis media |
+gałąź czołowa | r. frontalis | końcowa, przednia
+gałąź ciemieniowa | r. parietalis | końcowa, tylna
+> t-szczek | Tętnica szczękowa | gałęzie w trzech częściach | s. 295–299 | baza
 tętnica uszna głęboka | a. auricularis profunda | część żuchwowa
 tętnica bębenkowa przednia | a. tympanica anterior | część żuchwowa
 tętnica oponowa środkowa | a. meningea media | część żuchwowa
 tętnica zębodołowa dolna | a. alveolaris inferior | część żuchwowa
-tętnica żwaczowa | a. masseterica | część podskroniowa
-tętnice skroniowe głębokie | aa. temporales profundae | część podskroniowa
-gałęzie skrzydłowe | rr. pterygoidei | część podskroniowa
-tętnica policzkowa | a. buccalis | część podskroniowa
+tętnica żwaczowa | a. masseterica | część skrzydłowa
+tętnice skroniowe głębokie | aa. temporales profundae | część skrzydłowa; przednia i tylna
+gałązki skrzydłowe | rr. pterygoidei | część skrzydłowa
+tętnica policzkowa | a. buccalis | część skrzydłowa
 tętnica zębodołowa górna tylna | a. alveolaris superior posterior | część skrzydłowo-podniebienna
 tętnica podoczodołowa | a. infraorbitalis | część skrzydłowo-podniebienna
 tętnica podniebienna zstępująca | a. palatina descendens | część skrzydłowo-podniebienna
 tętnica kanału skrzydłowego | a. canalis pterygoidei | część skrzydłowo-podniebienna
 tętnica klinowo-podniebienna | a. sphenopalatina | część skrzydłowo-podniebienna
-> t-podob | Tętnica podobojczykowa | gałęzie
-tętnica kręgowa | a. vertebralis |
-tętnica piersiowa wewnętrzna | a. thoracica interna |
-pień tarczowo-szyjny | truncus thyrocervicalis | → tarczowa dolna, poprzeczna szyi, nadłopatkowa
-pień żebrowo-szyjny | truncus costocervicalis | → szyjna głęboka, międzyżebrowa najwyższa
-@ t-gorna | Kończyna górna | membrum superius
-> t-pach | Tętnica pachowa | gałęzie
-tętnica piersiowa najwyższa | a. thoracica suprema |
-tętnica piersiowo-barkowa | a. thoracoacromialis |
-tętnica piersiowa boczna | a. thoracica lateralis |
-tętnica podłopatkowa | a. subscapularis | → piersiowo-grzbietowa, okalająca łopatkę
-tętnica okalająca ramię przednia | a. circumflexa humeri anterior |
-tętnica okalająca ramię tylna | a. circumflexa humeri posterior |
-> t-ram | Tętnica ramienna | gałęzie
-tętnica głęboka ramienia | a. profunda brachii | z nerwem promieniowym
-tętnica poboczna łokciowa górna | a. collateralis ulnaris superior |
-tętnica poboczna łokciowa dolna | a. collateralis ulnaris inferior |
+@ t-gorna | Tętnica podobojczykowa i kończyna górna | a. subclavia, membrum superius
+> t-f-odc-gorna | Pień tętniczy kończyny górnej | kolejne odcinki i ich granice | s. 302 | fakt
+tętnica podobojczykowa | a. subclavia | do zewnętrznego brzegu I żebra
+tętnica pachowa | a. axillaris | od zewnętrznego brzegu I żebra do dolnego brzegu m. piersiowego większego
+tętnica ramienna | a. brachialis | od dolnego brzegu m. piersiowego większego do łokcia; tam dzieli się na t. promieniową i łokciową
+> t-podob | Tętnica podobojczykowa | gałęzie wraz z gałęziami pni | s. 305, 313, 318–319 | baza
+tętnica kręgowa | a. vertebralis | część wstępująca; samodzielnie, ku górze
+tętnica piersiowa wewnętrzna | a. thoracica interna | część wstępująca; samodzielnie, ku dołowi
+pień tarczowo-szyjny | truncus thyrocervicalis | część wstępująca; pień trzech tętnic
+tętnica tarczowa dolna | a. thyroidea inferior | z pnia tarczowo-szyjnego; główna gałąź
+tętnica nadłopatkowa | a. suprascapularis | z pnia tarczowo-szyjnego
+tętnica poprzeczna szyi | a. transversa colli | z pnia tarczowo-szyjnego
+pień żebrowo-szyjny | truncus costocervicalis | część wstępująca; pień dwóch tętnic
+tętnica szyjna głęboka | a. cervicalis profunda | z pnia żebrowo-szyjnego
+tętnica międzyżebrowa najwyższa | a. intercostalis suprema | z pnia żebrowo-szyjnego
+> t-f-podstawna | Tętnica podstawna | z połączenia czego powstaje | s. 307 | fakt
+tętnica kręgowa prawa | a. vertebralis dextra | gałąź t. podobojczykowej prawej
+tętnica kręgowa lewa | a. vertebralis sinistra | gałąź t. podobojczykowej lewej
+> t-pach | Tętnica pachowa | gałęzie | s. 324–330 | baza
+tętnica piersiowa najwyższa | a. thoracica suprema | odcinek bliższy
+tętnica piersiowo-barkowa | a. thoracoacromialis | odcinek bliższy
+gałęzie podłopatkowe | rr. subscapulares | odcinek środkowy; drobne, poza sześcioma tętnicami
+tętnica piersiowa boczna | a. thoracica lateralis | odcinek dalszy
+tętnica podłopatkowa | a. subscapularis | odcinek dalszy; → piersiowo-grzbietowa, okalająca łopatkę
+tętnica przednia okalająca ramię | a. circumflexa humeri anterior | odcinek dalszy
+tętnica tylna okalająca ramię | a. circumflexa humeri posterior | odcinek dalszy
+> t-ram | Tętnica ramienna | gałęzie | s. 332–339 | baza
+gałęzie mięśniowe | rr. musculares | boczne; bez osobnych nazw
+tętnica głęboka ramienia | a. profunda brachii | boczna; z nerwem promieniowym
+tętnica poboczna łokciowa górna | a. collateralis ulnaris superior | boczna
+tętnica poboczna łokciowa dolna | a. collateralis ulnaris inferior | boczna
 tętnica promieniowa | a. radialis | końcowa
 tętnica łokciowa | a. ulnaris | końcowa
-> t-prom | Tętnica promieniowa | gałęzie
+> t-prom | Tętnica promieniowa | gałęzie | s. 341–345 | baza
 tętnica wsteczna promieniowa | a. recurrens radialis |
+gałąź dłoniowa nadgarstka | r. carpeus palmaris | do sieci dłoniowej nadgarstka
 gałąź dłoniowa powierzchowna | r. palmaris superficialis | do łuku dłoniowego powierzchownego
+gałąź grzbietowa nadgarstka | r. carpeus dorsalis | do sieci grzbietowej nadgarstka
+tętnica grzbietowa I śródręcza | a. metacarpea dorsalis I |
 tętnica główna kciuka | a. princeps pollicis |
 łuk dłoniowy głęboki | arcus palmaris profundus | zakończenie
-> t-lok | Tętnica łokciowa | gałęzie
+> t-lok | Tętnica łokciowa | gałęzie | s. 348–349 | baza
 tętnica wsteczna łokciowa | a. recurrens ulnaris |
-tętnica międzykostna wspólna | a. interossea communis | → przednia i tylna
+gałąź dłoniowa nadgarstka | r. carpeus palmaris | do sieci dłoniowej nadgarstka
 gałąź dłoniowa głęboka | r. palmaris profundus | do łuku dłoniowego głębokiego
+gałąź grzbietowa nadgarstka | r. carpeus dorsalis | do sieci grzbietowej nadgarstka
+tętnica międzykostna wspólna | a. interossea communis | → przednia i tylna
 łuk dłoniowy powierzchowny | arcus palmaris superficialis | zakończenie
-> t-luki | Łuki dłoniowe | gałęzie
+> t-luki | Łuki dłoniowe | gałęzie | s. 353–355, 359–360 | baza
 tętnice dłoniowe wspólne palców | aa. digitales palmares communes | od łuku powierzchownego, trzy
 tętnice dłoniowe właściwe palców | aa. digitales palmares propriae | po dwie od każdej wspólnej
 tętnice dłoniowe śródręcza | aa. metacarpeae palmares | od łuku głębokiego, trzy
 gałęzie przeszywające | rr. perforantes | od tętnic dłoniowych śródręcza, do tętnic grzbietowych śródręcza
+@ t-tulow | Aorta piersiowa i brzuszna | aorta thoracica, aorta abdominalis
+> t-aop | Aorta piersiowa | gałęzie trzewne i ścienne | s. 360–365 | baza
+gałęzie oskrzelowe | rr. bronchiales | trzewne
+gałęzie przełykowe | rr. esophagei | trzewne
+gałęzie śródpiersiowe | rr. mediastinales | trzewne
+gałęzie osierdziowe | rr. pericardiaci | trzewne
+tętnice przeponowe górne | aa. phrenicae superiores | ścienne
+tętnice międzyżebrowe tylne | aa. intercostales posteriores | ścienne, III–XI
+tętnica podżebrowa | a. subcostalis | ścienna
+> t-aob | Aorta brzuszna | gałęzie w grupach | s. 365–366, 390–391 | baza
+tętnica przeponowa | a. phrenica | ścienna parzysta; dawniej przeponowa dolna; → t. nadnerczowa górna
+tętnice lędźwiowe | aa. lumbales | ścienne parzyste, I–IV
+tętnica nadnerczowa środkowa | a. suprarenalis media | trzewna parzysta
+tętnica nerkowa | a. renalis | trzewna parzysta
+tętnica jądrowa albo jajnikowa | a. testicularis / a. ovarica | trzewna parzysta
+pień trzewny | truncus coeliacus | trzewna nieparzysta
+tętnica krezkowa górna | a. mesenterica superior | trzewna nieparzysta
+tętnica krezkowa dolna | a. mesenterica inferior | trzewna nieparzysta
+tętnica krzyżowa pośrodkowa | a. sacralis mediana | końcowa, nieparzysta
+tętnice biodrowe wspólne | aa. iliacae communes | końcowe; podział aorty na wysokości IV kręgu lędźwiowego
+> t-nerkowa | Tętnica nerkowa | gałęzie boczne | s. 369–370 |
+tętnica nadnerczowa dolna | a. suprarenalis inferior |
+gałęzie moczowodowe | rr. ureterici |
+gałęzie torebki tłuszczowej | | do łuku tętniczego okołonerkowego
+> t-trz | Pień trzewny | gałęzie | s. 374, 391 | baza
+tętnica żołądkowa lewa | a. gastrica sinistra |
+tętnica wątrobowa wspólna | a. hepatica communis |
+tętnica śledzionowa | a. lienalis |
+> t-krezk-g | Tętnica krezkowa górna | gałęzie | s. 380–384, 391 |
+tętnice jelita czczego i krętego | aa. jejunales et ilei | z lewego obwodu
+tętnica trzustkowo-dwunastnicza dolna | a. pancreaticoduodenalis inferior | z prawego obwodu
+tętnica okrężnicza środkowa | a. colica media | z prawego obwodu
+tętnica okrężnicza prawa | a. colica dextra | z prawego obwodu
+tętnica krętniczo-okrężnicza | a. ileocolica | z prawego obwodu; najniższa
+> t-krezk-d | Tętnica krezkowa dolna | gałęzie | s. 387–388, 391 |
+tętnica okrężnicza lewa | a. colica sinistra |
+tętnice okrężnicy esowatej | aa. sigmoideae |
+tętnica odbytnicza górna | a. rectalis superior | końcowa
+> t-krzyz-posr | Tętnica krzyżowa pośrodkowa | gałęzie ścienne | s. 390 |
+tętnica lędźwiowa najniższa | a. lumbalis ima |
+gałęzie krzyżowe | rr. sacrales |
 @ t-dolna | Miednica i kończyna dolna | pelvis, membrum inferius
-> t-bw | Tętnica biodrowa wewnętrzna | gałęzie ścienne i trzewne
-tętnica biodrowo-lędźwiowa | a. iliolumbalis | ścienna
-tętnice krzyżowe boczne | aa. sacrales laterales | ścienne
-tętnica zasłonowa | a. obturatoria | ścienna
-tętnica pośladkowa górna | a. glutea superior | ścienna
-tętnica pośladkowa dolna | a. glutea inferior | ścienna
-tętnica pępkowa | a. umbilicalis | trzewna
+> t-biodr-wsp | Tętnica biodrowa wspólna | gałęzie końcowe | s. 392–393 |
+tętnica biodrowa zewnętrzna | a. iliaca externa | dla kończyny dolnej
+tętnica biodrowa wewnętrzna | a. iliaca interna | dla miednicy
+> t-bw | Tętnica biodrowa wewnętrzna | gałęzie ścienne i trzewne | s. 393–397, 414 | baza
+tętnica biodrowo-lędźwiowa | a. iliolumbalis | ścienna; pień tylny
+tętnice krzyżowe boczne | aa. sacrales laterales | ścienne; pień tylny; górna i dolna
+tętnica pośladkowa górna | a. glutea superior | ścienna; gałąź końcowa pnia tylnego
+tętnica zasłonowa | a. obturatoria | ścienna; pień przedni
+tętnica pośladkowa dolna | a. glutea inferior | ścienna; gałąź końcowa pnia przedniego
+tętnica pępkowa | a. umbilicalis | trzewna; → tt. pęcherzowe górne
 tętnica pęcherzowa dolna | a. vesicalis inferior | trzewna
 tętnica nasieniowodu albo maciczna | a. ductus deferentis / a. uterina | trzewna
 tętnica odbytnicza środkowa | a. rectalis media | trzewna
-tętnica sromowa wewnętrzna | a. pudenda interna | trzewna
-> t-bz | Tętnica biodrowa zewnętrzna | gałęzie
+tętnica sromowa wewnętrzna | a. pudenda interna | trzewna; gałąź końcowa pnia przedniego
+> t-f-odc-dolna | Pień tętniczy kończyny dolnej | kolejne odcinki i ich granice | s. 414, 418, 432 | fakt
+tętnica biodrowa zewnętrzna | a. iliaca externa | od podziału t. biodrowej wspólnej do więzadła pachwinowego
+tętnica udowa | a. femoralis | od więzadła pachwinowego do rozworu ścięgnistego przywodzicieli
+tętnica podkolanowa | a. poplitea | od rozworu ścięgnistego przywodzicieli do łuku ścięgnistego m. płaszczkowatego; tam dzieli się na t. piszczelową przednią i tylną
+> t-bz | Tętnica biodrowa zewnętrzna | gałęzie | s. 415–418 | baza
 tętnica nabrzuszna dolna | a. epigastrica inferior |
-tętnica okalająca biodro głęboka | a. circumflexa ilium profunda |
-> t-udowa | Tętnica udowa | gałęzie
-tętnica nabrzuszna powierzchowna | a. epigastrica superficialis |
-tętnica okalająca biodro powierzchowna | a. circumflexa ilium superficialis |
-tętnice sromowe zewnętrzne | aa. pudendae externae |
-tętnica głęboka uda | a. profunda femoris | → okalające udo, przeszywające
-tętnica zstępująca kolana | a. genus descendens |
-> t-podkol | Tętnica podkolanowa | gałęzie
-tętnice kolana | aa. genus | pięć: dwie górne, środkowa, dwie dolne
-tętnice łydkowe | aa. surales |
+tętnica głęboka okalająca biodro | a. circumflexa ilium profunda |
+> t-udowa | Tętnica udowa | gałęzie | s. 420–430 | baza
+tętnica nabrzuszna powierzchowna | a. epigastrica superficialis | skórna
+tętnica powierzchowna okalająca biodro | a. circumflexa ilium superficialis | skórna
+tętnice sromowe zewnętrzne | aa. pudendae externae | skórne; 2–3
+tętnica głęboka uda | a. profunda femoris | główna gałąź; → okalające udo, przeszywające
+tętnica zstępująca kolana | a. genus descendens | w kanale przywodzicieli
+> t-podkol | Tętnica podkolanowa | gałęzie | s. 432–436 | baza
+tętnica górna przyśrodkowa kolana | a. genus superior medialis | tętnica kolana (stawowa)
+tętnica górna boczna kolana | a. genus superior lateralis | tętnica kolana (stawowa)
+tętnica środkowa kolana | a. genus media | tętnica kolana (stawowa); nieparzysta
+tętnica dolna przyśrodkowa kolana | a. genus inferior medialis | tętnica kolana (stawowa)
+tętnica dolna boczna kolana | a. genus inferior lateralis | tętnica kolana (stawowa)
+gałęzie mięśniowe górne | rr. musculares superiores | mięśniowe
+tętnice łydkowe | aa. surales | mięśniowe
 tętnica piszczelowa przednia | a. tibialis anterior | końcowa; → tętnica grzbietowa stopy
 tętnica piszczelowa tylna | a. tibialis posterior | końcowa; → tętnice podeszwowe
-> t-pt | Tętnica piszczelowa tylna | gałęzie
-tętnica strzałkowa | a. peronea |
+> t-pp | Tętnica piszczelowa przednia | gałęzie | s. 438–439, 443 |
+tętnica wsteczna piszczelowa tylna | a. recurrens tibialis posterior | do sieci stawowej kolana
+tętnica wsteczna piszczelowa przednia | a. recurrens tibialis anterior | do sieci stawowej kolana
+gałęzie mięśniowe | rr. musculares |
+tętnica kostkowa przednia przyśrodkowa | a. malleolaris anterior medialis |
+tętnica kostkowa przednia boczna | a. malleolaris anterior lateralis |
+tętnica grzbietowa stopy | a. dorsalis pedis | końcowa
+> t-pt | Tętnica piszczelowa tylna | gałęzie | s. 439–442 | baza
+tętnica strzałkowa | a. peronea | główna gałąź
+gałąź okalająca strzałkę | r. circumflexus fibulae | z górnego odcinka
+tętnica odżywcza piszczeli | a. nutricia tibiae | z górnego odcinka
+gałąź kostki przyśrodkowej | r. malleolaris medialis | z dolnego odcinka
+gałęzie piętowe | rr. calcanei | z dolnego odcinka
+gałęzie mięśniowe | rr. musculares |
 tętnica podeszwowa przyśrodkowa | a. plantaris medialis | końcowa
 tętnica podeszwowa boczna | a. plantaris lateralis | końcowa; tworzy łuk podeszwowy
+> t-grzb-stopy | Tętnica grzbietowa stopy | gałęzie | s. 444–447 |
+tętnice przyśrodkowe stępu | aa. tarseae mediales | boczne
+tętnica boczna stępu | a. tarsea lateralis | boczna
+tętnica łukowata | a. arcuata | boczna; → tt. grzbietowe śródstopia
+tętnica grzbietowa I śródstopia | a. metatarsea dorsalis I | końcowa
+gałąź podeszwowa głęboka | r. plantaris profundus | końcowa; do łuku podeszwowego
+> t-luk-podeszw | Łuk podeszwowy | gałęzie | s. 449–453 |
+gałęzie tylne | | do kości, stawów i mięśni stępu
+tętnice podeszwowe śródstopia | aa. metatarseae plantares | gałęzie przednie; cztery
+tętnice podeszwowe palców | aa. digitales plantares | z rozdwojenia tętnic podeszwowych śródstopia
 § zyly | Żyły i krążenia | w | Żyła główna i jej dopływy; krążenie wrotne i płodowe; chłonka.
 @ z-glowne | Żyły główne | venae cavae
 > z-vcs | Żyła główna górna | z czego powstaje i dopływ

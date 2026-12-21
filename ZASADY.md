@@ -98,3 +98,12 @@ Użytkownik nie jest informatykiem („totalny vibe coder"). Nie zna słów taki
 ## Skill do wyglądu stron
 
 W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o projektowaniu stron (dodana 21.12.2026). Używać jej przy projektowaniu każdego nowego działu, zaczynając od układu nerwowego.
+
+## Wymienianka naczyń – zakres (zasada użytkownika, 21.12.2026)
+
+- Głębokość zależy od bazy: jeśli w bazie jest pytanie o gałęzie którejś gałęzi dużej tętnicy, robimy gałęzie wszystkich jej gałęzi (bez najdrobniejszych, wyliczanych u Bochenka literami). Jeśli w bazie są tylko gałęzie samej dużej tętnicy, jest jedna fiszka i nic głębiej.
+- Części tętnicy i grupy gałęzi nigdy nie są osobną fiszką; nazwa części stoi jako dopisek przy gałęzi.
+- Duże naczynie, o które nigdy nie pytano, a Bochenek opisuje je szeroko, dostaje przynajmniej jedną fiszkę z głównymi gałęziami.
+- 5–10% fiszek to ważne fakty (np. dwie kręgowe łączą się w podstawną). Żadnych przebiegów.
+- Fiszki z bazy mają znacznik „w bazie". Całość (tętnice i żyły) ma być do przerobienia w ok. 4 dni.
+- Podział robi Fable, kod i wkładanie na stronę Opus.

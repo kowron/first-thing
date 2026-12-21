@@ -8,7 +8,7 @@ Reads   : tools/template.html, tools/fonts.css,
                               section flag: "## Heading | s. 51–54 {drzewko}" draws that section's nested list as a tree
                               diagram (node = "name – caption"; **bold** name = group node); see parse_src
           DATA/lacina.json    {worlds:[{id,name,sections:[{id,name,src,items:[{pl,la,en?}]}]}]}
-          DATA/wym.json       {secs:[{id,name,lead,pc,decks:[{id,name,la,pg,cards:[{id,t,w,pg,items:[[pl,la,note]]}]}]}]}
+          DATA/wym.json       {secs:[{id,name,lead,pc,decks:[{id,name,la,pg,cards:[{id,t,w,pg,bz,fk,items:[[pl,la,note]]}]}]}]}  (bz: 1 = karta z bazy pytań; fk: 1 = karta teoretyczna)
           DATA/gfx/*.svg      optional: hero-bazum, hero-lacina, hero-wym, logo
           DATA/notatka/*.md   optional: study notes, one file = one chapter (tab "Notatki"; format: see parse_note)
           DATA/notatka/fig/<id>.svg   optional: figures for "@fig <id> | caption" lines in the notes (contract: see check_fig_svg / data_fig_contract.md)
@@ -17,6 +17,7 @@ Reads   : tools/template.html, tools/fonts.css,
           DATA/en_terms.json  optional: {"<latin, lower-cased, spaces collapsed>": "English" | "~English" (own translation)} for every Latin
                               string in bazum_src.md, wym.json, notatka/*.md and the plate legends/titles. Lookup outside the Łacina tab:
                               question's own `en:` line -> en_terms.json -> match against lacina.json items (`en`) -> Latin stays.
+                              Wymienianka items look up "<latin> @<card id>" first (English for that card only), then "<latin>".
           lacina.json items:  "en": "English" | "~English", "sen": [alternatives accepted when typing]. The English data set mirrors the
                               Latin one 1:1 (same worlds, sections, items, order, Polish names); an item without `en` keeps its Latin there.
 Writes  : OUT/index.html, OUT/fonts.css      (default OUT = <project>/site)
@@ -532,6 +533,7 @@ def check_wym(wy, warn, EN, has_en):
         raise SrcError('wym.json: top level must be {"secs": [...]}')
     ids, secids, deckids = set(), set(), set()
     WE, WDE = {}, {}
+    ctx_used = set()
     sec_out = []
     for si, s in enumerate(wy['secs']):
         sh = 'wym.json section #%d' % (si + 1)
@@ -588,19 +590,37 @@ def check_wym(wy, warn, EN, has_en):
                     co['pg'] = str(c['pg']).strip()
                 if c.get('g'):
                     co['g'] = str(c['g'])
+                if c.get('bz'):
+                    co['bz'] = 1
+                if c.get('fk'):
+                    co['fk'] = 1
                 co['items'] = norm
                 if c.get('note'):
                     co['note'] = str(c['note'])
                 co['n'] = len(norm)
                 do['cards'].append(co)
                 if has_en:
-                    # '' = no Latin on this line; a missing English name keeps the Latin
-                    WE[c['id']] = [(EN.need(x[1], 'wym.json (items)') or x[1]) if x[1] else '' for x in norm]
+                    # '' = no Latin on this line; a missing English name keeps the Latin. A key "<latin> @<card id>" in
+                    # en_terms.json is the English for that Latin on that card only (FIPAT names of branches include the
+                    # parent artery, e.g. "r. auricularis" of the occipital vs. of the posterior auricular artery).
+                    WE[c['id']] = [(EN.get('%s @%s' % (x[1], c['id'])) or EN.need(x[1], 'wym.json (items)') or x[1]) if x[1] else ''
+                                   for x in norm]
+                    for x in norm:
+                        if x[1]:
+                            ctx_used.add(tk('%s @%s' % (x[1], c['id'])))
             if not do['cards']:
                 warn.append('%s: no cards' % dh)
             so['decks'].append(do)
         sec_out.append(so)
-    return {'secs': sec_out}, {'WE': WE, 'WDE': WDE, 'WN': {}}
+    spare = 0
+    if has_en:
+        for k in EN.t:
+            if ' @' in k and k not in ctx_used:
+                if k.rsplit(' @', 1)[1] in ids:
+                    warn.append('en_terms.json: card-specific key "%s": the card has no item with this Latin' % k)
+                else:
+                    spare += 1   # card not in wym.json (kept for cards that may come back)
+    return {'secs': sec_out, 'spare_ctx': spare}, {'WE': WE, 'WDE': WDE, 'WN': {}}
 
 
 # ------------------------------------------------------------------------- gfx
@@ -1342,6 +1362,7 @@ def main():
         terms, terms_state = load_en_terms(os.path.join(a.data, 'en_terms.json'), warn) if has_en else ({}, 'not used')
         EN = En(terms, D)
         wyd, wye = check_wym(load_json(os.path.join(a.data, 'wym.json'), 'wym.json'), warn, EN, has_en)
+        spare = wyd.pop('spare_ctx', 0)
         try:
             src = open(os.path.join(a.data, 'bazum_src.md'), encoding='utf8').read()
         except FileNotFoundError:
@@ -1387,7 +1408,9 @@ def main():
         nd = len(s['decks']); nc = sum(len(d['cards']) for d in s['decks'])
         R.append('  %-14s pc-%s  %2d decks %4d cards' % (s['id'], s['pc'], nd, nc))
         for d in s['decks']:
-            R.append('      %-22s %3d cards %4d items' % (d['id'], len(d['cards']), sum(c['n'] for c in d['cards'])))
+            R.append('      %-22s %3d cards %4d items  %3d z bazy  %d fakt' % (d['id'], len(d['cards']), sum(c['n'] for c in d['cards']), sum(1 for c in d['cards'] if c.get('bz')), sum(1 for c in d['cards'] if c.get('fk'))))
+    if spare:
+        R.append('  en_terms.json: %d card-specific keys for cards not in wym.json (unused, kept)' % spare)
     R.append('NOTATKI  (%d chapters%s)' % (len(ntd['ch']), '' if ntd['ch'] else ' – tab hidden'))
     R += nrep
     if arep:
