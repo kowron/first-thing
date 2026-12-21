@@ -144,7 +144,10 @@ export function Start() {
           </div>
           {dalej && (
             <p className="para__stan">
-              Ćwiczenie {dalej.zajecia}, {dalej.rodzaj === 'zdjecia' ? 'preparaty' : malaPierwsza(dalej.tytul)}: umiesz{' '}
+              {dalej.rodzaj === 'zdjecia'
+                ? `Ćwiczenie ${dalej.zajecia}, preparaty`
+                : `${dalej.etykieta}, ${malaPierwsza(dalej.tytul)}`}
+              : umiesz{' '}
               <span className="liczby">{umiemWDalej}</span> z&nbsp;<span className="liczby">{dalej.karty.length}</span>{' '}
               {odmiana(dalej.karty.length, 'karty', 'kart', 'kart')}
             </p>

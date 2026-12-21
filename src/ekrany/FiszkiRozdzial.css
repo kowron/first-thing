@@ -1,0 +1,201 @@
+/* ===== Fiszki: rozdział z poziomami ===================================== */
+
+.rozdzial {
+  padding-top: 20px;
+}
+
+.rozdzial__wstecz {
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.rozdzial__glowa {
+  margin-bottom: 28px;
+}
+
+.rozdzial__skad {
+  font-size: 0.9375rem;
+  font-weight: 650;
+  color: var(--tusz-2);
+}
+
+.rozdzial__akcje {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-bottom: 18px;
+}
+
+.rozdzial__akcja-dopisek {
+  font-size: 0.875rem;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.rozdzial__kliniczne {
+  margin-left: 8px;
+}
+
+.rozdzial__ile {
+  font-weight: 500;
+  color: var(--tusz-2);
+}
+
+.rozdzial__filtr {
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--tusz-2);
+}
+
+.rozdzial__poziomy {
+  display: grid;
+  gap: 12px;
+  max-width: 64rem;
+  margin-top: 40px;
+}
+
+.poziomy {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1.5px solid var(--tusz);
+}
+
+/* Poziom: znak, nazwa z opisem, stan z paskiem, strzałka. Cały wiersz jest linkiem. */
+.poziom {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) minmax(180px, 15rem) 24px;
+  align-items: center;
+  gap: 18px;
+  min-height: 76px;
+  padding: 12px 12px 12px 4px;
+  border-bottom: 1px solid var(--linia);
+  color: var(--tusz);
+  text-decoration: none;
+  transition: background-color var(--ruch) var(--krzywa);
+}
+
+a.poziom:hover {
+  background: var(--szklo-jasne);
+}
+
+a.poziom:hover .poziom__nazwa {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.poziom--pusty {
+  color: var(--tusz-2);
+}
+
+.poziom__znak {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--tusz);
+  border-radius: 3px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  font-variation-settings: 'SHRP' 100;
+  font-variant-numeric: tabular-nums;
+}
+
+.poziom__znak--umiany {
+  background: var(--tusz);
+  color: #fff;
+}
+
+.poziom__tekst {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.poziom__nazwa {
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.poziom__szansa {
+  font-weight: 500;
+  color: var(--tusz-2);
+}
+
+.poziom__opis {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  color: var(--tusz-2);
+}
+
+.poziom__stan {
+  display: grid;
+  gap: 6px;
+}
+
+.poziom__liczby {
+  font-size: 0.9375rem;
+  line-height: 1.3;
+}
+
+.poziom__nie {
+  color: var(--eozyna);
+}
+
+.poziom__strzalka {
+  display: flex;
+  color: var(--tusz-2);
+}
+
+.rozdzial__reset {
+  margin-top: 32px;
+}
+
+@media (max-width: 719px) {
+  .rozdzial {
+    padding-top: 8px;
+  }
+
+  .rozdzial__akcje .przycisk {
+    flex: 1 1 100%;
+  }
+
+  .rozdzial__kliniczne {
+    margin-left: 0;
+  }
+
+  .rozdzial__poziomy {
+    margin-top: 28px;
+  }
+
+  .poziom {
+    grid-template-columns: 40px minmax(0, 1fr) 20px;
+    grid-template-areas:
+      'znak tekst strzalka'
+      'znak stan strzalka';
+    gap: 6px 14px;
+    padding: 14px 4px;
+  }
+
+  .poziom__znak {
+    grid-area: znak;
+    align-self: start;
+    width: 40px;
+    height: 40px;
+    font-size: 1.125rem;
+  }
+
+  .poziom__tekst {
+    grid-area: tekst;
+  }
+
+  .poziom__stan {
+    grid-area: stan;
+  }
+
+  .poziom__strzalka {
+    grid-area: strzalka;
+  }
+}

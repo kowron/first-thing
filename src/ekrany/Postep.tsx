@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 import { adresObrazu, preparatyZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { ZAJECIA } from '../dane/zajecia';
-import { nazwaTalii, stanTalii } from '../fiszki/opis';
+import { pelnaNazwaTalii, stanTalii } from '../fiszki/opis';
 import { ileUmiem } from '../fiszki/postep';
 import { useFiszki } from '../fiszki/StanFiszek';
 import { idsKart, TALIE_PO_KOLEI } from '../fiszki/talie';
@@ -123,7 +123,7 @@ export function Postep() {
                 <Stos talia={t} postep={postepFiszek} />
                 <span className="postep-talia__tekst">
                   <span className="postep-talia__tytul">
-                    Ćwiczenie {t.zajecia}: {malaPierwsza(nazwaTalii(t))}
+                    {pelnaNazwaTalii(t)}
                   </span>
                   <span className="postep-talia__stan">{stanTalii(postepFiszek, t)}</span>
                 </span>

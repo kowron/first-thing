@@ -29,33 +29,40 @@ Nowe zajęcia dopisuje się w `src/dane/zajecia.ts`.
 Jeśli pliku obrazu brakuje (albo nie da się go wczytać), aplikacja pokazuje w jego
 miejscu pusty stan „Miejsce na zdjęcie preparatu” — nic się nie psuje.
 
-## Jak dodać fiszkę
+## Fiszki
 
 Fiszek ze zdjęciami preparatów (zdjęcie z przodu, nazwa i narząd z tyłu) nie trzeba
 dopisywać: aplikacja robi je sama z `src/dane/preparaty.ts`, po jednej talii na ćwiczenie.
-Ręcznie dopisuje się tylko fiszki z pytaniami — w `src/dane/fiszki.ts`, na liście
-`TALIE_FISZEK` (na razie pustej):
 
-```ts
-export const TALIE_FISZEK: TaliaFiszek[] = [
-  {
-    id: 'cw1-nablonki',   // unikalny; małe litery, cyfry i myślniki — trafia do adresu #/fiszki/cw1-nablonki
-    tytul: 'Nabłonki',
-    zajecia: 1,           // numer ćwiczenia z src/dane/zajecia.ts (1–8)
-    karty: [
-      { zajecia: 1, przod: 'Treść pytania', tyl: 'Odpowiedź' },
-      { zajecia: 1, przod: 'Pytanie do zdjęcia', tyl: 'Odpowiedź', obraz: 'nablonek-wielorzedowy/2.jpg' },
-    ],
-  },
-];
+### Jak zaimportować fiszki z pytaniami
+
+Fiszki z pytaniami (Junqueira) przychodzą jako pliki `cards*.js`
+(`window.DECK… = { cards: [[klucz, rozdział, temat, pytanie, odpowiedź, poziom, kliniczna], …] }`,
+dwa ostatnie pola są opcjonalne). Import:
+
+```bash
+npm run fiszki:import -- ścieżka/do/katalogu/z/plikami
 ```
 
-- Talia pojawia się w zakładce Fiszki w wierszu swojego ćwiczenia, w kolumnie „Pytania”.
-  Nową kartę dopisuje się do `karty` istniejącej talii.
-- `obraz` jest opcjonalny: ścieżka względem `public/preparaty/`, tak jak w `preparaty.ts`.
-- Postęp („umiem” / „jeszcze nie”) zapamiętuje się po treści przodu karty: poprawka
-  odpowiedzi (`tyl`) go nie kasuje, zmiana pytania (`przod`) — tak.
-- Talia z pustą listą `karty` pokazuje się jako „Na razie pusta”.
+Skrypt (`skrypty/importuj-fiszki.mjs`) bierze wszystkie pliki `*.js` z katalogu, wykonuje
+każdy w odciętym kontekście z pustym `window` (bez dostępu do Node i sieci), sprawdza karty
+(unikalne klucze, niepuste temat, pytanie i odpowiedź, znany rozdział, poprawny poziom)
+i zapisuje `src/dane/fiszki-karty.ts`. Ten plik jest generowany — nie edytuj go ręcznie.
+Przy błędach skrypt nic nie zapisuje i wypisuje, co jest nie tak. Potem `npm test`
+i `npm run build`.
+
+- **Metadane** są w ręcznie pisanym `src/dane/fiszki.ts`: które rozdziały tworzą talię
+  (`TALIE_ROZDZIALOW`), kolokwia i ich talie (`KOLOKWIA`; pusta lista = „Brak fiszek”),
+  podpisy poziomów (`OPISY_POZIOMOW`). Karta z rozdziału, którego tu nie ma, zatrzyma import.
+- **Poziomy** wynikają z danych: każdy kod poziomu w kartach talii to jeden poziom.
+  Kod 1 = podsumowanie (zawsze pierwsze), pozostałe kody rosnąco jako „Poziom 1, 2…”;
+  plik bez poziomów daje rozdział bez listy poziomów.
+- **Karta kliniczna** to karta z polem `kliniczna` = 1 albo z tematem „Aspekty kliniczne”.
+- **Postęp** zapisuje się po kluczu karty. Poprawka treści karty z tym samym kluczem nie
+  kasuje postępu; karty usunięte z pliku po prostu przestają się liczyć.
+- W pytaniu i odpowiedzi działają `<b>`, `<i>`, `<sub>`, `<sup>`, `<br>`. Wszystko inne
+  (inne znaczniki, atrybuty) pokaże się jako zwykły tekst. Wiersze odpowiedzi zaczynające
+  się od „– ” (co najmniej dwa pod rząd) stają się listą.
 
 ## Dane
 

@@ -1,6 +1,8 @@
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
+import { tekstHtml } from '../fiszki/html';
 import type { Karta } from '../fiszki/talie';
 import { Narzad } from './Narzad';
+import { TekstOdpowiedzi, TekstWiersza } from './TekstKarty';
 import { sierotki } from './typografia';
 import { ZdjeciePreparatu } from './ZdjeciePreparatu';
 
@@ -15,8 +17,12 @@ type Props = {
   className?: string;
 };
 
-function adresPliku(plik: string): string {
-  return `${import.meta.env.BASE_URL}preparaty/${plik}`;
+/** Długość odpowiedzi decyduje o wielkości pisma na tyle karty. */
+function dlugoscOdpowiedzi(html: string): 'krotka' | 'srednia' | 'dluga' {
+  const n = tekstHtml(html).length;
+  if (n <= 70) return 'krotka';
+  if (n <= 220) return 'srednia';
+  return 'dluga';
 }
 
 /**
@@ -46,20 +52,29 @@ export function Fiszka({ karta, odwrocona, onOdwroc, wyjscie = null, maly = fals
       </div>
     ) : null;
   } else {
+    const dlugosc = dlugoscOdpowiedzi(karta.tyl);
+    const meta = (
+      <p className="fiszka__meta">
+        <span>
+          Rozdz.&nbsp;{karta.rozdzial} · {karta.temat}
+        </span>
+        {karta.kliniczna && <span className="fiszka__znacznik">Kliniczne</span>}
+      </p>
+    );
     przod = (
       <div className="fiszka__tekst">
-        {karta.obraz && (
-          <div className="fiszka__obrazek">
-            <ZdjeciePreparatu src={adresPliku(karta.obraz)} alt="" maly />
-          </div>
-        )}
-        <p className="fiszka__pytanie">{sierotki(karta.przod)}</p>
+        {meta}
+        <p className={`fiszka__pytanie${karta.przod.length > 140 ? ' fiszka__pytanie--dlugie' : ''}`}>
+          <TekstWiersza html={karta.przod} />
+        </p>
       </div>
     );
     tyl = (
-      <div className="fiszka__odpowiedz">
-        <p className="fiszka__zajecia">Ćwiczenie {karta.zajecia}</p>
-        <p className="fiszka__nazwa fiszka__nazwa--tekst">{sierotki(karta.tyl)}</p>
+      <div className={`fiszka__odpowiedz fiszka__odpowiedz--tekst fiszka__odpowiedz--${dlugosc}`}>
+        <p className="fiszka__pytanie-male">
+          <TekstWiersza html={karta.przod} />
+        </p>
+        <TekstOdpowiedzi html={karta.tyl} className="fiszka__tresc" />
       </div>
     );
   }

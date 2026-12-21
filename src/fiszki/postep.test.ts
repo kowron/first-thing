@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   KLUCZ_FISZEK,
   ileUmiem,
+  kartyDoPowtorki,
   kolejkaNauki,
   oznaczKarte,
   pustyPostepFiszek,
@@ -22,8 +23,27 @@ describe('oznaczanie kart', () => {
     p = oznaczKarte(p, 't1', 'b', true, 12);
     expect(p.talie.t1).toEqual({ umiem: ['a', 'b'], ostatnio: 12 });
     p = oznaczKarte(p, 't1', 'a', false, 13);
-    expect(p.talie.t1).toEqual({ umiem: ['b'], ostatnio: 13 });
+    expect(p.talie.t1).toEqual({ umiem: ['b'], nie: ['a'], ostatnio: 13 });
     expect(p.ostatniaTalia).toBe('t1');
+  });
+
+  it('„jeszcze nie” trafia do powtórki, „umiem” ją z niej zdejmuje', () => {
+    let p = pustyPostepFiszek();
+    p = oznaczKarte(p, 't1', 'a', false);
+    p = oznaczKarte(p, 't1', 'c', false);
+    p = oznaczKarte(p, 't1', 'a', false);
+    expect(kartyDoPowtorki(p, 't1', KARTY)).toEqual(['a', 'c']);
+    p = oznaczKarte(p, 't1', 'a', true);
+    expect(kartyDoPowtorki(p, 't1', KARTY)).toEqual(['c']);
+    p = oznaczKarte(p, 't1', 'c', true);
+    expect(p.talie.t1.nie).toBeUndefined();
+  });
+
+  it('powtórka pomija karty usunięte z talii', () => {
+    let p = pustyPostepFiszek();
+    for (const id of ['b', 'usunieta']) p = oznaczKarte(p, 't1', id, false);
+    expect(kartyDoPowtorki(p, 't1', KARTY)).toEqual(['b']);
+    expect(kartyDoPowtorki(p, 'nieznana', KARTY)).toEqual([]);
   });
 
   it('nie zmienia poprzedniego obiektu i nie miesza talii', () => {
@@ -104,16 +124,21 @@ describe('odczyt i zapis', () => {
         t2: 'śmieć',
         t3: [1, 2],
         t4: { umiem: 'a', ostatnio: 20 },
+        t5: { umiem: ['a'], nie: ['a', 'b', 'b', 7, ''] },
       },
     };
     const p = wczytajPostepFiszek(pamiec(JSON.stringify(dane)));
-    expect(p).toEqual({ wersja: 1, talie: { t1: { umiem: ['a', 'b'] }, t4: { umiem: [], ostatnio: 20 } } });
+    expect(p).toEqual({
+      wersja: 1,
+      talie: { t1: { umiem: ['a', 'b'] }, t4: { umiem: [], ostatnio: 20 }, t5: { umiem: ['a'], nie: ['b'] } },
+    });
   });
 
   it('odczytuje to, co zapisano', () => {
     let zapisane = '';
     let p = oznaczKarte(pustyPostepFiszek(), 'preparaty-3', 'grasica/1.jpg', true, 123);
     p = oznaczKarte(p, 'preparaty-3', 'grasica/2.jpg', false, 124);
+    expect(p.talie['preparaty-3'].nie).toEqual(['grasica/2.jpg']);
     const ok = zapiszPostepFiszek(
       {
         setItem: (k, v) => {

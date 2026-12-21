@@ -150,6 +150,57 @@
   gap: 6px;
 }
 
+/* Długa sesja (cały rozdział): jeden ciągły pasek zamiast setek kresek. */
+.pasek-sesji {
+  position: relative;
+  display: flex;
+  flex: 1;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--szklo);
+}
+
+.pasek-sesji__dobrze {
+  background: var(--zielen);
+}
+
+.pasek-sesji__zle {
+  background: var(--eozyna);
+}
+
+.pasek-sesji__teraz {
+  width: 6px;
+  background: var(--lampa);
+  box-shadow: inset 0 0 0 1.5px var(--tusz);
+}
+
+/* Koniec sesji z pytaniami: lista tego, co jeszcze nie wchodzi. */
+.do-powtorki {
+  display: grid;
+  gap: 10px;
+  max-width: 48rem;
+}
+
+.do-powtorki__lista {
+  display: grid;
+  margin: 0;
+  padding: 0 0 0 1.4em;
+  border-top: 1px solid var(--linia);
+}
+
+.do-powtorki__lista li {
+  padding: 10px 0 10px 4px;
+  border-bottom: 1px solid var(--linia);
+  line-height: 1.4;
+}
+
+.do-powtorki__lista li::marker {
+  font-weight: 700;
+  color: var(--eozyna);
+  font-variant-numeric: tabular-nums;
+}
+
 /* Koniec sesji. */
 .koniec-sesji {
   display: grid;

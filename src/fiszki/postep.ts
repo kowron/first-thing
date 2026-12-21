@@ -9,6 +9,8 @@ export const KLUCZ_FISZEK = 'szkielko:fiszki:v1';
 export type PostepTalii = {
   /** Identyfikatory kart, które student oznaczył jako „umiem”. */
   umiem: string[];
+  /** Karty, przy których ostatnio wybrano „jeszcze nie” — do powtórki. Brak pola = pusta lista. */
+  nie?: string[];
   /** Znacznik czasu ostatniego oznaczenia karty w tej talii (ms od epoki). */
   ostatnio?: number;
 };
@@ -41,13 +43,14 @@ export function oznaczKarte(
 ): PostepFiszek {
   const obecny = postepTalii(postep, taliaId);
   const bez = obecny.umiem.filter((id) => id !== kartaId);
+  const nieBez = (obecny.nie ?? []).filter((id) => id !== kartaId);
+  const nie = umiem ? nieBez : [...nieBez, kartaId];
+  const talia: PostepTalii = { umiem: umiem ? [...bez, kartaId] : bez, ostatnio: teraz };
+  if (nie.length) talia.nie = nie;
   return {
     ...postep,
     ostatniaTalia: taliaId,
-    talie: {
-      ...postep.talie,
-      [taliaId]: { umiem: umiem ? [...bez, kartaId] : bez, ostatnio: teraz },
-    },
+    talie: { ...postep.talie, [taliaId]: talia },
   };
 }
 
@@ -55,6 +58,12 @@ export function oznaczKarte(
 export function umianeKarty(postep: PostepFiszek, taliaId: string, idsKart: readonly string[]): string[] {
   const umiem = new Set(postepTalii(postep, taliaId).umiem);
   return idsKart.filter((id) => umiem.has(id));
+}
+
+/** Karty z podanej listy, przy których ostatnio wybrano „jeszcze nie” (w kolejności listy). */
+export function kartyDoPowtorki(postep: PostepFiszek, taliaId: string, idsKart: readonly string[]): string[] {
+  const nie = new Set(postepTalii(postep, taliaId).nie ?? []);
+  return idsKart.filter((id) => nie.has(id));
 }
 
 export function ileUmiem(postep: PostepFiszek, taliaId: string, idsKart: readonly string[]): number {
@@ -86,6 +95,11 @@ function oczyscTalie(surowa: unknown): PostepTalii | null {
   const t = surowa as Record<string, unknown>;
   const umiem = Array.isArray(t.umiem) ? [...new Set(t.umiem.filter((id): id is string => typeof id === 'string' && id !== ''))] : [];
   const wynik: PostepTalii = { umiem };
+  const zUmiem = new Set(umiem);
+  const nie = Array.isArray(t.nie)
+    ? [...new Set(t.nie.filter((id): id is string => typeof id === 'string' && id !== '' && !zUmiem.has(id)))]
+    : [];
+  if (nie.length) wynik.nie = nie;
   if (typeof t.ostatnio === 'number' && Number.isFinite(t.ostatnio) && t.ostatnio >= 0) wynik.ostatnio = t.ostatnio;
   return wynik;
 }

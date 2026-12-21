@@ -6,6 +6,8 @@ import { Atlas } from './ekrany/Atlas';
 import { AtlasSzczegoly } from './ekrany/AtlasSzczegoly';
 import { Fiszki } from './ekrany/Fiszki';
 import { FiszkiNauka } from './ekrany/FiszkiNauka';
+import { FiszkiTalia } from './ekrany/FiszkiTalia';
+import { czyAdresNauki } from './fiszki/talie';
 import { Gra } from './ekrany/Gra';
 import { Postep } from './ekrany/Postep';
 import { Rozpoznawanie } from './ekrany/Rozpoznawanie';
@@ -40,7 +42,8 @@ export function Aplikacja() {
   const { runda } = useStan();
   // Trwająca runda i nauka z talii mają własny pasek — bez nawigacji, żeby nic nie rozpraszało.
   // Podsumowanie rundy (ta sama ścieżka /gra) znowu pokazuje nawigację.
-  const skupienie = (pathname === '/gra' && !runda?.zakonczona) || /^\/fiszki\/.+/.test(pathname);
+  // Widok rozdziału z pytaniami (/fiszki/rozdz-12) to zwykła strona; nauka — tryb skupienia.
+  const skupienie = (pathname === '/gra' && !runda?.zakonczona) || czyAdresNauki(pathname);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -92,7 +95,8 @@ export function Aplikacja() {
           <Route path="/rozpoznawanie" element={<Rozpoznawanie />} />
           <Route path="/gra" element={<Gra />} />
           <Route path="/fiszki" element={<Fiszki />} />
-          <Route path="/fiszki/:id" element={<FiszkiNauka />} />
+          <Route path="/fiszki/:id" element={<FiszkiTalia />} />
+          <Route path="/fiszki/:id/nauka" element={<FiszkiNauka />} />
           <Route path="/atlas" element={<Atlas />} />
           <Route path="/atlas/:id" element={<AtlasSzczegoly />} />
           <Route path="/postep" element={<Postep />} />

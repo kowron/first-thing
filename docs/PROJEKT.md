@@ -151,8 +151,8 @@ Zasady:
   „Pudło” na zdjęciu, kolor tylko w odpowiedziach.
 - **Podsumowanie** — „Rozpoznane: 4 z 10”, pasek rundy z ostrych i rozmytych miniatur, lista
   „Do powtórki”.
-- **Fiszki** — tabela talii według ćwiczeń, talia jako stos kart z wyostrzającym się wierzchem;
-  nauka to jedna duża karta na środku.
+- **Fiszki** — pytania według kolokwiów obok zdjęć według ćwiczeń, talia jako stos kart
+  z wyostrzającym się wierzchem; rozdział to lista poziomów; nauka to jedna duża karta na środku.
 - **Atlas** — siatka zdjęć według ćwiczeń z wyszukiwarką i „Ukryj nazwy”; szczegóły to duży
   stolik z powiększaniem i nazwa obok.
 - **Postęp** — jedno zdanie z liczbami, miniatury preparatów rozmyte według opanowania,
@@ -161,7 +161,8 @@ Zasady:
 ## 4. Ekrany
 
 Adresy: `/` Start, `/rozpoznawanie` ustawienia rundy, `/gra` runda i jej podsumowanie,
-`/fiszki` przegląd talii, `/fiszki/:id` nauka z talii, `/atlas`, `/atlas/:id`, `/postep`.
+`/fiszki` przegląd talii, `/fiszki/:id` nauka z talii zdjęć albo widok rozdziału z pytaniami,
+`/fiszki/:id/nauka` nauka z rozdziału (`?poziom=<kod>&kliniczne=1&tryb=powtorka`), `/atlas`, `/atlas/:id`, `/postep`.
 Nieznany adres pokazuje Start. Nawigację opisuje sekcja 3 („Układ i nawigacja”).
 
 ### 4.1 Start (`/`)
@@ -250,60 +251,80 @@ i osobne pole na Starcie. Fiszka z tyłu mówi wprost to, czego w grze trzeba si
 ### 5.1 Przegląd talii (`/fiszki`)
 
 - Wstęp i pole „Na początek” albo „Ostatnio otwarta talia”: wierzch talii, nazwa, stan
-  („Zdjęcia preparatów, 15 kart, umiesz 6”) i „Zacznij naukę” / „Ucz się dalej”. Talia do
-  nauki to ta, w której ostatnio zaznaczono kartę, o ile nie jest cała umiana; inaczej
-  pierwsza po kolei talia z kartami, których jeszcze nie umiesz.
-- „Talie według ćwiczeń”: tabela, wiersz = ćwiczenie 1–8, kolumny „Zdjęcia preparatów”
-  i „Pytania”. Talia to stos kart (wierzch ostrzejszy, gdy umiesz więcej), liczba kart
-  i stan („Jeszcze nie zaczęta”, „Umiesz 6 z 15”, „Umiesz wszystkie”); cały wiersz jest
-  linkiem. Na telefonie tabela zamienia się w listę, a przy talii stoi jej rodzaj
-  („Zdjęcia preparatów:”, „Pytania:”).
-- Dopóki w `src/dane/fiszki.ts` nie ma talii, kolumna „Pytania” to jedna notka „Tu pojawią się
-  fiszki z pytaniami.” — na szerokim ekranie u góry kolumny (przy przewijaniu jedzie razem
-  z listą), na tablecie i telefonie nad listą. Gdy talie z pytaniami są, ćwiczenie bez nich ma
-  w tej kolumnie „Bez pytań” (na telefonie ukryte), a talia bez kart — stan „Na razie pusta”
-  i po otwarciu zwykły pusty stan. Nigdy nie pokazujemy udawanych kart.
+  i „Zacznij naukę” / „Ucz się dalej”. Talia do nauki to ta, w której ostatnio zaznaczono
+  kartę, o ile nie jest cała umiana; inaczej pierwsza po kolei talia z kartami do nauki
+  (najpierw zdjęcia według ćwiczeń, potem pytania według kolokwiów).
+- Dwie kolumny (od 1100 px obok siebie, węższe ekrany jedna pod drugą):
+  - **„Pytania według kolokwiów”** (szersza): wiersz = kolokwium („Kol. 1” i temat), w nim
+    talie rozdziałów: stos z numerem rozdziału na wierzchu (rozmyty tak jak zdjęcie, ostrzejszy,
+    gdy umiesz więcej), „Rozdz. 12”, tytuł, „320 kart, umiesz 40, do powtórki 3” i cienki
+    pasek opanowania (atrament na szkle, zawsze obok liczby). Kolokwium bez fiszek (Kol. 4
+    i 5) ma przerywaną ramkę „Brak fiszek”. Na końcu „Później” — rozdziały na przyszłe kolokwia.
+  - **„Zdjęcia preparatów”**: wiersz = ćwiczenie 1–8 i jego talia zdjęć (stos ze zdjęciem,
+    liczba kart, stan). Na telefonie talia schodzi pod nazwę ćwiczenia.
+- Cały wiersz talii jest linkiem. Nigdy nie pokazujemy udawanych kart.
 
-### 5.2 Nauka (`/fiszki/:id`)
+### 5.2 Rozdział z pytaniami (`/fiszki/rozdz-12`)
 
-- Tryb skupienia: pasek z „← Fiszki”, nazwą talii i „Zacznij od nowa” (po potwierdzeniu
-  zeruje tylko tę talię).
+- Zwykła strona z nawigacją: „← Wszystkie talie”, skąd jest talia („Kolokwium 6 · Junqueira,
+  rozdz. 11”), tytuł, liczba kart i ile umiesz.
+- Akcje: „Zacznij naukę” / „Ucz się dalej” (cały rozdział), „Powtórz „jeszcze nie”” z licznikiem
+  (tylko gdy są takie karty), wyłącznik „Tylko kliniczne (N)” (w adresie `?kliniczne=1`;
+  zmienia liczby na stronie i zakres każdej nauki).
+- „Poziomy”: podsumowanie (znak „P”), potem „Poziom 1…n · największa … najmniejsza szansa”
+  z krótkim opisem; przy każdym „umiesz 10 z 48, do powtórki 2” i pasek. Cały umiany poziom
+  ma w znaku ptaszek. Poziom bez kart klinicznych przy włączonym filtrze nie jest linkiem.
+  Rozdział bez poziomów (rozdz. 5, 6, 11) ma tylko przycisk nauki.
+- Na dole „Zacznij rozdział od nowa” (z potwierdzeniem; zeruje tylko ten rozdział).
+
+### 5.3 Nauka (`/fiszki/:id` dla zdjęć, `/fiszki/:id/nauka` dla pytań)
+
+- Tryb skupienia: pasek z „← Fiszki” (zdjęcia) albo „← Rozdział” (pytania), nazwą zakresu
+  („Rozdz. 16: narządy… · Poziom 2 · kliniczne”) i — tylko przy zdjęciach — „Zacznij od nowa”.
 - Pasek sesji: segment na kartę (zieleń — umiem, eozyna — jeszcze nie, lampa — bieżąca)
-  i „Karta 2 z 9”.
-- Sesja to karty, których jeszcze nie umiesz, w losowej kolejności; gdy umiesz wszystkie —
-  cała talia.
-- Karta: przód — zdjęcie preparatu (talie ze zdjęć) albo pytanie, z opcjonalnym zdjęciem
-  (talie z pytaniami); tył na lampie — ćwiczenie, nazwa tkanki i „Narząd: …” albo odpowiedź.
-  Wielkość pisma zależy od szerokości karty (jednostki `cqi`).
+  i „Karta 2 z 9”; powyżej 40 kart jeden ciągły pasek w tych samych kolorach.
+- Sesja to karty, których jeszcze nie umiesz; gdy umiesz wszystkie — cały zakres. Zdjęcia idą
+  w losowej kolejności, pytania w kolejności rozdziału (poziom po poziomie, w poziomie jak
+  w pliku — podsumowanie zdanie po zdaniu, „wymień” przed elementami). Tryb powtórki: tylko
+  karty, przy których ostatnio wybrano „jeszcze nie”.
+- Karta ze zdjęciem: przód — zdjęcie, tył na lampie — ćwiczenie, nazwa i „Narząd: …”.
+- Karta z pytaniem: przód — „Rozdz. 12 · temat”, znacznik „Kliniczne” w ramce, pytanie
+  (dłuższe pytanie mniejszym pismem). Tył na lampie — pytanie małym pismem nad kreską,
+  pod nim odpowiedź. Wielkość pisma odpowiedzi zależy od długości tekstu (do 70 znaków duża
+  i ostra na środku, do 220 średnia, dłuższa — pismo do czytania, od góry) i od szerokości karty
+  (`cqi`). Wiersze „– …” są listą z kreską atramentu i wiszącym wcięciem. Karta rośnie razem
+  z odpowiedzią; na telefonie przewija się strona, przyciski są pod kartą.
 - Najpierw „Pokaż odpowiedź”, po odwróceniu „Jeszcze nie” i „Umiem”. Kliknięcie karty też
-  ją odwraca. Pod kartą: ile kart z talii już umiesz.
+  ją odwraca. Pod kartą: ile kart z zakresu już umiesz.
 - Klawiatura: spacja / Enter — odwraca (w obie strony); po odwróceniu 1 albo ← — „jeszcze
   nie”, 2 albo → — „umiem”. Karta jest przełącznikiem (`role="button"`, `aria-pressed`);
-  kiedy przycisk pod fokusem znika, fokus trafia na kartę, więc druga spacja odwraca ją
-  z powrotem, a nie zaznacza odpowiedzi.
-- Na telefonie karta stoi pośrodku wolnego miejsca, a przyciski u dołu ekranu, pod kciukiem.
-- Koniec sesji: „Koniec sesji.” albo „Cała talia umiana.”, wynik, „Powtórz „jeszcze nie””
-  z liczbą kart albo „Przejrzyj całą talię jeszcze raz”, link do następnej talii i do
-  wszystkich talii.
+  kiedy przycisk pod fokusem znika, fokus trafia na kartę.
+- Koniec sesji: „Koniec sesji.” albo „Cała talia umiana.” / „Wszystko umiane.”, wynik,
+  „Powtórz „jeszcze nie”” z liczbą kart albo „Przejrzyj … jeszcze raz”. Zdjęcia: klatki
+  ostre / rozmyte i link do następnej talii. Pytania: lista „Jeszcze nie umiesz” (same pytania)
+  i „Dalej: poziom N” do następnego poziomu tego rozdziału.
 
-### 5.3 Dane i postęp
+### 5.4 Dane i postęp
 
 - **Talie ze zdjęć** tworzą się same z `src/dane/preparaty.ts` (`src/fiszki/talie.ts`): jedna
   talia na ćwiczenie (id `preparaty-<nr>`), jedna karta na zdjęcie; id karty to ścieżka pliku.
-- **Talie z pytaniami** są w `src/dane/fiszki.ts` (`TALIE_FISZEK`, na razie pusta lista; wzór
-  wpisu jest w komentarzu na początku pliku, instrukcja w `README.md`):
-
-  ```ts
-  type Fiszka = { przod: string; tyl: string; obraz?: string; zajecia: number };
-  type TaliaFiszek = { id: string; tytul: string; zajecia: number; karty: Fiszka[] };
-  ```
-
-  `obraz` to ścieżka względem `public/preparaty/`. Id karty to skrót (djb2) treści przodu,
-  więc poprawka odpowiedzi nie kasuje postępu, a zmiana pytania — tak.
+- **Talie z pytaniami**: karty w `src/dane/fiszki-karty.ts` — plik generowany przez
+  `npm run fiszki:import -- <katalog>` z plików `cards*.js` (instrukcja w `README.md`), nie
+  do ręcznej edycji. Ręcznie pisane metadane w `src/dane/fiszki.ts`: `TALIE_ROZDZIALOW`
+  (id talii, rozdziały, tytuł), `KOLOKWIA`, `OPISY_POZIOMOW`. Jedna talia na rozdział
+  (cytologia: rozdz. 2 i 3 razem); id talii `rozdz-<nr>`; id karty to klucz z pliku.
+  Liczba poziomów wynika z kodów w danych (1 = podsumowanie, reszta rosnąco).
+- **HTML w kartach**: `src/fiszki/html.ts` parsuje `<b> <i> <sub> <sup> <br>` do drzewa,
+  `src/komponenty/TekstKarty.tsx` składa z niego elementy Reacta (bez `innerHTML`); inne
+  znaczniki, atrybuty i nieznane encje wychodzą jako tekst. Testy w `src/fiszki/html.test.ts`.
 - **Postęp** — `src/fiszki/postep.ts`, klucz `szkielko:fiszki:v1`, osobno od postępu
   rozpoznawania (logika gry w `src/logika` jest nietknięta). Dla każdej talii: lista kart
-  „umiem” i czas ostatniego zaznaczenia; do tego talia, w której zaznaczono ostatnio. Odczyt
-  odporny na brak i uszkodzenie danych; testy w `src/fiszki/postep.test.ts`.
+  „umiem”, lista „jeszcze nie” (do powtórki) i czas ostatniego zaznaczenia; do tego talia,
+  w której zaznaczono ostatnio. Liczy się tylko karty, które są w talii, więc karta usunięta
+  przy następnym imporcie nie psuje statystyk. Odczyt odporny na brak i uszkodzenie danych;
+  testy w `src/fiszki/postep.test.ts`.
+- Karty trafiają do osobnego pliku JS przy budowaniu (`vite.config.ts`), więc nowy import
+  zmienia tylko ten plik.
 
 ## 6. Dane i logika
 
@@ -311,10 +332,10 @@ i osobne pole na Starcie. Fiszka z tyłu mówi wprost to, czego w grze trzeba si
 
 - `src/dane/zajecia.ts` — lista zajęć `{ nr, tytul }`.
 - `src/dane/preparaty.ts` — lista preparatów (typowana, typy w `src/dane/typy.ts`).
-- `src/dane/fiszki.ts` — talie fiszek z pytaniami (zob. 5.3).
+- `src/dane/fiszki.ts` — metadane fiszek z pytaniami; `src/dane/fiszki-karty.ts` — karty (generowane; zob. 5.4).
 - `public/preparaty/<id>/<plik>` — obrazy (JPEG lub WebP, dłuższy bok do ok. 1800 px).
 - `src/logika/` — reguły gry i postęp rozpoznawania; `src/fiszki/` — talie i postęp fiszek.
-- `README.md` — krótka instrukcja po polsku: jak uruchomić, jak dodać preparat i fiszkę.
+- `README.md` — krótka instrukcja po polsku: jak uruchomić, jak dodać preparat i jak zaimportować fiszki.
 
 ### 6.2 Typy
 
