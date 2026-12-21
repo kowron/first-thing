@@ -1,1 +1,6 @@
 serduszkarum/tests/*.png
+anatomium/src/
+anatomium/out/
+fipat/
+*/site/
+node_modules/

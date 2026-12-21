@@ -69,3 +69,10 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Ciałko: najpierw zbudować `brzuszek/site` i `serduszkarum/site`, potem `python3 -I anatomium/build_hub.py` (źródła tułowia i czaszki: `anatomium/src/`, tylko w paczce zip), potem publikacja `index.html` z `files` tylko dla zmienionego działu. Przy publikacji podać `url`, nie podawać `capabilities`.
 - Angielski z FIPAT: `fipat/ta2_rows.json` (w paczce zip).
 - Ryciny: `brzuszek/ryciny/` (`figtool.js` sprawdza kontrakt, `wstaw_ryciny.py` wstawia linie `@fig`).
+
+## Agenci – limity i nazwy (zasada użytkownika, 21.12.2026)
+- Nie przerywać pracy uruchomionych agentów (przerwanie marnuje kredyty).
+- Jednocześnie pracuje najwyżej: 1 Fable + 2 Opusy, albo 3 Opusy, albo 2 Fable, albo 1 Fable + 5 Sonnetów, albo 10 Sonnetów (i podobne kombinacje tej wagi). Nigdy więcej naraz.
+- Model: diamentowy = Fable, złoty = Opus, srebrny = Sonnet.
+- Stopień (effort): marszałek = Fable xhigh, Opus/Sonnet max (Fable na max raczej nigdy); generał = Fable high, Opus/Sonnet xhigh; pułkownik = Fable medium, Opus/Sonnet high; chorąży = Fable low, Opus/Sonnet medium; kapral = Opus low; szeregowy = Sonnet low.
+- Limit Fable jest ważniejszy niż limit tygodniowy: merytorykę robi Fable, resztę (kod, design, listy słów) Opus, a Fable weryfikuje.
