@@ -14,6 +14,8 @@ import { TALIA_KARTY, taliePodspodem, type Talia } from './talie';
 
 type Kontekst = {
   postep: PostepFiszek;
+  /** Postęp z chwili otwarcia strony: ile kart przybyło od tego czasu. Tylko w pamięci. */
+  naWejsciu: PostepFiszek;
   /** `skad` — talia, z której idzie nauka (rozdział albo całe kolokwium). */
   oznacz: (karta: Odsylacz, umiem: boolean, skad: string) => void;
   zacznijTalieOdNowa: (talia: Talia) => void;
@@ -35,6 +37,7 @@ const wczytaj = () => uporzadkujPostep(wczytajPostepFiszek(pamiec()), (id) => TA
 
 export function StanFiszekProvider({ children }: { children: ReactNode }) {
   const [postep, setPostep] = useState<PostepFiszek>(wczytaj);
+  const [naWejsciu] = useState(postep);
 
   useEffect(() => {
     zapiszPostepFiszek(pamiec(), postep);
@@ -60,8 +63,8 @@ export function StanFiszekProvider({ children }: { children: ReactNode }) {
   const wyzerujFiszki = useCallback(() => setPostep(pustyPostepFiszek()), []);
 
   const wartosc = useMemo(
-    () => ({ postep, oznacz, zacznijTalieOdNowa, wyzerujFiszki }),
-    [postep, oznacz, zacznijTalieOdNowa, wyzerujFiszki],
+    () => ({ postep, naWejsciu, oznacz, zacznijTalieOdNowa, wyzerujFiszki }),
+    [postep, naWejsciu, oznacz, zacznijTalieOdNowa, wyzerujFiszki],
   );
 
   return <KontekstFiszek.Provider value={wartosc}>{children}</KontekstFiszek.Provider>;
