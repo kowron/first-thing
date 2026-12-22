@@ -432,6 +432,11 @@
 }
 
 @media (max-width: 719px) {
+  /* Nazwa stoi tuż niżej, w odpowiedziach; bez niej podpis nie rośnie i nie przesuwa pytania. */
+  .gra__nazwa-zdjecia {
+    display: none;
+  }
+
   .gra-pasek__wnetrze {
     gap: 12px;
     padding: 0 var(--margines) 0 10px;

@@ -42,9 +42,10 @@ export type Zajecia = {
   tytul: string;
 };
 
+/** Podpis pod zdjęciem. Przy „zabrze” nazwiska muszą zostać: wymaga ich licencja CC BY 4.0 (pełna notka w Atlasie). */
 export const NAZWY_ZRODEL: Record<Zrodlo, string> = {
   junqueira: 'Atlas Junqueiry',
-  zabrze: 'Atlas Zabrze',
+  zabrze: 'Brzozowa-Zasada i in., Przewodnik',
   zeszyt: 'Zeszyt',
   inne: 'Inne źródło',
 };
