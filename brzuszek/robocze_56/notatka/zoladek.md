@@ -94,7 +94,7 @@ Na przednią ścianę klatki piersiowej wpust rzutuje się na nasadę wyrostka m
 
 Dno żołądka podchodzi pod lewą kopułę przepony i leży ku tyłowi i bocznie od miejsca, w którym serce spoczywa na przeponie. To bliskie sąsiedztwo tłumaczy, dlaczego silnie wypełniony żołądek, uciskając przeponę, może wpływać na pracę serca. Przez przeponę dno sąsiaduje także z lewą zatoką żebrowo-przeponową opłucnej.
 
-- ~ W ułożeniu na brzuchu żołądek przesuwa się ku przedniej ścianie brzucha, na grzbiecie – odsuwa się od niej. Dolny biegun żołądka leży kilka szerokości palca powyżej albo poniżej pępka. U kobiet żołądek zstępuje o 1–2 szerokości palca niżej niż u mężczyzn. W wieku starczym żołądek leży niżej niż w wieku średnim; dotyczy to głównie odźwiernika (o 4–6 cm); podobne jest chorobowe opadnięcie żołądka (*gastroptosis*).
+- ~ W ułożeniu na brzuchu żołądek przesuwa się ku przedniej ścianie brzucha, na grzbiecie – odsuwa się od niej. Dolny biegun żołądka leży kilka szerokości palca powyżej albo poniżej pępka; gdy żołądek jest wypełniony, a ciało w postawie stojącej – poniżej (s. 245). U kobiet żołądek zstępuje o 1–2 szerokości palca niżej niż u mężczyzn. W wieku starczym żołądek leży niżej niż w wieku średnim; dotyczy to głównie odźwiernika (o 4–6 cm); podobne jest chorobowe opadnięcie żołądka (*gastroptosis*).
 
 ## Sąsiedztwo (s. 229–231)
 Ściana przednia i tylna żołądka, pokryte otrzewną, graniczą z wieloma narządami. Położenie i wielkość pól stycznych zmieniają się z pozycją ciała, oddechem i kształtem żołądka, ale same pola są wyraźnie zaznaczone i mają swoje nazwy.
@@ -195,9 +195,9 @@ Rzeźba błony śluzowej jest bogata i występuje na trzech poziomach: od wysoki
 
 - ~ Czynność trawienną żołądka może przejąć jelito, jeśli doprowadza się do niego pokarmy papkowate i w małych porcjach, tak jak robi to żołądek. Żołądek można więc usunąć. Brakuje wtedy jednak bakteriobójczego działania kwasu solnego, a ponadto żołądek wydziela substancje niezbędne do czynności narządów krwiotwórczych.
 
-## Naczynia żołądka (s. 242–243)
+## Naczynia żołądka (s. 242–244)
 ### Tętnice
-Tętnice żołądka pochodzą ze wszystkich trzech gałęzi **pnia trzewnego** (*truncus coeliacus*; w t. III: tętnica trzewna): tętnicy żołądkowej lewej, tętnicy wątrobowej wspólnej (w t. III: tętnica wątrobna) i tętnicy śledzionowej. Biegną wzdłuż krzywizn i tworzą na nich **dwa wieńce tętnicze**.
+Tętnice żołądka pochodzą ze wszystkich trzech gałęzi **pnia trzewnego** (*truncus coeliacus*; w t. III: tętnica trzewna): tętnicy żołądkowej lewej, tętnicy wątrobowej wspólnej (w t. III: tętnica wątrobna) i tętnicy śledzionowej. Biegną wzdłuż krzywizn i tworzą na nich **dwa wieńce tętnicze** (w t. V: łuki tętnicze).
 
 @fig zoladek-tetnice | Tętnice żołądka od przodu: trzy gałęzie pnia trzewnego (*truncus coeliacus*) tworzą dwa wieńce wzdłuż krzywizn.
 | Tętnica | Gdzie biegnie | Skąd odchodzi |
@@ -218,18 +218,20 @@ W ścianie żołądka wszystkie gałązki tętnicze leżą najpierw w tkance pod
 - ~ Dobre ukrwienie błony śluzowej jest warunkiem jej prawidłowej czynności; znaczne zmniejszenie dopływu krwi osłabia odporność nabłonka na trawiące działanie soku. Nie ustalono z pewnością, czy sieć tętnicza krzywizny mniejszej i ściany tylnej jest rzadsza niż w pozostałych częściach żołądka; sprawa ta zasługuje na uwagę, bo właśnie tam wrzody występują częściej.
 
 ### Pień trzewny (t. V, s. 374–379)
-**Pień trzewny** (*truncus coeliacus*) jest gruby i krótki: ma zwykle **15–20 mm** długości. Odchodzi z **przedniego obwodu aorty**, najczęściej na wysokości chrząstki między 12. kręgiem piersiowym a 1. lędźwiowym. Z trzech nieparzystych gałęzi trzewnych aorty brzusznej leży najwyżej, tuż poniżej tętnic przeponowych. Kieruje się do przodu, ku dołowi i w prawo, ku tyłowi od sieci mniejszej. Kończy się nad górnym brzegiem trzustki, gdzie dzieli się na trzy gałęzie. Zaopatrują one żołądek, dwunastnicę, wątrobę, trzustkę i śledzionę.
+**Pień trzewny** (*truncus coeliacus*) jest gruby i krótki: ma zwykle **15–20 mm** długości. Odchodzi z **przedniego obwodu aorty**, najczęściej na wysokości chrząstki między 12. kręgiem piersiowym a 1. lędźwiowym. Z trzech nieparzystych gałęzi trzewnych aorty brzusznej leży najwyżej, tuż poniżej tętnic przeponowych. Kieruje się do przodu, ku dołowi i w prawo, ku tyłowi od sieci mniejszej. Kończy się nad górnym brzegiem trzustki, gdzie dzieli się na trzy gałęzie. Zaopatrują one żołądek, dwunastnicę, wątrobę, trzustkę i śledzionę, a ponadto część brzuszną przełyku i pęcherzyk żółciowy.
 
 | Gałąź pnia trzewnego | Przebieg | Oddaje |
-| **tętnica żołądkowa lewa** (*a. gastrica sinistra*) – najmniejsza | wstępuje w lewo i do przodu do górnej części krzywizny mniejszej, zatacza tam ostry łuk (kolano) i zstępuje wzdłuż niej w dół i w prawo | gałęzie przełykowe (2–3), wpustowe i żołądkowe |
+| **tętnica żołądkowa lewa** (*a. gastrica sinistra*) – najmniejsza | wstępuje zaotrzewnowo w lewo i do przodu, unosząc fałd żołądkowo-trzustkowy, do górnej części krzywizny mniejszej; zatacza tam ostry łuk (kolano) i zstępuje wzdłuż niej w dół i w prawo, między blaszkami sieci mniejszej | gałęzie przełykowe (2–3), wpustowe i żołądkowe |
 | **tętnica wątrobowa wspólna** (*a. hepatica communis*) – ok. 3,5 cm | poziomo w prawo wzdłuż górnego brzegu trzustki, ku odźwiernikowi | gałązki trzustkowe, tętnicę wątrobową właściwą i żołądkowo-dwunastniczą |
-| **tętnica śledzionowa** (*a. lienalis*) – najsilniejsza | poziomo i silnie wężowato w lewo wzdłuż górnego brzegu trzustki, przez więzadło przeponowo-śledzionowe do śledziony | gałęzie trzustkowe, tętnice żołądkowe krótkie, żołądkowo-sieciową lewą i 5–8 gałęzi śledzionowych |
+| **tętnica śledzionowa** (*a. lienalis*) – najsilniejsza | zaotrzewnowo, poziomo i silnie wężowato w lewo wzdłuż górnego brzegu trzustki; w końcu przechodzi na przednią powierzchnię jej ogona i przez więzadło przeponowo-śledzionowe do śledziony | gałęzie trzustkowe, tętnice żołądkowe krótkie, żołądkowo-sieciową lewą i 5–8 gałęzi śledzionowych |
 
-**Tętnica wątrobowa właściwa** (*a. hepatica propria*) biegnie w więzadle wątrobno-dwunastniczym do wnęki wątroby, na lewo od przewodu żółciowego wspólnego i do przodu od żyły wrotnej. Oddaje tętnicę żołądkową prawą, a we wnęce dzieli się na gałąź prawą i lewą. Od gałęzi prawej odchodzi zwykle tętnica pęcherzykowa (*a. cystica*).
+**Tętnica wątrobowa właściwa** (*a. hepatica propria*), silniejsza z dwóch gałęzi końcowych tętnicy wątrobowej wspólnej, biegnie w więzadle wątrobno-dwunastniczym do wnęki wątroby, na lewo od przewodu żółciowego wspólnego i do przodu od żyły wrotnej. Oddaje tętnicę żołądkową prawą, a we wnęce dzieli się na gałąź prawą i lewą. Od gałęzi prawej odchodzi zwykle tętnica pęcherzykowa (*a. cystica*).
 
 **Tętnica żołądkowo-dwunastnicza** (*a. gastroduodenalis*) zstępuje za częścią górną dwunastnicy. Oddaje najpierw tętnicę trzustkowo-dwunastniczą górną tylną, a przy dolnym brzegu części górnej dwunastnicy dzieli się na tętnicę trzustkowo-dwunastniczą górną przednią i żołądkowo-sieciową prawą.
 
->? [Po co dwa łuki tętnicze] Żołądek dostaje krew z obu stron, bo tętnice biegną wzdłuż obu krzywizn, a każdy łuk jest zasilany z obu końców. Od łuków odchodzą gałązki na obie ściany i łączą się ze sobą. Takie zespolenie zabezpiecza dostateczny dopływ krwi. W wątrobie i śledzionie jest inaczej: tętnice mają tam charakter końcowy, więc niedrożność jednej gałęzi może spowodować zawał.
+Obie tętnice trzustkowo-dwunastnicze górne, tylna i przednia, zespalają się z gałęziami tętnicy trzustkowo-dwunastniczej dolnej, która odchodzi od tętnicy krezkowej górnej. Powstają w ten sposób dwa **łuki trzustkowo-dwunastnicze**, przedni i tylny, które łączą obszar pnia trzewnego z obszarem tętnicy krezkowej górnej. Bliższą połowę dwunastnicy zaopatruje pień trzewny, dalszą – tętnica krezkowa górna (t. V, s. 379).
+
+>? [Po co żołądkowi dwa łuki tętnicze] Żołądek dostaje krew z obu stron, bo tętnice biegną wzdłuż obu krzywizn, a każdy łuk jest zasilany z obu końców. Od łuków odchodzą gałązki na obie ściany i łączą się ze sobą. Takie zespolenie zabezpiecza dostateczny dopływ krwi. W wątrobie i śledzionie jest inaczej: tętnice mają tam charakter końcowy, więc niedrożność jednej gałęzi może spowodować zawał.
 
 ### Żyły
 @fig zoladek-zyly | Żyły żołądka od przodu: trzy drogi krwi do żyły wrotnej i zespolenie z żyłami przełyku przy wpuście.
@@ -250,6 +252,7 @@ W ścianie żołądka wszystkie gałązki tętnicze leżą najpierw w tkance pod
 
 - ~ Uwaga na nazwy: „żyła odźwiernikowa” z t. III to żyła żołądkowa prawa. Żyła widoczna w rowku odźwiernika to inne naczynie – żyła przedodźwiernikowa.
 - ~ Oprócz tego drobne żyły ze ściany żołądka biegną w sieci mniejszej i wnikają wprost w brzegi wnęki wątroby, omijając pień żyły wrotnej. Są to żyły żołądkowo-wątrobowe, jedna z grup żył wrotnych dodatkowych (t. V, s. 542).
+- ~ Naczynia chłonne żołądka zbierają chłonkę z trzech obszarów (s. 243–244). Krzywizna mniejsza z przylegającą połową obu ścian oddaje ją do węzłów żołądkowych górnych (*lymphonodi gastrici superiores*), leżących wzdłuż tej krzywizny. Krzywizna większa, bez części górnej, i odźwiernik – do węzłów żołądkowych dolnych (*lymphonodi gastrici inferiores*), leżących wzdłuż krzywizny większej i za odźwiernikiem. Dno i część trzonu – do węzłów trzustkowo-śledzionowych (*lymphonodi pancreaticolienales*) wzdłuż tętnicy śledzionowej. Z tych trzech grup chłonka płynie do węzłów trzewnych (*nodi coeliaci*), a z nich do przewodu piersiowego.
 
 >! [Połączenie żyły wrotnej z żyłą główną górną] W okolicy wpustu żyła żołądkowa lewa (układ żyły wrotnej) zespala się z żyłami przełyku, które przez żyły nieparzyste uchodzą do żyły głównej górnej. Powstaje w ten sposób połączenie układu żyły wrotnej z układem żyły głównej górnej. W stanach chorobowych krew omija tędy wątrobę; żyły błony śluzowej przełyku są wtedy żylakowato poszerzone, łatwo krwawią i widać je przez wziernik przełykowy.
 

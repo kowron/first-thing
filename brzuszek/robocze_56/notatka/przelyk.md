@@ -152,6 +152,8 @@ Gałązki sąsiednich pięter zespalają się ze sobą (t. V, s. 360 i 375). Gó
 - do **żyły tarczowej dolnej** oraz do **żyły nieparzystej** i **nieparzystej krótkiej**, a przez nie do **żyły głównej górnej**;
 - częściowo do **żyły żołądkowej lewej** (w t. III: żyły wieńcowej żołądka), a przez nią do **żyły wrotnej**.
 
+- ~ Naczynia chłonne przełyku prowadzą do głębokich węzłów szyjnych, węzłów śródpiersia tylnego i węzłów przy wpuście żołądka.
+
 ### Zespolenie przełykowe
 W dolnej części przełyku i w okolicy wpustu żołądka spotykają się więc dwa układy żylne: **żyły głównej górnej** i **żyły wrotnej**. Żyła żołądkowa lewa (w t. III: wieńcowa żołądka) biegnie razem z tętnicą żołądkową lewą i uchodzi do żyły wrotnej; w okolicy wpustu zespala się z żyłami przełyku, które przez żyły nieparzyste uchodzą do żyły głównej górnej (s. 242). Według t. V (s. 543) żyła żołądkowa lewa łączy się tutaj także z **żyłami przeponowymi**, dopływami żyły głównej dolnej. Jest to jedno z zespoleń żyły wrotnej z żyłami głównymi; t. V wymienia cztery ich grupy: przełykowe, odbytnicze, pępkowe i zaotrzewnowe, czyli ścienne.
 

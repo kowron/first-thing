@@ -2,3 +2,13 @@
 - [C06] dwunastnica: odsunąć brodawkę mniejszą od fałdu podłużnego (leży 2–3 cm wyżej i nieco do przodu od większej; fałd kończy się tylko brodawką większą; t3 s. 249, 252).
 - [C06] jelito-cienkie-tetnice: przy arkadach dopisać „(t. V: 2–5)” obok 3–5 pięter (t3 s. 264, t5 s. 381).
 - [C06] czcze-krete: w podpisie wspomnieć o błonie mięśniowej (grubsza / nieco słabsza).
+- nefron (drobne): odcinek prosty części głównej (nr 3) zaczyna się dopiero przy podstawie piramidy, więc ramię zstępujące prawie nie biegnie w promieniu rdzeniowym; tak samo w bladym nefronie z krótką pętlą. Według książki oba ramiona pętli biegną najpierw w promieniu rdzeniowym, potem w piramidzie (t4 s. 194, ryc. 109 na s. 193). Wystarczy zacząć nr 3 wyżej, w obrębie promienia.
+- nerka-przekroj: zgodna z książką i z poprawionym tekstem (barwa pasów piramidy, smuklejsze piramidy środkowe, wspólna brodawka dwóch piramid, promienie niedochodzące do powierzchni); uwag nie mam.
+- nerka-oslonki: rycina i podpis zgodne z t4 s. 176–179 i ryc. 100; uwag nie mam.
+- trzustka: rycina i podpis zgodne z książką i z poprawionym tekstem (t. III s. 336–341), brak uwag.
+- zyla-wrotna (rozdział Wątroba): w wierszu 1 legendy (przełykowe) są tylko dolne żż. przełykowe i odpływ do ż. głównej górnej; t. V s. 543 podaje też żż. przeponowe, dopływy ż. głównej dolnej. To pominięcie, nie błąd; odpowiedzi i notatka wymieniają żyły przeponowe.
+- Obejrzane wszystkie cztery ryciny (slinianki-polozenie, jezyk-grzbiet, jezyk-miesnie-zewn, jezyk-miesnie-wewn): bez niezgodności z książką, podpisami i poprawionym tekstem.
+- jezyk-miesnie-wewn (nieistotne, nie błąd): przy mięśniu pionowym jest „najsilniejszy na brzegach”; książka mówi „na wierzchołku i na brzegach” (t. III s. 116). Na przekroju trzonu skrót jest do przyjęcia.
+- oslonki-jadra, podpis: „siedem warstw ściany brzucha przechodzi bez przerwy w osłonki jądra i powrózka nasiennego” jest nieścisły. Otrzewna (warstwa 7) nie przechodzi bez przerwy: górny odcinek wyrostka pochwowego zarasta (na samej rycinie jest to linia przerywana), a osłonka pochwowa nie obejmuje powrózka (t. IV s. 272–274, 277). Propozycja: „Przekrój przednio-tylny: siedem warstw ściany brzucha i odpowiadające im osłonki; powrózek ma te same osłonki co jądro, z wyjątkiem surowiczej (7).” Sama rycina zgadza się z książką.
+- pracie-przekroj, legenda nr 15 „szew prącia – pasmo skóry”: Bochenek pisze o ciemniejszym paśmie, wyraźny szew u dorosłego występuje rzadko (t. IV s. 286). Drobiazg, można zmienić na „ciemniejsze pasmo skóry”. Reszta ryciny i podpis zgadzają się z ryc. 151 oraz t. V ryc. 212.
+- pracie-przekroj: rycina nie pokazuje dwóch tętnic cewki moczowej po bokach cewki (t. V s. 412, ryc. 212), a notatka i odpowiedź teraz je wymieniają. To brak, nie błąd.
