@@ -1,5 +1,3 @@
-> **PAUZA (decyzja użytkownika, 22.12): do odnowienia limitu nie zaczynamy nowych zleceń z tej kolejki.** Dotyczy TYLKO: kd, mozg, miednica, SKŁADANIE, KONTROLA-1, KONTROLA-2, KONTROLA-3 (kd i mozg robi już ktoś inny z osobnego uruchomienia – nie dubluj). Jeśli to Twoje zlecenie, a w treści zlecenia NIE masz zdania „Pauza z PLAN.md Cię nie dotyczy”: niczego dalej nie czytaj i nie rób, od razu zakończ raportem z jednym wpisem w `niegotowe`: „PAUZA”. SILNIK, CIAŁO, PANEL, klatka i brzuch pracują normalnie dalej – ta uwaga ich nie dotyczy.
-
 # Atlas tętnic 3D („Duży człowiek”) – plan i kontrakt
 T3 = /tmp/claude-0/s/560123589124/scratchpad/t3d · A = …/scratchpad/atlas56 (gotowy atlas 2D: tablice, app.js, styl) · R = /home/user/first-thing/serduszkarum (dane; tylko do czytania) · S = …/scratchpad
 
@@ -60,3 +58,7 @@ Sprawdzian: `python3 spr_wym.py` (karty wymienianki ↔ drzewo ↔ narysowane). 
 | T. krzyżowa pośrodkowa (s. 390) | t-krzyzowa-posrodkowa--gg-krzyzowe | miednica |
 | T. podkolanowa (s. 432–436) | t-podkolanowa--gg-miesniowe-gorne | KONTROLA-3 |
 | Łuk podeszwowy (s. 449–453) | luk-podeszwowy--gg-tylne | KONTROLA-3 |
+
+## Układy (życzenie użytkownika, 22:43)
+„Układy na człowieku muszą się dawać włączać osobno, a nie wszystkie na raz, bo wszystkie to nieważne co, będzie rozpiździel.” Przełącznik na człowieku: **Tętnice / Żyły / Oddechowy – zawsze jeden naraz**, bez „Wszystko”. Zmiana układu zostawia kamerę, a poprzedni układ chowa się płynnie. Dziś (do ok. 0:45) publikujemy tętnice, potem żyły na tym samym człowieku, potem układ oddechowy. Silnik i panel mają więc być przygotowane na kilka układów: osobne pliki danych (`dane3d.json` tętnice, `dane3d_zyly.json`, `dane3d_odd.json`) i drzewa, wczytywane dopiero po włączeniu układu; dopóki układu nie ma w 3D, jego przycisk otwiera atlas 2D tego układu. Tryb „Wszystko” znika z przełącznika w 3D.
+Nowe węzły tętnic są już w R/data/mapa_tetnic.json i w przydzial.json (9 z listy braków wymienianki + pień płucny; tętnice płucne: krew odtlenowana, kolor niebieskofioletowy).

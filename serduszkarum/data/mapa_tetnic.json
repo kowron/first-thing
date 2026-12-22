@@ -211,6 +211,13 @@
                 "zesp": [
                  "t-krtaniowa-gorna"
                 ]
+               },
+               {
+                "id": "t-tarczowa-gorna--gg-gruczolowe",
+                "n": "gg. gruczołowe",
+                "la": "rr. glandulares",
+                "s": "286",
+                "i": "Do tarczycy; zazwyczaj trzy: przednia, tylna i boczna."
                }
               ],
               "zesp": [
@@ -1612,6 +1619,13 @@
             "i": "Od dolnego brzegu m. piersiowego większego do dołu łokciowego; w bruździe przyśrodkowej m. dwugłowego (tętno wzdłuż całego ramienia); towarzyszą jej dwie żż. ramienne i n. pośrodkowy. Pod rozcięgnem m. dwugłowego dzieli się na t. promieniową i łokciową. Zaopatruje mięśnie ramienia, kość ramienną, staw łokciowy.",
             "c": [
              {
+              "id": "t-ramienna--gg-miesniowe",
+              "n": "gg. mięśniowe",
+              "la": "rr. musculares",
+              "s": "336",
+              "i": "Od 1 do 6, na różnej wysokości; do m. dwugłowego i m. ramiennego."
+             },
+             {
               "id": "t-gleboka-ramienia",
               "n": "t. głęboka ramienia",
               "la": "a. profunda brachii",
@@ -2162,6 +2176,19 @@
                  "t-nadnerczowa-gorna",
                  "t-nadnerczowa-srodkowa"
                 ]
+               },
+               {
+                "id": "t-nerkowa--gg-moczowodowe",
+                "n": "gg. moczowodowe",
+                "la": "rr. ureterici",
+                "s": "369–370",
+                "i": "Do górnego odcinka moczowodu; zespalają się z gałązkami moczowodowymi t. jądrowej lub jajnikowej."
+               },
+               {
+                "id": "t-nerkowa--gg-torebki-tluszczowej",
+                "n": "gg. torebki tłuszczowej",
+                "s": "370",
+                "i": "Biorą udział w wytwarzaniu łuku tętniczego okołonerkowego, który obejmuje od zewnątrz brzeg boczny nerki."
                }
               ]
              },
@@ -2459,6 +2486,16 @@
               "i": "Parzysta gałąź t. krzyżowej pośrodkowej; na 5. kręgu lędźwiowym, jak pozostałe tt. lędźwiowe, tylko słabsza. Oddaje gałąź grzbietową i rdzeniową. Zespala się z gałęzią lędźwiową t. biodrowo-lędźwiowej.",
               "zesp": [
                "t-biodrowo-ledzwiowa"
+              ]
+             },
+             {
+              "id": "t-krzyzowa-posrodkowa--gg-krzyzowe",
+              "n": "gg. krzyżowe",
+              "la": "rr. sacrales",
+              "s": "390",
+              "i": "Drobne; odchodzą w bok odpowiednio do kręgów krzyżowych i łączą się z tt. krzyżowymi bocznymi.",
+              "zesp": [
+               "tt-krzyzowe-boczne"
               ]
              }
             ]
@@ -2825,6 +2862,13 @@
                   "i": "Od rozworu ścięgnistego przywodzicieli do łuku ścięgnistego m. płaszczkowatego (dolny brzeg m. podkolanowego); długość 16–18 cm. W dole podkolanowym leży najgłębiej (przy kości), żyła pośrodku, n. piszczelowy najbardziej powierzchownie. Dzieli się na t. piszczelową przednią i tylną.",
                   "c": [
                    {
+                    "id": "t-podkolanowa--gg-miesniowe-gorne",
+                    "n": "gg. mięśniowe górne",
+                    "la": "rr. musculares superiores",
+                    "s": "432, 434",
+                    "i": "Z bliższego odcinka t. podkolanowej, do mięśni uda."
+                   },
+                   {
                     "id": "t-gorna-przysrodkowa-kolana",
                     "n": "t. górna przyśrodkowa kolana",
                     "la": "a. genu superior medialis",
@@ -3118,6 +3162,12 @@
                         "zr2": "g-podeszwowa-gleboka",
                         "c": [
                          {
+                          "id": "luk-podeszwowy--gg-tylne",
+                          "n": "gg. tylne",
+                          "s": "452",
+                          "i": "W kierunku bliższym; do kości, stawów i mięśni stępu."
+                         },
+                         {
                           "id": "tt-podeszwowe-srodstopia",
                           "n": "tt. podeszwowe śródstopia",
                           "la": "aa. metatarseae plantares",
@@ -3159,6 +3209,33 @@
         ]
        }
       ]
+     }
+    ]
+   },
+   {
+    "id": "pien-plucny",
+    "n": "pień płucny",
+    "la": "truncus pulmonalis",
+    "w": 1,
+    "r": "klatka",
+    "s": "238–239",
+    "i": "Prowadzi krew żylną z prawej komory do obu płuc. Przedłużenie stożka tętniczego; zaczyna się trzema zatokami. Skośnie ku górze, w lewo i ku tyłowi: najpierw przed aortą wstępującą, potem po jej lewej stronie, prawie cały w worku osierdziowym. Średnica ok. 30 mm, długość 40–60 mm. Tuż pod łukiem aorty dzieli się na t. płucną prawą i lewą.",
+    "c": [
+     {
+      "id": "t-plucna-prawa",
+      "n": "t. płucna prawa",
+      "la": "a. pulmonalis dextra",
+      "w": 1,
+      "s": "239",
+      "i": "Gałąź końcowa pnia płucnego. Prowadzi krew żylną do płuca prawego."
+     },
+     {
+      "id": "t-plucna-lewa",
+      "n": "t. płucna lewa",
+      "la": "a. pulmonalis sinistra",
+      "w": 1,
+      "s": "239",
+      "i": "Gałąź końcowa pnia płucnego. Prowadzi krew żylną do płuca lewego."
      }
     ]
    }

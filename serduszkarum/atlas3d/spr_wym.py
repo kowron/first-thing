@@ -19,6 +19,7 @@ for s in W['secs']:
         if not re.match(r'(tętnic|gałę|gałąź|pień|łuk|aorta|krąg|koło)',it[0].lower()): continue
         if s['id'] not in('tetnice','serce'): continue
         k=N.get(' '.join(nm(it[0]))) or L.get(lac(it[1]))
+        k=k or {'tętnica podżebrowa':['t-podzebrowa'],'tętnica przeponowa':['t-przeponowa-dolna'],'tętnice biodrowe wspólne':['t-biodrowa-wspolna']}.get(it[0].lower())
         kr=N.get(' '.join(nm(c['t']))) or []
         def przodek(i):
           r=set()
