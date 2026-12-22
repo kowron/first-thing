@@ -91,7 +91,7 @@ Z dolnego brzegu podniebienia miękkiego, po obu stronach języczka, błona ślu
 | przedni – językowo-podniebienny | *arcus glossopalatinus* | do brzegu bocznego języka, ku tyłowi od brodawek liściastych | m. językowo-podniebienny |
 | tylny – gardłowo-podniebienny | *arcus pharyngopalatinus* | do ściany bocznej gardła, na wysokości części krtaniowej | m. gardłowo-podniebienny |
 
-Łuk tylny leży bardziej przyśrodkowo niż przedni. Między obu łukami, z każdej strony, jest wgłębienie; w jego dolnej części leży migdałek podniebienny, w górnej – szczelinowaty **dół nadmigdałkowy** (*fossa supratonsillaris*).
+Łuk tylny leży bardziej przyśrodkowo niż przedni. Między obu łukami, z każdej strony, jest wgłębienie; w jego dolnej i tylnej części leży migdałek podniebienny, w górnej – szczelinowaty **dół nadmigdałkowy** (*fossa supratonsillaris*).
 
 ## Cieśń gardła (s. 30–31, 125)
 @fig ciesn-gardla | Cieśń gardła (*isthmus faucium*) widziana przez otwarte usta: żółty obrys biegnie po brzegu podniebienia miękkiego, łukach i nasadzie języka.
@@ -107,7 +107,7 @@ Granicę między jamą ustną a gardłem różni autorzy wyznaczają różnie: j
 
 Dzięki mięśniom zawartym w łukach podniebiennych cieśń jest ruchoma. Może się **zwężać, a nawet całkiem zamykać**, albo **szeroko otwierać**, gdy przechodzi przez nią kęs. Podczas mówienia ustawienie łuków wpływa na brzmienie dźwięków. Podczas picia łuki zwężają tylne ujście jamy ustnej, a język jak tłok pompy ssącej przesuwa płyn ku tyłowi.
 
-## Migdałek podniebienny (s. 124–128; t. V, s. 288–290)
+## Migdałek podniebienny (s. 124–128; t. V, s. 288–292, 299)
 ### Położenie i kształt
 **Migdałek podniebienny** (*tonsilla palatina*) leży w obrębie cieśni gardła, we wgłębieniu między obu łukami podniebiennymi, w jego tylnej i dolnej części. Jest to ciało elipsoidalne, długą osią skierowane ku tyłowi i ku dołowi, o długości około 2 cm i szerokości około 1 cm. Zależnie od wielkości wypełnia prawie całe wgłębienie albo zostawia nad sobą pustą szczelinę – **dół nadmigdałkowy** (*fossa supratonsillaris*). Na dół ten mogą przechodzić sprawy chorobowe migdałka.
 
@@ -128,7 +128,7 @@ Przy szeroko otwartych ustach prawidłowego migdałka u dorosłego nie widać; u
 - ~ W czasie anginy z otworków dołków migdałkowych mogą wystawać czopy ropne. W stanach zapalnych migdałki silnie się powiększają, mogą stykać się ze sobą i utrudniać łykanie i oddychanie.
 
 ### Tętnice migdałka
-Naczynia dochodzą do migdałka od strony bocznej. Migdałek jest silnie unaczyniony i przy zabiegach obficie krwawi. Krew otrzymuje z:
+Naczynia dochodzą do migdałka od strony bocznej. Migdałek jest silnie unaczyniony i przy zabiegach obficie krwawi. Główne źródła krwi to trzy pierwsze z wymienionych tętnic; czwarta zaopatruje go nie zawsze. Krew otrzymuje z:
 
 - **tętnicy twarzowej** (*a. facialis*; w t. III: szczękowej zewnętrznej) – gałąź migdałkowa (*ramus tonsillaris*);
 - **tętnicy językowej** (*a. lingualis*) – gałęzie grzbietowe języka (*rami dorsales linguae*);
@@ -215,6 +215,6 @@ Tętnice podniebienia pochodzą z trzech źródeł:
 ### Żyły
 Żyły biegną z tętnicami i uchodzą do **splotu skrzydłowego** (*plexus pterygoideus*) w dole podskroniowym, a ten przez żyły twarzowe do **żyły szyjnej wewnętrznej**.
 
-T. V (s. 478, 485) dodaje dwie drogi odpływu z podniebienia miękkiego: **żyłę podniebienną zewnętrzną** (*v. palatina externa*), która kieruje się do migdałka podniebiennego i uchodzi do żyły twarzowej, oraz gałęzie do **splotu gardłowego** (*plexus pharyngeus*) na zewnętrznej powierzchni gardła.
+T. V (s. 478, 485) dodaje dwie drogi odpływu z podniebienia miękkiego: **żyłę podniebienną zewnętrzną** (*v. palatina externa*), która kieruje się do migdałka podniebiennego i uchodzi do żyły twarzowej (albo innej żyły tej okolicy), oraz gałęzie do **splotu gardłowego** (*plexus pharyngeus*) na zewnętrznej powierzchni gardła.
 
 >> Dno jamy ustnej: przepona jamy ustnej z dwóch mięśni żuchwowo-gnykowych, wzmocniona od dołu przednimi brzuścami mięśni dwubrzuścowych, od góry mięśniami bródkowo-gnykowymi i językiem; na niej fałdy podjęzykowe i brodawki podjęzykowe. Podniebienie twarde: wyrostki podniebienne szczęk i części poziome kości podniebiennych, okostna zrośnięta z błoną śluzową, gruczoły śluzowe; brodawka przysieczna, szew, fałdy poprzeczne. Podniebienie miękkie: rozcięgno, mięśnie, gruczoły, błona śluzowa; języczek i dwa łuki. Cieśń gardła (gardzieli): od góry podniebienie miękkie, z boków łuki podniebienne, od dołu nasada języka. Migdałek podniebienny między łukami, z dołem nadmigdałkowym nad nim. Mięśnie: naprężacz i dźwigacz (z góry – podnoszą, otwierają trąbkę), językowo- i gardłowo-podniebienny (z dołu – opuszczają, zwężają cieśń), mięsień języczka. Tętnice: podniebienna zstępująca (większa i mniejsze), podniebienna wstępująca, gardłowa wstępująca; żyły do splotu skrzydłowego.

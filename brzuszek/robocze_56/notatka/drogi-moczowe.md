@@ -68,7 +68,7 @@ Skośnie przebiegający moczowód unosi błonę śluzową pęcherza w fałdzik. 
 Na całej długości moczowód leży zaotrzewnowo.
 
 ### Część brzuszna
-Część brzuszna leży na mięśniu lędźwiowo-udowym i jego powięzi. Krzyżuje wyrostki żebrowe 3., 4. i 5. kręgu lędźwiowego około 1,5 cm od ich wierzchołków, ale bezpośrednio na nich nie leży, bo oddziela ją od nich ten mięsień. Z otrzewną ścienną jest sklejona tak silnie, że przy jej odpreparowaniu odchodzi razem z nią. Mniej więcej na wysokości 4. kręgu lędźwiowego moczowód krzyżują pod ostrym kątem **naczynia jądrowe lub jajnikowe**, biegnące do przodu od niego. Niżej, przy wejściu do miednicy małej, około 3 cm od wzgórka kości krzyżowej, moczowód przechodzi **do przodu od naczyń biodrowych**: lewy krzyżuje naczynia biodrowe wspólne w pobliżu ich podziału, prawy – często już naczynia biodrowe zewnętrzne.
+Część brzuszna leży na mięśniu lędźwiowo-udowym i jego powięzi. Krzyżuje wyrostki żebrowe 3., 4. i 5. kręgu lędźwiowego około 1,5 cm od ich wierzchołków, ale bezpośrednio na nich nie leży, bo oddziela ją od nich ten mięsień. Z otrzewną ścienną jest sklejona tak silnie, że przy jej odpreparowaniu odchodzi razem z nią. Mniej więcej na wysokości 4. kręgu lędźwiowego moczowód krzyżują pod ostrym kątem **naczynia jądrowe lub jajnikowe**, biegnące do przodu od niego. Niżej spoczywa na części bocznej kości krzyżowej. Przy wejściu do miednicy małej, około 3 cm od wzgórka kości krzyżowej, moczowód przechodzi **do przodu od naczyń biodrowych**: lewy krzyżuje naczynia biodrowe wspólne w pobliżu ich podziału, prawy – często już naczynia biodrowe zewnętrzne.
 
 Od przodu do odcinka przynerkowego przylega po prawej część zstępująca dwunastnicy, po lewej zgięcie dwunastniczo-jelitowe. Niżej moczowód prawy krzyżuje nasadę krezki jelita cienkiego, lewy – nasadę krezki okrężnicy esowatej; lewy moczowód leży zwykle w tylnej ścianie zachyłka międzyesowatego. Lewy moczowód krzyżują od przodu także naczynia okrężnicze lewe, biegnące do okrężnicy zstępującej; prawy może się prawie stykać z żyłą główną dolną.
 
@@ -82,6 +82,8 @@ Odcinek ścienny biegnie podobnie jak u mężczyzny, a ponadto przyśrodkowo od 
 
 U obu płci moczowód nie styka się zwykle z odbytnicą, nawet gdy jej bańka jest wypełniona. Końcową część odcinka trzewnego oplata gęsty splot żylny.
 
+>! [Co krzyżuje moczowód, od góry ku dołowi] Najpierw biegnie **za** naczyniami jądrowymi lub jajnikowymi, potem **przed** naczyniami biodrowymi, wreszcie **pod** nasieniowodem u mężczyzny albo pod tętnicą maciczną u kobiety.
+
 ### Ściana
 Ściana moczowodu składa się z błony śluzowej, mięśniowej i zewnętrznej. **Błona śluzowa** tworzy podłużne fałdy, które nadają światłu na przekroju kształt gwiazdkowaty i znikają przy rozciągnięciu; pokrywa ją nabłonek przejściowy. **Błona mięśniowa** ma trzy warstwy: wewnętrzną podłużną, środkową okrężną i zewnętrzną podłużną; ta ostatnia występuje z reguły tylko w dolnej trzeciej części moczowodu i jest przedłużeniem mięśniówki pęcherza. **Błona zewnętrzna** łączy moczowód z otaczającą luźną tkanką łączną i tłuszczową.
 
@@ -90,7 +92,7 @@ W części śródściennej brak warstwy okrężnej. Obie warstwy podłużne łą
 Mięśniówka przesuwa mocz do pęcherza rytmicznymi ruchami perystaltycznymi. Fale przebiegają co 15–60 sekund z szybkością 2–3 cm na sekundę, także wtedy, gdy miedniczka jest pusta. Przy maksymalnie wypełnionym pęcherzu ruchy te ustają.
 
 ### Naczynia
-Część brzuszna moczowodu otrzymuje gałązki z tętnicy nerkowej, z tętnicy jądrowej lub jajnikowej, z aorty i z tętnicy biodrowej wspólnej. Część miedniczna – z tętnicy odbytniczej środkowej i pęcherzowej dolnej, a u kobiet także z tętnicy macicznej. Żyły tworzą sploty, które uchodzą w jamie brzusznej do żył jądrowych lub jajnikowych, a w miednicy do żył biodrowych wewnętrznych.
+Część brzuszna moczowodu otrzymuje gałązki z tętnicy nerkowej, z tętnicy jądrowej lub jajnikowej, z aorty i z tętnicy biodrowej wspólnej. Część miedniczna – z tętnicy odbytniczej środkowej i pęcherzowej dolnej, a u kobiet także z tętnicy macicznej; tom V (s. 405) dodaje gałązki tętnic pęcherzowych górnych. Żyły tworzą sploty, które uchodzą w jamie brzusznej do żył jądrowych lub jajnikowych, a w miednicy do żył biodrowych wewnętrznych.
 
 ## Pęcherz moczowy (s. 216–219)
 **Pęcherz moczowy** (*vesica urinaria*) jest mięśniowym zbiornikiem moczu.
@@ -103,11 +105,11 @@ Szczyt przedłuża się w **więzadło pępkowe pośrodkowe** (*ligamentum umbil
 W pęcherzu wypełnionym odróżnia się powierzchnię przednią, tylną i dwie boczne; w pustym – powierzchnię górną i dolną, które przechodzą jedna w drugą brzegami bocznymi.
 
 ### Położenie
-U dorosłego pęcherz leży w miednicy małej, ku tyłowi od spojenia łonowego; jest z narządów miednicy położony najbardziej do przodu. U mężczyzny leży przed odbytnicą i spoczywa na gruczole krokowym. U kobiety między pęcherz a odbytnicę wsuwają się macica i pochwa; pęcherz spoczywa na pochwie i leży nieco niżej niż u mężczyzny, bo nie ma pod nim gruczołu krokowego.
+U dorosłego pęcherz leży w miednicy małej, ku tyłowi od spojenia łonowego; jest z narządów miednicy położony najbardziej do przodu, a jeśli pominąć gruczoł krokowy u mężczyzny i pochwę u kobiety, także najniżej. U mężczyzny leży przed odbytnicą i spoczywa na gruczole krokowym. U kobiety między pęcherz a odbytnicę wsuwają się macica i pochwa; pęcherz spoczywa na pochwie i leży nieco niżej niż u mężczyzny, bo nie ma pod nim gruczołu krokowego.
 
 Pęcherz pusty ma kształt zbliżony do czworościanu (tetraedru). Jego cztery kąty wyznaczają: szczyt z przyczepem więzadła pępkowego pośrodkowego, ujścia obu moczowodów i ujście wewnętrzne cewki moczowej. Podstawą jest dno, które oglądane od wewnątrz nosi nazwę trójkąta pęcherzowego.
 
-Pęcherz pusty ukrywa się całkowicie za spojeniem łonowym; trzewa wgniatają go od góry jak miseczkę. Wypełniając się, zaokrągla się i unosi; przy średnim wypełnieniu jest gruszkowaty lub jajowaty, przy silnym – kulisty, a nawet elipsoidalny. Nad spojenie wystaje już przy zwykłym wypełnieniu, jeśli jednocześnie pełna jest odbytnica, a przy silniejszym – niezależnie od niej. Prawidłowo nie sięga jednak pępka.
+Pęcherz pusty ukrywa się całkowicie za spojeniem łonowym; gdy jest rozkurczony, trzewa wgniatają go od góry jak miseczkę. Wypełniając się, zaokrągla się i unosi; przy średnim wypełnieniu jest gruszkowaty lub jajowaty, przy silnym – kulisty, a nawet elipsoidalny. W skurczu jest zawsze kulisty, niezależnie od stopnia wypełnienia. Nad spojenie wystaje już przy zwykłym wypełnieniu, jeśli jednocześnie pełna jest odbytnica, a przy silniejszym – niezależnie od niej. Prawidłowo nie sięga jednak pępka.
 
 Normalnie wypełniony pęcherz zawiera około 350 ml moczu; nie czuje się jeszcze wtedy parcia. Parcie na mocz pojawia się przeciętnie przy wypełnieniu 400–500 do 700 ml, z dużymi różnicami osobniczymi. Największa pojemność w granicach prawidłowych wynosi przeciętnie 1000 ml i więcej. U kobiet pęcherz jest mniejszy, a przy tym stosunkowo szerszy, odpowiednio do kształtu ich miednicy.
 
@@ -127,7 +129,8 @@ Z tyłu, na wysokości ujść moczowodów, otrzewna przerzuca się z pęcherza n
 
 Między spojeniem łonowym i tylną powierzchnią kości łonowych a przednią ścianą pęcherza leży **przestrzeń załonowa** (*spatium retropubicum*), wypełniona luźną tkanką łączną i tłuszczową. Ku dołowi ograniczają ją więzadła biegnące od spojenia do pęcherza. Dzięki tej przestrzeni pęcherz łatwo się przesuwa względem ściany brzucha. Gdy pęcherz się wypełnia i jego szczyt unosi się nad spojenie, pociąga otrzewną ku górze, a jego nieokryta ściana przednia przylega wprost do przedniej ściany brzucha.
 
-- ~ Pozwala to dotrzeć do wypełnionego pęcherza powyżej spojenia bez otwierania jamy otrzewnej – cięciem nadłonowym albo nakłuciem.
+- ~ Pozwala to dotrzeć do wypełnionego pęcherza powyżej spojenia bez otwierania jamy otrzewnej – cięciem nadłonowym albo nakłuciem, gdy cewka jest chorobowo zamknięta i trzeba odprowadzić mocz.
+- ~ Otrzewna przedniej ściany brzucha nie zawsze przechodzi wprost na szczyt pęcherza; może się przedtem obniżyć między ścianą brzucha a przednią ścianą pęcherza. Powstaje wtedy zachyłek pęcherzowo-brzuszny.
 
 ## Sąsiedztwo i umocowanie pęcherza (s. 222–225)
 ### Sąsiedztwo
@@ -179,7 +182,7 @@ Zwieracz gładki działa przeciwnie do wypieracza. Ma własne silne napięcie, k
 ### Błona śluzowa i trójkąt pęcherzowy
 Błonę śluzową łączy z mięśniową luźna tkanka podśluzowa. Dzięki niej błona śluzowa łatwo się przesuwa i w pęcherzu skurczonym układa się w liczne, siatkowato przebiegające fałdy, które wygładzają się przy rozciągnięciu. Pokrywa ją nabłonek przejściowy.
 
-Na dnie pęcherza leży **trójkąt pęcherzowy** (*trigonum vesicae*) – gładkie pole między ujściami obu moczowodów a ujściem wewnętrznym cewki. Tkanki podśluzowej tu brak, błona śluzowa jest zrośnięta z mięśniówką i nie tworzy fałdów niezależnie od stanu skurczu; dlatego dno pęcherza rozciąga się tylko nieznacznie. Podstawa trójkąta zwraca się ku tyłowi, wierzchołek do przodu.
+Na dnie pęcherza leży **trójkąt pęcherzowy** (*trigonum vesicae*) – gładkie, nieco wyniosłe pole między ujściami obu moczowodów a ujściem wewnętrznym cewki. Tkanki podśluzowej tu brak, błona śluzowa jest zrośnięta z mięśniówką i nie tworzy fałdów niezależnie od stanu skurczu; dlatego dno pęcherza rozciąga się tylko nieznacznie. Tylko w trójkącie błona śluzowa ma drobne gruczoły śluzowe; jest tu też jaśniejsza niż w reszcie pęcherza, gdzie silne unaczynienie nadaje jej barwę czerwonawą. Podstawa trójkąta zwraca się ku tyłowi, wierzchołek do przodu.
 
 Trójkąt jest równoramienny, często równoboczny. Każde ujście moczowodu jest oddalone od ujścia wewnętrznego cewki o 2,5–3 cm (w największym rozciągnięciu najwyżej o 4 cm). Od siebie ujścia moczowodów są oddalone o około 3 cm, a w silnym wypełnieniu aż do 6 cm. Ujścia moczowodów leżą tylko o około 3 mm wyżej od ujścia cewki, więc trójkąt opada łagodnie od tyłu i góry do przodu i ku dołowi. Najniższym miejscem dna jest w postawie pionowej zwykle ujście wewnętrzne cewki; mocz może więc swobodnie odpłynąć, gdy cewka jest otwarta.
 
@@ -203,7 +206,7 @@ Gdy prącie zwisa, cewka jest wygięta w kształt litery S. Wygięcie bliższe, 
 W postawie pionowej wierzchołek krzywizny podłonowej nie leży wyżej, lecz raczej nieco niżej niż ujście wewnętrzne cewki. Dlatego przy rozluźnionej mięśniówce cewki mocz może odpływać sam, bez skurczu mięśniówki pęcherza.
 
 - ~ Ujście wewnętrzne leży przy średnim wypełnieniu pęcherza zwykle na wysokości połowy spojenia łonowego, około 2 cm za nim. Mniej więcej o tyle samo oddalone od dolnego brzegu spojenia jest miejsce, w którym cewka przebija przeponę moczowo-płciową.
-- ~ Sztywny cewnik musi być wygięty odpowiednio do krzywizny podłonowej. Przy cewnikowaniu unosi się więc prącie ku ścianie brzucha, a gdy cewnik dojdzie do krzywizny podłonowej, powoli opuszcza się je razem z cewnikiem.
+- ~ Sztywny cewnik musi być wygięty odpowiednio do krzywizny podłonowej. Przy cewnikowaniu unosi się więc prącie ku ścianie brzucha i śledzi palcami posuwanie się cewnika wzdłuż dolnej strony prącia, a gdy cewnik dojdzie do krzywizny podłonowej, powoli opuszcza się prącie razem z nim.
 
 ### Części
 | Część | Nazwa łacińska | Długość | Położenie |
@@ -241,7 +244,7 @@ Ujścia przewodów wytryskowych dzielą część sterczową na odcinek górny, k
 ### Część błoniasta
 Część błoniasta składa się z dwóch odcinków. **Odcinek przeponowy** przebija przeponę moczowo-płciową skośnie, od tyłu i góry ku przodowi i dołowi, poniżej więzadła poprzecznego krocza; jest najwęższym miejscem cewki – cieśnią cewki. Przepona sprężyście umocowuje tu cewkę. Odcinek ten obejmują okrężne pasma prążkowanego zwieracza cewki, które sięgają ku górze na wierzchołek gruczołu krokowego. **Odcinek podprzeponowy**, długości około 1 cm, leży już poza miednicą. Biegnie swobodnie w kroczu, łukiem do przodu i ku dołowi, tworzy szczyt krzywizny podłonowej i od góry wchodzi skośnie do opuszki prącia, w ciało gąbczaste.
 
-- ~ Odcinek podprzeponowy wymaga szczególnej uwagi przy cewnikowaniu: cewnik musi w nim zmienić kierunek, inaczej przebije ścianę cewki.
+- ~ Odcinek podprzeponowy wymaga szczególnej uwagi przy cewnikowaniu: cewnik musi w nim zmienić kierunek, inaczej przebije ścianę cewki. Pamiętać trzeba też o wypukleniu dolnej ściany cewki w dole opuszki, tuż przed tym odcinkiem na drodze cewnika.
 
 ### Część gąbczasta
 Część gąbczasta jest w całości objęta ciałem gąbczastym prącia. Na obu końcach jest poszerzona. U końca tylnego, w opuszce, tworzy **dół opuszki**, do którego uchodzą gruczoły opuszkowo-cewkowe; wypukla się tu głównie ściana dolna. U końca przedniego, tuż za ujściem zewnętrznym, leży strzałkowo ustawiony **dół łódkowaty**; w jego ścianie górnej często znajduje się cienki fałd błony śluzowej – zastawka dołu łódkowatego (*valvula fossae navicularis*), która ogranicza kieszonkę otwartą do przodu.
@@ -270,13 +273,13 @@ Część miedniczną zakrywają od góry, od strony spojenia łonowego, więzad�
 ### Ściana i zwieracze
 Ściana składa się z dwóch warstw: błony mięśniowej i śluzowej. Samodzielnej błony zewnętrznej tu nie ma; ku tyłowi tkanka łączna przechodzi bez granicy w przegrodę cewkowo-pochwową, która łączy cewkę z przednią ścianą pochwy. **Błona mięśniowa** ma warstwę wewnętrzną podłużną i zewnętrzną okrężną. Warstwa okrężna grubieje ku pęcherzowi i tworzy gładki **zwieracz pęcherza**. Z zewnątrz gładką mięśniówkę obejmują, prawie aż do pęcherza, pasma prążkowanego **zwieracza cewki moczowej**: bliżej pęcherza otaczają one samą cewkę, a w przeponie moczowo-płciowej – cewkę razem z pochwą.
 
-Zamknięcie cewki jest szczególnie mocne w dwóch miejscach: w obrębie ujścia wewnętrznego i w obrębie ujścia zewnętrznego. Przy oddawaniu moczu oba zwieracze, gładki i prążkowany, muszą się odruchowo rozluźnić.
+Zwężeń, takich jak w cewce męskiej, Bochenek tu nie wylicza. Podaje tylko, że skurcz mięśniówki okrężnej może zamknąć światło cewki na całej jej długości, a zamknięcie jest szczególnie mocne w dwóch miejscach: w obrębie ujścia wewnętrznego i w obrębie ujścia zewnętrznego. Przy oddawaniu moczu oba zwieracze, gładki i prążkowany, muszą się odruchowo rozluźnić.
 
 **Błona śluzowa** układa się w podłużne fałdy, mniej liczne niż u mężczyzny; na tylnej ścianie wyróżnia się wśród nich **grzebień cewki moczowej** (*crista urethralis*), który biegnie w przedłużeniu języczka albo – gdy języczka brak – trójkąta pęcherzowego i ciągnie się aż do ujścia zewnętrznego. W cewce żeńskiej również występują drobne gruczoły cewki moczowej. W części podprzeponowej biegną **przewody przycewkowe** (*ductus paraurethrales*) długości 1–2 cm, uchodzące na brodawce cewkowej lub obok niej. Są to przewody śluzowych gruczołów przycewkowych (*glandulae paraurethrales*), które odpowiadają gruczołowi krokowemu mężczyzny.
 
 Cewkę zaopatruje przede wszystkim tętnica pęcherzowa dolna, poza tym gałązki tętnicy pochwowej, a w części przeponowej i podprzeponowej tętnica opuszki przedsionka, gałąź tętnicy sromowej wewnętrznej. Żyły uchodzą głównie do splotu pęcherzowego i pochwowego, a częściowo do żył zewnętrznych części płciowych.
 
 - ~ Cewka żeńska jest krótka, zarazki łatwiej więc dostają się nią do pęcherza; zapalenie pęcherza jest u kobiet wielokrotnie częstsze niż u mężczyzn.
-- ~ W położeniu na plecach cewka układa się prawie poziomo i tak też wprowadza się cewnik.
+- ~ W postawie stojącej cewka biegnie prawie pionowo, w położeniu na plecach – prawie poziomo i tak też wprowadza się cewnik.
 
 >> Droga moczu: kielichy mniejsze i większe, miedniczka, moczowód, pęcherz, cewka. Moczowód: część brzuszna i miedniczna, zakończona odcinkiem śródściennym; trzy zgięcia i trzy cieśnie (stała i najwęższa jest dolna); leży za naczyniami jądrowymi lub jajnikowymi, przed naczyniami biodrowymi, pod nasieniowodem albo tętnicą maciczną. Pęcherz: szczyt, trzon, dno z trójkątem pęcherzowym; otrzewna pokrywa w pustym powierzchnię górną, w wypełnionym szczyt i ścianę tylną; wypieracz, mięsień trójkąta, gładki zwieracz wewnętrzny i prążkowany zwieracz zewnętrzny. Cewka męska: części sterczowa, błoniasta, gąbczasta; krzywizna podłonowa i przedłonowa; trzy zwężenia i trzy rozszerzenia. Cewka żeńska: 3–5 cm, prosta; ujście na brodawce cewkowej w przedsionku pochwy.
