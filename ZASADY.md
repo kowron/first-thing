@@ -138,3 +138,6 @@ Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkana�
 - Te same funkcje co dotąd, 100% według Bochenka, ładniejsza grafika i wygodne chodzenie po tętnicach i żyłach (to najważniejsze; telefon na drugim miejscu).
 - **Najpierw tylko tętnice**; żyły i układ oddechowy dopiero po ich skończeniu.
 - Agenci do tego zadania: 2–6 naraz, same Opusy (inny model tylko do rzeczy niegraficznych), **żadnego marszałka**; trudne prace – generałowie, prostsze – pułkownicy i chorążowie. Całość na 1–2 limity po 5 godzin. Start większości: 22.12 o 17:43.
+
+## Angielski (22.12.2026)
+Wszystkie działy mają tryb angielski w każdej zakładce (przełącznik ŁAC/ANG w nagłówku, wspólny `cialko:lang`). Szpilki w Czaszce: pola `en`, `en_alt`, `en_own` (własne tłumaczenie) w `anatomium/src/czaszka/data.json`; 6 niejednoznacznych etykiet bez angielskiego. `build_hub.py` kopiuje już także `czaszka/data.json` i skrypty Tułowia.

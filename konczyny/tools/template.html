@@ -991,7 +991,7 @@ function switchMode(m,stay){if(m===MODE)return;
 function rerender(){if(view==='ses'||view==='wses')return;var hh=location.hash.slice(1).split('/');
   if(tab==='szpilki')szpilki();else if(tab==='notatki')notes(hh[0]==='notatki'?hh[1]:null,hh[0]==='notatki'?hh[2]:null,false);else if(tab==='bazum')bazum(hh[0].indexOf('bazum')===0?hh[1]:null,hh[0].indexOf('bazum-')===0?hh[0].slice(6):null);else if(tab==='wym')wym();else home(true);moveInd()}
 function setLang(l,first){LANG=l;try{localStorage.setItem('konczyny:lang',l)}catch(e){}var m=l==='en'?'fipat':'boch';
-  if(m!==MODE)switchMode(m,true);else{buildTop();rerender()}
+  if(m!==MODE){switchMode(m,true);bzTit();rerender()}else{buildTop();rerender()}
   if(!first)toast(l==='en'?'Nazwy angielskie ('+ENS+')':'Nazwy łacińskie (Bochenek)')}
 /* przykład do okna wyboru z danych: pierwsza pozycja, która ma prawdziwą angielską nazwę (zestawy są lustrzane: ten sam indeks) */
 function langEx(){var b=DATASETS.boch,f=DATASETS.fipat,fb=null;
@@ -1172,7 +1172,9 @@ function bzSysShort(x){return x.name.replace(/^Układ\s+/i,'')}
 var BZTAB={kg:['Kończyna górna','Górna'],kd:['Kończyna dolna','Dolna'],og:['Pytania ogólne','Ogólne']};
 function bzTab(x,i){var a=BZTAB[x.id];return a?a[i]:(i?bzSysShort(x):'Bazum: '+bzSysShort(x))}
 function cap(t){t=String(t||'');return t.charAt(0).toUpperCase()+t.slice(1)}
-var BZQ={},BZC={};BZD.q.forEach(function(q,i){q.i=i;BZQ[q.id]=q});BZD.cats.forEach(function(c){BZC[c.id]=c});
+var BZQ={},BZC={};BZD.q.forEach(function(q,i){q.i=i;q.tla=q.t;BZQ[q.id]=q});BZD.cats.forEach(function(c){BZC[c.id]=c});
+/* tytuły pytań mówiące o łacinie: w trybie angielskim mówią o angielskim */
+function bzTit(){BZD.q.forEach(function(q){q.t=isF()?q.tla.replace(/po łacinie/g,'po angielsku').replace(/nazwy łacińskie/g,'nazwy angielskie'):q.tla})}bzTit();
 /* układy (@sys): osobna zakładka Bazum dla każdego; lista, „umiem” i poprzednie/następne – w obrębie układu */
 var BZV='list',BZY={};
 function bzSysOk(id){return BZSYS.some(function(x){return x.id===id})}

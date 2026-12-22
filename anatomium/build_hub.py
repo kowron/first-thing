@@ -55,3 +55,7 @@ if os.path.isdir(S + '/brzuszek/site/ryciny'):
     print('brzuszek/ryciny: plików', len(os.listdir(OUT + '/brzuszek/ryciny')))
 shutil.copy(H + '/index.html', OUT + '/index.html')      # strona główna Ciałka
 shutil.rmtree(OUT + '/img', ignore_errors=True); shutil.copytree(H + '/img', OUT + '/img')   # obrazki strony głównej (pejzaż i ilustracje kart; źródło: brzuszek/wystroj/HUB/src/obrazy.js)
+# dane i skrypty Czaszki i Tułowia idą wprost ze źródeł
+shutil.copy(H + '/src/czaszka/data.json', OUT + '/czaszka/data.json')
+for f in os.listdir(H + '/src/tulow'):
+    if f != 'index.html': shutil.copy(H + '/src/tulow/' + f, OUT + '/tulow/' + f)
