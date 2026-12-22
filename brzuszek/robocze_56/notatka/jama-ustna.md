@@ -17,7 +17,7 @@ Do przodu jama ustna otwiera się **szparą ustną** (*rima oris*). Ku tyłowi k
 Ścianę górną (podniebienie) i dolną (dno jamy ustnej) opisuje osobny rozdział, razem z cieśnią gardła i migdałkiem podniebiennym.
 
 ### Cieśń gardła
-**Cieśń gardła** (*isthmus faucium*) jest tylnym otworem jamy ustnej. Ogranicza ją:
+**Cieśń gardła** (*isthmus faucium*; w t. V i w pytaniach z bazy: cieśń gardzieli) jest tylnym otworem jamy ustnej. Ogranicza ją:
 - **z góry** – tylny brzeg podniebienia miękkiego;
 - **z boków** – po dwa łukowate fałdy błony śluzowej z każdej strony;
 - **z dołu** – nasada języka.
@@ -86,7 +86,7 @@ Krew tętniczą doprowadzają **tętnica wargowa górna i dolna** (*a. labialis 
 
 Gruczoły policzkowe leżą w przedłużeniu warstwy gruczołów wargowych i są zbudowane podobnie jak one. Gruczoły trzonowe są mniej liczne. Oba rodzaje są gruczołami mieszanymi, surowiczo-śluzowymi; mogą wpuklać się w mięsień policzkowy albo leżeć nawet na zewnątrz od niego. Poza nimi w błonie śluzowej policzków występują gruczoły łojowe.
 
-Błona śluzowa policzka łączy się z mięśniówką ruchomo, przez tkankę podśluzową, w której leżą gruczoły. Przy zamkniętych ustach tworzy drobne fałdki, które przy otwartych ustach się wygładzają. Prawidłowo przylega do zębów, a napięcie mięśnia policzkowego nie pozwala jej fałdom dostać się między oba szeregi zębów; gdy mięsień jest porażony, może do tego dochodzić. Błona śluzowa i tkanka podśluzowa policzka są bardzo luźne, dlatego w stanach zapalnych łatwo powstaje tu obrzęk. Liczne włókna sprężyste tkanki podśluzowej przebijają mięsień policzkowy i łączą się ze skórą policzka.
+Błona śluzowa policzka łączy się z mięśniówką ruchomo, przez tkankę podśluzową, w której leżą gruczoły. Przy zamkniętych ustach tworzy drobne fałdki, które przy otwartych ustach się wygładzają. Prawidłowo przylega do zębów, a napięcie mięśnia policzkowego nie pozwala jej fałdom dostać się między oba szeregi zębów; gdy mięsień jest porażony, może do tego dochodzić. Ponieważ nie ma tu blaszki mięśniowej, blaszka właściwa przechodzi w tkankę podśluzową bez ostrej granicy. Błona śluzowa i tkanka podśluzowa policzka są bardzo luźne, dlatego w stanach zapalnych łatwo powstaje tu obrzęk. Liczne włókna sprężyste tkanki podśluzowej przebijają mięsień policzkowy i łączą się ze skórą policzka.
 
 Na wysokości drugiego górnego zęba trzonowego mięsień policzkowy i błonę śluzową przebija **przewód ślinianki przyusznej**. Uchodzi on zwykle na bardzo drobnej wyniosłości błony śluzowej – **brodawce ślinowej górnej** (*papilla salivaris superior*).
 

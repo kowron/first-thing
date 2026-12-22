@@ -44,7 +44,7 @@ Topograficznie dzieli się na cztery odcinki.
 | Część | Położenie |
 | naddwunastnicza | w brzegu więzadła wątrobno-dwunastniczego; na prawo od tętnicy wątrobowej, do przodu od żyły wrotnej |
 | zadwunastnicza | za częścią górną dwunastnicy; na prawo od żyły wrotnej, do przodu od żyły głównej dolnej |
-| trzustkowa | w bruździe między głową trzustki a częścią zstępującą dwunastnicy; bardzo często cała w miąższu trzustki |
+| trzustkowa | w bruździe między głową trzustki a częścią zstępującą dwunastnicy, od strony tylnej (s. 249); bardzo często cała w miąższu trzustki |
 | śródścienna | długości 1–2 cm; przebija skośnie tylno-przyśrodkową ścianę części zstępującej dwunastnicy |
 
 W miejscu przejścia części naddwunastniczej w zadwunastniczą przednią powierzchnię przewodu krzyżuje tętnica żołądkowo-dwunastnicza.
@@ -80,7 +80,7 @@ Zaczyna się przy szyjce pęcherzyka, kieruje się skośnie w lewo, ku dołowi i
 
 Powierzchnia wewnętrzna przewodu nie jest gładka. Błona śluzowa wpukla się do światła szeregiem 5–12 półksiężycowatych fałdzików, z których każdy zajmuje 1/3 do 2/3 obwodu. Fałdziki są ustawione nieco skośnie, a sąsiednie odchodzą od przeciwległych ścian, tak że razem z fałdem szyjki pęcherzyka wytyczają jedną drogę spiralną. Obejmuje się je wspólną nazwą **zastawki wężownicowatej** (*valvula spiralis*).
 
-Przy małym ciśnieniu zastawka jest drożna w obu kierunkach. Przypuszczalnie stanowi mechanizm zaporowy: przy nagłym wzroście ciśnienia w górnej części brzucha, np. podczas działania tłoczni brzusznej, hamuje odpływ żółci z pęcherzyka.
+Przy małym ciśnieniu zastawka jest drożna w obu kierunkach. Przypuszczalnie stanowi mechanizm zaporowy: przy nagłym wzroście ciśnienia w górnej części brzucha, np. podczas działania tłoczni brzusznej, hamuje odpływ żółci z pęcherzyka. Przepływ zwalnia też silny skurcz mięśniówki przewodu.
 
 ## Budowa ściany (s. 330–332)
 ### Pęcherzyk żółciowy
@@ -110,13 +110,13 @@ Również przewód trzustkowy ma u ujścia własny pierścień mięśniowy, tylk
 
 Wydzielanie żółci w wątrobie i jej odpływ do jelita to dwie różne rzeczy. Żółć odpływa w dwóch postaciach: jako rzadka, jasna żółć „wątrobowa”, która przewodem wątrobowym i żółciowym wspólnym dostaje się wprost do dwunastnicy, oraz jako gęsta, ciemna żółć „pęcherzykowa”, która najpierw zawróciła przewodem pęcherzykowym do pęcherzyka.
 
-Podczas trawienia zwieracz przewodu żółciowego wspólnego jest otwarty i żółć wątrobowa odpływa do jelita pod działaniem samego ciśnienia wydzielniczego wątroby, bez udziału mięśniówki przewodów. Między posiłkami ujście jest zamknięte i żółć cofa się do pęcherzyka. Skurcz mięśniówki pęcherzyka zwiększa w nim ciśnienie i częściowo go opróżnia; całkowite opróżnienie nie jest możliwe, bo mięśniówka nie potrafi zacisnąć światła do końca – nawet najsilniejsze bodźce zmniejszają zawartość pęcherzyka najwyżej o 35–50%. Warunkiem opróżniania jest otwarte ujście do dwunastnicy; sprzyja mu to, że w pionowej postawie dno pęcherzyka leży wyżej niż ujście przewodu żółciowego wspólnego, mniej więcej o dwie szerokości palca (s. 330, 333).
+Podczas trawienia zwieracz przewodu żółciowego wspólnego jest otwarty i żółć wątrobowa odpływa do jelita pod działaniem samego ciśnienia wydzielniczego wątroby, bez udziału mięśniówki przewodów. Między posiłkami ujście jest zamknięte i żółć cofa się do pęcherzyka. Skurcz mięśniówki pęcherzyka zwiększa w nim ciśnienie i częściowo go opróżnia; całkowite opróżnienie nie jest możliwe, bo mięśniówka nie potrafi zacisnąć światła do końca – nawet najsilniejsze bodźce zmniejszają zawartość pęcherzyka najwyżej o 35–50%. Pęcherzyk opróżniony jest płaski, a jego ściana dolna przylega do górnej. Warunkiem opróżniania jest otwarte ujście do dwunastnicy; sprzyja mu to, że w pionowej postawie dno pęcherzyka leży wyżej niż ujście przewodu żółciowego wspólnego, mniej więcej o dwie szerokości palca (s. 330, 333).
 
 - ~ Pęcherzyk żółciowy nie jest narządem zbędnym, choć można go usunąć bez ciężkich następstw.
 - ~ Jeżeli żółć nie może odpłynąć do jelita, jej składniki przechodzą do krwi, a barwniki żółciowe odkładają się w tkankach i nadają im żółte zabarwienie – żółtaczka (*icterus*). W kamicy skurcze mięśniówki pęcherzyka i przewodów wywołują silne bóle (kolka).
 
 ## Naczynia dróg żółciowych (s. 333–334)
-Pęcherzyk żółciowy zaopatruje **tętnica pęcherzykowa** (*a. cystica*), która w większości przypadków odchodzi od gałęzi prawej tętnicy wątrobowej właściwej. Przy szyjce pęcherzyka dzieli się na dwie gałęzie – dla ściany górnej i dolnej.
+Pęcherzyk żółciowy zaopatruje **tętnica pęcherzykowa** (*a. cystica*), która w większości przypadków odchodzi od gałęzi prawej tętnicy wątrobowej właściwej. Dochodzi do szyjki pęcherzyka od strony lewej i dzieli się tu na dwie gałęzie: powierzchowną, dla wolnej powierzchni dolnej, i głęboką, dla powierzchni górnej, przytwierdzonej do wątroby (t. V, s. 376).
 
 Przewód pęcherzykowy otrzymuje krew z tętnicy pęcherzykowej, przewód wątrobowy głównie z tętnicy wątrobowej, a przewód żółciowy wspólny – z tętnicy wątrobowej, żołądkowo-dwunastniczej i trzustkowo-dwunastniczej górnej.
 

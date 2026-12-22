@@ -16,7 +16,7 @@ Przewód pokarmowy dzieli się na **jelito głowowe** i **jelito tułowiowe**. D
 Żołądek, jelito cienkie i jelito grube razem nazywa się **cewą żołądkowo-jelitową**. Samo jelito cienkie i grube tworzą **jelita w ścisłym znaczeniu**.
 
 ### Droga pokarmu po kolei
-Pokarm wchodzi szparą ustną do **jamy ustnej** (*cavum oris*). Jej zewnętrzną częścią jest **przedsionek jamy ustnej** (*vestibulum oris*), leżący między wargami i policzkami a zębami; do wewnątrz od zębów leży **jama ustna właściwa** (*cavum oris proprium*). Przez cieśń gardła kęs przechodzi do **gardła** (*pharynx*): najpierw do jego **części ustnej** (*pars oralis pharyngis*), potem do **części krtaniowej** (*pars laryngea pharyngis*). Górna, nosowa część gardła należy do drogi powietrza. Z gardła pokarm trafia do **przełyku** (*oesophagus*), a nim do **żołądka** (*ventriculus*), do którego wchodzi przez **wpust** (*cardia*) i z którego wychodzi przez **odźwiernik** (*pylorus*).
+Pokarm wchodzi szparą ustną do **jamy ustnej** (*cavum oris*). Jej zewnętrzną częścią jest **przedsionek jamy ustnej** (*vestibulum oris*), leżący między wargami i policzkami a zębami; do wewnątrz od zębów leży **jama ustna właściwa** (*cavum oris proprium*). Przez cieśń gardła kęs przechodzi do **gardła** (*pharynx*): najpierw do jego **części ustnej** (*pars oralis pharyngis*), potem do **części krtaniowej** (*pars laryngea pharyngis*). Górna, nosowa część gardła (*pars nasalis pharyngis*) należy do drogi powietrza. Z gardła pokarm trafia do **przełyku** (*oesophagus*), a nim do **żołądka** (*ventriculus*), do którego wchodzi przez **wpust** (*cardia*) i z którego wychodzi przez **odźwiernik** (*pylorus*).
 @fig przewod-schemat | Droga pokarmu od jamy ustnej (*cavum oris*) do odbytu (*anus*): głowa z boku, tułów od przodu; cztery kolory to cztery odcinki jelita.
 
 Dalej biegnie **jelito cienkie** (*intestinum tenue*): **dwunastnica** (*duodenum*), **jelito czcze** (*intestinum jejunum*) i **jelito kręte** (*intestinum ileum*). Ostatnim odcinkiem jest **jelito grube** (*intestinum crassum*): **jelito ślepe** (*intestinum caecum*), **okrężnica** (*colon*) i **odbytnica** (*rectum*), która kończy się **odbytem** (*anus*). Okrężnica ma cztery kolejne części.
@@ -32,7 +32,9 @@ Miejsca, w których jeden odcinek przechodzi w następny, mają własne nazwy:
 - **wpust** (*cardia*) – z przełyku do żołądka;
 - **odźwiernik** (*pylorus*) – z żołądka do dwunastnicy;
 - **zgięcie dwunastniczo-jelitowe** (*flexura duodenojejunalis*) – z dwunastnicy do jelita czczego;
-- **zastawka okrężnicy** (*valvula coli*) – z jelita krętego do jelita grubego.
+- **zastawka okrężnicy** (*valvula coli*) – z jelita krętego do jelita grubego;
+- **zgięcie okrężnicy prawe**, czyli wątrobne (*flexura coli dextra*) – z okrężnicy wstępującej do poprzecznej;
+- **zgięcie okrężnicy lewe**, czyli śledzionowe (*flexura coli sinistra*) – z okrężnicy poprzecznej do zstępującej.
 
 ## Budowa ogólna ściany (s. 13–20)
 Każdy odcinek przewodu pokarmowego jest zbudowany według tego samego planu. Licząc od światła ku obwodowi, ściana ma **trzy warstwy**: błonę śluzową razem z tkanką podśluzową, błonę mięśniową oraz – w jamie brzusznej – błonę surowiczą z tkanką podsurowiczą, a poza jamą brzuszną błonę zewnętrzną. Przy kolejnych narządach wystarczy więc pamiętać, czym dany odcinek od tego planu odbiega.
@@ -58,6 +60,8 @@ Błonę śluzową tworzą cztery warstwy; od światła są to: nabłonek, leżą
 - ~ Opisując policzek (s. 36), Bochenek umieszcza jednak w tkance podśluzowej także gruczoły policzkowe i trzonowe.
 
 Niektóre gruczoły są tak duże, że nie mieszczą się w ścianie przewodu. Leżą wtedy na zewnątrz niej, bliżej lub dalej od miejsca, w którym powstały, a ich wydzielina dopływa do światła przewodami wyprowadzającymi. Tak jest z dużymi gruczołami ślinowymi, z wątrobą i trzustką.
+
+Przy opisie narządów wraca podział gruczołów według wydzieliny. Gruczoły **surowicze** wytwarzają wydzielinę rzadką i wodnistą (np. przyusznica, trzustka), a **śluzowe** – gęstą i ciągnącą się (np. niektóre gruczoły języka). Gruczoły **mieszane** mają komórki obu rodzajów; taka jest większość gruczołów ślinowych. Większy gruczoł dzielą przegrody łącznotkankowe na zraziki, a grupy zrazików mogą tworzyć zrazy, czyli płaty; całość może otaczać łącznotkankowa torebka.
 
 - ~ Zapalenie błony śluzowej, któremu towarzyszy obrzęk i wzmożone wydzielanie gruczołów, nazywa się nieżytem albo katarem.
 
