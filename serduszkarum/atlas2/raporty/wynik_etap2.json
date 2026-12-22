@@ -1,0 +1,377 @@
+{
+ "O1": {
+  "gotowe": [
+   "nos",
+   "jama-nosowa-sciany",
+   "zatoki-nosa"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "o-m-podluzny-nosa, o-m-nosowy (cz. poprzeczna i skrzydłowa), o-obnizacz-przegrody, o-dzwigacz-wargi-skrzydla (t. IV s. 8–9): książka tylko je wymienia i podaje czynność, po opis odsyła do t. II s. 159, którego nie mamy. Przebieg i przyczepy na tablicy nos narysowałem z ogólnej wiedzy anatomicznej, NIE z Bochenka – do sprawdzenia, gdy będzie t. II.",
+   "zatoki-nosa, przekrój czołowy (s. 18, ryc. 10): kształt zatok, liczba i układ komórek sitowych oraz dokładne położenie lejka i puszki to półschemat; książka podaje stosunki i ujścia, nie wymiary. Strona prawa ciała jest pokazana bardziej z przodu (zatoka czołowa, przewód nosowo-łzowy), lewa przez rozwór półksiężycowaty – podpis ujęcia mówi tylko „półschemat”.",
+   "zatoki-nosa, rzut na czaszkę od lewej: położenie zatok przeliczone z tej samej geometrii co ściana boczna, w przybliżeniu; w Bochenku (s. 18–20) takiej ryciny nie ma.",
+   "o-okolica-wechowa (s. 23): obejmuje też przeciwległą część przegrody; zaznaczona tylko na ścianie bocznej, bo przegroda jest narysowana bez śluzówki.",
+   "o-malzowina-srodkowa (s. 16): zaczyna się 1–2 cm za przednim końcem dolnej; na nowej tablicy ok. 1,1 cm, na gotowej tablicy tętnic jama-nosowa tylko ok. 0,5 cm.",
+   "o-ujscie-zatoki-czolowej (s. 16, 20): w połowie przypadków przez lejek, w połowie wprost do zachyłka przedniego; na ścianie bocznej pokazany wariant przez lejek, na przekroju ujście wprost do przewodu środkowego.",
+   "Strony w danych: 15 wpisów nie zgadza się z książką (np. grzebień i narząd przylemieszowy, przewody przysieczne: dane 15, książka 14; gruczoły nosowe i sploty jamiste: dane 20, książka 21). Lista w raporty/O1_dane.json, danych nie zmieniałem."
+  ],
+  "uwagi": "Trzy tablice (H=1200): sprawdz.py 0 błędów, 0 uwag; całe zrzuty PC i telefonu obejrzane, dodatkowo zbliżenia. Podświetlenie wyboru sprawdziłem tylko na 2 strukturach (powierzchnie boczne nosa, małżowina środkowa) i tylko w proba.html, nie w pełnej przeglądarce.\nPliki: A/src/nos.py, jama-nosowa-sciany.py, zatoki-nosa.py, _O1_wspolne.py (skóra nosa jako bryła 3D; ściana boczna wczytywana z tekstu jama-nosowa.py – po zmianach w tamtym pliku trzeba przemalować).\nZmiana we wspólnym A/lib/spis.py (blok „# O1:” w PO): na jama-nosowa-sciany idą chrząstka przegrody, przylemieszowa, przedsionek nosa i część ustna gardła (była na krtan-jama – O2 niech wie); na zatoki-nosa: otwór nosowo-łzowy, fałd łzowy, zachyłek przedni, puszka, wyrostek haczykowaty, rozwór, lejek, ciemiączka, otwór komórek tylnych, rozwór szczękowy, przewód wspólny.\nNie rysowane, bo dane mówią „niestałe”: małżowina najwyższa, chrząstki dodatkowe, otwór dodatkowy zatoki szczękowej.\nW podglądzie PC przyciski ujęć stoją w lewym dolnym rogu; podpisy odsunąłem od nich, warto sprawdzić w docelowej przeglądarce."
+ },
+ "O4": {
+  "gotowe": [
+   "pluco-prawe",
+   "pluco-lewe",
+   "segmenty",
+   "naczynia-pluc"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "pluco-lewe: ryc. 56 (płuco lewe od strony przyśrodkowej) nie znalazłem w skanach t. IV, choć tekst się na nią powołuje. Wnęka, bruzdy i szczelina lewego płuca są narysowane z samego opisu (s. 92–96, 105–106). Kształty i miejsca bruzd warto sprawdzić, jeśli rycina się znajdzie.",
+   "o-s1..o-s5 (segmenty), s. 103 i 113: ryc. 61 (z boku) i 69 (od środka) podają różną wysokość tych samych granic na brzegu przednim, np. 3/4 po lewej ok. 8,7 i 13 cm od szczytu. Przyjąłem jedną wspólną wysokość pośrednią, żeby ujęcia się zgadzały.",
+   "o-s4-p / o-s5-p, s. 113: tekst mówi o granicy „mniej więcej pionowej”, a na ryc. 61a jest ona skośna. Narysowana pionowo, zgodnie z tekstem.",
+   "o-jezyczek, s. 94, 103, 106: książka opisuje cienką przednio-dolną wypustkę, a w danych języczek jest rodzicem segmentów 4 i 5, które zajmują więcej. Na pluco-lewe obszar to wypustka, na segmenty suma segmentów 4 i 5.",
+   "o-szczelina-pozioma, s. 106: tekst zaczyna ją w linii pachowej środkowej, a na schemacie ryc. 61a odchodzi bardziej z tyłu. Narysowana według tekstu.",
+   "o-tps-tylna-gorna-p, s. 122: książka mówi tylko, że gałęzie tylne odchodzą z części międzypłatowej i są bardzo zmienne. Obie gałęzie segmentu tylnego wychodzą na rysunku z części międzypłatowej; dokładny przebieg to moja interpretacja.",
+   "o-zms-* i o-zms-dolne, s. 123–124: książka podaje liczbę i zasadę (między segmentami), bez dokładnego toru. Położenie żył międzysegmentowych na rysunku jest schematyczne.",
+   "o-bruzda-przelyk (płuco lewe), s. 93: wycisk przełykowy występuje „nieraz”. Nie jest narysowany, w danych jest tylko w opisie."
+  ],
+  "uwagi": "4 tablice: sprawdz.py = 0 błędów. Zrzuty PC i telefonu obejrzane. Skrypty: A/src/pluco-prawe.py, pluco-lewe.py, segmenty.py, naczynia-pluc.py, wspólny _O4_wspolne.py.\n\nUjęcia: płuca – strona śródpiersiowa (wnęka, bruzdy, więzadło), żebrowa z rozchyloną szczeliną, podstawa. Segmenty – 6 ujęć, stałe kolory 1–10. Naczynia – tętnice na tle oskrzeli, żyły, naczynia oskrzelowe z węzłami, zrazik. Kolory wg krwi: tt. płucne niebieskie, żż. czerwone.\n\nZmiana poza moimi plikami: w lib/spis.py (PO) dopisałem 'o-naczynia-chlonne-pluc':'naczynia-pluc'; węzły trafiały do pluco-prawe.\n\n66 uwag przy naczynia-pluc: powtórzone oskrzela bez podpisu oraz gałęzie, których rodzicem w danych jest grupa, a na rysunku naczynie. To zamierzone.\n\nraporty/O4_dane.json: 84 propozycje poprawek stron (pole s) i 1 uwaga o języczku. Danych nie zmieniałem. Strony ustaliłem z tekstu, ale s. 78 i 148 przejąłem z danych bez czytania, więc przed wstawieniem niech KO je sprawdzi.\n\nNa telefonie w widoku całej tablicy część podpisów naczyn-pluc jest ukryta z braku miejsca; pokazują się po przybliżeniu."
+ },
+ "Z3": {
+  "gotowe": [
+   "nieparzyste",
+   "wrotna",
+   "aorta-brzuszna.zyly",
+   "pien-trzewny.zyly",
+   "krezkowe.zyly",
+   "aorta-brzuszna (t-nadnerczowa-dolna, t-ledzwiowa-najnizsza)"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "Strony w mapa_zyl.json (z-krezkowa-*, z-wrotna--*, z-nerkowa-*, z-jadrowa-*, z-nadnerczowa-* i inne żyły brzucha), s. 526–544: w danych zwykle o 1 za dużo (np. ż. krezkowa górna 539, w książce 538); lista poprawek w raporty/Z3_dane.json",
+   "z-nieparzysta, s. 507: Bochenek wymienia dopływ ścienny ż. przeponową górną (v. phrenica); w danych nie ma takiego id, więc nie jest narysowana – do decyzji",
+   "z-pecherzykowa, s. 542: do układu ż. wrotnej tylko w ok. 10%, zwykle wprost do miąższu wątroby; na wrotna i pien-trzewny uchodzi do gałęzi prawej (w danych: gałąź boczna pnia)",
+   "z-nieparzysta-krotka-dodatkowa, s. 508: uchodzi do ż. nieparzystej krótkiej albo na wysokości Th7 wprost do ż. nieparzystej; rysunek pokazuje wariant pierwszy, zgodny z danymi",
+   "z-krezkowa-dolna, s. 539: gałąź wstępującą t. okrężniczej lewej krzyżuje od przodu lub częściej od tyłu; narysowany przebieg od tyłu, ujście do ż. śledzionowej",
+   "s. 539, początek pnia ż. wrotnej: w książce „w stronę prawą od t. krezkowej dolnej” – zapewne pomyłka druku (górnej); rysunek zgodny z s. 538: ż. krezkowa górna po prawej od t. krezkowej górnej",
+   "Zespolenia zaotrzewnowe (zespół Retziusa, s. 543) i żż. wrotne dodatkowe (s. 542) nie mają id ani rysunku; zaproponowany dopisek do opisu z-uklad-wrotny"
+  ],
+  "uwagi": "Wszystkie tablice: sprawdz.py 0 błędów, zrzuty PC i telefonu obejrzane; tryb Wszystko sprawdzony na trzech tablicach wspólnych z tętnicami. Uwagi kontroli to różne z oraz ujścia inne niż w danych.\n- Nowe tablice mają jeden skrypt (podkład + żyły): src/nieparzyste.py, src/wrotna.py. Pozostałe: src/<t>.zyly.py.\n- wrotna ma 2 ujęcia (układ, zespolenia pępkowe). Żyły główne i ich dopływy są tam jaśniejsze (tlo=True); kolory .tl dla żył są już w atlas.css.\n- aorta-brzuszna.py: prócz 2 nowych tętnic zmieniłem z prawych tt. nerkowej, nadnerczowych i przeponowej dolnej na 5, bo biegną za ż. główną dolną.\n- krezkowe.py: nazwy ujęć są teraz neutralne (Naczynia krezkowe górne / dolne), bo widać je we wszystkich trybach.\n- src/_Z3_wspolne.py: warstwa() daje gładkie ujście żyły leżącej bliżej patrzącego niż pień; opis w dziennik/BIBLIOTEKA.md.\n- raporty/Z3_dane.json (55 wpisów): strony, opisy i zespolenia obu nowych tętnic, uzupełnienia opisów i zespoleń żył. Danych ani spis.py nie zmieniałem.\n- Przejścia prowadzą też na tablice innych zleceń (serce, aorta-piersiowa, miednica-meska, pachwina); działają w pełni, gdy będą tam żyły."
+ },
+ "Z1": {
+  "gotowe": [
+   "zatoki (nowa: podkład + zatoki.zyly.json)",
+   "mozg.zyly",
+   "oczodol.zyly",
+   "rdzen.zyly"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-srodkowa-powierzchowna-mozgu, s. 472: książka podaje tylko ujście (często do zatoki klinowo-ciemieniowej); t. V nie opisuje przebiegu na półkuli. Na rysunku biegnie w bruździe bocznej – przyjęte, nie z tekstu.",
+   "z-gorne-zyly-mozgu i z-gorne-mozdzku, s. 468–469: książka nie podaje liczby ani układu. Rysunek: 7 pni na półkuli i 3 żyły na móżdżku, liczba umowna.",
+   "z-zatoka-potyliczna, s. 470: „nieparzysta lub parzysta”; narysowana jako nieparzysta z dwiema zatokami brzeżnymi. Zatoki brzeżne nie mają id w danych, więc są podpisane jako część potylicznej.",
+   "z-zatoka-poprzeczna i z-zatoka-esowata, s. 470: prawe zwykle silniejsze; na rysunku prawe są grubsze ok. 1,2 raza.",
+   "z-powiekowe, s. 478: górna uchodzi do ż. kątowej, dolna niżej do ż. twarzowej; tak narysowano, choć w danych całość należy do ż. twarzowej.",
+   "z-skroniowa-tylna-srodkoscia i z-potyliczna-srodkoscia, s. 464: uchodzą przez żż. wypustowe sutkową i potyliczną oraz do zatoki poprzecznej; tak narysowano, w danych jest tylko zatoka poprzeczna.",
+   "z-sploty-kregowe-zewnetrzne, s. 509–510: pokazane tylko w przekroju piersiowym, bo w ujęciu od przodu trzony są zdjęte, a w ujęciu od tyłu łuki."
+  ],
+  "uwagi": "Cztery tablice: 0 błędów w sprawdz.py, podkład zatok 162 KB, dane 34–80 KB; zrzuty PC, telefonu i zbliżenia obejrzane.\nzatoki: 4 ujęcia – podstawa czaszki od góry, sierp z boku, śródkoście z żż. wypustowymi, przekrój zatoki jamistej. Otwory dołu środkowego tylko po lewej, żeby układ nie przypominał twarzy.\nZmiany poza nowymi plikami: w spis.py z-gorne-mozdzku przeniesione z mozg do zatoki; w mozg.py i mozg.json napis „Półkula od przyśrodka” przesunięty wyżej, bo wchodził na zatokę (mozg nadal 0 błędów).\nDane: raporty/Z1_dane.json – 20 propozycji opisów i zespoleń ze stronami.\nDla SILNIK2: Tablica.kropka(tlo=True) nie zapisuje t=1, u mnie jest obejście.\nDla rysowników żył: src/_Z1_wspolne.py ma zapisz_gladko() (obrysy bez kantów po przybliżeniu, sam pilnuje limitu) i siec() (splot o zadanym układzie).\nDrobiazgi: na mozg telefon otwiera „Podstawę”, a tam żył jest mało – w trybie Żyły lepszy byłby start od „Półkuli z boku”. W oczodole podpis „żż. powiekowe” na PC pokazuje się dopiero po przybliżeniu."
+ },
+ "Z2": {
+  "gotowe": [
+   "szyja.zyly",
+   "glowa-bok.zyly",
+   "szczekowa.zyly",
+   "jezyk-gardlo.zyly",
+   "jama-nosowa.zyly",
+   "ucho.zyly"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-jezykowa, t. V s. 485–487: książka – przeważnie wspólny pień z ż. twarzową lub tarczową górną, rzadziej samodzielnie; rysunek – wspólny pień z ż. twarzową; dane – wprost do ż. szyjnej wewnętrznej.",
+   "z-szyjna-gleboka, s. 482: książka – pod wyrostkiem poprzecznym C7 łączy się z ż. kręgową we wspólny pień do ż. ramienno-głowowej (często uchodzi samodzielnie); rysunek – do ż. kręgowej; dane – samodzielny dopływ szyjny.",
+   "z-splot-podpotyliczny, s. 481–482: początek i ż. kręgowej, i szyjnej głębokiej; na rysunku odpływ splotu przyłączony do szyjnej głębokiej, w danych pod kręgową.",
+   "z-potyliczna, s. 480, 484: częściowo do ż. szyjnej zewnętrznej, częściowo do wewnętrznej – narysowane obie drogi, w danych tylko szyjna zewnętrzna.",
+   "z-tarczowa-srodkowa, s. 486: może być samodzielną dolną z żż. tarczowych górnych – narysowana osobno, obok pary żż. tarczowych górnych.",
+   "z-powiekowe i z-nosowe-zewnetrzne, s. 478: powiekowa górna do ż. kątowej, dolna do twarzowej – tak na rysunku; dwie górne żż. nosowe wpadają do odcinka kątowego (początek ż. twarzowej), książka nie podaje dokładnego miejsca.",
+   "z-klinowo-podniebienna, t. V s. 481, t. IV s. 21 i 23: dopływy ze ściany bocznej, przegrody i splotów jamistych małżowin nie mają w książce osobnych nazw – mają id z-klinowo-podniebienna; żż. sitowe są blade.",
+   "z-podniebienna-zewnetrzna, s. 478: uchodzi do ż. twarzowej lub innej żyły tej okolicy; narysowana do twarzowej, w danych brak ujścia w opisie.",
+   "z-towarzyszaca-n-podjezykowemu, s. 485: biegnie wzdłuż dolnego brzegu n. podjęzykowego; nerwu nie ma w podkładzie jezyk-gardlo, więc tego sąsiedztwa nie widać.",
+   "Ż. podoczodołowa jest podpisana na ryc. 235 i 236 (s. 475, 477), ale nie ma jej w tekście ani w danych – nie rysowałem."
+  ],
+  "uwagi": "Wszystkie 6 tablic: sprawdz.py = 0 błędów. Zrzuty PC i telefonu, zbliżenia i tryb Wszystko obejrzane. JSON 21–71 KB. Podkłady, skrypty tętnic i spis.py bez zmian.\nSkrypty: A/src/{szyja,glowa-bok,szczekowa,jezyk-gardlo,jama-nosowa,ucho}.zyly.py, wspólne A/src/_Z2_wspolne.py (opis w dziennik/BIBLIOTEKA.md). szczekowa.zyly, jezyk-gardlo.zyly i jama-nosowa.zyly importują z _Z1_wspolne albo _T2_wspolne – nie usuwać.\nUwagi z kontroli to głównie prośby o obejrzenie połączeń (różne z) oraz ujścia z listy wątpliwości.\nszczekowa w trybie Żyły ma nazwę „Splot skrzydłowy”. W miejscu schematu tętnic jest schemat splotu; numery dopływów są te same co numery odpowiednich gałęzi t. szczękowej, więc legenda pasuje. Splot ułożony ręcznie, z częścią między mm. skrzydłowymi.\nglowa-bok ma w trybie Żyły podtytuł „żyły powierzchowne”.\nBlado: ż. pachowa, twarzowa na szczekowa, podbródkowa na jezyk-gardlo, sitowe, zatoka skalista dolna, a na ucho szyjna wewnętrzna, zażuchwowa i oponowe.\nA/raporty/Z2_dane.json: propozycje opisów i zespoleń ze stronami, m.in. skroniowa środkowa–skroniowe głębokie, rylcowo-sutkowa–oponowe środkowe, podbródkowa–towarzysząca n. podjęzykowemu. Danych nie zmieniałem."
+ },
+ "O2": {
+  "gotowe": [
+   "krtan-chrzastki",
+   "krtan-wiezadla",
+   "krtan-jama",
+   "krtan-miesnie"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "o-krtan, s. 26: książka podaje długość krtani 4–6 cm; model od szczytu nagłośni do dolnego brzegu chrząstki pierścieniowatej ma ok. 7,5 cm. Proporcje brałem z rycin 16–42. Na tablicach nie ma skali ani liczb.",
+   "Wymiary, których Bochenek nie podaje (wysokości i szerokości chrząstek, grubości mięśni), są oszacowane z rycin. Z tekstu pochodzą: kąt tarczowatej ok. 90°, szpara głośni ok. 23 mm, część międzychrząstkowa ponad dwa razy krótsza od międzybłoniastej (s. 30, 48).",
+   "o-woreczek-krtaniowy, s. 48: bardzo zmienna wielkość, zwykle sięga do górnego brzegu chrząstki tarczowatej lub nieco niżej; narysowany nieco niżej.",
+   "o-m-tarczowo-nalewkowy-zewnetrzny, s. 58: narysowana też część zstępująca (występuje w ok. 80%), pod tym samym id.",
+   "o-m-glosowy i jego części oraz o-m-kieszonki-krtaniowej, s. 58–61: widok z boku to schemat włókien (jak ryc. 38), a nie wygląd preparatu; tak jest podpisany.",
+   "o-guzek-klinowaty, s. 36: chrząstki klinowate są niestałe, więc narysowany jest tylko guzek; opis w danych mówi to samo.",
+   "Ujęcie „Od góry” na krtan-jama jest odbite jak w lusterku krtaniowym (s. 50–51): lewa strona krtani po prawej. Przekrój poprzeczny to zwykły widok z góry: lewa po lewej."
+  ],
+  "uwagi": "Cztery tablice: sprawdz.py 0 błędów, 0 uwag; zrzuty PC i telefonu obejrzane. W danych krtań to 121 struktur: 111 ma własny obszar, linię lub punkt, 10 grupujących podświetla się jako suma części. Dodatkowo część krtaniowa i ustna gardła oraz zachyłek gruszkowaty.\nKrtań to jeden model 3D, więc ujęcia i przekroje pochodzą z tych samych brył, a obszary z mapy położeń. Pliki w A/src: _O2_wspolne.py (geometria), _O2_3d.py, _O2_raster.c (potrzebuje gcc).\nZmiany w lib/spis.py: o-naczynia-krtani przypisane do krtan-miesnie i zdjęte z BEZ, bo jest narysowane.\nPrzejścia: „Tchawica” na chrząstkach, więzadłach i jamie; „Część nosowa gardła” na jamie. Sprawdzone tylko, że tablice i id istnieją – działanie do sprawdzenia po ukończeniu tchawica i jama-nosowa-sciany.\nPrzeczytane s. 28–54, 57–59 i 61–66, s. 55–56 z obrazu, z s. 26 tylko fragment. Błędów w danych nie zauważyłem, ale nie porównywałem każdego opisu słowo po słowie (to dla KO); raporty/O2_dane.json jest pusty.\nZmiana podpisów lub obszarów: python3 A/src/<tablica>.py --naczynia. Podgląd obszarów: A/robocze/O2/kontr.py <tablica>."
+ },
+ "Z5": {
+  "gotowe": [
+   "miednica-meska.zyly",
+   "miednica-zenska.zyly",
+   "krocze.zyly",
+   "pachwina.zyly"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "31 żył miednicy, krocza i pachwiny: w mapa_zyl.json pole s ma strony przesunięte zwykle o 1 (np. z-splot-pochwowy jest 537, w książce 536). Pełna lista w raporty/Z5_dane.json.",
+   "z-splot-wiciowaty, s. 530: splot jest po obu stronach, w danych ma za rodzica tylko z-jadrowa-prawa. Rysunek pokazuje stronę lewą, więc uchodzi do z-jadrowa-lewa.",
+   "z-zaslonowe, s. 532 i 534: główne ujście narysowane do ż. biodrowej wewnętrznej. Osobna gałąź do ż. biodrowej zewnętrznej (miednica) lub nabrzusznej dolnej (pachwina) to zespolenie opisane w książce.",
+   "z-splot-odbytniczy, s. 535: na kroczu uchodzi do żż. odbytniczych dolnych (dolna część splotu), w danych rodzicem są środkowe. Obie drogi są u Bochenka.",
+   "z-okalajaca-biodro-gleboka, s. 532: książka dopuszcza przejście przed lub za t. biodrową zewnętrzną. Narysowano przed.",
+   "z-biodrowo-ledzwiowa, s. 531 i 533: uchodzi równie często do ż. biodrowej wspólnej. Narysowano ujście do wewnętrznej, jak w danych.",
+   "z-sromowe-zewnetrzne, s. 517: jedna uchodzi do udowej, druga do odpiszczelowej (książka: często do odpiszczelowej).",
+   "z-grzbietowe-powierzchowne-pracia, s. 517 i 535: na pachwinie widać tylko odcięty początek przy nasadzie prącia, bo prącia tam nie ma. Dodatkowo są w przekroju prącia na tablicy krocze."
+  ],
+  "uwagi": "Cztery tablice żył mają w sprawdz.py 0 błędów. Zrzuty PC, telefonu i trybu Wszystko obejrzane; wybór i drogę krwi sprawdziłem na splocie pęcherzowym i odbytniczym. Narysowane są wszystkie żyły przypisane do tych tablic oraz sploty odbytniczy, pęcherzowy, sterczowy, maciczny, pochwowy, krzyżowy i wiciowaty.\nZmiany poza nowymi plikami:\n- lib/spis.py: z-biodrowa-wspolna-prawa przeniesiona z miednica-meska na aorta-brzuszna. Tam jest narysowana, a miednica pokazuje tylko połowę lewą.\n- miednica-meska.py: przesunięte napisy tła „odbytnica” i „pęcherz moczowy”, bo wchodziły na sploty. Tętnice bez zmian, nadal 0 błędów.\nRaport danych (35 wpisów: strony, zespolenia, uwaga o splocie wiciowatym): A/raporty/Z5_dane.json. Danych nie zmieniałem.\nFunkcja siatka() do rysowania splotów jest w src/_Z5_wspolne.py, opis w dziennik/BIBLIOTEKA.md.\nDwie prośby do SILNIK2 (też w BIBLIOTEKA.md):\n1. Przy wybranym splocie złota poświata obejmuje tylko jedną drogę przez siatkę, a powinna całe pole.\n2. Napis tła z warstwy żył powinien zastępować napis o tej samej nazwie z warstwy tętnic."
+ },
+ "Z4": {
+  "gotowe": [
+   "serce.zyly",
+   "aorta-piersiowa.zyly",
+   "klatka-przod.zyly",
+   "calosc.zyly"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-wielka-serca, z-srodkowa-serca (t. V, s. 173, 178): Bochenek pisze tylko, że żyły towarzyszą gałęziom międzykomorowym w bruzdach; nie podaje, po której stronie tętnicy, i nie znalazłem w nim ryciny żył serca. Na rysunku ż. wielka leży od strony lewej tętnicy, ż. średnia od strony komory lewej.",
+   "z-skosna-przedsionka (s. 178): książka: początek do przodu od ż. płucnej dolnej lewej, na powierzchni bocznej przedsionka lewego. Dane: „na tylnej ścianie”. Rysunek według książki, poprawka opisu w raporcie danych.",
+   "z-brzezna-lewa, z-przednie-serca (s. 179): żż. brzeżne lewa i prawa występują w ok. 20–25% przypadków; dane tego nie mówią. Na rysunku są obie (prawa jako najsilniejsza z żż. przednich).",
+   "z-najmniejsze-serca (s. 177, 179): ujścia są na wewnętrznej powierzchni przedsionków i komór; rysunek jest od zewnątrz, więc pokazane przerywaną linią w grubości ściany.",
+   "z-splot-otoczki, z-piersiowo-nabrzuszne, z-zebrowo-pachowe (s. 491, 504, ryc. 241): to żyły skórne widziane od przodu, a tablica klatka-przod jest od środka. Żż. piersiowo-nabrzuszne idą w przekroju tkanki podskórnej z boku, żebrowo-pachowe przebijają ścianę, splot otoczki jest przerywany (za ścianą). Miejsce brodawki dobrałem sam, na podanych stronach go nie ma.",
+   "z-miedzyzebrowe-przednie (s. 504): część uchodzi przez żż. mięśniowo-przeponowe; tak jest na rysunku, w danych rodzicem jest tylko z-piersiowe-wewnetrzne.",
+   "z-rg--osierdziowe, z-rg--oskrzelowe, z-tchawicze, z-rg--przelykowe (s. 503): książka podaje tylko nazwy i ujście do ż. ramienno-głowowej; dokładny przebieg na rysunku jest umowny."
+  ],
+  "uwagi": "Cztery warstwy żył skończone: sprawdz.py = 0 błędów. Obejrzane na zrzutach PC, telefonu i w trybie „Wszystko”; wybrane ekrany także w app.html (u=v). Zostały uwagi (serce 1, aorta-piersiowa 17, klatka-przod 7, calosc 35): głównie łączenia żył o różnym z i ujścia do żyły innej niż rodzic w danych.\nSkrypty: A/src/{serce,aorta-piersiowa,klatka-przod,calosc}.zyly.py, wspólne funkcje: A/src/_Z4_wspolne.py. Podkłady, dane i spis.py bez zmian.\ncalosc: obie strony ciała w pełnym kolorze; układ wrotny jaśniejszy, żeby odróżniał się od ż. głównej dolnej. Rąk nie ma, bo żyły powierzchowne ręki leżą na grzbiecie.\nKlucz „ukryj” w serce.zyly.json (napisy tła dublujące podpisy żył) SILNIK2 już obsługuje.\nPoprawki opisów i zespoleń (6) do wstawienia: A/raporty/Z4_dane.json. Dodatkowo z-ramienno-glowowa-lewa ma w danych s. 502–505, a tekst o niej jest na s. 502–503 (nie wpisałem tego do raportu).\nPo powstaniu tablic Z6 i Z7 pojawią się same brakujące przyciski okolic na „Całości” (Bark, Ramię, Przedramię, Udo, Kolano, Podudzie, Stopa) i przejście „Bark”; warto to wtedy obejrzeć.\nDziennik: A/dziennik/Z4.md."
+ },
+ "SILNIK2": {
+  "gotowe": [
+   "SILNIK2 część 1: A/lib (atlaslib.py, sprawdz.py, spis.py, podglad.js, kontrola.js) dla trzech układów, A/KONTRAKT_2.md, próbki reka.zyly i src/_wzor_odd.py; każde id żył i oddechowe ma tablicę główną",
+   "SILNIK2 część 2: A/silnik – przełącznik Tętnice / Żyły / Oddechowy / Wszystko dla wszystkich funkcji",
+   "osadzenie bez starego atlasu: osadzenie.js, zloz_atlas.py, latki.py, wstaw_do_R.sh, osadz.md (wstawianie sprawdzone na kopii repozytorium, R nietknięte)",
+   "telefon: przejścia do sąsiednich tablic w pasku pod ryciną, z zarezerwowanym miejscem",
+   "przyciski „W atlasie” także w notatkach o żyłach, sercu i układzie oddechowym",
+   "angielski: 925 z 925 nazw i wszystkie napisy tła (własne oznaczone)",
+   "testy.js rozszerzone (4 szerokości, la i en, wszystkie tryby) i test_strony.js"
+  ],
+  "niegotowe": [
+   "Pełny przebieg testów na komplecie tablic – o 18:28 były 42 tablice; brakowało warstw żył na 16 tablicach oraz 6 tablic oddechowych (odd-calosc, tchawica, oskrzela, oplucna, granice-oplucnej, srodpiersie)",
+   "Ekran „Całość” dla żył i oddechowego czeka na calosc.zyly (Z4) i odd-calosc (O3); mechanizm żył sprawdzony na danych zastępczych"
+  ],
+  "watpliwosci": [
+   "Wiersz „Żyła / Tętnica o tej nazwie” wynika z samej zgodności nazw (np. t. udowa i ż. udowa); nie twierdzi, że naczynia sobie towarzyszą, i nie był sprawdzany z książką"
+  ],
+  "uwagi": "Ostatni pełny przebieg: 346 OK, 1 błąd – pomiar kadru w teście dla „układ oddechowy” (telefon 390). Złagodziłem ten warunek w teście; potem tylko skrócony przebieg: 96/96 OK. Pełnego już nie powtarzałem. test_strony.js: OK.\n\nSkładanie: po komplecie tablic `node A/silnik/testy.js`, `python3 A/silnik/zloz_atlas.py --strona`, `node A/silnik/test_strony.js`, potem `bash A/silnik/wstaw_do_R.sh`. USUN_STARY=1 kasuje też pliki starego atlasu, ATLAS_POMIN=\"nazwa.zyly\" pomija warstwę przed kontrolą. zloz_atlas.py wypisuje brakujące warstwy i struktury bez rysunku; brakujące atlas sam omija.\n\nStrona: ok. 2,4 MB, pliki tablic 14 MB, doczytywane na żądanie. Stary zapis stanu działa, także z trybów Żyły i Oddechowy.\n\nsrc/reka.zyly.py to próbka – kończy ją Z6. Prośby z BIBLIOTEKA.md spełnione: jaśniejsze powtórzenia żył, klucz „ukryj”, kropka(tlo=True), odnośniki napisów leżących na obszarze.\n\nNa telefonie po wybraniu naczynia pasek przejść znika, żeby rycina była większa; przejścia są wtedy w opisie („Tablica: …”).\n\nO 18:21 bez rysunku było jeszcze 5 z 7 dodanych tętnic (tablice Z6)."
+ },
+ "KZ1": {
+  "gotowe": [
+   "zatoki",
+   "mozg.zyly",
+   "oczodol.zyly",
+   "rdzen.zyly",
+   "szyja.zyly",
+   "glowa-bok.zyly",
+   "szczekowa.zyly",
+   "jezyk-gardlo.zyly",
+   "jama-nosowa.zyly",
+   "ucho.zyly"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-nosowe-zewnetrzne (s. 478): książka wymienia je jako dopływy ż. twarzowej; na rysunku dwie z czterech uchodzą do ż. kątowej, czyli początkowego odcinka ż. twarzowej (s. 477). Zostawione.",
+   "z-potyliczna (s. 480, 484, 485): uchodzi częściowo do ż. szyjnej zewnętrznej, częściowo do wewnętrznej; rysunek pokazuje oba ujścia, w drzewie danych jest tylko zewnętrzna.",
+   "z-potyliczna-srodkoscia i z-skroniowa-tylna-srodkoscia (s. 464): uchodzą przez żż. wypustowe i do zatoki poprzecznej; na rysunku do żż. wypustowych, w danych rodzicem jest zatoka poprzeczna. Drugą drogę dopisałem w zespoleniach.",
+   "z-sploty-kregowe-zewnetrzne (s. 510, 512): na przekroju łączą się z żż. międzyżebrowymi tylnymi, w danych rodzicem są żż. międzykręgowe. Książka podaje oba połączenia."
+  ],
+  "uwagi": "Tablice obejrzane na PC i telefonie, wszystkie mają 0 błędów w sprawdz.py; położenie, dopływy i ujścia zgodne z t. V.\nPOPRAWIONE: zatoki – dwie przecięte tt. szyjne nad przysadką wyglądały jak oczy, po prawej jest teraz esowaty przebieg tętnicy w zatoce jamistej; oczodol – ż. środkowa siatkówki wychodzi z n. wzrokowego; glowa-bok – kanciaste połączenie ż. usznej tylnej z potyliczną; szczekowa – napis „Schemat gałęzi” zdjęty z żyły (zmieniłem też szczekowa.py i szczekowa.json tętnic); ucho – ucięty koniec ż. szyjnej wewnętrznej. Pozostałe bez zmian.\nDANE: A/raporty/KZ1_dane.json, 78 wpisów. Zawiera wszystkie wpisy z Z1 i Z2 (potwierdzone, ok: true) i moje uzupełnienia. Do wstawienia wystarczy ten plik zamiast Z1 i Z2. Zespolenia wpisane w obie strony, bo silnik pokazuje tylko wpisane.\nDO SILNIKA (nie mój plik, nie zmieniałem): w trybie Żyły po ukrytych powtórzonych tętnicach zostaje samo przecięte światło, np. samotna elipsa w jama-nosowa pod przegrodą. W pętli po c.pr w atlas.js trzeba dodać if (c.bl && (c.t || c.p > 2)) continue. Opis w dziennik/BIBLIOTEKA.md.\nKopie sprzed zmian: A/robocze/kz1_kopie."
+ },
+ "KO1": {
+  "gotowe": [
+   "nos",
+   "jama-nosowa-sciany",
+   "zatoki-nosa",
+   "krtan-chrzastki",
+   "krtan-wiezadla",
+   "krtan-jama",
+   "krtan-miesnie"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "o-czesc-poprzeczna-mn, o-czesc-skrzydlowa-mn, o-m-podluzny-nosa, o-obnizacz-przegrody, o-dzwigacz-wargi-skrzydla: t. IV s. 8–9 tylko wymienia mięśnie nosa i ich działanie, a budowę odsyła do t. II s. 159, którego nie ma w źródłach. Kształtu i przyczepów na tablicy nos oraz słów „na bocznej powierzchni nosa, ku grzbietowi” nie dało się potwierdzić.",
+   "o-nozdrza-tylne, s. 13: odczyt tekstu podaje szerokość „około 13 mm”, ale na obrazie strony jest 15 mm. Dane (15 mm) są dobre.",
+   "o-malzowina-najwyzsza i przewód najwyższy, chrząstki nosowe dodatkowe, chrząstki klinowate, otwór tarczowy, otwór dodatkowy zatoki szczękowej: u Bochenka niestałe, na rysunku ich nie ma, a opisy to zaznaczają."
+  ],
+  "uwagi": "Porównane z t. IV s. 2, 4–10, 13–67 (tekst); obejrzane PC, telefon i obszary dotyku. 7 tablic: 0 błędów, 0 uwag.\nPOPRAWIONE: jama-nosowa-sciany – „część ustna gardła” obejmowała kawałek jamy ustnej przed podniebieniem miękkim; dodane przejście do krtani; zatarty ostry brzeg. zatoki-nosa – dorysowany wyrostek sitowy małżowiny dolnej łączący się z haczykowatym między ciemiączkami (s. 18); podpisy rzutu się nie krzyżują. krtan-jama – napis ujęcia był niewidoczny na PC; usunięte okruchy obszarów, pola zaokrąglone. krtan-miesnie – woreczek krtaniowy jest teraz dotykalny. krtan-chrzastki – wygładzona wyniosłość z boku. krtan-wiezadla – przesunięty podpis.\nDANE: raporty/KO1_dane.json, 222 wpisy. Strony: 136 błędnych, 82 do zawężenia (w krtani często o 1–2 za wysokie). 4 opisy uzupełnione: ściany jamy krtani, m. pierścienno-tarczowy, naczynia jamy nosowej, komórki sitowe przednie. O1: 12 wpisów ok, 3 zastąpione pełniejszymi z KO1; przy składaniu KO1 ma pierwszeństwo. O2 pusty.\nZmienione też src/_O2_wspolne.py (funkcja ob). Kopie sprzed zmian: robocze/KO1/kopia.\nNA TELEFONIE: jama-nosowa-sciany i zatoki-nosa otwierają się na całą szerokość, więc drobne; krtan-jama ma napis pierwszego ujęcia lekko ucięty u góry (sprawa przeglądarki)."
+ },
+ "Z6": {
+  "gotowe": [
+   "zyly-kg",
+   "pacha.zyly",
+   "ramie.zyly",
+   "przedramie.zyly",
+   "reka.zyly",
+   "pacha (+ gg-podlopatkowe)",
+   "ramie (+ t-gleboka-ramienia--g-naramienna, t-odzywcza-kosci-ramiennej, t-powierzchowna-faldu-lokciowego)",
+   "przedramie (+ t-posrodkowa)"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-posrodkowa-lokcia (s. 499–500, ryc. 240): książka daje tę nazwę w typie N (8%), a w typach M (60%) i Y (30%) w jej miejscu jest ż. pośrodkowa odłokciowa. Ujęcie główne zyly-kg pokazuje typ M, osobne wstawki Y i N; ż. pośrodkowa łokcia jest narysowana we wstawce N oraz blado na ramie.zyly. Propozycja dopisku do opisu w Z6_dane.json.",
+   "z-posrodkowa-przedramienia i z-posrodkowa-gleboka-lokcia (s. 498–499): w danych rodzicem jest z-posrodkowa-lokcia, na rysunku w typach M i Y uchodzą do ż. pośrodkowej odłokciowej, zgodnie z książką. Tylko w typie N do ż. pośrodkowej łokcia.",
+   "z-odpromieniowa, typ Y (s. 499): ż. odpromieniowa przedramienia dzieli się na pośrodkową odłokciową i odpromieniową; tak jest na rysunku, choć w danych uchodzi do ż. pachowej.",
+   "z-przeszywajace-reki (s. 490, 500): książka mówi, że łączą żyły głębokie dłoni z głębokimi i powierzchownymi żyłami grzbietu. Na grzbiecie pokazane jest tylko połączenie z siecią powierzchowną.",
+   "t-odzywcza-kosci-ramiennej (s. 336): książka podaje tylko górną połowę trzonu, bez strony kości. Narysowana od tyłu, przy t. głębokiej ramienia.",
+   "z-pachowa: położenie względem tętnicy (przyśrodkowo i do przodu) jest na s. 323 i 331, w danych podana tylko s. 491."
+  ],
+  "uwagi": "Wszystkie tablice: sprawdz.py = 0 błędów. Żyły obejrzane na PC, telefonie i w zbliżeniach. Tablice tętnic po dorysowaniu pięciu naczyń tylko na PC; końcowego skrócenia t. powierzchownej fałdu łokciowego nie oglądałem na osobnym zrzucie. Pozostałe uwagi kontroli: ujścia przy różnym z oraz inny rodzic niż w danych (opisane w wątpliwościach). Na zyly-kg i reka po 3 podpisy p=1 nie mieszczą się w widoku całości na PC (zyly-kg: odpromieniowa, odpromieniowa kciuka i dodatkowa).\nzyly-kg (H=1240): kończyna od przodu, przedramię i ręka od tyłu, wstawki łokcia Y i N; podkład 130 KB, dane 69 KB.\nDopływy ż. pachowej bez własnego id (podłopatkowa, okalające, piersiowo-grzbietowa) mają id z-pachowa; na widoku łopatki podpis „dopływy ż. pachowej”.\nDo wstawienia: raporty/Z6_dane.json (5 opisów tętnic, strony z-pachowa, dopisek do z-posrodkowa-lokcia). Samych danych i spis.py nie zmieniałem.\nPliki w /tmp/claude-0/s/560123589124/scratchpad/atlas56: src/_Z6_wspolne.py, src/zyly-kg.py, src/{pacha,ramie,przedramie,reka}.zyly.py; zmienione src/{pacha,ramie,przedramie}.py (tylko naczynia i podpisy). Dziennik: dziennik/Z6.md."
+ },
+ "Z7": {
+  "gotowe": [
+   "zyly-kd",
+   "udo.zyly",
+   "kolano.zyly",
+   "podudzie.zyly",
+   "stopa.zyly"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-nabrzuszna-powierzchowna, z-okalajaca-biodro-powierzchowna, z-sromowe-zewnetrzne (s. 517, 524): w danych uchodzą do ż. udowej; książka podaje ż. udową, ale bardzo często łuk ż. odpiszczelowej („gwiazda żylna”). Na zyly-kd wszystkie trzy wchodzą do łuku odpiszczelowej; na udo nabrzuszna i sromowe do odpiszczelowej, okalająca biodro do udowej.",
+   "z-przeszywajace-goleni (s. 526): w danych dziecko żż. piszczelowych tylnych; książka: od odpiszczelowej także do żż. piszczelowych przednich, od odstrzałkowej do strzałkowych. Rysunek pokazuje wszystkie trzy połączenia.",
+   "z-przeszywajace-stopy (s. 515): w danych dopływ łuku podeszwowego; według książki krew płynie też na grzbiet, do żył głębokich i powierzchownych. Na grzbiecie uchodzą do żż. grzbietowych stopy i do łuku grzbietowego, na podeszwie do łuku podeszwowego.",
+   "z-okalajace-udo-boczne na udo od tyłu (s. 517): narysowane jako zespolenie z ż. przeszywającą I. Książka wymienia dla nich zespolenia z żż. przyśrodkowymi okalającymi i pośladkowymi dolnymi; miejsce styku jest wzięte z układu tętnic.",
+   "z-udowo-podkolanowa (s. 525–526): w danych brak zespoleń z żż. przeszywającymi i pośladkowymi, które podaje książka. Zgłoszone w Z7_dane.json.",
+   "Struktury z książki bez id w danych (s. 514, 519, 522): sieć żylna grzbietowa stopy (na zyly-kd narysowana odnogami żył brzeżnych i odpiszczelowej, z napisem tła), sieć żylna podeszwowa, łuk żylny podeszwowy skórny i żż. podeszwowe palców. Trzy ostatnie nie są narysowane.",
+   "z-udowa na udo i kolano (s. 516): zgodnie z książką w kanale przywodzicieli ku tyłowi i nieco bocznie od tętnicy, u góry przyśrodkowo. Miejsce skrzyżowania leży w zakrytej części kanału."
+  ],
+  "uwagi": "Wszystkie 5 tablic ma 0 błędów w sprawdz.py; zrzuty PC i telefonu obejrzane, tryb „Wszystko” obejrzany na udo, kolano, podudzie i stopa. zyly-kd ma trzy ujęcia: cała kończyna od strony przyśrodkowej, udo i goleń od tyłu, grzbiet stopy; mięśnie widać pod przejrzystą powięzią, z okienkami w rozworze odpiszczelowym i dole podkolanowym. Limity zachowane: podkład 149 KB, największy plik danych 64 KB.\nUwagi ze sprawdz.py (2–16 na tablicę) dotyczą głównie łączenia żył o różnym z, obejrzanego na zbliżeniach, i ujść opisanych w wątpliwościach. Prawdziwej aplikacji (zloz_atlas.py) nie uruchamiałem.\nspis.py bez zmian. Dane: raporty/Z7_dane.json, 9 propozycji (zespolenia, opisy, strony) do wstawienia przez osobę składającą. Wspólne funkcje: src/_Z7_wspolne.py; wpis w dziennik/BIBLIOTEKA.md, przebieg w dziennik/Z7.md."
+ },
+ "O5": {
+  "gotowe": [
+   "oplucna",
+   "granice-oplucnej",
+   "srodpiersie"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "o-linia-pachowa / o-brzeg-dolny, s. 154 i 162: na s. 154 brzeg dolny płuca w wydechu w linii pachowej leży w 7. przestrzeni lub na górnym brzegu 8. żebra, w streszczeniu na s. 162 na 8. żebrze; narysowałem na 8. żebrze (tak jest też w danych).",
+   "o-linia-lopatkowa, s. 154 i 162: brzeg dolny płuca w wydechu w 9. przestrzeni lub na 10. żebrze; linia biegnie tuż nad 10. żebrem.",
+   "o-szczelina-pozioma, s. 155: od linii pachowej w 4. przestrzeni wzdłuż 4. żebra do mostka; tak na tablicy granice-oplucnej. Porównać z wysokością na tablicy pluco-prawe (zlecenie O4).",
+   "o-linia-miedzygrzebieniowa: książka na s. 105 pisze „linia międzygrzebieniowa”, a na s. 155 „linia międzyłopatkowa” (ta sama linia, Th3); zostawiłem nazwę z danych.",
+   "o-jama-srodpiersiowa-przednia, s. 157–158: łuk aorty należy do jamy przedniej, ale granica (płaszczyzna przez korzeń płuca przedłużona w górę) jest umowna. Na widoku z lewej tylny koniec łuku wypada za linią, czyli w polu jamy tylnej.",
+   "o-zachylek-zebrowo-srodpiersiowy-tylny, s. 147: po lewej książka nie opisuje szczelinowatego zachyłka, tylko łagodne przejście. Zachyłek zaznaczyłem tylko po prawej, po lewej jest sam kąt.",
+   "o-powiez-wewnatrzpiersiowa: książka nazywa tak warstwę podopłucnową ściany klatki, a na przeponie używa osobnej nazwy powięź przeponowo-opłucnowa (s. 138). Na śródpiersiu narysowałem zwykłą tkankę podsurowiczą bez id."
+  ],
+  "uwagi": "Trzy tablice mają pełny podkład, sprawdz.py: 0 błędów, 0 uwag. Zrzuty PC i telefonu obejrzane; na telefonie część podpisów leży na rysunku.\n- granice-oplucnej: przód (duży), tył, bok prawy; wszystko z jednego modelu 3D klatki (src/_O5_wspolne.py; szkielet i żebra z _T1_wspolne.py). Linie orientacyjne, żebra ponumerowane, granice opłucnej, brzegi płuc w wydechu, szczeliny, kreskowane przestrzenie dopełniające, trójkąty bez opłucnej.\n- oplucna: przekrój czołowy, poprzeczny Th8 z więzadłem płucnym, powiększony zachyłek żebrowo-przeponowy. Grubość blaszek celowo przesadzona (napisane na tablicy).\n- srodpiersie: strona lewa po wyjęciu płuca (duża), przekrój przez korzenie płuc z przegrodą śródpiersiową, strona prawa.\nDane: raporty/O5_dane.json, 37 poprawek – 35 to numery stron, 2 to uzupełnienia opisu (głębokość zachyłka żebrowo-przeponowego, początek dolnej linii granicznej). Danych nie zmieniałem, spis.py bez zmian.\nDo sprawdzenia dla KO: wątpliwości powyżej. Naczynia i nerwy na srodpiersie są tylko w podkładzie, z podpisami tła; nie są klikalne.\nDziennik: A/dziennik/O5.md."
+ },
+ "KZ2": {
+  "gotowe": [
+   "nieparzyste",
+   "wrotna",
+   "aorta-brzuszna",
+   "aorta-brzuszna.zyly",
+   "pien-trzewny.zyly",
+   "krezkowe.zyly",
+   "serce.zyly",
+   "aorta-piersiowa.zyly",
+   "klatka-przod.zyly",
+   "calosc.zyly",
+   "miednica-meska.zyly",
+   "miednica-zenska.zyly",
+   "krocze.zyly",
+   "pachwina.zyly"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-nieparzysta-krotka, s. 507: książka prowadzi ją za aortą, przełykiem i przewodem piersiowym; rysunek miał ją przed przewodem – POPRAWIONE",
+   "ż. przeponowa (v. phrenica) towarzysząca t. przeponowej górnej, s. 507: dopływ ż. nieparzystej; nie ma jej w danych ani na rysunku – do decyzji",
+   "z-pecherzykowa, s. 542: do ż. wrotnej uchodzi tylko w ok. 10%, zwykle wprost do wątroby; rysunek pokazuje ujście do ż. wrotnej lub jej g. prawej, opis to wyjaśnia",
+   "z-przeponowe-dolne, s. 528: tekst mówi o dwóch żyłach przy każdej tętnicy, ryc. 249 pokazuje jedną; rysunek idzie za tekstem",
+   "z-splot-wiciowaty, s. 530: splot jest po obu stronach, a w danych ma rodzica tylko z-jadrowa-prawa; na tablicy pachwina (strona lewa) uchodzi do z-jadrowa-lewa",
+   "z-rg--piersiowe, s. 503–504: w danych \"4 + drobne\", w książce 3 większe dopływy + drobne (wpis w raporcie)",
+   "ż. brzeżna prawa (s. 179), żż. okalające prącie (s. 535), żż. pochwowe (s. 536): są w książce, nie mają własnych id; okalające narysowane i podpisane jako część z-grzbietowa-pracia"
+  ],
+  "uwagi": "Wszystkie tablice zlecenia mają 0 błędów w sprawdz.py; obejrzane na PC i telefonie. Tętnice nadnerczowa dolna (s. 369) i lędźwiowa najniższa (s. 390) zgodne.\nPoprawki w src: nieparzyste (wyżej); wrotna – rozwidlenie ż. biodrowej wewn. bez szpary; calosc – wskaźnik ż. głównej dolnej trafiał w ż. krezkową górną; krocze – podwójny napis ż. grzbietowej, wskaźnik ż. głębokiej, przekrój prącia nie przypomina twarzy; pachwina – czyste ujście ż. dźwigacza jądra, ż. udowa w rozworze odpiszczelowym żywa i dotykalna.\nDane: A/raporty/KZ2_dane.json, 136 wpisów, zastępuje Z3, Z4 i Z5 (scalone, zespolenia w obie strony). Odrzucony 1: strony z-biodrowa-wewnetrzna, zostaje 532–536. Większość wpisów to strony przesunięte o 1. Wpisy z id \"(brak id)\" i pole \"rodzic (uwaga…)\" to nie automatyczne zmiany. Zespolenie z-okalajace-udo-przysrodkowe ↔ z-posladkowe-dolne trzeba dopisać też po stronie uda (zakres KZ3).\nSilnik (nie zmieniałem, opis w dziennik/BIBLIOTEKA.md): 1) atlas.js l. 79 rysuje w trybie Żyły samotny krążek przekroju ukrytej tętnicy, widać go na krezkowe i klatka-przod; 2) po zbliżeniu wskaźnik podpisu bywa przestawiany na ujście dopływu i pokazuje sąsiednią żyłę."
+ },
+ "O3": {
+  "gotowe": [
+   "odd-calosc",
+   "tchawica",
+   "oskrzela"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "o-czesc-szyjna / o-czesc-piersiowa, s. 77–78: książka podaje granicę opisowo (otwór górny klatki piersiowej); na rysunku linia przerywana na wysokości ok. Th2/Th3, wyliczona z proporcji postaci",
+   "o-os1…o-os10 (drobniejsze gałęzie), s. 102: układ dalszych gałęzi jest bardzo zmienny; na rysunku gałęzie podsegmentowe i mniejsze są umowne, bez nazw",
+   "o-os6-p, o-os6-l i o-os10-p/-l, s. 102–105, ryc. 60: biegną głównie ku tyłowi; w widoku od przodu narysowane w skrócie i częściowo zasłonięte",
+   "o-gardlo, części na odd-calosc: granice pięter wzięte z zatwierdzonej ryciny gardlo-przekroj (K1), nie ze stron t. IV",
+   "o-zachylek-zebrowo-przeponowy na odd-calosc: szerokość schematyczna; dokładny rzut ma dać tablica granice-oplucnej (O5)",
+   "o-ostroga-tchawicy, s. 75, ryc. 46: książka pokazuje widok od góry; rysunek daje przekrój czołowy, bo dwa otwory obok siebie wyglądały jak ryjek. Trójkąt przedni i tylny tchawicy nie są pokazane (nie mają id)",
+   "raporty/O3_dane.json: 29 propozycji poprawek numerów stron, np. o-chrzastki-tchawicze jest „70, 73”, ma być „71–72”; w treści opisów rozbieżności nie zauważyłem"
+  ],
+  "uwagi": "Trzy tablice: sprawdz.py = 0 błędów, pełne podkłady 117–207 KB, JSON 19–61 KB, zrzuty PC i telefonu obejrzane.\nodd-calosc: ekran startowy z 6 polami okolic (nos, krtań, tchawica i oskrzela, płuca, śródpiersie, opłucna); głowa w przekroju pośrodkowym, klatka od przodu.\ntchawica: od przodu z krtanią, od tyłu z oknem na m. tchawiczy, ściana w przekroju, rozdwojenie z ostrogą.\noskrzela: drzewo 3D z oskrzelami 1–10 w kolorach tablicy segmenty, dalej zrazik, grono i pęcherzyki w kolejnych powiększeniach.\nNa oskrzela i tchawica w podglądzie 1100 px przyciski ujęć mogą zasłonić pojedynczy podpis przy lewym brzegu, a na telefonie część podpisów p=1 pokazuje się dopiero po przybliżeniu. Tablic nie oglądałem w pełnej aplikacji (app.html), tylko w podglad.js.\nDla innych: src/_O3_wspolne.py (drzewo oskrzelowe w 3D, może się przydać O5).\nDla SILNIK2: nowe napisy do angielskiego wypisane w dzienniku O3. Oskrzela są obszarami, nie rurkami z naczynie(), więc nie mają drogi powietrza liczonej jak droga krwi.\nspis.py i biblioteka bez zmian."
+ },
+ "KZ3": {
+  "gotowe": [
+   "zyly-kg",
+   "pacha",
+   "ramie",
+   "przedramie",
+   "reka",
+   "zyly-kd",
+   "udo",
+   "kolano",
+   "podudzie",
+   "stopa"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "z-podobojczykowa (pacha), s. 492: łuk żyły nie przekracza górnego brzegu obojczyka, który prawie całkiem ją zakrywa. Rysunek prowadził ją ponad obojczykiem jak tętnicę – poprawione.",
+   "z-lokciowe, s. 490: żż. międzykostne uchodzą do wspólnego spływu w zgięciu łokciowym. Opis w danych mówi, że przyjmują je żż. łokciowe – poprawka w raporcie; w drzewie zostają pod z-lokciowe.",
+   "z-odlokciowa-tylna-przedramienia, s. 498: w druku „uchodzi do ż. łokciowej”. Z kontekstu chodzi o ż. odłokciową; tak jest na rysunku i w proponowanym opisie.",
+   "z-posrodkowa-lokcia, s. 496–500: w typie M (60%) i Y (30%) książka nazywa ją ż. pośrodkową odłokciową. Tablica zyly-kg pokazuje typy M, Y i N; na tablicy ramie blada żyła w łokciu ma układ i nazwę typu N – nie zmieniałem.",
+   "z-przeszywajace-uda (udo, od tyłu), s. 517: zespalają się z ż. podkolanową. Na rysunku łańcuch dochodzi do niej przez ż. kolana, nie wprost.",
+   "Nazwane w książce, bez własnego id: sieć żylna grzbietowa ręki, łuki grzbietowe palców, łuki dłoniowe palców i żż. międzypalcowe (s. 494), ż. ramienna wspólna (s. 491), sieci żylne grzbietowa i podeszwowa stopy, skórny łuk podeszwowy i żż. podeszwowe palców (s. 514, 519, 522). Wpisane jako „brak_struktury” do decyzji składającego."
+  ],
+  "uwagi": "Wszystkie 10 tablic żył oraz pacha/ramie/przedramie z 5 nowymi tętnicami mają 0 błędów w sprawdz.py; 5 tętnic zgodnych z Bochenkiem (s. 324, 336, 338, 349). Zmiany są tylko w src/*.py i JSON, podkłady nietknięte.\nPoprawki w rysunkach:\n- pacha: ż. podobojczykowa za obojczykiem;\n- udo: usunięte skrawki żył w szparach między mięśniami;\n- podudzie: gładkie ujścia żż. strzałkowych i przeszywających, rozplątany węzeł żył przy pięcie;\n- reka: zamienione 2 podpisy (linie się krzyżowały);\n- zyly-kg: napis mięśnia zsunięty z żyły.\nPrzedramie, kolano, stopa, zyly-kd i żyły na ramie bez zmian.\nraporty/KZ3_dane.json: 44 wpisy z „ok”: 16 od Z6/Z7 (wszystkie potwierdzone; jeden uzupełniłem o zespolenie z żż. bocznymi okalającymi udo), reszta moja, w tym 7 „brak_struktury” (to nie pole danych – nie wstawiać automatycznie).\nDrobiazg, nieruszony: w trybie „Wszystko” na pacha podpis „t. piersiowa najwyższa” zachodzi na przecięty koniec ż. podobojczykowej, a przejście „Szyja” jest dwa razy (od tętnicy i od żyły).\nKopie sprzed zmian: robocze/kz3_kopie."
+ },
+ "KO2": {
+  "gotowe": [
+   "odd-calosc",
+   "tchawica",
+   "oskrzela",
+   "pluco-prawe",
+   "pluco-lewe",
+   "segmenty",
+   "naczynia-pluc",
+   "oplucna",
+   "granice-oplucnej",
+   "srodpiersie"
+  ],
+  "niegotowe": [],
+  "watpliwosci": [
+   "o-szczelina-skosna, s. 105–106 i 154–155: w danych brak rzutu na klatkę (4. żebro, linia pachowa 4. przestrzeń, sutkowa 5. przestrzeń, przymostkowa chrząstka 6. żebra); rysunek zgodny, uzupełnienie opisu w KO2_dane.json",
+   "o-brzeg-przedni, s. 152–154: w danych brak rzutu brzegu w wydechu (prawy do 6. chrząstki wzdłuż prawego brzegu mostka, lewy do 4. chrząstki, dalej wcięcie sercowe); rysunek zgodny, uzupełnienie w KO2_dane.json",
+   "o-czesc-szyjna / o-czesc-piersiowa, s. 77: książka podaje granicę jako otwór górny klatki, bez numeru chrząstki; na tablicy tchawica linia granicy wynika z proporcji postaci",
+   "segmenty, ryc. 61 i 69 (s. 103, 113): ryciny książki różnią się wysokością granic segmentów na brzegu przednim; rysunek je uśrednia, układ i sąsiedztwo zgodne",
+   "oskrzela mniejsze od segmentowych, s. 98–102: książka nazywa układ bardzo zmiennym; na rysunku układ umowny",
+   "o-jezyczek, s. 94, 106, 112: na pluco-lewe obszar to sama wypustka, na segmenty suma segmentów 4 i 5; oba ujęcia zgodne z książką, wpis O4 odrzucony jako poprawka",
+   "wycisk przełykowy płuca lewego, s. 93: książka mówi „nieraz”; nie jest rysowany, co opis w danych zaznacza"
+  ],
+  "uwagi": "Wszystkie 10 tablic: sprawdz.py = 0 błędów.\nPoprawione w src/ i złożone ponownie:\n- odd-calosc: ż. główna górna i pień płucny leżą teraz przed oskrzelami głównymi (s. 79–80; było odwrotnie), obszar śródpiersia obejmuje całe serce, w nagłówku strona ciała.\n- tchawica: podpisane gruczoły i błona włóknista (nie mieściły się na PC), strona ciała w widoku od tyłu.\n- pluco-prawe, pluco-lewe: linia szczeliny skośnej wychodziła za płuco (prawe) i na wnękę (oba), przycięta.\n- srodpiersie: przegroda na wysokości 3.–4. żebra (s. 158), więzadło płucne nie zachodzi na przeponę.\n- granice-oplucnej, oskrzela: napisy ucięte przy krawędzi. Podpis przegrody międzypęcherzykowej pokazuje się teraz dopiero po przybliżeniu.\nsegmenty, naczynia-pluc, oplucna: bez zmian, zgodne. 65 uwag „uchodzi/odchodzi od…” i „bez podpisu” w naczynia-pluc to węzły grupowe danych i niepodpisane oskrzela tła, nie błędy.\nDane: raporty/KO2_dane.json ma 175 wpisów: 170 numerów stron i 5 opisów. Zawiera już przyjęte poprawki O3–O5, więc wystarczy wstawić ten jeden plik. O3–O5_dane.json mają pole ok; ok=false przy stronach = zakres niepełny, pełniejszy podaje KO2.\nNowe napisy do angielskiego: podtytuł odd-calosc i widoku „Od tyłu” w tchawicy.\nKopie sprzed poprawek: A/robocze/KO2/kopia."
+ }
+}

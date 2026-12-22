@@ -1908,7 +1908,7 @@ function ntColl(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),one=U.length===1&&s._a.len
 function ntAllBtn(c,s){var L=ntColl(c,s);if(!L.length)return '';var open=L.every(function(x){return NTPK[x]});
   return '<button class="ntpk ntall" data-act="ntpeekall" data-v="'+esc(c.id+'/'+s.id)+'" aria-expanded="'+(open?'true':'false')+'"><span>'+(open?'Zwiń wszystkie':'Rozwiń wszystkie')+'</span>'+CHEV+'</button>'}
 function ntPeekBtn(key,open){return '<button class="ntpk" data-act="ntpeek" data-v="'+esc(key)+'" aria-expanded="'+(open?'true':'false')+'"><span>'+(open?'zwiń':'pokaż')+'</span>'+CHEV+'</button>'}
-/* „W atlasie” przy tytule o tętnicy: NAPP['mapa-tetnic'].zNazwy(tytuł) → naczynie albo tablica (kliknięcie obsługuje osadzenie atlasu: data-atlas) */
+/* „W atlasie” przy tytule o naczyniu albo narządzie: NAPP['mapa-tetnic'].zNazwy(tytuł) → struktura albo tablica (kliknięcie obsługuje osadzenie atlasu: data-atlas) */
 function ntAtl(t){var a=NAPP['mapa-tetnic'],i=t&&a&&a.zNazwy?a.zNazwy(t):null;return i?'<button class="ntpk ntatl" data-atlas="'+esc(i)+'"><span>W atlasie</span></button>':''}
 function ntSec(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),st=ntSt(c,s),one=U.length===1&&s._a.length===1,h='';NTAC={c:c,s:s,seen:{}};
   if(one)h=ntBody(U[0].b);

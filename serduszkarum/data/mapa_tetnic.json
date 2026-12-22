@@ -1642,13 +1642,15 @@
                 "id": "t-gleboka-ramienia--g-naramienna",
                 "n": "g. naramienna",
                 "la": "r. deltoideus",
-                "s": "336"
+                "s": "336",
+                "i": "Odchodzi w pobliżu początku t. głębokiej ramienia (albo z t. ramiennej lub t. pobocznej łokciowej górnej). Pod m. kruczo-ramiennym i dwugłowym biegnie poprzecznie w bok, krzyżując od przodu kość ramienną; do m. naramiennego i ramiennego."
                },
                {
                 "id": "t-odzywcza-kosci-ramiennej",
                 "n": "t. odżywcza kości ramiennej",
                 "la": "a. nutricia humeri",
-                "s": "336"
+                "s": "336",
+                "i": "Cienka; z t. głębokiej ramienia na wysokości górnej połowy trzonu (czasem z t. ramiennej lub gałązki mięśniowej). Wnika do kanału odżywczego: trzon kości i szpik. Często są dwie."
                }
               ],
               "s": "336"
@@ -1870,7 +1872,11 @@
                     "id": "t-posrodkowa",
                     "n": "t. pośrodkowa",
                     "la": "a. mediana",
-                    "s": "349"
+                    "s": "349",
+                    "i": "Cienka, różnej długości; z t. międzykostnej przedniej, czasem z międzykostnej wspólnej lub t. łokciowej. Towarzyszy n. pośrodkowemu: najpierw po jego łokciowej stronie, potem do przodu od niego. Często tylko gałąź mięśniowa dla zginacza powierzchownego palców; czasem (10–15%) sięga dłoni i łączy się z łukiem dłoniowym powierzchownym.",
+                    "zesp": [
+                     "luk-dloniowy-powierzchowny"
+                    ]
                    }
                   ]
                  },
@@ -1932,7 +1938,8 @@
               "id": "t-powierzchowna-faldu-lokciowego",
               "n": "t. powierzchowna fałdu łokciowego",
               "la": "a. plicae cubiti superficialis",
-              "s": "338"
+              "s": "338",
+              "i": "Z końcowego odcinka t. ramiennej ku dołowi na zginacze przedramienia. Według niektórych pozostałość silnej t. powierzchownej przedniej przedramienia niższych ssaków."
              }
             ]
            },
@@ -1940,7 +1947,8 @@
             "id": "gg-podlopatkowe",
             "n": "gg. podłopatkowe",
             "la": "rr. subscapulares",
-            "s": "324"
+            "s": "324",
+            "i": "Drobne i zmienne tętniczki ze środkowego odcinka t. pachowej (za m. piersiowym mniejszym); do m. podłopatkowego oraz tkanki łącznej, tłuszczowej i węzłów chłonnych jamy pachowej."
            }
           ]
          }
@@ -2092,7 +2100,8 @@
                 "s": "368",
                 "i": "Od początkowej części t. przeponowej dolnej do górnego brzegu nadnercza; często kilka tętniczek zamiast jednej.",
                 "zesp": [
-                 "t-nadnerczowa-srodkowa"
+                 "t-nadnerczowa-srodkowa",
+                 "t-nadnerczowa-dolna"
                 ]
                }
               ],
@@ -2130,7 +2139,8 @@
               "s": "369",
               "i": "Z bocznej ściany aorty, zwykle między początkiem pnia trzewnego a t. krezkowej górnej. Biegnie na odnodze przepony do przyśrodkowego brzegu nadnercza; prawa dłuższa, za ż. główną dolną.",
               "zesp": [
-               "t-nadnerczowa-gorna"
+               "t-nadnerczowa-gorna",
+               "t-nadnerczowa-dolna"
               ]
              },
              {
@@ -2146,7 +2156,12 @@
                 "id": "t-nadnerczowa-dolna",
                 "n": "t. nadnerczowa dolna",
                 "la": "a. suprarenalis inferior",
-                "s": "369"
+                "s": "369",
+                "i": "Z t. nerkowej; stromo ku górze wzdłuż odnogi przepony do nadnercza, gdzie rozgałęzia się i zespala z pozostałymi tt. nadnerczowymi.",
+                "zesp": [
+                 "t-nadnerczowa-gorna",
+                 "t-nadnerczowa-srodkowa"
+                ]
                }
               ]
              },
@@ -2440,7 +2455,11 @@
               "id": "t-ledzwiowa-najnizsza",
               "n": "t. lędźwiowa najniższa",
               "la": "a. lumbalis ima",
-              "s": "390"
+              "s": "390",
+              "i": "Parzysta gałąź t. krzyżowej pośrodkowej; na 5. kręgu lędźwiowym, jak pozostałe tt. lędźwiowe, tylko słabsza. Oddaje gałąź grzbietową i rdzeniową. Zespala się z gałęzią lędźwiową t. biodrowo-lędźwiowej.",
+              "zesp": [
+               "t-biodrowo-ledzwiowa"
+              ]
              }
             ]
            },
@@ -2477,7 +2496,8 @@
                   "s": "398–399",
                   "zesp": [
                    "tt-ledzwiowe",
-                   "t-okalajaca-biodro-gleboka"
+                   "t-okalajaca-biodro-gleboka",
+                   "t-ledzwiowa-najnizsza"
                   ]
                  },
                  {

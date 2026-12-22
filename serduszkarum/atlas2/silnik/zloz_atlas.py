@@ -150,7 +150,7 @@ def main():
     rap.append('tablice: %d gotowych (tętnice %d, żyły %d, oddechowy %d); brak podkładu: %s' % (len(T), ile('t'), ile('z'), ile('o'), ', '.join(dane['plan']) or 'żadnej'))
     rap.append('warstwy zaplanowane, których nie ma: %s' % (', '.join(t+KONC[u][:-5] for t, q in sp['tablice'].items() for u in q.get('u', 't') if u not in T.get(t, {})) or 'żadne'))
     rap.append('pliki atlas/: %d, razem %.1f MB; dane pomocnicze %.0f KB' % (len(ma), sum(os.path.getsize(W+'/atlas/'+f) for f in ma)/1048576, len(zwarty(dane).encode())/1024))
-    rap.append('angielski: %d nazw, brak: %s; napisy tła bez angielskiego: %d' % (len(en), brak or 'żadnej', len({q['la'] for t, u, j in war for q in j['tlop'] if q.get('la')}-set(tl))))
+    rap.append('angielski: %d nazw, brak: %s; napisy tła bez angielskiego: %s' % (len(en), brak or 'żadnej', '; '.join(sorted({q['la'] for t, u, j in war for q in j['tlop'] if q.get('la')}-set(tl))) or 'żadne'))
     for u, nn in (('t', 'tętnice'), ('z', 'żyły'), ('o', 'oddechowy')):
         nz = [i for i, n in D.items() if n['ukl'] == u and not n['gr'] and n.get('typ') not in ('serce', 'kolo') and i not in ix and i not in sp['grupy']]
         rap.append('%s bez rysunku: %d%s' % (nn, len(nz), ' ('+', '.join(nz[:12])+('…' if len(nz) > 12 else '')+')' if nz else ''))

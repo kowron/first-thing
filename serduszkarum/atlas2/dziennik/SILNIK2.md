@@ -1,0 +1,14 @@
+- 17:52 start SILNIK2, przeczytane plany i biblioteka
+- 17:56 lib/atlaslib.py rozszerzona (zyla, towarzyszace, splot, obszar, linia, znak, zestaw, zyly()); kopia starej lib w robocze/lib_przed_zylami. Teraz spis.py, sprawdz.py, podglad, silnik minimalny, KONTRAKT_2
+- 18:00 KONTRAKT_2.md gotowy, próbki reka.zyly i wzor.odd działają, sprawdz.py/spis.py/podglad.js obsługują 3 układy. CZĘŚĆ 1 zamknięta; dalej test splotu, potem CZĘŚĆ 2 (app.js)
+- 18:01 splot poprawiony (naturalna siatka w jednym kawałku); zaczynam CZĘŚĆ 2 – czytam app.js
+- 18:04 zloz_atlas.py: 3 układy, miniatury żył; atlas.js: tryb (at.uklad), pasek przejść na telefonie, przygaszenie wokół obszaru. Teraz app.js (kopia silnika sprzed zmian: robocze/silnik_przed_zylami)
+- 18:07 app.js/app.css: trzy układy + Wszystko działają (app.html?u=v|o|all); dalej: telefon, osadzenie.js, latki, testy.js, angielski, zNazwy
+- 18:09 osadzenie.js przepisane (bez starego atlasu, zNazwy dla żył i oddechowego), latki.py + wstaw_do_R.sh usuwają stary z budowy, proba_site składa się (2,4 MB). Teraz test_strony.js, testy.js
+- 18:13 testy.js rozszerzone (układy, stos obszarów, stan), --szybko --jeden prawie zielone (czeka udo.zyly). Dalej test_strony.js, wygląd pluco/krtan, angielski en_dod
+- 18:15 test_strony.js OK, zNazwy poprawione, angielski 925/925 (en_dod.json, własne z ~). Dalej: przegląd wyglądu nowych tablic, pełne testy, osadz.md
+- 18:16 osadz.md nowe; pełne testy w tle → robocze/testy_pelne.txt; dalej: poprawki po testach, przegląd kolejnych tablic, FUNKCJE.md
+- 18:21 pełne testy: 340 OK, 1 potknięcie testu na 320 px (poprawione). Dalej: przegląd wyglądu gotowych tablic w aplikacji
+- 18:22 wstaw_do_R.sh sprawdzony na kopii repo (USUN_STARY=1 też), kopia usunięta; test_strony
+- 18:28 poprawki po testach (pasek, ukryj z Z4, en dla napisów tła = 0 braków, pola bez tablic ukryte); ostatni pełny przebieg testów → robocze/testy_pelne.txt
+- 18:39 KONIEC SILNIK2. testy.js: pełny przebieg 346 OK, jedyny błąd (pomiar kadru dla „układ oddechowy” na kilku ujęciach) poprawiony w teście, potem --szybko --jeden = 96/96 OK; test_strony.js OK; R nietknięte. Zostało osobie składającej: po komplecie tablic testy.js, zloz_atlas.py --strona, test_strony.js, wstaw_do_R.sh (osadz.md). Tablica „wzor” powstaje na żądanie z src/_wzor_odd.py (nie trafia do atlasu).

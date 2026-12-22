@@ -35,7 +35,8 @@ function zloz(warstwy, tryb) {
     const w = warstwy[u], zy = zywe.includes(u), bl = !zy && tryb === 'z' && u === 't'; if (!zy && !bl) { continue; }
     const p = T.nacz.length, id = q => q && [q[0] + p, q[1]];
     for (const c of w.nacz) T.nacz.push({...c, uk: u, ...(bl ? {bl: 1} : {}), ...(c.od ? {od: id(c.od)} : {}), ...(c.do ? {do: id(c.do)} : {})});
-    if (zy) { T.podp.push(...w.podp); for (const k of ['obsz', 'lin', 'pkt']) T[k].push(...(w[k] || []).map(c => ({...c, uk: u}))); Object.assign(T.zest, w.zest); for (const d of w.przej) if (!T.przej.some(q => q.t === d.t && Math.hypot(q.x - d.x, q.y - d.y) < 60)) T.przej.push(d); }
+    if (zy) { T.podp.push(...w.podp); for (const k of ['obsz', 'lin', 'pkt']) T[k].push(...(w[k] || []).map(c => ({...c, uk: u}))); Object.assign(T.zest, w.zest); for (const d of w.przej) if (!T.przej.some(q => q.t === d.t && Math.hypot(q.x - d.x, q.y - d.y) < (tryb === 'w' ? 140 : 60))) T.przej.push(d); }
+    if (u === tryb) T.tlop = T.tlop.filter(q => !w.tlop.some(d => d.n === q.n));   // ten sam napis z oglądanego układu ma pierwszeństwo
     for (const d of w.tlop) if (!T.tlop.some(q => q.n === d.n) && !(warstwy.z && zywe.includes('z') && (warstwy.z.ukryj || []).includes(d.n))) T.tlop.push(d);   // „ukryj”: napis tła z tablicy tętnic, który w żyłach ma prawdziwy podpis
   }
   if (tryb === 'w' && zywe.length > 1) { const L = zywe.map(u => warstwy[u].podp), R = []; for (let i = 0; i < Math.max(...L.map(l => l.length)); i++) for (const l of L) if (l[i]) R.push(l[i]); T.podp = R; }
@@ -76,7 +77,7 @@ function Atlas2(korzen, o) {
         const cie = Math.max(...c.r) < 1.7; if (!c[pole_] || (kl === 'ci' && (c.g || cie || c.bl)) || (c.bl && (c.t || c.p > 2 || kl === 'sw' || kl === 'zk'))) continue;
         const p = sv('path', {d: c[pole_], class: kl + ' ' + (c.u || 'a') + (c.g || 0) + (c.t ? ' tl' : '') + (c.bl ? ' bl' : '') + (c.p > 2 ? ' dr3' : '') + (cie ? ' cie' : '')}); p._i = c.i; g.append(p);
       }
-      for (const c of cz) for (const [px, py, r, kat, kolo] of c.pr || []) {
+      for (const c of cz) if (!(c.bl && (c.t || c.p > 2))) for (const [px, py, r, kat, kolo] of c.pr || []) {
         const e = sv('g', {transform: `translate(${px * 10} ${py * 10}) rotate(${kat})`, class: 'pr ' + (c.u || 'a') + (c.g || 0) + (c.t ? ' tl' : '') + (c.bl ? ' bl' : '')});
         e.append(sv('ellipse', {rx: r * (kolo ? 9.6 : 5), ry: r * 9.6, class: 'sc'}), sv('ellipse', {rx: r * (kolo ? 6 : 2.8), ry: r * 6, class: 'lu'})); e._i = c.i; g.append(e);
       }
@@ -144,7 +145,7 @@ function Atlas2(korzen, o) {
       const wazny = w0 < 0, maly = !!q.f; if (q.kl === 'pj' && waski()) { q.wid = false; q.b.classList.remove('w'); continue; } let ok = q.p <= pr + (maly ? 1 : 0) || wazny;
       if (q.id && ukryte && ukryte.has(q.id)) ok = false;
       if (wyb && !wazny && q.id && pr < 3 && !maly) ok = false;
-      q.c = q.d.c; if (ok && wazny && q.c && !wKadrze(q.c)) { let nd = 1e9; for (const c of czesci) if (c.id === q.id && (!q.d.w || c.w === q.d.w)) for (let i = 0; i < c.pr2.length; i += 2) { const t = [c.pr2[i], c.pr2[i + 1]], d = Math.hypot(t[0] * k + x - W / 2, t[1] * k + y - H / 2); if (d < nd && wKadrze(t)) { nd = d; q.c = t; } } }   // ważny podpis przechodzi na widoczny odcinek
+      q.c = q.d.c; if (ok && wazny && q.c && !wKadrze(q.c)) { let nd = 1e9; for (const c of czesci) if (c.id === q.id && (!q.d.w || c.w === q.d.w)) for (let i = c.pr2.length > 12 ? 4 : 0; i < c.pr2.length; i += 2) { const t = [c.pr2[i], c.pr2[i + 1]], d = Math.hypot(t[0] * k + x - W / 2, t[1] * k + y - H / 2); if (d < nd && wKadrze(t)) { nd = d; q.c = t; } } }   // ważny podpis przechodzi na widoczny odcinek
       const cx = q.c && q.c[0] * k + x, cy = q.c && q.c[1] * k + y; if (ok && q.c && q.kl !== 'po' && !wKadrze(q.c)) ok = false;   // naczynie poza ekranem – nie podpisuj
       if (ok) {
         const X0 = q.d.x * k + x, Y0 = q.d.y * k + y, zw = q.dk === 'p' ? -q.w : q.dk === 's' ? -q.w / 2 : 0, proby = [[X0, Y0, zw]]; ok = false;
