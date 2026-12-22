@@ -89,7 +89,7 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 Z działów korzystają już inni, więc nowy wygląd ma się pojawić dopiero razem z rycinami, bez zapowiedzi. Publikować po dużych porcjach pracy (umownie co 8 skończonych agentów), nie po każdej zmianie.
 1. ✅ zrobione 22.12.2026 rano. **Po serii 1 (19 agentów):** sama poprawiona merytoryka, nowe pytania „analogiczne” i poprawki techniczne. Bez nowego wystroju Brzuszka, bez nowej świątecznej strony wstępnej i bez nowych rycin, nawet jeśli są już gotowe.
 2. **Po serii 2:** 40 starych rycin narysowanych od nowa + nowy wystrój Brzuszka (zwycięzca konkursu) + nowa strona wstępna Ciałka.
-3. **Po serii 3:** reszta nowych rycin (50).
+3. **Seria 3:** 50 nowych rycin na 8 agentach. Zgoda użytkownika z 22.12: ruszają po resecie limitu o 12:40, ale dopiero gdy druga aktualizacja jest opublikowana. Potem trzecia publikacja.
 - **Wybór użytkownika (22.12.2026): wystrój B „Wycinanka ludowa”.** Dokańczanie i łączenie: `wystroj/BF` (prototyp B + dodatki N, L, W składane przez `zloz.py`).
 - Prywatny podgląd czterech wersji wystroju (A, B, C, D) i strony świątecznej: https://claude.ai/artifact/NdqUw9qFsfGtDiwNEBEamo (osobna strona, tylko dla użytkownika; nie udostępniać).
 - Podglądy nowego wyglądu pokazywać tylko użytkownikowi, prywatnie; do publicznego Ciałka nie trafiają przed serią 2.
