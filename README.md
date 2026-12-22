@@ -82,15 +82,10 @@ i `npm run build`.
 
 Preparaty pochodzą z książki „Przewodnik do ćwiczeń z histologii. Semestr I”
 (M. Brzozowa-Zasada, M. Michalski, Ł. Mielańczyk, A. Piecuch; Śląski Uniwersytet Medyczny
-w Katowicach; licencja CC BY 4.0): 8 zajęć (rozdziały „Ćwiczenie 1–8”), 33 preparaty
-(Ryc. 1–34) i 100 zdjęć. Jeden wpis w `src/dane/preparaty.ts` to jedna rycina (wyjątek:
-dwie ryciny rdzenia kręgowego są jednym wpisem); opis zdjęcia to numer ryciny i strona
-książki (np. „Ryc. 1a, s. 13”). Zdjęcia są wycięte z książki bez podpisów rycin, ale
-z opisami struktur, które autorzy nanieśli na zdjęcie.
-
-Licencja wymaga podania autorów. Robi to notka „Skąd są zdjęcia” na dole Atlasu
-(`src/ekrany/Atlas.tsx`) i podpis pod zdjęciem (`NAZWY_ZRODEL` w `src/dane/typy.ts`): nie
-usuwaj ich, a zdjęciom z innego źródła dodaj własny podpis w obu miejscach.
+w Katowicach; licencja CC BY 4.0): 8 zajęć (rozdziały „Ćwiczenie 1–8”), 34 preparaty
+(Ryc. 1–34) i 100 zdjęć. Jeden wpis w `src/dane/preparaty.ts` to jedna rycina; opis
+zdjęcia to numer ryciny i strona książki (np. „Ryc. 1a, s. 13”). Zdjęcia są wycięte
+z książki bez podpisów rycin, ale z opisami struktur, które autorzy nanieśli na zdjęcie.
 
 Obrazy preparatów są trzymane poza repozytorium (`public/preparaty/*/` jest w `.gitignore`),
 dopóki nie zapadnie decyzja w sprawie praw do nich. Po świeżym `git clone` zdjęć więc nie

@@ -1,4 +1,4 @@
-import { memo, type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { tekstHtml } from '../fiszki/html';
 import { numerTalii } from '../fiszki/opis';
@@ -17,6 +17,8 @@ type Props = {
   odwrocona: boolean;
   /** Kliknięcie w kartę odwraca ją (skrót dla myszy i dotyku; klawiatura ma przycisk i spację). */
   onOdwroc: () => void;
+  /** Kierunek wyjścia po oznaczeniu: na stos „umiem” albo „jeszcze nie”. */
+  wyjscie?: 'umiem' | 'nie' | null;
   /** Mała karta na Starcie. */
   maly?: boolean;
   className?: string;
@@ -49,7 +51,7 @@ function Rog({ talia, dolny = false }: { talia: Talia; dolny?: boolean }) {
  * z odpowiedzią. Strona niewidoczna jest wyłączona (inert), więc czytnik ekranu i klawiatura
  * widzą zawsze tylko tę, która jest na wierzchu.
  */
-export const Fiszka = memo(function Fiszka({ karta, odwrocona, onOdwroc, maly = false, className = '' }: Props) {
+export function Fiszka({ karta, odwrocona, onOdwroc, wyjscie = null, maly = false, className = '' }: Props) {
   // Numer w rogu, barwnik i wzór są z rozdziału karty, także w nauce całego kolokwium.
   const talia = taliaKarty(karta);
   let przod;
@@ -105,7 +107,9 @@ export const Fiszka = memo(function Fiszka({ karta, odwrocona, onOdwroc, maly = 
 
   return (
     <div
-      className={`fiszka fiszka--${karta.rodzaj}${maly ? ' fiszka--mala' : ''}${odwrocona ? ' fiszka--odwrocona' : ''} ${className}`}
+      className={`fiszka fiszka--${karta.rodzaj}${maly ? ' fiszka--mala' : ''}${odwrocona ? ' fiszka--odwrocona' : ''}${
+        wyjscie ? ` fiszka--wyjscie-${wyjscie}` : ''
+      } ${className}`}
       style={{ '--barwa': barwaTalii(talia) } as CSSProperties}
       onClick={onOdwroc}
     >
@@ -120,4 +124,4 @@ export const Fiszka = memo(function Fiszka({ karta, odwrocona, onOdwroc, maly = 
       </div>
     </div>
   );
-});
+}

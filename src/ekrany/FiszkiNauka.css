@@ -97,104 +97,19 @@
   width: 100%;
 }
 
-/*
- * Karta na wierzchu, następna pod nią i te, które jeszcze lecą na stos. Przesuwaniem zajmuje się
- * usePrzesuwanie.ts: zmienia tylko `transform` i `opacity`.
- */
 .nauka__karta {
+  position: relative;
   width: 100%;
   border-radius: var(--r-karta);
-  user-select: none;
-  -webkit-user-select: none;
-  -webkit-touch-callout: none;
-  /* Raz, gdy karta pojawia się w talii. Gdy przechodzi na wierzch, jest już widoczna i nie miga. */
+  cursor: pointer;
+  /* Następna karta już leżała pod spodem, więc tylko odsłania treść. */
   animation: karta-wejscie 180ms ease-out;
-}
-
-.nauka__karta img {
-  -webkit-user-drag: none;
-}
-
-.nauka__karta--teraz {
-  position: relative;
-  z-index: 2;
-  cursor: grab;
-  /* Przeglądarka przewija tylko w pionie; ruch w bok należy do karty. */
-  touch-action: pan-y;
-  touch-action: pan-y pinch-zoom;
-  will-change: transform;
-}
-
-.nauka__karta--teraz .fiszka {
-  cursor: inherit;
-}
-
-.nauka__karta--ciagnieta {
-  cursor: grabbing;
 }
 
 @keyframes karta-wejscie {
   from {
     opacity: 0;
   }
-}
-
-/* Czeka pod spodem, przycięta do bieżącej karty. Widać ją dopiero, gdy tamta się odsunie. */
-.nauka__karta--nastepna {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.nauka__karta--nastepna .fiszka__strona {
-  box-shadow: none;
-}
-
-.nauka__karta--odchodzi {
-  pointer-events: none;
-}
-
-/* Co się stanie po puszczeniu: ta sama plakietka co „Dobrze” i „Pudło” w grze. */
-.nauka__znak {
-  position: absolute;
-  top: 22px;
-  z-index: 3;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 20px 14px 16px;
-  border-radius: 14px;
-  color: #fff;
-  font-size: 1.625rem;
-  font-weight: 800;
-  font-variation-settings: var(--rzezba);
-  letter-spacing: -0.02em;
-  line-height: 1;
-  white-space: nowrap;
-  opacity: 0;
-  pointer-events: none;
-  transition:
-    opacity 160ms,
-    transform 160ms;
-}
-
-.nauka__karta--ciagnieta .nauka__znak {
-  transition: none;
-}
-
-/* Karta jedzie w prawo, więc na ekranie najdłużej zostaje jej lewy róg, i odwrotnie. */
-.nauka__znak--umiem {
-  left: 20px;
-  background: var(--trawa);
-  transform: rotate(-7deg) scale(0.8);
-}
-
-.nauka__znak--nie {
-  right: 20px;
-  background: var(--eozyna);
-  transform: rotate(7deg) scale(0.8);
 }
 
 /* Karty, które jeszcze czekają: krawędzie spod wierzchniej karty. */
@@ -223,6 +138,14 @@
   box-shadow: none;
 }
 
+/* Lot na stos: cel (--lot-…) wylicza komponent. */
+.nauka__karta--leci {
+  z-index: 5;
+  pointer-events: none;
+  transform: translate(var(--lot-x, 0), var(--lot-y, 0)) scale(var(--lot-skala, 0.3));
+  transition: transform 330ms cubic-bezier(0.45, 0, 0.35, 1);
+}
+
 .kupka {
   grid-row: 2;
   display: grid;
@@ -242,7 +165,6 @@
 }
 
 .kupka__karty {
-  transition: scale 160ms ease-out;
   position: relative;
   width: 100%;
   aspect-ratio: 780 / 470;
@@ -319,15 +241,6 @@
 
 .nauka__umiem .klawisz {
   background: rgb(0 0 0 / 0.18);
-}
-
-.nauka__stan strong {
-  font-weight: 700;
-  color: var(--lisc);
-}
-
-.nauka__dotyk {
-  display: none;
 }
 
 .nauka__stan {
@@ -563,7 +476,7 @@
   .nauka__stol {
     gap: 14px;
     padding: 2px var(--margines) 10px;
-    --wysokosc-fiszki: clamp(300px, calc(100dvh - 252px), 560px);
+    --wysokosc-fiszki: clamp(300px, calc(100dvh - 272px), 520px);
   }
 
   /* Długa odpowiedź przewija się pod przyciskami; one zostają na miejscu. */
@@ -579,33 +492,12 @@
     background: var(--stol);
   }
 
-  /* Na telefonie kartę się przesuwa, więc przyciski są tylko dodatkiem: niższe i bez ciemnych plam. */
   .nauka__akcje .przycisk {
-    min-height: 50px;
     padding: 0 10px;
-    background: rgb(255 255 255 / 0.62);
-    font-size: 1rem;
-  }
-
-  .nauka__pokaz {
-    color: var(--lisc);
-  }
-
-  .nauka__umiem {
-    color: var(--trawa);
-  }
-
-  .nauka__znak {
-    top: 18px;
-    font-size: 1.5rem;
   }
 
   .nauka__klawisze {
     display: none;
-  }
-
-  .nauka__dotyk {
-    display: inline;
   }
 
   .koniec-sesji {
@@ -630,9 +522,5 @@
 @media (hover: none) {
   .nauka__klawisze {
     display: none;
-  }
-
-  .nauka__dotyk {
-    display: inline;
   }
 }
