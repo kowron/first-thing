@@ -48,3 +48,15 @@ Obok dużego człowieka jest przycisk **„Plansze”** – 8 gotowych, pięknie
 1 Głowa i szyja (t. szyjna zewnętrzna, szczękowa) · 2 Mózgowie i oko (szyjna wewnętrzna, oczna, koło tętnicze, kręgowa) · 3 Serce i klatka piersiowa · 4 Brzuch (pień trzewny, krezkowe, nerkowe) · 5 Miednica i krocze (♀/♂) · 6 Kończyna górna · 7 Kończyna dolna · 8 Ręka i stopa.
 Plansza = ujęcie główne + 1–3 mniejsze ujęcia obok (np. od przodu, od tyłu, zbliżenie, narząd odsłonięty), z dobranym kierunkiem, warstwami (co widać z mięśni, kości, narządów), pełnym kompletem podpisów i tytułem; wszystko z tego samego modelu 3D i w tym samym stylu. Każda tętnica i podpis klikalne: wybór zaznacza ją we wszystkich ujęciach i daje „Pokaż na człowieku” (płynny powrót do 3D) oraz oba schematy. Działają Numerki, Sprawdź się, ŁAC/ANG, noc/dzień, telefon (ujęcia jedno pod drugim lub przesuwane w bok). Wejście: ekran z ośmioma miniaturami.
 Kod: osobny moduł `silnik/plansze3d.js` + `plansze3d.css` (zlecenie PLANSZE); SKŁADANIE podpina go w panelu.
+
+## ZASADA UŻYTKOWNIKA (22:26): każda tętnica wymieniona w wymieniance MUSI być narysowana
+Sprawdzian: `python3 spr_wym.py` (karty wymienianki ↔ drzewo ↔ narysowane). Przed publikacją ma nie być ani jednej brakującej. Stan z 22:27: 173 narysowane, 13 czeka na region miednica, a tych nie ma jeszcze ani w danych, ani na rysunku – trzeba dodać węzły (nazwa i łacina jak na karcie, opis i strony z Bochenka) i narysować:
+| karta | do dodania (proponowane id) | kto |
+|---|---|---|
+| Pień płucny (s. 238–239) | pien-plucny, t-plucna-prawa, t-plucna-lewa (osobny korzeń: z komory prawej; krew odtlenowana – kolor niebieski, nie czerwony) | KONTROLA-2 |
+| T. ramienna | t-ramienna--gg-miesniowe | KONTROLA-2 |
+| T. tarczowa górna (s. 286–287) | t-tarczowa-gorna--gg-gruczolowe (przednia, tylna, boczna; dziś narysowane jako dodatkowe cz samej tętnicy – przepisać na to id) | KONTROLA-1 |
+| T. nerkowa (s. 369–370) | t-nerkowa--gg-moczowodowe, t-nerkowa--gg-torebki-tluszczowej | KONTROLA-3 |
+| T. krzyżowa pośrodkowa (s. 390) | t-krzyzowa-posrodkowa--gg-krzyzowe | miednica |
+| T. podkolanowa (s. 432–436) | t-podkolanowa--gg-miesniowe-gorne | KONTROLA-3 |
+| Łuk podeszwowy (s. 449–453) | luk-podeszwowy--gg-tylne | KONTROLA-3 |

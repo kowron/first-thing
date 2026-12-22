@@ -10,13 +10,13 @@ def galazki(id, cz, M, nr, ile=3, dl=13., r=.42, od=.25, seed=1, p=4, minx=None,
         k = min(int(u*(len(Q)-1)), len(Q)-2); t = j_(T[k]); n = j_(Q[k]-M.c); b = np.cross(n, t)*(1 if (i+seed) % 2 else -1); L = dl*rng.uniform(.75, 1.25); a = np.radians(rng.uniform(42, 68)); cel = Q[k]+(t*np.cos(a)+b*np.sin(a))*L
         P = M.droga([Q[k]+(cel-Q[k])*.12, cel], r, wyg=1.6); P = zlacz([Q[k]], P, 2)
         if minx: P[1:, 0] = np.maximum(P[1:, 0], minx)
-        q = min(r, float(RR[id, cz][k])*.85); dod(id, P, (q, .35), nr+i, od=id, p=p, krok=1.2)
-def oczysc(P, mind=.6): P = np.array(P); return P[np.r_[True, np.linalg.norm(np.diff(P, axis=0), axis=1) > mind]]
+        q = min(r, float(RR[id, cz][k])*.85); dod(id, lagodz(P), (q, .35), nr+i, od=id, p=p, krok=1.2)
+def oczysc(P, mind=.6): P = np.array(P); return lagodz(krzywa(P[np.r_[True, np.linalg.norm(np.diff(P, axis=0), axis=1) > mind]], 1.))
 # ============================ T. SZYJNA WEWNĘTRZNA ============================
 # szyja: bocznie i z tyłu od szyjnej zewnętrznej, wyżej przyśrodkowo w przestrzeni przygardłowej; kanał w piramidzie; zatoka jamista (syfon); przyśrodkowo od wyrostka pochyłego przedniego do góry i ku tyłowi
 ROZ = (22.5, -101, 1421); T_ = (13.2, -110.4, 1536.6)
 dod(SW, [ROZ, (24.4, -99.3, 1427), (25.4, -98, 1433), (24, -97, 1442), (20.9, -97, 1450), (20.1, -97.5, 1458), (21.5, -98.3, 1466), (23.8, -99.2, 1475), (25.6, -98.2, 1484), (26.6, -95.6, 1491.5), (26.7, -93, 1498), (25.8, -91.2, 1503.6), (23.2, -90.9, 1507.4), (19.4, -92.1, 1509), (15.7, -94.2, 1510.4), (13.5, -96.1, 1513.2), (12.9, -98.8, 1517.3), (13.1, -102.8, 1520.4), (14, -107.6, 1522.2), (14.8, -111.6, 1524.5), (13.8, -113, 1527.6), (11.5, -111.4, 1530.4), (10.2, -108.8, 1532.6), (11.2, -108.4, 1535), T_],
-    [2.7, 2.6, 2.55, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.4, 2.3, 2.25, 2.2, 2.1, 2.0, 1.85], widok=[75, 6], krok=2.2)
+    [2.7, 2.6, 2.55, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.4, 2.3, 2.25, 2.2, 2.1, 2.0, 1.85], widok=[75, 6], krok=2.2, w_kosci=True)
 SI = lambda p: na(SW, p)
 dod('g-szyjno-bebenkowa', [SI((25.8, -91.2, 1503.6)), (29, -89.5, 1505.5), (33, -88.2, 1506.4), (37.4, -87, 1506.2), (40.6, -86, 1505.6)], (.45, .35), w_kosci=True, p=4)
 dod('t-szyjna-wewn--g-kanalu-skrzydlowego', [SI((14.2, -95.4, 1511.6)), (13.9, -98.6, 1509.6), (13.7, -102.5, 1507.8), (13.6, -106, 1506.6), (13.8, -109.3, 1505.7)], (.45, .35), w_kosci=True, p=4)
@@ -29,7 +29,7 @@ dod(GZ, [SI((14.2, -108.4, 1522.6)), (17, -109.2, 1523.4), (20, -108.6, 1523), (
 SP = (0, -87.6, 1505.4)
 dod(KR, [(27.5, -88, 1349), (25.6, -87.8, 1355), (23, -87, 1364), (21, -85, 1374), (19.8, -82, 1382), (19, -80.4, 1389), (17.4, -80.4, 1398), (16.6, -80, 1407), (15.9, -78.8, 1416), (15.8, -78.2, 1424), (17, -76.6, 1432), (18.4, -75.4, 1440), (19.8, -73.4, 1448), (22, -72.4, 1454.5), (25.2, -72.6, 1461), (27.8, -72.4, 1467), (28.6, -71.2, 1473), (29.6, -68.6, 1477.8), (28.6, -64, 1479.4), (25, -60, 1479.4), (20.8, -58.2, 1480), (16.6, -58.2, 1482.4), (13.6, -60.4, 1486.4), (12.6, -64, 1491), (12.9, -68.6, 1495), (12.4, -74, 1498), (10, -79, 1500), (6.4, -83.2, 1502), (2.6, -86.2, 1504), SP],
     [2.05, 2., 1.95, 1.9, 1.85, 1.8, 1.75], widok=[70, 0], w_kosci=True, krok=2.2)
-BP = np.array(baza_os('FJ1844')); BP[:, 0] = 0; BP[:, 1] += .5
+BP = np.array(baza_os('FJ1844')); BP[:, 0] = 0; BP[:, 1] += 1.
 dod(PO, [SP]+[tuple(p) for p in BP[4:-2:4]]+[(0, -97, 1531.6)], [1.75, 1.7, 1.65, 1.6], strona='S', widok=[0, -25], krok=1.6)
 B_ = lambda z: OS[PO, 0][np.argmin(np.abs(OS[PO, 0][:, 2]-z))]
 # ============================ KOŁO TĘTNICZE ============================
@@ -39,7 +39,7 @@ def med(pkt, r, minx=None): P = MED.droga(pkt, r); P[:, 0] = np.maximum(P[:, 0],
 # t. tylna mózgu: dokoła konaru mózgu, potem bruzdą ostrogową do bieguna potylicznego
 C1 = med([(9, -40, 1538), (5, -26, 1543), (4, -8, 1546), (7, 7, 1546)], .9)
 dod(TM, oczysc(np.vstack([[(0, -97, 1531.6)], [(3, -97.6, 1532.8)], [(6.6, -97.7, 1533)], P2, [(10.4, -53, 1539.4)], zlacz([(10.2, -47, 1539)], C1, 3)])), [1.3, 1.25, 1.2, 1.1, 1., .9, .75, .55], widok=[-70, -12], krok=1.7)
-dod(PM, [T_]+[tuple(p) for p in baza_os('FJ1654M', (15, -111, 1536))[3::2]]+[(2.6, -124.5, 1553)]+[tuple(np.maximum(p, [1.35, -999, 0])) for p in baza_os('FJ1699M', (4, -120, 1547))[3:-5:3]], [1.35, 1.3, 1.25, 1.2, 1.1, 1., .9, .8, .65, .5], widok=[-80, 5], krok=1.9)
+dod(PM, [T_]+[tuple(p) for p in baza_os('FJ1654M', (15, -111, 1536))[3::2]]+[tuple(np.maximum(p, [1.35, -999, 0])) for p in baza_os('FJ1699M', (4, -120, 1547))[3:-5:3]], [1.35, 1.3, 1.25, 1.2, 1.1, 1., .9, .8, .65, .5], widok=[-80, 5], krok=1.9)
 ka = np.argmin(np.abs(OS[PM, 0][:, 0]-3.2)+np.abs(OS[PM, 0][:, 2]-1539)*.5+np.abs(OS[PM, 0][:, 1]+114)*.5); A = OS[PM, 0][ka]; dod('t-laczaca-przednia', [A, (A[0]*.4, A[1]-.35, A[2]+.1), (-A[0]*.4, A[1]-.35, A[2]+.1), A*[-1, 1, 1]], (1., .95, 1.), strona='S', gladka=True, krok=.8, widok=[0, -30])
 LT = baza_os('FJ1713M', (12, -111, 1532)); dod('t-laczaca-tylna', [SI((10.3, -108.8, 1532.4)), (9.7, -106, 1531.8), (8.9, -103, 1531.9), (7.8, -100.4, 1532.4), na(TM, (6.6, -97.7, 1533))], (.75, .7, .75), widok=[0, -70])
 AC = baza_os('FJ1658M', (11, -108, 1534)); dod('t-naczyniowkowa', [SI((11, -108.4, 1534.8))]+[tuple(p) for p in AC[3::3]], (.6, .55, .45, .35), widok=[60, -30]); dod('t-naczyniowkowa', [na('t-naczyniowkowa', (30.4, -91, 1538.7))]+[tuple(p) for p in baza_os('FJ1674M', (30, -89, 1539))[3::4]], (.42, .35), 1, od='t-naczyniowkowa', p=4)

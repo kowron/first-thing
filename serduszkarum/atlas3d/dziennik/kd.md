@@ -1,5 +1,8 @@
 - 21:14 start; przeczytane PLAN, USTALENIA, BRIEF
 - 21:17 osie bazy: tetnice_src/kd_osie.py -> podglad/kd_osie.json; czytam książkę
 - 21:24 przekroje: tetnice_src/kd_przekroj.py; udo zmierzone (rozwór ścięgnisty z 495–470 między (40–55,-90) a kością; udowa bazy dobra, przesunąć pod krawiecki x≈50 przy z 700–580)
-- 21:33 podudzie zmierzone: baza prowadzi piszczelową tylną i strzałkową w środku m. płaszczkowatego, przednią w środku m. piszczelowego przedniego, podkolanową przed m. podkolanowym → własne osie; stopa w układzie obróconym (kd_przekroj.py os „ys”: w, −l, z)
-- 21:38 stopa zmierzona (układ w,l,z: C0=(73,-40,0), L=(.32,-.947), W=(.947,.32)); piszę tetnice_src/kd.py
+- 21:19 podudzie zmierzone: baza prowadzi piszczelową tylną i strzałkową w środku m. płaszczkowatego, przednią w środku m. piszczelowego przedniego, podkolanową przed m. podkolanowym → własne osie; stopa w układzie obróconym (kd_przekroj.py os „ys”: w, −l, z)
+- 21:19 stopa zmierzona (układ w,l,z: C0=(73,-40,0), L=(.32,-.947), W=(.947,.32)); piszę tetnice_src/kd.py
+- 21:23 tetnice_src/kd.py działa: 56/56 id, 164 naczynia; teraz kontrola i podgląd
+- 21:25 kontrola: tetnice_src/kd_kontrola.py (prawdziwe kości), podgląd: tetnice_src/kd_pod.sh; obejrzane kolano i pachwina – dobre, poprawiam drobiazgi
+- 21:26 druga runda poprawek (podkolanowa na m. podkolanowym, sieć piętowa, krzyż na tyle uda, palce bez falowania); oglądam udo z mięśniami i stopę

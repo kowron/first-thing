@@ -2,7 +2,7 @@
 import sys, os, json, numpy as np; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))+'/../lib')
 from tetnice import *
 import trimesh
-from scipy.ndimage import gaussian_filter, gaussian_filter1d, distance_transform_edt
+from scipy.ndimage import gaussian_filter, gaussian_filter1d, distance_transform_edt, grey_closing
 _CI = {}
 def cialo(*id_str, paczka='mozg'):
     """siatka obiektów tak, jak je widzi użytkownik: 'most', 'plat-potyliczny:L' … (cache z _mozg_cialo.mjs)"""
@@ -26,6 +26,7 @@ class Mapa:
         s.A = np.arange(-amax, amax+.1, st); s.E = np.arange(-emax, emax+.1, st); a, e = np.meshgrid(np.radians(s.A), np.radians(s.E), indexing='ij'); D = s.kier(a.ravel(), e.ravel())
         m = trimesh.Trimesh(*cialo(*q), process=False); p, i, _ = m.ray.intersects_location(s.c+D*dal, -D, multiple_hits=False); R = np.full(len(D), np.nan); R[i] = np.linalg.norm(p-s.c, axis=1); R[R > dal-1] = np.nan; R = R.reshape(a.shape); s.ok = np.isfinite(R)
         ix = distance_transform_edt(~s.ok, return_distances=False, return_indices=True); s.R = R[tuple(ix)]; W = gaussian_filter(s.ok.astype(float), sig)+1e-6; v = np.where(s.ok, s.R-gaussian_filter(np.where(s.ok, s.R, 0), sig)/W, 0); s.dol = v
+        z = max(3, int(round(4/st))|1); s.Rg = gaussian_filter(grey_closing(s.R, (z, z)), 1.2/st)            # powierzchnia z przymkniętymi najwęższymi szczelinami – na niej leżą naczynia
         P = s.c+D*s.R.reshape(-1, 1); n, k = s.ok.shape; N = np.arange(n*k).reshape(n, k); f = np.clip(np.exp(moc*v), .3, 4).ravel(); I, J, WW = [], [], []
         for dx, dy in((1, 0), (0, 1), (1, 1), (1, -1), (1, 2), (2, 1), (1, -2), (2, -1)):
             A_ = N[:n-dx, max(0, -dy):k-max(0, dy)]; B_ = N[dx:, max(0, dy):k-max(0, -dy)] if dy >= 0 else N[dx:, :k+dy]; A_, B_ = A_.ravel(), B_.ravel(); o = s.ok.ravel()[A_] & s.ok.ravel()[B_]; A_, B_ = A_[o], B_[o]
@@ -38,10 +39,13 @@ class Mapa:
         if not s.ok[i, j]: q = np.argwhere(s.ok); i, j = q[np.argmin(((q-[i, j])**2).sum(1))]
         return i*s.k+j
     def rho(s, a, e):
-        from scipy.ndimage import map_coordinates; return map_coordinates(s.R, [(np.array(a)+s.am)/s.st, (np.array(e)+s.em)/s.st], order=1, mode='nearest')
+        from scipy.ndimage import map_coordinates; return map_coordinates(s.Rg, [(np.array(a)+s.am)/s.st, (np.array(e)+s.em)/s.st], order=1, mode='nearest')
     def poloz(s, P, ods, wyg=1.5):
         """punkty -> na powierzchnię, środek osi `ods` mm nad nią"""
-        a, e = s.ae(P); r = s.rho(a, e); g = gaussian_filter1d(r, wyg, mode='nearest') if len(r) > 5 else r; r = np.maximum(g, r-.35)+ods; return s.c+s.kier(np.radians(a), np.radians(e))*r[:, None]
+        P = np.array(P, float); a, e = s.ae(P); P = s.c+s.kier(np.radians(a), np.radians(e))*(s.rho(a, e)+ods)[:, None]
+        for _ in range(4):                                                   # wygładzanie w przestrzeni, bez zapadania się pod korę
+            P = gladz(P, None, wyg) if len(P) > 4 else P; a, e = s.ae(P); d = s.rho(a, e)+ods-np.linalg.norm(P-s.c, axis=1); d[[0, -1]] = 0; P = P+s.kier(np.radians(a), np.radians(e))*(np.clip(d-.35, 0, 9)+np.clip(d+1.2, -9, 0))[:, None]
+        return P
     def droga(s, pkt, r, ods=None, wyg=1.3, krok=1.2):
         """droga bruzdami przez kolejne punkty 3D (rzutowane promieniście)"""
         W = [s.wezel(p) for p in pkt]; L = []
@@ -50,6 +54,14 @@ class Mapa:
             while t[-1] != a and pop[t[-1]] >= 0: t.append(int(pop[t[-1]]))
             L += t[::-1][(1 if L else 0):]
         P = rowno(s.P[L], krok); P = gladz(P, None, wyg) if len(P) > 4 else P; return s.poloz(P, float(np.mean(np.atleast_1d(r)))*.6 if ods is None else ods)
+def lagodz(P, kat=34., krok=1., sig=1.2):
+    """usuwa ostre załamania i cofnięcia: wygładza (z zachowaniem końców), aż największy kąt na kroku 1,5 mm < kat"""
+    P = rowno(P, krok)
+    for i in range(12):
+        T = np.diff(rowno(P, 1.5), axis=0); L = np.linalg.norm(T, axis=1); T /= np.maximum(L, 1e-9)[:, None]
+        if len(T) < 2 or np.degrees(np.arccos(np.clip(np.einsum('ij,ij->i', T[1:], T[:-1]), -1, 1))).max() < kat: break
+        P = rowno(gladz(P, None, sig), krok) if len(P) > 4 else P
+    return P
 R = Region('mozg'); OS = {}; RR = {}
 def dod(id, P, r, cz=0, **k):
     R.dodaj(id, P, r, cz=cz, **k); n = R.n[-1]; key = (id, cz) if n['str'] != 'P' else (id, cz, 'P'); OS[key] = np.array(n['os']).reshape(-1, 3); RR[key] = np.array(n['r']); return OS[key]
