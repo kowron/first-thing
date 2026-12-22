@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { adresObrazu, GRUPY } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
+import { adresDoPytania, adresMiniatury } from '../dane/wersje';
 import { ZAJECIA } from '../dane/zajecia';
 import type { Preparat } from '../dane/typy';
 import { IkonaOko, IkonaSzukaj, IkonaZamknij } from '../komponenty/Ikony';
@@ -233,7 +234,15 @@ export function Atlas() {
                 const tresc = (
                   <>
                     <span className="karta-prep__obraz">
-                      <ZdjeciePreparatu src={adresObrazu(p.obrazy[0])} alt="" loading="lazy" maly />
+                      <ZdjeciePreparatu
+                        src={(schowana && adresDoPytania(p.obrazy[0])) || adresObrazu(p.obrazy[0])}
+                        // Miniatury mają podpisy, więc przy ukrytej nazwie tylko dla zdjęć, które nic nie zdradzają.
+                        mini={schowana && adresDoPytania(p.obrazy[0]) ? undefined : adresMiniatury(p.obrazy[0])}
+                        zapas={adresObrazu(p.obrazy[0])}
+                        alt=""
+                        loading="lazy"
+                        maly
+                      />
                     </span>
                     {schowana ? (
                       <span className="karta-prep__nazwa karta-prep__nazwa--ukryta">

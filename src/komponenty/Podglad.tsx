@@ -25,7 +25,12 @@ type Widok = { s: number; x: number; y: number };
 const START: Widok = { s: 1, x: 0, y: 0 };
 
 type Props = {
+  /** Oryginał zdjęcia, z podpisami. */
   src: string;
+  /** To samo zdjęcie bez zdradzających podpisów. Zostaje pod spodem, a oryginał nakłada się na nie po odsłonięciu. */
+  srcPytania?: string;
+  /** Czy wolno już pokazać podpisy. */
+  odsloniete?: boolean;
   alt: string;
   /** Podpis pod zdjęciem, po lewej stronie listwy z powiększeniem. */
   podpis?: ReactNode;
@@ -48,11 +53,14 @@ function powiekszenieTekst(s: number): string {
  * Powiększanie kółkiem, uszczypnięciem, przyciskami i dwuklikiem; przeciąganie przesuwa.
  * Listwa pod oknem: podpis i powiększenie.
  */
-export function Podglad({ src, alt, podpis, nakladka, wejscie, className }: Props) {
+export function Podglad({ src, srcPytania, odsloniete = true, alt, podpis, nakladka, wejscie, className }: Props) {
   const ramka = useRef<HTMLDivElement>(null);
   const [widok, setWidok] = useState<Widok>(START);
   const [ruch, setRuch] = useState(false);
   const [brak, setBrak] = useState(false);
+  // Bez pliku z wersją do pytania zostaje oryginał.
+  const [bezPytania, setBezPytania] = useState<string | null>(null);
+  const spod = srcPytania && bezPytania !== srcPytania ? srcPytania : src;
   const [proporcja, setProporcja] = useState<{ src: string; p: number } | null>(null);
   // Fala otwarcia: „czeka” na pierwszą klatkę wzoru, „trwa” nad gotowym zdjęciem, potem znika.
   const [fala, setFala] = useState<'czeka' | 'trwa' | null>(wejscie ? 'czeka' : null);
@@ -183,6 +191,21 @@ export function Podglad({ src, alt, podpis, nakladka, wejscie, className }: Prop
     [src],
   );
 
+  const onBrak = useCallback(
+    (jestBrak: boolean) => {
+      if (jestBrak && spod !== src) setBezPytania(spod);
+      else setBrak(jestBrak);
+    },
+    [spod, src],
+  );
+
+  // Oryginał pobiera się w tle od razu po zdjęciu z pytania, żeby po odpowiedzi podpisy były natychmiast.
+  const wczytane = proporcja?.src === src;
+  useEffect(() => {
+    if (wczytane && spod !== src) new Image().src = src;
+  }, [wczytane, spod, src]);
+
+  const transform = `translate3d(${widok.x}px, ${widok.y}px, 0) scale(${widok.s})`;
   const powiekszone = widok.s > 1.001;
   const p = proporcja?.src === src ? proporcja.p : undefined;
   const stylOkna = p ? ({ '--proporcja': String(p) } as CSSProperties) : undefined;
@@ -200,17 +223,29 @@ export function Podglad({ src, alt, podpis, nakladka, wejscie, className }: Prop
         onDoubleClick={onDoubleClick}
       >
         <ZdjeciePreparatu
-          key={src}
+          key={spod}
           className="stolik__obraz"
-          src={src}
+          src={spod}
           alt={alt}
-          onBrak={setBrak}
+          onBrak={onBrak}
           onWymiary={onWymiary}
-          style={{ transform: `translate3d(${widok.x}px, ${widok.y}px, 0) scale(${widok.s})` }}
+          style={{ transform }}
         />
+        {odsloniete && spod !== src && !brak && (
+          <img
+            key={src}
+            className="stolik__obraz"
+            src={src}
+            alt=""
+            aria-hidden="true"
+            draggable={false}
+            style={{ transform }}
+            onError={(e) => (e.currentTarget.style.display = 'none')}
+          />
+        )}
         {fala && ramkaFali && !brak && !powiekszone && (
           <div className="stolik__fala" style={ramkaFali}>
-            <FalaOtwarcia src={src} klin={wejscie?.klin} onStart={() => setFala('trwa')} onKoniec={() => setFala(null)} />
+            <FalaOtwarcia src={spod} klin={wejscie?.klin} onStart={() => setFala('trwa')} onKoniec={() => setFala(null)} />
           </div>
         )}
         {nakladka}

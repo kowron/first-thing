@@ -1,5 +1,6 @@
 import { memo, type CSSProperties } from 'react';
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
+import { adresDoPytania, adresMiniatury } from '../dane/wersje';
 import { tekstHtml } from '../fiszki/html';
 import { numerTalii } from '../fiszki/opis';
 import { taliaKarty, type Karta, type Talia } from '../fiszki/talie';
@@ -57,18 +58,28 @@ export const Fiszka = memo(function Fiszka({ karta, odwrocona, onOdwroc, maly = 
   if (karta.rodzaj === 'zdjecie') {
     const prep = znajdz(karta.preparatId);
     const obraz = prep?.obrazy[karta.obrazIndex] ?? prep?.obrazy[0];
-    const zdjecie = (alt: string) => obraz && <ZdjeciePreparatu src={adresObrazu(obraz)} alt={alt} maly={maly} />;
     przod = (
       <>
         {/* Rogi widać tylko na telefonie, gdzie karta jest wyższa niż zdjęcie. */}
         <Rog talia={talia} />
-        <div className="fiszka__zdjecie">{zdjecie('Zdjęcie preparatu do rozpoznania')}</div>
+        <div className="fiszka__zdjecie">
+          {obraz && (
+            <ZdjeciePreparatu
+              src={adresDoPytania(obraz) ?? adresObrazu(obraz)}
+              zapas={adresObrazu(obraz)}
+              alt="Zdjęcie preparatu do rozpoznania"
+              maly={maly}
+            />
+          )}
+        </div>
         <Rog talia={talia} dolny />
       </>
     );
     tyl = prep && (
       <div className="fiszka__okno fiszka__okno--zdjecie">
-        <div className="fiszka__miniatura">{zdjecie('')}</div>
+        <div className="fiszka__miniatura">
+          {obraz && <ZdjeciePreparatu src={adresObrazu(obraz)} mini={maly ? adresMiniatury(obraz) : undefined} alt="" maly={maly} />}
+        </div>
         <div className="fiszka__podpis">
           <p className="fiszka__nazwa">{sierotki(prep.nazwa)}</p>
           <Narzad narzad={prep.narzad} nazwa={prep.nazwa} className="fiszka__narzad" />
