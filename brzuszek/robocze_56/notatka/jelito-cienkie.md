@@ -113,6 +113,7 @@ Od dwunastnicy oba odcinki różnią się m.in. stosunkiem do otrzewnej. Leżą 
 | kosmki | szerokie, bardzo liczne, wysokie do 1 mm | wysmukłe, mniej liczne |
 | tkanka limfatyczna | głównie grudki limfatyczne samotne (*noduli lymphatici solitarii*) wielkości ziarna prosa | prócz grudek samotnych grudki limfatyczne skupione (*noduli lymphatici aggregati*), ułożone wzdłuż brzegu wolnego |
 | na zwłokach | przeważnie bez treści | częściej wypełnione treścią |
+| tętnice w krezce (t. V, s. 382) | zwykle dłuższe, mniej liczne | zwykle krótsze, liczniejsze |
 | położenie pętli | po lewej stronie i w górnej części okolicy pępkowej | po prawej stronie kręgosłupa i w miednicy małej |
 
 Z zewnątrz jelita czczego nie da się odróżnić od krętego. Przy wymacywaniu ściana jelita czczego wydaje się jednak nieco grubsza, bo wyczuwa się w niej fałdy okrężne, których w jelicie krętym nie ma albo są rzadkie i mniejsze (s. 183).
@@ -218,12 +219,12 @@ Dwunastnicę zaopatrują dwa źródła, które spotykają się na jej wklęsłej
 
 Obie zespalają się ze sobą i oddają liczne, równolegle biegnące gałązki do pętli dwunastnicy i do głowy trzustki. Tętnica górna biegnie z przodu, w rowku między głową trzustki a częścią zstępującą dwunastnicy.
 
-Tom V opisuje te tętnice dokładniej. Tętnice trzustkowo-dwunastnicze górne są **dwie – przednia i tylna** (*a. pancreaticoduodenalis superior anterior et posterior*); obie odchodzą od tętnicy żołądkowo-dwunastniczej (*a. gastroduodenalis*), która biegnie za częścią górną dwunastnicy. Tętnica trzustkowo-dwunastnicza dolna jest pierwszą gałęzią prawego obwodu tętnicy krezkowej górnej i zwykle od razu dzieli się na **gałąź przednią i tylną**. Gałąź przednia łączy się z przednią tętnicą górną w **łuk trzustkowo-dwunastniczy przedni**, gałąź tylna z tylną tętnicą górną – w **łuk tylny**. Łuki biegną między głową trzustki a przednio-przyśrodkowym i tylno-przyśrodkowym obwodem dwunastnicy. Stąd wniosek: **bliższą połowę dwunastnicy zaopatruje pień trzewny, dalszą – tętnica krezkowa górna**, a łuki trzustkowo-dwunastnicze łączą obszary obu tych tętnic.
+Tom V opisuje te tętnice dokładniej. Tętnice trzustkowo-dwunastnicze górne są **dwie – przednia i tylna**; obie odchodzą od tętnicy żołądkowo-dwunastniczej (*a. gastroduodenalis*), która biegnie za częścią górną dwunastnicy. Tętnica trzustkowo-dwunastnicza dolna jest pierwszą gałęzią prawego obwodu tętnicy krezkowej górnej i zwykle od razu dzieli się na **gałąź przednią i tylną**. Gałąź przednia łączy się z przednią tętnicą górną w **łuk trzustkowo-dwunastniczy przedni**, gałąź tylna z tylną tętnicą górną – w **łuk tylny**. Łuki biegną między głową trzustki a przednio-przyśrodkowym i tylno-przyśrodkowym obwodem dwunastnicy. Stąd wniosek: **bliższą połowę dwunastnicy zaopatruje pień trzewny, dalszą – tętnica krezkowa górna**, a łuki trzustkowo-dwunastnicze łączą obszary obu tych tętnic.
 
 Przebieg tych tętnic (t. V, s. 376–377, 382):
 
-- **tętnica górna tylna** – gałąź boczna: odchodzi najwyżej, blisko początku tętnicy żołądkowo-dwunastniczej, na górnym brzegu trzustki. Zstępuje w prawo za głową trzustki i dwa razy krzyżuje przewód żółciowy wspólny: najpierw przechodzi przed nim, potem biegnie po jego prawej stronie, a wracając w lewo, przechodzi za nim;
-- **tętnica górna przednia** – obok tętnicy żołądkowo-sieciowej prawej jedna z dwóch gałęzi końcowych tętnicy żołądkowo-dwunastniczej, która dzieli się na dolnym brzegu części górnej dwunastnicy. Biegnie w rowku między głową trzustki a częścią zstępującą, przy jej przednio-przyśrodkowym brzegu;
+- **tętnica górna tylna** (*a. pancreaticoduodenalis superior posterior*) – gałąź boczna: odchodzi najwyżej, blisko początku tętnicy żołądkowo-dwunastniczej, na górnym brzegu trzustki. Zstępuje w prawo za głową trzustki i dwa razy krzyżuje przewód żółciowy wspólny: najpierw przechodzi przed nim, potem biegnie po jego prawej stronie, a wracając w lewo, przechodzi za nim;
+- **tętnica górna przednia** (*a. pancreaticoduodenalis superior anterior*) – obok tętnicy żołądkowo-sieciowej prawej jedna z dwóch gałęzi końcowych tętnicy żołądkowo-dwunastniczej, która dzieli się na dolnym brzegu części górnej dwunastnicy. Biegnie w rowku między głową trzustki a częścią zstępującą, przy jej przednio-przyśrodkowym brzegu;
 - **tętnica dolna** – zaczyna się na dolnym brzegu trzustki albo nieco powyżej, za trzustką. Jej gałąź przednia wstępuje w prawo przed głową trzustki, gałąź tylna – za głową.
 
 Wszystkie te naczynia oddają gałązki i do dwunastnicy, i do głowy trzustki.
