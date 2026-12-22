@@ -163,12 +163,6 @@
   gap: 10px;
 }
 
-.runda__drobny {
-  font-size: 0.9375rem;
-  line-height: 1.4;
-  color: var(--lisc-2);
-}
-
 .pasek-wyboru {
   display: none;
 }
@@ -192,10 +186,6 @@
 
   .runda__akcje {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  }
-
-  .runda__drobny {
-    grid-column: 1 / -1;
   }
 }
 
@@ -232,9 +222,17 @@
     max-width: 150px;
   }
 
-  /* Przy zaznaczonych ćwiczeniach start rundy jest zawsze pod kciukiem. */
-  .rozpoznawanie--wybor {
-    padding-bottom: 150px;
+  /* Start rundy jest zawsze pod kciukiem, więc w panelu już się nie powtarza. */
+  .rozpoznawanie {
+    padding-bottom: 120px;
+  }
+
+  .runda__start {
+    display: none;
+  }
+
+  .runda__akcje:not(:has(> :nth-child(2))) {
+    display: none;
   }
 
   .pasek-wyboru {

@@ -18,6 +18,20 @@
   gap: 34px;
 }
 
+.fiszki__tytul {
+  display: grid;
+  gap: 18px;
+}
+
+.fiszki__tytul .wstep {
+  max-width: 30rem;
+}
+
+.fiszki__naglowek .wstep a {
+  font-weight: 650;
+  color: var(--lisc);
+}
+
 .fiszki .tytul-strony {
   font-size: clamp(4rem, 1.2rem + 8.4vw, 8.6rem);
   line-height: 0.86;
@@ -45,8 +59,16 @@
   color: var(--lisc-2);
 }
 
-.ostatnia .przycisk {
-  margin-top: 14px;
+.ostatnia .sciezka {
+  margin-top: 8px;
+}
+
+.ostatnia__akcje {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  margin-top: 10px;
 }
 
 .fiszki__wachlarz {
@@ -148,6 +170,9 @@
 }
 
 .kolokwium__nazwa {
+  display: flex;
+  align-items: center;
+  min-height: 46px;
   font-size: 1.5rem;
   line-height: 1.05;
   white-space: nowrap;
@@ -254,7 +279,7 @@
   }
 
   .fiszki__wachlarz .wachlarz {
-    --w: 148px;
+    --w: 104px;
   }
 
   .fiszki__wstep {
@@ -262,8 +287,7 @@
   }
 
   .fiszki .tytul-strony {
-    order: 1;
-    font-size: 5rem;
+    font-size: 4.4rem;
   }
 
   .fiszki__wachlarz {
@@ -273,6 +297,15 @@
 
   .ostatnia {
     order: 3;
+    justify-items: stretch;
+  }
+
+  .fiszki__tytul {
+    gap: 12px;
+  }
+
+  .ostatnia__akcje {
+    gap: 4px;
   }
 
   .ostatnia .przycisk {
@@ -285,8 +318,10 @@
   }
 
   .skoki__przycisk {
-    flex: 1 1 0;
-    padding: 0 10px;
+    flex: 1 1 auto;
+    padding: 0 6px;
+    font-size: 1rem;
+    white-space: nowrap;
   }
 
   .fiszki__sekcja {
@@ -339,6 +374,7 @@
   }
 
   .kolokwium__nazwa {
+    min-height: 0;
     font-size: 1.0625rem;
   }
 

@@ -41,7 +41,7 @@ type Props = {
   postep: PostepFiszek;
   /** „duza” — pełna karta z podpisem pod spodem; „wiersz” — mała karta i podpis obok. */
   uklad?: 'duza' | 'wiersz';
-  /** Dopisek dla czytnika ekranu przed tytułem, np. „Rozdz. 12”. */
+  /** Wiersz nad tytułem, np. „Rozdz. 12”: mówi, czym jest numer na karcie. */
   skad: string;
 };
 
@@ -52,7 +52,10 @@ export function TaliaNaStole({ talia, tytul, postep, uklad = 'duza', skad }: Pro
       <WierzchTalii talia={talia} className="talia__wierzch" />
       <span className="talia__tekst">
         <span className="talia__tytul">
-          <span className="ukryte">{skad}: </span>
+          <span className="talia__skad">
+            {sierotki(skad)}
+            <span className="ukryte">: </span>
+          </span>
           {sierotki(tytul)}
         </span>
         <StanKart postep={postep} karty={talia.karty} />

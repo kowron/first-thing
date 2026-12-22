@@ -41,12 +41,12 @@ export function Rozpoznawanie() {
   const opis = `${pytan(n)} z\u00a0${pula.length} ${pula.length === 1 ? 'preparatu' : 'preparatów'}, ${opisZakresu(wybrane)}.`;
 
   return (
-    <div className={`rozpoznawanie strona${wybrane.length ? ' rozpoznawanie--wybor' : ''}`}>
+    <div className={`rozpoznawanie strona`}>
       <header className="naglowek-strony">
         <h1 className="tytul-strony">Rozpoznawanie</h1>
         <p className="wstep">
-          Widzisz zdjęcie preparatu i&nbsp;nazywasz tkankę. Narząd pokaże się dopiero po odpowiedzi. Mylone preparaty wracają
-          częściej.
+          Gra w&nbsp;preparaty: widzisz zdjęcie spod mikroskopu i&nbsp;nazywasz tkankę. Po odpowiedzi pokaże się narząd,
+          a&nbsp;mylone preparaty wracają częściej.
         </p>
       </header>
 
@@ -65,7 +65,7 @@ export function Rozpoznawanie() {
                 Wyczyść wybór
               </button>
             ) : (
-              <p className="zakres__opis">Bez zaznaczenia pytania są ze wszystkich.</p>
+              <p className="zakres__opis">Zaznacz jedno lub kilka. Bez zaznaczenia grasz ze wszystkich.</p>
             )}
           </div>
           <ul className={`cwiczenia${wybrane.length ? ' cwiczenia--wybor' : ''}`}>
@@ -131,37 +131,35 @@ export function Rozpoznawanie() {
           <div className="runda__akcje">
             <button
               type="button"
-              className="przycisk przycisk--glowny przycisk--duzy przycisk--szeroki"
+              className="przycisk przycisk--glowny przycisk--duzy przycisk--szeroki runda__start"
               onClick={() => graj(pula.map((p) => p.id))}
             >
               Zacznij rundę
             </button>
-            <button
-              type="button"
-              className="przycisk przycisk--drugi przycisk--duzy przycisk--szeroki"
-              disabled={bledy.length === 0}
-              onClick={() => graj(bledy, 'wszystkie')}
-            >
-              <IkonaPowtorz rozmiar={18} />
-              Powtórz błędy
-              {bledy.length > 0 && <span className="licznik">{bledy.length}</span>}
-            </button>
-            {bledy.length === 0 && <p className="runda__drobny">Tu wrócą preparaty, które ostatnio ci się pomyliły.</p>}
+            {bledy.length > 0 && (
+              <button
+                type="button"
+                className="przycisk przycisk--drugi przycisk--duzy przycisk--szeroki"
+                onClick={() => graj(bledy, 'wszystkie')}
+              >
+                <IkonaPowtorz rozmiar={18} />
+                Powtórz błędy
+                <span className="licznik">{bledy.length}</span>
+              </button>
+            )}
           </div>
         </aside>
       </div>
 
-      {/* Telefon: gdy coś jest zaznaczone, start jest zawsze pod ręką. */}
-      {wybrane.length > 0 && (
-        <div className="pasek-wyboru">
-          <p className="pasek-wyboru__tekst">
-            {pytan(n)}, {opisZakresu(wybrane)}
-          </p>
-          <button type="button" className="przycisk przycisk--glowny" onClick={() => graj(pula.map((p) => p.id))}>
-            Zacznij rundę
-          </button>
-        </div>
-      )}
+      {/* Telefon: start jest zawsze pod ręką i mówi, co się zacznie. Zastępuje przycisk z „Twojej rundy”. */}
+      <div className="pasek-wyboru">
+        <p className="pasek-wyboru__tekst">
+          {pytan(n)}, {opisZakresu(wybrane)}
+        </p>
+        <button type="button" className="przycisk przycisk--glowny" onClick={() => graj(pula.map((p) => p.id))}>
+          Zacznij rundę
+        </button>
+      </div>
     </div>
   );
 }

@@ -1,0 +1,58 @@
+/* ===== Ścieżka poziomów: sześciokątne tabliczki z kart, połączone kreską = */
+
+.sciezka {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sciezka__krok {
+  display: flex;
+  align-items: center;
+}
+
+.sciezka__krok + .sciezka__krok::before {
+  content: '';
+  width: clamp(3px, calc((100vw - 340px) / 8), 14px);
+  height: 3px;
+  background: var(--lisc);
+}
+
+.sciezka__link {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: var(--biel);
+  clip-path: polygon(25% 4%, 75% 4%, 100% 50%, 75% 96%, 25% 96%, 0 50%);
+  font-size: 1.125rem;
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  line-height: 1;
+  text-decoration: none;
+}
+
+.sciezka__link--pusty,
+.sciezka__link--pusty:hover {
+  background: rgb(255 255 255 / 0.4);
+  color: var(--lisc-2);
+  text-decoration: none;
+}
+
+.sciezka__link:not(.sciezka__link--pusty):hover {
+  background: #f1fbf3;
+  text-decoration: underline;
+}
+
+.sciezka__link--tu,
+.sciezka__link--tu:not(.sciezka__link--pusty):hover {
+  background: var(--lisc);
+  color: #fff;
+}
+
+/* clip-path obciąłby obrys fokusu, więc na ten moment tabliczka jest prostokątem. */
+.sciezka__link:focus-visible {
+  clip-path: none;
+  border-radius: 10px;
+}

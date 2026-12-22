@@ -19,15 +19,6 @@
   transform: rotate(-3deg);
 }
 
-/* Dwie karty z tej talii obok okładki; tylko na telefonie, gdzie obok niej nie ma tekstu. */
-.rozdzial__okladka {
-  position: relative;
-}
-
-.rozdzial__obok {
-  display: none;
-}
-
 /* Całe kolokwium: talie jego rozdziałów jedna na drugiej. */
 .rozdzial__okladki {
   position: relative;
@@ -93,6 +84,16 @@
   margin-top: 8px;
 }
 
+.rozdzial__sciezka {
+  display: grid;
+  gap: 6px;
+  color: var(--lisc-2);
+}
+
+.rozdzial__sciezka .sciezka {
+  color: var(--lisc);
+}
+
 .rozdzial__ile {
   font-weight: 450;
 }
@@ -139,6 +140,7 @@
   display: grid;
   grid-template-columns: minmax(200px, 330px) minmax(0, 1fr) 232px;
   gap: 0 72px;
+  padding-right: 44px;
   border-radius: 20px;
   text-decoration: none;
 }
@@ -217,6 +219,42 @@
   text-underline-offset: 0.16em;
 }
 
+.poziom__krok {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  color: var(--lisc-2);
+}
+
+.poziom__tu {
+  padding: 3px 10px 4px;
+  border-radius: 8px;
+  background: var(--lisc);
+  color: #fff;
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+
+/* Strzałka mówi, że wiersz się otwiera. */
+.poziom {
+  position: relative;
+}
+
+.poziom__strzalka {
+  position: absolute;
+  right: 0;
+  top: calc(var(--pas) / 2 - 11px);
+  transform: scaleX(-1);
+  transition: transform 260ms var(--krzywa);
+}
+
+.poziom:hover .poziom__strzalka {
+  transform: translateX(5px) scaleX(-1);
+}
+
 .poziom__opis {
   max-width: 34rem;
   line-height: 1.42;
@@ -253,6 +291,10 @@
 
 .poziom--pusty:hover .poziom__tytul {
   text-decoration: none;
+}
+
+.rozdzial__naraz {
+  margin-top: -12px;
 }
 
 .rozdzial__reset {
@@ -314,14 +356,18 @@
 
 @media (max-width: 719px) {
   .rozdzial {
-    gap: 44px;
+    gap: 34px;
   }
 
+  .rozdzial__sekcja {
+    gap: 22px;
+  }
+
+  /* Okładka obok tytułu, żeby pierwszy poziom był widoczny bez przewijania. */
   .rozdzial__glowa {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
+    grid-template-columns: 96px minmax(0, 1fr);
+    align-items: center;
+    gap: 14px 22px;
   }
 
   .rozdzial__tekst {
@@ -329,49 +375,52 @@
   }
 
   .rozdzial__wstecz {
-    order: -1;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    justify-self: start;
     margin: 0;
   }
 
-  .rozdzial__okladka {
-    width: min(164px, 42vw);
-    margin: 4px 0 10px 6px;
+  .rozdzial__okladka,
+  .rozdzial__okladki {
+    grid-row: 2 / span 2;
   }
 
   .rozdzial__okladka .rewers {
-    --r-talia: 14px;
-    --obrzeze: 8px;
-    --numer: 3.1rem;
-  }
-
-  .rozdzial__obok {
-    display: block;
-    position: absolute;
-    inset: 0;
-    transform-origin: 50% 130%;
-  }
-
-  .rozdzial__obok--1 {
-    transform: translateX(34%) rotate(7deg);
-  }
-
-  .rozdzial__obok--2 {
-    transform: translateX(70%) rotate(16deg);
+    --r-talia: 11px;
+    --obrzeze: 5px;
+    --numer: 1.9rem;
   }
 
   .rozdzial__okladki {
-    width: 290px;
-    aspect-ratio: 1 / 0.94;
+    aspect-ratio: 5 / 7.4;
   }
 
   .rozdzial__okladki .rewers {
-    --r-talia: 13px;
-    --obrzeze: 7px;
-    --numer: 2.8rem;
+    --r-talia: 9px;
+    --obrzeze: 4px;
+    --numer: 1.4rem;
   }
 
   .rozdzial .tytul-strony {
-    margin-top: 14px;
+    align-self: end;
+    font-size: clamp(1.7rem, 7.6vw, 2.2rem);
+    line-height: 1.04;
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  .rozdzial__glowa .wstep {
+    align-self: start;
+  }
+
+  /* Poziomy leżą tu zaraz pod przyciskiem, więc skrót nie jest potrzebny. */
+  .rozdzial__sciezka {
+    display: none;
+  }
+
+  .rozdzial__akcje {
+    grid-column: 1 / -1;
   }
 
   .rozdzial__akcje {
@@ -391,6 +440,7 @@
   .poziom {
     grid-template-columns: 96px minmax(0, 1fr);
     gap: 0 16px;
+    padding-right: 28px;
   }
 
   .poziom__karta {
