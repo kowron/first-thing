@@ -19,6 +19,16 @@ def put(rel, html, bridge=True):
 
 def rd(p): return open(p, encoding='utf-8').read()
 
+# Spokój w tle: ozdoby poruszają się kilka sekund po wejściu albo kliknięciu i zastygają (ciągły ruch dużych rysunków zacina telefony).
+# Zatrzymuje się tylko samo kołysanie; animacje wejścia (drugie i dalsze na liście) działają bez zmian. Pływające plamy tła stają po 2 s na stałe.
+CISZA = ('<style>.mx-cisza .wyq{animation-play-state:paused,running,running!important}.mx-cisza .logo .lf,.mx-plamy .b1,.mx-plamy .b2,.mx-plamy .b3{animation-play-state:paused!important}</style>'
+         '<script>(function(){var r=document.documentElement,t;function g(){clearTimeout(t);r.classList.remove("mx-cisza");t=setTimeout(function(){r.classList.add("mx-cisza")},6000)}'
+         'g();addEventListener("click",g,true);addEventListener("hashchange",g);setTimeout(function(){r.classList.add("mx-plamy")},2000)})()</script>')
+def cisza(html, name):
+    i = html.find('</head>')
+    assert i > 0, name
+    return html[:i] + CISZA + html[i:]
+
 def lang(html, key, name, need=2):   # need: ile co najmniej wystąpień klucza (odczyt + zapis; Szpilki mają jedną stałą)
     n = html.count("'%s'" % key)
     assert n >= need, '%s: oczekiwano co najmniej %d wystąpień %s, jest %d' % (name, need, key, n)
@@ -30,13 +40,13 @@ put('konczyny/index.html', lang(k, 'konczyny:lang', 'konczyny'))
 shutil.copy(S + '/konczyny/site/fonts.css', OUT + '/konczyny/fonts.css')
 
 put('tulow/index.html', rd(H + '/src/tulow/index.html'))
-put('czaszka/index.html', lang(rd(H + '/src/czaszka/index.html'), 'czaszkarum:lang', 'czaszka'))
+put('czaszka/index.html', cisza(lang(rd(H + '/src/czaszka/index.html'), 'czaszkarum:lang', 'czaszka'), 'czaszka'))
 put('czaszka/szpilki.html', lang(rd(H + '/src/czaszka/szpilki.html'), 'czaszkarum:lang', 'szpilki', 1), bridge=False)
-put('serduszkarum/index.html', lang(rd(S + '/serduszkarum/site/index.html'), 'naczyniarum:lang', 'serduszkarum'))
+put('serduszkarum/index.html', cisza(lang(rd(S + '/serduszkarum/site/index.html'), 'naczyniarum:lang', 'serduszkarum'), 'serduszkarum'))
 shutil.copy(S + '/serduszkarum/site/fonts.css', OUT + '/serduszkarum/fonts.css')
 b = lang(rd(S + '/brzuszek/site/index.html'), 'naczyniarum:lang', 'brzuszek')   # przed zmianą przestrzeni nazw
 n = b.count('naczyniarum'); b = b.replace('naczyniarum', 'brzuszek'); print('brzuszek: zmienione klucze', n)
-put('brzuszek/index.html', b)
+put('brzuszek/index.html', cisza(b, 'brzuszek'))
 shutil.copy(S + '/brzuszek/site/fonts.css', OUT + '/brzuszek/fonts.css')
 # ryciny notatek są w osobnych plikach (ryciny/<rozdział>.js) i doczytują się dopiero, gdy student do nich dojedzie
 shutil.rmtree(OUT + '/brzuszek/ryciny', ignore_errors=True)

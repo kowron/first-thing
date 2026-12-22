@@ -131,4 +131,4 @@ W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o pro
 - Podział i kod: Opus 5.6.
 
 ## Płynność stron (zgłoszenie użytkownika, 22.12.2026)
-Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkanaście stałych animacji, nic pełnoekranowego w ciągłym ruchu, ciężkie tła jako obrazki WebP. Przed publikacją zmierzyć pracę przy bezczynności (`brzuszek/wystroj/HUB/src/plynT.js`).
+Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkanaście stałych animacji, nic pełnoekranowego w ciągłym ruchu, ciężkie tła jako obrazki WebP. Przed publikacją zmierzyć pracę przy bezczynności (`brzuszek/wystroj/HUB/src/plynT.js`, działy: `spokoj.js`). W działach ozdoby zastygają po 6 s, tło po 2 s (wstawka `CISZA` w `anatomium/build_hub.py`).
