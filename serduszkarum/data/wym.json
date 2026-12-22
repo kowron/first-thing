@@ -307,6 +307,7 @@
        "t": "Zatoka wieńcowa",
        "w": "dopływy",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "żyła wielka serca",
@@ -314,14 +315,9 @@
          "bruzda międzykomorowa przednia"
         ],
         [
-         "żyła mała serca",
-         "v. cordis parva",
-         "prawa część bruzdy wieńcowej"
-        ],
-        [
-         "żyła średnia serca",
-         "v. cordis media",
-         "bruzda międzykomorowa tylna"
+         "żyła skośna przedsionka lewego",
+         "v. obliqua atrii sinistri",
+         ""
         ],
         [
          "żyła tylna komory lewej",
@@ -329,9 +325,14 @@
          ""
         ],
         [
-         "żyła skośna przedsionka lewego",
-         "v. obliqua atrii sinistri",
-         ""
+         "żyła średnia serca",
+         "v. cordis media",
+         "bruzda międzykomorowa tylna"
+        ],
+        [
+         "żyła mała serca",
+         "v. cordis parva",
+         "prawa część bruzdy wieńcowej"
         ]
        ]
       },
@@ -430,6 +431,7 @@
        "w": "gałęzie",
        "pg": "249, 254, 264",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "pień ramienno-głowowy",
@@ -496,6 +498,7 @@
        "t": "Tętnica szyjna wewnętrzna",
        "w": "gałęzie",
        "pg": "269–276, 280",
+       "ko": 1,
        "items": [
         [
          "gałąź szyjno-bębenkowa",
@@ -579,6 +582,7 @@
        "w": "gałęzie",
        "pg": "284–285, 300",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica tarczowa górna",
@@ -627,12 +631,8 @@
        "t": "Tętnica tarczowa górna",
        "w": "gałęzie",
        "pg": "286–287, 300",
+       "ko": 1,
        "items": [
-        [
-         "gałęzie gruczołowe",
-         "",
-         "do tarczycy: przednia, tylna i boczna"
-        ],
         [
          "gałąź podgnykowa",
          "r. infrahyoideus",
@@ -652,6 +652,11 @@
          "gałąź pierścienno-tarczowa",
          "r. cricothyroideus",
          ""
+        ],
+        [
+         "gałęzie gruczołowe",
+         "",
+         "do tarczycy: przednia, tylna i boczna"
         ]
        ]
       },
@@ -660,6 +665,7 @@
        "t": "Tętnica językowa",
        "w": "gałęzie",
        "pg": "288, 300",
+       "ko": 1,
        "items": [
         [
          "gałąź nadgnykowa",
@@ -689,6 +695,7 @@
        "w": "gałęzie",
        "pg": "289–292, 300",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica podniebienna wstępująca",
@@ -701,13 +708,13 @@
          "część szyjna"
         ],
         [
-         "tętnica podbródkowa",
-         "a. submentalis",
+         "gałęzie gruczołowe",
+         "rr. glandulares",
          "część szyjna"
         ],
         [
-         "gałęzie gruczołowe",
-         "rr. glandulares",
+         "tętnica podbródkowa",
+         "a. submentalis",
          "część szyjna"
         ],
         [
@@ -755,6 +762,7 @@
        "t": "Tętnica potyliczna",
        "w": "gałęzie",
        "pg": "292–293, 300",
+       "ko": 1,
        "items": [
         [
          "gałęzie mostkowo-obojczykowo-sutkowe",
@@ -788,6 +796,7 @@
        "t": "Tętnica uszna tylna",
        "w": "gałęzie",
        "pg": "294, 300",
+       "ko": 1,
        "items": [
         [
          "tętnica rylcowo-sutkowa",
@@ -811,6 +820,7 @@
        "t": "Tętnica skroniowa powierzchowna",
        "w": "gałęzie",
        "pg": "294–295, 300",
+       "ko": 1,
        "items": [
         [
          "gałęzie przyusznicze",
@@ -855,6 +865,7 @@
        "w": "gałęzie w trzech częściach",
        "pg": "295–299",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica uszna głęboka",
@@ -960,6 +971,7 @@
        "w": "gałęzie wraz z gałęziami pni",
        "pg": "305, 313, 318–319",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica kręgowa",
@@ -977,11 +989,6 @@
          "część wstępująca; pień trzech tętnic"
         ],
         [
-         "tętnica tarczowa dolna",
-         "a. thyroidea inferior",
-         "z pnia tarczowo-szyjnego; główna gałąź"
-        ],
-        [
          "tętnica nadłopatkowa",
          "a. suprascapularis",
          "z pnia tarczowo-szyjnego"
@@ -990,6 +997,11 @@
          "tętnica poprzeczna szyi",
          "a. transversa colli",
          "z pnia tarczowo-szyjnego"
+        ],
+        [
+         "tętnica tarczowa dolna",
+         "a. thyroidea inferior",
+         "z pnia tarczowo-szyjnego; główna gałąź"
         ],
         [
          "pień żebrowo-szyjny",
@@ -1033,6 +1045,7 @@
        "w": "gałęzie",
        "pg": "324–330",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica piersiowa najwyższa",
@@ -1077,6 +1090,7 @@
        "w": "gałęzie",
        "pg": "332–339",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "gałęzie mięśniowe",
@@ -1116,6 +1130,7 @@
        "w": "gałęzie",
        "pg": "341–345",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica wsteczna promieniowa",
@@ -1160,6 +1175,7 @@
        "w": "gałęzie",
        "pg": "348–349",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica wsteczna łokciowa",
@@ -1167,14 +1183,14 @@
          ""
         ],
         [
+         "tętnica międzykostna wspólna",
+         "a. interossea communis",
+         "→ przednia i tylna"
+        ],
+        [
          "gałąź dłoniowa nadgarstka",
          "r. carpeus palmaris",
          "do sieci dłoniowej nadgarstka"
-        ],
-        [
-         "gałąź dłoniowa głęboka",
-         "r. palmaris profundus",
-         "do łuku dłoniowego głębokiego"
         ],
         [
          "gałąź grzbietowa nadgarstka",
@@ -1182,9 +1198,9 @@
          "do sieci grzbietowej nadgarstka"
         ],
         [
-         "tętnica międzykostna wspólna",
-         "a. interossea communis",
-         "→ przednia i tylna"
+         "gałąź dłoniowa głęboka",
+         "r. palmaris profundus",
+         "do łuku dłoniowego głębokiego"
         ],
         [
          "łuk dłoniowy powierzchowny",
@@ -1235,6 +1251,7 @@
        "w": "gałęzie trzewne i ścienne",
        "pg": "360–365",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "gałęzie oskrzelowe",
@@ -1257,14 +1274,14 @@
          "trzewne"
         ],
         [
-         "tętnice przeponowe górne",
-         "aa. phrenicae superiores",
-         "ścienne"
-        ],
-        [
          "tętnice międzyżebrowe tylne",
          "aa. intercostales posteriores",
          "ścienne, III–XI"
+        ],
+        [
+         "tętnice przeponowe górne",
+         "aa. phrenicae superiores",
+         "ścienne"
         ],
         [
          "tętnica podżebrowa",
@@ -1279,6 +1296,7 @@
        "w": "gałęzie w grupach",
        "pg": "365–366, 390–391",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica przeponowa",
@@ -1361,6 +1379,7 @@
        "w": "gałęzie",
        "pg": "374, 391",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica żołądkowa lewa",
@@ -1384,16 +1403,17 @@
        "t": "Tętnica krezkowa górna",
        "w": "gałęzie",
        "pg": "380–384, 391",
+       "ko": 1,
        "items": [
-        [
-         "tętnice jelita czczego i krętego",
-         "aa. jejunales et ilei",
-         "z lewego obwodu"
-        ],
         [
          "tętnica trzustkowo-dwunastnicza dolna",
          "a. pancreaticoduodenalis inferior",
          "z prawego obwodu"
+        ],
+        [
+         "tętnice jelita czczego i krętego",
+         "aa. jejunales et ilei",
+         "z lewego obwodu"
         ],
         [
          "tętnica okrężnicza środkowa",
@@ -1417,6 +1437,7 @@
        "t": "Tętnica krezkowa dolna",
        "w": "gałęzie",
        "pg": "387–388, 391",
+       "ko": 1,
        "items": [
         [
          "tętnica okrężnicza lewa",
@@ -1440,6 +1461,7 @@
        "t": "Tętnica krzyżowa pośrodkowa",
        "w": "gałęzie ścienne",
        "pg": "390",
+       "ko": 1,
        "items": [
         [
          "tętnica lędźwiowa najniższa",
@@ -1484,6 +1506,7 @@
        "w": "gałęzie ścienne i trzewne",
        "pg": "393–397, 414",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica biodrowo-lędźwiowa",
@@ -1516,13 +1539,13 @@
          "trzewna; → tt. pęcherzowe górne"
         ],
         [
-         "tętnica pęcherzowa dolna",
-         "a. vesicalis inferior",
+         "tętnica nasieniowodu albo maciczna",
+         "a. ductus deferentis / a. uterina",
          "trzewna"
         ],
         [
-         "tętnica nasieniowodu albo maciczna",
-         "a. ductus deferentis / a. uterina",
+         "tętnica pęcherzowa dolna",
+         "a. vesicalis inferior",
          "trzewna"
         ],
         [
@@ -1567,6 +1590,7 @@
        "w": "gałęzie",
        "pg": "415–418",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica nabrzuszna dolna",
@@ -1586,6 +1610,7 @@
        "w": "gałęzie",
        "pg": "420–430",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica nabrzuszna powierzchowna",
@@ -1620,6 +1645,7 @@
        "w": "gałęzie",
        "pg": "432–436",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "tętnica górna przyśrodkowa kolana",
@@ -1673,6 +1699,7 @@
        "t": "Tętnica piszczelowa przednia",
        "w": "gałęzie",
        "pg": "438–439, 443",
+       "ko": 1,
        "items": [
         [
          "tętnica wsteczna piszczelowa tylna",
@@ -1690,13 +1717,13 @@
          ""
         ],
         [
-         "tętnica kostkowa przednia przyśrodkowa",
-         "a. malleolaris anterior medialis",
+         "tętnica kostkowa przednia boczna",
+         "a. malleolaris anterior lateralis",
          ""
         ],
         [
-         "tętnica kostkowa przednia boczna",
-         "a. malleolaris anterior lateralis",
+         "tętnica kostkowa przednia przyśrodkowa",
+         "a. malleolaris anterior medialis",
          ""
         ],
         [
@@ -1712,21 +1739,27 @@
        "w": "gałęzie",
        "pg": "439–442",
        "bz": 1,
+       "ko": 1,
        "items": [
-        [
-         "tętnica strzałkowa",
-         "a. peronea",
-         "główna gałąź"
-        ],
         [
          "gałąź okalająca strzałkę",
          "r. circumflexus fibulae",
          "z górnego odcinka"
         ],
         [
+         "tętnica strzałkowa",
+         "a. peronea",
+         "główna gałąź"
+        ],
+        [
          "tętnica odżywcza piszczeli",
          "a. nutricia tibiae",
          "z górnego odcinka"
+        ],
+        [
+         "gałęzie mięśniowe",
+         "rr. musculares",
+         ""
         ],
         [
          "gałąź kostki przyśrodkowej",
@@ -1737,11 +1770,6 @@
          "gałęzie piętowe",
          "rr. calcanei",
          "z dolnego odcinka"
-        ],
-        [
-         "gałęzie mięśniowe",
-         "rr. musculares",
-         ""
         ],
         [
          "tętnica podeszwowa przyśrodkowa",
@@ -1760,6 +1788,7 @@
        "t": "Tętnica grzbietowa stopy",
        "w": "gałęzie",
        "pg": "444–447",
+       "ko": 1,
        "items": [
         [
          "tętnice przyśrodkowe stępu",
@@ -1831,6 +1860,7 @@
        "t": "Żyła główna górna",
        "w": "z czego powstaje i dopływ",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "żyła ramienno-głowowa prawa",
@@ -1866,11 +1896,6 @@
          "korzeń"
         ],
         [
-         "żyły tarczowe dolne",
-         "vv. thyroideae inferiores",
-         ""
-        ],
-        [
          "żyła kręgowa",
          "v. vertebralis",
          ""
@@ -1878,6 +1903,11 @@
         [
          "żyła szyjna głęboka",
          "v. cervicalis profunda",
+         ""
+        ],
+        [
+         "żyły tarczowe dolne",
+         "vv. thyroideae inferiores",
          ""
         ],
         [
@@ -1899,14 +1929,14 @@
          "początek – korzeń stały"
         ],
         [
-         "żyły międzyżebrowe tylne prawe",
-         "vv. intercostales posteriores dextrae",
-         "IV–XI"
-        ],
-        [
          "żyła podżebrowa prawa",
          "v. subcostalis dextra",
          ""
+        ],
+        [
+         "żyły międzyżebrowe tylne prawe",
+         "vv. intercostales posteriores dextrae",
+         "IV–XI"
         ],
         [
          "żyła międzyżebrowa górna prawa",
@@ -1950,6 +1980,7 @@
        "t": "Żyła główna dolna",
        "w": "z czego powstaje i dopływy",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "żyły biodrowe wspólne",
@@ -1957,19 +1988,19 @@
          "korzenie"
         ],
         [
-         "żyły przeponowe dolne",
-         "vv. phrenicae inferiores",
-         "ścienne"
-        ],
-        [
          "żyły lędźwiowe",
          "vv. lumbales",
          "ścienne"
         ],
         [
-         "żyły wątrobowe",
-         "vv. hepaticae",
-         "trzewne"
+         "żyły przeponowe dolne",
+         "vv. phrenicae inferiores",
+         "ścienne"
+        ],
+        [
+         "żyła jądrowa albo jajnikowa prawa",
+         "v. testicularis / ovarica dextra",
+         "trzewna; lewa → żyła nerkowa lewa"
         ],
         [
          "żyły nerkowe",
@@ -1982,9 +2013,9 @@
          "trzewna; lewa → żyła nerkowa lewa"
         ],
         [
-         "żyła jądrowa albo jajnikowa prawa",
-         "v. testicularis / ovarica dextra",
-         "trzewna; lewa → żyła nerkowa lewa"
+         "żyły wątrobowe",
+         "vv. hepaticae",
+         "trzewne"
         ]
        ]
       }
@@ -2000,11 +2031,17 @@
        "t": "Żyła szyjna wewnętrzna",
        "w": "dopływy",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "zatoka skalista dolna",
          "sinus petrosus inferior",
          ""
+        ],
+        [
+         "żyła potyliczna",
+         "v. occipitalis",
+         "częściowo"
         ],
         [
          "żyły gardłowe",
@@ -2020,11 +2057,6 @@
          "żyła twarzowa",
          "v. facialis",
          ""
-        ],
-        [
-         "żyła potyliczna",
-         "v. occipitalis",
-         "częściowo"
         ],
         [
          "żyły tarczowe górne",
@@ -2043,6 +2075,7 @@
        "t": "Żyła szyjna zewnętrzna",
        "w": "z czego powstaje i dopływy",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "żyła uszna tylna",
@@ -2060,13 +2093,13 @@
          "korzeń przedni"
         ],
         [
-         "żyła nadłopatkowa",
-         "v. suprascapularis",
+         "żyły poprzeczne szyi",
+         "vv. transversae colli",
          ""
         ],
         [
-         "żyły poprzeczne szyi",
-         "vv. transversae colli",
+         "żyła nadłopatkowa",
+         "v. suprascapularis",
          ""
         ],
         [
@@ -2114,6 +2147,7 @@
        "t": "Żyła odpiszczelowa",
        "w": "dopływy",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "żyła odpiszczelowa dodatkowa",
@@ -2148,6 +2182,7 @@
        "t": "Żyła wrotna",
        "w": "korzenie i dopływy",
        "bz": 1,
+       "ko": 1,
        "items": [
         [
          "żyła krezkowa górna",

@@ -649,6 +649,7 @@ canvas.fx{position:fixed;inset:0;width:100%;height:100%;z-index:80;pointer-event
 .wq .fq{align-self:flex-start}
 .wq h1{font-size:clamp(25px,7vw,34px);line-height:1.12;font-weight:640;letter-spacing:-.015em}
 .wq .ww{font:600 17.5px/1.35 var(--sans);color:var(--ink2)}.wq .ww b{color:var(--ink);font-weight:750}
+.wq .ww .wko{display:block;margin-top:2px;font:500 10.5px/1.25 var(--sans);color:var(--ink3)}
 .wq .wn{display:inline-flex;align-items:baseline;gap:8px;align-self:flex-start;padding:10px 18px 9px;border-radius:18px;background:var(--pgbg);box-shadow:inset 0 0 0 1.5px var(--pgln);color:var(--pg)}
 .wq .wn b{font:640 46px/1 var(--serif);letter-spacing:-.02em}.wq .wn span{font:750 15px/1 var(--sans)}
 .wq .wtip{font:500 14.5px/1.45 var(--sans);color:var(--ink2)}
@@ -1557,7 +1558,7 @@ function wSes(keep){var X=W.ses;if(!X||!X.q.length){wResult();return}view='wses'
   var c=WC[X.q[0]],s=c.deck.sec;setWorld(s.pc);
   $('#rnd').textContent=X.drawer?'Nie umiem':'Wymienianka';$('#pb').style.width=(X.total?X.done/X.total*100:0).toFixed(1)+'%';$('#pc').textContent=Math.min(X.done+1,X.total)+' / '+X.total;
   var h='<article class="wq pc-'+s.pc+'"><div class="cr">'+wCrumb(c)+wBz(c)+'</div>'+(X.fails[c.id]?'<span class="fq f3">wraca · poprzednio nie wszystko</span>':'')
-   +'<h1>'+esc(c.t)+'</h1><p class="ww">'+(c.fk?'Pytanie':'Wymień')+': <b>'+esc(c.w)+'</b></p><div class="wn"><b>'+c.n+'</b><span>'+pl(c.n,'pozycja','pozycje','pozycji')+'</span></div>';
+   +'<h1>'+esc(c.t)+'</h1><p class="ww">'+(c.fk?'Pytanie':'Wymień')+': <b>'+esc(c.w)+'</b>'+(c.ko?'<small class="wko">kolejność od początku</small>':'')+'</p><div class="wn"><b>'+c.n+'</b><span>'+pl(c.n,'pozycja','pozycje','pozycji')+'</span></div>';
   if(X.open){var en=isF(),wn=en?(WYE.WN[c.id]||{}):{},note=en&&wn.n?wn.n:c.note;
     var wl='<ol class="wl">'+c.items.map(function(it,i){var la=en?((WYE.WE[c.id]||[])[i]||''):it[1],nt=en&&wn.i&&wn.i[i]!=null?wn.i[i]:it[2],ow=la.charAt(0)==='~',isen=en&&la!==it[1];if(ow)la=la.slice(1);return '<li style="--i:'+i+'"><span><b>'+esc(it[0])+'</b>'+(la?'<i'+(isen?' class="en"':'')+'>'+esc(la)+(ow?OWNM:'')+'</i>':'')+(nt?'<small>'+wPart(wOwn(esc(nt)))+'</small>':'')+'</span></li>'}).join('')+'</ol>';h+=wl+ownLeg(wl)
      +(note?'<p class="wnote">'+wOwn(esc(note))+'</p>':'')+(c.pg?'<span class="wpg">Bochenek, s. '+esc(c.pg)+'</span>':'')}
