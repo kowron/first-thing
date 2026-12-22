@@ -11,7 +11,9 @@ import numpy as np, json, os, sys, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from baza import *
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import dijkstra, connected_components
-DRZ = json.load(open('/home/user/first-thing/serduszkarum/data/mapa_tetnic.json')); TT = {}
+U = os.environ.get('UKLAD', 't')                                   # t = tętnice (domyślnie), z = żyły (import lib/zyly.py ustawia to sam)
+KAT, PLIK, PRZ = {'t': ('tetnice', 'dane3d.json', 'przydzial.json'), 'z': ('zyly', 'dane3d_zyly.json', 'przydzial_zyly.json')}[U]
+DRZ = json.load(open('/home/user/first-thing/serduszkarum/data/' + {'t': 'mapa_tetnic', 'z': 'mapa_zyl'}[U] + '.json')); TT = {}
 def _w(n, od=None, r=None, gl=0):
     r = n.get('r', r); g = n.get('typ') == 'grupa'
     TT[n['id']] = dict(id=n['id'], n=n['n'], la=n.get('la'), od=od, r=r, gr=g, typ=n.get('typ'), u=n.get('u'), w=n.get('w'), gl=gl, i=n.get('i', ''), s=n.get('s', ''), zesp=n.get('zesp', []))
@@ -95,14 +97,14 @@ class Region:
         if r is not None: rr = rr*r if np.isscalar(r) else _r(r, len(P))
         return s.dodaj(id, P, rr, od=od, zr='baza', **k)
     def zapisz(s):
-        f = f'{T3}/tetnice/{s.nazwa}.json'; json.dump(dict(region=s.nazwa, nacz=s.n), open(f, 'w'), ensure_ascii=False, separators=(',', ':')); print(f, len(s.n), 'naczyń,', len({c['id'] for c in s.n}), 'id'); return f
-PRAWE = {'t-podobojczykowa': 't-podobojczykowa-prawa', 't-szyjna-wspolna': 't-szyjna-wspolna-prawa'}          # rodzic po prawej stronie
+        f = f'{T3}/{KAT}/{s.nazwa}.json'; json.dump(dict(region=s.nazwa, nacz=s.n), open(f, 'w'), ensure_ascii=False, separators=(',', ':')); print(f, len(s.n), 'naczyń,', len({c['id'] for c in s.n}), 'id'); return f
+PRAWE = {'t': {'t-podobojczykowa': 't-podobojczykowa-prawa', 't-szyjna-wspolna': 't-szyjna-wspolna-prawa'}, 'z': {'z-szyjna-wewnetrzna': 'z-szyjna-wewnetrzna-prawa', 'z-podobojczykowa': 'z-podobojczykowa-prawa', 'z-ramienno-glowowa-lewa': 'z-ramienno-glowowa-prawa', 'z-biodrowa-wspolna': 'z-biodrowa-wspolna-prawa', 'z-nerkowa-lewa': 'z-nerkowa-prawa', 'z-nadnerczowa-lewa': 'z-nadnerczowa-prawa', 'z-jadrowa-lewa': 'z-jadrowa-prawa', 'z-podzebrowa-lewa': 'z-podzebrowa', 'z-miedzyzebrowe-tylne-lewe': 'z-miedzyzebrowe-tylne', 'z-ledzwiowa-wstepujaca-lewa': 'z-ledzwiowa-wstepujaca-prawa'}}[U]          # rodzic po prawej stronie
 def sklej(regiony=None, wyjscie=None, druk=True):
     """wszystkie regiony -> dane3d: prawe strony z lustra, początki dociągnięte do osi rodzica. Zwraca listę egzemplarzy {i,s,cz,od:[nr,ułamek]|None,os,r,dl}"""
     W, uw = [], []
-    for f in sorted(os.listdir(T3+'/tetnice')):
+    for f in sorted(os.listdir(T3+'/'+KAT)):
         if not f.endswith('.json') or (regiony and f[:-5] not in regiony): continue
-        N = json.load(open(T3+'/tetnice/'+f))['nacz']; praw = {(c['id'], c['cz']) for c in N if c['str'] == 'P'}
+        N = json.load(open(T3+'/'+KAT+'/'+f))['nacz']; praw = {(c['id'], c['cz']) for c in N if c['str'] == 'P'}
         for c in N:
             P = np.array(c['os'], float).reshape(-1, 3); W.append(dict(i=c['id'], s=c['str'], cz=c['cz'], rod=c['od'], P=P, r=np.array(c['r']), reg=f[:-5], zr=c.get('zr'), k={k: v for k, v in c.items() if k not in('id', 'str', 'cz', 'od', 'os', 'r', 'zr', 'lustro')}))
             if c['str'] == 'L' and c.get('lustro', True) and (c['id'], c['cz']) not in praw and c['id'] not in PRAWE: W.append(dict(W[-1], s='P', P=P*[-1, 1, 1], lus=1))
@@ -133,9 +135,9 @@ def sklej(regiony=None, wyjscie=None, druk=True):
     return W, uw
 def sprawdz(region, kosci=True):
     """kontrola regionu: kompletność id, początki przy rodzicu, promienie, ostre załamania, wnikanie w kości"""
-    N = json.load(open(f'{T3}/tetnice/{region}.json'))['nacz']; W, uw = sklej(druk=False); jest = {c['id'] for c in N}; zle = [u for u in uw if u.split()[0] in jest]
-    if os.path.exists(f'{T3}/przydzial.json'):
-        br = [i for i in json.load(open(f'{T3}/przydzial.json')).get(region, []) if i not in jest]; zle += ['BRAK '+i for i in br]
+    N = json.load(open(f'{T3}/{KAT}/{region}.json'))['nacz']; W, uw = sklej(druk=False); jest = {c['id'] for c in N}; zle = [u for u in uw if u.split()[0] in jest]
+    if os.path.exists(f'{T3}/{PRZ}'):
+        br = [i for i in json.load(open(f'{T3}/{PRZ}')).get(region, []) if i not in jest]; zle += ['BRAK '+i for i in br]
     S = Pow(sorted(json.load(open(T3+'/klasy.json'))['B']), lekko=6000) if kosci else None
     for c in W:
         if c['i'] not in jest or c['s'] == 'P' and c.get('lus'): continue
@@ -149,4 +151,4 @@ def sprawdz(region, kosci=True):
     print(region, ':', len(N), 'naczyń, problemów:', len(zle)); return zle
 if __name__ == '__main__':
     if sys.argv[1] == 'sprawdz': sprawdz(sys.argv[2])
-    if sys.argv[1] == 'sklej': sklej(wyjscie=T3+'/dane3d.json')
+    if sys.argv[1] == 'sklej': sklej(wyjscie=T3+'/'+PLIK)

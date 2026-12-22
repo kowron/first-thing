@@ -1,1 +1,2 @@
-PAUZA (decyzja użytkownika): to zlecenie rusza dopiero po odnowieniu limitu. Jeśli w pliku T3/START nie ma nazwy tego zlecenia, nic nie rób i od razu zakończ raportem z wpisem „PAUZA” w polu niegotowe.
+- 21:45 start; przeczytane PLAN, USTALENIA, BRIEF
+- 21:52 książka przeczytana (390–413), mierzę przekroje (kd_przekroj.py)

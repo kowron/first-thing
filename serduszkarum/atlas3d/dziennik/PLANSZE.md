@@ -1,0 +1,1 @@
+- 21:45 UTC PLANSZE: start (marszałek); przeczytane PLAN, USTALENIA, dzienniki. Teraz poznaję silnik i panel.
