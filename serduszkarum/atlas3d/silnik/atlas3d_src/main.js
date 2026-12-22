@@ -1,0 +1,200 @@
+/* ATLAS 3D – silnik (three.js). Globalnie: Atlas3D.otworz(el, opcje) → Promise<atlas>
+   opcje: dane (obiekt | adres dane3d.json), cialo (adres katalogu ze spis.json | null), drzewo {id:{n,la,od,gr,u,r}}, nazwa(id,str)→tekst, numer(id,str)→liczba, motyw, plec, stan,
+          na:{wybor(id,str,skad)→false zatrzymuje, najazd(id|null,str), kamera(stan), widoczne(lista), gotowe(paczka, n, razem), blad(e)}   (e.kod: 'brak-webgl' | 'utrata' | 'dane')
+   atlas: wybierz leć/lec widok obroc przybliz warstwy glebokosc podswietl podpisy zakryj rozwin plec motyw margines widoczne stan ustaw rozklad rozmiar zamknij – opis w PLAN.md i USTALENIA.md
+   suwak głębokości: 0 skóra+mięśnie · .25 mięśnie · .5 mięśnie głębokie · .75 kości i narządy (domyślnie) · 1 same tętnice */
+import * as T from 'three';
+import { przygotuj, para, droga, punkt } from './dane.js';
+import { MOTYWY, CSS } from './motyw.js';
+import { Rury } from './rury.js';
+import { Kamera, CALOSC } from './kamera.js';
+import { Soczewka } from './soczewka.js';
+import { Cialo, Glebia, rozpakuj } from './cialo.js';
+import { Tlo } from './tlo.js';
+import { Podpisy } from './podpisy.js';
+import { najlepszyWidok } from './widok.js';
+import { Rozklad } from './rozklad.js';
+const ogr = (x, a, b) => Math.min(b, Math.max(a, x)), sm = (a, b, x) => { x = ogr((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); };
+export const OKOLICE = {                                                 // cel, azymut, wysokość, szer. i wys. kadru w mm
+  calosc: null, glowa: [[4, -88, 1492], 32, 4, 330, 400], kg: [[285, -78, 1050], 14, 4, 420, 860], klatka: [[4, -168, 1228], 0, 3, 420, 420], brzuch: [[0, -72, 1020], 0, 3, 360, 380], miednica: [[0, -70, 845], 0, 4, 350, 300], kd: [[105, -70, 395], 16, 4, 380, 960],
+};
+const pobierz = async a => { const r = await fetch(a); if (!r.ok) throw Object.assign(new Error('Nie udało się wczytać: ' + a), { kod: 'dane' }); return r.json(); };
+
+class Atlas {
+  constructor(el, o, dane) {
+    this.el = el; this.o = o; this.na = o.na || {}; this.bez = matchMedia('(prefers-reduced-motion: reduce)').matches; el.classList.add('a3d'); if (!document.getElementById('a3d-css')) { const s = document.createElement('style'); s.id = 'a3d-css'; s.textContent = CSS; document.head.append(s); }
+    let R; try { R = this.R = new T.WebGLRenderer({ antialias: true, powerPreference: 'high-performance', stencil: false }); } catch (e) { throw Object.assign(new Error('Ta przeglądarka nie potrafi pokazać modelu 3D (brak WebGL 2).'), { kod: 'brak-webgl', powod: e }); }
+    R.autoClear = false; R.toneMapping = T.NeutralToneMapping; R.info.autoReset = false; el.prepend(R.domElement);
+    this.A = przygotuj(dane, o.drzewo); const N = this.N = this.A.E.length; this.wz = new Float32Array(N); this.wzC = new Float32Array(N); this.przyg = new Float32Array(N); this.wyr = new Float32Array(N); this.naj = new Float32Array(N); this.zlo = new Float32Array(N); this.rola = new Uint8Array(N); this.zlC = new Uint8Array(N); this.wyrJest = new Uint8Array(N);
+    this.nazwaF = o.nazwa || ((id) => (this.A.D[id] && this.A.D[id].n) || id); this.numF = o.numer || null; this.numery = new Map(); [...this.A.poId.keys()].forEach((k, i) => this.numery.set(k, i + 1));
+    this.K = new Kamera(el, { zadanie: () => this.zadanie(), klik: (p, typ, dwa, cel) => this.klik(p, typ, dwa, cel), najazd: (p, e) => this.najazdNa(p, e), poczatek: () => { this.oglPocz = true; }, punktPod: (x, y) => this.punktPod(x, y), osObrotu: () => this.osObrotu() }); this.K.bezRuchu = this.bez;
+    this.socz = new Soczewka(); this.rury = new Rury(this.A, this.socz); this.tlo = new Tlo(); this.C = new Cialo(this.socz, o.motyw || 'noc'); this.G = new Glebia(); this.napisy = new Podpisy(el, this); this.dym = document.createElement('div'); this.dym.className = 'a3d-dym'; el.append(this.dym);
+    const sc = s => { const x = new T.Scene(); x.matrixWorldAutoUpdate = false; x.add(s); return x; }; this.sR = sc(this.rury.rury); this.sT = sc(this.rury.tlum); this.sD = sc(this.rury.duch); this.sP = sc(this.rury.posw);
+    this.wyb = null; this.rozw = false; this.pl = o.plec || 'm'; this.C.plec = this.pl; this.krazki = []; this.diskS = 0; this.imp = null; this.brud = true; this.klatek = 0; this.jakosc = 0; this.czasy = []; this.fr = new T.Frustum(); this.mx = new T.Matrix4(); this.oN = null; this.ost3 = [0, 0, 0];
+    this.ustMotyw(o.motyw || 'noc'); this.rozmiar(); this.progi(true);
+    R.domElement.addEventListener('webglcontextlost', this.fUtr = e => { e.preventDefault(); this.utr = true; clearTimeout(this.tUtr); this.tUtr = setTimeout(() => this.utr && this.blad(Object.assign(new Error('Karta graficzna przerwała rysowanie modelu 3D.'), { kod: 'utrata' })), 2500); });
+    R.domElement.addEventListener('webglcontextrestored', this.fWr = () => { this.utr = false; clearTimeout(this.tUtr); this.rozmiar(); this.rury.wyslij(); this.zadanie(); });
+    if (typeof ResizeObserver === 'function') { this.ob = new ResizeObserver(() => this.rozmiar()); this.ob.observe(el); } this.fWid = () => { if (!document.hidden) this.zadanie(); }; document.addEventListener('visibilitychange', this.fWid);
+    if (o.stan) this.ustaw(o.stan); this.zadanie();
+  }
+  blad(e) { if (this.na.blad) this.na.blad(e); else console.error(e); }
+  nazwa(id, str) { return this.nazwaF(id, str); }
+  numer(id, str) { return this.numF ? this.numF(id, str) : this.numery.get(id); }
+  // ——— wczytywanie ciała ———
+  async wczytajCialo(adres) {
+    if (!adres) return; adres = adres.replace(/\/?$/, '/'); let sp; try { sp = await pobierz(adres + 'spis.json'); } catch (e) { this.blad(e); return; } const zr = sp.paczki || sp, L = (Array.isArray(zr) ? zr : Object.entries(zr).map(([n, q]) => ({ ...q, n }))).map(p => typeof p === 'string' ? { n: p } : p); this.ilePaczek = L.length; let n = 0;
+    for (const p of L) { if (this.koniec) return; const nz = p.n || p.nazwa || p.id || p.pak || p.plik; try { const j = await pobierz(adres + (p.plik || nz + '.json')); if (this.koniec) return; const d = await rozpakuj(j); if (this.koniec) return; this.C.dodaj(d, nz); if (!n) this.C.krok(0, true); n++; this.brud = true; this.gotGl = false; this.zadanie(); if (this.na.gotowe) this.na.gotowe(nz, n, L.length); } catch (e) { this.blad(Object.assign(e, { kod: e.kod || 'dane' })); } await new Promise(r => setTimeout(r, 30)); }
+  }
+  // ——— rozmiar, jakość ———
+  rozmiar() {
+    if (this.koniec) return; const W = this.el.clientWidth || 1, H = this.el.clientHeight || 1, d = Math.min(window.devicePixelRatio || 1, W < 720 ? 2.5 : 2); if (W === this.K.W && H === this.K.H && d === this.dprM) return; this.dprM = d; this.K.rozmiar(W, H); this.R.setPixelRatio(d); this.R.setSize(W, H, false); this.dpr = d; this.socz.rozmiar(W, H, d); this.G.rozmiar(W, H); this.napisy.rozmiar(W, H, d); this.napisy.trzeba = true; this.brud = true; this.gotGl = false; this.zadanie(); this.klatkaTeraz = true;
+  }
+  ustDpr(d) { if (Math.abs(d - this.dpr) < .01) return; this.dpr = d; this.R.setPixelRatio(d); this.socz.u.uSoczE.value.set(Math.floor(this.K.W * d), Math.floor(this.K.H * d)); this.brud = true; }
+  ustMotyw(m) { this.mNazwa = MOTYWY[m] ? m : 'noc'; this.mot = MOTYWY[this.mNazwa]; this.el.classList.toggle('noc', this.mNazwa === 'noc'); this.el.classList.toggle('dzien', this.mNazwa === 'dzien'); this.rury.motyw(this.mot); this.tlo.motyw(this.mot); this.C.motyw(this.mNazwa); this.socz.u.uSzklo.value = this.mNazwa === 'noc' ? .34 : .42; this.brud = true; this.napisy.trzeba = true; this.zadanie(); }
+  // ——— stan naczyń ———
+  /** cele wzrostu z powiększenia i wyboru */
+  progi(odRazu) {
+    const { E, kolej } = this.A, lm = Math.log(Math.max(.01, this.K.m)); const cof = this.wyb && !this.rozw ? .95 : 0;       // przy wyborze drobne niezwiązane gałęzie chowają się wcześniej
+    for (const n of kolej) { const e = E[n], rola = this.rola[n]; let g = this.rozw || e.m0 <= 0 || rola ? 1 : ogr((lm - cof - Math.log(e.m0)) / (Math.log(e.m1) - Math.log(e.m0)), 0, 1); if (e.plec && e.plec !== this.pl) g = 0; if (g > 0 && e.rod >= 0 && !(e.m0 <= 0)) { const w = this.wz[e.rod]; if (!odRazu && w < e.ul - .015) g = 0; } this.wzC[n] = g; if (odRazu) { this.wz[n] = g; this.rury.ust(n, 0, 0, g * g * (3 - 2 * g)); } } if (odRazu) this.rury.wyslij();
+  }
+  krokStanu(dt) {
+    const N = this.N, R = this.rury, uk = this.rozkl ? this.rozkl.zbior : null, od = this.bez, q1 = od ? 1 : 1 - Math.exp(-dt / 135), q2 = od ? 1 : 1 - Math.exp(-dt / 105), mx = dt / 430, jest = !!this.wyb; let z = false;
+    for (let n = 0; n < N; n++) {
+      const c = this.wzC[n]; let g = this.wz[n]; if (g !== c) { let d = (c - g) * q1; if (!od) d = ogr(d, -mx, mx); g += d; if (Math.abs(c - g) < .002) g = c; this.wz[n] = g; R.ust(n, 0, 0, uk && uk.has(n) ? 0 : g * g * (3 - 2 * g)); z = true; }
+      const r = this.rola[n], cp = Math.fround(jest && r < 4 ? (r === 3 ? .30 : r === 2 ? .12 : 1) : 0), cw = Math.fround(r === 5 ? 1 : r === 4 ? .5 : r === 2 ? .22 : 0), cz = this.zlC[n], cn = this.najN === n || (this.najZ && this.najZ.has(n)) ? 1 : 0;
+      let v = this.przyg[n]; if (v !== cp) { v += (cp - v) * q2; if (Math.abs(cp - v) < .01) v = cp; this.przyg[n] = v; R.ust(n, 0, 1, v); z = true; }
+      v = this.wyr[n]; if (v !== cw) { v += (cw - v) * q2; if (Math.abs(cw - v) < .01) v = cw; this.wyr[n] = v; R.ust(n, 0, 2, v); z = true; } v = this.naj[n]; if (v !== cn) { v += (cn - v) * (od ? 1 : 1 - Math.exp(-dt / 60)); if (Math.abs(cn - v) < .01) v = cn; this.naj[n] = v; R.ust(n, 0, 3, v); z = true; }
+      v = this.zlo[n]; if (v !== cz) { v += (cz - v) * q2; if (Math.abs(cz - v) < .01) v = cz; this.zlo[n] = v; R.ust(n, 1, 3, v); z = true; } this.wyrJest[n] = this.wyr[n] > .3 || this.naj[n] > .02 || this.zlo[n] > .02 ? 1 : 0;
+    }
+    if (z) R.wyslij(); return z;
+  }
+  krokImpulsu(dt) {
+    const I = this.imp, u = this.rury.u; if (!I) { u.uImpM.value = 0; return false; } I.t += dt; const f = I.t / I.T, cy = Math.floor(f); if (cy >= I.razy) { this.imp = null; u.uImpM.value = 0; return true; } u.uImp.value = -60 + (f - cy) * (I.dl + 420); u.uImpM.value = sm(0, .06, f - cy) * (cy === I.razy - 1 ? 1 - .3 * (f - cy) : 1); return true;
+  }
+  ukryte(n) { return !!(this.rozkl && this.rozkl.ukryte(n)); }
+  priorytet(n) { const e = this.A.E[n], r = this.rola[n]; if (this.wyb) { if (r === 5) return 1000; if (this.zlC[n] || this.najN === n) return 700; if (r === 4) return 520 - e.ul * 20; if (r === 3) return 390; return -1; } if (this.zlC[n]) return 700; return [0, 62, 46, 32, 20][e.p]; }
+  zaslon(o, r) { const g = this.G.w_(o[0], o[1]); return g < o[2] - r - 3.5; }
+  // ——— soczewka ———
+  krokSoczewki(dt) {
+    const K = this.K, [fw, fh] = K.wolne(), mn = Math.min(fw, fh), od = this.bez, L = []; let r = false; { const v = this.C.uSk.value; v.x = 1 - .86 * sm(1.5, 4.2, K.m); v.y = .93 * (1 - sm(.02, .25, this.C.gl)) * (1 - .25 * sm(2, 5, K.m)); } const chce = sm(1.75, 3.3, K.m) * (this.wyb ? .0 : 1) * (this.ognT ? 1 : 0) * (this.C.gl > .97 ? 0 : 1) * (this.rozkl ? 0 : 1); const d = chce - this.diskS; if (Math.abs(d) > .002) { this.diskS += d * (od ? 1 : 1 - Math.exp(-dt / 160)); r = true; } else this.diskS = chce;
+    if (this.diskS > .01) L.push({ x: K.cel[0], y: K.cel[1], z: K.cel[2], R: mn * (.30 + .05 * sm(3, 9, K.m)), zapas: 7 / Math.max(1, K.m * .35) + 1.5, sila: this.diskS });
+    for (const g of this.krazki) { const c = g.cel - g.sila; if (Math.abs(c) > .003) { g.sila += od ? c : ogr(c * (1 - Math.exp(-dt / 190)), -dt / 260, dt / 520); r = true; } else g.sila = g.cel; for (const k of g.L) L.push({ ...k, sila: g.sila * g.sila * (3 - 2 * g.sila) * k.moc }); }
+    this.krazki = this.krazki.filter(g => g.cel || g.sila > .004); this.socz.ustaw(L); return r;
+  }
+  korytarz() {
+    for (const g of this.krazki) g.cel = 0; if (!this.wyb) return; const L = [], q = [0, 0, 0, 0], K = this.K, E = this.A.E, mn = Math.min(...K.wolne()), dod = (n, s0, s1, R, moc) => { const e = E[n], kr = Math.max(3, (s1 - s0) / 60, R / 3 / Math.max(.2, this.skalaCel || K.skala)); for (let s = s0; s <= s1 + .01; s += kr) { punkt(e, s, q); L.push({ x: q[0], y: q[1], z: q[2], R: R + q[3] * 1.2 * (this.skalaCel || K.skala), zapas: q[3] + 1.6, moc }); } };
+    const R0 = ogr(mn * .085, 30, 74); for (const n of this.wyb.nry) dod(n, 0, E[n].dl, R0, 1); for (const n of this.wyb.gal) dod(n, 0, Math.min(E[n].dl, Math.max(30, E[n].dl * .55)), R0 * .62, 1); while (L.length > 170) for (let i = L.length - 1; i > 0; i -= 2) L.splice(i, 1); this.krazki.push({ sila: 0, cel: 1, L });
+  }
+  // ——— trafianie ———
+  /** najlepsze naczynie pod punktem ekranu: {n, s (mm), d (px), z, zasl} | null */
+  traf(x, y, tol, wys) {
+    const K = this.K, E = this.A.E, o = this.oT || (this.oT = [0, 0, 0]); let nb = null, wyn = -1e9;
+    for (const e of E) {
+      const n = e.nr, g = this.wz[n]; if (g < .25 || this.ukryte(n)) continue; K.rzut(e.b[0], e.b[1], e.b[2], o); const kr = K.f / Math.max(1, o[2]); if (o[2] < K.near || Math.hypot(o[0] - x, o[1] - y) > e.b[3] * kr * 1.05 + tol + 6) continue;
+      let ax = 0, ay = 0, az = 0, nd = 1e9, ns = 0, nz = 0, nr_ = 0; const smax = e.dl * g;
+      for (let i = 0; i < e.n; i++) { if (e.s[i] > smax && i) break; K.rzut(e.P[3 * i], e.P[3 * i + 1], e.P[3 * i + 2], o); if (i) { const dx = o[0] - ax, dy = o[1] - ay, l = dx * dx + dy * dy, t = l > 1e-6 ? ogr(((x - ax) * dx + (y - ay) * dy) / l, 0, 1) : 0, d = Math.hypot(ax + dx * t - x, ay + dy * t - y), z = az + (o[2] - az) * t, rp = Math.max(1.2, e.r[i] * K.f / Math.max(1, z)); if (d - rp < nd) { nd = d - rp; ns = e.s[i - 1] + (e.s[i] - e.s[i - 1]) * t; nz = z; nr_ = e.r[i]; } } ax = o[0]; ay = o[1]; az = o[2]; }
+      if (nd > tol) continue; const d = Math.max(0, nd), zasl = this.zaslon([x, y, nz], nr_), w = -d * 1.6 - (zasl ? 7 : 0) - nz * .02 * (wys || 1) - (this.wyb && this.przyg[n] > .6 ? 6 : 0) + (e.rs < 1.2 ? 1.2 : 0); if (w > wyn) { wyn = w; nb = { n, s: ns, d, z: nz, zasl }; }
+    }
+    return nb;
+  }
+  /** punkt świata pod kursorem: tętnica, potem powierzchnia ciała, w ostateczności płaszczyzna osi obrotu */
+  punktPod(x, y) { const K = this.K, t = this.traf(x, y, 26); this.ognT = !!t; if (t) return K.zEkranu(x, y, t.z); let g = this.gotGl ? this.G.w_(x, y) : Infinity; if (!isFinite(g)) g = K.D; if (K.m < 1.6) g = K.D + (g - K.D) * sm(1, 1.6, K.m); return K.zEkranu(x, y, g); }
+  osObrotu() {
+    const K = this.K, os = [0, -92, K.cel[2]]; if (K.m < 1.35) return os; const [cx, cy] = K.srodekEkranu(); let p = null; const o = [0, 0, 0];
+    if (this.wyb) { const q = this.wyb.srodek; K.rzut(q[0], q[1], q[2], o); if (o[0] > 0 && o[0] < K.W && o[1] > 0 && o[1] < K.H) p = q.slice(); }
+    if (!p) { const t = this.traf(cx, cy, Math.min(...K.wolne()) * .13); this.ognT = !!t; if (t) { punkt(this.A.E[t.n], t.s, this.q4 || (this.q4 = [0, 0, 0, 0])); p = this.q4.slice(0, 3); } } if (!p) { const g = this.gotGl ? this.G.w_(cx, cy) : Infinity; p = isFinite(g) ? K.zEkranu(cx, cy, g + 12) : K.cel.slice(); }
+    const w = sm(1.35, 2.2, K.m); return p.map((v, i) => os[i] + (v - os[i]) * w);
+  }
+  klik(p, typ, dwa, cel) {
+    const nap = cel && cel.closest && cel.closest('.a3d-n'); let id = null, str = null, t = null; if (nap) { id = nap.dataset.id; str = nap.dataset.str; } else { t = this.rozkl ? this.rozkl.traf(p[0], p[1], typ === 'touch' ? 18 : 8) : this.traf(p[0], p[1], typ === 'touch' ? 22 : 8); if (t) { const e = this.A.E[t.n]; id = e.id; str = e.str; } }
+    clearTimeout(this.tKlik); if (dwa) { const q = this.punktPod(p[0], p[1]); this.K.lec({ cel: q, skala: Math.min(Math.exp(this.K.granice()[1]), this.K.skala * 2.4) }, 620); return; }
+    if (id) { if (this.na.wybor && this.na.wybor(id, str, nap ? 'podpis' : 'cialo') === false) return; this.wybierz(id, { str }); }
+    else this.tKlik = setTimeout(() => { if (this.koniec) return; if (this.na.wybor && this.na.wybor(null, null, 'tlo') === false) return; this.wybierz(null); }, 330);
+  }
+  najazdNa(p, e) {
+    if (!p) { this.ustNaj(-1); if (this.rozkl) this.rozkl.najedz(-1); return; } if (this.K.wRuchu()) return; if (this.rozkl) { const q = this.rozkl.traf(p[0], p[1], 7); this.rozkl.najedz(q ? q.k : -1); this.ustNaj(q ? q.n : -1, null); return; } const nap = e && e.target && e.target.closest && e.target.closest('.a3d-n'); let n = -1; if (nap) { const q = para(this.A, nap.dataset.id, nap.dataset.str, this.pl); n = q.nry.length ? q.nry[0] : -1; } else { const t = this.traf(p[0], p[1], 7); n = t ? t.n : -1; } this.ustNaj(n, nap ? null : p);
+  }
+  ustNaj(n, p) {
+    if (n !== this.najN) { this.najN = n; const e = n >= 0 ? this.A.E[n] : null; this.najZ = e ? new Set(para(this.A, e.id, e.str, this.pl).nry) : null; this.el.classList.toggle('nad', n >= 0); const kl = e ? e.id + '|' + e.str : ''; if (kl !== this.najK) { this.najK = kl; if (this.na.najazd) this.na.najazd(e ? e.id : null, e ? e.str : null); } this.zadanie(); }
+    if (n >= 0 && p) { const e = this.A.E[n], l = this.napisy.m.get(e.id + '|' + e.str), zak = this.napisy.zak && this.napisy.zak(e.id, e.str); if (l && l.cel && this.napisy.tryb === true) this.dym.classList.remove('w'); else { this.dym.textContent = zak ? '?' : this.nazwa(e.id, e.str); this.dym.classList.add('w'); const w = this.dym.offsetWidth; this.dym.style.transform = `translate(${ogr(p[0] + 14, 4, this.K.W - w - 6)}px,${ogr(p[1] - 34, 4, this.K.H - 34)}px)`; } } else this.dym.classList.remove('w');
+  }
+  // ——— API ———
+  wybierz(id, { str, lot = true } = {}) {
+    clearTimeout(this.tKlik); if (id == null) { if (!this.wyb) return true; if (this.rozkl) this.rozklad(null); this.wyb = null; this.oczy(null); this.rola.fill(0); this.imp = null; this.drogaZero(); this.korytarz(); this.napisy.trzeba = true; this.zadanie(); return true; }
+    const p = para(this.A, id, str, this.pl); if (!p.nry.length) return false; if (this.wyb && this.wyb.id === id && this.wyb.str === p.str) { this.zadanie(); return true; } if (this.rozkl) this.rozklad(null);
+    const E = this.A.E, zbior = new Set(p.nry), gal = []; for (const n of p.nry) for (const d of E[n].dz) if (!zbior.has(d) && (!E[d].plec || E[d].plec === this.pl)) gal.push(d);
+    this.oczy(id); this.rola.fill(0); const gl = p.nry.reduce((a, b) => E[b].cz < E[a].cz ? b : a, p.nry[0]), D = droga(this.A, gl); for (const q of D) this.rola[q.nr] = 2; if (E[gl].rod >= 0) this.rola[E[gl].rod] = 3; for (const n of gal) this.rola[n] = 4; for (const n of p.nry) this.rola[n] = 5;
+    const q = [0, 0, 0, 0]; punkt(E[gl], E[gl].dl * .45, q); this.wyb = { id, str: p.str, nry: p.nry, gal, gl, droga: D, srodek: q.slice(0, 3) };
+    this.drogaZero(); let kon = 0; for (const w of D) { this.rury.ust(w.nr, 1, 0, w.od); this.rury.ust(w.nr, 1, 1, w.do); kon = w.od + w.do; } const od0 = D[D.length - 1].od; for (const n of p.nry) if (n !== gl) { this.rury.ust(n, 1, 0, od0); this.rury.ust(n, 1, 1, E[n].dl); } let dal = kon; for (const n of gal) { const r = E[E[n].rod], s = (r.nr === gl || zbior.has(r.nr) ? od0 : 0) + E[n].ul * r.dl; this.rury.ust(n, 1, 0, s); this.rury.ust(n, 1, 1, E[n].dl); dal = Math.max(dal, s + Math.min(E[n].dl, 150)); } this.rury.wyslij();
+    this.imp = this.bez ? null : { t: lot ? -350 : 0, T: ogr(900 + dal * 1.15, 1300, 2600), razy: 3, dl: dal }; this.skalaCel = null; if (lot) this.lotDo(p.nry, gal, D); this.korytarz(); this.napisy.trzeba = true; this.zadanie(); return true;
+  }
+  /** gałki oczne pokazujemy w czaszce tylko przy t. ocznej i jej gałęziach */
+  oczy(id) { let j = false; for (let i = id, n = 0; i && n < 20; n++) { if (i === 't-oczna') { j = true; break; } i = this.A.D[i] && this.A.D[i].od; } if (j !== !!this.C.oczy) { this.C.oczy = j; this.C.przelicz(); this.gotGl = false; } }
+  drogaZero() { for (let n = 0; n < this.N; n++) this.rury.ust(n, 1, 1, -1); this.rury.wyslij(); }
+  /** kadr na naczynia (z początkiem i pierwszymi odcinkami gałęzi) */
+  lotDo(nry, gal, D, czas) {
+    const E = this.A.E, K = this.K, [fw, fh] = K.wolne(), P = [], q = [0, 0, 0, 0], dod = (n, a, b, w) => { const e = E[n], k = Math.max(2, Math.min(24, Math.ceil((b - a) / 8))); for (let i = 0; i <= k; i++) { punkt(e, a + (b - a) * i / k, q); P.push([q[0], q[1], q[2], w]); } }; let dl = 0; for (const n of nry) { dod(n, 0, E[n].dl, 1); dl = Math.max(dl, E[n].dl); } for (const n of gal) dod(n, 0, Math.min(E[n].dl, Math.max(18, dl * .30)), .7);
+    const gl = E[nry[0]], [az, el] = najlepszyWidok(this.A, nry, P, gl, K.az), a = az * Math.PI / 180, e = el * Math.PI / 180, R = [Math.cos(a), Math.sin(a), 0], U = [-Math.sin(a) * Math.sin(e), Math.cos(a) * Math.sin(e), Math.cos(e)], F = [-Math.sin(a) * Math.cos(e), Math.cos(a) * Math.cos(e), -Math.sin(e)], il = (p, v) => p[0] * v[0] + p[1] * v[1] + p[2] * v[2];
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9, z = 0; for (const p of P) { const x = il(p, R), y = il(p, U); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); z += il(p, F) / P.length; } const X = (x0 + x1) / 2, Y = (y0 + y1) / 2, cel = [0, 1, 2].map(i => R[i] * X + U[i] * Y + F[i] * z), c = K.calosc(), kr = Math.max(...nry.map(n => E[n].r[0]));
+    const sk = ogr(Math.min(fw * .60 / Math.max(14, x1 - x0), fh * .66 / Math.max(14, y1 - y0), 44 / kr, Math.min(fw, fh) / (62 + 1.15 * Math.max(x1 - x0, y1 - y0))), c * 1.02, Math.min(c * 34, 26)); this.skalaCel = sk; return K.lec({ az, el, cel, skala: sk }, czas);
+  }
+  lec(co, { czas, str } = {}) {
+    this.ognT = ['klatka', 'brzuch', 'miednica'].includes(co); if (co === 'calosc' || co == null) return this.K.lec({ az: Math.abs(((this.K.az + 180) % 360 + 360) % 360 - 180) < 60 ? 0 : this.K.az, el: 0, cel: CALOSC.cel, skala: this.K.calosc() }, czas); const O = typeof co === 'string' && OKOLICE[co]; if (O) { const [fw, fh] = this.K.wolne(), s = Math.min(fw * .86 / O[3], fh * .88 / O[4]); return this.K.lec({ cel: O[0], az: O[1], el: O[2], skala: Math.max(s, this.K.calosc()) }, czas); }
+    const N = [].concat(co).flatMap(id => para(this.A, id, str, this.pl).nry); if (!N.length) return Promise.resolve(false); return this.lotDo(N, [], null, czas);
+  }
+  widok(n, { czas } = {}) { const V = { przod: [0, 0], tyl: [180, 0], lewy: [90, 0], prawy: [-90, 0], gora: [null, 80], dol: [null, -70] }[n]; if (V) return this.K.lec({ az: V[0] == null ? this.K.az : V[0], el: V[1] }, czas ?? 700); }
+  obroc(dAz, dEl = 0) { const K = this.K, b = K.lot ? K.lot.b : { az: K.az, el: K.elw, cel: K.cel, w: 1 / K.skala }; return K.lec({ az: b.az + dAz, el: ogr(b.el + dEl, -88, 88), cel: b.cel.slice(), skala: 1 / b.w }, 420); }
+  przybliz(k) { const K = this.K, b = K.lot ? K.lot.b : { az: K.az, el: K.elw, cel: K.cel, w: 1 / K.skala }, [lo, hi] = K.granice(); return K.lec({ az: b.az, el: b.el, cel: b.cel.slice(), skala: ogr(k / b.w, Math.max(Math.exp(lo), K.calosc()), Math.exp(hi)) }, 380); }
+  warstwy(w) { if (w) { Object.assign(this.C.war, w); this.C.przelicz(); this.gotGl = false; this.zadanie(); } return { ...this.C.war }; }
+  glebokosc(d) { if (d != null) { this.C.gl = ogr(d, 0, 1); this.C.przelicz(); this.gotGl = false; this.zadanie(); } return this.C.gl; }
+  podswietl(ids, { str } = {}) { this.zlC.fill(0); for (const id of ids || []) for (const n of para(this.A, id, str || (this.wyb && this.wyb.str), this.pl).nry) this.zlC[n] = 1; this.napisy.trzeba = true; this.zadanie(); }
+  podpisy(t = true) { this.napisy.tryb = t; this.napisy.odswiez(); this.napisy.trzeba = true; this.zadanie(); }
+  zakryj(fn) { this.napisy.zak = fn || null; this.napisy.odswiez(); this.napisy.trzeba = true; this.zadanie(); }
+  rozwin(t = true) { this.rozw = !!t; this.zadanie(); }
+  plec(p) { if (p) { this.pl = p; this.C.plec = p; this.C.przelicz(); this.gotGl = false; this.napisy.trzeba = true; this.zadanie(); } return this.pl; }
+  motyw(m) { if (m) { this.ustMotyw(m); this.napisy.odswiez(); } return this.mNazwa; }
+  margines(m) { this.K.margines(m); this.napisy.trzeba = true; this.zadanie(); }
+  widoczne() { return this.napisy.lista.map(l => ({ ...l })); }
+  zmianaListy() { this.listaZm = true; }
+  kam() { const K = this.K; return { az: +(((K.az + 180) % 360 + 360) % 360 - 180).toFixed(2), el: +K.elw.toFixed(2), skala: +K.skala.toFixed(4), powiekszenie: +K.m.toFixed(3), srodek: K.cel.map(x => +x.toFixed(1)), w_ruchu: K.wRuchu() }; }
+  stan() { return { kamera: this.kam(), wybor: this.wyb ? { id: this.wyb.id, str: this.wyb.str } : null, warstwy: { ...this.C.war }, glebokosc: this.C.gl, plec: this.pl, motyw: this.mNazwa, rozklad: !!(this.rozkl && this.rozkl.cel), rozwin: this.rozw, podpisy: this.napisy.tryb, ...this.kam() }; }
+  ustaw(s) { if (!s) return; if (s.motyw) this.motyw(s.motyw); if (s.plec) this.plec(s.plec); if (s.warstwy) this.warstwy(s.warstwy); if (s.glebokosc != null) this.glebokosc(s.glebokosc); if (s.rozwin != null) this.rozwin(s.rozwin); if (s.podpisy != null) this.podpisy(s.podpisy); if (s.wybor !== undefined) this.wybierz(s.wybor && s.wybor.id, { str: s.wybor && s.wybor.str, lot: false }); const k = s.kamera; if (k) this.K.lec({ az: k.az, el: k.el, cel: k.srodek, skala: ogr((k.powiekszenie || 1) * this.K.calosc(), ...this.K.granice().map(Math.exp)) }, 0); this.zadanie(); }
+  /** „rozłóż na schemat”; null = złóż z powrotem */
+  rozklad(id) {
+    if (id == null || id === false) { if (this.rozkl && this.rozkl.cel) { this.rozkl.cel = 0; this.rozkl.najedz(-1); if (this.wyb) this.korytarz(); this.zadanie(); } return true; }
+    if (typeof id === 'string' && !(this.wyb && this.wyb.id === id) && !this.wybierz(id)) return false; if (!this.wyb) return false; if (this.rozkl) { if (this.rozkl.wyb === this.wyb) { this.rozkl.cel = 1; this.zadanie(); return true; } this.rozkladKoniec(); }
+    this.rozkl = new Rozklad(this, this.wyb); for (const n of this.rozkl.zbior) this.rury.ust(n, 0, 0, 0); this.rury.wyslij(); for (const g of this.krazki) g.cel = 0; this.imp = null; this.napisy.trzeba = true; this.brud = true; this.zadanie(); return true;
+  }
+  rozkladKoniec() { const r = this.rozkl; this.rozkl = null; if (!r) return; for (const n of r.zbior) { const g = this.wz[n]; this.rury.ust(n, 0, 0, g * g * (3 - 2 * g)); } this.rury.wyslij(); r.zwolnij(); this.napisy.trzeba = true; this.brud = true; this.zadanie(); }
+  // ——— pętla ———
+  zadanie() { this.praca = true; if (this.raf || this.koniec || this.utr) return; this.raf = requestAnimationFrame(t => this.klatka(t)); }
+  klatka(t) {
+    this.raf = 0; if (this.koniec || this.utr) return; const po = this.oN == null || t - this.oN > 120, dt = po ? 16 : Math.max(1, t - this.oN); this.oN = t; const dk = Math.min(dt, 260), K = this.K; this.praca = false;
+    const ruch = K.krok(dk) | (K.pal.size && K.gestem ? 1 : 0), m = K.m; if (m !== this.mOst || this.rozw !== this.rwO || this.wyb !== this.wyO || this.pl !== this.plO || this.rosnie) { this.mOst = m; this.rwO = this.rozw; this.wyO = this.wyb; this.plO = this.pl; this.progi(); }
+    const st = this.krokStanu(dk); this.rosnie = st; const ci = this.C.krok(dk, this.bez), so = this.krokSoczewki(dk), im = this.krokImpulsu(dk); const ro = this.rozkl ? this.rozkl.krok(dk) : false, zywe = !!(ruch || st || ci || so || im || ro);
+    if (zywe || this.brud) { if (zywe && !po) this.pomiar(dt); this.rysuj(); }
+    if (ruch || st || ci || so) this.gotGl = false; const np = this.napisy.klatka(dk, !!(ruch || st)); if (this.listaZm) { this.listaZm = false; if (this.na.widoczne) this.na.widoczne(this.widoczne()); }
+    if (this.na.kamera && (ruch || !this.kamD)) { this.kamD = !ruch; this.na.kamera(this.kam()); } K.gestem = false;
+    if (zywe || np || this.praca) this.zadanie(); else this.cisza();
+  }
+  /** po zatrzymaniu: pełna ostrość, pomiar głębi, ostateczny układ podpisów – i koniec pracy */
+  cisza() {
+    if (this.na.kamera && !this.kamD) { this.kamD = true; this.na.kamera(this.kam()); } if (this.dpr !== this.dprM) { this.ustDpr(this.dprM); this.rysuj(); } this.czasy.length = 0; this.oN = null;
+    if (!this.gotGl && !this.glT) this.glT = setTimeout(async () => { this.glT = 0; if (this.koniec || this.utr || this.raf) return; const ok = await this.G.licz(this.R, this.C, this.K, this.socz); if (this.koniec || !ok || this.raf) return; this.gotGl = true; this.napisy.trzeba = true; this.napisy.t = 1e9; this.zadanie(); }, 40);
+  }
+  pomiar(dt) { const c = this.czasy; c.push(dt); if (c.length < 9) return; c.sort((a, b) => a - b); const s = c[4]; c.length = 0; if (s > 27 && this.dpr > .62) this.ustDpr(Math.max(.6, this.dpr * (s > 60 ? .6 : .8))); else if (s < 14 && this.dpr < this.dprM && !this.K.wRuchu()) this.ustDpr(Math.min(this.dprM, this.dpr * 1.2)); }
+  rysuj() {
+    const { R, K, rury, C, socz } = this, u = rury.u, d = this.dpr, W = K.W; this.brud = false; this.klatek++; R.info.reset();
+    u.uPx.value = K.f * d; u.uGrub.value = (W < 720 ? .95 : 1.1) * d; u.uObrys.value = (W < 720 ? .85 : .9) * d; rury.matP.uniforms.uNad.value = 11 * d; u.uEkr.value.set(W * d, K.H * d); this.fr.setFromProjectionMatrix(this.mx.multiplyMatrices(K.kam.projectionMatrix, K.kam.matrixWorldInverse)); rury.odsiej(this.fr, this.wz, this.wyrJest, this.przyg); socz.rysuj(R, K); C.odsiej(K, this.fr); this.tlo.ustaw(K);
+    R.clear(); R.render(this.tlo.scena, K.kam); R.render(C.pelne, K.kam); R.render(this.sD, K.kam); if (rury.posw.visible) R.render(this.sP, K.kam); R.render(this.sR, K.kam); if (rury.tlum.visible) R.render(this.sT, K.kam); if (C.jestSzklo) R.render(C.szklo, K.kam); R.render(C.skora, K.kam); if (this.rozkl) this.rozkl.rysuj(R);
+  }
+  diag() { return { klatki: this.klatek, trojkaty: this.R.info.render.triangles, wywolania: this.R.info.render.calls, dpr: this.dpr, egz: this.N, rury: this.rury.nt, wierzch: this.rury.nv, cialo: this.C.trojkaty, praca: !!(this.raf || this.glT), wyrosle: this.wz.reduce((a, x) => a + (x > .5), 0) }; }
+  zamknij() {
+    if (this.koniec) return; this.koniec = true; cancelAnimationFrame(this.raf); if (this.rozkl) { this.rozkl.zwolnij(); this.rozkl = null; } clearTimeout(this.glT); clearTimeout(this.tKlik); clearTimeout(this.tUtr); if (this.ob) this.ob.disconnect(); document.removeEventListener('visibilitychange', this.fWid); const c = this.R.domElement; c.removeEventListener('webglcontextlost', this.fUtr); c.removeEventListener('webglcontextrestored', this.fWr);
+    this.K.zwolnij(); this.rury.zwolnij(); this.socz.zwolnij(); this.C.zwolnij(); this.G.zwolnij(); this.tlo.zwolnij(); this.napisy.zwolnij(); this.dym.remove(); this.R.dispose(); this.R.forceContextLoss(); c.remove(); this.el.classList.remove('a3d', 'noc', 'dzien', 'nad', 'ciag');
+  }
+}
+Atlas.prototype['leć'] = Atlas.prototype.lec;
+export async function otworz(el, o = {}) {
+  const na = o.na || {}; try { const dane = typeof o.dane === 'string' ? await pobierz(o.dane) : o.dane; if (!dane || !Array.isArray(dane.e)) throw Object.assign(new Error('Brak danych tętnic.'), { kod: 'dane' }); const a = new Atlas(el, o, dane); a.wczytajCialo(o.cialo); return a; } catch (e) { if (na.blad) na.blad(e); throw e; }
+}

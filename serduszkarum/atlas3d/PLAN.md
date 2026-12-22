@@ -1,3 +1,5 @@
+> **PAUZA (decyzja użytkownika, 22.12 ok. 20:45): do odnowienia limitu nie zaczynamy nowych zleceń.** Dotyczy TYLKO: kd, mozg, miednica, SKŁADANIE, KONTROLA-1, KONTROLA-2, KONTROLA-3. Jeśli to Twoje zlecenie, a w `T3/START` nie ma jego nazwy: niczego nie czytaj dalej i nie rób, od razu zakończ raportem z jednym wpisem w `niegotowe`: „PAUZA”. SILNIK, CIAŁO, PANEL, klatka i brzuch pracują normalnie dalej – ta uwaga ich nie dotyczy.
+
 # Atlas tętnic 3D („Duży człowiek”) – plan i kontrakt
 T3 = /tmp/claude-0/s/560123589124/scratchpad/t3d · A = …/scratchpad/atlas56 (gotowy atlas 2D: tablice, app.js, styl) · R = /home/user/first-thing/serduszkarum (dane; tylko do czytania) · S = …/scratchpad
 

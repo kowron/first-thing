@@ -1,0 +1,75 @@
+// Ciało: paczki, warstwy (głębokość), przebieg nieprzezroczysty i „szklany” (soczewka, narządy półprzezroczyste), skóra-duch, mapa głębi.
+import * as T from 'three';
+import { rozpakuj, geometria, materialy } from 'cialo-modul';
+import { SOCZ_UNI, SOCZ_FUN } from './soczewka.js';
+const PROG = '.996', sm = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+// Krycie narządów w stanie domyślnym (warstwa „narządy” = 1): duże narządy szkliste, żeby było widać tętnice; 2 = wszystkie pełne.
+const KRYCIE = [[/serc|przedsion|komory|pien-pluc|nerka/, 1], [/^pluc/, .06], [/krezk|wiezadlo-szer|siec/, .035], [/watrob/, .17], [/zolad/, .20], [/jelit/, .10], [/okrezn|tasm|wyrost/, .16], [/grasic/, .10], [/sledz|trzust|dwunast|pecherz|przelyk|odbyt/, .30], [/nadnercz|jadro|najadrz|jajnik|macic|przewod|moczow|nasien|prostat/, .55], [/praci|cewk|pochw|jajowod/, .34]];
+const krycie = o => { if (o.g === 'mozg' || o.g === 'oko') return 1; for (const [w, k] of KRYCIE) if (w.test(o.id)) return k; return .5; };
+const FRAG = SOCZ_UNI + SOCZ_FUN;
+const SKORA = `{float soB=uSkK.y*vSt.x;if(soB>.004){kolor=mix(kolor,oswietl(vec3(.60,.33,.235)*mix(.72,1.,vSw.x),N,V,vSw.x,vSw.y,.52,.035,vec3(.42,.07,.03),.30),min(1.,soB*1.6));alfa=max(alfa*uSkK.x,soB);}else alfa*=uSkK.x;}if(alfa<.004)discard;`;
+const PELNE = `float soT=soczewka(vPk);if(alfa*soT<${PROG})discard;alfa=1.;`;
+const SZKLO = `float soT=soczewka(vPk),soW=alfa*soT;if(soW>=${PROG}||alfa<.004)discard;{float soF=1.-abs(dot(normalize(N),normalize(vPk)));float soG=uSzklo*(.035+.95*soF*soF*soF)*min(1.,alfa*3.);alfa=max(soW,max(soG*(1.-soW),0.));}if(alfa<.012)discard;`;
+export class Cialo {
+  constructor(socz, motyw) {
+    this.socz = socz; this.pelne = new T.Scene(); this.szklo = new T.Scene(); this.skora = new T.Scene(); this.gleb = new T.Scene(); for (const s of [this.pelne, this.szklo, this.skora, this.gleb]) s.matrixWorldAutoUpdate = false;
+    const w = a => ({ uniformy: socz.u, frag: FRAG, alfa: a }); this.M1 = materialy(T, { motyw, wstawki: w(PELNE) }); this.M2 = materialy(T, { motyw, wstawki: w(SZKLO), przezroczyste: true, tekstura: this.M1.wspolne && this.M1.wspolne.tSzum && this.M1.wspolne.tSzum.value }); this.uSk = { value: new T.Vector2(1, 0) }; this.M3 = materialy(T, { motyw, wstawki: { uniformy: { uSkK: this.uSk }, frag: 'uniform vec2 uSkK;', alfa: SKORA }, tekstura: this.M1.wspolne && this.M1.wspolne.tSzum && this.M1.wspolne.tSzum.value }); this.paczki = []; this.war = { skora: 1, miesnie: 1, kosci: 1, narzady: 1, zyly: 0 }; this.gl = .75; this.plec = 'm'; this.mSk = 1; this.aSk = -1; this.trojkaty = 0; this.zenskie = new Set();
+    this.matG = new T.RawShaderMaterial({ glslVersion: T.GLSL3, uniforms: { ...socz.u, uAl: { value: null }, uZ: { value: new T.Vector2(1, 2) } }, side: T.DoubleSide, vertexShader: `precision highp float;in vec3 position;in float aNr;uniform mat4 viewMatrix,projectionMatrix;uniform highp sampler2D uAl;out vec3 vPk;out float vA;void main(){vec4 c=viewMatrix*vec4(position,1.);vPk=c.xyz;vA=texelFetch(uAl,ivec2(int(aNr+.5),0),0).r;gl_Position=vA<.6?vec4(2.,2.,2.,1.):projectionMatrix*c;}`,
+      fragmentShader: `precision highp float;in vec3 vPk;in float vA;out vec4 w;uniform vec2 uZ;${FRAG}void main(){if(soczewka(vPk)<.5)discard;float z=clamp((-vPk.z-uZ.x)/(uZ.y-uZ.x),0.,.99999);vec3 e=fract(z*vec3(1.,255.,65025.));e-=e.yzz*vec3(1./255.,1./255.,0.);w=vec4(e,1.);}` });
+  }
+  dodaj(d, nazwa) {
+    const geo = d.geo = geometria(T, d), maty = geo.userData.maty, skor = new Set(d.obiekty.filter(o => o.g === 'skora').map(o => o.mat)), nowa = (g, m, gr) => { const h = new T.BufferGeometry(); for (const a in g.attributes) h.setAttribute(a, g.attributes[a]); h.setIndex(g.index); h.groups = gr; h.boundingSphere = new T.Sphere(new T.Vector3(0, -90, 780), 1400); const s = new T.Mesh(h, m); s.frustumCulled = false; s.matrixAutoUpdate = false; return s; };
+    const gr = geo.groups.map(g => ({ ...g })), L1 = this.M1.lista(d), L2 = this.M2.lista(d); for (const m of L2) { m.transparent = true; m.depthWrite = false; m.side = T.FrontSide; } const p = { d, nazwa, s1: this.M1.stan(d), s2: this.M2.stan(d), alfa: new Float32Array(d.obiekty.length).fill(-1), cel: new Float32Array(d.obiekty.length), kula: d.obiekty.map(o => o.b), mi: d.obiekty.map(o => maty.indexOf(o.mat)), sk: d.obiekty.map(o => o.g === 'skora') };
+    p.siat = nowa(geo, L1, []); this.pelne.add(p.siat);
+    const gs = gr.filter(g => skor.has(maty[g.materialIndex])); if (gs.length) { const L3 = this.M3.lista(d); for (const g of gs) { const m = L3[g.materialIndex]; m.polygonOffset = true; } this.matSk = gs.map(g => L3[g.materialIndex]); this.M3.stan(d); p.s3 = this.M3.stan(d); p.sko = nowa(geo, L3, gs); this.skora.add(p.sko); p.sko0 = nowa(geo, L3, gs); p.sko0.renderOrder = -1; p.sko0.onBeforeRender = (r, s, c, g, m) => { m.colorWrite = false; m.depthWrite = true; }; p.sko.onBeforeRender = (r, s, c, g, m) => { m.colorWrite = true; m.depthWrite = false; m.depthFunc = T.LessEqualDepth; }; this.skora.add(p.sko0); this.sko0 = p.sko0; for (const g of gs) { const m = L3[g.materialIndex]; m.transparent = true; m.depthWrite = false; } }
+    // szkło: najpierw sama głębia najbliższej powierzchni, potem kolor – bez mieszania się warstw jednego narządu
+    p.sz0 = nowa(geo, L2, []); p.sz1 = nowa(geo, L2, []); p.sz0.renderOrder = 1; p.sz1.renderOrder = 2; p.sz0.onBeforeRender = (r, s, c, g, m) => { m.colorWrite = false; m.depthWrite = true; }; p.sz1.onBeforeRender = (r, s, c, g, m) => { m.colorWrite = true; m.depthWrite = false; m.depthFunc = T.LessEqualDepth; }; this.szklo.add(p.sz0, p.sz1);
+    const al = p.al = new T.DataTexture(new Uint8Array(d.obiekty.length), d.obiekty.length, 1, T.RedFormat); al.needsUpdate = true; const g2 = new T.BufferGeometry(); g2.setAttribute('position', geo.attributes.position); g2.setAttribute('aNr', new T.BufferAttribute(d.nr, 1)); g2.setIndex(geo.index); g2.groups = []; const s = new T.Mesh(g2, [this.matG]); s.frustumCulled = false; s.matrixAutoUpdate = false; s.onBeforeRender = () => { this.matG.uniforms.uAl.value = al; this.matG.uniformsNeedUpdate = true; }; this.gleb.add(s); p.sg = s;
+    this.trojkaty += d.idx.length / 3; for (const o of d.obiekty) if (o.plec === 'k') this.zenskie.add(o.id); this.paczki.push(p); d.poz = d.nor = d.ao = null; this.przelicz(); return p;
+  }
+  /** docelowa krycie każdego obiektu z suwaka głębokości i warstw */
+  waga(o) {
+    const g = this.gl, w = this.war, mp = 1 - sm(.27, .48, g), mg = 1 - sm(.52, .73, g), ko = 1 - sm(.77, .98, g);
+    if ((o.plec && o.plec !== this.plec) || (this.plec === 'k' && o.plec !== 'k' && this.zenskie.has(o.id))) return 0;       // narządy, które kobieta ma w innym kształcie, zastępuje jej wersja
+    switch (o.g) {
+      case 'skora': return w.skora; case 'miesien': case 'sciegno': return (o.gleb > 1 ? mg : mp) * w.miesnie; case 'chrzastka': if (o.gleb < 2) return mp * w.miesnie; case 'kosc': return ko * w.kosci;       // małżowina i chrząstki nosa schodzą razem z mięśniami
+      case 'oko': return Math.max(mg * w.miesnie, ko * Math.min(1, w.narzady) * (this.oczy || w.narzady > 1 ? 1 : 0));
+      case 'zyla': return ko * (w.zyly || 0); case 'zenskie': if (this.plec !== 'k') return 0; default: { const b = o.kr ?? (o.kr = krycie(o)), n = w.narzady; return ko * (n <= 1 ? n * b : b + (Math.min(2, n) - 1) * (1 - b)); }
+    }
+  }
+  przelicz() { for (const p of this.paczki) p.d.obiekty.forEach((o, i) => { p.cel[i] = this.waga(o); }); this.zmiana = true; }
+  krok(dt, od_razu) {
+    if (!this.zmiana) return false; const q = od_razu ? 1 : 1 - Math.exp(-dt / 95); let r = false;
+    for (const p of this.paczki) { let z = false; for (let i = 0; i < p.cel.length; i++) { let a = p.alfa[i]; const c = p.cel[i]; if (a === c) continue; if (a < 0) a = 0; a += (c - a) * q; if (Math.abs(c - a) < .004) a = c; else r = true; p.alfa[i] = a; z = true; p.s1.ustaw(i, { alfa: a }); p.s2.ustaw(i, { alfa: a }); if (p.s3) p.s3.ustaw(i, { alfa: a }); p.al.image.data[i] = Math.round(a * 255); }
+      if (z) { p.s1.odswiez(); p.s2.odswiez(); if (p.s3) p.s3.odswiez(); p.al.needsUpdate = true; } }
+    this.zmiana = r; return true;
+  }
+  /** obiekty do przebiegu szklanego: półprzezroczyste oraz te, w które wchodzi soczewka */
+  odsiej(K, fr) {
+    const L = this.socz.lista, S = [], o3 = [], kr = L.length > 40 ? Math.ceil(L.length / 40) : 1; if (this.socz.sila > .002) for (let i = 0; i < L.length; i += kr) { const k = L[i]; if (k.sila < .002) continue; K.rzut(k.x, k.y, k.z, o3); S.push([o3[0], o3[1], k.R + (kr > 1 ? k.R * .5 : 0), o3[2] + 4]); }
+    const kula = new T.Sphere(), otw = this.socz.sila > .002 || this.waga({ g: 'kosc' }) < .996; let ile = 0;
+    for (const p of this.paczki) { const G = [], P = []; let odst = 0;
+      for (let i = 0; i < p.alfa.length; i++) { const a = p.alfa[i]; if (a < .004 || p.sk[i]) continue; const b = p.kula[i], ob = p.d.obiekty[i]; kula.center.set(b[0], b[1], b[2]); kula.radius = b[3]; const wid = fr.intersectsSphere(kula);
+        if (a >= .996 && wid && (otw || ob.g !== 'mozg')) { const l = P[P.length - 1], prz = l ? ob.t[0] - l.start - l.count : 0; if (l && prz >= 0 && prz <= odst && l.materialIndex === p.mi[i]) l.count = ob.t[0] + ob.t[1] - l.start; else P.push({ start: ob.t[0], count: ob.t[1], materialIndex: p.mi[i] }); }
+        if (!wid) continue; let t = a < .996; if (!t && S.length) { K.rzut(b[0], b[1], b[2], o3); const r = b[3] * K.f / Math.max(1, o3[2]), z = o3[2] - b[3]; for (const s of S) if (z < s[3] && Math.hypot(o3[0] - s[0], o3[1] - s[1]) < r + s[2]) { t = true; break; } }
+        if (!t) continue; const o = ob; const l = G[G.length - 1]; if (l && l.start + l.count === o.t[0] && l.materialIndex === p.mi[i]) l.count += o.t[1]; else G.push({ start: o.t[0], count: o.t[1], materialIndex: p.mi[i] }); }
+      p.siat.geometry.groups = P; p.siat.visible = P.length > 0; p.sg.geometry.groups = P.map(g => ({ start: g.start, count: g.count, materialIndex: 0 })); p.sg.visible = P.length > 0; p.sz0.geometry.groups = G; p.sz1.geometry.groups = G; p.sz0.visible = p.sz1.visible = G.length > 0; ile += G.length; }
+    this.jestSzklo = ile > 0; if (this.sko0) { this.sko0.visible = this.uSk.value.y > .004; const n = K.near, f = K.far, j = -6 * n * f / ((f - n) * K.D * K.D) * 16777216; for (const m of this.matSk) { m.polygonOffsetUnits = this.sko0.visible ? j : 0; m.polygonOffsetFactor = 0; } }
+  }
+  motyw(m) { this.M1.motyw(m); this.M2.motyw(m); this.M3.motyw(m); }
+  zwolnij() { for (const s of [this.pelne, this.szklo, this.skora, this.gleb]) s.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.material) for (const m of [].concat(o.material)) m.dispose(); }); for (const p of this.paczki) { p.al.dispose(); p.d.geo.dispose(); } this.matG.dispose(); }
+}
+export { rozpakuj };
+/** Mapa głębi ciała dla procesora: trafianie, podpisy, oś obrotu. Liczona po zatrzymaniu kamery, w małej rozdzielczości. */
+export class Glebia {
+  constructor() { this.rt = new T.WebGLRenderTarget(4, 4, { minFilter: T.NearestFilter, magFilter: T.NearestFilter, depthBuffer: true, generateMipmaps: false }); this.w = this.h = 0; this.nr = 0; }
+  rozmiar(W, H) { const k = Math.min(1, 300 / Math.max(W, H)); this.w = Math.max(8, Math.round(W * k)); this.h = Math.max(8, Math.round(H * k)); this.rt.setSize(this.w, this.h); this.buf = new Uint8Array(this.w * this.h * 4); this.jest = false; }
+  async licz(ren, C, K, S) {
+    const nr = ++this.nr, z = [Math.max(K.near, K.D - 1300), K.D + 1300], E = S.u.uSoczE.value.clone(); C.matG.uniforms.uZ.value.set(z[0], z[1]); S.u.uSoczE.value.set(this.w, this.h); const c = ren.getClearColor(new T.Color()), a = ren.getClearAlpha(); ren.setRenderTarget(this.rt); ren.setClearColor(0, 0); ren.clear(); ren.render(C.gleb, K.kam); ren.setRenderTarget(null); ren.setClearColor(c, a); S.u.uSoczE.value.copy(E);
+    const b = new Uint8Array(this.buf.length); try { await ren.readRenderTargetPixelsAsync(this.rt, 0, 0, this.w, this.h, b); } catch { return false; }
+    if (nr !== this.nr) return false; this.buf = b; this.z = z; this.W = K.W; this.H = K.H; this.jest = true; return true;
+  }
+  /** głębokość ciała (mm od kamery) pod punktem ekranu z chwili ostatniego pomiaru; Infinity = tło */
+  w_(x, y) { if (!this.jest) return Infinity; const i = Math.floor(x / this.W * this.w), j = this.h - 1 - Math.floor(y / this.H * this.h); if (i < 0 || j < 0 || i >= this.w || j >= this.h) return Infinity; const q = (j * this.w + i) * 4, b = this.buf; if (!b[q + 3]) return Infinity; return this.z[0] + (b[q] / 255 + b[q + 1] / 65025 + b[q + 2] / 16581375) * (this.z[1] - this.z[0]); }
+  zwolnij() { this.rt.dispose(); }
+}

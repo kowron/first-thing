@@ -1,0 +1,4 @@
+- 19:50 SILNIK: przeczytany plan, ustalenia dla CIAŁA/PANELU zapisane w USTALENIA.md; architektura: rury z osi (atrybuty + tekstura stanu), soczewka = stożkowy wykrój z tekstury głębokości osi (MAX), przebieg nieprzezroczysty + szklany, mapa głębi do trafiania/podpisów
+- 20:00 SILNIK: pierwsza wersja rysuje (silnik/proba/atlas3d.js, strona próbna silnik/proba/strona.html, zrzuty: node silnik/zrzut.js out.png "js…"); budowanie: node silnik/buduj.mjs [--proba]
+- 20:07 SILNIK: pierwsza wersja z prawdziwym ciałem w silnik/wyjscie/atlas3d.js, ogłoszona w USTALENIA. Dalej: skóra-duch, szklane narządy, soczewka tylko na tętnicę, testy, rozklad
+- 20:20 SILNIK: rozklad() działa (schemat z ciała), testy: node silnik/testy3d.js [--szybko]; kierunki patrzenia: python3 silnik/widoki.py dane3d.json (dopisuje pole widok)

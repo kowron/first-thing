@@ -1,0 +1,1 @@
+PAUZA (decyzja użytkownika): to zlecenie rusza dopiero po odnowieniu limitu. Jeśli w pliku T3/START nie ma nazwy tego zlecenia, nic nie rób i od razu zakończ raportem z wpisem „PAUZA” w polu niegotowe.
