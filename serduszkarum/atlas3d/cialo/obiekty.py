@@ -348,6 +348,7 @@ pierscien-sciegnisty | pierścień ścięgnisty wspólny | anulus tendineus comm
 def D_(pak, id, n, la, f, tr, gleb, mat='miesien', g=None, para=True, l='1.3', **k): O(pak, id, n, la, None, g or {'miesien': 'miesien', 'sciegno': 'sciegno'}.get(mat, 'narzad'), mat, gleb, tr, para, f=f, odbij=(l if l != '0' else True) if para else None, **k)
 GL, TU = 'miesnie-glowa', 'miesnie-tulow'
 D_(GL, 'zwacz', 'mięsień żwacz', 'm. masseter', 'zwacz', 1300, 0); D_(GL, 'skroniowy', 'mięsień skroniowy', 'm. temporalis', 'skroniowy', 1700, 0); D_(GL, 'skrzydlowy-boczny', 'mięsień skrzydłowy boczny', 'm. pterygoideus lateralis', 'skrzydlowy_boczny', 700, 2); D_(GL, 'skrzydlowy-przysrodkowy', 'mięsień skrzydłowy przyśrodkowy', 'm. pterygoideus medialis', 'skrzydlowy_przysrodkowy', 700, 2)
+next(q for q in SPIS if q['id'] == 'skroniowy').update(odbij=None, lustro=False)      # każda strona na własnej połowie czaszki
 D_(GL, 'policzkowy', 'mięsień policzkowy', 'm. buccinator', 'policzkowy', 700, 1)
 D_(GL, 'slinianka-przyuszna', 'ślinianka przyuszna', 'glandula parotis', 'przyusznica', 1300, 0, 'narzad'); D_(GL, 'tarczyca', 'gruczoł tarczowy (tarczyca)', 'glandula thyroidea', 'tarczyca', 1800, 2, 'narzad', para=False)
 D_('mozg', 'rdzen-kregowy', 'rdzeń kręgowy z ogonem końskim', 'medulla spinalis, cauda equina', 'rdzen', 3200, 1, 'istota', 'mozg', para=False)

@@ -4,31 +4,33 @@ import { rozpakuj, geometria, materialy, T0 } from 'cialo-modul';
 import { SOCZ_UNI, SOCZ_FUN } from './soczewka.js';
 const PROG = '.996', sm = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
 // Krycie narządów w stanie domyślnym (warstwa „narządy” = 1): duże narządy szkliste, żeby było widać tętnice; 2 = wszystkie pełne.
-const KRYCIE = [[/serc|przedsion|komory|pien-pluc|nerka/, 1], [/^pluc/, .06], [/krezk|wiezadlo-szer|siec/, .035], [/watrob/, .17], [/zolad/, .20], [/jelit/, .10], [/okrezn|tasm|wyrost/, .16], [/grasic/, .10], [/sledz|trzust|dwunast|pecherz|przelyk|odbyt/, .30], [/nadnercz|jadro|najadrz|jajnik|macic|przewod|moczow|nasien|prostat/, .55], [/praci|cewk|pochw|jajowod/, .34]];
+const KRYCIE = [[/^(macica|jajnik|jajowod|szyjka-mac)/, 1], [/serc|przedsion|komory|pien-pluc|nerka/, 1], [/^pluc/, .06], [/krezk|wiezadlo-szer|siec/, .035], [/watrob/, .17], [/zolad/, .20], [/jelit/, .10], [/okrezn|tasm|wyrost/, .16], [/grasic/, .10], [/sledz|trzust|dwunast|pecherz|przelyk|odbyt/, .30], [/nadnercz|jadro|najadrz|jajnik|macic|przewod|moczow|nasien|prostat/, .55], [/praci|cewk|pochw|jajowod/, .34]];
 const MESKIE = /^(jadro|najadrze|pracie|prostata|pecherzyk-nas|nasieniowod|cewka-moczowa|moszna)/;
 // SCENA: co robi ciało po wyborze tętnicy. [tętnica, [[narząd lub kość, krycie], …]]; liczba < 1 = szkliste (0 = znika), 'w' = wyraźnieje, 'M' = mózgowie odsłonięte;
 // o.str w opisie: '@' = tylko ta sama strona co tętnica, '!' = tylko przeciwna. Obowiązuje pierwsza pasująca zasada dla danego obiektu.
 const CZASZKA = /^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|nosowa|podniebienna|jarzmowa)|malzowina|lemiesz|szczeka|zeby|chrzastka-nos|malzowina-uszna)/, SZYJA = /^(kreg-c|krazki-sz|zuchwa|kosc-gnykowa|chrzastka-(tarcz|pierszcz|piersc|nalewk)|tchawica|krtan)/, MOSTEK = /^(zebro|chrzastka-zebr|rekojesc|trzon-mostka|wyrostek-miecz|obojczyk)/, KREGOSLUP = /^(kreg|krazki)/, NARZ = /^(serc|komory|przedsion|pien-pluc|pluc|watrob|zolad|sledz|jelit|okrezn|krezk|dwunast|trzust|nerka|nadner|przelyk|grasic|pecherz|tasmy|odbyt|wyrost|przewod|moczow|zyla)/, TRZEWIA = /^(zolad|jelit|okrezn|krezk|tasmy|watrob|pecherzyk|wyrost)/;
+const REKA = /^(kosc-(ramienna|promieniowa|lokciowa|lodeczkowata|ksiezycowata|trojgraniasta|grochowata|czworoboczna|glowkowata|haczykowata|srodrecza)|paliczek-reki)/;
 const SCENY = [
   [/^t-(przednia|tylna)-mozgu$|^t-laczaca-przednia$/, [[/^namiot/, 0], ['M', 1], ['!mozg', 0], [CZASZKA, .05], [SZYJA, .35]]],
   [/^t-(srodkowa-mozgu|naczyniowkowa)$/, [[/^namiot/, 0], ['M', 1], [CZASZKA, .05]]],
-  [/^(t-podstawna|t-laczaca-tylna|t-(gorna|dolna-przednia|dolna-tylna)-mozdzku|t-blednika|gg-do-mostu|kolo-tetnicze-mozgu)$/, [[/^namiot/, 0], ['M', 1], [CZASZKA, .045], [SZYJA, .06]]],
+  [/^(t-podstawna|t-laczaca-tylna|t-(gorna|dolna-przednia|dolna-tylna)-mozdzku|t-blednika|gg-do-mostu|kolo-tetnicze-mozgu)$/, [[/^namiot/, 0], ['M', 1], [CZASZKA, .045], [SZYJA, .06], ['U', ['kg', 'klatka', 'brzuch', 'miednica', 'kd']], [/./, 0]]],
   [/^(t-rdzeniowa|gg-rdzeniowe|g-rdzeniowa)/, [['M', 1], [CZASZKA, .05], [KREGOSLUP, .10], [SZYJA, .05], [MOSTEK, .06], [NARZ, 0]]],
   [/^t-oczna$|srodkowa-siatkowki|^t-lzowa|rzeskowe|nadoczodolowa|^t-sitowa|powiekowe|nadbloczkowa|grzbietowa-nosa|oponowa-przednia|^gg-miesniowe$/, [['S', 0], ['T', .12], ['!oko', 0], ['M', 0], [/^(kosc-(czolowa|jarzmowa|nosowa|lzowa|ciemieniowa)|malzowina|zeby|zuchwa)/, .06], [/^(szczeka|kosc-(sitowa|klinowa|skroniowa|potyliczna|podniebienna)|lemiesz|malzowina)/, .07]]],
-  [/wiencowa|miedzykomorowa|^g-okalajaca$|^aorta-wstepujaca$|^pien-plucny$/, [['T', .22], [MOSTEK, .05], [/^(watrob|zolad)/, .05]]],
+  [/wiencowa|miedzykomorowa|^g-okalajaca$|^aorta-wstepujaca$|^pien-plucny$/, [['T', .22], ['P', ['pien-plucny', 't-plucna-prawa', 't-plucna-lewa']], [MOSTEK, .05], [/^(watrob|zolad)/, .05]]],
   [/^t-plucna/, [['T', .3], [MOSTEK, .05], [/^(komory|przedsion)/, .22], [/^pluc/, .12]]],
   [/^aorta-piersiowa|^gg-(przelykowe|oskrzelowe|srodpiersiowe|osierdziowe)$|miedzyzebrow|podzebrow|przeponowe-gorne|grzbietowa$/, [[/^(serc|komory|przedsion|pien-pluc|zyla-glowna-g)/, .05]]],
   [/^luk-aorty$|^pien-ramienno/, [[/^(rekojesc|trzon-mostka|chrzastka-zebrowa-[123]$|obojczyk)/, .07]]],
-  [/^(aorta-brzuszna|tt-ledzwiowe|t-krzyzowa|t-nadnerczowa|t-nerkowa|t-jadrowa)/, [[TRZEWIA, .04]]],
+  [/macicz|jajnik|pecherzow|pepkow|odbytnicza-srodkowa/, [['T', .5], ['U', ['kg']], [REKA, 0], [/^(kosc-krzyzowa|krazki-ledz|odbytn|okrezn|jelit)/, .09]]],
+  [/^(aorta-brzuszna|tt-ledzwiowe|t-krzyzowa|t-nadnerczowa|t-nerkowa|t-jadrowa)/, [['U', ['kg']], [REKA, 0], [TRZEWIA, .04]]],
 ];
 // tętnice kończyn: narządy tułowia tylko by przeszkadzały
-const OKOLICE_SC = { kg: [['T', .5], [NARZ, 0]], kd: [['T', .5], [NARZ, 0]] };
+const OKOLICE_SC = { kg: [['T', .5], [NARZ, 0]], kd: [['T', .5], ['U', ['kg']], [REKA, 0], [NARZ, 0]], miednica: [['T', .6], ['U', ['kg']], [REKA, 0]], brzuch: [['U', ['kg']], [REKA, 0]] };
 // kości, w których po wyborze NIE robimy okna: naczynie prześwituje przez nie (rura w rury.js); okno zostaje w czaszce i kręgosłupie szyjnym, gdzie warstw jest wiele
 const PRZESWIT = o => (o.g === 'kosc' || o.g === 'chrzastka') && o.mat !== 'zab' && !CZASZKA.test(o.id) && !SZYJA.test(o.id);
 // tętnica → narząd, do którego dochodzi: po wyborze wyraźnieje (nadal lekko przejrzysty)
 const NARZAD = [[/sledzion|zoladkowe-krot/, /sledz/], [/watrobow/, /watrob/], [/pecherzykow/, /pecherzyk-z/], [/zoladkow/, /zolad/], [/trzustk|zoladkowo-dwun/, /trzust|dwunast/], [/krezkowa-gorna|jelita/, /jelit/], [/okrez|krezkowa-dolna|esicz/, /okrezn/], [/wyrostk/, /wyrost/], [/odbytn/, /odbyt/], [/nadnercz/, /nadnercz/], [/nerkow/, /nerka/], [/jadrow|dzwigacz/, /jadro|najadrz|jajnik/], [/^t-pecherzowa|gg-pecherz|pepkow/, /pecherz-m/], [/nasieniow|macicz/, /nasien|macic|jajowod/], [/pracia|cewk/, /praci|cewk/], [/tarczow/, /tarczyc/], [/przelyk/, /przelyk/], [/oskrzel/, /pluc|oskrz|tchaw/], [/grasic/, /grasic/], [/przepon/, /przepon/], [/^t-jezyk|grzbietowe-jez|gleboka-jez|podjezyk/, /jezyk|podjezyk/], [/krtan/, /krtan/]];
 // narządy, których soczewka nie wycina: zostają bryłą (inaczej zamiast serca widać niezrozumiały prześwit)
-const CALE = /^(komory|przedsion|pien-pluc|nerka)/;
+const CALE = /^(komory|przedsion|pien-pluc|nerka|macica|szyjka-mac|jajnik|jajowod)/;
 // w układzie oddechowym płuca, tchawica i krtań są bohaterami, reszta schodzi w tło
 const KRYCIE_O = [[/^pluc/, .30], [/^(tchaw|krta|oskrz|nalewk|naglosn)/, 1], [/serc|przedsion|komory|pien-pluc|nerka/, .10], [/krezk|jelit|okrezn|zolad|watrob|sledz|trzust|dwunast|pecherz/, .05]];
 const krycie = o => { if (o.g === 'mozg' || o.g === 'oko') return 1; for (const [w, k] of KRYCIE) if (w.test(o.id)) return k; return .5; };
@@ -64,7 +66,7 @@ export class Cialo {
   /** mnożnik krycia obiektu w scenie wybranej tętnicy; null = bez zmian */
   zasada(o) {
     if (o.mnN === this.scNr) return o.mn; o.mnN = this.scNr; const { reg, str } = this.sc; let w = null;
-    for (const [k, v] of reg) { if (k === 'T' || k === 'S') continue; if (k === '!oko') { if (o.g === 'oko' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } continue; } if (k === 'M') { if (o.g === 'mozg') w = v; } else if (k === '!mozg') { if (o.g === 'mozg' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } } else if ((o.g !== 'mozg' || o.id[0] === 'n') && k.test(o.id)) { w = v; break; } }
+    for (const [k, v] of reg) { if (k === 'T' || k === 'S' || k === 'P' || k === 'U') continue; if (k === '!oko') { if (o.g === 'oko' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } continue; } if (k === 'M') { if (o.g === 'mozg') w = v; } else if (k === '!mozg') { if (o.g === 'mozg' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } } else if ((o.g !== 'mozg' || o.id[0] === 'n') && k.test(o.id)) { w = v; break; } }
     return o.mn = w;
   }
   waga0(o) {
@@ -77,8 +79,9 @@ export class Cialo {
       case 'zyla': return ko * (w.zyly || 0); case 'zenskie': if (this.plec !== 'k') return 0; default: { let b = o.kr; if (b == null) { const u = this.ukl === 'o' && KRYCIE_O.find(([w]) => w.test(o.id)); b = o.kr = u ? u[1] : krycie(o); } const n = w.narzady; if (b < .5 && this.wazny && this.wazny.test(o.id)) b = .5; return ko * (n <= 1 ? n * b : b + (Math.min(2, n) - 1) * (1 - b)); }
     }
   }
+  // zasady liczbowe: T – jak mocno przygasają obce naczynia, S: 0 – bez soczewki, P – naczynia zostawione półprzezroczyste w tle sceny, U – okolice, których naczynia na ten czas znikają
   /** scena wybranej tętnicy: odsłonięte mózgowie, szklista klatka przy sercu itd. (SCENY) */
-  scena(id, str, okol) { const p = id && (SCENY.find(([t]) => t.test(id)) || (OKOLICE_SC[okol] && [null, OKOLICE_SC[okol]])), k = p ? id + str : null; if (k === (this.scK || null)) return; this.scK = k; this.scNr = (this.scNr || 0) + 1; this.sc = p ? { reg: p[1], str } : null; this.mozg = !!(p && p[1].some(q => q[0] === 'M')); const t = p && p[1].find(q => q[0] === 'T'); this.tlumK = t ? t[1] : 1; this.bezSocz = !!(p && p[1].some(q => q[0] === 'S')); this.przelicz(); }
+  scena(id, str, okol) { const p = id && (SCENY.find(([t]) => t.test(id)) || (OKOLICE_SC[okol] && [null, OKOLICE_SC[okol]])), k = p ? id + str : null; if (k === (this.scK || null)) return; this.scK = k; this.scNr = (this.scNr || 0) + 1; this.sc = p ? { reg: p[1], str } : null; this.mozg = !!(p && p[1].some(q => q[0] === 'M')); const t = p && p[1].find(q => q[0] === 'T'); this.tlumK = t ? t[1] : 1; this.bezSocz = !!(p && p[1].some(q => q[0] === 'S')); const w = p && p[1].find(q => q[0] === 'P'); this.tloN = w ? w[1] : null; const b = p && p[1].find(q => q[0] === 'U'); this.bezOk = b ? b[1] : null; this.przelicz(); }
   /** kości bez okna soczewki (po wyborze tętnicy) */
   kosciCale(x) { if (x === !!this.kc) return; this.kc = x; for (const p of this.paczki) { p.d.obiekty.forEach((o, i) => { if (!PRZESWIT(o)) return; p.al.image.data[2 * i + 1] = x ? 255 : 0; p.s1.ustaw(i, { nt: x }); p.s2.ustaw(i, { nt: x }); }); p.s1.odswiez(); p.s2.odswiez(); p.al.needsUpdate = true; } }
   /** wybrana tętnica (id) albo null: jej narząd wyraźniejszy */

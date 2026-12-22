@@ -17,7 +17,7 @@ export function przygotuj(dane, drzewo) {
     for (let i = 0; i < n; i++) r[i] = Math.max(.2, (kr === n ? c.r[i] : c.r[Math.min(kr - 1, Math.round(i * (kr - 1) / Math.max(1, n - 1)))]) / 50);
     for (let i = 1; i < n; i++) s[i] = s[i - 1] + Math.hypot(P[3 * i] - P[3 * i - 3], P[3 * i + 1] - P[3 * i - 2], P[3 * i + 2] - P[3 * i - 1]);
     let sr = 0; for (const x of r) sr += x;
-    return { nr, id: c.i, str: c.s || 'S', cz: c.cz || 0, rod: c.od ? c.od[0] : -1, ul: c.od ? c.od[1] : 0, n, P, r, s, dl: s[n - 1] || .01, rs: sr / n, dz: [], p: c.p || 0, widok: c.widok || null, plec: c.plec || null, wk: !!c.w_kosci, kol: c.kol ? 1 : 0, ciag: false, kon: s[n - 1] || .01, m0: 0, m1: 0, gl: 0 };
+    return { nr, id: c.i, str: c.s || 'S', cz: c.cz || 0, rod: c.od ? c.od[0] : -1, ul: c.od ? c.od[1] : 0, n, P, r, s, dl: s[n - 1] || .01, rs: sr / n, dz: [], p: c.p || 0, widok: c.widok || null, plec: c.plec || null, wk: !!c.w_kosci, okol: (D[c.i] || {}).r || null, kol: c.kol ? 1 : 0, ciag: false, kon: s[n - 1] || .01, m0: 0, m1: 0, gl: 0 };
   });
   for (const e of E) if (e.rod >= 0) { if (E[e.rod] && e.rod !== e.nr) E[e.rod].dz.push(e.nr); else e.rod = -1; }
   const kolej = [], byl = new Uint8Array(E.length);
@@ -41,10 +41,12 @@ export function przygotuj(dane, drzewo) {
   const poId = new Map(); for (const e of E) { if (!poId.has(e.id)) poId.set(e.id, []); poId.get(e.id).push(e.nr); }
   return { E, D, poId, kolej, glowne: new Map(GLOWNE.map((id, i) => [id, 46 - i])) };
 }
+/** zespolenia bez własnej rury: z czego się składają i skąd na nie patrzeć */
+export const KOLA = { 'kolo-tetnicze-mozgu': { nry: ['t-laczaca-przednia', 't-laczaca-tylna', 't-przednia-mozgu', 't-tylna-mozgu'], gal: ['t-podstawna', 't-szyjna-wewnetrzna', 't-srodkowa-mozgu'], widok: [0, -66], cel: [0, -100, 1493], mm: [104, 92] } };
 /** egzemplarze pary (id, strona); gdy strony brak – pośrodkowe, potem druga strona */
 export function para(A, id, str, plec) {
-  const W = (A.poId.get(id) || []).filter(n => !A.E[n].plec || !plec || A.E[n].plec === plec), S = q => W.filter(n => A.E[n].str === q);
-  if (!W.length) return { str: str || 'S', nry: [] };
+  const W = (KOLA[id] ? KOLA[id].nry : [id]).flatMap(i => (A.poId.get(i) || []).filter(n => !KOLA[id] || !A.E[n].cz)).filter(n => !A.E[n].plec || !plec || A.E[n].plec === plec), S = q => W.filter(n => A.E[n].str === q);
+  if (!W.length) return { str: str || 'S', nry: [] }; if (KOLA[id] || S('S').length) return { str: 'S', nry: W };       // naczynie pośrodkowe z bocznymi korzeniami (t. rdzeniowa przednia) wybieramy w całości
   for (const q of [str, 'S', 'L', 'P']) if (q) { const l = S(q); if (l.length) return { str: q, nry: l }; }
   return { str: 'S', nry: W };
 }

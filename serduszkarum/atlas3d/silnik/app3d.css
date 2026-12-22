@@ -141,3 +141,7 @@ html.a3-on,html.a3-on body{overflow:hidden}html.a3-on body>:not(.a3):not(.a2):no
 .a3-wstep p:empty{display:none}
 .a3-skr{display:none}:is(.a3[data-u=tel],.a3[data-u=tab]) .a3-skr{display:flex;gap:8px;margin-top:9px;pointer-events:auto}:is(.a3[data-u=tel],.a3[data-u=tab]) .a3-wstep p{display:none}:is(.a3[data-u=tel],.a3[data-u=tab]).blisko .a3-skr{display:none}
 .a3-skr button{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px;border-radius:22px;background:var(--karp);border:1px solid var(--kr);font-weight:650;font-size:14px;color:var(--t1)}.a3-skr svg{width:18px;height:18px;color:var(--ak2)}
+/* wczytywanie: mały napis nad dolnym paskiem, żeby nie zasłaniał otwarcia (krew rozpływa się od serca, zanim dojdzie ciało) */
+.a3-czeka{top:auto;bottom:118px;transform:translateX(-50%);flex-direction:row;gap:10px;font-size:13px;padding:8px 14px;border-radius:20px;background:var(--karp);border:1px solid var(--kr2)}.a3-czeka i{width:74px;height:5px}:is(.a3[data-u=tel],.a3[data-u=tab]) .a3-czeka{bottom:auto;top:calc(116px + env(safe-area-inset-top,0px));white-space:nowrap}
+.a3[data-u=pc] .a3-szuk input::placeholder{font-size:13.500px}.a3[data-u=pc] .a3-szuk input{padding-left:36px;padding-right:6px}
+.a3.numerki .a3-wstep,.a3.numerki .a3-zr{display:none}

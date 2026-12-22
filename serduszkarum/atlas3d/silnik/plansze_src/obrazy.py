@@ -4,13 +4,16 @@ from multiprocessing import Pool
 from PIL import Image, ImageDraw, ImageFilter
 def gl(x): x = np.clip(x, 0, 1); return x * x * (3 - 2 * x)
 def brzeg(zr, maska, zanik):
-    w, h = map(int, re.search(r'\.(\d+)x(\d+)\.raw$', zr).groups()); a = np.fromfile(zr, np.uint8).reshape(h, w, 4).copy(); A = a[..., 3].astype(np.float32); K = np.ones((h, w), np.float32); m = min(w, h); d = int(m * .085 * zanik)
-    if d > 4:                                                            # brzeg zanika tylko po tej stronie, na której coś go dotyka
-        r = gl(np.arange(d) / d)
-        if (A[2] > 20).mean() > .01: K[:d] *= r[:, None]
-        if (A[-3] > 20).mean() > .01: K[-d:] *= r[::-1][:, None]
-        if (A[:, 2] > 20).mean() > .01: K[:, :d] *= r[None]
-        if (A[:, -3] > 20).mean() > .01: K[:, -d:] *= r[::-1][None]
+    w, h = map(int, re.search(r'\.(\d+)x(\d+)\.raw$', zr).groups()); a = np.fromfile(zr, np.uint8).reshape(h, w, 4).copy(); A = a[..., 3].astype(np.float32); K = np.ones((h, w), np.float32); m = min(w, h); zx, zy = zanik if isinstance(zanik, list) else (zanik, zanik); dx, dy = int(m * .085 * zx), int(m * .085 * zy)
+    # brzeg zanika tylko po tej stronie, na której coś go dotyka (zanik: liczba albo [w poziomie, w pionie])
+    if dy > 4:
+        r = gl(np.arange(dy) / dy)
+        if (A[2] > 20).mean() > .01: K[:dy] *= r[:, None]
+        if (A[-3] > 20).mean() > .01: K[-dy:] *= r[::-1][:, None]
+    if dx > 4:
+        r = gl(np.arange(dx) / dx)
+        if (A[:, 2] > 20).mean() > .01: K[:, :dx] *= r[None]
+        if (A[:, -3] > 20).mean() > .01: K[:, -dx:] *= r[::-1][None]
     M = json.loads(maska)
     if M: i = Image.new('L', (w, h), 0); ImageDraw.Draw(i).polygon([(x * w, y * h) for x, y in M], fill=255); K *= np.asarray(i.filter(ImageFilter.GaussianBlur(m * .035)), np.float32) / 255
     A *= K; a[..., 3] = np.clip(A, 0, 255); a[a[..., 3] < 3] = 0; return a

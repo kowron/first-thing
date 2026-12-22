@@ -194,10 +194,26 @@ def zwacz(s):
     zu = _sc('Mandible'); b = plat_miesnia([(0, [(56, -131, 1493), (58.5, -122, 1497), (59, -112, 1501), (57.5, -103, 1504)]), (.5, [(49.5, -130, 1466), (50, -119, 1470), (50, -108, 1474), (49, -100, 1478)]), (1, [(43, -120, 1447), (45, -113, 1449), (45, -106, 1455), (45, -100, 1463)])], 4.4, nad=zu, kier=(1, 0, 0), odst=.3, sc=(.06, .06), n=22, m=30, zas=30, seed=3)      # część głęboka
     a = plat_miesnia([(0, [(49.5, -147, 1485), (54.5, -138, 1490), (58, -128, 1495), (59.5, -117, 1499)]), (.42, [(48.5, -140, 1466), (52.2, -130, 1470), (53.6, -119, 1473), (52.8, -109, 1476)]), (1, [(41, -131, 1437), (43, -121, 1440), (44, -111, 1445), (44.5, -101, 1453)])], 6.6, nad=scena(*_razem([wczytaj('Mandible'), b[:2]])), kier=(1, 0, 0), odst=.2, sc=(.20, .07), n=28, m=34, zas=30, seed=4)
     return _polacz([a, b])
+def _sc_lustro(*x, bez=None):
+    """scena kości prawej strony odbitych na lewą (model liczony zawsze po lewej)"""
+    v, t = wczytaj([f for y in x for f in pliki(y)]); v = v*[-1, 1, 1]; t = t[:, ::-1]
+    if bez is not None: t = t[~bez(v[t].mean(1))]
+    return scena(v, np.ascontiguousarray(t))
+def _pod_skora(w, kosc, prawa=False, pod=3.6, nad_=1.2):
+    """dosuwa mięsień leżący tuż pod skórą: wierzch co najmniej `pod` mm w głąb od powierzchni skóry, ale nie płycej niż `nad_` mm nad kością (wzdłuż osi x)"""
+    v, t, *x = w; v = v.copy(); q, u = _obj('FJ2810'); q, u = zgrzej(q, u.astype('i8')); sk = scena(q, u); O = np.c_[np.full(len(v), 120.), v[:, 1:]].astype('f4'); D = np.tile(np.array([-1, 0, 0], 'f4'), (len(v), 1))
+    hs = sk.run(O*np.array([-1, 1, 1], 'f4'), -D, query='DISTANCE') if prawa else sk.run(O, D, query='DISTANCE'); hk = kosc.run(O, D, query='DISTANCE'); gora = np.clip((v[:, 2]-1508)/10, 0, 1); d = np.where(hs < 1e4, np.maximum(v[:, 0]-(120-hs-pod), 0), 0)*gora
+    n = len(v)//2; W, S_ = np.arange(n), np.arange(n, 2*n)
+    if v[W, 0].mean() < v[S_, 0].mean(): W, S_ = S_, W                                # W = wierzch (bocznie), S_ = spód
+    nad_ += .5*prawa; x0 = v[W, 0]-d[W]; dno = np.where(hk[W] < 1e4, 120-hk[W]+nad_, -99);      # wyświetlana prawa kość ciemieniowa jest do ok. 1 mm szersza niż w bazie
+    x0 = np.where(d[W] > 0, np.maximum(x0, np.minimum(dno, v[W, 0])), x0)
+    if prawa: x0 = np.where((v[W, 2] > 1518) & (hk[W] < 1e4), np.maximum(x0, dno-.2), x0)
+    v[W, 0] = x0; v[S_, 0] = np.minimum(v[S_, 0], x0-.6); return (v, t, *x)
 def skroniowy(s):
-    cz = _sc(*CZ, bez=LUK); yz = [(-131, 1531), (-128, 1549), (-117, 1569), (-98, 1586), (-75, 1593), (-52, 1588), (-34, 1572), (-26, 1552), (-31, 1535)]; h = lambda y, z: 110-float(cz.run(np.array([[110, y, z]], 'f4'), np.array([[-1, 0, 0]], 'f4'), query='DISTANCE')[0]); A = [(h(y, z)+1, y, z) for y, z in yz]
+    p = s == 'P'; cz = _sc_lustro(*[x.replace('Left', 'Right') for x in CZ], bez=LUK) if p else _sc(*CZ, bez=LUK); yz = [(-131, 1531), (-128, 1549), (-117, 1569), (-98, 1586), (-75, 1593), (-52, 1588), (-34, 1572), (-26, 1552), (-31, 1535)]; h = lambda y, z: 110-float(cz.run(np.array([[110, y, z]], 'f4'), np.array([[-1, 0, 0]], 'f4'), query='DISTANCE')[0]); A = [(h(y, z)+1, y, z) for y, z in yz]
     lin = lambda f, x: [tuple(np.array(a)*(1-f)+np.array([x, -124+(y+80)*.10, 1489+(z-1555)*.05])*f) for a, (y, z) in zip(A, yz)]
-    return plat_miesnia([(0, A), (.35, lin(.36, 53)), (.68, lin(.70, 49)), (.86, lin(.88, 47)), (1, [(44.8, -133, 1482), (45, -132, 1489), (45, -128, 1493), (45, -122, 1489)])], lambda t, s: (1.6+11.5*np.clip(t/.72, 0, 1)**1.3*np.clip((1.06-t)/.3, .35, 1))*(.30+.70*np.sin(np.pi*np.clip(s, .002, .998))**.45)*(1-.55*np.clip((s-.55)/.3, 0, 1)*np.clip((.9-t)/.3, 0, 1)), nad=cz, kier=lambda P: np.stack([np.ones(len(P)), np.zeros(len(P)), np.clip((P[:, 2]-1545)/60, 0, 1)], 1), odst=.3, n=46, m=46, sc=(.02, .20), zas=60, nad_do=(.52, .74), seed=5)
+    w = _pod_skora(plat_miesnia([(0, A), (.35, lin(.36, 53)), (.68, lin(.70, 49)), (.86, lin(.88, 47)), (1, [(44.8, -133, 1482), (45, -132, 1489), (45, -128, 1493), (45, -122, 1489)])], lambda t, s: (1.6+11.5*np.clip(t/.72, 0, 1)**1.3*np.clip((1.06-t)/.3, .35, 1))*(.30+.70*np.sin(np.pi*np.clip(s, .002, .998))**.45)*(1-.55*np.clip((s-.55)/.3, 0, 1)*np.clip((.9-t)/.3, 0, 1)), nad=cz, kier=lambda P: np.stack([np.ones(len(P)), np.zeros(len(P)), np.clip((P[:, 2]-1545)/60, 0, 1)], 1), odst=.3, n=46, m=46, sc=(.02, .20), zas=60, nad_do=(.52, .74), seed=5), cz, p)
+    return (w[0]*[-1, 1, 1], w[1][:, ::-1], *w[2:]) if p else w
 def skrzydlowy_boczny(s):
     g = plat_miesnia([(0, [(28, -118, 1500), (32, -111, 1501.5), (34, -104, 1502)]), (.5, [(34, -110, 1499), (36.5, -105, 1500.5), (38, -100, 1501)]), (1, [(41.5, -97.5, 1499), (43, -96.5, 1500.5), (44.5, -95.5, 1501.5)])], 4.6, n=16, m=22, sc=(.05, .12), seed=6)
     d = plat_miesnia([(0, [(20, -124.5, 1494), (21.5, -122.5, 1487), (23, -120, 1480.5)]), (.45, [(30, -113.5, 1495.5), (31, -111.5, 1489.5), (31.5, -109, 1485)]), (1, [(41, -99, 1498), (41.5, -98.2, 1495.5), (42, -97.5, 1493)])], 8.4, n=18, m=26, sc=(.05, .12), seed=7); return _polacz([g, d])
@@ -233,6 +249,7 @@ def tarczyca(s):
     f = gmin(f, _wzdluz(P, krzywa(np.array([(-10, -111, 1372), (0, -116.5, 1373), (10, -111, 1372)], float), .8), [6, 5, 6], [3.4, 2.6, 3.4], kosz=[0, 0, 1]), 3).reshape(S.k); X, Y, Z = np.meshgrid(*S.osie(), indexing='ij', sparse=True); f = f+.35*np.sin(X*1.1+1)*np.sin(Y*1.0)*np.sin(Z*.9)
     p = _pole_z(S, 'Trachea', 'Thyroid cartilage', 'Cricoid cartilage', 'Esophagus', 're:part of (left|right) cricothyroid$', 're:inferior pharyngeal constrictor$')-.5; m = _pole_z(S, 're:longus colli$', 're:cervical vertebra$')-.5; t_ = 99.
     for z in (1, -1): t_ = np.minimum(t_, _wzdluz(P, krzywa(np.array([(19*z, -110, 1340), (19*z, -110, 1374), (20.5*z, -106, 1398), (22.5*z, -101, 1421)], float), 1.), 4.6, 4.6).reshape(S.k))
+    for z, dx, dy in [(q, *w) for q in (1, -1) for w in ((2.5, 5), (5, 1), (6, 7))]: t_ = np.minimum(t_, _wzdluz(P, krzywa(np.array([((19+dx)*z, -110+dy, 1340), ((19.3+dx)*z, -108.4+dy, 1374), ((20.5+dx)*z, -106+dy, 1398), ((22.5+dx)*z, -101+dy, 1421)], float), 1.), 4.8, 4.8).reshape(S.k))      # nic z tyłu i z boku od t. szyjnej wspólnej
     v, t = S.pow(gf(-gmin(-f, np.minimum(np.minimum(p, m), t_), 1.2), .9)); v, t = bez_okruchow(v, t, .1); return wygladz(v, t, 1.), t
 def dziasla(s):
     """dziąsła: cienka warstwa na wyrostkach zębodołowych przy szyjkach zębów (odsadzona od kości, więc brzeg jest gładki)"""

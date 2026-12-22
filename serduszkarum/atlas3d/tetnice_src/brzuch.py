@@ -166,7 +166,7 @@ def boczne_nerki(str_, sg, pien, f, x0, dol, u_g, u_d):
         d = jedn(o1*np.cos(np.radians(fi))+o2*np.sin(np.radians(fi))+o3*prz); q, _, _ = M.m.ray.intersects_location([c0], [d])
         if len(q): return q[np.linalg.norm(q-c0, axis=1).argmax()]+d*o
         q, _, n = M.najblizej(c0+d*45); return q[0]+n[0]*o
-    for c, (u, L) in enumerate([(u_g, [(-48, 1.), (-22, .95), (8, .8), (35, .55), (58, .3), (78, .1), (96, 0)]), (u_d, [(-128, .8), (-152, .7), (178, .55), (150, .35), (125, .15), (108, .05), (96, 0)])], 1):
+    for c, (u, L) in enumerate([(u_g, [(-48, 1.), (-22, .95), (8, .8), (35, .55), (58, .3), (78, .1), (96, 0)]), (u_d, [(-140, .95), (-172, .8), (160, .5), (142, .3), (125, .15), (108, .05), (96, 0)])], 1):
         s = wez(pien, u); P = [s]+([s+A(0, -5.5, -4.5), s+A(sg*2.5, -7, -11)] if c == 2 else [s+A(sg*1.5, -4.5, 4.5)])+[nad_nerka(*q) for q in L]                   # łukiem przed gałęziami wnęki
         P = rowno(krzywa(P, 2.), 3.); K = P[-1].copy(); P = np.vstack([P[:7], po_powierzchni(P[7:], OT, 2.6)]); P[-1] = K; P = gladz(P, None, 3.); W = D('t-nerkowa--gg-torebki-tluszczowej', P, (.8, .65, .5), cz=c, p=3, krok=3., wezel=(pien, u), widok=[60*sg, 8], **k)
         for i, u_ in enumerate((.42, .56, .7, .84)):                                    # gałązki torebkowe na przednią i tylną powierzchnię

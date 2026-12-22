@@ -26,13 +26,13 @@ def odsun(R, kto, od, zapas=.35, sigma=5., ile=40, koniec=True, wol=0.):
     print('odsun', *kto, 'przesunięcie do %.1f mm, zgięcie %.0f°' % (np.linalg.norm(P-P0, axis=1).max(), k)); c['os'] = [round(float(x), 2) for x in P.ravel()]
 def kikuty(R, r_min=.65, r_max=4.):
     """tępe końce: gdy pień wystaje grubym kikutem za ostatnie rozwidlenie, krótki kikut jest ucinany w miejscu rozwidlenia, a dłuższy (i koniec bez żadnych gałęzi) zwęża się jak zwykła gałązka"""
-    A = [(c, *_os(c)) for c in R.n]; kon = np.array([q[i] for _, q, _ in A for i in (0, -1)])
+    A = [(c, *_os(c)) for c in R.n]
     for n, (c, P, r) in enumerate(A):
         if not r_min < r[-1] < r_max: continue
-        inne = np.concatenate([Q[::1] for m, (_, Q, _) in enumerate(A) if m != n and np.linalg.norm(Q-P[-1], axis=1).min() < 8] or [np.zeros((0, 3))])
-        dz = [int(np.linalg.norm(P-Q[0], axis=1).argmin()) for m, (o, Q, q) in enumerate(A) if m != n and np.linalg.norm(P-Q[0], axis=1).min() < .06 and q[0] > .33*r[-1] and not (o.get('plec') and c.get('plec') and o['plec'] != c['plec'])]
+        zgodne = [m for m, (o, _, _) in enumerate(A) if m != n and not (o.get('plec') and c.get('plec') and o['plec'] != c['plec'])]
+        dzieci = {m: int(np.linalg.norm(P-A[m][1][0], axis=1).argmin()) for m in zgodne if np.linalg.norm(P-A[m][1][0], axis=1).min() < .06}; dz = [v for m, v in dzieci.items() if A[m][2][0] > .33*r[-1]]
         if dz and max(dz) >= len(P)-1: continue                                          # coś przedłuża koniec
-        if len(inne) and np.linalg.norm(inne-P[-1], axis=1).min() < 1.6 and not (dz and max(dz) >= len(P)-3): continue            # zespolenie
+        if any(np.linalg.norm(A[m][1]-P[-1], axis=1).min() < 2.2 for m in zgodne if m not in dzieci): continue            # zespolenie z innym naczyniem
         j = max(dz) if dz else 0; d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]; reszta = d[-1]-d[j]
         if dz and reszta < max(6., 3.2*r[-1]) and j > 2: P, r = P[:j+1], r[:j+1]; co = 'ucięty kikut %.1f mm' % reszta
         else:

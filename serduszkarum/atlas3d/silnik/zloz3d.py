@@ -45,6 +45,9 @@ def plansze(rap):
     for f in ('plansze3d.js', 'plansze3d.css'):
         if os.path.exists(D3+'/'+f): os.remove(D3+'/'+f)
     shutil.rmtree(D3+'/plansze', ignore_errors=True); js = TU+'/plansze3d.js'; ob = next((k for k in (TU+'/wyjscie/plansze', TU+'/plansze') if os.path.isdir(k) and os.listdir(k)), None)
+    bud = TU+'/buduj_plansze.js'
+    if os.path.exists(bud) and '--bez-plansz' not in sys.argv and '--bez-rysowania-plansz' not in sys.argv:      # po nowych osiach przerysowuje tylko zmienione ujęcia
+        r = subprocess.run(['node', bud], capture_output=True, text=True); t = [l for l in r.stdout.splitlines() if l.strip()]; rap.append('buduj_plansze: '+(t[-1] if t else '')[:200] if not r.returncode else 'UWAGA – błąd buduj_plansze.js: '+r.stderr[-400:])
     if not os.path.exists(js) or not ob or '--bez-plansz' in sys.argv: rap.append('plansze: nie ma jeszcze plansze3d.js albo obrazów – przycisk ukryty'); return None
     zapisz(D3+'/plansze3d.js', mniej(czyt(js), 'js')); zapisz(D3+'/plansze3d.css', mniej(czyt(TU+'/plansze3d.css'), 'css')); shutil.copytree(ob, D3+'/plansze'); rap.append('plansze: %d plików, %.1f MB' % (len(os.listdir(D3+'/plansze')), sum(os.path.getsize(os.path.join(a, x)) for a, _, X in os.walk(D3+'/plansze') for x in X)/1048576)); return 'true'
 def mniej(t, jak):      # bez spacji i komentarzy (esbuild z T3/node_modules); gdy go nie ma – plik zostaje czytelny

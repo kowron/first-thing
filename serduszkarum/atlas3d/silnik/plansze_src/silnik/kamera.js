@@ -47,8 +47,8 @@ export class Kamera {
     const dx = p[0] - q.x, dy = p[1] - q.y; if (!this.ruszone && Math.hypot(p[0] - q.x0, p[1] - q.y0) < (q.typ === 'touch' ? 9 : 4)) return;
     if (!this.ruszone) { this.ruszone = true; q.x = p[0]; q.y = p[1]; this.el.classList.add('ciag'); this.hak.najazd(null); this.hak.poczatek(); return; }
     q.x = p[0]; q.y = p[1]; const dt = Math.max(4, e.timeStamp - this.tOst); this.gestem = true;
-    if (this.pal.size === 1) { this.tOst = e.timeStamp; if (q.prz) { this.przesun(dx, dy); this.pred(dt, 0, 0, dx, dy); } else { const k = this.czulosc(); this.obrot(-dx * k, dy * k); this.pred(dt, -dx * k, dy * k, 0, 0); } }
-    else if (this.pal.size === 2) this.palce(e.timeStamp);
+    if (this.pal.size === 1) { this.tOst = e.timeStamp; if (q.prz) { this.hak.wlasny(); this.przesun(dx, dy); this.pred(dt, 0, 0, dx, dy); } else { const k = this.czulosc(); this.obrot(-dx * k, dy * k); this.pred(dt, -dx * k, dy * k, 0, 0); } }
+    else if (this.pal.size === 2) { this.palce(e.timeStamp); this.hak.wlasny(); }
     this.hak.zadanie();
   }
   czulosc() { return ogr(205 / Math.min(this.W, this.H), .2, .52); }
@@ -68,7 +68,7 @@ export class Kamera {
   }
   kolko(e) {
     e.preventDefault(); const p = this.poz(e); let d = e.deltaY * (e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? 400 : 1); d = ogr(d, -240, 240) * (e.ctrlKey ? .0085 : .00165); if (this.lot) this.przerwij();
-    const [lo, hi] = this.granice(), k = this.kot, t = performance.now(); this.lnC = ogr((this.lnC ?? this.lnS) - d, lo, hi); this.v.x = this.v.y = 0;
+    this.hak.wlasny(); const [lo, hi] = this.granice(), k = this.kot, t = performance.now(); this.lnC = ogr((this.lnC ?? this.lnS) - d, lo, hi); this.v.x = this.v.y = 0;
     if (!k || t - k.t > 420 || Math.hypot(k.sx - p[0], k.sy - p[1]) > 10) { const q = this.hak.punktPod(p[0], p[1]); this.kot = { p: q, sx: p[0], sy: p[1], dl: this.glebokosc(q) - this.D, t }; } else k.t = t;
     this.gestem = true; if (this.bezRuchu) { this.krok(1e4); this.skok = true; } this.hak.zadanie();
   }

@@ -5,3 +5,5 @@
 - 22:13 UTC PLANSZE: 35 ujęć (z miednicą ♂/♀, kroczem, pośladkiem, płucami), „BEZ PODPISU: żadna”; działa w prawdziwym panelu (panel.html?pl=1). Teraz szczegóły jakości i dzień/noc.
 - 22:15 UTC PLANSZE: naczynia kontekstowe (pole kon) rysują się w ujęciach – pnie się nie urywają; pełna przebudowa w toku (cache/plansze/bud.log).
 - 22:20 UTC PLANSZE: komplet 35 ujęć, testy pc/inne/tel+tab przechodzą; dalej ostatnie szczegóły i raport.
+- 22:25 UTC PLANSZE: łatka panelu gotowa (plansze_src/latka_panelu.py), ostatnia pełna przebudowa na bieżących danych i silniku w toku; potem testy i raport. Uwaga: skróty ujęć nie zależą już od numeracji egzemplarzy.
+- 22:38 UTC PLANSZE: KONIEC. 8 plansz, 35 ujęć (♂/♀ na planszy 5), 318/318 tętnic podpisanych („BEZ PODPISU: żadna”), testy 903/903 (pc 253, tablet+telefon 631, funkcje 19). SKŁADANIE wgrało łatkę panelu i woła buduj_plansze.js w zloz3d.py. Podgląd: podglad/plansze_pc.png, podglad/plansze_tel.png. Scenariusz ujęć do dalszych zmian: silnik/plansze_src/ujecia.js.

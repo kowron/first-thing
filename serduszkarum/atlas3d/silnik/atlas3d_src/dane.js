@@ -27,9 +27,11 @@ export function przygotuj(dane, drzewo) {
   for (const nr of kolej) {                                             // rodzic zawsze przed dzieckiem
     const e = E[nr], R = e.rod >= 0 ? E[e.rod] : null; if (INNA.test(e.id) || (R && R.kol)) e.kol = 1; const u = D[e.id] && D[e.id].u;
     if (R && e.ul > .965 && (u === 'dalej' || e.r[0] > R.r[R.n - 1] * .8)) { R.ciag = true; R.kon = Math.max(e.ul * R.dl, .5); }      // rodzic przechodzi w to naczynie: bez zwężonego końca
+    if (e.p === 1 && (e.id === 't-jadrowa' || e.id === 't-jajnikowa')) e.p = 2;       // długa, ale cienka: nie na widoku całego człowieka
     if (!e.p) e.p = PNIE.has(e.id) ? 1 : 0;
     let m = 1.3 * Math.pow(2.05 / e.rs, 1.25) * ogr(Math.pow(80 / e.dl, .22), .8, 1.3);
     if (e.p) m = e.p === 1 ? 0 : ogr(m, ...POZIOM[Math.min(4, e.p)]); else { m = ogr(m, 1.35, 11); e.p = m < 2.2 ? 2 : m < 4.4 ? 3 : 4; }
+    if (m > 1) m = m < 3.2 ? 1 + (m - 1) * .72 : m - .616;       // pierwsze gałęzie ruszają już przy lekkim przybliżeniu (ok. 1,2×), drobnica bez zmian
     if (e.p === 1 && R && R.m0 > 0) { m = R.m0; e.p = Math.max(2, R.p); }
     if (R && m > 0) { m *= 1 + .12 * e.ul; m = Math.max(m, R.m0 > 0 ? R.m0 * Math.pow(R.m1 / R.m0, .35 + .55 * e.ul) : 0); }   // gałąź rusza dopiero, gdy rodzic dorósł do miejsca jej odejścia; fala od początku ku końcowi
     e.d0 = R ? R.d0 + e.ul * R.dl : 0;

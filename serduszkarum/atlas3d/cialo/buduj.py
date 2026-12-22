@@ -22,7 +22,7 @@ def przed_kosc(v, t, kosc, kier, zas, s):
     return v+d*x[:, None]
 def przygotuj(a):
     """siatka gęsta i gładka jednego obiektu jednej strony"""
-    o, s = a; k = hashlib.md5(repr((nazwy(o['zr'], s), o['dl'], o['sk'], o.get('f'), o.get('arg'), _zrodlo(o['f']) if o.get('f') else 5 if not o.get('przed') else 7, o.get('puch'), o.get('przed'), *([o['sx']] if o.get('sx') else []), *(['oko3'] if o.get('na_oku') else []))).encode()).hexdigest()[:16]; c = f'{ROB}{k}.npz'
+    o, s = a; k = hashlib.md5(repr((nazwy(o['zr'], s), o['dl'], o['sk'], o.get('f'), o.get('arg'), _zrodlo(o['f']) if o.get('f') else 5 if not o.get('przed') else 7, o.get('puch'), o.get('przed'), *([o['sx']] if o.get('sx') else []), *(['oko3'] if o.get('na_oku') else []), *([s] if o.get('f') and not o.get('lustro', True) else []))).encode()).hexdigest()[:16]; c = f'{ROB}{k}.npz'
     if os.path.exists(c) and not o.get('swiezo'): z = np.load(c); return z['v'], z['t'], (z['w'] if 'w' in z.files else None), (dict(sz=int(z['q'][0]), dl=int(z['q'][1])) if 'q' in z.files else None), (z['n'] if 'n' in z.files else None)
     ww = ()
     if o.get('f'):

@@ -9,3 +9,5 @@
 22:18 nerka (gałęzie przednie, t. nerkowa prawa przed trzonem), okalająca przyśrodkowa dopracowana
 22:19 raporty/KONTROLA-3_dane.json (41 wpisów: zespolenia kd puste w danych, nazwy zależne od płci)
 22:24 tępe kikuty za rozwidleniami: kikuty(R) w k3_odsun.py (skraca albo zwęża), t. nerkowa zwęża się ku wnęce
+22:27 kikuty: arkady brzeżne nie są już przecinane; ostatnia budowa brzuch, potem sklej i raport
+22:33 KONIEC: brzuch 36/36, miednica 22/22, kd 58/58 id; sprawdz 0 problemów, sklej bez UWAG, spr_wym 198/198; obejrzane w silniku (także plec k); dane: raporty/KONTROLA-3_dane.json

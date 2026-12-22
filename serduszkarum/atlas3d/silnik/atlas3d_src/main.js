@@ -107,7 +107,7 @@ class Atlas {
     const I = this.imp, u = this.rury.u; if (!I) { u.uImpM.value = 0; return false; } I.t += dt; const f = I.t / I.T, cy = Math.floor(f); if (cy >= I.razy) { this.imp = null; u.uImpM.value = 0; return true; } u.uImp.value = -60 + (f - cy) * (I.dl + 420); u.uImpM.value = sm(0, .06, f - cy) * (cy === I.razy - 1 ? 1 - .3 * (f - cy) : 1); return true;
   }
   ukryte(n) { return !!(this.rozkl && this.rozkl.ukryte(n)); }
-  priorytet(n) { const e = this.A.E[n], r = this.rola[n]; if (this.wyb) { if (r === 5) return 1000; if (this.zlC[n] || this.najN === n) return 700; if (r === 4) return 520 - e.ul * 20; if (r === 3) return 390; if (r === 6) return 300; if (r === 7) return 200; return -1; } if (this.zlC[n]) return 700; return [0, 62, 46, 32, 20][e.p]; }
+  priorytet(n) { const e = this.A.E[n], r = this.rola[n]; if (this.wyb) { if (r === 5) return 1000; if (this.zlC[n] || this.najN === n) return 700; if (r === 4) return 520 - e.ul * 20; if (r === 3) return 390; if (r === 6) return this.napisy.zak ? -1 : 300; if (r === 7) return 200; return -1; } if (this.zlC[n]) return 700; return [0, 62, 46, 32, 20][e.p]; }
   zaslon(o, r) { const g = this.G.w_(o[0], o[1]); return g < o[2] - r - 3.5; }
   // ——— soczewka ———
   krokSoczewki(dt) {
@@ -143,14 +143,14 @@ class Atlas {
     const w = sm(1.35, 2.2, K.m); return p.map((v, i) => os[i] + (v - os[i]) * w);
   }
   klik(p, typ, dwa, cel) {
-    const nap = cel && cel.closest && cel.closest('.a3d-n'); let id = null, str = null, t = null; if (nap) { id = nap.dataset.id; str = nap.dataset.str; } else { t = this.rozkl ? this.rozkl.traf(p[0], p[1], typ === 'touch' ? 18 : 8) : this.traf(p[0], p[1], typ === 'touch' ? 22 : 8); if (t) { const e = this.A.E[t.n]; id = e.id; str = e.str; } }
+    const nap = cel && cel.closest && cel.closest('.a3d-n'); let id = null, str = null, t = null; const kr = !nap && !this.rozkl ? this.napisy.kropka(p[0], p[1], typ === 'touch' ? 14 : 7) : null; if (nap) { id = nap.dataset.id; str = nap.dataset.str; } else if (kr) { id = kr.id; str = kr.str; } else { t = this.rozkl ? this.rozkl.traf(p[0], p[1], typ === 'touch' ? 18 : 8) : this.traf(p[0], p[1], typ === 'touch' ? 22 : 8); if (t) { const e = this.A.E[t.n]; id = e.id; str = e.str; } }
     clearTimeout(this.tKlik); if (dwa) { const q = this.punktPod(p[0], p[1]); this.K.lec({ cel: q, skala: Math.min(Math.exp(this.K.granice()[1]), this.K.skala * 2.4) }, 620); return; }
     if (!id && this.rozkl && this.rozkl.cel) { this.rozklad(null); return; }       // klik w tło najpierw składa schemat
     if (id) { if (this.na.wybor && this.na.wybor(id, str, nap ? 'podpis' : 'cialo') === false) return; this.wybierz(id, { str }); }
     else this.tKlik = setTimeout(() => { if (this.koniec) return; if (this.na.wybor && this.na.wybor(null, null, 'tlo') === false) return; this.wybierz(null); }, 330);
   }
   najazdNa(p, e) {
-    if (!p) { this.ustNaj(-1); if (this.rozkl) this.rozkl.najedz(-1); return; } if (this.K.wRuchu()) return; if (this.rozkl) { const q = this.rozkl.traf(p[0], p[1], 7); this.rozkl.najedz(q ? q.k : -1); this.ustNaj(q ? q.n : -1, null); return; } const nap = e && e.target && e.target.closest && e.target.closest('.a3d-n'); let n = -1; if (nap) { const q = para(this.A, nap.dataset.id, nap.dataset.str, this.pl); n = q.nry.length ? q.nry[0] : -1; } else { const t = this.traf(p[0], p[1], 7); n = t ? t.n : -1; } this.ustNaj(n, nap ? null : p);
+    if (!p) { this.ustNaj(-1); if (this.rozkl) this.rozkl.najedz(-1); return; } if (this.K.wRuchu()) return; if (this.rozkl) { const q = this.rozkl.traf(p[0], p[1], 7); this.rozkl.najedz(q ? q.k : -1); this.ustNaj(q ? q.n : -1, null); return; } const nap = e && e.target && e.target.closest && e.target.closest('.a3d-n'); let n = -1; if (nap) { const q = para(this.A, nap.dataset.id, nap.dataset.str, this.pl); n = q.nry.length ? q.nry[0] : -1; } else { const k = this.napisy.kropka(p[0], p[1], 7), q = k && para(this.A, k.id, k.str, this.pl), t = q && q.nry.length ? { n: q.nry[0] } : this.traf(p[0], p[1], 7); n = t ? t.n : -1; } this.ustNaj(n, nap ? null : p);
   }
   ustNaj(n, p) {
     if (n !== this.najN) { this.najN = n; const e = n >= 0 ? this.A.E[n] : null; this.najZ = e ? new Set(para(this.A, e.id, e.str, this.pl).nry) : null; this.el.classList.toggle('nad', n >= 0); const kl = e ? e.id + '|' + e.str : ''; if (kl !== this.najK) { this.najK = kl; if (this.na.najazd) this.na.najazd(e ? e.id : null, e ? e.str : null); } this.zadanie(); }

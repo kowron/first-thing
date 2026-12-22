@@ -10,13 +10,17 @@ const MESKIE = /^(jadro|najadrze|pracie|prostata|pecherzyk-nas|nasieniowod|cewka
 // o.str w opisie: '@' = tylko ta sama strona co tętnica, '!' = tylko przeciwna. Obowiązuje pierwsza pasująca zasada dla danego obiektu.
 const CZASZKA = /^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|nosowa|podniebienna|jarzmowa)|malzowina|lemiesz|szczeka|zeby|chrzastka-nos|malzowina-uszna)/, SZYJA = /^(kreg-c|krazki-sz|zuchwa|kosc-gnykowa|chrzastka-(tarcz|pierszcz|piersc|nalewk)|tchawica|krtan)/, MOSTEK = /^(zebro|chrzastka-zebr|rekojesc|trzon-mostka|wyrostek-miecz|obojczyk)/, KREGOSLUP = /^(kreg|krazki)/, NARZ = /^(serc|komory|przedsion|pien-pluc|pluc|watrob|zolad|sledz|jelit|okrezn|krezk|dwunast|trzust|nerka|nadner|przelyk|grasic|pecherz|tasmy|odbyt|wyrost|przewod|moczow|zyla)/, TRZEWIA = /^(zolad|jelit|okrezn|krezk|tasmy|watrob|pecherzyk|wyrost)/;
 const REKA = /^(kosc-(ramienna|promieniowa|lokciowa|lodeczkowata|ksiezycowata|trojgraniasta|grochowata|czworoboczna|glowkowata|haczykowata|srodrecza)|paliczek-reki)/;
+// kresomózgowie (reguła dla obiektów mózgu): odsłania móżdżek z góry
+const KRESO = Object.assign(/^(zakret|plat|placik|wyspa|istota-biala|cialo-modz|wzgorze|jadro|skorupa|galka|torebka|hipokamp|splot|podwzg|skrzyz|szyszynka)/, { mozg: true });
 const SCENY = [
+  [/^t-gorna-mozdzku$/, [[/^namiot/, 0], ['M', 1], [KRESO, .05], [CZASZKA, .045], [SZYJA, .06], ['U', ['kg', 'klatka', 'brzuch', 'miednica', 'kd']], [/./, 0]]],
   [/^t-(przednia|tylna)-mozgu$|^t-laczaca-przednia$/, [[/^namiot/, 0], ['M', 1], ['!mozg', 0], [CZASZKA, .05], [SZYJA, .35]]],
   [/^t-(srodkowa-mozgu|naczyniowkowa)$/, [[/^namiot/, 0], ['M', 1], [CZASZKA, .05]]],
   [/^(t-podstawna|t-laczaca-tylna|t-(gorna|dolna-przednia|dolna-tylna)-mozdzku|t-blednika|gg-do-mostu|kolo-tetnicze-mozgu)$/, [[/^namiot/, 0], ['M', 1], [CZASZKA, .045], [SZYJA, .06], ['U', ['kg', 'klatka', 'brzuch', 'miednica', 'kd']], [/./, 0]]],
   [/^(t-rdzeniowa|gg-rdzeniowe|g-rdzeniowa)/, [['M', 1], [CZASZKA, .05], [KREGOSLUP, .10], [SZYJA, .05], [MOSTEK, .06], [NARZ, 0]]],
   [/^t-oczna$|srodkowa-siatkowki|^t-lzowa|rzeskowe|nadoczodolowa|^t-sitowa|powiekowe|nadbloczkowa|grzbietowa-nosa|oponowa-przednia|^gg-miesniowe$/, [['S', 0], ['T', .12], ['!oko', 0], ['M', 0], [/^(kosc-(czolowa|jarzmowa|nosowa|lzowa|ciemieniowa)|malzowina|zeby|zuchwa)/, .06], [/^(szczeka|kosc-(sitowa|klinowa|skroniowa|potyliczna|podniebienna)|lemiesz|malzowina)/, .07]]],
-  [/wiencowa|miedzykomorowa|^g-okalajaca$|^aorta-wstepujaca$|^pien-plucny$/, [['T', .22], ['P', ['pien-plucny', 't-plucna-prawa', 't-plucna-lewa']], [MOSTEK, .05], [/^(watrob|zolad)/, .05]]],
+  [/^g-(miedzykomorowa-tylna|okalajaca)$/, [['T', .15], ['P', ['pien-plucny', 'luk-aorty']], ['U', ['brzuch', 'miednica', 'kd', 'kg', 'glowa']], ['M', 0], [/^(komory|przedsion|zyla-glowna)/, 1], [/^(kreg|krazki|zebro|lopatka)/, .04], [/./, 0]]],       // serce od tyłu i dołu: nic go nie zasłania
+  [/wiencowa|miedzykomorowa|^aorta-wstepujaca$|^pien-plucny$/, [['T', .22], ['P', ['pien-plucny']], [MOSTEK, .05], [/^(watrob|zolad)/, .05]]],
   [/^t-plucna/, [['T', .3], [MOSTEK, .05], [/^(komory|przedsion)/, .22], [/^pluc/, .12]]],
   [/^aorta-piersiowa|^gg-(przelykowe|oskrzelowe|srodpiersiowe|osierdziowe)$|miedzyzebrow|podzebrow|przeponowe-gorne|grzbietowa$/, [[/^(serc|komory|przedsion|pien-pluc|zyla-glowna-g)/, .05]]],
   [/^luk-aorty$|^pien-ramienno/, [[/^(rekojesc|trzon-mostka|chrzastka-zebrowa-[123]$|obojczyk)/, .07]]],
@@ -66,7 +70,7 @@ export class Cialo {
   /** mnożnik krycia obiektu w scenie wybranej tętnicy; null = bez zmian */
   zasada(o) {
     if (o.mnN === this.scNr) return o.mn; o.mnN = this.scNr; const { reg, str } = this.sc; let w = null;
-    for (const [k, v] of reg) { if (k === 'T' || k === 'S' || k === 'P' || k === 'U') continue; if (k === '!oko') { if (o.g === 'oko' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } continue; } if (k === 'M') { if (o.g === 'mozg') w = v; } else if (k === '!mozg') { if (o.g === 'mozg' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } } else if ((o.g !== 'mozg' || o.id[0] === 'n') && k.test(o.id)) { w = v; break; } }
+    for (const [k, v] of reg) { if (k === 'T' || k === 'S' || k === 'P' || k === 'U') continue; if (k === '!oko') { if (o.g === 'oko' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } continue; } if (k === 'M') { if (o.g === 'mozg') w = v; } else if (k === '!mozg') { if (o.g === 'mozg' && o.str !== 'S' && str !== 'S' && o.str !== str) { w = v; break; } } else if ((k.mozg ? o.g === 'mozg' : o.g !== 'mozg' || o.id[0] === 'n') && k.test(o.id)) { w = v; break; } }
     return o.mn = w;
   }
   waga0(o) {
