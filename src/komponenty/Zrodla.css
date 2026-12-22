@@ -1,0 +1,33 @@
+/* ===== Źródła: mała notka na dole Startu ================================ */
+
+.zrodla {
+  padding: 0 40px 28px;
+  font-size: 0.9375rem;
+  color: var(--lisc-2);
+}
+
+.zrodla summary {
+  width: fit-content;
+  padding: 11px 0;
+  border-radius: 4px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.zrodla__tresc {
+  display: grid;
+  gap: 8px;
+  max-width: 52rem;
+  padding: 4px 0 12px;
+}
+
+.zrodla a {
+  font-weight: 650;
+  color: var(--lisc);
+}
+
+@media (max-width: 1180px) {
+  .zrodla {
+    padding-inline: var(--margines);
+  }
+}

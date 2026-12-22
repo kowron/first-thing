@@ -9,6 +9,7 @@ import { kartaNaStart, taliaDoNauki, taliePodspodem, TALIE_TEKSTU } from '../fis
 import { Fiszka } from '../komponenty/Fiszka';
 import { Rewers } from '../komponenty/Karty';
 import { opisRundy, pulaRundy } from '../komponenty/runda';
+import { Zrodla } from '../komponenty/Zrodla';
 import { malaPierwsza, sierotki } from '../komponenty/typografia';
 import { stanPreparatu, statystyki } from '../logika/postep';
 import { liczbaPytan } from '../logika/pytania';
@@ -206,6 +207,8 @@ export function Start() {
           </Link>
         </div>
       </section>
+
+      <Zrodla />
     </>
   );
 }

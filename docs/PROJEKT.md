@@ -149,7 +149,8 @@ Jedna scena z dwóch równych połów (na telefonie i tablecie w pionie jedna po
    70, odpowiedź do 90 znaków, bo tyle mieści się na niej także na telefonie), można ją odwrócić
    kliknięciem, spacją albo Enterem. „Zacznij poziom 1” (od razu nauka) i „Wybierz rozdział”.
    W niskim oknie laptopa karty stoją obok tekstu, a nie nad nim.
-3. Pod spodem **wstęga 33 szkiełek**, po jednym na preparat, zdanie z liczbami i „Zobacz postęp”.
+3. Pod spodem **wstęga 33 szkiełek**, po jednym na preparat, zdanie z liczbami i „Zobacz postęp”,
+   a na samym dole mała zwijana notka „Źródła” (`Zrodla`; opisy książek są w `src/dane/zrodla.ts`).
 
 ### 4.2 Rozpoznawanie (`/rozpoznawanie`)
 

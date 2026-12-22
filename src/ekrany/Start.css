@@ -155,7 +155,7 @@
 .wstega {
   display: grid;
   gap: 26px;
-  padding: 56px 40px 72px;
+  padding: 56px 40px 40px;
 }
 
 .wstega__szkielka {
