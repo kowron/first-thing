@@ -193,6 +193,8 @@ export const OPISY_POZIOMOW_TALII: Record<string, Record<number, OpisPoziomu>> =
     3: { tytul: 'Typy włókien, serce i mięśnie gładkie', opis: 'Czym różnią się włókna szybkie i wolne oraz jak pracują pozostałe mięśnie.' },
     4: { tytul: 'Białka, regulacja i choroby', opis: 'Co utrzymuje mięsień w porządku i co się dzieje, gdy tego zabraknie.' },
     5: { tytul: 'Szczegóły i wyjątki', opis: 'Drobne fakty o sarkomerze, typach włókien i komórkach serca.' },
+    6: { tytul: 'Mięsień szkieletowy co do szczegółu', opis: 'Białka i prążki, etapy skurczu, jednostki motoryczne i tabela typów włókien.' },
+    7: { tytul: 'Sercowy, gładki i porównania', opis: 'Różnice trzech rodzajów mięśni z tabeli 10-1, które najłatwiej pomylić.' },
   },
   'rozdz-11': {
     1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
@@ -201,6 +203,8 @@ export const OPISY_POZIOMOW_TALII: Record<string, Record<number, OpisPoziomu>> =
     4: { tytul: 'Kto steruje przepływem', opis: 'Rola śródbłonka, nerwów i czujników, drogi w mikrokrążeniu i powstawanie naczyń.' },
     5: { tytul: 'Gdy serce i naczynia chorują', opis: 'Wady zastawek, zakrzepy, miażdżyca, nadciśnienie i obrzęk.' },
     6: { tytul: 'Szczegóły i wyjątki', opis: 'Liczby, nietypowe miejsca i drobne różnice w budowie.' },
+    7: { tytul: 'Serce i błony naczyń bez luk', opis: 'Drobiazgi budowy serca, śródbłonka i trzech błon, które odróżniają odpowiedzi w teście.' },
+    8: { tytul: 'Tabela 11-1, żyły i limfa', opis: 'Każda komórka tabeli naczyń, procenty oraz różnice między naczyniami żylnymi i limfatycznymi.' },
   },
   'rozdz-12': {
     1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
@@ -208,12 +212,16 @@ export const OPISY_POZIOMOW_TALII: Record<string, Record<number, OpisPoziomu>> =
     3: { tytul: 'Krew w działaniu', opis: 'Jak krwinki przenoszą gazy, wychodzą do tkanek, bronią przed zakażeniem i tamują krwawienie.' },
     4: { tytul: 'Gdy krew choruje', opis: 'Niedokrwistość, kłopoty neutrofili i płytek, alergie i nowotwory limfocytów.' },
     5: { tytul: 'Liczby i szczegóły', opis: 'Ile czego jest, jak długo żyje i z jakich białek się składa.' },
+    6: { tytul: 'Osocze i erytrocyty bez luk', opis: 'Tabela składu osocza w obie strony oraz to, czym różnią się białka błony erytrocytu.' },
+    7: { tytul: 'Leukocyty i płytki co do szczegółu', opis: 'Tabela leukocytów w obie strony, pary łatwe do pomylenia i drobne cechy płytek.' },
   },
   'rozdz-13': {
     1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
     2: { tytul: 'Dojrzewanie krok po kroku', opis: 'Jak zmieniają się komórki szpiku i po czym poznać kolejne stadia.' },
     3: { tytul: 'Regulacja, zapasy i choroby', opis: 'Co przyspiesza produkcję krwinek, gdzie czekają w rezerwie i co się może popsuć.' },
     4: { tytul: 'Szczegóły i wyjątki', opis: 'Interleukiny, liczby i drobne cechy komórek szpiku.' },
+    5: { tytul: 'Cytokiny i szpik w obie strony', opis: 'Cała tabela cytokin krwiotwórczych, także od działania do nazwy, oraz nisza i komórki macierzyste.' },
+    6: { tytul: 'Pułapki w dojrzewaniu krwinek', opis: 'Sąsiednie stadia, które łatwo pomylić, przyczyny neutrofilii i szczegóły powstawania płytek.' },
   },
   'rozdz-14': {
     1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
