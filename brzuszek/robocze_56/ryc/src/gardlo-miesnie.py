@@ -132,7 +132,7 @@ for s in (-1, 1):
 S.path(smooth(q([(28, 439), (20, 447.4), (10, 452.4), (0, 454)], -1) + q([(10, 452.4), (20, 447.4), (28, 439)], 1)), stroke='cc', sw=1.1, sop=.5)
 
 # okienko w zwieraczach (lewa strona rysunku): dźwigacze
-OKR = [(11, 254), (24, 262), (40, 274), (55, 288), (56, 312), (54, 339), (38, 336), (22, 329), (11, 322), (11.6, 290)]
+OKR = [(8, 240), (22, 249), (36, 263), (49, 280), (50, 298), (48, 317), (34, 315), (20, 310), (8, 304), (8.6, 272)]
 P1_ = okno_rogi(q(OKR, -1), 4)
 d1 = geom_d(P1_, .1)
 u1 = uzyj(S, 'o1', d1)
@@ -147,7 +147,7 @@ d2 = geom_d(P2_, .1)
 u2 = uzyj(S, 'o2', d2)
 u2(fill='bg')
 u2(fill='musc', fop=.5)
-DZW = [[(62, 250), (57, 285), (52, 318), (46, 345)], [(45, 250), (42, 285), (38, 318), (35, 345)], [(28, 250), (27, 285), (26, 318), (25, 345)], [(6, 250), (9, 285), (12, 318), (14, 345)]]
+DZW = [[(62, 236), (57, 285), (52, 318), (46, 345)], [(45, 236), (42, 285), (38, 318), (35, 345)], [(28, 236), (27, 285), (26, 318), (25, 345)], [(5, 236), (9, 285), (12, 318), (14, 345)]]
 S.add('<g %s>' % u2.clip)
 wlokna(S, pol(DZW, -1), 46, 71, dziel=.2, moc=1.15)
 S.eg()
@@ -164,10 +164,11 @@ czaszka()
 # ---------------------------------------------------------------- miniatura: dachówki
 def miniatura(x, y):
     """Ściana tylna przecięta podłużnie, widziana z boku: od wnętrza gardła (lewo) dźwigacze, na zewnątrz trzy dachówki."""
-    d = dseg([(x, y - 3), (x + 1.2, y + 46), (x + 3.4, y + 104)], [(x + 8.4, y + 104), (x + 6.6, y + 46), (x + 5.4, y - 3)])
+    # dźwigacze nie pokrywają całej ściany – pasmo tylko w jej dolnej części (zaczyna się przy brzegu zwieracza środkowego)
+    d = dseg([(x + 2.8, y + 30), (x + 1.6, y + 52), (x + 3.4, y + 104)], [(x + 8.4, y + 104), (x + 6.8, y + 52), (x + 4.6, y + 30)])
     S.path(d, fill='bg')
     S.path(d, fill='musc', fop=.45, stroke='cc', sw=1.1)
-    S.path(''.join('M%s %sL%s %s' % (f(x + 1.9 + k * 1.7), f(y + 2 + k), f(x + 4.4 + k * 1.7), f(y + 100 - k)) for k in range(3)), stroke='cc', sw=.7, sop=.4)
+    S.path(''.join('M%s %sL%s %s' % (f(x + 3.1 + k * .8), f(y + 36 + k * 3), f(x + 4.4 + k * 1.7), f(y + 100 - k)) for k in range(3)), stroke='cc', sw=.7, sop=.4)
     for i, (dx, dy, ton, nm) in enumerate([(7.4, 0, .6, 'górny'), (12.4, 23, .8, 'środkowy'), (17.8, 46, 1, 'dolny')]):
         X, Y = x + dx, y + dy
         k = dseg([(X + 2.6, Y), (X + 1.6, Y + 20), (X - .4, Y + 40)], [(X - .4, Y + 40), (X + 3.6, Y + 43), (X + 7.6, Y + 40.4)], [(X + 7.6, Y + 40.4), (X + 10.4, Y + 21), (X + 10.4, Y + 1.4)], [(X + 10.4, Y + 1.4), (X + 6.6, Y - 2), (X + 2.6, Y)])
@@ -197,7 +198,7 @@ odn(S, (12, 44), ['podstawa', 'czaszki'], (92, 90), wiersz=1)
 odn(S, (12, 156), ['wyrostek', 'rylcowaty'], (95.6, 170), wiersz=1)
 odn(S, (12, 202), ['mięsień', 'rylcowo-', '-gardłowy'], (109.6, 220), wiersz=1)
 odn(S, (12, 288), 'kąt żuchwy', (87, 264))
-odn(S, (12, 324), ['dźwigacze pod', 'zwieraczami'], (156, 330))
+odn(S, (12, 324), ['dźwigacze pod', 'zwieraczami'], (156, 314))
 odn(S, (12, 386), ['chrząstka', 'tarczowata'], (112.6, 374))
 odn(S, (12, 432), ['chrząstka', 'pierścieniowata'], (139, 446), wiersz=1)
 odn(S, (12, 484), 'szew gardła', (190, 462))

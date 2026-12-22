@@ -386,7 +386,8 @@ for k in range(9):
 st_i = L.cr_d([ip(89, 89), ip(80, 86.5), ip(66, 90), ip(57, 98), ip(58, 104.5), ip(74, 106), ip(92, 104), ip(97, 96)])
 ins.append(path(st_i, fill='soft', stroke='cc', sw=1.3))
 # przełyk
-eso_i = L.smooth([ip(101, 6.5), ip(101.5, 18), ip(100, 34), ip(96, 50), ip(91, 64), ip(86, 76), ip(84, 88)], closed=False, n=10)
+# u góry (część szyjna) przylega do kręgosłupa, odsuwa się dopiero od 1.–2. kręgu piersiowego
+eso_i = L.smooth([ip(spx(6.5) - 12.2, 6.5), ip(spx(16) - 12.2, 16), ip(spx(25) - 12.3, 25), ip(104.5, 37), ip(98.5, 51), ip(91.5, 65), ip(86, 77), ip(84, 88)], closed=False, n=10)
 ins.append(path(L.dpath(eso_i), stroke='cc', sw=8.8))
 ins.append(path(L.dpath(eso_i), stroke='musc', sw=6.4))
 ins.append(path(L.dpath(eso_i), stroke='bg', sw=6.4, op=.3))
@@ -396,7 +397,7 @@ ins.append(path(L.cr_d([ip(40, 103), ip(62, 88), ip(88, 81), ip(112, 86), ip(134
 ins.append(path(L.cr_d([ip(40, 103), ip(62, 88), ip(88, 81), ip(112, 86), ip(134, 99)], closed=False), stroke='musc', sw=3.4))
 # odstęp przełyk – kręgosłup
 gy_ = 66
-ins.append(path('M%s %sL%s %s' % (f(IX + 95), f(IY + gy_), f(IX + spx(gy_) - 8.5), f(IY + gy_)), stroke='cc', sw=1.1,
+ins.append(path('M%s %sL%s %s' % (f(IX + 96.5), f(IY + gy_), f(IX + spx(gy_) - 8.5), f(IY + gy_)), stroke='cc', sw=1.1,
                 op=.75, extra='stroke-dasharray:2 2'))
 ins.append(text(IX + 8, IY + 17, [('z boku', 'font-weight:700;opacity:1')], style=NT, halo=False))
 ins.append(text(IX + 8, IY + 40, [('odsuwa się', NT), ('od kręgosłupa', NT), ('ku przodowi', NT)], style=NT, halo=True, lh=13.5))

@@ -203,6 +203,8 @@ Tętnice pęcherza pochodzą od tętnicy biodrowej wewnętrznej. **Tętnice pęc
 ### Krzywizny
 Gdy prącie zwisa, cewka jest wygięta w kształt litery S. Wygięcie bliższe, wklęsłe ku górze, leży w miejscu, gdzie cewka przebija dno miednicy, czyli przeponę moczowo-płciową – to **krzywizna podłonowa** (*curvatura subpubica*). Wygięcie dalsze, wypukłe ku górze, leży do przodu od kości łonowej – to **krzywizna przedłonowa** (*curvatura prepubica*). Krzywizna przedłonowa znika po uniesieniu prącia i we wzwodzie; krzywizna podłonowa jest stała.
 
+@fig cewka-krzywizny | Krzywizny cewki męskiej w przekroju pośrodkowym (przód po lewej): podłonowa (1) jest stała, przedłonowa (2) znika po uniesieniu prącia; niżej cewnikowanie.
+
 W postawie pionowej wierzchołek krzywizny podłonowej nie leży wyżej, lecz raczej nieco niżej niż ujście wewnętrzne cewki. Dlatego przy rozluźnionej mięśniówce cewki mocz może odpływać sam, bez skurczu mięśniówki pęcherza.
 
 - ~ Ujście wewnętrzne leży przy średnim wypełnieniu pęcherza zwykle na wysokości połowy spojenia łonowego, około 2 cm za nim. Mniej więcej o tyle samo oddalone od dolnego brzegu spojenia jest miejsce, w którym cewka przebija przeponę moczowo-płciową.
@@ -223,6 +225,8 @@ Podział na część sterczową, błoniastą i gąbczastą jest zasadniczy; opie
 
 ### Zwężenia i rozszerzenia
 Ściany pustej cewki przylegają do siebie, światło jest więc tylko szczeliną. W jej przebiegu występują trzy miejsca zwężone i trzy poszerzone.
+
+@fig cewka-meska | Cewka męska rozprostowana i rozcięta od przodu: trzy części, trzy zwężenia (1–3) i trzy rozszerzenia (a–c); najwęższa jest cieśń (*isthmus urethrae*).
 
 | Zwężenia | Rozszerzenia |
 | ujście zewnętrzne cewki (średnica 5 mm) | dół łódkowaty cewki moczowej (*fossa navicularis urethrae*) – w żołędzi |

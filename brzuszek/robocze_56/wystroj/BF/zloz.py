@@ -62,6 +62,6 @@ for X in DOD:
         except SystemExit as e: sys.exit('dodatek %s: %s'%(X,e))
 os.makedirs(OUT,exist_ok=True);open(OUT+'template.html','w',encoding='utf8').write(t)
 print('%s: szablon %d KB (+%d KB)'%(''.join(DOD) or 'B',len(t.encode())//1024,(len(t.encode())-len(base.encode()))//1024))
-DANE=os.path.abspath(W+'../work/brz/pod_data')
+DANE=os.environ.get('DANE') or os.path.abspath(W+'../work/brz/pod_data')
 r=subprocess.run([sys.executable,'-I',W+'final/tools/build_site.py','--data',DANE,'--template',OUT+'template.html','--out',OUT+'site'],capture_output=True,text=True)
 o=(r.stdout+r.stderr).strip().split('\n');print('\n'.join(l for l in o if re.search('error|Error|Traceback|MISSING|WARN|wrote',l)) or o[-1]);sys.exit(r.returncode)

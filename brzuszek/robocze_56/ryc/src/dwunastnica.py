@@ -59,7 +59,24 @@ przewod(gl, 4.4, 5.8)
 S.circle(*u(227.4, 107.5), 3.4, fill='bg', stroke='cc', sw=1.4)
 
 G = rys_dwunastnica(S, u)
-okno_dwunastnicy(S, G, K, u.dx, u.dy)
+okno_dwunastnicy(S, G, K, u.dx, u.dy, brod=False)
+# fałd podłużny kończy się tylko brodawką większą; brodawka mniejsza osobno: wyżej i nieco do przodu (S1)
+t = u
+S.add('<g clip-path="url(#%s)">' % S.id('okno-c'))
+F = [(101.2, 133), (103.2, 135.4), (105.4, 140.5), (106.4, 145), (106, 149), (105.2, 153), (103.6, 157.5), (101.2, 160.2), (98.6, 158.4), (97.4, 152), (97.9, 146), (99, 141), (99.9, 136.2)]
+d = smooth([t(*p) for p in F], True)
+S.path(d, fill='cc', fop=.22, attrs='transform="translate(-1.4 1.8)"')
+S.path(d, fill='bg')
+S.path(d, fill='musc', fop=.42, stroke='cc', sw=1.1)
+S.path(smooth([t(101.8, 137.5), t(102.6, 142), t(100.8, 146.5), t(99.6, 150.5)]), stroke='bg', sw=2.2 * K, sop=.6)
+S.path(smooth([t(97.8, 149.4), t(100.6, 146.8), t(104, 147.4), t(106, 149.6)]), stroke='cc', sw=.9, sop=.55)
+S.ellipse(*t(101.2, 156.9), 1.9 * K, 1.45 * K, fill='cc', fop=.8, rot=20)
+x, yy = t(105.8, 118.4)
+S.ellipse(x - .8, yy + 1.2, 3.9 * K, 3.1 * K, fill='cc', fop=.2)
+S.ellipse(x, yy, 3.7 * K, 2.9 * K, fill='bg')
+S.ellipse(x, yy, 3.7 * K, 2.9 * K, fill='musc', fop=.42, stroke='cc', sw=1)
+S.circle(x - .9 * K, yy + .3, .95 * K, fill='cc', fop=.8)
+S.eg()
 
 # wiązki mięśnia wieszadłowego wchodzące w ścianę zgięcia
 w1 = ''
@@ -96,7 +113,7 @@ if 'bryla' not in sys.argv:
     lp(8, 20, ['przewód żółciowy', 'wspólny'], u(133.2, 48), w=1)
     lp(8, 96, ['zgięcie', 'górne'], u(97.5, 97), w=0)
     lp(8, 146, ['brodawka', 'mniejsza'], u(105.8, 118.4), w=1)
-    lp(8, 188, ['fałd', 'podłużny'], u(102.4, 138), w=0)
+    lp(8, 188, ['fałd', 'podłużny'], u(102.2, 142), w=0)
     lp(8, 230, ['brodawka', 'większa'], u(101.4, 156.8), ['10–12 cm', 'od odźwiernika'], w=0)
     lp(8, 303, ['zgięcie', 'dolne'], u(107, 212), w=0)
     S.label(211, 24, ['przewód', 'trzustkowy', 'dodatkowy'], anchor='end')

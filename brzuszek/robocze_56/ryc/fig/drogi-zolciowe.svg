@@ -166,7 +166,7 @@
 <text x="240" y="248" style="font-size:11.5px;font-weight:700;fill:var(--fig-grn,#4e8f3a);paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="240">naddwunastnicza</tspan></text>
 <text x="236" y="287" style="font-size:11.5px;font-weight:700;fill:var(--fig-grn,#4e8f3a);paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="236">zadwunastnicza</tspan></text>
 <text x="186" y="352" style="font-size:11.5px;font-weight:700;fill:var(--fig-grn,#4e8f3a);paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="186" style="font-size:11.5px;font-weight:700">trzustkowa</tspan></text>
-<text x="186" y="366" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:0.85;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="186">za głową, w rowku</tspan></text>
+<text x="186" y="366" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:0.85;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="186">za głową, w bruździe</tspan></text>
 <text x="182" y="449" style="font-size:11.5px;font-weight:700;fill:var(--fig-grn,#4e8f3a);paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="182">śródścienna</tspan></text>
 <path d="M188 438.5l-22.4-29.9" style="fill:none;stroke:currentColor;stroke-width:1.1;stroke-opacity:0.85"/>
 <circle cx="165.6" cy="408.6" r="1.8" style="fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-linejoin:round"/>

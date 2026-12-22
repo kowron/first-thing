@@ -247,7 +247,7 @@ s.path(rg(sw_p), fill='url(#%s-lum)' % FID, stroke='cc', sw=1)
 s.path(ell_d(Y_M, R_LP), stroke='cc', sw=.8, sop=.5)
 s.path(ell_d(Y_M, R_MM), stroke='cc', sw=1.5)
 
-s.text(38, 77, ['błona', 'śluzowa'])
+s.text(35, 66, ['błona', 'śluzowa', 'właściwa'])
 y0, y1 = 55, 107
 s.path('M95 %sQ91 %s 91 %sV%sQ91 %s 86.5 %sQ91 %s 91 %sV%sQ91 %s 95 %s' % tuple(f(v) for v in (y0, y0, y0 + 4, 81 - 5, 81, 81, 81, 81 + 5, y1 - 4, y1, y1)), stroke='cc', sw=1.4)
 # oś przewodu

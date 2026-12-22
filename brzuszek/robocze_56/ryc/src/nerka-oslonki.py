@@ -2,7 +2,8 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _K4_wspolne import *
 
-H = 632
+PRZ = 60                      # całość przesunięta w dół, by zmieścić trzustkę (podpisy górne zostają pod nagłówkiem)
+H = 632 + PRZ
 S = Rys('nerka-oslonki', H, 'Osłonki lewej nerki w przekroju poprzecznym na wysokości wnęki, widok od dołu, oraz powiększenie ściany przedniej')
 BEZ = '--bez' in sys.argv
 ZX, DX, DY = 1.08, -15, 106
@@ -35,8 +36,12 @@ FP = t((88, 121), (112, 126), (136, 138), (160, 140), (178, 150), (188, 157), (1
 FT = t((261, 247), (253, 258), (248, 276), (237, 295), (216, 308.5), (190, 314), (163, 311), (140, 302), (122, 286), (115, 265), (116, 242), (112, 219), (103, 201), (92, 187), (82, 178))  # blaszka tylna
 FM = t((82, 178), (77, 160), (80, 138), (88, 121))
 g_fas = Polygon(cr_pts(FP, 10) + cr_pts(FT, 10)[1:] + cr_pts(FM, 10)[1:]).buffer(0)
-OTR = t((-6, 101), (30, 97), (62, 100), (92, 111), (116, 119), (138, 130), (160, 133), (176, 143), (187, 150.5), (198, 150), (207, 139), (220, 130), (237, 127), (253, 129.5), (264, 139), (269.5, 150), (274, 156), (278.5, 148), (281, 126), (282.5, 98), (283.5, 70))
+# trzon trzustki: przed naczyniami nerkowymi i powięzią, za otrzewną (współrzędne gotowe); przykrywa korzeń aż po wnękę
+TRZ_P = [(-24, 73), (2, 69.5), (28, 70.5), (54, 76.5), (80, 87), (104, 99), (122, 109.5), (136, 119)]
+TRZ_T = [(143.5, 127.5), (143, 134), (136, 136), (124, 132.5), (106, 125.5), (84, 118.5), (62, 108), (38, 101), (12, 98.5), (-24, 100)]
+OTR = [(-24, 66), (2, 62.5), (29, 63.5), (56, 69.5), (83, 80.5), (107, 92.5), (126, 103.5), (142, 115), (156, 129), (170, 144.5)] + t((187, 150.5), (198, 150), (207, 139), (220, 130), (237, 127), (253, 129.5), (264, 139), (269.5, 150), (274, 156), (278.5, 148), (281, 126), (282.5, 98), (283.5, 70))
 
+S.add('<g transform="translate(0 %d)">' % PRZ)
 # ---------------------------------------------------------------- mięśnie grzbietu (tło, wygaszone ku dołowi)
 gz = lambda n, k, a: S.lingrad(n, 0, 318, 0, 392, [(0, k, a), (.45, k, a * .8), (1, k, 0)], 'userSpaceOnUse')
 grz = [(-6, 300), (60, 296), (110, 306), (150, 334), (196, 352), (240, 360), (262, 352), (274, 372), (250, 398), (150, 404), (-6, 404)]
@@ -204,9 +209,23 @@ ox, oy = t((242.5, 157))[0]
 g_ok = nieregularna(ox, oy, 28, 25.5, 42, .06, 6, 5)
 jelito(S, 'ok', g_ok, sciana=5, amp=5, lam=15, seed=4, kontur=1.8, ton='musc', t0=.12, t1=.45, dno=.3)
 
+# ---------------------------------------------------------------- trzon trzustki (przekrój wzdłuż długiej osi; zrazikowy brzeg)
+g_tr = W(cr_pts(TRZ_P + TRZ_T[:2], 10) + cr_pts(TRZ_T[1:], 10))
+rn = random.Random(11)
+rdz = g_tr.buffer(-3.2)
+c, q, L_ = [], 0, rdz.exterior.length
+while q < L_:                                      # miękkie zraziki różnej wielkości na brzegu
+    e = rn.uniform(3.6, 4.8)
+    c.append(rdz.exterior.interpolate(q + e).buffer(e))
+    q += e * 1.72
+g_tr = unary_union([rdz] + c).buffer(.7).buffer(-1).buffer(.3)
+bryla(S, 'tr', gd(g_tr, .12), baza='soft3', ton='yel', t0=.16, t1=.56, glebia=7, kontur=0, rzut=(1.4, 2.6), rzut_op=.16, blask=.4)
+zraziki(S, g_tr.buffer(-1.2), n=85, r=4.3, kolor='yel', op=.85, sw=1.1, seed=5)
+S.uz('tr', stroke='cc', sw=1.8)
+
 # ---------------------------------------------------------------- otrzewna i jama otrzewnej
-dj = polyline(LineString(cr_pts(OTR, 8)).simplify(.15).coords) + 'L%s 30L-22 30Z' % f(OTR[-1][0])
-S.path(dj, fill=S.lingrad('ja', 0, 66, 0, 160, [(0, 'teal', 0), (1, 'teal', .3)], 'userSpaceOnUse'))
+dj = polyline(LineString(cr_pts(OTR, 8)).simplify(.15).coords) + 'L%s 6L-24 6Z' % f(OTR[-1][0])
+S.path(dj, fill=S.lingrad('ja', 150, 55, 133, 153, [(0, 'teal', 0), (1, 'teal', .3)], 'userSpaceOnUse'))
 S.path(d_o(OTR), stroke='bg', sw=5.6)
 S.path(d_o(OTR), stroke='teal', sw=3.4)
 # wygaszenie ściany u góry
@@ -299,24 +318,21 @@ S.rect(XR, FY + 20, 8, 162, fill='bg')
 S.rect(XL - 2, 596, XR - XL + 4, 27, fill=S.lingrad('pwg', 0, 598, 0, 623, [(0, 'bg', 0), (.9, 'bg', 1)], 'userSpaceOnUse'))
 
 if BEZ:
+    S.eg()
     zapisz4(S)
     sys.exit()
 
 # ================================================================ podpisy
-S.text(12, 19, 'Osłonki nerki', 14, 700)
-S.text(368, 19, 'przekrój poprzeczny przez nerkę lewą', 11.5, 500, 'end', .8)
-S.text(196, 37, 'widok od dołu', 11.5, 500, 'middle', .8)
-S.text(12, 37, '← przyśrodkowo', 11.5, 500, op=.8)
-S.text(368, 37, 'przód', 11.5, 500, 'end', .8)
-S.path('M334 38L334 28.5M330.6 32L334 28L337.4 32', stroke='cc', sw=1.2, sop=.8)
-pod(S, 10, 61, 'żyła', [(38, 57), (97, 57), t((131, 158.5))[0]])
-pod(S, 10, 78, 'tętnica', [(54, 74), (84, 74), t((106, 160.5))[0]])
-pod(S, 10, 95, 'miedniczka', [(76, 91), (80, 91), t((108, 189))[0]])
-pod(S, 128, 61, 'blaszka przednia', [(134, 80), t((141, 139))[0]], 'powięzi nerkowej')
-pod(S, 288, 61, ['okrężnica', 'zstępująca'], [(262, 81), (252, 152)], anchor='end')
-pod(S, 158, 104, 'otrzewna', [(166, 109), t((166, 135.5))[0]], fill='teal')
+pod(S, 10, 1, 'żyła', [(38, -3), (100, -3), t((131, 158.5))[0]])
+pod(S, 10, 17, 'tętnica', [(54, 13), (87, 13), t((106, 160.5))[0]])
+pod(S, 10, 33, 'miedniczka', [(76, 29), (81, 29), t((108, 189))[0]])
+pod(S, 10, 49, 'trzustka', [(36, 54), (42, 87)])
+pod(S, 128, 40, 'blaszka przednia', [(136, 59), t((160, 140))[0]], 'powięzi nerkowej')
+_o = min(cr_pts(OTR, 20), key=lambda q: abs(q[0] - 172) + (q[1] > 155) * 99)
+pod(S, 150, 96, 'otrzewna', [(168, 101), _o], fill='teal')
 S.text(178, 124, 'tu brak tłuszczu', 11.5, 500, op=.8)
 S.leader([(196, 128), t((192.5, 159.5))[0]])
+pod(S, 288, 44, ['okrężnica', 'zstępująca'], [(262, 64), (252, 152)], anchor='end')
 pod(S, 308, 196, ['torebka', 'włóknista'], [(305, 192), K(2.02, -1.6)])
 S.text(308, 241, ['blaszki', 'łączą się', 'ku bokowi'], 11.5, 500, op=.8)
 S.leader([(305, 243), t((263, 246))[0]])
@@ -337,4 +353,12 @@ S.text(xw, 556, 'torebka włóknista:', 11.5, 500, op=.8)
 pod(S, xw, 572, 'błona włóknista', [(xw - 3, 568), (206, luk(206, 535.5))])
 pod(S, xw, 588, 'błona mięśniowa', [(xw - 3, 584), (206, luk(206, 549))], '(podwłóknista)')
 pod(S, xw, 617, 'kora nerki', [(xw - 3, 613), (205, luk(205, 582))])
+S.eg()
+# nagłówek
+S.text(12, 19, 'Osłonki nerki', 14, 700)
+S.text(368, 19, 'przekrój poprzeczny przez nerkę lewą', 11.5, 500, 'end', .8)
+S.text(196, 37, 'widok od dołu', 11.5, 500, 'middle', .8)
+S.text(12, 37, '← przyśrodkowo', 11.5, 500, op=.8)
+S.text(368, 37, 'przód', 11.5, 500, 'end', .8)
+S.path('M334 38L334 28.5M330.6 32L334 28L337.4 32', stroke='cc', sw=1.2, sop=.8)
 zapisz4(S)

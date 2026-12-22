@@ -26,7 +26,9 @@ x, y = T_(CX + 9, GY - 4.4)
 numer(14, XR, y, (x, y))
 x, y = T_(CX + 14, GY + 13)
 numer(13, XR, y, (x, y))
-numer(15, CX, CY + 132, (CX, CY + 111))
+x, y = T_(CX - 19.5, GY + 3)
+numer(15, XL, y, (x, y))
+numer(16, CX, CY + 132, (CX, CY + 111))
 S.label(10, 24, [], ['przekrój', 'poprzeczny']) if False else S.text(10, 22, ['przekrój', 'poprzeczny'], size=11.5, weight=500, op=.8)
 S.text(370, 26, 'grzbiet prącia', size=11.5, weight=500, op=.8, anchor='end')
 S.text(CX + 14, CY + 136, 'powierzchnia cewkowa', size=11.5, weight=500, op=.8)
@@ -36,5 +38,5 @@ yk = legenda(S, 321, [(1, 'skóra', 'cienka, bez tłuszczu', 'hi'), (2, 'osłonk
                  (7, 'tętnica grzbietowa prącia', None, 'hi'), (8, 'nerw grzbietowy prącia', None, 'hi'),
                  (9, 'błona biaława', 'gruba, ok. 2 mm', 'hi'), (10, 'ciało jamiste', 'jamki większe w środku', 'hi'), (11, 'przegroda prącia', 'ma szczeliny', 'hi'),
                  (12, 'tętnica głęboka prącia', 'w środku ciała jamistego', 'hi'), (13, 'ciało gąbczaste', 'cienka błona biaława', 'hi'), (14, 'cewka moczowa', 'bliżej strony górnej', 'hi'),
-                 (15, 'szew prącia', 'pasmo skóry', 'hi')], cols=2, x0=12, wcol=180, lh=15.5)
+                 (15, 'tętnice cewki moczowej', 'po bokach, nieco poniżej', 'hi'), (16, 'szew prącia', 'ciemniejsze pasmo skóry', 'hi')], cols=2, x0=12, wcol=180, lh=15.5)
 S.h = round(yk - 2)

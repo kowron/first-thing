@@ -8,7 +8,8 @@ const srv = http.createServer((q, r) => { let f = path.join(root, decodeURICompo
 (async () => {
   await new Promise(r => srv.listen(0, r)); const U = 'http://127.0.0.1:' + srv.address().port + '/';
   const b = await chromium.launch(); let bad = 0;
-  for (const [w, h] of [[320, 700], [390, 844], [820, 1180], [1280, 900]]) for (const lang of ['la', 'en']) {
+  const SZ = process.argv[3] ? process.argv[3].split(',').map(x => x.split('x').map(Number)) : [[320, 700], [390, 844], [820, 1180], [1280, 900]], LG = process.argv[4] ? process.argv[4].split(',') : ['la', 'en'];
+  for (const [w, h] of SZ) for (const lang of LG) {
     if (w === 820 && lang === 'en') continue;
     const ctx = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 1000, isMobile: w < 1000 }); const p = await ctx.newPage();
     const er = [], nf = []; p.on('pageerror', e => er.push(e.message)); p.on('console', m => { if (m.type() === 'error') er.push(m.text()) }); p.on('response', x => { if (x.status() >= 400 && !/favicon/.test(x.url())) nf.push(x.url()) });

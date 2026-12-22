@@ -302,7 +302,7 @@ s.text(258, 248, 'część naddwunastnicza', anchor='start', **PST) if False els
 s.text(240, 248, 'naddwunastnicza', **PST)
 s.text(236, 287, 'zadwunastnicza', **PST)
 s.text(186, 352, [('trzustkowa', 11.5, 700, None)], size=11.5, weight=700, fill='grn')
-s.text(186, 366, 'za głową, w rowku', size=11.5, weight=500, op=.85)
+s.text(186, 366, 'za głową, w bruździe', size=11.5, weight=500, op=.85)
 s.text(182, 449, 'śródścienna', **PST)
 s.leader([(188, 438.5), (165.6, 408.6)], r=1.8)
 s.text(266, 228 + 0, '', size=11.5) if False else None

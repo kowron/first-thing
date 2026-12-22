@@ -3,7 +3,7 @@ sys.path.insert(0, '/tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src')
 from _P1_wspolne import *
 from _P1_wspolne import _dec, _res, _random
 import _P1_wspolne as W
-S = Svg('zyla-wrotna', 752, 'Żyła wrotna: korzenie, gałęzie i cztery zespolenia z układem żył głównych, widok od przodu')
+S = Svg('zyla-wrotna', 770, 'Żyła wrotna: korzenie, gałęzie i cztery zespolenia z układem żył głównych, widok od przodu')
 z = Zoladek(.68, 86.3, 43, szyja=46)
 T, p = z.T, z.p
 
@@ -188,16 +188,16 @@ rurka(S, [(99.6, 200), (100, 120), (102, 60), (104, 4)], 16, 16, 'ven')
 S.eg()
 S.add('<g style="opacity:.8">')
 G = Galazki(S, 'ven', 6)
-for a, k, L in (((66, 72), 150, 24), ((62, 78), 112, 20), ((150, 62), 25, 22), ((84, 62), 215, 14)):
+for a, k, L in (((66, 72), 150, 24), ((62, 78), 112, 20), ((154, 53), 14, 22), ((84, 62), 215, 14)):
     G.dodaj(a, k, L, 1.8, odn=2)
 G.rysuj(obrys=.4)
-drzewo(S, [([(58, 82), (72, 66), (88, 54), (102, 46)], 2.4, 6.4), ([(126, 76), (122, 66), (114, 55), (104, 44)], 2.2, 5.4), ([(160, 66), (140, 58), (120, 48), (104, 40)], 2.2, 5.4)], 'ven')
+drzewo(S, [([(58, 82), (72, 66), (88, 54), (102, 46)], 2.4, 6.4), ([(126, 76), (122, 66), (114, 55), (104, 44)], 2.2, 5.4), ([(164, 55.5), (143, 52), (122, 46.5), (104, 40)], 2.2, 5.4)], 'ven')
 S.eg()
 G = Galazki(S, 'mix', 8)
-for a, k, L in (((52, 110), 205, 26), ((56, 142), 160, 26), ((84, 126), 262, 24), ((146, 104), 268, 20), ((160, 99), 318, 24), ((70, 134), 95, 20)):
+for a, k, L in (((52, 109), 205, 26), ((56, 141), 160, 26), ((55, 111), 262, 24), ((159, 100), 277, 33), ((58, 140), 95, 20)):   # wszystkie gałązki obwodowo od przeszkody
     G.dodaj(a, k, L, 2, odn=3)
 G.rysuj(obrys=.4)
-S.add('<g %s>' % S.clip('wtc', 'M20 60H176V163H20Z'))
+S.add('<g %s>' % S.clip('wtc', 'M20 60H176V170L164.5 177L156 184.2L148 186.5L130 176L20 163Z'))
 drzewo(S, [([(114, 127), (98, 125), (80, 122), (64, 116), (50, 108)], 10.4, 5.5), ([(82, 122), (70, 131), (55, 141)], 6.4, 4), ([(114, 127), (130, 119), (146, 109), (162, 99)], 7.4, 5.6),
            (wrotna, 11.4, 11.4)], 'mix')
 S.eg()
@@ -222,7 +222,37 @@ for i, (a, L) in enumerate(((20, 27), (52, 33), (90, 29), (130, 34), (163, 27), 
     x, y = PX + 6 * math.cos(math.radians(a)), PY + 5 * math.sin(math.radians(a))
     G.dodaj((x, y), a, L, 2.4, odn=2 if L > 28 else 1, fala=.12)
 G.rysuj(obrys=.4)
-rurka(S, wo, 3.6, 2.8, 'mix')
+# żż. przypępkowe: po bokach więzadła obłego; lewa (na rysunku prawa) dopiero przy wątrobie wchodzi do więzadła (S1)
+
+
+def obok(strona, t_wej=0.0):
+    """linia wzdłuż więzadła: odstęp od jego osi rośnie ku pępkowi; powyżej t_wej (ułamek od wątroby) schodzi do osi"""
+    c = resample(ow, 3.0)
+    n = len(c)
+    out = []
+    for i, (x, y) in enumerate(c):
+        a, b = c[max(0, i - 1)], c[min(n - 1, i + 1)]
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        l = math.hypot(dx, dy) or 1
+        nx, ny = dy / l, -dx / l                   # w prawo rysunku, gdy linia biegnie w dół
+        t = i / (n - 1)
+        o = (6.5 + 6.5 * t) / 2 + 2.6
+        if t_wej:
+            o *= min(1, max(0, (t - t_wej * .45) / (t_wej * .55)))
+        o *= min(1, (1 - t) / .07 + .25)           # zbieg w pępku
+        out.append((x + strona * nx * o, y + strona * ny * o))
+    return out
+
+
+lewa = obok(1, .3)
+prawa = obok(-1)
+prawa = [(147.5, 101), (152.5, 104.5), (156.5, 109)] + [q for q in prawa if q[1] > 112]
+rurka(S, lewa, 2.6, 2.3, 'mix')
+rurka(S, prawa, 2.4, 2.3, 'mix')
+G = Galazki(S, 'mix', 5)
+for q in (((148.5, 101.8), (144, 101), (140, 102.5)), ((148.5, 101.8), (147, 98.5), (147.5, 96.5))):
+    G.nitka(q, 1.6)
+G.rysuj(obrys=.4)
 S.ellipse(PX, PY, 6, 5, fill='bg')
 S.ellipse(PX, PY, 6, 5, fill='musc', fop=.5, stroke='cc', sw=1.3)
 S.ellipse(PX, PY + .4, 1.5, 2.7, fill='cc', fop=.6)
@@ -277,7 +307,7 @@ ucieczka([(124, 330), (118, 306), (117, 284)], 3, 4.4, 10)
 ucieczka([(140, 380), (139, 400), (137, 422)], 3, 4.4, 10)
 ucieczka([(68, 359), (78, 361), (92, 357)], 3, 4.4, 10)
 ucieczka([(280, 366), (264, 372), (240, 368)], 3, 4.4, 10)
-# przeszkoda na żyle wrotnej
+# przeszkoda w wątrobie: na gałęziach wewnątrz niej, obwodowo od odejścia żż. przypępkowych
 
 
 def przeszkoda(x, y, r=8):
@@ -286,17 +316,19 @@ def przeszkoda(x, y, r=8):
     S.path('M%s %sL%s %sM%s %sL%s %s' % (f(x - k), f(y - k), f(x + k), f(y + k), f(x + k), f(y - k), f(x - k), f(y + k)), stroke='art', sw=2.4)
 
 
-przeszkoda(139.4, 163.4)
+for q in ((62.5, 115.2), (65.5, 134.2), (160.6, 86)):
+    przeszkoda(*q, 6.5)
+Q = min(prawa, key=lambda q: abs(q[1] - 302))
 if '-b' not in sys.argv:
     def L(x, y, nm, sub, pts, anchor='start', size=12.5):
         S.label(x, y, nm, sub, anchor=anchor, size=size)
         S.leader(pts)
     L(12, 19, 'żż. wątrobowe', None, [(56, 23), (80, 58)])
-    S.label(104, 94, 'gałąź lewa')
-    S.leader([(141, 98), (146, 108.6)])
+    S.label(94, 94, 'gałąź lewa')
+    S.leader([(128, 98), (132, 117.5)])
     L(12, 188, 'gałąź prawa', None, [(58, 177), (88, 124)])
     L(12, 216, 'żyła wrotna', None, [(91, 212), (152.5, 178)], size=14)
-    L(12, 256, ['żyły', 'przypępkowe'], None, [(87, 267), (152.4, 304)])
+    L(12, 240, ['żyły', 'przypępkowe'], ['po bokach', 'więzadła obłego'], [(44, 236), (100, 236), Q])
     L(12, 446, ['ż. główna', 'dolna'], None, [(70, 441), (99, 404)])
     L(240, 25, 'przełyk', None, [(236, 21), (197, 27)])
     L(370, 47, 'ż. żołądkowa lewa', None, [(262, 43), (250, 50), p(184, 139)], 'end')
@@ -306,7 +338,7 @@ if '-b' not in sys.argv:
     L(162, 413, 'pępek', None, [(174, 401), (151.6, 354.6)])
     L(370, 502, ['ż. odbytnicza', 'górna'], None, [(281, 498), (187, 470)], 'end')
     L(370, 560, 'odbytnica', None, [(309, 556), (262, 520), (176, 494)], 'end')
-    for n, x, y in ((1, 181, 86), (2, 141, 507), (3, 179, 325), (4, 58, 356), (4, 318, 361), (4, 124, 253)):
+    for n, x, y in ((1, 185, 90), (2, 141, 507), (3, 179, 325), (4, 58, 356), (4, 318, 361), (4, 124, 253)):
         S.num(x, y, n, r=8, size=12, fill='hi')
     # legenda
     y = 598
@@ -315,10 +347,11 @@ if '-b' not in sys.argv:
     S.text(40, y + 4, 'układ żyły wrotnej', size=11.5, weight=500, op=.9)
     S.path('M153 %sh18' % f(y), stroke='ven', sw=5)
     S.text(177, y + 4, 'układ żył głównych', size=11.5, weight=500, op=.9)
-    przeszkoda(294, y, 6.5)
-    S.text(305, y + 4, 'przeszkoda', size=11.5, weight=500, op=.9)
+    y += 19
+    przeszkoda(25, y, 6.5)
+    S.text(40, y + 4, 'przeszkoda w wątrobie', size=11.5, weight=500, op=.9)
     for i, (nm, cel, a, b) in enumerate((
-            ('przełykowe', 'do ż. głównej górnej', 'ż. żołądkowa lewa', 'dolne żż. przełykowe'),
+            ('przełykowe', 'do obu żył głównych', 'ż. żołądkowa lewa', 'dolne żż. przełykowe, przeponowe'),
             ('odbytnicze', 'do ż. głównej dolnej', 'ż. odbytnicza górna', 'żż. odbytnicze środkowe, dolne'),
             ('pępkowe', 'do obu żył głównych', 'żż. przypępkowe', 'żż. skórne i nabrzuszne'),
             ('zaotrzewnowe', 'do ż. głównej dolnej', 'żż. okrężnicy i dwunastnicy', 'żż. zaotrzewnowe'))):

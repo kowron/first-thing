@@ -243,6 +243,13 @@ S.path(geom_d(CEW, .17), fill='soft4', fop=.9, stroke='cc', sw=.8, sop=.5)
 sz = [(-10.8, .2), (-7.6, -1.6), (-5.4, -1.1), (-3.2, -2.2), (-.6, -1.5), (2, -2.4), (4.6, -1.3), (7.2, -1.7), (10.8, .2), (7.4, 1.7), (5, 1.2), (2.6, 2.3), (.2, 1.6), (-2.4, 2.4), (-4.8, 1.4), (-7.4, 1.8)]
 S.path(smooth([(CX + x, GY - 4.5 + y) for x, y in sz], True), fill='mix', fop=.55, stroke='cc', sw=1, sop=.8)
 S.path(''.join('M%sL%s' % (P((CX + x, GY - 4.5 + y * 1.5)), P((CX + x * 1.12, GY - 4.5 + y * 2.6))) for x, y in sz[1:8] + sz[9:]), stroke='mix', sw=.8, sop=.55)
+# tętnice cewki moczowej: po bokach cewki i nieco poniżej niej (t. V, s. 412)
+for sgn in (-1, 1):
+    x, y = CX + sgn * 19.5, GY + 3
+    S.circle(x, y, 5.8, fill='bg')
+    S.circle(x, y, 5.8, fill='soft')
+    S.circle(x, y, 5.8, fill='musc', fop=.3)
+    tetnica(x, y, 4.2)
 # ---------------------------------------- pęczek grzbietowy
 zyla(CX, CY - 61.5, 10.5, 6.4)
 for sgn in (-1, 1):

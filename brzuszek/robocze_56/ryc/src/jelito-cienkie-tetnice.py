@@ -443,7 +443,7 @@ if not BRYLA:
     # legenda
     y = 556
     for x, yy, n, nm, sub in ((19, y, 1, 't. krezkowa górna', 'z aorty, na wysokości L1'), (19, y + 34, 2, 'tt. jelita czczego i krętego', '12–20 (t. V: 10–18)'),
-                              (216, y, 3, 'arkady', '3–5 pięter łuków'), (216, y + 34, 4, 'krótkie gałązki', 'już się nie zespalają')):
+                              (216, y, 3, 'arkady', '3–5 pięter (t. V: 2–5)'), (216, y + 34, 4, 'krótkie gałązki', 'już się nie zespalają')):
         nr(S, x, yy, n, 8.8, 13)
         S.label(x + 14, yy + 1, nm, sub)
     S.text(190, 624, 'im bardziej ruchomy odcinek jelita, tym więcej arkad', 12.5, 650, 'middle')
