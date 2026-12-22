@@ -101,10 +101,16 @@ def naczynia():
         N('t-ramienna', f(*q), (2.4, 1.1), od=ra, z=5, p=2, kret=.8, **W)
     T.galazki(ug, 3, 13, .2, .8, seed=2); T.galazki(wr, 2, 11, .4, .8, seed=4)
 
+    # dodane: g. naramienna (pod m. kruczo-ramiennym i dwugłowym, w poprzek przed kością; s. 336), t. powierzchowna fałdu łokciowego (s. 338)
+    gn = N('t-gleboka-ramienia--g-naramienna', f((-3.38, 12.55), (-2.3, 12.15), (-.8, 12.2), (.9, 12.5), (2.2, 12.6), (2.85, 12.1), (3.25, 11.1)), (3.4, 1.7), od=gl, z=4, koniec='cienki', pod=[K['kruczo'], K['dw1'], K['dw2']], **W)
+    N('t-gleboka-ramienia--g-naramienna', f((2.3, 12.6), (2.75, 13.6), (2.8, 14.9), (2.55, 16.2)), (2.0, 1.1), od=gn, z=4, p=2, kret=.6, pod=[K['dw1']], **W)
+    N('t-powierzchowna-faldu-lokciowego', f((-1.2, 30.3), (-1.75, 31.6), (-2.0, 33.2), (-2.65, 35.0), (-2.95, 36.6), (-3.0, 37.7)), (3.0, 1.3), od=ra, z=6, kret=.8, seed=4, **W)
+
     # ================= tył
     W = dict(w='tyl'); f = lambda *q: m(B, q)
     ra = N('t-ramienna', f((-3.08, 8.6), (-2.98, 10.2), (-2.88, 12.4)), (8.8, 8.6), z=2, g=2, tlo=True, poczatek='laczy', koniec='laczy', pod=[K['tdl'], K['tobly']], **W)
     gl = N('t-gleboka-ramienia', f((-2.93, 11.0), (-2.1, 11.75), (-1.0, 12.7), (.05, 13.9), (.85, 15.4), (1.25, 16.6)), (6.4, 4.8), od=ra, z=5, koniec='laczy', pod=[K['tdl']], **W)
+    N('t-odzywcza-kosci-ramiennej', f((-.45, 13.25), (-.55, 14.2), (-.3, 15.1), (-.15, 15.9)), (2.4, 1.6), od=gl, z=5, koniec='laczy', zakryte=[(.82, 1)], **W)      # do kanału odżywczego, górna połowa trzonu (s. 336)
     sr = N('t-poboczna-srodkowa', f((.55, 14.8), (.42, 16.6), (.25, 19), (.55, 21.6), (.7, 24), (1.0, 26.4), (1.35, 28.6), (1.62, 30.4), (1.55, 32.0)), (4.6, 2.6), od=gl, z=5, kret=1., zakryte=[(.44, .70)], koniec='laczy', pod=[K['tanc'], K['tb2']], **W)
     cr = N('t-poboczna-promieniowa', f((1.2, 16.5), (1.75, 18.4), (2.35, 20.4), (2.72, 23), (2.8, 25.6), (2.95, 28.2), (3.15, 30.2), (3.2, 31.6)), (4.5, 2.5), od=gl, z=5, kret=.8, koniec='laczy', pod=[K['ted'], K['tb2']], **W)
     N('t-poboczna-promieniowa', f((2.7, 22.6), (3.2, 23.4), (3.5, 24.6), (3.5, 26)), (2.8, 2.), od=cr, z=5, koniec='laczy', zakryte=[(.52, 1)], **W)
@@ -129,6 +135,8 @@ def naczynia():
     p('t-wsteczna-lokciowa', 118, 990, 'p', F((-3.9, 34.4)), w=ID)
     p('t-poboczna-promieniowa', 440, 630, 'l', F((2.95, 23.4)), w=ID)
     p('t-wsteczna-promieniowa', 458, 960, 'l', F((2.4, 34.6)), w=ID)
+    p('t-gleboka-ramienia--g-naramienna', 440, 420, 'l', F((2.85, 12.1)), p=2, w=ID)
+    p('t-powierzchowna-faldu-lokciowego', 118, 1035, 'p', F((-2.95, 36.8)), p=2, w=ID)
     p('t-pachowa', 118, 120, 'p', F((-3.7, 5.2)), p=2, w=ID)
     p('t-promieniowa', 458, 1090, 'l', F((1.2, 37.3)), p=2, w=ID)
     p('t-lokciowa', 118, 1075, 'p', F((-1.6, 37.3)), p=2, w=ID)
@@ -140,6 +148,7 @@ def naczynia():
     p('t-wsteczna-lokciowa', 905, 1000, 'l', B((-2.7, 34)), w=ID)
     p('t-miedzykostna-wsteczna', 575, 1062, 'p', B((1.0, 36.8)), w=ID)
     p('t-poboczna-promieniowa', 575, 750, 'p', B((2.8, 25)), w=ID)
+    p('t-odzywcza-kosci-ramiennej', 575, 420, 'p', B((-.45, 14.6)), p=2, w=ID)
     p('t-wsteczna-promieniowa', 575, 880, 'p', B((3.6, 33.4)), p=2, w=ID)
     b = T.napis_tla; q = lambda n, U, c, la, pp=2: b(n, U(c)[0], U(c)[1], 's', la=la, p=pp)
     q('m. dwugłowy ramienia', F, (.4, 18), 'm. biceps brachii'); q('m. ramienny', F, (1.9, 27), 'm. brachialis', 3); q('m. kruczo-ramienny', F, (-1.9, 10.6), 'm. coracobrachialis', 3)

@@ -114,7 +114,8 @@ def naczynia():
         N('t-biodrowa-wewnetrzna', [q[-1], (s*4.05, 100.2), (s*3.95, 98.2), (s*3.8, 96.6)], (11, 9), od=bw, z=6, klin=False, pod=[K['mocz1'], K['mocz-1']], koniec='przeciety')
     kp = N('t-krzyzowa-posrodkowa', ((.5, 106.4), (.38, 104.2), (.12, 101.6), (.2, 98.6), (-.05, 95.6), (.05, 92.6), (0, 90.4)), (4.6, 2.2), od=ao, z=4, kret=1.1)
     for s in (1, -1):
-        N('t-krzyzowa-posrodkowa', ((.32, 103.5), (s*.9+.1, 102.8), (s*1.9, 102.65), (s*2.9, 102.8)), (2.9, 1.7), od=kp, z=4, p=2, pod=K['led%d' % s])          # t. lędźwiowa najniższa
+        tn = N('t-ledzwiowa-najnizsza', ((.32, 103.75), (s*.9+.1, 103.1), (s*1.9, 102.85), (s*3.0, 102.95), (s*4.3, 103.3), (s*5.6, 103.6)), (3.3, 1.8), od=kp, z=4, pod=[K['led%d' % s], K['bio%d' % s]], kret=.5)      # na trzonie L5, dalej jak tt. lędźwiowe
+        N('t-ledzwiowa-najnizsza', ((s*2.3, 102.86), (s*2.75, 102.55), (s*2.9, 102.0)), (2.0, 1.2), od=tn, z=4, p=2)                                   # gałąź grzbietowa
         for h, w_ in ((99.0, 1.9), (96.6, 1.6), (94.2, 1.25)): N('t-krzyzowa-posrodkowa', ((.1, h), (s*w_*.55, h-.2), (s*w_, h-.05)), (1.9, .9), od=kp, z=4, p=2)
     # lędźwiowe I–IV
     for i in range(1, 5):
@@ -130,25 +131,28 @@ def naczynia():
     bok = {1: [(4.0, 122.6), (5.6, 123.3), (7.6, 122.6), (9.4, 120.8), (10.6, 118.6)], -1: [(-3.2, 122.9), (-4.9, 123.4), (-7.0, 122.7), (-9.2, 120.8), (-10.6, 118.5)]}
     prs = {1: [(4.0, 122.6), (4.3, 124.2), (3.9, 125.6), (3.0, 126.7)], -1: [(-3.2, 122.9), (-3.9, 124.4), (-4.4, 125.9), (-4.0, 127.1)]}
     for s in (1, -1):
-        a = N('t-przeponowa-dolna', prz[s], (6.0, 5.0), od=ao, z=6, pod=[K['przel']], kret=.6)
-        b = N('t-przeponowa-dolna', bok[s], (4.6, 1.7), od=a, z=6, klin=False, kret=.9, seed=s+3); c = N('t-przeponowa-dolna', prs[s], (3.8, 1.5), od=a, z=6, klin=False, kret=.7, seed=s+5)
+        zr = 6 if s > 0 else 5                      # po prawej za ż. główną dolną
+        a = N('t-przeponowa-dolna', prz[s], (6.0, 5.0), od=ao, z=zr, pod=[K['przel']], kret=.6)
+        b = N('t-przeponowa-dolna', bok[s], (4.6, 1.7), od=a, z=zr, klin=False, kret=.9, seed=s+3); c = N('t-przeponowa-dolna', prs[s], (3.8, 1.5), od=a, z=zr, klin=False, kret=.7, seed=s+5)
         for part, tt, dl, st in ((b, .28, 1.7, -s), (b, .5, 2.0, -s), (b, .72, 1.6, -s), (b, .40, 1.5, s), (c, .5, 1.4, s), (c, .55, 1.2, -s)):
             i = int(tt*(len(part['c'])-1)); p, q = cm(part['c'][i]), cm(part['c'][i+2]); l = math.dist(p, q); ux, uy = (q[0]-p[0])/l, (q[1]-p[1])/l; nx, ny = uy*st, -ux*st
-            N('t-przeponowa-dolna', (p, (p[0]+(ux*.45+nx*.18)*dl, p[1]+(uy*.45+ny*.18)*dl), (p[0]+(ux*.8+nx*.65)*dl, p[1]+(uy*.8+ny*.65)*dl)), (2.4, .9), od=part, z=6, p=2)
+            N('t-przeponowa-dolna', (p, (p[0]+(ux*.45+nx*.18)*dl, p[1]+(uy*.45+ny*.18)*dl), (p[0]+(ux*.8+nx*.65)*dl, p[1]+(uy*.8+ny*.65)*dl)), (2.4, .9), od=part, z=zr, p=2)
         # nadnerczowa górna – kilka tętniczek
         src = a if s > 0 else a; e = {1: [((3.3, 121.75), (3.75, 121.55), (4.1, 120.7)), ((3.75, 122.3), (4.7, 121.95), (5.1, 121.0))], -1: [((-2.55, 122.2), (-3.5, 122.0), (-4.35, 121.2)), ((-1.8, 121.4), (-3.0, 121.0), (-3.9, 120.1))]}[s]
-        for q in e: N('t-nadnerczowa-gorna', q, (3.2, 1.6), od=src, z=6)
+        for q in e: N('t-nadnerczowa-gorna', q, (3.2, 1.6), od=src, z=zr)
         q = [((1.0, 117.9), (2.3, 118.35), (3.4, 118.9), (4.0, 119.0)), ((.8, 117.9), (-1.2, 118.6), (-2.9, 119.0), (-4.0, 119.3))][s < 0]
-        c = N('t-nadnerczowa-srodkowa', q, (4.4, 2.0), od=ao, z=6, kret=.4)
-        for d in (.7, -.6): p = cm(T.punkt(c, .78)); N('t-nadnerczowa-srodkowa', (p, (p[0]+s*.4, p[1]+d*.45), (p[0]+s*.65, p[1]+d)), (2.2, 1.0), od=c, z=6, p=2)
+        c = N('t-nadnerczowa-srodkowa', q, (4.4, 2.0), od=ao, z=zr, kret=.4)
+        for d in (.7, -.6): p = cm(T.punkt(c, .78)); N('t-nadnerczowa-srodkowa', (p, (p[0]+s*.4, p[1]+d*.45), (p[0]+s*.65, p[1]+d)), (2.2, 1.0), od=c, z=zr, p=2)
     # nerkowe
     for s in (1, -1):
+        zr = 6 if s > 0 else 5
         f = K['ku%d' % s]; w = f((-2.15, .25))
-        a = N('t-nerkowa', ((xa(115.4), 115.4), (s*(2.4 if s > 0 else 1.6), 115.35 if s > 0 else 115.15), w), (13.5, 11.5), od=ao, z=6)
-        for e, m_ in (((-.35, 1.55), (-1.2, 1.15)), ((-.15, .55), (-1.1, .55)), ((-.2, -.45), (-1.2, -.15)), ((-.45, -1.45), (-1.35, -.8))): N('t-nerkowa', (w, f(m_), f(e)), (7.4, 4.0), od=a, z=6, klin=False)
-        p = cm(T.punkt(a, .72)); tr = {1: ((3.5, 116.9), (3.7, 118.0)), -1: ((-3.45, 116.9), (-3.85, 118.3))}[s]
-        N('t-nerkowa', (p, (p[0]+s*.15, p[1]+.8), *tr), (3.6, 1.8), od=a, z=6)                                         # t. nadnerczowa dolna
-        p = cm(T.punkt(a, .86)); N('t-nerkowa', (p, (p[0]+s*.35, p[1]-1.0), (p[0]+s*.30, p[1]-2.3)), (2.4, 1.1), od=a, z=6, p=2)       # gałąź moczowodowa
+        a = N('t-nerkowa', ((xa(115.4), 115.4), (s*(2.4 if s > 0 else 1.6), 115.35 if s > 0 else 115.15), w), (13.5, 11.5), od=ao, z=zr)
+        for e, m_ in (((-.35, 1.55), (-1.2, 1.15)), ((-.15, .55), (-1.1, .55)), ((-.2, -.45), (-1.2, -.15)), ((-.45, -1.45), (-1.35, -.8))): N('t-nerkowa', (w, f(m_), f(e)), (7.4, 4.0), od=a, z=zr, klin=False)
+        p = cm(T.punkt(a, .72)); tr = {1: ((3.4, 117.0), (3.65, 118.2)), -1: ((-3.45, 117.0), (-3.95, 118.55))}[s]
+        nd = N('t-nadnerczowa-dolna', (p, (p[0]+s*.15, p[1]+.8), *tr), (4.0, 2.2), od=a, z=zr)
+        for d, u in ((.55, .7), (-.45, .8), (.35, .95)): q = cm(T.punkt(nd, u)); N('t-nadnerczowa-dolna', (q, (q[0]+s*d*.5, q[1]+.35), (q[0]+s*d, q[1]+.95)), (2.0, .9), od=nd, z=zr, p=2)      # rozgałęzienie w nadnerczu
+        p = cm(T.punkt(a, .86)); N('t-nerkowa', (p, (p[0]+s*.35, p[1]-1.0), (p[0]+s*.30, p[1]-2.3)), (2.4, 1.1), od=a, z=zr, p=2)       # gałąź moczowodowa
     # jądrowe
     J = {1: [(.85, 113.6), (1.75, 111.9), (3.5, 109.0), (4.6, 106.6), (5.7, 103.4), (7.0, 99.8), (8.5, 96.0), (9.5, 92.8), (9.7, 90.6)], -1: [(.75, 112.6), (-.9, 111.0), (-3.0, 108.7), (-4.5, 106.4), (-5.7, 103.2), (-7.0, 99.7), (-8.5, 96.0), (-9.5, 92.8), (-9.7, 90.6)]}
     for s in (1, -1): N('t-jadrowa-t-jajnikowa', J[s], (4.4, 3.4), koniec='przeciety', od=ao, z=7, kret=1.0, seed=s+8)
@@ -158,9 +162,9 @@ def naczynia():
     N('t-krezkowa-dolna', ((.72, 109.75), (1.15, 109.0), (1.55, 107.9)), (8.5, 7.5), od=ao, z=8, koniec='przeciety', klin=False)
     # podpisy
     p = lambda i, x, y, kk, c, pr=1, **kw: T.podpis(i, x, y, kk, B(c), pr, w='przod', **kw)
-    p('aorta-brzuszna', 150, 560, 'p', (.7, 110.8)); p('t-przeponowa-dolna', 846, 110, 'l', (5.6, 123.3)); p('t-nadnerczowa-gorna', 846, 205, 'l', (4.7, 121.95)); p('t-nadnerczowa-srodkowa', 150, 300, 'p', (-1.6, 118.7))
-    p('t-nerkowa', 150, 430, 'p', (-2.6, 115.0)); p('pien-trzewny', 850, 300, 'l', (.8, 118.3)); p('t-krezkowa-gorna', 850, 395, 'l', (.85, 116.3)); p('t-krezkowa-dolna', 850, 610, 'l', (1.4, 108.4))
-    p('t-jadrowa-t-jajnikowa', 850, 805, 'l', (7.0, 99.8)); p('tt-ledzwiowe', 150, 690, 'p', (-11.0, 107.97)); p('t-krzyzowa-posrodkowa', 150, 850, 'p', (.1, 99.4)); p('t-biodrowa-wspolna', 850, 712, 'l', (2.2, 103.85), 1)
+    p('aorta-brzuszna', 150, 560, 'p', (.7, 110.8)); p('t-przeponowa-dolna', 846, 110, 'l', (5.6, 123.3)); p('t-nadnerczowa-gorna', 846, 205, 'l', (4.7, 121.95)); p('t-nadnerczowa-srodkowa', 150, 285, 'p', (-1.6, 118.7))
+    p('t-nadnerczowa-dolna', 150, 362, 'p', (-3.5, 117.0)); p('t-nerkowa', 150, 440, 'p', (-2.6, 115.0)); p('pien-trzewny', 850, 300, 'l', (.8, 118.3)); p('t-krezkowa-gorna', 850, 395, 'l', (.85, 116.3)); p('t-krezkowa-dolna', 850, 610, 'l', (1.4, 108.4))
+    p('t-jadrowa-t-jajnikowa', 850, 805, 'l', (7.0, 99.8)); p('tt-ledzwiowe', 150, 690, 'p', (-11.0, 107.97)); p('t-ledzwiowa-najnizsza', 150, 770, 'p', (-1.15, 103.0)); p('t-krzyzowa-posrodkowa', 150, 855, 'p', (.1, 99.4)); p('t-biodrowa-wspolna', 850, 712, 'l', (2.2, 103.85), 1)
     p('t-biodrowa-wewnetrzna', 570, 975, 'p', (3.95, 98.2), 2); p('t-biodrowa-zewnetrzna', 850, 1000, 'l', (7.4, 93.8), 2)
     t = lambda n, x, y, kk, c, l=None, pr=2: T.napis_tla(n, x, y, kk, B(c), l, pr)
     t('przepona', 200, 130, 'p', (-9.4, 122), 'diaphragma'); t('przełyk', 560, 60, 'l', (1.8, 122.8), 'oesophagus'); t('nerka', 760, 480, 'l', (8.4, 114), 'ren'); t('nadnercze', 760, 260, 'l', (5.2, 120), 'glandula suprarenalis')

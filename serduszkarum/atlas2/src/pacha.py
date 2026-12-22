@@ -126,6 +126,9 @@ def naczynia():
     p1 = N('g-piersiowa', m(T, [(-7.2, -1.8), (-8.0, -1.5), (-8.6, -.4), (-8.5, 1.4), (-8.6, 3.2), (-9.2, 5.2), (-10.0, 7.4)]), (3.9, 1.6), od=tb, z=7, kret=1., **W)
     N('g-piersiowa', m(T, [(-8.5, 1.3), (-9.4, 2.3), (-10.4, 3.4), (-11.2, 4.9), (-11.7, 6.4)]), (2.8, 1.3), od=p1, z=7, kret=1., seed=3, **W)
     N('g-piersiowa', m(T, [(-8.55, 2.8), (-7.7, 4.4), (-7.5, 6.4), (-8.1, 8.6)]), (2.4, 1.2), od=p1, z=7, kret=1., seed=4, **W)
+    # gałęzie podłopatkowe – drobne i zmienne, z odcinka środkowego (za m. piersiowym mniejszym) do m. podłopatkowego i węzłów (s. 324)
+    for j, q in enumerate(([(-5.45, .95), (-4.7, .85), (-4.0, .55), (-3.65, -.1), (-3.7, -.7)], [(-5.7, .75), (-5.05, 2.0), (-4.35, 3.1), (-4.45, 4.5)], [(-6.3, .3), (-6.1, 1.8), (-5.45, 3.2), (-5.0, 4.5), (-5.25, 5.9)])):
+        N('gg-podlopatkowe', m(T, q), (2.6, 1.2), od=pa, z=4, kret=.8, seed=j+2, pod=[K['pm']], **W)
     # grupa 3 – poniżej m. piersiowego mniejszego
     bo = N('t-piersiowa-boczna', m(T, [(-4.5, 2.05), (-5.1, 3.6), (-6.0, 5.6), (-6.7, 7.9), (-7.2, 10.2), (-7.5, 12.4)]), (4.8, 1.8), od=pa, z=5, kret=1.2, **W)
     for q in ([(-5.75, 5.1), (-5.2, 6.0), (-5.0, 7.2)], [(-6.35, 6.7), (-7.4, 7.7), (-8.6, 8.2)], [(-6.75, 8.1), (-6.1, 9.3), (-5.9, 10.6)], [(-7.15, 10), (-8.4, 10.9), (-9.6, 11.2)]):
@@ -168,6 +171,7 @@ def naczynia():
     p('t-piersiowa-boczna', 150, 500, 'p', T((-6.6, 7.7)), w=ID)
     p('t-podlopatkowa', 150, 415, 'p', T((-4.0, 5.6)), w=ID)
     p('t-piersiowo-grzbietowa', 150, 585, 'p', T((-4.0, 10.6)), w=ID)
+    p('gg-podlopatkowe', 150, 368, 'p', T((-5.15, 4.0)), p=2, w=ID)
     p('t-okalajaca-lopatke', 470, 640, 's', T((-4.75, 7.7)), p=2, w=ID)
     p('t-ramienna', 900, 800, 'l', R((-2.4, 21)), p=2, w=ID)
     p('t-gleboka-ramienia', 900, 870, 'l', R((-3.3, 14.6)), p=2, w=ID)

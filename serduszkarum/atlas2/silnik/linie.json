@@ -1,0 +1,332 @@
+[
+[
+"aorta-wstepujaca",
+"d",
+"przyczep osierdzia",
+"luk-aorty"
+],
+[
+"luk-aorty",
+"p",
+"poziom 2. stawu mostkowo-żebrowego prawego"
+],
+[
+"luk-aorty",
+"d",
+"Th3–Th4",
+"aorta-piersiowa"
+],
+[
+"aorta-piersiowa",
+"p",
+"wysokość Th3–Th4"
+],
+[
+"aorta-piersiowa",
+"d",
+"po przejściu rozworu aortowego przepony",
+"aorta-brzuszna"
+],
+[
+"aorta-brzuszna",
+"p",
+"rozwór aortowy przepony (Th12)"
+],
+[
+"aorta-brzuszna",
+"d",
+"dolna część L4",
+"t-krzyzowa-posrodkowa"
+],
+[
+"pien-ramienno-glowowy",
+"p",
+"poziom 2. chrząstki żebrowej"
+],
+[
+"pien-ramienno-glowowy",
+"d",
+"górny brzeg stawu mostkowo-obojczykowego prawego",
+"t-podobojczykowa-prawa"
+],
+[
+"t-szyjna-wspolna",
+"d",
+"górny brzeg chrząstki tarczowatej",
+"t-szyjna-zewnetrzna"
+],
+[
+"t-szyjna-wewnetrzna",
+"p",
+"górny brzeg chrząstki tarczowatej (C3–C4)"
+],
+[
+"t-szyjna-wewnetrzna",
+"d",
+"po przebiciu opony twardej",
+"t-przednia-mozgu"
+],
+[
+"t-szyjna-zewnetrzna",
+"p",
+"górny brzeg chrząstki tarczowatej"
+],
+[
+"t-szyjna-zewnetrzna",
+"d",
+"dół zażuchwowy",
+"t-skroniowa-powierzchowna"
+],
+[
+"t-jezykowa",
+"p",
+"na wysokości rogu większego kości gnykowej"
+],
+[
+"t-twarzowa",
+"d",
+"dolny brzeg żuchwy",
+"t-wargowa-dolna"
+],
+[
+"t-szczekowa",
+"d",
+"dół skrzydłowo-podniebienny",
+"t-zebodolowa-gorna-tylna"
+],
+[
+"t-kregowa",
+"d",
+"dolny brzeg mostu",
+"t-podstawna"
+],
+[
+"t-podstawna",
+"p",
+"dolny brzeg mostu"
+],
+[
+"t-podstawna",
+"d",
+"górny brzeg mostu",
+"t-tylna-mozgu"
+],
+[
+"t-podobojczykowa",
+"d",
+"zewnętrzny brzeg I żebra",
+"t-pachowa"
+],
+[
+"t-pachowa",
+"p",
+"zewnętrzny brzeg I żebra"
+],
+[
+"t-pachowa",
+"d",
+"dolny brzeg mięśnia piersiowego większego",
+"t-ramienna"
+],
+[
+"t-ramienna",
+"p",
+"dolny brzeg mięśnia piersiowego większego"
+],
+[
+"t-ramienna",
+"d",
+"na wysokości szyjki kości promieniowej",
+"t-promieniowa"
+],
+[
+"t-promieniowa",
+"d",
+"między podstawami I i II kości śródręcza",
+"luk-dloniowy-gleboki"
+],
+[
+"t-lokciowa",
+"d",
+"poniżej kości grochowatej",
+"luk-dloniowy-powierzchowny"
+],
+[
+"t-piersiowa-wewnetrzna",
+"d",
+"okolica 6. przestrzeni międzyżebrowej",
+"t-miesniowo-przeponowa"
+],
+[
+"t-przeponowa-dolna",
+"p",
+"na wysokości Th12"
+],
+[
+"pien-trzewny",
+"p",
+"chrząstka Th12/L1"
+],
+[
+"pien-trzewny",
+"d",
+"nad górnym brzegiem trzustki",
+"t-zoladkowa-lewa"
+],
+[
+"t-krezkowa-gorna",
+"p",
+"wysokość L1"
+],
+[
+"t-nerkowa",
+"p",
+"na wysokości chrząstki L1/L2"
+],
+[
+"t-jadrowa-t-jajnikowa",
+"p",
+"L2–L3"
+],
+[
+"t-krezkowa-dolna",
+"p",
+"dolna połowa L3"
+],
+[
+"t-biodrowa-wspolna",
+"p",
+"dolna część L4"
+],
+[
+"t-biodrowa-wspolna",
+"d",
+"przed stawem krzyżowo-biodrowym",
+"t-biodrowa-wewnetrzna"
+],
+[
+"t-biodrowa-wewnetrzna",
+"p",
+"dolny brzeg L5"
+],
+[
+"t-biodrowa-zewnetrzna",
+"p",
+"dolny brzeg L5"
+],
+[
+"t-biodrowa-zewnetrzna",
+"d",
+"więzadło pachwinowe",
+"t-udowa"
+],
+[
+"t-udowa",
+"p",
+"pod więzadłem pachwinowym"
+],
+[
+"t-udowa",
+"d",
+"rozwór ścięgnisty przywodzicieli",
+"t-podkolanowa"
+],
+[
+"t-podkolanowa",
+"p",
+"rozwór ścięgnisty przywodzicieli"
+],
+[
+"t-podkolanowa",
+"d",
+"łuk ścięgnisty mięśnia płaszczkowatego",
+"t-piszczelowa-przednia"
+],
+[
+"t-piszczelowa-przednia",
+"d",
+"wysokość troczka dolnego prostowników",
+"t-grzbietowa-stopy"
+],
+[
+"t-grzbietowa-stopy",
+"p",
+"poziom troczka dolnego prostowników"
+],
+[
+"t-piszczelowa-tylna",
+"p",
+"poziom łuku ścięgnistego mięśnia płaszczkowatego"
+],
+[
+"t-piszczelowa-tylna",
+"d",
+"kanał kostki przyśrodkowej",
+"t-podeszwowa-przysrodkowa"
+],
+[
+"z-glowna-gorna",
+"p",
+"na poziomie górnego brzegu 3. chrząstki żebrowej"
+],
+[
+"z-glowna-dolna",
+"p",
+"otwór żyły głównej w środku ścięgnistym przepony"
+],
+[
+"z-nieparzysta",
+"p",
+"Th4–Th5"
+],
+[
+"z-nieparzysta-krotka",
+"p",
+"Th7–Th10"
+],
+[
+"z-szyjna-wewnetrzna",
+"p",
+"za stawem mostkowo-obojczykowym"
+],
+[
+"z-podobojczykowa",
+"p",
+"do kąta żylnego"
+],
+[
+"z-podobojczykowa",
+"d",
+"od zewnętrznego brzegu I żebra",
+"z-pachowa"
+],
+[
+"z-pachowa",
+"d",
+"od dolnego brzegu mięśnia piersiowego większego",
+"z-ramienne"
+],
+[
+"z-biodrowa-zewnetrzna",
+"d",
+"od więzadła pachwinowego",
+"z-udowa"
+],
+[
+"z-udowa",
+"d",
+"od rozworu ścięgnistego przywodzicieli",
+"z-podkolanowa"
+],
+[
+"z-odpiszczelowa",
+"p",
+"rozwór odpiszczelowy"
+],
+[
+"z-wrotna",
+"d",
+"wnęka wątroby",
+"z-wrotna--g-prawa"
+]
+]

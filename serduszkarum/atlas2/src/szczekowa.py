@@ -196,7 +196,7 @@ def naczynia():
     G = T.galazki
     for c, n in ((fr, 5), (pa, 5), (c1, 3), (tt, 4), (tp, 4)): G(c, n, 15, .3, .92, seed=n)
     # ===== schemat trzech części (numery jak u Bochenka)
-    T.widok('schemat', 'Schemat gałęzi', 690, 848, 310, 302, '', (697, 852, 'l'))
+    T.widok('schemat', 'Schemat gałęzi', 690, 848, 310, 302, '', (985, 852, 'p'))
     S_ = lambda i, pts, r, **k: T.naczynie(i, pts, r, w='schemat', **k)
     se = S_('t-szyjna-zewnetrzna', [(979, 1062), (977, 1030), (972, 990)], (10, 8)); S_('t-skroniowa-powierzchowna', [(972, 990), (968, 945), (970, 905)], (5.6, 5), od=se, klin=False, koniec='przeciety')
     sm = S_('t-szczekowa', SCH, [7.4, 7.4, 7.2, 7, 6.8, 6.4, 6, 5.4, 4.8], od=se)

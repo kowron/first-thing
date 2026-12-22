@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Składa nowy atlas z tablic (A/tablice) i silnika (A/silnik) do A/silnik/wyjscie:
   app_atlas2.js, app_atlas2.css – silnik + dane pomocnicze + osadzenie, do wstawienia w stronę Serduszkarum;
-  atlas/<tablica>.json, .tlo-1000.webp, .tlo-2000.webp, .min.webp – pliki doczytywane na żądanie (site/atlas/);
+  atlas/<tablica>.json (tętnice), .zyly.json (żyły), .odd.json (układ oddechowy), .tlo-1000.webp, .tlo-2000.webp, .min.webp, .min-z.webp – pliki doczytywane na żądanie (site/atlas/);
   dane.json – to samo co dane w app_atlas2.js, dla app.html (próba bez strony).
 Opcje: --tylko-dane (bez składania JS/CSS)   --strona  (dodatkowo próbne złożenie całej strony do A/proba_site)."""
 import json, math, os, re, shutil, subprocess, sys
@@ -13,25 +13,32 @@ from angielski import slownik
 czyt = lambda p: json.load(open(p, encoding='utf8'))
 zwarty = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 
+KONC = {'t': '.json', 'z': '.zyly.json', 'o': '.odd.json'}; DRZEWA = {'t': 'mapa_tetnic', 'z': 'mapa_zyl', 'o': 'mapa_odd'}
 def drzewo():
-    d = czyt(R+'/data/mapa_tetnic.json'); D = {}
-    def w(n, p):
-        gr = n.get('typ') == 'grupa'; D[n['id']] = dict(n, p=p, dz=[], gr=gr)
+    """Trzy drzewa razem (id się nie powtarzają); n['ukl'] = 't' | 'z' | 'o'."""
+    D = {}
+    def w(n, p, u):
+        gr = n.get('typ') == 'grupa'; D[n['id']] = dict(n, p=p, dz=[], gr=gr, ukl=u)
         a = p
         while a and D[a]['gr']: a = D[a]['p']
         D[n['id']]['rp'] = a
         if a and not gr and n.get('typ') != 'kolo': D[a]['dz'].append(n['id'])
-        for c in n.get('c', []): w(c, n['id'])
-    w(d['drzewo'], None); return D
+        for c in n.get('c', []): w(c, n['id'], u)
+    for u, f in DRZEWA.items(): w(czyt(R+'/data/%s.json' % f)['drzewo'], None, u)
+    return D
 
 def tablice():
-    """Gotowe tablice w kolejności ze spisu; niedokończone (brak pliku, zły JSON) są pomijane."""
-    sp = czyt(A+'/tablice/spis.json'); T = {}
+    """Gotowe tablice w kolejności ze spisu: {tablica: {układ: dane}}; niedokończone warstwy (brak pliku, zły JSON, brak podkładu) są pomijane.
+    ATLAS_POMIN=„reka.zyly nos” wyłącza wskazane warstwy (np. gdy jeszcze nie przeszły kontroli)."""
+    sp = czyt(A+'/tablice/spis.json'); T = {}; pom = os.environ.get('ATLAS_POMIN', '').split()
     for t in sp['tablice']:
         p = A+'/tablice/'+t
-        try:
-            j = czyt(p+'.json'); assert all(os.path.getsize(A+'/tablice/'+f) > 1000 for f in j['tlo']); T[t] = j
-        except (OSError, ValueError, AssertionError, KeyError): pass
+        if t in pom: continue
+        for u, k in KONC.items():
+            if (t+k)[:-5] in pom: continue
+            try:
+                j = czyt(p+k); assert all(os.path.getsize(A+'/tablice/'+f) > 1000 for f in j['tlo']) and (j['nacz'] or j.get('obsz')); T.setdefault(t, {})[u] = j
+            except (OSError, ValueError, AssertionError, KeyError): pass
     return sp, T
 
 def punkt(o, s):
@@ -42,11 +49,11 @@ def punkt(o, s):
         l += d
     return o[-2], o[-1]
 
-def boki(D, T, gl):
+def boki(D, T, gl):      # T: {tablica: dane jednej warstwy}
     """Dla każdej gałęzi: strona pnia, po której odchodzi na rycinie, i miejsce na pniu (0–1) – dla schematu."""
     B = {}
     for f, n in D.items():
-        if not n['dz']: continue
+        if not n['dz'] or n['ukl'] == 'o': continue
         for t in [gl.get(f)]+[x for x in T if x not in (gl.get(f), 'calosc')]:
             if t not in T: continue
             N = T[t]['nacz']; ile = 0; loc = {}
@@ -65,31 +72,46 @@ def boki(D, T, gl):
             if ile: break
     return B
 
-def miniatura(j, plik):
+BARWY = {'a': ((92, 18, 26), (198, 50, 58), (231, 124, 112)), 'v': ((21, 44, 71), (59, 106, 155), (150, 188, 222)), 'o': ((109, 90, 60), (222, 197, 150), (250, 236, 205))}
+def miniatura(j, plik, tet=None):
+    """Miniatura warstwy j; tet – dane tętnic pokazane blado pod żyłami."""
     im = Image.open(A+'/tablice/'+j['tlo'][0]).convert('RGB'); s = 2; w = 236; h = round(w*im.height/im.width); im = im.resize((w*s, h*s), Image.LANCZOS); d = ImageDraw.Draw(im); k = w*s/1000
-    for z in sorted({n['z'] for n in j['nacz']}):
-        for kol, dr in (((92, 18, 26), 1.6), ((198, 50, 58), 0)):
-            for n in j['nacz']:
-                if n['z'] != z or n.get('p', 1) > 2: continue
-                r = max(n['r'][0]*k, .8); P = [(n['os'][i]*k, n['os'][i+1]*k) for i in range(0, len(n['os']), 2)]; d.line(P, fill=kol, width=max(1, round(2*r+dr)), joint='curve')
-        for n in j['nacz']:                                   # światło na grubych pniach
+    os_ = lambda n, q=0: [(n['os'][i]*k-q, n['os'][i+1]*k-q) for i in range(0, len(n['os']), 2)]; dobre = lambda J: [n for n in J['nacz'] if n.get('p', 1) < 3 and not n.get('pl')]
+    for n in dobre(tet) if tet else []: d.line(os_(n), fill=(226, 184, 172), width=max(1, round(2*max(n['r'][0]*k, .8))), joint='curve')
+    N = dobre(j); gr = 1.25 if j.get('uklad') == 'z' else 1
+    for z in sorted({n['z'] for n in N}):
+        for w_ in (0, 1):
+            for n in N:
+                if n['z'] == z: r = max(n['r'][0]*k*gr, .8); d.line(os_(n), fill=BARWY[n.get('u', 'a')][w_], width=max(1, round(2*r+(0 if w_ else 1.6))), joint='curve')
+        for n in N:                                   # światło na grubych pniach
             r = n['r'][0]*k
-            if n['z'] == z and r > 2.4: d.line([(n['os'][i]*k-r*.3, n['os'][i+1]*k-r*.3) for i in range(0, len(n['os']), 2)], fill=(231, 124, 112), width=max(1, round(r*.5)), joint='curve')
+            if n['z'] == z and r > 2.4: d.line(os_(n, r*.3), fill=BARWY[n.get('u', 'a')][2], width=max(1, round(r*.5)), joint='curve')
     im.resize((w, h), Image.LANCZOS).save(plik, 'WEBP', quality=72, method=6)
 
 def linie():
     """Poziomy orientacyjne schematu – tabela LMK starego atlasu (R/atlas/src/landmarks.js, źródła: notatka i opisy z Bochenka)."""
-    s = open(R+'/atlas/src/landmarks.js', encoding='utf8').read(); r = []
+    z = TU+'/linie.json'; p = R+'/atlas/src/landmarks.js'      # kopia w silniku: po usunięciu starego atlasu z repozytorium źródła już nie ma
+    if not os.path.exists(p): return czyt(z)
+    s = open(p, encoding='utf8').read(); r = []
     for m in re.finditer(r"\{v:'([^']+)',at:'(prox|dist)',(?:before:'([^']+)',)?cap:'((?:[^'\\]|\\.)*)'", s):
         r.append([m[1], m[2][0], m[4].replace("\\'", "'")]+([m[3]] if m[3] else []))
-    return r
+    json.dump(r, open(z, 'w', encoding='utf8'), ensure_ascii=False, indent=0); return r
 
 def main():
     os.makedirs(W+'/atlas', exist_ok=True); D = drzewo(); sp, T = tablice(); ang = slownik(R, TU); rap = []
-    gl = sp['id']; ix = {}
-    for t, j in T.items():
-        for i in {n['id'] for n in j['nacz'] if not n.get('t')}: ix.setdefault(i, []).append(t)
-    for i in ix: ix[i].sort(key=lambda t: (t != gl.get(i), t == 'calosc'))
+    gl = sp['id']; ix = {}; ZE = {}
+    war = [(t, u, j) for t, W_ in T.items() for u, j in W_.items()]
+    for t, u, j in war:
+        ma = {n['id'] for n in j['nacz'] if not n.get('t')} | {n['id'] for k in ('obsz', 'lin', 'pkt') for n in j.get(k, [])}
+        for i in ma: ix.setdefault(i, []).append(t)
+        for i, L in j.get('zest', {}).items():
+            if i not in ma: ZE.setdefault(i, []).append(t)
+    def czesci(i): return {t for c in D[i].get('c', []) for t in (ix.get(c['id']) or czesci(c['id']))}
+    suma = {i: sorted(set(ZE.get(i, [])) | czesci(i)) for i, n in D.items() if n['ukl'] == 'o' and i not in ix}      # rodzic bez własnego kształtu = suma części
+    for i, L in suma.items():
+        L = [t for t in L if t == gl[i]] or L
+        if L: ix[i] = L
+    for i in ix: ix[i] = sorted(set(ix[i]), key=lambda t: (t != gl.get(i), t in ('calosc', 'odd-calosc'), list(T).index(t)))
     en = {}; brak = []
     for i, n in D.items():
         if n.get('la'):
@@ -97,37 +119,48 @@ def main():
             if e: en[i] = e
             else: brak.append(i)
     tl = {}
-    for j in T.values():
+    for t, u, j in war:
         for q in j['tlop']:
             if q.get('la'):
                 e = ang(q['la']) or ''
                 if e: tl[q['la']] = e
-    pol = {i: [x for x in L if x in T] for i, L in sp.get('okolice', {}).items()}
-    dane = dict(v=1, tablice={t: dict(n=j.get('n') or sp['tablice'][t]['n'], o=sp['tablice'][t]['okolica'], h=j['h'], w=len(j['widoki']), s=j.get('skad', '')) for t, j in T.items()},
-                plan={t: v['n'] for t, v in sp['tablice'].items() if t not in T}, id={i: t for i, t in gl.items()}, indeks=ix, boki=boki(D, T, gl), linie=[q for q in linie() if q[0] in D], en=en, enT=tl)
+    B = {}
+    for u in 'tz': B.update(boki({i: n for i, n in D.items() if n['ukl'] == u}, {t: W_[u] for t, W_ in T.items() if u in W_}, gl))
+    def opisT(t):
+        W_ = T[t]; j = next(iter(W_.values())); q = sp['tablice'][t]
+        return dict(n=q['n'], o=q['okolica'], h=j['h'], w=len(j['widoki']), s=j.get('skad', ''), u=''.join(W_), **({'nz': q['nz']} if 'nz' in q and 'z' in W_ else {}))
+    dane = dict(v=2, tablice={t: opisT(t) for t in T}, plan={t: v['n'] for t, v in sp['tablice'].items() if t not in T}, id=dict(gl), indeks=ix, boki=B, linie=[q for q in linie() if q[0] in D], en=en, enT=tl)
     # pliki tablic
-    ma = set()
-    for t, j in T.items():
-        for f in j['tlo']+[t+'.json']:
+    ma = set(); nowszy = lambda d, *z: not os.path.exists(d) or max(os.path.getmtime(x) for x in z) > os.path.getmtime(d)
+    for t, W_ in T.items():
+        j0 = next(iter(W_.values()))
+        for f in j0['tlo']+[t+KONC[u] for u in W_]:
             z, d = A+'/tablice/'+f, W+'/atlas/'+f; ma.add(f)
-            if not os.path.exists(d) or os.path.getmtime(z) > os.path.getmtime(d): shutil.copyfile(z, d)
-        m = t+'.min.webp'; ma.add(m); d = W+'/atlas/'+m
-        if not os.path.exists(d) or max(os.path.getmtime(A+'/tablice/'+f) for f in (j['tlo'][0], t+'.json')) > os.path.getmtime(d): miniatura(j, d)
+            if nowszy(d, z): shutil.copyfile(z, d)
+        for u, j in W_.items():
+            if u == 'z' and 't' in W_: m, zr = t+'.min-z.webp', [t+KONC['z'], t+KONC['t']]
+            elif u == next(iter(W_)): m, zr = t+'.min.webp', [t+KONC[u]]
+            else: continue
+            ma.add(m); d = W+'/atlas/'+m
+            if nowszy(d, TU+'/zloz_atlas.py', *(A+'/tablice/'+f for f in [j['tlo'][0]]+zr)): miniatura(j, d, W_.get('t') if u == 'z' else None)
     for f in os.listdir(W+'/atlas'):
         if f not in ma: os.remove(W+'/atlas/'+f)
     open(W+'/dane.json', 'w', encoding='utf8').write(zwarty(dane))
-    rap.append('tablice: %d gotowych (%s); brak: %s' % (len(T), ', '.join(T), ', '.join(dane['plan'])))
+    ile = lambda u: sum(u in W_ for W_ in T.values())
+    rap.append('tablice: %d gotowych (tętnice %d, żyły %d, oddechowy %d); brak podkładu: %s' % (len(T), ile('t'), ile('z'), ile('o'), ', '.join(dane['plan']) or 'żadnej'))
+    rap.append('warstwy zaplanowane, których nie ma: %s' % (', '.join(t+KONC[u][:-5] for t, q in sp['tablice'].items() for u in q.get('u', 't') if u not in T.get(t, {})) or 'żadne'))
     rap.append('pliki atlas/: %d, razem %.1f MB; dane pomocnicze %.0f KB' % (len(ma), sum(os.path.getsize(W+'/atlas/'+f) for f in ma)/1048576, len(zwarty(dane).encode())/1024))
-    rap.append('angielski: %d nazw, brak: %s; napisy tła bez angielskiego: %d' % (len(en), brak or 'żadnej', len({q['la'] for j in T.values() for q in j['tlop'] if q.get('la')}-set(tl))))
-    nz = [i for i, n in D.items() if not n['gr'] and n.get('typ') not in ('serce', 'kolo') and i not in ix]
-    rap.append('naczynia bez rysunku na gotowych tablicach: %d' % len(nz))
+    rap.append('angielski: %d nazw, brak: %s; napisy tła bez angielskiego: %d' % (len(en), brak or 'żadnej', len({q['la'] for t, u, j in war for q in j['tlop'] if q.get('la')}-set(tl))))
+    for u, nn in (('t', 'tętnice'), ('z', 'żyły'), ('o', 'oddechowy')):
+        nz = [i for i, n in D.items() if n['ukl'] == u and not n['gr'] and n.get('typ') not in ('serce', 'kolo') and i not in ix and i not in sp['grupy']]
+        rap.append('%s bez rysunku: %d%s' % (nn, len(nz), ' ('+', '.join(nz[:12])+('…' if len(nz) > 12 else '')+')' if nz else ''))
     if '--tylko-dane' not in sys.argv: rap += zloz_js(dane)
     print('\n'.join(rap))
     if '--strona' in sys.argv: strona()
 
 def zloz_js(dane):
     cz = [open(TU+'/'+f, encoding='utf8').read() for f in ('atlas.js', 'app.js', 'osadzenie.js')]
-    js = '/* ===== Atlas 2 (tętnice) – plik złożony przez zloz_atlas.py: atlas.js (rdzeń) + app.js (aplikacja) + dane + osadzenie.js ===== */\n(function(){\nvar DANE2='+zwarty(dane).replace('</', '<\\/')+';\n'+'\n'.join(cz)+'\n})();\n'
+    js = '/* ===== Atlas 2 (tętnice, żyły, układ oddechowy) – plik złożony przez zloz_atlas.py: atlas.js (rdzeń) + app.js (aplikacja) + dane + osadzenie.js ===== */\n(function(){\nvar DANE2='+zwarty(dane).replace('</', '<\\/')+';\nvar DRZEWA2='+zwarty({u: {k: v for k, v in czyt(R+'/data/%s.json' % DRZEWA[u]).items() if k in ('regiony', 'drzewo', 'zrodlo')} for u in 'zo'}).replace('</', '<\\/')+';\n'+'\n'.join(cz)+'\n})();\n'
     css = ''.join(open(TU+'/'+f, encoding='utf8').read() for f in ('atlas.css', 'app.css'))
     if re.search(r'</(script|style)', js+css, re.I): raise SystemExit('BŁĄD: „</script” albo „</style” w kodzie')
     open(W+'/app_atlas2.js', 'w', encoding='utf8').write(js); open(W+'/app_atlas2.css', 'w', encoding='utf8').write(css)
@@ -136,11 +169,11 @@ def zloz_js(dane):
     return ['app_atlas2.js %.0f KB, app_atlas2.css %.0f KB' % (len(js.encode())/1024, len(css.encode())/1024)]
 
 def strona():
-    """Próbne złożenie całej strony: kopia narzędzi R do A/proba_site/_narz (R zostaje nietknięte), nowy atlas dopisany za starym."""
+    """Próbne złożenie całej strony: kopia narzędzi R do A/proba_site/_narz (R zostaje nietknięte), stary atlas wypada z budowy (latki.py)."""
     P = A+'/proba_site'; N = P+'/_narz'; shutil.rmtree(N, ignore_errors=True); os.makedirs(N)
     from latki import zmien
     for f in ('build_site.py', 'template.html'): open(N+'/'+f, 'w', encoding='utf8').write(zmien('serduszkarum/tools/'+f, open(R+'/tools/'+f, encoding='utf8').read()))
-    for f in ('fonts.css', 'app_mapa_tetnic.js', 'app_mapa_tetnic.css'): shutil.copyfile(R+'/tools/'+f, N+'/'+f)
+    for f in ('fonts.css',): shutil.copyfile(R+'/tools/'+f, N+'/'+f)
     for f in ('app_atlas2.js', 'app_atlas2.css'): shutil.copyfile(W+'/'+f, N+'/'+f)
     r = subprocess.run([sys.executable, '-I', N+'/build_site.py', '--data', R+'/data', '--template', N+'/template.html', '--out', P], capture_output=True, text=True)
     print('build_site.py:', 'OK' if not r.returncode else 'BŁĄD', '|', (r.stderr or r.stdout).strip().splitlines()[-1])

@@ -79,6 +79,8 @@ def naczynia():
     N('t-miedzykostna-tylna', f((-.3, 39.3), (.3, 39.2), (.8, 39.5), (1.05, 40.0)), (4.6, 4.2), od=mw, z=5, g=1, zakryte=[(.62, 1)], koniec='laczy', **W)
     for i, y in enumerate((42.6, 45.2, 47.8)):                              # gałązki przez błonę i odżywcze
         N('t-miedzykostna-przednia', f((.45, y), (.95 if i % 2 else -.05, y+.5), (1.3 if i % 2 else -.4, y+1.2)), (2.0, 1.0), od=mp, z=5, g=1, p=3, **W)
+    # t. pośrodkowa: cienka, towarzyszy n. pośrodkowemu w rowku między zginaczem długim kciuka a głębokim palców (s. 348–349)
+    N('t-posrodkowa', f((.12, 40.05), (-.35, 41.2), (-.42, 43.4), (-.2, 46.6), (-.12, 50), (.2, 53.4), (.32, 56.2), (.3, 57.6)), (2.9, 1.5), od=mp, z=6, kret=.9, seed=2, **W)
     # powtórzenia z sąsiednich tablic
     wr = N('t-wsteczna-promieniowa', f((.45, 36.05), (1.3, 36.5), (2.15, 35.9), (2.45, 34.4), (2.4, 32.8), (2.35, 31.0)), (5.6, 2.6), od=pr, z=5, tlo=True, pod=[K['br']], **W)
     wu = N('t-wsteczna-lokciowa', f((-.85, 35.95), (-1.75, 36.05), (-2.4, 35.5), (-2.45, 34.3), (-2.35, 32.8), (-2.6, 31.2)), (5., 2.4), od=lo, z=5, tlo=True, pod=[K['kikut']], **W)
@@ -104,6 +106,7 @@ def naczynia():
     p('t-lokciowa', 78, 760, 'p', F((-2.2, 49.6)), w=ID)
     p('t-miedzykostna-wspolna', 78, 400, 'p', F((-1.0, 38.8)), w=ID)
     p('t-miedzykostna-przednia', 78, 590, 'p', F((.47, 45)), w=ID)
+    p('t-posrodkowa', 78, 680, 'p', F((-.16, 47.4)), w=ID)
     p('t-miedzykostna-tylna', 78, 495, 'p', F((.2, 39.2)), w=ID)
     p('t-ramienna', 78, 100, 'p', F((-1.3, 31.9)), p=2, w=ID)
     p('t-wsteczna-lokciowa', 78, 225, 'p', F((-3.0, 35.6)), p=2, w=ID)

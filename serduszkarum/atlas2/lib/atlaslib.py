@@ -13,6 +13,8 @@ from shapely import affinity
 A = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = os.path.dirname(A)
 DANE = '/home/user/first-thing/serduszkarum/data/mapa_tetnic.json'
+DRZEWA = {'t': 'mapa_tetnic.json', 'z': 'mapa_zyl.json', 'o': 'mapa_odd.json'}      # układ -> plik danych
+KONC = {'t': '', 'z': '.zyly', 'o': '.odd'}                                          # układ -> końcówka pliku tablicy
 sys.path.insert(0, S + '/brz56/ryc')          # ryclib: cr_pts, smooth, organ… (Svg do rysunków narządów)
 
 # ---------------------------------------------------------------- geometria
@@ -329,14 +331,15 @@ class Plotno:
 # ---------------------------------------------------------------- dane atlasu
 _drzewo = None
 def drzewo(plik=DANE):
-    """id -> {'n','la','rodzic','c':[...], ...} z mapy tętnic (kolejność dzieci zachowana)."""
+    """id -> {'n','la','rodzic','c':[...],'ukl':'t'|'z'|'o', ...}: tętnice, żyły i układ oddechowy razem (id się nie powtarzają)."""
     global _drzewo
     if _drzewo is None:
         _drzewo = {}
-        def w(n, p):
-            _drzewo[n['id']] = dict({k: v for k, v in n.items() if k != 'c'}, rodzic=p, c=[c['id'] for c in n.get('c', [])])
-            for c in n.get('c', []): w(c, n['id'])
-        w(json.load(open(plik, encoding='utf-8'))['drzewo'], None)
+        def w(n, p, u):
+            assert n['id'] not in _drzewo, 'id powtarza się w drzewach: '+n['id']
+            _drzewo[n['id']] = dict({k: v for k, v in n.items() if k != 'c'}, rodzic=p, ukl=u, c=[c['id'] for c in n.get('c', [])])
+            for c in n.get('c', []): w(c, n['id'], u)
+        for u, f in DRZEWA.items(): w(json.load(open(os.path.join(os.path.dirname(plik), f), encoding='utf-8'))['drzewo'], None, u)
     return _drzewo
 
 # ---------------------------------------------------------------- tablica
@@ -357,10 +360,12 @@ def _d(g, tol=.14):
     return ''.join(out)
 
 class Tablica:
-    def __init__(self, id_, n, h, okolica, la=None, skad=''):
+    def __init__(self, id_, n, h, okolica, la=None, skad='', uklad='t'):
+        """uklad: 't' tętnice -> <id>.json, 'z' żyły -> <id>.zyly.json, 'o' oddechowy -> <id>.odd.json (podkład zawsze <id>.tlo-*.webp)."""
         assert 700 <= h <= 1500, 'wysokość 700–1500'
         self.id, self.n, self.h, self.okolica, self.la, self.skad = id_, n, h, okolica, la, skad
         self.wid, self.czesci, self.podp, self.tlop, self.prz, self.bledy = [], [], [], [], [], []
+        self.uklad, self.obsz, self.lin, self.pkt, self.zest = uklad, [], [], [], {}
 
     def widok(self, id_, n, x, y, w, h, opis='', napis=None):
         """Pole jednego ujęcia (np. strona dłoniowa / grzbiet). (x, y, w, h) służy do przybliżania; n + opis = napis „skąd patrzymy”,
@@ -440,6 +445,7 @@ class Tablica:
     def galazki(self, cz, n=4, dl=16, od=.15, do=.9, strona=0, r=None, p=3, seed=1):
         """Drobne bezimienne gałązki (mięśniowe, skórne) – naturalny wygląd. To samo id co pień; strona: 0 obie, 1 / -1 jedna."""
         rnd = random.Random(seed*31+cz['i0'])
+        if cz.get('odw'): od, do = 1-do, 1-od
         for j in range(n):
             t = od+(do-od)*(j+rnd.uniform(.2, .8))/n; i = min(len(cz['c'])-2, int(t*(len(cz['c'])-1))); a, b = cz['c'][i], cz['c'][min(len(cz['c'])-1, i+3)]
             l = math.dist(a, b) or 1; ux, uy = (b[0]-a[0])/l, (b[1]-a[1])/l; zn = strona or (1 if j % 2 else -1); L = dl*rnd.uniform(.7, 1.25)
@@ -457,14 +463,163 @@ class Tablica:
     def punkt(self, id_, t=.5, w=None, nr=0):
         """Punkt na osi naczynia (t = ułamek długości) – wygodny jako cel podpisu albo początek gałęzi."""
         c = id_ if isinstance(id_, dict) else self.os(id_, w)[nr]
+        if c.get('odw'): t = 1-t          # żyła: ułamek liczony z prądem krwi, od obwodu do ujścia
         j = min(range(len(c['c'])), key=lambda i: abs(c['s'][i]-t*c['s'][-1])); return c['c'][j]
+
+    # ---- żyły (A/KONTRAKT_2.md)
+    def zyla(self, id_, pts, r, do=None, zp=None, koniec=None, poczatek='cienki', zakryte=(), u='v', **kw):
+        """Żyła: pts od OBWODU do UJŚCIA, r=(na obwodzie, przy ujściu) albo lista w punktach; do – żyła, do której uchodzi (narysowana wcześniej:
+        najpierw pień, potem dopływy; ostatni punkt trafia na jej oś); zp – żyła, z którą łączy się na początku (zespolenie).
+        koniec – przy ujściu, gdy brak do ('przeciety' domyślnie); poczatek – na obwodzie ('cienki' | 'przeciety' | 'laczy'); reszta jak naczynie()."""
+        zk = [tuple(1-q if not isinstance(q, (tuple, list)) else q for q in (b, a)) for a, b in zakryte]
+        cz = self.naczynie(id_, list(pts)[::-1], list(r)[::-1] if isinstance(r, (list, tuple)) else r, od=do, do=zp, poczatek=koniec, koniec=poczatek, zakryte=zk, u=u, **kw)
+        cz['odw'] = 1; return cz
+
+    @staticmethod
+    def wzdluz(tet, bok=0, a=0., b=1.):
+        """Punkty równoległe do osi narysowanej tętnicy (część albo lista części od serca ku obwodowi), od obwodu ku sercu – gotowe pts dla zyla().
+        bok – odsunięcie od osi: + w prawo na rysunku (przy pionowym biegu), a przy poziomym biegu w dół; − w lewo / w górę; a, b – ułamki długości liczone od serca."""
+        c = [q for t in (tet if isinstance(tet, list) else [tet]) for q in t['c']]; s = dlugosci(c); L = s[-1]
+        c = [q for q, z in zip(c, s) if a*L-.01 <= z <= b*L+.01]; g = LineString(c).simplify(.6); out = []
+        dx, dy = c[-1][0]-c[0][0], c[-1][1]-c[0][1]; zn = 1 if (dy if abs(dy) >= abs(dx) else -dx) >= 0 else -1
+        g = g.offset_curve(-bok*zn, join_style=1) if bok else g      # w układzie y w dół
+        if g.geom_type != 'LineString': g = max(g.geoms, key=lambda q: q.length)
+        n = max(3, int(g.length/26)); out = [g.interpolate(i/n, normalized=True).coords[0] for i in range(n+1)]
+        if math.dist(out[0], c[0]) < math.dist(out[-1], c[0]): out = out[::-1]
+        return out
+
+    def towarzyszace(self, id_, tet, r, do=None, odst=1.4, a=0., b=1., mostki=None, ujscie=None, seed=1, **kw):
+        """Żyły towarzyszące: para po obu stronach tętnicy tet (część z Z.tet.os('t-…')[0] albo lista części od serca ku obwodowi) + poprzeczne połączenia.
+        r=(na obwodzie, przy ujściu); a, b – jaki odcinek tętnicy (ułamki od serca); do – żyła albo id (przy parze każda wybiera najbliższą); ujscie=(x, y) – wspólny punkt końcowy.
+        Zwraca [lewa, prawa] (lewa/prawa na rysunku; przy biegu poziomym górna/dolna)."""
+        T_ = tet if isinstance(tet, list) else [tet]; ra = float(np.mean([t['r'][len(t['r'])//2] for t in T_])); r = r if isinstance(r, (list, tuple)) else (r, r); out = []
+        for i, bok in enumerate((-1, 1)):
+            p = self.wzdluz(T_, bok*(ra+sum(r)/2+odst), a, b); d = do
+            if ujscie: p.append(tuple(ujscie))
+            if d is not None:
+                q = [d] if isinstance(d, dict) else [c for c in self.czesci if c['id'] == d and c['w'] == kw.get('w')]
+                if q:
+                    d = min(q, key=lambda c: self._najbl(c, p[-1])[1]); j, dl = self._najbl(d, p[-1])
+                    if 3 < dl < 70: p.append(d['c'][j])
+            out.append(self.zyla(id_, p, r, do=d, seed=seed+i, **kw))
+        L = min(c['s'][-1] for c in out); n = max(1, round(L/95)) if mostki is None else mostki; rnd = random.Random(seed*7+len(id_)); kw = {k: v for k, v in kw.items() if k not in ('kret', 'pod', 'zakryte')}
+        for j in range(n):
+            t = (j+rnd.uniform(.15, .85))/n; sk = rnd.choice((-1, 1))*rnd.uniform(5, 13)/L; p, q = self.punkt(out[0], min(.98, max(.02, t-sk))), self.punkt(out[1], min(.98, max(.02, t+sk)))
+            l = math.dist(p, q) or 1; e = rnd.choice((-1, 1))*.16; m = ((p[0]+q[0])/2-(q[1]-p[1])*e, (p[1]+q[1])/2+(q[0]-p[0])*e); self.zyla(id_, [p, m, q], min(r)*.72, do=out[1], zp=out[0], **{**kw, 'z': kw.get('z', 5), 'pod': None, 'koniec': None, 'klin': False})
+        return out
+
+    def splot(self, id_, ksztalt, r=1.6, oczko=24, do=None, ujscie=None, w=None, z=5, g=0, p=1, u='v', seed=1, luz=.32, tlo=False, pod=None):
+        """Splot żylny jako siatka naczyń w polu ksztalt (wielokąt shapely albo lista punktów pola; dla splotu ciągnącego się wzdłuż czegoś: LineString(...).buffer(szer)).
+        r – promień oczek, oczko – średnia odległość węzłów; do – żyła, do której splot uchodzi (dołącza najkrótszym odcinkiem; ujscie=(x, y) wskazuje miejsce). Jedna część = mały plik."""
+        G = ksztalt if hasattr(ksztalt, 'area') else globals()['ksztalt'](ksztalt); rnd = random.Random(seed*13+len(id_)); a, b, c_, d_ = G.bounds; W = []
+        y = b+oczko*.3; j = 0
+        while y < d_:
+            x = a+(oczko*.5 if j % 2 else 0)+oczko*.2
+            while x < c_:
+                q = (x+rnd.uniform(-luz, luz)*oczko, y+rnd.uniform(-luz, luz)*oczko)
+                if G.contains(Point(q)): W.append(q)
+                x += oczko
+            y += oczko*.87; j += 1
+        if len(W) < 4: self.bledy.append('%s: splot ma tylko %d węzłów – zmniejsz oczko' % (id_, len(W))); return None
+        from shapely.ops import triangulate
+        E = set(); ix = {q: i for i, q in enumerate(W)}; kl = lambda q: min(range(len(W)), key=lambda i: math.dist(W[i], q))
+        for t in triangulate(MultiPoint(W)):
+            q = [ix.get(tuple(v)) if tuple(v) in ix else kl(v) for v in list(t.exterior.coords)[:3]]
+            for i in range(3):
+                e = tuple(sorted((q[i], q[(i+1) % 3])))
+                if math.dist(W[e[0]], W[e[1]]) < oczko*1.75 and G.buffer(oczko*.15).contains(LineString([W[e[0]], W[e[1]]])): E.add(e)
+        st = {i: 0 for i in range(len(W))}
+        for e in E: st[e[0]] += 1; st[e[1]] += 1
+        for e in sorted(E, key=lambda e: rnd.random()):            # rozrzedź: prawdziwa siatka ma oczka 4–6-boczne
+            if st[e[0]] > 2 and st[e[1]] > 2 and (st[e[0]] > 3 or st[e[1]] > 3 or rnd.random() < .12):
+                E.discard(e); sas = {}; [(sas.setdefault(i, []).append(j), sas.setdefault(j, []).append(i)) for i, j in E]; bylo, h = {e[0]}, [e[0]]
+                while h: h2 = [j for i in h for j in sas.get(i, []) if j not in bylo]; bylo |= set(h2); h = h2
+                if e[1] in bylo: st[e[0]] -= 1; st[e[1]] -= 1
+                else: E.add(e)                                    # siatka zostaje w jednym kawałku
+        rod = None; s_od = 0; ost = None
+        if do is not None:
+            q = [do] if isinstance(do, dict) else [c for c in self.czesci if c['id'] == do and c['w'] == w]
+            if not q: self.bledy.append('%s: brak narysowanego wcześniej „%s” w widoku %s' % (id_, do, w))
+            else:
+                cel = ujscie or min(W, key=lambda v: min(self._najbl(c, v)[1] for c in q)); rod = min(q, key=lambda c: self._najbl(c, cel)[1]); i, _ = self._najbl(rod, cel); s_od = rod['s'][i]; ost = rod['c'][i]
+        k0 = kl(ost or ujscie or W[0]); kr = []
+        for i, j in sorted(E):
+            p1, p2 = W[i], W[j]; l = math.dist(p1, p2); e = rnd.choice((-1, 1))*rnd.uniform(.10, .24)*l; na = lambda t, q: (p1[0]+(p2[0]-p1[0])*t-(p2[1]-p1[1])/l*q, p1[1]+(p2[1]-p1[1])*t+(p2[0]-p1[0])/l*q)
+            kr.append((krzywa([p1, na(.3, e*.9), na(.68, e*(1 if rnd.random() < .6 else -.5)), p2], 3.), r*rnd.uniform(.7, 1.4)))
+        if ost: kr.append((krzywa([W[k0], ((W[k0][0]+ost[0])/2+2, (W[k0][1]+ost[1])/2+1), ost], 3.), r*1.5))
+        import heapq; D_ = {k0: 0.}; P_ = {}; h = [(0., k0)]; sas = {}       # oś splotu: od ujścia do najdalszego węzła
+        for i, j in E: sas.setdefault(i, []).append(j); sas.setdefault(j, []).append(i)
+        while h:
+            q, i = heapq.heappop(h)
+            for j in sas.get(i, []):
+                n = q+math.dist(W[i], W[j])
+                if n < D_.get(j, 1e9): D_[j] = n; P_[j] = i; heapq.heappush(h, (n, j))
+        i = max(D_, key=D_.get); os_ = [W[i]]
+        while i in P_: i = P_[i]; os_.append(W[i])
+        os_ = ([ost] if ost else [])+os_[::-1]
+        if len(os_) < 2: os_.append(W[-1])
+        c = zageszcz(os_, 4.); cz = dict(id=id_, i0=len(self.czesci), u=u, w=w, z=z, g=g, p=p, c=c, s=dlugosci(c), r=np.full(len(c), float(r)), tlo=tlo, kon='siec', pocz='', zk=[], pod=unary_union(pod) if isinstance(pod, (list, tuple)) else pod, siec=kr, pole=G, odw=1)
+        if rod: cz['od'] = (rod, s_od)
+        self.czesci.append(cz); return cz
+
+    # ---- obszary, linie, punkty (układ oddechowy; rysunek jest w podkładzie)
+    def _czyst(self, g):
+        g = unary_union(g) if isinstance(g, (list, tuple)) and len(g) and hasattr(g[0], 'area') else (g if hasattr(g, 'area') else ksztalt(g))
+        return g if g.is_valid else g.buffer(0)
+
+    def obszar(self, id_, g, w=None, z=5, p=1, pod=None, r=0):
+        """Dotykalny obszar struktury (chrząstka, mięsień, fałd, powierzchnia, płat, otwór…): g – TEN SAM kształt shapely, którym malujesz podkład
+        (albo lista kształtów, albo punkty gładkiego wielokąta). To samo id można dodać kilka razy (inne ujęcia, części parzyste).
+        pod – kształt(y) namalowane NAD nim (odejmują się, zostaje część widoczna); z – większe = bliżej patrzącego; r – poszerzenie (cienkie struktury)."""
+        G = self._czyst(g)
+        if r: G = G.buffer(r)
+        if pod is not None: G = G.difference(self._czyst(pod))
+        G = G.intersection(box(0, 0, 1000, self.h))
+        if G.is_empty or G.area < 4: self.bledy.append('obszar „%s” jest pusty (cały zakryty albo poza tablicą)' % id_); return G
+        self.obsz.append(dict(id=id_, w=w, z=z, p=p, g=G)); return G
+
+    def linia(self, id_, pts, w=None, z=6, p=1, rys=None, gladka=True):
+        """Brzeg, kresa, granica, linia orientacyjna: podświetla się jako linia, trafia się w nią jak w cienkie naczynie. pts – lista punktów albo LineString.
+        rys – rysuj ją stale w przeglądarce (ostra przy każdym powiększeniu): ('#2d6f7a', 3) albo ('#2d6f7a', 3, 'kreski'); bez rys widać ją tylko w podkładzie."""
+        c = list(pts.coords) if hasattr(pts, 'coords') else krzywa(pts, 3.) if gladka else [tuple(q) for q in pts]
+        self.lin.append(dict(id=id_, w=w, z=z, p=p, c=c, rys=rys)); return c
+
+    def znak(self, id_, x, y, r=7, w=None, z=8, p=1):
+        """Punkt: kąt, guzek, wyrostek, mały otwór (kółko o promieniu r pokazuje się po wybraniu)."""
+        self.pkt.append(dict(id=id_, x=round(x, 1), y=round(y, 1), r=r, z=z, p=p, **({'w': w} if w else {}))); return (x, y)
+
+    def zestaw(self, id_, *ids):
+        """Struktura bez własnego kształtu, która na tej tablicy = suma innych (np. warstwa, grupa). Rodzic, którego DZIECI są narysowane, nie wymaga wpisu – sumuje się sam."""
+        self.zest[id_] = [i for q in ids for i in ([q] if isinstance(q, str) else q)]
+
+    def _srodki(self, id_, w):
+        """Miejsca struktur bez osi (obszar, linia, punkt) – dla podpisów."""
+        for o in self.obsz:
+            if o['id'] == id_ and (w is None or o['w'] == w): yield o['w'], o['g']
+        for o in self.lin:
+            if o['id'] == id_ and (w is None or o['w'] == w): yield o['w'], LineString(o['c'])
+        for o in self.pkt:
+            if o['id'] == id_ and (w is None or o.get('w') == w): yield o.get('w'), Point(o['x'], o['y'])
 
     # ---- napisy
     def podpis(self, id_, x, y, k='l', cel=None, p=1, n=None, w=None):
         """Podpis naczynia: (x, y) – punkt zaczepienia tekstu (pionowo środek), k – tekst: 'l' zaczyna się w x, 'p' kończy się w x, 's' środek;
         cel – punkt na naczyniu, do którego idzie odnośnik (domyślnie najbliższy); p – od którego przybliżenia: 1 od razu, 2 od 1.6×, 3 od 2.9×; n – inna treść niż nazwa z danych."""
         q = [c for c in self.czesci if c['id'] == id_ and (w is None or c['w'] == w)]
-        if not q: self.bledy.append('podpis: „%s” nie jest narysowane' % id_); return
+        if not q:                                          # obszar, linia, punkt albo rodzic narysowanych części
+            D = drzewo(); kto = [id_]; s_ = list(self._srodki(id_, w))
+            while not s_ and kto: kto = [c for i in kto for c in self.zest.get(i, D.get(i, {}).get('c', []))]; s_ = [v for i in kto for v in self._srodki(i, w)]
+            if not s_: self.bledy.append('podpis: „%s” nie jest narysowane' % id_); return
+            pt = Point(cel or (x, y)); ww, G = min(s_, key=lambda v: v[1].distance(pt))
+            if cel is None:                                # domyślnie punkt we wnętrzu obszaru, trochę od brzegu bliższego napisowi
+                from shapely.ops import nearest_points
+                I = G.buffer(-min(9, .3*math.sqrt(G.area))) if G.geom_type.endswith('Polygon') else G; c = nearest_points(G if I.is_empty else I, pt)[0].coords[0]
+            else: c = cel if G.geom_type.endswith('Polygon') and G.buffer(1).contains(pt) else G.interpolate(G.project(pt)).coords[0] if G.geom_type == 'LineString' else (G.x, G.y) if G.geom_type == 'Point' else None
+            if c is None:
+                from shapely.ops import nearest_points
+                if G.distance(pt) > 12: self.bledy.append('podpis „%s”: cel leży %.0f jedn. poza obszarem' % (id_, G.distance(pt)))
+                c = nearest_points(G, pt)[0].coords[0]
+            self.podp.append(dict(id=id_, x=round(x), y=round(y), k=k, p=p, c=[round(c[0], 1), round(c[1], 1)], **({'n': n} if n else {}), **({'w': ww} if ww else {}))); return
         pt = cel or (x, y); c = min(q, key=lambda c: self._najbl(c, pt)[1]); cel = c['c'][self._najbl(c, pt)[0]]
         self.podp.append(dict(id=id_, x=round(x), y=round(y), k=k, p=p, c=[round(cel[0], 1), round(cel[1], 1)], **({'n': n} if n else {}), **({'w': c['w']} if c['w'] else {})))
 
@@ -492,6 +647,8 @@ class Tablica:
         return pas(C, Rr)
 
     def zapisz(self):
+        global _wczytane
+        if _wczytane is not None: _wczytane.append(self); return      # tablica tylko wczytywana przez zyly()
         cz = self.czesci; D = drzewo(); nacz = []
         for i, k in enumerate(cz): k['i'] = i
         for k in cz:
@@ -500,7 +657,20 @@ class Tablica:
                 for q in 'gpw':
                     if k[q] not in (None, 0) and not (q == 'p' and k[q] == 1): n[q] = k[q]
                 if k['u'] != 'a': n['u'] = k['u']
+                if k['tlo']: n['t'] = 1
                 nacz.append(n); continue
+            if k['kon'] == 'siec':
+                f_ = lambda f, prz=0.: unary_union([pas([(x+LX*prz*q, y+LY*prz*q) for x, y in c], [q*f]*len(c)) for c, q in k['siec']]); za = lambda g, q: g.buffer(q, 4).buffer(-q, 4); rz = float(k['r'][0]); d0, d1, d2 = za(f_(1.), rz*1.5), za(f_(.76, .14), rz*1.4), f_(.26, .40); zc = Polygon()
+                if k['pod'] is not None: zc = d0.intersection(k['pod']); d0, d1, d2 = (q.difference(k['pod']) for q in (d0, d1, d2))
+                pl = k['pole'].buffer(2).simplify(2.5); n = dict(id=k['id'], z=k['z'], os=[round(v, 1) for q in LineString(k['c']).simplify(.8).coords for v in q], r=[round(float(k['r'][0]), 1)]*2, L=round(k['s'][-1]), d=_d(d0, .2), m=_d(d1, .24), l=_d(d2, .3),
+                    pl=[[round(v) for q in list(a.exterior.coords)[:-1] for v in q] for a in (pl.geoms if hasattr(pl, 'geoms') else [pl])])
+                if not zc.is_empty: n['c'] = _d(zc, .25)
+                for q in 'gpw':
+                    if k[q] not in (None, 0) and not (q == 'p' and k[q] == 1): n[q] = k[q]
+                if k['u'] != 'a': n['u'] = k['u']
+                if k['tlo']: n['t'] = 1
+                if 'od' in k: n['od'] = [k['od'][0]['i'], round(k['od'][1])]
+                nacz.append({a: b for a, b in n.items() if b != ''}); continue
             L = k['s'][-1]; zk = sorted(k['zk']); wid = []; s0 = 0.
             for a, b in zk:
                 if a-s0 > 1: wid.append((s0, a))
@@ -536,11 +706,37 @@ class Tablica:
         out = dict(v=1, id=self.id, n=self.n, okolica=self.okolica, w=1000, h=self.h, skad=self.skad,
                    tlo=['%s.tlo-1000.webp' % self.id, '%s.tlo-2000.webp' % self.id], widoki=self.wid, nacz=nacz, podp=self.podp, tlop=self.tlop, przej=self.prz)
         if self.la: out['la'] = self.la
-        for k in cz:
+        if self.uklad != 't': out['uklad'] = self.uklad
+        bez = lambda o: {k: v for k, v in o.items() if v is not None and not (k == 'p' and v == 1)}
+        if self.obsz: out['obsz'] = [bez(dict(id=o['id'], z=o['z'], p=o['p'], w=o['w'], b=[round(v) for v in o['g'].bounds], a=round(o['g'].area), d=_d(o['g'], .25))) for o in self.obsz]
+        if self.lin: out['lin'] = [bez(dict(id=o['id'], z=o['z'], p=o['p'], w=o['w'], rys=o['rys'], os=[round(v, 1) for q in LineString(o['c']).simplify(.4).coords for v in q])) for o in self.lin]
+        if self.pkt: out['pkt'] = [bez(o) for o in self.pkt]
+        if self.zest: out['zest'] = self.zest
+        for k in cz+self.obsz+self.lin+self.pkt+[dict(id=i) for q in self.zest.items() for i in [q[0]]+q[1]]:
             if k['id'] not in D: self.bledy.append('nieznane id: '+k['id'])
-        p = '%s/tablice/%s.json' % (A, self.id)
+        im = self.id+KONC[self.uklad]; p = '%s/tablice/%s.json' % (A, im)
         json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-        print('  %s.json: %d KB, części naczyń: %d, id: %d' % (self.id, os.path.getsize(p)//1024, len(nacz), len({k['id'] for k in cz})))
+        print('  %s.json: %d KB, części naczyń: %d, id: %d%s' % (im, os.path.getsize(p)//1024, len(nacz), len({k['id'] for k in cz}), ', obszarów %d, linii %d, punktów %d' % (len(self.obsz), len(self.lin), len(self.pkt)) if self.uklad == 'o' or self.obsz else ''))
         for b in self.bledy: print('  BŁĄD', b)
-        json.dump(self.bledy, open('%s/tablice/%s.bledy.json' % (A, self.id), 'w'), ensure_ascii=False)
+        json.dump(self.bledy, open('%s/tablice/%s.bledy.json' % (A, im), 'w'), ensure_ascii=False)
         return out
+
+# ---------------------------------------------------------------- żyły na podkładzie gotowej tablicy tętnic
+_wczytane = None
+def zyly(tablica, n=None):
+    """Nowa warstwa żył dla istniejącej tablicy: wczytuje A/src/<tablica>.py (bez malowania i zapisu) i zwraca Tablica(uklad='z') z tym samym rozmiarem i ujęciami.
+    Z.m – moduł tamtego skryptu (kształty Z.m.K, układy współrzędnych, stałe), Z.tet – jego Tablica tętnic: Z.tet.os('t-lokciowa', w='dlon')[0] = część z osią."""
+    global _wczytane
+    import importlib.util, contextlib, io
+    arg = list(sys.argv); sys.argv = [arg[0], '--naczynia']; _wczytane = []; sys.path[:0] = [A+'/src']
+    try:
+        sp = importlib.util.spec_from_file_location('tab_'+tablica.replace('-', '_'), '%s/src/%s.py' % (A, tablica)); m = importlib.util.module_from_spec(sp)
+        # skrypt mógł zrobić „from atlaslib import *” – to ten sam moduł, więc zapisz() trafia tutaj
+        with contextlib.redirect_stdout(io.StringIO()):
+            sp.loader.exec_module(m)
+            if not _wczytane:
+                m.podklad(); T = m.naczynia(); _wczytane = [T[0] if isinstance(T, tuple) else T]
+        T = _wczytane[0]
+    finally: sys.argv = arg; _wczytane = None
+    Z = Tablica(T.id, n or T.n, T.h, T.okolica, T.la, T.skad, uklad='z'); Z.wid = [dict(q) for q in T.wid]; Z.m, Z.tet = m, T
+    return Z

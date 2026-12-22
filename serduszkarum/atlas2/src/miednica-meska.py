@@ -213,7 +213,7 @@ def naczynia():
     ID = 'posladek'
     p('t-posladkowa-gorna', 1004, 500, 'l', G(5.8, -2.3), w=ID); p('t-posladkowa-dolna', 1004, 740, 'l', G(6.4, 7.8), w=ID); p('t-sromowa-wewnetrzna', 1004, 640, 'l', G(4.2, 3.2), w=ID)
     b_ = T.napis_tla
-    b_('pęcherz moczowy', *q(3.1, .1), 's', p=1, la='vesica urinaria'); b_('odbytnica', *q(7.15, 3.1), 's', p=1, la='rectum'); b_('spojenie łonowe', *q(.05, .1), 's', p=2, la='symphysis pubica')
+    b_('pęcherz moczowy', *q(3.1, -.32), 's', p=1, la='vesica urinaria'); b_('odbytnica', 96, 868, 'p', q(7.5, 4.6), 'rectum', 1); b_('spojenie łonowe', *q(.05, .1), 's', p=2, la='symphysis pubica')
     b_('gruczoł krokowy', *q(3.65, 2.5), 's', p=2, la='prostata'); b_('m. gruszkowaty', *q(6.7, -3.9), 's', p=2, la='m. piriformis'); b_('m. zasłaniacz wewnętrzny', *q(4.6, -2.6), 's', p=2, la='m. obturatorius internus')
     b_('m. lędźwiowo-udowy', *q(2.9, -11.4), 's', p=2, la='m. iliopsoas'); b_('m. biodrowy', *q(1.0, -9.2), 's', p=2, la='m. iliacus')
     b_('L5', *q(5.9, -12.4), 's', p=1); b_('S1', *q(7.3, -9.6), 's', p=1); b_('kość krzyżowa', *q(9.0, -7.1), 's', p=2, la='os sacrum')

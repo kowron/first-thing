@@ -23,7 +23,10 @@ Dostępność: etykiety przycisków, `aria-pressed`, widoczny fokus, ograniczeni
 | Wróć, okno na całą stronę, Tab w środku, Escape (okno → wybór → sprawdzian → zamknij), Wstecz przeglądarki | jest; Escape zamyka najpierw otwarte okno wyboru/menu |
 | pasek okolic | jest; okolica z kilkoma tablicami otwiera okno z miniaturami; na telefonie przycisk z nazwą tablicy |
 | wyszukiwarka (`/`, strzałki, Enter, Escape, grupy) | jest; dodatkowo nazwy angielskie i nazwy tablic |
-| Tętnice / Żyły / Oddechowy / Wszystko | Tętnice nowe; pozostałe otwierają stary atlas w tym układzie, „Tętnice” wraca |
+| Tętnice / Żyły / Oddechowy / Wszystko | jest (SILNIK2): PC przełącznik w pasku, telefon przycisk z kropką układu; ta sama tablica i kadr; naczynie o tej samej nazwie przejmuje wybór; wybór z innego układu przełącza tryb; w trybie Żyły tętnice blade |
+| Oddechowy: obszary, linie, znaczniki, zejście w głąb stosu | jest: punkt > linia > stos obszarów, pierwsze dotknięcie ≥ 70 px, następne głębiej, podpowiedź w opisie; złota obwódka, reszta przygaszona |
+| żyły: „Uchodzi do”, „Dopływy”, droga do serca, schemat ze strzałkami do pnia | jest; okruszki czytane od wybranej żyły do serca |
+| oddechowy: „Czynność”, „Naczynia”, numer segmentu | jest |
 | Rozwiń wszystko / Zwiń / rozwiń gałęzie jednego naczynia | jest (Zwiń = same pnie; Rozwiń = wszystkie drobiazgi i podpisy bez przybliżania) |
 | Podpisy / Numerki + legenda numerków | jest (legenda w zakładce „Tablica”, także na telefonie) |
 | Sprawdź się, z gałęzi, Odsłoń wszystkie, Od nowa, licznik, nazwy zasłonięte w schemacie | jest; licznik dotyczy całej tablicy, odsłonięte nazwy zbierają się na liście |

@@ -199,7 +199,7 @@ def naczynia():
     T = Tablica4('mozg', 'Mózgowie', H, 'gs', 'encephalon', 'od dołu, z boku i od strony przyśrodkowej')
     T.widok('podstawa', 'Podstawa mózgowia', 60, 20, 880, 850, 'od\xa0dołu; przód u\xa0góry, lewa strona ciała po\xa0prawej', (14, 52, 'l'))
     T.widok('bok', 'Półkula z boku', 20, 875, 480, 325, 'lewa; przód po\xa0lewej', (30, 1178, 'l'))
-    T.widok('prz', 'Półkula od przyśrodka', 500, 875, 480, 325, 'lewa; przód po\xa0prawej', (992, 886, 'p'))
+    T.widok('prz', 'Półkula od przyśrodka', 500, 875, 480, 325, 'lewa; przód po\xa0prawej', (1000, 864, 'p'))
     N = T.naczynie; F = {1: b, -1: bl}
     # ================= PODSTAWA
     W = dict(w='podstawa')

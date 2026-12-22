@@ -1,31 +1,35 @@
-# Osadzenie nowego atlasu (tętnice) w Serduszkarum
-**Najkrócej:** `bash A/silnik/wstaw_do_R.sh` – składa atlas, nakłada łatki, buduje `serduszkarum/site` i kopiuje pliki tablic do `site/atlas/`. Potem `python3 -I anatomium/build_hub.py` i publikacja. Nic nie trzeba robić ręcznie. Próba bez ruszania repozytorium: `python3 A/silnik/zloz_atlas.py --strona` → `A/proba_site/` (obejrzeć: `node A/silnik/serwer.js`, adres `/proba_site/index.html`).
+# Osadzenie nowego atlasu (tętnice, żyły, układ oddechowy) w Serduszkarum – stary atlas znika
+**Najkrócej:** `bash A/silnik/wstaw_do_R.sh` – składa atlas, nakłada łatki (stary atlas wypada z budowy), buduje `serduszkarum/site` i kopiuje pliki tablic do `site/atlas/`. Potem `python3 -I anatomium/build_hub.py` i publikacja (index.html + fonts.css + wszystkie pliki `atlas/*`).
+Z `USUN_STARY=1` skrypt dodatkowo kasuje źródła starego atlasu z repozytorium (`tools/app_mapa_tetnic.js`, `.css`, trzy pliki `app_mapa_*_layout.js`, katalog `serduszkarum/atlas`); lista: `USUN` w `latki.py`. Nic innego z nich nie korzysta (poziomy orientacyjne schematu są skopiowane do `A/silnik/linie.json`).
+Warstwa, która nie przeszła jeszcze kontroli, może zostać pominięta: `ATLAS_POMIN="reka.zyly nos" bash …`. Brakujące tablice i warstwy atlas omija sam: nie ma ich na listach, w okolicach, w przejściach ani w przyciskach notatek.
+Próba bez ruszania repozytorium: `python3 A/silnik/zloz_atlas.py --strona` → `A/proba_site/`; `node A/silnik/test_strony.js` = „WSZYSTKO OK”; podgląd: `node A/silnik/serwer.js`, adres `/proba_site/index.html`.
 
 ## Pliki silnika (A/silnik)
 | plik | co robi |
 |---|---|
-| `atlas.js`, `atlas.css` | rdzeń: jedna tablica, kamera, trafianie, wybór z drogą krwi, dobór napisów |
-| `app.js`, `app.css` | aplikacja: pasek, okolice i miniatury tablic, wyszukiwarka, okruszki, ster, opis, schemat, sprawdzian, numerki, stan |
-| `osadzenie.js` | rejestracja w stronie (`NAPP['mapa-tetnic']`), przejścia ze starym atlasem (Żyły/Oddechowy/Wszystko), karta w notatce, `data-atlas` |
-| `zloz_atlas.py` | tablice + silnik → `wyjscie/app_atlas2.js`, `.css`, `atlas/*` (JSON, dwa podkłady, miniatura), `dane.json`; bierze tylko gotowe tablice (JSON + oba podkłady) |
-| `angielski.py`, `en_dod.json` | angielski jak w `build_site.py` (en_terms → lacina), potem FIPAT; własne tłumaczenia z „~” (w opisie: „tłum. własne”) |
-| `latki.py`, `latki/*.patch` | zmiany w repozytorium (niżej) |
-| `serwer.js`, `app.html`, `proba.html`, `zrzut.js`, `seria.js` | podgląd i zrzuty |
-| `testy.js` | testy: PC 1440, tablet 820, telefon 390 i 320, łacina i angielski |
+| `atlas.js`, `atlas.css` | rdzeń: składanie warstw (`Atlas2.zloz`), kamera, trafianie (naczynia, sploty, obszary, linie, punkty), wybór z drogą krwi, dobór napisów, pasek przejść na telefonie |
+| `app.js`, `app.css` | aplikacja: cztery tryby, okolice i miniatury zależne od układu, wyszukiwarka po wszystkim, okruszki, ster, opis, schemat, sprawdzian, numerki, legenda, stan |
+| `osadzenie.js` | rejestracja w stronie (`NAPP['mapa-tetnic']`), karta w notatce, `data-atlas`, `zNazwy` (tytuł notatki → miejsce w atlasie; wyjątki w tabelach `TYT` i `TID`) |
+| `zloz_atlas.py` | tablice + silnik + drzewa żył i oddechowego → `wyjscie/app_atlas2.js`, `.css`, `atlas/*`, `dane.json`; bierze tylko gotowe warstwy |
+| `angielski.py`, `en_dod.json` | angielski: en_terms → lacina → FIPAT → własne tłumaczenia z „~” (w opisie „tłum. własne”) |
+| `latki.py`, `latki/*.patch`, `wstaw_do_R.sh` | zmiany w repozytorium |
+| `testy.js` (`--szybko`, `--jeden`), `test_strony.js` | testy: PC 1440, tablet 820, telefon 390 i 320, łacina i angielski, cztery tryby; osadzenie na stronie |
+| `serwer.js`, `app.html`, `proba.html`, `zrzut.js`, `seria.js` | podgląd i zrzuty (`app.html?t=reka&u=v&id=…&en=1`) |
 
-## Co zmieniają łatki
-1. `serduszkarum/tools/build_site.py` – `NOTE_APPS` może mieć kilka plików JS/CSS; nowy atlas (`app_atlas2.*`) stoi za starym.
-2. `serduszkarum/tools/template.html` – funkcja `ntAtl` i przycisk „W atlasie” przy tytułach notatek o tętnicach (`data-atlas`). Pominięcie tej łatki niczego nie psuje, znika tylko przycisk.
-3. `anatomium/build_hub.py` – kopiuje `serduszkarum/site/atlas/` do `out/serduszkarum/atlas/`. **Bez niej tablice się nie wczytają w Ciałku.**
+## Co zmieniają łatki (działają na stanie po etapie tętnic i sprzed niego)
+1. `serduszkarum/tools/build_site.py` – `NOTE_APPS`: tylko `app_atlas2.js` / `.css`; dane nadal `mapa_tetnic.json` (sprawdza je `check_mapa`), żyły i układ oddechowy wchodzą w `app_atlas2.js`.
+2. `serduszkarum/tools/template.html` – przycisk „W atlasie” przy tytułach notatek (jest od etapu tętnic, zmienia się tylko komentarz).
+3. `anatomium/build_hub.py` – kopiowanie `serduszkarum/site/atlas/` (jest od etapu tętnic).
 
 ## Jak to działa na stronie
-- Pliki tablic są doczytywane adresem **względnym** (`atlas/<tablica>.json`, `.tlo-1000.webp`, `.tlo-2000.webp`, `.min.webp`), tak jak `data.json` w Szpilkach – działa w ramce Ciałka. Przy publikacji trzeba dołączyć wszystkie pliki z `serduszkarum/atlas/`.
-- Zakładka „Atlas”, dyrektywa `@app mapa-tetnic` i `data-act="app"` działają bez zmian. Otwarcie na naczyniu: `NAPP['mapa-tetnic'].open('t-pachowa')`, `otworzAtlas('t-pachowa')` albo element z `data-atlas="t-pachowa"` (tablica: `data-atlas="tablica:reka"`).
-- Stary atlas zostaje w kodzie dla Żył, Oddechowego i „Wszystko”. „Tętnice” w starym atlasie albo wybór tętnicy z jego wyszukiwarki wraca do nowego. Gdy żyły i oddechowy będą gotowe: usunąć `app_mapa_tetnic.*` z `NOTE_APPS`, `mapa_zyl.json`/`mapa_odd.json` przejąć w `app.js`.
-- Pamięć: `naczyniarum:mapa-tetnic:v2` (wspólny; stare zapisy działają, pole `cam` starego atlasu zostaje), `…:a2` (tablica, kadr, zakładka, arkusz), `…:uklad` (ostatni układ), `…:schem` (schemat: pole `desktop` jak dotąd).
+- Pliki tablic doczytują się adresem względnym `atlas/…`: `<t>.json` (tętnice), `<t>.zyly.json`, `<t>.odd.json`, `<t>.tlo-1000.webp`, `.tlo-2000.webp`, `.min.webp`, `.min-z.webp` (miniatura żył).
+- Tryby: Tętnice / Żyły (tętnice blado, bez dotyku) / Oddechowy / Wszystko (tętnice i żyły żywe, wszystkie tablice). Zmiana trybu zostawia tablicę i kadr, a wybrane naczynie zamienia na to o tej samej nazwie w drugim układzie; gdy tablica nie ma danego układu – ostatnio oglądana w nim albo „Całość”. Wybór czegoś z innego układu (wyszukiwarka, odsyłacz) sam przełącza tryb.
+- Otwarcie: `otworzAtlas('z-udowa')`, `otworzAtlas('tablica:serce@v')` (v żyły, o oddechowy, all), `data-atlas="o-krtan"`.
+- Pamięć: `naczyniarum:mapa-tetnic:v2` (wspólny ze starym atlasem; stare zapisy, także z trybu Żyły i Oddechowy, wracają na miejsce), `…:a2` (tablica, kadr, zakładka, `u` tryb, `per` miejsce w każdym trybie), `…:schem`. Klucz `…:uklad` po starym atlasie jest czytany raz i usuwany.
 - Język: `isF()` strony (ŁAC/ANG, w Ciałku `cialko:lang`).
-- Po poprawkach w `data/mapa_tetnic.json` albo w tablicach wystarczy ponownie uruchomić `wstaw_do_R.sh`.
+- Po poprawkach w `data/mapa_*.json` albo w tablicach wystarczy ponownie uruchomić `wstaw_do_R.sh`.
 
-## Czego jeszcze pilnować przy składaniu
-- `node A/silnik/testy.js` = „WSZYSTKO OK”; `zloz_atlas.py` wypisuje „naczynia bez rysunku” – przy komplecie 28 tablic ma być 0, a „brak:” puste.
-- Żyły na tych samych podkładach: rdzeń rysuje `u:'v'` na niebiesko; dojdzie plik `<tablica>.zyly.json` i drugie drzewo.
+## Czego pilnować przy składaniu
+- `zloz_atlas.py` wypisuje: warstwy zaplanowane, których nie ma, i struktury bez rysunku (przy komplecie: „żadne” i 0), oraz nazwy bez angielskiego (ma być „żadnej”).
+- `node A/silnik/testy.js` = „WSZYSTKO OK” po komplecie tablic; potem `zloz_atlas.py --strona` i `test_strony.js`.
+- Nowy przycisk „W atlasie” dla tytułu notatki, który nie trafia sam: wpis w `TYT` (tablica) albo `TID` (id) w `osadzenie.js`; lista tytułów: `node A/silnik/test_strony.js -v`.

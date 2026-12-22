@@ -1,0 +1,262 @@
+[
+ {
+  "id": "z-splot-wiciowaty",
+  "pole": "s",
+  "jest": "531",
+  "ma_byc": "530",
+  "strona": "530"
+ },
+ {
+  "id": "z-biodrowa-wspolna-prawa",
+  "pole": "s",
+  "jest": "532",
+  "ma_byc": "530–531",
+  "strona": "530–531"
+ },
+ {
+  "id": "z-krzyzowa-posrodkowa",
+  "pole": "s",
+  "jest": "532",
+  "ma_byc": "531",
+  "strona": "531"
+ },
+ {
+  "id": "z-splot-krzyzowy",
+  "pole": "s",
+  "jest": "532, 535",
+  "ma_byc": "531, 534",
+  "strona": "531, 534"
+ },
+ {
+  "id": "z-biodrowa-wewnetrzna",
+  "pole": "s",
+  "jest": "532–536",
+  "ma_byc": "532–533",
+  "strona": "532–533"
+ },
+ {
+  "id": "z-bw--scienne",
+  "pole": "s",
+  "jest": "534",
+  "ma_byc": "533",
+  "strona": "533"
+ },
+ {
+  "id": "z-biodrowo-ledzwiowa",
+  "pole": "s",
+  "jest": "534, 535",
+  "ma_byc": "531, 533–534",
+  "strona": "531, 533–534"
+ },
+ {
+  "id": "z-krzyzowe-boczne",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534"
+ },
+ {
+  "id": "z-posladkowe-dolne",
+  "pole": "s",
+  "jest": "519, 535",
+  "ma_byc": "519, 534",
+  "strona": "519, 534"
+ },
+ {
+  "id": "z-posladkowe-gorne",
+  "pole": "s",
+  "jest": "517, 518",
+  "ma_byc": "517, 518, 534",
+  "strona": "517, 518, 534"
+ },
+ {
+  "id": "z-zaslonowe",
+  "pole": "s",
+  "jest": "533, 535",
+  "ma_byc": "532, 534",
+  "strona": "532, 534"
+ },
+ {
+  "id": "z-bw--trzewne",
+  "pole": "s",
+  "jest": "534, 535",
+  "ma_byc": "533, 534",
+  "strona": "533, 534"
+ },
+ {
+  "id": "z-sromowa-wewnetrzna",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534"
+ },
+ {
+  "id": "z-glebokie-pracia",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534"
+ },
+ {
+  "id": "z-opuszki-pracia",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534"
+ },
+ {
+  "id": "z-mosznowe-tylne",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534"
+ },
+ {
+  "id": "z-odbytnicze-dolne",
+  "pole": "s",
+  "jest": "535, 536",
+  "ma_byc": "534, 535",
+  "strona": "534, 535"
+ },
+ {
+  "id": "z-grzbietowa-pracia",
+  "pole": "s",
+  "jest": "535, 536",
+  "ma_byc": "534, 535",
+  "strona": "534, 535"
+ },
+ {
+  "id": "z-odbytnicze-srodkowe",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535"
+ },
+ {
+  "id": "z-splot-odbytniczy",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535"
+ },
+ {
+  "id": "z-pecherzowe",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535"
+ },
+ {
+  "id": "z-splot-pecherzowy",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535"
+ },
+ {
+  "id": "z-splot-sterczowy",
+  "pole": "s",
+  "jest": "536, 537",
+  "ma_byc": "535, 536",
+  "strona": "535, 536"
+ },
+ {
+  "id": "z-maciczne",
+  "pole": "s",
+  "jest": "537",
+  "ma_byc": "536",
+  "strona": "536"
+ },
+ {
+  "id": "z-splot-maciczny",
+  "pole": "s",
+  "jest": "537",
+  "ma_byc": "536",
+  "strona": "536"
+ },
+ {
+  "id": "z-splot-pochwowy",
+  "pole": "s",
+  "jest": "537",
+  "ma_byc": "536",
+  "strona": "536"
+ },
+ {
+  "id": "z-okalajaca-biodro-gleboka",
+  "pole": "s",
+  "jest": "533",
+  "ma_byc": "532",
+  "strona": "532"
+ },
+ {
+  "id": "z-nabrzuszna-dolna",
+  "pole": "s",
+  "jest": "533, 545",
+  "ma_byc": "532, 544",
+  "strona": "532, 544"
+ },
+ {
+  "id": "z-dzwigacza-jadra",
+  "pole": "s",
+  "jest": "533",
+  "ma_byc": "532",
+  "strona": "532"
+ },
+ {
+  "id": "z-nabrzuszna-powierzchowna",
+  "pole": "s",
+  "jest": "517, 545",
+  "ma_byc": "517, 544",
+  "strona": "517, 544"
+ },
+ {
+  "id": "z-grzbietowe-powierzchowne-pracia",
+  "pole": "s",
+  "jest": "517, 536",
+  "ma_byc": "517, 535",
+  "strona": "517, 535"
+ },
+ {
+  "id": "z-biodrowo-ledzwiowa",
+  "pole": "zesp",
+  "jest": [
+   "z-ledzwiowa-wstepujaca-lewa",
+   "z-okalajaca-biodro-gleboka"
+  ],
+  "ma_byc": [
+   "z-ledzwiowa-wstepujaca-lewa",
+   "z-okalajaca-biodro-gleboka",
+   "z-krzyzowe-boczne"
+  ],
+  "strona": "534"
+ },
+ {
+  "id": "z-posladkowe-gorne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-posladkowe-dolne"
+  ],
+  "strona": "518, 534"
+ },
+ {
+  "id": "z-posladkowe-dolne",
+  "pole": "zesp",
+  "jest": [
+   "z-przeszywajace-uda"
+  ],
+  "ma_byc": [
+   "z-przeszywajace-uda",
+   "z-posladkowe-gorne",
+   "z-okalajace-udo-przysrodkowe"
+  ],
+  "strona": "519"
+ },
+ {
+  "id": "z-splot-wiciowaty",
+  "pole": "rodzic (uwaga, nie zmiana)",
+  "jest": "tylko z-jadrowa-prawa",
+  "ma_byc": "splot jest po obu stronach; na tablicy pachwina (strona lewa) uchodzi do z-jadrowa-lewa",
+  "strona": "530"
+ }
+]

@@ -3,7 +3,10 @@
 <div id="a"></div><script src="atlas.js"></script><script>
 /* Podgląd jednej tablicy dla rysowników (bez paneli). Cała aplikacja: app.html.
    uruchom: node A/lib/podglad.js --serwer   → http://localhost:8756/silnik/proba.html?t=reka&id=luk-dloniowy-gleboki */
-const q=new URLSearchParams(location.search),j=u=>fetch(u).then(r=>{if(!r.ok)throw r.status;return r.json()});
-Promise.all([j('/dane/mapa_tetnic.json'),j('/tablice/spis.json').catch(()=>null)]).then(([d,s])=>{window.at=Atlas2(document.getElementById('a'),{drzewo:d.drzewo,spis:s,tablica:id=>j('/tablice/'+id+'.json'),obraz:n=>'/tablice/'+n,start:{tablica:q.get('t')||'reka',id:q.get('id')}});
+/* ?t=reka.zyly albo ?t=reka&u=z – żyły; ?u=o – oddechowy; ?u=w – wszystko; nowa tablica (zatoki, nos) sama wybiera swój układ. */
+const q=new URLSearchParams(location.search),j=u=>fetch(u).then(r=>{if(!r.ok)throw r.status;return r.json()}),nic=()=>null;let [t0,kk]=(q.get('t')||'reka').split('.'),u0=q.get('u')||{zyly:'z',odd:'o'}[kk]||'';
+const war=id=>Promise.all([['t',''],['z','.zyly'],['o','.odd']].map(([u,e])=>j('/tablice/'+id+e+'.json').then(d=>[u,d],nic))).then(L=>Object.fromEntries(L.filter(Boolean)));
+Promise.all([j('/dane/mapa_tetnic.json'),j('/dane/mapa_zyl.json'),j('/dane/mapa_odd.json'),j('/tablice/spis.json').catch(nic),war(t0)]).then(([t,z,o,s,w])=>{if(!u0)u0='tzo'.split('').find(u=>w[u])||'t';
+window.at=Atlas2(document.getElementById('a'),{...Atlas2.drzewa([['t',t.drzewo],['z',z.drzewo],['o',o.drzewo]]),spis:s,jest:t=>!s||u0==='w'||!s.tablice[t]||!s.tablice[t].u||s.tablice[t].u.includes(u0),tablica:async id=>Atlas2.zloz(await war(id),u0),obraz:n=>'/tablice/'+n,start:{tablica:t0,id:q.get('id')}});
 at.brakTablicy=(t,i)=>{document.title='BRAK TABLICY '+t}});
 </script></html>

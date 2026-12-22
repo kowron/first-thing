@@ -89,8 +89,8 @@ def podklad():
 
 def naczynia():
     T = Tablica('krezkowe', 'Tętnice krezkowe', H, 'brzuch', 'aa. mesentericae superior et inferior', 'jelita od przodu')
-    T.widok('gorna', 'T. krezkowa górna', 0, 30, 575, 820, 'od przodu; okrężnica poprzeczna w górze, jelito cienkie odłożone na lewą stronę ciała', (250, 806, 'l'))
-    T.widok('dolna', 'T. krezkowa dolna', 580, 30, 420, 830, 'od przodu; jelito cienkie usunięte', (800, 806, 'l'))
+    T.widok('gorna', 'Naczynia krezkowe górne', 0, 30, 575, 820, 'od przodu; okrężnica poprzeczna w górze, jelito cienkie odłożone na lewą stronę ciała', (250, 806, 'l'))
+    T.widok('dolna', 'Naczynia krezkowe dolne', 580, 30, 420, 830, 'od przodu; jelito cienkie usunięte', (800, 806, 'l'))
     def wn(w):
         def N(i, q, r, **kw): return T.naczynie(i, q, r, **{**dict(z=6, w=w), **kw})
         return N
