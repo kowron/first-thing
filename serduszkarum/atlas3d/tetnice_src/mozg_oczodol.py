@@ -7,7 +7,7 @@ def oko(az, el, R_): a, e = np.radians([az, el]); return GO+R_*np.array([np.sin(
 kr = lambda P, k=1.: lagodz(krzywa(P, .8), 34., .8, 1.)
 # pień: pod n. wzrokowym w kanale, bocznie od nerwu, nad nerwem pod m. prostym górnym, ściana przyśrodkowa pod m. skośnym górnym, do bloczka
 dod(OC, kr([SI((14, -112.9, 1527.2)), (13.6, -115.4, 1527.4), (14.6, -118.8, 1527.2), (16.8, -122, 1526.7), (19.6, -124.8, 1526.4), (21.8, -127.4, 1526.9), (22.5, -129.9, 1527.9), (21.1, -132.2, 1528.4), (18.7, -133.9, 1528.5), (16.5, -136.1, 1527.9), (14.6, -139.6, 1527), (13.4, -144, 1527.2), (13.2, -149, 1528), (13.3, -154, 1529), (13.8, -159, 1530), (14.8, -162.8, 1530.3), (15.3, -164.8, 1530.2)]),
-    [.85, .82, .8, .78, .75, .7, .65, .6, .55], w_kosci=True, krok=1.2, widok=[35, 62], p=2)
+    [.85, .82, .8, .78, .75, .7, .65, .6, .55], w_kosci=True, krok=1.2, widok=[28, 48], p=2)
 Z_ = lambda p: na(OC, p)
 # t. środkowa siatkówki: pierwsza gałąź, wnika od dołu w n. wzrokowy ok. 1 cm za gałką; na dnie oka cztery gałązki
 CR = 't-srodkowa-siatkowki'; TZ = oko(178, 21, 11.2)

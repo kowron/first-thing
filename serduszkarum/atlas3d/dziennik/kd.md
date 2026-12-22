@@ -6,3 +6,8 @@
 - 21:23 tetnice_src/kd.py działa: 56/56 id, 164 naczynia; teraz kontrola i podgląd
 - 21:25 kontrola: tetnice_src/kd_kontrola.py (prawdziwe kości), podgląd: tetnice_src/kd_pod.sh; obejrzane kolano i pachwina – dobre, poprawiam drobiazgi
 - 21:26 druga runda poprawek (podkolanowa na m. podkolanowym, sieć piętowa, krzyż na tyle uda, palce bez falowania); oglądam udo z mięśniami i stopę
+- 21:27 udo z mięśniami: rozwór ścięgnisty, przeszywające i zespolenie krzyżowe wyglądają świetnie; sprawdzam przekrojami podudzie i stopę
+- 21:27 próba w prawdziwym silniku: dane robocze tworzone przez tetnice_src/_kd_zloz.py, usunięte po próbie
+- 21:29 w silniku wygląda świetnie; wygładzone śródstopie; ostatni przegląd rozwiniętych sieci
+- 21:32 USTALENIA dopisane (styki dla miednicy, błąd silnika przy bezRuchu); zostaje raport
+- 21:33 KONIEC: 56/56 id, 181 naczyń, raport raporty/kd.md

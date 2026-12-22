@@ -5,7 +5,7 @@
       __defProp(target, name, { get: all[name], enumerable: true });
   };
 
-  // ../node_modules/three/build/three.module.js
+  // node_modules/three/build/three.module.js
   var three_module_exports = {};
   __export(three_module_exports, {
     ACESFilmicToneMapping: () => ACESFilmicToneMapping,
@@ -453,7 +453,7 @@
     warnOnce: () => warnOnce
   });
 
-  // ../node_modules/three/build/three.core.js
+  // node_modules/three/build/three.core.js
   var REVISION = "188";
   var MOUSE = { LEFT: 0, MIDDLE: 1, RIGHT: 2, ROTATE: 0, DOLLY: 1, PAN: 2 };
   var TOUCH = { ROTATE: 0, PAN: 1, DOLLY_PAN: 2, DOLLY_ROTATE: 3 };
@@ -33001,7 +33001,7 @@
     }
   }
 
-  // ../node_modules/three/build/three.module.js
+  // node_modules/three/build/three.module.js
   function WebGLAnimation() {
     let context = null;
     let isAnimating = false;
@@ -44693,7 +44693,7 @@ void main() {
     }
   };
 
-  // dekoder.js
+  // cialo/dekoder.js
   var bajty = (b) => {
     if (Uint8Array.fromBase64) return Uint8Array.fromBase64(b);
     const s = atob(b), u = new Uint8Array(s.length);
@@ -45064,7 +45064,7 @@ void main() {
     return { pak: j.pak, n: nv, poz, nor, ao, go, kr, wl, nr, idx, obiekty };
   }
 
-  // materialy.js
+  // cialo/materialy.js
   function geometria(T, d) {
     const g = new T.BufferGeometry(), n = d.n, N = new Int16Array(n * 4), S = new Uint8Array(n * 4), R = new Uint16Array(n * 2);
     for (let i = 0; i < n; i++) {
@@ -45464,7 +45464,7 @@ void main(){
     return M;
   }
 
-  // strona/strona.js
+  // cialo/strona/strona.js
   function rury(T, M, L2) {
     const V = [], N = [], I = [];
     for (const [os, r] of L2) {

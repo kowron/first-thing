@@ -12,7 +12,7 @@ mz(DP, 0, B_(1510.4), [(3.2, -89.6, 1508.6), (7.4, -87.2, 1506.6), (11.4, -83.4,
 mz(DP, 1, na(DP, (26, -67.5, 1507.6)), [], MD, [(28, -62, 1501), (26, -54, 1493)], (.5, .42, .35), od=DP); mz(DP, 2, na(DP, (33, -61, 1503)), [], MD, [(41, -56, 1507), (49, -46, 1508)], (.45, .4, .35), od=DP)
 # t. błędnika: z t. dolnej przedniej, z n. przedsionkowo-ślimakowym do przewodu słuchowego wewnętrznego (otwór ≈ 23, −78, 1508,5)
 dod(BL, [na(DP, (21, -71.2, 1508.8)), (21.8, -74.2, 1509), (23.4, -77.6, 1508.8), (26.4, -80.6, 1508.6), (29.4, -82.6, 1508.4)], (.45, .4, .35), od=DP, w_kosci=True, p=3, widok=[150, 20])
-dod(BL, [OS[BL, 0][-3], (30.2, -85, 1507.8), (32, -86.6, 1506.8), (33.4, -86, 1505.6), (32.8, -84.8, 1505)], (.35, .35), 1, od=BL, w_kosci=True, p=4); dod(BL, [OS[BL, 0][-2], (32, -81.6, 1509.2), (35, -80.4, 1509.8), (37.4, -78.6, 1509)], (.35, .35), 2, od=BL, w_kosci=True, p=4)
+dod(BL, [OS[BL, 0][-3], (30, -84.6, 1507.6), (31.6, -86.4, 1506.4), (33.6, -86.8, 1505.4), (35, -85.8, 1504.6)], (.35, .35), 1, od=BL, w_kosci=True, p=4); dod(BL, [OS[BL, 0][-2], (32, -81.6, 1509.2), (35, -80.4, 1509.8), (37.4, -78.6, 1509)], (.35, .35), 2, od=BL, w_kosci=True, p=4)
 # t. dolna tylna: najsilniejsza gałąź kręgowej; dokoła rdzenia przedłużonego między korzeniami X i XI, pętla przy migdałku, gałąź przyśrodkowa i boczna
 VD = na(KR, (12.7, -67, 1493.8))
 mz(DT, 0, VD, [(14.6, -64.6, 1496), (14.4, -60.4, 1497.4), (12.2, -57, 1495), (10.4, -55, 1490.6), (9.6, -51.4, 1487.2), (9.4, -46.4, 1487)], MD, [(9, -41, 1490), (7, -30, 1495), (6, -20, 1506), (8, -13, 1516)], (1.05, 1., .95, .85, .7, .55, .38), widok=[150, -20])
@@ -23,4 +23,4 @@ for q, (i, a, n, M) in enumerate([(GM, 0, 2, MG), (GM, 1, 3, MG), (GM, 3, 2, MG)
 # gałęzie do mostu: 5 par, pod kątem prostym, po powierzchni mostu
 MO = Mapa(['most'], (0, -76, 1516.5), (0, -1, 0), dal=40, st=2.5, sig=3, moc=.2, amax=110)
 for i, (z, dl) in enumerate([(1512, 42), (1514.6, 62), (1517.4, 48), (1520.4, 78), (1523.2, 55)]):
-    s = B_(z); w = np.radians(np.linspace(9, dl, 9)); zz = z+np.array([0, .3, .5, .4, .2, .1, .3, .6, .9])*(1 if i % 2 else -1)-np.linspace(0, .9, 9); P = MO.poloz(np.stack([20*np.sin(w), -76-20*np.cos(w), 1516.5+(zz-1516.5)*20/np.hypot(20, 0)], 1), .25); dod(GP, np.vstack([[s], [(1.6, (s[1]+P[0, 1])/2-.4, z)], P]), (.45, .35), i+1, p=3 if i in(1, 3) else 4, krok=1.2, **(dict(widok=[20, -25]) if i == 1 else {}))
+    s = B_(z); w = np.radians(np.linspace(9, dl, 9)); zz = z+np.array([0, .3, .5, .4, .2, .1, .3, .6, .9])*(1 if i % 2 else -1)-np.linspace(0, .9, 9); P = MO.poloz(np.stack([20*np.sin(w), -76-20*np.cos(w), 1516.5+(zz-1516.5)*20/np.hypot(20, 0)], 1), .25); dod(GP, lagodz(np.vstack([[s], [(1.7, (s[1]+P[0, 1])/2-.3, z)], P[1:]]), 30, .8), (.45, .35), i+1, p=3 if i in(1, 3) else 4, krok=1.2, **(dict(widok=[20, -25]) if i == 1 else {}))

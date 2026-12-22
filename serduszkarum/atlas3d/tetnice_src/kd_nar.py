@@ -13,6 +13,7 @@ SRO = ['Left %s metatarsal bone' % a for a in 'first second third fourth fifth'.
 PALN = ['big toe', 'second toe', 'third toe', 'fourth toe', 'little toe']; CZL = ['re:^(Proximal|Middle|Distal) phalanx of left (big|second|third|fourth|little) toe$']
 KS = Pow(STEP+SRO, lekko=5000); KG = Pow(STEP+SRO+CZL+['re:^Left (tibia|fibula)$'], lekko=5000); KSK = Pow(STEP+['re:^Left (tibia|fibula)$'], lekko=9000); SKORA = Pow(['Skin'])
 def nad(P, S, o=1.4, krok=2.): return po_powierzchni(rowno(krzywa(P, 1.), krok), S, o)
+def miekko(P, s=2.2): return gladz(gladz(P, None, s), None, s)
 def pod_skora(P, K, m=1.3, n=16):
     """punkty poza skórą albo bliżej niż m od niej przesuwa po 0,5 mm ku kościom K"""
     P = np.array(P, float); ruszone = False

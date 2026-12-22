@@ -14,17 +14,17 @@ T = dict(gladka=False)
 BZ = R.dodaj('t-biodrowa-zewnetrzna', o_bz, r=(4.8, 4.6), p=1, zr='baza', widok=[12, 8], **T)
 UD = R.dodaj('t-udowa', o_ud, r=(4.6, 4.4, 4.2, 4., 3.8), p=1, zr='baza', widok=[8, 0], **T)
 PK = R.dodaj('t-podkolanowa', o_pk, r=(3.8, 3.5, 3.4, 3.1), p=1, zr='baza', widok=[180, 0], **T)
-PT = R.dodaj('t-piszczelowa-tylna', o_pt, r=(2.9, 2.5, 2.3, 2.1, 1.9), p=1, widok=[190, 0], **T)
-PB = R.dodaj('t-podeszwowa-boczna', o_pb, r=(1.6, 1.5, 1.35), p=2, widok=[180, -70], **T)
-LP = R.dodaj('luk-podeszwowy', o_lp, r=(1.3, 1.1, 1.), p=2, widok=[180, -75], **T)
+PT = R.dodaj('t-piszczelowa-tylna', o_pt, r=(3.05, 2.6, 2.4, 2.1, 1.9), p=1, widok=[190, 0], **T)
+PB = R.dodaj('t-podeszwowa-boczna', o_pb, r=(1.85, 1.6, 1.5, 1.35), p=2, widok=[180, -70], **T)
+LP = R.dodaj('luk-podeszwowy', o_lp, r=(1.35, 1.1, 1.), p=2, widok=[180, -75], **T)
 # ═════════ t. piszczelowa przednia (górny otwór błony międzykostnej → przednia powierzchnia błony → kość piszczelowa) → grzbietowa stopy → grzbietowa I śródstopia
 PP_ = [(86.5, -64.5, 306), (91, -69.5, 303.5), (96, -74, 300), (99.8, -77.3, 293), (98.8, -77.4, 275), (98.7, -78.7, 250), (97, -79.7, 210), (93.7, -77.7, 170), (91.4, -75.7, 130), (89.8, -75, 90), (90.3, -78.5, 60), (90.7, -85.5, 30), (87.5, -96, 11)]
 GS_ = [(87.5, -96, 11)]+ST((-6.5, 64, .8), (-9.5, 70, -4.8), (-11.5, 82, -10.3), (-12.8, 92, -14.6), (-12.7, 99.5, -20.5))
 G1_ = ST((-12.7, 99.5, -20.5), (-11.9, 106, -26.8), (-12.3, 118, -33.6), (-12.9, 130, -44), (-13, 140, -51.5))
 o_pp, o_gs, o_g1 = lancuch(PP_, GS_, G1_)
 PPR = R.dodaj('t-piszczelowa-przednia', o_pp, r=(2.4, 2.2, 2.1, 1.9), p=1, widok=[30, 0], **T)
-GS = R.dodaj('t-grzbietowa-stopy', o_gs, r=(1.85, 1.6, 1.35), p=2, zr='baza', widok=[15, 45], **T)
-G1 = R.dodaj('t-grzbietowa-i-srodstopia', o_g1, r=(1., .8), p=3, widok=[15, 50], **T)
+GS = R.dodaj('t-grzbietowa-stopy', o_gs, r=(1.9, 1.6, 1.35), p=2, zr='baza', widok=[15, 45], **T)
+G1 = R.dodaj('t-grzbietowa-i-srodstopia', o_g1, r=(1.3, 1., .9, .8), p=3, widok=[15, 50], **T)
 R.dodaj('g-podeszwowa-gleboka', ST((-12.7, 99.5, -20.5), (-12.2, 103, -26), (-11.8, 103.4, -32), (-11.2, 101.3, -38.5)), r=(1.15, 1.), p=3, zr='baza', widok=[60, 10])
 
 # ═════════ gałęzie t. biodrowej zewnętrznej
@@ -191,7 +191,7 @@ GM = {}
 for n, lk in [(1, 97), (2, 94), (3, 88)]:
     w0 = sr(n, lk+9)[0]; s = LU[np.argmin(abs((LU-C0)@W_-w0))]; P = [s]
     for l in ((107, 117, 128, 138) if n < 3 else (97, 106, 115, 124)): w, g, d = sr(n, l); P.append(st(w, l, g-(1.8 if l < 110 else 2.6)))
-    GM[n] = R.dodaj('tt-grzbietowe-srodstopia', nad(P+[RG[n]], KS, 1., 1.5), r=(.85, .65), cz=n+1, p=3, widok=[25, 55])
+    GM[n] = R.dodaj('tt-grzbietowe-srodstopia', miekko(nad(P+[RG[n]], KS, 1., 1.5)), r=(.85, .65), cz=n+1, p=3, widok=[25, 55])
 rG = (.6, .5, .35)
 def grzb(i, bok): k = PP[i]; m = PS[i] or PD[i]; return k.bok(bok, -.65, 1.2)+[m.p(.12, bok*.85, -.85, 1.1), m.p(.4, bok*.55, -1., 1.1)]
 cz = 1
@@ -204,13 +204,13 @@ for n in (1, 2, 3):
 R.dodaj('tt-grzbietowe-palcow-stopy', pod_skora(krzywa([na(BS, koniec5)]+[MT[4].p(t, 1, -.45, 1.5) for t in (.35, .6, .85)]+grzb(4, 1), 1.5), KG, 1.3), r=(.5, .35), cz=10, od='t-boczna-stepu', **galaz_g)
 
 # ═════════ podeszwa
-PM = R.dodaj('t-podeszwowa-przysrodkowa', [PT[-1]]+ST((-28.6, 25, -32), (-26.5, 33.5, -38.5), (-24.5, 45, -42.8), (-23.6, 56, -44.3), (-23.4, 64, -45)), r=(1.35, 1.2), p=2, zr='baza', widok=[-150, -55])
+PM = R.dodaj('t-podeszwowa-przysrodkowa', [PT[-1]]+ST((-28.6, 25, -32), (-26.5, 33.5, -38.5), (-24.5, 45, -42.8), (-23.6, 56, -44.3), (-23.4, 64, -45)), r=(1.75, 1.4, 1.3, 1.25), p=2, zr='baza', widok=[-150, -55])
 SP = R.dodaj('t-podeszwowa-przysrodkowa--g-powierzchowna', pod_skora(nad([PM[-1]]+ST((-26.5, 69, -41.8), (-31.5, 75.5, -41.2), (-35, 84, -43.3), (-36, 96, -46), (-36.8, 108, -49.5), (-37.5, 120, -54), (-38, 132, -58.5), (-37.2, 142, -62), (-36, 150, -64.5)), KS, 1.5), KS, 1.6), r=(.85, .45), p=3, zr='baza', widok=[-110, -25])
 PG = R.dodaj('t-podeszwowa-przysrodkowa--g-gleboka', [PM[-1]]+ST((-20.5, 72, -47.6), (-19, 82, -50), (-18.8, 94, -53.2), (-19.8, 106, -57), (-21, 118, -62), (-22.5, 128, -67)), r=(1.1, .95), p=3, widok=[180, -75])
 lad = dict(widok=[185, -80])
 MP = {}
-for n, (l0, P) in enumerate([(None, [(-11.3, 108, -42.5), (-12, 118, -47.6), (-12.8, 129, -56), (-13.4, 137.5, -61.8)]), (2.3, [(3, 109, -45), (4, 118, -48), (3.8, 129, -54.7), (2.9, 138, -61)]), (8.5, [(12, 105, -52), (14, 115, -54.6), (14.6, 125, -57.5), (15, 133, -62.6)]), (13.2, [(18, 98, -56.8), (21, 108, -60), (24, 117, -63), (26.6, 124.5, -66)])]):
-    s = LP[-1] if l0 is None else LP[np.argmin(abs((LP-C0)@W_-l0))]; MP[n] = R.dodaj('tt-podeszwowe-srodstopia', nad([s]+ST(*P)+[RP[n]], KS, 1.1, 1.5), r=(.95, .8), cz=n+1, p=3, zr='baza', **lad)
+for n, (l0, P) in enumerate([(None, [(-11.3, 108, -42.5), (-12, 118, -47.6), (-12.8, 129, -56), (-13.4, 137.5, -61.8)]), (2.3, [(3, 109, -45), (4, 118, -48), (3.8, 129, -54.7), (2.9, 138, -61)]), (8.5, [(12, 105, -52), (14, 115, -54.6), (14.6, 125, -57.5), (15, 133, -62.6)]), (13.2, [(18, 98, -56.8), (20.8, 108, -59), (23.6, 117, -60.8), (26, 124, -62.8)])]):
+    s = LP[-1] if l0 is None else LP[np.argmin(abs((LP-C0)@W_-l0))]; MP[n] = R.dodaj('tt-podeszwowe-srodstopia', miekko(nad([s]+ST(*P)+[RP[n]], KS, 1.1, 1.5)), r=(.95, .8), cz=n+1, p=3, zr='baza', **lad)
 galaz('t-podeszwowa-przysrodkowa--g-gleboka', PG, st(-22.5, 128, -67), [st(-18.5, 134.5, -68.6), na(MP[0], st(-13.4, 139, -63))], (.75, .65), 1)
 def pods(i, bok):
     """bok palca od strony podeszwowej aż na środek opuszki (obie tętnice palca zespalają się tam)"""

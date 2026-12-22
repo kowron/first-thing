@@ -24,7 +24,9 @@ class Mapa:
     def __init__(s, q, c, d0, gora=(0, 0, 1), amax=95, emax=75, st=1.2, dal=150, sig=5., moc=.55):
         s.c = np.array(c, float); s.d = j_(d0); g = np.array(gora, float); s.u = j_(g-s.d*g.dot(s.d)); s.b = np.cross(s.u, s.d); s.st, s.am, s.em = st, amax, emax
         s.A = np.arange(-amax, amax+.1, st); s.E = np.arange(-emax, emax+.1, st); a, e = np.meshgrid(np.radians(s.A), np.radians(s.E), indexing='ij'); D = s.kier(a.ravel(), e.ravel())
-        m = trimesh.Trimesh(*cialo(*q), process=False); p, i, _ = m.ray.intersects_location(s.c+D*dal, -D, multiple_hits=False); R = np.full(len(D), np.nan); R[i] = np.linalg.norm(p-s.c, axis=1); R[R > dal-1] = np.nan; R = R.reshape(a.shape); s.ok = np.isfinite(R)
+        def prom(q, z):
+            v, t = cialo(*q); m = trimesh.Trimesh(v*[z, 1, 1], t, process=False); p, i, _ = m.ray.intersects_location(s.c+D*dal, -D, multiple_hits=False); R = np.full(len(D), np.nan); R[i] = np.linalg.norm(p-s.c, axis=1); R[R > dal-1] = np.nan; return R.reshape(a.shape)
+        R = prom(q, 1); Rp = prom([x.replace(':L', ':P') for x in q], -1); R = np.where(np.isfinite(Rp) & (Rp > R), np.minimum(Rp, R+1.3), R); s.ok = np.isfinite(R)      # prawa strona bazy bywa o ok. 1 mm szersza, a prawe naczynia są lustrem lewych
         ix = distance_transform_edt(~s.ok, return_distances=False, return_indices=True); s.R = R[tuple(ix)]; W = gaussian_filter(s.ok.astype(float), sig)+1e-6; v = np.where(s.ok, s.R-gaussian_filter(np.where(s.ok, s.R, 0), sig)/W, 0); s.dol = v
         z = max(3, int(round(4/st))|1); s.Rg = gaussian_filter(grey_closing(s.R, (z, z)), 1.2/st)            # powierzchnia z przymkniętymi najwęższymi szczelinami – na niej leżą naczynia
         P = s.c+D*s.R.reshape(-1, 1); n, k = s.ok.shape; N = np.arange(n*k).reshape(n, k); f = np.clip(np.exp(moc*v), .3, 4).ravel(); I, J, WW = [], [], []
