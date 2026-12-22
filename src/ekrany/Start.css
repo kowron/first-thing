@@ -273,9 +273,10 @@
     --wciecie: var(--margines);
   }
 
+  /* Na dole ekranu wystają karty, więc od razu widać, że pod grą jest druga połowa: fiszki. */
   .start__pol--wzor {
-    height: calc(100svh - var(--wysokosc-paska) - var(--wysokosc-dolnego));
-    min-height: 520px;
+    height: calc(100svh - var(--wysokosc-paska) - var(--wysokosc-dolnego) - 84px);
+    min-height: 500px;
     max-height: 760px;
   }
 
@@ -337,5 +338,17 @@
   .start__karta--3,
   .start__karta--3:hover {
     transform: translateX(16%) rotate(4deg);
+  }
+}
+
+/* Wąski telefon: oba przyciski zostają w jednym wierszu. */
+@media (max-width: 385px) {
+  .start__akcje {
+    gap: 8px;
+  }
+
+  .start__akcje .przycisk {
+    padding-inline: 6px;
+    font-size: 1rem;
   }
 }

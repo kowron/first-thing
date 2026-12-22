@@ -44,7 +44,7 @@ Nauka to chwila, w której lustra się rozsuwają i widać tkankę.
 - **Zdjęcie** to prawda. Wszędzie, gdzie się rozpoznaje albo uczy (gra, atlas, fiszka ze zdjęciem),
   jest całe i nieodbite.
 - **Otwarcie luster**: wzór ustępuje falą od środka i zostaje prawdziwe zdjęcie. Na Starcie robi to
-  przycisk „Otwórz lustra”, w grze każde nowe pytanie (ok. 1 s; odpowiadać można od razu).
+  przycisk „Pokaż zdjęcie”, w grze każde nowe pytanie (ok. 1 s; odpowiadać można od razu).
 - **Postęp to liczba luster**: preparat nieznany jest pełnym wzorem, na poziomie 1 ma trzy lustra, na
   poziomie 2 jedno, a opanowany to samo zdjęcie (`SzkielkoPreparatu`). Obok zawsze stoi liczba,
   słowo albo miernik, więc wzór nigdy nie jest jedyną informacją.
@@ -140,25 +140,25 @@ Nieznany adres pokazuje Start. Nawigację opisuje sekcja 3 („Układ i nawigacj
 
 Jedna scena z dwóch równych połów (na telefonie i tablecie w pionie jedna pod drugą):
 
-1. **Rozpoznawanie**: żywy kalejdoskop z prawdziwego zdjęcia i zdanie, które mówi, co widać („To jest
-   nerka.”). „Otwórz lustra” (albo kliknięcie wzoru) odsłania zdjęcie z nazwą i linkiem do atlasu,
-   „Następny wzór” kręci dalej. „Zacznij rundę” (od razu, z zapisanymi ustawieniami) i „Ustaw rundę”.
+1. **Rozpoznawanie**: żywy kalejdoskop z prawdziwego zdjęcia, pytanie „Co to za tkanka?” i jedno zdanie
+   o grze. „Pokaż zdjęcie” (albo kliknięcie wzoru) odsłania zdjęcie, odpowiedź („To jest nerka.”), nazwę
+   i link do atlasu; „Następny preparat” wraca do wzoru. „Zagraj: 10 pytań” (od razu, z zapisanymi
+   ustawieniami) i „Wybierz temat”. Na telefonie pod spodem wystają karty drugiej połowy.
    Pierwsze wejście pokazuje nerkę, następne losowy preparat.
 2. **Fiszki**: trzy karty na stole; wierzchnia to następna krótka karta z talii do nauki (pytanie do
    70, odpowiedź do 90 znaków, bo tyle mieści się na niej także na telefonie), można ją odwrócić
-   kliknięciem, spacją albo Enterem. „Zacznij naukę” / „Ucz się dalej” i „Wszystkie talie”.
+   kliknięciem, spacją albo Enterem. „Zacznij poziom 1” (od razu nauka) i „Wybierz rozdział”.
    W niskim oknie laptopa karty stoją obok tekstu, a nie nad nim.
 3. Pod spodem **wstęga 33 szkiełek**, po jednym na preparat, zdanie z liczbami i „Zobacz postęp”.
 
 ### 4.2 Rozpoznawanie (`/rozpoznawanie`)
 
 - „Twoja runda”: tryb („Wybór z 4” / „Wpisuję nazwę”), długość (10 / 20 / wszystkie), opis
-  rundy słowami, **„Zacznij rundę”** i „Powtórz błędy” z licznikiem (nieaktywne, gdy nie ma
-  błędów).
+  rundy słowami, **„Zacznij rundę”** i „Powtórz błędy” z licznikiem (tylko gdy są błędy).
 - „Z których ćwiczeń?”: osiem szkiełek-przełączników (`aria-pressed`), każde z rozetą z preparatu
   tego ćwiczenia, numerem, tytułem i liczbą preparatów. Bez zaznaczenia pytania są ze wszystkich
-  ćwiczeń; po zaznaczeniu reszta blednie. „Wyczyść wybór”. Na telefonie przy zaznaczeniu u dołu
-  pojawia się pasek z „Zacznij rundę”.
+  ćwiczeń; po zaznaczeniu reszta blednie. „Wyczyść wybór”. Na telefonie u dołu
+  zawsze jest pasek z opisem rundy i „Zacznij rundę”, więc panel nie powtarza przycisku.
 
 ### 4.3 Gra (`/gra`)
 
@@ -228,16 +228,18 @@ Startu. Materiał jest podzielony na kolokwia, w nich na rozdziały, a w rozdzia
 
 ### 5.1 Lista talii (`/fiszki`)
 
-- Na górze talia do nauki rozłożona w wachlarz: „Ostatnio” (albo „Na początek”), nazwa, stan
-  i „Ucz się dalej” / „Zacznij naukę”. To talia, w której ostatnio zaznaczono kartę (także całe
+- Na górze talia do nauki rozłożona w wachlarz: „Teraz” (albo „Na początek”), nazwa,
+  ścieżka poziomów (`SciezkaPoziomow`: umiane z ptaszkiem, następny pełny) i główny przycisk
+  „Zacznij poziom N” / „Dokończ poziom N”, który od razu otwiera naukę. Krok wybiera `nastepnyKrok`
+  (`src/fiszki/krok.ts`): pierwszy zaczęty i nieskończony poziom, inaczej pierwszy nieskończony. To talia, w której ostatnio zaznaczono kartę (także całe
   kolokwium), o ile nie jest cała umiana; inaczej pierwsza po kolei z kartami do nauki.
-- „Kolokwia”, „Pozostałe”, „Zdjęcia”: przyciski, które przewijają do części listy.
+- „Kolokwia”, „Inne rozdziały”, „Preparaty”: przyciski, które przewijają do części listy.
 - **„Pytania do kolokwiów”**: kreska spina rozdziały jednego kolokwium. Rozdział to rewers z numerem,
-  tytuł i „umiesz 47 z 171, do powtórki 3” z paskiem (przed pierwszą nauką sama liczba kart). Gdy
-  kolokwium ma więcej niż jeden rozdział, obok jest „Całe naraz”. Kolokwium, którego rozdziały nie
+  „Rozdz. 5”, tytuł i „umiesz 47 z 171, do powtórki 3” z paskiem (przed pierwszą nauką sama liczba kart). Gdy
+  kolokwium ma więcej niż jeden rozdział, obok jest „Całe kolokwium”. Kolokwium, którego rozdziały nie
   mają jeszcze kart, pokazuje „Brak fiszek”.
 - **„Pozostałe rozdziały”**: rozdziały bez kolokwium, według numerów, w tej samej siatce.
-- **„Zdjęcia preparatów”**: talie ćwiczeń 1–8 leżą awersem do góry, jak asy.
+- **„Preparaty na fiszkach”**: talie ćwiczeń 1–8 leżą awersem do góry, jak asy.
 - Siatka ma 7 kolumn (od 1300 px), 5, 4, a na telefonie 3, więc 23 rozdziały widać w kilku ekranach.
   Rozdział bez kart nigdzie się nie pokazuje.
 
@@ -245,22 +247,23 @@ Startu. Materiał jest podzielony na kolokwia, w nich na rozdziały, a w rozdzia
 
 Ten sam widok (`FiszkiRozdzial`), zwykła strona z nawigacją:
 
-- „← Wszystkie talie”, okładka (kolokwium: okładki jego rozdziałów), tytuł, skąd jest („Kolokwium 3,
+- „← Wszystkie rozdziały”, okładka (kolokwium: okładki jego rozdziałów), tytuł, skąd jest („Kolokwium 3,
   rozdz. 5 Junqueiry”; nazwa kolokwium prowadzi do nauki całości), liczba kart i ile umiesz.
-- „Zacznij naukę” / „Ucz się dalej” (kolokwium: „Ucz się całego kolokwium”), „Powtórz „jeszcze nie””
+- Ścieżka poziomów i ten sam główny przycisk co na liście („Zacznij poziom 1”), „Powtórz „jeszcze nie””
   z licznikiem (tylko gdy są takie karty), wyłącznik „Tylko kliniczne (N)” (w adresie
   `?kliniczne=1`; zmienia liczby na stronie i zakres każdej nauki).
-- Kolokwium ma część „Jeden rozdział” z osobnymi taliami.
-- „Poziomy” idą od ogółu do szczegółu i leżą jak kolumna w **pasjansie**: każda karta na poprzedniej,
-  wzór na każdej następnej jest drobniejszy, z ostatniej widać całą. Obok karty stoi tytuł poziomu
+- „5 poziomów, coraz głębiej”: poziomy idą od ogółu do szczegółu i leżą jak kolumna w **pasjansie**: każda karta na poprzedniej,
+  wzór na każdej następnej jest drobniejszy, z ostatniej widać całą. Obok karty stoi „Poziom 3”, tytuł poziomu
   („Jak nerka robi mocz”), jedno zdanie, co w nim jest, i stan nauki; cały wiersz jest linkiem.
   Tytuły są w jednej linii z tytułem rozdziału. Poziom bez kart klinicznych przy włączonym filtrze ma
   pustą kartę i nie jest linkiem.
 - W kolokwium poziom zbiera karty ze wszystkich rozdziałów, więc zamiast jednego tytułu wymienia
   tytuły tego poziomu w każdym z nich. Tytuł wspólny dla rozdziałów („Podsumowanie”) staje się
   tytułem poziomu, a pod nim są same numery rozdziałów.
-- Na telefonie obok okładki rozkładają się dwie karty z tej samej talii, a pasjans zostaje taki sam,
-  tylko węższy.
+- Poziom, od którego teraz zacząć, ma tabliczkę „zacznij tutaj” / „tu jesteś” / „teraz ten”. Pod poziomami
+  link „Cały rozdział w jednej rundzie”, a w kolokwium jeszcze „Albo jeden rozdział” z osobnymi taliami.
+- Na telefonie okładka stoi obok tytułu, żeby pierwszy poziom był widoczny bez przewijania; ścieżkę
+  zastępuje tam sam pasjans.
 - Na dole „Zacznij rozdział od nowa” / „Zacznij całe kolokwium od nowa” (z potwierdzeniem).
 
 ### 5.3 Nauka (`/fiszki/:id` dla zdjęć, `/fiszki/:id/nauka` dla pytań)

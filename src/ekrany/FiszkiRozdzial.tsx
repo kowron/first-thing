@@ -1,17 +1,19 @@
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { kart, numerTalii } from '../fiszki/opis';
-import { czyZaczeta, ileUmiem, kartyDoPowtorki, type PostepFiszek } from '../fiszki/postep';
+import { czyZaczeta, ileUmiem, kartyDoPowtorki, kolejkaNauki, type PostepFiszek } from '../fiszki/postep';
+import { nastepnyKrok } from '../fiszki/krok';
 import { useFiszki } from '../fiszki/StanFiszek';
 import { adresNauki, kartyWyboru, KOLOKWIA_Z_TALIAMI, type Poziom, type TaliaTekstu } from '../fiszki/talie';
 import { Dialog } from '../komponenty/Dialog';
 import { IkonaPowtorz, IkonaWstecz } from '../komponenty/Ikony';
 import { Rewers, WierzchTalii } from '../komponenty/Karty';
 import { wyliczenie } from '../komponenty/runda';
+import { SciezkaPoziomow } from '../komponenty/SciezkaPoziomow';
 import { StanKart, TaliaNaStole } from '../komponenty/TaliaNaStole';
-import { sierotki } from '../komponenty/typografia';
+import { malaPierwsza, sierotki } from '../komponenty/typografia';
 import { odmiana } from '../logika/tekst';
-import { barwaTalii, wzorOzdobny, wzorPoziomu } from '../wzory/katalog';
+import { barwaTalii, wzorPoziomu } from '../wzory/katalog';
 import './FiszkiRozdzial.css';
 
 type PoziomProps = {
@@ -22,10 +24,12 @@ type PoziomProps = {
   ile: number;
   postep: PostepFiszek;
   kliniczne: boolean;
+  /** Napis przy poziomie, od którego teraz zacząć: „zacznij tutaj”, „tu jesteś”. */
+  tu?: string;
 };
 
 /** Poziom w pasjansie: karta, na której leży już następna, a obok tytuł, jedno zdanie i stan nauki. */
-function KartaPoziomu({ talia, poziom, nr, ile, postep, kliniczne }: PoziomProps) {
+function KartaPoziomu({ talia, poziom, nr, ile, postep, kliniczne, tu }: PoziomProps) {
   const karty = kartyWyboru(talia, { poziom: poziom.kod, kliniczne });
   const ostatnia = nr === ile - 1;
   const tresc = (
@@ -39,16 +43,13 @@ function KartaPoziomu({ talia, poziom, nr, ile, postep, kliniczne }: PoziomProps
         className="poziom__karta"
       />
       <span className="poziom__tekst">
-        <span className="poziom__tytul">
-          {poziom.tytul ? (
-            <>
-              <span className="ukryte">{poziom.nazwa}: </span>
-              {sierotki(poziom.tytul)}
-            </>
-          ) : (
-            poziom.nazwa
-          )}
-        </span>
+        {(poziom.tytul || tu) && (
+          <span className="poziom__krok">
+            {poziom.tytul && poziom.nazwa}
+            {tu && <span className="poziom__tu">{tu}</span>}
+          </span>
+        )}
+        <span className="poziom__tytul">{poziom.tytul ? sierotki(poziom.tytul) : poziom.nazwa}</span>
         {poziom.opis && <span className="poziom__opis">{sierotki(poziom.opis)}</span>}
         {/* Całe kolokwium: skąd są karty tego poziomu. Wspólny tytuł stoi już wyżej, więc zostają numery. */}
         {poziom.wRozdzialach &&
@@ -75,12 +76,13 @@ function KartaPoziomu({ talia, poziom, nr, ile, postep, kliniczne }: PoziomProps
           <StanKart postep={postep} karty={karty} />
         )}
       </span>
+      {karty.length > 0 && <IkonaWstecz rozmiar={22} className="poziom__strzalka" />}
     </>
   );
   return (
     <li>
       {karty.length > 0 ? (
-        <Link to={adresNauki(talia, { poziom: poziom.kod, kliniczne })} className="poziom" data-kreci>
+        <Link to={adresNauki(talia, { poziom: poziom.kod, kliniczne })} className={`poziom${tu ? ' poziom--tu' : ''}`} data-kreci>
           {tresc}
         </Link>
       ) : (
@@ -123,6 +125,7 @@ export function FiszkiRozdzial({ talia }: { talia: TaliaTekstu }) {
   const karty = kartyWyboru(talia, { kliniczne });
   const nie = kartyDoPowtorki(postep, karty).length;
   const zaczeta = czyZaczeta(postep, talia.karty);
+  const krok = nastepnyKrok(postep, talia, kliniczne);
 
   const przelacz = (wl: boolean) => {
     const n = new URLSearchParams(q);
@@ -142,20 +145,12 @@ export function FiszkiRozdzial({ talia }: { talia: TaliaTekstu }) {
           </div>
         ) : (
           <div className="rozdzial__okladka">
-            {[2, 1].map((i) => (
-              <Rewers
-                key={i}
-                wzor={wzorOzdobny(talia, `obok-${i}`)}
-                barwa={barwaTalii(talia)}
-                className={`rozdzial__obok rozdzial__obok--${i}`}
-              />
-            ))}
             <WierzchTalii talia={talia} className="rozdzial__talia" />
           </div>
         )}
         <div className="rozdzial__tekst">
           <Link to="/fiszki" className="link rozdzial__wstecz">
-            <IkonaWstecz rozmiar={18} /> Wszystkie talie
+            <IkonaWstecz rozmiar={18} /> Wszystkie rozdziały
           </Link>
           <h1 className="tytul-strony">{sierotki(talia.tytul)}</h1>
           <p className="wstep">
@@ -167,9 +162,20 @@ export function FiszkiRozdzial({ talia }: { talia: TaliaTekstu }) {
             )}
             .
           </p>
+          {talia.poziomy.length > 0 && (
+            <div className="rozdzial__sciezka">
+              <SciezkaPoziomow talia={talia} teraz={krok.poziom} postep={postep} kliniczne={kliniczne} />
+              {krok.poziom && (
+                <p>
+                  Poziom {krok.poziom.znak} z&nbsp;{talia.poziomy.length}
+                  {krok.poziom.tytul && <>: {malaPierwsza(sierotki(krok.poziom.tytul))}</>}
+                </p>
+              )}
+            </div>
+          )}
           <div className="rozdzial__akcje">
-            <Link to={adresNauki(talia, { kliniczne })} className="przycisk przycisk--glowny przycisk--duzy">
-              {cale ? 'Ucz się całego kolokwium' : zaczeta ? 'Ucz się dalej' : 'Zacznij naukę'}
+            <Link to={krok.do} className="przycisk przycisk--glowny przycisk--duzy">
+              {krok.tekst}
             </Link>
             {nie > 0 && (
               <Link
@@ -182,6 +188,21 @@ export function FiszkiRozdzial({ talia }: { talia: TaliaTekstu }) {
               </Link>
             )}
           </div>
+        </div>
+      </header>
+
+      {talia.poziomy.length > 0 && (
+        <section className="rozdzial__sekcja" aria-labelledby="poziomy-tytul">
+          <div className="rozdzial__naglowek">
+            <h2 id="poziomy-tytul" className="sekcja-tytul">
+              {talia.poziomy.length} {odmiana(talia.poziomy.length, 'poziom', 'poziomy', 'poziomów')}, coraz głębiej
+            </h2>
+            <p className="wstep">
+              {cale
+                ? 'Każdy poziom zbiera pytania ze wszystkich rozdziałów kolokwium.'
+                : 'Na pierwszym jest to, co najważniejsze.'}{' '}
+              Najlepiej po kolei, ale możesz wejść na dowolny.
+            </p>
           {ileKlinicznych > 0 && (
             <label className="przelacznik-wl rozdzial__kliniczne">
               <input type="checkbox" role="switch" checked={kliniczne} onChange={(e) => przelacz(e.target.checked)} />
@@ -197,40 +218,6 @@ export function FiszkiRozdzial({ talia }: { talia: TaliaTekstu }) {
               <span className="liczby">{karty.length}</span>.
             </p>
           )}
-        </div>
-      </header>
-
-      {cale && (
-        <section className="rozdzial__sekcja" aria-labelledby="rozdzialy-tytul">
-          <div className="rozdzial__naglowek">
-            <h2 id="rozdzialy-tytul" className="sekcja-tytul">
-              Jeden rozdział
-            </h2>
-            <p className="wstep">Gdy wolisz uczyć się po kolei.</p>
-          </div>
-          <ol className="rozdzial__rozdzialy">
-            {talia.rozdzialy.map((r) => (
-              <li key={r.id}>
-                <TaliaNaStole talia={r} tytul={r.tytul} skad={r.etykieta} postep={postep} uklad="wiersz" />
-              </li>
-            ))}
-          </ol>
-        </section>
-      )}
-
-      {talia.poziomy.length > 0 && (
-        <section className="rozdzial__sekcja" aria-labelledby="poziomy-tytul">
-          <div className="rozdzial__naglowek">
-            <h2 id="poziomy-tytul" className="sekcja-tytul">
-              {cale ? 'Poziomy ze wszystkich rozdziałów' : 'Poziomy'}
-            </h2>
-            <p className="wstep">
-              {cale ? (
-                <>Od ogółu do szczegółu, za każdym razem po kawałku z&nbsp;każdego rozdziału.</>
-              ) : (
-                <>Od ogółu do szczegółu. Im drobniejszy wzór, tym drobniejsze fakty.</>
-              )}
-            </p>
           </div>
           <ol className="poziomy">
             {talia.poziomy.map((p, i) => (
@@ -242,7 +229,31 @@ export function FiszkiRozdzial({ talia }: { talia: TaliaTekstu }) {
                 ile={talia.poziomy.length}
                 postep={postep}
                 kliniczne={kliniczne}
+                tu={p === krok.poziom ? (krok.zaczety ? 'tu jesteś' : zaczeta ? 'teraz ten' : 'zacznij tutaj') : undefined}
               />
+            ))}
+          </ol>
+          <p className="rozdzial__naraz">
+            <Link to={adresNauki(talia, { kliniczne })} className="link">
+              {cale ? 'Całe kolokwium' : 'Cały rozdział'} w&nbsp;jednej rundzie ({kart(kolejkaNauki(postep, karty).length)})
+            </Link>
+          </p>
+        </section>
+      )}
+
+      {cale && (
+        <section className="rozdzial__sekcja" aria-labelledby="rozdzialy-tytul">
+          <div className="rozdzial__naglowek">
+            <h2 id="rozdzialy-tytul" className="sekcja-tytul">
+              Albo jeden rozdział
+            </h2>
+            <p className="wstep">Każdy ma własne poziomy. Postęp jest wspólny z&nbsp;całym kolokwium.</p>
+          </div>
+          <ol className="rozdzial__rozdzialy">
+            {talia.rozdzialy.map((r) => (
+              <li key={r.id}>
+                <TaliaNaStole talia={r} tytul={r.tytul} skad={r.etykieta} postep={postep} uklad="wiersz" />
+              </li>
             ))}
           </ol>
         </section>

@@ -3,14 +3,15 @@ import { Link, useNavigate } from 'react-router';
 import { preparat as znajdz } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { tekstHtml } from '../fiszki/html';
-import { ileUmiem } from '../fiszki/postep';
+import { nastepnyKrok } from '../fiszki/krok';
 import { useFiszki } from '../fiszki/StanFiszek';
-import { kartaNaStart, taliaDoNauki, taliePodspodem, TALIE_TEKSTU, TALIE_ZDJEC } from '../fiszki/talie';
+import { kartaNaStart, taliaDoNauki, taliePodspodem, TALIE_TEKSTU } from '../fiszki/talie';
 import { Fiszka } from '../komponenty/Fiszka';
 import { Rewers } from '../komponenty/Karty';
 import { opisRundy, pulaRundy } from '../komponenty/runda';
 import { malaPierwsza, sierotki } from '../komponenty/typografia';
 import { stanPreparatu, statystyki } from '../logika/postep';
+import { liczbaPytan } from '../logika/pytania';
 import { odmiana } from '../logika/tekst';
 import { useStan } from '../stan';
 import { barwaTalii, KADRY_STARTU, wzorOzdobny, wzorTalii } from '../wzory/katalog';
@@ -40,10 +41,10 @@ export function Start() {
     return { talia: t, karta: t && kartaNaStart(postepFiszek, t), druga: kontrast ?? inne[0] };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  const umiem = talia ? ileUmiem(postepFiszek, talia.karty) : 0;
+  const krok = talia && nastepnyKrok(postepFiszek, talia);
   const bylaNauka = Object.keys(postepFiszek.talie).length > 0;
   const ilePytan = TALIE_TEKSTU.reduce((s, t) => s + t.karty.length, 0);
-  const ileZdjec = TALIE_ZDJEC.reduce((s, t) => s + t.karty.length, 0);
+  const wRundzie = liczbaPytan(ustawienia.dlugosc, pulaRundy(ustawienia).length);
 
   const graj = () => {
     rozpocznijRunde(pulaRundy(ustawienia).map((p) => p.id));
@@ -83,11 +84,11 @@ export function Start() {
                 <path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z" />
               )}
             </svg>
-            {otwarte ? 'Następny wzór' : 'Otwórz lustra'}
+            {otwarte ? 'Następny preparat' : 'Pokaż zdjęcie'}
           </button>
           <div className="start__tekst">
             <h1 id="start-rozpoznawanie" className="start__tytul" aria-live="polite">
-              {sierotki(kadr.zdanie)}
+              {otwarte ? sierotki(kadr.zdanie) : 'Co to za tkanka?'}
             </h1>
             <p className="start__opis" aria-live="polite">
               {otwarte ? (
@@ -95,18 +96,21 @@ export function Start() {
                   {sierotki(prep.nazwa)}, prawdziwe zdjęcie. <Link to={`/atlas/${prep.id}`}>Zobacz w&nbsp;atlasie</Link>
                 </>
               ) : (
-                <>Na razie to tylko ładny wzór. Prawdziwy preparat jest za lustrami.</>
+                <>
+                  Gra: widzisz zdjęcie spod mikroskopu i&nbsp;rozpoznajesz preparat. Ten wzór też jest z&nbsp;takiego
+                  zdjęcia.
+                </>
               )}
             </p>
             <div className="start__akcje">
               <button type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={graj}>
-                Zacznij rundę
+                Zagraj: {wRundzie}&nbsp;{odmiana(wRundzie, 'pytanie', 'pytania', 'pytań')}
               </button>
               <Link to="/rozpoznawanie" className="przycisk przycisk--drugi przycisk--duzy">
-                Ustaw rundę
+                Wybierz temat
               </Link>
             </div>
-            <p className="start__stan">Rozpoznawanie: {opisRundy(ustawienia)}</p>
+            <p className="start__stan">{opisRundy(ustawienia)}</p>
           </div>
         </section>
 
@@ -146,26 +150,30 @@ export function Start() {
               To są fiszki.
             </h2>
             <p className="start__opis">
-              {ilePytan} {odmiana(ilePytan, 'pytanie', 'pytania', 'pytań')} z&nbsp;Junqueiry i&nbsp;{ileZdjec}{' '}
-              {odmiana(ileZdjec, 'zdjęcie', 'zdjęcia', 'zdjęć')} preparatów. Każda karta ma własny wzór.
+              {ilePytan} {odmiana(ilePytan, 'pytanie', 'pytania', 'pytań')} z&nbsp;Junqueiry. Każdy rozdział ma poziomy:
+              najpierw to, co najważniejsze, potem coraz głębiej.
             </p>
             <div className="start__akcje">
-              {talia && (
-                <Link to={`/fiszki/${talia.id}`} className="przycisk przycisk--glowny przycisk--duzy">
-                  {bylaNauka ? 'Ucz się dalej' : 'Zacznij naukę'}
+              {krok && (
+                <Link to={krok.do} className="przycisk przycisk--glowny przycisk--duzy">
+                  {krok.tekst}
                 </Link>
               )}
               <Link to="/fiszki" className="przycisk przycisk--drugi przycisk--duzy">
-                Wszystkie talie
+                Wybierz rozdział
               </Link>
             </div>
-            {talia && (
+            {talia && krok && (
               <p className="start__stan">
+                {bylaNauka ? 'Teraz' : 'Na początek'}:{' '}
                 {talia.rodzaj === 'zdjecia'
-                  ? `Ćwiczenie ${talia.zajecia}, zdjęcia`
-                  : `${talia.etykieta}, ${malaPierwsza(sierotki(talia.tytul))}`}
-                : umiesz <span className="liczby">{umiem}</span> z&nbsp;<span className="liczby">{talia.karty.length}</span>{' '}
-                {odmiana(talia.karty.length, 'karty', 'kart', 'kart')}
+                  ? `ćwiczenie ${talia.zajecia}, zdjęcia preparatów`
+                  : `${malaPierwsza(talia.etykieta)}, ${malaPierwsza(sierotki(talia.tytul))}`}
+                {talia.rodzaj === 'tekst' && krok.poziom && (
+                  <>
+                    , poziom {krok.poziom.znak} z&nbsp;{talia.poziomy.length}
+                  </>
+                )}
               </p>
             )}
           </div>
@@ -182,7 +190,10 @@ export function Start() {
         <div className="wstega__tekst">
           <p>
             {st.opanowane === 0 && st.wNauce === 0 ? (
-              <>Każde szkiełko to jeden preparat. Na razie wszystkie są tylko wzorem.</>
+              <>
+                {PREPARATY.length} {odmiana(PREPARATY.length, 'preparat', 'preparaty', 'preparatów')} do rozpoznania. Im lepiej
+                któryś znasz, tym mniej wzoru, a&nbsp;więcej zdjęcia w&nbsp;jego szkiełku.
+              </>
             ) : (
               <>
                 Pewnie rozpoznajesz <span className="liczby">{st.opanowane}</span> z&nbsp;{st.wszystkie} preparatów. Im
