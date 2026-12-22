@@ -1,0 +1,14 @@
+--- a/anatomium/build_hub.py
++++ b/anatomium/build_hub.py
+@@ -44,6 +44,11 @@
+ put('czaszka/szpilki.html', lang(rd(H + '/src/czaszka/szpilki.html'), 'czaszkarum:lang', 'szpilki', 1), bridge=False)
+ put('serduszkarum/index.html', cisza(lang(rd(S + '/serduszkarum/site/index.html'), 'naczyniarum:lang', 'serduszkarum'), 'serduszkarum'))
+ shutil.copy(S + '/serduszkarum/site/fonts.css', OUT + '/serduszkarum/fonts.css')
++# tablice atlasu (atlas/<tablica>.json i .webp) doczytują się na żądanie
++shutil.rmtree(OUT + '/serduszkarum/atlas', ignore_errors=True)
++if os.path.isdir(S + '/serduszkarum/site/atlas'):
++    shutil.copytree(S + '/serduszkarum/site/atlas', OUT + '/serduszkarum/atlas')
++    print('serduszkarum/atlas: plików', len(os.listdir(OUT + '/serduszkarum/atlas')))
+ b = lang(rd(S + '/brzuszek/site/index.html'), 'naczyniarum:lang', 'brzuszek')   # przed zmianą przestrzeni nazw
+ n = b.count('naczyniarum'); b = b.replace('naczyniarum', 'brzuszek'); print('brzuszek: zmienione klucze', n)
+ put('brzuszek/index.html', cisza(b, 'brzuszek'))

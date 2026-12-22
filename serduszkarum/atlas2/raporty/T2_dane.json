@@ -1,0 +1,428 @@
+[
+ {
+  "id": "t-szyjna-wspolna",
+  "pole": "s",
+  "jest": "255–257, 264",
+  "ma_byc": "256–262, 264",
+  "strona": "256–262, 264"
+ },
+ {
+  "id": "t-tarczowa-gorna",
+  "pole": "i",
+  "jest": "Pierwsza gałąź; ku dołowi do górnego końca płata gruczołu tarczowego.",
+  "ma_byc": "Pierwsza gałąź, tuż nad rozwidleniem t. szyjnej wspólnej, poniżej rogu większego kości gnykowej. Zatacza ostry łuk wypukły ku górze i zstępuje między t. szyjną wspólną a krtanią do górnego bieguna płata tarczycy.",
+  "strona": "286"
+ },
+ {
+  "id": "g-podgnykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Cienka; wzdłuż dolnego brzegu kości gnykowej. Zespala się z drugostronną i z g. nadgnykową (z t. językowej).",
+  "strona": "286"
+ },
+ {
+  "id": "g-podgnykowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-nadgnykowa"
+  ],
+  "strona": "286, 288"
+ },
+ {
+  "id": "g-mostkowo-obojczykowo-sutkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Bocznie i ku dołowi do dolnej części mięśnia; krzyżuje od przodu t. szyjną wspólną.",
+  "strona": "286"
+ },
+ {
+  "id": "t-krtaniowa-gorna",
+  "pole": "i",
+  "jest": "Z n. krtaniowym górnym przebija błonę tarczowo-gnykową.",
+  "ma_byc": "Główne naczynie krtani. Przykryta m. tarczowo-gnykowym, z gałęzią wewnętrzną n. krtaniowego górnego przebija błonę tarczowo-gnykową. Zespala się z t. krtaniową dolną i g. pierścienno-tarczową.",
+  "strona": "287"
+ },
+ {
+  "id": "g-pierscienno-tarczowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na m. pierścienno-tarczowym ku linii pośrodkowej; na więzadle pierścienno-tarczowym łączy się z drugostronną, a 1–2 gałązki wnikają do krtani.",
+  "strona": "287"
+ },
+ {
+  "id": "t-tarczowa-dolna",
+  "pole": "i",
+  "jest": "Na wysokości C6 skręca przyśrodkowo; do tarczycy od tyłu.",
+  "ma_byc": "Główna gałąź pnia. Wstępuje na m. długim szyi; na wysokości guzka t. szyjnej (C6) skręca przyśrodkowo – przed t. kręgową, za powrózkiem naczyniowo-nerwowym – na tylną powierzchnię płata tarczycy.",
+  "strona": "313–314"
+ },
+ {
+  "id": "t-tarczowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "313–314",
+  "strona": "313–314"
+ },
+ {
+  "id": "t-krtaniowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z końcowego odcinka t. tarczowej dolnej; z n. krtaniowym dolnym na tylną stronę krtani. Zespala się z t. krtaniową górną.",
+  "strona": "314"
+ },
+ {
+  "id": "t-szyjna-wstepujaca",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z początkowej, wstępującej części t. tarczowej dolnej; na m. pochyłym przednim, potem w rowku między nim a m. długim głowy, często aż do podstawy czaszki. Zespala się z t. kręgową.",
+  "strona": "313"
+ },
+ {
+  "id": "t-nadlopatkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "314–316",
+  "strona": "314–316"
+ },
+ {
+  "id": "t-nadlopatkowa",
+  "pole": "i",
+  "jest": "Nad więzadłem poprzecznym łopatki do dołu nadgrzebieniowego i podgrzebieniowego.",
+  "ma_byc": "Ku dołowi i bocznie przed m. pochyłym przednim, za obojczykiem do górnego brzegu łopatki; nad więzadłem poprzecznym (górnym) łopatki do dołu nadgrzebieniowego, dalej do podgrzebieniowego – sieć łopatkowa.",
+  "strona": "314–315"
+ },
+ {
+  "id": "t-poprzeczna-szyi",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "316–318",
+  "strona": "316–318"
+ },
+ {
+  "id": "t-poprzeczna-szyi",
+  "pole": "i",
+  "jest": "Do m. czworobocznego.",
+  "ma_byc": "Bocznie, przed m. pochyłym przednim i splotem ramiennym, przez trójkąt boczny szyi; przy przednim brzegu m. czworobocznego dzieli się na gałąź powierzchowną i głęboką.",
+  "strona": "316"
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-powierzchowna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Wchodzi w przedni brzeg m. czworobocznego; zespala się z g. zstępującą t. potylicznej.",
+  "strona": "316"
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-powierzchowna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-zstepujaca"
+  ],
+  "strona": "293, 316"
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-gleboka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Pod dźwigaczem łopatki do jej górnego kąta, potem wzdłuż brzegu przyśrodkowego łopatki, do przodu od mm. równoległobocznych, do kąta dolnego.",
+  "strona": "316"
+ },
+ {
+  "id": "pien-zebrowo-szyjny",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "318",
+  "strona": "318"
+ },
+ {
+  "id": "pien-tarczowo-szyjny",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "313",
+  "strona": "313"
+ },
+ {
+  "id": "t-szyjna-gleboka",
+  "pole": "i",
+  "jest": "Do głębokich mięśni karku.",
+  "ma_byc": "Między wyrostkiem poprzecznym C7 a I żebrem ku tyłowi; na karku między m. półkolcowym głowy i szyi aż do C2. Zespala się z g. zstępującą t. potylicznej (sieć karkowa).",
+  "strona": "318"
+ },
+ {
+  "id": "t-szyjna-gleboka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-zstepujaca"
+  ],
+  "strona": "293, 318"
+ },
+ {
+  "id": "t-kregowa--gg-miesniowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "306",
+  "strona": "306"
+ },
+ {
+  "id": "t-jezykowa",
+  "pole": "i",
+  "jest": "Odchodzi na wysokości rogu większego kości gnykowej; wchodzi pod m. gnykowo-językowy.",
+  "ma_byc": "Odchodzi na wysokości rogu większego kości gnykowej, między t. tarczową górną a twarzową; powyżej kości gnykowej biegnie przyśrodkowo od m. gnykowo-językowego.",
+  "strona": "287–288"
+ },
+ {
+  "id": "g-nadgnykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Cienka; wzdłuż górnego brzegu kości gnykowej. Zespala się z drugostronną i z g. podgnykową.",
+  "strona": "288"
+ },
+ {
+  "id": "gg-grzbietowe-jezyka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "2–3 gałęzie odchodzące przyśrodkowo od m. gnykowo-językowego; do nasady języka, cieśni gardzieli i migdałka podniebiennego.",
+  "strona": "288"
+ },
+ {
+  "id": "t-podjezykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi przy przednim brzegu m. gnykowo-językowego; między m. żuchwowo-gnykowym a bródkowo-gnykowym do ślinianki podjęzykowej, dna jamy ustnej i dziąseł. Zespala się z t. podbródkową.",
+  "strona": "288"
+ },
+ {
+  "id": "t-podjezykowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podbrodkowa"
+  ],
+  "strona": "288, 290"
+ },
+ {
+  "id": "t-gleboka-jezyka",
+  "pole": "i",
+  "jest": "Przedłużenie t. językowej; do końca języka.",
+  "ma_byc": "Końcowy odcinek t. językowej od przedniego brzegu m. gnykowo-językowego; silnie poskręcana, między m. bródkowo-językowym a podłużnym dolnym do końca języka.",
+  "strona": "288–289"
+ },
+ {
+  "id": "t-podniebienna-wstepujaca",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Mała; między m. rylcowo-gardłowym a rylcowo-językowym, potem po zwieraczu górnym gardła na przyśrodkową stronę napinacza podniebienia. Zespala się z t. podniebienną zstępującą i gardłową wstępującą.",
+  "strona": "290"
+ },
+ {
+  "id": "g-migdalkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Po zwieraczu górnym gardła, równolegle do t. podniebiennej wstępującej, do migdałka podniebiennego, podniebienia miękkiego i nasady języka. Ważna przy wyłuszczaniu migdałka.",
+  "strona": "290"
+ },
+ {
+  "id": "t-podbrodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Największa gałąź szyjna t. twarzowej; odchodzi u podstawy żuchwy i między m. żuchwowo-gnykowym a ślinianką podżuchwową biegnie do bródki. Zespala się z t. podjęzykową.",
+  "strona": "290"
+ },
+ {
+  "id": "t-podbrodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podjezykowa"
+  ],
+  "strona": "288, 290"
+ },
+ {
+  "id": "gg-gruczolowe",
+  "pole": "i",
+  "jest": "Do gruczołu podżuchwowego.",
+  "ma_byc": "3–4 gałęzie do ślinianki podżuchwowej, węzłów chłonnych i skóry; część może odchodzić od t. podbródkowej.",
+  "strona": "290"
+ },
+ {
+  "id": "t-wargowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "W pobliżu kąta ust; w wardze dolnej w m. okrężnym ust, blisko błony śluzowej. Łączy się z drugostronną; z tt. górnymi tworzy koło tętnicze szpary ust.",
+  "strona": "290"
+ },
+ {
+  "id": "t-wargowa-gorna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieco większa i bardziej kręta niż dolna; łączy się z drugostronną, oddaje gałązki do przegrody nosa.",
+  "strona": "290"
+ },
+ {
+  "id": "t-gardlowa-wstepujaca",
+  "pole": "i",
+  "jest": "Cienka; odchodzi na poziomie t. językowej; ku górze po bocznej ścianie gardła.",
+  "ma_byc": "Długa i cienka; odchodzi na poziomie t. językowej. Najpierw między t. szyjną zewnętrzną a wewnętrzną, potem między t. szyjną wewnętrzną a boczną ścianą gardła do podstawy czaszki.",
+  "strona": "292"
+ },
+ {
+  "id": "gg-gardlowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "3–4 gałązki wstępujące i zstępujące do gardła, podniebienia miękkiego i migdałka podniebiennego.",
+  "strona": "292"
+ },
+ {
+  "id": "t-oponowa-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do opony twardej: przez otwór żyły szyjnej, otwór poszarpany albo kanał n. podjęzykowego.",
+  "strona": "292"
+ },
+ {
+  "id": "t-potyliczna",
+  "pole": "i",
+  "jest": "Odchodzi na wysokości t. twarzowej; pod tylnym brzuścem m. dwubrzuścowego na potylicę.",
+  "ma_byc": "Odchodzi z tylnego obwodu na wysokości t. twarzowej, przykryta tylnym brzuścem m. dwubrzuścowego. Dalej w bruździe t. potylicznej, a między przyczepami m. mostkowo-obojczykowo-sutkowego i czworobocznego wychodzi pod skórę potylicy.",
+  "strona": "293"
+ },
+ {
+  "id": "t-potyliczna--g-mostkowo-obojczykowo-sutkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Kilka gałązek ku dołowi do mięśnia; jedna z nich z n. dodatkowym.",
+  "strona": "293"
+ },
+ {
+  "id": "g-sutkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwór sutkowy lub otwór żyły szyjnej do opony twardej tylnego dołu czaszki. Zespala się z t. oponową środkową.",
+  "strona": "293"
+ },
+ {
+  "id": "t-potyliczna--g-uszna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na przyśrodkową powierzchnię małżowiny usznej.",
+  "strona": "293"
+ },
+ {
+  "id": "g-zstepujaca",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Największa gałąź t. potylicznej; zstępuje na mięśniach karku. Zespala się z g. powierzchowną t. poprzecznej szyi, t. szyjną głęboką i t. kręgową (sieć karkowa).",
+  "strona": "293"
+ },
+ {
+  "id": "g-zstepujaca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-kregowa",
+   "t-poprzeczna-szyi--g-powierzchowna",
+   "t-szyjna-gleboka"
+  ],
+  "strona": "293"
+ },
+ {
+  "id": "gg-potyliczne",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Gałęzie końcowe, silnie kręte, na m. naczasznym; zespalają się z drugostronnymi i z t. skroniową powierzchowną.",
+  "strona": "293"
+ },
+ {
+  "id": "t-uszna-tylna",
+  "pole": "i",
+  "jest": "Odchodzi wyżej, już w dole zażuchwowym; za małżowinę uszną.",
+  "ma_byc": "Odchodzi wyżej niż potyliczna (o szerokość m. dwubrzuścowego), już w dole zażuchwowym; na górnym brzegu tylnego brzuśca m. dwubrzuścowego, potem za małżowinę uszną. Dzieli się na gałąź uszną i potyliczną.",
+  "strona": "294"
+ },
+ {
+  "id": "t-uszna-tylna--g-uszna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na przyśrodkową stronę małżowiny; gałązki przeszywające dochodzą na stronę boczną.",
+  "strona": "294"
+ },
+ {
+  "id": "g-potyliczna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle przedłużenie pnia; ku górze i tyłowi od małżowiny. Zespala się z t. potyliczną i skroniową powierzchowną.",
+  "strona": "294"
+ },
+ {
+  "id": "gg-przyusznicze",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do ślinianki przyusznej; część może odchodzić wprost od t. szyjnej zewnętrznej.",
+  "strona": "295"
+ },
+ {
+  "id": "t-poprzeczna-twarzy",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Poziomo do przodu na m. żwaczu, nieco poniżej łuku jarzmowego i nad przewodem ślinianki przyusznej.",
+  "strona": "295"
+ },
+ {
+  "id": "gg-uszne-przednie",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "3–4 naczyńka na boczną powierzchnię małżowiny usznej, do przewodu słuchowego zewnętrznego i stawu skroniowo-żuchwowego.",
+  "strona": "295"
+ },
+ {
+  "id": "t-jarzmowo-oczodolowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nad łukiem jarzmowym do bocznego kąta oka; do m. okrężnego oka.",
+  "strona": "295"
+ },
+ {
+  "id": "t-skroniowa-srodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Tuż nad nasadą łuku jarzmowego przebija powięź skroniową, biegnie w rowku kości skroniowej i kończy się w m. skroniowym.",
+  "strona": "295"
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-czolowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Przednia gałąź końcowa; kręta, na powięzi skroniowej, potem na m. naczasznym. Zespala się z t. nadoczodołową i nadbloczkową.",
+  "strona": "295"
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-czolowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadbloczkowa",
+   "t-nadoczodolowa"
+  ],
+  "strona": "295"
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-ciemieniowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Tylna gałąź końcowa; kręta, ku górze i tyłowi do sklepienia czaszki. Zespala się z drugostronną, t. uszną tylną i potyliczną.",
+  "strona": "295"
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-ciemieniowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-potyliczna",
+   "t-uszna-tylna"
+  ],
+  "strona": "295"
+ }
+]

@@ -1,0 +1,673 @@
+[
+ {
+  "id": "t-przednia-mozgu",
+  "pole": "s",
+  "jest": "275–276",
+  "ma_byc": "274–276",
+  "strona": "274–276"
+ },
+ {
+  "id": "t-oczna",
+  "pole": "i",
+  "jest": "Odchodzi do przodu tuż po przebiciu opony twardej; przez kanał wzrokowy (pod n. wzrokowym) do oczodołu. Zaopatruje całą zawartość oczodołu, część jamy nosowej, okolicę czołową i nos zewnętrzny.",
+  "ma_byc": "Odchodzi do przodu tuż po przebiciu opony twardej; przez kanał wzrokowy (pod n. wzrokowym) do oczodołu. Leży tu najpierw bocznie od nerwu, krzyżuje go od góry, pod m. prostym górnym, i wzdłuż ściany przyśrodkowej, dolnym brzegiem m. skośnego górnego, dochodzi do bloczka. Zaopatruje całą zawartość oczodołu, część jamy nosowej, okolicę czołową i nos zewnętrzny.",
+  "strona": "269–270"
+ },
+ {
+  "id": "t-grzbietowa-nosa",
+  "pole": "i",
+  "jest": "Gałąź końcowa; na brzegu bocznym nosa zespala się z t. kątową (z t. twarzowej).",
+  "ma_byc": "Gałąź końcowa zstępująca, przeważnie słabsza od t. nadbloczkowej; przebija m. okrężny oka powyżej więzadła powiekowego przyśrodkowego, na brzegu bocznym nosa zespala się z t. kątową (z t. twarzowej).",
+  "strona": "273–274"
+ },
+ {
+  "id": "t-naczyniowkowa",
+  "pole": "i",
+  "jest": "Długa, cienka; wzdłuż pasma wzrokowego do splotu naczyniówkowego komory bocznej.",
+  "ma_byc": "Długa, cienka; wzdłuż pasma wzrokowego, dokoła konarów mózgu, i u wierzchołka rogu dolnego do splotu naczyniówkowego komory bocznej.",
+  "strona": "274"
+ },
+ {
+  "id": "t-gorna-mozdzku",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-dolna-tylna-mozdzku"
+  ],
+  "strona": "307"
+ },
+ {
+  "id": "t-lzowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-oponowa-srodkowa",
+   "tt-powiekowe-przysrodkowe",
+   "tt-skroniowe-glebokie"
+  ],
+  "strona": "270–271",
+  "uwaga": "uzupełnia wpis T4 o zespolenie g. jarzmowej z t. skroniową głęboką przednią"
+ },
+ {
+  "id": "t-piersiowa-najwyzsza",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-miedzyzebrowa-najwyzsza",
+   "tt-miedzyzebrowe-tylne"
+  ],
+  "strona": "325",
+  "uwaga": "książka: „z górnymi tt. międzyżebrowymi”"
+ },
+ {
+  "id": "g-piersiowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-miedzyzebrowe-tylne",
+   "t-piersiowa-boczna"
+  ],
+  "strona": "325"
+ },
+ {
+  "id": "g-barkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadlopatkowa",
+   "t-okalajaca-ramie-tylna"
+  ],
+  "strona": "325, 331",
+  "uwaga": "sieć barkowa"
+ },
+ {
+  "id": "t-piersiowa-boczna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-piersiowa-wewnetrzna",
+   "g-piersiowa"
+  ],
+  "strona": "325–326"
+ },
+ {
+  "id": "t-piersiowo-grzbietowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-poprzeczna-szyi--g-gleboka",
+   "tt-miedzyzebrowe-tylne"
+  ],
+  "strona": "326"
+ },
+ {
+  "id": "t-okalajaca-lopatke",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadlopatkowa",
+   "t-poprzeczna-szyi--g-gleboka"
+  ],
+  "strona": "326",
+  "uwaga": "sieć łopatkowa"
+ },
+ {
+  "id": "t-okalajaca-ramie-przednia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okalajaca-ramie-tylna"
+  ],
+  "strona": "326"
+ },
+ {
+  "id": "t-okalajaca-ramie-tylna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okalajaca-ramie-przednia",
+   "t-nadlopatkowa",
+   "t-piersiowo-barkowa"
+  ],
+  "strona": "330"
+ },
+ {
+  "id": "t-poboczna-srodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-miedzykostna-wsteczna",
+   "t-poboczna-lokciowa-dolna"
+  ],
+  "strona": "336, 338",
+  "uwaga": "sieć stawowa łokcia"
+ },
+ {
+  "id": "t-poboczna-promieniowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-wsteczna-promieniowa"
+  ],
+  "strona": "336",
+  "uwaga": "sieć stawowa łokcia"
+ },
+ {
+  "id": "t-poboczna-lokciowa-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-wsteczna-lokciowa"
+  ],
+  "strona": "336",
+  "uwaga": "sieć stawowa łokcia"
+ },
+ {
+  "id": "t-poboczna-lokciowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-wsteczna-lokciowa",
+   "t-poboczna-srodkowa"
+  ],
+  "strona": "338",
+  "uwaga": "sieć stawowa łokcia"
+ },
+ {
+  "id": "t-wsteczna-promieniowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-poboczna-promieniowa"
+  ],
+  "strona": "343",
+  "uwaga": "sieć stawowa łokcia"
+ },
+ {
+  "id": "t-wsteczna-lokciowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-poboczna-lokciowa-dolna",
+   "t-poboczna-lokciowa-gorna"
+  ],
+  "strona": "336, 348",
+  "uwaga": "sieć stawowa łokcia"
+ },
+ {
+  "id": "t-promieniowa--g-dloniowa-nadgarstka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-lokciowa--g-dloniowa-nadgarstka"
+  ],
+  "strona": "343, 352",
+  "uwaga": "sieć dłoniowa nadgarstka"
+ },
+ {
+  "id": "t-lokciowa--g-dloniowa-nadgarstka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-promieniowa--g-dloniowa-nadgarstka"
+  ],
+  "strona": "348, 352",
+  "uwaga": "sieć dłoniowa nadgarstka"
+ },
+ {
+  "id": "t-promieniowa--g-grzbietowa-nadgarstka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-lokciowa--g-grzbietowa-nadgarstka",
+   "t-miedzykostna-tylna",
+   "t-miedzykostna-przednia"
+  ],
+  "strona": "344, 352",
+  "uwaga": "sieć grzbietowa nadgarstka"
+ },
+ {
+  "id": "t-lokciowa--g-grzbietowa-nadgarstka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-promieniowa--g-grzbietowa-nadgarstka",
+   "t-miedzykostna-tylna",
+   "t-miedzykostna-przednia"
+  ],
+  "strona": "349, 352",
+  "uwaga": "sieć grzbietowa nadgarstka"
+ },
+ {
+  "id": "tt-dloniowe-srodrecza",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-dloniowe-wspolne-palcow",
+   "tt-grzbietowe-srodrecza"
+  ],
+  "strona": "353, 355"
+ },
+ {
+  "id": "luk-dloniowy-gleboki--gg-przeszywajace",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-grzbietowe-srodrecza"
+  ],
+  "strona": "352, 355"
+ },
+ {
+  "id": "t-srodkowa-siatkowki",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "270",
+  "strona": "270"
+ },
+ {
+  "id": "t-lzowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "270–272",
+  "strona": "270–272"
+ },
+ {
+  "id": "tt-rzeskowe-tylne-dlugie-i-krotkie",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "272",
+  "strona": "272"
+ },
+ {
+  "id": "gg-miesniowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "272",
+  "strona": "272"
+ },
+ {
+  "id": "t-nadoczodolowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "272",
+  "strona": "272"
+ },
+ {
+  "id": "t-sitowa-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "272",
+  "strona": "272"
+ },
+ {
+  "id": "t-sitowa-przednia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "272–273",
+  "strona": "272–273"
+ },
+ {
+  "id": "t-oponowa-przednia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "273",
+  "strona": "273"
+ },
+ {
+  "id": "tt-powiekowe-przysrodkowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "273",
+  "strona": "273"
+ },
+ {
+  "id": "t-nadbloczkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "273",
+  "strona": "273"
+ },
+ {
+  "id": "t-grzbietowa-nosa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "273–274",
+  "strona": "273–274"
+ },
+ {
+  "id": "gg-rdzeniowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "306",
+  "strona": "306"
+ },
+ {
+  "id": "g-oponowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "306",
+  "strona": "306"
+ },
+ {
+  "id": "t-rdzeniowa-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "306–307",
+  "strona": "306–307"
+ },
+ {
+  "id": "t-rdzeniowa-przednia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "307",
+  "strona": "307"
+ },
+ {
+  "id": "t-dolna-tylna-mozdzku",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "307",
+  "strona": "307"
+ },
+ {
+  "id": "t-dolna-przednia-mozdzku",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "307",
+  "strona": "307"
+ },
+ {
+  "id": "gg-do-mostu",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "307",
+  "strona": "307"
+ },
+ {
+  "id": "t-gorna-mozdzku",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "307",
+  "strona": "307"
+ },
+ {
+  "id": "g-grzbietowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "362",
+  "strona": "362"
+ },
+ {
+  "id": "g-rdzeniowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "362",
+  "strona": "362"
+ },
+ {
+  "id": "t-piersiowa-najwyzsza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "325",
+  "strona": "325"
+ },
+ {
+  "id": "t-piersiowo-barkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "325",
+  "strona": "325"
+ },
+ {
+  "id": "g-barkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "325",
+  "strona": "325"
+ },
+ {
+  "id": "g-podobojczykowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "325",
+  "strona": "325"
+ },
+ {
+  "id": "g-piersiowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "325",
+  "strona": "325"
+ },
+ {
+  "id": "g-naramienna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "325",
+  "strona": "325"
+ },
+ {
+  "id": "t-piersiowa-boczna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "326",
+  "strona": "326"
+ },
+ {
+  "id": "t-podlopatkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "326",
+  "strona": "326"
+ },
+ {
+  "id": "t-piersiowo-grzbietowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "326",
+  "strona": "326"
+ },
+ {
+  "id": "t-okalajaca-lopatke",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "326",
+  "strona": "326"
+ },
+ {
+  "id": "t-okalajaca-ramie-przednia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "326, 330",
+  "strona": "326, 330"
+ },
+ {
+  "id": "t-okalajaca-ramie-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "330",
+  "strona": "330"
+ },
+ {
+  "id": "t-gleboka-ramienia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "336",
+  "strona": "336"
+ },
+ {
+  "id": "t-poboczna-srodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "336",
+  "strona": "336"
+ },
+ {
+  "id": "t-poboczna-promieniowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "336",
+  "strona": "336"
+ },
+ {
+  "id": "t-poboczna-lokciowa-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "336, 338",
+  "strona": "336, 338"
+ },
+ {
+  "id": "t-poboczna-lokciowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "338",
+  "strona": "338"
+ },
+ {
+  "id": "t-wsteczna-promieniowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "342–343",
+  "strona": "342–343"
+ },
+ {
+  "id": "t-promieniowa--g-dloniowa-nadgarstka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "343",
+  "strona": "343"
+ },
+ {
+  "id": "g-dloniowa-powierzchowna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "343–344",
+  "strona": "343–344"
+ },
+ {
+  "id": "t-promieniowa--g-grzbietowa-nadgarstka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "344",
+  "strona": "344"
+ },
+ {
+  "id": "t-grzbietowa-i-srodrecza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "344",
+  "strona": "344"
+ },
+ {
+  "id": "t-glowna-kciuka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "344–345",
+  "strona": "344–345"
+ },
+ {
+  "id": "t-promieniowa-wskaziciela",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "345",
+  "strona": "345"
+ },
+ {
+  "id": "tt-grzbietowe-srodrecza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "352, 355",
+  "strona": "352, 355"
+ },
+ {
+  "id": "tt-grzbietowe-palcow",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "352, 358",
+  "strona": "352, 358"
+ },
+ {
+  "id": "t-wsteczna-lokciowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "348",
+  "strona": "348"
+ },
+ {
+  "id": "t-lokciowa--g-dloniowa-nadgarstka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "348",
+  "strona": "348"
+ },
+ {
+  "id": "g-dloniowa-gleboka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "348–349, 353",
+  "strona": "348–349, 353"
+ },
+ {
+  "id": "t-lokciowa--g-grzbietowa-nadgarstka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "349",
+  "strona": "349"
+ },
+ {
+  "id": "t-miedzykostna-wspolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "349",
+  "strona": "349"
+ },
+ {
+  "id": "t-miedzykostna-przednia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "349",
+  "strona": "349"
+ },
+ {
+  "id": "t-miedzykostna-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "349",
+  "strona": "349"
+ },
+ {
+  "id": "t-miedzykostna-wsteczna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "349",
+  "strona": "349"
+ },
+ {
+  "id": "tt-dloniowe-srodrecza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "355",
+  "strona": "355"
+ },
+ {
+  "id": "luk-dloniowy-gleboki--gg-przeszywajace",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "352, 355",
+  "strona": "352, 355"
+ },
+ {
+  "id": "tt-dloniowe-wspolne-palcow",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "353",
+  "strona": "353"
+ },
+ {
+  "id": "tt-dloniowe-wlasciwe-palcow",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "353, 358–359",
+  "strona": "353, 358–359"
+ }
+]

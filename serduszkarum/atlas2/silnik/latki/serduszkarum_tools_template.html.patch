@@ -1,0 +1,24 @@
+--- a/serduszkarum/tools/template.html
++++ b/serduszkarum/tools/template.html
+@@ -1908,17 +1908,19 @@
+ function ntAllBtn(c,s){var L=ntColl(c,s);if(!L.length)return '';var open=L.every(function(x){return NTPK[x]});
+   return '<button class="ntpk ntall" data-act="ntpeekall" data-v="'+esc(c.id+'/'+s.id)+'" aria-expanded="'+(open?'true':'false')+'"><span>'+(open?'Zwiń wszystkie':'Rozwiń wszystkie')+'</span>'+CHEV+'</button>'}
+ function ntPeekBtn(key,open){return '<button class="ntpk" data-act="ntpeek" data-v="'+esc(key)+'" aria-expanded="'+(open?'true':'false')+'"><span>'+(open?'zwiń':'pokaż')+'</span>'+CHEV+'</button>'}
++/* „W atlasie” przy tytule o tętnicy: NAPP['mapa-tetnic'].zNazwy(tytuł) → naczynie albo tablica (kliknięcie obsługuje osadzenie atlasu: data-atlas) */
++function ntAtl(t){var a=NAPP['mapa-tetnic'],i=t&&a&&a.zNazwy?a.zNazwy(t):null;return i?'<button class="ntpk ntatl" data-atlas="'+esc(i)+'"><span>W atlasie</span></button>':''}
+ function ntSec(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),st=ntSt(c,s),one=U.length===1&&s._a.length===1,h='';NTAC={c:c,s:s,seen:{}};
+   if(one)h=ntBody(U[0].b);
+   else s._a.forEach(function(u){if(u.lab){h+='<h3 class="ntu-lab"><span>'+trI(u.h)+'</span>'+(u.s?'<span class="pgt">s. '+esc(u.s)+'</span>':'')+'</h3>';return}
+     var uk=ntUK(c,s,u),on=ntUOn(c,s,u),pk=!!NTPK[uk];
+     h+='<div class="ntu'+(on?' on':'')+(pk?' peek':'')+(u.h==null?' ntu0':'')+(u.lv===4?' ntu4':'')+'" id="nu-'+esc(s.id+'-'+u.id)+'">'
+-     +'<h3 class="ntu-h"><span class="ntu-t"'+(on?' data-act="ntpeek" data-v="'+esc(uk)+'"':'')+'>'+(u.h==null?'Ogólne':trI(u.h))+'</span><span class="ntu-r">'+(u.s?'<span class="pgt">s. '+esc(u.s)+'</span>':'')+(on?ntPeekBtn(uk,pk):'')+ntCk(uk,on,'powtórzone','sm')+'</span></h3>'
++     +'<h3 class="ntu-h"><span class="ntu-t"'+(on?' data-act="ntpeek" data-v="'+esc(uk)+'"':'')+'>'+(u.h==null?'Ogólne':trI(u.h))+'</span><span class="ntu-r">'+ntAtl(u.h)+(u.s?'<span class="pgt">s. '+esc(u.s)+'</span>':'')+(on?ntPeekBtn(uk,pk):'')+ntCk(uk,on,'powtórzone','sm')+'</span></h3>'
+      +'<div class="ntu-b">'+ntBody(u.b)+'</div></div>'});
+   var pk=!!NTPK[k];
+   return '<section class="nts pc-m'+(st.all?' done':'')+(pk?' peek':'')+'" id="nt-'+s.id+'">'
+    +'<div class="nts-m">'+(s.s?'<span class="pgt">s. '+esc(s.s)+'</span>':'<span></span>')
+-   +'<span class="nts-r">'+(!st.all&&!one&&st.some?'<span class="ntpp">'+Math.round(st.wo/st.w*100)+'%</span>':'')+ntAllBtn(c,s)+ntCk(k,st.all,'powtórzone','','ntc-'+s.id)+'</span></div>'
++   +'<span class="nts-r">'+ntAtl(s.t)+(!st.all&&!one&&st.some?'<span class="ntpp">'+Math.round(st.wo/st.w*100)+'%</span>':'')+ntAllBtn(c,s)+ntCk(k,st.all,'powtórzone','','ntc-'+s.id)+'</span></div>'
+    +'<h2'+(st.all?' data-act="ntpeekall" data-v="'+esc(k)+'"':'')+'>'+trI(s.t)+'</h2><div class="ntsb">'+h+anOrphans(c,s)+'</div></section>'}
+ function ntLead(t,em,p){return '<section class="lead ntl"><span class="eyebrow">'+I.spark+'Notatki · Bochenek</span><h1>'+esc(t)+(em?'<em>'+esc(em)+'</em>':'')+'</h1>'+p+'</section>'}
+ /* Trasy: #notatki = lista rozdziałów (albo ostatnio otwarty rozdział, gdy wejście jest z zakładki lub z przeładowania),

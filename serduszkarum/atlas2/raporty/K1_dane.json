@@ -1,0 +1,286 @@
+[
+ {
+  "id": "t-piersiowa-wewn--gg-srodpiersiowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "310",
+  "strona": "310"
+ },
+ {
+  "id": "gg-grasicze",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "310",
+  "strona": "310"
+ },
+ {
+  "id": "t-piersiowa-wewn--gg-oskrzelowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "310",
+  "strona": "310"
+ },
+ {
+  "id": "t-osierdziowo-przeponowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "310",
+  "strona": "310"
+ },
+ {
+  "id": "gg-mostkowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "310",
+  "strona": "310"
+ },
+ {
+  "id": "t-piersiowa-wewn--gg-przeszywajace",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "310–312",
+  "strona": "310–312"
+ },
+ {
+  "id": "gg-miedzyzebrowe-przednie",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "312",
+  "strona": "312"
+ },
+ {
+  "id": "t-miesniowo-przeponowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "312",
+  "strona": "312"
+ },
+ {
+  "id": "t-nabrzuszna-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "312",
+  "strona": "312"
+ },
+ {
+  "id": "t-nabrzuszna-dolna--g-lonowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "416",
+  "strona": "416"
+ },
+ {
+  "id": "t-dzwigacza-jadra",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "416–417",
+  "strona": "416–417"
+ },
+ {
+  "id": "pien-ramienno-glowowy",
+  "pole": "s",
+  "jest": "252–255",
+  "ma_byc": "254–255",
+  "strona": "254–255",
+  "uwaga": "s. 252–253 to odmiany łuku i streszczenie; sam pień opisany na s. 254–255"
+ },
+ {
+  "id": "t-podzebrowa",
+  "pole": "i",
+  "jest": "Pod XII żebrem.",
+  "ma_byc": "Ostatnia para tętnic odcinkowych: pod XII żebrem. Biegnie pod łukiem lędźwiowo-żebrowym bocznym przepony, potem przed m. czworobocznym lędźwi (prawa za okrężnicą wstępującą, lewa za zstępującą) do ściany brzucha, między m. poprzecznym a skośnym wewnętrznym brzucha.",
+  "strona": "364",
+  "uwaga": "zastępuje wpis T1 (książka: POD łukiem, nie „za”)"
+ },
+ {
+  "id": "tt-miedzyzebrowe-tylne",
+  "pole": "i",
+  "jest": "9 par (III–XI); w bruździe żebra, poniżej żyły. Dwie pierwsze przestrzenie zaopatruje t. międzyżebrowa najwyższa.",
+  "ma_byc": "9 par (III–XI); z tylnego obwodu aorty, górne wstępują skośnie, dolne odchodzą prawie poziomo. Prawe są dłuższe i biegną za przełykiem, przewodem piersiowym i ż. nieparzystą. Od kąta żebra w bruździe żebra, poniżej żyły, a nad nerwem. Dwie pierwsze przestrzenie zaopatruje t. międzyżebrowa najwyższa.",
+  "strona": "361–362"
+ },
+ {
+  "id": "t-nabrzuszna-gorna",
+  "pole": "i",
+  "jest": "Gałąź końcowa. Przez trójkąt mostkowo-żebrowy przepony na tylną powierzchnię m. prostego brzucha; na poziomie pępka zespala się z t. nabrzuszną dolną.",
+  "ma_byc": "Zstępująca gałąź końcowa, przedłużenie t. piersiowej wewnętrznej. Bocznie od wyrostka mieczykowatego, przez trójkąt mostkowo-żebrowy przepony, na tylną powierzchnię m. prostego brzucha i w głąb mięśnia; w okolicy pępka zespala się z t. nabrzuszną dolną. Małe gałązki przed wyrostkiem mieczykowatym, do przepony, a z prawej także do więzadła sierpowatego wątroby.",
+  "strona": "312"
+ },
+ {
+  "id": "t-szyjna-wspolna-prawa",
+  "pole": "s",
+  "jest": "255–257",
+  "ma_byc": "256–257",
+  "strona": "256–257",
+  "uwaga": "opis tętnicy zaczyna się na s. 256"
+ },
+ {
+  "id": "t-wiencowa-prawa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-miedzykomorowa-przednia"
+  ],
+  "strona": "173–174",
+  "uwaga": "gałązki stożka tętniczego"
+ },
+ {
+  "id": "g-miedzykomorowa-przednia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-wiencowa-prawa",
+   "g-miedzykomorowa-tylna"
+  ],
+  "strona": "173, 176",
+  "uwaga": "gałązka stożka tętniczego; gałęzie przegrodowe przednie z tylnymi"
+ },
+ {
+  "id": "g-miedzykomorowa-tylna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-miedzykomorowa-przednia"
+  ],
+  "strona": "176",
+  "uwaga": "gałęzie przegrodowe"
+ },
+ {
+  "id": "gg-oskrzelowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-piersiowa-wewn--gg-oskrzelowe"
+  ],
+  "strona": "310"
+ },
+ {
+  "id": "t-piersiowa-wewn--gg-oskrzelowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "gg-oskrzelowe"
+  ],
+  "strona": "310"
+ },
+ {
+  "id": "gg-przelykowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-tarczowa-dolna",
+   "t-zoladkowa-lewa"
+  ],
+  "strona": "360"
+ },
+ {
+  "id": "tt-przeponowe-gorne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-miesniowo-przeponowa",
+   "t-osierdziowo-przeponowa"
+  ],
+  "strona": "361"
+ },
+ {
+  "id": "tt-miedzyzebrowe-tylne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "gg-miedzyzebrowe-przednie",
+   "t-miedzyzebrowa-najwyzsza",
+   "t-miesniowo-przeponowa"
+  ],
+  "strona": "362, 364"
+ },
+ {
+  "id": "gg-miedzyzebrowe-przednie",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-miedzyzebrowe-tylne"
+  ],
+  "strona": "312"
+ },
+ {
+  "id": "t-podzebrowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nabrzuszna-gorna",
+   "tt-miedzyzebrowe-tylne",
+   "tt-ledzwiowe"
+  ],
+  "strona": "364"
+ },
+ {
+  "id": "t-miesniowo-przeponowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-przeponowe-gorne",
+   "tt-miedzyzebrowe-tylne"
+  ],
+  "strona": "361, 364"
+ },
+ {
+  "id": "t-osierdziowo-przeponowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-przeponowe-gorne"
+  ],
+  "strona": "310, 361"
+ },
+ {
+  "id": "t-nabrzuszna-dolna--g-lonowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-zaslonowa"
+  ],
+  "strona": "416",
+  "uwaga": "gałąź zasłonowa łączy się z g. łonową t. zasłonowej"
+ },
+ {
+  "id": "t-dzwigacza-jadra",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-jadrowa-t-jajnikowa",
+   "t-nasieniowodu-t-maciczna"
+  ],
+  "strona": "417",
+  "uwaga": "także z tt. mosznowymi"
+ },
+ {
+  "id": "t-okalajaca-biodro-gleboka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-biodrowo-ledzwiowa"
+  ],
+  "strona": "417",
+  "uwaga": "także z gałęzią wstępującą t. bocznej okalającej udo i dolnymi tt. lędźwiowymi"
+ },
+ {
+  "id": "t-nabrzuszna-powierzchowna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okalajaca-biodro-powierzchowna",
+   "t-nabrzuszna-dolna"
+  ],
+  "strona": "422"
+ },
+ {
+  "id": "t-okalajaca-biodro-powierzchowna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nabrzuszna-powierzchowna"
+  ],
+  "strona": "422"
+ }
+]

@@ -1,0 +1,622 @@
+[
+{
+"id": "t-szczekowa",
+"pole": "s",
+"jest": "294–299",
+"ma_byc": "295–300",
+"strona": "295–300"
+},
+{
+"id": "t-szczekowa",
+"pole": "i",
+"jest": "Silniejsza gałąź końcowa; odchodzi pod kątem prostym, do przodu. 3 części: żuchwowa (za szyjką żuchwy), skrzydłowa (w dole podskroniowym), skrzydłowo-podniebienna (w dole skrzydłowo-podniebiennym).",
+"ma_byc": "Silniejsza gałąź końcowa; rozpoczyna się za szyjką żuchwy, w śliniance przyusznej, i odchodzi prawie pod kątem prostym do przodu. Biegnie między szyjką żuchwy a więzadłem klinowo-żuchwowym, potem zwykle na bocznej powierzchni m. skrzydłowego bocznego (między nim a m. skroniowym), a przy guzie szczęki wchodzi do dołu skrzydłowo-podniebiennego. 3 części: żuchwowa, skrzydłowa, skrzydłowo-podniebienna.",
+"strona": "295–300"
+},
+{
+"id": "czesc-zuchwowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "296–298",
+"strona": "296–298"
+},
+{
+"id": "czesc-zuchwowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Za szyjką żuchwy; gałęzie biegną prawie wyłącznie w kanałach kostnych: do żuchwy, ucha środkowego i jamy czaszki.",
+"strona": "296–298"
+},
+{
+"id": "czesc-skrzydlowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "296, 298",
+"strona": "296, 298"
+},
+{
+"id": "czesc-skrzydlowo-podniebienna",
+"pole": "s",
+"jest": null,
+"ma_byc": "296, 298–299",
+"strona": "296, 298–299"
+},
+{
+"id": "czesc-skrzydlowo-podniebienna",
+"pole": "i",
+"jest": null,
+"ma_byc": "W dole skrzydłowo-podniebiennym; gałęzie wchodzą do kanałów kostnych i zaopatrują jamę nosową oraz jamę ustną.",
+"strona": "296, 298–299"
+},
+{
+"id": "t-uszna-gleboka",
+"pole": "s",
+"jest": null,
+"ma_byc": "296–297",
+"strona": "296–297"
+},
+{
+"id": "t-uszna-gleboka",
+"pole": "i",
+"jest": null,
+"ma_byc": "Mała; ku tyłowi do tylnej ściany stawu skroniowo-żuchwowego, przewodu słuchowego zewnętrznego (przebija jego ścianę) i bocznej powierzchni błony bębenkowej.",
+"strona": "296–297"
+},
+{
+"id": "t-bebenkowa-przednia",
+"pole": "s",
+"jest": null,
+"ma_byc": "297",
+"strona": "297"
+},
+{
+"id": "t-bebenkowa-przednia",
+"pole": "i",
+"jest": null,
+"ma_byc": "Za stawem skroniowo-żuchwowym ku górze; przez szczelinę skalisto-bębenkową do jamy bębenkowej.",
+"strona": "297"
+},
+{
+"id": "t-bebenkowa-przednia",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-bebenkowa-tylna",
+"t-bebenkowa-dolna",
+"t-bebenkowa-gorna"
+],
+"strona": "297"
+},
+{
+"id": "t-oponowa-srodkowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "297–298, 300",
+"strona": "297–298, 300"
+},
+{
+"id": "t-oponowa-srodkowa",
+"pole": "i",
+"jest": "Przez otwór kolcowy do środkowego dołu czaszki.",
+"ma_byc": "Zwykle najsilniejsza gałąź t. szczękowej i najsilniejsza tętnica opony twardej. U początku obejmują ją korzenie n. uszno-skroniowego; pionowo ku górze przez otwór kolcowy do środkowego dołu czaszki, dalej między oponą twardą a kością. Dzieli się na gałąź czołową i ciemieniową. Uszkodzona przy złamaniu czaszki daje krwiak nadoponowy.",
+"strona": "297–298, 300"
+},
+{
+"id": "g-oponowa-dodatkowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "297",
+"strona": "297"
+},
+{
+"id": "g-oponowa-dodatkowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Odchodzi jeszcze na zewnątrz czaszki (często wprost z t. szczękowej). Do mm. skrzydłowych, trąbki słuchowej, dźwigacza i napinacza podniebienia, a przez otwór owalny do zwoju półksiężycowatego.",
+"strona": "297"
+},
+{
+"id": "g-skalista",
+"pole": "s",
+"jest": null,
+"ma_byc": "297",
+"strona": "297"
+},
+{
+"id": "g-skalista",
+"pole": "i",
+"jest": null,
+"ma_byc": "Tuż nad otworem kolcowym; bocznie i ku tyłowi do rozworu kanału n. twarzowego, zaopatruje ten nerw.",
+"strona": "297"
+},
+{
+"id": "g-skalista",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-rylcowo-sutkowa"
+],
+"strona": "297"
+},
+{
+"id": "t-bebenkowa-gorna",
+"pole": "s",
+"jest": null,
+"ma_byc": "297",
+"strona": "297"
+},
+{
+"id": "t-bebenkowa-gorna",
+"pole": "i",
+"jest": null,
+"ma_byc": "Tuż nad otworem kolcowym; przez górny otwór kanalika bębenkowego do jamy bębenkowej i na wzgórek.",
+"strona": "297"
+},
+{
+"id": "t-oponowa-srodkowa--g-czolowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "297",
+"strona": "297"
+},
+{
+"id": "t-oponowa-srodkowa--g-czolowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Silniejsza gałąź końcowa; ku kątowi klinowemu kości ciemieniowej i do przedniego dołu czaszki. Zespala się z gałęzią oponową t. łzowej.",
+"strona": "297"
+},
+{
+"id": "t-oponowa-srodkowa--g-czolowa",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-lzowa"
+],
+"strona": "297"
+},
+{
+"id": "t-oponowa-srodkowa--g-ciemieniowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "t-oponowa-srodkowa--g-ciemieniowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Tylna gałąź końcowa; na kości ciemieniowej, łusce skroniowej i górnej części potylicznej. Tylna część środkowego oraz tylny dół czaszki.",
+"strona": "298"
+},
+{
+"id": "t-zebodolowa-dolna",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "t-zebodolowa-dolna",
+"pole": "i",
+"jest": "Do kanału żuchwy.",
+"ma_byc": "Silna; po stronie przeciwnej niż t. oponowa środkowa. Między gałęzią żuchwy a m. skrzydłowym przyśrodkowym do otworu żuchwy, dalej w kanale żuchwy z n. zębodołowym dolnym.",
+"strona": "298"
+},
+{
+"id": "g-zuchwowo-gnykowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "g-zuchwowo-gnykowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Długa i cienka; odchodzi u wejścia do kanału żuchwy, z nerwem wzdłuż kresy żuchwowo-gnykowej na dolną powierzchnię m. żuchwowo-gnykowego.",
+"strona": "298"
+},
+{
+"id": "t-brodkowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "t-brodkowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Silna gałąź boczna; przez otwór bródkowy na bródkę i wargę dolną.",
+"strona": "298"
+},
+{
+"id": "t-brodkowa",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-wargowa-dolna",
+"t-podbrodkowa"
+],
+"strona": "298"
+},
+{
+"id": "gg-zebowe",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "gg-zebowe",
+"pole": "i",
+"jest": null,
+"ma_byc": "Liczne, na całej długości kanału żuchwy: do kości, zębodołów, zębów i dziąseł.",
+"strona": "298"
+},
+{
+"id": "t-zwaczowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "t-zwaczowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Bocznie przez wcięcie żuchwy do żwacza; często wspólnym pniem z tylną t. skroniową głęboką.",
+"strona": "298"
+},
+{
+"id": "tt-skroniowe-glebokie",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "tt-skroniowe-glebokie",
+"pole": "i",
+"jest": null,
+"ma_byc": "Zwykle dwie: tylna między łuską kości skroniowej a m. skroniowym, przednia między skrzydłem większym kości klinowej a tym mięśniem.",
+"strona": "298"
+},
+{
+"id": "gg-skrzydlowe",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "gg-skrzydlowe",
+"pole": "i",
+"jest": null,
+"ma_byc": "Zmienna liczba; do obu mm. skrzydłowych.",
+"strona": "298"
+},
+{
+"id": "t-policzkowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "t-policzkowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Ku dołowi i do przodu na bocznej powierzchni m. policzkowego: mięśnie twarzy, dziąsła szczęki, błona śluzowa jamy ustnej.",
+"strona": "298"
+},
+{
+"id": "t-policzkowa",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-twarzowa",
+"t-poprzeczna-twarzy"
+],
+"strona": "298"
+},
+{
+"id": "t-zebodolowa-gorna-tylna",
+"pole": "s",
+"jest": null,
+"ma_byc": "298",
+"strona": "298"
+},
+{
+"id": "t-zebodolowa-gorna-tylna",
+"pole": "i",
+"jest": null,
+"ma_byc": "Na guzie szczęki, często wspólnie z t. podoczodołową; przez otwory zębodołowe do zatoki szczękowej oraz zębów trzonowych i przedtrzonowych.",
+"strona": "298"
+},
+{
+"id": "t-zebodolowa-gorna-tylna",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"tt-zebodolowe-gorne-przednie"
+],
+"strona": "298"
+},
+{
+"id": "t-podoczodolowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "298–299",
+"strona": "298–299"
+},
+{
+"id": "t-podoczodolowa",
+"pole": "i",
+"jest": "Przez otwór podoczodołowy na twarz.",
+"ma_byc": "Silna; przez szczelinę oczodołową dolną, bruzdę i kanał podoczodołowy, a przez otwór podoczodołowy na twarz.",
+"strona": "298–299"
+},
+{
+"id": "gg-oczodolowe",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "gg-oczodolowe",
+"pole": "i",
+"jest": null,
+"ma_byc": "Do dolnych mięśni gałki ocznej, okostnej oczodołu i gruczołu łzowego.",
+"strona": "299"
+},
+{
+"id": "tt-zebodolowe-gorne-przednie",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "tt-zebodolowe-gorne-przednie",
+"pole": "i",
+"jest": null,
+"ma_byc": "W drobnych kanalikach od kanału podoczodołowego ku dołowi: zęby przednie, zębodoły, dziąsła.",
+"strona": "299"
+},
+{
+"id": "t-podniebienna-zstepujaca",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "t-podniebienna-zstepujaca",
+"pole": "i",
+"jest": null,
+"ma_byc": "Ku dołowi; w kanale skrzydłowo-podniebiennym dzieli się na tt. podniebienne mniejsze i t. podniebienną większą.",
+"strona": "299"
+},
+{
+"id": "tt-podniebienne-mniejsze",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "tt-podniebienne-mniejsze",
+"pole": "i",
+"jest": null,
+"ma_byc": "Przez otwory podniebienne mniejsze ku tyłowi: podniebienie miękkie i migdałki podniebienne.",
+"strona": "299"
+},
+{
+"id": "tt-podniebienne-mniejsze",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-podniebienna-wstepujaca"
+],
+"strona": "299"
+},
+{
+"id": "t-podniebienna-wieksza",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "t-podniebienna-wieksza",
+"pole": "i",
+"jest": null,
+"ma_byc": "Przez otwór podniebienny większy, do przodu w rowkach kostnych podniebienia twardego. Przez kanał przysieczny zespala się z t. nosową tylną przegrody.",
+"strona": "299"
+},
+{
+"id": "t-podniebienna-wieksza",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"tt-nosowe-tylne-przegrody"
+],
+"strona": "299"
+},
+{
+"id": "t-kanalu-skrzydlowego",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "t-kanalu-skrzydlowego",
+"pole": "i",
+"jest": null,
+"ma_byc": "Nieznaczna, często z t. podniebiennej zstępującej; przez kanał skrzydłowy ku tyłowi: górna część gardła, trąbka słuchowa, jama bębenkowa.",
+"strona": "299"
+},
+{
+"id": "t-kanalu-skrzydlowego",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-gardlowa-wstepujaca",
+"t-rylcowo-sutkowa"
+],
+"strona": "299"
+},
+{
+"id": "t-klinowo-podniebienna",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "t-klinowo-podniebienna",
+"pole": "i",
+"jest": "Do jamy nosowej.",
+"ma_byc": "Przez otwór klinowo-podniebienny na sklepienie tylnej części jamy nosowej; tu dzieli się na tt. nosowe tylne. Jedna gałąź biegnie na podstawie czaszki ku tyłowi do górnej części gardła.",
+"strona": "299"
+},
+{
+"id": "t-klinowo-podniebienna",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-gardlowa-wstepujaca"
+],
+"strona": "299"
+},
+{
+"id": "tt-nosowe-tylne-boczne",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "tt-nosowe-tylne-boczne",
+"pole": "i",
+"jest": null,
+"ma_byc": "Na ścianie bocznej jamy nosowej do przodu: obie powierzchnie małżowin i przewody nosowe.",
+"strona": "299"
+},
+{
+"id": "tt-nosowe-tylne-przegrody",
+"pole": "s",
+"jest": null,
+"ma_byc": "299",
+"strona": "299"
+},
+{
+"id": "tt-nosowe-tylne-przegrody",
+"pole": "i",
+"jest": null,
+"ma_byc": "Po sklepieniu jamy nosowej na przegrodę, aż do dna. Jedna z nich biegnie z n. nosowo-podniebiennym i przez kanał przysieczny łączy się z t. podniebienną większą.",
+"strona": "299"
+},
+{
+"id": "tt-nosowe-tylne-przegrody",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-podniebienna-wieksza",
+"t-wargowa-gorna"
+],
+"strona": "299"
+},
+{
+"id": "t-bebenkowa-dolna",
+"pole": "s",
+"jest": null,
+"ma_byc": "292",
+"strona": "292"
+},
+{
+"id": "t-bebenkowa-dolna",
+"pole": "i",
+"jest": null,
+"ma_byc": "Z nerwem przez kanalik bębenkowy do jamy bębenkowej; na wzgórku tworzy delikatną sieć z pozostałymi tętnicami jamy.",
+"strona": "292"
+},
+{
+"id": "t-rylcowo-sutkowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "294",
+"strona": "294"
+},
+{
+"id": "t-rylcowo-sutkowa",
+"pole": "i",
+"jest": "Przez otwór rylcowo-sutkowy do kanału n. twarzowego.",
+"ma_byc": "Przez otwór rylcowo-sutkowy do kanału n. twarzowego i wzdłuż niego; oddaje też gg. sutkowe do komórek sutkowych.",
+"strona": "294"
+},
+{
+"id": "t-rylcowo-sutkowa",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"g-skalista"
+],
+"strona": "294"
+},
+{
+"id": "g-strzemiaczkowa",
+"pole": "s",
+"jest": null,
+"ma_byc": "294",
+"strona": "294"
+},
+{
+"id": "g-strzemiaczkowa",
+"pole": "i",
+"jest": null,
+"ma_byc": "Do m. strzemiączkowego.",
+"strona": "294"
+},
+{
+"id": "t-bebenkowa-tylna",
+"pole": "s",
+"jest": null,
+"ma_byc": "294",
+"strona": "294"
+},
+{
+"id": "t-bebenkowa-tylna",
+"pole": "i",
+"jest": null,
+"ma_byc": "Ze struną bębenkową przez jej kanalik do jamy bębenkowej (błona śluzowa).",
+"strona": "294"
+},
+{
+"id": "t-bebenkowa-tylna",
+"pole": "zesp",
+"jest": null,
+"ma_byc": [
+"t-bebenkowa-przednia"
+],
+"strona": "294"
+},
+{
+"id": "t-blednika",
+"pole": "s",
+"jest": null,
+"ma_byc": "307",
+"strona": "307"
+},
+{
+"id": "t-blednika",
+"pole": "i",
+"jest": "Parzysta, cienka; z n. statyczno-słuchowym do przewodu słuchowego wewnętrznego – ucho wewnętrzne.",
+"ma_byc": "Parzysta, cienka; zmiennie ze środkowej części t. podstawnej albo z t. dolnej przedniej móżdżku. Z n. statyczno-słuchowym do przewodu słuchowego wewnętrznego; jak nerw dzieli się na gałęzie do ucha wewnętrznego.",
+"strona": "307"
+}
+]

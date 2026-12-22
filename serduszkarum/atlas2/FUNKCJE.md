@@ -16,3 +16,24 @@
 **Interfejs testowy `_t`** (90_api.js): pos, poss, geo, state, vis, act, sys, sysOf, nzyl, path, hit, panel, lab, look, sel, reg, plate, fly, cam, ident, nart, shown, cover, inPlate, plates, boxOf, dump, hits, labov, diag, budget, hl, find, pick, vel, gesture, schem, schemLayout, schemSvg, schemSet, schemAct, schemBack, schemAuto, schemScore, lmk, labels. Zależne od starego płótna (hl, budget, labov, vel) wystarczy zastąpić odpowiednikiem.
 **Oddechowy** (70_odd.js): obszary, linie, znaczniki; stuknięcie schodzi w głąb stosu obszarów – etap 2.
 Dostępność: etykiety przycisków, `aria-pressed`, widoczny fokus, ograniczenie ruchu (`prefers-reduced-motion`). Przeczytane tylko nagłówki i komentarze – szczegóły zachowania sprawdź w kodzie.
+
+## Stan w nowym atlasie (SILNIK, 22.12 – sprawdzone z R/atlas/src i testami A/silnik/testy.js)
+| funkcja starego atlasu | nowy atlas |
+|---|---|
+| Wróć, okno na całą stronę, Tab w środku, Escape (okno → wybór → sprawdzian → zamknij), Wstecz przeglądarki | jest; Escape zamyka najpierw otwarte okno wyboru/menu |
+| pasek okolic | jest; okolica z kilkoma tablicami otwiera okno z miniaturami; na telefonie przycisk z nazwą tablicy |
+| wyszukiwarka (`/`, strzałki, Enter, Escape, grupy) | jest; dodatkowo nazwy angielskie i nazwy tablic |
+| Tętnice / Żyły / Oddechowy / Wszystko | Tętnice nowe; pozostałe otwierają stary atlas w tym układzie, „Tętnice” wraca |
+| Rozwiń wszystko / Zwiń / rozwiń gałęzie jednego naczynia | jest (Zwiń = same pnie; Rozwiń = wszystkie drobiazgi i podpisy bez przybliżania) |
+| Podpisy / Numerki + legenda numerków | jest (legenda w zakładce „Tablica”, także na telefonie) |
+| Sprawdź się, z gałęzi, Odsłoń wszystkie, Od nowa, licznik, nazwy zasłonięte w schemacie | jest; licznik dotyczy całej tablicy, odsłonięte nazwy zbierają się na liście |
+| opis (wszystkie pola: skąd, grupa, przedłużenie, drugie źródło, współtworzy, dalej jak, tworzą je, zespolenie, gałęzie w grupach, źródło) | jest; dodatkowo ster ↑ ← → ↓ z nazwami i „3. z 7” |
+| droga krwi | okruszki nad ryciną + poświata od serca; dodatkowo „poprzednio oglądane” |
+| Tablica X, Pokaż na rycinie | jest |
+| legenda | jest (zakładka „Tablica”, przycisk Legenda) |
+| podświetlenie wyboru, gałęzi, drogi; najechanie; synchronizacja ze schematem | jest; trzy warianty wyglądu (`hl`) pominięte – został jeden, ten z wzorca |
+| kamera: mysz, kółko, szczypanie, dwuklik, bezwładność, + − 0 | jest; strzałki chodzą po drzewie (plan), Shift+strzałki przesuwają |
+| schemat rozgałęzień: przodkowie „⋯ N”, rodzeństwo, „pokaż więcej”, strona i kolejność z ryciny, przedłużenie, zespolenia, poziomy orientacyjne, ognisko = to, na co patrzy kamera, zwijanie zapamiętane | jest; zawsze obok ryciny (od 1560 px osobna kolumna), łuki zespoleń zastąpione wierszem „⇄ zespolenie: …” |
+| pamięć stanu, stare zapisy | jest |
+| karta w notatce, otwarcie na naczyniu | jest; dodatkowo przycisk „W atlasie” przy tytułach notatek |
+| `_t` | jest (te same nazwy); `hl`, `budget`, `diag`, `vel`, `perf` bez treści – dotyczyły starego płótna |

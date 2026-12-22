@@ -1,0 +1,8 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas 2 – próba aplikacji</title>
+<link rel="stylesheet" href="/narz/fonts.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="app.css"><style>:root{--sans:'Jakarta Var',system-ui,sans-serif;--serif:'Fraunces Var',Georgia,serif}body{margin:0;background:#efe4d0}</style>
+<body><script src="atlas.js"></script><script src="app.js"></script><script>
+/* Cała aplikacja bez strony. Najpierw: python3 A/silnik/zloz_atlas.py --tylko-dane; potem node A/silnik/serwer.js → http://localhost:8757/silnik/app.html?id=…&t=…&en=1 */
+const q=new URLSearchParams(location.search),j=u=>fetch(u).then(r=>{if(!r.ok)throw r.status;return r.json()});
+Promise.all([j('/dane/mapa_tetnic.json'),j('/silnik/wyjscie/dane.json')]).then(([d,n])=>{window.ap=Atlas2App({drzewo:d.drzewo,regiony:d.regiony,zrodlo:d.zrodlo,dane:n,adres:f=>'/silnik/wyjscie/atlas/'+f,jezyk:()=>q.get('en')?'en':'la',stary:u=>{window.stary=u;return true}});
+window.gotowe=ap.otworz({id:q.get('id'),tablica:q.get('t')}).then(()=>1)});
+</script></body></html>

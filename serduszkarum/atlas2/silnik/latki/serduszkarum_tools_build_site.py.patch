@@ -1,0 +1,35 @@
+--- a/serduszkarum/tools/build_site.py
++++ b/serduszkarum/tools/build_site.py
+@@ -788,7 +788,7 @@
+ FIG_ID_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_-]*$')
+ FIG_CSS_VARS = ('--fig-art', '--fig-ven', '--fig-mix', '--fig-oth', '--fig-soft')
+ # interactive apps embedded in the notes with "@app <id> | caption": data file (in DATA), code (next to this script), validator name
+-NOTE_APPS = {'mapa-tetnic': {'data': 'mapa_tetnic.json', 'js': 'app_mapa_tetnic.js', 'css': 'app_mapa_tetnic.css', 'check': 'check_mapa'}}
++NOTE_APPS = {'mapa-tetnic': {'data': 'mapa_tetnic.json', 'js': ['app_mapa_tetnic.js', 'app_atlas2.js'], 'css': ['app_mapa_tetnic.css', 'app_atlas2.css'], 'check': 'check_mapa'}}   # Atlas 2 (tętnice) stoi za starym atlasem, który zostaje dla żył i układu oddechowego
+ 
+ 
+ def slug(s):
+@@ -1260,14 +1260,15 @@
+         d, line = globals()[A['check']](load_json(os.path.join(data_dir, A['data']), A['data']), A['data'], warn)
+         appd[aid] = d
+         for kind, acc in (('css', css), ('js', js)):
+-            path = os.path.join(HERE, A[kind])
+-            try:
+-                txt = open(path, encoding='utf8').read()
+-            except FileNotFoundError:
+-                raise SrcError('app "%s": %s not found next to build_site.py' % (aid, A[kind]))
+-            if re.search(r'</(script|style)', txt, re.I):
+-                raise SrcError('%s: must not contain "</script" or "</style"' % A[kind])
+-            acc.append(txt)
++            for fn in (A[kind] if isinstance(A[kind], list) else [A[kind]]):
++                path = os.path.join(HERE, fn)
++                try:
++                    txt = open(path, encoding='utf8').read()
++                except FileNotFoundError:
++                    raise SrcError('app "%s": %s not found next to build_site.py' % (aid, fn))
++                if re.search(r'</(script|style)', txt, re.I):
++                    raise SrcError('%s: must not contain "</script" or "</style"' % fn)
++                acc.append(txt)
+         rep.append('  %-14s %s  (data: %s)' % (aid, line, A['data']))
+     return appd, '\n'.join(css), '\n'.join(js), rep
+ 
