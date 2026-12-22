@@ -1637,6 +1637,18 @@
                  "t-wsteczna-promieniowa"
                 ],
                 "s": "336"
+               },
+               {
+                "id": "t-gleboka-ramienia--g-naramienna",
+                "n": "g. naramienna",
+                "la": "r. deltoideus",
+                "s": "336"
+               },
+               {
+                "id": "t-odzywcza-kosci-ramiennej",
+                "n": "t. odżywcza kości ramiennej",
+                "la": "a. nutricia humeri",
+                "s": "336"
                }
               ],
               "s": "336"
@@ -1852,7 +1864,15 @@
                   "n": "t. międzykostna przednia",
                   "la": "a. interossea anterior",
                   "i": "Na przedniej powierzchni błony międzykostnej z n. międzykostnym przednim, przykryta zginaczem głębokim palców i długim kciuka. Na górnym brzegu m. nawrotnego czworobocznego przechodzi przez błonę na tył, do sieci grzbietowej nadgarstka; mała gałąź zostaje z przodu.",
-                  "s": "349"
+                  "s": "349",
+                  "c": [
+                   {
+                    "id": "t-posrodkowa",
+                    "n": "t. pośrodkowa",
+                    "la": "a. mediana",
+                    "s": "349"
+                   }
+                  ]
                  },
                  {
                   "id": "t-miedzykostna-tylna",
@@ -1907,8 +1927,20 @@
                 ]
                }
               ]
+             },
+             {
+              "id": "t-powierzchowna-faldu-lokciowego",
+              "n": "t. powierzchowna fałdu łokciowego",
+              "la": "a. plicae cubiti superficialis",
+              "s": "338"
              }
             ]
+           },
+           {
+            "id": "gg-podlopatkowe",
+            "n": "gg. podłopatkowe",
+            "la": "rr. subscapulares",
+            "s": "324"
            }
           ]
          }
@@ -2108,7 +2140,15 @@
               "w": 1,
               "d": "L1/L2",
               "i": "Z bocznego obwodu aorty, na wysokości chrząstki L1/L2, 1–2 cm poniżej t. krezkowej górnej; 6–8 mm średnicy. Prawa dłuższa niż lewa, biegnie za ż. główną dolną. Gałęzie boczne: t. nadnerczowa dolna, gg. moczowodowe, gg. torebki tłuszczowej; we wnęce dzieli się na gałęzie przed i za miedniczką nerkową.",
-              "s": "369–371"
+              "s": "369–371",
+              "c": [
+               {
+                "id": "t-nadnerczowa-dolna",
+                "n": "t. nadnerczowa dolna",
+                "la": "a. suprarenalis inferior",
+                "s": "369"
+               }
+              ]
              },
              {
               "id": "t-jadrowa-t-jajnikowa",
@@ -2394,6 +2434,14 @@
             "s": "390–391",
             "zesp": [
              "tt-krzyzowe-boczne"
+            ],
+            "c": [
+             {
+              "id": "t-ledzwiowa-najnizsza",
+              "n": "t. lędźwiowa najniższa",
+              "la": "a. lumbalis ima",
+              "s": "390"
+             }
             ]
            },
            {
