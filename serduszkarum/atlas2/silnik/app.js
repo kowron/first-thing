@@ -31,6 +31,7 @@ const wczyt = k => { try { return JSON.parse(localStorage.getItem(k) || 'null');
 const zapisz = (k, v) => { try { localStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v)); } catch (_) { /* pamięć niedostępna – atlas działa bez niej */ } };
 
 function Atlas2App(o) {
+  const TABEN = {"serce": "Heart", "aorta-piersiowa": "Aortic arch and thoracic aorta", "klatka-przod": "Anterior thoracic wall (tłum. własne)", "szyja": "Neck", "glowa-bok": "Head", "jezyk-gardlo": "Tongue and pharynx", "szczekowa": "Maxillary artery", "jama-nosowa": "Nasal cavity", "ucho": "Ear", "mozg": "Brain", "oczodol": "Orbit", "rdzen": "Spinal cord", "pacha": "Axillary region", "ramie": "Arm and elbow", "przedramie": "Forearm", "reka": "Hand", "aorta-brzuszna": "Abdominal aorta", "pien-trzewny": "Coeliac trunk", "krezkowe": "Superior and inferior mesenteric arteries", "miednica-meska": "Male pelvis (tłum. własne)", "miednica-zenska": "Female pelvis (tłum. własne)", "krocze": "Perineum", "pachwina": "Inguinal region", "udo": "Thigh", "kolano": "Knee", "podudzie": "Leg", "stopa": "Foot"};   // tytuły tablic w trybie angielskim (FIPAT; własne oznaczone)
   const {D, L: LISTA} = window.Atlas2.drzewo(o.drzewo), DN = o.dane, TAB = DN.tablice, ISTN = t => !!TAB[t];
   const REG = Object.fromEntries(o.regiony.map(r => [r.id, r.n])), TETN = LISTA.filter(n => n.nacz), NT = TETN.length;
   const TWORZY = {}; for (const n of LISTA) for (const i of n.tworza || []) (TWORZY[i] = TWORZY[i] || []).push(n.id);
@@ -166,7 +167,7 @@ function Atlas2App(o) {
       const t = at.tablica; tt.append(el('span', 'a2-reg', (REG[n.r] || '') + (n.typ === 'luk' || n.typ === 'kolo' ? ' · zespolenie' : '') + (gdzieIndziej(id) ? '' : ' · ' + t.n)), el('h2', '', duza(pelna(n.n)))); const obc = nazwaObca(n); if (obc) tt.append(obc);
       gl.append(tt, guz('a2-x', '', 'x', () => at.wybierz(null), 'Zamknij opis')); P.append(gl, ster(id)); if (zak === 'tablica' && uk !== 'pc') zak = 'tablica';
     } else {
-      const T = at.tablica, ile = new Set(T.nacz.filter(c => !c.t && D[c.id] && D[c.id].nacz).map(c => c.id)).size; tt.append(el('span', 'a2-reg', T.id === 'calosc' ? 'Atlas tętnic' : REG[(TAB[T.id] || {}).o] || ''), el('h2', '', T.id === 'calosc' ? 'Od serca po łuk podeszwowy' : T.n)); if (T.id !== 'calosc') tt.append(el('p', 'a2-la', [T.la, ile + ' ' + odm(ile, 'tętnica', 'tętnice', 'tętnic')].filter(Boolean).join(' · ')));
+      const T = at.tablica, ile = new Set(T.nacz.filter(c => !c.t && D[c.id] && D[c.id].nacz).map(c => c.id)).size; tt.append(el('span', 'a2-reg', T.id === 'calosc' ? 'Atlas tętnic' : REG[(TAB[T.id] || {}).o] || ''), el('h2', '', T.id === 'calosc' ? 'Od serca po łuk podeszwowy' : T.n)); if (T.id !== 'calosc') tt.append(el('p', jezyk() === 'en' ? 'a2-la en' : 'a2-la', [jezyk() === 'en' ? TABEN[T.id] || '' : T.la, ile + ' ' + odm(ile, 'tętnica', 'tętnice', 'tętnic')].filter(Boolean).join(' · ')));
       gl.append(tt); if (uk === 'tel') gl.append(guz('a2-roz', '', 'g', () => { ST.ark0 = ST.ark0 === 'pol' ? 'maly' : 'pol'; arkUstaw(); }, 'Rozwiń listę tętnic')); P.append(gl); if (zak === 'opis') zak = 'tablica';
     }
     if (schOsobno && zak === 'schemat') zak = n ? 'opis' : 'tablica';
@@ -303,7 +304,10 @@ function Atlas2App(o) {
     R.forEach((r, i) => { const b = guz(i ? '' : 'def', '', '', () => wybierzWynik(r)); b.id = 'a2-w' + i; b.setAttribute('role', 'option'); b.setAttribute('aria-selected', 'false'); b._r = r; const n = r.n; if (n) { b.append(el('b', '', duza(pelna(n.n)))); const s = el('small'), en = DN.en[n.id]; const ob = jezyk() === 'en' && en ? en.replace('~', '') : n.la; if (ob) s.append(el('i', '', ob), ' · '); s.append((n.grupa ? 'grupa gałęzi · ' : '') + (n.rp ? 'od: ' + D[n.rp].n : '')); b.append(s); } else { b.append(el('b', '', TAB[r.t].n), el('small', '', 'tablica · ' + (REG[TAB[r.t].o] || 'całe ciało'))); } C.wyn.append(b); });
     if (!R.length) C.wyn.append(el('p', '', 'Brak tętnicy o takiej nazwie')); C.wyn.hidden = false; C.inp.setAttribute('aria-expanded', 'true');
   }
-  function wybierzWynik(r) { szukajPokaz(false); C.inp.blur(); at.pole.focus({preventScroll: true}); if (r.t) return idzTablica(r.t); wybierzId(r.n.id); }
+  function wybierzWynik(r) { const pyt = prosto(C.inp.value); szukajPokaz(false); C.inp.blur(); at.pole.focus({preventScroll: true}); if (r.t) return idzTablica(r.t);
+    /* hasła „męskie / żeńskie”: pytanie o część żeńską otwiera miednicę żeńską */
+    if (/^(t-nasieniowodu-t-maciczna|t-jadrowa-t-jajnikowa)$/.test(r.n.id) && /macic|jajnik|uteri|ovari/.test(pyt)) { zapamietaj(); return at.otworz('miednica-zenska', r.n.id); }
+    wybierzId(r.n.id); }
   function wybierzId(id) { const n = D[id]; if (!n) return; if (ST.quiz && zakryj(id)) ST.qr[id] = 1; if (n.grupa && n.rp) { if (ST.x[n.rp] === 0 || ST.mode === 'trunks') ST.x[n.rp] = 1; } zapamietaj(); return at.wybierz(id, {kadr: 'zawsze'}); }
   function szukajKlaw(e) {
     if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); if (!C.wyn.hidden && uk === 'pc') { C.wyn.hidden = true; C.inp.setAttribute('aria-expanded', 'false'); } else szukajPokaz(false); return; } if (C.wyn.hidden) return; const B = [...C.wyn.querySelectorAll('button')]; if (!B.length) return; let i = B.findIndex(b => b.classList.contains('cur'));

@@ -141,3 +141,4 @@ Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkana�
 
 ## Angielski (22.12.2026)
 Wszystkie działy mają tryb angielski w każdej zakładce (przełącznik ŁAC/ANG w nagłówku, wspólny `cialko:lang`). Szpilki w Czaszce: pola `en`, `en_alt`, `en_own` (własne tłumaczenie) w `anatomium/src/czaszka/data.json`; 6 niejednoznacznych etykiet bez angielskiego. `build_hub.py` kopiuje już także `czaszka/data.json` i skrypty Tułowia.
+- **Tętnice opublikowane 22.12.2026 wieczorem**: 28 tablic, sprawdzone z Bochenkiem, 666 poprawek opisów i stron w `mapa_tetnic.json`. Składanie: `serduszkarum/atlas2/silnik/osadz.md`; łatki w `build_site.py`, `template.html`, `build_hub.py` już nałożone. Żyły, Oddechowy i Wszystko otwierają na razie stary atlas. Do decyzji: 7 tętnic, które Bochenek opisuje, a nie ma ich w danych (m.in. t. pośrodkowa, t. nadnerczowa dolna, t. lędźwiowa najniższa).
