@@ -54,6 +54,28 @@ if (bledy.length) {
 }
 
 fs.writeFileSync(cel, plikDanych(karty, nazwy));
+
+// Opcjonalny scalenia.json: [[nowy klucz, [stare klucze]], …] — do przeniesienia postępu.
+const plikScalen = path.join(katalog, 'scalenia.json');
+if (fs.existsSync(plikScalen)) {
+  const scalenia = JSON.parse(fs.readFileSync(plikScalen, 'utf8'));
+  const klucze = new Set(karty.map((k) => k[0]));
+  const zle = scalenia.filter(([nowy, stare]) => !klucze.has(nowy) || stare.some((k) => klucze.has(k)));
+  if (zle.length) {
+    console.error(`Błąd: scalenia.json nie zgadza się z kartami, np. ${zle[0][0]}.`);
+    process.exit(1);
+  }
+  fs.writeFileSync(
+    path.join(korzen, 'src/dane/fiszki-scalenia.ts'),
+    `// Plik wygenerowany przez \`npm run fiszki:import\` — nie edytuj ręcznie.
+/** Karta, która zastąpiła kilka starszych: [nowy klucz, stare klucze]. Służy do przeniesienia postępu. */
+export const SCALENIA: readonly (readonly [number, readonly number[]])[] = [
+${scalenia.map(([n, s]) => `  [${n}, [${s.join(', ')}]],`).join('\n')}
+];
+`,
+  );
+  console.log(`Scalone karty: ${scalenia.length}.`);
+}
 console.log(`Zapisano ${path.relative(korzen, cel)}: ${karty.length} kart z ${nazwy.length} plików.`);
 for (const t of meta.TALIE_ROZDZIALOW) {
   const z = karty.filter((k) => t.rozdzialy.includes(k[1]));

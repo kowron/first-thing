@@ -10,6 +10,8 @@ import {
   type Odsylacz,
   type PostepFiszek,
 } from './postep';
+import { SCALENIA } from '../dane/fiszki-scalenia';
+import { przeniesScalone } from './scalenia';
 import { TALIA_KARTY, taliePodspodem, type Talia } from './talie';
 
 type Kontekst = {
@@ -32,8 +34,9 @@ function pamiec(): Storage | undefined {
   }
 }
 
-/** Zapisany postęp, ułożony według obecnego podziału kart na rozdziały. */
-const wczytaj = () => uporzadkujPostep(wczytajPostepFiszek(pamiec()), (id) => TALIA_KARTY.get(id));
+/** Zapisany postęp, przeniesiony na scalone karty i ułożony według obecnego podziału na rozdziały. */
+const wczytaj = () =>
+  uporzadkujPostep(przeniesScalone(wczytajPostepFiszek(pamiec()), SCALENIA), (id) => TALIA_KARTY.get(id));
 
 export function StanFiszekProvider({ children }: { children: ReactNode }) {
   const [postep, setPostep] = useState<PostepFiszek>(wczytaj);
