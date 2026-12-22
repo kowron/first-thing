@@ -1,0 +1,43 @@
+/* ---------- pejzaż pod kartami ----------
+   Wszystko liczone w jednostkach --u od środka dolnej krawędzi; --fx przesuwa kadr (na telefonie środkiem jest chata z sankami). */
+.ground{--u:calc(100vw/650);--fx:296;--um:calc(100vw/650);--fm:128;--nb:58px;--st:-10px;position:relative;z-index:-1;flex:1 0 auto;display:flex;flex-direction:column;justify-content:flex-end}
+.pejz{position:relative;flex:none;height:calc(var(--u)*478 + var(--nb))}
+.gory{position:absolute;left:50%;bottom:calc(200*var(--u));width:calc(2800*var(--um));height:calc(490*var(--um));margin-left:calc((-1400 - var(--fm))*var(--um))}
+.scena{position:absolute;left:50%;bottom:0;width:0;height:0}
+.tlo{position:absolute;left:calc((-1400 - var(--fx))*var(--u));bottom:0;width:calc(2800*var(--u));height:calc(480*var(--u));overflow:visible}
+.gory,.tlo,.scena>.tw0,.scena>.tw1,.r svg,.r i{pointer-events:none}
+.scena>.r{position:absolute;left:calc((var(--x) - var(--fx))*var(--u));bottom:calc(var(--y)*var(--u));width:calc(var(--w)*var(--u));height:calc(var(--h)*var(--u));margin:0;padding:0;border:0;background:none;-webkit-tap-highlight-color:transparent}
+.scena>.r svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.kt{font:600 8.6px var(--disp);fill:#ffe9b8}.kr{font:700 8.8px var(--disp);fill:#ffe9b8;text-anchor:end}
+.q{fill:var(--t2);color:var(--t4)}
+.foot{position:relative;width:100%;margin:var(--st) auto 0;max-width:1240px;
+  padding:0 max(var(--pad),env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 16px) max(var(--pad),env(safe-area-inset-left,0px));
+  font-size:14px;line-height:1.5;color:var(--fk)}
+.foot span{display:block;max-width:30em}
+@media(min-width:700px){.ground{--u:.86px;--fx:150;--um:.84px;--fm:40;--nb:6px;--st:-34px}}
+@media(min-width:1180px){.ground{--u:1px;--fx:40;--um:1px;--fm:24;--nb:64px;--st:-74px}}
+@media(min-width:1340px){.ground{--fx:0;--fm:0;--nb:0px}}
+@media(min-width:2700px){.ground{--u:calc(100vw/2700);--um:calc(100vw/2700)}}
+
+/* pełnia (24 grudnia 2026 naprawdę wypada): na telefonie wschodzi zza grani, na szerszych ekranach wisi obok kart */
+.ksiezyc{position:absolute;left:var(--mx);bottom:var(--my);width:var(--ms);height:var(--ms);margin:0;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ksiezyc svg{position:absolute;inset:0;width:100%;height:100%}
+.ksiezyc::before{content:"";position:absolute;inset:-62%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,244,214,.55),rgba(255,236,206,.18) 46%,rgba(255,236,206,.05) 70%,rgba(255,236,206,0))}
+.kf{display:none}
+.ground{--mx:calc(50% + 42px);--my:calc(200*var(--u) + 186*var(--um));--ms:78px;--kcien:var(--kc1)}
+@media(min-width:700px){.ground{--mx:calc(83% - 56px);--my:500px;--ms:112px;--kcien:var(--kc2)}}
+@media(min-width:1180px){.ground{--mx:calc(50% - 164px);--my:386px;--ms:92px;--kcien:var(--kc3)}}
+@media(min-width:1340px){.ground{--mx:calc(50% + (620px - var(--pad) + 50vw)/2 - 56px);--my:730px;--ms:112px;--kcien:var(--kc4)}}
+
+.sn{opacity:var(--sno)}
+/* dym z komina: trzy kłęby na własnych warstwach */
+.komin{cursor:pointer}.komin::before,.okisc::before{content:"";position:absolute;inset:-9px}
+.komin i{position:absolute;left:50%;bottom:0;width:46%;aspect-ratio:1;margin-left:-23%;border-radius:50%;background:radial-gradient(closest-side,var(--dym) 20%,transparent);opacity:0;animation:dym 8s linear infinite}
+.komin i:nth-child(2){animation-delay:-1.6s}.komin i:nth-child(3){animation-delay:-3.2s}.komin i:nth-child(4){animation-delay:-4.8s}.komin i:nth-child(5){animation-delay:-6.4s}
+@keyframes dym{0%{opacity:0;transform:translate(0,12%) scale(.32)}10%{opacity:.8;transform:translate(3%,-18%) scale(.5)}40%{opacity:.6;transform:translate(26%,-104%) scale(1.05,.95)}70%{opacity:.3;transform:translate(74%,-196%) scale(1.7,1.35)}100%{opacity:0;transform:translate(140%,-268%) scale(2.4,1.7)}}
+/* gwiazda kolędnicza świeci od środka */
+.koled,.sanki{cursor:pointer}
+.kg{position:absolute;inset:-34%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,130,.62),rgba(255,190,96,.2) 48%,rgba(255,190,96,0));animation:halo 4.6s ease-in-out infinite alternate}
+/* zorza: tylko nocą */
+.zorza{display:none}
+@@ZORZA@@

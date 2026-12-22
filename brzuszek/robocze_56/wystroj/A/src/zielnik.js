@@ -12,21 +12,25 @@ function zHoles(s,m){var d='',i;if(s)for(i=0;i<s.length;i+=7){var x=s[i],y=s[i+1
 function zDots(o,m){var d='',i;if(o)for(i=0;i<o.length;i+=3){var r=Math.round(o[i+2]*m);d+='M'+(o[i]-r)+' '+o[i+1]+'a'+r+' '+r+' 0 1 0 '+2*r+' 0a'+r+' '+r+' 0 1 0 '+(-2*r)+' 0z'}return d}
 /* arkusz: miękki cień, cień przy krawędzi, jasny brzeg (grubość papieru), papier, światło i ziarno. u = jednostek rysunku na 1 px ekranu,
    lod: 0 – ikonka (bez drobiazgów, grubsze nacięcia), 1 – mała, 2 – plakat; fx = −1 przy lustrzanym odbiciu (światło zawsze z lewej u góry) */
-function zSheet(a,u,lod,map,pat,fx){var k=a[3]||{},c=a[0],z=a[1],D=a[2]+zHoles(k.s,lod<1?1.45:1)+(lod<1?'':zHoles(k.t,1))+zDots(k.o,lod<1?1.25:1),id='z'+(++ZID),h='',s='<use href="#'+id+'" ';if(map&&map[c])c=map[c];
+function zSheet(a,u,lod,map,fx){var k=a[3]||{},c=a[0],z=a[1],D=a[2]+zHoles(k.s,lod<1?1.45:1)+(lod<1?'':zHoles(k.t,1))+zDots(k.o,lod<1?1.25:1),id='z'+(++ZID),h='',s='<use href="#'+id+'" ';if(map&&map[c])c=map[c];
   if(z){var p=(z>2?2.6:z>1?1.7:1)*u*(lod<1?.8:1);
     if(lod>0)h+=s+'class="za" transform="translate('+zR(p*fx)+' '+zR(2*p)+')" style="stroke-width:'+zR(2.6*p)+'"/>';
     h+=s+'class="zc" transform="translate('+zR(.5*p*fx)+' '+zR(.95*p)+')"/>'}
   h+='<g class="q'+c+'">'+(z?s+'class="zr" transform="translate('+zR(-.45*u*fx)+' '+zR(-.6*u)+')"/>':'')+'<path id="'+id+'" fill-rule="evenodd" d="'+D+'"/></g>';
-  if(lod>1&&z&&a[2])h+=s+'fill="url(#zlg)"/>'+s+'fill="url(#'+pat+')"/>';
+  if(lod>1&&z&&a[2]&&a[2].length>150)h+=s+'fill="url(#zlg)"/>';
   return h}
 function zInner(o,u,lod,map,fx){var h='',g=null,pat='zpap',i,k;fx=fx||1;
   if(lod>1){pat='zp'+(++ZID);h+='<defs><pattern id="'+pat+'" href="#zpap" patternTransform="scale('+zR(u*5)/10+')"/></defs>'}
-  /* cień całości na podłożu: obrys rozmyty kilkoma coraz szerszymi, prawie przezroczystymi kreskami (lżejsze od filtra) */
-  if(lod>0){i='z'+(++ZID);h+='<path class="sil" id="'+i+'" d="'+o.h+'"/>';for(k=0;k<4;k++)h+='<use href="#'+i+'" class="zb" transform="translate('+zR((.6+k*.7)*u*fx)+' '+zR((2.4+k*1.5)*u)+')" style="stroke-width:'+zR((1+k*4.4)*u)+'"/>'}
+  /* cień całości na podłożu: obrys rozmyty dziewięcioma coraz szerszymi, prawie przezroczystymi kreskami (lżejsze od filtra; przy mniejszej liczbie widać stopnie).
+     Sylwetka sama jest niewidoczna przez otoczkę .nic, a nie przez regułę na .sil – w Safari kopie <use> dziedziczą reguły oryginału */
+  if(lod>0){i='z'+(++ZID);h+='<g class="nic"><path class="sil" id="'+i+'" d="'+o.h+'"/></g>';var kn=lod>1?9:5,ks=8/(kn-1);for(k=0;k<kn;k++)h+='<use href="#'+i+'" class="zb" transform="translate('+zR((.6+k*ks*.27)*u*fx)+' '+zR((2+k*ks*.62)*u)+')" style="stroke-width:'+zR((.6+k*ks*1.9)*u)+(kn<9?';opacity:.03':'')+'"/>'}
   o.l.forEach(function(a){var q=a[3]||{},n=q.g||null;if(q.f&&lod<1)return;
     if(n!==g){if(g)h+='</g>';if(n){var G=(o.g||{})[n]||{};h+='<g class="zg zg-'+n+(G.a?' zsw':'')+'" style="transform-origin:'+(G.cx||0)+'px '+(G.cy||0)+'px'+(G.a?';--a:'+G.a+'deg;--t:'+(G.t||8)+'s':'')+'">'}g=n}
-    h+=zSheet(a,u,lod,map,pat,fx)});
-  return h+(g?'</g>':'')}
+    h+=zSheet(a,u,lod,map,fx)});
+  if(g)h+='</g>';
+  /* ziarno: jeden arkusz faktury na całej sylwetce (nie na każdej warstwie z osobna – dużo lżejsze, a wygląda tak samo) */
+  if(lod>1&&i&&o.h)h+='<use href="#'+i+'" fill="url(#'+pat+')"/>';
+  return h}
 /* gotowy obrazek o szerokości w px (opcjonalnie: wysokość kadru, klasa, podmiana kolorów) */
 function zSvg(n,w,lod,cls,map){var o=ZI[n];if(!o)return '';var v=o.v;return '<svg class="zi'+(cls?' '+cls:'')+'" viewBox="'+v.join(' ')+'" width="'+zR(w)+'" height="'+zR(w*v[3]/v[2])+'" aria-hidden="true" focusable="false">'+zInner(o,v[2]/w,lod==null?(w<76?0:w<150?1:2):lod,map)+'</svg>'}
 /* obrazek wpisany w pole w×h px */

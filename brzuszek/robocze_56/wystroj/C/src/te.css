@@ -1,0 +1,86 @@
+/* ---------- plakat: pas koloru działu z falbanką (muszle rampy scenicznej), w nim wycięte okno z papierową sceną albo książka pop-up (wstawia je dress()) ---------- */
+.lead{position:relative;padding:4px 0 46px}
+.v>.lead{animation:none}
+.lead>*{animation:rise .6s var(--ease) both}
+.lead>*:nth-child(3){animation-delay:.06s}.lead>*:nth-child(4){animation-delay:.12s}.lead>*:nth-child(n+5){animation-delay:.18s}
+.still .lead>*,.lead>.wyc{animation:none}
+.wyc{--sc:28px;position:absolute;z-index:-1;top:-300px;bottom:0;left:calc(50% - 50vw);width:100vw;pointer-events:none}
+/* .wyt – papier pasa; :before i :after – cień, który falbanka rzuca na stronę (bez filtrów: ten sam kształt przesunięty w dół) */
+.wyt,.wyc:before,.wyc:after{position:absolute;inset:0;
+  -webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - var(--sc)/2 + .6px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--sc)/2 - .7px),transparent calc(var(--sc)/2)) 0 100%/var(--sc) calc(var(--sc)/2) repeat-x;
+  mask:linear-gradient(#000,#000) 0 0/100% calc(100% - var(--sc)/2 + .6px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--sc)/2 - .7px),transparent calc(var(--sc)/2)) 0 100%/var(--sc) calc(var(--sc)/2) repeat-x}
+.wyc:before,.wyc:after{content:"";top:50%}
+.wyc:before{background:color-mix(in srgb,var(--w1) 7%,transparent);transform:translate(1px,5px)}
+.wyc:after{z-index:-1;background:color-mix(in srgb,var(--w1) 15%,transparent);transform:translate(.5px,2px)}
+.wyt{background:var(--band) var(--grain)}
+/* rampa: żarówka w każdej muszli falbanki (cała w muszli, żeby blask nie wchodził na napisy); zapalone = umiem (limonka) i do powtórki (bursztyn) */
+.wyr{position:absolute;left:0;right:0;bottom:0;height:calc(var(--sc)*.56);--z:calc(var(--sc)*.128);--c:50% 48%;
+  background:radial-gradient(circle at var(--c),color-mix(in srgb,var(--w1) 24%,var(--band)) calc(var(--z) - .6px),transparent var(--z)) 0 0/var(--sc) 100% repeat-x}
+.wyr i,.wyr b{position:absolute;top:0;bottom:0;background-size:var(--sc) 100%;background-repeat:repeat-x;transition:width .8s var(--ease),left .8s var(--ease)}
+.wyr i{left:0;width:calc(var(--a,0)*var(--sc));background-image:radial-gradient(circle at var(--c),#fffef2 0,#f4ffd0 calc(var(--z)*.5),#c8f26a calc(var(--z)*1.1),color-mix(in srgb,#c8f26a 62%,transparent) calc(var(--z)*1.3),color-mix(in srgb,#c8f26a 0%,transparent) calc(var(--sc)*.40))}
+.wyr b{left:calc(var(--a,0)*var(--sc));width:calc((var(--b,0) - var(--a,0))*var(--sc));background-image:radial-gradient(circle at var(--c),#fffdf0 0,#fde8ad calc(var(--z)*.42),#eeae1f calc(var(--z)*1.05),color-mix(in srgb,#eeae1f 46%,transparent) calc(var(--z)*1.25),color-mix(in srgb,#eeae1f 0%,transparent) calc(var(--sc)*.38))}
+.wyb{position:absolute;inset:0}
+/* scena: .te-in – plany w głębi, .te-okl – arkusz z wyciętym oknem, który je zasłania, .te-out – to, co stoi przed arkuszem;
+   .te-p – plan (głębia: przesuwa go skrypt), .te-v – wejście i ruch własny, .te-k – papier */
+.te,.te-in,.te-out,.te-p{position:absolute;inset:0}
+.te-in{overflow:hidden;bottom:auto;z-index:0}
+.te-okl{z-index:1;position:absolute;inset:0;background:var(--band) var(--grain)}
+.te-p{will-change:transform}
+.te-v{position:absolute;animation:var(--we,none) var(--wt,.95s) cubic-bezier(.2,1.25,.35,1) var(--dl,0ms) backwards,var(--zy,none) var(--zt,6.5s) ease-in-out var(--zd,0s) infinite alternate}
+.te-k{position:absolute;left:0;top:0;width:100%;height:100%}
+.te-zl{--we:te-zl}.te-zp{--we:te-zp}.te-zg{--we:te-zg}.te-zd{--we:te-zd}.te-hop{--we:te-hop}
+@keyframes te-zl{from{translate:-34% 0}}@keyframes te-zp{from{translate:34% 0}}@keyframes te-zg{from{translate:0 -60%}}@keyframes te-zd{from{translate:0 34%}}@keyframes te-hop{0%{translate:0 9%;scale:.86;opacity:0}30%{opacity:1}}
+/* ruch własny: łodygi lekko się kołyszą, to, co wisi, wisi jak wahadło */
+.te-out{z-index:2}
+.te-lisc2{--zy:te-lisc2;--zt:7.4s}.te-lisc3{--zy:te-lisc3;--zt:6.2s}.te-wah{--zy:te-wah;--zt:3.1s}
+@keyframes te-lisc2{from{transform:rotate(-.55deg)}to{transform:rotate(.55deg)}}
+@keyframes te-lisc3{from{transform:rotate(.7deg)}to{transform:rotate(-.7deg)}}
+@keyframes te-wah{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
+.te-mrok{transition:opacity 1.4s var(--ease)}
+/* poziom w okienku wiaderka */
+.te-sok{position:absolute;overflow:hidden}
+.te-sok-f{position:absolute;left:-12%;top:0;width:170%;height:125%;transform:translate3d(0,90%,0);transition:transform 1.6s var(--ease)}
+.te-sok-f .te-k{animation:te-plyn 5s ease-in-out 3 alternate}
+.te-sok-2 .te-k{animation:te-plyn2 4s ease-in-out 3 alternate}
+@keyframes te-plyn{from{transform:translate3d(-14%,0,0)}to{transform:translate3d(4%,1.5%,0)}}@keyframes te-plyn2{from{transform:translate3d(3%,1%,0)}to{transform:translate3d(-13%,0,0)}}
+/* kurtyna: plisowany papier, podnosi się za belkę zakładek */
+.te-kur{position:absolute;z-index:9;background:linear-gradient(180deg,rgba(0,0,0,.26),transparent 26%),repeating-linear-gradient(90deg,var(--w1) 0,color-mix(in srgb,var(--w2) 78%,var(--w1)) 7px,var(--w2) 13px,color-mix(in srgb,var(--w3) 38%,var(--w2)) 16px,var(--w2) 19px,color-mix(in srgb,var(--w2) 70%,var(--w1)) 25px,var(--w1) 30px)}
+.te-kur.te-gora{transform:translate3d(0,-104%,0);transition:transform 1.25s cubic-bezier(.55,.04,.25,1)}
+.te-spi .te-v,.te-spi .te-k,.te-spi .te-pv{animation-play-state:paused!important}
+/* książka pop-up: wachlarz się rozkłada, strony otwierają się od grzbietu, narząd wstaje plan po planie */
+.te-pop{inset:auto}
+.te-wa,.te-wst{position:absolute}.te-wa{inset:0;will-change:transform}
+.te-ws{position:absolute;animation:te-ws .85s cubic-bezier(.25,1.12,.4,1) var(--dl,0ms) backwards}
+@keyframes te-ws{from{transform:rotate(var(--o))}}
+.te-wl{opacity:0;transition:opacity .5s var(--ease)}.te-ws.on .te-wl{opacity:1}
+.te-ks{position:absolute;animation:te-ks .55s cubic-bezier(.3,1.1,.5,1) backwards}
+@keyframes te-ks{from{transform:scaleX(.04)}}
+.te-wst .te-p{inset:0}
+.te-pv{position:absolute;inset:0;transform-origin:50% 96%;animation:te-wst .95s cubic-bezier(.3,.9,.4,1) .2s backwards}
+.te-pl1 .te-pv{animation-delay:.3s}.te-pl2 .te-pv{animation-delay:.4s}
+@keyframes te-wst{0%{transform:perspective(640px) rotateX(86deg);opacity:0}6%{opacity:1}58%{transform:perspective(640px) rotateX(-10deg)}80%{transform:perspective(640px) rotateX(4deg)}100%{transform:none}}
+.te-still .te-ws,.te-still .te-ks,.te-still .te-pv{animation:none}
+.te-bez .te-v{--we:none!important}
+/* miniatury w spisie treści: papierowe narządy na półkach */
+.ntchr{position:relative}
+.te-mini{position:absolute;left:-13px;bottom:4px;width:54px;height:58px;pointer-events:none}
+.te-mk{position:absolute;animation:fade .35s var(--ease) both}
+@media (max-width:359.9px){.te-mini{left:-15px;width:43px;height:50px}}
+@media (min-width:600px){.te-mini{left:-12px;width:58px;height:62px}}
+@media (min-width:1040px){.te-mini{left:-104px;bottom:3px;width:92px;height:92px}}
+/* nagroda: rozeta wyrasta zza paska przycisków */
+.te-nag{position:fixed;z-index:24;pointer-events:none;clip-path:inset(-60vh -60vw 0 -60vw)}
+.te-nag .te-ws{animation:te-ws .52s cubic-bezier(.25,1.25,.4,1) var(--dl,0ms) backwards}
+.te-nag-o{position:absolute}
+.te-nag .te-pv{animation:te-wst .72s cubic-bezier(.3,.9,.4,1) .26s backwards}
+.te-nag .te-pl1{animation-delay:.34s}.te-nag .te-pl2{animation-delay:.42s}
+.te-n1 .te-pv{animation:te-wyg .6s cubic-bezier(.3,1.3,.5,1) .16s backwards}
+@keyframes te-wyg{from{transform:translateY(70%)}}
+.te-zam .te-ws{transform:rotate(var(--o));opacity:0;transition:transform .36s cubic-bezier(.6,0,.8,.4),opacity .08s linear .3s;animation:none}
+.te-zam .te-pv{transform:perspective(640px) rotateX(88deg);opacity:0;transition:transform .3s cubic-bezier(.6,0,.9,.5),opacity .06s linear .26s;animation:none}
+.te-n1.te-zam .te-pv{transform:translateY(80%);opacity:1}
+.te-konf{position:absolute;width:0;height:0}
+.te-konf i{position:absolute;width:var(--z);height:var(--z);margin:calc(var(--z)/-2);border-radius:50%;background:var(--k);box-shadow:.5px 1px 1px color-mix(in srgb,var(--w1) 34%,transparent);opacity:0;animation:te-konf 1.25s cubic-bezier(.16,.8,.3,1) var(--d)}
+@keyframes te-konf{0%{opacity:1;transform:none}45%{opacity:1;transform:translate(var(--x),var(--y)) rotateY(var(--r))}85%{opacity:1}100%{opacity:0;transform:translate(calc(var(--x)*1.12),calc(var(--y) + 120px)) rotateY(calc(var(--r)*2))}}
+.te-mh{opacity:var(--o,1);animation:none}
+@media print{.wyc,.te-mini,.te-nag{display:none!important}}

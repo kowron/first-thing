@@ -1,5 +1,5 @@
 # Moszna, powrózek nasienny, prącie i gruczoł krokowy
-@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (wyd. 1958)
 @order 31
 
 ## Osłonki jądra i powrózka nasiennego (s. 272–275)

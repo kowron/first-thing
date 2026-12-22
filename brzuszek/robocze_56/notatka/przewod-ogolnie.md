@@ -29,7 +29,7 @@ Dalej biegnie **jelito cienkie** (*intestinum tenue*): **dwunastnica** (*duodenu
 
 ## Budowa ogólna ściany (s. 13–20)
 Każdy odcinek przewodu pokarmowego jest zbudowany według tego samego planu. Licząc od światła ku obwodowi, ściana ma **trzy warstwy**: błonę śluzową razem z tkanką podśluzową, błonę mięśniową oraz – w jamie brzusznej – błonę surowiczą z tkanką podsurowiczą, a poza jamą brzuszną błonę zewnętrzną. Przy kolejnych narządach wystarczy więc pamiętać, czym dany odcinek od tego planu odbiega.
-@fig sciana-warstwy | Warstwy ściany przewodu pokarmowego odsłonięte schodkowo, od światła ku obwodowi: błona śluzowa (*tunica mucosa*) z tkanką podśluzową (*tela submucosa*), błona mięśniowa (*tunica muscularis*) z warstwą okrężną i podłużną oraz błona surowicza (*tunica serosa*) z tkanką podsurowiczą (*tela subserosa*).
+@fig sciana-warstwy | Ściana przewodu pokarmowego odsłonięta schodkowo, od światła ku obwodowi: *tunica mucosa* z *tela submucosa*, *tunica muscularis*, *tunica serosa*.
 
 ### Błona śluzowa
 Skóra pokrywa powierzchnię zewnętrzną ciała, **błona śluzowa** (*tunica mucosa*) – powierzchnię wewnętrzną przewodu pokarmowego, a także dróg oddechowych i moczowo-płciowych. Przy szparze ustnej i przy odbycie jedna przechodzi bezpośrednio w drugą. Błona śluzowa ma, zależnie od ukrwienia, barwę od bladoróżowej do czerwonej. Wydziela płyn, przeważnie śluzowy, i dlatego jest wilgotna, błyszcząca i śliska.

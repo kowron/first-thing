@@ -1,0 +1,145 @@
+/* Wigilijny wieczór pod Tatrami. Jasny motyw = zmierzch z pierwszą gwiazdką, ciemny = głęboka noc z zorzą.
+   Zasada światła: zimny świat, ciepłe źródła (gwiazda, lampki, okna, karty). */
+:root{color-scheme:light dark;
+--gold:#f6cf7a;--gold2:#ffe6ad;--red:#c8323c;
+--disp:'Fraunces','Iowan Old Style','Palatino Linotype',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+@@JASNY@@}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){@@CIEMNY@@}}
+:root[data-theme=dark]{color-scheme:dark;@@CIEMNY@@}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--sky0);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-text-size-adjust:100%}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+button{font:inherit;color:inherit}
+
+#hub{--pad:clamp(16px,5vw,84px);position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;overflow:hidden;
+  background:linear-gradient(0deg,var(--h0) 0,var(--h0) 190px,var(--h1) 290px,var(--h2) 420px,var(--h3) 590px,var(--h4) 900px),var(--sky0);
+  background:linear-gradient(0deg,var(--h0) 0,var(--h0) var(--hz),var(--h1) calc(var(--hz) + 90px),var(--h2) calc(var(--hz) + 210px),var(--h3) calc(var(--hz) + 380px),transparent calc(var(--hz) + 760px)),
+    linear-gradient(180deg,var(--sky0) 0,var(--sky1) 360px,var(--sky2) 1000px);--hz:220px}
+.in{position:relative;width:100%;max-width:1240px;margin:0 auto;
+  padding:calc(env(safe-area-inset-top,0px) + 66px) max(var(--pad),env(safe-area-inset-right,0px)) 0 max(var(--pad),env(safe-area-inset-left,0px))}
+
+/* ---------- nagłówek ---------- */
+header{position:relative;display:grid;gap:14px 48px;align-items:end}
+h1{position:relative;margin:0;width:clamp(186px,56vw,322px);line-height:0}
+h1 svg{display:block;width:100%;height:auto;overflow:visible}
+.wish{margin:12px 0 0;font:italic 500 clamp(22px,2.4vw,27px)/1.15 var(--disp);font-variation-settings:'SOFT' 100;color:var(--gold);white-space:nowrap}
+.lead{margin:0;max-width:34em;font-size:17px;line-height:1.5;color:var(--mut)}
+.hd{display:flex;flex-direction:column;gap:15px}
+@media(min-width:900px){header{grid-template-columns:auto minmax(112px,1fr) minmax(0,31em);gap:0 16px}.hd{padding-bottom:4px}}
+@media(min-width:900px) and (max-width:1099.98px){h1{width:286px}}
+
+/* język nazw – jeden wybór dla wszystkich działów (klucz cialko:lang) */
+.lng{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+.lngL{font:600 16px/1.2 var(--sans);color:var(--gold)}
+.lsg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(5,10,32,.5);box-shadow:inset 0 0 0 1px rgba(255,236,200,.24)}
+.lsg button{min-height:40px;padding:0 18px;border:0;border-radius:999px;background:none;color:var(--mut);font:600 15px/1 var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,box-shadow .2s}
+.lsg button:hover{color:var(--ink)}
+.lsg button[aria-pressed=true]{background:linear-gradient(180deg,#ffeec6,#f6cf7a);color:#17204a;box-shadow:0 0 20px -4px rgba(246,207,122,.6)}
+.lsg button:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.lng small{flex-basis:100%;font-size:13.5px;line-height:1.4;color:var(--mut)}
+
+/* ---------- karty działów: okna w zimowym wieczorze ---------- */
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px clamp(14px,1.8vw,20px);margin:clamp(38px,5vw,54px) 0 0;padding:0;list-style:none}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1180px){.grid{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}}
+/* pięć kart: w dwóch kolumnach ostatnia (nieparzysta) stoi pośrodku; od 1180px wszystkie w jednym rzędzie */
+@media(min-width:700px) and (max-width:1179.98px){.grid>li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - clamp(14px,1.8vw,20px)/2)}}
+.in{pointer-events:none}.in>header,.grid>li{pointer-events:auto}   /* puste miejsca obok kart przepuszczają dotyk do pejzażu (księżyc) */
+.grid>li{position:relative;display:flex;isolation:isolate;transition:transform .34s cubic-bezier(.2,.8,.2,1)}
+.grid>li:hover,.grid>li:has(.card:focus-visible){transform:translateY(-4px)}
+.grid>li:active{transform:translateY(-1px) scale(.992)}
+/* światło, które okno rzuca na zewnątrz */
+.grid>li::before{content:"";position:absolute;inset:4px;border-radius:28px;z-index:-1;pointer-events:none;box-shadow:0 0 60px 4px rgba(255,190,100,.34),0 0 130px 10px rgba(255,176,84,.16);opacity:.72;transition:opacity .34s ease}
+.grid>li:hover::before,.grid>li:focus-within::before{opacity:1}
+.card{--p:18px;position:relative;flex:1;display:grid;grid-template-columns:minmax(0,1fr) 42%;grid-template-rows:auto auto 1fr auto;grid-template-areas:"top top" "n n" "d art" "k art";column-gap:12px;padding:22px var(--p) var(--p);border-radius:26px;color:#fff;text-decoration:none;overflow:hidden;isolation:isolate;
+  background:var(--c);
+  box-shadow:inset 0 0 0 1.5px rgba(255,232,190,.2),0 24px 40px -26px rgba(3,6,28,.8),0 10px 20px -14px rgba(3,6,28,.5);-webkit-tap-highlight-color:transparent}
+.card:focus-visible{outline:3px solid var(--gold2);outline-offset:5px}
+/* ciepłe światło z rysunku i kropkowany półmrok przy krawędziach, jak na tablicach dawnych atlasów */
+.card::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(var(--gr,210px) var(--gr,210px) at var(--gx,78%) var(--gy,60%),var(--gc,rgba(255,214,140,.34)),transparent)}
+.card::after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;border-radius:inherit;opacity:.55;background:url("@@KROPKI_CSS@@") 0 0/40px 40px;
+  -webkit-mask-image:radial-gradient(115% 88% at 50% 44%,transparent 72%,#000 100%);mask-image:radial-gradient(115% 88% at 50% 44%,transparent 72%,#000 100%)}
+.top{grid-area:top;display:flex;align-items:center;gap:10px;min-height:44px}
+.no{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(255,228,170,.62);font:600 15px/1 var(--sans)}
+.lat{font:italic 450 17px/1.2 var(--disp);opacity:.94}
+.go{flex:none;display:grid;place-items:center;width:40px;height:40px;margin-left:auto;border-radius:50%;background:var(--l);color:var(--dk);box-shadow:0 6px 14px -6px rgba(0,0,0,.45)}
+.go svg{width:20px;height:20px;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.card:hover .go svg,.card:focus-visible .go svg{transform:translateX(3px)}
+.n{grid-area:n;margin:4px 0 8px;font:600 clamp(32px,8.6vw,40px)/1 var(--disp);font-variation-settings:'SOFT' 100,'opsz' 144;letter-spacing:-.015em;overflow-wrap:normal;word-break:keep-all;hyphens:none}
+.d{grid-area:d;font-size:16px;line-height:1.45;align-self:start}
+.k{grid-area:k;margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.3);font-size:14px;line-height:1.5;opacity:.95}
+.k span:not(:last-child)::after{content:" · ";opacity:.7}
+
+/* ilustracja: na telefonie w prawym dolnym rogu, na szerokim ekranie u góry karty */
+.art{grid-area:art;position:relative;align-self:stretch;min-height:178px;margin:0 calc(-1*var(--p)) calc(-1*var(--p)) 0;z-index:-1}
+.rys{display:block;position:absolute;right:var(--r,-6px);bottom:var(--b,0px);width:var(--w,186px);aspect-ratio:320/360;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-origin:50% 60%}
+.rys svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.card:hover .rys,.card:focus-visible .rys{transform:scale(1.03)}
+.card[data-id=konczyny]{--gx:86%;--gy:44%;--gr:190px;--gc:rgba(255,206,104,.42)}
+.card[data-id=tulow]{--gx:78%;--gy:52%;--gr:210px;--gc:rgba(196,255,214,.26)}
+.card[data-id=czaszka]{--gx:70%;--gy:48%;--gr:220px;--gc:rgba(214,214,255,.34)}
+.card[data-id=serce]{--gx:80%;--gy:66%;--gr:230px;--gc:rgba(255,176,120,.42)}
+.card[data-id=brzuszek]{--gx:84%;--gy:48%;--gr:240px;--gc:rgba(190,255,140,.22)}
+.art[data-art=konczyny]{--w:190px;--r:-4px}
+.art[data-art=tulow]{--w:194px;--r:-10px;--b:-4px}
+.art[data-art=czaszka]{--w:172px;--r:0px;--b:-2px}
+.art[data-art=serce]{--w:174px;--r:-8px;--b:-10px}
+.art[data-art=brzuszek]{--w:188px;--r:-12px;--b:-4px}
+@media(max-width:359.98px){.rys{width:calc(var(--w,186px)*.88)}}
+@media(min-width:1180px){
+  .card{--gy:22%!important;--gx:50%;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto 1fr auto;grid-template-areas:"art" "top" "n" "d" "k";padding-top:0}
+  .card[data-id=konczyny]{--gx:84%;--gy:12%!important}.card[data-id=serce]{--gx:56%;--gy:32%!important}.card[data-id=brzuszek]{--gx:68%}
+  .art{min-height:0;margin:11px calc(-1*var(--p)) 6px}
+  .rys{position:relative;right:auto;bottom:auto;width:100%}
+  .n{font-size:clamp(24px,2.2vw,27.5px)}
+  /* rysunki, które na telefonie schodzą za dolną krawędź karty, tu gasną łagodnie nad tekstem */
+  .art[data-art=konczyny],.art[data-art=czaszka],.art[data-art=brzuszek]{-webkit-mask-image:linear-gradient(#000 calc(100% - 20px),transparent);mask-image:linear-gradient(#000 calc(100% - 20px),transparent)}
+  .art{padding-top:26px;margin-top:-15px}
+}
+
+/* czapy śniegu (rysuje je skrypt na szerokość karty) */
+.cap{position:absolute;left:0;right:0;top:-22px;height:46px;pointer-events:none;z-index:2}
+.cap svg{display:block;width:100%;height:100%;overflow:visible}
+
+/* ruch w ilustracjach: tylko przezroczystość i skala, na osobnych warstwach */
+.cza{stroke:#74122d;stroke-width:12.4}.czb{stroke:url(#czR1);stroke-width:9.6}.czd{stroke:#ffab9b;stroke-width:1.7;opacity:.5}
+.sp0,.sp1,.sp2{animation:isk 1.05s linear infinite}.sp1{animation-delay:-.35s}.sp2{animation-delay:-.7s}
+@keyframes isk{0%,28%{opacity:1}40%,90%{opacity:.12}100%{opacity:1}}
+.tw0,.tw1,.tw2{animation:tw 3.4s ease-in-out infinite alternate}.tw1{animation-duration:4.6s;animation-delay:-2s}.tw2{animation-duration:2.8s;animation-delay:-1s}
+@keyframes tw{from{opacity:.35}to{opacity:1}}
+.hb{transform-origin:57% 70%;animation:bij 1.05s ease-in-out infinite}
+@keyframes bij{0%,46%,100%{transform:scale(1)}10%{transform:scale(1.035)}20%{transform:scale(1.004)}30%{transform:scale(1.02)}}
+.hg{animation:grz 1.05s ease-in-out infinite}
+@keyframes grz{0%,60%,100%{opacity:.62}12%{opacity:1}22%{opacity:.76}32%{opacity:.9}}
+
+/* ---------- wejście: gwiazda, potem lampki, potem okna ---------- */
+.start .card>i.noc{animation:okno .6s ease-out var(--e,1s) both}
+.noc{position:absolute;inset:0;z-index:4;border-radius:inherit;pointer-events:none;background:#070d2c;opacity:0}
+.start .grid>li::before{animation:blask .7s ease-out var(--e,1s) backwards}
+@keyframes okno{from{opacity:.56}to{opacity:0}}
+@keyframes blask{from{opacity:0}}
+
+/* ---------- widok działu w ramce ---------- */
+#view{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--sky0)}
+#bar{flex:none;display:flex;align-items:center;gap:8px;min-height:calc(44px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(12px,env(safe-area-inset-right,0px)) 0 max(4px,env(safe-area-inset-left,0px));background:var(--c);color:#fff}
+#back{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 12px 0 8px;border:0;border-radius:12px;background:none;color:inherit;font:600 15px/1 var(--sans);cursor:pointer}
+#back:hover{background:rgba(255,255,255,.12)}
+#back:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+#bt{margin-left:auto;font:600 20px/1 var(--disp);font-variation-settings:'SOFT' 100,'opsz' 72;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#fr{flex:1;display:block;width:100%;border:0;background:#fff}
+#load{position:absolute;left:0;right:0;top:calc(64px + env(safe-area-inset-top,0px));margin:0;text-align:center;font-size:15px;color:#5a5f6a;pointer-events:none}
+
+@@CSS_NIEBO@@
+@@CSS_PEJZAZ@@
+@@CSS_NIESPODZIANKI@@
+
+/* zatrzymanie ruchu, gdy otwarty jest dział albo karta przeglądarki jest niewidoczna; .poza = część strony poza ekranem */
+.mx-still #hub *,.mx-still #hub *::before,.mx-still #hub *::after,.poza *,.poza *::before,.poza *::after{animation-play-state:paused!important}
+
+@media(prefers-reduced-motion:reduce){
+  #hub *,#hub *::before,#hub *::after{animation:none!important;transition:none!important}
+  .grid>li:hover,.grid>li:active,.grid>li:has(.card:focus-visible),.card:hover .rys,.card:focus-visible .rys,.card:hover .go svg,.card:focus-visible .go svg{transform:none}
+  .sp1,.sp2{opacity:.2}.tw0,.tw1,.tw2{opacity:.85}
+}

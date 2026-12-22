@@ -1,5 +1,5 @@
 # Srom niewieści
-@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (wyd. 1958)
 @order 34
 
 ## Składniki sromu (s. 384, 394)

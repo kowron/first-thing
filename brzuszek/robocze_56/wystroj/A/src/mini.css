@@ -1,0 +1,16 @@
+/* --- spis treści: okazy (w pustej kolumnie pod numerem, na szerokim ekranie na lewym marginesie) --- */
+.ntchr{position:relative}
+.ntchr .mi{position:absolute;left:-15px;top:43px;bottom:8px;width:60px;max-height:66px;display:grid;place-items:center;pointer-events:none}
+.ntchr .mi .zi{position:relative;width:auto;height:auto;max-width:100%;max-height:100%;animation:mi-in .62s var(--spring) both}
+.ntchr .mi .sl{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px;border-radius:50%;background:var(--w5);box-shadow:0 1px 1.5px color-mix(in srgb,var(--w1) 34%,transparent);transform:scale(var(--p));animation:mi-sl .7s var(--spring) .12s backwards}
+.ntchr .mi .zi.kw{position:absolute;right:-1px;top:-5px;max-width:none;max-height:none;animation-delay:.4s}
+@keyframes mi-in{from{transform:scale(.3) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes mi-sl{from{transform:scale(0)}}
+@media (min-width:600px) and (max-width:1039.9px){.ntchr .mi{left:-4px;top:46px}}
+@media (min-width:1040px){
+  .ntchr .mi{left:-122px;top:50%;bottom:auto;width:96px;height:92px;max-height:none;margin-top:-46px;transition:transform .5s var(--spring)}
+  .ntchr .mi .sl{width:88px;height:88px;margin:-44px}
+  .ntchr .mi .zi.kw{right:2px;top:-4px}
+}
+@media (hover:hover){.ntchr:hover .mi{transform:rotate(-4deg) scale(1.06)}}
+@media print{.ntchr .mi{display:none}}

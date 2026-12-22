@@ -205,37 +205,17 @@ for k in range(190):
 h.append(f'<g fill="none" stroke-linecap="round" stroke-width="2.1"><path d="{"".join(f0)}" stroke="url(#czP)" stroke-width="2.6"/><path d="{"".join(f1)}" stroke="#b7a3bd"/><path d="{"".join(f2)}" stroke="#e6d8d2"/><path d="{"".join(f3)}" stroke="#fffaf0"/></g>')
 HAT = ''.join(h)
 
-# ---------- szalik ----------
-w = []
-defs += [lin('czS', 70, 0, 250, 0, [(0, '#8e1a33'), (.2, '#d23c46'), (.42, '#ea5a55'), (.66, '#cc3342'), (1, '#6d122f')]),
-         lin('czS2', 80, 0, 250, 0, [(0, '#74142c'), (.35, '#b82a3b'), (.7, '#a32036'), (1, '#560d28')])]
-def band(id, pts_, wd, fill, n=5, over=''):
-    """wstęga szalika: ściągacz biegnie wzdłuż"""
-    L = line(spline(pts_, closed=False), .8); g = ribbon(L, wd, cap=False).buffer(-3).buffer(5.5); R_ = resample(L, 40); N_ = normals(R_); t = np.linspace(0, 1, 40)
-    W_ = np.array([wd(x) for x in t])
-    a, b = [], []
-    for k in range(n+1):
-        f = (k/n-.5)*.94; a.append(dl([tuple(p) for p in R_+N_*(W_*f)[:, None]], .5))
-        if k < n: f = ((k+.36)/n-.5)*.94; b.append(dl([tuple(p) for p in (R_+N_*(W_*f)[:, None])[2:-2]], .5))
-    pre = f'<path d="{"".join(a)}" fill="none" stroke="#6d1230" stroke-width="1.9" opacity=".75"/><path d="{"".join(b)}" fill="none" stroke="#ff9d8d" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>'
-    return relief(id, dgeom(g, .55), fill, (-.3, -.95), '#5c0e2a', '#2d0a2a', None, s=3.4, st=8, defs=defs, post=pre+over)
-SCB = el(dgeom(affinity.scale(Point(161, 303).buffer(1, 24), 82, 24), .6), '#3f0920')
-low_ = [(80, 312), (90, 329), (118, 343), (156, 349), (196, 345), (228, 330), (240, 313)]
-top_ = [(104, 286), (84, 291), (77, 302), (90, 319), (122, 333), (160, 338), (199, 333), (232, 318), (245, 301), (238, 290), (218, 285)]
-tl_ = [(207, 330), (215, 343), (219, 366)]
-def fr(x0, y0, x1, y1, n):
-    r = random.Random(5); d = ''
-    for k in range(n):
-        t = (k+.5)/n; x = x0+(x1-x0)*t; y = y0+(y1-y0)*t; d += f'M{num(x)} {num(y)}l{join([num(r.uniform(-1, 2.4)), num(r.uniform(8, 11))])}'
-    return f'<path d="{d}" stroke="#5c0e2a" stroke-width="4" stroke-linecap="round" fill="none"/><path d="{d}" stroke="#ffeed3" stroke-width="2.4" stroke-linecap="round" fill="none"/>'
-w.append(fr(205.5, 366, 231, 362.5, 8))
-w.append(band('czt', tl_, lambda t: 24+4*t, 'url(#czS2)', 4, '<path d="M196 354q20 5 40-4" fill="none" stroke="#ffeed3" stroke-width="4.6"/>'))
-w.append(band('czs2', low_, lambda t: 9+14*math.sin(math.pi*t)**.7, 'url(#czS2)', 3))
-w.append(band('czs', top_, lambda t: 9+21*math.sin(math.pi*t)**1.5, 'url(#czS)', 5))
-SCARF = ''.join(w)
+# ---------- zaspa pod żuchwą (bez szalika – zasada właściciela: żadnych postaci) ----------
+# równy, ośnieżony parapet: płaska linia od brzegu do brzegu (kopczyk pod żuchwą czytał się jak ramiona)
+defs += [lin('czPa', 0, 338, 0, 360, [(0, '#ffffff'), (.35, '#ded7ff'), (1, '#7f72ec', 0)]), lin('czPx', 0, 0, 320, 0, [(0, '#fff', 0), (.2, '#fff'), (.82, '#fff'), (1, '#fff', 0)]),
+         '<mask id="czPm" maskUnits="userSpaceOnUse" x="0" y="300" width="320" height="60"><path d="M0 300h320v60H0z" fill="url(#czPx)"/></mask>']
+fr_ = poly('-4,362* -4,343.5 22,342.6 44,343.6 66,342.2 84,342.8 96,340.4 106,338.8 116,338 124,339.6 136,341.4 152,342.2 172,341.6 188,340.4 198,338.6 207,338 216,340 228,341.8 250,342.4 272,341.4 296,342.8 324,341.8 324,362*')
+ZT = ''
+ZF = ('<g mask="url(#czPm)">'+el(dgeom(poly('96,343 118,334 160,337 200,333 224,343 200,348 160,350 118,348'), .6), '#3a2cb0', 'opacity=".28"')
+      + el(dgeom(fr_, .4), 'url(#czPa)') + f'<path d="{dgeom(affinity.translate(fr_, 0, 3).intersection(poly("-4,340* 324,340* 324,357* -4,357*")), .6)}" fill="url(#kC)" opacity=".6"/>' + '</g>')
 CSS = '.cza{stroke:#74122d;stroke-width:12.4}.czb{stroke:url(#czR1);stroke-width:9.6}.czd{stroke:#ffab9b;stroke-width:1.7;opacity:.5}'
-TILT = 'transform="rotate(-4 160 322)"'
-BASE = f'<svg viewBox="0 0 320 360"><defs>{"".join(defs)}</defs><g transform="translate(8 1)scale(.95)">{SCB}{SCARF}<g {TILT}>{SKULL}{HAT}</g></g></svg>'
+TILT = 'transform="rotate(-4 160 300)"'
+BASE = f'<svg viewBox="0 0 320 360"><defs>{"".join(defs)}</defs>{ZT}<g transform="translate(-7 15.5)scale(1.075)"><g {TILT}>{SKULL}{HAT}</g></g>{ZF}</svg>'
 if __name__ == '__main__':
     open('podglad/czaszka.html', 'w').write(f'<style>body{{margin:0;background:#5b4ee8}}svg{{position:absolute;left:0;top:0;width:100vw;height:112.5vw}}{CSS}</style><svg style="width:0;height:0"><defs>{kropki.DEFS}</defs></svg>'+BASE)
-    print('baza', len(BASE), 'czaszka', len(SKULL), 'czapka', len(HAT), 'szalik', len(SCARF), 'defs', sum(map(len, defs)))
+    print('baza', len(BASE), 'czaszka', len(SKULL), 'czapka', len(HAT), 'defs', sum(map(len, defs)))

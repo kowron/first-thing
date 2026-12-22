@@ -10,8 +10,7 @@
         GC=[205,104,226,64,258,42,294,46,330,82,350,140,350,204,332,264,296,314,244,344,192,346,146,324,110,290,84,258,66,238],
         out=sp([[132,-14,1],[134,40],[139,86],[149,130],[158,168],[158,196],[144,214],[122,216],[98,203],[78,190,1],[58,236,1],[76,258],[104,294],[142,334],[192,360],[248,358],[306,325],[344,270],[362,206],[360,138],[338,76],[298,34],[252,27],[217,50],[198,90,1],[188,44],[186,-14,1]]),
         win=band(LC,GC,.15,.85,.07,.92),U=[[.95,'2>3:.4',46],[.82,'3',38],[.70,'3>4:.45',34],[.58,'4',30],[.46,'4>5:.45',28],[.34,'5',25],[.22,'5>6:.55',20]];
-    g.p(tube([92,218,60,202,35,208,20,240,18,302],46,2),'1',{h:4});
-    g.p(tube([92,218,60,202,35,208,20,240,18,302],32,2),'2',{h:1.5});
+    var du=g.dwun||[92,218,60,202,35,208,20,240,18,302];g.p(tube(du,46,2,60),'1',{h:4});g.p(tube(du,32,2,60),'2',{h:1.5});
     g.p(out,'1',{h:9});
     g.in_(win,function(){g.p(win,'1>2:.2',{h:0});
       U.forEach(function(u,i){g.p(tube(mid(LC,GC,u[0],.0,1,[i<5?8:5,3.5,i*1.9]),function(t){return u[2]*(.5+.5*Math.sin(PI*Math.min(1,.12+t)))},1,64),u[1],{h:5})})});
@@ -62,8 +61,8 @@
     function tree(c,dw,h){var s=new T.Sh();A.forEach(function(d,i){var a=d*PI/180,ra=i===0||i===N-1?54:62+6*Math.sin(i*2),x=cx+Math.cos(a)*ra*.62,y=cy+Math.sin(a)*ra*.62,q=i<3?[168,168]:i<5?[154,198]:[168,230];
         s.add(tube([x,y,(x*1.1+q[0]*.9)/2,(y*1.1+q[1]*.9)/2,q[0],q[1]],function(t){return (t<.25?20-34*t:11.5)+dw},1))});
       s.add(tube([168,168,176,186,206,200],function(t){return 15+9*t+dw},1));s.add(tube([154,198,176,198,206,200],function(t){return 14+10*t+dw},1));s.add(tube([168,230,178,212,206,200],function(t){return 15+9*t+dw},1));
-      s.add(tube([190,199,214,202,240,216,260,250,262,310,254,360,250,420],function(t){return (t<.3?31-58*t:12.5)+dw},0));g.p(s,c,h)}
-    tree('1',7,{h:4});tree('6',0,{h:2,tone:1.2});tree('5>6:.35',-7.5,{h:0,rim:.5});
+      var mo=g.mocz||[],mk=mo.length?1+mo.length*.18:1;s.add(tube([190,199,214,202,240,216,260,250,262,310,254,360,250,420].concat(mo),function(t){t*=mk;return (t<.3?31-58*t:12.5)+dw},0,60));g.p(s,c,h)}
+    tree('1',7,{h:4});tree('6',0,{h:2,tone:1.2});tree('5>6:.35',-7.5,{h:0,rim:.5,scal:1});
   });
 
   /* jelito grube: rama – kątnica z wyrostkiem, wypuklenia, taśma, przyczepki sieciowe, esica i odbytnica */
@@ -88,47 +87,50 @@
     g.p(tube(off(C,0,60),function(t){return t>.9?6-40*(t-.9):6.5},0,90),'5>6:.35',{h:2.5,hole:ts});
   });
 
-  /* jelito cienkie: krezka złożona jak wachlarz (z arkadami naczyń), a na jej brzegu pętle jelita */
-  def('jelito-cienkie',440,310,function(g,o){
-    var cx=220,cy=58,n=13,n1=9,a0=170,a1=10,R=176,i;
+  /* krezka złożona jak wachlarz (z arkadami naczyń), a na jej brzegu pętle jelita cienkiego;
+     o = {cx,cy: nasada, R: promień, a0,a1: kąty w stopniach (170→10 = wachlarz w dół, 190→350 = w górę), n: plisy, n1: pętle, w: grubość jelita} */
+  T.krezka=function(g,o){
+    var cx=o.cx,cy=o.cy,n=o.n,n1=o.n1,a0=o.a0,a1=o.a1,R=o.R,k=R/176,w=o.w||1,i,v=[],u,q,d1,d0,p,m;
     function pt(r,d){return [cx+Math.cos(d*PI/180)*r,cy+Math.sin(d*PI/180)*r*1.02]}
-    // plisy krezki
-    for(i=0;i<n*2;i++){d0=a0+(a1-a0)*i/(n*2);d1=a0+(a1-a0)*(i+1)/(n*2);p=pt(R,d0);q=pt(R,d1);m=pt(R+7,(d0+d1)/2);var sh=sp([[cx+Math.cos(d0*PI/180)*20,cy+Math.sin(d0*PI/180)*12,1],[p[0],p[1],1],[m[0],m[1]],[q[0],q[1],1],[cx+Math.cos(d1*PI/180)*20,cy+Math.sin(d1*PI/180)*12,1]]);
-      g.p(sh,i%2?'3>4:.5':'4',{h:i%2?0:2.2,tone:.6})}
-    // arkady i naczynia proste
-    var v=[],u,q,d1,d0,p,m;for(i=0;i<n;i++){d0=a0+(a1-a0)*(i+.5)/n;v.push(cut([].concat(pt(40,d0),pt(74,d0),pt(101,d0)),4.6,.7))}
-    for(i=0;i<n-1;i++){d0=a0+(a1-a0)*(i+.5)/n;d1=a0+(a1-a0)*(i+1.5)/n;u=(d0+d1)/2;v.push(cut([].concat(pt(103,d0),pt(117,u),pt(103,d1)),4))}
-    for(i=0;i<n*2-2;i++){d0=a0+(a1-a0)*(i+1.5)/(n*2);v.push(cut([].concat(pt(123,d0),pt(150,d0)),2.5))}
+    for(i=0;i<n*2;i++){d0=a0+(a1-a0)*i/(n*2);d1=a0+(a1-a0)*(i+1)/(n*2);p=pt(R,d0);q=pt(R,d1);m=pt(R+7*k,(d0+d1)/2);
+      g.p(sp([pt(16*k,d0).concat(1),p.concat(1),m,q.concat(1),pt(16*k,d1).concat(1)]),i%2?(o.c1||'3>4:.5'):(o.c2||'4'),{h:i%2?0:2.2,tone:.6})}
+    for(i=0;i<n;i++){d0=a0+(a1-a0)*(i+.5)/n;v.push(cut([].concat(pt(40*k,d0),pt(74*k,d0),pt(101*k,d0)),4.6*k,.7))}
+    for(i=0;i<n-1;i++){d0=a0+(a1-a0)*(i+.5)/n;d1=a0+(a1-a0)*(i+1.5)/n;u=(d0+d1)/2;v.push(cut([].concat(pt(103*k,d0),pt(117*k,u),pt(103*k,d1)),4*k))}
+    for(i=0;i<n*2-2;i++){d0=a0+(a1-a0)*(i+1.5)/(n*2);v.push(cut([].concat(pt(123*k,d0),pt(150*k,d0)),2.5*k))}
     g.p(all(v),'2',{h:0,rim:.9,tone:0});
     // pętle: jedna nieprzerwana rurka
-    var Q=[],N=n1*12;for(i=0;i<=N;i++){var t=i/N,ph=t*n1*2*PI,am=32*Math.min(1,.55+Math.min(t,1-t)*7),d=a0+3+(a1-a0-6)*(t+Math.sin(2*ph)*.0125);Q.push(pt(R+1-am*Math.cos(ph),d))}
-    g.p(tube(Q,35,1,N*2),'1',{h:7});g.p(tube(Q,27,1,N*2),'2>3:.22',{h:2.5});
-    var S=smp(Q,n1*16),c=[];for(i=1;i<n1*16;i++){q=S[i];if(i%2)c.push(cut([q[0]+q[2]*2.5,q[1]+q[3]*2.5,q[0]+q[2]*11.5,q[1]+q[3]*11.5],2.6,.62))}
+    var Q=[],N=n1*12,sg=a1>a0?-1:1;for(i=0;i<=N;i++){var t=i/N,ph=t*n1*2*PI,am=32*w*Math.min(1,.55+Math.min(t,1-t)*7),d=a0+(a1-a0)*.02+(a1-a0)*.96*(t+Math.sin(2*ph)*.1125/n1);Q.push(pt(R+1-am*Math.cos(ph),d))}
+    g.p(tube(Q,35*w,1,N*2),'1',{h:7});g.p(tube(Q,27*w,1,N*2),'2>3:.22',{h:2.5});
+    var S=smp(Q,n1*16),c=[];for(i=1;i<n1*16;i++){q=S[i];if(i%2)c.push(cut([q[0]+q[2]*2.5*w*sg,q[1]+q[3]*2.5*w*sg,q[0]+q[2]*11.5*w*sg,q[1]+q[3]*11.5*w*sg],2.6*w,.62))}
     g.p(all(c),'1',{h:0,rim:0,tone:0,tex:0});
-    g.p(tube(off(Q,-4.6,N*2),10.5,1,N*2),'3>4:.2',{h:2.6});
+    g.p(tube(off(Q,-4.6*w*sg,N*2),10.5*w,1,N*2),'3>4:.2',{h:2.6})};
+  def('jelito-cienkie',440,310,function(g){
+    T.krezka(g,{cx:220,cy:58,R:176,a0:170,a1:10,n:13,n1:9});
     // nasada krezki
     g.p(tube([190,60,220,72,252,62],20,1),'1',{h:4});g.p(tube([192,61,220,72,250,63],10,1),'5',{h:2});
   });
 
-  /* macica w przekroju czołowym: dno, jama, szyjka, pochwa; jajowody z lejkami nad jajnikami, za nimi więzadło szerokie */
-  def('macica-pochwa',480,430,function(g){
+  /* macica w przekroju czołowym: dno, jama, szyjka, pochwa. Przydatki tylko po jednej stronie (jajowód z lejkiem nad jajnikiem, za nimi więzadło szerokie);
+     po drugiej odcięte przy macicy – tak pokazuje się preparat, a przy dwóch symetrycznych jajowodach macica wyglądała jak postać z rączkami */
+  def('macica-pochwa',430,430,function(g){g.at(-10,0,1,0,function(){
     var i,j,fl=function(P){return P.map(function(q){return [480-q[0],q[1],q[2]]}).reverse()},
       H=[[240,92],[206,94],[176,106],[158,130],[160,160],[176,194],[194,224],[202,248],[196,270],[188,292],[194,312],[206,320]],
-      U=H.concat(fl(H));U.splice(H.length*2-1,1);
-    function both(f){f(g,1);g.at(480,0,1,0,function(){f(g,-1)},1)}
-    // więzadło szerokie: złożona zasłona
-    both(function(){for(i=0;i<5;i++)g.p(sp([[176,112,1],[150-i*2,104+i*3],[112-i*8,104],[66+i*4,118+i*5],[52+i*18,150+i*6],[70+i*20,206+i*10],[112+i*14,246+i*7],[196,262,1]]),i%2?'4':'3>4:.55',{h:2,tone:.7})});
-    // jajowody i strzępki
-    var tb=[172,116,146,96,112,86,78,92,54,114,50,140];
-    both(function(){
-      var F=[];for(i=0;i<9;i++){var a=(20+i*19)*PI/180,l=30+8*((i*7)%3);F.push(tube([51,136,51+Math.cos(a)*l*.6,138+Math.sin(a)*l*.6,51+Math.cos(a+.18)*l,140+Math.sin(a+.18)*l],function(t){return 5+5.5*t},1,14))}
-      g.p(all(F),'1',{h:4});F.forEach(function(f,k){g.p(f,k%2?'5':'3>5:.45',{h:2.2,inset:1.7})});
-      g.p(tube(tb,function(t){return t<.4?19:19+26*(t-.4)},2,50),'1',{h:5});g.p(tube(tb,function(t){return t<.4?10.5:10.5+25*(t-.4)},2,50),'3',{h:2});
-      g.p(tube(tb,function(t){return t<.4?2.6:2.6+13*(t-.4)},2,50),'5',{h:0,rim:.4})});
-    // jajniki z pęcherzykami
-    both(function(){var o=[[92,166],[120,160],[140,176],[138,200],[114,214],[88,206],[78,186]];
-      g.p(tube([132,186,160,172,178,160],7,0),'6',{h:2});g.p(sp(o),'1',{h:6});g.p(sp(zw(o,.84,110,187)),'2>3:.3',{h:2});
-      [[98,178,7],[116,174,5],[129,186,6],[122,201,7.5],[102,199,5.5],[111,187,4]].forEach(function(q,k){g.p(ell(q[0],q[1],q[2]),k%2?'4':'5',{h:1.8});g.p(ell(q[0]+.8,q[1]+.6,q[2]*.4),'2',{h:0,rim:.5})})});
+      U=H.concat(fl(H)),F=[],a,l;U.splice(H.length*2-1,1);
+    // więzadło szerokie: złożona zasłona; po drugiej stronie krótki odcięty brzeg
+    for(i=0;i<5;i++)g.p(sp([[176,112,1],[150-i*2,104+i*3],[112-i*8,104],[66+i*4,118+i*5],[52+i*18,150+i*6],[70+i*20,206+i*10],[112+i*14,246+i*7],[196,262,1]]),i%2?'4':'3>4:.55',{h:2,tone:.7});
+    [[0,'3>4:.55'],[14,'4']].forEach(function(q){g.p(sp([[304,112,1],[330-q[0]*.4,104+q[0]*.3],[352-q[0],112],[362-q[0],140],[352-q[0],176],[358-q[0],212],[336-q[0],246],[286,266,1]]),q[1],{h:2,tone:.7})});
+    // jajowód: cieśń, bańka, lejek ze strzępkami; w środku światło
+    var tb=[172,116,146,96,112,86,78,92,54,114,50,140],t2=[308,116,330,99,348,91,366,90];
+    for(i=0;i<9;i++){a=(20+i*19)*PI/180;l=30+8*((i*7)%3);F.push(tube([51,136,51+Math.cos(a)*l*.6,138+Math.sin(a)*l*.6,51+Math.cos(a+.18)*l,140+Math.sin(a+.18)*l],function(t){return 5+5.5*t},1,14))}
+    g.p(all(F),'1',{h:4});F.forEach(function(f,k){g.p(f,k%2?'5':'3>5:.45',{h:2.2,inset:1.7})});
+    g.p(tube(tb,function(t){return t<.4?19:19+26*(t-.4)},2,50),'1',{h:5});g.p(tube(tb,function(t){return t<.4?10.5:10.5+25*(t-.4)},2,50),'3',{h:2});g.p(tube(tb,function(t){return t<.4?2.6:2.6+13*(t-.4)},2,50),'5',{h:0,rim:.4});
+    // po drugiej stronie kikut jajowodu i więzadła właściwego jajnika
+    g.p(tube(t2,19,2,20),'1',{h:5});g.p(tube(t2,10.5,2,20),'3',{h:2});g.p(tube([350,91,366,90],5,0,6),'5',{h:0,rim:.5});
+    g.p(tube([300,158,322,168,340,172],13,2,14),'1',{h:3});g.p(tube([300,158,322,168,340,172],6.5,2,14),'6',{h:1.6});
+    // jajnik rozcięty: pęcherzyki i ciałko żółte
+    var o=[[92,166],[120,160],[140,176],[138,200],[114,214],[88,206],[78,186]];
+    g.p(tube([132,186,160,172,178,160],7,0),'6',{h:2});g.p(sp(o),'1',{h:6});g.p(sp(zw(o,.84,110,187)),'2>3:.3',{h:2});g.p(sp(lob([[100,170],[114,170],[118,182],[108,192],[96,186]],8,3.2,4)),'5',{h:2});
+    [[127,180,5.4],[126,197,7.6],[109,202,5.2],[94,198,4.6]].forEach(function(q,k){g.p(ell(q[0],q[1],q[2]),k%2?'4':'4>3:.5',{h:1.8})});
     // pochwa
     var V=[[206,306,1],[186,300],[176,322],[180,366],[184,430,1],[296,430,1],[300,366],[304,322],[294,300],[274,306,1]];
     g.p(sp(V),'1',{h:7});g.p(sp(zw(V,.86,240,372)),'2>3:.12',{h:2});
@@ -142,9 +144,9 @@
     g.p(sp(J),'6',{h:0,rim:1,tone:.6});g.p(sp(zw(J,.80,240,172,0,0)),'5',{h:2.2});
     var pl=[];for(i=0;i<5;i++){pl.push(cut([240,254+i*9,235,250+i*9,231,244+i*9],2.2));pl.push(cut([240,254+i*9,245,250+i*9,249,244+i*9],2.2))}g.p(all(pl),'2',{h:0,rim:.4,tone:0});
     // mięśniówka: nacięcia
-    var mz=[];both(function(){});for(i=0;i<4;i++){mz.push(cut([174+i*5,136+i*3,184+i*4.6,166+i*2,200+i*3,196],2.6));mz.push(cut([306-i*5,136+i*3,296-i*4.6,166+i*2,280-i*3,196],2.6))}
+    var mz=[];for(i=0;i<4;i++){mz.push(cut([174+i*5,136+i*3,184+i*4.6,166+i*2,200+i*3,196],2.6));mz.push(cut([306-i*5,136+i*3,296-i*4.6,166+i*2,280-i*3,196],2.6))}
     g.p(all(mz.slice(0,4)),'2',{h:0,rim:.6,tone:0});
-  });
+  })});
 
   /* ząb trzonowy w przekroju: szkliwo, zębina, miazga z naczyniami; dziąsło i zębodół z kości gąbczastej */
   def('zeby',340,430,function(g){
@@ -176,16 +178,16 @@
   });
 
   /* język od góry: nagłośnia, migdałek językowy, brodawki okolone w kształcie V, brodawki grzybowate, bruzda pośrodkowa */
-  def('jezyk',340,440,function(g){
+  def('jezyk',340,364,function(g){g.at(0,-74,1,0,function(){
     var R=T.rng(31),i,j,k,fl=function(P){return P.concat(P.slice(0,-1).reverse().slice(0,-1).map(function(q){return [340-q[0],q[1],q[2]]}))},
-      L=fl([[170,434],[128,424],[92,388],[66,332],[50,268],[44,200],[56,140],[88,102],[128,84],[170,80]]);
-    // nagłośnia i fałdy językowo-nagłośniowe
-    g.p(sp([[170,28],[222,34],[262,58],[270,92],[238,122],[102,122],[70,92],[78,58],[118,34]]),'1',{h:5});g.p(sp([[170,37],[218,43],[252,64],[259,92],[230,116],[110,116],[81,92],[88,64],[122,43]]),'4',{h:2.5});
-    g.p(all(cut([170,42,170,60,170,86],6,.7),cut([112,58,120,74,140,88],4.5),cut([228,58,220,74,200,88],4.5)),'2',{h:0,rim:.8});
+      L=fl([[170,434],[128,424],[92,388],[66,332],[50,268],[43,200],[46,140],[56,94,1],[110,82],[170,79]]);
     g.p(sp(L),'1',{h:9});g.p(sp(zw(L,.952,170,250)),'2',{h:3});
+    // nasada ucięta na płasko: jasna powierzchnia cięcia z pęczkami mięśni (z nagłośnią u góry język wyglądał jak owad)
+    g.p(sp([[66,99,1],[112,90],[170,87],[228,90],[274,99,1],[270,118,1],[228,109],[170,106],[112,109],[70,118,1]]),'3>4:.7',{h:2.6});
+    var cz=[];for(i=0;i<13;i++)cz.push(cut([84+i*14.4,97+Math.abs(i-6)*Math.abs(i-6)*.16,83+i*14.5,109+Math.abs(i-6)*Math.abs(i-6)*.17],2.4));g.p(all(cz),'2',{h:0,rim:.6,tone:0});
     // migdałek językowy: mieszki z ujściami krypt
-    var mk=[];for(j=0;j<4;j++){var nn=[4,7,8,5][j];for(i=0;i<nn;i++){var u=(i+.5)/nn*2-1,x=170+u*[62,98,112,112][j]+(R()-.5)*7,y=104+j*17+Math.abs(x-170)*Math.abs(x-170)*.0031+(R()-.5)*5;if(y<150+Math.abs(x-170)*.5)mk.push([x,y,7.5+R()*3.6])}}
-    mk.forEach(function(q,i){g.p(ell(q[0],q[1],q[2],q[2]*.88),i%3?'2>3:.42':'2>3:.66',{h:2.6})});g.p(all(mk.map(function(q){return ell(q[0]+.4,q[1]+.3,1.9,1.6)})),'1',{h:0,rim:.6,tone:0,tex:0});
+    var mk=[];for(j=0;j<4;j++){var nn=[4,7,8,5][j];for(i=0;i<nn;i++){var u=(i+.5)/nn*2-1,x=170+u*[62,98,112,112][j]+(R()-.5)*7,y=124+j*13+Math.abs(x-170)*Math.abs(x-170)*.0031+(R()-.5)*5;if(y<150+Math.abs(x-170)*.5)mk.push([x,y,7.5+R()*3.6])}}
+    mk.forEach(function(q,i){g.p(ell(q[0],q[1],q[2],q[2]*.88),i%3?'2>3:.42':'2>3:.66',{h:2.6})});g.p(all(mk.map(function(q,i){var a=i*1.3;return cut([q[0]-Math.cos(a)*3.4,q[1]-Math.sin(a)*2.6,q[0]+Math.cos(a)*3.4,q[1]+Math.sin(a)*2.6],1.8)})),'1',{h:0,rim:.6,tone:0,tex:0});
     // trzon: warstwice ku środkowi, bruzda pośrodkowa
     var B=fl([[170,424],[130,413],[98,380],[74,330],[60,276],[60,246],[82,226],[122,204],[170,184]]);
     [[1,'2>3:.4',4],[.86,'2>3:.66',3],[.7,'3',3],[.53,'3>4:.28',3],[.35,'3>4:.55',3]].forEach(function(q,i){g.p(sp(zw(B,q[0],170,306-i*3,0,-i*1.5)),q[1],{h:q[2]})});
@@ -196,9 +198,9 @@
     // brodawki liściaste na brzegu
     var li=[];for(i=0;i<4;i++){li.push(cut([57+i*1.2,214+i*8.5,67+i*1.2,211+i*8.5],3.4));li.push(cut([283-i*1.2,214+i*8.5,273-i*1.2,211+i*8.5],3.4))}g.p(all(li),'5',{h:0,rim:.6,tone:0});
     // brodawki okolone, otwór ślepy
-    for(i=-4;i<=4;i++){x=170+i*23.5;y=176+Math.abs(i)*12.2;var r=12.6-Math.abs(i)*.8;g.p(ell(x,y,r),'1',{h:0,rim:1.1});g.p(ell(x,y,r*.68),'5',{h:2.8});g.p(ell(x,y,r*.24),'2',{h:0,rim:0,tone:0})}
+    for(i=-4;i<=4;i++){x=170+i*23.5;y=176+Math.abs(i)*12.2;var r=12.6-Math.abs(i)*.8;g.p(ell(x,y,r),'1',{h:0,rim:1.1});g.p(ell(x,y,r*.7),'5',{h:2.8})}
     g.p(ell(170,154,4.6,6.6),'1',{h:0,rim:1.2});
-  });
+  })});
 
   /* gardło od tyłu: trzy zwieracze wsunięte jeden w drugi jak kubki, szew gardła, niżej przełyk */
   def('gardlo',340,440,function(g){
@@ -209,11 +211,10 @@
       g.p(all(f),col,{h:0,rim:.7,tone:0})}
     // podstawa czaszki i powięź
     g.p(sp([[30,18,1],[90,6],[170,14],[250,6],[310,18,1],[300,50],[250,62],[170,56],[90,62],[40,50]]),'1',{h:5});g.p(sp([[40,24,1],[92,14],[170,22],[248,14],[300,24,1],[290,44],[248,53],[170,48],[92,53],[50,44]]),'4',{h:2});
-    // mięśnie rylcowo-gardłowe i rogi kości gnykowej / chrząstki tarczowatej
+    // mięśnie rylcowo-gardłowe
     [1,-1].forEach(function(s){function X(a){return a.map(function(v,i){return i%2?v:170+s*(v-170)})}
       g.p(tube(X([296,40,282,96,258,150,232,196]),18,1),'1',{h:4});g.p(tube(X([296,40,282,96,258,150,232,196]),11,1),'5',{h:2});
-      g.p(tube(X([306,196,280,206,252,214]),17,1),'1',{h:4});g.p(tube(X([306,196,280,206,252,214]),9,1),'6',{h:2});
-      g.p(tube(X([300,236,298,280,292,330]),20,1),'1',{h:4});g.p(tube(X([300,236,298,280,292,330]),12,1),'6',{h:2})});
+    });
     // przełyk
     g.p(tube([170,350,170,400,170,446],70,0),'1',{h:5});g.p(tube([170,350,170,400,170,446],56,0),'2>3:.3',{h:2});
     var pr=[];for(i=-3;i<=3;i++)pr.push(cut([170+i*8,372+Math.abs(i)*3,170+i*7.6,408,170+i*7,444],3));g.p(all(pr),'1',{h:0,rim:.6,tone:0});
@@ -246,68 +247,58 @@
     // przewód trzustkowy z dopływami, w wyciętym oknie
     var pd=[98,186,118,170,160,146,212,142,262,131,312,111,360,97,402,93],w=tube(pd,function(t){return 17-6*t},1,60);g.p(w,'1',{h:0,rim:1.2});
     var S2=smp(pd,30),br=new T.Sh();for(i=3;i<30;i++){q=S2[i];var s=i%2?1:-1,l=(W(i/30)/2-8)*.62;br.add(tube([q[0],q[1],q[0]+q[2]*s*l-q[3]*-7,q[1]+q[3]*s*l+q[2]*-7],function(t){return 3.6-2*t},1,6))}
-    g.p(br,'5',{h:1.6});g.p(tube(pd,function(t){return 9.5-4.5*t},1,60),'5',{h:2.4});g.p(ell(97,187,8.5),'6',{h:2.4});g.p(ell(97,187,3),'2',{h:0,rim:.5});
+    g.p(br,'5',{h:1.6});g.p(tube(pd,function(t){return 9.5-4.5*t},1,60),'5',{h:2.4});g.p(ell(96,188,6.4,9,20),'5>6:.4',{h:2});
   });
 
-  /* jama ustna: wargi, dziąsła z wędzidełkiem, dwa łuki zębów, w głębi podniebienie z języczkiem i język */
-  def('jama-ustna',440,330,function(g){
-    var i,U=[[10,162],[58,112],[118,64],[176,40],[204,46],[220,56],[236,46],[264,40],[322,64],[382,112],[430,162],[394,230],[322,288],[220,316],[118,288],[46,230]],
-      M=[[44,162],[104,118],[164,96],[206,98],[220,102],[234,98],[276,96],[336,118],[396,162],[340,218],[276,246],[220,252],[164,246],[100,218]],mo=sp(M);
-    g.p(sp(U),'1',{h:9});
-    g.p(mo,'1',{h:0,tone:0});
-    g.in_(mo,function(){
-      // podniebienie i łuki w głębi
-      g.p(sp([[40,90,1],[400,90,1],[372,176],[300,196],[258,186],[232,180],[226,206],[220,212],[214,206],[208,180],[182,186],[140,196],[68,176]]),'1>2:.45',{h:5});
-      g.p(sp([[80,90,1],[360,90,1],[330,152],[270,168],[236,164],[220,168],[204,164],[170,168],[110,152]]),'2',{h:3});
-      // język
-      g.p(sp([[96,262],[108,214],[150,190],[196,184],[220,190],[244,184],[290,190],[332,214],[344,262]]),'2>3:.4',{h:5});g.p(sp([[122,264],[132,222],[166,204],[200,200],[220,206],[240,200],[274,204],[308,222],[318,264]]),'2>3:.8',{h:3});
-      g.p(cut([220,196,220,224,220,262],7,.4),'2',{h:0,rim:1});
-      // dziąsła i zęby: górny i dolny łuk
-      function arc(up){var W=[21,18,18.5,16,15],H=up?[47,42,44,35,29]:[38,37,38,31,26],G=[],Z=[];
-        [1,-1].forEach(function(s){var x=0;for(i=0;i<5;i++){var w=W[i]*(up?1.24:1.06)*(1-i*.02),cx=x+w/2,b=up?100+cx*cx*.00182:246-cx*cx*.00186,h=H[i],sk=i*1.1*s,X=220+s*cx;x+=w*.985;
-          G.push([X,b,w]);var q=up?1:-1,P=[[X-w*.42,b-6*q],[X-w*.5,b+h*.45*q],[X-w*.44-sk*.3,b+h*.93*q],[X-w*.2-sk*.4,b+h*(i===2?1.05:1)*q],[X+w*.2-sk*.4,b+h*(i===2?1.05:1)*q],[X+w*.44-sk*.3,b+h*.93*q],[X+w*.5,b+h*.45*q],[X+w*.42,b-6*q]];Z.push(sp(P))}});
-        g.p(all(Z),'1',{h:4,dx:0,dy:0});Z.forEach(function(z){g.p(z,'6',{h:3,inset:1.1})});
-        var gm=G.slice().sort(function(a,b){return a[0]-b[0]}),P=[];gm.forEach(function(q){var s=up?1:-1;P.push([q[0]-q[2]*.5,q[1]+17*s],[q[0],q[1]+7*s])});P.push([gm[9][0]+gm[9][2]*.5,gm[9][1]+17*(up?1:-1)]);
-        g.p(sp([[P[0][0]-30,up?60:290,1]].concat(P,[[P[P.length-1][0]+30,up?60:290,1]])),'2>3:.62',{h:3.4})}
-      arc(0);arc(1);
-      g.p(sp([[212,92,1],[228,92,1],[224,108],[220,116],[216,108]]),'4',{h:2.4});
-    });
-    // wargi: relief i zmarszczki
-    var lip=sp(U),cr=[];g.p(lip,'2',{h:4,inset:7,hole:mo});
-    g.p(sp([[56,146],[112,96],[174,64],[206,70],[220,80],[234,70],[266,64],[328,96],[384,146],[338,112],[276,88],[236,90],[220,94],[204,90],[164,88],[102,112]]),'2>3:.55',{h:3});
-    g.p(sp([[86,226],[150,258],[220,266],[290,258],[354,226],[310,268],[220,292],[130,268]]),'2>3:.55',{h:3});
-    for(i=-4;i<=4;i++){if(i)cr.push(cut([220+i*32,100-6*Math.cos(i*.5)+Math.abs(i)*3-8,220+i*34,80+Math.abs(i)*7-4],2.8));cr.push(cut([220+i*30,262-Math.abs(i)*4.5,220+i*32,281-Math.abs(i)*6],2.8))}g.p(all(cr),'2',{h:0,rim:.7,tone:0});
+  /* przedsionek jamy ustnej w przekroju strzałkowym: warga z mięśniem okrężnym i gruczołami, sklepienie, dziąsło, siekacz w zębodole, za nim język */
+  def('jama-ustna',440,400,function(g){
+    var i,R=T.rng(9);
+    // język za zębami
+    var J=[[300,150],[330,112],[380,96],[440,104,1],[440,300,1],[380,292],[330,262],[304,210]];g.p(sp(J),'1',{h:5});g.p(sp(J),'2>3:.55',{h:2.5,inset:6.5});
+    var br=[];for(i=0;i<5;i++)br.push(ell(338+i*21,124-i*4+(i>2?i*2-4:0),5.4));g.p(all(br),'5>3:.35',{h:2});
+    g.p(all(cut([344,176,390,166,440,170],5),cut([340,206,388,204,440,212],5),cut([352,238,394,240,440,250],5)),'2',{h:0,rim:.8,tone:0});
+    // warga i dno przedsionka jednym płatem
+    var W=[[26,220],[20,168],[40,124],[82,104],[122,116],[142,152],[140,206],[140,262],[158,292],[186,296],[330,300],[356,330],[356,410,1],[70,410,1],[44,350],[34,280]];
+    g.p(sp(W),'1',{h:8});g.p(sp(W),'2',{h:3,inset:7});
+    g.p(sp([[34,190],[40,152],[60,126],[90,115],[118,128],[131,154],[122,158],[94,140],[68,152],[54,178],[46,206]]),'3>5:.3',{h:2.2});
+    // mięsień okrężny ust: pęczki; gruczoły wargowe pod śluzówką
+    var OR=[[62,186],[92,178],[104,206],[100,246],[104,290],[108,330],[84,344],[62,304],[54,244]],wl=[];g.p(sp(OR),'2>3:.42',{h:2.6});
+    for(i=0;i<34;i++){var u=(i%4)/3,v=Math.floor(i/4)/8,x=64+u*30+v*8+(i&1)*4+(R()-.5)*4,y=196+v*134+(R()-.5)*7,a=R()*3;wl.push(cut([x-Math.cos(a)*4.6,y-Math.sin(a)*4.6,x+Math.cos(a)*4.6,y+Math.sin(a)*4.6],3.4))}g.p(all(wl),'3>4:.5',{h:1.2});
+    [[120,196],[118,218],[120,241],[122,264],[134,284]].forEach(function(q,k){g.p(sp(lob([[q[0]-9,q[1]],[q[0],q[1]-9],[q[0]+9,q[1]],[q[0],q[1]+9]],6,3,k+2)),'5',{h:2})});
+    // kość zębodołu z beleczkami
+    var K=[[186,250],[196,212],[214,206],[292,206],[312,220],[322,262],[336,330],[350,410,1],[160,410,1],[172,330]],ho=[];g.p(sp(K),'1',{h:6});
+    for(i=0;i<60;i++){var y=232+Math.floor(i/6)*18+(R()-.5)*6,x=182+(i%6)*30+(Math.floor(i/6)&1)*14+(R()-.5)*8;if(x>180&&x<328&&y<404)ho.push(sp(zw([[x-8,y],[x-2,y-6],[x+7,y-4],[x+8,y+4],[x,y+7]],.72+R()*.4,x,y)))}
+    g.p(sp(K),'3',{h:2.5,inset:7,hole:ho});
+    // dziąsło po obu stronach szyjki
+    var D1=[[214,152],[196,176],[178,214],[162,262],[158,292],[176,300],[196,286],[206,240],[220,196]],D2=[[288,158],[310,184],[326,226],[336,270],[352,304],[332,308],[314,282],[302,236],[284,196]];
+    [D1,D2].forEach(function(P){g.p(sp(P),'1',{h:5});g.p(sp(P),'2>3:.8',{h:2.4,inset:4.6})});
+    // siekacz: korona dłutowata, szkliwo, zębina, miazga
+    var Z=[[226,34],[240,28],[252,36],[268,76],[284,122],[288,160],[282,222],[268,292],[256,336],[248,340],[238,300],[222,232],[212,166],[212,116],[216,70]],z=sp(Z);
+    g.p(z,'1',{h:7});g.p(z,'4',{h:2.6,inset:6});
+    g.in_(sp(zw(Z,.93,248,180)),function(){g.p(sp([[216,20,1],[262,20,1],[300,150,1],[282,168],[272,130],[258,84],[244,62],[234,84],[228,130],[222,168],[200,160,1]]),'6',{h:3})});
+    g.p(sp([[246,112],[256,140],[262,186],[256,250],[250,322],[246,322],[240,250],[236,186],[238,140]]),'1>2:.4',{h:0,rim:1.2});g.p(tube([246,134,250,190,250,250,248,314],function(t){return 9-6*t},1,30),'5',{h:2});
   });
 
-  /* podniebienie i cieśń gardła: łuk zębowy, szew i fałdy poprzeczne, podniebienie miękkie z języczkiem, łuki, migdałki, nasada języka */
-  def('podniebienie',420,420,function(g){
+  /* podniebienie widziane od dołu: łuk zębowy, brodawka przysieczna, szew, fałdy poprzeczne, granica z podniebieniem miękkim i języczek */
+  def('podniebienie',420,410,function(g){
     var i,s,fl=function(P){return P.concat(P.slice().reverse().map(function(q){return [420-q[0],q[1],q[2]]}))},
-      F=fl([[36,414,1],[14,300],[18,196],[52,98],[122,32],[210,8]]);F.splice(6,1);
-    g.p(sp(F),'1',{h:9});g.p(sp(F),'2',{h:3,inset:8});
-    var gl=sp(fl([[78,414,1],[62,300],[70,206],[104,130],[152,88],[204,78]]));
-    g.p(gl,'1',{h:0,rim:1.2});
+      F=fl([[206,352],[150,356],[92,366],[50,352],[22,298],[18,196],[52,98],[122,32],[208,10]]),M=fl([[62,262],[70,322],[98,362],[146,376],[180,372],[196,386],[203,408]]);
+    g.p(all(sp(F),sp(M)),'1',{h:9});g.p(sp(M),'2>3:.55',{h:2.5,inset:7});g.p(sp(F),'2',{h:3,inset:8,hole:sp(fl([[104,390,1],[100,330],[98,260],[206,250,1]]))});
+    var gl=sp(fl([[206,372],[150,364],[104,344],[92,296],[98,214],[126,150],[164,112],[204,100]]));g.p(gl,'1',{h:0,rim:1.2});
     g.in_(gl,function(){
-      // światło gardła, łuk podniebienno-gardłowy, migdałki, łuk podniebienno-językowy, język
-      g.p(sp([[60,430,1],[60,210],[210,170],[360,210],[360,430,1]]),'5',{h:0,g:['6',150,240,300,420]});
-      for(i=0;i<5;i++)g.p(tube([128+i*41,420,128+i*41,330,210+(i-2)*30,236],function(t){return 7-5*t},1),'5>3:.45',{h:0,rim:.5,tone:0});
-      g.p(sp([[40,430,1],[40,180,1],[380,180,1],[380,430,1],[300,430,1],[296,360],[284,300],[256,262],[232,252],[222,262],[218,290],[210,302],[202,290],[198,262],[188,252],[164,262],[136,300],[124,360],[120,430,1]]),'3',{h:6});
-      [[106,322,14],[314,322,-14]].forEach(function(q){g.p(ell(q[0],q[1],25,42,q[2]),'1>2:.5',{h:4});g.p(ell(q[0],q[1],20,37,q[2]),'3>5:.55',{h:2.5});[[-7,-18],[6,-8],[-5,6],[7,16],[-2,26],[1,-28]].forEach(function(d){g.p(ell(q[0]+d[0],q[1]+d[1],3.4,2.4),'2',{h:0,rim:.8,tone:0})})});
-      g.p(sp([[30,430,1],[30,150,1],[390,150,1],[390,430,1],[352,430,1],[346,350],[332,292],[300,248],[262,226],[236,222],[224,232],[220,264],[210,278],[200,264],[196,232],[184,222],[158,226],[120,248],[88,292],[74,350],[68,430,1]]),'2>3:.45',{h:7});
-      g.p(sp([[200,226],[210,220],[220,226],[218,256],[210,269],[202,256]]),'3>4:.4',{h:2.5});
-      // język
-      g.p(sp([[40,440,1],[70,392],[130,368],[186,362],[210,368],[234,362],[290,368],[350,392],[380,440,1]]),'1',{h:6});g.p(sp([[54,440,1],[80,402],[134,379],[186,373],[210,379],[234,373],[286,379],[340,402],[366,440,1]]),'2>3:.7',{h:2.5});
-      [[210,392,8],[180,390,7],[240,390,7],[152,394,6.4],[268,394,6.4],[126,401,5.6],[294,401,5.6]].forEach(function(q){g.p(ell(q[0],q[1],q[2]*1.35),'2',{h:0,rim:1});g.p(ell(q[0],q[1],q[2]*.85),'5',{h:2})});
-      // podniebienie twarde: szew i fałdy poprzeczne
-      g.p(sp(fl([[60,60,1],[60,190],[92,206],[140,196],[180,200],[206,210]])),'3',{h:7});
-      var r=[];for(i=0;i<5;i++)[1,-1].forEach(function(s){r.push(cut([210+s*9,122+i*13,210+s*32,114+i*15,210+s*(62+i*5),124+i*15],5.4,.35))});g.p(all(r),'2',{h:0,rim:1,tone:0});
-      g.p(tube([210,100,210,150,210,206],function(t){return 5.5-2*t},1),'4',{h:2.4});g.p(ell(210,102,8,6),'5',{h:2.4});
-      [[176,192],[244,192],[160,184],[260,184]].forEach(function(q,i){g.p(ell(q[0],q[1],i<2?4.4:3),'2',{h:0,rim:1})});
+      g.p(sp(fl([[40,400,1],[40,60,1],[206,60,1]])),'2>3:.55',{h:6});
+      g.p(sp(fl([[60,60,1],[58,196],[88,248],[140,262],[180,256],[206,268]])),'3',{h:6});
+      var c=[];for(i=0;i<5;i++)[1,-1].forEach(function(s){c.push(cut([210+s*(20+i*20),276+i*2-Math.abs(i-2)*2,210+s*(17+i*18),306,210+s*(12+i*15),338-i*3],4,.4))});g.p(all(c),'2',{h:0,rim:.9,tone:0});
+      var r=[];for(i=0;i<6;i++)[1,-1].forEach(function(s){r.push(cut([210+s*9,136+i*12,210+s*28,128+i*14,210+s*(50+i*4),139+i*13.5],5.2,.35))});g.p(all(r),'2',{h:0,rim:1,tone:0});
+      g.p(tube([210,124,210,180,210,262],function(t){return 6-2.4*t},1),'4',{h:2.4});g.p(sp([[210,108],[217,117],[214,133],[210,139],[206,133],[203,117]]),'5',{h:2.4});
     });
     // łuk zębowy
-    var n=16;
-    for(i=0;i<n;i++){var q=smp(fl([[56,346],[42,268],[50,186],[86,110],[144,62],[206,48]]),n*2)[i*2+1],k=Math.min(i,n-1-i),w=[25,26,26.5,24.5,24,24.5,23,26][k],h=[23,24.5,25,20,20,19,15.5,16][k],a=Math.atan2(q[3],q[2])*180/PI;
-      g.p(ell(q[0],q[1],h*.88,w*.92,a),'1',{h:4});g.p(ell(q[0],q[1],h*.88-2.6,w*.92-2.6,a),'6',{h:2.6});
-      if(k<5)g.p(cut([q[0]-q[3]*w*.42,q[1]+q[2]*w*.42,q[0]+q[2]*1.5,q[1]+q[3]*1.5,q[0]+q[3]*w*.42,q[1]-q[2]*w*.42],3),'4>3:.6',{h:0,rim:.8,tone:0})}
+    var Q=smp(fl([[64,336],[48,262],[56,186],[92,114],[148,68],[206,54]]),320),half=Q.L/2,mm=[8.6,9.8,10.4,6.9,7,7.7,6.6,8.6],hh=[10.6,11.4,11.6,9.2,9.2,8.4,5.6,6.2],sm=mm.reduce(function(a,b){return a+b},0),k,pos=0,un=half/sm*.985;
+    for(k=0;k<8;k++){var mid_=pos+mm[k]*un/2;pos+=mm[k]*un;[0,1].forEach(function(m){var t=(m?Q.L-mid_:mid_)/Q.L,q=Q[Math.round(t*320)],a=Math.atan2(q[3],q[2])*180/PI,L=mm[k]*un*.46,D=hh[k]*un*.40;
+      // k: 0–2 trzonowce, 3–4 przedtrzonowce, 5 kieł, 6–7 siekacze
+      var P=k<3?[[-D,-L*.72],[-D*.8,-L],[0,-L*.93],[D*.8,-L],[D,-L*.72],[D*.95,0],[D,L*.72],[D*.8,L],[0,L*.93],[-D*.8,L],[-D,L*.72],[-D*.95,0]]:k<5?[[-D,0],[-D*.72,-L*.9],[0,-L],[D*.72,-L*.9],[D,0],[D*.72,L*.9],[0,L],[-D*.72,L*.9]]:k===5?[[-D,0],[-D*.5,-L*.92],[D*.4,-L*.9],[D*1.05,0],[D*.4,L*.9],[-D*.5,L*.92]]:[[-D*.7,-L*.96],[D*.6,-L],[D,0],[D*.6,L],[-D*.7,L*.96],[-D,0]];
+      g.at(q[0],q[1],1,a,function(){g.p(sp(P),'1',{h:4});g.p(sp(P),'6',{h:2.6,inset:2.6});
+        if(k<3)g.p(all(cut([-D*.62,0,0,1.5,D*.62,0],4.4),cut([-D*.12,-L*.66,1,0,-D*.12,L*.66],4)),'4>3:.6',{h:0,rim:.8,tone:0});else if(k<5)g.p(cut([0,-L*.6,1.5,0,0,L*.6],4),'4>3:.6',{h:0,rim:.8,tone:0});else if(k>5)g.p(cut([D*.1,-L*.62,D*.3,0,D*.1,L*.62],3),'4>3:.4',{h:0,rim:.7,tone:0})})})}
   });
 
   /* przełyk: trzy zwężenia – chrząstka pierścieniowata, łuk aorty, rozwór przepony; niżej wpust i dno żołądka */
@@ -331,18 +322,18 @@
     S=smp([[-6,370],[42,340],[98,331],[150,350],[201,370],[244,348],[286,329],[322,338],[350,356]],34);var m=[];for(i=1;i<34;i++)m.push(cut([S[i][0]-S[i][2]*4,S[i][1]-S[i][3]*4,S[i][0]+S[i][2]*5+1,S[i][1]+S[i][3]*5],2));g.p(all(m),'2',{h:0,rim:.6,tone:0});
     // łuk aorty przechodzi z przodu (ta sama rurka, tylko odcinek przed przełykiem)
     g.in_(sp([[20,60,1],[206,60,1],[206,300,1],[20,300,1]]),function(){[[102,146,92,112,80,82],[134,128,130,98,122,70],[178,128,186,100,198,74]].forEach(function(q){g.p(tube(q,23,0,12),'1',{h:4});g.p(tube(q,13,0,12),'2>3:.3',{h:2})});ao()});
-    // chrząstka pierścieniowata
-    g.p(sp([[98,24],[112,6],[150,-2],[188,6],[202,24],[198,46],[176,54],[150,50],[124,54],[102,46]]),'1',{h:6});g.p(sp([[107,25],[118,14],[150,6],[182,14],[193,25],[189,40],[172,46],[150,42],[128,46],[111,40]]),'6',{h:2.5});g.p(ell(150,21,25,7),'1>2:.4',{h:0,rim:1.2});
+    // chrząstka pierścieniowata: opaska na początku przełyku
+    g.p(tube([106,34,150,44,194,34],27,1,20),'1',{h:5});g.p(tube([107,34,150,44,193,34],16.5,1,20),'4',{h:2.2});
   });
 
   /* gruczoły ślinowe: żuchwa z boku, ślinianka przyuszna, podżuchwowa i podjęzykowa z przewodami i kroplami śliny */
   def('slinianki',460,350,function(g){
-    var i,j,R=T.rng(15),B=[[352,24],[372,28],[374,48],[366,78],[376,140],[372,196],[348,246],[300,276],[220,290],[130,288],[70,272],[42,240],[46,204],[62,188],[120,186],[190,184],[258,180],[284,160],[294,112],[290,66],[300,44],[314,50],[326,78],[340,62],[344,40]];
+    var i,j,R=T.rng(15),B=[[350,86],[372,92],[380,120],[376,150],[376,180],[368,214],[344,250],[300,276],[220,290],[130,288],[70,272],[42,240],[46,204],[62,188],[120,186],[190,184],[250,180],[276,166],[288,134],[294,104],[308,92],[328,98]];
     function gland(P,c1,c2,n,a,sd,s){var L=sp(lob(P,n,a,sd)),b=L.b,x,y,q=[],k=0;g.p(L,'1',{h:7});g.p(L,c1,{h:3,inset:5.5});g.in_(sp(zw(P,.86,(b[0]+b[2])/2,(b[1]+b[3])/2)),function(){for(y=b[1];y<b[3];y+=s*1.55)for(x=b[0]+(k++&1)*s;x<b[2];x+=s*2)g.p(ell(x+(R()-.5)*3,y+(R()-.5)*3,s*1.02,s*.9),T.mix(g.col(c1),g.col(c2),R()),{h:2.6})})}
     // podżuchwowa (za dolnym brzegiem trzonu)
     gland([[170,270],[230,262],[290,256],[326,270],[322,312],[284,340],[230,344],[182,324]],'2','2>3:.8',13,8,3,11);
     // żuchwa
-    g.p(sp(B),'1',{h:8});g.p(sp(B),'6',{h:3,inset:6.5});g.p(sp([[84,258],[150,268],[226,268],[290,256],[336,228],[352,196],[354,140],[346,88],[332,104],[322,150],[300,190],[250,212],[180,218],[100,216],[70,222],[66,242]]),'8>4:.35',{h:0,rim:.9});
+    g.p(sp(B),'1',{h:8});g.p(sp(B),'6',{h:3,inset:6.5});g.p(sp([[84,258],[150,268],[226,268],[290,256],[336,228],[352,196],[354,140],[346,88],[332,104],[322,150],[300,190],[250,212],[180,218],[100,216],[70,222],[66,242]].filter(function(q){return !(q[0]>300&&q[1]<150)})),'8>4:.35',{h:0,rim:.9});
     g.p(ell(106,238,5.5,4.6),'1',{h:0,rim:1.2});
     // zęby
     [[68,192,15,28],[86,190,14,27],[103,189,15,30],[122,188,16,26],[142,187,17,26],[166,186,24,28],[194,185,24,27],[222,183,22,25]].forEach(function(q){var w=q[2]*.56,h=q[3];g.p(sp([[q[0]-w*.8,q[1]+3],[q[0]-w,q[1]-h*.55],[q[0]-w*.6,q[1]-h],[q[0],q[1]-h*(q[2]>20?.86:1.04)],[q[0]+w*.6,q[1]-h],[q[0]+w,q[1]-h*.55],[q[0]+w*.8,q[1]+3]]),'1',{h:3});g.p(sp([[q[0]-w*.8,q[1]+3],[q[0]-w,q[1]-h*.55],[q[0]-w*.6,q[1]-h],[q[0],q[1]-h*(q[2]>20?.86:1.04)],[q[0]+w*.6,q[1]-h],[q[0]+w,q[1]-h*.55],[q[0]+w*.8,q[1]+3]]),'6',{h:1.5,inset:2.2})});
@@ -350,10 +341,10 @@
     var pd=[];for(i=0;i<7;i++)pd.push(tube([104+i*14,216,101+i*14,206,100+i*14,197],3,1,8));
     gland([[84,228],[120,211],[170,207],[208,213],[218,231],[192,248],[140,252],[98,246]],'3','4',13,6,9,8.5);g.p(all(pd),'5',{h:2});
     // przewód ślinianki przyusznej
-    var pr=[322,122,276,112,226,116,192,128,180,150];g.p(tube(pr,12,1,40),'1',{h:5});g.p(tube(pr,6.4,1,40),'5',{h:2});
+    var pr=[322,122,276,110,226,112,192,124,180,148];g.p(tube(pr,12,1,40),'1',{h:5});g.p(tube(pr,6.4,1,40),'5',{h:2});
     gland([[330,86],[368,70],[404,84],[424,126],[418,182],[388,232],[356,256],[334,246],[328,206],[308,172],[306,126]],'2>3:.2','3',18,9,6,12.5);
     // krople śliny
-    [[179,166,7],[84,166,5.5],[60,148,8]].forEach(function(q){var r=q[2],P=sp([[q[0],q[1]-r*1.5,1],[q[0]+r*.95,q[1]+r*.35],[q[0],q[1]+r*1.15],[q[0]-r*.95,q[1]+r*.35]]);g.p(P,'1',{h:4});g.p(P,'5',{h:1.5,inset:2})});
+    [[179,167,7],[84,150,6.5]].forEach(function(q){var r=q[2],P=sp([[q[0],q[1]-r*1.5,1],[q[0]+r*.95,q[1]+r*.35],[q[0],q[1]+r*1.15],[q[0]-r*.95,q[1]+r*.35]]);g.p(P,'1',{h:4});g.p(P,'5',{h:1.5,inset:2})});
   });
 
   /* drogi żółciowe: pęcherzyk z fałdami, przewód pęcherzykowy ze zwojem, wątrobowe zebrane w drzewko, wspólny do brodawki dwunastnicy */
@@ -366,11 +357,11 @@
     var S,c,tr=[372,330,310,350,250,372,186,384];g.p(tube(tr,19,2,30),'1',{h:4});g.p(tube(tr,10.5,2,30),'4',{h:2});
     var K=[[214,196,212,160,176,118,120,92,66,94],[176,118,150,74,112,40],[120,92,92,122,60,140],[214,196,216,160,250,116,302,86,350,84],[250,116,254,70,234,34],[302,86,312,50,338,34],[112,72,82,62,54,50],[250,80,280,58,292,30]],w=[22,12,10,22,12,10,8,8];
     function tr2(d,col,h){var s=new T.Sh();K.forEach(function(q,k){s.add(tube(q,function(t){return Math.max(2,w[k]*(1-.62*t)+d)},1,26))});s.add(tube([214,190,215,240,220,296,214,344,192,376,176,386],function(t){return 23+d-3*t},1,50));g.p(s,col,h)}
-    tr2(8,'1',{h:6});tr2(0,'5',{h:2.6});tr2(-9.5,'5>6:.6',{h:0,rim:.5});
+    tr2(8,'1',{h:6});tr2(0,'5',{h:2.6});tr2(-9.5,'5>6:.6',{h:0,rim:.5,scal:1});
     // dwunastnica: przewód wspólny schodzi za jej częścią górną, uchodzi od strony przyśrodkowej
     var D2=[320,292,262,282,196,286,152,308,134,352,144,402,190,430,262,436,340,430];
     g.p(tube(D2,60,1,80),'1',{h:6});g.p(tube(D2,48,1,80),'2>3:.35',{h:2.5});S=smp(D2,28);c=[];for(i=1;i<28;i++)c.push(cut([S[i][0]+S[i][2]*18,S[i][1]+S[i][3]*18,S[i][0],S[i][1],S[i][0]-S[i][2]*18,S[i][1]-S[i][3]*18],3.4));g.p(all(c),'1>2:.5',{h:0,rim:.7,tone:0});
-    g.p(ell(158,384,15,13),'1',{h:4});g.p(ell(158,384,10,8.5),'6',{h:2});g.p(ell(158,384,3.6),'2',{h:0,rim:.6});
+    g.p(tube([176,380,166,384,152,388],15,1,12),'1',{h:3});g.p(tube([176,380,166,384,153,388],8,1,12),'5',{h:1.6});
     // przewód pęcherzykowy: zwój
     var cy=[118,226,140,210,154,226,170,216,186,232,215,246];g.p(tube(cy,20,1,50),'1',{h:6});g.p(tube(cy,12,1,50),'5',{h:2.4});S=smp(cy,13);c=[];for(i=1;i<13;i++)c.push(cut([S[i][0]+S[i][2]*5,S[i][1]+S[i][3]*5,S[i][0]-S[i][2]*5+S[i][3]*3,S[i][1]-S[i][3]*5-S[i][2]*3],2.2));g.p(all(c),'2',{h:0,rim:.6,tone:0});
     // pęcherzyk
@@ -381,8 +372,8 @@
   });
 
   /* sieć większa jak koronkowy fartuch: zwisa z krzywizny większej żołądka i poprzecznicy, u dołu odchylona – widać pętle jelita */
-  def('otrzewna',400,450,function(g){
-    var i,j,R=T.rng(22);
+  def('otrzewna',400,340,function(g){
+    var i,j,R=T.rng(22),gg=g;g.at(0,-116,1,0,function(){
     // jelito pod siecią
     var Q=[],n1=4;for(i=0;i<=60;i++){var t=i/60,ph=t*n1*2*PI;Q.push([88+226*(t+Math.sin(2*ph)*.03),384-22*Math.cos(ph)+18*Math.sin(t*PI)])}
     g.p(tube(Q,38,1,120),'1',{h:6});g.p(tube(Q,29,1,120),'2',{h:2.5});g.p(tube(off(Q,-5,90),11,1,90),'2>3:.7',{h:2.5});
@@ -404,33 +395,29 @@
     var C=[30,196,70,176,130,192,200,206,276,190,336,152,372,150];function hw(b,a){return function(t){return b+a*(Math.pow(Math.abs(Math.sin(PI*t*9)),.62)-.4)}}
     g.p(tube(C,hw(50,14),1,110),'1',{h:7});g.p(tube(C,hw(37,14),1,110),'2',{h:3});var S=smp(C,180);for(i=0;i<9;i++){var A=[],B=[];for(j=0;j<=6;j++){t=(i+.2+.6*j/6)/9;q=S[Math.round(t*180)];var e=Math.pow(Math.sin(PI*j/6),.5);A.push([q[0]-q[2]*13*(.4+.6*e),q[1]-q[3]*13*(.4+.6*e)]);B.push([q[0]-q[2]*3,q[1]-q[3]*3])}g.p(sp(A.concat(B.reverse())),'2>3:'+(.5+.3*Math.sin(i*2)).toFixed(2),{h:2.4})}
     g.p(tube(off(C,3,40),5,1,60),'5>6:.35',{h:2});
-    // żołądek
-    g.at(92,-4,.5,0,O.zoladek.f);
+    });
   });
 
-  /* drogi moczowe: nerki z nadnerczami, moczowody, pęcherz z wyciętym oknem (poziom moczu, trójkąt), cewka */
-  def('drogi-moczowe',420,440,function(g){
-    var i,K=[[92,44],[56,52],[28,86],[18,134],[24,184],[50,222],[86,232],[116,216],[126,186],[116,160],[110,138],[118,112],[130,86],[122,56]],Kc=[74,138];
-    function kid(){var c=[];g.p(sp(K),'1',{h:8});g.p(sp(K),'2',{h:3,inset:6.5});[[.76,'2>3:.36'],[.56,'2>3:.7'],[.36,'3>4:.2'],[.18,'3>4:.6']].forEach(function(q,i){g.p(sp(zw(K,q[0],66,134,-i*1.5,-i*3,.05,i+2)),q[1],{h:3.2})});
+  /* nerka z zewnątrz w relief warstwicowy, na biegunie górnym nadnercze; pole ok. 140×240, wnęka po prawej */
+  function nereczka(g){var K=[[92,44],[56,52],[28,86],[18,134],[24,184],[50,222],[86,232],[116,216],[126,186],[116,160],[110,138],[118,112],[130,86],[122,56]];
+      g.p(sp(K),'1',{h:8});g.p(sp(K),'2',{h:3,inset:6.5});[[.76,'2>3:.36'],[.56,'2>3:.7'],[.36,'3>4:.2'],[.18,'3>4:.6']].forEach(function(q,i){g.p(sp(zw(K,q[0],66,134,-i*1.5,-i*3,.05,i+2)),q[1],{h:3.2})});
       // nadnercze
       var N=[[66,46],[84,22],[112,10],[136,24],[142,48],[122,60],[96,52],[80,56]];g.p(sp(N),'1',{h:5});g.p(sp(N),'5',{h:2.2,inset:5});g.p(cut([84,44,108,30,132,42],3.4),'2',{h:0,rim:.8,tone:0})}
-    // żyła główna dolna (po prawej stronie ciała), aorta, tętnice i żyły nerkowe, rozwidlenie
-    function nz(P,w,c,cap,h){g.p(tube(P,w+9,cap,40),'1',{h:h||3});g.p(tube(P,w,cap,40),c,{h:1.5})}
-    [[232,250,262,296,290,344],[232,250,206,296,170,340]].forEach(function(P){nz(P,14,'2>3:.5',1)});[[188,256,214,300,240,350],[188,256,160,300,132,344]].forEach(function(P){nz(P,14,'4',1)});
-    nz([236,136,290,146,310,152],9,'2>3:.5',1);nz([230,148,160,156,112,166],9,'2>3:.5',1);
-    nz([232,-8,234,120,232,262],20,'2>3:.5',0);nz([188,-8,186,120,188,268],22,'4',0);
-    nz([190,140,150,146,112,154],11,'4',1);nz([192,112,240,112,280,122,312,136],11,'4',1);
-    // moczowody
-    [[112,166,140,190,150,240,148,290,168,336,186,362],[308,150,280,176,268,230,272,286,254,336,234,362]].forEach(function(u){g.p(tube(u,function(t){return 28-14*Math.min(1,t*3.2)+2.4*Math.sin(t*28)},1,70),'1',{h:6});g.p(tube(u,function(t){return 18-12.5*Math.min(1,t*3.2)+2*Math.sin(t*28)},1,70),'6',{h:2.4})});
-    g.at(0,16,1,0,kid);g.at(420,0,1,0,kid,1);
-    // pęcherz
-    var P=[[210,284],[250,292],[286,320],[296,360],[278,396],[244,414],[226,424],[222,448,1],[198,448,1],[194,424],[176,414],[142,396],[124,360],[134,320],[170,292]],V=[[210,306],[244,312],[270,334],[276,362],[262,386],[236,398],[218,410],[210,422],[202,410],[184,398],[158,386],[144,362],[150,334],[176,312]],v=sp(V);
-    g.p(tube([210,290,206,262,212,236],9,3),'1',{h:4});g.p(tube([210,290,206,262,212,236],4,3),'3',{h:1.5});
+  T.nereczka=nereczka;
+
+  /* drogi moczowe z jednej strony: nerka z nadnerczem, moczowód, pęcherz z wyciętym oknem (poziom moczu, trójkąt), cewka; drugi moczowód ucięty */
+  def('drogi-moczowe',400,440,function(g){
+    var i;function mo(u,c){g.p(tube(u,function(t){return c?15.5+2.4*Math.sin(t*24):31-15*Math.min(1,t*3.2)+2.4*Math.sin(t*30)},c?3:1,70),'1',{h:6});g.p(tube(u,function(t){return c?6.6+2*Math.sin(t*24):20-13*Math.min(1,t*3.2)+2*Math.sin(t*30)},c?3:1,70),'6',{h:2.4})}
+    mo([366,190,362,232,344,270,322,312],1);
+    mo([140,222,178,232,200,268,196,308,204,344,232,366]);
+    g.at(-14,-12,1.36,-4,nereczka);
+    var x0=66,X=function(P){return P.map(function(q){return [q[0]+x0,q[1],q[2]]})};
+    var P=X([[210,284],[250,292],[286,320],[296,360],[278,396],[244,414],[226,424],[222,446,1],[198,446,1],[194,424],[176,414],[142,396],[124,360],[134,320],[170,292]]),v=sp(X([[210,306],[244,312],[270,334],[276,362],[262,386],[236,398],[218,410],[210,422],[202,410],[184,398],[158,386],[144,362],[150,334],[176,312]]));
     g.p(sp(P),'1',{h:9});g.p(v,'1>2:.25',{h:0,tone:0});
-    g.in_(v,function(){g.p(sp([[130,350,1],[150,344],[176,352],[204,343],[232,352],[258,343],[290,350,1],[290,440,1],[130,440,1]]),'5>3:.5',{h:4});g.p(sp([[130,366,1],[158,374],[186,364],[214,374],[242,364],[266,373],[290,366,1],[290,440,1],[130,440,1]]),'5',{h:4});
-      g.p(sp([[182,376],[210,370],[238,376],[214,410],[206,410]]),'5>6:.6',{h:2});[[184,378],[236,378],[210,407]].forEach(function(q){g.p(ell(q[0],q[1],4.4,3),'1',{h:0,rim:1})})});
+    g.in_(v,function(){g.p(sp(X([[130,344,1],[150,338],[176,346],[204,337],[232,346],[258,337],[290,344,1],[290,440,1],[130,440,1]])),'5>3:.5',{h:4});g.p(sp(X([[130,362,1],[158,370],[186,360],[214,370],[242,360],[266,369],[290,362,1],[290,440,1],[130,440,1]])),'5',{h:4});
+      g.p(all(cut([198,384,210,380,222,384].map(function(a,i){return i%2?a:a+x0}),2.4),cut([202,394,210,391,218,394].map(function(a,i){return i%2?a:a+x0}),2.2)),'5>2:.5',{h:0,rim:.8,tone:0})});
     g.p(sp(P),'2',{h:4,inset:7,hole:v});
-    var m=[];for(i=0;i<9;i++){var a=(200+i*17.5)*PI/180;m.push(cut([210+Math.cos(a)*73,352+Math.sin(a)*55,210+Math.cos(a+.13)*78,352+Math.sin(a+.13)*58.5],2.6))}g.p(all(m),'3',{h:0,rim:.6,tone:0});
+    var m=[];for(i=0;i<9;i++){var a=(200+i*17.5)*PI/180;m.push(cut([276+Math.cos(a)*73,352+Math.sin(a)*55,276+Math.cos(a+.13)*78,352+Math.sin(a+.13)*58.5],2.6))}g.p(all(m),'3',{h:0,rim:.6,tone:0});
   });
 
   /* jądro w przekroju: zraziki z cewkami nasiennymi zbiegające się w śródjądrzu, najądrze (głowa, trzon, ogon), nasieniowód */
@@ -461,29 +448,23 @@
     [[204,252,196,206,176,168],[212,256,214,206,202,164],[220,264,234,218,226,178]].forEach(function(q){g.p(tube(q,8,1,16),'1',{h:3});g.p(tube(q,4,1,16),'5',{h:1.5})});
   });
 
-  /* przekrój poprzeczny prącia: dwa ciała jamiste z tętnicami głębokimi, ciało gąbczaste z cewką, naczynia grzbietowe – resztę dopowiada mina */
-  def('meskie-zewnetrzne',380,380,function(g){
-    var i,j,R=T.rng(17),F=[[190,8],[266,20],[330,66],[364,134],[368,204],[342,280],[284,340],[190,366],[96,340],[38,280],[12,204],[16,134],[50,66],[114,20]];
-    g.p(sp(F),'1',{h:9});g.p(sp(F),'2>3:.35',{h:3,inset:7.5});g.p(sp(zw(F,.885,190,187)),'3>4:.55',{h:3});g.p(sp(zw(F,.80,190,186)),'4',{h:2.5});
-    // naczynia i nerwy grzbietowe
-    g.p(tube([92,82,120,58,156,54],function(t){return 14+4*Math.sin(t*PI)},1),'1',{h:3});g.p(tube([92,82,120,58,156,54],function(t){return 6+4*Math.sin(t*PI)},1),'2>3:.4',{h:1.5});
-    g.p(tube([226,38,262,32,296,52],function(t){return 14+4*Math.sin(t*PI)},1),'1',{h:3});g.p(tube([226,38,262,32,296,52],function(t){return 6+4*Math.sin(t*PI)},1),'2>3:.4',{h:1.5});
-    g.p(ell(190,56,14,10.5),'1',{h:4});g.p(ell(190,56,9.4,6.2),'5',{h:2});
-    // ciała jamiste w błonie białawej
-    function body(P,cx,cy,ax,ay){g.p(sp(P),'1',{h:6});g.p(sp(P),'6',{h:3,inset:5});var In=zw(P,.80,cx,cy);g.p(sp(In),'1>2:.55',{h:0,rim:1.3});var h=[],k=0;
-      for(j=-6;j<=6;j++)for(i=-7;i<=7;i++){var x=cx+i*14.4+(j&1?7.2:0)+(R()-.5)*4,y=cy+j*12.6+(R()-.5)*4;if(Math.hypot(x-cx,y-cy)<ray(In,cx,cy,Math.atan2(y-cy,x-cx)||.001)-9&&Math.hypot(x-ax,y-ay)>23){var P2=[],a;for(a=0;a<6;a++)P2.push([x+Math.cos(a*PI/3+k)*(4.4+R()*2.4),y+Math.sin(a*PI/3+k)*(3.6+R()*2.2)]);k++;h.push(sp(P2))}}
-      g.p(sp(zw(P,.76,cx,cy)),'2>3:.62',{h:2.4,hole:h})}
-    var A=[[184,98],[176,86],[130,80],[82,98],[56,142],[62,190],[98,220],[146,222],[178,202],[186,184]],B=A.map(function(q){return [380-q[0],q[1]]});
-    body(A,118,150,134,152);body(B,262,150,280,152);
-    // przegroda grzebieniowata
-    g.p(sp([[179,92],[190,86],[201,92],[199,146],[201,192],[190,202],[179,192],[181,146]]),'6',{h:2.5});var sp1=[];for(i=0;i<6;i++)sp1.push(cut([190,105+i*15,190,115+i*15],4));g.p(all(sp1),'2',{h:0,rim:1,tone:0});
-    // tętnice głębokie prącia
-    [[135,152],[281,152]].forEach(function(q){g.p(ell(q[0],q[1],18.5,18),'1',{h:2.5});g.p(ell(q[0],q[1],15.5,15),'6',{h:2.5});g.p(ell(q[0]+4.4,q[1]+.6,7.6,8.2),'1',{h:0,rim:1.2})});
-    // ciało gąbczaste i cewka
-    var C=[[190,224],[238,231],[270,258],[264,296],[232,320],[190,326],[148,320],[116,296],[110,258],[142,231]];g.p(sp(C),'1',{h:6});g.p(sp(C),'6',{h:3,inset:5});
-    var h2=[],In=zw(C,.82,190,275);for(j=-4;j<=4;j++)for(i=-7;i<=7;i++){var x=190+i*12+(j&1?6:0),y=275+j*10.5;if(Math.hypot(x-190,y-275)<ray(In,190,275,Math.atan2(y-275,x-190)||.001)-5&&Math.abs(y-(286-(x-190)*.12-Math.pow((x-196)/22,2)*1.5))>14)h2.push(ell(x+(R()-.5)*3,y,3.2+R()*1.2,2.6+R()))}
-    g.p(sp(In),'1>2:.55',{h:0});g.p(sp(In),'3>5:.35',{h:2,hole:h2});
-    g.p(tube([142,276,166,289,198,292,226,283,248,258],function(t){return 14-5*Math.abs(t-.45)},1,30),'1',{h:0,rim:1.4});g.p(tube([147,278,168,290,198,293,224,285,243,263],function(t){return 3.4},1,30),'5',{h:0,rim:.6,tone:0});
+  /* gruczoł krokowy w przekroju czołowym: szyja pęcherza, cewka sterczowa ze wzgórkiem nasiennym, gruczoły rozgałęzione na boki; niżej część błoniasta i opuszka */
+  def('meskie-zewnetrzne',360,440,function(g){
+    var i,j,fl=function(P){return P.concat(P.slice().reverse().map(function(q){return [360-q[0],q[1],q[2]]}))};
+    var B=fl([[34,-12,1],[60,40],[110,84],[150,104]]);g.p(sp(B),'1',{h:5});g.p(sp(fl([[46,-12,1],[70,34],[114,74],[152,94]])),'2>3:.3',{h:2.5});g.p(sp(fl([[92,-12,1],[116,26],[150,62],[170,100]])),'5',{h:0,rim:1.2});
+    // cewka poniżej: część błoniasta i opuszka
+    g.p(sp(fl([[164,330],[158,356],[128,378],[116,412],[122,452,1]])),'1',{h:5});g.p(sp(fl([[169,330],[164,360],[136,384],[125,414],[130,452,1]])),'2>3:.45',{h:2.5});
+    var P=fl([[140,92],[88,104],[44,140],[30,192],[46,244],[88,296],[136,336],[170,350]]);g.p(sp(P),'1',{h:9});g.p(sp(P),'2',{h:3,inset:7});
+    g.p(sp(zw(P,.90,180,206)),'1>2:.5',{h:0,rim:1.1});
+    // gruczoły: zraziki zbiegające się ku cewce, każdy z kanalikiem
+    g.in_(sp(zw(P,.90,180,206)),function(){[1,-1].forEach(function(s){for(i=0;i<6;i++){var a0=(-62+i*23)*PI/180,a1=(-62+(i+1)*23-3)*PI/180,am=(a0+a1)/2,cy=186+i*9,R0=26,R1=138-Math.abs(i-2)*8;
+      function pt(r,a){return [180+s*Math.cos(a)*r,cy+Math.sin(a)*r]}
+      g.p(sp([pt(R0,am).concat(1),pt(R1*.62,a0),pt(R1*.94,a0+(am-a0)*.35),pt(R1,am),pt(R1*.94,a1-(a1-am)*.35),pt(R1*.62,a1)]),['3','2>3:.72','3>4:.3'][i%3],{h:3});
+      g.p(all(cut([].concat(pt(R0+8,am),pt(R1*.55,am-.03),pt(R1*.9,am)),3.4,.4),cut([].concat(pt(R1*.5,am),pt(R1*.66,am-.10),pt(R1*.8,am-.13)),2.6,.4),cut([].concat(pt(R1*.42,am),pt(R1*.58,am+.10),pt(R1*.72,am+.13)),2.6,.4)),'5>6:.2',{h:0,rim:.6,tone:0})}})});
+    // cewka sterczowa i wzgórek nasienny
+    var U=fl([[168,84],[164,130],[158,180],[162,226],[170,280],[172,340]]);g.p(sp(U),'1',{h:0,rim:1.3});g.p(sp(zw(U,.72,180,212).map(function(q){return [q[0],212+(q[1]-212)*1.38]})),'5',{h:2});
+    g.p(tube([180,150,180,186,180,232],function(t){return 4+9*Math.sin(Math.min(1,t*1.25)*PI)*(t<.8?1:.3)},1,30),'6',{h:2.4});
+    g.p(tube([180,344,180,400,180,452],9,0),'5',{h:1.6});
   });
 
   /* jajnik i jajowód: róg macicy, cieśń, bańka, lejek ze strzępkami; w jajniku pęcherzyki, ciałko żółte i białawe; komórka jajowa w drodze */
@@ -498,8 +479,8 @@
     // jajnik
     var O2=[[244,152],[186,166],[154,208],[158,262],[198,300],[256,312],[312,294],[342,250],[334,200],[298,164]];g.p(sp(O2),'1',{h:9});g.p(sp(O2),'2>3:.3',{h:3,inset:7});g.p(sp(zw(O2,.62,250,234)),'2',{h:0,rim:1});
     var ku=[];for(i=0;i<34;i++){var a=i/34*2*PI,r=ray(O2,250,232,a)-13-(i%3)*3;ku.push(ell(250+Math.cos(a)*r,232+Math.sin(a)*r,2.3))}g.p(all(ku),'4',{h:0,rim:.5,tone:0});
-    function pch(x,y,r,f){g.p(ell(x,y,r),'1',{h:3});g.p(ell(x,y,r-2.6),'3',{h:1.5});if(f){g.p(ell(x+1,y+1,r*.66),'4',{h:0,rim:1})}g.p(ell(x-r*.18,y+r*.12,Math.max(2.4,r*.32)),'5',{h:1.6});if(r>9)g.p(ell(x-r*.18,y+r*.12,Math.max(1,r*.12)),'1',{h:0,rim:0,tone:0})}
-    pch(186,212,9);pch(192,246,12.5,1);pch(220,276,17,1);pch(266,276,26,1);
+    function pch(x,y,r,f){g.p(ell(x,y,r),'1',{h:3});g.p(ell(x,y,r-2.6),'3',{h:1.5});if(f){g.p(ell(x+1,y+1,r*.66),'4',{h:0,rim:1})}if(r>20)g.p(sp([[x-r*.72,y+r*.3],[x-r*.4,y+r*.16],[x-r*.12,y+r*.42],[x-r*.2,y+r*.74],[x-r*.5,y+r*.66]]),'5',{h:1.6})}
+    pch(186,212,8);pch(190,240,11);pch(214,268,15,1);pch(262,276,27,1);
     // ciałko żółte i białawe
     var cz=lob([[300,196],[324,214],[322,242],[298,252],[274,238],[274,212]],10,5.5,4);g.p(sp(cz),'1',{h:4});g.p(sp(cz),'5',{h:2,inset:3.4});g.p(sp(zw(cz,.56,299,224)),'3>5:.3',{h:2});
     var cb=lob([[232,186],[250,186],[256,202],[242,212],[226,204]],7,5,2);g.p(sp(cb),'6',{h:2.6});
@@ -510,7 +491,7 @@
     g.p(tube(tb,function(t){return w(t)+11},2,70),'1',{h:7});g.p(tube(tb,w,2,70),'2>3:.45',{h:3});
     var wi=tube(tb,function(t){return t<.14?1:(w(t)-9)*Math.min(1,(t-.14)*7)},2,70);g.p(wi,'1',{h:0,rim:1.2});g.in_(wi,function(){[-.62,-.2,.22,.64].forEach(function(u,k){var S=smp(tb,60),P=[];for(i=8;i<=60;i++){var q=S[i],h=(w(i/60)-9)/2*u+Math.sin(i*1.1+k*2)*(1+3*i/60);P.push([q[0]+q[2]*h,q[1]+q[3]*h])}g.p(tube(P,function(t){return 3+7*t},1,70),['3','5','4','3'][k],{h:2.6})})});
     // komórka jajowa z wieńcem promienistym
-    {var ox=372,oy=214,c=[];for(i=0;i<14;i++){a=i/14*2*PI;c.push(ell(ox+Math.cos(a)*15,oy+Math.sin(a)*15,4.8))}g.p(all(c),'1',{h:5});c.forEach(function(q,k){g.p(q,k%2?'3':'3>5:.5',{h:1.4,inset:1.2})});g.p(ell(ox,oy,12.5),'6',{h:2.5});g.p(ell(ox,oy,9),'5',{h:1.5});g.p(ell(ox+2,oy-2,3.4),'2',{h:0,rim:.6})}
+    {var ox=372,oy=214,c=[];for(i=0;i<14;i++){a=i/14*2*PI;c.push(ell(ox+Math.cos(a)*15,oy+Math.sin(a)*15,4.8))}g.p(all(c),'1',{h:5});c.forEach(function(q,k){g.p(q,k%2?'3':'3>5:.5',{h:1.4,inset:1.2})});g.p(ell(ox,oy,12),'5',{h:2.5})}
   });
 
   /* srom niewieści: warstwy jak płatki – wargi większe, mniejsze, napletek z żołędzią łechtaczki, przedsionek z ujściami */
@@ -538,17 +519,15 @@
   });
 
   /* dno miednicy: pierścień kostny, dźwigacz odbytu jako zagnieżdżone pętle od kości łonowych, rozwór z cewką, pochwą i odbytem */
-  def('dno-miednicy',440,400,function(g){
+  def('dno-miednicy',440,366,function(g){
     var i,k,fl=function(P){return P.concat(P.slice(1,-1).reverse().map(function(q){return [440-q[0],q[1],q[2]]}))},
       A=fl([[220,12],[158,14],[96,30],[44,78],[16,148],[22,222],[58,276],[112,310],[150,342],[184,376],[220,388]]),
       I=fl([[220,52],[168,56],[112,82],[72,128],[58,184],[72,238],[112,276],[158,300],[192,318],[220,326]]),hi=sp(I);
-    g.p(sp(A),'1',{h:9,hole:sp(zw(I,.98,220,190))});g.p(sp(A),'6',{h:3,inset:6.5,hole:sp(zw(I,1.03,220,190))});
+    var A2=fl([[220,14],[158,16],[98,32],[48,80],[26,150],[32,226],[70,290],[130,334],[180,350],[220,354]]);
+    g.p(sp(A2),'1',{h:9,hole:sp(zw(I,.98,220,190))});g.p(sp(A2),'3>4:.5',{h:3,inset:6.5,hole:sp(zw(I,1.03,220,190))});
     g.p(hi,'1',{h:0,rim:1.4});
-    // otwory krzyżowe, spojenie łonowe, kolce
-    [[188,352],[204,368],[180,334]].forEach(function(q){[q[0],440-q[0]].forEach(function(x){g.p(ell(x,q[1],4,3),'2',{h:0,rim:1})})});
     g.p(sp([[212,12],[228,12],[231,34],[227,54],[213,54],[209,34]]),'5',{h:3});
     [1,-1].forEach(function(s){function X(P){return P.map(function(q){return [220+s*(q[0]-220),q[1],q[2]]})}
-      g.p(ell(220+s*146,112,13,20,s*28),'3>4:.6',{h:0,rim:1.2});
       // mięsień zasłaniacz, guziczny, gruszkowaty
       g.in_(hi,function(){g.p(sp(X([[330,70],[376,120],[392,184],[372,250],[330,284],[346,220],[350,160],[340,110]])),'1>2:.6',{h:4});
         g.p(sp(X([[352,236,1],[372,262],[318,304],[240,330,1],[236,300],[292,270]])),'2',{h:5});var c=[];for(i=0;i<6;i++)c.push(cut([220+s*(118+i*2-i*3),244+i*8,220+s*(74-i*3),272+i*7,220+s*(26),300+i*4],2.8));g.p(all(c),'1',{h:0,rim:.6,tone:0})})});
@@ -558,11 +537,11 @@
       g.p(tube(P,q[4]+9,1,90),'1',{h:5});g.p(tube(P,q[4],1,90),q[3],{h:3});var c=[];[-.55,-.18,.2,.56].forEach(function(u,m){var S=smp(P,40),j;for(j=1+m%2;j<39;j+=5){var a=S[j],b=S[Math.min(40,j+2)],e=S[Math.min(40,j+4)],h=q[4]/2*u;c.push(cut([a[0]+a[2]*h,a[1]+a[3]*h,b[0]+b[2]*h,b[1]+b[3]*h,e[0]+e[2]*h,e[1]+e[3]*h],2.1))}});g.p(all(c),'1>2:.5',{h:0,rim:.6,tone:0})})});
     // rozwór: cewka, pochwa, odbyt
     g.p(sp(fl([[220,70],[198,82],[184,118],[182,160],[192,204],[220,222]])),'1',{h:0,rim:1.2});
-    g.p(ell(220,98,13,12),'6',{h:3});g.p(ell(220,98,5.4,6.6),'2',{h:0,rim:1});
-    g.p(sp(lob(fl([[220,122],[198,128],[190,142],[200,156],[220,160]]),11,3.6,3)),'5>3:.3',{h:3});g.p(sp(fl([[220,137],[206,134],[201,142],[208,148],[220,145]])),'1',{h:0,rim:1});
-    g.p(ell(220,190,22,20),'4',{h:3.4});var an=[];for(i=0;i<10;i++){k=i/10*2*PI;an.push(cut([220+Math.cos(k)*16,190+Math.sin(k)*14.5,220+Math.cos(k)*4.5,190+Math.sin(k)*4],3.6,.7))}g.p(all(an),'2',{h:0,rim:.8,tone:0});g.p(ell(220,190,4.6,4),'1',{h:0,rim:.6});
-    // kość guziczna
-    [[220,300,15,12],[220,318,20,13]].forEach(function(q){g.p(ell(q[0],q[1],q[2]+4,q[3]+4),'1',{h:4});g.p(ell(q[0],q[1],q[2],q[3]),'6',{h:2})});
+    g.p(ell(220,98,11,13),'5>3:.3',{h:3});g.p(cut([220,90,220,107],4.6),'1',{h:0,rim:1,tone:0});
+    g.p(sp(fl([[220,128],[204,131],[198,142],[204,152],[220,155]])),'2',{h:2.4});g.p(cut([205,140,212,144,220,140,228,144,235,140],4.6),'1',{h:0,rim:1,tone:0});
+    g.p(ell(220,190,22,20),'4',{h:3.4});var an=[];for(i=0;i<10;i++){k=i/10*2*PI;an.push(cut([220+Math.cos(k)*16,190+Math.sin(k)*14.5,220+Math.cos(k)*4.5,190+Math.sin(k)*4],3.6,.7))}g.p(all(an),'2',{h:0,rim:.8,tone:0});
+    // kość guziczna wpleciona w lej od tyłu
+    g.p(sp([[206,296],[220,290],[234,296],[230,324],[220,342],[210,324]]),'1',{h:4});g.p(sp([[211,300],[220,296],[229,300],[225,322],[220,334],[215,322]]),'4',{h:1.6});
   });
 
   /* na preparatach: słój z preparatem, etykietą i szpilkami */
@@ -609,23 +588,19 @@
     [[202,206],[197,232],[191,258],[186,282]].forEach(function(q,i){var P=[q[0]+4,q[1],246,q[1]-4,284-i*3,q[1]+3];g.p(tube(P,12.5,1,20),'1',{h:5});g.p(tube(P,6,1,20),'5',{h:2});
       if(i<3){var A=[284-i*3,q[1]+3,312-i*3,q[1]+15,281-i*3,q[1]+28];g.p(tube(A,12,1,18),'1',{h:4});g.p(tube(A,5.6,1,18),'5',{h:1.6})}});
     // zespolenia
-    [[40,250],[58,344],[130,192],[382,276],[326,376],[354,80],[106,78],[132,146]].forEach(function(q){g.p(ell(q[0],q[1],12),'1',{h:5});g.p(ell(q[0],q[1],7.8),'6',{h:2.4});g.p(ell(q[0],q[1],3),'2',{h:0,rim:.6})});
+    [[40,250],[58,344],[130,192],[382,276],[326,376],[354,80],[106,78],[132,146]].forEach(function(q){g.p(ell(q[0],q[1],11),'1',{h:5});g.p(ell(q[0],q[1],7),'5>6:.35',{h:2.4})});
   });
 
-  /* przewód pokarmowy: jedna wstęga od warg do odbytu, coraz ciemniejsza */
-  def('przewod-ogolnie',330,520,function(g){
-    var i;
+  /* przewód pokarmowy: jedna wstęga – przełyk, żołądek, jelito cienkie w ramie okrężnicy */
+  def('przewod-ogolnie',330,462,function(g){
     // okrężnica jako rama
-    g.at(30,246,.66,0,O['jelito-grube'].f);
+    g.at(30,176,.66,0,O['jelito-grube'].f);
     // jelito cienkie w ramie
-    var M=[[150,330],[188,330],[206,342],[188,354],[128,354],[110,366],[128,378],[190,378],[206,390],[190,402],[136,402],[116,412]];
+    var M=[[150,260],[188,260],[206,272],[188,284],[128,284],[110,296],[128,308],[190,308],[206,320],[190,332],[136,332],[116,342]];
     g.p(tube(M,29,1,160),'1',{h:6});g.p(tube(M,21,1,160),'2>3:.62',{h:2.5});g.p(tube(off(M,-3.6,120),7.5,1,120),'3>4:.5',{h:2});
-    // żołądek z dwunastnicą i przełyk
-    g.at(84,124,.52,0,O.zoladek.f);
-    var E=[166,40,160,80,158,112,161,146];g.p(tube(E,34,0,40),'1',{h:6});g.p(tube(E,24,0,40),'5>3:.45',{h:2.5});g.p(tube(E,7,0,40),'5>6:.4',{h:1.5});
-    // gardło, jama ustna z językiem i zębami
-    g.p(sp([[170,-6],[220,-2],[262,14],[276,34],[262,48],[222,54],[194,62],[180,84],[148,84],[134,50],[134,18]]),'1',{h:7});g.p(sp([[172,3],[218,7],[254,20],[265,34],[254,41],[218,46],[188,54],[172,76],[155,76],[143,48],[143,22]]),'5>3:.25',{h:2.5});
-    g.p(sp([[178,24],[214,22],[244,30],[250,36],[216,41],[186,46],[172,58],[162,56],[162,36]]),'1',{h:0,rim:1.2});g.p(sp([[182,34],[214,30],[238,36],[214,41],[188,46],[174,56],[168,50]]),'5>6:.35',{h:2});
-    [[222,16],[234,18.5],[246,22.5]].forEach(function(q){g.p(sp([[q[0]-5,q[1]-4,1],[q[0]+5,q[1]-3,1],[q[0]+4,q[1]+7],[q[0],q[1]+9],[q[0]-4,q[1]+6]]),'6',{h:2})});
+    // żołądek z dwunastnicą
+    g.at(74,10,.62,0,O.zoladek.f);
   });
+  /* podział na plany (numery kartek, od których zaczyna się następny plan) – głębia w nagłówku rozdziału; bez wpisu: po 1/3 kartek */
+  O.nerka.pl=[5,13];O.zoladek.pl=[5,12];
 })(TE);

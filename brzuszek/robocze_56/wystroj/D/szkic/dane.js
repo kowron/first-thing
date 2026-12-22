@@ -1,5 +1,5 @@
 // generator danych: wszystkie wycinanki jako gotowe ścieżki (własny rysunek) → dane.json {id:{d:{nazwa:ścieżka},b:[x0,y0,x1,y1]}}
-const fs=require('fs');const g=require('./geo.js');const {sample,at,sliver,resample,cr,ribbon,bez,xf,r1}=g;
+const fs=require('fs');const g=require('./geo.js');const {sample,at,sliver,resample,cr,ribbon,bez,xf,r1,cw,polar,circ,kolba}=g;
 const O={};
 // wielokąt z zaokrąglonymi narożnikami (promień dla każdego punktu)
 function round(P,R){const n=P.length;let d='';for(let i=0;i<n;i++){const a=P[(i+n-1)%n],b=P[i],c=P[(i+1)%n],la=Math.hypot(a[0]-b[0],a[1]-b[1]),lc=Math.hypot(c[0]-b[0],c[1]-b[1]),r=Array.isArray(R)?R[i]:R,ka=Math.min(.5,r/la),kc=Math.min(.5,r/lc);
@@ -63,24 +63,52 @@ const NER='M148,4 C214,-4 262,50 276,130 C292,226 262,332 196,367 C146,393 90,37
 }
 // miedniczka z moczowodem (układ nerki)
 put('mie',{o:'M128,150 L140,178 C146,200 146,216 138,240 L126,262 C112,250 92,248 78,264 C62,284 58,320 54,372 C50,470 66,640 70,940 L50,941 C48,650 28,470 36,366 C40,312 42,276 56,244 C70,214 100,206 108,190 C112,178 118,160 128,150 Z'});
-/* ---- nadnercza: prawe trójkątne, lewe półksiężycowate ---- */
-put('nadp',{o:'M0,46 C16,20 34,-4 62,-10 C84,-14 98,8 128,28 C140,36 146,46 142,54 C118,42 96,34 70,36 C42,38 22,52 8,60 C0,64 -6,56 0,46 Z'});
-put('nadl',{o:'M-4,74 C-14,40 10,6 52,-4 C96,-14 134,2 150,30 C156,42 148,50 138,42 C116,24 86,20 58,30 C34,38 22,54 18,76 C15,90 0,90 -4,74 Z'});
-/* ---- pęcherz do połowy pusty = uśmieszek; prawy kącik wyżej ---- */
-const PEC='M-128,6 C-140,-6 -122,-26 -104,-16 C-70,6 -30,18 10,10 C52,2 86,-26 112,-54 C126,-70 150,-58 142,-38 C122,18 78,72 16,84 C-46,96 -100,58 -128,6 Z';
-put('pech',{o:PEC});
-/* ---- układ moczowy w jednym kawałku (pole 640×700): prawa nerka niżej, moczowody z miedniczek, pęcherz ---- */
-{ const rot=(x,y,a,cx,cy)=>{const q=a*Math.PI/180,dx=x-cx,dy=y-cy;return [cx+dx*Math.cos(q)-dy*Math.sin(q),cy+dx*Math.sin(q)+dy*Math.cos(q)]};
- // nerka szersza niż w przekroju – mieści „oko”
- const NW='M154,2 C226,-6 280,46 293,128 C309,226 278,334 208,370 C154,396 96,378 84,326 C76,290 98,268 104,238 L94,212 L102,186 C95,158 66,136 64,94 C62,44 102,8 154,2 Z';
- const kl=(x,y)=>{const p=rot(x,y,-13,160,190);return [318-p[0]*.735,158+p[1]*.735]},kr=(x,y)=>{const p=rot(x,y,-13,160,190);return [350+p[0]*.78,110+p[1]*.78]};
- const L=xf(NW,kl),R=xf(NW,kr);
- const fun=t=>t<.16?46-160*t:20;
- const ml=ribbon([[214,292],[258,300],[288,332],[296,384],[279,440],[253,486],[236,520],[262,552]],fun,{step:14}).d,mp=ribbon([[446,266],[404,276],[378,306],[367,352],[379,398],[410,434],[446,456],[467,482],[450,524]],fun,{step:14}).d;
- const pe=xf(PEC,(x,y)=>[352+x*.94,530+y*.94]);
- O.mocz={d:{l:L,r:R,a:ml,b:mp,p:pe},b:box([L,R,ml,mp,pe])};
- console.log('nerka L',box([L]),'R',box([R]),'pech',box([pe]));
+/* ---- „bukiet” działu z 😏: wielka nerka zanurzona w wiaderku i jajowód, który rozkwita strzępkami (sceny mp w wielkie.js) ----
+   Ustawienia B… muszą być te same co x,y,s,r warstw w scenach: łodyga i moczowód są rysowane w polu sceny i przeliczane na układ kształtu. */
+const Bn={k:{x:452,y:414,px:160,py:196,s:1.8,r:-10},p:{x:456,y:215,px:160,py:196,s:2.3,r:-10},t:{x:320,y:180,px:160,py:196,s:.8,r:-13}};
+const Bk={k:{x:222,y:412,px:28.7,py:168.4,s:1,r:-16},t:{x:231,y:195,px:16.1,py:177.5,s:.52,r:-15}};
+const wpole=L=>p=>{const q=-L.r*Math.PI/180,dx=(p[0]-L.x)/L.s,dy=(p[1]-L.y)/L.s;return [dx*Math.cos(q)-dy*Math.sin(q)+L.px,dx*Math.sin(q)+dy*Math.cos(q)+L.py]};
+{ /* jajowód; 0,0 = nasada lejka, lejek patrzy w górę */
+ // strzępek: smukły listek z zaokrąglonymi klapami na przemian po obu stronach, między nimi ostre nacięcia
+ const strz=(b,dir,L,W,bend,ph)=>{const n=3,N=24,D=Math.PI/180,X=[b.slice()];for(let i=1;i<=N;i++){const v=(i-.5)/N,a=(dir+bend*v*v+5*Math.sin(v*5.2+ph))*D,p=X[i-1];X.push([p[0]+Math.cos(a)*L/N,p[1]+Math.sin(a)*L/N])}
+  const ax=u=>{const t=Math.max(0,u)*N,i=Math.min(N-1,Math.floor(t)),k=t-i,p=X[i],r=X[i+1],l=Math.hypot(r[0]-p[0],r[1]-p[1]);return [p[0]+(r[0]-p[0])*k,p[1]+(r[1]-p[1])*k,(r[0]-p[0])/l,(r[1]-p[1])/l]};
+  const m=q=>{const p=ax(q[0]);return [p[0]-p[3]*q[1]*W,p[1]+p[2]*q[1]*W].map(r1).join(',')};
+  const bok=(sg,off)=>{const S=[],st=.58/n;let u=.26+off*st;S.push([[.07,.18],[u-.1,.144],[u,.18]]);
+   for(let i=0;i<n;i++){const k=1-.42*Math.pow((i+off)/n,1.2),w=.5*k,nq=Math.max(.2*k,.13),e=st*(1+.1*Math.sin(i*2.7+ph));S.push([[u+e*.02,w*.72],[u+e*.34,w*1.12],[u+e*.86,w*1.02]],[[u+e*1.17,w*.95],[u+e*1.2,w*.62],[u+e*1.02,nq]]);u+=e}
+   return S.map(z=>z.map(p=>[p[0],p[1]*sg]))};
+  const R=bok(1,0),F=bok(-1,.45),lr=R[R.length-1][2],lf=F[F.length-1][2],C=z=>'C'+z.map(m).join(' ');let d='M'+m([0,.2])+R.map(C).join('')+C([[lr[0]+.05,.204],[1.01,.2125],[1.01,0]])+C([[1.01,-.2125],[lf[0]+.05,-.204],lf]);
+  for(let i=F.length-1;i>0;i--)d+=C([F[i][1],F[i][0],F[i-1][2]]);return cw(d+C([F[0][1],F[0][0],[0,-.2]])+'Z')};
+ const wian=(n,sp,L0,L1,bd,W)=>Array.from({length:n},(_,i)=>{const u=i/(n-1)*2-1;return strz(polar([0,-6],-90+u*sp*.35,26),-90+u*sp*.475,L0-(L0-L1)*u*u+5*Math.sin(i*2.4+1),W,bd*u,i*1.7+.4)}).join('');
+ // lejek: trąbka z falbaną na brzegu
+ const lejek=(w,h,y0,n,am,st,dl)=>{const Q=[];for(let i=0;i<=n;i++){const a=Math.PI*(1+i/n);Q.push([Math.cos(a)*w*(1+(i%n?.02*Math.sin(i*2.1):0)),y0+Math.sin(a)*(h+y0)])}
+  let d='M'+[-st,dl].map(r1)+'C'+[-st+1,dl*.4,-w*.62,y0+26,...Q[0]].map(r1).join(',');
+  for(let i=0;i<n;i++){const a=Q[i],b=Q[i+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]),tx=(b[0]-a[0])*.16,ty=(b[1]-a[1])*.16;let nx=(a[0]+b[0])/2,ny=((a[1]+b[1])/2-y0)*1.25;const q=Math.hypot(nx,ny)||1;nx/=q;ny/=q;if(i===0||i===n-1)ny-=.2;const A=am*(1+.3*Math.sin(i*2.3+1))*1.35;
+   d+='C'+[a[0]+nx*A-tx,a[1]+ny*A-ty,b[0]+nx*A+tx,b[1]+ny*A+ty,b[0],b[1]].map(r1).join(',')}
+  return cw(d+'C'+[w*.62,y0+26,st-1,dl*.4,st,dl].map(r1).join(',')+'Z')};
+ const lod=(M,Q,z,st)=>cw(ribbon([[0,2],[0,30],[2,58]].concat(Q.map(wpole(M))),t=>t<.4?44+14*Math.sin(t/.4*Math.PI/1.4):56-(t-.4)*z,{step:st}).d);
+ // fałdy błony śluzowej: długie drzazgi wzdłuż łodygi [od, do, odsunięcie od osi, szerokość]
+ const faldy=(M,Q,A)=>{const S=resample(cr(Q.map(wpole(M))),8);return A.map(([a,b,o,w])=>{const T=[];for(let i=0;i<=14;i++){const t=a+(b-a)*i/14,p=at(S,t),q=at(S,Math.min(1,t+.02)),r=at(S,Math.max(0,t-.02)),nx=r[1]-q[1],ny=q[0]-r[0],l=Math.hypot(nx,ny);T.push([p[0]+nx/l*o,p[1]+ny/l*o])}return sliver(T,w,{pow:.55})}).join('')};
+ const K=[[190,358],[220,412],[243,480],[255,560],[249,650],[234,770]],T=[[217,163],[230,194],[241,226],[247,262],[249,300]],T2=T.slice(0,-1).concat([[250,350]]);
+ put('jajw',{o:wian(13,206,168,132,40,42),u:wian(12,186,126,100,34,34),f:lejek(92,80,-34,11,14,21,60),k:lod(Bk.k,K,16,16),t:lod(Bk.t,T,18,12),ti:lod(Bk.t,T2,16,12),
+  fk:faldy(Bk.k,K.slice(1),[[0,.4,-12,7],[0,.28,1,7],[.02,.55,13,7],[.36,.8,0,8],[.5,1,-12,7],[.62,1,12,7]]),ft:faldy(Bk.t,T2.slice(1),[[0,.52,-11,7],[0,.38,1,7],[.02,.68,12,7],[.48,1,0,8],[.62,1,-11,7]])});
 }
+{ /* nerka w wielkiej skali: gładki obrys z wnęką, piramidy tylko w części, która może znaleźć się pod krawędzią */
+ const N='M146,2C214,-8 264,48 278,130C293,226 262,330 196,366C146,392 92,374 80,324C73,288 101,266 110,236C113,226 108,218 101,212C107,204 112,192 108,178C100,150 62,132 60,92C58,44 98,8 146,2Z',c=[136,204],Q=sample(N,3),M=(b,R)=>[c[0]+Math.cos(b)*R,c[1]+Math.sin(b)*R];
+ const ray=a=>{const dx=Math.cos(a),dy=Math.sin(a);let best=0;for(let i=1;i<Q.length;i++){const p=Q[i-1],q=Q[i],ex=q[0]-p[0],ey=q[1]-p[1],D=dx*ey-dy*ex;if(Math.abs(D)<1e-9)continue;const t=((p[0]-c[0])*ey-(p[1]-c[1])*ex)/D,u=((p[0]-c[0])*dy-(p[1]-c[1])*dx)/D;if(t>0&&u>=0&&u<=1&&t>best)best=t}return best};
+ let pi='',pr='';[[-50,13.6,58],[-20.5,13.6,52],[9,13.6,50],[38.5,13.6,54],[67.5,13,64],[95,11.4,73]].forEach(q=>{const a=q[0]*Math.PI/180,hw=q[1]*Math.PI/180,ri=q[2],Rb=b=>Math.min(ray(b),q[0]>90?166-(b-a)*90:999)-24,L=[],P=[],B=[];
+  for(let k=1;k<=4;k++){const t=k/5,w=hw*(.58+.42*Math.pow(t,.85));L.push(M(a-w,ri+(Rb(a-hw*.92)-ri-4)*t));P.push(M(a+w,ri+(Rb(a+hw*.92)-ri-4)*t))}
+  for(let k=-2;k<=2;k++){const b=a+hw*k/2.2;B.push(M(b,Rb(b)-(Math.abs(k)===2?6:0)))}const w0=9/ri;
+  pi+=cw(bez([M(a-w0,ri+2),M(a,ri-5),M(a+w0,ri+2)].concat(P,B.reverse(),L.reverse()),true));
+  // zawsze trzy promienie: para jasnych kresek w ciemnym, obłym polu czytałaby się jak oczy
+  [-.56,0,.56].forEach(f=>{const S=[],b=a+hw*f,R0=ri+(f?20:13),R1=Rb(b)-(f?17:11);for(let k=0;k<=8;k++){const t=k/8;S.push(M(a+(b-a)*(.5+.5*t),R0+(R1-R0)*t))}pr+=sliver(S,(f?5.4:6.4)*(q[1]<12?.86:1),{pow:.65})})});
+ // światło miedniczki z dwoma kielichami większymi
+ const wej=[[70,236],[92,224],[108,215]];put('nerb',{o:N,p:pi,r:pr,m:kolba(wej.concat([[120,211],[133,205],[143,193],[150,174]]),14.5)+kolba(wej.concat([[120,212],[134,216],[142,227],[146,240]]),14.5)});
+ // moczowód: ściana i światło; wychodzi spod wnęki
+ const mo=(L,Z)=>{const C=[[128,206],[112,212],[98,220]].concat(Z.map(wpole(L)));return [cw(ribbon(C,t=>t<.2?29-(t/.2)*10:19,{step:10}).d),cw(ribbon(C,t=>t<.22?14.5-(t/.22)*6.1:8.4,{step:8}).d)]};
+ const a=mo(Bn.k,[[332,488],[312,528],[304,590],[300,660],[286,780]]),b=mo(Bn.t,[[270,220],[262,244],[262,280],[262,300]]),t=mo(Bn.t,[[270,220],[262,244],[262,280],[262,350]]),p=mo(Bn.p,[[306,318],[298,370],[302,430],[304,520],[300,620],[288,780]]);O.moci={d:{k:a[0],p:p[0],t:b[0],ti:t[0],sk:a[1],sp:p[1],st:t[1]},b:box([a[0],p[0],b[0]])};
+}
+// wiaderko telefonu w tym dziale: niższe, bo podtytuł jest dłuższy
+put('kubm',{o:'M-226,-7 C-120,24 126,28 226,0 L188,280 L-183,280 Z'});
 put('miek',{o:'M128,150 L140,178 C146,200 146,216 138,240 L126,262 C112,250 92,248 78,264 C62,284 58,320 54,350 L36,348 C40,308 42,276 56,244 C70,214 100,206 108,190 C112,178 118,160 128,150 Z'});
 // żołądek z krótkim przełykiem (nagroda)
 put('zolt',{o:ZOL.replace('M118,-1000 L168,-1006 C178,-600 180,-30 207,113','M132,-190 L181,-194 C181,-60 187,58 207,113').replace('C160,140 134,10 118,-1000 Z','C160,140 138,20 132,-190 Z'),f:FAL});

@@ -15,7 +15,7 @@ Długość trzustki waha się w granicach 12–20 cm, wysokość wynosi 4–5 cm
 
 ## Budowa zewnętrzna (s. 336–337)
 Trzustka jest narządem wydłużonym poprzecznie, zakrzywionym w kształt litery S i spłaszczonym od przodu ku tyłowi. Odróżnia się w niej trzy części: koniec prawy – **głowę** (*caput*), część środkową – **trzon** (*corpus*), i koniec lewy – **ogon** (*cauda*). Trzon przechodzi w ogon bez wyraźnej granicy; między głową a trzonem leży natomiast zwężenie – **szyjka** albo **cieśń** (*collum s. isthmus pancreatis*).
-@fig trzustka | Trzustka (*pancreas*) od przodu: głowa z wyrostkiem haczykowatym w pętli dwunastnicy, szyjka, trzon z guzem sieciowym i ogon przy śledzionie; przewód trzustkowy i przewód dodatkowy z ujściami na brodawkach dwunastnicy oraz naczynia krezkowe górne, żyła wrotna i naczynia śledzionowe.
+@fig trzustka | Trzustka (*pancreas*) od przodu: głowa w pętli dwunastnicy, szyjka, trzon, ogon przy śledzionie i dwa przewody w rozchylonym miąższu.
 
 ### Głowa
 **Głowa trzustki** (*caput pancreatis*) jest objęta pętlą dwunastnicy i szczególnie ściśle łączy się z jej częścią zstępującą. Jest spłaszczona od przodu ku tyłowi, ma więc powierzchnię przednią i tylną, i jest haczykowato wygięta.

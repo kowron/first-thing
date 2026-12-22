@@ -1,5 +1,5 @@
 // miniatury rozdziałów: pole 100×116, szew w x=50; o – obrys (z zewnątrz), p – deseń wnętrza (widać tylko za szwem)
-const fs=require('fs');const g=require('./geo.js');const {ribbon,bez,sliver,cr,resample,r1,sample}=g;
+const fs=require('fs');const g=require('./geo.js');const {ribbon,bez,sliver,cr,resample,r1,sample,cw}=g;
 const M={};const circ=(x,y,r)=>'M'+r1(x-r)+','+r1(y)+'a'+r1(r)+','+r1(r)+' 0 1 0 '+r1(2*r)+',0a'+r1(r)+','+r1(r)+' 0 1 0 '+r1(-2*r)+',0Z';
 const rib=(P,w)=>ribbon(P,w,{step:5}).d;const sl=(P,w,o)=>sliver(resample(cr(P),4),w,o||{pow:.6});
 /* 1. przewód pokarmowy: przełyk, żołądek, jelito cienkie w ramie okrężnicy, odbytnica w linii środkowej */
@@ -8,13 +8,22 @@ M['przewod-ogolnie']={o:'M46,-3 L54.5,-3 C54,10 54.500,18 57.500,25 C61,15 68,9.
  +rib([[29,88],[31,82],[40,81.500],[52,82.500],[66,81],[72,84],[70,89.500],[58,91],[44,90],[37,93],[40,97.500],[52,97]],6.6),
  p:sl([[74,16],[84,22],[86,34],[78,46],[66,50]],3)+sl([[66,20],[76,28],[76,40],[68,46]],2.6)
  +[[62,71],[72,65],[87,71],[87,84],[82,97],[69,102.5]].map((q,i)=>{const a=[76,58,20,-4,-46,-86][i]*Math.PI/180;return sl([[q[0]-Math.cos(a)*5,q[1]-Math.sin(a)*5],[q[0],q[1]],[q[0]+Math.cos(a)*5,q[1]+Math.sin(a)*5]],2)}).join('')};
-/* 2. jama ustna: wargi, łuk zębów górnych, język z bruzdą */
-{const tooth=(x,w,y,h)=>'M'+r1(x)+','+r1(y)+'L'+r1(x+w)+','+r1(y+.6)+'C'+[x+w+.2,y+h*.7,x+w*.8,y+h,x+w/2,y+h].map(r1)+'C'+[x+w*.2,y+h,x-.2,y+h*.7,x,y].map(r1)+'Z';
-M['jama-ustna']={e:1,o:'M-6,58 C8,40 22,22 38,20 C44,19 47,24 50,27 C53,24 56,19 62,20 C78,22 92,40 106,58 C92,86 70,104 50,104 C30,104 8,86 -6,58 Z M9,57 C24,43 36,39 50,40 C64,39 76,43 91,57 C80,78 66,89 50,89 C34,89 20,78 9,57 Z'
- +tooth(50.8,10.5,41.5,17)+tooth(38.7,10.5,41.5,17)+tooth(62.6,8.6,42.6,14)+tooth(28.8,8.6,42.6,14)+tooth(72.4,7,46.2,11)+tooth(20.6,7,46.2,11)
- +'M27,78 C32,68 41,65 50,68 C59,65 68,68 73,78 C66,85 58,87.500 50,87.500 C42,87.500 34,85 27,78 Z',
- p:sl([[50,70],[50.5,77],[50,85]],2.6)+[[58,73],[64,76],[57,80],[65,81]].map(q=>circ(q[0],q[1],1.5)).join('')
- +[[66,27],[76,35],[86,46],[92,60],[84,74],[74,86],[62,94]].map((q,i)=>{const c=[50,60],dx=q[0]-c[0],dy=q[1]-c[1],l=Math.hypot(dx,dy);return sl([[q[0]-dx/l*5,q[1]-dy/l*5],q,[q[0]+dx/l*5,q[1]+dy/l*5]],2.4)}).join('')};}
+/* 2. jama ustna: górny łuk zębowy od strony żucia (siekacze, kieł, przedtrzonowce, trzonowce) i podniebienie; w środku bruzdy koron, szew i fałdy podniebienne.
+   Bez warg i bez otwartej „paszczy”: spokojny widok jak w atlasie. */
+{// ząb: [odstęp od linii środkowej, y, kąt osi policzkowej od pionu, wymiar wzdłuż łuku, wymiar poprzeczny, rodzaj]; kształt w układzie (u wzdłuż łuku, v ku policzkowi)
+ const Z=[[8.2,13.2,6,15.4,11,'i'],[21.9,19,27,12,10.2,'i'],[31.2,29.2,47,13.2,14.4,'k'],[36.6,42.2,68,11.8,16.2,'p'],[38.4,55.2,81,11.8,16.4,'p'],[38.4,71.6,88,18.4,19.6,'t'],[38.6,90.6,90,16.8,18.8,'t'],[38.4,108,92,15.4,17,'t']];
+ const KS={i:[[-.5,.2],[-.34,.45],[0,.53],[.34,.45],[.5,.2],[.37,-.24],[.16,-.48],[-.16,-.48],[-.37,-.24]],k:[[-.5,.06],[-.3,.36],[0,.55],[.3,.36],[.5,.06],[.32,-.3],[0,-.52],[-.32,-.3]],
+  p:[[-.47,.26],[-.31,.47],[0,.53],[.31,.47],[.47,.26],[.45,0],[.45,-.26],[.28,-.47],[0,-.52],[-.28,-.47],[-.45,-.26],[-.45,0]],t:[[-.5,.28],[-.38,.47],[-.17,.52],[.02,.495],[.2,.52],[.41,.45],[.5,.24],[.485,0],[.5,-.24],[.37,-.46],[.15,-.51],[-.04,-.485],[-.22,-.51],[-.42,-.42],[-.5,-.2],[-.485,.04]]};
+ // bruzdy koron: linie w układzie zęba [punkty, szerokość]; trzonowiec górny – dwie skośne, rozdzielone grzebieniem skośnym
+ const BR={i:[[[[-.3,.1],[0,.2],[.3,.1]],2.4]],k:[[[[0,.3],[.03,0],[0,-.28]],2.8]],p:[[[[-.3,.05],[0,-.05],[.3,.05]],3]],t:[[[[-.24,.34],[-.17,.08],[-.02,-.08],[.08,-.32]],3.1],[[[.14,.33],[.2,.12],[.32,-.02],[.38,-.2]],2.7]]};
+ const M1=(z,sg)=>{const q=z[2]*Math.PI/180,n=[Math.sin(q)*sg,-Math.cos(q)],t=[Math.cos(q)*sg,Math.sin(q)];return p=>[50+z[0]*sg+t[0]*p[0]*z[3]+n[0]*p[1]*z[4],z[1]+t[1]*p[0]*z[3]+n[1]*p[1]*z[4]]};
+ let o='',p='';Z.forEach(z=>{[1,-1].forEach(sg=>{o+=cw(bez(KS[z[5]].map(M1(z,sg)),true))});BR[z[5]].forEach(b=>{p+=sl(b[0].map(M1(z,1)),b[1])})});
+ // podniebienie: ogranicza je wewnętrzny brzeg łuku, w dole wychodzi poza kadr
+ const L=[[0,21.2],[9.5,22.4],[17.6,27.4],[23,36.4],[26,47.4],[26.9,59],[26.2,73],[26.6,92],[27.4,108],[27.6,124]];
+ o+=cw(bez(L.slice(1).reverse().map(q=>[50-q[0],q[1]]).concat(L.map(q=>[50+q[0],q[1]])))+'Z');
+ p+=sl([[50.4,26],[51,50],[50.1,80],[50.7,120]],3.6)+[[31.5,15,2.6],[40,20,1.4],[48.6,22,-.6],[57.4,21,-2.2]].map((q,i)=>sl([[53.8,q[0]+3],[58+i*.6,q[0]+.4],[64+i*.7,q[0]+1.7],[50.500+q[1],q[0]+q[2]+2.5]],4-.2*i)).join('')
+  +[[59.5,70,1.8],[67,75.5,2.1],[57.8,80.5,1.9],[70,85,1.7],[63,90,2.2],[57,97,1.8]].map(q=>circ(...q)).join('')+sl([[53,107],[62,105],[74,108]],3);
+ M['jama-ustna']={o,p};}
 /* 3. ząb trzonowy: korona, dwa korzenie; w środku granica szkliwa i komora z kanałem */
 M['zeby']={o:'M8,34 C4,14 20,2 34,8 C41,11 45,16 50,16 C55,16 59,11 66,8 C80,2 96,14 92,34 C90,48 83,55 81,68 C79,86 78,104 72,122 L62,122 C60,106 59,92 56,82 C54.500,76 52.500,74 50,74 C47.500,74 45.500,76 44,82 C41,92 40,106 38,122 L28,122 C22,104 21,86 19,68 C17,55 10,48 8,34 Z',
  p:sl([[52,24],[62,21],[70,17],[80,21],[83,32],[80,43],[76,51]],3)
@@ -37,4 +46,4 @@ M['zeby']={o:'M8,34 C4,14 20,2 34,8 C41,11 45,16 50,16 C55,16 59,11 66,8 C80,2 9
 fs.writeFileSync('mini.json',JSON.stringify(M));console.log(JSON.stringify(M).length);
 const W1='#0f3d2b',W2='#17814f',W5='#c8f26a',BD='#d3eedb';let u=0;
 const T=(k,w,m)=>{const id='c'+(u++);return '<svg width="'+w+'" height="'+w*1.16+'" viewBox="0 0 100 116" style="margin:8px"><rect width="100" height="116" fill="'+BD+'"/><path fill-rule="'+(M[k].e?'evenodd':'nonzero')+'" d="'+M[k].o+'" fill="'+W2+'"/><clipPath id="'+id+'"><path d="M'+(m+2)+',0H100V116H'+(m-2)+'Z"/></clipPath><g clip-path="url(#'+id+')"><rect width="100" height="116" fill="'+W1+'"/><path fill-rule="'+(M[k].e?'evenodd':'nonzero')+'" d="'+M[k].o+'" fill="'+W5+'"/><path d="'+M[k].p+'" fill="'+W1+'"/></g></svg>'};
-fs.writeFileSync('mini.html','<body style="margin:0;background:#eff6e9">'+[230,54].map(w=>'<div>'+Object.keys(M).map(k=>T(k,w,50)).join('')+'</div>').join('')+'<div>'+Object.keys(M).map(k=>T(k,54,20)).join('')+Object.keys(M).map(k=>T(k,54,0)).join('')+'</div>');
+fs.writeFileSync('mini.html','<body style="margin:0;background:#eff6e9">'+[230,80,56].map(w=>'<div>'+Object.keys(M).map(k=>T(k,w,50)).join('')+'</div>').join('')+'<div>'+Object.keys(M).map(k=>T(k,54,20)).join('')+Object.keys(M).map(k=>T(k,54,0)).join('')+'</div>');

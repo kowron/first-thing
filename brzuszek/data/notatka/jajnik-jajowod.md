@@ -1,5 +1,5 @@
 # Jajnik i jajowód
-@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (wyd. 1958)
 @order 32
 
 ## Droga jaja (s. 308–309)

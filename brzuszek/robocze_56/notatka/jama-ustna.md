@@ -26,7 +26,7 @@ Z dwóch łuków każdej strony przedni zaczyna się na podniebieniu i kończy w
 
 ### Przedsionek i jama ustna właściwa
 Wyrostki zębodołowe szczęk i część zębodołowa żuchwy razem z tkwiącymi w nich zębami dzielą jamę ustną na dwie części. Na zewnątrz od nich leży **przedsionek jamy ustnej** (*vestibulum oris*) – podkowiasta, pionowo ustawiona, szczelinowata przestrzeń. Do wewnątrz od nich leży **jama ustna właściwa** (*cavum oris proprium*).
-@fig jama-ustna-czolowy | Przekrój czołowy jamy ustnej na wysokości zębów trzonowych: zęby z wyrostkami zębodołowymi szczęk i częścią zębodołową żuchwy oddzielają przedsionek jamy ustnej (*vestibulum oris*, żółty) od jamy ustnej właściwej (*cavum oris proprium*, niebieska).
+@fig jama-ustna-czolowy | Przekrój czołowy przez zęby trzonowe: zęby oddzielają przedsionek (*vestibulum oris*, żółty) od jamy ustnej właściwej (*cavum oris proprium*, niebieska).
 
 Przy zwartych szczękach i pełnym uzębieniu obie części są od siebie prawie całkowicie oddzielone. Z każdej strony łączy je jednak **przestrzeń zazębowa** (*spatium retrodentale*) – połączenie bardzo różnej wielkości między ostatnim dolnym zębem trzonowym a gałęzią żuchwy. Drobne trójkątne szczelinki między zębami są w większej części wypełnione wypustkami dziąseł. Przy otwartych szczękach przedsionek i jama ustna właściwa zlewają się w jedną całość.
 

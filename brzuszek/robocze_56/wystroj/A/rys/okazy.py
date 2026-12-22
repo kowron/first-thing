@@ -111,7 +111,7 @@ def zoladek():
     # brzeg dzbana: żebrowany kołnierz
     rim = ell(112, 19, 26, 11.5, -5); hole = ell(112, 17.2, 15.8, 5.4, -5)
     S = [SL(V(112, 18.6) + V(math.cos(t) * 17.2, math.sin(t) * 6.7), V(112, 18.8) + V(math.cos(t) * 24, math.sin(t) * 10), 2.2) for t in np.linspace(0, 2 * math.pi, 23)[:-1]]
-    R.add('k', grow(hole, 1), 0); R.add(5, cut(rim, hole), 2, s=S)
+    R.add('a', grow(hole, 1), 0); R.add(4, cut(rim, hole), 1, s=S)
     return R.fit(8).kotwica(150, 336)
 
 # ---------------------------------------------------------------- WĄTROBA: liść begonii z unerwieniem z żyły wrotnej, pęcherzyk jak owoc
@@ -167,7 +167,7 @@ def jajnik_jajowod():
     dots = [(-62, 0, 1.8), (-59, 13, 1.6), (-50, -11, 1.7), (-27, -31, 1.7), (-2, -34, 1.6), (37, -30, 1.8), (64, 4, 1.7), (53, 14, 1.8), (42, 20, 1.5), (-42, 22, 1.6), (-30, 29, 1.7), (-9, 30, 1.6), (28, 31, 1.7), (33, 9, 1.7), (-7, -3, 1.6), (38, -1, 1.5), (-32, -1, 1.4)]
     R.add(2, ov(cut(alm, *[circle(*f) for f in fol])), 1, o=smap(dots, ov))
     for x, y, q in fol[:-1]:
-        R.add('c', ov(cut(circle(x, y, q * .8), circle(x + q * .16, y - q * .1, q * .43))), 0); R.add(5, ov(circle(x + q * .16, y - q * .1, q * .29)), 0)
+        R.add('c', ov(circle(x, y, q * .8)), 0); R.add('f', ov(cut(circle(x - q * .04, y + q * .03, q * .62), circle(x + q * .26, y - q * .24, q * .56))), 0)
     x, y, q = fol[-1]; R.add(5, ov(U([circle(x + math.cos(a) * q * .56, y + math.sin(a) * q * .56, q * .33) for a in np.linspace(0, 2 * math.pi, 11)[:-1]], circle(x, y, q * .5))), 0, s=smap(fan((x, y), 0, 324, q * .42, q * .74, 10, 1.8), ov)); R.add('e', ov(circle(x, y, q * .3)), 0)
     R.group(None)
     # lejek: płatki = strzępki; najdłuższy sięga jajnika
@@ -328,7 +328,7 @@ def zeby():
     R.add(2, gum, 1, s=gS); R.add(2, mirror(gum, 150), 1, s=smap(gS, lambda g: mirror(g, 150)))
     # zębina z kanalikami, komora i kanały
     pulp = shape('106,108! 121,131 150,142 179,131 194,108! 199,140 192,172 197,214 201,258 198,298 194,328! 187,290 183,254 175,222 164,206 150,201 136,206 125,222 117,254 113,290 106,328! 102,298 99,258 103,214 108,172 101,140')
-    R.add('k', grow(pulp, 1.5), 0); S = []; ex = grow(pulp, 4.5).exterior; dz = grow(T, -17).exterior
+    R.add('b', grow(pulp, 1.5), 0); S = []; ex = grow(pulp, 4.5).exterior; dz = grow(T, -17).exterior
     for th in np.linspace(-172, -8, 21):
         o = V(150, 168); v = V(math.cos(rad(th)), math.sin(rad(th))); a = LineString([o, o + v * 200]).intersection(ex); bb = LineString([o, o + v * 200]).intersection(dz)
         if a.is_empty or bb.is_empty: continue
@@ -338,12 +338,11 @@ def zeby():
         for sd in (1, -1):
             xo = 150 + sd * (69 - max(0, y - 240) * .30); xi = 150 + sd * (52.5 + (0 if y < 250 else -(y - 250) * .06)); S.append(SL((xi, y), (xo - sd * 2, y - 5), 2.1, fine=1))
     R.add(4, cut(T, pulp), 2, s=S)
-    # kiełek miazgi: liścienie w rogach komory, korzonki w kanałach
-    R.group('kiel', 150, 200, a=2, t=6)
-    lin = [vein(spline('150,176 138,204 122,232 112,270 107,316'), 5.4, 1.4), vein(spline('150,176 162,204 178,232 188,270 193,316'), 5.4, 1.4), tube(spline('150,184 150,170 150,158'), [(0, 5), (1, 4)])]
-    R.add(5, crotch(U(lin), 1), 0)
-    for sd in (1, -1): Lisc(150, 162, -90 + sd * 50, 50, 23, 0, -sd * 34, 2, peak=.5, base=.16, vw=1.8, mw=2.4).na(R, 5, 'f', side=-sd)
-    R.group(None)
+    # miazga: jeden jasny arkusz sięgający rogami pod guzki, korzeniami w kanały; w nim rozgałęzione naczynia i nerwy
+    R.group('kiel', 150, 200); gal = [vein(spline('150,190 138,212 124,236 114,272 108,314'), 4.4, 1.2), vein(spline('150,190 162,212 176,236 186,272 192,314'), 4.4, 1.2), vein(spline('150,192 150,174 150,154'), 4, 1.2)]
+    for sd in (1, -1):
+        for pts_, w in (('0,178 14,168 28,154 38,128', 3.4), ('6,174 24,170 38,162 43,148', 2.4)): gal.append(vein(spline(' '.join('%g,%g' % (150 + sd * float(q.split(',')[0]), float(q.split(',')[1])) for q in pts_.split())), w, 1))
+    R.add('e', cut(pulp, U(gal)), 0); R.group(None)
     # szkliwo: kremowa czapeczka
     core = shape('86,182 77,152 72,124 75,99 90,79 104,80 121,93 138,107 150,111 162,107 179,93 196,80 210,79 225,99 228,124 223,152 214,182 150,240')
     en = cut(inter(T, shape('40,40! 260,40! 260,170! 216,178 190,168 150,162 110,168 84,178 40,170!')), core); R.add(6, en, 2, s=[SL((70, 92), (66, 128), 3, .05), SL((86, 68), (100, 64), 2.6, -.1), SL((206, 64), (220, 74), 2.6, -.1)])
@@ -463,23 +462,19 @@ def slinianki():
     lisc_winny(R, 262, 74, -28, 52, 2, 'b'); lisc_winny(R, 176, 316, 196, 44, 2, 'b')
     # małżowina uszna – liść
     er = shape('330,128! 316,108 312,76 322,42 346,22 370,30 380,58 372,88 352,106 344,124'); R.add(2, er, 1, s=[SL((334, 100), (362, 52), 4, c=(316, 38)), SL((342, 98), (350, 60), 3.4, c=(338, 70)), SL((358, 84), (366, 58), 3, .1)])
-    # żuchwa – gałąź; pąki-zęby
-    for i, (x, y, a) in enumerate(((240, 226, 8), (218, 238, 5), (195, 246, 3), (172, 251, 0), (149, 253, -3), (126, 252, -5), (104, 247, -10), (84, 237, -18))):
-        R.add(6, place(shape('0,4! -8,-4 -8.6,-15 -5,-24 0,-28 5,-24 8.6,-15 8,-4'), x, y - 4, a), 1); R.add('b', place(shape('-9,-1! -6.5,-10 -4.5,-6 0,-13! 4.5,-6 6.5,-10 9,-1! 5,7 -5,7'), x, y, a), 0)
+    # żuchwa – gałąź, na której wiszą kiście
     br = U(tube(spline('300,66 300,112 292,164 274,212 232,244 178,262 122,266 82,254 60,232'), [(0, 21), (.12, 17), (.4, 24), (.6, 21), (.9, 20), (1, 17)]), tube(spline('296,160 280,126 262,96 248,84'), [(0, 24), (.6, 13), (1, 5)]), ell(300, 60, 15, 9, -8)); br = crotch(br, 5)
     bs = [SL((296, 88), (288, 160), 2.8, -.03), SL((304, 98), (298, 150), 2.4, -.02), SL((284, 178), (258, 222), 2.8, -.06), SL((246, 240), (196, 262), 2.8, -.03), SL((206, 252), (160, 264), 2.4), SL((176, 268), (122, 270), 2.8, .02), SL((118, 260), (82, 250), 2.6, .03), SL((284, 142), (266, 110), 2.4, .03)]
     R.add(1, br, 2, s=bs, o=[(268, 214, 3), (74, 242, 2.6)])
     # przewody
-    R.add('e', tube(spline('262,142 226,124 190,122 160,132 146,150 144,166'), [(0, 7), (1, 5)]), 1)
+    R.add('e', tube(spline('262,142 232,126 200,122 170,128'), [(0, 7), (1, 4)]), 1)
     R.add('e', tube(spline('214,292 176,286 130,262 96,226 78,204'), [(0, 6.5), (1, 4.6)]), 0)
-    gr = [tube(spline(t), 3) for t in ('172,246 170,216 160,192', '152,244 150,212 138,190', '132,244 130,210 116,190', '112,240 110,208 96,190')]; R.add('e', U(gr), 1)
+    gr = [tube(spline(t), 3) for t in ('168,246 164,228 154,218', '134,246 130,226 118,214')]; R.add('e', U(gr), 1)
     # podjęzykowa, podżuchwowa, przyuszna z dodatkową
     grono(R, rozloz(shape('186,252 172,236 146,234 118,236 96,228 90,240 104,256 132,266 164,268'), 7.6, 9.4, .74, 3), 0)
     grono(R, rozloz(shape('268,268 242,262 214,274 198,292 204,318 230,334 260,328 276,304 280,284'), 10, 13, .72, 8), 0)
     grono(R, [(214, 118, 7.6), (226, 111, 6.6), (203, 112, 6.4)], 0)
     grono(R, rozloz(shape('302,98 326,120 340,152 340,190 330,226 312,240 298,214 280,190 262,166 254,142 270,122 284,104'), 11, 14.5, .72, 11), 0)
-    # krople śliny
-    for x, y, q in ((144, 184, 1), (70, 186, .8)): R.add(6, place(shape('0,-13! 6.4,-2 7,5 0,11 -7,5 -6.4,-2'), x, y, 0, q), 1); R.marks('c', [SL((x - 3.4 * q, y + 4 * q), (x - 2.4 * q, y - 3 * q), 2.2 * q, -.1)])
     return R.fit(8).kotwica(300, 60)
 
 # ---------------------------------------------------------------- PODNIEBIENIE I CIEŚŃ GARDŁA: brama z liścia, języczek jak pąk, migdałki jak migdały
@@ -704,7 +699,9 @@ def nerka_mini(R, cx, cy, sd, tilt, s=1.0, cols=(2, 3, 'c'), tree=True):
 def drogi_moczowe():
     R = Ryc('drogi-moczowe', 380, 470); X = 190
     # moczowody z węzłami w miejscach zwężeń i listkami
-    kid = ((84, 112, 1, -9), (296, 88, -1, -9)); trees = []
+    kid = ((296, 88, -1, -9),); trees = []
+    ks = spline('156,372 146,330 144,292 150,262'); R.add(5, tube(ks, [(0, 6), (1, 8.4)]), 1); R.add('e', ell(150, 262, 4.6, 2.2, 8), 0)
+    q, a = at(ks, .5); Lisc(q[0], q[1], a - 62, 48, 26, 0, 30, 3, vw=2.2, mw=2.8).na(R, 2, 'b', side=-1)
     for cx, cy, sd, tl in kid:
         f, tr = nerka_mini(R, cx, cy, sd, tl, 1.12); p = f(Point(12, 0)).coords[0]; e = (X - sd * 34, 372)
         u = spline('%g,%g %g,%g %g,%g %g,%g %g,%g' % (p[0], p[1], p[0] + sd * 28, p[1] + 26, p[0] + sd * 36, p[1] + 110, p[0] + sd * 28, p[1] + 200, e[0], e[1])); trees.append((u, f(tr), sd))
@@ -712,7 +709,7 @@ def drogi_moczowe():
             q, a = at(u, t); Lisc(q[0], q[1], a + s2 * sd * 128, l, l * .54, 0, -s2 * sd * 24, 3, vw=2.2, mw=2.8).na(R, 2, 'b', side=s2 * sd)
     for u, tr, sd in trees: R.add(5, crotch(U(tr, tube(u, lambda t: 8.5 + 9 * math.exp(-(t / .05) ** 2) - 2.6 * math.exp(-((t - .13) / .03) ** 2) - 2.6 * math.exp(-((t - .62) / .035) ** 2))), 2), 1)
     # nadnercza-listki
-    Lisc(66, 48, -20, 52, 26, 0, 40, 3, vw=2, mw=2.6).na(R, 3, 'c', side=-1); Lisc(312, 26, 200, 56, 26, 0, -50, 3, vw=2, mw=2.6).na(R, 3, 'c', side=1)
+    Lisc(312, 26, 200, 56, 26, 0, -50, 3, vw=2, mw=2.6).na(R, 3, 'c', side=1)
     # cebula-pęcherz: łuski, okno, trójkąt pęcherza, zawartość
     R.group('ur', X, 306, a=3, t=7); R.add('a', tendril(X, 312, -96, 150, 1.6, 1, 2.1, 7, 2.4, 10)[0], 1); R.group(None)
     # cewka – korzeń
@@ -722,7 +719,7 @@ def drogi_moczowe():
     S = [SL((X + sd * a, b), (X + sd * c, d), 3, sd * bw) for sd in (1, -1) for a, b, c, d, bw in ((8, 322, 44, 350, .10), (52, 356, 50, 394, .10), (44, 404, 14, 421, .08), (4, 316, 6, 330, 0))]
     R.add('k', grow(wn, 1), 0); R.group('lvl', X, 414); R.add(5, inter(wn, box(100, 372, 280, 420)), 0); R.group(None)
     R.add(2, cut(b2, wn), 1, s=S); R.add('b', cut(grow(wn, 1.6), grow(wn, -.6)), 0)
-    R.add('f', shape('162,378! 176,374 190,376 204,374 218,378! 206,392 194,412! 186,412! 174,392'), 1); R.marks('k', [SL((164, 381), (172, 378), 3), SL((216, 381), (208, 378), 3)]); R.add('k', circle(190, 406, 2.6), 0)
+    R.add('f', shape('162,378! 176,374 190,376 204,374 218,378! 206,392 194,412! 186,412! 174,392'), 1); R.marks('b', [SL((190, 382), (190, 404), 2), SL((178, 381), (185, 400), 1.8), SL((202, 381), (195, 400), 1.8)])
     return R.fit(8).kotwica(X, 480)
 
 # ================================================================ WIADERKO I ZIELEŃ
@@ -758,7 +755,7 @@ def wiadro():
     # obręcz: przednia krawędź i dolny pasek, uszy
     lip = shape('-83,-151 -58,-134 -30,-126 0,-123.5 30,-126 58,-134 83,-151! 82,-138 58,-121.5 30,-113.5 0,-111 -30,-113.5 -58,-121.5 -82,-138!'); R.add(3, lip, 1, s=[SL((x, -124.6 + (x / 83.) ** 2 * 24 + 3), (x * 1.005, -124.6 + (x / 83.) ** 2 * 24 + 10.6), 2.1) for x in np.linspace(-70, 70, 29)])
     for sd in (1, -1):
-        R.add(5, circle(sd * 74, -134, 7.4), 1); R.add(1, circle(sd * 74, -134, 2.6), 0)
+        R.add('b', shape('%g,-145 %g,-143 %g,-128 %g,-121 %g,-128 %g,-143' % (sd * 76, sd * 81, sd * 79, sd * 74, sd * 69, sd * 70)), 1, s=[SL((sd * 75, -139), (sd * 74, -127), 2.4)])
     return R.fit(6).kotwica(0, 0)
 
 @okaz
@@ -831,6 +828,146 @@ def nasiona():
         t = blade(curl(x, y, a, l, 0, 10), l * .5, .5, .1, 1, .6); g.append(t)
     R.add(2, U(g), 1); return R.fit(5).kotwica(0, 0)
 
+# ================================================================ WIADERKO Z 😏: wiśnie, nasiona w drodze, stokrotka; drobiazgi wzrostu: kwiat, pąk
+def szew(L, w0, amp, k, ph=0, n=160):
+    """linia owijająca się wokół łodygi: osobno odcinki z przodu i z tyłu"""
+    R = resample(L, n); N = norm(R); t = np.linspace(0, 1, n); a = np.sin(t * math.pi * k + ph); Q = R + N * (a * amp * np.minimum(1, np.minimum(t, 1 - t) / .06))[:, None]; f = np.cos(t * math.pi * k + ph) > 0; F, B = [], []; i = 0
+    while i < n - 1:
+        j = i
+        while j < n - 1 and f[j] == f[i]: j += 1
+        if j - i > 1: (F if f[i] else B).append(tube(Q[i:j + 1], w0))
+        i = j
+    return U(F) if F else None, U(B) if B else None
+
+@okaz
+def wisnie():
+    """para jąder na powrózkach = wiśnie na ogonkach: lewe (po prawej stronie obrazka) wisi niżej; jedno całe, jedno przekrojone"""
+    R = Ryc('wisnie', 260, 270); J = (112, 14)
+    A = lambda g: place(g, 62, 138, 10); B = lambda g: place(g, 170, 172, -9)
+    # powrózki nasienne: łodyga i owijający ją nasieniowód
+    La = spline('112,14 100,36 84,60 76,84 74,100'); Lb = spline('112,14 128,40 146,70 156,102 158,128')
+    for L, k in ((La, 3.4), (Lb, 4.2)):
+        f, b = szew(L, 3.4, 5.2, k, .5); R.add(5, b, 1); R.add('a', tube(L, [(0, 7), (.5, 6), (.86, 7), (1, 11)]), 1); R.add(5, f, 1)
+    # --- jądro całe: owoc z połyskiem, najądrze jak listek wzdłuż boku
+    owoc = shape('4,-42 20,-39 35,-22 38,2 30,28 12,43 -10,43 -28,30 -37,6 -34,-20 -18,-39')
+    R.add('e', A(owoc), 2); R.add(5, A(inter(owoc, move(grow(owoc, -2.4), 2.6, -2.6))), 0)
+    R.marks('f', smap([SL((14, -30), (28, -8), 6, -.16), SL((29.5, -1), (29, 7), 4.4, -.1)], A))
+    R.marks('e', smap([SL((-22, 14), (-6, 34), 2.4, .16), SL((-24, 0), (-19, 14), 2, .1)], A))
+    naj = shape('8,-50! 2,-55 -16,-54 -34,-42 -45,-20 -47,6 -40,30 -26,47 -12,52! -20,42 -30,28 -35,6 -31,-18 -20,-34 -6,-42 6,-43!')
+    R.add('a', A(naj), 1, s=smap([SL((-45.5 + 13 * abs(math.sin(rad(a))) ** 2, -math.sin(rad(a)) * 41), (-34.5 + 13 * abs(math.sin(rad(a))) ** 2, -math.sin(rad(a)) * 34), 2.3, .12) for a in range(-52, 58, 13)], A))
+    R.add(2, A(U([circle(x, y, r) for x, y, r in ((-24, -45, 8), (-13, -51, 8.4), (-1, -51.5, 8), (9, -47, 6.6))])), 1); R.marks('c', smap([SL((x - 4, y + .5), (x + 1, y - 4.4), 1.8, -.2) for x, y in ((-24, -45), (-13, -51), (-1, -51.5))], A))
+    # nasieniowód wychodzi z ogona najądrza i wraca do powrózka
+    R.add(5, A(tube(spline('-14,51 -28,52 -44,38 -53,12 -52,-16 -42,-42 -22,-60 -2,-66 12,-52'), [(0, 5.4), (.5, 4), (1, 3.4)])), 1)
+    # --- jądro przekrojone: osłonka biaława, zraziki zbiegające się w śródjądrzu, w nich nasiona
+    ow = shape('-4,-46 -22,-42 -37,-23 -40,3 -31,30 -12,46 12,46 30,32 39,6 36,-20 20,-41')
+    nj = shape('-10,-55! -2,-60 16,-59 36,-46 48,-22 50,6 43,32 28,50 12,56! 21,45 32,30 37,6 33,-18 21,-35 6,-44 -6,-46!')
+    R.add('a', B(U(grow(ow, 1.6), move(ow, 3, 3))), 2); R.add('f', B(ow), 1); inn = grow(ow, -4.6); R.add('k', B(inn), 0)
+    M = V(27, -12); P = []; Sq = []
+    ang = [214, 197.5, 181.5, 166, 151, 136, 121, 105.5]; inn2 = grow(inn, -2.2)
+    for i, a in enumerate(ang):
+        d = V(math.cos(rad(a)), math.sin(rad(a))); a2 = 8.0
+        w = poly([tuple(M + d * 9)] + [tuple(M + V(math.cos(rad(a + q)), math.sin(rad(a + q))) * 120) for q in (-a2, 0, a2)]); g = inter(w, inn2); g = max(g.geoms, key=lambda x: x.area) if g.geom_type == 'MultiPolygon' else g; g = soft(g, 1.7); P.append(g)
+        far = LineString([tuple(M + d * 8), tuple(M + d * 140)]).intersection(g); r1 = far.length + 9 if not far.is_empty else 40; n = V(-d[1], d[0]); W = []
+        for t in np.linspace(.34, .9, 4 if r1 > 52 else 3): q = M + d * (r1 * t); W.append(SL(q - d * 4.6 + n * (1.1 if len(W) % 2 else -1.1), q + d * 4.6 + n * (-1.1 if len(W) % 2 else 1.1), 3.9, .1, .42))
+        R.add((3, 'c')[i % 2], B(g), 1); R.marks(5, smap(W, B))
+    # śródjądrze z siecią i przewodziki do głowy najądrza
+    med = shape('33,-34 25,-26 21,-12 23,4 30,14 36,8 37,-10 37,-24'); R.add('f', B(med), 1, o=smap([(29.5, -24, 1.7), (26.5, -15, 1.8), (32, -15, 1.7), (28, -5, 1.8), (33, -3, 1.6), (31, 6, 1.5)], B))
+    R.add('a', B(nj), 1, s=smap([SL((48.5 - 13.5 * abs(math.sin(rad(a))) ** 2, -math.sin(rad(a)) * 45), (37 - 13 * abs(math.sin(rad(a))) ** 2, -math.sin(rad(a)) * 37), 2.3, -.12) for a in range(-52, 60, 13)], B))
+    R.add(2, B(U([circle(x, y, r) for x, y, r in ((25, -50, 8.4), (13, -56, 8.8), (0, -56.5, 8.4), (-11, -51.5, 6.8))])), 1); R.marks('c', smap([SL((x - 4, y + .5), (x + 1, y - 4.6), 1.8, -.2) for x, y in ((25, -50), (13, -56), (0, -56.5))], B))
+    R.add(5, B(tube(spline('14,55 30,57 47,41 57,14 56,-16 46,-44 26,-66 4,-72 -8,-58'), [(0, 5.4), (.5, 4), (1, 3.4)])), 1)
+    # listki przy ogonkach
+    Lisc(114, 15, -14, 74, 34, 0, 40, 4, vw=2.4, mw=3.2).na(R, 2, 'b', side=1); Lisc(108, 14, 196, 58, 27, 0, -44, 3, vw=2.2, mw=3).na(R, 'b', 3, side=-1); R.add('a', ell(111, 14, 7.5, 5.4), 1)
+    return R.fit(8).kotwica(J[0], J[1])
+
+@okaz
+def kwiatek():
+    """kwiat, który rozkwita razem z postępem"""
+    R = Ryc('kwiatek', 60, 60)
+    for a in range(5):
+        L = curl(math.cos(rad(a * 72 - 90)) * 4, math.sin(rad(a * 72 - 90)) * 4, a * 72 - 90, 25, 0, 14); g = blade(L, 21, .60, .30, 1, .42); r = resample(L, 41); R.add(6, g, 1, s=[SL(r[8], r[30], 2.2)]); R.add('d', blade(L, 21, .60, .30, 1, .42, side=1), 0, err=.35)
+    R.add(5, U([circle(math.cos(a) * 5.4, math.sin(a) * 5.4, 2.7) for a in np.linspace(0, 2 * math.pi, 9)[:-1]], circle(0, 0, 5)), 1); R.add('e', circle(.4, .3, 2.4), 0)
+    return R.fit(4).kotwica(0, 0)
+
+@okaz
+def pak():
+    """pąk: jeszcze nie wiadomo, co z niego wyrośnie"""
+    R = Ryc('pak', 80, 130); st = spline('40,122 42,96 40,70 38,56'); R.add('a', tube(st, [(0, 6), (1, 5)]), 1)
+    Lisc(41, 100, -20, 42, 21, 0, 46, 2, vw=2.2, mw=2.8).na(R, 2, 'b', side=1); Lisc(41, 88, 204, 38, 19, 0, -46, 2, vw=2.2, mw=2.8).na(R, 'b', 3, side=-1)
+    b = shape('38,6! 50,20 56,38 50,54 38,60 26,54 20,38 26,20'); R.add(5, b, 1, s=[SL((38, 12), (38, 40), 2.2, 0), SL((44, 21), (47, 40), 2, -.05), SL((32, 21), (29, 40), 2, .05)])
+    for sd in (1, -1): R.add(2 if sd > 0 else 'b', shape('%g,64 %g,60 %g,46 %g,28! %g,40 %g,50 %g,56' % tuple(38 + sd * x if i % 2 == 0 else x for i, x in enumerate((0,)))) if False else poly([(38, 65), (38 + sd * 12, 62), (38 + sd * 20, 50), (38 + sd * 19, 30), (38 + sd * 11, 42), (38 + sd * 2, 50), (38 - sd * 2, 58)]).buffer(1.6).buffer(-.6), 1)
+    return R.fit(5).kotwica(40, 122)
+
+@okaz
+def galaz():
+    """gałąź wygięta w łuk (w lewo): na jej końcu wiszą wiśnie"""
+    R = Ryc('galaz', 260, 240); L = spline('214,232 212,170 196,110 160,64 108,40 54,42'); w = [(0, 11), (.5, 8.5), (1, 5)]
+    for t, sd, l in ((.30, 1, 60), (.47, -1, 66), (.62, 1, 56), (.80, -1, 54)):
+        q, a = at(L, t); Lisc(q[0], q[1], a - sd * 52, l, l * .52, 0, sd * 28, 3, vw=2.2, mw=3).na(R, 2 if sd > 0 else 'b', 'b' if sd > 0 else 3, side=sd)
+    R.add('a', tube(L, w), 1, s=[SL((213, 210), (212, 176), 2, .03), SL((206, 146), (194, 112), 2, .05), SL((176, 82), (152, 62), 1.8, .05)])
+    return R.fit(6).kotwica(214, 228)
+
+@okaz
+def stokrotka():
+    """komórka jajowa z wieńcem promienistym = stokrotka"""
+    R = Ryc('stokrotka', 80, 80); n = 14
+    for k, c1, c2 in ((0, 4, 'd'), (1, 6, 'd')):
+        for i in range(k, n, 2):
+            a = i * 360 / n - 90; L = curl(math.cos(rad(a)) * 9, math.sin(rad(a)) * 9, a, 21 + (i % 3) * 1.2, 0, 10); g = blade(L, 11.5, .62, .34, 1, .45); r = resample(L, 31); R.add(c1, g, 1, s=[SL(r[7], r[21], 1.8)]); R.add(c2, blade(L, 11.5, .62, .34, 1, .45, side=1), 0, err=.35)
+    R.add('f', circle(0, 0, 13.4), 1, s=[SL(V(math.cos(t), math.sin(t)) * 9.6, V(math.cos(t), math.sin(t)) * 12.2, 1.5, fine=1) for t in np.linspace(0, 2 * math.pi, 25)[:-1]]); R.add(5, circle(0, 0, 9), 1, o=[(math.cos(i * 2.39996) * 2.15 * math.sqrt(i + .4), math.sin(i * 2.39996) * 2.15 * math.sqrt(i + .4), .78) for i in range(13)])
+    return R.fit(4).kotwica(0, 0)
+
+def siewki(name, path, n, l0, l1, skip=0):
+    """nasiona w drodze: wzdłuż krzywej, coraz większe ku celowi, każde trochę inaczej obrócone"""
+    R = Ryc(name, 400, 400); L = spline(path, step=2); rs = np.random.RandomState(12); A = []; B = []; S = []
+    for i in range(n):
+        t = i / (n - 1); u = 1 - (1 - t) ** 1.12; q, a = at(L, min(.995, u)); l = l0 + (l1 - l0) * t; o = V(-math.sin(rad(a)), math.cos(rad(a))) * (rs.uniform(-1, 1) * 4.2 * (1 - t * .6))
+        M = curl(q[0] + o[0], q[1] + o[1], a + rs.uniform(-26, 26) * (1 - t), l, 0, rs.uniform(-20, 20)); g = blade(M, l * .56, .36, .12, 1, .7); (B if i % 3 == 1 else A).append(g); r = resample(M, 21); S.append(SL(r[5], r[13], l * .10))
+    R.add(2, U(A), 1); R.add(1, U(B), 1); return R.fit(4)
+
+@okaz
+def siew():
+    """droga nasion od wiśni do kwiatu jajowodu (komputer); układ = jednostki sceny"""
+    return siewki('siew', '-266,-318 -302,-404 -284,-508 -206,-588 -80,-622 60,-618 186,-572 270,-486 304,-384 308,-300 300,-228', 23, 8, 18).kotwica(0, 0)
+
+@okaz
+def siew_t():
+    """ta sama droga na telefonie: pętla w wolnym pasie nad tytułem"""
+    return siewki('siew-t', '-278,74 -268,50 -252,32 -233,23 -216,26 -204,38 -197,52', 9, 6, 11).kotwica(0, 0)
+
+# ---------------------------------------------------------------- JAMA USTNA (spokojnie, anatomicznie): łuk zębowy górny widziany od dołu, podniebienie = liść
+@okaz
+def luk_zebowy():
+    R = Ryc('luk-zebowy', 320, 340); hp = '0,40 34,44 68,64 90,98 101,142 106,190 104,238'
+    P = resample(spline(' '.join('%g,%s' % (160 + float(q.split(',')[0]), q.split(',')[1]) for q in hp.split())), 600); ln = length(P); T = tang(P)
+    W = [8.6, 6.6, 7.6, 7.0, 6.8, 10.2, 9.4, 8.4]; dep = [23, 21, 29, 36, 36, 44, 42, 36]; k = ln / sum(W); pos = 0; teeth = []; gums = []
+    prof = ['-.50,.44! -.47,-.30 -.30,-.52 0,-.58 .30,-.52 .47,-.30 .50,.44! .26,.52 0,.54 -.26,.52', '-.50,.42! -.46,-.30 -.26,-.52 0,-.58 .28,-.50 .46,-.26 .50,.42! .24,.52 0,.54 -.24,.52', '-.48,.26 -.42,-.22 -.16,-.56 .02,-.64 .22,-.52 .44,-.16 .48,.26 .26,.50 0,.56 -.26,.50',
+            '-.46,.30 -.50,-.10 -.40,-.42 0,-.55 .40,-.42 .50,-.10 .46,.30 .28,.48 0,.53 -.28,.48', '-.46,.30 -.50,-.10 -.40,-.42 0,-.54 .40,-.42 .50,-.10 .46,.30 .28,.48 0,.53 -.28,.48',
+            '-.48,.28 -.50,-.30 -.34,-.50 0,-.47 .34,-.50 .50,-.28 .47,.34 .28,.52 0,.48 -.26,.50', '-.47,.28 -.50,-.28 -.34,-.50 0,-.47 .32,-.49 .48,-.26 .44,.32 .26,.51 0,.48 -.26,.49', '-.45,.26 -.48,-.24 -.30,-.48 .04,-.48 .36,-.42 .46,-.16 .38,.32 .16,.49 -.10,.49 -.32,.44']
+    fis = [[((-.34, .02), (.34, .02), .11, 0)], [((-.32, .02), (.32, .02), .11, 0)], [((-.02, -.40), (0, .26), .10, .06)], [((-.30, .02), (.30, .02), .12, -.06)], [((-.30, .02), (.30, .02), .12, -.06)],
+           [((-.34, -.10), (.02, .04), .10, .1), ((.02, .04), (.34, -.06), .10, .1), ((-.02, -.40), (.0, -.04), .09, .06), ((.06, .10), (.02, .42), .09, .06)], [((-.32, -.08), (.02, .05), .10, .1), ((.02, .05), (.32, -.06), .10, .1), ((0, -.40), (0, -.04), .09, .06), ((.04, .11), (0, .42), .09, .06)], [((-.28, -.04), (.26, .02), .11, .08), ((.02, -.36), (.02, -.06), .09, 0)]]
+    for j, w in enumerate(W):
+        m = pos + w / 2; pos += w; i = min(599, int(m / sum(W) * 599)); q = P[i]; a = math.degrees(math.atan2(T[i][1], T[i][0])); ww = w * k * .97; d = dep[j]
+        f = lambda g, q=q, a=a, ww=ww, d=d: move(rot(scale(g, ww, d), a), q[0], q[1]); teeth.append((f(shape(prof[j], .03)), smap([SL(x, y, wd * min(ww, d) * 1.0, bw) for x, y, wd, bw in fis[j]], f), j)); gums.append(f(ell(0, 0, .60, .66)))
+    mir = lambda g: mirror(g, 160)
+    # dziąsło: ciemna podkowa z falistym brzegiem
+    R.add('a', crotch(U(gums, [mir(g) for g in gums], tube(P, 30), mir(tube(P, 30))), 5), 2)
+    # podniebienie twarde i miękkie: liść z szypułką-języczkiem
+    lf = shape('160,58! 188,72 212,104 224,148 226,196 218,238 196,266 172,276 163,284! 157,284! 148,276 124,266 102,238 94,196 96,148 108,104 132,72')
+    R.add('a', tube(spline('160,262 161,286 158,304 161,320'), [(0, 8), (.6, 8.5), (1, 12)]), 1)
+    S = [SL((160, 78), (160, 262), 5, 0, .42)]
+    for i, (y, l, r_) in enumerate(((92, 24, 10), (106, 36, 12), (121, 44, 12), (137, 50, 10))):  # fałdy podniebienne poprzeczne – z przodu gęste i faliste
+        for sd in (1, -1): S.append(SL((160 + sd * 6, y), (160 + sd * l, y - 5 + i * 1.5), 4.2 - i * .3, c=(160 + sd * l * .5, y - r_)))
+    for i, (y, l) in enumerate(((160, 54), (184, 54), (208, 48), (230, 38))):  # nerwy liścia ku otworom podniebiennym
+        for sd in (1, -1): S.append(SL((160 + sd * 6, y + 12), (160 + sd * l, y - 12), 3.2, c=(160 + sd * l * .55, y + 8)))
+    R.add(2, lf, 1, s=S); R.add('b', cut(inter(grow(lf, -.2), box(160, 0, 320, 400)), *[x.geom() for x in S]), 0, err=.35)
+    for g, S_, j in teeth:
+        for m in (lambda x: x, mir):
+            R.add(6, m(g), 1); R.marks('c', smap(S_, m))
+    return R.fit(8).kotwica(160, 318)
+
 if __name__ == '__main__':
     import sys
-    L = sys.argv[2:] or list(OK); dump([OK[k]() for k in L], sys.argv[1])
+    # do przerysowania (wyglądały jak twarz, paszcza albo owad) – nie trafiają na stronę
+    CZEKA = ('jama-ustna', 'podniebienie', 'gardlo', 'jezyk')
+    ZAPAS = ('jagody', 'nasiona')  # narysowane, jeszcze nieużyte w żadnej scenie
+    L = sys.argv[2:] or [k for k in OK if k not in CZEKA + ZAPAS]; dump([OK[k]() for k in L], sys.argv[1])

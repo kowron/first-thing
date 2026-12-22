@@ -164,7 +164,7 @@ k_.append(el(dgeom(unary_union([inL, inR]), .5), 'url(#seGd)'))
 k_.append('<path d="M152 45q-9-8-22-13M151 53q-10 1-22-2M168 45q9-8 22-13M169 53q10 1 22-2" fill="none" stroke="#a86a1c" stroke-width="1.1" stroke-linecap="round" opacity=".75"/>')
 kn = pl('153,42* 160,40.500 167,42* 169,49 167,57* 160,58.500 153,57* 151,49')
 k_.append(relief('seK4', dgeom(kn, .4), 'url(#seG)', (-.5, -.86), '#b8792a', '#6b3d0c', '#fffbe8', s=2.4, st=4, hw=1.1, hop=.95, defs=defs, stip=None, post='<path d="M156 43q-1.500 7 .5 14M163 43q2 7 0 13" fill="none" stroke="#a86a1c" stroke-width="1" opacity=".7"/>'))
-BOW = '<path d="M156 44C152 30 156 12 160-12 164 12 168 30 164 44" fill="none" stroke="#6b3d0c" stroke-width="3"/><path d="M156 44C152 30 156 12 160-12 164 12 168 30 164 44" fill="none" stroke="#f0c667" stroke-width="1.7"/>'+''.join(k_)
+BOW = '<path d="M160-10V-420" fill="none" stroke="#6b3d0c" stroke-width="3"/><path d="M160-10V-420" fill="none" stroke="#f0c667" stroke-width="1.7"/><path d="M156 44C152 30 156 12 160-12 164 12 168 30 164 44" fill="none" stroke="#6b3d0c" stroke-width="3"/><path d="M156 44C152 30 156 12 160-12 164 12 168 30 164 44" fill="none" stroke="#f0c667" stroke-width="1.7"/>'+''.join(k_)
 BASE = f'<svg viewBox="0 0 320 360"><defs>{"".join(defs)}</defs><g transform="translate(-16 -4)scale(1.1)">{BASE_}{BOW}</g></svg>'
 GLOW = '<svg viewBox="0 0 320 360" class="hg"><defs>'+rad('seGl', 182, 254, 118, [(0, '#ffd9a0', .8), (.45, '#ffae6e', .34), (1, '#ff8e5a', 0)])+'</defs><circle cx="182" cy="254" r="118" fill="url(#seGl)"/></svg>'
 OVER = GLOW+f'<svg viewBox="0 0 320 360" class="hb"><g transform="translate(-16 -4)scale(1.1)">{HEART}</g></svg>'

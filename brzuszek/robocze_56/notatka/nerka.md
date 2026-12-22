@@ -23,7 +23,7 @@ Długie osie nerek nie są pionowe ani równoległe: zbiegają się ku górze. K
 
 ## Osłonki nerki (s. 176–180)
 Nerkę otaczają trzy osłonki. Licząc od narządu na zewnątrz są to: **torebka włóknista**, obejmująca tylko nerkę, **torebka tłuszczowa**, wspólna dla nerki i nadnercza, oraz **powięź nerkowa**, do której z przodu przylega otrzewna.
-@fig nerka-oslonki | Osłonki nerki na przekroju poprzecznym przez nerkę lewą: torebka włóknista (*capsula fibrosa*) z błoną włóknistą i mięśniową, torebka tłuszczowa (*capsula adiposa*), najgrubsza z tyłu, i powięź nerkowa (*fascia renalis*), której blaszka przednia i tylna łączą się ku bokowi; z przodu przylega otrzewna, z tyłu leżą mięśnie tylnej ściany brzucha.
+@fig nerka-oslonki | Osłonki lewej nerki na przekroju poprzecznym, od dołu: torebka włóknista, torebka tłuszczowa i powięź nerkowa (*fascia renalis*); w ramce ściana przednia.
 
 | Osłonka | Nazwa łacińska | Co obejmuje |
 | torebka włóknista | *capsula fibrosa* | samą nerkę |
@@ -84,7 +84,7 @@ Oba korzenie są niesymetryczne, bo żyła główna dolna leży po prawej stroni
 
 ## Budowa ogólna nerki (s. 191–194)
 Budowę wewnętrzną nerki widać najlepiej na przekroju podłużnym, równoległym do obu powierzchni. Gołym okiem odróżnia się w miąższu **korę** i **rdzeń**.
-@fig nerka-przekroj | Nerka prawa w przekroju czołowym: kora (*cortex renis*) ze słupami nerkowymi, piramidy (*pyramides renales*) z brodawkami, zatoka nerkowa (*sinus renalis*) z kielichami i miedniczką oraz naczynia we wnęce; w ramce powiększenie kory z promieniami rdzeniowymi.
+@fig nerka-przekroj | Nerka prawa w przekroju czołowym od przodu: kora ze słupami, piramidy z brodawkami, kielichy, miedniczka i naczynia; w ramce powiększenie kory.
 
 ### Kora
 **Kora nerki** (*cortex renis*) leży pod torebką i tworzy warstwę obwodową grubości 5–7 mm. Na świeżym narządzie jest żółtawoczerwona. Widać w niej, na granicy widoczności, liczne punkciki – **ciałka nerkowe** (*corpuscula renis*), najbardziej charakterystyczny składnik kory.

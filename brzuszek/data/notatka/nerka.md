@@ -1,5 +1,5 @@
 # Nerka
-@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (wyd. 1958)
 @order 20
 
 ## Kształt, wymiary, położenie (s. 173–176, 205–206)

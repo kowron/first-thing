@@ -13,12 +13,12 @@
 .zi .qe{fill:color-mix(in srgb,var(--w5) 66%,var(--w2));--e:color-mix(in srgb,var(--w5) 80%,#fff)}
 .zi .qf{fill:color-mix(in srgb,var(--w5) 52%,#fffdf3);--e:#fff}
 .zi .qk{fill:color-mix(in srgb,var(--w1) 72%,#000);--e:var(--w1)}
-.zi .qh{fill:#fff;opacity:.17}
+.zi .qh{fill:color-mix(in srgb,var(--w4) 72%,#fff);opacity:.2}
 .zi .qs{fill:color-mix(in srgb,var(--w1) 80%,#000);opacity:.2}
 .zi .zr{fill:var(--e)}
-.zi .sil{fill:none;stroke:none}
+.zi .nic{fill:none;stroke:none}
 .zi .za,.zi .zb{fill:color-mix(in srgb,var(--w1) 80%,#000);stroke:color-mix(in srgb,var(--w1) 80%,#000);stroke-linejoin:round;opacity:.09}
-.zi .zb{opacity:.038}
+.zi .zb{opacity:.0175}
 .zi .zc{fill:color-mix(in srgb,var(--w1) 80%,#000);opacity:.26}
 .zg{transform-box:view-box}
 .zg-lvl{transform:scaleY(var(--lvl,0));transition:transform 1.5s var(--ease) .45s}

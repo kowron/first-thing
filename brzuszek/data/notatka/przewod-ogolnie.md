@@ -1,5 +1,5 @@
 # Przewód pokarmowy – schemat i budowa ściany
-@vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (wyd. 1955)
 @order 1
 
 ## Podział układu trawiennego (s. 20–21)

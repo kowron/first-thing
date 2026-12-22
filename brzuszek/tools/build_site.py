@@ -1424,11 +1424,25 @@ def js_json(o):
     return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/').replace('<!--', '<\\!--')
 
 
+def wydziel_ryciny(ntd):
+    """Wyjmuje SVG z notatek: w danych strony zostaje wysokość (vh), rysunki idą do ryciny/<rozdział>.js. -> {rozdział: {id: svg}}"""
+    out = {}
+    for c in ntd['ch']:
+        for s in c['secs']:
+            for b in s['b']:
+                if isinstance(b, dict) and 'f' in b and b.get('svg'):
+                    m = re.search(r'viewBox="0 0 [0-9.]+ ([0-9.]+)"', b['svg'])
+                    out.setdefault(c['id'], {})[b['f']] = b.pop('svg')
+                    b['vh'] = float(m.group(1))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--data', default=os.path.join(ROOT, 'data'))
     ap.add_argument('--out', default=os.path.join(ROOT, 'site'))
     ap.add_argument('--template', default=os.path.join(HERE, 'template.html'))
+    ap.add_argument('--jeden-plik', action='store_true', help='ryciny wewnątrz index.html (domyślnie: ryciny/<rozdział>.js, wczytywane po otwarciu rozdziału)')
     a = ap.parse_args()
     try:
         warn = []
@@ -1451,13 +1465,16 @@ def main():
         ntd, nrep = load_notes(os.path.join(a.data, 'notatka'), warn, gfx)
         appd, app_css, app_js, arep = load_apps(sorted(set(ntd.pop('_apps')) | {k for k, v in NOTE_APPS.items() if os.path.exists(os.path.join(a.data, v['data']))}), a.data, warn)
         enm = build_enm(EN, bzd, ntd, gfx) if has_en else {}
+        ryc = {} if a.jeden_plik else wydziel_ryciny(ntd)
+        mapa_p = os.path.join(a.data, 'dopiski_mapa.json')
+        anm = load_json(mapa_p, 'dopiski_mapa.json') if os.path.exists(mapa_p) else {'a': {}, 't': {}}
         cfg = {'name': NAME, 'sub': SUB, 'hasEn': has_en, 'enSrc': str(lac.get('en_source') or EN_SOURCE)}
         tpl = open(a.template, encoding='utf8').read()
         for mk in ('/*@@DATA@@*/', '/*@@APPCSS@@*/', '/*@@APPJS@@*/'):
             if tpl.count(mk) != 1:
                 raise SrcError('template: expected exactly one %s marker' % mk)
         data_js = '\n'.join('var %s=%s;' % (k, js_json(v)) for k, v in
-                            [('CFG', cfg), ('GFX', gfx), ('DATASETS', datasets), ('BZE', bze), ('BZD', bzd), ('WYE', wye), ('WYD', wyd), ('NTD', ntd), ('ENM', enm), ('APPD', appd)])
+                            [('CFG', cfg), ('GFX', gfx), ('DATASETS', datasets), ('BZE', bze), ('BZD', bzd), ('WYE', wye), ('WYD', wyd), ('NTD', ntd), ('ENM', enm), ('APPD', appd), ('ANM', anm)])
         html = tpl.replace('/*@@APPCSS@@*/', app_css).replace('/*@@APPJS@@*/', app_js).replace('/*@@DATA@@*/', data_js)
     except SrcError as e:
         print('ERROR: %s' % e, file=sys.stderr)
@@ -1466,6 +1483,13 @@ def main():
     with open(os.path.join(a.out, 'index.html'), 'w', encoding='utf8') as f:
         f.write(html)
     shutil.copyfile(os.path.join(HERE, 'fonts.css'), os.path.join(a.out, 'fonts.css'))
+    rd = os.path.join(a.out, 'ryciny')
+    shutil.rmtree(rd, ignore_errors=True)
+    if ryc:
+        os.makedirs(rd)
+        for ch, figs in ryc.items():
+            with open(os.path.join(rd, ch + '.js'), 'w', encoding='utf8') as f:
+                f.write('__ryc(%s,%s);\n' % (json.dumps(ch), json.dumps(figs, ensure_ascii=False, separators=(',', ':'))))
 
     # ------------------------------------------------------------------ report
     R = []
@@ -1496,6 +1520,8 @@ def main():
     if len(ntd['ch']) > 1:
         R.append('  chapter order in the tab: ' + ' > '.join(c['id'] for c in ntd['ch']))
     R.append('GFX: %s' % (', '.join(sorted(gfx)) or '(none)'))
+    R.append('RYCINY: %s' % ('w index.html' if a.jeden_plik else '%d plików ryciny/*.js, razem %.0f KB, największy %.0f KB' % (len(ryc), sum(len(v) for f_ in ryc.values() for v in f_.values()) / 1024, max([sum(len(v) for v in f_.values()) for f_ in ryc.values()] or [0]) / 1024)))
+    R.append('DOPISKI: mapa przeniesienia – %d akapitów, %d kluczy „powtórzone”' % (sum(len(v) for v in anm.get('a', {}).values()), len(anm.get('t', {}))))
     if has_en:
         R.append('ENGLISH dictionary: %d Latin keys; conflicts (same Latin, different English): %d' % (len(D), len(conflicts)))
         for k, v in conflicts.items():

@@ -1,7 +1,8 @@
 /* ---------- WIELKIE WYCINANKI: jeden narząd, dwa spojrzenia – nad krawędzią z zewnątrz (gładki), za krawędzią od środka (deseń) ----------
    WW.P – kształty (własny rysunek; układ własny każdego kształtu, ścieżki tylko M L C Z), WW.S – sceny.
-   Scena: {u: skala (px na jednostkę pola), w: szerokość pola, y|bot: zaczepienie, L: [warstwy od tyłu]}
-   Warstwa: {o: kształt, d: [nazwy ścieżek], x,y: miejsce osi obrotu w polu, px,py: ta oś w układzie kształtu, s: skala, r: obrót, c: kolor 1..6, a: wychył, t: okres, m: ruch 0..1, e: wejście [x,y]}
+   Scena: {u: skala (px na jednostkę pola), w: szerokość pola, y|bot: zaczepienie, L: [warstwy od tyłu]}; k – komputer, t – telefon, p – wysoki plakat (niekonieczny)
+   Warstwa: {o: kształt, d: [nazwy ścieżek], x,y: miejsce osi obrotu w polu, px,py: ta oś w układzie kształtu, s: skala, r: obrót, c: kolor 1..6, a: wychył, t: okres, m: ruch 0..1, e: wejście [x,y], n: faza kołysania
+     (ta sama liczba = warstwy ruszają się razem), di: inne ścieżki po stronie „od środka”}
    Krawędź (wiaderko, arkusz): {k:1, …} zasłania warstwy spod spodu i pokazuje je w środku drugim kolorem (in: numery warstw, ic: kolor, p: ścieżki desenia, pc: kolor desenia). */
 var WW=(function(){
   var P=/*@@WWDANE@@*/{};
@@ -13,19 +14,16 @@ var WW=(function(){
   function pth(c,names,at){return names.map(function(n){return '<path d="'+P[c.o].d[n]+'"'+(at||'')+'/>'}).join('')}
   var UID=0;
   /* warstwa z zewnątrz: twardy cień (bez filtrów) i kształt; w środku krawędzi: cień wycięcia, kształt, deseń */
-  function layer(c,i,sc,ins,K){var g=geo(c,sc),n=c.d||['o'],q=ins?K.ic||5:c.c,h,id;
+  function layer(c,i,sc,ins,K){var g=geo(c,sc),n=ins&&c.di||c.d||['o'],q=ins?K.ic||5:c.c,h,id;
     if(!ins)h=(c.flat?'':'<g class="sh" transform="'+sh(c,g.s,2.2,3.6)+'">'+pth(c,n)+'</g>')+pth(c,n)+(c.w?'<g class="zz">'+pth(c,c.w)+'</g>':'');
     else{id='ww'+(++UID);h='<clipPath id="'+id+'">'+pth(c,n)+'</clipPath><g class="cd">'+pth(c,n)+'</g><g clip-path="url(#'+id+')"><g transform="'+sh(c,g.s,2,3.4)+'">'+pth(c,n)+'</g>'+(c.p?'<g class="cd" transform="'+sh(c,g.s,2,3.4)+'">'+pth(c,c.p)+'</g><g class="ps">'+pth(c,c.p)+'</g>'+(c.p2?pth(c,c.p2):''):'')+'</g>'}
-    return '<svg class="wyp big q'+q+(c.k?' kk':'')+(c.cl?' '+c.cl:'')+(ins?' ins':'')+'" viewBox="'+g.vb+'" aria-hidden="true" style="'+g.st+'--r:'+(c.r||0)+'deg;--a:'+(c.a||0)+'deg;--t:'+(c.t||12)+'s;--i:'+i+';--j:'+(c.j==null?i*70:c.j)+'ms;--d:'+(c.m==null?.6:c.m)+';--ex:'+((c.e||[0,0])[0])+';--ey:'+((c.e||[0,0])[1])+(ins&&K.pc?';--pc:var(--w'+K.pc+')':'')+'">'+h+(c.h&&!ins?c.h:'')+'</svg>'}
+    return '<svg class="wyp big q'+q+(c.k?' kk':'')+(c.cl?' '+c.cl:'')+(ins?' ins':'')+'" viewBox="'+g.vb+'" aria-hidden="true" style="'+g.st+'--r:'+(c.r||0)+'deg;--a:'+(c.a||0)+'deg;--t:'+(c.t||12)+'s;--i:'+(c.n==null?i:c.n)+';--j:'+(c.j==null?i*70:c.j)+'ms;--d:'+(c.m==null?.6:c.m)+';--ex:'+((c.e||[0,0])[0])+';--ey:'+((c.e||[0,0])[1])+(ins&&K.pc?';--pc:var(--w'+K.pc+')':'')+'">'+h+'</svg>'}
   function render(el,S,sc){var h='';
     S.L.forEach(function(c,i){h+=layer(c,i,sc);
       if(c.k){var q=(c.r||0)*Math.PI/180,s=sc*(c.s||1),co=Math.cos(q),si=Math.sin(q),px=c.px||0,py=c.py||0;
         var d=xf(P[c.o].d[(c.d||['o'])[0]],function(x,y){x=(x-px)*s;y=(y-py)*s;x*=1.003;y-=.8;return [c.x*sc+x*co-y*si,c.y*sc+x*si+y*co]});
         h+='<div class="wyw" style="-webkit-clip-path:path(\''+d+'\');clip-path:path(\''+d+'\')">'+c.in.map(function(j){return layer(S.L[j],j,sc,true,c)}).join('')+'</div>'}});
     el.innerHTML=h}
-  /* oko: biel i źrenica pod opadającą powieką; źrenica idzie za kursorem */
-  function eye(x,y,r,a){var R=f(r),k=f(r*.56),p=r*.54,pk=f(p*.56);
-    return '<g transform="translate('+x+' '+y+') rotate('+a+')"><g class="'+(x>340?'wk':'')+'"><path class="ew" d="M'+(-R)+',0L'+R+',0C'+R+','+k+' '+k+','+R+' 0,'+R+'C'+(-k)+','+R+' '+(-R)+','+k+' '+(-R)+',0Z"/><g class="ey"><path d="M'+f(-p-r*.33)+',0L'+f(p-r*.33)+',0C'+f(p-r*.33)+','+pk+' '+f(p*.56-r*.33)+','+f(p)+' '+f(-r*.33)+','+f(p)+'C'+f(-p*.56-r*.33)+','+f(p)+' '+f(-p-r*.33)+','+pk+' '+f(-p-r*.33)+',0Z"/></g></g></g>'}
   P.zolt.d.f=P.zolk.d.f=P.zol.d.f;
   var BAIL='M-214,2C-212,-318 212,-318 216,8';
   P.pal={d:{o:BAIL},b:[-226,-268,228,20]};
@@ -44,19 +42,35 @@ var WW=(function(){
       {o:'pal',cl:'ln',x:319,y:188,s:.5,r:-3,c:1,m:0,flat:1,j:0,e:['230px','0']},
       {o:'zolt',p:['f'],x:291,y:1,px:160,py:-70,s:.545,r:1,c:2,a:.8,t:11,m:.7,j:430,e:['0','-100%']},
       {o:'kub',k:1,x:319,y:188,s:.5,r:-3,c:1,m:0,flat:1,in:[3],ic:5,pc:1,j:0,e:['230px','0']}]}},
-   /* Wiaderko z 😏: prawa nerka niżej, lewa wyżej (jak w brzuchu); nadnercza = brwi, moczowody, pęcherz do połowy pusty = uśmieszek w „miednicy” */
+   /* Wiaderko z 😏: „moczowo-” i „płciowy” w jednym bukiecie. Wielka nerka zanurzona w wiaderku (pod krawędzią piramidy, miedniczka, moczowód),
+      obok wyrasta jajowód: łodyga z fałdami śluzówki, a nad krawędzią lejek, który rozkwita strzępkami. Pałąk idzie przed nerką, więc widać, że siedzi w środku.
+      Trzy warstwy kwiatu mają wspólną oś i fazę (n). Bez twarzy i zwierząt: jedna nerka (nie dwie), łodyga krótka i prosta (długa i wygięta robi się szyją ptaka). */
    mp:{k:{w:640,h:700,bot:6,u:up,L:[
+      {o:'moci',d:['k'],p:['sk'],x:452,y:414,px:160,py:196,s:1.8,r:-10,c:3,a:.5,t:12,n:2,m:.4,j:240,e:['0','-1060px']},
+      {o:'nerb',p:['p','m'],p2:['r'],x:452,y:414,px:160,py:196,s:1.8,r:-10,c:2,a:.5,t:12,n:2,m:.4,j:240,e:['0','-1060px']},
       {o:'pal',cl:'ln',x:384,y:398,r:4,c:1,m:0,flat:1,j:0,e:['0','420px']},
-      {o:'mocz',d:['l','r','a','b','p'],x:352,y:400,px:340,py:400,c:2,a:.5,t:9,m:.5,j:400,e:['0','-140%'],h:eye(178,284,47,-3)+eye(502,248,50,-9)},
-      {o:'nadp',x:208,y:146,px:70,py:36,s:1.08,r:3,c:5,a:1.2,t:6,m:.7,cl:'br1',j:820,e:['0','-300%']},
-      {o:'nadl',x:492,y:92,px:70,py:30,s:1.06,r:9,c:5,a:1,t:7,m:.8,cl:'br2',j:940,e:['0','-300%']},
-      {o:'kubw',k:1,x:384,y:398,r:4,c:1,m:0,flat:1,in:[1],ic:5,pc:1,j:0,e:['0','420px']}]},
-    t:{w:390,h:362,y:0,u:ut,L:[
-      {o:'pal',cl:'ln',x:309,y:164,s:.43,r:1,c:1,m:0,flat:1,j:0,e:['230px','0']},
-      {o:'mocz',d:['l','r','a','b','p'],x:293,y:166,px:340,py:400,s:.415,c:2,a:.6,t:9,m:.4,j:400,e:['0','-140%'],h:eye(178,284,47,-3)+eye(502,248,50,-9)},
-      {o:'nadp',x:233,y:58,px:70,py:36,s:.45,r:3,c:5,a:1.2,t:6,m:.5,cl:'br1',j:820,e:['0','-300%']},
-      {o:'nadl',x:352,y:36,px:70,py:30,s:.44,r:9,c:5,a:1,t:7,m:.6,cl:'br2',j:940,e:['0','-300%']},
-      {o:'kub',k:1,x:309,y:164,s:.43,r:1,c:1,m:0,flat:1,in:[1],ic:5,pc:1,j:0,e:['230px','0']}]}},
+      {o:'jajw',cl:'ros roz',x:222,y:412,px:28.7,py:168.4,s:1,r:-16,c:5,a:1,t:9,n:4,m:.8,j:380},
+      {o:'jajw',cl:'ros roz rz2',d:['u'],x:222,y:412,px:28.7,py:168.4,s:1,r:-16,c:2,a:1,t:9,n:4,m:.8,j:380},
+      {o:'jajw',cl:'ros',d:['k','f'],di:['k'],p:['fk'],x:222,y:412,px:28.7,py:168.4,s:1,r:-16,c:3,a:1,t:9,n:4,m:.8,j:380},
+      {o:'kubw',k:1,x:384,y:398,r:4,c:1,m:0,flat:1,in:[0,1,5],ic:5,pc:1,j:0,e:['0','420px']}]},
+    /* wysoki plakat (tablet w pionie): nerka na całą wysokość, z widoczną wnęką i moczowodem */
+    p:{w:640,h:700,bot:6,u:up,L:[
+      {o:'moci',d:['p'],p:['sp'],x:456,y:215,px:160,py:196,s:2.3,r:-10,c:3,a:.5,t:12,n:2,m:.4,j:240,e:['0','-1060px']},
+      {o:'nerb',p:['p','m'],p2:['r'],x:456,y:215,px:160,py:196,s:2.3,r:-10,c:2,a:.5,t:12,n:2,m:.4,j:240,e:['0','-1060px']},
+      {o:'pal',cl:'ln',x:384,y:398,r:4,c:1,m:0,flat:1,j:0,e:['0','420px']},
+      {o:'jajw',cl:'ros roz',x:228,y:412,px:28.7,py:168.4,s:1,r:-16,c:5,a:1,t:9,n:4,m:.8,j:380},
+      {o:'jajw',cl:'ros roz rz2',d:['u'],x:228,y:412,px:28.7,py:168.4,s:1,r:-16,c:2,a:1,t:9,n:4,m:.8,j:380},
+      {o:'jajw',cl:'ros',d:['k','f'],di:['k'],p:['fk'],x:228,y:412,px:28.7,py:168.4,s:1,r:-16,c:3,a:1,t:9,n:4,m:.8,j:380},
+      {o:'kubw',k:1,x:384,y:398,r:4,c:1,m:0,flat:1,in:[0,1,5],ic:5,pc:1,j:0,e:['0','420px']}]},
+    /* tu widać dno wiaderka, dlatego paralaksa (m) prawie stoi: nerka i łodyga nie mogą wyjechać pod spód przy przewijaniu */
+    t:{w:390,h:362,y:0,u:function(vw){return Math.min(1.02,ut(vw))*.9},L:[
+      {o:'moci',d:['t'],di:['ti'],p:['st'],x:320,y:180,px:160,py:196,s:.8,r:-13,c:3,a:.6,t:12,n:2,m:1.154,j:240,e:['0','-340px']},
+      {o:'nerb',p:['p','m'],p2:['r'],x:320,y:180,px:160,py:196,s:.8,r:-13,c:2,a:.6,t:12,n:2,m:1.154,j:240,e:['0','-340px']},
+      {o:'pal',cl:'ln',x:322,y:190,s:.5,r:-2,c:1,m:0,flat:1,j:0,e:['230px','0']},
+      {o:'jajw',cl:'ros roz',x:231,y:195,px:16.1,py:177.5,s:.52,r:-15,c:5,a:1,t:9,n:4,m:.95,j:380},
+      {o:'jajw',cl:'ros roz rz2',d:['u'],x:231,y:195,px:16.1,py:177.5,s:.52,r:-15,c:2,a:1,t:9,n:4,m:.95,j:380},
+      {o:'jajw',cl:'ros',d:['t','f'],di:['ti'],p:['ft'],x:231,y:195,px:16.1,py:177.5,s:.52,r:-15,c:3,a:1,t:9,n:4,m:.95,j:380},
+      {o:'kubm',k:1,x:322,y:190,s:.5,r:-2,c:1,m:0,flat:1,in:[0,1,5],ic:5,pc:1,j:0,e:['230px','0']}]}},
    /* rozdziały notatek: pół narządu z zewnątrz, pół od środka; krawędź = arkusz wsunięty z prawej */
    'r-nerka':{k:{w:560,h:320,y:0,u:uc,L:[
       {o:'mie',x:392,y:214,px:150,py:196,s:.83,r:8,c:3,a:.8,t:12,m:.5,e:['-30%','60%']},

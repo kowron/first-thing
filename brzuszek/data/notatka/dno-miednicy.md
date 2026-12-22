@@ -1,5 +1,5 @@
 # Dno miednicy
-@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (wyd. 1958)
 @order 35
 
 ## Dno miednicy i krocze (s. 395–396)

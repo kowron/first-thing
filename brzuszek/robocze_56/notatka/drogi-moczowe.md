@@ -4,7 +4,7 @@
 
 ## Droga moczu (s. 207–209)
 Drogi wyprowadzające mocz zaczynają się właściwie już w miąższu nerki: cewki zbiorcze łączą się w przewody brodawkowe, które uchodzą na brodawkach nerkowych. Stąd mocz ścieka do **kielichów nerkowych mniejszych**, z nich do **kielichów większych** i do **miedniczki nerkowej**. Z miedniczki odpływa **moczowodem** do **pęcherza moczowego**, a z pęcherza, co pewien czas, **cewką moczową** na zewnątrz.
-@fig drogi-moczowe-schemat | Droga moczu widziana od przodu: kielichy mniejsze i większe, miedniczka nerkowa, moczowód z częścią brzuszną i miedniczną, trzema zgięciami i trzema cieśniami, pęcherz moczowy z trójkątem pęcherzowym oraz cewka moczowa ze zwieraczami.
+@fig drogi-moczowe-schemat | Droga moczu od przodu: nerka lewa otwarta, na prawym moczowodzie jego części i ich granice, na lewym trzy zgięcia i trzy cieśnie.
 
 Mocz ścieka do pęcherza rytmicznie, kroplami: 8–10 kropli, przerwa, znowu 8–10 kropli. Przerwa trwa mniej więcej od ćwierci minuty do minuty, zależnie od pracy nerek. W pęcherzu zatrzymuje go silne zamknięcie między pęcherzem a cewką, dlatego na zewnątrz mocz odpływa tylko w długich odstępach czasu.
 

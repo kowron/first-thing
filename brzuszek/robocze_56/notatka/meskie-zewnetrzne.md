@@ -5,7 +5,7 @@
 ## Osłonki jądra i powrózka nasiennego (s. 272–275)
 ### Skąd się biorą
 Jądro, zstępując z jamy brzusznej do moszny, przechodzi przez przednią ścianę brzucha w kanale pachwinowym. Ściana brzucha uwypukla się przed nim wszystkimi swoimi warstwami, a powstała w ten sposób kieszonka wędruje przed jądrem do worka mosznowego. Dlatego w mosznie odnajdujemy wszystkie warstwy przedniej ściany brzucha, od skóry aż do otrzewnej – jako **osłonki powrózka nasiennego i jądra** (*tunicae funiculi spermatici et testis*).
-@fig oslonki-jadra | Warstwy przedniej ściany brzucha i odpowiadające im osłonki jądra i powrózka nasiennego (*tunicae funiculi spermatici et testis*) oraz przekrój podłużny przez połowę moszny z tymi samymi kolorami warstw.
+@fig oslonki-jadra | Przekrój przednio-tylny: siedem warstw ściany brzucha przechodzi bez przerwy w osłonki jądra i powrózka nasiennego (*tunicae funiculi spermatici et testis*).
 
 | Warstwa ściany brzucha | Osłonka jądra i powrózka nasiennego |
 | skóra (*cutis*) | skóra moszny (*cutis*) |
@@ -144,7 +144,7 @@ Ciała jamiste i ciało gąbczaste objęte są wspólnymi, współśrodkowymi os
 
 ### Co widać na przekroju poprzecznym
 Na przekroju poprzecznym trzonu widać kolejno od zewnątrz: skórę, osłonkę mięśniową, powięź powierzchowną z żyłami grzbietowymi powierzchownymi, powięź głęboką, a pod nią – po stronie grzbietowej – pośrodkową **żyłę grzbietową prącia** i po obu jej stronach **tętnicę i nerw grzbietowy prącia**. Głębiej leżą dwa ciała jamiste otoczone grubą błoną białawą i przedzielone przegrodą prącia, każde z tętnicą głęboką prącia w środku, a pod nimi ciało gąbczaste z cewką moczową.
-@fig pracie-przekroj | Przekrój poprzeczny trzonu prącia: osłonki trzonu, naczynia i nerwy grzbietowe pod powięzią głęboką, dwa ciała jamiste z błoną białawą, przegrodą prącia i tętnicami głębokimi oraz ciało gąbczaste z cewką moczową.
+@fig pracie-przekroj | Przekrój poprzeczny trzonu prącia: osłonki, naczynia i nerwy grzbietowe, ciała jamiste z tętnicami głębokimi, ciało gąbczaste z cewką moczową.
 
 ### Naczynia
 Tętnice prącia są gałęziami tętnicy sromowej wewnętrznej: tętnica głęboka prącia zaopatruje ciało jamiste, tętnica grzbietowa prącia biegnie na grzbiecie pod powięzią głęboką. Krew odpływa żyłami głębokimi prącia i żyłą grzbietową prącia; większość żył ma zastawki.

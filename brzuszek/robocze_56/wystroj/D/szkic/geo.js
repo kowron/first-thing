@@ -34,3 +34,12 @@ function sliver(P,w,opt){opt=opt||{};const n=P.length,L=[],R=[];for(let i=0;i<n;
 function bezSharp(P){return bez(P,false)}
 function at(P,t){let L=[0];for(let i=1;i<P.length;i++)L.push(L[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));const s=t*L[L.length-1];let i=1;while(i<L.length-1&&L[i]<s)i++;const k=(s-L[i-1])/((L[i]-L[i-1])||1);return [P[i-1][0]+(P[i][0]-P[i-1][0])*k,P[i-1][1]+(P[i][1]-P[i-1][1])*k]}
 Object.assign(module.exports,{parse,sample,xf,sliver,at});
+// jednakowy kierunek obiegu: kawałki jednej wycinanki mogą na siebie zachodzić bez dziur (fill-rule nonzero)
+function area(d){const P=sample(d,6);let s=0;for(let i=0,j=P.length-1;i<P.length;j=i++)s+=P[j][0]*P[i][1]-P[i][0]*P[j][1];return s/2}
+function rev(d){const s=parse(d).filter(q=>q[0]!=='Z'),n=s.length,end=i=>s[i].slice(-2);let o='M'+end(n-1).map(r1).join(',');for(let i=n-1;i>0;i--){const q=s[i],e=end(i-1);o+=q[0]==='C'?'C'+[q[3],q[4],q[1],q[2],e[0],e[1]].map(r1).join(','):'L'+e.map(r1).join(',')}return o+'Z'}
+const cw=d=>area(d)<0?rev(d):d;
+const polar=(c,a,r)=>[c[0]+Math.cos(a*Math.PI/180)*r,c[1]+Math.sin(a*Math.PI/180)*r];
+const circ=(x,y,r)=>{const k=r*.5523;return 'M'+[x-r,y].map(r1)+'C'+[x-r,y-k,x-k,y-r,x,y-r].map(r1)+'C'+[x+k,y-r,x+r,y-k,x+r,y].map(r1)+'C'+[x+r,y+k,x+k,y+r,x,y+r].map(r1)+'C'+[x-k,y+r,x-r,y+k,x-r,y].map(r1)+'Z'};
+// wstęga stałej szerokości z zaokrąglonym końcem
+const kolba=(P,w)=>{const e=P[P.length-1];return cw(ribbon(P,()=>w,{step:5}).d)+circ(e[0],e[1],w/2)};
+Object.assign(module.exports,{area,rev,cw,polar,circ,kolba});

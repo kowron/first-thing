@@ -124,7 +124,7 @@ W umocowaniu wątroby więzadła nie odgrywają głównej roli. Większe znaczen
 
 ## Zrazik i czynność (s. 314–318)
 Budowy drobnowidowej nie omawiamy, ale bez zrazika nie można zrozumieć ani krążenia w wątrobie, ani drogi żółci.
-@fig zrazik-krazenie | Zrazik wątroby: krew z żył i tętnic międzyzrazikowych płynie naczyniami włosowatymi od obwodu do żyły śródzrazikowej (*v. centralis*), a dalej do żyły podzrazikowej (*v. sublobularis*) i żył wątrobowych, a żółć płynie kanalikami żółciowymi w przeciwną stronę, do przewodów żółciowych międzyzrazikowych na obwodzie.
+@fig zrazik-krazenie | Zrazik wątroby w przekroju i w przestrzeni: krew płynie od obwodu do żyły śródzrazikowej (*v. centralis*), a żółć w przeciwną stronę.
 
 **Zraziki wątroby** (*lobuli hepatis*) mają kształt zbliżony do graniastosłupów o podstawie szerokiej na 1–2 mm i dwa razy większej wysokości. U człowieka nie oddzielają ich przegrody; tkanka łączna występuje głównie wzdłuż ich krawędzi, w otoczeniu naczyń i przewodów żółciowych.
 

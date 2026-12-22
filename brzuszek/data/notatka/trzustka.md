@@ -1,5 +1,5 @@
 # Trzustka
-@vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (wyd. 1955)
 @order 14
 
 ## Stosunki ogólne (s. 334–335)

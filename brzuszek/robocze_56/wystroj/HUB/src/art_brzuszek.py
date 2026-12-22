@@ -9,7 +9,7 @@ RIM = '#04180f'
 
 # ---------- kształty narządów ----------
 STO = pl('178,64* 170,84 162,106 156,128 148,148 134,161 118,167 105,168* 101,178 101,190* 112,199 130,213 158,227 196,234 236,225 270,199 291,161 297,117 287,75 264,45 233,35 206,43 194,60*')
-ESO = [(181, -8), (180, 20), (182, 44), (187, 70)]
+ESO = [(181, -330), (181, -160), (181, -40), (180, 20), (182, 44), (187, 70)]
 LIV = pl('11,112 15,78 34,49 72,30 118,25 158,31 190,44* 194,52 183,66 170,86 157,104 144,113.5* 134,121 118,137 99,155 77,172 54,183 33,182 18,163 11,138')
 GAL = pl('86,150 97,146 108,152 111,166 107,181 97,188 87,182 82,168')
 SPL = pl('286,84 300,92 311,112 312,138 303,158 290,166 284,150 284,110')
@@ -83,7 +83,7 @@ tae = [tuple(p) for p in cL-cN*(cW*.22)[:, None]]
 post = f'<path d="{"".join(fold)}" fill="none" stroke="#6f8c44" stroke-width="1.7" stroke-linecap="round" opacity=".8"/><path d="{dl(tae, .6)}" fill="none" stroke="#8fac5c" stroke-width="3.6" opacity=".55"/><path d="{dl(tae, .6)}" fill="none" stroke="#fdffee" stroke-width="2.2"/>'
 o.append(R_('brK', colG, 'url(#brC)', '#83a052', s=3.6, st=8, hw=1.5, hop=.95, post=post, e=.6))
 # przełyk i żołądek
-o.append(R_('brO', tube(ESO, lambda t: 15+5*t**3)[0], 'url(#brE)', '#5d8a2a', s=3, st=7, hw=1.2, hop=.7, v=(-.95, -.3), post='<path d="M176 6V52M181 4V58" stroke="#5d8a2a" stroke-width="1" opacity=".5"/>'))
+o.append(R_('brO', tube(ESO, lambda t: 15+5*sm(.84, 1, t))[0], 'url(#brE)', '#5d8a2a', s=3, st=7, hw=1.2, hop=.7, v=(-.95, -.3), post='<path d="M176 6V52M181 4V58" stroke="#5d8a2a" stroke-width="1" opacity=".5"/>'))
 o.append(el(dgeom(affinity.translate(STO, 2.5, 6), .9), '#031109', 'opacity=".4"'))
 o.append(R_('brZ', STO, 'url(#brS)', '#54812a', s=6, st=15, hw=2, hop=.85))
 
@@ -103,15 +103,20 @@ o.append('<use href="#brV" fill="url(#brW1)"/>')
 
 # ---------- potrawy (rysowane wokół 0,0) ----------
 f = {}
-f['karp'] = ('<path d="M-6-13C2-24 18-20 25-9L10-9zM-4 12L4 21 11 10zM-22 9l3 8 6-6z" fill="#b2611f"/>'
-  '<path d="M-41 2C-36-8-24-15-8-16 8-16 20-9 29-4 34-9 39-15 44-16 40-6 40 6 45 15 38 14 33 9 28 5 17 12 4 15-9 14-24 13-36 10-41 2z" fill="#e09a3e"/>'
-  '<path d="M-39 4C-28 9-12 8 2 6 14 4 22 3 28 5 17 12 4 15-9 14-24 13-36 10-39 4z" fill="#ffd88a"/>'
-  '<path d="M-17-13q8 12 1 25" fill="none" stroke="#8a4513" stroke-width="1.8" stroke-linecap="round"/>'
-  '<path d="M-9-10q5 4 0 9M-9 1q5 4 0 8M0-12q5 4 0 9M0-2q5 4 0 9M9-11q5 4 0 9M9-1q5 4 0 7M18-7q4 3 0 7M18 1q3 2 0 5M36-9l5-3M35 0h6M36 7l5 4" fill="none" stroke="#a85c1c" stroke-width="1.5" stroke-linecap="round"/>'
-  '<path d="M-33-6C-24-13-8-14 4-13" fill="none" stroke="#fff0c4" stroke-width="1.7" stroke-linecap="round" opacity=".85"/>'
-  '<circle cx="-28" cy="-3" r="3.9" fill="#fffbe9"/><circle cx="-28.500" cy="-2.500" r="2" fill="#2a1408"/><path d="M-41 3q4 1 7-1" stroke="#7a3a10" stroke-width="1.4" fill="none" stroke-linecap="round"/>')
+DZ = 'M0-17.5C9-18.5 17-12 17-3.500 17 4 14 10.500 9.500 14.500 6.500 17 3.800 14.500 4.600 10.500 5.200 7 3.400 4.600 0 4.600-3.400 4.600-5.200 7-4.600 10.500-3.800 14.500-6.500 17-9.500 14.500-14 10.500-17 4-17-3.500-17-12-9-18.500 0-17.500z'
+DZI = 'M0-14.800C7.500-15.600 14.200-10.300 14.200-3 14.200 3.200 11.900 8.600 8.600 11.800 7.200 12.600 7 11.600 7.300 9.800 7.900 5 4.800 1.900 0 1.900-4.800 1.900-7.900 5-7.300 9.800-7 11.600-7.200 12.600-8.600 11.800-11.900 8.600-14.200 3.200-14.200-3-14.200-10.300-7.500-15.600 0-14.800z'
+def dzwonko(x, y, a, s=1):   # jedno dzwonko; kręg z wyrostkami zamiast krążka z kropką (dwa krążki wyglądały jak oczy)
+    return (f'<g transform="translate({x} {y})rotate({a})scale({s})"><path d="{DZ}" fill="#5e2a07" transform="translate(.8 4.200)"/><path d="{DZ}" fill="#a9581a"/><path d="{DZI}" fill="#eeb45f"/>'
+      '<path d="M0-13.500C6.500-14.200 12.600-9.400 12.700-3 12.700-7 7.500-10.600 1-10.600-6-10.600-11.500-7-12.700-2-13-9-6.700-14.200 0-13.500z" fill="#fbe0a2"/>'
+      '<path d="M-2.800-14C-5.400-11-6.400-7-5.600-3.600M2.800-14C5.400-11 6.400-7 5.600-3.600M-6.800-12.600C-9.600-9-10.200-4-9-.8M6.800-12.600C9.600-9 10.200-4 9-.8M-11-8.600C-12.800-4.500-12.400.5-10.400 4.600M11-8.600C12.800-4.500 12.400.5 10.400 4.600M-12.400 2C-11.600 5.500-10.400 8-8.800 10M12.400 2C11.600 5.500 10.400 8 8.800 10" fill="none" stroke="#c0752a" stroke-width="1" stroke-linecap="round" opacity=".8"/>'
+      '<path d="M0-12.600V-1.400M0-2.400C-3.400-2.400-6.200-.6-8 2.600M0-2.400C3.400-2.400 6.200-.6 8 2.600" fill="none" stroke="#b87434" stroke-width="2.600" stroke-linecap="round" opacity=".55"/><path d="M0-12.600V-1.400M0-2.400C-3.400-2.400-6.200-.6-8 2.600M0-2.400C3.400-2.400 6.200-.6 8 2.600" fill="none" stroke="#fffaf0" stroke-width="1.500" stroke-linecap="round"/><path d="M-2.300-4.300C-1-3.500 1-3.500 2.300-4.300 1.700-3 1.700-1.800 2.300-.6 1-1.300-1-1.300-2.300-.6-1.700-1.800-1.700-3-2.300-4.300z" fill="#fffaf0" stroke="#b87434" stroke-width=".7" stroke-linejoin="round"/>'
+      '<path d="M-13.500-10.500C-10.500-15-5-17-1-16.400" fill="none" stroke="#ffe2a6" stroke-width="1.500" stroke-linecap="round" opacity=".8"/></g>')
+f['karp'] = ('<ellipse cx="0" cy="5.500" rx="44" ry="19.500" fill="#8e9cc0"/><ellipse cx="0" cy="3" rx="44" ry="19.500" fill="#f7faff"/><ellipse cx="0" cy="3" rx="40.500" ry="16.900" fill="none" stroke="#5f82bd" stroke-width="1.300"/><ellipse cx="0" cy="3.600" rx="35" ry="13.600" fill="#d3def1"/><ellipse cx="0" cy="4.600" rx="35" ry="12.800" fill="#eef3fc"/>'
+  '<path d="M-22 3Q-28 1-33 3M-26 2q-3-3-7-3M-24 5q-5 1-8 5M-27 7q-4-1-6 1" fill="none" stroke="#6f9636" stroke-width="1.900" stroke-linecap="round"/>'
+  '<g transform="translate(24 7)rotate(-14)"><circle r="8.200" cy="1.600" fill="#b98a18" opacity=".6"/><circle r="8.200" fill="#e8b92a"/><circle r="6.800" fill="#fff3b0"/><path d="M0 0V-5.800M0 0l5-2.900M0 0l5 2.900M0 0V5.800M0 0l-5 2.900M0 0l-5-2.900" stroke="#efc53c" stroke-width="1.300"/></g>'
+  +dzwonko(-3, -4, -7, 1.3))
 f['pierog'] = ('<path d="M-17 5C-17-7-9-13 1-13 11-13 18-6 17 5 12 9-11 9-17 5z" fill="#fbe7bb"/><path d="M-17 5C-12 9 12 9 17 5 17 2 16-1 15-3 6 3-8 3-16-2-17 0-17 3-17 5z" fill="#e2b874"/>'
-  '<path d="M-17 4q-3-4 0-7-1-4 3-6 1-4 5-4 2-3 6-1 4-2 7 1 5 0 6 4 4 2 3 6 3 4 0 7" fill="none" stroke="#d29b52" stroke-width="2.6" stroke-linejoin="round"/><path d="M-10-4Q-3-9 6-7" stroke="#fffbec" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-4 1l3-1M6-1l3 1" stroke="#b26a28" stroke-width="1.7" stroke-linecap="round"/>')
+  '<path d="M-17 4q-3-4 0-7-1-4 3-6 1-4 5-4 2-3 6-1 4-2 7 1 5 0 6 4 4 2 3 6 3 4 0 7" fill="none" stroke="#d29b52" stroke-width="2.6" stroke-linejoin="round"/><path d="M-10-4Q-3-9 6-7" stroke="#fffbec" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-7 1.500l2.600-2.200M-1.500 3.600l3 .4M2.500-3l1.600-2.400M7.500 2.500l2.600-1" stroke="#b26a28" stroke-width="1.500" stroke-linecap="round"/><path d="M-2-1.500h.1M5 .5h.1" stroke="#fff3d0" stroke-width="2" stroke-linecap="round"/>')
 f['makowiec'] = ('<path d="M-16 1C-16-9-8-14 1-14 11-14 17-7 17 2 16 10 9 14 0 14-10 14-16 9-16 1z" fill="#a85a22"/><path d="M-13.500 1C-13.500-7-7-11.500 1-11.500 9-11.500 14.500-6 14.500 2 13.500 9 8 12 0 12-8 12-13.500 8-13.500 1z" fill="#ffe7b4"/>'
   '<path d="M1 1.500C3-.5 5 2 3 4.500 0 7.500-5 5-5 0-5-5 1-7.500 6-5.500 11-3 11 4 7 8 1 12-8 9-10 2-11-3-8-8-3-9" fill="none" stroke="#2d2338" stroke-width="3.3" stroke-linecap="round"/><path d="M-14-6C-10-14-1-16 7-13 13-11 16-6 16-3 13-5 12-1 9-3 7-7 4-4 1-6-2-9-4-5-7-6-10-7-11-2-14-6z" fill="#fff"/>')
 f['piernik'] = ('<path d="M0 14C-10 7-16 1-16-6-16-12-9-15-4-12-2-11-1-9 0-7 1-9 2-11 4-12 9-15 16-12 16-6 16 1 10 7 0 14z" fill="#8a431a"/><path d="M0 12C-9 5.500-14 0-14-6-14-10-8-13-4-10.500-2-9 0-7 0-5 0-7 2-9 4-10.500 8-13 14-10 14-6 14 0 9 5.500 0 12z" fill="#b8662c"/>'
@@ -136,7 +141,7 @@ def put(k, x, y, a=0, s=1):
 # cień pod potrawą: ta sama sylwetka jest zbyt ciężka, wystarcza ciepła plama
 def cs(x, y, rx, ry): return f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#a4520f" opacity=".2"/>'
 FOOD_BACK = ''.join([cs(238, 74, 26, 8), put('chleb', 236, 62, -8), cs(196, 104, 16, 6), put('piernik', 195, 92, -14), cs(268, 109, 17, 6), put('makowiec', 268, 95, 12),
-   cs(194, 137, 18, 6), put('kluski', 193, 127, -6), cs(226, 140, 40, 7), put('karp', 233, 124, -12, 1.02), cs(271, 158, 15, 6), put('sledz', 271, 147, 8),
+   put('kluski', 226, 95, -4, .92), cs(231, 142, 42, 8), put('karp', 229, 127, -5, .98), cs(271, 164, 15, 6), put('sledz', 270, 155, 8),
    cs(178, 171, 16, 6), put('grzyb', 176, 160, -16), cs(215, 171, 20, 6), put('golabek', 217, 160, 6), cs(251, 182, 17, 6), put('pierog', 256, 173, 14), put('pierog', 238, 184, -8, .96), put('kompot', 192, 184, -6), put('groch', 152, 186, -8)])
 SOUP = pl('90,197 112,195 134,198 156,194 180,198 206,195 232,199 256,194 280,197* 300,240* 90,240*')
 SOUPT = 'M112 195.500C120 194 128 198 134 198 142 198 148 194 156 194 165 194 172 198 180 198 190 198 197 195 206 195 216 195 223 199 232 199 242 199 248 194 256 194 264 194 272 196 280 197'.replace('.500', '.5')

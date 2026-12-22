@@ -12,15 +12,16 @@
 .wyp.big.ln path{fill:none;stroke:var(--c);stroke-width:15;stroke-linecap:round}
 .wyc:not(.still) .wyp.big{animation:wy-sway var(--t) ease-in-out calc(var(--ph,0s) - var(--i)*1.7s) infinite alternate,ww-in .95s cubic-bezier(.22,1.1,.36,1) var(--j) backwards}
 @keyframes ww-in{from{transform:translate(var(--ex),var(--ey))}to{transform:none}}
-.wyp .ew{fill:#fffdf3}.wyp .ey{fill:var(--w1);transform:translate(calc(var(--mx,0px)*-.5),0)}
 /* przełącznik języka leży na wycinance – pełny papier, żeby nic nie prześwitywało */
 .lsw{background:var(--paper)}
 @media print{.wyc,.nag{display:none!important}}
-/* uniesiona brew i mrugnięcie – rzadko, na chwilę */
-.wyp.br2>*{animation:ww-brow 8s ease-in-out 2.4s infinite}
-@keyframes ww-brow{0%,7%,100%{transform:none}2%,5%{transform:translateY(-13px) rotate(-3deg)}}
-.wyp .wk{animation:ww-wink 8s ease-in-out 2.4s infinite}
-@keyframes ww-wink{0%,8.4%,11.4%,100%{transform:none}9.6%,10.2%{transform:scaleY(.05)}}
+/* rozkwit jajowodu: łodyga wyrasta z krawędzi wiaderka (oś warstwy), potem z lejka rozchylają się strzępki (oś = nasada lejka, 0,0 w układzie kształtu) */
+.wyc:not(.still) .wyp.ros{animation-name:wy-sway,ww-ros}
+@keyframes ww-ros{from{transform:rotate(16deg) scale(0)}to{transform:none}}
+.wyp.roz path{transform-origin:0 0}
+.wyc:not(.still) .wyp.roz path{animation:ww-roz .72s cubic-bezier(.25,1.25,.4,1) calc(var(--j) + 200ms) backwards}
+.wyc:not(.still) .wyp.rz2 path{animation-delay:calc(var(--j) + 280ms)}
+@keyframes ww-roz{from{transform:scale(.3) rotate(-14deg)}to{transform:none}}
 /* ---------- spis treści: miniatury rozdziałów – szew przesuwa się w lewo z postępem (0% = pół na pół, 100% = cały narząd od środka) ---------- */
 .ntchr{position:relative}
 .ntchr .mi{position:absolute;left:calc(-1*var(--gut));top:47px;width:56px;height:65px;background:color-mix(in srgb,var(--w4) 62%,var(--page));clip-path:polygon(0 1%,97% 0,100% 98%,0 100%)}

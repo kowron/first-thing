@@ -1,5 +1,5 @@
 # Zęby – budowa ogólna i wzór uzębienia
-@vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (strony według skanu)
+@vol Bochenek, Reicher – Anatomia człowieka, t. III: Układ trawienny (wyd. 1955)
 @order 3
 
 ## Stosunki ogólne (s. 38–40)

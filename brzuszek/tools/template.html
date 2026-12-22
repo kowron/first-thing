@@ -1386,6 +1386,15 @@ html.bz1 .bzsw{display:flex}
 @keyframes toast{0%{opacity:0;transform:translate(-50%,10px) scale(.95)}10%,82%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,0)}}
 canvas.fx{position:fixed;inset:0;width:100%;height:100%;z-index:80;pointer-events:none}
 /*@@APPCSS@@*/
+
+/* podpisy na rycinach: Bricolage zwężona do 90% (w niej są układane; Fraunces była za szeroka i ucinała napisy) */
+.ntfig-b svg,.ntbk .ntfig-b svg,.fzv-s svg{font-family:var(--disp);font-stretch:90%;font-optical-sizing:auto}
+/* rycina czeka na wczytanie: miejsce o właściwych proporcjach, bez skoku układu */
+.ryc-w{display:grid;place-items:center;width:100%;aspect-ratio:380/var(--vh,380);border-radius:12px;color:var(--ink3);font:600 13px/1.4 var(--sans);text-align:center;background:linear-gradient(100deg,transparent 30%,color-mix(in srgb,var(--line) 55%,transparent) 50%,transparent 70%) 0 0/300% 100%;animation:rycw 1.6s linear infinite}
+.ryc-w.zle{animation:none;background:none}
+.ryc-w button{margin-top:8px;padding:9px 16px;border:0;border-radius:99px;background:var(--btn);color:#fff;font:700 13px/1.2 var(--sans)}
+@keyframes rycw{from{background-position:150% 0}to{background-position:-50% 0}}
+@media (prefers-reduced-motion:reduce){.ryc-w{animation:none}}
 </style>
 </head>
 <body data-t="m">
@@ -1511,7 +1520,7 @@ function ownLeg(h){return isF()&&String(h).indexOf('class="own sm"')>=0?'<p clas
 function enc(it){return isF()&&!it.nen?' en':''}
 function trI(h){if(!isF()||!h)return h;return h.replace(/<i class="la">([\s\S]*?)<\/i>/g,function(m,x){var e=enOf(unh(x.replace(/<[^>]+>/g,'')));return e?'<i class="la en">'+esc(e.t)+'</i>'+(e.own?OWNM:''):m})}
 function enTxt(t){if(!isF())return esc(t);var e=enOf(t);return e?esc(e.t)+(e.own?OWNM:''):esc(t)}
-function srcLabel(sec){if(sec.src&&/^bajers/.test(sec.src))return (isF()?ENS+' · ':'nazwy: Bochenek · ')+sec.src.replace(/s\. /,'s.\u00a0');var p=sec.src?' '+sec.src.replace(/^s\. /,'s.\u00a0'):'';return isF()?ENS+' · Bochenek'+p:'Bochenek'+p}
+function srcLabel(sec){if(sec.src&&/^bajers/.test(sec.src))return (isF()?ENS+' · ':'nazwy: Bochenek · ')+sec.src.replace(/s\. /,'s.\u00a0');var p=sec.src?' '+sec.src.replace(/^Bochenek,\s*/,'').replace(/\bs\. /g,'s.\u00a0'):'';return isF()?ENS+' · Bochenek'+p:'Bochenek'+p}
 
 /* ---------- stan i zapis ---------- */
 var LS,LSU;function setKeys(){LS=isF()?'naczyniarum:fipat:v2':'naczyniarum:v2';LSU=isF()?'naczyniarum:fipat:ui':'naczyniarum:ui'}setKeys();
@@ -2031,8 +2040,8 @@ function bzHash(){return BZSYS.length>1?'#bazum-'+BZS:'#bazum'}
 function bzRestore(){var id=(BZ.ls&&BZ.ls[BZS])||BZ.last,row=id&&(document.querySelector('.bzr'+(BZY[BZS]&&BZY[BZS].rep?'.rep':':not(.rep)')+'[data-v="'+id+'"]')||document.querySelector('.bzr[data-v="'+id+'"]'));if(!row){window.scrollTo(0,0);return}
   var sv=BZY[BZS],want=sv&&sv.id===id?sv.top:Math.round(window.innerHeight*.4),y=row.getBoundingClientRect().top+window.scrollY-want;
   window.scrollTo(0,Math.max(0,Math.round(y)));row.classList.add('bzback');setTimeout(function(){row.classList.remove('bzback')},1400)}
-function bzAn(q){return !!q&&/^analog/.test(q.cat)}
-function bzN(q){var m=/(\d+)\s*×/.exec(q.grp||'');return m?+m[1]:0}
+function bzAn(q){return !!q&&(/^analog/.test(q.cat)||/^Analogiczne/.test(q.grp||''))}
+function bzN(q){if(bzAn(q))return 0;var m=/(\d+)\s*×/.exec(q.grp||'');return m?+m[1]:0}
 function bzFq(q){if(bzAn(q))return '<span class="fq fa">analogiczne</span>';var n=bzN(q);if(n)return '<span class="fq '+(q.pri===3?'f3':q.pri===2?'f2':'f1')+'">'+n+'× w bazie</span>';return q.pri===3?'<span class="fq f3">szczególnie częste</span>':q.pri===2?'<span class="fq f2">częste</span>':''}
 function bzPages(q){return q.read.length?'s. '+q.read.map(function(r){return r[0]}).sort(function(a,b){return parseInt(a,10)-parseInt(b,10)}).join(', '):''}
 /* item = string | [html, children[, ordered]]; children are items again (any depth) */
@@ -2065,7 +2074,7 @@ function bazum(id,sys){view='bazum';tab='bazum';showBar('main');if(sys)bzSetSys(
     +'<section class="bzsoon"><span class="bzsoon-i" aria-hidden="true">'+BUCKET+'</span><h2>Na razie ucz się z notatek</h2><p>Notatki są napisane jak krótki podręcznik: z wyjaśnieniami, tabelami i rycinami. Nazwy przećwiczysz w zakładce Łacina.</p>'
     +'<div class="bzsoon-b">'+(NTD.ch.length?'<button class="btn pri" style="flex:none" data-act="tab" data-v="notatki">Otwórz notatki</button>':'')+'<button class="btn ghost" data-act="tab" data-v="lacina">Łacina</button></div></section>',plate(BZS==='mp'?'hero-nerka':'hero-zoladek'),'');return}
   var NA=POOL.filter(bzAn).length,NB=N-NA;
-  lead+='<p><b>'+NB+' '+pl(NB,'pytanie','pytania','pytań')+'</b> z bazy – działami, '+(BZ.ord==='f'?'od najczęstszych':'w kolejności podręcznika')+'; przy każdym znaczek, <b>ile razy padło</b>'+(NA?', a na końcu <b>'+NA+' '+pl(NA,'pytanie analogiczne','pytania analogiczne','pytań analogicznych')+'</b>':'')+'. W każdym: <b>strony w Bochenku</b> do przeczytania i <b>odpowiedź w punktach</b>. Przerobione raz dostaje znaczek <b>do powtórzenia</b>; po drugim przerobieniu – <b>„Umiem”</b>.</p>'+bzOrdSw()+'</section>';
+  lead+='<p><b>'+NB+' '+pl(NB,'pytanie','pytania','pytań')+'</b> z bazy – działami, '+(BZ.ord==='f'?'od najczęstszych':'w kolejności podręcznika')+'; przy każdym znaczek, <b>ile razy padło</b>'+(NA?'. '+(BZ.ord==='f'?'Na końcu każdego działu':'Między nimi')+' <b>'+NA+' '+pl(NA,'pytanie analogiczne','pytania analogiczne','pytań analogicznych')+'</b>: nie padły w bazie, ale są odpowiednikami tych, które padały':'')+'. W każdym: <b>strony w Bochenku</b> do przeczytania i <b>odpowiedź w punktach</b>. Przerobione raz dostaje znaczek <b>do powtórzenia</b>; po drugim przerobieniu – <b>„Umiem”</b>.</p>'+bzOrdSw()+'</section>';
   var cats=BZD.cats.filter(function(c){return !SY||c.sys===SY.id}).map(function(c){var qs=bzOrdQs(BZD.q.filter(function(q){return q.cat===c.id}));return {c:c,qs:qs,k:qs.filter(function(q){return BZ.u[q.id]}).length,m:qs.filter(function(q){return bzSt(q.id)==='m'}).length}}).filter(function(x){return x.qs.length});
   lead+='<div class="bzp" role="img" aria-label="Umiem '+nu+' z '+N+(nm?', do powtórzenia '+nm:'')+'"><div class="bar"><b style="width:'+(nu/N*100).toFixed(1)+'%"></b><i style="width:'+(nm/N*100).toFixed(1)+'%"></i></div><span>Umiem <b>'+nu+'</b> z '+N+'</span>'+(nm?'<span class="m">'+I.rep+'Do powtórzenia <b>'+nm+'</b></span>':'')+'</div>';
   var lastId=SY?BZ.ls[SY.id]:BZ.last;
@@ -2477,7 +2486,7 @@ function ntMerge(Rn,res){var ch=false;if(!Rn||typeof Rn!=='object')Rn={};
   Object.keys(Rn).forEach(function(k){var e=Rn[k];if(!e||typeof e.t!=='number')return;var l=NT.d[k];
     if(!l||e.t>l.t){NT.d[k]={in:e.in?1:0,t:e.t};ch=true}else if(l.t>e.t)res.push=true});
   Object.keys(NT.d).forEach(function(k){if(!Rn[k])res.push=true});
-  if(ch){ntSave();ntPaint()}}
+  if(ntMigrate())ch=true;if(ch){ntSave();ntPaint()}}
 /* Części podrozdziału: każdy blok „###” (np. cała chrząstka) i początek podrozdziału przed pierwszym „###”.
    Każdą część można oznaczyć jako powtórzoną – zwija się wtedy do nagłówka. Klucz części: rozdział/podrozdział/część.
    Bez własnego wpisu część dziedziczy stan podrozdziału (dawne zaznaczenia całych podrozdziałów obejmują wszystkie ich części).
@@ -2510,7 +2519,19 @@ function ntBlk(x){var ak,an,h;
     return '<li class="nbx nbx-'+esc(x.bx)+'"'+(ak?' data-an="'+esc(ak)+'"':'')+'><span class="nbx-l">'+trI(x.lb)+'</span><span class="nbx-t">'+trI(x.p)+'</span>'+an+'</li>'}
   ak=anKey(x.p);an=ak?anHtml(ak):'';
   return '<li class="np"'+(ak?' data-an="'+esc(ak)+'"':'')+'>'+trI(x.p)+an+'</li>'}
-function ntFig(x){var cap=trI(x.c),pl=cap.replace(/<[^>]+>/g,''),
+/* Ryciny: ryciny/<rozdział>.js wywołuje __ryc(rozdział,{id:svg}); plik wczytuje się przy otwarciu rozdziału, następny – po chwili w tle. */
+var RYC={},RYL={};
+window.__ryc=function(ch,o){Object.keys(o).forEach(function(k){RYC[k]=o[k]});RYL[ch]=2;rycFill()};
+function rycLoad(ch){if(!ch||RYL[ch]||!NTC[ch])return;
+  if(!NTC[ch].secs.some(function(q){return q.b.some(function(b){return b&&b.f&&b.vh&&!RYC[b.f]})})){RYL[ch]=2;return}
+  RYL[ch]=1;var e=document.createElement('script');e.async=true;e.src='ryciny/'+ch+'.js';
+  e.onerror=function(){RYL[ch]=0;$$('.ryc-w[data-ch="'+ch+'"]').forEach(function(w){w.classList.add('zle');w.innerHTML='<span>Rycina się nie wczytała.<br><button type="button" data-ryc="'+ch+'">Spróbuj jeszcze raz</button></span>'})};
+  document.head.appendChild(e)}
+function rycFill(){$$('.ryc-w[data-f]').forEach(function(w){var v=RYC[w.getAttribute('data-f')];if(!v)return;
+  var t=document.createElement('div');t.innerHTML=v;var g=t.firstChild,fg=w.closest('figure'),cp=fg&&$('figcaption',fg);if(cp)g.setAttribute('aria-label',cp.textContent);w.parentNode.replaceChild(g,w)})}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-ryc]');if(!b)return;e.preventDefault();e.stopPropagation();
+  $$('.ryc-w.zle').forEach(function(w){w.classList.remove('zle');w.innerHTML=''});rycLoad(b.getAttribute('data-ryc'))},true);
+function ntFig(x){if(!x.svg&&x.vh)x={f:x.f,c:x.c,n:x.n,vh:x.vh,svg:RYC[x.f]||'<svg data-czeka="1"></svg>'};var cap=trI(x.c),pl=cap.replace(/<[^>]+>/g,''),
     c='<figcaption><b>Ryc. '+x.n+'.</b> '+cap+'</figcaption>';
   if(!x.svg)return '<figure class="ntfig ph" id="nf-'+esc(x.f)+'"><div class="ntfig-b"><span>rycina w przygotowaniu</span></div>'+c+'</figure>';
   return '<figure class="ntfig" id="nf-'+esc(x.f)+'"><div class="ntfig-b" role="button" tabindex="0" title="Powiększ rycinę">'+x.svg.replace(/^<svg/,'<svg aria-label="'+pl.replace(/"/g,'&quot;')+'"')+'<span class="ntfig-z" aria-hidden="true">powiększ</span></div>'+c+'</figure>'}
@@ -2575,7 +2596,7 @@ function notes(id,sec,useLast){if(ANED)anClose();anHide();view='notes';tab='nota
    +c.secs.map(function(s){return '<li><button data-act="ntjump" data-v="'+s.id+'"'+(function(){var t=ntSt(c,s);return t.all?' class="dn"':t.some?' class="pt"':''})()+'><span class="d"></span><span class="t">'+trI(s.t)+'</span>'+(s.s?'<small>'+esc(s.s)+'</small>':'<small></small>')+'</button></li>'}).join('')+'</ol>'+pn+'</div></nav>';
   var body=c.secs.map(function(s){return ntSec(c,s)}).join('');
   page2(head,side,(ownLeg(body)?'<div class="ntleg">'+ownLeg(body)+'</div>':'')+body+'<nav class="ntpn2" aria-label="Sąsiednie rozdziały">'+pn+'</nav><div class="ntfoot">'+(multi?'<button class="btn ghost sm" data-act="nthome"><span>Spis rozdziałów</span></button>':'')+syncChip()+'</div>'+colo(),false,false,'ntside na','ntbk ntbk-ch');
-  app.firstChild.setAttribute('data-ch',c.id);ntSpy();ntApps();
+  app.firstChild.setAttribute('data-ch',c.id);ntSpy();ntApps();rycLoad(c.id);if(nx)setTimeout(function(){rycLoad(nx.id)},3500);
   if(sec&&document.getElementById('nt-'+sec))ntJump(sec,true)}
 function ntCur(){var w=app.firstChild;return view==='notes'&&w&&w.getAttribute?NTC[w.getAttribute('data-ch')]:null}
 function ntPaintSec(c,s){var el=document.getElementById('nt-'+s.id);if(el){var t=document.createElement('div');t.innerHTML=ntSec(c,s);el.parentNode.replaceChild(t.firstChild,el)}
@@ -2592,6 +2613,16 @@ var ANK='naczyniarum:ann:v1',AN={},NTAC=null,ANPEN=(function(){try{return localS
 try{var an0=JSON.parse(localStorage.getItem(ANK)||'null');if(an0&&typeof an0==='object')Object.keys(an0).forEach(function(k){var e=an0[k];if(e&&typeof e.ts==='number')AN[k]=e})}catch(e){}
 if(ANPEN)document.documentElement.classList.add('anpen');
 function anPenSeen(){if(ANPEN)return;ANPEN=1;document.documentElement.classList.add('anpen');try{localStorage.setItem('naczyniarum:pen','1')}catch(e){}}
+/* Po poprawkach w notatkach akapit ma nowy skrót: ANM (dopiski_mapa.json) mówi, dokąd przenieść dopisek i zaznaczenie „powtórzone”. */
+function anMigrate(only){var A=(typeof ANM!=='undefined'&&ANM&&ANM.a)||{},n=0;
+  Object.keys(AN).forEach(function(k){var i=k.indexOf('/'),c=k.slice(0,i),to=A[c]&&A[c][k.slice(i+1)];if(!to||(only&&c!==only)||!anLive(k))return;
+    var nk=c+'/'+to,o=AN[k],l=anLive(nk),t=Date.now(),e;
+    if(l&&l.s&&l.s.length&&o.s&&o.s.length)return;   /* dwa rysunki pod jednym akapitem: stary zostaje na końcu podrozdziału */
+    e=l?{t:[l.t,o.t].filter(function(x){return x&&x.trim()}).join('\n'),s:l.s&&l.s.length?l.s:(o.s||[]),h:Math.max(l.h||0,o.h||0)}:{t:o.t||'',s:o.s||[],h:o.h||0};
+    e.ts=t;AN[nk]=e;AN[k]={del:1,ts:t};n++;try{anDirty(k)}catch(_){}});
+  if(n)anSave();return n}
+function ntMigrate(){var T=(typeof ANM!=='undefined'&&ANM&&ANM.t)||{},n=0;
+  Object.keys(T).forEach(function(k){var o=NT.d[k];if(o&&o.in&&!NT.d[T[k]]){NT.d[T[k]]={in:1,t:o.t};n++}});if(n)ntSave();return n}
 function anSave(){try{localStorage.setItem(ANK,JSON.stringify(AN))}catch(e){toast('Za mało miejsca w przeglądarce na dopiski')}}
 function anHash(t){t=String(t||'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();var h=5381;for(var i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))|0;return (h>>>0).toString(36)}
 function anKey(h){if(!NTAC)return null;var b=NTAC.s.id+'~'+anHash(h),k=b,i=2;while(NTAC.seen[k])k=b+'-'+(i++);NTAC.seen[k]=1;return NTAC.c.id+'/'+k}
@@ -2739,10 +2770,12 @@ function anPush(){if(!ANDB)return;Object.keys(ANSY.dirty).forEach(function(ch){i
 function anMerge(ch,n){var ch2=false,push=false;n=n&&typeof n==='object'?n:{};
   Object.keys(n).forEach(function(k2){var e=n[k2],k=ch+'/'+k2;if(!e||typeof e.ts!=='number')return;var l=AN[k];if(!l||e.ts>l.ts){if(ANED&&ANED.k===k)return;AN[k]=e;ch2=true}else if(l.ts>e.ts)push=true});
   Object.keys(AN).forEach(function(k){if(anChOf(k)===ch&&!n[k.slice(ch.length+1)])push=true});
-  if(ch2){anSave();if(view==='notes'&&ntCur()&&ntCur().id===ch)ntPaint()}if(push)anDirty(ch+'/x')}
+  if(anMigrate(ch))ch2=true;if(ch2){anSave();if(view==='notes'&&ntCur()&&ntCur().id===ch)ntPaint()}if(push)anDirty(ch+'/x')}
 function anSyncStart(db,id){if(ANDB||!db||!id)return;ANDB={db:db,id:id};NTD.ch.forEach(function(c){var ref=anDoc(c.id);if(!ref)return;
     ref.onSnapshot(function(snap){if(snap.metadata&&snap.metadata.fromCache&&!snap.exists)return;var d=snap.exists?snap.data():null;anMerge(c.id,d&&d.n)},function(){})})}
-var ntSec0=ntSec;ntSec=function(c,s){try{return ntSec0(c,s)}finally{NTAC=null}};
+try{ntMigrate();anMigrate()}catch(e){}
+var ntSec0=ntSec;ntSec=function(c,s){try{var h=ntSec0(c,s),W=[],i=0;s.b.forEach(function(b){if(b&&b.f&&b.vh&&!RYC[b.f])W.push(b)});
+  return W.length?h.replace(/<svg[^>]*data-czeka="1"[^>]*><\/svg>/g,function(){var b=W[i++];return b?'<div class="ryc-w" data-ch="'+c.id+'" data-f="'+b.f+'" style="--vh:'+b.vh+'"></div>':''}):h}finally{NTAC=null}};
 function ntTocOpen(on){var nv=$('#nttoc');if(!nv)return;nv.classList.toggle('open',!!on);$('.ntt-tg',nv).setAttribute('aria-expanded',on?'true':'false');
   if(on){var cur=$('.ntt-list [aria-current]',nv),pan=$('.ntt-pan',nv);if(cur&&pan)pan.scrollTop=Math.max(0,cur.offsetTop-pan.clientHeight/2+cur.offsetHeight/2)}}
 var NTCUR=null,NTURL=0;
@@ -2922,7 +2955,7 @@ function open(src){if(V)return;var vb=(src.getAttribute('viewBox')||'0 0 380 400
   function key(e){if(e.key==='Escape'){e.stopPropagation();close()}else if(e.key==='+'||e.key==='=')set(k*1.4);else if(e.key==='-')set(k/1.4)}
   function close(){document.removeEventListener('keydown',key,true);document.documentElement.style.overflow=po;o.remove();V=null}
   document.addEventListener('keydown',key,true);V=o;o.querySelector('.fzv-x').focus()}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ntfig:not(.ph) .ntfig-b');if(b){var s=b.querySelector('svg');if(s)open(s)}});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ntfig:not(.ph) .ntfig-b');if(b&&!b.querySelector('.ryc-w')){var s=b.querySelector('svg');if(s)open(s)}});
 document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('ntfig-b')){e.preventDefault();var s=e.target.querySelector('svg');if(s)open(s)}});
 })();
 </script>

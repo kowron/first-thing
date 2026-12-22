@@ -70,7 +70,7 @@ Kształt jelita ślepego jest zmienny. Najczęściej jego ściana przednia i boc
 
 ### Zastawka okrężnicy
 Dolny koniec jelita krętego wsuwa się od strony lewej w ścianę jelita grubego. To wpuklenie tworzy **zastawkę okrężnicy** (*valvula coli s. ileocaecalis s. Bauhini*), która zamyka jelito cienkie.
-@fig katnica-zastawka | Jelito ślepe otwarte od przodu: zastawka okrężnicy (*valvula coli s. ileocaecalis s. Bauhini*) z wargą górną, wargą dolną i wędzidełkiem tylnym, małe ujście wyrostka robaczkowego, wyrostek z krezeczką oraz taśmy okrężnicy zbiegające się u nasady wyrostka.
+@fig katnica-zastawka | Jelito ślepe otwarte od przodu: zastawka okrężnicy (*valvula coli s. ileocaecalis s. Bauhini*), ujście wyrostka i taśmy zbiegające się u jego nasady.
 
 Zastawkę budują **błona śluzowa** z tkanką podśluzową – od strony jelita cienkiego jeszcze z kosmkami, od strony jelita grubego gładka – oraz silnie rozwinięta **warstwa okrężna** mięśniówki (*sphincter valvulae coli s. ileocaecalis*). Warstwa podłużna i błona surowicza nie biorą w niej udziału.
 

@@ -29,7 +29,7 @@ Język dzieli się na trzon i nasadę.
 
 ### Rzeźba grzbietu
 Granicę trzonu i nasady wyznacza na grzbiecie **bruzda graniczna** (*sulcus terminalis*), ułożona w kształcie litery V, szczytem zwróconym ku tyłowi. U płodu jest wyraźna, u dorosłego zwykle słabo zaznaczona. Tuż przed nią, równolegle do jej ramion, leży 7–12 **brodawek okolonych**. Za brodawką pośrodkową bruzda tworzy ślepo zakończone zagłębienie – **otwór ślepy** (*foramen caecum linguae*).
-@fig jezyk-grzbiet | Grzbiet języka widziany z góry: trzon z brodawkami i bruzdą pośrodkową, bruzda graniczna (*sulcus terminalis*) z otworem ślepym i szeregiem brodawek okolonych, nasada z migdałkiem językowym oraz fałdy językowo-nagłośniowe i dołki nagłośniowe przed nagłośnią.
+@fig jezyk-grzbiet | Język z góry: trzon z brodawkami, bruzda graniczna (*sulcus terminalis*) z otworem ślepym, nasada z migdałkiem językowym, dołki nagłośniowe i nagłośnia.
 
 Grzbiet dzieli na dwie symetryczne połowy płytki, podłużny rowek – **bruzda pośrodkowa języka** (*sulcus medianus linguae*); jest ona drogą, którą ślina spływa do gardła.
 
@@ -105,7 +105,7 @@ Mięśniówka języka składa się z bardzo delikatnych pęczków, między któr
 
 ### Mięśnie zewnętrzne – 3
 **Mięsień bródkowo-językowy** (*m. genioglossus*) jest gruby, mniej więcej czworokątny i ustawiony pionowo.
-@fig jezyk-miesnie-zewn | Mięśnie zewnętrzne języka w widoku z boku (żuchwa „prześwietlona”): bródkowo-językowy (*m. genioglossus*), gnykowo-językowy (*m. hyoglossus*) i rylcowo-językowy (*m. styloglossus*) z przyczepami; kadry u dołu pokazują, dokąd każdy z nich ciągnie język.
+@fig jezyk-miesnie-zewn | Mięśnie zewnętrzne języka z lewej strony: *m. genioglossus* (najgłębiej), *m. hyoglossus*, *m. styloglossus* (na wierzchu) i kierunek ich działania.
 
 Zaczyna się małym, trójkątnym ścięgnem na **górnym guzku kolca bródkowego żuchwy**. Stąd włókna rozchodzą się ku tyłowi i ku górze. Włókna dolne biegną ku tyłowi, równolegle do mięśnia bródkowo-gnykowego, i przyczepiają się do **trzonu kości gnykowej** i do **nagłośni**. Pozostałe promieniują wachlarzowato do **grzbietu języka** na całej jego długości, krzyżując się z włóknami mięśnia poprzecznego: przednie biegną prawie pionowo do końca języka, tylne poziomo, powyżej kości gnykowej, do nasady.
 
@@ -144,7 +144,7 @@ Czynność: oba mięśnie **pociągają język ku tyłowi i ku górze**. Razem z
 
 ### Mięśnie wewnętrzne – 4
 Mięśnie wewnętrzne zaczynają się i kończą w samym języku: na rozcięgnie, na przegrodzie albo na błonie śluzowej. Ich włókna biegną w **trzech zasadniczych kierunkach przestrzeni** – podłużnie, poprzecznie i pionowo – i krzyżując się, mogą dowolnie kształtować język. Mięśnie zewnętrzne po wejściu do języka tracą samodzielność i włączają się w jeden z tych trzech układów.
-@fig jezyk-miesnie-wewn | Przekrój czołowy trzonu języka: rozcięgno języka (*aponeurosis linguae*), niecałkowita przegroda języka (*septum linguae*) i cztery mięśnie wewnętrzne z kierunkami włókien – podłużny górny i dolny (przekroje włókien – kropki), poprzeczny (poziomo) i pionowy (pionowo) – wraz z ich czynnością i współdziałaniem.
+@fig jezyk-miesnie-wewn | Przekrój czołowy trzonu języka od przodu: cztery mięśnie wewnętrzne, rozcięgno (*aponeurosis linguae*) i niecałkowita przegroda (*septum linguae*).
 
 **Mięsień podłużny górny** (*m. longitudinalis superior*) zaczyna się i kończy na rozcięgnie języka. Jako jednolita, **nieparzysta** warstwa pokrywa całą górną powierzchnię języka, od wierzchołka do nasady i bocznie aż do brzegów. Z przodu jest najgrubszy, z tyłu najcieńszy. Krzyżują go włókna pionowe; przegroda języka go nie dosięga. **Skraca język.**
 

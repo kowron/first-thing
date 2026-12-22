@@ -1,0 +1,25 @@
+<div id="hub" class="start">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>@@KROPKI@@@@DEFS_WSPOLNE@@</defs></svg>
+  @@NIEBO@@
+  <div class="in">
+    <header>
+      <div class="ttl"><h1><span class="vh">Ciałko</span>@@NAPIS@@</h1><p class="wish">Wesołych Świąt</p></div>
+      @@GWIAZDA@@
+      <div class="hd"><p class="lead">Anatomia z Bochenka dla całego roku: pięć działów w kolejności zaliczeń. Dział otwiera się w swoim własnym wyglądzie, a pasek u góry wraca tutaj.</p>
+        <div class="lng" id="lng" role="group" aria-labelledby="lngL"><span class="lngL" id="lngL">Nazwy</span><span class="lsg"><button type="button" data-lang="la" aria-pressed="true">Łacina</button><button type="button" data-lang="en" aria-pressed="false">Angielski</button></span><small>Wybór obowiązuje we wszystkich działach.</small></div></div>
+    </header>
+    <ol class="grid" id="grid"></ol>
+  </div>
+  @@PEJZAZ@@
+  <div class="snow front" aria-hidden="true"></div>
+</div>
+@@NAKLADKI@@
+<div id="view" hidden>
+  <div id="bar"><button type="button" id="back" aria-label="Wróć do wyboru działu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Ciałko</button><b id="bt"></b></div>
+  <p id="load">Wczytuję…</p>
+  <iframe id="fr" title="Dział" allow="microphone; clipboard-write; fullscreen"></iframe>
+</div>
+
+<!-- Ilustracje działów: <template id="art-ID">, ID jak w tablicy D. Nowy dział bez ilustracji też zadziała.
+     Rysunki powstają w src/art_*.py; ruchome części to osobne <svg> (sp – iskry, tw – lampki, hb – serce). -->
+@@SZABLONY@@

@@ -94,7 +94,7 @@ Z dolnego brzegu podniebienia miękkiego, po obu stronach języczka, błona ślu
 Łuk tylny leży bardziej przyśrodkowo niż przedni. Między obu łukami, z każdej strony, jest wgłębienie; w jego dolnej części leży migdałek podniebienny, w górnej – szczelinowaty **dół nadmigdałkowy** (*fossa supratonsillaris*).
 
 ## Cieśń gardła (s. 30–31, 125)
-@fig ciesn-gardla | Widok przez szeroko otwarte usta przy języku przyciśniętym ku dołowi: cieśń gardła (*isthmus faucium*, żółty obrys) ogranicza od góry wolny brzeg podniebienia miękkiego z języczkiem (*uvula*), z boków łuk językowo-podniebienny (*arcus glossopalatinus*) i gardłowo-podniebienny (*arcus pharyngopalatinus*), od dołu nasada języka, a między łukami leży migdałek podniebienny (*tonsilla palatina*).
+@fig ciesn-gardla | Cieśń gardła (*isthmus faucium*) widziana przez otwarte usta: żółty obrys biegnie po brzegu podniebienia miękkiego, łukach i nasadzie języka.
 >! [Nazwy] T. III (wyd. 1955) nazywa przejście z jamy ustnej do gardła **cieśnią gardła** (*isthmus faucium*); w t. V i w pytaniach z bazy występuje ona jako **cieśń gardzieli**. To ten sam twór. Tętnicę twarzową t. III nazywa „szczękową zewnętrzną”, a tętnicę szczękową – „szczękową wewnętrzną”; w tekście są nazwy nowe (z t. V), a dawne w nawiasie.
 **Cieśń gardła** (*isthmus faucium*) to przestrzeń, przez którą jama ustna łączy się z gardłem – tylny otwór jamy ustnej, a zarazem środkowy z trzech otworów w przedniej ścianie gardła. Ograniczają ją:
 
@@ -140,7 +140,7 @@ T. V (s. 288–290) dodaje do tego drobne gałązki **tętnicy podniebiennej wst
 ## Mięśnie podniebienia miękkiego (s. 128–133)
 ### Układ
 Podniebienie miękkie ma **pięć mięśni z każdej strony**. Razem z mięśniami języka, gardła i niektórymi mięśniami szyi są one najważniejszym czynnikiem łykania i mowy, a ponadto działają na trąbkę słuchową, łączącą gardło z jamą bębenkową.
-@fig podniebienie-miesnie | Pięć mięśni podniebienia miękkiego widzianych od tyłu, od strony gardła: po lewej numery mięśni, po prawej strzałki kierunku ich działania; naprężacz (*m. tensor veli palatini*) owija ścięgnem haczyk skrzydłowy i kończy się w rozcięgnie podniebiennym, dźwigacz (*m. levator veli palatini*) łączy się z mięśniem strony przeciwnej.
+@fig podniebienie-miesnie | Mięśnie podniebienia miękkiego od strony gardła: po lewej naprężacz i łuk przedni, po prawej dźwigacz i łuk tylny; strzałki – kierunek działania.
 
 - **Dwa przychodzą z góry**, od podstawy czaszki: **naprężacz** i **dźwigacz podniebienia**. Zaczynają się obok siebie i u początku obejmują chrzęstną część trąbki słuchowej: naprężacz jej stronę przednio-boczną, dźwigacz – tylno-przyśrodkową. Naprężacz leży na zewnątrz od mięśniówki gardła, oddzielony od niej cienką blaszką łącznotkankową; dźwigacz wpukla się w nią.
 - **Dwa przychodzą z dołu**, w łukach podniebiennych: mięsień **językowo-podniebienny** i **gardłowo-podniebienny**.

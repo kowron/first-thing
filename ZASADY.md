@@ -87,9 +87,10 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 
 ## Plan publikacji Brzuszka i Ciałka (ustalenia użytkownika, 21.12.2026, wieczór)
 Z działów korzystają już inni, więc nowy wygląd ma się pojawić dopiero razem z rycinami, bez zapowiedzi. Publikować po dużych porcjach pracy (umownie co 8 skończonych agentów), nie po każdej zmianie.
-1. **Po serii 1 (19 agentów):** sama poprawiona merytoryka, nowe pytania „analogiczne” i poprawki techniczne. Bez nowego wystroju Brzuszka, bez nowej świątecznej strony wstępnej i bez nowych rycin, nawet jeśli są już gotowe.
+1. ✅ zrobione 22.12.2026 rano. **Po serii 1 (19 agentów):** sama poprawiona merytoryka, nowe pytania „analogiczne” i poprawki techniczne. Bez nowego wystroju Brzuszka, bez nowej świątecznej strony wstępnej i bez nowych rycin, nawet jeśli są już gotowe.
 2. **Po serii 2:** 40 starych rycin narysowanych od nowa + nowy wystrój Brzuszka (zwycięzca konkursu) + nowa strona wstępna Ciałka.
 3. **Po serii 3:** reszta nowych rycin (50).
+- Prywatny podgląd czterech wersji wystroju (A, B, C, D) i strony świątecznej: https://claude.ai/artifact/NdqUw9qFsfGtDiwNEBEamo (osobna strona, tylko dla użytkownika; nie udostępniać).
 - Podglądy nowego wyglądu pokazywać tylko użytkownikowi, prywatnie; do publicznego Ciałka nie trafiają przed serią 2.
 - `brzuszek/data` w repozytorium = ostatnia opublikowana wersja. Przy każdej publikacji zrobić mapę przeniesienia dopisków: `tools/dopiski_mapa.py brzuszek/data/notatka NOWE_NOTATKI nowa_mapa.json brzuszek/data/dopiski_mapa.json`.
 

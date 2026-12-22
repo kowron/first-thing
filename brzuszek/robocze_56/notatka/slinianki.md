@@ -4,7 +4,7 @@
 
 ## Gruczoły ślinowe – przegląd (s. 84)
 Do jamy ustnej uchodzi wiele gruczołów, zwanych **śliniankami** albo **gruczołami ślinowymi**; ich wydzielinę nazywa się śliną. Trzy pary są szczególnie duże: **ślinianki przyuszne**, **ślinianki podszczękowe**, czyli podżuchwowe, oraz **ślinianki podjęzykowe**. Leżą one poza ścianą jamy ustnej i łączą się z nią długimi przewodami. Przeciwstawia się im liczne **małe gruczoły ślinowe** – grudki zwykle nie większe od ziarna grochu, rozsiane w błonie śluzowej jamy ustnej.
-@fig slinianki-polozenie | Trzy duże ślinianki i ich przewody w widoku z boku (żuchwa „prześwietlona”): ślinianka przyuszna (*glandula parotis*) z przewodem przyuszniczym uchodzącym w przedsionku oraz ślinianka podszczękowa i podjęzykowa, zagięte wokół tylnego brzegu mięśnia żuchwowo-gnykowego, z ujściem na brodawce podjęzykowej.
+@fig slinianki-polozenie | Trzy duże ślinianki z lewego boku; niżej okno w żuchwie: podszczękowa i podjęzykowa jak leżące U wokół tylnego brzegu mięśnia żuchwowo-gnykowego.
 
 Małe gruczoły dzieli się według miejsca występowania:
 - **w przedsionku jamy ustnej** – gruczoły wargowe, policzkowe i trzonowe;
