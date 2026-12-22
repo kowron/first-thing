@@ -594,6 +594,8 @@ def check_wym(wy, warn, EN, has_en):
                     co['bz'] = 1
                 if c.get('fk'):
                     co['fk'] = 1
+                if c.get('ko'):
+                    co['ko'] = 1
                 co['items'] = norm
                 if c.get('note'):
                     co['note'] = str(c['note'])
