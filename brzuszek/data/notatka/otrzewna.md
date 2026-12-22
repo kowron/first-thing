@@ -33,6 +33,7 @@ Jeżeli narząd jest całkowicie objęty otrzewną, mówimy o położeniu **wewn
 Jeżeli otrzewna pokrywa tylko jedną powierzchnię narządu (jak w nerce) albo tylko część jego obwodu – od przodu i z boków (jak w okrężnicy wstępującej i zstępującej) – narząd nie ma krezki. Położenie takie nazywa się **zewnątrzotrzewnowym** (*situs extraperitonealis*) albo **zaotrzewnowym** (*situs retroperitonealis*). Narząd jest wtedy nieruchomy lub mało ruchomy.
 
 ### Położenie wtórnie zewnątrzotrzewnowe
+@fig narzady-otrzewna-mapa | Narządy od przodu w dwóch warstwach: wewnątrzotrzewnowe (turkus), pierwotnie (fiolet) i wtórnie zewnątrzotrzewnowe (żółte).
 Narząd położony pierwotnie wewnątrzotrzewnowo może to położenie utracić. Dzieje się tak, gdy narząd zawieszony na krezce – na przykład dwunastnica, okrężnica wstępująca albo zstępująca – w rozwoju osobniczym zmienia położenie, zbliża się razem z krezką do tylnej ściany brzucha i do niej przylega. Jego pokrycie surowicze zlepia się wtedy z otrzewną ścienną. Stykające się blaszki sklejają się, a zwrócone ku sobie warstwy nabłonka zanikają. Pozostaje tylko otrzewna trzewna na przedniej części obwodu narządu. Narząd uzyskuje w ten sposób **wtórnie położenie zewnątrzotrzewnowe** – takie, jakie inne narządy, np. nerki, nadnercza i moczowody, mają od samego początku, pierwotnie.
 
 To samo dzieje się z krezką. Jej powierzchnia tylna przylega do otrzewnej ściennej tylnej ściany brzucha i z nią się zrasta; powierzchnia przednia przejmuje wtedy rolę otrzewnej ściennej i staje się **wtórną otrzewną ścienną**. Przyrośnięta krezka nadal prowadzi naczynia i nerwy do jelita, tyle że wzdłuż tylnej ściany tułowia.
@@ -73,7 +74,7 @@ Na granicy płata prawego i lewego wątroby przyczepia się do jej powierzchni g
 
 **Okrężnica poprzeczna** jest zawieszona na **krezce okrężnicy poprzecznej** (*mesocolon transversum*). Nasada tej krezki biegnie poprzecznie, wznosząc się nieco w lewo, wzdłuż przedniego brzegu trzustki. Zgięcie okrężnicy lewe łączy z przeponą **więzadło przeponowo-okrężnicze** (*lig. phrenicocolicum*), na którym spoczywa dolny koniec śledziony. Więzadło to jest podporą śledziony i napina się, gdy jest ona powiększona.
 
-**Okrężnica esowata** jest objęta otrzewną i ma krezkę (*mesocolon sigmoideum*); zwykle nie ma jej tylko odcinek początkowy, długi na około 10 cm (s. 286). Linia jej przyczepu do tylnej ściany brzucha biegnie zygzakiem, krzyżując mięsień biodrowo-lędźwiowy, naczynia biodrowe wspólne lewe i lewy moczowód, i kończy się w linii pośrodkowej na granicy 2. i 3. kręgu krzyżowego, gdzie zaczyna się odbytnica.
+**Okrężnica esowata** jest objęta otrzewną i ma krezkę (*mesocolon sigmoideum*); zwykle nie ma jej tylko odcinek początkowy, długi na około 10 cm (s. 286). Linia jej przyczepu do tylnej ściany brzucha biegnie zygzakiem, krzyżując mięsień biodrowo-lędźwiowy, naczynia biodrowe wspólne lewe i lewy moczowód (wierzchołek zygzaka leży na wysokości wzgórka), i kończy się w linii pośrodkowej na granicy 2. i 3. kręgu krzyżowego, gdzie zaczyna się odbytnica.
 
 **Odbytnica** nie ma krezki i leży zaotrzewnowo; otrzewna pokrywa tylko górne odcinki jej powierzchni przedniej i bocznych (s. 289–290).
 
@@ -83,6 +84,7 @@ Na granicy płata prawego i lewego wątroby przyczepia się do jej powierzchni g
 Cała ruchoma część jelita cienkiego, od zgięcia dwunastniczo-jelitowego do ujścia do jelita grubego, jest zawieszona na wielkim zdwojeniu otrzewnej – **krezce jelita cienkiego** (*mesenterium*). Jej nasada (*radix mesenterii*) biegnie od 2. kręgu lędźwiowego po stronie lewej skośnie ku dołowi i na prawo, do prawego stawu krzyżowo-biodrowego, krzyżując od przodu wielkie naczynia (aortę i żyłę główną dolną). Między blaszkami krezki biegną naczynia i nerwy jelita. Długa krezka daje pętlom jelita znaczną swobodę ruchów.
 
 ### Krezki po ukończeniu rozwoju
+@fig przyczepy-krezek | Tylna ściana brzucha od przodu po wyjęciu jelit: nasady trzech krezek (*radix mesenterii*) i pola po przyrośniętej okrężnicy.
 Po ukończeniu rozwoju krezkę zachowują: żołądek, jelito czcze i kręte, okrężnica poprzeczna i okrężnica esowata. Dwunastnica (z wyjątkiem części górnej), okrężnica wstępująca i okrężnica zstępująca zwykle ją tracą i leżą wtórnie zaotrzewnowo. Jelito ślepe, choć zwykle w całości objęte otrzewną, i odbytnica, pokryta nią tylko częściowo, krezki nie mają.
 
 | Krezka | Nazwa łacińska |
@@ -112,6 +114,7 @@ W sieci mniejszej odróżnia się dwa więzadła. Podział według budowy tkanko
 @fig otrzewna-strzalkowy | Otrzewna na przekroju strzałkowym ciała kobiety, widok od lewej: ścienna, trzewna, sieci, krezki i torba sieciowa (*bursa omentalis*) za żołądkiem.
 
 ### Otwór sieciowy
+@fig torba-sieciowa | Torba sieciowa (*bursa omentalis*) na przekroju poprzecznym, widok od dołu: wejście między żyłą wrotną a żyłą główną dolną.
 **Otwór sieciowy** (*foramen epiploicum s. Winslowi*) leży za więzadłem wątrobno-dwunastniczym, czyli między dwiema największymi żyłami jamy brzusznej: żyłą wrotną z przodu i żyłą główną dolną z tyłu. Prowadzi do torby od strony prawej.
 
 | Ograniczenie | Co je tworzy |
@@ -182,6 +185,7 @@ Na wewnętrznej powierzchni przedniej ściany brzucha otrzewna ścienna układa 
 
 ### Przestrzeń zaotrzewnowa
 **Przestrzeń zaotrzewnowa** (*spatium retroperitoneale*) to okolica jamy brzusznej położona do przodu od kręgosłupa i po obu jego stronach, bezpośrednio ku tyłowi od otrzewnej. Wypełnia ją luźna tkanka łączna, w której leżą liczne narządy. Otrzewna pokrywa je tylko od przodu, tak że są przez nią widoczne i wyczuwalne. Od przodu ogranicza więc tę przestrzeń otrzewna ścienna tylnej ściany brzucha, od tyłu kręgosłup i mięśnie tylnej ściany; ku górze sięga pod przeponę, a ku dołowi przechodzi w tkankę łączną miednicy – **przestrzeń podotrzewnową miednicy** (*spatium subperitoneale pelvis*; t. IV, s. 179, 411, 423).
+@fig przestrzen-zaotrzewnowa | Przekrój na wysokości 2. kręgu lędźwiowego, od dołu: przestrzeń zaotrzewnowa (*spatium retroperitoneale*, żółta) między otrzewną a tylną ścianą.
 
 Po obu stronach kręgosłupa mięśnie lędźwiowo-udowe tworzą podłużne wyniosłości, które unoszą otrzewną do przodu. Wzdłuż górnej części prawej wyniosłości biegnie nasada krezki jelita cienkiego, a lewą wyniosłość krzyżuje u dołu nasada krezki okrężnicy esowatej.
 

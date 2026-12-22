@@ -139,6 +139,8 @@ Więzadła żołądka to fałdy otrzewnej, które łączą go z sąsiednimi narz
 | żołądkowo-śledzionowe (*lig. gastrolienale*) | trzon – wnęka śledziony | biegną w nim do krzywizny naczynia żołądkowo-sieciowe lewe |
 | żołądkowo-okrężnicze (*lig. gastrocolicum*) | pozostała część krzywizny większej – okrężnica poprzeczna | górny odcinek **sieci większej**, która zstępuje stąd ku dołowi |
 
+@fig zoladek-wiezadla | Cztery więzadła żołądka od przodu i przekrój poprzeczny: otrzewna obejmuje obie ściany, a pasma przy krzywiznach pozostają bez niej.
+
 ## Budowa ściany (s. 231–237)
 Ściana żołądka ma grubość około **2–3 mm**: jest cieńsza niż ściana przełyku, a grubsza niż ściana jelita. Składa się z trzech błon, licząc od wewnątrz: **błony śluzowej**, **błony mięśniowej** i **błony surowiczej**.
 
@@ -218,6 +220,7 @@ W ścianie żołądka wszystkie gałązki tętnicze leżą najpierw w tkance pod
 - ~ Dobre ukrwienie błony śluzowej jest warunkiem jej prawidłowej czynności; znaczne zmniejszenie dopływu krwi osłabia odporność nabłonka na trawiące działanie soku. Nie ustalono z pewnością, czy sieć tętnicza krzywizny mniejszej i ściany tylnej jest rzadsza niż w pozostałych częściach żołądka; sprawa ta zasługuje na uwagę, bo właśnie tam wrzody występują częściej.
 
 ### Pień trzewny (t. V, s. 374–379)
+@fig pien-trzewny | Pień trzewny (*truncus coeliacus*) od przodu, żołądek usunięty: trzy gałęzie – do żołądka, wątroby i śledziony – oraz ich odgałęzienia.
 **Pień trzewny** (*truncus coeliacus*) jest gruby i krótki: ma zwykle **15–20 mm** długości. Odchodzi z **przedniego obwodu aorty**, najczęściej na wysokości chrząstki między 12. kręgiem piersiowym a 1. lędźwiowym. Z trzech nieparzystych gałęzi trzewnych aorty brzusznej leży najwyżej, tuż poniżej tętnic przeponowych. Kieruje się do przodu, ku dołowi i w prawo, ku tyłowi od sieci mniejszej. Kończy się nad górnym brzegiem trzustki, gdzie dzieli się na trzy gałęzie. Zaopatrują one żołądek, dwunastnicę, wątrobę, trzustkę i śledzionę, a ponadto część brzuszną przełyku i pęcherzyk żółciowy.
 
 | Gałąź pnia trzewnego | Przebieg | Oddaje |

@@ -77,6 +77,7 @@ Ponieważ jajnik leży wewnątrzotrzewnowo, styka się z otoczeniem za pośredni
 
 ## Budowa jajnika (s. 319, 322–331)
 Na przekroju jajnika kobiety dojrzałej widać dwie części: luźniejszą część środkową – **rdzeń** (*medulla*) – i obejmującą go, bardziej zagęszczoną część obwodową – **korę** (*cortex*).
+@fig jajnik-przekroj | Jajnik wzdłuż, z boku: pęcherzyk pierwotny, wtórny i dojrzewający (*folliculus ovaricus vesiculosus*), jego pęknięcie, ciałko żółte (*corpus luteum*) i białawe (*corpus albicans*).
 
 Z zewnątrz jajnik pokrywa kostkowy nabłonek płciowy. Pod nim leży **błona biaława** (*tunica albuginea*), znacznie słabiej rozwinięta niż w jądrze; nadaje ona jajnikowi jego spoistość. Włókna jej warstwy głębokiej wnikają w korę i łączą się z łącznotkankowym **podścieliskiem jajnika** (*stroma ovarii*).
 

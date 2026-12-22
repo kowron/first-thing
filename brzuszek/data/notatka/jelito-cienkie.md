@@ -212,6 +212,7 @@ Każdy kosmek jest odrębną jednostką czynnościową. Ma własne włókna mię
 
 ## Naczynia jelita cienkiego (s. 264–265; t. V, s. 376–382)
 ### Dwunastnica
+@fig dwunastnica-tetnice | Tętnice dwunastnicy i głowy trzustki od przodu i od tyłu: łuk przedni i tylny łączą pień trzewny z tętnicą krezkową górną.
 Dwunastnicę zaopatrują dwa źródła, które spotykają się na jej wklęsłej stronie, przy głowie trzustki:
 
 - **tętnica trzustkowo-dwunastnicza górna** – gałąź tętnicy żołądkowo-dwunastniczej, odchodzącej od tętnicy wątrobowej wspólnej (w t. III: tętnica wątrobna), a więc z obszaru pnia trzewnego;

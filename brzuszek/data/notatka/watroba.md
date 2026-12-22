@@ -21,6 +21,7 @@ Wątroba utrwalona w zwłokach przypomina jajo skośnie ścięte od lewej strony
 
 ## Powierzchnia górna i brzeg przedni (s. 301–302)
 **Powierzchnia górna** (*facies superior*) jest wypukła, zwrócona ku górze i do przodu, i przylega do dolnej strony przepony. Nieco na prawo od linii pośrodkowej przyczepia się do niej **więzadło sierpowate wątroby**; jego przyczep oddziela większy **płat prawy** (*lobus dexter*) od znacznie mniejszego **płata lewego** (*lobus sinister*). Płat prawy wypełnia prawe sklepienie przepony. Płat lewy, stanowiący mniej więcej piątą część wątroby, sięga pod lewym sklepieniem przepony tylko do linii sutkowej.
+@fig watroba-przod | Wątroba od przodu i od góry: więzadło sierpowate oddziela duży płat prawy od małego lewego, a na brzegu przednim (*margo anterior*) są dwa wcięcia.
 
 W tylnej części powierzchni górnej, po obu stronach płaszczyzny pośrodkowej, leży spłaszczenie – **wycisk sercowy** (*impressio cardiaca*). Spoczywa tu na wątrobie serce, oddzielone od niej tylko przeponą i osierdziem.
 
@@ -45,6 +46,7 @@ Ramię prawe litery H leży 5–6 cm na prawo od lewego i składa się z dwóch 
 
 ## Wnęka wątroby (s. 303–304)
 **Wrota**, czyli **wnęka wątroby** (*porta s. hilus hepatis*), tworzą poprzeczne ramię litery H. Jest to głęboka, poprzeczna szczelina między płatem czworobocznym a ogoniastym. Sama wnęka nie ma otrzewnej. Do jej brzegów przyczepia się więzadło wątrobno-dwunastnicze, w którym biegną wszystkie twory wchodzące przez wnękę do wątroby i z niej wychodzące. Przyczep ten obejmuje wnękę podkowiasto od strony prawej, a w lewo i ku tyłowi przedłuża się, wzdłuż dołu przewodu żylnego, w przyczep więzadła wątrobno-żołądkowego.
+@fig wneka-twory | Wnęka i więzadło wątrobno-dwunastnicze od przodu: przewód wątrobowy (1), tętnica wątrobowa właściwa (2), żyła wrotna (3); niżej przekrój więzadła.
 
 Przez wnękę **wchodzi** żyła wrotna i tętnica wątrobowa właściwa, a **wychodzi** przewód wątrobowy. Żyła i tętnica dzielą się we wnęce na gałąź prawą i lewą, przewód zaś powstaje w niej z połączenia gałęzi prawej i lewej.
 
@@ -65,6 +67,7 @@ Płaszczyzna strzałkowa poprowadzona przez żyłę główną dolną i dno pęch
 
 ## Wyciski i powierzchnia tylna (s. 304–306)
 ### Wyciski
+@fig watroba-wyciski | Wyciski na powierzchni dolnej wątroby, widok od dołu: siedem odcisków sąsiednich narządów i guz sieciowy; przód u góry, strona prawa po lewej.
 Narządy, na których spoczywa wątroba, żłobią na jej powierzchni dolnej **wyciski** (*impressiones*). Odzwierciedlają one stosunki topograficzne i mają znaczenie praktyczne, bo przez pola styczne choroba może przechodzić z narządu na narząd.
 
 | Wycisk | Nazwa łacińska | Gdzie leży |
@@ -84,6 +87,7 @@ Na płacie lewym, między wyciskiem żołądkowym a dołem strzałkowym lewym, w
 
 ### Powierzchnia tylna
 **Powierzchnia tylna** (*facies posterior*) jest nierówna, mniej więcej trójkątna i należy prawie wyłącznie do płata prawego. Jest wypukła i nie ma otrzewnej: polem, które w najszerszym miejscu mierzy 7–8 cm, zrasta się z przeponą. Leży na niej dół żyły głównej, a nieco bocznie od niego wycisk nadnerczowy. Ograniczają ją przyczepy więzadła wieńcowego: od góry jego blaszka przednia, od dołu blaszka tylna.
+@fig watroba-tylna | Wątroba od tyłu: po prawej blaszki więzadła wieńcowego obejmują powierzchnię tylną (*facies posterior*) bez otrzewnej, po lewej leżą razem.
 
 ## Torebka i płaty (s. 306–307)
 ### Torebka Glissona
@@ -144,7 +148,7 @@ Po urodzeniu wątroba ma dwa krwiobiegi. **Obieg czynnościowy** (*vasa publica*
 ### Tętnica wątrobowa właściwa
 **Tętnica wątrobowa właściwa** (*a. hepatica propria*) jest gałęzią tętnicy wątrobowej wspólnej, jednej z trzech gałęzi pnia trzewnego (w t. III: tętnica trzewna). Druga gałąź końcowa tętnicy wątrobowej wspólnej, tętnica żołądkowo-dwunastnicza, kieruje się ku dołowi, a tętnica wątrobowa właściwa skręca ku górze; nie jest dłuższa niż 2–2,5 cm i po drodze oddaje tętnicę żołądkową prawą (t. V, s. 375–376). Biegnie w więzadle wątrobno-dwunastniczym do przodu od żyły wrotnej i przyśrodkowo od przewodu żółciowego wspólnego. W stosunku do wielkości narządu jest cienka (5–6 mm), a mimo to niezbędna: żyła wrotna nie może jej zastąpić.
 
-We wnęce dzieli się na dwie gałęzie. Gałąź lewa, krótsza, zaopatruje płat lewy, gałąź prawa, dłuższa – płat prawy i czworoboczny; płat ogoniasty otrzymuje osobną gałązkę, od gałęzi prawej albo z samego kąta podziału. Od gałęzi prawej odchodzi zazwyczaj tętnica pęcherzykowa (*a. cystica*). W miąższu gałązki tętnicy dzielą się na tętnice międzyzrazikowe (*aa. interlobulares*). Tętnice wątroby są tętnicami typu końcowego, czyli nie zespalają się ze sobą: zamknięcie jednej gałęzi może spowodować zawał i obumarcie jej obszaru (t. V, s. 379).
+We wnęce dzieli się na dwie gałęzie. Gałąź lewa, krótsza, zaopatruje płat lewy, gałąź prawa, dłuższa – płat prawy i czworoboczny; płat ogoniasty otrzymuje osobną gałązkę, od gałęzi prawej albo z samego kąta podziału. Od gałęzi prawej, zwykle dopiero po jej skrzyżowaniu z przewodem wątrobowym, odchodzi zazwyczaj tętnica pęcherzykowa (*a. cystica*); na szyjce pęcherzyka dzieli się ona na gałąź powierzchowną i głęboką (t. V, s. 376, 378). W miąższu gałązki tętnicy dzielą się na tętnice międzyzrazikowe (*aa. interlobulares*). Tętnice wątroby są tętnicami typu końcowego, czyli nie zespalają się ze sobą: zamknięcie jednej gałęzi może spowodować zawał i obumarcie jej obszaru (t. V, s. 379).
 
 ### Żyła wrotna
 **Żyła wrotna** (*v. portae*) ma 15–20 mm średnicy i doprowadza do wątroby znacznie więcej krwi niż tętnica. Powstaje ku tyłowi od głowy trzustki – według t. V (s. 537) za jej szyjką, na granicy głowy i trzonu – z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej; ta ostatnia często uchodzi już do jednej z dwóch poprzednich, najczęściej do śledzionowej (t. V, s. 539). Pień ma około 8–10 cm długości. Krzyżuje tylną powierzchnię części górnej dwunastnicy, biegnie w więzadle wątrobno-dwunastniczym, za przewodem żółciowym wspólnym i tętnicą wątrobową właściwą, i we wnęce dzieli się na gałąź prawą i lewą.

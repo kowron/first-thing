@@ -1,2 +1,0 @@
-- 1/3 odbytnica-tetnice: GOTOWA (ryc/seria3, skrypt ryc/src/odbytnica-tetnice.py, pomocnik _T02_wspolne.py: drzewo3 = naczynia bez szwów z cieniejącym obrysem). Dalej: odbytnica-zyly.
-- 2/3 odbytnica-zyly: GOTOWA (ryc/seria3, skrypt ryc/src/odbytnica-zyly.py; splot() = sieć żylna wzdłuż linii, grono() = kłębek żylny; zbliżenia: _T02_kadr.py). Dalej: przelyk-zespolenie.

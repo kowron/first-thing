@@ -66,6 +66,7 @@ Skośnie przebiegający moczowód unosi błonę śluzową pęcherza w fałdzik. 
 
 ## Położenie i ściana moczowodu (s. 212–216)
 Na całej długości moczowód leży zaotrzewnowo.
+@fig moczowod-przebieg | Moczowód (*ureter*) od przodu: za naczyniami jądrowymi, przed biodrowymi; niżej, od przodu, skrzyżowanie z nasieniowodem albo tętnicą maciczną.
 
 ### Część brzuszna
 Część brzuszna leży na mięśniu lędźwiowo-udowym i jego powięzi. Krzyżuje wyrostki żebrowe 3., 4. i 5. kręgu lędźwiowego około 1,5 cm od ich wierzchołków, ale bezpośrednio na nich nie leży, bo oddziela ją od nich ten mięsień. Z otrzewną ścienną jest sklejona tak silnie, że przy jej odpreparowaniu odchodzi razem z nią. Mniej więcej na wysokości 4. kręgu lędźwiowego moczowód krzyżują pod ostrym kątem **naczynia jądrowe lub jajnikowe**, biegnące do przodu od niego. Niżej spoczywa na części bocznej kości krzyżowej. Przy wejściu do miednicy małej, około 3 cm od wzgórka kości krzyżowej, moczowód przechodzi **do przodu od naczyń biodrowych**: lewy krzyżuje naczynia biodrowe wspólne w pobliżu ich podziału, prawy – często już naczynia biodrowe zewnętrzne.
@@ -165,6 +166,7 @@ Grubość ściany zależy od stanu pęcherza: w silnym skurczu, przy całkowitym
 
 ### Błona mięśniowa
 Mięśniówka gładka ściany pęcherza układa się w pasma połączone siatkowato. Mimo to odróżnia się w niej trzy warstwy o przeważającym kierunku włókien: **zewnętrzną podłużną**, **środkową okrężną** i **wewnętrzną podłużną**. Warstw tych nie można od siebie oddzielić, bo pasma przechodzą z jednej do drugiej: podłużne pasma zewnętrzne, zstępując ze szczytu, wnikają w głąb ściany i łączą się z okrężnymi, a od okrężnych odgałęziają się podłużne pasma wewnętrzne. Cały ich przebieg jest esowaty. Warstwa zewnętrzna jest najwyraźniejsza z przodu i z tyłu; na szczycie jej pęczki przedłużają się w więzadło pępkowe pośrodkowe. Warstwa wewnętrzna jest szczególnie cienka i rozchodzi się ku górze z trójkąta pęcherzowego.
+@fig pecherz-miesniowka | Mięśniówka pęcherza od przodu: trzy warstwy wypieracza, mięsień trójkąta (*m. trigonalis*) i dwa zwieracze; niżej zatrzymanie i oddanie moczu.
 
 Cała ta mięśniówka tworzy **wypieracz moczu**, czyli **wypieracz pęcherza** (*m. detrusor urinae s. vesicae*). Obejmuje ona pęcherz ze wszystkich stron i jej skurcz, przy współdziałaniu mięśni brzucha, może całkowicie opróżnić pęcherz. Niektórzy autorzy nazwę wypieracza ograniczają do zewnętrznej warstwy podłużnej.
 
@@ -266,6 +268,7 @@ Naczynia cewki są te same, co naczynia prącia. Tętnice są gałęziami **tęt
 
 ### Przebieg i części
 Cewka zaczyna się w ścianie pęcherza **ujściem wewnętrznym**, biegnie w tym samym kierunku co pochwa – od tyłu i góry ku przodowi i dołowi, prawie prosto – razem z pochwą przebija przeponę moczowo-płciową i kończy się **ujściem zewnętrznym** w przedsionku pochwy.
+@fig cewka-zenska | Cewka moczowa żeńska w przekroju pośrodkowym (przód po lewej): cztery części, dwa zwieracze i miejsca mocnego zamknięcia (1, 2); niżej przedsionek od dołu.
 
 Odróżnia się w niej **część śródścienną** (*pars intramuralis*), **część miedniczną**, czyli nadprzeponową (*pars pelvina s. supradiaphragmatica*) – najdłuższą, **część przeponową** (*pars diaphragmatica*) i bardzo krótką, leżącą już poza miednicą **część podprzeponową** (*pars subdiaphragmatica*). Część miedniczna przylega do przedniej ściany pochwy: jej górny odcinek, długości około 1 cm, łączy się z pochwą luźno, a dolny jest z nią ściśle spojony.
 

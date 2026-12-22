@@ -31,6 +31,7 @@ Jądro wraz z najądrzem waży około 20–30 g. Jego wysokość, mierzona od ko
 
 ### Położenie
 Oba jądra leżą razem z najądrzami w dolnej części **moszny** (*scrotum*). Długa oś jądra nie biegnie ściśle pionowo, lecz skośnie: z góry i nieco od przodu ku dołowi i nieco ku tyłowi. Koniec górny, przykryty głową najądrza, pochyla się więc trochę do przodu, a koniec dolny ku tyłowi. Brzeg przedni, wolny, zwraca się do przodu i nieco przyśrodkowo, a brzeg tylny – ku tyłowi i nieco bocznie; tym samym powierzchnia przyśrodkowa patrzy też trochę ku tyłowi, a boczna trochę do przodu. Jądro lewe leży zwykle nieco niżej niż prawe, dzięki czemu oba lepiej układają się między udami.
+@fig jadro-z-zewnatrz | Lewe jądro i najądrze od strony bocznej w otwartej osłonce pochwowej; niżej przekrój poprzeczny z zatoką najądrza i krezką jądra (*mesorchium*).
 
 Prawie cała powierzchnia jądra jest wolna i gładka. Tylko koniec górny i brzeg tylny łączą się z najądrzem; do brzegu tylnego dochodzą też naczynia i nerwy, objęte fałdem błony surowiczej – **krezką jądra** (*mesorchium*).
 
@@ -80,17 +81,18 @@ Główne naczynia gruczołów płciowych zaczynają się tam, gdzie gruczoły te
 
 Tom V podaje jej drogę dokładniej. Tętnica jądrowa wychodzi pod ostrym kątem z przedniego obwodu aorty brzusznej, poniżej tętnic nerkowych, na wysokości II, rzadziej III kręgu lędźwiowego. Biegnie zaotrzewnowo ku dołowi i bocznie. Prawa leży do przodu od żyły głównej dolnej i ku tyłowi od części dolnej dwunastnicy, lewa – ku tyłowi od górnego odcinka okrężnicy esowatej. Moczowód leży najpierw bocznie od tętnicy, a po skrzyżowaniu przyśrodkowo od niej. Niżej tętnica krzyżuje od przodu tętnicę biodrową zewnętrzną i dochodzi do pierścienia pachwinowego głębokiego. W kanale pachwinowym i w mosznie otacza ją splot wiciowaty.
 
-Tętnica jądrowa oddaje gałązki do głowy najądrza, a na brzegu tylnym jądra przechodzi przez błonę białawą do śródjądrza i dalej do przegródek. Z przegródek gałązki wychodzą pod błonę białawą i tworzą tam sieć dużych, wężowato biegnących naczyń (warstwa naczyniowa), z której drobne gałązki końcowe zaopatrują cewki.
+U górnego końca jądra tętnica jądrowa dzieli się na kilka gałęzi (t. V, s. 372): dwie lub trzy towarzyszą nasieniowodowi i zaopatrują najądrze, a pozostałe na brzegu tylnym jądra przechodzą przez błonę białawą do śródjądrza i dalej do przegródek. Z przegródek gałązki wychodzą pod błonę białawą i tworzą tam sieć dużych, wężowato biegnących naczyń (warstwa naczyniowa), z której drobne gałązki końcowe zaopatrują cewki.
 
 Z tętnicą jądrową zespalają się dwa słabsze naczynia:
 
 - **tętnica nasieniowodu** (*a. ductus deferentis*) – od tętnicy biodrowej wewnętrznej, często od jej gałęzi: tętnicy pępkowej albo pęcherzowej dolnej; biegnie wzdłuż nasieniowodu do głowy najądrza (dokładniej – niżej, w części „Naczynia nasieniowodu”);
-- **tętnica dźwigacza jądra** (*a. cremasterica*) – od tętnicy nabrzusznej dolnej, gałęzi tętnicy biodrowej zewnętrznej; zaczyna się w pobliżu pierścienia pachwinowego głębokiego, towarzyszy powrózkowi nasiennemu i zaopatruje głównie dźwigacz i osłonki jądra.
+- **tętnica dźwigacza jądra** (*a. cremasterica*) – od tętnicy nabrzusznej dolnej, gałęzi tętnicy biodrowej zewnętrznej; zaczyna się w pobliżu pierścienia pachwinowego głębokiego, wchodzi do kanału pachwinowego przez ten pierścień albo przebijając tylną ścianę kanału (t. V, s. 416), towarzyszy powrózkowi nasiennemu i zaopatruje głównie dźwigacz i osłonki jądra.
 
 - ~ Dzięki tym zespoleniom uszkodzenie tętnicy jądrowej nie zawsze prowadzi do zaniku jądra; miąższ jest jednak wrażliwy i podwiązanie tej tętnicy w czasie operacji jest niebezpieczne.
 - ~ Uwaga na niezgodność w samej książce: w opisie powrózka nasiennego (s. 278) Bochenek pisze, że tętnice jądra, najądrza i nasieniowodu nie zespalają się z tętnicami osłonek. Przy naczyniach jądra (s. 251), nasieniowodu (s. 263) i w tomie V (s. 372, 417) podaje jednak zespolenie z tętnicą dźwigacza jądra.
 
 ### Żyły
+@fig jadro-naczynia | Naczynia jądra od przodu: po prawej trzy tętnice, po lewej splot wiciowaty (*plexus pampiniformis*); żółte kółka – różne ujścia żył jądrowych.
 Żyły towarzyszą tętnicom. Wychodzą z jądra przez śródjądrze, przyjmują żyły najądrza i tworzą bardzo obfity **splot wiciowaty** (*plexus pampiniformis*). Splot ten jest największym składnikiem powrózka nasiennego i razem z nim przechodzi przez kanał pachwinowy. Po wyjściu z kanału powstaje z niego **żyła jądrowa** (*v. testicularis*), najpierw zwykle podwójna, wyżej pojedyncza; towarzyszy ona tętnicy jądrowej w przestrzeni zaotrzewnowej. Żyła jądrowa prawa uchodzi skośnie do żyły głównej dolnej, lewa – pod kątem prostym do żyły nerkowej lewej i dopiero przez nią do żyły głównej dolnej. Żyły jądra zespalają się z żyłami dźwigacza jądra, które zbierają krew z osłonek.
 
 - ~ Żyły splotu wiciowatego nie mają zastawek; dopiero u ujścia żyły jądrowej często leży jedna (t. V). W zastoju krwi splot może się silnie poszerzyć – żylaki powrózka nasiennego (*varicocele*). Zdarzają się one częściej po stronie lewej; tłumaczy się to gorszymi warunkami odpływu, bo krew z lewego jądra nie wpływa wprost do żyły głównej dolnej, lecz najpierw, pod kątem prostym, do żyły nerkowej lewej.
@@ -135,6 +137,7 @@ Najądrze zaopatrują te same tętnice i żyły co jądro.
 **Nasieniowód** (*ductus deferens*) jest przedłużeniem przewodu najądrza. W czasie wytrysku z dużą szybkością przeprowadza nasienie do cewki moczowej. Wyprostowany ma 50–60 cm, ale jego początkowy odcinek jest kręty, więc droga, którą przebywa, wynosi mniej więcej 2/3 tej długości. Jest przewodem walcowatym, grubości około 3 mm, o świetle szerokości tylko 0,5 mm. Ściana jest więc bardzo gruba w stosunku do światła i dlatego nasieniowód jest twardy. Dzięki temu łatwo go odróżnić dotykiem od innych tworów powrózka nasiennego: chwytając powrózek kciukiem i palcem wskazującym u wyjścia z kanału pachwinowego, wyraźnie wyczuwa się twardy nasieniowód.
 
 ### Części i zgięcia
+@fig nasieniowod-przebieg | Przebieg nasieniowodu (*ductus deferens*) w prawej połowie miednicy, widok od strony przyśrodkowej: cztery części i trzy zgięcia.
 W przebiegu nasieniowodu odróżnia się cztery części i trzy zgięcia.
 
 | Część | Nazwa łacińska | Przebieg |
@@ -173,6 +176,7 @@ Obie bańki leżą na dnie pęcherza, między nim a odbytnicą, przyśrodkowo od
 
 ### Przewód wytryskowy
 U dolnego końca bańki dochodzi do niej przewód wydalający pęcherzyka nasiennego. Od tego miejsca droga nasienia nazywa się **przewodem wytryskowym** (*ductus ejaculatorius*). Przewód wytryskowy ma 2 cm długości. Wchodzi w gruczoł krokowy przez poprzeczną rynienkę w tylnej części jego podstawy i przenika przez jego tylno-górną część, kierując się ku dołowi i do przodu. Jego światło jest w porównaniu z bańką wąskie: na początku ma 1 mm, a ku ujściu zwęża się do 0,2 mm. Klinowaty kawałek gruczołu między przewodami wytryskowymi a cewką to **cieśń gruczołu krokowego** (*isthmus prostatae*), czyli płat środkowy.
+@fig nasieniowod-banka | Bańki nasieniowodów i pęcherzyki nasienne od tyłu; niżej wzgórek nasienny (*colliculus seminalis*) z ujściami przewodów wytryskowych.
 
 Prawy i lewy przewód wytryskowy leżą tuż obok siebie. U końca obejmują nieparzysty, ślepy, szczelinowaty woreczek głębokości do 1 cm – **łagiewkę sterczową** (*utriculus prostaticus*) – i każdy z nich uchodzi drobną szczelinką na **wzgórku nasiennym** (*colliculus seminalis*). Wzgórek jest wyniosłością błony śluzowej na tylnej ścianie części sterczowej cewki moczowej, w połowie długości tej części. Ujście prawe i lewe leżą po bokach, a między nimi otwiera się łagiewka.
 
@@ -202,6 +206,7 @@ Tętnice pęcherzyków pochodzą z tętnicy pęcherzowej dolnej, tętnicy nasien
 
 ## Zstępowanie jądra (s. 172, 234, 237, 242–243, 250, 271–274)
 Jądro powstaje wysoko na tylnej ścianie jamy brzusznej, a ostatecznie leży w mosznie. Ta wędrówka tłumaczy długi przebieg naczyń jądrowych, przebieg nasieniowodu i układ wszystkich osłonek.
+@fig jadro-zstepowanie | Zstępowanie jądra w przekroju przednio-tylnym: jądro schodzi za otrzewną, wzdłuż wyrostka pochwowego (*processus vaginalis peritonei*).
 
 W 2. miesiącu życia zarodka jądro ma kształt wrzecionowaty: górny koniec sięga do 6. kręgu piersiowego, dolny do okolicy krzyżowej. Leży w fałdzie otrzewnej, a od pranercza – przejściowej nerki zarodka, z której kanalików i przewodu powstają najądrze i nasieniowód – oddziela je krezka jądra (*mesorchium*). W 3. miesiącu górny i dolny odcinek jądra zanikają, jądro skraca się więc i przyjmuje kształt elipsoidalny, a ponieważ tylna ściana jamy brzusznej szybko rośnie, przemieszcza się biernie ku dołowi. Jest to **zstępowanie wewnętrzne**.
 

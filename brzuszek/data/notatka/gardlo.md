@@ -65,6 +65,7 @@ Błona śluzowa wyściela gardło na całej długości i jest przedłużeniem b�
 
 ### Część nosowa – ujście gardłowe trąbki słuchowej
 W bocznej ścianie części nosowej leży **ujście gardłowe trąbki słuchowej** (*ostium pharyngeum tubae auditivae s. Eustachii*). Ma kształt wydłużonego trójkąta, długości około 6 mm, i prowadzi do trąbki słuchowej. Leży na wysokości **tylnego końca małżowiny nosowej dolnej**; u dorosłego około 1 cm powyżej podniebienia (u płodu poniżej, u noworodka na jego poziomie). Widać je w badaniu wziernikiem od tyłu (*rhinoscopia posterior*), a zagiętym zgłębnikiem wprowadzonym przez przewód nosowy dolny można je sondować.
+@fig ujscie-trabki | Boczna ściana części nosowej gardła od środka: ujście trąbki słuchowej i trzy jego ograniczenia; za wałem (*torus tubarius*) zachyłek gardłowy.
 
 Ujście od przodu, od góry i od tyłu obejmuje podkowiasta wyniosłość błony śluzowej. Ograniczenia ujścia:
 
@@ -99,6 +100,7 @@ Migdałki podniebienne, językowy, gardłowy i trąbkowe układają się w **nie
 Błona śluzowa ściany bocznej i tylnej części ustnej jest **gładka**. Ścianą przednią jest tylne ujście jamy ustnej – **cieśń gardła**.
 
 ### Część krtaniowa
+@fig gardlo-od-tylu | Gardło otwarte od tyłu: nozdrza tylne, cieśń gardła i wejście do krtani (*aditus laryngis*); obok niego zachyłki gruszkowate, którymi schodzi kęs.
 W przedniej ścianie części krtaniowej leży **wejście do krtani** (*aditus laryngis*). Ograniczają je:
 
 - **od przodu i od góry** – brzeg górny nagłośni;
@@ -154,6 +156,7 @@ Włókna zwieraczy rozchodzą się od przyczepów wachlarzowato ku tyłowi, wię
 Są **trzy pary zwieraczy**, ułożone **dachówkowato**: dolny częściowo przykrywa środkowy, a środkowy – górny. Ściana gardła staje się więc ku dołowi coraz mocniejsza, a zwieranie jest najsilniejsze u dołu.
 
 ### Zwieracz gardła dolny
+@fig gardlo-zwieracze-bok | Zwieracze gardła z lewej strony: osiem części, ich początki od czaszki po krtań i wspólny koniec na szwie gardła (*raphe pharyngis*).
 **Zwieracz gardła dolny** (*m. constrictor pharyngis inferior s. m. laryngopharyngeus*) ma kształt trapezu. Sięga najniżej ze wszystkich zwieraczy i leży najbardziej powierzchownie. Zaczyna się na **krtani** dwiema częściami:
 
 - **mięsień tarczowo-gardłowy** (*m. thyreopharyngeus*) – część górna, większa; od kresy skośnej chrząstki tarczowatej; owija się dokoła tylnego brzegu tej chrząstki, zachodzi na zwieracz środkowy i sięga ku górze nieco powyżej poziomu kątów żuchwy;
@@ -257,6 +260,7 @@ Najważniejsze jest sąsiedztwo ścian bocznych z wielkimi naczyniami szyi. Ogó
 
 ## Naczynia gardła (s. 154; t. V, s. 286, 290–292, 299, 313–314, 485)
 ### Tętnice
+@fig gardlo-tetnice | Tętnice gardła i podniebienia z lewej strony: główna gardłowa wstępująca (*a. pharyngea ascendens*), dwie podniebienne i tarczowa dolna.
 **Główną tętnicą gardła jest tętnica gardłowa wstępująca** (*a. pharyngea ascendens*). Odchodzi ona od tętnicy szyjnej zewnętrznej w kierunku przyśrodkowym, mniej więcej na poziomie początku tętnicy językowej. Biegnie najpierw między tętnicą szyjną zewnętrzną a wewnętrzną, potem między wewnętrzną a boczną ścianą gardła, ku górze do podstawy czaszki; oddaje 3–4 gałęzie gardłowe (*rami pharyngei*), częściowo wstępujące, częściowo zstępujące. Do górnej części gardła dochodzą ponadto gałązki **tętnicy podniebiennej wstępującej** (*a. palatina ascendens*) i **tętnicy podniebiennej zstępującej** (*a. palatina descendens*). Wszystkie trzy należą do obszaru tętnicy szyjnej zewnętrznej. Do dolnej części gardła dochodzą jeszcze gałązki **tętnicy tarczowej dolnej** (*a. thyreoidea inferior*), która pochodzi z obszaru tętnicy podobojczykowej – jest główną gałęzią pnia tarczowo-szyjnego.
 
 | Tętnica | Skąd pochodzi | Część gardła |

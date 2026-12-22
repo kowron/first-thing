@@ -123,6 +123,7 @@ Inaczej niż dwie poprzednie ślinianka podjęzykowa nie ma mocnej torebki; obej
 | koniec przedni | sięga do kolca bródkowego żuchwy; tu ślinianka prawa i lewa mogą się stykać |
 
 ### Przewody
+@fig okolica-podjezykowa | Dno jamy ustnej pod uniesionym językiem: po lewej fałd (*plica sublingualis*) i brodawka, po prawej bez błony śluzowej ślinianka podjęzykowa i przewody.
 - **Przewody podjęzykowe mniejsze** (*ductus sublinguales minores s. Rivini*) – krótkie; uchodzą z gruczołów mniejszych wzdłuż wolnego brzegu fałdu podjęzykowego.
 - **Przewód podjęzykowy większy** (*ductus sublingualis major s. Bartholini*), czyli przewód Bartholina – jeden, z gruczołu głównego; uchodzi wspólnie z przewodem ślinianki podszczękowej albo tuż obok niego na brodawce podjęzykowej.
 

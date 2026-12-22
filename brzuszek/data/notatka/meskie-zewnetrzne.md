@@ -76,6 +76,7 @@ Wskutek zstąpienia jądra nasieniowód zmienił położenie i łukiem opuścił
 W przebiegu powrózka odróżnia się odcinek pachwinowy, położony w kanale pachwinowym, i odcinek mosznowy, czyli podskórny, położony w worku mosznowym. W kanale pachwinowym powrózek stopniowo traci osłonki, bo kolejne z nich przechodzą tam w te warstwy ściany brzucha, których są przedłużeniem. Ma grubość małego palca i 15–20 cm długości, zależnie od położenia jądra. Daje się wymacać przez skórę moszny, a w nim przede wszystkim twardy nasieniowód.
 
 ### Skład
+@fig powrozek-przekroj | Lewy powrózek nasienny (*funiculus spermaticus*) na przekroju, widok od góry: z przodu tętnica jądrowa wśród żył splotu, z tyłu nasieniowód, wokół osłonki.
 **Część tylna** powrózka zawiera:
 
 - **nasieniowód** (*ductus deferens*) – najważniejszy składnik;

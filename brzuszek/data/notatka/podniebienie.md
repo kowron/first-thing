@@ -7,6 +7,7 @@
 
 ### Przepona jamy ustnej
 Podstawą dna jamy ustnej są oba **mięśnie żuchwowo-gnykowe**, które razem tworzą **przeponę jamy ustnej** (*diaphragma oris*). Przepona sięga ku tyłowi do zębów mądrości i do przedniego brzegu mięśnia skrzydłowego wewnętrznego.
+@fig dno-jamy-ustnej | Dno jamy ustnej w przekroju czołowym: przepona (*diaphragma oris*) z obu mięśni żuchwowo-gnykowych, nad nią ślinianka podjęzykowa, pod nią podszczękowa.
 
 Środkowa część przepony jest wzmocniona dalszymi warstwami mięśni – od dołu i od góry:
 
@@ -39,6 +40,7 @@ Kostną podstawę podniebienia twardego tworzą **wyrostki podniebienne szczęk*
 
 ### Błona śluzowa
 Kostne podłoże pokrywa błona śluzowa, która ku przodowi i bocznie przechodzi w dziąsła, a ku tyłowi w błonę śluzową podniebienia miękkiego. Jest bladoróżowa, twarda, oporna i gruba (w części przedniej do 1 cm i więcej, w części przyśrodkowej cienka). Jest **ściśle i nieprzesuwalnie złączona z okostną**, dzięki czemu tworzy pokrywę odporną na ucisk języka i kęsów. Wytwarza trzy twory:
+@fig podniebienie-od-dolu | Podniebienie od dołu: po lewej kość, otwory i tętnice po zdjęciu błony śluzowej, po prawej jej rzeźba i okienko na gruczoły; niżej warstwy.
 
 **Brodawka przysieczna** (*papilla incisiva*) to małe wzniesienie w linii pośrodkowej, ku tyłowi od siekaczy przyśrodkowych, położone na otworze przysiecznym podniebienia kostnego. Na niej albo obok niej uchodzą dwa delikatne, często niedrożne przewody przysieczne (*ductus incisivi*), które biegną przez kanał przysieczny ku górze, do jamy nosowej.
 
@@ -208,7 +210,7 @@ Najkrócej: naprężacz i dźwigacz przychodzą od podstawy czaszki, więc **pod
 ### Tętnice
 Tętnice podniebienia pochodzą z trzech źródeł:
 
-1. **Tętnica podniebienna zstępująca** (*a. palatina descendens*) – gałąź tętnicy szczękowej (w t. III: szczękowej wewnętrznej). Jako **tętnica podniebienna większa** (*a. palatina major*) przechodzi przez otwór podniebienny większy do **podniebienia twardego**; jej gałęzie biegną w rowkach podniebiennych, otoczone tkanką gruczołową. Mniejsze gałązki przez otwory podniebienne mniejsze dochodzą do **podniebienia miękkiego** jako **tętnice podniebienne mniejsze** (*aa. palatinae minores*).
+1. **Tętnica podniebienna zstępująca** (*a. palatina descendens*) – gałąź tętnicy szczękowej (w t. III: szczękowej wewnętrznej). Jako **tętnica podniebienna większa** (*a. palatina major*) przechodzi przez otwór podniebienny większy do **podniebienia twardego**; jej gałęzie biegną w rowkach podniebiennych, otoczone tkanką gruczołową. Mniejsze gałązki przez otwory podniebienne mniejsze dochodzą do **podniebienia miękkiego** jako **tętnice podniebienne mniejsze** (*aa. palatinae minores*); zespalają się one z gałązkami tętnicy podniebiennej wstępującej. Tętnica podniebienna większa ściśle przylega do okostnej, zaopatruje też dziąsła, a jedna z jej gałązek przez kanał przysieczny zespala się z tętnicą nosową tylną przegrody (t. V, s. 299).
 2. **Tętnica podniebienna wstępująca** (*a. palatina ascendens*) – gałąź tętnicy twarzowej (w t. III: szczękowej zewnętrznej); biegnie na zwieraczu gardła górnym i zaopatruje mięśnie i błonę śluzową podniebienia miękkiego; jej gałązki zespalają się z gałązkami poprzedniej.
 3. **Tętnica gardłowa wstępująca** (*a. pharyngea ascendens*) – gałąź tętnicy szyjnej zewnętrznej; wysyła parę gałązek do łuku gardłowo-podniebiennego.
 

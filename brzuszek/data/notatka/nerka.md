@@ -56,6 +56,7 @@ Warstwę zewnętrzną tworzy **błona włóknista** (*tunica fibrosa*), zbudowan
 
 ### Powięź nerkowa
 **Powięź nerkowa** (*fascia renalis*) jest błoniastą osłonką, która obejmuje torebkę tłuszczową. Ma dwie blaszki.
+@fig nerka-worek | Worek powięziowy prawej nerki w przekroju strzałkowym: blaszki powięzi (*fascia renalis*) łączą się nad nadnerczem, a u dołu pozostają otwarte.
 
 **Blaszka przednia** (*lamina anterior*), czyli powięź przednerkowa (*fascia prerenalis*), jest łącznotkankowym podłożem otrzewnej albo narządów zaotrzewnowych przylegających do nerki. **Blaszka tylna** (*lamina posterior*), czyli powięź zanerkowa (*fascia retrorenalis*), jest oddzielona od powięzi mięśni tylnej ściany brzucha cienką warstwą tkanki łącznej, często zawierającą tłuszcz.
 
@@ -182,6 +183,7 @@ Przez obie nerki przepływa na dobę około 500–600 litrów krwi. Właściwym 
 ## Naczynia nerki (s. 203–204; t. V, s. 369–371)
 ### Tętnice
 Krew dopływa do nerki bezpośrednio z aorty brzusznej **tętnicą nerkową** (*a. renalis*). Jest to naczynie bardzo grube (6–8 mm) w stosunku do wielkości narządu. Tętnica prawa jest o około 1 cm dłuższa od lewej. Po drodze tętnica nerkowa oddaje drobne gałązki do nadnercza, moczowodu i torebki tłuszczowej.
+@fig nerka-tetnice | Tętnice nerki: od tętnicy nerkowej (*a. renalis*) do kłębka i rdzenia; A – tętniczki Ludwiga, B i C – tętniczki proste właściwe i rzekome.
 
 Według t. V tętnice nerkowe odchodzą z bocznego obwodu aorty, 1–2 cm poniżej tętnicy krezkowej górnej, prawie pod kątem prostym. Każda biegnie na odnodze przepony, a potem na mięśniu lędźwiowo-udowym. Prawa leży za żyłą główną dolną, żyłą nerkową prawą, głową trzustki i częścią zstępującą dwunastnicy, lewa – za żyłą nerkową lewą i trzonem trzustki. Gałęzie boczne tętnicy nerkowej to:
 

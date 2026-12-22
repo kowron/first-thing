@@ -36,6 +36,7 @@ Jama ustna właściwa jest częścią starszą w rozwoju rodowym: pierwotnie si�
 
 ## Przedsionek jamy ustnej (s. 31–33)
 Przedsionek ogranicza od zewnątrz błona śluzowa warg (z przodu) i policzków (z boków), a od wewnątrz wyrostki zębodołowe szczęk i część zębodołowa żuchwy, pokryte dziąsłami, razem z zębami. U góry i u dołu błona śluzowa warg i policzków zagina się rynienkowato i przechodzi w błonę śluzową dziąseł. To zagięcie nazywa się **sklepieniem przedsionka górnym i dolnym** (*fornix vestibuli superior et inferior*).
+@fig przedsionek-przod | Przedsionek (*vestibulum oris*) od przodu, szczęki zwarte, wargi odchylone: sklepienia (żółte), wędzidełka warg i brodawka ślinowa górna.
 
 W płaszczyźnie pośrodkowej leżą strzałkowo ustawione fałdy błony śluzowej – **wędzidełko wargi górnej i dolnej** (*frenulum labii superioris et inferioris*). Dzielą one, niecałkowicie, każde sklepienie na połowę prawą i lewą. Wędzidełka, zwłaszcza górne, łatwo wyczuć końcem języka. Oprócz nich mogą występować inne, niestałe fałdy pionowe. Wszystkie te fałdy są bardzo rozciągliwe i przesuwalne.
 
@@ -54,6 +55,7 @@ Warga górna sięga ku górze do podstawy nosa, a z boków do **bruzd nosowo-war
 
 ### Części wargi
 Od zewnątrz ku jamie ustnej odróżnia się w wardze trzy części. Na zewnątrz leży **część skórna** (*pars cutanea*), od strony jamy ustnej – **część śluzowa** (*pars mucosa*). Między nie wstawiona jest charakterystyczna dla człowieka **część pośrednia** (*pars intermedia*), czyli **czerwień wargi**. Jest ona żywoczerwona i sucha. W jej obrębie skóra przechodzi w błonę śluzową: nabłonek traci warstwę zrogowaciałą i barwnik, a leży na bardzo wysokich, bogato unaczynionych brodawkach, dlatego przez nabłonek prześwieca barwa krwi. W czerwieni nie ma włosów ani gruczołów potowych; zostają tylko niewielkie gruczoły łojowe, które zapewne chronią ją przed wysychaniem.
+@fig warga-przekroj | Przekrój strzałkowy wargi dolnej: skóra, czerwień i błona śluzowa na mięśniu okrężnym ust (*m. orbicularis oris*); od strony jamy tętnica i gruczoły.
 
 Podłożem wargi jest **mięsień okrężny ust** (*m. orbicularis oris*). W obrębie czerwieni uwypukla się on haczykowato na granicy części pośredniej i skórnej. Oprócz włókien okrężnych ma nieliczne drobne włókna promieniste (*mm. recti*), biegnące od skóry przez włókna okrężne do tkanki podśluzowej przy czerwieni; ich napięcie wypukla czerwień warg. Skóra właściwa przechodzi w wardze w łącznotkankowe podłoże błony śluzowej (blaszkę właściwą), a tkanka podskórna – w tkankę podśluzową.
 
@@ -113,6 +115,7 @@ U noworodka dziąsła są jednolitymi wałami błony śluzowej. U ludzi młodych
 >! [Z bazy] Baza pyta o „szczelinę pierwszą”. Bochenek nie używa tego określenia; najbliżej jest pierwsza kieszonka skrzelowa (o „szczelinach skrzelowych” mówi tylko podpis na rycinie głowy rekina, s. 101), dlatego ten jeden fragment rozwoju zostaje w podręczniku.
 
 Rozwój gardła wiąże się z losami **łuków i kieszonek skrzelowych**, które żłobią poprzecznymi bruzdami przednią i boczne powierzchnie dolnego odcinka głowy i jelita głowowego. U człowieka powstaje **sześć par łuków skrzelowych**. Z zewnątrz widać z każdej strony tylko cztery: I (**żuchwowy**), II (**gnykowy**), III i IV, razem z czterema pierwszymi kieszonkami; od wnętrza jelita widać pięć łuków i kieszonek. Łuk VI jest reprezentowany tylko przez odpowiadające mu chrząstki, mięśnie, tętnice i nerwy.
+@fig kieszonki-skrzelowe | Łuki i kieszonki skrzelowe na przekroju czołowym, od przodu: stan wczesny i późniejszy z wieczkiem (*operculum*); niżej los pierwszej kieszonki.
 
 **Kieszonki skrzelowe wewnętrzne** są bocznymi uwypukleniami entodermy jelita głowowego; piąta para powstaje jako przydatek czwartej. Naprzeciw nich wyrastają ektodermalne **kieszonki skrzelowe zewnętrzne**. Błona, która oddziela kieszonkę wewnętrzną od zewnętrznej, u człowieka prawidłowo się nie przerywa.
 

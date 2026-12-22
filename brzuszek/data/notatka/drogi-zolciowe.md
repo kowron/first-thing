@@ -65,6 +65,7 @@ Wypełniony pęcherzyk ma kształt gruszki, której gruby koniec zwraca się do 
 
 ### Części
 **Dno** (*fundus*) zwraca się do przodu, ku dołowi i nieco na prawo. Odpowiada brzegowi przedniemu wątroby, który ma tu płytkie wcięcie pęcherzyka żółciowego. Dno wypełnionego pęcherzyka wystaje spod brzegu wątroby o 1–2 cm, wsuwa się między wątrobę a okrężnicę poprzeczną i dotyka przedniej ściany brzucha. Pusty pęcherzyk nie dosięga u żywego brzegu wątroby. Dno jest jedyną częścią pęcherzyka całkowicie pokrytą otrzewną.
+@fig pecherzyk-budowa | Pęcherzyk żółciowy otwarty wzdłuż: części, siatka fałdów i zastawka wężownicowata; niżej przekrój trzonu: 3 warstwy od strony wolnej, 2 od wątroby.
 
 **Trzon** (*corpus*). Jego powierzchnia górna nie ma otrzewnej i przylega do dołu pęcherzyka żółciowego wątroby, z którym łączy ją tkanka łączna i naczynia. Powierzchnia dolna jest w całości pokryta otrzewną i spoczywa najczęściej na okrężnicy poprzecznej.
 

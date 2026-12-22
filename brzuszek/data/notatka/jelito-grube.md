@@ -30,6 +30,7 @@ Okrężnica wstępująca przechodzi w poprzeczną **zgięciem okrężnicy prawym
 
 ## Cechy charakterystyczne jelita grubego (s. 277–279)
 Jelito grube ma trzy cechy makroskopowe: **taśmy**, **wypuklenia i fałdy** oraz **przyczepki sieciowe**. Po nich łatwo odróżnić od jelita cienkiego nawet niewielki odcinek jelita grubego.
+@fig okreznica-cechy | Okrężnica wstępująca z oknem w ścianie: taśmy (*taeniae coli*), wypuklenia (*haustra coli*), fałdy i przyczepki; niżej położenie taśm na przekrojach.
 
 ### Taśmy okrężnicy
 **Taśmy okrężnicy** (*taeniae coli*) to trzy podłużne pasma, w których skupia się warstwa podłużna mięśniówki; między taśmami tworzy ona tylko bardzo nikłą warstwę. Taśmy mają 0,5–1 cm szerokości i około 1 mm grubości, biegną w równych odstępach i ciągną się **od ujścia wyrostka robaczkowego do odbytnicy**.
@@ -116,6 +117,7 @@ Wyrostek robaczkowy jest powleczony otrzewną na całej powierzchni. W zdecydowa
 - ~ Jako odcinek jelita wyrostek jest narządem szczątkowym, ale jego ściana przekształca się w narząd limfatyczny; z powodu podobieństwa do migdałków nazwano go migdałkiem jelitowym (*tonsilla intestinalis*). Jego istotna czynność nie jest wyjaśniona.
 
 ## Okrężnica (s. 277, 279–286)
+@fig okreznica-przebieg | Przebieg okrężnicy (*colon*) od przodu: odcinki przyrośnięte (żółta obwódka) i wiszące na krezkach (turkusowa) oraz sąsiedzi obu zgięć.
 Cztery części okrężnicy (*colon*) są zbudowane w zasadzie tak samo; różnią się położeniem, długością, sąsiedztwem i stosunkiem do otrzewnej. Położenie każdej części zależy przede wszystkim od tego, jak jest przytwierdzona. Części mające krezkę łatwo zmieniają położenie zależnie od wypełnienia, skurczu, pozycji ciała i ucisku otoczenia: wypełnione gazami unoszą się, wypełnione ciężką treścią opadają.
 
 | Część | Długość | Otrzewna | Przebieg |
@@ -259,6 +261,7 @@ Dzięki temu może powstać krążenie poboczne, w którym krew tętnicy szyjnej
 **Odbytnica** (*rectum s. intestinum rectum*) jest końcowym odcinkiem jelita grubego. Zaczyna się na wysokości **górnego brzegu 3. kręgu krzyżowego** jako przedłużenie okrężnicy esowatej – tam, gdzie kończy się krezka esicy – a kończy się w okolicy kroczowej, poniżej i do przodu od końca kości guzicznej, otworem zwanym **odbytem** (*anus*).
 
 ### Części i zgięcia
+@fig odbytnica-strzalkowa | Odbytnica z lewej strony: zgięcie krzyżowe (*flexura sacralis*) ku tyłowi, kroczowe (*flexura perinealis*) ku przodowi i skośna granica otrzewnej.
 Odbytnica ma dwie części, różne budową, czynnością i położeniem:
 
 | Część | Położenie | Długość | Zgięcie |
@@ -365,6 +368,7 @@ U człowieka, ze względu na silne mięśnie i tkankę tłuszczową pośladków,
 
 ## Naczynia odbytnicy (s. 296)
 ### Tętnice
+@fig odbytnica-tetnice | Trzy tętnice odbytnicy od tyłu: górna schodzi z krezkowej dolnej, środkowe biegną nad przeponą miednicy, dolne pod nią.
 Odbytnicę zaopatrują **trzy tętnice**, których gałęzie licznie się ze sobą zespalają:
 
 | Tętnica | Skąd | Co zaopatruje |
@@ -383,6 +387,7 @@ Drobne gałęzie do tylnej ściany odbytnicy oddaje także **tętnica krzyżowa 
 >? [Inaczej niż w okrężnicy] Zespolenia tętnic odbytnicy są tak obfite, że podwiązanie nawet dość dużych naczyń na samej odbytnicy nie zaburza wyraźnie krążenia – inaczej niż w jelicie cienkim i w okrężnicy. Groźne jest natomiast podwiązanie tętnicy odbytniczej górnej poniżej jej zespolenia z tętnicami esicy: grozi martwicą (*necrosis*) odbytnicy.
 
 ### Żyły
+@fig odbytnica-zyly | Zespolenie odbytnicze w przekroju czołowym: ze splotów krew płynie w górę do żyły wrotnej albo na boki do żyły głównej dolnej.
 Żyły odbytnicy powstają ze **splotów żylnych odbytniczych** i dalej odpowiadają tętnicom: nieparzysta **żyła odbytnicza górna** oraz parzyste **żyły odbytnicze środkowe** i **dolne**. **Splot odbytniczy** (*plexus rectalis*) otacza dolną część odbytnicy. Łączy się ku tyłowi ze splotem żylnym krzyżowym, a do przodu – u mężczyzny ze splotem pęcherzowym i sterczowym, u kobiety ze splotem macicznym i pochwowym (t. V, s. 535). Ma dwie warstwy, zwane też osobnymi splotami:
 
 - **splot odbytniczy wewnętrzny** – w tkance podśluzowej; tworzy bańkowate wypuklenia żylne (kłębki żylne) w obrębie pierścienia odbytniczego, u podstaw fałdów odbytniczych;

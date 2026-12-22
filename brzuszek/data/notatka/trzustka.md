@@ -53,6 +53,7 @@ Głowa łączy się z dwunastnicą tak ściśle – zwłaszcza z jej częścią 
 - ~ Położenie głowy i kierunek całej trzustki zależą od położenia dwunastnicy: gdy dwunastnica silnie opada, obniża się też głowa trzustki (s. 339).
 
 ## Sąsiedztwo (s. 338–340)
+@fig trzustka-sasiedztwo | Co leży za trzustką, od przodu: za głową żyła główna dolna, za szyjką początek żyły wrotnej, za trzonem aorta i lewa nerka, za ogonem śledziona.
 Przeważna część trzustki leży w nadpępczu, mniejsza w podżebrzu lewym. Głowa z szyjką znajdują się na prawo od linii pośrodkowej, trzon i ogon po stronie lewej. W stosunku do szkieletu głowa leży po prawej stronie trzonów 1. i 2. kręgu lędźwiowego, trzon krzyżuje kręgosłup na poziomie 1. kręgu, a ogon kończy się na wysokości 11. lub 12. żebra lewego.
 
 | Część | Od przodu | Od tyłu | Od dołu |

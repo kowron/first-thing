@@ -1,8 +1,0 @@
-// kontrola: (1) prefers-reduced-motion = zero animacji i plakat w stanie końcowym, (2) co animują klatki kluczowe wycinanek, (3) konsola, (4) przewijanie w bok
-const {chromium}=require('playwright');const path=require('path');const url='file://'+path.resolve(__dirname,'../site/index.html');const H=['bazum-pok','bazum-mp','notatki','notatki/nerka','notatki/zoladek','bazum/oslonki-nerki','lacina'];
-(async()=>{const b=await chromium.launch();const er=[];
-for(const rm of ['reduce','no-preference'])for(const z of [[320,640,true],[390,844,true],[820,1180,true],[1280,860,false],[1440,900,false]]){const c=await b.newContext({viewport:{width:z[0],height:z[1]},isMobile:z[2],hasTouch:z[2],reducedMotion:rm}),p=await c.newPage();p.on('pageerror',e=>er.push(z[0]+' '+e.message));p.on('console',m=>{if(/error|warning/.test(m.type()))er.push(z[0]+' '+m.type()+' '+m.text().slice(0,160))});
- await p.addInitScript(()=>{localStorage.setItem('naczyniarum:lang','la');localStorage.setItem('brzuszek:lang','la')});await p.goto(url+'#lacina');await p.waitForTimeout(400);const R=[];
- for(const h of H){await p.evaluate(h=>{location.hash=h},h);await p.waitForTimeout(rm==='reduce'?250:1500);R.push(await p.evaluate(()=>{const A=document.getAnimations().filter(a=>a.playState==='running'),P=new Set();A.forEach(a=>{try{a.effect.getKeyframes().forEach(k=>Object.keys(k).forEach(x=>{if(!['offset','easing','composite','computedOffset'].includes(x))P.add(x)}))}catch(e){}});return A.length+(P.size?'['+[...P].join(',')+']':'')+(document.documentElement.scrollWidth>innerWidth?' BOK+'+(document.documentElement.scrollWidth-innerWidth):'')}))}
- console.log(rm,z[0],R.join(' | '));await c.close()}
-console.log('konsola:',er.length?er:'czysta');await b.close()})();

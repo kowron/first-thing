@@ -76,6 +76,7 @@ Gdyby łuk zębowy był wycinkiem koła, a każdy ząb był zbudowany i ustawion
 - **cecha kąta** – krawędź sieczna (albo wierzchołek kła) przechodzi w powierzchnię styczną przyśrodkowo pod kątem ostrym (w ogólnym opisie siekaczy Bochenek nazywa go prawie prostym), a bocznie pod kątem bardziej zaokrąglonym; ważna zwłaszcza na siekaczach i kłach.
 
 ## Zęby stałe (s. 54–63)
+@fig zeby-ksztalt | Zęby stałe strony lewej: siekacz, kieł, przedtrzonowy i trzonowy – korona, powierzchnia żucia i liczba korzeni w szczęce i w żuchwie.
 ### Siekacze
 Korona **siekaczy** (*dentes incisivi*) przypomina dłuto zwrócone krawędzią sieczną ku zębom przeciwległej szczęki. Powierzchnia wargowa jest prawie czworokątna i wypukła w obu kierunkach, silniej w części przyśrodkowej (cecha krzywizny); biegną na niej zwykle trzy niskie listewki podłużne. Na świeżo wyrżniętym zębie odpowiadają im na krawędzi siecznej trzy niewielkie, stępione ząbki, które szybko się ścierają. Powierzchnia językowa (podniebienna) jest raczej trójkątna, wklęsła, zwłaszcza na zębach górnych, i przy szyjce kończy się tępym wzniesieniem – **guzkiem zębowym** (*tuberculum dentale*). Powierzchnie styczne są mniej więcej trójkątne: przyśrodkowa przechodzi w krawędź sieczną prawie pod kątem prostym, boczna – wyraźnym zaokrągleniem (cecha kąta).
 

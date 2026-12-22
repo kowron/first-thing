@@ -46,6 +46,7 @@ W prawidłowym położeniu zasadniczym macica leży **pośrodkowo i osiowo**: po
 Pochylenie (*versio*) dotyczy więc całej macicy względem pochwy, a zgięcie (*flexio*) – trzonu względem szyjki. W położeniu prawidłowym trzon przylega przednią powierzchnią do pęcherza. Jest to położenie najkorzystniejsze, bo nie sprawia trudności w ciąży.
 
 Położeniami nieprawidłowymi są **tyłopochylenie** (*retroversio*) i **tyłozgięcie** (*retroflexio*), pochylenie i zgięcie boczne (*lateroversio*, *lateroflexio*), przesunięcie całej macicy ku przodowi, ku tyłowi lub w bok (*antepositio*, *retropositio*, *lateropositio*) oraz uniesienie (*elevatio uteri*) i opuszczenie macicy (*descensus uteri*). Macica może też skręcić się dokoła swej długiej osi (*torsio uteri*).
+@fig macica-polozenie | Położenie macicy w przekroju strzałkowym (przód po lewej): przodopochylenie (*anteversio*), przodozgięcie (*anteflexio*), niżej tyłopochylenie i tyłozgięcie.
 
 - ~ Nieznaczne odchylenia od położenia zasadniczego nie są jeszcze chorobowe, jeżeli macica zachowuje ruchomość. Tyłozgięcie łączy się przeważnie z tyłopochyleniem; takie położenie utrudnia powiększanie się macicy w ciąży, a czasem zupełnie je uniemożliwia. Chorobowe są też silne przodozgięcie i skręcenie macicy, bo jej kanał staje się wtedy niedrożny.
 
@@ -84,6 +85,7 @@ Więzadło szerokie umocowuje macicę tylko w niewielkim stopniu. Jest przede ws
 
 ### Przymacicze
 Z dna miednicy wnika między blaszki krezki macicy tkanka łączna zawierająca tłuszcz, bogato przetkana gładkimi komórkami mięśniowymi i włóknami sprężystymi. Nieco więcej jest jej także wzdłuż brzegów macicy. Tkanka ta razem z tym, co w niej przebiega, nosi nazwę **przymacicza** (*parametrium*).
+@fig przymacicze-moczowod | Lewe przymacicze (*parametrium*) od przodu i od góry: tętnica maciczna przechodzi nad moczowodem ok. 2 cm od szyjki; bez nerwów i naczyń chłonnych.
 
 Przymacicze ograniczają więc: od przodu i od tyłu blaszki więzadła szerokiego, przyśrodkowo brzeg macicy (głównie szyjka), bocznie ściana miednicy, od dołu dno miednicy, a od góry cienka krezka jajowodu, w której blaszki przylegają do siebie. Zawiera ono:
 
@@ -101,6 +103,7 @@ Tkanka łączna przymacicza jest płytą, w której naczynia i nerwy dochodzą d
 Macicę utrzymują dwa rodzaje urządzeń: **aparat wieszadłowy**, na którym jest sprężyście zawieszona, i **aparat podporowy**, który ją podpiera.
 
 ### Aparat wieszadłowy
+@fig wiezadla-macicy | Szyjka macicy zawieszona na trzech parach pasm, widok od góry; wyżej więzadła obłe (*lig. teres uteri*), a od dołu podpora: pochwa na dnie miednicy.
 Tworzą go wzmocnione pasma tkanki łącznej miednicy małej, zwłaszcza przymacicza. Zawierają one wiązki mięśniówki gładkiej, są więc rozciągliwe i kurczliwe: szyjka wyciągnięta kleszczykami do ujścia pochwy wraca potem na swoje miejsce. Odróżnia się cztery pary tych więzadeł.
 
 | Więzadło | Nazwa łacińska | Przebieg |
@@ -164,6 +167,7 @@ W szyjce leżą rozgałęzione **gruczoły szyjki** (*glandulae cervicales*). B�
 
 ## Naczynia macicy (s. 365–366; t. V, s. 406–407, 536)
 ### Tętnica maciczna
+@fig macica-naczynia | Naczynia macicy, jajowodu i jajnika od przodu: tętnica maciczna (*a. uterina*) łączy się z jajnikową; po drugiej stronie sploty i odpływ żylny.
 Macicę zaopatruje głównie **tętnica maciczna** (*a. uterina*), jedna z najsilniejszych gałęzi trzewnych tętnicy biodrowej wewnętrznej; najczęściej odchodzi samodzielnie z jej pnia przedniego. Odżywia także pochwę, jajowód i jajnik. U mężczyzny odpowiada jej tętnica nasieniowodu. W jej przebiegu odróżnia się trzy części:
 
 - **część zstępująca**, czyli ścienna, biegnie zaotrzewnowo po ścianie miednicy małej, ku dołowi i do przodu; leży bocznie i nieco do przodu od moczowodu;

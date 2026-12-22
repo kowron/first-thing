@@ -56,6 +56,7 @@ Grzbietem język rozciera pokarm o podniebienie, więc błona śluzowa jest tu b
 
 ### Brodawki językowe
 **Brodawki językowe** (*papillae linguales*) to wyniosłości błony śluzowej grzbietu – jej warstwy właściwej i nabłonka (nie należy ich mylić z mikroskopowymi brodawkami blaszki właściwej). Odróżnia się cztery zasadnicze rodzaje.
+@fig jezyk-brodawki | Brodawki językowe w przekroju: okolone (*papillae vallatae*), nitkowate (*papillae filiformes*), grzybowate (*papillae fungiformes*) i liściaste (*papillae foliatae*).
 
 **Brodawki nitkowate** (*papillae filiformes*) są najliczniejsze i najmniejsze (długość 0,7–3 mm). Leżą na końcu, na brzegach i na grzbiecie języka; najgęściej i najdłuższe są w pobliżu brodawek okolonych. Na pieńkowatej brodawce siedzą wieńcem drobne brodawki wtórne, a nabłonek każdej z nich wystaje jako delikatne, częściowo zrogowaciałe włókno. Razem brodawki te nadają grzbietowi szaroczerwonawe zabarwienie. Przewodzą wrażenia dotyku i wykonują – u człowieka niewielką – pracę mechaniczną. Są **jedynymi brodawkami bez czynności smakowej**. Odmianą bardzo do nich zbliżoną są **brodawki stożkowate** (*papillae conicae*), rozsiane między nitkowatymi w różnej u różnych osób liczbie. Zamiast nitkowatych wypustek mają jeden zrogowaciały stożek, haczykowato zagięty ku tyłowi; czynność mają tę samą, też bez smaku.
 
@@ -173,17 +174,18 @@ Tkanka łączna między mięśniami (poza rozcięgnem i przegrodą) jest bardzo 
 
 ## Naczynia języka (s. 117–118; t. V, s. 287–289, 485)
 ### Tętnice
+@fig jezyk-tetnice | Tętnica językowa (*a. lingualis*) z lewej strony: *rr. dorsales linguae*, *a. profunda linguae*, *a. sublingualis*; w ramce język uniesiony, od dołu.
 Język zaopatruje **tętnica językowa** (*a. lingualis*), gałąź tętnicy szyjnej zewnętrznej. Odchodzi od niej między tętnicą tarczową górną a twarzową, na wysokości rogu większego kości gnykowej, i biegnie do przodu nad kością gnykową, przyśrodkowo od mięśnia gnykowo-językowego (t. V, s. 287–288). Jej gałęzie dzielą się zaopatrywanymi okolicami:
 
 - **tętnica głęboka języka** (*a. profunda linguae*) – gałąź końcowa; według t. V to odcinek od przedniego brzegu mięśnia gnykowo-językowego do wierzchołka, biegnący między mięśniem bródkowo-językowym a podłużnym dolnym (t. III, s. 114, umieszcza ją w rowku między mięśniem gnykowo-językowym a bródkowo-językowym, którego dno tworzy mięsień podłużny dolny); oddaje szereg gałązek wstępujących do mięśni i błony śluzowej **trzonu**;
 - **gałęzie grzbietowe języka** (*rr. dorsales linguae*) – 2 lub 3 (t. V, s. 288); zaopatrują **nasadę**;
-- **tętnica podjęzykowa** (*a. sublingualis*) – odchodzi przy przednim brzegu mięśnia gnykowo-językowego, biegnie do przodu na dnie jamy ustnej i zaopatruje je, zwłaszcza śliniankę podjęzykową i dziąsła dolnych zębów (t. V, s. 288); zespala się z tętnicą podjęzykową strony przeciwnej i z tętnicą podbródkową (gałęzią tętnicy twarzowej; w t. III: szczękowej zewnętrznej) tej samej strony.
+- **tętnica podjęzykowa** (*a. sublingualis*) – odchodzi przy przednim brzegu mięśnia gnykowo-językowego, biegnie do przodu na dnie jamy ustnej, w szczelinie między mięśniem żuchwowo-gnykowym a bródkowo-gnykowym, pod ślinianką podjęzykową, i zaopatruje je, zwłaszcza śliniankę podjęzykową i dziąsła dolnych zębów (t. V, s. 288); zespala się z tętnicą podjęzykową strony przeciwnej i z tętnicą podbródkową (gałęzią tętnicy twarzowej; w t. III: szczękowej zewnętrznej) tej samej strony.
 
 Poza tym do języka dochodzą drobne gałązki tętnicy twarzowej (w t. III: szczękowej zewnętrznej) i tętnicy gardłowej wstępującej.
 
 - ~ T. V (s. 288) wymienia jeszcze jedną, cienką gałąź tętnicy językowej – **nadgnykową** (*r. suprahyoideus*); biegnie ona wzdłuż górnego brzegu kości gnykowej i zaopatruje części miękkie tej okolicy.
 
-Prawa i lewa tętnica głęboka języka łączą się ze sobą tylko **małym zespoleniem w obrębie wędzidełka**, więc wymiana krwi między prawą a lewą stroną jest bardzo nieznaczna. Na nasadzie natomiast gałęzie grzbietowe obu stron zespalają się w płaszczyźnie pośrodkowej (t. V, s. 288). Po drodze tętnica głęboka układa się w liczne zgięcia – to zapas długości, potrzebny, bo język się porusza i zmienia kształt (t. V, s. 288–289).
+Prawa i lewa tętnica głęboka języka łączą się ze sobą tylko **małym zespoleniem w obrębie wędzidełka** (t. V, s. 289: nad wędzidełkiem, u podstawy wierzchołka języka), więc wymiana krwi między prawą a lewą stroną jest bardzo nieznaczna. Na nasadzie natomiast gałęzie grzbietowe obu stron zespalają się w płaszczyźnie pośrodkowej (t. V, s. 288). Po drodze tętnica głęboka układa się w liczne zgięcia – to zapas długości, potrzebny, bo język się porusza i zmienia kształt (t. V, s. 288–289).
 
 - ~ Po podwiązaniu jednej tętnicy językowej można przez dłuższy czas bezkrwawo operować po tej stronie języka. Martwica nie grozi, bo krew dopływa przez zespolenia tętnicy podjęzykowej z drugostronną i z tętnicą podbródkową.
 
