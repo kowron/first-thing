@@ -143,6 +143,7 @@ Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkana�
 - Atlas 2D „dupy nie urywa, przynajmniej jest przejrzyste”. Ma być dużo lepszy: jeden duży człowiek, przy przybliżaniu **płynnie pojawiają się nowe tętnice**, można go **obracać**, a po kliknięciu w tętnicę pokazują się **dwa schematy: jej odgałęzień i odgałęzień tętnicy, od której odchodzi**.
 - Do 1:00 (22/23.12) praca **tylko nad tętnicami**. Agenci: 2–5 naraz, wszyscy diamentowi, marszałkowie i generałowie. Używać tego, co już zrobione.
 - **Wyjątek od zasady „wyłącznie własne rysunki”** (tylko ten atlas): ciało 3D i część tętnic z bazy BodyParts3D (CC BY 4.0, na stronie musi być podpis źródła). „Tylko tam, gdzie tętnic nie ma, a są w Bochenku, to twoje zadanie jest je interaktywnie dorysować.” Przebiegi, nazwy i opisy dalej według Bochenka.
+- **Plansze też mają być, ale zamiast 28 ok. 8** (22:20): głowa i szyja, mózgowie i oko, serce i klatka, brzuch, miednica, kończyna górna, kończyna dolna, ręka i stopa – z tego samego modelu 3D.
 - Plan i kontrakt: `serduszkarum/atlas3d/PLAN.md`. Plików .bin/.glb/.wasm nie publikować (hosting może przez nie zablokować całą stronę dla innych) – dane 3D w .json.
 
 ## Angielski (22.12.2026)

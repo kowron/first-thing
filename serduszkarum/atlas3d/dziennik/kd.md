@@ -1,2 +1,3 @@
 - 21:14 start; przeczytane PLAN, USTALENIA, BRIEF
 - 21:17 osie bazy: tetnice_src/kd_osie.py -> podglad/kd_osie.json; czytam książkę
+- 21:24 przekroje: tetnice_src/kd_przekroj.py; udo zmierzone (rozwór ścięgnisty z 495–470 między (40–55,-90) a kością; udowa bazy dobra, przesunąć pod krawiecki x≈50 przy z 700–580)
