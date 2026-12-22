@@ -983,20 +983,3 @@
     gap: 2px;
   }
 }
-
-/* Pasek opanowania talii; liczba stoi zawsze obok. */
-.pasek-kart {
-  display: block;
-  width: 100%;
-  height: 7px;
-  overflow: hidden;
-  border-radius: 4px;
-  background: rgb(255 255 255 / 0.7);
-}
-
-.pasek-kart__wypelnienie {
-  display: block;
-  height: 100%;
-  border-radius: 4px;
-  background: var(--lisc);
-}

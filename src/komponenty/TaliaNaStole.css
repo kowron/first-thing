@@ -63,6 +63,18 @@
   white-space: nowrap;
 }
 
+/* Wszystko umiane: ptaszek przed liczbą. */
+.stan-kart__calosc {
+  font-weight: 650;
+  color: var(--lisc);
+}
+
+.stan-kart__calosc svg {
+  display: inline-block;
+  margin: -0.2em 0.25em 0 0;
+  vertical-align: middle;
+}
+
 /* Mała karta z podpisem obok: długie listy zostają przejrzyste. */
 .talia--wiersz {
   grid-template-columns: var(--mala-karta, 104px) minmax(0, 1fr);

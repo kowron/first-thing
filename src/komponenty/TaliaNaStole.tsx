@@ -1,28 +1,47 @@
 import { Link } from 'react-router';
 import { kart } from '../fiszki/opis';
-import { ileUmiem, kartyDoPowtorki, type Odsylacz, type PostepFiszek } from '../fiszki/postep';
+import { bilans, czesciTalii } from '../fiszki/bilans';
+import type { Odsylacz, PostepFiszek } from '../fiszki/postep';
 import type { Talia } from '../fiszki/talie';
+import { odmiana } from '../logika/tekst';
+import { IkonaPtaszek } from './Ikony';
 import { WierzchTalii } from './Karty';
-import { PasekKart } from './PasekKart';
+import { PasekPostepu } from './PasekPostepu';
 import { sierotki } from './typografia';
 import './TaliaNaStole.css';
 
-/** „umiesz 47 z 171, do powtórki 3” z paskiem; przed pierwszą nauką sama liczba kart. */
-export function StanKart({ postep, karty }: { postep: PostepFiszek; karty: readonly Odsylacz[] }) {
-  const umiem = ileUmiem(postep, karty);
-  const nie = kartyDoPowtorki(postep, karty).length;
-  const zaczete = umiem > 0 || nie > 0;
+/**
+ * Postęp w fiszkach, wszędzie tak samo: pasek podzielony na poziomy i „umiesz 47 z 171, do powtórki 3”.
+ * Przed pierwszą nauką pasek jest pusty, a obok stoi liczba kart i poziomów. Pojedynczy poziom to jedna część.
+ */
+export function StanKart({
+  postep,
+  karty,
+  czesci = [karty],
+}: {
+  postep: PostepFiszek;
+  karty: readonly Odsylacz[];
+  /** Karty kolejnych poziomów; bez nich cały pasek to jedna część. */
+  czesci?: readonly (readonly Odsylacz[])[];
+}) {
+  const { umiem, nie, zostalo, wszystkie } = bilans(postep, karty);
   return (
     <>
-      {zaczete && <PasekKart umiem={umiem} z={karty.length} />}
+      <PasekPostepu postep={postep} czesci={czesci} />
       <span className="stan-kart">
-        {!zaczete ? (
-          kart(karty.length)
-        ) : umiem === karty.length ? (
-          `umiesz wszystkie\u00a0${karty.length}`
+        {umiem === 0 && nie === 0 ? (
+          <>
+            {kart(wszystkie)}
+            {czesci.length > 1 && `, ${czesci.length}\u00a0${odmiana(czesci.length, 'poziom', 'poziomy', 'poziomów')}`}
+          </>
+        ) : zostalo === 0 ? (
+          <span className="stan-kart__calosc">
+            <IkonaPtaszek rozmiar={17} strokeWidth={3} />
+            umiesz wszystkie&nbsp;{wszystkie}
+          </span>
         ) : (
           <>
-            umiesz <span className="liczby">{umiem}</span> z&nbsp;<span className="liczby">{karty.length}</span>
+            umiesz <span className="liczby">{umiem}</span> z&nbsp;<span className="liczby">{wszystkie}</span>
           </>
         )}
         {nie > 0 && (
@@ -58,7 +77,7 @@ export function TaliaNaStole({ talia, tytul, postep, uklad = 'duza', skad }: Pro
           </span>
           {sierotki(tytul)}
         </span>
-        <StanKart postep={postep} karty={talia.karty} />
+        <StanKart postep={postep} karty={talia.karty} czesci={czesciTalii(talia)} />
       </span>
     </Link>
   );

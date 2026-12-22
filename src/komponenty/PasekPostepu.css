@@ -1,0 +1,41 @@
+/* ===== Postęp w fiszkach: jedna część na poziom ========================= */
+
+.pasek-postepu {
+  --wys: 9px;
+  display: flex;
+  gap: 3px;
+  width: 100%;
+}
+
+.pasek-postepu__czesc {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: var(--wys);
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--mgla-2);
+}
+
+.na-stole .pasek-postepu__czesc,
+.pasek-postepu--na-stole .pasek-postepu__czesc {
+  background: rgb(255 255 255 / 0.78);
+}
+
+.pasek-postepu__umiem {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--trawa);
+  transition: width 1100ms var(--krzywa);
+}
+
+/* Cieńsza od „umiem”, więc nie rozróżnia ich sam kolor. */
+.pasek-postepu__nie {
+  position: absolute;
+  top: calc(50% - var(--wys) / 5);
+  height: calc(var(--wys) / 2.5);
+  background: var(--eozyna);
+  transition:
+    left 1100ms var(--krzywa),
+    width 1100ms var(--krzywa);
+}

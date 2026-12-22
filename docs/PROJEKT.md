@@ -220,12 +220,29 @@ błędów: 4.”), „Po czym poznać” (gdy są cechy) i zdjęcia a, b, c.
 
 ### 4.6 Postęp (`/postep`)
 
-Zdanie z liczbami („Pewnie rozpoznajesz 10 z 33 preparatów, a 13 jest w nauce. Skuteczność: 83%
-w 7 rundach. Umiesz 327 z 3146 fiszek.”). „Szkiełka preparatów” według ćwiczeń: im mniej luster, tym
-pewniej rozpoznany; kliknięcie otwiera atlas, przy pomylonych „ostatnio pomyłka”. „Talie fiszek”:
-zaczęte z paskiem i stanem, a niezaczęte jako ciasna siatka małych rewersów z samym numerem (nazwa
-w podpowiedzi i dla czytnika ekranu). „Najczęściej mylone”. „Wyzeruj postęp” — po potwierdzeniu
-czyści poziomy, statystyki rund, historię pomyłek i zaznaczenia w fiszkach.
+Ma w kilka sekund powiedzieć, gdzie jestem, co się nie trzyma i co zostało, a z każdego miejsca przejść
+do nauki. Kolejność:
+
+1. **Teraz**: kawałek stołu z talią, na której stanęła nauka (`taliaDoNauki`): „Umiesz 74 z 166 kart”, duży
+   pasek, poziom i ile w nim zostało, wynik całego kolokwium (gdy ma więcej rozdziałów). „Ucz się dalej”
+   otwiera od razu karty z tego poziomu, obok „Powtórz „jeszcze nie””. Na początku zamiast zera stoi
+   liczba kart pierwszego poziomu, a gdy wszystko umiane: „Umiesz wszystkie fiszki” i powtórka talii,
+   której najdłużej nie było. Po nauce „+12 kart od otwarcia strony” (liczone w pamięci, nie zapisuje się).
+2. **Do czego wrócić**: najwyżej 4 talie. Najpierw te z kartami „jeszcze nie” (z tematami, w których jest ich
+   najwięcej), potem nieruszane od 7 dni (`doPowrotu`). Pusta lista się nie pokazuje.
+3. **Fiszki do kolokwiów**: kolokwia, w nich rozdziały z paskiem, poziomem i dniem ostatniej nauki.
+   Wiersz prowadzi prosto do nauki obecnego poziomu, a umiana talia do przeglądu. „Ucz się całego” przy
+   kolokwiach z kilkoma rozdziałami. Pod spodem „Pozostałe rozdziały” i „Fiszki ze zdjęciami”: zaczęte
+   widać, niezaczęte są zwinięte. Suma wszystkich kart to tylko drobny wiersz na końcu.
+4. **Rozpoznawanie preparatów** ma własny język: jeden sześciokąt na preparat, wypełniony w 1/3, 2/3 albo
+   cały (poziom 1–3), w eozynie, gdy ostatnio była pomyłka. „Ćwicz te, które zostały”, „Powtórz błędy”.
+   Ćwiczenie rozwija się i pokazuje szkiełka preparatów (im mniej luster, tym pewniej) oraz „Ćwicz tylko
+   to”. Otwarte jest jedno naraz, na wejściu ostatnio ćwiczone. Dalej do 4 najczęściej mylonych.
+5. „Wyzeruj postęp” — po potwierdzeniu czyści poziomy, statystyki rund, historię pomyłek i zaznaczenia
+   w fiszkach.
+
+Zdjęcia pobierają się dopiero przy przewijaniu, a te ze zwiniętych części po ich otwarciu. Ekran nie
+pokazuje historii dni ani prognoz, bo takich danych nie zapisujemy.
 
 ## 5. Fiszki
 
@@ -242,8 +259,9 @@ Startu. Materiał jest podzielony na kolokwia, w nich na rozdziały, a w rozdzia
   kolokwium), o ile nie jest cała umiana; inaczej pierwsza po kolei z kartami do nauki.
 - „Kolokwia”, „Inne rozdziały”, „Preparaty”: przyciski, które przewijają do części listy.
 - **„Pytania do kolokwiów”**: kreska spina rozdziały jednego kolokwium. Rozdział to rewers z numerem,
-  „Rozdz. 5”, tytuł i „umiesz 47 z 171, do powtórki 3” z paskiem (przed pierwszą nauką sama liczba kart). Gdy
-  kolokwium ma więcej niż jeden rozdział, obok jest „Całe kolokwium”. Kolokwium, którego rozdziały nie
+  „Rozdz. 5”, tytuł i **pasek postępu** (zob. 5.5) z „umiesz 47 z 171, do powtórki 3” (przed pierwszą nauką
+  „171 kart, 5 poziomów”). Gdy kolokwium ma więcej niż jeden rozdział, obok jest „Całe kolokwium”. Kolokwium,
+  którego rozdziały nie
   mają jeszcze kart, pokazuje „Brak fiszek”.
 - **„Pozostałe rozdziały”**: rozdziały bez kolokwium, według numerów, w tej samej siatce.
 - **„Preparaty na fiszkach”**: talie ćwiczeń 1–8 leżą awersem do góry, jak asy.
@@ -339,6 +357,17 @@ Ten sam widok (`FiszkiRozdzial`), zwykła strona z nawigacją:
   w `src/fiszki/postep.test.ts` i `talie.test.ts`.
 - Karty trafiają do osobnego pliku JS przy budowaniu (`vite.config.ts`), więc nowy import
   zmienia tylko ten plik.
+
+### 5.5 Jak pokazujemy postęp
+
+Wszędzie tak samo (lista talii, widok rozdziału, Postęp): `PasekPostepu` i `StanKart`.
+
+- Jedna część paska to jeden poziom, tak długa, ile ma kart. Przy samym poziomie i talii zdjęć pasek jest w jednej
+  części. Pusty pasek widać też przed nauką, więc od razu wiadomo, że rozdział ma poziomy.
+- Pełna trawa to „umiem”, cienka kreska w eozynie za nią to „jeszcze nie”, reszta czeka. Obok zawsze stoją liczby.
+- „Umiesz wszystkie” z ptaszkiem, gdy nic nie zostało; całe kolokwium dostaje znaczek „całe umiane”.
+- Po nauce pasek rośnie od stanu, który ostatnio było widać.
+- Liczenie: `src/fiszki/bilans.ts` (testy obok). „Poziom 3 z 5” to pierwszy poziom, w którym zostały karty.
 
 ## 6. Dane i logika
 
