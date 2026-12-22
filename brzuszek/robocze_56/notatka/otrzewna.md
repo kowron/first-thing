@@ -26,7 +26,7 @@ Wolną powierzchnię otrzewnej pokrywa warstwa płaskich komórek nabłonkowych,
 
 ## Narządy wewnątrz- i zewnątrzotrzewnowe (s. 170–172)
 Otrzewną można sobie wyobrazić jako zamknięty worek, w który narząd został wpuklony w większym lub mniejszym stopniu. Jest to tylko obraz pomocniczy – rozwój przebiega inaczej.
-@fig otrzewna-polozenie | Położenie narządów względem otrzewnej na schematycznych przekrojach poprzecznych: wewnątrzotrzewnowe (*situs intraperitonealis*) – narząd objęty otrzewną i zawieszony na krezce, zewnątrzotrzewnowe (*situs retroperitonealis*) – otrzewna tylko od przodu, oraz wtórnie zewnątrzotrzewnowe – krezka przyrosła do tylnej ściany, a jej przednia powierzchnia stała się wtórną otrzewną ścienną.
+@fig otrzewna-polozenie | Narząd wewnątrzotrzewnowy, pierwotnie i wtórnie zewnątrzotrzewnowy na przekrojach poprzecznych: przebieg otrzewnej i przyrośnięcie krezki do ściany.
 
 Jeżeli narząd jest całkowicie objęty otrzewną, mówimy o położeniu **wewnątrzotrzewnowym** (*situs intraperitonealis*). Narząd taki ma krezkę, na której jest zawieszony, i zachowuje większą lub mniejszą ruchomość – jak ruchoma część jelita cienkiego.
 
@@ -109,7 +109,7 @@ W sieci mniejszej odróżnia się dwa więzadła. Podział według budowy tkanko
 
 ## Torba sieciowa (s. 174–177, 203–206, 209–212)
 **Torba sieciowa** (*bursa omentalis*) jest wielkim, szczelinowatym zachyłkiem jamy otrzewnej, położonym za żołądkiem i siecią mniejszą. Powstaje w rozwoju przez wypuklenie się krezki grzbietowej żołądka w stronę lewą i ku dołowi, gdy żołądek obraca się i przesuwa na lewo. Jest całkowicie wysłana otrzewną i tylko w jednym miejscu – przez otwór sieciowy – łączy się z właściwą jamą otrzewnej. Sięga ku górze do wątroby, w lewo do śledziony, a ku dołowi do okrężnicy poprzecznej. Dzięki tej szczelinie żołądek przesuwa się swobodnie względem narządów leżących za nim.
-@fig otrzewna-strzalkowy | Otrzewna na przekroju strzałkowym jamy brzusznej i miednicy kobiety: otrzewna ścienna i trzewna, sieć mniejsza i większa, krezki, torba sieciowa (*bursa omentalis*) za żołądkiem oraz zagłębienia pęcherzowo-maciczne i odbytniczo-maciczne.
+@fig otrzewna-strzalkowy | Otrzewna na przekroju strzałkowym ciała kobiety, widok od lewej: ścienna, trzewna, sieci, krezki i torba sieciowa (*bursa omentalis*) za żołądkiem.
 
 ### Otwór sieciowy
 **Otwór sieciowy** (*foramen epiploicum s. Winslowi*) leży za więzadłem wątrobno-dwunastniczym, czyli między dwiema największymi żyłami jamy brzusznej: żyłą wrotną z przodu i żyłą główną dolną z tyłu. Prowadzi do torby od strony prawej.

@@ -15,7 +15,7 @@ W postawie stojącej średnio wypełniony żołądek ma kształt **haka**. Odró
 
 **Krzywizna żołądka większa** (*curvatura ventriculi major*) jest wypukła, znacznie dłuższa i skierowana w lewo i do przodu, ku łukowi żebrowemu. **Krzywizna żołądka mniejsza** (*curvatura ventriculi minor*) jest wklęsła, krótsza i skierowana w prawo i ku tyłowi, ku kręgosłupowi.
 
-@fig zoladek-czesci | Części żołądka: od wpustu (*cardia*) do odźwiernika (*pylorus*)
+@fig zoladek-czesci | Części żołądka od przodu, w postawie stojącej: hak o dwóch ramionach, od wpustu (*cardia*) do odźwiernika (*pylorus*).
 ### Wpust i dno
 Przełyk przechodzi w żołądek u górnego końca krzywizny mniejszej, ale **poniżej** najwyższego punktu żołądka. To miejsce połączenia, czyli otwór początkowy żołądka, nazywa się **wpustem** (*cardia*). Prawy obwód przełyku przechodzi łagodnym łukiem wprost w krzywiznę mniejszą. Po stronie lewej przejście przełyku w żołądek tworzy natomiast dość głębokie **wcięcie wpustowe** (*incisura cardiaca*).
 
@@ -99,7 +99,7 @@ Dno żołądka podchodzi pod lewą kopułę przepony i leży ku tyłowi i boczni
 ## Sąsiedztwo (s. 229–231)
 Ściana przednia i tylna żołądka, pokryte otrzewną, graniczą z wieloma narządami. Położenie i wielkość pól stycznych zmieniają się z pozycją ciała, oddechem i kształtem żołądka, ale same pola są wyraźnie zaznaczone i mają swoje nazwy.
 
-@fig zoladek-sasiedztwo | Sąsiedztwo żołądka: ściana przednia i ściana tylna
+@fig zoladek-sasiedztwo | Sąsiedztwo żołądka: trzy pola ściany przedniej i łoże pod ścianą tylną; oba widoki od przodu.
 ### Ściana przednia
 Ściana przednia przylega do trzech sąsiadów:
 
@@ -199,7 +199,7 @@ Rzeźba błony śluzowej jest bogata i występuje na trzech poziomach: od wysoki
 ### Tętnice
 Tętnice żołądka pochodzą ze wszystkich trzech gałęzi **pnia trzewnego** (*truncus coeliacus*; w t. III: tętnica trzewna): tętnicy żołądkowej lewej, tętnicy wątrobowej wspólnej (w t. III: tętnica wątrobna) i tętnicy śledzionowej. Biegną wzdłuż krzywizn i tworzą na nich **dwa wieńce tętnicze**.
 
-@fig zoladek-tetnice | Tętnice żołądka: dwa wieńce wzdłuż krzywizn
+@fig zoladek-tetnice | Tętnice żołądka od przodu: trzy gałęzie pnia trzewnego (*truncus coeliacus*) tworzą dwa wieńce wzdłuż krzywizn.
 | Tętnica | Gdzie biegnie | Skąd odchodzi |
 | żołądkowa lewa (*a. gastrica sinistra*) | krzywizna mniejsza | pień trzewny |
 | żołądkowa prawa (*a. gastrica dextra*) | krzywizna mniejsza | tętnica wątrobowa właściwa (w t. III: „od tętnicy wątrobnej”) |
@@ -232,7 +232,7 @@ W ścianie żołądka wszystkie gałązki tętnicze leżą najpierw w tkance pod
 >? [Po co dwa łuki tętnicze] Żołądek dostaje krew z obu stron, bo tętnice biegną wzdłuż obu krzywizn, a każdy łuk jest zasilany z obu końców. Od łuków odchodzą gałązki na obie ściany i łączą się ze sobą. Takie zespolenie zabezpiecza dostateczny dopływ krwi. W wątrobie i śledzionie jest inaczej: tętnice mają tam charakter końcowy, więc niedrożność jednej gałęzi może spowodować zawał.
 
 ### Żyły
-@fig zoladek-zyly | Żyły żołądka: trzy drogi do żyły wrotnej
+@fig zoladek-zyly | Żyły żołądka od przodu: trzy drogi krwi do żyły wrotnej i zespolenie z żyłami przełyku przy wpuście.
 Żyły zaczynają się naczyniami włosowatymi, które otaczają dołeczki żołądkowe i oplatają gruczoły. Większe żyły biegną razem z tętnicami. Krew żylna żołądka trafia do **żyły wrotnej** trzema drogami:
 
 | Żyła | Biegnie z | Uchodzi do |

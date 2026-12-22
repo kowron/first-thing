@@ -12,7 +12,7 @@ U kobiety dorosłej, która nie rodziła, macica ma kształt gruszki spłaszczon
 
 ### Trzon, cieśń, szyjka
 Od góry ku dołowi macica dzieli się na trzy części.
-@fig macica-czesci | Macica w przekroju czołowym: dno, trzon, cieśń i szyjka z odcinkiem nadpochwowym i pochwowym, jama macicy i kanał szyjki z ujściami oraz sklepienie pochwy; poniżej warstwy ściany trzonu w powiększeniu.
+@fig macica-czesci | Macica w przekroju czołowym od przodu: części, jama i kanał szyjki z fałdami pierzastymi (*plicae palmatae*); niżej warstwy ściany trzonu.
 
 **Trzon macicy** (*corpus uteri*) jest częścią najgrubszą i najszerszą; u kobiet, które nie rodziły, stanowi mniej więcej połowę długości narządu, u kobiet, które rodziły – nieco więcej. Jego zaokrąglony, górny odcinek, położony powyżej ujść macicznych jajowodów, to **dno macicy** (*fundus uteri*).
 
@@ -36,7 +36,7 @@ U kobiety, która nie rodziła, macica ma przeciętnie 7,5 cm długości, 4 cm s
 
 ## Położenie macicy (s. 345–348)
 Macica leży wewnątrzotrzewnowo i dlatego jest narządem bardzo ruchomym: daje się przesunąć niemal we wszystkich kierunkach, unieść i opuścić, a ponadto jest giętka. Mimo tej zmienności można określić jej położenie prawidłowe.
-@fig miednica-zenska | Przekrój strzałkowy miednicy żeńskiej: macica leży między pęcherzem moczowym a odbytnicą w przodopochyleniu (*anteversio*) i przodozgięciu (*anteflexio*), a otrzewna tworzy przed nią płytkie zagłębienie pęcherzowo-maciczne (*excavatio vesicouterina*), za nią zaś głębokie zagłębienie odbytniczo-maciczne (*excavatio rectouterina*), sięgające tylnego sklepienia pochwy.
+@fig miednica-zenska | Miednica żeńska w przekroju pośrodkowym: macica w przodopochyleniu (*anteversio*) i przodozgięciu (*anteflexio*), przed nią i za nią zagłębienia otrzewnej.
 
 W prawidłowym położeniu zasadniczym macica leży **pośrodkowo i osiowo**: pośrodku miednicy małej, a jej długa oś odpowiada mniej więcej osi miednicy. Jest przy tym:
 
@@ -68,7 +68,7 @@ Omacicze jest nieprzesuwalnie zrośnięte z mięśniówką. Tylko z przodu, w ob
 ## Więzadło szerokie i przymacicze (s. 316–317, 333, 350–351, 421–422)
 ### Więzadło szerokie macicy
 Wewnętrzne narządy płciowe żeńskie objęte są fałdem otrzewnej, wypuklonym przez macicę i jajowód. Od brzegów macicy fałd ten biegnie obustronnie, w płaszczyźnie czołowej, do bocznej ściany miednicy małej jako **więzadło szerokie macicy** (*lig. latum uteri*). Ma ono blaszkę przednią i tylną. Oba więzadła razem z macicą tworzą poprzeczną przegrodę, która dzieli jamę otrzewnej miednicy małej kobiety na część przednią i tylną.
-@fig wiezadlo-szerokie | Przekrój strzałkowy więzadła szerokiego macicy (*lig. latum uteri*) bocznie od macicy: w górnym brzegu leży jajowód na krezce jajowodu, z blaszki tylnej wychodzi krezka jajnika z jajnikiem, niżej krezka macicy z więzadłem obłym pod blaszką przednią, a u podstawy przymacicze z tętnicą maciczną, splotem żylnym macicznym i moczowodem biegnącym poniżej tętnicy.
+@fig wiezadlo-szerokie | Więzadło szerokie (*lig. latum uteri*) w przekroju strzałkowym bocznie od macicy: trzy krezki i przymacicze, w którym tętnica maciczna leży nad moczowodem.
 
 Więzadło szerokie składa się z trzech części:
 

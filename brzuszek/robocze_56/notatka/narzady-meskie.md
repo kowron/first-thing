@@ -62,7 +62,7 @@ Przegródki dzielą miąższ na około 200 **zrazików jądra** (*lobuli testis*
 
 ### Cewki nasienne i siatka jądra
 Zrazik wypełniają **cewki nasienne kręte** (*tubuli seminiferi contorti*), po 1–4 w każdym; w całym jądrze jest ich około 400–450. Cewka ma grubość 0,1–0,3 mm i przeciętnie około 50 cm długości (30–80 cm), jest więc silnie powyginana. W cewkach krętych powstają plemniki. Cewki jednego zrazika zespalają się ze sobą, a przez otwory w przegródkach łączą się także z cewkami zrazików sąsiednich. Wszystkie zdążają ku wierzchołkowi zrazika.
-@fig jadro-najadrze | Jądro i najądrze w przekroju podłużnym: błona biaława, śródjądrze (*mediastinum testis*), przegródki i zraziki oraz droga nasienia od cewek nasiennych krętych przez siatkę jądra i przewód najądrza do nasieniowodu (strzałki, etapy 1–6).
+@fig jadro-najadrze | Lewe jądro i najądrze w przekroju podłużnym: droga nasienia od cewek krętych przez siatkę jądra (*rete testis*) i przewód najądrza do nasieniowodu.
 
 W pobliżu śródjądrza cewki kręte każdego zrazika łączą się pod ostrym kątem w jeden krótki, prosto biegnący przewód – **cewkę nasienną prostą** (*tubulus seminiferus rectus*). Cewki proste różnią się od krętych nie tylko przebiegiem: nie wytwarzają już plemników i są dla nasienia pierwszym odcinkiem dróg wyprowadzających.
 

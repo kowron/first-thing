@@ -117,6 +117,8 @@ Normalnie wypełniony pęcherz zawiera około 350 ml moczu; nie czuje się jeszc
 ## Otrzewna pęcherza i przestrzeń załonowa (s. 220–222)
 Otrzewna nie pokrywa całego pęcherza i łączy się z nim luźno, więc przy jego wypełnianiu łatwo się przesuwa.
 
+@fig miednica-meska | Miednica męska w przekroju pośrodkowym: przebieg otrzewnej przy pęcherzu pustym i przy wypełnionym, który unosi ją nad spojenie łonowe.
+
 W pęcherzu pustym otrzewna pokrywa tylko powierzchnię górną; tworzy na niej poprzeczny fałd zapasowy (*plica vesicalis transversa*), który przy dużym wypełnieniu się wygładza. W pęcherzu wypełniającym się powleka szczyt i ścianę tylną; powierzchnia przednia i dno pozostają bez otrzewnej. Na ścianie tylnej sięga ku dołowi mniej więcej do linii łączącej wejścia moczowodów (*linea interureterica*). U mężczyzny nie są więc pokryte bańki nasieniowodów ani pęcherzyki nasienne, z wyjątkiem ich wierzchołków; przeważnie nie jest też pokryte małe trójkątne pole między bańkami. Po bokach otrzewna nie sięga poniżej więzadeł pępkowych przyśrodkowych.
 
 Ku górze otrzewna pęcherza przechodzi w otrzewną przedniej ściany brzucha, a bocznie – w otrzewną bocznej ściany miednicy.
@@ -204,7 +206,6 @@ W postawie pionowej wierzchołek krzywizny podłonowej nie leży wyżej, lecz ra
 - ~ Sztywny cewnik musi być wygięty odpowiednio do krzywizny podłonowej. Przy cewnikowaniu unosi się więc prącie ku ścianie brzucha, a gdy cewnik dojdzie do krzywizny podłonowej, powoli opuszcza się je razem z cewnikiem.
 
 ### Części
-@fig miednica-meska | Przekrój strzałkowy miednicy męskiej: pęcherz moczowy, gruczoł krokowy i cewka moczowa męska (*urethra masculina*) z trzema częściami, dwiema krzywiznami, trzema zwężeniami i trzema rozszerzeniami.
 | Część | Nazwa łacińska | Długość | Położenie |
 | sterczowa | *pars prostatica* | 3–4 cm | w gruczole krokowym |
 | błoniasta | *pars membranacea* | 2–3 cm; najkrótsza | w przeponie moczowo-płciowej i tuż pod nią |

@@ -16,10 +16,8 @@ gr_od = [(178, 228), (184, 243), (190, 261), (194, 282)]
 
 
 def czesci():
-    S.add('<g %s>' % rozmycie(S, 3))
-    S.path(polyline(z.T(cr_pts(gr_dno, 6) + [(310, 60), (300, 0), (210, 0), (203, 40)])) + 'Z', fill='bg', fop=.55)
-    S.path(polyline(z.T(cr_pts(gr_wp, 6) + [(203, 70), (188, 62), (168, 66)])) + 'Z', fill='musc', fop=.42)
-    S.eg()
+    miekki(S, z.T(cr_pts(gr_dno, 6) + [(310, 60), (300, 0), (210, 0), (203, 40)]), 'bg', .55, 3)
+    miekki(S, z.T(cr_pts(gr_wp, 6) + [(203, 70), (188, 62), (168, 66)]), 'musc', .42, 3)
     S.path(polyline(z.T(cr_pts(gr_od, 6) + [(110, 300), (100, 200), (176, 200)])) + 'Z', fill='musc', fop=.3)
 
 
@@ -70,7 +68,4 @@ if '-b' not in sys.argv:
     S.text(x, y, 'bez ostrej granicy', size=11.5, weight=500, anchor='middle', op=.75)
     S.text(370, 232, [('ramię', 12.5, 650), ('zstępujące', 12.5, 650), ('miesza', 11.5, 500, .8)], anchor='end')
     S.text(148, 364, [('ramię', 12.5, 650), ('wstępujące', 12.5, 650), ('opróżnia', 11.5, 500, .8)])
-if len(sys.argv) > 1:
-    S.save(sys.argv[1] + '/zoladek-czesci.svg')
-else:
-    zapisz(S)
+zapis(S)

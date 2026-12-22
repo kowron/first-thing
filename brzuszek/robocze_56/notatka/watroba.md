@@ -28,7 +28,7 @@ W tylnej części powierzchni górnej, po obu stronach płaszczyzny pośrodkowej
 
 ## Powierzchnia dolna (s. 302–303)
 **Powierzchnia dolna** (*facies inferior*) jest spłaszczona i nierówna, biegnie skośnie do przodu, ku dołowi i na prawo. Spoczywa na narządach jamy brzusznej. Biegną na niej dwie bruzdy strzałkowe, zwane dołami, połączone krótszą bruzdą poprzeczną; razem układają się w literę **H**. Między ramionami strzałkowymi, do przodu od poprzeczki, leży **płat czworoboczny** (*lobus quadratus*), a do tyłu od niej **płat ogoniasty** (*lobus caudatus*).
-@fig watroba-dolna | Powierzchnia dolna wątroby (*facies inferior*) widziana od dołu: bruzdy układają się w literę H – dół strzałkowy lewy z więzadłem obłym i więzadłem przewodu żylnego, doły strzałkowe prawe z pęcherzykiem żółciowym i żyłą główną dolną oraz wnęka wątroby w poprzeczce; między ramionami płat czworoboczny i ogoniasty.
+@fig watroba-dolna | Powierzchnia dolna wątroby (*facies inferior*) od dołu: bruzdy w kształcie litery H, wnęka wątroby, płat czworoboczny i ogoniasty.
 
 | Ramię litery H | Odcinek przedni | Odcinek tylny |
 | lewe – dół strzałkowy lewy (*fossa sagittalis sinistra*) | dół żyły pępkowej (*fossa venae umbilicalis*) z więzadłem obłym | dół przewodu żylnego (*fossa ductus venosi*) z więzadłem przewodu żylnego |
@@ -144,7 +144,7 @@ We wnęce dzieli się na dwie gałęzie. Gałąź lewa, krótsza, zaopatruje pł
 
 ### Żyła wrotna
 **Żyła wrotna** (*v. portae*) ma 15–20 mm średnicy i doprowadza do wątroby znacznie więcej krwi niż tętnica. Powstaje ku tyłowi od głowy trzustki – według t. V (s. 537) za jej szyjką, na granicy głowy i trzonu – z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej; ta ostatnia często uchodzi już do jednej z dwóch poprzednich. Pień ma około 8–10 cm długości. Krzyżuje tylną powierzchnię części górnej dwunastnicy, biegnie w więzadle wątrobno-dwunastniczym, za przewodem żółciowym wspólnym i tętnicą wątrobową właściwą, i we wnęce dzieli się na gałąź prawą i lewą.
-@fig zyla-wrotna | Żyła wrotna (*v. portae*) powstaje z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej; żółte pola 1–4 to zespolenia z układem żył głównych: przełykowe, odbytnicze, pępkowe i zaotrzewnowe.
+@fig zyla-wrotna | Żyła wrotna (*v. portae*) od przodu: korzenie, gałęzie i cztery zespolenia (1–4), którymi krew przy przeszkodzie omija wątrobę.
 
 Gałąź prawa zaopatruje płat prawy, lewa – większość płata lewego. Płat ogoniasty otrzymuje dopływy zwykle wprost z pnia żyły wrotnej. Płat czworoboczny i przylegający odcinek płata lewego mają osobną odnogę gałęzi lewej; jest ona pozostałością żyły pępkowej, która w tym końcowym odcinku zachowuje światło.
 

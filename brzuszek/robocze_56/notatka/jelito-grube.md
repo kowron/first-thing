@@ -185,7 +185,7 @@ Ruchy robaczkowe przebiegają tu podobnie jak w jelicie cienkim, ale w okrężni
 
 ## Naczynia jelita ślepego i okrężnicy (s. 276, 286–287)
 Całe jelito grube zaopatrują dwie tętnice: **krezkowa górna** i **krezkowa dolna**. Szczegóły przebiegu pochodzą z t. V (s. 380–390).
-@fig jelito-grube-tetnice | Tętnice jelita grubego: gałęzie tętnicy krezkowej górnej (*a. mesenterica superior*) i dolnej (*a. mesenterica inferior*) łączą się łukami w jeden ciąg wzdłuż okrężnicy, a granica obu obszarów przypada między prawymi 2/3 a lewą 1/3 okrężnicy poprzecznej.
+@fig jelito-grube-tetnice | Tętnice jelita grubego od przodu: gałęzie krezkowej górnej (beż) i dolnej (fiolet) łączą się łukami; granica dzieli okrężnicę poprzeczną na 2/3 i 1/3.
 
 | Tętnica | Zaopatruje | Gałęzie do jelita grubego |
 | krezkowa górna (*a. mesenterica superior*) | jelito ślepe, wyrostek robaczkowy, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej | t. krętniczo-okrężnicza, t. okrężnicza prawa, t. okrężnicza środkowa |
@@ -308,7 +308,7 @@ Odbytnicę i leżące przed nią narządy miednicy otacza blaszka tkanki łączn
 
 ## Odbytnica – budowa ściany (s. 291–297)
 Ściana odbytnicy, jak ściana całej cewy jelitowej, ma trzy warstwy. **Błonę zewnętrzną** tworzy częściowo otrzewna, a tam, gdzie jej nie ma – tkanka łączna, w której biegną naczynia krwionośne odbytnicy, zanim wejdą do błony mięśniowej.
-@fig odbytnica | Odbytnica w przekroju czołowym: bańka odbytnicy (*ampulla recti*) z trzema fałdami poprzecznymi, część kroczowa ze słupami i zatokami odbytniczymi oraz pierścieniem odbytniczym, oba zwieracze, dźwigacz odbytu i otrzewna pokrywająca tylko górną 1/3 powierzchni bocznych.
+@fig odbytnica | Odbytnica w przekroju czołowym od przodu: bańka (*ampulla recti*) z trzema fałdami poprzecznymi, część kroczowa ze słupami i zatokami, oba zwieracze.
 
 ### Błona mięśniowa
 **Błona mięśniowa** jest znacznie grubsza niż w innych częściach jelita i składa się, jak w całym jelicie, z gładkiej warstwy zewnętrznej podłużnej i wewnętrznej okrężnej.

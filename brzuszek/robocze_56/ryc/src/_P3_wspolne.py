@@ -355,7 +355,7 @@ def kompakt(d):
 def odchudz(S):
     """Render -> względne ścieżki + powtórzone kształty jako <use>."""
     svg = S.render()
-    svg = _re.sub(r'(<path d=")([^"]*)(")', lambda m: m.group(1) + kompakt(m.group(2)) + m.group(3), svg)
+    svg = _re.sub(r'(<path d=")([^"]*)(")', lambda m: m.group(1) + (m.group(2) if _re.search('[lhvqcst]', m.group(2)) else kompakt(m.group(2))) + m.group(3), svg)
     cnt = {}
     for d in _re.findall(r'<path d="([^"]{120,})"', svg):
         cnt[d] = cnt.get(d, 0) + 1
@@ -366,7 +366,13 @@ def odchudz(S):
         defs.append('<path id="%s" d="%s"/>' % (i, d))
     if defs:
         svg = svg.replace('<defs>', '<defs>' + ''.join(defs), 1)
-    return svg
+    # wspólne style raz, na grupie; krótsze liczby
+    i = svg.index('</defs>') + 7 if '</defs>' in svg else svg.index('</title>') + 8
+    glowa, cialo_ = svg[:i], svg[i:].replace('</svg>', '')
+    cialo_ = cialo_.replace(';stroke-linecap:round;stroke-linejoin:round', '').replace('stroke-linejoin:round;', '').replace(';stroke-linejoin:round', '')
+    cialo_ = _re.sub(r'(<(?:path|use)[^>]*style=")fill:none;', r'\1', cialo_)
+    cialo_ = _re.sub(r'(opacity|width|dasharray):0\.(\d)', r'\1:.\2', cialo_)
+    return glowa + '\n<g style="fill:none;stroke-linecap:round;stroke-linejoin:round">' + cialo_.rstrip() + '\n</g>\n</svg>\n'
 
 
 def zapisz2(S, plik=None):
@@ -374,3 +380,74 @@ def zapisz2(S, plik=None):
     p = plik or os.path.join(R.OUT, S.fid + '.svg')
     open(p, 'w', encoding='utf-8').write(svg)
     print(S.fid, 'H', S.h, '%.0f KB' % (len(svg.encode()) / 1024), p)
+
+
+# ---------------------------------------------------------------- odbytnica (przekrój pośrodkowy) – wspólna dla obu miednic
+OS_R = [(4.85, -10.6), (5.55, -9.2), (6.35, -7.85), (7.15, -6.55), (7.8, -5.3), (8.2, -4.2), (8.32, -2.9), (8.2, -1.6), (7.9, -.3), (7.45, .9), (6.98, 2.0), (6.72, 3.0), (6.92, 3.95), (7.38, 4.8), (7.68, 5.45)]
+SZ_R = [1.3, 1.25, 1.2, 1.25, 1.45, 1.75, 1.95, 2.15, 2.6, 2.85, 2.55, 1.75, 1.35, 1.25, 1.1]
+
+
+def zarys_rury(os_, sz):
+    n = len(os_); N_ = normals(os_); L_, R_ = [], []
+    h0 = sz(0) * .42; cap = (os_[0][0] + N_[0][1] * -h0, os_[0][1] + N_[0][0] * h0)
+    for i, (p, nn) in enumerate(zip(os_, N_)):
+        w = sz(i / (n - 1)) / 2
+        L_.append((p[0] + nn[0] * w, p[1] + nn[1] * w)); R_.append((p[0] - nn[0] * w, p[1] - nn[1] * w))
+    return L_[::5] + [L_[-1]] + R_[::-1][::5] + [R_[0], cap]
+
+
+def odbytnica(S, U, os_=None, sz=None):
+    os_ = cr_pts(os_ or OS_R, 10)
+    SZ = sz or SZ_R
+    m_ = len(SZ) - 1
+
+    def szer_r(t, m=0):
+        i = min(m_ - 1, int(t * m_)); q = t * m_ - i
+        return SZ[i] + (SZ[i + 1] - SZ[i]) * q - m
+    rz = zarys_rury(os_, szer_r)
+    rw = zarys_rury(os_, lambda t: max(.12, szer_r(t, .86) - (.35 * max(0, t - .8) / .2)))
+    drz, drw = d_zam(U(rz)), d_zam(U(rw))
+    bryla(S, drz, 'rect', fill='musc', cien='musc', moc=.5, kontur=0)
+    prz, prw = wielokat(U(rz)), wielokat(U(rw))
+    peczki(S, prz.difference(prw.buffer(2.2)).buffer(-.4), kat_do_linii(cr_pts(U(rz + rz[:1]), 6)), n=130, L=6, w=1.2, op=.3, seed=5, odst=4.8)
+    S.path(drw, fill='bg')
+    S.path(drw, fill='soft')
+    S.path(drw, fill=S.lingrad('rl', U(6.2, 0)[0], U(0, -3)[1], U(9.3, 0)[0], U(0, 2)[1], [(0, 'musc', .5), (.5, 'musc', .22), (1, 'musc', .06)], 'userSpaceOnUse'))
+    S.add('<g %s>' % S.clip('rl-c', drw))
+    for q in ([(6.8, -1.0), (7.5, -.55), (8.2, -.75), (8.9, -1.3)], [(7.0, -3.0), (7.6, -2.65), (8.2, -2.75), (8.7, -3.1)]):
+        S.path(d_otw(U(q)), stroke='cc', sw=5, sop=.1, attrs='transform="translate(0 3)"')
+        S.path(d_otw(U(q)), stroke='soft', sw=3.4, sop=1)
+        S.path(d_otw(U(q)), stroke='cc', sw=1, sop=.5, attrs='transform="translate(0 1.6)"')
+    for dx in (-.28, -.1, .08, .26):
+        S.path(d_otw(U([(7.15 + dx * 1.7, 2.7), (7.0 + dx * 1.1, 3.6), (7.15 + dx * .8, 4.4), (7.38 + dx * .5, 5.4)])), stroke='cc', sw=1, sop=.28)
+    S.eg()
+    S.path(drw, stroke='cc', sw=1.1, sop=.7)
+    S.path(drz, stroke='cc', sw=1.8)
+
+
+def zwieracz(S, U):
+    """Zwieracz zewnętrzny odbytu – przekrojony z przodu i z tyłu kanału."""
+    for q, s in ([(6.0, 4.9), (6.35, 4.75), (6.75, 5.35), (6.95, 5.9), (6.4, 5.95), (6.0, 5.55)], 1), ([(8.05, 4.3), (8.5, 4.2), (8.65, 4.8), (8.1, 5.5), (7.8, 5.65), (7.95, 5.0)], 2):
+        q = U(q)
+        S.path(d_zam(q), fill='musc', stroke='cc', sw=1.2)
+        kropki(S, wielokat(q).buffer(-1.5), 16, .9, 'cc', .4, s)
+
+
+def naczynie(S, pts, w0, w1=None, kolor='art', obrys=True, swiatlo=True):
+    """Lżejsza wersja naczynia z biblioteki: brzegi rurki jako krzywe (kilka razy mniej punktów)."""
+    c = cr_pts(pts, 4)
+    w1 = w0 if w1 is None else w1
+
+    def rura(a, b):
+        _, l, r = tube(c, a, b)
+        q = smooth(r[::-1], False)
+        return smooth(l, False) + 'L' + q[1:] + 'Z'
+    if obrys:
+        S.path(rura(w0 + 1.7, w1 + 1.5), fill='cc', op=.9)
+        S.circle(c[-1][0], c[-1][1], (w1 + 1.5) / 2, fill='cc', op=.9)
+    S.path(rura(w0, w1), fill=kolor)
+    S.circle(c[-1][0], c[-1][1], w1 / 2, fill=kolor)
+    if swiatlo and w0 > 2.6:
+        hl = offset_poly(c, w0 * .18)
+        S.path(smooth(hl[::2] + ([hl[-1]] if len(hl) % 2 == 0 else [])), stroke='bg', sw=max(.7, w0 * .2), sop=.45)
+    return cr_pts(pts, 14)

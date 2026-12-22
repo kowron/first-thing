@@ -1,5 +1,5 @@
 # Wspólne pomocniki zlecenia P2 (otrzewna, jelito grube, odbytnica, wątroba od dołu)
-import sys, os, math, random
+import sys, os, math, random, re
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import ryclib as R
 from ryclib import *
@@ -116,6 +116,17 @@ class Rys(Svg):
     def wyt(self, name, extra=''):
         self.add('<g clip-path="url(#%s)"%s>' % (self.id(name + 'C'), ' ' + extra if extra else ''))
 
+    def render(self):
+        """zakończenia linii (dziedziczone) raz na całą rycinę – lżejszy plik"""
+        t = super().render()
+        k = ';stroke-linecap:round;stroke-linejoin:round'
+        t = t.replace(k, '').replace('fill:none;', '')
+        t = re.sub(r'(?<![\d.])0\.(\d)', r'.\1', t)
+        t = re.sub(r'(?<=\d) (?=-)', '', t) if False else t
+        i = t.index('</defs>') + 7 if '</defs>' in t else t.index('</title>') + 8
+        j = t.rindex('</svg>')
+        return t[:i] + '\n<g style="fill:none;stroke-linecap:round;stroke-linejoin:round">' + t[i:j] + '</g>\n' + t[j:]
+
     def zap(self, final=False):
         p = os.path.join(OUT if final else ROB, self.fid + '.svg')
         self.save(p)
@@ -123,24 +134,26 @@ class Rys(Svg):
 
 
 def bryla(S, name, d, baza='soft', ton='musc', t0=.08, t1=.5, glebia=10, kontur=1.7, rzut=(2, 3), rzut_op=.1, blask=.35, ciemny=.055,
-          konturop=1, zostaw=False):
+          konturop=1, zostaw=False, lekka=False):
     """Bryła: cień rzucony, podkład, gradient (światło z lewej-góry), miękki cień własny po prawej-dole, światło po lewej-górze."""
     if not isinstance(d, str):
         d = gd(d)
     S.ks(name, d)
     if rzut:
         S.uz(name, fill='cc', tr=rzut, fop=rzut_op)
-    S.uz(name, fill='bg')
-    if baza:
-        S.uz(name, fill=baza)
+    S.uz(name, fill=baza or 'bg')
     g = S.lingrad(name + 'G', .15, 0, .85, 1, [(0, ton, t0), (.55, ton, (t0 + t1) / 2), (1, ton, t1)])
     S.uz(name, fill=g)
     S.wyt(name)
     q = glebia
-    for w, o in ((2.4, .8), (1.6, 1), (.9, 1.2)):
-        S.uz(name, stroke='cc', sw=round(q * w, 1), sop=round(ciemny * o, 3), tr=(_f(-q * .3), _f(-q * .38)))
-    for w, o in ((1.3, .5), (.6, .9)):
-        S.uz(name, stroke='bg', sw=round(q * w, 1), sop=round(blask * o, 3), tr=(_f(q * .28), _f(q * .32)))
+    H = '#' + S.id(name)
+
+    def obwod(kol, lista):
+        S.add('<g style="stroke:%s">' % col(kol) + ''.join(
+            '<use href="%s" transform="translate(%s %s)" stroke-width="%s" stroke-opacity="%s"/>' % (H, _f(a), _f(b), _f(w), ('%.3f' % o).lstrip('0').rstrip('0'))
+            for w, o, a, b in lista) + '</g>')
+    obwod('cc', [(q * w, ciemny * o, -q * .3, -q * .38) for w, o in (((1.8, 2.2),) if lekka else ((2.4, .8), (1.6, 1), (.9, 1.2)))])
+    obwod('bg', [(q * w, blask * o, q * .28, q * .32) for w, o in (((.8, 1.2),) if lekka else ((1.3, .5), (.6, .9)))])
     if not zostaw:
         S.eg()
     if kontur and not zostaw:
@@ -176,7 +189,7 @@ def tluszcz(S, g, r=5, kolor='yel', op=.35, sw=.8, fill=None, fop=.25, seed=3, w
             if q.is_empty or q.area < r * r * .5:
                 continue
             for z in (q.geoms if hasattr(q, 'geoms') else [q]):
-                D.append(gd(z, .22))
+                D.append(gd(z, .3))
     d = ''.join(D)
     S.path(d, fill=fill or 'none', fop=fop if fill else None, stroke=kolor, sw=sw, sop=op)
 
@@ -199,7 +212,7 @@ def rysuj_rurki(S, lista, kolor='art', obrys=1.3, tol=.12, swiatlo=.5):
     hl = []
     for it in lista:
         pts, w0, w1 = it[:3]
-        g, c = rurka(S, pts, w0, w1)
+        g, c = rurka(S, pts, w0, w1, start=len(it) > 3)
         G.append(g)
         if w0 >= 2.4:
             of = offset_poly(c, w0 * .17)
@@ -270,3 +283,132 @@ def jelito(S, name, g, sciana=3.4, amp=2.2, lam=6, seed=1, kontur=1.6, ton='musc
     w = faldy(inn, amp, lam, seed)
     wkleslosc(S, name + 'w', w, dno=ton, op=dno, glebia=max(3, math.sqrt(w.area) * .16), kontur=1, ciemny=.07)
     return w
+
+
+def kropki(S, poly, n=60, r=.9, kolor='cc', op=.3, seed=3):
+    """Kropkowanie w lekkim zapisie: punkty jako kreski zerowej długości z okrągłym końcem (dwie wielkości)."""
+    rnd = random.Random(seed)
+    minx, miny, maxx, maxy = poly.bounds
+    D = {0: [], 1: []}
+    k = 0
+    for _ in range(n * 40):
+        if k >= n:
+            break
+        x, y = rnd.uniform(minx, maxx), rnd.uniform(miny, maxy)
+        if poly.contains(Point(x, y)):
+            D[k % 2].append('M%s %sh0' % (_f(round(x, 1)), _f(round(y, 1))))
+            k += 1
+    for j, w in ((0, 1.35), (1, 2.15)):
+        if D[j]:
+            S.path(''.join(D[j]), stroke=kolor, sw=round(r * w, 2), sop=op)
+
+
+R.kropki = kropki
+
+
+def pieczatka(S, x, y, t, kolor='teal', size=11.5, anchor='middle', pad=7):
+    """Krótki napis w obwódce (stempel)"""
+    w = szer(t, size, 650) + 2 * pad
+    x0 = x - w / 2 if anchor == 'middle' else x
+    S.rect(x0, y - 10.5, w, 17, 8.5, fill='bg', stroke=kolor, sw=1.2)
+    S.rect(x0, y - 10.5, w, 17, 8.5, fill=kolor, fop=.13)
+    S.text(x0 + w / 2, y + 2, t, size=size, weight=650, anchor='middle', halo=False)
+    return w
+
+
+# ---------- jelito grube od zewnątrz ----------
+class Okreznica:
+    """Okrężnica wzdłuż osi: nieregularne wypuklenia (osobno po obu stronach), wcięcia, taśma swobodna.
+    os_ – punkty osi (rzadkie), w(t) – szerokość, h(t) – wyrazistość wypukleń 0..1, tas – przesunięcie taśmy (ułamek szerokości)."""
+
+    def __init__(self, os_, w, h=lambda t: 1, seed=1, lam=.68, amp=.15, tas=-.06):
+        self.p = resample(cr_pts(os_, 14), 1.0)
+        self.s = arclen(self.p)
+        self.L = self.s[-1]
+        self.n = normals(self.p)
+        self.w, self.h, self.tas = w, h, tas
+        rnd = random.Random(seed)
+        self.gr = []
+        for bok in (0, 1):
+            g, x = [0.0], 0.0
+            while x < self.L:
+                x += w(min(1, x / self.L)) * lam * rnd.uniform(.72, 1.3)
+                g.append(x)
+            self.gr.append(g)
+        self.k = [[rnd.uniform(.75, 1.15) for _ in g] for g in self.gr]
+        self.amp = amp
+        E = [[], []]
+        for (x, y), s, (nx, ny) in zip(self.p, self.s, self.n):
+            t = s / self.L
+            for bok, z in ((0, 1), (1, -1)):
+                r = self.prom(s, bok)
+                E[bok].append((x + z * nx * r, y + z * ny * r))
+        self.E = E
+        self.g = Polygon(E[0] + E[1][::-1]).buffer(0)
+        if hasattr(self.g, 'geoms'):
+            self.g = max(self.g.geoms, key=lambda q: q.area)
+
+    def prom(self, s, bok):
+        t = s / self.L
+        g = self.gr[bok]
+        j = max(i for i, q in enumerate(g) if q <= s + 1e-6)
+        j = min(j, len(g) - 2)
+        u = (s - g[j]) / (g[j + 1] - g[j])
+        b = math.sin(math.pi * min(1, max(0, u))) ** .62
+        W0 = self.w(t)
+        return W0 / 2 * (1 - self.amp * 2 * self.h(t) * (1 - b * self.k[bok][j]))
+
+    def pkt(self, s, q):
+        """punkt w odległości q (ułamek szerokości, + = strona 0) od osi na długości s"""
+        i = min(len(self.p) - 1, max(0, int(round(s))))
+        W0 = self.w(self.s[i] / self.L)
+        return (self.p[i][0] + self.n[i][0] * q * W0, self.p[i][1] + self.n[i][1] * q * W0)
+
+    def faktura(self, S, s0=0, s1=None, tasma=True, op=1, swiatlo=(-.55, -.83)):
+        """wcięcia, cienie i błyski na wypukleniach, taśma; rysuj po bryla()"""
+        s1 = s1 or self.L
+        C, CI, BL = [], [], []
+        for bok, z in ((0, 1), (1, -1)):
+            for j, x in enumerate(self.gr[bok]):
+                if not (s0 + 2 < x < s1 - 2):
+                    continue
+                t = x / self.L
+                if self.h(t) < .25:
+                    continue
+                a = self.pkt(x, z * (.5 - self.amp * self.h(t) * .9))
+                m = self.pkt(x + 1.8, z * .3)
+                b = self.pkt(x + .5, z * max(.1, abs(self.tas) + .09))
+                C.append('M%s %sQ%s %s %s %s' % (_f(a[0]), _f(a[1]), _f(m[0]), _f(m[1]), _f(b[0]), _f(b[1])))
+                c1, c2 = self.pkt(x + 3.6, z * .42), self.pkt(x + 5, z * .26)
+                CI.append('M%s %sQ%s %s %s %sQ%s %s %s %sZ' % (_f(a[0]), _f(a[1]), _f(m[0]), _f(m[1]), _f(b[0]), _f(b[1]), _f(c2[0]), _f(c2[1]), _f(c1[0]), _f(c1[1])))
+            for j in range(len(self.gr[bok]) - 1):
+                a, b = self.gr[bok][j], self.gr[bok][j + 1]
+                x = (a + b) / 2
+                if not (s0 + 3 < x < s1 - 3) or self.h(x / self.L) < .25:
+                    continue
+                i = min(len(self.n) - 1, int(x))
+                if (self.n[i][0] * z) * swiatlo[0] + (self.n[i][1] * z) * swiatlo[1] < .1:
+                    continue
+                q = z * .33
+                u0, u1 = self.pkt(a + (b - a) * .28, q), self.pkt(a + (b - a) * .72, q)
+                um = self.pkt(x, z * .385)
+                BL.append('M%s %sQ%s %s %s %s' % (_f(u0[0]), _f(u0[1]), _f(um[0]), _f(um[1]), _f(u1[0]), _f(u1[1])))
+        if CI:
+            S.path(''.join(CI), fill='cc', fop=round(.13 * op, 3))
+            S.path(''.join(C), stroke='cc', sw=1.1, sop=round(.5 * op, 3))
+            S.path(''.join(BL), stroke='bg', sw=2.6, sop=round(.6 * op, 3))
+        if tasma:
+            self.tasma(S, s0, s1)
+
+    def tasma(self, S, s0, s1, w=.15, kon=0):
+        L_, P_ = [], []
+        n = int((s1 - s0) / 3)
+        for i in range(n + 1):
+            s = s0 + (s1 - s0) * i / n
+            q = w * (1 if not kon else max(.12, min(1, (n - i) / (n * kon))))
+            L_.append(self.pkt(s, self.tas + q / 2))
+            P_.append(self.pkt(s, self.tas - q / 2))
+        g = Polygon(L_ + P_[::-1]).buffer(0)
+        S.path(gd(g, .15), fill='bg')
+        S.path(gd(g, .15), fill='bone', fop=.75, stroke='cc', sw=.8, sop=.45)
+        return g

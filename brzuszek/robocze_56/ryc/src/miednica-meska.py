@@ -4,7 +4,7 @@ from _P3_wspolne import *
 
 H = 640
 S = Svg('miednica-meska', H, 'Przekrój pośrodkowy miednicy męskiej: narządy i przebieg otrzewnej przy pęcherzu pustym i wypełnionym')
-U = Uklad(157, 214, 18)
+U = Uklad(160, 214, 18)
 BEZ = '--bez' in sys.argv
 
 # ------------------------------------------------------------------ zarysy
@@ -34,11 +34,11 @@ kan = [(8.6, -10.9), (9.5, -8.9), (10.4, -6.9), (10.85, -4.8), (10.95, -3.0), (1
 S.path(d_zam(U(kan)), fill='soft4', stroke='cc', sw=1, sop=.4)
 
 # tkanka łączna miednicy (podotrzewnowa)
-tk = [(-.6, -2.4), (.4, -1.2), (1.35, .3), (1.9, 2.2), (2.2, 2.9), (5.2, 4.1), (6.2, 4.6), (8.4, 3.6), (9.2, 1.1), (9.75, -1), (9.6, -3.2), (8.6, -5.8), (7, -8), (5.2, -10.3), (5.0, -10.0), (6.4, -5), (5.9, -1), (3, -2), (-.4, -3)]
+tk = [(-.6, -2.4), (.4, -1.2), (1.35, .3), (1.9, 2.2), (2.2, 2.9), (5.2, 4.1), (6.2, 4.6), (8.4, 3.6), (9.2, 1.1), (9.75, -1), (9.6, -3.2), (8.6, -5.8), (7.2, -8), (5.6, -10.6), (4.2, -10.6), (5.2, -8.0), (6.4, -5), (5.9, -1), (3, -2), (-.4, -3)]
 S.path(d_zam(U(tk)), fill='soft', fop=.75)
 
 # ------------------------------------------------------------------ jama otrzewnej
-OTRZ = [(-2.95, -10.3), (-2.93, -7.5), (-2.75, -5.2), (-2.1, -3.7), (-1.0, -2.85), (.2, -2.4), (.95, -2.1), (2.1, -1.62), (3.4, -1.45), (4.6, -1.72), (5.3, -1.85), (5.72, -1.5), (5.86, -.95), (6.2, -.6), (6.6, -.95), (6.95, -1.7), (7.18, -2.7), (7.24, -3.7), (7.15, -4.6), (7.1, -5.35), (7.3, -5.8), (7.05, -6.7), (6.2, -8.0), (5.2, -9.4), (4.75, -10.5)]
+OTRZ = [(-2.95, -10.3), (-2.93, -7.5), (-2.75, -5.2), (-2.1, -3.7), (-1.0, -2.85), (.2, -2.4), (.95, -2.1), (2.1, -1.62), (3.4, -1.45), (4.6, -1.72), (5.3, -1.85), (5.72, -1.5), (5.86, -.95), (6.2, -.6), (6.6, -.95), (6.95, -1.7), (7.18, -2.7), (7.22, -3.7), (7.05, -4.7), (6.68, -5.6), (6.05, -6.7), (5.2, -8.0), (4.4, -9.4), (3.95, -10.6)]
 otl = U(OTRZ)
 dj = smooth(otl, False) + 'Z'
 S.path(dj, fill='bg')
@@ -51,8 +51,8 @@ kr1 = [(2.6, -7.2), (3.1, -5.6), (3.7, -4.2), (4.5, -3.2), (5.4, -2.35), (6.1, -
 krez = d_zam(U([(3.0, -7.2), (3.4, -6), (4.0, -4.6), (5.0, -3.3), (6.0, -2.6), (6.2, -3.4), (5.6, -4.8), (4.9, -6), (4.4, -7.2)]))
 S.path(krez, fill='bg'); S.path(krez, fill='soft3', fop=.55)
 petla_jelita(S, U(kr1), 21, 'j1', 1)
-S.rect(U(1, 0)[0], U(0, -7.6)[1], 130, 70, fill=S.lingrad('jw', 0, U(0, -7.2)[1], 0, U(0, -4)[1], [(0, 'bg', 1), (.45, 'bg', .8), (1, 'bg', 0)], 'userSpaceOnUse'))
-S.path(dj, fill=S.lingrad('jama2', 0, U(0, -7.6)[1], 0, U(0, -4)[1], [(0, 'teal', .1), (1, 'teal', 0)], 'userSpaceOnUse'))
+S.rect(60, U(0, -10.5)[1], 260, 125, fill=S.lingrad('jw', 0, U(0, -10.5)[1], 0, U(0, -3.4)[1], [(0, 'bg', 1), (.5, 'bg', 1), (.75, 'bg', .72), (1, 'bg', 0)], 'userSpaceOnUse'))
+S.rect(60, U(0, -10.5)[1], 260, 125, fill=S.lingrad('jw2', 0, U(0, -10.5)[1], 0, U(0, -3.4)[1], [(0, 'teal', .08), (.6, 'teal', .13), (1, 'teal', 0)], 'userSpaceOnUse'))
 S.eg()
 
 # ------------------------------------------------------------------ kości
@@ -63,45 +63,10 @@ S.path(polyline(A + B[::-1]) + 'Z', fill='bone')
 wlokna(S, cr_pts(A), cr_pts(B), 4, op=.35, przerwy=False)
 
 # ------------------------------------------------------------------ odbytnica
-OS_R = cr_pts([(7.75, -5.2), (8.2, -4.2), (8.32, -2.9), (8.2, -1.6), (7.9, -.3), (7.45, .9), (6.98, 2.0), (6.72, 3.0), (6.92, 3.95), (7.38, 4.8), (7.68, 5.45)], 10)
-SZ_R = [1.35, 1.75, 1.95, 2.15, 2.6, 2.85, 2.55, 1.75, 1.35, 1.25, 1.1]
-def szer_r(t, m=0):
-    i = min(9, int(t * 10)); q = t * 10 - i
-    return SZ_R[i] + (SZ_R[i + 1] - SZ_R[i]) * q - m
-def zar(os_, sz):
-    n = len(os_); N_ = normals(os_); L_, R_ = [], []
-    h0 = sz(0) * .42; cap = (os_[0][0] + N_[0][1] * -h0, os_[0][1] + N_[0][0] * h0)
-    for i, (p, nn) in enumerate(zip(os_, N_)):
-        w = sz(i / (n - 1)) / 2
-        L_.append((p[0] + nn[0] * w, p[1] + nn[1] * w)); R_.append((p[0] - nn[0] * w, p[1] - nn[1] * w))
-    return L_[::5] + [L_[-1]] + R_[::-1][::5] + [R_[0], cap]
-rz = zar(OS_R, szer_r)
-rw = zar(OS_R[4:], lambda t: max(.12, szer_r(.04 + .96 * t, .86) - (.35 * max(0, t - .72) / .28)))
-drz, drw = d_zam(U(rz)), d_zam(U(rw))
-bryla(S, drz, 'rect', fill='musc', cien='musc', moc=.5, kontur=0)
-prz, prw = wielokat(U(rz)), wielokat(U(rw))
-peczki(S, prz.difference(prw.buffer(2.2)).buffer(-.4), kat_do_linii(cr_pts(U(rz + rz[:1]), 6)), n=110, L=6, w=1.2, op=.3, seed=5, odst=4.4)
-S.path(drw, fill='bg')
-S.path(drw, fill='soft')
-S.path(drw, fill=S.lingrad('rl', U(6.2, 0)[0], U(0, -3)[1], U(9.3, 0)[0], U(0, 2)[1], [(0, 'musc', .5), (.5, 'musc', .22), (1, 'musc', .06)], 'userSpaceOnUse'))
-S.add('<g %s>' % S.clip('rl-c', drw))
-# fałdy poprzeczne widoczne na przeciwległej ścianie
-for q in ([(6.8, -1.0), (7.5, -.55), (8.2, -.75), (8.9, -1.3)], [(7.0, -3.0), (7.6, -2.65), (8.2, -2.75), (8.7, -3.1)]):
-    S.path(d_otw(U(q)), stroke='cc', sw=5, sop=.1, attrs='transform="translate(0 3)"')
-    S.path(d_otw(U(q)), stroke='soft', sw=3.4, sop=1)
-    S.path(d_otw(U(q)), stroke='cc', sw=1, sop=.5, attrs='transform="translate(0 1.6)"')
-# słupy odbytnicze
-for dx in (-.28, -.1, .08, .26):
-    S.path(d_otw(U([(7.15 + dx * 1.7, 2.7), (7.0 + dx * 1.1, 3.6), (7.15 + dx * .8, 4.4), (7.38 + dx * .5, 5.4)])), stroke='cc', sw=1, sop=.28)
+S.add('<g %s>' % S.clip('sk-c', dc))
+odbytnica(S, U)
+zwieracz(S, U)
 S.eg()
-S.path(drw, stroke='cc', sw=1.1, sop=.7)
-S.path(drz, stroke='cc', sw=1.8)
-
-# zwieracz zewnętrzny odbytu
-for q, s in ([(6.0, 4.9), (6.35, 4.75), (6.75, 5.35), (6.95, 5.9), (6.4, 5.95), (6.0, 5.55)], 1), ([(8.05, 4.3), (8.5, 4.2), (8.65, 4.8), (8.1, 5.5), (7.8, 5.65), (7.95, 5.0)], 2):
-    q = U(q)
-    S.path(d_zam(q), fill='musc', stroke='cc', sw=1.2)
-    kropki(S, wielokat(q).buffer(-1.5), 16, .9, 'cc', .4, s)
 
 # ------------------------------------------------------------------ pęcherzyk nasienny i bańka (obok płaszczyzny cięcia, bladsze)
 pech = [(6.02, -.5), (6.28, -.1), (6.12, .22), (6.22, .5), (5.9, .72), (5.85, 1.0), (5.5, 1.12), (5.15, 1.1), (5.2, .8), (5.45, .55), (5.4, .3), (5.65, .1), (5.62, -.2), (5.78, -.45)]
@@ -148,7 +113,7 @@ cg = [(4.75, 5.05), (4.3, 4.72), (3.4, 4.45), (2.5, 4.15), (1.6, 3.75), (.6, 3.6
 for nm, q, kol, moc, sd in (('cj', cj, 'mix', .45, 3), ('cg', cg, 'mix', .3, 4)):
     dq = d_zam(U(q))
     bryla(S, dq, nm, fill='soft4', cien=kol, moc=moc, kontur=0, rzut=.05)
-    gabczasta(S, wielokat(U(q)).buffer(-2.2), r=2.1 if nm == 'cj' else 1.6, kolor='mix', op=.5 if nm == 'cj' else .4, seed=sd, gest=.9)
+    gabczasta(S, wielokat(U(q)).buffer(-2.2), r=2.1 if nm == 'cj' else 1.8, kolor='mix', op=.5 if nm == 'cj' else .4, seed=sd, gest=.8 if nm == 'cj' else .5)
     S.path(dq, stroke='cc', sw=1.7)
 dpm = d_zam(U(prz_m))
 bryla(S, dpm, 'pm', fill='musc', cien='musc', moc=.6, kontur=1.6, rzut=0)
@@ -193,6 +158,7 @@ for q in (SK_P, SK_K, SK_T):
 # wygaszenia: góra i dół
 wygas(S, 'wg', 0, 0, 380, 62, 0, 28, 0, 62, a0=1, a1=0)
 wygas(S, 'wd', 0, U(0, 5)[1], 380, 90, 0, U(0, 5.4)[1], 0, U(0, 7.6)[1])
+wygas(S, 'wp', 350, 20, 30, 342, 356, 0, 380, 0)
 
 if BEZ:
     zapisz2(S, '/tmp/claude-0/s/560123589124/scratchpad/p3/a.svg')
@@ -212,20 +178,87 @@ S.text(368, 19, 'przekrój pośrodkowy, prawa połowa ciała', 11.5, 500, 'end',
 S.text(12, 38, '← przód', 11.5, 500, op=.8)
 S.text(368, 38, 'tył →', 11.5, 500, 'end', .8)
 # lewa kolumna
-pod(10, 68, ['więzadło', 'pępkowe', 'pośrodkowe'], [(78, 88), U(-3.08, -6.3)])
-pod(10, 126, ['szczyt', 'pęcherza'], [(50, 122), (66, 124), U(1.12, -1.78)])
-pod(10, 172, ['spojenie', 'łonowe'], [(63, 168), U(-.75, -.95)])
-pod(10, 216, ['przestrzeń', 'załonowa'], [(77, 212), U(1.12, -.62)])
+pod(8, 70, ['więzadło', 'pępkowe', 'pośrodkowe'], [(58, 81), U(-3.08, -6.6)])
+pod(8, 128, ['szczyt', 'pęcherza'], [(48, 124), (62, 125), U(1.12, -1.78)])
+pod(8, 172, ['spojenie', 'łonowe'], [(61, 168), U(-.75, -.95)])
+pod(8, 214, ['przestrzeń', 'załonowa'], [(75, 210), U(1.12, -.62)])
 # w jamie otrzewnej
-pod(116, 62, 'otrzewna', [(114, 58), U(-2.94, -8.65)], fill='teal')
-pod(124, 84, ['zagłębienie odbytniczo-', '-pęcherzowe'], [(196, 96), U(6.2, -.85)])
-pod(124, 120, ['pęcherzyk', 'nasienny'], [(184, 118), (196, 122), U(5.88, .1)])
-pod(124, 156, ['bańka', 'nasieniowodu'], [(204, 160), U(5.3, -.15)])
+pod(120, 64, 'otrzewna', [(118, 60), U(-2.94, -8.55)], fill='teal')
+pod(124, 84, ['zagłębienie', 'odbytniczo-pęcherzowe'], [(196, 80), (258, 84), U(6.2, -.85)])
+pod(126, 118, 'pęcherzyk nasienny', [(244, 114), U(5.9, .05)])
+pod(130, 137, 'bańka nasieniowodu', [(246, 134), U(5.3, -.2)])
+pod(143, 156, 'dno pęcherza', [(222, 152), U(4.85, -.35)])
 # dół
-pod(12, 366, ['opuszka prącia'], [(100, 360), U(1.9, 5.2)])
-pod(118, 374, ['przepona', 'moczowo-płciowa'], [(176, 366), U(3.9, 4.25)])
-pod(370, 322, 'odbytnica', [(312, 318), U(7.6, .6)], anchor='end')
-pod(370, 346, ['przewód', 'wytryskowy'], [(316, 342), U(4.55, 1.45)], anchor='end')
-pod(370, 384, ['gruczoł', 'krokowy'], [(320, 380), U(4.1, 2.9)], anchor='end')
-pod(236, 374, ['dno', 'pęcherza'], [(242, 362), U(4.75, -.25)])
+pod(8, 366, ['opuszka', 'prącia'], [(58, 358), U(1.4, 5.0)])
+pod(76, 378, ['przepona', 'moczowo-płciowa'], [(134, 368), U(2.35, 3.3)])
+pod(186, 378, ['gruczoł', 'krokowy'], [(212, 365), U(3.95, 2.75)])
+pod(248, 378, ['przewód', 'wytryskowy'], [(268, 365), U(4.72, 1.24)])
+pod(372, 362, 'odbytnica', [(346, 349), U(7.6, .6)], anchor='end')
+
+# ================================================================== PANEL: pęcherz wypełniony
+PY = 408
+V = Uklad(187, 566, 15.5)
+S.g(S.clip('ram', 'M9 %s L371 %s L371 %s L9 %sZ' % (PY + 1, PY + 1, H - 7, H - 7)).strip())
+skV = [(-4.5, -11), (-4.5, -7.5), (-4.45, -5), (-4.2, -2.8), (-3.95, -1.2), (-3.85, .1), (-4.15, 1.2), (-4.75, 2.5), (-5.2, 4.6), (-5.3, 6.5)]
+S.path(smooth(V(skV), False) + 'L%s %s L%s %sZ' % (f(V(7, 6.5)[0]), f(V(7, 6.5)[1]), f(V(7, -11)[0]), f(V(7, -11)[1])), fill='soft3', fop=.75)
+fatV = Polygon(V([(-4.4, -10), (-4.35, -5), (-4.05, -2.8), (-3.75, -1), (-3.7, .1), (-3.9, .9), (-2.4, .9), (-1.9, -.6), (-2.2, -2.2), (-3.0, -3.5), (-3.35, -5.5), (-3.4, -10)])).buffer(-1.5)
+tluszcz(S, fatV, r=4.6, seed=14)
+# pęcherz: jajowaty, szczyt ku górze i do przodu; ujście w tym samym miejscu
+fz = [(3.2, 1.0), (2.45, .75), (1.6, -.1), (.8, -1.15), (-.3, -2.1), (-1.55, -2.95), (-2.5, -4.1), (-2.9, -5.5), (-2.62, -6.75), (-1.7, -7.6), (-.2, -7.85), (1.7, -7.45), (3.6, -6.4), (5.0, -4.8), (5.6, -2.9), (5.5, -1.1), (4.85, .3), (4.0, .95)]
+opV = [(-2.93, -11), (-2.9, -9.2), (-2.72, -7.75), (-2.35, -7.6), (-1.55, -7.92), (-.1, -8.12), (1.85, -7.7), (3.72, -6.6), (5.18, -4.9), (5.84, -2.95), (5.85, -1.8), (6.2, -1.1), (6.65, -1.35), (7.0, -2.6), (7.2, -4.5), (7.2, -11)]
+tkV = [(-1.6, -2.4), (.4, 0), (2, 3), (4.5, 4.2), (7.4, 4), (7.4, -1.6), (6.2, -.9), (5, -4), (0, -6)]
+S.path(d_zam(V(tkV)), fill='soft', fop=.8)
+dop = smooth(V(opV), False) + 'Z'
+S.path(dop, fill='bg'); S.path(dop, fill='teal', fop=.14)
+zalV = Polygon(V([(-1.75, -2.5), (-1.5, -2.95), (.05, -2.0), (1.05, -.8), (1.8, .3), (2.35, .95), (2.1, 2.3), (1.7, 1.9), (1.35, .6), (.7, -.6), (-.2, -1.7), (-1.0, -2.3)]))
+tluszcz(S, zalV.buffer(-.4), r=3, seed=6, op=.6, gest=1.2, fill=.12)
+dfz = d_zam(V(fz))
+pfz = wielokat(V(fz)); fwp = pfz.buffer(-4.6)
+S.path(dfz, fill='cc', fop=.09, attrs='transform="translate(1.8 2.6)"')
+S.path(dfz, fill='musc')
+kr_ = resample(list(fwp.exterior.coords), 9)[:-1]
+dfw = d_zam(kr_)
+S.path(dfw, fill='bg')
+S.path(dfw, fill=S.radgrad('mocz', .36, .3, .8, [(0, 'hi', .35), (.6, 'hi', .6), (1, 'yel', .5)]))
+S.path(dfw, stroke='cc', sw=1, sop=.75)
+S.path(d_otw(V([(-2.05, -4.9), (-2.05, -5.9), (-1.5, -6.7)])), stroke='bg', sw=3, sop=.7)
+# gruczoł krokowy, przepona
+dgV = d_zam(V(gk))
+bryla(S, dgV, 'gkv', fill='soft4', cien='mix', moc=.42, kontur=0)
+zraziki(S, wielokat(V(gk)).buffer(-2), 26, 3.3, 'mix', .5, seed=5, sw=1)
+S.path(dgV, stroke='cc', sw=1.8)
+S.path(d_zam(V(prz_m)), fill='musc', stroke='cc', sw=1.4)
+cwV = cr_pts(V([(3.2, .55), (3.28, 1.1), (3.42, 2.0), (3.32, 3.0), (3.0, 3.8), (2.7, 4.4)]), 6)
+for k_, w_ in (('cc', 5), ('soft3', 3.2)):
+    S.path(smooth(cwV[::4] + [cwV[-1]], False), stroke=k_, sw=w_)
+S.path(smooth(cwV[::4] + [cwV[-1]], False), stroke='yel', sw=1, sop=.75)
+S.path(dfz, stroke='cc', sw=1.9)
+S.circle(*V(3.2, .72), 2.2, fill='soft3')
+# ściana brzucha (kresa biała), spojenie, więzadło
+S.path(tasma(V([(-3.36, -11), (-3.36, -7.5), (-3.2, -5.2), (-2.55, -3.4), (-1.5, -1.9)]), 4.6)[0], fill='bone', stroke='cc', sw=1, sop=.6)
+spojenie(S, V, 'sp2')
+wV = cr_pts(V([(-2.5, -6.95), (-2.9, -7.5), (-3.06, -8.4), (-3.1, -9.6), (-3.1, -11)]), 8)
+for k_, w_, o_ in (('cc', 4.6, 1), ('oth', 3, 1), ('bg', .9, .55)):
+    S.path(smooth(wV[::3] + [wV[-1]], False), stroke=k_, sw=w_, sop=o_)
+S.path(smooth(V(opV), False), stroke='bg', sw=5)
+S.path(smooth(V(opV), False), stroke='teal', sw=3)
+S.path(smooth(V(skV), False), stroke='bg', sw=4)
+S.path(smooth(V(skV), False), stroke='soft', sw=3.4)
+S.path(smooth(V(skV), False), stroke='cc', sw=1.8)
+S.rect(9, PY, 362, 42, fill=S.lingrad('vg', 0, PY, 0, PY + 42, [(0, 'bg', 1), (.55, 'bg', .95), (1, 'bg', 0)], 'userSpaceOnUse'))
+wygas(S, 'vd', 9, 590, 362, 44, 0, 600, 0, 632)
+wygas(S, 'vp', V(6.9, 0)[0], PY + 1, 371 - V(6.9, 0)[0], H - PY - 8, V(7.28, 0)[0], 0, V(7.4, 0)[0], 0)
+S.eg()
+S.rect(8, PY, 364, H - PY - 6, 10, fill='none', stroke='cc', sw=1, sop=.35)
+# strzałka dostępu nad spojeniem
+gr = S.marker('gr', 'art', 1.25)
+a0, a1 = V(-11.2, -5.35), V(-1.75, -5.35)
+S.path('M%s %sL%s %s' % (f(a0[0]), f(a0[1]), f(a1[0]), f(a1[1])), stroke='bg', sw=6, sop=.8)
+S.path('M%s %sL%s %s' % (f(a0[0]), f(a0[1]), f(a1[0]), f(a1[1])), stroke='art', sw=2.8, attrs='marker-end="%s"' % gr)
+S.text(18, PY + 19, 'Pęcherz wypełniony', 14, 700)
+S.text(16, 446, ['dojście do pęcherza', 'bez otwierania', 'jamy otrzewnej'], 11.5, 500, op=.85)
+pod(16, 526, ['ściana przednia'], [(108, 522), V(-2.75, -4.25)], ['bez otrzewnej,', 'przylega do', 'ściany brzucha'])
+pod(364, 452, ['otrzewna'], [(304, 448), V(4.55, -5.85)], anchor='end', fill='teal')
+S.text(364, 466, ['uniesiona:', 'na szczycie', 'i na tylnej', 'ścianie'], 11.5, 500, 'end', .8)
+pod(364, 578, ['dno pęcherza'], [(284, 574), V(4.75, .15)], ['w tym samym', 'miejscu'], anchor='end')
 zapisz2(S)

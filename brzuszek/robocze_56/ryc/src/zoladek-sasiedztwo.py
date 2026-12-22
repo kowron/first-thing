@@ -32,27 +32,33 @@ z.zoladek(S, 'za', baza=(('soft', 1),), warstwy=pola, cien='cc', moc=.2, ciemno=
 GB = [(131, 196), (125, 207), (121, 224), (120, 242), (115, 262), (106, 279), (94, 285), (85, 276), (86, 258), (96, 236), (108, 214), (120, 197)]
 bryla(S, gladka(z.T(GB)), 'gb', (('soft2', 1), ('grn', .55)), cien='grn', moc=.8, sk=.6, kontur=1.6,
       blysk=[(smooth(z.T([(112, 218), (100, 240), (94, 258)])), 5, .6)])
-# wątroba – półprzezroczysty płat z ostrym brzegiem przednim
-wm = winieta(S, 'wm', 20, 42, 300, 330, 11)
-brz = [(-20, 300), (20, 292), (62, 278), (84, 262), (98, 258), (112, 262), (133, 262)] + ac[::-1][1:-1]
-kr = cr_pts(brz + [(236, 201)], 8) + cr_pts([(236, 201), (243, 190), (249, 164), (250, 118), (239, 74), (219, 42), (190, 20)], 8)[1:]
-dw = polyline(_dec(z.T(kr + [(150, -10), (-20, -10)]))) + 'Z'
-S.add('<g %s>' % wm)
+# wątroba – półprzezroczysty płat: kopuła płata prawego, spłycenie w linii pośrodkowej, płat lewy; ostry brzeg przedni
+gora = [(-6, 262), (-4, 190), (0, 120), (10, 62), (34, 28), (70, 13), (108, 14), (142, 24), (176, 24), (208, 34), (232, 60)]
+dol = [(249, 104), (252, 150), (245, 186), J, (222, 219), (196, 236), (172, 244), (158, 246.5), (150, 243), (146, 252), (133, 262), (116, 268), (104, 262), (84, 264),
+       (60, 276), (30, 284), (8, 283)]
+dw = gladka(z.T(gora + dol), 8)
 u = uzyj(S, 'wa', dw)
-u('transform="translate(3 5)" ' + rozmycie(S, 3), fill='cc', fop=.0)
-S.add('<g style="opacity:.9">')
-u(fill='musc', fop=.42)
+g = S.lingrad('wag', *z.p(30, 20), *z.p(190, 260), [(0, 'musc', .42), (1, 'musc', .52)], 'userSpaceOnUse')
+S.defs.append('<mask id="%s" maskUnits="userSpaceOnUse" x="0" y="0" width="380" height="330"><rect x="0" y="0" width="380" height="330" style="fill:%s"/></mask>' % (
+    S.id('wm'), S.lingrad('wmg', 4, 0, 40, 0, [(0, 'bg', 0), (1, 'bg', 1)], 'userSpaceOnUse')))
+S.add('<g mask="%s"><g style="opacity:.93">' % S.ref('wm'))
+u(fill=g)
 S.add('<g %s>' % u.clip)
-cien_swiatlo(S, u, 'musc', .55, .9, .3, .2)
+cien_swiatlo(S, u, 'musc', .6, 1.05, .5, .26)
+pasmo(S, z.T([(20, 120), (26, 78), (46, 46), (78, 32)]), 12, 'bg', .6, 3)
+# przyczep więzadła sierpowatego i dół więzadła obłego
+pasmo(S, z.T([(143, 26), (138, 90), (142, 160), (149, 243)]), 5, 'musc', .55, 1.6)
 S.eg(), S.eg()
-S.path(polyline(_dec(z.T(kr))), stroke='cc', sw=2)
+S.path(smooth(z.T([(143, 26), (138, 90), (142, 160), (149, 243)])), stroke='cc', sw=1.1, sop=.38)
+u(stroke='cc', sw=2)
 S.eg()
 # lewy łuk żebrowy
 luk = cr_pts([(196, 122), (218, 160), J, (262, 218), (290, 240), (326, 257)], 10)
 dl, _, _ = tube(z.T(luk), 10, 13)
 gl = S.lingrad('luk', *z.p(196, 122), *z.p(330, 260), [(0, 'bone', 0), (.2, 'bone', .75), (.36, 'bone', 1), (.8, 'bone', 1), (1, 'bone', 0)], 'userSpaceOnUse')
 gk = S.lingrad('lukk', *z.p(196, 122), *z.p(330, 260), [(0, 'cc', 0), (.2, 'cc', .5), (.36, 'cc', 1), (.75, 'cc', 1), (.97, 'cc', 0)], 'userSpaceOnUse')
-S.path(dl, fill='cc', fop=.2, attrs='transform="translate(1 4)" ' + rozmycie(S, 2.6))
+gc = S.lingrad('lukc', *z.p(196, 122), *z.p(330, 260), [(0, 'cc', 0), (.3, 'cc', .9), (.8, 'cc', .9), (1, 'cc', 0)], 'userSpaceOnUse')
+miekka_linia(S, smooth(z.T(luk)), gc, 11, 2.2, .3, '1 4.5')
 S.path(dl, fill=gl, stroke=gk, sw=1.3)
 S.path(smooth(offset_poly(z.T(luk), -2.4)[14:-8:6]), stroke='bg', sw=2.4, sop=.8)
 
@@ -62,8 +68,7 @@ S.path('M%s 372V656' % f(z.srodek), stroke='cc', sw=1, sop=.4, dash='7 3 1.5 3')
 S.defs.append('@@')
 n0 = len(S.body)
 # przepona: kopuła
-S.path(gladka(z.T([(196, 176), (188, 120), (192, 60), (214, 26), (250, 14), (290, 24), (320, 60), (326, 120), (300, 178)])), fill='ven', fop=.42,
-       attrs=rozmycie(S, 5))
+miekki(S, cr_pts(z.T([(196, 176), (188, 120), (192, 60), (214, 26), (250, 14), (290, 24), (320, 60), (326, 120), (300, 178)]), 8, True), 'ven', .42, 5)
 S.path(''.join('M%sQ%s %s' % (P(z.p(214 + 2 * k, 190)), P(z.p(196 + 13 * k, 110)), P(z.p(188 + 20 * k, 38))) for k in range(6)), stroke='ven', sw=1.2, sop=.3)
 # nerka, nadnercze
 bryla(S, gladka(z.T(NERKA)), 'ne', (('soft', 1), ('musc', .75)), cien='cc', moc=.3, sk=.7, kontur=1.5,
@@ -71,15 +76,16 @@ bryla(S, gladka(z.T(NERKA)), 'ne', (('soft', 1), ('musc', .75)), cien='cc', moc=
 bryla(S, gladka(z.T(NADNERCZE)), 'nn', (('soft3', 1), ('yel', .6)), cien='yel', moc=.6, sk=.35, kontur=1.4)
 sledziona(S, z, 'sb')
 # krezka okrężnicy
-OKR = cr_pts([(60, 296), (84, 284), (112, 274), (146, 268), (180, 279), (210, 281), (242, 265), (266, 240), (286, 206), (300, 176), (309, 146)], 10)
-kz = [(130, 262), (160, 232), (200, 208), (240, 186), (276, 160), (300, 190), (262, 262), (212, 288), (150, 280)]
+OKR = cr_pts([(56, 292), (84, 281), (112, 268), (146, 260), (180, 269), (208, 271), (238, 256), (262, 231), (282, 199), (297, 170), (312, 156), (326, 168), (331, 200),
+              (331, 236), (328, 276)], 10)
+kz = [(130, 262), (160, 232), (200, 208), (240, 186), (276, 160), (296, 180), (262, 236), (212, 270), (150, 264)]
 S.path(gladka(z.T(kz)), fill='soft3', fop=.9)
 S.path(gladka(z.T(kz)), fill='oth', fop=.22)
 S.path(''.join('M%sQ%s %s' % (P(z.p(*a)), P(z.p(*b)), P(z.p(*c))) for a, b, c in
                [((168, 226), (170, 250), (176, 280)), ((196, 212), (202, 246), (214, 280)), ((224, 198), (238, 232), (246, 264)), ((250, 182), (264, 206), (274, 236))]),
        stroke='yel', sw=1, sop=.4)
 trzustka(S, z)
-S.add('<g %s>' % winieta(S, 'om', 66, 300, 240, 370, 7))
+S.add('<g %s>' % winieta(S, 'om', 66, 300, 270, 325, 8))
 okreznica(S, z.T(OKR), 27, 'ok')
 S.eg()
 # tętnica śledzionowa
@@ -90,7 +96,7 @@ Nt = normals(tr)
 for q, a, nn in zip(tr, At, Nt):
     k = math.sin(a / 5.2) * 3.4 * min(1, a / 12)
     ta.append((q[0] + nn[0] * k, q[1] + nn[1] * k))
-naczynie(S, z.T(ta[::4]), 3.6, 2.8, 'art')
+rurka(S, z.T(ta[::3]), 3.7, 2.8, 'art', gesto=4)
 grupa = '\n'.join(S.body[n0:])
 S.body = S.body[:n0]
 i = S.defs.index('@@')
@@ -124,7 +130,7 @@ if '-b' not in sys.argv:
         else:
             S.leader(pts)
     T = za.p
-    S.label(34, 118, 'wątroba', ['płat lewy', 'i czworoboczny'], size=14)
+    S.label(34, 118, 'wątroba', ['przylega płatem', 'lewym i czworo-', 'bocznym'], size=14)
     L(10, 304, ['pęcherzyk', 'żółciowy'], None, [(67, 300), T(97, 275)])
     L(370, 52, 'przepona', None, [(314, 48), T(256, 50)], 'end')
     L(370, 118, 'śledziona', None, [(311, 114), T(309, 100)], 'end')
@@ -132,7 +138,7 @@ if '-b' not in sys.argv:
     L(370, 302, 'pole żołądkowe', ['przednia ściana', 'brzucha'], [(276, 298), T(214, 252)], 'end')
     T = zb.p
     L(370, 398, 'przepona', None, [(314, 394), T(243, 56)], 'end', 6)
-    L(370, 452, 'śledziona', None, [(311, 448), T(291, 98)], 'end', 5)
+    L(370, 452, 'śledziona', None, [(311, 448), T(287, 100)], 'end', 5)
     L(370, 640, ['okrężnica', 'poprzeczna'], 'z krezką', [(306, 636), T(246, 250)], 'end', 1)
     L(10, 440, ['lewe', 'nadnercze'], None, [(40, 436), (90, 452), T(222, 112)], nr=4)
     L(10, 492, 'lewa nerka', 'górna część', [(76, 488), (110, 490), T(247, 137)], nr=3)
@@ -140,7 +146,4 @@ if '-b' not in sys.argv:
     L(10, 646, 'trzustka', None, [(60, 642), (84, 628), T(140, 246)], nr=2)
     S.text(190, 682, 'Między żołądkiem a łożem jest szczelina torby sieciowej.', size=11.5, weight=500, anchor='middle', op=.85)
 
-if len(sys.argv) > 1:
-    S.save(sys.argv[1] + '/zoladek-sasiedztwo.svg')
-else:
-    zapisz(S)
+zapis(S)
