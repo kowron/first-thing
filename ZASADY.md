@@ -83,7 +83,7 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Oszczędność: strony Bochenka czytać z dobrego tekstu (nowe rozpoznanie z oczyszczonych skanów), obrazy tylko w miejscach wątpliwych i do rycin – obrazy są kilka razy droższe.
 
 ## Żadnych twarzy ani stworków (zasada użytkownika, 22.12.2026)
-Żadna ilustracja na stronie (rycina, plakat, miniatura, ikona, strona świąteczna) nie może być zrobiona w człowieka ani w zwierzę: bez oczu, min, uśmiechów, postaci i „ludzików” z narządów, przedmiotów czy krajobrazu, także przypadkowych (dwie nerki i łuk pod nimi czyta się jak twarz). Użytkownik uznał plakat ze „stworkiem z oczami” za okropny. Charakter budować kolorem, skalą, kadrem i światłem. Zwykłe rysunki anatomiczne głowy, czaszki czy miednicy są w porządku.
+Żadna ilustracja na stronie (rycina, plakat, miniatura, ikona, strona świąteczna) nie może być zrobiona w człowieka ani w zwierzę: bez oczu, min, uśmiechów, postaci i „ludzików” z narządów, przedmiotów czy krajobrazu, także przypadkowych (dwie nerki i łuk pod nimi czyta się jak twarz). Użytkownik uznał plakat ze „stworkiem z oczami” za okropny. Charakter budować kolorem, skalą, kadrem i światłem. **Doprecyzowanie użytkownika:** chodzi o to, żeby nie robić ludzi ani zwierząt z wiader, liści czy narządów; zwykły rysunek człowieka (sylwetka, głowa z profilu na schemacie, czaszka, miednica) jest w porządku.
 
 ## Plan publikacji Brzuszka i Ciałka (ustalenia użytkownika, 21.12.2026, wieczór)
 Z działów korzystają już inni, więc nowy wygląd ma się pojawić dopiero razem z rycinami, bez zapowiedzi. Publikować po dużych porcjach pracy (umownie co 8 skończonych agentów), nie po każdej zmianie.

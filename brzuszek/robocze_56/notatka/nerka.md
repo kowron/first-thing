@@ -105,7 +105,7 @@ Promienie rdzeniowe, podobnie jak piramidy, zawierają proste odcinki kanalików
 
 ## Nefron i cewka zbiorcza (s. 194–200)
 Nerka jest zbudowana podobnie jak złożony gruczoł cewkowy. Tworzą ją **kanaliki nerkowe** (*tubuli renales*) – delikatne przewody długości około 5 cm, wysłane jednowarstwowym nabłonkiem. W każdym kanaliku odróżnia się dwie części różnego pochodzenia: wydzielniczą – **nefron** – i wyprowadzającą – **cewkę zbiorczą**. W jednej nerce jest 1–1,5 miliona nefronów.
-@fig nefron | Nefron i cewka zbiorcza na tle kory i rdzenia: do ciałka nerkowego (*corpusculum renis*) wchodzi naczynie doprowadzające (*vas afferens*), a wychodzi naczynie odprowadzające (*vas efferens*); dalej leżą część główna, pętla Henlego (*ansa Henlei*) i wstawka, a cewka zbiorcza przechodzi w przewód brodawkowy (*ductus papillaris*), który uchodzi do kielicha; strzałki pokazują przesączanie w kłębku i wchłanianie zwrotne w dalszych odcinkach nefronu.
+@fig nefron | Schemat nefronu i cewki zbiorczej w klinie kory i rdzenia; blado drugi nefron z krótką pętlą Henlego (*ansa Henlei*).
 
 ### Ciałko nerkowe
 Nefron zaczyna się **ciałkiem nerkowym** (*corpusculum renis*). Jest to twór kulisty o średnicy 100–300 µm, złożony z **kłębka** (*glomerulus*) i **torebki kłębka** (*capsula glomeruli*). Ciałka nerkowe leżą w części skłębionej kory, dokoła tętnic międzyzrazikowych.

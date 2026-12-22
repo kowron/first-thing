@@ -50,3 +50,5 @@ W = /tmp/claude-0/s/560123589124/scratchpad/brz56
 7. **Podpis ryciny** (linia `@fig` w notatce) oddajesz w raporcie: jedno zdanie po polsku, najwyżej ok. 150 znaków, mówi co widać i z której strony; łacina tylko w *gwiazdkach* i tylko taka, która już występuje w tym rozdziale. Bez numerów stron.
 8. Legenda i napisy na rysunku mają nie powtarzać całych zdań z notatki: nazwa plus co najwyżej kilka słów dopisku.
 9. **Zasada właściciela (22.12.2026):** żadna rycina nie jest robiona w człowieka ani w zwierzę – żadnych twarzy, oczu, min, „stworków” z narządów, także przypadkowych (dwa owalne kształty i łuk pod nimi czyta się jak twarz; wtedy zmień układ albo cieniowanie). Zwykłe rysunki anatomiczne głowy, miednicy czy tułowia w przekroju są oczywiście w porządku.
+
+Doprecyzowanie właściciela (22.12): chodzi o to, żeby nie robić ludzi ani zwierząt Z PRZEDMIOTÓW, ROŚLIN I NARZĄDÓW (wiadra, liści, nerek…). Zwykły rysunek człowieka, np. sylwetka albo głowa z profilu na schemacie, jest w porządku.

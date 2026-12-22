@@ -60,3 +60,5 @@ Znane usterki do naprawienia przy okazji: na telefonie ozdoba w nagłówku wchod
 1. `W/wystroj/<LITERA>/template.html` – działająca strona (zero błędów w konsoli, wszystkie zakładki i przyciski sprawdzone).
 2. `W/wystroj/<LITERA>/zrzuty/` – pełny zestaw zrzutów (tel, tab, kom).
 3. `W/wystroj/<LITERA>/OPIS.md` – krótko: pomysł przewodni, lista zmian z miejscami w szablonie (nazwy funkcji/klas), jak dodać kolejną wycinankę, czego świadomie nie ruszałeś, co jeszcze byś zrobił.
+
+Doprecyzowanie właściciela (22.12): chodzi o to, żeby nie robić ludzi ani zwierząt Z PRZEDMIOTÓW, ROŚLIN I NARZĄDÓW (wiadra, liści, nerek…). Zwykły rysunek człowieka, np. sylwetka albo głowa z profilu na schemacie, jest w porządku.
