@@ -1,0 +1,141 @@
+[
+ {
+  "zlecenie": "T02",
+  "ryciny": [
+   {
+    "id": "odbytnica-tetnice",
+    "gotowa": true,
+    "podpis": "Trzy tętnice odbytnicy od tyłu: górna schodzi z krezkowej dolnej, środkowe biegną nad przeponą miednicy, dolne pod nią.",
+    "naglowek": "jelito-grube.md, ### Tętnice (pod ## Naczynia odbytnicy (s. 296))",
+    "co_widac": "Odbytnica od tyłu po usunięciu kości krzyżowej i guzicznej, z ujściem okrężnicy esowatej, trzema bocznymi wcięciami naprzemiennie i odbytem. Po bokach przecięta przepona miednicy z widoczną górną powierzchnią lejka, pod nią dół kulszowo-odbytniczy z tłuszczem, zwieracz zewnętrzny i blady guz kulszowy. Tętnice: krezkowa dolna przechodząca w odbytniczą górną (1), która wysoko dzieli się na dwie gałęzie; odbytnicze środkowe (2) od biodrowej wewnętrznej, po przeponie; sromowa wewnętrzna (odcinek zakryty przerywany) i odbytnicze dolne (3); blada krzyżowa pośrodkowa (4). Trzy żółte pola zespoleń: u góry z tętnicą okrężnicy esowatej, na bańce i w kanale. Strony lewa i prawa podpisane przy krawędziach.",
+    "sprawdzone_strony": "t. III s. 290, 295, 296; t. V s. 388, 390, 407, 408, 409, 410 (tekst)",
+    "odstepstwa": "Trzy główne tętnice i krzyżowa pośrodkowa mają numery w kółkach i legendę pod rysunkiem zamiast podpisów z odnośnikami – inaczej linie przecinałyby tętnice biodrowe. Dodany podpis „guz kulszowy”, bo notatka od niego liczy początek tętnicy dolnej. Tętnicę górną podzieliłem na dwie gałęzie (t. V), choć t. III podaje dwie lub trzy. Wysokość 649 zamiast ok. 520, bo doszła legenda.",
+    "watpliwosci": "Tętnica sromowa wewnętrzna owija się dokoła kolca kulszowego poza płaszczyzną rysunku, dlatego ten odcinek jest tylko schematyczną linią przerywaną."
+   },
+   {
+    "id": "odbytnica-zyly",
+    "gotowa": true,
+    "podpis": "Zespolenie odbytnicze w przekroju czołowym: ze splotów krew płynie w górę do żyły wrotnej albo na boki do żyły głównej dolnej.",
+    "naglowek": "jelito-grube.md, ### Żyły (pod ## Naczynia odbytnicy (s. 296))",
+    "co_widac": "Przekrój czołowy dolnej części odbytnicy, tylna połowa od przodu. W ścianie warstwy: błona śluzowa, tkanka podśluzowa z gęstą siecią splotu wewnętrznego (1), mięśniówka grubiejąca w zwieracz wewnętrzny, na niej rzadszy splot zewnętrzny (2), między nimi gałązki przebijające (3). Na tylnej ścianie okno po zdjętej błonie śluzowej, niżej słupy z zatokami, u ich podstaw kłębki żylne, pod nimi pierścień odbytniczy. Odpływ ze strzałkami: fioletowa żyła odbytnicza górna w górę, niebieskie środkowe nad dźwigaczem i dolne pod nim do sromowej wewnętrznej i biodrowej wewnętrznej. Sploty przechodzą z fioletu w błękit na żółtym polu. Pod spodem obie drogi krwi i zdanie o zastoju w żyle wrotnej.",
+    "sprawdzone_strony": "t. III s. 295, 296, 297 (także obraz ryc. 192); t. V s. 535, 541, 543",
+    "odstepstwa": "Sploty i gałązki przebijające mają numery z legendą (13 podpisów wprost by się krzyżowało). Dodane okno po zdjętej błonie śluzowej, żeby splot było widać także na tylnej ścianie. Dolny pasek ma nagłówki „w górę” i „na boki”, a „ż. biodrowa wewn.” jest tam skrócona, bo pełna nazwa się nie mieści. Pokazane jest dolne ok. 9 cm zamiast 10. Wysokość 648 zamiast ok. 560.",
+    "watpliwosci": "Tkanka podśluzowa jest celowo pogrubiona względem natury, żeby splot był czytelny. Plik ma 91 KB, o 1 KB więcej niż zalecany cel; kontrakt przechodzi."
+   },
+   {
+    "id": "przelyk-zespolenie",
+    "gotowa": true,
+    "podpis": "Żyły przełyku od przodu: w górę do żył nieparzystych i głównej górnej, w dół do żołądkowej lewej i wrotnej. Niżej powstawanie żylaków.",
+    "naglowek": "przelyk.md, ### Zespolenie przełykowe (pod ## Naczynia przełyku (s. 166))",
+    "co_widac": "Przełyk od szyi do wpustu na tle bladych kręgów i smugi aorty, przechodzi przez przeponę do żołądka. W dolnej 1/3 duże okno ze splotami żylnymi, które z błękitu przechodzą w fiolet na żółtym polu. Po stronie prawej ciała żyła nieparzysta z łukiem do tylnego obwodu żyły głównej górnej, po lewej nieparzysta krótka przechodząca za aortą i przełykiem (odcinek przerywany). U góry żyła tarczowa dolna, poniżej przepony żyły przeponowe ze strzałką do żyły głównej dolnej, żyła żołądkowa lewa zawracająca przy wpuście i żyła wrotna do dolnego brzegu wątroby. Białe groty pokazują kierunek krwi. Pod spodem dwa panele: prawidłowo oraz przy utrudnionym przepływie przez wątrobę (żylaki), i droga krwi omijająca wątrobę.",
+    "sprawdzone_strony": "t. III s. 163, 166, 242; t. V s. 528, 538, 539, 540, 541, 543 (tekst) oraz OCR 333, 334, 350, 353, 354, 355 (s. 480 i 503 – żyła tarczowa dolna, s. 506–508)",
+    "odstepstwa": "Żyła tarczowa dolna nie ma strzałki w górę, jak w specyfikacji: według t. V uchodzi do żyły ramienno-głowowej lewej, więc krew płynie w niej w dół i dalej do głównej górnej; tak jest narysowana, a żyła ramienno-głowowa została bez podpisu. Przeszkoda w wątrobie to ten sam czerwony znak X co w rycinie zyla-wrotna, zamiast kreski oporu. Przełyk w dolnej 1/3 jest poszerzony, żeby okno było czytelne. Wysokość 695 zamiast 560–620.",
+    "watpliwosci": "Trzony kręgów są szersze niż w naturze, bo inaczej żyły nieparzyste schowałyby się za przełykiem; to blade, niepodpisane tło. Poziomy kręgów są zachowane: łuk nieparzystej na Th4–5, przejście nieparzystej krótkiej na Th7."
+   }
+  ],
+  "uwagi_do_notatki": [
+   "Błędów nie znalazłem: sekcje „Naczynia odbytnicy” i „Naczynia przełyku” zgadzają się z Bochenkiem.",
+   "przelyk.md, ### Żyły – możliwe uzupełnienie: żyła tarczowa dolna dochodzi do żyły głównej górnej przez żyłę ramienno-głowową (t. V, OCR stron 480 i 503). Teraz notatka tego ogniwa nie nazywa, a na rycinie jest ono widoczne bez podpisu."
+  ],
+  "wspolne": "/tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/_T02_wspolne.py: drzewo3 (układ naczyń bez szwów, obrys cienieje razem z naczyniem, kolor może być gradientem), Nitki (cienkie gałązki), grot (kierunek krwi), poswiata (żółte pole zespolenia), podpis i odnosnik (podpisy przy krawędzi z jasnym podkładem linii), zwieracz_zewn, zap3 (zapis do ryc/seria3). W /tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/odbytnica-zyly.py: splot (sieć żylna wzdłuż linii) i grono (kłębek żylny). W /tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/przelyk-zespolenie.py: strz (gruba strzałka z obwódką) i mini (panel przełyk–wątroba). /tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/_T02_kadr.py robi zbliżenie wycinka ryciny z ryc/seria3; przed użyciem trzeba utworzyć katalog ryc/robocze_T02."
+ },
+ {
+  "zlecenie": "T04",
+  "ryciny": [],
+  "uwagi_do_notatki": [],
+  "wspolne": "wstrzymane"
+ },
+ {
+  "zlecenie": "T01",
+  "ryciny": [
+   {
+    "id": "pien-trzewny",
+    "gotowa": true,
+    "podpis": "Pień trzewny (*truncus coeliacus*) od przodu, żołądek usunięty: trzy gałęzie – do żołądka, wątroby i śledziony – oraz ich odgałęzienia.",
+    "naglowek": "data/notatka/zoladek.md → ### Pień trzewny (t. V, s. 374–379)",
+    "co_widac": "Widok od przodu. Blade tło: wątroba, pęcherzyk żółciowy, dwunastnica, trzustka, śledziona, aorta między odnogami przepony i przerywany zarys usuniętego żołądka. Na nim pełny układ tętnic z żółtą poświatą przy pniu trzewnym. Trzy gałęzie i pień są podpisane wprost, 15 odgałęzień (1a–3d) numerami. Legenda pod rysunkiem ma kształt drzewka z podziałem.",
+    "sprawdzone_strony": "t. V s. 374–379 (tekst), tablice 376a i 376b (obraz), t. III s. 242",
+    "odstepstwa": "Wysokość 613 zamiast ok. 560, bo legenda ma 18 pozycji. Do legendy dodane dwa znaki koloru (przewód żółciowy wspólny, żyła wrotna). Wątroba pokazana jako dolny brzeg od przodu, jak w rycinie drogi-zolciowe. Waga 115 KB.",
+    "watpliwosci": "Drobne gałązki od tętnicy wątrobowej wspólnej do trzustki są narysowane, ale nie mają numeru (specyfikacja go nie przewidywała)."
+   },
+   {
+    "id": "zoladek-wiezadla",
+    "gotowa": true,
+    "podpis": "Cztery więzadła żołądka od przodu i przekrój poprzeczny: otrzewna obejmuje obie ściany, a pasma przy krzywiznach pozostają bez niej.",
+    "naglowek": "data/notatka/zoladek.md → ## Otrzewna i więzadła (s. 231)",
+    "co_widac": "Żołądek od przodu i cztery półprzezroczyste blaszki otrzewnej: 1 do wątroby, 2 do przepony, 3 do śledziony, 4 do okrężnicy. Sieć mniejsza jest spięta klamrą (z więzadłem wątrobno-dwunastniczym i jego zawartością), pod okrężnicą widać sieć większą. Zaznaczone siodło dna i naczynia w więzadłach 2 i 3. Legenda ma układ „od – do”. W ramce przekrój poprzeczny: ciągła linia otrzewnej, żółte pasma bez otrzewnej z naczyniami, torba sieciowa, trzustka zaotrzewnowo.",
+    "sprawdzone_strony": "t. III s. 173–177, 180, 207, 222, 224, 231, 242; t. V s. 378–379 (tekst)",
+    "odstepstwa": "Wysokość 738 zamiast ok. 560: główny rysunek, legenda i przekrój zmniejszone nie byłyby czytelne na telefonie. Naczynia żylne w więzadłach są fioletowe, bo należą do dorzecza żyły wrotnej. Waga 156 KB, powyżej celu 90 KB, ale w granicach serii (najcięższa ma 167 KB).",
+    "watpliwosci": "Pęcherzyk żółciowy i więzadło łączące śledzionę z tylną ścianą (w przekroju) są narysowane bez podpisu, bo ta sekcja notatki ich nie opisuje."
+   },
+   {
+    "id": "dwunastnica-tetnice",
+    "gotowa": true,
+    "podpis": "Tętnice dwunastnicy i głowy trzustki od przodu i od tyłu: łuk przedni i tylny łączą pień trzewny z tętnicą krezkową górną.",
+    "naglowek": "data/notatka/jelito-cienkie.md → ### Dwunastnica (w sekcji ## Naczynia jelita cienkiego (s. 264–265; t. V, s. 376–382))",
+    "co_widac": "Dwa panele z tą samą dwunastnicą. Od przodu: łuk przedni na głowie trzustki, łuk tylny prześwituje linią przerywaną. Od tyłu (odbicie lustrzane): łuk tylny, który dwa razy krzyżuje przewód żółciowy wspólny – najpierw pod nim, potem na nim. Bliższa połowa dwunastnicy jest różowa, dalsza zielona, zespolenia mają żółtą poświatę. Pod spodem dwa drzewka w tych samych kolorach, spotykające się w polach „łuk przedni” i „łuk tylny”.",
+    "sprawdzone_strony": "t. V s. 375–377, 379–380, 382 (tekst), tablica 376b (obraz); t. III s. 250, 264",
+    "odstepstwa": "Bliższa połowa dwunastnicy jest różowa, a nie w tonie --fig-soft3, bo zlewałaby się z żółtą trzustką. Wysokość 692. Legenda jest dwoma drzewkami połączonymi łukami zamiast listy ze strzałkami. W panelu od tyłu pominięto żyły, żeby nie zasłaniały tętnic. Waga 126 KB.",
+    "watpliwosci": "W panelu od tyłu gałąź przednia tętnicy dolnej jest widoczna tylko jako krótki odcinek we wcięciu trzustki i nie ma podpisu."
+   }
+  ],
+  "uwagi_do_notatki": [
+   "zoladek.md, sekcja „Otrzewna i więzadła”: rycina zoladek-wiezadla pasuje najlepiej tuż po tabeli więzadeł, bo numery 1–4 mają tę samą kolejność co wiersze tabeli.",
+   "Nie znalazłem sprzeczności między notatką a Bochenkiem na sprawdzonych stronach; przebieg pnia trzewnego „do przodu, ku dołowi i w prawo” (t. V, s. 374) jest oddany na rycinie."
+  ],
+  "wspolne": "/tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/_T01_wspolne.py (łączy warsztat K3 i P1): plat() – półprzezroczysta blaszka otrzewnej między dwiema krzywymi; przeswit() – naczynie lub przewód za narządem, z przerywanym brzegiem; dwunastnica2() – dwunastnica w dowolnym zabarwieniu; UkM – układ odbity lustrzanie do widoku od tyłu; Ryc2 – ten sam narząd w dwóch panelach bez kolizji identyfikatorów (S.pref); galazki_luku() – równoległe gałązki od łuku tętniczego; kikut() – przecięty koniec naczynia; podpis(), numer(), glowny(), szr() – odnośniki, numery typu „2a” i rzeczywista szerokość napisu. Przekrój poprzeczny brzucha z ciągłą linią otrzewnej: /tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/_T01_wiez_przekroj.py"
+ },
+ {
+  "zlecenie": "T05",
+  "ryciny": [],
+  "uwagi_do_notatki": [],
+  "wspolne": "wstrzymane"
+ },
+ {
+  "zlecenie": "T06",
+  "ryciny": [],
+  "uwagi_do_notatki": [],
+  "wspolne": "wstrzymane"
+ },
+ {
+  "zlecenie": "T03",
+  "ryciny": [
+   {
+    "id": "powrozek-przekroj",
+    "gotowa": true,
+    "podpis": "Lewy powrózek nasienny (*funiculus spermaticus*) na przekroju, widok od góry: z przodu tętnica jądrowa wśród żył splotu, z tyłu nasieniowód, wokół osłonki.",
+    "naglowek": "meskie-zewnetrzne.md, ### Skład",
+    "co_widac": "Odcięty klocek lewego powrózka, przód u góry. W części przedniej tętnica jądrowa wśród 18 żył splotu wiciowatego (kilka połączonych mostkami). W części tylnej nasieniowód z trzema warstwami mięśniówki i gwiazdkowatym światłem, przy nim od strony przyśrodkowej tętnica i żyły nasieniowodu. Przed nasieniowodem pozostałość wyrostka pochwowego, między naczyniami pasemka mięśniówki gładkiej, po stronie przyśrodkowej tętnica dźwigacza jądra z żyłkami. Osłonki ucięte schodkowo, numery 1–4 z legendą, w kolorach z ryciny oslonki-jadra. Klamry części przedniej i tylnej. W ramce miejsce przekroju oraz odcinek pachwinowy i mosznowy.",
+    "sprawdzone_strony": "t. IV s. 251–252, 258, 260, 273–275, 277–279 (ryc. 148 obejrzana na obrazie strony i w powiększeniu); t. V s. 372, 416–417",
+    "odstepstwa": "Tętnica dźwigacza jądra z żyłkami leży tuż po wewnętrznej stronie powięzi nasiennej wewnętrznej, bo tak pokazuje ryc. 148; specyfikacja umieszczała ją między powięzią a dźwigaczem. Cztery strony podpisane na krzyżu kierunków w rogu, nie przy samym obrysie. Dopisek „bez zastawek” przy splocie dodany z notatki.",
+    "watpliwosci": "Położenie pozostałości wyrostka pochwowego na przekroju jest wywnioskowane z ryc. 147, dlatego narysowana jest dyskretnie, z obwódką przerywaną. Granica części przedniej i tylnej leży mniej więcej w 60% wysokości przekroju, w miejscu przewężenia."
+   },
+   {
+    "id": "jadro-z-zewnatrz",
+    "gotowa": true,
+    "podpis": "Lewe jądro i najądrze od strony bocznej w otwartej osłonce pochwowej; niżej przekrój poprzeczny z zatoką najądrza i krezką jądra (*mesorchium*).",
+    "naglowek": "narzady-meskie.md, ### Położenie",
+    "co_widac": "Panel górny: lewe jądro od strony bocznej w rozciętym worku osłonki pochwowej. Podpisane końce, brzegi, powierzchnia boczna, głowa, trzon i ogon najądrza, zatoka najądrza z więzadłem górnym i dolnym, przyczepek jądra, blaszka ścienna, nasieniowód za najądrzem i ucięty powrózek z naczyniami. Pod spodem wymiary jądra. Panel dolny: przekrój poprzeczny od góry z ciągłą linią osłonki (blaszka trzewna, blaszka ścienna, jama surowicza moszny), zatoką otwartą ku bokowi, trójkątnym trzonem najądrza, krezką z naczyniami i nasieniowodem po stronie przyśrodkowej.",
+    "sprawdzone_strony": "t. IV s. 237–239, 241 (ryc. 132 obejrzana na obrazie strony), 252–254, 259, 266, 274",
+    "odstepstwa": "Jądro lila i najądrze zielonkawe, jak w gotowych rycinach jadro-najadrze i oslonki-jadra (specyfikacja: białosinawe i żółtawobeżowe). Brzeg tylny, zakryty najądrzem, zaznaczony linią przerywaną z dopiskiem „zasłonięty”. Dodany podpis „powrózek nasienny”, w panelu dolnym także „nasieniowód”. Przyczepek najądrza narysowany bez podpisu.",
+    "watpliwosci": "Jama surowicza moszny i zatoka najądrza są poszerzone dla czytelności (w rzeczywistości włosowate szczeliny); rycina tego nie zaznacza, mówi o tym tekst notatki."
+   },
+   {
+    "id": "jadro-naczynia",
+    "gotowa": true,
+    "podpis": "Naczynia jądra od przodu: po prawej trzy tętnice, po lewej splot wiciowaty (*plexus pampiniformis*); żółte kółka – różne ujścia żył jądrowych.",
+    "naglowek": "narzady-meskie.md, ### Żyły",
+    "co_widac": "Droga naczyń od nerek do moszny na bladym tle miednicy i mięśni lędźwiowo-udowych. Strona prawa ciała: tętnica jądrowa z aorty (1), przed żyłą główną dolną i moczowodem; tętnica nasieniowodu z biodrowej wewnętrznej (2); tętnica dźwigacza jądra z nabrzusznej dolnej (3), rozgałęziona na osłonce; zespolenia przy głowie najądrza. Strona lewa: gęsty splot wiciowaty wokół tętnicy, wyżej dwie żyły z mostkami i jeden pień. Żółte kółka: prawa żyła uchodzi skośnie do żyły głównej dolnej, lewa pod kątem prostym do żyły nerkowej lewej. Strzałki kierunku krwi, legenda trzech tętnic, jądro lewe niżej.",
+    "sprawdzone_strony": "t. IV s. 251–252, 258–260, 262–263, 277–278; t. V s. 371–372, 406, 416–417, 529–530 (tekst)",
+    "odstepstwa": "Trzy tętnice oznaczone numerami 1–3 (w brzuchu lub miednicy i ponownie w powrózku), nazwy ze źródłami tylko w legendzie. Dodane podpisy „zespolenia trzech tętnic” i „jądro lewe – zwykle niżej”. Skrzyżowanie tętnicy jądrowej z tętnicą biodrową zewnętrzną pokazane tuż przy pierścieniu pachwinowym głębokim. Wysokość 648 zamiast 640.",
+    "watpliwosci": "Zespolenie z tętnicą dźwigacza jądra narysowane według t. IV s. 251 i 263 oraz t. V s. 372 i 417, wbrew t. IV s. 278; notatka omawia tę niezgodność. Dwa jądra w mosznie to dwa owale; przy podpisach, naczyniach i różnej wysokości nie czytam tego jako twarzy, ale przy zasadzie właściciela warto, by obejrzała to druga osoba."
+   }
+  ],
+  "uwagi_do_notatki": [
+   "narzady-meskie.md, Naczynia jądra > Tętnice: t. V s. 372 podaje, że u górnego końca jądra tętnica jądrowa dzieli się na kilka gałęzi; dwie lub trzy towarzyszą nasieniowodowi, zaopatrują najądrze i zespalają się z tętnicą nasieniowodu, a pozostałe na brzegu tylnym przebijają błonę białawą. Notatka mówi tylko o gałązkach do głowy najądrza; można rozważyć uzupełnienie.",
+   "narzady-meskie.md, Naczynia jądra > Tętnice: t. V s. 416–417 podaje, że tętnica dźwigacza jądra wchodzi do kanału pachwinowego przez pierścień głęboki albo przebijając jego ścianę tylną. W notatce nie ma tej drugiej drogi.",
+   "Zlecenie T03 podaje dla powrózka nagłówek „(s. 277–278)”; obecny nagłówek w meskie-zewnetrzne.md to „## Powrózek nasienny (s. 277–279)”. Błędu w notatce nie ma, podaję tylko dla porządku."
+  ],
+  "wspolne": "Plik /tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/_T03_wspolne.py: zyly_p / zyla_p (żyły w przekroju), tetnica_p (tętnica w przekroju), nasieniowod_p (nasieniowód w przekroju z warstwami), klasa Jadro (położenie jądra i najądrza, obrys; zwrot=-1 daje odbicie), guzki (powierzchnia najądrza), gs (gładka lekka ścieżka z wielokąta), OSL (kolory osłonek jak w oslonki-jadra), zapiszT (zapis do ryc/seria3, z --rob do katalogu roboczego). Plik /tmp/claude-0/s/560123589124/scratchpad/brz56/ryc/src/jadro-naczynia.py: splot (splot wiciowaty jako warkocz wokół tętnicy), zyla_jadrowa (dwie żyły z mostkami i pień), nasien (nasieniowód jako rurka), oslona (osłonka powrózka i jądra) oraz osie moczowodów, naczyń biodrowych i nasieniowodu od przodu; przydatne do nasieniowod-przebieg, moczowod-przebieg, jadro-zstepowanie."
+ }
+]

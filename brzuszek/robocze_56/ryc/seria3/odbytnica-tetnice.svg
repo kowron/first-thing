@@ -241,6 +241,7 @@
 <path d="M52 330H84V500H52Z" style="fill:url(#odbytnica-tetnice-wl)"/>
 <path d="M296 330H328V500H296Z" style="fill:url(#odbytnica-tetnice-wp)"/>
 <text x="190" y="14" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:middle;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="190">widok od tyłu, kość krzyżowa i guziczna usunięte</tspan></text>
+<text x="190" y="31" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:middle;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="190">linia przerywana: odcinek zakryty</tspan></text>
 <text x="6" y="31" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">strona lewa</tspan></text>
 <text x="374" y="31" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:end;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="374">strona prawa</tspan></text>
 <text x="6" y="54" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6" style="font-size:12.5px;font-weight:650">tętnica</tspan><tspan x="6" dy="15" style="font-size:12.5px;font-weight:650">okrężnicy</tspan><tspan x="6" dy="15" style="font-size:12.5px;font-weight:650">esowatej</tspan></text>
@@ -304,7 +305,7 @@
 <circle cx="21.6" cy="619" r="8" style="fill:var(--fig-bg,#fdfbf2);stroke:currentColor;stroke-width:1.3"/>
 <text x="21.6" y="623.1" style="font-size:11.5px;font-weight:750;fill:currentColor;text-anchor:middle">4</text>
 <text x="38" y="623.4" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="38" style="font-size:12.5px;font-weight:650">t. krzyżowa pośrodkowa</tspan><tspan x="38" dy="13.8" style="font-size:11.5px;font-weight:500;opacity:.85">gałązki do tylnej ściany</tspan></text>
-<ellipse cx="208" cy="621" rx="14" ry="14" style="fill:url(#odbytnica-tetnice-po);opacity:1"/>
-<text x="225" y="623.4" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="225" style="font-size:12.5px;font-weight:650">zespolenia</tspan><tspan x="225" dy="13.8" style="font-size:11.5px;font-weight:500;opacity:.85">przerywane: zakryty odcinek</tspan></text>
+<ellipse cx="199" cy="621" rx="14" ry="14" style="fill:url(#odbytnica-tetnice-po);opacity:1"/>
+<text x="215" y="623.4" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="215" style="font-size:12.5px;font-weight:650">zespolenia</tspan><tspan x="215" dy="13.8" style="font-size:11.5px;font-weight:500;opacity:.85">1, 2, 3 i t. okrężnicy esowatej</tspan></text>
 </g>
 </svg>

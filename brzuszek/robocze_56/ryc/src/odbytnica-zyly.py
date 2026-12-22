@@ -120,7 +120,7 @@ for b in (0, 1):
             u = (j + .5 + rnd.uniform(-.12, .12)) / n_
             D1 += 'M%s %sh0' % (f(p[0] + (q[0] - p[0]) * u), f(p[1] + (q[1] - p[1]) * u + rnd.uniform(-.5, .5) + (1.6 if j % 2 else 0)))
     S.path(D1, stroke='musc', sw=2.2, sop=.95)
-    S.path(lam(L1[b]), stroke='cc', sw=1, sop=.55)
+    S.path(lam([q for q in L1[b] if q[1] > GORA - 3]), stroke='cc', sw=1, sop=.55)
 # tkanka podśluzowa i błona śluzowa
 g = Polygon(L2[0] + L2[1][::-1]).buffer(0)
 S.path(gd(g), fill='bg')
@@ -362,6 +362,7 @@ if not NAP:
 
 # ================= PODPISY =================
 S.text(190, 14, 'przekrój czołowy, tylna połowa widziana od przodu', 11.5, 500, 'middle', .8)
+S.text(190, 31, 'linia przerywana: odcinek zakryty', 11.5, 500, 'middle', .8)
 S.text(6, 31, 'strona prawa', 11.5, 500, op=.8)
 S.text(374, 31, 'strona lewa', 11.5, 500, 'end', .8)
 S.text(6, 56, ['do ż. głównej', 'dolnej'], 11.5, 600, fill='ven')

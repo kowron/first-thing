@@ -5,6 +5,7 @@ NAP = 'bryla' not in sys.argv
 S = Ryc('zoladek-wiezadla', 760, 'Więzadła żołądka od przodu: do wątroby, do przepony, do śledziony i do okrężnicy; pod spodem przekrój poprzeczny z otrzewną')
 z = Zoladek(.9, 20, 43, szyja=27)
 T, p = z.T, z.p
+K.WARSTW[0] = .68
 
 
 def maska(name, stops, poziom=False, H=760):
@@ -84,9 +85,9 @@ pgs = Polygon(cr_pts(SIE, 8, True)).buffer(0)
 S.add('<g %s>' % maska('msi', [(0, 1), (372, 1), (414, 0)]))
 S.path(geom_g(pgs, 9), fill='bg')
 S.path(geom_g(pgs, 9), fill='soft3', fop=.6)
-Z_, PL = K.zraziki_platy(pgs.buffer(-1), lambda x, y, q: q.uniform(5.5, 9.5), lambda x, y, q: q.uniform(22, 40), 4, .1, 2.2, .3, 3)
+Z_, PL = K.zraziki_platy(pgs.buffer(-1), lambda x, y, q: q.uniform(9, 14), lambda x, y, q: q.uniform(24, 42), 4, .2, 3.4, .3, 3)
 S.path(geom_g(pgs, 9), fill='yel', fop=.13)
-S.path(K.zraz_d(Z_, 6), fill='soft3', fop=.62)
+S.path(geom_g(pgs, 9), fill='soft3', fop=.42)
 S.path(''.join(K.gladka(list(g.exterior.coords), 8) for g in PL), stroke='yel', sw=.9, sop=.3)
 S.path(geom_g(pgs, 9), fill='teal', fop=.09)
 Gs = Galazki(S, 'art', 5)
@@ -134,7 +135,7 @@ plat(S, 'hg', [(163, 71), (172, 92)] + km, [(152, 74), (153.5, 84), (151, 101), 
 S.path(smooth([(121, 138), (120.6, 162), (121.6, 190), (122.6, 214), (125, 238)]), stroke='teal', sw=1, sop=.55)
 # od krzywizny większej: 4 żołądkowo-okrężnicze, 3 żołądkowo-śledzionowe, 2 przeponowo-żołądkowe
 plat(S, 'go', kw(.42, 1, 16), [(327, 247), (314, 263), (301, 283), (284, 301), (263, 315), (237, 326), (206, 334), (172, 335), (140, 331), (112, 324), (92, 315)], 22, op=.22, brzegi=(True, True), podklad=0, zwis=-.05)
-plat(S, 'gs', kw(.25, .42, 7), [(310, 108), (311, 120), (315, 133), (319.5, 148), (320.5, 162), (319, 178), (316, 194)], 9, op=.24, brzegi=(True, True), podklad=.12, zwis=.05)
+plat(S, 'gs', kw(.25, .42, 7), [(310, 108), (311, 120), (315, 133), (319.5, 148), (320.5, 162), (319, 178), (316, 194)], 9, op=.24, brzegi=(False, True), podklad=.12, zwis=-.05)
 plat(S, 'pz', kw(.03, .25, 9), [(208, 47), (232, 38), (262, 35.5), (290, 41), (311, 53), (326, 69), (332, 83), (326, 95), (311, 106)], 12, op=.22, brzegi=(True, True), podklad=.12, zwis=.05)
 S.path(smooth([(310, 107), (311, 120), (315, 133), (319.5, 148), (320.5, 162), (319, 178), (316, 195)]), stroke='teal', sw=1.6)
 

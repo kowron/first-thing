@@ -74,7 +74,7 @@ NP_, NL = TN(99, 72, math.radians(-10), True), TN(284, 57, math.radians(-10), Fa
 # ================================================================ osie naczyń
 zyl0, tet0 = 'ven', 'art'
 # tętnice nerkowe (za żyłami)
-rysuj_rurki(S, [([(198, 72), (170, 74), (128, 78)], 5, 4), ([(202, 70), (230, 70), (264, 70)], 5, 4)], 'art')
+rysuj_rurki(S, [([(198, 72), (170, 74), (104, 80)], 5, 4), ([(202, 70), (230, 70), (284, 71)], 5, 4)], 'art')
 # moczowody
 MP = [(121, 92), (127, 104), (127, 126), (131, 158), (140, 192), (148, 226), (151, 256), (149, 288), (149, 318), (154, 346), (165, 368), (176, 382)]
 ML = [(258, 84), (254, 96), (253, 122), (249, 154), (240, 190), (232, 226), (229, 256), (231, 288), (231, 318), (226, 346), (215, 368), (204, 382)]
@@ -87,7 +87,7 @@ BWP = [(151, 263), (160, 284), (165, 304), (162, 324)]
 rysuj_rurki(S, [([(201, 40), (200, 120), (199, 226)], 17, 15.5), (BZP, 11, 8), ([(201, 222), (212, 242)] + BZL[1:], 11, 8), (BWP, 7.5, 5), (L(BWP), 7.5, 5)], 'art', obrys=1.6, swiatlo=.4)
 rysuj_rurki(S, [(MP, 5, 4.4), (ML, 5, 4.4)], 'yel', obrys=1.2, swiatlo=.55)
 # żyły nerkowe (przed tętnicą główną i miedniczką), złącza z żyłą główną bez szwu
-ZN = [([(178, 86), (201, 80), (232, 82), (268, 80)], 10.5, 9), ([(168, 92), (146, 91), (116, 88)], 10, 9)]
+ZN = [([(178, 86), (201, 80), (232, 82), (286, 79)], 10.5, 9), ([(168, 92), (146, 91), (100, 86)], 10, 9)]
 rysuj_rurki(S, ZN, 'ven', obrys=1.5, swiatlo=.4)
 S.path('M163.4 74L182.6 74L182.6 104L163.4 104Z', fill='ven')
 S.path('M169.5 42L169.5 190Q169.6 214 171 236', stroke='bg', sw=4, sop=.35)
@@ -126,27 +126,29 @@ NAB = [(116, 319), (127, 322), (136, 308), (140, 282), (139, 252), (139, 236)]
 rysuj_rurki(S, [(NAB, 5, 3.4)], 'art', obrys=1.4)
 
 # ---------------------------------------------------------------- nasieniowód
-def nasien(pts, op=1, w=6.6):
+def nasien(pts, op=1, w=6.6, bez=None):
     g = vtube(cr_pts(pts, 8), lambda s, t: w, 1.6)[0]
+    if bez is not None:
+        g = g.difference(bez)
+        g = max(g.geoms, key=lambda q: q.area) if hasattr(g, 'geoms') else g
     d = gd(g, .15)
     if op < 1:
         S.g('style="opacity:%s"' % op)
     S.path(d, fill='bg', stroke='cc', sw=2.6, extra='paint-order:stroke')
     S.path(d, fill='oth', fop=.55)
-    S.path(smooth(offset_poly(cr_pts(pts, 8), w * .2)[::4], False), stroke='bg', sw=1.4, sop=.65)
+    S.path(smooth(offset_poly(cr_pts(pts, 8), w * .2)[(20 if bez is not None else 0)::4], False), stroke='bg', sw=1.4, sop=.65)
     if op < 1:
         S.eg()
 
 
-MIED = [(178, 380), (164, 371), (152, 361), (143, 346), (137, 328), (130, 312), (120, 305), (112, 312)]
-NASP = [(119, 304.5), (113, 307)] + odsun(cp, [(.0, -3), (.18, -7.4), (1, -7.4)])[2:] + [(145, 484), (142, 500)]
+MIED = [(184, 372), (175, 365), (165, 358), (156.5, 348), (149, 335), (141, 321), (132, 311), (122.5, 306), (114.5, 310.5)]
+NASP = MIED + [(114.5, 319)] + odsun(cp, [(.0, -4), (.16, -7.4), (1, -7.4)])[2:] + [(145, 484), (142, 500)]
 NASL = L(MIED) + odsun(cl, [(.04, 3), (.2, 6), (1, 6.5)])[1:-1] + [JLE.E(-40, .5), JLE.E(300, .1), JLE.E(250, -.4)]
 nasien(L(MIED), .4)
-rysuj_rurki(S, [([(165, 308), (156, 326), (147, 338), (138, 343)], 3.6, 3), ([(139, 343), (149, 355), (160, 368), (172, 376)], 2.6, 2.2), ], 'art', obrys=1.2)
-nasien([(p[0] + 1.5, p[1] - 1.5) for p in MIED[:-1]] + [(113, 310)])
 # pęcherz
 PE = [(190, 353), (210, 357), (222, 372), (222, 390), (209, 407), (190, 415), (171, 407), (158, 390), (158, 372), (170, 357)]
-bryla(S, 'pe', gs(Polygon(cr_pts(PE, 6, True)).buffer(0), 11), baza='soft', ton='musc', t0=.12, t1=.4, glebia=8, kontur=1.4, rzut=None)
+POL_PE = Polygon(cr_pts(PE, 6, True)).buffer(0)
+bryla(S, 'pe', gs(POL_PE, 11), baza='soft', ton='musc', t0=.12, t1=.4, glebia=8, kontur=1.4, rzut=None)
 
 OSP, OSL_ = oslona(JPR, cp, 26), oslona(JLE, cl, 26)
 for g in (OSP, OSL_):
@@ -158,9 +160,9 @@ for g in (OSP, OSL_):
 
 # pierścienie pachwinowe głębokie
 for x, r in ((PIER[0], 48), (2 * CX - PIER[0], -48)):
-    S.ellipse(x, PIER[1], 14, 10, fill='bg', stroke='cc', sw=1.5, rot=r)
-    S.ellipse(x, PIER[1], 14, 10, fill='mix', fop=.35, rot=r)
-    S.ellipse(x, PIER[1], 10.5, 6.8, fill='cc', fop=.62, rot=r)
+    S.ellipse(x, PIER[1], 16, 12, fill='bg', stroke='cc', sw=1.5, rot=r)
+    S.ellipse(x, PIER[1], 16, 12, fill='mix', fop=.45, rot=r)
+    S.ellipse(x, PIER[1], 12, 8.4, fill='cc', fop=.62, rot=r)
 
 
 nasien(odsun(cl, [(.0, 3), (.2, 6), (1, 6.5)]) + [(239, 500), (242, 516)], .4)
@@ -214,7 +216,7 @@ zyla_jadrowa([(172, 122), (161, 140), (151, 162)], [(152, 160), (137, 185), (125
 zyla_jadrowa([(231, 82), (231, 122), (232, 158)], [(232, 156), (244, 180), (255, 210), (265, 246), (274, 284), (277, 316)], [(232, 156), (230, 178), (239, 206), (250, 238), (259, 272), (264, 316)], [(.42, .42), (.62, .6), (.8, .8)])
 # ujścia bez szwu
 S.path('M228.4 76.5L233.6 76.5L233.6 89L228.4 89Z', fill='ven')
-S.path(d_z([(174.5, 118), (169, 119), (166, 126), (168.5, 130), (172.5, 126)]), fill='ven')
+S.path(d_z([(176, 116), (170, 117), (166.5, 124), (164.6, 130), (167.5, 132.5), (172, 127), (176, 121)]), fill='ven')
 
 # splot wiciowaty: po prawej tylko prześwituje, po lewej pełny i gęsty
 AMP = lambda a: (lambda t: a * min(1, .55 + t * 2.4) * min(1, .45 + (1 - t) * 5))
@@ -228,13 +230,15 @@ splot(cl, AMP(9), 6, 3, om=.13, A=ATL, wA=3.4)
 # początek nasieniowodu przy ogonie najądrza i jądra
 for J in (JPR, JLE):
     nasien([J.E(170, .02), J.E(178, .2), J.E(188, .16), J.E(200, -.3)], w=4.6)
-nasien(NASP)
+# 3: tętnica dźwigacza jądra (odchodzi od początku nabrzusznej dolnej, za nasieniowodem)
+A3 = [(121, 321), (112, 328)] + odsun(cp, [(0, 5), (.16, 9.4), (.8, 10.4), (1, 10.5)])[3:]
+rysuj_rurki(S, [(A3 + [JPR.E(q, .62 + (.35 if q < 60 else .12 if q < 75 else 0)) for q in (34, 50, 66, 82, 98, 114, 130, 146, 160)], 2.8, 1.6)], 'art', obrys=1.1)
+nasien(NASP, bez=POL_PE.buffer(-.3).intersection(box(161, 340, 230, 374)))
 # tętnice po stronie prawej: 1 jądrowa, 2 nasieniowodu, 3 dźwigacza
-A1 = TP[:-1] + odsun(cp, [(0, 1.5), (.2, 2.8), (1, 2.6)])
-A2 = [(147, 343), (142, 328), (134, 309), (123, 298.5), (111, 301.5)] + odsun(cp, [(0, -2), (.14, -2.6), (1, -2.4)])[2:]
-A3 = [(121, 320.5), (116, 327)] + odsun(cp, [(0, 5), (.16, 9.6), (.8, 10.4), (1, 10.5)])[3:]
-rysuj_rurki(S, [(A3 + [(127, 474), (119, 488), (115, 504)], 2.8, 2), ([A3[-3], (121, 462), (112, 478), (108, 498)], 2, 1.5), ([(118, 491), (113, 516), (118, 532)], 1.7, 1.3), ([A3[-1], (134, 471)], 1.8, 1.5)], 'art', obrys=1.1)
-rysuj_rurki(S, [(A2 + [(143, 470)], 2.8, 2.2)], 'art', obrys=1.1)
+A1 = TP[:-1] + [(107.5, 308), (106.5, 320)] + odsun(cp, [(0, 1.5), (.2, 2.8), (1, 2.6)])[2:]
+A2 = [(153, 332.5), (145, 318.5), (135, 307.5), (123, 301.3), (114, 303.5), (109.7, 311), (111, 321)] + odsun(cp, [(0, -1.6), (.14, -2.5), (1, -2.4)])[2:]
+rysuj_rurki(S, [(A2 + [(143, 470)], 2.8, 2.2), ([(164.6, 306), (162.5, 318), (158.5, 327), (153, 332.5)], 3.4, 2.8), ([(153, 332), (160, 344.5), (167.5, 353)], 2.6, 2)], 'art', obrys=1.1)
+S.circle(164.6, 306, 2.2, fill='art')
 rysuj_rurki(S, [(A1, 4.4, 3.2)], 'art', obrys=1.4)
 rysuj_rurki(S, [(TL_, 4.4, 3.6)], 'art', obrys=1.4)
 for x, y in ((196.4, 107), (203.6, 109)):
@@ -254,5 +258,71 @@ jadro(JLE, 'jl')
 q = d_o([A1[-1], JPR.E(20, .4), JPR.E(48, .0), JPR.E(80, -.1)])
 S.path(q, stroke='art', sw=2.6, dash='3.2 2.6')
 S.circle(*JPR.E(82, -.12), 2.2, fill='art', stroke='cc', sw=.9)
+S.circle(137, 469.5, 9.5, fill='bg', fop=.45)
+S.circle(137, 469.5, 9.5, fill='hi', fop=.35)
+# zespolenia: gałązki trzech tętnic schodzą się przy głowie najądrza
+rysuj_rurki(S, [([(131.6, 461), (133.5, 466.5), (137, 470)], 1.9, 1.7), ([(144.4, 463), (142.5, 467.5), (137, 470)], 1.9, 1.7), ([(139.5, 463), (137, 470), (134, 475.5)], 1.9, 1.5)], 'art', obrys=1)
 
+if BEZ:
+    zapiszT(S)
+    sys.exit()
+
+# ================================================================ wyróżnienia
+for x, y in ((170, 122), (231, 87)):
+    S.circle(x, y, 14, stroke='cc', sw=4.4)
+    S.circle(x, y, 14, stroke='hi', sw=2.8)
+S.path('M234.6 94L240 94L240 87.5', stroke='bg', sw=3.4)
+S.path('M234.6 94L240 94L240 87.5', stroke='cc', sw=1.6)
+S.circle(137, 469.5, 9.5, stroke='cc', sw=1.6, dash='3 2.2')
+# kierunek krwi
+for nm, c in (('ga', 'art'), ('gv', 'ven')):
+    S.marker(nm, c, .95)
+for pts, c, nm in (([(104, 232), (98, 252), (94, 272)], 'art', 'ga'), ([(289, 282), (284, 258), (277, 236)], 'ven', 'gv')):
+    S.path(d_o(pts), stroke='bg', sw=5.5)
+    S.path(d_o(pts), stroke=c, sw=2.8, attrs='marker-end="%s"' % S.ref(nm))
+
+# ================================================================ podpisy
+S.text(8, 18, 'Naczynia jądra', 14, 700)
+S.text(8, 33, 'od przodu', 11.5, 500, op=.8)
+S.text(8, 60, 'strona', 11.5, 500, op=.8)
+S.text(8, 74, 'prawa', 11.5, 650)
+S.text(372, 60, 'strona', 11.5, 500, 'end', .8)
+S.text(372, 74, 'lewa', 11.5, 650, 'end')
+pod(S, 182, 18, ['żyła główna', 'dolna'], [(173, 37), (173, 60)], anchor='end')
+pod(S, 194, 18, ['aorta', 'brzuszna'], [(203, 37), (203, 60)])
+pod(S, 372, 18, ['żyła nerkowa', 'lewa'], [(286, 14), (252, 14), (247, 24), (247, 80)], anchor='end')
+# lewa kolumna
+pod(S, 8, 136, 'moczowód', [(69, 132), (127.6, 134)])
+pod(S, 8, 162, ['żyła jądrowa', 'prawa'], [(84, 158), (96, 158), (155, 153.5)], ['skośnie do żyły', 'głównej dolnej'])
+pod(S, 8, 262, ['tętnica', 'nabrzuszna', 'dolna'], [(53, 258), (62, 258), (139.5, 270)])
+pod(S, 8, 316, ['pierścień', 'pachwinowy', 'głęboki'], [(63, 312), (74, 312), (97, 316)])
+pod(S, 8, 441, 'nasieniowód', [(81, 437), (153.6, 437)])
+pod(S, 8, 478, ['zespolenia', 'trzech tętnic'], [(70, 474), (84, 474), (127.6, 470.5)])
+# prawa kolumna
+pod(S, 372, 142, ['żyła jądrowa', 'lewa'], [(296, 138), (284, 138), (232, 128)], ['pod kątem', 'prostym do żyły', 'nerkowej'], anchor='end')
+pod(S, 372, 300, ['tętnica', 'biodrowa', 'wewnętrzna'], [(328, 296), (318, 296), L([(165, 300)])[0]], anchor='end')
+pod(S, 372, 412, ['splot', 'wiciowaty'], [(340, 408), (330, 408), (239, 404)], ['bez zastawek'], anchor='end')
+pod(S, 372, 516, ['jądro lewe'], [(311, 512), (301, 512), (250, 520)], ['zwykle niżej'], anchor='end')
+
+
+def nr(x, y, n, c):
+    S.leader([(x, y), c], r=1.7)
+    S.num(x, y, n, r=7.8, fill='hi')
+
+
+nr(84, 226, 1, (128.5, 226))
+nr(188, 326, 2, (161, 322))
+nr(88, 356, 3, (118, 345))
+nr(88, 384, 3, (135.5, 384))
+nr(88, 401, 1, (145.5, 398))
+nr(88, 418, 2, (150, 414))
+
+# ================================================================ legenda
+Y = 590
+S.path('M10 578L370 578', stroke='cc', sw=1, sop=.22)
+for i, (n_, z, d_) in enumerate((('tętnica jądrowa', 'z aorty', ''), ('tętnica nasieniowodu', 'z biodrowej wewnętrznej lub jej gałęzi', ''), ('tętnica dźwigacza jądra', 'z nabrzusznej dolnej, do osłonek', ''))):
+    y = Y + 3 + 20 * i
+    S.num(16, y, i + 1, r=7.8, fill='hi')
+    S.text(30, y + 4.3, n_, 12.5, 650)
+    S.text(164, y + 4.3, z, 11.5, 500, op=.85)
 zapiszT(S)

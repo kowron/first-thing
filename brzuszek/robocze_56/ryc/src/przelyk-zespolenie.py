@@ -25,21 +25,6 @@ for i, y in enumerate(KR):
 S.eg()
 S.path('M130 340H240V400H130Z', fill=S.lingrad('krw', 0, 345, 0, 392, [(0, 'bg', 0), (1, 'bg', 1)], 'userSpaceOnUse'))
 S.path('M130 28H240V60H130Z', fill=S.lingrad('krv', 0, 34, 0, 56, [(0, 'bg', 1), (1, 'bg', 0)], 'userSpaceOnUse'))
-# ================= ŻYŁY NIEPARZYSTE, ŻYŁA GŁÓWNA GÓRNA =================
-OBR = 1.4
-npa = [(158, 372), (156, 335), (154, 295), (153, 250), (152.5, 205), (150.5, 172), (145, 153), (135, 146), (124, 152)]
-npk = [(238, 356), (238, 322), (237.5, 290), (237, 262), (235, 238), (228, 220), (217, 207), (204, 199)]
-# odcinek za przełykiem i aortą
-S.g('style="opacity:1"')
-drzewo3(S, [(npk, 3.6, 4.8)], 'ven', obrys=OBR)
-drzewo3(S, [([(176, 188), (164, 183), (152, 172)], 4.8, 5), (npa, 5.2, 9.6)], 'ven', obrys=OBR)
-S.eg()
-# aorta – blada smuga
-ao = vtube(cr_pts([(222, 128), (219, 160), (214, 200), (206, 245), (197, 285), (189, 330), (186, 372)], 10), lambda s, t: 21 - 3 * t)[0]
-S.path(gd(ao), fill=S.lingrad('aog', 0, 128, 0, 372, [(0, 'art', 0), (.12, 'art', .24), (.85, 'art', .24), (1, 'art', 0)], 'userSpaceOnUse'))
-
-S.path('M140 300H250V385H140Z', fill=S.lingrad('zp', 0, 300, 0, 366, [(0, 'bg', 0), (.4, 'bg', .7), (1, 'bg', 1)], 'userSpaceOnUse'))
-
 # ================= PRZEŁYK =================
 OS = [(192, 28), (192.5, 60), (190.5, 95), (187, 130), (184.5, 162), (184.5, 192), (187, 218), (192, 245), (198.5, 270), (205, 289), (212, 304), (223, 316), (238, 324), (246, 327)]
 os_ = resample(cr_pts(OS, 14), 1.0)
@@ -57,6 +42,37 @@ def loc(s, q):
         a, b = b, a
     return (pts_[i][0] + (b[0] - a[0]) * q, pts_[i][1] + (b[1] - a[1]) * q)
 
+
+# żyły przełykowe do żył nieparzystych
+prz_l = [(219, -8), (240, -9), (262, -10)]
+rur = []
+for y, dy in prz_l:
+    a = loc(sy(y), -.5)
+    c = loc(sy(y), -.235)
+    rur.append(([c, a, ((a[0] + 154) / 2, y + dy * .45 + 1.6), (154, y + dy)], 1.7, 2.5, True))
+rur2 = []
+for y, dy in ((234, -5), (257, -7)):
+    a = loc(sy(y), .5)
+    c = loc(sy(y), .23)
+    rur2.append(([c, a, ((a[0] + 235) / 2, y + dy * .4 + 1.4), (235, y + dy)], 1.7, 2.4, True))
+for y, dy in ((150, -4), (172, -10)):
+    a = loc(sy(y), -.5)
+    rur.append(([loc(sy(y), -.2), a, ((a[0] + 150) / 2, y - 1), (149 if y > 160 else 146, y + dy)], 1.1, 2.3, True))
+RL_, RP_ = rur, rur2
+# ================= ŻYŁY NIEPARZYSTE, ŻYŁA GŁÓWNA GÓRNA =================
+OBR = 1.4
+npa = [(158, 372), (156, 335), (154, 295), (153, 250), (152.5, 205), (150.5, 172), (145, 153), (135, 146), (124, 152)]
+npk = [(238, 356), (238, 322), (237.5, 290), (237, 262), (235, 238), (228, 220), (217, 207), (204, 199)]
+# odcinek za przełykiem i aortą
+S.g('style="opacity:1"')
+drzewo3(S, [(npk, 3.6, 4.8)] + RP_, 'ven', obrys=OBR)
+drzewo3(S, [([(176, 188), (164, 183), (152, 172)], 4.8, 5), (npa, 5.2, 9.6)] + RL_, 'ven', obrys=OBR)
+S.eg()
+# aorta – blada smuga
+ao = vtube(cr_pts([(222, 128), (219, 160), (214, 200), (206, 245), (197, 285), (189, 330), (186, 372)], 10), lambda s, t: 21 - 3 * t)[0]
+S.path(gd(ao), fill=S.lingrad('aog', 0, 128, 0, 372, [(0, 'art', 0), (.12, 'art', .24), (.85, 'art', .24), (1, 'art', 0)], 'userSpaceOnUse'))
+
+S.path('M140 300H250V385H140Z', fill=S.lingrad('zp', 0, 300, 0, 366, [(0, 'bg', 0), (.4, 'bg', .7), (1, 'bg', 1)], 'userSpaceOnUse'))
 
 # --- żołądek: dno, wpust, górna część krzywizny mniejszej
 ZOL = cr_pts([(241, 309.5), (243, 301), (252, 291), (266, 284.5), (283, 283.5), (299, 291), (310, 307), (316, 332), (316, 362), (310, 394), (302, 424), (290, 446)], 10) + \
@@ -145,27 +161,14 @@ zyly_z(SPL, 2.1, GZ)
 S.eg()
 S.uz('ok', stroke='cc', sw=1, sop=.75)
 # żyły przełykowe do żył nieparzystych
-prz_l = [(219, -8), (240, -9), (262, -10)]
-rur = []
-for y, dy in prz_l:
-    a = loc(sy(y), -.5)
-    c = loc(sy(y), -.3)
-    rur.append(([c, a, ((a[0] + 154) / 2, y + dy * .45 + 1.6), (154, y + dy)], 1.7, 2.5))
-rur2 = []
-for y, dy in ((234, -5), (257, -7)):
-    a = loc(sy(y), .5)
-    c = loc(sy(y), .3)
-    rur2.append(([c, a, ((a[0] + 235) / 2, y + dy * .4 + 1.4), (235, y + dy)], 1.7, 2.4))
-for y, dy in ((150, -4), (172, -10)):
-    a = loc(sy(y), -.5)
-    rur.append(([loc(sy(y), -.2), a, ((a[0] + 150) / 2, y - 1), (149 if y > 160 else 146, y + dy)], 1.1, 2.3))
-drzewo3(S, rur + rur2, 'ven', obrys=1.2, swiatlo=0)
+S.wyt('prz')
+drzewo3(S, RL_ + RP_, 'ven', obrys=1.2, swiatlo=0, cien=0)
+S.eg()
 gor = [(122.5, 92), (122.5, 115), (122, 145), (121, 175), (119, 200)]
-drzewo3(S, [([(265, 66), (232, 72), (192, 80), (152, 88), (124, 100)], 11, 12.5), ([(105, 30), (112, 48), (119, 68), (122.5, 95), (122.5, 112)], 11, 17), (gor, 17, 18)], 'ven', obrys=1.7, tol=.15)
+drzewo3(S, [([(265, 66), (232, 72), (192, 80), (152, 88), (124, 100)], 11, 12.5), ([(105, 30), (112, 48), (119, 68), (122.5, 95), (122.5, 112)], 11, 17), (gor, 17, 18), ([(196, 43.5), (205, 45), (213, 50)], 1.4, 2.2, True), ([(212, 26), (214, 40), (213.5, 56), (211, 76)], 4.6, 5.4)], 'ven', obrys=1.6, tol=.15)
 
 
 # żyła tarczowa dolna
-drzewo3(S, [([(198, 44), (205, 45), (213, 50)], 1.5, 2.2), ([(212, 26), (214, 40), (213.5, 56), (211, 74)], 4.6, 5.4)], 'ven', obrys=OBR)
 for d_, a_ in (('M256 52L275 48L279 74L256 78Z', ('zb', 272, 0, 256, 0)), ('M96 24H122V48H96Z', ('zc', 0, 34, 0, 48)), ('M102 176H138V222H102Z', ('zd', 0, 203, 0, 178)), ('M205 22H222V36H205Z', ('ze', 0, 26, 0, 36))):
     S.path(d_, fill=S.lingrad(*a_, [(0, 'bg', 1), (.15, 'bg', .9), (1, 'bg', 0)], 'userSpaceOnUse'))
 # żyły przeponowe
@@ -173,7 +176,7 @@ drzewo3(S, [([(212, 311), (199, 316), (182, 310), (163, 297), (143, 280), (124, 
 S.path('M100 263L111.6 259.6L110.4 269.6Z', fill='ven', stroke='cc', sw=1)
 # żyła żołądkowa lewa i żyła wrotna
 zlw = [(230, 440), (234.5, 418), (236.5, 396), (235, 372), (231, 353), (224.5, 341), (216, 337), (208.5, 343), (205, 360), (201, 382), (195, 402), (185, 419), (174, 424)]
-prw = [(190, 452), (182, 432), (168, 413), (149, 396), (130, 380), (110, 360)]
+prw = [(190, 452), (182, 432), (168, 413), (149, 396), (131, 381), (113, 368.5)]
 gal = [([(236, 330), (230, 333), (225, 340)], 1.6, 2.4), ([(224, 325), (220, 331), (218, 338)], 1.6, 2.6), ([(214, 317), (212, 327), (213, 339)], 1.5, 2.4)]
 N = Nitki(S, 'mix')
 N.n(1.3, *[q for q in ([(235, 372), (243, 374), (252, 372)], [(243, 374), (250, 380)], [(236, 398), (245, 402), (254, 400)], [(233, 356), (243, 356), (250, 351)], [(234, 420), (243, 425), (250, 424)])])
@@ -198,10 +201,10 @@ S.path(lam(gl(dol[4:])), stroke=S.lingrad('wd', 0, 338, 0, 354, [(0, 'cc', 0), (
 S.path('M4 322H52V404H4Z', fill=S.lingrad('wx', 15, 0, 50, 0, [(0, 'bg', 1), (.1, 'bg', .95), (1, 'bg', 0)], 'userSpaceOnUse'))
 
 # odcinek nieparzystej krótkiej za przełykiem
-d = linia([(203, 198.4), (190, 192.5), (177, 188.4)])
+d = linia([(198.5, 196.2), (187, 191.6), (177, 188.4)])
 S.path(d, stroke='bg', sw=6, sop=.35)
-S.path(d, stroke='cc', sw=5, sop=.45, dash='5 6')
-S.path(d, stroke='ven', sw=3.8, dash='5 6')
+S.path(d, stroke='cc', sw=5, sop=.45, dash='4.5 6')
+S.path(d, stroke='ven', sw=3.8, dash='4.5 6')
 # kierunek krwi
 for x, y, k, r in ((122, 124, 91, 4), (121.5, 168, 92, 4), (172, 84, 170, 3.4), (113, 50, 66, 3.2), (213.8, 55, 95, 2.4), (153, 232, -90, 2.6), (152.8, 206, -90, 2.8), (155, 288, -90, 2.4), (140.5, 148.5, 205, 2.8), (236.5, 262, -92, 2.4), (230, 223, -122, 2.4),
                    (235.8, 388, -91, 2.3), (204, 366, 98, 2.4), (199, 388, 106, 2.5), (176, 423.5, -128, 3.6), (143, 391.5, -141, 3.6)):
@@ -224,9 +227,10 @@ podpis(S, 0, 424, ['ż. wrotna'], None, (152, 399))
 podpis(S, 1, 40, ['ż. tarczowa dolna'], None, (214, 45))
 podpis(S, 1, 104, ['przełyk'], None, (199, 112))
 podpis(S, 1, 146, ['ż. nieparzysta', 'krótka'], None, (222.5, 212.8))
-podpis(S, 1, 188, ['żż. przełykowe'], None, (224, 235.6))
+podpis(S, 1, 188, ['żż. przełykowe'], None, (224, 233))
 podpis(S, 1, 216, ['sploty żylne'], ['w tkance', 'podśluzowej'], (201, 258))
-podpis(S, 1, 372, ['przepona'], None, (335, 320))
+S.label(374, 374, 'przepona', anchor='end')
+odnosnik(S, [(343, 361), (334, 319)])
 S.text(284, 352, 'żołądek', 12.5, 650, 'middle')
 S.label(258, 440, ['ż. żołądkowa lewa'])
 S.leader([(255, 434), (235, 409)])
@@ -273,28 +277,31 @@ def mini(x, y, chory):
     wt = W(T([(9, 84), (24, 74), (48, 72), (64, 78), (61, 90), (46, 101), (24, 107), (10, 102)]))
     S.path(gd(wt), fill='bg')
     S.path(gd(wt), fill='cc' if chory else 'art', fop=.2 if chory else .36, stroke='cc', sw=1.5)
-    drzewo3(S, [(naz, 2.6 * (1.5 if chory else 1), 4.6 * (1.3 if chory else 1))], 'ven', obrys=1.3)
+    drzewo3(S, [(naz, 2.6 * (1.5 if chory else 1), 4.6 * (1.3 if chory else 1))] + [(T([(105, yy_), (94, yy_ - 2), (84.6, b)]), 1.5 * k, 1.8 * k, True) for yy_, b in ((44, 35), (60, 51))], 'ven', obrys=1.3)
     drzewo3(S, [(T([(52, 6), (52, 20), (51.5, 38)]), 10, 10)], 'ven', obrys=1.3)
-    S.path('M%s %sh18v10h-18Z' % (f(x + 42.5), f(y + 34)), fill='bg')
-    S.path('M%s %sh18v10h-18Z' % (f(x + 42.5), f(y + 34)), fill='soft3' if chory else 'soft2', fop=.35)
+    S.path('M%s %sh20v14h-20Z' % (f(x + 42), f(y + 34)), fill='bg')
+    S.path('M%s %sh20v14h-20Z' % (f(x + 42), f(y + 34)), fill='soft3' if chory else 'soft2', fop=.35)
     S.path('M%s %sh11l-5.5 9Z' % (f(x + 46), f(y + 33.6)), fill='ven', stroke='cc', sw=1)
-    for yy_, b in ((44, 35), (60, 51)):
-        drzewo3(S, [(T([(104, yy_), (94, yy_ - 2), (85, b)]), 1.5 * k, 1.8 * k)], 'ven', obrys=1.1, swiatlo=0)
     gr = S.lingrad('mz' + ('c' if chory else ''), 0, y + 42, 0, y + 78, [(0, 'ven', 1), (1, 'mix', 1)], 'userSpaceOnUse')
     osx = lambda s: 111 + max(0, s - 52) ** 1.25 * .1
     if chory:       # żylaki: grube, kręte
-        dane = [(-5, 2.0, 3.5, 0, 3.6), (4.8, 2.3, 3.9, 2.2, 3.8), (.2, 2.6, 3.1, 4.0, 3)]
-        zak = (24, 82)
+        dane = [(1, 3.2, 7.4, 4.0, 3), (-5.4, 2.2, 6.2, 0, 4.2), (5.2, 2.2, 6.9, 2.2, 4.4)]
+        zak = (23, 86)
     else:
         dane = [(-4, 1.1, 4.6, 0, 1.15), (0, 1.4, 4.1, 2, 1.15), (4, 1.1, 5, 4, 1.15)]
         zak = (30, 82)
     for a, am, fa, ph, w_ in dane:
         q_ = T([(osx(s) + a * (1 if s < 74 else .5) + am * math.sin(s / fa * 1.6 + ph), s) for s in [zak[0] + (zak[1] - zak[0]) * i / 26 for i in range(27)]])
+        if chory:       # nierówna szerokość: bańkowate poszerzenia
+            c_ = cr_pts(q_, 4)
+            wf = lambda s, t_: w_ * (.92 + .34 * math.sin(s / 2.7 + ph * 3) + .16 * math.sin(s / 6.1 + ph))
+            S.path(gd(vtube(c_, lambda s, t_: wf(s, t_) + 2)[0].union(Point(c_[0]).buffer(w_ * .7)).union(Point(c_[-1]).buffer(w_ * .7)), .12), fill='cc', fop=.92)
+            S.path(gd(vtube(c_, wf)[0].union(Point(c_[0]).buffer(w_ * .45)).union(Point(c_[-1]).buffer(w_ * .45)), .12), fill=gr)
+            S.path(linia(q_), stroke='bg', sw=.9, sop=.5, dash='4 5', attrs='transform="translate(-.9 -.5)"')
+            continue
         d = linia(q_)
         S.path(d, stroke='cc', sw=round(w_ + 1.4, 1), sop=.9)
         S.path(d, stroke=gr, sw=w_)
-        if chory:
-            S.path(d, stroke='bg', sw=.9, sop=.5, attrs='transform="translate(-.8 -.4)"')
     # kierunek krwi
     if chory:
         strz(T([(82, 94), (90, 88), (95, 78)]), 4.4, 'mix')

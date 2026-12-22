@@ -233,6 +233,7 @@ if not NAP:
 
 # ================= PODPISY =================
 S.text(190, 14, 'widok od tyłu, kość krzyżowa i guziczna usunięte', 11.5, 500, 'middle', .8)
+S.text(190, 31, 'linia przerywana: odcinek zakryty', 11.5, 500, 'middle', .8)
 S.text(6, 31, 'strona lewa', 11.5, 500, op=.8)
 S.text(374, 31, 'strona prawa', 11.5, 500, 'end', .8)
 podpis(S, 0, 54, ['tętnica', 'okrężnicy', 'esowatej'], None, (160, 47.3))
@@ -260,7 +261,7 @@ for n, nm, d in ((1, 'tętnica odbytnicza górna', 'nieparzysta, główny dopły
 y += 5
 S.num(21.6, y, 4, r=8)
 S.text(38, y + 4.4, [('t. krzyżowa pośrodkowa', 12.5, 650), ('gałązki do tylnej ściany', 11.5, 500, .85)], size=12.5)
-poswiata(S, 208, y + 2, 14, 14, op=1)
-S.text(225, y + 4.4, [('zespolenia', 12.5, 650), ('przerywane: zakryty odcinek', 11.5, 500, .85)], size=12.5)
+poswiata(S, 199, y + 2, 14, 14, op=1)
+S.text(215, y + 4.4, [('zespolenia', 12.5, 650), ('1, 2, 3 i t. okrężnicy esowatej', 11.5, 500, .85)], size=12.5)
 S.h = y + 30
 zap3(S)
