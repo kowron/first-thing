@@ -65,12 +65,25 @@ if (fs.existsSync(plikScalen)) {
     console.error(`Błąd: scalenia.json nie zgadza się z kartami, np. ${zle[0][0]}.`);
     process.exit(1);
   }
+  // Opcjonalny rozlaczone.json: [[dawny klucz scalonej karty, [klucze jej części]], …].
+  const plikRozlaczen = path.join(katalog, 'rozlaczone.json');
+  const rozlaczone = fs.existsSync(plikRozlaczen) ? JSON.parse(fs.readFileSync(plikRozlaczen, 'utf8')) : [];
+  const zlaCzesc = rozlaczone.find(([stary, nowe]) => klucze.has(stary) || nowe.some((k) => !klucze.has(k)));
+  if (zlaCzesc) {
+    console.error(`Błąd: rozlaczone.json nie zgadza się z kartami, np. ${zlaCzesc[0]}.`);
+    process.exit(1);
+  }
   fs.writeFileSync(
     path.join(korzen, 'src/dane/fiszki-scalenia.ts'),
     `// Plik wygenerowany przez \`npm run fiszki:import\` — nie edytuj ręcznie.
 /** Karta, która zastąpiła kilka starszych: [nowy klucz, stare klucze]. Służy do przeniesienia postępu. */
 export const SCALENIA: readonly (readonly [number, readonly number[]])[] = [
 ${scalenia.map(([n, s]) => `  [${n}, [${s.join(', ')}]],`).join('\n')}
+];
+
+/** Scalona karta, którą później znów rozdzielono: [jej dawny klucz, klucze części]. */
+export const ROZLACZONE: readonly (readonly [number, readonly number[]])[] = [
+${rozlaczone.map(([n, s]) => `  [${n}, [${s.join(', ')}]],`).join('\n')}
 ];
 `,
   );

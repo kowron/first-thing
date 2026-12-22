@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { PostepFiszek } from './postep';
-import { przeniesScalone } from './scalenia';
+import { przeniesRozlaczone, przeniesScalone } from './scalenia';
 
 const postep = (umiem: string[], nie?: string[]): PostepFiszek => ({
   wersja: 1,
@@ -29,5 +29,19 @@ describe('przeniesienie postępu na scalone karty', () => {
     const p = postep(['9050']);
     expect(przeniesScalone(p, S)).toBe(p);
     expect(przeniesScalone(p, [])).toBe(p);
+  });
+});
+
+describe('przeniesienie postępu z rozdzielonej karty', () => {
+  const R = [[402010, [2001, 402501]]] as const;
+
+  it('kto umiał całą kartę, umie jej części; „jeszcze nie” też przechodzi', () => {
+    expect(przeniesRozlaczone(postep(['402010', '2050']), R)).toEqual(postep(['2001', '402501', '2050']));
+    expect(przeniesRozlaczone(postep(['2050'], ['402010']), R)).toEqual(postep(['2050'], ['2001', '402501']));
+  });
+
+  it('bez takiej karty nic nie zmienia', () => {
+    const p = postep(['2050']);
+    expect(przeniesRozlaczone(p, R)).toBe(p);
   });
 });

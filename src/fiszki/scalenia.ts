@@ -39,3 +39,27 @@ export function przeniesScalone(
   }
   return { ...postep, talie };
 }
+
+/**
+ * Odwrotny kierunek: karta, którą później znów rozdzielono. Kto umiał całą, umie jej części
+ * („jeszcze nie” też przechodzi na wszystkie). Wywołuj przed `przeniesScalone`.
+ */
+export function przeniesRozlaczone(
+  postep: PostepFiszek,
+  rozlaczone: readonly (readonly [number, readonly number[]])[],
+): PostepFiszek {
+  const czesci = new Map(rozlaczone.map(([stary, nowe]) => [String(stary), nowe.map(String)]));
+  const dotyczy = (klucze: readonly string[] | undefined) => (klucze ?? []).some((k) => czesci.has(k));
+  if (!Object.values(postep.talie).some((t) => dotyczy(t.umiem) || dotyczy(t.nie))) return postep;
+  const talie: Record<string, PostepTalii> = {};
+  for (const [id, t] of Object.entries(postep.talie)) {
+    const rozwin = (klucze: readonly string[]) => klucze.flatMap((k) => czesci.get(k) ?? [k]);
+    const nie = [...new Set(rozwin(t.nie ?? []))];
+    const zbiorNie = new Set(nie);
+    const nowa: PostepTalii = { umiem: [...new Set(rozwin(t.umiem))].filter((k) => !zbiorNie.has(k)) };
+    if (nie.length) nowa.nie = nie;
+    if (t.ostatnio !== undefined) nowa.ostatnio = t.ostatnio;
+    talie[id] = nowa;
+  }
+  return { ...postep, talie };
+}

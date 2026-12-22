@@ -252,6 +252,11 @@ Fiszki są drugą, równorzędną czynnością obok Rozpoznawania: osobna pozycj
 Startu. Materiał jest podzielony na kolokwia, w nich na rozdziały, a w rozdziałach na poziomy.
 **Rozdział to najmniejsza talia**: zawsze można uczyć się jednego, a obok jest nauka całego kolokwium.
 
+
+Pierwszy poziom rozdziału to „Podsumowanie” (podsumowanie z książki i pojęcia na start). Wyjątek: rozdziały 2
+i 3 (cytoplazma, jądro) zaczynają się od „Junqueira, którą znasz z liceum”. To materiał z książki, który był już
+w liceum, do powtórzenia przed czytaniem; podsumowania tam nie ma. Nie usuwać ani nie rozpraszać tego poziomu.
+
 ### 5.1 Lista talii (`/fiszki`)
 
 - Na górze talia do nauki rozłożona w wachlarz: „Teraz” (albo „Na początek”), nazwa,
