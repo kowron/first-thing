@@ -1,0 +1,57 @@
+/* ---------- NOTATKI: wnętrze rozdziału. Dopisywane na końcu arkusza (dod/N/latki.py), źródło: dod/N/robocze/wnetrze.src.css.
+   Tło, kolory, wielkości i odstępy tekstu zostają; dochodzą tylko brzegi wycięte z papieru. Wydruk bez zmian (wszystko w @media screen). ---------- */
+/* .rd to w notatkach „podrozdział powtórzony”, a na stronie pytania karta „Przeczytaj w Bochenku”: jej koronka nie może tu trafiać */
+.ntbk .nts.rd{isolation:auto}
+.ntbk .nts.rd:before,.ntbk .nts.rd:after{content:none}
+@media screen{
+/* spis treści: koronka pod nazwą części, ruch serwetki także pod palcem */
+.ntpart h2{position:relative}
+.ntpart h2:after{content:"";position:absolute;left:0;right:0;top:calc(100% + 1.5px);height:7px;background:@@ZABKI(#0f3d2b) 0 -1px/10px 8px round no-repeat;pointer-events:none}
+.ntchr:active .mi-s{rotate:15deg}.ntchr:active .mi-o{scale:.95}
+/* między podrozdziałami: ścieg z nacięć i winieta w miejscu kreski; podrozdział „powtórzony” – winieta rozkwita */
+.ntbk .nts+.nts{border-top-color:transparent}
+.ntbk .nts+.nts:before{content:"";position:absolute;z-index:auto;inset:-2.5px 0 auto;height:4px;background:@@SCIEG(#b4cab8) 50% 0/14px 4px;-webkit-mask-box-image:none;mask-border:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(50% - 74px),transparent 0,transparent calc(50% + 74px),#000 0);mask-image:linear-gradient(90deg,#000 calc(50% - 74px),transparent 0,transparent calc(50% + 74px),#000 0)}
+.ntbk .nts+.nts:after{content:"";position:absolute;z-index:auto;inset:-10.5px auto auto 50%;width:132px;height:20px;margin-left:-66px;border-radius:0;box-shadow:none;background:@@WINIETA(#a9c6b1,#a9c6b1,#f4f8e6,#a9c6b1) 0 0/100% 100% no-repeat;pointer-events:none}
+.ntbk .nts+.nts.rd:after{background-image:@@WINIETA(#17814f,#17814f,#c8f26a,#0f3d2b)}
+.ntbk .nts.n-now:after{animation:n-kwiat .7s cubic-bezier(.3,1.5,.45,1) both}
+@keyframes n-kwiat{from{transform:scale(.2,.6)}to{transform:none}}
+/* ramki: koronkowa lamówka zamiast paska */
+.ntbk .ntb>li.nbx-k,.ntbk .ntb>li.nbx-w{box-shadow:none}
+.ntbk .ntb>li.nbx-k:after,.ntbk .ntb>li.nbx-w:after{content:"";position:absolute;left:0;top:0;bottom:0;width:11px;border-radius:3px 0 0 3px;background:@@LAMOWKA(#8fb8a4) -1px 0/12px 10px no-repeat round;pointer-events:none}
+.ntbk .ntb>li.nbx-w:after{background-image:@@LAMOWKA(#e6b45c)}
+/* „W skrócie” i ryciny: papierowa podkładka z koronkowym brzegiem */
+.ntbk .ntb>li.nbx-s{background:none;box-shadow:none;isolation:isolate}
+.ntbk .ntfig:not(.ph) .ntfig-b{overflow:visible;background:none;box-shadow:none;isolation:isolate}
+.ntbk .ntb>li.nbx-s:after,.ntbk .ntfig:not(.ph) .ntfig-b:before{content:"";position:absolute;z-index:-1;inset:0;border:12px solid transparent;border-image:@@RAMA(#fdfbf2,#cfcdb6) 36 fill/12px/7px round;pointer-events:none}
+.ntbk .ntfig:not(.ph){gap:12px;margin-bottom:calc(1.6em - 4px)}
+/* „powiększ”: etykieta na górnym brzegu ramy, w wolnym marginesie nad ryciną – nie zasłania rysunku */
+.ntbk .ntfig-z{top:-16px;bottom:auto;right:14px;padding:4px 10px 5px;opacity:1;background:var(--surface)}
+@media (hover:hover){.ntfig-b:hover .ntfig-z{color:var(--tis-deep);box-shadow:inset 0 0 0 1.5px var(--tis2)}}
+/* tabele: ząbki pod nagłówkiem */
+.ntbk .ntt tbody tr:first-child td{border-top-color:#e1ede3;background:@@ZABKI(#e1ede3) 0 -1px/10px 8px round no-repeat}
+/* koniec rozdziału: gwiozda z narządem (płatki = podrozdziały), gałązki po bokach */
+.n-kon{position:relative;margin:2.4em 0 0;text-align:center}
+.n-kon .mi{position:relative;display:block;width:158px;height:158px;margin:0 auto}
+.n-kon .n-ga{position:absolute;left:50%;top:79px;width:64px;height:128px;margin:-128px 0 0 -32px;transform-origin:50% 100%}
+.n-kon .n-ga.a{rotate:-84deg;translate:-52px 8px}.n-kon .n-ga.b{rotate:84deg;translate:52px 8px}
+.n-kon .n-ga svg{display:block;width:100%;height:100%;overflow:visible}
+.n-kon .n-ga path{fill-rule:evenodd}
+.n-kon .ntt-n{position:relative;margin:12px 0 0;padding:0;font-size:13.5px}
+.n-kon .n-go~.ntt-n{margin-top:24px}
+.n-kon+.ntpn2{display:block;margin-top:1.7em}
+/* sąsiednie rozdziały z miniaturami */
+.ntt-pn a{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center;min-height:76px;padding:9px 14px 9px 10px;border-radius:12px}
+.ntt-pn a .mi{position:relative;grid-row:1/3;width:58px;height:58px}.ntt-pn a .n-go{translate:0 -5px}
+.ntt-pn a small{align-self:end}.ntt-pn a span:not(.mi){align-self:start}
+.ntpn2 .ntt-pn a.nx{background:var(--paper);box-shadow:var(--sh1),inset 0 0 0 1px var(--line2)}
+@media (min-width:480px){.ntt-pn a.nx{grid-template-columns:minmax(0,1fr) auto;padding:9px 10px 9px 14px}.ntt-pn a.nx .mi{grid-column:2}.ntt-pn a.nx :not(.mi):not(.mi *){grid-column:1}}
+.ntside .ntt-pn a{min-height:62px;padding-top:7px;padding-bottom:7px;column-gap:10px}
+.ntside .ntt-pn a .mi{width:46px;height:46px}
+@media (hover:hover){.ntt-pn a:hover .mi-s{rotate:30deg}.ntt-pn a:hover .mi-o{scale:1.07}}
+/* cały rozdział powtórzony: gwiozda ze wstążkami */
+.n-nag .mi{position:absolute;left:-100px;top:-112px;width:200px;height:200px;animation:wq-sun .8s cubic-bezier(.22,1.2,.36,1) both}
+.n-nag .mi-w{transform-origin:50% 72%;animation:n-wst .5s cubic-bezier(.3,1.4,.5,1) .5s both}
+@keyframes n-wst{from{transform:scaleY(0)}to{transform:none}}
+.n-nag .lb{left:-92px;width:184px;top:78px}
+}
+@media print{.n-kon,.n-nag{display:none!important}}

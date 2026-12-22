@@ -6,7 +6,7 @@ for m in ('n_motywy', 'n_motywy2', 'n_motywy3'):
     if os.path.exists(H + '/' + m + '.py'): A.update(importlib.import_module(m).ALL)
 L = open(H + '/pakuj_lista.txt', encoding='utf8').read().split(); D = {}
 C = H + '/_pak.json'; Z = json.load(open(C)) if os.path.exists(C) else {}
-src = {m: os.path.getmtime(H + '/' + m + '.py') for m in ('n_motywy', 'n_motywy2', 'n_wspolne', 'pak')}
+src = {m: os.path.getmtime(H + '/' + m + '.py') for m in ('n_motywy', 'n_motywy2', 'n_motywy3', 'n_wspolne', 'pak')}
 for n in L:
     key = str(max(src.values()))
     if n in Z and Z[n][0] == key: D[n] = Z[n][1]; continue

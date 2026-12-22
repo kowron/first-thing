@@ -70,7 +70,7 @@ Kształt jelita ślepego jest zmienny. Najczęściej jego ściana przednia i boc
 
 ### Zastawka okrężnicy
 Dolny koniec jelita krętego wsuwa się od strony lewej w ścianę jelita grubego. To wpuklenie tworzy **zastawkę okrężnicy** (*valvula coli s. ileocaecalis s. Bauhini*), która zamyka jelito cienkie.
-@fig katnica-zastawka | Jelito ślepe otwarte od przodu: zastawka okrężnicy (*valvula coli s. ileocaecalis s. Bauhini*) z wargą górną, wargą dolną i wędzidełkiem tylnym, małe ujście wyrostka robaczkowego, wyrostek z krezeczką oraz taśmy okrężnicy zbiegające się u nasady wyrostka.
+@fig katnica-zastawka | Jelito ślepe otwarte od przodu: zastawka okrężnicy (*valvula coli s. ileocaecalis s. Bauhini*), ujście wyrostka i taśmy zbiegające się u jego nasady.
 
 Zastawkę budują **błona śluzowa** z tkanką podśluzową – od strony jelita cienkiego jeszcze z kosmkami, od strony jelita grubego gładka – oraz silnie rozwinięta **warstwa okrężna** mięśniówki (*sphincter valvulae coli s. ileocaecalis*). Warstwa podłużna i błona surowicza nie biorą w niej udziału.
 
@@ -94,10 +94,10 @@ W zdecydowanej większości przypadków (**92%**) jelito ślepe, tak jak wyroste
 ### Ściana jelita ślepego
 Ściana jelita ślepego ma, jak całe jelito grube, błonę surowiczą, mięśniową i śluzową z tkanką podśluzową, ale jest od niego znacznie cieńsza. Warstwa podłużna mięśniówki tworzy trzy taśmy zbiegające się ku ujściu wyrostka robaczkowego; między taśmami ogranicza się do kilku cienkich pasm. Warstwa okrężna tworzy zamkniętą, równomierną warstwę. Błona śluzowa nie różni się od błony śluzowej okrężnicy.
 
-## Wyrostek robaczkowy (s. 273–275)
+## Wyrostek robaczkowy (s. 273–275, 298)
 **Wyrostek robaczkowy** (*processus vermiformis*) wygląda jak cienkie, gładkie, cewkowate wypuklenie jelita ślepego. Jest zwężoną częścią jelita ślepego, która u człowieka przekształciła się w odrębny narząd z obfitą tkanką limfatyczną i silną warstwą mięśniową.
 
-U człowieka jego ujście jest wyraźnie i ostro odgraniczone od jelita ślepego. Rzut ujścia na przednią ścianę brzucha odpowiada **punktowi McBurneya** albo **punktowi Lanza**. Ujście jest małe, znacznie mniejsze niż ujście jelita krętego; niekiedy otacza je od lewej i od góry sierpowaty fałd błony śluzowej – **zastawka wyrostka robaczkowego** (*valvula processus vermiformis*).
+U człowieka jego ujście jest wyraźnie i ostro odgraniczone od jelita ślepego. Rzut ujścia na przednią ścianę brzucha odpowiada **punktowi McBurneya** albo **punktowi Lanza**. Punkt McBurneya leży na linii łączącej pępek z kolcem biodrowym przednim górnym, 6 cm od tego kolca. Ujście jest małe, znacznie mniejsze niż ujście jelita krętego; niekiedy otacza je od lewej i od góry sierpowaty fałd błony śluzowej – **zastawka wyrostka robaczkowego** (*valvula processus vermiformis*).
 
 ### Wielkość i położenie
 Wyrostek ma średnio **8–9 cm** długości, mniej więcej tyle co palec czwarty, choć jego długość jest bardzo zmienna; grubość wynosi około **0,5 cm**. W późniejszym wieku jego światło częściej zarasta.
@@ -107,7 +107,7 @@ Za położenie typowe uważa się takie, w którym wyrostek **zwiesza się swobo
 >? [Jak znaleźć wyrostek] Szczególnie trudno odnaleźć wyrostek położony zakątniczo i zrośnięty z tylną ścianą brzucha, a właśnie to położenie sprzyja ropniom zakątniczym. Drogę wskazują taśmy jelita ślepego: wszystkie trzy zbiegają się u ujścia wyrostka.
 
 ### Stosunek do otrzewnej
-Wyrostek robaczkowy jest powleczony otrzewną na całej powierzchni. W zdecydowanej większości przypadków (94%) ma sierpowatą krezkę – **krezeczkę wyrostka robaczkowego** (*mesenteriolum processus vermiformis*). Zaczyna się ona na tylnej powierzchni końca krezki jelita krętego, biegnie po tylnej ścianie jelita ślepego wzdłuż taśmy krezkowej i, stopniowo się zwężając, dochodzi do wyrostka. Biegną w niej naczynia krwionośne i nerwy wyrostka. Dzięki krezeczce wyrostek zachowuje pewną swobodę ruchów.
+Wyrostek robaczkowy jest powleczony otrzewną na całej powierzchni. W zdecydowanej większości przypadków (94%) ma sierpowatą krezkę – **krezeczkę wyrostka robaczkowego** (*mesenteriolum processus vermiformis*). Zaczyna się ona na tylnej powierzchni końca krezki jelita krętego, biegnie po tylnej ścianie jelita ślepego wzdłuż taśmy krezkowej i, stopniowo się zwężając, dochodzi do wyrostka. Biegną w niej naczynia krwionośne i nerwy wyrostka; jego tętnica leży wzdłuż wolnego brzegu krezeczki (s. 180). Dzięki krezeczce wyrostek zachowuje pewną swobodę ruchów.
 
 ### Ściana
 Ściana wyrostka jest zbudowana podobnie jak ściana innych części jelita. Z zewnątrz obejmuje ją błona surowicza. **Błona mięśniowa** jest stosunkowo gruba, a jej warstwa podłużna jest rozłożona równomiernie – taśm zwykle nie ma. W błonie śluzowej, podobnej do błony jelita grubego, leżą pod nabłonkiem **liczne i duże grudki chłonne**, które otaczają światło i sięgają do tkanki podśluzowej. Wyrostek zawiera składniki kału, ale utracił czynność trawienną.
@@ -119,7 +119,7 @@ Wyrostek robaczkowy jest powleczony otrzewną na całej powierzchni. W zdecydowa
 Cztery części okrężnicy (*colon*) są zbudowane w zasadzie tak samo; różnią się położeniem, długością, sąsiedztwem i stosunkiem do otrzewnej. Położenie każdej części zależy przede wszystkim od tego, jak jest przytwierdzona. Części mające krezkę łatwo zmieniają położenie zależnie od wypełnienia, skurczu, pozycji ciała i ucisku otoczenia: wypełnione gazami unoszą się, wypełnione ciężką treścią opadają.
 
 | Część | Długość | Otrzewna | Przebieg |
-| wstępująca (*colon ascendens*) | 15–20 cm | zwykle zaotrzewnowo | od prawego dołu biodrowego do dolnego końca nerki prawej |
+| wstępująca (*colon ascendens*) | 15–20 cm | zwykle zaotrzewnowo | od prawego dołu biodrowego pod wątrobę, do dolnego końca nerki prawej |
 | poprzeczna (*colon transversum*) | 50–60 cm | wewnątrzotrzewnowo, na krezce (poza krótką częścią ustaloną) | łukiem od podżebrza prawego do lewego |
 | zstępująca (*colon descendens*) | nieco dłuższa od wstępującej | zwykle zaotrzewnowo | od zgięcia lewego do lewego grzebienia biodrowego |
 | esowata (*colon sigmoideum*) | ok. 40 cm | wewnątrzotrzewnowo, na krezce (poza odcinkiem początkowym) | od grzebienia biodrowego do granicy 2. i 3. kręgu krzyżowego |
@@ -185,7 +185,7 @@ Ruchy robaczkowe przebiegają tu podobnie jak w jelicie cienkim, ale w okrężni
 
 ## Naczynia jelita ślepego i okrężnicy (s. 276, 286–287)
 Całe jelito grube zaopatrują dwie tętnice: **krezkowa górna** i **krezkowa dolna**. Szczegóły przebiegu pochodzą z t. V (s. 380–390).
-@fig jelito-grube-tetnice | Tętnice jelita grubego: gałęzie tętnicy krezkowej górnej (*a. mesenterica superior*) i dolnej (*a. mesenterica inferior*) łączą się łukami w jeden ciąg wzdłuż okrężnicy, a granica obu obszarów przypada między prawymi 2/3 a lewą 1/3 okrężnicy poprzecznej.
+@fig jelito-grube-tetnice | Tętnice jelita grubego od przodu: obszar krezkowej górnej (beż) i dolnej (fiolet) dzieli okrężnicę poprzeczną na 2/3 i 1/3; gałęzie łączą się łukami.
 
 | Tętnica | Zaopatruje | Gałęzie do jelita grubego |
 | krezkowa górna (*a. mesenterica superior*) | jelito ślepe, wyrostek robaczkowy, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej | t. krętniczo-okrężnicza, t. okrężnicza prawa, t. okrężnicza środkowa |
@@ -213,6 +213,8 @@ Tętnica krezkowa górna oddaje tętnice jelita czczego i krętego ze swojego le
 
 ### Gałęzie tętnicy krezkowej dolnej
 **Tętnica krezkowa dolna** (*a. mesenterica inferior*) jest najniższą gałęzią boczną aorty. Jest znacznie cieńsza od krezkowej górnej, bo zaopatruje znacznie mniejszy obszar: tylko lewą część okrężnicy i większość odbytnicy. Odchodzi z przedniego obwodu aorty, nieco na lewo od linii pośrodkowej, na wysokości dolnej połowy **3. kręgu lędźwiowego**, około 4–5 cm powyżej rozdwojenia aorty, poniżej początku tętnicy jądrowej (jajnikowej). Biegnie zaotrzewnowo skośnie ku dołowi i w lewo, na wysokości wzgórka zawraca przyśrodkowo – w całości tworzy więc niewielki łuk wklęsły w stronę prawą – wchodzi do nasady krezki esicy i powyżej górnego końca odbytnicy przechodzi w swoją gałąź końcową – tętnicę odbytniczą górną.
+
+- ~ Początek tętnicy krezkowej dolnej często przykrywa od przodu część dolna dwunastnicy. Obie tętnice krezkowe obejmują wtedy tę część dwunastnicy jak szczypce: górna od przodu, dolna od tyłu. Żyła krezkowa dolna towarzyszy tętnicy tylko w jej dolnym odcinku, po lewej stronie; wyżej biegnie razem z gałęzią wstępującą tętnicy okrężniczej lewej (t. V, s. 387).
 
 **Tętnica okrężnicza lewa** (*a. colica sinistra*) biegnie w lewo zaotrzewnowo, do przodu od mięśnia lędźwiowo-udowego, i dzieli się na gałąź wstępującą i zstępującą; krzyżuje lewy moczowód i naczynia jądrowe (jajnikowe). **Gałąź wstępująca**, której towarzyszy żyła krezkowa dolna, krzyżuje przednią powierzchnię nerki lewej, wchodzi między blaszki krezki okrężnicy poprzecznej i **zespala się z tętnicą okrężniczą środkową**. **Gałąź zstępująca** zespala się z górną tętnicą okrężnicy esowatej. Z tych łuków odchodzą gałęzie do okrężnicy zstępującej i do lewej 1/3 okrężnicy poprzecznej.
 
@@ -247,7 +249,7 @@ Tom V zwraca uwagę, że obwodowe zespolenia tętnicze łączą cały przewód p
 | przełyk i wpust | łuki tętnicze żołądka z naczyniami przełyku; nieprzerwany splot naczyniowy daje się prześledzić aż do gardła |
 | żołądek | dwa wieńce: tętnice żołądkowe lewa i prawa (krzywizna mniejsza), żołądkowo-sieciowe lewa i prawa (krzywizna większa) |
 | dwunastnica i głowa trzustki | łuki trzustkowo-dwunastnicze przedni i tylny: pień trzewny z tętnicą krezkową górną |
-| jelito cienkie | arkady tętnic jelita czczego i krętego; koniec tętnicy krezkowej górnej z tętnicą krętniczo-okrężniczą |
+| jelito cienkie | arkady tętnic jelita czczego i krętego, u góry połączone z tętnicami dwunastnicy; koniec tętnicy krezkowej górnej z tętnicą krętniczo-okrężniczą |
 | okrężnica | łuki tętnic okrężniczych; okrężnicza środkowa (krezkowa górna) z okrężniczą lewą (krezkowa dolna) |
 | odbytnica | tętnica odbytnicza górna (krezkowa dolna) z odbytniczą środkową i dolną (biodrowa wewnętrzna) |
 
@@ -261,7 +263,7 @@ Odbytnica ma dwie części, różne budową, czynnością i położeniem:
 
 | Część | Położenie | Długość | Zgięcie |
 | miedniczna (*pars pelvina recti*), zwana też bańką odbytnicy (*ampulla recti*) | w miednicy małej, wzdłuż przedniej powierzchni kości krzyżowej i guzicznej | 12–15 cm | zgięcie krzyżowe (*flexura sacralis*), wypukłe ku tyłowi |
-| kroczowa (*pars perinealis s. analis recti*) | poniżej przepony miednicy; kieruje się ku dołowi i ku tyłowi | ok. 3 cm | zgięcie kroczowe (*flexura perinealis*), krótsze, wypukłe ku przodowi |
+| kroczowa (*pars perinealis s. analis recti*), w t. IV i V: kanał odbytowy (*canalis analis*) | poniżej przepony miednicy; kieruje się ku dołowi i ku tyłowi | ok. 3 cm | zgięcie kroczowe (*flexura perinealis*), krótsze, wypukłe ku przodowi |
 
 **Granicą** obu części jest miejsce, w którym odbytnica przechodzi między włóknami dźwigacza odbytu (*m. levator ani*), czyli przebija **przeponę miednicy** (*diaphragma pelvis*). Obie części są załamane względem siebie mniej więcej pod kątem 60°, więc nazwa „rectum” (prostnica) nie jest trafna.
 
@@ -308,7 +310,7 @@ Odbytnicę i leżące przed nią narządy miednicy otacza blaszka tkanki łączn
 
 ## Odbytnica – budowa ściany (s. 291–297)
 Ściana odbytnicy, jak ściana całej cewy jelitowej, ma trzy warstwy. **Błonę zewnętrzną** tworzy częściowo otrzewna, a tam, gdzie jej nie ma – tkanka łączna, w której biegną naczynia krwionośne odbytnicy, zanim wejdą do błony mięśniowej.
-@fig odbytnica | Odbytnica w przekroju czołowym: bańka odbytnicy (*ampulla recti*) z trzema fałdami poprzecznymi, część kroczowa ze słupami i zatokami odbytniczymi oraz pierścieniem odbytniczym, oba zwieracze, dźwigacz odbytu i otrzewna pokrywająca tylko górną 1/3 powierzchni bocznych.
+@fig odbytnica | Odbytnica w przekroju czołowym od przodu: bańka (*ampulla recti*) z trzema fałdami poprzecznymi, część kroczowa ze słupami i zatokami, oba zwieracze.
 
 ### Błona mięśniowa
 **Błona mięśniowa** jest znacznie grubsza niż w innych częściach jelita i składa się, jak w całym jelicie, z gładkiej warstwy zewnętrznej podłużnej i wewnętrznej okrężnej.
@@ -322,7 +324,7 @@ Odbytnicę i leżące przed nią narządy miednicy otacza blaszka tkanki łączn
 | wewnętrzny (*m. sphincter ani internus s. leiosphincter*) | gładka, niezależna od woli | zgrubienie warstwy okrężnej ściany odbytnicy w części kroczowej; pierścień 1–2 cm, sięga do granicy skóry |
 | zewnętrzny (*m. sphincter ani externus s. rhabdosphincter*) | poprzecznie prążkowana, zależna od woli | mięsień krocza; silny, okrężny, otacza część kroczową z zewnątrz w jej dolnym odcinku |
 
-Powyżej zwieracza zewnętrznego część kroczową otaczają z zewnątrz włókna **dźwigacza odbytu**. Między zwieraczem wewnętrznym a zewnętrznym przechodzą do skóry włókna warstwy podłużnej. Zwieracz zewnętrzny opisuje dokładniej t. IV (s. 403): jest mięśniem nieparzystym, owalnym, grubym na 8–10 mm, i obejmuje kanał odbytowy pierścieniem wysokim na 2–3 cm; od dołu ku górze ma trzy części – podskórną, środkową (powierzchowną) i głęboką (zob. rozdział „Dno miednicy”).
+Powyżej zwieracza zewnętrznego część kroczową otaczają z zewnątrz włókna **dźwigacza odbytu**. Między zwieraczem wewnętrznym a zewnętrznym przechodzą do skóry włókna warstwy podłużnej. Zwieracz zewnętrzny opisuje dokładniej t. IV (s. 403): jest mięśniem nieparzystym, owalnym, grubym na 8–10 mm, i obejmuje kanał odbytowy (część kroczową odbytnicy) pierścieniem wysokim na 2–3 cm; od dołu ku górze ma trzy części – podskórną, środkową (powierzchowną) i głęboką (zob. rozdział „Dno miednicy”).
 
 Oba zwieracze **napięciem spoczynkowym zamykają odbyt**, a kurcząc się, przeciwdziałają parciu na stolec wywołanemu perystaltyką jelita grubego. Po zniesieniu ich działania oddawanie stolca przestaje podlegać woli – dochodzi do **nietrzymania kału** (*incontinentia alvi*).
 

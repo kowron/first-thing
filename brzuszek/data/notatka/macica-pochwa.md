@@ -12,7 +12,7 @@ U kobiety dorosłej, która nie rodziła, macica ma kształt gruszki spłaszczon
 
 ### Trzon, cieśń, szyjka
 Od góry ku dołowi macica dzieli się na trzy części.
-@fig macica-czesci | Macica w przekroju czołowym: dno, trzon, cieśń i szyjka z odcinkiem nadpochwowym i pochwowym, jama macicy i kanał szyjki z ujściami oraz sklepienie pochwy; poniżej warstwy ściany trzonu w powiększeniu.
+@fig macica-czesci | Macica w przekroju czołowym od przodu: części, jama i kanał szyjki z fałdami pierzastymi (*plicae palmatae*); niżej warstwy ściany trzonu.
 
 **Trzon macicy** (*corpus uteri*) jest częścią najgrubszą i najszerszą; u kobiet, które nie rodziły, stanowi mniej więcej połowę długości narządu, u kobiet, które rodziły – nieco więcej. Jego zaokrąglony, górny odcinek, położony powyżej ujść macicznych jajowodów, to **dno macicy** (*fundus uteri*).
 
@@ -22,7 +22,7 @@ Od góry ku dołowi macica dzieli się na trzy części.
 
 Na zaokrąglonym końcu odcinka pochwowego leży **ujście macicy** (*ostium uteri*). U kobiet, które nie rodziły, jest to mały otwór okrągławy lub poprzecznie szczelinowaty. Po porodach staje się szeroką, poprzeczną szczeliną z bocznymi wcięciami (śladami przedarć wywołanych przez rodzący się płód), ograniczoną dwoma wałami: **wargą przednią** (*labium anterius*) i **wargą tylną** (*labium posterius*). Warga przednia jest grubsza i zstępuje niżej; ponieważ jednak pochwa przyczepia się do tylnej wargi wyżej niż do przedniej, warga tylna wydaje się dłuższa.
 
-U kobiet, które nie rodziły, wargi nie są jeszcze wyraźnie zaznaczone. Macica jest ustawiona skośnie do pochwy, dlatego obie wargi stykają się z tylną ścianą pochwy – przednia nieco niżej niż tylna.
+U kobiet, które nie rodziły, wargi nie są jeszcze wyraźnie zaznaczone. Macica jest ustawiona skośnie do pochwy, dlatego obie wargi stykają się z tylną ścianą pochwy – przednia nieco niżej niż tylna. Bocznie wargi przechodzą jedna w drugą i otaczają ujście wałem spłaszczonym od przodu ku tyłowi; w badaniu przez pochwę obie dają się wymacać.
 
 ### Jama macicy
 **Jama macicy** (*cavum uteri*) jest spłaszczona od przodu ku tyłowi: na przekroju poprzecznym ma postać płaskiej szczeliny. W przekroju czołowym ma w trzonie kształt trójkąta zwróconego podstawą ku górze. W kątach podstawy leżą ujścia maciczne jajowodów, w kącie dolnym – w obrębie cieśni – otwór prowadzący do **kanału szyjki macicy** (*canalis cervicis uteri*), dawniej nazywany ujściem wewnętrznym macicy. Kanał szyjki jest u kobiet, które nie rodziły, nieco wrzecionowaty, a po porodach lejkowaty, poszerzony ku dołowi; kończy się ujściem macicy.
@@ -36,7 +36,7 @@ U kobiety, która nie rodziła, macica ma przeciętnie 7,5 cm długości, 4 cm s
 
 ## Położenie macicy (s. 345–348)
 Macica leży wewnątrzotrzewnowo i dlatego jest narządem bardzo ruchomym: daje się przesunąć niemal we wszystkich kierunkach, unieść i opuścić, a ponadto jest giętka. Mimo tej zmienności można określić jej położenie prawidłowe.
-@fig miednica-zenska | Przekrój strzałkowy miednicy żeńskiej: macica leży między pęcherzem moczowym a odbytnicą w przodopochyleniu (*anteversio*) i przodozgięciu (*anteflexio*), a otrzewna tworzy przed nią płytkie zagłębienie pęcherzowo-maciczne (*excavatio vesicouterina*), za nią zaś głębokie zagłębienie odbytniczo-maciczne (*excavatio rectouterina*), sięgające tylnego sklepienia pochwy.
+@fig miednica-zenska | Miednica żeńska w przekroju pośrodkowym: macica w przodopochyleniu (*anteversio*) i przodozgięciu (*anteflexio*), przed nią i za nią zagłębienia otrzewnej.
 
 W prawidłowym położeniu zasadniczym macica leży **pośrodkowo i osiowo**: pośrodku miednicy małej, a jej długa oś odpowiada mniej więcej osi miednicy. Jest przy tym:
 
@@ -47,28 +47,28 @@ Pochylenie (*versio*) dotyczy więc całej macicy względem pochwy, a zgięcie (
 
 Położeniami nieprawidłowymi są **tyłopochylenie** (*retroversio*) i **tyłozgięcie** (*retroflexio*), pochylenie i zgięcie boczne (*lateroversio*, *lateroflexio*), przesunięcie całej macicy ku przodowi, ku tyłowi lub w bok (*antepositio*, *retropositio*, *lateropositio*) oraz uniesienie (*elevatio uteri*) i opuszczenie macicy (*descensus uteri*). Macica może też skręcić się dokoła swej długiej osi (*torsio uteri*).
 
-- ~ Nieznaczne odchylenia od położenia zasadniczego nie są jeszcze chorobowe, jeżeli macica zachowuje ruchomość. Tyłozgięcie łączy się przeważnie z tyłopochyleniem; takie położenie utrudnia powiększanie się macicy w ciąży, a czasem zupełnie je uniemożliwia.
+- ~ Nieznaczne odchylenia od położenia zasadniczego nie są jeszcze chorobowe, jeżeli macica zachowuje ruchomość. Tyłozgięcie łączy się przeważnie z tyłopochyleniem; takie położenie utrudnia powiększanie się macicy w ciąży, a czasem zupełnie je uniemożliwia. Chorobowe są też silne przodozgięcie i skręcenie macicy, bo jej kanał staje się wtedy niedrożny.
 
 Na położenie macicy wpływają: jej umocowanie (więzadła i dno miednicy), napięcie jej mięśniówki, ciśnienie wewnątrzbrzuszne, w tym stan wypełnienia pęcherza i odbytnicy, oraz ciężar narządów brzucha i miednicy, który działa najsilniej w postawie pionowej. Wypełniony pęcherz, przy pustej odbytnicy, unosi trzon: zmniejsza przodozgięcie i ustawia macicę bardziej w osi pochwy, a więc w tyłopochyleniu. Wypełniona odbytnica przesuwa macicę do przodu i ku górze.
 
 >? [Co utrzymuje macicę w położeniu prawidłowym] Przede wszystkim równowaga ciśnień: z góry na macicę działa ciśnienie brzuszne, od dołu przeciwstawia mu się napięte dno miednicy, dochodzi też ciśnienie wypełniających się pęcherza i odbytnicy. Pasma łącznotkankowe i mięśniowe grają tu rolę drugorzędną: łączą macicę z otoczeniem i opierają się silniejszym przesunięciom.
 
-## Otrzewna macicy (s. 348–350, 372)
+## Otrzewna macicy (s. 348–351, 372; t. III, s. 184, 289–290)
 Większą część macicy pokrywa otrzewna trzewna, która nosi tu nazwę **omacicza** (*perimetrium*).
 
-Z tyłu otrzewna pokrywa trzon, cieśń i odcinek nadpochwowy szyjki, a następnie schodzi jeszcze na górny odcinek tylnej ściany pochwy, na jej sklepienie. Dopiero stamtąd, mniej więcej na wysokości 1. kręgu guzicznego i kolców kulszowych, przerzuca się na przednią ścianę odbytnicy. Między macicą a odbytnicą powstaje w ten sposób głęboki zachyłek – **zagłębienie odbytniczo-maciczne** (*excavatio rectouterina*). Od góry i z boków ograniczają je **fałdy odbytniczo-maciczne** (*plicae rectouterinae*), prawy i lewy, wypuklone przez więzadła tej samej nazwy; z przodu, na tylnej powierzchni szyjki, fałdy te często łączą się łukowato. Zagłębienie zawiera zwykle pętle jelita cienkiego, po stronie lewej końcowy odcinek okrężnicy esowatej, po prawej niekiedy wyrostek robaczkowy.
+Z tyłu otrzewna pokrywa trzon, cieśń i odcinek nadpochwowy szyjki, a następnie schodzi jeszcze na górny odcinek tylnej ściany pochwy, na jej sklepienie. Dopiero stamtąd, mniej więcej na wysokości 1. kręgu guzicznego i kolców kulszowych, przerzuca się na przednią ścianę odbytnicy. Między macicą a odbytnicą powstaje w ten sposób głęboki zachyłek – **zagłębienie odbytniczo-maciczne** (*excavatio rectouterina*, w t. III także *cavum Douglasi*). Od góry i z boków ograniczają je **fałdy odbytniczo-maciczne** (*plicae rectouterinae*), prawy i lewy, wypuklone przez więzadła tej samej nazwy; z przodu, na tylnej powierzchni szyjki, fałdy te często łączą się łukowato. Zagłębienie zawiera zwykle pętle jelita cienkiego, po stronie lewej końcowy odcinek okrężnicy esowatej, po prawej niekiedy wyrostek robaczkowy.
 
 Z przodu otrzewna zstępuje znacznie mniej nisko. Pokrywa dno i przednią powierzchnię trzonu, a na wysokości cieśni przerzuca się na pęcherz moczowy, tworząc szczelinowate **zagłębienie pęcherzowo-maciczne** (*excavatio vesicouterina*). W prawidłowym położeniu macicy nie zawiera ono jelit – trzon przylega do pęcherza. Przednia powierzchnia szyjki nie ma otrzewnej; łączy się z tylną ścianą pęcherza wiotką tkanką łączną.
 
 Omacicze jest nieprzesuwalnie zrośnięte z mięśniówką. Tylko z przodu, w obrębie cieśni, leży pod nim wiotka tkanka podsurowicza, dlatego tu łatwiej je odpreparować. Na brzegach macicy otrzewna przechodzi w więzadło szerokie.
 
 - ~ Dzięki wiotkiej tkance łącznej szyjkę daje się przy usuwaniu macicy łatwo oddzielić na tępo od pęcherza.
-- ~ Dno zagłębienia odbytniczo-macicznego jest szczelinowate i przylega do tylnego sklepienia pochwy: tylna ściana pochwy i przednia ściana bańki odbytnicy stykają się tu przez dwie blaszki otrzewnej. Przebicie tylnej ściany pochwy w obrębie sklepienia otwiera jamę otrzewnej.
+- ~ Dno zagłębienia odbytniczo-macicznego jest szczelinowate i przylega do tylnego sklepienia pochwy: tylna ściana pochwy i przednia ściana bańki odbytnicy stykają się tu przez dwie blaszki otrzewnej. Przebicie tylnej ściany pochwy w obrębie sklepienia otwiera jamę otrzewnej. Dno zagłębienia leży około 5,5 cm nad odbytem i jest dostępne badaniu przez odbytnicę i przez pochwę.
 
-## Więzadło szerokie i przymacicze (s. 316–317, 333, 350–351, 421–422)
+## Więzadło szerokie i przymacicze (s. 213, 316–318, 333, 350–351, 421–422)
 ### Więzadło szerokie macicy
 Wewnętrzne narządy płciowe żeńskie objęte są fałdem otrzewnej, wypuklonym przez macicę i jajowód. Od brzegów macicy fałd ten biegnie obustronnie, w płaszczyźnie czołowej, do bocznej ściany miednicy małej jako **więzadło szerokie macicy** (*lig. latum uteri*). Ma ono blaszkę przednią i tylną. Oba więzadła razem z macicą tworzą poprzeczną przegrodę, która dzieli jamę otrzewnej miednicy małej kobiety na część przednią i tylną.
-@fig wiezadlo-szerokie | Przekrój strzałkowy więzadła szerokiego macicy (*lig. latum uteri*) bocznie od macicy: w górnym brzegu leży jajowód na krezce jajowodu, z blaszki tylnej wychodzi krezka jajnika z jajnikiem, niżej krezka macicy z więzadłem obłym pod blaszką przednią, a u podstawy przymacicze z tętnicą maciczną, splotem żylnym macicznym i moczowodem biegnącym poniżej tętnicy.
+@fig wiezadlo-szerokie | Więzadło szerokie (*lig. latum uteri*) w przekroju strzałkowym bocznie od macicy: trzy krezki i przymacicze, w którym tętnica maciczna leży nad moczowodem.
 
 Więzadło szerokie składa się z trzech części:
 
@@ -77,6 +77,8 @@ Więzadło szerokie składa się z trzech części:
 - **krezki macicy** (*mesometrium*) – dolnej, większej i grubszej, sięgającej dna miednicy.
 
 Między jego blaszkami leżą: w brzegu górnym jajowód, pod blaszką tylną więzadło właściwe jajnika, pod blaszką przednią więzadło obłe macicy (oba uwypuklają swoją blaszkę), a w części dolnej – przymacicze. W krezce jajowodu, której blaszki ściśle przylegają do siebie, biegną naczynia jajowodu i jajnika; leżą tam też szczątkowe twory zarodkowe – nadjajnik i przyjajnik.
+
+Fałdem więzadła szerokiego jest też **więzadło wieszadłowe jajnika** (*lig. suspensorium ovarii*): biegnie od końca jajowodowego jajnika ku górze, do wejścia miednicy, i prowadzi do jajnika tętnicę i żyłę jajnikową.
 
 Więzadło szerokie umocowuje macicę tylko w niewielkim stopniu. Jest przede wszystkim drogą naczyń i nerwów: do macicy biegną one przez krezkę macicy, do jajnika przez krezkę jajnika, do jajowodu przez krezkę jajowodu.
 
@@ -87,7 +89,7 @@ Przymacicze ograniczają więc: od przodu i od tyłu blaszki więzadła szerokie
 
 - **tętnicę maciczną**;
 - obfity **splot żylny maciczny i pochwowy**;
-- **końcowy odcinek moczowodu**, który przed wejściem do pęcherza, około 2 cm od szyjki macicy, krzyżuje tu tętnicę maciczną od dołu;
+- **końcowy odcinek moczowodu**, który przed wejściem do pęcherza, około 2 cm od szyjki macicy, krzyżuje tu tętnicę maciczną od dołu; jest złączony z blaszką tylną więzadła szerokiego;
 - naczynia chłonne i nerwy.
 
 Tkanka łączna przymacicza jest płytą, w której naczynia i nerwy dochodzą do macicy i do innych narządów miednicy małej. Jest tylko częścią tkanki łącznej miednicy, która pod otrzewną wypełnia wszystkie przestrzenie jako jedna, łącząca się ze sobą całość. Ku dołowi, przy pochwie, przechodzi w tkankę łączną przypochwową. U podstawy więzadła szerokiego jest wzmocniona naczyniami, nerwami i pasmami mięśni gładkich – to więzadło podstawowe macicy.
@@ -148,7 +150,8 @@ Pęczki mięśniowe trzonu układają się w dwa symetryczne, skośne i krzyżuj
 
 >? [Po co mięśniówka układa się w dwie sprężyny] W ciąży sprężyny się rozkręcają i macica powiększa się ku górze, bo umocowana w miednicy szyjka jest jej prawie nieruchomym biegunem. Podczas porodu zwijają się z wielką siłą i razem z tłocznią brzuszną wydalają płód. Przez oczka utworzonej przez nie sieci przechodzą naczynia; gdy mięsień kurczy się po porodzie, zaciska je i chroni matkę przed skrwawieniem.
 
-- ~ W szyjce pęczki biegną przeważnie okrężnie; mięśniówki jest tam znacznie mniej niż w trzonie, więcej za to zbitej tkanki łącznej i włókien sprężystych.
+- ~ W szyjce pęczki biegną przeważnie okrężnie; mięśniówki jest tam znacznie mniej niż w trzonie, więcej za to zbitej tkanki łącznej i włókien sprężystych. Dzięki ich sprężystości kanał szyjki może w czasie porodu bardzo silnie się rozszerzyć i zazwyczaj nie pęka; nadrywa się co najwyżej odcinek pochwowy.
+- ~ Opisane dwa układy spiralne to mięśniówka pierwotna (*archimyometrium*). Bochenek odróżnia od niej mięśniówkę wtórną, dodatkową (*paramyometrium*): jej pęczki wchodzą do ściany macicy z więzadeł i rozchodzą się wachlarzowato, najpierw powierzchownie, potem w głąb.
 
 ### Błona śluzowa
 Macica nie ma tkanki podśluzowej: błona śluzowa przylega bezpośrednio do mięśniówki. W trzonie i cieśni jest miękka i gładka, w szyjce – twardsza i pofałdowana.
@@ -174,7 +177,7 @@ Gałęzie tętnicy macicznej:
 - gałązki do moczowodu, do więzadła szerokiego i do pęcherza (dna i tylnej ściany);
 - **gałąź jajowodowa i gałąź jajnikowa** (*ramus tubarius*, *ramus ovaricus*) – końcowe, w okolicy dna macicy; każda zespala się z gałęziami tętnicy jajnikowej. Jajowodowa biegnie w krezce jajowodu równolegle do niego, jajnikowa wzdłuż więzadła właściwego jajnika i w krezce jajnika.
 
-Tętnica maciczna zespala się więc z tętnicą jajnikową, w linii pośrodkowej macicy z drobnymi gałęziami tętnicy macicznej strony przeciwnej, przez tętnicę więzadła obłego macicy z tętnicą nabrzuszną dolną, a przez gałęzie pęcherzowe i pochwowe z innymi gałęziami trzewnymi tętnicy biodrowej wewnętrznej.
+Gałęzie jednej tętnicy macicznej łączą się ze sobą wzdłuż brzegu macicy (zespolenia pionowe). Poza tym tętnica maciczna zespala się z tętnicą jajnikową, w linii pośrodkowej macicy z drobnymi gałęziami tętnicy macicznej strony przeciwnej, przez tętnicę więzadła obłego macicy z tętnicą nabrzuszną dolną, a przez gałęzie pęcherzowe i pochwowe z innymi gałęziami trzewnymi tętnicy biodrowej wewnętrznej.
 
 - ~ Wskutek zespoleń z tętnicą jajnikową w krezce jajowodu podwiązanie samych tętnic macicznych nie wystarcza do bezkrwawego zabiegu.
 
@@ -202,7 +205,7 @@ Górny koniec pochwy obejmuje dokoła odcinek pochwowy szyjki macicy i tworzy za
 ### Ujście pochwy
 Dolny koniec pochwy otwiera się do przedsionka **ujściem pochwy** (*ostium vaginae*). U dziewicy ujście to w znacznym stopniu zamyka **błona dziewicza** (*hymen*) – fałd błony śluzowej, najczęściej półksiężycowaty, odchodzący głównie od tylnego obwodu ujścia. Po jej rozerwaniu i po porodach pozostają z niej drobne, brodawkowate wyniosłości – **strzępki błony dziewiczej** (*carunculae hymenales*).
 
-## Sąsiedztwo i ściana pochwy (s. 371–376)
+## Sąsiedztwo i ściana pochwy (s. 371–376; t. V, s. 405–407, 536)
 ### Sąsiedztwo
 **Do przodu** od pochwy leży pęcherz moczowy, a niżej cewka moczowa. Oddzielają one pochwę od spojenia łonowego. Z pęcherzem pochwa łączy się wiotko, przez **przegrodę pęcherzowo-pochwową** (*septum vesicovaginale*); w tej tkance łącznej biegną zbieżnie oba moczowody. Z cewką jest złączona ściśle i nieprzesuwalnie – przez **przegrodę cewkowo-pochwową** (*septum urethrovaginale*).
 
@@ -217,7 +220,7 @@ Dolny koniec pochwy otwiera się do przedsionka **ujściem pochwy** (*ostium vag
 Ściana pochwy ma około 3 mm grubości i składa się z trzech warstw.
 
 - **Błona zewnętrzna** – łącznotkankowa; u góry wiotka, ku dołowi coraz bardziej zbita.
-- **Błona mięśniowa** – z mięśniówki gładkiej bogato przetkanej włóknami sprężystymi: silniejsze pęczki podłużne i słabe, wewnętrzne pęczki okrężne. U góry przechodzi w mięśniówkę macicy, u dołu miesza się z prążkowaną mięśniówką dna miednicy. Wzdłuż ściany przedniej i tylnej jest zgrubiała i zawiera obfite sploty żylne.
+- **Błona mięśniowa** – z mięśniówki gładkiej bogato przetkanej włóknami sprężystymi: silniejsze pęczki podłużne i słabe, wewnętrzne pęczki okrężne. U góry przechodzi w mięśniówkę macicy, u dołu miesza się z prążkowaną mięśniówką dna miednicy; część pęczków wnika tu do przegrody cewkowo-pochwowej, a część – mięsień odbytniczo-pochwowy – do przegrody odbytniczo-pochwowej. Wzdłuż ściany przedniej i tylnej jest zgrubiała i zawiera obfite sploty żylne.
 - **Błona śluzowa** – szaroczerwonawa; pokryta grubym nabłonkiem wielowarstwowym płaskim, niezrogowaciałym. Jej blaszka właściwa jest bardzo sprężysta. Gruczołów nie ma.
 
 Rzeźbę błony śluzowej tworzą poprzeczne fałdy – **zmarszczki pochwowe** (*rugae vaginales*), najsilniejsze w dolnej części pochwy u osób młodych. Leżą one na dwóch podłużnych wyniosłościach, wywołanych zgrubieniem mięśniówki i splotami żylnymi: na **słupie zmarszczek przednim i tylnym** (*columna rugarum anterior et posterior*). Słupy te ku ujściu pochwy są coraz wyższe i to one nadają dolnemu końcowi światła kształt litery H. Słup przedni przedłuża się aż do ujścia zewnętrznego cewki moczowej jako **wałek cewkowy pochwy** (*carina urethralis vaginae*). Po kilku porodach i w starszym wieku zmarszczki wygładzają się.
@@ -225,8 +228,8 @@ Rzeźbę błony śluzowej tworzą poprzeczne fałdy – **zmarszczki pochwowe** 
 - ~ Mimo braku gruczołów błonę śluzową zwilża kwaśna wydzielina, która chroni pochwę przed zarazkami.
 
 ### Naczynia
-Główną tętnicą pochwy jest **tętnica pochwowa** (*a. vaginalis*), zstępująca gałąź tętnicy macicznej (nieraz odchodzi samodzielnie od tętnicy biodrowej wewnętrznej). Dolną część pochwy zaopatrują mniejsze gałęzie tętnicy pęcherzowej dolnej, odbytniczej środkowej i sromowej wewnętrznej. Wszystkie te tętnice dochodzą do bocznych brzegów pochwy i zespalają się ze sobą.
+Główną tętnicą pochwy jest **tętnica pochwowa** (*a. vaginalis*), zstępująca gałąź tętnicy macicznej (nieraz odchodzi samodzielnie od tętnicy biodrowej wewnętrznej). Dolną część pochwy zaopatrują mniejsze gałęzie tętnicy pęcherzowej dolnej, odbytniczej środkowej i sromowej wewnętrznej (według t. V tętnica pęcherzowa dolna dochodzi do części środkowej). Wszystkie te tętnice dochodzą do bocznych brzegów pochwy i zespalają się ze sobą.
 
-Żyły tworzą po obu stronach pochwy obfity **splot pochwowy** (*plexus vaginalis*) – przedłużenie splotu macicznego, które łączy się z żyłami pęcherza, odbytnicy i części płciowych zewnętrznych; główny odpływ prowadzi do żyły biodrowej wewnętrznej, wprost albo przez żyły maciczne.
+Żyły tworzą po obu stronach pochwy obfity **splot pochwowy** (*plexus vaginalis*), przedłużenie splotu macicznego. Łączy się on z żyłami pęcherza, odbytnicy i części płciowych zewnętrznych; główny odpływ prowadzi do żyły biodrowej wewnętrznej, wprost albo przez żyły maciczne.
 
 >> Macica: trzon z dnem, cieśń, szyjka (odcinek nadpochwowy i pochwowy, ujście macicy). Położenie prawidłowe: przodopochylenie i przodozgięcie. Ściana: omacicze, mięsień maciczny (trzy warstwy), błona śluzowa. Z tyłu otrzewna schodzi aż na sklepienie pochwy i tworzy zagłębienie odbytniczo-maciczne. Więzadło szerokie = krezka jajowodu, jajnika i macicy; w przymaciczu tętnica maciczna krzyżuje moczowód od góry. Części tętnicy macicznej: zstępująca, poprzeczna, wstępująca. Wieszadła: więzadło podstawowe, pęcherzowo-maciczne, odbytniczo-maciczne, obłe; podpora: dno miednicy. Pochwa: odcinek śródmiedniczny i przeponowy, ściana przednia i tylna, sklepienie (tylne najgłębsze), zmarszczki na słupach zmarszczek.

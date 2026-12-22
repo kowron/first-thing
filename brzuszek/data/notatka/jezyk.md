@@ -11,7 +11,7 @@ Czynności języka są różnorodne:
 - **łykanie** – kształtuje kęsy, miesza je ze śliną i kieruje do gardła; całkowite porażenie ruchowe języka bardzo ogranicza żucie i łykanie;
 - **kontrola i oczyszczanie jamy ustnej** – ruchomy koniec języka dociera do każdego jej miejsca, a wrażliwa błona śluzowa wyczuwa najdrobniejsze nierówności (np. włosek ze szczoteczki do zębów);
 - **ssanie** – przy zamkniętej jamie ustnej język cofa się ku tyłowi i ku dołowi jak tłok w cylindrze i wytwarza ciśnienie ujemne (100–200 mm słupa rtęci); z tego korzysta osesek;
-- **mowa** – przylegając grzbietem albo brzegami do różnych miejsc jamy ustnej, kształtuje spółgłoski;
+- **mowa** – przylegając grzbietem albo brzegami do różnych miejsc jamy ustnej, kształtuje niektóre spółgłoski;
 - **smak** – język jest siedzibą narządu smaku.
 
 ## Budowa ogólna (s. 102–104)
@@ -29,9 +29,11 @@ Język dzieli się na trzon i nasadę.
 
 ### Rzeźba grzbietu
 Granicę trzonu i nasady wyznacza na grzbiecie **bruzda graniczna** (*sulcus terminalis*), ułożona w kształcie litery V, szczytem zwróconym ku tyłowi. U płodu jest wyraźna, u dorosłego zwykle słabo zaznaczona. Tuż przed nią, równolegle do jej ramion, leży 7–12 **brodawek okolonych**. Za brodawką pośrodkową bruzda tworzy ślepo zakończone zagłębienie – **otwór ślepy** (*foramen caecum linguae*).
-@fig jezyk-grzbiet | Grzbiet języka widziany z góry: trzon z brodawkami i bruzdą pośrodkową, bruzda graniczna (*sulcus terminalis*) z otworem ślepym i szeregiem brodawek okolonych, nasada z migdałkiem językowym oraz fałdy językowo-nagłośniowe i dołki nagłośniowe przed nagłośnią.
+@fig jezyk-grzbiet | Język z góry: trzon z brodawkami, bruzda graniczna (*sulcus terminalis*) z otworem ślepym, nasada z migdałkiem językowym, dołki nagłośniowe i nagłośnia.
 
-Grzbiet dzieli na dwie symetryczne połowy płytki, podłużny rowek – **bruzda pośrodkowa języka** (*sulcus medianus linguae*); jest ona drogą, którą ślina spływa do gardła.
+- ~ W życiu zarodkowym otwór ślepy jest ujściem przewodu tarczowo-językowego, z którego powstaje gruczoł tarczowy (s. 30, 103–104).
+
+Grzbiet dzieli na dwie symetryczne połowy podłużny rowek – **bruzda pośrodkowa języka** (*sulcus medianus linguae*); jest ona drogą, którą ślina spływa do gardła.
 
 Grzbiet języka jest szorstki i białawy, nasada – różowoczerwona, guzkowata i lśniąca. Na grzbiecie leżą liczne brodawki, na nasadzie brodawek nie ma; zamiast nich są mieszki językowe, które razem tworzą migdałek językowy.
 
@@ -53,17 +55,17 @@ Bocznie od wędzidełka biegną dwa symetryczne fałdy – **fałdy strzępiaste
 Grzbietem język rozciera pokarm o podniebienie, więc błona śluzowa jest tu bardzo mocna i ściśle złączona z podłożem. Zwykłej tkanki podśluzowej nie ma: przekształciła się ona w gęstą, mocną warstwę łącznotkankową – **rozcięgno języka** (*aponeurosis linguae*). Do rozcięgna przyczepiają się mięśnie języka. Ich ścięgna, w odróżnieniu od innych ścięgien ustroju, zawierają dużo włókien sprężystych, które hamują nagłe skurcze.
 
 ### Brodawki językowe
-**Brodawki językowe** (*papillae linguales*) to wyniosłości błony śluzowej grzbietu (nie należy ich mylić z mikroskopowymi brodawkami blaszki właściwej). Odróżnia się cztery zasadnicze rodzaje.
+**Brodawki językowe** (*papillae linguales*) to wyniosłości błony śluzowej grzbietu – jej warstwy właściwej i nabłonka (nie należy ich mylić z mikroskopowymi brodawkami blaszki właściwej). Odróżnia się cztery zasadnicze rodzaje.
 
-**Brodawki nitkowate** (*papillae filiformes*) są najliczniejsze i najmniejsze (długość 0,7–3 mm). Leżą na końcu, na brzegach i na grzbiecie języka; najgęściej i najdłuższe są w pobliżu brodawek okolonych. Ich wierzchołki są częściowo zrogowaciałe i nadają grzbietowi szaroczerwonawe zabarwienie. Przewodzą wrażenia dotyku i wykonują – u człowieka niewielką – pracę mechaniczną. Są **jedynymi brodawkami bez czynności smakowej**. Odmianą bardzo do nich zbliżoną są **brodawki stożkowate** (*papillae conicae*), rozsiane między nitkowatymi w różnej u różnych osób liczbie.
+**Brodawki nitkowate** (*papillae filiformes*) są najliczniejsze i najmniejsze (długość 0,7–3 mm). Leżą na końcu, na brzegach i na grzbiecie języka; najgęściej i najdłuższe są w pobliżu brodawek okolonych. Na pieńkowatej brodawce siedzą wieńcem drobne brodawki wtórne, a nabłonek każdej z nich wystaje jako delikatne, częściowo zrogowaciałe włókno. Razem brodawki te nadają grzbietowi szaroczerwonawe zabarwienie. Przewodzą wrażenia dotyku i wykonują – u człowieka niewielką – pracę mechaniczną. Są **jedynymi brodawkami bez czynności smakowej**. Odmianą bardzo do nich zbliżoną są **brodawki stożkowate** (*papillae conicae*), rozsiane między nitkowatymi w różnej u różnych osób liczbie. Zamiast nitkowatych wypustek mają jeden zrogowaciały stożek, haczykowato zagięty ku tyłowi; czynność mają tę samą, też bez smaku.
 
-**Brodawki grzybowate** (*papillae fungiformes*) są większe od nitkowatych, mniej liczne i rozrzucone między nimi zawsze pojedynczo – głównie na końcu i na brzegach języka, rzadziej na grzbiecie. Mają kształt grzybka i żywoczerwoną barwę, którą łatwo odróżnić od białawych brodawek nitkowatych. Na ich górnej powierzchni leżą **kubki smakowe** – mikroskopowe narządy odbierające smak. Ponieważ kubki są na wierzchu, pokarm – np. płyn szybko spływający po języku – pobudza je tylko przelotnie. U dziecka brodawek grzybowatych jest więcej niż u dorosłego.
+**Brodawki grzybowate** (*papillae fungiformes*) są większe od nitkowatych, mniej liczne i rozrzucone między nimi zawsze pojedynczo – głównie na końcu i na brzegach języka, rzadziej na grzbiecie. Mają kształt grzybka i żywoczerwoną barwę, którą łatwo odróżnić od białawych brodawek nitkowatych; różnica bierze się stąd, że są słabiej zrogowaciałe. Na ich górnej powierzchni leżą **kubki smakowe** – mikroskopowe narządy odbierające smak. Ponieważ kubki są na wierzchu, pokarm – np. płyn szybko spływający po języku – pobudza je tylko przelotnie. U dziecka brodawek grzybowatych jest więcej niż u dorosłego; później ich czynność przejmują przypuszczalnie brodawki okolone.
 
 **Brodawki okolone** (*papillae vallatae s. circumvallatae*) leżą w jednym szeregu tuż przed ramionami bruzdy granicznej i równolegle do nich. Jest ich najmniej (7–12) i są największe: mają około 3 mm szerokości i 1 mm wysokości. Kształtem przypominają brodawki grzybowate, ale każdą otacza wał błony śluzowej, oddzielony od niej kolistym rowkiem. Są głęboko wtopione w błonę śluzową i tylko nieznacznie wystają nad jej powierzchnię. Są **głównym narządem smaku** i nie wykonują żadnej pracy mechanicznej.
 
-Kubki smakowe brodawki okolonej nie leżą na jej górnej powierzchni, lecz w ścianach bocznych rowka. Płyny i soki wyciśnięte z pokarmu podczas żucia wnikają do rowka i zostają w nim dłużej, więc smak jest tu odczuwany znacznie wyraźniej niż przy przelotnym zetknięciu z brodawką grzybowatą. Na dnie rowka uchodzą małe **gruczoły surowicze (Ebnera)**; ich płynna wydzielina wypłukuje rowek i przygotowuje miejsce dla następnej porcji substancji smakowych.
+Kubki smakowe brodawki okolonej nie leżą na jej górnej powierzchni, lecz w ścianach bocznych rowka. Płyny i soki wyciśnięte z pokarmu podczas żucia wnikają do rowka, więc smak jest tu odczuwany znacznie wyraźniej niż przy przelotnym zetknięciu z brodawką grzybowatą. Na dnie rowka uchodzą małe **gruczoły surowicze (Ebnera)**; ich płynna wydzielina wypłukuje rowek i przygotowuje miejsce dla następnej porcji substancji smakowych.
 
-**Brodawki liściaste** (*papillae foliatae*) to prawie pionowe fałdy błony śluzowej w kształcie listków, ułożone obok siebie jak stronice książki i przedzielone głębokimi, wąskimi szczelinkami. Leżą na brzegach języka, w tylnej części trzonu, do przodu od łuku językowo-podniebiennego. Kubki smakowe mają – jak okolone – w ścianach rowków, a na dnie rowków uchodzą gruczoły Ebnera. U dorosłego są często niewyraźne; u dziecka bywa 4–8 dobrze rozwiniętych fałdów.
+**Brodawki liściaste** (*papillae foliatae*) to prawie pionowe fałdy błony śluzowej w kształcie listków, ułożone obok siebie jak stronice książki i przedzielone głębokimi, wąskimi szczelinkami; nad powierzchnię wystają nieznacznie. Leżą na brzegach języka, w tylnej części trzonu, do przodu od podstawy łuku językowo-podniebiennego. Kubki smakowe mają – jak okolone – w ścianach rowków, a na dnie rowków uchodzą gruczoły Ebnera. U dorosłego są często niewyraźne; u dziecka bywa 4–8 dobrze rozwiniętych fałdów.
 
 | Brodawki | Gdzie leżą | Liczba i wielkość | Smak |
 | nitkowate (*papillae filiformes*) | koniec, brzegi, grzbiet | najliczniejsze, najmniejsze | nie – dotyk i praca mechaniczna |
@@ -74,7 +76,7 @@ Kubki smakowe brodawki okolonej nie leżą na jej górnej powierzchni, lecz w ś
 - ~ Złuszczone komórki nabłonka, resztki pokarmu i grzybek jamy ustnej tworzą na grzbiecie białawy nalot („obłożenie” języka), często ważny dla lekarza objaw chorobowy.
 
 ### Nasada języka i migdałek językowy
-Na nasadzie brodawek nie ma. Jej powierzchnię czynią guzkowatą **mieszki językowe** (*folliculi linguales*) – płaskie, okrągławe wyniosłości o średnicy 1–4 mm, utworzone przez skupienie tkanki limfatycznej w błonie śluzowej. Na szczycie mieszka mały otworek prowadzi do krótkiego, ślepo zakończonego przewodu – **zatoki** (*sinus tonsillaris*). W obrębie mieszków błona śluzowa jest ściśle złączona z podłożem.
+Na nasadzie brodawek nie ma. Jej powierzchnię czynią guzkowatą **mieszki językowe** (*folliculi linguales*) – płaskie, okrągławe wyniosłości o średnicy 1–4 mm, utworzone przez skupienie tkanki limfatycznej w błonie śluzowej. W każdym mieszku mały otworek prowadzi do krótkiego, ślepo zakończonego przewodu – **zatoki** (*sinus tonsillaris*). W obrębie mieszków błona śluzowa jest ściśle złączona z podłożem.
 
 Mieszki zajmują nasadę języka i sięgają ku tyłowi prawie do nagłośni, a bocznie do migdałków podniebiennych. Ich zespół nazywa się **migdałkiem językowym** (*tonsilla lingualis*). Jest on częścią pierścienia gardłowego limfatycznego (zob. rozdział o gardle).
 
@@ -86,9 +88,9 @@ Ku tyłowi błona śluzowa przechodzi z nasady języka na nagłośnię i zyskuje
 | Gruczoły | Wydzielina | Gdzie leżą i gdzie uchodzą |
 | gruczoł językowy przedni (*glandula lingualis anterior*), gruczoł Blandin-Nuhna | mieszana | parzysty; na powierzchni dolnej końca języka; kilka przewodów uchodzi obok wędzidełka |
 | gruczoły językowe tylne i boczne (*glandulae linguales posteriores et laterales*) | śluzowa (ślina kleista, ułatwia łykanie) | nasada, tylny odcinek brzegów, pasmo tuż przed brodawkami okolonymi; często uchodzą do mieszków językowych |
-| gruczoły surowicze (Ebnera) | surowicza | przy brodawkach okolonych i liściastych; uchodzą do ich rowków; pomocnicze dla smaku |
+| gruczoły surowicze (Ebnera) | surowicza | przy brodawkach okolonych i liściastych (należą więc też do grupy tylnych i bocznych); uchodzą do ich rowków; pomocnicze dla smaku |
 
-Trzon języka, z wyjątkiem wąskiego pasma z tyłu, gruczołów nie ma.
+Gruczoły leżą więc na końcu języka, na nasadzie i na tylnym odcinku brzegów; sam trzon, z wyjątkiem małego pasma z tyłu, gruczołów nie ma.
 
 ## Mięśnie języka (s. 111–117)
 ### Zasada podziału
@@ -105,7 +107,7 @@ Mięśniówka języka składa się z bardzo delikatnych pęczków, między któr
 
 ### Mięśnie zewnętrzne – 3
 **Mięsień bródkowo-językowy** (*m. genioglossus*) jest gruby, mniej więcej czworokątny i ustawiony pionowo.
-@fig jezyk-miesnie-zewn | Mięśnie zewnętrzne języka w widoku z boku (żuchwa „prześwietlona”): bródkowo-językowy (*m. genioglossus*), gnykowo-językowy (*m. hyoglossus*) i rylcowo-językowy (*m. styloglossus*) z przyczepami; kadry u dołu pokazują, dokąd każdy z nich ciągnie język.
+@fig jezyk-miesnie-zewn | Mięśnie zewnętrzne języka z lewej strony: *m. genioglossus* (najgłębiej), *m. hyoglossus*, *m. styloglossus* (na wierzchu) i kierunek ich działania.
 
 Zaczyna się małym, trójkątnym ścięgnem na **górnym guzku kolca bródkowego żuchwy**. Stąd włókna rozchodzą się ku tyłowi i ku górze. Włókna dolne biegną ku tyłowi, równolegle do mięśnia bródkowo-gnykowego, i przyczepiają się do **trzonu kości gnykowej** i do **nagłośni**. Pozostałe promieniują wachlarzowato do **grzbietu języka** na całej jego długości, krzyżując się z włóknami mięśnia poprzecznego: przednie biegną prawie pionowo do końca języka, tylne poziomo, powyżej kości gnykowej, do nasady.
 
@@ -114,7 +116,7 @@ Mięsień leży w głębi języka, bezpośrednio na mięśniu bródkowo-gnykowym
 Czynność:
 
 - włókna tylne, biegnące poziomo do nasady, **wysuwają cały język do przodu**;
-- pozostałe włókna **odciągają język od podniebienia i przyciskają go do dna jamy ustnej**;
+- pozostałe włókna wachlarza **odciągają język od podniebienia i przyciskają go do dna jamy ustnej**;
 - włókna idące do kości gnykowej i nagłośni pociągają je ku przodowi.
 
 Napięcie obu mięśni bródkowo-językowych utrzymuje język we właściwym położeniu.
@@ -125,9 +127,9 @@ Napięcie obu mięśni bródkowo-językowych utrzymuje język we właściwym po�
 
 Zaczyna się na **górnym brzegu trzonu i rogów większych kości gnykowej** i biegnie ku górze i nieco do przodu – między bocznymi pęczkami mięśnia rylcowo-językowego a mięśniem podłużnym dolnym. Kończy się na **bocznych częściach rozcięgna języka**, od nasady aż do wierzchołka.
 
-Z zewnątrz przykrywają go na małej przestrzeni u góry mięsień rylcowo-językowy, a prawie na całej powierzchni – mięsień żuchwowo-gnykowy, dwubrzuścowy i rylcowo-gnykowy. Wolny od mięśni pozostaje tylko tylno-dolny odcinek jego powierzchni zewnętrznej (trójkąt Pirogowa), do którego przylega ślinianka podszczękowa. Powierzchnią wewnętrzną przylega do mięśnia bródkowo-językowego, wąskim pasmem u góry do mięśnia podłużnego dolnego, a poza tym do początku zwieracza gardła środkowego i do więzadła rylcowo-gnykowego. Po powierzchni zewnętrznej krzyżuje go przewód ślinianki podszczękowej, po wewnętrznej biegnie tętnica językowa. W rowku między mięśniem gnykowo-językowym a bródkowo-językowym (dno rowka tworzy mięsień podłużny dolny) biegnie tętnica głęboka języka.
+Z zewnątrz przykrywają go na małej przestrzeni u góry mięsień rylcowo-językowy, a prawie na całej powierzchni – mięsień żuchwowo-gnykowy, dwubrzuścowy i rylcowo-gnykowy. Wolny od mięśni pozostaje tylko tylno-dolny odcinek jego powierzchni zewnętrznej (trójkąt Pirogowa), do którego przylega ślinianka podszczękowa. Powierzchnią wewnętrzną przylega do mięśnia bródkowo-językowego, wąskim pasmem u góry do mięśnia podłużnego dolnego, a poza tym do początku zwieracza gardła środkowego i do więzadła rylcowo-gnykowego. Po powierzchni zewnętrznej krzyżuje go przewód ślinianki podszczękowej, po wewnętrznej biegnie tętnica językowa; żyła językowa może leżeć po jednej albo po drugiej stronie mięśnia. W rowku między mięśniem gnykowo-językowym a bródkowo-językowym (dno rowka tworzy mięsień podłużny dolny) biegnie tętnica głęboka języka.
 
-Czynność: wszystkie włókna **pociągają grzbiet języka ku dołowi** – w tym współdziałają z mięśniem bródkowo-językowym. Włókna przednie ponadto **pociągają język ku tyłowi**, czyli cofają wysunięty język do jamy ustnej; w tym ruchu są antagonistami mięśnia bródkowo-językowego.
+Czynność: włókna biegną w większości pionowo ku górze, tylko niektóre skośnie do przodu. Wszystkie **pociągają grzbiet języka ku dołowi** – w tym współdziałają z mięśniem bródkowo-językowym. Poza tym, szczególnie włókna przednie, **pociągają język ku tyłowi**, czyli cofają wysunięty język do jamy ustnej; w tym ruchu są antagonistami mięśnia bródkowo-językowego.
 
 **Mięsień rylcowo-językowy** (*m. styloglossus*) jest długi, wąski, spłaszczony i delikatny.
 
@@ -144,13 +146,13 @@ Czynność: oba mięśnie **pociągają język ku tyłowi i ku górze**. Razem z
 
 ### Mięśnie wewnętrzne – 4
 Mięśnie wewnętrzne zaczynają się i kończą w samym języku: na rozcięgnie, na przegrodzie albo na błonie śluzowej. Ich włókna biegną w **trzech zasadniczych kierunkach przestrzeni** – podłużnie, poprzecznie i pionowo – i krzyżując się, mogą dowolnie kształtować język. Mięśnie zewnętrzne po wejściu do języka tracą samodzielność i włączają się w jeden z tych trzech układów.
-@fig jezyk-miesnie-wewn | Przekrój czołowy trzonu języka: rozcięgno języka (*aponeurosis linguae*), niecałkowita przegroda języka (*septum linguae*) i cztery mięśnie wewnętrzne z kierunkami włókien – podłużny górny i dolny (przekroje włókien – kropki), poprzeczny (poziomo) i pionowy (pionowo) – wraz z ich czynnością i współdziałaniem.
+@fig jezyk-miesnie-wewn | Przekrój czołowy trzonu języka od przodu: cztery mięśnie wewnętrzne, rozcięgno (*aponeurosis linguae*) i niecałkowita przegroda (*septum linguae*).
 
 **Mięsień podłużny górny** (*m. longitudinalis superior*) zaczyna się i kończy na rozcięgnie języka. Jako jednolita, **nieparzysta** warstwa pokrywa całą górną powierzchnię języka, od wierzchołka do nasady i bocznie aż do brzegów. Z przodu jest najgrubszy, z tyłu najcieńszy. Krzyżują go włókna pionowe; przegroda języka go nie dosięga. **Skraca język.**
 
 **Mięsień podłużny dolny** (*m. longitudinalis inferior*) jest **jedynym parzystym** mięśniem wewnętrznym; wszystkie pozostałe są nieparzyste. Tworzy odrębne, podłużne, spłaszczone pasmo w głębi języka, od wierzchołka do nasady. Z przodu biegnie między mięśniem bródkowo-językowym a rylcowo-językowym, z tyłu między bródkowo-językowym a gnykowo-językowym. Jest przedłużeniem mięśnia podłużnego górnego na stronę dolną języka. **Skraca język.**
 
-**Mięsień poprzeczny języka** (*m. transversus linguae*) jest nieparzysty i tworzy **główną masę** umięśnienia wewnętrznego. Jego włókna biegną od przegrody języka do grzbietu, do brzegów bocznych i na powierzchnię dolną, krzyżując się z włóknami mięśnia pionowego i bródkowo-językowego. Prawie w całości przykrywa go mięsień podłużny górny. Włókna dochodzące do brzegów języka przedłużają się w mięsień językowo-podniebienny i w ścianę mięśniową gardła (część językowo-gardłowa zwieracza górnego). Na wierzchołku, dokąd przegroda nie sięga, włókna jednej strony przechodzą wprost w drugą, bez ścięgna pośredniego. **Zaostrza wierzchołek, pogrubia i zwęża język.**
+**Mięsień poprzeczny języka** (*m. transversus linguae*) jest nieparzysty i tworzy **główną masę** umięśnienia wewnętrznego. Jego włókna biegną od przegrody języka do grzbietu, do brzegów bocznych i na powierzchnię dolną, krzyżując się z włóknami mięśnia pionowego i bródkowo-językowego. Prawie w całości przykrywa go mięsień podłużny górny. Włókna dochodzące do brzegów języka przedłużają się w mięsień językowo-podniebienny i w ścianę mięśniową gardła (*m. glossopharyngeus*, czyli część językowo-gardłowa zwieracza górnego). Na wierzchołku, dokąd przegroda nie sięga, włókna jednej strony przechodzą wprost w drugą, bez ścięgna pośredniego. **Zaostrza wierzchołek, pogrubia i zwęża język.**
 
 **Mięsień pionowy języka** (*m. verticalis linguae*) jest najsilniej rozwinięty na wierzchołku i na brzegach. Jego włókna biegną pionowo od grzbietu do powierzchni dolnej. **Spłaszcza język, poszerza go i nieco wydłuża.**
 
@@ -167,23 +169,27 @@ Działanie jednego układu zależy od tego, co robi drugi. Mięsień pionowy sam
 
 - ~ Przy jednostronnym porażeniu języka kurczące się włókna strony zdrowej kierują język tam, gdzie opór jest najmniejszy, czyli w stronę porażoną: **wysunięty wierzchołek zbacza w stronę porażoną**.
 
-Tkanka łączna między mięśniami (poza rozcięgnem i przegrodą) jest bardzo wiotka. Nie stawia oporu silnym zmianom kształtu i położenia języka, lecz się im poddaje.
+Tkanka łączna między mięśniami (poza rozcięgnem i przegrodą) jest bardzo wiotka. Nie stawia oporu silnym zmianom kształtu i położenia języka, lecz się im poddaje. Wiotkość i ruchomość języka ułatwiają też krążenie krwi.
 
-## Naczynia języka (s. 117–118)
+## Naczynia języka (s. 117–118; t. V, s. 287–289, 485)
 ### Tętnice
-Język zaopatruje **tętnica językowa** (*a. lingualis*), gałąź tętnicy szyjnej zewnętrznej. Jej gałęzie dzielą się zaopatrywanymi okolicami:
+Język zaopatruje **tętnica językowa** (*a. lingualis*), gałąź tętnicy szyjnej zewnętrznej. Odchodzi od niej między tętnicą tarczową górną a twarzową, na wysokości rogu większego kości gnykowej, i biegnie do przodu nad kością gnykową, przyśrodkowo od mięśnia gnykowo-językowego (t. V, s. 287–288). Jej gałęzie dzielą się zaopatrywanymi okolicami:
 
-- **tętnica głęboka języka** (*a. profunda linguae*) – gałąź końcowa; biegnie podłużnie w rowku między mięśniem gnykowo-językowym a bródkowo-językowym i oddaje szereg gałązek wstępujących do mięśni i błony śluzowej **trzonu**;
-- **gałęzie grzbietowe języka** (*rr. dorsales linguae*) – zaopatrują **nasadę**;
-- **tętnica podjęzykowa** (*a. sublingualis*) – zespala się z tętnicą podjęzykową strony przeciwnej i z tętnicą podbródkową (gałęzią tętnicy twarzowej; w t. III: szczękowej zewnętrznej) tej samej strony.
+- **tętnica głęboka języka** (*a. profunda linguae*) – gałąź końcowa; według t. V to odcinek od przedniego brzegu mięśnia gnykowo-językowego do wierzchołka, biegnący między mięśniem bródkowo-językowym a podłużnym dolnym (t. III, s. 114, umieszcza ją w rowku między mięśniem gnykowo-językowym a bródkowo-językowym, którego dno tworzy mięsień podłużny dolny); oddaje szereg gałązek wstępujących do mięśni i błony śluzowej **trzonu**;
+- **gałęzie grzbietowe języka** (*rr. dorsales linguae*) – 2 lub 3 (t. V, s. 288); zaopatrują **nasadę**;
+- **tętnica podjęzykowa** (*a. sublingualis*) – odchodzi przy przednim brzegu mięśnia gnykowo-językowego, biegnie do przodu na dnie jamy ustnej i zaopatruje je, zwłaszcza śliniankę podjęzykową i dziąsła dolnych zębów (t. V, s. 288); zespala się z tętnicą podjęzykową strony przeciwnej i z tętnicą podbródkową (gałęzią tętnicy twarzowej; w t. III: szczękowej zewnętrznej) tej samej strony.
 
 Poza tym do języka dochodzą drobne gałązki tętnicy twarzowej (w t. III: szczękowej zewnętrznej) i tętnicy gardłowej wstępującej.
 
-Prawa i lewa tętnica głęboka języka łączą się ze sobą tylko **małym zespoleniem w obrębie wędzidełka**, więc wymiana krwi między obiema połowami trzonu jest bardzo nieznaczna.
+- ~ T. V (s. 288) wymienia jeszcze jedną, cienką gałąź tętnicy językowej – **nadgnykową** (*r. suprahyoideus*); biegnie ona wzdłuż górnego brzegu kości gnykowej i zaopatruje części miękkie tej okolicy.
+
+Prawa i lewa tętnica głęboka języka łączą się ze sobą tylko **małym zespoleniem w obrębie wędzidełka**, więc wymiana krwi między prawą a lewą stroną jest bardzo nieznaczna. Na nasadzie natomiast gałęzie grzbietowe obu stron zespalają się w płaszczyźnie pośrodkowej (t. V, s. 288). Po drodze tętnica głęboka układa się w liczne zgięcia – to zapas długości, potrzebny, bo język się porusza i zmienia kształt (t. V, s. 288–289).
 
 - ~ Po podwiązaniu jednej tętnicy językowej można przez dłuższy czas bezkrwawo operować po tej stronie języka. Martwica nie grozi, bo krew dopływa przez zespolenia tętnicy podjęzykowej z drugostronną i z tętnicą podbródkową.
 
 ### Żyły
 Żyły języka biegną na ogół z tętnicami. **Żyła językowa** ma przebieg zmienny: leży razem z tętnicą po wewnętrznej stronie mięśnia gnykowo-językowego albo biegnie po jego powierzchni zewnętrznej. Uchodzi do **żyły szyjnej wewnętrznej** albo do **żyły twarzowej** (w t. III: twarzowej przedniej lub wspólnej). Na dolnej powierzchni języka, po obu stronach wędzidełka, prześwieca przez błonę śluzową żyła głęboka języka.
 
->> Język: trzon (2/3, z wierzchołkiem, grzbietem i powierzchnią dolną) i nasada (1/3, pionowa); granica – bruzda graniczna w kształcie V z otworem ślepym w szczycie. Brodawki: nitkowate (bez smaku), grzybowate, okolone (7–12, przed bruzdą graniczną, główny narząd smaku), liściaste. Nasada: mieszki językowe = migdałek językowy; fałdy językowo-nagłośniowe i dołki nagłośniowe. Spód: wędzidełko i fałdy strzępiaste. Mięśnie zewnętrzne (zmieniają położenie): bródkowo-językowy – wysuwa, gnykowo-językowy – opuszcza grzbiet i cofa, rylcowo-językowy – ciągnie ku tyłowi i górze. Wewnętrzne (zmieniają kształt): podłużny górny i dolny – skracają; poprzeczny – zwęża i pogrubia; pionowy – spłaszcza i poszerza; poprzeczny z pionowym wydłużają. Tętnica językowa (głęboka języka – trzon, grzbietowe – nasada, podjęzykowa – zespolenia); obie połowy łączy tylko małe zespolenie w wędzidełku. Żyła językowa do żyły szyjnej wewnętrznej albo twarzowej.
+- ~ T. V (s. 485) wymienia trzy dopływy żyły językowej: podwójną żyłę głęboką języka, żyły grzbietowe języka i najsilniejszą – żyłę podjęzykową, towarzyszącą nerwowi podjęzykowemu. Według t. V to właśnie żyła podjęzykowa prześwieca obok wędzidełka (w t. III: żyła głęboka języka). Do żyły szyjnej wewnętrznej żyła językowa uchodzi przeważnie wspólnym pniem z żyłą twarzową lub tarczową górną.
+
+>> Język: trzon (2/3, z wierzchołkiem, grzbietem i powierzchnią dolną) i nasada (1/3, pionowa); granica – bruzda graniczna w kształcie V z otworem ślepym w szczycie. Brodawki: nitkowate (bez smaku), grzybowate, okolone (7–12, przed bruzdą graniczną, główny narząd smaku), liściaste. Nasada: mieszki językowe = migdałek językowy; fałdy językowo-nagłośniowe i dołki nagłośniowe. Spód: wędzidełko i fałdy strzępiaste. Mięśnie zewnętrzne (zmieniają położenie): bródkowo-językowy – wysuwa, gnykowo-językowy – opuszcza grzbiet i cofa, rylcowo-językowy – ciągnie ku tyłowi i górze. Wewnętrzne (zmieniają kształt): podłużny górny i dolny – skracają; poprzeczny – zwęża i pogrubia; pionowy – spłaszcza i poszerza; poprzeczny z pionowym wydłużają. Tętnica językowa (głęboka języka – trzon i wierzchołek, grzbietowe – nasada, podjęzykowa – dno jamy ustnej); prawą i lewą tętnicę głęboką łączy tylko małe zespolenie w wędzidełku. Żyła językowa do żyły szyjnej wewnętrznej albo twarzowej.

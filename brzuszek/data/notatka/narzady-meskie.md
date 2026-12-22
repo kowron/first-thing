@@ -2,7 +2,7 @@
 @vol Bochenek, Reicher – Anatomia człowieka, t. IV: Układ moczowo-płciowy (wyd. 1958)
 @order 30
 
-## Droga nasienia (s. 232–233, 249–250, 257)
+## Droga nasienia (s. 232–233, 249–250, 257, 298)
 Do **narządów płciowych** (*organa genitalia*) u obu płci należą: gruczoły płciowe, które wytwarzają komórki płciowe (u mężczyzny jądra – plemniki), drogi, które te komórki przewodzą, oraz części płciowe zewnętrzne. W tym rozdziale opisujemy jądro i drogi nasienia aż do cewki moczowej; prącie, moszna, gruczoł krokowy i gruczoły opuszkowo-cewkowe są w rozdziale następnym, a cewka moczowa męska – w rozdziale „Drogi moczowe”.
 
 Droga nasienia jest nieprzerwanym układem przewodów, który zaczyna się w jądrze, a kończy ujściem zewnętrznym cewki moczowej. **Jądro** wytwarza plemniki i hormon płciowy. **Najądrze** przyjmuje plemniki, przechowuje je i pozwala im dojrzeć. **Nasieniowód** przeprowadza je w czasie wytrysku do cewki moczowej; jego końcowy odcinek, przebiegający przez gruczoł krokowy, nosi nazwę **przewodu wytryskowego**. Od ujścia przewodów wytryskowych cewka moczowa jest wspólną drogą moczu i nasienia.
@@ -20,6 +20,8 @@ Cała droga jest okrężna: nasienie wędruje z moszny w górę, przez kanał pa
 | nasieniowód | *ductus deferens* | moszna, kanał pachwinowy, miednica mała |
 | przewód wytryskowy | *ductus ejaculatorius* | gruczoł krokowy |
 | cewka moczowa męska | *urethra masculina* | nasienie płynie od wzgórka nasiennego do ujścia zewnętrznego |
+
+W cewce moczowej nasienie płynie od wzgórka nasiennego kolejno przez dolny odcinek części sterczowej, część błoniastą i część gąbczastą, aż do ujścia na wierzchołku żołędzi. Do pęcherza nie może się cofnąć, bo gładki zwieracz pęcherza jest w czasie wytrysku napięty. W drogach płciowych kobiety plemniki dzięki własnym ruchom przechodzą z pochwy przez macicę do jajowodu; w jego bańce mogą spotkać komórkę jajową i ją zapłodnić.
 
 ## Jądro (s. 237–238)
 ### Kształt i wymiary
@@ -55,6 +57,8 @@ Przestrzeń między blaszką trzewną a ścienną to **jama surowicza moszny** (
 
 Błona biaława powstaje u zarodka z mezenchymy: tkanka mezenchymatyczna, która rozdziela sznury płciowe i tworzy przegródki jądra, wnika również pod nabłonek surowiczy pokrywający jądro i tam wytwarza torebkę.
 
+Dzieje się to na początku rozwoju jądra, od połowy 2. miesiąca życia zarodka. Sznury płciowe to pasma nabłonka jamy ciała, które wrosły w głąb mezenchymy; powstają z nich cewki nasienne. Cewki pochodzą więc z nabłonka, a błona biaława, przegródki, tkanka łączna śródjądrza i komórki śródmiąższowe – z mezenchymy, w którą ten nabłonek wrósł.
+
 ### Śródjądrze, przegródki i zraziki
 Na brzegu tylnym jądra błona biaława znacznie grubieje i w postaci klina o luźnej, gąbczastej budowie wpukla się do wnętrza narządu. To **śródjądrze** (*mediastinum testis*). Rozchodzą się od niego promieniście cienkie blaszki łącznotkankowe – **przegródki jądra** (*septula testis*) – i dochodzą do przeciwległej błony białawej. Przegródki są niecałkowite, miejscami poprzerywane; biegną w nich naczynia.
 
@@ -62,7 +66,7 @@ Przegródki dzielą miąższ na około 200 **zrazików jądra** (*lobuli testis*
 
 ### Cewki nasienne i siatka jądra
 Zrazik wypełniają **cewki nasienne kręte** (*tubuli seminiferi contorti*), po 1–4 w każdym; w całym jądrze jest ich około 400–450. Cewka ma grubość 0,1–0,3 mm i przeciętnie około 50 cm długości (30–80 cm), jest więc silnie powyginana. W cewkach krętych powstają plemniki. Cewki jednego zrazika zespalają się ze sobą, a przez otwory w przegródkach łączą się także z cewkami zrazików sąsiednich. Wszystkie zdążają ku wierzchołkowi zrazika.
-@fig jadro-najadrze | Jądro i najądrze w przekroju podłużnym: błona biaława, śródjądrze (*mediastinum testis*), przegródki i zraziki oraz droga nasienia od cewek nasiennych krętych przez siatkę jądra i przewód najądrza do nasieniowodu (strzałki, etapy 1–6).
+@fig jadro-najadrze | Lewe jądro i najądrze w przekroju podłużnym: droga nasienia od cewek krętych przez siatkę jądra (*rete testis*) i przewód najądrza do nasieniowodu.
 
 W pobliżu śródjądrza cewki kręte każdego zrazika łączą się pod ostrym kątem w jeden krótki, prosto biegnący przewód – **cewkę nasienną prostą** (*tubulus seminiferus rectus*). Cewki proste różnią się od krętych nie tylko przebiegiem: nie wytwarzają już plemników i są dla nasienia pierwszym odcinkiem dróg wyprowadzających.
 
@@ -101,7 +105,7 @@ Na tylno-górnej części jądra spoczywa wydłużone ciało – **najądrze** (
 
 **Ogon najądrza** (*cauda epididymidis*) to część dolna, zwężająca się; z brzegiem tylnym jądra łączy go tkanka łączna. U dołu koniec ogona ostrym, nagłym zgięciem przechodzi w nasieniowód, który kieruje się ku górze i ku tyłowi.
 
-- ~ Przy jądrze i najądrzu leżą drobne twory szczątkowe, pozostałości po rozwoju: **przyczepek jądra** (*appendix testis*) – spłaszczony pęcherzyk na końcu górnym jądra, tuż poniżej głowy najądrza; **przyczepek najądrza** (*appendix epididymidis*) – gruszkowaty, na szypułce przytwierdzonej do głowy najądrza; **przyjądrze** (*paradidymis*) – w dolnej części powrózka nasiennego, do przodu od naczyń.
+- ~ Przy jądrze i najądrzu leżą drobne twory szczątkowe, pozostałości po rozwoju: **przyczepek jądra** (*appendix testis*) – spłaszczony pęcherzyk na końcu górnym jądra, tuż poniżej głowy najądrza; **przyczepek najądrza** (*appendix epididymidis*) – gruszkowaty, na szypułce przytwierdzonej do głowy najądrza; **przyjądrze** (*paradidymis*) – w dolnej części powrózka nasiennego, do przodu od naczyń; **przewodziki zbaczające** (*ductuli aberrantes*) – ślepo zakończone, kręte przewody wewnątrz najądrza.
 
 ### Osłony
 Najądrze pokrywa błona surowicza – blaszka trzewna osłonki pochwowej jądra: na wypukłej powierzchni głowy, na bocznej i częściowo przedniej powierzchni trzonu oraz na bocznej powierzchni ogona. Nie ma jej tam, gdzie najądrze przylega do jądra. Pod błoną surowiczą leży tylko cienka warstwa tkanki łącznej; gruba błona biaława tu nie występuje.
@@ -111,6 +115,7 @@ Najądrze pokrywa błona surowicza – blaszka trzewna osłonki pochwowej jądra
 ### Przewodziki odprowadzające i zraziki najądrza
 Głowę najądrza budują **przewodziki odprowadzające jądra** (*ductuli efferentes testis*). Wychodzą one z siatki jądra jako przedłużenie jej kanalików. Początkowo biegną prosto, potem coraz silniej się skręcają i tworzą stożkowate **zraziki** albo **stożki najądrza** (*lobuli s. coni epididymidis*); na jeden zrazik składają się zwykle dwa przewodziki. Zrazików jest 10–15, każdy ma około 1 cm długości, a wyprostowany przewodzik 4–6 cm. Wierzchołek zrazika zwraca się ku siatce jądra. Zraziki jądra i zraziki najądrza stykają się więc wierzchołkami, a łączy je siatka jądra. Tkanka łączna spaja wszystkie zraziki najądrza w jedną całość – głowę.
 
+- ~ Przewodziki mają cienką ścianę wyścieloną nabłonkiem z migawkami. Prąd migawek jest skierowany do przewodu najądrza i nadaje plemnikom właściwy kierunek ruchu.
 - ~ Jeżeli przewodziki odprowadzające zarosną po przebytym zapaleniu, wynikiem jest niepłodność.
 
 ### Przewód najądrza
@@ -154,6 +159,8 @@ Na całym odcinku wewnątrzbrzusznym, od pierścienia pachwinowego głębokiego 
 - **Błona mięśniowa** – bardzo gruba; to ona nadaje ścianie twardość. Składa się z warstwy środkowej okrężnej, której od wewnątrz i od zewnątrz towarzyszy warstwa podłużna. Warstwy łączą się ze sobą śrubowato i nie dają się rozdzielić, podobnie jak w pęcherzu moczowym. W części miednicznej warstwa okrężna staje się tym silniejsza, im bliżej bańki.
 - **Błona śluzowa** – blada; układa się w kilka niskich fałdów podłużnych, które nadają światłu na przekroju kształt gwiazdkowaty i wygładzają się, gdy światło się poszerza.
 
+- ~ Nabłonek błony śluzowej jest dwurzędowy, wałeczkowaty, z pęczkami nieruchomych włosków na wolnej powierzchni.
+
 Mięśniówka nasieniowodu nie pracuje perystaltycznie. W pierwszej fazie skurczu pasma okrężne ustawiają się bardziej podłużnie: światło się powiększa i nasienie zostaje wessane z najądrza. W drugiej fazie pasma podłużne ustawiają się bardziej okrężnie: światło się zwęża, treść znajduje się pod ciśnieniem i zostaje wytłoczona. Nasieniowód działa więc jak pompa ssąco-tłocząca.
 
 ## Bańka nasieniowodu i przewód wytryskowy (s. 260–263, 297, 301–303; t. V, s. 406)
@@ -193,16 +200,16 @@ Tętnice pęcherzyków pochodzą z tętnicy pęcherzowej dolnej, tętnicy nasien
 
 - ~ Wydzielina jest płynna, żółtawa, bogata w enzymy; zawiera cukier – fruktozę, którą zużywają plemniki. Usunięcie pęcherzyków nasiennych w znacznej większości przypadków prowadzi do bezpłodności.
 
-## Zstępowanie jądra (s. 234, 242–243, 250, 271–274)
+## Zstępowanie jądra (s. 172, 234, 237, 242–243, 250, 271–274)
 Jądro powstaje wysoko na tylnej ścianie jamy brzusznej, a ostatecznie leży w mosznie. Ta wędrówka tłumaczy długi przebieg naczyń jądrowych, przebieg nasieniowodu i układ wszystkich osłonek.
 
-W 2. miesiącu życia zarodka jądro ma kształt wrzecionowaty: górny koniec sięga do 6. kręgu piersiowego, dolny do okolicy krzyżowej. Leży w fałdzie otrzewnej, a od pranercza oddziela je krezka jądra (*mesorchium*). W 3. miesiącu górny i dolny odcinek jądra zanikają, jądro skraca się więc i przyjmuje kształt elipsoidalny, a ponieważ tylna ściana jamy brzusznej szybko rośnie, przemieszcza się biernie ku dołowi. Jest to **zstępowanie wewnętrzne**.
+W 2. miesiącu życia zarodka jądro ma kształt wrzecionowaty: górny koniec sięga do 6. kręgu piersiowego, dolny do okolicy krzyżowej. Leży w fałdzie otrzewnej, a od pranercza – przejściowej nerki zarodka, z której kanalików i przewodu powstają najądrze i nasieniowód – oddziela je krezka jądra (*mesorchium*). W 3. miesiącu górny i dolny odcinek jądra zanikają, jądro skraca się więc i przyjmuje kształt elipsoidalny, a ponieważ tylna ściana jamy brzusznej szybko rośnie, przemieszcza się biernie ku dołowi. Jest to **zstępowanie wewnętrzne**.
 
 Od 2. miesiąca dolny biegun jądra łączy z okolicą pachwinową – z miejscem późniejszego pierścienia pachwinowego głębokiego – pasmo zwane **jądrowodem** (*gubernaculum testis*). Jego część górna powstaje z zanikającego dolnego odcinka jądra (więzadło płciowo-pachwinowe), część dolna wyrasta z okolicy pachwinowej. Jądrowód wrasta dalej w głąb wałów płciowych, z których powstaje moszna.
 
 W 3. miesiącu w miejscu przyszłego pierścienia pachwinowego głębokiego powstaje uchyłek otrzewnej – **wyrostek pochwowy otrzewnej** (*processus vaginalis peritonei*). W 7. miesiącu wydłuża się on i wzdłuż jądrowodu przenika przez ścianę brzucha do moszny, wypychając przed sobą kolejne jej warstwy. Tak powstają osłonki jądra: każda z nich ma swój odpowiednik w warstwach ściany brzucha.
 
-Następnie jądrowód się skraca, a związane z nim jądro wraz z najądrzem zsuwa się wzdłuż tylnej ściany wyrostka pochwowego do moszny. Jest to **zstępowanie zewnętrzne**. Jądro pociąga za sobą nasieniowód oraz swoje naczynia i nerwy. Po stronie lewej proces kończy się w 8. miesiącu, po prawej nieco później, czasem dopiero tuż po urodzeniu.
+Następnie jądrowód się skraca, a związane z nim jądro wraz z najądrzem zsuwa się wzdłuż tylnej ściany wyrostka pochwowego do moszny. Jest to **zstępowanie zewnętrzne**. Jądro schodzi więc za wyrostkiem, a nie w jego świetle; dlatego osłonka pochwowa, która z niego powstaje, pokrywa potem prawie całe jądro, ale nie jego brzeg tylny, którym dochodzą naczynia. Jądro pociąga za sobą nasieniowód oraz swoje naczynia i nerwy. Po stronie lewej proces kończy się w 8. miesiącu, po prawej nieco później, czasem dopiero tuż po urodzeniu.
 
 Po zstąpieniu jądra górny odcinek wyrostka pochwowego zarasta. Jego śladem bywa pasmo łącznotkankowe w powrózku nasiennym – pozostałość wyrostka pochwowego otrzewnej (*vestigium processus vaginalis peritonei*). Odcinek dolny pozostaje i tworzy **osłonkę pochwową jądra** z jej blaszką ścienną i trzewną. Skrócony jądrowód przekształca się w **więzadło mosznowe** (*lig. scrotale*), które łączy dolny koniec jądra z dnem worka mosznowego.
 

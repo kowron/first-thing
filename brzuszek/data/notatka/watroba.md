@@ -28,7 +28,7 @@ W tylnej części powierzchni górnej, po obu stronach płaszczyzny pośrodkowej
 
 ## Powierzchnia dolna (s. 302–303)
 **Powierzchnia dolna** (*facies inferior*) jest spłaszczona i nierówna, biegnie skośnie do przodu, ku dołowi i na prawo. Spoczywa na narządach jamy brzusznej. Biegną na niej dwie bruzdy strzałkowe, zwane dołami, połączone krótszą bruzdą poprzeczną; razem układają się w literę **H**. Między ramionami strzałkowymi, do przodu od poprzeczki, leży **płat czworoboczny** (*lobus quadratus*), a do tyłu od niej **płat ogoniasty** (*lobus caudatus*).
-@fig watroba-dolna | Powierzchnia dolna wątroby (*facies inferior*) widziana od dołu: bruzdy układają się w literę H – dół strzałkowy lewy z więzadłem obłym i więzadłem przewodu żylnego, doły strzałkowe prawe z pęcherzykiem żółciowym i żyłą główną dolną oraz wnęka wątroby w poprzeczce; między ramionami płat czworoboczny i ogoniasty.
+@fig watroba-dolna | Powierzchnia dolna wątroby (*facies inferior*) od dołu: bruzdy w kształcie litery H, wnęka wątroby, płat czworoboczny i ogoniasty.
 
 | Ramię litery H | Odcinek przedni | Odcinek tylny |
 | lewe – dół strzałkowy lewy (*fossa sagittalis sinistra*) | dół żyły pępkowej (*fossa venae umbilicalis*) z więzadłem obłym | dół przewodu żylnego (*fossa ductus venosi*) z więzadłem przewodu żylnego |
@@ -73,7 +73,7 @@ Narządy, na których spoczywa wątroba, żłobią na jej powierzchni dolnej **w
 | odźwiernikowy | *impressio pylorica* | płat czworoboczny; przylega tu część odźwiernikowa żołądka |
 | dwunastniczy | *impressio duodenalis* | płat prawy, tuż na prawo od wnęki i szyjki pęcherzyka |
 | okrężniczy | *impressio colica* | przedni odcinek płata prawego; przylega tu zgięcie okrężnicy prawe i początek okrężnicy poprzecznej |
-| nerkowy | *impressio renalis* | płat prawy, ku tyłowi od okrężniczego; głęboki; oddziela go od okrężniczego tępy, poprzeczny grzebień |
+| nerkowy | *impressio renalis* | płat prawy, ku tyłowi od okrężniczego; głęboki; oddziela go od okrężniczego tępy, poprzeczny grzebień (*crista colicorenalis*) |
 | nadnerczowy | *impressio suprarenalis* | mały; już na powierzchni tylnej, bocznie od żyły głównej dolnej |
 
 Na płacie lewym, między wyciskiem żołądkowym a dołem strzałkowym lewym, wznosi się **guz sieciowy** (*tuber omentale*), który przylega do sieci mniejszej.
@@ -100,6 +100,8 @@ Wątroba ma dwa płaty główne, prawy i lewy, oraz dwa mniejsze, czworoboczny i
 
 Płat ogoniasty dzieli się ku przodowi na dwa wyrostki: po stronie prawej **wyrostek ogoniasty** (*processus caudatus*), który jest pomostem do płata prawego, po stronie lewej **wyrostek brodawkowy** (*processus papillaris*). Od płata lewego oddziela go wyraźnie dół przewodu żylnego. Płat ogoniasty wpukla się w zachyłek górny torby sieciowej.
 
+- ~ Podziału na segmenty Bochenek (wyd. 1955) nie podaje. Opisuje natomiast podział pierwotny: u małp stałe szczeliny boczne dzielą wątrobę z każdej strony na płat boczny i przyśrodkowy. U człowieka części te się zlały, a ich granice widać zwykle tylko w rozgałęzieniach naczyń (s. 307).
+
 ## Otrzewna i więzadła wątroby (s. 309–310)
 Powierzchnię wątroby pokrywa błona surowicza, ściśle zrośnięta z torebką Glissona. Powleka ona powierzchnię górną i dolną. **Bez otrzewnej** pozostają: powierzchnia tylna, wnęka, dół pęcherzyka żółciowego, dół żyły głównej i wąskie pasmo dołu strzałkowego lewego.
 
@@ -110,6 +112,8 @@ Więzadła wątroby to miejsca, w których otrzewna przechodzi z wątroby na prz
 Blaszki przednie więzadła wieńcowego obu stron łączą się na powierzchni górnej, nieco na prawo od płaszczyzny pośrodkowej, i przechodzą w **więzadło sierpowate wątroby** (*lig. falciforme hepatis*). Powstaje ono z przedniego odcinka krezki brzusznej i łączy wątrobę z przeponą i przednią ścianą brzucha. W jego dolnym, wolnym brzegu biegnie **więzadło obłe wątroby** (*lig. teres hepatis*).
 
 Blaszki tylne więzadła wieńcowego łączą się na powierzchni dolnej i przedłużają w **sieć mniejszą** (*omentum minus*), która powstaje z tylnego odcinka krezki brzusznej. Sieć mniejsza biegnie od wątroby do części brzusznej przełyku, krzywizny mniejszej żołądka i części górnej dwunastnicy. Jej grubszy, dolny odcinek – **więzadło wątrobno-dwunastnicze** (*lig. hepatoduodenale*) – przyczepia się do brzegów wnęki i obejmuje ją obiema blaszkami. Cieńsza część górna – **więzadło wątrobno-żołądkowe** (*lig. hepatogastricum*) i **wątrobno-przełykowe** (*lig. hepatooesophageum*) – przyczepia się do brzegów dołu przewodu żylnego, obejmując więzadło przewodu żylnego.
+
+W więzadle wątrobno-dwunastniczym, a więc już poniżej wnęki, przewód żółciowy wspólny leży po stronie prawej, tętnica wątrobowa właściwa po lewej, a żyła wrotna między nimi i nieco ku tyłowi (s. 209). Prawy brzeg więzadła jest wolny; leży za nim otwór sieciowy, wejście do torby sieciowej.
 
 Przyczepy więzadeł układają się na wątrobie w kształt krzyża. Ramię strzałkowe tworzą więzadło sierpowate (na powierzchni górnej) i sieć mniejsza (na dolnej), ramię poprzeczne – więzadło wieńcowe (po stronie prawej na powierzchni tylnej, po lewej na brzegu tylnym).
 
@@ -124,7 +128,7 @@ W umocowaniu wątroby więzadła nie odgrywają głównej roli. Większe znaczen
 
 ## Zrazik i czynność (s. 314–318)
 Budowy drobnowidowej nie omawiamy, ale bez zrazika nie można zrozumieć ani krążenia w wątrobie, ani drogi żółci.
-@fig zrazik-krazenie | Zrazik wątroby: krew z żył i tętnic międzyzrazikowych płynie naczyniami włosowatymi od obwodu do żyły śródzrazikowej (*v. centralis*), a dalej do żyły podzrazikowej (*v. sublobularis*) i żył wątrobowych, a żółć płynie kanalikami żółciowymi w przeciwną stronę, do przewodów żółciowych międzyzrazikowych na obwodzie.
+@fig zrazik-krazenie | Zrazik wątroby w przekroju i w przestrzeni: krew płynie od obwodu do żyły śródzrazikowej (*v. centralis*), a żółć w przeciwną stronę.
 
 **Zraziki wątroby** (*lobuli hepatis*) mają kształt zbliżony do graniastosłupów o podstawie szerokiej na 1–2 mm i dwa razy większej wysokości. U człowieka nie oddzielają ich przegrody; tkanka łączna występuje głównie wzdłuż ich krawędzi, w otoczeniu naczyń i przewodów żółciowych.
 
@@ -132,7 +136,7 @@ Wzdłuż krawędzi zrazika biegną razem trzy twory: **żyła międzyzrazikowa**
 
 Między naczyniami włosowatymi leżą **beleczki wątrobowe** – sznury komórek wątrobowych, które są częścią gruczołową zrazika. Wewnątrz beleczek, między komórkami, biegną włosowate **kanaliki żółciowe**. Kanalik nie ma własnej ściany: jego światło tworzą dwa rowki wyżłobione na przylegających do siebie komórkach. Na obwodzie zrazika kanaliki uchodzą do przewodów żółciowych międzyzrazikowych. W zraziku krew płynie więc od obwodu do środka, a żółć – od środka do obwodu.
 
-Czynność wątroby jest złożona. Obejmuje wydzielanie zewnętrzne – żółci – oraz przemianę materii. Krew żyły wrotnej przynosi z jelit wchłonięte produkty trawienia, przede wszystkim cukry proste i aminokwasy. Z cukrów wątroba wytwarza glikogen, z aminokwasów białka; może je czasowo magazynować, a oprócz nich gromadzi też tłuszcze. Śledziona dostarcza produktów rozkładu hemoglobiny z rozpadłych krwinek czerwonych – w wątrobie powstają z nich barwniki żółciowe. Wątroba wytwarza także mocznik, wydalany potem przez nerki.
+Czynność wątroby jest złożona. Obejmuje wydzielanie zewnętrzne – żółci – oraz przemianę materii. Krew żyły wrotnej przynosi z jelit wchłonięte produkty trawienia, przede wszystkim cukry proste i aminokwasy. Z cukrów wątroba wytwarza glikogen, z aminokwasów białka; może je czasowo magazynować, a oprócz nich gromadzi też tłuszcze. Śledziona dostarcza produktów rozkładu hemoglobiny z rozpadłych krwinek czerwonych – w wątrobie powstają z nich barwniki żółciowe. Wątroba wytwarza także mocznik, wydalany potem przez nerki, oraz magazynuje i rozkłada niektóre hormony.
 
 ## Naczynia wątroby (s. 318–321)
 Po urodzeniu wątroba ma dwa krwiobiegi. **Obieg czynnościowy** (*vasa publica*) pochodzi z żyły wrotnej i służy przemianie materii. **Obieg odżywczy** (*vasa privata*) doprowadza krew tętniczą tętnicą wątrobową właściwą i odżywia tkankę łączną torebki Glissona, mięśniówkę naczyń i komórki wątrobowe. Oba naczynia doprowadzają krew; odprowadzają ją żyły wątrobowe do żyły głównej dolnej.
@@ -140,15 +144,17 @@ Po urodzeniu wątroba ma dwa krwiobiegi. **Obieg czynnościowy** (*vasa publica*
 ### Tętnica wątrobowa właściwa
 **Tętnica wątrobowa właściwa** (*a. hepatica propria*) jest gałęzią tętnicy wątrobowej wspólnej, jednej z trzech gałęzi pnia trzewnego (w t. III: tętnica trzewna). Druga gałąź końcowa tętnicy wątrobowej wspólnej, tętnica żołądkowo-dwunastnicza, kieruje się ku dołowi, a tętnica wątrobowa właściwa skręca ku górze; nie jest dłuższa niż 2–2,5 cm i po drodze oddaje tętnicę żołądkową prawą (t. V, s. 375–376). Biegnie w więzadle wątrobno-dwunastniczym do przodu od żyły wrotnej i przyśrodkowo od przewodu żółciowego wspólnego. W stosunku do wielkości narządu jest cienka (5–6 mm), a mimo to niezbędna: żyła wrotna nie może jej zastąpić.
 
-We wnęce dzieli się na dwie gałęzie. Gałąź lewa, krótsza, zaopatruje płat lewy, gałąź prawa, dłuższa – płat prawy i czworoboczny; płat ogoniasty otrzymuje osobną gałązkę, od gałęzi prawej albo z samego kąta podziału. Od gałęzi prawej odchodzi zazwyczaj tętnica pęcherzykowa (*a. cystica*). W miąższu gałązki tętnicy dzielą się na tętnice międzyzrazikowe (*aa. interlobulares*).
+We wnęce dzieli się na dwie gałęzie. Gałąź lewa, krótsza, zaopatruje płat lewy, gałąź prawa, dłuższa – płat prawy i czworoboczny; płat ogoniasty otrzymuje osobną gałązkę, od gałęzi prawej albo z samego kąta podziału. Od gałęzi prawej odchodzi zazwyczaj tętnica pęcherzykowa (*a. cystica*). W miąższu gałązki tętnicy dzielą się na tętnice międzyzrazikowe (*aa. interlobulares*). Tętnice wątroby są tętnicami typu końcowego, czyli nie zespalają się ze sobą: zamknięcie jednej gałęzi może spowodować zawał i obumarcie jej obszaru (t. V, s. 379).
 
 ### Żyła wrotna
-**Żyła wrotna** (*v. portae*) ma 15–20 mm średnicy i doprowadza do wątroby znacznie więcej krwi niż tętnica. Powstaje ku tyłowi od głowy trzustki – według t. V (s. 537) za jej szyjką, na granicy głowy i trzonu – z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej; ta ostatnia często uchodzi już do jednej z dwóch poprzednich. Pień ma około 8–10 cm długości. Krzyżuje tylną powierzchnię części górnej dwunastnicy, biegnie w więzadle wątrobno-dwunastniczym, za przewodem żółciowym wspólnym i tętnicą wątrobową właściwą, i we wnęce dzieli się na gałąź prawą i lewą.
-@fig zyla-wrotna | Żyła wrotna (*v. portae*) powstaje z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej; żółte pola 1–4 to zespolenia z układem żył głównych: przełykowe, odbytnicze, pępkowe i zaotrzewnowe.
+**Żyła wrotna** (*v. portae*) ma 15–20 mm średnicy i doprowadza do wątroby znacznie więcej krwi niż tętnica. Powstaje ku tyłowi od głowy trzustki – według t. V (s. 537) za jej szyjką, na granicy głowy i trzonu – z połączenia żyły śledzionowej, krezkowej górnej i krezkowej dolnej; ta ostatnia często uchodzi już do jednej z dwóch poprzednich, najczęściej do śledzionowej (t. V, s. 539). Pień ma około 8–10 cm długości. Krzyżuje tylną powierzchnię części górnej dwunastnicy, biegnie w więzadle wątrobno-dwunastniczym, za przewodem żółciowym wspólnym i tętnicą wątrobową właściwą, i we wnęce dzieli się na gałąź prawą i lewą.
+@fig zyla-wrotna | Żyła wrotna (*v. portae*) od przodu: korzenie, gałęzie i cztery zespolenia (1–4), którymi krew przy przeszkodzie omija wątrobę.
 
-Gałąź prawa zaopatruje płat prawy, lewa – większość płata lewego. Płat ogoniasty otrzymuje dopływy zwykle wprost z pnia żyły wrotnej. Płat czworoboczny i przylegający odcinek płata lewego mają osobną odnogę gałęzi lewej; jest ona pozostałością żyły pępkowej, która w tym końcowym odcinku zachowuje światło.
+Gałąź prawa, obszerniejsza, ale krótsza, zaopatruje płat prawy, lewa, dłuższa – większość płata lewego. Pień dochodzi do nich prawie prostopadle, tak że obie wyglądają jak jedno poziome naczynie (t. V, s. 540). Płat ogoniasty otrzymuje dopływy zwykle wprost z pnia żyły wrotnej. Płat czworoboczny i przylegający odcinek płata lewego mają osobną odnogę gałęzi lewej; jest ona pozostałością żyły pępkowej, która w tym końcowym odcinku zachowuje światło.
 
 W wątrobie gałęzie żyły wrotnej przechodzą w żyły międzyzrazikowe i w naczynia włosowate zrazików. Żyła wrotna jest więc włączona między **dwa układy włosowate**: na jednym końcu naczynia włosowate żołądka, jelit, śledziony i trzustki, na drugim – naczynia włosowate wątroby.
+
+Z układem żył głównych żyła wrotna łączy się czterema grupami zespoleń: przełykowymi, odbytniczymi, pępkowymi i zaotrzewnowymi (na rycinie 1–4). Zwykle są niewielkie. Gdy wzrasta opór w gałęziach żyły wrotnej albo w wątrobie, rozszerzają się i część krwi omija wątrobę, płynąc wprost do żył głównych (t. V, s. 543; dokładnie w rozdziale „Trzustka”).
 
 ### Żyły wrotne dodatkowe
 Niezależnie od żyły wrotnej wchodzą do miąższu wątroby drobne żyły, które kończą się w sieci włosowatej zrazików. Są to **żyły wrotne dodatkowe**: żołądkowo-wątrobowe (od krzywizny mniejszej żołądka, w sieci mniejszej), przeponowe (przez powierzchnię tylną wątroby i więzadło sierpowate), żyły pęcherzyka żółciowego i żyły przypępkowe.

@@ -26,7 +26,7 @@ Czynnościowo gardło jest **przewodem mieszanym**: na przemian, ale nigdy równ
 
 ### Trzy części
 Odpowiednio do trzech otworów ściany przedniej gardło dzieli się schematycznie na trzy piętra.
-@fig gardlo-przekroj | Przekrój strzałkowy głowy i szyi: trzy części gardła – nosowa, ustna i krtaniowa – z odpowiadającymi im otworami ściany przedniej (nozdrza tylne, cieśń gardła, wejście do krtani) oraz skrzyżowanie drogi oddechowej z pokarmową.
+@fig gardlo-przekroj | Przekrój pośrodkowy głowy i szyi: trzy części gardła, trzy otwory jego ściany przedniej i miejsce skrzyżowania drogi powietrza z drogą pokarmu.
 
 | Część | Nazwa łacińska | Otwór w ścianie przedniej | Dokąd prowadzi |
 | nosowa – górna | *pars nasalis pharyngis* (*epipharynx*) | nozdrza tylne | jama nosowa |
@@ -140,7 +140,7 @@ Niżej błona włóknista zawiera dużo włókien sprężystych, które przekszt
 ## Błona mięśniowa (s. 144–150)
 ### Zasada budowy
 Mięśnie gardła są **poprzecznie prążkowane**. Zaczynają się głównie na częściach pochodzących z łuków skrzelowych: na **żuchwie**, **wyrostku rylcowatym**, **kości gnykowej** i **chrząstkach krtani**.
-@fig gardlo-miesnie | Mięśnie gardła widziane od tyłu: pod podstawą czaszki błona gardłowo-podstawna, niżej trzy zwieracze zachodzące na siebie dachówkowato i schodzące się na szwie gardła (*raphe pharyngis*), mięsień rylcowo-gardłowy wnikający między zwieracz górny a środkowy oraz przejście w przełyk.
+@fig gardlo-miesnie | Mięśnie gardła od tyłu: trzy zwieracze zachodzące na siebie jak dachówki, szew gardła (*raphe pharyngis*) i dźwigacze widoczne w okienku.
 
 Podział mięśniówki przewodu pokarmowego na warstwę okrężną i podłużną zaznacza się już w gardle, ale odwrotnie niż w jelitach:
 
@@ -170,7 +170,7 @@ Włókna kończą się na szwie gardła, a najniższe – w mięśniówce przeł
 Włókna biegną wachlarzowato ku górze, przyśrodkowo i ku dołowi i kończą się na **środkowych 2/3 szwu gardła**. Prawie całą dolną połowę mięśnia przykrywa zwieracz dolny. Między górnym brzegiem zwieracza środkowego a zwieraczem górnym jest szczelinowaty otwór, przez który mięsień rylcowo-gardłowy wchodzi do ściany gardła. Przy przyczepie do kości gnykowej boczną powierzchnię zwieracza przykrywa mięsień gnykowo-językowy; między nimi biegnie tętnica językowa.
 
 ### Zwieracz gardła górny
-**Zwieracz gardła górny** (*m. constrictor pharyngis superior s. m. cephalopharyngeus*) leży **najgłębiej i najwyżej** i ma kształt czworoboczny. Zajmuje **górną 1/3 ściany gardła**. Zaczyna się długą linią na dolnej stronie czaszki, żuchwie i języku – czterema częściami:
+**Zwieracz gardła górny** (*m. constrictor pharyngis superior s. m. cephalopharyngeus*) leży **najgłębiej i najwyżej** i ma kształt czworoboczny. Zajmuje **górną 1/3 ściany gardła**. Zaczyna się długą linią na dolnej powierzchni czaszki, na żuchwie i na języku – czterema częściami:
 
 | Część | Nazwa łacińska | Początek |
 | skrzydłowo-gardłowa – najwyższa | *m. pterygopharyngeus* | tylny brzeg blaszki przyśrodkowej wyrostka skrzydłowatego, haczyk skrzydłowy |
@@ -211,9 +211,9 @@ Z przodu w układ zwieraczy są włączone ruchome części szkieletu szyi: koś
 
 ### Łykanie
 Łykanie przebiega w trzech fazach.
-@fig gardlo-lykanie | Łykanie w kolejnych kadrach tego samego uproszczonego przekroju strzałkowego: przed łykaniem (oddychanie), faza przygotowawcza (język pcha kęs ku cieśni, kość gnykowa z krtanią unosi się pod język, podniebienie miękkie dochodzi do wału Passavanta), faza druga (kęs ześlizguje się po podniebieniu miękkim i tylnej ścianie gardła, nagłośnia zamyka wejście do krtani) i faza przełykowa.
+@fig gardlo-lykanie | Łykanie na przekroju pośrodkowym, od lewej: oddychanie i trzy fazy – ruchy języka, podniebienia miękkiego, krtani i nagłośni oraz droga kęsa.
 
-**Faza pierwsza – przygotowawcza** – trwa stosunkowo długo i jako jedyna podlega woli. Po rozdrobnieniu i przepojeniu kęsa śliną:
+**Faza pierwsza – przygotowawcza** – trwa stosunkowo długo i jako jedyna podlega woli – do chwili, gdy kęs dotknie cieśni gardła. Po rozdrobnieniu i przepojeniu kęsa śliną:
 
 1. szczęki się zwierają, mięśnie warg zamykają szparę ustną, a mięśnie łuków podniebiennych – cieśń gardła;
 2. mięśnie dna jamy ustnej (bródkowo-gnykowy, żuchwowo-gnykowy, dwubrzuścowy) pociągają kość gnykową ku górze i do przodu, pod język; razem z nią idzie krtań, którą do kości gnykowej zbliżają mięśnie tarczowo-gnykowe – droga oddechowa się zamyka, a światło gardła otwiera;
@@ -250,12 +250,12 @@ Najważniejsze jest sąsiedztwo ścian bocznych z wielkimi naczyniami szyi. Ogó
 
 | Część gardła | Sąsiedztwo ściany bocznej |
 | krtaniowa | tętnica szyjna wspólna zbliża się do samej ściany i oddziela ją od żyły szyjnej wewnętrznej; ku tyłowi od tych naczyń leży nerw błędny; do gardła przylega też tylny obwód obu płatów gruczołu tarczowego |
-| ustna | tętnica szyjna wewnętrzna u początku zagina się nieco przyśrodkowo, ale leży ku tyłowi od migdałka, 1–2 cm od niego; bocznie od niej żyła szyjna wewnętrzna, a między nimi nerw błędny; tętnica językowa przylega do zwieracza środkowego |
+| ustna | tętnica szyjna wewnętrzna u początku zagina się nieco przyśrodkowo i zbliża do ściany gardła, leży jednak ku tyłowi od migdałka, 1–2 cm od niego; bocznie od niej żyła szyjna wewnętrzna, a między nimi nerw błędny; tętnica językowa przylega do zwieracza środkowego |
 | nosowa | przestrzeń przygardłowa: tętnica szyjna wewnętrzna (nie przylega do ściany) nieco do przodu i przyśrodkowo od żyły szyjnej wewnętrznej; dokoła tętnicy układają się cztery ostatnie nerwy mózgowe (językowo-gardłowy, błędny, dodatkowy, podjęzykowy), a ku tyłowi od niej biegnie pień współczulny |
 
 - ~ Przy szeroko otwartych ustach i języku przyciśniętym ku dołowi widać cieśń gardła z migdałkami podniebiennymi i tylną ścianę części ustnej. Ściany części nosowej ogląda się wziernikiem od tyłu, a ściany części krtaniowej – wziernikiem krtaniowym. Tylna ściana części nosowej i ustnej przylega do trzonów czterech górnych kręgów szyjnych i można ją wymacać (tak bada się migdałek gardłowy).
 
-## Naczynia gardła (s. 154; t. V, s. 290–292, 299, 313–314, 485)
+## Naczynia gardła (s. 154; t. V, s. 286, 290–292, 299, 313–314, 485)
 ### Tętnice
 **Główną tętnicą gardła jest tętnica gardłowa wstępująca** (*a. pharyngea ascendens*). Odchodzi ona od tętnicy szyjnej zewnętrznej w kierunku przyśrodkowym, mniej więcej na poziomie początku tętnicy językowej. Biegnie najpierw między tętnicą szyjną zewnętrzną a wewnętrzną, potem między wewnętrzną a boczną ścianą gardła, ku górze do podstawy czaszki; oddaje 3–4 gałęzie gardłowe (*rami pharyngei*), częściowo wstępujące, częściowo zstępujące. Do górnej części gardła dochodzą ponadto gałązki **tętnicy podniebiennej wstępującej** (*a. palatina ascendens*) i **tętnicy podniebiennej zstępującej** (*a. palatina descendens*). Wszystkie trzy należą do obszaru tętnicy szyjnej zewnętrznej. Do dolnej części gardła dochodzą jeszcze gałązki **tętnicy tarczowej dolnej** (*a. thyreoidea inferior*), która pochodzi z obszaru tętnicy podobojczykowej – jest główną gałęzią pnia tarczowo-szyjnego.
 
@@ -264,6 +264,8 @@ Najważniejsze jest sąsiedztwo ścian bocznych z wielkimi naczyniami szyi. Ogó
 | podniebienna wstępująca | tętnica twarzowa (w t. III: szczękowa zewnętrzna) | górna |
 | podniebienna zstępująca | tętnica szczękowa (w t. III: szczękowa wewnętrzna) | górna |
 | tarczowa dolna | tętnica podobojczykowa (przez pień tarczowo-szyjny) | dolna |
+
+- ~ T. V wymienia jeszcze drobne gałązki do górnej części gardła: od tętnicy klinowo-podniebiennej i tętnicy kanału skrzydłowego (obie z tętnicy szczękowej, s. 299). Drobne naczynia oddaje też gardłu tętnica tarczowa górna (s. 286).
 
 ### Żyły
 Żyły tworzą **sploty na zewnętrznej powierzchni gardła** i uchodzą do **żyły szyjnej wewnętrznej** – na różnej wysokości i w różnej liczbie. T. V nazywa je razem **splotem gardłowym** (*plexus pharyngeus*): obejmuje on gardło od tyłu i z obu boków, przyjmuje też gałęzie z trąbki słuchowej i podniebienia miękkiego, a łączy się ze splotem skrzydłowym. Krew odpływa z niego **żyłami gardłowymi** (*vv. pharyngeae*), często mniej więcej na wysokości kości gnykowej. Pod błoną śluzową części krtaniowej leżą ponadto sploty żylne opisane wyżej.
