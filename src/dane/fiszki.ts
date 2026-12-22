@@ -165,6 +165,10 @@ export const OPISY_POZIOMOW_TALII: Record<string, Record<number, OpisPoziomu>> =
     4: { tytul: 'Mózg, rdzeń i ich osłony', opis: 'Jak ułożone są kora i rdzeń, co je chroni i jak goi się tkanka nerwowa.' },
     5: { tytul: 'Neuroprzekaźniki i choroby', opis: 'Które cząsteczki pobudzają, a które hamują, i co psuje się w chorobach nerwów.' },
     6: { tytul: 'Szczegóły i wyjątki', opis: 'Rozwój, metody barwienia i drobne cechy budowy.' },
+    7: { tytul: 'Neuron i impuls bez luk', opis: 'Drobne różnice w budowie neuronu, transporcie w aksonie, impulsie i synapsie.' },
+    8: { tytul: 'Neuroprzekaźniki co do jednego', opis: 'Cała tabela 9-1 w obie strony: z nazwy na działanie i z działania na nazwę.' },
+    9: { tytul: 'Glej, kora i opony bez luk', opis: 'Różnice między komórkami gleju, warstwami kory, oponami i przestrzeniami OUN.' },
+    10: { tytul: 'Nerwy, zwoje i regeneracja bez luk', opis: 'Mielina, osłonki nerwu, zwoje i odrastanie aksonu w najdrobniejszych szczegółach.' },
   },
   'rozdz-10': {
     1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
@@ -268,6 +272,9 @@ export const OPISY_POZIOMOW_TALII: Record<string, Record<number, OpisPoziomu>> =
     4: { tytul: 'Jak powstaje sygnał', opis: 'Co dzieje się w pręciku, czopku i komórce włoskowatej, zanim informacja trafi do mózgu.' },
     5: { tytul: 'Choroby i ochrona oka', opis: 'Powieki i łzy, wady wzroku, jaskra, zaćma, niedosłuch i zawroty głowy.' },
     6: { tytul: 'Szczegóły i wyjątki', opis: 'Rozwój oka i ucha oraz rzadziej wspominane komórki i warstwy.' },
+    7: { tytul: 'Oko: ściana, soczewka, powieki bez luk', opis: 'Procenty, udziały i drobne różnice w budowie gałki ocznej i jej otoczenia.' },
+    8: { tytul: 'Siatkówka i widzenie bez luk', opis: 'Liczby, warstwy, komórki i etapy fototransdukcji, które łatwo pomylić.' },
+    9: { tytul: 'Ucho bez luk', opis: 'Płyny, przedziały, komórki włoskowate i droga dźwięku w szczegółach.' },
   },
 };
 
