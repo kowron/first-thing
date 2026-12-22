@@ -115,7 +115,7 @@ Nauka to chwila, w której lustra się rozsuwają i widać tkankę.
 
 - Start: tuba raz się obraca i staje; potem wzór rusza się tylko za wskaźnikiem albo przewijaniem.
 - Najechanie na talię lub szkiełko (i fokus z klawiatury): wzór waha się o 15°, talia lekko się unosi.
-- Fiszka odwraca się w 3D, a po zaznaczeniu odlatuje na swój stos: „jeszcze nie” po lewej, „umiem”
+- Fiszka idzie za palcem albo myszą i lekko się przechyla; odwraca się w 3D, a po zaznaczeniu odlatuje na swój stos: „jeszcze nie” po lewej, „umiem”
   po prawej (na telefonie poza ekran).
 - `prefers-reduced-motion: reduce`: bez obrotów, fal i lotów; wszystko przełącza się od razu.
 
@@ -207,6 +207,12 @@ same, więc go nie ma. Sekcje według ćwiczeń jako mozaika: jeden duży kadr w
 (podpisy się nie ucinają), obok i pod nim mniejsze; przy każdym nazwa, „Narząd: …”, miernik
 opanowania i liczba zdjęć.
 
+Na dole notka **„Skąd są zdjęcia”**: książka, autorzy, uczelnia, link do licencji CC BY 4.0 i informacja,
+że zdjęcia są wycięte z książki, a wzory i wersje bez podpisów na zdjęciu to ich przeróbki. Pod wstępem prowadzi do niej „Autorzy
+i licencja zdjęć”. Wymaga jej licencja, tak samo jak nazwiska w podpisie pod zdjęciem
+(„Brzozowa-Zasada i in., Przewodnik, Ryc. 4a, s. 25”; `NAZWY_ZRODEL` w `src/dane/typy.ts`), więc nie
+wolno ich usunąć. Zdjęcia z innego źródła potrzebują własnego podpisu w obu miejscach.
+
 Szczegóły (`/atlas/:id`): „← Atlas”, strzałki do sąsiednich preparatów („3 z 33”), ten sam
 podgląd z powiększaniem i podpisem źródła, ćwiczenie, nazwa, narząd, stan („W nauce. Prób: 6,
 błędów: 4.”), „Po czym poznać” (gdy są cechy) i zdjęcia a, b, c.
@@ -267,28 +273,39 @@ Ten sam widok (`FiszkiRozdzial`), zwykła strona z nawigacją:
 
 - Tryb skupienia: pasek z „← Fiszki” / „← Rozdział” / „← Kolokwium”, nazwą zakresu („Rozdz. 19:
   układ moczowy · Jak nerka robi mocz · kliniczne”, na telefonie „3. Jak nerka robi mocz”),
-  „Karta 2 z 9” i — tylko przy zdjęciach — „Zacznij od nowa”.
-- Pasek sesji: segment na kartę (trawa — umiem, eozyna — jeszcze nie, większy — bieżąca); powyżej
+  „Umiesz 2 z 9” i — tylko przy zdjęciach — „Zacznij od nowa”.
+- Pasek sesji: segment na kartę (trawa — umiem, eozyna — wróci w tej rundzie, większy — bieżąca); powyżej
   40 kart jeden ciągły pasek w tych samych kolorach.
 - Sesja to karty, których jeszcze nie umiesz; gdy umiesz wszystkie — cały zakres. Zdjęcia idą
   w losowej kolejności, pytania poziom po poziomie, od ogółu do szczegółu, w poziomie jak w pliku.
   W całym kolokwium: pierwszy poziom każdego rozdziału, potem drugi i tak dalej. Tryb powtórki: tylko
   karty, przy których ostatnio wybrano „jeszcze nie”.
+- **Przebieg rundy** (`src/fiszki/runda.ts`): „umiem” zdejmuje kartę z rundy, „jeszcze nie” wkłada ją
+  z powrotem po 4–8 innych, a gdy zostało ich mniej, na koniec. Ostatnia karta z „jeszcze nie” wraca od
+  razu. Runda kończy się dopiero, gdy każda karta dostała „umiem”. Przy powracającej karcie jest dopisek
+  „Ta karta wraca.”.
+- **Przesuwanie** to główny sposób zaznaczania: w prawo „umiem”, w lewo „jeszcze nie”, także przed
+  odwróceniem. W trakcie na karcie pojawia się plakietka z odpowiedzią. Karta odlatuje, gdy minie próg
+  (28% szerokości, najwyżej 110 px) albo zostanie machnięta; inaczej wraca. Dotknięcie odwraca, ruch
+  w pionie przewija stronę. Decyzje: `src/fiszki/gest.ts` (z testami); ruch: `src/ekrany/usePrzesuwanie.ts`,
+  który zmienia tylko `transform` i `opacity`, bez renderowania Reacta.
+- Przy pierwszym użyciu pod kartą jest krótka podpowiedź, a na telefonie karta raz się zakołysze. Znika po
+  pierwszym przesunięciu albo po 5 kartach (klucz `szkielko:przesuwanie`).
 - Karta z pytaniem: przód biały, w rogach numer rozdziału i jego szkiełko (dolny obrócony), temat,
   znacznik „Kliniczne”, pytanie. Tył: ramka z wzoru tej jednej karty i białe okno: pytanie małym
   pismem, pod nim odpowiedź; wyróżnione słowa w barwniku rozdziału. Wiersze „– …” są listą.
 - Karta ze zdjęciem: przód — całe zdjęcie; tył — to samo zdjęcie, nazwa, „Narząd: …” i ćwiczenie.
 - Karta rośnie razem z odpowiedzią; na telefonie przewija się strona, a przyciski zostają na dole.
-- Pod kartą widać resztę talii, po bokach (od 1160 px) dwa stosy: „Jeszcze nie” i „Umiem”. Karta
+- Pod kartą widać resztę talii, po bokach (od 1160 px) dwa stosy: „Wrócą” i „Umiem”. Karta
   odlatuje na swój stos; na jego wierzchu leży rewers ostatniej karty.
-- Najpierw „Pokaż odpowiedź”, po odwróceniu „Jeszcze nie” i „Umiem”. Kliknięcie karty też
+- Przyciski są dodatkiem: najpierw „Pokaż odpowiedź”, po odwróceniu „Jeszcze nie” i „Umiem”. Kliknięcie karty też
   ją odwraca. Pod kartą: ile kart z zakresu już umiesz.
 - Klawiatura: spacja / Enter — odwraca (w obie strony); po odwróceniu 1 albo ← — „jeszcze
   nie”, 2 albo → — „umiem”. Karta jest przełącznikiem (`role="button"`, `aria-pressed`);
   kiedy przycisk pod fokusem znika, fokus trafia na kartę.
-- Koniec sesji: „Koniec sesji.” albo „Cała talia umiana.” / „Wszystko umiane.”, wynik,
-  „Powtórz „jeszcze nie”” z liczbą kart albo „Przejrzyj … jeszcze raz”. Zdjęcia: umiane karty leżą
-  odkryte, reszta wzorem do góry. Pytania: wachlarz umianych kart, lista „Jeszcze nie umiesz” (same
+- Koniec sesji: „Runda skończona.” albo „Cała talia umiana.” / „Wszystko umiane.”, wynik,
+  „Przećwicz te, które wracały” z liczbą kart albo „Przejrzyj … jeszcze raz”. Zdjęcia: karty leżą
+  odkryte. Pytania: wachlarz umianych kart, lista „Te karty wracały” (same
   pytania) i „Dalej: jak nerka robi mocz” (następny poziom), a po ostatnim „Następny rozdział” z tego
   kolokwium.
 
@@ -376,7 +393,7 @@ spoza przewodnika.
 
 - Responsywność: 360 px → 1440 px bez poziomego przewijania; cele dotykowe ≥ 44 px.
 - Pełna obsługa klawiatury w grze (1–4 / A–D, Enter, Esc = wyjście z potwierdzeniem)
-  i w fiszkach (spacja / Enter, 1 / 2, strzałki).
+  i w fiszkach (spacja / Enter, 1 / 2, strzałki); przesuwanie ma zawsze zamiennik w przyciskach i klawiszach.
 - Kontrast tekstu ≥ 4,5:1, widoczny fokus, `prefers-reduced-motion` szanowane.
 - Semantyczny HTML, `alt` na obrazach nie zdradza odpowiedzi w trakcie pytania.
 - `npm run build` bez błędów i ostrzeżeń TypeScript; `npm test` zielone.

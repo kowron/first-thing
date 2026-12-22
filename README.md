@@ -42,6 +42,14 @@ miejscu pusty stan „Miejsce na zdjęcie preparatu” — nic się nie psuje.
 Fiszek ze zdjęciami preparatów (zdjęcie z przodu, nazwa i narząd z tyłu) nie trzeba
 dopisywać: aplikacja robi je sama z `src/dane/preparaty.ts`, po jednej talii na ćwiczenie.
 
+### Jak działa runda
+
+- Kartę przesuwa się palcem albo myszą: w prawo „umiem”, w lewo „jeszcze nie”. Dotknięcie
+  (kliknięcie) ją odwraca. Przyciski i klawisze (spacja, 1 / 2, strzałki) robią to samo.
+- „Jeszcze nie” wraca w tej samej rundzie po 4–8 innych kartach, a gdy zostało ich mniej, na
+  końcu (`src/fiszki/runda.ts`). Runda kończy się, gdy umiesz wszystkie karty.
+- Progi gestu są w `src/fiszki/gest.ts`, a ruch karty w `src/ekrany/usePrzesuwanie.ts`.
+
 ### Jak zaimportować fiszki z pytaniami
 
 Fiszki z pytaniami (Junqueira) przychodzą jako pliki `cards*.js`
@@ -82,10 +90,16 @@ i `npm run build`.
 
 Preparaty pochodzą z książki „Przewodnik do ćwiczeń z histologii. Semestr I”
 (M. Brzozowa-Zasada, M. Michalski, Ł. Mielańczyk, A. Piecuch; Śląski Uniwersytet Medyczny
-w Katowicach; licencja CC BY 4.0): 8 zajęć (rozdziały „Ćwiczenie 1–8”), 34 preparaty
-(Ryc. 1–34) i 100 zdjęć. Jeden wpis w `src/dane/preparaty.ts` to jedna rycina; opis
-zdjęcia to numer ryciny i strona książki (np. „Ryc. 1a, s. 13”). Zdjęcia są wycięte
-z książki bez podpisów rycin, ale z opisami struktur, które autorzy nanieśli na zdjęcie.
+w Katowicach; licencja CC BY 4.0): 8 zajęć (rozdziały „Ćwiczenie 1–8”), 33 preparaty
+(Ryc. 1–34) i 100 zdjęć. Jeden wpis w `src/dane/preparaty.ts` to jedna rycina (wyjątek:
+dwie ryciny rdzenia kręgowego są jednym wpisem); opis zdjęcia to numer ryciny i strona
+książki (np. „Ryc. 1a, s. 13”). Zdjęcia są wycięte z książki bez podpisów rycin, ale
+z opisami struktur, które autorzy nanieśli na zdjęcie. Kalejdoskopowe wzory i wersje zdjęć
+bez tych opisów są przeróbką zdjęć z książki.
+
+Licencja wymaga podania autorów i zaznaczenia zmian. Robi to notka „Skąd są zdjęcia” na dole Atlasu
+(`src/ekrany/Atlas.tsx`) i podpis pod zdjęciem (`NAZWY_ZRODEL` w `src/dane/typy.ts`): nie
+usuwaj ich, a zdjęciom z innego źródła dodaj własny podpis w obu miejscach.
 
 Obrazy preparatów są trzymane poza repozytorium (`public/preparaty/*/` jest w `.gitignore`),
 dopóki nie zapadnie decyzja w sprawie praw do nich. Po świeżym `git clone` zdjęć więc nie
