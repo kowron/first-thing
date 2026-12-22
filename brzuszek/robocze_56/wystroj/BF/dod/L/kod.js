@@ -21,7 +21,9 @@ var LSW={ustna:1,przewod:1,gruczoly:1,moczowy:1,plciowy:1,preparaty:1};
     k:{L:[sun(168,0,-50)].concat(dwa(w(pap,{x:-40,y:60,r:-72,s:1.8})),dwa(w(lis,{x:-20,y:40,r:-84,s:1.25})),gr),top:-214,bot:206,l:280,r:280,ax:'c',ay:'t'}};
   /* 4. układ moczowy: pęcherz jak cebulka (poziom moczu = postęp), z niej na moczowodzie nerka, a na cewce zbiorczej nefron */
   function mo(o){return [{k:'nefron',x:o.nx,y:o.ny,s:o.ns,r:o.nr,a:.7,T:11},{k:'nerka_l',x:o.kx,y:o.ky,px:-52,py:196,s:o.ks,r:o.kr,a:.5,T:13},{k:'pecherz_t',x:0,y:o.py,s:o.ps},{k:'mocz',x:0,y:o.py,s:o.ps},{k:'pecherz',x:0,y:o.py,s:o.ps}]}
-  S['sw-moczowy']={t:{L:[sun(140,10,-110)].concat(dwa(w(lis,{x:-6,y:92,r:-70,s:.66})),mo({nx:-26,ny:46,ns:.86,nr:-14,kx:26,ky:56,ks:1.02,kr:10,py:44,ps:.72})),top:-252,bot:144,l:120,r:140,ax:'r',ay:'b',pr:2},
+  /* telefon: lustrzanie – nerka u góry w wolnym polu, cebulka w prawym dolnym rogu */
+  S['sw-moczowy']={t:{L:[sun(128,-52,-178),w(lis,{x:2,y:52,r:78,s:.62,a:-1.4,h:1}),{k:'nefron',m:-1,x:12,y:4,s:.84,r:12,a:.7,T:11},{k:'nerka_l',m:-1,x:-14,y:14,px:-52,py:196,s:1.1,r:-7,a:.5,T:13},
+      {k:'pecherz_t',x:0,y:0,s:.62},{k:'mocz',x:0,y:0,s:.62},{k:'pecherz',x:0,y:0,s:.62}],top:-318,bot:88,l:180,r:134,ax:'r',ay:'t',pr:0},
     k:{L:[sun(168,10,-100)].concat(dwa(w(pap,{x:-40,y:70,r:-60,s:1.7})),dwa(w(lis,{x:-10,y:104,r:-76,s:1.1})),mo({nx:-30,ny:46,ns:1.0,nr:-24,kx:30,ky:56,ks:1.12,kr:20,py:44,ps:.80})),top:-272,bot:152,l:250,r:250,ax:'c',ay:'b'}};
   /* 5. narządy płciowe: serce z papieru złożonego na pół – lewa połowa żeńska, prawa męska */
   S['sw-plciowy']={t:{L:[sun(150,0,20)].concat(dwa(w(lis,{x:-4,y:196,r:-64,s:.70})),[{k:'serce',x:0,y:200,a:.6,py:200,T:12}]),top:-132,bot:216,l:178,r:176,ax:'r',ay:'t',pr:0},
