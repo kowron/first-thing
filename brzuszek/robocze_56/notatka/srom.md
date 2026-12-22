@@ -16,7 +16,7 @@ Części płciowe zewnętrzne kobiety (*partes genitales externae*) obejmuje si�
 
 Srom jest jajowatą wyniosłością o długiej osi ustawionej od przodu ku tyłowi. Z przodu graniczy z przednią ścianą brzucha, z tyłu z kroczem, a po bokach z przyśrodkową powierzchnią ud.
 
-W postawie stojącej wzgórek łonowy prawie całkowicie zakrywa pozostałe części sromu. Przed tym, co mogłoby wniknąć z zewnątrz i zaszkodzić, chronią narządy płciowe kolejno trzy zapory: wargi sromowe większe, które zamykają z obu stron szparę sromu, wargi sromowe mniejsze i – u dziewicy – błona dziewicza.
+W postawie stojącej wzgórek łonowy prawie całkowicie zakrywa pozostałe części sromu. Przed tym, co mogłoby wniknąć z zewnątrz i zaszkodzić, narządy płciowe chronią kolejno trzy zapory: wargi sromowe większe, które zamykają z obu stron szparę sromu, wargi sromowe mniejsze i – u dziewicy – błona dziewicza.
 
 | Część sromu | Odpowiednik u mężczyzny |
 | wargi sromowe większe | moszna |
@@ -45,7 +45,7 @@ Tkanka podskórna warg ma charakter błony kurczliwej moszny: jest bogata we wł
 ## Wargi sromowe mniejsze (s. 388)
 **Wargi sromowe mniejsze** (*labia minora pudendi*) to dwa cienkie, różowoczerwone fałdy skórne. Obejmują z obu stron przedsionek pochwy i zwykle są ukryte między wargami większymi, od których w głębi oddziela je bruzda międzywargowa. Na kształt przypominają nieco koguci grzebień.
 
-Z tyłu wargi mniejsze łączą się – u kobiet, które nie rodziły, przeważnie delikatnym fałdzikiem zwanym **wędzidełkiem warg sromowych** (*frenulum labiorum pudendi*), który przy pierwszym porodzie zwykle się przedziera. Wędzidełko jest tylną granicą niewielkiego **dołu przedsionka pochwy** (*fossa vestibuli vaginae*), zwanego też dołem łódkowatym.
+U kobiet, które nie rodziły, wargi mniejsze przeważnie łączą się z tyłu, tworząc delikatny fałdzik – **wędzidełko warg sromowych** (*frenulum labiorum pudendi*), które przy pierwszym porodzie zwykle się przedziera. Wędzidełko jest tylną granicą niewielkiego **dołu przedsionka pochwy** (*fossa vestibuli vaginae*), zwanego też dołem łódkowatym.
 
 Z przodu każda warga dzieli się na dwa ramiona. **Ramiona boczne** obu warg zachodzą nad łechtaczkę i łączą się nad nią w fałd, który okrywa ją jak kapturek – **napletek łechtaczki** (*preputium clitoridis*). **Ramiona przyśrodkowe** zbiegają się na dolnej powierzchni łechtaczki, tuż pod jej wierzchołkiem, i tworzą **wędzidełko łechtaczki** (*frenulum clitoridis*).
 

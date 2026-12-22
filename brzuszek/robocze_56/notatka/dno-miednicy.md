@@ -5,9 +5,11 @@
 ## Dno miednicy i krocze (s. 395–396)
 **Dno miednicy** tworzą części miękkie, mięśniowo-powięziowe, które od dołu zamykają jamę miednicy. Z tyłu przebija je odbytnica, z przodu przewód moczowo-płciowy. Często nazywa się je kroczem w szerszym znaczeniu tego słowa.
 
+U człowieka, z powodu pionowej postawy, ciężar trzew spoczywa w znacznej części na dnie miednicy (u czworonogów cały ten ciężar dźwiga ściana brzucha). Miejsca, w których przechodzą przez nie cewka moczowa, pochwa i odbytnica, są punktami mniejszego oporu: mogą tam powstawać przepukliny, narządy mogą wypadać, a przy porodzie tkanki mogą pękać.
+
 Dno miednicy jest objęte kostno-więzadłową ramą dolnego otworu miednicy i tak jak on ma kształt rombu. Ograniczają je: spojenie łonowe z więzadłem łonowym łukowatym, gałęzie dolne kości łonowych, gałęzie kości kulszowych z guzami kulszowymi, więzadła krzyżowo-guzowe i wierzchołek kości guzicznej. Największa szerokość rombu leży między guzami kulszowymi, na **linii międzykulszowej**.
 
-Od strony skóry dnu miednicy odpowiada **okolica kroczowa** (*regio perinealis*). Linia międzykulszowa dzieli ją na część przednią – **okolicę moczowo-płciową** (*regio urogenitalis*), w której otwiera się przewód moczowo-płciowy – i tylną – **okolicę odbytową** (*regio analis*), w której leży odbyt. Okolica kroczowa graniczy z tyłu z okolicą krzyżową, z przodu z łonową, a z boków z pośladkową i z okolicą udową przyśrodkową, od której dzieli ją bruzda płciowo-udowa.
+Od strony skóry dnu miednicy odpowiada **okolica kroczowa** (*regio perinealis*). Linia międzykulszowa dzieli ją na część przednią – **okolicę moczowo-płciową** (*regio urogenitalis*), w której otwiera się przewód moczowo-płciowy – i tylną – **okolicę odbytową** (*regio analis*), w której leży odbyt. Okolica kroczowa graniczy z tyłu z okolicą krzyżową, z przodu z łonową, a z boków z pośladkową i z okolicą udową przyśrodkową, od której dzieli ją bruzda płciowo-udowa. Ta część okolicy moczowo-płciowej, która zawiera części płciowe zewnętrzne, to **okolica sromowa** (*regio pudendalis*).
 
 **Krocze** (*perineum*) w ścisłym znaczeniu jest pomostem z części miękkich między odbytem a częściami płciowymi zewnętrznymi. U kobiety jest krótkie (około 2,5 cm) i sięga od odbytu do tylnej granicy przedsionka pochwy; u mężczyzny ciągnie się od odbytu do nasady moszny. O jego powstaniu z dwóch połówek świadczy skórny **szew krocza** (*raphe perinei*), u mężczyzny będący przedłużeniem szwu moszny. Pod cienką, ciemną skórą krocza wyczuwa się u mężczyzny opuszkę prącia.
 
@@ -17,14 +19,14 @@ Dolny otwór miednicy zamykają mięśnie poprzecznie prążkowane, nazywane raz
 
 | Płyta | Położenie | Mięśnie |
 | przepona miedniczna (*diaphragma pelvis*) | większa; zamyka prawie całe wyjście miednicy | dźwigacz odbytu, mięsień guziczny |
-| przepona moczowo-płciowa (*diaphragma urogenitale*) | mniejsza; w trójkącie moczowo-płciowym, pod przednią częścią dźwigaczy | mięsień poprzeczny głęboki krocza, zwieracz cewki moczowej |
+| przepona moczowo-płciowa (*diaphragma urogenitale*) | mniejsza; w trójkącie moczowo-płciowym, pod przednią częścią dźwigaczy | mięsień poprzeczny głęboki krocza, zwieracz cewki moczowej; tylny brzeg wzmacnia mięsień poprzeczny powierzchowny krocza |
 
 >? Po co druga przepona? Przewód moczowo-płciowy przechodzi przez wrota dźwigacza i osłabia ścianę – to najsłabszy punkt dna miednicy. Właśnie tu, poniżej przepony miednicznej, przepona moczowo-płciowa stanowi drugie zamknięcie.
 
-Poza obiema przeponami do mięśni krocza należą: zwieracz zewnętrzny odbytu, mięsień poprzeczny powierzchowny krocza, mięsień opuszkowo-gąbczasty i mięsień kulszowo-jamisty.
+Poza mięśniami obu przepon do mięśni dna miednicy należą jeszcze: zwieracz zewnętrzny odbytu, mięsień opuszkowo-gąbczasty i mięsień kulszowo-jamisty.
 
-## Przepona miedniczna (s. 396–397, 398–403)
-**Przepona miedniczna** (*diaphragma pelvis*) składa się z dwóch par mięśni: większą, przednią jej część tworzy **dźwigacz odbytu**, mniejszą, tylną – **mięsień guziczny**. Nie jest płaska: ma postać obszernego, krótkiego lejka. Wąski wylot lejka – **rozwór odbytowy** (*hiatus analis*) – zwraca się ku dołowi i obejmuje kanał odbytowy; z zewnątrz otaczają go włókna zwieracza zewnętrznego odbytu.
+## Przepona miedniczna (s. 372, 396–403, 410)
+**Przepona miedniczna** (*diaphragma pelvis*), inaczej przepona miednicy, składa się z dwóch par mięśni: większą, przednią jej część tworzy **dźwigacz odbytu**, mniejszą, tylną – **mięsień guziczny**. Nie jest płaska: ma postać obszernego, krótkiego lejka. Wąski wylot lejka – **rozwór odbytowy** (*hiatus analis*) – zwraca się ku dołowi i obejmuje kanał odbytowy; z zewnątrz otaczają go włókna zwieracza zewnętrznego odbytu.
 @fig dno-miednicy | Przepona miedniczna (*diaphragma pelvis*) od góry: trzy części dźwigacza odbytu, mięsień guziczny i wrota dźwigacza z cewką moczową i pochwą.
 
 Przepona miedniczna nie zamyka dna miednicy w całości. W jej przedniej części, między wolnymi, przyśrodkowymi brzegami obu dźwigaczy – **ramionami dźwigacza** – pozostaje trójkątna przestrzeń, **wrota dźwigacza**. Leżą one między dolnymi gałęziami kości łonowych, a od przodu ogranicza je więzadło łonowe łukowate. Przez wrota przechodzi przewód moczowo-płciowy: u mężczyzny cewka moczowa, objęta tu jeszcze wierzchołkiem gruczołu krokowego, u kobiety cewka moczowa i pochwa. Inaczej niż odbytnica, przewód ten nie łączy się z przeponą włóknami mięśniowymi – tylko się o nią opiera.
@@ -52,10 +54,10 @@ Górna powierzchnia dźwigacza, pokryta powięzią górną przepony miednicznej,
 ### Mięsień guziczny
 **Mięsień guziczny** (*m. coccygeus*) jest parzysty, trójkątny i często szczątkowy. Leży ku tyłowi od dźwigacza odbytu, na przedniej powierzchni więzadła krzyżowo-kolcowego. Zaczyna się na kolcu kulszowym, a kończy na brzegu bocznym dolnych kręgów krzyżowych i górnych guzicznych.
 
->? Dlaczego mięsień guziczny jest tak słaby? W pionowej postawie ciała zastąpiło go w dużej mierze więzadło krzyżowo-kolcowe: mocniej łączy kość krzyżową z miedniczną i biernie dźwiga ciężar, a więc odciąża mięsień.
+>? Dlaczego mięsień guziczny jest tak słaby? W pionowej postawie ciała połączenie kości krzyżowej z miedniczną jest znacznie mocniejsze niż u czworonogów, a mięsień w dużej mierze zastąpiło więzadło krzyżowo-kolcowe, które biernie dźwiga ciężar i odciąża mięśnie.
 
 ### Zwieracz zewnętrzny odbytu
-**Zwieracz zewnętrzny odbytu** (*m. sphincter ani externus*) jest nieparzystym, owalnym, grubym (8–10 mm) pierścieniem mięśniówki prążkowanej, który na wysokości 2–3 cm obejmuje od zewnątrz kanał odbytowy: gładki zwieracz wewnętrzny i dolny koniec lejka dźwigacza, wsunięty między oba zwieracze.
+**Zwieracz zewnętrzny odbytu** (*m. sphincter ani externus*) jest nieparzystym, owalnym, grubym (8–10 mm) mięśniem prążkowanym. Jak pierścień wysokości około 2–3 cm obejmuje od zewnątrz kanał odbytowy: gładki zwieracz wewnętrzny oraz dolny koniec lejka dźwigacza, wsunięty między oba zwieracze. Zalicza się go do mięśniówki końca cewy jelitowej, a nie do samej przepony.
 
 Od dołu ku górze ma trzy części:
 
@@ -70,11 +72,11 @@ Przepona miedniczna dźwiga trzewa miednicy. Dźwigacz odbytu podtrzymuje odbytn
 
 Kurcząc się, dźwigacz unosi przeponę razem z odbytem, a jego lejek się skraca. Mięsień łonowo-guziczny pociąga przy tym tylną ścianę odbytnicy do przodu i silnie przyciska ją do przedniej, tak że światło odbytnicy zwęża się w szparę poprzeczną.
 
-Dźwigacz odbytu bierze też udział w tłoczni brzusznej, bo działa ona w pełni tylko wtedy, gdy dno miednicy jest usztywnione. Wyjątkiem jest oddawanie stolca: dźwigacz w zasadzie się wtedy rozluźnia i poddaje uciskowi mięśni brzucha.
+Dźwigacz odbytu bierze też udział w tłoczni brzusznej: działa ona w pełni tylko wtedy, gdy dno miednicy jest usztywnione. Wyjątkiem jest oddawanie stolca: dźwigacz w zasadzie się wtedy rozluźnia i poddaje uciskowi mięśni brzucha.
 
 Mięsień guziczny pociąga wierzchołek kości guzicznej w swoją stronę, ale słabo; jego rola jest głównie statyczna.
 
-### Tętnice mięśni przepony
+### Tętnice mięśni przepony i zwieracza
 Wszystkie pochodzą bezpośrednio lub pośrednio od tętnicy biodrowej wewnętrznej.
 
 - **Dźwigacz odbytu** – tętnica sromowa wewnętrzna i tętnica pęcherzowa dolna.
@@ -86,7 +88,7 @@ Wszystkie pochodzą bezpośrednio lub pośrednio od tętnicy biodrowej wewnętrz
 
 Leży poniżej przedniej części obu dźwigaczy odbytu i łączy poprzecznie dolne gałęzie kości łonowych oraz gałęzie kości kulszowych, wypełniając **trójkąt moczowo-płciowy** (*trigonum urogenitale*). Zamyka więc od dołu wrota dźwigacza. Jej tylny brzeg leży mniej więcej na linii międzykulszowej, na granicy okolicy moczowo-płciowej i odbytowej. Wzdłuż brzegu przedniego biegnie **więzadło poprzeczne krocza** (*lig. transversum perinei*) – mocny powrózek między obiema kośćmi łonowymi; między nim a więzadłem łonowym łukowatym pozostaje szczelina dla żyły grzbietowej prącia lub łechtaczki.
 
-Obie powierzchnie przepony pokrywają powięzie – górna i dolna powięź przepony moczowo-płciowej. Zrastają się one ze sobą na brzegu przednim, gdzie tworzą więzadło poprzeczne krocza, i na brzegu tylnym. Z powięzią dolną zrasta się opuszka prącia.
+Obie powierzchnie przepony pokrywają powięzie – górna i dolna powięź przepony moczowo-płciowej. Zrastają się one ze sobą na brzegu przednim, gdzie tworzą więzadło poprzeczne krocza, i na brzegu tylnym. W powięź górną wnika nieco wierzchołek gruczołu krokowego, z dolną zrasta się opuszka prącia, a z boków przylegają do niej odnogi prącia lub łechtaczki. Poza mięśniami prążkowanymi przepona zawiera liczne wiązki mięśniówki gładkiej, pochodzące ze ściany przewodu moczowo-płciowego.
 
 ### Mięśnie przepony
 **Mięsień poprzeczny głęboki krocza** (*m. transversus perinei profundus*) jest głównym podłożem przepony; zajmuje jej część tylną. Jego prążkowane włókna biegną poprzecznie od gałęzi kości kulszowej i gałęzi dolnej kości łonowej jednej strony do tych samych gałęzi strony przeciwnej; część dochodzi do środka ścięgnistego krocza. Mięsień ustala cewkę moczową w przeponie i utrzymuje w położeniu środek ścięgnisty krocza. U mężczyzny leżą w nim gruczoły opuszkowo-cewkowe; u kobiety jest słabszy i przykrywa od góry gruczoły przedsionkowe większe.
@@ -104,26 +106,35 @@ Po przecięciu środka ścięgnistego krocza można od dołu wniknąć do tkanki
 ### Co przebija przeponę
 Przez **rozwór moczowo-płciowy** (*hiatus urogenitalis*) przepony przechodzi u mężczyzny tylko wąska cewka moczowa, u kobiety – cewka, a przez osobny otwór także obszerna pochwa. Dlatego przepona moczowo-płciowa jest u mężczyzny mocniejsza, a u kobiety luźniejsza i mniej odporna.
 
-- ~ Główka rodzącego się płodu silnie rozciąga słabe mięśnie przepony moczowo-płciowej; zmniejsza to jej odporność i sprzyja wypadaniu pochwy i macicy (*prolapsus vaginae*, *prolapsus uteri*).
+- ~ U kobiety mięsień poprzeczny głęboki krocza jest słaby i przenikają go ścięgniste pasma; główka rodzącego się płodu silnie go rozciąga, przez co przepona moczowo-płciowa traci odporność i łatwiej o wypadnięcie macicy (*prolapsus uteri*).
 
 ## Mięśnie części płciowych zewnętrznych (s. 405–408, 426)
 ### Mięsień opuszkowo-gąbczasty
 **Mięsień opuszkowo-gąbczasty** (*m. bulbospongiosus*) wykazuje największe różnice płciowe.
 
-U mężczyzny jest nieparzysty i obejmuje opuszkę oraz korzeń prącia. Zaczyna się w środku ścięgnistym krocza, na pośrodkowym szwie ścięgnistym na opuszce prącia i w zwieraczu zewnętrznym odbytu. Jego warstwa głęboka otacza ciało gąbczaste prącia i działa wprost na cewkę; warstwa powierzchowna obejmuje cały korzeń prącia i kończy się po stronie grzbietowej w powięzi głębokiej prącia (według streszczenia, s. 426, mięsień kończy się w błonie białawej ciała gąbczastego i ciał jamistych). Kurcząc się, mięsień wydala nasienie z cewki, a uciskając tylne części prącia wspomaga wzwód.
+U mężczyzny jest nieparzysty i obejmuje opuszkę oraz korzeń prącia. Zaczyna się w środku ścięgnistym krocza, na pośrodkowym szwie ścięgnistym na tylnym obwodzie opuszki prącia i w zwieraczu zewnętrznym odbytu. Jego warstwa głęboka otacza ciało gąbczaste prącia i działa wprost na cewkę; warstwa powierzchowna obejmuje cały korzeń prącia i kończy się po stronie grzbietowej w powięzi głębokiej prącia (według streszczenia, s. 426, mięsień kończy się w błonie białawej ciała gąbczastego i ciał jamistych). Kurcząc się, mięsień wydala nasienie z cewki, a uciskając tylne części prącia wspomaga wzwód.
 
-U kobiety mięsień jest podzielony na dwie symetryczne połowy, które obejmują przedsionek pochwy. Zaczyna się w środku ścięgnistym krocza i w przedłużeniu zwieracza zewnętrznego odbytu, przylega z zewnątrz do opuszki przedsionka i do gruczołu przedsionkowego większego, a kończy się na łechtaczce. Zwiera ujście pochwy, choć słabo, i przyspiesza wydzielanie gruczołów przedsionkowych większych.
+U kobiety mięsień jest podzielony na dwie symetryczne połowy, które obejmują przedsionek pochwy i łączą się szwem tylko z przodu (za łechtaczką) i z tyłu (w środku ścięgnistym krocza). Zaczyna się w środku ścięgnistym krocza i w przedłużeniu zwieracza zewnętrznego odbytu, przylega z zewnątrz do opuszki przedsionka i do gruczołu przedsionkowego większego, a kończy się na łechtaczce. Zwiera ujście pochwy, choć słabo, i przyspiesza wydzielanie gruczołów przedsionkowych większych.
 
 ### Mięsień kulszowo-jamisty
 **Mięsień kulszowo-jamisty** (*m. ischiocavernosus*) jest parzysty; zaczyna się na przyśrodkowej powierzchni guza kulszowego i na więzadle krzyżowo-guzowym i biegnie wzdłuż odnogi prącia lub łechtaczki, którą pokrywa. U mężczyzny kończy się w błonie białawej ciała jamistego prącia, u kobiety, słabiej rozwinięty, na łechtaczce. Uciska odnogi i wypycha z nich krew do przodu, wspomaga więc wzwód; główną rolę odgrywa jednak w nim budowa jamista narządu, a nie praca mięśni.
 
-## Podział jamy miednicy (s. 409–411, 419–420, 426)
-Obie płyty mięśniowe, a zwłaszcza dźwigacz odbytu, dzielą jamę miednicy na dwie części. **Część nadprzeponowa** zawiera narządy miednicy małej; leży pod otrzewną. **Część podprzeponowa** narządów nie zawiera: wypełnia ją tkanka łączna i tłuszczowa, która łączy się z podskórną podściółką tłuszczową. Jej prawą i lewą połowę, rozdzielone lejkiem dźwigacza odbytu, stanowią doły kulszowo-odbytnicze.
+## Podział jamy miednicy (s. 409–411, 418–420, 426)
+Obie płyty mięśniowe, a zwłaszcza dźwigacz odbytu, dzielą jamę miednicy na dwie części. **Część nadprzeponowa** zawiera narządy miednicy małej; od góry ogranicza ją otrzewna – to przestrzeń podotrzewnowa miednicy. **Część podprzeponowa** narządów nie zawiera: wypełnia ją tkanka łączna i tłuszczowa, która łączy się z podskórną podściółką tłuszczową. Jej prawą i lewą połowę, rozdzielone lejkiem dźwigacza odbytu, stanowią doły kulszowo-odbytnicze.
 
 Dno miednicy odciążają napięcie powłok brzusznych i ssące działanie płuc; rozluźnione powłoki brzuszne zwiększają ciśnienie, jakie musi ono dźwigać.
 
 - ~ Podczas porodu mięśnie i powięzie dna miednicy nie tylko rozciągają się na boki, ale też wydłużają się cewkowato na zewnątrz i przedłużają kanał rodny. Zbyt szybkie i silne rozciąganie grozi pęknięciem krocza.
 - ~ Miejsca zmniejszonej oporności to przede wszystkim rozwór odbytowy, przez który może wypaść odbytnica, i rozwór moczowo-płciowy, przez który u kobiety może wypaść pochwa, a nieraz także pęcherz i macica. Przepukliny miedniczne mogą też wychodzić przez kanał zasłonowy, przez otwór nadgruszkowaty i przez szczelinę między dźwigaczem odbytu a mięśniem guzicznym.
+
+### Połączenia w ścianie miednicy
+Poza rozworami w obu przeponach (odbytowym i moczowo-płciowym) ściana miednicy ma otwory, które łączą jej jamę z sąsiednimi okolicami.
+
+- **Otwór kulszowy większy** (*foramen ischiadicum majus*) – od góry ogranicza go wcięcie kulszowe większe, od dołu więzadło krzyżowo-kolcowe; leży powyżej przepony miednicznej i prowadzi do okolicy pośladkowej. Mięsień gruszkowaty dzieli go na otwór **nadgruszkowaty** (naczynia pośladkowe górne) i **podgruszkowaty** (naczynia pośladkowe dolne, naczynia sromowe wewnętrzne i nerwy ze splotu krzyżowego).
+- **Otwór kulszowy mniejszy** (*foramen ischiadicum minus*) – między więzadłem krzyżowo-kolcowym, więzadłem krzyżowo-guzowym i wcięciem kulszowym mniejszym; leży poniżej przepony miednicznej. Wychodzi przez niego zasłaniacz wewnętrzny, a z okolicy pośladkowej wchodzą naczynia sromowe wewnętrzne i nerw sromowy do kanału sromowego.
+- **Kanał zasłonowy** (*canalis obturatorius*) – w ścianie bocznej poniżej kresy granicznej; jest to część otworu zasłonionego niezamknięta błoną zasłonową ani zasłaniaczami. Biegną nim naczynia i nerw zasłonowy na kończynę dolną, między mięśnie przywodzące.
+- **Otwory krzyżowe miedniczne** (*foramina sacralia pelvina*) – w ścianie tylnej cztery takie otwory oraz otwór krzyżowo-guziczny, czyli piąty otwór krzyżowy; przechodzą przez nie naczynia i nerwy.
+- **Otwór dla żyły grzbietowej prącia lub łechtaczki** – tuż pod spojeniem łonowym, między więzadłem łonowym łukowatym a więzadłem poprzecznym krocza; żyła idzie przez niego głównie do splotu żylnego za dolną częścią spojenia.
 
 ## Dół kulszowo-odbytniczy i kanał sromowy (s. 411–412)
 **Dół kulszowo-odbytniczy** (*fossa ischiorectalis*) jest przestrzenią parzystą. Na przekroju czołowym ma kształt trójkąta, zwróconego wierzchołkiem ku górze, a podstawą ku dołowi.
@@ -157,37 +168,38 @@ Powięź pokrywa ścianę miednicy, jej narządy oraz obie przepony od góry i o
 
 - **Powięź zasłonowa** (*fascia obturatoria*) – mocna blaszka na przyśrodkowej powierzchni zasłaniacza wewnętrznego. Jej wzmocnione pasmo jest łukiem ścięgnistym dźwigacza odbytu; poniżej łuku tworzy boczną ścianę dołu kulszowo-odbytniczego.
 - **Powięź miedniczna ścienna** (*fascia pelvis parietalis*) – wyściela kości, mięsień gruszkowaty i zasłaniacz wewnętrzny, na którym zlepia się z powięzią zasłonową. Sięga do łuku ścięgnistego dźwigacza odbytu.
-- **Powięź miedniczna trzewna** (*fascia pelvis visceralis*) – powleka pęcherz moczowy, pęcherzyki nasienne, górną część pochwy i odbytnicę, zlewając się z ich błoną zewnętrzną; u mężczyzny wytwarza powięź sterczu. Umocowuje narządy i utrudnia szerzenie się zapaleń.
+- **Powięź miedniczna trzewna** (*fascia pelvis visceralis*) – powleka pęcherz moczowy, pęcherzyki nasienne, górną część pochwy i odbytnicę, zlewając się z ich błoną zewnętrzną; u mężczyzny wytwarza powięź sterczu, a u kobiety obejmuje pozostałą część pochwy i cewkę moczową. Umocowuje narządy i utrudnia szerzenie się zapaleń.
 
-Powięź trzewna zaczyna się **łukiem ścięgnistym powięzi miednicznej** (*arcus tendineus fasciae pelvis*). Biegnie on od dolnego odcinka spojenia łonowego do kolca kulszowego, nieco poniżej łuku ścięgnistego dźwigacza odbytu – nie należy ich mylić. Przednie odcinki tego łuku stanowią u mężczyzny więzadła łonowo-sterczowe, u kobiety więzadła łonowo-pęcherzowe.
+Powięź trzewna zaczyna się **łukiem ścięgnistym powięzi miednicznej** (*arcus tendineus fasciae pelvis*). Biegnie on od dolnego odcinka spojenia łonowego do kolca kulszowego, nieco poniżej łuku ścięgnistego dźwigacza odbytu – nie należy ich mylić. Przednie odcinki tego łuku stanowią u mężczyzny więzadła łonowo-sterczowe, u kobiety więzadła łonowo-pęcherzowe; zawierają one mięśniówkę gładką (mięsień łonowo-sterczowy lub łonowo-pęcherzowy).
 
 ### Powięzie przepon i krocza
 **Powięzie przepony miednicznej**, górna i dolna, zaczynają się na łuku ścięgnistym dźwigacza odbytu; łuk jest więc granicą między nimi a powięzią miedniczną ścienną. Górna pokrywa dźwigacz odbytu i mięsień guziczny. Dolna, cienka, powleka dolną powierzchnię dźwigacza i tworzy przyśrodkową ścianę dołu kulszowo-odbytniczego.
 
-Między powięziami przepony moczowo-płciowej leży **przestrzeń głęboka krocza** (*spatium perinei profundum*). Wypełniają ją oba mięśnie przepony, a biegną przez nią cewka moczowa, u kobiety także pochwa, oraz naczynia sromowe wewnętrzne; u mężczyzny zawiera ponadto gruczoły opuszkowo-cewkowe.
+Między powięziami przepony moczowo-płciowej leży **przestrzeń głęboka krocza** (*spatium perinei profundum*). Wypełniają ją oba mięśnie przepony, a biegną przez nią cewka moczowa, u kobiety także pochwa, oraz naczynia sromowe wewnętrzne; u mężczyzny zawiera ponadto gruczoły opuszkowo-cewkowe, a u kobiety wnika w nią od dołu tylko niewielka, górna część gruczołów przedsionkowych większych.
 
-**Powięź powierzchowna krocza** (*fascia superficialis perinei*) przyczepia się z tyłu do tylnego brzegu przepony moczowo-płciowej, a bocznie do gałęzi dolnych kości łonowych i kulszowych. Pokrywa od dołu mięsień poprzeczny powierzchowny krocza, mięsień opuszkowo-gąbczasty i mięśnie kulszowo-jamiste, a z przodu przechodzi w powięź głęboką prącia lub łechtaczki. Między nią a powięzią dolną przepony moczowo-płciowej leży **przestrzeń powierzchowna krocza** (*spatium perinei superficiale*).
+**Powięź powierzchowna krocza** (*fascia superficialis perinei*) przyczepia się z tyłu do tylnego brzegu przepony moczowo-płciowej, a bocznie do gałęzi dolnych kości łonowych i kulszowych. Pokrywa od dołu mięsień poprzeczny powierzchowny krocza, mięsień opuszkowo-gąbczasty i mięśnie kulszowo-jamiste, a z przodu przechodzi w powięź głęboką prącia lub łechtaczki. Między nią a powięzią dolną przepony moczowo-płciowej leży **przestrzeń powierzchowna krocza** (*spatium perinei superficiale*), obustronnie między opuszką prącia (lub przedsionka) a odnogą prącia (lub łechtaczki).
 
 >? Dlaczego zapalenie gruczołu przedsionkowego większego albo opuszkowo-cewkowego nie szerzy się do dołu kulszowo-odbytniczego? Przestrzeń powierzchowna krocza jest zamknięta z tyłu i po bokach, a otwarta tylko do przodu, więc proces idzie w kierunku ściany brzucha.
 
 ## Tkanka łączna miednicy małej (s. 420–423, 427)
 Pęcherz, odbytnica i macica silnie zmieniają kształt i wielkość, a tkanka łączna, która je otacza, na to pozwala. Tkanka wiotka wypełnia przestrzenie między narządami, bardziej zbita tworzy płytę naczyniowo-nerwową i więzadła narządów.
 
-**Płyta naczyniowo-nerwowa** biegnie od bocznej ściany miednicy przyśrodkowo do narządów i doprowadza do nich naczynia i nerwy. Od wspólnej nasady przy ścianie odchodzą wypustki: przednia do pęcherza, tylna do odbytnicy, a u kobiety także środkowa do macicy i pochwy. Wypustka środkowa jest podłożem więzadła szerokiego macicy, a jej wzmocniona część u podstawy tego więzadła to więzadło podstawowe macicy.
+**Płyta naczyniowo-nerwowa** biegnie od bocznej ściany miednicy przyśrodkowo do narządów i doprowadza do nich naczynia i nerwy. Od wspólnej nasady przy ścianie odchodzą wypustki: przednia do pęcherza, tylna do odbytnicy, a u kobiety także środkowa do macicy i pochwy. Wypustka środkowa jest podłożem więzadła szerokiego macicy, a jej wzmocniona część u podstawy tego więzadła to więzadło podstawowe macicy. Tkankę wypustek nazywa się od narządu: przypęcherzowa (*paracystium*), przyodbytnicza (*paraproctium*), przymaciczna (*parametrium*) i przypochwowa (*parakolpium*). Główna masa naczyń płyty pochodzi od naczyń biodrowych wewnętrznych. Od góry, z przestrzeni zaotrzewnowej, przenikają przez nią moczowód, nasieniowód i naczynia jajnikowe, a przez podstawę więzadła szerokiego także więzadło obłe macicy.
 
 Przestrzenie wypełnione tkanką wiotką:
 
 - **przestrzeń przypęcherzowa** (*spatium paravesicale*), parzysta – z przodu i bocznie, między ścianą miednicy a pęcherzem; prawą i lewą łączy przestrzeń załonowa;
 - **przestrzeń przyodbytnicza** (*spatium pararectale*), parzysta – z tyłu i bocznie, między ścianą miednicy a odbytnicą; prawą i lewą łączy przestrzeń zaodbytnicza;
-- **przestrzeń odbytniczo-pęcherzowa** (*spatium rectovesicale*) u mężczyzny, nieparzysta – między odbytnicą a pęcherzem i sterczem; u kobiety odpowiada jej **przestrzeń odbytniczo-pochwowa** (*spatium rectovaginale*), a dodatkową, wąską przestrzeń pęcherzowo-maciczną ma ona między pęcherzem a macicą i pochwą.
+- **przestrzeń odbytniczo-pęcherzowa** (*spatium rectovesicale*) u mężczyzny, nieparzysta – między odbytnicą a pęcherzem i sterczem; u kobiety odpowiada jej **przestrzeń odbytniczo-pochwowa** (*spatium rectovaginale*), a dodatkową, wąską przestrzeń pęcherzowo-maciczną ma ona między pęcherzem a macicą i pochwą (w streszczeniu, s. 427, i na ryc. 209 Bochenek nazywa ją pęcherzowo-pochwową, *spatium vesicovaginale*).
 
 ## Naczynia dna miednicy (s. 405, 423–424)
-Dno miednicy zaopatruje **tętnica sromowa wewnętrzna** (*a. pudenda interna*), gałąź tętnicy biodrowej wewnętrznej. Wychodzi z miednicy przez otwór kulszowy większy, poniżej mięśnia gruszkowatego, owija się dokoła kolca kulszowego i przez otwór kulszowy mniejszy wraca na dno miednicy. Biegnie najpierw w kanale sromowym, potem do przodu w obrębie przepony moczowo-płciowej. Opuszcza ją za więzadłem poprzecznym krocza i przechodzi w tętnicę grzbietową prącia lub łechtaczki.
+Dno miednicy zaopatruje **tętnica sromowa wewnętrzna** (*a. pudenda interna*), gałąź tętnicy biodrowej wewnętrznej. Wychodzi z miednicy przez otwór kulszowy większy, poniżej mięśnia gruszkowatego, owija się dokoła kolca kulszowego i przez otwór kulszowy mniejszy wraca na dno miednicy. Biegnie najpierw w kanale sromowym, potem do przodu w obrębie przepony moczowo-płciowej. Opuszcza ją za więzadłem poprzecznym krocza i, dochodząc do więzadła łonowego łukowatego, przechodzi w tętnicę grzbietową prącia lub łechtaczki.
 
 - **Tętnica odbytnicza dolna** (*a. rectalis inferior*) odchodzi w kanale sromowym i przez dół kulszowo-odbytniczy biegnie do odbytu.
 - **Tętnica kroczowa** (*a. perinealis*) odchodzi na tylnym brzegu przepony moczowo-płciowej; zaopatruje mięśnie prącia lub łechtaczki, a gałęziami mosznowymi albo wargowymi tylnymi – mosznę albo wargi sromowe.
-- **Tętnica opuszki prącia** albo **tętnica opuszki przedsionka** zaopatruje także oba mięśnie poprzeczne krocza.
+- **Tętnica opuszki prącia** albo **tętnica opuszki przedsionka** zaopatruje oba mięśnie poprzeczne krocza, a głęboki także tętnica grzbietowa prącia lub łechtaczki.
+- **Zwieracz cewki moczowej** – u mężczyzny gałązki tętnic zaopatrujących gruczoł krokowy.
 
 Tętnicy towarzyszą w obrębie krocza dwie żyły. Przed wejściem do miednicy małej łączą się one w jedną **żyłę sromową wewnętrzną**.
 
->> Dno miednicy zamykają dwie płyty. Przepona miedniczna: dźwigacz odbytu (część łonowo-guziczna z mięśniem łonowo-odbytniczym i część biodrowo-guziczna; początek m.in. na łuku ścięgnistym, koniec przy kanale odbytowym, w środku ścięgnistym krocza i na kości guzicznej) oraz mięsień guziczny; między ramionami dźwigaczy zostają wrota dźwigacza. Przepona moczowo-płciowa: mięsień poprzeczny głęboki krocza i zwieracz cewki moczowej; przebija ją cewka, a u kobiety także pochwa. Do mięśni krocza należą jeszcze: zwieracz zewnętrzny odbytu, mięsień poprzeczny powierzchowny krocza, opuszkowo-gąbczasty i kulszowo-jamisty. Pod dźwigaczem, między nim a ścianą miednicy, leżą doły kulszowo-odbytnicze; w ich bocznej ścianie biegnie kanał sromowy z naczyniami sromowymi wewnętrznymi i nerwem sromowym.
+>> Dno miednicy zamykają dwie płyty. Przepona miedniczna: dźwigacz odbytu (część łonowo-guziczna z mięśniem łonowo-odbytniczym i część biodrowo-guziczna; początek m.in. na łuku ścięgnistym, koniec przy kanale odbytowym, w środku ścięgnistym krocza i na kości guzicznej) oraz mięsień guziczny; między ramionami dźwigaczy zostają wrota dźwigacza. Przepona moczowo-płciowa: mięsień poprzeczny głęboki krocza i zwieracz cewki moczowej; przebija ją cewka, a u kobiety także pochwa. Tylny brzeg przepony moczowo-płciowej wzmacnia mięsień poprzeczny powierzchowny krocza. Do mięśni dna miednicy należą jeszcze: zwieracz zewnętrzny odbytu, opuszkowo-gąbczasty i kulszowo-jamisty. Pod dźwigaczem, między nim a ścianą miednicy, leżą doły kulszowo-odbytnicze; w ich bocznej ścianie biegnie kanał sromowy z naczyniami sromowymi wewnętrznymi i nerwem sromowym.
