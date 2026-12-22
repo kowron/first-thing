@@ -34,6 +34,21 @@ można mu wybrać w `src/wzory/katalog.ts` (`MATERIALY`): podaje się prostokąt
 podpisów i miejsce, z którego składa się rozeta. `npm test` sprawdzi, czy wzór nie zahacza
 o podpisy.
 
+### Wersje bez podpisów i miniatury
+
+Obok `public/preparaty/` leżą dwa katalogi z tymi samymi ścieżkami `<id>/<n>.jpg`:
+
+- `public/preparaty-pytania/` — zdjęcia, na których zamalowano tekst podpisów zdradzających
+  odpowiedź (same wnętrza białych pól; linie i tkanka są bez zmian, wymiary też). Widać je
+  w pytaniu, na przodzie fiszki i w Atlasie przy „Ukryj nazwy”. Ma je 82 ze 100 zdjęć, reszta nie
+  ma takich podpisów; lista jest w `src/dane/wersje.ts`.
+- `public/preparaty-mini/` — wszystkie zdjęcia pomniejszone do 480 px na dłuższym boku
+  (JPEG, jakość ok. 80), z podpisami. Używane tam, gdzie zdjęcie jest małe.
+
+Oba powstały z oryginałów zwykłą obróbką obrazu, poza aplikacją. Do nowego zdjęcia zrób miniaturę,
+a jeśli podpis na nim zdradza nazwę, także wersję zamalowaną, i dopisz jej numer w `wersje.ts`.
+Bez tych plików wszystko działa: pokazuje się oryginał.
+
 Jeśli pliku obrazu brakuje (albo nie da się go wczytać), aplikacja pokazuje w jego
 miejscu pusty stan „Miejsce na zdjęcie preparatu” — nic się nie psuje.
 
@@ -101,7 +116,8 @@ Licencja wymaga podania autorów i zaznaczenia zmian. Robi to notka „Skąd są
 (`src/ekrany/Atlas.tsx`) i podpis pod zdjęciem (`NAZWY_ZRODEL` w `src/dane/typy.ts`): nie
 usuwaj ich, a zdjęciom z innego źródła dodaj własny podpis w obu miejscach.
 
-Obrazy preparatów są trzymane poza repozytorium (`public/preparaty/*/` jest w `.gitignore`),
+Obrazy preparatów są trzymane poza repozytorium (`public/preparaty/*/`,
+`public/preparaty-pytania/` i `public/preparaty-mini/` są w `.gitignore`),
 dopóki nie zapadnie decyzja w sprawie praw do nich. Po świeżym `git clone` zdjęć więc nie
 ma i aplikacja pokazuje pusty stan — pliki trzeba położyć w `public/preparaty/<id>/`
 (oczekiwane ścieżki są wypisane w `src/dane/preparaty.ts`).

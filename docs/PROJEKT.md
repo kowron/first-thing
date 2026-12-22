@@ -171,7 +171,9 @@ pytanie i odpowiedzi. Tablet w pionie i telefon: zdjęcie na całą szerokość,
   wchodzi przez kalejdoskop (`FalaOtwarcia`): przez chwilę widać tylko wzór.
   Powiększanie: kółko myszy / uszczypnięcie / przyciski + i −, „dopasuj”; przeciąganie
   przesuwa; dwuklik = powiększ ×2. Podpis źródła jest **ukryty do czasu odpowiedzi**
-  („Źródło zdjęcia zobaczysz po odpowiedzi.”).
+  („Źródło zdjęcia zobaczysz po odpowiedzi.”). Tak samo podpisy na zdjęciu: w pytaniu widać wersję
+  bez tych, które zdradzają odpowiedź, a po odpowiedzi oryginał nakłada się na nią w tym samym
+  miejscu i powiększeniu (zob. 6.1).
 - Pytanie: „Co to za preparat?”.
 - Tryb „Wybór z 4”: cztery duże przyciski w jednej kolumnie, każdy z numerem klawisza.
   Klawisze 1–4 lub A–D wybierają odpowiedź.
@@ -201,7 +203,7 @@ powtórki”: duże zdjęcie, „Twoja odpowiedź” (przekreślona), poprawna n
 
 Wyszukiwarka (nazwa albo narząd), przełącznik **„Ukryj nazwy”** (wtedy nazwy znikają,
 wyszukiwanie jest wyłączone, a kliknięcie zdjęcia odsłania nazwę — samodzielna powtórka;
-wybór zapamiętuje przeglądarka), filtr ćwiczeń („Wszystkie”, 1–8). Filtr grup tkanek pokazuje
+wybór zapamiętuje przeglądarka; zakryte zdjęcie nie ma też zdradzających podpisów), filtr ćwiczeń („Wszystkie”, 1–8). Filtr grup tkanek pokazuje
 się tylko wtedy, gdy grupy w danych różnią się od tytułów ćwiczeń — w obecnych danych są takie
 same, więc go nie ma. Sekcje według ćwiczeń jako mozaika: jeden duży kadr w proporcjach zdjęcia
 (podpisy się nie ucinają), obok i pod nim mniejsze; przy każdym nazwa, „Narząd: …”, miernik
@@ -294,7 +296,7 @@ Ten sam widok (`FiszkiRozdzial`), zwykła strona z nawigacją:
 - Karta z pytaniem: przód biały, w rogach numer rozdziału i jego szkiełko (dolny obrócony), temat,
   znacznik „Kliniczne”, pytanie. Tył: ramka z wzoru tej jednej karty i białe okno: pytanie małym
   pismem, pod nim odpowiedź; wyróżnione słowa w barwniku rozdziału. Wiersze „– …” są listą.
-- Karta ze zdjęciem: przód — całe zdjęcie; tył — to samo zdjęcie, nazwa, „Narząd: …” i ćwiczenie.
+- Karta ze zdjęciem: przód — całe zdjęcie bez zdradzających podpisów; tył — to samo zdjęcie z podpisami, nazwa, „Narząd: …” i ćwiczenie.
 - Karta rośnie razem z odpowiedzią; na telefonie przewija się strona, a przyciski zostają na dole.
 - Pod kartą widać resztę talii, po bokach (od 1160 px) dwa stosy: „Wrócą” i „Umiem”. Karta
   odlatuje na swój stos; na jego wierzchu leży rewers ostatniej karty.
@@ -344,6 +346,11 @@ Ten sam widok (`FiszkiRozdzial`), zwykła strona z nawigacją:
 - `src/dane/preparaty.ts` — lista preparatów (typowana, typy w `src/dane/typy.ts`).
 - `src/dane/fiszki.ts` — metadane fiszek z pytaniami; `src/dane/fiszki-karty.ts` — karty (generowane; zob. 5.4).
 - `public/preparaty/<id>/<plik>` — obrazy (JPEG lub WebP, dłuższy bok do ok. 1800 px).
+- `public/preparaty-pytania/<id>/<plik>` — wersje do pytania: ten sam obraz z zamalowanym tekstem
+  podpisów, które zdradzają odpowiedź. `public/preparaty-mini/<id>/<plik>` — miniatury oryginałów
+  (dłuższy bok 480 px). Oba katalogi zrobiono z `public/preparaty/` poza aplikacją i tak samo jak on
+  nie są w repozytorium. Lista wersji do pytania i adresy: `src/dane/wersje.ts`. Gdy pliku brakuje,
+  widać oryginał.
 - `src/logika/` — reguły gry i postęp rozpoznawania; `src/fiszki/` — talie i postęp fiszek;
   `src/wzory/` — silnik i katalog wzorów (zob. 3).
 - `README.md` — krótka instrukcja po polsku: jak uruchomić, jak dodać preparat i jak zaimportować fiszki.
