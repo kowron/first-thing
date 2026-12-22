@@ -7,7 +7,7 @@ import type { Ustawienia } from '../logika/ustawienia';
 /** „1, 3 i 5”. */
 export function wyliczenie(elementy: (string | number)[]): string {
   const t = elementy.map(String);
-  return t.length <= 1 ? (t[0] ?? '') : `${t.slice(0, -1).join(', ')} i ${t[t.length - 1]}`;
+  return t.length <= 1 ? (t[0] ?? '') : `${t.slice(0, -1).join(', ')}\u00a0i\u00a0${t[t.length - 1]}`;
 }
 
 /** Zajęcia wybrane w ustawieniach, które naprawdę istnieją. */

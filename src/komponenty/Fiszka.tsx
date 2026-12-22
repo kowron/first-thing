@@ -1,76 +1,99 @@
+import type { CSSProperties } from 'react';
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { tekstHtml } from '../fiszki/html';
-import type { Karta } from '../fiszki/talie';
+import { napisTalii } from '../fiszki/opis';
+import type { Karta, Talia } from '../fiszki/talie';
+import { barwaTalii, wzorKarty, wzorTalii } from '../wzory/katalog';
+import { Szkielko } from '../wzory/Szkielko';
+import { Wzor } from '../wzory/Wzor';
 import { Narzad } from './Narzad';
 import { TekstOdpowiedzi, TekstWiersza } from './TekstKarty';
 import { sierotki } from './typografia';
 import { ZdjeciePreparatu } from './ZdjeciePreparatu';
+import './Fiszka.css';
 
 type Props = {
   karta: Karta;
+  /** Talia, z której jest karta: daje numer w rogu, barwnik i wzór na rewersie. */
+  talia: Talia;
   odwrocona: boolean;
   /** Kliknięcie w kartę odwraca ją (skrót dla myszy i dotyku; klawiatura ma przycisk i spację). */
   onOdwroc: () => void;
-  /** Kierunek wyjścia po oznaczeniu: w prawo „umiem”, w lewo „jeszcze nie”. */
+  /** Kierunek wyjścia po oznaczeniu: na stos „umiem” albo „jeszcze nie”. */
   wyjscie?: 'umiem' | 'nie' | null;
+  /** Mała karta na Starcie. */
   maly?: boolean;
   className?: string;
 };
 
-/** Długość odpowiedzi decyduje o wielkości pisma na tyle karty. */
-function dlugoscOdpowiedzi(html: string): 'krotka' | 'srednia' | 'dluga' {
+type Dlugosc = 'krotka' | 'srednia' | 'dluga';
+
+/** Długość tekstu decyduje o wielkości pisma. */
+function dlugosc(html: string, srednia: number, dluga: number): Dlugosc {
   const n = tekstHtml(html).length;
-  if (n <= 70) return 'krotka';
-  if (n <= 220) return 'srednia';
-  return 'dluga';
+  return n > dluga ? 'dluga' : n > srednia ? 'srednia' : 'krotka';
+}
+
+/** Znak w rogu, jak na karcie do gry: numer rozdziału i szkiełko talii. Dolny jest obrócony. */
+function Rog({ talia, dolny = false }: { talia: Talia; dolny?: boolean }) {
+  return (
+    <span className={`fiszka__rog${dolny ? ' fiszka__rog--dolny' : ''}`} aria-hidden="true">
+      <span className="fiszka__numer">{talia.rodzaj === 'tekst' ? napisTalii(talia) : talia.zajecia}</span>
+      <Szkielko wzor={wzorTalii(talia)} />
+    </span>
+  );
 }
 
 /**
- * Fiszka: przód i tył w jednej komórce siatki, obrót 3D wokół osi pionowej.
- * Strona niewidoczna jest wyłączona (inert), więc czytnik ekranu i klawiatura
- * widzą zawsze tylko tę stronę, która jest na wierzchu. Tył świeci kolorem lampy.
+ * Fiszka: przód i tył w jednej komórce siatki, obrót 3D wokół osi pionowej. Przód jest biały
+ * jak karta do gry, tył ma ramkę z wzoru, który należy tylko do tej jednej karty, i białe okno
+ * z odpowiedzią. Strona niewidoczna jest wyłączona (inert), więc czytnik ekranu i klawiatura
+ * widzą zawsze tylko tę, która jest na wierzchu.
  */
-export function Fiszka({ karta, odwrocona, onOdwroc, wyjscie = null, maly = false, className = '' }: Props) {
+export function Fiszka({ karta, talia, odwrocona, onOdwroc, wyjscie = null, maly = false, className = '' }: Props) {
   let przod;
   let tyl;
   if (karta.rodzaj === 'zdjecie') {
     const prep = znajdz(karta.preparatId);
     const obraz = prep?.obrazy[karta.obrazIndex] ?? prep?.obrazy[0];
+    const zdjecie = (alt: string) => obraz && <ZdjeciePreparatu src={adresObrazu(obraz)} alt={alt} maly={maly} />;
     przod = (
-      <div className="fiszka__zdjecie">
-        {obraz && <ZdjeciePreparatu src={adresObrazu(obraz)} alt="Zdjęcie preparatu do rozpoznania" maly={maly} />}
+      <>
+        {/* Rogi widać tylko na telefonie, gdzie karta jest wyższa niż zdjęcie. */}
+        <Rog talia={talia} />
+        <div className="fiszka__zdjecie">{zdjecie('Zdjęcie preparatu do rozpoznania')}</div>
+        <Rog talia={talia} dolny />
+      </>
+    );
+    tyl = prep && (
+      <div className="fiszka__okno fiszka__okno--zdjecie">
+        <div className="fiszka__miniatura">{zdjecie('')}</div>
+        <div className="fiszka__podpis">
+          <p className="fiszka__nazwa">{sierotki(prep.nazwa)}</p>
+          <Narzad narzad={prep.narzad} nazwa={prep.nazwa} className="fiszka__narzad" />
+          <p className="fiszka__skad">
+            Ćwiczenie {prep.zajecia}
+            {!maly && `, ${tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}`}
+          </p>
+        </div>
       </div>
     );
-    tyl = prep ? (
-      <div className="fiszka__odpowiedz">
-        <p className="fiszka__zajecia">
-          Ćwiczenie {prep.zajecia}
-          {!maly && <span className="fiszka__zajecia-tytul">, {tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}</span>}
-        </p>
-        <p className="fiszka__nazwa">{sierotki(prep.nazwa)}</p>
-        <Narzad narzad={prep.narzad} nazwa={prep.nazwa} className="fiszka__narzad" />
-      </div>
-    ) : null;
   } else {
-    const dlugosc = dlugoscOdpowiedzi(karta.tyl);
-    const meta = (
-      <p className="fiszka__meta">
-        <span>
-          Rozdz.&nbsp;{karta.rozdzial} · {karta.temat}
-        </span>
-        {karta.kliniczna && <span className="fiszka__znacznik">Kliniczne</span>}
-      </p>
-    );
     przod = (
       <div className="fiszka__tekst">
-        {meta}
-        <p className={`fiszka__pytanie${karta.przod.length > 140 ? ' fiszka__pytanie--dlugie' : ''}`}>
+        <Rog talia={talia} />
+        <p className="fiszka__temat">
+          <span>{sierotki(karta.temat)}</span>
+          {karta.kliniczna && <span className="fiszka__znacznik">Kliniczne</span>}
+        </p>
+        <p className={`fiszka__pytanie fiszka__pytanie--${dlugosc(karta.przod, 46, 90)}`}>
           <TekstWiersza html={karta.przod} />
         </p>
+        <Rog talia={talia} dolny />
       </div>
     );
     tyl = (
-      <div className={`fiszka__odpowiedz fiszka__odpowiedz--tekst fiszka__odpowiedz--${dlugosc}`}>
+      <div className={`fiszka__okno fiszka__okno--${dlugosc(karta.tyl, 60, 165)}`}>
         <p className="fiszka__pytanie-male">
           <TekstWiersza html={karta.przod} />
         </p>
@@ -84,6 +107,7 @@ export function Fiszka({ karta, odwrocona, onOdwroc, wyjscie = null, maly = fals
       className={`fiszka fiszka--${karta.rodzaj}${maly ? ' fiszka--mala' : ''}${odwrocona ? ' fiszka--odwrocona' : ''}${
         wyjscie ? ` fiszka--wyjscie-${wyjscie}` : ''
       } ${className}`}
+      style={{ '--barwa': barwaTalii(talia) } as CSSProperties}
       onClick={onOdwroc}
     >
       <div className="fiszka__obrot">
@@ -91,6 +115,7 @@ export function Fiszka({ karta, odwrocona, onOdwroc, wyjscie = null, maly = fals
           {przod}
         </div>
         <div className="fiszka__strona fiszka__tyl" aria-hidden={!odwrocona} inert={!odwrocona}>
+          <Wzor wzor={wzorKarty(talia, karta.id)} okres={maly ? 150 : 176} className="fiszka__rewers" />
           {tyl}
         </div>
       </div>

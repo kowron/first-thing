@@ -1,158 +1,116 @@
-/* ===== Gra: pasek rundy, stolik, pytanie, objaśnienie ================== */
+/* ===== Gra: runda w toku ================================================ */
+
+.gra {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
 
 .gra-pasek {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: var(--pole);
-  box-shadow: 0 1px 0 var(--linia);
+  background: var(--biel);
 }
 
 .gra-pasek__wnetrze {
-  max-width: calc(var(--szerokosc) + 2 * var(--margines));
-  min-height: var(--wysokosc-paska);
-  margin: 0 auto;
-  padding: 0 var(--margines);
+  height: var(--wysokosc-paska);
+  padding: 0 40px 0 28px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 24px;
 }
 
 .gra-pasek__wyjscie {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 44px;
-  padding: 0 14px 0 10px;
-  border: 1.5px solid var(--linia);
-  border-radius: 3px;
-  background: var(--pole);
-  color: var(--tusz);
-  font-weight: 600;
   flex: none;
-  transition: border-color var(--ruch) var(--krzywa);
+  min-height: 46px;
+  padding: 0 18px 0 14px;
+  border: 0;
+  border-radius: var(--r);
+  background: var(--mgla);
+  font-weight: 650;
+  transition: background-color var(--ruch) var(--krzywa);
 }
 
 .gra-pasek__wyjscie:hover {
-  border-color: var(--tusz);
+  background: var(--mgla-2);
 }
 
 .gra-pasek__licznik {
   flex: none;
-  font-weight: 600;
+  font-weight: 650;
   white-space: nowrap;
-}
-
-.gra-pasek__nr {
-  font-weight: 800;
-  font-variation-settings: 'SHRP' 100;
 }
 
 .seria {
-  flex: none;
-  min-width: 0;
-  font-size: 0.9375rem;
-  font-weight: 700;
-  white-space: nowrap;
+  display: none;
 }
 
 .seria--widoczna {
-  padding: 5px 10px;
-  border-radius: 3px;
-  background: var(--lampa);
-  box-shadow: inset 0 0 0 1.5px var(--tusz);
-  animation: seria-wejscie 360ms var(--krzywa);
+  display: block;
+  flex: none;
+  padding: 7px 13px 8px;
+  border-radius: 10px;
+  background: var(--stol);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  animation: seria-wejscie 320ms var(--krzywa-karty);
 }
 
 @keyframes seria-wejscie {
   from {
-    transform: scale(0.8);
-    opacity: 0;
+    transform: scale(0.7);
   }
 }
 
-/* Układ: stolik po lewej, pytanie po prawej. */
+/* Zdjęcie jest największą rzeczą na ekranie i dochodzi do krawędzi okna. */
 .gra__uklad {
   display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(340px, 1fr);
-  gap: 48px;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 410px);
   align-items: start;
-  padding-top: 32px;
+  gap: 0 44px;
+  max-width: 1700px;
+  padding: 0 40px 40px 0;
 }
 
 .gra__zdjecie {
   position: sticky;
-  top: calc(var(--wysokosc-paska) + 24px);
+  top: var(--wysokosc-paska);
   min-width: 0;
 }
 
-/* Stały kadr 4:3 w grze: pytania nie skaczą, gdy zdjęcia mają różne proporcje. */
-.gra__zdjecie .stolik__okno {
-  aspect-ratio: 4 / 3;
+.gra .stolik__okno {
+  max-height: calc(100vh - var(--wysokosc-paska) - 76px);
+  max-height: calc(100dvh - var(--wysokosc-paska) - 76px);
+  border-radius: 0 32px 32px 0;
 }
 
-.werdykt-znak {
-  position: absolute;
-  left: 12px;
-  top: 12px;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 12px 7px 10px;
-  border-radius: 3px;
-  color: #fff;
-  font-weight: 700;
-  line-height: 1;
-  pointer-events: none;
-  animation: znak-wejscie 300ms var(--krzywa);
-}
-
-.werdykt-znak--dobrze {
-  background: var(--zielen);
-}
-
-.werdykt-znak--zle {
-  background: var(--eozyna);
-}
-
-@keyframes znak-wejscie {
-  from {
-    opacity: 0;
-    transform: translateY(-6px);
-  }
+.gra .stolik__listwa {
+  padding-left: 28px;
 }
 
 .gra__pytanie {
   display: grid;
-  gap: 16px;
-  min-width: 0;
+  gap: 18px;
+  padding-top: 8px;
 }
 
 .gra__tytul {
-  font-size: var(--t4);
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1;
+  font-size: clamp(2.2rem, 1.2rem + 1.9vw, 3.1rem);
 }
 
 .gra__podpowiedz {
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
-/* Bez klawiatury (dotyk, wąski ekran) podpowiedzi o klawiszach nic nie dają. */
-@media (hover: none), (max-width: 719px) {
-  .gra__podpowiedz,
-  .wyjasnienie__dol .klawisz {
-    display: none;
-  }
-}
-
-/* Odpowiedzi (wybór z czterech). */
 .odpowiedzi {
   display: grid;
   gap: 10px;
-  margin: 4px 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -162,287 +120,354 @@
   align-items: center;
   gap: 14px;
   width: 100%;
-  min-height: 60px;
-  padding: 10px 16px 10px 12px;
-  border: 1.5px solid var(--linia-mocna);
-  border-radius: 3px;
-  background: var(--pole);
-  color: var(--tusz);
-  font-size: 1.0625rem;
-  font-weight: 600;
-  line-height: 1.25;
+  min-height: 64px;
+  padding: 10px 18px 10px 14px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--mgla);
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.2;
   text-align: left;
   transition:
-    border-color var(--ruch) var(--krzywa),
     background-color var(--ruch) var(--krzywa),
-    color var(--ruch) var(--krzywa);
+    color var(--ruch) var(--krzywa),
+    opacity var(--ruch) var(--krzywa);
   -webkit-tap-highlight-color: transparent;
 }
 
 .odpowiedz:hover:not(:disabled) {
-  border-color: var(--tusz);
-  background: var(--szklo-jasne);
+  background: var(--stol);
 }
 
 .odpowiedz:active:not(:disabled) {
-  background: var(--lampa);
+  transform: scale(0.99);
 }
 
+/* Numer klawisza w szkiełku. */
 .odpowiedz__klawisz {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  place-items: center;
   flex: none;
-  width: 32px;
-  height: 32px;
-  border: 1.5px solid currentColor;
-  border-radius: 3px;
-  font-size: 0.9375rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
+  width: 34px;
+  height: 39px;
+  background: var(--biel);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  font-size: 1.0625rem;
+  font-weight: 750;
 }
 
-.odpowiedz__nazwa {
-  min-width: 0;
-}
-
-.odpowiedz:disabled {
-  cursor: default;
+.odpowiedz--dobra,
+.odpowiedz--zla {
+  color: #fff;
+  animation: odpowiedz-wejscie 320ms var(--krzywa-karty);
 }
 
 .odpowiedz--dobra {
-  border-color: var(--zielen);
-  background: var(--zielen-mgla);
-  box-shadow: inset 0 0 0 1px var(--zielen);
+  background: var(--trawa);
 }
 
 .odpowiedz--dobra .odpowiedz__klawisz {
-  border-color: var(--zielen);
-  background: var(--zielen);
-  color: #fff;
+  color: var(--trawa);
 }
 
 .odpowiedz--zla {
-  border-color: var(--eozyna);
-  background: var(--eozyna-mgla);
-  box-shadow: inset 0 0 0 1px var(--eozyna);
+  background: var(--eozyna);
 }
 
 .odpowiedz--zla .odpowiedz__klawisz {
-  border-color: var(--eozyna);
-  background: var(--eozyna);
-  color: #fff;
+  color: var(--eozyna);
 }
 
 .odpowiedz--wyblakla {
-  border-color: var(--linia);
-  color: var(--tusz-2);
-  font-weight: 500;
+  background: none;
+  color: var(--lisc-2);
 }
 
-/* Wpisywanie nazwy. */
+.odpowiedz--wyblakla .odpowiedz__klawisz {
+  background: var(--mgla);
+}
+
+@keyframes odpowiedz-wejscie {
+  from {
+    transform: scale(0.97);
+  }
+}
+
+/* --- Wpisywanie nazwy --- */
+
 .wpisz {
   display: grid;
   gap: 10px;
 }
 
 .wpisz__etykieta {
-  font-weight: 600;
+  font-weight: 650;
 }
 
 .wpisz__pole {
-  min-height: 58px;
-  font-size: 1.1875rem;
+  min-height: 64px;
+  font-size: 1.25rem;
+  font-weight: 600;
 }
 
-.pole--dobrze,
-.pole--dobrze:read-only {
-  border-color: var(--zielen);
-  background: var(--zielen-mgla);
+.pole--dobrze {
+  border-color: var(--trawa);
+  background: var(--trawa-mgla);
 }
 
-.pole--zle,
-.pole--zle:read-only {
+.pole--zle {
   border-color: var(--eozyna);
   background: var(--eozyna-mgla);
 }
 
 .wpisz__przyciski {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 8px 16px;
+  gap: 18px;
+  margin-top: 6px;
 }
 
 .wpisz__podpowiedz {
   font-size: 0.9375rem;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
-/* Objaśnienie po odpowiedzi. */
+/* --- Werdykt i wyjaśnienie --- */
+
+.werdykt-znak {
+  position: absolute;
+  left: 28px;
+  top: 24px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 20px 13px 16px;
+  border-radius: 14px;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  pointer-events: none;
+  animation: znak-wejscie 360ms var(--krzywa-karty);
+}
+
+.werdykt-znak--dobrze {
+  background: var(--trawa);
+}
+
+.werdykt-znak--zle {
+  background: var(--eozyna);
+}
+
+@keyframes znak-wejscie {
+  from {
+    opacity: 0;
+    transform: scale(0.6) rotate(-8deg);
+  }
+}
+
 .wyjasnienie {
   display: grid;
-  gap: 12px;
-  margin-top: 8px;
-  padding-top: 22px;
-  border-top: 1.5px solid var(--linia);
-  animation: wyjasnienie-wejscie 380ms var(--krzywa);
+  gap: 22px;
+  padding-top: 14px;
+  animation: wyjasnienie-wejscie 340ms var(--krzywa);
 }
 
 @keyframes wyjasnienie-wejscie {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(14px);
   }
 }
 
+.wyjasnienie__glowa {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+
 .wyjasnienie__werdykt {
-  display: flex;
-  align-items: center;
-  gap: 10px;
   font-weight: 700;
 }
 
 .wyjasnienie--dobrze .wyjasnienie__werdykt {
-  color: var(--zielen);
+  color: var(--trawa);
 }
 
 .wyjasnienie--zle .wyjasnienie__werdykt {
   color: var(--eozyna);
 }
 
-.wyjasnienie__ikona {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 26px;
-  height: 26px;
-  border-radius: 3px;
-  background: currentColor;
-}
-
-.wyjasnienie__ikona svg {
-  color: #fff;
-}
-
-.wyjasnienie__twoja {
-  color: var(--tusz-2);
-}
-
-.wyjasnienie__twoja q {
-  color: var(--tusz);
-  font-weight: 600;
+.wyjasnienie__twoja,
+.wyjasnienie__zajecia {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--lisc-2);
 }
 
 .wyjasnienie__nazwa {
-  font-size: var(--t3);
-  font-weight: 800;
-  letter-spacing: -0.035em;
+  margin: 4px 0 8px;
+  font-size: 1.75rem;
   line-height: 1.04;
-  hyphens: auto;
 }
 
 .wyjasnienie__narzad {
-  font-size: var(--t1);
-  line-height: 1.3;
-}
-
-.wyjasnienie__zajecia {
-  color: var(--tusz-2);
+  margin-bottom: 4px;
 }
 
 .wyjasnienie__cechy,
 .wyjasnienie__zdjecia {
   display: grid;
   gap: 10px;
-  margin-top: 6px;
 }
 
-.wyjasnienie__dol {
-  margin-top: 10px;
+.cechy {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 1.3em;
 }
 
 .wyjasnienie__dol .przycisk {
-  min-width: 200px;
+  width: 100%;
+}
+
+/* Niski laptop: po odpowiedzi „Dalej” ma być widać bez przewijania. */
+@media (max-height: 860px) and (min-width: 1100px) {
+  .gra__pytanie {
+    gap: 12px;
+    padding-top: 0;
+  }
+
+  .gra__tytul {
+    font-size: 2.25rem;
+  }
+
+  .gra__podpowiedz {
+    display: none;
+  }
+
+  .odpowiedzi {
+    gap: 7px;
+  }
+
+  .odpowiedz {
+    min-height: 54px;
+    padding-block: 7px;
+    font-size: 1.0625rem;
+  }
+
+  .wyjasnienie {
+    gap: 14px;
+    padding-top: 6px;
+  }
+
+  .wyjasnienie__glowa {
+    grid-template-columns: 78px minmax(0, 1fr);
+  }
+
+  .wyjasnienie__nazwa {
+    margin: 2px 0 5px;
+    font-size: 1.5rem;
+  }
 }
 
 @media (max-width: 1099px) {
   .gra__uklad {
-    grid-template-columns: minmax(0, 1.2fr) minmax(300px, 1fr);
-    gap: 32px;
-  }
-
-  .gra__tytul {
-    font-size: var(--t3);
-  }
-}
-
-/* Tablet w pionie: zdjęcie na całą szerokość, pytanie pod nim. Obok siebie zdjęcie miałoby ledwie 390 px. */
-@media (min-width: 720px) and (max-width: 1099px) and (orientation: portrait) {
-  .gra__uklad {
     grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
+    gap: 8px;
+    padding: 0 0 40px;
   }
 
   .gra__zdjecie {
     position: static;
   }
 
-  .gra__zdjecie .stolik__okno {
-    max-height: 50vh;
+  .gra .stolik__okno {
+    max-height: 62vh;
+    border-radius: 0;
+  }
+
+  .gra .stolik__listwa {
+    padding-inline: var(--margines);
+  }
+
+  .gra__pytanie {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding-inline: var(--margines);
   }
 }
 
 @media (max-width: 719px) {
   .gra-pasek__wnetrze {
     gap: 12px;
+    padding: 0 var(--margines) 0 10px;
   }
 
   .gra-pasek__wyjscie {
-    padding: 0 10px 0 8px;
+    min-height: 44px;
+    padding: 0 13px 0 10px;
   }
 
   .seria--widoczna {
-    padding: 4px 7px;
-    font-size: 0.8125rem;
+    padding: 6px 9px 7px;
+    font-size: 0.875rem;
   }
 
   .gra__uklad {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-    padding-top: 12px;
+    gap: 0;
   }
 
-  .gra__zdjecie {
-    position: static;
-    margin: 0 calc(-1 * var(--margines));
-  }
-
-  .gra__zdjecie .stolik__okno {
-    border-radius: 0;
-    max-height: 58vh;
-  }
-
-  .gra__zdjecie .stolik__listwa {
-    padding: 0 var(--margines);
+  .gra__pytanie {
+    gap: 12px;
+    padding-top: 4px;
   }
 
   .gra__tytul {
-    font-size: var(--t2);
-    letter-spacing: -0.03em;
+    font-size: 2rem;
+  }
+
+  .odpowiedzi {
+    gap: 8px;
   }
 
   .odpowiedz {
-    min-height: 56px;
-    font-size: 1rem;
+    min-height: 58px;
+    padding: 8px 14px 8px 12px;
+    font-size: 1.0625rem;
+  }
+
+  .werdykt-znak {
+    left: 16px;
+    top: 14px;
+    padding: 9px 16px 11px 12px;
+    font-size: 1.25rem;
+  }
+
+  .wyjasnienie {
+    gap: 18px;
+  }
+
+  .wyjasnienie__glowa {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 16px;
   }
 
   .wyjasnienie__nazwa {
-    font-size: var(--t2);
+    font-size: 1.5rem;
   }
+}
 
-  .wyjasnienie__dol .przycisk {
-    width: 100%;
+/* Bez klawiatury podpowiedź o klawiszach nic nie daje. */
+@media (hover: none), (max-width: 719px) {
+  .gra__podpowiedz {
+    display: none;
   }
 }

@@ -85,7 +85,7 @@ export function sprawdzKarty(pliki, talie, temaKliniczny) {
   }
 
   for (const [id, { karty, zPoziomem }] of naTalie) {
-    if (karty === 0) ostrzezenia.push(`talia ${id}: brak kart — na stronie pokaże się jako pusta`);
+    if (karty === 0) ostrzezenia.push(`talia ${id}: brak kart — nie pokaże się na stronie`);
     else if (zPoziomem > 0 && zPoziomem < karty) ostrzezenia.push(`talia ${id}: ${karty - zPoziomem} kart bez poziomu — trafią do grupy „Bez poziomu”`);
   }
   return { karty: wynik, bledy, ostrzezenia };

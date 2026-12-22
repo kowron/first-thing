@@ -1,0 +1,141 @@
+/* ===== Talia i rewers karty ============================================= */
+
+.rewers {
+  position: relative;
+  display: block;
+  aspect-ratio: 5 / 7;
+  border-radius: var(--r-talia);
+}
+
+.rewers__lico {
+  position: relative;
+  display: block;
+  height: 100%;
+  padding: var(--obrzeze, 9px);
+  border-radius: inherit;
+  background: var(--biel);
+  box-shadow: var(--cien-talii);
+}
+
+/* Krawędzie kart pod spodem: tyle, na ile gruba jest talia (liczy je komponent). */
+.rewers--talia {
+  margin-bottom: var(--g);
+}
+
+.rewers--talia .rewers__lico {
+  box-shadow: var(--krawedzie);
+}
+
+.rewers--talia::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  transform: translateY(var(--g));
+  box-shadow: var(--cien-talii);
+}
+
+.rewers__wzor {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: calc(var(--r-talia) * 0.62);
+  background: color-mix(in srgb, var(--barwa) 26%, #fff);
+}
+
+/* Tabliczka z numerem ma kształt komórki wzoru. */
+.rewers__numer {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  min-width: 46%;
+  padding: 0.24em 0.62em 0.28em;
+  background: var(--biel);
+  clip-path: polygon(19% 0, 81% 0, 100% 50%, 81% 100%, 19% 100%, 0 50%);
+  color: var(--lisc);
+  font-size: var(--numer, 3.4rem);
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.045em;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+}
+
+.rewers__numer--dlugi {
+  min-width: 60%;
+  padding-inline: 0.75em;
+  font-size: calc(var(--numer, 3.4rem) * 0.84);
+}
+
+/* As: talia zdjęć leży awersem do góry. */
+.as {
+  display: grid;
+  place-items: center;
+}
+
+.as .szkielko {
+  width: 66%;
+}
+
+.as__numer {
+  position: absolute;
+  left: 0.5em;
+  top: 0.42em;
+  color: var(--barwa);
+  font-size: var(--numer-as, 2rem);
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+}
+
+.as__numer--dolny {
+  left: auto;
+  top: auto;
+  right: 0.5em;
+  bottom: 0.42em;
+  transform: rotate(180deg);
+}
+
+/* ===== Wachlarz ========================================================= */
+
+.wachlarz {
+  --w: 232px;
+  position: relative;
+  display: block;
+  height: 452px;
+}
+
+.wachlarz__karta {
+  --r-talia: 18px;
+  --obrzeze: 10px;
+  position: absolute;
+  left: calc(50% - var(--w) / 2);
+  top: 46px;
+  width: var(--w);
+  transform: rotate(calc(var(--i) * 9.4deg));
+  transform-origin: 50% 196%;
+  transition: transform 460ms var(--krzywa);
+}
+
+a:hover > .wachlarz .wachlarz__karta {
+  transform: rotate(calc(var(--i) * 10.8deg));
+}
+
+@media (max-width: 719px) {
+  .wachlarz {
+    --w: 148px;
+    height: 286px;
+    overflow-x: clip;
+  }
+
+  .wachlarz__karta {
+    --r-talia: 13px;
+    --obrzeze: 7px;
+    top: 26px;
+  }
+}

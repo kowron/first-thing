@@ -12,7 +12,10 @@ import { Podglad } from '../komponenty/Podglad';
 import { pulaRundy } from '../komponenty/runda';
 import { malaPierwsza, sierotki } from '../komponenty/typografia';
 import { sprawdzWpisanaOdpowiedz } from '../logika/odpowiedzi';
+import { stanPreparatu } from '../logika/postep';
 import { useStan, type OdpowiedzWRundzie, type Runda } from '../stan';
+import { klinWejscia } from '../wzory/katalog';
+import { SzkielkoPreparatu } from '../wzory/Szkielko';
 import { Podsumowanie } from './Podsumowanie';
 import './Gra.css';
 
@@ -61,6 +64,13 @@ function RundaWToku({ runda }: { runda: Runda }) {
     if (runda.tryb === 'wpisz') poleRef.current?.focus({ preventScroll: true });
   }, [nr, pytanie.obrazIndex, runda.tryb]);
 
+  // Następne zdjęcie pobiera się w tle, żeby po „Dalej” wzór pojawił się od razu.
+  useEffect(() => {
+    const nastepne = runda.pytania[nr + 1];
+    const p = nastepne && znajdz(nastepne.preparatId);
+    if (p) new Image().src = adresObrazu(p.obrazy[nastepne.obrazIndex] ?? p.obrazy[0]);
+  }, [nr, runda.pytania]);
+
   useEffect(() => {
     if (!odpowiedziano) return;
     dalejRef.current?.focus({ preventScroll: true });
@@ -91,7 +101,13 @@ function RundaWToku({ runda }: { runda: Runda }) {
       return;
     }
     const wynik = sprawdzWpisanaOdpowiedz(wpis, prep, PREPARATY);
-    odpowiedz({ preparatId: prep.id, obrazIndex, poprawna: wynik.poprawna, wpis: wpis.trim(), wybranyId: wynik.rozpoznanoJako });
+    odpowiedz({
+      preparatId: prep.id,
+      obrazIndex,
+      poprawna: wynik.poprawna,
+      wpis: wpis.trim(),
+      wybranyId: wynik.rozpoznanoJako,
+    });
   };
 
   const nieWiem = () => {
@@ -187,11 +203,12 @@ function RundaWToku({ runda }: { runda: Runda }) {
         </div>
       </header>
 
-      <div className={`gra__uklad strona${odpowiedziano ? ' gra__uklad--po' : ''}`} key={nr}>
+      <div className={`gra__uklad${odpowiedziano ? ' gra__uklad--po' : ''}`} key={nr}>
         <div className="gra__zdjecie">
           <Podglad
             src={adresObrazu(obraz)}
             alt={odpowiedziano ? `${prep.nazwa}. ${opisZdjecia(obraz)}` : 'Zdjęcie preparatu do rozpoznania'}
+            wejscie={{ klin: klinWejscia(obraz.plik) }}
             podpis={
               odpowiedziano ? (
                 <>
@@ -204,7 +221,11 @@ function RundaWToku({ runda }: { runda: Runda }) {
             nakladka={
               odpowiedziano ? (
                 <span className={`werdykt-znak werdykt-znak--${odp.poprawna ? 'dobrze' : 'zle'}`} aria-hidden="true">
-                  {odp.poprawna ? <IkonaPtaszek rozmiar={18} strokeWidth={2.6} /> : <IkonaZamknij rozmiar={16} strokeWidth={2.6} />}
+                  {odp.poprawna ? (
+                    <IkonaPtaszek rozmiar={22} strokeWidth={2.8} />
+                  ) : (
+                    <IkonaZamknij rozmiar={20} strokeWidth={2.8} />
+                  )}
                   {odp.poprawna ? 'Dobrze' : 'Pudło'}
                 </span>
               ) : null
@@ -333,6 +354,7 @@ type PanelProps = {
 };
 
 function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDalej, ostatnie }: PanelProps) {
+  const { postep } = useStan();
   const pomylony = odp.wybranyId ? znajdz(odp.wybranyId) : undefined;
   let werdykt: string;
   if (odp.poprawna) werdykt = 'Dobrze rozpoznane.';
@@ -347,29 +369,30 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
       aria-live="polite"
       aria-labelledby="wyjasnienie-nazwa"
     >
-      <p className="wyjasnienie__werdykt">
-        <span className="wyjasnienie__ikona" aria-hidden="true">
-          {odp.poprawna ? <IkonaPtaszek rozmiar={16} strokeWidth={2.6} /> : <IkonaZamknij rozmiar={14} strokeWidth={2.6} />}
-        </span>
-        {werdykt}
-      </p>
-      {!odp.poprawna && odp.wpis && (
-        <p className="wyjasnienie__twoja">
-          Twoja odpowiedź: <q>{odp.wpis}</q>
-        </p>
-      )}
-      <h2 id="wyjasnienie-nazwa" className="wyjasnienie__nazwa">
-        {sierotki(prep.nazwa)}
-      </h2>
-      {prep.narzad && !powtarzaNazwe(prep.narzad, prep.nazwa) && (
-        <p className="wyjasnienie__narzad">
-          <Narzad narzad={prep.narzad} />
-        </p>
-      )}
-      <p className="wyjasnienie__zajecia">
-        Ćwiczenie {prep.zajecia}: {tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}
-        {prep.barwienie ? `, barwienie ${prep.barwienie}` : ''}.
-      </p>
+      <div className="wyjasnienie__glowa">
+        {/* Szkiełko tego preparatu na poziomie po tej odpowiedzi: im lepiej, tym mniej luster. */}
+        <SzkielkoPreparatu prep={prep} poziom={stanPreparatu(postep, prep.id).poziom} className="wyjasnienie__szkielko" />
+        <div>
+          <p className="wyjasnienie__werdykt">{werdykt}</p>
+          {!odp.poprawna && odp.wpis && (
+            <p className="wyjasnienie__twoja">
+              Twoja odpowiedź: <q>{odp.wpis}</q>
+            </p>
+          )}
+          <h2 id="wyjasnienie-nazwa" className="wyjasnienie__nazwa">
+            {sierotki(prep.nazwa)}
+          </h2>
+          {prep.narzad && !powtarzaNazwe(prep.narzad, prep.nazwa) && (
+            <p className="wyjasnienie__narzad">
+              <Narzad narzad={prep.narzad} />
+            </p>
+          )}
+          <p className="wyjasnienie__zajecia">
+            Ćwiczenie {prep.zajecia}: {tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}
+            {prep.barwienie ? `, barwienie ${prep.barwienie}` : ''}.
+          </p>
+        </div>
+      </div>
       {prep.cechy && prep.cechy.length > 0 && (
         <div className="wyjasnienie__cechy">
           <h3 className="podtytul">Po czym poznać</h3>

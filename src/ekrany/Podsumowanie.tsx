@@ -5,14 +5,16 @@ import { Narzad } from '../komponenty/Narzad';
 import { sierotki } from '../komponenty/typografia';
 import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { useStan, type Runda } from '../stan';
+import { szkielkoPreparatu } from '../wzory/katalog';
+import { Wzor } from '../wzory/Wzor';
 import './Podsumowanie.css';
 
 function komentarz(wynik: number, wszystkie: number): string {
   const r = wszystkie ? wynik / wszystkie : 0;
-  if (r === 1) return 'Wszystko ostre. Te preparaty masz już w\u00a0oku.';
-  if (r >= 0.8) return 'Bardzo dobrze. Zostało kilka do doostrzenia.';
+  if (r === 1) return 'Wszystko rozpoznane. Te preparaty masz już w\u00a0oku.';
+  if (r >= 0.8) return 'Bardzo dobrze. Zostało kilka do odsłonięcia.';
   if (r >= 0.5) return 'Solidna runda. Pomyłki są niżej, warto na nie jeszcze raz spojrzeć.';
-  return 'Na początku wszystko jest różowe. Przejrzyj pomyłki i\u00a0spróbuj jeszcze raz.';
+  return 'Na początku wszystko jest tylko ładnym wzorem. Przejrzyj pomyłki i\u00a0spróbuj jeszcze raz.';
 }
 
 export function Podsumowanie({ runda }: { runda: Runda }) {
@@ -25,19 +27,22 @@ export function Podsumowanie({ runda }: { runda: Runda }) {
   return (
     <div className="podsumowanie strona">
       <header className="wynik">
-        <p className="wynik__glowa">
-          Koniec rundy, {runda.tryb === 'wybor' ? 'wybór z\u00a0czterech' : 'wpisywanie nazw'}
-        </p>
-        <h1 className="wynik__tytul ostrzenie-pisma">
+        <p className="wynik__glowa">Koniec rundy, {runda.tryb === 'wybor' ? 'wybór z\u00a0czterech' : 'wpisywanie nazw'}</p>
+        <h1 className="tytul-strony wynik__tytul">
           Rozpoznane: <span className="liczby">{wynik}</span> z&nbsp;<span className="liczby">{wszystkie}</span>
         </h1>
-        <p className="wynik__komentarz">{komentarz(wynik, wszystkie)}</p>
+        <p className="wstep">{komentarz(wynik, wszystkie)}</p>
         <div className="wynik__przyciski">
           {bledy.length > 0 && (
             <button
               type="button"
               className="przycisk przycisk--glowny przycisk--duzy"
-              onClick={() => rozpocznijRunde(bledy.map((b) => b.preparatId), { dlugosc: 'wszystkie' })}
+              onClick={() =>
+                rozpocznijRunde(
+                  bledy.map((b) => b.preparatId),
+                  { dlugosc: 'wszystkie' },
+                )
+              }
             >
               <IkonaPowtorz rozmiar={18} />
               Powtórz błędy
@@ -65,21 +70,27 @@ export function Podsumowanie({ runda }: { runda: Runda }) {
       </header>
 
       <section className="przebieg" aria-labelledby="przebieg-tytul">
-        <h2 id="przebieg-tytul" className="podtytul">
+        <h2 id="przebieg-tytul" className="ukryte">
           Runda po kolei
         </h2>
-        <p className="przebieg__opis">Ostre zdjęcia to trafienia, rozmyte to pomyłki.</p>
         <ol className="przebieg__lista">
           {runda.odpowiedzi.map((o, i) => {
             const p = znajdz(o.preparatId)!;
             return (
               <li key={o.preparatId} className={`klatka klatka--${o.poprawna ? 'dobrze' : 'zle'}`}>
-                <span className="ostrosc klatka__zdjecie" data-poziom={o.poprawna ? 3 : 0}>
-                  <ZdjeciePreparatu src={adresObrazu(p.obrazy[o.obrazIndex] ?? p.obrazy[0])} alt="" loading="lazy" maly />
+                <span className="szkielko" aria-hidden="true">
+                  {o.poprawna ? (
+                    <ZdjeciePreparatu src={adresObrazu(p.obrazy[o.obrazIndex] ?? p.obrazy[0])} alt="" loading="lazy" maly />
+                  ) : (
+                    <Wzor wzor={szkielkoPreparatu(p.id)} />
+                  )}
                 </span>
-                <span className="klatka__podpis" aria-hidden="true">
-                  <span className="liczby">{i + 1}</span>
-                  {o.poprawna ? <IkonaPtaszek rozmiar={14} strokeWidth={2.8} /> : <IkonaZamknij rozmiar={12} strokeWidth={2.8} />}
+                <span className="klatka__znak" aria-hidden="true">
+                  {o.poprawna ? (
+                    <IkonaPtaszek rozmiar={17} strokeWidth={3} />
+                  ) : (
+                    <IkonaZamknij rozmiar={15} strokeWidth={3} />
+                  )}
                 </span>
                 <span className="ukryte">
                   Pytanie {i + 1}: {p.nazwa}, {o.poprawna ? 'dobrze' : 'źle'}
@@ -88,6 +99,7 @@ export function Podsumowanie({ runda }: { runda: Runda }) {
             );
           })}
         </ol>
+        <p className="przebieg__opis">Rozpoznane widać takie, jakie są. Pomylone na razie zostają wzorem.</p>
       </section>
 
       <section className="powtorka" aria-labelledby="powtorka-tytul">

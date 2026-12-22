@@ -13,6 +13,8 @@ import { normalizuj } from '../logika/odpowiedzi';
 import { stanPreparatu } from '../logika/postep';
 import { odmiana, preparatow } from '../logika/tekst';
 import { useStan } from '../stan';
+import { szkielkoCwiczenia } from '../wzory/katalog';
+import { Szkielko } from '../wzory/Szkielko';
 import './Atlas.css';
 
 const KLUCZ_UKRYJ = 'szkielko:atlas-ukryj';
@@ -26,6 +28,21 @@ function czytajUkryj(): boolean {
   } catch {
     return false;
   }
+}
+
+type Kafel = 'duzy' | 'bok' | 'polowa' | 'trzecia';
+
+/**
+ * Mozaika sekcji: jeden duży kadr z dwoma mniejszymi obok, dalej rzędy po dwa albo po trzy,
+ * tak żeby ostatni rząd był pełny. Dwa i cztery preparaty idą po połowie.
+ */
+function kafel(ile: number, i: number): Kafel {
+  if (ile < 3 || ile === 4) return 'polowa';
+  if (i === 0) return 'duzy';
+  if (i < 3) return 'bok';
+  const reszta = (ile - 3) % 3;
+  const polowek = reszta === 0 ? 0 : reszta === 2 ? 2 : 4;
+  return i - 3 < polowek ? 'polowa' : 'trzecia';
 }
 
 const zdjec = (n: number) => `${n} ${odmiana(n, 'zdjęcie', 'zdjęcia', 'zdjęć')}`;
@@ -78,8 +95,8 @@ export function Atlas() {
       <header className="naglowek-strony">
         <h1 className="tytul-strony">Atlas</h1>
         <p className="wstep">
-          {preparatow(PREPARATY.length)} i&nbsp;{zdjec(liczbaZdjec)} z&nbsp;ćwiczeń 1–{ZAJECIA.length}. Kliknij preparat, żeby
-          obejrzeć go w&nbsp;powiększeniu.
+          {preparatow(PREPARATY.length)}, {zdjec(liczbaZdjec)}. Tu nic nie jest wzorem: same prawdziwe zdjęcia do oglądania
+          w&nbsp;powiększeniu.
         </p>
       </header>
 
@@ -96,7 +113,12 @@ export function Atlas() {
             disabled={ukryj}
           />
           {szukaj && !ukryj && (
-            <button type="button" className="szukajka__wyczysc" onClick={() => setSzukaj('')} aria-label="Wyczyść wyszukiwanie">
+            <button
+              type="button"
+              className="szukajka__wyczysc"
+              onClick={() => setSzukaj('')}
+              aria-label="Wyczyść wyszukiwanie"
+            >
               <IkonaZamknij rozmiar={18} />
             </button>
           )}
@@ -148,7 +170,12 @@ export function Atlas() {
               </li>
               {GRUPY.map((g) => (
                 <li key={g}>
-                  <button type="button" className="filtr" aria-pressed={grupa === g} onClick={() => setGrupa(grupa === g ? null : g)}>
+                  <button
+                    type="button"
+                    className="filtr"
+                    aria-pressed={grupa === g}
+                    onClick={() => setGrupa(grupa === g ? null : g)}
+                  >
                     {g}
                   </button>
                 </li>
@@ -175,8 +202,9 @@ export function Atlas() {
           <section key={r.klucz} className="atlas-sekcja" aria-labelledby={`sekcja-${r.klucz}`}>
             <h2 id={`sekcja-${r.klucz}`} className="atlas-sekcja__glowa">
               {r.nr !== null && (
-                <span className="atlas-sekcja__nr" aria-hidden="true">
-                  {r.nr}
+                <span className="atlas-sekcja__znak" aria-hidden="true">
+                  <Szkielko wzor={szkielkoCwiczenia(r.nr)} />
+                  <span className="atlas-sekcja__nr">{r.nr}</span>
                 </span>
               )}
               <span className="atlas-sekcja__tytul">
@@ -186,7 +214,7 @@ export function Atlas() {
               <span className="atlas-sekcja__ile">{preparatow(r.prep.length)}</span>
             </h2>
             <ul className="siatka-atlasu">
-              {r.prep.map((p) => {
+              {r.prep.map((p, i) => {
                 const s = stanPreparatu(postep, p.id);
                 const schowana = ukryj && !odsloniete.has(p.id);
                 const tresc = (
@@ -211,9 +239,13 @@ export function Atlas() {
                   </>
                 );
                 return (
-                  <li key={p.id}>
+                  <li key={p.id} className={`kafel-prep kafel-prep--${kafel(r.prep.length, i)}`}>
                     {schowana ? (
-                      <button type="button" className="karta-prep" onClick={() => setOdsloniete((o) => new Set(o).add(p.id))}>
+                      <button
+                        type="button"
+                        className="karta-prep"
+                        onClick={() => setOdsloniete((o) => new Set(o).add(p.id))}
+                      >
                         {tresc}
                       </button>
                     ) : (

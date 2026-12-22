@@ -1,236 +1,230 @@
-/* ===== Postęp =========================================================== */
+/* ===== Postęp: kolekcja szkiełek ======================================== */
 
-.bilans {
+.postep {
   display: grid;
-  gap: 10px;
-  max-width: 56rem;
-  margin-bottom: 56px;
+  gap: 64px;
 }
 
-.bilans__zdanie {
-  font-size: var(--t2);
-  font-weight: 650;
-  line-height: 1.3;
-  letter-spacing: -0.02em;
-  font-variation-settings: 'SHRP' 70;
-}
-
-.bilans__zdanie strong {
-  font-weight: 800;
-  font-variation-settings: 'SHRP' 100;
-}
-
-.bilans__fiszki {
-  font-size: var(--t1);
-  color: var(--tusz-2);
+.postep .naglowek-strony {
+  margin: 0;
 }
 
 .postep__sekcja {
   display: grid;
-  gap: 20px;
-  margin-bottom: 64px;
+  gap: 28px;
 }
 
-.postep__glowa-sekcji {
+.postep__glowa {
   display: grid;
-  gap: 6px;
+  gap: 10px;
 }
 
-/* Preparaty według ćwiczeń: ostrość zdjęcia = poziom opanowania. */
-.ostrosci {
-  display: grid;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1.5px solid var(--tusz);
+.postep__glowa .wstep {
+  max-width: 44rem;
 }
 
-.ostrosci__wiersz {
-  display: grid;
-  grid-template-columns: 250px minmax(0, 1fr);
-  gap: 24px;
-  padding: 20px 0;
-  border-bottom: 1px solid var(--linia);
+.bilans {
+  max-width: 30em;
+  margin-top: -36px;
+  font-size: clamp(1.4rem, 1rem + 1.5vw, 2.15rem);
+  font-weight: 450;
+  letter-spacing: -0.02em;
+  line-height: 1.32;
 }
 
-.ostrosci__zajecia {
-  display: grid;
-  grid-template-columns: 2.1ch minmax(0, 1fr);
-  gap: 12px;
-  align-items: baseline;
-}
-
-.ostrosci__nr {
-  font-size: var(--t2);
+.bilans strong {
   font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.04em;
-  font-variation-settings: 'SHRP' 100;
-  font-variant-numeric: tabular-nums;
+  font-variation-settings: var(--rzezba);
 }
 
-.ostrosci__tytul {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  line-height: 1.25;
-}
-
-.ostrosci__ile {
-  margin-top: 4px;
-  font-size: 0.9375rem;
-  color: var(--tusz-2);
-}
-
-.ostrosci__preparaty {
+/* Ćwiczenia płyną jedno za drugim; krótkie stają obok siebie. */
+.szkielka {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
-  gap: 16px 12px;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 52px 20px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.preparat-ostrosc {
+.szkielka__cwiczenie {
+  grid-column: span min(8, var(--ile));
   display: grid;
-  gap: 6px;
   align-content: start;
-  color: var(--tusz);
+  gap: 22px;
+  min-width: 0;
+}
+
+.szkielka__glowa {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 3px solid var(--lisc);
+  font-size: 1.375rem;
+  line-height: 1.1;
+}
+
+.szkielka__tytul {
+  min-width: 0;
+}
+
+.szkielka__ile {
+  margin-left: auto;
+  font-size: 1rem;
+  font-weight: 450;
+  font-variation-settings: normal;
+  letter-spacing: 0;
+  color: var(--lisc-2);
+  white-space: nowrap;
+}
+
+.szkielka__lista {
+  display: grid;
+  grid-template-columns: repeat(min(8, var(--ile)), minmax(0, 1fr));
+  gap: 24px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.szkielka__lista > li {
+  min-width: 0;
+}
+
+.szkielka__link {
+  display: grid;
+  gap: 10px;
+  border-radius: 14px;
+  text-align: center;
   text-decoration: none;
-  border-radius: 3px;
 }
 
-.preparat-ostrosc:focus-visible {
-  outline-offset: 4px;
+.szkielka__link .szkielko {
+  transition: transform 260ms var(--krzywa);
 }
 
-.preparat-ostrosc__zdjecie {
-  aspect-ratio: 4 / 3;
-  border-radius: 3px;
+.szkielka__link:hover .szkielko {
+  transform: scale(1.06);
 }
 
-.preparat-ostrosc__zdjecie img {
-  mix-blend-mode: multiply;
-}
-
-.preparat-ostrosc__nazwa {
+.szkielka__nazwa {
   font-size: 0.875rem;
   font-weight: 600;
-  line-height: 1.3;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
   hyphens: auto;
 }
 
-.preparat-ostrosc:hover .preparat-ostrosc__nazwa {
-  text-decoration: underline;
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 0.2em;
-}
-
-.preparat-ostrosc__blad {
-  justify-self: start;
-  padding: 2px 6px;
-  border-radius: 2px;
-  background: var(--eozyna-mgla);
-  color: var(--eozyna);
-  font-size: 0.75rem;
+.szkielka__blad {
+  font-size: 0.875rem;
   font-weight: 650;
+  line-height: 1.2;
+  color: var(--eozyna);
 }
 
-/* Fiszki. */
 .postep-talie {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px 32px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+  gap: 26px 28px;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.postep-talie + .postep-talie {
+  margin-top: 14px;
 }
 
 .postep-talia {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-columns: 76px minmax(0, 1fr);
   align-items: center;
   gap: 18px;
-  min-height: 76px;
-  padding: 8px 10px;
-  border-radius: 3px;
-  color: var(--tusz);
+  border-radius: 14px;
   text-decoration: none;
 }
 
-.postep-talia:hover {
-  background: var(--szklo-jasne);
+.postep-talia .rewers {
+  --r-talia: 10px;
+  --obrzeze: 4px;
+  --numer: 1.35rem;
+  --numer-as: 1rem;
+}
+
+/* Małe talie: dwie krawędzie wystarczą, żeby było widać stos. */
+.postep-talia .rewers {
+  --g: 4px !important;
+  --krawedzie: 0 0 0 1px rgb(7 69 47 / 0.14), 0 1px #b5d6bc, 0 2px #fff, 0 3px #b5d6bc, 0 4px #fff !important;
 }
 
 .postep-talia__tekst {
   display: grid;
-  gap: 2px;
+  gap: 6px;
 }
 
 .postep-talia__tytul {
-  font-weight: 650;
-  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
 }
 
 .postep-talia__stan {
   font-size: 0.9375rem;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
-/* Najczęściej mylone. */
+.postep .pasek-kart {
+  background: var(--mgla-2);
+}
+
 .mylone {
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+  gap: 20px var(--odstep);
   margin: 0;
   padding: 0;
   list-style: none;
-  border-top: 1.5px solid var(--tusz);
 }
 
 .mylony {
   display: grid;
-  grid-template-columns: 96px minmax(0, 1fr) auto;
+  grid-template-columns: 132px minmax(0, 1fr) auto;
   align-items: center;
   gap: 18px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--linia);
-  color: var(--tusz);
+  border-radius: 16px;
   text-decoration: none;
-}
-
-.mylony:hover .mylony__nazwa {
-  text-decoration: underline;
 }
 
 .mylony__miniatura {
   position: relative;
   display: block;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
-  border-radius: 3px;
-  background: var(--szklo-jasne);
+  border-radius: 14px;
+  background: var(--mgla);
 }
 
 .mylony__miniatura img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  mix-blend-mode: multiply;
 }
 
 .mylony__tresc {
   display: grid;
-  gap: 2px;
-  min-width: 0;
+  gap: 4px;
 }
 
 .mylony__nazwa {
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.2;
 }
 
 .mylony__z {
   font-size: 0.9375rem;
-  line-height: 1.4;
-  color: var(--tusz-2);
+  line-height: 1.35;
+  color: var(--lisc-2);
 }
 
 .mylony__licznik {
@@ -239,77 +233,69 @@
   white-space: nowrap;
 }
 
-/* Zerowanie. */
 .zerowanie {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px 32px;
-  padding: 24px 0 0;
-  border-top: 1.5px solid var(--linia);
+  gap: 18px 32px;
+  padding-top: 32px;
+  border-top: 3px solid var(--mgla-2);
 }
 
 .zerowanie__tekst {
   display: grid;
-  gap: 6px;
-  max-width: 40rem;
+  gap: 8px;
+  max-width: 44rem;
 }
 
 .zerowanie__tytul {
-  font-size: var(--t1);
+  font-size: 1.5rem;
 }
 
 @media (max-width: 1099px) {
-  .ostrosci__wiersz {
-    grid-template-columns: 200px minmax(0, 1fr);
+  .szkielka {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .szkielka__cwiczenie {
+    grid-column: span min(5, var(--ile));
+  }
+
+  .szkielka__lista {
+    grid-template-columns: repeat(min(5, var(--ile)), minmax(0, 1fr));
   }
 }
 
 @media (max-width: 719px) {
+  .postep {
+    gap: 44px;
+  }
+
   .bilans {
-    margin-bottom: 44px;
+    margin-top: -24px;
   }
 
-  .bilans__zdanie {
-    font-size: var(--t1);
-  }
-
-  .bilans__fiszki {
-    font-size: 1.0625rem;
-  }
-
-  .postep__sekcja {
-    margin-bottom: 48px;
-  }
-
-  .ostrosci__wiersz {
+  .szkielka {
     grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-    padding: 18px 0;
+    gap: 36px;
   }
 
-  .ostrosci__preparaty {
+  .szkielka__cwiczenie {
+    grid-column: auto;
+  }
+
+  .szkielka__lista {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px 8px;
-  }
-
-  .preparat-ostrosc__nazwa {
-    font-size: 0.8125rem;
-  }
-
-  .postep-talie {
-    grid-template-columns: minmax(0, 1fr);
+    gap: 20px 12px;
   }
 
   .mylony {
-    grid-template-columns: 72px minmax(0, 1fr);
-    gap: 6px 14px;
+    grid-template-columns: 104px minmax(0, 1fr);
   }
 
   .mylony__licznik {
     grid-column: 2;
-    font-size: 0.9375rem;
   }
 
   .zerowanie .przycisk {

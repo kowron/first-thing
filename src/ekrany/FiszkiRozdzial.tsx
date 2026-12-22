@@ -5,69 +5,76 @@ import { ileUmiem, kartyDoPowtorki, type PostepFiszek } from '../fiszki/postep';
 import { useFiszki } from '../fiszki/StanFiszek';
 import { adresNauki, idsKart, kartyWyboru, type Poziom, type TaliaTekstu } from '../fiszki/talie';
 import { Dialog } from '../komponenty/Dialog';
+import { IkonaPowtorz, IkonaWstecz } from '../komponenty/Ikony';
+import { Rewers, WierzchTalii } from '../komponenty/Karty';
 import { PasekKart } from '../komponenty/PasekKart';
 import { sierotki } from '../komponenty/typografia';
-import { IkonaDalej, IkonaPowtorz, IkonaPtaszek, IkonaWstecz } from '../komponenty/Ikony';
 import { odmiana } from '../logika/tekst';
+import { barwaTalii, wzorPoziomu } from '../wzory/katalog';
 import './FiszkiRozdzial.css';
 
-function WierszPoziomu({
-  talia,
-  poziom,
-  postep,
-  kliniczne,
-}: {
+type KupkaProps = {
   talia: TaliaTekstu;
   poziom: Poziom;
+  /** Który z kolei i ile ich jest: dalsze poziomy mają drobniejszy wzór. */
+  nr: number;
+  ile: number;
   postep: PostepFiszek;
   kliniczne: boolean;
-}) {
+};
+
+function KupkaPoziomu({ talia, poziom, nr, ile, postep, kliniczne }: KupkaProps) {
   const ids = idsKart({ karty: kartyWyboru(talia, { poziom: poziom.kod, kliniczne }) });
   const umiem = ileUmiem(postep, talia.id, ids);
   const nie = kartyDoPowtorki(postep, talia.id, ids).length;
   const caly = ids.length > 0 && umiem === ids.length;
+  const zaczety = umiem > 0 || nie > 0;
+  const podsumowanie = !/^\d+$/.test(poziom.znak);
   const tresc = (
     <>
-      <span className={`poziom__znak${caly ? ' poziom__znak--umiany' : ''}`} aria-hidden="true">
-        {caly ? <IkonaPtaszek rozmiar={18} strokeWidth={2.6} /> : poziom.znak}
-      </span>
+      <Rewers
+        wzor={wzorPoziomu(talia, nr, ile)}
+        numer={podsumowanie ? 'P' : poziom.znak}
+        kart={Math.max(1, ids.length)}
+        barwa={barwaTalii(talia)}
+        kreci={ids.length > 0}
+        className="poziom__karty"
+      />
       <span className="poziom__tekst">
-        <span className="poziom__nazwa">
-          {poziom.nazwa}
-          {poziom.szansa && <span className="poziom__szansa"> · {poziom.szansa}</span>}
-        </span>
-        {poziom.opis && <span className="poziom__opis">{poziom.opis}</span>}
-      </span>
-      <span className="poziom__stan">
+        <span className="poziom__nazwa">{poziom.nazwa}</span>
+        {poziom.szansa && <span className="poziom__szansa">{poziom.szansa}</span>}
+        {poziom.opis && <span className="poziom__opis">{sierotki(poziom.opis)}</span>}
         {ids.length === 0 ? (
-          <span className="poziom__liczby">brak kart klinicznych</span>
+          <span className="poziom__stan">brak kart klinicznych</span>
         ) : (
           <>
-            <span className="poziom__liczby">
+            {zaczety && <PasekKart umiem={umiem} z={ids.length} />}
+            <span className="poziom__stan">
               {caly ? (
-                <>umiesz wszystkie {ids.length}</>
-              ) : (
+                `umiesz wszystkie ${ids.length}`
+              ) : zaczety ? (
                 <>
                   umiesz <span className="liczby">{umiem}</span> z&nbsp;<span className="liczby">{ids.length}</span>
                 </>
+              ) : (
+                kart(ids.length)
               )}
-              {nie > 0 && <span className="poziom__nie">, do powtórki {nie}</span>}
+              {nie > 0 && (
+                <>
+                  <span className="ukryte">, </span>
+                  <span className="talia__nie">do powtórki {nie}</span>
+                </>
+              )}
             </span>
-            <PasekKart umiem={umiem} z={ids.length} />
           </>
         )}
       </span>
-      {ids.length > 0 && (
-        <span className="poziom__strzalka" aria-hidden="true">
-          <IkonaDalej rozmiar={20} />
-        </span>
-      )}
     </>
   );
   return (
     <li>
       {ids.length > 0 ? (
-        <Link to={adresNauki(talia, { poziom: poziom.kod, kliniczne })} className="poziom">
+        <Link to={adresNauki(talia, { poziom: poziom.kod, kliniczne })} className="poziom" data-kreci>
           {tresc}
         </Link>
       ) : (
@@ -99,67 +106,76 @@ export function FiszkiRozdzial({ talia }: { talia: TaliaTekstu }) {
 
   return (
     <div className="rozdzial strona">
-      <Link to="/fiszki" className="link rozdzial__wstecz">
-        <IkonaWstecz rozmiar={18} /> Wszystkie talie
-      </Link>
-
-      <header className="naglowek-strony rozdzial__glowa">
-        <p className="rozdzial__skad">
-          {talia.kolokwium.nazwa} · Junqueira, {talia.etykieta.toLocaleLowerCase('pl')}
-        </p>
-        <h1 className="tytul-strony">{sierotki(talia.tytul)}</h1>
-        <p className="wstep">
-          {kart(talia.karty.length)}
-          {zaczeta ? (
-            <>
-              , umiesz <span className="liczby">{ileUmiem(postep, talia.id, idsKart(talia))}</span>
-            </>
-          ) : null}
-          .{' '}
-          {talia.poziomy.length > 0
-            ? 'Najpierw podsumowanie, potem poziomy od największej do najmniejszej szansy na pytanie.'
-            : 'Karty idą w kolejności podręcznika.'}
-        </p>
-      </header>
-
-      <div className="rozdzial__akcje">
-        <Link to={adresNauki(talia, { kliniczne })} className="przycisk przycisk--glowny przycisk--duzy">
-          {zaczeta ? 'Ucz się dalej' : 'Zacznij naukę'}
-          <span className="rozdzial__akcja-dopisek">{kliniczne ? 'kliniczne z całego rozdziału' : 'cały rozdział'}</span>
-        </Link>
-        {nie > 0 && (
-          <Link to={adresNauki(talia, { kliniczne, powtorka: true })} className="przycisk przycisk--drugi przycisk--duzy">
-            <IkonaPowtorz rozmiar={18} />
-            Powtórz „jeszcze nie”
-            <span className="licznik">{nie}</span>
+      <header className="rozdzial__glowa" data-kreci>
+        <WierzchTalii talia={talia} className="rozdzial__talia" />
+        <div className="rozdzial__tekst">
+          <Link to="/fiszki" className="link rozdzial__wstecz">
+            <IkonaWstecz rozmiar={18} /> Wszystkie talie
           </Link>
-        )}
-        {ileKlinicznych > 0 && (
-          <label className="przelacznik-wl rozdzial__kliniczne">
-            <input type="checkbox" role="switch" checked={kliniczne} onChange={(e) => przelacz(e.target.checked)} />
-            <span className="przelacznik-wl__tor" aria-hidden="true" />
-            <span>
-              Tylko kliniczne <span className="rozdzial__ile">({ileKlinicznych})</span>
-            </span>
-          </label>
-        )}
-      </div>
-
-      {kliniczne && (
-        <p className="rozdzial__filtr" role="status">
-          Pokazane są tylko karty kliniczne: umiesz <span className="liczby">{umiem}</span> z&nbsp;
-          <span className="liczby">{ids.length}</span>.
-        </p>
-      )}
+          <h1 className="tytul-strony">{sierotki(talia.tytul)}</h1>
+          <p className="wstep">
+            {talia.kolokwium.nazwa}, {talia.etykieta.toLocaleLowerCase('pl')} Junqueiry. {kart(talia.karty.length)}
+            {zaczeta && (
+              <>
+                , umiesz <span className="liczby">{ileUmiem(postep, talia.id, idsKart(talia))}</span>
+              </>
+            )}
+            .
+          </p>
+          <div className="rozdzial__akcje">
+            <Link to={adresNauki(talia, { kliniczne })} className="przycisk przycisk--glowny przycisk--duzy">
+              {zaczeta ? 'Ucz się dalej' : 'Zacznij naukę'}
+            </Link>
+            {nie > 0 && (
+              <Link
+                to={adresNauki(talia, { kliniczne, powtorka: true })}
+                className="przycisk przycisk--drugi przycisk--duzy"
+              >
+                <IkonaPowtorz rozmiar={18} />
+                Powtórz „jeszcze nie”
+                <span className="licznik">{nie}</span>
+              </Link>
+            )}
+          </div>
+          {ileKlinicznych > 0 && (
+            <label className="przelacznik-wl rozdzial__kliniczne">
+              <input type="checkbox" role="switch" checked={kliniczne} onChange={(e) => przelacz(e.target.checked)} />
+              <span className="przelacznik-wl__tor" aria-hidden="true" />
+              <span>
+                Tylko kliniczne <span className="rozdzial__ile">({ileKlinicznych})</span>
+              </span>
+            </label>
+          )}
+          {kliniczne && (
+            <p className="rozdzial__filtr" role="status">
+              Liczą się tylko karty kliniczne: umiesz <span className="liczby">{umiem}</span> z&nbsp;
+              <span className="liczby">{ids.length}</span>.
+            </p>
+          )}
+        </div>
+      </header>
 
       {talia.poziomy.length > 0 && (
         <section className="rozdzial__poziomy" aria-labelledby="poziomy-tytul">
-          <h2 id="poziomy-tytul" className="sekcja-tytul">
-            Poziomy
-          </h2>
+          <div className="rozdzial__poziomy-glowa">
+            <h2 id="poziomy-tytul" className="sekcja-tytul">
+              Poziomy
+            </h2>
+            <p className="wstep">
+              Od tego, o co najpewniej zapytają, do szczegółów. Im drobniejszy wzór, tym drobniejsze fakty.
+            </p>
+          </div>
           <ol className="poziomy">
-            {talia.poziomy.map((p) => (
-              <WierszPoziomu key={p.kod} talia={talia} poziom={p} postep={postep} kliniczne={kliniczne} />
+            {talia.poziomy.map((p, i) => (
+              <KupkaPoziomu
+                key={p.kod}
+                talia={talia}
+                poziom={p}
+                nr={i}
+                ile={talia.poziomy.length}
+                postep={postep}
+                kliniczne={kliniczne}
+              />
             ))}
           </ol>
         </section>

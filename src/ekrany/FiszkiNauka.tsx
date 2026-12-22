@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type Ref } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type Ref } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { tekstHtml } from '../fiszki/html';
@@ -20,10 +20,14 @@ import {
 import { Dialog } from '../komponenty/Dialog';
 import { Fiszka } from '../komponenty/Fiszka';
 import { IkonaPowtorz, IkonaPtaszek, IkonaWstecz, IkonaZamknij } from '../komponenty/Ikony';
+import { krawedzie, Rewers, Wachlarz } from '../komponenty/Karty';
 import { TekstWiersza } from '../komponenty/TekstKarty';
+import { sierotki } from '../komponenty/typografia';
 import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { przetasuj } from '../logika/losowanie';
 import { odmiana } from '../logika/tekst';
+import { barwaTalii, wzorKarty } from '../wzory/katalog';
+import { Wzor } from '../wzory/Wzor';
 import './FiszkiNauka.css';
 
 /** Co jest w sesji: cała talia zdjęć albo wybór z talii z pytaniami. */
@@ -52,7 +56,11 @@ function zakresZdjec(t: Talia): Zakres {
     tasuj: true,
     dalej:
       nastepna && nastepna.rodzaj === 'zdjecia'
-        ? { do: `/fiszki/${nastepna.id}`, tekst: `Następna talia: ćwiczenie ${nastepna.zajecia}`, ukryte: `, ${tytulZajec(nastepna.zajecia)}` }
+        ? {
+            do: `/fiszki/${nastepna.id}`,
+            tekst: `Następna talia: ćwiczenie ${nastepna.zajecia}`,
+            ukryte: `, ${tytulZajec(nastepna.zajecia)}`,
+          }
         : undefined,
   };
 }
@@ -63,7 +71,8 @@ function zakresTekstu(t: TaliaTekstu, wybor: WyborKart, powtorka: boolean): Zakr
   if (wybor.kliniczne) czesci.push('kliniczne');
   if (powtorka) czesci.push('powtórka');
   const i = poziom ? t.poziomy.indexOf(poziom) : -1;
-  const nastepny = i >= 0 ? t.poziomy.slice(i + 1).find((p) => kartyWyboru(t, { ...wybor, poziom: p.kod }).length > 0) : undefined;
+  const nastepny =
+    i >= 0 ? t.poziomy.slice(i + 1).find((p) => kartyWyboru(t, { ...wybor, poziom: p.kod }).length > 0) : undefined;
   return {
     karty: kartyWyboru(t, wybor),
     tytul: czesci.join(' · '),
@@ -123,6 +132,19 @@ function czyMniejRuchu(): boolean {
   return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
+/** Ustawia karcie cel lotu: stos po właściwej stronie, a gdy go nie widać (telefon) — brzeg ekranu. */
+function wycelujLot(karta: HTMLElement | null, stos: HTMLElement | null, wPrawo: boolean) {
+  if (!karta) return;
+  const k = karta.getBoundingClientRect();
+  const s = stos?.getBoundingClientRect();
+  const widac = s && s.width > 0;
+  const dx = widac ? s.left + s.width / 2 - (k.left + k.width / 2) : (wPrawo ? 1 : -1) * window.innerWidth * 0.9;
+  const dy = widac ? s.top + s.height / 2 - (k.top + k.height / 2) : -40;
+  karta.style.setProperty('--lot-x', `${dx}px`);
+  karta.style.setProperty('--lot-y', `${dy}px`);
+  karta.style.setProperty('--lot-skala', String(widac ? s.width / k.width : 0.9));
+}
+
 /** Odpowiedź z tyłu karty, do odczytania przez czytnik ekranu po odwróceniu. */
 function tekstOdpowiedzi(k: Karta): string {
   if (k.rodzaj === 'tekst') return tekstHtml(k.tyl);
@@ -146,6 +168,8 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
   const zegar = useRef<number | undefined>(undefined);
   const kartaRef = useRef<HTMLDivElement>(null);
   const koniecRef = useRef<HTMLHeadingElement>(null);
+  const stosNie = useRef<HTMLDivElement>(null);
+  const stosUmiem = useRef<HTMLDivElement>(null);
 
   const karta = poId.get(sesja.kolejka[sesja.nr] ?? '');
   const pusto = sesja.kolejka.length === 0;
@@ -171,8 +195,9 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
       if (czyMniejRuchu()) {
         dalej();
       } else {
+        wycelujLot(kartaRef.current, (umiem ? stosUmiem : stosNie).current, umiem);
         setWyjscie(umiem ? 'umiem' : 'nie');
-        zegar.current = window.setTimeout(dalej, 270);
+        zegar.current = window.setTimeout(dalej, 330);
       }
     },
     [karta, odwrocona, wyjscie, oznacz, talia.id],
@@ -230,9 +255,11 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
   const tytul = zakres.tytul;
   const wSesji = sesja.kolejka.length;
   const tekstowa = talia.rodzaj === 'tekst';
+  const oznaczone = sesja.kolejka.slice(0, sesja.nr);
+  const naStosie = (umiem: boolean) => oznaczone.filter((kid) => sesja.wyniki[kid] === umiem);
 
   return (
-    <div className="nauka">
+    <div className="nauka" style={{ '--barwa': barwaTalii(talia) } as CSSProperties}>
       <header className="nauka-pasek">
         <div className="nauka-pasek__wnetrze">
           <Link to={zakres.powrot.do} className="nauka-pasek__wstecz">
@@ -242,7 +269,13 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
               <span className="ukryte">{tekstowa ? ', lista poziomów' : ', wszystkie talie'}</span>
             </span>
           </Link>
-          <p className="nauka-pasek__tytul">{tytul}</p>
+          <p className="nauka-pasek__tytul">{sierotki(tytul)}</p>
+          {!pusto && !koniec && (
+            <p className="nauka-pasek__licznik">
+              <span className="nauka-pasek__karta">Karta </span>
+              <span className="liczby">{sesja.nr + 1}</span> z&nbsp;<span className="liczby">{wSesji}</span>
+            </p>
+          )}
           {/* Talię z pytaniami zeruje się w widoku rozdziału — tu łatwo byłoby wyzerować cały rozdział z poziomu. */}
           {!tekstowa && talia.karty.length > 0 && (
             <button type="button" className="link-przycisk nauka-pasek__reset" onClick={() => setReset(true)}>
@@ -253,7 +286,7 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
       </header>
 
       {pusto ? (
-        <div className="strona nauka__pusto">
+        <div className="strona">
           <div className="pusto">
             <h1 className="pusto__tytul">
               {zakres.powtorka
@@ -274,6 +307,7 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
         </div>
       ) : koniec ? (
         <KoniecSesji
+          talia={talia}
           zakres={zakres}
           sesja={sesja}
           poId={poId}
@@ -285,44 +319,48 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
         />
       ) : (
         karta && (
-          <div className="nauka__stol strona">
+          <div className="nauka__stol">
             <h1 className="ukryte">{tytul}</h1>
             <div className="nauka__postep">
               {wSesji > MAKS_KRESEK ? (
                 <PasekCiagly sesja={sesja} />
               ) : (
-              <ol className="kreski" aria-label="Karty w tej sesji">
-                {sesja.kolejka.map((kid, i) => {
-                  const w = sesja.wyniki[kid];
-                  const stan = w === undefined ? (i === sesja.nr ? 'teraz' : 'czeka') : w ? 'dobrze' : 'zle';
-                  const opis = w === undefined ? (i === sesja.nr ? 'bieżąca' : 'przed tobą') : w ? 'umiem' : 'jeszcze nie';
-                  return (
-                    <li key={kid} className={`kreski__kreska kreski__kreska--${stan}`}>
-                      <span className="ukryte">
-                        Karta {i + 1}: {opis}
-                      </span>
-                    </li>
-                  );
-                })}
-              </ol>
+                <ol className="kreski" aria-label="Karty w tej sesji">
+                  {sesja.kolejka.map((kid, i) => {
+                    const w = sesja.wyniki[kid];
+                    const stan = w === undefined ? (i === sesja.nr ? 'teraz' : 'czeka') : w ? 'dobrze' : 'zle';
+                    const opis = w === undefined ? (i === sesja.nr ? 'bieżąca' : 'przed tobą') : w ? 'umiem' : 'jeszcze nie';
+                    return (
+                      <li key={kid} className={`kreski__kreska kreski__kreska--${stan}`}>
+                        <span className="ukryte">
+                          Karta {i + 1}: {opis}
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ol>
               )}
-              <p className="nauka__licznik">
-                Karta <span className="liczby">{sesja.nr + 1}</span> z&nbsp;<span className="liczby">{wSesji}</span>
-              </p>
             </div>
 
-            {/* Sama karta jest przełącznikiem: klik, dotyk, spacja albo Enter ją odwracają
-                (klawisze obsługuje nasłuch na całym oknie). Nazwą jest widoczna strona karty. */}
-            <div
-              ref={kartaRef}
-              className="nauka__karta ostrzenie"
-              key={karta.id}
-              role="button"
-              tabIndex={0}
-              aria-pressed={odwrocona}
-              aria-describedby="nauka-jak"
-            >
-              <Fiszka karta={karta} odwrocona={odwrocona} onOdwroc={odwroc} wyjscie={wyjscie} />
+            <Kupka ref={stosNie} strona="nie" talia={talia} karty={naStosie(false)} />
+            <Kupka ref={stosUmiem} strona="umiem" talia={talia} karty={naStosie(true)} />
+
+            <div className="nauka__miejsce">
+              {/* Reszta talii pod kartą: im mniej kart zostało, tym cieńsza. */}
+              <div className="nauka__talia" style={krawedzie(Math.min(8, wSesji - sesja.nr - 1))} aria-hidden="true" />
+              {/* Sama karta jest przełącznikiem: klik, dotyk, spacja albo Enter ją odwracają
+                  (klawisze obsługuje nasłuch na całym oknie). Nazwą jest widoczna strona karty. */}
+              <div
+                ref={kartaRef}
+                className={`nauka__karta${wyjscie ? ' nauka__karta--leci' : ''}`}
+                key={karta.id}
+                role="button"
+                tabIndex={0}
+                aria-pressed={odwrocona}
+                aria-describedby="nauka-jak"
+              >
+                <Fiszka karta={karta} talia={talia} odwrocona={odwrocona} onOdwroc={odwroc} wyjscie={wyjscie} />
+              </div>
             </div>
             <p id="nauka-jak" className="ukryte">
               Odwraca kartę.
@@ -335,18 +373,33 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
               {/* Klucze są potrzebne: bez nich React użyłby tego samego przycisku DOM
                   dla „Pokaż odpowiedź” i „Jeszcze nie”, a fokus przeszedłby na ten drugi. */}
               {!odwrocona ? (
-                <button key="pokaz" type="button" className="przycisk przycisk--glowny przycisk--duzy nauka__pokaz" onClick={odwroc}>
+                <button
+                  key="pokaz"
+                  type="button"
+                  className="przycisk przycisk--glowny przycisk--duzy nauka__pokaz"
+                  onClick={odwroc}
+                >
                   Pokaż odpowiedź
                   <kbd className="klawisz">Spacja</kbd>
                 </button>
               ) : (
                 [
-                  <button key="nie" type="button" className="przycisk przycisk--duzy nauka__nie" onClick={() => zaznacz(false)}>
+                  <button
+                    key="nie"
+                    type="button"
+                    className="przycisk przycisk--duzy nauka__nie"
+                    onClick={() => zaznacz(false)}
+                  >
                     <IkonaZamknij rozmiar={18} strokeWidth={2.4} />
                     Jeszcze nie
                     <kbd className="klawisz">1</kbd>
                   </button>,
-                  <button key="umiem" type="button" className="przycisk przycisk--duzy nauka__umiem" onClick={() => zaznacz(true)}>
+                  <button
+                    key="umiem"
+                    type="button"
+                    className="przycisk przycisk--duzy nauka__umiem"
+                    onClick={() => zaznacz(true)}
+                  >
                     <IkonaPtaszek rozmiar={20} strokeWidth={2.4} />
                     Umiem
                     <kbd className="klawisz">2</kbd>
@@ -383,6 +436,31 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
   );
 }
 
+type KupkaProps = { ref: Ref<HTMLDivElement>; strona: 'nie' | 'umiem'; talia: Talia; karty: string[] };
+
+/** Stos odłożonych kart: na wierzchu rewers ostatniej, obok ich liczba. Ozdoba — to samo mówi pasek. */
+function Kupka({ ref, strona, talia, karty }: KupkaProps) {
+  const ostatnia = karty[karty.length - 1];
+  return (
+    <div className={`kupka kupka--${strona}`} aria-hidden="true">
+      <div ref={ref} className="kupka__karty">
+        {ostatnia && (
+          <Rewers
+            key={ostatnia}
+            wzor={wzorKarty(talia, ostatnia)}
+            kart={Math.min(192, karty.length * 24)}
+            barwa={barwaTalii(talia)}
+            okres={150}
+          />
+        )}
+      </div>
+      <p className="kupka__podpis">
+        {strona === 'umiem' ? 'Umiem' : 'Jeszcze nie'} <span className="liczby">{karty.length}</span>
+      </p>
+    </div>
+  );
+}
+
 /** Pasek długiej sesji: zielone „umiem”, eozynowe „jeszcze nie”, reszta pusta. */
 function PasekCiagly({ sesja }: { sesja: Sesja }) {
   const n = sesja.kolejka.length;
@@ -403,6 +481,7 @@ function PasekCiagly({ sesja }: { sesja: Sesja }) {
 }
 
 type KoniecProps = {
+  talia: Talia;
   zakres: Zakres;
   sesja: Sesja;
   poId: Map<string, Karta>;
@@ -413,7 +492,7 @@ type KoniecProps = {
   onCalosc: () => void;
 };
 
-function KoniecSesji({ zakres, sesja, poId, ileKart, umiemWTalii, tytulRef, onPowtorz, onCalosc }: KoniecProps) {
+function KoniecSesji({ talia, zakres, sesja, poId, ileKart, umiemWTalii, tytulRef, onPowtorz, onCalosc }: KoniecProps) {
   const umiem = sesja.kolejka.filter((id) => sesja.wyniki[id]);
   const nie = sesja.kolejka.filter((id) => sesja.wyniki[id] === false);
   const wszystkie = umiemWTalii === ileKart;
@@ -421,16 +500,45 @@ function KoniecSesji({ zakres, sesja, poId, ileKart, umiemWTalii, tytulRef, onPo
 
   return (
     <div className="strona koniec-sesji">
-      <header className="koniec-sesji__glowa">
-        <h1 ref={tytulRef} tabIndex={-1} className="koniec-sesji__tytul ostrzenie-pisma">
-          {wszystkie ? (tekstowa ? 'Wszystko umiane.' : 'Cała talia umiana.') : 'Koniec sesji.'}
-        </h1>
-        <p className="koniec-sesji__wynik">
-          Umiem: <span className="liczby">{umiem.length}</span>, jeszcze nie: <span className="liczby">{nie.length}</span>.{' '}
-          {tekstowa ? 'W\u00a0tym wyborze' : 'W\u00a0całej talii'} umiesz <span className="liczby">{umiemWTalii}</span> z&nbsp;
-          {kart(ileKart)}.
-        </p>
-      </header>
+      <div className={`koniec-sesji__gora${tekstowa ? ' koniec-sesji__gora--wachlarz' : ''}`}>
+        <div className="koniec-sesji__tekst">
+          <header className="koniec-sesji__glowa">
+            <h1 ref={tytulRef} tabIndex={-1} className="tytul-strony koniec-sesji__tytul">
+              {wszystkie ? (tekstowa ? 'Wszystko umiane.' : 'Cała talia umiana.') : 'Koniec sesji.'}
+            </h1>
+            <p className="koniec-sesji__wynik">
+              Umiem: <span className="liczby">{umiem.length}</span>, jeszcze nie:{' '}
+              <span className="liczby">{nie.length}</span>. {tekstowa ? 'W\u00a0tym wyborze' : 'W\u00a0całej talii'} umiesz{' '}
+              <span className="liczby">{umiemWTalii}</span> z&nbsp;
+              {kart(ileKart)}.
+            </p>
+          </header>
+          <div className="koniec-sesji__przyciski">
+            {nie.length > 0 ? (
+              <button type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={() => onPowtorz(nie)}>
+                <IkonaPowtorz rozmiar={18} />
+                Powtórz „jeszcze nie”
+                <span className="licznik">{nie.length}</span>
+              </button>
+            ) : (
+              <button type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={onCalosc}>
+                <IkonaPowtorz rozmiar={18} />
+                {tekstowa ? 'Przejrzyj wszystko jeszcze raz' : 'Przejrzyj całą talię jeszcze raz'}
+              </button>
+            )}
+            {zakres.dalej && (
+              <Link to={zakres.dalej.do} className="przycisk przycisk--drugi przycisk--duzy">
+                {zakres.dalej.tekst}
+                {zakres.dalej.ukryte && <span className="ukryte">{zakres.dalej.ukryte}</span>}
+              </Link>
+            )}
+            <Link to={zakres.powrot.do} className="link">
+              {tekstowa ? 'Wróć do rozdziału' : 'Wszystkie talie'}
+            </Link>
+          </div>
+        </div>
+        {tekstowa && <Wachlarz talia={talia} karty={umiem.length >= 3 ? umiem : sesja.kolejka} />}
+      </div>
 
       {tekstowa ? (
         nie.length > 0 && (
@@ -460,8 +568,12 @@ function KoniecSesji({ zakres, sesja, poId, ileKart, umiemWTalii, tytulRef, onPo
               const wiem = sesja.wyniki[kid] === true;
               return (
                 <li key={kid} className={`klatka-fiszki klatka-fiszki--${wiem ? 'umiem' : 'nie'}`}>
-                  <span className="ostrosc klatka-fiszki__zdjecie" data-poziom={wiem ? 3 : 0}>
-                    {src && <ZdjeciePreparatu src={src} alt="" loading="lazy" maly />}
+                  <span className="klatka-fiszki__karta">
+                    {wiem ? (
+                      src && <ZdjeciePreparatu src={src} alt="" loading="lazy" maly />
+                    ) : (
+                      <Wzor wzor={wzorKarty(talia, kid)} okres={96} />
+                    )}
                   </span>
                   <span className="ukryte">
                     {znajdz(k.preparatId)?.nazwa ?? ''}: {wiem ? 'umiem' : 'jeszcze nie'}
@@ -470,33 +582,9 @@ function KoniecSesji({ zakres, sesja, poId, ileKart, umiemWTalii, tytulRef, onPo
               );
             })}
           </ol>
-          <p className="koniec-sesji__legenda">Ostre karty umiesz, rozmyte jeszcze wrócą.</p>
+          <p className="koniec-sesji__legenda">Odkryte karty umiesz. Te, które leżą wzorem do góry, jeszcze wrócą.</p>
         </>
       )}
-
-      <div className="koniec-sesji__przyciski">
-        {nie.length > 0 ? (
-          <button type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={() => onPowtorz(nie)}>
-            <IkonaPowtorz rozmiar={18} />
-            Powtórz „jeszcze nie”
-            <span className="licznik">{nie.length}</span>
-          </button>
-        ) : (
-          <button type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={onCalosc}>
-            <IkonaPowtorz rozmiar={18} />
-            {tekstowa ? 'Przejrzyj wszystko jeszcze raz' : 'Przejrzyj całą talię jeszcze raz'}
-          </button>
-        )}
-        {zakres.dalej && (
-          <Link to={zakres.dalej.do} className="przycisk przycisk--drugi przycisk--duzy">
-            {zakres.dalej.tekst}
-            {zakres.dalej.ukryte && <span className="ukryte">{zakres.dalej.ukryte}</span>}
-          </Link>
-        )}
-        <Link to={zakres.powrot.do} className="link">
-          {tekstowa ? 'Wróć do rozdziału' : 'Wszystkie talie'}
-        </Link>
-      </div>
     </div>
   );
 }

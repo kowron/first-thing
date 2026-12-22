@@ -1,179 +1,208 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { adresObrazu, preparat as znajdz } from '../dane/indeks';
+import { preparat as znajdz } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
+import { tekstHtml } from '../fiszki/html';
+import { ileUmiem, kolejkaNauki, type PostepFiszek } from '../fiszki/postep';
 import { useFiszki } from '../fiszki/StanFiszek';
-import { ileUmiem } from '../fiszki/postep';
-import { idsKart, taliaDoNauki, type KartaZdjecie } from '../fiszki/talie';
+import { idsKart, taliaDoNauki, TALIE_TEKSTU, TALIE_ZDJEC, type Karta, type Talia } from '../fiszki/talie';
 import { Fiszka } from '../komponenty/Fiszka';
-import { IkonaObroc } from '../komponenty/Ikony';
-import { PasekOstrosci } from '../komponenty/PasekOstrosci';
+import { Rewers } from '../komponenty/Karty';
 import { opisRundy, pulaRundy } from '../komponenty/runda';
-import { malaPierwsza } from '../komponenty/typografia';
-import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
-import { statystyki } from '../logika/postep';
+import { malaPierwsza, sierotki } from '../komponenty/typografia';
+import { stanPreparatu, statystyki } from '../logika/postep';
 import { odmiana } from '../logika/tekst';
 import { useStan } from '../stan';
+import { barwaTalii, KADRY_STARTU, wzorKarty, wzorTalii } from '../wzory/katalog';
+import { SzkielkoPreparatu } from '../wzory/Szkielko';
+import { ZywyWzor } from '../wzory/ZywyWzor';
 import './Start.css';
 
-/**
- * Zdjęcia do dużych kadrów na starcie: [preparat, indeks zdjęcia]. Tylko takie,
- * na których nie ma nadrukowanych podpisów, bo lewy kadr pyta „Co to za preparat?”.
- */
-const KADRY: [string, number][] = [
-  ['nablonek-jednowarstwowy-walcowaty', 1],
-  ['krew-zaby', 0],
-  ['grasica', 1],
-  ['tkanka-miesniowa-poprzecznie-prazkowana-serca', 1],
-  ['tkanka-miesniowa-gladka', 1],
-  ['wrzeciono-miesniowe', 1],
-  ['nablonek-wielowarstwowy-plaski', 1],
-  ['nablonek-jednowarstwowy-szescienny', 1],
-  ['krew-czlowieka', 1],
-].filter(([id, i]) => znajdz(id as string)?.obrazy[i as number]) as [string, number][];
+/** Talia na Start: ta, w której ostatnio była nauka; na początku pierwszy rozdział z pytaniami. */
+function taliaNaStart(p: PostepFiszek): Talia | undefined {
+  return (p.ostatniaTalia ? taliaDoNauki(p) : TALIE_TEKSTU[0]) ?? taliaDoNauki(p);
+}
 
-function losujDwa(): [[string, number], [string, number]] {
-  const a = Math.floor(Math.random() * KADRY.length);
-  let b = Math.floor(Math.random() * (KADRY.length - 1));
-  if (b >= a) b++;
-  return [KADRY[a], KADRY[b] ?? KADRY[a]];
+/** Następna karta z tej talii, która ładnie mieści się na małej karcie. */
+function kartaNaStart(p: PostepFiszek, t: Talia): Karta | undefined {
+  const poId = new Map<string, Karta>(t.karty.map((k) => [k.id, k]));
+  const kolejka = kolejkaNauki(p, t.id, idsKart(t)).map((id) => poId.get(id)!);
+  const krotka = (k: Karta) => k.rodzaj === 'zdjecie' || (tekstHtml(k.przod).length <= 70 && tekstHtml(k.tyl).length <= 110);
+  return kolejka.find(krotka) ?? kolejka[0];
 }
 
 export function Start() {
   const { postep, ustawienia, rozpocznijRunde } = useStan();
   const { postep: postepFiszek } = useFiszki();
   const navigate = useNavigate();
-  const [[kadrSlajdu, kadrKarty]] = useState(losujDwa);
+  const nowy = Object.keys(postep.preparaty).length === 0;
+  // Pierwszy raz zawsze nerka (najładniejsza), potem co wejście inny preparat.
+  const [nr, setNr] = useState(() => (nowy ? 0 : Math.floor(Math.random() * KADRY_STARTU.length)));
+  const [otwarte, setOtwarte] = useState(false);
   const [odwrocona, setOdwrocona] = useState(false);
 
-  const st = statystyki(postep, PREPARATY);
-  const prepSlajdu = znajdz(kadrSlajdu[0])!;
-  const karta: KartaZdjecie = {
-    rodzaj: 'zdjecie',
-    id: 'start',
-    preparatId: kadrKarty[0],
-    obrazIndex: kadrKarty[1],
-  };
-  const prepKarty = znajdz(kadrKarty[0])!;
+  const kadr = KADRY_STARTU[nr % KADRY_STARTU.length];
+  const prep = znajdz(kadr.preparatId)!;
 
-  const dalej = taliaDoNauki(postepFiszek);
-  const umiemWDalej = dalej ? ileUmiem(postepFiszek, dalej.id, idsKart(dalej)) : 0;
+  // Karta na wierzchu nie zmienia się, dopóki jesteś na Starcie.
+  const { talia, karta, druga } = useMemo(() => {
+    const t = taliaNaStart(postepFiszek);
+    // Pod spodem rewers z innego rozdziału, w innej barwie niż ten na wierzchu.
+    const inne = TALIE_TEKSTU.filter((x) => x.id !== t?.id);
+    const kontrast = ['rozdz-9', 'rozdz-23'].map((id) => inne.find((x) => x.id === id)).find(Boolean);
+    return { talia: t, karta: t && kartaNaStart(postepFiszek, t), druga: kontrast ?? inne[0] };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const umiem = talia ? ileUmiem(postepFiszek, talia.id, idsKart(talia)) : 0;
   const bylaNauka = Object.keys(postepFiszek.talie).length > 0;
+  const ilePytan = TALIE_TEKSTU.reduce((s, t) => s + t.karty.length, 0);
+  const ileZdjec = TALIE_ZDJEC.reduce((s, t) => s + t.karty.length, 0);
 
   const graj = () => {
     rozpocznijRunde(pulaRundy(ustawienia).map((p) => p.id));
     navigate('/gra');
   };
 
+  const lustra = () => {
+    if (otwarte) setNr((n) => (n + 1) % KADRY_STARTU.length);
+    setOtwarte((o) => !o);
+  };
+
   const odwroc = () => setOdwrocona((o) => !o);
 
-  return (
-    <div className="start strona">
-      <header className="start__glowa">
-        <h1 className="start__tytul ostrzenie-pisma">Na początku wszystko jest różowe.</h1>
-        <p className="start__wstep">
-          Tu są 33 preparaty z&nbsp;ćwiczeń 1–8, na 100 prawdziwych zdjęciach. Rozpoznajesz tkankę i&nbsp;narząd albo uczysz
-          się z&nbsp;fiszek.
-        </p>
-      </header>
+  const st = statystyki(postep, PREPARATY);
 
-      <div className="para">
-        <section className="para__pole" aria-labelledby="para-rozpoznawanie">
-          <div className="para__obraz para__obraz--slajd">
-            <div className="para__ostrosc ostrzenie">
-              <ZdjeciePreparatu src={adresObrazu(prepSlajdu.obrazy[kadrSlajdu[1]])} alt="" />
+  return (
+    <>
+      <div className="start">
+        <section className="start__pol start__pol--wzor" aria-labelledby="start-rozpoznawanie">
+          <ZywyWzor wzor={kadr.wzor} otwarty={otwarte} srodek={[0.5, 0.36]} className="start__kalejdoskop" />
+          {/* Skrót dla myszy i dotyku; klawiatura i czytnik mają przycisk pod spodem. */}
+          <div className="start__klik" onClick={lustra} aria-hidden="true" />
+          <button type="button" className="start__lustra" onClick={lustra}>
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              {otwarte ? (
+                <path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5zM12 2.5v19M3.8 7.25l16.4 9.5M20.2 7.25L3.8 16.75" />
+              ) : (
+                <path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z" />
+              )}
+            </svg>
+            {otwarte ? 'Następny wzór' : 'Otwórz lustra'}
+          </button>
+          <div className="start__tekst">
+            <h1 id="start-rozpoznawanie" className="start__tytul" aria-live="polite">
+              {sierotki(kadr.zdanie)}
+            </h1>
+            <p className="start__opis" aria-live="polite">
+              {otwarte ? (
+                <>
+                  {sierotki(prep.nazwa)}, prawdziwe zdjęcie. <Link to={`/atlas/${prep.id}`}>Zobacz w&nbsp;atlasie</Link>
+                </>
+              ) : (
+                <>Na razie to tylko ładny wzór. Prawdziwy preparat jest za lustrami.</>
+              )}
+            </p>
+            <div className="start__akcje">
+              <button type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={graj}>
+                Zacznij rundę
+              </button>
+              <Link to="/rozpoznawanie" className="przycisk przycisk--drugi przycisk--duzy">
+                Ustaw rundę
+              </Link>
             </div>
-            <span className="para__pytanie" aria-hidden="true">
-              Co to za preparat?
-            </span>
+            <p className="start__stan">Rozpoznawanie: {opisRundy(ustawienia)}</p>
           </div>
-          <h2 id="para-rozpoznawanie" className="para__tytul">
-            Rozpoznawanie
-          </h2>
-          <p className="para__opis">Widzisz zdjęcie i&nbsp;nazywasz tkankę. Narząd poznasz po odpowiedzi.</p>
-          <div className="para__akcje">
-            <button type="button" className="przycisk przycisk--glowny" onClick={graj}>
-              Zacznij rundę
-            </button>
-            <Link to="/rozpoznawanie" className="przycisk przycisk--drugi">
-              Ustaw rundę
-            </Link>
-          </div>
-          <p className="para__stan">{opisRundy(ustawienia)}</p>
         </section>
 
-        <section className="para__pole" aria-labelledby="para-fiszki">
-          <div className="para__obraz para__obraz--karta">
-            <span className="para__spod" aria-hidden="true" />
-            <div
-              className="para__karta ostrzenie"
-              role="button"
-              tabIndex={0}
-              aria-pressed={odwrocona}
-              aria-label="Odwróć kartę"
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                  e.preventDefault();
-                  odwroc();
-                }
-              }}
-            >
-              <Fiszka karta={karta} odwrocona={odwrocona} onOdwroc={odwroc} />
+        <section className="start__pol start__pol--stol" aria-labelledby="start-fiszki">
+          {talia && karta && (
+            <div className="start__karty">
+              {druga && (
+                <Rewers wzor={wzorTalii(druga)} barwa={barwaTalii(druga)} className="start__karta start__karta--1" />
+              )}
+              <Rewers wzor={wzorKarty(talia, 'start')} barwa={barwaTalii(talia)} className="start__karta start__karta--2" />
+              <div
+                className="start__karta start__karta--3"
+                role="button"
+                tabIndex={0}
+                aria-pressed={odwrocona}
+                aria-label="Odwróć kartę"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    odwroc();
+                  }
+                }}
+              >
+                <Fiszka karta={karta} talia={talia} odwrocona={odwrocona} onOdwroc={odwroc} maly />
+              </div>
+              <span className="ukryte" aria-live="polite">
+                {odwrocona && karta.rodzaj === 'tekst' ? `Odpowiedź: ${tekstHtml(karta.tyl)}` : ''}
+              </span>
             </div>
-            <span className="para__wskazowka" aria-hidden="true">
-              <IkonaObroc rozmiar={16} />
-              {odwrocona ? 'Kliknij, żeby wrócić' : 'Kliknij, żeby odwrócić'}
-            </span>
-            <span className="ukryte" aria-live="polite">
-              {odwrocona ? `Odpowiedź: ${prepKarty.nazwa}${prepKarty.narzad ? `, narząd: ${prepKarty.narzad}` : ''}.` : ''}
-            </span>
-          </div>
-          <h2 id="para-fiszki" className="para__tytul">
-            Fiszki
-          </h2>
-          <p className="para__opis">Zdjęcie z&nbsp;przodu, nazwa i&nbsp;narząd z&nbsp;tyłu. Zaznaczasz, czy już umiesz.</p>
-          <div className="para__akcje">
-            {dalej && (
-              <Link to={`/fiszki/${dalej.id}`} className="przycisk przycisk--glowny">
-                {bylaNauka ? 'Ucz się dalej' : 'Zacznij naukę'}
-              </Link>
-            )}
-            <Link to="/fiszki" className="przycisk przycisk--drugi">
-              Wszystkie talie
-            </Link>
-          </div>
-          {dalej && (
-            <p className="para__stan">
-              {dalej.rodzaj === 'zdjecia'
-                ? `Ćwiczenie ${dalej.zajecia}, preparaty`
-                : `${dalej.etykieta}, ${malaPierwsza(dalej.tytul)}`}
-              : umiesz{' '}
-              <span className="liczby">{umiemWDalej}</span> z&nbsp;<span className="liczby">{dalej.karty.length}</span>{' '}
-              {odmiana(dalej.karty.length, 'karty', 'kart', 'kart')}
-            </p>
           )}
+          <div className="start__tekst">
+            <h2 id="start-fiszki" className="start__tytul">
+              To są fiszki.
+            </h2>
+            <p className="start__opis">
+              {ilePytan} pytań do kolokwiów i&nbsp;{ileZdjec} zdjęć preparatów. Każda karta ma własny wzór.
+            </p>
+            <div className="start__akcje">
+              {talia && (
+                <Link to={`/fiszki/${talia.id}`} className="przycisk przycisk--glowny przycisk--duzy">
+                  {bylaNauka ? 'Ucz się dalej' : 'Zacznij naukę'}
+                </Link>
+              )}
+              <Link to="/fiszki" className="przycisk przycisk--drugi przycisk--duzy">
+                Wszystkie talie
+              </Link>
+            </div>
+            {talia && (
+              <p className="start__stan">
+                {talia.rodzaj === 'zdjecia'
+                  ? `Ćwiczenie ${talia.zajecia}, zdjęcia`
+                  : `${talia.etykieta}, ${malaPierwsza(sierotki(talia.tytul))}`}
+                : umiesz <span className="liczby">{umiem}</span> z&nbsp;<span className="liczby">{talia.karty.length}</span>{' '}
+                {odmiana(talia.karty.length, 'karty', 'kart', 'kart')}
+              </p>
+            )}
+          </div>
         </section>
       </div>
 
-      <section className="ostrosc-start" aria-label="Postęp w rozpoznawaniu">
-        <PasekOstrosci postep={postep} numery />
-        <div className="ostrosc-start__opis">
+      {/* Wszystkie preparaty naraz: im mniej luster, tym pewniej rozpoznany. */}
+      <section className="wstega" aria-label="Postęp w rozpoznawaniu">
+        <div className="wstega__szkielka" aria-hidden="true">
+          {PREPARATY.map((p) => (
+            <SzkielkoPreparatu key={p.id} prep={p} poziom={stanPreparatu(postep, p.id).poziom} dopieroNaEkranie />
+          ))}
+        </div>
+        <div className="wstega__tekst">
           <p>
             {st.opanowane === 0 && st.wNauce === 0 ? (
-              <>Na razie wszystkie preparaty są rozmyte. </>
+              <>Każde szkiełko to jeden preparat. Na razie wszystkie są tylko wzorem.</>
             ) : (
               <>
-                Ostre: <span className="liczby">{st.opanowane}</span> z&nbsp;<span className="liczby">{st.wszystkie}</span>, w&nbsp;nauce:{' '}
-                <span className="liczby">{st.wNauce}</span>.{' '}
+                Pewnie rozpoznajesz <span className="liczby">{st.opanowane}</span> z&nbsp;{st.wszystkie} preparatów. Im
+                lepiej je znasz, tym mniej w&nbsp;szkiełku luster.
               </>
             )}
-            Każdy pasek to jeden preparat. Im pewniej go rozpoznajesz, tym jest ostrzejszy.
           </p>
           <Link to="/postep" className="link">
             Zobacz postęp
           </Link>
         </div>
       </section>
-    </div>
+    </>
   );
 }

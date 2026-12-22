@@ -1,268 +1,291 @@
-/* ===== Start: nagłówek, para zajęć, pasek ostrości ===================== */
+/* ===== Start: jedna scena, dwie równe połowy =========================== */
 
 .start {
   display: grid;
-  gap: 36px;
-  padding-top: 40px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  height: calc(100vh - var(--wysokosc-paska));
+  height: calc(100dvh - var(--wysokosc-paska));
+  min-height: 600px;
+  max-height: 1100px;
 }
 
-.start__glowa {
+.start__pol {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+  overflow: hidden;
+  /* Tytuł mierzy się szerokością połowy, żeby najdłuższe zdanie zmieściło się w jednym wierszu. */
+  container-type: inline-size;
+  --tabliczka: min(86cqi, 760px);
+  --wciecie: 40px;
+}
+
+.start__pol--wzor {
+  background: #f7c9da;
+}
+
+.start__pol--stol {
+  background: var(--stol);
+  --tlo-drugi: var(--biel);
+  --tlo-drugi-nad: #f1fbf3;
+}
+
+.start__klik {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+
+/* Biała tabliczka wcięta w róg wzoru: tytuł nigdy nie leży wprost na ornamencie. */
+.start__tekst {
+  position: relative;
   display: grid;
-  gap: 18px;
+  gap: 14px;
+  padding: 34px var(--wciecie) 30px;
+}
+
+.start__pol--wzor .start__tekst {
+  width: var(--tabliczka);
+  background: var(--biel);
+  border-top-right-radius: 40px;
 }
 
 .start__tytul {
-  font-size: clamp(2.5rem, 1.15rem + 4.3vw, 4.3rem);
-  font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: -0.045em;
+  font-size: min(5.8rem, calc((var(--tabliczka) - 1.85 * var(--wciecie)) / 7.4));
+  line-height: 0.94;
+  letter-spacing: -0.038em;
+  white-space: nowrap;
 }
 
-.start__wstep {
-  max-width: 50rem;
-  font-size: var(--t1);
-  line-height: 1.45;
-  color: var(--tusz-2);
+.start__opis {
+  max-width: 31rem;
+  min-height: 3em;
+  color: var(--lisc-2);
 }
 
-/* Para: dwie równe kolumny, wiersze wyrównane przez subgrid. */
-.para {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(5, auto);
-  column-gap: 40px;
+.start__opis a {
+  font-weight: 650;
+  color: var(--lisc);
 }
 
-.para__pole {
-  grid-row: span 5;
-  display: grid;
-  grid-template-rows: subgrid;
-  row-gap: 12px;
-  min-width: 0;
-}
-
-.para__obraz {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  margin-bottom: 8px;
-  overflow: hidden;
-  border-radius: 3px;
-  background: var(--szklo-jasne);
-  container-type: size;
-}
-
-.para__ostrosc {
-  position: absolute;
-  inset: 0;
-  mix-blend-mode: multiply;
-}
-
-.para__ostrosc img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  padding: 4cqh 0;
-}
-
-.para__pytanie,
-.para__wskazowka {
-  position: absolute;
-  left: 14px;
-  top: 14px;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 6px 11px;
-  border-radius: 3px;
-  background: var(--tusz);
-  color: #fff;
-  font-size: 0.875rem;
-  font-weight: 600;
-  line-height: 1.2;
-  pointer-events: none;
-}
-
-/* Fiszka na stosie. */
-.para__obraz--karta {
-  display: grid;
-  place-items: center;
-}
-
-.para__karta,
-.para__spod {
-  width: min(88cqw, 84cqh * 4 / 3);
-}
-
-.para__karta {
-  position: relative;
-  z-index: 1;
-  border-radius: 12px;
-}
-
-.para__karta:focus-visible {
-  outline-offset: 5px;
-}
-
-.para__spod {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  aspect-ratio: 4 / 3;
-  border-radius: 12px;
-  background: var(--pole);
-  box-shadow:
-    0 0 0 1px rgba(36, 26, 87, 0.14),
-    0 10px 24px -14px rgba(36, 26, 87, 0.35);
-  transform: translate(-50%, -50%) rotate(-4deg) translate(-6px, 4px);
-}
-
-.para__tytul {
-  font-size: var(--t3);
-  font-weight: 800;
-  letter-spacing: -0.035em;
-  line-height: 1.05;
-}
-
-.para__opis {
-  max-width: 34rem;
-  color: var(--tusz-2);
-}
-
-.para__akcje {
+.start__akcje {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   gap: 10px;
-  margin-top: 6px;
 }
 
-.para__stan {
+.start__stan {
+  overflow: hidden;
   font-size: 0.9375rem;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
-/* Pasek ostrości pod parą. */
-.ostrosc-start {
+.start__lustra {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 0 18px 0 14px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--biel);
+  font-weight: 650;
+  box-shadow: 0 14px 28px -14px rgb(7 69 47 / 0.6);
+}
+
+.start__lustra:hover svg {
+  transform: rotate(60deg);
+}
+
+.start__lustra svg {
+  transition: transform 500ms var(--krzywa);
+}
+
+/* --- Karty na stole --- */
+
+.start__karty {
+  --h: clamp(230px, calc(100dvh - 440px), 460px);
+  --w: calc(var(--h) * 5 / 7);
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.start__karta {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 14px);
+  width: var(--w);
+  margin: calc(var(--h) / -2) 0 0 calc(var(--w) / -2);
+  border-radius: var(--r-talia);
+  --obrzeze: 10px;
+}
+
+.start__karta--1 {
+  transform: translateX(-56%) rotate(-12deg);
+}
+
+.start__karta--2 {
+  transform: translateX(-17%) rotate(-4deg);
+}
+
+.start__karta--3 {
+  --r-karta: var(--r-talia);
+  transform: translateX(30%) rotate(5deg);
+  transition: transform 320ms var(--krzywa);
+}
+
+.start__karta--3:hover {
+  transform: translateX(30%) translateY(-8px) rotate(3deg);
+}
+
+/* --- Wstęga: 33 szkiełka, po jednym na preparat --- */
+
+.wstega {
   display: grid;
-  gap: 16px;
-  padding-top: 28px;
-  border-top: 1.5px solid var(--linia);
+  gap: 26px;
+  padding: 56px 40px 72px;
 }
 
-.ostrosc-start__opis {
+.wstega__szkielka {
+  display: grid;
+  grid-template-columns: repeat(33, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.wstega__tekst {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 4px 24px;
+  gap: 4px 32px;
+  font-size: 1.125rem;
 }
 
-.ostrosc-start__opis p {
-  max-width: 62rem;
-  color: var(--tusz-2);
+@media (max-width: 1180px) {
+  .wstega {
+    padding-inline: var(--margines);
+  }
+
+  .wstega__szkielka {
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    gap: 8px;
+  }
 }
 
-.ostrosc-start__opis .link {
-  min-height: 0;
+@media (max-width: 1240px) {
+  .start__pol {
+    --tabliczka: 94cqi;
+    --wciecie: 32px;
+  }
+
+  .start__tekst {
+    padding-block: 28px 24px;
+  }
 }
 
-@media (max-width: 1099px) {
+/* Niskie okno laptopa: mniej powietrza, żeby wszystko zmieściło się bez przewijania. */
+@media (max-height: 760px) and (min-width: 1024px) {
+  .start__tekst {
+    gap: 10px;
+    padding-block: 24px 20px;
+  }
+
+  .start__tytul {
+    font-size: min(4rem, calc((var(--tabliczka) - 1.85 * var(--wciecie)) / 7.4));
+  }
+
+  .start__opis {
+    min-height: 0;
+  }
+}
+
+/* Telefon i tablet w pionie: połowy jedna pod drugą. */
+@media (max-width: 1023px) {
   .start {
-    padding-top: 36px;
+    display: block;
+    height: auto;
+    min-height: 0;
+    max-height: none;
   }
 
-  .para {
-    column-gap: 24px;
+  .start__pol {
+    --tabliczka: calc(100cqi - 32px);
+    --wciecie: var(--margines);
   }
 
-  .para__obraz {
-    aspect-ratio: 4 / 3;
-  }
-}
-
-/* Telefon: para dalej obok siebie, węższa, przyciski jeden pod drugim. */
-@media (max-width: 719px) {
-  .start {
-    gap: 32px;
-    padding-top: 16px;
+  .start__pol--wzor {
+    height: calc(100svh - var(--wysokosc-paska) - var(--wysokosc-dolnego));
+    min-height: 520px;
+    max-height: 760px;
   }
 
-  .start__glowa {
-    gap: 12px;
+  .start__tekst {
+    gap: 10px;
+    padding-block: 22px 20px;
   }
 
-  .start__wstep {
+  .start__pol--wzor .start__tekst {
+    max-width: 640px;
+    border-top-right-radius: 32px;
+  }
+
+  .start__tytul {
+    font-size: min(5rem, calc((var(--tabliczka) - 1.85 * var(--wciecie)) / 7.4));
+  }
+
+  .start__opis {
+    min-height: 0;
     font-size: 1rem;
   }
 
-  .para {
-    column-gap: 12px;
+  .start__akcje {
+    max-width: 480px;
   }
 
-  .para__pole {
-    row-gap: 8px;
+  .start__akcje .przycisk {
+    flex: 1 1 0;
+    padding-inline: 14px;
+    white-space: nowrap;
   }
 
-  .para__obraz {
-    aspect-ratio: 4 / 5;
-    margin-bottom: 4px;
+  .start__stan {
+    white-space: normal;
   }
 
-  .para__ostrosc img {
-    object-fit: cover;
-    padding: 0;
+  .start__lustra {
+    top: 16px;
+    right: 16px;
   }
 
-  .para__pytanie,
-  .para__wskazowka {
-    left: 8px;
-    top: 8px;
-    padding: 4px 8px;
-    font-size: 0.75rem;
+  .start__pol--stol {
+    padding-bottom: 12px;
   }
 
-  .para__wskazowka svg {
-    display: none;
+  .start__karty {
+    --h: clamp(280px, 82vw, 400px);
+    flex: none;
+    height: calc(var(--h) + 86px);
   }
 
-  .para__karta,
-  .para__spod {
-    width: 84cqw;
+  .start__karta--1 {
+    transform: translateX(-42%) rotate(-12deg);
   }
 
-  .para__tytul {
-    font-size: 1.2rem;
-    letter-spacing: -0.03em;
+  .start__karta--2 {
+    transform: translateX(-14%) rotate(-4deg);
   }
 
-  .para__opis {
-    font-size: 0.9375rem;
-    line-height: 1.45;
-  }
-
-  .para__akcje {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-    margin-top: 4px;
-  }
-
-  .para__akcje .przycisk {
-    min-height: 46px;
-    padding: 0 10px;
-    font-size: 0.9375rem;
-  }
-
-  .para__stan {
-    font-size: 0.8125rem;
-  }
-
-  .ostrosc-start {
-    padding-top: 22px;
-  }
-
-  .ostrosc-start__opis p {
-    font-size: 0.9375rem;
+  .start__karta--3,
+  .start__karta--3:hover {
+    transform: translateX(16%) rotate(4deg);
   }
 }

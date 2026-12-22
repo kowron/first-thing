@@ -1,0 +1,433 @@
+/* ===== Fiszka: karta do gry ============================================= */
+
+.fiszka {
+  --ramka: 44px;
+  --dopelnienie: 32px;
+  position: relative;
+  width: 100%;
+  /* Wielkość pisma na karcie zależy od szerokości karty, nie okna. */
+  container-type: inline-size;
+  perspective: 2000px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.fiszka__obrot {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 560ms var(--krzywa-karty);
+}
+
+.fiszka--odwrocona .fiszka__obrot {
+  transform: rotateY(180deg);
+}
+
+.fiszka__strona {
+  grid-area: 1 / 1;
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: var(--wysokosc-fiszki, 460px);
+  border-radius: var(--r-karta);
+  background: var(--biel);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow: var(--cien-karty);
+}
+
+.fiszka__tyl {
+  transform: rotateY(180deg);
+  padding: var(--ramka);
+  background: color-mix(in srgb, var(--barwa) 32%, #fff);
+}
+
+/* Rewers: wzór tej jednej karty, w cienkim białym obrzeżu jak na prawdziwej karcie. */
+.fiszka__rewers {
+  position: absolute;
+  inset: 0;
+  border: 8px solid var(--biel);
+  border-radius: var(--r-karta);
+  background: color-mix(in srgb, var(--barwa) 32%, #fff);
+}
+
+/* --- Przód: pytanie --- */
+
+.fiszka__tekst {
+  flex: 1;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 8px 20px;
+  padding: 24px 28px;
+}
+
+.fiszka__rog {
+  display: grid;
+  justify-items: center;
+  align-self: start;
+  gap: 5px;
+  color: var(--barwa);
+}
+
+.fiszka__rog .szkielko {
+  width: 26px;
+  background: color-mix(in srgb, var(--barwa) 30%, #fff);
+}
+
+.fiszka__rog--dolny {
+  grid-column: 2;
+  justify-self: end;
+  transform: rotate(180deg);
+}
+
+.fiszka__numer {
+  font-size: 2rem;
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+}
+
+.fiszka__temat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  align-self: start;
+  gap: 4px 10px;
+  min-height: 1.9rem;
+  font-size: 1rem;
+  line-height: 1.3;
+  text-align: right;
+  color: var(--lisc-2);
+}
+
+.fiszka__znacznik {
+  padding: 3px 9px 4px;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--barwa) 13%, #fff);
+  color: var(--barwa);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.fiszka__pytanie {
+  grid-column: 1 / -1;
+  align-self: center;
+  padding: 6px clamp(4px, 5cqi, 46px);
+  font-weight: 750;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.022em;
+  line-height: 1.16;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.fiszka__pytanie--krotka {
+  font-size: clamp(1.85rem, 6.4cqi, 2.9rem);
+}
+
+.fiszka__pytanie--srednia {
+  font-size: clamp(1.6rem, 5.2cqi, 2.35rem);
+}
+
+.fiszka__pytanie--dluga {
+  font-size: clamp(1.35rem, 4.2cqi, 1.9rem);
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+}
+
+/* --- Tył: odpowiedź --- */
+
+.fiszka__okno {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px var(--dopelnienie) 28px;
+  border-radius: 14px;
+  background: var(--biel);
+}
+
+.fiszka__pytanie-male {
+  font-size: 1rem;
+  line-height: 1.35;
+  color: var(--lisc-2);
+}
+
+.fiszka__tresc {
+  margin-block: auto;
+  padding-top: 16px;
+  overflow-wrap: break-word;
+}
+
+.tekst-karty {
+  display: grid;
+  gap: 0.55em;
+}
+
+/* Najważniejsze słowa są zabarwione barwnikiem rozdziału. */
+.tekst-karty b {
+  color: var(--barwa);
+}
+
+.fiszka__okno--krotka .fiszka__tresc {
+  font-size: clamp(1.7rem, 5.4cqi, 2.4rem);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.018em;
+}
+
+.fiszka__okno--krotka .fiszka__tresc b {
+  font-weight: 750;
+}
+
+.fiszka__okno--srednia .fiszka__tresc {
+  font-size: clamp(1.25rem, 3.6cqi, 1.6rem);
+  line-height: 1.4;
+  letter-spacing: -0.008em;
+}
+
+.fiszka__okno--dluga .fiszka__tresc {
+  font-size: clamp(1.125rem, 3cqi, 1.32rem);
+  line-height: 1.48;
+}
+
+.tekst-karty__lista {
+  display: grid;
+  gap: 0.32em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tekst-karty__lista li {
+  position: relative;
+  padding-left: 1.15em;
+}
+
+.tekst-karty__lista li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.42em;
+  width: 0.56em;
+  height: 0.65em;
+  background: color-mix(in srgb, var(--barwa) 55%, #fff);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+
+.tekst-karty sub,
+.tekst-karty sup,
+.fiszka__pytanie sub,
+.fiszka__pytanie sup {
+  font-size: 0.68em;
+  line-height: 0;
+}
+
+/* --- Karta ze zdjęciem --- */
+
+.fiszka--zdjecie .fiszka__rog {
+  display: none;
+}
+
+.fiszka--zdjecie .fiszka__strona {
+  aspect-ratio: 3 / 2;
+  min-height: 0;
+}
+
+.fiszka__zdjecie {
+  position: absolute;
+  inset: 14px;
+}
+
+.fiszka__zdjecie img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.fiszka__zdjecie .pusty-obraz {
+  border-radius: 10px;
+}
+
+.fiszka__okno--zdjecie {
+  flex-direction: row;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 30px 20px 20px;
+}
+
+.fiszka__miniatura {
+  position: relative;
+  flex: 1.12 1 0;
+  align-self: stretch;
+  min-width: 0;
+  min-height: 0;
+}
+
+.fiszka__miniatura img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.fiszka__podpis {
+  flex: 1 1 0;
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.fiszka__nazwa {
+  font-size: clamp(1.35rem, 4cqi, 2rem);
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.026em;
+  line-height: 1.06;
+  text-wrap: balance;
+  hyphens: auto;
+}
+
+.fiszka__narzad {
+  font-size: 1.1875rem;
+}
+
+.fiszka__skad {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  color: var(--lisc-2);
+}
+
+.narzad__etykieta {
+  color: var(--lisc-2);
+}
+
+.narzad__nazwa {
+  font-weight: 700;
+}
+
+/* --- Wąska karta: telefon i Start --- */
+
+@container (max-width: 520px) {
+  .fiszka__strona {
+    --ramka: 26px;
+    --dopelnienie: 18px;
+  }
+
+  .fiszka__rewers {
+    border-width: 6px;
+  }
+
+  .fiszka__tekst {
+    padding: 18px 18px;
+  }
+
+  .fiszka__temat {
+    font-size: 0.9375rem;
+  }
+
+  .fiszka__numer {
+    font-size: 1.7rem;
+  }
+
+  .fiszka__okno {
+    padding-block: 18px 20px;
+  }
+
+  .fiszka__pytanie-male {
+    font-size: 0.9375rem;
+  }
+
+  .fiszka--zdjecie .fiszka__strona {
+    aspect-ratio: auto;
+    min-height: var(--wysokosc-fiszki, 420px);
+  }
+
+  .fiszka--zdjecie .fiszka__rog {
+    position: absolute;
+    left: 18px;
+    top: 18px;
+    display: grid;
+  }
+
+  .fiszka--zdjecie .fiszka__rog--dolny {
+    left: auto;
+    top: auto;
+    right: 18px;
+    bottom: 18px;
+  }
+
+  .fiszka__zdjecie {
+    inset: 84px 10px;
+  }
+
+  .fiszka__okno--zdjecie {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 18px;
+    padding: 14px 16px 18px;
+  }
+
+  .fiszka__miniatura {
+    flex: none;
+    align-self: auto;
+    aspect-ratio: 3 / 2;
+  }
+
+  .fiszka__podpis {
+    flex: 0 0 auto;
+    gap: 7px;
+  }
+
+  .fiszka__nazwa {
+    font-size: 1.45rem;
+  }
+
+  .fiszka__narzad {
+    font-size: 1.0625rem;
+  }
+}
+
+/* Mała karta na Starcie: tekst mieści się w wąskiej, pionowej karcie. */
+.fiszka--mala .fiszka__strona {
+  min-height: 100%;
+  aspect-ratio: 5 / 7;
+}
+
+.fiszka--mala .fiszka__pytanie {
+  padding-inline: 2px;
+}
+
+.fiszka--mala .fiszka__pytanie--krotka {
+  font-size: 1.7rem;
+}
+
+.fiszka--mala .fiszka__pytanie--srednia {
+  font-size: 1.42rem;
+}
+
+.fiszka--mala .fiszka__pytanie--dluga {
+  font-size: 1.2rem;
+}
+
+.fiszka--mala .fiszka__okno--krotka .fiszka__tresc {
+  font-size: 1.45rem;
+}
+
+.fiszka--mala .fiszka__okno--srednia .fiszka__tresc {
+  font-size: 1.125rem;
+}
+
+.fiszka--mala .fiszka__okno--dluga .fiszka__tresc {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.fiszka--mala .fiszka__pytanie-male {
+  font-size: 0.875rem;
+}

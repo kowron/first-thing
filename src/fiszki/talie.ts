@@ -1,4 +1,5 @@
 import {
+  DAWNE_TALIE,
   KOD_BEZ_POZIOMU,
   KOD_PODSUMOWANIA,
   KOLOKWIA,
@@ -6,6 +7,7 @@ import {
   OPISY_POZIOMOW_TALII,
   TALIE_ROZDZIALOW,
   type Kolokwium,
+  type SurowaKarta,
   type TaliaRozdzialu,
 } from '../dane/fiszki';
 import { KARTY } from '../dane/fiszki-karty';
@@ -17,6 +19,8 @@ import { ileUmiem, type PostepFiszek } from './postep';
 export type KartaZdjecie = {
   rodzaj: 'zdjecie';
   id: string;
+  /** Talia, w której zapisuje się postęp karty. */
+  taliaId: string;
   preparatId: string;
   obrazIndex: number;
 };
@@ -26,6 +30,8 @@ export type KartaTekst = {
   rodzaj: 'tekst';
   /** Klucz karty z pliku źródłowego jako tekst — po nim zapisuje się postęp. */
   id: string;
+  /** Talia rozdziału, z którego jest karta (także wtedy, gdy uczysz się całego kolokwium). */
+  taliaId: string;
   przod: string;
   tyl: string;
   temat: string;
@@ -60,9 +66,12 @@ export type TaliaTekstu = {
   rodzaj: 'tekst';
   id: string;
   tytul: string;
-  /** „Rozdz. 12”. */
+  /** „Rozdz. 12” albo „Kolokwium 3”. */
   etykieta: string;
-  kolokwium: Kolokwium;
+  /** Kolokwium, do którego należy rozdział (albo które jest tą talią). Brak = jeszcze bez kolokwium. */
+  kolokwium?: Kolokwium;
+  /** Całe kolokwium: rozdziały, z których się składa. Zwykły rozdział ma tu pustą listę. */
+  rozdzialy: TaliaTekstu[];
   /** Karty w kolejności nauki: poziom po poziomie, w poziomie jak w pliku. */
   karty: KartaTekst[];
   /** Pusta lista, gdy rozdział nie ma poziomów. */
@@ -75,10 +84,11 @@ export const PREFIKS_TALII_ZDJEC = 'preparaty-';
 
 /** Talia ze zdjęć: jedna karta na każde zdjęcie preparatów z danego ćwiczenia. */
 function taliaZdjec(nr: number): TaliaZdjec {
+  const id = `${PREFIKS_TALII_ZDJEC}${nr}`;
   const karty: KartaZdjecie[] = PREPARATY.filter((p) => p.zajecia === nr).flatMap((p) =>
-    p.obrazy.map((o, i) => ({ rodzaj: 'zdjecie' as const, id: o.plik, preparatId: p.id, obrazIndex: i })),
+    p.obrazy.map((o, i) => ({ rodzaj: 'zdjecie' as const, id: o.plik, taliaId: id, preparatId: p.id, obrazIndex: i })),
   );
-  return { id: `${PREFIKS_TALII_ZDJEC}${nr}`, tytul: 'Preparaty', zajecia: nr, rodzaj: 'zdjecia', karty };
+  return { id, tytul: 'Preparaty', zajecia: nr, rodzaj: 'zdjecia', karty };
 }
 
 /** Kolejność kodów: podsumowanie, potem poziomy rosnąco, na końcu karty bez poziomu. */
@@ -88,61 +98,136 @@ function rangaKodu(kod: number): number {
   return kod;
 }
 
-function taliaTekstu(meta: TaliaRozdzialu, kolokwium: Kolokwium): TaliaTekstu {
-  const wszystkie: KartaTekst[] = KARTY.filter((k) => meta.rozdzialy.includes(k[1])).map(
-    ([klucz, rozdzial, temat, przod, tyl, poziom, kliniczna]) => ({
+/** Dzieli karty na poziomy według kodów. Gdy żadna karta nie ma poziomu, listy poziomów nie ma. */
+function podzielNaPoziomy(karty: KartaTekst[], idTalii: string): Pick<TaliaTekstu, 'karty' | 'poziomy'> {
+  const kody = [...new Set(karty.map((k) => k.poziom))].sort((a, b) => rangaKodu(a) - rangaKodu(b));
+  if (kody.length === 0 || (kody.length === 1 && kody[0] === KOD_BEZ_POZIOMU)) return { karty, poziomy: [] };
+  let numer = 0;
+  const poziomy = kody.map((kod): Poziom => {
+    const opis = { ...OPISY_POZIOMOW[kod], ...OPISY_POZIOMOW_TALII[idTalii]?.[kod] };
+    const zPoziomu = karty.filter((k) => k.poziom === kod);
+    if (kod === KOD_PODSUMOWANIA) return { kod, nazwa: 'Podsumowanie', znak: 'P', opis: opis.opis, karty: zPoziomu };
+    if (kod === KOD_BEZ_POZIOMU) return { kod, nazwa: 'Bez poziomu', znak: '·', karty: zPoziomu };
+    numer += 1;
+    return { kod, nazwa: `Poziom ${numer}`, znak: String(numer), szansa: opis.szansa, opis: opis.opis, karty: zPoziomu };
+  });
+  return { karty: poziomy.flatMap((p) => p.karty), poziomy };
+}
+
+function taliaRozdzialu(meta: TaliaRozdzialu, surowe: readonly SurowaKarta[], kolokwium?: Kolokwium): TaliaTekstu {
+  const karty: KartaTekst[] = surowe
+    .filter((k) => meta.rozdzialy.includes(k[1]))
+    .map(([klucz, rozdzial, temat, przod, tyl, poziom, kliniczna]) => ({
       rodzaj: 'tekst',
       id: String(klucz),
+      taliaId: meta.id,
       przod,
       tyl,
       temat,
       rozdzial,
       poziom,
       kliniczna: kliniczna === 1,
-    }),
-  );
-  const kody = [...new Set(wszystkie.map((k) => k.poziom))].sort((a, b) => rangaKodu(a) - rangaKodu(b));
-  // Rozdział, w którym żadna karta nie ma poziomu, nie ma też listy poziomów.
-  const bezPoziomow = kody.length === 1 && kody[0] === KOD_BEZ_POZIOMU;
-  let numer = 0;
-  const poziomy: Poziom[] = bezPoziomow
-    ? []
-    : kody.map((kod) => {
-        const opis = { ...OPISY_POZIOMOW[kod], ...OPISY_POZIOMOW_TALII[meta.id]?.[kod] };
-        const karty = wszystkie.filter((k) => k.poziom === kod);
-        if (kod === KOD_PODSUMOWANIA) return { kod, nazwa: 'Podsumowanie', znak: 'P', opis: opis.opis, karty };
-        if (kod === KOD_BEZ_POZIOMU) return { kod, nazwa: 'Bez poziomu', znak: '·', karty };
-        numer += 1;
-        return { kod, nazwa: `Poziom ${numer}`, znak: String(numer), szansa: opis.szansa, opis: opis.opis, karty };
-      });
-  const karty = bezPoziomow ? wszystkie : poziomy.flatMap((p) => p.karty);
-  return { rodzaj: 'tekst', id: meta.id, tytul: meta.tytul, etykieta: meta.etykieta, kolokwium, karty, poziomy };
+    }));
+  return {
+    rodzaj: 'tekst',
+    id: meta.id,
+    tytul: meta.tytul,
+    etykieta: meta.etykieta,
+    kolokwium,
+    rozdzialy: [],
+    ...podzielNaPoziomy(karty, meta.id),
+  };
 }
 
-const META_PO_ID = new Map(TALIE_ROZDZIALOW.map((t) => [t.id, t]));
+/**
+ * Całe kolokwium jako jedna talia: najpierw podsumowania wszystkich rozdziałów, potem poziom 1
+ * z każdego i tak dalej, więc na początku są pytania, które padają najczęściej.
+ */
+function taliaKolokwium(kolokwium: Kolokwium, rozdzialy: TaliaTekstu[]): TaliaTekstu {
+  return {
+    rodzaj: 'tekst',
+    id: kolokwium.id,
+    tytul: kolokwium.temat,
+    etykieta: kolokwium.nazwa,
+    kolokwium,
+    rozdzialy,
+    ...podzielNaPoziomy(
+      rozdzialy.flatMap((r) => r.karty),
+      rozdzialy.length === 1 ? rozdzialy[0].id : kolokwium.id,
+    ),
+  };
+}
+
+export type KolokwiumZTaliami = {
+  kolokwium: Kolokwium;
+  /** Rozdziały, które mają karty; pusta lista = „Brak fiszek”. */
+  rozdzialy: TaliaTekstu[];
+  /** Nauka całego kolokwium naraz; tylko gdy rozdziałów jest więcej niż jeden. */
+  calosc?: TaliaTekstu;
+};
+
+/** Układa rozdziały według kolokwiów. Rozdziały bez kart pomija wszędzie. */
+export function ulozTalie(
+  surowe: readonly SurowaKarta[],
+  rozdzialy: readonly TaliaRozdzialu[] = TALIE_ROZDZIALOW,
+  kolokwia: readonly Kolokwium[] = KOLOKWIA,
+): { kolokwia: KolokwiumZTaliami[]; pozostale: TaliaTekstu[]; calosci: TaliaTekstu[] } {
+  const metaPoId = new Map(rozdzialy.map((r) => [r.id, r]));
+  const calosci: TaliaTekstu[] = [];
+  const ulozone = kolokwia.map((kolokwium): KolokwiumZTaliami => {
+    const zKartami = kolokwium.talie
+      .flatMap((id) => metaPoId.get(id) ?? [])
+      .map((meta) => taliaRozdzialu(meta, surowe, kolokwium))
+      .filter((t) => t.karty.length > 0);
+    const calosc = taliaKolokwium(kolokwium, zKartami);
+    if (zKartami.length > 0) calosci.push(calosc);
+    return { kolokwium, rozdzialy: zKartami, calosc: zKartami.length > 1 ? calosc : undefined };
+  });
+  const przydzielone = new Set(kolokwia.flatMap((k) => k.talie));
+  const pozostale = rozdzialy
+    .filter((r) => !przydzielone.has(r.id))
+    .sort((a, b) => a.rozdzialy[0] - b.rozdzialy[0])
+    .map((meta) => taliaRozdzialu(meta, surowe))
+    .filter((t) => t.karty.length > 0);
+  return { kolokwia: ulozone, pozostale, calosci };
+}
+
+const ULOZONE = ulozTalie(KARTY);
 
 export const TALIE_ZDJEC: TaliaZdjec[] = ZAJECIA.map((z) => taliaZdjec(z.nr)).filter((t) => t.karty.length > 0);
 
-/** Kolokwia z gotowymi taliami, w kolejności z metadanych. */
-export const KOLOKWIA_Z_TALIAMI: { kolokwium: Kolokwium; talie: TaliaTekstu[] }[] = KOLOKWIA.map((kolokwium) => ({
-  kolokwium,
-  talie: kolokwium.talie.flatMap((id) => {
-    const meta = META_PO_ID.get(id);
-    return meta ? [taliaTekstu(meta, kolokwium)] : [];
-  }),
-}));
+/** Kolokwia w kolejności z metadanych, każde ze swoimi rozdziałami. */
+export const KOLOKWIA_Z_TALIAMI: KolokwiumZTaliami[] = ULOZONE.kolokwia;
 
-export const TALIE_TEKSTU: TaliaTekstu[] = KOLOKWIA_Z_TALIAMI.flatMap((k) => k.talie);
-export const WSZYSTKIE_TALIE: Talia[] = [...TALIE_ZDJEC, ...TALIE_TEKSTU];
+/** Rozdziały, które nie mają jeszcze kolokwium, według numerów. */
+export const POZOSTALE_ROZDZIALY: TaliaTekstu[] = ULOZONE.pozostale;
 
-const PO_ID = new Map<string, Talia>(WSZYSTKIE_TALIE.map((t) => [t.id, t]));
+/** Rozdziały z kartami: najpierw według kolokwiów, potem pozostałe. */
+export const TALIE_TEKSTU: TaliaTekstu[] = [...KOLOKWIA_Z_TALIAMI.flatMap((k) => k.rozdzialy), ...POZOSTALE_ROZDZIALY];
 
+/** Talie w kolejności nauki: rozdziały, potem zdjęcia według ćwiczeń. Bez nauki całych kolokwiów. */
+export const TALIE_PO_KOLEI: Talia[] = [...TALIE_TEKSTU, ...TALIE_ZDJEC];
+
+const PO_ID = new Map<string, Talia>([...TALIE_PO_KOLEI, ...ULOZONE.calosci].map((t) => [t.id, t]));
+
+/** Do której talii należy dziś karta (klucze kart są niepowtarzalne w całym zbiorze). */
+export const TALIA_KARTY: ReadonlyMap<string, string> = new Map(
+  TALIE_PO_KOLEI.flatMap((t) => t.karty.map((k) => [k.id, k.taliaId] as const)),
+);
+
+/** Talia o tym id: rozdział, ćwiczenie albo całe kolokwium. Rozumie też dawne identyfikatory. */
 export function talia(id: string): Talia | undefined {
-  return PO_ID.get(id);
+  return PO_ID.get(id) ?? PO_ID.get(DAWNE_TALIE[id] ?? '');
 }
 
-export function idsKart(t: Talia | { karty: readonly { id: string }[] }): string[] {
-  return t.karty.map((k) => k.id);
+/** Rozdział albo ćwiczenie, z którego jest karta: jej numer w rogu, barwnik i wzór. */
+export function taliaKarty(k: Karta): Talia {
+  return PO_ID.get(k.taliaId)!;
+}
+
+/** Id talii, w których zapisuje się postęp tej talii: ona sama albo rozdziały kolokwium. */
+export function taliePodspodem(t: Talia): string[] {
+  return [...new Set<string>(t.karty.map((k) => k.taliaId))];
 }
 
 export function taliaZdjecZajec(nr: number): TaliaZdjec | undefined {
@@ -150,24 +235,21 @@ export function taliaZdjecZajec(nr: number): TaliaZdjec | undefined {
   return t?.rodzaj === 'zdjecia' ? t : undefined;
 }
 
-/** Talie w kolejności: zdjęcia według ćwiczeń, potem pytania według kolokwiów. */
-export const TALIE_PO_KOLEI: Talia[] = WSZYSTKIE_TALIE;
-
 /**
- * Talia do „Ucz się dalej”: ostatnio używana, jeśli zostały w niej karty do nauki;
- * inaczej pierwsza (w kolejności) z kartami do nauki; inaczej pierwsza w ogóle.
+ * Talia do „Ucz się dalej”: ostatnio używana (także całe kolokwium), jeśli zostały w niej karty
+ * do nauki; inaczej pierwsza w kolejności z kartami do nauki; inaczej pierwsza w ogóle.
  */
 export function taliaDoNauki(p: PostepFiszek): Talia | undefined {
-  const niepelna = (t: Talia) => t.karty.length > 0 && ileUmiem(p, t.id, idsKart(t)) < t.karty.length;
+  const niepelna = (t: Talia) => ileUmiem(p, t.karty) < t.karty.length;
   const ostatnia = p.ostatniaTalia ? talia(p.ostatniaTalia) : undefined;
   if (ostatnia && niepelna(ostatnia)) return ostatnia;
-  return TALIE_PO_KOLEI.find(niepelna) ?? TALIE_PO_KOLEI.find((t) => t.karty.length > 0);
+  return TALIE_PO_KOLEI.find(niepelna) ?? TALIE_PO_KOLEI[0];
 }
 
 // --- Sesja z talii z pytaniami --------------------------------------------
 
 export type WyborKart = {
-  /** Kod poziomu; brak = cały rozdział. */
+  /** Kod poziomu; brak = cały rozdział albo całe kolokwium. */
   poziom?: number;
   /** Tylko karty kliniczne. */
   kliniczne?: boolean;
@@ -193,12 +275,13 @@ export function adresNauki(t: TaliaTekstu, w: WyborKart & { powtorka?: boolean }
 }
 
 /**
- * Czy adres to nauka (tryb skupienia, bez nawigacji). Widok rozdziału (/fiszki/rozdz-12)
- * jest zwykłą stroną z nawigacją; nauka talii zdjęć (/fiszki/preparaty-3) i rozdziału
- * (/fiszki/rozdz-12/nauka) — skupieniem.
+ * Czy adres to nauka (tryb skupienia, bez nawigacji). Widok rozdziału (/fiszki/rozdz-12) i całego
+ * kolokwium (/fiszki/kol-3) to zwykłe strony z nawigacją; nauka z talii zdjęć (/fiszki/preparaty-3)
+ * i z pytań (/fiszki/rozdz-12/nauka) — skupienie. Nieznana talia zostawia nawigację.
  */
 export function czyAdresNauki(sciezka: string): boolean {
   const m = /^\/fiszki\/([^/]+)(\/nauka)?\/?$/.exec(sciezka);
   if (!m) return false;
-  return m[2] !== undefined || talia(decodeURIComponent(m[1]))?.rodzaj !== 'tekst';
+  const t = talia(decodeURIComponent(m[1]));
+  return t !== undefined && (m[2] !== undefined || t.rodzaj !== 'tekst');
 }

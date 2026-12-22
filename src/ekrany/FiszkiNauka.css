@@ -1,21 +1,25 @@
-/* ===== Fiszki: nauka z talii =========================================== */
+/* ===== Fiszki: nauka przy stole ========================================= */
+
+.nauka {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
 
 .nauka-pasek {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: var(--pole);
-  box-shadow: 0 1px 0 var(--linia);
+  background: var(--stol);
 }
 
 .nauka-pasek__wnetrze {
-  max-width: calc(var(--szerokosc) + 2 * var(--margines));
   height: var(--wysokosc-paska);
-  margin: 0 auto;
-  padding: 0 var(--margines);
+  padding: 0 40px 0 28px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 18px;
 }
 
 .nauka-pasek__wstecz {
@@ -23,90 +27,196 @@
   align-items: center;
   gap: 6px;
   flex: none;
-  min-height: 44px;
-  padding: 0 14px 0 8px;
-  border: 1.5px solid var(--linia);
-  border-radius: 3px;
-  color: var(--tusz);
-  font-weight: 600;
+  min-height: 46px;
+  padding: 0 18px 0 10px;
+  border-radius: var(--r);
+  background: var(--biel);
+  font-weight: 650;
   text-decoration: none;
-  transition: border-color var(--ruch) var(--krzywa);
+  transition: background-color var(--ruch) var(--krzywa);
 }
 
 .nauka-pasek__wstecz:hover {
-  border-color: var(--tusz);
+  background: #f1fbf3;
 }
 
 .nauka-pasek__tytul {
   flex: 1;
   min-width: 0;
   overflow: hidden;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  font-variation-settings: 'SHRP' 90;
+  font-weight: 650;
   white-space: nowrap;
   text-overflow: ellipsis;
 }
 
-.nauka-pasek__reset {
+.nauka-pasek__licznik {
   flex: none;
-  font-size: 0.9375rem;
-}
-
-/* Stół: karta na środku, akcje pod nią. */
-.nauka__stol {
-  max-width: calc(760px + 2 * var(--margines));
-  display: grid;
-  justify-items: center;
-  gap: 22px;
-  padding-top: 24px;
-  padding-bottom: 64px;
-  --wysokosc-fiszki-tekstu: 400px;
-}
-
-.nauka__postep {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  width: 100%;
-}
-
-.nauka__licznik {
-  flex: none;
-  font-size: 0.9375rem;
-  font-weight: 600;
+  font-weight: 650;
   white-space: nowrap;
 }
 
-.nauka__karta {
-  width: 100%;
-  border-radius: 12px;
-  cursor: pointer;
+.nauka-pasek__reset {
+  flex: none;
+  order: 3;
+  font-size: 0.9375rem;
 }
 
+/* Stół: karta pośrodku, po bokach dwa stosy. */
+.nauka__stol {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, clamp(780px, 47vw, 920px)) minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  justify-items: center;
+  gap: 20px 40px;
+  width: 100%;
+  padding: 6px 40px 36px;
+  --wysokosc-fiszki: clamp(360px, min(100dvh - 330px, 33vw + 25px), 580px);
+}
+
+.nauka__postep {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  display: flex;
+  width: 100%;
+  height: 14px;
+}
+
+.nauka__miejsce {
+  position: relative;
+  z-index: 1;
+  grid-column: 2;
+  grid-row: 2;
+  width: 100%;
+}
+
+.nauka__karta {
+  position: relative;
+  width: 100%;
+  border-radius: var(--r-karta);
+  cursor: pointer;
+  /* Następna karta już leżała pod spodem, więc tylko odsłania treść. */
+  animation: karta-wejscie 180ms ease-out;
+}
+
+@keyframes karta-wejscie {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Karty, które jeszcze czekają: krawędzie spod wierzchniej karty. */
+.nauka__talia {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-karta);
+  background: var(--biel);
+  box-shadow: var(--krawedzie);
+}
+
+.nauka__talia::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  transform: translateY(var(--g));
+  box-shadow: var(--cien-karty);
+}
+
+/* Po klawiaturze fokus wraca na kartę przy każdej fiszce, więc kontur jest tu cieńszy. */
 .nauka__karta:focus-visible {
+  outline: 2px solid rgb(7 69 47 / 0.66);
   outline-offset: 5px;
+  box-shadow: none;
+}
+
+/* Lot na stos: cel (--lot-…) wylicza komponent. */
+.nauka__karta--leci {
+  z-index: 5;
+  pointer-events: none;
+  transform: translate(var(--lot-x, 0), var(--lot-y, 0)) scale(var(--lot-skala, 0.3));
+  transition: transform 330ms cubic-bezier(0.45, 0, 0.35, 1);
+}
+
+.kupka {
+  grid-row: 2;
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  width: min(100%, 200px);
+}
+
+.kupka--nie {
+  grid-column: 1;
+  justify-self: end;
+}
+
+.kupka--umiem {
+  grid-column: 3;
+  justify-self: start;
+}
+
+.kupka__karty {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 780 / 470;
+  border-radius: 13px;
+  box-shadow: inset 0 0 0 2px var(--stol-cien);
+}
+
+.kupka--nie .kupka__karty {
+  transform: rotate(-4deg);
+}
+
+.kupka--umiem .kupka__karty {
+  transform: rotate(4deg);
+}
+
+.kupka .rewers {
+  --r-talia: 13px;
+  --obrzeze: 4px;
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  margin: 0;
+}
+
+.kupka .rewers--talia {
+  transform: translateY(calc(var(--g) * -1));
+}
+
+.kupka__podpis {
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.kupka--nie .kupka__podpis {
+  color: #97093a;
 }
 
 .nauka__akcje {
+  grid-column: 2;
+  grid-row: 3;
   display: flex;
   justify-content: center;
-  gap: 12px;
+  gap: 14px;
   width: 100%;
 }
 
 .nauka__akcje .przycisk {
   flex: 1 1 0;
-  max-width: 280px;
+  max-width: 290px;
+  min-height: 64px;
 }
 
 .nauka__pokaz {
-  max-width: 360px !important;
+  max-width: 340px !important;
 }
 
 .nauka__nie {
-  border-color: var(--eozyna);
-  background: var(--pole);
+  background: var(--biel);
   color: var(--eozyna);
 }
 
@@ -115,29 +225,21 @@
 }
 
 .nauka__umiem {
-  background: var(--zielen);
+  background: var(--trawa);
   color: #fff;
 }
 
 .nauka__umiem:hover {
-  background: #0b6a45;
-}
-
-.nauka__umiem .klawisz {
-  border-color: rgba(255, 255, 255, 0.75);
-  opacity: 0.95;
+  background: #0b683a;
 }
 
 .nauka__stan {
-  max-width: 34rem;
+  grid-column: 1 / -1;
+  grid-row: 4;
+  max-width: 44rem;
   font-size: 0.9375rem;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
   text-align: center;
-}
-
-.nauka__pusto,
-.nauka-brak {
-  padding-top: 48px;
 }
 
 .nauka-brak {
@@ -153,16 +255,23 @@
 /* Długa sesja (cały rozdział): jeden ciągły pasek zamiast setek kresek. */
 .pasek-sesji {
   position: relative;
+  align-self: center;
   display: flex;
+  align-items: center;
   flex: 1;
   height: 8px;
-  overflow: hidden;
-  border-radius: 2px;
-  background: var(--szklo);
+  border-radius: 4px;
+  background: rgb(255 255 255 / 0.62);
+}
+
+.pasek-sesji__dobrze,
+.pasek-sesji__zle {
+  height: 100%;
 }
 
 .pasek-sesji__dobrze {
-  background: var(--zielen);
+  border-radius: 4px 0 0 4px;
+  background: var(--trawa);
 }
 
 .pasek-sesji__zle {
@@ -170,106 +279,90 @@
 }
 
 .pasek-sesji__teraz {
-  width: 6px;
-  background: var(--lampa);
-  box-shadow: inset 0 0 0 1.5px var(--tusz);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--lisc);
 }
 
-/* Koniec sesji z pytaniami: lista tego, co jeszcze nie wchodzi. */
-.do-powtorki {
-  display: grid;
-  gap: 10px;
-  max-width: 48rem;
-}
+/* --- Koniec sesji --- */
 
-.do-powtorki__lista {
-  display: grid;
-  margin: 0;
-  padding: 0 0 0 1.4em;
-  border-top: 1px solid var(--linia);
-}
-
-.do-powtorki__lista li {
-  padding: 10px 0 10px 4px;
-  border-bottom: 1px solid var(--linia);
-  line-height: 1.4;
-}
-
-.do-powtorki__lista li::marker {
-  font-weight: 700;
-  color: var(--eozyna);
-  font-variant-numeric: tabular-nums;
-}
-
-/* Koniec sesji. */
 .koniec-sesji {
   display: grid;
+  gap: 40px;
+  padding-top: 48px;
+}
+
+.koniec-sesji__gora {
+  display: grid;
+  align-items: center;
   gap: 24px;
-  padding-top: 52px;
+}
+
+.koniec-sesji__gora--wachlarz {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.koniec-sesji__tekst {
+  display: grid;
+  gap: 28px;
+}
+
+@media (max-width: 1159px) {
+  .koniec-sesji__gora--wachlarz {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .koniec-sesji .wachlarz {
+    order: -1;
+    margin-inline: calc(var(--margines) * -1);
+  }
 }
 
 .koniec-sesji__glowa {
   display: grid;
-  gap: 14px;
+  gap: 16px;
 }
 
 .koniec-sesji__tytul {
-  font-size: clamp(2.4rem, 1.4rem + 3.4vw, 4rem);
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.045em;
   outline: none;
+  box-shadow: none;
 }
 
 .koniec-sesji__wynik {
   max-width: 44rem;
-  font-size: var(--t1);
+  font-size: 1.1875rem;
   line-height: 1.45;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
 .koniec-sesji__klatki {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
-  gap: 12px;
-  margin: 12px 0 0;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.klatka-fiszki {
+.klatka-fiszki__karta {
   display: block;
+  aspect-ratio: 3 / 2;
+  padding: 5px;
+  border-radius: 12px;
+  background: var(--biel);
+  box-shadow: var(--cien-talii);
 }
 
-.klatka-fiszki__zdjecie,
-.klatka-fiszki__tekst {
-  aspect-ratio: 4 / 3;
-  border-radius: 6px;
-  box-shadow:
-    0 0 0 1px rgba(36, 26, 87, 0.14),
-    0 6px 12px -8px rgba(36, 26, 87, 0.4);
-}
-
-.klatka-fiszki__zdjecie {
-  background: var(--pole);
-}
-
-.klatka-fiszki__tekst {
-  display: block;
-  overflow: hidden;
-  padding: 8px;
-  background: var(--pole);
-  font-size: 0.75rem;
-  line-height: 1.3;
-}
-
-.klatka-fiszki--nie .klatka-fiszki__tekst {
-  filter: blur(1.6px);
+.klatka-fiszki__karta > * {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
 }
 
 .koniec-sesji__legenda {
-  font-size: 0.9375rem;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
 .koniec-sesji__przyciski {
@@ -277,71 +370,129 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 14px;
-  margin-top: 8px;
+}
+
+.do-powtorki {
+  max-width: 54rem;
+  padding: 28px 32px 30px;
+  border-radius: var(--r-karta);
+  background: var(--biel);
+  box-shadow: var(--cien-karty);
+}
+
+.do-powtorki .podtytul {
+  margin-bottom: 14px;
+  color: var(--eozyna);
+}
+
+.do-powtorki__lista {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0 0 0 1.7em;
+}
+
+.do-powtorki__lista li {
+  padding-left: 6px;
+  line-height: 1.4;
+}
+
+.do-powtorki__lista li::marker {
+  font-weight: 750;
+  color: var(--eozyna);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bez miejsca na stosy: sama karta. */
+@media (max-width: 1159px) {
+  .nauka__stol {
+    grid-template-columns: minmax(0, 780px);
+    justify-content: center;
+    padding-inline: var(--margines);
+    --wysokosc-fiszki: clamp(360px, calc(100dvh - 330px), 500px);
+  }
+
+  .kupka {
+    display: none;
+  }
+
+  .nauka__miejsce,
+  .nauka__akcje {
+    grid-column: 1;
+  }
 }
 
 @media (max-width: 719px) {
   .nauka-pasek__wnetrze {
     gap: 10px;
+    padding: 0 var(--margines) 0 10px;
   }
 
   .nauka-pasek__wstecz {
-    padding: 0 10px 0 6px;
+    min-height: 44px;
+    padding: 0 13px 0 6px;
   }
 
   .nauka-pasek__tytul {
     font-size: 0.9375rem;
   }
 
+  .nauka-pasek__karta {
+    display: none;
+  }
+
   .nauka-pasek__reset {
     font-size: 0.875rem;
-    padding: 0 2px;
   }
 
-  /* Telefon: karta na środku wolnego miejsca, przyciski nisko, pod kciukiem. */
+  /* Telefon: karta wypełnia wolne miejsce, przyciski nisko, pod kciukiem. */
   .nauka__stol {
-    min-height: calc(100dvh - var(--wysokosc-paska));
-    grid-template-rows: auto minmax(0, 1fr) auto auto;
-    gap: 16px;
-    padding-top: 14px;
-    padding-bottom: calc(16px + env(safe-area-inset-bottom));
-    --wysokosc-fiszki-tekstu: 300px;
+    gap: 14px;
+    padding: 2px var(--margines) 10px;
+    --wysokosc-fiszki: clamp(300px, calc(100dvh - 272px), 520px);
   }
 
-  .nauka__karta {
-    align-self: center;
-  }
-
+  /* Długa odpowiedź przewija się pod przyciskami; one zostają na miejscu. */
   .nauka__akcje {
+    position: sticky;
+    bottom: 0;
+    z-index: 4;
     gap: 10px;
+    margin: 0 calc(var(--margines) * -1);
+    padding: 8px var(--margines) calc(8px + env(safe-area-inset-bottom));
+    width: auto;
+    justify-self: stretch;
+    background: var(--stol);
   }
 
   .nauka__akcje .przycisk {
-    min-height: 60px;
-    padding: 0 12px;
+    padding: 0 10px;
+  }
+
+  .nauka__klawisze {
+    display: none;
   }
 
   .koniec-sesji {
-    padding-top: 28px;
-  }
-
-  .koniec-sesji__wynik {
-    font-size: 1.0625rem;
+    gap: 24px;
+    padding-top: 24px;
   }
 
   .koniec-sesji__klatki {
-    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
-    gap: 8px;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
   }
 
   .koniec-sesji__przyciski .przycisk {
     flex: 1 1 100%;
   }
+
+  .do-powtorki {
+    padding: 20px 18px 22px;
+  }
 }
 
-/* Bez klawiatury (dotyk, wąski ekran) podpowiedzi o klawiszach nic nie dają. */
-@media (hover: none), (max-width: 719px) {
-  .nauka__akcje .klawisz,
+@media (hover: none) {
   .nauka__klawisze {
     display: none;
   }

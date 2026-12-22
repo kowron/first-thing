@@ -1,163 +1,161 @@
-/* ===== Rozpoznawanie: ustawienia rundy i wybór ćwiczeń ================= */
+/* ===== Rozpoznawanie: ustawienia rundy ================================== */
+
+.rozpoznawanie {
+  display: grid;
+  gap: 44px;
+}
+
+.rozpoznawanie .naglowek-strony {
+  max-width: 60rem;
+  margin: 0;
+}
 
 .rozpoznawanie__uklad {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 360px;
-  gap: 32px 56px;
+  grid-template-columns: minmax(0, 1fr) 380px;
   align-items: start;
+  gap: 48px 72px;
 }
 
 .zakres {
-  grid-column: 1;
-  grid-row: 1;
   display: grid;
-  gap: 20px;
-  min-width: 0;
+  gap: 28px;
 }
 
 .zakres__glowa {
-  display: grid;
-  gap: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 24px;
 }
 
 .zakres__opis {
-  max-width: 40rem;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
 .zakres__wyczysc {
-  justify-self: start;
+  min-height: 0;
 }
 
-.kafle {
+/* Osiem szkiełek: każde ćwiczenie ma własną rozetę ze swojego preparatu. */
+.cwiczenia {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 36px 24px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.kafle li {
-  display: flex;
-}
-
-/* Kafel ćwiczenia: przycisk aria-pressed. Zaznaczony = oświetlony, obwiedziony, z ptaszkiem. */
-.kafel {
-  position: relative;
-  flex: 1;
+.cwiczenie {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  grid-template-rows: 1fr auto;
-  align-items: start;
-  gap: 14px 14px;
-  min-height: 150px;
-  padding: 16px 16px 16px 18px;
-  border: 1.5px solid var(--linia);
-  border-radius: 3px;
-  background: var(--pole);
-  color: var(--tusz);
-  text-align: left;
-  transition:
-    border-color var(--ruch) var(--krzywa),
-    background-color var(--ruch) var(--krzywa);
+  justify-items: center;
+  align-content: start;
+  gap: 16px;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: none;
+  text-align: center;
   -webkit-tap-highlight-color: transparent;
 }
 
-.kafel:hover {
-  border-color: var(--tusz-2);
+.cwiczenie__szklo {
+  position: relative;
+  width: 100%;
+  max-width: 190px;
+  transition: transform 260ms var(--krzywa);
 }
 
-.kafel[aria-pressed='true'] {
-  border-color: var(--tusz);
-  background: var(--lampa);
-  box-shadow: inset 0 0 0 1px var(--tusz);
+.cwiczenie:hover .cwiczenie__szklo {
+  transform: scale(1.035);
 }
 
-.kafel__nr {
-  font-size: var(--t3);
-  font-weight: 800;
-  line-height: 0.9;
-  letter-spacing: -0.04em;
-  font-variation-settings: 'SHRP' 100;
-  font-variant-numeric: tabular-nums;
-  min-width: 1.1ch;
+/* Gdy coś jest zaznaczone, reszta gaśnie: kolor mają tylko ćwiczenia z tej rundy. */
+.cwiczenia--wybor .cwiczenie[aria-pressed='false'] .szkielko {
+  opacity: 0.26;
 }
 
-.kafel__tekst {
+.cwiczenie .szkielko {
+  transition: opacity 260ms ease-out;
+}
+
+.cwiczenie__nr {
+  position: absolute;
+  left: 50%;
+  top: 50%;
   display: grid;
-  gap: 4px;
-  padding-top: 1px;
+  place-items: center;
+  width: 58px;
+  height: 67px;
+  background: var(--biel);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  font-size: 1.9rem;
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  transition:
+    background-color var(--ruch) var(--krzywa),
+    color var(--ruch) var(--krzywa);
 }
 
-.kafel__tytul {
-  font-size: 1.125rem;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.015em;
-  font-variation-settings: 'SHRP' 90;
-  text-wrap: balance;
-}
-
-.kafel__ile {
-  font-size: 0.9375rem;
-  color: var(--tusz-2);
-}
-
-.kafel[aria-pressed='true'] .kafel__ile {
-  color: var(--tusz);
-}
-
-.kafel__znacznik {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  border: 1.5px solid var(--linia-mocna);
-  border-radius: 3px;
-  background: var(--pole);
-  color: transparent;
-  transition: background-color var(--ruch) var(--krzywa);
-}
-
-.kafel[aria-pressed='true'] .kafel__znacznik {
-  border-color: var(--tusz);
-  background: var(--tusz);
+.cwiczenie[aria-pressed='true'] .cwiczenie__nr {
+  background: var(--lisc);
   color: #fff;
 }
 
-.kafel__pasek {
-  grid-column: 1 / -1;
-  --wysokosc-plastra: 40px;
-}
-
-.kafel__pasek.pasek-ostrosci {
-  flex-wrap: nowrap;
-}
-
-/* Panel rundy. */
-.runda {
-  grid-column: 2;
-  grid-row: 1;
-  position: sticky;
-  top: calc(var(--wysokosc-paska) + 24px);
+.cwiczenie__tekst {
   display: grid;
-  gap: 22px;
-  padding: 24px;
-  border: 1.5px solid var(--tusz);
-  border-radius: 3px;
+  gap: 3px;
+}
+
+.cwiczenie__tytul {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+.cwiczenie__ile {
+  font-size: 0.9375rem;
+  color: var(--lisc-2);
+}
+
+/* --- Twoja runda --- */
+
+.runda {
+  position: sticky;
+  top: calc(var(--wysokosc-paska) + 16px);
+  display: grid;
+  gap: 24px;
+  padding: 32px;
+  border-radius: 28px;
+  background: var(--stol);
+  --tlo-drugi: var(--biel);
+  --tlo-drugi-nad: #f1fbf3;
+}
+
+.runda .przelacznik__opcje {
+  background: rgb(255 255 255 / 0.6);
+}
+
+.runda .przelacznik__opcja:hover span {
+  background: var(--biel);
 }
 
 .runda__tytul {
-  font-size: var(--t2);
-  letter-spacing: -0.03em;
+  font-size: 2.1rem;
 }
 
 .runda__opis {
-  padding-top: 18px;
-  border-top: 1.5px solid var(--linia);
-  font-weight: 550;
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.35;
 }
 
 .runda__akcje {
@@ -166,95 +164,103 @@
 }
 
 .runda__drobny {
-  font-size: 0.875rem;
-  color: var(--tusz-2);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--lisc-2);
 }
 
-/* Pasek wyboru: tylko na telefonie, gdy coś jest zaznaczone. */
 .pasek-wyboru {
   display: none;
 }
 
 @media (max-width: 1099px) {
   .rozpoznawanie__uklad {
-    grid-template-columns: minmax(0, 1fr) 320px;
-    gap: 32px;
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .kafle {
-    grid-template-columns: minmax(0, 1fr);
+  .runda {
+    position: static;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .runda__tytul,
+  .runda__opis,
+  .runda__akcje {
+    grid-column: 1 / -1;
+  }
+
+  .runda__akcje {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .runda__drobny {
+    grid-column: 1 / -1;
   }
 }
 
 @media (max-width: 719px) {
+  .rozpoznawanie {
+    gap: 28px;
+  }
+
   .rozpoznawanie__uklad {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
+    gap: 40px;
   }
 
   .runda {
-    grid-column: 1;
-    grid-row: 1;
-    position: static;
-    padding: 18px 16px;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
+    padding: 22px 20px;
+    border-radius: 24px;
   }
 
-  .zakres {
-    grid-column: 1;
-    grid-row: 2;
+  .runda__tytul {
+    font-size: 1.8rem;
   }
 
-  .kafel {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    min-height: 0;
-    gap: 10px 12px;
-    padding: 14px 14px 14px 14px;
+  .runda__akcje {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .kafel__nr {
-    font-size: var(--t2);
+  .cwiczenia {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 16px;
   }
 
-  .kafel__tytul {
-    font-size: 1.0625rem;
+  .cwiczenie__szklo {
+    max-width: 150px;
   }
 
-  .kafel__pasek {
-    --wysokosc-plastra: 32px;
-  }
-
+  /* Przy zaznaczonych ćwiczeniach start rundy jest zawsze pod kciukiem. */
   .rozpoznawanie--wybor {
-    padding-bottom: 120px;
+    padding-bottom: 150px;
   }
 
   .pasek-wyboru {
     position: fixed;
-    left: 0;
-    right: 0;
-    bottom: var(--wysokosc-dolnego);
+    left: 8px;
+    right: 8px;
+    bottom: calc(var(--wysokosc-dolnego) + 8px);
     z-index: 35;
     display: flex;
     align-items: center;
-    gap: 12px;
-    padding: 10px 16px;
-    background: var(--lampa);
-    box-shadow:
-      0 -1.5px 0 var(--tusz),
-      0 1px 0 var(--linia);
+    justify-content: space-between;
+    gap: 14px;
+    padding: 10px 10px 10px 18px;
+    border-radius: 18px;
+    background: var(--stol);
+    box-shadow: 0 18px 34px -16px rgb(7 69 47 / 0.6);
   }
 
   .pasek-wyboru__tekst {
-    flex: 1;
     min-width: 0;
-    font-size: 0.875rem;
-    font-weight: 600;
-    line-height: 1.3;
+    font-size: 0.9375rem;
+    font-weight: 650;
+    line-height: 1.25;
   }
 
   .pasek-wyboru .przycisk {
     flex: none;
-    min-height: 46px;
-    padding: 0 16px;
   }
 }

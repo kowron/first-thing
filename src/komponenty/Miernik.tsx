@@ -2,10 +2,7 @@ import { kategoria, type Poziom } from '../logika/postep';
 
 export const OPIS_POZIOMU = { nowy: 'Nowy', nauka: 'W nauce', opanowany: 'Opanowany' } as const;
 
-/**
- * Miernik opanowania: trzy rosnące kreski, jak ikona Postępu.
- * Pełnych kresek tyle, ile poziomów opanowania (0–3).
- */
+/** Miernik opanowania: trzy szkiełka, wypełnionych tyle, ile poziomów masz za sobą (0–3). */
 export function Miernik({ poziom, etykieta = true }: { poziom: Poziom; etykieta?: boolean }) {
   const opis = OPIS_POZIOMU[kategoria(poziom)];
   return (

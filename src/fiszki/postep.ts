@@ -1,6 +1,6 @@
 /**
- * Postęp nauki z fiszek: dla każdej talii zbiór kart oznaczonych jako „umiem”.
- * Karta bez oznaczenia albo oznaczona „jeszcze nie” jest do nauki.
+ * Postęp nauki z fiszek: dla każdej talii (rozdziału albo ćwiczenia) karty oznaczone jako „umiem”
+ * i „jeszcze nie”. Karta bez oznaczenia albo oznaczona „jeszcze nie” jest do nauki.
  * Zapis w localStorage pod osobnym kluczem, odczyt odporny na brak i uszkodzenie danych.
  */
 
@@ -33,59 +33,117 @@ export function postepTalii(postep: PostepFiszek, taliaId: string): PostepTalii 
   return postep.talie[taliaId] ?? { umiem: [] };
 }
 
-/** Oznacza kartę jako „umiem” albo „jeszcze nie”. Nie zmienia obiektu wejściowego. */
+/**
+ * Karta i talia, w której zapisuje się jej postęp (rozdział albo ćwiczenie). W nauce całego
+ * kolokwium karty pochodzą z różnych rozdziałów, więc każda pamięta swój.
+ */
+export type Odsylacz = { id: string; taliaId: string };
+
+/**
+ * Oznacza kartę jako „umiem” albo „jeszcze nie”. Nie zmienia obiektu wejściowego.
+ * `skad` to talia, z której teraz idzie nauka (rozdział albo całe kolokwium) — do „Ucz się dalej”.
+ */
 export function oznaczKarte(
   postep: PostepFiszek,
-  taliaId: string,
-  kartaId: string,
+  karta: Odsylacz,
   umiem: boolean,
+  skad: string = karta.taliaId,
   teraz: number = Date.now(),
 ): PostepFiszek {
-  const obecny = postepTalii(postep, taliaId);
-  const bez = obecny.umiem.filter((id) => id !== kartaId);
-  const nieBez = (obecny.nie ?? []).filter((id) => id !== kartaId);
-  const nie = umiem ? nieBez : [...nieBez, kartaId];
-  const talia: PostepTalii = { umiem: umiem ? [...bez, kartaId] : bez, ostatnio: teraz };
+  const obecny = postepTalii(postep, karta.taliaId);
+  const bez = obecny.umiem.filter((id) => id !== karta.id);
+  const nieBez = (obecny.nie ?? []).filter((id) => id !== karta.id);
+  const nie = umiem ? nieBez : [...nieBez, karta.id];
+  const talia: PostepTalii = { umiem: umiem ? [...bez, karta.id] : bez, ostatnio: teraz };
   if (nie.length) talia.nie = nie;
-  return {
-    ...postep,
-    ostatniaTalia: taliaId,
-    talie: { ...postep.talie, [taliaId]: talia },
+  return { ...postep, ostatniaTalia: skad, talie: { ...postep.talie, [karta.taliaId]: talia } };
+}
+
+/** Czy karta jest na liście („umiem” albo „nie”) swojej talii. Zbiory liczy raz na talię. */
+function naLiscie(postep: PostepFiszek, lista: 'umiem' | 'nie'): (k: Odsylacz) => boolean {
+  const zbiory = new Map<string, Set<string>>();
+  return (k) => {
+    let z = zbiory.get(k.taliaId);
+    if (!z) zbiory.set(k.taliaId, (z = new Set(postepTalii(postep, k.taliaId)[lista] ?? [])));
+    return z.has(k.id);
   };
 }
 
-/** Karty z podanej listy, które są oznaczone jako „umiem” (pomija karty usunięte z talii). */
-export function umianeKarty(postep: PostepFiszek, taliaId: string, idsKart: readonly string[]): string[] {
-  const umiem = new Set(postepTalii(postep, taliaId).umiem);
-  return idsKart.filter((id) => umiem.has(id));
+/** Karty z podanej listy oznaczone jako „umiem”, w kolejności listy. */
+export function umianeKarty<K extends Odsylacz>(postep: PostepFiszek, karty: readonly K[]): K[] {
+  return karty.filter(naLiscie(postep, 'umiem'));
 }
 
-/** Karty z podanej listy, przy których ostatnio wybrano „jeszcze nie” (w kolejności listy). */
-export function kartyDoPowtorki(postep: PostepFiszek, taliaId: string, idsKart: readonly string[]): string[] {
-  const nie = new Set(postepTalii(postep, taliaId).nie ?? []);
-  return idsKart.filter((id) => nie.has(id));
+/** Karty z podanej listy, przy których ostatnio wybrano „jeszcze nie”, w kolejności listy. */
+export function kartyDoPowtorki<K extends Odsylacz>(postep: PostepFiszek, karty: readonly K[]): K[] {
+  return karty.filter(naLiscie(postep, 'nie'));
 }
 
-export function ileUmiem(postep: PostepFiszek, taliaId: string, idsKart: readonly string[]): number {
-  return umianeKarty(postep, taliaId, idsKart).length;
+export function ileUmiem(postep: PostepFiszek, karty: readonly Odsylacz[]): number {
+  return umianeKarty(postep, karty).length;
 }
 
 /**
- * Karty do nauki w kolejności talii: tylko te, których jeszcze nie umiesz.
- * Gdy umiesz już wszystkie, zwraca całą talię (powtórka).
+ * Karty do nauki w kolejności listy: tylko te, których jeszcze nie umiesz.
+ * Gdy umiesz już wszystkie, zwraca całą listę (powtórka).
  */
-export function kolejkaNauki(postep: PostepFiszek, taliaId: string, idsKart: readonly string[]): string[] {
-  const umiem = new Set(postepTalii(postep, taliaId).umiem);
-  const doNauki = idsKart.filter((id) => !umiem.has(id));
-  return doNauki.length > 0 ? doNauki : [...idsKart];
+export function kolejkaNauki<K extends Odsylacz>(postep: PostepFiszek, karty: readonly K[]): K[] {
+  const umiem = naLiscie(postep, 'umiem');
+  const doNauki = karty.filter((k) => !umiem(k));
+  return doNauki.length > 0 ? doNauki : [...karty];
 }
 
-export function wyzerujTalie(postep: PostepFiszek, taliaId: string): PostepFiszek {
+/** Czy z którejś talii, z której są te karty, coś już było oznaczane. */
+export function czyZaczeta(postep: PostepFiszek, karty: readonly Odsylacz[]): boolean {
+  return karty.some((k) => postep.talie[k.taliaId] !== undefined);
+}
+
+/** Kasuje postęp podanych talii (rozdział albo wszystkie rozdziały kolokwium). */
+export function wyzerujTalie(postep: PostepFiszek, idTalii: readonly string[]): PostepFiszek {
   const talie = { ...postep.talie };
-  delete talie[taliaId];
+  for (const id of idTalii) delete talie[id];
   const wynik: PostepFiszek = { ...postep, talie };
-  if (wynik.ostatniaTalia === taliaId) delete wynik.ostatniaTalia;
+  if (wynik.ostatniaTalia && idTalii.includes(wynik.ostatniaTalia)) delete wynik.ostatniaTalia;
   return wynik;
+}
+
+/**
+ * Układa zapisany postęp według obecnego podziału na talie. Karta, która jest dziś w innej talii
+ * niż w chwili zapisu (np. gdy „Cytologia” podzieliła się na dwa rozdziały), zabiera ze sobą swoje
+ * zaznaczenie. Karty nieznane zostają tam, gdzie były: mogą wrócić przy następnym imporcie.
+ */
+export function uporzadkujPostep(postep: PostepFiszek, taliaKarty: (kartaId: string) => string | undefined): PostepFiszek {
+  const wpisy = Object.entries(postep.talie);
+  const doPrzeniesienia = wpisy.some(([id, t]) => [...t.umiem, ...(t.nie ?? [])].some((k) => (taliaKarty(k) ?? id) !== id));
+  if (!doPrzeniesienia) return postep;
+
+  // Od najstarszego wpisu: gdy ta sama karta jest w dwóch miejscach, liczy się późniejsze zaznaczenie.
+  const stan = new Map<string, { umiem: Map<string, boolean>; ostatnio?: number }>();
+  for (const [id, t] of wpisy.sort(([, a], [, b]) => (a.ostatnio ?? 0) - (b.ostatnio ?? 0))) {
+    for (const [lista, umiem] of [
+      [t.umiem, true],
+      [t.nie ?? [], false],
+    ] as const) {
+      for (const karta of lista) {
+        const cel = taliaKarty(karta) ?? id;
+        const w = stan.get(cel) ?? { umiem: new Map<string, boolean>() };
+        w.umiem.delete(karta);
+        w.umiem.set(karta, umiem);
+        if (t.ostatnio !== undefined) w.ostatnio = Math.max(w.ostatnio ?? 0, t.ostatnio);
+        stan.set(cel, w);
+      }
+    }
+  }
+  const talie: Record<string, PostepTalii> = {};
+  for (const [id, { umiem, ostatnio }] of stan) {
+    const wybierz = (co: boolean) => [...umiem].filter(([, u]) => u === co).map(([k]) => k);
+    const talia: PostepTalii = { umiem: wybierz(true) };
+    const nie = wybierz(false);
+    if (nie.length) talia.nie = nie;
+    if (ostatnio !== undefined) talia.ostatnio = ostatnio;
+    talie[id] = talia;
+  }
+  return { ...postep, talie };
 }
 
 // --- Odczyt i zapis ----------------------------------------------------------

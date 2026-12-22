@@ -1,64 +1,61 @@
-/* ===== Atlas: przegląd ================================================== */
+/* ===== Atlas: same zdjęcia, duże ======================================== */
+
+.atlas {
+  display: grid;
+  gap: 32px;
+}
+
+.atlas .naglowek-strony {
+  margin: 0;
+  max-width: 60rem;
+}
 
 .atlas__narzedzia {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px 32px;
-  margin-bottom: 18px;
+  gap: 14px 28px;
 }
 
 .szukajka {
   position: relative;
-  display: block;
-  flex: 1 1 360px;
-  max-width: 540px;
+  flex: 1 1 280px;
+  max-width: 420px;
 }
 
 .szukajka__ikona {
   position: absolute;
-  left: 15px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--tusz-2);
+  left: 18px;
+  top: 18px;
   pointer-events: none;
 }
 
 .szukajka__pole {
-  padding-left: 46px;
-  padding-right: 50px;
-  text-overflow: ellipsis;
+  padding-left: 50px;
+  padding-right: 48px;
+  appearance: none;
 }
 
 .szukajka__pole::-webkit-search-cancel-button {
-  -webkit-appearance: none;
-  appearance: none;
+  display: none;
 }
 
 .szukajka__wyczysc {
   position: absolute;
-  right: 4px;
-  top: 50%;
-  transform: translateY(-50%);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  right: 6px;
+  top: 6px;
+  display: grid;
+  place-items: center;
   width: 44px;
   height: 44px;
   border: 0;
-  border-radius: 3px;
+  border-radius: 10px;
   background: none;
-  color: var(--tusz);
-}
-
-.szukajka__wyczysc:hover {
-  background: var(--szklo);
 }
 
 .atlas__filtry {
   display: grid;
-  gap: 10px;
-  margin-bottom: 28px;
+  gap: 12px;
 }
 
 .filtry {
@@ -69,10 +66,7 @@
 }
 
 .filtry__etykieta {
-  min-width: 6.2em;
-  font-size: 0.9375rem;
   font-weight: 650;
-  color: var(--tusz-2);
 }
 
 .filtry__lista {
@@ -86,8 +80,6 @@
 
 .filtr--nr {
   padding: 0;
-  font-weight: 750;
-  font-variation-settings: 'SHRP' 100;
   font-variant-numeric: tabular-nums;
 }
 
@@ -95,221 +87,182 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 8px;
-  padding: 12px 16px;
-  border-radius: 3px;
-  background: var(--lampa-jasna);
-  box-shadow: inset 3px 0 0 var(--tusz);
-  font-weight: 550;
+  width: fit-content;
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: var(--stol);
+  font-weight: 650;
 }
 
 .atlas__info svg {
   flex: none;
 }
 
-.atlas__pusto {
-  margin-top: 32px;
-}
-
 .atlas-sekcja {
-  margin-top: 44px;
+  display: grid;
+  gap: 26px;
+  margin-top: 36px;
 }
 
 .atlas-sekcja__glowa {
   display: flex;
-  align-items: baseline;
-  gap: 14px;
-  margin-bottom: 20px;
-  padding-bottom: 12px;
-  border-bottom: 1.5px solid var(--tusz);
+  align-items: center;
+  gap: 18px;
+  font-size: clamp(1.7rem, 1.1rem + 2.1vw, 2.9rem);
+}
+
+.atlas-sekcja__znak {
+  position: relative;
+  flex: none;
+  width: 76px;
 }
 
 .atlas-sekcja__nr {
-  font-size: var(--t3);
-  font-weight: 800;
-  line-height: 0.9;
-  letter-spacing: -0.04em;
-  font-variant-numeric: tabular-nums;
-}
-
-.atlas-sekcja__tytul {
-  flex: 1;
-  min-width: 0;
-  font-size: var(--t2);
-  letter-spacing: -0.03em;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 44px;
+  background: var(--biel);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  font-size: 1.4rem;
+  transform: translate(-50%, -50%);
 }
 
 .atlas-sekcja__ile {
-  flex: none;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  margin-left: auto;
+  font-size: 1rem;
+  font-weight: 450;
+  font-variation-settings: normal;
   letter-spacing: 0;
-  color: var(--tusz-2);
-  font-variation-settings: 'SHRP' 0;
+  color: var(--lisc-2);
+  white-space: nowrap;
 }
 
 .siatka-atlasu {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 32px 24px;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 40px 24px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.siatka-atlasu li {
-  display: flex;
+/* Mozaika (układ liczy Atlas.tsx): duży kadr trzyma proporcje zdjęcia. */
+.kafel-prep--duzy {
+  grid-column: span 9;
+  grid-row: span 2;
+}
+
+.kafel-prep--bok {
+  grid-column: span 3;
+}
+
+.kafel-prep--polowa {
+  grid-column: span 6;
+}
+
+.kafel-prep--trzecia {
+  grid-column: span 4;
 }
 
 .karta-prep {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
+  display: grid;
+  align-content: start;
+  gap: 4px;
   width: 100%;
   padding: 0;
   border: 0;
-  border-radius: 3px;
+  border-radius: 20px;
   background: none;
-  color: var(--tusz);
   text-align: left;
   text-decoration: none;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.karta-prep:focus-visible {
-  outline-offset: 6px;
 }
 
 .karta-prep__obraz {
   position: relative;
   display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  margin-bottom: 6px;
+  aspect-ratio: 3 / 2;
+  margin-bottom: 10px;
   overflow: hidden;
-  border-radius: 3px;
-  background: var(--szklo-jasne);
+  border-radius: 20px;
+  background: var(--mgla);
+}
+
+/* Preparaty na białym tle nie giną na białej stronie. */
+.karta-prep__obraz::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgb(7 69 47 / 0.13);
+  pointer-events: none;
 }
 
 .karta-prep__obraz img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  mix-blend-mode: multiply;
-  transition: transform 500ms var(--krzywa);
+  transition: transform 700ms var(--krzywa);
 }
 
 .karta-prep:hover .karta-prep__obraz img {
-  transform: scale(1.05);
+  transform: scale(1.06);
 }
 
 .karta-prep__nazwa {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.01em;
-  font-variation-settings: 'SHRP' 90;
-  hyphens: auto;
+  font-size: 1.25rem;
+  font-weight: 750;
+  letter-spacing: -0.018em;
+  line-height: 1.18;
+  text-wrap: balance;
 }
 
-.karta-prep:hover .karta-prep__nazwa:not(.karta-prep__nazwa--ukryta) {
-  text-decoration: underline;
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 0.2em;
+.kafel-prep--duzy .karta-prep {
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+}
+
+.kafel-prep--duzy .karta-prep__obraz {
+  aspect-ratio: auto;
+  min-height: 0;
+}
+
+.kafel-prep--duzy .karta-prep__nazwa,
+.kafel-prep--polowa .karta-prep__nazwa {
+  font-size: 1.75rem;
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.028em;
+  line-height: 1.08;
 }
 
 .karta-prep__nazwa--ukryta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 12px 6px 10px;
-  border: 1.5px solid var(--tusz);
-  border-radius: 3px;
-  font-weight: 650;
-}
-
-.karta-prep:hover .karta-prep__nazwa--ukryta {
-  background: var(--lampa);
 }
 
 .karta-prep__narzad {
-  font-size: 0.9375rem;
+  color: var(--lisc);
 }
 
 .karta-prep__meta {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-top: 2px;
-  font-size: 0.875rem;
-  color: var(--tusz-2);
+  margin-top: 4px;
+  font-size: 0.9375rem;
+  color: var(--lisc-2);
 }
 
-@media (max-width: 1099px) {
-  .siatka-atlasu {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 719px) {
-  .atlas__narzedzia {
-    gap: 8px 20px;
-  }
-
-  .szukajka {
-    flex-basis: 100%;
-  }
-
-  .filtry__etykieta {
-    flex-basis: 100%;
-    min-width: 0;
-  }
-
-  .filtry__lista {
-    gap: 5px;
-  }
-
-  .atlas-sekcja {
-    margin-top: 36px;
-  }
-
-  .atlas-sekcja__nr {
-    font-size: var(--t2);
-  }
-
-  .atlas-sekcja__tytul {
-    font-size: 1.1875rem;
-  }
-
-  .atlas-sekcja__ile {
-    font-size: 0.8125rem;
-  }
-
-  .siatka-atlasu {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px 12px;
-  }
-
-  .karta-prep__nazwa {
-    font-size: 0.9375rem;
-  }
-
-  .karta-prep__narzad {
-    font-size: 0.875rem;
-  }
-
-  .karta-prep__nazwa--ukryta {
-    padding: 4px 8px 4px 6px;
-    font-size: 0.875rem;
-  }
-}
-
-/* ===== Atlas: preparat ================================================== */
+/* --- Szczegóły preparatu --- */
 
 .szczegoly {
-  padding-top: 20px;
+  max-width: 1700px;
+  padding: 0 0 80px;
 }
 
 .szczegoly__pasek {
@@ -317,124 +270,105 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 20px;
+  padding: 0 40px 14px 28px;
 }
 
 .szczegoly__wstecz {
   gap: 6px;
-  text-decoration: none;
-}
-
-.szczegoly__wstecz:hover {
-  text-decoration: underline;
 }
 
 .szczegoly__strzalki {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .szczegoly__ktory {
-  min-width: 4.5em;
-  font-size: 0.9375rem;
-  font-weight: 600;
+  min-width: 5em;
+  font-weight: 650;
   text-align: center;
 }
 
 .szczegoly__uklad {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
-  gap: 48px;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 410px);
   align-items: start;
+  gap: 0 44px;
+  padding-right: 40px;
 }
 
-.szczegoly__zdjecie {
-  position: sticky;
-  top: calc(var(--wysokosc-paska) + 20px);
-  min-width: 0;
+.szczegoly .stolik__okno {
+  max-height: calc(100vh - 220px);
+  max-height: calc(100dvh - 220px);
+  width: 100%;
+  border-radius: 0 32px 32px 0;
+}
+
+.szczegoly .stolik__listwa {
+  padding-left: 40px;
 }
 
 .szczegoly__opis {
   display: grid;
   gap: 14px;
-  min-width: 0;
 }
 
-.szczegoly__zajecia {
-  font-weight: 550;
-  color: var(--tusz-2);
-}
-
-.szczegoly__nazwa {
-  font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -0.04em;
-  hyphens: auto;
+.szczegoly__zajecia,
+.szczegoly__aliasy {
+  color: var(--lisc-2);
 }
 
 .szczegoly__nazwa--krotka {
-  font-size: var(--t5);
+  font-size: clamp(3rem, 1.6rem + 3vw, 4.8rem);
 }
 
 .szczegoly__nazwa--srednia {
-  font-size: var(--t4);
+  font-size: clamp(2.2rem, 1.4rem + 1.7vw, 3.1rem);
 }
 
 .szczegoly__nazwa--dluga {
-  font-size: var(--t3);
+  font-size: clamp(1.9rem, 1.4rem + 1.1vw, 2.5rem);
+  line-height: 1.04;
 }
 
 .szczegoly__narzad {
-  font-size: var(--t1);
-  line-height: 1.3;
-}
-
-.szczegoly__aliasy {
-  color: var(--tusz-2);
+  font-size: 1.25rem;
 }
 
 .szczegoly__stan {
-  display: flex;
+  display: grid;
+  grid-template-columns: 68px minmax(0, 1fr);
   align-items: center;
-  gap: 12px;
-  padding: 12px 0;
-  border-top: 1px solid var(--linia);
-  border-bottom: 1px solid var(--linia);
-}
-
-.szczegoly__stan strong {
-  font-weight: 700;
+  gap: 18px;
+  margin: 8px 0;
+  line-height: 1.4;
 }
 
 .szczegoly__blok {
   display: grid;
-  gap: 10px;
-  margin-top: 8px;
+  gap: 12px;
 }
 
 .sasiedzi {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 20px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 14px;
 }
 
 .sasiedzi__link {
   display: grid;
-  gap: 4px;
   align-content: start;
-  min-height: 44px;
-  padding: 12px 14px;
-  border: 1.5px solid var(--linia);
-  border-radius: 3px;
-  color: var(--tusz);
+  gap: 5px;
+  padding: 16px 18px 18px;
+  border-radius: 16px;
+  background: var(--mgla);
   text-decoration: none;
-  transition: border-color var(--ruch) var(--krzywa);
+  transition: background-color var(--ruch) var(--krzywa);
 }
 
 .sasiedzi__link:hover {
-  border-color: var(--tusz);
+  background: var(--stol);
 }
 
 .sasiedzi__link--dalej {
@@ -445,8 +379,8 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 0.875rem;
-  color: var(--tusz-2);
+  font-size: 0.9375rem;
+  color: var(--lisc-2);
 }
 
 .sasiedzi__link--dalej .sasiedzi__etykieta {
@@ -454,9 +388,9 @@
 }
 
 .sasiedzi__nazwa {
-  font-weight: 650;
-  line-height: 1.3;
-  hyphens: auto;
+  font-weight: 700;
+  line-height: 1.22;
+  overflow-wrap: break-word;
 }
 
 .szczegoly-brak {
@@ -465,72 +399,116 @@
 }
 
 @media (max-width: 1099px) {
+  .siatka-atlasu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kafel-prep--duzy {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .kafel-prep--bok,
+  .kafel-prep--polowa,
+  .kafel-prep--trzecia {
+    grid-column: auto;
+  }
+
+  .kafel-prep--duzy .karta-prep__obraz {
+    aspect-ratio: 3 / 2;
+  }
+
+  .kafel-prep--polowa .karta-prep__nazwa {
+    font-size: 1.375rem;
+  }
+
+  .szczegoly__pasek {
+    padding-inline: var(--margines);
+  }
+
   .szczegoly__uklad {
-    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 1fr);
-    gap: 32px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding-right: 0;
   }
 
-  .szczegoly__nazwa--krotka {
-    font-size: var(--t4);
+  .szczegoly .stolik__okno {
+    max-height: 64vh;
+    border-radius: 0;
   }
 
-  .szczegoly__nazwa--srednia {
-    font-size: var(--t3);
-  }
-
-  .szczegoly__nazwa--dluga {
-    font-size: var(--t2);
+  .szczegoly .stolik__listwa,
+  .szczegoly__opis {
+    padding-inline: var(--margines);
   }
 }
 
 @media (max-width: 719px) {
-  .szczegoly {
-    padding-top: 8px;
+  .atlas {
+    gap: 22px;
   }
 
-  .szczegoly__pasek {
-    margin-bottom: 12px;
+  .szukajka {
+    flex-basis: 100%;
+    max-width: none;
   }
 
-  .szczegoly__uklad {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
+  .atlas-sekcja {
+    gap: 18px;
+    margin-top: 26px;
   }
 
-  .szczegoly__zdjecie {
-    position: static;
-    margin: 0 calc(-1 * var(--margines));
+  .atlas-sekcja__glowa {
+    gap: 12px;
   }
 
-  .szczegoly__zdjecie .stolik__okno {
-    border-radius: 0;
+  .atlas-sekcja__znak {
+    width: 56px;
   }
 
-  .szczegoly__zdjecie .stolik__listwa {
-    padding: 0 var(--margines);
+  .atlas-sekcja__nr {
+    width: 28px;
+    height: 32px;
+    font-size: 1.1rem;
   }
 
-  .szczegoly__nazwa--krotka {
-    font-size: var(--t4);
+  .atlas-sekcja__ile {
+    display: none;
   }
 
-  .szczegoly__nazwa--srednia {
-    font-size: var(--t3);
+  .siatka-atlasu {
+    gap: 26px 12px;
   }
 
-  .szczegoly__nazwa--dluga {
-    font-size: var(--t2);
+  .karta-prep,
+  .karta-prep__obraz {
+    border-radius: 14px;
   }
 
-  .sasiedzi {
-    grid-template-columns: minmax(0, 1fr);
+  .karta-prep__nazwa,
+  .kafel-prep--polowa .karta-prep__nazwa {
+    font-size: 1.0625rem;
+    font-weight: 750;
+    font-variation-settings: normal;
+    letter-spacing: -0.015em;
+    line-height: 1.18;
+    hyphens: auto;
   }
 
-  .sasiedzi__link--dalej {
-    text-align: left;
+  .kafel-prep--duzy .karta-prep__nazwa {
+    font-size: 1.5rem;
   }
 
-  .sasiedzi__link--dalej .sasiedzi__etykieta {
-    justify-content: flex-start;
+  .karta-prep__narzad {
+    font-size: 0.9375rem;
+  }
+
+  .filtr {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .filtr:not(.filtr--nr) {
+    padding: 0 14px;
   }
 }

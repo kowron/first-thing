@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router';
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { IkonaDalej, IkonaWstecz } from '../komponenty/Ikony';
-import { Miernik, OPIS_POZIOMU } from '../komponenty/Miernik';
+import { OPIS_POZIOMU } from '../komponenty/Miernik';
 import { Miniatury } from '../komponenty/Miniatury';
 import { Narzad, powtarzaNazwe } from '../komponenty/Narzad';
 import { literaZdjecia, opisZdjecia } from '../komponenty/opisy';
@@ -11,6 +11,7 @@ import { Podglad } from '../komponenty/Podglad';
 import { sierotki } from '../komponenty/typografia';
 import { kategoria, stanPreparatu } from '../logika/postep';
 import { useStan } from '../stan';
+import { SzkielkoPreparatu } from '../wzory/Szkielko';
 import './Atlas.css';
 
 /** Stopień tytułu zależy od długości nazwy — długie nazwy nie mogą rozsadzić strony. */
@@ -57,7 +58,12 @@ function Szczegoly({ id }: { id: string }) {
         </Link>
         <span className="szczegoly__strzalki">
           {poprzedni ? (
-            <Link to={`/atlas/${poprzedni.id}`} className="przycisk-ikona" aria-label={`Poprzedni: ${poprzedni.nazwa}`} title={poprzedni.nazwa}>
+            <Link
+              to={`/atlas/${poprzedni.id}`}
+              className="przycisk-ikona"
+              aria-label={`Poprzedni: ${poprzedni.nazwa}`}
+              title={poprzedni.nazwa}
+            >
               <IkonaWstecz />
             </Link>
           ) : (
@@ -67,7 +73,12 @@ function Szczegoly({ id }: { id: string }) {
             <span className="liczby">{i + 1}</span> z&nbsp;<span className="liczby">{PREPARATY.length}</span>
           </span>
           {nastepny ? (
-            <Link to={`/atlas/${nastepny.id}`} className="przycisk-ikona" aria-label={`Następny: ${nastepny.nazwa}`} title={nastepny.nazwa}>
+            <Link
+              to={`/atlas/${nastepny.id}`}
+              className="przycisk-ikona"
+              aria-label={`Następny: ${nastepny.nazwa}`}
+              title={nastepny.nazwa}
+            >
               <IkonaDalej />
             </Link>
           ) : (
@@ -106,11 +117,13 @@ function Szczegoly({ id }: { id: string }) {
           {/* Grupa powtarzająca tytuł ćwiczenia nie jest pokazywana drugi raz. */}
           {(grupaInna || prep.barwienie) && (
             <p className="szczegoly__aliasy">
-              {[grupaInna ? prep.grupa : null, prep.barwienie ? `barwienie ${prep.barwienie}` : null].filter(Boolean).join(', ')}
+              {[grupaInna ? prep.grupa : null, prep.barwienie ? `barwienie ${prep.barwienie}` : null]
+                .filter(Boolean)
+                .join(', ')}
             </p>
           )}
           <p className="szczegoly__stan">
-            <Miernik poziom={s.poziom} etykieta={false} />
+            <SzkielkoPreparatu prep={prep} poziom={s.poziom} className="szczegoly__szkielko" />
             <span>
               <strong>{OPIS_POZIOMU[k]}</strong>
               {s.proby > 0 ? (

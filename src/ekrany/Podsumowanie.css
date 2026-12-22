@@ -1,103 +1,91 @@
-/* ===== Podsumowanie rundy ============================================== */
+/* ===== Podsumowanie rundy =============================================== */
 
 .podsumowanie {
   display: grid;
   gap: 56px;
-  padding-top: 56px;
 }
 
 .wynik {
   display: grid;
-  gap: 16px;
-  max-width: 52rem;
+  gap: 14px;
 }
 
 .wynik__glowa {
-  font-weight: 600;
-  color: var(--tusz-2);
+  font-weight: 650;
+  color: var(--lisc-2);
 }
 
 .wynik__tytul {
-  font-size: clamp(2.6rem, 1.4rem + 4vw, 4.4rem);
-  font-weight: 800;
-  line-height: 0.98;
+  font-size: clamp(2.9rem, 1rem + 7.4vw, 8rem);
   letter-spacing: -0.045em;
-}
-
-.wynik__komentarz {
-  max-width: 38rem;
-  font-size: var(--t1);
-  line-height: 1.45;
-  color: var(--tusz-2);
 }
 
 .wynik__przyciski {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px 14px;
-  margin-top: 10px;
+  gap: 12px 16px;
+  margin-top: 14px;
 }
 
-/* Runda po kolei: klatki, ostre trafienia i rozmyte pomyłki. */
 .przebieg {
   display: grid;
-  gap: 10px;
+  gap: 18px;
 }
 
-.przebieg__opis {
-  color: var(--tusz-2);
-}
-
+/* Szkiełka rundy w rzędzie: ostatnie nachodzą na siebie, gdy pytań jest dużo. */
 .przebieg__lista {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
-  gap: 14px 10px;
-  margin: 8px 0 0;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 14px;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .klatka {
+  position: relative;
+}
+
+.klatka__znak {
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
   display: grid;
-  gap: 6px;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #fff;
+  box-shadow: 0 0 0 3px var(--biel);
+  transform: translateX(-50%);
 }
 
-.klatka__zdjecie {
-  aspect-ratio: 4 / 3;
-  border-radius: 3px;
+.klatka--dobrze .klatka__znak {
+  background: var(--trawa);
 }
 
-.klatka__podpis {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 0.875rem;
-  font-weight: 700;
+.klatka--zle .klatka__znak {
+  background: var(--eozyna);
 }
 
-.klatka--dobrze .klatka__podpis svg {
-  color: var(--zielen);
+.przebieg__opis {
+  color: var(--lisc-2);
 }
 
-.klatka--zle .klatka__podpis svg {
-  color: var(--eozyna);
-}
-
-/* Do powtórki. */
 .powtorka {
   display: grid;
-  gap: 20px;
+  gap: 24px;
 }
 
 .powtorka__pusto {
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
 .powtorka__lista {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 40px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+  gap: 40px var(--odstep);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -105,95 +93,65 @@
 
 .pomylka {
   display: grid;
-  grid-template-columns: 180px minmax(0, 1fr);
-  gap: 18px;
-  align-items: start;
+  align-content: start;
+  gap: 14px;
 }
 
 .pomylka__zdjecie {
   position: relative;
   display: block;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
-  border-radius: 3px;
-  background: var(--szklo-jasne);
+  border-radius: 20px;
+  background: var(--mgla);
 }
 
 .pomylka__zdjecie img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  mix-blend-mode: multiply;
 }
 
 .pomylka__nr {
-  position: absolute;
-  left: 6px;
-  top: 6px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 24px;
-  height: 24px;
-  padding: 0 6px;
-  border-radius: 2px;
-  background: var(--pole);
-  font-size: 0.8125rem;
-  font-weight: 700;
+  display: none;
 }
 
 .pomylka__tekst {
   display: grid;
-  gap: 6px;
-  min-width: 0;
+  gap: 3px;
 }
 
 .pomylka__twoja {
-  font-size: 0.9375rem;
-  color: var(--tusz-2);
+  color: var(--lisc-2);
 }
 
 .pomylka__zle {
   color: var(--eozyna);
-  font-weight: 600;
+  font-weight: 650;
   text-decoration: line-through;
-  text-decoration-thickness: 1.5px;
+  text-decoration-thickness: 0.09em;
 }
 
 .pomylka__nie-wiem {
-  color: var(--tusz);
-  font-weight: 600;
+  color: var(--eozyna);
+  font-weight: 650;
 }
 
 .pomylka__dobra {
-  font-size: var(--t1);
-  font-weight: 750;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  font-variation-settings: 'SHRP' 100;
-  hyphens: auto;
+  font-size: 1.6rem;
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.026em;
+  line-height: 1.08;
 }
 
 .pomylka__link {
   justify-self: start;
-  min-height: 40px;
-  font-size: 0.9375rem;
-}
-
-@media (max-width: 1099px) {
-  .powtorka__lista {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 
 @media (max-width: 719px) {
   .podsumowanie {
-    gap: 44px;
-    padding-top: 28px;
-  }
-
-  .wynik__komentarz {
-    font-size: 1.0625rem;
+    gap: 40px;
   }
 
   .wynik__przyciski .przycisk {
@@ -201,16 +159,17 @@
   }
 
   .przebieg__lista {
-    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
-    gap: 10px 8px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px 8px;
   }
 
-  .pomylka {
-    grid-template-columns: 112px minmax(0, 1fr);
-    gap: 14px;
+  .klatka__znak {
+    width: 24px;
+    height: 24px;
   }
 
-  .pomylka__dobra {
-    font-size: 1.125rem;
+  .klatka__znak svg {
+    width: 13px;
+    height: 13px;
   }
 }

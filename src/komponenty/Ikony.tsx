@@ -22,36 +22,36 @@ function Ikona({ rozmiar = 20, children, ...reszta }: P) {
   );
 }
 
-/** Rozpoznawanie: narożniki kadru z punktem ostrości. */
+/** Rozpoznawanie: sześciokątne szkiełko z punktem, na który patrzysz. */
 export const IkonaRozpoznawanie = (p: P) => (
   <Ikona {...p}>
-    <path d="M4 8.5V5.5A1.5 1.5 0 015.5 4h3M15.5 4h3A1.5 1.5 0 0120 5.5v3M20 15.5v3a1.5 1.5 0 01-1.5 1.5h-3M8.5 20h-3A1.5 1.5 0 014 18.5v-3" />
-    <circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none" />
+    <path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z" />
+    <circle cx="12" cy="12" r="2.7" fill="currentColor" stroke="none" />
   </Ikona>
 );
 
-/** Fiszki: dwie karty, jedna na drugiej. */
+/** Fiszki: karta na karcie. */
 export const IkonaFiszki = (p: P) => (
   <Ikona {...p}>
-    <rect x="3.5" y="7.5" width="13" height="12" rx="1.5" />
-    <path d="M7.5 4.5h11a2 2 0 012 2v9" />
+    <rect x="4" y="6.5" width="10.5" height="14" rx="2" transform="rotate(-8 9 13)" />
+    <path d="M12.5 3.9l5.6 1.3a2 2 0 011.5 2.4l-2.3 9.9a2 2 0 01-1 1.3" />
   </Ikona>
 );
 
-/** Atlas: siatka preparatów. */
+/** Atlas: zdjęcia w rzędach. */
 export const IkonaAtlas = (p: P) => (
   <Ikona {...p}>
-    <rect x="4" y="4" width="7" height="7" rx="1" />
-    <rect x="13" y="4" width="7" height="7" rx="1" />
-    <rect x="4" y="13" width="7" height="7" rx="1" />
-    <rect x="13" y="13" width="7" height="7" rx="1" />
+    <rect x="3.5" y="4.5" width="17" height="8" rx="1.8" />
+    <rect x="3.5" y="15.5" width="7.2" height="4.5" rx="1.4" />
+    <rect x="13.3" y="15.5" width="7.2" height="4.5" rx="1.4" />
   </Ikona>
 );
 
-/** Postęp: trzy kreski rosnące jak ostrość. */
+/** Postęp: szkiełka, które przybywają. */
 export const IkonaPostep = (p: P) => (
   <Ikona {...p}>
-    <path d="M5 19.5v-5M12 19.5V9.5M19 19.5V4.5" />
+    <path d="M12 3.4l4.1 2.4v4.7L12 12.9l-4.1-2.4V5.8zM7.9 10.5l4.1 2.4v4.7L7.9 20l-4.1-2.4v-4.7z" fill="currentColor" stroke="none" opacity=".95" />
+    <path d="M16.1 10.9l3.8 2.2v4.3l-3.8 2.2-3.8-2.2v-4.3z" />
   </Ikona>
 );
 

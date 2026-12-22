@@ -1,4 +1,4 @@
-import { useEffect, type ComponentType } from 'react';
+import { useEffect, useLayoutEffect, type ComponentType } from 'react';
 import { NavLink, Route, Routes, useLocation } from 'react-router';
 import { IkonaAtlas, IkonaFiszki, IkonaPostep, IkonaRozpoznawanie } from './komponenty/Ikony';
 import { Logo } from './komponenty/Znak';
@@ -44,6 +44,13 @@ export function Aplikacja() {
   // Podsumowanie rundy (ta sama ścieżka /gra) znowu pokazuje nawigację.
   // Widok rozdziału z pytaniami (/fiszki/rozdz-12) to zwykła strona; nauka — tryb skupienia.
   const skupienie = (pathname === '/gra' && !runda?.zakonczona) || czyAdresNauki(pathname);
+  // Fiszki leżą na zielonym stole, reszta aplikacji jest biała.
+  const naStole = pathname.startsWith('/fiszki');
+
+  useLayoutEffect(() => {
+    document.documentElement.classList.toggle('na-stole', naStole);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', naStole ? '#aee5b8' : '#ffffff');
+  }, [naStole]);
 
   useEffect(() => {
     window.scrollTo(0, 0);

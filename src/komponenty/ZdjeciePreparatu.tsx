@@ -3,7 +3,7 @@ import { Znak } from './Znak';
 
 type PustyProps = { maly?: boolean; className?: string };
 
-/** Pusty stan w miejscu brakującego zdjęcia: puste szkiełko na stoliku. */
+/** Pusty stan w miejscu brakującego zdjęcia. */
 export function PustyObraz({ maly = false, className = '' }: PustyProps) {
   return (
     <div
@@ -11,7 +11,7 @@ export function PustyObraz({ maly = false, className = '' }: PustyProps) {
       role="img"
       aria-label="Miejsce na zdjęcie preparatu"
     >
-      <Znak szerokosc={maly ? 34 : 64} />
+      <Znak rozmiar={maly ? 28 : 56} />
       {!maly && (
         <span className="pusty-obraz__tekst" aria-hidden="true">
           Miejsce na zdjęcie preparatu

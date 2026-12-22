@@ -3,15 +3,17 @@ import { useNavigate } from 'react-router';
 import { preparatyZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { ZAJECIA } from '../dane/zajecia';
-import { IkonaPowtorz, IkonaPtaszek } from '../komponenty/Ikony';
-import { PasekOstrosci } from '../komponenty/PasekOstrosci';
+import { IkonaPowtorz } from '../komponenty/Ikony';
 import { Przelacznik } from '../komponenty/Przelacznik';
 import { opisZakresu, pulaRundy, wybraneZajecia } from '../komponenty/runda';
+import { sierotki } from '../komponenty/typografia';
 import { idZBledem, stanPreparatu } from '../logika/postep';
 import { liczbaPytan, type DlugoscRundy } from '../logika/pytania';
 import { odmiana, preparatow } from '../logika/tekst';
 import type { Tryb } from '../logika/ustawienia';
 import { useStan } from '../stan';
+import { szkielkoCwiczenia } from '../wzory/katalog';
+import { Szkielko } from '../wzory/Szkielko';
 import './Rozpoznawanie.css';
 
 const pytan = (n: number) => `${n} ${odmiana(n, 'pytanie', 'pytania', 'pytań')}`;
@@ -49,6 +51,57 @@ export function Rozpoznawanie() {
       </header>
 
       <div className="rozpoznawanie__uklad">
+        <section className="zakres" aria-labelledby="zakres-tytul">
+          <div className="zakres__glowa">
+            <h2 id="zakres-tytul" className="sekcja-tytul">
+              Z których ćwiczeń?
+            </h2>
+            {wybrane.length > 0 ? (
+              <button
+                type="button"
+                className="link-przycisk zakres__wyczysc"
+                onClick={() => zmienUstawienia({ wybraneZajecia: [] })}
+              >
+                Wyczyść wybór
+              </button>
+            ) : (
+              <p className="zakres__opis">Bez zaznaczenia pytania są ze wszystkich.</p>
+            )}
+          </div>
+          <ul className={`cwiczenia${wybrane.length ? ' cwiczenia--wybor' : ''}`}>
+            {ZAJECIA.map((z) => {
+              const prep = preparatyZajec(z.nr);
+              const opanowane = prep.filter((p) => stanPreparatu(postep, p.id).poziom >= 3).length;
+              return (
+                <li key={z.nr}>
+                  <button
+                    type="button"
+                    className="cwiczenie"
+                    aria-pressed={wybrane.includes(z.nr)}
+                    onClick={() => przelacz(z.nr)}
+                    data-kreci
+                  >
+                    <span className="cwiczenie__szklo" aria-hidden="true">
+                      <Szkielko wzor={szkielkoCwiczenia(z.nr)} kreci />
+                      <span className="cwiczenie__nr">{z.nr}</span>
+                    </span>
+                    <span className="cwiczenie__tekst">
+                      <span className="cwiczenie__tytul">
+                        <span className="ukryte">Ćwiczenie {z.nr}: </span>
+                        {sierotki(z.tytul)}
+                      </span>
+                      <span className="cwiczenie__ile">
+                        {preparatow(prep.length)}
+                        {opanowane > 0 && `, opanowane\u00a0${opanowane}`}
+                      </span>
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+
         <aside className="runda" aria-labelledby="runda-tytul">
           <h2 id="runda-tytul" className="runda__tytul">
             Twoja runda
@@ -85,7 +138,7 @@ export function Rozpoznawanie() {
             </button>
             <button
               type="button"
-              className="przycisk przycisk--drugi przycisk--szeroki"
+              className="przycisk przycisk--drugi przycisk--duzy przycisk--szeroki"
               disabled={bledy.length === 0}
               onClick={() => graj(bledy, 'wszystkie')}
             >
@@ -96,53 +149,6 @@ export function Rozpoznawanie() {
             {bledy.length === 0 && <p className="runda__drobny">Tu wrócą preparaty, które ostatnio ci się pomyliły.</p>}
           </div>
         </aside>
-
-        <section className="zakres" aria-labelledby="zakres-tytul">
-          <div className="zakres__glowa">
-            <h2 id="zakres-tytul" className="sekcja-tytul">
-              Z których ćwiczeń?
-            </h2>
-            <p className="zakres__opis">
-              Zaznacz jedno lub kilka. Bez zaznaczenia pytania są ze wszystkich. Rozmyte paski to preparaty, których jeszcze
-              nie rozpoznajesz.
-            </p>
-          </div>
-          <ul className="kafle">
-            {ZAJECIA.map((z) => {
-              const prep = preparatyZajec(z.nr);
-              const zaznaczone = wybrane.includes(z.nr);
-              const opanowane = prep.filter((p) => stanPreparatu(postep, p.id).poziom >= 3).length;
-              return (
-                <li key={z.nr}>
-                  <button type="button" className="kafel" aria-pressed={zaznaczone} onClick={() => przelacz(z.nr)}>
-                    <span className="kafel__nr" aria-hidden="true">
-                      {z.nr}
-                    </span>
-                    <span className="kafel__tekst">
-                      <span className="kafel__tytul">
-                        <span className="ukryte">Ćwiczenie {z.nr}: </span>
-                        {z.tytul}
-                      </span>
-                      <span className="kafel__ile">
-                        {preparatow(prep.length)}
-                        {opanowane > 0 && `, opanowane: ${opanowane}`}
-                      </span>
-                    </span>
-                    <span className="kafel__znacznik" aria-hidden="true">
-                      <IkonaPtaszek rozmiar={18} strokeWidth={2.6} />
-                    </span>
-                    <PasekOstrosci postep={postep} zajecia={[z.nr]} className="kafel__pasek" />
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-          {wybrane.length > 0 && (
-            <button type="button" className="link-przycisk zakres__wyczysc" onClick={() => zmienUstawienia({ wybraneZajecia: [] })}>
-              Wyczyść wybór
-            </button>
-          )}
-        </section>
       </div>
 
       {/* Telefon: gdy coś jest zaznaczone, start jest zawsze pod ręką. */}

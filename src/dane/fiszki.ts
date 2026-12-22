@@ -3,9 +3,16 @@
  *
  * Same karty są w pliku fiszki-karty.ts, który generuje skrypt `npm run fiszki:import`
  * (skrypty/importuj-fiszki.mjs) z plików cards*.js. Tutaj jest to, czego w tamtych plikach
- * nie ma: które rozdziały tworzą talię, do którego kolokwium należy talia i jak nazywają
- * się poziomy. Skrypt importu czyta ten plik (dlatego bez importów i tylko z typami,
- * które da się po prostu wymazać), żeby odrzucić karty z nieznanych rozdziałów.
+ * nie ma: tytuły rozdziałów, podział na kolokwia i podpisy poziomów. Skrypt importu czyta ten
+ * plik (dlatego bez importów i tylko z typami, które da się po prostu wymazać), żeby odrzucić
+ * karty z nieznanych rozdziałów.
+ *
+ * Każdy rozdział to osobna talia. Rozdział bez kart nigdzie się nie pokazuje, więc można go
+ * wpisać z wyprzedzeniem. Rozdziały, których nie ma w żadnym kolokwium, same trafiają do części
+ * „Pozostałe rozdziały”, ułożone według numerów.
+ *
+ * ŻEBY PRZENIEŚĆ ROZDZIAŁ DO KOLOKWIUM: dopisz jego id do listy `talie` tego kolokwium
+ * w KOLOKWIA (albo dodaj tam nowe kolokwium). Nic więcej nie trzeba zmieniać.
  *
  * Ile poziomów ma rozdział, wynika z danych: każdy kod poziomu, który występuje w kartach
  * talii, staje się jednym poziomem. Kod 1 to podsumowanie, kod 0 (brak pola) — rozdział
@@ -26,56 +33,74 @@ export type SurowaKarta = readonly [
 export type TaliaRozdzialu = {
   /** Identyfikator talii; trafia do adresu (#/fiszki/rozdz-12) i do zapisu postępu. Nie zmieniać. */
   id: string;
-  /** Rozdziały Junqueiry, z których są karty tej talii. */
-  rozdzialy: number[];
-  /** Krótki opis źródła: „Rozdz. 12”, „Rozdz. 2–3”. */
+  /** Rozdział Junqueiry, z którego są karty (lista, bo tak czyta ją skrypt importu). */
+  rozdzialy: [number];
+  /** Krótki opis źródła: „Rozdz. 12”. */
   etykieta: string;
   tytul: string;
 };
 
 export type Kolokwium = {
+  /** Trafia do adresu nauki całego kolokwium (#/fiszki/kol-3). Nie zmieniać. */
   id: string;
-  /** „Kolokwium 1” albo „Na przyszłe kolokwia”. */
+  /** „Kolokwium 1”. */
   nazwa: string;
-  /** Krótki znacznik obok nazwy: „Kol. 1”, „Później”. */
-  znak: string;
   temat: string;
-  /** Talie (id z TALIE_ROZDZIALOW) w kolejności nauki. Pusta lista = do tego kolokwium nie ma fiszek. */
+  /** Rozdziały (id z TALIE_ROZDZIALOW) w kolejności nauki. */
   talie: string[];
 };
 
+const rozdzial = (nr: number, tytul: string): TaliaRozdzialu => ({
+  id: `rozdz-${nr}`,
+  rozdzialy: [nr],
+  etykieta: `Rozdz. ${nr}`,
+  tytul,
+});
+
+/** Wszystkie rozdziały podręcznika, według numerów. */
 export const TALIE_ROZDZIALOW: TaliaRozdzialu[] = [
-  { id: 'rozdz-2-3', rozdzialy: [2, 3], etykieta: 'Rozdz. 2–3', tytul: 'Cytologia: cytoplazma i jądro' },
-  { id: 'rozdz-4', rozdzialy: [4], etykieta: 'Rozdz. 4', tytul: 'Tkanka nabłonkowa' },
-  { id: 'rozdz-5', rozdzialy: [5], etykieta: 'Rozdz. 5', tytul: 'Tkanka łączna' },
-  { id: 'rozdz-6', rozdzialy: [6], etykieta: 'Rozdz. 6', tytul: 'Tkanka tłuszczowa' },
-  { id: 'rozdz-11', rozdzialy: [11], etykieta: 'Rozdz. 11', tytul: 'Układ krążenia' },
-  { id: 'rozdz-14', rozdzialy: [14], etykieta: 'Rozdz. 14', tytul: 'Układ odpornościowy i narządy limfatyczne' },
-  { id: 'rozdz-9', rozdzialy: [9], etykieta: 'Rozdz. 9', tytul: 'Tkanka nerwowa i układ nerwowy' },
-  { id: 'rozdz-23', rozdzialy: [23], etykieta: 'Rozdz. 23', tytul: 'Oko i ucho: specjalne narządy zmysłów' },
-  { id: 'rozdz-12', rozdzialy: [12], etykieta: 'Rozdz. 12', tytul: 'Krew' },
-  { id: 'rozdz-13', rozdzialy: [13], etykieta: 'Rozdz. 13', tytul: 'Hemopoeza' },
-  { id: 'rozdz-15', rozdzialy: [15], etykieta: 'Rozdz. 15', tytul: 'Przewód pokarmowy' },
-  { id: 'rozdz-16', rozdzialy: [16], etykieta: 'Rozdz. 16', tytul: 'Narządy związane z przewodem pokarmowym' },
+  rozdzial(1, 'Histologia i jej metody badawcze'),
+  rozdzial(2, 'Cytoplazma'),
+  rozdzial(3, 'Jądro'),
+  rozdzial(4, 'Tkanka nabłonkowa'),
+  rozdzial(5, 'Tkanka łączna'),
+  rozdzial(6, 'Tkanka tłuszczowa'),
+  rozdzial(7, 'Chrząstka'),
+  rozdzial(8, 'Kości'),
+  rozdzial(9, 'Tkanka nerwowa i układ nerwowy'),
+  rozdzial(10, 'Tkanka mięśniowa'),
+  rozdzial(11, 'Układ krążenia'),
+  rozdzial(12, 'Krew'),
+  rozdzial(13, 'Hemopoeza'),
+  rozdzial(14, 'Układ odpornościowy i narządy limfatyczne'),
+  rozdzial(15, 'Przewód pokarmowy'),
+  rozdzial(16, 'Narządy związane z przewodem pokarmowym'),
+  rozdzial(17, 'Układ oddechowy'),
+  rozdzial(18, 'Skóra'),
+  rozdzial(19, 'Układ moczowy'),
+  rozdzial(20, 'Gruczoły wewnątrzwydzielnicze'),
+  rozdzial(21, 'Męski układ rozrodczy'),
+  rozdzial(22, 'Żeński układ rozrodczy'),
+  rozdzial(23, 'Oko i ucho: specjalne narządy zmysłów'),
 ];
 
+/** Kolokwia i ich rozdziały. Kolokwium, którego rozdziały nie mają jeszcze kart, pokazuje „Brak fiszek”. */
 export const KOLOKWIA: Kolokwium[] = [
-  { id: 'kol-1', nazwa: 'Kolokwium 1', znak: 'Kol. 1', temat: 'Cytologia', talie: ['rozdz-2-3'] },
-  { id: 'kol-2', nazwa: 'Kolokwium 2', znak: 'Kol. 2', temat: 'Nabłonki', talie: ['rozdz-4'] },
-  { id: 'kol-3', nazwa: 'Kolokwium 3', znak: 'Kol. 3', temat: 'Tkanka łączna i tłuszczowa', talie: ['rozdz-5', 'rozdz-6'] },
-  { id: 'kol-4', nazwa: 'Kolokwium 4', znak: 'Kol. 4', temat: 'Chrząstka i kości', talie: [] },
-  { id: 'kol-5', nazwa: 'Kolokwium 5', znak: 'Kol. 5', temat: 'Tkanka mięśniowa', talie: [] },
-  { id: 'kol-6', nazwa: 'Kolokwium 6', znak: 'Kol. 6', temat: 'Układ krążenia', talie: ['rozdz-11'] },
-  { id: 'kol-7', nazwa: 'Kolokwium 7', znak: 'Kol. 7', temat: 'Układ odpornościowy', talie: ['rozdz-14'] },
-  { id: 'kol-8', nazwa: 'Kolokwium 8', znak: 'Kol. 8', temat: 'Układ nerwowy, oko i ucho', talie: ['rozdz-9', 'rozdz-23'] },
-  {
-    id: 'przyszle',
-    nazwa: 'Na przyszłe kolokwia',
-    znak: 'Później',
-    temat: 'Jeszcze nie wiadomo, na które',
-    talie: ['rozdz-12', 'rozdz-13', 'rozdz-15', 'rozdz-16'],
-  },
+  { id: 'kol-1', nazwa: 'Kolokwium 1', temat: 'Cytologia', talie: ['rozdz-2', 'rozdz-3'] },
+  { id: 'kol-2', nazwa: 'Kolokwium 2', temat: 'Nabłonki', talie: ['rozdz-4'] },
+  { id: 'kol-3', nazwa: 'Kolokwium 3', temat: 'Tkanka łączna i tłuszczowa', talie: ['rozdz-5', 'rozdz-6'] },
+  { id: 'kol-4', nazwa: 'Kolokwium 4', temat: 'Chrząstka i kości', talie: ['rozdz-7', 'rozdz-8'] },
+  { id: 'kol-5', nazwa: 'Kolokwium 5', temat: 'Tkanka mięśniowa', talie: ['rozdz-10'] },
+  { id: 'kol-6', nazwa: 'Kolokwium 6', temat: 'Układ krążenia', talie: ['rozdz-11'] },
+  { id: 'kol-7', nazwa: 'Kolokwium 7', temat: 'Układ odpornościowy', talie: ['rozdz-14'] },
+  { id: 'kol-8', nazwa: 'Kolokwium 8', temat: 'Układ nerwowy, oko i ucho', talie: ['rozdz-9', 'rozdz-23'] },
 ];
+
+/**
+ * Stare identyfikatory talii, które mogą jeszcze być w zakładkach albo w zapisanym postępie.
+ * Cytologia była kiedyś jedną talią z rozdziałów 2 i 3; to samo jest teraz całym Kolokwium 1.
+ */
+export const DAWNE_TALIE: Record<string, string> = { 'rozdz-2-3': 'kol-1' };
 
 /** Kod poziomu „podsumowanie” (zawsze pierwszy w rozdziale). */
 export const KOD_PODSUMOWANIA = 1;

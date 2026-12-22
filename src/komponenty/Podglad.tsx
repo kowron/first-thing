@@ -8,6 +8,8 @@ import {
   type MouseEvent as ReactMouseEvent,
   type PointerEvent as ReactPointerEvent,
 } from 'react';
+import { FalaOtwarcia } from '../wzory/FalaOtwarcia';
+import type { Klin } from '../wzory/geometria';
 import { IkonaDopasuj, IkonaMinus, IkonaPlus } from './Ikony';
 import { ZdjeciePreparatu } from './ZdjeciePreparatu';
 
@@ -17,7 +19,7 @@ const KROK = 1.5;
 
 /** Okno stolika dopasowuje się do proporcji zdjęcia, ale w rozsądnych granicach. */
 const PROPORCJA_MIN = 1.2;
-const PROPORCJA_MAX = 1.9;
+const PROPORCJA_MAX = 3.2;
 
 type Widok = { s: number; x: number; y: number };
 const START: Widok = { s: 1, x: 0, y: 0 };
@@ -29,31 +31,47 @@ type Props = {
   podpis?: ReactNode;
   /** Element nałożony na okno (np. werdykt po odpowiedzi). */
   nakladka?: ReactNode;
+  /** Pierwsze zdjęcie wchodzi przez kalejdoskop: przez chwilę widać tylko wzór. Klin to miejsce wzoru na zdjęciu. */
+  wejscie?: { klin?: Klin };
   className?: string;
 };
+
+/** Gdyby wzór nie zdążył się narysować, zdjęcie pokazuje się bez niego. */
+const CIERPLIWOSC_MS = 900;
 
 function powiekszenieTekst(s: number): string {
   return `${(Math.round(s * 10) / 10).toLocaleString('pl-PL')}×`;
 }
 
 /**
- * Stolik mikroskopu: okno o proporcjach zdjęcia („contain”), w którym zdjęcie łapie
- * ostrość przy każdej zmianie. Powiększanie kółkiem, uszczypnięciem, przyciskami
- * i dwuklikiem; przeciąganie przesuwa. Listwa pod oknem: podpis i powiększenie.
+ * Stolik mikroskopu: okno o proporcjach zdjęcia, zawsze widać je całe („contain”).
+ * Powiększanie kółkiem, uszczypnięciem, przyciskami i dwuklikiem; przeciąganie przesuwa.
+ * Listwa pod oknem: podpis i powiększenie.
  */
-export function Podglad({ src, alt, podpis, nakladka, className }: Props) {
+export function Podglad({ src, alt, podpis, nakladka, wejscie, className }: Props) {
   const ramka = useRef<HTMLDivElement>(null);
   const [widok, setWidok] = useState<Widok>(START);
   const [ruch, setRuch] = useState(false);
   const [brak, setBrak] = useState(false);
   const [proporcja, setProporcja] = useState<{ src: string; p: number } | null>(null);
+  // Fala otwarcia: „czeka” na pierwszą klatkę wzoru, „trwa” nad gotowym zdjęciem, potem znika.
+  const [fala, setFala] = useState<'czeka' | 'trwa' | null>(wejscie ? 'czeka' : null);
+  const [ramkaFali, setRamkaFali] = useState<{ width: number; height: number } | null>(null);
+  const pierwszeSrc = useRef(src);
   const wskazniki = useRef(new Map<number, { x: number; y: number }>());
   const gest = useRef<{ dystans: number; widok: Widok; srodek: { x: number; y: number } } | null>(null);
   const przeciaganie = useRef<{ x: number; y: number; widok: Widok } | null>(null);
 
   useEffect(() => {
     setWidok(START);
+    if (src !== pierwszeSrc.current) setFala(null);
   }, [src]);
+
+  useEffect(() => {
+    if (fala !== 'czeka' || !ramkaFali) return;
+    const t = window.setTimeout(() => setFala((f) => (f === 'czeka' ? null : f)), CIERPLIWOSC_MS);
+    return () => window.clearTimeout(t);
+  }, [fala, ramkaFali]);
 
   /** Ogranicza przesunięcie tak, by zdjęcie nie uciekło z okna. */
   const ogranicz = useCallback((w: Widok): Widok => {
@@ -156,6 +174,11 @@ export function Podglad({ src, alt, podpis, nakladka, className }: Props) {
   const onWymiary = useCallback(
     (w: number, h: number) => {
       if (w > 0 && h > 0) setProporcja({ src, p: Math.min(PROPORCJA_MAX, Math.max(PROPORCJA_MIN, w / h)) });
+      const el = ramka.current;
+      if (el && w > 0 && h > 0) {
+        const s = Math.min(el.clientWidth / w, el.clientHeight / h);
+        setRamkaFali({ width: w * s, height: h * s });
+      }
     },
     [src],
   );
@@ -168,7 +191,7 @@ export function Podglad({ src, alt, podpis, nakladka, className }: Props) {
     <figure className={`stolik${className ? ` ${className}` : ''}`}>
       <div
         ref={ramka}
-        className={`stolik__okno${brak ? ' stolik__okno--puste' : ''}${powiekszone ? ' stolik__okno--powiekszone' : ''}${ruch ? ' stolik__okno--ruch' : ''}`}
+        className={`stolik__okno${brak ? ' stolik__okno--puste' : ''}${powiekszone ? ' stolik__okno--powiekszone' : ''}${ruch ? ' stolik__okno--ruch' : ''}${fala === 'czeka' && !brak ? ' stolik__okno--czeka' : ''}`}
         style={stylOkna}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
@@ -176,17 +199,20 @@ export function Podglad({ src, alt, podpis, nakladka, className }: Props) {
         onPointerCancel={onPointerUp}
         onDoubleClick={onDoubleClick}
       >
-        {/* Warstwa ostrości: każde nowe zdjęcie łapie ostrość, niezależnie od powiększenia. */}
-        <div key={src} className="stolik__ostrosc ostrzenie">
-          <ZdjeciePreparatu
-            className="stolik__obraz"
-            src={src}
-            alt={alt}
-            onBrak={setBrak}
-            onWymiary={onWymiary}
-            style={{ transform: `translate3d(${widok.x}px, ${widok.y}px, 0) scale(${widok.s})` }}
-          />
-        </div>
+        <ZdjeciePreparatu
+          key={src}
+          className="stolik__obraz"
+          src={src}
+          alt={alt}
+          onBrak={setBrak}
+          onWymiary={onWymiary}
+          style={{ transform: `translate3d(${widok.x}px, ${widok.y}px, 0) scale(${widok.s})` }}
+        />
+        {fala && ramkaFali && !brak && !powiekszone && (
+          <div className="stolik__fala" style={ramkaFali}>
+            <FalaOtwarcia src={src} klin={wejscie?.klin} onStart={() => setFala('trwa')} onKoniec={() => setFala(null)} />
+          </div>
+        )}
         {nakladka}
       </div>
       {(podpis !== undefined || !brak) && (
