@@ -24,7 +24,7 @@ for k, g in enumerate(gr):
     c = ['#fff', '#ffefcf', '#dbe6ff'][k]
     tw += svg(f'mg mg{k}', dots(g[::2], c, 3.4)+dots(g[1::2], c, 2.6))
 NIEBO = f'<div class="sky" aria-hidden="true">{svg("st", stat)}{tw}</div>'
-NIEBO += '<button type="button" class="lampki" id="lampki" aria-label="Sznur lampek – zmień sposób świecenia"></button><div class="snow back" aria-hidden="true"></div>'
+NIEBO += '<button type="button" class="lampki" id="lampki" aria-label="Sznur lampek – zmień sposób świecenia"></button>'
 
 # --- pierwsza gwiazdka: osiem ramion, pionowe najdłuższe; każde ramię z jasną i ciemną ścianką
 def gwiazda(R, r):

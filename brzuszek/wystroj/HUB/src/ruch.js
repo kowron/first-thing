@@ -49,4 +49,12 @@ uloz();still();
 if(window.ResizeObserver)new ResizeObserver(uloz).observe(grid);else addEventListener('resize',uloz);
 // światła zapalają się raz, przy wejściu na stronę; powrót z działu nie powtarza sceny
 setTimeout(()=>hub.classList.remove('start'),3200);
+// śnieg zmusza do rysowania całego ekranu w każdej klatce, więc pada tylko chwilę po wejściu i łagodnie znika
+const snieg=hub.querySelector('.snow'),bezSniegu=()=>{if(snieg&&snieg.isConnected)snieg.remove()};
+setTimeout(()=>{if(snieg)snieg.style.opacity=0;setTimeout(bezSniegu,1700)},14000);
+// słabsze urządzenie: gdy klatki się rwą, ozdobny ruch wyłącza się sam (niespodzianki po kliknięciu działają dalej)
+function pomiar(ile){let n=0,t0=0;requestAnimationFrame(function k(t){if(hub.hidden||document.hidden)return;t0=t0||t;
+  if(t-t0<1000){n++;return requestAnimationFrame(k)}
+  if(n<46){root.classList.add('lekko');bezSniegu()}else if(ile>1)setTimeout(pomiar,2500,ile-1)})}
+if(!rm.matches)setTimeout(pomiar,900,3);
 }

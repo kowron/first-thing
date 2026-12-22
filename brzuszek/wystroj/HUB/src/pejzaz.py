@@ -12,15 +12,19 @@ def mig(g, kl):
 GW7 = ''.join(f'<path transform="translate({14*k})" d="M0-5L1.2-1.2 5 0 1.2 1.2 0 5-1.2 1.2-5 0-1.2-1.2z"/>' for k in range(7))
 KOSC = 'M-13-4.500C-17-10-24-6-21-1-25 3-19 9-14 5-9 3.500 9 3.500 14 5 19 9 25 3 21-1 24-6 17-10 13-4.500 9-3-9-3-13-4.500z'
 SERCE = 'M0 14C-12 5-17-1-17-8-17-15-8-18-3-13-1.500-11.500-.5-10 0-8.500.5-10 1.500-11.500 3-13 8-18 17-15 17-8 17-1 12 5 0 14z'
+# pejzaż (góry, wzgórza, las, chata) jest obrazkiem z img/ – patrz obrazy.js; zostają tylko gradienty poświat
+import re
+SWIATLA = ''.join(re.search(r'<(\w+Gradient)\b[^>]*\bid="'+i+r'".*?</\1>', R('czesci/tlo.svg'), re.S).group(0) for i in ('hg', 'hr', 'hn', 'hz', 'hc') if f'id="{i}"' in R('czesci/tlo.svg'))
 H = f'''<div class="ground" id="ziemia"><div class="pejz">
   <div class="zorza" aria-hidden="true"></div>
   <button type="button" class="ksiezyc" id="ksiezyc" aria-label="Pełnia księżyca">{rk.KS_}</button>
-  {R('czesci/gory.svg')}
+  <div class="gory" aria-hidden="true"></div>
   <div class="scena">
-    {R('czesci/tlo.svg')}
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>{SWIATLA}</defs></svg>
+    <div class="tlo" aria-hidden="true"></div>
     {mig(B[::2], 'tw0')}{mig(B[1::2], 'tw1')}
-    {r('komin', cx-34, -cy-6, 68, 78, '<i></i><i></i><i></i><i></i><i></i>', 'button', ' type="button" id="komin" aria-label="Komin chaty"')}
-    {r('okisc', m['swierk'][0]-40, -m['swierk'][1]-6, 80, 124, f'<svg viewBox="-40 -118 80 124" focusable="false" aria-hidden="true"><use href="#swC" transform="scale({m["swierk"][2]})"/></svg>'+'<i></i>'*9, 'button', ' type="button" id="okisc" aria-label="Świerk pod śniegiem"')}
+    {r('komin', cx-34, -cy-6, 68, 78, '<i></i><i></i><i></i>', 'button', ' type="button" id="komin" aria-label="Komin chaty"')}
+    {r('okisc', m['swierk'][0]-40, -m['swierk'][1]-6, 80, 124, '<span class="sw"></span>'+'<i></i>'*9, 'button', ' type="button" id="okisc" aria-label="Świerk pod śniegiem"')}
     {r('sanki', sx-80*sw, -sy-14*sw, 226*sw, 164*sw, rk.SANKI, 'button', ' type="button" id="sanki" aria-label="Sanki z pięcioma tomami Bochenka"')}
     {r('koled', kx-k/2, -ky-k/2, k, k, '<i class="kg"></i>'+rk.KGW, 'button', ' type="button" id="koled" aria-label="Gwiazda kolędnicza"')}
   </div></div>

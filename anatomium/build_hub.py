@@ -44,3 +44,4 @@ if os.path.isdir(S + '/brzuszek/site/ryciny'):
     shutil.copytree(S + '/brzuszek/site/ryciny', OUT + '/brzuszek/ryciny')
     print('brzuszek/ryciny: plików', len(os.listdir(OUT + '/brzuszek/ryciny')))
 shutil.copy(H + '/index.html', OUT + '/index.html')      # strona główna Ciałka
+shutil.rmtree(OUT + '/img', ignore_errors=True); shutil.copytree(H + '/img', OUT + '/img')   # obrazki strony głównej (pejzaż i ilustracje kart; źródło: brzuszek/wystroj/HUB/src/obrazy.js)

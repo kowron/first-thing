@@ -129,3 +129,6 @@ W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o pro
 - 5–10% fiszek to ważne fakty (np. dwie kręgowe łączą się w podstawną). Żadnych przebiegów.
 - Fiszki z bazy mają znacznik „w bazie". Całość (tętnice i żyły) ma być do przerobienia w ok. 4 dni.
 - Podział i kod: Opus 5.6.
+
+## Płynność stron (zgłoszenie użytkownika, 22.12.2026)
+Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkanaście stałych animacji, nic pełnoekranowego w ciągłym ruchu, ciężkie tła jako obrazki WebP. Przed publikacją zmierzyć pracę przy bezczynności (`brzuszek/wystroj/HUB/src/plynT.js`).

@@ -51,7 +51,7 @@ h1 svg{display:block;width:100%;height:auto;overflow:visible}
 .grid>li:hover,.grid>li:has(.card:focus-visible){transform:translateY(-4px)}
 .grid>li:active{transform:translateY(-1px) scale(.992)}
 /* światło, które okno rzuca na zewnątrz */
-.grid>li::before{content:"";position:absolute;inset:4px;border-radius:28px;z-index:-1;pointer-events:none;box-shadow:0 0 60px 4px rgba(255,190,100,.34),0 0 130px 10px rgba(255,176,84,.16);opacity:.72;transition:opacity .34s ease}
+.grid>li::before{content:"";position:absolute;inset:-46px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(255,190,100,.5) 62%,rgba(255,182,92,.2) 82%,rgba(255,176,84,0));opacity:.72}
 .grid>li:hover::before,.grid>li:focus-within::before{opacity:1}
 .card{--p:18px;position:relative;flex:1;display:grid;grid-template-columns:minmax(0,1fr) 42%;grid-template-rows:auto auto 1fr auto;grid-template-areas:"top top" "n n" "d art" "k art";column-gap:12px;padding:22px var(--p) var(--p);border-radius:26px;color:#fff;text-decoration:none;overflow:hidden;isolation:isolate;
   background:var(--c);
@@ -75,7 +75,7 @@ h1 svg{display:block;width:100%;height:auto;overflow:visible}
 /* ilustracja: na telefonie w prawym dolnym rogu, na szerokim ekranie u góry karty */
 .art{grid-area:art;position:relative;align-self:stretch;min-height:178px;margin:0 calc(-1*var(--p)) calc(-1*var(--p)) 0;z-index:-1}
 .rys{display:block;position:absolute;right:var(--r,-6px);bottom:var(--b,0px);width:var(--w,186px);aspect-ratio:320/360;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-origin:50% 60%}
-.rys svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rys svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.rys img{position:absolute;left:-5%;top:-66.667%;width:112.5%;height:176.667%;max-width:none;pointer-events:none}
 .card:hover .rys,.card:focus-visible .rys{transform:scale(1.03)}
 .card[data-id=konczyny]{--gx:86%;--gy:44%;--gr:190px;--gc:rgba(255,206,104,.42)}
 .card[data-id=tulow]{--gx:78%;--gy:52%;--gr:210px;--gc:rgba(196,255,214,.26)}
@@ -104,15 +104,13 @@ h1 svg{display:block;width:100%;height:auto;overflow:visible}
 .cap svg{display:block;width:100%;height:100%;overflow:visible}
 
 /* ruch w ilustracjach: tylko przezroczystość i skala, na osobnych warstwach */
-.cza{stroke:#74122d;stroke-width:12.4}.czb{stroke:url(#czR1);stroke-width:9.6}.czd{stroke:#ffab9b;stroke-width:1.7;opacity:.5}
 .sp0,.sp1,.sp2{animation:isk 1.05s linear infinite}.sp1{animation-delay:-.35s}.sp2{animation-delay:-.7s}
 @keyframes isk{0%,28%{opacity:1}40%,90%{opacity:.12}100%{opacity:1}}
 .tw0,.tw1,.tw2{animation:tw 3.4s ease-in-out infinite alternate}.tw1{animation-duration:4.6s;animation-delay:-2s}.tw2{animation-duration:2.8s;animation-delay:-1s}
 @keyframes tw{from{opacity:.35}to{opacity:1}}
 .hb{transform-origin:57% 70%;animation:bij 1.05s ease-in-out infinite}
 @keyframes bij{0%,46%,100%{transform:scale(1)}10%{transform:scale(1.035)}20%{transform:scale(1.004)}30%{transform:scale(1.02)}}
-.hg{animation:grz 1.05s ease-in-out infinite}
-@keyframes grz{0%,60%,100%{opacity:.62}12%{opacity:1}22%{opacity:.76}32%{opacity:.9}}
+.hg{opacity:.8}
 
 /* ---------- wejście: gwiazda, potem lampki, potem okna ---------- */
 .start .card>i.noc{animation:okno .6s ease-out var(--e,1s) both}
@@ -137,6 +135,9 @@ h1 svg{display:block;width:100%;height:auto;overflow:visible}
 
 /* zatrzymanie ruchu, gdy otwarty jest dział albo karta przeglądarki jest niewidoczna; .poza = część strony poza ekranem */
 .mx-still #hub *,.mx-still #hub *::before,.mx-still #hub *::after,.poza *,.poza *::before,.poza *::after{animation-play-state:paused!important}
+
+/* słabsze urządzenie (wykrywa ruch.js): bez stałego ruchu */
+.lekko .lampki:not([data-tryb=fala]):not([data-tryb=serce]) .zg,.lekko .hb,.lekko .sp0,.lekko .sp1,.lekko .sp2,.lekko .tw0,.lekko .tw1,.lekko .tw2,.lekko .komin i{animation:none!important}.lekko .sp1,.lekko .sp2{opacity:.2}.lekko .tw0,.lekko .tw1,.lekko .tw2{opacity:.85}.lekko .komin i{opacity:0}
 
 @media(prefers-reduced-motion:reduce){
   #hub *,#hub *::before,#hub *::after{animation:none!important;transition:none!important}

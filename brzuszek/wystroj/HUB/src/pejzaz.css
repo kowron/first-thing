@@ -2,9 +2,10 @@
    Wszystko liczone w jednostkach --u od środka dolnej krawędzi; --fx przesuwa kadr (na telefonie środkiem jest chata z sankami). */
 .ground{--u:calc(100vw/650);--fx:296;--um:calc(100vw/650);--fm:128;--nb:58px;--st:-10px;position:relative;z-index:-1;flex:1 0 auto;display:flex;flex-direction:column;justify-content:flex-end}
 .pejz{position:relative;flex:none;height:calc(var(--u)*478 + var(--nb))}
+.gory,.tlo{background-size:100% 100%;background-repeat:no-repeat}.gory{background-image:url(img/gory-dzien.webp)}.tlo{background-image:url(img/tlo-dzien.webp)}
 .gory{position:absolute;left:50%;bottom:calc(200*var(--u));width:calc(2800*var(--um));height:calc(490*var(--um));margin-left:calc((-1400 - var(--fm))*var(--um))}
 .scena{position:absolute;left:50%;bottom:0;width:0;height:0}
-.tlo{position:absolute;left:calc((-1400 - var(--fx))*var(--u));bottom:0;width:calc(2800*var(--u));height:calc(480*var(--u));overflow:visible}
+.tlo{position:absolute;left:calc((-1400 - var(--fx))*var(--u));bottom:calc(-100*var(--u));width:calc(2800*var(--u));height:calc(670*var(--u))}
 .gory,.tlo,.scena>.tw0,.scena>.tw1,.r svg,.r i{pointer-events:none}
 .scena>.r{position:absolute;left:calc((var(--x) - var(--fx))*var(--u));bottom:calc(var(--y)*var(--u));width:calc(var(--w)*var(--u));height:calc(var(--h)*var(--u));margin:0;padding:0;border:0;background:none;-webkit-tap-highlight-color:transparent}
 .scena>.r svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -18,6 +19,11 @@
 @media(min-width:1180px){.ground{--u:1px;--fx:40;--um:1px;--fm:24;--nb:64px;--st:-74px}}
 @media(min-width:1340px){.ground{--fx:0;--fm:0;--nb:0px}}
 @media(min-width:2700px){.ground{--u:calc(100vw/2700);--um:calc(100vw/2700)}}
+
+/* na telefonie tylko widoczny wycinek pejzażu */
+@media(max-width:699.98px){.gory{background-image:url(img/gory-tel-dzien.webp);width:calc(658*var(--um));margin-left:calc((-201 - var(--fm))*var(--um))}
+  .tlo{background-image:url(img/tlo-tel-dzien.webp);width:calc(658*var(--u));bottom:calc(-300*var(--u));height:calc(870*var(--u));left:calc((-33 - var(--fx))*var(--u))}}
+@@NOC@@
 
 /* pełnia (24 grudnia 2026 naprawdę wypada): na telefonie wschodzi zza grani, na szerszych ekranach wisi obok kart */
 .ksiezyc{position:absolute;left:var(--mx);bottom:var(--my);width:var(--ms);height:var(--ms);margin:0;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -33,11 +39,11 @@
 /* dym z komina: trzy kłęby na własnych warstwach */
 .komin{cursor:pointer}.komin::before,.okisc::before{content:"";position:absolute;inset:-9px}
 .komin i{position:absolute;left:50%;bottom:0;width:46%;aspect-ratio:1;margin-left:-23%;border-radius:50%;background:radial-gradient(closest-side,var(--dym) 20%,transparent);opacity:0;animation:dym 8s linear infinite}
-.komin i:nth-child(2){animation-delay:-1.6s}.komin i:nth-child(3){animation-delay:-3.2s}.komin i:nth-child(4){animation-delay:-4.8s}.komin i:nth-child(5){animation-delay:-6.4s}
+.komin i:nth-child(2){animation-delay:-2.7s}.komin i:nth-child(3){animation-delay:-5.4s}
 @keyframes dym{0%{opacity:0;transform:translate(0,12%) scale(.32)}10%{opacity:.8;transform:translate(3%,-18%) scale(.5)}40%{opacity:.6;transform:translate(26%,-104%) scale(1.05,.95)}70%{opacity:.3;transform:translate(74%,-196%) scale(1.7,1.35)}100%{opacity:0;transform:translate(140%,-268%) scale(2.4,1.7)}}
 /* gwiazda kolędnicza świeci od środka */
 .koled,.sanki{cursor:pointer}
-.kg{position:absolute;inset:-34%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,130,.62),rgba(255,190,96,.2) 48%,rgba(255,190,96,0));animation:halo 4.6s ease-in-out infinite alternate}
+.kg{position:absolute;inset:-34%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,130,.62),rgba(255,190,96,.2) 48%,rgba(255,190,96,0));opacity:.9}
 /* zorza: tylko nocą */
 .zorza{display:none}
 @@ZORZA@@

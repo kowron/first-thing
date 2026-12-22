@@ -51,3 +51,9 @@ Kolejność, liczba i teksty kart, odnośniki, kolory przewodnie, otwieranie dzi
 ## Do wiadomości
 - W dziale **Czaszka** brakuje pliku `czaszka/fonts.css` (błąd 404). Tak samo jest na obecnej stronie; to sprawa składania działów (`build_hub.py`), nie strony wstępnej.
 - Po świętach: ilustracje na kartach mogą zostać, a scenę, lampki i śnieg można wyłączyć, składając stronę bez `czesci/pejzaz.html` i `czesci/niebo.html`.
+
+## Płynność (22.12.2026, po zgłoszeniu „BARDZO laguje strona wstępna”)
+- Pejzaż, zorza, świerk i nieruchome części ilustracji to teraz obrazki `img/*.webp` (robi je `src/obrazy.js`, potem `src/obrazy.py`, ze wzoru `src/czesci_wzor.html` = dawna strona w SVG). Na telefonie wczytuje się tylko wąski wycinek pejzażu.
+- Stały ruch: 3 grupy lampek, zimny ogień, lampki na żebrach, serce, dym (przedtem ok. 100 osobnych animacji). Śnieg pada tylko 14 s po wejściu. Gdy klatki się rwą, `ruch.js` dodaje klasę `lekko` i stały ruch się wyłącza.
+- Sprawdzanie: `src/plynT.js KATALOG 390 844 3 light 1` (ile pracy przy bezczynności), `src/hubF.js KATALOG` (szerokości, niespodzianki, karty, motywy).
+- Nie dodawać na stronie wstępnej wielu małych animacji ani czegoś, co rusza się bez przerwy na całym ekranie.
