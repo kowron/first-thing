@@ -52,7 +52,7 @@ Do czasu nowych żył i oddechowego przełącznik „Żyły/Oddechowy/Wszystko�
 | 14 | pacha | bark i dół pachowy; łopatka od tyłu | pachowa z gałęziami, nadłopatkowa (powt.), sieć łopatkowa |
 | 15 | ramie | ramię i łokieć od przodu i tyłu | ramienna, głęboka ramienia, poboczne, wsteczne |
 | 16 | przedramie | przedramię, strona dłoniowa i grzbietowa | promieniowa, łokciowa, międzykostne |
-| 17 | reka | dłoń i grzbiet ręki | łuki dłoniowe, śródręcza, palców, gałęzie nadgarstka |
+| 17 | reka (wzorzec, do odbicia na lewą) | dłoń i grzbiet ręki | łuki dłoniowe, śródręcza, palców, gałęzie nadgarstka |
 | 18 | aorta-brzuszna | tylna ściana brzucha | aorta brzuszna, lędźwiowe, przeponowa dolna, nadnerczowe, nerkowa, jądrowa/jajnikowa, krzyżowa pośrodkowa |
 | 19 | pien-trzewny | żołądek, wątroba, śledziona, trzustka | pień trzewny z gałęziami |
 | 20 | krezkowe | jelita rozłożone | krezkowa górna i dolna z gałęziami |

@@ -134,7 +134,7 @@ W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o pro
 Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkanaście stałych animacji, nic pełnoekranowego w ciągłym ruchu, ciężkie tła jako obrazki WebP. Przed publikacją zmierzyć pracę przy bezczynności (`brzuszek/wystroj/HUB/src/plynT.js`, działy: `spokoj.js`). W działach ozdoby zastygają po 6 s, tło po 2 s (wstawka `CISZA` w `anatomium/build_hub.py`).
 
 ## Atlas w Serduszkarum od nowa (polecenie użytkownika, 22.12.2026)
-- Obecny atlas (robiony przez Fable 5.2 i Opusa 5.5) użytkownik uważa za bardzo zły: brzydkie ryciny, trudno chodzić po naczyniach, na telefonie nie do użycia. Robi go od nowa **Opus 5.6**. Plan: `serduszkarum/atlas/PLAN_56.md`.
+- Obecny atlas (robiony przez Fable 5.2 i Opusa 5.5) użytkownik uważa za bardzo zły: brzydkie ryciny, trudno chodzić po naczyniach, na telefonie nie do użycia. Robi go od nowa **Opus 5.6**. Plan: `serduszkarum/atlas2/PLAN.md`.
 - Te same funkcje co dotąd, 100% według Bochenka, ładniejsza grafika i wygodne chodzenie po tętnicach i żyłach (to najważniejsze; telefon na drugim miejscu).
 - **Najpierw tylko tętnice**; żyły i układ oddechowy dopiero po ich skończeniu.
 - Agenci do tego zadania: 2–6 naraz, same Opusy (inny model tylko do rzeczy niegraficznych), **żadnego marszałka**; trudne prace – generałowie, prostsze – pułkownicy i chorążowie. Całość na 1–2 limity po 5 godzin. Start większości: 22.12 o 17:43.
