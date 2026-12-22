@@ -77,7 +77,7 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Nie przerywać pracy uruchomionych agentów (przerwanie marnuje kredyty).
 - Pilnować limitu **5-godzinnego** (tygodniowy jest mniej ważny). Pracować seriami: puścić serię, poczekać aż wszyscy skończą, nie dokładać nowych po drodze; druga seria mniejsza od pierwszej.
 - Konkurs wystrojów = kilka NIEDOKOŃCZONYCH prototypów (razem najwyżej ok. 30% kredytów na wygląd), potem dopracowanie tylko na bazie zwycięzcy.
-- **NAJNOWSZE (22.12.2026, po południu):** Ciałko znów ma pierwszeństwo. Budżet 12 pkt naraz (Opus = 2, Sonnet = 1). Seria 3: T01–T03 gotowe, T04–T16 w toku na 6 Opusach.
+- **NAJNOWSZE (22.12.2026, po południu):** Ciałko znów ma pierwszeństwo, ale **najwyżej 4 Opusy naraz**; jeśli 6 agentów, to 3 Opusy + 3 Sonnety. Seria 3: T01–T03 gotowe, T04–T16 w toku na 4 Opusach.
 - **Wystrój Brzuszka uspokojony** (dodatek `BF/dod/M`, składanie `python3 dod/M/zloz_m.py N L W M`) i opublikowany 22.12.2026.
 - **Publikacja 2 wyszła 22.12.2026** (treść, 50 rycin, wystrój B, świąteczna strona). Publikacja 3 = ryciny serii 3.
 - **NAJNOWSZE (22.12.2026, ok. 13:00):** histologia skończona, pierwszeństwo ma Ciałko. Agentów liczymy w punktach: Opus = 2 pkt, Sonnet = 1 pkt. Budżet naraz: 8 pkt (dawne 3 Opusy + 2 Sonnety) + 4 dodatkowe = 12 pkt, chyba że użytkownik powie inaczej.
