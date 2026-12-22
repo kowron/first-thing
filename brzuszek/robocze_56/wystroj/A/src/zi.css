@@ -1,0 +1,24 @@
+/* ---------- wycinanki „Zielnika”: kolory arkuszy z palety świata i ich mieszanki; światło pada z lewej u góry ---------- */
+.zi{display:block;overflow:visible}
+.zi .q1{fill:var(--w1);--e:color-mix(in srgb,var(--w1) 62%,var(--w3))}
+.zi .q2{fill:var(--w2);--e:color-mix(in srgb,var(--w2) 62%,var(--w4))}
+.zi .q3{fill:var(--w3);--e:color-mix(in srgb,var(--w3) 55%,#fff)}
+.zi .q4{fill:var(--w4);--e:color-mix(in srgb,var(--w4) 40%,#fff)}
+.zi .q5{fill:var(--w5);--e:color-mix(in srgb,var(--w5) 45%,#fff)}
+.zi .q6{fill:#fffdf3;--e:#fff}
+.zi .qa{fill:color-mix(in srgb,var(--w1) 52%,var(--w2));--e:color-mix(in srgb,var(--w2) 70%,var(--w3))}
+.zi .qb{fill:color-mix(in srgb,var(--w2) 52%,var(--w3));--e:color-mix(in srgb,var(--w3) 60%,#fff)}
+.zi .qc{fill:color-mix(in srgb,var(--w3) 50%,var(--w4));--e:color-mix(in srgb,var(--w4) 60%,#fff)}
+.zi .qd{fill:color-mix(in srgb,var(--w4) 48%,#fffdf3);--e:#fff}
+.zi .qe{fill:color-mix(in srgb,var(--w5) 66%,var(--w2));--e:color-mix(in srgb,var(--w5) 80%,#fff)}
+.zi .qf{fill:color-mix(in srgb,var(--w5) 52%,#fffdf3);--e:#fff}
+.zi .qk{fill:color-mix(in srgb,var(--w1) 72%,#000);--e:var(--w1)}
+.zi .qh{fill:#fff;opacity:.17}
+.zi .qs{fill:color-mix(in srgb,var(--w1) 80%,#000);opacity:.2}
+.zi .zr{fill:var(--e)}
+.zi .sil{fill:none;stroke:none}
+.zi .za,.zi .zb{fill:color-mix(in srgb,var(--w1) 80%,#000);stroke:color-mix(in srgb,var(--w1) 80%,#000);stroke-linejoin:round;opacity:.09}
+.zi .zb{opacity:.038}
+.zi .zc{fill:color-mix(in srgb,var(--w1) 80%,#000);opacity:.26}
+.zg{transform-box:view-box}
+.zg-lvl{transform:scaleY(var(--lvl,0));transition:transform 1.5s var(--ease) .45s}

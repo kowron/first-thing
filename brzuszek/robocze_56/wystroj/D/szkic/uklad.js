@@ -1,0 +1,8 @@
+// czy cokolwiek z układu się przesunęło: porównanie prostokątów wszystkich elementów z tekstem / przycisków, baza ↔ D
+const {chromium}=require('playwright');const path=require('path');
+(async()=>{const b=await chromium.launch();for(const z of [[390,844,true],[320,640,true],[820,1180,true],[1280,860,false],[1440,900,false]]){const G={};for(const [n,dir] of [['b','../../baza/site'],['d','../site']]){const ctx=await b.newContext({viewport:{width:z[0],height:z[1]},isMobile:z[2],hasTouch:z[2]}),p=await ctx.newPage();
+ await p.addInitScript(()=>{localStorage.setItem('naczyniarum:lang','la');localStorage.setItem('brzuszek:lang','la')});await p.goto('file://'+path.resolve(__dirname,dir)+'/index.html#lacina');await p.waitForTimeout(500);G[n]={};
+ for(const h of ['bazum-pok','bazum-mp','notatki','notatki/nerka','notatki/zoladek','bazum/oslonki-nerki','lacina']){await p.evaluate(h=>{location.hash=h},h);await p.waitForTimeout(1200);
+  G[n][h]=await p.evaluate(()=>{document.getAnimations().forEach(a=>{try{a.finish()}catch(e){a.cancel()}});return [...document.querySelectorAll('#top *,#app *')].filter(e=>!e.closest('.wyc,.mi,svg')&&(e.children.length===0||/^(BUTTON|A|SECTION|H1|H2|P)$/.test(e.tagName))).map(e=>{const r=e.getBoundingClientRect();return [e.tagName+'.'+(e.className||'').toString().slice(0,20),Math.round(r.left),Math.round(r.top+scrollY),Math.round(r.width),Math.round(r.height)]})})}await ctx.close()}
+ for(const h in G.b){const A=G.b[h],B=G.d[h];let k=0,ex=null;if(A.length!==B.length){console.log(z[0],h,'liczba',A.length,B.length)}for(let i=0;i<Math.min(A.length,B.length);i++)if(A[i].join()!==B[i].join()){k++;ex=ex||[A[i],B[i]]}console.log(z[0],h,k?'RÓŻNE '+k+' '+JSON.stringify(ex):'identycznie ('+A.length+')')}}
+await b.close()})();

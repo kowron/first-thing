@@ -38,3 +38,9 @@ b = lang(rd(S + '/brzuszek/site/index.html'), 'naczyniarum:lang', 'brzuszek')   
 n = b.count('naczyniarum'); b = b.replace('naczyniarum', 'brzuszek'); print('brzuszek: zmienione klucze', n)
 put('brzuszek/index.html', b)
 shutil.copy(S + '/brzuszek/site/fonts.css', OUT + '/brzuszek/fonts.css')
+# ryciny notatek są w osobnych plikach (ryciny/<rozdział>.js) i doczytują się dopiero, gdy student do nich dojedzie
+shutil.rmtree(OUT + '/brzuszek/ryciny', ignore_errors=True)
+if os.path.isdir(S + '/brzuszek/site/ryciny'):
+    shutil.copytree(S + '/brzuszek/site/ryciny', OUT + '/brzuszek/ryciny')
+    print('brzuszek/ryciny: plików', len(os.listdir(OUT + '/brzuszek/ryciny')))
+shutil.copy(H + '/index.html', OUT + '/index.html')      # strona główna Ciałka

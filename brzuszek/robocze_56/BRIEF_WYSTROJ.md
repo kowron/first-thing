@@ -4,6 +4,14 @@ W = /tmp/claude-0/s/560123589124/scratchpad/brz56
 
 Jesteś głównym projektantem i ilustratorem. Robisz to na najwyższym poziomie, jaki potrafisz: ta strona ma być czymś, co ludzie pokazują znajomym. Czas i liczba podejść nie mają znaczenia, liczy się efekt.
 
+
+## NOWA ZASADA WŁAŚCICIELA (22.12.2026, ma pierwszeństwo przed wszystkim innym w tym zleceniu)
+**Żadna ilustracja na stronie nie może być zrobiona w człowieka ani w zwierzę.** Żadnych twarzy, oczu, brwi, uśmiechów, min, rączek, „ludzików”, stworków i potworków z narządów, przedmiotów, słońca czy krajobrazu. Właściciel zobaczył plakat, na którym dwie nerki były oczami, a pęcherz uśmiechem, i uznał, że wygląda to okropnie: ma zniknąć, a w zamian ma być coś lepszego.
+- Narząd zostaje narządem: poprawny, piękny, odważny w skali i kolorze.
+- Dotyczy też działu z 😏: nastrój budują kolor, skala, kadr i zestawienie narządów, a nie mina.
+- Pilnuj przypadkowych twarzy: dwa podobne kształty obok siebie i łuk pod nimi to już twarz. Obejrzyj każdy ekran pomniejszony i zmrużonymi oczami; jeśli cokolwiek patrzy albo się uśmiecha, zmień układ.
+- Zęby i usta w dziale jamy ustnej rysuj spokojnie i anatomicznie (siekacze, kły, trzonowce o prawdziwych kształtach), nie jak paszczę.
+
 ## Czym jest strona
 „Brzuszek” – polska strona do nauki anatomii (układ pokarmowy i moczowo-płciowy) dla studentów I roku medycyny. Uczą się z niej codziennie, głównie na telefonach i tabletach, także wieczorem i w pośpiechu. Zakładki: **Wiaderko z brzuszka** (pytania z bazy, układ pokarmowy), **Wiaderko z 😏** (układ moczowo-płciowy, z czarnym humorem), **Łacina** (fiszki, 6 światów), **Notatki** (podręcznik, 23 rozdziały z rycinami).
 
@@ -25,7 +33,7 @@ Dziś dekoracje to same liście. Temat strony to narządy. Najważniejsza rzecz 
 
 Miejsca, w których ma się zrobić piękniej (każde obejrzyj na zrzutach i zdecyduj sam, co mu najbardziej pomoże):
 - **Plakat Wiaderka z brzuszka:** z wiaderka wyrasta brzuch, nie tylko liście. Wiaderko może się napełniać, gdy przybywa pytań „umiem”.
-- **Plakat Wiaderka z 😏:** własna kompozycja; dowcip w rysunku mile widziany (inteligentny, dwuznaczny, nigdy wulgarny).
+- **Plakat Wiaderka z 😏:** własna kompozycja; charakter z koloru, skali i kadru, BEZ min, twarzy i stworków (patrz nowa zasada na górze).
 - **Łacina:** 6 światów – plakat każdego świata i ikony kafelków; karta postępu („brzuszek”, który się napełnia); szufladka.
 - **Notatki – spis treści:** 23 rozdziały, każdy z własną małą wycinanką w wolnym miejscu wiersza (na telefonie też), oznaczenie przerobionych rozdziałów.
 - **Strona rozdziału:** w plakacie wycinanka narządu tego rozdziału zamiast ogólnego kiełka; śródtytuły, ramki „Zapamiętaj / Dlaczego tak? / W skrócie”, tabele, oprawa rycin, zakończenie rozdziału i przejście do następnego.

@@ -77,7 +77,21 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Nie przerywać pracy uruchomionych agentów (przerwanie marnuje kredyty).
 - Pilnować limitu **5-godzinnego** (tygodniowy jest mniej ważny). Pracować seriami: puścić serię, poczekać aż wszyscy skończą, nie dokładać nowych po drodze; druga seria mniejsza od pierwszej.
 - Konkurs wystrojów = kilka NIEDOKOŃCZONYCH prototypów (razem najwyżej ok. 30% kredytów na wygląd), potem dopracowanie tylko na bazie zwycięzcy.
+- **Kolejka od 22.12.2026 (prośba użytkownika po tym, jak limit przerwał 19 agentów):** mniej agentów naraz. Najpierw kończą ci, których przerwał limit; po nich 2 od najtrudniejszych rycin (P4, P5); potem po JEDNYM agencie; zaraz po resecie 5-godzinnego limitu 5 naraz, a gdy ta piątka skończy, znowu po jednym, aż do kolejnego znaku użytkownika. Kolejność pojedynczych: ryciny P6, P7, P8, potem paczki treści C01, C02, C03, C06, C09, C11, C14, C15, C17. Seria 3 (50 nowych rycin) dopiero na osobny znak.
+- Pełny (ręczny) reset limitu zaczyna nowe 5 godzin od chwili użycia, a nie od starej godziny. Godzinę następnego resetu odczytać z `get_session` (`rate_limit_info.resetsAt`) i ustawić sobie budzik (`send_later`) kilka minut po niej. Na przycisk „kontynuuj automatycznie” w aplikacji nie liczyć (w nocy 21/22.12 nie zadziałał).
+- Każdy agent prowadzi krótki dziennik postępu, żeby po przerwie następny przejął pracę bez zaczynania od nowa (przerwanego agenta taniej zastąpić nowym z dziennikiem niż budzić z całym kontekstem).
 - Oszczędność: strony Bochenka czytać z dobrego tekstu (nowe rozpoznanie z oczyszczonych skanów), obrazy tylko w miejscach wątpliwych i do rycin – obrazy są kilka razy droższe.
+
+## Żadnych twarzy ani stworków (zasada użytkownika, 22.12.2026)
+Żadna ilustracja na stronie (rycina, plakat, miniatura, ikona, strona świąteczna) nie może być zrobiona w człowieka ani w zwierzę: bez oczu, min, uśmiechów, postaci i „ludzików” z narządów, przedmiotów czy krajobrazu, także przypadkowych (dwie nerki i łuk pod nimi czyta się jak twarz). Użytkownik uznał plakat ze „stworkiem z oczami” za okropny. Charakter budować kolorem, skalą, kadrem i światłem. Zwykłe rysunki anatomiczne głowy, czaszki czy miednicy są w porządku.
+
+## Plan publikacji Brzuszka i Ciałka (ustalenia użytkownika, 21.12.2026, wieczór)
+Z działów korzystają już inni, więc nowy wygląd ma się pojawić dopiero razem z rycinami, bez zapowiedzi. Publikować po dużych porcjach pracy (umownie co 8 skończonych agentów), nie po każdej zmianie.
+1. **Po serii 1 (19 agentów):** sama poprawiona merytoryka, nowe pytania „analogiczne” i poprawki techniczne. Bez nowego wystroju Brzuszka, bez nowej świątecznej strony wstępnej i bez nowych rycin, nawet jeśli są już gotowe.
+2. **Po serii 2:** 40 starych rycin narysowanych od nowa + nowy wystrój Brzuszka (zwycięzca konkursu) + nowa strona wstępna Ciałka.
+3. **Po serii 3:** reszta nowych rycin (50).
+- Podglądy nowego wyglądu pokazywać tylko użytkownikowi, prywatnie; do publicznego Ciałka nie trafiają przed serią 2.
+- `brzuszek/data` w repozytorium = ostatnia opublikowana wersja. Przy każdej publikacji zrobić mapę przeniesienia dopisków: `tools/dopiski_mapa.py brzuszek/data/notatka NOWE_NOTATKI nowa_mapa.json brzuszek/data/dopiski_mapa.json`.
 
 ## Saszetki łacińskie (zasada użytkownika, 21.12.2026)
 
