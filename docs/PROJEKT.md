@@ -207,6 +207,12 @@ same, więc go nie ma. Sekcje według ćwiczeń jako mozaika: jeden duży kadr w
 (podpisy się nie ucinają), obok i pod nim mniejsze; przy każdym nazwa, „Narząd: …”, miernik
 opanowania i liczba zdjęć.
 
+Na dole notka **„Skąd są zdjęcia”**: książka, autorzy, uczelnia, link do licencji CC BY 4.0 i informacja,
+że zdjęcia są wycięte z książki, a wzory to ich przeróbka. Pod wstępem prowadzi do niej „Autorzy
+i licencja zdjęć”. Wymaga jej licencja, tak samo jak nazwiska w podpisie pod zdjęciem
+(„Brzozowa-Zasada i in., Przewodnik, Ryc. 4a, s. 25”; `NAZWY_ZRODEL` w `src/dane/typy.ts`), więc nie
+wolno ich usunąć. Zdjęcia z innego źródła potrzebują własnego podpisu w obu miejscach.
+
 Szczegóły (`/atlas/:id`): „← Atlas”, strzałki do sąsiednich preparatów („3 z 33”), ten sam
 podgląd z powiększaniem i podpisem źródła, ćwiczenie, nazwa, narząd, stan („W nauce. Prób: 6,
 błędów: 4.”), „Po czym poznać” (gdy są cechy) i zdjęcia a, b, c.

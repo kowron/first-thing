@@ -45,6 +45,16 @@ function kafel(ile: number, i: number): Kafel {
   return i - 3 < polowek ? 'polowa' : 'trzecia';
 }
 
+/**
+ * Adres ma już swój #, więc przewijamy sami i przenosimy fokus na nagłówek notki. Od razu, nie
+ * płynnie: po drodze wczytałyby się dziesiątki zdjęć, strona by urosła i przewijanie minęłoby cel.
+ */
+function skoczDoAutorow() {
+  const naglowek = document.getElementById('autorzy-tytul');
+  naglowek?.scrollIntoView({ block: 'center' });
+  naglowek?.focus({ preventScroll: true });
+}
+
 const zdjec = (n: number) => `${n} ${odmiana(n, 'zdjęcie', 'zdjęcia', 'zdjęć')}`;
 
 export function Atlas() {
@@ -98,6 +108,9 @@ export function Atlas() {
           {preparatow(PREPARATY.length)}, {zdjec(liczbaZdjec)}. Tu nic nie jest wzorem: same prawdziwe zdjęcia do oglądania
           w&nbsp;powiększeniu.
         </p>
+        <button type="button" className="link-przycisk atlas__skad" onClick={skoczDoAutorow}>
+          Autorzy i&nbsp;licencja zdjęć
+        </button>
       </header>
 
       <div className="atlas__narzedzia">
@@ -260,6 +273,32 @@ export function Atlas() {
           </section>
         ))
       )}
+
+      <AutorzyZdjec />
     </div>
+  );
+}
+
+/** Podpis autorów, którego wymaga licencja CC BY 4.0: kto, skąd, na jakiej licencji i co zostało zmienione. */
+function AutorzyZdjec() {
+  return (
+    <footer className="autorzy">
+      <h2 id="autorzy-tytul" tabIndex={-1} className="autorzy__tytul">
+        Skąd są zdjęcia
+      </h2>
+      <p>
+        Zdjęcia preparatów pochodzą z&nbsp;książki „Przewodnik do ćwiczeń z&nbsp;histologii. Semestr&nbsp;I”. Autorzy:
+        M.&nbsp;Brzozowa-Zasada, M.&nbsp;Michalski, Ł.&nbsp;Mielańczyk, A.&nbsp;Piecuch, Śląski Uniwersytet Medyczny
+        w&nbsp;Katowicach.
+      </p>
+      <p>
+        Licencja:{' '}
+        <a href="https://creativecommons.org/licenses/by/4.0/deed.pl" target="_blank" rel="license noreferrer">
+          Creative Commons Uznanie autorstwa 4.0 (CC&nbsp;BY&nbsp;4.0)
+          <span className="ukryte">, otwiera się w&nbsp;nowej karcie</span>
+        </a>
+        . Zdjęcia są wycięte z&nbsp;książki, a&nbsp;wzory w&nbsp;całej aplikacji to ich przeróbka.
+      </p>
+    </footer>
   );
 }

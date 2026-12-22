@@ -212,7 +212,10 @@ function RundaWToku({ runda }: { runda: Runda }) {
             podpis={
               odpowiedziano ? (
                 <>
-                  <strong>{sierotki(prep.nazwa)}</strong>. {sierotki(opisZdjecia(obraz))}.
+                  <span className="gra__nazwa-zdjecia">
+                    <strong>{sierotki(prep.nazwa)}</strong>.{' '}
+                  </span>
+                  {sierotki(opisZdjecia(obraz))}.
                 </>
               ) : (
                 'Źródło zdjęcia zobaczysz po odpowiedzi.'

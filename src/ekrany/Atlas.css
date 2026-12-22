@@ -10,6 +10,37 @@
   max-width: 60rem;
 }
 
+.atlas__skad {
+  justify-self: start;
+  padding: 0;
+}
+
+.autorzy {
+  display: grid;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 32px;
+  border-top: 3px solid var(--mgla-2);
+}
+
+.autorzy__tytul {
+  width: fit-content;
+  border-radius: 6px;
+  font-size: 1.5rem;
+}
+
+.autorzy p {
+  max-width: 46rem;
+  line-height: 1.5;
+  color: var(--lisc-2);
+  text-wrap: pretty;
+}
+
+.autorzy a {
+  font-weight: 650;
+  color: var(--lisc);
+}
+
 .atlas__narzedzia {
   display: flex;
   flex-wrap: wrap;
