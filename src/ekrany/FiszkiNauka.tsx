@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type CSSProperties, type Ref } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type Ref } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { tekstHtml } from '../fiszki/html';
@@ -29,7 +29,8 @@ import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { przetasuj } from '../logika/losowanie';
 import { odmiana } from '../logika/tekst';
 import { barwaTalii, wzorKarty } from '../wzory/katalog';
-import { Wzor } from '../wzory/Wzor';
+import { mniejRuchu, Wzor } from '../wzory/Wzor';
+import { pokolysz, usePrzesuwanie, wyslijKarte, zapamietajGest, znaGest } from './usePrzesuwanie';
 import './FiszkiNauka.css';
 
 /** Co jest w sesji: cała talia zdjęć albo wybór z talii z pytaniami. */
@@ -148,6 +149,8 @@ type Sesja = {
   kolejka: Karta[];
   /** Karty, które zostały do końca rundy; pierwsza leży na stole. */
   reszta: Karta[];
+  /** Ile razy odpowiedziano na kartę (po id). */
+  odpowiedzi: Record<string, number>;
   /** Ostatnia odpowiedź na kartę (po id): true = umiem. */
   wyniki: Record<string, boolean>;
   /** Karty, które choć raz dostały „jeszcze nie” (po id). */
@@ -156,28 +159,25 @@ type Sesja = {
 
 function nowaSesja(kolejka: Karta[], tasuj: boolean): Sesja {
   const karty = tasuj ? przetasuj(kolejka) : kolejka;
-  return { nr: 0, kolejka: karty, reszta: karty, wyniki: {}, wracaly: {} };
+  return { nr: 0, kolejka: karty, reszta: karty, odpowiedzi: {}, wyniki: {}, wracaly: {} };
+}
+
+/**
+ * Klucz karty na stole. Ta sama karta może wrócić, zanim jej poprzednie wystąpienie doleci na stos
+ * (gdy jest ostatnia, wraca od razu), więc samo id nie wystarcza.
+ */
+function kluczWystapienia(s: Sesja, k: Karta): string {
+  return `${k.id}|${s.odpowiedzi[k.id] ?? 0}`;
 }
 
 /** Powyżej tylu kart pasek sesji jest ciągły, a nie z osobnych kresek. */
 const MAKS_KRESEK = 40;
 
-function czyMniejRuchu(): boolean {
-  return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-}
+/** Podpowiedź o przesuwaniu znika po pierwszym przesunięciu albo po tylu kartach. */
+const KART_Z_PODPOWIEDZIA = 5;
 
-/** Ustawia karcie cel lotu: stos po właściwej stronie, a gdy go nie widać (telefon) — brzeg ekranu. */
-function wycelujLot(karta: HTMLElement | null, stos: HTMLElement | null, wPrawo: boolean) {
-  if (!karta) return;
-  const k = karta.getBoundingClientRect();
-  const s = stos?.getBoundingClientRect();
-  const widac = s && s.width > 0;
-  const dx = widac ? s.left + s.width / 2 - (k.left + k.width / 2) : (wPrawo ? 1 : -1) * window.innerWidth * 0.9;
-  const dy = widac ? s.top + s.height / 2 - (k.top + k.height / 2) : -40;
-  karta.style.setProperty('--lot-x', `${dx}px`);
-  karta.style.setProperty('--lot-y', `${dy}px`);
-  karta.style.setProperty('--lot-skala', String(widac ? s.width / k.width : 0.9));
-}
+/** Karta, która jest już zaznaczona, ale jeszcze leci na swój stos. */
+type Odchodzaca = { klucz: string; karta: Karta; odwrocona: boolean };
 
 /** Odpowiedź z tyłu karty, do odczytania przez czytnik ekranu po odwróceniu. */
 function tekstOdpowiedzi(k: Karta): string {
@@ -195,56 +195,127 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
     nowaSesja(zakres.powtorka ? kartyDoPowtorki(postep, zakres.karty) : kolejkaNauki(postep, zakres.karty), zakres.tasuj),
   );
   const [odwrocona, setOdwrocona] = useState(false);
-  const [wyjscie, setWyjscie] = useState<'umiem' | 'nie' | null>(null);
+  const [odchodzace, setOdchodzace] = useState<Odchodzaca[]>([]);
+  // Następna karta układa się pod spodem chwilę po tym, jak poprzednia odleci, żeby nie zacinać lotu.
+  const [przygotowana, setPrzygotowana] = useState(0);
+  const [zna, setZna] = useState(znaGest);
   const [reset, setReset] = useState(false);
-  const zegar = useRef<number | undefined>(undefined);
+  const zegary = useRef<number[]>([]);
+  /** Zaznaczenie w toku: karta już leci, ale sesja jeszcze nie przeszła dalej. */
+  const wToku = useRef<(() => void) | null>(null);
   const kartaRef = useRef<HTMLDivElement>(null);
+  const miejsceRef = useRef<HTMLDivElement>(null);
   const koniecRef = useRef<HTMLHeadingElement>(null);
   const stosNie = useRef<HTMLDivElement>(null);
   const stosUmiem = useRef<HTMLDivElement>(null);
 
   const karta: Karta | undefined = sesja.reszta[0];
+  const klucz = karta ? kluczWystapienia(sesja, karta) : '';
   const pusto = sesja.kolejka.length === 0;
   const koniec = !pusto && sesja.reszta.length === 0;
   const umiemWTalii = ileUmiem(postep, zakres.karty);
 
-  useEffect(() => () => window.clearTimeout(zegar.current), []);
+  // Wyjście z nauki w trakcie lotu nie może zgubić zaznaczenia.
+  useEffect(
+    () => () => {
+      zegary.current.forEach((z) => window.clearTimeout(z));
+      wToku.current?.();
+    },
+    [],
+  );
 
-  // Po długiej odpowiedzi strona bywa przewinięta; następna karta zaczyna się od góry.
-  useEffect(() => {
+  // Następna karta zaczyna się od góry (po długiej odpowiedzi strona bywa przewinięta) i ma własną wysokość.
+  useLayoutEffect(() => {
+    if (miejsceRef.current) miejsceRef.current.style.minHeight = '';
     window.scrollTo(0, 0);
   }, [sesja.nr]);
 
-  const odwroc = useCallback(() => {
-    if (!karta || wyjscie) return;
-    setOdwrocona((o) => !o);
-  }, [karta, wyjscie]);
+  useEffect(() => {
+    const z = window.setTimeout(() => setPrzygotowana(sesja.nr + 1), 360);
+    return () => window.clearTimeout(z);
+  }, [sesja.nr]);
 
+  /** Czy coś miało fokus, zanim karta się zmieniła. Po geście palcem zwykle nic, i tak ma zostać. */
+  const bylFokus = useRef(false);
+  const zapamietajFokus = () => {
+    bylFokus.current = document.activeElement !== null && document.activeElement !== document.body;
+  };
+
+  const odwroc = useCallback(() => {
+    if (!karta || wToku.current) return;
+    zapamietajFokus();
+    setOdwrocona((o) => !o);
+  }, [karta]);
+
+  /** `v` podaje tylko gest: przesunąć kartę można też przed odwróceniem, a przyciski i klawisze działają po nim. */
   const zaznacz = useCallback(
-    (umiem: boolean) => {
-      if (!karta || !odwrocona || wyjscie) return;
-      oznacz(karta, umiem, talia.id);
+    (umiem: boolean, v?: number) => {
+      const zGestu = v !== undefined;
+      if (!karta || wToku.current || (!odwrocona && !zGestu)) return;
+      zapamietajFokus();
       const dalej = () => {
+        wToku.current = null;
+        oznacz(karta, umiem, talia.id);
         setSesja((s) => ({
           ...s,
           nr: s.nr + 1,
           reszta: poOdpowiedzi(s.reszta, umiem),
+          odpowiedzi: { ...s.odpowiedzi, [karta.id]: (s.odpowiedzi[karta.id] ?? 0) + 1 },
           wyniki: { ...s.wyniki, [karta.id]: umiem },
           wracaly: umiem ? s.wracaly : { ...s.wracaly, [karta.id]: true },
         }));
         setOdwrocona(false);
-        setWyjscie(null);
+        if (!zna && (zGestu || sesja.nr + 1 >= KART_Z_PODPOWIEDZIA)) {
+          zapamietajGest();
+          setZna(true);
+        }
       };
-      if (czyMniejRuchu()) {
+      wToku.current = dalej;
+      const [el, miejsce] = [kartaRef.current, miejsceRef.current];
+      if (!el || !miejsce || mniejRuchu()) {
         dalej();
-      } else {
-        wycelujLot(kartaRef.current, (umiem ? stosUmiem : stosNie).current, umiem);
-        setWyjscie(umiem ? 'umiem' : 'nie');
-        zegar.current = window.setTimeout(dalej, 330);
+        return;
       }
+      const czas = wyslijKarte(el, miejsce, (umiem ? stosUmiem : stosNie).current, umiem, v);
+      const po = (ms: number, praca: () => void) => zegary.current.push(window.setTimeout(praca, ms));
+      if (umiem && sesja.reszta.length === 1) {
+        // Koniec rundy: podsumowanie czeka, aż ostatnia karta odleci.
+        po(czas, dalej);
+        return;
+      }
+      // Najpierw rusza lot, a React dopiero po dwóch klatkach. Następną kartę można od razu przesuwać.
+      po(34, () => {
+        setOdchodzace((o) => [...o, { klucz, karta, odwrocona }]);
+        dalej();
+      });
+      po(czas + 60, () => setOdchodzace((o) => o.filter((x) => x.klucz !== klucz)));
     },
-    [karta, odwrocona, wyjscie, oznacz, talia.id],
+    [karta, odwrocona, oznacz, talia.id, klucz, sesja.nr, sesja.reszta.length, zna],
   );
+
+  usePrzesuwanie({
+    karta: kartaRef,
+    klucz,
+    stosNie,
+    stosUmiem,
+    onPuszczona: zaznacz,
+    onDotkniecie: odwroc,
+  });
+
+  // Przy pierwszym użyciu na telefonie karta raz się zakołysze i pokaże, co znaczy która strona.
+  useEffect(() => {
+    const el = kartaRef.current;
+    if (!el || znaGest() || mniejRuchu() || !window.matchMedia('(hover: none)').matches) return;
+    let przerwij = () => {};
+    const z = window.setTimeout(() => (przerwij = pokolysz(el)), 900);
+    const odwolaj = () => window.clearTimeout(z);
+    el.addEventListener('pointerdown', odwolaj, { once: true });
+    return () => {
+      odwolaj();
+      przerwij();
+      el.removeEventListener('pointerdown', odwolaj);
+    };
+  }, []);
 
   // Fokus nie może zniknąć razem z przyciskiem albo kartą, które właśnie zniknęły.
   // Trafia na samą kartę, a nie na „Umiem”: druga spacja ma odwrócić kartę z powrotem,
@@ -255,8 +326,9 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
     const stan = `${odwrocona}|${sesja.nr}|${koniec}`;
     const zmiana = poprzedniStan.current !== null && poprzedniStan.current !== stan;
     poprzedniStan.current = stan;
-    if (!zmiana) return;
-    const zgubiony = document.activeElement === document.body || document.activeElement === null;
+    if (!zmiana || !bylFokus.current) return;
+    const teraz = document.activeElement;
+    const zgubiony = teraz === null || teraz === document.body || teraz.closest('[inert]') !== null;
     if (!zgubiony) return;
     if (koniec) koniecRef.current?.focus({ preventScroll: true });
     else kartaRef.current?.focus({ preventScroll: true });
@@ -288,10 +360,10 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
   }, [reset, karta, odwrocona, odwroc, zaznacz]);
 
   const zacznij = (kolejka: Karta[]) => {
-    window.clearTimeout(zegar.current);
     setSesja(nowaSesja(kolejka, zakres.tasuj));
     setOdwrocona(false);
-    setWyjscie(null);
+    setOdchodzace([]);
+    setPrzygotowana(0);
     window.scrollTo(0, 0);
   };
 
@@ -300,6 +372,19 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
   const tekstowa = talia.rodzaj === 'tekst';
   const umiane = sesja.kolejka.filter((k) => sesja.wyniki[k.id]);
   const wroca = sesja.reszta.slice(1).filter((k) => sesja.wyniki[k.id] === false);
+  // Na stosie karta leży dopiero wtedy, gdy doleci.
+  const bezLecacych = (karty: Karta[]) => karty.filter((k) => !odchodzace.some((o) => o.karta.id === k.id));
+
+  // Od spodu: następna karta, bieżąca i te, które jeszcze lecą. Kolejność jest ważna: karta przechodzi
+  // przez te role bez przestawiania w DOM, więc nic się nie rysuje od nowa i nie przerywa lotu.
+  const nastepna = przygotowana > sesja.nr ? sesja.reszta[1] : undefined;
+  const warstwy = [
+    ...(nastepna
+      ? [{ klucz: kluczWystapienia(sesja, nastepna), karta: nastepna, odwrocona: false, rola: 'nastepna' as const }]
+      : []),
+    ...(karta ? [{ klucz: kluczWystapienia(sesja, karta), karta, odwrocona, rola: 'teraz' as const }] : []),
+    ...odchodzace.map((o) => ({ ...o, rola: 'odchodzi' as const })),
+  ];
 
   return (
     <div className="nauka">
@@ -386,28 +471,39 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
               )}
             </div>
 
-            <Kupka ref={stosNie} strona="nie" karty={wroca} />
-            <Kupka ref={stosUmiem} strona="umiem" karty={umiane} />
+            <Kupka ref={stosNie} strona="nie" karty={bezLecacych(wroca)} />
+            <Kupka ref={stosUmiem} strona="umiem" karty={bezLecacych(umiane)} />
 
-            <div className="nauka__miejsce">
-              {/* Reszta talii pod kartą: im mniej kart zostało, tym cieńsza. */}
-              <div className="nauka__talia" style={krawedzie(Math.min(8, sesja.reszta.length - 1))} aria-hidden="true" />
-              {/* Sama karta jest przełącznikiem: klik, dotyk, spacja albo Enter ją odwracają
-                  (klawisze obsługuje nasłuch na całym oknie). Nazwą jest widoczna strona karty. */}
-              <div
-                ref={kartaRef}
-                className={`nauka__karta${wyjscie ? ' nauka__karta--leci' : ''}`}
-                key={`${karta.id}|${sesja.nr}`}
-                role="button"
-                tabIndex={0}
-                aria-pressed={odwrocona}
-                aria-describedby="nauka-jak"
-              >
-                <Fiszka karta={karta} odwrocona={odwrocona} onOdwroc={odwroc} wyjscie={wyjscie} />
-              </div>
+            <div ref={miejsceRef} className="nauka__miejsce">
+              {/* Reszta talii pod kartą: im mniej kart zostało, tym cieńsza. Pod ostatnią jest już tylko stół. */}
+              {sesja.reszta.length > 1 && (
+                <div className="nauka__talia" style={krawedzie(Math.min(8, sesja.reszta.length - 1))} aria-hidden="true" />
+              )}
+              {/* Bieżąca karta jest przełącznikiem: klik, dotyk, spacja albo Enter ją odwracają (klawisze
+                  obsługuje nasłuch na całym oknie), a przesunięcie w bok zaznacza. Nazwą jest widoczna strona. */}
+              {warstwy.map((w) => (
+                <div
+                  key={w.klucz}
+                  ref={w.rola === 'teraz' ? kartaRef : undefined}
+                  className={`nauka__karta nauka__karta--${w.rola}`}
+                  {...(w.rola === 'teraz'
+                    ? { role: 'button', tabIndex: 0, 'aria-pressed': w.odwrocona, 'aria-describedby': 'nauka-jak' }
+                    : { 'aria-hidden': true, inert: true })}
+                >
+                  <Fiszka karta={w.karta} odwrocona={w.odwrocona} onOdwroc={odwroc} />
+                  <span className="nauka__znak nauka__znak--umiem" aria-hidden="true">
+                    <IkonaPtaszek rozmiar={24} strokeWidth={2.8} />
+                    Umiem
+                  </span>
+                  <span className="nauka__znak nauka__znak--nie" aria-hidden="true">
+                    <IkonaZamknij rozmiar={22} strokeWidth={2.8} />
+                    Jeszcze nie
+                  </span>
+                </div>
+              ))}
             </div>
             <p id="nauka-jak" className="ukryte">
-              Odwraca kartę.
+              Odwraca kartę. Przesunięcie w&nbsp;prawo znaczy „umiem”, w&nbsp;lewo „jeszcze nie”.
             </p>
             <p className="ukryte" aria-live="polite">
               {odwrocona ? tekstOdpowiedzi(karta) : ''}
@@ -453,12 +549,23 @@ function Nauka({ talia, zakres }: { talia: Talia; zakres: Zakres }) {
             </div>
             <p className="nauka__stan">
               {sesja.wracaly[karta.id] && <strong>Ta karta wraca. </strong>}
-              {tekstowa ? 'W tym wyborze' : 'W tej talii'} umiesz <span className="liczby">{umiemWTalii}</span> z&nbsp;
-              <span className="liczby">{zakres.karty.length}</span> {odmiana(zakres.karty.length, 'karty', 'kart', 'kart')}.
-              <span className="nauka__klawisze">
-                {' '}
-                Spacja odwraca kartę, a&nbsp;klawisze 1 i&nbsp;2 (albo strzałki) zaznaczają odpowiedź.
-              </span>
+              {zna ? (
+                <>
+                  {tekstowa ? 'W tym wyborze' : 'W tej talii'} umiesz <span className="liczby">{umiemWTalii}</span> z&nbsp;
+                  <span className="liczby">{zakres.karty.length}</span>{' '}
+                  {odmiana(zakres.karty.length, 'karty', 'kart', 'kart')}.
+                  <span className="nauka__klawisze">
+                    {' '}
+                    Spacja odwraca kartę, a&nbsp;klawisze 1 i&nbsp;2 (albo strzałki) zaznaczają odpowiedź.
+                  </span>
+                </>
+              ) : (
+                <>
+                  <strong>Przesuń kartę: w&nbsp;prawo umiem, w&nbsp;lewo jeszcze nie.</strong>{' '}
+                  <span className="nauka__klawisze">Możesz też użyć spacji i&nbsp;klawiszy 1 i&nbsp;2.</span>
+                  <span className="nauka__dotyk">Dotknij, żeby ją odwrócić.</span>
+                </>
+              )}
             </p>
           </div>
         )
