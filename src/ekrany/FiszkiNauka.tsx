@@ -57,7 +57,7 @@ function zakresZdjec(t: Talia): Zakres {
     karty: t.karty,
     tytul: pelnaNazwaTalii(t),
     krotko: pelnaNazwaTalii(t),
-    powrot: { do: '/fiszki', tekst: 'Fiszki', pelny: 'Wszystkie talie' },
+    powrot: { do: '/fiszki', tekst: 'Fiszki', pelny: 'Wszystkie rozdziały' },
     powtorka: false,
     tasuj: true,
     dalej:
@@ -102,7 +102,9 @@ function zakresTekstu(t: TaliaTekstu, wybor: WyborKart, powtorka: boolean): Zakr
     dalej: nastepny
       ? {
           do: adresNauki(t, { ...wybor, poziom: nastepny.kod }),
-          tekst: `Dalej: ${malaPierwsza(nastepny.tytul ?? nastepny.nazwa)}`,
+          tekst: nastepny.tytul
+            ? `Dalej: poziom ${nastepny.znak}, ${malaPierwsza(nastepny.tytul)}`
+            : `Dalej: ${malaPierwsza(nastepny.nazwa)}`,
         }
       : rozdzial
         ? {
@@ -134,7 +136,7 @@ function BrakTalii() {
   return (
     <div className="strona nauka-brak">
       <Link to="/fiszki" className="link nauka-brak__wstecz">
-        <IkonaWstecz rozmiar={18} /> Wszystkie talie
+        <IkonaWstecz rozmiar={18} /> Wszystkie rozdziały
       </Link>
       <h1 className="tytul-strony">Nie ma takiej talii</h1>
       <p className="wstep">Może zmieniła nazwę albo adres jest niepełny.</p>
@@ -670,8 +672,14 @@ function KoniecSesji({ talia, zakres, sesja, umiemWTalii, tytulRef, onPowtorz }:
             </p>
           </header>
           <div className="koniec-sesji__przyciski">
+            {zakres.dalej && (
+              <Link to={zakres.dalej.do} className="przycisk przycisk--glowny przycisk--duzy">
+                {zakres.dalej.tekst}
+                {zakres.dalej.ukryte && <span className="ukryte">{zakres.dalej.ukryte}</span>}
+              </Link>
+            )}
             {wracaly.length > 0 ? (
-              <button type="button" className="przycisk przycisk--glowny przycisk--duzy" onClick={() => onPowtorz(wracaly)}>
+              <button type="button" className={`przycisk przycisk--${zakres.dalej ? 'drugi' : 'glowny'} przycisk--duzy`} onClick={() => onPowtorz(wracaly)}>
                 <IkonaPowtorz rozmiar={18} />
                 Przećwicz te, które wracały
                 <span className="licznik">{wracaly.length}</span>
@@ -679,18 +687,12 @@ function KoniecSesji({ talia, zakres, sesja, umiemWTalii, tytulRef, onPowtorz }:
             ) : (
               <button
                 type="button"
-                className="przycisk przycisk--glowny przycisk--duzy"
+                className={`przycisk przycisk--${zakres.dalej ? 'drugi' : 'glowny'} przycisk--duzy`}
                 onClick={() => onPowtorz(zakres.karty)}
               >
                 <IkonaPowtorz rozmiar={18} />
                 {tekstowa ? 'Przejrzyj wszystko jeszcze raz' : 'Przejrzyj całą talię jeszcze raz'}
               </button>
-            )}
-            {zakres.dalej && (
-              <Link to={zakres.dalej.do} className="przycisk przycisk--drugi przycisk--duzy">
-                {zakres.dalej.tekst}
-                {zakres.dalej.ukryte && <span className="ukryte">{zakres.dalej.ukryte}</span>}
-              </Link>
             )}
             <Link to={zakres.powrot.do} className="link">
               {zakres.powrot.pelny}
