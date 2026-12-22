@@ -8,7 +8,7 @@ g = int(np.argmax(ZL[:, 2])); n = len(ZL)-1; cz = 2
 for u, k in ((g/n-.03, (-.15, .55, 1)), (g/n+.0, (-.4, -.1, 1)), (g/n+.05, (.1, -.7, 1))):                       # gg. przełykowe
     s = wez(ZL, u); D('t-zoladkowa-lewa', chod(S('Esophagus', 'Stomach'), s, k, 30, .5, kret=.3, faza=cz), (.7, .4), od='t-zoladkowa-lewa', strona='S', cz=cz, p=4, wezel=(ZL, u), krok=3.); cz += 1
 cz = galazki('t-zoladkowa-lewa', ZL, ZO, [(g/n+.03, (1, .5, .6)), (g/n+.09, (1, -.6, .4))], .8, 34, cz, strona='S')                                       # gg. wpustowe
-cz = galazki('t-zoladkowa-lewa', ZL, ZO, [(.66, (1, .9, -.1)), (.72, (1, -.8, -.15)), (.81, (1, .9, -.35)), (.87, (1, -.7, -.4)), (.94, (.9, .8, -.6))], .8, 40, cz, strona='S')       # gg. żołądkowe na obie ściany
+cz = galazki('t-zoladkowa-lewa', ZL, ZO, [(.66, (1, .9, -.1)), (.72, (1, -.8, -.15)), (.81, (1, .9, .1)), (.87, (1, -.7, -.4)), (.94, (.5, .9, -1.2))], .8, 40, cz, strona='S')       # gg. żołądkowe na obie ściany
 # --- t. wątrobowa wspólna: górnym brzegiem trzustki w prawo
 WW = D('t-watrobowa-wspolna', gladz(np.array([PT[-1], (1., -134, 1078.5), (-5, -138, 1076.5), (-11, -141, 1077), (-16.5, -142, 1079.5)]), None, .5), (2.5, 2.3), strona='S', p=1, widok=[0, 5], krok=2.5)
 WL = D('t-watrobowa-wlasciwa', [WW[-1], (-18.2, -142.5, 1084), (-18.6, -144, 1092), (-19, -146.5, 1100), (-19.5, -148.5, 1108)], (2.2, 2.0), strona='S', p=2, widok=[0, 0], krok=2.5)

@@ -3,6 +3,8 @@
 // normalne = poprawka do normalnych policzonych z siatki, reszta atrybutów = różnice. Wszystko w gzip+base64 w zwykłym JSON.
 const bajty = b => { if (Uint8Array.fromBase64) return Uint8Array.fromBase64(b); const s = atob(b), u = new Uint8Array(s.length); for (let i = 0; i < u.length; i++) u[i] = s.charCodeAt(i); return u }
 const rozpreż = async b => { const u = bajty(b); if (typeof DecompressionStream === 'undefined') return nadmuchaj(u); return new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()) }
+/** base64(gzip) → bajty; używa tego też silnik do danych naczyń */
+export const rozprez = b => rozpreż(b)
 /** gzip bez pomocy przeglądarki (starsze Safari): zwykły DEFLATE */
 export function nadmuchaj(z) {
   let i = 10, bit = 0, buf = 0; const o = new Uint8Array(z[z.length - 4] | z[z.length - 3] << 8 | z[z.length - 2] << 16 | z[z.length - 1] << 24 >>> 0); let n = 0

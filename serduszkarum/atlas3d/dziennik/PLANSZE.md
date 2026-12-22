@@ -1,1 +1,7 @@
 - 21:45 UTC PLANSZE: start (marszałek); przeczytane PLAN, USTALENIA, dzienniki. Teraz poznaję silnik i panel.
+- 21:55 UTC PLANSZE: wybrane rozwiązanie = tła WebP bez tła (kanał alfa) z tego samego silnika, 2 motywy, + wektorowe wyróżnienie/podpisy z rzutów osi. Ciemnia: silnik/plansze_src/{kamera_plansz,ciemnia,arkusz.py,ujecia}.js – podgląd na żywo (node ciemnia.js 8791; curl 'localhost:8791/?u=1a,1b&m=noc&s=.6&o=x.png'). Render ujęcia ~0,5 s. 26 ujęć wstępnie skomponowanych. Dalej: buduj_plansze.js, plansze3d.js/css.
+- 22:03 UTC PLANSZE: działają silnik/plansze3d.js + plansze3d.css (strona próbna silnik/plansze_proba.html, zrzuty: node silnik/plansze_src/zrzut_plansz.js out.png --w 1440 --h 900 'nr=1&m=noc|js'), obrazy: node silnik/buduj_plansze.js → silnik/wyjscie/plansze/. Wywołanie zgodne z podpięciem w app3d.js. Teraz dopieszczanie kadrów i układu, telefon, dzień.
+- 22:09 UTC PLANSZE: testy silnik/plansze_src/testy_plansz.js (pc 217/217); lupa, sprawdzian, numerki, telefon działają; trwa przebudowa obrazów (35 ujęć z miednicą i płucami). Ustalenia dla SKŁADANIA wpisane.
+- 22:13 UTC PLANSZE: 35 ujęć (z miednicą ♂/♀, kroczem, pośladkiem, płucami), „BEZ PODPISU: żadna”; działa w prawdziwym panelu (panel.html?pl=1). Teraz szczegóły jakości i dzień/noc.
+- 22:15 UTC PLANSZE: naczynia kontekstowe (pole kon) rysują się w ujęciach – pnie się nie urywają; pełna przebudowa w toku (cache/plansze/bud.log).
+- 22:20 UTC PLANSZE: komplet 35 ujęć, testy pc/inne/tel+tab przechodzą; dalej ostatnie szczegóły i raport.

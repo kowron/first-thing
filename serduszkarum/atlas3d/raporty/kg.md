@@ -19,3 +19,5 @@ piersiowa najwyższa, g. obojczykowa, gg. podłopatkowe, g. naramienna t. głęb
 4. Baza nie ma m. najszerszego grzbietu – t. piersiowo-grzbietowa biegnie po m. zębatym przednim tam, gdzie mięsień by ją przykrył.
 5. T. piersiowo-barkowa w modelu odchodzi 1–2 cm powyżej m. piersiowego mniejszego (zgodnie z tekstem).
 ## Poprawki danych: brak – opisy TT zgadzają się ze stronami 303–359.
+## KONTROLA-2 (22:10)
+Dodane: gg. mięśniowe t. ramiennej (6: trzy do dwugłowego, trzy do ramiennego). Poprawione: t. głęboka ramienia leży przy kości w bruździe n. promieniowego, jej g. naramienna omija t. ramienną, tt. okalające ramię odchodzą na wysokości t. podłopatkowej (przednia, tuż pod nią tylna; s. 326).

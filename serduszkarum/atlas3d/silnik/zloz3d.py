@@ -3,9 +3,10 @@
   atlas3d/            – wszystko, co doczytuje się na żądanie (na stronie: site/atlas/3d/): app3d.js (schemat3d.js + app3d.js), app3d.css, atlas3d.js (silnik), dane3d.json, cialo/*.json
   app_atlas2.js/.css  – atlas 2D z A/silnik/wyjscie z doklejonym osadzeniem 3D (osadzenie3d.js) i łatką przełącznika „Tętnice”; zastępuje plik o tej nazwie w R/tools
 Dane tętnic: T3/tetnice/*.json → lib/tetnice.py sklej → dane3d.json (gdy nie ma jeszcze regionów – dane próbne panelu).
+Układy: dane3d_zyly.json i dane3d_odd.json w T3 (ten sam zapis co dane3d.json) włączają żyły i układ oddechowy na człowieku; bez nich przyciski otwierają atlas 2D.
 Opcje: --bez-sklejania (weź gotowe T3/dane3d.json)   --strona (próbna cała strona w T3/proba_site; repozytorium nietknięte)   --probne (dane próbne zamiast prawdziwych)   --atrapa (atrapa zamiast silnika: szybkie testy osadzenia)   --czytelnie (app3d bez zmniejszania)."""
 import json, os, re, shutil, subprocess, sys
-sys.dont_write_bytecode = True
+sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from pakuj_dane import pakuj
 TU = os.path.dirname(os.path.abspath(__file__)); T3 = os.path.dirname(TU); A = os.path.join(os.path.dirname(T3), 'atlas56'); R = os.environ.get('SERDUSZKARUM', '/home/user/first-thing/serduszkarum'); W = T3+'/wyjscie'; D3 = W+'/atlas3d'
 czyt = lambda p: open(p, encoding='utf8').read()
 def zapisz(p, t): os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf8').write(t)
@@ -26,8 +27,32 @@ def dane(rap):
             if r.returncode: raise SystemExit('BŁĄD sklejania tętnic: '+r.stderr[-900:])
             uw = [l for l in r.stdout.splitlines() if l.startswith('UWAGA')]; rap.append('sklejone regiony: %s; uwag: %d%s' % (', '.join(sorted(f[:-5] for f in reg)), len(uw), ' (np. '+uw[0][6:]+')' if uw else ''))
         z = T3+'/dane3d.json'
-    d = json.loads(czyt(z)); jest = {e['i'] for e in d['e']}; brak = [i for i in id_drzewa() if i not in jest]; zapisz(cel, json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+        if '--bez-widokow' not in sys.argv:                       # najmniej zasłonięte kierunki patrzenia (embree, kilka sekund); podane przez regiony zostają
+            r = subprocess.run([sys.executable, TU+'/widoki.py', z], capture_output=True, text=True, env=dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1'))
+            rap.append('kierunki patrzenia: '+(r.stdout.strip().split(':')[-1].strip()+' policzonych' if not r.returncode else 'UWAGA – błąd widoki.py: '+r.stderr[-300:]))
+    d = json.loads(czyt(z)); jest = {e['i'] for e in d['e']}; brak = [i for i in id_drzewa() if i not in jest]; zapisz(cel, json.dumps(pakuj(d), ensure_ascii=False, separators=(',', ':')))
     rap.append('dane3d.json: %d egzemplarzy, %d tętnic, %.0f KB; bez rysunku 3D: %d%s' % (len(d['e']), len(jest), kb(cel), len(brak), ' ('+', '.join(brak[:14])+('…' if len(brak) > 14 else '')+')' if brak else ''))
+def uklady(rap):
+    """Układy gotowe w 3D: tętnice zawsze; żyły i oddechowy, gdy w T3 leży dane3d_zyly.json / dane3d_odd.json (ten sam zapis co dane3d.json)."""
+    L = ['t']
+    for u, f in (('z', 'dane3d_zyly.json'), ('o', 'dane3d_odd.json')):
+        if os.path.exists(D3+'/'+f): os.remove(D3+'/'+f)
+        if not os.path.exists(T3+'/'+f): continue
+        d = json.loads(czyt(T3+'/'+f)); zapisz(D3+'/'+f, json.dumps(pakuj(d), ensure_ascii=False, separators=(',', ':'))); L.append(u); rap.append('%s: %d KB' % (f, kb(D3+'/'+f)))
+    return L
+def plansze(rap):
+    """Plansze (zlecenie PLANSZE): silnik/plansze3d.js + .css + katalog z obrazami; zwraca napis JS dla window.ATLAS3D_PLANSZE."""
+    for f in ('plansze3d.js', 'plansze3d.css'):
+        if os.path.exists(D3+'/'+f): os.remove(D3+'/'+f)
+    shutil.rmtree(D3+'/plansze', ignore_errors=True); js = TU+'/plansze3d.js'; ob = next((k for k in (TU+'/wyjscie/plansze', TU+'/plansze') if os.path.isdir(k) and os.listdir(k)), None)
+    if not os.path.exists(js) or not ob or '--bez-plansz' in sys.argv: rap.append('plansze: nie ma jeszcze plansze3d.js albo obrazów – przycisk ukryty'); return None
+    zapisz(D3+'/plansze3d.js', mniej(czyt(js), 'js')); zapisz(D3+'/plansze3d.css', mniej(czyt(TU+'/plansze3d.css'), 'css')); shutil.copytree(ob, D3+'/plansze'); rap.append('plansze: %d plików, %.1f MB' % (len(os.listdir(D3+'/plansze')), sum(os.path.getsize(os.path.join(a, x)) for a, _, X in os.walk(D3+'/plansze') for x in X)/1048576)); return 'true'
+def mniej(t, jak):      # bez spacji i komentarzy (esbuild z T3/node_modules); gdy go nie ma – plik zostaje czytelny
+    es = T3+'/node_modules/.bin/esbuild'
+    if not os.path.exists(es) or '--czytelnie' in sys.argv: return t
+    r = subprocess.run([es, '--minify', '--charset=utf8', '--loader='+jak, '--log-level=error']+(['--target=es2020'] if jak == 'js' else ['--target=chrome100,safari15.4']), input=t, capture_output=True, text=True)
+    if r.returncode: raise SystemExit('BŁĄD esbuild: '+r.stderr[-600:])
+    return r.stdout
 def cialo(rap):
     z, d = T3+'/cialo/wyjscie', D3+'/cialo'; shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     if not os.path.exists(z+'/spis.json'): rap.append('UWAGA: brak ciała (cialo/wyjscie/spis.json)'); return
@@ -36,23 +61,18 @@ def cialo(rap):
         if os.path.exists(z+'/'+f): shutil.copyfile(z+'/'+f, d+'/'+f)
         else: rap.append('UWAGA: brak paczki ciała '+f)
     rap.append('ciało: %d paczek, razem %.1f MB' % (len(pl), sum(kb(d+'/'+f) for f in os.listdir(d))/1024))
-def kod(rap):
-    js = '/* ===== Atlas tętnic 3D – plik złożony przez zloz3d.py: schemat3d.js (schematy rozgałęzień) + app3d.js (panel) ===== */\n'+czyt(TU+'/schemat3d.js')+'\n'+czyt(TU+'/app3d.js'); css = czyt(TU+'/app3d.css'); es = T3+'/node_modules/.bin/esbuild'
-    def mniej(t, jak):      # bez spacji i komentarzy (esbuild z T3/node_modules); gdy go nie ma – plik zostaje czytelny
-        if not os.path.exists(es) or '--czytelnie' in sys.argv: return t
-        r = subprocess.run([es, '--minify', '--charset=utf8', '--loader='+jak, '--log-level=error']+(['--target=es2020'] if jak == 'js' else ['--target=chrome100,safari15.4']), input=t, capture_output=True, text=True)
-        if r.returncode: raise SystemExit('BŁĄD esbuild: '+r.stderr[-600:])
-        return r.stdout
-    zapisz(D3+'/app3d.js', '/* Atlas tętnic 3D: schemat3d.js + app3d.js (zloz3d.py) */\n'+mniej(js, 'js')); zapisz(D3+'/app3d.css', mniej(css, 'css'))
+def kod(rap, U3, pl):
+    js = '/* ===== Atlas tętnic 3D – plik złożony przez zloz3d.py: schemat3d.js (schematy rozgałęzień) + app3d.js (panel) ===== */\n'+czyt(TU+'/schemat3d.js')+'\n'+czyt(TU+'/app3d.js'); css = czyt(TU+'/app3d.css')
+    zapisz(D3+'/app3d.js', '/* Atlas 3D: schemat3d.js + app3d.js (zloz3d.py) */\nwindow.ATLAS3D_UKLADY='+json.dumps(U3)+';window.ATLAS3D_PLANSZE='+(pl or 'null')+';\n'+mniej(js, 'js')); zapisz(D3+'/app3d.css', mniej(css, 'css'))
     s = TU+'/wyjscie/atlas3d.js'
     if os.path.exists(s) and '--atrapa' not in sys.argv: shutil.copyfile(s, D3+'/atlas3d.js')
     else: zapisz(D3+'/atlas3d.js', czyt(TU+'/atrapa.js')); rap.append('UWAGA: zamiast silnika wstawiona ATRAPA')
     # atlas 2D + osadzenie
-    j = czyt(A+'/silnik/wyjscie/app_atlas2.js'); k = "function uklad(id) {\n"; n = "function uklad(id) {\n    if (id === 'a' && Atlas2App.na3D && Atlas2App.na3D(at && at.wybrane, ap)) return Promise.resolve(true);      // tętnice pokazuje duży człowiek 3D (osadzenie3d.js)\n"
+    j = czyt(A+'/silnik/wyjscie/app_atlas2.js'); k = "function uklad(id) {\n"; n = "function uklad(id) {\n    if (Atlas2App.na3D && Atlas2App.na3D(at && at.wybrane, ap, id)) return Promise.resolve(true);      // układy gotowe w 3D pokazuje duży człowiek (osadzenie3d.js)\n"
     if j.count(k) != 1: raise SystemExit('BŁĄD: łatka przełącznika układu nie pasuje do app_atlas2.js')
     j = j.replace(k, n); k = "get _t() { return app()._t; }};"
     if j.count(k) != 1: raise SystemExit('BŁĄD: łatka osadzenia nie pasuje do app_atlas2.js')
-    j = j.replace(k, "get _t() { return app()._t; }, _ap: app};"); i = j.rstrip().rfind('})();'); przed = len(j.encode()); j = j[:i]+czyt(TU+'/osadzenie3d.js')+'\n'+j[i:]
+    j = j.replace(k, "get _t() { return app()._t; }, _ap: app};"); i = j.rstrip().rfind('})();'); przed = len(j.encode()); j = j[:i]+mniej(czyt(TU+'/osadzenie3d.js').replace("/*UKLADY3*/['t']", json.dumps(U3)), 'js')+'\n'+j[i:]
     if re.search(r'</(script|style)', j, re.I): raise SystemExit('BŁĄD: „</script” albo „</style” w kodzie')
     zapisz(W+'/app_atlas2.js', j); shutil.copyfile(A+'/silnik/wyjscie/app_atlas2.css', W+'/app_atlas2.css')
     for p, a in ((W+'/app_atlas2.js', "'APPD','NAPP','$','$$','esc','trI','I','RM','isF',"), (D3+'/app3d.js', ''), (D3+'/atlas3d.js', '')):
@@ -70,6 +90,6 @@ def strona(rap):
     if r.returncode: raise SystemExit('build_site.py: '+(r.stderr or r.stdout)[-900:])
     shutil.rmtree(P+'/atlas', ignore_errors=True); shutil.copytree(A+'/silnik/wyjscie/atlas', P+'/atlas'); shutil.copytree(D3, P+'/atlas/3d'); shutil.rmtree(N); rap.append('próbna strona: %s/index.html (%.2f MB)' % (P, kb(P+'/index.html')/1024))
 if __name__ == '__main__':
-    rap = []; dane(rap); cialo(rap); kod(rap)
+    rap = []; os.makedirs(D3, exist_ok=True); dane(rap); U3 = uklady(rap); cialo(rap); pl = plansze(rap); kod(rap, U3, pl)
     if '--strona' in sys.argv: strona(rap)
     print('\n'.join(rap))

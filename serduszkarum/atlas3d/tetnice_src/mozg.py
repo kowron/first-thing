@@ -15,8 +15,8 @@ def oczysc(P, mind=.6): P = np.array(P); return lagodz(krzywa(P[np.r_[True, np.l
 # ============================ T. SZYJNA WEWNĘTRZNA ============================
 # szyja: bocznie i z tyłu od szyjnej zewnętrznej, wyżej przyśrodkowo w przestrzeni przygardłowej; kanał w piramidzie; zatoka jamista (syfon); przyśrodkowo od wyrostka pochyłego przedniego do góry i ku tyłowi
 ROZ = (22.5, -101, 1421); T_ = (13.2, -110.4, 1536.6)
-dod(SW, [ROZ, (24.4, -99.3, 1427), (25.4, -98, 1433), (23.4, -96.7, 1442), (20.1, -96.4, 1450), (19.8, -97.3, 1458), (21.5, -98.3, 1466), (23.8, -99.2, 1475), (25.6, -98.2, 1484), (26.6, -95.6, 1491.5), (26.7, -93, 1498), (25.8, -91.2, 1503.6), (23.2, -90.9, 1507.4), (19.4, -92.1, 1509), (15.7, -94.2, 1510.4), (13.5, -96.1, 1513.2), (12.9, -98.8, 1517.3), (13.1, -102.8, 1520.4), (14, -107.6, 1522.2), (14.8, -111.6, 1524.5), (13.8, -113, 1527.6), (11.5, -111.4, 1530.4), (10.2, -108.8, 1532.6), (11.2, -108.4, 1535), T_],
-    [3.3, 2.75, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.4, 2.3, 2.25, 2.2, 2.1, 2.0, 1.85], widok=[75, 6], krok=2.2, w_kosci=True)
+dod(SW, [ROZ, (22.65, -100.65, 1423.5), (23.2, -99.9, 1426.2), (24.3, -98.8, 1430), (25.2, -97.9, 1434.4), (23.4, -96.7, 1442), (20.1, -96.4, 1450), (19.8, -97.3, 1458), (21.5, -98.3, 1466), (23.8, -99.2, 1475), (25.6, -98.2, 1484), (26.6, -95.6, 1491.5), (26.7, -93, 1498), (25.8, -91.2, 1503.6), (23.2, -90.9, 1507.4), (19.4, -92.1, 1509), (15.7, -94.2, 1510.4), (13.5, -96.1, 1513.2), (12.9, -98.8, 1517.3), (13.1, -102.8, 1520.4), (14, -107.6, 1522.2), (14.8, -111.6, 1524.5), (13.8, -113, 1527.6), (11.5, -111.4, 1530.4), (10.2, -108.8, 1532.6), (11.2, -108.4, 1535), T_],
+    [3.92, 4., 3.45, 2.9]+[2.75]*20+[2.7]*8+[2.6, 2.5, 2.45, 2.4, 2.3, 2.3, 2.2, 2.1, 2., 1.9, 1.85], widok=[75, 6], krok=2.2, w_kosci=True)
 SI = lambda p: na(SW, p)
 dod('g-szyjno-bebenkowa', [SI((25.8, -91.2, 1503.6)), (29, -89.5, 1505.5), (33, -88.2, 1506.4), (37.4, -87, 1506.2), (40.6, -86, 1505.6)], (.45, .35), w_kosci=True, p=4)
 dod('t-szyjna-wewn--g-kanalu-skrzydlowego', [SI((14.2, -95.4, 1511.6)), (13.9, -98.6, 1509.6), (13.7, -102.5, 1507.8), (13.6, -106, 1506.6), (13.8, -109.3, 1505.7)], (.45, .35), w_kosci=True, p=4)
@@ -62,18 +62,18 @@ def kor(cz, start_cz, p0, przez, pkt, r, **k):
     """gałąź korowa: z pnia (start_cz) przy p0, przez głąb bruzdy, dalej po korze"""
     s = na(SM, p0, start_cz); P = zlacz([s]+list(przez), lat(pkt, r[-1] if len(r) < 3 else r[1]), 3); q = min(r[0], rna(SM, s, start_cz)); return dod(SM, oczysc(P), (q,)+tuple(r[1:]), cz, od=SM, krok=1.5, **k)
 kor(1, 0, (38.6, -107, 1544.3), [(39.8, -108.4, 1547.8), (42, -110.6, 1552.6), (46, -112.6, 1557.4)], [(52, -116, 1562), (54, -127, 1572), (47, -132, 1584), (33, -137, 1599)], (1.15, .95, .8, .45))   # pień górny → t. przedczołowa
-kor(2, 1, (52, -116, 1562), [], [(52, -115, 1565), (47, -113, 1582), (35, -119, 1609)], (.8, .7, .4))                                                                                      # przedczołowa tylna
+kor(2, 1, (55, -121.5, 1565.6), [], [(53, -117, 1573), (47, -113, 1582), (35, -119, 1609)], (.8, .7, .4))                                                                                      # przedczołowa tylna
 kor(3, 1, (46, -112.6, 1557.4), [(48.5, -117, 1557)], [(50, -124, 1557), (46, -142, 1556), (37, -156, 1556)], (.8, .7, .4))                                                                   # oczodołowo-czołowa boczna
 kor(4, 0, (45.4, -99.8, 1551.6), [(49, -99.8, 1556), (53.5, -99, 1560.5)], [(57, -97, 1565), (60, -85, 1582), (54, -70, 1605)], (.95, .85, .7, .4))                                           # t. bruzdy przedśrodkowej/środkowej
 kor(5, 0, (46.6, -88.6, 1557.6), [(52, -87, 1562)], [(60, -83, 1567), (63, -68, 1586), (54, -57, 1603), (40, -47, 1615)], (.95, .85, .7, .4))                                                 # t. bruzdy środkowej
-kor(6, 0, (61, -62, 1569), [], [(64, -60, 1574), (62, -50, 1589), (50, -40, 1603), (38, -35, 1607)], (.85, .75, .4))                                                                         # ciemieniowa przednia
-kor(7, 0, (64, -42, 1573), [], [(63, -40, 1577), (54, -33, 1597), (42, -26, 1604), (30, -18, 1604)], (.75, .65, .38))                                                                         # ciemieniowa tylna
+kor(6, 0, (61, -62, 1569), [], [(64, -60, 1574), (62, -52, 1588), (52, -46, 1602), (40, -42, 1611)], (.85, .75, .4))                                                                         # ciemieniowa przednia
+kor(7, 0, (64, -42, 1573), [], [(63, -40, 1577), (58, -27, 1588), (46, -20, 1598), (32, -11, 1599)], (.75, .65, .38))                                                                         # ciemieniowa tylna
 kor(8, 0, (40.6, -105.8, 1546.1), [(44.4, -105.6, 1547.6), (49, -106.6, 1553)], [(56, -109, 1557), (62, -98, 1545), (66, -76, 1543), (64, -52, 1536), (56, -38, 1526)], (1.1, .95, .8, .6, .4))  # pień dolny → skroniowa środkowa
 kor(9, 0, (34.6, -109.4, 1540.8), [(39, -114, 1543), (44, -118, 1546.5)], [(49, -122, 1548), (43, -128, 1538), (33, -127, 1528)], (.75, .6, .38))                                             # t. bieguna skroniowego
-kor(10, 8, (57, -107, 1554), [], [(58, -105, 1548), (56, -108, 1536), (51, -100, 1520)], (.7, .6, .38))                                                                                     # skroniowa przednia
+kor(10, 8, (59, -106, 1545.6), [], [(57, -108, 1539), (55, -107, 1532), (51, -100, 1520)], (.7, .6, .38))                                                                                     # skroniowa przednia
 kor(11, 0, (57, -74, 1566), [], [(61, -68, 1561), (66, -48, 1549), (60, -30, 1535), (51, -24, 1527)], (.85, .7, .4))                                                                          # skroniowa tylna
 kor(12, 0, (63.5, -47, 1572), [], [(64, -40, 1565), (56, -20, 1558), (46, -6, 1553), (32, 4, 1546), (18, 8, 1536)], (.8, .7, .55, .38))                                                       # skroniowo-potyliczna
-for q, (a, n) in enumerate([(0, 2), (1, 3), (2, 2), (3, 3), (4, 3), (5, 3), (6, 3), (7, 3), (8, 4), (10, 2), (11, 3), (12, 4)]): galazki(SM, a, LAT, 20+q*4, n, 13, .42, .62 if a == 0 else .38, q+1)
+for q, (a, n) in enumerate([(0, 2), (1, 3), (2, 2), (3, 2), (4, 3), (5, 3), (6, 3), (7, 3), (8, 4), (10, 2), (11, 3), (12, 4)]): galazki(SM, a, LAT, 20+q*4, n, 13, .42, .62 if a == 0 else .38, 13 if a == 3 else q+1)
 for q, (x, P) in enumerate([(17.5, [(17, -111, 1541), (18, -107, 1549), (22, -101, 1559), (21, -93, 1568)]), (20.5, [(20.4, -111, 1541), (22.4, -106.6, 1549), (27, -100, 1560), (26, -91, 1570)]), (23.4, [(23.6, -110.6, 1541.4), (26, -105, 1549), (30.6, -97, 1559), (30, -87, 1568)]), (26, [(26.6, -109.6, 1542), (29, -103, 1549.4), (32.6, -94, 1557), (32.4, -84, 1564)])]):
     dod(SM, [na(SM, (x, -113, 1536.6))]+P, (.45, .35), 70+q, od=SM, p=4)                                                                                                  # gałązki do jąder przez istotę dziurkowaną przednią
 # ============================ T. PRZEDNIA MÓZGU – gałęzie ============================
@@ -83,7 +83,7 @@ CM = [tuple(p) for p in baza_os('FJ1676M', (4, -119, 1547))[4:-1:3]]
 dod(PM, lagodz(krzywa([na(PM, (2.6, -122.5, 1550.5))]+[(min(p[0], 1.15), p[1], p[2]) for p in CM]+[tuple(p) for p in med([(3, -133, 1591), (3, -118, 1597), (3, -100, 1604), (6, -84, 1622)], .7)[2::3]], 1.)), (1., .95, .9, .8, .6, .4), 1, od=PM, krok=1.7)   # t. spoidłowo-brzeżna (nad zakrętem obręczy)
 pmg(2, 1, (2, -143, 1567), [], [(2, -146, 1572), (3, -152, 1590), (9, -150, 1604)], (.7, .6, .38)); pmg(3, 1, (3, -135, 1590), [], [(3, -132, 1596), (3, -128, 1612), (12, -117, 1624)], (.65, .55, .38))
 pmg(4, 1, (3, -112, 1599), [], [(3, -108, 1604), (4, -104, 1617), (14, -97, 1627)], (.6, .5, .38)); pmg(5, 0, (3, -119, 1546.5), [(2.4, -124, 1545.4)], [(3, -132, 1545), (4, -148, 1546), (6, -160, 1552)], (.7, .6, .38))
-pmg(6, 0, (2.6, -127, 1559), [], [(3, -140, 1557), (3, -154, 1566), (7, -164, 1580)], (.65, .55, .38)); pmg(7, 0, (2, -76, 1580), [], [(3, -72, 1586), (3, -56, 1592), (3, -40, 1598), (6, -28, 1606)], (.65, .55, .38))
+pmg(6, 1, (2, -139.6, 1557.7), [], [(3, -146, 1559), (3, -154, 1566), (7, -164, 1580)], (.65, .55, .38)); pmg(7, 0, (2, -76, 1580), [], [(3, -72, 1586), (3, -56, 1592), (3, -40, 1598), (6, -28, 1606)], (.65, .55, .38))
 for q, (a, n) in enumerate([(1, 3), (2, 2), (3, 2), (4, 1), (5, 3), (6, 2), (7, 3)]): galazki(PM, a, MED, 20+q*3, n, 11, .4, .45, q+3, minx=.6)
 # ============================ T. TYLNA MÓZGU – gałęzie ============================
 DOL = Mapa(POLKULA, (30, -50, 1580), (0, 0, -1), gora=(0, 1, 0), dal=110)
@@ -100,14 +100,20 @@ exec(open(os.path.dirname(os.path.abspath(__file__))+'/mozg_mozdzek.py').read())
 exec(open(os.path.dirname(os.path.abspath(__file__))+'/mozg_oczodol.py').read())
 exec(open(os.path.dirname(os.path.abspath(__file__))+'/mozg_rdzen.py').read())
 # przepuszczenie pod naczyniami oponowymi (leżą na kości, nad mózgiem): tylko w miejscu skrzyżowania, w głąb
-def przepusc(moje, obce, srodek, luz=.1):
+def przepusc(moje, obce, srodek, luz=.1, ile=4):
+    from scipy.spatial import cKDTree
+    
+    for _ in range(ile): _przepusc(moje, obce, srodek, luz)
+def _przepusc(moje, obce, srodek, luz):
     from scipy.spatial import cKDTree
     O = [(np.array(c['os']).reshape(-1, 3), np.array(c['r'])) for c in obce]; Q = np.vstack([rowno(P, .6) for P, _ in O]); q = np.concatenate([np.interp(np.linspace(0, 1, len(rowno(P, .6))), np.linspace(0, 1, len(r)), r) for P, r in O]); K = cKDTree(Q)
     for c in R.n:
         if c['id'] not in moje: continue
         P = np.array(c['os']).reshape(-1, 3); r = np.array(c['r']); d, k = K.query(P); w = np.clip(r+q[k]+luz-d, 0, 1.6); w[:2] = 0
         if w.max() <= 0: continue
-        w = np.maximum(gaussian_filter1d(w, 1.2), w*.8); w[0] = 0; n = np.array(srodek)-P; n /= np.linalg.norm(n, axis=1)[:, None]; c['os'] = [round(float(x), 2) for x in (P+n*w[:, None]).ravel()]
+        w = np.maximum(gaussian_filter1d(w, 1.7), w*.55); w[0] = 0; n = np.array(srodek)-P; n /= np.linalg.norm(n, axis=1)[:, None]; P = P+n*w[:, None]
+        if len(P) > 5: G = gladz(P, None, 1.2); f = np.clip(gaussian_filter1d((w > .05).astype(float), 2)*2, 0, 1)[:, None]; P = P*(1-f)+G*f        # bez załamań w miejscu skrzyżowania
+        c['os'] = [round(float(x), 2) for x in P.ravel()]
 def wierzcholek(c):
     """dla gałęzi tego samego id: (naczynie-rodzic, numer wierzchołka), w którym się zaczyna"""
     for b in R.n:
@@ -117,6 +123,6 @@ def wierzcholek(c):
             if d.min() < .011: return b, int(d.argmin())
 ZACZ = [(c, wierzcholek(c)) for c in R.n if c['od'] == c['id']]; assert all(w for _, w in ZACZ), [(c['id'], c['cz']) for c, w in ZACZ if not w]
 GL_ = json.load(open(T3+'/tetnice/glowa.json'))['nacz']
-przepusc((SM, TM), [c for c in GL_ if c['id'].startswith('t-oponowa')], (22, -68, 1556)); przepusc((DT, DP), [c for c in GL_ if c['id'].startswith('t-oponowa-tyl')]+[c for c in R.n if c['id'] == 'g-oponowa'], (22, -42, 1516))
+przepusc((SM, TM), [c for c in GL_ if c['id'].startswith('t-oponowa')], (22, -68, 1556)); przepusc((DT, DP), [c for c in GL_ if c['id'].startswith('t-oponowa-tyl')]+[c for c in R.n if c['id'] == 'g-oponowa'], (22, -42, 1516)); przepusc((GM,), [c for c in R.n if c['id'] == TM], (22, -48, 1500))      # t. górna móżdżku pod t. tylną mózgu (oddziela je namiot i n. III)
 for c, (b, k) in ZACZ: c['os'][:3] = b['os'][3*k:3*k+3]                                     # początki gałęzi tego samego id znów dokładnie w wierzchołku rodzica
 R.zapisz()

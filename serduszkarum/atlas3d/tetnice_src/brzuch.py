@@ -119,8 +119,8 @@ class Wewn(Pow):                                                         # tylko
 PRZ = Wewn()
 def pod_przepona(P, odstep=1.3, od=4):
     P = np.array(P, float); q, d, n = PRZ.najblizej(P); w = np.clip((np.arange(len(P))-1)/od, 0, 1)*np.clip((14-d)/6, 0, 1); return gladz(P+(q+n*odstep-P)*w[:, None], None, 1.)
-def przeponowa(str_, pien, boczna, reszta, start, posr=[]):
-    P, _ = B(pien, od=start); P = np.vstack([start[0], start[1], *posr, P[2:][dl(P[2:]) > 14]]); W = [D('t-przeponowa-dolna', pod_przepona(P), (1.45, 1.25, .95, .6), strona=str_, lustro=False, cz=1, p=2, krok=3.)]           # pień z gałęzią przyśrodkową (do środka ścięgnistego)
+def przeponowa(str_, pien, boczna, reszta, start, posr=[], od_mm=14):
+    P, _ = B(pien, od=start); P = np.vstack([start[0], start[1], *posr, P[2:][dl(P[2:]) > od_mm]]); W = [D('t-przeponowa-dolna', pod_przepona(P), (1.45, 1.25, .95, .6), strona=str_, lustro=False, cz=1, p=2, krok=3.)]           # pień z gałęzią przyśrodkową (do środka ścięgnistego)
     cz = 2; K = [boczna]+reszta
     for i, f in enumerate(K):
         P, _ = B(f); naj = min(((np.linalg.norm(Q-P[e], axis=1).min(), e, a) for a, Q in enumerate(W) for e in (0, -1))); _, e, a = naj; P = P if e == 0 else P[::-1]; Q = W[a]; j = int(np.clip(np.linalg.norm(Q-P[0], axis=1).argmin(), 1, len(Q)-2))
@@ -128,7 +128,7 @@ def przeponowa(str_, pien, boczna, reszta, start, posr=[]):
         W.append(D('t-przeponowa-dolna', pod_przepona(P, od=2), (1.15, .8, .5) if i == 0 else (.8, .42), strona=str_, lustro=False, cz=cz, od='t-przeponowa-dolna', p=2 if i == 0 else 3, krok=3.2, wezel=(Q, Q[j]))); cz += 1
     return W
 PL = przeponowa('L', 'FJ3514', 'FJ3515', ['FJ3517', 'FJ3516', 'FJ3518', 'FJ3520'], (ao(1088.5), ao(1088.5, 60)))
-PP = przeponowa('P', 'FJ3619', 'FJ3620', ['FJ3622', 'FJ3621', 'FJ3623', 'FJ3624', 'FJ3626', 'FJ3625'], (ao(1088), ao(1088, -70)))
+PP = przeponowa('P', 'FJ3619', 'FJ3620', ['FJ3622', 'FJ3621', 'FJ3623', 'FJ3624', 'FJ3626', 'FJ3625'], (ao(1088), ao(1088, -55)), [(-3.5, -107, 1087.2), (-10, -104.5, 1088), (-15, -100, 1091), (-18, -95.5, 1096)], 30)      # przed t. podżebrową prawą (ta leży na trzonie, za odnogą przepony)
 
 # ---- tt. nadnerczowe: górna (z przeponowej), środkowa (z aorty), dolna (z nerkowej, niżej)
 def do_nadnercza(M, p): q, _, n = M.najblizej(p); return q[0]-n[0]*.8
@@ -145,14 +145,35 @@ for c, (u, t) in enumerate([(.66, (-36, -94, 1066)), (.78, (-44, -86, 1086))], 2
 
 # ---- tt. nerkowe: na odnodze przepony i m. lędźwiowym; prawa za ż. główną dolną
 P, _ = B('FJ3476', od=ao(1045)); NEL = D('t-nerkowa', np.vstack([ao(1043.5), ao(1043.5, 85, .6), P[P[:, 0] > 17], [44, -96, 1040.5]]), (3.3, 2.7), strona='L', lustro=False, cz=1, p=1, widok=[15, 10])
-P, _ = B('FJ3576', od=ao(1045)); P = P[P[:, 0] < -2]; P = P[np.argsort(-P[:, 0])]; P = po_powierzchni(P, S(*KREGI), 3.4); NEP = D('t-nerkowa', gladz(np.vstack([ao(1044), ao(1044, -80, .6), P[::2], [-45, -97, 1028.5]]), None, .8), (3.3, 2.7), strona='P', lustro=False, cz=1, p=1, widok=[-15, 10])
+P, _ = B('FJ3576', od=ao(1045)); P = P[P[:, 0] < -2]; P = P[np.argsort(-P[:, 0])]; NEP = D('t-nerkowa', gladz(po_powierzchni(rowno(krzywa(np.vstack([ao(1044), ao(1044, -75, .6), [-3, -115.4, 1043.3], [-8, -113.8, 1042.4], [-13, -112.2, 1040.7], [-17.5, -109.6, 1038], P[P[:, 0] < -22][::2], [-45, -97, 1028.5]]), 1.), 3.), S(*KREGI), 3.), None, .8), (3.3, 2.7), strona='P', lustro=False, cz=1, p=1, widok=[-15, 10])
 def nerka(str_, pien, przod, tyl, inne):
     k = dict(strona=str_, lustro=False); M = S(('Left' if str_ == 'L' else 'Right')+' kidney'); cz, W = drzewko('t-nerkowa', przod+tyl, pien, 2, p=3, r_max=1.9, min_dl=20, skala=1.1, prog=16, narzad=M, **k); drzewko('t-nerkowa', inne, W, cz, p=4, r_max=.9, min_dl=14, prog=12, narzad=M, **k)
-nerka('L', NEL, ['FJ2049', 'FJ2052', 'FJ3458', 'FJ3462', 'FJ3463'], ['FJ2054', 'FJ2053', 'FJ3473'], ['FJ3461', 'FJ3459', 'FJ3481'])
-nerka('P', NEP, ['FJ2043', 'FJ2042', 'FJ3558', 'FJ3559', 'FJ3560', 'FJ3561'], ['FJ2045', 'FJ3575'], ['FJ3563', 'FJ3562', 'FJ3581'])
+nerka('L', NEL, ['FJ2049', 'FJ2052', 'FJ3458', 'FJ3462', 'FJ3463'], ['FJ2054', 'FJ2053', 'FJ3473'], ['FJ3461', 'FJ3459'])
+nerka('P', NEP, ['FJ2043', 'FJ2042', 'FJ3558', 'FJ3559', 'FJ3560', 'FJ3561'], ['FJ2045', 'FJ3575'], ['FJ3563', 'FJ3562'])
 for str_, N, f, M, dod in (('L', NEL, 'FJ3467', NL, [(.55, (33, -82, 1064)), (.75, (60, -71, 1092))]), ('P', NEP, 'FJ3584', NP, [(.5, (-36, -97, 1050)), (.72, (-50, -86, 1058))])):
     P, _ = B(f, od=N[len(N)//2]); s = N[np.linalg.norm(N[1:-1]-P[0], axis=1).argmin()+1]; W = D('t-nadnerczowa-dolna', np.vstack([s, P[2:]]), (.95, .45), strona=str_, lustro=False, cz=1, krok=2.5, p=3)
     for c, (u, t) in enumerate(dod, 2): q = do_nadnercza(M, A(*t)); s = wez(W, u); D('t-nadnerczowa-dolna', [s, s*.5+q*.5+A(0, -1.2, 1), q], (.55, .36), strona=str_, lustro=False, cz=c, krok=2.5, p=4, od='t-nadnerczowa-dolna', wezel=(W, u))
+
+# ---- gg. moczowodowe: wstępująca na przednią ścianę miedniczki, zstępująca wzdłuż moczowodu aż do skrzyżowania z t. jądrową / jajnikową
+# ---- gg. torebki tłuszczowej: z przodu nad i pod wnęką, w torebce tłuszczowej, do łuku okołonerkowego przy brzegu bocznym nerki
+def boczne_nerki(str_, sg, pien, f, x0, dol, u_g, u_d):
+    k = dict(strona=str_, lustro=False); MO = S(('Left' if sg > 0 else 'Right')+' ureter'); M = S(('Left' if sg > 0 else 'Right')+' kidney'); s = pien[np.abs(pien[:, 0]-x0).argmin()]
+    P, _ = B(f, od=s); P = np.vstack([s, P[dl(P) > 7], *dol]); W = D('t-nerkowa--gg-moczowodowe', gladz(rowno(P, 3.), None, 1.), (.8, .6, .4), cz=1, p=3, krok=2.6, wezel=(pien, s), widok=[10*sg, 5], **k)
+    s2 = pien[np.abs(pien[:, 0]-(x0+sg*6)).argmin()]; Z = D('t-nerkowa--gg-moczowodowe', chod(MO, s2, (sg, -.1, -.9), 21, .5, kret=.4), (.65, .38), cz=2, p=4, krok=2.4, wezel=(pien, s2), **k)
+    for c, u in enumerate((.42, .7), 3): D('t-nerkowa--gg-moczowodowe', chod(MO, wez(W, u), (sg*(1 if c % 2 else -1), -.5, -1.2), 13, .36, faza=c), (.45, .35), od='t-nerkowa--gg-moczowodowe', cz=c, p=4, krok=2.4, wezel=(W, u), **k)
+    V = np.array(M.m.vertices); c0 = (V.min(0)+V.max(0))/2; o1 = np.linalg.svd(V-V.mean(0), full_matrices=False)[2][0]; o1 = o1*np.sign(o1[2]); o2 = jedn(A(sg, 0, 0)-o1*o1[0]*sg); o3 = np.cross(o1, o2); o3 = o3*(-np.sign(o3[1])); OT = S(('Left' if sg > 0 else 'Right')+' kidney', ('Left' if sg > 0 else 'Right')+' adrenal gland')
+    def nad_nerka(fi, prz, o=3.2):                                                    # fi: 0 = biegun górny, 90 = brzeg boczny, 180 = biegun dolny, −90 = wnęka; prz = wychylenie do przodu
+        d = jedn(o1*np.cos(np.radians(fi))+o2*np.sin(np.radians(fi))+o3*prz); q, _, _ = M.m.ray.intersects_location([c0], [d])
+        if len(q): return q[np.linalg.norm(q-c0, axis=1).argmax()]+d*o
+        q, _, n = M.najblizej(c0+d*45); return q[0]+n[0]*o
+    for c, (u, L) in enumerate([(u_g, [(-48, 1.), (-22, .95), (8, .8), (35, .55), (58, .3), (78, .1), (96, 0)]), (u_d, [(-128, .8), (-152, .7), (178, .55), (150, .35), (125, .15), (108, .05), (96, 0)])], 1):
+        s = wez(pien, u); P = [s]+([s+A(0, -5.5, -4.5), s+A(sg*2.5, -7, -11)] if c == 2 else [s+A(sg*1.5, -4.5, 4.5)])+[nad_nerka(*q) for q in L]                   # łukiem przed gałęziami wnęki
+        P = rowno(krzywa(P, 2.), 3.); K = P[-1].copy(); P = np.vstack([P[:7], po_powierzchni(P[7:], OT, 2.6)]); P[-1] = K; P = gladz(P, None, 3.); W = D('t-nerkowa--gg-torebki-tluszczowej', P, (.8, .65, .5), cz=c, p=3, krok=3., wezel=(pien, u), widok=[60*sg, 8], **k)
+        for i, u_ in enumerate((.42, .56, .7, .84)):                                    # gałązki torebkowe na przednią i tylną powierzchnię
+            s = wez(W, u_); t = jedn(wez(W, u_+.05)-s); q, _, nn = M.najblizej(s); b = np.cross(nn[0], t)*(1 if i % 2 else -1); H = chod(M, s, t*.55+b, 15+4*(i % 3), .36, faza=i+c); H = H+M.najblizej(H)[2]*np.linspace(0, 1.4, len(H))[:, None]
+            D('t-nerkowa--gg-torebki-tluszczowej', H, (.45, .35), od='t-nerkowa--gg-torebki-tluszczowej', cz=c*10+i, p=4, krok=2.8, wezel=(W, u_), **k)
+boczne_nerki('L', 1, NEL, 'FJ3481', 29, [(27.5, -110.5, 960), (28.5, -112, 950)], .55, .42)
+boczne_nerki('P', -1, NEP, 'FJ3581', -33, [(-27, -104, 984), (-29.5, -105.8, 974), (-31, -107, 964)], .55, .72)
 
 # ---- tt. lędźwiowe I–IV: po trzonie, za m. lędźwiowym większym, między mm. brzucha; g. grzbietowa i g. rdzeniowa
 SKO = {1: S('Left external oblique'), -1: S('Right external oblique')}
@@ -163,14 +184,16 @@ def trzon(nazwa, z, sg, odst=2., poch=.3):
         d = A(sg*np.sin(a), -np.cos(a), -poch*(a/2)); q, _, _ = m.ray.intersects_location([c], [d]); q = q[np.argsort(np.linalg.norm(q-c, axis=1))]
         if len(q): W.append(q[-1 if a < 1.7 else 0]+jedn(d)*odst)
     return np.array(W)
+PODZ = lambda th: float(np.interp(th, [56.7, 69.2, 80.5, 92.1, 104.8, 117], [1017, 1005, 995, 985, 970, 955]))           # wysokość t. podżebrowej (region klatka) w kącie th wokół osi (0; −100)
+OPAD = {1: (11, 1009), 2: (21, 996), 3: (30, 979)}                          # odstęp pod t. podżebrową [mm] w ścianie bocznej i wysokość przy x = 68
 POZ = [('First lumbar vertebra', 1058, 1038, 1.0), ('Second lumbar vertebra', 1025, 1011, 1.0), ('Third lumbar vertebra', 989, 984, .95), ('Fourth lumbar vertebra', 957, 957, .9)]
 for n, (kr, z, zg, r) in enumerate(POZ, 1):
     for sg, str_ in ((1, 'L'), (-1, 'P')):
         T = trzon(kr, z, sg, 2.2, (z-zg)/65); T = T[T[:, 0]*sg > (3 if sg > 0 else 0)]; T = np.array([t for t in T if t[0]*sg > 6 or t[1] < -105]); a = ao(z+2); yT = T[-1][1]
-        k = [(24, -66, zg+3), (36, -56.5, zg)] + ([(52, -50.5, zg-1), (68, -47, zg-2)] if n < 4 else [(52, -62, zg+2), (68, -56, zg+4)])
+        k = [(24, -66, zg+3), (36, -56.5, zg)] + ([(52, -50.5, zg*.45+OPAD[n][1]*.55), (68, -47, OPAD[n][1])] if n < 4 else [(52, -62, zg+2), (68, -56, zg+4)])
         P = [a, *T]+[(sg*x, y, zz_) for x, y, zz_ in k if -y < -T[-1][1]+2]; koniec = []
-        for th in ((66, 78, 90, 102, 112) if n < 4 else (66, 76, 86)):                       # łuk na wewnętrznej powierzchni m. skośnego brzucha zewnętrznego
-            c = A(0, -100, zg-3-(th-62)*.22-max(0, th-80)*.25+(8 if n == 4 else 0)); d = A(sg*np.sin(np.radians(th)), np.cos(np.radians(th)), 0); q = SKO[sg].promien(c, d)
+        for th in ((68, 78, 90, 102, 113) if n < 4 else (66, 76, 86)):                       # łuk na wewnętrznej powierzchni m. skośnego brzucha zewnętrznego
+            c = A(0, -100, PODZ(th)-OPAD[n][0] if n < 4 else zg+5-(th-62)*.22-max(0, th-80)*.25); d = A(sg*np.sin(np.radians(th)), np.cos(np.radians(th)), 0); q = SKO[sg].promien(c, d)
             if len(q): koniec.append(q[0]-d*3.5)
         P = np.vstack([krzywa(P, 4.), krzywa(koniec, 4.)[1:]]); P = np.vstack([P[:1], gladz(po_powierzchni(rowno(P[1:], 4.), S(*KREGI), 1.6), None, 1.6)])
         W = D('tt-ledzwiowe', fala(P, .5, 40, n), (r*1.05, r*.9, r*.75, r*.5, .4), strona=str_, lustro=False, cz=n, p=2, krok=3.2, **({'widok': [160*sg, 8]} if n == 1 else {}))
@@ -199,4 +222,17 @@ for q in (('t-okreznicza-prawa', 1, 2), ('t-okreznicza-srodkowa', 1, 3), ('t-okr
 for c in [c for c in R.n if c.get('p') == 4 and zgiecie(np.array(c['os']).reshape(-1, 3)) > 54]:                 # pojedyncze drobne gałązki, które zawracają w miejscu – bez nich
     P = np.array(c['os']).reshape(-1, 3)
     if not any(e is not c and np.linalg.norm(P[1:]-e['os'][:3], axis=1).min() < .03 for e in R.n): print('odrzucona gałązka', c['id'], c['str'], c['cz']); R.n.remove(c)
+for c in R.n:                                                                            # ostatnie ostre załamania: miejscowe wygładzenie
+    P = np.array(c['os']).reshape(-1, 3); n_ = 0
+    while zgiecie(P) > 54 and n_ < 25: P = gladz(P, None, 1.); n_ += 1
+    if n_: c['os'] = [round(float(x), 2) for x in P.ravel()]
+def wygnij(id, str_, cz, wek, u0, u1):                                                  # łagodne odchylenie odcinka u0–u1 (ułamki długości) o wektor wek
+    c = next(c for c in R.n if (c['id'], c['str'], c['cz']) == (id, str_, cz)); P = np.array(c['os']).reshape(-1, 3); u = dl(P)/dl(P)[-1]; P = P+(np.sin(np.pi*np.clip((u-u0)/(u1-u0), 0, 1))**2)[:, None]*A(*wek); c['os'] = [round(float(x), 2) for x in P.ravel()]
+wygnij('t-nerkowa', 'L', 9, (0, -3.6, 1.), 0, .75); wygnij('t-nerkowa', 'L', 8, (0, -1.6, -2.2), 0, .8)      # gałęzie przednie przed pniem i gałęzią tylną
+from k3_odsun import odsun, kikuty                                                              # KONTROLA-3: naczynia, które się przenikały
+odsun(R, ('tt-jelita-czczego-i-kretego', 'S', 159), [('kd', 't-nabrzuszna-dolna', 'L', 0)], .8)
+for s_ in 'LP': odsun(R, ('t-jadrowa-t-jajnikowa', s_, 1), [('kd', 't-biodrowa-zewnetrzna', s_, 0), ('kd', 't-okalajaca-biodro-gleboka', s_, 0), ('kd', 't-dzwigacza-jadra', s_, 0), ('miednica', 't-nasieniowodu-t-maciczna', s_, 2)], .4)
+odsun(R, ('t-okreznicza-srodkowa', 'S', 107), [(None, 't-zoladkowo-sieciowa-prawa', 'S', 1)], .4)
+odsun(R, ('t-zoladkowo-sieciowa-prawa', 'S', 8), [(None, 't-okreznicza-srodkowa', 'S', 1)], .4)
+kikuty(R)
 R.zapisz()

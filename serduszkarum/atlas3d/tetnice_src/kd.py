@@ -72,8 +72,9 @@ OBt = galaz('t-okalajaca-udo-boczna', OB, (97, -107, 762), [(106, -100.5, 760), 
 galaz('t-okalajaca-udo-boczna', OB, 690, [(134, -112, 684), (143, -106, 668), (148, -98, 645), (149, -92, 618)], (.95, .4), 3)
 galaz('t-okalajaca-udo-boczna', OB, 640, [(121, -120, 628), (113, -121, 606), (109, -122, 580), (107, -121, 552)], (.9, .4), 4)
 galaz('t-okalajaca-udo-boczna', OB, 712, [(116, -112, 700), (114.5, -122, 684), (118, -131, 662), (118.5, -138, 632)], (.9, .4), 5)
-OP = R.dodaj('t-okalajaca-udo-przysrodkowa', [na(GU, (57.5, -132.3, 777)), (61.5, -127, 780.5), (68.5, -120, 782.5), (75.5, -111.5, 781.5), (76.5, -103, 776.5), (74.5, -94.5, 770), (77.5, -84, 764.5), (82, -73, 761.5), (87, -63.5, 763), (93.5, -58.3, 769), (101, -58.5, 777), (108, -61, 787), (112, -63, 795)], r=(2., 1.7, 1.4, .7), p=2, widok=[190, 0])
-galaz('t-okalajaca-udo-przysrodkowa', OP, (62, -125, 782), [(55, -129.6, 776), (49.3, -128.8, 762), (45.5, -121.5, 747), (43.5, -114.3, 728), (40.5, -111, 706), (37, -109.3, 684)], (1.1, .5), 1)
+# s. 424, 426: z przyśrodkowego obwodu t. głębokiej, za t. i ż. udową, zakręt na górnym brzegu m. łonowego (tu podział), g. głęboka między nim a m. biodrowo-lędźwiowym
+OP = R.dodaj('t-okalajaca-udo-przysrodkowa', [na(GU, (57.1, -132.6, 778)), (53, -129.6, 780.5), (50, -127.6, 786), (50.2, -125.4, 792.5), (53.2, -122.2, 798.5), (58.5, -118, 802.3), (64.5, -112.8, 801), (69.8, -107.5, 794.5), (73.2, -102.5, 785), (74.5, -94.5, 770), (77.5, -84, 764.5), (82, -73, 761.5), (87, -63.5, 763), (93.5, -58.3, 769), (101, -58.5, 777), (108, -61, 787), (112, -63, 795)], r=(2., 1.7, 1.4, .7), p=2, widok=[190, 0])
+galaz('t-okalajaca-udo-przysrodkowa', OP, (50.6, -126, 794.5), [(46.6, -129.5, 793), (43.2, -135.2, 786), (42.8, -136.6, 774), (44.8, -129.5, 761.5), (45.5, -121.5, 747), (43.5, -114.3, 728), (40.5, -111, 706), (37, -109.3, 684)], (1.1, .5), 1)
 galaz('t-okalajaca-udo-przysrodkowa', OP, (90, -60.5, 765), [(94, -56.8, 757), (102, -54.5, 751), KRZ], (1., .6), 2)
 galaz('t-okalajaca-udo-przysrodkowa', OP, (108, -61, 787), [(108.5, -65, 798), (104, -64.5, 807), (98, -60, 815), (92, -56, 822)], (.7, .4), 3, KU, 1.2)
 galaz('t-okalajaca-udo-przysrodkowa', OP, (80, -82, 761.5), [(70, -78, 752), (58, -76, 740), (48, -78, 722)], (.8, .4), 4)
@@ -111,6 +112,13 @@ do_rz('t-dolna-przysrodkowa-kolana', DP, 210, 270, (.62, .5), 1); do_rz('t-dolna
 S0 = przod_rz(cr[0]+.5, cr[2]+3)
 for id, G, kat, pts, cz in [('t-gorna-przysrodkowa-kolana', GP, 165, [(66.5, 390.5), (70.5, 389), (75.5, 387)], 3), ('t-gorna-boczna-kolana', GB, 20, [(97, 391.5), (93.5, 390), (88, 387.5)], 3), ('t-dolna-przysrodkowa-kolana', DP, 210, [(71.5, 374), (77, 379)], 2), ('t-dolna-boczna-kolana', DB, 330, [(91.5, 374.5), (86.5, 379.5)], 2)]:
     galaz(id, G, rzep(kat), [przod_rz(x, z) for x, z in pts]+[S0], (.5, .38), cz, krok=1.5)
+# gg. mięśniowe górne: z bliższego odcinka do końców zginaczy uda; boczna zespala się z łańcuchem tt. przeszywających
+o_mg = dict(p=3, widok=[180, 5]); PRZ31 = np.array([c for c in R.n if c['id'] == 'tt-przeszywajace' and c['cz'] == 31][0]['os']).reshape(-1, 3)
+MGp = R.dodaj('t-podkolanowa--gg-miesniowe-gorne', [na(PK, 470), (60.5, -79, 466), (56, -70.5, 458.5), (51.5, -63.5, 447), (46.5, -59, 432), (41, -57.5, 414)], r=(1., .75, .4), cz=1, **o_mg)
+MGb = R.dodaj('t-podkolanowa--gg-miesniowe-gorne', [na(PK, 456), (73.5, -74.5, 454), (80, -68, 454), (86.5, -65, 457), na(PRZ31, 463)], r=(1., .8, .55), cz=2, **o_mg)
+galaz('t-podkolanowa--gg-miesniowe-gorne', MGp, (52.5, -65, 450), [(48.5, -59, 456), (45, -54.5, 467), (42.5, -50, 481)], (.6, .36), 3, p=4)
+galaz('t-podkolanowa--gg-miesniowe-gorne', MGb, (80, -68, 454), [(86, -61.5, 447), (92.5, -57.5, 435), (98, -56, 419), (103, -57, 404)], (.75, .38), 4, p=4)
+galaz('t-podkolanowa--gg-miesniowe-gorne', MGb, (76, -72, 454), [(77, -62.5, 460), (79.5, -53.5, 470), (81.5, -47, 484)], (.6, .36), 5, p=4)
 # tt. łydkowe między głowami m. brzuchatego
 L1 = R.dodaj('tt-lydkowe', [na(PK, 388), (67.8, -55.5, 377), (64, -49, 362), (60, -43, 342), (56.5, -38.5, 318), (53.5, -36, 290), (51.5, -33.5, 258)], r=(1.4, 1.1, .5), cz=1, p=2, widok=[180, 0])
 L2 = R.dodaj('tt-lydkowe', [na(PK, 381), (69.8, -54, 371), (69.3, -45.5, 360), (72.5, -38, 346), (80, -33, 327), (86.5, -30, 304), (90.5, -28, 280), (92.5, -26.5, 250)], r=(1.4, 1.1, .5), cz=2, p=2, widok=[180, 0])
@@ -134,7 +142,7 @@ R.dodaj('t-piszczelowa-przednia--gg-miesniowe', [na(PPR, 238), (96.3, -75.5, 233
 SZL = [na(PT, 254), (84.5, -61.2, 243), (89, -59.7, 228), (91.5, -60.6, 208), (93.2, -64.3, 186), (93.4, -65.7, 165), (91.6, -67.3, 130), (90.2, -67.5, 90), (89.6, -65.2, 60), (85.8, -59.8, 31), (81.3, -50.5, 11), st(5.6, 6.5, -4)]
 SR = R.dodaj('t-strzalkowa', SZL, r=(2.4, 2.1, 1.8, 1.6, 1.2), p=1, widok=[165, 0])
 OF = R.dodaj('t-odzywcza-strzalki', [na(SR, 197), (94.3, -61.3, 190), (96.3, -59.8, 182), (99.5, -59.5, 173), (101, -59.5, 160), (100.5, -59.5, 142)], r=(.65, .4), w_kosci=True, p=4, widok=[165, 0])
-PRZ_ = R.dodaj('g-przeszywajaca', nad([na(SR, 54), (91.3, -68, 49), (93.2, -72, 43), (95.3, -75.6, 33), (97.6, -78, 21), (100.2, -77, 10), (102.5, -71.5, 1), (103.8, -65, -6)], KSK, 1.2), r=(1.05, .55), p=3, widok=[40, 5])
+PRZ_ = R.dodaj('g-przeszywajaca', nad([na(SR, 54), (91.3, -68, 49), (93.2, -72, 43), (95.3, -75.6, 33), (98.2, -76.5, 21), (101.2, -74, 11), (102.3, -71, 1.5)], KSK, 1.2), r=(1.05, .55), p=3, widok=[40, 5])                     # kończy się na t. kostkowej przedniej bocznej
 LA = R.dodaj('g-laczaca', nad([na(SR, 38), (82, -60.6, 32), (75, -60.6, 28), (67, -60, 26.5), na(PT, 29)], KSK, 1.1), r=(.95, .85), p=3, widok=[180, 0])
 KB = R.dodaj('g-kostki-bocznej', nad([na(SR, 20), (87.5, -51.5, 13), (93.5, -50, 6), (99.5, -52.5, 0), (103.2, -58.5, -5), (103.8, -65, -6)], KSK, 1.4), r=(.8, .5), p=3, widok=[130, 0])
 galaz('g-kostki-bocznej', KB, (99.5, -52.5, 0), [(100, -53.5, -10), (98, -57.5, -19)], (.5, .35), 1, KSK, 1.4)
@@ -207,11 +215,15 @@ R.dodaj('tt-grzbietowe-palcow-stopy', pod_skora(krzywa([na(BS, koniec5)]+[MT[4].
 PM = R.dodaj('t-podeszwowa-przysrodkowa', [PT[-1]]+ST((-28.6, 25, -32), (-26.5, 33.5, -38.5), (-24.5, 45, -42.8), (-23.6, 56, -44.3), (-23.4, 64, -45)), r=(1.75, 1.4, 1.3, 1.25), p=2, zr='baza', widok=[-150, -55])
 SP = R.dodaj('t-podeszwowa-przysrodkowa--g-powierzchowna', pod_skora(nad([PM[-1]]+ST((-26.5, 69, -41.8), (-31.5, 75.5, -41.2), (-35, 84, -43.3), (-36, 96, -46), (-36.8, 108, -49.5), (-37.5, 120, -54), (-38, 132, -58.5), (-37.2, 142, -62), (-36, 150, -64.5)), KS, 1.5), KS, 1.6), r=(.85, .45), p=3, zr='baza', widok=[-110, -25])
 PG = R.dodaj('t-podeszwowa-przysrodkowa--g-gleboka', [PM[-1]]+ST((-20.5, 72, -47.6), (-19, 82, -50), (-18.8, 94, -53.2), (-19.8, 106, -57), (-21, 118, -62), (-22.5, 128, -67)), r=(1.1, .95), p=3, widok=[180, -75])
+# gg. tylne łuku: w kierunku bliższym, po podeszwowej stronie kości klinowatych i sześciennej
+for cz, (w0, P, B_) in enumerate([(8.5, [(8.2, 88.5, -51.5), (7, 80.5, -53), (4.5, 72.5, -52.5), (2.5, 64, -50)], [(11.5, 78, -54), (14, 71, -52)]), (1.5, [(.6, 94.5, -45.8), (-2, 86, -45.5), (-3.8, 77.5, -43.5), (-4.8, 69, -40)], [(2.5, 79.5, -46.5), (4, 73, -47)]), (-7, [(-8.6, 94, -43), (-11.2, 86, -45), (-14.5, 78, -45), (-18, 70, -43)], [(-9, 79, -42), (-9.5, 72, -39)])], 1):
+    G = R.dodaj('luk-podeszwowy--gg-tylne', nad([LP[np.argmin(abs((LP-C0)@W_-w0))]]+ST(*P), KS, 1.1, 1.5), r=(.65, .38), cz=cz, p=4, widok=[185, -80])
+    galaz('luk-podeszwowy--gg-tylne', G, st(*P[1]), ST(*B_), (.45, .35), 10+cz, KS, 1.1, 1.5, p=4)
 lad = dict(widok=[185, -80])
 MP = {}
 for n, (l0, P) in enumerate([(None, [(-11.3, 108, -42.5), (-12, 118, -47.6), (-12.8, 129, -56), (-13.4, 137.5, -61.8)]), (2.3, [(3, 109, -45), (4, 118, -48), (3.8, 129, -54.7), (2.9, 138, -61)]), (8.5, [(12, 105, -52), (14, 115, -54.6), (14.6, 125, -57.5), (15, 133, -62.6)]), (13.2, [(18, 98, -56.8), (20.8, 108, -59), (23.6, 117, -60.8), (26, 124, -62.8)])]):
     s = LP[-1] if l0 is None else LP[np.argmin(abs((LP-C0)@W_-l0))]; MP[n] = R.dodaj('tt-podeszwowe-srodstopia', miekko(nad([s]+ST(*P)+[RP[n]], KS, 1.1, 1.5)), r=(.95, .8), cz=n+1, p=3, zr='baza', **lad)
-galaz('t-podeszwowa-przysrodkowa--g-gleboka', PG, st(-22.5, 128, -67), [st(-18.5, 134.5, -68.6), na(MP[0], st(-13.4, 139, -63))], (.75, .65), 1)
+galaz('t-podeszwowa-przysrodkowa--g-gleboka', PG, st(-22.5, 128, -67), [st(-19.5, 132.5, -70), st(-16.5, 136.5, -69.3), na(MP[0], st(-13.4, 139, -63))], (.75, .65), 1, KG, 1.)
 def pods(i, bok):
     """bok palca od strony podeszwowej aż na środek opuszki (obie tętnice palca zespalają się tam)"""
     k, m, d = PP[i], PS[i], PD[i]; P = k.bok(bok, .55, 1.4)+([m.p(.5, bok, .5, 1.9)] if m is not None else [])
@@ -229,7 +241,8 @@ for n in (1, 2, 3):
 for n in (0, 1, 2, 3):
     l = (136, 137, 131, 122)[n]; G = G1 if n == 0 else GM[n]; a = MP[n][np.argmin(abs((MP[n]-C0)@L_-l))]; b = G[np.argmin(abs((G-C0)@L_-l-1))]; m = (a+b)/2; cz += 1
     R.dodaj('luk-podeszwowy--gg-przeszywajace', [a, m+L_*1.2, b], r=(.5, .4), cz=cz, p=4, od='tt-podeszwowe-srodstopia', widok=[70, 5])
-for c in [c for c in R.n if c['id'].endswith('--gg-miesniowe')]:
+for c in [c for c in R.n if c['id'].endswith('--gg-miesniowe') and (c['id'], c['cz']) != ('t-piszczelowa-przednia--gg-miesniowe', 8)]:
     P = np.array(c['os']).reshape(-1, 3); j = int(len(P)*.42); k = P[-1]-P[j]; b = np.cross(k, [P[0][0]-85, P[0][1]+75, 0]); b /= max(np.linalg.norm(b), 1e-6); b = b*(1 if c['cz'] % 2 else -1); n = np.linalg.norm(k); c_ = c['id'], P, P[j], list(pod_skora([P[j]+k*.35+b*n*.14, P[j]+k*.7+b*n*.22, P[j]+k*.92+b*n*.25], KK, 1.8))
     galaz(*c_, (.5, .35), 20+c['cz'], p=4)
+from k3_odsun import kikuty; kikuty(R)
 R.zapisz()

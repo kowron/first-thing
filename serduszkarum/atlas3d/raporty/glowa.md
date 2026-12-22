@@ -18,7 +18,7 @@ Skrypt `tetnice_src/glowa.py` → `tetnice/glowa.json` (ok. 5 s). Pomocnicze: `_
 **Decyzje własne (Bochenek dopuszcza odmiany)**
 - t. szczękowa bocznie od m. skrzydłowego bocznego (s. 295: „przeważnie”); t. żwaczowa osobno od t. skroniowej głębokiej tylnej (s. 298: „często” wspólnie).
 - g. oponowa dodatkowa od t. oponowej środkowej, jeszcze pod czaszką (s. 297).
-- t. tarczowa górna ma dodatkowe `cz` 1–2 = gg. gruczołowe przednia i tylna (s. 286; w danych brak osobnego id).
+- gg. gruczołowe t. tarczowej górnej mają od KONTROLA-1 własne id `t-tarczowa-gorna--gg-gruczolowe` (przednia, tylna, boczna).
 - jedna z gg. przyuszniczych (cz 2) odchodzi wprost z t. szyjnej zewnętrznej (s. 295 dopuszcza).
 - t. oponowa tylna przez otwór żyły szyjnej (jedna z trzech dróg ze s. 292); g. sutkowa przez otwór sutkowy.
 

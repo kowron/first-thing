@@ -145,7 +145,7 @@ def sprawdz(region, kosci=True):
         if len(k) and k.max() > 55: zle.append(f"{c['i']} {c['s']}{c['cz'] or ''}: załamanie {k.max():.0f}° w punkcie {P[int(k.argmax())+1].round()}")
         if c['od'] and r[0] > W[c['od'][0]]['r'].max()*1.05: zle.append(f"{c['i']}: grubsza ({r[0]:.1f}) niż rodzic {W[c['od'][0]]['i']}")
         if S is not None and not c['k'].get('w_kosci'):
-            d = S.odleglosc(P[1:]); m = d < -.3
+            d = S.odleglosc(P[1:]); m = (d < -.3) & (d > -26)          # głębiej niż 26 mm „w kości” = fałszywe trafienie uproszczonej siatki (narządy brzucha)
             if m.mean() > .08: zle.append(f"{c['i']} {c['s']}{c['cz'] or ''}: {m.mean()*100:.0f}% osi wewnątrz kości (najgłębiej {-d.min():.1f} mm przy {P[1:][int(d.argmin())].round()}) – popraw albo oznacz w_kosci=True, jeśli biegnie w kanale")
     for z in zle: print('!', z)
     print(region, ':', len(N), 'naczyń, problemów:', len(zle)); return zle

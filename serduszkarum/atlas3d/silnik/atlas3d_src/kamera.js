@@ -47,8 +47,8 @@ export class Kamera {
     const dx = p[0] - q.x, dy = p[1] - q.y; if (!this.ruszone && Math.hypot(p[0] - q.x0, p[1] - q.y0) < (q.typ === 'touch' ? 9 : 4)) return;
     if (!this.ruszone) { this.ruszone = true; q.x = p[0]; q.y = p[1]; this.el.classList.add('ciag'); this.hak.najazd(null); this.hak.poczatek(); return; }
     q.x = p[0]; q.y = p[1]; const dt = Math.max(4, e.timeStamp - this.tOst); this.gestem = true;
-    if (this.pal.size === 1) { this.tOst = e.timeStamp; if (q.prz) { this.przesun(dx, dy); this.pred(dt, 0, 0, dx, dy); } else { const k = this.czulosc(); this.obrot(-dx * k, dy * k); this.pred(dt, -dx * k, dy * k, 0, 0); } }
-    else if (this.pal.size === 2) this.palce(e.timeStamp);
+    if (this.pal.size === 1) { this.tOst = e.timeStamp; if (q.prz) { this.hak.wlasny(); this.przesun(dx, dy); this.pred(dt, 0, 0, dx, dy); } else { const k = this.czulosc(); this.obrot(-dx * k, dy * k); this.pred(dt, -dx * k, dy * k, 0, 0); } }
+    else if (this.pal.size === 2) { this.palce(e.timeStamp); this.hak.wlasny(); }
     this.hak.zadanie();
   }
   czulosc() { return ogr(205 / Math.min(this.W, this.H), .2, .52); }
@@ -68,9 +68,9 @@ export class Kamera {
   }
   kolko(e) {
     e.preventDefault(); const p = this.poz(e); let d = e.deltaY * (e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? 400 : 1); d = ogr(d, -240, 240) * (e.ctrlKey ? .0085 : .00165); if (this.lot) this.przerwij();
-    const [lo, hi] = this.granice(), k = this.kot, t = performance.now(); this.lnC = ogr((this.lnC ?? this.lnS) - d, lo, hi); this.v.x = this.v.y = 0;
+    this.hak.wlasny(); const [lo, hi] = this.granice(), k = this.kot, t = performance.now(); this.lnC = ogr((this.lnC ?? this.lnS) - d, lo, hi); this.v.x = this.v.y = 0;
     if (!k || t - k.t > 420 || Math.hypot(k.sx - p[0], k.sy - p[1]) > 10) { const q = this.hak.punktPod(p[0], p[1]); this.kot = { p: q, sx: p[0], sy: p[1], dl: this.glebokosc(q) - this.D, t }; } else k.t = t;
-    this.gestem = true; if (this.bezRuchu) this.krok(1e4); this.hak.zadanie();
+    this.gestem = true; if (this.bezRuchu) { this.krok(1e4); this.skok = true; } this.hak.zadanie();
   }
   przesun(dx, dy) { const s = this.skala, { R, U } = this; for (let i = 0; i < 3; i++) this.cel[i] -= (R[i] * dx - U[i] * dy) / s; this.licz(); }
   obrot(a, b) {
@@ -82,7 +82,7 @@ export class Kamera {
   /** lot do {az, el, cel, skala}; droga łagodnie oddala się po drodze (van Wijk) */
   lec(B, czas) {
     const A = { az: this.az, el: this.elw, cel: this.cel.slice(), w: 1 / this.skala }; let da = B.az == null ? 0 : ((B.az - A.az + 540) % 360 + 360) % 360 - 180; const b = { az: A.az + da, el: B.el ?? A.el, cel: B.cel || A.cel, w: 1 / (B.skala || this.skala) }; this.przerwij(); this.v = { az: 0, el: 0, x: 0, y: 0 }; this.kotOb = null;
-    if (this.bezRuchu || czas === 0) { this.az = b.az; this.elw = b.el; this.cel = b.cel.slice(); this.lnS = -Math.log(b.w); this.licz(); this.hak.zadanie(); return Promise.resolve(true); }
+    if (this.bezRuchu || czas === 0) { this.az = b.az; this.elw = b.el; this.cel = b.cel.slice(); this.lnS = -Math.log(b.w); this.skok = true; this.licz(); this.hak.zadanie(); return Promise.resolve(true); }
     const d = Math.hypot(...b.cel.map((x, i) => x - A.cel[i])) * 1e-3, w0 = A.w, w1 = b.w, rho = 1.25, r2 = rho * rho, r4 = r2 * r2; let S, f;
     if (d < 1e-4) { S = Math.log(w1 / w0) / rho; f = t => [t, w0 * Math.exp(rho * t * S)]; }
     else { const b0 = (w1 * w1 - w0 * w0 + r4 * d * d) / (2 * w0 * r2 * d), b1 = (w1 * w1 - w0 * w0 - r4 * d * d) / (2 * w1 * r2 * d), q0 = Math.log(Math.sqrt(b0 * b0 + 1) - b0), q1 = Math.log(Math.sqrt(b1 * b1 + 1) - b1); S = (q1 - q0) / rho; f = t => { const s = t * S; return [w0 / (r2 * d) * (Math.cosh(q0) * Math.tanh(rho * s + q0) - Math.sinh(q0)), w0 * Math.cosh(q0) / Math.cosh(rho * s + q0)]; }; }
@@ -90,7 +90,7 @@ export class Kamera {
   }
   /** jeden krok ruchu; true = coś się jeszcze rusza */
   krok(dt) {
-    let r = false; const M = this.mar, C = this.marC;
+    let r = !!this.skok; this.skok = false; const M = this.mar, C = this.marC;       // skok: ustawienie bez lotu też trzeba narysować
     for (const k in C) if (M[k] !== C[k]) { const q = this.bezRuchu ? 1 : 1 - Math.exp(-dt / 110); M[k] += (C[k] - M[k]) * q; if (Math.abs(C[k] - M[k]) < .3) M[k] = C[k]; r = true; }
     if (this.lot) {
       const L = this.lot; L.t = Math.min(1, L.t + dt / L.T); const x = L.t, t = x < .5 ? 8 * x * x * x * x : 1 - Math.pow(-2 * x + 2, 4) / 2, e = .35 * (x * x * (3 - 2 * x)) + .65 * t, [u, w] = L.f(e); this.az = L.A.az + (L.b.az - L.A.az) * e; this.elw = L.A.el + (L.b.el - L.A.el) * e; for (let i = 0; i < 3; i++) this.cel[i] = L.A.cel[i] + (L.b.cel[i] - L.A.cel[i]) * u; this.lnS = -Math.log(w); r = true;

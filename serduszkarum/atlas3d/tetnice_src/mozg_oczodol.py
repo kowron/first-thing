@@ -42,8 +42,12 @@ dod(GX, kr([na(GX, (23.1, -136.4, 1515.4), 5), (27, -139.4, 1511.4), (32, -142, 
 for i, (cz, P) in enumerate([(1, [oko(-6, 78, 13.4), oko(-4, 52, 13.1), oko(-2, 34, 12.7)]), (2, [oko(103, 12, 12.95), oko(78, 6, 12.95), oko(48, 3, 12.6)]), (5, [oko(-20, -76, 13), oko(-12, -52, 13), oko(-5, -34, 12.7)]), (6, [oko(-100, 6, 12.95), oko(-76, 2, 12.95), oko(-46, 0, 12.6)])]): dod(GX, kr([OS[GX, cz][-2]]+P), (.36, .35), 8+i, od=GX, krok=1.2, p=4)
 # t. nadoczodołowa: od łuku nad nerwem, przyśrodkowo od dźwigacza na jego górną powierzchnię, pod sklepieniem, wcięcie nadoczodołowe, czoło
 ND = 't-nadoczodolowa'
-dod(ND, kr([Z_((17, -135.5, 1528.1)), (16.7, -136.6, 1530.6), (17, -138.4, 1533.8), (18.4, -141.4, 1536.6), (20.6, -146.6, 1538.6), (23.2, -153.6, 1539.9), (25.3, -161, 1540.4), (26.3, -167.6, 1539.8), (26.7, -173.6, 1540.8), czolo(26.9, 1546.5, .5), czolo(27.3, 1556), czolo(28.4, 1568), czolo(30, 1581, .55), (32.2, -159.6, 1594.6)]), (.7, .65, .6, .5, .35), krok=1.3, widok=[25, 25], p=3)
-dod(ND, kr([na(ND, czolo(27, 1550)), czolo(24, 1557), czolo(21.6, 1569), czolo(20.8, 1581), czolo(20, 1592, .6)]), (.45, .35), 1, od=ND, krok=1.3, p=3); dod(ND, kr([na(ND, czolo(27.3, 1556)), czolo(32, 1562), czolo(36.4, 1571), czolo(40, 1582, .55)]), (.45, .35), 2, od=ND, krok=1.3, p=3)
+def czolem(pkt, amp, okres, faza=0.):
+    """naczynie w tkance podskórnej czoła: punkty (x, z), łagodnie kręte w płaszczyźnie skóry; zwraca listę (x, z)"""
+    P = np.array([(x, 0, z) for x, z in pkt], float); P = fala(P, amp, okres, faza, plask=(0, 1, 0)); return [(p[0], p[2]) for p in P[::3]]+[(P[-1][0], P[-1][2])]
+FN = czolem([(27.2, 1550), (28.6, 1559), (32, 1570), (34.4, 1580), (34, 1591)], .8, 12)
+dod(ND, kr([Z_((17, -135.5, 1528.1)), (16.7, -136.6, 1530.6), (17, -138.4, 1533.8), (18.4, -141.4, 1536.6), (20.6, -146.6, 1538.6), (23.2, -153.6, 1539.9), (25.3, -161, 1540.4), (26.3, -167.6, 1539.8), (26.7, -173.6, 1540.8), czolo(26.9, 1546.5, .5)]+[czolo(x, z, .5) for x, z in FN]), (.7, .65, .6, .5, .35), krok=1.3, widok=[25, 25], p=3)
+dod(ND, kr([na(ND, czolo(27, 1550))]+[czolo(*q) for q in czolem([(25.6, 1554), (22.6, 1562), (22.8, 1572), (19.6, 1581), (20.4, 1589)], .7, 11, 1)[1:]]), (.45, .35), 1, od=ND, krok=1.3, p=3); dod(ND, kr([na(ND, czolo(29.4, 1562))]+[czolo(*q) for q in czolem([(33, 1564.4), (38.4, 1567.2), (42.4, 1572.4)], .7, 10, 2)[1:]]), (.45, .35), 2, od=ND, krok=1.3, p=3)
 dod(ND, kr([na(ND, (21.6, -149, 1539.2)), (25, -151.6, 1539.2), (28.4, -155.4, 1537.8)]), (.38, .35), 3, od=ND, krok=1.2, p=4)
 # tt. sitowe i t. oponowa przednia
 ST, SP2, OP = 't-sitowa-tylna', 't-sitowa-przednia', 't-oponowa-przednia'
@@ -57,7 +61,7 @@ dod(OP, kr([na(SP2, (2.5, -152, 1522.4)), (2.9, -154.6, 1525.6), (3.2, -157.6, 1
 PP, NB, GN = 'tt-powiekowe-przysrodkowe', 't-nadbloczkowa', 't-grzbietowa-nosa'
 dod(PP, kr([Z_((14.6, -162, 1530.2)), (15.4, -163.6, 1527.4), (16.4, -164.8, 1524), powieka(18.6, True), powieka(22, True), powieka(26, True), powieka(30, True), powieka(33, True)]), (.48, .42, .35), 0, krok=1.2, widok=[15, 0], p=3)
 dod(PP, kr([na(PP, (15.4, -163.6, 1527.4)), (15.2, -164.8, 1522), (16, -165, 1516.6), powieka(19.4, False), powieka(23, False), powieka(28, False), powieka(33, False)]), (.45, .35), 1, od=PP, krok=1.2, p=3)
-dod(NB, kr([OS[OC, 0][-1], (16, -168.4, 1531.8), (16.2, -173.2, 1536), czolo(15.6, 1543, .5), czolo(14, 1552), czolo(12.6, 1564), czolo(11.8, 1577), czolo(11.4, 1590, .55)]), (.55, .52, .45, .35), krok=1.3, widok=[10, 10], p=3)
-dod(NB, kr([na(NB, czolo(15, 1547)), czolo(10, 1552), czolo(6.6, 1562), czolo(5, 1574)]), (.42, .35), 1, od=NB, krok=1.3, p=4); dod(NB, kr([na(NB, czolo(13.4, 1556)), czolo(17, 1564), czolo(18.8, 1575)]), (.4, .35), 2, od=NB, krok=1.3, p=4)
+dod(NB, kr([OS[OC, 0][-1], (16, -168.4, 1531.8), (16.2, -173.2, 1536), czolo(15.6, 1543, .5)]+[czolo(*q) for q in czolem([(14.8, 1547), (12.8, 1556), (13.6, 1567), (10.6, 1577), (11.4, 1586)], .7, 12, .5)]), (.55, .52, .45, .35), krok=1.3, widok=[10, 10], p=3)
+dod(NB, kr([na(NB, czolo(15, 1547)), czolo(11, 1550.4), czolo(6.6, 1555.6), czolo(4.4, 1562.4), czolo(2, 1567)]), (.42, .35), 1, od=NB, krok=1.3, p=4); dod(NB, kr([na(NB, czolo(13.4, 1562)), czolo(16, 1567), czolo(17.4, 1573), czolo(15.8, 1579)]), (.4, .35), 2, od=NB, krok=1.3, p=4)
 dod(GN, kr([OS[OC, 0][-1], (14.4, -168.2, 1528.4), (13, -169.8, 1525.4), (13.4, -169.8, 1521.4), (15.6, -168.2, 1517.6)]), (.52, .5, .5), krok=1.2, widok=[30, 5], p=3)
 dod(GN, kr([na(GN, (13, -169.9, 1524.6)), (10, -175.6, 1521.4), (6.8, -182.4, 1515.6), (4.6, -188.6, 1508), (4, -194, 1501.6)]), (.42, .35), 1, od=GN, krok=1.3, p=3)

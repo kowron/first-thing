@@ -12,7 +12,7 @@ Uruchomienie: `python3 tetnice_src/mozg.py` (ok. 4 s; dołącza `mozg_mozdzek.py
 **Kontrola:** 34/34 id, 0 pętli, 0 naczyń poza skórą czoła i nosa. `sprawdz mozg` zostawia 11 uwag o kościach, wszystkie ≤ 1,2 mm: most i rdzeń przedłużony bazy same wchodzą ok. 1 mm w stok (podstawna, gg. do mostu, dolna przednia móżdżku, korzeń rdzeniowej przedniej), a biegun skroniowy i zakręt zaśrodkowy w kość (2 gałęzie t. środkowej). T. szyjna wewnętrzna, kręgowa i oczna mają `w_kosci`, bo biegną kanałami.
 
 **Decyzje własne (książka dopuszcza odmiany)**
-- t. błędnika od t. dolnej przedniej móżdżku (s. 307: „albo … albo”); t. sitowa tylna wprost z t. ocznej (s. 272: często od nadoczodołowej); t. nadoczodołowa z łuku nad nerwem.
+- t. błędnika wprost z t. podstawnej (zmiana KONTROLA-1, zgodnie z drzewem; s. 307 dopuszcza też t. dolną przednią móżdżku); t. sitowa tylna wprost z t. ocznej (s. 272: często od nadoczodołowej); t. nadoczodołowa z łuku nad nerwem.
 - tt. rzęskowe tylne: 2 pnie, 12 krótkich, 2 długie; gg. do mostu: 5 par; „wyspy” t. rdzeniowej przedniej: 7.
 - Nazwy gałęzi korowych (t. V odsyła do t. VI) nie są w danych – to `cz` tętnic mózgu, opisane tylko w komentarzach skryptu.
 - t. rdzeniowa przednia: pień pośrodkowy z korzeniem lewym (`S`), korzeń prawy osobno (`P`).

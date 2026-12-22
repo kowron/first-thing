@@ -53,9 +53,9 @@ in vec4 aSw; in vec2 aNr;
 in vec4 aWl; out vec4 vWl;
 #endif
 uniform highp sampler2D tStan;
-out vec3 vPk, vPs, vN; out vec3 vSw; flat out vec4 vSt; flat out vec4 vKo; out float vGl; flat out vec3 vWi;
+out vec3 vPk, vPs, vN; out vec3 vSw; flat out vec4 vSt; flat out vec4 vKo; out float vGl; flat out vec3 vWi; flat out float vNt;
 void main(){
-  int nr = int(aNr.x + .5); vSt = texelFetch(tStan, ivec2(nr, 0), 0); vKo = texelFetch(tStan, ivec2(nr, 1), 0); vGl = vSt.w * 255. / 60.; vec4 wi = texelFetch(tStan, ivec2(nr, 2), 0); vWi = vec3(wi.x * 255., wi.y * 1020., wi.z * 7.);
+  int nr = int(aNr.x + .5); vSt = texelFetch(tStan, ivec2(nr, 0), 0); vKo = texelFetch(tStan, ivec2(nr, 1), 0); vGl = vSt.w * 255. / 60.; vec4 wi = texelFetch(tStan, ivec2(nr, 2), 0); vWi = vec3(wi.x * 255., wi.y * 1020., wi.z * 7.); vNt = wi.w;
   vec4 p = modelMatrix * vec4(position, 1.); vPs = p.xyz; p = viewMatrix * p; vPk = p.xyz; vN = normalMatrix * normal; vSw = vec3(aSw.xy, (aSw.z * 255. - 128.) / 124.);
   #ifdef WLOKNA
   vWl = vec4(aWl.x, aWl.yz * 2. - 1., aWl.w);
@@ -65,7 +65,7 @@ void main(){
 const FRAG = /* glsl */`
 precision highp float; precision highp sampler3D;
 uniform sampler3D tSzum; uniform float uKrycie; uniform vec3 uMglaK; uniform vec2 uMgla; uniform vec4 uBarwa, uBarwa2;
-in vec3 vPk, vPs, vN; in vec3 vSw; flat in vec4 vSt; flat in vec4 vKo; in float vGl; flat in vec3 vWi;
+in vec3 vPk, vPs, vN; in vec3 vSw; flat in vec4 vSt; flat in vec4 vKo; in float vGl; flat in vec3 vWi; flat in float vNt; /* vNt: 1 = narząd, którego soczewka nie wycina (serce, nerki, mózg) */
 #ifdef WLOKNA
 in vec4 vWl;
 #endif
@@ -113,7 +113,7 @@ const MAT = {
     vec4 w = sz(P * vec3(.05, .05, .012)), d = sz(P * vec3(.16, .16, .03)); alb = mix(${g3(0xE0B9A6)}, ${g3(0xF3E2D3)}, w.g * .6 + d.g * .4 * bl); r = .32; f0 = .05; owin = .4; alfa *= .50 + .35 * pow(1. - abs(dot(N, V)), 1.5) + .12 * (w.g - .5);` },
   serce: { wlokna: true, frag: /* glsl */`
     vec4 a = sz(P * .02), w = szg(vec3(vWl.yz * vWi.x * .050, vWl.x * vWi.y * .0040 + vWi.z)); float wlo = mix(.5, w.g, 1. - smoothstep(.35, 1.2, mm)); alb = mix(${g3(0x6B2A28)}, ${g3(0x98504A)}, w.r * .55 + a.r * .25 + wlo * .20); alb *= .86 + .28 * wlo;
-    vec4 g = sz(P * .034 + a.gba * .05); float tl = smoothstep(.34, .70, vWl.w * .95 + (a.r - .5) * .60 + (g.r - .5) * .35 + (1. - ao) * .25 - kr * .20), zr = smoothstep(.0, .5, g.b); vec3 tlu = mix(${g3(0xD8B076)}, ${g3(0xEFD9AC)}, g.r * .55 + g.g * .45); tlu *= .90 + .12 * zr; alb = mix(alb, tlu, tl * .88);
+    vec4 g = sz(P * .034 + a.gba * .05); float tl = smoothstep(.40, .86, vWl.w * .95 + (a.r - .5) * .60 + (g.r - .5) * .35 + (1. - ao) * .25 - kr * .20), zr = smoothstep(.0, .5, g.b); vec3 tlu = mix(${g3(0xD8B076)}, ${g3(0xEFD9AC)}, g.r * .55 + g.g * .45); tlu *= .90 + .12 * zr; alb = mix(alb, tlu, tl * .74);
     alb = mix(alb, alb * ${g3(0x9A5A50)}, smoothstep(.2, 1., 1. - ao)); alb *= 1. + .12 * kr; N = relief(N, mix(w.r * .35 + wlo * .10, g.b * .55 + g.r * .5, tl), .50 * (1. - smoothstep(.3, 1.2, mm))); r = mix(.34, .30, tl); f0 = .05; pod = mix(${g3(0xB0301E)} * .09, ${g3(0xE0A050)} * .12, tl); owin = .16;` },
   krezka: { przezr: true, dwustronny: true, frag: /* glsl */`vec4 w = sz(P * .03); alb = mix(${g3(0xE3BFA6)}, ${g3(0xF3E0C6)}, w.r); r = .36; f0 = .05; owin = .4; alfa *= .10 + .42 * pow(1. - abs(dot(N, V)), 2.) + .10 * smoothstep(.5, .75, w.r);` },
   naczynie: { frag: /* glsl */`vec4 a = sz(P * .05); alb = mix(${g3(0x5E5F86)}, ${g3(0x7C7BA0)}, a.r); alb = mix(alb, ${g3(0x2F2338)}, (1. - ao) * .6); N = relief(N, sz(P * .16).g * .12, bl * .5); r = .30; f0 = .05; pod = ${g3(0x8A3A60)} * .10; owin = .18;` },
@@ -181,7 +181,7 @@ export function materialy(T, { motyw = 'noc', wstawki = {}, tekstura, przezroczy
   M.stan = d => {
     if (d._stan) return d._stan; const n = d.obiekty.length, D = new Uint8Array(n * 12); d.obiekty.forEach((o, i) => { D[i * 4] = 255; D[i * 4 + 3] = o.gleb * 60; const b = barwa(o.id); D[(2 * n + i) * 4] = Math.min(255, o.sz || 20); D[(2 * n + i) * 4 + 1] = Math.min(255, (o.dl || 100) / 4); D[(2 * n + i) * 4 + 2] = i * 73 & 255; D[(n + i) * 4] = b[0] >> 16; D[(n + i) * 4 + 1] = b[0] >> 8 & 255; D[(n + i) * 4 + 2] = b[0] & 255; D[(n + i) * 4 + 3] = b[1] })
     const t = new T.DataTexture(D, n, 3, T.RGBAFormat, T.UnsignedByteType); t.minFilter = t.magFilter = T.NearestFilter; t.generateMipmaps = false; t.unpackAlignment = 1; t.needsUpdate = true
-    return d._stan = { tekstura: t, dane: D, ustaw(nr, { alfa, ton, blask }) { if (alfa != null) D[nr * 4] = Math.round(alfa * 255); if (ton != null) D[nr * 4 + 1] = Math.round(ton * 255); if (blask != null) D[nr * 4 + 2] = Math.round(blask * 255) }, odswiez() { t.needsUpdate = true } }
+    return d._stan = { tekstura: t, dane: D, ustaw(nr, { alfa, ton, blask, nt }) { if (nt != null) D[(2 * n + nr) * 4 + 3] = nt ? 255 : 0; if (alfa != null) D[nr * 4] = Math.round(alfa * 255); if (ton != null) D[nr * 4 + 1] = Math.round(ton * 255); if (blask != null) D[nr * 4 + 2] = Math.round(blask * 255) }, odswiez() { t.needsUpdate = true } }
   }
   M.lista = d => { const st = M.stan(d).tekstura, maty = []; for (const o of d.obiekty) if (maty[maty.length - 1] !== o.mat) maty.push(o.mat); return maty.map(m => M.material(m, st)) }
   return M

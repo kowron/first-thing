@@ -45181,9 +45181,9 @@ in vec4 aSw; in vec2 aNr;
 in vec4 aWl; out vec4 vWl;
 #endif
 uniform highp sampler2D tStan;
-out vec3 vPk, vPs, vN; out vec3 vSw; flat out vec4 vSt; flat out vec4 vKo; out float vGl; flat out vec3 vWi;
+out vec3 vPk, vPs, vN; out vec3 vSw; flat out vec4 vSt; flat out vec4 vKo; out float vGl; flat out vec3 vWi; flat out float vNt;
 void main(){
-  int nr = int(aNr.x + .5); vSt = texelFetch(tStan, ivec2(nr, 0), 0); vKo = texelFetch(tStan, ivec2(nr, 1), 0); vGl = vSt.w * 255. / 60.; vec4 wi = texelFetch(tStan, ivec2(nr, 2), 0); vWi = vec3(wi.x * 255., wi.y * 1020., wi.z * 7.);
+  int nr = int(aNr.x + .5); vSt = texelFetch(tStan, ivec2(nr, 0), 0); vKo = texelFetch(tStan, ivec2(nr, 1), 0); vGl = vSt.w * 255. / 60.; vec4 wi = texelFetch(tStan, ivec2(nr, 2), 0); vWi = vec3(wi.x * 255., wi.y * 1020., wi.z * 7.); vNt = wi.w;
   vec4 p = modelMatrix * vec4(position, 1.); vPs = p.xyz; p = viewMatrix * p; vPk = p.xyz; vN = normalMatrix * normal; vSw = vec3(aSw.xy, (aSw.z * 255. - 128.) / 124.);
   #ifdef WLOKNA
   vWl = vec4(aWl.x, aWl.yz * 2. - 1., aWl.w);
@@ -45196,7 +45196,7 @@ void main(){
     `
 precision highp float; precision highp sampler3D;
 uniform sampler3D tSzum; uniform float uKrycie; uniform vec3 uMglaK; uniform vec2 uMgla; uniform vec4 uBarwa, uBarwa2;
-in vec3 vPk, vPs, vN; in vec3 vSw; flat in vec4 vSt; flat in vec4 vKo; in float vGl; flat in vec3 vWi;
+in vec3 vPk, vPs, vN; in vec3 vSw; flat in vec4 vSt; flat in vec4 vKo; in float vGl; flat in vec3 vWi; flat in float vNt; /* vNt: 1 = narz\u0105d, kt\xF3rego soczewka nie wycina (serce, nerki, m\xF3zg) */
 #ifdef WLOKNA
 in vec4 vWl;
 #endif
@@ -45448,7 +45448,8 @@ void main(){
       t.generateMipmaps = false;
       t.unpackAlignment = 1;
       t.needsUpdate = true;
-      return d._stan = { tekstura: t, dane: D, ustaw(nr, { alfa, ton, blask }) {
+      return d._stan = { tekstura: t, dane: D, ustaw(nr, { alfa, ton, blask, nt }) {
+        if (nt != null) D[(2 * n + nr) * 4 + 3] = nt ? 255 : 0;
         if (alfa != null) D[nr * 4] = Math.round(alfa * 255);
         if (ton != null) D[nr * 4 + 1] = Math.round(ton * 255);
         if (blask != null) D[nr * 4 + 2] = Math.round(blask * 255);

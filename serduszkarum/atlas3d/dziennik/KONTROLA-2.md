@@ -1,1 +1,7 @@
 - 21:43 start; przeczytany plan, ustalenia, raporty kg i klatka
+- 21:45 dorysowane pień płucny + tt. płucne z gałęziami segmentowymi (klatka.py, na końcu; osie: klatka_plucne_osie.py), pole krew:'zylna'; kopia sprzed zmian cache/*_przed_k2.*; dalej: gg. mięśniowe t. ramiennej, potem przegląd grupami (_k2_pod.py)
+- 21:48 gg. mięśniowe t. ramiennej (6 + rozwidlenia); poprawki klatka: kolizje z tt. płucnymi, oskrzelowa lewa, XI/podżebrowa, tarczowa dolna cz3; dalej przegląd obrazów
+- 21:52 t. głęboka ramienia przy kości w bruździe, g. naramienna omija t. ramienną, X/XI/podżebrowa rozdzielone; przedramię i pacha sprawdzone względem mięśni (ok). Zostało: krzyżówki, klatka przód/szyja z mięśniami, obraz w silniku, dane.json, sklej
+- 21:58 sprawdz kg/klatka 0 problemów, sklej bez uwag, spr_wym bez braków w moich regionach; dalej oglądanie w silniku
+- 22:05 gg. grzbietowe i rdzeniowe także od t. podżebrowej (cz 12, 32) i międzyżebrowej najwyższej (cz 2, 22); okalające ramię w kolejności książki; piersiowa wewn. przed pniem tarczowo-szyjnym; tt. płucne kol:1 (niebieskie w silniku). Zostało: ostatni ogląd, KONTROLA-2_dane.json
+- 22:09 GOTOWE. Raport danych: raporty/KONTROLA-2_dane.json; sklej bez uwag, wymienianka 198/198

@@ -14,5 +14,6 @@ for k in ['artery','arterial tree','vein','bone organ','muscle organ','skin','ca
 allf=set(fn); 
 A=set().union(*[v for k,v in el.items() if re.search(r'arter|aorta',k)]); print('tętnicze pliki',len(A)); 
 B=set().union(*[v for k,v in el.items() if re.search(r'\bbone\b|vertebra|\brib\b|sacrum|coccyx|sternum|mandible|maxilla|phalanx|calcaneus|talus|patella|femur|tibia|fibula|scapula|clavicle|humerus|radius$|ulna$|navicular|cuboid|cuneiform|hamate|lunate|scaphoid|capitate|trapezi|pisiform|triquetral|metacarpal|metatarsal',k) and not re.search('arter|vein|muscle|nerve',k)])
+B={b for b in B if not re.search(r'trapezius|tibialis|fibularis|peroneus|iliotibial|cuneiform cartilage',fn[b][0],re.I)}      # mięśnie, które baza dopisuje do pojęć kostnych (poprawka SKŁADANIA)
 print('kości',len(B)); S=sorted(allf-A-B,key=lambda f:-fn[f][2]); print([(fn[f][0],round(fn[f][2])) for f in S[:90]])
 json.dump({'A':sorted(A),'B':sorted(B-A)},open('klasy.json','w'))

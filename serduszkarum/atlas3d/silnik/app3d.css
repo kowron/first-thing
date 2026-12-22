@@ -122,3 +122,22 @@ html.a3-on,html.a3-on body{overflow:hidden}html.a3-on body>:not(.a3):not(.a2):no
 :is(.a3[data-u=tel],.a3[data-u=tab]).sel .a3-gora{background:var(--tlo)}:is(.a3[data-u=tel],.a3[data-u=tab]) .a3-okr{background:linear-gradient(to bottom,var(--tlo),color-mix(in srgb,var(--tlo) 72%,transparent) 62%,transparent)}
 .a3 .a3-ryc.mini{padding-left:4px}.a3 .a3-ryc img{width:32px;height:32px;border-radius:9px;object-fit:cover;object-position:50% 30%;display:block}
 .a3[data-u=pc] .s3{transition:height .5s cubic-bezier(.3,.7,.2,1)}.a3-tx,.a3-i,.a3-ster span,.a3-sch h3{animation:a3-we .38s ease-out}
+
+.a3[data-u=pc] .a3-szuk{flex:1 1 150px;min-width:104px}.a3[data-u=pc] .a3-okol{flex:none}@media (max-width:1560px){.a3[data-u=pc] .a3-okol button{padding:0 7px;font-size:13px}}
+/* ——— składanie: czytelny górny pasek nad ciałem, plansze, zmiana układu ——— */
+.a3[data-u=pc].blisko .a3-gora::before,.a3[data-u=pc].sel .a3-gora::before{content:"";position:absolute;inset:0 0 -34px;z-index:-1;pointer-events:none;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);background:linear-gradient(to bottom,color-mix(in srgb,var(--tlo) 90%,transparent) 45%,color-mix(in srgb,var(--tlo) 40%,transparent) 78%,transparent);-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
+.a3-gora .a3-pl{padding:0 12px 0 10px;white-space:nowrap}.a3 .a3-pl[hidden]{display:none}.a3.ciasno .a3-gora .a3-pl span{display:none}.a3.ciasno .a3-gora .a3-pl{padding:0}:is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]) .a3-pl{display:none}
+.a3-plansze{position:absolute;inset:0;z-index:20;background:var(--tlo)}
+.a3.blisko .a3-wstep{opacity:0}.a3.blisko .a3-wstep.okol{opacity:1}.a3-wstep.okol h1{font-size:clamp(24px,2.300vw,34px)}.a3-wstep.okol p{font-size:14.500px;max-width:210px}
+.a3.zmienia .a3-ukl button[aria-pressed=true]{animation:a3-pul 1.1s ease-in-out infinite alternate}@keyframes a3-pul{to{opacity:.55}}@media (prefers-reduced-motion:reduce){.a3.zmienia .a3-ukl button[aria-pressed=true]{animation:none}}
+.a3[data-u=pc] .a3-okr{z-index:8}
+:is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]) .a3-wstep.okol,:is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]).blisko .a3-zr{display:none}
+.a3-zloz{display:none}.a3.rozl:not([data-u=pc]) .a3-zloz{display:inline-flex;position:absolute;left:50%;bottom:calc(var(--ark,0px) + 14px);transform:translateX(-50%);z-index:6;box-shadow:var(--cie)}:is(.a3[data-u=tel],.a3[data-u=tab]).rozl .a3-podp{display:none}
+/* barwy układów: żyły niebieskie, układ oddechowy piaskowy – schematy, okruszki, zaznaczenia */
+.a3[data-ukl=z]{--ak:#2f62bd;--ak2:#8db4ff;--n0:#16336f;--n1:#3f74d8;--n2:#a9c8ff;--w0:#1b3f8a;--w1:#5b93f5;--w2:#d5e4ff;--c0:#4f658f;--c1:#7f97c4;--c2:#c4d2ec;--sci:#8fb2ee;--lum:#0b1a3c;--blask:#8fd0ff}.a3[data-ukl=z][data-m=dzien]{--ak:#27539f;--ak2:#27539f;--c0:#8fa3c8;--c1:#a9badb;--c2:#dbe4f4}
+.a3[data-ukl=o]{--ak:#a8683c;--ak2:#f0b98a;--n0:#7a4a2c;--n1:#cf9a6c;--n2:#ffe3c2;--w0:#8a5530;--w1:#e8b07c;--w2:#fff0dc;--c0:#7d6350;--c1:#a98c74;--c2:#e2cfba;--sci:#e8c49c;--lum:#3a2112;--blask:#ffd58a}.a3[data-ukl=o][data-m=dzien]{--ak:#8a5128;--ak2:#8a5128}
+.a3 .kol2{--n0:#23266e;--n1:#5a63c8;--n2:#b9beff;--w0:#2b2f86;--w1:#6f79e6;--w2:#dfe1ff;--c0:#4b4e7c;--c1:#7d80b4;--c2:#c6c8ea;--sci:#a3a8f0;--lum:#14163f}
+.s3-serce .se4{fill:#5a63c8;stroke:#23266e!important}[data-m=dzien] .s3-serce .se4{fill:#6a72cf}
+.a3-wstep p:empty{display:none}
+.a3-skr{display:none}:is(.a3[data-u=tel],.a3[data-u=tab]) .a3-skr{display:flex;gap:8px;margin-top:9px;pointer-events:auto}:is(.a3[data-u=tel],.a3[data-u=tab]) .a3-wstep p{display:none}:is(.a3[data-u=tel],.a3[data-u=tab]).blisko .a3-skr{display:none}
+.a3-skr button{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px;border-radius:22px;background:var(--karp);border:1px solid var(--kr);font-weight:650;font-size:14px;color:var(--t1)}.a3-skr svg{width:18px;height:18px;color:var(--ak2)}

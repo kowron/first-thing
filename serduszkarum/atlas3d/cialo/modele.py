@@ -240,19 +240,12 @@ def dziasla(s):
     X, Y, Z = np.meshgrid(*S.osie(), indexing='ij', sparse=True); F = gx(gx(gx(gmin(k, z+.7, 1.6)-1.3, z-4.6, 1.6), g-1.3, 1.2), np.abs(Z-1460.5+(Y+160)*.03)-15.2, 2.5); v, t = S.pow(gf(F, 1.)); v, t = bez_okruchow(v, t, .06); return wygladz(v, t, 1.), t
 def rdzen(s):
     """rdzeń kręgowy w kanale kręgowym: od rdzenia przedłużonego do L1/L2, ze zgrubieniami, stożkiem i ogonem końskim"""
-    K = ['Atlas', 'Axis']+[f'{x} cervical vertebra' for x in ('Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh')]+[f'{x} thoracic vertebra' for x in ('First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth', 'Eleventh', 'Twelfth')]+[f'{x} lumbar vertebra' for x in ('First', 'Second', 'Third', 'Fourth', 'Fifth')]; C = []
-    for n in K:
-        v, t = wczytaj(n); sc = scena(v, t); best = None
-        for z in np.linspace(v[:, 2].min()+2, v[:, 2].max()-2, 24):
-            for y in np.arange(v[:, 1].min(), v[:, 1].max(), 1.):
-                D = np.array([[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [.7, .7, 0], [-.7, .7, 0], [.7, -.7, 0], [-.7, -.7, 0]], 'f4'); h = sc.run(np.tile(np.array([[0, y, z]], 'f4'), (8, 1)), D, query='DISTANCE')
-                if h.max() < 40 and (best is None or min(h.min(), 7.5)+.02*h.min() > best[0]): best = (min(h.min(), 7.5)+.02*h.min(), y, z, h)
-        if best is None or best[0] < 3: continue
-        y, z, h = best[1:]; C.append((n, y+(h[2]-h[3])/2, z, float(h.min())))
-    P = [(.0, -62.5, 1468.)]+[(0., y, z) for _, y, z, _ in C]; i = K.index('First lumbar vertebra'); P = [p for p in P if p[2] > 1018]; os_ = krzywa(np.array(P), 1.); z = os_[:, 2]; a = np.interp(z, [1022, 1035, 1055, 1085, 1130, 1250, 1335, 1365, 1390, 1415, 1450, 1470], [.6, 2.4, 4.8, 5.3, 4.4, 4.2, 5.0, 6.6, 6.9, 6.3, 5.6, 6.2]); b = a*.78
-    S = Siatka3([-10, -110, 1016], [10, -10, 1474], 1.); f = _wzdluz(S.punkty().reshape(-1, 3), os_, a[::1], b[::1]).reshape(S.k); v, t = S.pow(gf(f, .7)); L = [(wygladz(v, t, 1.2), t)]; Q = np.array([(0., y, z) for _, y, z, _ in C if z < 1060]+[(0, -34, 915), (0, -14, 885)]); rng = np.random.default_rng(2)
+    KANAL = [(1468, -58.6), (1450, -62), (1435, -65), (1420, -67), (1405, -68), (1390, -67.6), (1375, -64.5), (1360, -60.5), (1345, -56), (1330, -50), (1315, -43.5), (1300, -38.5), (1285, -35), (1270, -32.5), (1255, -31), (1240, -29.7), (1225, -29.5), (1210, -29.8), (1195, -31.5), (1180, -33.5), (1165, -35.5), (1150, -38.5), (1135, -41.5), (1120, -47), (1105, -50.5), (1090, -55.5), (1075, -59.5), (1060, -64.5), (1045, -69.5), (1030, -73), (1012, -73.5), (995, -72), (980, -69), (965, -65), (950, -59), (935, -52)]      # (z, y) środka kanału, zmierzone z siatek kręgów
+    P = [(0., y, float(z)) for z, y in KANAL if z > 1018]; C = [('', y, float(z), 0.) for z, y in KANAL]
+    os_ = krzywa(np.array(P), 1.); z = os_[:, 2]; a = np.interp(z, [1022, 1035, 1055, 1085, 1130, 1250, 1335, 1365, 1390, 1415, 1450, 1470], [.6, 2.4, 4.8, 5.3, 4.4, 4.2, 5.0, 6.6, 6.9, 6.3, 5.8, 6.4]); b = a*.78
+    S = Siatka3([-10, -90, 1016], [10, -18, 1474], 1.); f = _wzdluz(S.punkty().reshape(-1, 3), os_, a[::1], b[::1]).reshape(S.k); v, t = S.pow(gf(f, .7)); L = [(wygladz(v, t, 1.2), t)]; Q = np.array([(0., y, z) for _, y, z, _ in C if z < 1060]+[(0, -42, 915), (0, -27, 893)]); rng = np.random.default_rng(2)
     for j in range(14):
-        an = 2*np.pi*j/14; kon = int(rng.integers(3, len(Q)+1)); w = np.linspace(0, 1, kon); L.append(rura_gladka([(np.cos(an)*(2.2+2.6*x)+rng.normal()*.4, q[1]+np.sin(an)*(1.6+1.2*x)+rng.normal()*.4, q[2]) for x, q in zip(w, Q[:kon])], [.8, .75, .6], 5, 5.))
+        an = 2*np.pi*j/14; kon = int(rng.integers(5, len(Q)+1)); w = np.linspace(0, 1, kon); L.append(rura_gladka([(np.cos(an)*(2.2+2.6*x)+rng.normal()*.4, q[1]+np.sin(an)*(1.6+1.2*x)+rng.normal()*.4, q[2]) for x, q in zip(w, Q[:kon])], [.8, .75, .6], 5, 5.))
     return _razem(L)
 _SZ = {}
 def _sciana_brzucha():

@@ -1,2 +1,8 @@
-- 21:45 start; przeczytane PLAN, USTALENIA, BRIEF
-- 21:52 książka przeczytana (390–413), mierzę przekroje (kd_przekroj.py)
+- 21:43 start; przeczytane PLAN, USTALENIA, BRIEF
+- 21:44 książka przeczytana (390–413), mierzę przekroje (kd_przekroj.py)
+- 21:46 punkty zmierzone (przekroje podglad/mie_z1,z2,y1.png); piszę tetnice_src/miednica.py; osie prącia/nasieniowodu w cache/mie_osie.json (tetnice_src/_mie_osie.py)
+- 21:50 tetnice_src/miednica.py działa (pierwsza wersja), teraz kontrola i podgląd
+- 21:53 kontrola: tetnice_src/miednica_kontrola.py, podgląd: tetnice_src/mie_pod.sh; poprawiam przenikania, oglądam pośladki i narządy
+- 21:55 22/22 id, bez uwag sklej; próba w silniku: tetnice_src/_mie_silnik.py -> silnik/proba/mie_t; oglądam m i k
+- 22:01 poprawki końcowe (moszna, krzyżowe, widoki); zostaje ostatni rzut oka, USTALENIA, raport
+- 22:02 KONIEC: 22/22 id, 159 naczyń, raport raporty/miednica.md

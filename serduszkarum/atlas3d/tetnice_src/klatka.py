@@ -52,11 +52,11 @@ PIE = R.dodaj('aorta-piersiowa', K[c2:], r=(11, 10.9, 10.6, 10.3, 10, 9.7, 9.4, 
 AOS = [(WST, R.n[0]['r']), (LUK, R.n[1]['r']), (PIE, R.n[2]['r'])]
 # pień ramienno-głowowy: do górnego brzegu prawego stawu mostkowo-obojczykowego; koniec = początek podobojczykowej prawej (kg)
 KPR = (-17, -109.5, 1338.5)
-nac('pien-ramienno-glowowy', [(8.8, -115, 1311), (5, -114.6, 1318.5), (-2, -114, 1324.5), (-9, -113, 1329), (-14.2, -111.6, 1333.4), KPR], (6.6, 6.4, 6.2, 5.9), p0=(9.8, -116.4, 1299), strona='S', p=1, zr='baza', widok=[-15, 10], krok=3.)
+nac('pien-ramienno-glowowy', [(8.8, -115, 1311), (5, -114.6, 1318.5), (-2, -114, 1324.5), (-9.3, -113, 1328), (-14.3, -111.9, 1332), (-16.6, -110.7, 1335.2), KPR], (6.6, 6.4, 6.2, 5.8, 5.2), p0=(9.8, -116.4, 1299), strona='S', p=1, zr='baza', widok=[-15, 10], krok=3.)
 BCT = oska(R.n[-1])
 # tt. szyjne wspólne: lewa z łuku, prawa z pnia; rozwidlenie (22.5, −101, 1421) na górnym brzegu chrząstki tarczowatej
 nac('t-szyjna-wspolna', [(14.5, -101.5, 1318), (15.2, -102, 1330), (15.6, -103.2, 1342), (17, -105.2, 1352), (18.8, -107, 1362), (19.6, -108, 1374), (20.2, -106.8, 1388), (21, -104.6, 1402), (22, -102.2, 1413), (22.5, -101, 1421)], (4.2, 4.05, 4, 4, 4, 3.95, 3.9), p0=(15.2, -106, 1304.6), p=1, zr='baza', lustro=False, widok=[35, 5], krok=3.)
-nac('t-szyjna-wspolna-prawa', [(-17, -111.2, 1346), (-17.2, -112, 1355), (-17.8, -111.4, 1366), (-19.4, -109.4, 1378), (-20.4, -106.6, 1392), (-21.3, -103.8, 1406), (-22.5, -101, 1421)], (4.3, 4.05, 4, 3.95, 3.9), p0=KPR, strona='P', p=1, zr='baza', widok=[-35, 5], krok=3.)
+nac('t-szyjna-wspolna-prawa', [(-17, -111.2, 1346), (-17.2, -112, 1355), (-18, -110.4, 1366), (-19.6, -108.4, 1378), (-20.4, -106.6, 1392), (-21.3, -103.8, 1406), (-22.5, -101, 1421)], (4.7, 4.3, 4.05, 4, 4, 3.95, 3.9), p0=KPR, strona='P', p=1, zr='baza', widok=[-35, 5], krok=3.)
 
 # ═════════ SERCE: tt. wieńcowe z bazy, w bruzdach; t. okalająca domknięta własnym przebiegiem
 SERCE = Pow(['Wall of ventricle', 'Wall of left atrium', 'Wall of right atrium', 'Pulmonary trunk', 'Superior vena cava'])
@@ -116,8 +116,8 @@ w([(58, -92.5, 1206), (60.5, -97, 1199), (64, -104, 1191.5)], (.65, .4), 2, p0=(
 w([(57, -100, 1241.5), (65, -101, 1235), (71.5, -105, 1226), (75, -110.5, 1217)], (.85, .45), 4, p0=(49, -102, 1246.5), kom='K')                                                  # przednia do brzegu lewego
 w([(47, -89, 1249), (42.5, -80.5, 1256), (34, -75, 1260), (24, -73.5, 1262)], (.6, .35), 5, p0=(48.5, -97, 1242), snap='LA'); w([(46, -79.5, 1223), (40, -74, 1232), (32, -71.5, 1240)], (.6, .35), 6, p0=(49.5, -87, 1216), snap='LA'); w([(39, -115, 1261), (40.5, -108, 1268), (37, -99, 1271)], (.55, .35), 7, p0=(41, -116, 1253.5), snap='LA')   # przedsionkowe
 # ═════════ T. PIERSIOWA WEWNĘTRZNA: 11–13 mm od brzegu mostka, tuż za chrząstkami, przed m. poprzecznym klatki
-ITAP = [(32.8, -89.5, 1348.5), (33.3, -95.5, 1341), (33.3, -103, 1333), (32.8, -112, 1324), (32.2, -121, 1315), (31.6, -130, 1306.5), (31, -142, 1297), (30, -153, 1289), (29, -161.5, 1280), (28.6, -168.5, 1270), (28.8, -174, 1260), (29.5, -178, 1250), (30.3, -183, 1238.5), (31.3, -188, 1225), (32, -192.3, 1212.5), (32.6, -195.6, 1200), (32.4, -199, 1187), (31.8, -200.6, 1175), (31, -201.8, 1162)]
-nac('t-piersiowa-wewnetrzna', ITAP, (1.7, 1.65, 1.6, 1.55, 1.5, 1.45, 1.4), p0=(32.5, -86.4, 1354), p=2, zr='baza', widok=[20, 5], krok=2.5)
+ITAP = [(31.6, -90, 1347.5), (33.3, -95.5, 1341), (33.3, -103, 1333), (32.8, -112, 1324), (32.2, -121, 1315), (31.6, -130, 1306.5), (31, -142, 1297), (30, -153, 1289), (29, -161.5, 1280), (28.6, -168.5, 1270), (28.8, -174, 1260), (29.5, -178, 1250), (30.3, -183, 1238.5), (31.3, -188, 1225), (32, -192.3, 1212.5), (32.6, -195.6, 1200), (32.4, -199, 1187), (31.8, -200.6, 1175), (31, -201.8, 1162)]
+nac('t-piersiowa-wewnetrzna', ITAP, (1.7, 1.65, 1.6, 1.55, 1.5, 1.45, 1.4), p0=(29.6, -87.4, 1351.2), p=2, zr='baza', widok=[20, 5], krok=2.5)
 ITA = oska(R.n[-1]); ita = lambda z: ITA[np.argmin(abs(ITA[:, 2]-z))]
 BIF = ITA[-1]
 def skora_y(x, z): h = SKO.promien((x, -300, z), (0, 1, 0)); return h[0][1]
@@ -143,12 +143,12 @@ for n, z in enumerate(MO):
     nac('gg-mostkowe', P, (.55, .4), p0=s, cz=n)
     if n < len(MO)-1: zd = MO[n+1]; nac('gg-mostkowe', [(x, za_mostkiem(x, zz), zz) for x, zz in ((8.4, z-6), (7.2, (z+zd)/2), (8.6, zd+5), (9.5, zd-.5))], (.42, .35), od='gg-mostkowe', p0=(9.5, za_mostkiem(9.5, z-1.2), z-1.2), pcz=n, cz=10+n)
 # drobne gałęzie ku tyłowi: śródpiersiowe, grasicze (do powierzchni płatów grasicy), oskrzelowe
-for n, (z, P) in enumerate([(1303, [(28.5, -121, 1300), (26.5, -115.5, 1297.5), (27, -110.5, 1296)]), (1291, [(27.5, -143, 1287.5), (24.5, -138.5, 1284.5), (22, -136, 1280.5)]), (1262, [(30.5, -167.5, 1259), (30, -163.5, 1255), (27.5, -161.5, 1251)]), (1238, [(33, -178, 1234.5), (33.5, -174.5, 1229.5), (31, -173.2, 1225)])]): nac('t-piersiowa-wewn--gg-srodpiersiowe', P, (.5, .35), p0=ita(z), cz=n)
+for n, (z, P) in enumerate([(1303, [(28.5, -121, 1300), (26.5, -115.5, 1297.5), (27, -110.5, 1296)]), (1291, [(28, -146.5, 1289), (25, -146.5, 1286), (21, -144.5, 1283)]), (1262, [(30.5, -168, 1259.5), (30, -165, 1256), (27.5, -164, 1252.5)]), (1238, [(33, -178, 1234.5), (33.5, -174.5, 1229.5), (31, -173.2, 1225)])]): nac('t-piersiowa-wewn--gg-srodpiersiowe', P, (.5, .35), p0=ita(z), cz=n)
 for st, zn, pl in (('L', 1, 'Left lobe of thymus'), ('P', -1, 'Right lobe of thymus')):
     G = S(pl)
     for n, (z, c) in enumerate([(1310, (14, -124, 1309)), (1298, (14, -134, 1296)), (1284, (13, -142, 1281)), (1273, (10, -150, 1268))]):
         s = ita(z)*[zn, 1, 1]; q, _, nr = G.najblizej([np.array(c, float)*[zn, 1, 1]]); q = q[0]+nr[0]*.4; kon, _, n2 = G.najblizej([q+[-7*zn, -3, -5]]); m = s*.45+q*.55+[0, 2, 1.5]
-        nac('gg-grasicze', [m, q, kon[0]+n2[0]*.4], (.6, .35), strona=st, pstr=st, p0=s, cz=n, lustro=False)
+        nac('gg-grasicze', [m, q, kon[0]+n2[0]*.4], (.6, .35), strona=st, pstr=st, p0=s, cz=n, lustro=False, osie=AOS)
 nac('t-piersiowa-wewn--gg-oskrzelowe', [(29.5, -105.5, 1329.5), (24, -101.2, 1328), (19.3, -96.3, 1326.5), (14.5, -92.5, 1323.5), (12.4, -90, 1318)], (.55, .4), p0=(33, -104, 1332), lustro=False, S_=S('Trachea'), o=.7, osie=[(oska(szuk('t-szyjna-wspolna')[0]), 4), (oska(szuk('t-podobojczykowa')[0]), 4.3)])
 P = nac('t-piersiowa-wewn--gg-oskrzelowe', [(-30, -106, 1328), (-24, -103, 1322), (-17.5, -97.5, 1314), (-15, -93, 1305), (-16.5, -92, 1296), (-20.5, -91, 1287), (-27, -89.5, 1279.5)], (.6, .5, .35), p0=(-33, -104, 1332), pstr='P', strona='P', S_=Pow(['Trachea', 'Right main bronchus proper', 'Superior vena cava']), o=.7) if False else None
 R.dodaj('t-piersiowa-wewn--gg-oskrzelowe', po_powierzchni(rowno(krzywa(np.vstack([lus(wz('t-piersiowa-wewnetrzna', (33, -104, 1332))), [(-29.5, -101, 1328), (-24, -98, 1321), (-17.5, -95.5, 1313), (-14.5, -92, 1304), (-15.5, -91.5, 1296), (-20.5, -91, 1287), (-27, -89.5, 1279.5)]]), 1.5), 2.), Pow(['Trachea', 'Right main bronchus proper', 'Superior vena cava']), .7), (.6, .5, .35), strona='P')
@@ -212,25 +212,27 @@ for st, zn in (('L', 1), ('P', -1)):
     for n in range(3, 12):
         P0 = wz('aorta-piersiowa', (15, -70, AZ[n])); P0 = PIE[np.argmin(abs(PIE[:, 2]-AZ[n]))]; b = zeb_dol(n, 10, L[n]-KON if n < 10 else L[n]-3); H = b[0]*M
         T = po_trzonie(zn, P0[2], H[2]-1, H, P0); kon = []
-        if n >= 10: e = b[-1]; kon = [sciana(e, -9*j, 5., -7*j)*M for j in range(1, 6 if n == 10 else 7)]
+        if n == 3 and zn > 0: T = [(23.4, -54.5, 1287), (22.8, -51, 1292), (22.2, -50.8, 1299), (22, -52.5, 1306), (22.2, -52.5, 1312)]                   # z tylnego obwodu aorty, ku górze po głowach żeber
+        if n >= 10: e = b[-1]; kon = [sciana(e, (-4.2 if n == 10 else -5)*j, 5., -7*j)*M for j in range(1, 6 if n == 10 else 7)]                  # XI kończy się nad t. podżebrową
         r = (1.45, 1.35, 1.25, 1.1, .8) if n > 3 else (1.35, 1.25, 1.1, .75)
-        Q = nac('tt-miedzyzebrowe-tylne', T+list(b*M)+kon, r, p0=P0, strona=st, cz=n, S_=KOSCI if zn > 0 else KOSCI_P, o=1.5, p=2, lustro=False, zr='baza' if n > 3 else 'wlasne', krok=3., widok=[150*zn, 8])
+        Q = nac('tt-miedzyzebrowe-tylne', T+list(b*M)+kon, r, p0=P0, strona=st, cz=n, S_=KOSCI if zn > 0 else KOSCI_P, o=1.5, p=2, lustro=False, zr='baza' if n > 3 else 'wlasne', krok=3., widok=[150*zn, 8], osie=AOS if n == 4 and zn > 0 else None)
         MZ[st, n] = Q
         if n < 10:                                                                                                  # gałąź poboczna do górnego brzegu niższego żebra
             u = lambda f, w: przy(D[n], f*L[n])*(1-w)+przy(G[n+1], f*LG[n+1])*w
             nac('tt-miedzyzebrowe-tylne', [u(.40, .3)*M, u(.45, .7)*M]+[u(f, 1)*M for f in np.linspace(.5, 1-KON/LG[n+1], 9)], (.7, .55, .4), od='tt-miedzyzebrowe-tylne', pstr=st, pcz=n, p0=przy(D[n], .34*L[n])*M, strona=st, cz=20+n, lustro=False, krok=3.)
 # ═════════ gałęzie grzbietowe i rdzeniowe (od każdej t. międzyżebrowej tylnej)
-for n in range(3, 12):
+def grzbietowa(n, V, rod='tt-miedzyzebrowe-tylne', pcz=None):
     q = zeb_dol(n, 10, 20, 5.); dy = float(np.interp(22, D[n][:12, 0], D[n][:12, 1]))+42; zg = {n: q[0][2]-1.5}[n]
-    if n == 5: ZG5 = zg
-    V = MZ['L', n]; s = V[np.argmin(np.linalg.norm(V-[21.5, -40+dy, zg], axis=1))]; o = lambda x, y, z: (x, y+dy, zg+z)
-    nac('g-grzbietowa', [o(21.5, -31, -.5), o(22.5, -22, -1.5)]+za_koscia([o(28.5, -14.5, -3.5), o(24, -6, -6.5), o(14, -2.2, -9.5), o(6.5, 2.5, -13)]), (.85, .7, .35), p0=s, cz=n, S_=KOSCI, o=1.)
+    s = V[np.argmin(np.linalg.norm(V-[21.5, -40+dy, zg], axis=1))]; o = lambda x, y, z: (x, y+dy, zg+z)
+    nac('g-grzbietowa', [o(21.5, -31, -.5), o(22.5, -22, -1.5)]+za_koscia([o(28.5, -14.5, -3.5), o(24, -6, -6.5), o(14, -2.2, -9.5), o(6.5, 2.5, -13)]), (.85, .7, .35), p0=s, od=rod, pcz=pcz, cz=n, S_=KOSCI, o=1.)
     nac('g-grzbietowa', za_koscia([o(35, -14.5, -4), o(43, -12.5, -5.5), o(51, -9, -7.5), o(57, -4, -10), o(60.5, 1, -13)]), (.6, .35), od='g-grzbietowa', pcz=n, p0=o(28.5, -14.5, -3.5), cz=20+n, S_=KOSCI, o=1.)
     nac('g-rdzeniowa', [o(15.5, -31, .3), o(9.5, -32.5, 1), o(6, -34.5, 5), o(4, -36, 12)], (.55, .35), p0=o(21.5, -32, -.5), pcz=n, cz=n, w_kosci=True, S_=KRG, o=.8); nac('g-rdzeniowa', [o(5.5, -30.5, -2), o(4, -28.5, -8)], (.4, .35), od='g-rdzeniowa', pcz=n, p0=o(9.5, -32.5, 1), cz=20+n, w_kosci=True, S_=KRG, o=.8)
+for n in range(3, 12): grzbietowa(n, MZ['L', n], pcz=n)
 # t. podżebrowa: pod XII żebrem, przed m. czworobocznym lędźwi, dalej między mm. brzucha
 for st, zn in (('L', 1), ('P', -1)):
     M = np.array([zn, 1, 1.]); P0 = PIE[np.argmin(abs(PIE[:, 2]-1097))]; b = zeb_dol(12, 8, L[12]-1, 8.)+[0, -1.2, 0]; e = b[-1]
-    nac('t-podzebrowa', po_trzonie(zn, P0[2], b[0][2], b[0]*M, P0)+list(b*M)+[sciana(e, -8*j, 5., -11*j)*M for j in range(1, 7)], (1.4, 1.3, 1.15, .95, .6), p0=P0, strona=st, S_=KOSCI if zn > 0 else KOSCI_P, o=1.5, p=2, lustro=False, zr='baza', krok=3., widok=[150*zn, 0])
+    nac('t-podzebrowa', po_trzonie(zn, P0[2], b[0][2], b[0]*M, P0)+list(b*M)+[sciana(e, -9.5*j, 5., -11*j)*M for j in range(1, 7)], (1.4, 1.3, 1.15, .95, .6), p0=P0, strona=st, S_=KOSCI if zn > 0 else KOSCI_P, o=1.5, p=2, lustro=False, zr='baza', krok=3., widok=[150*zn, 0])
+grzbietowa(12, oska(szuk('t-podzebrowa', 'L')[0]), 't-podzebrowa')                                                    # s. 364: t. podżebrowa odpowiada tt. międzyżebrowym
 # gg. międzyżebrowe przednie: po dwie w sześciu górnych przestrzeniach (górna silniejsza), 7.–10. z t. mięśniowo-przeponowej
 for n in range(1, 7):
     zd, zu = zakres(n, 31)[0], zakres(n+1, 31)[1]; a = CD[n][::-1]; a = a[a[:, 0] > ita(zd)[0]+6][::2]; e = przy(D[n], [L[n]-12, L[n]-KON]); e[:, 2] -= 1.5; a = a[np.linalg.norm(a-e[0], axis=1) > 9]
@@ -247,8 +249,8 @@ TCH = Pow(['Trachea', 'Left main bronchus', 'Right main bronchus proper']); PRZE
 AOo = [(PIE, R.n[2]['r'])]; pie = lambda z: PIE[np.argmin(abs(PIE[:, 2]-z))]
 nac('gg-oskrzelowe', [(17, -66, 1284), (10.5, -72.5, 1285), (3, -76.2, 1287.5), (-6, -75.8, 1287), (-13, -73.5, 1281.5), (-20, -71.8, 1274), (-25, -70.3, 1264), (-31, -69.5, 1252), (-38, -66, 1238)], (.85, .75, .6, .4), p0=pie(1281), strona='P', S_=Pow(['Trachea', 'Right main bronchus proper', 'Esophagus']), o=.8, zr='baza', p=3, widok=[190, 5])
 nac('gg-oskrzelowe', [(-36, -74, 1277), (-45, -74.5, 1281), (-54, -73, 1283)], (.5, .35), od='gg-oskrzelowe', pstr='P', p0=(-20, -72, 1274), strona='P', cz=1, S_=TCH, o=.7)
-nac('gg-oskrzelowe', [(27, -69.5, 1271), (31, -70, 1267), (38, -66.8, 1261), (47, -67, 1257.5), (56, -69.5, 1261), (64, -78, 1272), (67, -84.5, 1284)], (.9, .8, .6, .4), p0=pie(1274), S_=TCH, o=.8, lustro=False, p=3, widok=[170, 5])
-nac('gg-oskrzelowe', [(39, -65, 1254), (48, -64.5, 1247), (57, -62.5, 1239), (64, -59.5, 1229)], (.65, .5, .35), od='gg-oskrzelowe', pstr='L', p0=(31, -69.5, 1267), cz=1, S_=TCH, o=.8, lustro=False)
+nac('gg-oskrzelowe', [(27, -69.5, 1271), (31, -70, 1267), (37.5, -66.5, 1261.5), (44, -65.5, 1256.5), (50, -64.5, 1251), (54.5, -63, 1244.5)], (.9, .8, .6, .4), p0=pie(1274), S_=TCH, o=.8, lustro=False, p=3, widok=[170, 5])
+nac('gg-oskrzelowe', [(33.5, -68, 1258.5), (37.5, -67, 1250), (42, -66, 1242)], (.65, .5, .35), od='gg-oskrzelowe', pstr='L', p0=(31, -69.5, 1267), cz=1, S_=TCH, o=.8, lustro=False)
 prl = os_z_siatki('FJ2563', start=(5, -94, 1388))[0]['os']
 for n, (za, zc) in enumerate([(1268, 1254), (1245, 1231), (1222, 1208), (1199, 1186), (1174, 1162)]):
     s = pie(za); c = prl[np.argmin(abs(prl[:, 2]-zc))]; q, _, nn = PRZEL.najblizej([c+[7, 3, 0], c+[5, -7, -4], c+[-3, -8, -9], c+[3, -8, -14]] if n < 4 else [c+[8, -2, 0], c+[7, -8, -5], c+[-1, -9, -9], c+[5, -9, -13]]); q = q+nn*.5; k = c-s; k[2] = 0; k /= np.linalg.norm(k); m = s+k*12+[0, -2, -(za-zc)*.45] if n < 4 else np.array([13, -92, 1167])
@@ -268,7 +270,7 @@ RSUB = (31, -87, 1352.6)
 nac('pien-tarczowo-szyjny', [(31, -90.6, 1356.4), (30.8, -92.4, 1359.6), (30.4, -93.4, 1363)], (2.4, 2.3, 2.2), p0=RSUB, p=2, zr='baza', krok=1.5, widok=[25, 5])
 nac('t-tarczowa-dolna', [(29.2, -93.6, 1368.5), (27.4, -93.2, 1376), (25.9, -93, 1383.5), (24.2, -93.4, 1389.6), (21.2, -95, 1392.4), (17.6, -97, 1391), (15.2, -98.2, 1387), (14.2, -98.4, 1382.5)], (1.75, 1.6, 1.45, 1.2, .8), p0=(30.4, -93.4, 1363), p=2, krok=1.8, widok=[60, 5])
 w = lambda P, r, cz, p0: nac('t-tarczowa-dolna', P, r, od='t-tarczowa-dolna', p0=p0, cz=cz)
-w([(13.4, -98.6, 1378), (13.5, -98.9, 1373), (13.6, -99, 1368.3)], (.7, .4), 1, (14.2, -98.4, 1382.5)); w([(15.5, -99.8, 1393), (14.8, -101.6, 1398), (14.2, -103, 1402)], (.7, .4), 2, (17, -97.3, 1390.5)); w([(16.6, -100.6, 1385), (17, -104, 1381.5), (15.8, -107.5, 1378)], (.65, .4), 3, (15.8, -98, 1388.4))
+w([(13.4, -98.6, 1378), (13.5, -98.9, 1373), (13.6, -99, 1368.3)], (.7, .4), 1, (14.2, -98.4, 1382.5)); w([(15.5, -99.8, 1393), (14.8, -101.6, 1398), (14.2, -103, 1402)], (.7, .4), 2, (17, -97.3, 1390.5)); w([(15.4, -100.8, 1385), (15, -104, 1381.5), (13.8, -107.5, 1378)], (.65, .4), 3, (15.8, -98, 1388.4))
 nac('t-krtaniowa-dolna', [(14.8, -95.8, 1392.4), (12.2, -92.6, 1395), (9.4, -90.9, 1399), (7.8, -91.4, 1404), (7.6, -94.6, 1407.6), (8.3, -100, 1408), (8.3, -104.4, 1407.5)], (.7, .55, .4), p0=(17.6, -97, 1391), p=3, widok=[150, 5])
 nac('t-szyjna-wstepujaca', [(29.4, -94.6, 1374.5), (28, -94.8, 1382), (26.4, -93, 1391), (25.8, -91.4, 1400), (26.6, -89.4, 1410), (27.2, -88.2, 1420), (27, -88.6, 1430), (26.2, -90, 1441), (24.6, -92, 1452), (22.8, -92.6, 1462), (20.6, -92.6, 1472)], (.95, .8, .65, .4), p0=(29.3, -93.6, 1368), S_=Pow(['Left scalenus anterior', 'Left longus capitis', 'Third cervical vertebra', 'Fourth cervical vertebra', 'Fifth cervical vertebra', 'Sixth cervical vertebra', 'Atlas', 'Axis']), o=.9, p=3, widok=[40, 0])
 for n, (p, P) in enumerate([((26.4, -93, 1391), [(29, -91.5, 1393.5), (32, -88.8, 1395)]), ((27, -88.5, 1419), [(24.5, -85.5, 1422.5), (20, -81.2, 1424)])]): nac('t-szyjna-wstepujaca', P, (.45, .35), od='t-szyjna-wstepujaca', p0=p, cz=1+n)
@@ -293,4 +295,22 @@ for n, (p, P) in enumerate([((20.6, -60.4, 1398), [(17.5, -57.5, 1390), (15, -52
 b = przy(D[2], np.arange(30, L[2]-KON, 9)); b[:, 2] -= 3.5*(1-gl((np.arange(30, L[2]-KON, 9)-30)/35))
 nac('t-miedzyzebrowa-najwyzsza', [(31.4, -76.6, 1358.4), (30, -73.4, 1352.4), (31, -69, 1345), (35, -66.4, 1340)]+list(b[1:]), (1.3, 1.2, 1.05, .7), p0=PZS, S_=KOSCI, o=1.4, p=2, zr='baza', krok=2.5, widok=[150, 15])
 b = przy(D[1], np.arange(24, L[1]-14, 8)); nac('t-miedzyzebrowa-najwyzsza', [(33.5, -76.5, 1352.4)]+list(b), (.95, .8, .55), od='t-miedzyzebrowa-najwyzsza', p0=(30.4, -74.4, 1354), cz=1, S_=KOSCI, o=1.2, zr='baza', krok=2.5)
+
+grzbietowa(2, oska(szuk('t-miedzyzebrowa-najwyzsza', 'L')[0]), 't-miedzyzebrowa-najwyzsza', 0)                              # s. 318: gałęzie grzbietowe t. międzyżebrowej najwyższej
+# ═════════ KRĄŻENIE MAŁE (s. 238–239): pień płucny – najpierw przed aortą wstępującą, potem po jej lewej stronie, podział pod łukiem aorty; prowadzi krew żylną (krew='zylna' → barwa niebieskofioletowa)
+ZYL = dict(krew='zylna', kol=1, strona='S', krok=3.); PLU = json.load(open(T3+'/podglad/klatka_plucne.json'))                        # osie: klatka_plucne_osie.py
+PNP = R.dodaj('pien-plucny', [(26.5, -149.5, 1246), (28.2, -147.5, 1254), (29.2, -143.5, 1262.5), (29.6, -137, 1270.5), (29.2, -129.5, 1277), (27.2, -121.5, 1281.3), (22.5, -114, 1282.3)], (13.6, 14.4, 13.9, 13.5, 13, 12.3, 11.7), zr='baza', p=1, widok=[25, 10], **ZYL)
+PNP_L = PNP[np.argmin(np.linalg.norm(PNP-[28.4, -125.5, 1279.6], axis=1))]
+OMIN = [(oska(c)*[zn, 1, 1], np.array(c['r'])+1.2) for c in R.n for zn in ((1, -1) if c['str'] == 'L' and c.get('lustro', True) else (1,)) if c['id'] in ('t-piersiowa-wewnetrzna', 't-osierdziowo-przeponowa', 'tt-miedzyzebrowe-tylne', 't-miedzyzebrowa-najwyzsza', 'gg-miedzyzebrowe-przednie', 'aorta-piersiowa', 'luk-aorty', 'g-miedzykomorowa-przednia', 'g-okalajaca', 't-piersiowa-wewn--gg-oskrzelowe', 'gg-oskrzelowe')]
+def segment(id, znak, p0, pnie, r, seg):
+    """tętnica płucna i jej gałęzie w płucu (osie z siatek segmentowych); każda gałąź zaczyna się w wierzchołku osi naczynia, od którego odchodzi"""
+    N = [R.dodaj(id, [p0]+[tuple(p) for p in pnie], r, od='pien-plucny', zr='baza', p=1, widok=[20*znak, 5], **ZYL)]; rr = [np.array(R.n[-1]['r'])]; N = []; RR = []; baza_ = (oska(R.n[-1]), np.array(R.n[-1]['r']))
+    for n, g in enumerate(seg):
+        G, rg = baza_ if g['rod'] < 0 else (N[g['rod']], RR[g['rod']]); P = np.array(g['os']); l = luk(G); D = np.linalg.norm(G-P[0], axis=1); D[l < 7] = 1e9; j = int(D.argmin()); k = P[min(3, len(P)-1)]-P[0]; k /= np.linalg.norm(k); j = max(1, j-1) if D[j] < 6 and l[j] > 12 else j
+        P = P[np.linalg.norm(P-G[j], axis=1) > max(5., rg[j]*1.05)]; rs = np.array(g['r']); r0 = min(rs[:4].mean(), rg[j]*.78); r1 = min(rs[-3:].mean()*.6, r0*.6)
+        Q = gladz(rowno(krzywa(np.vstack([G[j], P]), 2.), 3.), None, 1.3); q0 = Q[:4].copy()
+        for _ in range(3): Q = wypchnij(Q, SERCE, r0*.6+1.2); Q = wypchnij(Q, KOSCI if znak > 0 else KOSCI_P, 3.); Q = od_osi(Q, OMIN, r0*.45)
+        Q[:4] = q0; Q = gladz(Q, None, 1.2); Q[0] = G[j]; R.dodaj(id, Q, (r0, r0*.8, r0*.55, r1), od=id, cz=n+1, zr='baza', p=3 if r0 > 2.6 else 4, **ZYL); N.append(oska(R.n[-1])); RR.append(np.array(R.n[-1]['r']))
+segment('t-plucna-prawa', -1, PNP[-1], PLU['pnie']['P'], (11.7, 11.4, 11, 10.6, 9.8, 8.8, 7.6, 6.4, 4.8), PLU['seg']['P'])
+segment('t-plucna-lewa', 1, PNP_L, PLU['pnie']['L'], (11.6, 11.4, 10.6, 9.6, 8.6, 7.4, 6.2, 4.8), PLU['seg']['L'])
 R.zapisz()

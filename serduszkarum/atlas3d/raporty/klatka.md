@@ -19,3 +19,5 @@ gałęzie przegrodowe (przednie 10, tylne 8), przedsionkowe z gałązką do węz
 4. Gg. międzyżebrowe przednie 7.–10. narysowane pojedynczo; książka mówi o przebiegu podobnym jak wyżej, bez liczby.
 5. G. grzbietowa od t. podżebrowej i międzyżebrowej najwyższej (s. 318, 364) nie jest narysowana, bo w drzewie danych g-grzbietowa należy tylko do tt. międzyżebrowych tylnych.
 ## Poprawki danych: brak
+## KONTROLA-2 (22:10)
+Dodane: pień płucny, tt. płucne z gałęziami segmentowymi (osie z bazy: `klatka_plucne_osie.py`; `kol:1`), gg. grzbietowe i rdzeniowe od t. podżebrowej i międzyżebrowej najwyższej (dawna wątpliwość 5 zamknięta). Poprawione: kolejność X / XI / podżebrowa w ścianie brzucha, III międzyżebrowa lewa nie przechodzi przez łuk, gg. oskrzelowe lewe pod t. płucną, t. piersiowa wewnętrzna odchodzi przed pniem tarczowo-szyjnym, pień ramienno-głowowy bez uskoku, grasicze i śródpiersiowe nie wchodzą w wielkie pnie. Narzędzia: `_k2_kol.py <region> [próg]` (przenikanie rur po sklejeniu), `_k2_pod.py` (podgląd wielu regionów po sklejeniu).
