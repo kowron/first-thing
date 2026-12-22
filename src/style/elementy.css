@@ -1000,9 +1000,3 @@
   border-radius: 4px;
   background: var(--lisc);
 }
-
-/* Ile kart czeka na powtórkę; ciemniejsza eozyna, bo tekst leży na zielonym stole. */
-.talia__nie {
-  font-weight: 650;
-  color: #97093a;
-}

@@ -26,7 +26,7 @@ export function SzkielkoPreparatu({ prep, poziom, dopieroNaEkranie, className = 
       {poziom === 0 ? (
         <Wzor wzor={szkielkoNieznane(prep)} kreci dopieroNaEkranie={dopieroNaEkranie} />
       ) : poziom === 3 ? (
-        <ZdjeciePreparatu src={adresObrazu(prep.obrazy[0])} alt="" loading="lazy" maly />
+        <ZdjeciePreparatu src={adresObrazu(prep.obrazy[0])} alt="" loading="lazy" dopieroNaEkranie={dopieroNaEkranie} maly />
       ) : (
         <Wzor wzor={szkielkoCzesciowe(prep.id)} lustra={poziom === 1 ? 3 : 1} dopieroNaEkranie={dopieroNaEkranie} />
       )}

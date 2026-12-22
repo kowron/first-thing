@@ -1,21 +1,19 @@
 import type { CSSProperties } from 'react';
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { tekstHtml } from '../fiszki/html';
-import { napisTalii } from '../fiszki/opis';
-import type { Karta, Talia } from '../fiszki/talie';
+import { numerTalii } from '../fiszki/opis';
+import { taliaKarty, type Karta, type Talia } from '../fiszki/talie';
 import { barwaTalii, wzorKarty, wzorTalii } from '../wzory/katalog';
 import { Szkielko } from '../wzory/Szkielko';
 import { Wzor } from '../wzory/Wzor';
 import { Narzad } from './Narzad';
 import { TekstOdpowiedzi, TekstWiersza } from './TekstKarty';
-import { sierotki } from './typografia';
+import { najdluzszeSlowo, sierotki } from './typografia';
 import { ZdjeciePreparatu } from './ZdjeciePreparatu';
 import './Fiszka.css';
 
 type Props = {
   karta: Karta;
-  /** Talia, z której jest karta: daje numer w rogu, barwnik i wzór na rewersie. */
-  talia: Talia;
   odwrocona: boolean;
   /** Kliknięcie w kartę odwraca ją (skrót dla myszy i dotyku; klawiatura ma przycisk i spację). */
   onOdwroc: () => void;
@@ -26,19 +24,22 @@ type Props = {
   className?: string;
 };
 
-type Dlugosc = 'krotka' | 'srednia' | 'dluga';
+type Dlugosc = 'haslo' | 'krotka' | 'srednia' | 'dluga';
 
-/** Długość tekstu decyduje o wielkości pisma. */
+/** Długość tekstu decyduje o wielkości pisma; jedno, dwa słowa („7,4”) dostają największe. */
 function dlugosc(html: string, srednia: number, dluga: number): Dlugosc {
   const n = tekstHtml(html).length;
-  return n > dluga ? 'dluga' : n > srednia ? 'srednia' : 'krotka';
+  return n > dluga ? 'dluga' : n > srednia ? 'srednia' : n > 24 ? 'krotka' : 'haslo';
 }
+
+/** Najdłuższe słowo ogranicza wielkość pisma, żeby na wąskiej karcie nie pękło w środku. */
+const slowo = (html: string) => ({ '--slowo': najdluzszeSlowo(tekstHtml(html)) }) as CSSProperties;
 
 /** Znak w rogu, jak na karcie do gry: numer rozdziału i szkiełko talii. Dolny jest obrócony. */
 function Rog({ talia, dolny = false }: { talia: Talia; dolny?: boolean }) {
   return (
     <span className={`fiszka__rog${dolny ? ' fiszka__rog--dolny' : ''}`} aria-hidden="true">
-      <span className="fiszka__numer">{talia.rodzaj === 'tekst' ? napisTalii(talia) : talia.zajecia}</span>
+      <span className="fiszka__numer">{numerTalii(talia)}</span>
       <Szkielko wzor={wzorTalii(talia)} />
     </span>
   );
@@ -50,7 +51,9 @@ function Rog({ talia, dolny = false }: { talia: Talia; dolny?: boolean }) {
  * z odpowiedzią. Strona niewidoczna jest wyłączona (inert), więc czytnik ekranu i klawiatura
  * widzą zawsze tylko tę, która jest na wierzchu.
  */
-export function Fiszka({ karta, talia, odwrocona, onOdwroc, wyjscie = null, maly = false, className = '' }: Props) {
+export function Fiszka({ karta, odwrocona, onOdwroc, wyjscie = null, maly = false, className = '' }: Props) {
+  // Numer w rogu, barwnik i wzór są z rozdziału karty, także w nauce całego kolokwium.
+  const talia = taliaKarty(karta);
   let przod;
   let tyl;
   if (karta.rodzaj === 'zdjecie') {
@@ -86,14 +89,14 @@ export function Fiszka({ karta, talia, odwrocona, onOdwroc, wyjscie = null, maly
           <span>{sierotki(karta.temat)}</span>
           {karta.kliniczna && <span className="fiszka__znacznik">Kliniczne</span>}
         </p>
-        <p className={`fiszka__pytanie fiszka__pytanie--${dlugosc(karta.przod, 46, 90)}`}>
+        <p className={`fiszka__pytanie fiszka__pytanie--${dlugosc(karta.przod, 46, 90)}`} style={slowo(karta.przod)}>
           <TekstWiersza html={karta.przod} />
         </p>
         <Rog talia={talia} dolny />
       </div>
     );
     tyl = (
-      <div className={`fiszka__okno fiszka__okno--${dlugosc(karta.tyl, 60, 165)}`}>
+      <div className={`fiszka__okno fiszka__okno--${dlugosc(karta.tyl, 60, 165)}`} style={slowo(karta.tyl)}>
         <p className="fiszka__pytanie-male">
           <TekstWiersza html={karta.przod} />
         </p>
@@ -115,7 +118,7 @@ export function Fiszka({ karta, talia, odwrocona, onOdwroc, wyjscie = null, maly
           {przod}
         </div>
         <div className="fiszka__strona fiszka__tyl" aria-hidden={!odwrocona} inert={!odwrocona}>
-          <Wzor wzor={wzorKarty(talia, karta.id)} okres={maly ? 150 : 176} className="fiszka__rewers" />
+          <Wzor wzor={wzorKarty(karta)} okres={maly ? 150 : 176} className="fiszka__rewers" />
           {tyl}
         </div>
       </div>

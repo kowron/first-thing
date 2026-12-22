@@ -3,9 +3,9 @@ import { Link, useNavigate } from 'react-router';
 import { preparat as znajdz } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { tekstHtml } from '../fiszki/html';
-import { ileUmiem, kolejkaNauki, type PostepFiszek } from '../fiszki/postep';
+import { ileUmiem } from '../fiszki/postep';
 import { useFiszki } from '../fiszki/StanFiszek';
-import { idsKart, taliaDoNauki, TALIE_TEKSTU, TALIE_ZDJEC, type Karta, type Talia } from '../fiszki/talie';
+import { kartaNaStart, taliaDoNauki, taliePodspodem, TALIE_TEKSTU, TALIE_ZDJEC } from '../fiszki/talie';
 import { Fiszka } from '../komponenty/Fiszka';
 import { Rewers } from '../komponenty/Karty';
 import { opisRundy, pulaRundy } from '../komponenty/runda';
@@ -13,23 +13,10 @@ import { malaPierwsza, sierotki } from '../komponenty/typografia';
 import { stanPreparatu, statystyki } from '../logika/postep';
 import { odmiana } from '../logika/tekst';
 import { useStan } from '../stan';
-import { barwaTalii, KADRY_STARTU, wzorKarty, wzorTalii } from '../wzory/katalog';
+import { barwaTalii, KADRY_STARTU, wzorOzdobny, wzorTalii } from '../wzory/katalog';
 import { SzkielkoPreparatu } from '../wzory/Szkielko';
 import { ZywyWzor } from '../wzory/ZywyWzor';
 import './Start.css';
-
-/** Talia na Start: ta, w której ostatnio była nauka; na początku pierwszy rozdział z pytaniami. */
-function taliaNaStart(p: PostepFiszek): Talia | undefined {
-  return (p.ostatniaTalia ? taliaDoNauki(p) : TALIE_TEKSTU[0]) ?? taliaDoNauki(p);
-}
-
-/** Następna karta z tej talii, która ładnie mieści się na małej karcie. */
-function kartaNaStart(p: PostepFiszek, t: Talia): Karta | undefined {
-  const poId = new Map<string, Karta>(t.karty.map((k) => [k.id, k]));
-  const kolejka = kolejkaNauki(p, t.id, idsKart(t)).map((id) => poId.get(id)!);
-  const krotka = (k: Karta) => k.rodzaj === 'zdjecie' || (tekstHtml(k.przod).length <= 70 && tekstHtml(k.tyl).length <= 110);
-  return kolejka.find(krotka) ?? kolejka[0];
-}
 
 export function Start() {
   const { postep, ustawienia, rozpocznijRunde } = useStan();
@@ -46,14 +33,14 @@ export function Start() {
 
   // Karta na wierzchu nie zmienia się, dopóki jesteś na Starcie.
   const { talia, karta, druga } = useMemo(() => {
-    const t = taliaNaStart(postepFiszek);
+    const t = taliaDoNauki(postepFiszek);
     // Pod spodem rewers z innego rozdziału, w innej barwie niż ten na wierzchu.
-    const inne = TALIE_TEKSTU.filter((x) => x.id !== t?.id);
+    const inne = TALIE_TEKSTU.filter((x) => x.id !== t?.id && t && !taliePodspodem(t).includes(x.id));
     const kontrast = ['rozdz-9', 'rozdz-23'].map((id) => inne.find((x) => x.id === id)).find(Boolean);
     return { talia: t, karta: t && kartaNaStart(postepFiszek, t), druga: kontrast ?? inne[0] };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  const umiem = talia ? ileUmiem(postepFiszek, talia.id, idsKart(talia)) : 0;
+  const umiem = talia ? ileUmiem(postepFiszek, talia.karty) : 0;
   const bylaNauka = Object.keys(postepFiszek.talie).length > 0;
   const ilePytan = TALIE_TEKSTU.reduce((s, t) => s + t.karty.length, 0);
   const ileZdjec = TALIE_ZDJEC.reduce((s, t) => s + t.karty.length, 0);
@@ -129,7 +116,11 @@ export function Start() {
               {druga && (
                 <Rewers wzor={wzorTalii(druga)} barwa={barwaTalii(druga)} className="start__karta start__karta--1" />
               )}
-              <Rewers wzor={wzorKarty(talia, 'start')} barwa={barwaTalii(talia)} className="start__karta start__karta--2" />
+              <Rewers
+                wzor={wzorOzdobny(talia, 'start')}
+                barwa={barwaTalii(talia)}
+                className="start__karta start__karta--2"
+              />
               <div
                 className="start__karta start__karta--3"
                 role="button"
@@ -143,7 +134,7 @@ export function Start() {
                   }
                 }}
               >
-                <Fiszka karta={karta} talia={talia} odwrocona={odwrocona} onOdwroc={odwroc} maly />
+                <Fiszka karta={karta} odwrocona={odwrocona} onOdwroc={odwroc} maly />
               </div>
               <span className="ukryte" aria-live="polite">
                 {odwrocona && karta.rodzaj === 'tekst' ? `Odpowiedź: ${tekstHtml(karta.tyl)}` : ''}
@@ -155,7 +146,8 @@ export function Start() {
               To są fiszki.
             </h2>
             <p className="start__opis">
-              {ilePytan} pytań do kolokwiów i&nbsp;{ileZdjec} zdjęć preparatów. Każda karta ma własny wzór.
+              {ilePytan} {odmiana(ilePytan, 'pytanie', 'pytania', 'pytań')} z&nbsp;Junqueiry i&nbsp;{ileZdjec}{' '}
+              {odmiana(ileZdjec, 'zdjęcie', 'zdjęcia', 'zdjęć')} preparatów. Każda karta ma własny wzór.
             </p>
             <div className="start__akcje">
               {talia && (

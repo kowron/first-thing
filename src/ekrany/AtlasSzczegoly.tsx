@@ -103,7 +103,7 @@ function Szczegoly({ id }: { id: string }) {
 
         <section className="szczegoly__opis">
           <p className="szczegoly__zajecia">
-            Ćwiczenie {prep.zajecia}: {tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}
+            Ćwiczenie {prep.zajecia}: {sierotki(tytulZajec(prep.zajecia).toLocaleLowerCase('pl'))}
           </p>
           <h1 className={`szczegoly__nazwa szczegoly__nazwa--${dlugoscNazwy(prep.nazwa)}`}>{sierotki(prep.nazwa)}</h1>
           {prep.narzad && !powtarzaNazwe(prep.narzad, prep.nazwa) && (

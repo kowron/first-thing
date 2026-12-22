@@ -1,0 +1,74 @@
+/* ===== Talia na stole: rewers, tytuł, stan nauki ======================== */
+
+.talia {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  min-width: 0;
+  border-radius: var(--r-talia);
+  text-decoration: none;
+}
+
+.talia__wierzch {
+  transition: transform 260ms var(--krzywa);
+}
+
+/* Najgrubsza talia ma 16 px krawędzi. Tyle miejsca dostaje każda, więc tytuły w rzędzie stoją równo. */
+.talia--duza {
+  gap: 10px;
+}
+
+.talia--duza .talia__wierzch {
+  margin-bottom: 16px;
+}
+
+.talia:hover .talia__wierzch {
+  transform: translateY(-7px) rotate(-1.2deg);
+}
+
+.talia__tekst {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+
+.talia__tytul {
+  font-size: 1.1875rem;
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.stan-kart {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--lisc-2);
+}
+
+/* Ile kart czeka na powtórkę; ciemniejsza eozyna, bo tekst leży na zielonym stole. */
+.stan-kart__nie {
+  font-weight: 650;
+  color: #97093a;
+  white-space: nowrap;
+}
+
+/* Mała karta z podpisem obok: długie listy zostają przejrzyste. */
+.talia--wiersz {
+  grid-template-columns: var(--mala-karta, 104px) minmax(0, 1fr);
+  align-items: center;
+  align-content: center;
+  gap: 18px;
+}
+
+.talia--wiersz .rewers {
+  --r-talia: 12px;
+  --obrzeze: 5px;
+  --numer: 1.9rem;
+  --numer-as: 1.35rem;
+}
+
+.talia--wiersz .talia__tytul {
+  font-size: 1.125rem;
+}

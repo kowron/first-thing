@@ -1,56 +1,33 @@
 import { Link } from 'react-router';
 import { ZAJECIA } from '../dane/zajecia';
-import { kart, naglowekTalii, stanTalii } from '../fiszki/opis';
-import { ileUmiem, kartyDoPowtorki, type PostepFiszek } from '../fiszki/postep';
+import { naglowekTalii, stanTalii } from '../fiszki/opis';
 import { useFiszki } from '../fiszki/StanFiszek';
-import { idsKart, KOLOKWIA_Z_TALIAMI, taliaDoNauki, taliaZdjecZajec, TALIE_TEKSTU, type Talia } from '../fiszki/talie';
-import { Wachlarz, WierzchTalii } from '../komponenty/Karty';
-import { PasekKart } from '../komponenty/PasekKart';
+import { KOLOKWIA_Z_TALIAMI, POZOSTALE_ROZDZIALY, taliaDoNauki, taliaZdjecZajec, TALIE_TEKSTU } from '../fiszki/talie';
+import { Wachlarz } from '../komponenty/Karty';
+import { TaliaNaStole } from '../komponenty/TaliaNaStole';
 import { sierotki } from '../komponenty/typografia';
+import { odmiana } from '../logika/tekst';
+import { mniejRuchu } from '../wzory/Wzor';
 import './Fiszki.css';
 
-function TaliaNaStole({ talia, tytul, postep }: { talia: Talia; tytul: string; postep: PostepFiszek }) {
-  const ids = idsKart(talia);
-  const umiem = ileUmiem(postep, talia.id, ids);
-  const nie = kartyDoPowtorki(postep, talia.id, ids).length;
-  const zaczeta = Boolean(postep.talie[talia.id]);
-  return (
-    <Link to={`/fiszki/${talia.id}`} className="talia" data-kreci>
-      <WierzchTalii talia={talia} className="talia__wierzch" />
-      <span className="talia__tekst">
-        <span className="talia__tytul">
-          {talia.rodzaj === 'tekst' && <span className="ukryte">{talia.etykieta}: </span>}
-          {sierotki(tytul)}
-        </span>
-        {zaczeta && <PasekKart umiem={umiem} z={ids.length} />}
-        <span className="talia__stan">
-          {zaczeta ? (
-            umiem === ids.length ? (
-              `umiesz wszystkie ${ids.length}`
-            ) : (
-              <>
-                umiesz <span className="liczby">{umiem}</span> z&nbsp;<span className="liczby">{ids.length}</span>
-              </>
-            )
-          ) : (
-            kart(ids.length)
-          )}
-          {nie > 0 && (
-            <>
-              , <span className="talia__nie">do powtórki {nie}</span>
-            </>
-          )}
-        </span>
-      </span>
-    </Link>
-  );
+const CZESCI = [
+  { id: 'kolokwia', tekst: 'Kolokwia', jest: true },
+  { id: 'pozostale', tekst: 'Pozostałe', jest: POZOSTALE_ROZDZIALY.length > 0 },
+  { id: 'zdjecia', tekst: 'Zdjęcia', jest: true },
+].filter((c) => c.jest);
+
+/** Skok do części listy. Adres ma już swój #, więc przewijamy sami i przenosimy fokus na nagłówek. */
+function skocz(id: string) {
+  const naglowek = document.getElementById(`${id}-tytul`);
+  naglowek?.scrollIntoView({ behavior: mniejRuchu() ? 'auto' : 'smooth', block: 'start' });
+  naglowek?.focus({ preventScroll: true });
 }
 
 export function Fiszki() {
   const { postep } = useFiszki();
   const bylaNauka = Object.keys(postep.talie).length > 0;
+  const dalej = taliaDoNauki(postep);
   const ilePytan = TALIE_TEKSTU.reduce((s, t) => s + t.karty.length, 0);
-  const dalej = bylaNauka ? taliaDoNauki(postep) : (TALIE_TEKSTU[0] ?? taliaDoNauki(postep));
 
   return (
     <div className="fiszki strona">
@@ -76,57 +53,84 @@ export function Fiszki() {
         )}
       </header>
 
-      <section className="pytania" aria-labelledby="kolokwia-tytul">
-        <div className="fiszki__sekcja">
-          <h2 id="kolokwia-tytul" className="sekcja-tytul">
+      <nav className="skoki" aria-label="Części listy">
+        {CZESCI.map((c) => (
+          <button key={c.id} type="button" className="skoki__przycisk" onClick={() => skocz(c.id)}>
+            {c.tekst}
+          </button>
+        ))}
+      </nav>
+
+      <section className="fiszki__sekcja" aria-labelledby="kolokwia-tytul">
+        <div className="fiszki__naglowek">
+          <h2 id="kolokwia-tytul" className="sekcja-tytul" tabIndex={-1}>
             Pytania do kolokwiów
           </h2>
           <p className="wstep">
-            {ilePytan} pytań z&nbsp;Junqueiry. Każda karta ma z&nbsp;tyłu własny wzór, złożony z&nbsp;prawdziwego preparatu.
+            {ilePytan} {odmiana(ilePytan, 'pytanie', 'pytania', 'pytań')} z&nbsp;Junqueiry. Wybierz jeden rozdział albo weź
+            całe kolokwium naraz.
           </p>
         </div>
         <ol className="kolokwia">
-          {KOLOKWIA_Z_TALIAMI.map(({ kolokwium, talie }) => (
-            <li key={kolokwium.id} className="kolokwium" style={{ gridColumn: `span ${Math.max(1, talie.length)}` }}>
-              <h3 className="kolokwium__glowa">
-                <span className="kolokwium__nazwa">{sierotki(kolokwium.nazwa)}</span>
-                <span className="kolokwium__temat">{sierotki(kolokwium.temat)}</span>
-              </h3>
-              {talie.length > 0 ? (
+          {KOLOKWIA_Z_TALIAMI.map(({ kolokwium, rozdzialy, calosc }) => (
+            <li key={kolokwium.id} className={`kolokwium kolokwium--${Math.min(3, Math.max(1, rozdzialy.length))}`}>
+              <h3 className="kolokwium__nazwa">{sierotki(kolokwium.nazwa)}</h3>
+              <p className="kolokwium__temat">{sierotki(kolokwium.temat)}</p>
+              {rozdzialy.length > 0 ? (
                 <div className="kolokwium__talie">
-                  {talie.map((t) => (
-                    <TaliaNaStole key={t.id} talia={t} tytul={t.tytul} postep={postep} />
+                  {rozdzialy.map((t) => (
+                    <TaliaNaStole key={t.id} talia={t} tytul={t.tytul} skad={t.etykieta} postep={postep} />
                   ))}
                 </div>
               ) : (
-                <p className="kolokwium__brak">
-                  <span>Brak fiszek</span>
-                </p>
+                <p className="kolokwium__brak">Brak fiszek</p>
+              )}
+              {calosc && (
+                <Link to={`/fiszki/${calosc.id}`} className="kolokwium__calosc">
+                  <span>
+                    Całe naraz<span className="ukryte">, {kolokwium.nazwa}</span>
+                  </span>
+                </Link>
               )}
             </li>
           ))}
         </ol>
       </section>
 
-      <section className="zdjecia" aria-labelledby="zdjecia-tytul">
-        <div className="fiszki__sekcja">
-          <h2 id="zdjecia-tytul" className="sekcja-tytul">
+      {POZOSTALE_ROZDZIALY.length > 0 && (
+        <section className="fiszki__sekcja" aria-labelledby="pozostale-tytul">
+          <div className="fiszki__naglowek">
+            <h2 id="pozostale-tytul" className="sekcja-tytul" tabIndex={-1}>
+              Pozostałe rozdziały
+            </h2>
+            <p className="wstep">Jeszcze bez kolokwium, po kolei jak w&nbsp;podręczniku.</p>
+          </div>
+          <ol className="pozostale">
+            {POZOSTALE_ROZDZIALY.map((t) => (
+              <li key={t.id}>
+                <TaliaNaStole talia={t} tytul={t.tytul} skad={t.etykieta} postep={postep} />
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      <section className="fiszki__sekcja" aria-labelledby="zdjecia-tytul">
+        <div className="fiszki__naglowek">
+          <h2 id="zdjecia-tytul" className="sekcja-tytul" tabIndex={-1}>
             Zdjęcia preparatów
           </h2>
           <p className="wstep">Według ćwiczeń. Zdjęcie z&nbsp;przodu, nazwa i&nbsp;narząd z&nbsp;tyłu.</p>
         </div>
-        <ol className="zdjecia__talie">
+        <ol className="zdjecia">
           {ZAJECIA.map((z) => {
             const t = taliaZdjecZajec(z.nr);
             return (
-              <li key={z.nr}>
-                <span className="ukryte">Ćwiczenie {z.nr}: </span>
-                {t ? (
-                  <TaliaNaStole talia={t} tytul={z.tytul} postep={postep} />
-                ) : (
-                  <p className="kolokwium__brak">Brak zdjęć</p>
-                )}
-              </li>
+              t && (
+                <li key={z.nr}>
+                  <TaliaNaStole talia={t} tytul={z.tytul} skad={`Ćwiczenie ${z.nr}`} postep={postep} uklad="wiersz" />
+                </li>
+              )
             );
           })}
         </ol>

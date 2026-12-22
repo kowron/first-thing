@@ -333,6 +333,16 @@
   padding-left: 1.3em;
 }
 
+/* „Dalej” zawsze widać: gdy wyjaśnienie nie mieści się w oknie, przycisk trzyma się jego dołu. */
+.wyjasnienie__dol {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  margin-top: -14px;
+  padding: 14px 0 16px;
+  background: linear-gradient(rgb(255 255 255 / 0), #fff 14px);
+}
+
 .wyjasnienie__dol .przycisk {
   width: 100%;
 }
@@ -374,6 +384,22 @@
   .wyjasnienie__nazwa {
     margin: 2px 0 5px;
     font-size: 1.5rem;
+  }
+}
+
+/* Laptop 1366 × 768: w oknie przeglądarki zostaje ok. 640 px. */
+@media (max-height: 700px) and (min-width: 1100px) {
+  .gra__tytul {
+    font-size: 2rem;
+  }
+
+  .odpowiedzi {
+    gap: 5px;
+  }
+
+  .odpowiedz {
+    min-height: 47px;
+    padding-block: 4px;
   }
 }
 

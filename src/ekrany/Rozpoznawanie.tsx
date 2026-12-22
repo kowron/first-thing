@@ -45,8 +45,8 @@ export function Rozpoznawanie() {
       <header className="naglowek-strony">
         <h1 className="tytul-strony">Rozpoznawanie</h1>
         <p className="wstep">
-          Widzisz zdjęcie preparatu i&nbsp;nazywasz tkankę. Narząd pokaże się dopiero po odpowiedzi. Preparaty, które ci się
-          mylą, trafiają się częściej.
+          Widzisz zdjęcie preparatu i&nbsp;nazywasz tkankę. Narząd pokaże się dopiero po odpowiedzi. Mylone preparaty wracają
+          częściej.
         </p>
       </header>
 

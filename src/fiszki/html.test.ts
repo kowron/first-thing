@@ -19,7 +19,16 @@ describe('parser HTML kart', () => {
   });
 
   it('przyjmuje <br>, <br/>, <br /> i wielkie litery', () => {
-    expect(parsujHtml('a<br>b<BR/>c<br />d<B>e</B>')).toEqual(['a', { z: 'br' }, 'b', { z: 'br' }, 'c', { z: 'br' }, 'd', { z: 'b', dzieci: ['e'] }]);
+    expect(parsujHtml('a<br>b<BR/>c<br />d<B>e</B>')).toEqual([
+      'a',
+      { z: 'br' },
+      'b',
+      { z: 'br' },
+      'c',
+      { z: 'br' },
+      'd',
+      { z: 'b', dzieci: ['e'] },
+    ]);
   });
 
   it('inne znaczniki i znaczniki z atrybutami wychodzą jako tekst', () => {

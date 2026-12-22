@@ -151,7 +151,9 @@ export function uporzadkujPostep(postep: PostepFiszek, taliaKarty: (kartaId: str
 function oczyscTalie(surowa: unknown): PostepTalii | null {
   if (!surowa || typeof surowa !== 'object' || Array.isArray(surowa)) return null;
   const t = surowa as Record<string, unknown>;
-  const umiem = Array.isArray(t.umiem) ? [...new Set(t.umiem.filter((id): id is string => typeof id === 'string' && id !== ''))] : [];
+  const umiem = Array.isArray(t.umiem)
+    ? [...new Set(t.umiem.filter((id): id is string => typeof id === 'string' && id !== ''))]
+    : [];
   const wynik: PostepTalii = { umiem };
   const zUmiem = new Set(umiem);
   const nie = Array.isArray(t.nie)

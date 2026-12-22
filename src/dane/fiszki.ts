@@ -15,8 +15,8 @@
  * w KOLOKWIA (albo dodaj tam nowe kolokwium). Nic więcej nie trzeba zmieniać.
  *
  * Ile poziomów ma rozdział, wynika z danych: każdy kod poziomu, który występuje w kartach
- * talii, staje się jednym poziomem. Kod 1 to podsumowanie, kod 0 (brak pola) — rozdział
- * bez poziomów, pozostałe kody idą rosnąco i dostają numery „Poziom 1”, „Poziom 2”…
+ * talii, staje się jednym poziomem. Kody idą rosnąco, od ogółu do szczegółu; kod 0 (brak pola)
+ * to rozdział bez poziomów. Tytuły i opisy poziomów są w OPISY_POZIOMOW_TALII.
  */
 
 /** Karta tak, jak zapisuje ją plik wygenerowany: [klucz, rozdział, temat, pytanie, odpowiedź, poziom, kliniczna]. */
@@ -102,33 +102,173 @@ export const KOLOKWIA: Kolokwium[] = [
  */
 export const DAWNE_TALIE: Record<string, string> = { 'rozdz-2-3': 'kol-1' };
 
-/** Kod poziomu „podsumowanie” (zawsze pierwszy w rozdziale). */
-export const KOD_PODSUMOWANIA = 1;
 /** Kod karty bez poziomu (plik bez pola „poziom”). */
 export const KOD_BEZ_POZIOMU = 0;
 
-export type OpisPoziomu = { szansa?: string; opis?: string };
+/** Podpis poziomu na stronie rozdziału: tytuł (2–5 słów) i jedno zdanie, co w nim jest. */
+export type OpisPoziomu = { tytul: string; opis?: string };
 
-/** Podpis poziomu według kodu w danych. Brak wpisu = sam „Poziom N”. */
-export const OPISY_POZIOMOW: Record<number, OpisPoziomu> = {
-  1: { opis: 'Podsumowanie rozdziału zdanie po zdaniu i pojęcia na start' },
-  11: { szansa: 'największa szansa', opis: 'Kluczowe fakty, tabele, liczby i ramki kliniczne' },
-  12: { szansa: 'bardzo duża szansa', opis: 'Ważne fakty z tekstu i tabel' },
-  13: { szansa: 'duża szansa', opis: 'Fakty z tekstu' },
-  14: { szansa: 'średnia szansa', opis: 'Szczegóły z tekstu' },
-  15: { szansa: 'mniejsza szansa', opis: 'Drobniejsze szczegóły' },
-  16: { szansa: 'najmniejsza szansa', opis: 'Detale z rycin i przypisów' },
-  21: { szansa: 'liceum i Junqueira', opis: 'To, co było w liceum i jest w podręczniku — powtórka' },
-  22: { szansa: 'największa szansa', opis: 'Szczegóły spoza liceum' },
-  23: { szansa: 'duża szansa', opis: 'Szczegóły z tekstu' },
-  24: { szansa: 'mniejsza szansa', opis: 'Drobniejsze szczegóły' },
-  25: { szansa: 'najmniejsza szansa', opis: 'Detale z rycin i przypisów' },
-};
-
-/** Wyjątki dla pojedynczych talii (id talii → kod → podpis). */
+/** Tytuły i opisy poziomów, od ogółu do szczegółu (id talii → kod poziomu → podpis). Bez wpisu: sam „Poziom N”. */
 export const OPISY_POZIOMOW_TALII: Record<string, Record<number, OpisPoziomu>> = {
-  // Nabłonki mają tylko dwa poziomy szczegółów, więc drugi z nich jest ostatnim.
-  'rozdz-4': { 23: { szansa: 'mniejsza szansa', opis: 'Typy nabłonków, gruczoły i detale z rycin' } },
+  'rozdz-1': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Barwienia i mikroskopy', opis: 'Skąd biorą się kolory, jakie są rodzaje mikroskopów i jak nie dać się zmylić obrazowi.' },
+    3: { tytul: 'Szukanie konkretnej cząsteczki', opis: 'Metody specjalne i ich użycie w badaniach oraz przy rozpoznawaniu chorób.' },
+  },
+  'rozdz-2': {
+    1: { tytul: 'Komórka z lotu ptaka', opis: 'Z jakich części składa się komórka i do czego każda z nich służy.' },
+    2: { tytul: 'Budowa i wygląd części', opis: 'Jak zbudowane są błona, organella i cytoszkielet oraz jak je rozpoznać pod mikroskopem.' },
+    3: { tytul: 'Komórka w ruchu', opis: 'Jak komórka pobiera i wydziela substancje, odbiera sygnały, rozsyła białka i wytwarza energię.' },
+    4: { tytul: 'Kontrola, odnowa i choroby', opis: 'Jak komórka dba o swoje organella i co się dzieje, gdy to zawodzi.' },
+    5: { tytul: 'Cząsteczki i niuanse', opis: 'Drobne szczegóły błony, transportu pęcherzyków i cytoszkieletu.' },
+  },
+  'rozdz-3': {
+    1: { tytul: 'Jądro i życie komórki', opis: 'Co jest w jądrze, jak komórka dzieli się i jak umiera.' },
+    2: { tytul: 'Budowa jądra i kontrola podziału', opis: 'Jak upakowane jest DNA, co strzeże cyklu komórkowego i skąd biorą się błędy.' },
+    3: { tytul: 'Cząsteczki i szczegóły', opis: 'Białka sterujące cyklem, mitozą i apoptozą oraz drobne fakty.' },
+  },
+  'rozdz-4': {
+    1: { tytul: 'Czym jest nabłonek', opis: 'Co wyróżnia nabłonki, jakie są ich typy i gdzie je znaleźć, czym są gruczoły.' },
+    2: { tytul: 'Jak nabłonek jest zbudowany', opis: 'Błona podstawna, połączenia między komórkami, rzęski i budowa gruczołów.' },
+    3: { tytul: 'Nabłonek w pracy i w chorobie', opis: 'Transport, wydzielanie, odnowa i to, co dzieje się, gdy nabłonek zawodzi.' },
+    4: { tytul: 'Białka i drobne szczegóły', opis: 'Z jakich białek zbudowane są błona podstawna, połączenia i rzęski.' },
+  },
+  'rozdz-5': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Komórki i włókna z bliska', opis: 'Jak wyglądają poszczególne komórki i włókna i po czym je poznać.' },
+    3: { tytul: 'Macierz i rodzaje tkanki', opis: 'Z czego jest istota podstawowa, jak krąży płyn i czym różnią się tkanki łączne.' },
+    4: { tytul: 'Kolagen, gojenie i zapalenie', opis: 'Jak powstają i psują się włókna oraz jak tkanka łączna reaguje na uraz i alergen.' },
+    5: { tytul: 'Szczegóły i wyjątki', opis: 'Rzadsze typy kolagenu, budowa cząsteczek i dodatkowe fakty o komórkach.' },
+  },
+  'rozdz-6': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Magazynowanie, ciepło i otyłość', opis: 'Jak adipocyt gromadzi i oddaje tłuszcz, jak grzeje i co się dzieje przy nadmiarze.' },
+    3: { tytul: 'Szczegóły i rozwój', opis: 'Skąd biorą się adipocyty i co jeszcze o nich warto wiedzieć.' },
+  },
+  'rozdz-7': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Trzy chrząstki z bliska', opis: 'Jak wyglądają pod mikroskopem, jak rosną i dlaczego trudno się goją.' },
+    3: { tytul: 'Szczegóły i choroby', opis: 'Cząsteczki macierzy, odżywianie, hormony i zadania z pacjentem.' },
+  },
+  'rozdz-8': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Budowa kości i jej komórki', opis: 'Co widać w kości od okostnej po osteon i co składa się na jej macierz.' },
+    3: { tytul: 'Jak kość powstaje i się goi', opis: 'Od modelu w zarodku przez płytkę wzrostu do naprawy złamania.' },
+    4: { tytul: 'Stawy z bliska', opis: 'Jak zbudowane są połączenia kości i co się w nich psuje.' },
+    5: { tytul: 'Komórki, wapń i choroby', opis: 'Jak kość twardnieje i jest rozbierana, jak pilnuje wapnia i co temu szkodzi.' },
+    6: { tytul: 'Szczegóły i wyjątki', opis: 'Liczby, badania kości, nowotwory i rzadsze fakty.' },
+  },
+  'rozdz-9': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Neuron i impuls', opis: 'Jak zbudowany jest neuron, skąd bierze się impuls i jak przechodzi przez synapsę.' },
+    3: { tytul: 'Glej, mielina i nerwy', opis: 'Co robią komórki glejowe, dlaczego mielina przyspiesza impuls i jak zbudowany jest nerw.' },
+    4: { tytul: 'Mózg, rdzeń i ich osłony', opis: 'Jak ułożone są kora i rdzeń, co je chroni i jak goi się tkanka nerwowa.' },
+    5: { tytul: 'Neuroprzekaźniki i choroby', opis: 'Które cząsteczki pobudzają, a które hamują, i co psuje się w chorobach nerwów.' },
+    6: { tytul: 'Szczegóły i wyjątki', opis: 'Rozwój, metody barwienia i drobne cechy budowy.' },
+  },
+  'rozdz-10': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Jak kurczy się włókno szkieletowe', opis: 'Od nerwu przez wapń do przesuwania się filamentów.' },
+    3: { tytul: 'Typy włókien, serce i mięśnie gładkie', opis: 'Czym różnią się włókna szybkie i wolne oraz jak pracują pozostałe mięśnie.' },
+    4: { tytul: 'Białka, regulacja i choroby', opis: 'Co utrzymuje mięsień w porządku i co się dzieje, gdy tego zabraknie.' },
+    5: { tytul: 'Szczegóły i wyjątki', opis: 'Drobne fakty o sarkomerze, typach włókien i komórkach serca.' },
+  },
+  'rozdz-11': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Serce z bliska', opis: 'Warstwy ściany, zastawki i droga impulsu, który każe sercu się kurczyć.' },
+    3: { tytul: 'Naczynia odcinek po odcinku', opis: 'Jak zmienia się ściana od aorty przez włośniczki do żył i limfy.' },
+    4: { tytul: 'Kto steruje przepływem', opis: 'Rola śródbłonka, nerwów i czujników, drogi w mikrokrążeniu i powstawanie naczyń.' },
+    5: { tytul: 'Gdy serce i naczynia chorują', opis: 'Wady zastawek, zakrzepy, miażdżyca, nadciśnienie i obrzęk.' },
+    6: { tytul: 'Szczegóły i wyjątki', opis: 'Liczby, nietypowe miejsca i drobne różnice w budowie.' },
+  },
+  'rozdz-12': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Krwinki pod mikroskopem', opis: 'Jak wygląda każda krwinka w rozmazie i co ma w środku.' },
+    3: { tytul: 'Krew w działaniu', opis: 'Jak krwinki przenoszą gazy, wychodzą do tkanek, bronią przed zakażeniem i tamują krwawienie.' },
+    4: { tytul: 'Gdy krew choruje', opis: 'Niedokrwistość, kłopoty neutrofili i płytek, alergie i nowotwory limfocytów.' },
+    5: { tytul: 'Liczby i szczegóły', opis: 'Ile czego jest, jak długo żyje i z jakich białek się składa.' },
+  },
+  'rozdz-13': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Dojrzewanie krok po kroku', opis: 'Jak zmieniają się komórki szpiku i po czym poznać kolejne stadia.' },
+    3: { tytul: 'Regulacja, zapasy i choroby', opis: 'Co przyspiesza produkcję krwinek, gdzie czekają w rezerwie i co się może popsuć.' },
+    4: { tytul: 'Szczegóły i wyjątki', opis: 'Interleukiny, liczby i drobne cechy komórek szpiku.' },
+  },
+  'rozdz-14': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Narządy limfatyczne pod mikroskopem', opis: 'Z jakich części składają się grasica, MALT, węzeł i śledziona i jak je odróżnić.' },
+    3: { tytul: 'Rozpoznać i zniszczyć', opis: 'Jak limfocyty dojrzewają, widzą antygen i co wtedy robią.' },
+    4: { tytul: 'Odporność w działaniu i w chorobie', opis: 'Szczegóły selekcji i pracy narządów oraz skutki, gdy obrona zawodzi.' },
+    5: { tytul: 'Cytokiny i białka obronne', opis: 'Które cząsteczki przekazują sygnały i które niszczą drobnoustroje.' },
+    6: { tytul: 'Szczegóły budowy', opis: 'Drobne cechy grasicy, migdałków, węzłów i śledziony.' },
+  },
+  'rozdz-15': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Ściana od przełyku do odbytu', opis: 'Jak zmieniają się warstwy, gruczoły i fałdy w kolejnych odcinkach.' },
+    3: { tytul: 'Jama ustna i zęby', opis: 'Brodawki, smak oraz to, z czego zbudowany jest ząb i co go trzyma.' },
+    4: { tytul: 'Trawienie, wchłanianie i ochrona', opis: 'Jak powstaje kwas, jak hormony sterują sokami i jak składniki trafiają do krwi i chłonki.' },
+    5: { tytul: 'Choroby przewodu pokarmowego', opis: 'Od próchnicy i zgagi po wrzody, celiakię i raka jelita grubego.' },
+    6: { tytul: 'Jak powstaje ząb', opis: 'Kto wytwarza szkliwo, zębinę i cement oraz co z tego widać w dorosłym zębie.' },
+    7: { tytul: 'Szczegóły i wyjątki', opis: 'Rzadsze hormony jelitowe, czas życia komórek i drobne cechy budowy.' },
+  },
+  'rozdz-16': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Budowa z bliska', opis: 'Przewody ślinianek i trzustki, wnętrze płacika wątroby i drogi żółci.' },
+    3: { tytul: 'Narządy w pracy', opis: 'Jak powstają ślina, sok trzustkowy i żółć oraz co wątroba robi dla krwi.' },
+    4: { tytul: 'Choroby i szczegóły', opis: 'Zapalenie trzustki, żółtaczka, marskość, kamienie i drobne cechy budowy.' },
+  },
+  'rozdz-17': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Od nosa do tchawicy', opis: 'Jak zbudowane są nos, narząd węchu, krtań i tchawica.' },
+    3: { tytul: 'Płuco od oskrzeli do pęcherzyków', opis: 'Jak zmienia się ściana dróg oddechowych i jak pracują pęcherzyki.' },
+    4: { tytul: 'Choroby układu oddechowego', opis: 'Od zapalenia zatok i astmy po rozedmę, odmę i raka płuca.' },
+    5: { tytul: 'Szczegóły i wyjątki', opis: 'Liczby, białka ochronne i drobne cechy budowy.' },
+  },
+  'rozdz-18': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Naskórek i skóra właściwa z bliska', opis: 'Jak dojrzewa komórka naskórka, skąd bierze się kolor i co leży pod spodem.' },
+    3: { tytul: 'Receptory, włosy i gruczoły', opis: 'Jak skóra czuje oraz jak rosną włosy i paznokcie i powstają łój i pot.' },
+    4: { tytul: 'Gojenie i choroby skóry', opis: 'Jak zamyka się rana i skąd biorą się pęcherze, łuszczyca, trądzik i nowotwory.' },
+    5: { tytul: 'Szczegóły i wyjątki', opis: 'Melanosomy, rodzaje keratyny i nietypowe miejsca na skórze.' },
+  },
+  'rozdz-19': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Budowa nefronu i dróg moczowych', opis: 'Naczynia, filtr, kolejne kanaliki i nabłonek, który trzyma mocz.' },
+    3: { tytul: 'Jak nerka robi mocz', opis: 'Filtracja, odzyskiwanie, zagęszczanie oraz pilnowanie ciśnienia krwi.' },
+    4: { tytul: 'Choroby nerek i dróg moczowych', opis: 'Co się dzieje, gdy zawodzi filtr, powstają kamienie lub wdaje się zakażenie.' },
+    5: { tytul: 'Szczegóły i wyjątki', opis: 'Liczby, nietypowe komórki i drobne cechy widoczne w preparacie.' },
+  },
+  'rozdz-20': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Przysadka i podwzgórze', opis: 'Jak hormony krążą i działają oraz jak mózg steruje przysadką.' },
+    3: { tytul: 'Nadnercza i wyspy trzustkowe', opis: 'Budowa kory, rdzenia i wysp oraz działanie ich hormonów.' },
+    4: { tytul: 'Tarczyca, przytarczyce i szyszynka', opis: 'Jak powstają hormony tarczycy, kto pilnuje wapnia i co wydzielamy nocą.' },
+    5: { tytul: 'Choroby gruczołów', opis: 'Co się dzieje, gdy hormonu jest za dużo albo za mało.' },
+    6: { tytul: 'Szczegóły i wyjątki', opis: 'Rozwój gruczołów, rzadsze hormony i drobne cechy komórek.' },
+  },
+  'rozdz-21': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Jądro z bliska', opis: 'Kolejne stadia plemnika, komórki Sertolego i Leydiga oraz hormony, które nimi kierują.' },
+    3: { tytul: 'Drogi, gruczoły i prącie', opis: 'Jak plemnik dojrzewa, co dodają gruczoły i jak dochodzi do wzwodu.' },
+    4: { tytul: 'Hormony i choroby', opis: 'Jak steruje testosteron, po co jest bariera krew–jądro i skąd biorą się zaburzenia.' },
+    5: { tytul: 'Szczegóły i wyjątki', opis: 'Czasy, liczby i drobne cechy komórek i przewodów.' },
+  },
+  'rozdz-22': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Jajnik i owulacja', opis: 'Jak rośnie pęcherzyk, co wywołuje owulację i co po niej zostaje.' },
+    3: { tytul: 'Jajowód, macica i pochwa w cyklu', opis: 'Budowa dróg rodnych i zmiany, które co miesiąc wywołują hormony.' },
+    4: { tytul: 'Zapłodnienie, ciąża i karmienie', opis: 'Jak plemnik wnika do oocytu, jak powstaje łożysko i skąd bierze się mleko.' },
+    5: { tytul: 'Zaburzenia i choroby', opis: 'Torbiele, endometrioza, ciąża ektopowa, nowotwory i zmiany po menopauzie.' },
+    6: { tytul: 'Szczegóły i wyjątki', opis: 'Rozwój jajnika, drobne cechy komórek, liczby i czasy.' },
+  },
+  'rozdz-23': {
+    1: { tytul: 'Podsumowanie', opis: 'Najważniejsze fakty z podsumowania rozdziału i pojęcia na start.' },
+    2: { tytul: 'Oko od przodu do tyłu', opis: 'Warstwy rogówki, tęczówka, soczewka i kolejne piętra siatkówki.' },
+    3: { tytul: 'Ucho od małżowiny do ślimaka', opis: 'Jak dźwięk wędruje w głąb i gdzie leżą czujniki słuchu i równowagi.' },
+    4: { tytul: 'Jak powstaje sygnał', opis: 'Co dzieje się w pręciku, czopku i komórce włoskowatej, zanim informacja trafi do mózgu.' },
+    5: { tytul: 'Choroby i ochrona oka', opis: 'Powieki i łzy, wady wzroku, jaskra, zaćma, niedosłuch i zawroty głowy.' },
+    6: { tytul: 'Szczegóły i wyjątki', opis: 'Rozwój oka i ucha oraz rzadziej wspominane komórki i warstwy.' },
+  },
 };
 
 /** Temat, który zawsze liczy się jako karta kliniczna (pliki bez pola „kliniczna”). */

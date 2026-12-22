@@ -1,9 +1,9 @@
 /* ===== Fiszki: wszystkie talie na jednym stole ========================== */
 
 .fiszki {
+  --szerokosc: 1480px;
   display: grid;
   gap: 72px;
-  --kolumny: 5;
 }
 
 .fiszki__glowa {
@@ -22,19 +22,6 @@
   font-size: clamp(4rem, 1.2rem + 8.4vw, 8.6rem);
   line-height: 0.86;
   letter-spacing: -0.05em;
-}
-
-.fiszki__sekcja {
-  display: grid;
-  gap: 10px;
-}
-
-.fiszki__sekcja .sekcja-tytul {
-  font-size: clamp(2.1rem, 1.5rem + 2.1vw, 3.4rem);
-}
-
-.fiszki__sekcja .wstep {
-  max-width: 44rem;
 }
 
 .ostatnia {
@@ -63,45 +50,110 @@
 }
 
 .fiszki__wachlarz {
+  container-type: inline-size;
   display: block;
   border-radius: 40px;
 }
 
-/* --- Kolokwia --- */
+/* Siedem kart w wachlarzu zajmuje 3,5 szerokości karty (po najechaniu 3,8); mogą wejść na margines strony. */
+.fiszki__wachlarz .wachlarz {
+  --w: min(232px, calc((100cqi + 1.5 * var(--margines)) / 3.8));
+}
 
-.kolokwia {
+/* --- Skoki do części listy --- */
+
+.skoki {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: -26px;
+}
+
+.skoki__przycisk {
+  min-height: 46px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--r);
+  background: rgb(255 255 255 / 0.5);
+  font-weight: 650;
+  transition: background-color var(--ruch) var(--krzywa);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.skoki__przycisk:hover {
+  background: var(--biel);
+}
+
+.fiszki__sekcja {
+  display: grid;
+  gap: 36px;
+}
+
+.fiszki__naglowek {
+  display: grid;
+  gap: 10px;
+}
+
+.fiszki__naglowek .sekcja-tytul {
+  width: fit-content;
+  border-radius: 8px;
+  font-size: clamp(2.1rem, 1.5rem + 2.1vw, 3.4rem);
+}
+
+.fiszki__naglowek .wstep {
+  max-width: 46rem;
+}
+
+/* --- Kolokwia i pozostałe rozdziały: jedna siatka, ta sama wielkość kart --- */
+
+.kolokwia,
+.pozostale {
+  --kolumny: 7;
   display: grid;
   grid-template-columns: repeat(var(--kolumny), minmax(0, 1fr));
-  gap: 60px var(--odstep);
+  gap: 52px 22px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.kolokwium {
-  display: grid;
-  align-content: start;
-  gap: 18px;
-  min-width: 0;
+.kolokwia .rewers,
+.pozostale .rewers {
+  --numer: 2.6rem;
+  --obrzeze: 7px;
 }
 
-.kolokwium__glowa {
+.kolokwia .talia__tytul,
+.pozostale .talia__tytul {
+  font-size: 1.0625rem;
+}
+
+/* Kreska spina rozdziały jednego kolokwium. */
+.kolokwium {
+  position: relative;
   display: grid;
-  gap: 5px;
+  align-content: start;
+  gap: 4px;
+  min-width: 0;
   padding-top: 14px;
   border-top: 3px solid var(--lisc);
+}
+
+.kolokwium--2 {
+  grid-column: span 2;
+}
+
+.kolokwium--3 {
+  grid-column: span 3;
 }
 
 .kolokwium__nazwa {
   font-size: 1.5rem;
   line-height: 1.05;
+  white-space: nowrap;
 }
 
 .kolokwium__temat {
-  font-size: 1rem;
-  font-weight: 400;
-  font-variation-settings: normal;
-  letter-spacing: 0;
   line-height: 1.3;
   color: var(--lisc-2);
 }
@@ -110,7 +162,29 @@
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: minmax(0, 1fr);
-  gap: var(--odstep);
+  gap: 22px;
+  margin-top: 14px;
+}
+
+/* Nauka wszystkich rozdziałów kolokwium naraz. */
+.kolokwium__calosc {
+  position: absolute;
+  right: 0;
+  top: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: var(--r);
+  background: var(--biel);
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color var(--ruch) var(--krzywa);
+}
+
+.kolokwium__calosc:hover {
+  background: #f1fbf3;
 }
 
 /* Puste miejsce na stole: tu talii jeszcze nie ma. */
@@ -118,72 +192,32 @@
   display: grid;
   place-items: center;
   aspect-ratio: 5 / 7;
+  margin-top: 14px;
   border-radius: var(--r-talia);
   background: rgb(255 255 255 / 0.28);
   color: var(--lisc-2);
   font-weight: 650;
 }
 
-.talia {
-  display: grid;
-  align-content: start;
-  gap: 16px;
-  min-width: 0;
-  border-radius: var(--r-talia);
-  text-decoration: none;
-}
-
-.talia__wierzch {
-  transition: transform 260ms var(--krzywa);
-}
-
-.talia:hover .talia__wierzch {
-  transform: translateY(-7px) rotate(-1.2deg);
-}
-
-.talia__tekst {
-  display: grid;
-  gap: 8px;
-}
-
-.talia__tytul {
-  font-size: 1.1875rem;
-  font-weight: 750;
-  letter-spacing: -0.015em;
-  line-height: 1.2;
-  text-wrap: balance;
-}
-
-.talia__stan {
-  font-size: 0.9375rem;
-  color: var(--lisc-2);
-}
-
 /* --- Talie zdjęć: asy --- */
 
-.zdjecia,
-.pytania {
-  display: grid;
-  gap: 36px;
-}
-
-.zdjecia__talie {
+.zdjecia {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 44px var(--odstep);
+  gap: 36px var(--odstep);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.zdjecia .talia {
-  grid-template-columns: minmax(0, 46%) minmax(0, 1fr);
-  align-items: center;
-}
+@media (max-width: 1299px) {
+  .kolokwia,
+  .pozostale {
+    --kolumny: 5;
+  }
 
-@media (max-width: 1239px) {
-  .fiszki {
-    --kolumny: 4;
+  .zdjecia {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -192,54 +226,41 @@
     gap: 56px;
   }
 
-  .fiszki__glowa {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .zdjecia__talie {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .skoki {
+    margin-bottom: -10px;
   }
 }
 
 @media (max-width: 899px) {
-  .fiszki {
-    --kolumny: 2;
+  .kolokwia,
+  .pozostale {
+    --kolumny: 4;
   }
 
-  .kolokwium {
-    grid-column: span 2 !important;
-  }
-
-  .kolokwium:has(.talia:only-child),
-  .kolokwium:has(.kolokwium__brak) {
-    grid-column: span 1 !important;
-  }
-
-  .kolokwium__talie {
-    grid-auto-flow: row;
+  .zdjecia {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 36px;
-  }
-
-  .kolokwium__talie:has(.talia:only-child) {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
 
+/* Telefon: trzy małe karty w rzędzie, więc wszystkie rozdziały widać w kilku ruchach kciuka. */
 @media (max-width: 719px) {
   .fiszki {
-    gap: 44px;
+    gap: 40px;
   }
 
   .fiszki__glowa {
+    grid-template-columns: minmax(0, 1fr);
     gap: 4px;
+  }
+
+  .fiszki__wachlarz .wachlarz {
+    --w: 148px;
   }
 
   .fiszki__wstep {
     display: contents;
   }
 
-  /* Telefon: tytuł, wachlarz, a pod nim ostatnia talia z przyciskiem. */
   .fiszki .tytul-strony {
     order: 1;
     font-size: 5rem;
@@ -258,45 +279,83 @@
     width: 100%;
   }
 
-  .kolokwia {
-    gap: 40px var(--odstep);
+  .skoki {
+    gap: 6px;
+    margin-bottom: 0;
+  }
+
+  .skoki__przycisk {
+    flex: 1 1 0;
+    padding: 0 10px;
+  }
+
+  .fiszki__sekcja {
+    gap: 24px;
+  }
+
+  .kolokwia,
+  .pozostale,
+  .zdjecia {
+    --kolumny: 3;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px 12px;
+  }
+
+  .fiszki .talia {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 9px;
+  }
+
+  .fiszki .talia--duza {
+    gap: 5px;
+  }
+
+  .fiszki .rewers {
+    --r-talia: 11px;
+    --numer: 1.75rem;
+    --numer-as: 1.3rem;
+    --obrzeze: 5px;
+  }
+
+  .fiszki .talia__tekst {
+    gap: 5px;
+  }
+
+  .fiszki .talia__tytul {
+    font-size: 0.9375rem;
+    line-height: 1.18;
+    hyphens: auto;
+  }
+
+  .fiszki .stan-kart {
+    font-size: 0.8125rem;
+    line-height: 1.35;
   }
 
   .kolokwium {
-    gap: 14px;
+    gap: 0;
+    padding-top: 10px;
   }
 
   .kolokwium__nazwa {
-    font-size: 1.3rem;
-  }
-
-  .kolokwium__temat {
-    min-height: 2.6em;
-    font-size: 0.9375rem;
-  }
-
-  .rewers {
-    --numer: 2.7rem;
-    --obrzeze: 7px;
-  }
-
-  .talia {
-    gap: 12px;
-  }
-
-  .talia__tytul {
     font-size: 1.0625rem;
   }
 
-  .zdjecia__talie {
-    gap: 28px var(--odstep);
+  /* Temat powtarza tytuły talii pod spodem, a tu liczy się każdy wiersz. */
+  .kolokwium__temat {
+    display: none;
   }
 
-  .zdjecia .talia {
-    grid-template-columns: minmax(0, 1fr);
+  .kolokwium__talie {
+    gap: 12px;
+    margin-top: 10px;
   }
 
-  .as {
-    --numer-as: 1.6rem;
+  .kolokwium__calosc {
+    position: static;
+    min-height: 44px;
+    margin-top: 12px;
+    font-size: 0.9375rem;
   }
 }

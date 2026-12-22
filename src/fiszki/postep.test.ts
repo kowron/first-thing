@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  czyZaczeta,
   KLUCZ_FISZEK,
   ileUmiem,
   kartyDoPowtorki,
@@ -7,49 +8,44 @@ import {
   oznaczKarte,
   pustyPostepFiszek,
   umianeKarty,
+  uporzadkujPostep,
   wczytajPostepFiszek,
   wyzerujTalie,
   zapiszPostepFiszek,
+  type PostepFiszek,
 } from './postep';
 
 const pamiec = (wartosc: string | null) => ({ getItem: () => wartosc });
-const KARTY = ['a', 'b', 'c', 'd'];
+const k = (id: string, taliaId = 't1') => ({ id, taliaId });
+const KARTY = [k('a'), k('b'), k('c'), k('d')];
+const ids = (karty: { id: string }[]) => karty.map((x) => x.id);
 
 describe('oznaczanie kart', () => {
   it('„umiem” dodaje kartę raz, „jeszcze nie” ją usuwa', () => {
     let p = pustyPostepFiszek();
-    p = oznaczKarte(p, 't1', 'a', true, 10);
-    p = oznaczKarte(p, 't1', 'a', true, 11);
-    p = oznaczKarte(p, 't1', 'b', true, 12);
+    p = oznaczKarte(p, k('a'), true, undefined, 10);
+    p = oznaczKarte(p, k('a'), true, undefined, 11);
+    p = oznaczKarte(p, k('b'), true, undefined, 12);
     expect(p.talie.t1).toEqual({ umiem: ['a', 'b'], ostatnio: 12 });
-    p = oznaczKarte(p, 't1', 'a', false, 13);
+    p = oznaczKarte(p, k('a'), false, undefined, 13);
     expect(p.talie.t1).toEqual({ umiem: ['b'], nie: ['a'], ostatnio: 13 });
     expect(p.ostatniaTalia).toBe('t1');
   });
 
   it('„jeszcze nie” trafia do powtórki, „umiem” ją z niej zdejmuje', () => {
     let p = pustyPostepFiszek();
-    p = oznaczKarte(p, 't1', 'a', false);
-    p = oznaczKarte(p, 't1', 'c', false);
-    p = oznaczKarte(p, 't1', 'a', false);
-    expect(kartyDoPowtorki(p, 't1', KARTY)).toEqual(['a', 'c']);
-    p = oznaczKarte(p, 't1', 'a', true);
-    expect(kartyDoPowtorki(p, 't1', KARTY)).toEqual(['c']);
-    p = oznaczKarte(p, 't1', 'c', true);
+    for (const id of ['a', 'c', 'a']) p = oznaczKarte(p, k(id), false);
+    expect(ids(kartyDoPowtorki(p, KARTY))).toEqual(['a', 'c']);
+    p = oznaczKarte(p, k('a'), true);
+    expect(ids(kartyDoPowtorki(p, KARTY))).toEqual(['c']);
+    p = oznaczKarte(p, k('c'), true);
     expect(p.talie.t1.nie).toBeUndefined();
-  });
-
-  it('powtórka pomija karty usunięte z talii', () => {
-    let p = pustyPostepFiszek();
-    for (const id of ['b', 'usunieta']) p = oznaczKarte(p, 't1', id, false);
-    expect(kartyDoPowtorki(p, 't1', KARTY)).toEqual(['b']);
-    expect(kartyDoPowtorki(p, 'nieznana', KARTY)).toEqual([]);
   });
 
   it('nie zmienia poprzedniego obiektu i nie miesza talii', () => {
     const przed = pustyPostepFiszek();
-    const po = oznaczKarte(przed, 't1', 'a', true);
-    const inna = oznaczKarte(po, 't2', 'a', true);
+    const po = oznaczKarte(przed, k('a'), true);
+    const inna = oznaczKarte(po, k('a', 't2'), true);
     expect(przed.talie).toEqual({});
     expect(po.talie.t2).toBeUndefined();
     expect(inna.talie.t1.umiem).toEqual(['a']);
@@ -57,44 +53,91 @@ describe('oznaczanie kart', () => {
     expect(inna.ostatniaTalia).toBe('t2');
   });
 
-  it('liczy tylko karty, które są jeszcze w talii', () => {
+  it('w nauce całego kolokwium karta zapisuje się w swoim rozdziale, a „Ucz się dalej” pamięta kolokwium', () => {
     let p = pustyPostepFiszek();
-    for (const id of ['a', 'c', 'usunieta']) p = oznaczKarte(p, 't1', id, true);
-    expect(umianeKarty(p, 't1', KARTY)).toEqual(['a', 'c']);
-    expect(ileUmiem(p, 't1', KARTY)).toBe(2);
-    expect(ileUmiem(p, 'nieznana', KARTY)).toBe(0);
+    p = oznaczKarte(p, k('a', 'rozdz-5'), true, 'kol-3');
+    p = oznaczKarte(p, k('x', 'rozdz-6'), false, 'kol-3');
+    expect(p.talie['rozdz-5'].umiem).toEqual(['a']);
+    expect(p.talie['rozdz-6'].nie).toEqual(['x']);
+    expect(p.talie['kol-3']).toBeUndefined();
+    expect(p.ostatniaTalia).toBe('kol-3');
+  });
+
+  it('liczy tylko podane karty, także z kilku talii naraz', () => {
+    let p = pustyPostepFiszek();
+    for (const id of ['a', 'c', 'usunieta']) p = oznaczKarte(p, k(id), true);
+    p = oznaczKarte(p, k('x', 't2'), true);
+    expect(ids(umianeKarty(p, KARTY))).toEqual(['a', 'c']);
+    expect(ileUmiem(p, [...KARTY, k('x', 't2'), k('y', 't2')])).toBe(3);
+    expect(ileUmiem(p, [k('a', 'nieznana')])).toBe(0);
+    expect(czyZaczeta(p, [k('y', 't2')])).toBe(true);
+    expect(czyZaczeta(p, [k('a', 'nieznana')])).toBe(false);
   });
 });
 
 describe('kolejka nauki', () => {
-  it('zawiera karty, których jeszcze nie umiesz, w kolejności talii', () => {
+  it('zawiera karty, których jeszcze nie umiesz, w kolejności listy', () => {
     let p = pustyPostepFiszek();
-    p = oznaczKarte(p, 't1', 'b', true);
-    p = oznaczKarte(p, 't1', 'd', true);
-    expect(kolejkaNauki(p, 't1', KARTY)).toEqual(['a', 'c']);
+    p = oznaczKarte(p, k('b'), true);
+    p = oznaczKarte(p, k('d'), true);
+    expect(ids(kolejkaNauki(p, KARTY))).toEqual(['a', 'c']);
   });
 
-  it('gdy umiesz wszystko, zwraca całą talię do powtórki', () => {
+  it('gdy umiesz wszystko, zwraca całą listę do powtórki', () => {
     let p = pustyPostepFiszek();
-    for (const id of KARTY) p = oznaczKarte(p, 't1', id, true);
-    expect(kolejkaNauki(p, 't1', KARTY)).toEqual(KARTY);
+    for (const x of KARTY) p = oznaczKarte(p, x, true);
+    expect(kolejkaNauki(p, KARTY)).toEqual(KARTY);
   });
 
   it('pusta talia daje pustą kolejkę', () => {
-    expect(kolejkaNauki(pustyPostepFiszek(), 't1', [])).toEqual([]);
+    expect(kolejkaNauki(pustyPostepFiszek(), [])).toEqual([]);
   });
 });
 
-describe('zerowanie talii', () => {
-  it('usuwa postęp tylko jednej talii', () => {
+describe('zerowanie', () => {
+  it('usuwa postęp tylko podanych talii', () => {
     let p = pustyPostepFiszek();
-    p = oznaczKarte(p, 't1', 'a', true);
-    p = oznaczKarte(p, 't2', 'b', true);
-    const po = wyzerujTalie(p, 't2');
-    expect(po.talie.t2).toBeUndefined();
-    expect(po.talie.t1.umiem).toEqual(['a']);
+    for (const t of ['t1', 't2', 't3']) p = oznaczKarte(p, k('a', t), true, 'kol-1');
+    const po = wyzerujTalie(p, ['kol-1', 't1', 't2']);
+    expect(Object.keys(po.talie)).toEqual(['t3']);
     expect(po.ostatniaTalia).toBeUndefined();
-    expect(p.talie.t2.umiem).toEqual(['b']);
+    expect(Object.keys(p.talie)).toHaveLength(3);
+  });
+});
+
+describe('zmiana podziału na talie', () => {
+  const gdzie = (id: string) => ({ a: 'rozdz-2', b: 'rozdz-2', c: 'rozdz-3', d: 'rozdz-3' })[id];
+
+  it('karty zabierają zaznaczenia do swoich nowych talii', () => {
+    const stary: PostepFiszek = {
+      wersja: 1,
+      ostatniaTalia: 'rozdz-2-3',
+      talie: { 'rozdz-2-3': { umiem: ['c', 'a'], nie: ['d'], ostatnio: 7 }, 'rozdz-4': { umiem: ['z'], ostatnio: 5 } },
+    };
+    expect(uporzadkujPostep(stary, gdzie)).toEqual({
+      wersja: 1,
+      ostatniaTalia: 'rozdz-2-3',
+      talie: {
+        'rozdz-2': { umiem: ['a'], ostatnio: 7 },
+        'rozdz-3': { umiem: ['c'], nie: ['d'], ostatnio: 7 },
+        'rozdz-4': { umiem: ['z'], ostatnio: 5 },
+      },
+    });
+  });
+
+  it('gdy ta sama karta jest w dwóch miejscach, liczy się późniejsze zaznaczenie', () => {
+    const p: PostepFiszek = {
+      wersja: 1,
+      talie: { 'rozdz-2': { umiem: [], nie: ['a'], ostatnio: 9 }, 'rozdz-2-3': { umiem: ['a', 'b'], ostatnio: 3 } },
+    };
+    expect(uporzadkujPostep(p, gdzie).talie).toEqual({ 'rozdz-2': { umiem: ['b'], nie: ['a'], ostatnio: 9 } });
+  });
+
+  it('nieznane karty zostają na miejscu, a uporządkowany postęp się nie zmienia', () => {
+    const p: PostepFiszek = { wersja: 1, talie: { 'rozdz-2-3': { umiem: ['a', 'dawna'] } } };
+    const po = uporzadkujPostep(p, gdzie);
+    expect(po.talie).toEqual({ 'rozdz-2': { umiem: ['a'] }, 'rozdz-2-3': { umiem: ['dawna'] } });
+    expect(uporzadkujPostep(po, gdzie)).toBe(po);
   });
 });
 
@@ -136,8 +179,8 @@ describe('odczyt i zapis', () => {
 
   it('odczytuje to, co zapisano', () => {
     let zapisane = '';
-    let p = oznaczKarte(pustyPostepFiszek(), 'preparaty-3', 'grasica/1.jpg', true, 123);
-    p = oznaczKarte(p, 'preparaty-3', 'grasica/2.jpg', false, 124);
+    let p = oznaczKarte(pustyPostepFiszek(), k('grasica/1.jpg', 'preparaty-3'), true, undefined, 123);
+    p = oznaczKarte(p, k('grasica/2.jpg', 'preparaty-3'), false, undefined, 124);
     expect(p.talie['preparaty-3'].nie).toEqual(['grasica/2.jpg']);
     const ok = zapiszPostepFiszek(
       {

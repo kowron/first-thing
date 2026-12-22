@@ -107,7 +107,7 @@
   --w: 232px;
   position: relative;
   display: block;
-  height: 452px;
+  height: calc(var(--w) * 1.95);
 }
 
 .wachlarz__karta {
@@ -115,7 +115,7 @@
   --obrzeze: 10px;
   position: absolute;
   left: calc(50% - var(--w) / 2);
-  top: 46px;
+  top: calc(var(--w) * 0.2);
   width: var(--w);
   transform: rotate(calc(var(--i) * 9.4deg));
   transform-origin: 50% 196%;
@@ -129,13 +129,11 @@ a:hover > .wachlarz .wachlarz__karta {
 @media (max-width: 719px) {
   .wachlarz {
     --w: 148px;
-    height: 286px;
     overflow-x: clip;
   }
 
   .wachlarz__karta {
     --r-talia: 13px;
     --obrzeze: 7px;
-    top: 26px;
   }
 }

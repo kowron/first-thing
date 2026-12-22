@@ -5,6 +5,8 @@
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
+  /* Karty odlatujące na stos i wachlarz nie poszerzają strony. */
+  overflow-x: clip;
 }
 
 .nauka-pasek {
@@ -47,6 +49,10 @@
   font-weight: 650;
   white-space: nowrap;
   text-overflow: ellipsis;
+}
+
+.nauka-pasek__krotki {
+  display: none;
 }
 
 .nauka-pasek__licznik {
@@ -233,6 +239,10 @@
   background: #0b683a;
 }
 
+.nauka__umiem .klawisz {
+  background: rgb(0 0 0 / 0.18);
+}
+
 .nauka__stan {
   grid-column: 1 / -1;
   grid-row: 4;
@@ -289,6 +299,7 @@
 
 .koniec-sesji {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 40px;
   padding-top: 48px;
 }
@@ -303,17 +314,22 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 }
 
+.koniec-sesji .wachlarz {
+  --w: min(208px, 14.6vw);
+}
+
 .koniec-sesji__tekst {
   display: grid;
   gap: 28px;
 }
 
-@media (max-width: 1159px) {
+@media (max-width: 719px) {
   .koniec-sesji__gora--wachlarz {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .koniec-sesji .wachlarz {
+    --w: 148px;
     order: -1;
     margin-inline: calc(var(--margines) * -1);
   }
@@ -336,10 +352,13 @@
   color: var(--lisc-2);
 }
 
+/* Mała talia dostaje większe karty: kolumn jest najwyżej tyle, ile kart, a karta ma do 250 px. */
 .koniec-sesji__klatki {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: calc(var(--ile) * 270px);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -437,6 +456,14 @@
     font-size: 0.9375rem;
   }
 
+  .nauka-pasek__pelny {
+    display: none;
+  }
+
+  .nauka-pasek__krotki {
+    display: inline;
+  }
+
   .nauka-pasek__karta {
     display: none;
   }
@@ -479,7 +506,7 @@
   }
 
   .koniec-sesji__klatki {
-    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     gap: 10px;
   }
 

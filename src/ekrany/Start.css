@@ -52,8 +52,9 @@
   border-top-right-radius: 40px;
 }
 
+/* Najdłuższe zdanie, „To jest moczowód.”, ma 8 em i musi się zmieścić w jednym wierszu tabliczki. */
 .start__tytul {
-  font-size: min(5.8rem, calc((var(--tabliczka) - 1.85 * var(--wciecie)) / 7.4));
+  font-size: min(5.8rem, calc((var(--tabliczka) - 2 * var(--wciecie)) / 8));
   line-height: 0.94;
   letter-spacing: -0.038em;
   white-space: nowrap;
@@ -111,8 +112,10 @@
 
 /* --- Karty na stole --- */
 
+/* Trzy karty rozłożone w wachlarz zajmują dwie szerokości karty, więc ogranicza je też szerokość połowy. */
 .start__karty {
-  --h: clamp(230px, calc(100dvh - 440px), 460px);
+  --najwyzej: calc((100cqi - 40px) * 0.69);
+  --h: min(clamp(230px, calc(100dvh - 440px), 460px), var(--najwyzej));
   --w: calc(var(--h) * 5 / 7);
   position: relative;
   flex: 1;
@@ -130,21 +133,21 @@
 }
 
 .start__karta--1 {
-  transform: translateX(-56%) rotate(-12deg);
+  transform: translateX(-40%) rotate(-11deg);
 }
 
 .start__karta--2 {
-  transform: translateX(-17%) rotate(-4deg);
+  transform: translateX(-6%) rotate(-4deg);
 }
 
 .start__karta--3 {
   --r-karta: var(--r-talia);
-  transform: translateX(30%) rotate(5deg);
+  transform: translateX(37%) rotate(5deg);
   transition: transform 320ms var(--krzywa);
 }
 
 .start__karta--3:hover {
-  transform: translateX(30%) translateY(-8px) rotate(3deg);
+  transform: translateX(37%) translateY(-8px) rotate(3deg);
 }
 
 /* --- Wstęga: 33 szkiełka, po jednym na preparat --- */
@@ -193,18 +196,66 @@
 }
 
 /* Niskie okno laptopa: mniej powietrza, żeby wszystko zmieściło się bez przewijania. */
-@media (max-height: 760px) and (min-width: 1024px) {
+@media (max-height: 820px) and (min-width: 1024px) {
+  .start {
+    min-height: 540px;
+  }
+
   .start__tekst {
     gap: 10px;
     padding-block: 24px 20px;
   }
 
   .start__tytul {
-    font-size: min(4rem, calc((var(--tabliczka) - 1.85 * var(--wciecie)) / 7.4));
+    font-size: min(3.6rem, calc((var(--tabliczka) - 2 * var(--wciecie)) / 8));
   }
 
   .start__opis {
     min-height: 0;
+  }
+
+  .start__karty {
+    --h: min(clamp(230px, calc(100dvh - 376px), 460px), var(--najwyzej));
+  }
+}
+
+/*
+ * Gdy połowa jest przy tym szeroka, karty stają obok tekstu na całą jej wysokość, jak w ręce:
+ * tylne obracają się wokół lewego dolnego rogu, więc wystają tylko u góry, nad tytułem.
+ */
+@media (max-height: 820px) and (min-width: 1240px) {
+  .start__karty {
+    --h: min(calc(100dvh - var(--wysokosc-paska) - 216px), calc((100cqi - 416px) * 1.4));
+    position: absolute;
+    inset: 0 0 86px;
+  }
+
+  .start__karta {
+    top: calc(50% + 26px);
+    right: 40px;
+    left: auto;
+    margin-left: 0;
+    transform-origin: 5% 97%;
+  }
+
+  .start__karta--1 {
+    transform: translate(16px, -14px) rotate(-13deg);
+  }
+
+  .start__karta--2 {
+    transform: translate(10px, -10px) rotate(-5deg);
+  }
+
+  .start__karta--3 {
+    transform: rotate(3deg);
+  }
+
+  .start__karta--3:hover {
+    transform: translateY(-6px) rotate(2deg);
+  }
+
+  .start__pol--stol .start__opis {
+    max-width: 19rem;
   }
 }
 
@@ -218,7 +269,7 @@
   }
 
   .start__pol {
-    --tabliczka: calc(100cqi - 32px);
+    --tabliczka: min(640px, calc(100cqi - 32px));
     --wciecie: var(--margines);
   }
 
@@ -234,12 +285,11 @@
   }
 
   .start__pol--wzor .start__tekst {
-    max-width: 640px;
     border-top-right-radius: 32px;
   }
 
   .start__tytul {
-    font-size: min(5rem, calc((var(--tabliczka) - 1.85 * var(--wciecie)) / 7.4));
+    font-size: min(5rem, calc((var(--tabliczka) - 2 * var(--wciecie)) / 8));
   }
 
   .start__opis {

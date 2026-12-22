@@ -388,7 +388,7 @@ function PanelWyjasnienia({ ref, dalejRef, prep, odp, obrazIndex, onObraz, onDal
             </p>
           )}
           <p className="wyjasnienie__zajecia">
-            Ćwiczenie {prep.zajecia}: {tytulZajec(prep.zajecia).toLocaleLowerCase('pl')}
+            Ćwiczenie {prep.zajecia}: {sierotki(tytulZajec(prep.zajecia).toLocaleLowerCase('pl'))}
             {prep.barwienie ? `, barwienie ${prep.barwienie}` : ''}.
           </p>
         </div>

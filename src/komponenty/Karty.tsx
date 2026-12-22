@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
-import { napisTalii } from '../fiszki/opis';
-import type { Talia } from '../fiszki/talie';
-import { barwaTalii, wzorKarty, wzorTalii, type Wzor as OpisWzoru } from '../wzory/katalog';
+import { numerTalii } from '../fiszki/opis';
+import { taliaKarty, type Karta, type Talia } from '../fiszki/talie';
+import { barwaTalii, wzorKarty, wzorOzdobny, wzorTalii, type Wzor as OpisWzoru } from '../wzory/katalog';
 import { Szkielko } from '../wzory/Szkielko';
 import { Wzor } from '../wzory/Wzor';
 import './Karty.css';
@@ -66,7 +66,7 @@ export function WierzchTalii({
     return (
       <Rewers
         wzor={wzorTalii(talia)}
-        numer={napisTalii(talia)}
+        numer={numerTalii(talia)}
         kart={talia.karty.length}
         barwa={barwaTalii(talia)}
         kreci={kreci}
@@ -81,9 +81,9 @@ export function WierzchTalii({
       aria-hidden="true"
     >
       <span className="rewers__lico as">
-        <span className="as__numer">{talia.zajecia}</span>
+        <span className="as__numer">{numerTalii(talia)}</span>
         <Szkielko wzor={wzorTalii(talia)} kreci={kreci} />
-        <span className="as__numer as__numer--dolny">{talia.zajecia}</span>
+        <span className="as__numer as__numer--dolny">{numerTalii(talia)}</span>
       </span>
     </span>
   );
@@ -91,22 +91,31 @@ export function WierzchTalii({
 
 const MIEJSCA = [-3, -2, -1, 0, 1, 2, 3];
 
-/** Talia rozłożona w ręce: do siedmiu kart, każda ze swoim własnym wzorem. Sama ozdoba. */
-export function Wachlarz({ talia, karty }: { talia: Talia; karty?: string[] }) {
-  const ids = karty ?? MIEJSCA.map((i) => `wachlarz${i}`);
-  const krok = Math.max(1, ids.length / MIEJSCA.length);
-  const wybrane = MIEJSCA.map((_, i) => ids[Math.floor(i * krok)]).filter((id) => id !== undefined);
+/**
+ * Talia rozłożona w ręce: siedem rewersów z materiału talii albo do siedmiu podanych kart,
+ * każda ze swoim wzorem. W całym kolokwium wzory rozdziałów idą na przemian. Sama ozdoba.
+ */
+export function Wachlarz({ talia, karty }: { talia: Talia; karty?: Karta[] }) {
+  const wybrane = karty
+    ? rownoWybrane(karty, MIEJSCA.length).map((k) => ({ klucz: k.id, wzor: wzorKarty(k), barwa: barwaTalii(taliaKarty(k)) }))
+    : MIEJSCA.map((m, i) => ({ klucz: `w${m}`, wzor: wzorOzdobny(talia, `wachlarz${m}`, i), barwa: barwaTalii(talia, i) }));
   return (
     <span className="wachlarz" aria-hidden="true">
-      {wybrane.map((id, i) => (
+      {wybrane.map(({ klucz, wzor, barwa }, i) => (
         <Rewers
-          key={id}
-          wzor={wzorKarty(talia, id)}
-          barwa={barwaTalii(talia)}
+          key={klucz}
+          wzor={wzor}
+          barwa={barwa}
           className="wachlarz__karta"
           style={{ '--i': i - (wybrane.length - 1) / 2 } as CSSProperties}
         />
       ))}
     </span>
   );
+}
+
+/** Do `ile` elementów w równych odstępach, od pierwszego. */
+function rownoWybrane<T>(lista: T[], ile: number): T[] {
+  if (lista.length <= ile) return lista;
+  return Array.from({ length: ile }, (_, i) => lista[Math.floor((i * lista.length) / ile)]);
 }

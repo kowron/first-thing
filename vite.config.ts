@@ -6,10 +6,10 @@ export default defineConfig({
   plugins: [react()],
   build: {
     // Największy plik to same karty (tekst w tablicy, bez kodu) — próg ostrzeżenia ustawiony pod nie.
-    chunkSizeWarningLimit: 700,
+    chunkSizeWarningLimit: 900,
     rolldownOptions: {
       output: {
-        // Karty z pytaniami (ok. 0,5 MB tekstu) w osobnym pliku: zmieniają się niezależnie od kodu,
+        // Karty z pytaniami (ok. 0,7 MB tekstu) w osobnym pliku: zmieniają się niezależnie od kodu,
         // więc po imporcie nowych kart przeglądarka pobiera od nowa tylko je.
         codeSplitting: { groups: [{ name: 'fiszki-karty', test: /src[\\/]dane[\\/]fiszki-karty\.ts/ }] },
       },

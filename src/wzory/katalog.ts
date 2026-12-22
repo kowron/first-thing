@@ -1,7 +1,7 @@
 import { ZAJECIA } from '../dane/zajecia';
 import { preparat as znajdz, preparatyZajec } from '../dane/indeks';
 import type { Preparat } from '../dane/typy';
-import type { Talia } from '../fiszki/talie';
+import { taliaKarty, type Karta, type Talia } from '../fiszki/talie';
 import { generator, losujKlin, type Klin, type Prostokat } from './geometria';
 
 /**
@@ -266,18 +266,34 @@ type Okladka = {
 
 /** Okładki talii z pytaniami: rozdział, preparat, z którego jest wzór, i jego barwnik. */
 const ROZDZIALY: Record<string, Okladka> = {
-  'rozdz-2-3': { z: 'rdzen-kregowy', klin: [952, 834, 213, 218], okres: 1, barwa: '#3340a6' },
+  'rozdz-1': { z: 'grasica-inwolucyjna', klin: [1175, 1025, 235, 150], okres: 1, barwa: '#4b3391' },
+  'rozdz-2': { z: 'rdzen-kregowy', klin: [952, 834, 213, 218], okres: 1, barwa: '#3340a6' },
+  'rozdz-3': { z: 'kora-mozgu', klin: [679, 370, 172, 220], okres: 1, barwa: '#8a1f9c' },
   'rozdz-4': { z: 'nablonek-wielorzedowy', klin: [387, 448, 244, 190], okres: 0.86, barwa: '#a81c62' },
   'rozdz-5': { z: 'cialko-blaszkowate-vatera-pacciniego', klin: [494, 283, 79, 240], okres: 0.86, barwa: '#8f2349' },
   'rozdz-6': { z: 'tkanka-tluszczowa-zolta', klin: [336, 353, 154, 161], okres: 1, barwa: '#5b4a8a' },
-  'rozdz-11': { z: 'aorta-wlokna-sprezyste', klin: [855, 502, 192, 119], okres: 0.73, barwa: '#83382c' },
-  'rozdz-14': { z: 'wezel-chlonny', klin: [1396, 1081, 263, 276], okres: 1, barwa: '#6f2a99' },
+  'rozdz-7': { z: 'tkanka-chrzestna-szklista', klin: [553, 462, 293, 220], okres: 0.73, barwa: '#7a2e63' },
+  'rozdz-8': { z: 'kostnienie-na-podlozu-chrzestnym', klin: [668, 919, 206, 120], okres: 0.86, barwa: '#96204f' },
   'rozdz-9': { z: 'wrzeciono-miesniowe', klin: [1095, 583, 79, 140], okres: 0.86, barwa: '#2b3a86' },
-  'rozdz-23': { z: 'oko', klin: [1258, 564, 79, 140], okres: 0.86, barwa: '#bf0f3c' },
+  'rozdz-10': {
+    z: 'tkanka-miesniowa-poprzecznie-prazkowana-serca',
+    klin: [584, 1122, 308, 220],
+    okres: 0.86,
+    barwa: '#b3204f',
+  },
+  'rozdz-11': { z: 'aorta-wlokna-sprezyste', klin: [855, 502, 192, 119], okres: 0.73, barwa: '#83382c' },
   'rozdz-12': { z: 'krew-zaby', klin: [228, 501, 273, 161], okres: 1, barwa: '#ab3527' },
   'rozdz-13': { z: 'krew-czlowieka', klin: [200, 666, 193, 119], okres: 0.73, barwa: '#87355f' },
+  'rozdz-14': { z: 'wezel-chlonny', klin: [1396, 1081, 263, 276], okres: 1, barwa: '#6f2a99' },
   'rozdz-15': { z: 'nablonek-jednowarstwowy-walcowaty', klin: [426, 569, 144, 190], okres: 0.86, barwa: '#6d2f58' },
   'rozdz-16': { z: 'migdalek', klin: [1572, 1040, 122, 140], okres: 0.86, barwa: '#84500f' },
+  'rozdz-17': { z: 'nablonek-wielorzedowy', klin: [948, 702, 115, 190], okres: 0.86, barwa: '#1d6b86' },
+  'rozdz-18': { z: 'powieka', klin: [1410, 809, 313, 150], okres: 1, barwa: '#c2186b' },
+  'rozdz-19': { z: 'nablonek-jednowarstwowy-szescienny', klin: [1290, 378, 199, 220], okres: 0.86, barwa: '#b92c4e' },
+  'rozdz-20': { z: 'tkanka-tluszczowa-brunatna', klin: [720, 250, 127, 220], okres: 0.73, barwa: '#93244f' },
+  'rozdz-21': { z: 'nablonek-wielowarstwowy-szescienny', klin: [892, 978, 181, 150], okres: 1, barwa: '#6b2f8f' },
+  'rozdz-22': { z: 'tkanka-embrionalna-dojrzala', klin: [266, 405, 186, 120], okres: 1, barwa: '#5f3a8c' },
+  'rozdz-23': { z: 'oko', klin: [1258, 564, 79, 140], okres: 0.86, barwa: '#bf0f3c' },
 };
 
 /** Preparat, którego szkiełko reprezentuje ćwiczenie (i jego talię zdjęć). */
@@ -305,7 +321,7 @@ const START: [preparatId: string, zdanie: string, klin: readonly [number, number
   ['aorta-wlokna-sprezyste', 'To jest aorta.', [1223, 521, 96, 420], 380],
   ['tkanka-miesniowa-poprzecznie-prazkowana-serca', 'To jest serce.', [511, 350, 327, 360], 440],
   ['grasica', 'To jest grasica.', [1269, 880, 189, 310], 500],
-  ['zyla-i-tetnica', 'To jest tętnica.', [289, 793, 231, 360], 440],
+  ['zyla-i-tetnica', 'To są naczynia.', [289, 793, 231, 360], 440],
   ['nablonek-jednowarstwowy-walcowaty', 'To jest jelito.', [447, 249, 87, 310], 440],
   ['nablonek-wielowarstwowy-szescienny', 'To jest moczowód.', [1180, 1076, 308, 420], 380],
 ];
@@ -371,21 +387,27 @@ const materialTalii = (t: Talia): (Material & { barwa: string }) | undefined => 
   return m ? { ...m, barwa: o.barwa } : undefined;
 };
 
-export function barwaTalii(t: Talia): string {
-  return materialTalii(t)?.barwa ?? '#a81c62';
+/** Całe kolokwium nie ma własnego wzoru: przeplata wzory swoich rozdziałów. */
+const rozdzialNr = (t: Talia, i: number): Talia =>
+  t.rodzaj === 'tekst' && t.rozdzialy.length > 0 ? t.rozdzialy[Math.abs(i) % t.rozdzialy.length] : t;
+
+/** Barwnik talii; w całym kolokwium — jego `i`-tego rozdziału. */
+export function barwaTalii(t: Talia, i = 0): string {
+  return materialTalii(rozdzialNr(t, i))?.barwa ?? '#a81c62';
 }
 
 /** Rewers całej talii (okładka na liście). */
-export function wzorTalii(t: Talia): Wzor {
+export function wzorTalii(talia: Talia): Wzor {
+  const t = rozdzialNr(talia, 0);
   if (t.rodzaj === 'zdjecia') return szkielkoCwiczenia(t.zajecia);
   const r = ROZDZIALY[t.id];
-  return r ? wzorZ(r.z, r.klin, r.okres) : wzorZapasowy(t.id);
+  return r ? wzorZ(r.z, r.klin, r.okres) : wylosowany(undefined, t.id);
 }
 
-/** Rozdział spoza listy: wzór wylosowany raz na zawsze z jednego z materiałów. */
-function wzorZapasowy(klucz: string): Wzor {
+/** Wzór wylosowany raz na zawsze z klucza; bez materiału — z któregokolwiek zdjęcia w katalogu. */
+function wylosowany(material: Material | undefined, klucz: string): Wzor {
   const wszystkie = Object.values(MATERIALY);
-  const m = wszystkie[Math.floor(generator(klucz)() * wszystkie.length)];
+  const m = material ?? wszystkie[Math.floor(generator(klucz)() * wszystkie.length)];
   return { plik: m.plik, klin: losujKlin(klucz, m.czyste, [150, 250]), okres: 0.9, biel: m.biel };
 }
 
@@ -394,17 +416,20 @@ function wzorZapasowy(klucz: string): Wzor {
  * więc każda karta ma własny wzór, a wszystkie karty rozdziału wyglądają jak jedna talia.
  * Karta ze zdjęciem bierze wzór z preparatu, który pokazuje.
  */
-export function wzorKarty(t: Talia, kartaId: string): Wzor {
-  const karta = t.rodzaj === 'zdjecia' ? t.karty.find((k) => k.id === kartaId) : undefined;
-  const m: Material | undefined = (karta && MATERIALY[karta.preparatId]) ?? materialTalii(t);
-  if (!m) return wzorZapasowy(`${t.id}/${kartaId}`);
-  return { plik: m.plik, klin: losujKlin(`${t.id}/${kartaId}`, m.czyste, [150, 250]), okres: 0.9, biel: m.biel };
+export function wzorKarty(k: Karta): Wzor {
+  const material = (k.rodzaj === 'zdjecie' && MATERIALY[k.preparatId]) || materialTalii(taliaKarty(k));
+  return wylosowany(material, `${k.taliaId}/${k.id}`);
+}
+
+/** Kolejne wzory z materiału talii: wachlarz, karta pod spodem na Starcie, poziomy. */
+export function wzorOzdobny(t: Talia, klucz: string, i = 0): Wzor {
+  const r = rozdzialNr(t, i);
+  return wylosowany(materialTalii(r), `${r.id}/${klucz}`);
 }
 
 /** Rewers poziomu: im dalszy poziom (drobniejsze szczegóły), tym drobniejszy wzór. */
 export function wzorPoziomu(t: Talia, i: number, ile: number): Wzor {
-  const w = wzorKarty(t, `poziom-${i}`);
-  return { ...w, okres: 1.05 - (0.6 * i) / Math.max(1, ile - 1) };
+  return { ...wzorOzdobny(t, `poziom-${i}`, i), okres: 1.05 - (0.6 * i) / Math.max(1, ile - 1) };
 }
 
 /** Do testów: czy każdy klin w katalogu ma swoje miejsce. */

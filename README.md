@@ -4,12 +4,15 @@ Rozpoznawanie preparatów histologicznych i fiszki przed egzaminem praktycznym. 
 w pełni statyczna (Vite + React + TypeScript), postęp zapisuje się w `localStorage` przeglądarki.
 Plan wyglądu i zachowania: [`docs/PROJEKT.md`](docs/PROJEKT.md).
 
+Ozdobne wzory na stronie to kalejdoskop: przeglądarka składa je na żywo z prawdziwych zdjęć
+preparatów (`src/wzory/`). W repozytorium nie ma żadnych gotowych ornamentów.
+
 ## Uruchomienie
 
 ```bash
 npm install
 npm run dev       # serwer deweloperski
-npm test          # testy logiki gry i postępu fiszek (Vitest)
+npm test          # testy logiki gry, fiszek i katalogu wzorów (Vitest)
 npm run build     # wersja produkcyjna w dist/
 npm run preview   # podgląd wersji produkcyjnej
 ```
@@ -25,6 +28,11 @@ Zawartość `dist/` można wrzucić na dowolny hosting statyczny (routing dział
    Wzór wpisu jest w komentarzu na początku pliku.
 
 Nowe zajęcia dopisuje się w `src/dane/zajecia.ts`.
+
+Nowy preparat od razu działa wszędzie i dostaje wzór ze środka pierwszego zdjęcia. Ładniejszy
+można mu wybrać w `src/wzory/katalog.ts` (`MATERIALY`): podaje się prostokąty bez nadrukowanych
+podpisów i miejsce, z którego składa się rozeta. `npm test` sprawdzi, czy wzór nie zahacza
+o podpisy.
 
 Jeśli pliku obrazu brakuje (albo nie da się go wczytać), aplikacja pokazuje w jego
 miejscu pusty stan „Miejsce na zdjęcie preparatu” — nic się nie psuje.
@@ -51,15 +59,21 @@ i zapisuje `src/dane/fiszki-karty.ts`. Ten plik jest generowany — nie edytuj g
 Przy błędach skrypt nic nie zapisuje i wypisuje, co jest nie tak. Potem `npm test`
 i `npm run build`.
 
-- **Metadane** są w ręcznie pisanym `src/dane/fiszki.ts`: które rozdziały tworzą talię
-  (`TALIE_ROZDZIALOW`), kolokwia i ich talie (`KOLOKWIA`; pusta lista = „Brak fiszek”),
-  podpisy poziomów (`OPISY_POZIOMOW`). Karta z rozdziału, którego tu nie ma, zatrzyma import.
-- **Poziomy** wynikają z danych: każdy kod poziomu w kartach talii to jeden poziom.
-  Kod 1 = podsumowanie (zawsze pierwsze), pozostałe kody rosnąco jako „Poziom 1, 2…”;
-  plik bez poziomów daje rozdział bez listy poziomów.
+- **Metadane** są w ręcznie pisanym `src/dane/fiszki.ts`: rozdziały i ich tytuły
+  (`TALIE_ROZDZIALOW`), kolokwia (`KOLOKWIA`), tytuły i opisy poziomów
+  (`OPISY_POZIOMOW_TALII`). Karta z rozdziału, którego tu nie ma, zatrzyma import. Rozdział
+  bez kart nie pokazuje się na stronie.
+- **Każdy rozdział to osobna talia.** Żeby przenieść go do kolokwium (np. gdy znany będzie plan
+  semestru), dopisz jego id, np. `'rozdz-17'`, do listy `talie` tego kolokwium w `KOLOKWIA` albo
+  dodaj tam nowe kolokwium. Nic więcej: z „Pozostałych rozdziałów” zniknie sam, a postęp zostanie.
+- **Poziomy** wynikają z danych: każdy kod poziomu w kartach talii (1, 2, 3…) to jeden poziom,
+  od ogółu do szczegółu. Plik bez poziomów daje rozdział bez listy poziomów. Nauka całego kolokwium
+  łączy te same kody ze wszystkich jego rozdziałów. Nowy poziom potrzebuje tytułu i opisu
+  w `OPISY_POZIOMOW_TALII`; przypomni o tym `npm test`.
 - **Karta kliniczna** to karta z polem `kliniczna` = 1 albo z tematem „Aspekty kliniczne”.
 - **Postęp** zapisuje się po kluczu karty. Poprawka treści karty z tym samym kluczem nie
-  kasuje postępu; karty usunięte z pliku po prostu przestają się liczyć.
+  kasuje postępu; karty usunięte z pliku po prostu przestają się liczyć, a karta, która zmieniła
+  rozdział, zabiera swoje zaznaczenie ze sobą.
 - W pytaniu i odpowiedzi działają `<b>`, `<i>`, `<sub>`, `<sup>`, `<br>`. Wszystko inne
   (inne znaczniki, atrybuty) pokaże się jako zwykły tekst. Wiersze odpowiedzi zaczynające
   się od „– ” (co najmniej dwa pod rząd) stają się listą.

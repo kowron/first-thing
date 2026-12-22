@@ -89,6 +89,7 @@
 }
 
 .szkielka__lista > li {
+  container-type: inline-size;
   min-width: 0;
 }
 
@@ -108,12 +109,11 @@
   transform: scale(1.06);
 }
 
+/* Najdłuższe słowo („łącznotkankowym”) ma się zmieścić w całości także na telefonie 360 px. */
 .szkielka__nazwa {
-  font-size: 0.875rem;
+  font-size: clamp(0.75rem, calc(176cqi / var(--slowo)), 0.875rem);
   font-weight: 600;
   line-height: 1.25;
-  overflow-wrap: anywhere;
-  hyphens: auto;
 }
 
 .szkielka__blad {
@@ -132,10 +132,6 @@
   list-style: none;
 }
 
-.postep-talie + .postep-talie {
-  margin-top: 14px;
-}
-
 .postep-talia {
   display: grid;
   grid-template-columns: 76px minmax(0, 1fr);
@@ -152,8 +148,41 @@
   --numer-as: 1rem;
 }
 
+.nowe-talie {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.nowe-talie__lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(62px, 1fr));
+  gap: 18px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nowa-talia {
+  display: block;
+  border-radius: 9px;
+}
+
+.nowa-talia .rewers {
+  --r-talia: 9px;
+  --obrzeze: 4px;
+  --numer: 1.2rem;
+  --numer-as: 0.8rem;
+  transition: transform 220ms var(--krzywa);
+}
+
+.nowa-talia:hover .rewers {
+  transform: translateY(-5px) rotate(-2deg);
+}
+
 /* Małe talie: dwie krawędzie wystarczą, żeby było widać stos. */
-.postep-talia .rewers {
+.postep-talia .rewers,
+.nowa-talia .rewers {
   --g: 4px !important;
   --krawedzie: 0 0 0 1px rgb(7 69 47 / 0.14), 0 1px #b5d6bc, 0 2px #fff, 0 3px #b5d6bc, 0 4px #fff !important;
 }
@@ -290,12 +319,34 @@
     gap: 20px 12px;
   }
 
+  .nowe-talie__lista {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px 10px;
+  }
+
+  .nowa-talia .rewers {
+    --r-talia: 8px;
+    --numer: 1.05rem;
+    --numer-as: 0.68rem;
+  }
+
   .mylony {
     grid-template-columns: 104px minmax(0, 1fr);
+    gap: 4px 16px;
+  }
+
+  .mylony__miniatura {
+    grid-row: 1 / span 2;
+  }
+
+  .mylony__tresc {
+    align-self: end;
   }
 
   .mylony__licznik {
     grid-column: 2;
+    align-self: start;
+    font-size: 0.9375rem;
   }
 
   .zerowanie .przycisk {

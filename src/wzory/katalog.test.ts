@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import { TALIE_ROZDZIALOW } from '../dane/fiszki';
 import { PREPARATY } from '../dane/preparaty';
-import { ZAJECIA } from '../dane/zajecia';
-import { TALIE_TEKSTU, WSZYSTKIE_TALIE } from '../fiszki/talie';
+import type { Preparat } from '../dane/typy';
+import { TALIE_PO_KOLEI, TALIE_TEKSTU } from '../fiszki/talie';
 import { klinWKadrze, losujKlin, PROPORCJA_SZKIELKA, wierzcholkiKlina, type Klin } from './geometria';
 import {
   barwaTalii,
@@ -46,8 +47,7 @@ describe('geometria klina', () => {
 });
 
 describe('katalog wzorów', () => {
-  it('ma czyste miejsce dla każdego preparatu i używa tylko istniejących zdjęć', () => {
-    for (const p of PREPARATY) expect(MATERIALY[p.id], p.id).toBeDefined();
+  it('używa tylko istniejących zdjęć, każdego u jego preparatu', () => {
     for (const [id, m] of Object.entries(MATERIALY)) {
       expect(m.plik.startsWith(`${id}/`), id).toBe(true);
       expect(pliki.has(m.plik), m.plik).toBe(true);
@@ -66,26 +66,43 @@ describe('katalog wzorów', () => {
     for (const [id] of START) expect(MATERIALY[id].calyCzysty, id).toBe(true);
   });
 
-  it('każda talia, ćwiczenie i kadr na Start mają swój wzór', () => {
-    for (const t of TALIE_TEKSTU) expect(ROZDZIALY[t.id], t.id).toBeDefined();
-    for (const z of ZAJECIA) expect(CWICZENIA[z.nr], `ćwiczenie ${z.nr}`).toBeDefined();
+  it('każdy rozdział (także jeszcze bez kart), talia i preparat ma swój wzór', () => {
+    for (const r of TALIE_ROZDZIALOW) expect(ROZDZIALY[r.id], r.id).toBeDefined();
+    const okladki = Object.values(ROZDZIALY).map((r) => `${r.z}/${r.klin.join()}`);
+    expect(new Set(okladki).size).toBe(okladki.length);
+    for (const c of Object.values(CWICZENIA)) expect(MATERIALY[c.z], c.z).toBeDefined();
     for (const [id] of START) expect(MATERIALY[id], id).toBeDefined();
-    for (const t of WSZYSTKIE_TALIE) expect(pliki.has(wzorTalii(t).plik)).toBe(true);
+    for (const t of TALIE_PO_KOLEI) expect(pliki.has(wzorTalii(t).plik)).toBe(true);
     for (const p of PREPARATY) {
       expect(pliki.has(szkielkoPreparatu(p.id).plik)).toBe(true);
       expect(pliki.has(szkielkoNieznane(p).plik)).toBe(true);
     }
+  });
+
+  it('nowy preparat, ćwiczenie i rozdział bez wpisu w katalogu niczego nie psują', () => {
+    const nowy: Preparat = {
+      id: 'nowy',
+      nazwa: 'Nowy',
+      zajecia: 99,
+      grupa: 'x',
+      obrazy: [{ plik: 'nowy/1.jpg', zrodlo: 'inne' }],
+    };
+    expect(szkielkoNieznane(nowy).klin.zasieg).toBeGreaterThan(0);
     expect(szkielkoCwiczenia(99).plik).toBe('');
+    const obcy = { ...TALIE_TEKSTU[0], id: 'rozdz-99' };
+    expect(pliki.has(wzorTalii(obcy).plik)).toBe(true);
+    expect(wzorTalii(obcy)).toEqual(wzorTalii(obcy));
   });
 
   it('karty jednego rozdziału mają różne wzory z tego samego zdjęcia', () => {
     const t = TALIE_TEKSTU[0];
-    const wzory = t.karty.map((k) => wzorKarty(t, k.id));
+    const wzory = t.karty.map(wzorKarty);
     expect(new Set(wzory.map((w) => w.plik)).size).toBe(1);
     expect(new Set(wzory.map((w) => JSON.stringify(w.klin))).size).toBe(t.karty.length);
   });
 
   it('barwniki są czytelne na białej karcie', () => {
-    for (const t of WSZYSTKIE_TALIE) expect(kontrastNaBieli(barwaTalii(t)), t.id).toBeGreaterThanOrEqual(4.5);
+    for (const t of TALIE_PO_KOLEI) expect(kontrastNaBieli(barwaTalii(t)), t.id).toBeGreaterThanOrEqual(4.5);
+    for (const [id, r] of Object.entries(ROZDZIALY)) expect(kontrastNaBieli(r.barwa), id).toBeGreaterThanOrEqual(4.5);
   });
 });

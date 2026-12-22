@@ -7,7 +7,7 @@
 
 .rozdzial__glowa {
   display: grid;
-  grid-template-columns: minmax(200px, 318px) minmax(0, 1fr);
+  grid-template-columns: minmax(200px, 330px) minmax(0, 1fr);
   align-items: center;
   gap: 40px 72px;
 }
@@ -17,6 +17,57 @@
   --obrzeze: 12px;
   --numer: 5.2rem;
   transform: rotate(-3deg);
+}
+
+/* Dwie karty z tej talii obok okładki; tylko na telefonie, gdzie obok niej nie ma tekstu. */
+.rozdzial__okladka {
+  position: relative;
+}
+
+.rozdzial__obok {
+  display: none;
+}
+
+/* Całe kolokwium: talie jego rozdziałów jedna na drugiej. */
+.rozdzial__okladki {
+  position: relative;
+  aspect-ratio: 1 / 1.06;
+}
+
+.rozdzial__okladki .rewers {
+  --r-talia: 20px;
+  --obrzeze: 10px;
+  --numer: 3.4rem;
+  position: absolute;
+  width: 57%;
+  margin: 0;
+}
+
+.rozdzial__okladki .rewers:nth-child(1) {
+  left: 0;
+  top: 0;
+  transform: rotate(-7deg);
+}
+
+.rozdzial__okladki .rewers:nth-child(2) {
+  right: 0;
+  bottom: 0;
+  transform: rotate(4deg);
+}
+
+.rozdzial__okladki--3 .rewers {
+  width: 58%;
+}
+
+.rozdzial__okladki--3 .rewers:nth-child(2) {
+  right: 21%;
+  bottom: 9%;
+}
+
+.rozdzial__okladki .rewers:nth-child(3) {
+  right: 0;
+  bottom: 0;
+  transform: rotate(10deg);
 }
 
 .rozdzial__tekst {
@@ -50,20 +101,35 @@
   color: var(--lisc-2);
 }
 
-.rozdzial__poziomy {
+.rozdzial__sekcja {
   display: grid;
   gap: 36px;
 }
 
-.rozdzial__poziomy-glowa {
+.rozdzial__naglowek {
   display: grid;
   gap: 10px;
 }
 
-.poziomy {
+.rozdzial__rozdzialy {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(186px, 232px));
-  gap: 48px var(--odstep);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 400px));
+  gap: 28px var(--odstep);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/*
+ * Poziomy leżą jak kolumna w pasjansie: od ogółu na górze do szczegółu na dole, każda karta na
+ * poprzedniej. Widać z niej pasek z numerem; wzór jest wyśrodkowany właśnie na nim, a nie na karcie.
+ * Tytuły stoją w tej samej linii co tytuł rozdziału.
+ */
+.poziomy {
+  --pas: 142px;
+  --karta: 264px;
+  --zaklad: 60px;
+  display: grid;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -71,63 +137,159 @@
 
 .poziom {
   display: grid;
-  align-content: start;
-  gap: 16px;
-  height: 100%;
-  border-radius: var(--r-talia);
+  grid-template-columns: minmax(200px, 330px) minmax(0, 1fr) 232px;
+  gap: 0 72px;
+  border-radius: 20px;
   text-decoration: none;
 }
 
-.poziom__karty {
+.poziom__karta {
+  --r-talia: 20px;
+  --obrzeze: 10px;
   --numer: 2.9rem;
+  --pol-wzoru: calc(var(--pas) / 2 + 130px);
+  align-self: stretch;
+  width: var(--karta);
+  margin-bottom: calc(var(--zaklad) * -1);
+  aspect-ratio: auto;
   transition: transform 260ms var(--krzywa);
 }
 
-.poziom:hover .poziom__karty {
-  transform: translateY(-7px) rotate(-1.2deg);
+.poziom__karta .rewers__lico {
+  box-shadow: 0 -10px 22px -14px rgb(7 69 47 / 0.55);
 }
 
-.poziom--pusty {
-  opacity: 0.5;
+.poziom__karta .rewers__numer {
+  top: calc(var(--pas) / 2);
+}
+
+.poziom__karta .wzor {
+  position: absolute;
+  left: 0;
+  top: calc(var(--pas) / 2 - var(--obrzeze) - var(--pol-wzoru));
+  height: calc(var(--pol-wzoru) * 2);
+}
+
+/* Na ostatniej nic nie leży, więc widać ją całą. */
+.poziomy > li:last-child .poziom__karta {
+  --pol-wzoru: calc(var(--karta) * 1.4 - var(--pas) / 2);
+  align-self: start;
+  aspect-ratio: 5 / 7;
+  margin-bottom: 16px;
+}
+
+.poziom:hover .poziom__karta {
+  transform: translateX(-14px) rotate(-1.4deg);
+}
+
+.poziom__tekst,
+.poziom__stan {
+  display: grid;
+  align-self: start;
+  align-content: center;
+  justify-items: start;
+  min-height: var(--pas);
 }
 
 .poziom__tekst {
-  display: grid;
-  gap: 5px;
-}
-
-.poziom__nazwa {
-  font-size: 1.25rem;
-  font-weight: 750;
-  letter-spacing: -0.015em;
-  line-height: 1.15;
-}
-
-.poziom__szansa {
-  font-weight: 650;
-}
-
-.poziom__opis {
-  font-size: 0.9375rem;
-  line-height: 1.35;
-  color: var(--lisc-2);
-}
-
-.poziom .pasek-kart {
-  margin-top: 6px;
+  gap: 8px;
+  padding-block: 12px;
 }
 
 .poziom__stan {
-  font-size: 0.9375rem;
+  justify-items: stretch;
+  gap: 9px;
+}
+
+.poziom__tytul {
+  font-size: clamp(1.5rem, 1.1rem + 1vw, 2rem);
+  font-weight: 800;
+  font-variation-settings: var(--rzezba);
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.poziom:hover .poziom__tytul {
+  text-decoration: underline;
+  text-decoration-thickness: 0.07em;
+  text-underline-offset: 0.16em;
+}
+
+.poziom__opis {
+  max-width: 34rem;
+  line-height: 1.42;
+  color: var(--lisc-2);
+  text-wrap: pretty;
+}
+
+/* Całe kolokwium: jak ten poziom nazywa się w każdym rozdziale. */
+.poziom__rozdzial {
+  display: grid;
+  grid-template-columns: 1.6em minmax(0, 1fr);
+  line-height: 1.32;
   color: var(--lisc-2);
 }
 
-.poziom .talia__nie {
-  display: block;
+.poziom__nr {
+  font-weight: 800;
+  color: var(--lisc);
+}
+
+/* Bez kart klinicznych: karta zostaje na swoim miejscu, ale jest pusta. */
+.poziom--pusty .rewers__wzor {
+  opacity: 0.22;
+}
+
+.poziom--pusty .poziom__tytul,
+.poziom--pusty .rewers__numer {
+  color: var(--lisc-2);
+}
+
+.poziom--pusty:hover .poziom__karta {
+  transform: none;
+}
+
+.poziom--pusty:hover .poziom__tytul {
+  text-decoration: none;
 }
 
 .rozdzial__reset {
   margin-top: -20px;
+}
+
+@media (max-width: 1099px) {
+  .poziomy {
+    --pas: 132px;
+    --karta: 208px;
+  }
+
+  .poziom {
+    grid-template-columns: minmax(200px, 330px) minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .poziom__karta {
+    grid-row: 1 / span 2;
+    --r-talia: 17px;
+    --obrzeze: 8px;
+    --numer: 2.5rem;
+  }
+
+  /* Stan nauki schodzi pod opis. */
+  .poziom__tekst {
+    align-content: end;
+    min-height: 0;
+    padding-block: 18px 10px;
+  }
+
+  .poziom__stan {
+    align-content: start;
+    max-width: 260px;
+    min-height: 0;
+    padding-bottom: 22px;
+  }
 }
 
 @media (max-width: 899px) {
@@ -142,6 +304,11 @@
 
   .rozdzial__talia {
     --numer: 3.6rem;
+  }
+
+  .poziom {
+    grid-template-columns: minmax(150px, 210px) minmax(0, 1fr);
+    gap: 0 36px;
   }
 }
 
@@ -166,12 +333,41 @@
     margin: 0;
   }
 
-  .rozdzial__talia {
+  .rozdzial__okladka {
+    width: min(164px, 42vw);
+    margin: 4px 0 10px 6px;
+  }
+
+  .rozdzial__okladka .rewers {
     --r-talia: 14px;
     --obrzeze: 8px;
     --numer: 3.1rem;
-    width: 164px;
-    margin-left: 6px;
+  }
+
+  .rozdzial__obok {
+    display: block;
+    position: absolute;
+    inset: 0;
+    transform-origin: 50% 130%;
+  }
+
+  .rozdzial__obok--1 {
+    transform: translateX(34%) rotate(7deg);
+  }
+
+  .rozdzial__obok--2 {
+    transform: translateX(70%) rotate(16deg);
+  }
+
+  .rozdzial__okladki {
+    width: 290px;
+    aspect-ratio: 1 / 0.94;
+  }
+
+  .rozdzial__okladki .rewers {
+    --r-talia: 13px;
+    --obrzeze: 7px;
+    --numer: 2.8rem;
   }
 
   .rozdzial .tytul-strony {
@@ -187,15 +383,45 @@
   }
 
   .poziomy {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 36px var(--odstep);
+    --pas: 116px;
+    --karta: 96px;
+    --zaklad: 24px;
   }
 
-  .poziom__nazwa {
-    font-size: 1.125rem;
+  .poziom {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 0 16px;
   }
 
-  .poziom__opis {
-    display: none;
+  .poziom__karta {
+    --r-talia: 11px;
+    --obrzeze: 5px;
+    --numer: 1.7rem;
+  }
+
+  .poziom__tekst {
+    gap: 5px;
+    padding-block: 12px 9px;
+  }
+
+  .poziom__stan {
+    gap: 6px;
+    max-width: none;
+    padding-bottom: 20px;
+  }
+
+  .poziom__tytul {
+    font-size: 1.25rem;
+    line-height: 1.12;
+  }
+
+  .poziom__opis,
+  .poziom__rozdzial {
+    font-size: 0.9375rem;
+    line-height: 1.38;
+  }
+
+  .poziom .stan-kart {
+    font-size: 0.875rem;
   }
 }

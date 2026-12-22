@@ -50,7 +50,12 @@ export const IkonaAtlas = (p: P) => (
 /** Postęp: szkiełka, które przybywają. */
 export const IkonaPostep = (p: P) => (
   <Ikona {...p}>
-    <path d="M12 3.4l4.1 2.4v4.7L12 12.9l-4.1-2.4V5.8zM7.9 10.5l4.1 2.4v4.7L7.9 20l-4.1-2.4v-4.7z" fill="currentColor" stroke="none" opacity=".95" />
+    <path
+      d="M12 3.4l4.1 2.4v4.7L12 12.9l-4.1-2.4V5.8zM7.9 10.5l4.1 2.4v4.7L7.9 20l-4.1-2.4v-4.7z"
+      fill="currentColor"
+      stroke="none"
+      opacity=".95"
+    />
     <path d="M16.1 10.9l3.8 2.2v4.3l-3.8 2.2-3.8-2.2v-4.3z" />
   </Ikona>
 );
@@ -109,9 +114,3 @@ export const IkonaOko = (p: P) => (
   </Ikona>
 );
 /** Odwracanie karty: łuk ze strzałką. */
-export const IkonaObroc = (p: P) => (
-  <Ikona {...p}>
-    <path d="M4.5 13.5a7.5 7.5 0 0012.9 3.4M19.5 10.5A7.5 7.5 0 006.6 7.1" />
-    <path d="M17.6 20.6l-.2-3.7 3.7-.2M6.4 3.4l.2 3.7-3.7.2" />
-  </Ikona>
-);

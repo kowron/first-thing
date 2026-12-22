@@ -3,21 +3,26 @@ import { Link } from 'react-router';
 import { adresObrazu, preparatyZajec, tytulZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import { ZAJECIA } from '../dane/zajecia';
-import { stanNauki } from '../fiszki/opis';
+import { numerTalii, stanNauki } from '../fiszki/opis';
 import { ileUmiem } from '../fiszki/postep';
 import { useFiszki } from '../fiszki/StanFiszek';
-import { idsKart, TALIE_PO_KOLEI, TALIE_TEKSTU, TALIE_ZDJEC, type Talia } from '../fiszki/talie';
+import { TALIE_PO_KOLEI, TALIE_TEKSTU, TALIE_ZDJEC, type Talia } from '../fiszki/talie';
 import { Dialog } from '../komponenty/Dialog';
 import { WierzchTalii } from '../komponenty/Karty';
 import { OPIS_POZIOMU } from '../komponenty/Miernik';
 import { PasekKart } from '../komponenty/PasekKart';
-import { malaPierwsza, sierotki } from '../komponenty/typografia';
+import { malaPierwsza, najdluzszeSlowo, sierotki, wWaskiejKolumnie } from '../komponenty/typografia';
 import { ZdjeciePreparatu } from '../komponenty/ZdjeciePreparatu';
 import { kategoria, najczesciejMylone, stanPreparatu, statystyki } from '../logika/postep';
 import { odmiana, procent } from '../logika/tekst';
 import { useStan } from '../stan';
 import { SzkielkoPreparatu } from '../wzory/Szkielko';
 import './Postep.css';
+
+// Rozdziały według numerów, bo w małej siatce numer jest jedynym podpisem; potem zdjęcia.
+const TALIE: Talia[] = [...[...TALIE_TEKSTU].sort((a, b) => Number(numerTalii(a)) - Number(numerTalii(b))), ...TALIE_ZDJEC];
+const skad = (t: Talia) => (t.rodzaj === 'tekst' ? t.etykieta : `Ćwiczenie ${t.zajecia}, zdjęcia`);
+const tytul = (t: Talia) => (t.rodzaj === 'tekst' ? t.tytul : tytulZajec(t.zajecia));
 
 export function Postep() {
   const { postep, wyzerujPostep } = useStan();
@@ -28,26 +33,9 @@ export function Postep() {
   const mylone = najczesciejMylone(postep, PREPARATY, 8);
   const pusty = st.proby === 0 && st.rundy === 0;
   const kartWszystkich = TALIE_PO_KOLEI.reduce((s, t) => s + t.karty.length, 0);
-  const kartUmianych = TALIE_PO_KOLEI.reduce((s, t) => s + ileUmiem(postepFiszek, t.id, idsKart(t)), 0);
+  const kartUmianych = TALIE_PO_KOLEI.reduce((s, t) => s + ileUmiem(postepFiszek, t.karty), 0);
 
-  const talia = (t: Talia) => {
-    const umiem = ileUmiem(postepFiszek, t.id, idsKart(t));
-    return (
-      <li key={t.id}>
-        <Link to={`/fiszki/${t.id}`} className="postep-talia" data-kreci>
-          <WierzchTalii talia={t} />
-          <span className="postep-talia__tekst">
-            <span className="postep-talia__tytul">
-              <span className="ukryte">{t.rodzaj === 'tekst' ? t.etykieta : `Ćwiczenie ${t.zajecia}, zdjęcia`}: </span>
-              {sierotki(t.rodzaj === 'tekst' ? t.tytul : tytulZajec(t.zajecia))}
-            </span>
-            {postepFiszek.talie[t.id] && <PasekKart umiem={umiem} z={t.karty.length} />}
-            <span className="postep-talia__stan">{stanNauki(postepFiszek, t)}</span>
-          </span>
-        </Link>
-      </li>
-    );
-  };
+  const [zaczete, nowe] = [true, false].map((byla) => TALIE.filter((t) => !!postepFiszek.talie[t.id] === byla));
 
   return (
     <div className="postep strona">
@@ -110,7 +98,12 @@ export function Postep() {
                       <li key={p.id}>
                         <Link to={`/atlas/${p.id}`} className="szkielka__link" data-kreci>
                           <SzkielkoPreparatu prep={p} poziom={s.poziom} />
-                          <span className="szkielka__nazwa">{sierotki(p.nazwa)}</span>
+                          <span
+                            className="szkielka__nazwa"
+                            style={{ '--slowo': najdluzszeSlowo(p.nazwa, /[\s-]+/) } as CSSProperties}
+                          >
+                            {wWaskiejKolumnie(p.nazwa)}
+                          </span>
                           <span className="ukryte">, {OPIS_POZIOMU[kategoria(s.poziom)].toLocaleLowerCase('pl')}</span>
                           {s.ostatniBlad && <span className="szkielka__blad">ostatnio pomyłka</span>}
                         </Link>
@@ -128,8 +121,43 @@ export function Postep() {
         <h2 id="fiszki-tytul" className="sekcja-tytul">
           Talie fiszek
         </h2>
-        <ul className="postep-talie">{TALIE_TEKSTU.map(talia)}</ul>
-        <ul className="postep-talie">{TALIE_ZDJEC.map(talia)}</ul>
+        {zaczete.length > 0 && (
+          <ul className="postep-talie">
+            {zaczete.map((t) => (
+              <li key={t.id}>
+                <Link to={`/fiszki/${t.id}`} className="postep-talia" data-kreci>
+                  <WierzchTalii talia={t} />
+                  <span className="postep-talia__tekst">
+                    <span className="postep-talia__tytul">
+                      <span className="ukryte">{skad(t)}: </span>
+                      {sierotki(tytul(t))}
+                    </span>
+                    <PasekKart umiem={ileUmiem(postepFiszek, t.karty)} z={t.karty.length} />
+                    <span className="postep-talia__stan">{stanNauki(postepFiszek, t)}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+        {/* Bez postępu nie ma o czym pisać: same małe rewersy, żeby było widać, ile jeszcze zostało. */}
+        {nowe.length > 0 && (
+          <div className="nowe-talie">
+            <h3 className="podtytul">Jeszcze nie zaczęte</h3>
+            <ul className="nowe-talie__lista">
+              {nowe.map((t) => (
+                <li key={t.id}>
+                  <Link to={`/fiszki/${t.id}`} className="nowa-talia" title={`${skad(t)}: ${tytul(t)}`} data-kreci>
+                    <WierzchTalii talia={t} />
+                    <span className="ukryte">
+                      {skad(t)}: {tytul(t)}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
       <section className="postep__sekcja" aria-labelledby="mylone-tytul">

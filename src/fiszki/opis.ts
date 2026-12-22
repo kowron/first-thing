@@ -1,8 +1,8 @@
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { malaPierwsza } from '../komponenty/typografia';
 import { odmiana } from '../logika/tekst';
-import { ileUmiem, type PostepFiszek } from './postep';
-import { idsKart, type Karta, type Talia } from './talie';
+import { czyZaczeta, ileUmiem, type PostepFiszek } from './postep';
+import type { Karta, Talia } from './talie';
 
 export const kart = (n: number) => `${n} ${odmiana(n, 'karta', 'karty', 'kart')}`;
 
@@ -11,7 +11,7 @@ export function nazwaTalii(t: Talia): string {
   return t.rodzaj === 'zdjecia' ? 'Zdjęcia preparatów' : t.tytul;
 }
 
-/** Skąd jest talia, w jednym wierszu: „Ćwiczenie 3: zdjęcia preparatów”, „Rozdz. 12: krew”. */
+/** Skąd jest talia, w jednym wierszu: „Ćwiczenie 3: zdjęcia preparatów”, „Rozdz. 12: krew”, „Kolokwium 1: cytologia”. */
 export function pelnaNazwaTalii(t: Talia): string {
   return t.rodzaj === 'zdjecia'
     ? `Ćwiczenie ${t.zajecia}: ${malaPierwsza(nazwaTalii(t))}`
@@ -20,13 +20,15 @@ export function pelnaNazwaTalii(t: Talia): string {
 
 /** Nagłówek talii w polu „Ucz się dalej”: ćwiczenie z tytułem albo rozdział z tytułem. */
 export function naglowekTalii(t: Talia): string {
-  return t.rodzaj === 'zdjecia' ? `Ćwiczenie ${t.zajecia}: ${tytulZajec(t.zajecia).toLocaleLowerCase('pl')}` : `${t.etykieta}: ${malaPierwsza(t.tytul)}`;
+  return t.rodzaj === 'zdjecia'
+    ? `Ćwiczenie ${t.zajecia}: ${tytulZajec(t.zajecia).toLocaleLowerCase('pl')}`
+    : `${t.etykieta}: ${malaPierwsza(t.tytul)}`;
 }
 
 /** Ile kart z talii umiesz, małą literą; `zIlu` dopisuje „z N”. */
 function umiesz(postep: PostepFiszek, t: Talia, zIlu: boolean): string {
-  if (!postep.talie[t.id]) return 'jeszcze nie zaczęta';
-  const umiem = ileUmiem(postep, t.id, idsKart(t));
+  if (!czyZaczeta(postep, t.karty)) return 'jeszcze nie zaczęta';
+  const umiem = ileUmiem(postep, t.karty);
   if (umiem === t.karty.length) return 'umiesz wszystkie';
   return zIlu ? `umiesz ${umiem} z\u00a0${t.karty.length}` : `umiesz ${umiem}`;
 }
@@ -53,16 +55,7 @@ export function zdjecieKarty(k: Karta): string | undefined {
   return o ? adresObrazu(o) : undefined;
 }
 
-/** Zdjęcie na wierzch talii: pierwsza karta, która ma zdjęcie. */
-export function okladkaTalii(t: Talia): string | undefined {
-  for (const k of t.karty) {
-    const src = zdjecieKarty(k);
-    if (src) return src;
-  }
-  return undefined;
-}
-
-/** Napis na wierzchu talii z pytaniami: numer rozdziału („12”, „2–3”). */
-export function napisTalii(t: Talia): string | undefined {
-  return t.rodzaj === 'tekst' ? t.etykieta.replace(/^Rozdz\.\s*/, '') : undefined;
+/** Numer na wierzchu talii i w rogu karty: rozdział („12”) albo ćwiczenie („3”). */
+export function numerTalii(t: Talia): string {
+  return t.rodzaj === 'tekst' ? t.etykieta.replace(/^\D+/, '') : String(t.zajecia);
 }
