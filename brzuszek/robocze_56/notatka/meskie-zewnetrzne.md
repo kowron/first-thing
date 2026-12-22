@@ -5,7 +5,7 @@
 ## Osłonki jądra i powrózka nasiennego (s. 272–275)
 ### Skąd się biorą
 Jądro, zstępując z jamy brzusznej do moszny, przechodzi przez przednią ścianę brzucha w kanale pachwinowym. Ściana brzucha uwypukla się przed nim wszystkimi swoimi warstwami, a powstała w ten sposób kieszonka wędruje przed jądrem do worka mosznowego. Dlatego w mosznie odnajdujemy wszystkie warstwy przedniej ściany brzucha, od skóry aż do otrzewnej – jako **osłonki powrózka nasiennego i jądra** (*tunicae funiculi spermatici et testis*).
-@fig oslonki-jadra | Przekrój przednio-tylny: siedem warstw ściany brzucha przechodzi bez przerwy w osłonki jądra i powrózka nasiennego (*tunicae funiculi spermatici et testis*).
+@fig oslonki-jadra | Przekrój przednio-tylny: z siedmiu warstw ściany brzucha powstają osłonki jądra i powrózka nasiennego (*tunicae funiculi spermatici et testis*).
 
 | Warstwa ściany brzucha | Osłonka jądra i powrózka nasiennego |
 | skóra (*cutis*) | skóra moszny (*cutis*) |
@@ -60,6 +60,9 @@ Jądro jest swobodnie zawieszone w mosznie na układzie cienkich blaszek mięśn
 
 Moszna reguluje również ciepło. Błona kurczliwa jest wrażliwa na temperaturę: rozluźniając się, powiększa powierzchnię worka i ułatwia oddawanie ciepła, a kurcząc się – zmniejsza ją. Ochładzaniu jąder sprzyja też brak tkanki tłuszczowej w skórze. W worku mosznowym temperatura jest o 2,5–4° niższa niż w jamie brzusznej; jądro przemieszczone z powrotem do jamy brzusznej przestaje wytwarzać plemniki.
 
+### Włosy łonowe
+**Włosy łonowe** (*pubes*) należą do wtórnych cech płciowych: pojawiają się dopiero z początkiem dojrzałości płciowej. U mężczyzny owłosienie ma zarys trójkąta, który u góry łączy się z owłosieniem brzucha i sięga do pępka, a nawet wyżej; u kobiety kończy się na wzgórku łonowym równą linią poprzeczną. Moszna, a zwłaszcza prącie, są owłosione skąpo; najgęściej włosy rosną nad spojeniem łonowym i dokoła nasady prącia.
+
 ### Naczynia
 Mosznę zaopatrują, oprócz naczyń powrózka nasiennego, **gałęzie mosznowe tylne** (*rr. scrotales posteriores*) z tętnicy sromowej wewnętrznej (od tętnicy biodrowej wewnętrznej) oraz mniejsze **gałęzie mosznowe przednie** z tętnic sromowych zewnętrznych (od tętnicy udowej). Żyły uchodzą częściowo do żyły sromowej wewnętrznej, częściowo do żyły odpiszczelowej.
 
@@ -86,9 +89,9 @@ W przebiegu powrózka odróżnia się odcinek pachwinowy, położony w kanale pa
 
 Naczyniom towarzyszą sploty nerwowe: w części przedniej splot jądrowy (*plexus testicularis*), w tylnej splot nasieniowodowy (*plexus deferentialis*). Osłonki i dźwigacz jądra zaopatruje gałąź płciowa nerwu płciowo-udowego.
 
-Poza tym w powrózku biegnie **tętnica dźwigacza jądra** (*a. cremasterica*), gałąź tętnicy nabrzusznej dolnej, która zaopatruje osłonki, oraz pasmo łącznotkankowe – **pozostałość wyrostka pochwowego otrzewnej** (*vestigium processus vaginalis peritonei*). Między naczyniami przebiegają podłużne pasemka gładkich komórek mięśniowych, które łączą się z mięśniówką osłonek i sprowadzają rozciągnięty powrózek do poprzedniej długości.
+Poza tym w powrózku biegnie **tętnica dźwigacza jądra** (*a. cremasterica*), gałąź tętnicy nabrzusznej dolnej, która zaopatruje osłonki, oraz pasmo łącznotkankowe – **pozostałość wyrostka pochwowego otrzewnej** (*vestigium processus vaginalis peritonei*). Między naczyniami przebiegają podłużne pasemka gładkich komórek mięśniowych, które łączą się z mięśniówką osłonek. Razem z mięśniówką ścian naczyń sprowadzają one sztucznie wyciągnięty powrózek do poprzedniej długości; biernie pomagają w tym liczne włókna sprężyste.
 
-- ~ Żyły splotu wiciowatego nie mają zastawek, łatwo więc powstaje w nich zastój – częściej w powrózku lewym, bo lewa żyła jądrowa uchodzi pod kątem prostym do żyły nerkowej, a nie wprost do żyły głównej dolnej. Rozszerzenie splotu to żylaki powrózka nasiennego (*varicocele*).
+- ~ Żyły splotu wiciowatego nie mają zastawek, łatwo więc powstaje w nich zastój, zwłaszcza w powrózku lewym. Bochenek przypuszcza, że przyczyną jest gorszy odpływ: lewa żyła jądrowa nie uchodzi, jak prawa, wprost do żyły głównej dolnej, lecz najpierw pod kątem prostym do żyły nerkowej lewej. Rozszerzenie splotu to żylaki powrózka nasiennego (*varicocele*).
 - ~ Na s. 278 Bochenek pisze, że tętnice jądra, najądrza i nasieniowodu nie zespalają się w powrózku z tętnicami osłonek. W innych miejscach (t. IV, s. 251 i 263; t. V, s. 372 i 417) podaje jednak ich zespolenie z tętnicą dźwigacza jądra.
 
 ## Prącie (s. 279–282)
@@ -137,7 +140,7 @@ Od wewnętrznej powierzchni błony białawej odchodzą **beleczki** (*trabeculae
 ### Ciało gąbczaste
 **Ciało gąbczaste prącia** (*corpus spongiosum penis*) jest dłuższe i cieńsze od ciał jamistych. Cewka moczowa przebiega w nim prawie na całej długości: omija tylko tylny koniec opuszki. Odróżnia się w nim trzy części:
 
-- **opuszkę prącia** (*bulbus penis*) – wypuklony koniec tylny, który tworzy główną część korzenia prącia. Jej strona górna jest mocno złączona z przeponą moczowo-płciową, a wolną powierzchnię pokrywa mięsień opuszkowo-gąbczasty, pomagający w wytrysku nasienia. Cewka moczowa nie wchodzi do tylnego końca opuszki, lecz mniej więcej 1,5 cm dalej ku przodowi. Opuszka sięga dalej ku odbytowi niż odnogi prącia. Nie przyczepia się do kości, lecz leży swobodnie w częściach miękkich krocza i jest tam łatwo wyczuwalna;
+- **opuszkę prącia** (*bulbus penis*) – wypuklony koniec tylny, który tworzy główną część korzenia prącia. Jej strona górna jest mocno złączona z przeponą moczowo-płciową, a wolną powierzchnię pokrywa mięsień opuszkowo-gąbczasty, pomagający w wytrysku nasienia. Cewka moczowa nie wchodzi do tylnego końca opuszki, lecz mniej więcej 1,5 cm dalej ku przodowi. Opuszka sięga dalej ku odbytowi niż odnogi prącia. Nie przyczepia się do kości, lecz leży swobodnie w częściach miękkich krocza i jest tam łatwo wyczuwalna. Od tyłu i góry często wcina się w nią cienka przegroda łącznotkankowa – ślad parzystej budowy, częściowo dzielący opuszkę na dwie połowy;
 - **część pośrednią**, czyli właściwe ciało gąbczaste – długą i wąską, leżącą w rowku na dolnej stronie ciał jamistych; cewka biegnie mniej więcej w jej osi, nieco bliżej powierzchni górnej;
 - **żołądź prącia** – silnie powiększony koniec przedni, w który od tyłu wsuwają się końce ciał jamistych. Tkanka gąbczasta żołędzi tworzy jedną całość z ciałem gąbczastym, a od ciał jamistych jest całkowicie oddzielona.
 
@@ -148,13 +151,15 @@ Wzwód prącia (*erectio penis*) polega na tym, że jamki silnie wypełniają si
 
 Do wypełnienia jamek muszą współdziałać trzy czynniki: poszerzenie tętnic, rozluźnienie mięśniówki beleczek oraz zamknięcie albo zwężenie żył odprowadzających. Żyły zaciska prawdopodobnie sama napięta błona biaława, przez którą przechodzą. Gdy dopływ krwi tętniczej ustaje, krew powoli odpływa z jamek i prącie wiotczeje.
 
+Jamki są włączone między tętnice a żyły bez pośrednictwa sieci włosowatej, a wypełniająca je krew prawie nie służy przemianie materii – jej zadanie jest głównie hydrostatyczne (usztywnia narząd). Ten **krwiobieg czynnościowy** (*vasa publica*) służy wzwodowi. Tkanki odżywia osobny, skąpy **krwiobieg odżywczy** (*vasa privata*): nieliczne naczynia włosowate w większych beleczkach i pod błoną białawą, z których krew spływa do jamek.
+
 Ciało gąbczaste także wypełnia się krwią, ale odpływ z niego nie jest hamowany; główną jego drogą jest żyła grzbietowa prącia. Dlatego nawet w najsilniejszym wzwodzie ciało gąbczaste, choć grubieje i wydłuża się, pozostaje miękkie, a cewka moczowa jest drożna dla nasienia.
 
 ## Osłonki i naczynia prącia (s. 286–291)
 ### Osłonki trzonu
 Ciała jamiste i ciało gąbczaste objęte są wspólnymi, współśrodkowymi osłonkami, które u nasady prącia przechodzą w odpowiednie warstwy okolic sąsiednich. Nie licząc błony białawej, jest ich cztery. Od zewnątrz są to:
 
-- **skóra** – cienka, delikatna, bez tkanki tłuszczowej. Na stronie cewkowej w linii pośrodkowej biegnie ciemniejsze pasmo, czasem wyraźny **szew prącia** (*raphe penis*), przedłużający się w szew moszny i szew krocza. Szew jest śladem parzystego zawiązka: u noworodka widać go zawsze, u dorosłego rzadko;
+- **skóra** – cienka, delikatna, bez tkanki tłuszczowej i prawie nieowłosiona (poza korzeniem prącia). Na stronie cewkowej w linii pośrodkowej biegnie ciemniejsze pasmo, czasem wyraźny **szew prącia** (*raphe penis*), przedłużający się w szew moszny i szew krocza. Szew jest śladem parzystego zawiązka: u noworodka widać go zawsze, u dorosłego rzadko;
 - **osłonka mięśniowa** (*tunica muscularis*) – luźna warstwa wiązek mięśniówki gładkiej na wewnętrznej powierzchni skóry; jest przedłużeniem błony kurczliwej moszny i dlatego bywa nazywana błoną kurczliwą prącia (*tunica dartos penis*). W spoczynku swoim napięciem dopasowuje skórę do prącia, we wzwodzie wiotczeje;
 - **powięź powierzchowna prącia** (*fascia penis superficialis*) – osłonka łącznotkankowa wiotka. Odpowiada powięzi podskórnej brzucha i powięzi nasiennej zewnętrznej moszny. Jest bogata we włókna sprężyste i prawie nie zawiera tłuszczu. Jej skóra prącia zawdzięcza sprężystość i wielką przesuwalność; biegną w niej powierzchowne naczynia i nerwy;
 - **powięź głęboka prącia** (*fascia penis profunda*) – osłonka łącznotkankowa włóknista. Obejmuje ciała jamiste i ciało gąbczaste razem z ich błonami białawymi i spina je w jedną całość. Ku tyłowi przechodzi w powięź powierzchowną krocza, u nasady prącia łączy się z więzadłem procowatym i wieszadłowym, a z przodu kończy się na tylnej granicy żołędzi. Jest sprężysta i rozciągliwa.
@@ -170,7 +175,7 @@ Na przekroju poprzecznym trzonu widać kolejno od zewnątrz: skórę, osłonkę 
 Na przekroju przez tylną część żołędzi widać w środku końce obu ciał jamistych z przegrodą, a pod nimi ciało gąbczaste z cewką. Od góry i z boków obejmuje je tkanka żołędzi, a całość otacza napletek. Na przekroju przez przednią część żołędzi ciał jamistych już nie ma: jest tylko tkanka żołędzi, przegroda żołędzi i dół łódkowaty cewki, którego światło jest szczeliną ustawioną strzałkowo.
 
 ### Naczynia
-Prącie otrzymuje krew z dwóch źródeł. Od strony krocza dochodzi z obu stron **tętnica sromowa wewnętrzna** (*a. pudenda interna*), gałąź tętnicy biodrowej wewnętrznej. Od przodu dochodzą **tętnice sromowe zewnętrzne** (*aa. pudendae externae*) od tętnicy udowej; ich gałęzie mosznowe przednie zaopatrują w prąciu tylko skórę. Ciała jamiste i ciało gąbczaste zaopatruje wyłącznie tętnica sromowa wewnętrzna, przez cztery gałęzie (t. IV, s. 291; t. V, s. 411–412):
+Prącie otrzymuje krew z dwóch źródeł. Od strony krocza dochodzi z obu stron **tętnica sromowa wewnętrzna** (*a. pudenda interna*), gałąź tętnicy biodrowej wewnętrznej. Od przodu dochodzą **tętnice sromowe zewnętrzne** (*aa. pudendae externae*) od tętnicy udowej; ich gałęzie mosznowe przednie zaopatrują w prąciu tylko skórę i zespalają się tam z gałęziami mosznowymi tylnymi oraz z tętnicą grzbietową prącia. Ciała jamiste i ciało gąbczaste zaopatruje wyłącznie tętnica sromowa wewnętrzna, przez cztery gałęzie (t. IV, s. 291; t. V, s. 411–412). Sama tętnica sromowa wewnętrzna wychodzi z miednicy przez otwór kulszowy większy, owija się dokoła kolca kulszowego i przez otwór kulszowy mniejszy wraca pod dno miednicy. Dalej biegnie w kanale sromowym i przez przeponę moczowo-płciową, a pod spojeniem łonowym dzieli się na tętnicę głęboką i grzbietową prącia (t. V, s. 409–410). Jej cztery gałęzie do prącia:
 
 | Tętnica | Przebieg | Co zaopatruje |
 | **opuszki prącia** (*a. bulbi penis*; w t. IV: tętnica opuszkowa prącia) – gałąź boczna | gruba i krótka; odchodzi w przeponie moczowo-płciowej i od góry i tyłu wchodzi do opuszki | opuszkę, tylną czwartą część ciała gąbczastego, przeponowy odcinek cewki, gruczoły opuszkowo-cewkowe |
@@ -192,7 +197,7 @@ Większość żył prącia ma zastawki.
 ### Położenie i kształt
 **Gruczoł krokowy**, czyli **stercz** (*prostata*), jest nieparzystym narządem mięśniowo-gruczołowym. Położeniem wiąże się z układem moczowym, ale czynnościowo należy do układu płciowego. Leży głęboko w miednicy małej: poniżej pęcherza, powyżej przepony moczowo-płciowej, ku tyłowi od dolnej części spojenia łonowego i do przodu od bańki odbytnicy. Obejmuje część sterczową cewki moczowej, a przez otaczającą go powięź łączy się ze ścianami i trzewami miednicy małej.
 
-Kształtem przypomina kasztan jadalny – krótki stożek spłaszczony od przodu ku tyłowi. U dorosłego ma około 3 cm wysokości, 4 cm szerokości i 2,5 cm grubości; waży 20–25 g. Pełny rozwój osiąga w wieku 20–25 lat.
+Kształtem przypomina kasztan jadalny – krótki stożek spłaszczony od przodu ku tyłowi. U dorosłego ma około 3 cm wysokości, 4 cm szerokości i 2,5 cm grubości; waży 20–25 g. Jest szaroróżowy, jędrny i sprężysty, a jego zbity miąższ trudno rozerwać. Pełny rozwój osiąga w wieku 20–25 lat.
 
 - **Wierzchołek** (*apex*) zwraca się do przodu i ku dołowi; przylega do przepony moczowo-płciowej, a nawet wnika nieco w jej mięśniówkę. Dlatego gruczoł sąsiaduje blisko z opuszką prącia i gruczołami opuszkowo-cewkowymi.
 - **Podstawa** (*basis*), czyli powierzchnia górna, jest największa i zwraca się ku górze i nieco do przodu. Jej część przednia jest ściśle złączona z przednią częścią dna pęcherza (szyjką pęcherza): tu cewka moczowa wchodzi do gruczołu, a wiązki mięśniowe pęcherza wnikają w jego miąższ. W części tylnej leży poprzeczna rynienka, przez którą wchodzą przewody wytryskowe; bocznie przylegają pęcherzyki nasienne.
@@ -201,14 +206,14 @@ Kształtem przypomina kasztan jadalny – krótki stożek spłaszczony od przodu
 - **Powierzchnie dolno-boczne** (*facies inferolaterales*) graniczą z przyśrodkową stroną dźwigacza odbytu oraz ze splotem żylnym pęcherzowym, który wypełnia rynienkę między podstawą gruczołu a pęcherzem.
 
 ### Płaty
-Płytki, pośrodkowy rowek na powierzchni tylnej zaznacza granicę między **płatem prawym i lewym** (*lobus dexter et sinister*). Oba płaty wystają nieco kopulasto ku górze, tak że powierzchnia tylna ma kształt serca z kart. Cewka moczowa przebiega przez gruczoł ekscentrycznie, bliżej powierzchni przedniej, i dzieli go na mniejszą część przednią, łączącą oba płaty, oraz większą część tylną. Wchodzi do gruczołu przez podstawę, a wychodzi z niego nieznacznie do przodu od wierzchołka. Część tylną przenikają przewody wytryskowe, które biegną ku dołowi i do przodu. Klinowaty odcinek zawarty między cewką a przewodami wytryskowymi wyróżnia się jako **cieśń**, czyli **węzinę gruczołu krokowego** (*isthmus prostatae*), albo **płat środkowy** (*lobus medius*).
+Płytki, pośrodkowy rowek na powierzchni tylnej zaznacza granicę między **płatem prawym i lewym** (*lobus dexter et sinister*). Oba płaty wystają nieco kopulasto ku górze, tak że powierzchnia tylna ma kształt serca z kart. Cewka moczowa przebiega przez gruczoł z góry na dół słabym łukiem wypukłym ku tyłowi, ekscentrycznie, bliżej powierzchni przedniej, i dzieli go na mniejszą część przednią, łączącą oba płaty, oraz większą część tylną. Wchodzi do gruczołu przez podstawę, a wychodzi z niego nieznacznie do przodu od wierzchołka. Część tylną przenikają przewody wytryskowe, które biegną ku dołowi i do przodu. Klinowaty odcinek zawarty między cewką a przewodami wytryskowymi wyróżnia się jako **cieśń**, czyli **węzinę gruczołu krokowego** (*isthmus prostatae*), albo **płat środkowy** (*lobus medius*).
 
 - ~ Płat środkowy często powiększa się w starszym wieku; przyjmuje się, że z braku lub osłabienia męskiego hormonu płciowego. Uciska wtedy dno pęcherza i początek cewki i może szybko zwęzić jej ujście wewnętrzne – jest to częsta przeszkoda w oddawaniu moczu u starszych mężczyzn.
 
 ### Umocowanie i powięź
 Gruczoł krokowy jest silnie umocowany; nawet przy wypełnionym pęcherzu lub odbytnicy prawie nie zmienia położenia. Ustala go przechodząca przezeń cewka moczowa, pasma mięśniowe biegnące z jego powierzchni na pęcherz i na przeponę moczowo-płciową, więzadła i mięsień łonowo-sterczowy (*ligamenta puboprostatica*, *m. puboprostaticus*) oraz otaczająca go tkanka łączna.
 
-Wewnętrzna warstwa tej tkanki, przeplatana mięśniówką gładką, tworzy torebkę gruczołu – **powięź sterczu** (*fascia prostatae*). Większość splotu żylnego obejmującego gruczoł leży na zewnątrz od niej.
+Wewnętrzna warstwa tej tkanki, przeplatana mięśniówką gładką, tworzy torebkę gruczołu – **powięź sterczu** (*fascia prostatae*), mocną i gładką zwłaszcza na powierzchni tylnej. Większość splotu żylnego obejmującego gruczoł leży na zewnątrz od niej.
 
 - ~ Ma to znaczenie praktyczne: po przecięciu powięzi gruczoł daje się wyłuszczyć na tępo, bez większego krwotoku.
 
@@ -222,13 +227,13 @@ Wydzielina gruczołu krokowego jest mętną, białawą cieczą o odczynie zasado
 ### Naczynia
 Tętnice gruczołu krokowego są drobnymi gałązkami głównie **tętnic pęcherzowych dolnych** (*aa. vesicales inferiores*), częściowo także tętnicy odbytniczej dolnej. Biegną między żyłami splotu sterczowego i dochodzą do torebki i miąższu. Tom V dodaje małe gałęzie wprost z tętnicy sromowej wewnętrznej (s. 410), a nieraz także z tętnicy odbytniczej środkowej (s. 408).
 
-Żyły miąższu przechodzą przez torebkę i uchodzą do **splotu sterczowego** (*plexus prostaticus*), który otacza gruczoł dokoła. Splot łączy się z żyłami odbytnicy, pęcherzyków nasiennych i splotem pęcherzowym, a krew odprowadza do żył pęcherzowych i żyły biodrowej wewnętrznej (t. V, s. 535–536).
+Żyły miąższu przechodzą przez torebkę i uchodzą do **splotu sterczowego** (*plexus prostaticus*), który otacza gruczoł dokoła. Splot łączy się z żyłami odbytnicy i pęcherzyków nasiennych, ze splotem pęcherzowym i z żyłą sromową wewnętrzną, a krew odprowadza do żył pęcherzowych i żyły biodrowej wewnętrznej (t. V, s. 535–536).
 
-## Gruczoły opuszkowo-cewkowe (s. 305–306)
+## Gruczoły opuszkowo-cewkowe (s. 305–307)
 **Gruczoły opuszkowo-cewkowe** (*glandulae bulbourethrales*) są parzyste i odpowiadają gruczołom przedsionkowym większym u kobiety. Mają postać okrągławych, zbitych ciał wielkości ziarna grochu (5–8 mm). Leżą blisko linii pośrodkowej w obrębie przepony moczowo-płciowej, tuż powyżej tylnego końca opuszki prącia i ku tyłowi od cewki moczowej, objęte włóknami mięśnia poprzecznego głębokiego krocza.
 
 **Przewód gruczołu opuszkowo-cewkowego** (*ductus glandulae bulbourethralis*) ma 3–4 cm długości. Przebija powięź dolną przepony moczowo-płciowej, biegnie w kącie między opuszką prącia a cewką, przechodzi skośnie przez opuszkę i szczelinowatym otworem w tylnej ścianie cewki uchodzi do dołu opuszki.
 
 Są to gruczoły śluzowe. Ich jasna, ciągnąca się, zasadowa wydzielina jest wydalana najprawdopodobniej wcześniej niż nasienie i przygotowuje błonę śluzową cewki na przyjęcie nasienia. Gruczoły zaopatrują gałązki tętnicy opuszki prącia (od tętnicy sromowej wewnętrznej).
 
->> Osłonki jądra odpowiadają kolejno warstwom ściany brzucha: skóra, błona kurczliwa, powięź nasienna zewnętrzna, powięź dźwigacza, dźwigacz jądra, powięź nasienna wewnętrzna, osłonka pochwowa. Powrózek nasienny: z tyłu nasieniowód z tętnicą nasieniowodu, z przodu tętnica jądrowa i splot wiciowaty. Prącie: dwa ciała jamiste (odnogi, przegroda) i ciało gąbczaste (opuszka, żołądź) z cewką; osłonki: skóra, osłonka mięśniowa, powięź powierzchowna, powięź głęboka; tętnice od sromowej wewnętrznej: opuszki prącia, cewki moczowej, głęboka i grzbietowa prącia. Gruczoł krokowy: podstawa, wierzchołek, płat prawy, lewy i środkowy; przewodziki sterczowe uchodzą przy wzgórku nasiennym.
+>> Osłonki jądra odpowiadają kolejno warstwom ściany brzucha: skóra, błona kurczliwa, powięź nasienna zewnętrzna, powięź dźwigacza, dźwigacz jądra, powięź nasienna wewnętrzna, osłonka pochwowa. Powrózek nasienny: z tyłu nasieniowód z tętnicą nasieniowodu, z przodu tętnica jądrowa i splot wiciowaty. Prącie: dwa ciała jamiste (odnogi, przegroda) i ciało gąbczaste (opuszka, żołądź) z cewką; osłonki: skóra, osłonka mięśniowa, powięź powierzchowna, powięź głęboka; tętnice od sromowej wewnętrznej: opuszki prącia, cewki moczowej, głęboka i grzbietowa prącia. Gruczoł krokowy: podstawa, wierzchołek, płat prawy, lewy i środkowy; przewodziki sterczowe uchodzą na wzgórku nasiennym i w jego otoczeniu.

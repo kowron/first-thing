@@ -48,7 +48,7 @@ Po ukończeniu rozwoju trzustka leży więc zaotrzewnowo. Otrzewna pokrywa tylko
 
 Ogon trzustki, razem z końcowymi odcinkami naczyń śledzionowych, wnika między blaszki więzadła przeponowo-śledzionowego i dzięki temu jest bardziej ruchomy.
 
-Głowa łączy się z dwunastnicą tak ściśle – zwłaszcza z jej częścią zstępującą, do której uchodzą przewód żółciowy wspólny i przewód trzustkowy – że na ogół nie da się ich rozdzielić bez uszkodzenia trzustki. Z częścią górną dwunastnicy trzustka nie jest spojona, choć leży bardzo blisko niej.
+Głowa łączy się z dwunastnicą tak ściśle – zwłaszcza z jej częścią zstępującą, do której w połowie jej wysokości uchodzą przewód żółciowy wspólny i przewód trzustkowy – że na ogół nie da się ich rozdzielić bez uszkodzenia trzustki. Z częścią górną dwunastnicy trzustka nie jest spojona, choć leży bardzo blisko niej.
 
 - ~ Położenie głowy i kierunek całej trzustki zależą od położenia dwunastnicy: gdy dwunastnica silnie opada, obniża się też głowa trzustki (s. 339).
 
@@ -58,7 +58,7 @@ Przeważna część trzustki leży w nadpępczu, mniejsza w podżebrzu lewym. G�
 | Część | Od przodu | Od tyłu | Od dołu |
 | głowa | u góry i po prawej początek okrężnicy poprzecznej (połączenie tkanką łączną, bez otrzewnej); niżej otrzewna i pętle jelita cienkiego | żyła główna dolna i naczynia nerkowe prawe; w rowku przy dwunastnicy przewód żółciowy wspólny | część dolna dwunastnicy |
 | szyjka | otrzewna i odźwiernik | początek żyły wrotnej | wcięcie trzustki z naczyniami krezkowymi górnymi |
-| trzon | torba sieciowa, a za nią tylna ściana żołądka | od prawej ku lewej: aorta i początek tętnicy krezkowej górnej; część lędźwiowa przepony i naczynia nerkowe lewe; dolny koniec lewego nadnercza i lewa nerka | zgięcie dwunastniczo-jelitowe i pętle jelita czczego |
+| trzon | tylna ściana żołądka, oddzielona tylko szczeliną torby sieciowej | od prawej ku lewej: aorta i początek tętnicy krezkowej górnej; część lędźwiowa przepony i naczynia nerkowe lewe; dolny koniec lewego nadnercza i lewa nerka | zgięcie dwunastniczo-jelitowe i pętle jelita czczego |
 | ogon | – (wnika między blaszki więzadła przeponowo-śledzionowego) | dolna część śledziony, poniżej wnęki | zgięcie okrężnicy śledzionowe (lewe) |
 
 W rowku między dwunastnicą a prawym i dolnym brzegiem głowy biegną od przodu zespalające się ze sobą gałęzie przednie tętnic trzustkowo-dwunastniczych, górnej i dolnej. Z tyłu, w rowku między głową a górną połową części zstępującej dwunastnicy, leży **przewód żółciowy wspólny**, często całkowicie objęty miąższem głowy.
@@ -66,7 +66,7 @@ W rowku między dwunastnicą a prawym i dolnym brzegiem głowy biegną od przodu
 Powierzchnia dolna trzonu, pokryta otrzewną, przylega do zgięcia dwunastniczo-jelitowego i do pętli jelita czczego. Nad brzegiem górnym leży **pień trzewny** (w t. III: tętnica trzewna), który oddaje tętnicę wątrobową wspólną w prawo i tętnicę śledzionową w lewo; początkowe odcinki obu tych tętnic zwykle przykrywa trzustka. Spod prawego końca brzegu dolnego, we wcięciu trzustki, wychodzą **naczynia krezkowe górne**.
 
 - ~ Trzustka leży w tylnej ścianie torby sieciowej, dlatego dostęp do niej od przodu prowadzi przez torbę sieciową. Najlepiej odsłania ją przecięcie więzadła żołądkowo-okrężniczego poniżej krzywizny większej żołądka i uniesienie żołądka ku górze.
-- ~ Choroby żołądka i dwunastnicy, np. wrzody, mogą się przenosić na trzustkę, bo od żołądka dzieli ją tylko szczelina torby sieciowej. Podobnie mogą przechodzić na nią choroby lewej nerki i odwrotnie.
+- ~ Choroby żołądka (od którego dzieli ją tylko szczelina torby sieciowej), dwunastnicy (wrzody) i początkowej części okrężnicy poprzecznej mogą się przenosić na trzustkę. Choroby lewej nerki mogą przechodzić na trzustkę i odwrotnie.
 
 ## Przewody trzustki (s. 340–342)
 Trzustka ma dwa przewody, które odprowadzają sok trzustkowy do części zstępującej dwunastnicy: główny przewód trzustkowy i przewód trzustkowy dodatkowy.
@@ -97,9 +97,11 @@ Trzustka składa się z dwóch gruczołów, ściśle połączonych w jeden narz�
 
 | Cecha | Gruczoł o wydzielaniu zewnętrznym | Gruczoł dokrewny |
 | udział | znaczna większość miąższu | znacznie mniejsza część |
-| budowa | pęcherzyki wydzielnicze, wstawki i przewody; podobny do surowiczej ślinianki przyusznej | około 2 000 000 wysepek Langerhansa o średnicy 0,1–0,2 mm |
+| budowa | pęcherzyki wydzielnicze, wstawki i przewody; podobny do surowiczej ślinianki przyusznej, ale bez cewek ślinowych | około 2 000 000 wysepek Langerhansa o średnicy 0,1–0,2 mm |
 | wydzielina | fermenty trawienne | insulina |
 | droga | przewodami do dwunastnicy | wprost do krwi |
+
+W części zewnątrzwydzielniczej od obu przewodów trzustkowych odchodzą liczne przewody mniejsze, które przechodzą w długie, rozgałęzione **wstawki** zakończone **pęcherzykami wydzielniczymi**. Często kilka pęcherzyków zrasta się w jeden złożony, a płaskie komórki końca wstawki wnikają w jego głąb – są to **komórki śródpęcherzykowe** (śródgronowe). Właściwe komórki wydzielnicze są najczęściej stożkowate i mają nad jądrem ziarenka z jeszcze nieczynnymi fermentami (zymogen).
 
 Fermenty trzustki to przede wszystkim **trypsyna**, trawiąca białka, **amylaza**, rozszczepiająca cukry złożone, i **lipaza**, rozkładająca tłuszcze na kwasy tłuszczowe i glicerynę. Komórki pęcherzyków wydzielają je w postaci nieczynnej, jako profermenty, które uczynniają się dopiero w dwunastnicy.
 
@@ -123,12 +125,12 @@ Tom V opisuje te tętnice dokładniej. Tętnice trzustkowo-dwunastnicze górne s
 
 Tętnica trzustkowo-dwunastnicza dolna (*a. pancreaticoduodenalis inferior*) jest pierwszą gałęzią prawego obwodu tętnicy krezkowej górnej i zwykle od razu dzieli się na gałąź przednią i tylną. Gałąź przednia łączy się z tętnicą górną przednią w **łuk trzustkowo-dwunastniczy przedni**, gałąź tylna z tętnicą górną tylną w **łuk tylny**. Oba łuki zaopatrują głowę trzustki i dwunastnicę, a krew dopływa do nich z obu końców. Razem tworzą wieniec tętniczy opisany w t. III.
 
-**Trzon i ogon** zaopatrują **gałęzie trzustkowe** (*rami pancreatici*) tętnicy śledzionowej, w liczbie 3–5. Górny brzeg trzustki otrzymuje też małe gałązki od tętnicy wątrobowej wspólnej (t. V, s. 376).
+**Trzon i ogon** zaopatrują **gałęzie trzustkowe** (*rami pancreatici*) tętnicy śledzionowej, w liczbie 3–5 (według t. III). Górny brzeg trzustki otrzymuje też małe gałązki od tętnicy wątrobowej wspólnej (t. V, s. 376).
 
 - ~ Jedna z gałęzi tętnicy śledzionowej jest zwykle większa od innych i bywa nazywana tętnicą trzustkową wielką (*a. pancreatica magna*). Odchodzi blisko początku tętnicy śledzionowej, wnika w głąb gruczołu i dzieli się na gałązkę do ogona i gałązkę do głowy (t. V, s. 378).
 
 ### Żyły
-**Żyły trzustkowo-dwunastnicze** towarzyszą tętnicom. Te, które biegną przed głową, uchodzą do żyły krezkowej górnej; te, które krzyżują jej powierzchnię tylną – również do żyły krezkowej górnej albo bezpośrednio do żyły wrotnej. Kilka drobnych **żył trzustkowych** wlewa się do żyły śledzionowej. Cała krew trzustki odpływa więc do żyły wrotnej.
+**Żyły trzustkowo-dwunastnicze** towarzyszą tętnicom. Te, które biegną przed głową, uchodzą do żyły krezkowej górnej; te, które krzyżują jej powierzchnię tylną – również do żyły krezkowej górnej albo bezpośrednio do żyły wrotnej. Kilka drobnych **żył trzustkowych** wlewa się do żyły śledzionowej (według t. V, s. 538, drobne żyły trzustkowe uchodzą także do żyły krezkowej górnej). Cała krew trzustki odpływa więc do żyły wrotnej.
 
 Tom V (s. 538, 541–542) podaje ujścia dokładnie: żyła trzustkowo-dwunastnicza **dolna** uchodzi do żyły krezkowej górnej, **górna tylna** – samodzielnie do pnia żyły wrotnej, a **górna przednia** – do żyły żołądkowo-sieciowej prawej i przez nią do żyły krezkowej górnej. Żyły przednie i tylne zespalają się ze sobą tak samo jak tętnice.
 
@@ -173,8 +175,8 @@ Układ żyły wrotnej łączy się z układem żył głównych na granicach obsz
 | **zaotrzewnowe**, czyli ścienne (zespół Retziusa) – jelita wtórnie zlepione z tylną ścianą brzucha | żyły ściany okrężnicy wstępującej i zstępującej oraz dwunastnicy → żyły krezkowe górna i dolna | żyły zaotrzewnowe → żyły nerkowe, jądrowe albo jajnikowe → żyła główna dolna | – |
 
 ### Zespolenie pępkowe dokładniej
-Prawidłowo żyły skórne okolicy pępka oddają krew w dwie strony: ku dołowi, żyłą nabrzuszną powierzchowną, do żyły udowej, a ku górze do żyły podobojczykowej albo, przez żyły piersiowo-nabrzuszne, do żyły pachowej. Z tych samych żył skórnych powstają drobne **żyły przypępkowe** (*vv. parumbilicales*). Przez pierścień pępkowy albo przez kresę białą powyżej pępka wchodzą one do więzadła sierpowatego i łączą się w parę pni. Jeden zwykle wnika do zachowanego przewodu w więzadle obłym wątroby i uchodzi do lewej gałęzi żyły wrotnej, pozostałe kończą się przeważnie w miąższu wątroby. W zespoleniu biorą też udział żyły podpowięziowe: nabrzuszna górna i nabrzuszna dolna.
+Prawidłowo żyły skórne okolicy pępka oddają krew w dwie strony: ku dołowi, żyłą nabrzuszną powierzchowną, do żyły udowej, a ku górze do żyły podobojczykowej albo, przez żyły piersiowo-nabrzuszne, do żyły pachowej. Z tych samych żył skórnych powstają drobne **żyły przypępkowe** (*vv. parumbilicales*). Przez pierścień pępkowy albo przez kresę białą powyżej pępka wchodzą one do więzadła sierpowatego i łączą się w parę pni. Jeden zwykle wnika do zachowanego przewodu w więzadle obłym wątroby i uchodzi do lewej gałęzi żyły wrotnej, pozostałe kończą się przeważnie w miąższu wątroby. W zespoleniu biorą też udział żyły podpowięziowe: nabrzuszna górna i nabrzuszna dolna. Tom III (s. 320) nazywa lewą żyłę przypępkową, która wchodzi do więzadła obłego, **żyłą Burowa**.
 
 Gdy odpływ przez wątrobę jest utrudniony, prąd krwi w żyłach przypępkowych się odwraca: krew płynie od wątroby ku ścianie brzucha (t. III, s. 320–321). Zgrubiałe, wężowate żyły skórne układają się wtedy promieniście dokoła pępka i widać je przez skórę jako **głowę meduzy**.
 
->> Trzustka: głowa (wcięcie trzustki, wyrostek haczykowaty) w pętli dwunastnicy, szyjka, trójścienny trzon z guzem sieciowym, ogon przy śledzionie. Leży wtórnie zewnątrzotrzewnowo, w tylnej ścianie torby sieciowej. Przewód trzustkowy uchodzi na brodawce dwunastnicy większej, przewód dodatkowy – na mniejszej. Część zewnątrzwydzielnicza wytwarza trypsynę, amylazę i lipazę, wysepki Langerhansa – insulinę. Głowę zaopatrują tętnice trzustkowo-dwunastnicze górna i dolna, trzon i ogon – gałęzie tętnicy śledzionowej. Żyła wrotna powstaje za szyjką trzustki z żyły krezkowej górnej i śledzionowej (z krezkową dolną); z żyłami głównymi łączą ją zespolenia przełykowe, odbytnicze, pępkowe i zaotrzewnowe.
+>> Trzustka: głowa (wcięcie trzustki, wyrostek haczykowaty) w pętli dwunastnicy, szyjka, trójścienny trzon z guzem sieciowym, ogon przy śledzionie. Leży wtórnie zewnątrzotrzewnowo, w tylnej ścianie torby sieciowej. Przewód trzustkowy uchodzi na brodawce dwunastnicy większej, przewód dodatkowy – na mniejszej. Część zewnątrzwydzielnicza wytwarza trypsynę, amylazę i lipazę, wysepki Langerhansa – insulinę. Głowę zaopatrują tętnice trzustkowo-dwunastnicze górna i dolna, trzon i ogon – gałęzie tętnicy śledzionowej. Żyła wrotna powstaje za szyjką trzustki, zwykle z żyły krezkowej górnej i śledzionowej, która wcześniej przyjęła krezkową dolną; z żyłami głównymi łączą ją zespolenia przełykowe, odbytnicze, pępkowe i zaotrzewnowe.

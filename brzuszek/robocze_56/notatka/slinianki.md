@@ -61,7 +61,7 @@ Gruczoł wypełnia komorę prawie całkowicie. Oprócz niego w komorze leżą, o
 - **żyła zażuchwowa** (w t. III: twarzowa tylna) – bocznie od tętnicy; biegnie ku dołowi za gałęzią żuchwy;
 - **nerw twarzowy** – najbardziej powierzchownie; jego gałęzie końcowe tworzą w gruczole **splot przyuszniczy**.
 
-Leżą tu także węzły chłonne (układu chłonnego w tym podręczniku nie omawiamy).
+Leżą tu także węzły chłonne (układ chłonny tutaj pomijamy).
 
 >! [Klinicznie] Usunięcie przyusznicy bez uszkodzenia splotu nerwu twarzowego jest niewykonalne. Gałęzie splotu rozchodzą się promieniście od małżowiny usznej, dlatego cięcia prowadzi się wzdłuż tych promieni.
 

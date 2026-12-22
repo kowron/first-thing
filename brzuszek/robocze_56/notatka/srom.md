@@ -16,7 +16,7 @@ Części płciowe zewnętrzne kobiety (*partes genitales externae*) obejmuje si�
 
 Srom jest jajowatą wyniosłością o długiej osi ustawionej od przodu ku tyłowi. Z przodu graniczy z przednią ścianą brzucha, z tyłu z kroczem, a po bokach z przyśrodkową powierzchnią ud.
 
-W postawie stojącej wzgórek łonowy prawie całkowicie zakrywa pozostałe części sromu. Wejścia do pochwy chronią kolejno trzy zapory: wargi sromowe większe, które zamykają szparę sromu, wargi sromowe mniejsze i – u dziewicy – błona dziewicza.
+W postawie stojącej wzgórek łonowy prawie całkowicie zakrywa pozostałe części sromu. Przed tym, co mogłoby wniknąć z zewnątrz i zaszkodzić, chronią narządy płciowe kolejno trzy zapory: wargi sromowe większe, które zamykają z obu stron szparę sromu, wargi sromowe mniejsze i – u dziewicy – błona dziewicza.
 
 | Część sromu | Odpowiednik u mężczyzny |
 | wargi sromowe większe | moszna |
@@ -27,7 +27,7 @@ W postawie stojącej wzgórek łonowy prawie całkowicie zakrywa pozostałe czę
 
 ## Wzgórek łonowy i wargi sromowe większe (s. 384–385)
 ### Wzgórek łonowy
-**Wzgórek łonowy** (*mons pubis*) jest wyniosłością skóry, wywołaną dużym skupieniem tkanki tłuszczowej. Leży powyżej spojenia łonowego, w przedniej części sromu, i ma kształt trójkąta. Jego podstawę odgranicza u góry od przedniej ściany brzucha pozioma linia skórna, ramiona boczne odpowiadają przyśrodkowym odcinkom bruzd pachwinowych, a wierzchołek zwraca się ku dołowi i przedłuża w wargi większe. Tkanka tłuszczowa układa się w duże pakiety, rozdzielone przegrodami łącznotkankowymi; od jej ilości zależy grubość wzgórka – zwykle od 2–3 do 7–8 cm.
+**Wzgórek łonowy** (*mons pubis*) jest wyniosłością skóry, wywołaną dużym skupieniem tkanki tłuszczowej. Leży powyżej spojenia łonowego, w przedniej części sromu, i ma kształt trójkąta. Jego podstawę odgranicza u góry od przedniej ściany brzucha pozioma linia skórna, ramiona boczne odpowiadają przyśrodkowym odcinkom bruzd pachwinowych, a wierzchołek zwraca się ku dołowi i przedłuża w wargi większe. Tkanka tłuszczowa układa się w duże pakiety, rozdzielone przegrodami łącznotkankowymi; od jej ilości zależy grubość wzgórka – od 2–3 do 7–8 cm, a u kobiet bardzo otyłych nawet więcej.
 
 Owłosienie łonowe (*pubes*) obejmuje u kobiety wzgórek łonowy i wargi większe i kończy się u góry prostą, poprzeczną linią; u mężczyzny wstępuje trójkątem w kierunku pępka.
 
@@ -45,7 +45,7 @@ Tkanka podskórna warg ma charakter błony kurczliwej moszny: jest bogata we wł
 ## Wargi sromowe mniejsze (s. 388)
 **Wargi sromowe mniejsze** (*labia minora pudendi*) to dwa cienkie, różowoczerwone fałdy skórne. Obejmują z obu stron przedsionek pochwy i zwykle są ukryte między wargami większymi, od których w głębi oddziela je bruzda międzywargowa. Na kształt przypominają nieco koguci grzebień.
 
-Z tyłu wargi mniejsze łączą się delikatnym fałdzikiem – **wędzidełkiem warg sromowych** (*frenulum labiorum pudendi*), które przy pierwszym porodzie zwykle się przedziera. Wędzidełko jest tylną granicą niewielkiego **dołu przedsionka pochwy** (*fossa vestibuli vaginae*), zwanego też dołem łódkowatym.
+Z tyłu wargi mniejsze łączą się – u kobiet, które nie rodziły, przeważnie delikatnym fałdzikiem zwanym **wędzidełkiem warg sromowych** (*frenulum labiorum pudendi*), który przy pierwszym porodzie zwykle się przedziera. Wędzidełko jest tylną granicą niewielkiego **dołu przedsionka pochwy** (*fossa vestibuli vaginae*), zwanego też dołem łódkowatym.
 
 Z przodu każda warga dzieli się na dwa ramiona. **Ramiona boczne** obu warg zachodzą nad łechtaczkę i łączą się nad nią w fałd, który okrywa ją jak kapturek – **napletek łechtaczki** (*preputium clitoridis*). **Ramiona przyśrodkowe** zbiegają się na dolnej powierzchni łechtaczki, tuż pod jej wierzchołkiem, i tworzą **wędzidełko łechtaczki** (*frenulum clitoridis*).
 
@@ -67,7 +67,7 @@ Przy pierwszym stosunku płciowym błona zwykle się naddziera, przeważnie w cz
 ### Gruczoły przedsionkowe
 **Gruczoły przedsionkowe mniejsze** (*glandulae vestibulares minores*) są drobnymi, rozgałęzionymi gruczołami o wydzielinie śluzowej, rozsianymi na dnie przedsionka, niekiedy także w wargach mniejszych.
 
-**Gruczoły przedsionkowe większe** (*glandulae vestibulares majores*) są parzyste i mają wielkość ziarna fasoli. Leżą bocznie od tylnej części przedsionka, częściowo wpuklone w przeponę moczowo-płciową; ich odcinek przedni przykrywa opuszka przedsionka, resztę – mięsień opuszkowo-gąbczasty. Przewód wyprowadzający, długości 1,5–2 cm, uchodzi w tylnej trzeciej części przedsionka, bocznie od błony dziewiczej – w rowku między nią a wargą sromową mniejszą. Obfita wydzielina zwilża i wygładza przedsionek pochwy, ale uchodzi tylko podczas pobudzenia i stosunku płciowego.
+**Gruczoły przedsionkowe większe** (*glandulae vestibulares majores*) są parzyste i mają wielkość ziarna fasoli. Leżą bocznie od tylnej części przedsionka, częściowo wpuklone w przeponę moczowo-płciową; ich odcinek przedni przykrywa opuszka przedsionka, a poza tym okrywa je mięsień opuszkowo-gąbczasty. Przewód wyprowadzający, długości 1,5–2 cm, uchodzi w tylnej trzeciej części przedsionka, bocznie od błony dziewiczej – w rowku między nią a wargą sromową mniejszą. Obfita wydzielina zwilża i wygładza przedsionek pochwy, ale uchodzi tylko podczas pobudzenia i stosunku płciowego.
 
 ## Łechtaczka i opuszki przedsionka (s. 391–392)
 ### Łechtaczka

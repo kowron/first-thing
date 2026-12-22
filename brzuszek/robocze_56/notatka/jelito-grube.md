@@ -185,7 +185,7 @@ Ruchy robaczkowe przebiegają tu podobnie jak w jelicie cienkim, ale w okrężni
 
 ## Naczynia jelita ślepego i okrężnicy (s. 276, 286–287)
 Całe jelito grube zaopatrują dwie tętnice: **krezkowa górna** i **krezkowa dolna**. Szczegóły przebiegu pochodzą z t. V (s. 380–390).
-@fig jelito-grube-tetnice | Tętnice jelita grubego od przodu: gałęzie krezkowej górnej (beż) i dolnej (fiolet) łączą się łukami; granica dzieli okrężnicę poprzeczną na 2/3 i 1/3.
+@fig jelito-grube-tetnice | Tętnice jelita grubego od przodu: obszar krezkowej górnej (beż) i dolnej (fiolet) dzieli okrężnicę poprzeczną na 2/3 i 1/3; gałęzie łączą się łukami.
 
 | Tętnica | Zaopatruje | Gałęzie do jelita grubego |
 | krezkowa górna (*a. mesenterica superior*) | jelito ślepe, wyrostek robaczkowy, okrężnica wstępująca, prawe 2/3 okrężnicy poprzecznej | t. krętniczo-okrężnicza, t. okrężnicza prawa, t. okrężnicza środkowa |

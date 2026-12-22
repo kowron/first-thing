@@ -31,7 +31,7 @@ Koniec górny nerki leży blisko bocznej ściany kręgosłupa, koniec dolny jest
 | żebra na wysokości górnej 1/3 nerki | 11. i 12. | 12.; na 11. zachodzi tylko nieznacznie |
 | wnęka | 1. kręg lędźwiowy | 2. kręg lędźwiowy |
 | koniec dolny | chrząstka między 2. a 3. kręgiem lędźwiowym | połowa wysokości 3. kręgu lędźwiowego |
-| odległość końca dolnego od grzebienia biodrowego | 4–5 cm | około 3 cm |
+| odległość końca dolnego od grzebienia biodrowego (u kobiety nieco mniejsza) | 4–5 cm | około 3 cm |
 
 ## Osłonki nerki (s. 176–180)
 Nerkę otaczają trzy osłonki. Licząc od narządu na zewnątrz są to: **torebka włóknista**, obejmująca tylko nerkę, **torebka tłuszczowa**, wspólna dla nerki i nadnercza, oraz **powięź nerkowa**, do której z przodu przylega otrzewna.
@@ -45,14 +45,14 @@ Nerkę otaczają trzy osłonki. Licząc od narządu na zewnątrz są to: **toreb
 ### Torebka włóknista
 **Torebka włóknista** (*capsula fibrosa*) jest właściwą osłonką nerki. Składa się z dwóch warstw.
 
-Warstwę wewnętrzną tworzy **błona mięśniowa**, czyli **podwłóknista** (*tunica muscularis s. subfibrosa*). Ściśle powleka ona nerkę i zrasta się z jej powierzchnią, tak że nie można jej oddzielić bez uszkodzenia miąższu. Jest cienką warstwą tkanki łącznej, która zawiera sieć gładkich komórek mięśniowych – stąd nazwa. Mięśniówka ta nie może zmniejszyć objętości nerki, ale stawia opór rozciąganiu jej powierzchni. Błona mięśniowa wnika przez wnękę do zatoki i tworzy tam pierścienie mięśniowe dokoła brodawek.
+Warstwę wewnętrzną tworzy **błona mięśniowa**, czyli **podwłóknista** (*tunica muscularis s. subfibrosa*). Ściśle powleka ona nerkę i zrasta się z jej powierzchnią, tak że nie można jej oddzielić bez uszkodzenia miąższu. Jest cienką warstwą tkanki łącznej, która zawiera sieć gładkich komórek mięśniowych – stąd nazwa. Mięśniówka ta nie może zmniejszyć objętości nerki, ale stawia opór rozciąganiu jej powierzchni. Błona mięśniowa wnika przez wnękę do zatoki i bierze tam udział w tworzeniu pierścieni mięśniowych dokoła brodawek.
 
 Warstwę zewnętrzną tworzy **błona włóknista** (*tunica fibrosa*), zbudowana ze zbitej tkanki łącznej z włókien klejodajnych i sprężystych. Z błoną mięśniową jest złączona luźno i w warunkach prawidłowych daje się łatwo zdjąć z nerki – jest to obłuszczenie (*decapsulatio*). Ściślej łączy się z podłożem tylko dokoła wnęki. Przy wnęce dzieli się na dwie blaszki: wewnętrzna wyściela ściany zatoki, zewnętrzna otacza jej zawartość, to jest miedniczkę nerkową i naczynia.
 
 - ~ Zrośnięcie błony włóknistej z powierzchnią nerki świadczy o zmianach chorobowych. W niektórych chorobach obłuszczenie wykonuje się celowo: zwiększa ono ukrwienie nerki i zmniejsza napięcie, gdy nerka jest obrzmiała.
 
 ### Torebka tłuszczowa
-**Torebka tłuszczowa** (*capsula adiposa*) powstaje z luźnej, bogatej w tłuszcz tkanki łącznej przestrzeni zaotrzewnowej. Obejmuje całkowicie nerkę razem z nadnerczem i jest dla niej miękkim podłożem. U noworodka jest jeszcze słabo rozwinięta; u dorosłego zawiera nieraz dużo tłuszczu, zwłaszcza po stronie tylnej, gdzie ma 2–3 cm grubości. Po stronie przedniej miejscami jej brak i tam otrzewna przez powięź nerkową przylega wprost do błony włóknistej. U osób silnie wychudzonych tkanka tłuszczowa torebki zanika.
+**Torebka tłuszczowa** (*capsula adiposa*) powstaje z luźnej, bogatej w tłuszcz tkanki łącznej przestrzeni zaotrzewnowej. Obejmuje całkowicie nerkę razem z nadnerczem i jest dla niej miękkim podłożem. U noworodka jest jeszcze słabo rozwinięta; u dorosłego zawiera nieraz dużo tłuszczu, zwłaszcza po stronie tylnej, gdzie ma 2–3 cm grubości. Po stronie przedniej miejscami jej brak i tam otrzewna przez powięź nerkową przylega wprost do błony włóknistej. U osób silnie wychudzonych tkanka tłuszczowa torebki może zanikać.
 
 ### Powięź nerkowa
 **Powięź nerkowa** (*fascia renalis*) jest błoniastą osłonką, która obejmuje torebkę tłuszczową. Ma dwie blaszki.
@@ -107,6 +107,8 @@ Pola obu nerek są zmienne osobniczo, bo zmienne jest położenie sąsiednich na
 - środkowy, najszerszy pas mięśnia czworobocznego lędźwi;
 - boczny pas rozcięgna początkowego mięśnia poprzecznego brzucha.
 
+Tylną powierzchnię nerki krzyżują ponadto, skośnie ku dołowi i w bok, naczynia podżebrowe, pierwsze i drugie naczynia lędźwiowe oraz nerwy tylnej ściany brzucha.
+
 - ~ Z dwunastnicy i okrężnicy, przyrośniętych do nerki, stany zapalne łatwo przechodzą na powięź nerkową.
 - ~ Nerka leży za otrzewną, dlatego chirurg może dojść do niej od tyłu, bez otwierania jamy otrzewnej: tnie poniżej 12. żebra i równolegle do niego (droga lędźwiowa). Musi przy tym uważać, by nie otworzyć jamy opłucnej.
 
@@ -139,6 +141,8 @@ Tak jak kora wnika między piramidy, tak rdzeń wnika w korę. Z podstaw piramid
 Promienie rdzeniowe, podobnie jak piramidy, zawierają proste odcinki kanalików nerkowych. Część skłębiona zawiera ciałka nerkowe i kręte odcinki kanalików.
 
 **Płat nerkowy** (*lobus renalis*) to piramida wraz z należącą do niej korą. **Zrazik korowy** (*lobulus corticalis*) to niewielki wycinek kory, w którego środku leży promień rdzeniowy, a na granicach biegną naczynia międzyzrazikowe.
+
+- ~ Tkanki łącznej jest w nerce niewiele i nie dzieli ona narządu na płaty ani zraziki; o podziale na zraziki decyduje przebieg naczyń krwionośnych.
 
 ## Nefron i cewka zbiorcza (s. 194–201)
 Nerka jest zbudowana podobnie jak złożony gruczoł cewkowy. Tworzą ją **kanaliki nerkowe** (*tubuli renales*) – delikatne przewody długości około 5 cm, wysłane jednowarstwowym nabłonkiem. W każdym kanaliku odróżnia się dwie części różnego pochodzenia: wydzielniczą – **nefron** – i wyprowadzającą – **cewkę zbiorczą**. W jednej nerce jest 1–1,5 miliona nefronów.
@@ -201,6 +205,8 @@ Rdzeń zaopatrują **tętniczki proste**. **Tętniczki proste właściwe** (*art
 Od tętnic międzyzrazikowych dochodzą ponadto do powierzchni nerki gałęzie torebkowe (*rami capsulares*), które tworzą sieć w torebce włóknistej; dochodzą do niej także naczynia z torebki tłuszczowej.
 
 Krwiobieg nerki nie jest zamknięty. Gałązki tętnicy nerkowej zespalają się z sąsiednimi tętnicami: nadnerczowymi, lędźwiowymi, jądrowymi albo jajnikowymi. Najważniejszym zespoleniem jest **łuk tętniczy okołonerkowy**, który obejmuje brzeg boczny nerki i zaopatruje torebkę tłuszczową. Tworzą go gałęzie torebkowe tętnic międzyzrazikowych oraz gałązki tętnic nadnerczowych, jądrowej (jajnikowej), okrężniczych i lędźwiowych. Mimo tych zespoleń żadna inna tętnica nie może zastąpić tętnicy nerkowej.
+
+Próbowano też dzielić krążenie w nerce na czynnościowe (*vasa publica* – kłębki) i odżywcze (*vasa privata* – naczynia włosowate kanalików). Ściśle rozdzielić się ich jednak nie da: mocz powstaje nie tylko w kłębkach, lecz także w dalszych odcinkach nefronu, więc naczynia włosowate kory mają znaczenie nie tylko odżywcze.
 
 ### Żyły
 Żyły na ogół towarzyszą tętnicom i noszą te same nazwy. Z naczyń włosowatych kory powstają **żyły międzyzrazikowe** (*vv. interlobulares*), z naczyń rdzenia – **żyłki proste** (*venulae rectae*). Uchodzą one do **żył łukowatych** (*vv. arciformes*). Żyły łukowate, inaczej niż tętnice, w pełni zasługują na swoją nazwę: tworzą na podstawie piramid prawdziwe arkady, łączące sąsiednie żyły międzypłatowe. **Żyły międzypłatowe** (*vv. interlobares*) biegną w słupach nerkowych do zatoki, gdzie łączą się w **żyłę nerkową** (*v. renalis*), uchodzącą do żyły głównej dolnej.
