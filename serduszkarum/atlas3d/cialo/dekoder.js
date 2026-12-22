@@ -2,7 +2,22 @@
 // Siatka zapisana jako spacer po trójkątach (symbol na trójkąt), punkty = reszta z przewidywania równoległobokiem,
 // normalne = poprawka do normalnych policzonych z siatki, reszta atrybutów = różnice. Wszystko w gzip+base64 w zwykłym JSON.
 const bajty = b => { if (Uint8Array.fromBase64) return Uint8Array.fromBase64(b); const s = atob(b), u = new Uint8Array(s.length); for (let i = 0; i < u.length; i++) u[i] = s.charCodeAt(i); return u }
-const rozpreż = async b => new Uint8Array(await new Response(new Blob([bajty(b)]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())
+const rozpreż = async b => { const u = bajty(b); if (typeof DecompressionStream === 'undefined') return nadmuchaj(u); return new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()) }
+/** gzip bez pomocy przeglądarki (starsze Safari): zwykły DEFLATE */
+export function nadmuchaj(z) {
+  let i = 10, bit = 0, buf = 0; const o = new Uint8Array(z[z.length - 4] | z[z.length - 3] << 8 | z[z.length - 2] << 16 | z[z.length - 1] << 24 >>> 0); let n = 0
+  const b = k => { while (bit < k) { buf |= z[i++] << bit; bit += 8 } const v = buf & (1 << k) - 1; buf >>>= k; bit -= k; return v }
+  const drzewo = L => { const c = new Uint16Array(16), p = new Uint16Array(16), s = new Uint16Array(L.length); for (const l of L) c[l]++; c[0] = 0; for (let k = 1; k < 16; k++) p[k] = p[k - 1] + c[k - 1]; L.forEach((l, k) => { if (l) s[p[l]++] = k }); return { c, s } }
+  const znak = d => { let kod = 0, pierw = 0, poz = 0; for (let l = 1; l < 16; l++) { kod |= b(1); const c = d.c[l]; if (kod - c < pierw) return d.s[poz + kod - pierw]; poz += c; pierw = pierw + c << 1; kod <<= 1 } throw Error('gzip') }
+  const LB = [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258], LX = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0], DB = [1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577], DX = i => i < 2 ? 0 : (i >> 1) - 1
+  for (let kon = 0; !kon;) {
+    kon = b(1); const typ = b(2); if (!typ) { bit = buf = 0; const l = z[i] | z[i + 1] << 8; i += 4; o.set(z.subarray(i, i + l), n); n += l; i += l; continue }
+    let l, d; if (typ === 1) { l = drzewo(Array.from({ length: 288 }, (_, k) => k < 144 ? 8 : k < 256 ? 9 : k < 280 ? 7 : 8)); d = drzewo(Array(30).fill(5)) }
+    else { const nl = b(5) + 257, nd = b(5) + 1, nc = b(4) + 4, C = Array(19).fill(0), K = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]; for (let k = 0; k < nc; k++) C[K[k]] = b(3); const dc = drzewo(C), L = []; while (L.length < nl + nd) { const s = znak(dc); if (s < 16) L.push(s); else { const p = s === 16 ? L[L.length - 1] : 0; let r = s === 16 ? 3 + b(2) : s === 17 ? 3 + b(3) : 11 + b(7); while (r--) L.push(p) } } l = drzewo(L.slice(0, nl)); d = drzewo(L.slice(nl)) }
+    for (;;) { const s = znak(l); if (s < 256) o[n++] = s; else if (s === 256) break; else { let k = LB[s - 257] + b(LX[s - 257]); const q = znak(d), od = DB[q] + b(DX(q)); while (k--) { o[n] = o[n - od]; n++ } } }
+  }
+  return o
+}
 const oddech = () => new Promise(r => setTimeout(r))
 
 /** normalne ważone polem dla punktów [v0, v0+n) i trójkątów [t0, t1) – ta sama funkcja w koderze i dekoderze */

@@ -126,8 +126,8 @@ def uprosc(zad):
     if not zad: return []
     b = b''; D = []; wsad = []
     for z in zad:
-        v, t, cel, bl = z[:4]; w = z[4] if len(z) > 4 else .5; n = normalne(v, t); wsad.append((v, n))
-        D.append(dict(v=[len(b), len(v)], cel=int(cel), bl=float(bl), w=w)); b += np.asarray(v, '<f4').tobytes()+np.asarray(n, '<f4').tobytes(); D[-1]['t'] = [len(b), len(t)]; b += np.asarray(t, '<u4').tobytes()
+        v, t, cel, bl = z[:4]; w = z[4] if len(z) > 4 else .5; o = z[5] if len(z) > 5 else {}; n = o['n'] if o.get('n') is not None else normalne(v, t); wsad.append((v, n))
+        D.append(dict(v=[len(b), len(v)], cel=int(cel), bl=float(bl), w=w, lock=bool(o.get('lock')))); b += np.asarray(v, '<f4').tobytes()+np.asarray(n, '<f4').tobytes(); D[-1]['t'] = [len(b), len(t)]; b += np.asarray(t, '<u4').tobytes()
     p = f'{ROB}u{os.getpid()}'; open(p+'.bin', 'wb').write(b); json.dump(D, open(p+'.json', 'w'))
     r = subprocess.run(['node', C3+'/uprosc.mjs', p], capture_output=True, text=True)
     if r.returncode: raise RuntimeError(r.stderr[-2000:])
@@ -135,6 +135,10 @@ def uprosc(zad):
     for (v, n), w in zip(wsad, W):
         t = np.frombuffer(B, '<u4', w[1], w[0]).reshape(-1, 3).astype('i8'); u = np.zeros(len(v), bool); u[t.ravel()] = True; m = np.cumsum(u)-1; out.append((v[u], m[t], n[u], u))
     for e in ('.bin', '.json', '.wyj.bin', '.wyj.json'): os.remove(p+e)
+    for i, z in enumerate(zad):      # siatki o splątanej budowie (stykające się ścianki): zwykłe upraszczanie kwadrykami, normalne i włókna z najbliższego punktu gęstej
+        if len(out[i][1]) > 1.35*z[2]+40:
+            import fast_simplification as fs; from scipy.spatial import cKDTree
+            v0, n0 = wsad[i]; v, t = fs.simplify(np.asarray(v0, 'f4'), np.asarray(z[1], 'i4'), target_count=int(z[2])); v, t = zgrzej(np.asarray(v, 'f8'), np.asarray(t, 'i8'), 1e-4); d, j = cKDTree(v0).query(v, k=4); m = normalne(v, t); q = (n0[j]*m[:, None]).sum(2); j = j[np.arange(len(v)), np.argmax(q-d*.2, axis=1)]; out[i] = (v, t, n0[j], j)
     return out
 
 # ---------- woksele ----------

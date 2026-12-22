@@ -134,6 +134,7 @@ for n in range(7):
     ys = skora_y(x, zz)
     A = list(PP[0][:2])+[(41, ys+8, 1316)] if n == 0 else [(x, (s[1]+ys)/2-1, zz), (x+.6, ys+7, zz-.4)][:2 if n < 6 else 1]
     P = nac('t-piersiowa-wewn--gg-przeszywajace', A+[(A[-1][0]+7, skora_y(A[-1][0]+7, zz-2.5)+4.6, zz-2.5), (A[-1][0]+16, skora_y(A[-1][0]+16, zz-6)+4.4, zz-6), (A[-1][0]+27, skora_y(A[-1][0]+27, zz-8)+4.4, zz-8)], (.75, .6, .35), p0=s, cz=n, S_=KOSCI if n else None, o=.8, wsp=1.)
+    if n == 6: continue                                                                                             # tu już wyrostek mieczykowaty – bez gałązki przyśrodkowej
     q = A[-1]; xm = max(q[0]-22, 5) if n < 6 else q[0]-17; nac('t-piersiowa-wewn--gg-przeszywajace', [(q[0]-7, skora_y(q[0]-7, zz+1)+4.4, zz+1), (q[0]-14, skora_y(q[0]-14, zz+3)+(3.6 if n == 5 else 4.2 if n else 5.4), zz+3), (xm, skora_y(xm, zz+3)+(3 if n == 5 else 3.7 if n else 5), zz+3.5)][:3 if n < 6 else 1]+[(q[0]-8, skora_y(q[0]-8, zz-6)+2.2, zz-6)]*(n == 6), (.5, .35), od='t-piersiowa-wewn--gg-przeszywajace', p0=q, pcz=n, cz=10+n)
 # gg. mostkowe: na tylną powierzchnię mostka, z drugostronnymi – sieć tylna mostka
 MO = [1301, 1282, 1262, 1241, 1220, 1200, 1186]
@@ -175,7 +176,7 @@ def prz_zew(p, dz, o=.8):
 def sciana(p, dz, gl=4.5, skret=0.):
     """punkt w ścianie brzucha: gl mm w głąb od wewnętrznej powierzchni m. skośnego zewnętrznego"""
     c = np.array([15, -110, p[2]+dz]); k = np.array([p[0]-15, p[1]+110, 0]); a = np.radians(skret); k = np.array([k[0]*np.cos(a)-k[1]*np.sin(a), k[0]*np.sin(a)+k[1]*np.cos(a), 0]); k /= np.linalg.norm(k); h = EO.promien(c, k); return h[0]-k*gl if len(h) else p+[0, 0, dz]
-for n, f in enumerate((.23, .43, .66, .88)): p = MPO[int(f*(len(MPO)-1))]; nac('t-miesniowo-przeponowa', [prz_zew(p, 9), prz_zew(p, 20), prz_zew(p, 32)], (.6, .35), od='t-miesniowo-przeponowa', p0=p, cz=1+n)
+for n, f in enumerate((.23, .43, .66, .88)): p = MPO[int(f*(len(MPO)-1))]; nac('t-miesniowo-przeponowa', [prz_zew(p, 9), prz_zew(p, 20), prz_zew(p, 32)], (.6, .35), od='t-miesniowo-przeponowa', p0=p, cz=1+n, S_=SCI, o=.7)
 for n, f in enumerate((.35, .72, .97)): p = MPO[int(f*(len(MPO)-1))]; nac('t-miesniowo-przeponowa', [sciana(p, -9), sciana(p, -20, 4.5, 5), sciana(p, -31, 4.5, 9)], (.6, .35), od='t-miesniowo-przeponowa', p0=p, cz=5+n)
 # t. nabrzuszna górna: przez trójkąt mostkowo-żebrowy, na tylną powierzchnię m. prostego do pępka
 EPS = [(28.5, -202.6, 1154), (26, -203, 1145), (25.2, -203.8, 1135), (26, -204.6, 1122), (28, -204.6, 1106), (30.5, -203.6, 1090), (32.5, -202, 1074), (33.8, -200, 1057), (34, -198, 1040), (33, -196, 1024)]

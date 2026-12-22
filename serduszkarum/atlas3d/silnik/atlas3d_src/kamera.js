@@ -62,7 +62,7 @@ export class Kamera {
   gora(e, anul) {
     const q = this.pal.get(e.pointerId); if (!q) return; this.pal.delete(e.pointerId); try { this.el.releasePointerCapture(e.pointerId); } catch { /* */ }
     if (this.pal.size) { this.dwa = null; this.kotOb = null; for (const p of this.pal.values()) { p.x0 = p.x; p.y0 = p.y; } return; }
-    this.el.classList.remove('ciag'); this.dwa = null; if (e.timeStamp - this.tOst > 90 || this.bezRuchu) this.v = { az: 0, el: 0, x: 0, y: 0 };
+    this.el.classList.remove('ciag'); this.dwa = null; if (e.timeStamp - this.tOst > 90 || this.bezRuchu) this.v = { az: 0, el: 0, x: 0, y: 0 }; { const v = this.v; v.az = ogr(v.az, -.2, .2); v.el = ogr(v.el, -.12, .12); v.x = ogr(v.x, -2.2, 2.2); v.y = ogr(v.y, -2.2, 2.2); }
     if (!this.ruszone && !anul && e.timeStamp - q.t0 < 650) { this.v = { az: 0, el: 0, x: 0, y: 0 }; const o = this.ostKlik, p = [q.x0, q.y0], dwa = o && e.timeStamp - o.t < 340 && Math.hypot(o.p[0] - p[0], o.p[1] - p[1]) < 26; this.ostKlik = dwa ? null : { t: e.timeStamp, p }; if (e.button !== 2) this.hak.klik(p, q.typ, dwa, q.cel); }
     this.hak.zadanie();
   }
@@ -78,11 +78,11 @@ export class Kamera {
     let e = this.elw + b; if (e > 78) e = this.elw + b * Math.max(0, (90 - this.elw) / 24); if (e < -78) e = this.elw + b * Math.max(0, (90 + this.elw) / 24); this.elw = ogr(e, -88, 88); this.az = this.az + a; const k = this.kotOb; k.dl *= Math.exp(-(Math.abs(a) + Math.abs(b)) / 14); this.przypnij(k.p, k.sx, k.sy, k.dl);
   }
   // ——— ruch własny ———
-  przerwij() { if (this.lot) { this.lot = null; } this.lnC = null; this.kot = null; }
+  przerwij() { const l = this.lot; this.lot = null; this.lnC = null; this.kot = null; if (l) l.ok(false); }
   /** lot do {az, el, cel, skala}; droga łagodnie oddala się po drodze (van Wijk) */
   lec(B, czas) {
     const A = { az: this.az, el: this.elw, cel: this.cel.slice(), w: 1 / this.skala }; let da = B.az == null ? 0 : ((B.az - A.az + 540) % 360 + 360) % 360 - 180; const b = { az: A.az + da, el: B.el ?? A.el, cel: B.cel || A.cel, w: 1 / (B.skala || this.skala) }; this.przerwij(); this.v = { az: 0, el: 0, x: 0, y: 0 }; this.kotOb = null;
-    if (this.bezRuchu || czas === 0) { this.az = b.az; this.elw = b.el; this.cel = b.cel.slice(); this.lnS = -Math.log(b.w); this.licz(); this.hak.zadanie(); return Promise.resolve(); }
+    if (this.bezRuchu || czas === 0) { this.az = b.az; this.elw = b.el; this.cel = b.cel.slice(); this.lnS = -Math.log(b.w); this.licz(); this.hak.zadanie(); return Promise.resolve(true); }
     const d = Math.hypot(...b.cel.map((x, i) => x - A.cel[i])) * 1e-3, w0 = A.w, w1 = b.w, rho = 1.25, r2 = rho * rho, r4 = r2 * r2; let S, f;
     if (d < 1e-4) { S = Math.log(w1 / w0) / rho; f = t => [t, w0 * Math.exp(rho * t * S)]; }
     else { const b0 = (w1 * w1 - w0 * w0 + r4 * d * d) / (2 * w0 * r2 * d), b1 = (w1 * w1 - w0 * w0 - r4 * d * d) / (2 * w1 * r2 * d), q0 = Math.log(Math.sqrt(b0 * b0 + 1) - b0), q1 = Math.log(Math.sqrt(b1 * b1 + 1) - b1); S = (q1 - q0) / rho; f = t => { const s = t * S; return [w0 / (r2 * d) * (Math.cosh(q0) * Math.tanh(rho * s + q0) - Math.sinh(q0)), w0 * Math.cosh(q0) / Math.cosh(rho * s + q0)]; }; }
@@ -94,12 +94,12 @@ export class Kamera {
     for (const k in C) if (M[k] !== C[k]) { const q = this.bezRuchu ? 1 : 1 - Math.exp(-dt / 110); M[k] += (C[k] - M[k]) * q; if (Math.abs(C[k] - M[k]) < .3) M[k] = C[k]; r = true; }
     if (this.lot) {
       const L = this.lot; L.t = Math.min(1, L.t + dt / L.T); const x = L.t, t = x < .5 ? 8 * x * x * x * x : 1 - Math.pow(-2 * x + 2, 4) / 2, e = .35 * (x * x * (3 - 2 * x)) + .65 * t, [u, w] = L.f(e); this.az = L.A.az + (L.b.az - L.A.az) * e; this.elw = L.A.el + (L.b.el - L.A.el) * e; for (let i = 0; i < 3; i++) this.cel[i] = L.A.cel[i] + (L.b.cel[i] - L.A.cel[i]) * u; this.lnS = -Math.log(w); r = true;
-      if (L.t >= 1) { this.az = ((L.b.az + 180) % 360 + 360) % 360 - 180; this.elw = L.b.el; this.cel = L.b.cel.slice(); this.lnS = -Math.log(L.b.w); this.lot = null; L.ok(); }
+      if (L.t >= 1) { this.az = ((L.b.az + 180) % 360 + 360) % 360 - 180; this.elw = L.b.el; this.cel = L.b.cel.slice(); this.lnS = -Math.log(L.b.w); this.lot = null; L.ok(true); }
     } else {
       if (this.lnC != null) { const d = this.lnC - this.lnS, q = 1 - Math.exp(-dt / 62), k = this.kot; let x = d * q; if (Math.abs(d) < .0012) { x = d; this.lnC = null; } this.lnS += x; if (k) { k.dl *= Math.exp(-Math.abs(x) * 1.3); this.przypnij(k.p, k.sx, k.sy, k.dl); } r = true; }
       if (!this.pal.size) {
         const v = this.v, g = Math.exp(-dt / 290); if (Math.abs(v.az) + Math.abs(v.el) > .0035) { this.obrot(v.az * dt, v.el * dt); r = true; } else v.az = v.el = 0; if (Math.abs(v.x) + Math.abs(v.y) > .012) { this.przesun(v.x * dt, v.y * dt); r = true; } else v.x = v.y = 0; v.az *= g; v.el *= g; v.x *= g; v.y *= g;
-        const [lo, hi] = this.granice(); if (this.lnC == null) { const z = this.lnS < lo ? lo : this.lnS > hi ? hi : null; if (z != null) { const q = 1 - Math.exp(-dt / 90); this.lnS += (z - this.lnS) * q; if (Math.abs(z - this.lnS) < .001) this.lnS = z; else r = true; } }
+        const [lo, hi] = this.granice(); if (this.lnC == null) { const l1 = Math.log(this.calosc()), z = this.lnS < l1 ? l1 : this.lnS > hi ? hi : null; if (z != null) { const q = 1 - Math.exp(-dt / 90); this.lnS += (z - this.lnS) * q; if (Math.abs(z - this.lnS) < .001) this.lnS = z; else r = true; } }
         // miękkie granice: im dalej, tym bliżej środka postaci; na całym człowieku – dokładnie pośrodku
         const luz = ogr((this.m - 1.02) / 1.1, 0, 1); for (let i = 0; i < 3; i++) { const a = SR[i] + (PUD[i][0] - SR[i]) * luz, b = SR[i] + (PUD[i][1] - SR[i]) * luz, c = this.cel[i], z = ogr(c, a, b); if (Math.abs(z - c) > .05) { const q = 1 - Math.exp(-dt / 150); this.cel[i] += (z - c) * q; if (Math.abs(z - this.cel[i]) < .3) this.cel[i] = z; r = true; } }
       }

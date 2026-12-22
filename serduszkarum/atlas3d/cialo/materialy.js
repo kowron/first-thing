@@ -29,7 +29,7 @@ function szum3D(T, K = 64) {
 
 // ---------- światło ----------
 const MOTYWY = {
-  noc: { klucz: [1.0, .925, .82], sila: 1.22, wyp: [.62, .70, .82], silaW: .085, tyl: [1, .70, .48], silaT: .62, niebo: [1, .92, .84], silaN: .34, ziemia: [.55, .30, .20], silaZ: .10, mgla: [.030, .021, .018], skora: [1, .66, .47], skoraSila: 1 },
+  noc: { klucz: [1.0, .925, .82], sila: 1.22, wyp: [.62, .70, .82], silaW: .085, tyl: [1, .70, .48], silaT: .62, niebo: [1, .92, .84], silaN: .34, ziemia: [.55, .30, .20], silaZ: .10, mgla: [.030, .021, .018], skora: [1, .70, .52], skoraSila: 1.35 },
   dzien: { klucz: [1.0, .96, .89], sila: 1.02, wyp: [.75, .83, .95], silaW: .17, tyl: [1, .93, .84], silaT: .10, niebo: [1, .985, .96], silaN: .52, ziemia: [.86, .66, .52], silaZ: .20, mgla: [.90, .855, .77], skora: [.72, .43, .30], skoraSila: .8 }
 }
 export const SWIATLO_GLSL = /* glsl */`
@@ -74,6 +74,8 @@ layout(location = 0) out vec4 wyjscie;
 ${SWIATLO_GLSL}
 /*WSTAWKA_FRAG*/
 vec4 sz(vec3 p){ return texture(tSzum, p); }
+/* gładkie próbkowanie z bliska (bez kratki przy pochylaniu normalnej) */
+vec4 szg(vec3 p){ vec3 t = p * 64. + .5, i = floor(t), f = t - i; f = f * f * f * (f * (f * 6. - 15.) + 10.); return texture(tSzum, (i + f - .5) / 64.); }
 /* wypukłość z pola wysokości h (mm) – pochyla normalną bez dodatkowych tekstur */
 vec3 relief(vec3 N, float h, float sila){ vec3 dx = dFdx(vPk), dy = dFdy(vPk), a = cross(dy, N), b = cross(N, dx); float w = dot(dx, a); vec3 g = sign(w) * (dFdx(h) * a + dFdy(h) * b); return normalize(abs(w) * N - g * sila); }
 void main(){
@@ -95,12 +97,12 @@ const MAT = {
     vec4 a = sz(P * .0085), b = sz(P * .041 + a.r * .15); float por = sz(P * .5).g;
     alb = mix(${g3(0xE8DDC8)}, ${g3(0xDBC8A6)}, smoothstep(.34, .70, a.r) * .85); alb = mix(alb, ${g3(0xF1EADC)}, smoothstep(.52, .72, b.r) * .30); alb *= .94 + .12 * b.g;
     alb *= 1. + .22 * max(kr, 0.) - .16 * smoothstep(.55, .78, por) * bl; float zag = clamp((1. - ao) * 1.15 - kr * .30, 0., 1.); alb = mix(alb, ${g3(0x7C4A28)}, smoothstep(.12, .95, zag) * .88); alb *= mix(1., .78, smoothstep(.1, -.8, kr));
-    N = relief(N, sz(P * .8).g * .045 + b.g * .09, bl * .6); r = .50 + .14 * b.r; f0 = .040; pod = ${g3(0xA8431F)} * alb * .42; owin = .14;` },
+    N = relief(N, szg(P * .8).g * .045 + b.g * .09, bl * .6); r = .50 + .14 * b.r; f0 = .040; pod = ${g3(0xA8431F)} * alb * .42; owin = .14;` },
   zab: { frag: /* glsl */`alb = mix(${g3(0xF3EEE1)}, ${g3(0xDCC491)}, smoothstep(.08, .7, 1. - ao)); alb *= 1. + .08 * kr; r = .24; f0 = .06; owin = .28; pod = ${g3(0xE0A878)} * .10;` },
-  chrzastka: { frag: /* glsl */`float a = sz(P * .02).r; alb = mix(${g3(0xC6CBC4)}, ${g3(0xD8D3C4)}, a); alb = mix(alb, ${g3(0x7C6A58)}, (1. - ao) * .6); r = .36; f0 = .05; owin = .30; pod = ${g3(0x9FB4B0)} * .08;` },
+  chrzastka: { frag: /* glsl */`float a = sz(P * .02).r; alb = mix(${g3(0xD0D5CF)}, ${g3(0xE2DCCB)}, a); alb = mix(alb, ${g3(0x86705C)}, (1. - ao) * .6); r = .38; f0 = .045; owin = .30; pod = ${g3(0xC9A98C)} * .08;` },
   miesien: { wlokna: true, frag: /* glsl */`
     vec4 w = sz(vec3(vWl.yz * vWi.x * .046, vWl.x * vWi.y * .0022 + vWi.z)), d = sz(vec3(vWl.yz * vWi.x * .15, vWl.x * vWi.y * .005 + vWi.z)); float peczek = smoothstep(.32, .68, w.r), wlo = mix(.5, w.g, 1. - smoothstep(.35, 1.3, mm)), wlo2 = mix(.5, d.g, bl);
-    alb = mix(${g3(0x6A2B2A)}, ${g3(0x935049)}, peczek * .55 + .45 * wlo); alb *= .80 + .26 * wlo + .16 * wlo2; alb = mix(alb, ${g3(0xBE8F80)}, (1. - smoothstep(.0, .04, abs(w.r - .5))) * .20 * (1. - smoothstep(.5, 1.6, mm)));
+    alb = mix(${g3(0x6A2B2A)}, ${g3(0x935049)}, peczek * .55 + .45 * wlo); alb *= .80 + .26 * wlo + .16 * wlo2; alb = mix(alb, ${g3(0xBE8F80)}, (1. - smoothstep(.0, .04, abs(w.r - .5))) * .11 * (1. - smoothstep(.5, 1.6, mm)));
     float sc = smoothstep(.30, .70, vWl.w + (wlo - .5) * .40 + (w.r - .5) * .60); vec3 sci = mix(${g3(0xACA18F)}, ${g3(0xDCD4C5)}, wlo * .6 + .4 * wlo2); alb = mix(alb, sci, sc);
     ao = ao * mix(1., ao, .55); float zag = clamp((1. - ao) * 1.15 - kr * .25, 0., 1.); alb = mix(alb, alb * ${g3(0x8C5048)}, smoothstep(.12, 1., zag)); alb *= 1. + .16 * kr;
     N = relief(N, w.r * .65 + wlo * .14 + wlo2 * .04, .50 * (1. - smoothstep(.5, 1.8, mm)) * (1. - sc * .6)); r = mix(.50, .36, sc); f0 = .042; pod = mix(${g3(0xB0402A)} * .10, ${g3(0xC99A70)} * .10, sc); owin = .15;` },
@@ -109,9 +111,11 @@ const MAT = {
     alb = mix(${g3(0xA39A8A)}, ${g3(0xDDD6C8)}, w.r * .45 + wlo * .38 + wlo2 * .17); ao *= mix(1., ao, .4); alb = mix(alb, ${g3(0x7A5844)}, clamp((1. - ao) * .7, 0., 1.)); N = relief(N, w.r * .45 + wlo * .16, .4 * (1. - smoothstep(.5, 1.8, mm))); r = .36; f0 = .048; pod = ${g3(0xC99A70)} * .08; owin = .20;` },
   blona: { przezr: true, dwustronny: true, frag: /* glsl */`
     vec4 w = sz(P * vec3(.05, .05, .012)), d = sz(P * vec3(.16, .16, .03)); alb = mix(${g3(0xE0B9A6)}, ${g3(0xF3E2D3)}, w.g * .6 + d.g * .4 * bl); r = .32; f0 = .05; owin = .4; alfa *= .50 + .35 * pow(1. - abs(dot(N, V)), 1.5) + .12 * (w.g - .5);` },
-  serce: { frag: /* glsl */`
-    vec4 a = sz(P * .02), b = sz(vec3(P.x + P.z * .6, P.y, P.z * .22 - P.x * .2) * .05); alb = mix(${g3(0x7E2420)}, ${g3(0xA94438)}, a.r * .7 + b.g * .4); float tl = smoothstep(.18, .75, (1. - ao) * .9 - kr * .75 + (a.r - .5) * .7); vec4 g = sz(P * .11); vec3 tluszcz = mix(${g3(0xD9A44E)}, ${g3(0xEAC98A)}, g.b); alb = mix(alb, tluszcz * (.75 + .35 * g.a), tl * .62); alb *= mix(1., .62, smoothstep(.55, 1., 1. - ao));
-    N = relief(N, b.g * .35 + g.b * tl * .7, .5 * bl + .2); r = .27 + .1 * a.g; f0 = .055; pod = ${g3(0xC22A18)} * .14; owin = .16;` },
+  serce: { wlokna: true, frag: /* glsl */`
+    vec4 a = sz(P * .02), w = szg(vec3(vWl.yz * vWi.x * .050, vWl.x * vWi.y * .0040 + vWi.z)); float wlo = mix(.5, w.g, 1. - smoothstep(.35, 1.2, mm)); alb = mix(${g3(0x6B2A28)}, ${g3(0x98504A)}, w.r * .55 + a.r * .25 + wlo * .20); alb *= .86 + .28 * wlo;
+    vec4 g = sz(P * .034 + a.gba * .05); float tl = smoothstep(.34, .70, vWl.w * .95 + (a.r - .5) * .60 + (g.r - .5) * .35 + (1. - ao) * .25 - kr * .20), zr = smoothstep(.0, .5, g.b); vec3 tlu = mix(${g3(0xD8B076)}, ${g3(0xEFD9AC)}, g.r * .55 + g.g * .45); tlu *= .90 + .12 * zr; alb = mix(alb, tlu, tl * .88);
+    alb = mix(alb, alb * ${g3(0x9A5A50)}, smoothstep(.2, 1., 1. - ao)); alb *= 1. + .12 * kr; N = relief(N, mix(w.r * .35 + wlo * .10, g.b * .55 + g.r * .5, tl), .50 * (1. - smoothstep(.3, 1.2, mm))); r = mix(.34, .30, tl); f0 = .05; pod = mix(${g3(0xB0301E)} * .09, ${g3(0xE0A050)} * .12, tl); owin = .16;` },
+  krezka: { przezr: true, dwustronny: true, frag: /* glsl */`vec4 w = sz(P * .03); alb = mix(${g3(0xE3BFA6)}, ${g3(0xF3E0C6)}, w.r); r = .36; f0 = .05; owin = .4; alfa *= .10 + .42 * pow(1. - abs(dot(N, V)), 2.) + .10 * smoothstep(.5, .75, w.r);` },
   naczynie: { frag: /* glsl */`vec4 a = sz(P * .05); alb = mix(${g3(0x5E5F86)}, ${g3(0x7C7BA0)}, a.r); alb = mix(alb, ${g3(0x2F2338)}, (1. - ao) * .6); N = relief(N, sz(P * .16).g * .12, bl * .5); r = .30; f0 = .05; pod = ${g3(0x8A3A60)} * .10; owin = .18;` },
   zyla: { frag: /* glsl */`vec4 a = sz(P * .05); alb = mix(${g3(0x465C86)}, ${g3(0x6680A8)}, a.r); alb = mix(alb, ${g3(0x1C2438)}, (1. - ao) * .6); N = relief(N, sz(P * .16).g * .12, bl * .5); r = .30; f0 = .05; pod = ${g3(0x5A3A70)} * .08; owin = .18;` },
   pluco: { frag: /* glsl */`
@@ -119,11 +123,11 @@ const MAT = {
     N = relief(N, m.b * .9 + k.b * .8, .35 * (1. - smoothstep(.8, 2.6, mm))); r = .42; f0 = .05; pod = ${g3(0xD0503A)} * .13; owin = .24;` },
   narzad: { frag: /* glsl */`
     int od = int(vKo.w * 255. + .5); vec3 bz = pow(vKo.rgb, vec3(2.2)); vec4 a = sz(P * .014), b = sz(P * .05); alb = bz * (.82 + .36 * a.r) * (.90 + .20 * b.g); float h = b.r * .5; r = .30 + .10 * a.g; f0 = .055;
-    if (od == 1) { float z1 = 1. - smoothstep(.35, 1.1, mm); vec4 k = sz(P * .040 + sz(P * .02 + .3).rgb * .16); float kb = mix(.55, k.b, z1); alb *= .76 + .40 * kb; alb = mix(alb, bz * 1.3 + .02, smoothstep(.12, .5, k.a) * .18 * z1); h = -kb * 1.5; r = .38; }                       /* gruczoł: zraziki */
+    if (od == 1) { float z1 = 1. - smoothstep(.35, 1.1, mm); vec4 k = szg(P * .036 + sz(P * .016 + .3).rgb * .14); float kb = mix(.5, smoothstep(.1, .85, k.b), z1); alb *= .86 + .22 * (1. - kb); h = -kb * .45; r = .36; }                       /* gruczoł: zraziki */
     else if (od == 2) { vec4 k = sz(vec3(P.xy * .035, P.z * .035) + a.rgb * .12); float zy = 1. - smoothstep(.0, .05, abs(k.r - .5)); alb = mix(alb, ${g3(0xB0352C)}, zy * .30 * bl); h += k.g * .3; r = .28; }                /* jelito: naczyńka */
     else if (od == 3) { vec4 k = sz(P * vec3(.10, .10, .022)); alb *= .86 + .26 * k.g; h = k.g * .5; r = .33; }                                                             /* ściana mięśniowa */
     else if (od == 4) { alb *= .93 + .14 * sz(P * .3).g; r = .38; }
-    alb = mix(alb, alb * alb * 1.1 + ${g3(0x2A0C0A)} * .35, smoothstep(.12, 1., 1. - ao) * .85); alb *= 1. + .14 * kr; N = relief(N, h, .36 * (1. - smoothstep(.25, 1.1, mm))); pod = alb * vec3(.55, .16, .10) * .55; owin = .18;` },
+    alb = mix(alb, alb * alb * 1.1 + ${g3(0x2A0C0A)} * .35, smoothstep(.12, 1., 1. - ao) * .85); alb *= 1. + .14 * kr; N = relief(N, h, .36 * (1. - smoothstep(.25, 1.1, mm))); pod = alb * vec3(.45, .17, .12) * .45; owin = .18;` },
   mozg: { frag: /* glsl */`
     vec4 a = sz(P * .02), b = sz(P * .07); alb = mix(${g3(0xD3A494)}, ${g3(0xE6C8B6)}, a.r * .7 + b.g * .3); float br = clamp((1. - ao) * 1.35 - kr * .45, 0., 1.); alb = mix(alb, ${g3(0x7E3A34)}, smoothstep(.15, 1., br) * .9); float zy = 1. - smoothstep(.0, .035, abs(sz(P * .045 + 3.).r - .5)); alb = mix(alb, ${g3(0xA63A34)}, zy * .22 * bl); alb *= 1. + .12 * max(kr, 0.);
     N = relief(N, b.g * .22, .4 * bl); r = .26 + .1 * a.g; f0 = .06; pod = ${g3(0xE05A48)} * .12; owin = .22;` },
@@ -146,7 +150,7 @@ ${SWIATLO_GLSL}
 /*WSTAWKA_FRAG*/
 void main(){
   vec3 V = normalize(-vPk), N = normalize(vN); float nv = abs(dot(N, V)), k = 1. - nv, alfa = uKrycie * vSt.x;
-  float brzeg = pow(k, 3.) , cien = pow(k, 1.35); vec3 H = normalize(uKlucz + V); float bl = pow(max(dot(N, H), 0.), 60.) * .22 + pow(max(dot(N, H), 0.), 9.) * .05;
+  float brzeg = pow(k, 2.5) , cien = pow(k, 1.25); vec3 H = normalize(uKlucz + V); float bl = pow(max(dot(N, H), 0.), 60.) * .22 + pow(max(dot(N, H), 0.), 9.) * .05;
   float gora = .55 + .45 * N.y; vec3 kolor = uSkora * (brzeg * (.85 + .5 * gora) + cien * .16 * gora + .012) + uKluczK * bl * .35;
   float a = clamp(brzeg * .80 + cien * .20 + bl * .8 + .018, 0., 1.) * uSkoraSila; kolor = mix(kolor / max(brzeg * .80 + cien * .20 + bl * .8 + .018, .02), uSkora * (.35 + .65 * nv), uJasne); alfa *= a;
   /*WSTAWKA_ALFA*/
@@ -156,9 +160,9 @@ void main(){
 }`
 /** barwy narządów i odmiana rysunku (materiały 'narzad' i 'oko'): id → [barwa sRGB, odmiana]; 0 gładki, 1 gruczoł, 2 jelito, 3 ściana mięśniowa, 4 gładki matowy */
 export const BARWY = {
-  watroba: [0x8A4B3E, 0], 'pecherzyk-zolciowy': [0x6F7E45, 0], zoladek: [0xC98A7C, 3], sledziona: [0x7D4450, 0], nerka: [0x96564A, 0], 'pecherz-moczowy': [0xC79A86, 3], nadnercze: [0xD0A24E, 1], trzustka: [0xD9A878, 1], dwunastnica: [0xCB8A74, 2], 'jelito-czcze': [0xD39685, 2], 'jelito-krete': [0xD09A8C, 2], katnica: [0xC08E7A, 2], okreznica: [0xBE8C78, 2], odbytnica: [0xBC8474, 3], 'wyrostek-robaczkowy': [0xCB9080, 2], 'wiezadla-macicy': [0xD2A08C, 3],
-  przelyk: [0xC08072, 3], gruczol: [0xD2A080, 1], tarczyca: [0xB87266, 1], 'slinianka-przyuszna': [0xDDBBA0, 1], 'slinianka-podzuchwowa': [0xD9B096, 1], 'slinianka-podjezykowa': [0xD9B096, 1], grasica: [0xD8B48C, 1], jezyk: [0xC0605A, 4], macica: [0xD39488, 3], 'szyjka-macicy': [0xD9A79A, 3], jajnik: [0xE8D6C4, 1], jajowod: [0xDB9A8C, 0], pochwa: [0xD08E84, 3], jadro: [0xDCC0A8, 0], najadrze: [0xCE9A84, 1], prostata: [0xC2826C, 1], 'pecherzyk-nasienny': [0xD0A080, 1], nasieniowod: [0xD8BFA4, 0], moczowod: [0xD2A48E, 0], cewka: [0xC98F80, 0], pracie: [0xB48C86, 3],
-  twardowka: [0xEDE8E0, 1], teczowka: [0x6B4A2C, 2], naczyniowka: [0x0C0808, 0], soczewka: [0x120C0A, 0], 'nerw-wzrokowy': [0xE8D9B4, 0], 'gruczol-lzowy': [0xC9A294, 1], przysadka: [0xC98A78, 0], szyszynka: [0xB88070, 0]
+  watroba: [0x7E4840, 0], 'pecherzyk-zolciowy': [0x6F7E45, 0], zoladek: [0xC98A7C, 3], sledziona: [0x74464A, 0], nerka: [0x965A50, 0], 'pecherz-moczowy': [0xC79A86, 3], nadnercze: [0xD0A24E, 1], trzustka: [0xDDB79C, 1], dwunastnica: [0xCB8A74, 2], 'jelito-czcze': [0xD39685, 2], 'jelito-krete': [0xD09A8C, 2], katnica: [0xC08E7A, 2], okreznica: [0xBE8C78, 2], odbytnica: [0xBC8474, 3], 'wyrostek-robaczkowy': [0xCB9080, 2], 'wiezadla-macicy': [0xD2A08C, 3],
+  przelyk: [0xC08072, 3], gruczol: [0xD2A080, 1], tarczyca: [0xB87266, 1], 'slinianka-przyuszna': [0xDDBFAE, 1], 'slinianka-podzuchwowa': [0xD9B096, 1], 'slinianka-podjezykowa': [0xD9B096, 1], grasica: [0xD8B48C, 1], jezyk: [0xC0605A, 4], macica: [0xD39488, 3], 'szyjka-macicy': [0xD9A79A, 3], jajnik: [0xE8D6C4, 1], jajowod: [0xDB9A8C, 0], pochwa: [0xD08E84, 3], jadro: [0xDCC0A8, 0], najadrze: [0xCE9A84, 1], prostata: [0xC2826C, 1], 'pecherzyk-nasienny': [0xD0A080, 1], nasieniowod: [0xD8BFA4, 0], moczowod: [0xD2A48E, 0], cewka: [0xC98F80, 0], pracie: [0xB48C86, 3],
+  twardowka: [0xDDD6CA, 1], teczowka: [0x7A5A38, 2], naczyniowka: [0x0C0808, 0], soczewka: [0x120C0A, 0], 'nerw-wzrokowy': [0xE8D9B4, 0], 'gruczol-lzowy': [0xC9A294, 1], przysadka: [0xC98A78, 0], szyszynka: [0xB88070, 0]
 }
 const barwa = id => BARWY[id] || BARWY[Object.keys(BARWY).find(k => id.startsWith(k))] || [0xC09080, 0]
 

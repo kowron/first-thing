@@ -21,7 +21,8 @@ export class Soczewka {
   ustaw(krazki) { this.lista = krazki; let m = 0; const n = Math.min(MAKS, krazki.length); for (let i = 0; i < n; i++) { const k = krazki[i]; this.a.setXYZW(i, k.x, k.y, k.z, k.R); this.b.setXYZW(i, k.zapas, k.sila, 0, 0); if (k.sila > m) m = k.sila; } this.geo.instanceCount = n; this.a.needsUpdate = this.b.needsUpdate = true; this.sila = n ? m : 0; }
   rysuj(ren, K) {
     const u = this.u; u.uSoczD.value = K.D; u.uSoczM.value = this.sila; if (this.sila < .001) return; this.mat.uniforms.uPx.value = K.f; this.mat.uniforms.uE.value.set(K.W, K.H); this.mat.uniforms.uD.value = K.D;
-    const c = ren.getClearColor(new T.Color()), a = ren.getClearAlpha(); ren.setRenderTarget(this.rt); ren.setClearColor(0, 1); const gl = ren.getContext(); ren.state.buffers.color.setMask(true); gl.clearBufferfv(gl.COLOR, 0, [PUSTE, PUSTE, 0, 1]); ren.render(this.scena, K.kam); ren.setRenderTarget(null); ren.setClearColor(c, a);
+    const c = ren.getClearColor(new T.Color()), a = ren.getClearAlpha(); ren.setRenderTarget(this.rt); ren.setClearColor(0, 1); const gl = ren.getContext(); if (this.ok === undefined) { this.ok = gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE; } if (!this.ok) { ren.setRenderTarget(null); ren.setClearColor(c, a); this.sila = u.uSoczM.value = 0; return; }       // bez tekstur połówkowych: po prostu bez soczewki
+    ren.state.buffers.color.setMask(true); gl.clearBufferfv(gl.COLOR, 0, [PUSTE, PUSTE, 0, 1]); ren.render(this.scena, K.kam); ren.setRenderTarget(null); ren.setClearColor(c, a);
   }
   zwolnij() { this.rt.dispose(); this.geo.dispose(); this.mat.dispose(); }
 }

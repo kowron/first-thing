@@ -12,6 +12,31 @@ def skora(s):
     A = sp.csr_matrix((np.ones(3*len(t)), (np.repeat(np.arange(len(t)), 3), t.ravel())), shape=(len(t), len(v))); x = wid/40
     for _ in range(6): x = .5*x+.5*(A@((A.T@x)/np.maximum(np.asarray(A.sum(0)).ravel(), 1)))/3
     v, t = zwarta(v, t[x > .035]); v, t = bez_okruchow(v, t, .2); return wygladz(v, t, 2.6), t
+def skora_czesc(s, czesc):
+    """'reszta' – skóra bez okolicy krocza; 'm' – narządy zewnętrzne męskie; 'k' – ta sama okolica po otwarciu morfologicznym (gładkie krocze postaci kobiecej)"""
+    from scipy.spatial import cKDTree
+    f = ROB+'skora_cala.npz'
+    if not os.path.exists(f): v, t = skora('S'); np.savez(f'{f}.{os.getpid()}.npz', v=v, t=t); os.replace(f'{f}.{os.getpid()}.npz', f)
+    z = np.load(f); v, t = z['v'].astype('f8'), z['t'].astype('i8'); S = Siatka3([-96, -226, 640], [96, 16, 838], 1.5); w = _obj('FJ2810'); w = zgrzej(w[0], w[1].astype('i8')); sciana = dil(S.bryla(*w), iterations=1)
+    L, _ = label(~sciana); pow_ = L[:, 0, :]; nr = np.bincount(pow_[pow_ > 0]).argmax(); B = ~dil(L == nr, iterations=1); D = S.odl(B); r = 35.; ero_ = D < -r; B2 = (edt(~ero_)*S.h <= r) & B; X, Y, Z = np.meshgrid(*S.osie(), indexing='ij', sparse=True)
+    sr = np.clip((44-np.abs(X))/10, 0, 1)*np.clip((Z-668)/12, 0, 1)*np.clip((812-Z)/14, 0, 1)*np.clip((-62-Y)/14, 0, 1)      # tylko okolica krocza
+    F, F2 = gf(D, 1.), gf(S.odl(B2), 2.2); F2 = np.maximum(F, F2*sr+F*(1-sr)); from scipy.interpolate import RegularGridInterpolator as RI; c = v[t].mean(1); w_ = np.all((c > S.x0+3) & (c < S.x0+np.array(S.k)*S.h-3), axis=1) & (np.abs(c[:, 0]) < 46) & (c[:, 1] < -58) & (c[:, 2] > 664) & (c[:, 2] < 814); q = np.zeros(len(t)); q[w_] = RI(S.osie(), F2, bounds_error=False, fill_value=0.)(c[w_]); ciecie = q > .55
+    for i_ in range(9): u = np.zeros(len(v)); e = np.zeros(len(v)); np.add.at(u, t.ravel(), np.repeat(ciecie, 3).astype(float)); np.add.at(e, t.ravel(), 1.); ciecie = (u/np.maximum(e, 1))[t].mean(1) > (.12 if i_ < 3 else .5)
+    ciecie &= w_; wc = np.nonzero(ciecie)[0]; vc, tc = zwarta(v, t[ciecie]); kc, lc = skladowe(vc, tc); nrc = lc[np.argmin(np.linalg.norm(vc[tc].mean(1)-[0, -200, 730], axis=1))]; ciecie[:] = False; ciecie[wc[lc == nrc]] = True; reszta = ~ciecie      # szew odsunięty tam, gdzie skóra jest już gładka
+    a_, b_ = zwarta(v, t[reszta]); a_, b_ = bez_okruchow(a_, b_, .05)
+    if czesc == 'reszta': n = normalne(v, t); u = cKDTree(v).query(a_)[1]; return a_, b_, None, None, None, n[u]
+    vv, tt = S.pow(F if czesc == 'm' else F2); vv = wygladz(vv, tt, 2.6); n = normalne(vv, tt); c = vv[tt].mean(1); nf = n[tt].mean(1); nf /= np.maximum(np.linalg.norm(nf, axis=1), 1e-9)[:, None]
+    sc = scena(a_, b_); h = lambda z_: sc.run((c-nf*z_*3).astype('f4'), (nf*z_).astype('f4'), query='DISTANCE'); m = np.abs(np.minimum(h(1), h(-1))-3) > 2.6      # tam, gdzie reszta skóry już jest, płat niepotrzebny
+    m &= (np.abs(c[:, 0]) < 48) & (c[:, 1] < -56) & (c[:, 2] > 662) & (c[:, 2] < 816)
+    for i_ in range(3): u = np.zeros(len(vv)); e = np.zeros(len(vv)); np.add.at(u, tt.ravel(), np.repeat(m, 3).astype(float)); np.add.at(e, tt.ravel(), 1.); m = (u/np.maximum(e, 1))[tt].mean(1) > (.5, .45, .30)[i_]
+    u = np.zeros(len(vv), bool); u[tt[m].ravel()] = True; k = n[u]; vv, tt = zwarta(vv, tt[m]); vk, tk = bez_okruchow(vv, tt, .06); nk = k[cKDTree(vv).query(vk)[1]]
+    # zszycie: brzeg płata dosunięty do brzegu reszty skóry (punkty i normalne)
+    na = normalne(v, t)[cKDTree(v).query(a_)[1]]; brz = lambda T_: (lambda e: e[np.isin(np.sort(e, 1)@[1 << 32, 1], (lambda q: q[0][q[1] == 1])(np.unique(np.sort(e, 1)@[1 << 32, 1], return_counts=True)))])(np.concatenate([T_[:, [0, 1]], T_[:, [1, 2]], T_[:, [2, 0]]]).astype('i8'))
+    E_ = brz(b_); m = np.all((a_[E_[:, 0]] > [-60, -230, 650]) & (a_[E_[:, 0]] < [60, -40, 825]), axis=1); E_ = E_[m]; P0, P1 = a_[E_[:, 0]], a_[E_[:, 1]]; I = np.unique(brz(tk)); D_v = P1-P0; w_ = np.clip(((vk[I][:, None]-P0[None])*D_v[None]).sum(2)/np.maximum((D_v**2).sum(1), 1e-9)[None], 0, 1); Q = P0[None]+D_v[None]*w_[..., None]; d = np.linalg.norm(vk[I][:, None]-Q, axis=2); j = d.argmin(1); ok = d[np.arange(len(I)), j] < 7; i0 = np.arange(len(I))[ok]; j = j[ok]
+    prz = np.zeros_like(vk); prz[I[ok]] = Q[i0, j]-vk[I[ok]]; ust = np.zeros(len(vk), bool); ust[I[ok]] = True; e = np.concatenate([tk[:, [0, 1]], tk[:, [1, 2]], tk[:, [2, 0]]]); A = sp.csr_matrix((np.ones(2*len(e)), (np.r_[e[:, 0], e[:, 1]], np.r_[e[:, 1], e[:, 0]])), shape=(len(vk),)*2); dg = np.asarray(A.sum(1)).ravel(); x = prz.copy()
+    for _ in range(14): x = np.where(ust[:, None], prz, (A@x)/dg[:, None])
+    vk = vk+x; nk = normalne(vk, tk); nb = na[E_[j, 0]]*(1-w_[i0, j])[:, None]+na[E_[j, 1]]*w_[i0, j][:, None]; nk[I[ok]] = nb/np.linalg.norm(nb, axis=1)[:, None]; return vk, tk, None, None, None, nk
+
 # ===== bryły z kawałków
 def suma(s, zr, h=1.6, sig=.8, skala=1.6, domk=0):
     """jedna gładka bryła z kilku siatek (np. wątroba z segmentów)"""
@@ -141,7 +166,7 @@ def _wygl2(X, ile=2):
     for _ in range(ile):
         Y = X.copy(); Y[1:-1] = .25*X[:-2]+.5*X[1:-1]+.25*X[2:]; X = Y.copy(); X[:, 1:-1] = .25*Y[:, :-2]+.5*Y[:, 1:-1]+.25*Y[:, 2:]
     return X
-def plat_miesnia(poprz, gr=6., n=34, m=40, nad=None, kier=None, odst=.6, kraw=.22, kon=.35, sc=(.05, .08), zas=70., fald=.12, seed=1, sc_f=None, skos=0):
+def plat_miesnia(poprz, gr=6., n=34, m=40, nad=None, kier=None, odst=.6, kraw=.14, kon=.26, sc=(.05, .08), zas=70., fald=.12, seed=1, sc_f=None, nad_do=(1.4, 1.5)):
     """mięsień z wachlarza włókien. poprz = [(t, linia)] od przyczepu początkowego (t=0) do końcowego (1); nad = scena przeszkód, kier = kierunek „na zewnątrz” (wektor albo funkcja punktu);
     zwraca v, t, w (u, a, b, ścięgno ×255), sz, dl"""
     from scipy.interpolate import PchipInterpolator as PI
@@ -150,7 +175,7 @@ def plat_miesnia(poprz, gr=6., n=34, m=40, nad=None, kier=None, odst=.6, kraw=.2
     g = np.broadcast_to(g, (m, n)).copy(); rng = np.random.default_rng(seed); fz = rng.random(6)*6.28; g *= 1+fald*(np.sin(s*17+fz[0])*.5+np.sin(s*29+fz[1]+T[:, None]*2)*.35)
     if nad is not None:
         for it in range(3):
-            K = (kier(A.reshape(-1, 3)) if callable(kier) else np.broadcast_to(np.array(kier, float), (m*n, 3))); K = K/np.linalg.norm(K, axis=1)[:, None]; O = A.reshape(-1, 3)+K*zas; h = nad.run(O.astype('f4'), (-K).astype('f4'), query='DISTANCE'); h = np.where(h > 1e4, 1e4, h); w = (zas-h)+g.ravel()/2+odst; w = np.where((h < zas+g.ravel()/2+odst) & (h > 0), np.maximum(w, 0), 0).reshape(m, n)
+            K = (kier(A.reshape(-1, 3)) if callable(kier) else np.broadcast_to(np.array(kier, float), (m*n, 3))); K = K/np.linalg.norm(K, axis=1)[:, None]; O = A.reshape(-1, 3)+K*zas; h = nad.run(O.astype('f4'), (-K).astype('f4'), query='DISTANCE'); h = np.where(h > 1e4, 1e4, h); w = (zas-h)+g.ravel()/2+odst; w = np.where((h < zas+g.ravel()/2+odst) & (h > 0), np.maximum(w, 0), 0).reshape(m, n)*np.clip((nad_do[1]-T)/(nad_do[1]-nad_do[0]), 0, 1)[:, None]
             if it < 2: w = np.maximum(w, _wygl2(w[..., None], 5)[..., 0])
             A = A+K.reshape(m, n, 3)*w[..., None]; A = _wygl2(A, 2) if it < 2 else A
     v, t = plat(A, g); u = np.broadcast_to(T[:, None], (m, n)); a = np.broadcast_to(s[None], (m, n)); sg = np.maximum(np.clip(1-u/max(sc[0], 1e-3), 0, 1), np.clip(1-(1-u)/max(sc[1], 1e-3), 0, 1)) if sc_f is None else np.broadcast_to(sc_f(u, a, A), (m, n))
@@ -172,12 +197,12 @@ def zwacz(s):
 def skroniowy(s):
     cz = _sc(*CZ, bez=LUK); yz = [(-131, 1531), (-128, 1549), (-117, 1569), (-98, 1586), (-75, 1593), (-52, 1588), (-34, 1572), (-26, 1552), (-31, 1535)]; h = lambda y, z: 110-float(cz.run(np.array([[110, y, z]], 'f4'), np.array([[-1, 0, 0]], 'f4'), query='DISTANCE')[0]); A = [(h(y, z)+1, y, z) for y, z in yz]
     lin = lambda f, x: [tuple(np.array(a)*(1-f)+np.array([x, -124+(y+80)*.10, 1489+(z-1555)*.05])*f) for a, (y, z) in zip(A, yz)]
-    return plat_miesnia([(0, A), (.35, lin(.36, 53)), (.68, lin(.70, 49)), (.86, lin(.88, 47)), (1, [(44.8, -133, 1482), (45, -132, 1489), (45, -128, 1493), (45, -122, 1489)])], lambda t, s: (1.6+11.5*np.clip(t/.72, 0, 1)**1.3*np.clip((1.06-t)/.3, .35, 1))*(.30+.70*np.sin(np.pi*np.clip(s, .002, .998))**.45)*(1-.55*np.clip((s-.55)/.3, 0, 1)*np.clip((.9-t)/.3, 0, 1)), nad=cz, kier=lambda P: np.stack([np.ones(len(P)), np.zeros(len(P)), np.clip((P[:, 2]-1545)/60, 0, 1)], 1), odst=.3, n=46, m=46, sc=(.02, .20), zas=60, seed=5)
+    return plat_miesnia([(0, A), (.35, lin(.36, 53)), (.68, lin(.70, 49)), (.86, lin(.88, 47)), (1, [(44.8, -133, 1482), (45, -132, 1489), (45, -128, 1493), (45, -122, 1489)])], lambda t, s: (1.6+11.5*np.clip(t/.72, 0, 1)**1.3*np.clip((1.06-t)/.3, .35, 1))*(.30+.70*np.sin(np.pi*np.clip(s, .002, .998))**.45)*(1-.55*np.clip((s-.55)/.3, 0, 1)*np.clip((.9-t)/.3, 0, 1)), nad=cz, kier=lambda P: np.stack([np.ones(len(P)), np.zeros(len(P)), np.clip((P[:, 2]-1545)/60, 0, 1)], 1), odst=.3, n=46, m=46, sc=(.02, .20), zas=60, nad_do=(.52, .74), seed=5)
 def skrzydlowy_boczny(s):
     g = plat_miesnia([(0, [(28, -118, 1500), (32, -111, 1501.5), (34, -104, 1502)]), (.5, [(34, -110, 1499), (36.5, -105, 1500.5), (38, -100, 1501)]), (1, [(41.5, -97.5, 1499), (43, -96.5, 1500.5), (44.5, -95.5, 1501.5)])], 4.6, n=16, m=22, sc=(.05, .12), seed=6)
     d = plat_miesnia([(0, [(20, -124.5, 1494), (21.5, -122.5, 1487), (23, -120, 1480.5)]), (.45, [(30, -113.5, 1495.5), (31, -111.5, 1489.5), (31.5, -109, 1485)]), (1, [(41, -99, 1498), (41.5, -98.2, 1495.5), (42, -97.5, 1493)])], 8.4, n=18, m=26, sc=(.05, .12), seed=7); return _polacz([g, d])
 def skrzydlowy_przysrodkowy(s): return plat_miesnia([(0, [(12.5, -118, 1492), (16.5, -117.5, 1485), (20.5, -117.5, 1478)]), (.5, [(23, -108.5, 1478), (26.5, -110, 1469), (28, -114.5, 1461)]), (1, [(37.5, -99, 1464), (38, -107, 1453.5), (35.5, -118, 1447)])], 9.5, nad=_sc('Mandible'), kier=(-1, 0, 0), odst=.3, zas=22, n=22, m=30, sc=(.05, .10), seed=8)
-def policzkowy(s): return plat_miesnia([(0, [(30, -131, 1477), (28.5, -126, 1469), (27.5, -124.5, 1462), (30, -128, 1454), (33, -131, 1448)]), (.4, [(33.5, -146, 1475.5), (34, -145, 1469), (34, -145, 1462), (34, -145, 1455), (33.5, -146, 1449)]), (.75, [(30.5, -161, 1470), (31.5, -161, 1466), (31.7, -161, 1461), (31.5, -161, 1456.5), (30.5, -160, 1452)]), (1, [(23, -172.5, 1465), (24, -172, 1463), (24.5, -172, 1460.5), (24, -171.5, 1458), (23, -171.5, 1456)])], 3.2, nad=_sc('re:^Left (upper|lower).*tooth$', 'Mandible', 'Left maxilla', 'Gingiva of lower jaw', 'Gingiva of upper jaw'), kier=(1, -.25, 0), odst=.2, zas=26, n=26, m=34, sc=(.04, .02), seed=9)
+def policzkowy(s): return plat_miesnia([(0, [(30, -131, 1477), (28.5, -126, 1469), (27.5, -124.5, 1462), (30, -128, 1454), (33, -131, 1448)]), (.4, [(33.5, -146, 1475.5), (34, -145, 1469), (34, -145, 1462), (34, -145, 1455), (33.5, -146, 1449)]), (.75, [(30.5, -161, 1470), (31.5, -161, 1466), (31.7, -161, 1461), (31.5, -161, 1456.5), (30.5, -160, 1452)]), (1, [(23, -172.5, 1465), (24, -172, 1463), (24.5, -172, 1460.5), (24, -171.5, 1458), (23, -171.5, 1456)])], 3.2, nad=_sc('re:^Left (upper|lower).*tooth$', 'Left maxilla'), kier=(1, -.25, 0), odst=.2, zas=26, n=26, m=34, sc=(.04, .02), seed=9)
 def okrezny_ust(s):
     """połowa pierścienia wokół ust; włókna wzdłuż szpary"""
     q = np.linspace(-90, 90, 15); f = np.radians(q); w = lambda a, bz, dy: [(.65+a*np.cos(x), -189.5+dy+17*(1-abs(np.sin(x)))**1.2*(a/24), 1460+bz*np.sin(x)) for x in f]; L = [(0, w(16, 3.2, .6)), (.35, w(20, 7.4, -1.2)), (.7, w(24.5, 12, 1.2)), (1, w(28, 16, 4))]
@@ -197,10 +222,11 @@ def _pole_z(S, *x): b = np.logical_or.reduce([S.bryla(*wczytaj(f)) for y in x fo
 def przyusznica(s):
     """płat powierzchowny: soczewka tuż pod skórą na żwaczu i za gałęzią żuchwy; część głęboka w dole zażuchwowym"""
     S = Siatka3([32, -134, 1438], [72, -70, 1514], .7); P = S.punkty().reshape(-1, 3); X, Y, Z = np.meshgrid(*S.osie(), indexing='ij', sparse=True); sk = gf(_wn_skora(S), 2.); yy = Y+98+(Z-1476)*.20
-    f = (np.sqrt((yy/(17+np.clip(Z-1452, 0, 50)*.16))**2+((Z-1476)/29)**2+((sk+6.6)/4.6)**2)-1)*4.6; f = gmin(f, _elip(P, (47.5, -88, 1474), np.eye(3), (9.5, 8.5, 22)).reshape(S.k), 6); f = f+.45*np.sin(X*.62+.4)*np.sin(Y*.55+1)*np.sin(Z*.52)+.25*np.sin(Y*1.1)*np.sin(Z*1.2+X*.3); f = np.maximum(f, sk+1.8); zw = zwacz(s)
-    p = np.minimum(S.odl(S.bryla(zw[0], zw[1]))-.35, _pole_z(S, 'Mandible', 'Left temporal bone', 'Left zygomatic bone', 'Left sternocleidomastoid', 're:^Left digastric$', 'Left stylohyoid', 'External ear')-.5); v, t = S.pow(gf(np.maximum(f, -p), 1.1)); v, t = bez_okruchow(v, t, .3); return wygladz(v, t, 1.3), t
+    gx = lambda a, b, q: -gmin(-a, -b, q); f = (np.sqrt(((Y+101+(Z-1476)*.24)/(10+np.clip(Z-1446, 0, 52)*.36))**2+((Z-1476)/27)**2)-1)*15; f = gx(gx(f, sk+3.4+.004*((yy)**2+(Z-1475)**2)*.9, 4.), 44.5-X, 3.)       # wypełnia miejsce od żwacza i gałęzi żuchwy po skórę
+    f = gmin(f, _elip(P, (47.5, -88, 1474), np.eye(3), (9.5, 8.5, 22)).reshape(S.k), 6); f = f+.75*np.sin(X*.62+.4+Z*.11)*np.sin(Y*.58+1+Z*.17)*np.sin(Z*.55+Y*.13)+.35*np.sin(Y*1.05+X*.4)*np.sin(Z*1.15+X*.3+Y*.2); f = np.maximum(f, sk+2.6); zw = zwacz(s)
+    p = np.minimum(S.odl(S.bryla(zw[0], zw[1]))-.35, _pole_z(S, 'Mandible', 'Left temporal bone', 'Left zygomatic bone', 'Left sternocleidomastoid', 're:^Left digastric$', 'Left stylohyoid')-.5); v, t = S.pow(gf(np.maximum(f, -p), 1.)); v, t = bez_okruchow(v, t, .3); return wygladz(v, t, 1.3), t
 def _wn_skora(S):
-    v, t = _obj('FJ2810'); v, t = zgrzej(v, t.astype('i8')); sc = scena(v, t); P = S.punkty().reshape(-1, 3); h = sc.run((P*[1, 1, 1]+[60, 0, 0]).astype('f4'), np.tile(np.array([-1, 0, 0], 'f4'), (len(P), 1)), query='DISTANCE'); return np.where(h > 1e4, 30., 60-h).reshape(S.k)      # + na zewnątrz (liczone z boku)
+    v, t = _obj('FJ2810'); v, t = zgrzej(v, t.astype('i8')); sc = scena(v, t); P = S.punkty().reshape(-1, 3); h = sc.run((P*[1, 1, 1]+[60, 0, 0]).astype('f4'), np.tile(np.array([-1, 0, 0], 'f4'), (len(P), 1)), query='DISTANCE'); return np.where(h > 1e4, 30., h-60).reshape(S.k)      # + na zewnątrz (liczone z boku)
 def tarczyca(s):
     S = Siatka3([-32, -128, 1350], [32, -84, 1420], .6); P = S.punkty().reshape(-1, 3); f = np.full(len(P), 99.)
     for z in (1, -1): f = gmin(f, _wzdluz(P, krzywa(np.array([(11*z, -106, 1408), (14.5*z, -106, 1398), (15.5*z, -106, 1384), (13.5*z, -107, 1371), (11*z, -108, 1364)], float), .8), [3, 7, 9, 8.6, 5], [4, 8.5, 10.5, 9.5, 5]), 2)
@@ -211,7 +237,7 @@ def tarczyca(s):
 def dziasla(s):
     """dziąsła: cienka warstwa na wyrostkach zębodołowych przy szyjkach zębów (odsadzona od kości, więc brzeg jest gładki)"""
     S = Siatka3([-38, -186, 1432], [39, -126, 1488], .5); z = gf(_pole_z(S, 're:tooth$'), .8); g = gf(_pole_z(S, 're:^Gingiva'), 1.6); k = gf(_pole_z(S, 'Mandible', 're:maxilla$'), 1.6); gx = lambda a, b, q: -gmin(-a, -b, q)
-    F = gx(gx(gmin(k, z+.7, 1.6)-1.15, z-5.2, 1.6), g-1.3, 1.2); v, t = S.pow(gf(F, 1.)); v, t = bez_okruchow(v, t, .06); return wygladz(v, t, 1.), t
+    X, Y, Z = np.meshgrid(*S.osie(), indexing='ij', sparse=True); F = gx(gx(gx(gmin(k, z+.7, 1.6)-1.3, z-4.6, 1.6), g-1.3, 1.2), np.abs(Z-1460.5+(Y+160)*.03)-15.2, 2.5); v, t = S.pow(gf(F, 1.)); v, t = bez_okruchow(v, t, .06); return wygladz(v, t, 1.), t
 def rdzen(s):
     """rdzeń kręgowy w kanale kręgowym: od rdzenia przedłużonego do L1/L2, ze zgrubieniami, stożkiem i ogonem końskim"""
     K = ['Atlas', 'Axis']+[f'{x} cervical vertebra' for x in ('Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh')]+[f'{x} thoracic vertebra' for x in ('First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth', 'Eleventh', 'Twelfth')]+[f'{x} lumbar vertebra' for x in ('First', 'Second', 'Third', 'Fourth', 'Fifth')]; C = []
@@ -249,7 +275,7 @@ def prosty_brzucha(s):
         x = np.linspace(a, b, 9); y = []
         for q in x:
             th = np.degrees(np.arctan2(q, 95)); 
-            for _ in range(4): d = float(r(th, min(z, 1130)))-5.6; th = np.degrees(np.arcsin(np.clip(q/d, 0, .95)))
+            for _ in range(4): d = float(r(th, min(z, 1130)))-6.6; th = np.degrees(np.arcsin(np.clip(q/d, 0, .95)))
             y.append(-100-d*np.cos(np.radians(th)))
         P.append(np.stack([x, y, np.full(9, z)], 1))
     P[0][:, 1] += 5; P[-1][:, 1] = np.maximum(P[-1][:, 1], -137); u = np.array([(1150-z)/344 for z in zz]); inter = [.17, .33, .47]
@@ -265,6 +291,21 @@ def najszerszy(s):
 def czworoboczny_ledzwi(s): return plat_miesnia([(0, [(44, -46, 957), (58, -44, 957), (74, -45, 956)]), (.5, [(40, -55, 1000), (52, -52, 1000), (64, -52, 998)]), (1, [(30, -63, 1040), (46, -57, 1034), (62, -56, 1025)])], 9., nad=_sc('Left iliocostalis lumborum', 'Left longissimus thoracis', 'Left hip bone'), kier=(.1, -1, 0), odst=.6, zas=20, n=24, m=30, sc=(.05, .06), seed=16)
 def wiezadlo_pachwinowe(s): v, t = rura_gladka([(131, -135, 905), (112, -146, 884), (90, -153, 862), (66, -154, 840), (42, -149, 819), (24, -140, 804), (19, -138, 800)], [3.2, 2.8, 2.6, 2.6, 2.8, 3.2, 2.6], 12, 3.); return v, t
 def prostownik_krotki_palcow(s):
-    ko = _sc('re:^Left (talus|calcaneus|cuboid bone|.*cuneiform bone|.*metatarsal bone)$', 'Navicular bone of left foot'); L = []
-    for x, y, i in [(78, -219, 2), (89, -213, 3), (100, -205, 4)]: L.append(plat_miesnia([(0, [(97-i*1.5, -98, -31), (103-i*1.5, -99, -33)]), (.38, [(90+(x-90)*.35-3, -128, -30), (90+(x-90)*.35+4, -128, -32)]), (.6, [(x-1.5+(90-x)*.3, -156, -38), (x+1.5+(90-x)*.3, -156, -39)]), (1, [(x-1, y, -58), (x+1, y, -58)])], lambda t, s: 5.4*(.3+.7*np.sin(np.pi*np.clip(s, .01, .99))**.5)*np.clip(1.25-t*1.6, .2, 1)*np.clip(.4+t*4, 0, 1), nad=ko, kier=(0, 0, 1), odst=.4, zas=26, n=9, m=34, sc=(.04, .45), seed=30+i))
+    """od górno-bocznej powierzchni kości piętowej trzema brzuścami do palców II–IV (grzbiet stopy)"""
+    ko = _sc('re:^Left (talus|calcaneus|cuboid bone|.*cuneiform bone|.*metatarsal bone)$', 'Navicular bone of left foot', 're:^Proximal phalanx of left (second|third|fourth) toe$'); pi, _ = wczytaj('Left calcaneus'); g = pi[pi[:, 1] < np.quantile(pi[:, 1], .16)]; P0 = np.array([np.quantile(g[:, 0], .72), g[:, 1].mean(), g[:, 2].max()-1.]); L = []
+    for i, (pa, sr) in enumerate([('second', 'second'), ('third', 'third'), ('fourth', 'fourth')]):
+        f, _ = wczytaj(f'Proximal phalanx of left {pa} toe'); q = f[f[:, 1] > np.quantile(f[:, 1], .7)]; E = np.array([q[:, 0].mean(), q[:, 1].mean(), q[:, 2].max()+.6]); f, _ = wczytaj(f'Left {sr} metatarsal bone'); q = f[np.abs(f[:, 1]-np.quantile(f[:, 1], .55)) < 5]; M_ = np.array([q[:, 0].mean()+2, q[:, 1].mean(), q[:, 2].max()+2.2]); S0 = P0+np.array([-3+3.2*i, 0, .4*i]); d = lambda p, w: [p-[w, 0, 0], p+[w, 0, 0]]
+        L.append(plat_miesnia([(0, d(S0, 2.4)), (.30, d(S0*.55+M_*.45+[1.5, 0, 3.5], 4.2)), (.58, d(M_, 1.6)), (1, d(E, 1.2))], lambda t, s: 5.4*(.3+.7*np.sin(np.pi*np.clip(s, .01, .99))**.5)*np.clip(1.30-t*1.7, .22, 1)*np.clip(.45+t*4, 0, 1), nad=ko, kier=(0, -.15, 1), odst=.4, zas=26, n=9, m=36, sc=(.04, .48), seed=30+i))
     return _polacz(L)
+def miedzykostne_grzbietowe_stopy(s):
+    """cztery dwugłowe mięśnie w przestrzeniach śródstopia: od sąsiednich trzonów do podstaw paliczków bliższych"""
+    N_ = ['first', 'second', 'third', 'fourth', 'fifth']; K = [wczytaj(f'Left {n} metatarsal bone')[0] for n in N_]; F = {2: 'second', 3: 'third', 4: 'fourth'}; L = []
+    q = lambda v, u: (lambda w: np.array([w[:, 0].mean(), w[:, 1].mean(), w[:, 2].mean()]))(v[np.abs(v[:, 1]-(v[:, 1].max()+(v[:, 1].min()-v[:, 1].max())*u)) < 4])
+    for i in range(4):
+        cel = [(2, -1), (2, 1), (3, 1), (4, 1)][i]; f = wczytaj(f'Proximal phalanx of left {F[cel[0]]} toe')[0]; g = f[f[:, 1] > np.quantile(f[:, 1], .7)]; E = np.array([g[:, 0].min()-.4 if cel[1] < 0 else g[:, 0].max()+.4, g[:, 1].mean(), g[:, 2].mean()]); P = [(q(K[i], u)+q(K[i+1], u))/2 for u in (.22, .45, .70)]; d = np.array([0, 0, 4.6]); L.append(plat_miesnia([(0, [P[0]-d*.7, P[0]+d*.8]), (.35, [P[1]-d, P[1]+d*1.1]), (.68, [P[2]-d*.7, P[2]+d*.8]), (1, [E-d*.3, E+d*.3])], 6.2, n=10, m=28, sc=(.04, .28), kon=.2, seed=40+i))
+    return _polacz(L)
+def miesnie_krocza(s):
+    """m. opuszkowo-gąbczasty (na opuszce prącia), kulszowo-jamisty (na odnodze ciała jamistego), poprzeczny powierzchowny krocza"""
+    ga = _sc('Corpus spongiosum of penis'); ja = _sc('Corpus cavernosum of penis', 'Left hip bone'); b = plat_miesnia([(0, [(.8, -60, 762), (.8, -78, 748), (.8, -96, 746), (.8, -112, 752)]), (.5, [(8, -64, 768), (10, -80, 760), (9.5, -97, 757), (8.5, -112, 762)]), (1, [(9, -70, 778), (11, -86, 775), (11, -102, 772), (9, -118, 776)])], 2.6, nad=ga, kier=lambda P: np.stack([np.clip(P[:, 0]/9, .05, 1.4), np.zeros(len(P)), -np.clip((776-P[:, 2])/14, .05, 1.4)], 1), odst=.3, zas=24, n=22, m=24, sc=(.08, .06), seed=50)
+    v, _ = wczytaj('Left hip bone'); g = v[v[:, 2] < 768]; k = np.array([g[:, 0].mean(), g[:, 1].mean(), g[:, 2].min()+6]); c = plat_miesnia([(0, [k+[-9, -2, 4], k+[-3, -6, -1]]), (.5, [k*.5+np.array([12, -106, 776])*.5+[-4, 0, 0], k*.5+np.array([12, -106, 776])*.5+[4, -4, -4]]), (1, [(8, -108, 778), (13, -112, 772)])], 4., nad=ja, kier=(-.35, -.2, -.9), odst=.3, zas=22, n=12, m=26, sc=(.08, .12), seed=51)
+    p = plat_miesnia([(0, [k+[-8, 6, 3], k+[-8, 0, 2]]), (.5, [k*.5+np.array([0, -58, 764])*.5+[0, 3, 0], k*.5+np.array([0, -58, 764])*.5+[0, -3, 0]]), (1, [(1, -54, 764), (1, -60, 763)])], 2.8, n=10, m=20, sc=(.08, .10), seed=52); return _polacz([b, c, p])

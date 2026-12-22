@@ -30,6 +30,8 @@ def fala(P, amp, dlug=22., faza=0., krok=3.):
     P = rowno(P, krok); d = dl(P); T = np.gradient(P, axis=0); T /= np.maximum(np.linalg.norm(T, axis=1), 1e-9)[:, None]
     n = np.cross(T, [.3, .8, .5]); n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]; b = np.cross(T, n); w = np.minimum(1, np.minimum(d, d[-1]-d)/(dlug*.7))
     return P+(amp*w*np.sin(2*np.pi*d/dlug+faza))[:, None]*n+(amp*.6*w*np.sin(2*np.pi*d/(dlug*1.6)+faza*1.7+1))[:, None]*b
+def zgiecie(P):
+    T = np.diff(P, axis=0); T = T/np.maximum(np.linalg.norm(T, axis=1), 1e-9)[:, None]; return float(np.degrees(np.arccos(np.clip(np.einsum('ij,ij->i', T[1:], T[:-1]), -1, 1))).max()) if len(P) > 2 else 0.
 _RAD = {}
 nr = id
 def D(id, P, r, wezel=None, **k):
@@ -38,8 +40,18 @@ def D(id, P, r, wezel=None, **k):
     if wezel is not None:
         Q, u = wezel; rq = _RAD[nr(Q)][1] if nr(Q) in _RAD else None; Q = np.array(Q); m = np.arange(1, len(Q)-1) if len(Q) > 2 else np.arange(len(Q)); j = m[np.argmin(np.linalg.norm(Q[m]-(wez(Q, u) if np.isscalar(u) else np.array(u)), axis=1))]
         P = P+(Q[j]-P[0])*(np.clip(1-dl(P)/max(5., 3*np.linalg.norm(Q[j]-P[0])), 0, 1)**2)[:, None]
+        P = rowno(P, 1.2) if len(P) > 2 else P; d_ = dl(P); zl_ = np.where((np.linalg.norm(P-P[0], axis=1) < .66*d_)&(d_ < min(16., d_[-1]*.6))&(d_ > 1))[0]
+        if len(zl_): P = np.vstack([P[:1], P[zl_.max()+1:]])                      # bez cofania się tuż za odejściem
         if rq is not None: r = np.minimum(np.atleast_1d(r), rq[j]*.95)
-    R.dodaj(id, P, r, **k); W = np.array(R.n[-1]['os']).reshape(-1, 3); _RAD[nr(W)] = (W, np.array(R.n[-1]['r']))
+    krok = k.get('krok') or min(4., max(1.2, float(np.atleast_1d(r)[0])*1.6)); P = rowno(krzywa(P, krok/2), krok/3)          # łagodzenie załamań: wygładza tylko tam, gdzie oś łamie się ostrzej niż 48°
+    P_ = P
+    for u0 in (0, .15, .25, .35, .5):                                             # gdy samo wygładzanie nie wystarcza – pomija coraz dłuższy początek (zawrót przy odejściu)
+        P = P_ if u0 == 0 else rowno(np.vstack([P_[:1], odc(P_, u0, 1., 1.)]), krok/3)
+        for _ in range(14):
+            if zgiecie(rowno(P, krok)) < 48: break
+            P = gladz(P, None, 1.6)
+        if zgiecie(rowno(P, krok)) < 54: break
+    R.dodaj(id, rowno(P, krok), r, gladka=False, **k); W = np.array(R.n[-1]['os']).reshape(-1, 3); _RAD[nr(W)] = (W, np.array(R.n[-1]['r']))
     if wezel is not None and np.linalg.norm(W[0]-Q[j]) > .02: print('węzeł nie trafił', id, k.get('cz'))
     return W
 _P = {}
@@ -133,7 +145,7 @@ for c, (u, t) in enumerate([(.66, (-36, -94, 1066)), (.78, (-44, -86, 1086))], 2
 
 # ---- tt. nerkowe: na odnodze przepony i m. lędźwiowym; prawa za ż. główną dolną
 P, _ = B('FJ3476', od=ao(1045)); NEL = D('t-nerkowa', np.vstack([ao(1043.5), ao(1043.5, 85, .6), P[P[:, 0] > 17], [44, -96, 1040.5]]), (3.3, 2.7), strona='L', lustro=False, cz=1, p=1, widok=[15, 10])
-P, _ = B('FJ3576', od=ao(1045)); P = P[P[:, 0] < -2]; P = P[np.argsort(-P[:, 0])]; P = po_powierzchni(P, S(*KREGI), 2.4); NEP = D('t-nerkowa', gladz(np.vstack([ao(1044), ao(1044, -80, .6), P[::2], [-45, -97, 1028.5]]), None, .8), (3.3, 2.7), strona='P', lustro=False, cz=1, p=1, widok=[-15, 10])
+P, _ = B('FJ3576', od=ao(1045)); P = P[P[:, 0] < -2]; P = P[np.argsort(-P[:, 0])]; P = po_powierzchni(P, S(*KREGI), 3.4); NEP = D('t-nerkowa', gladz(np.vstack([ao(1044), ao(1044, -80, .6), P[::2], [-45, -97, 1028.5]]), None, .8), (3.3, 2.7), strona='P', lustro=False, cz=1, p=1, widok=[-15, 10])
 def nerka(str_, pien, przod, tyl, inne):
     k = dict(strona=str_, lustro=False); M = S(('Left' if str_ == 'L' else 'Right')+' kidney'); cz, W = drzewko('t-nerkowa', przod+tyl, pien, 2, p=3, r_max=1.9, min_dl=20, skala=1.1, prog=16, narzad=M, **k); drzewko('t-nerkowa', inne, W, cz, p=4, r_max=.9, min_dl=14, prog=12, narzad=M, **k)
 nerka('L', NEL, ['FJ2049', 'FJ2052', 'FJ3458', 'FJ3462', 'FJ3463'], ['FJ2054', 'FJ2053', 'FJ3473'], ['FJ3461', 'FJ3459', 'FJ3481'])
@@ -163,7 +175,7 @@ for n, (kr, z, zg, r) in enumerate(POZ, 1):
         P = np.vstack([krzywa(P, 4.), krzywa(koniec, 4.)[1:]]); P = np.vstack([P[:1], gladz(po_powierzchni(rowno(P[1:], 4.), S(*KREGI), 1.6), None, 1.6)])
         W = D('tt-ledzwiowe', fala(P, .5, 40, n), (r*1.05, r*.9, r*.75, r*.5, .4), strona=str_, lustro=False, cz=n, p=2, krok=3.2, **({'widok': [160*sg, 8]} if n == 1 else {}))
         j = int(np.argmin(np.linalg.norm(W-A(sg*25, -65, zg+3), axis=1))); s = W[j]                          # g. grzbietowa: do tyłu między wyrostkami poprzecznymi, do mięśni grzbietu
-        G = D('tt-ledzwiowe', po_powierzchni([s, (sg*24, s[1]+8, zg-1), (sg*22, s[1]+20, zg-4), (sg*24, s[1]+32, zg-8), (sg*27, s[1]+43, zg-15)], S(*KREGI), 1.2), (.8, .65, .4), od='tt-ledzwiowe', strona=str_, lustro=False, cz=10+n, p=3, krok=2.8, wezel=(W, s))
+        xg = 24+4.5*(n == 4); G = D('tt-ledzwiowe', po_powierzchni([s, (sg*xg, s[1]+8, zg-1), (sg*xg, s[1]+20, zg-4), (sg*xg, s[1]+32, zg-8), (sg*(xg+3), s[1]+43, zg-15)], S(*KREGI), 1.7), (.8, .65, .4), od='tt-ledzwiowe', strona=str_, lustro=False, cz=10+n, p=3, krok=2.8, wezel=(W, s))
         D('tt-ledzwiowe', [wez(G, .55), wez(G, .55)+A(sg*7, 7, -4), wez(G, .55)+A(sg*16, 13, -11), wez(G, .55)+A(sg*22, 15, -20)], (.55, .36), od='tt-ledzwiowe', strona=str_, lustro=False, cz=20+n, p=4, krok=2.8, wezel=(G, .55))
         D('tt-ledzwiowe', [G[1], G[1]+A(-sg*5, 1.5, .5), (sg*13, -66, zg+1), (sg*8.5, -64, zg+3)], (.45, .36), od='tt-ledzwiowe', strona=str_, lustro=False, cz=30+n, p=4, krok=2.2, wezel=(G, G[1]), w_kosci=True)
 
@@ -173,8 +185,18 @@ for str_, sg, f, kat in (('L', 1, 'FJ3532', 25), ('P', -1, 'FJ3617', -20)):
     P, _ = B(f, od=ao(1026)); st = np.vstack([ao(1031), ao(1027, kat, .75), ao(1021.5, kat, 1.06)]); P = P[P[:, 2] < 1010] if sg > 0 else P[P[:, 2] < 1012]; W = D('t-jadrowa-t-jajnikowa', fala(np.vstack([st, P[::2], P[-1]]), .8, 46, sg), (.95, .9, .85, .7), strona=str_, lustro=False, cz=1, plec='m', p=1, krok=4.5, widok=[0, 0])
     J_ = S('Left testis' if sg > 0 else 'Right testis'); e = W[-1]
     for c, (u, kier) in enumerate([(.955, (0, .2, -1)), (.965, (sg, -.3, -.7)), (.975, (-sg, .2, -.8))], 2): s = wez(W, u); D('t-jadrowa-t-jajnikowa', chod(J_, s, kier, 20, .4), (.55, .36), od='t-jadrowa-t-jajnikowa', strona=str_, lustro=False, cz=c, plec='m', p=4, krok=2.5, wezel=(W, u))
-    g = P[P[:, 2] > 880][::2]; kon = [(sg*52, -84, 874), (sg*51.5, -76, 865), (sg*49, -70, 858)]                 # przez kresę graniczną, w więzadle wieszadłowym do końca jajowodowego jajnika (47,5; −66; 843)
-    W = D('t-jadrowa-t-jajnikowa', fala(np.vstack([st, g, kon, [sg*44, -62, 850], [sg*42.5, -60, 842], [sg*42.5, -61, 833]]), .8, 40, sg), (.95, .9, .85, .7), strona=str_, lustro=False, cz=11, plec='k', p=1, krok=4.)
-    for c, (u, t) in enumerate([(.93, (47, -66, 851)), (.96, (46.5, -65, 843)), (.985, (46.5, -66, 835))], 12): s = wez(W, u); q = A(sg*t[0], t[1], t[2]); D('t-jadrowa-t-jajnikowa', [s, s*.5+q*.5+A(0, 1, 1), q], (.5, .36), od='t-jadrowa-t-jajnikowa', strona=str_, lustro=False, cz=c, plec='k', p=4, krok=2., wezel=(W, u))
+    g = P[P[:, 2] > 893][::2]; kon = [(sg*52, -77, 885), (sg*51.5, -69.5, 871), (sg*50, -63.5, 858)]                 # przez kresę graniczną, w więzadle wieszadłowym do końca jajowodowego jajnika (47,5; −66; 843)
+    W = D('t-jadrowa-t-jajnikowa', fala(np.vstack([st, g, kon, [sg*46.5, -66, 851.5], [sg*44, -70, 845], [sg*44, -71, 834]]), .8, 40, sg), (.95, .9, .85, .7), strona=str_, lustro=False, cz=11, plec='k', p=1, krok=4.)
+    for c, (u, t) in enumerate([(.945, (47.5, -67.5, 849)), (.965, (47.5, -67, 842)), (.985, (47.5, -67, 835))], 12): s = wez(W, u); q = A(sg*t[0], t[1], t[2]); D('t-jadrowa-t-jajnikowa', [s, s*.5+q*.5+A(0, 1, 1), q], (.5, .36), od='t-jadrowa-t-jajnikowa', strona=str_, lustro=False, cz=c, plec='k', p=4, krok=2., wezel=(W, u))
 exec(open(__file__.rsplit('/', 1)[0]+'/brzuch_trzewne.py').read())
+def scal(id, a, b):
+    """pień cz=a i jego gałąź cz=b (odchodząca z końca pnia) jako jedno ciągłe naczynie – pień nie urywa się, gdy widać tylko główne egzemplarze"""
+    x, y = (next(c for c in R.n if c['id'] == id and c['cz'] == q) for q in (a, b)); P, Q = (np.array(c['os']).reshape(-1, 3) for c in (x, y)); j = int(np.linalg.norm(P-Q[0], axis=1).argmin())
+    if np.linalg.norm(P[j]-Q[0]) > .03 or j < len(P)-3: print('nie scalam', id, a, b, j, len(P)); return
+    x['os'] = [round(float(v), 2) for v in np.vstack([P[:j+1], Q[1:]]).ravel()]; x['r'] = x['r'][:j+1]+y['r'][1:]; R.n.remove(y)
+for q in (('t-okreznicza-prawa', 1, 2), ('t-okreznicza-srodkowa', 1, 3), ('t-okreznicza-lewa', 1, 2), ('t-kretniczo-okreznicza', 1, 3), ('tt-esicze', 1, 21), ('tt-esicze', 2, 22), ('tt-esicze', 3, 13), ('t-odbytnicza-gorna', 1, 2),
+          ('t-pecherzykowa', 1, 2), ('t-trzustkowo-dwunastnicza-dolna', 1, 2)): scal(*q)
+for c in [c for c in R.n if c.get('p') == 4 and zgiecie(np.array(c['os']).reshape(-1, 3)) > 54]:                 # pojedyncze drobne gałązki, które zawracają w miejscu – bez nich
+    P = np.array(c['os']).reshape(-1, 3)
+    if not any(e is not c and np.linalg.norm(P[1:]-e['os'][:3], axis=1).min() < .03 for e in R.n): print('odrzucona gałązka', c['id'], c['str'], c['cz']); R.n.remove(c)
 R.zapisz()

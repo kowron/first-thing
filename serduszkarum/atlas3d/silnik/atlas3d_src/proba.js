@@ -13,8 +13,8 @@ export function materialy(T, { wstawki = {}, przezroczyste = false } = {}) {
   const wsp = {}, C = {}, stany = new Map();
   const mat = (nazwa, tex) => new T.ShaderMaterial({ glslVersion: T.GLSL3, uniforms: { ...wstawki.uniformy, uK: { value: new T.Vector3(...(KOL[nazwa] || [.6, .3, .25])) }, uSt: { value: tex } }, transparent: przezroczyste || nazwa === 'skora', depthWrite: !przezroczyste && nazwa !== 'skora',
     vertexShader: `in float nr;out vec3 vPk,vNk,vPs;flat out int vNr;void main(){vec4 c=viewMatrix*vec4(position,1.);vPk=c.xyz;vPs=position;vNk=mat3(viewMatrix)*normal;vNr=int(nr+.5);gl_Position=projectionMatrix*c;}`,
-    fragmentShader: `in vec3 vPk,vNk,vPs;flat in int vNr;out vec4 wy;uniform vec3 uK;uniform sampler2D uSt;${nazwa === 'skora' ? '' : wstawki.frag || ''}
-void main(){vec3 N=normalize(vNk),V=normalize(-vPk);vec4 st=texelFetch(uSt,ivec2(vNr,0),0);float alfa=st.r;float vGl=0.;float d=clamp((dot(N,normalize(vec3(-.42,.74,.62)))+.35)/1.35,0.,1.),h=N.y*.5+.5,f=pow(1.-max(dot(N,V),0.),3.);vec3 kolor=uK*uK*(.10+.95*d+.16*h)+f*.05;
+    fragmentShader: `in vec3 vPk,vNk,vPs;flat in int vNr;out vec4 wy;uniform vec3 uK;uniform sampler2D uSt;\n#define vSt texelFetch(uSt,ivec2(vNr,0),0)\n${nazwa === 'skora' ? '' : wstawki.frag || ''}
+void main(){vec3 N=normalize(vNk),V=normalize(-vPk),alb=uK*uK;vec4 st=vSt;float alfa=st.r;float vGl=0.;float d=clamp((dot(N,normalize(vec3(-.42,.74,.62)))+.35)/1.35,0.,1.),h=N.y*.5+.5,f=pow(1.-max(dot(N,V),0.),3.);vec3 kolor=uK*uK*(.10+.95*d+.16*h)+f*.05;
 ${nazwa === 'skora' ? 'float fr=pow(1.-abs(dot(N,V)),2.2);alfa*=.03+.55*fr;kolor=uK*uK*1.1;' : wstawki.alfa || ''}
 if(alfa<.004)discard;wy=vec4(pow(kolor,vec3(1./2.2)),alfa);}` });
   return { wspolne: wsp, motyw() {}, material: n => C[n] || (C[n] = mat(n, null)), lista(d) { const s = this.stan(d); return (d.geo.userData.maty).map(n => mat(n, s.tex)); },

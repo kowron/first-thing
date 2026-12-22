@@ -7,3 +7,4 @@
 - 20:18 poprawki po kontroli (klatka_kontrola.py); 17 uwag, z tego większość to m. czworoboczny liczony jako kość; oglądam
 - 20:21 szyja, łopatka obejrzane – dobrze; wygładzam t. nadłopatkową, prawe międzyżebrowe odsunięte od trzonów (KOSCI_P)
 - 20:23 serce, żebra, przednia ściana, szyja obejrzane – świetne; ostatnie drobiazgi (przeszywające 5–6), potem raport
+- 20:33 GOTOWE: 41/41 id, 298 naczyń, raport raporty/klatka.md, styki w USTALENIA.md

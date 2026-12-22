@@ -44700,7 +44700,96 @@ void main() {
     for (let i = 0; i < u.length; i++) u[i] = s.charCodeAt(i);
     return u;
   };
-  var rozpre\u017C = async (b) => new Uint8Array(await new Response(new Blob([bajty(b)]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+  var rozpre\u017C = async (b) => {
+    const u = bajty(b);
+    if (typeof DecompressionStream === "undefined") return nadmuchaj(u);
+    return new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+  };
+  function nadmuchaj(z) {
+    let i = 10, bit = 0, buf = 0;
+    const o = new Uint8Array(z[z.length - 4] | z[z.length - 3] << 8 | z[z.length - 2] << 16 | z[z.length - 1] << 24 >>> 0);
+    let n = 0;
+    const b = (k) => {
+      while (bit < k) {
+        buf |= z[i++] << bit;
+        bit += 8;
+      }
+      const v = buf & (1 << k) - 1;
+      buf >>>= k;
+      bit -= k;
+      return v;
+    };
+    const drzewo = (L2) => {
+      const c = new Uint16Array(16), p = new Uint16Array(16), s = new Uint16Array(L2.length);
+      for (const l of L2) c[l]++;
+      c[0] = 0;
+      for (let k = 1; k < 16; k++) p[k] = p[k - 1] + c[k - 1];
+      L2.forEach((l, k) => {
+        if (l) s[p[l]++] = k;
+      });
+      return { c, s };
+    };
+    const znak = (d) => {
+      let kod = 0, pierw = 0, poz = 0;
+      for (let l = 1; l < 16; l++) {
+        kod |= b(1);
+        const c = d.c[l];
+        if (kod - c < pierw) return d.s[poz + kod - pierw];
+        poz += c;
+        pierw = pierw + c << 1;
+        kod <<= 1;
+      }
+      throw Error("gzip");
+    };
+    const LB = [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258], LX = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0], DB = [1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577], DX = (i2) => i2 < 2 ? 0 : (i2 >> 1) - 1;
+    for (let kon = 0; !kon; ) {
+      kon = b(1);
+      const typ = b(2);
+      if (!typ) {
+        bit = buf = 0;
+        const l2 = z[i] | z[i + 1] << 8;
+        i += 4;
+        o.set(z.subarray(i, i + l2), n);
+        n += l2;
+        i += l2;
+        continue;
+      }
+      let l, d;
+      if (typ === 1) {
+        l = drzewo(Array.from({ length: 288 }, (_, k) => k < 144 ? 8 : k < 256 ? 9 : k < 280 ? 7 : 8));
+        d = drzewo(Array(30).fill(5));
+      } else {
+        const nl = b(5) + 257, nd = b(5) + 1, nc = b(4) + 4, C = Array(19).fill(0), K = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15];
+        for (let k = 0; k < nc; k++) C[K[k]] = b(3);
+        const dc = drzewo(C), L2 = [];
+        while (L2.length < nl + nd) {
+          const s = znak(dc);
+          if (s < 16) L2.push(s);
+          else {
+            const p = s === 16 ? L2[L2.length - 1] : 0;
+            let r = s === 16 ? 3 + b(2) : s === 17 ? 3 + b(3) : 11 + b(7);
+            while (r--) L2.push(p);
+          }
+        }
+        l = drzewo(L2.slice(0, nl));
+        d = drzewo(L2.slice(nl));
+      }
+      for (; ; ) {
+        const s = znak(l);
+        if (s < 256) o[n++] = s;
+        else if (s === 256) break;
+        else {
+          let k = LB[s - 257] + b(LX[s - 257]);
+          const q = znak(d), od = DB[q] + b(DX(q));
+          while (k--) {
+            o[n] = o[n - od];
+            n++;
+          }
+        }
+      }
+    }
+    return o;
+  }
   var oddech = () => new Promise((r) => setTimeout(r));
   function normalneSiatki(P, I, v0, n, t0, t1, N) {
     N.fill(0, v0 * 3, (v0 + n) * 3);
@@ -45063,7 +45152,7 @@ void main() {
     return t;
   }
   var MOTYWY = {
-    noc: { klucz: [1, 0.925, 0.82], sila: 1.22, wyp: [0.62, 0.7, 0.82], silaW: 0.085, tyl: [1, 0.7, 0.48], silaT: 0.62, niebo: [1, 0.92, 0.84], silaN: 0.34, ziemia: [0.55, 0.3, 0.2], silaZ: 0.1, mgla: [0.03, 0.021, 0.018], skora: [1, 0.66, 0.47], skoraSila: 1 },
+    noc: { klucz: [1, 0.925, 0.82], sila: 1.22, wyp: [0.62, 0.7, 0.82], silaW: 0.085, tyl: [1, 0.7, 0.48], silaT: 0.62, niebo: [1, 0.92, 0.84], silaN: 0.34, ziemia: [0.55, 0.3, 0.2], silaZ: 0.1, mgla: [0.03, 0.021, 0.018], skora: [1, 0.7, 0.52], skoraSila: 1.35 },
     dzien: { klucz: [1, 0.96, 0.89], sila: 1.02, wyp: [0.75, 0.83, 0.95], silaW: 0.17, tyl: [1, 0.93, 0.84], silaT: 0.1, niebo: [1, 0.985, 0.96], silaN: 0.52, ziemia: [0.86, 0.66, 0.52], silaZ: 0.2, mgla: [0.9, 0.855, 0.77], skora: [0.72, 0.43, 0.3], skoraSila: 0.8 }
   };
   var SWIATLO_GLSL = (
@@ -45116,6 +45205,8 @@ layout(location = 0) out vec4 wyjscie;
 ${SWIATLO_GLSL}
 /*WSTAWKA_FRAG*/
 vec4 sz(vec3 p){ return texture(tSzum, p); }
+/* g\u0142adkie pr\xF3bkowanie z bliska (bez kratki przy pochylaniu normalnej) */
+vec4 szg(vec3 p){ vec3 t = p * 64. + .5, i = floor(t), f = t - i; f = f * f * f * (f * (f * 6. - 15.) + 10.); return texture(tSzum, (i + f - .5) / 64.); }
 /* wypuk\u0142o\u015B\u0107 z pola wysoko\u015Bci h (mm) \u2013 pochyla normaln\u0105 bez dodatkowych tekstur */
 vec3 relief(vec3 N, float h, float sila){ vec3 dx = dFdx(vPk), dy = dFdy(vPk), a = cross(dy, N), b = cross(N, dx); float w = dot(dx, a); vec3 g = sign(w) * (dFdx(h) * a + dFdy(h) * b); return normalize(abs(w) * N - g * sila); }
 void main(){
@@ -45143,7 +45234,7 @@ void main(){
     vec4 a = sz(P * .0085), b = sz(P * .041 + a.r * .15); float por = sz(P * .5).g;
     alb = mix(${g3(15261128)}, ${g3(14403750)}, smoothstep(.34, .70, a.r) * .85); alb = mix(alb, ${g3(15854300)}, smoothstep(.52, .72, b.r) * .30); alb *= .94 + .12 * b.g;
     alb *= 1. + .22 * max(kr, 0.) - .16 * smoothstep(.55, .78, por) * bl; float zag = clamp((1. - ao) * 1.15 - kr * .30, 0., 1.); alb = mix(alb, ${g3(8145448)}, smoothstep(.12, .95, zag) * .88); alb *= mix(1., .78, smoothstep(.1, -.8, kr));
-    N = relief(N, sz(P * .8).g * .045 + b.g * .09, bl * .6); r = .50 + .14 * b.r; f0 = .040; pod = ${g3(11027231)} * alb * .42; owin = .14;`
+    N = relief(N, szg(P * .8).g * .045 + b.g * .09, bl * .6); r = .50 + .14 * b.r; f0 = .040; pod = ${g3(11027231)} * alb * .42; owin = .14;`
     ) },
     zab: { frag: (
       /* glsl */
@@ -45151,13 +45242,13 @@ void main(){
     ) },
     chrzastka: { frag: (
       /* glsl */
-      `float a = sz(P * .02).r; alb = mix(${g3(13028292)}, ${g3(14209988)}, a); alb = mix(alb, ${g3(8153688)}, (1. - ao) * .6); r = .36; f0 = .05; owin = .30; pod = ${g3(10466480)} * .08;`
+      `float a = sz(P * .02).r; alb = mix(${g3(13686223)}, ${g3(14867659)}, a); alb = mix(alb, ${g3(8810588)}, (1. - ao) * .6); r = .38; f0 = .045; owin = .30; pod = ${g3(13216140)} * .08;`
     ) },
     miesien: { wlokna: true, frag: (
       /* glsl */
       `
     vec4 w = sz(vec3(vWl.yz * vWi.x * .046, vWl.x * vWi.y * .0022 + vWi.z)), d = sz(vec3(vWl.yz * vWi.x * .15, vWl.x * vWi.y * .005 + vWi.z)); float peczek = smoothstep(.32, .68, w.r), wlo = mix(.5, w.g, 1. - smoothstep(.35, 1.3, mm)), wlo2 = mix(.5, d.g, bl);
-    alb = mix(${g3(6957866)}, ${g3(9654345)}, peczek * .55 + .45 * wlo); alb *= .80 + .26 * wlo + .16 * wlo2; alb = mix(alb, ${g3(12488576)}, (1. - smoothstep(.0, .04, abs(w.r - .5))) * .20 * (1. - smoothstep(.5, 1.6, mm)));
+    alb = mix(${g3(6957866)}, ${g3(9654345)}, peczek * .55 + .45 * wlo); alb *= .80 + .26 * wlo + .16 * wlo2; alb = mix(alb, ${g3(12488576)}, (1. - smoothstep(.0, .04, abs(w.r - .5))) * .11 * (1. - smoothstep(.5, 1.6, mm)));
     float sc = smoothstep(.30, .70, vWl.w + (wlo - .5) * .40 + (w.r - .5) * .60); vec3 sci = mix(${g3(11313551)}, ${g3(14472389)}, wlo * .6 + .4 * wlo2); alb = mix(alb, sci, sc);
     ao = ao * mix(1., ao, .55); float zag = clamp((1. - ao) * 1.15 - kr * .25, 0., 1.); alb = mix(alb, alb * ${g3(9195592)}, smoothstep(.12, 1., zag)); alb *= 1. + .16 * kr;
     N = relief(N, w.r * .65 + wlo * .14 + wlo2 * .04, .50 * (1. - smoothstep(.5, 1.8, mm)) * (1. - sc * .6)); r = mix(.50, .36, sc); f0 = .042; pod = mix(${g3(11550762)} * .10, ${g3(13212272)} * .10, sc); owin = .15;`
@@ -45173,11 +45264,16 @@ void main(){
       `
     vec4 w = sz(P * vec3(.05, .05, .012)), d = sz(P * vec3(.16, .16, .03)); alb = mix(${g3(14727590)}, ${g3(15983315)}, w.g * .6 + d.g * .4 * bl); r = .32; f0 = .05; owin = .4; alfa *= .50 + .35 * pow(1. - abs(dot(N, V)), 1.5) + .12 * (w.g - .5);`
     ) },
-    serce: { frag: (
+    serce: { wlokna: true, frag: (
       /* glsl */
       `
-    vec4 a = sz(P * .02), b = sz(vec3(P.x + P.z * .6, P.y, P.z * .22 - P.x * .2) * .05); alb = mix(${g3(8266784)}, ${g3(11093048)}, a.r * .7 + b.g * .4); float tl = smoothstep(.18, .75, (1. - ao) * .9 - kr * .75 + (a.r - .5) * .7); vec4 g = sz(P * .11); vec3 tluszcz = mix(${g3(14263374)}, ${g3(15387018)}, g.b); alb = mix(alb, tluszcz * (.75 + .35 * g.a), tl * .62); alb *= mix(1., .62, smoothstep(.55, 1., 1. - ao));
-    N = relief(N, b.g * .35 + g.b * tl * .7, .5 * bl + .2); r = .27 + .1 * a.g; f0 = .055; pod = ${g3(12724760)} * .14; owin = .16;`
+    vec4 a = sz(P * .02), w = szg(vec3(vWl.yz * vWi.x * .050, vWl.x * vWi.y * .0040 + vWi.z)); float wlo = mix(.5, w.g, 1. - smoothstep(.35, 1.2, mm)); alb = mix(${g3(7023144)}, ${g3(9982026)}, w.r * .55 + a.r * .25 + wlo * .20); alb *= .86 + .28 * wlo;
+    vec4 g = sz(P * .034 + a.gba * .05); float tl = smoothstep(.34, .70, vWl.w * .95 + (a.r - .5) * .60 + (g.r - .5) * .35 + (1. - ao) * .25 - kr * .20), zr = smoothstep(.0, .5, g.b); vec3 tlu = mix(${g3(14200950)}, ${g3(15718828)}, g.r * .55 + g.g * .45); tlu *= .90 + .12 * zr; alb = mix(alb, tlu, tl * .88);
+    alb = mix(alb, alb * ${g3(10115664)}, smoothstep(.2, 1., 1. - ao)); alb *= 1. + .12 * kr; N = relief(N, mix(w.r * .35 + wlo * .10, g.b * .55 + g.r * .5, tl), .50 * (1. - smoothstep(.3, 1.2, mm))); r = mix(.34, .30, tl); f0 = .05; pod = mix(${g3(11546654)} * .09, ${g3(14721104)} * .12, tl); owin = .16;`
+    ) },
+    krezka: { przezr: true, dwustronny: true, frag: (
+      /* glsl */
+      `vec4 w = sz(P * .03); alb = mix(${g3(14925734)}, ${g3(15982790)}, w.r); r = .36; f0 = .05; owin = .4; alfa *= .10 + .42 * pow(1. - abs(dot(N, V)), 2.) + .10 * smoothstep(.5, .75, w.r);`
     ) },
     naczynie: { frag: (
       /* glsl */
@@ -45197,11 +45293,11 @@ void main(){
       /* glsl */
       `
     int od = int(vKo.w * 255. + .5); vec3 bz = pow(vKo.rgb, vec3(2.2)); vec4 a = sz(P * .014), b = sz(P * .05); alb = bz * (.82 + .36 * a.r) * (.90 + .20 * b.g); float h = b.r * .5; r = .30 + .10 * a.g; f0 = .055;
-    if (od == 1) { float z1 = 1. - smoothstep(.35, 1.1, mm); vec4 k = sz(P * .040 + sz(P * .02 + .3).rgb * .16); float kb = mix(.55, k.b, z1); alb *= .76 + .40 * kb; alb = mix(alb, bz * 1.3 + .02, smoothstep(.12, .5, k.a) * .18 * z1); h = -kb * 1.5; r = .38; }                       /* gruczo\u0142: zraziki */
+    if (od == 1) { float z1 = 1. - smoothstep(.35, 1.1, mm); vec4 k = szg(P * .036 + sz(P * .016 + .3).rgb * .14); float kb = mix(.5, smoothstep(.1, .85, k.b), z1); alb *= .86 + .22 * (1. - kb); h = -kb * .45; r = .36; }                       /* gruczo\u0142: zraziki */
     else if (od == 2) { vec4 k = sz(vec3(P.xy * .035, P.z * .035) + a.rgb * .12); float zy = 1. - smoothstep(.0, .05, abs(k.r - .5)); alb = mix(alb, ${g3(11547948)}, zy * .30 * bl); h += k.g * .3; r = .28; }                /* jelito: naczy\u0144ka */
     else if (od == 3) { vec4 k = sz(P * vec3(.10, .10, .022)); alb *= .86 + .26 * k.g; h = k.g * .5; r = .33; }                                                             /* \u015Bciana mi\u0119\u015Bniowa */
     else if (od == 4) { alb *= .93 + .14 * sz(P * .3).g; r = .38; }
-    alb = mix(alb, alb * alb * 1.1 + ${g3(2755594)} * .35, smoothstep(.12, 1., 1. - ao) * .85); alb *= 1. + .14 * kr; N = relief(N, h, .36 * (1. - smoothstep(.25, 1.1, mm))); pod = alb * vec3(.55, .16, .10) * .55; owin = .18;`
+    alb = mix(alb, alb * alb * 1.1 + ${g3(2755594)} * .35, smoothstep(.12, 1., 1. - ao) * .85); alb *= 1. + .14 * kr; N = relief(N, h, .36 * (1. - smoothstep(.25, 1.1, mm))); pod = alb * vec3(.45, .17, .12) * .45; owin = .18;`
     ) },
     mozg: { frag: (
       /* glsl */
@@ -45250,7 +45346,7 @@ ${SWIATLO_GLSL}
 /*WSTAWKA_FRAG*/
 void main(){
   vec3 V = normalize(-vPk), N = normalize(vN); float nv = abs(dot(N, V)), k = 1. - nv, alfa = uKrycie * vSt.x;
-  float brzeg = pow(k, 3.) , cien = pow(k, 1.35); vec3 H = normalize(uKlucz + V); float bl = pow(max(dot(N, H), 0.), 60.) * .22 + pow(max(dot(N, H), 0.), 9.) * .05;
+  float brzeg = pow(k, 2.5) , cien = pow(k, 1.25); vec3 H = normalize(uKlucz + V); float bl = pow(max(dot(N, H), 0.), 60.) * .22 + pow(max(dot(N, H), 0.), 9.) * .05;
   float gora = .55 + .45 * N.y; vec3 kolor = uSkora * (brzeg * (.85 + .5 * gora) + cien * .16 * gora + .012) + uKluczK * bl * .35;
   float a = clamp(brzeg * .80 + cien * .20 + bl * .8 + .018, 0., 1.) * uSkoraSila; kolor = mix(kolor / max(brzeg * .80 + cien * .20 + bl * .8 + .018, .02), uSkora * (.35 + .65 * nv), uJasne); alfa *= a;
   /*WSTAWKA_ALFA*/
@@ -45259,14 +45355,14 @@ void main(){
   #include <colorspace_fragment>
 }`;
   var BARWY = {
-    watroba: [9063230, 0],
+    watroba: [8276032, 0],
     "pecherzyk-zolciowy": [7306821, 0],
     zoladek: [13208188, 3],
-    sledziona: [8209488, 0],
-    nerka: [9852490, 0],
+    sledziona: [7620170, 0],
+    nerka: [9853520, 0],
     "pecherz-moczowy": [13081222, 3],
     nadnercze: [13673038, 1],
-    trzustka: [14264440, 1],
+    trzustka: [14530460, 1],
     dwunastnica: [13339252, 2],
     "jelito-czcze": [13866629, 2],
     "jelito-krete": [13671052, 2],
@@ -45278,7 +45374,7 @@ void main(){
     przelyk: [12615794, 3],
     gruczol: [13803648, 1],
     tarczyca: [12087910, 1],
-    "slinianka-przyuszna": [14531488, 1],
+    "slinianka-przyuszna": [14532526, 1],
     "slinianka-podzuchwowa": [14266518, 1],
     "slinianka-podjezykowa": [14266518, 1],
     grasica: [14201996, 1],
@@ -45296,8 +45392,8 @@ void main(){
     moczowod: [13804686, 0],
     cewka: [13209472, 0],
     pracie: [11832454, 3],
-    twardowka: [15591648, 1],
-    teczowka: [7031340, 2],
+    twardowka: [14538442, 1],
+    teczowka: [8018488, 2],
     naczyniowka: [788488, 0],
     soczewka: [1182730, 0],
     "nerw-wzrokowy": [15260084, 0],
@@ -45369,6 +45465,33 @@ void main(){
   }
 
   // strona/strona.js
+  function rury(T, M, L2) {
+    const V = [], N = [], I = [];
+    for (const [os, r] of L2) {
+      const n = os.length / 3, P = (i) => new T.Vector3(os[i * 3], os[i * 3 + 1], os[i * 3 + 2]), b0 = V.length / 3;
+      let u = null;
+      for (let i = 0; i < n; i++) {
+        const t = P(Math.min(n - 1, i + 1)).sub(P(Math.max(0, i - 1))).normalize();
+        if (!u) u = Math.abs(t.z) < 0.9 ? new T.Vector3(0, 0, 1) : new T.Vector3(1, 0, 0);
+        u.addScaledVector(t, -u.dot(t)).normalize();
+        const v = t.clone().cross(u), p = P(i), R = r[Math.round(i * (r.length - 1) / Math.max(1, n - 1))];
+        for (let k = 0; k < 10; k++) {
+          const a = k * Math.PI / 5, d = u.clone().multiplyScalar(Math.cos(a)).addScaledVector(v, Math.sin(a));
+          V.push(p.x + d.x * R, p.y + d.y * R, p.z + d.z * R);
+          N.push(d.x, d.y, d.z);
+          if (i) {
+            const x = b0 + i * 10 + k, y = b0 + i * 10 + (k + 1) % 10;
+            I.push(x - 10, y - 10, x, y - 10, y, x);
+          }
+        }
+      }
+    }
+    const g = new T.BufferGeometry();
+    g.setAttribute("position", new T.Float32BufferAttribute(V, 3));
+    g.setAttribute("normal", new T.Float32BufferAttribute(N, 3));
+    g.setIndex(I);
+    return new T.Mesh(g, new T.ShaderMaterial({ glslVersion: T.GLSL3, side: T.DoubleSide, uniforms: M.wspolne, vertexShader: "out vec3 n,p;void main(){vec4 q=modelViewMatrix*vec4(position,1.);p=q.xyz;n=normalMatrix*normal;gl_Position=projectionMatrix*q;}", fragmentShader: SWIATLO_GLSL + "in vec3 n,p;layout(location=0) out vec4 w;\n#define gl_FragColor w\nvoid main(){vec3 N=normalize(n),V=normalize(-p);if(!gl_FrontFacing)N=-N;w=vec4(oswietl(vec3(.60,.018,.022),N,V,1.,.55,.24,.06,vec3(.25,.02,.01),.2),1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}" }));
+  }
   (async () => {
     const q = await (await fetch("/zlecenie.json")).json(), W = q.w, H = q.h, r = new WebGLRenderer({ antialias: q.aa !== 0, preserveDrawingBuffer: true, powerPreference: "high-performance" });
     r.setPixelRatio(1);
@@ -45383,6 +45506,15 @@ void main(){
       const j = await (await fetch("/wyjscie/" + p + ".json")).json(), d = await rozpakuj(j, { plynnie: false });
       paczki.push(d);
     }
+    const tet = [];
+    for (const x of q.tetnice || []) {
+      const j = await (await fetch("/../tetnice/" + x + ".json")).json();
+      for (const c of j.nacz) {
+        if (c.plec === "k") continue;
+        tet.push([c.os, c.r]);
+        if ((c.str || "L") === "L") tet.push([c.os.map((v, i) => i % 3 ? v : -v), c.r]);
+      }
+    }
     const t1 = performance.now();
     const sceny = {};
     const daj = (m) => {
@@ -45395,6 +45527,11 @@ void main(){
         s.add(mesh);
         return { d: D, mesh, l, st: M.stan(D) };
       });
+      if (tet.length) {
+        const m2 = rury(three_module_exports, M, tet);
+        m2.frustumCulled = false;
+        s.add(m2);
+      }
       return sceny[m] = { M, s, K };
     };
     if (q.surowe) {
@@ -45412,6 +45549,7 @@ void main(){
           const f = v.tylko && new RegExp(v.tylko), nf = v.bez && new RegExp(v.bez), t2 = `${p.d.pak}/${o.g}/${o.mat}/${o.id}/${o.str}/g${o.gleb}`;
           if (f && !f.test(t2)) a = 0;
           if (nf && nf.test(t2)) a = 0;
+          if (o.plec && o.plec !== (v.plec || "m") && o.g === "skora") a = 0;
           p.st.ustaw(i, { alfa: a, ton: 0, blask: 0 });
         });
         p.st.odswiez();

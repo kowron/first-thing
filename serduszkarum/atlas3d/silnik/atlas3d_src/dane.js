@@ -28,7 +28,8 @@ export function przygotuj(dane, drzewo) {
     if (e.p) m = e.p === 1 ? 0 : ogr(m, ...POZIOM[Math.min(4, e.p)]); else { m = ogr(m, 1.35, 11); e.p = m < 2.2 ? 2 : m < 4.4 ? 3 : 4; }
     if (e.p === 1 && R && R.m0 > 0) { m = R.m0; e.p = Math.max(2, R.p); }
     if (R && m > 0) { m *= 1 + .12 * e.ul; m = Math.max(m, R.m0 > 0 ? R.m0 * Math.pow(R.m1 / R.m0, .35 + .55 * e.ul) : 0); }   // gałąź rusza dopiero, gdy rodzic dorósł do miejsca jej odejścia; fala od początku ku końcowi
-    e.m0 = m; e.m1 = m * 1.42;
+    e.d0 = R ? R.d0 + e.ul * R.dl : 0;
+    e.m0 = m; e.m1 = m * 1.42; e.l0 = m > 0 ? Math.log(m) : -99; e.lk = 1 / Math.log(1.42);
     const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
     for (let i = 0; i < e.P.length; i++) { const k = i % 3; if (e.P[i] < lo[k]) lo[k] = e.P[i]; if (e.P[i] > hi[k]) hi[k] = e.P[i]; }
     e.b = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2, Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 + e.r[0]];

@@ -113,3 +113,12 @@ html.a3-on,html.a3-on body{overflow:hidden}html.a3-on body>:not(.a3):not(.a2):no
 
 .a3 .a3-qg{float:right;display:inline-flex;align-items:center;gap:5px;min-height:32px;margin:-7px -6px 0 6px;padding:0 8px;border-radius:10px;font-size:12.500px;font-weight:650;color:var(--t2)}.a3 .a3-qg svg{width:16px;height:16px;color:var(--ak2)}@media (hover:hover){.a3 .a3-qg:hover{background:var(--rz);color:var(--t1)}}.a3-host{clear:none}
 :is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]) .a3-qg{min-height:44px;margin:-13px -6px -9px 6px}:is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]) .a3-ok.ser{min-width:44px;padding:0}
+.a3 .a3-cof{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:17px;color:var(--t2)}.a3 .a3-cof svg{width:17px;height:17px}@media (hover:hover){.a3 .a3-cof:hover{background:var(--rz2);color:var(--t1)}}:is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]) .a3-cof{width:44px;height:44px}
+.a3-gest .a3-kl{max-width:230px;font-size:12px;line-height:1.4;padding-left:14px;border-left:1px solid var(--kr)}
+:is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]) .a3-tr{-webkit-mask:linear-gradient(#000 calc(100% - 26px),#0000);mask:linear-gradient(#000 calc(100% - 26px),#0000);padding-bottom:26px}
+.a3.rozl:not([data-u=pc]) .a3-dok{display:none}
+.a3 h2:focus{outline:none}
+.a3 .a3-war.duze .dl{display:inline}.a3 .a3-war.duze .kr{display:none}
+:is(.a3[data-u=tel],.a3[data-u=tab]).sel .a3-gora{background:var(--tlo)}:is(.a3[data-u=tel],.a3[data-u=tab]) .a3-okr{background:linear-gradient(to bottom,var(--tlo),color-mix(in srgb,var(--tlo) 72%,transparent) 62%,transparent)}
+.a3 .a3-ryc.mini{padding-left:4px}.a3 .a3-ryc img{width:32px;height:32px;border-radius:9px;object-fit:cover;object-position:50% 30%;display:block}
+.a3[data-u=pc] .s3{transition:height .5s cubic-bezier(.3,.7,.2,1)}.a3-tx,.a3-i,.a3-ster span,.a3-sch h3{animation:a3-we .38s ease-out}

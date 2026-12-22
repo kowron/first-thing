@@ -16,12 +16,12 @@ def ile(s): return 2 if s < .34 else 3 if s < .70 else 4                        
 PT_ = [None, (.44, .60), (.68, .78), (.83, .895), (.93, .98)]                       # (rozwidlenie, szczyt łuku) kolejnych pięter
 PR = [None, (1.35, .95, .8), (.8, .62, .56), (.55, .45, .42), (.42, .38, .36)]
 def luk(s0, s1, k):                                                                    # od rozwidlenia przy s0 przez szczyt do rozwidlenia przy s1
-    a, b = PT_[k]; return [Mz(s0+(s1-s0)*x, a+(b-a)*np.sin(np.pi*x)**.9) for x in (.16, .3, .5, .7, .86)]+[Mz(s1, a+.012)]
+    a, b = PT_[k]; return [Mz(s0+(s1-s0)*x, a+(b-a)*np.sin(np.pi*x)**.9) for x in (.21, .34, .5, .68, .85)]+[Mz(s1, a+.012)]
 for j, s in enumerate(sj):
     kr = wez(ODC, j/(NPN-1)); kr = KG[np.argmin(np.linalg.norm(KG-kr, axis=1))]; s1 = sj[j+1] if j+1 < NPN else 1.
-    P = [kr, kr+A(1.6, -2., -.8), kr*.72+Mz(s, .27)*.28+A(.5, -1.5, -2.5), Mz(s, .27), Mz(s, PT_[1][0])]; L = luk(s, s1, 1)
+    P = [kr, kr+A(1.6, -2., -.8), kr*.72+Mz(s, .27)*.28+A(.5, -1.5, -2.5), Mz(s, .27), Mz(s+(s1-s)*.05, PT_[1][0]-.02)]; L = luk(s, s1, 1)
     if j+1 == NPN: L = L[:4]
-    W = D(ID, gladz(rowno(krzywa(P+L, 1.5), 1.6), None, 1.9), PR[1], strona='S', p=2, cz=cz, krok=2.6, wezel=(KG, kr), **({'widok': [0, 0]} if j == 0 else {})); LUKI[1].append((s, s1, W)); cz += 1
+    W = D(ID, gladz(rowno(krzywa(P+L, 1.5), 1.6), None, 2.4), PR[1], strona='S', p=2, cz=cz, krok=2.6, wezel=(KG, kr), **({'widok': [0, 0]} if j == 0 else {})); LUKI[1].append((s, s1, W)); cz += 1
 if 1:                                                                                  # początek pierwszego łuku – w stronę dwunastnicy
     W = LUKI[1][0][2]; j = int(np.linalg.norm(W-Mz(sj[0], .45), axis=1).argmin()); X = D(ID, [W[j], Mz(sj[0]*.75, .55), Mz(sj[0]*.45, .62), Mz(sj[0]*.12, .7)], (.7, .5), od=ID, strona='S', p=3, cz=cz, krok=3.6, wezel=(W, W[j])); LUKI[1].insert(0, (0., sj[0], X)); cz += 1
 def nosnik(s, k):                                                                      # (oś łuku piętra k nad miejscem s) – najbliższa z tych, które obejmują s
@@ -30,21 +30,23 @@ for k in (2, 3, 4):
     LUKI[k] = []; W_ = []
     for a, b, _ in LUKI[k-1]:
         W_ += [a+(b-a)*x for x in ((.25, .75) if k == 2 else (.5,))]
-    W_ = sorted(s for s in W_ if ile(s) >= k)
+    W_ = sorted(s for s in W_ if ile(s) >= k and .022 < s < .985)
     for n, s in enumerate(W_):
         s1 = W_[n+1] if n+1 < len(W_) else min(1., s+(W_[n]-W_[n-1])*.8); Q = nosnik(s, k-1); c = Mz(s, PT_[k-1][1]); j = int(np.clip(np.linalg.norm(Q-c, axis=1).argmin(), 1, len(Q)-2)); st = Q[j]; L = luk(s, s1, k)
-        if s1-s > .13: L = L[:3]
-        W = D(ID, gladz(rowno(krzywa([st, Mz(s, PT_[k][0]-.015)]+L, 1.), 1.1), None, 1.7), PR[k], od=ID, strona='S', p=3 if k == 2 else 4, cz=cz, krok=2.1, wezel=(Q, st)); LUKI[k].append((s, s1, W)); cz += 1; lic[k-1] += 1
+        if s1-s > .13 or n+1 == len(W_): L = L[:2]
+        W = D(ID, gladz(rowno(krzywa([st, Mz(s+(s1-s)*.07, PT_[k][0]-.02)]+L, 1.), 1.), None, 2.6), PR[k], od=ID, strona='S', p=3 if k == 2 else 4, cz=cz, krok=1.6, wezel=(Q, st)); LUKI[k].append((s, s1, W)); cz += 1; lic[k-1] += 1
 # tętniczki proste: od najdalszego łuku do brzegu krezkowego najbliższych pętli; u przyczepu krezki rozdwajają się i obejmują cewę jelita
 KON_ = [(W, a, b) for k in (2, 3, 4) for a, b, W in LUKI[k] if ile((a+b)/2) == k]; wie = np.vstack([W[2:-2] for W, _, _ in KON_]); czyj = np.concatenate([[n]*(len(W)-4) for n, (W, _, _) in enumerate(KON_)]).astype(int); nrw = np.concatenate([np.arange(2, len(W)-2) for W, _, _ in KON_]); kdw = cKDTree(wie); zaj = {}; ilv = 0
 for i in range(2, NJ-1, 4):
-    d, m = kdw.query(BR[i], k=12); m = [(d_+2.5*zaj.get(m_, 0)*4, m_) for d_, m_ in zip(d, m)]; d, m = min(m)
-    if d > 34: continue
-    Q = KON_[czyj[m]][0]; st = Q[nrw[m]]; zaj[m] = zaj.get(m, 0)+1; b = BR[i]; w = np.cross(TJ[i], u[i]); ob = []
+    d, m = kdw.query(C[i], k=12); m = [(d_+2.5*zaj.get(m_, 0)*4, m_) for d_, m_ in zip(d, m)]; d, m = min(m)
+    if d > 42 or BR[i][2] > 945 and BR[i][0] < np.interp(BR[i][2], KG[::-1, 2], KG[::-1, 0])+3: continue          # pętli leżących na prawo od pnia nie zasilamy przez środek
+    Q = KON_[czyj[m]][0]; st = Q[nrw[m]]; ui = st-C[i]; ui = jedn(ui-TJ[i]*np.dot(ui, TJ[i])); b = C[i]+ui*(jr[i]+.8); w = np.cross(TJ[i], ui); ob = []
     for sg in (1, -1):
-        O_ = np.array([C[i]+(u[i]*np.cos(f)+sg*w*np.sin(f)+TJ[i]*.12*sg*f)*(jr[i]+1) for f in np.radians([30, 55, 80, 102])]); q, _, nn = JEL.najblizej(O_); ok = np.linalg.norm(q-O_, axis=1) < 6; ob.append(np.where(ok[:, None], q+nn*.55, O_))
-    wy = jedn(st-KG[np.argmin(np.linalg.norm(KG-st, axis=1))]); sr_ = st*.55+b*.45+wy*min(4., d*.2); W = D(ID, np.vstack([st, sr_, b, ob[0]]), (.42, .36), od=ID, strona='S', p=4, cz=cz, krok=3.6, wezel=(Q, st)); cz += 1; ilv += 1
-    j = int(np.clip(np.linalg.norm(W-b, axis=1).argmin(), 1, len(W)-2)); D(ID, np.vstack([W[j], ob[1]]), (.38, .35), od=ID, strona='S', p=4, cz=cz, krok=3.6, wezel=(W, W[j])); cz += 1
+        O_ = np.array([C[i]+(ui*np.cos(f)+sg*w*np.sin(f)+TJ[i]*.12*sg*f)*(jr[i]+1) for f in np.radians([22, 45, 70, 95])]); q, _, nn = JEL.najblizej(O_); ok = np.linalg.norm(q-O_, axis=1) < 6; ob.append(np.where(ok[:, None], q+nn*.55, O_))
+    wy = jedn(st-KG[np.argmin(np.linalg.norm(KG-st, axis=1))]); 
+    if np.dot(jedn((b-st)*A(1, .4, 1)), wy) < .1: continue                                            # tylko na zewnątrz wachlarza – bez zawracania pod nasadę
+    sr_ = st*.55+b*.45+wy*min(4., d*.2); W = D(ID, gladz(rowno(krzywa([st, sr_, b, *ob[0]], 1.5), 1.5), None, 2.2), (.42, .36), od=ID, strona='S', p=4, cz=cz, krok=3., wezel=(Q, st)); cz += 1; ilv += 1; zaj[m] = zaj.get(m, 0)+1
+    j = int(np.clip(np.linalg.norm(W-b, axis=1).argmin(), 1, len(W)-2)); D(ID, np.vstack([W[j], ob[1]]), (.38, .35), od=ID, strona='S', p=4, cz=cz, krok=3., wezel=(W, W[j])); cz += 1
 V = range(ilv)
 print('jelito cienkie: piętra', NPN, lic[1:], 'tętniczek prostych', len(V), 'egz.', cz-1)
 
@@ -76,9 +78,9 @@ def galaz(id, rodz, st, dojscie, a, b, r, cz, p=2, koniec=None, **k):
 
 # --- t. krętniczo-okrężnicza i 5 jej gałęzi
 P, _ = B('FJ3439', od=(-6, -143, 983)); s = kg_z(984); KO = D('t-kretniczo-okreznicza', gladz(np.vstack([s, s+A(-3, 2.5, -3), za_otrzewna([(-16, -138, 968), (-27, -133, 955), (-37, -128, 942), (-46, -124, 930)])]), None, .6), (1.7, 1.5, 1.4), strona='S', p=2, cz=1, krok=3.2, wezel=(KG, s), widok=[0, 0])
-iK, iKD, iPR, iG = ik(z=918), ik(z=943), ik(z=985), ik(z=1024); s = KO[-2]
+iK, iKD, iPR, iG = ik(z=934), ik(z=955), ik(z=985), ik(z=1024); s = KO[-2]
 D('t-kretniczo-okreznicza', gladz(np.vstack([s, s+A(1, -.5, -7), (-49, -120.5, 914), KG[-1]]), None, .4), (1.05, .9), od='t-kretniczo-okreznicza', strona='S', p=3, cz=2, krok=3., wezel=(KO, s))                    # g. jelita krętego → koniec t. krezkowej górnej
-galaz('t-kretniczo-okreznicza', KO, s, za_otrzewna([(-55, -121, 922)]), iK, iKD, (1.1, .9), 3)                                                                                                        # g. okrężnicza
+galaz('t-kretniczo-okreznicza', KO, s, za_otrzewna([(-53, -121.5, 928), (-60, -119, 930)]), iK, iKD, (1.1, .9), 3)                                                                                                        # g. okrężnicza
 KAT = A(-74, -121, 884); s2 = KO[-2]
 CP = D('t-kretniczo-okreznicza', np.vstack([s2, (-53, -118, 916), (-60, -112.5, 903), (-67, -107, 893), chod(OKR, (-73, -101, 884), (-.7, .35, -.5), 34, .5, faza=1)]), (1., .8, .45), od='t-kretniczo-okreznicza', strona='S', p=3, cz=4, krok=3., wezel=(KO, s2), widok=[180, 0])   # g. tylna jelita ślepego
 CA = D('t-kretniczo-okreznicza', np.vstack([s2, (-54.5, -122.5, 917), (-62, -126, 905), (-69, -130, 896), chod(OKR, (-76, -132, 888), (-.8, -.25, -.45), 34, .5, faza=2)]), (1., .8, .45), od='t-kretniczo-okreznicza', strona='S', p=3, cz=5, krok=3., wezel=(KO, s2))                       # g. przednia jelita ślepego
@@ -89,13 +91,13 @@ AP = D('t-wyrostka-robaczkowego', np.vstack([s, s+A(2.2, 2.5, -5), P[(P[:, 2] < 
 for c, u_ in enumerate((.35, .5, .64, .78, .9), 2): s = wez(AP, u_); q, _, nn = WY.najblizej(s); D('t-wyrostka-robaczkowego', np.vstack([s, s*.45+q[0]*.55+A(-.8, 0, .6), chod(WY, q[0]+nn[0], (-.3 if c % 2 else .4, .5 if c % 2 else -.5, -1), 9, .36, krok=2., faza=c)]), (.45, .35), od='t-wyrostka-robaczkowego', strona='S', p=4, cz=c, krok=2.4, wezel=(AP, u_))
 # --- t. okrężnicza prawa
 s = kg_z(996); OP = D('t-okreznicza-prawa', gladz(np.vstack([s, s+A(-3, 2., -1.5), za_otrzewna([(-20, -140, 990), (-33, -135, 987), (-46, -128, 985.5), (-54, -124, 985)])]), None, .6), (1.35, 1.2), strona='S', p=2, cz=1, krok=3.2, wezel=(KG, s), widok=[0, 0])
-iWG = ik(z=1000); iWD = ik(z=968); iS = ik(x=-56, cz_='pop')
+iWG = ik(z=1000); iWD = ik(z=971); iS = ik(x=-56, cz_='pop')
 galaz('t-okreznicza-prawa', OP, OP[-2], za_otrzewna([(-59, -121, 992)]), iWG, iS, (1.05, .85), 2); galaz('t-okreznicza-prawa', OP, OP[-2], za_otrzewna([(-59, -121, 978)]), iWD, iKD, (1.0, .85), 3)
 galaz('t-okreznicza-prawa', OP, OP[-1]*0+[c['os'] for c in R.n if c['id'] == 't-okreznicza-prawa' and c['cz'] == 2][0][3:6], [], iWG, iWD, .7, 4) if 0 else None
 # --- t. okrężnicza środkowa: w krezce okrężnicy poprzecznej
 s = kg_z(1019); OS_ = D('t-okreznicza-srodkowa', gladz(np.array([s, s+A(-2.5, -3.5, 2.5), (-9.5, -149, 1030), (-12.5, -149.8, 1041), (-14, -153, 1050)]), None, .4), (1.5, 1.35), strona='S', p=2, cz=1, krok=3., wezel=(KG, s), widok=[0, 25])
 iR, iL, iLK = ik(x=-34, cz_='pop'), ik(x=16, cz_='pop'), ik(x=52, cz_='pop'); s = OS_[-2]; mm = lambda a, b, t, dz=2.: MB[a]*t+np.array(b)*(1-t)+A(0, 0, dz)
-galaz('t-okreznicza-srodkowa', OS_, s, [mm(iR, s, .45)], iR, iS, (1.15, .85), 2); LG = galaz('t-okreznicza-srodkowa', OS_, s, [mm(iL, s, .4), mm(iL, s, .75, 1.)], iL, iLK, (1.2, .85), 3)
+galaz('t-okreznicza-srodkowa', OS_, s, [mm(iR, s, .45)], iR, iS, (1.15, .85), 2); LG = galaz('t-okreznicza-srodkowa', OS_, s, [s+A(1.2, -2.2, 3.2), s+A(5.5, -5.5, 4.6), mm(iL, s, .75, 1.5)], iL, iLK, (1.2, .85), 3)
 i = int(np.linalg.norm(LG-MB[iL], axis=1).argmin()); s = LG[max(1, i)]; W = D('t-okreznicza-srodkowa', gladz(np.vstack([s, brz(iL-1, iR)]), None, 1.), (.85, .75), od='t-okreznicza-srodkowa', strona='S', p=3, cz=4, krok=3.6, wezel=(LG, s)); KRY.append(('t-okreznicza-srodkowa', iR, iL, W))
 
 # ================================================================ T. KREZKOWA DOLNA
@@ -111,7 +113,7 @@ W1 = [c for c in R.n if c['id'] == 't-okreznicza-prawa']; w2 = np.array(W1[1]['o
 ODB = S('Rectum'); g = krzywa([KD[-1], (2, -106, 889), (-1.5, -94, 883), (-3, -80, 880.5), (-3.5, -64, 877), (-3.5, -50, 873), (-3, -37, 867), (-2.5, -27, 858.5), (-2, -21, 850)], 3.)
 OG = D('t-odbytnicza-gorna', po_powierzchni(po_powierzchni(g, ODB, 1.7), S('Sacrum'), 1.8), (1.65, 1.55, 1.4), strona='S', p=2, cz=1, krok=3., widok=[150, 10]); cz = 2
 for sg in (1, -1):
-    W = D('t-odbytnicza-gorna', chod(ODB, OG[-2], (sg, -.05, -.75), 84, .8, kret=.25, faza=sg), (1.05, .8, .5), od='t-odbytnicza-gorna', strona='S', p=2, cz=cz, krok=3., wezel=(OG, OG[-2])); cz += 1
+    W = D('t-odbytnicza-gorna', po_powierzchni(chod(ODB, OG[-2], (sg, -.05, -.75), 84, .8, kret=.25, faza=sg), S('Sacrum'), 1.2), (1.05, .8, .5), od='t-odbytnicza-gorna', strona='S', p=2, cz=cz, krok=3., wezel=(OG, OG[-2])); cz += 1
     cz = galazki('t-odbytnicza-gorna', W, ODB, [(.3, (sg*.3, -1, .1)), (.5, (0, .8, -.8)), (.68, (0, -1, -.3))], .6, 26, cz, strona='S')
 # --- tt. okrężnicy esowatej: trzy, przed m. lędźwiowym i moczowodem, z łukami
 nE = len(K)-3; w3 = [int(iE+(nE-iE)*x) for x in (.17, .48, .78)]; gr = [iE, int(iE+(nE-iE)*.32), int(iE+(nE-iE)*.64), nE]

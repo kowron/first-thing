@@ -3,7 +3,7 @@
   atlas3d/            – wszystko, co doczytuje się na żądanie (na stronie: site/atlas/3d/): app3d.js (schemat3d.js + app3d.js), app3d.css, atlas3d.js (silnik), dane3d.json, cialo/*.json
   app_atlas2.js/.css  – atlas 2D z A/silnik/wyjscie z doklejonym osadzeniem 3D (osadzenie3d.js) i łatką przełącznika „Tętnice”; zastępuje plik o tej nazwie w R/tools
 Dane tętnic: T3/tetnice/*.json → lib/tetnice.py sklej → dane3d.json (gdy nie ma jeszcze regionów – dane próbne panelu).
-Opcje: --bez-sklejania (weź gotowe T3/dane3d.json)   --strona (próbna cała strona w T3/proba_site; repozytorium nietknięte)   --probne (dane próbne zamiast prawdziwych)   --atrapa (atrapa zamiast silnika: szybkie testy osadzenia)."""
+Opcje: --bez-sklejania (weź gotowe T3/dane3d.json)   --strona (próbna cała strona w T3/proba_site; repozytorium nietknięte)   --probne (dane próbne zamiast prawdziwych)   --atrapa (atrapa zamiast silnika: szybkie testy osadzenia)   --czytelnie (app3d bez zmniejszania)."""
 import json, os, re, shutil, subprocess, sys
 sys.dont_write_bytecode = True
 TU = os.path.dirname(os.path.abspath(__file__)); T3 = os.path.dirname(TU); A = os.path.join(os.path.dirname(T3), 'atlas56'); R = os.environ.get('SERDUSZKARUM', '/home/user/first-thing/serduszkarum'); W = T3+'/wyjscie'; D3 = W+'/atlas3d'
@@ -37,7 +37,13 @@ def cialo(rap):
         else: rap.append('UWAGA: brak paczki ciała '+f)
     rap.append('ciało: %d paczek, razem %.1f MB' % (len(pl), sum(kb(d+'/'+f) for f in os.listdir(d))/1024))
 def kod(rap):
-    js = '/* ===== Atlas tętnic 3D – plik złożony przez zloz3d.py: schemat3d.js (schematy rozgałęzień) + app3d.js (panel) ===== */\n'+czyt(TU+'/schemat3d.js')+'\n'+czyt(TU+'/app3d.js'); css = czyt(TU+'/app3d.css'); zapisz(D3+'/app3d.js', js); zapisz(D3+'/app3d.css', css)
+    js = '/* ===== Atlas tętnic 3D – plik złożony przez zloz3d.py: schemat3d.js (schematy rozgałęzień) + app3d.js (panel) ===== */\n'+czyt(TU+'/schemat3d.js')+'\n'+czyt(TU+'/app3d.js'); css = czyt(TU+'/app3d.css'); es = T3+'/node_modules/.bin/esbuild'
+    def mniej(t, jak):      # bez spacji i komentarzy (esbuild z T3/node_modules); gdy go nie ma – plik zostaje czytelny
+        if not os.path.exists(es) or '--czytelnie' in sys.argv: return t
+        r = subprocess.run([es, '--minify', '--charset=utf8', '--loader='+jak, '--log-level=error']+(['--target=es2020'] if jak == 'js' else ['--target=chrome100,safari15.4']), input=t, capture_output=True, text=True)
+        if r.returncode: raise SystemExit('BŁĄD esbuild: '+r.stderr[-600:])
+        return r.stdout
+    zapisz(D3+'/app3d.js', '/* Atlas tętnic 3D: schemat3d.js + app3d.js (zloz3d.py) */\n'+mniej(js, 'js')); zapisz(D3+'/app3d.css', mniej(css, 'css'))
     s = TU+'/wyjscie/atlas3d.js'
     if os.path.exists(s) and '--atrapa' not in sys.argv: shutil.copyfile(s, D3+'/atlas3d.js')
     else: zapisz(D3+'/atlas3d.js', czyt(TU+'/atrapa.js')); rap.append('UWAGA: zamiast silnika wstawiona ATRAPA')

@@ -1,0 +1,7 @@
+#!/bin/bash
+T=/tmp/claude-0/s/560123589124/scratchpad/t3d; D=/home/user/first-thing/serduszkarum/atlas3d; cd $T
+tar cf - --exclude=__pycache__ --exclude='*.png' --exclude='pokaz_out.js' --exclude=node_modules --exclude='*.npz' --exclude='silnik/podglad' --exclude='silnik/cialo' --exclude='silnik/proba/cialo' --exclude='cialo/cache*' --exclude='cialo/podglad' --exclude='cialo/robocze' PLAN.md BRIEF_REGION.md USTALENIA.md wf_3d.js wf_3d_b.js przydzial.json klasy.py kopia.sh lib silnik cialo tetnice tetnice_src raporty dziennik | (cd $D && tar xf -)
+cd /home/user/first-thing; git add -A; git commit -qm "Atlas 3D: kopia stanu prac
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_015XxgE6ENqdbQWAm1JUcUX3"; git push -q -u origin claude/zen-hawking-d99r94; git status --short | wc -l

@@ -1,1 +1,2 @@
-PAUZA (decyzja użytkownika): to zlecenie rusza dopiero po odnowieniu limitu. Jeśli w pliku T3/START nie ma nazwy tego zlecenia, nic nie rób i od razu zakończ raportem z wpisem „PAUZA” w polu niegotowe.
+- 21:14 start; przeczytane PLAN, USTALENIA, BRIEF
+- 21:17 osie bazy: tetnice_src/kd_osie.py -> podglad/kd_osie.json; czytam książkę

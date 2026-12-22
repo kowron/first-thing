@@ -10,7 +10,7 @@ export const CSS = `
 .a3d.ciag,.a3d.ciag *{cursor:grabbing!important}.a3d.nad{cursor:pointer}
 .a3d>canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}.a3d>.a3d-linie{pointer-events:none}
 .a3d-nap{position:absolute;inset:0;overflow:hidden;pointer-events:none;contain:strict}
-.a3d-n{position:absolute;left:0;top:0;opacity:0;will-change:transform,opacity;font-size:13px;line-height:1.16;font-weight:600;letter-spacing:.002em;padding:3px 5px;max-width:150px;width:max-content;box-sizing:border-box;text-wrap:balance;cursor:pointer;border-radius:7px;visibility:hidden}
+.a3d-n{position:absolute;left:0;top:0;opacity:0;will-change:transform,opacity;font-size:13px;line-height:1.16;font-weight:600;letter-spacing:.002em;padding:3px 5px;max-width:150px;width:max-content;box-sizing:border-box;text-wrap:balance;cursor:pointer;border-radius:7px;visibility:hidden;transition:color .4s,background-color .4s}
 .a3d-n.w{opacity:1;pointer-events:auto;visibility:visible}.a3d-n.znika{visibility:visible}.a3d-n.pr{text-align:right}
 .a3d.noc .a3d-n{color:#fbeadd;text-shadow:0 0 2px #120a0a,0 0 4px #120a0a,0 0 7px #120a0a,0 1px 10px #120a0a}.a3d.dzien .a3d-n{color:#6f1720;text-shadow:0 0 2px #fffaf0,0 0 4px #fffaf0,0 0 7px #fffaf0,0 0 9px #fffaf0}
 .a3d-n.m2{font-weight:500}.a3d-n.tl{opacity:.0}.a3d.noc .a3d-n.rodz{color:#ffd9a0}.a3d.dzien .a3d-n.rodz{color:#8a5a12}
@@ -21,6 +21,6 @@ export const CSS = `
 .a3d-roz .a3d-n{font-size:14px;max-width:170px}
 @media (hover:hover){.a3d-n:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}.a3d-n.num:hover,.a3d-n.zak:hover{text-decoration:none}}
 .a3d-dym{position:absolute;left:0;top:0;pointer-events:none;opacity:0;transition:opacity .12s;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:8px;white-space:nowrap;background:#2b1a17f2;color:#ffeede;box-shadow:0 3px 16px #0006}.a3d-dym.w{opacity:1}.a3d.dzien .a3d-dym{background:#3d2b20f2;color:#fffaf0}
-@media (max-width:719px){.a3d-roz .a3d-n{font-size:12px;max-width:112px}.a3d-n{font-size:11.5px;max-width:112px;padding:3px 4px}.a3d.noc .a3d-n.akt,.a3d.dzien .a3d-n.akt{font-size:12.5px}}
+@media (max-width:719px){.a3d-roz .a3d-n{font-size:12px;max-width:118px}.a3d-n{font-size:11.5px;max-width:122px;padding:3px 4px}.a3d.noc .a3d-n.akt,.a3d.dzien .a3d-n.akt{font-size:12.5px}}
 @media (prefers-reduced-motion:reduce){.a3d-n,.a3d-dym{transition:none}}`;
 export const liniowy = h => { const n = parseInt(h.slice(1, 7), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255].map(x => { x /= 255; return x <= .04045 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); }); };

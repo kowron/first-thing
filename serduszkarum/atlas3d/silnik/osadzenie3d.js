@@ -15,7 +15,7 @@ const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.st
 /* atlas 2D nad człowiekiem 3D; po „Wróć” wraca się do 3D w to samo miejsce */
 function otworz2D(p, powrot) { const t = stary.dwaD; t.poZamknieciu = powrot || null; if (p.zastepczo) bez3 = true; daj(KU, p.uklad === 'a' ? (p.zastepczo ? 'a' : '3') : p.uklad); return t.otworz({id: p.id, tablica: p.tablica, uklad: p.uklad}); }
 Object.defineProperty(stary, 'dwaD', {get: () => M._ap()});
-function app3() { return wczyt || (wczyt = Promise.all([styl(BAZA + 'app3d.css'), skrypt(BAZA + 'app3d.js')]).then(() => (ap3 = window.Atlas3App({drzewa: [['t', d.drzewo], ['z', DRZEWA2.z.drzewo], ['o', DRZEWA2.o.drzewo]], regiony: d.regiony, zrodlo: d.zrodlo, dane: DANE2, dane3: () => json(BAZA + 'dane3d.json'), cialo: BAZA + 'cialo/', silnik: () => (window.Atlas3D ? Promise.resolve(window.Atlas3D) : skrypt(BAZA + 'atlas3d.js').then(() => window.Atlas3D)), jezyk: () => (typeof isF === 'function' && isF() ? 'en' : 'la'), otworz2D}))).catch(e => { wczyt = null; throw e; })); }
+function app3() { return wczyt || (wczyt = Promise.all([styl(BAZA + 'app3d.css'), skrypt(BAZA + 'app3d.js')]).then(() => (ap3 = window.Atlas3App({drzewa: [['t', d.drzewo], ['z', DRZEWA2.z.drzewo], ['o', DRZEWA2.o.drzewo]], regiony: d.regiony, zrodlo: d.zrodlo, dane: DANE2, dane3: () => json(BAZA + 'dane3d.json'), cialo: BAZA + 'cialo/', silnik: () => (window.Atlas3D ? Promise.resolve(window.Atlas3D) : skrypt(BAZA + 'atlas3d.js').then(() => window.Atlas3D)), jezyk: () => (typeof isF === 'function' && isF() ? 'en' : 'la'), otworz2D, mini: t => 'atlas/' + t + '.min.webp'}))).catch(e => { wczyt = null; throw e; })); }
 function otworz3(p) {
   daj(KU, '3'); const zast = e => { bez3 = true; if (window.console) console.warn('Atlas 3D:', e && e.message); M._ap().otworz({id: p.id, tablica: p.tablica, uklad: 'a'}); };
   if (ap3) return ap3.otworz(p); const z = document.createElement('div'); z.className = 'a3-zaslona'; z.textContent = 'Otwieram atlas…'; z.style.cssText = 'position:fixed;inset:0;z-index:84;display:grid;place-items:center;background:#1d1310;color:#e9d9c5;font:600 15px/1.4 var(--sans,system-ui,sans-serif)'; document.body.append(z); return app3().then(a => a.otworz(p)).catch(zast).finally(() => z.remove());
@@ -28,5 +28,7 @@ function otworz(id) {
 }
 /* przełącznik „Tętnice” w atlasie 2D wraca do człowieka 3D (woła to app.js – łatka w zloz3d.py) */
 window.Atlas2App.na3D = (id, ap2) => { if (bez3 || !moze()) return false; const b = ap3 && ap3.otwarty; if (ap2) ap2.zamknij(); otworz3(id && TET.has(id) ? {id} : {}); return b || true; };
+/* przyciski „W atlasie” (data-atlas): przechwycone, zanim zrobi to osadzenie atlasu 2D */
+window.addEventListener('click', e => { const q = e.target.closest && e.target.closest('[data-atlas]'); if (q && !q.closest('.a2,.a3')) { e.preventDefault(); e.stopPropagation(); otworz(q.getAttribute('data-atlas')); } }, true);
 M.open = otworz; window.otworzAtlas = otworz; M.sub = 'człowiek w 3D · ' + M.sub; Object.defineProperty(M, '_t3', {get: () => ap3 && ap3._t}); try { Object.defineProperty(window, '__atlas3D', {configurable: true, get: () => ap3 && ap3._t}); } catch (_) { /* tylko testy */ }
 })();
