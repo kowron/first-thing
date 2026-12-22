@@ -75,7 +75,10 @@ def kod(rap, U3, pl):
     if j.count(k) != 1: raise SystemExit('BŁĄD: łatka przełącznika układu nie pasuje do app_atlas2.js')
     j = j.replace(k, n); k = "get _t() { return app()._t; }};"
     if j.count(k) != 1: raise SystemExit('BŁĄD: łatka osadzenia nie pasuje do app_atlas2.js')
-    j = j.replace(k, "get _t() { return app()._t; }, _ap: app};"); i = j.rstrip().rfind('})();'); przed = len(j.encode()); j = j[:i]+mniej(czyt(TU+'/osadzenie3d.js').replace("/*UKLADY3*/['t']", json.dumps(U3)), 'js')+'\n'+j[i:]
+    j = j.replace(k, "get _t() { return app()._t; }, _ap: app};"); k = "adres: f => 'atlas/' + f"
+    if j.count(k) != 1: raise SystemExit('BŁĄD: łatka adresów tablic nie pasuje do app_atlas2.js')
+    j = j.replace(k, "adres: f => 'atlas/' + f.replace('.tlo-1000.', '.tlo-2000.')")      # hosting: najwyżej 512 plików w wersji, więc tła 2D tylko w większym rozmiarze
+    i = j.rstrip().rfind('})();'); przed = len(j.encode()); j = j[:i]+mniej(czyt(TU+'/osadzenie3d.js').replace("/*UKLADY3*/['t']", json.dumps(U3)), 'js')+'\n'+j[i:]
     if re.search(r'</(script|style)', j, re.I): raise SystemExit('BŁĄD: „</script” albo „</style” w kodzie')
     zapisz(W+'/app_atlas2.js', j); shutil.copyfile(A+'/silnik/wyjscie/app_atlas2.css', W+'/app_atlas2.css')
     for p, a in ((W+'/app_atlas2.js', "'APPD','NAPP','$','$$','esc','trI','I','RM','isF',"), (D3+'/app3d.js', ''), (D3+'/atlas3d.js', '')):

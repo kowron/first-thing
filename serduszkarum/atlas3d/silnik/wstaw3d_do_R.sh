@@ -10,4 +10,5 @@ grep -q "app_atlas2.js" "$R/tools/build_site.py" || { echo "BŁĄD: w repozytori
 cp "$T3/wyjscie/app_atlas2.js" "$T3/wyjscie/app_atlas2.css" "$R/tools/"
 (cd "$R" && python3 -I tools/build_site.py --data data --out site | tail -1)
 rm -rf "$R/site/atlas/3d" && cp -r "$T3/wyjscie/atlas3d" "$R/site/atlas/3d"
+rm -f "$R"/site/atlas/*.tlo-1000.webp      # limit 512 plików: tła tablic 2D tylko w rozmiarze 2000
 echo "gotowe: $(find "$R/site/atlas/3d" -type f | wc -l) plików w site/atlas/3d ($(du -sh "$R/site/atlas/3d" | cut -f1)); dalej: python3 -I anatomium/build_hub.py i publikacja"

@@ -289,7 +289,8 @@
                   "s": "290",
                   "zesp": [
                    "t-podniebienna-zstepujaca",
-                   "t-gardlowa-wstepujaca"
+                   "t-gardlowa-wstepujaca",
+                   "tt-podniebienne-mniejsze"
                   ]
                  },
                  {
@@ -363,6 +364,9 @@
                  }
                 ]
                }
+              ],
+              "zesp": [
+               "t-policzkowa"
               ]
              }
             ]
@@ -392,7 +396,10 @@
                 "n": "t. oponowa tylna",
                 "la": "a. meningea posterior",
                 "i": "Do opony twardej: przez otwór żyły szyjnej, otwór poszarpany albo kanał n. podjęzykowego.",
-                "s": "292"
+                "s": "292",
+                "zesp": [
+                 "g-oponowa"
+                ]
                },
                {
                 "id": "t-bebenkowa-dolna",
@@ -476,6 +483,11 @@
                  "t-uszna-tylna"
                 ]
                }
+              ],
+              "zesp": [
+               "g-potyliczna",
+               "t-skroniowa-powierzchowna--g-ciemieniowa",
+               "t-kregowa--gg-miesniowe"
               ]
              },
              {
@@ -505,7 +517,9 @@
                   "s": "294",
                   "i": "Ze struną bębenkową przez jej kanalik do jamy bębenkowej (błona śluzowa).",
                   "zesp": [
-                   "t-bebenkowa-przednia"
+                   "t-bebenkowa-przednia",
+                   "t-bebenkowa-dolna",
+                   "g-szyjno-bebenkowa"
                   ]
                  }
                 ],
@@ -533,6 +547,10 @@
                  "t-skroniowa-powierzchowna"
                 ]
                }
+              ],
+              "zesp": [
+               "gg-potyliczne",
+               "t-skroniowa-powierzchowna--g-ciemieniowa"
               ]
              }
             ]
@@ -611,6 +629,12 @@
                 ],
                 "s": "295"
                }
+              ],
+              "zesp": [
+               "gg-potyliczne",
+               "g-potyliczna",
+               "t-nadoczodolowa",
+               "t-nadbloczkowa"
               ]
              },
              {
@@ -675,7 +699,12 @@
                     "n": "t. bębenkowa górna",
                     "la": "a. tympanica superior",
                     "s": "297",
-                    "i": "Tuż nad otworem kolcowym; przez górny otwór kanalika bębenkowego do jamy bębenkowej i na wzgórek."
+                    "i": "Tuż nad otworem kolcowym; przez górny otwór kanalika bębenkowego do jamy bębenkowej i na wzgórek.",
+                    "zesp": [
+                     "t-bebenkowa-dolna",
+                     "t-bebenkowa-przednia",
+                     "g-szyjno-bebenkowa"
+                    ]
                    },
                    {
                     "id": "t-oponowa-srodkowa--g-czolowa",
@@ -695,7 +724,13 @@
                     "i": "Tylna gałąź końcowa; na kości ciemieniowej, łusce skroniowej i górnej części potylicznej. Tylna część środkowego oraz tylny dół czaszki."
                    }
                   ],
-                  "s": "297–298, 300"
+                  "s": "297–298, 300",
+                  "zesp": [
+                   "g-sutkowa",
+                   "gg-zatoki-jamistej",
+                   "t-lzowa",
+                   "g-oponowa"
+                  ]
                  },
                  {
                   "id": "t-zebodolowa-dolna",
@@ -757,7 +792,10 @@
                   "n": "tt. skroniowe głębokie",
                   "la": "aa. temporales profundae",
                   "s": "298",
-                  "i": "Zwykle dwie: tylna między łuską kości skroniowej a m. skroniowym, przednia między skrzydłem większym kości klinowej a tym mięśniem."
+                  "i": "Zwykle dwie: tylna między łuską kości skroniowej a m. skroniowym, przednia między skrzydłem większym kości klinowej a tym mięśniem.",
+                  "zesp": [
+                   "t-lzowa"
+                  ]
                  },
                  {
                   "id": "gg-skrzydlowe",
@@ -774,7 +812,8 @@
                   "i": "Ku dołowi i do przodu na bocznej powierzchni m. policzkowego: mięśnie twarzy, dziąsła szczęki, błona śluzowa jamy ustnej.",
                   "zesp": [
                    "t-twarzowa",
-                   "t-poprzeczna-twarzy"
+                   "t-poprzeczna-twarzy",
+                   "t-wargowa-gorna"
                   ]
                  }
                 ],
@@ -896,7 +935,9 @@
                   ],
                   "s": "299",
                   "zesp": [
-                   "t-gardlowa-wstepujaca"
+                   "t-gardlowa-wstepujaca",
+                   "t-sitowa-tylna",
+                   "t-sitowa-przednia"
                   ]
                  }
                 ],
@@ -917,7 +958,7 @@
           "w": 1,
           "s": "264–280",
           "d": "na szyi bez gałęzi",
-          "i": "Tylno-boczna gałąź końcowa t. szyjnej wspólnej; początek na wysokości górnego brzegu chrząstki tarczowatej (C3–C4). Wzdłuż bocznej ściany gardła do kanału t. szyjnej w kości skroniowej, dalej w zatoce jamistej; przebija oponę twardą. Na szyi nie oddaje gałęzi. Zaopatruje przednią część mózgowia, oko z narządami dodatkowymi, czoło, jamę nosową.",
+          "i": "dopisać po słowach o początku: „Miejsce podziału t. szyjnej wspólnej jest zwykle poszerzone (zatoka t. szyjnej).”",
           "c": [
            {
             "id": "g-szyjno-bebenkowa",
@@ -973,11 +1014,12 @@
               "id": "t-lzowa",
               "n": "t. łzowa",
               "la": "a. lacrimalis",
-              "i": "Odchodzi bocznie od n. wzrokowego; górnym brzegiem m. prostego bocznego biegnie do gruczołu łzowego, przenika go i kończy się w powiekach jako tt. powiekowe boczne (górna i dolna).",
+              "i": "dopisać na końcu: „Oddaje też gg. oponowe (przez szczelinę oczodołową górną lub własny kanalik w skrzydle większym; zespolenie z t. oponową środkową) i gg. jarzmowe (przez szczelinę oczodołową dolną oraz otwory kości jarzmowej).”",
               "zesp": [
                "t-oponowa-srodkowa",
                "tt-powiekowe-przysrodkowe",
-               "tt-skroniowe-glebokie"
+               "tt-skroniowe-glebokie",
+               "t-oponowa-srodkowa--g-czolowa"
               ],
               "s": "270–272"
              },
@@ -986,7 +1028,10 @@
               "n": "tt. rzęskowe tylne długie i krótkie",
               "la": "aa. ciliares posteriores longae et breves",
               "i": "Zwykle dwa pnie, przyśrodkowy i boczny; dzielą się i dokoła wejścia n. wzrokowego przebijają twardówkę. Krótkie (12–15) od razu do naczyniówki, długie (2) między twardówką a naczyniówką do ciała rzęskowego i tęczówki.",
-              "s": "272"
+              "s": "272",
+              "zesp": [
+               "t-srodkowa-siatkowki"
+              ]
              },
              {
               "id": "gg-miesniowe",
@@ -1002,7 +1047,8 @@
               "i": "Odchodzi z łuku t. ocznej nad n. wzrokowym lub nieco dalej; tuż pod sklepieniem oczodołu, nad dźwigaczem powieki górnej, przez otwór lub wcięcie nadoczodołowe na czoło.",
               "zesp": [
                "t-skroniowa-powierzchowna",
-               "t-nadbloczkowa"
+               "t-nadbloczkowa",
+               "t-skroniowa-powierzchowna--g-czolowa"
               ],
               "s": "272"
              },
@@ -1040,7 +1086,10 @@
               "n": "tt. powiekowe przyśrodkowe",
               "la": "aa. palpebrales mediales",
               "i": "Górna i dolna, często ze wspólnego pnia tuż przed podziałem t. ocznej. Nad i pod więzadłem powiekowym przyśrodkowym do powiek; z tt. powiekowymi bocznymi tworzą łuk powiekowy górny i dolny.",
-              "s": "273"
+              "s": "273",
+              "zesp": [
+               "t-lzowa"
+              ]
              },
              {
               "id": "t-nadbloczkowa",
@@ -1049,7 +1098,8 @@
               "i": "Gałąź końcowa wstępująca; przez wcięcie lub otwór czołowy na czoło, do mięśni i skóry.",
               "zesp": [
                "t-nadoczodolowa",
-               "t-skroniowa-powierzchowna"
+               "t-skroniowa-powierzchowna",
+               "t-skroniowa-powierzchowna--g-czolowa"
               ],
               "s": "273"
              },
@@ -1115,7 +1165,10 @@
             "w": 1,
             "kolo": "sm",
             "s": "276",
-            "i": "Najsilniejsza gałąź t. szyjnej wewnętrznej i jej bezpośrednie przedłużenie. W bruździe bocznej; zaopatruje głównie wyspę, płat czołowy, ciemieniowy i skroniowy."
+            "i": "Najsilniejsza gałąź t. szyjnej wewnętrznej i jej bezpośrednie przedłużenie. W bruździe bocznej; zaopatruje głównie wyspę, płat czołowy, ciemieniowy i skroniowy.",
+            "zesp": [
+             "t-tylna-mozgu"
+            ]
            },
            {
             "id": "kolo-tetnicze-mozgu",
@@ -1177,7 +1230,11 @@
             "n": "gg. rdzeniowe",
             "la": "rami spinales",
             "i": "Z części szyjnej; przez otwory międzykręgowe do kanału kręgowego. Segmentalnie do rdzenia, opon i trzonów kręgów.",
-            "s": "306"
+            "s": "306",
+            "zesp": [
+             "t-rdzeniowa-tylna",
+             "t-rdzeniowa-przednia"
+            ]
            },
            {
             "id": "g-oponowa",
@@ -1217,7 +1274,11 @@
             "n": "t. dolna tylna móżdżku",
             "la": "a. cerebelli inferior posterior",
             "i": "Najsilniejsza gałąź t. kręgowej. Między korzeniami n. błędnego i dodatkowego na tylną część powierzchni dolnej móżdżku; dzieli się na gałąź przyśrodkową i boczną.",
-            "s": "307"
+            "s": "307",
+            "zesp": [
+             "t-dolna-przednia-mozdzku",
+             "t-gorna-mozdzku"
+            ]
            },
            {
             "id": "t-podstawna",
@@ -1272,12 +1333,18 @@
               "zesp": [
                "t-laczaca-tylna",
                "t-przednia-mozgu",
-               "t-srodkowa-mozgu"
+               "t-srodkowa-mozgu",
+               "t-naczyniowkowa"
               ],
               "s": "307–308"
              }
             ]
            }
+          ],
+          "zesp": [
+           "g-zstepujaca",
+           "t-szyjna-wstepujaca",
+           "t-szyjna-gleboka"
           ]
          },
          {
@@ -1353,7 +1420,8 @@
             "s": "312",
             "zesp": [
              "tt-przeponowe-gorne",
-             "tt-miedzyzebrowe-tylne"
+             "tt-miedzyzebrowe-tylne",
+             "t-przeponowa-dolna"
             ]
            },
            {
@@ -1362,12 +1430,16 @@
             "la": "a. epigastrica superior",
             "i": "Zstępująca gałąź końcowa, przedłużenie t. piersiowej wewnętrznej. Bocznie od wyrostka mieczykowatego, przez trójkąt mostkowo-żebrowy przepony, na tylną powierzchnię m. prostego brzucha i w głąb mięśnia; w okolicy pępka zespala się z t. nabrzuszną dolną. Małe gałązki przed wyrostkiem mieczykowatym, do przepony, a z prawej także do więzadła sierpowatego wątroby.",
             "zesp": [
-             "t-nabrzuszna-dolna"
+             "t-nabrzuszna-dolna",
+             "t-podzebrowa"
             ],
             "s": "312"
            }
           ],
-          "s": "310–312, 320"
+          "s": "310–312, 320",
+          "zesp": [
+           "t-piersiowa-boczna"
+          ]
          },
          {
           "id": "pien-tarczowo-szyjny",
@@ -1399,13 +1471,15 @@
               "i": "Z początkowej, wstępującej części t. tarczowej dolnej; na m. pochyłym przednim, potem w rowku między nim a m. długim głowy, często aż do podstawy czaszki. Zespala się z t. kręgową.",
               "s": "313",
               "zesp": [
-               "t-kregowa"
+               "t-kregowa",
+               "t-kregowa--gg-miesniowe"
               ]
              }
             ],
             "s": "313–314",
             "zesp": [
-             "t-tarczowa-gorna"
+             "t-tarczowa-gorna",
+             "gg-przelykowe"
             ]
            },
            {
@@ -1414,7 +1488,13 @@
             "la": "a. suprascapularis",
             "r": "kg",
             "i": "Ku dołowi i bocznie przed m. pochyłym przednim, za obojczykiem do górnego brzegu łopatki; nad więzadłem poprzecznym (górnym) łopatki do dołu nadgrzebieniowego, dalej do podgrzebieniowego – sieć łopatkowa.",
-            "s": "314–316"
+            "s": "314–316",
+            "zesp": [
+             "t-poprzeczna-szyi--g-gleboka",
+             "g-barkowa",
+             "t-okalajaca-lopatke",
+             "t-okalajaca-ramie-tylna"
+            ]
            },
            {
             "id": "t-poprzeczna-szyi",
@@ -1428,7 +1508,9 @@
               "la": "r. superficialis",
               "i": "Wchodzi w przedni brzeg m. czworobocznego; zespala się z g. zstępującą t. potylicznej.",
               "zesp": [
-               "g-zstepujaca"
+               "g-zstepujaca",
+               "t-kregowa--gg-miesniowe",
+               "t-szyjna-gleboka"
               ],
               "s": "316–318"
              },
@@ -1440,7 +1522,9 @@
               "s": "316–318",
               "zesp": [
                "t-nadlopatkowa",
-               "t-podlopatkowa"
+               "t-podlopatkowa",
+               "t-piersiowo-grzbietowa",
+               "t-okalajaca-lopatke"
               ]
              }
             ],
@@ -1473,8 +1557,12 @@
             "n": "t. międzyżebrowa najwyższa",
             "la": "a. intercostalis suprema",
             "r": "klatka",
-            "i": "Do przodu od szyjki I (często też II) żebra; do 1. i 2. (rzadziej tylko 1.) przestrzeni międzyżebrowej, w niej do przodu jak tt. międzyżebrowe tylne.",
-            "s": "318"
+            "i": "Do przodu od szyjki I (często też II) żebra; do 1. i 2. (rzadziej tylko 1.) przestrzeni międzyżebrowej, w niej do przodu jak tt. międzyżebrowe tylne. Na początku oddaje gałęzie grzbietowe (do prostownika grzbietu i do kanału kręgowego).",
+            "s": "318",
+            "zesp": [
+             "t-piersiowa-najwyzsza",
+             "tt-miedzyzebrowe-tylne"
+            ]
            }
           ],
           "s": "318"
@@ -1543,7 +1631,10 @@
              }
             ],
             "i": "Krótki, silny pień odchodzący powyżej m. piersiowego mniejszego; przebija powięź obojczykowo-piersiową i w trójkącie naramienno-piersiowym dzieli się przeważnie na 4 gałęzie. Główne zaopatrzenie przedniej ściany jamy pachowej.",
-            "s": "325"
+            "s": "325",
+            "zesp": [
+             "t-okalajaca-ramie-tylna"
+            ]
            },
            {
             "id": "t-piersiowa-boczna",
@@ -1585,13 +1676,16 @@
              }
             ],
             "i": "Odchodzi przy bocznym brzegu łopatki i biegnie wzdłuż niego w dół; dzieli się na t. piersiowo-grzbietową (przednia) i okalającą łopatkę (tylna).",
-            "s": "326"
+            "s": "326",
+            "zesp": [
+             "t-poprzeczna-szyi--g-gleboka"
+            ]
            },
            {
             "id": "t-okalajaca-ramie-przednia",
             "n": "t. przednia okalająca ramię",
             "la": "a. circumflexa humeri anterior",
-            "i": "Słabsza od tylnej; pod m. kruczo-ramiennym i głową krótką m. dwugłowego obejmuje szyjkę chirurgiczną od przodu do bruzdy międzyguzkowej. Jedna gałąź wstępuje ze ścięgnem głowy długiej do stawu barkowego, druga zespala się z tylną.",
+            "i": "Słabsza od tylnej; pod m. kruczo-ramiennym i głową krótką m. dwugłowego obejmuje szyjkę chirurgiczną od przodu do bruzdy międzyguzkowej. Jedna gałąź wstępuje ze ścięgnem głowy długiej do stawu barkowego, druga zespala się z tylną. Odchodzi z bocznej ściany t. pachowej mniej więcej na tej samej wysokości co t. podłopatkowa.",
             "zesp": [
              "t-okalajaca-ramie-tylna"
             ],
@@ -1605,7 +1699,8 @@
             "zesp": [
              "t-okalajaca-ramie-przednia",
              "t-nadlopatkowa",
-             "t-piersiowo-barkowa"
+             "t-piersiowo-barkowa",
+             "g-barkowa"
             ],
             "s": "330"
            },
@@ -1747,7 +1842,11 @@
                     "s": "352, 358"
                    }
                   ],
-                  "s": "352, 355"
+                  "s": "352, 355",
+                  "zesp": [
+                   "tt-dloniowe-srodrecza",
+                   "luk-dloniowy-gleboki--gg-przeszywajace"
+                  ]
                  }
                 ],
                 "i": "Z odcinka t. promieniowej na grzbiecie ręki; po kościach i więzadłach w stronę łokciową – z gałęzią t. łokciowej tworzy sieć grzbietową nadgarstka.",
@@ -1892,6 +1991,10 @@
                      "luk-dloniowy-powierzchowny"
                     ]
                    }
+                  ],
+                  "zesp": [
+                   "t-promieniowa--g-grzbietowa-nadgarstka",
+                   "t-lokciowa--g-grzbietowa-nadgarstka"
                   ]
                  },
                  {
@@ -1911,7 +2014,11 @@
                    }
                   ],
                   "i": "Przez otwór w górnej części błony międzykostnej na stronę tylną; z gałęzią głęboką n. promieniowego między prostownikami powierzchownymi a głębokimi, do sieci grzbietowej nadgarstka.",
-                  "s": "349"
+                  "s": "349",
+                  "zesp": [
+                   "t-promieniowa--g-grzbietowa-nadgarstka",
+                   "t-lokciowa--g-grzbietowa-nadgarstka"
+                  ]
                  }
                 ],
                 "i": "Odchodzi od t. łokciowej nieco poniżej t. wstecznej łokciowej, między zginaczem głębokim palców a zginaczem długim kciuka; prawie od razu dzieli się na tylną i przednią.",
@@ -1942,8 +2049,14 @@
                     "s": "353, 358–359"
                    }
                   ],
-                  "s": "353"
+                  "s": "353",
+                  "zesp": [
+                   "tt-dloniowe-srodrecza"
+                  ]
                  }
+                ],
+                "zesp": [
+                 "t-posrodkowa"
                 ]
                }
               ]
@@ -2055,7 +2168,11 @@
                 "n": "g. rdzeniowa",
                 "la": "r. spinalis",
                 "i": "Przez otwór międzykręgowy do kanału kręgowego; zaopatruje kręgi, rdzeń i opony, wzmacnia tt. rdzeniowe.",
-                "s": "362"
+                "s": "362",
+                "zesp": [
+                 "t-rdzeniowa-tylna",
+                 "t-rdzeniowa-przednia"
+                ]
                }
               ],
               "i": "Odchodzi na dolnym brzegu głowy żebra ku tyłowi; oddaje g. rdzeniową i dzieli się na gałąź skórną przyśrodkową i boczną do mięśni i skóry grzbietu.",
@@ -2066,19 +2183,26 @@
             "zesp": [
              "gg-miedzyzebrowe-przednie",
              "t-miedzyzebrowa-najwyzsza",
-             "t-miesniowo-przeponowa"
+             "t-miesniowo-przeponowa",
+             "t-piersiowa-najwyzsza",
+             "g-piersiowa",
+             "t-piersiowo-grzbietowa",
+             "t-podzebrowa",
+             "t-przeponowa-dolna",
+             "tt-ledzwiowe"
             ]
            },
            {
             "id": "t-podzebrowa",
             "n": "tt. podżebrowe",
             "la": "aa. subcostales",
-            "i": "Ostatnia para tętnic odcinkowych: pod XII żebrem. Biegnie pod łukiem lędźwiowo-żebrowym bocznym przepony, potem przed m. czworobocznym lędźwi (prawa za okrężnicą wstępującą, lewa za zstępującą) do ściany brzucha, między m. poprzecznym a skośnym wewnętrznym brzucha.",
+            "i": "Ostatnia para tętnic odcinkowych: pod XII żebrem. Biegnie pod łukiem lędźwiowo-żebrowym bocznym przepony, potem przed m. czworobocznym lędźwi (prawa za okrężnicą wstępującą, lewa za zstępującą) do ściany brzucha, między m. poprzecznym a skośnym wewnętrznym brzucha. Oddaje gałąź grzbietową z gałęzią rdzeniową, jak tt. międzyżebrowe tylne.",
             "s": "364",
             "zesp": [
              "t-nabrzuszna-gorna",
              "tt-miedzyzebrowe-tylne",
-             "tt-ledzwiowe"
+             "tt-ledzwiowe",
+             "t-okalajaca-biodro-gleboka"
             ]
            }
           ]
@@ -2134,7 +2258,10 @@
               "zesp": [
                "tt-miedzyzebrowe-tylne",
                "t-biodrowo-ledzwiowa",
-               "t-okalajaca-biodro-gleboka"
+               "t-okalajaca-biodro-gleboka",
+               "t-nabrzuszna-dolna",
+               "t-podzebrowa",
+               "t-nerkowa--gg-torebki-tluszczowej"
               ]
              }
             ]
@@ -2154,7 +2281,8 @@
               "i": "Z bocznej ściany aorty, zwykle między początkiem pnia trzewnego a t. krezkowej górnej. Biegnie na odnodze przepony do przyśrodkowego brzegu nadnercza; prawa dłuższa, za ż. główną dolną.",
               "zesp": [
                "t-nadnerczowa-gorna",
-               "t-nadnerczowa-dolna"
+               "t-nadnerczowa-dolna",
+               "t-nerkowa--gg-torebki-tluszczowej"
               ]
              },
              {
@@ -2182,13 +2310,21 @@
                 "n": "gg. moczowodowe",
                 "la": "rr. ureterici",
                 "s": "369–370",
-                "i": "Do górnego odcinka moczowodu; zespalają się z gałązkami moczowodowymi t. jądrowej lub jajnikowej."
+                "i": "Do górnego odcinka moczowodu; zespalają się z gałązkami moczowodowymi t. jądrowej lub jajnikowej.",
+                "zesp": [
+                 "t-jadrowa-t-jajnikowa"
+                ]
                },
                {
                 "id": "t-nerkowa--gg-torebki-tluszczowej",
                 "n": "gg. torebki tłuszczowej",
                 "s": "370",
-                "i": "Biorą udział w wytwarzaniu łuku tętniczego okołonerkowego, który obejmuje od zewnątrz brzeg boczny nerki."
+                "i": "Biorą udział w wytwarzaniu łuku tętniczego okołonerkowego, który obejmuje od zewnątrz brzeg boczny nerki.",
+                "zesp": [
+                 "t-nadnerczowa-srodkowa",
+                 "t-jadrowa-t-jajnikowa",
+                 "tt-ledzwiowe"
+                ]
                }
               ]
              },
@@ -2200,7 +2336,9 @@
               "s": "371–373",
               "zesp": [
                "t-nasieniowodu-t-maciczna",
-               "t-dzwigacza-jadra"
+               "t-dzwigacza-jadra",
+               "t-nerkowa--gg-moczowodowe",
+               "t-nerkowa--gg-torebki-tluszczowej"
               ]
              }
             ]
@@ -2227,7 +2365,9 @@
                 "la": "a. gastrica sinistra",
                 "i": "Najmniejsza gałąź pnia trzewnego; ku górze i w lewo do górnej części krzywizny mniejszej żołądka, potem wzdłuż niej ku dołowi i w prawo, między blaszkami sieci mniejszej; zespala się z t. żołądkową prawą. Gałęzie: przełykowe (2–3), wpustowe, żołądkowe.",
                 "zesp": [
-                 "t-zoladkowa-prawa"
+                 "t-zoladkowa-prawa",
+                 "tt-zoladkowe-krotkie",
+                 "gg-przelykowe"
                 ],
                 "s": "374–375"
                },
@@ -2332,7 +2472,10 @@
                   "n": "tt. żołądkowe krótkie",
                   "la": "aa. gastricae breves",
                   "s": "378",
-                  "i": "Zmienna liczba; w więzadle żołądkowo-przeponowym, przeważnie do dna żołądka."
+                  "i": "Zmienna liczba; w więzadle żołądkowo-przeponowym, przeważnie do dna żołądka.",
+                  "zesp": [
+                   "t-zoladkowa-lewa"
+                  ]
                  },
                  {
                   "id": "gg-trzustkowe",
@@ -2544,7 +2687,8 @@
                   "i": "Najczęściej dwie, górna i dolna, z pnia tylnego. Górna wnika do pierwszego (czasem drugiego) otworu krzyżowego przedniego; dolna, silniejsza, zstępuje wzdłuż otworów krzyżowych przednich, przed m. gruszkowatym. Oddają gałęzie rdzeniowe i grzbietowe; zespalają się z t. krzyżową pośrodkową.",
                   "s": "399",
                   "zesp": [
-                   "t-krzyzowa-posrodkowa"
+                   "t-krzyzowa-posrodkowa",
+                   "t-krzyzowa-posrodkowa--gg-krzyzowe"
                   ]
                  },
                  {
@@ -2570,7 +2714,8 @@
                    "t-sromowa-wewnetrzna",
                    "t-zaslonowa",
                    "t-okalajaca-udo-przysrodkowa",
-                   "tt-przeszywajace"
+                   "tt-przeszywajace",
+                   "t-okalajaca-udo-boczna"
                   ]
                  },
                  {
@@ -2582,7 +2727,9 @@
                   "zesp": [
                    "t-nabrzuszna-dolna",
                    "t-okalajaca-udo-przysrodkowa",
-                   "t-posladkowa-dolna"
+                   "t-posladkowa-dolna",
+                   "t-sromowa-wewnetrzna",
+                   "t-nabrzuszna-dolna--g-lonowa"
                   ]
                  }
                 ]
@@ -2629,7 +2776,8 @@
                   "i": "U mężczyzny t. nasieniowodu: cienka, krzyżuje moczowód od przodu; gałąź zstępująca do bańki nasieniowodu i pęcherzyka nasiennego, wstępująca biegnie z nasieniowodem do najądrza (zespolenie z t. jądrową). U kobiety silna t. maciczna: część zstępująca, poprzeczna (ok. 2 cm od szyjki krzyżuje moczowód, leżąc nad nim i przed nim) i wstępująca, kręta, wzdłuż brzegu macicy. Gałęzie: t. pochwowa, gg. maciczne (9–14), g. jajnikowa i jajowodowa (zespolenia z t. jajnikową).",
                   "s": "406–407",
                   "zesp": [
-                   "t-jadrowa-t-jajnikowa"
+                   "t-jadrowa-t-jajnikowa",
+                   "t-dzwigacza-jadra"
                   ]
                  },
                  {
@@ -2739,7 +2887,10 @@
                 "la": "a. epigastrica inferior",
                 "i": "Z przyśrodkowego obwodu t. biodrowej zewnętrznej, zwykle tuż powyżej więzadła pachwinowego. Biegnie przyśrodkowo od pierścienia pachwinowego głębokiego (z góry krzyżuje ją nasieniowód, u kobiety więzadło obłe macicy), potem stromo ku górze po tylnej powierzchni m. prostego brzucha, unosząc otrzewną w fałd nabrzuszny. Wnika w mięsień, sięga ok. 5–6 cm powyżej pępka i zespala się z t. nabrzuszną górną.",
                 "zesp": [
-                 "t-nabrzuszna-gorna"
+                 "t-nabrzuszna-gorna",
+                 "tt-ledzwiowe",
+                 "t-zaslonowa",
+                 "t-nabrzuszna-powierzchowna"
                 ],
                 "c": [
                  {
@@ -2773,7 +2924,11 @@
                 "i": "Z bocznego obwodu końcowego odcinka t. biodrowej zewnętrznej; za więzadłem pachwinowym ku górze i bocznie do kolca biodrowego przedniego górnego. Gałąź wstępująca biegnie między m. poprzecznym a skośnym wewnętrznym brzucha, poprzeczna wzdłuż grzebienia biodrowego (zespala się z t. biodrowo-lędźwiową).",
                 "s": "417–418",
                 "zesp": [
-                 "t-biodrowo-ledzwiowa"
+                 "t-biodrowo-ledzwiowa",
+                 "t-okalajaca-udo-boczna",
+                 "t-podzebrowa",
+                 "tt-ledzwiowe",
+                 "t-posladkowa-gorna"
                 ]
                },
                {
@@ -2812,7 +2967,10 @@
                   "n": "tt. sromowe zewnętrzne",
                   "la": "aa. pudendae externae",
                   "i": "Zwykle 2 (górna i dolna) lub 3; z przednio-przyśrodkowego obwodu t. udowej w obrębie rozworu odpiszczelowego, przyśrodkowo, przed ż. udową. Do skóry okolicy łonowej, prącia i moszny (gg. mosznowe przednie), u kobiety do warg sromowych większych (gg. wargowe przednie).",
-                  "s": "420, 422–423"
+                  "s": "420, 422–423",
+                  "zesp": [
+                   "t-sromowa-wewnetrzna"
+                  ]
                  },
                  {
                   "id": "t-gleboka-uda",
@@ -2826,21 +2984,41 @@
                     "n": "t. boczna okalająca udo",
                     "la": "a. circumflexa femoris lateralis",
                     "i": "Silniejsza od przyśrodkowej. Biegnie w bok pod m. krawieckim i m. prostym uda; dzieli się na gałąź wstępującą, poprzeczną przednią i zstępującą. Zaopatruje głównie m. czworogłowy, a także staw biodrowy; gałąź zstępująca dochodzi do sieci stawowej kolana.",
-                    "s": "424"
+                    "s": "424",
+                    "zesp": [
+                     "t-okalajaca-udo-przysrodkowa",
+                     "t-posladkowa-gorna",
+                     "t-posladkowa-dolna",
+                     "t-okalajaca-biodro-gleboka",
+                     "tt-przeszywajace"
+                    ]
                    },
                    {
                     "id": "t-okalajaca-udo-przysrodkowa",
                     "n": "t. przyśrodkowa okalająca udo",
                     "la": "a. circumflexa femoris medialis",
                     "i": "Biegnie za t. i ż. udową, na górnym brzegu m. łonowego dzieli się na gałąź powierzchowną i silniejszą głęboką. Zaopatruje przywodziciele i zginacze uda oraz większą część głowy i szyjki kości udowej.",
-                    "s": "424, 426–428"
+                    "s": "424, 426–428",
+                    "zesp": [
+                     "t-okalajaca-udo-boczna",
+                     "t-zaslonowa",
+                     "t-posladkowa-dolna",
+                     "tt-przeszywajace"
+                    ]
                    },
                    {
                     "id": "tt-przeszywajace",
                     "n": "tt. przeszywające",
                     "la": "aa. perforantes",
                     "i": "Najczęściej trzy (2–5); trzecia jest gałęzią końcową t. głębokiej uda. Przechodzą na tył uda pod łukami ścięgnistymi przywodzicieli przy kresie chropawej. Pierwsza jest najsilniejsza. Zespalają się ze sobą w łańcuch od okolicy pośladkowej do dołu podkolanowego.",
-                    "s": "428, 430"
+                    "s": "428, 430",
+                    "zesp": [
+                     "t-posladkowa-dolna",
+                     "t-okalajaca-udo-boczna",
+                     "t-okalajaca-udo-przysrodkowa",
+                     "t-gorna-boczna-kolana",
+                     "t-podkolanowa--gg-miesniowe-gorne"
+                    ]
                    }
                   ],
                   "s": "420, 422–424"
@@ -2850,7 +3028,11 @@
                   "n": "t. zstępująca kolana",
                   "la": "a. genu descendens",
                   "i": "Odchodzi w kanale przywodzicieli i przebija jego przednią ścianę razem z n. udowo-goleniowym. Dzieli się na gałąź udowo-goleniową i gałęzie stawowe (głęboką i powierzchowną) do sieci stawowej kolana.",
-                  "s": "430"
+                  "s": "430",
+                  "zesp": [
+                   "t-gorna-przysrodkowa-kolana",
+                   "t-dolna-przysrodkowa-kolana"
+                  ]
                  },
                  {
                   "id": "t-podkolanowa",
@@ -2866,21 +3048,32 @@
                     "n": "gg. mięśniowe górne",
                     "la": "rr. musculares superiores",
                     "s": "432, 434",
-                    "i": "Z bliższego odcinka t. podkolanowej, do mięśni uda."
+                    "i": "Z bliższego odcinka t. podkolanowej, do mięśni uda.",
+                    "zesp": [
+                     "tt-przeszywajace"
+                    ]
                    },
                    {
                     "id": "t-gorna-przysrodkowa-kolana",
                     "n": "t. górna przyśrodkowa kolana",
                     "la": "a. genu superior medialis",
                     "i": "Biegnie przy kości nad kłykciem przyśrodkowym, przykryta mm. półścięgnistym i półbłoniastym; do sieci stawowej kolana i sieci rzepki. Zespala się z t. zstępującą kolana.",
-                    "s": "432–433"
+                    "s": "432–433",
+                    "zesp": [
+                     "t-zstepujaca-kolana",
+                     "t-dolna-boczna-kolana"
+                    ]
                    },
                    {
                     "id": "t-gorna-boczna-kolana",
                     "n": "t. górna boczna kolana",
                     "la": "a. genu superior lateralis",
                     "i": "Większa od górnej przyśrodkowej, odchodzi nieco niżej. Biegnie przy kości nad kłykciem bocznym, pod m. dwugłowym uda; do sieci stawowej kolana.",
-                    "s": "433"
+                    "s": "433",
+                    "zesp": [
+                     "tt-przeszywajace",
+                     "t-dolna-boczna-kolana"
+                    ]
                    },
                    {
                     "id": "t-srodkowa-kolana",
@@ -2894,14 +3087,26 @@
                     "n": "t. dolna przyśrodkowa kolana",
                     "la": "a. genu inferior medialis",
                     "i": "Biegnie wzdłuż górnego brzegu m. podkolanowego, przykryta głową przyśrodkową m. brzuchatego, potem między piszczelą a więzadłem pobocznym piszczelowym; do sieci stawowej kolana.",
-                    "s": "433"
+                    "s": "433",
+                    "zesp": [
+                     "t-zstepujaca-kolana",
+                     "t-wsteczna-piszczelowa-przednia",
+                     "t-wsteczna-piszczelowa-tylna"
+                    ]
                    },
                    {
                     "id": "t-dolna-boczna-kolana",
                     "n": "t. dolna boczna kolana",
                     "la": "a. genu inferior lateralis",
                     "i": "Nieco słabsza od dolnej przyśrodkowej. Biegnie na m. podkolanowym, przykryta m. podeszwowym i głową boczną m. brzuchatego; powyżej głowy strzałki zawraca do przodu pod więzadłem pobocznym strzałkowym; do sieci stawowej kolana.",
-                    "s": "433–434"
+                    "s": "433–434",
+                    "zesp": [
+                     "t-gorna-boczna-kolana",
+                     "t-gorna-przysrodkowa-kolana",
+                     "t-wsteczna-piszczelowa-przednia",
+                     "t-wsteczna-piszczelowa-tylna",
+                     "g-okalajaca-strzalke"
+                    ]
                    },
                    {
                     "id": "tt-lydkowe",
@@ -2924,35 +3129,56 @@
                       "n": "t. wsteczna piszczelowa tylna",
                       "la": "a. recurrens tibialis posterior",
                       "i": "Niewielka, bardzo często nie występuje. Odchodzi przed przejściem t. piszczelowej przedniej przez błonę międzykostną; biegnie w górę na strzałce do stawu piszczelowo-strzałkowego i sieci stawowej kolana.",
-                      "s": "438"
+                      "s": "438",
+                      "zesp": [
+                       "t-dolna-boczna-kolana",
+                       "t-dolna-przysrodkowa-kolana"
+                      ]
                      },
                      {
                       "id": "t-wsteczna-piszczelowa-przednia",
                       "n": "t. wsteczna piszczelowa przednia",
                       "la": "a. recurrens tibialis anterior",
                       "i": "Odchodzi zaraz po przejściu t. piszczelowej przedniej przez błonę międzykostną; biegnie w górę na kłykciu bocznym piszczeli, między włóknami m. piszczelowego przedniego, do sieci stawowej kolana.",
-                      "s": "438"
+                      "s": "438",
+                      "zesp": [
+                       "t-dolna-boczna-kolana",
+                       "t-dolna-przysrodkowa-kolana"
+                      ]
                      },
                      {
                       "id": "t-piszczelowa-przednia--gg-miesniowe",
                       "n": "gg. mięśniowe",
                       "la": "rr. musculares",
                       "i": "Liczne; do prostowników goleni i mm. strzałkowych. Niektóre przechodzą przez błonę międzykostną i zespalają się z gałęziami t. piszczelowej tylnej i strzałkowej.",
-                      "s": "438"
+                      "s": "438",
+                      "zesp": [
+                       "t-piszczelowa-tylna",
+                       "t-strzalkowa"
+                      ]
                      },
                      {
                       "id": "t-kostkowa-przednia-przysrodkowa",
                       "n": "t. kostkowa przednia przyśrodkowa",
                       "la": "a. malleolaris anterior medialis",
                       "i": "Odchodzi nieco powyżej stawu skokowego górnego lub na jego poziomie; pod ścięgnem m. piszczelowego przedniego na kostkę przyśrodkową – do sieci kostki przyśrodkowej.",
-                      "s": "438"
+                      "s": "438",
+                      "zesp": [
+                       "g-kostki-przysrodkowej",
+                       "tt-przysrodkowe-stepu"
+                      ]
                      },
                      {
                       "id": "t-kostkowa-przednia-boczna",
                       "n": "t. kostkowa przednia boczna",
                       "la": "a. malleolaris anterior lateralis",
                       "i": "Odchodzi zwykle nieco wyżej niż przyśrodkowa; pod ścięgnem prostownika długiego palców na kostkę boczną. Łączy się z gałęzią przeszywającą t. strzałkowej – sieć kostki bocznej.",
-                      "s": "438–439"
+                      "s": "438–439",
+                      "zesp": [
+                       "g-przeszywajaca",
+                       "g-kostki-bocznej",
+                       "t-boczna-stepu"
+                      ]
                      },
                      {
                       "id": "t-grzbietowa-stopy",
@@ -2968,14 +3194,22 @@
                         "n": "tt. przyśrodkowe stępu",
                         "la": "aa. tarseae mediales",
                         "i": "2–3 małe naczynia do brzegu przyśrodkowego stopy; łączą się z siecią kostki przyśrodkowej.",
-                        "s": "446"
+                        "s": "446",
+                        "zesp": [
+                         "t-kostkowa-przednia-przysrodkowa"
+                        ]
                        },
                        {
                         "id": "t-boczna-stepu",
                         "n": "t. boczna stępu",
                         "la": "a. tarsea lateralis",
                         "i": "Odchodzi nieco poniżej troczka dolnego prostowników; przykryta prostownikiem krótkim palców biegnie do podstawy V kości śródstopia i łączy się z końcem t. łukowatej. Współtworzy sieć grzbietową stopy.",
-                        "s": "446"
+                        "s": "446",
+                        "zesp": [
+                         "t-lukowata",
+                         "t-kostkowa-przednia-boczna",
+                         "t-podeszwowa-boczna"
+                        ]
                        },
                        {
                         "id": "t-lukowata",
@@ -2997,10 +3231,17 @@
                            }
                           ],
                           "i": "Zwykle trzy: w 2., 3. i 4. przestrzeni międzykostnej, na mm. międzykostnych grzbietowych. Oddają gg. przeszywające do tt. podeszwowych śródstopia.",
-                          "s": "446"
+                          "s": "446",
+                          "zesp": [
+                           "tt-podeszwowe-srodstopia",
+                           "luk-podeszwowy--gg-przeszywajace"
+                          ]
                          }
                         ],
-                        "s": "446"
+                        "s": "446",
+                        "zesp": [
+                         "t-boczna-stepu"
+                        ]
                        },
                        {
                         "id": "t-grzbietowa-i-srodstopia",
@@ -3016,14 +3257,21 @@
                         "u": "most",
                         "i": "Gałąź końcowa; przez I przestrzeń międzykostną na podeszwę – współtworzy łuk podeszwowy.",
                         "do": "luk-podeszwowy",
-                        "s": "446–447"
+                        "s": "446–447",
+                        "zesp": [
+                         "luk-podeszwowy"
+                        ]
                        },
                        {
                         "id": "g-zatoki-stepu",
                         "n": "g. zatoki stępu",
                         "la": "r. sinus tarsi",
                         "i": "Przez zatokę stępu, między kością skokową a piętową; łączy się z t. piszczelową tylną lub podeszwową przyśrodkową. Często odchodzi z t. kostkowej przedniej bocznej lub bocznej stępu.",
-                        "s": "448"
+                        "s": "448",
+                        "zesp": [
+                         "t-piszczelowa-tylna",
+                         "t-podeszwowa-przysrodkowa"
+                        ]
                        }
                       ]
                      }
@@ -3057,38 +3305,56 @@
                         "n": "g. przeszywająca",
                         "la": "r. perforans",
                         "i": "Przez błonę międzykostną, powyżej więzozrostu piszczelowo-strzałkowego, na stronę przednią goleni; zespala się z t. kostkową przednią boczną.",
-                        "s": "440, 442"
+                        "s": "440, 442",
+                        "zesp": [
+                         "t-kostkowa-przednia-boczna"
+                        ]
                        },
                        {
                         "id": "g-laczaca",
                         "n": "g. łącząca",
                         "la": "ramus communicans",
                         "i": "Z końcowego odcinka t. strzałkowej, poprzecznie pod ścięgnem zginacza długiego palucha; zespala się z t. piszczelową tylną.",
-                        "s": "440, 442"
+                        "s": "440, 442",
+                        "zesp": [
+                         "t-piszczelowa-tylna"
+                        ]
                        },
                        {
                         "id": "g-kostki-bocznej",
                         "n": "g. kostki bocznej",
                         "la": "ramus malleolaris lateralis",
                         "i": "Niewielka, często z gałęzi łączącej; do sieci kostki bocznej.",
-                        "s": "440, 442"
+                        "s": "440, 442",
+                        "zesp": [
+                         "t-kostkowa-przednia-boczna"
+                        ]
                        },
                        {
                         "id": "t-strzalkowa--gg-pietowe",
                         "n": "gg. piętowe",
                         "la": "rami calcanei",
                         "i": "Gałęzie końcowe; na bocznej powierzchni kości piętowej, wspólnie z gg. piętowymi t. piszczelowej tylnej tworzą sieć piętową.",
-                        "s": "440, 442"
+                        "s": "440, 442",
+                        "zesp": [
+                         "t-piszczelowa-tylna--gg-pietowe"
+                        ]
                        }
                       ],
-                      "s": "440, 442"
+                      "s": "440, 442",
+                      "zesp": [
+                       "t-piszczelowa-przednia--gg-miesniowe"
+                      ]
                      },
                      {
                       "id": "g-okalajaca-strzalke",
                       "n": "g. okalająca strzałkę",
                       "la": "ramus circumflexus fibulae",
                       "i": "Biegnie w bok ku głowie strzałki; oddaje gałęzie do mm. płaszczkowatego i strzałkowego długiego; zespala się z t. dolną boczną kolana. Do sieci stawowej kolana.",
-                      "s": "440"
+                      "s": "440",
+                      "zesp": [
+                       "t-dolna-boczna-kolana"
+                      ]
                      },
                      {
                       "id": "t-odzywcza-piszczeli",
@@ -3102,14 +3368,20 @@
                       "n": "g. kostki przyśrodkowej",
                       "la": "ramus malleolaris medialis",
                       "i": "Obejmuje od tyłu kostkę przyśrodkową, biegnąc pod ścięgnami m. piszczelowego tylnego i zginacza długiego palców; z t. kostkową przednią przyśrodkową tworzy sieć kostki przyśrodkowej.",
-                      "s": "440"
+                      "s": "440",
+                      "zesp": [
+                       "t-kostkowa-przednia-przysrodkowa"
+                      ]
                      },
                      {
                       "id": "t-piszczelowa-tylna--gg-pietowe",
                       "n": "gg. piętowe",
                       "la": "rami calcanei",
                       "i": "Odchodzą u samego podziału końcowego; do skóry i tkanki tłuszczowej przyśrodkowej powierzchni kości piętowej, tworzą sieć piętową.",
-                      "s": "441"
+                      "s": "441",
+                      "zesp": [
+                       "t-strzalkowa--gg-pietowe"
+                      ]
                      },
                      {
                       "id": "t-piszczelowa-tylna--gg-miesniowe",
@@ -3137,8 +3409,14 @@
                         "n": "g. głęboka",
                         "la": "r. profundus",
                         "i": "Silniejsza; głębiej i bardziej bocznie. U podstawy palucha zwykle rozdwaja się na tętnicę przyśrodkowego brzegu palucha i gałąź łączącą się z t. podeszwową I śródstopia.",
-                        "s": "449"
+                        "s": "449",
+                        "zesp": [
+                         "tt-podeszwowe-srodstopia"
+                        ]
                        }
+                      ],
+                      "zesp": [
+                       "g-zatoki-stepu"
                       ]
                      },
                      {
@@ -3181,19 +3459,37 @@
                             "s": "452–453"
                            }
                           ],
-                          "s": "452"
+                          "s": "452",
+                          "zesp": [
+                           "tt-grzbietowe-srodstopia",
+                           "t-podeszwowa-przysrodkowa--g-gleboka"
+                          ]
                          },
                          {
                           "id": "luk-podeszwowy--gg-przeszywajace",
                           "n": "gg. przeszywające",
                           "la": "rr. perforantes",
                           "i": "Łączą tt. śródstopia grzbietowe z podeszwowymi: tylne w częściach bliższych przestrzeni międzykostnych (pierwszą jest g. podeszwowa głęboka), przednie – słabsze – w częściach dalszych.",
-                          "s": "446, 453"
+                          "s": "446, 453",
+                          "zesp": [
+                           "tt-grzbietowe-srodstopia"
+                          ]
                          }
+                        ],
+                        "zesp": [
+                         "g-podeszwowa-gleboka"
                         ]
                        }
+                      ],
+                      "zesp": [
+                       "t-boczna-stepu"
                       ]
                      }
+                    ],
+                    "zesp": [
+                     "t-piszczelowa-przednia--gg-miesniowe",
+                     "g-zatoki-stepu",
+                     "g-laczaca"
                     ]
                    }
                   ]
@@ -3227,7 +3523,7 @@
       "la": "a. pulmonalis dextra",
       "w": 1,
       "s": "239",
-      "i": "Gałąź końcowa pnia płucnego. Prowadzi krew żylną do płuca prawego."
+      "i": "Gałąź końcowa pnia płucnego. Prowadzi krew żylną do płuca prawego. Leży w bezpośrednim przedłużeniu spirali, którą pień płucny zatacza wokół aorty wstępującej."
      },
      {
       "id": "t-plucna-lewa",
