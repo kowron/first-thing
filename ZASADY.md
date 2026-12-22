@@ -139,6 +139,12 @@ Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkana�
 - **Najpierw tylko tętnice**; żyły i układ oddechowy dopiero po ich skończeniu.
 - Agenci do tego zadania: 2–6 naraz, same Opusy (inny model tylko do rzeczy niegraficznych), **żadnego marszałka**; trudne prace – generałowie, prostsze – pułkownicy i chorążowie. Całość na 1–2 limity po 5 godzin. Start większości: 22.12 o 17:43.
 
+## Atlas tętnic 3D „Duży człowiek” (polecenie użytkownika, 22.12.2026 ok. 20:20)
+- Atlas 2D „dupy nie urywa, przynajmniej jest przejrzyste”. Ma być dużo lepszy: jeden duży człowiek, przy przybliżaniu **płynnie pojawiają się nowe tętnice**, można go **obracać**, a po kliknięciu w tętnicę pokazują się **dwa schematy: jej odgałęzień i odgałęzień tętnicy, od której odchodzi**.
+- Do 1:00 (22/23.12) praca **tylko nad tętnicami**. Agenci: 2–5 naraz, wszyscy diamentowi, marszałkowie i generałowie. Używać tego, co już zrobione.
+- **Wyjątek od zasady „wyłącznie własne rysunki”** (tylko ten atlas): ciało 3D i część tętnic z bazy BodyParts3D (CC BY 4.0, na stronie musi być podpis źródła). „Tylko tam, gdzie tętnic nie ma, a są w Bochenku, to twoje zadanie jest je interaktywnie dorysować.” Przebiegi, nazwy i opisy dalej według Bochenka.
+- Plan i kontrakt: `serduszkarum/atlas3d/PLAN.md`. Plików .bin/.glb/.wasm nie publikować (hosting może przez nie zablokować całą stronę dla innych) – dane 3D w .json.
+
 ## Angielski (22.12.2026)
 Wszystkie działy mają tryb angielski w każdej zakładce (przełącznik ŁAC/ANG w nagłówku, wspólny `cialko:lang`). Szpilki w Czaszce: pola `en`, `en_alt`, `en_own` (własne tłumaczenie) w `anatomium/src/czaszka/data.json`; 6 niejednoznacznych etykiet bez angielskiego. `build_hub.py` kopiuje już także `czaszka/data.json` i skrypty Tułowia.
 - **Tętnice opublikowane 22.12.2026 wieczorem**: 28 tablic, sprawdzone z Bochenkiem, 666 poprawek opisów i stron w `mapa_tetnic.json`. Składanie: `serduszkarum/atlas2/silnik/osadz.md`; łatki w `build_site.py`, `template.html`, `build_hub.py` już nałożone. Żyły, Oddechowy i Wszystko otwierają na razie stary atlas. Do decyzji: 7 tętnic, które Bochenek opisuje, a nie ma ich w danych (m.in. t. pośrodkowa, t. nadnerczowa dolna, t. lędźwiowa najniższa).
