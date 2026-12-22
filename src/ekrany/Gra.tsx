@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router';
 import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
 import { PREPARATY } from '../dane/preparaty';
 import type { Preparat } from '../dane/typy';
+import { adresDoPytania } from '../dane/wersje';
 import { Dialog } from '../komponenty/Dialog';
 import { IkonaPtaszek, IkonaZamknij } from '../komponenty/Ikony';
 import { Miniatury } from '../komponenty/Miniatury';
@@ -68,7 +69,9 @@ function RundaWToku({ runda }: { runda: Runda }) {
   useEffect(() => {
     const nastepne = runda.pytania[nr + 1];
     const p = nastepne && znajdz(nastepne.preparatId);
-    if (p) new Image().src = adresObrazu(p.obrazy[nastepne.obrazIndex] ?? p.obrazy[0]);
+    if (!p) return;
+    const o = p.obrazy[nastepne.obrazIndex] ?? p.obrazy[0];
+    new Image().src = adresDoPytania(o) ?? adresObrazu(o);
   }, [nr, runda.pytania]);
 
   useEffect(() => {
@@ -207,6 +210,9 @@ function RundaWToku({ runda }: { runda: Runda }) {
         <div className="gra__zdjecie">
           <Podglad
             src={adresObrazu(obraz)}
+            // Inne zdjęcia wybiera się dopiero po odpowiedzi, więc są od razu z podpisami.
+            srcPytania={!odpowiedziano || obrazIndex === pytanie.obrazIndex ? adresDoPytania(obraz) : undefined}
+            odsloniete={odpowiedziano}
             alt={odpowiedziano ? `${prep.nazwa}. ${opisZdjecia(obraz)}` : 'Zdjęcie preparatu do rozpoznania'}
             wejscie={{ klin: klinWejscia(obraz.plik) }}
             podpis={

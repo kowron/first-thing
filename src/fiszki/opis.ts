@@ -1,4 +1,5 @@
-import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
+import { preparat as znajdz, tytulZajec } from '../dane/indeks';
+import type { Obraz } from '../dane/typy';
 import { malaPierwsza } from '../komponenty/typografia';
 import { odmiana } from '../logika/tekst';
 import { czyZaczeta, ileUmiem, type PostepFiszek } from './postep';
@@ -47,12 +48,11 @@ export function stanTalii(postep: PostepFiszek, t: Talia): string {
   return `${kart(t.karty.length)}, ${umiesz(postep, t, false)}`;
 }
 
-/** Adres zdjęcia karty (tylko karty ze zdjęciem preparatu). */
-export function zdjecieKarty(k: Karta): string | undefined {
+/** Zdjęcie karty (tylko karty ze zdjęciem preparatu). */
+export function zdjecieKarty(k: Karta): Obraz | undefined {
   if (k.rodzaj !== 'zdjecie') return undefined;
   const p = znajdz(k.preparatId);
-  const o = p?.obrazy[k.obrazIndex] ?? p?.obrazy[0];
-  return o ? adresObrazu(o) : undefined;
+  return p?.obrazy[k.obrazIndex] ?? p?.obrazy[0];
 }
 
 /** Numer na wierzchu talii i w rogu karty: rozdział („12”) albo ćwiczenie („3”). */

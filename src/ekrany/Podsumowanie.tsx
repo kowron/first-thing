@@ -1,5 +1,6 @@
 import { Link, useNavigate } from 'react-router';
 import { adresObrazu, preparat as znajdz } from '../dane/indeks';
+import { adresMiniatury } from '../dane/wersje';
 import { IkonaPowtorz, IkonaPtaszek, IkonaZamknij } from '../komponenty/Ikony';
 import { Narzad } from '../komponenty/Narzad';
 import { sierotki } from '../komponenty/typografia';
@@ -80,7 +81,13 @@ export function Podsumowanie({ runda }: { runda: Runda }) {
               <li key={o.preparatId} className={`klatka klatka--${o.poprawna ? 'dobrze' : 'zle'}`}>
                 <span className="szkielko" aria-hidden="true">
                   {o.poprawna ? (
-                    <ZdjeciePreparatu src={adresObrazu(p.obrazy[o.obrazIndex] ?? p.obrazy[0])} alt="" loading="lazy" maly />
+                    <ZdjeciePreparatu
+                      src={adresObrazu(p.obrazy[o.obrazIndex] ?? p.obrazy[0])}
+                      mini={adresMiniatury(p.obrazy[o.obrazIndex] ?? p.obrazy[0])}
+                      alt=""
+                      loading="lazy"
+                      maly
+                    />
                   ) : (
                     <Wzor wzor={szkielkoPreparatu(p.id)} />
                   )}
@@ -117,7 +124,13 @@ export function Podsumowanie({ runda }: { runda: Runda }) {
               return (
                 <li key={b.preparatId} className="pomylka">
                   <span className="pomylka__zdjecie">
-                    <ZdjeciePreparatu src={adresObrazu(p.obrazy[b.obrazIndex] ?? p.obrazy[0])} alt="" loading="lazy" maly />
+                    <ZdjeciePreparatu
+                      src={adresObrazu(p.obrazy[b.obrazIndex] ?? p.obrazy[0])}
+                      mini={adresMiniatury(p.obrazy[b.obrazIndex] ?? p.obrazy[0])}
+                      alt=""
+                      loading="lazy"
+                      maly
+                    />
                     <span className="pomylka__nr" aria-hidden="true">
                       {b.nr}
                     </span>

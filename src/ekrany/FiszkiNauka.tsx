@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type Ref } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
-import { preparat as znajdz, tytulZajec } from '../dane/indeks';
+import { adresObrazu, preparat as znajdz, tytulZajec } from '../dane/indeks';
+import { adresMiniatury } from '../dane/wersje';
 import { tekstHtml } from '../fiszki/html';
 import { kart, numerTalii, pelnaNazwaTalii, zdjecieKarty } from '../fiszki/opis';
 import { ileUmiem, kartyDoPowtorki, kolejkaNauki } from '../fiszki/postep';
@@ -729,13 +730,21 @@ function KoniecSesji({ talia, zakres, sesja, umiemWTalii, tytulRef, onPowtorz }:
           >
             {sesja.kolejka.map((k) => {
               if (k.rodzaj !== 'zdjecie') return null;
-              const src = zdjecieKarty(k);
+              const obraz = zdjecieKarty(k);
               const wiem = sesja.wyniki[k.id] === true;
               return (
                 <li key={k.id} className={`klatka-fiszki klatka-fiszki--${wiem ? 'umiem' : 'nie'}`}>
                   <span className="klatka-fiszki__karta">
                     {wiem ? (
-                      src && <ZdjeciePreparatu src={src} alt="" loading="lazy" maly />
+                      obraz && (
+                        <ZdjeciePreparatu
+                          src={adresObrazu(obraz)}
+                          mini={adresMiniatury(obraz)}
+                          alt=""
+                          loading="lazy"
+                          maly
+                        />
+                      )
                     ) : (
                       <Wzor wzor={wzorKarty(k)} okres={110} />
                     )}

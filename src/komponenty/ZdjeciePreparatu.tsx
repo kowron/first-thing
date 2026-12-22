@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
+import { BOK_MINIATURY } from '../dane/wersje';
 import { Znak } from './Znak';
 
 type PustyProps = { maly?: boolean; className?: string };
@@ -23,6 +24,10 @@ export function PustyObraz({ maly = false, className = '' }: PustyProps) {
 
 type Props = {
   src: string;
+  /** Mniejszy plik tego samego zdjęcia. Użyty, gdy wystarcza na szerokość, w jakiej zdjęcie jest pokazane. */
+  mini?: string;
+  /** Zdjęcie, które zastąpi `src`, gdyby nie dało się go wczytać. */
+  zapas?: string;
   alt: string;
   /** Miniatura: pusty stan bez napisu. */
   maly?: boolean;
@@ -41,22 +46,41 @@ type Props = {
   onWymiary?: (szerokosc: number, wysokosc: number) => void;
 };
 
-/** Zdjęcie preparatu z obsługą braku pliku (onError → pusty stan). */
-export function ZdjeciePreparatu({ src, alt, maly, className, style, loading, dopieroNaEkranie, onBrak, onWymiary }: Props) {
+/** Miniaturę wolno lekko powiększyć: na tak małym obrazie tego nie widać. */
+const wystarczyMini = (el: HTMLElement) =>
+  el.clientWidth * Math.min(2, window.devicePixelRatio || 1) <= BOK_MINIATURY * 1.5;
+
+/** Zdjęcie preparatu z obsługą braku pliku (onError → kolejna wersja, na końcu pusty stan). */
+export function ZdjeciePreparatu({ src, mini, zapas, alt, maly, className, style, loading, dopieroNaEkranie, onBrak, onWymiary }: Props) {
   const ref = useRef<HTMLImageElement>(null);
-  const [brakSrc, setBrakSrc] = useState<string | null>(null);
-  const [blisko, setBlisko] = useState(loading !== 'lazy');
-  const brak = brakSrc === src;
+  const [zepsute, setZepsute] = useState<string[]>([]);
+  // Z miniaturą adres wybiera się dopiero, gdy znana jest szerokość na stronie.
+  const [blisko, setBlisko] = useState(loading !== 'lazy' && !mini);
+  const [male, setMale] = useState(false);
+  const adres = [male ? mini : undefined, src, zapas].find((a) => a && !zepsute.includes(a));
+  const brak = adres === undefined;
+
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (blisko || loading === 'lazy' || !el) return;
+    setMale(wystarczyMini(el));
+    setBlisko(true);
+  }, [blisko, loading]);
 
   useEffect(() => {
     const el = ref.current;
-    if (blisko || !el) return;
-    const o = new IntersectionObserver((w) => w.some((x) => x.isIntersecting) && setBlisko(true), {
-      rootMargin: dopieroNaEkranie ? '-40px 0px' : '300px 0px',
-    });
+    if (blisko || loading !== 'lazy' || !el) return;
+    const o = new IntersectionObserver(
+      (w) => {
+        if (!w.some((x) => x.isIntersecting)) return;
+        setMale(wystarczyMini(el));
+        setBlisko(true);
+      },
+      { rootMargin: dopieroNaEkranie ? '-40px 0px' : '300px 0px' },
+    );
     o.observe(el);
     return () => o.disconnect();
-  }, [blisko, dopieroNaEkranie]);
+  }, [blisko, loading, dopieroNaEkranie]);
 
   useEffect(() => {
     onBrak?.(brak);
@@ -68,12 +92,12 @@ export function ZdjeciePreparatu({ src, alt, maly, className, style, loading, do
       ref={ref}
       className={className}
       style={style}
-      src={blisko ? src : undefined}
+      src={blisko ? adres : undefined}
       alt={alt}
       decoding="async"
       draggable={false}
       onLoad={(e) => onWymiary?.(e.currentTarget.naturalWidth, e.currentTarget.naturalHeight)}
-      onError={() => setBrakSrc(src)}
+      onError={() => adres && setZepsute((z) => (z.includes(adres) ? z : [...z, adres]))}
     />
   );
 }

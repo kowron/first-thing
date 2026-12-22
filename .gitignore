@@ -6,6 +6,8 @@ coverage/
 
 # Tymczasowo: obrazy preparatów trzymamy poza repozytorium, dopóki właściciel nie zdecyduje o prawach do nich.
 public/preparaty/*/
+public/preparaty-pytania/
+public/preparaty-mini/
 
 # lokalne kopie robocze agentów
 .claude/worktrees/
