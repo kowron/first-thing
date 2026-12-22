@@ -619,6 +619,61 @@ body .toast.eggt{width:max-content;padding:17px 24px}
 .toast.eggt:after{inset:5px;border:1.4px dashed color-mix(in srgb,var(--lime-ink) 42%,transparent);border-radius:22px 6px 22px 6px}
 
 
+/* ==== dodatek M ==== */
+/* ---------- M: spokojniejszy wystrój (o ok. 1/5 mniej ozdób). Tylko wygląd; miejsca, odstępy i pismo bez zmian ---------- */
+/* gwiozda za narządem: cichsza, bliżej tła, bez mocnych pętelek i bursztynu */
+.wyc:not(.pal-c) .w-sun .m-sk .yp{fill:color-mix(in srgb,var(--p3) 82%,var(--p2))!important}
+.wyc:not(.pal-c) .w-sun .m-sm .yp{fill:color-mix(in srgb,var(--pg) 42%,var(--p4))!important}
+.wyc:not(.pal-c) .w-sun :is(.m-sn,.m-sd) .yp{fill:color-mix(in srgb,var(--p5) 78%,var(--p4))!important}
+.wyc .w-sun .ye,.wyc .w-sun :is(.m-sn,.m-sm,.m-sk) .ys{display:none}
+.wyc:not(.pal-c) :is(.w-lisc,.w-paproc){opacity:.86}
+/* miniatury w spisie i gwiozdki przy działach: trochę mniejsze, płatki jaśniejsze */
+.ntchr .mi,.lsec .w-ini{scale:.9}
+:is(.mi-s,.w-gs) .m-sk .yp{fill:color-mix(in srgb,var(--p3,#5cc48a) 85%,var(--p2,#17814f))!important}
+:is(.mi-s,.w-gs) .m-sm .yp{fill:color-mix(in srgb,var(--pg,#eeae1f) 62%,var(--p4,#a9e2bd))!important}
+/* kafelki światów i działy Łaciny */
+.l-kaf{scale:.88;transform-origin:50% 50%}.tile[aria-pressed="true"] .l-kaf{rotate:0deg;scale:.95}
+:is(.l-kaf,.l-rg,.l-bro) .l-gs .y2 .yp{fill:color-mix(in srgb,var(--p3) 85%,var(--p2))!important}
+:is(.l-kaf,.l-rg,.l-bro,.l-pie) .l-gs .yg .yp{fill:color-mix(in srgb,var(--pg) 58%,var(--p4))!important}
+/* paski postępu na kafelkach i nad fiszką: gładka linia zamiast ząbków (ząbki zostają na głównym pasku Wiaderka) */
+body .tile .tb{clip-path:inset(2px 0 round 3px);-webkit-mask:none;mask:none}
+body .l-rz{gap:1.5px}body .l-rz i{aspect-ratio:auto;height:6px;min-height:0;border-radius:2px;-webkit-mask:none;mask:none}
+body .l-rz .c{height:10px}
+/* lista pytań: łodyga bez bocznych listków – listki to tylko stany pytań */
+body .w-st{width:2px;left:17px;-webkit-mask:none;mask:none;border-radius:1px}
+/* pytanie: koronkę ma tylko „Przeczytaj w Bochenku”; pasek z przyciskami gładki */
+body .bzact .w-kr{display:none}
+@media (max-width:1039.9px){body .bzact .bzn{border-radius:34px}}
+body .bzt .tk-r>.tn:after{display:none}
+/* fiszka: na przodzie dwa liście i mniejsza pieczęć, z tyłu cichsza gwiozda i gładki brzeg przypisu */
+.l-gir .l-ba,.l-bok .l-p{display:none}
+.l-pie{scale:.88;transform-origin:50% 100%}
+.l-gir{scale:.86;transform-origin:50% 92%}
+.face .l-tyl .k{fill:color-mix(in srgb,var(--w3) 52%,var(--band))}.face .l-tyl .m{fill:color-mix(in srgb,var(--gold) 34%,var(--band))}.face .l-tyl .n{fill:color-mix(in srgb,var(--w4) 46%,var(--band))}
+.face.back .src:before{display:none}
+/* plansza między zestawami */
+.l-wsch .l-wo{scale:.84;transform-origin:50% 50%}
+.l-wsch{bottom:calc(var(--r)*.6)}
+.l-wsch.m-cich{bottom:calc(var(--r)*.8)}.l-wsch.m-cich .l-wo{scale:.86;opacity:.8}
+.m-cich .l-wo :is(.y4,.y6) .yp{fill:color-mix(in srgb,var(--w3) 62%,var(--w2))!important}.m-cich .l-wo .y5 .yp{fill:color-mix(in srgb,var(--w3) 80%,var(--w2))!important}
+/* stopka i pagina: krótsze, bledsze gałązki */
+.w-gal:before,.w-gal:after,body .colo:before,body .colo:after{-webkit-mask-size:70px 15px;mask-size:70px 15px;opacity:.75}
+@media screen{
+/* notatki: koronkę mają tylko ryciny; ramki, „W skrócie”, tabele i nazwy części – zwykły brzeg */
+html .ntpart h2:after{display:none}
+html .ntbk .ntb>li.nbx-k:after,html .ntbk .ntb>li.nbx-w:after{width:4px;border-radius:4px 0 0 4px;background:#8fb8a4}
+html .ntbk .ntb>li.nbx-w:after{background:#e6b45c}
+html .ntbk .ntb>li.nbx-s:after{border:0;border-image:none;inset:0;border-radius:14px;background:#fdfbf2;box-shadow:inset 0 0 0 1.2px #d9d7c3}
+html .ntbk .ntt tbody tr:first-child td{background:none}
+/* między podrozdziałami: cienka linia i mniejsza winieta */
+html .ntbk .nts+.nts:before{inset:-1px 0 auto;height:1px;background:#bfd2c3;-webkit-mask-image:linear-gradient(90deg,#000 calc(50% - 58px),transparent 0,transparent calc(50% + 58px),#000 0);mask-image:linear-gradient(90deg,#000 calc(50% - 58px),transparent 0,transparent calc(50% + 58px),#000 0)}
+html .ntbk .nts+.nts:after{scale:.76}
+/* koniec rozdziału: gwiozda trochę mniejsza, gałązki krótsze i bledsze */
+html .n-kon .mi{scale:.9}
+html .n-kon .n-ga{scale:.72;opacity:.6}
+}
+
+
 .eyebrow{display:inline-flex;align-items:flex-start;gap:7px;font:800 11.5px/1.2 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--w2)}
 .eyebrow svg{flex:none;margin-top:.4px;color:var(--w2)}
 .lead h1{margin-top:12px;font-size:clamp(50px,15.5vw,76px);line-height:.88;font-stretch:80%;letter-spacing:-.022em;color:var(--ink)}
@@ -2717,6 +2772,39 @@ function wPl(a,m){if(a.length<=m)return a;var o=[],i,j,k,l;for(i=0;i<m;i++){k=0;
   wyScene=(function(o){return function(){return o()||(view==='list'?lista():'og')}})(wyScene);
   wyProg=(function(o){return function(sn){var st=[];if(sn==='og')return {sun:{n:24,st:st},fill:0};if(sn!=='lista')return o(sn);
     var k=curKind(),sel=U.sel[k.id]||[];k.sections.forEach(function(s){if(sel.indexOf(s.id)>=0||!sel.length)s.items.forEach(function(it){st.push(stOf(it.key))})});st=wPl(st,48);return {sun:{n:Math.max(st.length,8),st:st},fill:0}}})(wyProg)})();
+
+
+/* ==== dodatek M ==== */
+/* ---------- M: spokojniejszy wystrój. Nic tu nie rysuje od nowa – zmniejsza i przerzedza gotowe kompozycje dodatków N, L, W ---------- */
+(function(){
+  var WISI={'r-slinianki':1,'r-jezyk':1,'r-przelyk':1,'r-zoladek':1,'r-narzady-meskie':1,'sw-przewod':1,'r-otrzewna':1}; /* zwisa zza paska: górny brzeg zostaje na miejscu */
+  var LISCIE={'r-przelyk':1,'r-jezyk':1,'r-gardlo':1}; /* na telefonie liść jest tu częścią rośliny */
+  function kop(q,o){var r={},i;for(i in q)r[i]=q[i];for(i in o)r[i]=o[i];return r}
+  /* na widoku kołysze się jeden narząd (ten, który leży na wierzchu); na telefonie bez paproci, na komputerze paprocie tylko przy plakatach i mniejsze */
+  function przerzedz(sn,L,ph){if((sn==='pok'||sn==='mp')&&wyProg(sn).fill===1)return L; /* całe Wiaderko opanowane: rozkwitła roślina to nagroda, zostaje cała */
+    var plakat=!/^r-|^spis|^pyt/.test(sn),N=[],i,q,byl=false,l;
+    for(i=L.length-1;i>=0;i--){q=L[i];l=q.k==='lisc'||q.k==='paproc';
+      if(q.k==='paproc'&&(ph||sn!=='r-podniebienie')){if(ph||!plakat)continue;q=kop(q,{s:q.s*.8})}
+      if(q.k==='lisc'){if(ph&&sn.indexOf('r-')===0&&!LISCIE[sn]||sn==='r-podniebienie')continue;q=kop(q,{s:q.s*.9})}
+      if(q.a){if(l||byl)q=kop(q,{a:0});else byl=true}
+      N.unshift(q)}
+    return N}
+  wyLay=(function(l0){return function(sn,lead,vw){var o=l0(sn,lead,vw),C=o.C,ph=vw<700,z,k,n;if(o.mut||sn==='og')return o;
+    z=/^(spis|pyt|lista|sw-lista)$/.test(sn)?.92:sn.indexOf('r-')===0?.9:/^(pok|mp)$/.test(sn)?.9:.87;k=o.k*z;n={k:k,x0:o.x0,y0:o.y0,cut:o.cut,mut:o.mut};
+    if(C.ax==='r')n.x0+=C.r*(o.k-k);
+    if(C.ay==='b')n.y0+=C.bot*(o.k-k)-(ph?(C.bot-C.top)*(o.k-k)*.4:0);
+    n.C=kop(C,{L:przerzedz(sn,C.L,ph)});if(C.ay==='b')return n;
+    /* mniejszy rysunek staje w połowie zwolnionego miejsca; gdyby miał wejść pod tekst – wyżej, a w ostateczności jeszcze trochę mniejszy */
+    var P=wyInk(lead).map(function(q){return [q[0]-3,q[1]-2,q[2]+3,q[3]+2]}),i,y;
+    for(i=0;i<10;i++){n.k=k*(i<3?1:Math.pow(.96,i-2));y=WISI[sn]?0:i<3?.5-.25*i:0;if(C.ax==='r')n.x0=o.x0+C.r*(o.k-n.k);n.y0=o.y0+C.top*(o.k-n.k)+(C.bot-C.top)*(o.k-n.k)*y;if(!WY.clash(n.C.L,n,P))break}
+    return n}})(wyLay);
+  /* gwiozda w tle plakatów: 30 szerszych płatków zamiast 48–75 drobnych; kolejno zgodnie z zegarem: opanowane, do powtórki, nowe – w prawdziwych proporcjach */
+  function udzial(a){var c={k:0,m:0,n:0},o=[],k,m,i;a.forEach(function(x){c[x]++});k=Math.floor(c.k/a.length*30);if(c.k&&!k)k=1;m=Math.min(30-k,c.m?Math.max(1,Math.round(c.m/a.length*30)):0);for(i=0;i<30;i++)o.push(i<k?'k':i<k+m?'m':'n');return o}
+  wyProg=(function(o){return function(sn){var p=o(sn);if(p.sun.st.length>30&&/^(pok|mp|sw-|lista)/.test(sn)){p.sun.st=udzial(p.sun.st);p.sun.n=30}return p}})(wyProg);
+  /* plansza między zestawami: mniejsza gwiozda; przy dziale „Pochwa, srom i łechtaczka” wyraźnie mniejsza i bledsza */
+  interlude=(function(o){return function(a,b,c){o(a,b,c);var e=$$('.intro').pop(),w=e&&$('.l-wsch',e),k=T&&(T.q&&T.q[0]||T.pend&&T.pend[0]&&T.pend[0].c);if(!w)return;
+    var s=k&&lSek(k.it)==='pochwa';w.style.setProperty('--r',Math.round(parseFloat(w.style.getPropertyValue('--r'))*(s?.62:.82))+'px');if(s)w.classList.add('m-cich')}})(interlude);
+})();
 
 
 /* ---------- wystrój (tylko wygląd): plakat z wycinankami w nagłówku strony, kolor paska systemowego, cień paska po przewinięciu ---------- */
