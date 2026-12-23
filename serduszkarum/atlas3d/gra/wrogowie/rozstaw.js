@@ -3,11 +3,11 @@
 export const ROZSTAW = {
   'dno-trzon': {
     groza: [{ typ: 'sluz', u: .115, th: -.42 }, { typ: 'sluz', u: .395, th: 1.02 }, { typ: 'sluz', u: .72, th: .30 },
-      { typ: 'kwas', u: .335, th: -.50, faza: .0 }, { typ: 'kwas', u: .47, th: .42, faza: .30 }, { typ: 'kwas', u: .60, th: -.34, faza: .62 }, { typ: 'kwas', u: .79, th: -.12, faza: .12 }, { typ: 'kwas', u: .86, th: .26, faza: .52 }],
+      { typ: 'kwas', u: .335, th: -.50, okres: 8.5, faza: .0 }, { typ: 'kwas', u: .47, th: .42, okres: 8.5, faza: .30 }, { typ: 'kwas', u: .60, th: -.34, okres: 8.5, faza: .62 }, { typ: 'kwas', u: .79, th: -.12, okres: 8.5, faza: .12 }, { typ: 'kwas', u: .86, th: .26, okres: 8.5, faza: .52 }],
     zapis: [{ u: .70, th: .1, n: 'brzeg jeziorka' }] },
-  odzwiernik: { groza: [{ typ: 'kwas', u: .20, th: .16, faza: .0 }, { typ: 'kwas', u: .36, th: -.22, faza: .5 }, { typ: 'sluz', u: .50, th: -.42 }, { typ: 'zwieracz' }], zapis: [{ u: .60, th: 0, n: 'przed odźwiernikiem' }] },
+  odzwiernik: { groza: [{ typ: 'kwas', u: .20, th: .16, okres: 8.5, faza: .0 }, { typ: 'kwas', u: .36, th: -.22, okres: 8.5, faza: .5 }, { typ: 'sluz', u: .50, th: -.42 }, { typ: 'zwieracz' }], zapis: [{ u: .60, th: 0, n: 'przed odźwiernikiem' }] },
   dwunastnica: { groza: [{ typ: 'iga', u: .30, th: 0, ile: 9 }, { typ: 'komorka-m', u: .545, th: -.38, na_probe: 1 }], zapis: [{ u: .46, th: .1, n: 'przed grudką' }, { u: .86, th: 0, n: 'za brodawką' }] },
-  gruczol: { groza: [{ typ: 'kwas', s: 23.5, th: .9, faza: .0 }, { typ: 'kwas', s: 28.5, th: -.75, faza: .16 }, { typ: 'kwas', s: 34, th: 1.0, faza: .33 }, { typ: 'kwas', s: 39.5, th: -1.0, faza: .50 }, { typ: 'kwas', s: 45, th: .8, faza: .66 }] },
+  gruczol: { groza: [{ typ: 'kwas', s: 23.5, th: .9, okres: 6, faza: .0 }, { typ: 'kwas', s: 28.5, th: -.75, okres: 6, faza: .16 }, { typ: 'kwas', s: 34, th: 1.0, okres: 6, faza: .33 }, { typ: 'kwas', s: 39.5, th: -1.0, okres: 6, faza: .50 }, { typ: 'kwas', s: 45, th: .8, okres: 6, faza: .66 }] },
   sciana: { groza: [{ typ: 'makrofag', s: 60, th: .5, dom: [36, 82] }], zapis: [{ s: 25, th: 0, n: 'blaszka mięśniowa' }] },
   'wz-blaszka': { groza: [{ typ: 'makrofag', s: 37, th: .35, dom: [16.5, 52] }, { typ: 'iga', s: 76, th: 0, ile: 10, rozrzut: 9 }], zapis: [{ s: 68, th: 0, n: 'za szczeliną' }] },
   // krainy innych twórców (gdy nie mają własnego pola groza)

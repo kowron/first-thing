@@ -167,3 +167,8 @@ Ludzik jak w Google Maps zrzucany na układ pokarmowy („Połącz anatomię z h
 - **Zakres atlasu pokarmowego = zakres notatek:** bez histologii, cytologii, chłonki, unerwienia, rozwoju i zmienności. W grze te tematy są, ale tylko z Junqueiry (to, co jest wyłącznie w Bochenku, pomijamy). Gra powstaje w dwóch wersjach: najpierw rozdział „Przewód pokarmowy”, potem „Narządy związane z przewodem pokarmowym”, w pełni scalone; przy każdym opisie od razu widać, czy to Bochenek, czy Junqueira.
 - **Oszczędzanie Opusa: Sonnet flaguje, Opus poprawia** (użytkownik, 23.12): zbieranie danych z książki, kontrole, galerie zrzutów i testy robi Sonnet 5.6 i oznacza wszystko, co podejrzane; Opus 5.6 sprawdza i poprawia tylko to, co oflagowane, oraz rysuje i pisze silnik.
 - **Od 23.12 bez marszałków** (użytkownik): nowe zlecenia najwyżej generał (xhigh), często pułkownik (high). W grze także bez chorążych i szeregowych.
+
+## Gra „Spacer po przewodzie pokarmowym” i publikacja (użytkownik, 23.12)
+- W grze zawsze jesteśmy otoczeni narządem z każdej strony; żadnych przekrojów. Da się przegrać i wraca się do punktu zapisu; każde zagrożenie wynika z Junqueiry. W ustawieniach „Spokojny spacer” bez przegrywania.
+- Najdłuższe roboty dla jednego agenta zaczynać najwcześniej; krótkie i podzielne wciskać w wolne miejsca.
+- Usuwanie plików z serwera: lista wyłącznie z automatycznego porównania (co jest na serwerze, a nie ma w nowej wersji), nigdy wypisywana z pamięci; po publikacji sprawdzić liczbę plików.
