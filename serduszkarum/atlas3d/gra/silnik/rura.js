@@ -56,6 +56,8 @@ export class Rura {
   y(s, x, gora = false) {
     let th = asin(cl(x / max(this.promien(s) * .97, 1e-6), -.985, .985)); if (gora) th = PI - th; let R = 1;
     for (let q = 0; q < 5; q++) { R = this.R(s, th); const d = .02, g = R * sin(th) - x, R2 = this.R(s, th + d), g2 = R2 * sin(th + d) - x, D = (g2 - g) / d; if (abs(D) < 1e-4 * R) break; th -= cl(g / D, -.25, .25); if (gora) th = cl(th, PI / 2 + .1, 1.5 * PI - .1); else th = cl(th, -1.47, 1.47) }
+    // fałdy podłużne (gwiazdka zwiniętego przełyku, zwieracze): x bywa nieosiągalne albo ma kilka rozwiązań i powyższe iteracje się nie schodzą – wtedy pierwsze przecięcie, licząc od podłogi (sklepienia)
+    R = this.R(s, th); if (abs(R * sin(th) - x) > .04 * max(this.promien(s) * .2, abs(x))) { const sg = x < 0 ? -1 : 1, X = abs(x), t = q => gora ? PI - sg * q : sg * q, F = q => { const r = this.R(s, t(q)); return r * sin(q) - X }; let a = 0, b = -1, nm = 0, naj = -1e9; for (let i = 1; i <= 14; i++) { const q = i * .105, z = F(q); if (z > naj) { naj = z; nm = q } if (z >= 0) { b = q; break } a = q } if (b < 0) th = t(nm); else { for (let i = 0; i < 7; i++) { const c = (a + b) / 2; F(c) >= 0 ? b = c : a = c } th = t(b) } R = this.R(s, th) }
     this._th = th; return -R * cos(th);
   }
   /** punkt świata rury → (s, x, y); s0 = przybliżenie */

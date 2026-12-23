@@ -2,9 +2,9 @@
 licz() → (B, E, LIN, PK): bryły, rury [{i, P, r, kol|bar, od, …}], linie, punkty"""
 from wt_watroba import *; import json, re
 BRODAWKA = np.array([-48.5, -117., 1020]); BRODAWKA_M = np.array([-47., -121., 1045])
-WSP = [(-48.5, -117, 1020), (-47.2, -117, 1021.4), (-45.2, -116.8, 1023.4), (-42.6, -116.4, 1026.4), (-39.5, -115.8, 1030), (-36, -114.6, 1035), (-32.5, -112.6, 1041.5), (-30, -111.6, 1049), (-28.6, -112, 1056.5), (-27.8, -115.4, 1063.5), (-27.2, -120.6, 1068.5), (-26.8, -126, 1072), (-26.6, -131.4, 1075.6), (-26.6, -136, 1079.8)]      # od ujścia ku górze
-WAT = [(-26.6, -136, 1079.8), (-26.5, -140.4, 1085.2), (-25.9, -144, 1092), (-25, -146.5, 1099), (-24, -148, 1105)]
-PECH = [(-26.6, -136, 1079.8), (-28.6, -139.2, 1081.2), (-30.4, -142.6, 1085.6), (-31, -144.6, 1091.4), (-31.7, -143, 1096), (-32.4, -139.2, 1096), (-31.8, -136.8, 1092.8), (-31, -136, 1089.5)]
+WSP = [(-48.5, -117, 1020), (-47.2, -117, 1021.4), (-45.2, -116.8, 1023.4), (-42.6, -116.4, 1026.4), (-39.5, -115.8, 1030), (-36, -114.6, 1035), (-32.5, -112.6, 1041.5), (-30, -111.6, 1049), (-28.6, -111.8, 1056.5), (-27.8, -113.4, 1063), (-27.3, -115.8, 1069.2), (-27, -119.2, 1075.6), (-26.8, -125.6, 1081), (-26.6, -133, 1084.6), (-26.4, -141.2, 1087.8)]      # od ujścia ku górze; za opuszką dwunastnicy i ponad jej górnym brzegiem (nie przez ścianę)
+WAT = [(-26.4, -141.2, 1087.8), (-26.2, -143, 1090.8), (-25.9, -144.4, 1094), (-25, -146.5, 1099), (-24, -148, 1105)]
+PECH = [(-26.4, -141.2, 1087.8), (-28.6, -143.4, 1089), (-30.4, -144.8, 1091.2), (-31.4, -144.8, 1094), (-32.2, -142.6, 1096.3), (-32.4, -139.6, 1096.2), (-31.8, -136.9, 1093), (-31, -136, 1089.5)]
 def galezie():
     """przewody śródwątrobowe z bazy: osie od wnęki w głąb; (pr = gałęzie prawej, le = lewej)"""
     from tetnice import os_z_siatki
@@ -21,7 +21,7 @@ def licz_zolc(INF, druk=print):
     B, E, LIN, PK = {}, [], [], []; D = INF['D']; v, t, N = INF['v'], INF['t'], INF['N']
     def rura(i, P, r, krok=2.2, bar='zolc', od=None, **k): P = np.array(P, float); r_ = np.atleast_1d(np.array(r, float)); Q = krzywa(P, krok); l = dl(Q)/dl(Q)[-1]; k0 = np.array([l[np.argmin(np.linalg.norm(Q-p, axis=1))] for p in P]); k0[0], k0[-1] = 0, 1; R_ = np.interp(l, k0, r_) if len(r_) == len(P) else np.interp(l, np.linspace(0, 1, len(r_)), r_); E.append(dict(i=i, P=Q, r=R_, od=od, **({'bar': bar} if bar else {}), **k)); return len(E)-1
     # ——— droga główna i dodatkowa; oś od ujścia
-    n0 = rura('p-z-przewod-zolciowy', WSP, [1.0, 1.9, 2.7, 1.9, 2.0, 2.3, 2.45, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5], p=2, od=False, widok=[-22, 6]); n1 = rura('p-z-przewod-watrobowy', WAT, [2.5, 2.1, 2., 2.05, 2.1], od=[n0, 1.], p=2, widok=[-14, 6]); n2 = rura('p-z-przewod-pecherzykowy', PECH, [1.5, 1.45, 1.5, 1.45, 1.5, 1.55, 1.7, 2.1], krok=1.6, od=[n0, 1.], p=2, widok=[-60, 8])
+    n0 = rura('p-z-przewod-zolciowy', WSP, [1.0, 1.9, 2.7, 1.9, 2.0, 2.3, 2.45, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5], p=2, od=False, widok=[-22, 6]); n1 = rura('p-z-przewod-watrobowy', WAT, [2.5, 2.1, 2., 2.05, 2.1], od=[n0, 1.], p=2, widok=[-14, 6]); n2 = rura('p-z-przewod-pecherzykowy', PECH, [1.5, 1.45, 1.5, 1.45, 1.5, 1.55, 1.7, 2.1], krok=1.6, od=[n0, 1.], p=2, widok=[-60, 8])
     np_ = rura('p-z-galaz-prawa', [(-24, -148, 1105), (-27.5, -148.4, 1107.6), (-32, -147.6, 1109.4), (-36.5, -148.4, 1111)], [1.9, 1.8, 1.7, 1.5], od=[n1, 1.], p=2, widok=[-10, -50]); nl = rura('p-z-galaz-lewa', [(-24, -148, 1105), (-20.5, -150.4, 1108.4), (-15, -152.4, 1112.4), (-9, -154, 1117.4), (-3, -156, 1123), (2, -156.6, 1127.4)], [1.9, 1.75, 1.65, 1.6, 1.5, 1.4], od=[n1, 1.], p=2, widok=[-10, -50])
     G = sorted(galezie(), key=lambda g: -dl(g[1])[-1]); wst = {'p': [np_], 'l': [nl]}; ile = 0
     rodz = {'p': 0, 'l': 0}; zost = list(G)
@@ -37,7 +37,7 @@ def licz_zolc(INF, druk=print):
     rura('p-z-wewnatrzwatrobowe', [(-9, -154, 1117.4), (-7, -148.5, 1122), (-3, -141, 1128), (0, -133, 1132), (0, -124, 1132), (-2, -118, 1131)], [1., .9, .85, .8, .75, .6], krok=3., od=[nl, .53], cz=ile, p=4, lt=1)
     # ——— części przewodu wspólnego (mankiety) i twory u ujścia
     P0, r0 = E[n0]['P'], E[n0]['r']; l0 = dl(P0); L = l0[-1]; druk('przewód żółciowy wspólny', round(L), 'mm; wątrobowy', round(dl(E[n1]['P'])[-1]), 'pęcherzykowy', round(dl(E[n2]['P'])[-1]))
-    z_ = P0[:, 2]; u = lambda h: float(l0[np.argmin(np.abs(z_-h))]/L); gr = [(0., u(1027.2)), (u(1027.2), u(1057.5)), (u(1057.5), u(1070.2)), (u(1070.2), 1.)]
+    z_ = P0[:, 2]; u = lambda h: float(l0[np.argmin(np.abs(z_-h))]/L); gr = [(0., u(1027.2)), (u(1027.2), u(1057.5)), (u(1057.5), u(1078.5)), (u(1078.5), 1.)]
     def mankiet(i, P, r, a, b, d=.32, bar='obszar', **k): Q, q = tnij(P, r, a, b); m = max(5, int(dl(Q)[-1]/1.6)); Q = rowno(Q, dl(Q)[-1]/m); q = np.interp(np.linspace(0, 1, len(Q)), np.linspace(0, 1, len(q)), q); B[i] = dict(zip('vt', rurka(Q, q+d, 14)), i=i, bar=bar, tr=None, **{'p': 3, 'lt': 1, **k})
     for i, (a, b), w in zip(('p-z-cz-srodscienna', 'p-z-cz-trzustkowa', 'p-z-cz-zadwunastnicza', 'p-z-cz-naddwunastnicza'), gr, ([-8, -4], [172, 8], [150, 14], [-72, 8])): mankiet(i, P0, r0, a, b, widok=w)
     mankiet('p-z-uchylek-vatera', P0, r0, 0., 6.4/L, .45, p=4, widok=[-10, -8]); a = l0/L; Q, q = tnij(P0, r0, .6/L, 8.5/L); Q = rowno(Q, dl(Q)[-1]/10); q = np.interp(np.linspace(0, 1, len(Q)), np.linspace(0, 1, len(q)), q); k = []      # zwieracz Oddiego: pierścienie coraz grubsze ku ujściu

@@ -1,1 +1,4 @@
 # POK-POPRAWKI-DOMKNIECIE – start 17:51 UTC
+- 17:54: sześć regionów przebudowanych (sprawdz: 0 uwag), rzad w nacz_brzuch spójny z nacz_ciecie, naczynia --siatki od nowa; miara: RAZEM: odcinki bez rodzica 0 | wolne końce dalej niż 2 mm 0 | różnych odcinków 0. Dalej: oglądanie arkuszy (podglad/dk*).
+- 18:03: obejrzane 40 brył (tel+pc, podglad/dkb) i 24 widoki naczyń (cache/nacz/lustro/podglad/DK) – dobre. Poprawione resztki: przewód żółciowy wspólny szedł PRZEZ opuszkę dwunastnicy → biegnie za nią i ponad brzegiem (wt_zolc.py WSP/WAT/PECH, granica nad-/zadwunastnicza 1078,5), uchyłek Vatera i część śródścienna w otwartej dwunastnicy (watroba.py), dziąsło za dolną ósemką bez dziury (us_usta.py niski_). Dalej: naczynia od nowa, obejrzeć te pozycje, plansze.
+- 18:05: resztki obejrzane – dobre, miara 0/0, sprawdz 0 uwag. Puszczone plansze: logi/dpl.log (kopia starych: cache/domk_kopia_plansze).
