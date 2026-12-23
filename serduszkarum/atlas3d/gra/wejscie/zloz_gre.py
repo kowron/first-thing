@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paczka gry na stronę Brzuszka: T3/wyjscie_pok/gra/ → brzuszek/gra/ (najwyżej 40 plików).
   wejscie.js, wejscie.css, ludzik.webp – maskotka w rogu atlasu i przejście (źródła: silnik/wejscie_gry.*, gra/wejscie/)
-  gra.js                              – cała gra (gra/podglad/calosc.out.js; z --buduj najpierw node gra/narzedzia/buduj_calosc.mjs)
+  gra.js                              – cała gra (gra/podglad/gra.out.js; z --buduj najpierw node gra/narzedzia/buduj_gre.mjs)
   preparaty/*.webp                    – zdjęcia do kart
 python3 gra/wejscie/zloz_gre.py [--buduj] [--gra PLIK.js]; woła je też silnik/zloz_pok.py --gra"""
 import os, re, shutil, subprocess, sys
@@ -20,7 +20,7 @@ def zloz(rap, arg=()):
     j = czyt(T3+'/silnik/wejscie_gry.js'); zn = '/*OSIE*/[]'
     if j.count(zn) != 1: raise SystemExit('BŁĄD: brak znacznika '+zn)
     open(N+'/wejscie.js', 'w', encoding='utf8').write(mniej(j.replace(zn, czyt(D+'/osie.json')), 'js')); open(N+'/wejscie.css', 'w', encoding='utf8').write(mniej(czyt(T3+'/silnik/wejscie_gry.css'), 'css')); shutil.copyfile(D+'/ludzik.webp', N+'/ludzik.webp')
-    g = arg[arg.index('--gra')+1] if '--gra' in arg and arg.index('--gra')+1 < len(arg) and arg[arg.index('--gra')+1].endswith('.js') else next((f for f in (G+'/podglad/calosc.out.js', G+'/podglad/gra.out.js') if os.path.exists(f)), G+'/podglad/calosc.out.js')
+    g = arg[arg.index('--gra')+1] if '--gra' in arg and arg.index('--gra')+1 < len(arg) and arg[arg.index('--gra')+1].endswith('.js') else max((f for f in (G+'/podglad/gra.out.js', G+'/podglad/calosc.out.js') if os.path.exists(f)), key=os.path.getmtime, default=G+'/podglad/gra.out.js')
     if not os.path.exists(g): raise SystemExit('BŁĄD: brak '+g+' (node gra/narzedzia/buduj_gre.mjs)')
     shutil.copyfile(g, N+'/gra.js'); r = subprocess.run(['node', '--check', N+'/gra.js'], capture_output=True, text=True)
     if r.returncode or 'window.GRA=' not in czyt(N+'/gra.js'): raise SystemExit('BŁĄD: '+g+' jest niepełny (ktoś go właśnie buduje?) – spróbuj jeszcze raz')

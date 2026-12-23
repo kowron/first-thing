@@ -172,3 +172,4 @@ Ludzik jak w Google Maps zrzucany na układ pokarmowy („Połącz anatomię z h
 - W grze zawsze jesteśmy otoczeni narządem z każdej strony; żadnych przekrojów. Da się przegrać i wraca się do punktu zapisu; każde zagrożenie wynika z Junqueiry. W ustawieniach „Spokojny spacer” bez przegrywania.
 - Najdłuższe roboty dla jednego agenta zaczynać najwcześniej; krótkie i podzielne wciskać w wolne miejsca.
 - Usuwanie plików z serwera: lista wyłącznie z automatycznego porównania (co jest na serwerze, a nie ma w nowej wersji), nigdy wypisywana z pamięci; po publikacji sprawdzić liczbę plików.
+- **Podpisy w atlasach 3D (użytkownik, 23.12):** na początku spokojnie, tylko główne nazwy; kolejne wyrastają przy przybliżaniu, bez klikania, w każdym układzie tak jak w tętnicach („na tętnicach jest to doskonale”). Test przed publikacją: czy samym przybliżaniem i obracaniem da się trafić na większość nazw.

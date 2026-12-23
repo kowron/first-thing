@@ -1,4 +1,4 @@
-"""watroba_silnik.py: podglad/watroba_gra_wzor.js (= gra2.js, SCALENIE, 23.12 16:06) + podmiany SWIAT-WATROBA → podglad/watroba_gra.js. KAŻDA podmiana = prośba do silnika."""
+"""watroba_silnik.py: podglad/watroba_gra_wzor.js (= gra.js, SCALENIE, 23.12 16:06) + podmiany SWIAT-WATROBA → podglad/watroba_gra.js. KAŻDA podmiana = prośba do silnika."""
 import os; D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/podglad/'; s = open(D+'watroba_gra_wzor.js').read()
 def z(a, b, co='', n=1):
     global s

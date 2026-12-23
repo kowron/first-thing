@@ -40,13 +40,19 @@ def droga_osi(u, ch):
             if not e.get('od'): break
             e = E[e['od'][0]]; W.add(e['i'])
     return W
+def odkryj(rap):
+    """co widać z zewnątrz i w jakiej kolejności to podpisywać przy przybliżaniu (silnik/odkryj.mjs, ok. 40 s; liczone od nowa tylko po zmianie geometrii albo drzewa)"""
+    f = T3+'/pok/odkryj.json'; zr = [T3+'/dane3d_pok.json', T3+'/mapa_pok.json', TU+'/odkryj.mjs']
+    if not os.path.exists(f) or any(os.path.getmtime(z) > os.path.getmtime(f) for z in zr):
+        r = subprocess.run(['node', TU+'/odkryj.mjs', 'p'], capture_output=True, text=True); rap.append('odkrywanie: '+(r.stdout.strip().splitlines() or ['?'])[-1][:200] if not r.returncode else 'UWAGA – błąd odkryj.mjs: '+r.stderr[-300:])
+    return json.loads(czyt(f)) if os.path.exists(f) else None
 def zbuduj(rap):
     global AT; cel = AT       # składane obok i podmieniane na końcu: przerwanie w połowie nie zostawia pustego atlasu
     if '--bez-sklejania' not in sys.argv or not os.path.exists(T3+'/dane3d_pok.json'):
         r = subprocess.run([sys.executable, T3+'/lib/pok.py', 'sklej'], capture_output=True, text=True, env=dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1'))
         if r.returncode: raise SystemExit('BŁĄD lib/pok.py sklej: '+r.stderr[-900:])
         uw = [l for l in r.stdout.splitlines() if l.startswith('UWAGA')]; rap.append(r.stdout.splitlines()[0]); rap += uw[:8]
-    d = json.loads(czyt(T3+'/dane3d_pok.json')); m = json.loads(czyt(T3+'/mapa_pok.json')); un = d.pop('nacz', {}); EN = slownik_en(); en = {}
+    d = json.loads(czyt(T3+'/dane3d_pok.json')); d['odk'] = odkryj(rap); m = json.loads(czyt(T3+'/mapa_pok.json')); un = d.pop('nacz', {}); EN = slownik_en(); en = {}
     dod = {}; f = T3+'/pok/naczynia.json'; N = json.loads(czyt(f)) if os.path.exists(f) else {}
     for i, q in (N.get('nacz') or {}).items():       # gałązki dorysowane (naczynia.json: nacz → {narząd: {t: […], z: […]}}): świecą razem z naczyniami narządu, ale nie wydłużają spisu na karcie
         if i in un: [un[i].__setitem__(u+'d', q[u]) for u in 'tz' if q.get(u)]

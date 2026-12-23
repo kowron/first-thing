@@ -11,7 +11,7 @@ const TYPY = `q.k=vec3(1.,.66,.50); q.j=vec3(.46,.20,.56); q.z=vec3(1.,.90,.70);
 export function materialZolci(o = {}) {
   return materialSciany({ ...o, kafel: 'dolki', skala: .17, sila: .34, dziury: true, zmienne: { tKom: { value: kafle.komorki() }, uBrz: { value: V(1, .7, .5) }, uKaf: { value: 18 }, uDal: { value: new THREE.Vector4(1, .6, .4, 0) }, uKon: { value: new THREE.Vector2(1e6, 1e6) }, uPor: { value: 0 }, ...(o.zmienne || {}) }, funkcje: GLSL_KOM(TYPY) + 'uniform float uPor;', tresc: `
  float zl=vMix.a, ln=vMix.r*14., wid=smoothstep(2.4,4.6,exp2(8.6-ln)); // im mniej komórek na obwodzie, tym są większe
- float gz=mix(1.,smoothstep(.10,.55,t.b),smoothstep(16.,5.,odl)*(1.-wid)*(1.-zl*.6)); vec3 zlo=vec3(.96,.62,.10); alb*=.84+.30*r.r; alb=mix(alb*vec3(.80,.48,.42),alb*1.06,gz); alb=mix(alb,alb*vec3(1.05,1.02,.92),smoothstep(.45,.75,r2.g)*.35); alb=mix(alb,alb*vec3(.98,.55,.50),r2.b*.38*(1.-zl)*(1.-wid)); mokro*=1.1; prze*=.9;
+ float gz=mix(1.,smoothstep(.10,.55,t.b),smoothstep(16.,5.,odl)*(1.-wid)*(1.-zl*.6)); vec3 zlo=vec3(.96,.62,.10); alb*=.84+.30*r.r; alb=mix(alb*vec3(.80,.48,.42),alb*1.06,gz); alb=mix(alb,alb*vec3(1.05,1.02,.92),smoothstep(.45,.75,r2.g)*.35); alb=mix(alb,alb*vec3(.98,.55,.50),r2.b*.38*(1.-zl)*(1.-wid)); mokro*=1.05; prze*=.9; Nw=normalize(mix(Nw,normalize(vN),.75));
  // drobna mozaika nabłonka już z daleka
  { float ln2=max(ln,5.2); float j=floor(ln2-3.32), n0=10.*exp2(j), f=smoothstep(.55,.95,fract(ln2-3.32)); vec3 a1=alb,N1=N,W1=Nw; float o1=ao,m1=mokro,p1=prze,s1=0.; float ws=smoothstep(8.4,6.0,ln2);
   if(ws>.01){ float sk=n0*1.8/uObw; komorki(vUv.xy*sk,vUv.z,-999.,V,T,B,N1,W1,a1,o1,m1,p1,s1); if(f>.01&&f<.99){ vec3 a2=alb,N2=N,W2=Nw; float o2=ao,m2=mokro,p2=prze,s2=0.; komorki(vUv.xy*sk*2.,vUv.z,-999.,V,T,B,N2,W2,a2,o2,m2,p2,s2); a1=mix(a1,a2,f); N1=normalize(mix(N1,N2,f)); W1=normalize(mix(W1,W2,f)); o1=mix(o1,o2,f); m1=mix(m1,m2,f); p1=mix(p1,p2,f); s1=mix(s1,s2,f); }
@@ -23,8 +23,10 @@ export function materialZolci(o = {}) {
 export const ileKom = (R, um, sr = 10) => cl(log2(max(10, TAU * R * um / sr)) / 14);
 /** duży świat (z ciag.js) o własnej skali i położeniu we wspólnych milimetrach: korzen = {poz [mm], q, skala [mm na jednostkę]} */
 export function skalowany(sw, poz, q, skala) {
-  const K = sw.korzen; dwustronny(sw); K.poz.copy(poz); K.q.copy(q); K.skala = skala; const iq = q.clone().invert(), r0 = sw.rysuj, p = V(), k = V(); sw.rysuj = e => r0({ ...e, poz: p.copy(e.poz).sub(K.poz).applyQuaternion(iq).divideScalar(K.skala), kw: e.kw / K.skala, kam: k.copy(e.kam).applyQuaternion(iq) }); return sw;
+  const K = sw.korzen; dwustronny(sw); K.poz.copy(poz); K.q.copy(q); K.skala = skala; const r0 = sw.rysuj, p = V(), k = V(); K.iq = q.clone().invert(); sw.rysuj = e => r0({ ...e, poz: p.copy(e.poz).sub(K.poz).applyQuaternion(K.iq).divideScalar(K.skala), kw: e.kw / K.skala, kam: k.copy(e.kam).applyQuaternion(K.iq) }); return sw;
 }
+/** po zmianie korzen.q */
+export const skalowanyOdswiez = sw => { sw.korzen.iq = sw.korzen.q.clone().invert(); return sw };
 export const doMm = (sw, p) => p.clone().applyQuaternion(sw.korzen.q).multiplyScalar(sw.korzen.skala).add(sw.korzen.poz);
 /** obrót, który osadza początek/koniec świata B (miejsce sB) na kierunku i górze z miejsca sA świata A: styk bez załamania */
 export function osadz(A, sA, B, sB) { const f = (ru, s) => new THREE.Matrix4().makeBasis(ru.v3(ru.B, s), ru.v3(ru.U, s), ru.v3(ru.T, s).negate()), qa = new THREE.Quaternion().setFromRotationMatrix(f(A.ru, sA)).premultiply(A.korzen.q), qb = new THREE.Quaternion().setFromRotationMatrix(f(B, sB)); return qa.multiply(qb.invert()) }

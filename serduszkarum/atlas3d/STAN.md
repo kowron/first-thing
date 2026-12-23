@@ -50,3 +50,6 @@
 - 17:20: paczka z kodem atlasu krwionośnego dla kolegi użytkownika: S/dla_kolegi/atlas-krwionosny-kod.zip (źródła + działająca strona, bez plansz i bez naszych notatek roboczych).
 - **17:25 SKARGA UŻYTKOWNIKA: „w atlasie pokarmowym nic prawie nie ma, ze 40 nazw”.** Zmierzone: okolica „Żołądek” = 1 podpis, przybliżanie nic nie dodaje; części dopiero po kliknięciu. Uruchomione ODKRYWANIE (wf_pok5.js, Opus generał), etapy A i B; po wpisie „ETAP A GOTOWY DO PUBLIKACJI” w dziennik/POK-ODKRYWANIE.md: skladaj_pok.sh repo → testy → publikacja. Pomiar: `node S/work/brz/ile.js pc|tab|tel Żołądek,Usta`.
 - 17:24: WYZWANIA gotowe (gra/podglad/wyzwania_*.jpg). SCALENIE pracuje w gra/gra2.js. Pracują: SCALENIE, WEJSCIE, SWIAT-WATROBA, ODKRYWANIE, PRZEGLAD ×2.
+- 17:32: film użytkownika z telefonu: kamera drga wśród kosmków (nie brak mocy); gra ma być POZIOMA; nie wysyłać nowej próbnej. Przekazane SCALENIE i WEJSCIE w USTALENIA.md.
+- 17:32: poprawka użytkownika do ODKRYWANIE: nie wszystko od razu, tylko przy przybliżaniu, wzór = tętnice (USTALENIA + dziennik).
+- 17:33: utworzony STOP_NOWYCH (skasować przed następnym etapem).

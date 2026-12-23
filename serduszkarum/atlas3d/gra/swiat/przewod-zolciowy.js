@@ -7,7 +7,7 @@ export function sciana(s, th, i, k, m, w, um = 1000, zl = .75) { const g = cl(.4
 export const faldyPodluzne = (s, th, w, f, n = 9) => { const a = th * n / TAU, r = w.r; return r * f * (.5 + .5 * cos(a * TAU + 1.1 * szum(s / (r * 3.2), th * 6 / TAU, 6) * 2.4)) ** 1.6 * (1 + .5 * szum(s / (r * 2.1) + 5, th * 5 / TAU, 5)) + r * .035 * szum(s / (r * .55), th * 14 / TAU, 14) };
 /** wał wokół ujścia bocznej odnogi, żeby otwór miał miękki brzeg */
 export const wal = (s, th, w, o) => { if (!o) return 0; const d = hypot(s - o.s, kr(th, o.th) * w.r); return o.r * .30 * exp(-(((d - o.r * 1.32) / (o.r * .34)) ** 2)) };
-export const nastrojZolci = { uMgla: '#eaa066', uGlow: '#ffdfae', uGest: .036, uNieboG: '#ffe0b8', uNieboD: '#a44a34', uKolKlucz: '#fff2d0', uKolLat: '#ffdc9c', uWodaK: '#e8b02c' };
+export const nastrojZolci = { uMgla: '#e49862', uGlow: '#dca478', uGest: .036, uNieboG: '#ffe0b8', uNieboD: '#a44a34', uKolKlucz: '#fff2d0', uKolLat: '#ffdc9c', uWodaK: '#e8b02c' };
 const kraina = {
   id: 'przewod-zolciowy', n: 'Przewód żółciowy wspólny', miara: () => MIARA, gest: .42, ln: 72, margines: .5, szew: 2, nastroj: nastrojZolci,
   relief: (s, th, w) => faldyPodluzne(s, th, w, lerp(.07, .17, gl(.45, 1, w.u))) + wal(s, th, w, w.pech) + wal(s, th, w, w.trz), barwa: (s, th, i, k, m, w) => { sciana(s, th, i, k, m, w); for (const o of [w.pech, w.trz]) if (o) { const d = hypot(s - o.s, kr(th, o.th) * w.r), t = gl(o.r * 2.1, o.r * 1.0, d); mieszaj(k, k, C.dno, t * .55); m[1] *= 1 - .45 * t } },

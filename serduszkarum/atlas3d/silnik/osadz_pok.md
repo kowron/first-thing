@@ -22,3 +22,13 @@
 - **W panelu:** przycisk „Plansze” w pasku, „Plansza” na karcie narządu, naczynia i przy unaczynieniu (`planszeU`, `planszeZ` w `osadzenie_pok_opcje.js`); „Pokaż na człowieku” wraca do modelu w tym samym kadrze, dla naczynia przełącza na Tętnice albo Żyły. Przeglądarka bez WebGL otwiera atlas od razu na planszach.
 - **Komponowanie:** `bash cache/pp/snap.sh; bash cache/pp/ciemnia.sh`, potem `curl "localhost:8794/?u=3a,3b&m=noc&s=.6&o=/plik.png"`; po zmianie `kamera_odd.js` uruchomić ciemnię jeszcze raz; `bash cache/pp/ciemnia.sh stop`.
 - **Testy:** `node silnik/plansze_src/testy_plansz.js --uklad p` (z `--pak`: obrazy z paczek w `wyjscie_pok`).
+
+## Wejście do gry (ludzik „Połącz anatomię z histologią”) – osobny krok, DOMYŚLNIE WYŁĄCZONY
+- **Włączyć:** `Z_GRA=1 bash T3/silnik/wstaw_pok_do_B.sh` (`Z_GRA=buduj` = najpierw zbuduj grę). Bez tego atlas jest taki jak dotąd: bez maskotki, bez przycisku „Wejdź do środka” i bez katalogu `gra/`. **Wyłączyć po publikacji:** ten sam skrypt bez `Z_GRA` i usunąć z serwera `brzuszek/gra/**`.
+- **Kolejność:** `wstaw3d_do_R.sh` (nowy app3d.js i atlas3d.js mają krótkie uchwyty `// [gra]`) → `Z_GRA=1 … wstaw_pok_do_B.sh` → `build_hub.py` (łatka kopiuje `brzuszek/site/gra`, gdy istnieje) → publikacja.
+- **Pliki na stronie, `brzuszek/gra/` (13, najwyżej 40):** `wejscie.js` (31 KB), `wejscie.css`, `ludzik.webp` (190 KB) – z otwarciem atlasu; `gra.js` (3 MB, ok. 1 MB po spakowaniu) i `preparaty/*.webp` – dopiero po złapaniu maskotki. Składa je `gra/wejscie/zloz_gre.py`.
+- **Źródła:** `silnik/wejscie_gry.js|.css` (wszystko: przycisk, przeciąganie, wybór, spadek, tunel, powrót), `gra/wejscie/ludzik.mjs` (klatki z prawdziwej maskotki 3D; po zmianie maskotki puścić), `gra/wejscie/osie.py` (osie przewodu z `gra/tory`; po zmianie torów puścić).
+- **Uchwyty `// [gra]`:** `app3d.js` (opcja `gra`, obiekt `graU`), `atlas3d_src/pok.js` (`graTryb`, `kryciaGra`, `graSen`), `main.js` (3 krótkie warunki), `osadzenie_pok.js` (znacznik `/*GRA*/0`). Bez opcji `gra` (Serduszkarum) żaden nie działa.
+- **Gra:** `window.GRA.otworz(el, {...window.DANE, start:{tor, s, mm}, na:{wyjdz}})`; pierwszy spacer zawsze z jamy ustnej. Atlas w tym czasie śpi (`graSen`: bez rysowania, bufory obrazu 2×2), po wyjściu wraca od razu; gdy karta graficzna zgubiła kontekst, atlas otwiera się od nowa na tym samym narządzie.
+- **Zapis w przeglądarce:** `brzuszek:gra:wejscie` = {od: pierwszy raz widziana, uz: ile skoków, byl: 1 po pierwszym spacerze}. Zachęta (3 krótkie pomachania na otwarcie, jasny podpis) tylko przez 6 dni i do pierwszego skoku.
+- **Próba:** `bash gra/wejscie/strona.sh [szybko]` → `T3/proba_gra`; `node gra/wejscie/zrzut.js tel|tab|pc gra/wejscie/sceny/testy.txt` (testy), `…/b.txt` (5 wejść i wyjść, pamięć).

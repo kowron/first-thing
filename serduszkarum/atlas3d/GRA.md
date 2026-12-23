@@ -75,3 +75,8 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - Ma być słodko i śmiesznie, nigdy strasznie ani krwawo (bąbelek, „hop” i z powrotem). Ucieczka: ostrzeżenie widać i słychać wcześniej, zawsze jest droga ucieczki, trudność średnia.
 - W ustawieniach „Spokojny spacer” (bez przegrywania) dla tych, którzy chcą się tylko uczyć; domyślnie zagrożenia włączone.
 - WASD + swobodna mysz (chwytanie kursora) na komputerze: potwierdzone użytkownikowi 23.12, 17:10; prośba do SCALENIE w USTALENIA.md.
+
+## ZGŁOSZENIA Z PRAWDZIWEGO TELEFONU (użytkownik, 23.12, 17:26; film z Samsunga)
+- „Na początku schowałem się pod kosmki i zaczęło lagować wszystko.” Zmierzone na filmie (30 kl./s, 16,7 s): telefon rysuje płynnie co najmniej 30 klatek na sekundę, w pierwszych 6 s nie ma prawie żadnej powtórzonej klatki. „Lag” to DRGAJĄCA KAMERA: w 1. sekundzie obraz powtarza się co 3 klatki (przeskakuje między trzema położeniami), dalej co kilka klatek skacze z daleka tuż za maskotkę; wielkie płaskie boki kosmka zasłaniają cały ekran. Miejsce: ślepy koniec wzorca, zgięcie dolne dwunastnicy, maskotka wśród kosmków przy ścianie.
+- **Gra ma być na POZIOMY ekran, nie pionowy** („lepiej jak będzie na poziomy ekran”).
+- **Nie wysyłać na razie nowej gry próbnej** (jego słowa) – strona próbna zostaje, jak jest, dopóki sam nie poprosi albo wersja 1 nie będzie gotowa.

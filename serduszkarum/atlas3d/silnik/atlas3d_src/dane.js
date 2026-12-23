@@ -65,11 +65,12 @@ export function przygotuj(dane, drzewo, tylko) {
     e.b = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2, Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 + e.r[0]];
   }
   if (dane.b) { const wym = new Set(dane.wym || []), DROBNE = /^(linia|linia-or|brzeg|kat|otwor|bruzda|obszar|warstwa|powierzchnia|czesc|naczynia|tetnica|zyla|nerw|gruczoly)$/; for (const e of E) { const d = D[e.id] || {}; let g = 0; for (let i = d.od; i && D[i] && g < 9; i = D[i].od) g++; e.wag = (wym.has(e.id) ? 14 : 0) + [0, 12, 8, 3, 0][e.p] - (DROBNE.test(d.typ) ? 8 : 0) - (e.lt ? 5 : 0) - Math.max(0, g - 3) * 2; } }       // układ oddechowy: co podpisać najpierw – pozycje z wymienianki, duże bryły, potem części i brzegi
+  if (dane.odk) for (const e of E) e.odw = dane.odk.w[e.id] || 0;       // ważność części odkrywanych przy przybliżaniu (odkryj.js)
   const poId = new Map(); for (const e of E) { if (!poId.has(e.id)) poId.set(e.id, []); poId.get(e.id).push(e.nr); }
   // krążenie wrotne: ż. wrotna → jej gałęzie → wątroba → żż. wątrobowe → ż. główna dolna; odległości od serca liczone przez wątrobę
   const naj = id => (poId.get(id) || []).reduce((a, n) => (a < 0 || E[n].dl > E[a].dl ? n : a), -1), wr = (poId.get('z-wrotna') || []).find(n => !E[n].cz), wa = naj('z-watrobowe'); let wrotny = null;
   if (wr != null && wa >= 0) { const g = naj('z-wrotna--g-prawa'), g2 = naj('z-wrotna--g-lewa'); wrotny = { wrotna: wr, zyla: wa, gal: [g, g2].filter(n => n >= 0), miazsz: 46 }; const X = E[wa].d0 + E[wa].dl + wrotny.miazsz, d = X + (g >= 0 ? E[g].dl : 0) - E[wr].d0; wrotny.srodek = E[wa].d0 + E[wa].dl + wrotny.miazsz / 2; for (const e of E) if (e.kol === 2) e.d0 += d; }
-  return { E, D, poId, kolej, wrotny, odd: !!(dane.b || dane.pk), sceny: dane.sc || {}, paczki: dane.paczki || [], dz: drzewoDz(D), nacz: dane.nacz || null, glowne: new Map([...GLOWNE_P.map((id, i) => [id, 46 - i]), ...GLOWNE_O.map((id, i) => [id, 46 - i]), ...GLOWNE.map((id, i) => [id, 46 - i]), ...GLOWNE_Z.map((id, i) => [id, 46 - i])]) };
+  return { E, D, poId, kolej, wrotny, odd: !!(dane.b || dane.pk), sceny: dane.sc || {}, paczki: dane.paczki || [], dz: drzewoDz(D), nacz: dane.nacz || null, odk: dane.odk || null, glowne: new Map([...GLOWNE_P.map((id, i) => [id, 46 - i]), ...GLOWNE_O.map((id, i) => [id, 46 - i]), ...GLOWNE.map((id, i) => [id, 46 - i]), ...GLOWNE_Z.map((id, i) => [id, 46 - i])]) };
 }
 const drzewoDz = D => { const m = new Map(); for (const i in D) { const o = D[i].od; if (o) { if (!m.has(o)) m.set(o, []); m.get(o).push(i); } } return m; };
 /** układ oddechowy: numery najbliższych potomków (id), którzy mają własny kształt; bezLat = bez łatek leżących na większej bryle */
