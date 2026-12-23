@@ -182,7 +182,7 @@ function Atlas3App(o) {
 
   // ================================================================ układ strony: komputer (dwie karty), tablet i telefon (arkusz), telefon poziomo (karta z boku)
   function uklStrony(cicho) {
-    const W = root.clientWidth, H = root.clientHeight, byl = uk; uk = W >= 900 && H >= 540 ? 'pc' : W >= 640 && H < 540 ? 'poz' : W >= 640 ? 'tab' : 'tel'; root.dataset.u = uk; root.classList.toggle('pelny', W >= 1425); root.classList.toggle('szer', W >= 1330); root.classList.toggle('ciasno', W < 1180); root.classList.toggle('niski', H < 830);
+    const W = root.clientWidth, H = root.clientHeight, byl = uk; uk = W >= 900 && H >= 540 ? 'pc' : W >= 640 && H < 540 ? 'poz' : W >= 640 ? 'tab' : 'tel'; root.dataset.u = uk; root.classList.toggle('pelny', W >= 1425); root.classList.toggle('szer', W >= 1330); root.classList.toggle('ciasno', W < (POK ? 1300 : 1180)); root.classList.toggle('niski', H < 830);
     if (byl !== uk) {
       const {lewa, prawa, uch, tyt, ster, opi, zak, sg, sl, akc, tr, un, chl} = C; for (const e of [uch, zak, tr]) e.remove(); tr.textContent = '';
       if (uk === 'pc') { prawa.append(tyt, un, ster, opi, chl, sg, akc); lewa.append(sl); } else { tr.append(sg, sl, opi); if (uk === 'poz') { opi.prepend(ster); prawa.append(tyt, un, zak, tr); } else prawa.append(uch, tyt, un, ster, zak, tr); opi.after(chl, akc); }
