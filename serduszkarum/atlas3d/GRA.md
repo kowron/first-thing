@@ -137,3 +137,15 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Wyspa trzustkowa i naczynie wyspy (rozdz. 20; na s. 356 książka sama odsyła): zejście ZAMKNĄĆ, karty k-20-* usunąć.** Zostaje to, co mówią s. 334 i 356–357, w karcie o trzustce. Pliki światów zachować (mogą się przydać przy innych rozdziałach).
 - Grudka chłonna / kępki Peyera i komórki M ZOSTAJĄ, ale tylko z treścią s. 316, 335–336, 340, 342–343.
 - W kartach ślinianek i trzustki są strony z innych rozdziałów (83–102, 112, 198–199, 206, 260, 287–289, 301–302, 415): te zdania usunąć.
+
+## UMOWA NA WIECZÓR (użytkownik, 22:30)
+„Masz być gotowy na godzinę równo 23 z jakąś nową aktualizacją, powiedzieć mi, co tam jest, i ja to sprawdzę. Potem pójdę spać. Jak pójdę spać, zajmiesz się większymi robótkami, aczkolwiek nie będziesz żadnych super nowych robótek zaczynał do momentu, aż ja nie przetestuję gry. Możliwe, że nie wykorzystasz całego limitu. Puścisz paru agentów, którzy zrobią duże, ok. 2-godzinne roboty, które są potrzebne tej grze i co do których na pewno jesteś pewny, że są do poprawienia.”
+- 23:00 = budowa do próby z opisem. Noc: tylko to, co już ustalone (treść z rozdz. 15 i 16, pytania i tryb nauki, dokończenie kamery, fizyki, gardła i podpisów). Żadnych nowych pomysłów ani nowych krain bez jego próby i zgody.
+
+## NOC 23:40–4:40: WIĘCEJ ŚWIATA POD MATERIAŁ (użytkownik, 22:40)
+„Materiału jest mnóstwo, to ma być parugodzinna rozgrywka, więc na pewno trochę świata, tak ze 40–150%, trzeba będzie dorobić. Będziesz miał co robić w nocy: projektować więcej świata pod nowe merytoryczne wymagania. Natomiast nie możesz obecnego świata usuwać, żeby mi kredytów nie marnować.”
+- To zgoda na nowe miejsca (zmienia zapis z „UMOWA NA WIECZÓR”): +40–150% świata, WYŁĄCZNIE pod treść rozdz. 15 i 16.
+- Nic z istniejącego świata nie kasujemy. Krypta migdałka i wyspa trzustkowa (rozdz. 14 i 20): pliki zostają; ich wnętrza przerobić na miejsca z rozdz. 15/16, jeśli kształt się nadaje, a do tego czasu tylko bez kuleczek i wejścia.
+- Kolejność: najpierw projekt z listy materiału (gdzie jest za gęsto, czego nie ma gdzie pokazać), potem budowa, potem scalenie.
+- **ILE MATERIAŁU (22:43, ważniejsze od wcześniejszego „pokryć całość”):** „Musisz dostosować świat pod ilość materiału, żeby gra nie polegała tylko na czytaniu, ale też graniu. Nie chodzi o to, żeby przeczytać cały podręcznik: wstępy do akapitów pomijać, niektóre fakty też, nie może się pojawić wszystko, tylko 70–80%, bo inaczej będzie przeładowanie, nawet z nowym światem.” → 70–80% faktów z rozdz. 15 i 16; mniej więcej połowa czasu to granie, połowa czytanie i pytania.
+- **DOPRECYZOWANIE (22:46, obowiązuje):** „80% materiału to i tak zdecydowana większość. Nie pomijaj drobiazgów: to, co przedstawiasz, przedstawiaj bardzo szczegółowo, a po prostu niech będą rzeczy, których w ogóle nie przedstawisz. 20% informacji o każdym narządzie wyrzucasz, a 80% robisz na maksa, żeby nie było przeładowania, ale jednocześnie się większości nauczyć.” → przy KAŻDYM narządzie ok. 20% TEMATÓW wypada w całości (najmniej ważne na kolokwium), a pozostałe 80% jest opisane w pełnych szczegółach.

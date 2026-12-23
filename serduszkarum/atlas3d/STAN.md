@@ -97,3 +97,10 @@
 - 22:32: próba 6 (k4, sha1 4139a79c: fizyka F1 + karta kwadratowa) na prywatnej stronie. Atlas: poprawka „wstecz o jeden poziom” (app3d.js/css) złożona w out, przed publikacją czeka na testy.
 - 22:29: wf_gra19.js przerobione pod kolokwium A–F (wskazówki od agenta „Szkiełka”), dochodzi FISZKI (porównanie pokrycia).
 - 22:32: do nocy: zamknąć kryptę migdałka i wyspę trzustkową (rozdz. 14 i 20), GRA.md.
+- 22:31: UMOWA: 23:00 budowa k5 do próby użytkownika; noc dopiero po jego próbie, tylko pewne roboty.
+- 22:47: **NOC: uruchomić wf_noc.js** (zamiast wf_gra19.js): projekt i budowa nowych miejsc (+40–100%), karty i pytania, tryb nauki, wpięcie. Zgoda użytkownika 22:40; nic istniejącego nie kasować.
+- 22:45: wf_noc.js: pokrycie 70–80%, wi 120–260 słów, rytm pół na pół.
+- 22:48: wf_noc.js: 80% tematów na maksa, 20% tematów przy każdym narządzie wyrzucone w całości; wi 160–380 słów.
+- 22:50: Ciałko 1798062624-d95d (296 plików): atlas – powrót z podwidoku do narządu, „‹ Wątroba”, krzyżyk zostawia rząd widoków.
+- 22:54: próba 7 (k5, sha1 f212414c) na prywatnej stronie: gardło, podpisy, fizyka F2.
+- 22:56: k5 sprawdzone (podpisy widać, gardło lepsze; mm 112 do poprawy). Czekam na uwagi użytkownika.

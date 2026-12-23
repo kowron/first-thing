@@ -93,8 +93,9 @@ if __name__ == '__main__':
         if zz > 1440: wy0 = max(R-e[0], 0)
         wy = wy0*float(sm(1417, 1440, zz)); A2d.append((R-wy+1.3, e[1], zz)); A2z.append((R-wy*.3+3.4, e[1]+.4, zz))
     print('łuk podniebienno-gardłowy: wystaje', round(wy0, 1), 'mm na 1440, 0 na 1417'); A2b = gmin(kapG(A2d, 1.3, .8), kapG(A2z, 2.6, .8), 1.4)
+    zc = 1421.2+7.*sm(-109.8, -103.6, Yg); GAR = gmin(GAR, smax(smax((zc-Zg)*.8, np.abs(X-7.4)-2.8, .9), np.abs(Yg+107.2)-3.4, .9), .9)          # przedni koniec fałdu nalewkowo-nagłośniowego opada łagodnie do nasady nagłośni (jest osobną bryłą), zamiast kończyć się uciętym guzem
     FP = []          # fałd gardłowo-nagłośniowy: niski wał od ściany bocznej do brzegu nagłośni (jej nasada prawie się nie rusza)
-    for u in np.linspace(0, 1, 9): x_f, z_f = 16.8-9.4*u, 1436.5-11.5*u**.8; yy_ = np.arange(-95., -115., -.1); q = pb(np.stack([yy_*0+x_f, yy_, yy_*0+z_f], 1)) < 0; y_p = yy_[np.nonzero(q)[0][-1]] if q.any() else -104.; FP.append((x_f, y_p+(-109.2-y_p)*float(sm(.62, 1, u))+.15, z_f))
+    for u in np.linspace(0, 1, 9): x_f, z_f = 16.8-9.6*u, 1436.5-14.5*u**.85; yy_ = np.arange(-95., -115., -.1); q = pb(np.stack([yy_*0+x_f, yy_, yy_*0+z_f], 1)) < 0; y_p = yy_[np.nonzero(q)[0][-1]] if q.any() else -104.; FP.append((x_f, y_p+(-109.2-y_p)*float(sm(.62, 1, u))+.15, z_f))
     print('fałd gardłowo-nagłośniowy', np.round(FP, 1).tolist()); FPb = kapG(FP, [1.2, 1.35, 1.45, 1.45, 1.4, 1.35, 1.25, 1.15, 1.0], .8)
     PELt = np.minimum(tJ, sP)+.7*np.clip(1436-Zg, 0, 40); PELt = np.minimum(PELt, bK); GAR = smax(GAR, -PELt, .7); GAR = smax(GAR, -gmin(A2b, FPb, .5), 1.4); L = gmin(SAL, GAR, 1.2); L = np.where(Yg < -200, 9., L); L = gf(L, .75)
     from skimage.measure import label as lab_; tk = lab_(L >= 0); ile_ = np.bincount(tk.ravel()); wys = (tk > 0) & (tk != 1+np.argmax(ile_[1:])); print('oderwane kawałki tkanki usunięte:', int((ile_[1:] > 0).sum()-1), int(wys.sum()), 'wokseli'); L = np.where(wys, -.4, L); tik('gardło')

@@ -9,3 +9,5 @@
 - 21:13 mikroświaty i narządy wersji 2 mają podpisy (warstwy i komórki z tej samej kraty co cieniowanie); trwają próby 6×4 wszędzie. Dalej: tablet, koszt, stukanie, przełącznik, przekazanie.
 - **[składający, 22:28]** Priorytet: gardło. Wystająca czerwona belka po obu stronach (najpewniej łuk podniebienno-gardłowy) musi mieć podpis; daj moduł do wpięcia jak najszybciej, nawet zanim skończysz wszystkie mikroświaty.
 - 21:25 kopia zrównana z bieżącym gra/ (fizyka F1, karty); ostatnie próby: gardło, mikroświaty, tablet, wersja 2.
+- 21:31 stukanie, przełącznik, język i obrót o 90° sprawdzone; trwa pełny przebieg 6×4 (telefon, tablet).
+- **[składający, 22:31] TERMIN 21:47 UTC (22:47):** oddaj moduł podpisów do wpięcia (pliki w gra/, opis kilku linii w gra.js w dzienniku GRA-PO-TABLECIE.md) z krainami, które są gotowe: jama ustna, gardło, przełyk, żołądek, dwunastnica, jelita. Reszta po próbie użytkownika o 23:00.

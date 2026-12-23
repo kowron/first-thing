@@ -18,7 +18,7 @@ export function jezyk(v) {
 }
 
 const mniejRuchu = () => { try { return matchMedia('(prefers-reduced-motion:reduce)').matches } catch { return false } };
-export const DOMYSLNE = () => ({ czulosc: 1, odwrocX: false, odwrocY: false, jakosc: 'sama', spokoj: mniejRuchu(), litery: 1, podpowiedzi: true });
+export const DOMYSLNE = () => ({ czulosc: 1, odwrocX: false, odwrocY: false, jakosc: 'sama', spokoj: mniejRuchu(), litery: 1, podpowiedzi: true, podpisy: true });
 export function ustawienia() { const d = DOMYSLNE(), u = czytaj('ust', d); for (const k in d) if (typeof u[k] != typeof d[k]) u[k] = d[k]; u.czulosc = Math.min(2, Math.max(.4, u.czulosc)); u.litery = [1, 1.15, 1.3].includes(u.litery) ? u.litery : 1; return u }
 
 // odkryte miejsca: {id: czas}. nowe: ile odkryto od ostatniego zajrzenia do dziennika
