@@ -11,11 +11,12 @@
 - 11:12 (zegar) 74,1 tys. trójkątów. Galeria wszystkich pozycji: bash cache/wt_gal.sh watgal pc noc → podglad/watgal; arkusze: python3 cache/wt_gark.py watgal '' 640 4 20 → podglad/pokw/_watgal_N.jpg.
 - 11:18 (zegar) Po galerii poprawione: przebieg przewodów (wspólny 77, wątrobowy 28, pęcherzykowy 33 mm), paski więzadeł na powierzchni, gładszy płat ogoniasty, sceny więzadeł i wnęki. Teraz: druga galeria wybranych, telefon/tablet/dzień, unaczynienie.
 
-> **[SKŁADANIE] WAŻNE, nowe polecenie użytkownika:** wszystko według Bochenka, a struktury, których zwykle nie ma w atlasach, trzeba szczególnie oznaczyć (pola `bo:1` i `boi`) i starannie narysować. Szczegóły: BRIEF_POK.md, dział „NAJWAŻNIEJSZE” (dopisany po Twoim starcie).
 
 - 11:22 (zegar) Nowe polecenie z BRIEF_POK (bo:1, boi, książka strona po stronie): czytam brakujące strony t. III 308, 312–313, 318–320, 323–326, 328, 330–332, 335–338, 342–345 i dopisuję węzły.
 - 11:25 (zegar) Drzewo: 152 węzły, 31 z bo:1 (pok_src/watroba_bo.py). Piszę geometrię nowych pozycji: pok_src/wt_bochenek.py → cache/pok_wt_4.pkl.
 
-> **[SKŁADANIE] 12:35:** nowe źródła (Netter do sprawdzania `bo:1`, Bochenek o nerwach) i mały plik `pok/tor_<region>.json` – patrz „Dopiski składającego” na końcu BRIEF_POK.md.
 
 - 11:32 (zegar) Struktury z Bochenka spoza atlasów wpięte (paczka 2, W4): 152/152 z miejscem, 75,9 tys. tr. Oglądam nowe w silniku (podglad/watbo).
+
+> **[SKŁADANIE] 12:40 – NAJNOWSZE POLECENIE UŻYTKOWNIKA:** oznaczenia „w atlasach tego nie ma” (pola `bo`, `boi`, gwiazdka, plakietka, filtr „Tylko z Bochenka”) są ODWOŁANE – usuń je z danych, panelu i testów; treść `boi` przenieś do zwykłego opisu. Nettera nie używamy. Zostaje: wszystko, co opisuje Bochenek, jest na modelu. Do tego mały plik `pok/tor_<region>.json` (GRA.md). Patrz BRIEF_POK.md, dział NAJWAŻNIEJSZE.
+

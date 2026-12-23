@@ -7,10 +7,11 @@
 - 11:08 OSADZENIE W BRZUSZKU DZIAŁA na próbnej stronie (`python3 silnik/zloz_pok.py --strona` → `proba_brz/brzuszek/index.html`; test `node cache/sp/strona.js str pc`): zakładka „Atlas”, 148 przycisków „W atlasie” (mapa: `silnik/notatki_pok.py`, po nazwach), otwarcie od razu z tętnicami (`p-zoladek@t`), przestrzeń zapisu `brzuszek:atlas:*`. Łatki repozytorium: `silnik/latki_brz.py` (build_site.py, template.html, build_hub.py).
 - Dalej: plansze w paczkach (limit plików), testy_pok.js, regresja Serduszkarum, dopieszczanie.
 
-> **[SKŁADANIE] WAŻNE, nowe polecenie użytkownika:** wszystko według Bochenka, a struktury, których zwykle nie ma w atlasach, trzeba szczególnie oznaczyć (pola `bo:1` i `boi`) i starannie narysować. Szczegóły: BRIEF_POK.md, dział „NAJWAŻNIEJSZE” (dopisany po Twoim starcie).
 
 - 11:25 REGRESJA SERDUSZKARUM na nowym silniku i panelu: testy3d 53/53, testy_odd 20/20, testy_panel --strona 230/231 (jedyny błąd = sprawdzenie nazwy pliku obrazu planszy, dostosowane do paczek), --zyly 43/43, testy_plansz --pak t 901, z 905, o 446, testy_linkow --krotko 44/44; obrazy t/z/o jak w wersji opublikowanej (`bash cache/sp/por.sh 1100 760`: różni się tylko rozłożenie podpisów, bryły i naczynia identyczne). Plansze: 254 obrazy → 53 pliki (`zloz3d.py: pakuj_plansze`), obraz główny szybciej niż dotąd (`node cache/sp/plansze_czas.js`).
 - `node silnik/testy_pok.js`: dane, narządy, naczynia (183/183), układy, cisza, język – ok; szukaj/quiz/dotyk poprawione, strona w toku. Opis składania: `silnik/osadz_pok.md`, skrypt `silnik/wstaw_pok_do_B.sh`.
 
-> **[SKŁADANIE] 12:35:** nowe źródła (Netter do sprawdzania `bo:1`, Bochenek o nerwach) i mały plik `pok/tor_<region>.json` – patrz „Dopiski składającego” na końcu BRIEF_POK.md.
+
+
+> **[SKŁADANIE] 12:40 – NAJNOWSZE POLECENIE UŻYTKOWNIKA:** oznaczenia „w atlasach tego nie ma” (pola `bo`, `boi`, gwiazdka, plakietka, filtr „Tylko z Bochenka”) są ODWOŁANE – usuń je z danych, panelu i testów; treść `boi` przenieś do zwykłego opisu. Nettera nie używamy. Zostaje: wszystko, co opisuje Bochenek, jest na modelu. Do tego mały plik `pok/tor_<region>.json` (GRA.md). Patrz BRIEF_POK.md, dział NAJWAŻNIEJSZE.
 

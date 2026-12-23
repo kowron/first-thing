@@ -80,7 +80,7 @@ def licz(druk=print):
     # przyczepek włóknisty: cienka płytka na końcu płata lewego
     j = np.argmax(x*.9-y*.0+z*.1); T_ = v[j]; m = np.linalg.norm(v-T_, axis=1) < 26; K_ = np.cov((v[m]-v[m].mean(0)).T); os3 = np.linalg.eigh(K_)[1][:, 0]; os1 = np.array([.93, .35, .05]); os1 -= os3*(os1@os3); os1 /= np.linalg.norm(os1); os2 = np.cross(os3, os1); u, s_ = np.meshgrid(np.linspace(0, 1, 9), np.linspace(-1, 1, 11), indexing='ij'); U = T_-os1*5+os1*(u*15)[..., None]+os2*(s_*9*np.sqrt(1.02-u**2))[..., None]; gr = (os3*1.)*(1.1*(1-.75*u))[..., None]; B['p-w-przyczepek'] = dict(zip('vt', plyta(U+gr, U-gr)), i='p-w-przyczepek', bar='wiezadlo', tr=160, p=3, lt=1, widok=[60, 18])
     # ——— więzadła
-    def rura_b(i, P, r, bar='wiezadlo', krok=2., boki=9, **k): P = krzywa(P, krok); B[i] = dict(zip('vt', rurka(P, np.interp(np.linspace(0, 1, len(P)), np.linspace(0, 1, len(np.atleast_1d(r))), np.atleast_1d(r)), boki)), i=i, bar=bar, tr=None, **{'p': 3, 'lt': 1, **k}); return P
+    def rura_b(i, P, r, bar='wiezadlo', krok=2., boki=9, **k): P = krzywa(P, krok); B[i] = dict(zip('vt', rurka(P, np.interp(np.linspace(0, 1, len(P)), np.linspace(0, 1, len(np.atleast_1d(r))), np.atleast_1d(r)), boki)), i=i, bar=bar, tr=420, bl=.1, **{'p': 3, 'lt': 1, **k}); return P
     rura_b('p-w-wiezadlo-oble', OBLE, [2.0, 2.3, 2.4, 2.3, 2.0], krok=4.5, p=2, widok=[14, -14]); rura_b('p-w-wiezadlo-przewodu-zylnego', ZYLNE, [1.9, 1.7, 1.9], krok=3., p=3, widok=[150, -22])
     def na_gorze(P):      # punkty na powierzchni górnej: promień z zewnątrz ku środkowi wątroby
         W_ = [];

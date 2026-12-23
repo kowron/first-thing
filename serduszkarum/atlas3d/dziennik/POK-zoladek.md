@@ -7,8 +7,9 @@ DALEJ: pok_src/zol_lib.py (narzędzia), pok_src/zoladek.py (całość): A głów
 11:06 UTC: cała geometria się liczy (python3 pok_src/zoladek.py, ok. 10 s; żołądek z cache/pok_zol_brzuch.pkl, --od-nowa liczy go od zera). 96 tys. trójkątów, 463 KB. Teraz oglądanie w silniku i odchudzanie do ≤ 75–80 tys.
 11:15 UTC: 80 tys. trójkątów, 492 KB; włókna mięśni (zol_wlokna.py), sceny zbiorcze, modele otwarte i powiększone obejrzane w silniku (prywatna kopia z regułą sc.pokaz: bash cache/pz_latka.sh, bash cache/pz_ogl.sh zoladek nazwa="pick('…')"). Arkusze: podglad/pz/ark*.png. Do zrobienia: telefon/tablet, naczynia, drobne poprawki, raport.
 
-> **[SKŁADANIE] WAŻNE, nowe polecenie użytkownika:** wszystko według Bochenka, a struktury, których zwykle nie ma w atlasach, trzeba szczególnie oznaczyć (pola `bo:1` i `boi`) i starannie narysować. Szczegóły: BRIEF_POK.md, dział „NAJWAŻNIEJSZE” (dopisany po Twoim starcie).
 
 
-> **[SKŁADANIE] 12:35:** nowe źródła (Netter do sprawdzania `bo:1`, Bochenek o nerwach) i mały plik `pok/tor_<region>.json` – patrz „Dopiski składającego” na końcu BRIEF_POK.md.
+
+
+> **[SKŁADANIE] 12:40 – NAJNOWSZE POLECENIE UŻYTKOWNIKA:** oznaczenia „w atlasach tego nie ma” (pola `bo`, `boi`, gwiazdka, plakietka, filtr „Tylko z Bochenka”) są ODWOŁANE – usuń je z danych, panelu i testów; treść `boi` przenieś do zwykłego opisu. Nettera nie używamy. Zostaje: wszystko, co opisuje Bochenek, jest na modelu. Do tego mały plik `pok/tor_<region>.json` (GRA.md). Patrz BRIEF_POK.md, dział NAJWAŻNIEJSZE.
 

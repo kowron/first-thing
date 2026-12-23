@@ -47,7 +47,7 @@ def licz_bo(W1, W2, W3, druk=print):
     if len(L) > 4: L = np.stack([gf1(np.array(L)[:, c_], 1.4, mode='nearest') for c_ in range(3)], 1); LIN.append(dict(i='p-pz-kat', P=krzywa(L, 1.6), r=.8, l=1, p=3, widok=[-20, -4]))
     else: druk('kąt: za mało punktów', len(L))
     sk = Pow('Skin', lekko=60000); przod = lambda X_, Z_: next((p for p in sorted(sk.promien((X_, -150, Z_), (0, -1, 0)).tolist(), key=lambda p: p[1])), None)
-    for i, X_, Z_, r, wd in (('p-pz-punkt', -47, 1043, 8, [-10, 2]), ('p-t-punkt-desjardinsa', -27, 1019, 8, [-6, 2])): p = przod(X_, Z_); PK.append(dict(i=i, x=[p[0], p[1]-1.5, p[2]], n=[0, -1, 0], r=r, p=3, lt=1, widok=wd)); druk(i, np.round(p))
+    for i, X_, Z_, r, wd in (('p-pz-punkt', -50, 1045, 9, [0, 1]), ('p-t-punkt-desjardinsa', -28, 1021, 9, [0, 1])): p = przod(X_, Z_); PK.append(dict(i=i, x=[p[0], p[1]-1.5, p[2]], n=[0, -1, 0], r=r, p=3, lt=1, widok=wd)); druk(i, np.round(p))
     ptr = [(-92, 1176), (-60, 1186), (-10, 1180), (40, 1174), (80, 1163), (50, 1126), (0, 1088), (-50, 1056), (-92, 1036), (-103, 1070), (-106, 1125), (-92, 1176)]; Q = np.array([przod(a, b) for a, b in krzywa(np.c_[np.array(ptr, float), np.zeros(len(ptr))], 6.)[:, :2]]); Q = np.stack([gf1(Q[:, c_], 1.2, mode='wrap') for c_ in range(3)], 1); Q[-1] = Q[0]; LIN.append(dict(i='p-w-rzut-trojkat', P=Q+[0, -2, 0], r=1.3, l=1, p=3, widok=[-6, 4]))
     # ——— głębokie przewody błony śluzowej pęcherzyka: na krawędzi przekroju
     M = W2[0]['p-pz-sluzowka']; Vm, Tm = M['v'], M['t']; Pp, rp = pecherzyk(); Qp = krzywa(Pp, .8); ax = Pp[5]-Pp[1]; ns = np.cross(ax, [0, 0, 1.]); ns /= np.linalg.norm(ns); ns = ns if ns[0] > 0 else -ns; K = []; lq = dl(Qp)
