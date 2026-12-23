@@ -33,3 +33,11 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Informacje z podręczników pojawiają się cały czas**, w miejscu, którego dotyczą; przeszkody uczą, co dana struktura robi.
 - **Kolejność: (1) atlas pokarmowy, (2) gra w układzie pokarmowym, (3) dopiero potem może rozszerzenie gry o układ oddechowy** (tam użytkownik zna materiał i poda przykłady).
 - Pomysły na odpowiedniki w układzie pokarmowym (do sprawdzenia z książkami, propozycje dla użytkownika): zachyłek gruszkowaty i dołki nagłośniowe – wskakiwanie jak do kieszonki krtaniowej; połykanie – nagłośnia i podniebienie miękkie zamykają boczne drogi; przełyk – fala robaczkowa niesie w dół, trzy zwężenia; wpust – otwiera się na chwilę; żołądek – pływanie w soku, bieg wzdłuż fałdów przy krzywiźnie mniejszej (droga żołądkowa); odźwiernik – przepuszcza porcjami; brodawka większa dwunastnicy ze zwieraczem – wejście do przewodu żółciowego i trzustkowego, otwiera się po posiłku; zastawka spiralna przewodu pęcherzykowego – kręty tunel; fałdy okrężne i kosmki jelita cienkiego; zastawka krętniczo-kątnicza – przejście w jedną stronę; ujście wyrostka – ślepy zaułek; bańka i fałdy poprzeczne odbytnicy, zwieracze.
+
+## KOLEJNOŚĆ, ROZDZIAŁY JUNQUEIRY I ŹRÓDŁA (użytkownik, 23.12, ok. 13:05)
+1. **Atlas pokarmowy** (tylko anatomia z Bochenka) – skończyć i opublikować.
+2. **Gra, wersja 1: rozdział Junqueiry „Przewód pokarmowy”** (sam przewód: jama ustna → odbyt; mogą pojawiać się rzeczy z Bochenka) → publikacja.
+3. **Gra, wersja 2: rozdział „Narządy związane z przewodem pokarmowym”** (ślinianki, trzustka, wątroba, drogi żółciowe) → publikacja. Obie części mają być potem scalone w 100%: nie da się odróżnić, kiedy przechodzi się z jednego tematu do drugiego (żadnych ekranów ładowania, zmian stylu ani granic).
+4. Dopiero potem decyzja, czy są kredyty na układ oddechowy.
+- **Przy każdym opisie źródło ma być jasne od pierwszego spojrzenia: Bochenek czy Junqueira** (nie drobny dopisek: stały, duży, zawsze w tym samym miejscu znak z nazwą i własnym kolorem; różne karty).
+- **Cała histologia i cytologia, chłonka i unerwienie – wyłącznie z Junqueiry.** Jeśli z tych tematów coś jest w Bochenku, a nie ma tego w Junqueirze – NIE opisujemy. Z Bochenka bierzemy tylko anatomię (kształt, położenie, wymiary, czynność makroskopową).

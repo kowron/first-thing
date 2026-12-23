@@ -17,7 +17,7 @@
 
 - 11:35 Dopisek do briefu („Najważniejsze”, pkt 4) zrobiony: znacznik `bo` (karta, schemat, wyszukiwarka, model, „Tylko z Bochenka”, sprawdzian). Prośby regionów: `szklo` dla p-…, `pokaz`, bryły rodzica, barwy jelit, odcień dorzecza wrotnego, `pow`. Łatki: cache/sp/lat6–8.py, lat_panel5–10.py. testy_pok: strona 25/25 (treść notatek identyczna z dzisiejszą stroną, powrót do tego samego miejsca).
 - 11:42 Znacznik `bo` ODWOŁANY przez użytkownika (12:40 czasu polskiego) – usunięty całkowicie (`cache/sp/bez_bo.py`); zostają: `sc.szklo` dla narządów układu, `sc.pokaz` dla każdej bryły, `pow` (powiększenie w karcie), bryły rodzica, barwy jelit.
-- 11:47 Próba wstawienia na kopii repozytorium (`cache/sp/repo`): `wstaw3d_do_R.sh` → `wstaw_pok_do_B.sh` → `build_hub.py` przechodzą, drugie nałożenie łatek nic nie zmienia. Cała strona po złożeniu: **143 pliki** (dziś 340), w tym atlas Serduszkarum 74, atlas Brzuszka 7. Prawdziwe repozytorium nietknięte.
+- 11:44 Próba wstawienia na kopii repozytorium (`cache/sp/repo`): `wstaw3d_do_R.sh` → `wstaw_pok_do_B.sh` → `build_hub.py` przechodzą, drugie nałożenie łatek nic nie zmienia. Cała strona po złożeniu: **143 pliki** (dziś 340), w tym atlas Serduszkarum 74, atlas Brzuszka 7. Prawdziwe repozytorium nietknięte.
 
 ## PLAN PLANSZ UKŁADU POKARMOWEGO (następny etap; tu tylko plan, nic z tego jeszcze nie zbudowano)
 **Kiedy:** po zakończeniu regionów i ich kontroli z książką (obrazy powstają z gotowych brył; każda zmiana kształtu oznacza ponowne rysowanie ujęcia). Plansze 3 i 5 można robić już teraz, 1, 2, 4 i 6 czekają na regiony usta, zeby, grube i otrzewna, a 7 i 8 na zlecenie NACZYNIA.
@@ -43,3 +43,6 @@ Zestaw naczyń w 7 i 8 brać z pola `nacz` narządu (`dane3d_pok.json`), nie z r
 
 **Rozmiar:** 8 plansz × 2 motywy + 2 pliki miniatur + spis = 19 plików, czyli cała strona ok. 162 z 400. Obrazy oddechowego i żył ważą średnio kilkaset KB na planszę i motyw; wczytują się dopiero po otwarciu planszy.
 **Do sprawdzenia przy okazji:** na wolnym łączu (2 Mb/s, serwer bez kompresji) pierwszy obraz z paczki jest szybszy niż dziś, ale komplet planszy dochodzi później (np. plansza 3: 5,4 s zamiast 3,4 s). Jeżeli hosting nie kompresuje plików .json, warto dzielić największe plansze na dwie paczki – miejsce w limicie jest.
+
+> **[SKŁADANIE] 13:05 – ZAKRES, polecenie użytkownika:** bez histologii, cytologii, chłonki, unerwienia, rozwoju i zmienności, tak jak w notatkach Brzuszka (wyjątek: nazwa jest w Łacinie albo notatkach Brzuszka). To, co już zrobione z tych tematów – usuń (drzewo, geometria, pola `lt`/`nt`, część karty „Naczynia chłonne i nerwy”). BRIEF_POK.md, NAJWAŻNIEJSZE pkt 4.
+

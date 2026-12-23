@@ -28,7 +28,7 @@
 "tt":"Tętnica wątrobowa właściwa, gałąź tętnicy wątrobowej wspólnej (z pnia trzewnego), odżywia narząd: jej gałąź lewa płat lewy, dłuższa prawa płat prawy i czworoboczny, a płat ogoniasty osobna gałązka. Ma 5–6 mm grubości; w wątrobie jej gałęzie nie zespalają się ze sobą.",
 "zt":"Żyła wrotna (15–20 mm średnicy) przynosi do wątroby krew z żołądka, jelit, śledziony i trzustki. Krew obu dopływów odprowadzają dwie lub trzy żyły wątrobowe do żyły głównej dolnej, tuż pod przeponą. Żyły przypępkowe łączą układ wrotny z żyłami powłok brzucha.",
 "lt":"Naczynia głębokie i z powierzchni dolnej biegną przez wnękę do węzłów trzewnych. Z powierzchni górnej: przez więzadło sierpowate do węzłów mostkowych, przez więzadło wieńcowe do węzłów śródpiersiowych albo lędźwiowych; naczynia towarzyszące żyłom wątrobowym do węzłów śródpiersiowych.",
-"nt":"Splot wątrobowy (włókna współczulne ze splotu trzewnego i gałązki nerwu błędnego) na tętnicy wątrobowej; gałązki nerwu błędnego lewego przez więzadło wątrobno-żołądkowe; do błony surowiczej gałązki nerwu przeponowego prawego.",
+"nt":"Splot wątrobowy (włókna współczulne ze splotu trzewnego i gałązki nerwu błędnego) na tętnicy wątrobowej; gałązki nerwu błędnego lewego przez więzadło wątrobno-żołądkowe; do błony surowiczej gałązki nerwu przeponowego prawego. Splot otrzymuje włókna głównie od prawego zwoju trzewnego i przedniego pnia błędnego i biegnie w więzadle wątrobno-dwunastniczym, najczęściej w dwóch pęczkach (t. V, nerwy, s. 288).",
 "s":"III 318–322; V 375–379, 529, 536–543"
 },
 "c":[
@@ -56,9 +56,7 @@
 "en":"~Diaphragmatic grooves of liver",
 "typ":"bruzda",
 "s":"302",
-"i":"Głębokie, prawie pionowe rowki na powierzchni górnej płata prawego. Wyżłabiają je stopniowo pojedyncze wiązki przepony, które przy silnym skurczu wpuklają się w miąższ.",
-"bo":1,
-"boi":"Bochenek (s. 302) odróżnia je od bruzd żebrowych: biegną prawie pionowo i są głębsze. Nie są płatami ani bliznami, tylko odciskiem wiązek przepony."
+"i":"Głębokie, prawie pionowe rowki na powierzchni górnej płata prawego. Wyżłabiają je stopniowo pojedyncze wiązki przepony, które przy silnym skurczu wpuklają się w miąższ. Są głębsze niż bruzdy żebrowe i biegną bardziej stromo."
 },
 {
 "id":"p-w-bruzdy-zebrowe",
@@ -66,9 +64,7 @@
 "en":"~Costal grooves of liver",
 "typ":"bruzda",
 "s":"302",
-"i":"Płytkie rowki na bocznej i przedniej części powierzchni górnej, ułożone bardziej skośnie, wzdłuż żeber. Powstają pod uciskiem żeber.",
-"bo":1,
-"boi":"Według Bochenka (s. 302) są ułożone bardziej skośnie niż przeponowe i bywają tworem pośmiertnym."
+"i":"Płytkie rowki na bocznej i przedniej części powierzchni górnej, ułożone bardziej skośnie, wzdłuż żeber. Powstają pod uciskiem żeber. Być może są tworem pośmiertnym."
 },
 {
 "id":"p-w-pole-watrobowe",
@@ -76,9 +72,7 @@
 "en":"~Hepatic area of epigastrium",
 "typ":"obszar",
 "s":"311–312",
-"i":"Ta część powierzchni górnej, która przylega wprost do przedniej ściany brzucha, bez przepony i żeber między nimi. Leży w górnej i prawej części nadpępcza, przeważnie na płacie lewym; niżej i na lewo ściany brzucha dotyka żołądek.",
-"bo":1,
-"boi":"Bochenek (s. 311–312) dzieli nadpępcze na pole wątrobowe i żołądkowe. Tu wątroba jest bezpośrednio dostępna badaniu."
+"i":"Ta część powierzchni górnej, która przylega wprost do przedniej ściany brzucha, bez przepony i żeber między nimi. Leży w górnej i prawej części nadpępcza, przeważnie na płacie lewym; niżej i na lewo ściany brzucha dotyka żołądek."
 }
 ]
 },
@@ -171,9 +165,7 @@
 "en":"~Ligament of inferior vena cava",
 "typ":"wiezadlo",
 "s":"303",
-"i":"Tkanka łączna, która od tyłu przykrywa żyłę główną dolną i zamyka jej dół. Czasem zamiast niej żyłę obejmuje mostek miąższu wątroby; u płodu żyła biegnie w kanale.",
-"bo":1,
-"boi":"U Bochenka (s. 303) ma własną nazwę: lig. venae cavae. Szukaj go od tyłu, nad dołem żyły głównej."
+"i":"Tkanka łączna, która od tyłu przykrywa żyłę główną dolną i zamyka jej dół. Czasem zamiast niej żyłę obejmuje mostek miąższu wątroby; u płodu żyła biegnie w kanale."
 }
 ]
 }
@@ -286,9 +278,7 @@
 "x":[
 "p-w-plat-czworoboczny",
 "p-zoladek"
-],
-"bo":1,
-"boi":"W dzisiejszym mianownictwie go nie ma; Bochenek (s. 305) wylicza go jako trzeci z siedmiu wycisków, na płacie czworobocznym."
+]
 },
 {
 "id":"p-w-wycisk-dwunastniczy",
@@ -350,9 +340,7 @@
 "en":"~Colicorenal ridge of liver",
 "typ":"linia",
 "s":"306",
-"i":"Tępa, poprzecznie biegnąca krawędź na powierzchni dolnej płata prawego. Oddziela wycisk okrężniczy (z przodu) od nerkowego (z tyłu).",
-"bo":1,
-"boi":"Bochenek (s. 306) nazywa tę krawędź crista colicorenalis; to tępy, poprzeczny wał między dwoma wgłębieniami płata prawego."
+"i":"Tępa, poprzecznie biegnąca krawędź na powierzchni dolnej płata prawego. Oddziela wycisk okrężniczy (z przodu) od nerkowego (z tyłu). Ma postać wału między dwoma wgłębieniami."
 }
 ]
 },
@@ -449,12 +437,10 @@
 "en":"~Posterior border of liver",
 "typ":"brzeg",
 "s":"301, 306",
-"i":"Tylna krawędź płata lewego, wzdłuż której powierzchnia górna styka się z dolną. Przyczepiają się do niego obie, przylegające do siebie blaszki więzadła wieńcowego.",
+"i":"Tylna krawędź płata lewego, wzdłuż której powierzchnia górna styka się z dolną. Przyczepiają się do niego obie, przylegające do siebie blaszki więzadła wieńcowego. Płat prawy go nie ma: tam obie powierzchnie rozdziela szeroka powierzchnia tylna.",
 "x":[
 "p-w-wiezadlo-wiencowe"
-],
-"bo":1,
-"boi":"Bochenek (s. 301, 306) wyróżnia go tylko na płacie lewym; w dzisiejszym mianownictwie wątroba ma jeden brzeg, dolny."
+]
 }
 ]
 },
@@ -524,9 +510,8 @@
 "en":"~Aberrant bile ducts of liver",
 "typ":"przewod",
 "s":"307, 318, 330",
-"i":"Cienkie, rozgałęzione przewody żółciowe w miejscach, w których zanikł miąższ, zwłaszcza w przyczepku włóknistym i więzadle trójkątnym lewym. Rzadko podobne przewody biegną wprost z wątroby do ściany pęcherzyka.",
-"bo":1,
-"boi":"Mimo nazwy to przewody żółciowe, a nie naczynia krwionośne: ślad dawniej większego płata lewego (Bochenek, s. 307 i 330)."
+"i":"Cienkie, rozgałęzione przewody żółciowe w miejscach, w których zanikł miąższ, zwłaszcza w przyczepku włóknistym i więzadle trójkątnym lewym. Rzadko podobne przewody biegną wprost z wątroby do ściany pęcherzyka. Mimo nazwy nie są naczyniami krwionośnymi, lecz śladem dawniej większego płata lewego.",
+"pow":"schemat, bez skali"
 }
 ]
 }
@@ -602,9 +587,7 @@
 "en":"~Lateral fissures of liver",
 "typ":"bruzda",
 "s":"307–309",
-"i":"Zmienne wcięcia, które od brzegu przedniego wchodzą w płat prawy i lewy; częstsze po stronie prawej, na prawo od pęcherzyka. U małp są stałe i dzielą wątrobę z każdej strony na płat boczny i przyśrodkowy; u człowieka te części się zlały. Podobnie wyglądają fałdy przestrzenne: wcięcia, które zostają, gdy wątroba rośnie szybciej niż otoczenie.",
-"bo":1,
-"boi":"Bochenek (s. 307–308, ryc. 197) nazywa je „szczelinami małpimi”: pozostałość podziału na płaty boczne i przyśrodkowe. Prawa leży na brzegu przednim, na prawo od pęcherzyka żółciowego."
+"i":"Zmienne wcięcia, które od brzegu przedniego wchodzą w płat prawy i lewy; częstsze po stronie prawej, na prawo od pęcherzyka. U małp są stałe i dzielą wątrobę z każdej strony na płat boczny i przyśrodkowy; u człowieka te części się zlały. Podobnie wyglądają fałdy przestrzenne: wcięcia, które zostają, gdy wątroba rośnie szybciej niż otoczenie. Stąd druga nazwa: szczeliny małpie."
 }
 ]
 },
@@ -694,9 +677,7 @@
 "en":"Hepatophrenic ligament",
 "typ":"wiezadlo",
 "s":"309",
-"i":"Blaszka przednia więzadła wieńcowego po stronie prawej. Przechodzi z powierzchni górnej wątroby na przeponę i od góry ogranicza powierzchnię tylną.",
-"bo":1,
-"boi":"Bochenek (s. 309) daje osobną nazwę blaszce przedniej więzadła wieńcowego; atlasy podpisują zwykle całe więzadło wieńcowe."
+"i":"Blaszka przednia więzadła wieńcowego po stronie prawej. Przechodzi z powierzchni górnej wątroby na przeponę i od góry ogranicza powierzchnię tylną."
 },
 {
 "id":"p-w-wiezadlo-watrobno-nerkowe",
@@ -815,8 +796,6 @@
 "typ":"grupa",
 "s":"320",
 "i":"Drobne, liczne żyły, które niezależnie od żyły wrotnej wchodzą wprost do miąższu wątroby i kończą się w sieci włosowatej zrazików. Tworzą cztery grupy: żołądkowo-wątrobowe, przeponowe, pęcherzyka żółciowego i przypępkowe.",
-"bo":1,
-"boi":"Bochenek poświęca im osobny akapit i schemat (s. 320, ryc. 205); atlasy pokazują zwykle tylko żyły przypępkowe.",
 "c":[
 {
 "id":"p-w-zz-zoladkowo-watrobowe",
@@ -825,9 +804,7 @@
 "typ":"naczynie",
 "s":"320",
 "i":"Drobne żyły biegnące w sieci mniejszej od krzywizny mniejszej żołądka do wątroby.",
-"nr":1,
-"bo":1,
-"boi":"Pierwsza grupa żył wrotnych dodatkowych na ryc. 205 Bochenka."
+"nr":1
 },
 {
 "id":"p-w-zz-przeponowe",
@@ -836,9 +813,7 @@
 "typ":"naczynie",
 "s":"320",
 "i":"Drobne żyły, które z przepony wchodzą do wątroby przez powierzchnię tylną bez otrzewnej i przez więzadło sierpowate.",
-"nr":2,
-"bo":1,
-"boi":"Druga grupa żył wrotnych dodatkowych na ryc. 205 Bochenka."
+"nr":2
 },
 {
 "id":"p-w-zz-pecherzykowe",
@@ -846,13 +821,11 @@
 "en":"~Deep cystic veins",
 "typ":"naczynie",
 "s":"320, 326, 333",
-"i":"Krótkie żyły górnej powierzchni trzonu pęcherzyka, które wprost z niego wchodzą do wątroby w dole pęcherzyka żółciowego i razem z tkanką łączną wiążą oba narządy.",
+"i":"Krótkie żyły górnej powierzchni trzonu pęcherzyka, które wprost z niego wchodzą do wątroby w dole pęcherzyka żółciowego i razem z tkanką łączną wiążą oba narządy. Krew pęcherzyka omija tą drogą pień żyły wrotnej.",
 "nr":3,
 "x":[
 "p-pz-trzon"
-],
-"bo":1,
-"boi":"Trzecia grupa żył wrotnych dodatkowych (s. 320, 326): krew pęcherzyka omija pień żyły wrotnej."
+]
 },
 {
 "id":"p-w-zyla-burowa",
@@ -860,14 +833,12 @@
 "en":"~Burow vein",
 "typ":"naczynie",
 "s":"320",
-"i":"Lewa żyła przypępkowa. W pobliżu wątroby wchodzi do więzadła obłego, które od tego miejsca pozostaje drożne, i łączy się z lewą gałęzią żyły wrotnej. Należy do czwartej grupy, żył przypępkowych.",
+"i":"Lewa żyła przypępkowa. W pobliżu wątroby wchodzi do więzadła obłego, które od tego miejsca pozostaje drożne, i łączy się z lewą gałęzią żyły wrotnej. Należy do czwartej grupy, żył przypępkowych. W marskości wątroby krew żyły wrotnej płynie tędy w stronę żył ściany brzucha.",
 "nr":4,
 "x":[
 "p-w-zyly-przypepkowe",
 "p-w-wiezadlo-oble"
-],
-"bo":1,
-"boi":"Bochenek (s. 320) nazywa tak lewą żyłę przypępkową: tą drogą w marskości wątroby krew płynie w stronę pępka."
+]
 }
 ]
 }
@@ -889,7 +860,8 @@
 "en":"Central veins",
 "typ":"naczynie",
 "s":"315",
-"i":"Biegnie w osi zrazika i zbiera krew z jego naczyń włosowatych. Zaczyna się kilkoma gałązkami w pobliżu wierzchołka zrazika, wychodzi przez podstawę i uchodzi do żyły podzrazikowej. Jest początkiem żył wątrobowych."
+"i":"Biegnie w osi zrazika i zbiera krew z jego naczyń włosowatych. Zaczyna się kilkoma gałązkami w pobliżu wierzchołka zrazika, wychodzi przez podstawę i uchodzi do żyły podzrazikowej. Jest początkiem żył wątrobowych.",
+"pow":"12"
 },
 {
 "id":"p-zr-zyla-podzrazikowa",
@@ -898,7 +870,8 @@
 "en":"~Sublobular vein",
 "typ":"naczynie",
 "s":"315, 321",
-"i":"Zbiera żyły śródzrazikowe kilku zrazików. Żyły podzrazikowe łączą się w coraz większe pnie i tworzą żyły wątrobowe. Biegną osobno, nie towarzyszą tętnicom ani przewodom żółciowym."
+"i":"Zbiera żyły śródzrazikowe kilku zrazików. Żyły podzrazikowe łączą się w coraz większe pnie i tworzą żyły wątrobowe. Biegną osobno, nie towarzyszą tętnicom ani przewodom żółciowym.",
+"pow":"12"
 },
 {
 "id":"p-zr-zyla-miedzyzrazikowa",
@@ -907,7 +880,8 @@
 "en":"Interlobular veins",
 "typ":"naczynie",
 "s":"314–315",
-"i":"Końcowa gałązka żyły wrotnej, biegnie wzdłuż krawędzi zrazika. Jej drobne gałązki oplatają powierzchnie boczne zrazika i przechodzą w naczynia włosowate, które kierują się ku jego osi."
+"i":"Końcowa gałązka żyły wrotnej, biegnie wzdłuż krawędzi zrazika. Jej drobne gałązki oplatają powierzchnie boczne zrazika i przechodzą w naczynia włosowate, które kierują się ku jego osi.",
+"pow":"12"
 },
 {
 "id":"p-zr-tetnica-miedzyzrazikowa",
@@ -916,7 +890,8 @@
 "en":"Interlobular arteries",
 "typ":"naczynie",
 "s":"314–315",
-"i":"Końcowa gałązka tętnicy wątrobowej, towarzyszy żyle międzyzrazikowej. Odżywia tkankę łączną między zrazikami i przewody żółciowe, a potem jej krew włącza się do sieci włosowatej zrazika."
+"i":"Końcowa gałązka tętnicy wątrobowej, towarzyszy żyle międzyzrazikowej. Odżywia tkankę łączną między zrazikami i przewody żółciowe, a potem jej krew włącza się do sieci włosowatej zrazika.",
+"pow":"12"
 },
 {
 "id":"p-zr-przewod-miedzyzrazikowy",
@@ -928,7 +903,8 @@
 "i":"Zbiera żółć z kanalików zrazika na jego krawędzi. Ma już własną ścianę wysłaną nabłonkiem. Biegnie razem z żyłą i tętnicą międzyzrazikową, w tkance łącznej torebki Glissona.",
 "x":[
 "p-z-wewnatrzwatrobowe"
-]
+],
+"pow":"12"
 },
 {
 "id":"p-zr-tkanka",
@@ -936,7 +912,8 @@
 "en":"~Interlobular connective tissue",
 "typ":"czesc",
 "s":"306, 314",
-"i":"Tkanka łączna torebki Glissona, która wnika do wątroby od wnęki. U człowieka jest jej mało: skupia się głównie wzdłuż krawędzi zrazików, wokół trzech biegnących tam razem przewodów."
+"i":"Tkanka łączna torebki Glissona, która wnika do wątroby od wnęki. U człowieka jest jej mało: skupia się głównie wzdłuż krawędzi zrazików, wokół trzech biegnących tam razem przewodów.",
+"pow":"12"
 },
 {
 "id":"p-zr-wlosniczki",
@@ -944,7 +921,8 @@
 "en":"~Sinusoids of liver lobule",
 "typ":"naczynie",
 "s":"315–316",
-"i":"Biegną promieniście od obwodu zrazika do żyły śródzrazikowej i łączą się w gęstą sieć o oczkach wydłużonych ku środkowi. W ich śródbłonku leżą komórki Browicza-Kupffera, zdolne do fagocytozy. Na powierzchni włośniczek leżą kurczliwe komórki Rougeta, a oplata je siateczka włókienek kratkowych, czyli zrąb zrazika."
+"i":"Biegną promieniście od obwodu zrazika do żyły śródzrazikowej i łączą się w gęstą sieć o oczkach wydłużonych ku środkowi. W ich śródbłonku leżą komórki Browicza-Kupffera, zdolne do fagocytozy. Na powierzchni włośniczek leżą kurczliwe komórki Rougeta, a oplata je siateczka włókienek kratkowych, czyli zrąb zrazika.",
+"pow":"12"
 },
 {
 "id":"p-zr-beleczki",
@@ -952,7 +930,8 @@
 "en":"~Hepatic plates",
 "typ":"czesc",
 "s":"316–317",
-"i":"Sznury i pasma komórek wątrobowych między naczyniami włosowatymi, gruczołowa część zrazika. Na grubość beleczki składa się para lub kilka komórek. Komórki wytwarzają żółć i prowadzą przemianę materii."
+"i":"Sznury i pasma komórek wątrobowych między naczyniami włosowatymi, gruczołowa część zrazika. Na grubość beleczki składa się para lub kilka komórek. Komórki wytwarzają żółć i prowadzą przemianę materii.",
+"pow":"12"
 },
 {
 "id":"p-zr-kanaliki",
@@ -963,7 +942,8 @@
 "i":"Najcieńsze początki dróg żółciowych, o średnicy 1–2 µm. Biegną wewnątrz beleczek, między komórkami wątrobowymi, i nie mają własnej ściany: światło tworzą dwa rowki na stykających się komórkach. Na obwodzie zrazika uchodzą do przewodów międzyzrazikowych.",
 "x":[
 "p-z-wewnatrzwatrobowe"
-]
+],
+"pow":"12"
 },
 {
 "id":"p-zr-wstawki",
@@ -972,8 +952,7 @@
 "typ":"przewod",
 "s":"318",
 "i":"Krótkie przewodziki na krawędzi zrazika, które odbierają żółć z kanalików i oddają ją do przewodów żółciowych międzyzrazikowych. Mają nabłonek niski, w dalszych przewodach staje się on wałeczkowaty.",
-"bo":1,
-"boi":"Bochenek (s. 318) wyróżnia je jako osobny odcinek drogi żółci, między kanalikiem bez ściany a przewodem międzyzrazikowym."
+"pow":"schemat, bez skali"
 },
 {
 "id":"p-zr-komorki-browicza",
@@ -981,11 +960,11 @@
 "en":"~Browicz-Kupffer cells",
 "typ":"czesc",
 "s":"316, 318",
-"i":"Wrzecionowate i gwiazdkowate komórki w śródbłonku naczyń włosowatych zrazika. Pochłaniają cząstki z krwi i przetwarzają produkty rozpadu krwinek w barwniki żółciowe.",
-"bo":1,
-"boi":"Bochenek (s. 316) podaje je pod dwoma nazwiskami i zalicza do układu siateczkowo-śródbłonkowego."
+"i":"Wrzecionowate i gwiazdkowate komórki w śródbłonku naczyń włosowatych zrazika. Pochłaniają cząstki z krwi i przetwarzają produkty rozpadu krwinek w barwniki żółciowe. Należą do układu siateczkowo-śródbłonkowego.",
+"pow":"schemat, bez skali"
 }
-]
+],
+"pow":"12"
 },
 {
 "id":"p-w-rzut",
@@ -1001,9 +980,7 @@
 "en":"~Triangle of projection of liver",
 "typ":"linia-or",
 "s":"312",
-"i":"Trójkąt o lekko wypukłych bokach: punkt nieco poniżej prawej brodawki sutkowej (4. międzyżebrze), odpowiedni punkt po lewej stronie, nieco niżej (5. międzyżebrze), i koniec 10. żebra prawego, czyli punkt pęcherzyka żółciowego.",
-"bo":1,
-"boi":"Bochenek (s. 312) podaje trzy punkty, z których można wyrysować wątrobę na ciele: 4. międzyżebrze prawe, 5. lewe i koniec 10. żebra prawego."
+"i":"Trójkąt o lekko wypukłych bokach: punkt nieco poniżej prawej brodawki sutkowej (4. międzyżebrze), odpowiedni punkt po lewej stronie, nieco niżej (5. międzyżebrze), i koniec 10. żebra prawego, czyli punkt pęcherzyka żółciowego."
 },
 {
 "id":"p-w-odcinek-przeponowy",
@@ -1011,10 +988,8 @@
 "en":"~Diaphragmatic part of lateral projection of liver",
 "typ":"obszar",
 "s":"312",
-"i":"Dolny odcinek bocznej ściany prawej. Wątrobę oddziela tu od ściany klatki tylko cienka przepona i wąska szczelina jamy otrzewnej.",
-"nr":1,
-"bo":1,
-"boi":"Podział Bochenka (s. 312): tylko w tym odcinku droga do wątroby omija jamę opłucnej."
+"i":"Dolny odcinek bocznej ściany prawej. Wątrobę oddziela tu od ściany klatki tylko cienka przepona i wąska szczelina jamy otrzewnej. Tylko tu rana drążąca do wątroby omija jamę opłucnej.",
+"nr":1
 },
 {
 "id":"p-w-odcinek-oplucnowy",
@@ -1022,10 +997,8 @@
 "en":"~Pleural part of lateral projection of liver",
 "typ":"obszar",
 "s":"312",
-"i":"Środkowy odcinek bocznej ściany prawej. Między ścianą a wątrobą leżą przepona i zatoka przeponowo-żebrowa opłucnej, ale nie ma już płuca.",
-"nr":2,
-"bo":1,
-"boi":"Podział Bochenka (s. 312): rana tego odcinka otwiera nie tylko jamę brzuszną, ale i jamę opłucnej."
+"i":"Środkowy odcinek bocznej ściany prawej. Między ścianą a wątrobą leżą przepona i zatoka przeponowo-żebrowa opłucnej, ale nie ma już płuca. Rana tego odcinka otwiera także jamę opłucnej.",
+"nr":2
 },
 {
 "id":"p-w-odcinek-plucny",
@@ -1033,10 +1006,8 @@
 "en":"~Pulmonary part of lateral projection of liver",
 "typ":"obszar",
 "s":"312",
-"i":"Górny odcinek bocznej ściany prawej. Między ścianą a wątrobą leżą tu przepona, jama opłucnej i płuco, które przy wdechu zsuwa się w zatokę przeponowo-żebrową.",
-"nr":3,
-"bo":1,
-"boi":"Podział Bochenka (s. 312): rana tego odcinka może uszkodzić także płuco."
+"i":"Górny odcinek bocznej ściany prawej. Między ścianą a wątrobą leżą tu przepona, jama opłucnej i płuco, które przy wdechu zsuwa się w zatokę przeponowo-żebrową. Rana w czasie wdechu może uszkodzić także płuco.",
+"nr":3
 }
 ]
 }
@@ -1249,9 +1220,7 @@
 "en":"~Longitudinal folds of bile duct",
 "typ":"fald",
 "s":"331",
-"i":"Podłużne fałdy błony śluzowej, w które układa się ona w pustym przewodzie pod wpływem skurczu mięśniówki. Na fałdach i między nimi otwierają się gruczoły przewodów żółciowych.",
-"bo":1,
-"boi":"Bochenek (s. 331) opisuje je tylko w przewodzie żółciowym wspólnym i tylko wtedy, gdy nie ma w nim żółci."
+"i":"Podłużne fałdy błony śluzowej, w które układa się ona w pustym przewodzie pod wpływem skurczu mięśniówki. Na fałdach i między nimi otwierają się gruczoły przewodów żółciowych."
 },
 {
 "id":"p-z-gruczoly",
@@ -1259,7 +1228,8 @@
 "en":"Glands of bile duct",
 "typ":"gruczol",
 "s":"331",
-"i":"Liczne, drobne gruczoły śluzowe w ścianie przewodu wątrobowego, pęcherzykowego i żółciowego wspólnego. Uchodzą małymi otworkami na fałdach błony śluzowej i między nimi. W pęcherzyku są tylko w szyjce."
+"i":"Liczne, drobne gruczoły śluzowe w ścianie przewodu wątrobowego, pęcherzykowego i żółciowego wspólnego. Uchodzą małymi otworkami na fałdach błony śluzowej i między nimi. W pęcherzyku są tylko w szyjce.",
+"pow":"schemat, bez skali"
 }
 ]
 },
@@ -1281,7 +1251,7 @@
 "tt":"Tętnica pęcherzykowa, najczęściej (85–90%) od gałęzi prawej tętnicy wątrobowej właściwej. Dochodzi do szyjki od lewej strony i dzieli się na gałąź powierzchowną dla wolnej, dolnej powierzchni i głęboką dla powierzchni górnej. Jej podwiązanie grozi martwicą pęcherzyka.",
 "zt":"Żyły biegną przeważnie wprost do wątroby, przez wnękę i z górnej powierzchni pęcherzyka; tylko w ok. 10% uchodzą do żyły wrotnej, do jej lewej gałęzi.",
 "lt":"Węzeł pęcherzykowy przy szyjce i węzły przy przewodzie żółciowym wspólnym, dalej węzły trzewne.",
-"nt":"Splot wątrobowy: sieć nerwowa wokół szyjki.",
+"nt":"Splot wątrobowy: sieć nerwowa wokół szyjki. Gałązki wzdłuż przewodu pęcherzykowego tworzą na nim splot pęcherzykowy, plexus cysticus (t. V, nerwy, s. 288).",
 "s":"III 333–334; V 376, 378, 542"
 },
 "c":[
@@ -1336,9 +1306,7 @@
 "i":"Sierpowaty fałd błony śluzowej, który wpukla się do światła szyjki w miejscu jej zewnętrznego wcięcia. Razem z fałdzikami przewodu pęcherzykowego wytycza spiralną drogę żółci.",
 "x":[
 "p-z-zastawka"
-],
-"bo":1,
-"boi":"Bochenek (s. 327): leży tam, gdzie szyjka ma z zewnątrz wcięcie, i razem z zastawką wężownicowatą prowadzi żółć spiralnie."
+]
 },
 {
 "id":"p-pz-wezel",
@@ -1404,8 +1372,7 @@
 "typ":"przewod",
 "s":"331",
 "i":"Wąskie kanaliki wysłane takim samym nabłonkiem jak powierzchnia błony śluzowej. Wchodzą z dołków w głąb ściany, nieraz aż do błony mięśniowej.",
-"bo":1,
-"boi":"Bochenek (s. 331) odróżnia je od gruczołów: to zagłębienia samej błony śluzowej."
+"pow":"schemat, bez skali"
 }
 ]
 },
@@ -1418,9 +1385,7 @@
 "i":"Szczelina między dnem pęcherzyka a wątrobą, wysłana podwójną blaszką otrzewnej. Powstaje dlatego, że dno jest objęte otrzewną z każdej strony i nie przylega wprost do tkanki wątroby.",
 "x":[
 "p-pz-dno"
-],
-"bo":1,
-"boi":"Bochenek (s. 328) nazywa tak miejsce, w którym otrzewna zawraca z dna pęcherzyka na wątrobę."
+]
 },
 {
 "id":"p-pz-punkt",
@@ -1428,12 +1393,10 @@
 "en":"~Gallbladder point",
 "typ":"linia-or",
 "s":"312, 328",
-"i":"Rzut dna pęcherzyka na przednią ścianę brzucha: połączenie 9. i 10. chrząstki żebrowej prawej, w kącie między łukiem żebrowym a brzegiem bocznym mięśnia prostego brzucha, 4–5 cm od linii pośrodkowej. Wrażliwy na ucisk w chorobach pęcherzyka.",
+"i":"Rzut dna pęcherzyka na przednią ścianę brzucha: połączenie 9. i 10. chrząstki żebrowej prawej, w kącie między łukiem żebrowym a brzegiem bocznym mięśnia prostego brzucha, 4–5 cm od linii pośrodkowej. Wrażliwy na ucisk w chorobach pęcherzyka. To także miejsce, w którym brzeg przedni wątroby opuszcza łuk żebrowy (dołek podżebrowy).",
 "x":[
 "p-pz-dno"
-],
-"bo":1,
-"boi":"Bochenek (s. 328) opisuje go jako „dołek podżebrowy”; tu brzeg przedni wątroby opuszcza łuk żebrowy."
+]
 }
 ]
 }
@@ -1465,7 +1428,7 @@
 "tt":"Głowę zaopatrują tętnice trzustkowo-dwunastnicze górne (z tętnicy żołądkowo-dwunastniczej) i dolna (z krezkowej górnej), zespolone w wieniec tętniczy. Trzon i ogon zaopatrują gałęzie trzustkowe tętnicy śledzionowej, 3–5.",
 "zt":"Żyły trzustkowo-dwunastnicze uchodzą do żyły krezkowej górnej albo wprost do żyły wrotnej, drobne żyły trzustkowe do żyły śledzionowej. Cała krew trzustki płynie do żyły wrotnej.",
 "lt":"Węzły wzdłuż górnego brzegu trzustki aż do wnęki śledziony (trzustkowo-śledzionowe) i wokół głowy, dalej węzły trzewne, wprost albo przez węzły krezkowe górne.",
-"nt":"Włókna współczulne ze splotu trzewnego i włókna nerwu błędnego, które biegną od żołądka przez ścianę odźwiernika i dwunastnicy.",
+"nt":"Włókna współczulne ze splotu trzewnego i włókna nerwu błędnego, które biegną od żołądka przez ścianę odźwiernika i dwunastnicy. Dochodzą też gałązki splotu żołądkowo-dwunastniczego i splotu śledzionowego (t. V, nerwy, s. 289).",
 "s":"III 346; V 376–378, 382, 538, 541–542"
 },
 "c":[
@@ -1650,9 +1613,7 @@
 "en":"~Groove for splenic artery",
 "typ":"bruzda",
 "s":"337",
-"i":"Rowek na powierzchni tylnej, nieco poniżej brzegu górnego, sięgający od początku trzonu do guza sieciowego. Dalej w lewo tętnica wychodzi ponad brzeg i biegnie tuż za otrzewną torby sieciowej.",
-"bo":1,
-"boi":"Bochenek (s. 337) opisuje rowek wyżłobiony w samym miąższu, nieco poniżej brzegu górnego; na lewo od guza sieciowego tętnica z niego wychodzi."
+"i":"Rowek na powierzchni tylnej, nieco poniżej brzegu górnego, sięgający od początku trzonu do guza sieciowego. Dalej w lewo tętnica wychodzi ponad brzeg i biegnie tuż za otrzewną torby sieciowej."
 },
 {
 "id":"p-t-bruzda-zyly",
@@ -1660,9 +1621,7 @@
 "en":"~Groove for splenic vein",
 "typ":"bruzda",
 "s":"337",
-"i":"Biegnie na powierzchni tylnej równolegle do bruzdy tętnicy, ale niżej, wzdłuż całego trzonu aż do ogona.",
-"bo":1,
-"boi":"Bochenek (s. 337): biegnie niżej niż rowek tętnicy i, inaczej niż on, ciągnie się wzdłuż całej powierzchni tylnej aż do ogona."
+"i":"Biegnie na powierzchni tylnej równolegle do bruzdy tętnicy, ale niżej, wzdłuż całego trzonu aż do ogona."
 },
 {
 "id":"p-t-przewody",
@@ -1734,7 +1693,8 @@
 "en":"~Pancreatic acini",
 "typ":"czesc",
 "s":"343–345",
-"i":"Końce rozgałęzionych przewodów, zbudowane ze stożkowatych komórek z ziarenkami nieczynnych fermentów. Wytwarzają trypsynę, amylazę i lipazę. Często kilka pęcherzyków zrasta się w jeden złożony."
+"i":"Końce rozgałęzionych przewodów, zbudowane ze stożkowatych komórek z ziarenkami nieczynnych fermentów. Wytwarzają trypsynę, amylazę i lipazę. Często kilka pęcherzyków zrasta się w jeden złożony.",
+"pow":"schemat, bez skali"
 },
 {
 "id":"p-t-wstawki",
@@ -1742,7 +1702,8 @@
 "en":"~Intercalated ducts of pancreas",
 "typ":"przewod",
 "s":"343",
-"i":"Długie, rozgałęzione i cienkie przewodziki między pęcherzykami a większymi przewodami. Płaskie komórki ich końca wnikają w głąb pęcherzyka jako komórki śródpęcherzykowe."
+"i":"Długie, rozgałęzione i cienkie przewodziki między pęcherzykami a większymi przewodami. Płaskie komórki ich końca wnikają w głąb pęcherzyka jako komórki śródpęcherzykowe.",
+"pow":"schemat, bez skali"
 },
 {
 "id":"p-t-wysepki",
@@ -1750,7 +1711,8 @@
 "en":"Pancreatic islets",
 "typ":"czesc",
 "s":"345–346",
-"i":"Około 2 000 000 skupień komórek o średnicy 0,1–0,2 mm, które nie łączą się z przewodami trzustki. Około 80% stanowią komórki B, wytwarzające insulinę; pozostałe to komórki A. Razem tworzą gruczoł dokrewny trzustki."
+"i":"Około 2 000 000 skupień komórek o średnicy 0,1–0,2 mm, które nie łączą się z przewodami trzustki. Około 80% stanowią komórki B, wytwarzające insulinę; pozostałe to komórki A. Razem tworzą gruczoł dokrewny trzustki.",
+"pow":"schemat, bez skali"
 },
 {
 "id":"p-t-komorki-srodpecherzykowe",
@@ -1762,10 +1724,10 @@
 "alias":[
 "komórki śródgronowe"
 ],
-"bo":1,
-"boi":"Bochenek (s. 344, ryc. 215): końcowy odcinek wstawki wchodzi nimi do środka pęcherzyka."
+"pow":"schemat, bez skali"
 }
-]
+],
+"pow":"schemat, bez skali"
 },
 {
 "id":"p-t-blaszka-treitza",
@@ -1773,9 +1735,7 @@
 "en":"~Treitz fascia",
 "typ":"blona",
 "s":"338",
-"i":"Warstwa łącznotkankowa za trzustką, powstała ze zlepienia blaszki tylnej krezki grzbietowej z otrzewną ścienną. Spaja powierzchnię tylną trzustki z tworami tylnej ściany brzucha: mocniej w obrębie głowy, słabiej w obrębie trzonu na lewo od kręgosłupa.",
-"bo":1,
-"boi":"Bochenek (s. 338) nazywa tak warstwę zlepienia za trzustką; dzięki niej trzustkę można operacyjnie odkleić od podłoża."
+"i":"Warstwa łącznotkankowa za trzustką, powstała ze zlepienia blaszki tylnej krezki grzbietowej z otrzewną ścienną. Spaja powierzchnię tylną trzustki z tworami tylnej ściany brzucha: mocniej w obrębie głowy, słabiej w obrębie trzonu na lewo od kręgosłupa. Dzięki niej trzustkę można operacyjnie odkleić od podłoża."
 },
 {
 "id":"p-t-punkt-desjardinsa",
@@ -1783,13 +1743,11 @@
 "en":"~Desjardins point",
 "typ":"linia-or",
 "s":"341",
-"i":"Punkt na przedniej ścianie brzucha, na linii łączącej pępek ze szczytem prawego dołu pachowego, 5–7 cm od pępka. Odpowiada ujściu przewodu trzustkowego i żółciowego wspólnego do dwunastnicy.",
+"i":"Punkt na przedniej ścianie brzucha, na linii łączącej pępek ze szczytem prawego dołu pachowego, 5–7 cm od pępka. Odpowiada ujściu przewodu trzustkowego i żółciowego wspólnego do dwunastnicy. Punkt podany przez Desjardinsa.",
 "x":[
 "p-t-przewod-trzustkowy",
 "p-z-uchylek-vatera"
-],
-"bo":1,
-"boi":"Bochenek (s. 341) podaje go za Desjardinsem."
+]
 }
 ]
 },
@@ -1813,7 +1771,7 @@
 "tt":"Tętnica śledzionowa, najsilniejsza gałąź pnia trzewnego. Biegnie wężowato wzdłuż górnego brzegu trzustki i przed wnęką dzieli się na 5–8 gałęzi. W śledzionie są one tętnicami typu końcowego: zamknięcie jednej powoduje zawał.",
 "zt":"5–6 żył wnęki łączy się w żyłę śledzionową, która biegnie za trzustką i razem z krezkową górną tworzy żyłę wrotną.",
 "lt":"Węzły trzustkowo-śledzionowe wzdłuż tętnicy śledzionowej, dalej węzły trzewne.",
-"nt":"Splot śledzionowy na tętnicy śledzionowej.",
+"nt":"Splot śledzionowy na tętnicy śledzionowej. Splot pochodzi głównie z lewej części splotu trzewnego; w śledzionie zaopatruje naczynia i mięśniówkę torebki (t. V, nerwy, s. 289).",
 "s":"V 378–379, 538–539; III 210, 244"
 },
 "c":[

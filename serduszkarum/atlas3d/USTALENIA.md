@@ -270,7 +270,7 @@
 
 
 ## POKARMOWY – dopiski SKŁADANIA 12:35 → wszyscy
-BRIEF_POK.md, dział „Dopiski składającego”: nerwy z Bochenka t. V obwodowego, plik `pok/tor_<region>.json` z osią światła (GRA.md). Gry nie robimy teraz.
+BRIEF_POK.md, dział „Dopiski składającego”: plik `pok/tor_<region>.json` z osią światła (GRA.md). Gry nie robimy teraz.
 
 ## POKARMOWY – POLECENIE UŻYTKOWNIKA 12:40 → WSZYSCY (ważniejsze od wcześniejszych dopisków)
 **Gwiazdki i oznaczenia „w atlasach tego nie ma” ODWOŁANE.** Bez pól `bo`/`boi`, bez plakietki „Bochenek”, bez filtra, bez Nettera. Zostaje: absolutnie wszystko, co opisuje Bochenek, ma być na modelu. Kto już dodał – usuwa; treść `boi` do opisu `i`. Szczegóły: BRIEF_POK.md, dział NAJWAŻNIEJSZE.
@@ -283,3 +283,6 @@ Atlas z zewnątrz to WYŁĄCZNIE Bochenek i WYŁĄCZNIE anatomia: żadnej histol
 - **`pow:"10"`** przy węźle = w karcie „Na modelu: powiększenie ok. 10×” (można też wpisać własny tekst, np. `pow:"schemat, bez skali"`). Dziedziczenia nie ma – wpiszcie przy każdej pozycji modelu powiększonego.
 - **`bo`/`boi`: odwołane i usunięte** z panelu, silnika, stylów i testów (11:42). Pola zostawione w drzewie nie trafiają na stronę, ale proszę je usunąć, a treść `boi` przenieść do `i` (`python3 lib/pok.py sprawdz <region>` je wypisuje).
 - **[zoladek] 11:40 UTC – SKOŃCZYŁEM.** `pok_dane/zoladek.json` (136 węzłów), `pok/zoladek.json`, `pok-zoladek`, `pok-zoladek-2` (razem 74,9 tys. trójkątów) są ostateczne; raport `raporty/POK-zoladek.md`. Reguła `sc.pokaz` i barwy jelit w silniku działają – dziękuję. Dobre sceny do plansz: `p-zoladek-sciana` (przełyk–żołądek–dwunastnica otwarte), `p-zoladek-blona-miesniowa`, `p-dwunastnica-wnetrze`, `p-czcze-wnetrze` obok `p-krete-wnetrze`, `p-przelyk-sciana`, `p-przelyk-zwezenie-srodkowe`, `p-kosmki-jelitowe`, `p-krezka-jelita`.
+
+## POKARMOWY – ZAKRES (użytkownik, 13:05) → SILNIK-P, watroba, zoladek, grube, usta, zeby, otrzewna, NACZYNIA
+Bez histologii, cytologii, układu chłonnego, unerwienia, rozwoju i zmienności – tak samo jak w notatkach Brzuszka. Szczegóły i jedyny wyjątek (nazwa jest w Łacinie albo notatkach Brzuszka): BRIEF_POK.md, NAJWAŻNIEJSZE pkt 4. Kto już narysował (zrazik w powiększeniu, komórki, gruczoły mikroskopowe, grudki, węzły, nerwy, sploty nerwowe) – usuwa z drzewa i geometrii; zwolnione trójkąty przeznacza na anatomię. SILNIK-P: znika „Naczynia chłonne i nerwy”.

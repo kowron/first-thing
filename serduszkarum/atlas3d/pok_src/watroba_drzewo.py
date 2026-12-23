@@ -172,7 +172,7 @@ if __name__ == '__main__':
     for m in ('mapa_tetnic', 'mapa_zyl'):
         def z(n): TT.add(n['id']); [z(c) for c in n.get('c', [])]
         z(json.load(open('/home/user/first-thing/serduszkarum/data/'+m+'.json'))['drzewo'])
-    zle = [(i, x) for i, n in I.items() for x in n.get('nacz', {}).get('t', [])+n.get('nacz', {}).get('z', []) if x not in TT]; print(len(I), 'węzłów, z książki ponad atlasy (bo):', sum(1 for n in I.values() if n.get('bo')), '; nieznane naczynia:', zle); print('odsyłacze poza regionem:', sorted({x for n in I.values() for x in n.get('x', []) if x not in I}))
+    zle = [(i, x) for i, n in I.items() for x in n.get('nacz', {}).get('t', [])+n.get('nacz', {}).get('z', []) if x not in TT]; print(len(I), 'węzłów; nieznane naczynia:', zle); print('odsyłacze poza regionem:', sorted({x for n in I.values() for x in n.get('x', []) if x not in I}))
     # Łacina Brzuszka: czy wszystko ma węzeł
     LA = {(n.get('la') or '').lower().replace('lig.', 'ligamentum') for n in I.values()}; NZ = {n['n'].lower() for n in I.values()}; j = json.load(open('/home/user/first-thing/brzuszek/data/lacina.json'))
     for s in [s for q in j['worlds'] for s in q['sections'] if s['id'] in ('watroba-powierzchnie', 'watroba-naczynia', 'prep-watroba')]:

@@ -158,6 +158,10 @@
          "s": "269–270",
          "i": "Szczególnie gruba warstwa okrężna mięśni jelita krętego, wpuklona razem z zastawką. To ona zamyka zastawkę, pod kontrolą nerwów; mechanicznie zastawka zamyka się tylko przy silnie wypełnionej kątnicy. U noworodka i przy porażeniu mięśni jest niedomykalna."
         }
+       ],
+       "alias": [
+        "zastawka krętniczo-kątnicza",
+        "valvula ileocaecalis"
        ]
       },
       {
@@ -236,7 +240,7 @@
         {
          "id": "p-wezly-przedkatnicze",
          "n": "węzły na przedniej ścianie kątnicy",
-         "en": "Prececal nodes",
+         "en": "Precaecal nodes",
          "typ": "wezly",
          "s": "276",
          "i": "Pojedyncze węzły na przedniej ścianie jelita ślepego."
@@ -252,6 +256,11 @@
         }
        ]
       }
+     ],
+     "alias": [
+      "kątnica",
+      "kiszka ślepa",
+      "caecum"
      ]
     },
     {
@@ -388,7 +397,7 @@
         {
          "id": "p-wyrostek-poloz-3",
          "n": "za jelitem ślepym (zakątnicze)",
-         "en": "Retrocaecal position",
+         "en": "~Retrocaecal position of appendix",
          "typ": "odmiana",
          "s": "274",
          "i": "Ukryty za jelitem ślepym, często wtórnie zrośnięty z tylną ścianą brzucha. Najtrudniej go odnaleźć; sprzyja ropniom zakątniczym.",
@@ -436,7 +445,7 @@
          "id": "p-wyrostek-surowicza",
          "n": "błona surowicza wyrostka",
          "la": "tunica serosa",
-         "en": "Serosa of vermiform appendix",
+         "en": "~Serosa of vermiform appendix",
          "typ": "warstwa",
          "s": "275",
          "i": "Otrzewna obejmująca wyrostek z zewnątrz; przy krezeczce jej blaszki odchodzą na boki.",
@@ -466,7 +475,7 @@
          "id": "p-wyrostek-podsluzowa",
          "n": "tkanka podśluzowa wyrostka",
          "la": "tela submucosa",
-         "en": "Submucosa of vermiform appendix",
+         "en": "~Submucosa of vermiform appendix",
          "typ": "warstwa",
          "s": "275",
          "i": "Sięgają do niej grudki chłonne, które przebijają blaszkę mięśniową błony śluzowej.",
@@ -480,7 +489,10 @@
          "typ": "grudki",
          "s": "275",
          "i": "Liczne, duże grudki ułożone wokół światła pod nabłonkiem. Z powodu podobieństwa do migdałków wyrostek nazwano migdałkiem jelitowym; jego istotna czynność nie jest wyjaśniona.",
-         "pow": "10"
+         "pow": "10",
+         "alias": [
+          "migdałek jelitowy"
+         ]
         },
         {
          "id": "p-wyrostek-swiatlo",
@@ -658,6 +670,14 @@
          "x": [
           "p-faldy-polksiezycowate"
          ]
+        },
+        {
+         "id": "p-krezka-okr-wstepujacej",
+         "n": "krezka okrężnicy wstępującej",
+         "en": "Ascending mesocolon",
+         "typ": "odmiana",
+         "s": "281–282",
+         "i": "Zachowana w ok. 1/3 przypadków: zdwojenie otrzewnej przytwierdza okrężnicę do tylnej ściany brzucha i pozwala jej się przesuwać. W przeszło połowie przypadków (52%) żaden z obu pionowych odcinków krezki nie ma."
         }
        ]
       },
@@ -686,7 +706,12 @@
         "lt": "węzły wzdłuż naczyń okrężniczych",
         "nt": "przywspółczulne z n. błędnego, współczulne splotem krezkowym górnym; w ścianie splot błony mięśniowej (Auerbacha) i splot podśluzowy (Meissnera)",
         "s": "III 286–287; V 383, 538, 543"
-       }
+       },
+       "alias": [
+        "zgięcie wątrobne",
+        "flexura coli dextra",
+        "zgięcie okrężnicy wątrobne"
+       ]
       },
       {
        "id": "p-okreznica-poprzeczna",
@@ -768,7 +793,7 @@
         {
          "id": "p-nasada-krezki-okr-poprzecznej",
          "n": "nasada krezki okrężnicy poprzecznej",
-         "en": "Root of transverse mesocolon",
+         "en": "~Root of transverse mesocolon",
          "typ": "linia",
          "s": "180, 284",
          "i": "Przyczep krezki na tylnej ścianie brzucha: wzdłuż przedniego brzegu trzustki, z prawa na lewo i nieco ku górze."
@@ -846,7 +871,12 @@
         "lt": "węzły wzdłuż naczyń okrężniczych lewych",
         "nt": "przywspółczulne z części krzyżowej (nn. trzewne miedniczne), współczulne splotem krezkowym dolnym",
         "s": "III 286–287; V 388, 539, 543"
-       }
+       },
+       "alias": [
+        "zgięcie śledzionowe",
+        "flexura coli sinistra",
+        "zgięcie okrężnicy śledzionowe"
+       ]
       },
       {
        "id": "p-okreznica-zstepujaca",
@@ -855,7 +885,7 @@
        "en": "Descending colon",
        "typ": "odcinek",
        "s": "284–285",
-       "i": "Od zgięcia lewego do grzebienia biodrowego; nieco dłuższa od wstępującej, ale węższa, bo zwykle obkurczona. U góry biegnie słabym łukiem wzdłuż bocznego brzegu nerki lewej, niżej prosto na mięśniu czworobocznym lędźwi, bocznie od mięśnia lędźwiowo-udowego. Zwykle zaotrzewnowa; krezka w ok. 1/4 przypadków.",
+       "i": "Od zgięcia lewego do grzebienia biodrowego; nieco dłuższa od wstępującej, ale węższa, bo zwykle obkurczona. U góry biegnie słabym łukiem wzdłuż bocznego brzegu nerki lewej, niżej prosto na mięśniu czworobocznym lędźwi, bocznie od mięśnia lędźwiowo-udowego. Zwykle zaotrzewnowa.",
        "nacz": {
         "t": [
          "t-okreznicza-lewa",
@@ -871,7 +901,17 @@
         "lt": "węzły wzdłuż naczyń okrężniczych lewych",
         "nt": "przywspółczulne z części krzyżowej (nn. trzewne miedniczne), współczulne splotem krezkowym dolnym",
         "s": "III 286–287; V 388, 539, 543"
-       }
+       },
+       "c": [
+        {
+         "id": "p-krezka-okr-zstepujacej",
+         "n": "krezka okrężnicy zstępującej",
+         "en": "Descending mesocolon",
+         "typ": "odmiana",
+         "s": "281–282",
+         "i": "Zachowana w ok. 1/4 przypadków; wtedy odcinek jest ruchomy, zamiast leżeć zaotrzewnowo."
+        }
+       ]
       },
       {
        "id": "p-okreznica-esowata",
@@ -952,7 +992,7 @@
         {
          "id": "p-nasada-krezki-esicy",
          "n": "nasada krezki okrężnicy esowatej",
-         "en": "Root of sigmoid mesocolon",
+         "en": "~Root of sigmoid mesocolon",
          "typ": "linia",
          "s": "286",
          "i": "Zygzak: krótki odcinek w dół na mięśniu biodrowym, potem ku górze przez mięsień lędźwiowo-udowy i lewy moczowód do kąta na wysokości wzgórka, stąd znów w dół przez naczynia biodrowe wspólne do granicy S2 i S3. U wierzchołka kąta otwiera się zachyłek międzyesowaty.",
@@ -997,6 +1037,10 @@
           }
          ]
         }
+       ],
+       "alias": [
+        "esica",
+        "colon s-romanum"
        ]
       },
       {
@@ -1062,7 +1106,7 @@
          "id": "p-okr-splot-meissnera",
          "n": "splot nerwowy podśluzowy (Meissnera)",
          "la": "plexus submucosus",
-         "en": "Submucous plexus",
+         "en": "Submucosal plexus",
          "typ": "nerw",
          "s": "287",
          "i": "W tkance podśluzowej; unerwia błonę śluzową.",
@@ -1092,7 +1136,7 @@
          "id": "p-okr-grudki",
          "n": "grudki chłonne samotne okrężnicy",
          "la": "noduli lymphatici solitarii",
-         "en": "Solitary lymphoid nodules of large intestine",
+         "en": "~Solitary lymphoid nodules of large intestine",
          "typ": "grudki",
          "s": "279",
          "i": "Małe, okrągławe wyniosłości na gładkiej śluzówce; wnikają w głąb tkanki podśluzowej.",
@@ -1164,7 +1208,7 @@
          "id": "p-zgiecie-krzyzowe",
          "n": "zgięcie krzyżowe",
          "la": "flexura sacralis",
-         "en": "Sacral flexure",
+         "en": "Sacral flexure of rectum",
          "typ": "linia",
          "s": "287–288",
          "i": "Łuk wypukły ku tyłowi, zgodny z krzywizną kości krzyżowej i guzicznej."
@@ -1172,7 +1216,7 @@
         {
          "id": "p-wygiecia-boczne-odbytnicy",
          "n": "wygięcia boczne odbytnicy",
-         "en": "Lateral flexures",
+         "en": "Lateral flexures of rectum",
          "typ": "linia",
          "s": "288",
          "i": "2–4 wygięcia w płaszczyźnie czołowej, rozdzielone wcięciami poprzecznymi na przemian z prawej i z lewej. Od wewnątrz każdemu wcięciu odpowiada fałd poprzeczny."
@@ -1189,7 +1233,7 @@
           {
            "id": "p-fald-poprzeczny-gorny",
            "n": "fałd poprzeczny najwyższy",
-           "en": "Superior transverse rectal fold",
+           "en": "~Superior transverse rectal fold",
            "typ": "fald",
            "s": "293",
            "i": "Zwykle po stronie lewej, 9–10 cm nad odbytem.",
@@ -1198,16 +1242,19 @@
           {
            "id": "p-fald-kohlrauscha",
            "n": "fałd środkowy (Kohlrauscha)",
-           "en": "Middle transverse rectal fold",
+           "en": "~Middle transverse rectal fold",
            "typ": "fald",
            "s": "293",
            "i": "Najsilniejszy, po stronie prawej, 6–8 cm nad odbytem; łatwo wyczuć go palcem. Leży na wysokości połączenia kości krzyżowej z guziczną, tam gdzie dno zagłębienia odbytniczo-pęcherzowego.",
-           "nr": 2
+           "nr": 2,
+           "alias": [
+            "fałd Kohlrauscha"
+           ]
           },
           {
            "id": "p-fald-poprzeczny-dolny",
            "n": "fałd poprzeczny najniższy",
-           "en": "Inferior transverse rectal fold",
+           "en": "~Inferior transverse rectal fold",
            "typ": "fald",
            "s": "293",
            "i": "Najmniej stały, zwykle po stronie lewej, 4–5 cm nad odbytem.",
@@ -1260,7 +1307,11 @@
            "en": "Anal columns",
            "typ": "fald",
            "s": "294",
-           "i": "5–10 podłużnych fałdów długości ok. 2 cm, ku dołowi coraz wyższych i szerszych. Wewnątrz mają podłużne pasma mięśni i sploty żylne."
+           "i": "5–10 podłużnych fałdów długości ok. 2 cm, ku dołowi coraz wyższych i szerszych. Wewnątrz mają podłużne pasma mięśni i sploty żylne.",
+           "alias": [
+            "słupy odbytnicze",
+            "słupy odbytu"
+           ]
           },
           {
            "id": "p-zatoki-odbytnicze",
@@ -1367,6 +1418,12 @@
           }
          ]
         }
+       ],
+       "alias": [
+        "pars perinealis recti",
+        "część kroczowa",
+        "kanał odbytowy",
+        "kanał odbytu"
        ]
       },
       {
@@ -1514,7 +1571,7 @@
          "id": "p-m-odbytniczo-cewkowy",
          "n": "mięsień odbytniczo-cewkowy",
          "la": "musculus rectourethralis",
-         "en": "Recto-urethralis muscle",
+         "en": "~Recto-urethral muscle",
          "typ": "miesien",
          "s": "IV 403",
          "i": "U mężczyzny, poniżej poprzedniego: do cewki moczowej. U kobiety odpowiada mu mięsień odbytniczo-pochwowy (m. rectovaginalis)."
@@ -1557,7 +1614,7 @@
          "id": "p-splot-odbytniczy-wewnetrzny",
          "n": "splot odbytniczy wewnętrzny",
          "la": "plexus rectalis internus",
-         "en": "Internal rectal venous plexus",
+         "en": "~Internal rectal venous plexus",
          "typ": "naczynia",
          "s": "295–296; V 535",
          "i": "W tkance podśluzowej, w słupach odbytniczych i pod nimi. Licznymi gałązkami przebija mięśniówkę do splotu zewnętrznego.",
@@ -1576,7 +1633,7 @@
          "id": "p-splot-odbytniczy-zewnetrzny",
          "n": "splot odbytniczy zewnętrzny",
          "la": "plexus rectalis externus",
-         "en": "External rectal venous plexus",
+         "en": "~External rectal venous plexus",
          "typ": "naczynia",
          "s": "296; V 535",
          "i": "Na zewnętrznej powierzchni błony mięśniowej. Górna część uchodzi do ż. odbytniczej górnej (bez zastawek), środkowa do środkowych, dolna do dolnych."
@@ -1660,7 +1717,7 @@
         {
          "id": "p-wezly-krzyzowe",
          "n": "węzły krzyżowe",
-         "en": "Sacral nodes",
+         "en": "~Sacral nodes",
          "typ": "wezly",
          "s": "296",
          "i": "Przed kością krzyżową; płynie do nich chłonka z części miednicznej odbytnicy."
