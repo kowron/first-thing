@@ -7,3 +7,4 @@
 - 16:27 gra z atlasu = cała trasa SCALENIE (calosc.out.js, startObiekt działa); pierwszy spacer zawsze z jamy ustnej; próby c.txt (obok, wkrótce, lista, Esc, klawiatura, stuk w model, wstecz) przechodzą na telefonie. Zostaje: pc/tab, 5× z nową grą, brak sieci, testy_pok, testy_panel, dzień, opis w osadz_pok.md
 - 16:31 5 wejść z nową grą na telefonie: sterta 22,9/25,8/26,1/26,7/26,8 MB, węzły ok. 3000, nasłuchy ok. 240 – bez wycieku. Obrót na poziomo: prośba Gra.obrot() w USTALENIA. testy.txt napisane, puszczam.
 - 16:43 dołożone: maskotka stoi nad tytułem dynamicznie (przegląd dodał przycisk „Spis”), min. 2,3 s napisu przy pierwszym spacerze, obrót tunelu (Gra.obrot). testy.txt 31/32 → poprawiony sprawdzian napisu, puszczone tel/tab/pc; testy_pok: wszystko ok poza znanym „9 podpisów jamy ustnej”; testy_panel w toku
+- **[składający, 17:47]** Limit może się skończyć przed 18:00. Zostaw stan, który się buduje, i wpisz tu, co zrobione i co dalej.

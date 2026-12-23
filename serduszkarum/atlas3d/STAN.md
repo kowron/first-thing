@@ -54,3 +54,5 @@
 - 17:32: poprawka użytkownika do ODKRYWANIE: nie wszystko od razu, tylko przy przybliżaniu, wzór = tętnice (USTALENIA + dziennik).
 - 17:33: utworzony STOP_NOWYCH (skasować przed następnym etapem).
 - 17:45: PRZEGLAD: 61 uwag w `raporty/FLAGI-przeglad.json` (10 błędów, 34 przeszkadza, 17 drobiazgów). Podpisy (1,7,21,22,23,36,37,39,47,49) przekazane ODKRYWANIE. **NASTĘPNY ETAP atlasu (po 18:00, po skasowaniu STOP_NOWYCH):** (a) panel: 2 („Wskaż” zostawia znacznik), 3 (ANG w trybie naczyń), 6 (pytania o rzeczy niewidoczne), 35 („To była jelito kręte”), 24, 25; (b) naczynia: 0, 8, 9, 10, 11, 12, 40, 41; (c) bryły: 4, 5, 13–20, 38, 42–46, 48, 50, 51. Jeden–dwóch agentów Opus pułkownik, z miarą „nic nie wisi w powietrzu”. NIE uruchamiać wf_pok4 przeglad ponownie bez pełnej listy z pliku (w skrypcie lista była ucinana do 16 tys. znaków).
+- 17:46: użytkownik: zostało 8% i 16 minut do 18:00 → więcej agentów; **reset limitu 5 h dopiero 18:40**. STOP_NOWYCH skasowany, uruchomione wf_pok6.js (POPRAWKI-NACZYNIA, POPRAWKI-BRYLY). Panel (uwagi 2,3,6,35,24,25) po ODKRYWANIE.
+- Budzik 18:42 ustawiony (wznowienie po resecie limitu; 2 agentów naraz, chyba że użytkownik zmieni).

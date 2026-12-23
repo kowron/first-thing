@@ -149,3 +149,8 @@
 /* ——— mniej ruchu */
 .gra-spok *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){.gra-start b{animation:none}}
+
+/* ——— gra zawsze w poziomie: przy pionowym trzymaniu cały ekran gry obrócony o 90° (panel/obrot.js); marginesy bezpieczne idą razem z obrotem */
+.gra.gra-obr{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);transform-origin:50% 50%;--sl:env(safe-area-inset-top,0px);--st:env(safe-area-inset-right,0px);--sr:env(safe-area-inset-bottom,0px);--sb:env(safe-area-inset-left,0px)}
+.gra-obroc{position:absolute;inset:0;z-index:60;display:grid;place-items:center;background:rgba(44,8,30,.88);transition:opacity .35s;touch-action:none}.gra-obroc.z{opacity:0;pointer-events:none}.gra-obroc>div{display:grid;justify-items:center;gap:6px;text-align:center;width:min(300px,80vmin)}.gra-obr .gra-obroc>div{transform:rotate(-90deg)}.gra-obroc svg{width:132px;height:132px}.gra-obroc b{font-size:20px}.gra-obroc span{opacity:.9;font-size:15px}.gra-obroc .tel{transform-origin:60px 60px;animation:graobroc 1.7s cubic-bezier(.5,0,.2,1) infinite}@keyframes graobroc{0%,18%{transform:none}62%,100%{transform:rotate(-90deg)}}
+@media(prefers-reduced-motion:reduce){.gra-obroc .tel{animation:none;transform:rotate(-90deg)}}

@@ -3,7 +3,7 @@ const { max, min, round } = Math;
 //            udział rozdzielczości, trójkąty (× budżet), warstwy futra (×), drobinki (×)
 const ST = [[1, 1, 1, 1], [.90, .92, 1, 1], [.80, .80, .85, .8], [.72, .66, .7, .6], [.64, .52, .55, .4], [.56, .40, .42, .25]];
 export function jakosc({ P, S, mask, kur, wymiar, staly }) {
-  const G = P.G, tab = P.dot && G.clientWidth > 700, FUTRO = P.dot ? tab ? 20 : 14 : 30, Q = { sr: 16, poziom: 0, dpr: 1, limit: 2e5, ms: P.dot ? 2.4 : 3.2, spadki: 0 }; let licz = 0, dobrze = 0, zakaz = -1, zakazDo = 0;
+  const G = P.G, tab = P.dot && P.tablet, FUTRO = P.dot ? tab ? 20 : 14 : 30, Q = { sr: 16, poziom: 0, dpr: 1, limit: 2e5, ms: P.dot ? 2.4 : 3.2, spadki: 0 }; let licz = 0, dobrze = 0, zakaz = -1, zakazDo = 0;
   Q.ustaw = () => { const j = P.jakosc, s = ST[Q.poziom], d0 = min(devicePixelRatio || 1, j?.dpr || (P.dot ? 1.6 : 1.75)); Q.dpr = max(P.dot ? .7 : .8, round(d0 * s[0] * 100) / 100); Q.limit = (P.dot ? tab ? 24e4 : 19e4 : 32e4) * s[1]; if (Q.poziom || Q.ruszane) { mask.warstwy?.(round((mask.warstw0 || FUTRO) * s[2])); Q.ruszane = true } if (kur.geometry.drawRange) kur.geometry.setDrawRange(0, round(kur.geometry.attributes.position.count * s[3])) };
   const zmien = n => { Q.poziom = n; Q.ustaw(); wymiar(); licz = dobrze = 0; Q.spadki++ };
   /** ms = czas klatki (między kolejnymi rysowaniami) */

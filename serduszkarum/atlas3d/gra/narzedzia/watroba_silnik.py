@@ -5,7 +5,7 @@ def z(a, b, co='', n=1):
     if a not in s: print('BRAK', co or a[:90]); return
     s = s.replace(a, b) if n == 0 else s.replace(a, b, n)
 # — tylko strona próbna: ścieżki i świat
-for a in ('silnik/', 'panel.js', 'wyzwania.js', 'swiat/mikro.js'): z(f"'./{a}", f"'../{a}", n=0)
+for a in ('silnik/', 'panel.js', 'panel/', 'wyzwania.js', 'swiat/mikro.js'): z(f"'./{a}", f"'../{a}", n=0)
 z("'./swiat/calosc.js'", "'./watroba_przed.js'")
 # (1) światy o własnej skali: punkty wejść z układu świata do milimetrów
 z("const d = vA.copy(G0.ramka(q).p).sub(poz).length() / g.k; if (d < bd)", "const d = vA.copy(swiatP(G0, G0.ramka(q).p)).sub(poz).length() / kw; if (d < bd)", '1a blask')

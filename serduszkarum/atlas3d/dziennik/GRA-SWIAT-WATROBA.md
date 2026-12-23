@@ -7,3 +7,5 @@
 - 16:29 Wszystkie przejścia tam i z powrotem działają (pętla: brodawka → przewody → wrotna → zrazik → zatoka → hepatocyt → kanalik → przewody). Dalej: skurcz pęcherzyka z wyrzutem, telefon, bot, budżet, dopieszczanie.
 - 16:35 Zjazd z prądem żółci jednym ciągiem kanalik → dwunastnica (ok. 45 s) działa; skurcz pęcherzyka wyrzuca aż do dwunastnicy; marsz bez utknięć (narzedzia/watroba_marsz.js), budżet telefonu ≤ 75 tys. trójkątów. Teraz oglądanie z bliska i dopieszczanie.
 - 16:38 Znaki na podłodze (płacik klasyczny, czynnościowy, gronko), skurcz pęcherzyka z dymkiem, pęknięcia siatki zrazika naprawione. Trwa dopieszczanie i sprawdziany.
+- 16:44 Strona próbna przeniesiona na scalony silnik gra/gra.js (kopia 16:44). STOP_NOWYCH pojawił się o 16:33 – ja kończę normalnie.
+- **[składający, 17:47]** Limit może się skończyć przed 18:00. Zostaw stan, który się buduje, i wpisz tu, co zrobione i co dalej.

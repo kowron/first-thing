@@ -12,6 +12,7 @@ import { mapa } from './panel/mapa.js';
 import { menuPauzy, oknoUstawien, oknoZrodel } from './panel/ustawienia.js';
 import { oknoWstepu } from './panel/wstep.js';
 import { mysz } from './panel/mysz.js';
+import { obracanie, dotykowe } from './panel/obrot.js';
 export { kartaHTML };
 
 const JAKOSC = { telefon: { jak: .7, dpr: 1.25, maska: 'telefon' }, tablet: { jak: .85, dpr: 1.5, maska: 'tablet' }, komputer: { jak: 1, dpr: 1.75, maska: 'komputer' } };
@@ -19,7 +20,7 @@ const KLAW = { KeyW: 'g', ArrowUp: 'g', KeyS: 'd', ArrowDown: 'd', KeyA: 'l', Ar
 
 export function panel(el, o) {
   const na = o.na || {}; if (o.dane) ustawDane(o.dane);
-  const dot = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 1 && innerWidth < 1100;
+  const dot = dotykowe();
   const G = e('div', 'gra ' + (dot ? 'gra-tel' : 'gra-pc')); el.append(G); G.lang = 'pl';
   G.addEventListener('scroll', () => { G.scrollTop = G.scrollLeft = 0 }); // nic nie może przesunąć całego ekranu (starsze Safari nie zna overflow:clip)
   let ust = ustawienia(), zwiniety = false;
@@ -85,7 +86,7 @@ export function panel(el, o) {
     if (co == 'jezyk') kolejka.odswiez(); if (co == 'jakosc') na.jakosc?.(u.jakosc); if (co == 'spokojny') na.spokojny?.(czytaj('spokojny', false));
   }
   zastosuj(ust);
-  const wstep = () => oknoWstepu(okna, { dotyk: dot, poZamknieciu: () => zapisz('wstep', 1) });
+  const wstep = () => oknoWstepu(okna, { dotyk: dot, poZamknieciu: () => { zapisz('wstep', 1); Ob.pelny() } });
   const otworzUstawienia = () => oknoUstawien(okna, { zmiana: zastosuj, wstep, restart: na.odnow && (() => { okna.zamknijWszystkie(); na.odnow() }) });
   const pauzaMenu = () => { if (okna.ile()) return; menuPauzy(okna, { dziennik: otworzDziennik, mapa: otworzMape, ust: otworzUstawienia, zrodla: () => oknoZrodel(okna), wyjdz: () => { okna.zamknijWszystkie(); na.wyjdz?.() } }) };
   ma.addEventListener('click', otworzMape); dz.addEventListener('click', otworzDziennik); pa.addEventListener('click', pauzaMenu);
@@ -115,14 +116,15 @@ export function panel(el, o) {
   const R = 46;
   pl.addEventListener('pointerdown', ev => {
     pl.focus({ preventScroll: true }); try { pl.setPointerCapture(ev.pointerId) } catch { }
-    const b = G.getBoundingClientRect();
-    if (ev.pointerType != 'mouse' && gal == null && ev.clientX - b.left < G.clientWidth * .46) { gal = { id: ev.pointerId, x: ev.clientX, y: ev.clientY }; ga.style.left = ev.clientX - b.left + 'px'; ga.style.bottom = b.bottom - ev.clientY + 'px'; ga.classList.add('w') }
-    else if (kam == null) kam = { id: ev.pointerId, x: ev.clientX, y: ev.clientY };
+    const q = lok(ev);
+    if (ev.pointerType != 'mouse' && gal == null && q.x < G.clientWidth * .46) { gal = { id: ev.pointerId, x: q.x, y: q.y }; ga.style.left = q.x + 'px'; ga.style.bottom = G.clientHeight - q.y + 'px'; ga.classList.add('w') }
+    else if (kam == null) kam = { id: ev.pointerId, x: q.x, y: q.y };
   });
   pl.addEventListener('pointermove', ev => {
     if (my?.jest()) { kam = null; return }
-    if (gal && ev.pointerId == gal.id) { let x = (ev.clientX - gal.x) / R, y = (ev.clientY - gal.y) / R; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l } ga.firstChild.style.transform = `translate(${x * R}px,${y * R}px)`; const m = Math.max(0, Math.min(1, (Math.min(l, 1) - .12) / .8)); we.x = l ? x / Math.min(1, l) * m : 0; we.y = l ? -y / Math.min(1, l) * m : 0; we.biegG = l > 1.25 }
-    else if (kam && ev.pointerId == kam.id) { const q = (ev.pointerType == 'mouse' ? 1 : 1.5) * ust.czulosc; we.dx += (ev.clientX - kam.x) * q * (ust.odwrocX ? -1 : 1); we.dy += (ev.clientY - kam.y) * q * (ust.odwrocY ? -1 : 1); kam.x = ev.clientX; kam.y = ev.clientY }
+    const p = lok(ev);
+    if (gal && ev.pointerId == gal.id) { let x = (p.x - gal.x) / R, y = (p.y - gal.y) / R; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l } ga.firstChild.style.transform = `translate(${x * R}px,${y * R}px)`; const m = Math.max(0, Math.min(1, (Math.min(l, 1) - .12) / .8)); we.x = l ? x / Math.min(1, l) * m : 0; we.y = l ? -y / Math.min(1, l) * m : 0; we.biegG = l > 1.25 }
+    else if (kam && ev.pointerId == kam.id) { const q = (ev.pointerType == 'mouse' ? 1 : 1.5) * ust.czulosc; we.dx += (p.x - kam.x) * q * (ust.odwrocX ? -1 : 1); we.dy += (p.y - kam.y) * q * (ust.odwrocY ? -1 : 1); kam.x = p.x; kam.y = p.y }
   });
   const koniecDotyku = ev => { if (gal && ev.pointerId == gal.id) { gal = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' } if (kam && ev.pointerId == kam.id) kam = null };
   for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) pl.addEventListener(t, koniecDotyku);
@@ -138,18 +140,19 @@ export function panel(el, o) {
   trzymany(sk, v => { we.skok = v; if (v) we.skokN = true }); trzymany(nu, v => we.nur = v); ak.addEventListener('click', () => { we.akcja = true });
 
   // gra-niski = poziomy telefon (szerokość warunkiem, żeby pionowy z otwartą klawiaturą ekranową nie zmieniał układu)
-  const roz = () => { G.classList.toggle('gra-szer', G.clientWidth > 700); G.classList.toggle('gra-niski', G.clientHeight < 500 && G.clientWidth > 600); if (okna.ile()) na.odrysuj?.() };
+  const Ob = obracanie({ el, G, zmiana: () => roz() }), lok = ev => Ob.punkt(ev);
+  function roz() { G.classList.toggle('gra-szer', G.clientWidth > 700); G.classList.toggle('gra-niski', G.clientHeight < 500 && G.clientWidth > 600); if (okna.ile()) na.odrysuj?.() }
   roz();
 
   return {
-    G, pl, we, dot, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
+    G, pl, we, dot, tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600, get obrot() { return Ob.stopnie }, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
     get ust() { return ust }, get jakosc() { return JAKOSC[ust.jakosc] || null },
     gotowe() {
       st.classList.add('z'); setTimeout(() => st.remove(), 900); licznik(); odswiezRog();
       const podpowiedz = () => { if (!dot || !ust.podpowiedzi) return; wsk.classList.add('w'); const z = () => setTimeout(() => wsk.classList.remove('w'), 1200); pl.addEventListener('pointerdown', z, { once: true }); setTimeout(z, 9000) };
       // wstęp tylko przy pierwszym wejściu; zautomatyzowane przeglądarki (testy) pomijają go, chyba że adres ma ?wstep
       const chce = /[?&]wstep\b/.test(location.search) || !navigator.webdriver && !czytaj('wstep', 0);
-      if (chce) setTimeout(() => wstep(), 0); else podpowiedz(); // po wstępie podpowiedź byłaby powtórką // setTimeout: gra po gotowe() sama ustawia fokus na obrazie
+      if (chce) Ob.podpowiedz(() => setTimeout(() => wstep(), 0)); else { podpowiedz(); Ob.podpowiedz(); pl.addEventListener('pointerup', () => Ob.pelny(), { once: true }) } // po wstępie podpowiedź byłaby powtórką // setTimeout: gra po gotowe() sama ustawia fokus na obrazie
     },
     /** karta w zasięgu (dane) albo null */
     karta(k) { if (k?.id && odkryj(k.id)) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.ustaw(k) },
@@ -168,6 +171,6 @@ export function panel(el, o) {
       const z = b('gra-glowny', 'Zostaję tu', () => okna.zamknij(w)); b('', 'Przejrzyj dziennik', () => { okna.zamknij(w); otworzDziennik() }); if (od) b('', 'Od początku', () => { okna.zamknij(w); od() });
       const w = okna.otworz({ el: el_, nazwa: 'koniec', fokus: z });
     },
-    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); clearTimeout(dymCzas); my?.zniszcz(); kolejka.zniszcz(); G.remove() }
+    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); clearTimeout(dymCzas); my?.zniszcz(); Ob.zniszcz(); kolejka.zniszcz(); G.remove() }
   };
 }
