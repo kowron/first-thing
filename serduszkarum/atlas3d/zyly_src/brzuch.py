@@ -9,7 +9,7 @@ exec(open(TU+'/_brzuch_narz.py').read())
 # ================================================================ Ż. GŁÓWNA DOLNA: z prawego przedsionka przez przeponę, bruzdę wątroby, wzdłuż prawej strony aorty do zlania żż. biodrowych wspólnych
 GD_ = A(*[(-13.5, -122.5, 1199, 13.2), (-14.6, -118.3, 1191, 13.4), (-15.4, -115.4, 1181, 13.4), (-15.9, -114.4, 1166, 13.3), (-16, -114.2, 1150, 13), (-15.8, -114.2, 1130, 12.6), (-15.5, -113.7, 1110, 12.2), (-15.2, -112.8, 1092, 11.9), (-15, -112.9, 1078, 11.5),
            (-14.6, -113.2, 1064, 10.9), (-14.7, -116.8, 1052, 10.3), (-14.9, -120.2, 1040, 9.8), (-14.6, -120.4, 1028, 9.9), (-14.6, -119.4, 1016, 10), (-16, -118.8, 1004, 9.9), (-16.6, -118.6, 990, 9.9), (-14.9, -118, 972, 10), (-15.6, -114, 953, 10), (-19.5, -106.8, 936, 10)])
-P = gladz(krzywa(GD_[:, :3], 1.5), None, 3.); GD = D('z-glowna-dolna', P, np.interp(P[:, 2], GD_[::-1, 2], GD_[::-1, 3]), strona='S', p=1, widok=[0, 5], krok=4.)
+P = gladz(krzywa(GD_[:, :3], 1.5), None, 3.); _wg = np.exp(-((P[:, 2]-1042)/13)**2); P = P+np.c_[0*_wg, -1.8*_wg, 0*_wg]; GD = D('z-glowna-dolna', P, np.interp(P[:, 2], GD_[::-1, 2], GD_[::-1, 3])-1.3*_wg, strona='S', p=1, widok=[0, 5], krok=4.)
 def gd(z): i = np.interp(z, GD[::-1, 2], np.arange(len(GD))[::-1]); j = int(min(i, len(GD)-2)); return GD[j]+(GD[j+1]-GD[j])*(i-j)
 
 # ================================================================ ŻŻ. WĄTROBOWE: prawa, pośrednia i lewa (dwie „lewe” Bochenka) tuż pod przeponą; drobne z płata ogoniastego niżej

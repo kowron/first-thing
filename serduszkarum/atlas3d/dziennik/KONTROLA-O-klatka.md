@@ -1,0 +1,3 @@
+# KONTROLA-O-klatka – dziennik
+- 07:43 UTC start. Przeczytane: BRIEF_ODD, ODD-KLATKA, ODD-SILNIK, USTALENIA.
+- 07:50 Kopia stanu wyjściowego: cache/kopia_ko (odd_src, odd, paczka). Przebudowa z nowymi węzłami działa (20 s, splot płucny się narysował). Miarka żeber i kręgów: `python3 cache/ko/miara.py`. Znalezione rozbieżności z tekstem: szczelina skośna w linii pachowej na V żebrze (ma być 4. przestrzeń), dolna linia graniczna w linii sutkowej w 6. przestrzeni (ma być 7.), przy kręgosłupie za nisko (ma być połowa Th12), zachyłek żebrowo-przeponowy 6 cm (ma być 8–9), brzeg dolny w linii łopatkowej na 9 żebrze (ma być 9. przestrzeń/10 żebro), linie graniczne przednia i dolna nie łączą się. Poprawiam w kl_pluca.KN, kl_oplucna.KP/KD/XPP/XPL.

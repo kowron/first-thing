@@ -145,7 +145,7 @@ for c, (u, t) in enumerate([(.66, (-36, -94, 1066)), (.78, (-44, -86, 1086))], 2
 
 # ---- tt. nerkowe: na odnodze przepony i m. lędźwiowym; prawa za ż. główną dolną
 P, _ = B('FJ3476', od=ao(1045)); NEL = D('t-nerkowa', np.vstack([ao(1043.5), ao(1043.5, 85, .6), P[P[:, 0] > 17], [44, -96, 1040.5]]), (3.3, 2.7), strona='L', lustro=False, cz=1, p=1, widok=[15, 10])
-P, _ = B('FJ3576', od=ao(1045)); P = P[P[:, 0] < -2]; P = P[np.argsort(-P[:, 0])]; NEP = D('t-nerkowa', gladz(po_powierzchni(rowno(krzywa(np.vstack([ao(1044), ao(1044, -75, .6), [-3, -115.4, 1043.3], [-8, -113.8, 1042.4], [-13, -112.2, 1040.7], [-17.5, -109.6, 1038], P[P[:, 0] < -22][::2], [-45, -97, 1028.5]]), 1.), 3.), S(*KREGI), 3.), None, .8), (3.3, 2.7), strona='P', lustro=False, cz=1, p=1, widok=[-15, 10])
+P, _ = B('FJ3576', od=ao(1045)); P = P[P[:, 0] < -2]; P = P[np.argsort(-P[:, 0])]; NEP = D('t-nerkowa', gladz(po_powierzchni(rowno(krzywa(np.vstack([ao(1044), ao(1044, -75, .6), [-3, -115.4, 1043.3], [-8, -113.8, 1042.4], [-13, -112.2, 1040.7], [-17.5, -109.6, 1038], P[P[:, 0] < -22][::2], [-45, -97, 1028.5]]), 1.), 3.), S(*KREGI), 2.45), None, .8), (3.3, 2.9, 2.35, 2.35, 2.5, 2.7), strona='P', lustro=False, cz=1, p=1, widok=[-15, 10])      # za ż. główną dolną jest ciasno: tętnica węższa i tuż przy trzonie (uwaga KONTROLA-Z1)
 def nerka(str_, pien, przod, tyl, inne):
     k = dict(strona=str_, lustro=False); M = S(('Left' if str_ == 'L' else 'Right')+' kidney'); cz, W = drzewko('t-nerkowa', przod+tyl, pien, 2, p=3, r_max=1.9, min_dl=20, skala=1.1, prog=16, narzad=M, **k); drzewko('t-nerkowa', inne, W, cz, p=4, r_max=.9, min_dl=14, prog=12, narzad=M, **k)
 nerka('L', NEL, ['FJ2049', 'FJ2052', 'FJ3458', 'FJ3462', 'FJ3463'], ['FJ2054', 'FJ2053', 'FJ3473'], ['FJ3461', 'FJ3459'])
