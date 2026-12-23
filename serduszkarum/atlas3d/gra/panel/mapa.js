@@ -11,20 +11,20 @@ const KOL = ['kanal', 'odbytnica', 'krete', 'czcze', 'okreznica', 'katnica', 'wy
 const NS = 'viewBox="-122 -1512 244 772" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"';
 const f = v => Math.round(v * 10) / 10;
 
-function rysunek(kr) { // ścieżki jednej krainy: obwódka i wypełnienie
+function rysunek(kr, razy = 1, min = 0) { // ścieżki jednej krainy: obwódka i wypełnienie (w rogu grubsze, żeby było je widać)
   const kawalki = [];
   for (const [tor, a, b] of kr.tory) { if (kr.id == 'gardlo' && tor != 'p-gardlo') continue; const P = odcinekToru(tor, a, b).map(p => rzut(p, tor)); if (P.length > 1) kawalki.push(P) }
-  const [w0, w1] = GR[kr.id], rys = (kl, dod) => kawalki.map(P => {
+  const [w0, w1] = GR[kr.id].map(w => Math.max(min, w * razy)), rys = (kl, dod) => kawalki.map(P => {
     if (Math.abs(w0 - w1) < 2) return `<polyline class="${kl}" points="${P.map(p => f(p[0]) + ',' + f(p[1])).join(' ')}" stroke-width="${f((w0 + w1) / 2 + dod)}"/>`;
     return P.slice(1).map((p, i) => `<line class="${kl}" x1="${f(P[i][0])}" y1="${f(P[i][1])}" x2="${f(p[0])}" y2="${f(p[1])}" stroke-width="${f(w0 + (w1 - w0) * (i + .5) / (P.length - 1) + dod)}"/>`).join('');
   }).join('');
   return `<g data-mkr="${kr.id}" style="--k:${kr.k}">${rys('ob', 5)}${rys('wn', 0)}</g>`;
 }
-const SIEC = KOL.map(id => rysunek(KR[id])).join('');
+const SIEC = KOL.map(id => rysunek(KR[id])).join(''), SIEC_ROG = KOL.map(id => rysunek(KR[id], 1.45, 13)).join('');
 const MASKA = r => `<g class="gra-tu"><circle class="puls" r="${r * 2.2}"/><g class="glowa"><ellipse cx="${-r * .95}" cy="${r * .2}" rx="${r * .48}" ry="${r * .95}" transform="rotate(28 ${-r * .95} ${r * .2})" class="ucho"/><ellipse cx="${r * .95}" cy="${r * .2}" rx="${r * .48}" ry="${r * .95}" transform="rotate(-28 ${r * .95} ${r * .2})" class="ucho"/><circle r="${r}" class="leb"/><circle cx="${-r * .34}" cy="${r * .02}" r="${r * .17}" class="oko"/><circle cx="${r * .34}" cy="${r * .02}" r="${r * .17}" class="oko"/></g></g>`;
 
 export function mapa(okna, { skocz, krainaTeraz, dostepna }) {
-  const rog = `<svg ${NS}>${SIEC}${MASKA(26)}</svg>`;
+  const rog = `<svg ${NS.replace(/viewBox="[^"]*"/, 'viewBox="-112 -1505 224 764"')}>${SIEC_ROG}${MASKA(30)}</svg>`;
   let ost = null, teraz = null, znaczniki = [];
   const zaznacz = svg => { const o = odkryte(), ma = new Set(BAZA.karty.filter(k => o[k.id]).map(k => k.kraina)), tu = krainaTeraz(); for (const g of svg.querySelectorAll('[data-mkr]')) { g.classList.toggle('byl', ma.has(g.dataset.mkr)); g.classList.toggle('tu', g.dataset.mkr == tu) } };
   const ustawZnacznik = () => { if (!ost) return; for (const g of znaczniki) if (g.isConnected) g.setAttribute('transform', `translate(${f(ost[0])} ${f(ost[1])})`) };
@@ -41,8 +41,8 @@ export function mapa(okna, { skocz, krainaTeraz, dostepna }) {
     const kropki = BAZA.karty.filter(k => o[k.id]).map(k => { const p = naTorze(k.miejsce.tor, k.miejsce.s); if (!p) return ''; const [a, b] = rzut(p, k.miejsce.tor); return `<circle class="kr ${k.zr}" cx="${f(a)}" cy="${f(b)}" r="4.3"/>` }).join('');
     cialo.innerHTML = `<div class="gra-plan"><svg ${NS}>${SIEC}${kropki}${MASKA(10)}</svg></div>`;
     const ul = e('ul');
-    for (const kr of KRAINY) { const w = BAZA.karty.filter(k => k.kraina == kr.id), n = w.filter(k => o[k.id]).length, li = e('li'), b = guzik(dostepna(kr.id) ? '' : 'niedostepna', `<i style="background:${kr.k}"></i><span class="n">${kr.n}${kr.id == tu ? '<em>tu jesteś</em>' : dostepna(kr.id) ? '' : '<em class="nd">niedostępne w tej wersji</em>'}</span><span class="c">${n}/${w.length}</span>`); b.dataset.kr = kr.id; if (kr.id == tu) b.setAttribute('aria-current', 'location'); b.setAttribute('aria-label', `${kr.n}, odkryte ${n} z ${w.length}${kr.id == tu ? ', tu jesteś' : ''}. Skocz tam`); li.append(b); ul.append(li) }
-    const leg = e('p', 'gra-legenda', `Dotknij nazwy, żeby tam przeskoczyć.<br><span><i class="J"></i>odkryte: Junqueira</span> <span><i class="B"></i>Bochenek</span>`); const bok = e('div', 'gra-mapbok'); bok.append(ul, leg); cialo.append(bok); pudlo.append(nagl, cialo); el.append(pudlo);
+    for (const kr of KRAINY) { const w = BAZA.karty.filter(k => k.kraina == kr.id), n = w.filter(k => o[k.id]).length, li = e('li'), b = guzik(dostepna(kr.id) ? '' : 'niedostepna', `<i style="background:${kr.k}"></i><span class="n">${kr.n}${kr.id == tu ? '<em>tu jesteś</em>' : dostepna(kr.id) ? '' : '<em class="nd">wkrótce</em>'}</span><span class="c">${n}/${w.length}</span>`); b.dataset.kr = kr.id; if (kr.id == tu) b.setAttribute('aria-current', 'location'); b.setAttribute('aria-label', `${kr.n}, odkryte ${n} z ${w.length}${kr.id == tu ? ', tu jesteś' : ''}. Skocz tam`); li.append(b); ul.append(li) }
+    const leg = e('p', 'gra-legenda', `Dotknij nazwy, żeby tam przeskoczyć. <span><i class="J"></i>odkryte: Junqueira</span> <span><i class="B"></i>Bochenek</span>`); const bok = e('div', 'gra-mapbok'); bok.append(ul); cialo.append(bok); pudlo.append(nagl, cialo, leg); el.append(pudlo);
     const win = okna.otworz({ el, nazwa: 'mapa', fokus: ul.querySelector('[aria-current]') || x, poZamknieciu: () => { znaczniki = znaczniki.filter(g => g.isConnected) } });
     const svg = cialo.querySelector('svg'); zaznacz(svg); znaczniki.push(svg.querySelector('.gra-tu')); ustawZnacznik();
     x.addEventListener('click', () => okna.zamknij(win));

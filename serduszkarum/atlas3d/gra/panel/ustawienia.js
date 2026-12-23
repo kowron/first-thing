@@ -1,6 +1,6 @@
 // Pauza, ustawienia i źródła.
 import { e, guzik, IKONY } from './pomoc.js';
-import { ustawienia, zapisz, jezyk } from './magazyn.js';
+import { ustawienia, czytaj, zapisz, jezyk } from './magazyn.js';
 
 const okienko = (okna, nazwa, tytul, klasa, tresc) => { // wąskie okno z nagłówkiem i krzyżykiem
   const el = e('div', 'gra-menu ' + klasa), pudlo = e('div', 'gra-pudlo'), x = guzik('gra-x', IKONY.x, 'Zamknij'), nagl = e('header', 'gra-nagl', `<h2 id="gra-${nazwa}-t">${tytul}</h2>`); nagl.append(x); el.setAttribute('aria-labelledby', `gra-${nazwa}-t`);
@@ -22,6 +22,8 @@ export function oknoUstawien(okna, { zmiana, wstep, restart }) {
   const przelacznik = (klucz, tytul, opis) => { const b = guzik('gra-przel', '<i></i>'); b.setAttribute('role', 'switch'); b.setAttribute('aria-label', tytul); b.setAttribute('aria-checked', u[klucz]); b.addEventListener('click', () => { u[klucz] = !u[klucz]; b.setAttribute('aria-checked', u[klucz]); zapis(klucz) }); const w = wiersz(tytul, opis, b); w.classList.add('klik'); w.addEventListener('click', ev => { if (!ev.target.closest('button')) b.click() }) };
   const wybor = (tytul, opis, opcje, teraz, f) => { const s = e('div', 'gra-seg'); s.setAttribute('role', 'group'); s.setAttribute('aria-label', tytul); for (const [v, t] of opcje) { const b = guzik('', t); b.dataset.v = v; b.setAttribute('aria-pressed', v == teraz); b.addEventListener('click', () => { for (const x of s.children) x.setAttribute('aria-pressed', x == b); f(v) }); s.append(b) } return wiersz(tytul, opis, s) };
 
+  // bez przegrywania (dla tych, którzy chcą tylko oglądać i uczyć się) – klucz brzuszek:gra:spokojny, czyta go gra/wyzwania.js
+  { const jest = czytaj('spokojny', false), b = guzik('gra-przel', '<i></i>'), t = 'Spokojny spacer'; b.setAttribute('role', 'switch'); b.setAttribute('aria-label', t); b.setAttribute('aria-checked', jest); b.addEventListener('click', () => { const v = b.getAttribute('aria-checked') != 'true'; b.setAttribute('aria-checked', v); zapisz('spokojny', v); zmiana(u, 'spokojny') }); const w = wiersz(t, 'bez przegrywania: kwas i komórki nic nie zrobią', b); w.classList.add('klik'); w.addEventListener('click', ev => { if (!ev.target.closest('button')) b.click() }) }
   const zak = e('div', 'gra-suwak', `<input type="range" min="0.4" max="2" step="0.1" value="${u.czulosc}" aria-label="Czułość kamery"><output></output>`), r = zak.firstChild, out = zak.lastChild, pokaz = () => { out.textContent = Math.round(u.czulosc * 100) + '%'; r.setAttribute('aria-valuetext', out.textContent) }; pokaz();
   r.addEventListener('input', () => { u.czulosc = +r.value; pokaz(); zapis('czulosc') }); wiersz('Czułość kamery', 'jak szybko obraca się widok', zak);
   przelacznik('odwrocX', 'Odwróć obrót w bok', ''); przelacznik('odwrocY', 'Odwróć obrót góra–dół', '');

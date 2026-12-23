@@ -20,6 +20,7 @@ export function panel(el, o) {
   const na = o.na || {}; if (o.dane) ustawDane(o.dane);
   const dot = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 1 && innerWidth < 1100;
   const G = e('div', 'gra ' + (dot ? 'gra-tel' : 'gra-pc')); el.append(G); G.lang = 'pl';
+  G.addEventListener('scroll', () => { G.scrollTop = G.scrollLeft = 0 }); // nic nie może przesunąć całego ekranu (starsze Safari nie zna overflow:clip)
   let ust = ustawienia(), zwiniety = false;
 
   // ——— elementy ekranu
@@ -32,7 +33,7 @@ export function panel(el, o) {
   const kl = e('div', 'gra-klaw', '<kbd>WASD</kbd> ruch · mysz – rozglądanie · <kbd>spacja</kbd> skok · <kbd>Shift</kbd> bieg · <kbd>C</kbd> nurkowanie · <kbd>F</kbd> więcej · <kbd>J</kbd> dziennik · <kbd>M</kbd> mapa · <kbd>Esc</kbd> pauza');
   const st = e('div', 'gra-start', '<b>Zmniejszam się…</b>'), wsk = e('div', 'gra-wsk', '<span>Lewy kciuk: chodzenie</span><span>Prawy kciuk: rozglądanie</span>');
   const dym = e('div', 'gra-dymek'); dym.setAttribute('role', 'status');
-  G.append(pl, win, ga, sk, nu, ak, kl, wsk, go, ka, dym, st);
+  G.append(pl, win, go, ka, ga, sk, nu, ak, kl, wsk, dym, st); // kolejność = kolejność Tab: najpierw górny pasek i karta
   // dotyk i mysz nie zostawiają fokusu na guziku (spacja dalej skacze); z klawiatury fokus zostaje
   G.addEventListener('click', ev => { if (ev.detail > 0 && !okna.ile() && ev.target.closest('button') && !ev.target.closest('.gra-karta')) pl.focus({ preventScroll: true }) });
 
@@ -42,31 +43,34 @@ export function panel(el, o) {
   const pusc = () => { gal = null; kam = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' };
   const zer = () => { for (const k in K) K[k] = 0; we.bieg = we.skok = we.nur = we.skokN = false; we.dx = we.dy = 0; pusc(); for (const b of [sk, nu]) b.classList.remove('w') };
 
-  const okna = stosOkien(G, { pauza: v => { if (v) zer(); na.pauza?.(v) }, fokusGry: () => pl.focus({ preventScroll: true }) });
+  const okna = stosOkien(G, { pauza: v => { if (v) { zer(); dymek('') } na.pauza?.(v) }, fokusGry: () => pl.focus({ preventScroll: true }) });
 
   // ——— komunikaty
-  let dymCzas = 0; const dymek = t => { clearTimeout(dymCzas); dym.textContent = t; dym.classList.add('w'); dymCzas = setTimeout(() => dym.classList.remove('w'), 3600) };
+  let dymCzas = 0; const dymek = t => { clearTimeout(dymCzas); dym.textContent = t || ''; dym.classList.toggle('w', !!t); if (t) dymCzas = setTimeout(() => dym.classList.remove('w'), Math.min(8000, Math.max(3600, 2400 + t.length * 55))) };
 
   // ——— przenoszenie: do karty albo do krainy
   let lista = []; const wpis = kr => lista.find(l => (l.kraina || krainaZNazwy(l.n)) == kr) || (kr == 'wpust' ? lista.find(l => (l.kraina || krainaZNazwy(l.n)) == 'dno-trzon') : null);
   const gdzie = k => ({ id: k.id, kraina: k.kraina, tor: k.miejsce.tor, s: k.miejsce.s, typ: k.miejsce.typ });
   const dostepna = kr => { const d = na.dostepne?.(); if (d) return d.includes(kr); return !lista.length || !!wpis(kr) };
   const NIE_MA = 'Tej części jeszcze nie można odwiedzić w tej wersji gry';
+  const pokazTu = k => { kolejka.schowaj(); if (odkryj(k.id)) { licznik(); odswiezRog() } kolejka.ustaw(k) }; // na miejscu karta od razu się pokazuje
   function przenies(k) {
-    if (na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); kolejka.schowaj(); return true }
+    dymek('');
+    if (na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); pokazTu(k); return true }
     const w = wpis(k.kraina); if (w && na.skocz) { okna.zamknijWszystkie(); na.skocz(w.s); dymek(`Jesteś w części: ${KR[k.kraina].n}`); return true }
     dymek(NIE_MA); return false;
   }
   function doKrainy(id) {
+    dymek('');
     const w = wpis(id); if (w && na.skocz && id != 'wpust') { okna.zamknijWszystkie(); na.skocz(w.s); return }
-    const k = BAZA.karty.find(k => k.kraina == id); if (k && na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); kolejka.schowaj(); return }
+    const k = BAZA.karty.find(k => k.kraina == id); if (k && na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); return }
     if (w && na.skocz) { okna.zamknijWszystkie(); na.skocz(w.s); return }
     dymek(NIE_MA);
   }
 
   // ——— karty
   let kraina = null;
-  const wiecej = k => { if (k) otworzKarte(okna, k, { idz: null }) };
+  const wiecej = k => { if (k) otworzKarte(okna, k, { idz: przenies }) };
   const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, naRozwin: () => na.rozwin?.(), wiecej });
 
   // ——— dziennik, mapa, ustawienia, pauza
@@ -77,11 +81,11 @@ export function panel(el, o) {
   const otworzMape = () => { if (!okna.znajdz('mapa')) M.otworz() };
   function zastosuj(u, co) {
     ust = u; G.style.setProperty('--lit', u.litery); G.classList.toggle('gra-spok', u.spokoj); G.classList.toggle('gra-bezpodp', !u.podpowiedzi);
-    if (co == 'jezyk') kolejka.odswiez(); if (co == 'jakosc') na.jakosc?.(u.jakosc);
+    if (co == 'jezyk') kolejka.odswiez(); if (co == 'jakosc') na.jakosc?.(u.jakosc); if (co == 'spokojny') na.spokojny?.(czytaj('spokojny', false));
   }
   zastosuj(ust);
-  const wstep = (po) => oknoWstepu(okna, { dotyk: dot, poZamknieciu: () => { zapisz('wstep', 1); po?.() } });
-  const otworzUstawienia = () => oknoUstawien(okna, { zmiana: zastosuj, wstep: () => wstep(), restart: na.odnow && (() => { okna.zamknijWszystkie(); na.odnow() }) });
+  const wstep = () => oknoWstepu(okna, { dotyk: dot, poZamknieciu: () => zapisz('wstep', 1) });
+  const otworzUstawienia = () => oknoUstawien(okna, { zmiana: zastosuj, wstep, restart: na.odnow && (() => { okna.zamknijWszystkie(); na.odnow() }) });
   const pauzaMenu = () => { if (okna.ile()) return; menuPauzy(okna, { dziennik: otworzDziennik, mapa: otworzMape, ust: otworzUstawienia, zrodla: () => oknoZrodel(okna), wyjdz: () => { okna.zamknijWszystkie(); na.wyjdz?.() } }) };
   ma.addEventListener('click', otworzMape); dz.addEventListener('click', otworzDziennik); pa.addEventListener('click', pauzaMenu);
 
@@ -141,7 +145,7 @@ export function panel(el, o) {
       const podpowiedz = () => { if (!dot || !ust.podpowiedzi) return; wsk.classList.add('w'); const z = () => setTimeout(() => wsk.classList.remove('w'), 1200); pl.addEventListener('pointerdown', z, { once: true }); setTimeout(z, 9000) };
       // wstęp tylko przy pierwszym wejściu; zautomatyzowane przeglądarki (testy) pomijają go, chyba że adres ma ?wstep
       const chce = /[?&]wstep\b/.test(location.search) || !navigator.webdriver && !czytaj('wstep', 0);
-      if (chce) setTimeout(() => wstep(podpowiedz), 0); else podpowiedz(); // setTimeout: gra po gotowe() sama ustawia fokus na obrazie
+      if (chce) setTimeout(() => wstep(), 0); else podpowiedz(); // po wstępie podpowiedź byłaby powtórką // setTimeout: gra po gotowe() sama ustawia fokus na obrazie
     },
     /** karta w zasięgu (dane) albo null */
     karta(k) { if (k?.id && odkryj(k.id)) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.ustaw(k) },

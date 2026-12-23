@@ -44,7 +44,7 @@ zd = pr(ZE, v+n*.2); na(dz*np.exp(-(np.clip(zd-.2, 0, 9)/1.0)**2)*.35, 'ffc4b8')
 wk = np.clip(pr(gf(LZ, .8)-gf(LZ, 3.2), v)/.55, -1, 1)*(z < 1486)          # wklęsłość (+) i grzbiety (−)
 na(np.clip(wk, 0, 1)*(.42-.36*pod)*(1-mg*.4), 'a5333f'); na(np.clip(-wk, 0, 1)*.38*(1-pod), 'ffcdbd')
 # ruch podniebienia miękkiego: 0 przy kości, 1 na brzegu wolnym; języczek
-sm_ = lambda a, b, q: (lambda t: t*t*(3-2*t))(np.clip((q-a)/(b-a), 0, 1)); bl = np.minimum(F['SP'], F['BK']); rp = np.clip((y+129)/20, 0, 1)*(1-sm_(.9, 3.4, bl))*np.maximum(sm_(1450, 1467, z), 1-sm_(3.2, 5.5, ax_))*(1-sm_(12.5, 18.5, ax_))*(z < 1486)*(1-sm_(-101.5, -98.5, y))*sm_(1.12, 1.75, np.sqrt((q@u0/9.6)**2+(q@w0/4.9)**2+(q@o0/5.2)**2)); mix = np.stack([przed, np.clip(dz+pod, 0, 1), rp, np.clip(tyl+mg, 0, 1)], 1)
+sm_ = lambda a, b, q: (lambda t: t*t*(3-2*t))(np.clip((q-a)/(b-a), 0, 1)); bl = np.minimum(F['SP'], F['BK']); rp = np.clip((y+129)/20, 0, 1)*(1-sm_(.9, 3.4, bl))*np.maximum(sm_(1452, 1468, z), 1-sm_(3.2, 5.5, ax_))*(1-sm_(9.0, 17.5, ax_))*(z < 1486)*(1-sm_(-103.6, -101.2, y))*sm_(1.12, 1.75, np.sqrt((q@u0/9.6)**2+(q@w0/4.9)**2+(q@o0/5.2)**2)); mix = np.stack([przed, np.clip(dz+pod, 0, 1), rp, np.clip(tyl+mg, 0, 1)], 1)
 def koduj(a): a = np.ascontiguousarray(a); return base64.b64encode(a.tobytes()).decode()
 def morton(P): q = ((P-P.min(0))/np.ptp(P, axis=0).max()*1023).astype('i8'); r = np.zeros(len(P), 'i8'); [r.__ior__(((q[:, k] >> b_) & 1) << (3*b_+k)) for b_ in range(10) for k in range(3)]; return r
 def kolejnosc(t):

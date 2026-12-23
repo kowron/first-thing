@@ -1,0 +1,10 @@
+const { chromium } = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path'); const W = __dirname;
+const srv = http.createServer((q, r) => { const f = path.join(W, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, x) => { if (e) { r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': f.endsWith('.html') ? 'text/html' : 'text/javascript' }); r.end(x) }) });
+(async () => { await new Promise(r => srv.listen(0, r)); const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  const c = await b.newContext({ viewport: { width: 390, height: 780 }, hasTouch: true, isMobile: true }), p = await c.newPage(), er = []; p.on('pageerror', e => er.push(e.message)); p.on('console', m => /error/i.test(m.type()) && er.push(m.text().slice(0, 200)));
+  await p.goto('http://127.0.0.1:' + srv.address().port + '/panel.html?reczny=1'); await p.waitForFunction(() => /gotowe|błąd/.test(document.title), null, { timeout: 30000 });
+  await p.evaluate(() => { window.krok = (n = 1, dt = 1 / 30) => { const r = g.ren.render.bind(g.ren); g.ren.render = () => { }; for (let i = 0; i < n - 1; i++) g.krok(dt); g.ren.render = r; g.krok(dt) } });
+  await p.evaluate(() => { krok(30); g.postaw('glowna', 180, 0, 0); krok(90) }); await p.waitForTimeout(700); await p.screenshot({ path: W + '/r/tel_36_postaw.png' });
+  await p.evaluate(() => { g.postaw('glowna', 58, 0, 0); krok(30); g.skocz(180); krok(90) }); await p.waitForTimeout(700); await p.screenshot({ path: W + '/r/tel_37_skocz.png' });
+  console.log(await p.evaluate(() => ({ dc: +g.c.dc.toFixed(2), lo: g.c.lo && [g.c.lo.x, g.c.lo.y, g.c.lo.z].map(v => +v.toFixed(2)), lift: g.c.lift })));
+  console.log('błędy', [...new Set(er)].slice(0, 3)); await b.close(); srv.close() })();

@@ -37,6 +37,8 @@ z("if (we) { postaw(zb.gruczol, 6, 0, 0); g.y = 0 } else { postaw(G0, wejD.s + 5
 # 5. pęd z narządu (połykanie, fala, kaszel) liczy świat; zwieracz jak dotąd z fale[2]
 z("if (g.sw == G0) { const f = r.fale[0], Z = r.fale[2]; for (const q of [f, r.fale[1]]) if (q.z > .1) { const d = g.s - q.x; if (d > -.4 / q.y && d < 1.8 / q.y && d > 0) pw = max(pw, q.z * 7 * exp(-((d * q.y - .7) ** 2) * 2)) } const dz = g.s - Z.x; if (abs(dz) < 13 && Z.z < .45) pw += 4.2;", "if (g.sw == G0) { const Z = r.fale[2], dz = g.s - Z.x; pw = G0.pchnij(g, S, dt); if (abs(dz) < 13 && Z.z < .45) pw += 4.2;")
 z("yc = r.y(s2, x2, true) } }\n", "yc = r.y(s2, x2, true) } }\n")
+z('function ruch(dt) { const w = P.we, r = g.ru, k = g.k = r.skala(g.s)', 'function ruch(dt) { g.ru.ratuj?.(g, dt); const w = P.we, r = g.ru, k = g.k = r.skala(g.s)')
+z('if (wol < .95 && !(S.wyrzut > 0))', 'if (wol < (r.sala && s2 < r.sP ? 1.3 : .95) && !(S.wyrzut > 0))')
 # 6. ściana zęba: zamiast stawać w miejscu ślizga się wzdłuż niej; na stok wolny tylko wtedy, gdy da się go pokonać
 z("if (roz > .75) { s2 = g.s; x2 = g.x; y1 = y0 } }", "if (roz > .75) { const ya = r.y(s2, g.x), yb = r.y(g.s, x2), oa = (ya - g.y) / k < .6 && r.y(s2, g.x, true) - ya > .95 * k, ob_ = (yb - g.y) / k < .6 && r.y(g.s, x2, true) - yb > .95 * k; if (oa && (!ob_ || abs(ds) > abs(dx))) { x2 = g.x; y1 = ya } else if (ob_) { s2 = g.s; y1 = yb } else { s2 = g.s; x2 = g.x; y1 = y0 } yc = r.y(s2, x2, true) } } else if (!g.plywa && y1 > g.y + .25 * k) { const ya = r.y(s2, g.x), yb = r.y(g.s, x2); if (ya <= g.y + .1 * k) { x2 = g.x; y1 = ya } else if (yb <= g.y + .1 * k) { s2 = g.s; y1 = yb } else if (y1 > g.y + .5 * k) { s2 = g.s; x2 = g.x; y1 = min(y0, g.y) } yc = r.y(s2, x2, true) }")
 # 7. kamera: sala ma własne dosuwanie (mapy podłogi i sklepienia zamiast promienia)
@@ -56,6 +58,7 @@ z("S.t += dt; rytm();", "S.t += dt; rytm(dt);"); z("else if (!zb.gruczol && g.sw
 z("postaw(G0, start * G0.ru.L, 0, 0, .5); rytm();", "postaw(G0, start * G0.ru.L, o.start != null ? 0 : G0.start.x, 0, o.start != null ? .5 : 3.4); rytm(1);")
 od_do("wejdz: id => {", "zamknij, stan:", "wejdz: id => wejdz(id == 'wyplyn' ? { cel: id } : G0.wejscia.find(w => w.id == id)), mikro: id => mikro(G0.wejscia.find(w => w.id == id)), postaw: (id, s, x = 0, k = 0) => { if (id != 'gora') mikro(G0.wejscia.find(w => w.cel == id || w.id == id)); if (id == 'gora') G0 = GO; if (id == 'gora') for (const q of G0.kawalki) if (abs(q.a - s) < 70) ustaw(q); postaw(id == 'gora' ? G0 : mk0, s, x, k); rytm(1); ustawNastroj(1); pierwszy = true }, ")
 z('k.m.visible = d < 34;', 'k.m.visible = d < (sw.zasiegKart || 34);')
+od_do('mikro(); for (const q of G0.K)', 'S.kolej = S.kolej.filter', '')
 # 10. drugi świat główny (żołądek i dalej, glowna.js) i ciągły lot przez wpust
 z("import MIKRO from", "import { glowna } from '../swiat/glowna.js'; import { polacz } from '../swiat/wpust.js'; import dnoTrzon from '../swiat/dno-trzon.js'; import odzwiernik from '../swiat/odzwiernik.js'; import dwunastnica from '../swiat/dwunastnica.js'; import MIKRO from")
 z("const G0 = gora({", "let G0 = gora({"); z("let mk0 = null;", "const GO = G0; let GZ = null, wp = null; let mk0 = null;")

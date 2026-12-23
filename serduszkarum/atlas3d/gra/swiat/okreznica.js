@@ -13,17 +13,17 @@ export const materialGrube = (o, dod = {}) => materialSciany({ ...o, dziury: tru
  // drobne ujścia krypt (z bliska) i delikatne poprzeczne rowki
  vec2 nn=(w1.xy-.5)*vec2(.4,1.2)*tas*sr; vec4 f1=texture2D(tRozne,vUv.xy*vec2(.21,9.*uO.y)+.21); nn+=(f1.rg-.5)*.34*sr; Nw=normalize(N+(T*nn.x+B*nn.y)*.35); N=normalize(N+T*nn.x+B*nn.y); alb*=.84+.32*r.r; alb*=.95+.10*f1.g;
  // naczynia prześwitujące przez cienką błonę: drzewka tętniczek i żyłek
- vec4 n1=texture2D(tRozne,vUv.xy*vec2(.040,2.*uO.y)+.13), n2=texture2D(tRozne,vUv.xy*vec2(.094,4.*uO.y)+.57); float na=smoothstep(.55,.95,n1.b)*.75, nb=smoothstep(.62,.95,n2.b)*.5; alb=mix(alb,alb*vec3(.90,.38,.42),na*sr*(1.-tas*.6)); alb=mix(alb,alb*vec3(.80,.52,.72),nb*sr*(1.-tas*.6)*smoothstep(.4,.6,n1.r));
+ vec4 n1=texture2D(tRozne,vUv.xy*vec2(.040,2.*uO.y)+.13), n2=texture2D(tRozne,vUv.xy*vec2(.094,4.*uO.y)+.57); float na=smoothstep(.55,.95,n1.b)*.75, nb=smoothstep(.62,.95,n2.b)*.5; alb=mix(alb,alb*vec3(.90,.46,.50),na*sr*(1.-tas*.6)); alb=mix(alb,alb*vec3(.80,.52,.72),nb*sr*(1.-tas*.6)*smoothstep(.4,.6,n1.r));
  // taśma: jaśniejsze pasmo podłużnych włókien pod śluzówką
  alb*=mix(1.,.86+.34*w1.b,tas); mokro*=1.2; prze*=.8; ${dod.tresc || ''}`, po: dod.po || '' });
 // uchyłek w esicy i polip w zstępującej: wskoczenie do kieszeni / omijanie
 export default {
-  id: 'okreznica', n: 'Okrężnica', miara: u => 5.5, gest: .24, ln: 156, margines: .42, szew: 6,
-  nastroj: { uMgla: '#f7c0aa', uGlow: '#fff0d0', uGest: .029, uNieboG: '#ffe6da', uNieboD: '#b8566a', uKolKlucz: '#fff6e8', uKolLat: '#ffe2bc', uWodaK: '#e8c88a' },
-  relief(s, th, w) { let h = reliefGrube(s, th, w, w.q.id == 'okreznica-esowata' ? 5.6 : 7.2, w.q.id == 'okreznica-esowata' ? 2.4 : 3.6); const p = w.q.polip; if (p) { const d = hypot(s - p.s, kr(th, p.th) * w.r); h = max(h * gl(3.5, 9, d) + 0, 0 * h) ; h += 4.6 * exp(-pow(d / 2.7, 4)) * (1 + .10 * sin(s * 2.6) * sin(th * 38)) } const y = w.q.uchylek; if (y) { const d = hypot(s - y.s, kr(th, y.th) * w.r); h = h * gl(4, 10, d) + .9 * exp(-(((d - 5.6) / 1.3) ** 2)) - 5.2 * gl(5.2, 3.0, d) } return h },
+  id: 'okreznica', n: 'Okrężnica', miara: u => 5.5, gest: (a, b, w) => [w.q.polip, w.q.uchylek].some(p => p && b > p.s - 9 && a < p.s + 9) ? .12 : .24, ln: 156, margines: .42, szew: 6,
+  nastroj: { uMgla: '#f7c0aa', uGlow: '#ffe8cc', uGest: .029, uNieboG: '#ffe6da', uNieboD: '#b8566a', uKolKlucz: '#fff6e8', uKolLat: '#ffe2bc', uWodaK: '#e8c88a' },
+  relief(s, th, w) { let h = reliefGrube(s, th, w, w.q.id == 'okreznica-esowata' ? 5.6 : 7.2, w.q.id == 'okreznica-esowata' ? 2.4 : 3.6); const p = w.q.polip; if (p) { const d = hypot(s - p.s, kr(th, p.th) * w.r); h = max(h * gl(3.5, 9, d) + 0, 0 * h) ; h += 4.3 * pow(max(0, 1 - (d / 3.5) ** 2), .55) * (1 + .07 * sin(s * 2.6) * sin(th * 38)) - .5 * exp(-(((d - 4.1) / .7) ** 2)) } const y = w.q.uchylek; if (y) { const d = hypot(s - y.s, kr(th, y.th) * w.r); h = h * gl(4, 10, d) + .9 * exp(-(((d - 5.6) / 1.3) ** 2)) - 5.2 * gl(5.2, 3.0, d) } return h },
   barwa(s, th, i, k, m, w) { barwaGrube(s, th, i, k, m, w); const p = w.q.polip; if (p) { const d = hypot(s - p.s, kr(th, p.th) * w.r); mieszaj(k, k, C.pol, gl(3.6, 2.4, d) * .75) } m[2] = cl(m[2] + (1 - polana(s, th, w)) * .2) },
-  material: o => materialGrube(o), rozsiew: [ujscia(7.5, polana)],
+  material: o => materialGrube(o), rozsiew: [ujscia(13, polana)],
   karty: w => ({ 'okreznica-wstepujaca': [['k-boch-d-wstepujaca', .10, -.18], ['k-d-haustry', .24, .55], ['k-d-tasmy', .46, 0], ['k-d-woda', .80, -.55]], 'okreznica-poprzeczna': [['k-boch-d-zgiecie-prawe', .04, .2], ['k-boch-d-poprzeczna', .49, -.35], ['k-d-malt', .66, .5], ['k-boch-d-zgiecie-lewe', .955, 0]], 'okreznica-zstepujaca': [['k-boch-d-zstepujaca', .06, .25], ['k-d-rak', .70, -.15]], 'okreznica-esowata': [['k-boch-d-esowata', .03, -.2], ['k-d-uchylki', .335, .30], ['k-d-tab-grube', .88, -.2]] }[w.q.id] || []).map(([karta, u, th]) => ({ karta, u, th })),
   wejscia: w => w.q.id == 'okreznica-poprzeczna' ? [{ id: 'krypta-ok', n: 'gruczoł jelitowy okrężnicy', u: .225, th: .05, cel: 'krypta-okreznicy', przycisk: 'Zejdź do gruczołu', zasieg: 2.9 }] : [],
-  przystanki: [.02, .5],
+  zapis: [{ u: .02, th: 0 }, { u: .5, th: 0 }], przystanki: [.02, .5],
 };

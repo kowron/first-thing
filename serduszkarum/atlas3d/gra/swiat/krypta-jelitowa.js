@@ -10,7 +10,7 @@ export const TYPY = `
  if(s>=50.){ q.rs=0.; q.ku=0.; q.k=vec3(.98,.60,.62); q.j=vec3(.40,.12,.48); q.gj=.95; q.rj=.34; q.zi=.2; q.pa=1.; q.sw=.05; if(id>.62&&id<.74){ q.pa=0.; q.k=vec3(.55,.64,.98); q.j=vec3(.18,.12,.56); q.gj=.3; q.rj=.44; } } // Panetha, między nimi wciśnięte macierzyste
  if(s>9.&&id>.135&&id<.185){ q.ku=0.; q.pa=0.; q.po=0.; q.rs=.3; q.k=vec3(1.,.70,.28); q.j=vec3(.46,.16,.24); q.z=vec3(1.,.38,.10); q.gj=.35; q.rj=.34; q.zi=1.; q.sw=.17; }                    // dokrewna`;
 export default {
-  id: 'krypta-jelitowa', n: 'Krypta jelitowa', jedn: .008, lataR: 92, podpis: 'maskotka ma teraz wielkość krwinki', powrot: 'Wypłyń między kosmki', wroc: 'Wróć do krypty', koniec: -9,
+  id: 'krypta-jelitowa', n: 'Krypta jelitowa', jedn: .008, lataR: 68, podpis: 'maskotka ma teraz wielkość krwinki', powrot: 'Wypłyń między kosmki', wroc: 'Wróć do krypty', koniec: -9,
   nastroj: { uMgla: '#f0a4a4', uGlow: '#ffe0cc', uGest: .046, uNieboG: '#ffdcdc', uNieboD: '#82305c', uKolKlucz: '#fff0e6', uKolLat: '#ffe0bc', uWodaK: '#e8c86a' },
   zbuduj(jak, w) {
     const g = new THREE.Group(), os = []; for (let i = 0; i <= 26; i++) { const t = i / 26 * 66; os.push([1.6 * sin(t / 12) * gl(6, 24, t), -t - 2.55, 2.4 * sin(t / 16 + .5) * gl(8, 26, t)]) }
@@ -25,8 +25,8 @@ export default {
     // limfocyty śródnabłonkowe: drobne, okrągłe, ciemne jądra wciśnięte między enterocyty
     const lim = []; for (let i = 0; i < 26; i++) { const s = 8 + r() * 34, th = r() * TAU - PI; lim.push({ t: 'limfocyt', p: ru.punkt(s, th, ru.R0(s, th) + .30), r: .52 }) } g.add(kule(lim, { szcz: 2 }));
     return { ru, g, lataM: la, kraina: s => ({ n: s < 15 ? 'Krypta jelitowa: ujście' : s < 40 ? 'Krypta jelitowa: strefa podziałów' : s < 50 ? 'Krypta jelitowa: komórki macierzyste' : 'Dno krypty', k: this }),
-      karty: [{ karta: 'k-jc-krypty', s: 7, th: -.8 }, { karta: 'k-jc-mikrokosmki', s: 14, th: .8 }, { karta: 'k-jc-kubkowe', s: 21, th: -.8 }, { karta: 'k-jc-sroodnablonkowe', s: 28, th: .8 }, { karta: 'k-dokrewne-kmo', s: 36, th: -.8 }, { karta: 'k-jc-macierzyste', s: 44.5, th: .8 }, { karta: 'k-jc-paneth', s: 53, th: -.8 }, { karta: 'k-d-panetha', s: 60.5, th: .7 }],
-      wejscia: [{ id: 'w-glab', n: 'w głąb ściany', s: 57.5, th: .15, cel: 'sciana-jelita', wariant: 'cienkie', przycisk: 'Przeciśnij się w głąb ściany', zasieg: 3.6 }], mat,
-      rysuj(G, S, e) { la.visible = G.sw.glowny || !!S.przej || G.s < 24; la.dal(e.kw / .008, w.kolor, [1, .40, .30]); const t = S.t; kr.rusz(t); zi.rusz(t); B.forEach((b, i) => { const zy = .5 + .5 * sin(t * .5 + b.f), s = b.s + 2.5 * sin(t * .23 + b.f), R = ru.promien(cl(s, 0, ru.L - 2)) * b.q; ru.punkt(cl(s, 1, ru.L - 2), b.th + t * .12, R, p); Q.setFromEuler(E.set(t * .6 + b.f, t * .4, 0)); const e = b.r * gl(.02, .2, zy); M.compose(p, Q, z.set(e * 1.9, e, e)); ba.setMatrixAt(i, M) }); ba.instanceMatrix.needsUpdate = true } };
+      karty: [{ karta: 'k-jc-krypty', s: 7, th: -.8 }, { karta: 'k-jc-mikrokosmki', s: 14, th: .8 }, { karta: 'k-jc-kubkowe', s: 21, th: -.8 }, { karta: 'k-jc-sroodnablonkowe', s: 28, th: .8 }, { karta: 'k-jc-dokrewne', s: 34, th: -.8 }, { karta: 'k-jc-macierzyste', s: 44.5, th: .8 }, { karta: 'k-jc-paneth', s: 53, th: -.8 }, { karta: 'k-d-panetha', s: 60.5, th: .7 }],
+      wejscia: [{ id: 'w-glab', n: 'w głąb ściany', s: 57.5, th: .15, cel: 'sciana-jelita', wariant: 'cienkie', przycisk: 'Przeciśnij się w głąb ściany', zasieg: 3.6 }], mat, zapis: [{ s: 6, th: 0 }, { s: 42, th: 0 }], groza: [{ typ: 'panetha', s: 56, th: 0, r: 7 }, { typ: 'iga', s: 24, th: 0, r: 3 }],
+      rysuj(G, S, e) { la.visible = G.sw.glowny || !!S.przej || G.s < 24; la.dal(e.kw / .008, w.kolor, [1, .46, .42]); const t = S.t; kr.rusz(t); zi.rusz(t); B.forEach((b, i) => { const zy = .5 + .5 * sin(t * .5 + b.f), s = b.s + 2.5 * sin(t * .23 + b.f), R = ru.promien(cl(s, 0, ru.L - 2)) * b.q; ru.punkt(cl(s, 1, ru.L - 2), b.th + t * .12, R, p); Q.setFromEuler(E.set(t * .6 + b.f, t * .4, 0)); const e = b.r * gl(.02, .2, zy); M.compose(p, Q, z.set(e * 1.9, e, e)); ba.setMatrixAt(i, M) }); ba.instanceMatrix.needsUpdate = true } };
   },
 };

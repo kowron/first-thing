@@ -54,7 +54,7 @@ function figura(p) {
 /** wnętrze pełnej karty (źródło + przewijana treść). nieodkryta: tylko miejsce */
 export function pelnaHTML(k, { nieodkryta = false } = {}) {
   const kr = KR[k.kraina]?.n || '', gdzie = k.miejsce?.opis ? `<div class="gra-gdzie">${IKONY.idz}<span>${esc(kr)}${kr ? ' · ' : ''}${esc(k.miejsce.opis)}</span></div>` : '';
-  if (nieodkryta) return `<div class="zr nie">Nieodkryte miejsce</div><div class="cialo" tabindex="-1">${gdzie}<h2 id="gra-tyt">Jeszcze tu nie zaglądałeś</h2><p>Opis pojawi się sam, gdy maskotka dojdzie w to miejsce.</p></div>`;
+  if (nieodkryta) return `<div class="zr nie">Nieodkryte miejsce</div><div class="cialo" tabindex="-1">${gdzie}<h2 id="gra-tyt">To miejsce czeka na odkrycie</h2><p>Opis pojawi się sam, gdy maskotka tam dojdzie.</p></div>`;
   const tab = k.tab ? `<div class="gra-tab" tabindex="0" role="region" aria-label="Tabela"><table>${k.tab.map((w, i) => `<tr>${w.map(c => i ? `<td>${esc(c)}</td>` : `<th scope="col">${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>` : '';
   const prep = k.zr == 'J' ? preparatyKarty(k).slice(0, 2).map(figura).join('') : '';
   const o = odkryte(), linki = lista(k.polacz).map(id => BAZA.po[id]).filter(Boolean).map(x => o[x.id] ? `<button type="button" class="gra-link ${x.zr}" data-a="karta" data-id="${esc(x.id)}">${IKONY[x.zr]}<span>${esc(x.t)}</span></button>` : `<button type="button" class="gra-link nie" data-a="karta" data-id="${esc(x.id)}"><i>?</i><span>Nieodkryte: ${esc(x.miejsce?.opis || KR[x.kraina]?.n)}</span></button>`).join('');
@@ -64,7 +64,8 @@ export function pelnaHTML(k, { nieodkryta = false } = {}) {
 /** powiększenie zdjęcia – podpis autorów i licencji zostaje widoczny */
 export function zdjecie(okna, id) {
   const p = BAZA.preparaty.find(x => x.id == id); if (!p) return;
-  const el = e('div', 'gra-lupa', figura(p)), x = guzik('gra-x', IKONY.x, 'Zamknij zdjęcie'); el.append(x); el.querySelector('.gra-foto').replaceWith(el.querySelector('img'));
+  const el = e('div', 'gra-lupa', figura(p)), x = guzik('gra-x', IKONY.x, 'Zamknij zdjęcie'); el.append(x); const img = el.querySelector('img'), pan = e('div', 'gra-pan'), zb = guzik('gra-zoom', '', 'Przybliż lub oddal zdjęcie'); zb.setAttribute('aria-pressed', 'false'); zb.append(img); pan.append(zb); el.querySelector('.gra-foto').replaceWith(pan);
+  zb.addEventListener('click', () => { const d = zb.getAttribute('aria-pressed') != 'true'; zb.setAttribute('aria-pressed', d); pan.scrollLeft = d ? (pan.scrollWidth - pan.clientWidth) / 2 : 0; pan.scrollTop = d ? (pan.scrollHeight - pan.clientHeight) / 2 : 0 });
   const o = okna.otworz({ el, nazwa: 'zdjecie', fokus: x }); el.setAttribute('aria-label', p.t || 'Zdjęcie preparatu'); x.addEventListener('click', () => okna.zamknij(o));
 }
 
@@ -76,7 +77,9 @@ export function otworzKarte(okna, start, { spis = null, idz, zDziennika = false 
   function rysuj() {
     const nie = !odkryte()[k.id] && !!BAZA.po[k.id]; ar.className = 'gra-karta w ' + (nie ? 'nie' : k.zr); ar.innerHTML = pelnaHTML(k, { nieodkryta: nie }); ar.append(x, stopka); stopka.textContent = '';
     const i = spis ? spis.indexOf(k.id) : -1; if (spis && spis.length > 1) { poprz.disabled = i <= 0; nast.disabled = i < 0 || i >= spis.length - 1; stopka.append(poprz) }
-    if (idz && BAZA.po[k.id]) stopka.append(tam); stopka.append(wroc); if (spis && spis.length > 1) stopka.append(nast);
+    // przy karcie, przy której właśnie stoimy, nie ma dokąd zabierać
+    if (idz && BAZA.po[k.id] && (zDziennika || k.id != start.id)) stopka.append(tam);
+    stopka.append(wroc); if (spis && spis.length > 1) stopka.append(nast);
     for (const img of ar.querySelectorAll('img')) img.addEventListener('error', () => img.closest('figure').classList.add('bez'), { once: true });
   }
   rysuj(); const o = okna.otworz({ el, nazwa: 'karta', fokus: wroc }); wroc.focus({ preventScroll: true });

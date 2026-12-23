@@ -7,7 +7,8 @@ export function okna(G, { pauza, fokusGry }) {
   const widoczne = el => [...el.querySelectorAll(OGN)].filter(x => !x.disabled && x.getClientRects().length);
   const gora = () => stos[stos.length - 1];
   function otworz({ el, nazwa, fokus, tlo = true, poZamknieciu }) {
-    const skad = document.activeElement; el.classList.add('gra-okno'); el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true');
+    const a_ = document.activeElement, skad = a_?.matches?.(':focus-visible') ? a_ : null; // po myszy i palcu fokus wraca do gry, nie na guzik (spacja ma skakać)
+    el.classList.add('gra-okno'); el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true');
     if (stos.length) gora().el.setAttribute('inert', '');
     const o = { el, nazwa, skad, tlo, poZamknieciu }; stos.push(o); G.append(el);
     let wcisniete = null; el.addEventListener('pointerdown', ev => { wcisniete = ev.target }); el.addEventListener('click', ev => { if (ev.target == el && wcisniete == el && o.tlo) zamknij(o) });

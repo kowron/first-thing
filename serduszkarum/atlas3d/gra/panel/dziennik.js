@@ -15,7 +15,8 @@ export function dziennik(okna, { idz, krainaTeraz }) {
   const inp = narz.querySelector('input'), licz = nagl.querySelector('.gra-licz'), powt = narz.querySelector('.gra-powtorka');
   inp.value = stan.q;
   let o_ = odkryte();
-  const pasuje = k => (!stan.zr || k.zr == stan.zr) && (!stan.tylko || o_[k.id]) && (!stan.q || (o_[k.id] ? tresc(k) : bez(k.miejsce?.opis + ' ' + KRAINY.find(q => q.id == k.kraina)?.n)).includes(bez(stan.q).trim()));
+  const slowa = () => bez(stan.q).split(/\s+/).filter(Boolean); // każde słowo osobno, w dowolnej kolejności
+  const pasuje = k => { if (stan.zr && k.zr != stan.zr || stan.tylko && !o_[k.id]) return false; const l = slowa(); if (!l.length) return true; const h = o_[k.id] ? tresc(k) : bez(k.miejsce?.opis + ' ' + KRAINY.find(q => q.id == k.kraina)?.n); return l.every(w => h.includes(w)) };
   const kolejne = () => BAZA.karty.filter(k => o_[k.id] && pasuje(k)).map(k => k.id);
 
   function pozycja(k) {

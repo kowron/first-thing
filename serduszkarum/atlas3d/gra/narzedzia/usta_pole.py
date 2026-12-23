@@ -23,14 +23,14 @@ def kapG(P, r, k=0.):
 if __name__ == '__main__':
     N = np.load(T3+'/cache/us_pola.npz'); Pl = pickle.load(open(T3+'/cache/us_pola.pkl', 'rb'))['Pl']; w = WS(Yg); yq, zq = odwroc(Yg, Zg, w); tik('start', K)
     # ——— zęby (korony i korzenie z guzkami) i dziąsła
-    Zb = pickle.load(open(T3+'/cache/pok_zb_zeby.pkl', 'rb')); TG = np.full(S.k, 9., 'f4'); TD = TG.copy(); RG = TG.copy(); RD_ = TG.copy()
+    Zb = pickle.load(open(T3+'/cache/pok_zb_zeby.pkl', 'rb')); TG = np.full(S.k, 9., 'f4'); TD = TG.copy(); RG = TG.copy(); RD_ = TG.copy(); HNg = np.full(S.k, -9., 'f4'); HNd = HNg.copy(); Dg = np.full(S.k, 99., 'f4'); Dd = Dg.copy()
     for k_, d in Zb.items():
         if k_[0] == 'm': continue
-        v = np.concatenate([d['k'][0], d['r'][0]]); t = np.concatenate([d['k'][1], d['r'][1]+len(d['k'][0])]); kor = bry(*d['r'], gl=.35); f = np.minimum(bry(*d['k'], gl=.35), kor); ax3 = d['R'][2]; hh = (ox[:, None, None]-d['o'][0])*ax3[0]+(oy[None, :, None]-d['o'][1])*ax3[1]+(oz[None, None]-d['o'][2])*ax3[2]; kor = np.maximum(kor-1.15, hh-.35)
-        if k_[0] == 'g': TG = np.minimum(TG, f); RG = np.minimum(RG, kor)
-        else: TD = np.minimum(TD, f); RD_ = np.minimum(RD_, kor)
-    TG = np.minimum(TG, TG[::-1]); TD = np.minimum(TD, TD[::-1]); RG = np.minimum(RG, RG[::-1]); RD_ = np.minimum(RD_, RD_[::-1]); tik('zęby'); f4 = lambda k: N[k].astype('f4')
-    GU, GL, J, SP, L1 = f4('GU'), f4('GL'), f4('J'), f4('SP'), f4('L1'); GU = gmin(np.minimum(GU, GU[::-1]), RG, 1.2); GL = gmin(np.minimum(GL, GL[::-1]), RD_, 1.2)
+        v = np.concatenate([d['k'][0], d['r'][0]]); t = np.concatenate([d['k'][1], d['r'][1]+len(d['k'][0])]); kor = bry(*d['r'], gl=.35); f = np.minimum(bry(*d['k'], gl=.35), kor); ax3 = d['R'][2]; hh = (ox[:, None, None]-d['o'][0])*ax3[0]+(oy[None, :, None]-d['o'][1])*ax3[1]+(oz[None, None]-d['o'][2])*ax3[2]; kor = np.maximum(kor-1.15, hh-.35); pp = np.sqrt((ox[:, None, None]-d['o'][0])**2+(oy[None, :, None]-d['o'][1])**2+0*oz[None, None])
+        if k_[0] == 'g': TG = np.minimum(TG, f); RG = np.minimum(RG, kor); HNg = np.where(pp < Dg, hh, HNg); Dg = np.minimum(Dg, pp)
+        else: TD = np.minimum(TD, f); RD_ = np.minimum(RD_, kor); HNd = np.where(pp < Dd, hh, HNd); Dd = np.minimum(Dd, pp)
+    TG = np.minimum(TG, TG[::-1]); TD = np.minimum(TD, TD[::-1]); RG = np.minimum(RG, RG[::-1]); RD_ = np.minimum(RD_, RD_[::-1]); tik('zęby'); HNg = np.where(ox[:, None, None] < M, HNg[::-1], HNg); HNd = np.where(ox[:, None, None] < M, HNd[::-1], HNd); Dg = np.minimum(Dg, Dg[::-1]); Dd = np.minimum(Dd, Dd[::-1]); f4 = lambda k: N[k].astype('f4')
+    GU, GL, J, SP, L1 = f4('GU'), f4('GL'), f4('J'), f4('SP'), f4('L1'); GU = gmin(np.minimum(GU, GU[::-1]), RG, 1.2); GL = gmin(np.minimum(GL, GL[::-1]), RD_, 1.2); GU = smax(GU, gf(np.where(Dg < 13, HNg-.55-.10*np.clip(Dg-3, 0, 9), -9), .7)*np.where(AX[:, 0]+0*oy[None] > 0, 1, 1)[..., None], .8); GL = smax(GL, gf(np.where(Dd < 13, HNd-.55-.10*np.clip(Dd-3, 0, 9), -9), .7), .8)
     gU = probkuj(GU, X, Yg, Zg); gL = probkuj(GL, X, yq, zq); tU = probkuj(TG, X, Yg, Zg); tL = probkuj(TD, X, yq, zq); tik('dziąsła')
     # ——— język: cofnięty, obniżony; boki przedłużone w dół (bez nawisu)
     BG = Pl['bg']; bgx, bgy = np.abs(BG[:, 0]-M), BG[:, 1]; yj, zj = yq, zq+1.2*sm(-104, -118, yq); JJ = probkuj(J, X, yj, zj, 9.); x2, y2 = np.meshgrid(np.abs(gx-M), gy, indexing='ij')
@@ -65,7 +65,8 @@ if __name__ == '__main__':
     zl = 1452.6; sz = gf(np.interp(gy, [-190, -178, -160, -145, -135, -129, -122, -112], [8.6, 11.4, 12.4, 12.4, 10.0, 4.8, 2.2, 1.0]), 3)[None, :, None]; zz = np.exp(-((Zg-zl-3.6)/2.6)**2)+np.exp(-((Zg-zl+3.6)/2.6)**2); sz = sz-1.6*zz*sm(-172, -181, Yg)
     zgw = np.interp(gy, [-190, -181, -165, -150, -133, -124, -112], [1467.5, 1470.5, 1473.6, 1473.6, 1472, 1474, 1473])[None, :, None]; zdw = np.interp(yq[0], [-190, -181, -170, -150, -133, -120], [1443.5, 1441.4, 1441.4, 1444, 1449, 1444])[None]
     P0 = smax(smax(D2-sz, Zg-zgw-6*sm(4, -2, D2), 3.2), zdw-3*sm(1, -5, D2)-zq, 3.2); P0 = smax(P0, -9999-Yg*0, .1); sl = kapG([(0, -188.6, zl), (12, -186.0, zl-.3), (20.5, -178.5, zl-1.2)], [1.5, 1.4, .9], .5); P0 = gmin(P0, sl, .9); tik('policzki, wargi')
-    mie = gmin(gL, dD, 2.2); mie = gmin(mie, tJ, 1.5); mie = gmin(mie, np.minimum(podj, wedz), 1.1); gora = gmin(gU, np.where(D2 < 3, dP, 9.), 1.4); x_, y_, sg_ = np.abs(xx), yy, np.sign(xx); rug = np.zeros_like(ZP)
+    dD = dD+16*sm(-4.5, -1., D2); mie = gmin(gL, dD, 2.2);          # dno jamy ustnej tylko wewnątrz łuku zębów
+    mie = gmin(mie, tJ, 1.5); mie = gmin(mie, np.minimum(podj, wedz), 1.1); gora = gmin(gU, np.where(D2 < 3, dP, 9.), 1.4); x_, y_, sg_ = np.abs(xx), yy, np.sign(xx); rug = np.zeros_like(ZP)
     for k_, (y0_, dl_, am_) in enumerate([(-170.2, 8.0, .75), (-167.4, 11.0, .95), (-164.7, 12.5, .85), (-161.6, 14.0, 1.0), (-158.9, 12.0, .8), (-155.8, 13.0, .9), (-152.6, 9.5, .7), (-149.8, 7.0, .45)]): yf_ = y0_+.026*(x_-3)**2+.55*np.sin(x_*.9+k_*1.9+sg_*.8)+.4*np.sin(x_*2.3+k_*2.7+sg_*1.7); rug += am_*(.72+.28*np.sin(x_*1.6+k_+sg_))*np.exp(-((y_-yf_)/(.52+.10*np.sin(x_+k_)))**2)*np.clip((x_-1.1-.5*(k_ % 2))/1.0, 0, 1)*np.clip((dl_+1.2*sg_*np.sin(k_*2.1)-x_)/2.4, 0, 1)
     rug += .55*np.exp(-(x_/.62)**2)*np.clip((y_+167)/3, 0, 1)*np.clip((-134-y_)/8, 0, 1)+1.2*np.clip(1-((x_/1.9)**2+((y_+172.2)/2.9)**2), 0, 1)**.6; rug = 0          # fałdy poprzeczne i szew rysuje cieniowanie (usta-material.js), tu sklepienie gładkie
     gora = gmin(gora, sP, 2.0); PEL = np.minimum(gmin(mie, bK, 1.0), gmin(gora, bK, 1.0))

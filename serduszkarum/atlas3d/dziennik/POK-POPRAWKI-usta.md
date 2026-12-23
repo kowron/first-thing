@@ -9,3 +9,4 @@
 - 15:06 Runda 2 obejrzana i dobra; 76,7 tys. tr. → schodzę do 75. Potem: naczynia --siatki, zloz_pok, unaczynienie w panelu, galeria wszystkich 189, telefon/tablet/dzień, raport USTALENIA.
 - 15:14 74,7 tys. tr.; galeria 189 obejrzana (ug2) i poprawiona; naczynia --siatki puszczone. Zostało: telefon/tablet/dzień, zloz_pok, testy_pok, raport, USTALENIA.
 - 15:21 Poprawione też: mięśnie i ściana gardła nie przebijają światła (poza() drugi raz, GG z zachyłkiem gruszkowatym). Teraz ostatnie sklejenie, naczynia, testy, raport.
+- 15:25 KONIEC. 189/189, 74,7 tys. tr., 0 uwag; testy_odd 20/20; testy_pok: tylko znane 9 podpisów w tętnicach jamy ustnej na telefonie. Wpis w USTALENIA.md. Do zrobienia przez składającego: plansze.

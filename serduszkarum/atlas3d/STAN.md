@@ -42,3 +42,5 @@
 - 16:2x: PREPARATY gotowe (gra/preparaty, 9 zdjęć CC BY; NIE do repozytorium – wykluczone w kopia.sh). Pole `preparat` w kartach dopiąć ze spisu (pole karty) przy SCALENIU. Ryc. 5c to rogówka – pokazywać tylko z ostrzeżeniem.
 - 16:3x: plansza 1: dodane ujęcia 1v, 1w, poprawione 1r; wszystkie nazwy podpisane. Przegląd planszy: python3 S/work/brz/arkpl.py NR OUT.jpg
 - 16:2x: użytkownik chce przegrywania i punktów zapisu (koniec GRA.md). Uruchomione wf_gra4.js (WYZWANIA, Opus).
+- **16:50: ATLAS POKARMOWY OPUBLIKOWANY** (Brzuszek → Atlas). Żywa wersja Ciałka: **1798041058-73e5** (289 plików; plansze Serduszkarum w paczkach, 250 starych .webp usunięte). Testy: pok 73/73 i 704/705, panel 231, 3D 53/53, oddechowy 20/20, plansze 881/882; akapity notatek 1908/1908 bez zmian (S/work/brz/klucze.js). Znane drobiazgi: 9 podpisów w tętnicach jamy ustnej na telefonie, jedna para skrzyżowanych linii na planszy 1n na tablecie.
+- 16:55: SWIAT-USTA skończone. Uruchomione: SCALENIE (wf_gra5.js), PRZEGLAD atlasu (wf_pok4.js co [przeglad]: 2 Sonnety → Opus poprawia flagi). Następne wolne miejsce: WEJSCIE do gry z atlasu (ludzik), 4 karty o migdałku (Junqueira 299–300).

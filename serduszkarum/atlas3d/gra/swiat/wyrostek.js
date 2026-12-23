@@ -10,6 +10,6 @@ export default {
   przekroj: (s, th, w) => 1 + .07 * cos(2 * th + s / 9),
   relief(s, th, w) { const d = gr(s, th, w), p = gl(1, 4, s); return p * (d < 1 ? .62 * pow(1 - d * d, .8) : -.10 * gl(1, 1.4, d)) + .05 * szum(s * 1.6, th / TAU * 14, 14) },
   barwa(s, th, i, k, m, w) { const g = cl(.45 - i.zag * 1.2), d = gr(s, th, w); mieszaj(k, g < .5 ? C.dno : C.bok, g < .5 ? C.bok : C.gora, g < .5 ? g * 2 : g * 2 - 1); const t = gl(1.02, .35, d) * gl(1, 4, s); mieszaj(k, k, C.gr, t * .55); mieszaj(k, k, C.li, gl(.6, .1, d) * .42 * gl(1, 4, s)); m[3] = 0; m[2] = cl(.5 + g * .5) },
-  material: o => materialGrube(o, { tresc: 'alb*=.95;' }), rozsiew: [ujscia(6, (s, th, w) => gl(.75, 1.05, gr(s, th, w)), { typ: 'ujscie-w', min: .14, max: .22, barwa: '#9c3450' })],
-  karty: [{ karta: 'k-d-wyrostek', mm: 9, th: .5 }, { karta: 'k-d-wyrostek-rakowiak', mm: 44, th: -.5 }], wejscia: [{ id: 'z-wyrostka', n: 'powrót do jelita ślepego', mm: 2.2, th: 0, rura: 'grube', przycisk: 'Wróć do jelita ślepego', zasieg: 2.6 }], przystanki: [],
+  material: o => materialGrube(o, { tresc: 'alb*=.95;' }), rozsiew: [ujscia(6, (s, th, w) => gl(.75, 1.05, gr(s, th, w)), { typ: 'ujscie-w', min: .10, max: .15, barwa: '#9c3450' })],
+  karty: [{ karta: 'k-d-wyrostek', mm: 9, th: .5 }, { karta: 'k-d-wyrostek-rakowiak', mm: 44, th: -.5 }], wejscia: [{ id: 'z-wyrostka', n: 'powrót do jelita ślepego', mm: 2.2, th: 0, rura: 'grube', przycisk: 'Wróć do jelita ślepego', zasieg: 2.6 }], zapis: [{ mm: 6, th: 0 }], przystanki: [],
 };

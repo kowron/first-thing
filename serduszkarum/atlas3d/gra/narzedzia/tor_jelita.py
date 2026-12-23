@@ -10,7 +10,9 @@ S, A = G['p-jelito-slepe'], G['p-okreznica-wstepujaca']; os_g = np.array(S['os']
 d = c-e; d -= np.dot(d, (os_g[i+1]-os_g[i-1])/np.linalg.norm(os_g[i+1]-os_g[i-1]))*(os_g[i+1]-os_g[i-1])/np.linalg.norm(os_g[i+1]-os_g[i-1]); W = np.linalg.norm(d); d /= W; print('oś grube', c, 'r', R, 'odległość końca krętego od osi', W)
 # koniec krętego dochodzi prostopadle do ściany okrężnicy i wchodzi brodawką 4 mm w światło
 wej = c-d*(R-1.6); PK = K['os'][:-1]+[(e-d*2).tolist() if False else e.tolist()]+[(e+(wej-e)*t).tolist() for t in (.35, .7, 1.)]; rK = K['r']+[K['r'][-1]*.96, K['r'][-1]*.9, K['r'][-1]*.8]
-tory = [tor('p-jelito-czcze', 'jelito czcze', PC, rC), tor('p-jelito-krete', 'jelito kręte', PK, rK)]
+# reszta dwunastnicy (od zgięcia dolnego, gdzie kończy się odcinek wzorcowy żołądka: od = 0,61)
+sD = dl(np.array(D['os'])); sD = sD/sD[-1]; os61 = [np.interp(.61, sD, np.array(D['os'])[:, k]) for k in range(3)]; m = sD > .62; PD = [os61]+[p for p, j in zip(D['os'], m) if j]; rD = [float(np.interp(.61, sD, D['r']))]+[r for r, j in zip(D['r'], m) if j]
+tory = [tor('p-dwunastnica-dalsza', 'dwunastnica od zgięcia dolnego', PD, rD, od=.61), tor('p-jelito-czcze', 'jelito czcze', PC, rC), tor('p-jelito-krete', 'jelito kręte', PK, rK)]
 for t in ('p-jelito-slepe', 'p-okreznica-wstepujaca', 'p-okreznica-poprzeczna', 'p-okreznica-zstepujaca', 'p-okreznica-esowata', 'p-odbytnica'):
     q = G[t]; f = [p['s'] for p in q.get('punkty', []) if p['id'] == 'p-faldy-polksiezycowate']; rz = []
     for s in f:
