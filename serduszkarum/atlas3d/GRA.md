@@ -81,3 +81,10 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Gra ma być na POZIOMY ekran, nie pionowy** („lepiej jak będzie na poziomy ekran”).
 - **Nie wysyłać na razie nowej gry próbnej** (jego słowa) – strona próbna zostaje, jak jest, dopóki sam nie poprosi albo wersja 1 nie będzie gotowa.
 - Użytkownik (19:4x): na próbnej nie da się wrócić przez odźwiernik – przekazane GRA-WYKONCZENIE1; droga powrotna przez każdy zwieracz ma być możliwa i zrozumiała.
+
+## KULECZKI Z WIEDZĄ I ZALICZANIE TEMATÓW (użytkownik, 23.12, 19:50)
+„Te kuleczki, które się zbiera jako informacje o danym odcinku przewodu, muszą być 1. obowiązkowe do zebrania, żeby zaliczyć temat; 2. takie kuleczki nie mogą się znajdować w miejscach, które wymagają wymagającej rozgrywki, przejścia danej struktury; one mogą być po jakimś »lvl«, aby można było je spokojnie odczytać.”
+- **Temat = odcinek** (jama ustna, gardło, przełyk, żołądek, dwunastnica…; w wersji 2 ślinianki, trzustka, wątroba, drogi żółciowe). Temat jest zaliczony dopiero, gdy zebrane są WSZYSTKIE jego kuleczki. Widać licznik „12 z 18”, a w dzienniku i na mapie, których brakuje i gdzie.
+- Nie blokuje to drogi: można iść dalej bez kompletu i wrócić (chodzi się swobodnie), ale temat pozostaje niezaliczony.
+- **Układ „lvl”: najpierw przeszkoda albo przejście, potem spokojne miejsce** z kuleczkami, w tym samym narządzie i przy strukturze, o której mówią. Żadnej kuleczki w soku i w zasięgu kwasu, przy zwieraczu, na fali, w pościgu, w ciasnym przejściu ani w locie.
+- W spokojnym miejscu nic nie zagraża i nic nie popycha; gdy karta jest otwarta, zagrożenia stoją.

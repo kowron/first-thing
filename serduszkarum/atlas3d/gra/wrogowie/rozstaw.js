@@ -10,7 +10,7 @@ export const ROZSTAW = {
   przelyk: { groza: [{ typ: 'cofka' }], zapis: [{ u: .30, th: 0, n: 'przełyk piersiowy' }, { u: .62, th: 0 }, { u: .84, th: 0, n: 'nad wpustem' }] },
   gruczol: { groza: [{ typ: 'kwas', s: 23.5, th: .9, okres: 6, faza: .0 }, { typ: 'kwas', s: 28.5, th: -.75, okres: 6, faza: .16 }, { typ: 'kwas', s: 34, th: 1.0, okres: 6, faza: .33 }, { typ: 'kwas', s: 39.5, th: -1.0, okres: 6, faza: .50 }, { typ: 'kwas', s: 45, th: .8, okres: 6, faza: .66 }] },
   sciana: { groza: [{ typ: 'makrofag', s: 60, th: .5, dom: [36, 82] }], zapis: [{ s: 25, th: 0, n: 'blaszka mięśniowa' }] },
-  'wz-blaszka': { groza: [{ typ: 'makrofag', s: 34, th: .22, dom: [16.5, 52] }, { typ: 'iga', s: 76, th: 0, ile: 10, rozrzut: 9 }], zapis: [{ s: 68, th: 0, n: 'za szczeliną' }] },
+  'wz-blaszka': { groza: [{ typ: 'makrofag', s: 34, th: .46, dom: [16.5, 52] }, { typ: 'iga', s: 76, th: 0, ile: 10, rozrzut: 9 }], zapis: [{ s: 68, th: 0, n: 'za szczeliną' }] },
   // krainy innych twórców (gdy nie mają własnego pola groza)
   'krypta-jelitowa': { groza: [{ typ: 'panetha', s: 57, th: 0, od: 47 }], zapis: [{ s: 30, th: 0, n: 'komórki potomne' }] },
   'grudka-chlonna': { groza: [{ typ: 'makrofag', s: 66, th: .9, dom: [51, 84], R: 1.5 }], zapis: [{ s: 30, th: 0, n: 'wieniec limfocytów' }] },

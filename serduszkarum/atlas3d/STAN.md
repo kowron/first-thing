@@ -75,3 +75,4 @@
 - 19:46: użytkownik: „luzik, dopiero 17%, pracuj na ile agentów chcesz, jak tylko nie wchodzą sobie w drogę i nie zmienia to znacząco ilości kredytów”. Uruchomione SCALENIE2 (wf_gra11.js).
 - 19:47: SWIAT-SLINIANKI gotowe.
 - 19:50: SWIAT-TRZUSTKA gotowe. Uruchomiona treść W (wyspy, rozdz. 20 Junqueiry, 8–12 kart; wf_gra10.js czesci [W]).
+- 19:52: nowa zasada: kuleczki obowiązkowe do zaliczenia tematu, tylko w spokojnych miejscach po „lvl” (GRA.md). Uruchomione KULECZKI (wf_gra12.js), wejdzie jako aktualizacja po wersji 1.
