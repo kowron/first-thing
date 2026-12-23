@@ -463,8 +463,8 @@
 "n":"płaty wątroby",
 "en":"~Lobes of liver",
 "typ":"grupa",
-"s":"306–307",
-"i":"Dwa płaty główne, prawy i lewy, oraz dwa mniejsze: czworoboczny i ogoniasty. Odgraniczyć je można tylko na powierzchni; w głębi miąższ jest całkowicie zrośnięty, a granice wyznaczają jedynie rozgałęzienia naczyń.",
+"s":"306–309",
+"i":"Dwa płaty główne, prawy i lewy, oraz dwa mniejsze: czworoboczny i ogoniasty. Odgraniczyć je można tylko na powierzchni; w głębi miąższ jest całkowicie zrośnięty, a granice wyznaczają jedynie rozgałęzienia naczyń. Rzadkie odmiany: oddzielne wątroby dodatkowe i wątroba gorsetowata, zniekształcona sznurowaniem tułowia.",
 "c":[
 {
 "id":"p-w-plat-prawy",
@@ -601,8 +601,8 @@
 "la":"fissurae laterales",
 "en":"~Lateral fissures of liver",
 "typ":"bruzda",
-"s":"307–308",
-"i":"Zmienne wcięcia, które od brzegu przedniego wchodzą w płat prawy i lewy; częstsze po stronie prawej, na prawo od pęcherzyka. U małp są stałe i dzielą wątrobę z każdej strony na płat boczny i przyśrodkowy; u człowieka te części się zlały.",
+"s":"307–309",
+"i":"Zmienne wcięcia, które od brzegu przedniego wchodzą w płat prawy i lewy; częstsze po stronie prawej, na prawo od pęcherzyka. U małp są stałe i dzielą wątrobę z każdej strony na płat boczny i przyśrodkowy; u człowieka te części się zlały. Podobnie wyglądają fałdy przestrzenne: wcięcia, które zostają, gdy wątroba rośnie szybciej niż otoczenie.",
 "bo":1,
 "boi":"Bochenek (s. 307–308, ryc. 197) nazywa je „szczelinami małpimi”: pozostałość podziału na płaty boczne i przyśrodkowe. Prawa leży na brzegu przednim, na prawo od pęcherzyka żółciowego."
 }
@@ -944,7 +944,7 @@
 "en":"~Sinusoids of liver lobule",
 "typ":"naczynie",
 "s":"315–316",
-"i":"Biegną promieniście od obwodu zrazika do żyły śródzrazikowej i łączą się w gęstą sieć o oczkach wydłużonych ku środkowi. W ich śródbłonku leżą komórki Browicza-Kupffera, zdolne do fagocytozy."
+"i":"Biegną promieniście od obwodu zrazika do żyły śródzrazikowej i łączą się w gęstą sieć o oczkach wydłużonych ku środkowi. W ich śródbłonku leżą komórki Browicza-Kupffera, zdolne do fagocytozy. Na powierzchni włośniczek leżą kurczliwe komórki Rougeta, a oplata je siateczka włókienek kratkowych, czyli zrąb zrazika."
 },
 {
 "id":"p-zr-beleczki",
@@ -1006,15 +1006,15 @@
 "boi":"Bochenek (s. 312) podaje trzy punkty, z których można wyrysować wątrobę na ciele: 4. międzyżebrze prawe, 5. lewe i koniec 10. żebra prawego."
 },
 {
-"id":"p-w-odcinek-plucny",
-"n":"odcinek płucny rzutu bocznego",
-"en":"~Pulmonary part of lateral projection of liver",
+"id":"p-w-odcinek-przeponowy",
+"n":"odcinek przeponowy rzutu bocznego",
+"en":"~Diaphragmatic part of lateral projection of liver",
 "typ":"obszar",
 "s":"312",
-"i":"Górny odcinek bocznej ściany prawej. Między ścianą a wątrobą leżą tu przepona, jama opłucnej i płuco, które przy wdechu zsuwa się w zatokę przeponowo-żebrową.",
+"i":"Dolny odcinek bocznej ściany prawej. Wątrobę oddziela tu od ściany klatki tylko cienka przepona i wąska szczelina jamy otrzewnej.",
 "nr":1,
 "bo":1,
-"boi":"Podział Bochenka (s. 312): rana tego odcinka może uszkodzić także płuco."
+"boi":"Podział Bochenka (s. 312): tylko w tym odcinku droga do wątroby omija jamę opłucnej."
 },
 {
 "id":"p-w-odcinek-oplucnowy",
@@ -1028,15 +1028,15 @@
 "boi":"Podział Bochenka (s. 312): rana tego odcinka otwiera nie tylko jamę brzuszną, ale i jamę opłucnej."
 },
 {
-"id":"p-w-odcinek-przeponowy",
-"n":"odcinek przeponowy rzutu bocznego",
-"en":"~Diaphragmatic part of lateral projection of liver",
+"id":"p-w-odcinek-plucny",
+"n":"odcinek płucny rzutu bocznego",
+"en":"~Pulmonary part of lateral projection of liver",
 "typ":"obszar",
 "s":"312",
-"i":"Dolny odcinek bocznej ściany prawej. Wątrobę oddziela tu od ściany klatki tylko cienka przepona i wąska szczelina jamy otrzewnej.",
+"i":"Górny odcinek bocznej ściany prawej. Między ścianą a wątrobą leżą tu przepona, jama opłucnej i płuco, które przy wdechu zsuwa się w zatokę przeponowo-żebrową.",
 "nr":3,
 "bo":1,
-"boi":"Podział Bochenka (s. 312): tylko w tym odcinku droga do wątroby omija jamę opłucnej."
+"boi":"Podział Bochenka (s. 312): rana tego odcinka może uszkodzić także płuco."
 }
 ]
 }

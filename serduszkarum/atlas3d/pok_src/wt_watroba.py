@@ -36,7 +36,7 @@ def bryla_watroby(W):
     return gf(D.astype('f4'), .7), dict(S1=S1, S2=S2, S3=S3, pz=PZ)
 def licz(druk=print):
     W = {k: v.astype('f4') if v.ndim == 3 else v for k, v in pole().items()}; D, F = bryla_watroby(W); np.save(T3+'/cache/pok_wt_D.npy', D); v, t = S.pow(D); v, t = bez_okruchow(v, t, .05); v = wygladz(v, t, 1.5); N = normalne(v, t); x, y, z = v.T; q = lambda G: probka(S, G, v); vor = lambda m: gf((S.odl((m) & (D < 0))-S.odl((~m) & (D < 0))).astype('f4'), 1.); g = lambda f, n=4: gladkie(f, t, n)
-    druk('objętość cm3', round(objetosc(v-v.mean(0), t)/1000), 'trójkąty', len(t)); B, LIN = {}, []; B['p-watroba'] = dict(v=v, t=t, i='p-watroba', bar='watroba', tr=6100, bl=.22, p=1, lt=0, widok=[-8, 8])
+    druk('objętość cm3', round(objetosc(v-v.mean(0), t)/1000), 'trójkąty', len(t)); B, LIN = {}, []; B['p-watroba'] = dict(v=v, t=t, i='p-watroba', bar='watroba', tr=5960, bl=.22, p=1, lt=0, widok=[-8, 8])
     def latka(i, f, bar='obszar', o=.7, tr=400, gl=3, okr=.12, wys=120, ob=None, **k):
         f = bez_wysp(g(f, gl), t, wys); a, b = przytnij(v, t, f)
         if len(b) < 12: druk('PUSTA łatka', i); return f
@@ -50,7 +50,7 @@ def licz(druk=print):
     # pole bez otrzewnej: kąt wokół osi (−55, −105) od ż. głównej dolnej (0°) przez tył (90°) do prawego końca (165°)
     A = np.degrees(np.arctan2(y+105, x+55)); A = np.where(A < -120, A+360, A); KA = np.array([(-40, 1100, 1168), (-8, 1094, 1177), (15, 1088, 1176), (40, 1080, 1173), (65, 1081, 1168), (90, 1086, 1161), (115, 1091, 1152), (140, 1099, 1141), (160, 1110, 1129), (170, 1120, 1120)], float); zd, zg = np.interp(A, KA[:, 0], KA[:, 1]), np.interp(A, KA[:, 0], KA[:, 2]); dzg = q(W['zgd']); tyl = np.minimum.reduce([z-zd, zg-z, (170-A)*.8, (A+12)*.8]); tyl = np.where((y > -118) & (dzg > -5) & (x < -8), tyl, -9.); tyl = np.minimum(tyl, np.where(low > .62, 3-(low-.62)*30, 9)); tyl = np.maximum(tyl, np.where((z < 1112) & (x < -22) & (x > -64) & (y > -106) & (y < -66), np.maximum(8.5-q(W['nadn']), np.minimum(z-1077-np.clip(y+92, 0, 40)*.25, (-30-x)*0+4)), -9)); rowek = np.minimum(3.4-dzg, np.where(z < 1190, 5., -5)); tyl = np.maximum(tyl, rowek)
     tyl = np.where((ogv < -1) & (dzg > 3.2), -np.minimum(6, 2-ogv), tyl); tylg = bez_wysp(np.where(rowek > -1, g(tyl, 6), g(tyl, 24)), t, 400); low = g(np.where(ogv < 0, np.maximum(low, .4), low), 8); lowg = np.where(tylg > 0, -.4, low); lowg = bez_wysp(lowg, t, 1500)
-    latka('p-w-powierzchnia-gorna', np.minimum(-low*12, -tylg), tr=700, wys=1500, okr=.3, p=2, widok=[-6, 30]); latka('p-w-powierzchnia-dolna', np.minimum(low*12, -tylg), tr=1300, wys=1500, okr=.3, p=2, widok=[0, -58]); latka('p-w-powierzchnia-tylna', tylg, tr=700, okr=.3, p=2, widok=[-172, 8])
+    latka('p-w-powierzchnia-gorna', np.minimum(-low*12, -tylg), o=1.7, tr=820, wys=1500, okr=.3, p=2, widok=[-6, 30]); latka('p-w-powierzchnia-dolna', np.minimum(low*12, -tylg), tr=1300, wys=1500, okr=.3, p=2, widok=[0, -58]); latka('p-w-powierzchnia-tylna', tylg, tr=700, okr=.3, p=2, widok=[-172, 8])
     # ——— bruzdy
     pzv = q(F['pz']); s1 = q(F['S1']); ok = lambda f, m: np.where(m, f, -6.); dz = low > -.15; dolpep = ok(3.-s1, (y > -199) & (z < 1140)); dolzyl = ok(2.4-ze_, (x > -5) & (x < 17) & (z > 1110) & (y < -108)); wneka = ok(3.2-wn_, (z < 1140) & (z > 1086) & (y > -165)); dolpep = np.minimum(dolpep, wn_-s1-.5); dolzyl = np.minimum(dolzyl, wn_-ze_+.5); wneka = np.minimum(wneka, np.minimum(s1, ze_)-wn_+1.5); wneka = np.where((z < 1100) & (low < .75), np.minimum(wneka, (z-1097)*1.), wneka); dolpz = ok(3.4-pzv, z < 1100)
     W3 = [-24, -62]; latka('p-w-dol-zyly-pepkowej', dolpep, 'zaznacz' if False else 'obszar', tr=420, wys=40, widok=[14, -62]); latka('p-w-dol-przewodu-zylnego', dolzyl, tr=380, wys=40, widok=[150, -28]); latka('p-w-dol-zyly-glownej', rowek, tr=300, widok=[-178, 10]); latka('p-w-dol-pecherzyka', dolpz, tr=300, widok=[-10, -66]); latka('p-w-wneka', wneka, tr=520, wys=40, widok=[-4, -66])
@@ -88,11 +88,17 @@ def licz(druk=print):
         return np.array(W_)
     lg = krzywa([(-10, -118, 1210), (-2, -135, 1215), (1, -160, 1215), (1, -185, 1200), (0, -215, 1170), (-1, -228, 1130), (-3, -228, 1098)], 5.); A_ = np.stack([gf1(q_, 1.2, mode='nearest') for q_ in na_gorze(lg).T], 1); SCI = krzywa([(-11, -117, 1186), (-3, -136, 1187), (1, -160, 1184), (1, -183, 1172), (0, -203, 1146), (-1, -212, 1120), (-2, -215, 1092), (-3, -213, 1060), (-2, -209, 1020), (-1, -201, 985), (0, -190, 961)], 5.)
     obl = krzywa(OBLE[:6], 5.)[::-1]; A2 = np.vstack([A_[:-1], obl]); m_ = 46; A2 = rowno(A2, dl(A2)[-1]/m_)[:m_]; la = dl(A2); ls = dl(SCI); kot = np.interp(la, [0, dl(A_)[-1], la[-1]], [0, ls[np.argmin(np.linalg.norm(SCI-[-2, -215, 1096], axis=1))], ls[-1]]); S2_ = np.stack([np.interp(kot, ls, SCI[:, c]) for c in range(3)], 1); U = np.stack([A2*(1-u)+S2_*u for u in np.linspace(0, 1, 8)], 1); B['p-w-wiezadlo-sierpowate'] = dict(zip('vt', plyta(U+[.45, 0, 0], U-[.45, 0, 0])), i='p-w-wiezadlo-sierpowate', bar='blona', tr=700, p=2, lt=1, widok=[32, 12])
+    DGL = gf(D, 4.)
     def tasma(i, P, dl_, kier, gr=.6, bar='blona', dop=None, **k):
         """blaszka otrzewnej: od linii P na wątrobie na zewnątrz (normalna + kier), wysokość dl_"""
         P = rowno(P, 3.); KT = cKDTree(v)
         for _ in range(3): P = np.stack([gf1(P[:, c], 1.8, mode='nearest') for c in range(3)], 1); P = v[KT.query(P, k=10)[1]].mean(1)
-        P = np.stack([gf1(P[:, c], 1.4, mode='nearest') for c in range(3)], 1); j = KT.query(P, k=6)[1]; n = N[j].mean(1); n = n+np.array(kier, float)*.8; n /= np.linalg.norm(n, axis=1)[:, None]; n = np.stack([gf1(n[:, c], 2.5, mode='nearest') for c in range(3)], 1); n /= np.linalg.norm(n, axis=1)[:, None]; h_ = np.interp(np.linspace(0, 1, len(P)), np.linspace(0, 1, len(np.atleast_1d(dl_))), np.atleast_1d(dl_)); T_ = np.gradient(P, axis=0); b_ = np.cross(T_, n); b_ /= np.linalg.norm(b_, axis=1)[:, None]; U = np.stack([P+n*((h_+1.6)*u-1.6)[:, None]+(b_*(2.2*(u*u))*(h_/8)[:, None]) for u in np.linspace(0, 1, 5)], 1); B[i] = dict(zip('vt', plyta(U+b_[:, None]*gr, U-b_[:, None]*gr)), i=i, bar=bar, tr=300, **{'p': 3, 'lt': 1, **k}); return P
+        P = np.stack([gf1(P[:, c], 1.4, mode='nearest') for c in range(3)], 1); j = KT.query(P, k=6)[1]; n = N[j].mean(1); n = n+np.array(kier, float)*.8; n /= np.linalg.norm(n, axis=1)[:, None]; n = np.stack([gf1(n[:, c], 2.5, mode='nearest') for c in range(3)], 1); n /= np.linalg.norm(n, axis=1)[:, None]; n0 = np.stack([probka(S, DGL, P+e*3)-probka(S, DGL, P-e*3) for e in np.eye(3)], 1); n0 /= np.linalg.norm(n0, axis=1)[:, None]      # kierunek na zewnątrz z wygładzonego pola: łagodny także na krawędziach
+        P = P-n0*np.minimum(probka(S, D, P), 0)[:, None]; P = np.stack([gf1(P[:, c], 1., mode='nearest') for c in range(3)], 1)      # podstawa na powierzchni, nie pod nią
+        for _ in range(8): zle = np.clip((5-probka(S, D, P+n*9))/5, 0, 1); n = n+n0*(zle*.5)[:, None]; n = np.stack([gf1(n[:, c], 1.5, mode='nearest') for c in range(3)], 1); n /= np.linalg.norm(n, axis=1)[:, None]
+        h_ = np.interp(np.linspace(0, 1, len(P)), np.linspace(0, 1, len(np.atleast_1d(dl_))), np.atleast_1d(dl_))
+        for _ in range(8): h_ = gf1(h_+np.clip(6.5-probka(S, D, P+n*h_[:, None]), 0, 4)*.6, 1., mode='nearest')
+        T_ = np.gradient(P, axis=0); b_ = np.cross(T_, n); b_ /= np.linalg.norm(b_, axis=1)[:, None]; U = np.stack([P+n*((h_+1.6)*u-1.6)[:, None]+(b_*(2.2*(u*u))*(h_/8)[:, None]) for u in np.linspace(0, 1, 5)], 1); B[i] = dict(zip('vt', plyta(U+b_[:, None]*gr, U-b_[:, None]*gr)), i=i, bar=bar, tr=300, **{'p': 3, 'lt': 1, **k}); return P
     def brzeg_tyl(g_):      # górna lub dolna granica pola bez otrzewnej, od ż. głównej do prawego końca
         W_ = []
         for a in np.arange(0, 164, 4.):
@@ -105,10 +111,10 @@ def licz(druk=print):
         K = rowno(K, 1.8); m = len(K); KT = cKDTree(v)
         for _ in range(2): K = np.stack([gf1(K[:, c], 1.5, mode='nearest') for c in range(3)], 1); K = v[KT.query(K, k=12)[1]].mean(1)
         K = np.stack([gf1(K[:, c], 1.6, mode='nearest') for c in range(3)], 1); kier = np.array(kier, float)/np.linalg.norm(kier); h_ = wys*np.sin(np.linspace(.12, np.pi*.62, m))**1.2; T_ = np.gradient(K, axis=0); b_ = np.cross(T_, kier); b_ /= np.linalg.norm(b_, axis=1)[:, None]; b_ = np.stack([gf1(b_[:, c], 2.5, mode='nearest') for c in range(3)], 1); U = np.stack([K+kier*((h_+2.)*u-2.)[:, None] for u in np.linspace(0, 1, 6)], 1); B[i] = dict(zip('vt', plyta(U+b_[:, None]*.55, U-b_[:, None]*.55)), i=i, bar='blona', tr=None, p=3, lt=1, widok=widok)
-    skrzydlo('p-w-wiezadlo-trojkatne-lewe', np.vstack([TYLB[-16:], TYLB[-1]+[3.5, -4.5, -2.5]]), (.45, .8, .42), 13, [140, 26])
-    u = np.linspace(0, 1, 12)[:, None]; skrzydlo('p-w-wiezadlo-trojkatne-prawe', np.vstack([G_[-4]+(konc-G_[-4])*u[:8]/u[7], konc+(D_[-2]-konc)*u[1:5]]), (-.85, .5, .1), 13, [-118, 8])
+    skrzydlo('p-w-wiezadlo-trojkatne-lewe', np.vstack([TYLB[-16:], TYLB[-1]+[3.5, -4.5, -2.5]]), (.45, .8, .42), 13, [158, 56])
+    u = np.linspace(0, 1, 12)[:, None]; skrzydlo('p-w-wiezadlo-trojkatne-prawe', np.vstack([G_[-4]+(konc-G_[-4])*u[:8]/u[7], konc+(D_[-2]-konc)*u[1:5]]), (-.85, .5, .1), 13, [-164, 8])
     # przyczep sieci mniejszej: podkowa wokół wnęki i brzegi dołu przewodu żylnego
-    for L, zam in izolinie(v, t, g(np.minimum(np.maximum(wneka+.8, dolzyl+.8), np.where(x > -6, s1-2.2, 9.)), 14), 60)[:1]: linia('p-w-przyczep-sieci', L, .8, 3.2, o=1., widok=[60, -55])
+    for L, zam in izolinie(v, t, g(np.minimum(np.maximum(wneka+.8, dolzyl+.8), np.where(x > -6, s1-2.2, 9.)), 14), 60)[:1]: L = np.array(L); L = L[(L[:, 2] < 1152) & ~((L[:, 1] < -146) & (L[:, 2] > 1119) & (L[:, 0] < 11))]; linia('p-w-przyczep-sieci', L, .8, 3.2, o=1., widok=[60, -55])
     # torebka Glissona: błonka z odsłoniętym oknem na płacie prawym, w oknie rysunek zrazików
     okno = np.linalg.norm((v-[-72, -178, 1112])/[24, 60, 21], axis=1)-1; latka('p-w-torebka-glissona', np.minimum(okno*20, 8), 'blona', o=1.5, tr=700, wys=60, widok=[-34, 6], ob='p-w-torebka-glissona'); m = np.where(okno < .02)[0]; rng = np.random.default_rng(4); K = []
     for k in rng.permutation(m):

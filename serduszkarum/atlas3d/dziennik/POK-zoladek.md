@@ -13,3 +13,4 @@ DALEJ: pok_src/zol_lib.py (narzędzia), pok_src/zoladek.py (całość): A głów
 
 > **[SKŁADANIE] 12:40 – NAJNOWSZE POLECENIE UŻYTKOWNIKA:** oznaczenia „w atlasach tego nie ma” (pola `bo`, `boi`, gwiazdka, plakietka, filtr „Tylko z Bochenka”) są ODWOŁANE – usuń je z danych, panelu i testów; treść `boi` przenieś do zwykłego opisu. Nettera nie używamy. Zostaje: wszystko, co opisuje Bochenek, jest na modelu. Do tego mały plik `pok/tor_<region>.json` (GRA.md). Patrz BRIEF_POK.md, dział NAJWAŻNIEJSZE.
 
+11:40 UTC: KONIEC. 136/136 węzłów, 74,9 tys. trójkątów. Raport: raporty/POK-zoladek.md. Podgląd końcowy: podglad/pz/koniec.png (silnik z regułą sc.pokaz: bash cache/pz_latka.sh && bash cache/pz_ogl.sh zoladek nazwa="pick('…')"; pierwszy pick w teście przychodzi przed wczytaniem paczki 2 – dać czekaj(12000)).

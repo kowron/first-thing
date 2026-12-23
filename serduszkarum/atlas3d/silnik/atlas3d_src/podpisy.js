@@ -38,7 +38,7 @@ export class Podpisy {
     for (const e of A.E) {
       const n = e.nr; if (wz[n] < .72 || S.ukryte(n)) continue; const prio = S.priorytet(n); if (prio < 0) continue; if (A.odd && !S.wyb && S.okO === 'srodpiersie' && !S.rozw && /^o-plat-/.test(e.id)) continue;       // w śródpiersiu płaty są tylko tłem za szkłem
       const kl = e.id + '|' + e.str; let w = R.get(kl); if (!w) R.set(kl, w = { kl, id: e.id, str: e.str, p: e.p, dl: 0, prio, pkt: [], st: 0 }); if (prio > w.prio) w.prio = prio;
-      if (e.br && !S.rola[n] && !S.zlC[n] && S.najN !== n && e.pk.d.obiekty[e.ob].krO < .04 && !S.scOk) continue;       // np. segmenty, gdy widać jeszcze całe płaty
+      if (e.br && !S.rola[n] && !S.zlC[n] && S.najN !== n && e.pk.d.obiekty[e.ob].krO < (A.k === 'p' && !S.wOkol((A.D[e.id] || {}).r, S.okO) ? .3 : .04) && !S.scOk) continue;       // np. segmenty, gdy widać jeszcze całe płaty
       if (e.br || e.pier) {       // bryła, łatka, pierścień: podpis zaczepiony o widoczny punkt powierzchni
         const sr = e.pier ? 1 : e.n; w.dl += 2 * e.b[3] * K.skala; let ile = 0; const krok = e.pier ? Math.max(1, Math.floor(e.n / 6)) : 1; for (let i = 0; i < e.n; i += krok) { K.rzut(e.P[3 * i], e.P[3 * i + 1], e.P[3 * i + 2], o); if (o[0] <= x0 || o[0] >= x1 || o[1] <= y0 || o[1] >= y1 || o[2] < K.near) continue; if (S.poCieciu(e.P[3 * i], e.P[3 * i + 1], e.P[3 * i + 2])) continue; ile++; const h = (e.br ? S.zaslonB(e, i, o) : S.zaslon(o, 1)) || this.przykryte(o[0], o[1]); K.rzut(e.b[0], e.b[1], e.b[2], this.o3 || (this.o3 = [0, 0, 0])); const od = Math.min(1, Math.hypot(o[0] - this.o3[0], o[1] - this.o3[1]) / Math.max(8, e.b[3] * K.skala)), prz = !!e.nPrz && i >= e.nPrz; if (prz && !h) w.prz = true; w.pkt.push({ n, s: e.pier ? e.s[i] : i, f: prz ? .5 : .5 + (e.br ? .34 * Math.abs(od - .45) : 0) + (e.nPrz ? .3 : 0), x: o[0], y: o[1], h, v: false, b: 0 }); } continue;
       }
@@ -68,7 +68,7 @@ export class Podpisy {
   uloz() { for (const _ of this.kroki()) { /* do końca */ } }
   /** układanie w kawałkach (generator), żeby w ruchu nie zatrzymywać klatki */
   kroki() { return this.krokiKolumn(); }
-  nowy(w) { let l = this.m.get(w.kl); if (!l) { const e = document.createElement('div'); e.className = 'a3d-n'; e.dataset.id = w.id; e.dataset.str = w.str; this.el.append(e); l = { kl: null, klucz: w.kl, id: w.id, str: w.str, e, a: 0, cel: 0, ox: 0, oy: 0, cx: 0, cy: 0, st: 0, w: 0, h: 0, tekst: null }; this.m.set(w.kl, l); } w.l = l; l.p = w.p; l.bo = !!(this.S.A.D[w.id] || {}).bo; l.akt = w.prio >= 1000; l.rodz = w.prio >= 380 && w.prio < 400; return l; }
+  nowy(w) { let l = this.m.get(w.kl); if (!l) { const e = document.createElement('div'); e.className = 'a3d-n'; e.dataset.id = w.id; e.dataset.str = w.str; this.el.append(e); l = { kl: null, klucz: w.kl, id: w.id, str: w.str, e, a: 0, cel: 0, ox: 0, oy: 0, cx: 0, cy: 0, st: 0, w: 0, h: 0, tekst: null }; this.m.set(w.kl, l); } w.l = l; l.p = w.p; l.akt = w.prio >= 1000; l.rodz = w.prio >= 380 && w.prio < 400; return l; }
   /** wolny pas (góra, dół) dla kolumny leżącej między x0 a x1: bez miejsc zajętych przez przyciski i karty panelu */
   pas(x0, x1, y0, y1) {
     const m = this.mas; if (!m || !m.ile) return [y0, y1]; const a = Math.max(0, Math.floor(x0 / m.k)), b = Math.min(m.nx - 1, Math.floor(x1 / m.k)); let nb = null, od = y0; const zam = y => { if (!nb || y - od > nb[1] - nb[0]) nb = [od, y]; };
@@ -119,8 +119,8 @@ export class Podpisy {
       punkt(e, l.s, q); K.rzut(q[0], q[1], q[2], o); if (l.b) this.bok(e, l.s, l.b, q, o); let x = l.st > 0 ? l.ox : l.ox - l.w, y = l.oy - l.h / 2; if (!ruch && !zyje) { x = Math.round(x); y = Math.round(y); }
       if (!l.wid_) { l.e.classList.add('w'); l.wid_ = true; } l.e.style.opacity = l.a.toFixed(3); l.e.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;
       const lx = l.st > 0 ? x + (l.akt || l.tlo ? 0 : 3) : x + l.w - (l.akt || l.tlo ? 0 : 3), ly = y + l.h / 2, sx = lx - l.st * Math.min(14, Math.abs(lx - o[0]) * .3); this.pusto = false; c.globalAlpha = l.a;
-      c.beginPath(); c.moveTo(o[0], o[1]); c.lineTo(sx, ly); c.lineTo(lx, ly); c.strokeStyle = M.wlosT; c.lineWidth = 3; c.stroke(); c.strokeStyle = l.akt || l.bo ? M.zloto : M.wlos; c.lineWidth = l.akt ? 1.5 : 1; c.stroke();
-      c.beginPath(); c.arc(o[0], o[1], l.akt ? 3.4 : 2.3, 0, 7); c.fillStyle = l.akt || l.bo ? M.zloto : M.kropka; c.strokeStyle = M.wlosT; c.lineWidth = 1.5; c.stroke(); c.fill(); if (l.bo && !(this.zak && this.zak(l.id, l.str))) { c.beginPath(); c.arc(o[0], o[1], l.akt ? 6.2 : 5, 0, 7); c.strokeStyle = M.zloto; c.lineWidth = 1.1; c.stroke(); }       /* struktura, której zwykle nie ma w atlasach: złota kropka w pierścieniu */
+      c.beginPath(); c.moveTo(o[0], o[1]); c.lineTo(sx, ly); c.lineTo(lx, ly); c.strokeStyle = M.wlosT; c.lineWidth = 3; c.stroke(); c.strokeStyle = l.akt ? M.zloto : M.wlos; c.lineWidth = l.akt ? 1.5 : 1; c.stroke();
+      c.beginPath(); c.arc(o[0], o[1], l.akt ? 3.4 : 2.3, 0, 7); c.fillStyle = l.akt ? M.zloto : M.kropka; c.strokeStyle = M.wlosT; c.lineWidth = 1.5; c.stroke(); c.fill();
       if (l.cel) this.lista.push({ id: l.id, str: l.str, x: Math.round(o[0]), y: Math.round(o[1]), nr: this.tryb === 'numerki' ? S.numer(l.id, l.str) : undefined });
     }
     c.globalAlpha = 1; return zyje || this.trzeba;

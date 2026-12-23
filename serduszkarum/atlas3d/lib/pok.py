@@ -254,13 +254,12 @@ def sprawdz(region=None):
             if not re.match(r'p-[a-z0-9-]+$', i): zle.append(f'{i}: id tylko z małych liter bez polskich znaków, z początkiem p-')
         for x in q['x']:
             if x not in TT: zle.append(f'{i}: x → nieznane id {x}')
-        if q['bo'] and len(q['boi']) < 25: zle.append(f'{i}: bo bez zdania boi (co Bochenek pisze i po czym to poznać)')
+        if q['bo'] or q['boi']: zle.append(f'{i}: usuń pola bo/boi (oznaczenia odwołane 12:40; treść boi przenieś do i)')
     for i, q in NACZ.items():
         if region and TT[i]['z'] != region: continue
         for k in 'tz':
             for x in q.get(k) or []:
                 if x not in A[k] and x not in dod[k] and x not in A['braki']: zle.append(f'{i}: nacz.{k} → nieznane id {x} (nie ma go w mapie {"tętnic" if k == "t" else "żył"} ani w naczynia_braki.json)')
-    lb = [i for i in TT if TT[i]['bo'] and (not region or TT[i]['z'] == region)]; print(f'spoza typowych atlasów (bo:1): {len(lb)} z {len([i for i in TT if not region or TT[i]["z"] == region])}')
     NAR = [i for i in TT if TT[i]['typ'] == 'narzad' and (not region or TT[i]['z'] == region)]; b = [i for i in NAR if i not in NACZ]; print(f'unaczynienie: {len([i for i in NACZ if not region or TT[i]["z"] == region])} pozycji; narządy bez pola nacz: {", ".join(b) or "brak"}')
     for f in sorted(os.listdir(kat)):
         if not f.endswith('.json') or f.startswith('_') or f == 'naczynia.json' or (region and f[:-5] != region): continue

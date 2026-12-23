@@ -20,3 +20,4 @@
 
 > **[SKŁADANIE] 12:40 – NAJNOWSZE POLECENIE UŻYTKOWNIKA:** oznaczenia „w atlasach tego nie ma” (pola `bo`, `boi`, gwiazdka, plakietka, filtr „Tylko z Bochenka”) są ODWOŁANE – usuń je z danych, panelu i testów; treść `boi` przenieś do zwykłego opisu. Nettera nie używamy. Zostaje: wszystko, co opisuje Bochenek, jest na modelu. Do tego mały plik `pok/tor_<region>.json` (GRA.md). Patrz BRIEF_POK.md, dział NAJWAŻNIEJSZE.
 
+- 11:38 (zegar) Silnik ma już szklo: sceny przebudowane. Leci końcowa galeria wszystkich 152 pozycji (podglad/watgal2), potem raport raporty/POK-watroba.md.

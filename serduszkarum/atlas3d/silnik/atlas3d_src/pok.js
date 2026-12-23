@@ -19,14 +19,14 @@ export const Pokarmowy = {
     while (A.zost.length && !this.koniec) { const n = this.nastPaczka(A); if (!n) break; A.zost.splice(A.zost.indexOf(n), 1); await this.paczkaB(A, n, A.bary); } A.laduje = false;
   },
   nastPaczka(A) {
-    const c = this.czekaO, Z = A.zost; if (c) { const n = para(A, c[0], (c[1] || {}).str, this.pl).nry.find(q => A.E[q].br && A.E[q].pusta && Z.includes(A.E[q].br.pak)); if (n != null) return A.E[n].br.pak; } const ok = this.org ? null : this.okolicaP(), reg = REGION[ok] && 'pok-' + REGION[ok], blisko = Z.filter(n => reg && (n === reg || n.startsWith(reg + '-'))); return blisko.find(n => A.teraz.has(n)) || Z.find(n => A.teraz.has(n)) || blisko[0] || (this.rozw ? Z[0] : null) || (this.boP ? Z.find(n => this.boP.has(n)) : null);
+    const c = this.czekaO, Z = A.zost; if (c) { const n = para(A, c[0], (c[1] || {}).str, this.pl).nry.find(q => A.E[q].br && A.E[q].pusta && Z.includes(A.E[q].br.pak)); if (n != null) return A.E[n].br.pak; } const ok = this.org ? null : this.okolicaP(), reg = REGION[ok] && 'pok-' + REGION[ok], blisko = Z.filter(n => reg && (n === reg || n.startsWith(reg + '-'))); return blisko.find(n => A.teraz.has(n)) || Z.find(n => A.teraz.has(n)) || blisko[0] || (this.rozw ? Z[0] : null);
   },
   /** w ruchu: czy oglądana okolica albo wybór potrzebuje kolejnej paczki */
   dociagnij() { const A = this.A; if (A.k === 'p' && A.zost && A.zost.length && !A.laduje && this.nastPaczka(A)) this.wczytajPok(); },
   dubP(A = this.A) { const W = ['krezk']; const jest = id => (A.poId.get(id) || potomkowie(A, id)).some(n => A.E[n].br && !A.E[n].lt && !A.E[n].pusta); for (const [id, w] of DUBLE) if (jest(id)) W.push(w); this.C.dubO = new RegExp('^(' + W.join('|') + ')'); this.C.przelicz(); },
   /** co widać bez wyboru: narządy, przewody i mięśnie; otrzewna, krezki i sieci tylko w swojej okolicy; łatki, punkty, linie, światła, węzły, naczynia i nerwy po wybraniu */
   widacP(e) {
-    if (this.rozw && !this.wyb) return !e.lt; if (e.lt || e.pier || (e.kol > 7 && e.kol < 12)) return false; const D = this.A.D[e.id] || {}, ok = this.okO; if (e.lin) return !this.wyb && ok === 'otrzewna' && D.r === 'otrzewna' && D.typ !== 'linia-or'; if (!e.br) return this.wyb || !this.okol || this.okol === 'calosc' || this.wOkol(D.r, ok); const b = e.br.bar;
+    if (this.rozw && !this.wyb) return !e.lt && (!this.okol || this.okol === 'calosc' || this.wOkol((this.A.D[e.id] || {}).r, this.okol)); if (e.lt || e.pier || (e.kol > 7 && e.kol < 12)) return false; const D = this.A.D[e.id] || {}, ok = this.okO; if (e.lin) return !this.wyb && ok === 'otrzewna' && D.r === 'otrzewna' && D.typ !== 'linia-or'; if (!e.br) return this.wyb || !this.okol || this.okol === 'calosc' || this.wOkol(D.r, ok); const b = e.br.bar;
     if (POWIETRZE.test(b) || b === 'wezel' || b === 'nerw' || b === 'obszar' || b === 'szklo') return false; if (OTRZEWNA.test(b)) return !this.wyb && ok === 'otrzewna'; if (this.wyb) return true; if (b === 'tluszcz' || b === 'wiezadlo' || b === 'blona' || b === 'sluzowka') return e.p < 2 || this.wOkol(D.r, ok); return true;
   },
   kryciaP() {
@@ -36,7 +36,7 @@ export const Pokarmowy = {
       if (jest) k = r === 5 ? K0[1] : r === 4 || r === 3 ? (e.lt ? 0 : K0[0]) : r === 9 ? (e.lt ? 0 : this.scT ? K0[0] : ogolny ? .14 * Math.min(1, K0[0] * 1.2) : Math.min(K0[0], .55)) : this.scT && !e.lt ? (K0[0] >= 1 ? 1 : K0[0] * .3) : tlo(K0[0]);
       else if (okP && !this.wOkol((A.D[e.id] || {}).r, okP)) k = this.scT ? K0[0] : okP === 'otrzewna' ? Math.min(K0[0], .5) : tlo(K0[0]) * 1.3;
       if (e.lt && !((r === 5 && !grZ) || naj || zl)) k = 0; if (this.scT && r !== 5 && POWIETRZE.test(b)) k = 0; if (this.scU && this.scU.test(e.id) && (r !== 5 || this.scWl)) k = 0; if (this.scS && r !== 5 && this.scS.test(e.id)) k = Math.min(k, .18); if (this.scP && this.scP.has(e.br.ob)) k = Math.max(k, K0[0]);
-      if (naj || zl) { k = Math.max(k, e.lt ? .9 : Math.min(1, K0[1])); bl = .30; } if (r === 5) bl = .16; if (this.boC) { if (this.boC[n]) { k = Math.max(k, e.lt ? .92 : Math.min(1, K0[1])); bl = Math.max(bl, .20); } else if (r !== 5) k *= this.scT ? 1 : jest ? .5 : K0[0] >= 1 ? .30 : .4; } if (this.wzC[n] < .5 && !naj && !zl) k = 0; this.C.celO(e.pk, e.ob, +k.toFixed(3), bl);
+      if (naj || zl) { k = Math.max(k, e.lt ? .9 : Math.min(1, K0[1])); bl = .30; } if (r === 5) bl = .16; if (this.wzC[n] < .5 && !naj && !zl) k = 0; this.C.celO(e.pk, e.ob, +k.toFixed(3), bl);
     }
     for (const p of this.C.paczki) if (p.odd === 'p') p.d.obiekty.forEach((o, i) => { if (!o.wpis) this.C.celO(p, i, this.scP && this.scP.has(o.id) ? 1 : 0); });
   },

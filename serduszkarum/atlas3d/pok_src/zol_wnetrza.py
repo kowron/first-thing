@@ -49,10 +49,10 @@ def dodaj(E):
     rz = 1.5*np.abs(np.cos(3.5*kat[None]+.35*np.sin(s[:, None]/9.)))**2.2*sm(.0, .25, np.minimum(kat-kat[0], kat[-1]-kat))[None]; (m_, s_, G_) = otwarta(Q, A, B, ra, rz, kat, 1.5, 1.3); B2('przelyk-otw-miesnie', *m_, 'miesien', cel=300, bl=.5, tlo=1); B2('przelyk-otw-sluzowka', *s_, 'przelyk', i='p-przelyk-faldy-podluzne', cel=700, bl=.4, lt=1, p=3, widok=[-10, 30], sc=dict(mm=80, ukryj=['p-przelyk', 'p-zoladek'], pokaz=['przelyk-otw-miesnie', 'przelyk-otw-sluzowka', 'zoladek-otw-miesnie', 'zoladek-otw-sluzowka']))
     kz = np.linspace(0, len(kat)-1, 15).round().astype(int); zab = [G_[-1-(4 if j % 2 else 1), k] for j, k in enumerate(kz)]; L_('p-linia-zabkowana', rowno(np.array(zab), .8), .34, p=3, widok=[-10, 32], sc=dict(mm=46, ukryj=['p-przelyk', 'p-zoladek'], pokaz=['przelyk-otw-miesnie', 'przelyk-otw-sluzowka', 'zoladek-otw-miesnie', 'zoladek-otw-sluzowka']))
     OTW = ['przelyk-otw-miesnie', 'przelyk-otw-sluzowka', 'zoladek-otw-miesnie', 'zoladek-otw-sluzowka', 'dwun-otw-miesnie', 'dwun-otw-sluzowka']; UK = ['p-zoladek', 'p-przelyk', 'p-dwunastnica']; sO = lambda mm, w, **k: dict(mm=mm, widok=w, ukryj=UK, pokaz=OTW, szklo=['watroba', 'okreznica', 'pecherzyk'], **k)
-    q = Z['sciany']; B2('zoladek-otw-miesnie', *q['miesnie'], 'miesien', cel=1600, bl=.6, tlo=1); B2('zoladek-otw-sluzowka', *q['sluzowka'], 'sluzowka', i='p-faldy-zoladka', cel=6300, bl=.45, lt=1, p=3, widok=[-6, 28], sc=sO(175, [-6, 28]))
+    q = Z['sciany']; B2('zoladek-otw-miesnie', *q['miesnie'], 'miesien', cel=1600, bl=.6, tlo=1); B2('zoladek-otw-sluzowka', *q['sluzowka'], 'sluzowka', i='p-faldy-zoladka', cel=5900, bl=.5, lt=1, p=3, widok=[-6, 28], sc=sO(175, [-6, 28]))
     B2('p-zwieracz-odzwiernika', *q['zwieracz'], 'miesien', cel=480, bl=.5, lt=1, p=3, widok=[-18, 26], sc=sO(58, [-18, 26])); B2('p-banka-powietrzna', *q['banka'], 'jama', cel=450, bl=1., lt=1, p=3, widok=[0, 24], sc=sO(170, [0, 24]))
     v, t = q['sluzowka']; n = normalne(v, t)
-    for k, (F, w) in q['laty'].items(): a, b = przytnij(v+n*.35, t, F); a, b = bez_okruchow(a, b, .12); B2(k, a, b, 'obszar', cel=600 if k == 'p-gruczoly-dna' else 260, bl=.7, lt=1, p=3, widok=w, sc=sO(175 if k in ('p-gruczoly-dna', 'p-droga-zoladkowa') else 75, w))
+    for k, (F, w) in q['laty'].items(): a, b = przytnij(v+n*.35, t, F); a, b = bez_okruchow(a, b, .12); B2(k, a, b, 'obszar', cel=460 if k == 'p-gruczoly-dna' else 240, bl=.8, lt=1, p=3, widok=w, sc=sO(175 if k in ('p-gruczoly-dna', 'p-droga-zoladkowa') else 75, w))
     # ——— dwunastnica otwarta od przodu
     P, r0, T0, A0, B0, _ = dwunastnica(2., 28); w = norma(np.array([-.05, -.95, .30])); i = dl(P) <= 152; Q, T, A, B, s = geste(P[i], .75, 0, None, norma(np.broadcast_to(w, P[i].shape))); r = np.interp(s, dl(P), r0); hw = np.interp(s, [0, 4, 14, 128, 146, 152], [1.52, 1.45, 1.22, 1.2, .55, .12]); m = 52; u = np.linspace(0, 1, m); K = hw[:, None]+(2*np.pi-2*hw[:, None])*u[None]
     # kierunek przyśrodkowy (ku głowie trzustki) i tylny → kąt fałdu podłużnego
@@ -63,14 +63,14 @@ def dodaj(E):
     ss = s[:, None]; dk = np.angle(np.exp(1j*(K-kB)))*r[:, None]; fp = 3.4*np.exp(-(dk/2.6)**2)*sm(50, 58, ss)*(1-sm(sB+1, sB+5, ss)); pap = 6.4*np.exp(-((dk/3.0)**2+((ss-sB)/3.6)**2)**1.4); pok_ = np.exp(-((dk/5.5)**2+((ss-sB)/6.5)**2)); dkm = np.angle(np.exp(1j*(K-kM)))*r[:, None]; pam = 3.0*np.exp(-((dkm/2.0)**2+((ss-sM)/2.2)**2)**1.4); pokm = np.exp(-((dkm/4.)**2+((ss-sM)/4.5)**2))
     WY = np.maximum(F*(1-pok_)*(1-.9*pokm)*(1-.55*np.exp(-(dk/3.2)**2)*sm(50, 58, ss)*(1-sm(sB, sB+6, ss))), 0)+rob*.5; WY = np.maximum(np.maximum(WY, fp), np.maximum(pap, pam)); br = sm(0, .06, u)*sm(0, .06, 1-u); WY = WY*br[None]
     def pktK(Q, R): return Q[:, None]+R[..., None]*(np.cos(K)[..., None]*A[:, None]+np.sin(K)[..., None]*B[:, None])
-    Rz = np.broadcast_to(r[:, None], K.shape); Rm = Rz-1.35; Rs = np.maximum(Rm-1.25-WY, 1.); B2('dwun-otw-miesnie', *plyta(pktK(Q, Rz), pktK(Q, Rm)), 'miesien', i='p-dwunastnica-wnetrze', cel=900, bl=.6, lt=1, p=3, widok=[-14, 14], sc=sO(135, [-14, 14])); B2('dwun-otw-sluzowka', *plyta(pktK(Q, Rm-.02), pktK(Q, Rs)), 'sluzowka', i='p-dwunastnica-wnetrze', cel=5500, bl=.6, lt=1, p=3, widok=[-14, 14], sc=sO(135, [-14, 14]))
+    Rz = np.broadcast_to(r[:, None], K.shape); Rm = Rz-1.35; Rs = np.maximum(Rm-1.25-WY, 1.); B2('dwun-otw-miesnie', *plyta(pktK(Q, Rz), pktK(Q, Rm)), 'miesien', i='p-dwunastnica-wnetrze', cel=900, bl=.6, lt=1, p=3, widok=[-14, 14], sc=sO(135, [-14, 14])); B2('dwun-otw-sluzowka', *plyta(pktK(Q, Rm-.02), pktK(Q, Rs)), 'sluzowka', i='p-dwunastnica-wnetrze', cel=5000, bl=.7, lt=1, p=3, widok=[-14, 14], sc=sO(135, [-14, 14]))
     Gs = pktK(Q, Rs-.35); kol = lambda j, k: int(np.argmin(np.abs(np.angle(np.exp(1j*(K[j]-k)))))); jB = int(np.argmin(abs(s-sB))); cB, cM = kol(jB, kB), kol(jM, kM); dj = lambda mm: int(round(mm/.75))
     widB = wid(-(np.cos(kB)*A[jB]+np.sin(kB)*B[jB])*.75+w*.75)
     for nid, j0, j1, c0, hk in (('p-fald-podluzny-dwunastnicy', int(np.argmin(abs(s-51))), jB-dj(2.5), cB, 3), ('p-brodawka-dwunastnicy-wieksza', jB-dj(4.6), jB+dj(4.6), cB, 4), ('p-brodawka-dwunastnicy-mniejsza', jM-dj(3.4), jM+dj(3.4), cM, 3)): g_ = slice(max(0, c0-2*hk), min(m, c0+2*hk+1)); a, b = na_zewn(*lata_g(Gs, max(0, j0-3), j1+4, g_.start, g_.stop), Q); X_ = (WY-fp*0)[max(0, j0-3):j1+4, g_]; F_ = (pok_ if 'wieksza' in nid else pokm if 'mniejsza' in nid else np.exp(-(dk/2.9)**2)*sm(49, 55, ss)*(1-sm(sB-4, sB-2, ss)))[max(0, j0-3):j1+4, g_].ravel(); a, b = przytnij(a, b, F_-.5); B2(nid, a, b[:, ::-1], 'obszar', cel=300, bl=.15, lt=1, p=3, widok=widB, sc=sO(62, widB))
     vB = lambda j, c: norma(Q[j]-Gs[j, c]); R.punkt('p-brodawka-dwunastnicy-wieksza', 'S', Gs[jB, cB]+vB(jB, cB)*.3, n=vB(jB, cB), r=1.0, lt=1, p=4, widok=widB); R.punkt('p-brodawka-dwunastnicy-mniejsza', 'S', Gs[jM, cM]+vB(jM, cM)*.3, n=vB(jM, cM), r=.7, lt=1, p=4, widok=widB)
     # gruczoły dwunastnicze: gronka w tkance podśluzowej od odźwiernika do brodawki większej – widać je na brzegach cięcia i przez ścianę
     GB = []
-    for _ in range(76): j = int(rng.integers(6, jB-4)); c = int(rng.integers(1, m-1)); d = norma(np.cos(K[j, c])*A[j]+np.sin(K[j, c])*B[j]); GB.append((Q[j]+d*(r[j]-1.75), d, rng.uniform(.8, 1.25), .6))
+    for _ in range(50): j = int(rng.integers(6, jB-4)); c = int(rng.integers(1, m-1)); d = norma(np.cos(K[j, c])*A[j]+np.sin(K[j, c])*B[j]); GB.append((Q[j]+d*(r[j]-1.75), d, rng.uniform(.95, 1.4), .6))
     B2('p-gruczoly-dwunastnicze', *kopuly(GB, 0), 'gruczol', cel=1700, bl=.35, lt=1, p=3, widok=[-20, 16], sc=dict(mm=110, widok=[-20, 16], ukryj=UK, pokaz=['zoladek-otw-miesnie', 'zoladek-otw-sluzowka', 'dwun-otw-miesnie'], szklo=['watroba', 'okreznica']))
     # ——————————————————————— otwarte pętle: jelito czcze i kręte
     def petla(ob, a, b, czcze):
@@ -83,8 +83,8 @@ def dodaj(E):
         if not czcze: pole = 1-((dw/6.6)**2+((s[:, None]-L*.52)/19.)**2); WY = np.where(pole > -.4, WY*np.clip(-pole/.4, 0, 1), WY)+.45*sm(0, .25, pole)*br[None]
         def pk_(R): return Q[:, None]+R[..., None]*(np.cos(K)[..., None]*A[:, None]+np.sin(K)[..., None]*B[:, None])
         Rz = np.broadcast_to(r[:, None], K.shape); Rm = Rz-wm; Rs = np.maximum(Rm-ws-WY, 1.); bar = 'jelito' if czcze else 'krete'; J = PJ if czcze else PK_; nid = 'p-czcze-wnetrze' if czcze else 'p-krete-wnetrze'; sv = sr if czcze else sr-zn*.45; kO = norma((np.cos(sv)*A+np.sin(sv)*B).mean(0)); wd = wid(kO); print(ob, 'przód', round(float(pk), 2), 'okno', round(float(sr), 2), 'widok', wd)
-        res = [PJ, 'p-jelito-czcze-3', PK_, 'p-jelito-krete-3']; sc = dict(mm=72, widok=wd, ukryj=[PJ, PK_], pokaz=[ob+'-miesnie', ob+'-sluzowka']+([J, J+'-3'] if czcze else ['p-grudki-skupione']), szklo=['okreznica', 'zoladek', 'watroba'])
-        B2(ob+'-miesnie', *plyta(pk_(Rz), pk_(Rm)), 'miesien', i=nid, cel=600, bl=.35, lt=1, p=3, widok=wd, sc=sc); B2(ob+'-sluzowka', *plyta(pk_(Rm-.02), pk_(Rs)), 'sluzowka', i=nid, cel=3700 if czcze else 1900, bl=.4, lt=1, p=3, widok=wd, sc=sc); G = pk_(Rs-.1); return dict(G=G, K=K, s=s, Q=Q, A=A, B=B, r=r, pole=pole, sc=sc, wd=wd, L=L, m=m, dw=dw, WY=WY, Rs=Rs)
+        res = [PJ, 'p-jelito-czcze-3', PK_, 'p-jelito-krete-3']; sc = dict(mm=62, widok=wd, ukryj=[PJ, PK_], pokaz=[ob+'-miesnie', ob+'-sluzowka']+([J, J+'-3'] if czcze else ['p-grudki-skupione']), szklo=['okreznica', 'zoladek', 'watroba'])
+        B2(ob+'-miesnie', *plyta(pk_(Rz), pk_(Rm)), 'miesien', i=nid, cel=600, bl=.35, lt=1, p=3, widok=wd, sc=sc); B2(ob+'-sluzowka', *plyta(pk_(Rm-.02), pk_(Rs)), 'sluzowka', i=nid, cel=3400 if czcze else 1700, bl=.4, lt=1, p=3, widok=wd, sc=sc); G = pk_(Rs-.1); return dict(G=G, K=K, s=s, Q=Q, A=A, B=B, r=r, pole=pole, sc=sc, wd=wd, L=L, m=m, dw=dw, WY=WY, Rs=Rs)
     j = petla('czcze-otw', *JO, True); k = petla('krete-otw', *KO, False); wn = lambda q, a, c: norma(q['Q'][a]-q['G'][a, c])
     gr = []; i_, tr_ = 0, 0
     while i_ < 18 and tr_ < 4000:
@@ -95,7 +95,7 @@ def dodaj(E):
     for a, c in PP[rng.permutation(len(PP))]:
         x = k['G'][a, c]
         if all(np.linalg.norm(x-y[0]) > 2.05 for y in gr): gr.append((x-wn(k, a, c)*.30, wn(k, a, c), rng.uniform(.95, 1.2), .62))
-    B2('p-grudki-skupione', *kopuly(gr), 'wezel', cel=1150, bl=.3, lt=1, p=3, widok=k['wd'], sc=dict(k['sc'], mm=60)); print('grudek w kępie', len(gr))
+    B2('p-grudki-skupione', *kopuly(gr), 'wezel', cel=950, bl=.35, lt=1, p=3, widok=k['wd'], sc=dict(k['sc'], mm=60)); print('grudek w kępie', len(gr))
     # fałdy okrężne: łatka na śluzówce otwartej pętli jelita czczego (te same id co w opisie ogólnym)
     ga, gb = lata_g(j['G'], 3, len(j['s'])-3, 2, j['m']-2); fz = j['WY'][3:-3, 2:-2].ravel(); a, b = przytnij(ga, gb, fz-1.1); B2('p-faldy-okrezne', *(lambda q: (q[0], q[1]))(na_zewn(a, b, j['Q'])), 'obszar', cel=800, bl=.9, lt=1, p=3, widok=j['wd'], sc=j['sc'])
     E.update(j=j, k=k, sO=sO, OTW=OTW, UK=UK); warstwy(E, rng); wycinki(E, rng); reszta(E, rng)
@@ -154,7 +154,7 @@ def warstwy(E, rng):
     przod = f > 0; F_ok = np.where(przod, np.hypot((hq-.47)/.235, (g-88)/33.)-1, 1.)*20; F_ok = gladkie(np.where(g < 40, 20, F_ok), t, 3)      # okno w warstwie okrężnej na ścianie przedniej
     Fs = m((hq-.17-fala)*90, (g-46)*.8, (.97-hq)*90); Fs = gladkie(np.where(rw < 22, np.maximum(Fs, 3.), Fs), t, 3)
     ukM = dict(mm=175, widok=[2, 22], ukryj=['p-zoladek'], pokaz=['zol-m-podluzna', 'zol-m-okrezna', 'zol-m-skosne'], szklo=['watroba', 'okreznica'])
-    B2('zol-m-podluzna', *powl(Fp, .55, .9), 'miesien', i='p-zoladek-warstwa-podluzna', cel=1250, bl=.7, lt=1, p=3, widok=[2, 22], sc=ukM); B2('zol-m-okrezna', *powl(F_ok, -.55, .9), 'miesien', i='p-zoladek-warstwa-okrezna', cel=1400, bl=.7, lt=1, p=3, widok=[2, 22], sc=ukM); B2('zol-m-skosne', *powl(Fs, -1.75, .9), 'miesien', i='p-wlokna-skosne', cel=1250, bl=.7, lt=1, p=3, widok=[2, 22], sc=ukM)
+    B2('zol-m-podluzna', *powl(Fp, .55, .9), 'miesien', i='p-zoladek-warstwa-podluzna', cel=1100, bl=.8, lt=1, p=3, widok=[2, 22], sc=ukM); B2('zol-m-okrezna', *powl(F_ok, -.55, .9), 'miesien', i='p-zoladek-warstwa-okrezna', cel=1250, bl=.8, lt=1, p=3, widok=[2, 22], sc=ukM); B2('zol-m-skosne', *powl(Fs, -1.75, .9), 'miesien', i='p-wlokna-skosne', cel=1100, bl=.8, lt=1, p=3, widok=[2, 22], sc=ukM)
     # błona surowicza (z gołymi pasmami wzdłuż krzywizn i siodłem dna) i tkanka podśluzowa
     Fser = m((hq-.035)*90, (.975-hq)*90, -Z['laty']['p-siodlo-dna'][0]+0., rw-9); a, b = przytnij(v+n*.45, t, gladkie(Fser, t, 2)); B2('p-zoladek-blona-surowicza', a, b, 'otrzewna', cel=520, bl=1., lt=1, p=3, widok=[2, 18], sc=dict(mm=175)); 
     # kierunki włókien dla warstw mięśni: [u, a, b, ścięgno]
@@ -165,7 +165,7 @@ def warstwy(E, rng):
     for ob, nid, x1, o, w, bar in (('sc-surowicza', 'p-przewod-blona-surowicza', .30, 0, .4, 'blona'), ('sc-podluzna', 'p-przewod-warstwa-podluzna', .47, .42, 1.0, 'miesien'), ('sc-okrezna', 'p-przewod-warstwa-okrezna', .64, 1.02, 1.95, 'miesien'), ('sc-podsluzowa', 'p-przewod-tkanka-podsluzowa', .80, 1.97, 2.6, 'tluszcz'), ('sc-sluzowka', 'p-przewod-blona-sluzowa', 1., 2.62, 3.2, 'sluzowka')):
         q = (s <= L*x1+1e-6) & (s >= L*x0-3.); pz = lambda d: pkt(Q[q], A[q], B[q], kt, np.maximum(r[q][:, None]-d, .8)*np.ones((q.sum(), 40))); H = pz(w) if ob != 'sc-sluzowka' else pz(w+F0[q]); obw.append((ob, nid, bar, *powloka(pz(o), H))); x0 = x1
     kO = -T[len(T)//2]*0+norma(prz); wd2 = wid(norma(T[-1]*.62+prz*.8)); scS = dict(mm=95, widok=wd2, ukryj=[PJ, PK_], pokaz=[o[0] for o in obw]+[PJ, PJ+'-3'], szklo=['okreznica', 'zoladek', 'watroba'])
-    for ob, nid, bar, a, b in obw: B2(ob, a, b, bar, i=nid, cel=1300 if ob == 'sc-sluzowka' else 420, bl=.12, lt=1, p=3, widok=wd2, sc=scS)
+    for ob, nid, bar, a, b in obw: B2(ob, a, b, bar, i=nid, cel=1000 if ob == 'sc-sluzowka' else 380, bl=.12, lt=1, p=3, widok=wd2, sc=scS)
 def W_(): return ZB.W
 # ———————————————————————————————————————————— powiększone wycinki ściany
 def osmio(c, a, k):
@@ -184,18 +184,18 @@ def wycinki(E, rng):
     p0, k0 = punkt_na(CJ, (JO[0]+JO[1])/2, 0); u = np.array([1., 0, 0]); vv = norma(np.array([0, .62, .78])); w = norma(np.cross(u, vv)); w = w if w[1] < 0 else -w; vv = np.cross(w, u); C0 = np.array([p0[0]-18, -232., p0[2]-14]); wx, wy = 38., 26.
     fald = lambda a, b: 9.5*np.exp(-np.abs((b-13.5-1.2*np.sin(a/9.))/3.1)**2.8); grd = lambda a, b: 0*a
     psg = lambda a, b: 5.4+.82*fald(a, b); bmg = lambda a, b: psg(a, b)+.55; slg = lambda a, b: bmg(a, b)+2.3
-    wd = wid(norma(np.array([-.22, -1., .12]))); ob = ['w-surowicza', 'w-podluzna', 'w-okrezna', 'w-podsluzowa', 'w-blaszka', 'w-sluzowka', 'w-kosmki', 'w-gruczoly', 'w-grudka']; sc = dict(mm=72, widok=wd, ukryj=[PJ, PK_], pokaz=ob, szklo=['okreznica', 'zoladek', 'watroba', 'skora', 'prosty', 'kresa'])
+    wd = wid(norma(np.array([-.22, -1., .12]))); ob = ['w-surowicza', 'w-podluzna', 'w-okrezna', 'w-podsluzowa', 'w-blaszka', 'w-sluzowka', 'w-kosmki', 'w-gruczoly', 'w-grudka']; sc = dict(mm=62, widok=wd, ukryj=[PJ, PK_], pokaz=ob, szklo=['okreznica', 'zoladek', 'watroba', 'skora', 'prosty', 'kresa'])
     LL = blok(C0, 'j', (('w-surowicza', 'p-jelito-blona-surowicza', 'blona', 0, .5), ('w-podluzna', 'p-jelito-warstwa-podluzna', 'miesien', .52, 1.6), ('w-okrezna', 'p-jelito-warstwa-okrezna', 'miesien', 1.62, 3.6), ('w-podsluzowa', 'p-jelito-tkanka-podsluzowa', 'tluszcz', 3.62, psg), ('w-blaszka', 'p-jelito-blaszka-miesniowa', 'miesien', lambda a, b: psg(a, b)+.02, bmg), ('w-sluzowka', 'p-jelito-blona-sluzowa', 'sluzowka', lambda a, b: bmg(a, b)+.02, slg)), wx, wy, None, u, vv, w, sc, wd)
     x1 = wx*.58; top = lambda a, b: LL(np.array([a]), np.array([b]), np.array([slg(np.array([a]), np.array([b]))[0]]))[0]
     def nrm(a, b): e = .3; da = top(a+e, b)-top(a-e, b); db = top(a, b+e)-top(a, b-e); k = norma(np.cross(da, db)); return k if k@w > 0 else -k
     V = []; ml = []
-    for a in np.arange(1.1, x1-.4, 2.25):
-        for b in np.arange(1., wy-.4, 2.25):
+    for a in np.arange(1.1, x1-.4, 2.4):
+        for b in np.arange(1., wy-.4, 2.4):
             a_, b_ = a+rng.uniform(-.3, .3), b+rng.uniform(-.3, .3); p, k = top(a_, b_), nrm(a_, b_); 
             if (a_-7.5)**2+((b_-.8)*.8)**2 < 9.: continue      # nad grudką kosmków brak
-            h = rng.uniform(3.0, 3.7); kk = norma(k+rng.normal(0, .10, 3)); V.append(slupek(np.stack([p-k*.3, p+kk*h*.62, p+kk*h*.9, p+kk*h]), [.72, .66, .46, .14], 5))
+            h = rng.uniform(3.0, 3.7); kk = norma(k+rng.normal(0, .10, 3)); V.append(slupek(np.stack([p-k*.3, p+kk*h*.62, p+kk*h*.9, p+kk*h]), [.80, .74, .5, .15], 5))
             if b < 1.6 and len(ml) < 9: ml.append((p, kk, h))
-    B2('w-kosmki', *polacz(*V), 'sluzowka', i='p-kosmki-jelitowe', cel=5200, bl=.02, lt=1, p=4, widok=wd, sc=dict(sc, mm=72)); print('kosmków', len(V))
+    B2('w-kosmki', *polacz(*V), 'sluzowka', i='p-kosmki-jelitowe', cel=5200, bl=.02, lt=1, p=4, widok=wd, sc=dict(sc, mm=62)); print('kosmków', len(V))
     # gruczoły jelitowe: cewki w śluzówce, widoczne na przedniej ścianie wycinka; grudka samotna w śluzówce i podśluzowej
     GG = [slupek(np.stack([LL(np.array([a]), np.array([-.12]), np.array([bmg(np.array([a]), np.array([0.]))[0]+c]))[0] for c in (.35, 1.2, 2.25)]), [.34, .26, .24], 6) for a in np.arange(.9, x1-.4, 1.05) if abs(a-7.5) > 2.8]; B2('w-gruczoly', *polacz(*GG), 'gruczol', i='p-gruczoly-jelitowe', cel=900, bl=.03, lt=1, p=4, widok=wd, sc=dict(sc, mm=62))
     c = LL(np.array([7.5]), np.array([.7]), np.array([slg(np.array([7.5]), np.array([.7]))[0]-1.1]))[0]; B2('w-grudka', *elipsoida(c, (2.3, 2.3, 1.9), w, 2), 'wezel', i='p-grudki-samotne', cel=320, bl=.03, lt=1, p=4, widok=wd, sc=dict(sc, mm=62))
@@ -208,8 +208,8 @@ def wycinki(E, rng):
     ob = ['z-surowicza', 'z-podluzna', 'z-okrezna', 'z-skosne', 'z-podsluzowa', 'z-blaszka', 'z-sluzowka', 'z-doleczki', 'z-gruczoly']; wd = wid(norma(np.array([-.25, -1., .22]))); sc = dict(mm=56, widok=wd, ukryj=['p-zoladek'], pokaz=ob, szklo=['watroba', 'okreznica', 'skora', 'prosty', 'kresa', 'zebr', 'chrzastk'])
     LL = blok(C0, 'z', (('z-surowicza', None, 'blona', 0, .45), ('z-podluzna', None, 'miesien', .47, 1.35), ('z-okrezna', None, 'miesien', 1.37, 2.7), ('z-skosne', None, 'miesien', 2.72, 3.5), ('z-podsluzowa', 'p-zoladek-tkanka-podsluzowa', 'tluszcz', 3.52, 4.7), ('z-blaszka', None, 'miesien', 4.72, 5.1), ('z-sluzowka', 'p-polka-zoladkowe', 'sluzowka', 5.12, polka)), wx, wy, None, u, vv, w, sc, wd)
     x1 = wx*.58; D = []; GZ = []; FV = []
-    for a in np.arange(.7, x1-.3, 1.5):
-        for b in np.arange(.5, wy-.3, 1.5):
+    for a in np.arange(.7, x1-.3, 1.6):
+        for b in np.arange(.5, wy-.3, 1.6):
             a_, b_ = a+rng.uniform(-.2, .2), b+rng.uniform(-.2, .2); z_ = polka(np.array([a_]), np.array([b_]))[0]; D.append(osmio(LL(np.array([a_]), np.array([b_]), np.array([z_+.03]))[0], (.24, .2), w))
         z_ = polka(np.array([a]), np.array([0.]))[0]; g0 = lambda da, c: LL(np.array([a+da]), np.array([-.14]), np.array([c]))[0]; GZ += [slupek(np.stack([g0(0, z_-.05), g0(0, z_-.75)]), [.24, .16], 6), slupek(np.stack([g0(0, z_-.7), g0(-.16, 6.2), g0(-.2, 5.35)]), [.13, .13, .17], 6), slupek(np.stack([g0(0, z_-.7), g0(.16, 6.2), g0(.2, 5.35)]), [.13, .13, .17], 6)]
     B2('z-doleczki', *polacz(*D), 'przewod' if False else 'miazga', i='p-doleczki-zoladkowe', cel=1700, bl=.01, lt=1, p=4, widok=wd, sc=dict(sc, mm=62)); B2('z-gruczoly', *polacz(*GZ), 'gruczol', i='p-gruczoly-zoladkowe', cel=520, bl=.12, lt=1, p=4, widok=wd, sc=dict(sc, mm=56))
@@ -227,7 +227,7 @@ def reszta(E, rng):
     B2('p-m-przeponowo-przelykowy', *polacz(*[pas(sz(1147), a, punkt_na(CPg, sz(ZB.WPU[2]+20), a, 6.5)[0]+np.array([0, 0, -2.]), (3.4, 2.4)) for a in np.linspace(0, 2*np.pi, 9)[:-1]]), 'miesien', cel=420, bl=.2, lt=1, p=3, widok=[14, 18], sc=dict(mm=70))
     # sąsiedzi przełyku (s. 165–166): aorta i drogi oddechowe z gotowych układów, przewód piersiowy i nn. wsteczne
     import json; czyt = lambda f, i, cz=0: next((np.array(c['os'], float).reshape(-1, 3)/20, np.array(c['r'], float)/50) for c in json.load(open(T3+'/'+f))['e'] if c['i'] == i and c.get('cz', 0) == cz); La, ra = czyt('dane3d.json', 'luk-aorty'); Pa, rp = czyt('dane3d.json', 'aorta-piersiowa'); A = np.vstack([La[len(La)//2-1:], Pa[1:]]); rA = np.r_[ra[len(La)//2-1:], rp[1:]]; B2('sas-aorta', *rurka(A[::2], rA[::2], 14), 'miazga', i='p-przelyk-aorta', cel=640, bl=.3, lt=1, p=3, widok=[45, 6], sc=dict(mm=230, pokaz=['sas-tchawica']))
-    Pt, rt = czyt('dane3d_odd.json', 'o-tchawica'); Pl, rl = czyt('dane3d_odd.json', 'o-oskrzele-glowne-lewe'); Pr, rr = czyt('dane3d_odd.json', 'o-oskrzele-glowne-prawe'); fal = lambda P, r: r*(1+.045*np.sin(dl(P)*2*np.pi/5.2)); gst = lambda P, r: (lambda Q: (Q, fal(Q, np.interp(dl(Q), dl(P), r))))(rowno(P, 1.7)); B2('sas-tchawica', *polacz(*[rurka(*gst(P, r), 14) for P, r in ((Pt, rt), (Pl, rl), (Pr, rr))]), 'chrzastka', i='p-przelyk-tchawica', cel=1500, bl=.25, lt=1, p=3, widok=[45, 6], sc=dict(mm=170, pokaz=['sas-aorta']))
+    Pt, rt = czyt('dane3d_odd.json', 'o-tchawica'); Pl, rl = czyt('dane3d_odd.json', 'o-oskrzele-glowne-lewe'); Pr, rr = czyt('dane3d_odd.json', 'o-oskrzele-glowne-prawe'); fal = lambda P, r: r*(1+.045*np.sin(dl(P)*2*np.pi/5.2)); gst = lambda P, r: (lambda Q: (Q, fal(Q, np.interp(dl(Q), dl(P), r))))(rowno(P, 1.7)); B2('sas-tchawica', *polacz(*[rurka(*gst(P, r), 14) for P, r in ((Pt, rt), (Pl, rl), (Pr, rr))]), 'chrzastka', i='p-przelyk-tchawica', cel=850, bl=.5, lt=1, p=3, widok=[45, 6], sc=dict(mm=170, pokaz=['sas-aorta']))
     Pn, rn = czyt('dane3d_zyly.json', 'z-nieparzysta'); R.naczynie('p-przelyk-z-nieparzysta', 'S', Pn[::3], rn[::3], 'z', lt=1, p=3, widok=[160, 5], sc=dict(mm=230)); R.naczynie('p-przelyk-przewod-piersiowy', 'S', krzywa([(-1, -99, 1042), (1, -106, 1062), (0, -105, 1090), (-3, -91, 1125), (-2, -80, 1165), (-1, -72, 1205), (0, -68, 1250), (5, -69, 1288), (11, -77, 1318), (16, -91, 1346), (22, -105, 1356), (26.5, -116, 1348)], 3.), [1.9, 1.4, 1.5, 1.8], 'l', lt=1, p=3, widok=[165, 5], sc=dict(mm=330, pokaz=['sas-aorta']))
     for P in ([(20, -103, 1288), (15, -92, 1296), (11.5, -88, 1318), (12, -91, 1350), (11.5, -96, 1378), (12, -99, 1390)], [(-24, -108, 1342), (-17, -95, 1338), (-11, -89, 1350), (-10.5, -94, 1376), (-11.5, -99, 1390)]): R.naczynie('p-przelyk-nn-wsteczne', 'S', krzywa(P, 2.), [1., .8], 'n', lt=1, p=3, widok=[35, 6], sc=dict(mm=130, pokaz=['sas-tchawica']))
     for q_ in R.P:

@@ -1,0 +1,1683 @@
+{
+ "v": 1,
+ "region": "grube",
+ "drzewo": [
+  {
+   "id": "p-jelito-grube",
+   "n": "jelito grube",
+   "la": "intestinum crassum",
+   "en": "Large intestine",
+   "typ": "narzad",
+   "s": "268–299",
+   "i": "Ostatni odcinek przewodu pokarmowego, od zastawki okrężnicy do odbytu: jelito ślepe z wyrostkiem, okrężnica i odbytnica. Długość 120–150 cm (ok. 1/4 jelita cienkiego), średnica w rozkurczu 5–8 cm; najszersze jest jelito ślepe, ku końcowi się zwęża. Wchłania wodę, obficie wydziela śluz i zagęszcza treść w kał; żyje w nim obfita flora bakteryjna.",
+   "nacz": {
+    "t": [
+     "t-krezkowa-gorna",
+     "t-kretniczo-okreznicza",
+     "t-okreznicza-prawa",
+     "t-okreznicza-srodkowa",
+     "t-krezkowa-dolna",
+     "t-okreznicza-lewa",
+     "tt-esicze",
+     "t-odbytnicza-gorna",
+     "t-odbytnicza-srodkowa",
+     "t-odbytnicza-dolna"
+    ],
+    "z": [
+     "z-krezkowa-gorna",
+     "z-kretniczo-okreznicza",
+     "z-okreznicza-prawa",
+     "z-okreznicza-srodkowa",
+     "z-krezkowa-dolna",
+     "z-okreznicza-lewa",
+     "z-esicze",
+     "z-odbytnicza-gorna",
+     "z-wrotna",
+     "z-odbytnicze-srodkowe",
+     "z-odbytnicze-dolne"
+    ],
+    "tt": "Dwie tętnice: krezkowa górna do jelita ślepego, wyrostka, okrężnicy wstępującej i prawych 2/3 poprzecznej, krezkowa dolna do reszty okrężnicy i prawie całej odbytnicy. Sąsiednie gałęzie łączą się łukami, zwykle tylko w dwóch piętrach.",
+    "zt": "Towarzyszą tętnicom i uchodzą do ż. wrotnej przez ż. krezkową górną i dolną. Tylko dolna część odbytnicy oddaje krew także do ż. biodrowej wewnętrznej (ż. główna dolna).",
+    "lt": "węzły wzdłuż naczyń krezkowych; odbytnica: węzły krzyżowe, podbrzuszne i pachwinowe",
+    "nt": "granica unerwienia leży tam, gdzie granica unaczynienia: na prawo od niej n. błędny, na lewo część krzyżowa układu przywspółczulnego",
+    "s": "III 276, 286–287, 296; V 380–390, 538–539"
+   },
+   "r": "grube",
+   "c": [
+    {
+     "id": "p-jelito-slepe",
+     "n": "jelito ślepe (kątnica)",
+     "la": "intestinum caecum",
+     "en": "Caecum",
+     "typ": "narzad",
+     "s": "269–273",
+     "i": "Początek jelita grubego: ślepe wypuklenie poniżej ujścia jelita krętego, w prawym dole biodrowym na mięśniu biodrowo-lędźwiowym. Ma 7–8 cm długości i tyle samo średnicy, taśmy i wypuklenia. Zwykle (92%) całe pokryte otrzewną, więc ruchome; często zwisa nad brzegiem miednicy małej. Puste przykrywają pętle jelita cienkiego, wypełnione przylega do przedniej ściany brzucha.",
+     "nacz": {
+      "t": [
+       "t-krezkowa-gorna",
+       "t-kretniczo-okreznicza"
+      ],
+      "z": [
+       "z-kretniczo-okreznicza",
+       "z-krezkowa-gorna",
+       "z-wrotna"
+      ],
+      "tt": "T. krętniczo-okrężnicza biegnie do kąta między jelitem krętym a okrężnicą i oddaje gałąź przednią i tylną na obie powierzchnie jelita ślepego oraz t. wyrostka robaczkowego; łączy się też z ostatnią tętnicą jelita krętego i z t. okrężniczą prawą.",
+      "zt": "Ż. krętniczo-okrężnicza towarzyszy tętnicy i uchodzi do ż. krezkowej górnej → ż. wrotna.",
+      "lt": "węzły krętniczo-kątnicze i zakątnicze → węzły trzewne; część chłonki ku dołowi, do węzłów dołu biodrowego",
+      "nt": "pień współczulny i włókna przywspółczulne n. błędnego",
+      "s": "III 276; V 383–384, 538",
+      "l": [
+       "p-wezly-kretniczo-katnicze",
+       "p-wezly-zakatnicze",
+       "p-wezly-przedkatnicze"
+      ]
+     },
+     "r": "grube",
+     "c": [
+      {
+       "id": "p-slepe-dno",
+       "n": "dno jelita ślepego",
+       "en": "~Fundus of caecum",
+       "typ": "czesc",
+       "s": "270–271",
+       "i": "Najniższa, wypuklona część. Jej najniższy punkt leży mniej więcej pośrodku więzadła pachwinowego. Ściana przednia i boczna zwykle wypuklają się silniej, dlatego wyrostek odchodzi od strony tylno-przyśrodkowej i często nie widać go od przodu."
+      },
+      {
+       "id": "p-slepe-wnetrze",
+       "n": "wnętrze jelita ślepego",
+       "en": "~Interior of caecum",
+       "typ": "przekroj",
+       "s": "269–271",
+       "i": "Jelito ślepe i początek okrężnicy otwarte od przodu, jak na rycinie 179. Na ścianie lewej, na górnej granicy jelita ślepego, wpukla się zastawka okrężnicy, niżej jest małe ujście wyrostka. Fałdy półksiężycowate leżą tam, gdzie z zewnątrz są wcięcia; ściana jest cieńsza niż w okrężnicy.",
+       "x": [
+        "p-zastawka-okreznicy",
+        "p-ujscie-wyrostka",
+        "p-faldy-polksiezycowate"
+       ]
+      },
+      {
+       "id": "p-zastawka-okreznicy",
+       "n": "zastawka okrężnicy (Bauhina)",
+       "la": "valvula coli s. ileocaecalis",
+       "en": "Ileal orifice",
+       "typ": "zastawka",
+       "s": "269–270",
+       "i": "Koniec jelita krętego wsunięty od strony lewej w ścianę jelita grubego. Tworzy ją błona śluzowa z tkanką podśluzową (od strony jelita cienkiego jeszcze z kosmkami, od grubego gładka) i gruba warstwa okrężna mięśni; warstwa podłużna i surowicza nie wchodzą w jej skład. U żywego stożek z okrągławym otworem, na zwłokach pozioma szczelina między dwiema wargami. Przepuszcza treść okresowo i nie pozwala jej się cofać.",
+       "c": [
+        {
+         "id": "p-warga-gorna-zastawki",
+         "n": "warga górna",
+         "la": "labium superius",
+         "en": "~Upper lip of ileocaecal valve",
+         "typ": "fald",
+         "s": "269",
+         "i": "Górny z dwóch wyniosłych fałdów szczeliny; należy do okrężnicy wstępującej."
+        },
+        {
+         "id": "p-warga-dolna-zastawki",
+         "n": "warga dolna",
+         "la": "labium inferius",
+         "en": "~Lower lip of ileocaecal valve",
+         "typ": "fald",
+         "s": "269",
+         "i": "Dolny fałd szczeliny; należy do jelita ślepego."
+        },
+        {
+         "id": "p-wedzidelko-przednie",
+         "n": "wędzidełko przednie zastawki",
+         "la": "frenulum valvulae coli anterius",
+         "en": "~Anterior frenulum of ileal orifice",
+         "typ": "fald",
+         "s": "269–270",
+         "i": "Poprzeczny fałd, w który przechodzą obie wargi na przednim końcu szczeliny."
+        },
+        {
+         "id": "p-wedzidelko-tylne",
+         "n": "wędzidełko tylne zastawki",
+         "la": "frenulum valvulae coli posterius",
+         "en": "~Posterior frenulum of ileal orifice",
+         "typ": "fald",
+         "s": "269–270",
+         "i": "Taki sam fałd na tylnym końcu szczeliny."
+        },
+        {
+         "id": "p-ujscie-jelita-kretego",
+         "n": "ujście jelita krętego",
+         "en": "Ileal orifice",
+         "typ": "otwor",
+         "s": "269–271",
+         "i": "Otwór między wargami zastawki, na górnej granicy lewej ściany jelita ślepego; znacznie szerszy niż ujście wyrostka."
+        },
+        {
+         "id": "p-zwieracz-zastawki-okreznicy",
+         "n": "zwieracz zastawki okrężnicy",
+         "la": "sphincter valvulae coli s. ileocaecalis",
+         "en": "~Ileocaecal sphincter",
+         "typ": "miesien",
+         "s": "269–270",
+         "i": "Szczególnie gruba warstwa okrężna mięśni jelita krętego, wpuklona razem z zastawką. To ona zamyka zastawkę, pod kontrolą nerwów; mechanicznie zastawka zamyka się tylko przy silnie wypełnionej kątnicy. U noworodka i przy porażeniu mięśni jest niedomykalna."
+        }
+       ]
+      },
+      {
+       "id": "p-slepe-ksztalty",
+       "n": "odmiany kształtu jelita ślepego",
+       "en": "~Variants of caecal shape",
+       "typ": "grupa",
+       "s": "270–272",
+       "i": "Cztery kształty z ryciny 180, ustawione obok siebie jako modele. Różni je to, skąd odchodzi wyrostek: im silniej rozrosła się ściana przednia i boczna (prawa), tym bardziej wyrostek jest odsunięty ku tyłowi i ku ujściu jelita cienkiego.",
+       "pow": "modele poglądowe obok siebie",
+       "c": [
+        {
+         "id": "p-slepe-ksztalt-1",
+         "n": "kształt lejkowaty (płodowy)",
+         "en": "~Funnel-shaped (fetal) caecum",
+         "typ": "odmiana",
+         "s": "270",
+         "i": "Jelito ślepe zwęża się lejkowato w wyrostek, bez wyraźnej granicy – jak u płodu.",
+         "nr": 1
+        },
+        {
+         "id": "p-slepe-ksztalt-2",
+         "n": "wyrostek z najniższego punktu",
+         "en": "~Appendix from lowest point of caecum",
+         "typ": "odmiana",
+         "s": "270",
+         "i": "Wyrostek odchodzi z najniżej położonego punktu wypuklonego dna i jest ostro odgraniczony od ściany kątnicy.",
+         "nr": 2
+        },
+        {
+         "id": "p-slepe-ksztalt-3",
+         "n": "kształt najczęstszy",
+         "en": "~Commonest shape of caecum",
+         "typ": "odmiana",
+         "s": "270–271",
+         "i": "Ściana przednia i boczna wypuklone silniej niż tylna i przyśrodkowa; ujście wyrostka przesunięte ku tyłowi, od przodu często niewidoczne.",
+         "nr": 3
+        },
+        {
+         "id": "p-slepe-ksztalt-4",
+         "n": "nadmierny rozrost strony prawej",
+         "en": "~Overgrown right side of caecum",
+         "typ": "odmiana",
+         "s": "271",
+         "i": "Rzadki: bardzo rozwinięty prawy obwód, a wyrostek odchodzi tuż przy ujściu jelita cienkiego.",
+         "nr": 4
+        }
+       ]
+      },
+      {
+       "id": "p-krezka-jelita-slepego",
+       "n": "krezka jelita ślepego",
+       "la": "mesocaecum",
+       "en": "~Mesocaecum",
+       "typ": "odmiana",
+       "s": "272–273",
+       "i": "Zdwojenie otrzewnej, które czasem łączy jelito ślepe z tylną ścianą brzucha. Najczęściej jej nie ma: jelito jest całe powleczone otrzewną, a tylko w 8% jego tylna ściana zrasta się z otrzewną ścienną i leży zaotrzewnowo (tam powstają ropnie zakątnicze)."
+      },
+      {
+       "id": "p-wezly-slepego",
+       "n": "węzły chłonne jelita ślepego i wyrostka",
+       "en": "~Lymph nodes of caecum and appendix",
+       "typ": "grupa",
+       "s": "276",
+       "i": "Leżą przy t. krętniczo-okrężniczej, na przedniej ścianie kątnicy i za nią. Dalej chłonka płynie do węzłów trzewnych, a częściowo ku dołowi, do węzłów dołu biodrowego.",
+       "c": [
+        {
+         "id": "p-wezly-kretniczo-katnicze",
+         "n": "węzły krętniczo-kątnicze",
+         "la": "lymphonodi ileocaecales",
+         "en": "~Ileocaecal nodes",
+         "typ": "wezly",
+         "s": "276",
+         "i": "W kącie między jelitem krętym a okrężnicą wstępującą, wzdłuż t. krętniczo-okrężniczej. Powiększają się w zapaleniu wyrostka."
+        },
+        {
+         "id": "p-wezly-przedkatnicze",
+         "n": "węzły na przedniej ścianie kątnicy",
+         "en": "Prececal nodes",
+         "typ": "wezly",
+         "s": "276",
+         "i": "Pojedyncze węzły na przedniej ścianie jelita ślepego."
+        },
+        {
+         "id": "p-wezly-zakatnicze",
+         "n": "węzły zakątnicze",
+         "la": "lymphonodi retrocaecales",
+         "en": "Retrocaecal nodes",
+         "typ": "wezly",
+         "s": "276",
+         "i": "Pojedyncze węzły ku tyłowi od jelita ślepego."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-wyrostek-robaczkowy",
+     "n": "wyrostek robaczkowy",
+     "la": "processus vermiformis",
+     "en": "Vermiform appendix",
+     "typ": "narzad",
+     "s": "273–275, 298",
+     "i": "Cienka, gładka cewka odchodząca od jelita ślepego: zwężona jego część, przekształcona w narząd z obfitą tkanką limfatyczną. Średnio 8–9 cm (jak czwarty palec), zdarza się od 0,5 do 33 cm; gruby na ok. 0,5 cm. Otrzewna pokrywa go całego. Do jego początku prowadzą wszystkie trzy taśmy jelita ślepego – tak szuka się go w czasie operacji.",
+     "nacz": {
+      "t": [
+       "t-wyrostka-robaczkowego",
+       "t-kretniczo-okreznicza"
+      ],
+      "z": [
+       "z-wyrostka-robaczkowego",
+       "z-kretniczo-okreznicza",
+       "z-krezkowa-gorna"
+      ],
+      "tt": "T. wyrostka robaczkowego (z t. krętniczo-okrężniczej, często z jej gałęzi tylnej) krzyżuje od tyłu koniec jelita krętego i biegnie w krezeczce, wzdłuż jej wolnego brzegu. Z tętnicami jelita ślepego łączą ją tylko drobne gałązki.",
+      "zt": "Ż. wyrostka → ż. krętniczo-okrężnicza → ż. krezkowa górna → ż. wrotna.",
+      "lt": "węzły krętniczo-kątnicze (powiększają się w zapaleniu wyrostka); u kobiety także połączenia z naczyniami chłonnymi prawego jajnika",
+      "nt": "pień współczulny i n. błędny",
+      "s": "III 180, 276; V 384",
+      "l": [
+       "p-wezly-kretniczo-katnicze"
+      ]
+     },
+     "r": "grube",
+     "c": [
+      {
+       "id": "p-ujscie-wyrostka",
+       "n": "ujście wyrostka robaczkowego",
+       "en": "Orifice of vermiform appendix",
+       "typ": "otwor",
+       "s": "271, 273–274",
+       "i": "Mały otwór, ostro odgraniczony od jelita ślepego, znacznie mniejszy niż ujście jelita krętego. Zwykle przesunięty przyśrodkowo i ku tyłowi. Na przedniej ścianie brzucha odpowiada mu punkt McBurneya albo Lanza.",
+       "x": [
+        "p-punkt-mcburneya"
+       ]
+      },
+      {
+       "id": "p-zastawka-wyrostka",
+       "n": "zastawka wyrostka robaczkowego",
+       "la": "valvula processus vermiformis",
+       "en": "Appendicular fold",
+       "typ": "fald",
+       "s": "273",
+       "i": "Sierpowaty fałd błony śluzowej, który niekiedy otacza ujście wyrostka od strony lewej i od góry."
+      },
+      {
+       "id": "p-krezeczka-wyrostka",
+       "n": "krezeczka wyrostka robaczkowego",
+       "la": "mesenteriolum processus vermiformis",
+       "en": "Meso-appendix",
+       "typ": "krezka",
+       "s": "180, 274–275",
+       "i": "Sierpowaty fałd otrzewnej (jest w 94%). Zaczyna się na tylnej powierzchni końca krezki jelita krętego, biegnie po tylnej ścianie jelita ślepego wzdłuż taśmy krezkowej i zwężając się dochodzi do wyrostka. Niesie naczynia, chłonkę i nerwy; dzięki niej wyrostek jest ruchomy.",
+       "x": [
+        "p-wyrostek-tetnica"
+       ]
+      },
+      {
+       "id": "p-wyrostek-tetnica",
+       "n": "tętnica wyrostka robaczkowego",
+       "la": "arteria appendicularis (a. appendicis vermiformis)",
+       "en": "Appendicular artery",
+       "typ": "naczynie",
+       "s": "180, 276; V 384",
+       "i": "Odchodzi od t. krętniczo-okrężniczej, przechodzi za końcem jelita krętego i biegnie wzdłuż wolnego brzegu krezeczki. Tworzy tylko drobne zespolenia z tętnicami jelita ślepego.",
+       "nacz": {
+        "t": [
+         "t-wyrostka-robaczkowego",
+         "t-kretniczo-okreznicza"
+        ],
+        "z": [
+         "z-wyrostka-robaczkowego",
+         "z-kretniczo-okreznicza",
+         "z-krezkowa-gorna"
+        ],
+        "tt": "T. wyrostka robaczkowego (z t. krętniczo-okrężniczej, często z jej gałęzi tylnej) krzyżuje od tyłu koniec jelita krętego i biegnie w krezeczce, wzdłuż jej wolnego brzegu. Z tętnicami jelita ślepego łączą ją tylko drobne gałązki.",
+        "zt": "Ż. wyrostka → ż. krętniczo-okrężnicza → ż. krezkowa górna → ż. wrotna.",
+        "lt": "węzły krętniczo-kątnicze (powiększają się w zapaleniu wyrostka); u kobiety także połączenia z naczyniami chłonnymi prawego jajnika",
+        "nt": "pień współczulny i n. błędny",
+        "s": "III 180, 276; V 384",
+        "l": [
+         "p-wezly-kretniczo-katnicze"
+        ]
+       }
+      },
+      {
+       "id": "p-punkt-mcburneya",
+       "n": "punkt McBurneya",
+       "en": "~McBurney's point",
+       "typ": "punkt",
+       "s": "273, 298",
+       "i": "Rzut ujścia wyrostka na przednią ścianę brzucha: na linii od pępka do prawego kolca biodrowego przedniego górnego, 6 cm od kolca."
+      },
+      {
+       "id": "p-punkt-lanza",
+       "n": "punkt Lanza",
+       "en": "~Lanz's point",
+       "typ": "punkt",
+       "s": "273",
+       "i": "Drugi punkt, któremu może odpowiadać rzut ujścia wyrostka. Na modelu: na linii łączącej oba kolce biodrowe przednie górne, w jednej trzeciej drogi od prawej strony. Bochenek odsyła tu do t. II (s. 90)."
+      },
+      {
+       "id": "p-wyrostek-polozenia",
+       "n": "położenia wyrostka robaczkowego",
+       "en": "~Positions of vermiform appendix",
+       "typ": "grupa",
+       "s": "272, 274",
+       "i": "Wyrostek zmienia położenie jak mało który narząd; zależy ono też od wysokości jelita ślepego. Na modelu pokazano naraz sześć położeń opisanych w książce.",
+       "c": [
+        {
+         "id": "p-wyrostek-poloz-1",
+         "n": "zwisający do miednicy (typowe)",
+         "en": "~Pelvic position of appendix",
+         "typ": "odmiana",
+         "s": "274",
+         "i": "Zwiesza się swobodnie nad brzegiem miednicy małej i krzyżuje naczynia biodrowe wspólne; może sąsiadować z pęcherzem, u kobiety z jajnikiem.",
+         "nr": 1
+        },
+        {
+         "id": "p-wyrostek-poloz-2",
+         "n": "przed jelitem ślepym",
+         "en": "~Precaecal position of appendix",
+         "typ": "odmiana",
+         "s": "274",
+         "i": "Leży do przodu od jelita ślepego.",
+         "nr": 2
+        },
+        {
+         "id": "p-wyrostek-poloz-3",
+         "n": "za jelitem ślepym (zakątnicze)",
+         "en": "Retrocaecal position",
+         "typ": "odmiana",
+         "s": "274",
+         "i": "Ukryty za jelitem ślepym, często wtórnie zrośnięty z tylną ścianą brzucha. Najtrudniej go odnaleźć; sprzyja ropniom zakątniczym.",
+         "nr": 3
+        },
+        {
+         "id": "p-wyrostek-poloz-4",
+         "n": "bocznie od jelita ślepego",
+         "en": "~Lateral position of appendix",
+         "typ": "odmiana",
+         "s": "274",
+         "i": "Po stronie bocznej, często przyrośnięty do otrzewnej ściennej.",
+         "nr": 4
+        },
+        {
+         "id": "p-wyrostek-poloz-5",
+         "n": "ku górze i przyśrodkowo",
+         "en": "~Ileal position of appendix",
+         "typ": "odmiana",
+         "s": "274",
+         "i": "W kącie między jelitem ślepym a końcem jelita krętego.",
+         "nr": 5
+        },
+        {
+         "id": "p-wyrostek-poloz-6",
+         "n": "wzdłuż nasady krezki",
+         "en": "~Position along root of mesentery",
+         "typ": "odmiana",
+         "s": "274",
+         "i": "Przy wysokim położeniu jelita ślepego: długi wyrostek przyrośnięty wzdłuż nasady krezki jelita cienkiego.",
+         "nr": 6
+        }
+       ]
+      },
+      {
+       "id": "p-wyrostek-sciana",
+       "n": "ściana wyrostka robaczkowego",
+       "en": "~Wall of vermiform appendix",
+       "typ": "przekroj",
+       "s": "275",
+       "i": "Przekrój poprzeczny jak na rycinie 182. Od zewnątrz: błona surowicza, gruba błona mięśniowa z równomierną warstwą podłużną (taśmy tylko w 5%) i okrężną, tkanka podśluzowa, błona śluzowa pełna grudek chłonnych.",
+       "pow": "10",
+       "c": [
+        {
+         "id": "p-wyrostek-surowicza",
+         "n": "błona surowicza wyrostka",
+         "la": "tunica serosa",
+         "en": "Serosa of vermiform appendix",
+         "typ": "warstwa",
+         "s": "275",
+         "i": "Otrzewna obejmująca wyrostek z zewnątrz; przy krezeczce jej blaszki odchodzą na boki.",
+         "pow": "10"
+        },
+        {
+         "id": "p-wyrostek-podluzna",
+         "n": "warstwa podłużna mięśniówki wyrostka",
+         "la": "stratum longitudinale",
+         "en": "~Longitudinal muscle of appendix",
+         "typ": "warstwa",
+         "s": "275",
+         "i": "Równomierna na całym obwodzie – inaczej niż w okrężnicy, gdzie skupia się w taśmach.",
+         "pow": "10"
+        },
+        {
+         "id": "p-wyrostek-okrezna",
+         "n": "warstwa okrężna mięśniówki wyrostka",
+         "la": "stratum circulare",
+         "en": "~Circular muscle of appendix",
+         "typ": "warstwa",
+         "s": "275",
+         "i": "Wewnętrzna, stosunkowo gruba warstwa błony mięśniowej.",
+         "pow": "10"
+        },
+        {
+         "id": "p-wyrostek-podsluzowa",
+         "n": "tkanka podśluzowa wyrostka",
+         "la": "tela submucosa",
+         "en": "Submucosa of vermiform appendix",
+         "typ": "warstwa",
+         "s": "275",
+         "i": "Sięgają do niej grudki chłonne, które przebijają blaszkę mięśniową błony śluzowej.",
+         "pow": "10"
+        },
+        {
+         "id": "p-migdalek-jelitowy",
+         "n": "grudki chłonne wyrostka (migdałek jelitowy)",
+         "la": "tonsilla intestinalis",
+         "en": "~Intestinal tonsil",
+         "typ": "grudki",
+         "s": "275",
+         "i": "Liczne, duże grudki ułożone wokół światła pod nabłonkiem. Z powodu podobieństwa do migdałków wyrostek nazwano migdałkiem jelitowym; jego istotna czynność nie jest wyjaśniona.",
+         "pow": "10"
+        },
+        {
+         "id": "p-wyrostek-swiatlo",
+         "n": "światło wyrostka",
+         "en": "~Lumen of appendix",
+         "typ": "jama",
+         "s": "274–275",
+         "i": "Wąskie; czasem niedrożne w części przebiegu, a w 2–3% nie ma go wcale. Z wiekiem zarasta częściej.",
+         "pow": "10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-okreznica",
+     "n": "okrężnica",
+     "la": "colon",
+     "en": "Colon",
+     "typ": "narzad",
+     "s": "277–287",
+     "i": "Główna część jelita grubego, od ujścia jelita krętego do wysokości S3. Ma cztery części: wstępującą, poprzeczną, zstępującą i esowatą. Poznaje się ją po taśmach, wypukleniach i przyczepkach sieciowych. Części z krezką (poprzeczna i esowata) są ruchome i zmieniają położenie zależnie od wypełnienia; wstępująca i zstępująca zwykle przyrastają do tylnej ściany brzucha.",
+     "nacz": {
+      "t": [
+       "t-krezkowa-gorna",
+       "t-kretniczo-okreznicza",
+       "t-okreznicza-prawa",
+       "t-okreznicza-srodkowa",
+       "t-krezkowa-dolna",
+       "t-okreznicza-lewa",
+       "tt-esicze",
+       "t-odbytnicza-gorna",
+       "t-odbytnicza-srodkowa",
+       "t-odbytnicza-dolna"
+      ],
+      "z": [
+       "z-krezkowa-gorna",
+       "z-kretniczo-okreznicza",
+       "z-okreznicza-prawa",
+       "z-okreznicza-srodkowa",
+       "z-krezkowa-dolna",
+       "z-okreznicza-lewa",
+       "z-esicze",
+       "z-odbytnicza-gorna",
+       "z-wrotna",
+       "z-odbytnicze-srodkowe",
+       "z-odbytnicze-dolne"
+      ],
+      "tt": "Dwie tętnice: krezkowa górna do jelita ślepego, wyrostka, okrężnicy wstępującej i prawych 2/3 poprzecznej, krezkowa dolna do reszty okrężnicy i prawie całej odbytnicy. Sąsiednie gałęzie łączą się łukami, zwykle tylko w dwóch piętrach.",
+      "zt": "Towarzyszą tętnicom i uchodzą do ż. wrotnej przez ż. krezkową górną i dolną. Tylko dolna część odbytnicy oddaje krew także do ż. biodrowej wewnętrznej (ż. główna dolna).",
+      "lt": "węzły wzdłuż naczyń krezkowych; odbytnica: węzły krzyżowe, podbrzuszne i pachwinowe",
+      "nt": "granica unerwienia leży tam, gdzie granica unaczynienia: na prawo od niej n. błędny, na lewo część krzyżowa układu przywspółczulnego",
+      "s": "III 276, 286–287, 296; V 380–390, 538–539"
+     },
+     "r": "grube",
+     "c": [
+      {
+       "id": "p-okreznica-cechy",
+       "n": "cechy jelita grubego",
+       "en": "~Characteristic features of colon",
+       "typ": "grupa",
+       "s": "277–279",
+       "i": "Trzy cechy, po których już mały odcinek odróżnia się od jelita cienkiego: taśmy, wypuklenia z fałdami i przyczepki sieciowe. Nie ma za to kosmków.",
+       "c": [
+        {
+         "id": "p-tasmy-okreznicy",
+         "n": "taśmy okrężnicy",
+         "la": "taeniae coli",
+         "en": "Taeniae coli",
+         "typ": "grupa",
+         "s": "277–278",
+         "i": "Trzy pasma skupionej podłużnej warstwy mięśni, szerokie na 0,5–1 cm, grube na ok. 1 mm, w równych odstępach. Ciągną się od ujścia wyrostka do odbytnicy. Są krótsze od reszty ściany, dlatego układa się ona w wypuklenia i fałdy.",
+         "c": [
+          {
+           "id": "p-tasma-swobodna",
+           "n": "taśma swobodna",
+           "la": "taenia libera",
+           "en": "Free taenia",
+           "typ": "tasma",
+           "s": "277",
+           "i": "Na okrężnicy wstępującej i zstępującej z przodu, prześwieca przez otrzewną; na poprzecznej na brzegu dolnym."
+          },
+          {
+           "id": "p-tasma-krezkowa",
+           "n": "taśma krezkowa",
+           "la": "taenia mesocolica",
+           "en": "Mesocolic taenia",
+           "typ": "tasma",
+           "s": "277",
+           "i": "Na okrężnicy wstępującej i zstępującej z tyłu, przyśrodkowo; na poprzecznej z tyłu – przyczepia się do niej krezka."
+          },
+          {
+           "id": "p-tasma-sieciowa",
+           "n": "taśma sieciowa",
+           "la": "taenia omentalis",
+           "en": "Omental taenia",
+           "typ": "tasma",
+           "s": "277",
+           "i": "Na okrężnicy wstępującej i zstępującej z tyłu, bocznie; na poprzecznej na brzegu górnym – przyczepia się do niej sieć większa (więzadło żołądkowo-okrężnicze)."
+          }
+         ]
+        },
+        {
+         "id": "p-wypuklenia-okreznicy",
+         "n": "wypuklenia okrężnicy",
+         "la": "haustra coli",
+         "en": "Haustra of colon",
+         "typ": "obszar",
+         "s": "278",
+         "i": "Uwypuklenia ściany na zewnątrz między taśmami. Nie są stałe: wędrują wraz ze skurczami mięśniówki, a po usunięciu taśm znikają. Na okrężnicy esowatej prawie ich nie ma."
+        },
+        {
+         "id": "p-wciecia-polksiezycowate",
+         "n": "wcięcia półksiężycowate",
+         "la": "incisurae semilunares",
+         "en": "~Semilunar incisures of colon",
+         "typ": "linia",
+         "s": "271, 278",
+         "i": "Głębokie rowki między wypukleniami. Od wewnątrz odpowiadają im fałdy półksiężycowate."
+        },
+        {
+         "id": "p-faldy-polksiezycowate",
+         "n": "fałdy półksiężycowate",
+         "la": "plicae semilunares",
+         "en": "Semilunar folds of colon",
+         "typ": "fald",
+         "s": "278",
+         "i": "Poprzeczne wpuklenia do światła, każde na 1/3 obwodu – między dwiema taśmami. Tworzy je błona śluzowa z podśluzową i warstwa okrężna mięśni, dlatego są nietrwałe, inaczej niż fałdy okrężne jelita cienkiego."
+        },
+        {
+         "id": "p-przyczepki-sieciowe",
+         "n": "przyczepki sieciowe",
+         "la": "appendices epiploicae",
+         "en": "Omental appendices",
+         "typ": "tluszcz",
+         "s": "278–279",
+         "i": "Zrazikowate wypustki błony surowiczej wypełnione tłuszczem, u otyłych wielkości orzecha laskowego. Na okrężnicy poprzecznej jeden rząd wzdłuż brzegu dolnego, na pozostałych odcinkach dwa: z przodu i przyśrodkowo, przy taśmach. Ich końce wypełniają wcięcia między wypukleniami."
+        }
+       ]
+      },
+      {
+       "id": "p-okreznica-wstepujaca",
+       "n": "okrężnica wstępująca",
+       "la": "colon ascendens",
+       "en": "Ascending colon",
+       "typ": "odcinek",
+       "s": "279–282",
+       "i": "Przedłużenie jelita ślepego, 15–20 cm, mniej więcej pionowe, do dolnej powierzchni wątroby. Z tyłu leży na mięśniu biodrowym, wyżej w rowku między mięśniem lędźwiowo-udowym a czworobocznym lędźwi, i sięga dolnego końca nerki prawej. Zwykle zaotrzewnowa: otrzewna pokrywa ją z przodu i z boków; krezkę ma w ok. 1/3 przypadków.",
+       "nacz": {
+        "t": [
+         "t-okreznicza-prawa",
+         "t-kretniczo-okreznicza",
+         "t-krezkowa-gorna"
+        ],
+        "z": [
+         "z-okreznicza-prawa",
+         "z-kretniczo-okreznicza",
+         "z-krezkowa-gorna",
+         "z-wrotna"
+        ],
+        "tt": "T. okrężnicza prawa biegnie zaotrzewnowo poprzecznie w prawo, przed naczyniami jądrowymi (jajnikowymi), prawym moczowodem i mięśniem lędźwiowo-udowym; przy jelicie dzieli się na gałąź wstępującą i zstępującą. Od dołu dochodzi gałąź okrężnicza t. krętniczo-okrężniczej.",
+        "zt": "Do ż. krezkowej górnej → ż. wrotna; drobne żyły w tylnej ścianie łączą się z żyłami zaotrzewnowymi (dorzecze ż. głównej dolnej).",
+        "lt": "węzły wzdłuż naczyń okrężniczych",
+        "nt": "przywspółczulne z n. błędnego, współczulne splotem krezkowym górnym; w ścianie splot błony mięśniowej (Auerbacha) i splot podśluzowy (Meissnera)",
+        "s": "III 286–287; V 383, 538, 543"
+       },
+       "c": [
+        {
+         "id": "p-okreznica-wnetrze",
+         "n": "wnętrze okrężnicy",
+         "en": "~Interior of colon",
+         "typ": "przekroj",
+         "s": "278–280",
+         "i": "Odcinek okrężnicy wstępującej otwarty od przodu, jak na rycinie 184. Fałdy półksiężycowate układają się w trzech rzędach między taśmami. Błona śluzowa jest gładka, bez kosmków; tu i tam widać małe wyniosłości grudek chłonnych.",
+         "x": [
+          "p-faldy-polksiezycowate"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p-zgiecie-okreznicy-prawe",
+       "n": "zgięcie okrężnicy prawe (wątrobne)",
+       "la": "flexura coli hepatica s. dextra",
+       "en": "Right colic flexure",
+       "typ": "czesc",
+       "s": "282",
+       "i": "Przejście okrężnicy wstępującej w poprzeczną, na przedniej powierzchni dolnej 1/3 nerki prawej; dalej schodzi na część zstępującą dwunastnicy, z którą jest zrośnięte. Z przodu wątroba – zostaje na niej wycisk okrężniczy. W linii pachowej na wysokości ok. 8. żebra. Kąt prosty lub rozwarty; bardziej przesuwalne niż lewe.",
+       "nacz": {
+        "t": [
+         "t-okreznicza-prawa",
+         "t-kretniczo-okreznicza",
+         "t-krezkowa-gorna"
+        ],
+        "z": [
+         "z-okreznicza-prawa",
+         "z-kretniczo-okreznicza",
+         "z-krezkowa-gorna",
+         "z-wrotna"
+        ],
+        "tt": "T. okrężnicza prawa biegnie zaotrzewnowo poprzecznie w prawo, przed naczyniami jądrowymi (jajnikowymi), prawym moczowodem i mięśniem lędźwiowo-udowym; przy jelicie dzieli się na gałąź wstępującą i zstępującą. Od dołu dochodzi gałąź okrężnicza t. krętniczo-okrężniczej.",
+        "zt": "Do ż. krezkowej górnej → ż. wrotna; drobne żyły w tylnej ścianie łączą się z żyłami zaotrzewnowymi (dorzecze ż. głównej dolnej).",
+        "lt": "węzły wzdłuż naczyń okrężniczych",
+        "nt": "przywspółczulne z n. błędnego, współczulne splotem krezkowym górnym; w ścianie splot błony mięśniowej (Auerbacha) i splot podśluzowy (Meissnera)",
+        "s": "III 286–287; V 383, 538, 543"
+       }
+      },
+      {
+       "id": "p-okreznica-poprzeczna",
+       "n": "okrężnica poprzeczna",
+       "la": "colon transversum",
+       "en": "Transverse colon",
+       "typ": "odcinek",
+       "s": "282–284",
+       "i": "Rozpięta między zgięciami: 50–60 cm, choć dzieli je tylko 30 cm, więc zwisa łukiem ku dołowi i do przodu; najniższy punkt leży zwykle w okolicy pępka. Od góry wątroba, pęcherzyk żółciowy i krzywizna większa żołądka, z tyłu dwunastnica, głowa trzustki i nerka lewa, od dołu pętle jelita cienkiego, z przodu sieć większa.",
+       "nacz": {
+        "t": [
+         "t-okreznicza-srodkowa",
+         "t-okreznicza-prawa",
+         "t-okreznicza-lewa"
+        ],
+        "z": [
+         "z-okreznicza-srodkowa",
+         "z-okreznicza-lewa",
+         "z-krezkowa-gorna",
+         "z-krezkowa-dolna",
+         "z-wrotna"
+        ],
+        "tt": "Prawe 2/3 zaopatruje t. okrężnicza środkowa (z krezkowej górnej), biegnąca w krezce okrężnicy poprzecznej; lewą 1/3 gałąź wstępująca t. okrężniczej lewej (z krezkowej dolnej). Obie zespalają się łukiem, ale po podwiązaniu t. środkowej to zespolenie nie wystarcza i odcinek jelita obumiera.",
+        "zt": "Z prawych 2/3 do ż. krezkowej górnej, z lewej 1/3 do krezkowej dolnej → ż. wrotna.",
+        "lt": "węzły w krezce okrężnicy poprzecznej",
+        "nt": "prawe 2/3 – n. błędny, lewa 1/3 – część krzyżowa układu przywspółczulnego",
+        "s": "III 286–287; V 382–383, 388"
+       },
+       "c": [
+        {
+         "id": "p-okr-poprz-ustalona",
+         "n": "część ustalona",
+         "la": "pars fixa",
+         "en": "~Fixed part of transverse colon",
+         "typ": "czesc",
+         "s": "283",
+         "i": "Krótki prawy odcinek (kilka centymetrów). Tylną powierzchnią przyrasta do części zstępującej dwunastnicy i głowy trzustki, leży więc wtórnie zaotrzewnowo."
+        },
+        {
+         "id": "p-okr-poprz-ruchoma",
+         "n": "część ruchoma",
+         "la": "pars mobilis",
+         "en": "~Mobile part of transverse colon",
+         "typ": "czesc",
+         "s": "283–284",
+         "i": "Cała reszta: wewnątrzotrzewnowa, zawieszona na krezce. W postawie stojącej i przy głębokim wdechu zwiesza się, przy wydechu unoszą ją pętle jelita cienkiego."
+        },
+        {
+         "id": "p-krezka-okreznicy-poprzecznej",
+         "n": "krezka okrężnicy poprzecznej",
+         "la": "mesocolon transversum",
+         "en": "Transverse mesocolon",
+         "typ": "krezka",
+         "s": "180, 284",
+         "i": "Poprzeczna płyta otrzewnej od tylnej ściany brzucha do taśmy krezkowej, najszersza pośrodku (10–16 cm), ku bokom zanika. Jej górna powierzchnia zrasta się z tylną ścianą torby sieciowej. Niesie t. okrężniczą środkową; między łukami naczyń są rozległe pola beznaczyniowe.",
+         "x": [
+          "p-tasma-krezkowa"
+         ],
+         "nacz": {
+          "t": [
+           "t-okreznicza-srodkowa",
+           "t-okreznicza-prawa",
+           "t-okreznicza-lewa"
+          ],
+          "z": [
+           "z-okreznicza-srodkowa",
+           "z-okreznicza-lewa",
+           "z-krezkowa-gorna",
+           "z-krezkowa-dolna",
+           "z-wrotna"
+          ],
+          "tt": "Prawe 2/3 zaopatruje t. okrężnicza środkowa (z krezkowej górnej), biegnąca w krezce okrężnicy poprzecznej; lewą 1/3 gałąź wstępująca t. okrężniczej lewej (z krezkowej dolnej). Obie zespalają się łukiem, ale po podwiązaniu t. środkowej to zespolenie nie wystarcza i odcinek jelita obumiera.",
+          "zt": "Z prawych 2/3 do ż. krezkowej górnej, z lewej 1/3 do krezkowej dolnej → ż. wrotna.",
+          "lt": "węzły w krezce okrężnicy poprzecznej",
+          "nt": "prawe 2/3 – n. błędny, lewa 1/3 – część krzyżowa układu przywspółczulnego",
+          "s": "III 286–287; V 382–383, 388"
+         }
+        },
+        {
+         "id": "p-nasada-krezki-okr-poprzecznej",
+         "n": "nasada krezki okrężnicy poprzecznej",
+         "en": "Root of transverse mesocolon",
+         "typ": "linia",
+         "s": "180, 284",
+         "i": "Przyczep krezki na tylnej ścianie brzucha: wzdłuż przedniego brzegu trzustki, z prawa na lewo i nieco ku górze."
+        },
+        {
+         "id": "p-granica-unaczynienia",
+         "n": "granica unaczynienia i unerwienia",
+         "en": "~Watershed of transverse colon",
+         "typ": "linia-or",
+         "s": "286–287; V 382–388",
+         "i": "Między prawymi 2/3 a lewą 1/3 okrężnicy poprzecznej. Na prawo: t. krezkowa górna i n. błędny; na lewo: t. krezkowa dolna i część krzyżowa układu przywspółczulnego."
+        },
+        {
+         "id": "p-okr-poprz-odmiany",
+         "n": "odmiany przebiegu okrężnicy poprzecznej",
+         "en": "~Variants of transverse colon",
+         "typ": "grupa",
+         "s": "283",
+         "i": "Długość waha się od 30 do 85 cm, stąd różny kształt. Linie pokazują oś jelita w opisanych odmianach.",
+         "c": [
+          {
+           "id": "p-okr-poprz-v",
+           "n": "przebieg w kształcie U lub V",
+           "en": "~U- or V-shaped transverse colon",
+           "typ": "odmiana",
+           "s": "283",
+           "i": "Pętla zstępuje do pępka, a nawet do okolicy spojenia łonowego lub niżej.",
+           "nr": 1
+          },
+          {
+           "id": "p-okr-poprz-w",
+           "n": "przebieg w kształcie W",
+           "en": "~W-shaped transverse colon",
+           "typ": "odmiana",
+           "s": "283",
+           "i": "Rzadszy: łuk podwójnie załamany.",
+           "nr": 2
+          },
+          {
+           "id": "p-okr-poprz-malpiatek",
+           "n": "pętla małpiatek",
+           "en": "~Prosimian loop of transverse colon",
+           "typ": "odmiana",
+           "s": "283",
+           "i": "W prawej części pętla skierowana ku dołowi, leżąca przed okrężnicą wstępującą; wraca do okolicy pęcherzyka żółciowego i dopiero stąd okrężnica biegnie w lewo.",
+           "nr": 3
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p-zgiecie-okreznicy-lewe",
+       "n": "zgięcie okrężnicy lewe (śledzionowe)",
+       "la": "flexura coli lienalis s. sinistra",
+       "en": "Left colic flexure",
+       "typ": "czesc",
+       "s": "284",
+       "i": "Leży wyżej i bardziej ku tyłowi niż prawe: przed nerką lewą, przy dolnym końcu śledziony, w linii pachowej na wysokości ok. 7. żebra. Kąt tak ostry, że koniec okrężnicy poprzecznej przylega do początku zstępującej – to zapora dla treści jelita. Ustala je więzadło przeponowo-okrężnicze.",
+       "x": [
+        "p-wiezadlo-przeponowo-okreznicze"
+       ],
+       "nacz": {
+        "t": [
+         "t-okreznicza-lewa",
+         "t-krezkowa-dolna"
+        ],
+        "z": [
+         "z-okreznicza-lewa",
+         "z-krezkowa-dolna",
+         "z-wrotna"
+        ],
+        "tt": "T. okrężnicza lewa (z krezkowej dolnej) biegnie zaotrzewnowo w lewo; gałąź wstępująca zespala się z t. okrężniczą środkową, zstępująca z najwyższą tętnicą okrężnicy esowatej.",
+        "zt": "Do ż. krezkowej dolnej, która najczęściej uchodzi do ż. śledzionowej → ż. wrotna; drobne połączenia z żyłami zaotrzewnowymi.",
+        "lt": "węzły wzdłuż naczyń okrężniczych lewych",
+        "nt": "przywspółczulne z części krzyżowej (nn. trzewne miedniczne), współczulne splotem krezkowym dolnym",
+        "s": "III 286–287; V 388, 539, 543"
+       }
+      },
+      {
+       "id": "p-okreznica-zstepujaca",
+       "n": "okrężnica zstępująca",
+       "la": "colon descendens",
+       "en": "Descending colon",
+       "typ": "odcinek",
+       "s": "284–285",
+       "i": "Od zgięcia lewego do grzebienia biodrowego; nieco dłuższa od wstępującej, ale węższa, bo zwykle obkurczona. U góry biegnie słabym łukiem wzdłuż bocznego brzegu nerki lewej, niżej prosto na mięśniu czworobocznym lędźwi, bocznie od mięśnia lędźwiowo-udowego. Zwykle zaotrzewnowa; krezka w ok. 1/4 przypadków.",
+       "nacz": {
+        "t": [
+         "t-okreznicza-lewa",
+         "t-krezkowa-dolna"
+        ],
+        "z": [
+         "z-okreznicza-lewa",
+         "z-krezkowa-dolna",
+         "z-wrotna"
+        ],
+        "tt": "T. okrężnicza lewa (z krezkowej dolnej) biegnie zaotrzewnowo w lewo; gałąź wstępująca zespala się z t. okrężniczą środkową, zstępująca z najwyższą tętnicą okrężnicy esowatej.",
+        "zt": "Do ż. krezkowej dolnej, która najczęściej uchodzi do ż. śledzionowej → ż. wrotna; drobne połączenia z żyłami zaotrzewnowymi.",
+        "lt": "węzły wzdłuż naczyń okrężniczych lewych",
+        "nt": "przywspółczulne z części krzyżowej (nn. trzewne miedniczne), współczulne splotem krezkowym dolnym",
+        "s": "III 286–287; V 388, 539, 543"
+       }
+      },
+      {
+       "id": "p-okreznica-esowata",
+       "n": "okrężnica esowata (esica)",
+       "la": "colon sigmoideum s. s-romanum",
+       "en": "Sigmoid colon",
+       "typ": "odcinek",
+       "s": "285–286",
+       "i": "Od grzebienia biodrowego do granicy S2 i S3 w płaszczyźnie pośrodkowej, średnio 40 cm (15–90). Zatacza podwójną pętlę w kształcie poziomego S. Bardzo ruchoma dzięki krezce: wypełniona wychodzi z miednicy ku górze i może sięgać prawego dołu biodrowego, a nawet okrężnicy poprzecznej. Taśmy szerzeją ku dołowi, wypuklenia prawie zanikają.",
+       "nacz": {
+        "t": [
+         "tt-esicze",
+         "t-krezkowa-dolna",
+         "t-odbytnicza-gorna"
+        ],
+        "z": [
+         "z-esicze",
+         "z-krezkowa-dolna",
+         "z-wrotna"
+        ],
+        "tt": "2–3 tętnice okrężnicy esowatej z t. krezkowej dolnej (często tylko jedna) wchodzą do krezki; łączą się łukami ze sobą, u góry z t. okrężniczą lewą, u dołu z t. odbytniczą górną.",
+        "zt": "Do ż. krezkowej dolnej → ż. wrotna.",
+        "lt": "węzły w krezce okrężnicy esowatej",
+        "nt": "przywspółczulne z części krzyżowej (nn. trzewne miedniczne), współczulne splotem krezkowym dolnym",
+        "s": "III 286–287; V 388, 539"
+       },
+       "c": [
+        {
+         "id": "p-esica-ramie-okreznicze",
+         "n": "ramię okrężnicze esicy",
+         "en": "~Iliac limb of sigmoid colon",
+         "typ": "czesc",
+         "s": "285",
+         "i": "Część początkowa, w lewym dole biodrowym."
+        },
+        {
+         "id": "p-esica-ramie-odbytnicze",
+         "n": "ramię odbytnicze esicy",
+         "en": "~Pelvic limb of sigmoid colon",
+         "typ": "czesc",
+         "s": "285",
+         "i": "Część końcowa: wchodzi do miednicy małej, biegnie z lewa na prawo między pęcherzem (u kobiety macicą) a odbytnicą, po czym zawraca ku tyłowi i przyśrodkowo do odbytnicy."
+        },
+        {
+         "id": "p-esica-bez-krezki",
+         "n": "odcinek początkowy bez krezki",
+         "en": "~Initial part of sigmoid colon without mesentery",
+         "typ": "czesc",
+         "s": "286",
+         "i": "Pierwsze ok. 10 cm zwykle nie ma krezki i przylega wprost do dołu biodrowego; tylko w ok. 10% krezka zaczyna się już przy grzebieniu biodrowym."
+        },
+        {
+         "id": "p-krezka-okreznicy-esowatej",
+         "n": "krezka okrężnicy esowatej",
+         "la": "mesocolon sigmoideum",
+         "en": "Sigmoid mesocolon",
+         "typ": "krezka",
+         "s": "286",
+         "i": "Szeroka do 9 cm; cecha charakterystyczna esicy, dzięki której jest ona ruchoma. Biegną w niej tt. okrężnicy esowatej i ż. krezkowa dolna z dopływami.",
+         "nacz": {
+          "t": [
+           "tt-esicze",
+           "t-krezkowa-dolna",
+           "t-odbytnicza-gorna"
+          ],
+          "z": [
+           "z-esicze",
+           "z-krezkowa-dolna",
+           "z-wrotna"
+          ],
+          "tt": "2–3 tętnice okrężnicy esowatej z t. krezkowej dolnej (często tylko jedna) wchodzą do krezki; łączą się łukami ze sobą, u góry z t. okrężniczą lewą, u dołu z t. odbytniczą górną.",
+          "zt": "Do ż. krezkowej dolnej → ż. wrotna.",
+          "lt": "węzły w krezce okrężnicy esowatej",
+          "nt": "przywspółczulne z części krzyżowej (nn. trzewne miedniczne), współczulne splotem krezkowym dolnym",
+          "s": "III 286–287; V 388, 539"
+         }
+        },
+        {
+         "id": "p-nasada-krezki-esicy",
+         "n": "nasada krezki okrężnicy esowatej",
+         "en": "Root of sigmoid mesocolon",
+         "typ": "linia",
+         "s": "286",
+         "i": "Zygzak: krótki odcinek w dół na mięśniu biodrowym, potem ku górze przez mięsień lędźwiowo-udowy i lewy moczowód do kąta na wysokości wzgórka, stąd znów w dół przez naczynia biodrowe wspólne do granicy S2 i S3. U wierzchołka kąta otwiera się zachyłek międzyesowaty.",
+         "x": [
+          "p-zachylek-miedzyesowaty"
+         ]
+        },
+        {
+         "id": "p-esica-odmiany",
+         "n": "odmiany położenia esicy",
+         "en": "~Variants of sigmoid colon",
+         "typ": "grupa",
+         "s": "285–286",
+         "i": "Położenie zależy od długości esicy i krezki oraz od wypełnienia. Linie pokazują, dokąd może sięgać wierzchołek pętli (por. ryc. 187).",
+         "c": [
+          {
+           "id": "p-esica-odm-1",
+           "n": "wierzchołek w prawym dole biodrowym",
+           "en": "~Sigmoid loop reaching right iliac fossa",
+           "typ": "odmiana",
+           "s": "286",
+           "i": "Pętla układa się poprzecznie, aż do prawego dołu biodrowego.",
+           "nr": 1
+          },
+          {
+           "id": "p-esica-odm-2",
+           "n": "wierzchołek w okolicy pępkowej",
+           "en": "~Sigmoid loop reaching umbilical region",
+           "typ": "odmiana",
+           "s": "286",
+           "i": "Pętla unosi się z miednicy do okolicy pępkowej.",
+           "nr": 2
+          },
+          {
+           "id": "p-esica-odm-3",
+           "n": "wierzchołek przy okrężnicy poprzecznej",
+           "en": "~Sigmoid loop reaching transverse colon",
+           "typ": "odmiana",
+           "s": "286",
+           "i": "Bardzo długa esica: pętla dochodzi do okrężnicy poprzecznej, do dolnej powierzchni wątroby albo do krzywizny większej żołądka.",
+           "nr": 3
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p-okreznica-sciana",
+       "n": "ściana okrężnicy",
+       "en": "~Wall of colon",
+       "typ": "grupa",
+       "s": "279–281",
+       "i": "Wycinek ściany zdjęty schodkowo warstwa po warstwie, z jedną taśmą i jednym fałdem półksiężycowatym (por. ryc. 185).",
+       "pow": "10",
+       "c": [
+        {
+         "id": "p-okr-surowicza",
+         "n": "błona surowicza okrężnicy",
+         "la": "tunica serosa",
+         "en": "Serosa of large intestine",
+         "typ": "warstwa",
+         "s": "279",
+         "i": "Otrzewna trzewna, gruba na ok. 0,1 mm, taka sama jak na jelicie cienkim.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-podluzna",
+         "n": "warstwa podłużna mięśniówki",
+         "la": "stratum longitudinale",
+         "en": "~Longitudinal muscular layer of colon",
+         "typ": "warstwa",
+         "s": "277, 279",
+         "i": "Zewnętrzna. Skupiona w trzech taśmach, między nimi bardzo skąpa.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-splot-auerbacha",
+         "n": "splot nerwowy błony mięśniowej (Auerbacha)",
+         "la": "plexus myentericus",
+         "en": "Myenteric plexus",
+         "typ": "nerw",
+         "s": "287",
+         "i": "Między obiema warstwami mięśni; kieruje ich ruchami.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-okrezna",
+         "n": "warstwa okrężna mięśniówki",
+         "la": "stratum circulare",
+         "en": "~Circular muscular layer of colon",
+         "typ": "warstwa",
+         "s": "277–279",
+         "i": "Wewnętrzna, ciągła, cieńsza niż w jelicie cienkim. Wchodzi w fałdy półksiężycowate – jej skurcz je wytwarza.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-podsluzowa",
+         "n": "tkanka podśluzowa okrężnicy",
+         "la": "tela submucosa",
+         "en": "Submucosa of large intestine",
+         "typ": "warstwa",
+         "s": "279",
+         "i": "Nie różni się od podśluzowej jelita cienkiego; sięgają do niej grudki chłonne.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-splot-meissnera",
+         "n": "splot nerwowy podśluzowy (Meissnera)",
+         "la": "plexus submucosus",
+         "en": "Submucous plexus",
+         "typ": "nerw",
+         "s": "287",
+         "i": "W tkance podśluzowej; unerwia błonę śluzową.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-sluzowa",
+         "n": "błona śluzowa okrężnicy",
+         "la": "tunica mucosa",
+         "en": "Mucosa of large intestine",
+         "typ": "warstwa",
+         "s": "279–281",
+         "i": "Gładka, bez kosmków, więc bez aksamitnego wyglądu jelita cienkiego.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-gruczoly",
+         "n": "gruczoły jelitowe okrężnicy (Lieberkühna)",
+         "la": "glandulae intestinales",
+         "en": "Intestinal glands of large intestine",
+         "typ": "gruczol",
+         "s": "279, 281",
+         "i": "Bardzo liczne, gęste, proste cewki, dłuższe niż w jelicie cienkim, pełne komórek kubkowych; wydzielają dużo śluzu.",
+         "pow": "10"
+        },
+        {
+         "id": "p-okr-grudki",
+         "n": "grudki chłonne samotne okrężnicy",
+         "la": "noduli lymphatici solitarii",
+         "en": "Solitary lymphoid nodules of large intestine",
+         "typ": "grudki",
+         "s": "279",
+         "i": "Małe, okrągławe wyniosłości na gładkiej śluzówce; wnikają w głąb tkanki podśluzowej.",
+         "pow": "10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-odbytnica",
+     "n": "odbytnica",
+     "la": "rectum s. intestinum rectum",
+     "en": "Rectum",
+     "typ": "narzad",
+     "s": "287–298",
+     "i": "Koniec jelita grubego, od górnego brzegu S3 – tam, gdzie kończy się krezka esicy – do odbytu. Biegnie wzdłuż kości krzyżowej i guzicznej (łuk wypukły ku tyłowi), a poniżej przepony miednicy zagina się ku tyłowi (łuk wypukły do przodu), więc wbrew nazwie prosta nie jest. Zdrowa jest pusta: kał tylko przez nią przechodzi. Nie ma taśm, wypukleń ani krezki.",
+     "nacz": {
+      "t": [
+       "t-krezkowa-dolna",
+       "t-odbytnicza-gorna",
+       "t-odbytnicza-srodkowa",
+       "t-odbytnicza-dolna",
+       "t-sromowa-wewnetrzna",
+       "t-krzyzowa-posrodkowa"
+      ],
+      "z": [
+       "z-splot-odbytniczy",
+       "z-odbytnicza-gorna",
+       "z-krezkowa-dolna",
+       "z-wrotna",
+       "z-odbytnicze-srodkowe",
+       "z-odbytnicze-dolne",
+       "z-sromowa-wewnetrzna",
+       "z-biodrowa-wewnetrzna"
+      ],
+      "tt": "Trzy tętnice, licznie zespolone: nieparzysta odbytnicza górna (koniec krezkowej dolnej) – główny dopływ, do części kroczowej; parzyste odbytnicza środkowa (z biodrowej wewnętrznej) i dolna (ze sromowej wewnętrznej) – dolny odcinek i skóra odbytu. Do tylnej ściany dochodzą drobne gałązki t. krzyżowej pośrodkowej.",
+      "zt": "Ze splotów odbytniczych w dwie strony: ż. odbytnicza górna → krezkowa dolna → ż. wrotna; żż. odbytnicze środkowe i dolne → ż. biodrowa wewnętrzna → ż. główna dolna. To jedno z czterech zespoleń obu układów.",
+      "lt": "część miedniczna → węzły krzyżowe oraz węzły między pęcherzem, gruczołem krokowym a odbytnicą; część kroczowa → węzły podbrzuszne; okolica odbytu → węzły pachwinowe",
+      "nt": "współczulne splotem krezkowym dolnym i sploty odbytnicze (górny, środkowy, dolny); przywspółczulne z części krzyżowej; błona śluzowa z nabłonkiem płaskim jest bardzo wrażliwa",
+      "s": "III 296; V 388, 390, 407–410, 535, 543",
+      "l": [
+       "p-wezly-odbytnicze",
+       "p-wezly-krzyzowe",
+       "p-wezly-podbrzuszne"
+      ]
+     },
+     "r": "odbytnica",
+     "c": [
+      {
+       "id": "p-odb-miedniczna",
+       "n": "część miedniczna odbytnicy",
+       "la": "pars pelvina recti",
+       "en": "~Pelvic part of rectum",
+       "typ": "czesc",
+       "s": "287–290",
+       "i": "Od S3 do przepony miednicy, 12–15 cm. Leży przed trzema dolnymi kręgami krzyżowymi i kością guziczną. Pusta ma 3–6 cm szerokości i jest spłaszczona od przodu do tyłu; wypełniona dorównuje jelitu ślepemu i zajmuje ponad połowę miednicy małej. Może się poszerzać tylko do przodu i na boki.",
+       "c": [
+        {
+         "id": "p-banka-odbytnicy",
+         "n": "bańka odbytnicy",
+         "la": "ampulla recti",
+         "en": "Rectal ampulla",
+         "typ": "obszar",
+         "s": "287–288",
+         "i": "Stale rozszerzona część miedniczna, zwłaszcza jej dolny odcinek. Obwód do 24 cm, pojemność ponad 500 ml. Zaznacza się już u 6-tygodniowego zarodka, więc nie powstaje przez gromadzenie kału."
+        },
+        {
+         "id": "p-zgiecie-krzyzowe",
+         "n": "zgięcie krzyżowe",
+         "la": "flexura sacralis",
+         "en": "Sacral flexure",
+         "typ": "linia",
+         "s": "287–288",
+         "i": "Łuk wypukły ku tyłowi, zgodny z krzywizną kości krzyżowej i guzicznej."
+        },
+        {
+         "id": "p-wygiecia-boczne-odbytnicy",
+         "n": "wygięcia boczne odbytnicy",
+         "en": "Lateral flexures",
+         "typ": "linia",
+         "s": "288",
+         "i": "2–4 wygięcia w płaszczyźnie czołowej, rozdzielone wcięciami poprzecznymi na przemian z prawej i z lewej. Od wewnątrz każdemu wcięciu odpowiada fałd poprzeczny."
+        },
+        {
+         "id": "p-faldy-poprzeczne-odbytnicy",
+         "n": "fałdy poprzeczne odbytnicy",
+         "la": "plicae transversales recti",
+         "en": "Transverse rectal folds",
+         "typ": "grupa",
+         "s": "293",
+         "i": "Sierpowate fałdy błony śluzowej z podśluzową, u podstawy wzmocnione mięśniówką okrężną. Najczęściej trzy (2–5), każdy na ponad połowę obwodu. Są stałe – nie znikają, gdy odbytnica się rozszerza.",
+         "c": [
+          {
+           "id": "p-fald-poprzeczny-gorny",
+           "n": "fałd poprzeczny najwyższy",
+           "en": "Superior transverse rectal fold",
+           "typ": "fald",
+           "s": "293",
+           "i": "Zwykle po stronie lewej, 9–10 cm nad odbytem.",
+           "nr": 1
+          },
+          {
+           "id": "p-fald-kohlrauscha",
+           "n": "fałd środkowy (Kohlrauscha)",
+           "en": "Middle transverse rectal fold",
+           "typ": "fald",
+           "s": "293",
+           "i": "Najsilniejszy, po stronie prawej, 6–8 cm nad odbytem; łatwo wyczuć go palcem. Leży na wysokości połączenia kości krzyżowej z guziczną, tam gdzie dno zagłębienia odbytniczo-pęcherzowego.",
+           "nr": 2
+          },
+          {
+           "id": "p-fald-poprzeczny-dolny",
+           "n": "fałd poprzeczny najniższy",
+           "en": "Inferior transverse rectal fold",
+           "typ": "fald",
+           "s": "293",
+           "i": "Najmniej stały, zwykle po stronie lewej, 4–5 cm nad odbytem.",
+           "nr": 3
+          }
+         ]
+        },
+        {
+         "id": "p-zwieracz-odbytu-trzeci",
+         "n": "zwieracz odbytu trzeci (Nélatona)",
+         "la": "musculus sphincter ani tertius",
+         "en": "~Third anal sphincter",
+         "typ": "miesien",
+         "s": "293",
+         "i": "Zgrubienie warstwy okrężnej u podstaw fałdów poprzecznych, zwłaszcza fałdu Kohlrauscha; niektórzy uważają je za osobny zwieracz."
+        }
+       ]
+      },
+      {
+       "id": "p-odb-kroczowa",
+       "n": "część kroczowa odbytnicy (kanał odbytowy)",
+       "la": "pars perinealis s. analis recti",
+       "en": "Anal canal",
+       "typ": "czesc",
+       "s": "287–288, 291; IV 403",
+       "i": "Ostatnie ok. 3 cm, poniżej przepony miednicy, skierowane w dół i ku tyłowi. Poza chwilą wypróżnienia to strzałkowa szczelina o stykających się ścianach bocznych. Otaczają ją włókna dźwigacza odbytu, a niżej zwieracz zewnętrzny; po obu stronach tłuszcz dołu kulszowo-odbytniczego.",
+       "c": [
+        {
+         "id": "p-zgiecie-kroczowe",
+         "n": "zgięcie kroczowe",
+         "la": "flexura perinealis",
+         "en": "Anorectal flexure",
+         "typ": "linia",
+         "s": "287–288",
+         "i": "Krótszy łuk, wypukły do przodu, w miejscu przejścia przez przeponę miednicy; część kroczowa jest tu załamana względem miednicznej o ok. 60°."
+        },
+        {
+         "id": "p-pas-faldow-odbytniczych",
+         "n": "pas fałdów odbytniczych",
+         "la": "zona columnaris",
+         "en": "~Columnar zone",
+         "typ": "obszar",
+         "s": "294",
+         "i": "Górny odcinek części kroczowej, wysłany nabłonkiem wielowarstwowym płaskim; od śluzówki części miednicznej oddziela go zazębiona linia.",
+         "c": [
+          {
+           "id": "p-slupy-odbytnicze",
+           "n": "fałdy (słupy) odbytnicze",
+           "la": "columnae rectales s. Morgagnii",
+           "en": "Anal columns",
+           "typ": "fald",
+           "s": "294",
+           "i": "5–10 podłużnych fałdów długości ok. 2 cm, ku dołowi coraz wyższych i szerszych. Wewnątrz mają podłużne pasma mięśni i sploty żylne."
+          },
+          {
+           "id": "p-zatoki-odbytnicze",
+           "n": "zatoki odbytnicze",
+           "la": "sinus rectales",
+           "en": "Anal sinuses",
+           "typ": "zachylek",
+           "s": "294",
+           "i": "Małe zagłębienia między słupami, otwarte ku górze."
+          },
+          {
+           "id": "p-faldziki-polksiezycowate",
+           "n": "fałdziki półksiężycowate",
+           "la": "plicae semilunares",
+           "en": "Anal valves",
+           "typ": "fald",
+           "s": "294",
+           "i": "Łukowate fałdziki błony śluzowej, które łączą dolne końce sąsiednich słupów i zamykają zatoki od dołu."
+          },
+          {
+           "id": "p-kieszonki-morgagniego",
+           "n": "kieszonki Morgagniego",
+           "en": "~Anal crypts of Morgagni",
+           "typ": "gruczol",
+           "s": "294–295",
+           "i": "Cewkowate przewody wpuklające się z zatok lub fałdów w głąb, do podśluzowej, a nawet do mięśni. Prawdopodobnie szczątkowe gruczoły śluzowe; bywają punktem wyjścia przetoki odbytniczej."
+          }
+         ]
+        },
+        {
+         "id": "p-linia-zazebiona",
+         "n": "granica nabłonków",
+         "en": "Anorectal junction",
+         "typ": "linia",
+         "s": "294",
+         "i": "Zazębiona, bardzo wyraźna linia między nabłonkiem wałeczkowatym części miednicznej a wielowarstwowym płaskim części kroczowej; przypomina granicę przełyku i żołądka."
+        },
+        {
+         "id": "p-pas-posredni",
+         "n": "pas pośredni",
+         "la": "zona intermedia",
+         "en": "~Intermediate zone",
+         "typ": "obszar",
+         "s": "294–295",
+         "i": "Wysoki na ok. 1 cm, tuż pod słupami i zatokami. Są w nim już gruczoły łojowe bez włosów. Tworzy pierścień odbytniczy.",
+         "c": [
+          {
+           "id": "p-pierscien-odbytniczy",
+           "n": "pierścień odbytniczy",
+           "la": "anulus haemorrhoidalis",
+           "en": "~Haemorrhoidal ring",
+           "typ": "linia",
+           "s": "294–295",
+           "i": "Wypuklenie pasa pośredniego, które od dołu ogranicza odbyt; w rozkurczu gładkie, pod działaniem zwieraczy pierścieniowate i promieniście pofałdowane. W jego obrębie leżą kłębki żylne."
+          }
+         ]
+        },
+        {
+         "id": "p-pas-skorny",
+         "n": "pas skórny",
+         "la": "zona cutanea",
+         "en": "~Cutaneous zone",
+         "typ": "obszar",
+         "s": "295",
+         "i": "Poniżej pierścienia rozszerza się lejkowato i przechodzi w skórę: nabłonek zrogowaciały, barwnik, włosy, gruczoły potowe i łojowe.",
+         "c": [
+          {
+           "id": "p-gruczoly-kolodbytowe",
+           "n": "gruczoły kołoodbytowe",
+           "la": "glandulae circumanales",
+           "en": "~Circumanal glands",
+           "typ": "gruczol",
+           "s": "295",
+           "i": "Gruczoły skóry wokół odbytu; ich wydzielina różni się od wydzieliny zwykłych gruczołów skóry."
+          },
+          {
+           "id": "p-faldy-kolodbytowe",
+           "n": "fałdy kołoodbytowe",
+           "la": "plicae circumanales",
+           "en": "~Circumanal folds",
+           "typ": "fald",
+           "s": "296",
+           "i": "Promieniste fałdy skóry wokół odbytu, wytworzone przez silną okrężną mięśniówkę zwieraczy; przy ucisku się wygładzają."
+          }
+         ]
+        },
+        {
+         "id": "p-odbyt",
+         "n": "odbyt",
+         "la": "anus",
+         "en": "Anus",
+         "typ": "otwor",
+         "s": "287, 295–296",
+         "i": "Końcowy otwór jelita, poniżej i do przodu od końca kości guzicznej, głęboko między pośladkami.",
+         "c": [
+          {
+           "id": "p-karb-odbytu",
+           "n": "karb odbytu",
+           "la": "crena ani",
+           "en": "Intergluteal cleft",
+           "typ": "linia",
+           "s": "296",
+           "i": "Strzałkowa szczelina między pośladkami, na której dnie leży odbyt."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p-odb-wnetrze",
+       "n": "wnętrze odbytnicy",
+       "en": "~Interior of rectum",
+       "typ": "przekroj",
+       "s": "293–295",
+       "i": "Odbytnica otwarta od przodu, jak na rycinie 191: u góry trzy fałdy poprzeczne, na przemian z lewej, z prawej i z lewej, niżej słupy, zatoki, pierścień odbytniczy i oba zwieracze w przekroju. Zmarszczki podłużne poza fałdami stałymi wygładzają się przy rozciągnięciu.",
+       "x": [
+        "p-faldy-poprzeczne-odbytnicy",
+        "p-slupy-odbytnicze",
+        "p-zwieracz-odbytu-wewnetrzny",
+        "p-zwieracz-odbytu-zewnetrzny"
+       ]
+      },
+      {
+       "id": "p-odb-sciana",
+       "n": "ściana odbytnicy i zwieracze",
+       "en": "~Wall of rectum and sphincters",
+       "typ": "grupa",
+       "s": "291–293",
+       "i": "Błona zewnętrzna (u góry otrzewna, niżej tkanka łączna z naczyniami i węzłami), bardzo gruba błona mięśniowa z dwóch warstw gładkich i błona śluzowa. Tkanka podśluzowa w części miednicznej jest wiotka i mieści splot żylny, w kroczowej zbita, zrośnięta z mięśniówką.",
+       "c": [
+        {
+         "id": "p-odb-warstwa-podluzna",
+         "n": "warstwa podłużna odbytnicy",
+         "la": "stratum longitudinale",
+         "en": "~Longitudinal muscular layer of rectum",
+         "typ": "warstwa",
+         "s": "292–293",
+         "i": "Zewnętrzna, obejmuje całą powierzchnię – taśm tu nie ma. Ku dołowi włókna łączą się z dźwigaczem odbytu albo przechodzą między oboma zwieraczami do skóry.",
+         "c": [
+          {
+           "id": "p-odb-pasmo-przednie",
+           "n": "pasmo przednie",
+           "en": "~Anterior longitudinal band of rectum",
+           "typ": "tasma",
+           "s": "277, 292",
+           "i": "Silniejsze pasmo na przedniej ścianie u góry odbytnicy: przedłużenie taśm okrężnicy esowatej."
+          },
+          {
+           "id": "p-odb-pasmo-tylne",
+           "n": "pasmo tylne",
+           "en": "~Posterior longitudinal band of rectum",
+           "typ": "tasma",
+           "s": "277, 292",
+           "i": "Takie samo pasmo na ścianie tylnej. Niżej oba rozchodzą się w równomierną warstwę."
+          }
+         ]
+        },
+        {
+         "id": "p-odb-warstwa-okrezna",
+         "n": "warstwa okrężna odbytnicy",
+         "la": "stratum circulare",
+         "en": "~Circular muscular layer of rectum",
+         "typ": "warstwa",
+         "s": "293",
+         "i": "Wewnętrzna; w części miednicznej jednolita, nieco grubsza u podstaw fałdów poprzecznych, w kroczowej grubieje w zwieracz wewnętrzny."
+        },
+        {
+         "id": "p-zwieracz-odbytu-wewnetrzny",
+         "n": "zwieracz odbytu wewnętrzny",
+         "la": "musculus sphincter ani internus s. leiosphincter",
+         "en": "Internal anal sphincter",
+         "typ": "miesien",
+         "s": "293",
+         "i": "Zgrubiała warstwa okrężna w części kroczowej, pierścień wysokości 1–2 cm, sięgający granicy skóry. Gładki, niezależny od woli."
+        },
+        {
+         "id": "p-zwieracz-odbytu-zewnetrzny",
+         "n": "zwieracz odbytu zewnętrzny",
+         "la": "musculus sphincter ani externus s. rhabdosphincter",
+         "en": "External anal sphincter",
+         "typ": "miesien",
+         "s": "291, 293; IV 403",
+         "i": "Prążkowany, zależny od woli mięsień krocza, gruby na 8–10 mm; pierścieniem wysokości 2–3 cm obejmuje część kroczową na zewnątrz od zwieracza wewnętrznego. Napięciem spoczynkowym obu zwieraczy odbyt jest zamknięty; bez ich działania dochodzi do nietrzymania kału.",
+         "nacz": {
+          "t": [
+           "t-odbytnicza-dolna",
+           "t-odbytnicza-srodkowa",
+           "t-sromowa-wewnetrzna"
+          ],
+          "z": [
+           "z-odbytnicze-dolne",
+           "z-sromowa-wewnetrzna"
+          ],
+          "tt": "T. odbytnicza dolna (ze sromowej wewnętrznej) i środkowa (z biodrowej wewnętrznej).",
+          "zt": "Do żż. odbytniczych dolnych → ż. sromowa wewnętrzna.",
+          "nt": "nn. odbytnicze dolne z n. sromowego",
+          "s": "IV 403; V 410"
+         },
+         "c": [
+          {
+           "id": "p-zw-zewn-podskorna",
+           "n": "część podskórna",
+           "la": "pars subcutanea",
+           "en": "Subcutaneous part of external anal sphincter",
+           "typ": "miesien",
+           "s": "IV 403",
+           "i": "Najniższa, tuż pod skórą, bez przyczepów kostnych; włókna obu stron krzyżują się przed odbytem i za nim.",
+           "nr": 1
+          },
+          {
+           "id": "p-zw-zewn-powierzchowna",
+           "n": "część środkowa (powierzchowna)",
+           "la": "pars superficialis",
+           "en": "Superficial part of external anal sphincter",
+           "typ": "miesien",
+           "s": "IV 403",
+           "i": "Główna warstwa: połowa prawa i lewa po bokach odbytu, od kości guzicznej i więzadła odbytowo-guzicznego do środka ścięgnistego krocza.",
+           "nr": 2
+          },
+          {
+           "id": "p-zw-zewn-gleboka",
+           "n": "część głęboka",
+           "la": "pars profunda",
+           "en": "Deep part of external anal sphincter",
+           "typ": "miesien",
+           "s": "IV 403",
+           "i": "Najwyższa, ściśle okrężna, bez przyczepów kostnych; od góry wnikają między oba zwieracze włókna dźwigacza odbytu.",
+           "nr": 3
+          }
+         ]
+        },
+        {
+         "id": "p-m-odbytniczo-guziczny",
+         "n": "mięsień odbytniczo-guziczny",
+         "la": "musculus rectococcygeus",
+         "en": "Rectococcygeus muscle",
+         "typ": "miesien",
+         "s": "292–293; IV 403",
+         "i": "Pasmo gładkich włókien od więzadła krzyżowo-guzicznego przedniego do warstwy podłużnej odbytnicy; częściowo obejmuje ją dokoła."
+        },
+        {
+         "id": "p-m-odbytniczo-pecherzowy",
+         "n": "mięsień odbytniczo-pęcherzowy",
+         "la": "musculus rectovesicalis",
+         "en": "Rectovesicalis muscle",
+         "typ": "miesien",
+         "s": "IV 403",
+         "i": "U mężczyzny: gładkie pasmo podłużnej mięśniówki odbytnicy ku przodowi, do pęcherza. U kobiety odpowiada mu mięsień odbytniczo-maciczny (m. rectouterinus)."
+        },
+        {
+         "id": "p-m-odbytniczo-cewkowy",
+         "n": "mięsień odbytniczo-cewkowy",
+         "la": "musculus rectourethralis",
+         "en": "Recto-urethralis muscle",
+         "typ": "miesien",
+         "s": "IV 403",
+         "i": "U mężczyzny, poniżej poprzedniego: do cewki moczowej. U kobiety odpowiada mu mięsień odbytniczo-pochwowy (m. rectovaginalis)."
+        },
+        {
+         "id": "p-dzwigacz-odbytu",
+         "n": "dźwigacz odbytu",
+         "la": "musculus levator ani",
+         "en": "Levator ani",
+         "typ": "sasiad",
+         "s": "287, 291, 293, 297; IV 402",
+         "i": "Mięsień przepony miednicy. Odbytnica przebija ją między jego włóknami – to granica części miednicznej i kroczowej. Przyciska tylną ścianę odbytnicy do przedniej i tak pomaga wypierać kał."
+        }
+       ]
+      },
+      {
+       "id": "p-sploty-odbytnicze",
+       "n": "sploty żylne odbytnicy",
+       "la": "plexus rectalis",
+       "en": "Rectal venous plexus",
+       "typ": "grupa",
+       "s": "296–297; V 535",
+       "i": "Otaczają dolną część odbytnicy i oddają krew w dwie strony: do ż. wrotnej i do ż. głównej dolnej. Łączą się z tyłu ze splotem krzyżowym, z przodu ze splotem pęcherzowym i sterczowym (u kobiety macicznym i pochwowym).",
+       "nacz": {
+        "z": [
+         "z-splot-odbytniczy",
+         "z-odbytnicza-gorna",
+         "z-krezkowa-dolna",
+         "z-wrotna",
+         "z-odbytnicze-srodkowe",
+         "z-odbytnicze-dolne",
+         "z-sromowa-wewnetrzna",
+         "z-biodrowa-wewnetrzna"
+        ],
+        "zt": "Zespolenie odbytnicze: ż. odbytnicza górna → krezkowa dolna → ż. wrotna; żż. środkowe i dolne → ż. biodrowa wewnętrzna → ż. główna dolna.",
+        "s": "III 296; V 535, 543"
+       },
+       "c": [
+        {
+         "id": "p-splot-odbytniczy-wewnetrzny",
+         "n": "splot odbytniczy wewnętrzny",
+         "la": "plexus rectalis internus",
+         "en": "Internal rectal venous plexus",
+         "typ": "naczynia",
+         "s": "295–296; V 535",
+         "i": "W tkance podśluzowej, w słupach odbytniczych i pod nimi. Licznymi gałązkami przebija mięśniówkę do splotu zewnętrznego.",
+         "c": [
+          {
+           "id": "p-klebki-zylne",
+           "n": "kłębki żylne",
+           "en": "~Venous glomera of rectum",
+           "typ": "naczynia",
+           "s": "296; V 535",
+           "i": "Bańkowate wypuklenia żylne u podstaw słupów i w pierścieniu odbytniczym. U dorosłego stale powiększone, u noworodka nigdy; gdy krew zalega, łączą się w guzy krwawnicze (żylaki odbytu)."
+          }
+         ]
+        },
+        {
+         "id": "p-splot-odbytniczy-zewnetrzny",
+         "n": "splot odbytniczy zewnętrzny",
+         "la": "plexus rectalis externus",
+         "en": "External rectal venous plexus",
+         "typ": "naczynia",
+         "s": "296; V 535",
+         "i": "Na zewnętrznej powierzchni błony mięśniowej. Górna część uchodzi do ż. odbytniczej górnej (bez zastawek), środkowa do środkowych, dolna do dolnych."
+        }
+       ]
+      },
+      {
+       "id": "p-odb-otoczenie",
+       "n": "otoczenie odbytnicy",
+       "en": "~Relations of rectum",
+       "typ": "grupa",
+       "s": "289–291",
+       "i": "Z tyłu kość krzyżowa i guziczna, z boków u góry zachyłki przyodbytnicze, niżej mięsień guziczny i dźwigacz odbytu. Z przodu u mężczyzny pęcherz, pęcherzyki nasienne, nasieniowody i gruczoł krokowy, u kobiety macica i pochwa.",
+       "c": [
+        {
+         "id": "p-granica-otrzewnej-odbytnicy",
+         "n": "granica otrzewnej na odbytnicy",
+         "en": "~Peritoneal reflection of rectum",
+         "typ": "linia",
+         "s": "289–290",
+         "i": "Kształt podkowy: z przodu pozioma (otrzewna pokrywa górne 2/3 części miednicznej), po bokach wznosi się skośnie ku tyłowi do S3 (pokryta górna 1/3). Tył i cała część kroczowa są bez otrzewnej. Z przodu leży ok. 7,5 cm nad odbytem u mężczyzny, 5,5 cm u kobiety.",
+         "x": [
+          "p-zaglebienie-odbytniczo-pecherzowe",
+          "p-zaglebienie-odbytniczo-maciczne",
+          "p-zachylki-przyodbytnicze"
+         ]
+        },
+        {
+         "id": "p-przegroda-odbytniczo-pecherzowa",
+         "n": "przegroda odbytniczo-pęcherzowa",
+         "la": "septum rectovesicale",
+         "en": "Rectovesical septum",
+         "typ": "blona",
+         "s": "290",
+         "i": "U mężczyzny: szczególnie silna część powięzi śródmiednicznej między odbytnicą a pęcherzem, pęcherzykami nasiennymi i gruczołem krokowym."
+        },
+        {
+         "id": "p-przegroda-odbytniczo-pochwowa",
+         "n": "przegroda odbytniczo-pochwowa",
+         "la": "septum rectovaginale",
+         "en": "Rectovaginal septum",
+         "typ": "blona",
+         "s": "291",
+         "i": "U kobiety: warstwa tkanki łącznej, która poniżej dna zagłębienia odbytniczo-macicznego łączy odbytnicę z tylną ścianą pochwy."
+        },
+        {
+         "id": "p-powiez-srodmiedniczna",
+         "n": "powięź śródmiedniczna",
+         "la": "fascia endopelvina",
+         "en": "~Endopelvic fascia",
+         "typ": "blona",
+         "s": "290",
+         "i": "Blaszka tkanki łącznej, która otacza odbytnicę i leżące przed nią narządy miednicy."
+        },
+        {
+         "id": "p-trojkat-odbytniczo-pecherzowy",
+         "n": "trójkąt odbytniczo-pęcherzowy",
+         "la": "trigonum rectovesicale",
+         "en": "~Rectovesical triangle",
+         "typ": "obszar",
+         "s": "290",
+         "i": "Małe trójkątne pole na dnie pęcherza, do którego odbytnica przylega wprost, poniżej dna zagłębienia odbytniczo-pęcherzowego."
+        },
+        {
+         "id": "p-dol-kulszowo-odbytniczy",
+         "n": "tłuszcz dołu kulszowo-odbytniczego",
+         "la": "fossa ischiorectalis",
+         "en": "Ischio-anal fossa",
+         "typ": "tluszcz",
+         "s": "291; IV 402",
+         "i": "Po obu stronach części kroczowej, pod dźwigaczem odbytu. Miękki tłuszcz pozwala jej poszerzyć się przy wypróżnieniu; przechodzą przezeń naczynia i nerwy odbytnicze dolne."
+        },
+        {
+         "id": "p-wezly-odbytnicze",
+         "n": "węzły chłonne odbytnicze",
+         "en": "Pararectal nodes",
+         "typ": "wezly",
+         "s": "291, 296",
+         "i": "W tkance łącznej przy ścianie odbytnicy; leżą też między pęcherzem, gruczołem krokowym a odbytnicą."
+        },
+        {
+         "id": "p-wezly-krzyzowe",
+         "n": "węzły krzyżowe",
+         "en": "Sacral nodes",
+         "typ": "wezly",
+         "s": "296",
+         "i": "Przed kością krzyżową; płynie do nich chłonka z części miednicznej odbytnicy."
+        },
+        {
+         "id": "p-wezly-podbrzuszne",
+         "n": "węzły podbrzuszne (biodrowe wewnętrzne)",
+         "en": "Internal iliac nodes",
+         "typ": "wezly",
+         "s": "296",
+         "i": "Przy t. biodrowej wewnętrznej; zbierają chłonkę z części kroczowej. Z okolicy odbytu chłonka płynie do węzłów pachwinowych."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

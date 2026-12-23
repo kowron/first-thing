@@ -25,7 +25,7 @@ if os.path.exists(f) and '--od-nowa' not in sys.argv: Z = pickle.load(open(f, 'r
 else: Z = ZB.wszystko(); pickle.dump(Z, open(f, 'wb'))
 v, t, n = Z['v'], Z['t'], Z['n']; print('żołądek', round(time.time()-t0), 's', Z['obj'])
 B1('p-zoladek', v, t, 'zoladek', cel=1800, bl=.6, p=1, widok=[4, 16], sc=dict(mm=175))
-def lz(i, F, w, bar='obszar', od=.95, **k): a, b = przytnij(v+n*od, t, F); a, b = bez_okruchow(a, b, .08); cel = int(np.clip(pole(a, b)/42, 110, 520)); B2(i, a, b, bar, cel=cel, bl=.5, lt=1, p=3, widok=w, sc=dict(mm=k.pop('mm', 170)), **k)
+def lz(i, F, w, bar='obszar', od=.95, **k): a, b = przytnij(v+n*od, t, F); a, b = bez_okruchow(a, b, .08); cel = int(np.clip(pole(a, b)/50, 100, 460)); B2(i, a, b, bar, cel=cel, bl=.5, lt=1, p=3, widok=w, sc=dict(mm=k.pop('mm', 170)), **k)
 for i, (F, w) in Z['laty'].items(): lz(i, F, w)
 Z['linie']['p-wpust'] = (np.array([punkt_na(CPg, sz(ZB.WPU[2])+.5, a, 1.1)[0] for a in np.linspace(0, 2*np.pi, 33)]),   .85, [-12, 46])
 for i, (P, r, w) in Z['linie'].items(): L_(i, P, r, p=2 if 'krzywizna' in i else 3, widok=w, sc=dict(mm=170 if 'krzywizna' in i else 80))
@@ -52,7 +52,7 @@ cz('p-jelito-czcze', PJ, 0, JO[0], 'jelito', 2150, widok=[12, 8]); cz('p-jelito-
 cz('p-jelito-krete', PK_, GR, KO[0], 'krete', 2000, widok=[-6, 4]); cz('p-jelito-krete-2', PK_, KO[0], KO[1], 'krete', 330, widok=[-6, 4]); cz('p-jelito-krete-3', PK_, KO[1], LJ, 'krete', 2350, widok=[-6, 4])
 brz = lambda k, od: np.array([punkt_na(CJ, a, k, od)[0] for a in np.arange(3, LJ-3, 6.)]); L_('p-brzeg-krezkowy', brz(0, .3), .8, p=3, widok=[160, 10], sc=dict(mm=230)); L_('p-brzeg-wolny', brz(np.pi, .3), .8, p=3, widok=[5, 5], sc=dict(mm=230))
 L_('p-nasada-krezki', nasada(), 1.1, p=2, widok=[5, 8], sc=dict(mm=230, szklo=['zoladek', 'watroba', 'okreznica'], ukryj=[PJ, PK_]))
-K = krezka(CJ); a_, b_ = K+0, None; n_ = np.cross(np.gradient(K, axis=0), np.gradient(K, axis=1)); n_ = norma(n_); wg = np.linspace(1.1, .45, K.shape[1])[None, :, None]; B2('p-krezka-jelita', *plyta(K+n_*wg, K-n_*wg), 'krezka', cel=2500, bl=1.6, p=2, lt=0, widok=[10, 14], sc=dict(mm=250, ukryj=[PJ, PK_]))
+K = krezka(CJ); a_, b_ = K+0, None; n_ = np.cross(np.gradient(K, axis=0), np.gradient(K, axis=1)); n_ = norma(n_); wg = np.linspace(1.1, .45, K.shape[1])[None, :, None]; B2('p-krezka-jelita', *plyta(K+n_*wg, K-n_*wg), 'krezka', cel=2200, bl=1.8, p=2, lt=0, widok=[10, 14], sc=dict(mm=250, ukryj=[PJ, PK_]))
 # uchyłek Meckela: brzeg wolny, w modelu ok. 40 cm od zastawki (na skróconym jelicie odpowiada to 50–100 cm)
 sM = ZW.miejsce_uchylka(CJ, LJ); p0, k0 = punkt_na(CJ, sM, np.pi, -3.); g_ = np.array([0, 0, -.35]); PM = krzywa([p0, p0+k0*12, p0+k0*24+g_*8, p0+k0*34+g_*24, p0+k0*40+g_*42], 2.); rM = np.interp(np.linspace(0, 1, len(PM)), [0, .12, .5, .85, .95, 1], [9.0, 7.2, 6.6, 6.4, 5., 2.6]); B2('p-uchylek-kretniczy', *rurka(PM, rM, 16), 'krete', cel=300, lt=1, p=3, widok=ZW.wid(k0+np.array([.45, 0, 0])), sc=dict(mm=110, pokaz=[PK_, PK_+'-2', PK_+'-3']))
 # ——————————————————————————————— WNĘTRZA, WARSTWY, WYCINKI, WĘZŁY
