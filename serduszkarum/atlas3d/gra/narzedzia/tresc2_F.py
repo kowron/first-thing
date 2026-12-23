@@ -287,7 +287,8 @@ karta(
     klin='Mukowiscydoza: wada CFTR. Płynu jest za mało, gęsta wydzielina czopuje przewody, enzymy nie docierają do '
          'jelita (tłuszczowe stolce), a gruczoł z czasem włóknieje.',
     str='356–357, 415',
-    polacz=['k-16-pecherzyk-trzustkowy', 'k-16-przewody-wewnatrzplacikowe', 'k-16-przewod-trzustkowy'],
+    polacz=['k-16-pecherzyk-trzustkowy', 'k-16-przewody-wewnatrzplacikowe', 'k-16-przewod-trzustkowy',
+            'k-16-wstawka-slinianki'],
     swiat='Bardzo wąski, niski tunel z płaskich, jasnych komórek zachodzący w głąb pęcherzyka; ze ścian wyskakują '
           'kuleczki wodorowęglanu, płynu przybywa i prąd przyspiesza.')
 

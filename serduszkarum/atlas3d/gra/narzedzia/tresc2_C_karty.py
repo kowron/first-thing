@@ -45,31 +45,29 @@ la='glandulae duodenales (Brunneri)', en='Duodenal (Brunner) glands', str='340, 
 kr='Rozgałęzione gruczoły śluzowe w podśluzówce dwunastnicy: blade komórki ze spłaszczonym jądrem przy podstawie. Ich wyraźnie zasadowy śluz (pH 8,1–9,3) gasi kwas z żołądka i daje enzymom trzustki właściwy odczyn.',
 wi="""W bliższej części dwunastnicy leżą liczne płaciki cewek. Wypełniają sporą część podśluzówki, a niektóre przechodzą ponad blaszkę mięśniową, do samej śluzówki. Przewodziki biegną przez blaszkę właściwą i kończą się między kryptami lub w nich. W barwieniu HE cytoplazma jest jasna, bo mucyny słabo łapią barwniki, za to metoda PAS barwi ją mocno.
 
-Śluz ma trzy zadania: zobojętnić treść z odźwiernika, osłonić ścianę i ustawić pH, w którym działają proteazy, lipaza i amylaza trzustki. Komórki kubkowe też zwilżają powierzchnię, więc gruczoły je uzupełniają. Wydzielanie nasilają sekretyna i nerw błędny. Gruczoły dają także urogastron (nabłonkowy czynnik wzrostu, EGF), który hamuje wydzielanie HCl i pobudza odnowę nabłonka.
-
-W dwunastnicy rusza też kaskada trzustkowa. Enteropeptydaza, enzym rąbka szczoteczkowego, odcina kawałek trypsynogenu. Powstała trypsyna włącza kolejne zymogeny, czyli nieczynne formy enzymów. Dzięki temu trzustka nie trawi samej siebie, bo jej proteazy budzą się dopiero w jelicie.
+Śluz ma trzy zadania: zobojętnić treść z odźwiernika, osłonić ścianę i ustawić pH, w którym działają proteazy, lipaza i amylaza trzustki. Komórki kubkowe też zwilżają powierzchnię, więc gruczoły je uzupełniają. Wydzielanie nasilają sekretyna i nerw błędny. Gruczoły dają także urogastron (nabłonkowy czynnik wzrostu, EGF), który hamuje wydzielanie HCl i pobudza odnowę nabłonka. Obok nich rąbek dwunastnicy ma enteropeptydazę, która zamienia trypsynogen w czynną trypsynę i tak budzi enzymy trzustki.
 
 Częsty błąd na egzaminie: gruczoły odźwiernikowe też są śluzowe i jasne. Leżą jednak w blaszce właściwej, nad blaszką mięśniową, i uchodzą do dołków żołądkowych. Brunnera schodzą pod tę blaszkę, a nad nimi widać kosmki i kubkowe.""",
-punkty=['śluzowe, w podśluzówce dwunastnicy', 'przewody uchodzą przy kryptach', 'śluz o pH 8,1–9,3', 'urogastron (EGF) hamuje HCl', 'enteropeptydaza: trypsynogen → trypsyna'],
+punkty=['śluzowe, w podśluzówce dwunastnicy', 'przewody uchodzą przy kryptach', 'śluz o pH 8,1–9,3', 'urogastron (EGF) hamuje HCl', 'to nie gruczoły odźwiernikowe (leżą w śluzówce)'],
 klin='Wrzód dwunastnicy powstaje najczęściej w opuszce: tam kwas uderza pierwszy, a zasadowa osłona nie nadąża, zwłaszcza przy zakażeniu Helicobacter pylori.',
 polacz=['k-jc-dokrewne', 'k-jc-kubkowe', 'k-jc-faldy'],
 swiat='Korytarz-przewód schodzi przez cienką warstwę włókien mięśniowych; za nią otwierają się zaokrąglone groty z jasnych, pękatych komórek śluzowych pogrupowane w płaciki. Śluz sączy się ze ścian i płynie przewodami w górę, a u ich ujść mleczne, błękitnawe strugi łagodzą żółtawą „kwaśną” barwę napływającą od odźwiernika. Powrót „wypłynięciem” z wydzieliną.')
 
 karta(id='k-jc-dokrewne', zast=['k-jc-dokrewne', 'k-jc-dokrewne-sygnal'], miejsce_z='k-jc-dokrewne',
-t='Komórki enteroendokrynowe: bodziec i hormon',
-la='cellulae enteroendocrinae', en='Enteroendocrine cells', str='334, 338, 341',
-kr='Rozproszone komórki układu DNES z ziarnami po stronie podstawnej. Typ otwarty próbuje treść chemoreceptorami. Komórki S na kwas wydzielają sekretynę, I na tłuszcze i białka cholecystokininę, K po posiłku GIP.',
-wi="""DNES to rozproszony układ neuroendokrynny. Jego komórki siedzą w nabłonku na całej długości jelita, raz gęściej, raz rzadziej. Typ otwarty dochodzi wąską szyjką do światła i ma tam mikrokosmki z receptorami chemicznymi jak w kubkach smakowych (np. receptor słodki T1R2/T1R3). Mierzy stężenie cukrów i innych składników, po czym dawkuje hormon. Typ zamknięty przykrywają sąsiedzi i treści nie dotyka.
+t='Jak jelito smakuje: od czujnika do sygnału',
+la='cellulae enteroendocrinae', en='Enteroendocrine cell signalling', str='338, 341',
+kr='Komórka dokrewna typu otwartego próbuje treść jak kubek smakowy: w błonie szczytowej ma czujniki cukrów, aminokwasów i tłuszczów. Pobudzona opróżnia ziarna dołem, w stronę naczyń włosowatych i zakończeń nerwowych.',
+wi="""W nabłonku całego jelita cienkiego, raz gęściej, raz rzadziej, siedzą komórki wydzielające hormony peptydowe. Wiele z nich to typ otwarty: wąska szyjka z mikrokosmkami dochodzi do światła, a mikroskop elektronowy (np. w dwunastnicy) pokazuje na dole ziarna skupione przy błonie podstawnej.
 
-W HE trudno je wyłowić. Pomaga mikroskop elektronowy, który w dwunastnicy pokazuje mikrokosmki na górze i gęste ziarna przy błonie podstawnej, albo immunohistochemia (chromogranina A).
+Czujniki są jak w języku. Receptor T1R2/T1R3 z białkiem G (gustducyną) wyczuwa słodkie, GPR40 i GPR120 długie kwasy tłuszczowe, a receptor wapniowy CaSR aminokwasy. Jest też droga bez receptora smaku: glukoza wchodzi przez SGLT1 razem z Na⁺, błona się depolaryzuje, napływa Ca²⁺ i ziarna ruszają do egzocytozy. Siła sygnału rośnie ze stężeniem, więc porcja hormonu pasuje do posiłku.
 
-Pobudzona komórka wypuszcza peptydy przez błonę podstawno-boczną, w tym sygnały sytości. Mogą wejść do kapilar (droga dokrewna) albo podziałać tuż obok na zakończenia nerwów, miocyty i inne komórki (droga parakrynna). Serotonina i substancja P z komórek EC przyspieszają ruchy jelita. Somatostatyna z komórek D działa jak hamulec dla sąsiadek. Hormony te działają razem: sterują motoryką, enzymami, kwasem solnym, żółcią i apetytem.
+Odbiorców jest kilku (tabela). Część peptydów, np. CCK, już na miejscu pobudza czuciowe włókna nerwu błędnego, a te meldują pniowi mózgu sytość. Tak zgrywają się ruchy jelita, enzymy, kwas solny, żółć i apetyt.
 
-Bodźce: S reagują, gdy pH w świetle spada poniżej ok. 4,5; I na kwasy tłuszczowe i aminokwasy; K i L na glukozę i tłuszcze. GIP i GLP-1 to inkretyny: po glukozie połkniętej trzustka daje więcej insuliny niż przy takim samym poziomie cukru uzyskanym kroplówką. Leki naśladujące GLP-1 stosuje się w cukrzycy i otyłości.""",
-punkty=['układ DNES; typ otwarty i zamknięty', 'ziarna przy podstawie, nie przy świetle', 'S: sekretyna, I: CCK, K: GIP', 'D: somatostatyna hamuje; EC: serotonina', 'droga dokrewna lub parakrynna'],
-tab=[['Komórka', 'Hormon', 'Działanie', 'Gdzie'], ['S', 'sekretyna', 'HCO₃⁻ i woda z trzustki; hamuje HCl i opróżnianie żołądka', 'jelito cienkie'], ['I', 'CCK', 'enzymy trzustki, skurcz pęcherzyka; hamuje HCl', 'jelito cienkie'], ['K', 'GIP', 'więcej insuliny, mniej HCl', 'dwunastnica, czcze'], ['L', 'GLP-1, PYY', 'więcej insuliny, sytość, mniej HCl', 'kręte, grube'], ['Mo', 'motylina', 'nasila motorykę', 'jelito cienkie'], ['N', 'neurotensyna', 'hamuje HCl', 'kręte']],
-klin='Guzy neuroendokrynne (rakowiaki), często z komórek EC: gdy dadzą przerzuty do wątroby, nadmiar serotoniny powoduje napadowe czerwienienie twarzy i biegunkę.',
-polacz=['k-dokrewne-typy', 'k-dokrewne-is', 'k-jc-brunner'],
+Komórki EC wytwarzają serotoninę i substancję P. Rozciągnięcie lub drażniąca treść wywołuje wyrzut, który uruchamia neurony odruchu perystaltycznego. Cytostatyki powodują wyrzut tak potężny, że przez receptory 5-HT3 nerwu błędnego pojawiają się wymioty.""",
+punkty=['typ otwarty: chemoreceptory od światła', 'ziarna przy podstawie komórki', 'czujniki: T1R2/T1R3, GPR, CaSR, SGLT1', 'sygnał do krwi, sąsiadów, nerwów i mięśni', 'EC: serotonina, receptory 5-HT3'],
+tab=[['Odbiorca', 'Droga', 'Przykład'], ['odległy narząd', 'dokrewna, z krwią', 'sygnał do trzustki'], ['komórka obok', 'parakrynna', 'somatostatyna z komórek D wycisza'], ['włókno nerwowe', 'parakrynna', 'CCK i serotonina → nerw błędny'], ['miocyt gładki', 'parakrynna', 'zmiana napięcia mięśniówki']],
+klin='Ondansetron blokuje receptory 5-HT3 i dlatego gasi wymioty po chemioterapii; ubocznie zwalnia jelito, więc bywa przyczyną zaparć.',
+polacz=['k-dokrewne-typy', 'k-dokrewne-is', 'k-dokrewne-ln'],
 swiat='Komórka w kształcie gruszki między wysokimi enterocytami: cienka szyjka z pęczkiem mikrokosmków sięga światła i „smakuje” płynące drobinki; gdy mija ją słodka porcja, szczyt się rozświetla, a od podstawy odrywają się świecące kropki: część wpada do pętli naczynia włosowatego, część muska sąsiedni nerw i pasmo mięśnia, które na chwilę się kurczy.')
 
 # ---------------- JELITO CZCZE ----------------
@@ -275,14 +273,14 @@ la='plexus myentericus (Auerbachi)', en='Myenteric plexus and interstitial cells
 kr='Między warstwą okrężną a podłużną leżą zwoje Auerbacha, główny sterownik perystaltyki. Rytm narzucają komórki śródmiąższowe Cajala (marker c-KIT): około 12 fal wolnych na minutę w dwunastnicy.',
 wi="""Na preparacie to blade wysepki wśród ciemniejszych mięśni: duże neurony o jasnych jądrach i drobny glej. Razem z płycej położonym splotem tworzą jelitowy układ nerwowy, liczący setki milionów neuronów, zaliczanych głównie do układu autonomicznego. Nerw błędny przyspiesza ruchy, układ współczulny je hamuje, ale jelito potrafi pracować także samo.
 
-Odruch perystaltyczny: kęs rozciąga ścianę, więc powyżej niego mięśniówka okrężna się kurczy (acetylocholina, substancja P), a poniżej rozluźnia (tlenek azotu, VIP). Treść przesuwa się w stronę odbytu.
+Sieć steruje ruchem w obie strony: powyżej kęsa mięśniówka okrężna się kurczy (acetylocholina, substancja P), poniżej rozluźnia (tlenek azotu, VIP). Poza perystaltyką daje ruchy odcinkowe, czyli naprzemienne przewężenia, które mieszają treść z enzymami i dociskają ją do nabłonka.
 
 Komórki Cajala tworzą sieć połączoną neksusami (kanałami między komórkami) z miocytami i przekazują im rytmiczne wahania potencjału. Skurcz pojawia się, gdy na szczycie takiej fali dołączy sygnał z nerwów lub hormonów. Częstość maleje od dwunastnicy do końca krętego (ok. 8–9 na minutę), co dodatkowo popycha zawartość w dół.
 
-Na czczo co mniej więcej 90–120 minut przez żołądek i jelito cienkie przetacza się silna fala sprzątająca (wędrujący kompleks motoryczny), wiązana z motyliną. Zmiata resztki i bakterie w stronę okrężnicy, a posiłek ją przerywa.""",
-punkty=['między warstwami mięśni', 'powyżej kęsa skurcz (ACh), poniżej rozkurcz (NO, VIP)', 'Cajal: rozrusznik, c-KIT', 'fale wolne: 12 → 8 na minutę', 'z Meissnerem: jelitowy układ nerwowy'],
+Po zabiegu w jamie brzusznej jelito potrafi na kilka dni stanąć (niedrożność porażenna): hamowanie współczulne i odczyn zapalny wyciszają sieć, choć sama ściana i nabłonek wyglądają prawidłowo.""",
+punkty=['między warstwami mięśni', 'góra: skurcz (ACh), dół: rozkurcz (NO, VIP)', 'Cajal: rozrusznik, c-KIT', 'fale wolne: 12 → 8 na minutę', 'z Meissnerem: jelitowy układ nerwowy'],
 tab=[['Splot', 'Gdzie', 'Główne zadanie'], ['Meissnera', 'błona podśluzowa', 'wydzielanie i śluzówka'], ['Auerbacha', 'między warstwami mięśni', 'perystaltyka']],
-klin='Choroba Hirschsprunga: neuroblasty z grzebienia nerwowego nie docierają na koniec jelita grubego, brak zwojów, odcinek stale się kurczy, a jelito powyżej rozdyma. Guzy GIST pochodzą z linii komórek Cajala (CD117).',
+klin='Opioidy działają na receptory μ neuronów jelitowych i tłumią ruchy przesuwające: zaparcie to ich uporczywy skutek uboczny. Na tej zasadzie działa przeciwbiegunkowy loperamid.',
 polacz=['k-jc-podsluzowa', 'k-jc-miesniowa'],
 swiat='Płaska sieć jasnych węzłów z neuronami i cienkich nici rozpięta między dwiema warstwami mięśni; impuls-iskierka biegnie po sieci i wywołuje falę skurczu; przeszkoda: przemknąć między jedną falą a drugą.')
 
@@ -290,7 +288,7 @@ karta(id='k-jc-miesniowa', zast=['k-jc-miesniowa', 'k-jc-surowicza'], miejsce_z=
 t='Mięśniówka i surowicówka na przekroju',
 la='tunica muscularis; tunica serosa', en='Muscular coat and serosa', str='334, 337, 342–343',
 kr='Na poprzecznym przekroju jelita wewnętrzna warstwa okrężna leży wzdłuż cięcia (wydłużone jądra), a zewnętrzna podłużna jest ścięta w poprzek (okrągłe profile). Na wierzchu surowicówka z mezotelium.',
-wi="""Obie warstwy to mięśnie gładkie: wrzecionowate miocyty z jednym centralnym jądrem, sprzężone neksusami (kanałami między komórkami). Wewnętrzna otacza podśluzówkę i kurcząc się, zwęża światło. Zewnętrzna, tuż pod surowicówką, skraca odcinek. Przy cięciu podłużnym obraz się odwraca. Ich współpraca daje silne fale przesuwające treść oraz odcinkowe przewężenia, które ją mieszają.
+wi="""Obie warstwy to mięśnie gładkie: wrzecionowate miocyty z jednym centralnym jądrem, sprzężone neksusami (kanałami między komórkami). Wewnętrzna otacza podśluzówkę i kurcząc się, zwęża światło. Zewnętrzna, tuż pod surowicówką, skraca odcinek. Przy cięciu podłużnym obraz się odwraca. Ich współpraca daje silne fale przesuwające treść.
 
 Surowicówka to cienka warstewka tkanki łącznej przykryta mezotelium: jednym rzędem płaskich lub sześciennych komórek pochodzenia mezodermalnego. Ich płyn pozwala pętlom ślizgać się po sobie. Powłoka przechodzi płynnie z krezki, którą docierają naczynia i nerwy.
 
@@ -313,10 +311,10 @@ wi="""Tkanka limfatyczna błon śluzowych (MALT) jest rozsiana wszędzie, ale tu
 
 Komórka M ma skąpy glikokaliks, więc drobnoustroje łatwo się jej czepiają. Zagarnia cząstki, a nawet całe bakterie, przewozi w pęcherzykach bez trawienia i wypuszcza do głębokiej kieszeni w błonie podstawno-bocznej. Czekają tam limfocyty, makrofagi i komórki dendrytyczne, a dziurawa jak sito blaszka podstawna pozwala im wchodzić i wychodzić. To ciągłe pobieranie próbek jest filarem obrony śluzówki.
 
-Komórki dendrytyczne prezentują antygen pomocniczym limfocytom T, te pobudzają limfocyty B, a z nich powstają plazmocyty IgA. Dwie cząsteczki IgA spięte w dimer łapie od dołu receptor pIgR na enterocycie i przewozi do światła. Kawałek receptora (składnik wydzielniczy) zostaje przy przeciwciele i chroni je przed proteazami.
+Komórki dendrytyczne prezentują antygen pomocniczym limfocytom T, te pobudzają limfocyty B, a z nich powstają plazmocyty wydzielające IgA: przeciwciało, które nabłonek przerzuca potem do światła, gdzie wiąże drobnoustroje, zanim dotkną śluzówki.
 
 Pobudzone limfocyty B i T nie zostają na miejscu: wędrują chłonką do węzłów krezkowych, potem krwią i wracają do śluzówki jelita dzięki parze integryna α4β7 i adresyna MAdCAM-1. Tak jedna próbka z jednej kępki uodparnia długi odcinek.""",
-punkty=['kępki: dziesiątki grudek bez torebki', 'komórka M: mikrofałdy i kieszeń', 'transcytoza antygenów', 'Th → limfocyty B → plazmocyty IgA', 'pIgR przenosi IgA do światła'],
+punkty=['kępki: dziesiątki grudek bez torebki', 'komórka M: mikrofałdy i kieszeń', 'transcytoza antygenów', 'Th → limfocyty B → plazmocyty IgA', 'powrót do śluzówki: α4β7 i MAdCAM-1'],
 tab=[['Cecha', 'Enterocyt', 'Komórka M'], ['szczyt', 'rąbek szczoteczkowy', 'mikrofałdy'], ['glikokaliks', 'obfity', 'skąpy'], ['spód', 'płaska podstawa', 'kieszeń z komórkami odporności']],
 klin='Salmonella, Shigella i wirus polio używają komórek M jako furtki. W durze brzusznym owrzodzenia układają się nad kępkami Peyera i mogą przebić ścianę.',
 polacz=['k-jc-blaszka', 'k-jc-crohn', 'k-jc-paneth'],
@@ -339,14 +337,8 @@ polacz=['k-jc-malt', 'k-jc-tluszcze', 'k-jc-paneth'],
 swiat='Spokojny, zaciszny odcinek jelita krętego, ściana z lekko zaczerwienionym, obrzmiałym fragmentem (bez krwi), za nim zdrowe kopuły grudek.')
 
 # ---------------- nowe fakty z ksiazki, dopisane do listy (brakujace szczegoly) ----------------
-T = 'tab. 15-1 (komórki enteroendokrynowe)'
+T = 'tab. 15-1 (komórki enteroendokrynowe; reszta tabeli w części B)'
 NOWE_FAKTY = [
- ('334', 'Komórki S jelita cienkiego wydzielają sekretynę: pobudza wydzielanie wody i HCO3 przez trzustkę i pęcherzyk żółciowy, hamuje HCl i opróżnianie żołądka.', 2, 'k-jc-dokrewne', T),
- ('334', 'Komórki I jelita cienkiego wydzielają CCK: pobudza enzymy trzustki i skurcz pęcherzyka, hamuje HCl.', 2, 'k-jc-dokrewne', T),
- ('334', 'Komórki K (dwunastnica i czcze) wydzielają GIP: pobudza wydzielanie insuliny, hamuje HCl.', 2, 'k-jc-dokrewne', T),
- ('334', 'Komórki L (kręte i grube) wydzielają GLP-1 i peptyd YY.', 2, 'k-jc-dokrewne', T),
- ('334', 'Komórki Mo wydzielają motylinę, która nasila motorykę jelit.', 2, 'k-jc-dokrewne', T),
- ('334', 'Komórki N jelita krętego wydzielają neurotensynę, która hamuje HCl.', 3, 'k-jc-dokrewne', T),
  ('334', 'Somatostatyna komórek D hamuje sąsiednie komórki DNES; serotonina i substancja P komórek EC nasilają motorykę.', 2, 'k-jc-dokrewne', T),
  ('334', 'Mięśniaki gładkokomórkowe to łagodne guzy z miocytów, najczęstszy nowotwór żołądka i jelita cienkiego.', 3, 'k-jc-miesniowa', 'ramka kliniczna: mięśniaki'),
  ('82–84', 'Kompleks łączący przy szczycie: obwódka zamykająca, pod nią obwódka zwierająca; desmosomy to połączenia punktowe.', 2, 'k-jc-enterocyt', 'rozdz. 4: połączenia międzykomórkowe'),

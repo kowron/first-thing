@@ -89,3 +89,5 @@
 - 21:55: próba 3 na prywatnej stronie: wersja 2 (sha1 5abef50d). Kolejne budowy: PO-TABLECIE → cache/pt/kN.out.js i linia „DO PRÓBY N” → skopiować do S/proba_gry/gra.out.js, S/work/brz/gp2.js, publish_files (slug fc9b0e85…). Rytm: po każdych 2 agentach (bez Sonnetów) i po ważnych poprawkach silnika.
 - 22:00: uruchomione FIZYKA (wf_gra17.js). Zużycie okna 18:40: ok. 69 jednostek (szac. 60%).
 - **22:03: MERYTORYKA NOCĄ (użytkownik):** Sonneci KARTY2 kończą pisanie; gdy wszyscy ośmiu skończą, zatrzymać przebieg wf_gra14 (task woy30pzre), kontrola i flagi w nocy: wf_gra18.js {naraz:3}. Wieczorem nic nowego do merytoryki.
+- 22:03: próba 4 (nowa kamera, sha1 2ddf80c1) na prywatnej stronie.
+- 22:05: KARTY2 napisane (8/8, 310 → 192 karty J, kopia cache/tresc2_wieczor). Przebieg wf_gra14 zatrzymany przed kontrolą; kontrola + flagi w nocy: wf_gra18.js {naraz:3} (przypomnienie 23:50). Wieczorem pracują tylko PO-TABLECIE, FIZYKA, PODPISY.

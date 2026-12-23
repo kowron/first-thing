@@ -1425,61 +1425,13 @@
  {
   "id": "J15-C178",
   "str": "334",
-  "fakt": "Komórki S jelita cienkiego wydzielają sekretynę: pobudza wydzielanie wody i HCO3 przez trzustkę i pęcherzyk żółciowy, hamuje HCl i opróżnianie żołądka.",
-  "waga": 2,
-  "karta": "k-jc-dokrewne",
-  "gdzie": "tab. 15-1 (komórki enteroendokrynowe)"
- },
- {
-  "id": "J15-C179",
-  "str": "334",
-  "fakt": "Komórki I jelita cienkiego wydzielają CCK: pobudza enzymy trzustki i skurcz pęcherzyka, hamuje HCl.",
-  "waga": 2,
-  "karta": "k-jc-dokrewne",
-  "gdzie": "tab. 15-1 (komórki enteroendokrynowe)"
- },
- {
-  "id": "J15-C180",
-  "str": "334",
-  "fakt": "Komórki K (dwunastnica i czcze) wydzielają GIP: pobudza wydzielanie insuliny, hamuje HCl.",
-  "waga": 2,
-  "karta": "k-jc-dokrewne",
-  "gdzie": "tab. 15-1 (komórki enteroendokrynowe)"
- },
- {
-  "id": "J15-C181",
-  "str": "334",
-  "fakt": "Komórki L (kręte i grube) wydzielają GLP-1 i peptyd YY.",
-  "waga": 2,
-  "karta": "k-jc-dokrewne",
-  "gdzie": "tab. 15-1 (komórki enteroendokrynowe)"
- },
- {
-  "id": "J15-C182",
-  "str": "334",
-  "fakt": "Komórki Mo wydzielają motylinę, która nasila motorykę jelit.",
-  "waga": 2,
-  "karta": "k-jc-dokrewne",
-  "gdzie": "tab. 15-1 (komórki enteroendokrynowe)"
- },
- {
-  "id": "J15-C183",
-  "str": "334",
-  "fakt": "Komórki N jelita krętego wydzielają neurotensynę, która hamuje HCl.",
-  "waga": 3,
-  "karta": "k-jc-dokrewne",
-  "gdzie": "tab. 15-1 (komórki enteroendokrynowe)"
- },
- {
-  "id": "J15-C184",
-  "str": "334",
   "fakt": "Somatostatyna komórek D hamuje sąsiednie komórki DNES; serotonina i substancja P komórek EC nasilają motorykę.",
   "waga": 2,
   "karta": "k-jc-dokrewne",
-  "gdzie": "tab. 15-1 (komórki enteroendokrynowe)"
+  "gdzie": "tab. 15-1 (komórki enteroendokrynowe; reszta tabeli w części B)"
  },
  {
-  "id": "J15-C185",
+  "id": "J15-C179",
   "str": "334",
   "fakt": "Mięśniaki gładkokomórkowe to łagodne guzy z miocytów, najczęstszy nowotwór żołądka i jelita cienkiego.",
   "waga": 3,
@@ -1487,7 +1439,7 @@
   "gdzie": "ramka kliniczna: mięśniaki"
  },
  {
-  "id": "J15-C186",
+  "id": "J15-C180",
   "str": "82–84",
   "fakt": "Kompleks łączący przy szczycie: obwódka zamykająca, pod nią obwódka zwierająca; desmosomy to połączenia punktowe.",
   "waga": 2,
@@ -1495,7 +1447,7 @@
   "gdzie": "rozdz. 4: połączenia międzykomórkowe"
  },
  {
-  "id": "J15-C187",
+  "id": "J15-C181",
   "str": "84",
   "fakt": "Enterotoksyna Clostridium perfringens atakuje białka połączeń ścisłych.",
   "waga": 3,
@@ -1503,7 +1455,7 @@
   "gdzie": "rozdz. 4: ramka kliniczna"
  },
  {
-  "id": "J15-C188",
+  "id": "J15-C182",
   "str": "87",
   "fakt": "Rdzeń mikrokosmka: aktyna usieciowana wiliną i fimbryną, łączona z błoną miozyną I, zakotwiczona w siateczce granicznej; glikokaliks zawiera enzymy.",
   "waga": 2,
@@ -1511,7 +1463,7 @@
   "gdzie": "rozdz. 4: mikrokosmki"
  },
  {
-  "id": "J15-C189",
+  "id": "J15-C183",
   "str": "357",
   "fakt": "Enteropeptydaza w dwunastnicy aktywuje trypsynogen do trypsyny, a ta kolejne proteazy.",
   "waga": 2,
@@ -1519,7 +1471,7 @@
   "gdzie": "rozdz. 16: trzustka"
  },
  {
-  "id": "J15-C190",
+  "id": "J15-C184",
   "str": "301–302",
   "fakt": "Jedna kępka Peyera zawiera dziesiątki grudek chłonnych bez łącznotkankowej torebki.",
   "waga": 2,
@@ -1527,7 +1479,7 @@
   "gdzie": "rozdz. 14: kępki Peyera"
  },
  {
-  "id": "J15-C191",
+  "id": "J15-C185",
   "str": "301–302",
   "fakt": "Komórki M mają na powierzchni mikrofałdy zamiast rąbka szczoteczkowego.",
   "waga": 2,
@@ -1535,7 +1487,7 @@
   "gdzie": "rozdz. 14 i ryc. 14-13"
  },
  {
-  "id": "J15-C192",
+  "id": "J15-C186",
   "str": "301–302",
   "fakt": "Kieszonki komórek M zawierają też komórki dendrytyczne; błona podstawna pod nimi jest porowata jak sito.",
   "waga": 2,
@@ -1543,7 +1495,7 @@
   "gdzie": "rozdz. 14 i ryc. 14-13"
  },
  {
-  "id": "J15-C193",
+  "id": "J15-C187",
   "str": "302",
   "fakt": "Po transcytozie antygen prezentują komórki dendrytyczne limfocytom Th; limfocyty B stają się plazmocytami IgA, którą enterocyty przenoszą do światła.",
   "waga": 2,
@@ -1551,7 +1503,7 @@
   "gdzie": "ryc. 14-13d"
  },
  {
-  "id": "J15-C194",
+  "id": "J15-C188",
   "str": "348",
   "fakt": "Ruch kosmków i przepływ chłonki kontroluje splot podśluzowy (Meissnera).",
   "waga": 2,
@@ -1559,7 +1511,7 @@
   "gdzie": "podsumowanie rozdziału"
  },
  {
-  "id": "J15-C195",
+  "id": "J15-C189",
   "str": "349",
   "fakt": "Mniej komórek Panetha oznacza, że w jelicie może przybyć bakterii (wniosek z funkcji; pytanie sprawdzające 4).",
   "waga": 3,
@@ -1567,7 +1519,7 @@
   "gdzie": "pytania sprawdzające"
  },
  {
-  "id": "J15-C196",
+  "id": "J15-C190",
   "str": "349",
   "fakt": "Lek spowalniający wymianę komórek może powodować ubytki nabłonka jednowarstwowego walcowatego (pytanie sprawdzające 2).",
   "waga": 3,
