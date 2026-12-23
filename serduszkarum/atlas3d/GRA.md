@@ -65,3 +65,12 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 
 ## KOLEJNOŚĆ ROBÓT (użytkownik, 23.12, 15:30)
 „Następny agent od gry to niech nie będzie treść, tylko to, co zajmie najdłużej, a musi to robić jeden agent, a nie kilku.” Czyli: najdłuższe niepodzielne roboty zaczynać JAK NAJWCZEŚNIEJ, żeby na końcu nie czekać dwóch godzin na jednego agenta; krótkie i podzielne (teksty, zdjęcia, kontrole) wciskać w wolne miejsca. Najdłuższe niepodzielne: silnik z odcinkiem wzorcowym (WZOR, idzie), jama ustna + gardło + przełyk (SWIAT-USTA), całe jelita (SWIAT-JELITA), potem scalenie całej trasy (ten sam silnik, jeden agent).
+
+## PRZEGRYWANIE I PUNKTY ZAPISU (użytkownik, 23.12, 16:25) – zmienia wcześniejsze „żadnej presji”
+„W grze będzie się dało przegrać, mam nadzieję? I wtedy jest start od jakiegoś checkpointu? Np. gdy za długo będę w soku żołądkowym? Albo ucieczka przed czymś, czego jeszcze nie znam, bo nie przeczytałem Junqueiry?” → TAK. Nadal bez questów, punktów i list zadań, ale z prawdziwym zagrożeniem.
+- **Każde zagrożenie wynika z Junqueiry i czegoś uczy**; przegrana pokazuje jedno zdanie, dlaczego tak się stało, ze znakiem źródła i stroną.
+- **Osłonka śluzowa** (zamiast „życia”): śluz bogaty w wodorowęglany chroni przed kwasem (s. 327). W soku żołądkowym ubywa; odnawia się przy komórkach śluzowych powierzchniowych i w dołeczkach, które go wydzielają. Bez osłonki maskotka zostaje strawiona.
+- **Zagrożenia (fakty na listach treści):** kwas i pepsyna (s. 326–333; komórki okładzinowe tryskają po pobudzeniu gastryną, histaminą, acetylocholiną); cofnięcie kwaśnej treści do przełyku (s. 325); komórki Panetha – lizozym i defensyny niszczące błony mikrobów, biorą maskotkę za bakterię (s. 338); **komórka M – pułapka**: wciąga i przenosi na drugą stronę nabłonka, prosto do kieszonki z limfocytami i makrofagami (s. 340); **makrofag – pościg** w blaszce właściwej i grudce chłonnej (s. 316, 334, 340); IgA, które się przykleja i spowalnia (s. 316); zamykający się zwieracz; droga do krtani przy połykaniu (kaszel wyrzuca).
+- **Punkt zapisu:** wejście do każdej krainy, każde zejście do gruczołu i bezpieczne miejsca po drodze. Powrót w 1–2 sekundy, bez ekranu ładowania; odkryte karty nigdy nie przepadają.
+- Ma być słodko i śmiesznie, nigdy strasznie ani krwawo (bąbelek, „hop” i z powrotem). Ucieczka: ostrzeżenie widać i słychać wcześniej, zawsze jest droga ucieczki, trudność średnia.
+- W ustawieniach „Spokojny spacer” (bez przegrywania) dla tych, którzy chcą się tylko uczyć; domyślnie zagrożenia włączone.

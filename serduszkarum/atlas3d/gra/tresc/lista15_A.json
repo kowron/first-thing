@@ -50,7 +50,7 @@
  {
   "id": "J15-007",
   "str": "314",
-  "fakt": "Większość wody i elektrolitów wchłania się w jelicie grubym.",
+  "fakt": "Jelito grube wchłania wodę i elektrolity (wstęp rozdziału pisze o „większości”; to nieścisłość – większość wody wchłania jelito cienkie – więc karta tego słowa nie powtarza).",
   "waga": 1,
   "karta": "k-ogol-sklad",
   "gdzie": "tekst: wstęp, skład układu pokarmowego"
@@ -713,7 +713,7 @@
  },
  {
   "id": "J15-090",
-  "str": "317",
+  "str": "318",
   "fakt": "Powierzchnię zewnętrzną wargi pokrywa cienka skóra: naskórek i skóra właściwa z gruczołami potowymi.",
   "waga": 1,
   "karta": "k-usta-warga-wewnatrz",
@@ -721,7 +721,7 @@
  },
  {
   "id": "J15-091",
-  "str": "317",
+  "str": "318",
   "fakt": "Skóra wargi ma wiele mieszków włosowych z gruczołami łojowymi.",
   "waga": 1,
   "karta": "k-usta-warga-wewnatrz",
@@ -1357,7 +1357,7 @@
  {
   "id": "J15-170",
   "str": "321",
-  "fakt": "Białe naloty lub leukoplakia po bokach języka mogą być wywołane wirusem Epsteina–Barr.",
+  "fakt": "Białe naloty (podręcznik: leukoplakia) po bokach języka mogą być wywołane wirusem Epsteina–Barr.",
   "waga": 2,
   "karta": "k-jezyk-zakazenia",
   "gdzie": "ramka kliniczna: zakażenia jamy ustnej"
@@ -1484,7 +1484,7 @@
  },
  {
   "id": "J15-186",
-  "str": "320",
+  "str": "320–321",
   "fakt": "Komora zęba zwęża się w każdym korzeniu w kanał korzenia, który biegnie do otworu wierzchołkowego.",
   "waga": 1,
   "karta": "k-zab-kanal",
@@ -1492,7 +1492,7 @@
  },
  {
   "id": "J15-187",
-  "str": "320",
+  "str": "321",
   "fakt": "Przez otwór wierzchołkowy przechodzą do i z jamy zęba naczynia krwionośne, chłonne i włókna nerwowe.",
   "waga": 1,
   "karta": "k-zab-kanal",
@@ -1500,7 +1500,7 @@
  },
  {
   "id": "J15-188",
-  "str": "320",
+  "str": "321",
   "fakt": "Więzadła ozębnej to włóknista tkanka łączna z pęczkami kolagenu wnikającymi w cement i w kość wyrostka zębodołowego.",
   "waga": 1,
   "karta": "k-zab-ozebna",
@@ -2459,7 +2459,7 @@
  {
   "id": "J15-307",
   "str": "325",
-  "fakt": "W więzadle są liczne naczynia, które wnikają w kość zębodołu.",
+  "fakt": "W więzadle są liczne naczynia krwionośne, a samo więzadło wnika w kość zębodołu.",
   "waga": 2,
   "karta": "k-zab-ozebna",
   "gdzie": "ryc. 15-11 (ozębna) i podpis"
@@ -2467,7 +2467,7 @@
  {
   "id": "J15-308",
   "str": "325",
-  "fakt": "Więzadło działa jak okostna wyrostka i przechodzi w sąsiedni cement.",
+  "fakt": "Więzadło działa jak okostna wyrostka i przechodzi w przylegający cement, który pokrywa zębinę korzenia tego samego zęba.",
   "waga": 2,
   "karta": "k-zab-kosc",
   "gdzie": "ryc. 15-11 (ozębna) i podpis"
@@ -2528,5 +2528,21 @@
   "waga": 2,
   "karta": "k-zab-szczelina",
   "gdzie": "ramka kliniczna: choroby przyzębia"
+ },
+ {
+  "id": "J15-316",
+  "str": "322",
+  "fakt": "Według podpisu ryciny odontoblasty pochodzą z mezenchymy rozwijającej się miazgi zęba.",
+  "waga": 2,
+  "karta": "k-zab-odontoblasty",
+  "gdzie": "ryc. 15-7a (odontoblasty) i podpis"
+ },
+ {
+  "id": "J15-317",
+  "str": "320",
+  "fakt": "Szyjka zęba jest nieco zwężona.",
+  "waga": 2,
+  "karta": "k-zab-budowa",
+  "gdzie": "ryc. 15-6b (budowa zęba) i podpis"
  }
 ]

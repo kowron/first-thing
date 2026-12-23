@@ -77,9 +77,9 @@ blok('344', 'ryc. 15-31b: podpis – kanał odbytu',
 blok('344', 'ryc. 15-31: etykiety',
      (2, 'k-d-haustry', 'Okrężnica ma zgięcie prawe i zgięcie lewe.'),
      (3, 'k-d-surowicza', 'Okrężnica poprzeczna i esowata mają krezki; tętnice krezkowe górna i dolna odchodzą od aorty brzusznej i zaopatrują jelito.'),
-     (3, 'k-d-odbytnica', 'Na schemacie odbytnicy zaznaczony jest fałd opisany jako „zastawka odbytu”.'),
+     (3, 'k-d-odbytnica', 'W odbytnicy jest duży fałd wystający w poprzek światła (na schemacie podpisany „zastawka odbytu”; karta mówi o fałdzie, mylącej etykiety celowo nie powtarza).'),
      (3, 'k-d-zwieracz-wew', 'Po bokach kanału odbytu leży mięsień dźwigacz odbytu; pod nim żyły i oba zwieracze.'),
-     (3, None, 'Etykiety schematu: „prostnica” jako inna nazwa odbytnicy, odbyt.', 'powtórzenie nazw z podpisu; odbytnica i odbyt są na kartach'))
+     (3, 'k-d-odbytnica', 'Etykiety schematu: „prostnica” jako inna nazwa odbytnicy, odbyt.'))
 
 # ---------- ryc. 15-32 (str. 345) ----------
 blok('345', 'ryc. 15-32a: ściana jelita grubego (schemat)',
@@ -166,16 +166,16 @@ blok('347', 'tabela 15-2: nagłówki kolumn',
 blok('348', 'podsumowanie: jama ustna',
      (2, 'k-usta-sluzowka-wyscielajaca', 'Jama ustna jest wyścielona głównie śluzówką z nabłonkiem wielowarstwowym płaskim nierogowaciejącym.'),
      (2, 'k-usta-sluzowka-zujaca', 'Na podniebieniu twardym i dziąsłach nabłonek wielowarstwowy płaski rogowaciejący.'),
-     (2, 'k-d-jezyk-rogi', 'Nitkowate brodawki pokrywa nabłonek rogowaciejący, a liściaste, grzybowate i okolone – nierogowaciejący.'),
+     (2, 'k-d-jezyk-rogi', 'Nitkowate brodawki pokrywa nabłonek rogowaciejący, a liściaste, grzybowate i okolone – nierogowaciejący (tekst i ryc. 15-5, s. 319: grzybowate lekko zrogowaciałe).'),
      (2, 'k-jezyk-kubek', 'Brodawki poza nitkowatymi mają na powierzchniach bocznych kubki smakowe.'),
      (2, 'k-jezyk-komorki', 'Kubek ma komórki czuciowe z synapsami do włókien nerwowych, komórki podporowe i otwór smakowy na wierzchołku.'),
-     (2, 'k-zab-budowa', 'Szkliwo pokrywa (według podsumowania) koronę i szyjkę zęba.'),
+     (2, 'k-zab-budowa', 'Szkliwo pokrywa koronę i sięga szyjki, gdzie styka się z cementem (podsumowanie pisze skrótowo: pokrywa „koronę i szyjkę”; tekst i ryc. ze s. 320: koronę).'),
      (2, 'k-zab-miazga', 'Komora zęba z unaczynioną i unerwioną miazgą jest otoczona zębiną korony i korzenia.'),
      (2, 'k-zab-ameloblasty', 'Szkliwo mineralizuje w równoległe pryzmaty pod kontrolą amelogeniny; wydzielają je ameloblasty narządu szkliwotwórczego.'),
      (2, 'k-zab-odontoblasty', 'Przedzębinę wydzielają odontoblasty na obwodzie miazgi; trwają w dojrzałym zębie, a ich wypustki leżą w kanalikach zębiny.'),
      (2, 'k-zab-ozebna', 'Ozębna: cement wokół zębiny korzenia oraz więzadło ozębinowe łączące cement z kością zębodołu.'))
 blok('348', 'podsumowanie: warstwy przewodu',
-     (1, 'k-ogol-warstwy', 'Od przełyku do odbytnicy cztery warstwy: śluzowa, podśluzowa, mięśniowa i przydanka lub błona surowicza z mezotelium.'),
+     (1, 'k-ogol-warstwy', 'Od przełyku do odbytnicy cztery warstwy: śluzowa, podśluzowa, mięśniowa i przydanka lub błona surowicza.'),
      (1, 'k-ogol-sluzowka', 'Błona śluzowa zmienia się wzdłuż przewodu, ale zawsze ma nabłonek, blaszkę właściwą i blaszkę mięśniową.'))
 blok('348', 'podsumowanie: przełyk',
      (2, 'k-przelyk-nablonek', 'Przełyk ma nabłonek wielowarstwowy płaski nierogowaciejący.'),
@@ -191,7 +191,7 @@ blok('348', 'podsumowanie: żołądek',
      (2, 'k-komorki-szyjki', 'Komórki śluzowe szyjki to niedojrzałe prekursory powierzchniowych; po drodze do dołków dają śluz mniej alkaliczny.'),
      (1, 'k-okladzinowa', 'Komórki okładzinowe: duże, z wieloma mitochondriami i kanalikami; wytwarzają HCl do soku żołądkowego.'),
      (1, 'k-czynnik-wewnetrzny', 'Komórki okładzinowe wydzielają czynnik wewnętrzny niezbędny do wchłaniania witaminy B12.'),
-     (1, 'k-pepsyna', 'Komórki główne skupione w dolnej połowie gruczołów wydzielają pepsynogen, przekształcany w pepsynę przy niskim pH.'),
+     (1, 'k-glowna', 'Komórki główne są skupione głównie w dolnej połowie gruczołów żołądkowych.'),
      (2, 'k-dokrewne-nazwy', 'Komórki enteroendokrynowe należą do układu DNES i uwalniają hormony peptydowe regulujące trawienie.'),
      (2, 'k-gruczoly-odzwiernikowe', 'Gruczoły odźwiernikowe i wpustowe to prawie same walcowate komórki śluzowe, bez okładzinowych i głównych.'))
 blok('348', 'podsumowanie: jelito cienkie',
@@ -233,3 +233,9 @@ blok('350', 'pytanie 10: przypadek kobiety',
      (2, 'k-d-b12', 'Ht 32% (36,1–44,3), MCV 102 fl (78–98), retikulocyty 0,3% (0,5–2,0), B12 95 pg/ml (200–900), nieprawidłowy test Schillinga.'),
      (2, 'k-d-b12', 'Autoprzeciwciała przeciw komórkom trzonu żołądka (okładzinowym) dają niedobór B12.'),
      (3, None, 'Klucz odpowiedzi: 1e, 2c, 3d, 4e, 5b, 6c, 7d, 8a, 9d, 10b.', 'treść odpowiedzi jest rozpisana w kartach przypadków i pytań'))
+
+# ---------- dopisane przy rozstrzyganiu flag (na końcu, żeby nie przesuwać ID) ----------
+blok('348', 'podsumowanie: żołądek (rozdzielone z D135)',
+     (1, 'k-pepsyna', 'Komórki główne wydzielają pepsynogen, który przy niskim pH w świetle żołądka zmienia się w pepsynę, główną proteazę.'))
+blok('348', 'podsumowanie: warstwy przewodu (rozdzielone z D121)',
+     (1, 'k-ogol-surowicza', 'Błonę surowiczą pokrywa nabłonek mezotelialny (surowiczy).'))

@@ -38,19 +38,43 @@ s1 = lambda q, e=.5: np.clip(.5-q/e/2, 0, 1); jez = s1(F['J']-.5, .5)*(z > 1428)
 q = np.c_[ax_, y, z]-C0; mg = np.clip(1.6-np.sqrt((q@u0/9.6)**2+(q@w0/4.9)**2+(q@o0/5.2)**2), 0, .4)/.4*s1(F['BK']-.6, .5)*(1-jez); przed = jez*np.clip((yg-y)/.6+.5, 0, 1)*np.clip((n[:, 2]+.05)/.35, 0, 1)*(z > 1448); tyl = jez*np.clip((y-yg)/.8, 0, 1)
 B = lambda h: np.array([int(h[i:i+2], 16)/255 for i in (0, 2, 4)])**2.2; kol = np.tile(B('e2766f'), (len(v), 1)); 
 def na(w, h): global kol; w = np.clip(w, 0, 1)[:, None]; kol = kol*(1-w)+B(h)*w
-na(np.clip((-168-y)/6, 0, 1)*.6, 'c94f58'); na(jez, 'd8646a'); na(przed, 'e07d7c'); na(tyl, 'd46a68'); na(mk, 'e27f76'); na(dz, 'f09a92'); na(pod, 'f3a99a'); na(mg, 'd9626a'); na(np.clip((1440-z)/14, 0, 1)*.7, 'e27a72'); na(np.clip((z-1474)/6, 0, 1)*(y > -124), 'c8505a')
+na(np.clip((-168-y)/6, 0, 1)*.6, 'c94f58'); na(jez, 'd8646a'); na(przed, 'e07d7c'); na(tyl, 'd46a68'); na(mk, 'e8857a'); na(dz, 'f09a92'); na(pod, 'f6b8a8'); na(mg, 'd9626a'); na(np.clip((1440-z)/14, 0, 1)*.7, 'e27a72'); na(np.clip((z-1474)/6, 0, 1)*(y > -124), 'c8505a')
 # brzeg przydziąsłowy jaśniejszy, dno rowków ciemniejsze; subtelna zmienność
 zd = pr(ZE, v+n*.2); na(dz*np.exp(-(np.clip(zd-.2, 0, 9)/1.0)**2)*.35, 'ffc4b8'); kol *= (.93+.14*RD.random((40, 40, 40)).astype('f4')[(v[:, 0]*.2).astype(int) % 40, (v[:, 1]*.2).astype(int) % 40, (v[:, 2]*.2).astype(int) % 40])[:, None]*0+1
 wk = np.clip(pr(gf(LZ, .8)-gf(LZ, 3.2), v)/.55, -1, 1)*(z < 1486)          # wklęsłość (+) i grzbiety (−)
-na(np.clip(wk, 0, 1)*.42*(1-mg*.4), 'a5333f'); na(np.clip(-wk, 0, 1)*.38, 'ffcdbd')
+na(np.clip(wk, 0, 1)*(.42-.36*pod)*(1-mg*.4), 'a5333f'); na(np.clip(-wk, 0, 1)*.38*(1-pod), 'ffcdbd')
 # ruch podniebienia miękkiego: 0 przy kości, 1 na brzegu wolnym; języczek
-sm_ = lambda a, b, q: (lambda t: t*t*(3-2*t))(np.clip((q-a)/(b-a), 0, 1)); bl = np.minimum(F['SP'], F['BK']); rp = np.clip((y+129)/20, 0, 1)*(1-sm_(.9, 3.4, bl))*np.maximum(sm_(1450, 1467, z), 1-sm_(3.2, 5.5, ax_))*(1-sm_(12.5, 18.5, ax_))*(z < 1486)*(1-sm_(-101.5, -98.5, y)); mix = np.stack([przed, np.clip(dz+pod, 0, 1), rp, np.clip(tyl+mg, 0, 1)], 1)
+sm_ = lambda a, b, q: (lambda t: t*t*(3-2*t))(np.clip((q-a)/(b-a), 0, 1)); bl = np.minimum(F['SP'], F['BK']); rp = np.clip((y+129)/20, 0, 1)*(1-sm_(.9, 3.4, bl))*np.maximum(sm_(1450, 1467, z), 1-sm_(3.2, 5.5, ax_))*(1-sm_(12.5, 18.5, ax_))*(z < 1486)*(1-sm_(-101.5, -98.5, y))*sm_(1.12, 1.75, np.sqrt((q@u0/9.6)**2+(q@w0/4.9)**2+(q@o0/5.2)**2)); mix = np.stack([przed, np.clip(dz+pod, 0, 1), rp, np.clip(tyl+mg, 0, 1)], 1)
 def koduj(a): a = np.ascontiguousarray(a); return base64.b64encode(a.tobytes()).decode()
 def morton(P): q = ((P-P.min(0))/np.ptp(P, axis=0).max()*1023).astype('i8'); r = np.zeros(len(P), 'i8'); [r.__ior__(((q[:, k] >> b_) & 1) << (3*b_+k)) for b_ in range(10) for k in range(3)]; return r
+def kolejnosc(t):
+    """spacer po sąsiadach (ostatnia krawędź najpierw) – sąsiednie trójkąty dzielą wierzchołki, więc indeksy są małe"""
+    E = {}
+    for i, (a, b, c) in enumerate(t.tolist()):
+        for e in ((a, b), (b, c), (c, a)): E.setdefault((min(e), max(e)), []).append(i)
+    byl = np.zeros(len(t), bool); o = []; T = t.tolist()
+    for s0 in np.argsort(morton(v_g[t].mean(1)), kind='stable'):
+        if byl[s0]: continue
+        st = [int(s0)]
+        while st:
+            i = st.pop()
+            if byl[i]: continue
+            byl[i] = True; o.append(i); a, b, c = T[i]
+            for e in ((a, b), (b, c), (c, a)):
+                for j in E[(min(e), max(e))]:
+                    if not byl[j]: st.append(j)
+    return np.array(o)
+def znak(t):          # indeks → odległość od najwyższego dotąd użytego numeru (0 = nowy wierzchołek)
+    h = 0; o = []
+    for i in t.ravel().tolist():
+        o.append(h-i)
+        if i == h: h += 1
+    return np.array(o)
 def pakuj(v, t, n, **atr):
-    lo, hi = v.min(0), v.max(0); t = t[np.argsort(morton(v[t].mean(1)), kind='stable')]; _, i = np.unique(t.ravel(), return_index=True); kol_ = t.ravel()[np.sort(i)]; m = np.full(len(v), -1); m[kol_] = np.arange(len(kol_)); t = m[t]; dl = lambda a: np.diff(a.astype('i4'), axis=0, prepend=np.zeros((1,)+a.shape[1:], 'i4'))
-    p = np.round((v[kol_]-lo)/(hi-lo)*65535).astype('i4'); o = dict(nv=len(kol_), nt=len(t), lo=[round(float(a), 3) for a in lo], hi=[round(float(a), 3) for a in hi], p=koduj(dl(p).astype('i4').astype('u2').T), n=koduj(np.round(n[kol_]*127).astype('i1').T), i=koduj(np.diff(t.ravel().astype('i4'), prepend=0).astype('u2'))); 
-    for k, a in atr.items(): o[k] = koduj((np.clip(a[kol_], 0, 1)*255).round().astype('u1').T)
+    global v_g; v_g = v
+    lo, hi = v.min(0), v.max(0); t = t[kolejnosc(t)]; _, i = np.unique(t.ravel(), return_index=True); kol_ = t.ravel()[np.sort(i)]; m = np.full(len(v), -1); m[kol_] = np.arange(len(kol_)); t = m[t]; dl = lambda a: np.diff(a.astype('i4'), axis=0, prepend=np.zeros((1,)+a.shape[1:], 'i4'))
+    KP = 4095*max(1, 1); p = np.round((v[kol_]-lo)/(hi-lo)*KP).astype('i4'); o = dict(q=KP, qn=24, nv=len(kol_), nt=len(t), lo=[round(float(a), 3) for a in lo], hi=[round(float(a), 3) for a in hi], p=koduj(dl(p).astype('i4').astype('u2').T), n=koduj(np.clip(np.round(n[kol_]*24), -24, 24).astype('i1').T), i=koduj(znak(t).astype('u2').view('u1').reshape(-1, 2).T.copy()), w=1); 
+    for k, a in atr.items(): o[k] = koduj((np.round(np.clip(a[kol_], 0, 1)*42)*6).clip(0, 252).astype('u1').T)
     return o
 O = {'sala': pakuj(v, t, n, k=np.c_[np.sqrt(np.clip(kol, 0, 1)), ao], m=mix)}; tik('sala spakowana', len(json.dumps(O))//1024, 'KB')
 # ——— korony zębów (lewa strona; prawa z lustra), w postawie gry

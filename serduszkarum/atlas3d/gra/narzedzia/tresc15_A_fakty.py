@@ -19,7 +19,7 @@ f(2, 'k-ogol-sklad', 'Przewód nazywa się też cewą pokarmową lub układem ż
 f(1, 'k-ogol-sklad', 'Zadaniem układu jest uzyskać z pokarmu cząsteczki potrzebne do funkcjonowania, wzrostu i pokrycia zapotrzebowania na energię.')
 f(1, 'k-ogol-sklad', 'Trawienie rozkłada białka, węglowodany złożone i tłuszcze na małe cząsteczki łatwe do wchłonięcia.')
 f(1, 'k-ogol-sklad', 'Małe cząsteczki wchłania nabłonek wyściełający jelito cienkie.')
-f(1, 'k-ogol-sklad', 'Większość wody i elektrolitów wchłania się w jelicie grubym.')
+f(1, 'k-ogol-sklad', 'Jelito grube wchłania wodę i elektrolity (wstęp rozdziału pisze o „większości”; to nieścisłość – większość wody wchłania jelito cienkie – więc karta tego słowa nie powtarza).')
 f(1, 'k-ogol-sklad', 'Wewnętrzna warstwa całego przewodu jest barierą ochronną między jego zawartością a środowiskiem wewnętrznym organizmu.')
 
 f = s('314', 'tekst: wstęp, lista czynności')
@@ -141,6 +141,7 @@ f(1, 'k-usta-czerwien', 'Czerwień nie ma małych gruczołów ślinowych ani pot
 f(1, 'k-usta-czerwien', 'Czerwień nawilża ślina przenoszona z języka.')
 f(1, 'k-usta-czerwien', 'Tkanka łączna pod czerwienią jest bogato unerwiona czuciowo.')
 f(1, 'k-usta-czerwien', 'Liczne naczynia włosowate w tkance łącznej nadają czerwieni kolor.')
+f = s('318', 'tekst: wargi')
 f(1, 'k-usta-warga-wewnatrz', 'Powierzchnię zewnętrzną wargi pokrywa cienka skóra: naskórek i skóra właściwa z gruczołami potowymi.')
 f(1, 'k-usta-warga-wewnatrz', 'Skóra wargi ma wiele mieszków włosowych z gruczołami łojowymi.')
 
@@ -250,7 +251,7 @@ f(3, None, 'Ryc. 15-5: powiększenie 20×, barwienie HE.', 'dane techniczne prep
 f = s('321', 'ramka kliniczna: zakażenia jamy ustnej')
 f(2, 'k-jezyk-zakazenia', 'Układ odpornościowy jamy ustnej nie chroni przed wszystkimi zakażeniami.')
 f(2, 'k-gardlo-zapalenie', 'Zapalenie gardła i zapalenie migdałków często wywołuje Streptococcus pyogenes (paciorkowiec ropny, beta-hemolizujący).')
-f(2, 'k-jezyk-zakazenia', 'Białe naloty lub leukoplakia po bokach języka mogą być wywołane wirusem Epsteina–Barr.')
+f(2, 'k-jezyk-zakazenia', 'Białe naloty (podręcznik: leukoplakia) po bokach języka mogą być wywołane wirusem Epsteina–Barr.')
 f(2, 'k-jezyk-zakazenia', 'Pleśniawki to białe plamki na grzbiecie języka przypominające ścięte mleko, wywołane przez drożdżaka Candida albicans.')
 f(2, 'k-jezyk-zakazenia', 'Pleśniawki zwykle dotyczą noworodków i osób z niedoborami odporności.')
 
@@ -271,7 +272,9 @@ f = s('320', 'tekst: miazga i kanał')
 f(1, 'k-zab-miazga', 'Miazga zęba jest bardzo dobrze unaczyniona i unerwiona.')
 f(1, 'k-zab-miazga', 'To głównie mezenchymalna tkanka łączna luźna z dużą ilością istoty podstawowej i cienkimi włóknami kolagenowymi.')
 f(1, 'k-zab-miazga', 'W miazdze są fibroblasty i mezenchymalne komórki macierzyste.')
+f = s('320–321', 'tekst: miazga i kanał')
 f(1, 'k-zab-kanal', 'Komora zęba zwęża się w każdym korzeniu w kanał korzenia, który biegnie do otworu wierzchołkowego.')
+f = s('321', 'tekst: miazga i kanał')
 f(1, 'k-zab-kanal', 'Przez otwór wierzchołkowy przechodzą do i z jamy zęba naczynia krwionośne, chłonne i włókna nerwowe.')
 f(1, 'k-zab-ozebna', 'Więzadła ozębnej to włóknista tkanka łączna z pęczkami kolagenu wnikającymi w cement i w kość wyrostka zębodołowego.')
 
@@ -432,8 +435,8 @@ f = s('325', 'ryc. 15-11 (ozębna) i podpis')
 f(2, 'k-zab-przyzebie', 'Ryc. 15-11: przyzębie każdego zęba to cement, więzadło ozębinowe, kość wyrostka i dziąsło.')
 f(2, 'k-zab-dziaslo', 'Wolny brzeg dziąsła leży naprzeciw zębiny (w preparacie odwapnionym szkliwo znika); widać małą bruzdę dziąsła.')
 f(2, 'k-zab-dziaslo', 'Nabłonek dziąsła leży na blaszce właściwej z tkanki łącznej, która przechodzi w okostną kości wyrostka.')
-f(2, 'k-zab-ozebna', 'W więzadle są liczne naczynia, które wnikają w kość zębodołu.')
-f(2, 'k-zab-kosc', 'Więzadło działa jak okostna wyrostka i przechodzi w sąsiedni cement.')
+f(2, 'k-zab-ozebna', 'W więzadle są liczne naczynia krwionośne, a samo więzadło wnika w kość zębodołu.')
+f(2, 'k-zab-kosc', 'Więzadło działa jak okostna wyrostka i przechodzi w przylegający cement, który pokrywa zębinę korzenia tego samego zęba.')
 f(2, 'k-zab-cement', 'Cement to cienka warstwa tkanki podobnej do kości, wydzielana przez duże, wydłużone cementoblasty.')
 f(3, 'k-zab-ozebna', 'W świetle spolaryzowanym widać ciągłość włókien kolagenu kości zębodołu z pęczkami ozębnej.')
 f(3, None, 'Ryc. 15-11: powiększenia 10×, 100× i 200×; HE i czerwień syriuszowa.', 'dane techniczne preparatu')
@@ -443,3 +446,10 @@ f(2, 'k-zab-szczelina', 'Choroby przyzębia to zapalenie dziąseł i, sięgając
 f(2, 'k-zab-szczelina', 'Zwykle są to zakażenia bakteryjne związane ze słabą higieną jamy ustnej.')
 f(2, 'k-zab-szczelina', 'Przewlekłe zapalenie przyzębia osłabia więzadła ozębnej i może obluzować zęby.')
 f(2, 'k-zab-szczelina', 'Głębokość szczeliny dziąsłowej mierzona u dentysty jest ważnym wskaźnikiem choroby przyzębia.')
+
+# ————— DOPISANE PO KONTROLI (na końcu, żeby nie zmieniać numerów J15-…) —————
+f = s('322', 'ryc. 15-7a (odontoblasty) i podpis')
+f(2, 'k-zab-odontoblasty', 'Według podpisu ryciny odontoblasty pochodzą z mezenchymy rozwijającej się miazgi zęba.')
+
+f = s('320', 'ryc. 15-6b (budowa zęba) i podpis')
+f(2, 'k-zab-budowa', 'Szyjka zęba jest nieco zwężona.')

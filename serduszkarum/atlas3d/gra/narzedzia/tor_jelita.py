@@ -9,7 +9,7 @@ PC = [D['os'][-1]]+C['os'][2:]; rC = [D['r'][-1]]+C['r'][2:]
 S, A = G['p-jelito-slepe'], G['p-okreznica-wstepujaca']; os_g = np.array(S['os']+A['os'][1:]); e = np.array(K['os'][-1]); i = int(np.argmin(np.linalg.norm(os_g-e, axis=1))); c = os_g[i]; R = (S['r']+A['r'][1:])[i]
 d = c-e; d -= np.dot(d, (os_g[i+1]-os_g[i-1])/np.linalg.norm(os_g[i+1]-os_g[i-1]))*(os_g[i+1]-os_g[i-1])/np.linalg.norm(os_g[i+1]-os_g[i-1]); W = np.linalg.norm(d); d /= W; print('oś grube', c, 'r', R, 'odległość końca krętego od osi', W)
 # koniec krętego dochodzi prostopadle do ściany okrężnicy i wchodzi brodawką 4 mm w światło
-wej = c-d*(R-4.0); PK = K['os'][:-1]+[(e-d*2).tolist() if False else e.tolist()]+[(e+(wej-e)*t).tolist() for t in (.35, .7, 1.)]; rK = K['r']+[K['r'][-1]*.96, K['r'][-1]*.9, K['r'][-1]*.8]
+wej = c-d*(R-1.6); PK = K['os'][:-1]+[(e-d*2).tolist() if False else e.tolist()]+[(e+(wej-e)*t).tolist() for t in (.35, .7, 1.)]; rK = K['r']+[K['r'][-1]*.96, K['r'][-1]*.9, K['r'][-1]*.8]
 tory = [tor('p-jelito-czcze', 'jelito czcze', PC, rC), tor('p-jelito-krete', 'jelito kręte', PK, rK)]
 for t in ('p-jelito-slepe', 'p-okreznica-wstepujaca', 'p-okreznica-poprzeczna', 'p-okreznica-zstepujaca', 'p-okreznica-esowata', 'p-odbytnica'):
     q = G[t]; f = [p['s'] for p in q.get('punkty', []) if p['id'] == 'p-faldy-polksiezycowate']; rz = []

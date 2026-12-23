@@ -7,3 +7,5 @@
 - 14:50 Moduły przerobione, całość się buduje (85 tys. tr. – ściąć do 75). Oglądam w silniku: podglad/up1…
 - 14:58 Runda 1 obejrzana (up1): większość flag modelowych załatwiona. Runda 2: kość podniebienna w scenach otworów, nozdrza (cięcie dalej z przodu), przestrzeń pozagardłowa przed kręgami, jedna strona policzka (sc.jedna w silniku), dołki nagłośniowe z dnem, migdałek gardłowy bez prześwitów, limit 75 tys.
 - 15:06 Runda 2 obejrzana i dobra; 76,7 tys. tr. → schodzę do 75. Potem: naczynia --siatki, zloz_pok, unaczynienie w panelu, galeria wszystkich 189, telefon/tablet/dzień, raport USTALENIA.
+- 15:14 74,7 tys. tr.; galeria 189 obejrzana (ug2) i poprawiona; naczynia --siatki puszczone. Zostało: telefon/tablet/dzień, zloz_pok, testy_pok, raport, USTALENIA.
+- 15:21 Poprawione też: mięśnie i ściana gardła nie przebijają światła (poza() drugi raz, GG z zachyłkiem gruszkowatym). Teraz ostatnie sklejenie, naczynia, testy, raport.

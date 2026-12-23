@@ -410,7 +410,7 @@
  {
   "id": "J15-D052",
   "str": "344",
-  "fakt": "Na schemacie odbytnicy zaznaczony jest fałd opisany jako „zastawka odbytu”.",
+  "fakt": "W odbytnicy jest duży fałd wystający w poprzek światła (na schemacie podpisany „zastawka odbytu”; karta mówi o fałdzie, mylącej etykiety celowo nie powtarza).",
   "waga": 3,
   "karta": "k-d-odbytnica",
   "gdzie": "ryc. 15-31: etykiety"
@@ -428,9 +428,8 @@
   "str": "344",
   "fakt": "Etykiety schematu: „prostnica” jako inna nazwa odbytnicy, odbyt.",
   "waga": 3,
-  "karta": null,
-  "gdzie": "ryc. 15-31: etykiety",
-  "dlaczego": "powtórzenie nazw z podpisu; odbytnica i odbyt są na kartach"
+  "karta": "k-d-odbytnica",
+  "gdzie": "ryc. 15-31: etykiety"
  },
  {
   "id": "J15-D055",
@@ -902,7 +901,7 @@
  {
   "id": "J15-D113",
   "str": "348",
-  "fakt": "Nitkowate brodawki pokrywa nabłonek rogowaciejący, a liściaste, grzybowate i okolone – nierogowaciejący.",
+  "fakt": "Nitkowate brodawki pokrywa nabłonek rogowaciejący, a liściaste, grzybowate i okolone – nierogowaciejący (tekst i ryc. 15-5, s. 319: grzybowate lekko zrogowaciałe).",
   "waga": 2,
   "karta": "k-d-jezyk-rogi",
   "gdzie": "podsumowanie: jama ustna"
@@ -926,7 +925,7 @@
  {
   "id": "J15-D116",
   "str": "348",
-  "fakt": "Szkliwo pokrywa (według podsumowania) koronę i szyjkę zęba.",
+  "fakt": "Szkliwo pokrywa koronę i sięga szyjki, gdzie styka się z cementem (podsumowanie pisze skrótowo: pokrywa „koronę i szyjkę”; tekst i ryc. ze s. 320: koronę).",
   "waga": 2,
   "karta": "k-zab-budowa",
   "gdzie": "podsumowanie: jama ustna"
@@ -966,7 +965,7 @@
  {
   "id": "J15-D121",
   "str": "348",
-  "fakt": "Od przełyku do odbytnicy cztery warstwy: śluzowa, podśluzowa, mięśniowa i przydanka lub błona surowicza z mezotelium.",
+  "fakt": "Od przełyku do odbytnicy cztery warstwy: śluzowa, podśluzowa, mięśniowa i przydanka lub błona surowicza.",
   "waga": 1,
   "karta": "k-ogol-warstwy",
   "gdzie": "podsumowanie: warstwy przewodu"
@@ -1078,9 +1077,9 @@
  {
   "id": "J15-D135",
   "str": "348",
-  "fakt": "Komórki główne skupione w dolnej połowie gruczołów wydzielają pepsynogen, przekształcany w pepsynę przy niskim pH.",
+  "fakt": "Komórki główne są skupione głównie w dolnej połowie gruczołów żołądkowych.",
   "waga": 1,
-  "karta": "k-pepsyna",
+  "karta": "k-glowna",
   "gdzie": "podsumowanie: żołądek"
  },
  {
@@ -1347,5 +1346,21 @@
   "karta": null,
   "gdzie": "pytanie 10: przypadek kobiety",
   "dlaczego": "treść odpowiedzi jest rozpisana w kartach przypadków i pytań"
+ },
+ {
+  "id": "J15-D169",
+  "str": "348",
+  "fakt": "Komórki główne wydzielają pepsynogen, który przy niskim pH w świetle żołądka zmienia się w pepsynę, główną proteazę.",
+  "waga": 1,
+  "karta": "k-pepsyna",
+  "gdzie": "podsumowanie: żołądek (rozdzielone z D135)"
+ },
+ {
+  "id": "J15-D170",
+  "str": "348",
+  "fakt": "Błonę surowiczą pokrywa nabłonek mezotelialny (surowiczy).",
+  "waga": 1,
+  "karta": "k-ogol-surowicza",
+  "gdzie": "podsumowanie: warstwy przewodu (rozdzielone z D121)"
  }
 ]

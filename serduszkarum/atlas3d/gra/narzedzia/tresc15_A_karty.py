@@ -31,7 +31,7 @@ B('k-usta-tab', 'usta', 'wejscie', 'tuż za szparą ustną, punkt startu spaceru
 
 J('k-ogol-sklad', 'usta', 'wejscie', 'próg jamy ustnej, zaraz po wejściu', 'Układ pokarmowy', '314–315',
   'Przed tobą długa cewa od ust do odbytu, z gruczołami po drodze. Jej zadanie: wydobyć z pokarmu cząsteczki potrzebne do życia.',
-  'Przewód pokarmowy, zwany też cewą pokarmową albo układem żołądkowo-jelitowym, to jama ustna, przełyk, żołądek, jelito cienkie, jelito grube i odbyt. Towarzyszą mu gruczoły, które do niego uchodzą, m.in. ślinianki, wątroba i trzustka. Całość ma zdobyć cząsteczki potrzebne do działania organizmu, wzrostu i energii. Białka, węglowodany złożone i tłuszcze są rozkładane na małe cząsteczki, które łatwo wchłania nabłonek jelita cienkiego. Większość wody i elektrolitów wraca do organizmu w jelicie grubym. Cała wewnętrzna warstwa przewodu jest przy tym barierą: oddziela to, co przez niego płynie, od wnętrza organizmu.',
+  'Przewód pokarmowy, zwany też cewą pokarmową albo układem żołądkowo-jelitowym, to jama ustna, przełyk, żołądek, jelito cienkie, jelito grube i odbyt. Towarzyszą mu gruczoły, które do niego uchodzą, m.in. ślinianki, wątroba i trzustka. Całość ma zdobyć cząsteczki potrzebne do działania organizmu, wzrostu i energii. Białka, węglowodany złożone i tłuszcze są rozkładane na małe cząsteczki, które łatwo wchłania nabłonek jelita cienkiego. Jelito grube odzyskuje wodę i elektrolity. Cała wewnętrzna warstwa przewodu jest przy tym barierą: oddziela to, co przez niego płynie, od wnętrza organizmu.',
   la='systema digestorium', en='Digestive system',
   punkty=['Po drodze: jama ustna, gardło, przełyk, żołądek, jelito cienkie, jelito grube, odbyt', 'Narządy dodatkowe: zęby, język, ślinianki (przyuszna, podżuchwowa, podjęzykowa), wątroba, pęcherzyk żółciowy, trzustka', 'Gruczołom dodatkowym poświęcony jest osobny rozdział podręcznika (16)'],
   swiat='Widok od progu w głąb: jama ustna przechodzi w gardło, dalej ciemniejący wlot. Mapa przewodu w rogu pokazuje całą drogę aż do odbytu.',
@@ -59,7 +59,7 @@ J('k-usta-warga-sluzowa', 'usta', 'sciana', 'wewnętrzna strona wargi, w przedsi
   swiat='Gładka, wilgotna ściana z drobnymi guzkami gruczołów pod spodem i otworkami, z których sączy się ślina.',
   polacz=['k-usta-czerwien', 'k-usta-warga-wewnatrz'])
 
-J('k-usta-czerwien', 'usta', 'wejscie', 'krawędź otworu ust, oglądana od środka', 'Czerwień wargowa', '317–318',
+J('k-usta-czerwien', 'usta', 'wejscie', 'krawędź otworu ust, oglądana od środka', 'Czerwień wargowa', '317',
   'Cieniutki, lekko zrogowaciały nabłonek, a pod nim gęste włośniczki – stąd kolor. Gruczołów tu brak, więc łatwo wysycha.',
   'To przejście między śluzówką jamy ustnej a skórą. Pokrywa je bardzo cienki nabłonek wielowarstwowy płaski, lekko rogowaciejący. Tkanka łączna pod nim jest bogato unerwiona czuciowo i pełna naczyń włosowatych; przez cienką, przejrzystą warstwę prześwieca ich krew. Nie ma tu gruczołów ślinowych, potowych ani łojowych. Czerwień nawilża ślina przenoszona z języka, a w zimne, suche dni i tak łatwo wysycha i pęka.',
   la='pars intermedia labii', en='~Vermilion of lip',
@@ -132,9 +132,9 @@ J('k-jezyk-nitkowate', 'usta', 'sciana', 'przednia część grzbietu języka', '
   la='papillae filiformes', en='Filiform papillae',
   swiat='Gęste, miękkie, białawe stożki wyższe od maskotki, uginające się przy chodzeniu; co jakiś czas przesuwa się po nich kęs.')
 
-J('k-jezyk-grzybowate', 'usta', 'sciana', 'rozsiane między nitkowatymi na grzbiecie', 'Brodawki grzybowate', '319',
-  'Czerwonawe „grzybki” rozrzucone wśród białych stożków. Jest ich dużo mniej i mają kubki smakowe.',
-  'Są dużo mniej liczne niż nitkowate i rozproszone między nimi po całej powierzchni grzbietowej. Kształtem przypominają grzyb. Nabłonek rogowacieje tu tylko lekko, a w środku biegnie rdzeń z blaszki właściwej, dobrze unaczyniony i unerwiony. Na pojedynczej grzybowatej kubków jest niewiele, choć razem z liściastymi dźwigają ich sporo. Spośród czterech odmian łatwo je wypatrzyć: ich kopulaste czubki wystają spomiędzy spiczastych, białawych nitek.',
+J('k-jezyk-grzybowate', 'usta', 'sciana', 'rozsiane między nitkowatymi na grzbiecie', 'Brodawki grzybowate', '318–319',
+  'Zaokrąglone „grzybki” rozrzucone wśród białych stożków. Jest ich dużo mniej, ale mają kubki smakowe, których stożkom brak.',
+  'Są dużo mniej liczne niż nitkowate i rozproszone między nimi po całej powierzchni grzbietowej. Kształtem przypominają grzyb. Nabłonek rogowacieje tu tylko lekko, a w środku biegnie rdzeń z blaszki właściwej, dobrze unaczyniony i unerwiony. Mają kubki smakowe, według podpisu ryciny niewiele, a na nitkowatych nie ma ich wcale. Spośród czterech odmian łatwo je wypatrzyć: ich kopulaste czubki wystają spomiędzy spiczastych, białawych nitek.',
   la='papillae fungiformes', en='Fungiform papillae',
   swiat='Pojedyncze, czerwonawe kopułki na trzonkach między białymi stożkami; na szczycie maleńkie otworki kubków.')
 
@@ -166,7 +166,7 @@ J('k-jezyk-kubek', 'usta', 'sciana', 'boczna ściana brodawki okolonej', 'Kubek 
 
 J('k-jezyk-por', 'usta', 'wejscie', 'otwór smakowy, przez który maskotka wślizguje się do kubka', 'Otwór smakowy', '320',
   'Otwór ma ok. 2 µm. Sterczą w nim mikrokosmki komórek smaku i łapią cząsteczki rozpuszczone w ślinie.',
-  'Żeby coś posmakować, trzeba to najpierw rozpuścić. Cząsteczki pokarmu rozpuszczone w ślinie docierają do otworu (poru) smakowego o szerokości około 2 µm. Wystają przez niego mikrokosmki ze szczytowych końców komórek zmysłowych. Tam cząsteczki dotykają mikrokosmków i oddziałują z receptorami smaku na powierzchni komórek zmysłowych. W preparacie przy dużym powiększeniu widać ten otwór oraz wydłużone jądra komórek zmysłowych i podporowych. Dopiero stąd sygnał idzie w dół, do nerwu.',
+  'Żeby coś posmakować, trzeba to najpierw rozpuścić. Cząsteczki pokarmu rozpuszczone w ślinie docierają do otworu (poru) smakowego o szerokości około 2 µm. Wystają przez niego mikrokosmki ze szczytowych końców komórek zmysłowych. To miejsce spotkania: cząsteczka trafia na mikrokosmek i pobudza receptor smaku, który komórka zmysłowa wystawia na powierzchnię. W preparacie przy dużym powiększeniu widać ten otwór oraz wydłużone jądra komórek zmysłowych i podporowych. Dopiero stąd sygnał idzie w dół, do nerwu.',
   la='porus gustatorius', en='Taste pore',
   swiat='Wąska studzienka, u góry korona sterczących włosków; kolorowe drobinki rozpuszczone w ślinie przywierają do nich i rozbłyskują.')
 
@@ -185,8 +185,8 @@ J('k-jezyk-smaki', 'usta', 'komorka', 'u podstawy komórki zmysłowej, przy syna
 
 J('k-jezyk-zakazenia', 'usta', 'sciana', 'grzbiet i brzegi języka', 'Zakażenia na języku', '321',
   'Obrona jamy ustnej nie zatrzyma wszystkiego: na języku mogą pojawić się pleśniawki albo białe plamy po bokach.',
-  'Śluzówka ust ma własne komórki odpornościowe, ale nie chroni przed każdym drobnoustrojem. Dwie zmiany łatwo zobaczyć na języku. Pleśniawki to białe plamki na grzbiecie, przypominające ścięte mleko; wywołuje je drożdżak Candida albicans i zwykle pojawiają się u noworodków oraz u osób z niedoborami odporności. Białe naloty, czyli leukoplakia, po bokach języka mogą być wywołane przez wirusa Epsteina–Barr. Pleśniawki pokazują, jak dużo zależy od sprawnej odporności.',
-  klin='Pleśniawki: białe plamki jak ścięte mleko na grzbiecie języka (Candida albicans), zwykle u noworodków i przy niedoborach odporności. Leukoplakia po bokach języka może być wywołana wirusem Epsteina–Barr.',
+  'Śluzówka ust ma własne komórki odpornościowe, ale nie chroni przed każdym drobnoustrojem. Dwie zmiany łatwo zobaczyć na języku. Pleśniawki to białe plamki na grzbiecie, przypominające ścięte mleko; wywołuje je drożdżak Candida albicans i zwykle pojawiają się u noworodków oraz u osób z niedoborami odporności. Białe naloty po bokach języka, które podręcznik nazywa leukoplakią, może wywołać wirus Epsteina–Barr. Pleśniawki pokazują, jak dużo zależy od sprawnej odporności.',
+  klin='Pleśniawki: białe plamki jak ścięte mleko na grzbiecie języka (Candida albicans), zwykle u noworodków i przy niedoborach odporności. Białe naloty po bokach języka (w podręczniku: leukoplakia) może wywołać wirus Epsteina–Barr.',
   swiat='W świecie niczego chorego nie pokazujemy; wystarczy karta.')
 
 # ═════════════ GARDŁO ═════════════
@@ -241,7 +241,7 @@ J('k-zab-wyrzynanie', 'usta', 'sciana', 'na końcu łuku, przy zębie mądrości
 
 J('k-zab-budowa', 'usta', 'sciana', 'przy jednym dolnym trzonowcu', 'Korona, szyjka, korzeń', '320',
   'Nad dziąsłem korona w szkliwie, przy dziąśle szyjka, w kości korzeń. Większość zęba to zębina.',
-  'Ząb ma koronę wystającą nad dziąsło, szyjkę, do której dziąsło ściśle przylega, i jeden lub kilka korzeni dokładnie wpasowanych w zębodoły w kościach szczęk. Koronę okrywa bardzo twarde, bezkomórkowe szkliwo, a korzeń cement, czyli tkanka podobna do kości. Oba pokrycia spotykają się w szyjce. Większość masy zęba, także większość szyjki i korzenia, to zmineralizowana zębina, która otacza komorę zęba. Wszystkie zęby powstają podobnie i mają podobną budowę mikroskopową.',
+  'Ząb ma koronę wystającą nad dziąsło, nieco zwężoną szyjkę, do której dziąsło ściśle przylega, i jeden lub kilka korzeni dokładnie wpasowanych w zębodoły w kościach szczęk. Koronę okrywa bardzo twarde, bezkomórkowe szkliwo, a korzeń cement, czyli tkanka podobna do kości. Oba pokrycia spotykają się w szyjce. Większość masy zęba, także większość szyjki i korzenia, to zmineralizowana zębina, która otacza komorę zęba. Wszystkie zęby powstają podobnie i mają podobną budowę mikroskopową.',
   la='corona, cervix, radix dentis', en='Crown, neck and root of tooth',
   swiat='Wielki ząb jak wieża: lśniąca korona, przy dziąśle lekkie przewężenie, niżej korzeń znika w dziąśle i kości. Obok szczelina dziąsłowa zaprasza do wejścia.',
   polacz=['k-zab-przyzebie', 'k-zab-szkliwo'])
@@ -266,9 +266,9 @@ J('k-zab-ameloblasty', 'usta', 'warstwa', 'tuż pod powierzchnią szkliwa; histo
   la='ameloblasti', en='~Ameloblasts',
   swiat='W dorosłym zębie ameloblastów nie ma, więc w świecie ich nie pokazujemy; schemat tylko w karcie.')
 
-J('k-zab-zawiazki', 'usta', 'warstwa', 'przy wierzchołkach korzeni: tu w dzieciństwie czekały zawiązki zębów stałych', '52 zawiązki zębów', '321',
+J('k-zab-zawiazki', 'usta', 'warstwa', 'przy wierzchołkach korzeni: tu w dzieciństwie czekały zawiązki zębów stałych', '52 zawiązki zębów', '321, 324',
   'W rozwijających się ustach powstają 52 zawiązki: 20 mlecznych i 32 stałych. Mleczne wyrzynają się od ok. 6. miesiąca.',
-  'Ząb budują różne tkanki. Ameloblasty pochodzą z ektodermy wyściełającej jamę ustną zarodka, odontoblasty z wędrujących komórek grzebieni nerwowych, a większość tkanek miazgi, jak podaje podręcznik, z komórek mezodermy. Razem tworzą w rozwijającej się jamie ustnej 52 zawiązki: 20 mlecznych i 32 stałych. Mleczne kończą rozwój i zaczynają się wyrzynać około 6. miesiąca życia. Zawiązki stałych zatrzymują się na etapie dzwonu i czekają do około 6. roku życia, aż zaczną wypadać mleczne.',
+  'Ząb budują różne tkanki. Ameloblasty pochodzą z ektodermy wyściełającej jamę ustną zarodka, a odontoblasty z wędrujących komórek grzebieni nerwowych. Miazga powstaje z mezenchymy brodawki zęba: tekst podręcznika wyprowadza większość jej tkanek z mezodermy, ale podpis ryciny wymienia tam też komórki grzebienia nerwowego. Razem te tkanki tworzą w rozwijającej się jamie ustnej 52 zawiązki: 20 mlecznych i 32 stałych. Mleczne kończą rozwój i zaczynają się wyrzynać około 6. miesiąca życia. Zawiązki stałych zatrzymują się na etapie dzwonu i czekają do około 6. roku życia, aż zaczną wypadać mleczne.',
   en='~Tooth germs',
   swiat='W dorosłym zębodole nie ma zawiązków; tylko karta z małym schematem.',
   polacz=['k-zab-rozwoj-dzwon'])
@@ -288,7 +288,7 @@ J('k-zab-rozwoj-warstwy', 'usta', 'warstwa', 'w dziąśle nad korzeniami; dalszy
 
 J('k-zab-przyzebie', 'usta', 'wejscie', 'przy szyjce zęba, przed wejściem w przyzębie', 'Przyzębie', '324–325',
   'Cztery rzeczy trzymają ząb: cement, ozębna, kość zębodołu i dziąsło. Teraz schodzimy między nie.',
-  'Przyzębie to wszystko, co utrzymuje zęby w szczęce i żuchwie. Składa się z czterech elementów: cementu na korzeniu, ozębnej, czyli więzadła, kości wyrostka zębodołowego oraz dziąsła, które okrywa całość z góry. Razem pozwalają zębowi lekko się poruszać i chronią kość przed powtarzającym się naciskiem żucia. Zejdź teraz przez szczelinę dziąsłową: po kolei zobaczysz każdą z tych czterech tkanek z bliska.',
+  'Przyzębie to wszystko, co utrzymuje zęby w szczęce i żuchwie. Składa się z czterech elementów: cementu na korzeniu, ozębnej, czyli więzadła, kości wyrostka zębodołowego oraz dziąsła, które okrywa całość z góry. To dzięki ozębnej ząb może się lekko poruszać, a kość jest chroniona przed powtarzającym się naciskiem żucia. Zejdź teraz przez szczelinę dziąsłową: po kolei zobaczysz każdą z tych czterech tkanek z bliska.',
   la='periodontium', en='Periodontium',
   swiat='Od góry: różowe dziąsło, przy szyjce zęba rowek jako wejście; niżej korytarz ozębnej między cementem a kością.',
   polacz=['k-zab-dziaslo', 'k-zab-szczelina', 'k-zab-ozebna', 'k-zab-cement', 'k-zab-kosc'])
@@ -301,7 +301,7 @@ J('k-zab-dziaslo', 'usta', 'sciana', 'dziąsło przy szyjce zęba', 'Dziąsło',
 
 J('k-zab-szczelina', 'usta', 'zachylek', 'szczelina między szyjką zęba a dziąsłem', 'Szczelina dziąsłowa', '321–325',
   'Wąska fosa wokół szyjki, do 3 mm. Na jej dnie nabłonek łączący trzyma się zęba hemidesmosomami.',
-  'Między szkliwem a nabłonkiem dziąsła biegnie szczelina dziąsłowa, otaczająca szyjkę zęba i głęboka do 3 mm. Wyspecjalizowany fragment jej nabłonka to nabłonek łączący. Trzyma się szkliwa przez zredukowany nabłonek szkliwa albo przez oszkliwie, a do tej grubej błony podstawnej komórki są przyczepione licznymi hemidesmosomami. Zatrzymaj się tu na chwilę: głębiej zaczyna się ozębna, a to, jak głęboka jest ta fosa, mówi dentyście dużo o zdrowiu przyzębia.',
+  'Między szkliwem a nabłonkiem dziąsła biegnie szczelina dziąsłowa, otaczająca szyjkę zęba i głęboka do 3 mm. Wyspecjalizowany fragment jej nabłonka to nabłonek łączący. Ze szkliwem łączy go zredukowany nabłonek szkliwa albo oszkliwie. Na tym styku leży gruba błona podstawna, a komórki nabłonka łączącego są do niej przyczepione licznymi hemidesmosomami. Zatrzymaj się tu na chwilę: głębiej zaczyna się ozębna, a to, jak głęboka jest ta fosa, mówi dentyście dużo o zdrowiu przyzębia.',
   la='sulcus gingivalis', en='Gingival sulcus',
   klin='Choroby przyzębia: zapalenie dziąseł, a gdy sięga głębiej, zapalenie przyzębia. Zwykle to zakażenia bakteryjne przy słabej higienie jamy ustnej. Przewlekłe zapalenie przyzębia osłabia więzadła ozębnej i ząb może się obluzować. Głębokość szczeliny mierzona w badaniu stomatologicznym to ważny wskaźnik potencjalnej choroby.',
   swiat='Rowek otaczający ząb jak fosa, do którego można wskoczyć; na dnie komórki przylegają do zęba „guzikami” (hemidesmosomy); po „więcej” sonda stomatologa mierzy głębokość.')
@@ -316,12 +316,12 @@ J('k-zab-ozebna', 'usta', 'warstwa', 'przestrzeń między korzeniem a kością z
   'Włókna Sharpeya łączą cement z kością. Ząb może się lekko ruszać, a kość jest chroniona przed naciskiem.',
   'Ozębna, czyli więzadło ozębinowe, to włóknista tkanka łączna z pęczkami kolagenu (włóknami Sharpeya), które wnikają z jednej strony w cement, z drugiej w kość zębodołu; tak utrzymują ząb w szczęce. W odróżnieniu od zwykłych więzadeł ma dużo komórek, naczyń i nerwów, więc nie tylko mocuje, ale też odżywia i daje czucie. Dopuszcza niewielki ruch zęba i chroni wyrostki zębodołowe przed powtarzającym się naciskiem. Ma 150–350 µm, prawie równo wzdłuż korzenia, a z wiekiem się zwęża.',
   la='ligamentum periodontale', en='Periodontal ligament',
-  punkty=['Naczynia ozębnej wnikają w kość zębodołu', 'W świetle spolaryzowanym widać ciągłość włókien kolagenu kości i więzadła'],
+  punkty=['W preparacie widać w więzadle liczne naczynia; samo więzadło wrasta w kość zębodołu, a po drugiej stronie przechodzi w cement', 'W świetle spolaryzowanym widać ciągłość włókien kolagenu kości i więzadła'],
   swiat='Korytarz dookoła korzenia wypełniony ukośnymi linami włókien między cementem a kością; przy zgryzie liny naprężają się, a ząb delikatnie się ugina.')
 
 J('k-zab-kosc', 'usta', 'warstwa', 'ściana zębodołu', 'Kość zębodołu', '325',
   'Ta kość ciągle się przebudowuje. Ozębna otacza ją i pełni rolę jej okostnej.',
-  'Kość wyrostka zębodołowego nie jest zwykłą, dojrzałą kością blaszkowatą. Ma osteoblasty i osteocyty, które stale przebudowują macierz kostną. Otacza ją ozębna, pełniąca rolę okostnej, a jednocześnie przechodząca w cement sąsiedniego korzenia. Pęczki kolagenu z więzadła wnikają w tę kość i w ten sposób łączą ją z cementem. Widać więc, że włókna, kość i cement działają jak jeden układ, który mocuje ząb i pozwala mu minimalnie pracować.',
+  'Kość wyrostka zębodołowego nie jest zwykłą, dojrzałą kością blaszkowatą. Przebudowa nigdy się tu nie kończy: osteoblasty i osteocyty wciąż odnawiają macierz. Kość otacza ozębna, która zastępuje jej okostną, a po drugiej stronie przechodzi w cement korzenia tego samego zęba. Pęczki kolagenu z więzadła wnikają w tę kość i w ten sposób łączą ją z cementem. Widać więc, że włókna, kość i cement działają jak jeden układ, który mocuje ząb i pozwala mu minimalnie pracować.',
   la='processus alveolaris', en='Alveolar process',
   swiat='Porowata, kremowa ściana z komórkami kostnymi i budowniczymi na powierzchni, dokładającymi świeże łaty; wbite w nią liny włókien.')
 
@@ -341,7 +341,7 @@ J('k-zab-miazga', 'usta', 'zachylek', 'komora zęba, wewnątrz korony', 'Miazga 
 
 J('k-zab-odontoblasty', 'usta', 'komorka', 'brzeg komory zęba', 'Odontoblasty', '321–324',
   'Rząd wysokich komórek wokół miazgi. Pochodzą z grzebienia nerwowego i przez całe życie dokładają zębinę.',
-  'Odontoblasty to wysokie, spolaryzowane komórki z czaszkowej części grzebienia nerwowego, które wyścielają komorę zęba. Spojone połączeniami tworzą warstwę bez błony podstawnej i specjalizują się w syntezie kolagenu oraz glikozaminoglikanów. Po ukształtowaniu zęba nie znikają: zostają w miazdze na całe życie, a ich wypustki, wciąż obecne w kanalikach, wytwarzają czynniki utrzymujące zębinę jako żywą tkankę. Stale dokładają prezębinę, przez co komora z wiekiem się zmniejsza, a po uszkodzeniu zęba są pobudzane do naprawy.',
+  'Komorę zęba otacza od środka szereg wysokich, spolaryzowanych komórek: to odontoblasty. Wywodzą się z czaszkowej części grzebienia nerwowego, a powstają w mezenchymie rozwijającej się miazgi. Spojone połączeniami tworzą warstwę bez błony podstawnej i specjalizują się w syntezie kolagenu oraz glikozaminoglikanów. Po ukształtowaniu zęba nie znikają: zostają w miazdze na całe życie, a ich wypustki, wciąż obecne w kanalikach, wytwarzają czynniki utrzymujące zębinę jako żywą tkankę. Stale dokładają prezębinę, przez co komora z wiekiem się zmniejsza, a po uszkodzeniu zęba są pobudzane do naprawy.',
   la='odontoblasti', en='~Odontoblasts',
   swiat='Palisada wysokich komórek z jądrami przy podstawie; od ich szczytów biegną długie nitki w ścianę zębiny, a przy nich świeża, jaśniejsza prezębina.',
   polacz=['k-zab-prezebina', 'k-zab-wypustki'])
@@ -354,7 +354,7 @@ J('k-zab-prezebina', 'usta', 'warstwa', 'strefa między odontoblastami a zębin�
 
 J('k-zab-zebina', 'usta', 'warstwa', 'w ścianie zębiny', 'Zębina', '321',
   'Twardsza od kości: w 70% hydroksyapatyt, a w macierzy kolagen typu I i proteoglikany.',
-  'Zębina to uwapniona tkanka twardsza od kości, w 70% zbudowana z hydroksyapatytu. Jej organiczna macierz zawiera kolagen typu I i proteoglikany, które wydzielają szczytowe części i wypustki odontoblastów. Najpierw powstaje miękka prezębina, a potem mineralizuje, przy udziale pęcherzyków macierzy, podobnie jak osteoid przy tworzeniu kości. Przez całą grubość przebiegają kanaliki z wypustkami komórek, których ciała leżą na skraju miazgi. Sama zębina otacza komorę zęba i stanowi większość jego masy.',
+  'Zębina to uwapniona tkanka twardsza od kości, w 70% zbudowana z hydroksyapatytu. W organicznej części macierzy są kolagen typu I i proteoglikany; dostarczają ich odontoblasty, przez swoje szczytowe końce i wypustki. Najpierw powstaje miękka prezębina, a potem mineralizuje, przy udziale pęcherzyków macierzy, podobnie jak osteoid przy tworzeniu kości. Przez całą grubość przebiegają kanaliki z wypustkami komórek, których ciała leżą na skraju miazgi. Sama zębina otacza komorę zęba i stanowi większość jego masy.',
   la='dentinum', en='Dentine',
   swiat='Twarda, żółtawobiała skała poprzebijana równoległymi kanalikami, w każdym nitka wypustki.',
   polacz=['k-zab-wypustki'])
@@ -368,13 +368,13 @@ J('k-zab-wypustki', 'usta', 'wejscie', 'wejście do kanalika zębinowego od stro
   polacz=['k-zab-czucie'])
 
 J('k-zab-czucie', 'usta', 'komorka', 'w kanaliku blisko komory, przy włóknie nerwowym', 'Dlaczego ząb boli', '321–323',
-  'Zimno, ciepło i kwas ząb odczuwa jako ból. Przy wypustce biegnie bezmielinowe włókno nerwowe.',
-  'Zęby są wrażliwe na takie bodźce jak zimno, ciepło i kwaśne pH, a każdy z nich może być odczuwany jako ból. Miazga jest bardzo dobrze unerwiona. Bezmielinowe włókna nerwowe wnikają z niej w kanaliki zębinowe wzdłuż wypustek odontoblastów, w pobliżu komory. W mikroskopie elektronowym wypustka i włókno leżą tuż obok siebie przy prezębinie. Bodziec, na przykład zimno, dociera przez kanaliki, może działać na znajdujący się w nich płyn i w ten sposób pobudzać włókna.',
+  'Zimno, ciepło i kwas mogą wywołać w zębie ból. Przy wypustce biegnie bezmielinowe włókno nerwowe.',
+  'Łyk czegoś zimnego, ciepłego albo kwaśnego (o niskim pH) może skończyć się bólem zęba. Miazga jest bardzo dobrze unerwiona. Bezmielinowe włókna nerwowe wnikają z niej w kanaliki zębinowe wzdłuż wypustek odontoblastów, w pobliżu komory. W mikroskopie elektronowym wypustka i włókno leżą tuż obok siebie przy prezębinie. Bodziec, na przykład zimno, dociera przez kanaliki, może działać na znajdujący się w nich płyn i w ten sposób pobudzać włókna.',
   swiat='Obok wypustki biegnie cienkie, świecące włókno nerwowe; gdy od strony korony nadchodzi chłód, płyn faluje i włókno rozbłyska.')
 
 # ═════════════ PRZEŁYK: ściana w ogólnym planie ═════════════
 J('k-ogol-warstwy', 'przelyk', 'warstwa', 'wejście w głąb ściany przełyku, przed pierwszą warstwą', 'Cztery warstwy ściany', '314–316',
-  'Cała cewa ma wspólny plan: śluzówka, podśluzówka, mięśniówka i na zewnątrz surowicza. Światło zmienia szerokość, warstwy zostają.',
+  'Cała cewa ma wspólny plan: śluzówka, podśluzówka, mięśniówka i na zewnątrz surowicza (albo przydanka, jak tutaj). Światło zmienia szerokość, warstwy zostają.',
   'Wszystkie odcinki przewodu mają wspólne cechy. To cewa o świetle raz szerszym, raz węższym, a jej ściana ma cztery główne warstwy, licząc od światła: błonę śluzową, podśluzową, mięśniową i surowiczą. W każdym miejscu każda z nich ma swoje odmiany, ale kolejność pozostaje. Podręcznik pokazuje to na jelicie cienkim: pod śluzówką leży podśluzowa z gruczołami i splotem nerwowym, potem mięśnie okrężne i podłużne, a na zewnątrz surowicza.',
   en='~Layers of alimentary canal',
   swiat='Maskotka schodzi przez otwór gruczołu w głąb ściany i mija kolejne zamknięte komory, każda o innej barwie i fakturze: śluzówka, podśluzowa, mięśnie, błona zewnętrzna.',
@@ -407,9 +407,9 @@ J('k-ogol-uklad-jelitowy', 'przelyk', 'komorka', 'splot nerwowy między warstwam
   swiat='Węzełki połączone nitkami w siatkę; po rozbłysku impulsu sąsiednie włókna mięśni kurczą się i fala idzie dalej.',
   polacz=['k-ogol-hirschsprung'])
 
-J('k-ogol-przydanka', 'przelyk', 'warstwa', 'najdalsza warstwa ściany przełyku', 'Przydanka przełyku', '315–316',
+J('k-ogol-przydanka', 'przelyk', 'warstwa', 'najdalsza warstwa ściany przełyku', 'Przydanka przełyku', '315–316, 326',
   'Przełyk nie wisi swobodnie, tylko jest zrośnięty z sąsiadami. Dlatego na zewnątrz ma grubą przydankę.',
-  'Na zewnątrz ściany nie wszędzie jest to samo. Przełyk nie jest swobodnie zawieszony w klatce piersiowej, lecz bezpośrednio związany z sąsiednimi strukturami. Dlatego nie ma błony surowiczej, tylko grubą przydankę, czyli warstwę tkanki łącznej, która przechodzi w otaczające tkanki bez wyraźnej granicy. Na żołądku i jelitach, a także na samym końcu przełyku, już w jamie brzusznej, ostatnią warstwą jest błona surowicza. Zobaczysz ją w dalszej części spaceru, przy jelicie cienkim.',
+  'Na zewnątrz ściany nie wszędzie jest to samo. Przełyk biegnie przez klatkę piersiową zespolony z tym, co ma obok, zamiast wisieć luźno. Dlatego nie ma błony surowiczej, tylko grubą przydankę, czyli warstwę tkanki łącznej, która przechodzi w otaczające tkanki bez wyraźnej granicy. Inaczej jest w jamie brzusznej: sam koniec przełyku, żołądek i większość jelit okrywa błona surowicza. Zobaczysz ją w dalszej części spaceru, przy jelicie cienkim.',
   la='tunica adventitia oesophagi', en='Adventitia of esophagus',
   swiat='Ostatnia komora: luźne, grube włókna, które zlewają się z otoczeniem; na zewnątrz nie ma gładkiej błony.')
 
@@ -429,7 +429,7 @@ J('k-ogol-krezka', 'czcze', 'warstwa', 'fałd krezki, do którego przechodzi sur
 
 J('k-ogol-malt', 'krete', 'warstwa', 'blaszka właściwa jelita krętego, przy grudkach chłonnych', 'MALT: straż śluzówki', '316',
   'W śluzówce i podśluzówce czuwają komórki odpornościowe i grudki chłonne. Pilnują tysięcy rodzajów drobnoustrojów.',
-  'Liczne komórki układu odpornościowego i grudki chłonne w błonie śluzowej i podśluzowej tworzą tkankę limfatyczną błon śluzowych, w skrócie MALT, o której szerzej mówi rozdział o układzie limfatycznym. Przewód zawiera zwykle tysiące rodzajów drobnoustrojów: pożyteczną florę, ale też możliwe patogeny z jedzenia i napojów. Nabłonek tworzy barierę fizyczną, lecz cienką. Dlatego układ odpornościowy śluzówki jest jej podstawowym wzmocnieniem. Stąd tylu strażników właśnie w tej warstwie.',
+  'Śluzówka i podśluzówka mają własną straż: mnóstwo komórek odpornościowych i grudki chłonne. Razem nazywa się je tkanką limfatyczną błon śluzowych, w skrócie MALT; szerzej mówi o niej rozdział o układzie limfatycznym. Przewód zawiera zwykle tysiące rodzajów drobnoustrojów: pożyteczną florę, ale też możliwe patogeny z jedzenia i napojów. Nabłonek tworzy barierę fizyczną, lecz cienką. Dlatego układ odpornościowy śluzówki jest jej podstawowym wzmocnieniem. Stąd tylu strażników właśnie w tej warstwie.',
   en='~Mucosa-associated lymphoid tissue (MALT)',
   swiat='Kopulaste grudki chłonne lekko świecące od środka, między nimi patrolujące limfocyty; nad nabłonkiem unoszą się drobne bakterie w różnych kolorach, bez grozy.',
   polacz=['k-ogol-iga'])

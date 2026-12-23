@@ -1,32 +1,165 @@
-// Karty (Junqueira / Bochenek), mapa przewodu, przyciski, gałka i klawisze.
-const e = (t, k, h) => { const a = document.createElement(t); if (k) a.className = k; if (h != null) a.innerHTML = h; return a };
-const ZN = { J: '<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.4" fill="#ff9fc0"/><circle cx="11" cy="9.4" r="3.6" fill="#3a1466"/></svg>', B: '<svg viewBox="0 0 20 20"><path d="M10 1.5c3.6 0 6 2.6 6 5.7 0 4.2-6 11.3-6 11.3S4 11.4 4 7.2c0-3.1 2.4-5.7 6-5.7z" fill="#12473a"/><circle cx="10" cy="7.2" r="2.3" fill="#cfe6b8"/></svg>' };
-const zrodloStr = k => { const m = /^([IVX]+)\s+(.*)$/.exec(k.str || ''); return m ? `t. ${m[1]}, s. ${m[2]}` : (k.tom ? k.tom + (k.str ? ', ' : '') : '') + (k.str ? 's. ' + k.str : '') };
-export function kartaHTML(k, pelna) {
-  const J = k.zr == 'J', zr = `<div class="zr">${ZN[k.zr]}${J ? 'Junqueira' : 'Bochenek'}<i>${zrodloStr(k)}</i></div>`, ob = [k.la && `<i lang="la">${k.la}</i>`, k.en && `<span lang="en">${k.en}</span>`].filter(Boolean).join(' · ');
-  const tab = k.tab ? `<table>${k.tab.map((w, i) => `<tr>${w.map(c => i ? `<td>${c}</td>` : `<th>${c}</th>`).join('')}</tr>`).join('')}</table>` : '';
-  const c = `<h3>${k.t}</h3><div class="ob">${ob}</div><p>${k.kr}</p>` + (pelna ? `${k.wi ? `<p>${k.wi}</p>` : ''}${k.punkty ? `<ul>${[].concat(k.punkty).map(p => `<li>${p}</li>`).join('')}</ul>` : ''}${tab}${k.klin ? `<div class="gra-klin"><b>W klinice</b><p>${k.klin}</p></div>` : ''}<button class="gra-wi" data-a="zamknij">Wracam do spaceru</button>` : J && k.wi ? '<button class="gra-wi" data-a="wiecej">Więcej</button>' : '');
-  return J ? `${zr}<div class="cialo">${c}</div>` : `<div class="cialo">${zr}${c}</div>`;
-}
+// Obsługa gry „Spacer po przewodzie pokarmowym”: ekran (karty, mapa, dziennik, pauza, ustawienia, wstęp) i sterowanie (dotyk, mysz, klawisze).
+// Gra (gra.js) woła: panel(el, {na}) → {G, pl, we, dot, roz, gotowe, karta, zwin, otworz, zamknij, miejsce, akcja, plywa, klaw, mapka, zniszcz}
+// oraz (nowe, do użycia przez silnik): dymek(t), koniec(dane, {od}), dane({karty, preparaty, baza}), ust, jakosc.
+// na: pauza(v), skocz(s), rozwin(), wyjdz(); opcjonalne: idz({id,kraina,tor,s,typ}) → true, gdy przeniosła; odrysuj(); dostepne() → [kraina]; odnow().
+import { e, guzik, esc, IKONY } from './panel/pomoc.js';
+import { czytaj, zapisz, ustawienia, odkryte, odkryj } from './panel/magazyn.js';
+import { BAZA, KR, krainaZNazwy, ustawDane } from './panel/dane.js';
+import { okna as stosOkien } from './panel/okna.js';
+import { kolejkaKart, otworzKarte, kartaHTML } from './panel/karta.js';
+import { dziennik } from './panel/dziennik.js';
+import { mapa } from './panel/mapa.js';
+import { menuPauzy, oknoUstawien, oknoZrodel } from './panel/ustawienia.js';
+import { oknoWstepu } from './panel/wstep.js';
+export { kartaHTML };
+
+const JAKOSC = { telefon: { jak: .7, dpr: 1.25, maska: 'telefon' }, tablet: { jak: .85, dpr: 1.5, maska: 'tablet' }, komputer: { jak: 1, dpr: 1.75, maska: 'komputer' } };
+const KLAW = { KeyW: 'g', ArrowUp: 'g', KeyS: 'd', ArrowDown: 'd', KeyA: 'l', ArrowLeft: 'l', KeyD: 'p', ArrowRight: 'p' };
+
 export function panel(el, o) {
-  const G = e('div', 'gra'), dot = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 1 && innerWidth < 1100; G.classList.add(dot ? 'gra-tel' : 'gra-pc'); el.append(G);
-  const pl = e('canvas'); pl.tabIndex = 0; const win = e('div', 'gra-win'), go = e('div', 'gra-gora'), mi = e('div', 'gra-miejsce', '<b></b><span></span>'), ma = e('button', 'gra-mapa'), wy = e('button', 'gra-kolo', '✕'); ma.setAttribute('aria-label', 'Mapa przewodu'); wy.setAttribute('aria-label', 'Wyjdź z wnętrza'); go.append(ma, mi, wy);
-  const ka = e('div', 'gra-karta'), sk = e('button', 'gra-skok', 'Skok'), nu = e('button', 'gra-nur', 'Nurkuj'), ak = e('button', 'gra-akcja'), ga = e('div', 'gra-galka', '<i></i>'), kl = e('div', 'gra-klaw', 'WASD lub strzałki – ruch · mysz – rozglądanie · spacja – skok · Shift – bieg · C – nurkowanie'), st = e('div', 'gra-start', '<b>Zmniejszam się…</b>'), wsk = e('div', 'gra-wsk', '<span>Lewy kciuk: chodzenie</span><span>Prawy kciuk: rozglądanie</span>'), ar = e('div', 'gra-arkusz'), md = e('div', 'gra-mapad'); G.append(pl, win, ga, sk, nu, ak, kl, go, wsk, ka, md, ar, st);
-  const we = { x: 0, y: 0, bieg: false, skok: false, nur: false, dx: 0, dy: 0, zoom: 0, akcja: false }, K = {}; let kart = null, akc = null;
-  // klawisze
-  const kod = { KeyW: 'g', ArrowUp: 'g', KeyS: 'd', ArrowDown: 'd', KeyA: 'l', ArrowLeft: 'l', KeyD: 'p', ArrowRight: 'p' }, os = () => { if (gal == null) { we.x = (K.p ? 1 : 0) - (K.l ? 1 : 0); we.y = (K.g ? 1 : 0) - (K.d ? 1 : 0); const l = Math.hypot(we.x, we.y); if (l > 1) { we.x /= l; we.y /= l } } };
-  let gal = null, kam = null; const kd = v => ev => { if (ev.target.closest?.('input,textarea')) return; if (kod[ev.code]) { K[kod[ev.code]] = v; os() } else if (ev.code == 'Space') { we.skok = v; if (v && !ev.repeat) we.skokN = true } else if (ev.code == 'KeyC') we.nur = v; else if (ev.key == 'Shift') we.bieg = v; else if (ev.code == 'KeyE' || ev.code == 'Enter') { if (v && !ev.repeat && akc) { we.akcja = true } else return } else if (ev.code == 'Escape' && v) { ar.classList.contains('w') ? zamknij() : md.classList.contains('w') ? mapa(false) : 0; return } else if (ev.code == 'KeyF' && v && kart?.wi) return otworz(kart); else return; ev.preventDefault() };
-  const a1 = kd(true), a2 = kd(false), zer = () => { for (const k in K) K[k] = 0; we.bieg = we.skok = we.nur = false; os() }; addEventListener('keydown', a1); addEventListener('keyup', a2); addEventListener('blur', zer);
-  // mysz i palce
-  const R = 46; pl.addEventListener('pointerdown', ev => { pl.focus({ preventScroll: true }); pl.setPointerCapture(ev.pointerId); if (ev.pointerType != 'mouse' && gal == null && ev.clientX - G.getBoundingClientRect().left < G.clientWidth * .46) { const b = G.getBoundingClientRect(); gal = { id: ev.pointerId, x: ev.clientX, y: ev.clientY }; ga.style.left = ev.clientX - b.left + 'px'; ga.style.bottom = b.bottom - ev.clientY + 'px'; ga.classList.add('w') } else if (kam == null) kam = { id: ev.pointerId, x: ev.clientX, y: ev.clientY } });
-  pl.addEventListener('pointermove', ev => { if (gal && ev.pointerId == gal.id) { let x = (ev.clientX - gal.x) / R, y = (ev.clientY - gal.y) / R; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l } ga.firstChild.style.transform = `translate(${x * R}px,${y * R}px)`; const m = Math.max(0, Math.min(1, (Math.min(l, 1) - .12) / .8)); we.x = l ? x / Math.min(1, l) * m : 0; we.y = l ? -y / Math.min(1, l) * m : 0; we.biegG = l > 1.25 } else if (kam && ev.pointerId == kam.id) { const q = ev.pointerType == 'mouse' ? 1 : 1.5; we.dx += (ev.clientX - kam.x) * q; we.dy += (ev.clientY - kam.y) * q; kam.x = ev.clientX; kam.y = ev.clientY } });
-  const puść = ev => { if (gal && ev.pointerId == gal.id) { gal = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' } if (kam && ev.pointerId == kam.id) kam = null }; for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) pl.addEventListener(t, puść); pl.addEventListener('wheel', ev => { we.zoom += Math.sign(ev.deltaY); ev.preventDefault() }, { passive: false }); pl.addEventListener('contextmenu', ev => ev.preventDefault());
-  const guz = (b, f) => { b.addEventListener('pointerdown', ev => { ev.preventDefault(); b.setPointerCapture(ev.pointerId); b.classList.add('w'); f(true) }); for (const t of ['pointerup', 'pointercancel']) b.addEventListener(t, () => { b.classList.remove('w'); f(false) }) }; guz(sk, v => { we.skok = v; if (v) we.skokN = true }); guz(nu, v => we.nur = v); ak.addEventListener('click', () => { we.akcja = true });
-  const otworz = k => { ar.innerHTML = ''; const c = e('div', 'gra-karta w ' + k.zr, kartaHTML(k, true)); ar.append(c); ar.classList.add('w'); zer(); o.na?.pauza?.(true); c.querySelector('[data-a=zamknij]').focus({ preventScroll: true }) }, zamknij = () => { ar.classList.remove('w'); o.na?.pauza?.(false); pl.focus({ preventScroll: true }) }; ar.addEventListener('click', ev => { if (ev.target == ar || ev.target.dataset.a == 'zamknij') zamknij() }); ka.addEventListener('click', ev => { if (ka.classList.contains('zw')) { ka.classList.remove('zw'); o.na?.rozwin?.() } else if (ev.target.dataset.a == 'wiecej') otworz(kart) });
-  const mapa = v => { md.classList.toggle('w', v); o.na?.pauza?.(v) }; ma.addEventListener('click', () => mapa(true)); md.addEventListener('click', ev => { const b = ev.target.closest('[data-s]'); if (b) o.na?.skocz?.(b.dataset.s); if (b || ev.target == md) mapa(false) }); wy.addEventListener('click', () => o.na?.wyjdz?.());
-  const roz = () => G.classList.toggle('gra-szer', G.clientWidth > 700); roz();
-  return { gotowe() { st.classList.add('z'); setTimeout(() => st.remove(), 900); if (dot) { wsk.classList.add('w'); const z = () => setTimeout(() => wsk.classList.remove('w'), 1200); pl.addEventListener('pointerdown', z, { once: true }); setTimeout(z, 9000) } }, G, pl, we, roz, otworz, zamknij, dot, karta(k) { if (k == kart) return; kart = k; if (k) { ka.className = 'gra-karta ' + k.zr; ka.innerHTML = kartaHTML(k); void ka.offsetWidth; ka.classList.add('w') } else ka.classList.remove('w') }, zwin() { if (dot && !G.classList.contains('gra-szer')) ka.classList.add('zw') }, miejsce(a, b) { mi.children[0].textContent = a; mi.children[1].textContent = b || '' }, akcja(t) { if (t == akc) return; akc = t; ak.classList.toggle('w', !!t); if (t) ak.innerHTML = t + '<kbd>E</kbd>' }, plywa(v) { nu.style.display = v ? 'block' : '' }, klaw(v) { kl.style.opacity = v ? '' : 0 },
-    mapka(P, lista) { // P: [[x,y]…] rzut osi od przodu
-      const xs = P.map(p => p[0]), ys = P.map(p => p[1]), a = Math.min(...xs), b = Math.max(...xs), c = Math.min(...ys), d = Math.max(...ys), m = Math.max(b - a, d - c) * .66, X = (a + b) / 2, Y = (c + d) / 2, w = p => p.map(q => q.toFixed(1)).join(' '), sv = (r, z) => `<svg viewBox="${X - m} ${Y - m} ${2 * m} ${2 * m}" aria-hidden="true"><polyline points="${P.map(p => w(p)).join(' ')}" fill="none" stroke="#ffb7a0" stroke-opacity=".55" stroke-width="${m * .16}" stroke-linecap="round" stroke-linejoin="round"/><circle r="${m * r}" fill="#fff" stroke="#8c1d47" stroke-width="${m * .05}" class="tu"/></svg>`; ma.innerHTML = sv(.12); md.innerHTML = `<div>${sv(.07)}<ul>${lista.map(l => `<li><button data-s="${l.s}">${l.n}</button></li>`).join('')}</ul></div>`; const tu = [...G.querySelectorAll('.tu')]; return p => { for (const t of tu) { t.setAttribute('cx', p[0]); t.setAttribute('cy', p[1]) } } },
-    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); G.remove() } };
+  const na = o.na || {}; if (o.dane) ustawDane(o.dane);
+  const dot = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 1 && innerWidth < 1100;
+  const G = e('div', 'gra ' + (dot ? 'gra-tel' : 'gra-pc')); el.append(G); G.lang = 'pl';
+  let ust = ustawienia(), zwiniety = false;
+
+  // ——— elementy ekranu
+  const pl = e('canvas'); pl.tabIndex = 0; pl.setAttribute('aria-label', 'Wnętrze przewodu pokarmowego. Strzałki lub WASD – chodzenie, spacja – skok, Escape – pauza.');
+  const win = e('div', 'gra-win'), go = e('div', 'gra-gora'), mi = e('div', 'gra-miejsce', '<b></b><span></span>');
+  const ma = guzik('gra-mapa', '', 'Mapa przewodu (M)'), dz = guzik('gra-kolo gra-dzb', `${IKONY.dziennik}<em hidden></em>`, 'Dziennik miejsc (J)'), pa = guzik('gra-kolo gra-pauzab', IKONY.pauza, 'Pauza i ustawienia (Esc)');
+  go.append(ma, mi, dz, pa);
+  const ka = e('section', 'gra-karta'); ka.setAttribute('aria-live', 'polite'); ka.setAttribute('aria-label', 'Opis miejsca');
+  const sk = guzik('gra-skok', 'Skok'), nu = guzik('gra-nur', 'Nurkuj'), ak = guzik('gra-akcja', ''), ga = e('div', 'gra-galka', '<i></i>');
+  const kl = e('div', 'gra-klaw', '<kbd>WASD</kbd> ruch · mysz – rozglądanie · <kbd>spacja</kbd> skok · <kbd>Shift</kbd> bieg · <kbd>C</kbd> nurkowanie · <kbd>F</kbd> więcej · <kbd>J</kbd> dziennik · <kbd>M</kbd> mapa · <kbd>Esc</kbd> pauza');
+  const st = e('div', 'gra-start', '<b>Zmniejszam się…</b>'), wsk = e('div', 'gra-wsk', '<span>Lewy kciuk: chodzenie</span><span>Prawy kciuk: rozglądanie</span>');
+  const dym = e('div', 'gra-dymek'); dym.setAttribute('role', 'status');
+  G.append(pl, win, ga, sk, nu, ak, kl, wsk, go, ka, dym, st);
+  // dotyk i mysz nie zostawiają fokusu na guziku (spacja dalej skacze); z klawiatury fokus zostaje
+  G.addEventListener('click', ev => { if (ev.detail > 0 && !okna.ile() && ev.target.closest('button') && !ev.target.closest('.gra-karta')) pl.focus({ preventScroll: true }) });
+
+  // ——— stan sterowania (czyta go gra)
+  const we = { x: 0, y: 0, bieg: false, skok: false, nur: false, dx: 0, dy: 0, zoom: 0, akcja: false }, K = {}; let gal = null, kam = null, akc = null;
+  const os = () => { if (gal != null) return; we.x = (K.p ? 1 : 0) - (K.l ? 1 : 0); we.y = (K.g ? 1 : 0) - (K.d ? 1 : 0); const l = Math.hypot(we.x, we.y); if (l > 1) { we.x /= l; we.y /= l } };
+  const pusc = () => { gal = null; kam = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' };
+  const zer = () => { for (const k in K) K[k] = 0; we.bieg = we.skok = we.nur = we.skokN = false; we.dx = we.dy = 0; pusc(); for (const b of [sk, nu]) b.classList.remove('w') };
+
+  const okna = stosOkien(G, { pauza: v => { if (v) zer(); na.pauza?.(v) }, fokusGry: () => pl.focus({ preventScroll: true }) });
+
+  // ——— komunikaty
+  let dymCzas = 0; const dymek = t => { clearTimeout(dymCzas); dym.textContent = t; dym.classList.add('w'); dymCzas = setTimeout(() => dym.classList.remove('w'), 3600) };
+
+  // ——— przenoszenie: do karty albo do krainy
+  let lista = []; const wpis = kr => lista.find(l => (l.kraina || krainaZNazwy(l.n)) == kr) || (kr == 'wpust' ? lista.find(l => (l.kraina || krainaZNazwy(l.n)) == 'dno-trzon') : null);
+  const gdzie = k => ({ id: k.id, kraina: k.kraina, tor: k.miejsce.tor, s: k.miejsce.s, typ: k.miejsce.typ });
+  const dostepna = kr => { const d = na.dostepne?.(); if (d) return d.includes(kr); return !lista.length || !!wpis(kr) };
+  const NIE_MA = 'Tej części jeszcze nie można odwiedzić w tej wersji gry';
+  function przenies(k) {
+    if (na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); kolejka.schowaj(); return true }
+    const w = wpis(k.kraina); if (w && na.skocz) { okna.zamknijWszystkie(); na.skocz(w.s); dymek(`Jesteś w części: ${KR[k.kraina].n}`); return true }
+    dymek(NIE_MA); return false;
+  }
+  function doKrainy(id) {
+    const w = wpis(id); if (w && na.skocz && id != 'wpust') { okna.zamknijWszystkie(); na.skocz(w.s); return }
+    const k = BAZA.karty.find(k => k.kraina == id); if (k && na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); kolejka.schowaj(); return }
+    if (w && na.skocz) { okna.zamknijWszystkie(); na.skocz(w.s); return }
+    dymek(NIE_MA);
+  }
+
+  // ——— karty
+  let kraina = null;
+  const wiecej = k => { if (k) otworzKarte(okna, k, { idz: null }) };
+  const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, naRozwin: () => na.rozwin?.(), wiecej });
+
+  // ——— dziennik, mapa, ustawienia, pauza
+  const licznik = () => { const n = czytaj('nowe', 0), em = dz.querySelector('em'); em.hidden = !n; em.textContent = n > 99 ? '99+' : n; dz.setAttribute('aria-label', `Dziennik miejsc (J)${n ? ', nowe: ' + n : ''}`) };
+  const otworzDziennik = () => { if (okna.znajdz('dziennik')) return; dziennik(okna, { idz: przenies, krainaTeraz: () => kraina }); licznik() };
+  const M = mapa(okna, { skocz: doKrainy, krainaTeraz: () => kraina, dostepna });
+  const odswiezRog = M.wRogu(ma);
+  const otworzMape = () => { if (!okna.znajdz('mapa')) M.otworz() };
+  function zastosuj(u, co) {
+    ust = u; G.style.setProperty('--lit', u.litery); G.classList.toggle('gra-spok', u.spokoj); G.classList.toggle('gra-bezpodp', !u.podpowiedzi);
+    if (co == 'jezyk') kolejka.odswiez(); if (co == 'jakosc') na.jakosc?.(u.jakosc);
+  }
+  zastosuj(ust);
+  const wstep = (po) => oknoWstepu(okna, { dotyk: dot, poZamknieciu: () => { zapisz('wstep', 1); po?.() } });
+  const otworzUstawienia = () => oknoUstawien(okna, { zmiana: zastosuj, wstep: () => wstep(), restart: na.odnow && (() => { okna.zamknijWszystkie(); na.odnow() }) });
+  const pauzaMenu = () => { if (okna.ile()) return; menuPauzy(okna, { dziennik: otworzDziennik, mapa: otworzMape, ust: otworzUstawienia, zrodla: () => oknoZrodel(okna), wyjdz: () => { okna.zamknijWszystkie(); na.wyjdz?.() } }) };
+  ma.addEventListener('click', otworzMape); dz.addEventListener('click', otworzDziennik); pa.addEventListener('click', pauzaMenu);
+
+  // ——— klawiatura
+  const klawisz = v => ev => {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (okna.ile()) { if (v) okna.klawisz(ev); return }
+    const t = ev.target; if (t.closest?.('input,textarea,select')) return;
+    if (t != pl && t.closest?.('button,a,[tabindex]') && (ev.code == 'Space' || ev.key == 'Enter')) return; // guzik z fokusem działa sam
+    if (KLAW[ev.code]) { K[KLAW[ev.code]] = v; os() }
+    else if (ev.code == 'Space') { we.skok = v; if (v && !ev.repeat) we.skokN = true }
+    else if (ev.code == 'KeyC') we.nur = v;
+    else if (ev.key == 'Shift') we.bieg = v;
+    else if ((ev.code == 'KeyE' || ev.key == 'Enter') && v && !ev.repeat && akc) we.akcja = true;
+    else if (v && !ev.repeat && (ev.key == 'Escape' || ev.code == 'KeyP')) pauzaMenu();
+    else if (v && !ev.repeat && ev.code == 'KeyJ') otworzDziennik();
+    else if (v && !ev.repeat && ev.code == 'KeyM') otworzMape();
+    else if (v && !ev.repeat && ev.code == 'KeyF' && kolejka.obecna()?.zr == 'J') wiecej(kolejka.obecna());
+    else return;
+    ev.preventDefault();
+  };
+  const a1 = klawisz(true), a2 = klawisz(false); addEventListener('keydown', a1); addEventListener('keyup', a2); addEventListener('blur', zer);
+
+  // ——— mysz i palce na obrazie: lewa połowa = gałka pod kciukiem, reszta = rozglądanie
+  const R = 46;
+  pl.addEventListener('pointerdown', ev => {
+    pl.focus({ preventScroll: true }); try { pl.setPointerCapture(ev.pointerId) } catch { }
+    const b = G.getBoundingClientRect();
+    if (ev.pointerType != 'mouse' && gal == null && ev.clientX - b.left < G.clientWidth * .46) { gal = { id: ev.pointerId, x: ev.clientX, y: ev.clientY }; ga.style.left = ev.clientX - b.left + 'px'; ga.style.bottom = b.bottom - ev.clientY + 'px'; ga.classList.add('w') }
+    else if (kam == null) kam = { id: ev.pointerId, x: ev.clientX, y: ev.clientY };
+  });
+  pl.addEventListener('pointermove', ev => {
+    if (gal && ev.pointerId == gal.id) { let x = (ev.clientX - gal.x) / R, y = (ev.clientY - gal.y) / R; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l } ga.firstChild.style.transform = `translate(${x * R}px,${y * R}px)`; const m = Math.max(0, Math.min(1, (Math.min(l, 1) - .12) / .8)); we.x = l ? x / Math.min(1, l) * m : 0; we.y = l ? -y / Math.min(1, l) * m : 0; we.biegG = l > 1.25 }
+    else if (kam && ev.pointerId == kam.id) { const q = (ev.pointerType == 'mouse' ? 1 : 1.5) * ust.czulosc; we.dx += (ev.clientX - kam.x) * q * (ust.odwrocX ? -1 : 1); we.dy += (ev.clientY - kam.y) * q * (ust.odwrocY ? -1 : 1); kam.x = ev.clientX; kam.y = ev.clientY }
+  });
+  const koniecDotyku = ev => { if (gal && ev.pointerId == gal.id) { gal = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' } if (kam && ev.pointerId == kam.id) kam = null };
+  for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) pl.addEventListener(t, koniecDotyku);
+  pl.addEventListener('wheel', ev => { we.zoom += Math.sign(ev.deltaY); ev.preventDefault() }, { passive: false }); pl.addEventListener('contextmenu', ev => ev.preventDefault());
+  // guziki trzymane: dotyk i klawiatura
+  const trzymany = (b, f) => {
+    const wl = v => { b.classList.toggle('w', v); f(v) };
+    b.addEventListener('pointerdown', ev => { ev.preventDefault(); try { b.setPointerCapture(ev.pointerId) } catch { } wl(true) });
+    for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) b.addEventListener(t, () => wl(false));
+    b.addEventListener('keydown', ev => { if ((ev.code == 'Space' || ev.key == 'Enter') && !ev.repeat) { ev.preventDefault(); ev.stopPropagation(); wl(true) } });
+    b.addEventListener('keyup', ev => { if (ev.code == 'Space' || ev.key == 'Enter') wl(false) }); b.addEventListener('blur', () => wl(false));
+  };
+  trzymany(sk, v => { we.skok = v; if (v) we.skokN = true }); trzymany(nu, v => we.nur = v); ak.addEventListener('click', () => { we.akcja = true });
+
+  const roz = () => { G.classList.toggle('gra-szer', G.clientWidth > 700); G.classList.toggle('gra-niski', G.clientHeight < 500); if (okna.ile()) na.odrysuj?.() };
+  roz();
+
+  return {
+    G, pl, we, dot, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
+    get ust() { return ust }, get jakosc() { return JAKOSC[ust.jakosc] || null },
+    gotowe() {
+      st.classList.add('z'); setTimeout(() => st.remove(), 900); licznik(); odswiezRog();
+      const podpowiedz = () => { if (!dot || !ust.podpowiedzi) return; wsk.classList.add('w'); const z = () => setTimeout(() => wsk.classList.remove('w'), 1200); pl.addEventListener('pointerdown', z, { once: true }); setTimeout(z, 9000) };
+      // wstęp tylko przy pierwszym wejściu; zautomatyzowane przeglądarki (testy) pomijają go, chyba że adres ma ?wstep
+      const chce = /[?&]wstep\b/.test(location.search) || !navigator.webdriver && !czytaj('wstep', 0);
+      if (chce) setTimeout(() => wstep(podpowiedz), 0); else podpowiedz(); // setTimeout: gra po gotowe() sama ustawia fokus na obrazie
+    },
+    /** karta w zasięgu (dane) albo null */
+    karta(k) { if (k?.id && odkryj(k.id)) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.ustaw(k) },
+    zwin() { }, // czas karty liczy sam panel
+    otworz: wiecej, zamknij: () => okna.zamknij(),
+    miejsce(a, b) { mi.children[0].textContent = a; mi.children[1].textContent = b || ''; const kr = krainaZNazwy(a); if (kr && kr != kraina) { kraina = kr; odswiezRog() } },
+    akcja(t) { if (t == akc) return; akc = t; ak.classList.toggle('w', !!t); ak.tabIndex = t ? 0 : -1; if (t) ak.innerHTML = esc(t) + '<kbd>E</kbd>' },
+    plywa(v) { nu.style.display = v ? 'block' : '' },
+    klaw(v) { if (!v && !zwiniety) { zwiniety = true; kl.classList.add('z') } },
+    /** rzut osi z gry i spis krain do skoków [{n, s}] → funkcja ustawiająca znacznik */
+    mapka(_P, l) { lista = l || []; return M.pozycja },
+    /** koniec spaceru (bez punktów): {t, kr, wi} */
+    koniec(d, { od } = {}) {
+      const c = e('div', 'gra-przyciski'), b = (kl_, t, f) => { const g = guzik(kl_, t); g.addEventListener('click', f); c.append(g); return g };
+      const el_ = e('div', 'gra-menu'), pudlo = e('div', 'gra-pudlo waskie', `<h2 id="gra-koniec-t">${esc(d.t)}</h2><p>${esc(d.kr)}</p><p>${esc(d.wi || '')}</p>`); el_.setAttribute('aria-labelledby', 'gra-koniec-t'); pudlo.append(c); el_.append(pudlo);
+      const z = b('gra-glowny', 'Zostaję tu', () => okna.zamknij(w)); b('', 'Przejrzyj dziennik', () => { okna.zamknij(w); otworzDziennik() }); if (od) b('', 'Od początku', () => { okna.zamknij(w); od() });
+      const w = okna.otworz({ el: el_, nazwa: 'koniec', fokus: z });
+    },
+    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); clearTimeout(dymCzas); kolejka.zniszcz(); G.remove() }
+  };
 }

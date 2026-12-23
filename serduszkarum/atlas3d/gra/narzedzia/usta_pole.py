@@ -51,7 +51,7 @@ if __name__ == '__main__':
         w1 = WS(p[1]); q = otworz(p, w1)-[0, 0, 1.2*float(sm(-104, -118, p[1]))]; r = rng.uniform(1.75, 2.25); lo = [int((q[i]-5-G.x0[i])/H) for i in range(3)]; o = tuple(slice(max(0, l), l+21) for l in lo); d = np.sqrt((Xz[o[0]]+M-q[0])**2+(Yg[:, o[1]]-q[1])**2+((Zg[..., o[2]]-q[2]))**2); gal[o] = np.minimum(gal[o], d-r)
     tJ = gmin(tJ, gal+.75, 1.3)
     # ——— podniebienie twarde (rzeźba z atlasu, wyraźniejsza), miękkie, łuki, migdałki
-    P_ = Pl['podn']; zp = gf(P_['z'], .5); zg_ = gf(P_['z'], 4); f = RegularGridInterpolator((P_['ox']-M, P_['oy']), zp-1.5*(zg_-zp), bounds_error=False, fill_value=None); xx, yy = np.meshgrid(gx-M, gy, indexing='ij'); ZP = f(np.stack([np.clip(xx, -35, 35), yy], -1)).astype('f4'); ZP = .5*(ZP+ZP[::-1]); dP = np.where(True, ZP[..., None]-Zg, 0)          # ujemne = powyżej sklepienia, tkanka
+    P_ = Pl['podn']; zp = gf(P_['z'], .5); zg_ = gf(P_['z'], 4); f = RegularGridInterpolator((P_['ox']-M, P_['oy']), zg_, bounds_error=False, fill_value=None); xx, yy = np.meshgrid(gx-M, gy, indexing='ij'); ZP = f(np.stack([np.clip(xx, -35, 35), yy], -1)).astype('f4'); ZP = .5*(ZP+ZP[::-1]); dP = np.where(True, ZP[..., None]-Zg, 0)          # ujemne = powyżej sklepienia, tkanka
     sP = probkuj(SP, X, Yg, Zg); A1 = fald(kraw(LUK1), rown(kraw(LUK1W), len(kraw(LUK1))), 1.25); A2 = fald(kraw(LUK2), rown(kraw(LUK2W), len(kraw(LUK2))), 1.3); MG = elip(MIG_C, MIG_R, MIG_O); KR_ = []; rng = np.random.default_rng(12)
     for i in range(400):
         f1, f2 = rng.uniform(-.72, .72), rng.uniform(-.66, .66)
@@ -65,7 +65,10 @@ if __name__ == '__main__':
     zl = 1452.6; sz = gf(np.interp(gy, [-190, -178, -160, -145, -135, -129, -122, -112], [8.6, 11.4, 12.4, 12.4, 10.0, 4.8, 2.2, 1.0]), 3)[None, :, None]; zz = np.exp(-((Zg-zl-3.6)/2.6)**2)+np.exp(-((Zg-zl+3.6)/2.6)**2); sz = sz-1.6*zz*sm(-172, -181, Yg)
     zgw = np.interp(gy, [-190, -181, -165, -150, -133, -124, -112], [1467.5, 1470.5, 1473.6, 1473.6, 1472, 1474, 1473])[None, :, None]; zdw = np.interp(yq[0], [-190, -181, -170, -150, -133, -120], [1443.5, 1441.4, 1441.4, 1444, 1449, 1444])[None]
     P0 = smax(smax(D2-sz, Zg-zgw-6*sm(4, -2, D2), 3.2), zdw-3*sm(1, -5, D2)-zq, 3.2); P0 = smax(P0, -9999-Yg*0, .1); sl = kapG([(0, -188.6, zl), (12, -186.0, zl-.3), (20.5, -178.5, zl-1.2)], [1.5, 1.4, .9], .5); P0 = gmin(P0, sl, .9); tik('policzki, wargi')
-    mie = gmin(gL, dD, 2.2); mie = gmin(mie, tJ, 1.5); mie = gmin(mie, np.minimum(podj, wedz), 1.1); gora = gmin(gU, np.where(D2 < 3, dP, 9.), 1.4); gora = gmin(gora, sP, 2.0); PEL = np.minimum(gmin(mie, bK, 1.0), gmin(gora, bK, 1.0))
+    mie = gmin(gL, dD, 2.2); mie = gmin(mie, tJ, 1.5); mie = gmin(mie, np.minimum(podj, wedz), 1.1); gora = gmin(gU, np.where(D2 < 3, dP, 9.), 1.4); x_, y_, sg_ = np.abs(xx), yy, np.sign(xx); rug = np.zeros_like(ZP)
+    for k_, (y0_, dl_, am_) in enumerate([(-170.2, 8.0, .75), (-167.4, 11.0, .95), (-164.7, 12.5, .85), (-161.6, 14.0, 1.0), (-158.9, 12.0, .8), (-155.8, 13.0, .9), (-152.6, 9.5, .7), (-149.8, 7.0, .45)]): yf_ = y0_+.026*(x_-3)**2+.55*np.sin(x_*.9+k_*1.9+sg_*.8)+.4*np.sin(x_*2.3+k_*2.7+sg_*1.7); rug += am_*(.72+.28*np.sin(x_*1.6+k_+sg_))*np.exp(-((y_-yf_)/(.52+.10*np.sin(x_+k_)))**2)*np.clip((x_-1.1-.5*(k_ % 2))/1.0, 0, 1)*np.clip((dl_+1.2*sg_*np.sin(k_*2.1)-x_)/2.4, 0, 1)
+    rug += .55*np.exp(-(x_/.62)**2)*np.clip((y_+167)/3, 0, 1)*np.clip((-134-y_)/8, 0, 1)+1.2*np.clip(1-((x_/1.9)**2+((y_+172.2)/2.9)**2), 0, 1)**.6; rug = 0          # fałdy poprzeczne i szew rysuje cieniowanie (usta-material.js), tu sklepienie gładkie
+    gora = gmin(gora, sP, 2.0); PEL = np.minimum(gmin(mie, bK, 1.0), gmin(gora, bK, 1.0))
     brp = kapG([(35.6, -140.6, 1465.6), (39, -140.2, 1466.2)], [1.05, 1.9], .5); wp = np.minimum(kapG([(0, -181.6, 1466.4), (0, -186.4, 1464.4)], [.5, .8]), kapG(otworz([(0, -178.6, 1444.6), (0, -184.6, 1446.6)]), [.5, .8])); PEL = gmin(PEL, np.minimum(brp, wp), 1.2)
     SAL = smax(smax(P0, -PEL, .7), Yg+106-6*sm(1466, 1456, Zg), 1.); SAL = np.where(Yg > -98, 9., SAL); tik('sala')
     # ——— gardło z atlasu: nagłośnia wyjęta, światło lekko rozwarte, krtań zamknięta fałdami, początek przełyku

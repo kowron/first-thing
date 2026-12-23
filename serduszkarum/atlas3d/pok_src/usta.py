@@ -96,7 +96,7 @@ if os.path.exists(fz):          # szkliste przewody ślinianek nie przecinają s
     for sc, i in [(c['sc'], c['i']) for P_ in R.P for q in (P_.b, P_.e, P_.pk) for c in q if c.get('sc')]+[(sc, i) for i, sc in R.sc.items()]:
         if i not in zost and id(sc) not in wid_: wid_.add(id(sc)); sc['ukryj'] = list(dict.fromkeys(list(sc.get('ukryj') or [])+RZ+[x for x in ('p-lancuch-okolomigdalkowy', 'p-splot-gardlowy', 'p-kolo-tetnicze-ust', 'p-sploty-zylne-gardla') if x != i]+(['p-wargi'] if not re_.match('p-(warg|wargi|rynien|guzek-w|katy|bruzda-(nos|brod)|szpara|kolo|m-okr|mm-pro|gruczoly-war)', i) else [])))
 for id_, st, p, n in KOTW:          # miejsca podpisów: scena ta sama co przy bryle
-    w = next((c for P_ in R.P for c in P_.b if c['i'] == id_), {}); D2.P.punkt(id_, st, p, n=n, r=.16, l=LU, p=3, lt=1, **({'widok': w['widok']} if w.get('widok') else {}))
+    w = next((c for P_ in R.P for c in P_.b if c['i'] == id_), {}); D2.P.punkt(id_, st, p, n=n, r=.05, l=LU, p=3, lt=1, **({'widok': w['widok']} if w.get('widok') else {}))
 for i, q in R.sc.items():
     if not q.get('tnij'): q['ukryj'] = list(dict.fromkeys((q.get('ukryj') or [])+['p-jama-ustna', 'p-jama-ustna-wlasciwa', 'p-przedsionek-ust', 'p-jama-policzkowa']))
 # ——— zapis z włóknami mięśni

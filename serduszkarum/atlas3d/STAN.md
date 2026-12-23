@@ -37,3 +37,8 @@
 - 16:0x: TRESC B i C gotowe z kontrolą i flagami. Uruchomione wf_gra2.js {co:[jelita]} (SWIAT-JELITA).
 - 16:05: zużycie od 13:45 ok. 65 z 70–72 (szac. 90%). Nie dokładać agentów przed publikacją atlasu. Plansza 6q usunięta (krezka bez jelit), obrazy.py zgłasza PUSTE UJĘCIE. Trwa próbne składanie i testy na stanie bez końca POPRAWKI-usta.
 - 16:10: WZOR i MASKOTKA skończone (dziennik/GRA-WZOR.md, gra/PROJEKT.md). Prywatna strona próbna gry dla użytkownika: https://claude.ai/artifact/YCBfyHWrHbRkMKan8ma1Hh (slug fc9b0e85-78dc-4b22-9435-012f6e8b32d0, pliki S/proba_gry: index.html, gra.out.js; tylko on ją widzi). Serduszkarum z nowym silnikiem: testy3d 53/53, testy_odd 20/20. Następna długa robota gry po SWIAT-USTA i SWIAT-JELITA: SCALENIE całej trasy (jeden agent, silnik).
+- 16:1x: treść A–D gotowa z drugą kontrolą i flagami. Pracują: POPRAWKI-usta, SWIAT-USTA, SWIAT-JELITA. Czeka: PREPARATY (Sonnet, krótkie), potem SCALENIE.
+- 16:20: uruchomione PANEL-GRY (wf_gra3.js) i PREPARATY (wf_gra1.js co [preparaty]). Plansze pokarmowe: brakuje podpisów p-przysadka-gardlowa, p-splot-gardlowy (dodać ujęcia/podpisy po POPRAWKI-usta) i p-krezki-ogolnie (pojęcie zbiorcze → wyjątek w testy_plansz.js:23). Testy: panel 210/210, pok 31/31, linki 44/44, plansze p 881/882.
+- 16:2x: PREPARATY gotowe (gra/preparaty, 9 zdjęć CC BY; NIE do repozytorium – wykluczone w kopia.sh). Pole `preparat` w kartach dopiąć ze spisu (pole karty) przy SCALENIU. Ryc. 5c to rogówka – pokazywać tylko z ostrzeżeniem.
+- 16:3x: plansza 1: dodane ujęcia 1v, 1w, poprawione 1r; wszystkie nazwy podpisane. Przegląd planszy: python3 S/work/brz/arkpl.py NR OUT.jpg
+- 16:2x: użytkownik chce przegrywania i punktów zapisu (koniec GRA.md). Uruchomione wf_gra4.js (WYZWANIA, Opus).

@@ -205,3 +205,6 @@ Rozwój (łuki i kieszonki skrzelowe), odmiany (warga podwójna, wał podniebien
     - szew gardła (raphe pharyngis) – s. 145 – bryła/łatka
   - przestrzeń pozagardłowa (spatium retropharyngeale) – s. 134, 153 – bryła/łatka
   - przestrzeń przygardłowa (spatium parapharyngeale) – s. 128, 154 – bryła/łatka
+
+## Po kontroli (15:22 UTC)
+Stan i lista zmian: USTALENIA.md, wpis [POPRAWKI-usta]. 189 pozycji, 74,7 tys. trójkątów, 0 uwag. Ustępy wyżej o linijce kadru w `odd.js`, trzecim trzonowcu i kolejności numerów są nieaktualne (zrobione).
