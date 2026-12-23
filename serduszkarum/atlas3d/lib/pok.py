@@ -76,7 +76,7 @@ def naczynia_atlasu():
 def spis_paczek(kat=None):
     """{paczka: {ob: {(id obiektu, strona)}, tr, kB}} – wprost z nagłówków plików cialo/wyjscie/pok-*.json"""
     kat = kat or WYJ; W = {}
-    for f in sorted(os.listdir(kat)):
+    for f in sorted(x for x in os.listdir(kat) if not x.startswith('tor_')):       # tor_<region>.json = osie światła na później (GRA.md), nie geometria atlasu
         if not re.match(r'pok-[\w-]+\.json$', f): continue
         try: j = _wczytaj(kat+'/'+f)
         except Exception as e: print('UWAGA paczka w trakcie zapisu?', f, e); continue
@@ -107,7 +107,7 @@ def _probka(jest):
     return {k: [c for c in d.get(k, []) if ok(c['i'])] for k in ('e', 'b', 'pk')}
 def sklej(regiony=None, kat=None, wyjscie=None, druk=True, probka=True, mapa=True):
     kat = kat or T3+'/pok'; uw = list(UWAGI_D); E, B, PK, SC = [], [], [], {}; SP = spis_paczek(); K = drzewo(); WEJ = []
-    for f in sorted(os.listdir(kat)):
+    for f in sorted(x for x in os.listdir(kat) if not x.startswith('tor_')):       # tor_<region>.json = osie światła na później (GRA.md), nie geometria atlasu
         if not f.endswith('.json') or f.startswith('_') or f == 'naczynia.json' or (regiony and f[:-5] not in regiony): continue
         try: WEJ.append((f[:-5], _wczytaj(kat+'/'+f)))
         except Exception as e: uw.append(f'{f}: {e}')
@@ -261,7 +261,7 @@ def sprawdz(region=None):
             for x in q.get(k) or []:
                 if x not in A[k] and x not in dod[k] and x not in A['braki']: zle.append(f'{i}: nacz.{k} → nieznane id {x} (nie ma go w mapie {"tętnic" if k == "t" else "żył"} ani w naczynia_braki.json)')
     NAR = [i for i in TT if TT[i]['typ'] == 'narzad' and (not region or TT[i]['z'] == region)]; b = [i for i in NAR if i not in NACZ]; print(f'unaczynienie: {len([i for i in NACZ if not region or TT[i]["z"] == region])} pozycji; narządy bez pola nacz: {", ".join(b) or "brak"}')
-    for f in sorted(os.listdir(kat)):
+    for f in sorted(x for x in os.listdir(kat) if not x.startswith('tor_')):       # tor_<region>.json = osie światła na później (GRA.md), nie geometria atlasu
         if not f.endswith('.json') or f.startswith('_') or f == 'naczynia.json' or (region and f[:-5] != region): continue
         d = _wczytaj(kat+'/'+f); reg = f[:-5]; W = _rury(d, reg)
         for w in W:

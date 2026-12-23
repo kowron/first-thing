@@ -6,3 +6,4 @@ PLAN GEOMETRII: pok_src/gr_os.py (oś okrężnicy z bazy + własna esica z podw�
 
 > **[SKŁADANIE] 13:05 – ZAKRES, polecenie użytkownika:** bez histologii, cytologii, chłonki, unerwienia, rozwoju i zmienności, tak jak w notatkach Brzuszka (wyjątek: nazwa jest w Łacinie albo notatkach Brzuszka). To, co już zrobione z tych tematów – usuń (drzewo, geometria, pola `lt`/`nt`, część karty „Naczynia chłonne i nerwy”). BRIEF_POK.md, NAJWAŻNIEJSZE pkt 4.
 
+11:51 UTC: wnętrze jelita ślepego i okrężnicy wstępującej, zastawka w całości i w przekroju (gr_wnetrza.py) – liczy się, oglądam. Dalej: gr_odbyt.py (odbytnica otwarta, warstwy, zwieracze, sploty), odmiany, wycinki ściany, węzły, sceny.

@@ -194,3 +194,4 @@ html.a3-on,html.a3-on body{overflow:hidden}html.a3-on body>:not(.a3):not(.a2):no
 .a3[data-ukl=p] .a3-war input::-webkit-slider-runnable-track{background:linear-gradient(90deg,#e9b595 0,#c98268 17%,#9c3f3a 33%,#a8584a 50%,#eadcbd 67%,#e0c9a0 80%,#d68f7d 100%)}.a3[data-ukl=p] .a3-war input::-moz-range-track{background:linear-gradient(90deg,#e9b595 0,#c98268 17%,#9c3f3a 33%,#a8584a 50%,#eadcbd 67%,#e0c9a0 80%,#d68f7d 100%)}
 .a3[data-sk=brzuszek].ciasno .a3-okol button{padding:0 6px;font-size:12.500px}
 .a3[data-u=tel] .a3-un>small{display:none}
+.a3[data-sk=brzuszek] .a3-szuk input:placeholder-shown{text-overflow:ellipsis}@media (min-width:1100px){.a3[data-sk=brzuszek].ciasno[data-u=pc].sel .a3-war{width:220px}}
