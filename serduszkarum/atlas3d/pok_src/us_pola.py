@@ -42,7 +42,7 @@ WPR = [(12.8, -113.6, 1494.2), (12.2, -115.6, 1491.4), (12.2, -116.4, 1487.4)]; 
 TYL = lambda z: li(z, (1510, -110), (1500, -102.4), (1480, -99.6), (1460, -96.2), (1440, -93.2), (1415, -90.8), (1385, -88.9))
 STROP = lambda y: np.interp(y, [-126, -118, -108, -101, -98], [1505, 1505, 1501.5, 1492, 1484])
 ADE = [[(x0*f, y, z) for (y, z), f in zip(((-110.5, 1501.4), (-106.5, 1499.6), (-103.2, 1495.4), (-101.2, 1489.6), (-100.4, 1484.4)), (.8, 1, 1.05, 1, .85))] for x0 in (1.7, 5.2, 8.6)]
-PIN = [(-181, 0), (-176, 5.), (-172, 11.5), (-168, 14.5), (-160, 19.8), (-150, 24.), (-141, 25.6), (-134, 25.), (-130, 21.5), (-126, 18.8), (-122, 18.), (-112, 18.)]          # środek łuku zębowego: granica przedsionka i jamy ustnej właściwej
+PIN = [(-181, 0), (-176, 5.), (-172, 11.5), (-168, 14.5), (-160, 19.8), (-150, 24.), (-141, 25.6), (-134, 25.), (-130, 21.5), (-126, 18.8), (-122, 17.6), (-118, 16.6), (-112, 15.6)]          # środek łuku zębowego: granica przedsionka i jamy ustnej właściwej
 ZR = lambda x: 1456.8-.0032*np.abs(x)**2          # linia szpary ustnej (z na wargach)
 def siatka_(F, wg=.7, prog=.03, poziom=0.):
     v, t = S.pow(gf(F, .5), poziom); k, l = skladowe(v, t); c = np.bincount(l, minlength=k); v, t = zwarta(v, t[c[l] >= prog*c.max()]); return (wygladz(v, t, wg) if wg else v), t
@@ -59,7 +59,8 @@ if __name__ == '__main__':
     def poprz(s, X_):          # punkt na powierzchni języka: s wzdłuż profilu, X w bok
         p = na(s); t_ = na(min(s+1, L_[-1]))-na(max(s-1, 0)); t_ /= np.linalg.norm(t_); n = np.array([0, -t_[2], t_[1]]); n = n if n@(p-[M, -138, 1448]) > 0 else -n; q = zJ.rzut(p+np.array([X_, 0, 0])+n*14, -n); return q[0] if len(q) else zJ.naj(p+np.array([X_, 0, 0]))[0][0]
     BG = np.array([poprz(LG-a*.62-.010*a*a, a) for a in np.linspace(0, 17.4, 14)]); BPO = np.array([poprz(s, 0) for s in np.linspace(9, LG-6, 24)]); OKO = np.array([poprz(LG-a*.62-.010*a*a-3.9-.03*a, a) for a in (0, 4.1, 8.1, 11.9, 15.2)]); sx = lambda P: np.c_[P[:, 0]-M, P[:, 1:]]
-    J = mx(J0, -kap(sx(BPO)+[0, 0, .25], .62)); J = mx(J, -kap(sx(BG), [.55]*9+[.45, .4, .3, .2, .1])); J = mx(J, -kap(sx(np.array([wierz+[0, .4, .5], wierz+[0, -2.2, -2.6]])), [1.35, .7])); Pl.update(profil=pr, LG=LG, bg=BG, bpo=BPO, oko=OKO, oslepy=wierz); tik('język')
+    J = mx(J0, -kap(sx(BPO)+[0, 0, .25], .62)); J = mx(J, -kap(sx(BG), [.55]*9+[.45, .4, .3, .2, .1])); J = mx(J, -kap(sx(np.array([wierz+[0, .4, .5], wierz+[0, -2.2, -2.6]])), [1.35, .7])); yl = li(oz, (1430, -117.4), (1434, -116.6), (1438, -114.8), (1442, -112.8), (1447, -110.4), (1449, -100))[None, None]; J = mx(J, gf((Y-yl)*np.where(Z < 1449, 1, 0)-np.where(Z < 1449, 0, 9), .8))          # dołki nagłośniowe: nasada odsunięta od nagłośni
+    Pl.update(profil=pr, LG=LG, bg=BG, bpo=BPO, oko=OKO, oslepy=wierz); tik('język')
     # ——— podniebienie miękkie z języczkiem
     a = AX[..., 0]; SP = np.full(S.k, 9., 'f4'); o = przytnij_((-99, -134, 1448), (99, -98, 1484)); yy, zz = Y[:, o[1]][0], Z[..., o[2]][0]
     for i in range(S.k[0]):
@@ -94,7 +95,7 @@ if __name__ == '__main__':
     zd = li(oy, (-190, 1440), (-181, 1440.4), (-170, 1441), (-150, 1444), (-133, 1449))[None, :, None]; zg = li(oy, (-190, 1474), (-181, 1474.4), (-165, 1474.6), (-150, 1473.6), (-133, 1472))[None, :, None]; PR = mx(mx(mx(DS-1.5, an-1.-AX), mx(zd-Z, Z-zg)), Y+133.5)
     SZ = mx(mx(np.abs(Z-ZR(ox-M)[:, None, None]).astype('f4')-.55, mx(AX-24.5, Y+176.5)), -(187.4-.022*AX**2)-Y); PRZ = mi(PR, SZ); UW2 = mi(UW, PRZ); tik('jama ustna')
     BR = mi(mi(J, SP), mi(mi(A1, A2), mi(MG, FT))); PELNE = mi(BR, DS)-.15          # to, co wystaje do światła
-    SPEW = mi(UW2, G); L1 = mx(SPEW, -PELNE); L1 = mx(L1, -mi(mi(WT, FG), mi(mi(WP, FP), mi(FD, AD)))); L1 = mi(L1, mx(UJ, -mi(FD, WT)+.2)); L1 = mx(L1, -NAG+.1)
+    SPEW = mi(gmin(UW, G, 1.6), PRZ); L1 = mx(SPEW, -PELNE); L1 = mx(L1, -mi(mi(WT, FG), mi(mi(WP, FP), mi(FD, AD)))); L1 = mi(L1, mx(UJ, -mi(FD, WT)+.2)); L1 = mx(L1, -NAG+.1)
     KR = bry(*zodd('swiatlo-krtani')); GRU = mi(bry(*zodd('o-zachylek-gruszkowaty', 'L')), bry(*zodd('o-zachylek-gruszkowaty', 'P'))); DOLN = mi(bry(*zodd('o-dolek-naglosniowy', 'L')), bry(*zodd('o-dolek-naglosniowy', 'P'))); NO = mi(bry(*zodd('swiatlo-nosa', 'L'), gl=.35), bry(*zodd('swiatlo-nosa', 'P'), gl=.35)); NO = mx(NO, Y+123.6); FJ = bry(*zodd('o-fald-jezykowo-naglosniowy-posrodkowy')); FJ = mi(FJ, mi(bry(*zodd('o-faldy-jezykowo-naglosniowe-boczne', 'L')), bry(*zodd('o-faldy-jezykowo-naglosniowe-boczne', 'P'))))
     L1 = mi(L1, mx(mi(KR, mi(GRU, DOLN)), -mi(NAG, FJ)+.1)); L1 = mi(L1, NO); tik('jedno światło')
     W['swiatlo'] = siatka_(L1, .5, .02); tik('siatka światła', len(W['swiatlo'][1]))

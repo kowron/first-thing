@@ -20,7 +20,7 @@ def bazowe():
         C = [Q[n][2] for n in ANG]; C = [C[0]*[-1, 1, 1]+[LU, 0, 0]]+C; C.append(2*C[-1]-C[-2])
         for i, n in enumerate(ANG):
             v, t, ko, a_ = Q[n]; m = C[i]-C[i+2]; m = m-a_*(m@a_); m /= np.linalg.norm(m); b = np.cross(a_, m); b *= np.sign(b@(ko-np.array([M, -150, ko[2]]))); R_ = np.stack([m, b, a_]); x = (v-ko)@R_.T; h0 = x[:, 2].max()-KOR[l][n]; o = ko+a_*h0; x[:, 2] -= h0
-            sr = x[(x[:, 2] > 2) & (x[:, 2] < 6)]; d = np.r_[(sr.max(0)+sr.min(0))[:2]/2, 0]; x -= d; o = o+d@R_; Z[l+n] = dict(v=x, t=t, o=o, R=R_)
+            sr = x[(x[:, 2] > 2) & (x[:, 2] < 6)]; d = np.r_[(sr.max(0)+sr.min(0))[:2]/2, 0]; x -= d; o = o+d@R_+a_*dict(di1=1.2, di2=1.1, dc=.5, gi1=.6, gi2=.5).get(l+n, 0); Z[l+n] = dict(v=x, t=t, o=o, R=R_)
         # trzecie trzonowce: kształt drugiego, mniejszy, za drugim w łuku
         q = Z[l+'m2']; x = q['v'].copy(); h = x[:, 2]; sk = (.86, .95, .9) if l == 'g' else (.92, .95, .92); x = x*sk; x[:, 2] = np.where(x[:, 2] < 0, x[:, 2]*(.80 if l == 'g' else .92), x[:, 2]); g = np.clip(-x[:, 2]/9, 0, 1); x[:, 0] = x[:, 0]*(1-.42*g)-g*2.2; x[:, 1] *= 1-.35*g
         w2 = np.ptp(q['v'][(q['v'][:, 2] > 2)], 0)[0]; w3 = np.ptp(x[x[:, 2] > 2], 0)[0]; pr = Z[l+'m1']['o']-q['o']; kier = -pr/np.linalg.norm(pr); kier = kier+np.array([-.10 if l == 'g' else .10, 0, -.16 if l == 'g' else .20]); kier /= np.linalg.norm(kier); R3 = q['R'].copy()

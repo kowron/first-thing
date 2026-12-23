@@ -5,3 +5,4 @@
 - Więzadła wątroby (sierpowate, obłe, wieńcowe, trójkątne, wątrobno-nerkowe i -przeponowe) ma region watroba; krezkę jelita cienkiego – zoladek; krezki poprzecznicy, esicy, krezeczkę, przyczepki, granicę na odbytnicy – grube. Nie powtarzam ich.
 - Struktury kobiece (więzadło szerokie, krezki macicy/jajowodu/jajnika, zagłębienia, więzadło wieszadłowe) – postać jest męska, w `gdzie` propozycja modelu pomocniczego „schemat”.
 - 12:42 UTC RYSOWNIK start (brak STOP_NOWYCH). Czytam narzędzia.
+- 12:47 UTC plan: wspólna siatka wokseli jamy brzusznej (pok_src/ot_baza.py → cache/ot/baza.pkl; siatki innych regionów odkodowane z paczek: node cache/ot_dekod.mjs) → płachty (mapy wysokości), torba, przestrzenie, zachyłki, miednica, schematy; składa pok_src/otrzewna.py.

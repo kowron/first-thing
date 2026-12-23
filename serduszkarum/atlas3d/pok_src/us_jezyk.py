@@ -25,7 +25,7 @@ def dodaj(E):
     brz = np.array([zJ.rzut((M+40, y, zc(y)), (-1, 0, 0))[0] for y in np.arange(-166, -113, 2.)]); R.linia('p-brzeg-boczny-jezyka', 'LP', zJ.linia(np.vstack([[[M, -169.8, 1455]], brz]), 1., .4), .6, l=LU, lt=1, p=3, widok=[60, 18], sc=dict(mm=75, ukryj=E['U_GORA']+E['U_DOL']))
     bg = Pl['bg']; q = np.vstack([(bg*[-1, 1, 1]+[LU, 0, 0])[:0:-1], bg]); R.linia('p-bruzda-graniczna', 'S', zJ.linia(q, .8, .3), .6, lt=1, p=3, **G_); R.linia('p-bruzda-posrodkowa-jezyka', 'S', zJ.linia(Pl['bpo'], 1., .3), .55, lt=1, p=3, **G_); os_ = Pl['oslepy']; no = zJ.naj([os_])[2][0]; R.punkt('p-otwor-slepy', 'S', os_, n=[0, .35, .94], r=2.1, p=3, lt=1, widok=[0, 66], sc=dict(mm=40, ukryj=E['U_GORA'], pokaz=['us-naglosnia']))
     # ——— brodawki i mieszki (naturalna wielkość)
-    rng = np.random.default_rng(7); Fi = []; Co = []; Gz = []; Ok = []; Ms = []; oko = Pl['oko']; oko = np.vstack([oko, oko[1:]*[-1, 1, 1]+[LU, 0, 0]]); do = cKDTree(oko); SB = dict(widok=[0, 55], sc=dict(mm=34, ukryj=E['U_GORA'], pokaz=['us-naglosnia']))
+    rng = np.random.default_rng(7); Fi = []; Co = []; Gz = []; Ok = []; Wk = []; Ms = []; oko = Pl['oko']; oko = np.vstack([oko, oko[1:]*[-1, 1, 1]+[LU, 0, 0]]); do = cKDTree(oko); SB = dict(widok=[0, 55], sc=dict(mm=34, ukryj=E['U_GORA'], pokaz=['us-naglosnia']))
     def pkt(y, x): q = zJ.rzut((M+x, y, 1485), (0, 0, -1)); return (q[0], zJ.naj([q[0]])[2][0]) if len(q) else None
     n = 0; YB = np.arange(-168, -118, 1.32)
     for j, y in enumerate(YB):
@@ -40,11 +40,12 @@ def dodaj(E):
             else: Fi.append(stozek(p, nn, .27, wl, 3, [rng.uniform(-.1, .1), .22, 0]))
     print('nitkowate', len(Fi), 'stożkowate', len(Co), 'grzybowate', len(Gz))
     for p in oko:
-        nn = zJ.naj([p])[2][0]; p = p+nn*.1; Ok.append(bryla_obr(p, nn, [(1., -.5), (1.1, .25), (1.5, .55), (1.35, 1.)], 11)); Ok.append(bryla_obr(p, nn, [(1.95, -.2), (2.05, .5), (2.5, .5), (2.75, -.2)], 13)[0:2])
+        nn = zJ.naj([p])[2][0]; p = p+nn*.1; Ok.append(bryla_obr(p, nn, [(1., -.5), (1.1, .25), (1.5, .55), (1.35, 1.)], 11)); Wk.append(bryla_obr(p, nn, [(1.95, -.2), (2.05, .5), (2.5, .5), (2.75, -.2)], 13)[0:2])
     # wał kolisty bez pokrywy (pierścień)
-    for i in range(1, len(Ok), 2): v, t = Ok[i]; Ok[i] = (v[:-2], t[(t < len(v)-2).all(1)])
+    Wk = [(v[:-2], t[(t < len(v)-2).all(1)]) for v, t in Wk]
     kw = dict(p=4, cel=GOT_, bl=.01)
     B('p-brodawki-nitkowate', 'S', polacz(*Fi), 'plat1', p2=1, **kw, **SB); B('p-brodawki-stozkowate', 'S', polacz(*Co), 'zebina', p2=1, **kw, **SB); B('p-brodawki-grzybowate', 'S', polacz(*Gz), 'miazga', p2=1, **kw, widok=[0, 40], sc=dict(mm=40, ukryj=E['U_GORA']+['p-zeby', 'zeby'])); B('p-brodawki-okolone', 'S', polacz(*Ok), 'warga', p2=1, **kw, widok=[0, 66], sc=dict(mm=38, ukryj=E['U_GORA'], pokaz=['us-naglosnia']))
+    B('p-wal-kolisty', 'S', polacz(*Wk), 'jezyk', p2=1, **kw, widok=[0, 58], sc=dict(mm=30, ukryj=E['U_GORA'], pokaz=['us-naglosnia', 'p-brodawki-okolone']))
     lis = []
     for k in range(6): y = -128.4+k*1.55; a = zJ.rzut((M+40, y, 1457.6-k*.25), (-1, 0, 0))[0]; b = zJ.rzut((M+40, y+.35, 1449.6-k*.3), (-1, 0, 0))[0]; q = zJ.linia([a, (a+b)/2, b], .8, .25); lis.append(tasma(q, zJ.naj(q)[2], [.5, .95, .95, .5], [.5, 1.5, 1.5, .5], 6))
     B('p-brodawki-lisciaste', 'LP', polacz(*lis), 'warga', p2=1, p=3, cel=240, bl=.05, widok=[72, 14], sc=dict(mm=42, ukryj=E['U_GORA']+E['U_DOL']+E['U_BOK'], pokaz=['p-luk-jezykowo-podniebienny']))
@@ -55,7 +56,7 @@ def dodaj(E):
             if not len(q): continue
             p = q[0]; nn = zJ.naj([p])[2][0]
             if float(s_(p[None])[0]) < float(gr_(p[None])[0])+3 or abs(x) > 15: continue
-            r = rng.uniform(.95, 1.95); Ms.append(bryla_obr(p, nn, [(r, -.25), (r*.86, r*.3), (r*.36, r*.46)], 6))
+            r = rng.uniform(.95, 1.95); f_ = rng.uniform(0, 1); c_, s1 = np.cos(f_), np.sin(f_); mv, mt = bryla_obr(np.zeros(3), nn, [(r, -.25), (r*.84, r*.28), (r*.34, r*.42)], 7); ax_ = nn/np.linalg.norm(nn); mv = mv*c_+np.cross(ax_, mv)*s1+np.outer(mv@ax_, ax_)*(1-c_); Ms.append((mv*[rng.uniform(.9, 1.12), 1, rng.uniform(.9, 1.1)]+p, mt[mt.max(1) < len(mv)-1]))
     B('p-mieszki-jezykowe', 'S', polacz(*Ms), 'dziaslo', p2=1, p=3, cel=GOT_, bl=.01, widok=[180, 34], sc=dict(mm=48, ukryj=E['U_GORA']+E['U_TYL'], pokaz=['us-naglosnia']))
     ob('p-migdalek-jezykowy', J, lambda v: gr_(v)+2.2-s_(v), lambda v: np.abs(v[:, 0]-M)-15, lambda v: 1437-v[:, 2], lambda v: -.02-(gorna(v)[:, 1]*.9+gorna(v)[:, 2]*.45), cel=300, d=.45, widok=[180, 34], sc=dict(mm=55, ukryj=E['U_GORA']+E['U_TYL'], pokaz=['us-naglosnia', 'p-mieszki-jezykowe']))
     # ——— gruczoły języka: grudki pod powierzchnią
@@ -77,7 +78,7 @@ def dodaj(E):
     GEN = plat_miesnia([(0, x_([(2.2, -160.6, 1434.6), (2.4, -160.8, 1432.6), (2.2, -160.6, 1430.6)])), (.45, x_([(2.8, -160.5, 1447), (3.4, -151.5, 1449.6), (3.6, -143, 1447), (3.6, -139.5, 1440.5), (3.4, -141, 1434.4), (3., -143, 1431.4)])), (1, x_([(2.6, -165.4, 1454.6), (3.4, -153, 1460.6), (3.8, -138, 1462.4), (4., -124.4, 1456.6), (3.8, -117.4, 1445), (3.2, -122.6, 1432.6)]))], 5.4, n=30, m=30, kraw=.35, kon=.4, sc=(.10, .02), seed=21)
     B('p-m-brodkowo-jezykowy', 'LP', GEN, 'miesien', p2=1, p=3, cel=700, bl=.25, widok=[78, 8], sc=MZ)
     HYO = plat_miesnia([(0, x_([(16.6, -99.5, 1438.4), (15.8, -107, 1436.4), (13.4, -116, 1435), (9., -124, 1433.6)])), (.5, x_([(17., -108.5, 1447.6), (17.2, -117, 1447.6), (15.4, -127, 1446.6), (11.8, -138, 1444.6)])), (1, x_([(16., -118, 1457.6), (17., -127, 1459), (16.4, -138, 1458.4), (13.4, -152, 1455.4)]))], 2.6, n=26, m=26, sc=(.04, .04), seed=22); B('p-m-gnykowo-jezykowy', 'LP', HYO, 'miesien', p2=1, p=3, cel=420, bl=.25, widok=[80, 0], sc=MZ)
-    a, b = tnij(HYO[0], HYO[1], lambda v: v[:, 2]-1446.6+.32*(v[:, 1]+110), lambda v: v[:, 1]+116); a = odsun(a, b, .35); B('p-trojkat-pirogowa', 'LP', (a, b), 'obszar', p2=1, lt=1, p=3, cel=200, bl=.15, widok=[100, 0], sc=dict(MZ, mm=60))
+    a, b = tnij(HYO[0], HYO[1], lambda v: v[:, 2]-1448+.45*(v[:, 1]+110), lambda v: -121-v[:, 1]); a = odsun(a, b, .35); B('p-trojkat-pirogowa', 'LP', (a, b), 'obszar', p2=1, lt=1, p=3, cel=200, bl=.15, widok=[100, 0], sc=dict(MZ, mm=60))
     st = [(38.6, -87.6, 1480.6), (30, -99.5, 1468.6), (22.8, -110.5, 1460.6), (19.2, -121, 1456.8), (18.6, -134, 1456.6), (15.4, -149, 1456), (8.6, -162.5, 1455.4), (1.4, -167.6, 1455)]; sr = [1.4, 2., 2.6, 3.2, 3.4, 3., 2., .8]; P_ = krzywa([(M+a, b, c) for a, b, c in st], 1.5); up = np.array([0, 0, 1.]); T0 = np.linspace(0, 1, len(P_)); w0 = np.interp(T0, np.linspace(0, 1, 8), sr)[:, None]*up; STY = plat_miesnia([(i/(len(P_)-1), np.array([P_[i]-w0[i], P_[i], P_[i]+w0[i]])) for i in range(0, len(P_), 3)]+([(1, np.array([P_[-1]-w0[-1], P_[-1], P_[-1]+w0[-1]]))] if (len(P_)-1) % 3 else []), 2.4, n=14, m=54, kraw=.3, kon=.3, sc=(.06, .02), seed=23)
     md = krzywa([(M+a, b, c) for a, b, c in ((21.6, -112.4, 1459.8), (16.6, -118.4, 1456.2), (12, -124.6, 1453.6), (7.4, -130.6, 1452.4))], 1.); STM = plat_miesnia([(i/(len(md)-1), np.array([md[i]-up*q, md[i], md[i]+up*q])) for i, q in zip((0, len(md)//2, len(md)-1), (1.6, 1.9, 1.2))], 1.7, n=10, m=18, sc=(.0, .06), seed=24)
     polw = lambda *Q: (np.concatenate([q[0] for q in Q]), np.concatenate([q[1]+o for q, o in zip(Q, np.r_[0, np.cumsum([len(q[0]) for q in Q])[:-1]])]), np.concatenate([q[2] for q in Q]), Q[0][3], Q[0][4]); B('p-m-rylcowo-jezykowy', 'LP', polw(STY, STM), 'miesien', p2=1, p=3, cel=480, bl=.25, widok=[88, 6], sc=dict(MZ, mm=115))
@@ -105,7 +106,7 @@ def dodaj(E):
             x = x+w*.9; q = [z for z in zs if sekc(y+.95, x, z) < -1.9 and z > 1441]
             if len(q) < 14: continue
             P = np.array([(M+x+.5*np.sin((z-q[0])/(q[-1]-q[0])*np.pi)*.8, y+.95, z) for z in np.linspace(q[0], q[-1], 7)]); PI_.append(tasma(P, (0, 1, 0), [.55, 1., 1., .55], [.55, .95, .95, .55], 5))
-    B('p-m-poprzeczny-jezyka', 'LP', polacz(*PO), 'plat1', p2=1, p=3, cel=900, bl=.1, widok=[8, 8], sc=WEW); B('p-m-pionowy-jezyka', 'LP', polacz(*PI_), 'plat2', p2=1, p=3, cel=560, bl=.1, widok=[8, 8], sc=WEW); print('włókna: poprzeczne', len(PO), 'pionowe', len(PI_))
+    B('p-m-poprzeczny-jezyka', 'S', E['oba'](polacz(*PO)), 'plat1', p2=1, p=3, cel=1800, bl=.1, widok=[8, 8], sc=WEW); B('p-m-pionowy-jezyka', 'S', E['oba'](polacz(*PI_)), 'plat2', p2=1, p=3, cel=1100, bl=.1, widok=[8, 8], sc=WEW); print('włókna: poprzeczne', len(PO), 'pionowe', len(PI_))
     bj = krzywa([(M+a, b, c) for a, b, c in ((7.6, -158, 1450.8), (8.8, -148, 1450.8), (9.2, -138, 1450.4), (8.8, -127, 1450))], 1.2); R.linia('p-bruzda-jezykowa-boczna', 'LP', bj, .8, l=LU, lt=1, p=3, widok=[74, 14], sc=dict(MZ, szklo=MZ['szklo']+['p-m-gnykowo-jezykowy']))
     # ——— język uniesiony: zgięcie przodu ku górze wokół osi poprzecznej (tylko do sceny dna jamy ustnej)
     def zgnij(v):

@@ -307,8 +307,21 @@
 "en":"Orbicularis oris muscle",
 "typ":"miesien",
 "s":"35",
-"i":"Podłoże obu warg, okrąża szparę ustną. Na granicy części pośredniej i skórnej uwypukla się haczykowato. Przebijają go nieliczne włókna proste (mm. recti), biegnące od skóry do tkanki podśluzowej; ich napięcie wypukla czerwień warg.",
+"i":"Podłoże obu warg, okrąża szparę ustną. Na granicy części pośredniej i skórnej uwypukla się haczykowato. Przebijają go promieniste włókna mięśni prostych wargi. Zaciska wargi i zamyka szparę ustną na początku łykania.",
 "nr":12
+},
+{
+"id":"p-mm-proste-wargi",
+"n":"mięśnie proste wargi",
+"la":"mm. recti",
+"en":"~Rectus fibres of lip",
+"typ":"miesien",
+"s":"35",
+"i":"Nieliczne drobne włókna ułożone promieniście. Biegną od skóry przez mięsień okrężny ust do tkanki podśluzowej blisko czerwieni. Ich napięcie wypukla czerwień warg.",
+"nr":14,
+"x":[
+"p-m-okrezny-ust"
+]
 },
 {
 "id":"p-gruczoly-wargowe",
@@ -930,10 +943,20 @@
 "la":"papillae vallatae",
 "typ":"brodawka",
 "s":"107–108",
-"i":"Największe i najmniej liczne: 7–12, ok. 3 mm szerokości i 1 mm wysokości. Stoją w jednym szeregu tuż przed bruzdą graniczną, równolegle do jej ramion. Każdą otacza wał błony śluzowej oddzielony kolistym rowkiem. Są głównym narządem smaku; na dnie rowka uchodzą gruczoły surowicze, które go wypłukują.",
+"i":"Największe i najmniej liczne: 7–12, ok. 3 mm szerokości i 1 mm wysokości. Stoją w jednym szeregu tuż przed bruzdą graniczną, równolegle do jej ramion. Są głównym narządem smaku, a odbierają go w ścianach otaczającego je rowka.",
 "nr":4,
 "x":[
 "p-bruzda-graniczna"
+],
+"c":[
+{
+"id":"p-wal-kolisty",
+"n":"wał i rowek brodawki okolonej",
+"en":"~Wall and trench of vallate papilla",
+"typ":"fald",
+"s":"107–108",
+"i":"Kolisty wał błony śluzowej wokół każdej brodawki okolonej, oddzielony od niej rowkiem. Do rowka wnikają płyny i soki z żutego pokarmu. Na jego dnie uchodzą gruczoły surowicze (Ebnera), które go wypłukują."
+}
 ],
 "en":"Vallate papillae"
 },
@@ -1297,6 +1320,24 @@
 "i":"3–4 pary poprzecznych, nieco ku przodowi wypukłych listewek błony śluzowej w przedniej części podniebienia, po obu stronach szwu. Pomagają rozcierać pokarm. W późniejszym wieku prawie zanikają.",
 "nr":5,
 "en":"Transverse palatine folds"
+},
+{
+"id":"p-pole-tarcia",
+"n":"pole ciśnienia i tarcia",
+"en":"~Pressure and friction field of palate",
+"typ":"obszar",
+"s":"120",
+"i":"Przednia część podniebienia twardego, o którą wierzchołek języka rozciera pokarm. Sprzyjają temu poprzeczne listewki błony śluzowej.",
+"nr":6
+},
+{
+"id":"p-pole-slizgowe",
+"n":"pole ślizgowe",
+"en":"~Gliding field of palate",
+"typ":"obszar",
+"s":"120",
+"i":"Zaczyna się w tylnej części podniebienia twardego i przedłuża na miękkie. Błona śluzowa leży tu na grubej warstwie gruczołów, jest podatniejsza i śliska, więc kęs łatwo zsuwa się ku gardłu.",
+"nr":7
 }
 ],
 "en":"Hard palate"
@@ -1432,6 +1473,15 @@
 "i":"Trójkątny, płaski i cienki. Od dołu łódkowatego i tylnego brzegu skrzydła wielkiego kości klinowej oraz przednio-bocznej ściany trąbki słuchowej biegnie w dół. Jego ścięgno owija się dokoła haczyka skrzydłowego jak na bloczku, skręca przyśrodkowo i przechodzi w rozcięgno podniebienne. Dźwiga i napina podniebienie; jest najważniejszym rozwieraczem trąbki.",
 "nr":1,
 "c":[
+{
+"id":"p-haczyk-skrzydlowy",
+"n":"haczyk skrzydłowy",
+"la":"hamulus pterygoideus",
+"en":"Pterygoid hamulus",
+"typ":"punkt",
+"s":"129–130",
+"i":"Haczykowaty koniec blaszki przyśrodkowej wyrostka skrzydłowatego kości klinowej. Działa jak bloczek: ścięgno naprężacza podniebienia owija się dokoła niego i skręca przyśrodkowo. Przyczepiają się do niego także rozcięgno podniebienne, szew skrzydłowo-żuchwowy i zwieracz gardła górny."
+},
 {
 "id":"p-torebka-naprezacza",
 "n":"torebka maziowa naprężacza",
@@ -1710,7 +1760,7 @@
 "la":"pars laryngea pharyngis",
 "typ":"czesc",
 "s":"135, 142–143",
-"i":"Dolne piętro gardła, za krtanią, do poziomu chrząstki pierścieniowatej (C6), gdzie przechodzi w przełyk. W przedniej ścianie leży wejście do krtani, a po jego bokach zachyłki gruszkowate. U dołu ściana przednia i tylna przylegają do siebie. Pod błoną śluzową leżą tu sploty żylne.",
+"i":"Dolne piętro gardła, za krtanią, do poziomu chrząstki pierścieniowatej (C6), gdzie przechodzi w przełyk. W przedniej ścianie leży wejście do krtani, a po jego bokach zachyłki gruszkowate. U dołu ściana przednia i tylna przylegają do siebie.",
 "nr":3,
 "c":[
 {
@@ -1732,6 +1782,14 @@
 "s":"142",
 "i":"Boczne ograniczenie wejścia do krtani, od brzegu bocznego nagłośni do wierzchołka chrząstki nalewkowatej. Oddziela wejście do krtani od zachyłka gruszkowatego.",
 "nr":2
+},
+{
+"id":"p-fald-miedzynalewkowy",
+"n":"fałd między chrząstkami nalewkowatymi",
+"en":"~Interarytenoid fold",
+"typ":"fald",
+"s":"142",
+"i":"Fałd błony śluzowej rozpięty między obiema chrząstkami nalewkowatymi; zamyka wejście do krtani od tyłu. W t. IV to samo miejsce nazywa się wcięciem międzynalewkowym."
 },
 {
 "id":"p-fald-gardlowo-naglosniowy",
@@ -1763,6 +1821,15 @@
 }
 ],
 "en":"Piriform recess"
+},
+{
+"id":"p-sploty-zylne-gardla",
+"n":"sploty żylne części krtaniowej",
+"en":"~Venous plexuses of laryngopharynx",
+"typ":"naczynie",
+"s":"143",
+"i":"Leżą pod błoną śluzową przedniej i tylnej ściany części krtaniowej i mogą ją uwypuklać. Przy sondowaniu łatwo je uszkodzić, co powoduje krwawienie.",
+"nr":5
 }
 ],
 "en":"Laryngopharynx"
@@ -1844,6 +1911,16 @@
 "s":"143–144",
 "i":"Od guzka gardłowego kości potylicznej łukiem wypukłym ku przodowi po jej części podstawnej, przez dolną powierzchnię piramidy kości skroniowej prawie do kanału tętnicy szyjnej, stąd do przodu wzdłuż trąbki słuchowej do nasady blaszki przyśrodkowej wyrostka skrzydłowatego.",
 "nr":2
+},
+{
+"id":"p-guzek-gardlowy",
+"n":"guzek gardłowy",
+"la":"tuberculum pharyngeum",
+"en":"Pharyngeal tubercle",
+"typ":"punkt",
+"s":"143, 145",
+"i":"Mała wyniosłość na części podstawnej kości potylicznej. Zaczyna się na nim linia przyczepu gardła i przyczepia się do niego szew gardła.",
+"nr":4
 },
 {
 "id":"p-powiez-sprezysta",
@@ -2073,6 +2150,18 @@
 }
 ],
 "en":"~Pharyngeal elevators"
+},
+{
+"id":"p-bukiet-riolana",
+"n":"bukiet Riolana",
+"en":"~Riolan bouquet",
+"typ":"miesien",
+"s":"114; 150",
+"i":"Trzy mięśnie rozchodzące się od wyrostka rylcowatego: rylcowo-językowy (najbardziej z przodu), rylcowo-gnykowy i rylcowo-gardłowy (najgłębiej). Biegną ku dołowi, do przodu i przyśrodkowo, między tętnicą szyjną zewnętrzną a wewnętrzną.",
+"x":[
+"p-m-rylcowo-jezykowy",
+"p-m-rylcowo-gardlowy"
+]
 },
 {
 "id":"p-szew-gardla",
