@@ -18,10 +18,10 @@ def widok(n): n = np.asarray(n, float)/np.linalg.norm(n); return [round(float(np
 # ——— zęby ———
 BL_ = {}
 for k in ST:
-    m = k[1]; cg, ck = dict(i=(320, 170), c=(340, 200), p=(410, 230), m=(580, 400))[m]; b = D[k]['R'][1]; bm = b if m in 'ic' else b+D[k]['R'][0]*.25
+    m = k[1]; cg, ck = dict(i=(320, 170), c=(340, 200), p=(400, 210), m=(560, 340))[m]; b = D[k]['R'][1]; bm = b if m in 'ic' else b+D[k]['R'][0]*.25
     for x, bar, cel in (('k', 'szkliwo', cg), ('r', 'zab', ck)): v, t = D[k][x]; R.bryla(ID[k]+('-korona' if x == 'k' else '-korzen'), 'LP', v, t, bar, w=ID[k], cel=cel if (k, x) != ('gi1', 'k') else 480, bl=.25, l=LU, p=2, lt=0, widok=widok(bm), sc=dict(mm=46))
 for k in MLE:
-    m = k[2]; cg, ck = dict(i=(150, 80), c=(170, 90), d=(270, 180))[m]
+    m = k[2]; cg, ck = dict(i=(140, 64), c=(156, 72), d=(250, 150))[m]
     for x, bar, cel in (('k', 'mleczny', cg), ('r', 'mleczny-korzen', ck)): v, t = D[k][x]; D2.bryla(ID[k]+('-korona' if x == 'k' else '-korzen'), 'LP', v, t, bar, w=ID[k], cel=cel, bl=.12, l=LU, p=3, lt=1, widok=widok(D[k]['R'][1]), sc=dict(mm=46, ukryj=SAMO, pokaz=OB(MLE)))
 R.scena('p-zeby', widok=[24, 4], mm=84, ukryj=USTA+DROB); R.scena('p-zb-uzebienie-stale', widok=[24, 4], mm=84, ukryj=USTA+DROB); R.scena('p-zb-uzebienie-mleczne', widok=[24, 6], mm=70, ukryj=SAMO+['p-zb-guzek-boczny'])
 for i, w, mm in (('p-zb-siekacze', [0, 4], 50), ('p-zb-kly', [30, 4], 62), ('p-zb-przedtrzonowe', [60, 4], 64), ('p-zb-trzonowe', [78, 2], 66)): R.scena(i, widok=w, mm=mm, ukryj=USTA+DROB)
@@ -40,7 +40,7 @@ def L_(id_, S_, bar='obszar', cel=200, st='L', bl=.12, **k):
     if 'sc' in k: k['sc'] = zPokaz(k['sc'])
     v, t = polacz_(*[s for s in S_ if len(s[1])]); D2.bryla(id_, st, v, t, bar, w=k.pop('w', None), cel=cel, bl=bl, lt=1, p=3, l=LU, **k)
 KOTW = set()
-def kotwica(id_, p, n=(1, 0, 0), st='S', r=.22, **k):
+def kotwica(id_, p, n=(1, 0, 0), st='S', r=.07, **k):
     """maleńki punkt, na którym staje podpis pozycji (bez niego silnik wybiera przypadkowy wierzchołek bryły)"""
     KOTW.add(id_); R.P[1].punkt(id_, st, p, n=n, r=r, p=3, **k)
 def upr_(v, t, cel, bl=.12): r = uprosc([(np.asarray(v, 'f8'), np.asarray(t, 'i8'), cel, bl, .5)])[0]; return zgrzej(np.asarray(r[0], 'f8'), np.asarray(r[1], 'i8'), 1e-4)
@@ -75,7 +75,12 @@ R.P[1].linia, R.P[1].punkt = _z(_li), _z(_pu); E2 = R.P[1]
 for k in ('gi1', 'gi2'):
     op = D[k]['op']; v = lok(D[k], gest(k)[0]); P = [v[np.argmax(v[:, 2]-9*np.maximum(abs(v[:, 0]-op['cm']-u*op['MD'])-.35, 0))] for u in np.linspace(-.72, .72, 9)]; P = np.array(P); P[:, 1] = gf1(P[:, 1], 1.5, mode='nearest'); P[:, 2] = gf1(P[:, 2], .6, mode='nearest')+.1; D2_ = swiat(D[k], P); E2.linia('p-zb-krawedz-sieczna', 'LP', rowno(krzywa(D2_, .5), .5), .28, l=LU, p=3, widok=[14, 8], sc=dict(mm=46, ukryj=USTA))
 oi = D['gi1']['op']; wi = widok(D['gi1']['R'][1])
-L_('p-zb-zabki-sieczne', [lat('gi1', 'k', lambda m, b, h, op, c=c: np.abs(Q(m, op)-c)-.115-.05*np.clip(h/op['hk']-.5, 0, .5), lambda m, b, h, op: .1-W_(b, op)+.9*np.clip(h/op['hk']-.8, 0, 1), lambda m, b, h, op: .40*op['hk']-h) for c in (-.4255, 0, .4255)], cel=330, bl=.06, widok=[8, 6], sc=dict(mm=20, ukryj=USTA+DOL))
+# siekacz przyśrodkowy świeżo wyrznięty: trzy ząbki na brzegu siecznym i trzy listewki na powierzchni wargowej wyrzeźbione w koronie (łagodnie przewyższone)
+_g1 = gest('gi1'); _v, _t = zagesc(*_g1, .42)[:2]; q_ = lok(D['gi1'], _v); qm = Q(q_[:, 0], oi); hh_ = q_[:, 2]/oi['hk']; zew_ = np.clip((W_(q_[:, 1], oi)-.05)*3, 0, 1)
+rz_ = np.max([np.exp(-np.abs((qm-c)/.19)**2.4) for c in (-.4255, 0, .4255)], 0); q_[:, 1] += .42*(rz_-.25)*zew_*np.clip((hh_-.32)/.3, 0, 1)*np.clip((1.0-hh_)*6+.5, 0, 1); q_[:, 2] += 1.15*(rz_-.55)*np.clip((hh_-.80)/.17, 0, 1); ZABKI = (swiat(D['gi1'], q_), _t)
+s_z = dict(mm=20, ukryj=USTA+DOL, pokaz=['zb-zabki-model']+[x for x in OB([k for k in ST if k[0] == 'g']) if x != ID['gi1']+'-korona']); KM['gi1', 'k'] = ZABKI
+D2.bryla('zb-zabki-model', 'LP', *ZABKI, 'szkliwo', w='p-zb-zabki-sieczne', cel=640, bl=.02, lt=1, p=3, l=LU, widok=[8, 6], sc=s_z)
+L_('p-zb-zabki-sieczne', [lat('gi1', 'k', lambda m, b, h, op, c=c: np.abs(Q(m, op)-c)-.135*np.clip((h/op['hk']-.42)/.3, 0, 1)**.5, lambda m, b, h, op: .1-W_(b, op)+.9*np.clip(h/op['hk']-.8, 0, 1), lambda m, b, h, op: .44*op['hk']-h) for c in (-.4255, 0, .4255)], cel=260, bl=.03, widok=[8, 6], sc=s_z); KM['gi1', 'k'] = _g1
 os2 = D['gi2']['op']['os']; wj = widok(-D['gi2']['R'][1]); L_('p-zb-otwor-slepy-siekacza', [lat('gi2', 'k', lambda m, b, h, op: np.sqrt(((m-os2[0])/.75)**2+((h-os2[2])/.62)**2)-1, FP['wew'], d=.2)], bar='plat3', cel=90, bl=.03, st='LP', widok=[wj[0], min(wj[1], -34)], sc=dict(mm=24, ukryj=USTA+DOL))
 # kły
 for k in ('gc', 'dc'): op = D[k]['op']; mm0, _, hh0 = op['wz']; L_('p-zb-wierzcholek-kla', [lat(k, 'k', lambda m, b, h, op: op['hk']-2.3-h+.10*(m-op['wz'][0])**2)], cel=90, st='LP', widok=[34, 2], sc=dict(mm=34, ukryj=USTA), ob='p-zb-wierzcholek-'+k)
@@ -150,14 +155,15 @@ for j, n in enumerate(NZ):
 SZ = []
 for l in 'gd':
     for a, b in zip(NZ[:-1], NZ[1:]):
-        za, zb = D[l+a], D[l+b]; hk = min(za['op']['hk'], zb['op']['hk']); P = [(swiat(za, [za['op']['cm']-za['op']['MD'], za['op']['cb']+za['op']['BL']*.12, u*hk])+swiat(zb, [zb['op']['cm']+zb['op']['MD'], zb['op']['cb']+zb['op']['BL']*.12, u*hk]))/2 for u in (.36, .55, .75, .93)]; E2.linia('p-zb-szczeliny-miedzyzebowe', 'LP', np.array(P), .17, l=LU, p=3, widok=[26, 2], sc=dict(mm=48, ukryj=USTA, pokaz=OB(ST)))
+        za, zb = D[l+a], D[l+b]; hk = min(za['op']['hk'], zb['op']['hk']); P = [(swiat(za, [za['op']['cm']-za['op']['MD'], za['op']['cb']+za['op']['BL']*.12, u*hk])+swiat(zb, [zb['op']['cm']+zb['op']['MD'], zb['op']['cb']+zb['op']['BL']*.12, u*hk]))/2 for u in (.36, .55, .75, .93)]; E2.linia('p-zb-szczeliny-miedzyzebowe', 'LP', np.array(P), .11, l=LU, p=3, widok=[26, 2], sc=dict(mm=48, ukryj=[x for x in USTA if 'dziaslo' not in x], pokaz=[ID[k]+'-korona' for k in ST]+['p-dziaslo-gorne', 'p-dziaslo-dolne']))
 # płaszczyzna żucia: pas przez powierzchnie żucia zębów dolnych, opadający ku językowi (s. 73; w modelu 3–8°, narysowane 9°)
 from scipy.spatial import cKDTree
 PL_ = []
 for k in ('dp1', 'dp2', 'dm1', 'dm2', 'dm3'): op = D[k]['op']; G_ = np.array([swiat(D[k], g) for g in op['G']]); wz_ = np.array([g[1] > op['cb'] for g in op['G']]); B_, J_ = G_[wz_].mean(0), G_[~wz_].mean(0); r_ = (B_-J_)*[1, 1, 0]; PL_.append(((B_+J_)/2, r_/np.linalg.norm(r_)))
 KP = np.array([q[0] for q in PL_]); KP = np.concatenate([[KP[0]*1.6-KP[1]*.6], KP, [KP[-1]*1.6-KP[-2]*.6]]); RP = np.array([PL_[0][1]]+[q[1] for q in PL_]+[PL_[-1][1]]); KR_ = rowno(krzywa(KP, 1.), 2.2); uu_ = np.linspace(0, 1, len(KR_)); RR_ = np.stack([np.interp(uu_, np.linspace(0, 1, len(RP)), RP[:, j]) for j in range(3)], 1); RR_ /= np.linalg.norm(RR_, axis=1)[:, None]
 V, T = plachta([[tuple(p_+r_*u+np.array([0, 0, .9+np.tan(np.radians(9))*u])) for p_, r_ in zip(KR_, RR_)] for u in (-10, -5, 0, 5)], .5, 2.2); D2.bryla('p-zb-plaszczyzna-zucia', 'LP', V, T, 'przewod', cel=240, bl=.05, lt=1, p=3, l=LU, widok=[8, 16], sc=dict(mm=78, ukryj=USTA+GOR+['p-sl-podjezykowa'], pokaz=OB([k for k in ST if k[0] == 'd'])+['p-zb-plaszczyzna-zucia']))
-R.scena('p-zb-zwarcie', widok=[62, 2], mm=70, ukryj=USTA+['p-zb-zwarcie-nozycowate', 'p-zb-zwarcie-obcegowate', 'p-zb-zwarcie-dachowkowate', 'p-zb-plaszczyzna-zucia', 'p-zb-zgryz', 'p-zb-antagonista-glowny', 'p-zb-antagonista-wtorny'], pokaz=OB(ST))
+KOR = [ID[k]+'-korona' for k in ST]; DZIA = ['p-dziaslo-gorne', 'p-dziaslo-dolne']; BEZDZ = [x for x in USTA if x not in DZIA]
+R.scena('p-zb-zwarcie', widok=[62, 2], mm=70, ukryj=BEZDZ+['p-zb-szczeliny-miedzyzebowe', 'p-zb-zwarcie-nozycowate', 'p-zb-zwarcie-obcegowate', 'p-zb-zwarcie-dachowkowate', 'p-zb-plaszczyzna-zucia', 'p-zb-zgryz', 'p-zb-antagonista-glowny', 'p-zb-antagonista-wtorny'], pokaz=KOR+DZIA)
 # zgryz: miejsca, w których zęby dolne trą o górne; antagoniści kła górnego (s. 73): kieł dolny – główny, pierwszy przedtrzonowy dolny – wtórny
 GKR = cKDTree(np.concatenate([D[k]['k'][0] for k in ST if k[0] == 'g' and k[1] in 'pm'])); L_('p-zb-zgryz', [lat(k, 'k', lambda m, b, h, op, k=k: GKR.query(swiat(D[k], np.stack([m, b, h], 1)))[0]-1.15, lambda m, b, h, op: .5*op['hk']-h) for k in ST if k[0] == 'd' and k[1] in 'pm'], cel=520, bl=.08, widok=[34, 58], sc=dict(mm=52, ukryj=USTA+GOR, pokaz=OB([k for k in ST if k[0] == 'd'])))
 for i, k, bar in (('glowny', 'dc', 'plat1'), ('wtorny', 'dp1', 'plat4')): L_('p-zb-antagonista-'+i, [lat(k, 'k', lambda m, b, h, op: -h-99)], bar=bar, cel=240, widok=widok(D['gc']['R'][1]+D['gp1']['R'][1]), sc=dict(mm=36, ukryj=USTA, pokaz=OB(ST)))
@@ -185,19 +191,27 @@ def ostre(m, cel, bl=.05, os_=0, x0=None):
     v, t = m; x0 = v[:, os_].max() if x0 is None else x0; r = uprosc([(np.asarray(v, 'f8'), np.asarray(t, 'i8'), cel, bl, .5)])[0]; v, t = zgrzej(np.asarray(r[0], 'f8'), np.asarray(r[1], 'i8'), 1e-4); pl = (v[t][:, :, os_] > x0-.02).all(1)
     if not pl.any() or pl.all(): return v, t
     a, b = zwarta(v, t[pl]), zwarta(v, t[~pl]); return polacz_(b, a)
+def gladka(v, t, n):
+    '''wygładzenie bryły bez kurczenia (Taubin)'''
+    import trimesh; q = trimesh.Trimesh(*zgrzej(v, t, 1e-3), process=False); trimesh.smoothing.filter_taubin(q, lamb=.5, nu=.5, iterations=n); return np.asarray(q.vertices), np.asarray(q.faces)
 # ——— model zęba w zębodole (przekrój) ———
-m = PR['model']; ZM = m['_']['z']; X0 = float(ZM['o'][0]); MOD = ['zb-m-'+x for x in ('szkliwo', 'zebina', 'kostniwo', 'miazga', 'kosc', 'ozebna', 'dziaslo')]; bez = lambda *x: [q for q in MOD if q[5:] not in x]; SM = lambda mm=34, w=(84, 8), **k: dict(widok=list(w), sc=dict(mm=mm, ukryj=SAMO, pokaz=k.get('pokaz', MOD)))
+m = PR['model']; ZM = m['_']['z']; X0 = float(ZM['o'][0]); MOD = ['zb-m-'+x for x in ('szkliwo', 'zebina', 'kostniwo', 'miazga', 'kosc', 'ozebna', 'dziaslo', 'plomba')]; bez = lambda *x: [q for q in MOD if q[5:] not in x]; SM = lambda mm=34, w=(84, 8), **k: dict(widok=list(w), sc=dict(mm=mm, ukryj=SAMO, pokaz=k.get('pokaz', MOD)))
 for n, bar, i, cel in (('szkliwo', 'szkliwo', 'p-zb-szkliwo', 900), ('zebina', 'zebina', 'p-zb-zebina', 900), ('kostniwo', 'cement', 'p-zb-kostniwo', 720), ('miazga', 'miazga', 'p-zb-miazga', 580), ('ozebna', 'dziaslo', 'p-zb-ozebna', 560), ('kosc', 'droga', 'p-zb-budowa-zeba', 480), ('dziaslo', 'warga', None, 520)):
-    v, t = ostre(m[n], cel) if n != 'miazga' else tnij(*m[n], lambda P: X0-1.1-P[:, 0]); D2.bryla('zb-m-'+n, 'S', v, t, bar, w=i, tlo=0 if i else 1, cel=cel if n == 'miazga' else 10**7, bl=.05 if n == 'miazga' else .003, lt=1, p=3, **SM())
+    if n == 'miazga':      # miazga tylko w zębie środkowym, wygładzona; komory zębów sąsiednich (ucięte brzegiem modelu) wypełnia zębina
+        v, t = tnij(*m[n], lambda P: X0-1.1-P[:, 0], lambda P: np.abs(ZM['o'][1]-P[:, 1]+.1)-6.2); z_ = v[:, 2]-ZM['o'][2]; v = v.copy(); v[:, 2] = np.where(z_ > 1., ZM['o'][2]+1.+(z_-1.)*.42, v[:, 2]); v, t = gladka(v, t, 24)      # rogi miazgi krótkie i zaokrąglone
+        import trimesh; pl_ = lambda y0, y1, z0, z1: (lambda q: (np.asarray(q.vertices)*[.28, y1-y0, z1-z0]+[X0-.16, ZM['o'][1]+(y0+y1)/2, ZM['o'][2]+(z0+z1)/2], np.asarray(q.faces)))(trimesh.creation.box())
+        PLOMBA = polacz_(pl_(9.3, 12.78, -3.6, .9), pl_(-3.4, 4.2, 1.7, 5.1)); D2.bryla('zb-m-plomba', 'S', *PLOMBA, 'zebina', w='p-zb-zebina', cel=10**7, bl=.001, lt=1, p=3, **SM())
+    else: v, t = ostre(m[n], cel)
+    D2.bryla('zb-m-'+n, 'S', v, t, bar, w=i, tlo=0 if i else 1, cel=700 if n == 'miazga' else 10**7, bl=.02 if n == 'miazga' else .003, lt=1, p=3, **(dict(sw=1) if n == 'szkliwo' else {}), **SM())
 # wybrana warstwa świeci: łatka na płaskiej ścianie przekroju, podpis w środku warstwy zęba środkowego
 def plaska(m_): v, t = np.asarray(m_[0], 'f8'), np.asarray(m_[1], 'i8'); q = (v[t][:, :, 0] > v[:, 0].max()-.02).all(1); return zwarta(v, t[q])
 PLA = {n: plaska(m[n]) for n in ('szkliwo', 'zebina', 'kostniwo', 'ozebna', 'kosc')}; GES = {n: zagesc(*PLA[n], .25)[0] for n in PLA}; YO = float(ZM['o'][1]); ZO = float(ZM['o'][2])
 def srodek(n, *war):
     """punkt warstwy n najdalszy od pozostałych warstw; war: warunki (y, z względem zęba środkowego; + = ku przodowi)"""
     p_ = GES[n]; q = np.stack([YO-p_[:, 1], p_[:, 2]-ZO], 1); u = np.logical_and.reduce([w(q[:, 0], q[:, 1]) for w in war]) if war else np.ones(len(p_), bool); p_ = p_[u]; inne = cKDTree(np.concatenate([GES[k] for k in GES if k != n]+[np.asarray(m['miazga'][0])])[:, 1:]); return p_[inne.query(p_[:, 1:])[0].argmax()]+[.12, 0, 0]
-for n, i, bar, cel, war in (('szkliwo', 'p-zb-szkliwo', 'plat4', 330, (lambda y, z: abs(y) < 4, lambda y, z: z > 4)), ('zebina', 'p-zb-zebina', 'obszar', 330, (lambda y, z: (y > 1) & (y < 5), lambda y, z: (z < -2) & (z > -8))), ('kostniwo', 'p-zb-kostniwo', 'plat3', 380, (lambda y, z: abs(y) < 5, lambda y, z: (z < -7) & (z > -11))), ('ozebna', 'p-zb-ozebna', 'obszar', 380, (lambda y, z: (y < 0) & (y > -6.5), lambda y, z: (z < -4) & (z > -9)))):
+for n, i, bar, cel, war in (('zebina', 'p-zb-zebina', 'obszar', 330, (lambda y, z: (y > 1) & (y < 5), lambda y, z: (z < -2) & (z > -8))), ('kostniwo', 'p-zb-kostniwo', 'plat3', 380, (lambda y, z: abs(y) < 5, lambda y, z: (z < -7) & (z > -11))), ('ozebna', 'p-zb-ozebna', 'obszar', 380, (lambda y, z: (y < 0) & (y > -6.5), lambda y, z: (z < -4) & (z > -9)))):
     v, t = upr_(*PLA[n], cel, .015); D2.bryla('zb-w-'+n, 'S', v+[.07 if n != 'kostniwo' else .09, 0, 0], t, bar, w=i, cel=10**7, bl=.003, lt=1, p=3); kotwica(i, srodek(n, *war))
-kotwica('p-zb-budowa-zeba', srodek('zebina', lambda y, z: (y < -1) & (y > -5), lambda y, z: (z < 2) & (z > -6)))
+kotwica('p-zb-szkliwo', srodek('szkliwo', lambda y, z: abs(y) < 4, lambda y, z: z > 4)); kotwica('p-zb-budowa-zeba', srodek('zebina', lambda y, z: (y < -1) & (y > -5), lambda y, z: (z < 2) & (z > -6)))
 for i, n, cel, bar in (('p-zb-korona', 'korona', 300, 'plat1'), ('p-zb-szyjka', 'szyjka', 170, 'obszar'), ('p-zb-korzen', 'korzen', 320, 'plat4'), ('p-zb-wierzcholek-korzenia', 'wierzcholek', 110, 'obszar')): D2.bryla(i, 'S', *ostre(m[n], cel, .08), bar, cel=10**7, bl=.003, lt=1, p=3, **SM())
 pw = Pw(*m['miazga']); v, t = m['jama']; hm = lambda P: P[:, 2]-ZM['o'][2]; mm_ = lambda P: ZM['o'][1]-P[:, 1]
 sr1 = lambda P: np.abs(mm_(P)+.1)-6.2          # tylko ząb środkowy
@@ -206,7 +220,7 @@ v, t = m['miazga']; Rg = m['_']['rog']; L_('p-zb-uchylki-komory', [(lambda a: (o
 kan = m['_']['kan']
 for K in kan: q = np.array([X0+.55, *K[-3][1:]]); E2.punkt('p-zb-otwor-szczytowy', 'S', q, n=[1, 0, 0], r=.42, p=3, **SM(24))
 for K, dv in zip(kan, (1, -1)):       # tętniczka i żyła w kanale i komorze
-    for kol, o_ in (('t', -.12), ('z', .14)): q = rowno(krzywa(np.concatenate([K[::-6], [K[0]+[0, dv*.4, 2.2]], [K[0]+[0, dv*.9, 4.0]]]), .4), .4); q = np.concatenate([[K[-1]+[0, o_, -2.2]], q]); q[:, 1] += o_; q[:, 0] = X0+.50; E2.linia('p-zb-miazga', 'S', q, .10, kol, p=3)
+    for kol, o_ in (('t', -.12), ('z', .14)): q = rowno(krzywa(np.concatenate([K[::-6], [K[0]+[0, dv*.4, 2.2]], [K[0]+[0, dv*.9, 4.0]]]), .4), .4); q = np.concatenate([[K[-1]+[0, o_, -2.2]], q]); q[:, 1] += o_; q[:, 0] = X0+.50; q = q[q[:, 2] > float(np.asarray(m['kosc'][0])[:, 2].min())+.4]; E2.linia('p-zb-miazga', 'S', q, .10, kol, p=3)
 # włókna na przekroju: kontury korzenia (f = 0) i ściany zębodołu
 z = np.load(T3+'/cache/pok_zb_modelsdf.npz'); f, u, x0, hh = z['f'], z['u'], z['x0'], float(z['h']); ib = int(round((-.08-x0[1])/hh)); f2, u2, nr = gf(f[:, ib], .8), u[:, ib], z['nr'][:, ib]; gr_ = np.stack(np.gradient(f2, hh), -1); from scipy.ndimage import map_coordinates as mc; pr_ = lambda F, P: mc(np.asarray(F, 'f8'), ((np.asarray(P)-[x0[0], x0[2]])/hh).T, order=1, mode='nearest'); ko = lambda P: np.array([X0+.07+0*P[:, 0], ZM['o'][1]-P[:, 0], ZM['o'][2]+P[:, 1]]).T
 def pasma(L, r=.075, n=3): S_ = [tasma(rowno(np.array(q), max(.2, np.linalg.norm(np.diff(np.array(q), axis=0), axis=1).sum()/n)), [1, 0, 0], r*2, r*1.4, 4) for q in L]; return polacz_(*S_)

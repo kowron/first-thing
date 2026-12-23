@@ -183,6 +183,7 @@
      "i": "Cienka, gładka cewka odchodząca od jelita ślepego: zwężona jego część, przekształcona w narząd z obfitą tkanką limfatyczną. Średnio 8–9 cm (jak czwarty palec), gruby na ok. 0,5 cm. Otrzewna pokrywa go całego. Do jego początku prowadzą wszystkie trzy taśmy jelita ślepego – tak szuka się go w czasie operacji.",
      "nacz": {
       "t": [
+       "t-krezkowa-gorna",
        "t-wyrostka-robaczkowego",
        "t-kretniczo-okreznicza"
       ],
@@ -1262,7 +1263,6 @@
           "t": [
            "t-odbytnicza-dolna",
            "t-odbytnicza-srodkowa",
-           "t-kroczowa",
            "t-sromowa-wewnetrzna"
           ],
           "z": [

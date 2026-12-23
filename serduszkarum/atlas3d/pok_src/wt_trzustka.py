@@ -25,7 +25,7 @@ def licz_trz(druk=print):
     K = [];
     for j in rng.permutation(len(v)):
         if all(np.linalg.norm(v[j]-v[a]) > 5.2 for a in K): K.append(j)
-    d2 = np.sort(cKDTree(v[K]).query(v, k=2)[0], 1); v = v-N*(np.exp(-((d2[:, 1]-d2[:, 0])/1.1)**2)*.5)[:, None]; N = normalne(v, t); x, y, z = v.T; B['p-trzustka'] = dict(v=v, t=t, i='p-trzustka', bar='trzustka', tr=3100, p=1, lt=0, widok=[-6, 8], bl=.3); gl = lambda f, n=4: gladkie(f, t, n)
+    d2 = np.sort(cKDTree(v[K]).query(v, k=2)[0], 1); v = v-N*(np.exp(-((d2[:, 1]-d2[:, 0])/1.3)**2)*.2)[:, None]; N = normalne(v, t); x, y, z = v.T; B['p-trzustka'] = dict(v=v, t=t, i='p-trzustka', bar='trzustka', tr=3100, p=1, lt=0, widok=[-6, 8], bl=.3); gl = lambda f, n=4: gladkie(f, t, n)
     def latka(i, f, bar='obszar', o=.55, tr=380, n=5, okr=.12, wys=60, **k):
         f = bez_wysp(gl(f, n), t, wys); a, b = przytnij(v, t, f)
         if len(b) < 10: druk('PUSTA', i); return f
@@ -70,6 +70,7 @@ def licz_trz(druk=print):
     for q in ([(-33, -124.8, 1042.4), (-34, -129, 1048), (-35, -132, 1053)], [(-38, -122.4, 1043.6), (-40, -127, 1040), (-40, -131, 1036)], [(-28, -128.6, 1040.8), (-24, -132, 1031), (-17, -132.5, 1024), (-9, -133, 1021)]): m = np.argmin(np.linalg.norm(P1-q[0], axis=1)); q[0] = tuple(P1[m]); l1 = dl(P1); rura('p-t-przewod-dodatkowy', q, [.5, .42, .3], krok=2.4, od=[n1, round(float(l1[m]/l1[-1]), 4)], cz=cz, p=3); cz += 1
     a, b = tnij(P0, E[n0]['r'], 1.4/Lc[-1], 6./Lc[-1]); a = rowno(a, 1.); q = np.interp(np.linspace(0, 1, len(a)), np.linspace(0, 1, len(b)), b); T1 = np.gradient(a, axis=0); k = []
     for c, kk, r_ in zip(a, T1, q): kk = kk/np.linalg.norm(kk); xx = np.cross(kk, [.2, .9, .3]); xx /= np.linalg.norm(xx); yy = np.cross(kk, xx); f = np.linspace(0, 2*np.pi, 15)[:-1]; w = np.linspace(0, 2*np.pi, 6)[:-1]; e = np.cos(f)[:, None]*xx+np.sin(f)[:, None]*yy; V = c+(r_+.5+.42*np.cos(w))[None, :, None]*e[:, None]+(.45*np.sin(w))[None, :, None]*kk; I = np.arange(70).reshape(14, 5); aa, bb, cc, dd = I, np.roll(I, -1, 0), np.roll(np.roll(I, -1, 0), -1, 1), np.roll(I, -1, 1); k.append((V.reshape(-1, 3), np.concatenate([np.c_[aa.ravel(), bb.ravel(), cc.ravel()], np.c_[aa.ravel(), cc.ravel(), dd.ravel()]])))
+    E.append(dict(i='p-t-bruzda-tetnicy', P=rowno(RT, 2.4)+np.array([0, .5, .25]), r=np.full(len(rowno(RT, 2.4)), 1.7), kol='t', od=False, cz=0, p=3, lt=1, widok=[176, 30]))      # sama tętnica leży w swojej bruździe
     B['p-t-zwieracz'] = dict(zip('vt', lacz(k)), i='p-t-zwieracz', bar='miesien', tr=None, p=4, lt=0, widok=[-14, -6])
     # ——— model miąższu: przewodzik ze wstawkami, pęcherzyki wydzielnicze i wysepka (powiększenie)
     C0 = np.array([30., -118, 1059]); pe, dr = [], []; pien = krzywa([C0+(-15, 0, -9), C0+(-7, -.5, -4.5), C0+(0, 0, -1.5), C0+(6, .5, 1)], 1.2); dr.append((pien, [1.35, 1.2, .95])); r1 = np.random.default_rng(12); cen = []

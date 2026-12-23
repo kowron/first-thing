@@ -19,5 +19,7 @@ z("P.dymek?.('Zastawka puszcza", "P.dymek?.(w.dymek || 'Zastawka puszcza", '2a')
 z("g.sw.glowny ? '' : g.sw.m.podpis || ''", "g.sw.glowny ? g.sw.podpis?.(g.s) || '' : g.sw.m.podpis || ''", '3')
 # (5) świat może poprosić o krótki dymek: S.dymek = 'tekst'
 z("function krok(dt) { S.t += dt;", "function krok(dt) { S.t += dt; if (S.dymek) { P.dymek?.(S.dymek); S.dymek = null }", '5')
+# (6) kamera: świat, który nie jest rurą ani salą (sieć zatok), sam rozstrzyga ostatnie słowo ściany: ru.trzymaj({s,x,y}) → czy ruszone
+z("if (r.sala && wR.s < r.sP - 2) { const lo_ =", "if (r.trzymaj) ruszone = r.trzymaj(wR); else if (r.sala && wR.s < r.sP - 2) { const lo_ =", '6a'); z("if (r.sala && g.s < r.sP) { /* w sali krawędź", "if (r.sala && !r.trzymaj && g.s < r.sP) { /* w sali krawędź", '6b')
 # (4) skok z mapy i postaw() nie mogą zakładać długiej rury (światy mikro mają L od 60 jednostek)
 open(D+'watroba_gra.js', 'w').write(s)

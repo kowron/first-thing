@@ -262,7 +262,7 @@ def reszta(E, rng):
     vP, tP = E['G']['p-rozwor-przelykowy-pierscien', 'S']['v'], E['G']['p-rozwor-przelykowy-pierscien', 'S']['t']; TP = cKDTree(vP); pmP = []
     for a_ in np.linspace(0, 2*np.pi, 9)[:-1]:
         z_ = min(1172., vP[TP.query(punkt_na(CPg, sz(1158), a_, 5.)[0])[1]][2]+13); kon = vP[TP.query(punkt_na(CPg, sz(z_-13), a_, 6.)[0])[1]]; pmP.append(pas(sz(z_), a_, kon, (3.4, 2.4)))
-    B2('p-m-przeponowo-przelykowy', *polacz(*pmP), 'miesien', cel=360, bl=.2, lt=1, p=3, widok=[14, 24], sc=dict(mm=80, pokaz=['p-przelyk', 'p-rozwor-przelykowy-pierscien']))
+    B2('p-m-przeponowo-przelykowy', *polacz(*pmP), 'miesien', cel=360, bl=.2, sw=1, lt=1, p=3, widok=[14, 24], sc=dict(mm=80, pokaz=['p-przelyk', 'p-rozwor-przelykowy-pierscien']))
     # zachyłek śródpiersiowo-kręgosłupowy: fałd prawej opłucnej między przełykiem a kręgosłupem (s. 165)
     KRP = np.concatenate([zagesc(*zgrzej(*x, 1e-3), 2.)[0] for (k_, s_), x in pcz('podstawa').items() if k_.startswith(('kreg-th', 'krazki'))]); KRP = KRP[(KRP[:, 2] > 1140) & (KRP[:, 2] < 1260) & (KRP[:, 1] < -45)]; Tk2 = cKDTree(KRP[:, [0, 2]]*[1, .6]); yk = lambda x_, z_: KRP[Tk2.query_ball_point([x_, z_*.6], 4.), 1].min()-.8; ZR = []
     for z_ in np.linspace(1168, 1236, 18):

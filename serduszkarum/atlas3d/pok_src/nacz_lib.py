@@ -125,3 +125,6 @@ class Uklad:
                 if not e['z0'] and e.get(k) is not None: x[k] = e[k]
             W.append(x)
         return W
+# krezki, sieci, więzadła i okolice: naczynia biegną w nich do sąsiedniego narządu, więc jego ściana też się liczy (nacz_ciecie.py, nacz_miara.py)
+DODAJ = {'p-krezka-okreznicy-poprzecznej': 'p-okreznica-poprzeczna', 'p-krezka-okreznicy-esowatej': 'p-okreznica-esowata', 'p-krezka-jelita': 'p-jelito-czcze p-jelito-krete', 'p-siec-wieksza': 'p-zoladek', 'p-siec-mniejsza': 'p-zoladek', 'p-okolica-podjezykowa': 'p-jezyk p-sl-podjezykowa', 'p-zwieracz-odbytu-zewnetrzny': 'p-odbytnica', 'p-wyrostek-tetnica': 'p-wyrostek-robaczkowy', 'p-przelyk-sploty-zylne': 'p-przelyk p-zoladek', 'p-sploty-odbytnicze': 'p-odbytnica',
+          'p-wiezadlo-zoladkowo-okreznicze': 'p-zoladek p-siec-wieksza', 'p-wiezadlo-przeponowo-zoladkowe': 'p-zoladek', 'p-wiezadlo-zoladkowo-sledzionowe': 'p-zoladek p-sledziona', 'p-wiezadlo-przeponowo-sledzionowe': 'p-sledziona p-trzustka', 'p-wiezadlo-watrobno-dwunastnicze': 'p-watroba', 'p-zeby': 'p-dziasla', 'p-jama-ustna': 'p-wargi p-policzki p-dziasla p-jezyk p-podniebienie'}

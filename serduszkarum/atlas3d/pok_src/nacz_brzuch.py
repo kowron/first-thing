@@ -157,8 +157,8 @@ def slot(P, r, ro, ul):
     P = gladz(krzywa(P, 2.8), .8)
     if wolny_slot: e = wolny_slot.pop(0); e['ro'], e['ul'] = ro, ul; e['zm'] |= {'od', 'os', 'i'}; e['i'] = JP; e['P'] = P; e['R'] = np.linspace(r[0], r[1], len(P)); return e
     return T.dodaj(JP, P, r, ro, ul=ul, k=2.8)
-for e, st, b, c, ui, tj, RR, dd in PROSTE:
-    u = T.ulam(e, st); st = T.pkt(e, u); sr = st*.5+b*.5+ui*min(4, dd*.16)+A(0, -min(3., dd*.08), 0); W = slot(np.vstack([st, sr, b, RR[0]]), (.44, .34), e, u); j = T.ulam(W, b); slot(np.vstack([T.pkt(W, j), RR[1]]), (.38, .33), W, j)
+for n_p, (e, st, b, c, ui, tj, RR, dd) in enumerate(PROSTE):                                # co czwarta tętniczka od razu, reszta dopiero w zbliżeniu (pole blisko)
+    u = T.ulam(e, st); st = T.pkt(e, u); sr = st*.5+b*.5+ui*min(4, dd*.16)+A(0, -min(3., dd*.08), 0); W = slot(np.vstack([st, sr, b, RR[0]]), (.44, .34), e, u); j = T.ulam(W, b); W['blisko'] = n_p % 4 != 0; slot(np.vstack([T.pkt(W, j), RR[1]]), (.38, .33), W, j)
 print('tętniczki proste', len(PROSTE), 'pętli bez dojścia', len(range(5, len(os_)-4, 6))-len(PROSTE), 'zostało dawnych', len(wolny_slot), 'promień jelita', round(RJ, 1))
 J = 'z-jelita-czczego-i-kretego'; pr = [e for e in Z.L(J) if e.get('p') == 4 and not Z.dzieci(e) and e['R'][0] < .6]; prs = {id(e) for e in pr}; AR = [e for e in Z.L(J) if id(e) not in prs and e.get('p', 0) >= 3 and e['R'][0] < 1.]; zr = [e for e in Z.L(J) if id(e) not in prs]+[Z.w('z-krezkowa-gorna')]
 for X in NOWE_L: W = arkady(Z, J, *X, zr, (1., .7), 3.2, sl=2.2, przes=A(1.2, -1.2, 1.2)); AR += W; zr += W
@@ -168,8 +168,8 @@ for n, (e0, st0, b, c, ui, tj, RR, dd0) in enumerate(PROSTE):
     s_ = tj*1.3; dd, m = kd.query(st0+s_); 
     if dd > 14: continue
     e = AR[czyj[m]]; u = Z.ulam(e, wie[m]); st = Z.pkt(e, u); P = np.vstack([st, st*.5+(b+s_)*.5+ui*min(4, dd0*.16)+A(0, -min(3., dd0*.08)-.4, 0), b+s_+ui*.4, RR[n % 2]+s_]); P = gladz(krzywa(P, 2.8), .8)
-    if sl_z: x = sl_z.pop(0); x['ro'], x['ul'] = e, u; x['zm'] |= {'od', 'os'}; x['P'] = P; x['R'] = np.linspace(.62, .5, len(P))
-    else: Z.dodaj(J, P, (.62, .5), e, ul=u, k=2.8)
+    if sl_z: x = sl_z.pop(0); x['blisko'] = n % 4 != 0; x['ro'], x['ul'] = e, u; x['zm'] |= {'od', 'os'}; x['P'] = P; x['R'] = np.linspace(.62, .5, len(P))
+    else: Z.dodaj(J, P, (.62, .5), e, ul=u, k=2.8, blisko=n % 4 != 0)
 for U, S_ in ((T, wolny_slot), (Z, sl_z)):                                               # reszta dawnych końcówek: krótkie kikuty w krezce zamiast gałązek do nieistniejących pętli
     for e in S_: e['P'] = e['P'][:3]; e['R'] = e['R'][:3]; e['zm'].add('os')
     print('nieużyte', U.u, len(S_))

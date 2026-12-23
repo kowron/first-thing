@@ -11,7 +11,7 @@ const TYPY = `q.k=vec3(1.,.66,.50); q.j=vec3(.46,.20,.56); q.z=vec3(1.,.90,.70);
 export function materialZolci(o = {}) {
   return materialSciany({ ...o, kafel: 'dolki', skala: .345, sila: .26, dziury: true, zmienne: { tKom: { value: kafle.komorki() }, uBrz: { value: V(1, .7, .5) }, uKaf: { value: 18 }, uDal: { value: new THREE.Vector4(1, .6, .4, 0) }, uKon: { value: new THREE.Vector2(1e6, 1e6) }, uPor: { value: 0 }, ...(o.zmienne || {}) }, funkcje: GLSL_KOM(TYPY) + 'uniform float uPor;', tresc: `
  float zl=vMix.a, ln=vMix.r*14., wid=smoothstep(2.4,4.6,exp2(8.6-ln)); // im mniej komórek na obwodzie, tym są większe
- float gz=mix(1.,smoothstep(.10,.55,t.b),smoothstep(13.,3.,odl)*(1.-wid)*(1.-zl*.6)*.8); vec3 zlo=vec3(.96,.62,.10); alb*=.84+.30*r.r; alb=mix(alb*vec3(.80,.48,.42),alb*1.06,gz); alb=mix(alb,alb*vec3(1.05,1.02,.92),smoothstep(.45,.75,r2.g)*.35); alb=mix(alb,alb*vec3(.98,.55,.50),r2.b*.38*(1.-zl)*(1.-wid)); mokro*=1.05; prze*=.9; Nw=normalize(mix(Nw,normalize(vN),.88));
+ float gz=mix(1.,smoothstep(.10,.55,t.b),smoothstep(13.,3.,odl)*(1.-wid)*(1.-zl*.6)*.8); vec3 zlo=vec3(.96,.62,.10); alb*=.84+.30*r.r; alb=mix(alb*vec3(.80,.48,.42),alb*1.06,gz); alb=mix(alb,alb*vec3(1.05,1.02,.92),smoothstep(.45,.75,r2.g)*.35); alb=mix(alb,alb*vec3(.98,.55,.50),r2.b*.38*(1.-zl)*(1.-wid)); mokro*=1.05; prze*=.9; { vec3 n0=normalize(vN); float gz0=smoothstep(.60,.15,abs(dot(V,n0))); Nw=normalize(mix(Nw,n0,.88)); N=normalize(mix(N,n0,.25+.65*gz0)); mokro*=1.-.45*gz0; }
  // drobna mozaika nabłonka już z daleka
  { float ln2=max(ln,5.2); float j=floor(ln2-3.32), n0=10.*exp2(j), f=smoothstep(.55,.95,fract(ln2-3.32)); vec3 a1=alb,N1=N,W1=Nw; float o1=ao,m1=mokro,p1=prze,s1=0.; float ws=smoothstep(8.4,6.0,ln2);
   if(ws>.01){ float sk=n0*1.8/uObw; komorki(vUv.xy*sk,vUv.z,-999.,V,T,B,N1,W1,a1,o1,m1,p1,s1); if(f>.01&&f<.99){ vec3 a2=alb,N2=N,W2=Nw; float o2=ao,m2=mokro,p2=prze,s2=0.; komorki(vUv.xy*sk*2.,vUv.z,-999.,V,T,B,N2,W2,a2,o2,m2,p2,s2); a1=mix(a1,a2,f); N1=normalize(mix(N1,N2,f)); W1=normalize(mix(W1,W2,f)); o1=mix(o1,o2,f); m1=mix(m1,m2,f); p1=mix(p1,p2,f); s1=mix(s1,s2,f); }
@@ -48,4 +48,4 @@ export const GLSL_HEP = `vec4 hep3(sampler2D t, vec3 p, out vec3 c, out float id
 /** wypukłość komórki przewodu: n komórek na obwodzie (wielokrotność 10), su = droga w wysokościach maskotki */
 export const komN = (su, th, n) => komorka(su / OBW * n / 10, (th / TAU + .5) * n / 10).h;
 /** ciag.js buduje daleko tylko w stronę rosnącego s; tu główna droga prowadzi pod prąd, więc budujemy tak samo daleko w obie strony */
-export const dwustronny = sw => { if (sw.dwu) return sw; const d = sw.dobuduj; sw.dwu = true; sw.dobuduj = (s, ms, p = 40, t = 40, k = 1) => d(s, ms, max(p, t, 26), max(p, t, 26), k); return sw };
+export const dwustronny = sw => { if (sw.dwu) return sw; const d = sw.dobuduj; sw.dwu = true; sw.dobuduj = (s, ms, p = 40, t = 40, k = 1) => d(s, ms, max(p, t, 42), max(p, t, 42), k); return sw };

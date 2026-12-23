@@ -1,6 +1,6 @@
 // Kanalik żółciowy (1 jednostka = 0,1 µm): wąska szczelina między dwoma hepatocytami, bez własnej ściany. Na podłodze i sklepieniu biegną szwy obwódek zamykających, z boków sterczą krótkie mikrokosmki, a pompy błonowe wydzielają zielonozłotą żółć. Niżej kanalik otwiera się do kanalika Heringa: pojawiają się pierwsze cholangiocyty.
 import * as THREE from 'three'; import { V, barwa, materialSciany, GLSL_KRATA, kafle, kule, cl, gl, lerp, TAU, ziarno, szum, mieszaj, kr, niesione, materialZolci, ileKom, komN, MIARA, OBW } from './watroba-tkanka.js'; import { materialPalcow, LOD_KOSMKOW, LOD_KOSMKOW_TEL } from './jelito-tkanka.js'; import { C as CZ } from './przewod-zolciowy.js'; const { sin, cos, min, max, abs, exp, sqrt, PI, pow, hypot, floor, log2 } = Math;
-export const LK = 170, LH = 380; const C = { a: barwa('#f2a07e'), b: barwa('#ee9686'), cien: barwa('#8a4438'), zi: barwa('#cfd05a') }, N1 = { uMgla: '#cfb25e', uGlow: '#b8a868', uGest: .042, uNieboG: '#fbf0c4', uNieboD: '#7a5034', uKolKlucz: '#fffad8', uKolLat: '#f6eea0', uWodaK: '#c8c03a' };
+export const LK = 170, LH = 380; const C = { a: barwa('#e48a64'), b: barwa('#d97868'), cien: barwa('#8a4438'), zi: barwa('#cfd05a') }, N1 = { uMgla: '#cfb25e', uGlow: '#b8a868', uGest: .042, uNieboG: '#f4dcb8', uNieboD: '#6e3c34', uKolKlucz: '#fff2dc', uKolLat: '#ffe2b4', uWodaK: '#c8c03a' };
 export const kanalik = {
   id: 'kanalik-zolciowy', n: 'Kanalik żółciowy', miara: () => MIARA, gest: .30, ln: 88, margines: .45, szew: 6, nastroj: N1,
   relief(s, th, w) { const sz = max(exp(-((kr(th) / .13) ** 2)), exp(-((kr(th, PI) / .13) ** 2))), k = w.k; return -k * .30 * sz * gl(1, 0, w.u * 0) + k * (.42 * szum(s / (k * 7), th * 4 / TAU, 4) + .16 * szum(s / (k * 2.4), th * 11 / TAU, 11)) },
@@ -19,9 +19,9 @@ export const kanalik = {
 };
 /** przejście w kanalik Heringa: hepatocyty ustępują cholangiocytom, światło szybko rośnie */
 export const hering = {
-  id: 'kanalik-heringa', n: 'Kanalik żółcionośny Heringa', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 9, nastroj: { uMgla: '#dfa868', uGlow: '#d0a878', uGest: .044, uNieboG: '#ffeccc', uNieboD: '#84403e', uKolKlucz: '#fff6dc', uKolLat: '#ffe8ae', uWodaK: '#d8b83a' },
-  relief(s, th, w) { const su = w.rura.miarka(s); return w.r * .17 * komN(su, th, 10) - w.r * .03 }, barwa(s, th, i, k, m, w) { mieszaj(k, CZ.bok, CZ.gora, cl(.5 - i.zag)); m[0] = ileKom(w.r, .1); m[2] = .7; m[3] = .6 * gl(2.2, .2, abs(kr(th))) }, material: o => materialZolci(o),
+  id: 'kanalik-heringa', n: 'Kanalik żółcionośny Heringa', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 9, nastroj: { uMgla: '#dfa868', uGlow: '#d0a878', uGest: .051, uNieboG: '#ffeccc', uNieboD: '#84403e', uKolKlucz: '#fff6dc', uKolLat: '#ffe8ae', uWodaK: '#d8b83a' },
+  relief(s, th, w) { const su = w.rura.miarka(s); return (w.r * .17 * komN(su, th, 10) - w.r * .03) * gl(20, 70, w.s1 - s) }, barwa(s, th, i, k, m, w) { mieszaj(k, CZ.bok, CZ.gora, cl(.5 - i.zag)); m[0] = ileKom(w.r, .1); m[2] = .7; m[3] = .6 * gl(2.2, .2, abs(kr(th))) }, material: o => materialZolci(o),
   karty: [{ karta: 'k-16-hering', u: .45, th: .75 }], wejscia: [], zapis: [], groza: [],
 };
-export const rKan = s => s < LK ? 4.7 + .5 * sin(s / 11) : lerp(4.7, 80, (s - LK) / LH); export const torKanalika = () => { const f = (a, b, n) => { const os = [], r = []; for (let i = 0; i <= n; i++) { const s = lerp(a, b, i / n), z = gl(LK + 60, LK - 10, s); os.push([11 * z * sin(s / 17) + 5 * z * sin(s / 7.3), 5 * z * sin(s / 13 + 1), -s]); r.push(rKan(s)) } return { os, r } }; return [f(0, LK, 85), f(LK, LK + LH, 120)] };
+export const rKan = s => s < LK ? 4.7 + .5 * sin(s / 11) : lerp(4.7, 80, (s - LK) / LH) * (1 + .10 * gl(LK + LH - 62, LK + LH - 32, s) - .13 * gl(LK + LH - 16, LK + LH - 1, s)); export const torKanalika = () => { const f = (a, b, n) => { const os = [], r = []; for (let i = 0; i <= n; i++) { const s = lerp(a, b, i / n), z = gl(LK + 60, LK - 10, s); os.push([11 * z * sin(s / 17) + 5 * z * sin(s / 7.3), 5 * z * sin(s / 13 + 1), -s]); r.push(rKan(s)) } return { os, r } }; return [f(0, LK, 85), f(LK, LK + LH, 120)] };
 export default kanalik;

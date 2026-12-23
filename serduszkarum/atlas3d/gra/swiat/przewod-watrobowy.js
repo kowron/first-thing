@@ -8,15 +8,15 @@ export const wspolny = {
   karty: [{ karta: 'k-16-drogi-zolciowe', u: .62, th: -.8 }], wejscia: [], zapis: [{ u: .3, th: 0, n: 'u wrót wątroby' }], groza: [],
 };
 export const wewnatrz = {
-  id: 'przewody-wewnatrz', n: 'Przewody żółciowe w wątrobie', miara: () => MIARA, gest: .42, ln: 68, margines: .45, szew: 1.2, nastroj: { ...nastrojZolci, uMgla: '#dc8854', uGlow: '#d49c68', uGest: .042, uNieboD: '#943c30' },
-  relief: (s, th, w) => faldyPodluzne(s, th, w, .06, 7) + wal(s, th, w, w.lewy) + (w.odnogi || []).reduce((a, o) => a + wal(s, th, w, o), 0), barwa: (s, th, i, k, m, w) => { sciana(s, th, i, k, m, w); const t = dolek(s, th, w, [w.lewy, ...(w.odnogi || [])]); mieszaj(k, k, C.dno, t * .55); m[1] *= 1 - .45 * t },
+  id: 'przewody-wewnatrz', n: 'Przewody żółciowe w wątrobie', miara: () => MIARA, gest: .42, ln: 68, margines: .45, szew: 1.2, nastroj: { ...nastrojZolci, uMgla: '#dc8854', uGlow: '#d49c68', uGest: .046, uNieboD: '#943c30' },
+  relief: (s, th, w) => faldyPodluzne(s, th, w, .06, 7) * gl(.01, .16, s - w.s0) + wal(s, th, w, w.lewy) + (w.odnogi || []).reduce((a, o) => a + wal(s, th, w, o), 0), barwa: (s, th, i, k, m, w) => { sciana(s, th, i, k, m, w); const t = dolek(s, th, w, [w.lewy, ...(w.odnogi || [])]); mieszaj(k, k, C.dno, t * .55); m[1] *= 1 - .45 * t },
   material: o => materialZolci(o), karty: [{ karta: 'k-16-przewody-lacza-sie', u: .72, th: .8 }, { karta: 'k-16-rak-watroby', u: .30, th: -.8 }], wejscia: [], zapis: [{ u: .55, th: 0, n: 'w głębi wątroby' }], groza: [],
 };
 /** jednostka = 1 µm: kanalik Heringa (5–6 komórek na obwodzie) → przewód międzypłacikowy → ujście do większych przewodów */
 export const przewodzik = {
-  id: 'przewodzik', n: 'Przewód żółciowy międzypłacikowy', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 2, nastroj: { uMgla: '#e6a26c', uGlow: '#d8a878', uGest: .044, uNieboG: '#ffe8cc', uNieboD: '#8c3c4a', uKolKlucz: '#fff4dc', uKolLat: '#ffe2ae', uWodaK: '#e8b02c' },
+  id: 'przewodzik', n: 'Przewód żółciowy międzypłacikowy', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 2, nastroj: { uMgla: '#e6a26c', uGlow: '#d8a878', uGest: .051, uNieboG: '#ffe8cc', uNieboD: '#8c3c4a', uKolKlucz: '#fff4dc', uKolLat: '#ffe2ae', uWodaK: '#e8b02c' },
   // komórki wypuklają się do światła – im ich mniej na obwodzie, tym wyraźniej (krata ta sama co w cieniowaniu)
-  relief: (s, th, w) => { const ln = Math.log2(max(10, TAU * w.r / 10)) - 3.32, j = Math.floor(ln), f = gl(.55, .95, ln - j), su = w.rura.miarka(s), A = q => komN(su, th, 10 * 2 ** q); const wy = q => TAU * w.r / (10 * 2 ** q) * .24 * gl(2.3, 1.2, q); return lerp(wy(j) * A(j), f ? wy(j + 1) * A(j + 1) : 0, f) + w.r * .03 * szum(s / (w.r * 1.7), th * 5 / TAU, 5) - w.r * .02 }, barwa: (s, th, i, k, m, w) => { const g = cl(.5 - i.zag); mieszaj(k, C.bok, C.gora, g); m[0] = ileKom(w.r, 1); m[2] = .7; m[3] = .6 * gl(2.2, .2, abs(kr(th))) },
+  relief: (s, th, w) => { const ln = Math.log2(max(10, TAU * w.r / 10)) - 3.32, j = Math.floor(ln), f = gl(.55, .95, ln - j), su = w.rura.miarka(s), A = q => komN(su, th, 10 * 2 ** q); const wy = q => TAU * w.r / (10 * 2 ** q) * .24 * gl(2.3, 1.2, q); return (lerp(wy(j) * A(j), f ? wy(j + 1) * A(j + 1) : 0, f) + w.r * .03 * szum(s / (w.r * 1.7), th * 5 / TAU, 5) - w.r * .02) * gl(1, 7, s - w.s0) * gl(4, 40, w.s1 - s) }, barwa: (s, th, i, k, m, w) => { const g = cl(.5 - i.zag); mieszaj(k, C.bok, C.gora, g); m[0] = ileKom(w.r, 1); m[2] = .7; m[3] = .6 * gl(2.2, .2, abs(kr(th))) },
   material: o => materialZolci(o), karty: [{ karta: 'k-16-miedzyplacikowe', u: .62, th: -.8 }, { karta: 'k-16-hering', u: .13, th: .8 }, { karta: 'k-16-komorki-macierzyste', u: .30, th: -.8 }], zapis: [{ u: .5, th: 0, n: 'w przewodziku' }], groza: [], wejscia: [],
 };
 export default wspolny;

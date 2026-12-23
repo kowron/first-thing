@@ -37,7 +37,8 @@
 .gra-tel>.gra-karta{left:calc(10px + var(--sl));top:calc(106px + var(--st))}
 .gra-pc>.gra-karta{right:18px;bottom:22px}
 .gra-tel.gra-szer>.gra-karta{top:calc(150px + var(--st))}
-.gra-tel.gra-niski>.gra-karta{left:auto;right:calc(126px + var(--sr));top:calc(6px + var(--st));width:min(310px,42%);max-height:calc(100% - 96px - var(--st) - var(--sb));overflow-y:auto;touch-action:pan-y;scrollbar-width:thin;padding:0 2px 2px}
+/* telefon w poziomie: karta obok mapy, pod nazwą miejsca – środek kadru (maskotka) i oba kciuki zostają wolne */
+.gra-tel.gra-niski>.gra-karta{left:calc(76px + var(--sl));right:auto;top:calc(38px + var(--st));width:min(292px,36%);max-height:calc(100% - 128px - var(--st) - var(--sb));overflow-y:auto;touch-action:pan-y;scrollbar-width:thin;padding:0 2px 2px}
 .gra-tel.gra-niski>.gra-karta h3{font-size:calc(15.5px * var(--lit))}.gra-tel.gra-niski>.gra-karta p{font-size:calc(13px * var(--lit));margin-top:4px;line-height:1.36}.gra-tel.gra-niski>.gra-karta .ob{font-size:calc(11.5px * var(--lit))}.gra-tel.gra-niski>.gra-karta>.zr{padding-top:6px;padding-bottom:11px}.gra-tel.gra-niski>.gra-karta>.cialo{padding-top:8px;padding-bottom:9px}.gra-tel.gra-niski>.gra-karta .gra-wi{margin-top:6px;padding-top:6px;padding-bottom:6px}
 .gra-niski>.gra-karta.w~.gra-wsk{display:none}
 .gra-pc.gra-niski>.gra-karta{width:min(320px,42%)}
@@ -154,3 +155,5 @@
 .gra.gra-obr{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);transform-origin:50% 50%;--sl:env(safe-area-inset-top,0px);--st:env(safe-area-inset-right,0px);--sr:env(safe-area-inset-bottom,0px);--sb:env(safe-area-inset-left,0px)}
 .gra-obroc{position:absolute;inset:0;z-index:60;display:grid;place-items:center;background:rgba(44,8,30,.88);transition:opacity .35s;touch-action:none}.gra-obroc.z{opacity:0;pointer-events:none}.gra-obroc>div{display:grid;justify-items:center;gap:6px;text-align:center;width:min(300px,80vmin)}.gra-obr .gra-obroc>div{transform:rotate(-90deg)}.gra-obroc svg{width:132px;height:132px}.gra-obroc b{font-size:20px}.gra-obroc span{opacity:.9;font-size:15px}.gra-obroc .tel{transform-origin:60px 60px;animation:graobroc 1.7s cubic-bezier(.5,0,.2,1) infinite}@keyframes graobroc{0%,18%{transform:none}62%,100%{transform:rotate(-90deg)}}
 @media(prefers-reduced-motion:reduce){.gra-obroc .tel{animation:none;transform:rotate(-90deg)}}
+.gra-tel.gra-niski>.gra-karta .gra-wi{min-height:38px;padding:6px 16px;margin-top:6px}.gra-tel.gra-niski>.gra-karta>.cialo{padding-bottom:7px}
+.gra.gra-tel.gra-niski .wyz-podp{left:auto;right:calc(12px + var(--sr));top:calc(64px + var(--st));max-width:min(300px,38%);transform:none}

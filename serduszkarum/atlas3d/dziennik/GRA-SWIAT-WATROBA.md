@@ -9,3 +9,4 @@
 - 16:38 Znaki na podłodze (płacik klasyczny, czynnościowy, gronko), skurcz pęcherzyka z dymkiem, pęknięcia siatki zrazika naprawione. Trwa dopieszczanie i sprawdziany.
 - 16:44 Strona próbna przeniesiona na scalony silnik gra/gra.js (kopia 16:44). STOP_NOWYCH pojawił się o 16:33 – ja kończę normalnie.
 - **[składający, 17:47]** Limit może się skończyć przed 18:00. Zostaw stan, który się buduje, i wpisz tu, co zrobione i co dalej.
+- 16:52 Wpis dla scalającego w USTALENIA.md (dział GRA wersja 2). Jądra hepatocytu na dnie hali, szczelina przy ujściu przewodu pęcherzykowego usunięta. Trwa szukanie prześwitów (tło na różowo) i końcowe sprawdziany.

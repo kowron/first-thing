@@ -14,6 +14,6 @@ export function zoladek(tz, trasa) {
     /** fala robaczkowa i porcje przez odźwiernik */
     rytm(S, G, dt, sw) { const R = odzwiernik.ruch, z = sw.wsp.zwieracz, f = sw.ru.fale, p = (S.t % R.okres) / R.okres, s0 = lerp(z + R.od, z + 2, p ** 1.15); f[0].set(s0, 1 / lerp(9, 5.5, p), .56 * gl(0, .25, p) * gl(1.0, .93, p) * gl(0, 1, .4 + p), 0); const q = ((S.t + R.okres * .5) % R.okres) / R.okres; f[1].set(lerp(z + R.od - 62, z + R.od, q), 1 / 13, .16 * gl(0, .2, q) * gl(1, .8, q), 0); f[3].z = 0; const ot = gl(R.otwarty[0], R.otwarty[0] + .035, p) * gl(R.otwarty[1] + .025, R.otwarty[1], p); S.otw = ot; f[2].set(z, 1 / 6, lerp(.90, .10, ot), lerp(1, .3, ot)) },
     /** treść płynie: fala popycha, przez otwarty zwieracz porcja wypływa do dwunastnicy; kto idzie pod prąd (kamera w tył), czuje tylko lekki opór */
-    pchnij(G, S, dt, sw) { const f = sw.ru.fale, Z = f[2]; let p = 0; for (const q of [f[0], f[1]]) if (q.z > .1) { const d = (G.s - q.x) * q.y; if (d > 0 && d < 1.8) p = max(p, q.z * 7 * exp(-((d - .7) ** 2) * 2)) } if (abs(G.s - Z.x) < 13 && Z.z < .45) p += G.vs < -.5 ? .9 : 4.2; return p } };
+    pchnij(G, S, dt, sw) { S.naFali = 0; const f = sw.ru.fale, Z = f[2]; let p = 0; for (const q of [f[0], f[1]]) if (q.z > .1) { const d = (G.s - q.x) * q.y; if (d > 0 && d < 1.8) p = max(p, q.z * 7 * exp(-((d - .7) ** 2) * 2)) } if (abs(G.s - Z.x) < 13 && Z.z < .45) p += G.vs < -.5 ? .9 : 4.2; return p } };
   return o;
 }

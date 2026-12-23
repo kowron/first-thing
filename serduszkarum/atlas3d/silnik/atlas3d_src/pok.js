@@ -20,7 +20,7 @@ export const Pokarmowy = {
     while (A.zost.length && !this.koniec) { const n = this.nastPaczka(A); if (!n) break; A.zost.splice(A.zost.indexOf(n), 1); await this.paczkaB(A, n, A.bary); } A.laduje = false;
   },
   nastPaczka(A) {
-    const c = this.czekaO, Z = A.zost; if (c) { const n = para(A, c[0], (c[1] || {}).str, this.pl).nry.find(q => A.E[q].br && A.E[q].pusta && Z.includes(A.E[q].br.pak)); if (n != null) return A.E[n].br.pak; } const ok = this.org ? null : this.okolicaP(), reg = REGION[ok] && 'pok-' + REGION[ok], blisko = Z.filter(n => reg && (n === reg || n.startsWith(reg + '-'))); return blisko.find(n => A.teraz.has(n)) || Z.find(n => A.teraz.has(n)) || blisko[0] || (this.rozw ? Z[0] : null);
+    const c = this.czekaO, Z = A.zost; if (c) { const n = para(A, c[0], (c[1] || {}).str, this.pl).nry.find(q => A.E[q].br && A.E[q].pusta && Z.includes(A.E[q].br.pak)); if (n != null) return A.E[n].br.pak; } const ok = this.org ? null : this.okolicaP(), reg = [...new Set([ok, ...(RODZINY[ok] || [])].map(r => REGION[r]).filter(Boolean))].map(r => 'pok-' + r), blisko = Z.filter(n => reg.some(r => n === r || n.startsWith(r + '-')));       /* „Jelita” to dwie paczki: cienkie i grube, „Usta” – także zęby */ return blisko.find(n => A.teraz.has(n)) || Z.find(n => A.teraz.has(n)) || blisko[0] || (this.rozw ? Z[0] : null);
   },
   /** w ruchu: czy oglądana okolica albo wybór potrzebuje kolejnej paczki */
   dociagnij() { const A = this.A; if (A.k === 'p' && A.zost && A.zost.length && !A.laduje && this.nastPaczka(A)) this.wczytajPok(); },

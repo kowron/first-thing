@@ -14,7 +14,7 @@ def dodaj(E):
         tc = tc+(1.9 if H > 12 else 1.3)*np.clip(np.cos(d*.62), 0, 1)**.7*np.exp(-np.abs((ss-nad(hh))/3.2)**2.4)*brf      # grubsza okrężna u podstawy (zwieracz trzeci)
     R2 = R1-tc-.02
     # zmarszczki podłużne części miednicznej, słupy, fałdziki, pierścień, promieniste fałdy skóry
-    zm = .55*np.abs(np.sin(K*4.5+.5*np.sin(ss/7.)))**3*(1-sm(ODBYT-34, ODBYT-28, ss))*sm(s0+4, s0+14, ss); NS = 9; fa = np.angle(np.exp(1j*(K*NS)))/NS; sz = np.interp(ss, [ODBYT-27, ODBYT-11], [.085, .16]); slup = np.interp(ss, [ODBYT-27.5, ODBYT-23, ODBYT-13, ODBYT-10.6, ODBYT-9], [0, 1.2, 2.9, 2.8, 0])*np.exp(-np.abs(fa/sz)**2.6)
+    zm = .55*np.abs(np.sin(K*4.5+.5*np.sin(ss/7.)))**3*(1-sm(ODBYT-34, ODBYT-28, ss))*sm(s0+4, s0+14, ss); NS = 9; fa = np.angle(np.exp(1j*(K*NS)))/NS; sz = np.interp(ss, [ODBYT-27, ODBYT-11], [.13, .20]); slup = np.interp(ss, [ODBYT-29, ODBYT-24, ODBYT-13, ODBYT-10.6, ODBYT-9], [0, 1.1, 2.7, 2.6, 0])*np.exp(-np.abs(fa/sz)**2.2)
     sv = ODBYT-10.4+1.5*(1-np.abs(fa)*NS/PI)-1.5*.0; fd = 2.2*np.exp(-np.abs((ss-(ODBYT-10.6)-1.7*(np.abs(fa)*NS/PI-1.))/.75)**2.2); zat = -.9*np.exp(-((ss-(ODBYT-13.4))/1.6)**2)*np.clip(np.abs(fa)*NS/PI, 0, 1)
     pier = 1.7*np.exp(-np.abs((ss-(ODBYT-5.2))/3.2)**2.6)+.45*np.abs(np.sin(K*13))**2*sm(ODBYT-9, ODBYT-5, ss)*(1-sm(ODBYT+1, ODBYT+3, ss)); prom = 1.2*np.abs(np.sin(K*10.5+.4*np.sin(ss)))**1.6*sm(ODBYT-1, ODBYT+2, ss)*(1-.6*sm(s1-3, s1, ss)); KS = 0; u2 = np.clip((np.arange(m)-KS)/(m-1-2*KS), 0, 1); br = sm(0, .04, u2)*sm(0, .04, 1-u2)
     W2 = (np.maximum(np.maximum(WY, zm), np.maximum(np.maximum(slup, fd), 0)+zat*(slup < .5))+pier+prom)*br[None]; tp = .5; R2p = R2-tp; R3 = np.maximum(R2-ts-W2, 1.2); f = lambda R_: P[:, None]+R_[..., None]*(np.cos(K)[..., None]*A[:, None]+np.sin(K)[..., None]*B[:, None]); G0, G1, G1b, G2, G2b, G3 = f(Ro), f(Ro-tz), f(R1), f(R2+.02), f(R2), f(R3); GP, GPb, GZ, GZb = f(R2p+.02), f(R2p), f(Ro+.9), f(Ro+.15)
@@ -32,12 +32,12 @@ def dodaj(E):
     schodek('p-odb-zewnetrzna', GZ, C0, C0+7, 0, JZ); schodek('p-odb-warstwa-podluzna', G0, C1, C0, 0, jz); schodek('p-odb-warstwa-okrezna', G1b, C2, C1, 0, jw0+1); schodek('p-zwieracz-odbytu-wewnetrzny', G1b, C2, C1, jw0, jk, cel=140, mm=58); schodek('p-odb-podsluzowa', G2b, C3, C2, 0, jk); schodek('p-odb-sluzowa', GPb, 0, C3, 0, jk, od=.12, bar='sluzowka', ob='odb-otw-sluz-brzeg')
     v, t = ku_srodkowi(*lata_g(G3, 0, ns, 0, m), P); B2('p-odb-sluzowa', v+normalne(v, t)*.6, t, 'obszar', cel=1300, bl=.5, lt=1, p=3, widok=wd, sc=sc(104))
     Go = f(np.maximum(R3-.6, .9)); fg = PowG(G3[:, KS:m-KS], s, K[:, KS:m-KS]); O = P
-    def lt(i, F, cel, mm, w=wd): a, b = lata_g(Go, 0, ns, KS+1, m-KS-1); a, b = przytnij(a, b, np.asarray(np.broadcast_to(F, K.shape), float)[:, KS+1:m-KS-1].ravel()); n_ = normalne(a, b); k_ = O[cKDTree(O).query(a)[1]]-a; b = b if (n_*k_).sum() > 0 else b[:, ::-1]; B2(i, a, b, 'obszar', cel=cel, bl=.25, lt=1, p=3, widok=w, sc=sc(mm, w))
+    def lt(i, F, cel, mm, w=wd, od_=0): a, b = lata_g(f(np.maximum(R3-od_, .9)) if np.any(od_) else Go, 0, ns, KS+1, m-KS-1); a, b = przytnij(a, b, np.asarray(np.broadcast_to(F, K.shape), float)[:, KS+1:m-KS-1].ravel()); n_ = normalne(a, b); k_ = O[cKDTree(O).query(a)[1]]-a; b = b if (n_*k_).sum() > 0 else b[:, ::-1]; B2(i, a, b, 'obszar', cel=cel, bl=.25, lt=1, p=3, widok=w, sc=sc(mm, w))
     def lp(i, S_, K_, cel, mm, w=wd, od=.7): B2(i, *lata_p(fg, S_, K_, od, P), 'obszar', cel=cel, bl=.2, lt=1, p=3, widok=w, sc=sc(mm, w))
     k_br = lambda s_: (np.interp(s_, s, K[:, KS])+.05, np.interp(s_, s, K[:, m-1-KS])-.05)
     for i, hh, kd, w in (('p-fald-poprzeczny-gorny', 95, 270, [-14, -4]), ('p-fald-kohlrauscha', 70, 90, [14, 2]), ('p-fald-poprzeczny-dolny', 47, 270, [-14, 4])):
         a, b = k_br(nad(hh)); a, b = max(a, np.radians(kd-128)), min(b, np.radians(kd+128)); k = np.linspace(a, b, 41); S_, K_ = soczewka(k, 2.7, nad(hh)+1.6*np.cos(k-np.radians(kd)), 9, .55); lp(i, S_, K_, 520, 80, w)
-    lt('p-slupy-odbytnicze', np.where(ss < ODBYT-9.6, slup-.75, -1), 620, 46); lt('p-zatoki-odbytnicze', np.where((ss > ODBYT-15.4) & (ss < ODBYT-11.), .5-slup, -1.), 500, 46); a, b = k_br(ODBYT-11); k = np.linspace(a, b, 73); x_ = np.abs(np.angle(np.exp(1j*k*NS)))/PI; lp('p-faldziki-polksiezycowate', (ODBYT-10.6+1.7*(x_-1.))[None]+np.linspace(-1.05, 1.05, 5)[:, None], np.broadcast_to(k, (5, 73)), 480, 46, od=.45)
+    lt('p-slupy-odbytnicze', slup-.2, 1500, 46, od_=-.7+1.45*np.clip((slup-.2)/.8, 0, 1)**.7); lt('p-zatoki-odbytnicze', np.where((ss > ODBYT-15.4) & (ss < ODBYT-11.), .5-slup, -1.), 500, 46); a, b = k_br(ODBYT-11); k = np.linspace(a, b, 73); x_ = np.abs(np.angle(np.exp(1j*k*NS)))/PI; lp('p-faldziki-polksiezycowate', (ODBYT-10.6+1.7*(x_-1.))[None]+np.linspace(-1.05, 1.05, 5)[:, None], np.broadcast_to(k, (5, 73)), 480, 46, od=.45)
     gr_ = lambda a, b: np.minimum(ss-(ODBYT+a), (ODBYT+b)-ss); lt('p-pas-faldow-odbytniczych', gr_(-26.6, -10), 460, 52); lt('p-pas-posredni', gr_(-9.4, -.6), 420, 46); a, b = k_br(ODBYT+4); S_ = np.linspace(ODBYT+.2, ODBYT+7.2, 9); lp('p-pas-skorny', np.broadcast_to(S_[:, None], (9, 49)), np.broadcast_to(np.linspace(a, b, 49), (9, 49)), 700, 52, [0, -24], .75); lt('p-faldy-kolodbytowe', np.where(ss > ODBYT+.6, prom-.62, -1), 480, 52, [0, -30])
     ln = lambda js, od=0., co=2: np.array([G3[a, c]+(O[a]-G3[a, c])/np.linalg.norm(O[a]-G3[a, c])*(.3+od) for a, c in js])
     L_('p-linia-zazebiona', ln([(j(ODBYT-27+(1.1 if (c//3) % 2 else -1.1)), c) for c in range(KS+1, m-KS-1, 3)]), .35, p=3, widok=wd, sc=sc(56)); S_ = np.linspace(ODBYT-8.4, ODBYT-2., 9); a, b = k_br(ODBYT-5); lp('p-pierscien-odbytniczy', np.broadcast_to(S_[:, None], (9, 61)), np.broadcast_to(np.linspace(a, b, 61), (9, 61)), 760, 46, od=.55)
@@ -64,13 +64,13 @@ def dodaj(E):
             for z_ in (1, -1):
                 k = np.linspace(PI*.90, PI*.10, 17)*z_; Q = np.vstack([[KG+[z_*1.6, -2.5, -4.5]], p2+(np.cos(k)[:, None]*a2+np.sin(k)[:, None]*b2)*(rk+4.6), [SK_+[z_*1.5, 1.5, 0]]]); C_ = krzywa(Q, 1.4); u_ = dl(C_)/dl(C_)[-1]; g = np.interp(u_, [0, .14, .3, .7, .86, 1], [3.6, 5.6, 7.8, 7.8, 5.6, 3.8]); h_ = np.interp(u_, [0, .16, .3, .7, .84, 1], [5., 6.6, 7.6, 7.6, 6.6, 5.]); up = -t2*np.ones((len(C_), 1)); L.append(pas_z_osi(C_, g, h_, up, 4.))
             v, t = lacz(L)
-        B2(i, v, t, 'miesien', cel=620, bl=.25, lt=0, p=4, widok=[38, -10], sc=szz); B2(ob, *pierscien(a, b, 14.2, 7.4 if 'gleb' in i else 8. if 'pow' in i else 6.8, 1.36), 'miesien', i='p-zwieracz-odbytu-zewnetrzny', cel=99999, bl=.1, lt=1, p=4, widok=wd, sc=sc(58))
+        B2(i, v, t, 'miesien', cel=620, bl=.25, sw=1, lt=0, p=4, widok=[38, -10], sc=szz); B2(ob, *pierscien(a, b, 14.2, 7.4 if 'gleb' in i else 8. if 'pow' in i else 6.8, 1.36), 'miesien', i='p-zwieracz-odbytu-zewnetrzny', cel=99999, bl=.1, lt=1, p=4, widok=wd, sc=sc(58))
     # włókna części podskórnej krzyżują się przed odbytem i za nim
     pp, t_, a_, b_ = [x[0] for x in oś(np.array([ODBYT-1.6]))]; L = []
     for z_ in (1, -1):
         for kon_ in (0., PI):
             k = np.linspace(kon_+z_*.95, kon_-z_*.22, 9); r = np.interp(np.linspace(0, 1, 9), [0, .55, 1], [rk+5., rk+6.6, rk+11.5]); L.append(pas_z_osi(krzywa(pp+(np.cos(k)[:, None]*a_+np.sin(k)[:, None]*b_)*r[:, None]+t_*np.linspace(0, .9, 9)[:, None]*z_*.7, 1.3), 3.2, 1.7, t_, 2.6))
-    B2('zw-podskorna-skrzyzowanie', *lacz(L), 'miesien', i='p-zw-zewn-podskorna', cel=420, bl=.2, lt=0, p=4, widok=[38, -10], sc=szz)
+    B2('zw-podskorna-skrzyzowanie', *lacz(L), 'miesien', sw=1, i='p-zw-zewn-podskorna', cel=420, bl=.2, lt=0, p=4, widok=[38, -10], sc=szz)
     C_ = krzywa([KG+[0, .5, .5], (KG+p2-a2*(rk+4))/2+[0, 1.5, -2.], p2-a2*(rk+6.2)], 1.2); B2('p-wiezadlo-odbytowo-guziczne', *pas_z_osi(C_, np.linspace(5.5, 8, len(C_)), 2.6, [0, -.5, .8]), 'wiezadlo', cel=160, bl=.2, lt=1, p=3, widok=[120, -12], sc=dict(szz, widok=[120, -12], pokaz=['p-srodek-sciegnisty-krocza'], widac=['p-srodek-sciegnisty-krocza'], pelne=['kosc-krzyzowa'])); B2('p-srodek-sciegnisty-krocza', *elipsoida(SK_, (6.2, 3., 3.9), (0, 0, 1), 2), 'wiezadlo', cel=240, bl=.3, lt=1, p=3, widok=[38, -10], sc=dict(szz, pokaz=['p-wiezadlo-odbytowo-guziczne'], widac=['p-wiezadlo-odbytowo-guziczne'])); E['szz'] = szz
     for i in ('p-zw-zewn-gleboka', 'p-zw-zewn-powierzchowna', 'p-zw-zewn-podskorna'): R.scena(i, **dict(szz, pokaz=['p-wiezadlo-odbytowo-guziczne', 'p-srodek-sciegnisty-krocza'], widac=['p-wiezadlo-odbytowo-guziczne', 'p-srodek-sciegnisty-krocza'], pelne=['kosc-krzyzowa']))
     # mięsień marszczący skórę odbytu: pasma warstwy podłużnej do skóry wokół odbytu
@@ -115,7 +115,7 @@ def otoczenie(E):
         G_ = np.zeros((len(FI), 11, 3))
         for n_, (x, (ro, zo)) in enumerate(zip(FI, br_z)): zew = np.array([z_*np.sin(x)*ro, c0[1]-np.cos(x)*ro, zo]); we = c0+rl*(np.cos(x)*a0+z_*np.sin(x)*b0); G_[n_] = zew[None]*(1-u[:, None])+we[None]*u[:, None]-np.array([0, 0, 1.])*(np.sin(PI*u)**1.*ro*.10)[:, None]; G_[n_, -1] = we+t0*3.2
         n__ = norma(np.cross(np.gradient(G_, axis=0), np.gradient(G_, axis=1))); gr = np.interp(u, [0, .6, 1], [.6, 1.1, 1.9])[None, :, None]; LE.append(plyta(G_+n__*gr, G_-n__*gr))
-    print('dźwigacz: brzeg', br_z[::6].round().tolist()); szm = dict(mm=120, widok=[34, 34], ukryj=C+['p-dol-kulszowo-odbytniczy']); B2('p-dzwigacz-odbytu', *lacz(LE), 'miesien', cel=1500, bl=.6, lt=1, p=3, widok=[34, 34], sc=szm)
+    print('dźwigacz: brzeg', br_z[::6].round().tolist()); szm = dict(mm=120, widok=[34, 34], ukryj=C+['p-dol-kulszowo-odbytniczy']); B2('p-dzwigacz-odbytu', *lacz(LE), 'miesien', cel=1500, bl=.6, sw=1, lt=1, p=3, widok=[34, 34], sc=szm)
     G = lambda s_, k_, od: na_pow([s_], [k_], od)[0][0]
     # mięsień odbytniczo-guziczny, odbytniczo-pęcherzowy, odbytniczo-cewkowy
     L = []

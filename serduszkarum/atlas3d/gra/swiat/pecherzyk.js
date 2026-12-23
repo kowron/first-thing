@@ -26,7 +26,7 @@ const SK = 3.05, faza = s => TAU * s / SK;
 export const przewodPecherzykowy = {
   id: 'przewod-pecherzykowy', n: 'Przewód pęcherzykowy: zastawka spiralna', miara: () => 5.0, gest: .22, ln: 92, margines: .55, szew: 2.4, nastroj: { ...nastrojZolci, uMgla: '#dc924e', uGlow: '#d49c60', uGest: .050 },
   relief(s, th, w) { const x = s - w.s0, f = kr(th, faza(x)), sr = gl(0, 5, x) * gl(0, 3.5, w.s1 - s), nis = lerp(.30, 1, gl(.35, 1.25, abs(kr(th)))), d = f / TAU * SK; const g = exp(-pow(abs(d) / .34, 2.4)); return w.r * .66 * sr * nis * g * (1 + .08 * cos(th * 5 + s)) + faldyPodluzne(s, th, w, .05) },
-  barwa(s, th, i, k, m, w) { sciana(s, th, i, k, m, w, 1000, .6); const x = s - w.s0, d = abs(kr(th, faza(x)) / TAU * SK), g = exp(-((d / .22) ** 2)) * gl(0, 5, x) * gl(0, 3.5, w.s1 - s); mieszaj(k, k, barwa('#ffd9ac'), g * .55) }, material: o => materialZolci(o),
+  barwa(s, th, i, k, m, w) { sciana(s, th, i, k, m, w, 1000, .6); const x = s - w.s0, d = abs(kr(th, faza(x)) / TAU * SK), g = exp(-((d / .22) ** 2)) * gl(0, 5, x) * gl(0, 3.5, w.s1 - s); mieszaj(k, k, barwa('#ffd9ac'), g * .55); const u = gl(0, 6, w.s1 - s); for (let q = 0; q < 3; q++) k[q] *= lerp(.45, 1, u); m[1] *= lerp(.55, 1, u) }, material: o => materialZolci(o),
   karty: [{ karta: 'k-16-przewod-pecherzykowy', u: .60, th: -.6 }], wejscia: [], zapis: [{ u: .80, th: 0, n: 'w przewodzie pęcherzykowym' }], groza: [],
 };
 export default pecherzyk;
