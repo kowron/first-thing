@@ -1,0 +1,17 @@
+// Brodawka większa dwunastnicy od środka: bańka wątrobowo-trzustkowa z drobnymi fałdami, pierścień zwieracza, ujście przewodu trzustkowego; oraz nakładka na dwunastnicę (otwór w brodawce, wejście, karty).
+import { mieszaj, materialZolci, barwa, szum, cl, gl, lerp, TAU, kr, MIARA } from './watroba-tkanka.js'; import { C, sciana, faldyPodluzne, wal, nastrojZolci } from './przewod-zolciowy.js'; const { cos, exp, abs, max, min, hypot, sin, pow } = Math;
+/** rytm zwieracza: po posiłku otwiera się na ok. 3,4 s co 9 s; ostatnie 0,6 s to ostrzeżenie (pierścień drży) */
+export const RYTM = { okres: 9, otwarty: [.44, .82] }; export const otwarcie = t => { const p = (t % RYTM.okres) / RYTM.okres; return gl(RYTM.otwarty[0], RYTM.otwarty[0] + .06, p) * gl(RYTM.otwarty[1] + .05, RYTM.otwarty[1], p) };
+const brodawka = {
+  id: 'brodawka', n: 'Bańka wątrobowo-trzustkowa', miara: () => MIARA, gest: .34, ln: 84, margines: .5, szew: 1.6, ruch: { okres: RYTM.okres, otwarty: RYTM.otwarty }, nastroj: { ...nastrojZolci, uMgla: '#f3a070', uGlow: '#ffe09a', uNieboD: '#ac4444' },
+  relief(s, th, w) { const z = s - w.zwieracz, d = w.s1 - s; let h = faldyPodluzne(s, th, w, .13, 8) * gl(0, 2, d); // półksiężycowate fałdki bańki (jak zastawki), niżej na podłodze
+    const n = lerp(.4, 1, gl(.3, 1.3, abs(kr(th)))); for (let j = 0; j < 4; j++) { const s0 = w.zwieracz - 1.7 - j * 1.25, f = kr(th, 1.4 + j * 2.3), x = s - s0 - .35 * cos(f); if (abs(x) < 1) h = max(h, w.r * .26 * n * gl(1.7, .7, abs(f)) * exp(-((x / .2) ** 2))) } return h + wal(s, th, w, w.trz) + w.r * .20 * exp(-((z / .75) ** 2)) * (1 + .10 * cos(th * 9)) },
+  barwa(s, th, i, k, m, w) { sciana(s, th, i, k, m, w, 1000, .9); const o = w.trz, d = o ? hypot(s - o.s, kr(th, o.th) * w.r) : 9, t = gl(o.r * 2.2, o.r, d); mieszaj(k, k, C.dno, t * .6); m[1] *= 1 - .5 * t; const z = exp(-(((s - w.zwieracz) / .9) ** 2)); mieszaj(k, k, barwa('#ff9c7e'), z * .5); const e = gl(2.2, .2, w.s1 - s); mieszaj(k, k, barwa('#ffa98f'), e * .8) },
+  material: o => materialZolci(o), plyn: { barwa: '#f0b42e', poziom: (s, w) => -(w.r - .30 * w.k * gl(0, 2.5, w.s1 - s) + .3 * gl(2.5, 0, w.s1 - s)) },
+  karty: w => [{ karta: 'k-16-banka', s: w.zwieracz - 2.9, th: -.8 }, { karta: 'k-16-zwieracz', s: w.zwieracz - .9, th: .85 }], wejscia: w => w.trz ? [{ id: 'przewod-trzustkowy', n: 'przewód trzustkowy', s: w.trz.s, th: w.trz.th, rura: 'trzustka', zamkniete: true, przycisk: 'Zajrzyj do przewodu trzustkowego', dymek: 'Tędy płynie sok trzustkowy. Teraz przejście jest zamknięte.', zasieg: 2.4, blask: .5 }] : [],
+  zapis: [{ u: .30, th: 0, n: 'w bańce' }], groza: [{ typ: 'zwieracz', okres: RYTM.okres, otwarty: RYTM.otwarty, pas: 1.3 }],
+};
+export default brodawka;
+/** dwunastnica (cudza kraina, plik bez zmian) + otwór w brodawce i wejście do bańki; stan.otw ustawia watroba.js przez dwunastnicaSw.dziura(…) */
+export const WEJ = { id: 'brodawka', n: 'brodawka większa dwunastnicy', rura: 'brodawka', przycisk: 'Wślizgnij się pod prąd żółci', zasieg: 3.1, zamkniete: true, dymek: 'Zwieracz jest zaciśnięty. Po posiłku otwiera się na chwilę – stań przy brodawce i złap ten moment.', blask: .7 };
+export const zBrodawka = d => ({ ...d, material: o => { const m = d.material(o); m.defines.DZIURY = 1; return m }, wejscia: w => [...(typeof d.wejscia == 'function' ? d.wejscia(w) : d.wejscia || []), ...(w.brodawka ? [{ ...WEJ, s: w.brodawka.s, th: w.brodawka.th }] : [])] });

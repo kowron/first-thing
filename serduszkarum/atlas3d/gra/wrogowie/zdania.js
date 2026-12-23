@@ -14,7 +14,7 @@ export const ZDANIA = {
   zwieracz: { t: 'Ścisnęło!', z: [
     ['Zwieracz odźwiernika się zamknął. To okrężna warstwa mięśni, która przy wyjściu z żołądka mocno grubieje.', '334'],
     ['Mięśnie gładkie zacisnęły się jak obręcz. Ruszaj od razu, gdy przejście się otworzy.', '334'],
-    ['Ściana żołądka rytmicznie się kurczy i miesza treść ze śluzem, kwasem i enzymami. Tym razem razem z Tobą.', '334']] },
+    ['Ściana żołądka rytmicznie się kurczy i miesza treść ze śluzem, kwasem i enzymami. A teraz wymieszała też Ciebie.', '334']] },
   makrofag: { t: 'Makrofag był szybszy', z: [
     ['Wziął Cię za drobnoustrój. W blaszce właściwej, tuż pod nabłonkiem, makrofagów jest bardzo dużo.', '316', /^(?!sciana$|sciana-zoladka|gruczol)/],
     ['Makrofag zmienia kształt zależnie od tego, co robi. Fałdy i wypustki błony pomagają mu pochłaniać.', '107–108'],

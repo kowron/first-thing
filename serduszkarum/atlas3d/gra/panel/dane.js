@@ -1,6 +1,6 @@
 // Treść i droga: 220 kart rozdziału 15 ułożonych według drogi przez przewód, nazwy krain, tory do mapy, preparaty.
 // Karty są importowane tu wprost (ta sama paczka nie wchodzi drugi raz do zbudowanego pliku); gra może też podać własne przez P.dane({karty}).
-import A from '../tresc/karty15_A.json'; import B from '../tresc/karty15_B.json'; import C from '../tresc/karty15_C.json'; import D from '../tresc/karty15_D.json';
+import A from '../tresc/karty15_A.json'; import B from '../tresc/karty15_B.json'; import C from '../tresc/karty15_C.json'; import D from '../tresc/karty15_D.json'; import M from '../tresc/karty14_migdalek.json';
 import TORY from './mapa-dane.json'; import PREP from './preparaty.json';
 import { bez } from './pomoc.js';
 
@@ -45,7 +45,7 @@ export function ustawDane(o = {}) {
   if (o.preparaty) BAZA.preparaty = Array.isArray(o.preparaty) ? o.preparaty : o.preparaty.preparaty || [];
   if (o.baza != null) BAZA.baza = o.baza;
 }
-ustawDane({ karty: [...A, ...B, ...C, ...D] });
+ustawDane({ karty: [...A, ...B, ...C, ...D, ...M] });
 
 export const preparatyKarty = k => { const P = BAZA.preparaty, w = [].concat(k.preparat || []); return P.filter(p => w.includes(p.id) || p.karty?.includes(k.id) || p.pasuje_do?.includes(k.id)) };
 

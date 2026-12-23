@@ -1,230 +1,54 @@
 [
-{
-"karta": "k-boch-dno",
-"kraina": "dno-trzon",
-"u": 0.115,
-"th": 0.45
-},
-{
-"karta": "k-zoladek-witaj",
-"kraina": "dno-trzon",
-"u": 0.27,
-"th": 0.28
-},
-{
-"karta": "k-zoladek-faldy",
-"kraina": "dno-trzon",
-"u": 0.37,
-"th": -0.35
-},
-{
-"karta": "k-boch-trzon",
-"kraina": "dno-trzon",
-"u": 0.46,
-"th": 0.25
-},
-{
-"karta": "k-zoladek-czesci",
-"kraina": "dno-trzon",
-"u": 0.55,
-"th": -0.3
-},
-{
-"karta": "k-boch-krzywizna-mniejsza",
-"kraina": "dno-trzon",
-"u": 0.64,
-"th": 0.3
-},
-{
-"karta": "k-zoladek-nablonek",
-"kraina": "dno-trzon",
-"u": 0.74,
-"th": -0.3
-},
-{
-"karta": "k-zoladek-warstwy",
-"kraina": "dno-trzon",
-"u": 0.87,
-"th": 0.3
-},
-{
-"karta": "k-boch-odzwiernikowa",
-"kraina": "odzwiernik",
-"u": 0.1,
-"th": -0.3
-},
-{
-"karta": "k-odzwiernik-lejek",
-"kraina": "odzwiernik",
-"u": 0.27,
-"th": 0.3
-},
-{
-"karta": "k-zoladek-wrzody",
-"kraina": "odzwiernik",
-"u": 0.44,
-"th": -0.35
-},
-{
-"karta": "k-gruczoly-odzwiernikowe",
-"kraina": "odzwiernik",
-"u": 0.58,
-"th": 0.35
-},
-{
-"karta": "k-boch-odzwiernik",
-"kraina": "odzwiernik",
-"u": 0.73,
-"th": -0.25
-},
-{
-"karta": "k-odzwiernik-zwieracz",
-"kraina": "odzwiernik",
-"u": 0.86,
-"th": 0.3
-},
-{
-"karta": "k-boch-jc-opuszka",
-"kraina": "dwunastnica",
-"u": 0.1,
-"th": -0.3
-},
-{
-"karta": "k-jc-meta",
-"kraina": "dwunastnica",
-"u": 0.18,
-"th": 0.35
-},
-{
-"karta": "k-jc-kosmki",
-"kraina": "dwunastnica",
-"u": 0.27,
-"th": -0.3
-},
-{
-"karta": "k-boch-jc-zgiecie-gorne",
-"kraina": "dwunastnica",
-"u": 0.36,
-"th": 0.3
-},
-{
-"karta": "k-jc-faldy",
-"kraina": "dwunastnica",
-"u": 0.45,
-"th": -0.3
-},
-{
-"karta": "k-boch-jc-zstepujaca",
-"kraina": "dwunastnica",
-"u": 0.55,
-"th": 0.35
-},
-{
-"karta": "k-jc-brunner-sluz",
-"kraina": "dwunastnica",
-"u": 0.8,
-"th": -0.35
-},
-{
-"karta": "k-boch-jc-zgiecie-dolne",
-"kraina": "dwunastnica",
-"u": 0.91,
-"th": 0.2
-},
-{
-"karta": "k-boch-jc-brodawka-wieksza",
-"kraina": "dwunastnica",
-"brodawka": true
-},
-{
-"karta": "k-zoladek-dolki",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 8,
-"th": -0.8
-},
-{
-"karta": "k-zoladek-ciesn",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 16,
-"th": 0.8
-},
-{
-"karta": "k-komorki-szyjki",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 22.5,
-"th": -0.8
-},
-{
-"karta": "k-okladzinowa",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 29,
-"th": 0.8
-},
-{
-"karta": "k-kwas-etapy",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 35,
-"th": -0.8
-},
-{
-"karta": "k-gruczoly-dna",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 41,
-"th": 0.7
-},
-{
-"karta": "k-glowna",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 46.5,
-"th": -0.8
-},
-{
-"karta": "k-pepsyna",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 51,
-"th": -0.2
-},
-{
-"karta": "k-dokrewne-ec",
-"kraina": "dno-trzon",
-"swiat": "gruczol",
-"s": 57.5,
-"th": -0.6
-},
-{
-"karta": "k-zoladek-blaszka-wlasciwa",
-"kraina": "dno-trzon",
-"swiat": "sciana",
-"s": 9,
-"th": -0.7
-},
-{
-"karta": "k-zoladek-blaszka-miesniowa",
-"kraina": "dno-trzon",
-"swiat": "sciana",
-"s": 22,
-"th": 0.7
-},
-{
-"karta": "k-zoladek-podsluzowka",
-"kraina": "dno-trzon",
-"swiat": "sciana",
-"s": 40,
-"th": -0.5
-},
-{
-"karta": "k-zoladek-sploty",
-"kraina": "dno-trzon",
-"swiat": "sciana",
-"s": 55,
-"th": -0.7
-}
+{"karta": "k-boch-dno", "kraina": "dno-trzon", "u": 0.115, "th": 0.45},
+{"karta": "k-zoladek-witaj", "kraina": "dno-trzon", "u": 0.27, "th": 0.28},
+{"karta": "k-zoladek-faldy", "kraina": "dno-trzon", "u": 0.37, "th": -0.35},
+{"karta": "k-boch-trzon", "kraina": "dno-trzon", "u": 0.46, "th": 0.25},
+{"karta": "k-zoladek-czesci", "kraina": "dno-trzon", "u": 0.55, "th": -0.3},
+{"karta": "k-boch-krzywizna-mniejsza", "kraina": "dno-trzon", "u": 0.64, "th": 0.3},
+{"karta": "k-zoladek-nablonek", "kraina": "dno-trzon", "u": 0.74, "th": -0.3},
+{"karta": "k-zoladek-warstwy", "kraina": "dno-trzon", "u": 0.87, "th": 0.3},
+{"karta": "k-boch-odzwiernikowa", "kraina": "odzwiernik", "u": 0.1, "th": -0.3},
+{"karta": "k-odzwiernik-lejek", "kraina": "odzwiernik", "u": 0.27, "th": 0.3},
+{"karta": "k-zoladek-wrzody", "kraina": "odzwiernik", "u": 0.44, "th": -0.35},
+{"karta": "k-boch-odzwiernik", "kraina": "odzwiernik", "u": 0.73, "th": -0.25},
+{"karta": "k-odzwiernik-zwieracz", "kraina": "odzwiernik", "u": 0.86, "th": 0.3},
+{"karta": "k-boch-jc-opuszka", "kraina": "dwunastnica", "u": 0.1, "th": -0.3},
+{"karta": "k-jc-meta", "kraina": "dwunastnica", "u": 0.18, "th": 0.35},
+{"karta": "k-jc-kosmki", "kraina": "dwunastnica", "u": 0.27, "th": -0.3},
+{"karta": "k-boch-jc-zgiecie-gorne", "kraina": "dwunastnica", "u": 0.36, "th": 0.3},
+{"karta": "k-jc-faldy", "kraina": "dwunastnica", "u": 0.45, "th": -0.3},
+{"karta": "k-boch-jc-zstepujaca", "kraina": "dwunastnica", "u": 0.55, "th": 0.35},
+{"karta": "k-jc-brunner-sluz", "kraina": "dwunastnica", "u": 0.8, "th": -0.35},
+{"karta": "k-boch-jc-zgiecie-dolne", "kraina": "dwunastnica", "u": 0.91, "th": 0.2},
+{"karta": "k-boch-jc-brodawka-wieksza", "kraina": "dwunastnica", "brodawka": true},
+{"karta": "k-zoladek-dolki", "kraina": "dno-trzon", "swiat": "gruczol", "s": 6.0, "th": 0.85},
+{"karta": "k-zoladek-ciesn", "kraina": "dno-trzon", "swiat": "gruczol", "s": 13.5, "th": -0.85},
+{"karta": "k-komorki-szyjki", "kraina": "dno-trzon", "swiat": "gruczol", "s": 20.0, "th": 0.85},
+{"karta": "k-pobudzenie", "kraina": "dno-trzon", "swiat": "gruczol", "s": 23.6, "th": -0.85},
+{"karta": "k-okladzinowa", "kraina": "dno-trzon", "swiat": "gruczol", "s": 27.0, "th": 0.85},
+{"karta": "k-kanalik", "kraina": "dno-trzon", "swiat": "gruczol", "s": 30.5, "th": -0.85},
+{"karta": "k-kwas-etapy", "kraina": "dno-trzon", "swiat": "gruczol", "s": 34.0, "th": 0.85},
+{"karta": "k-kwas-zasadowa", "kraina": "dno-trzon", "swiat": "gruczol", "s": 37.4, "th": -0.85},
+{"karta": "k-czynnik-wewnetrzny", "kraina": "dno-trzon", "swiat": "gruczol", "s": 40.8, "th": 0.85},
+{"karta": "k-d-b12", "kraina": "dno-trzon", "swiat": "gruczol", "s": 44.0, "th": -0.85},
+{"karta": "k-glowna", "kraina": "dno-trzon", "swiat": "gruczol", "s": 47.2, "th": 0.85},
+{"karta": "k-pepsyna", "kraina": "dno-trzon", "swiat": "gruczol", "s": 50.4, "th": -0.85},
+{"karta": "k-gruczoly-dna", "kraina": "dno-trzon", "swiat": "gruczol", "s": 53.4, "th": 0.85},
+{"karta": "k-dokrewne-dno", "kraina": "dno-trzon", "swiat": "gruczol", "s": 56.6, "th": -0.85},
+{"karta": "k-dokrewne-ec", "kraina": "dno-trzon", "swiat": "gruczol", "s": 59.6, "th": 0.85},
+{"karta": "k-dokrewne-nazwy", "kraina": "odzwiernik", "swiat": "gruczol-odzwiernikowy", "s": 12.0, "th": 0.85},
+{"karta": "k-gruczoly-odzwiernikowe", "kraina": "odzwiernik", "swiat": "gruczol-odzwiernikowy", "s": 22.0, "th": -0.85},
+{"karta": "k-dokrewne-typy", "kraina": "odzwiernik", "swiat": "gruczol-odzwiernikowy", "s": 33.0, "th": 0.85},
+{"karta": "k-dokrewne-g", "kraina": "odzwiernik", "swiat": "gruczol-odzwiernikowy", "s": 42.0, "th": -0.85},
+{"karta": "k-dokrewne-d", "kraina": "odzwiernik", "swiat": "gruczol-odzwiernikowy", "s": 51.0, "th": 0.85},
+{"karta": "k-gruczoly-wpustowe", "kraina": "wpust", "swiat": "gruczol-wpustowy", "s": 24, "th": 0.7},
+{"karta": "k-zoladek-blaszka-wlasciwa", "kraina": "dno-trzon", "swiat": "sciana", "s": 8, "th": -0.6},
+{"karta": "k-zoladek-blaszka-miesniowa", "kraina": "dno-trzon", "swiat": "sciana", "s": 22, "th": 0.6},
+{"karta": "k-zoladek-podsluzowka", "kraina": "dno-trzon", "swiat": "sciana", "s": 42, "th": -0.5},
+{"karta": "k-zoladek-miesniowka", "kraina": "dno-trzon", "swiat": "sciana", "s": 84, "th": 0.5},
+{"karta": "k-zoladek-miesniaki", "kraina": "dno-trzon", "swiat": "sciana", "s": 96, "th": -0.5},
+{"karta": "k-zoladek-sploty", "kraina": "dno-trzon", "swiat": "sciana", "s": 111, "th": 0.5},
+{"karta": "k-zoladek-surowicza", "kraina": "dno-trzon", "swiat": "sciana", "s": 157, "th": -0.4},
+{"karta": "k-d-tab-zoladek", "kraina": "dno-trzon", "u": 0.8, "th": -0.38},
+{"karta": "k-boch-jc-brodawka-mniejsza", "kraina": "dwunastnica", "mniejsza": true}
 ]

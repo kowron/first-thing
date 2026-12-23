@@ -11,6 +11,7 @@ import { dziennik } from './panel/dziennik.js';
 import { mapa } from './panel/mapa.js';
 import { menuPauzy, oknoUstawien, oknoZrodel } from './panel/ustawienia.js';
 import { oknoWstepu } from './panel/wstep.js';
+import { mysz } from './panel/mysz.js';
 export { kartaHTML };
 
 const JAKOSC = { telefon: { jak: .7, dpr: 1.25, maska: 'telefon' }, tablet: { jak: .85, dpr: 1.5, maska: 'tablet' }, komputer: { jak: 1, dpr: 1.75, maska: 'komputer' } };
@@ -30,7 +31,7 @@ export function panel(el, o) {
   go.append(ma, mi, dz, pa);
   const ka = e('section', 'gra-karta'); ka.setAttribute('aria-live', 'polite'); ka.setAttribute('aria-label', 'Opis miejsca');
   const sk = guzik('gra-skok', 'Skok'), nu = guzik('gra-nur', 'Nurkuj'), ak = guzik('gra-akcja', ''), ga = e('div', 'gra-galka', '<i></i>');
-  const kl = e('div', 'gra-klaw', '<kbd>WASD</kbd> ruch · mysz – rozglądanie · <kbd>spacja</kbd> skok · <kbd>Shift</kbd> bieg · <kbd>C</kbd> nurkowanie · <kbd>F</kbd> więcej · <kbd>J</kbd> dziennik · <kbd>M</kbd> mapa · <kbd>Esc</kbd> pauza');
+  const kl = e('div', 'gra-klaw'), KL = { wolny: '<b>kliknij</b>, żeby rozglądać się myszą', chwyt: 'mysz – rozglądanie · <b>klik</b> – wejście', ciagniecie: 'przeciągnij myszą – rozglądanie' }, opiszKlaw = t => { kl.innerHTML = `<kbd>WASD</kbd> ruch · ${KL[t]} · <kbd>spacja</kbd> skok · <kbd>Shift</kbd> bieg · <kbd>C</kbd> nurkowanie · <kbd>F</kbd> więcej · <kbd>J</kbd> dziennik · <kbd>M</kbd> mapa · <kbd>Esc</kbd> pauza` }; opiszKlaw('wolny');
   const st = e('div', 'gra-start', '<b>Zmniejszam się…</b>'), wsk = e('div', 'gra-wsk', '<span>Lewy kciuk: chodzenie</span><span>Prawy kciuk: rozglądanie</span>');
   const dym = e('div', 'gra-dymek'); dym.setAttribute('role', 'status');
   G.append(pl, win, go, ka, ga, sk, nu, ak, kl, wsk, dym, st); // kolejność = kolejność Tab: najpierw górny pasek i karta
@@ -38,12 +39,12 @@ export function panel(el, o) {
   G.addEventListener('click', ev => { if (ev.detail > 0 && !okna.ile() && ev.target.closest('button') && !ev.target.closest('.gra-karta')) pl.focus({ preventScroll: true }) });
 
   // ——— stan sterowania (czyta go gra)
-  const we = { x: 0, y: 0, bieg: false, skok: false, nur: false, dx: 0, dy: 0, zoom: 0, akcja: false }, K = {}; let gal = null, kam = null, akc = null;
+  let my = null; const we = { x: 0, y: 0, bieg: false, skok: false, nur: false, dx: 0, dy: 0, zoom: 0, akcja: false }, K = {}; let gal = null, kam = null, akc = null;
   const os = () => { if (gal != null) return; we.x = (K.p ? 1 : 0) - (K.l ? 1 : 0); we.y = (K.g ? 1 : 0) - (K.d ? 1 : 0); const l = Math.hypot(we.x, we.y); if (l > 1) { we.x /= l; we.y /= l } };
   const pusc = () => { gal = null; kam = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' };
   const zer = () => { for (const k in K) K[k] = 0; we.bieg = we.skok = we.nur = we.skokN = false; we.dx = we.dy = 0; pusc(); for (const b of [sk, nu]) b.classList.remove('w') };
 
-  const okna = stosOkien(G, { pauza: v => { if (v) { zer(); dymek('') } na.pauza?.(v) }, fokusGry: () => pl.focus({ preventScroll: true }) });
+  const okna = stosOkien(G, { pauza: v => { if (v) { zer(); dymek(''); my?.pusc() } else my?.wroc(); na.pauza?.(v) }, fokusGry: () => pl.focus({ preventScroll: true }) });
 
   // ——— komunikaty
   let dymCzas = 0; const dymek = t => { clearTimeout(dymCzas); dym.textContent = t || ''; dym.classList.toggle('w', !!t); if (t) dymCzas = setTimeout(() => dym.classList.remove('w'), Math.min(8000, Math.max(3600, 2400 + t.length * 55))) };
@@ -109,6 +110,7 @@ export function panel(el, o) {
   };
   const a1 = klawisz(true), a2 = klawisz(false); addEventListener('keydown', a1); addEventListener('keyup', a2); addEventListener('blur', zer);
 
+  if (!dot) my = mysz({ pl, we, ust: () => ust, okien: () => okna.ile(), pauza: () => pauzaMenu(), akcja: () => !!akc, podpowiedz: opiszKlaw });
   // ——— mysz i palce na obrazie: lewa połowa = gałka pod kciukiem, reszta = rozglądanie
   const R = 46;
   pl.addEventListener('pointerdown', ev => {
@@ -118,6 +120,7 @@ export function panel(el, o) {
     else if (kam == null) kam = { id: ev.pointerId, x: ev.clientX, y: ev.clientY };
   });
   pl.addEventListener('pointermove', ev => {
+    if (my?.jest()) { kam = null; return }
     if (gal && ev.pointerId == gal.id) { let x = (ev.clientX - gal.x) / R, y = (ev.clientY - gal.y) / R; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l } ga.firstChild.style.transform = `translate(${x * R}px,${y * R}px)`; const m = Math.max(0, Math.min(1, (Math.min(l, 1) - .12) / .8)); we.x = l ? x / Math.min(1, l) * m : 0; we.y = l ? -y / Math.min(1, l) * m : 0; we.biegG = l > 1.25 }
     else if (kam && ev.pointerId == kam.id) { const q = (ev.pointerType == 'mouse' ? 1 : 1.5) * ust.czulosc; we.dx += (ev.clientX - kam.x) * q * (ust.odwrocX ? -1 : 1); we.dy += (ev.clientY - kam.y) * q * (ust.odwrocY ? -1 : 1); kam.x = ev.clientX; kam.y = ev.clientY }
   });
@@ -165,6 +168,6 @@ export function panel(el, o) {
       const z = b('gra-glowny', 'Zostaję tu', () => okna.zamknij(w)); b('', 'Przejrzyj dziennik', () => { okna.zamknij(w); otworzDziennik() }); if (od) b('', 'Od początku', () => { okna.zamknij(w); od() });
       const w = okna.otworz({ el: el_, nazwa: 'koniec', fokus: z });
     },
-    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); clearTimeout(dymCzas); kolejka.zniszcz(); G.remove() }
+    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); clearTimeout(dymCzas); my?.zniszcz(); kolejka.zniszcz(); G.remove() }
   };
 }

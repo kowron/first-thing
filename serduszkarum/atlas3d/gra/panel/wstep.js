@@ -18,7 +18,7 @@ const KLAWISZE = `<svg viewBox="0 0 420 190" role="img" aria-label="WASD lub str
 <g fill="#fff" font-size="15" font-weight="800" text-anchor="middle" font-family="inherit">
 ${klaw(78, 30, 'W')}${klaw(40, 66, 'A')}${klaw(78, 66, 'S')}${klaw(116, 66, 'D')}<text x="95" y="118" font-size="13">chodzisz (albo strzałki)</text>
 <g transform="translate(308 30)"><rect x="0" y="0" width="46" height="68" rx="23" fill="#fff0e6" fill-opacity=".14" stroke="#fff0e6" stroke-opacity=".75" stroke-width="2"/><path d="M23 0v24M0 26h46" stroke="#fff0e6" stroke-opacity=".75" stroke-width="2"/></g>
-<path d="M290 64h-18m6-6l-7 6 7 6M372 64h18m-6-6l7 6-7 6" stroke="#ffd45e" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="331" y="118" font-size="13">rozglądasz się (przeciągnij)</text>
+<path d="M290 64h-18m6-6l-7 6 7 6M372 64h18m-6-6l7 6-7 6" stroke="#ffd45e" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="331" y="118" font-size="13">rozglądasz się myszą</text>
 ${klaw(36, 134, 'spacja', 118)}<text x="178" y="155" font-size="13" text-anchor="start">skok</text>${klaw(234, 134, 'E')}<text x="276" y="155" font-size="13" text-anchor="start">wejdź</text>${klaw(332, 134, 'F')}<text x="374" y="155" font-size="13" text-anchor="start">więcej</text>
 </g></svg>`;
 

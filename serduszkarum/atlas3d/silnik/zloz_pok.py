@@ -5,11 +5,13 @@
   atlas/plansze/p/          – osiem plansz w paczkach (obrazy: buduj_plansze.js --uklad p – przerysowuje tylko zmienione ujęcia)
   app_atlas_pok.js / .css   – osadzenie w stronie działu (zakładka „Atlas”, przyciski „W atlasie”)
 Silnik, panel, ciało i osie naczyń strona bierze z ../serduszkarum/atlas/3d/ – tu ich nie ma.
-python3 silnik/zloz_pok.py [--bez-sklejania] [--rysuj-plansze] [--bez-plansz] [--strona] (--strona: próbna strona Brzuszka i Serduszkarum obok siebie w T3/proba_brz)"""
+  gra/                      – tylko z --gra: ludzik w rogu atlasu i gra „Spacer po przewodzie” (gra/wejscie/zloz_gre.py; --buduj = najpierw zbuduj grę)
+python3 silnik/zloz_pok.py [--bez-sklejania] [--rysuj-plansze] [--bez-plansz] [--gra [--buduj]] [--strona] (--strona: próbna strona Brzuszka i Serduszkarum obok siebie w T3/proba_brz)
+Zmienne WYJSCIE_POK i PROBA_BRZ: inne katalogi wyniku i próby (żeby dwie osoby nie nadpisywały sobie plików)."""
 import json, os, re, shutil, subprocess, sys
 sys.dont_write_bytecode = True; TU = os.path.dirname(os.path.abspath(__file__)); T3 = os.path.dirname(TU); sys.path.insert(0, TU); sys.path.insert(0, T3+'/lib')
 from pakuj_dane import pakuj
-R = os.environ.get('SERDUSZKARUM', '/home/user/first-thing/serduszkarum'); BRZ = os.environ.get('BRZUSZEK', '/home/user/first-thing/brzuszek'); A = os.path.join(os.path.dirname(T3), 'atlas56'); W = T3+'/wyjscie_pok'; AT = W+'/atlas'
+R = os.environ.get('SERDUSZKARUM', '/home/user/first-thing/serduszkarum'); BRZ = os.environ.get('BRZUSZEK', '/home/user/first-thing/brzuszek'); A = os.path.join(os.path.dirname(T3), 'atlas56'); W = os.environ.get('WYJSCIE_POK', T3+'/wyjscie_pok'); AT = W+'/atlas'
 czyt = lambda p: open(p, encoding='utf8').read()
 def zapisz(p, t): os.makedirs(os.path.dirname(p), exist_ok=True); open(p+'.tmp', 'w', encoding='utf8').write(t); os.replace(p+'.tmp', p)
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
@@ -109,7 +111,7 @@ def mniej(t, jak):
 def osadzenie(X, rap):
     """kod wstawiany w stronę działu: mały (ok. 10 KB), reszta pobiera się po otwarciu atlasu"""
     j = czyt(TU+'/osadzenie_pok.js')
-    for a, b in (('/*NOTATKI*/{}', js(X['notatki'])), ('/*OPCJE*/', czyt(TU+'/osadzenie_pok_opcje.js'))):
+    for a, b in (('/*NOTATKI*/{}', js(X['notatki'])), ('/*OPCJE*/', czyt(TU+'/osadzenie_pok_opcje.js')), ('/*GRA*/0', '1' if '--gra' in sys.argv else '0')):
         if j.count(a) != 1: raise SystemExit('BŁĄD: brak znacznika '+a)
         j = j.replace(a, b)
     zapisz(W+'/app_atlas_pok.js', '/* ===== Atlas 3D układu pokarmowego – osadzenie (T3/silnik/osadzenie_pok.js, składa zloz_pok.py) ===== */\n'+mniej(j, 'js')); zapisz(W+'/app_atlas_pok.css', '/* atlas 3D układu pokarmowego (zloz_pok.py) */\n'+mniej(czyt(TU+'/osadzenie_pok.css'), 'css'))
@@ -118,5 +120,7 @@ def osadzenie(X, rap):
     rap.append('strona działu cięższa o %.1f KB' % (kb(W+'/app_atlas_pok.js')+kb(W+'/app_atlas_pok.css')))
 if __name__ == '__main__':
     rap = []; X = zbuduj(rap); osadzenie(X, rap)
+    if '--gra' in sys.argv:       # osobny krok: ludzik i gra w brzuszek/gra/ (bez tej opcji atlas jest dokładnie taki jak dotąd, bez przycisku)
+        sys.path.insert(0, T3+'/gra/wejscie'); import zloz_gre; zloz_gre.zloz(rap, sys.argv[1:])
     if '--strona' in sys.argv: import latki_brz; latki_brz.proba(rap)
     print('\n'.join(rap))

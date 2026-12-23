@@ -1,14 +1,17 @@
 // Cała trasa: cztery duże światy we wspólnych milimetrach atlasu – gora (wargi → wpust), cienkie (żołądek → zastawka krętniczo-kątnicza, jedna rura), grube (jelito ślepe → odbyt), wyrostek – i przejścia między nimi bez cięcia.
 // Każdy świat ma to samo API: ru, g, K, karty, wejscia, wsp, przystanki, kraina(s), ramka(w), otworz, zblizenie, rytm, pchnij, rysuj(e), dobuduj(s, ms, przód, tył, kierunek), unos?(g).
-import { cl, gl, lerp, TAU } from '../silnik/rura.js'; import { gora } from './gora.js'; import { zoladek } from './zoladek.js'; import { jelita } from './jelita.js'; import { polacz } from './wpust.js'; import { otwarcie } from './zastawka.js';
+import { cl, gl, lerp, TAU } from '../silnik/rura.js'; import { gora } from './gora.js'; import { zoladek } from './zoladek.js'; import { jelitaKroki } from './jelita.js'; import { polacz } from './wpust.js'; import { otwarcie } from './zastawka.js';
 const { max, min, abs, sin } = Math;
 /** o: {dane: {trasa, usta, zoladek, jelita} (json-y torów), jakosc, telefon, naNowy(swiat)} */
 export function calosc({ dane, jakosc = 1, telefon, naNowy }) {
   const go = zGory(gora({ tor: dane.usta, przelykTor: dane.zoladek.tory.find(t => t.id == 'p-przelyk'), jakosc })), J = { swiaty: { gora: go }, lista: [go], KOLEJ: ['gora', 'cienkie', 'grube', 'wyrostek'], stan: { final: 0, zew: 0, prosi: 0, otw: 0 }, przejscia: {}, FINAL: null, start: { sw: go, s: go.start.s, x: go.start.x }, auto: () => null, sasiedzi: () => [], gotowe: false };
   naNowy?.(go); let jl = null, wp = null;
   /** reszta trasy powstaje w tle zaraz po starcie (albo od razu, gdy ktoś skacze z mapy) */
-  J.dolacz = () => { if (J.gotowe) return; J.gotowe = true; const prz = zoladek(dane.zoladek, dane.trasa); jl = jelita({ tor: dane.jelita, jakosc, telefon, przed: prz }); Object.assign(J.swiaty, jl.swiaty); J.lista.push(...jl.lista); J.FINAL = jl.FINAL; J.stan = Object.assign(jl.stan, { final: 0 }); J.zoladek = prz;
-    const C = jl.swiaty.cienkie, B = jl.swiaty.grube, za = B.wsp.zastawka, ru = C.ru, w = C.wsp.wpust; wp = polacz(go, C); for (const m of C.mat.slice(0, 1)) m.uniforms.uZblM.value = 0;
+  let praca = null; J.dolacz = () => { if (J.gotowe) return; praca ||= kroki(); while (!praca.next().done); };
+  /** jeden krok dołączania; true = cała trasa gotowa */
+  J.krok = () => { if (J.gotowe) return true; praca ||= kroki(); return !!praca.next().done };
+  function* kroki() { const prz = zoladek(dane.zoladek, dane.trasa); jl = yield* jelitaKroki({ tor: dane.jelita, jakosc, telefon, przed: prz, katGrube: dane.trasa.katGrube }); yield; J.gotowe = true; Object.assign(J.swiaty, jl.swiaty); J.lista.push(...jl.lista); J.FINAL = jl.FINAL; J.stan = Object.assign(jl.stan, { final: 0 }); J.zoladek = prz;
+    const C = jl.swiaty.cienkie, B = jl.swiaty.grube, za = B.wsp.zastawka, ru = C.ru, w = C.wsp.wpust; wp = polacz(go, C); C.mat[0].uniforms.uZblM.value = 1;
     // powrót: bąbel powietrza (odbicie) unosi maskotkę z krzywizny większej do wpustu
     C.wejscia.push({ id: 'do-przelyku', n: 'powrót do przełyku', s: dane.trasa.babel?.s ?? w.s + 6, th: dane.trasa.babel?.th ?? .72, kr: 0, rura: 'przelyk', przycisk: 'Unieś się z bąblem powietrza do wpustu', zasieg: 3.2, wys: .3 }); wp.w = C.wejscia[C.wejscia.length - 1];
     const Tk = go.ru.v3(go.ru.T, go.ru.L), kon = go.ru.v3(go.ru.C, go.ru.L), pt = (d, b) => kon.clone().addScaledVector(Tk, d).addScaledVector(ru.v3(ru.U, w.s), b || 0), k = ru.skala(wp.sB);
@@ -22,6 +25,7 @@ export function calosc({ dane, jakosc = 1, telefon, naNowy }) {
     J.auto = G => G.sw == go && G.s > wp.sA ? 'wpust' : jl.auto(G);
     // karty i wejścia dopięte z tresc/rozmieszczenie.json (kraina poza żołądkiem): patrz karty.js
     for (const x of jl.lista) naNowy?.(x) };
+  J.kroki = kroki;
   /** czy przez zamknięte wejście (zastawka od strony kątnicy) da się teraz przejść */
   J.otwarte = w => w.id == 'zastawka' && J.stan.otw > .45 ? 'kretnica' : null;
   J.swiat = id => { if (!J.swiaty[id]) J.dolacz(); return J.swiaty[id] };

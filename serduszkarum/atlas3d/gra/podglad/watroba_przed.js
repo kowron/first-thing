@@ -1,0 +1,7 @@
+// strona próbna SWIAT-WATROBA: sama dwunastnica (cudza kraina, tylko czytana) + wątroba; układ „J” taki jak w swiat/calosc.js
+import * as THREE from 'three'; import { cl, gl, lerp, TAU } from '../silnik/rura.js'; import { ciag } from '../swiat/ciag.js'; import dw from '../swiat/dwunastnica.js'; import { watroba, zBrodawka } from '../swiat/watroba.js';
+const { atan2, hypot, PI } = Math, kr = d => d - TAU * Math.round(d / TAU);
+export function calosc({ dane, jakosc = 1, telefon, naNowy }) {
+  const T = Object.fromEntries(dane.zoladek.tory.map(t => [t.id, t])), Br = new THREE.Vector3(-48.5, -117, 1020); const bud = a => ciag({ id: 'cienkie', n: 'Dwunastnica', jakosc, telefon, gora: [0, 0, 1], skret: () => a, wygladz: 5, koniecA: 6, odcinki: [{ id: 'dwunastnica', n: 'Dwunastnica', k: { ...zBrodawka(dw), karty: [] }, tor: T['p-dwunastnica'], od: 0, do: .61 }], wsp(K, ru) { const g = ru.gdzie(Br, 80), w = { zwieracz: -20, brodawka: { s: g.s, th: atan2(g.x, -g.y) } }; return w } });
+  let D = bud(0); const t0 = performance.now(); D = bud(kr(.95 - D.wsp.brodawka.th)); D.przystanki ||= []; const w = watroba({ tor: JSON.parse(JSON.stringify(dane.watroba)), jakosc, telefon, dwunastnica: D }); console.log('budowa świata', Math.round(performance.now() - t0), 'ms');
+  const J = { ...w, swiaty: { cienkie: D, ...w.swiaty }, lista: [D, ...w.lista], KOLEJ: [], stan: Object.assign(w.stan, { final: 0, zew: 0, prosi: 0 }), start: { sw: D, s: D.wsp.brodawka.s - 9, x: 0 }, gotowe: true, FINAL: null, dolacz() { } }; for (const x of J.lista) naNowy?.(x); return J }
