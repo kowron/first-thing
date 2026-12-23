@@ -6,3 +6,4 @@
 - [składający, 22:00] Zgłoszenie 12 w GRA.md: podpisane mają być przede wszystkim rzeczy WYSTAJĄCE ze ścian i zagłębienia (to, co gracz widzi i o co pyta), w każdej krainie; ruch przejmuje FIZYKA (gra_f).
 - 21:07 jama ustna, gardło, przełyk, żołądek, dwunastnica podpisane i sprawdzone głębią obrazu; dalej jelita, potem mikroświaty (warstwy z Junqueiry).
 - [składający, 22:13] Podpisy przydadzą się w nocy do pytań „pokaż to w świecie”: daj proste wywołania ukryj()/pokaz(), podswietl(id) i traf(x, y) → id struktury pod palcem. Mikroskopowe nazwy wyłącznie z Junqueiry rozdz. 15 i 16.
+- 21:13 mikroświaty i narządy wersji 2 mają podpisy (warstwy i komórki z tej samej kraty co cieniowanie); trwają próby 6×4 wszędzie. Dalej: tablet, koszt, stukanie, przełącznik, przekazanie.

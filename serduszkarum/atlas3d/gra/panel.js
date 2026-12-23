@@ -6,7 +6,7 @@ import { e, guzik, esc, IKONY } from './panel/pomoc.js';
 import { czytaj, zapisz, ustawienia, odkryte, odkryj } from './panel/magazyn.js';
 import { BAZA, KR, krainaZNazwy, ustawDane } from './panel/dane.js';
 import { okna as stosOkien } from './panel/okna.js';
-import { kolejkaKart, otworzKarte, kartaHTML } from './panel/karta.js';
+import { kolejkaKart, otworzKarte, kartaHTML, zdjecie } from './panel/karta.js';
 import { dziennik } from './panel/dziennik.js';
 import { mapa } from './panel/mapa.js';
 import { ekranTematow, oknoTematow, dokad, stanTematu, tematKarty } from './panel/tematy.js';
@@ -75,7 +75,7 @@ export function panel(el, o) {
   let kraina = null;
   const wiecej = (k, spis = null) => { if (k) otworzKarte(okna, k, { idz: przenies, spis }) }; // okno zatrzymuje świat (okna → na.pauza)
   const stanKarty = k => { const s = stanTematu(tematKarty(k)); return s ? `${s.ile} z ${s.n}, ${s.t.n}` : '' };
-  const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, naRozwin: () => na.rozwin?.(), wiecej });
+  const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, naRozwin: () => na.rozwin?.(), wiecej, foto: id => zdjecie(okna, id) });
 
   // ——— dziennik, mapa, ustawienia, pauza
   const licznik = () => { const n = czytaj('nowe', 0), em = dz.querySelector('em'); em.hidden = !n; em.textContent = n > 99 ? '99+' : n; dz.setAttribute('aria-label', `Dziennik miejsc (J)${n ? ', nowe: ' + n : ''}`) };
@@ -134,7 +134,7 @@ export function panel(el, o) {
   });
   const koniecDotyku = ev => { if (gal && ev.pointerId == gal.id) { gal = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' } if (kam && ev.pointerId == kam.id) kam = null };
   for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) pl.addEventListener(t, koniecDotyku);
-  pl.addEventListener('wheel', ev => { we.zoom += Math.sign(ev.deltaY); ev.preventDefault() }, { passive: false }); pl.addEventListener('contextmenu', ev => ev.preventDefault());
+  pl.addEventListener('wheel', ev => { if (!kolejka.przewin(ev.deltaY)) we.zoom += Math.sign(ev.deltaY); ev.preventDefault() }, { passive: false }); pl.addEventListener('contextmenu', ev => ev.preventDefault());
   // guziki trzymane: dotyk i klawiatura
   const trzymany = (b, f) => {
     const wl = v => { b.classList.toggle('w', v); f(v) };
@@ -151,7 +151,7 @@ export function panel(el, o) {
   roz();
 
   return {
-    G, pl, we, dot, tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600, get obrot() { return Ob.stopnie }, /** 1, gdy na niskim ekranie po lewej leży otwarta karta – kamera odsuwa wtedy maskotkę w prawo */ get zKarta() { return G.classList.contains('gra-niski') && ka.classList.contains('w') && !ka.classList.contains('zw') && !okna.ile() ? 1 : 0 }, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
+    G, pl, we, dot, tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600, get obrot() { return Ob.stopnie }, /** o ile (w połowach szerokości) przesunąć obraz, żeby otwarta karta nie zasłaniała maskotki: panel kuleczki leży z prawej, tabliczka na niskim ekranie z lewej */ get zKarta() { const C = ka.classList; return !C.contains('w') || C.contains('zw') || okna.ile() ? 0 : C.contains('cala') ? -Math.min(.6, (ka.offsetWidth + 12) / G.clientWidth) : G.classList.contains('gra-niski') ? .17 : 0 }, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
     get ust() { return ust }, get jakosc() { return JAKOSC[ust.jakosc] || null },
     gotowe() {
       st.classList.add('z'); setTimeout(() => st.remove(), 900); licznik(); odswiezRog();

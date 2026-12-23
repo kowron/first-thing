@@ -12,6 +12,10 @@ def mniej(t, jak):
     if r.returncode: raise SystemExit('BŁĄD esbuild: '+r.stderr[-600:])
     return r.stdout
 def zloz(rap, arg=()):
+    if '--wkrotce' in arg:       # tylko zapowiedź: maskotka w rogu z napisem „Gra w trakcie robienia”, bez pliku gry
+        N = W+'_nowa_%d' % os.getpid(); shutil.rmtree(N, ignore_errors=True); os.makedirs(N)
+        open(N+'/wejscie.js', 'w', encoding='utf8').write(mniej(czyt(T3+'/silnik/wejscie_wkrotce.js'), 'js')); open(N+'/wejscie.css', 'w', encoding='utf8').write(mniej(czyt(T3+'/silnik/wejscie_gry.css')+czyt(T3+'/silnik/wejscie_wkrotce.css'), 'css')); shutil.copyfile(D+'/ludzik.webp', N+'/ludzik.webp')
+        shutil.rmtree(W, ignore_errors=True); os.rename(N, W); rap.append('gra: tylko zapowiedź (3 pliki, bez gry)'); return
     W2 = '--wersja2' in arg
     N = W+'_nowa_%d' % os.getpid(); shutil.rmtree(N, ignore_errors=True); os.makedirs(N)
     if '--buduj' in arg:

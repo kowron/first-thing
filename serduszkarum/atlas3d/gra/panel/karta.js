@@ -15,31 +15,35 @@ const P_ = (t, kl = '') => akapity(t).map(a => `<p${kl ? ` class="${kl}"` : ''}>
 /** punkt listy: „Nazwa – opis” ma pogrubioną nazwę */
 const punkt = p => { const m = /^([^–:.]{2,44}?)( – |: )(.+)$/s.exec(p); return m && m[1].trim().split(/\s+/).length <= 5 ? `<b>${esc(m[1])}</b>${esc(m[2])}${esc(m[3])}` : esc(p) };
 
-/** treść karty krótkiej. kol = karta z kuleczki: { nowa, cofniete, wstecz, naprzod, licz } */
+/** wspólna treść pełnej karty: wstęp pogrubiony, akapity, punkty, tabela, ramka kliniczna, zdjęcia preparatów */
+const tabela = t => t ? `<div class="gra-tab" tabindex="0" role="region" aria-label="Tabela"><table>${t.map((w, i) => `<tr>${w.map(c => i ? `<td>${esc(c)}</td>` : `<th scope="col">${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>` : '';
+const tresc = k => `${P_(k.kr, 'wstep')}${P_(k.wi)}${k.punkty ? `<ul>${lista(k.punkty).map(p => `<li>${punkt(p)}</li>`).join('')}</ul>` : ''}${tabela(k.tab)}${k.klin ? `<div class="gra-klin"><b>W klinice</b>${P_(k.klin)}</div>` : ''}${k.zr == 'J' ? preparatyKarty(k).slice(0, 2).map(figura).join('') : ''}`;
+/** karta w świecie. Tabliczka Bochenka: krótka. Kuleczka (kol = { nowa, cofniete, wstecz, naprzod, licz }): od razu PEŁNA karta w panelu z prawej, przewijana palcem; świat stoi, dopóki gracz czyta (tematy.js), a obok dalej go widać i można się rozglądać */
 export function kartaHTML(k, kol = null) {
-  const J = k.zr == 'J', wi = J && (k.wi || k.punkty || k.tab), c = `<button type="button" class="gra-zam" data-a="schowaj" aria-label="Schowaj kartę">${IKONY.x}</button><h3>${esc(k.t)}</h3>${nazwa(k)}${P_(k.kr)}`;
-  const zn = kol ? `<div class="gra-zn${kol.nowa ? ' nowa' : ''}">${kol.nowa ? '<b>+1</b><span>nowa kuleczka</span>' : `<span>${kol.cofniete ? 'zebrana wcześniej' : 'już zebrana'}</span>`}${kol.licz ? `<i>${esc(kol.licz)}</i>` : ''}</div>` : '';
-  const rz = kol ? `<div class="gra-rzad"><button type="button" class="gra-krok gra-cof" data-a="wstecz" aria-label="Poprzednio zebrana kuleczka"${kol.wstecz ? '' : ' disabled'}>${IKONY.lewo}</button>${kol.naprzod ? `<button type="button" class="gra-krok gra-cof" data-a="naprzod" aria-label="Następna zebrana kuleczka">${IKONY.prawo}</button>` : ''}${wi ? '<button type="button" class="gra-wi" data-a="wiecej">Więcej<kbd>F</kbd></button>' : ''}<button type="button" class="gra-nast" data-a="schowaj">Zamknij<kbd>Q</kbd></button></div>` : wi ? '<button type="button" class="gra-wi" data-a="wiecej">Więcej<kbd>F</kbd></button>' : '';
-  return J ? `${zrodlo(k)}<div class="cialo">${zn}<div class="tr">${c}</div>${rz}</div>` : `<div class="cialo">${zrodlo(k)}${c}${rz}</div>`;
+  const zam = `<button type="button" class="gra-zam" data-a="schowaj" aria-label="Schowaj kartę">${IKONY.x}</button>`;
+  if (!kol) { const c = `${zam}<h3>${esc(k.t)}</h3>${nazwa(k)}${P_(k.kr)}`; return k.zr == 'J' ? `${zrodlo(k)}<div class="cialo"><div class="tr">${c}</div>${k.wi || k.punkty || k.tab ? '<button type="button" class="gra-wi" data-a="wiecej">Więcej<kbd>F</kbd></button>' : ''}</div>` : `<div class="cialo">${zrodlo(k)}${c}</div>` }
+  const zn = `<div class="gra-zn${kol.nowa ? ' nowa' : ''}">${kol.nowa ? '<b>+1</b><span>nowa kuleczka</span>' : `<span>${kol.cofniete ? 'zebrana wcześniej' : 'już zebrana'}</span>`}${kol.licz ? `<i>${esc(kol.licz)}</i>` : ''}</div>`;
+  return `${zrodlo(k)}<div class="cialo">${zam}${zn}<div class="tr" tabindex="0" role="region" aria-label="Treść karty"><h2>${esc(k.t)}</h2>${nazwa(k)}${tresc(k)}</div><div class="gra-rzad"><button type="button" class="gra-krok gra-cof" data-a="wstecz" aria-label="Poprzednio zebrana kuleczka"${kol.wstecz ? '' : ' disabled'}>${IKONY.lewo}</button><button type="button" class="gra-krok gra-cof" data-a="naprzod" aria-label="Następna zebrana kuleczka"${kol.naprzod ? '' : ' disabled'}>${IKONY.prawo}</button><button type="button" class="gra-glowny" data-a="schowaj">Idę dalej<kbd>Q</kbd></button></div></div>`;
 }
 const chip = k => `<button type="button" class="gra-pasek" data-a="rozwin" aria-label="Rozwiń kartę: ${esc(k.t)}">${IKONY[k.zr] || ''}<span><b>${k.zr == 'J' ? 'Junqueira' : 'Bochenek'} · ${esc(strona(k))}</b>${esc(k.t)}</span></button>`;
 
 /** kolejka kart w świecie. el = kontener; naRozwin() – gra liczy czas karty od nowa; wiecej(k) */
-export function kolejkaKart(el, { zamrozone, szeroki, naRozwin, wiecej }) {
+export function kolejkaKart(el, { zamrozone, szeroki, naRozwin, wiecej, foto }) {
+  const kl = () => k.zr + (spok ? ' cala' : ''); // cala = pełna karta z kuleczki, panel z prawej
   const MIN = 4; // s – tyle karta zostaje, zanim zastąpi ją następna
   // karty z kuleczek w kolejności zbierania (na początku: ostatnie z zapisu), nr = ta na ekranie; gracz cofa się do poprzednich
   let spok = false, zebr = null, nr = -1, nowa = false, licz = ''; const lista_ = () => zebr ||= Object.entries(odkryte()).filter(([id]) => BAZA.po[id]?.zr == 'J').sort((a, b) => a[1] - b[1]).slice(-30).map(([id]) => BAZA.po[id]);
   const kol = () => spok ? { nowa: nowa && nr == zebr.length - 1, cofniete: nr < zebr.length - 1, wstecz: nr > 0, naprzod: nr < zebr.length - 1, licz: nr == zebr.length - 1 ? licz : '' } : null;
   let k = null, stan = 'brak', wiek = 0, czeka = null, trzyma = false, najechana = false;
   const czas = x => Math.min(20, Math.max(10, 6 + String(x.kr || '').split(/\s+/).length * .42)) * (szeroki() ? 1.4 : 1);
-  function pelna() { stan = 'pelna'; wiek = 0; el.className = 'gra-karta w ' + k.zr; el.innerHTML = kartaHTML(k, kol()) }
-  function pokaz(x, z = false) { spok = z; k = x; czeka = null; najechana = false; el.className = 'gra-karta ' + k.zr; el.innerHTML = kartaHTML(k, kol()); void el.offsetWidth; pelna() }
+  function pelna() { stan = 'pelna'; wiek = 0; el.className = 'gra-karta w ' + kl(); el.innerHTML = kartaHTML(k, kol()) }
+  function pokaz(x, z = false) { spok = z; k = x; czeka = null; najechana = false; el.className = 'gra-karta ' + kl(); void el.offsetWidth; pelna() }
   /** wymiana karty na oczach gracza: stara odjeżdża (kopia), nowa wjeżdża z drugiej strony i raz rozbłyska – widać, że to inna karta. kier: 1 = nowa, −1 = cofnięcie */
   function wymien(x, kier) { const byla = stan == 'pelna' && k && k.id != x.id; if (byla) { const d = el.cloneNode(true), w = el.scrollTop; d.removeAttribute('aria-live'); d.setAttribute('aria-hidden', 'true'); d.setAttribute('inert', ''); for (const b of d.querySelectorAll('[id]')) b.removeAttribute('id'); d.classList.add(kier > 0 ? 'odL' : 'odP'); el.after(d); d.scrollTop = w; setTimeout(() => d.remove(), 420) } pokaz(x, true); el.scrollTop = 0; el.classList.remove('wjP', 'wjL'); void el.offsetWidth; el.classList.add(kier > 0 ? 'wjP' : 'wjL') }
   function krok(d) { const n = nr + d; if (!spok || n < 0 || n >= zebr.length) return; nr = n; wymien(zebr[n], d); naRozwin() }
   function zwin() { if (stan != 'pelna') return; const fok = el.contains(document.activeElement); stan = 'pasek'; wiek = 0; el.className = 'gra-karta w zw ' + k.zr; el.innerHTML = chip(k); if (fok) el.firstChild.focus({ preventScroll: true }) }
   function schowaj() { stan = 'brak'; k = null; spok = false; czeka = null; el.classList.remove('w') }
-  el.addEventListener('click', ev => { const a = ev.target.closest('[data-a]')?.dataset.a; if (a == 'rozwin') { pelna(); naRozwin(); (el.querySelector('.gra-wi') || el.querySelector('.gra-zam'))?.focus({ preventScroll: true }) } else if (a == 'wiecej') wiecej(k, spok ? zebr.map(q => q.id) : null); else if (a == 'wstecz' || a == 'naprzod') { krok(a == 'wstecz' ? -1 : 1); el.querySelector(`[data-a="${a}"]:not(:disabled)`)?.focus({ preventScroll: true }) } else if (a == 'schowaj') schowaj() });
+  el.addEventListener('click', ev => { const a = ev.target.closest('[data-a]')?.dataset.a; if (a == 'foto') foto?.(ev.target.closest('[data-id]').dataset.id); else if (a == 'rozwin' && k.zr == 'J') wiecej(k, zebr?.map(q => q.id)); else if (a == 'rozwin') { pelna(); naRozwin(); (el.querySelector('.gra-wi') || el.querySelector('.gra-zam'))?.focus({ preventScroll: true }) } else if (a == 'wiecej') wiecej(k); else if (a == 'wstecz' || a == 'naprzod') { krok(a == 'wstecz' ? -1 : 1); el.querySelector(`[data-a="${a}"]:not(:disabled)`)?.focus({ preventScroll: true }) } else if (a == 'schowaj') schowaj() });
   el.addEventListener('pointerenter', ev => { if (ev.pointerType == 'mouse') najechana = true }); el.addEventListener('pointerleave', () => { najechana = false });
   el.addEventListener('focusin', ev => { if (ev.target.matches(':focus-visible')) najechana = true }); el.addEventListener('focusout', ev => { if (!el.contains(ev.relatedTarget)) najechana = false });
   let ost = performance.now();
@@ -61,8 +65,10 @@ export function kolejkaKart(el, { zamrozone, szeroki, naRozwin, wiecej }) {
     wstecz: () => krok(-1), naprzod: () => krok(1),
     /** karta z kuleczki na ekranie → lista zebranych do przeglądania w pełnym oknie */
     spis: () => spok ? zebr.map(q => q.id) : null,
-    /** odejście ze spokojnego miejsca: karta zwija się sama jak każda inna */
-    odejdz() { if (!spok) return; spok = false; trzyma = false; wiek = 3; if (stan == 'pelna') el.innerHTML = kartaHTML(k) },
+    /** odejście ze spokojnego miejsca: karta zwija się do paska; dotknięcie paska otwiera ją znowu w całości */
+    odejdz() { if (!spok) return; if (stan == 'pelna') zwin(); spok = false; trzyma = false; wiek = 0 },
+    /** kółko myszy przy schwytanym kursorze przewija otwartą kartę z kuleczki; false = nie ma czego przewijać */
+    przewin(d) { const t = spok && stan == 'pelna' && el.querySelector('.tr'); if (!t) return false; t.scrollBy({ top: d, behavior: 'smooth' }); return true },
     obecna: () => k, schowaj, odswiez() { if (!k) return; el.innerHTML = stan == 'pasek' ? chip(k) : kartaHTML(k, kol()) }, zniszcz: () => clearInterval(zegar)
   };
 }
@@ -77,10 +83,8 @@ function figura(p) {
 export function pelnaHTML(k, { nieodkryta = false } = {}) {
   const kr = KR[k.kraina]?.n || '', gdzie = k.miejsce?.opis ? `<div class="gra-gdzie">${IKONY.idz}<span>${esc(kr)}${kr ? ' · ' : ''}${esc(k.miejsce.opis)}</span></div>` : '';
   if (nieodkryta) return `<div class="zr nie">Nieodkryte miejsce</div><div class="cialo" tabindex="-1">${gdzie}<h2 id="gra-tyt">To miejsce czeka na odkrycie</h2><p>${k.zr == 'J' ? 'W spokojnym miejscu obok leży kuleczka z opisem. Zbierz ją, a karta się otworzy.' : 'Opis pojawi się sam, gdy maskotka tam dojdzie.'}</p></div>`;
-  const tab = k.tab ? `<div class="gra-tab" tabindex="0" role="region" aria-label="Tabela"><table>${k.tab.map((w, i) => `<tr>${w.map(c => i ? `<td>${esc(c)}</td>` : `<th scope="col">${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>` : '';
-  const prep = k.zr == 'J' ? preparatyKarty(k).slice(0, 2).map(figura).join('') : '';
   const o = odkryte(), linki = [...new Set(lista(k.polacz).map(dzis))].filter(id => id != k.id).map(id => BAZA.po[id]).filter(Boolean).map(x => o[x.id] ? `<button type="button" class="gra-link ${x.zr}" data-a="karta" data-id="${esc(x.id)}">${IKONY[x.zr]}<span>${esc(x.t)}</span></button>` : `<button type="button" class="gra-link nie" data-a="karta" data-id="${esc(x.id)}"><i>?</i><span>Nieodkryte: ${esc(x.miejsce?.opis || KR[x.kraina]?.n)}</span></button>`).join('');
-  return `${zrodlo(k)}<div class="cialo" tabindex="-1">${gdzie}<h2 id="gra-tyt">${esc(k.t)}</h2>${nazwa(k)}${P_(k.kr, 'wstep')}${P_(k.wi)}${k.punkty ? `<ul>${lista(k.punkty).map(p => `<li>${punkt(p)}</li>`).join('')}</ul>` : ''}${tab}${k.klin ? `<div class="gra-klin"><b>W klinice</b>${P_(k.klin)}</div>` : ''}${prep}${linki ? `<div class="gra-linki"><h3>Zobacz też</h3>${linki}</div>` : ''}</div>`;
+  return `${zrodlo(k)}<div class="cialo" tabindex="-1">${gdzie}<h2 id="gra-tyt">${esc(k.t)}</h2>${nazwa(k)}${tresc(k)}${linki ? `<div class="gra-linki"><h3>Zobacz też</h3>${linki}</div>` : ''}</div>`;
 }
 
 /** powiększenie zdjęcia – podpis autorów i licencji zostaje widoczny */
