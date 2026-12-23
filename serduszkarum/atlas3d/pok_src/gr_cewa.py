@@ -18,7 +18,7 @@ def _ramka():
 A0, B0 = _ramka()
 def oś(s): f = lambda X: np.stack([np.interp(s, S0, X[:, j]) for j in range(3)], 1); P, T = f(P0), norma(f(T0)); A = f(A0); A = norma(A-T*(A*T).sum(1)[:, None]); return P, T, A, np.cross(T, A)
 # ——— promień średni i kształt przekroju
-RS = lambda s: np.interp(s, [0, 26, KON_SL, KON_SL+40, WST_K, ZGP_K, POP_K, ZGL_K, ZST_K, ZST_K+70, ESI_K-40, ESI_K, ESI_K+20, ODBYT-46, ODBYT-32, MIE_K, ODBYT-14, ODBYT], [23., 24.2, 23., 21.2, 20., 18.8, 18.4, 18., 17.2, 15.8, 14.6, 14.6, 16.4, 18.6, 17., 11.2, 8.9, 8.5])
+RS = lambda s: np.interp(s, [0, 26, KON_SL, KON_SL+40, WST_K, ZGP_K, POP_K, ZGL_K, ZST_K, ZST_K+70, ESI_K-40, ESI_K, ESI_K+20, ODBYT-46, ODBYT-32, MIE_K, ODBYT-14, ODBYT], [23., 24.2, 23.2, 22., 21.6, 21.8, 21.8, 21., 19.8, 17.8, 16.2, 15.4, 16.6, 18.6, 17., 11.2, 8.9, 8.5])
 WYP = lambda s: np.interp(s, [0, 8, KON_SL, ZGL_K, ZST_K, ZST_K+50, ESI_K-60, ESI_K-15, ESI_K], [.55, 1, 1, 1, .8, .45, .22, .06, 0])      # siła wypukleń; na esicy prawie giną, na odbytnicy brak
 rng0 = np.random.default_rng(7)
 def _wciecia():
@@ -54,7 +54,7 @@ def R_zew(s, kat, kopula=True):
     return ob
 def FALDY(s, kat, wys=5.2):
     """fałdy półksiężycowate od środka: na wcięciach, 1/3 obwodu"""
-    X, D, f = fala(s, kat); lob = np.clip(np.sin(np.pi*f), 0, 1)[None]**.5; return WYP(s)[:, None]*lob*wys*np.exp(-np.abs(D/1.25)**2.2)
+    X, D, f = fala(s, kat); lob = np.clip(np.sin(np.pi*f), 0, 1)[None]**.5; return WYP(s)[:, None]*lob*wys*np.exp(-np.abs(D/1.6)**2.4)
 def siatka_(s, kat, od=0., R=None): P, T, A, B = oś(s); R = (R_zew(s, kat) if R is None else R)+od; return P[:, None]+R[..., None]*(np.cos(kat)[None, :, None]*A[:, None]+np.sin(kat)[None, :, None]*B[:, None])
 def KAT(m, o=0.): return np.linspace(0, 2*np.pi, m, endpoint=False)+o
 def odcinek(a, b, m=45, ds=1.5):

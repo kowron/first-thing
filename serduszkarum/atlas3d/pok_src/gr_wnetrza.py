@@ -1,5 +1,7 @@
 """Jelito ślepe i okrężnica wstępująca otwarte od przodu (ryc. 179, 184), zastawka okrężnicy w całości i w przekroju, ujście wyrostka."""
-from gr_cewa import *; from nar_g import polacz; PI = np.pi
+from gr_cewa import *; from nar_g import polacz; import nar_g; PI = np.pi; _scena0 = nar_g.scena; _TLO = {}      # zacienienie zastawki liczone razem ze ścianą, na której leży
+def _scena(v, t): return _scena0(*lacz([(v, t), _TLO[len(v)]])) if len(v) in _TLO else _scena0(v, t)
+nar_g.scena = _scena
 def _g(s, K, R): P, T, A, B = oś(s); return P[:, None]+R[..., None]*(np.cos(K)[..., None]*A[:, None]+np.sin(K)[..., None]*B[:, None])
 def R_siatki(s, K, m=180):
     """R_zew na siatce kątów zależnych od s (interpolacja po kącie)"""
@@ -18,26 +20,27 @@ def dodaj(E):
     Pj, Tj, Aj, Bj = oś(s); jv = int(np.argmin(np.linalg.norm(Pj-JK*[0, 0, 1]-Pj*[1, 1, 0], axis=1))); sv = float(s[jv]); d = JK-Pj[jv]; kv = float(np.arctan2(d@Bj[jv], d@Aj[jv])); print('zastawka: s', round(sv, 1), 'kąt', round(np.degrees(kv)), 'odległość końca jelita krętego od osi', round(np.linalg.norm(d), 1))
     Rz = R_siatki(s, K); G = _g(s, K, Rz); n = norm_baz(s, K); br = sm(0, .05, u)*sm(0, .05, 1-u); ss = s[:, None]
     # zastawka: dwie wargi z poziomą szczeliną, na końcach wędzidełka
-    U = np.angle(np.exp(1j*(K-kv)))*RS(sv); w = ss-sv; el = np.sqrt(np.clip(1-(U/12.5)**2, 0, 1)); wal = 3.*np.exp(-((U/13.5)**2+(w/7.5)**2)**1.6); war = lambda z: 8.2*el**.8*np.exp(-np.abs((w-z*3.0)/2.35)**2.4); szcz = np.exp(-(w/1.05)**2)*np.clip(el*1.5, 0, 1); G_, D_ = war(1), war(-1); wed = 3.6*np.exp(-np.abs(w/1.7)**2.2)*sm(8.5, 12, np.abs(U))*np.clip(1-(np.abs(U)-11)/15, 0, 1)
-    ZA = np.maximum(np.maximum(G_, D_), np.maximum(wal, wed))-6.6*szcz*(np.abs(U) < 11.6); maska = np.exp(-((U/17.)**2+(w/11.)**2)**2)
+    U = np.angle(np.exp(1j*(K-kv)))*RS(sv); w = ss-sv; el = np.sqrt(np.clip(1-(U/12.5)**2, 0, 1)); wal = 3.*np.exp(-((U/13.5)**2+(w/7.5)**2)**1.6); war = lambda z: 8.2*el**.8*np.exp(-np.abs((w-z*3.5)/2.3)**2.6); szcz = np.exp(-np.abs(w/1.55)**3.)*np.clip(el*1.6, 0, 1)*(np.abs(U) < 11.8); G_, D_ = war(1), war(-1); wed = 3.6*np.exp(-np.abs(w/1.7)**2.2)*sm(8.5, 12, np.abs(U))*np.clip(1-(np.abs(U)-11)/15, 0, 1)
+    ZA = np.maximum(np.maximum(G_, D_), np.maximum(wal, wed)); ZA = ZA*(1-szcz)+.75*szcz; maska = np.exp(-((U/17.)**2+(w/11.)**2)**2)
     F = na_siatke(FALDY(s, KAT(180), 5.6), K)*(1-maska)*sm(6, 12, ss); F = gf(F, (.7, .7))
     # zastawka wyrostka: sierpowaty fałd od lewej i od góry ujścia
     q = np.angle(np.exp(1j*(K-np.radians(120)))); dl_ = np.linalg.norm(G-(G[0].mean(0)), axis=-1); ZW = 2.6*np.exp(-((dl_-6.4)/1.15)**2)*np.clip(1-(np.abs(q)/1.45)**2, 0, 1)**.6
-    mars = .22*np.sin(ss*.9+3*np.sin(K*3))*np.sin(K*7+ss*.13); WY = (np.maximum(np.maximum(F, ZW), 0)*(1-maska)+np.maximum(ZA, 0)*1.+mars)*br[None]; wm, wsl = 1.35, 1.15; Gm = G-n*wm; Gs = G-n*(wm+wsl+WY)[..., None]; Gm2 = G-n*(wm-.02)
-    c = int(np.searchsorted(s, KON_SL+20)); wd = [-46, 8]; UK = ['p-jelito-slepe', 'p-okreznica-wstepujaca', 'p-jelito-krete', 'p-jelito-czcze', 'p-punkt-mcburneya', 'p-punkt-lanza', 'p-tasma-swobodna', 'p-tasma-krezkowa', 'p-tasma-sieciowa', 'p-przyczepki-sieciowe', 'p-slepe-dno', 'p-wypuklenia-okreznicy', 'p-wciecia-polksiezycowate', 'p-krezka-jelita-slepego', 'p-krezeczka-wyrostka']; PO = ['slepe-otw-miesnie', 'slepe-otw-sluzowka', 'okr-otw-miesnie', 'okr-otw-sluzowka']; E['PO'] = PO; E['UK'] = UK; sc = lambda mm, w=wd, **k: dict(mm=mm, widok=w, ukryj=UK, pokaz=PO+['p-wyrostek-robaczkowy', 'krete-koniec'], szklo=['p-okreznica-poprzeczna'], **k); E['scO'] = sc
-    for ob, i, a, b, c1, c2, mm in (('slepe', 'p-slepe-wnetrze', 0, c+1, 1000, 3600, 105), ('okr', 'p-okreznica-wnetrze', c, len(s), 800, 2200, 105)):
-        B2(ob+'-otw-miesnie', *plyta(G[a:b], Gm[a:b]), 'miesien', i=i, cel=c1, bl=.5, lt=1, p=3, widok=wd, sc=sc(mm)); B2(ob+'-otw-sluzowka', *plyta(Gm2[a:b], Gs[a:b]), 'sluzowka', i=i, cel=c2, bl=.5, lt=1, p=3, widok=wd, sc=sc(mm))
+    mars = .22*np.sin(ss*.9+3*np.sin(K*3))*np.sin(K*7+ss*.13); WY = (np.maximum(np.maximum(F, ZW), 0)*(1-maska)+np.maximum(ZA, 0)*1.+mars)*br[None]; wm, wsl = 1.35, 1.15; Gm = G-n*wm; WB = (np.maximum(np.maximum(F, ZW), 0)*(1-maska)+np.clip(ZA, 0, .28)+mars)*br[None]; Gs = G-n*(wm+wsl+WY)[..., None]; Gb = G-n*(wm+wsl+WB)[..., None]; pole_z = np.maximum(np.maximum(G_, D_), np.maximum(wal, wed))      # Gb – ściana pod zastawką, sama zastawka jest osobną bryłą
+    Gm2 = G-n*(wm-.02)
+    c = int(np.searchsorted(s, KON_SL+20)); wd = [-46, 8]; UK = ['kosc-miedniczna', 'p-jelito-slepe', 'p-okreznica-wstepujaca', 'p-jelito-krete', 'p-jelito-czcze', 'p-punkt-mcburneya', 'p-punkt-lanza', 'p-tasma-swobodna', 'p-tasma-krezkowa', 'p-tasma-sieciowa', 'p-przyczepki-sieciowe', 'p-slepe-dno', 'p-wypuklenia-okreznicy', 'p-wciecia-polksiezycowate', 'p-krezka-jelita-slepego', 'p-krezeczka-wyrostka']; PO = ['zastawka-otw', 'slepe-otw-miesnie', 'slepe-otw-sluzowka', 'okr-otw-miesnie', 'okr-otw-sluzowka']; E['PO'] = PO; E['UK'] = UK; sc = lambda mm, w=wd, **k: dict(mm=mm, widok=w, ukryj=UK, pokaz=PO+['p-wyrostek-robaczkowy', 'krete-koniec'], szklo=['p-okreznica-poprzeczna'], **k); E['scO'] = sc
+    for ob, i, a, b, c1, c2, mm in (('slepe', 'p-slepe-wnetrze', 0, c+1, 1000, 3000, 105), ('okr', 'p-okreznica-wnetrze', c, len(s), 800, 2100, 105)):
+        B2(ob+'-otw-miesnie', *plyta(G[a:b], Gm[a:b]), 'miesien', i=i, cel=c1, bl=.5, lt=1, p=3, widok=wd, sc=sc(mm)); B2(ob+'-otw-sluzowka', *plyta(Gm2[a:b], Gb[a:b]), 'sluzowka', i=i, cel=c2, bl=.5, lt=1, p=3, widok=wd, sc=sc(mm))
     # łatki na śluzówce
     Go = Gs-n*.28; M = lambda F_: (lambda a, b: przytnij(a, b, F_.ravel()))(*lata_g(Go, 0, len(s), 0, m)); nz = lambda a, b: (a, b) if np.einsum('ij,ij->i', normalne(a, b), Pj[cKDTree(Pj).query(a)[1]]-a).sum() > 0 else (a, b[:, ::-1])
     def lt(i, F_, cel, mm, wd_=wd, **k): a, b = nz(*M(F_)); B2(i, a, b, 'obszar', cel=cel, bl=.25, lt=1, p=3, widok=wd_, sc=sc(mm, wd_)); return a
     wz = wid(-(np.cos(kv)*Aj[jv]+np.sin(kv)*Bj[jv])); wz = [int(np.clip(wz[0], -85, -40)), 8]; war_ = np.maximum(G_, D_)
-    a, b = nz(*(lambda g_: przytnij(g_[0]+(n*-.12).reshape(-1, 3), g_[1], (np.maximum(G_, D_)-3.4).ravel()))(lata_g(Go, 0, len(s), 0, m))); B2('zastawka-otw', a, b, 'sluzowka', i='p-zastawka-okreznicy', cel=700, bl=.3, lt=0, p=4, widok=wz)      # własna bryła: po wyborze zastawki wargi mają podpisy, ale nie są zamalowane
+    a, b = nz(*(lambda g_: przytnij(g_[0]+(n*.34).reshape(-1, 3), g_[1], (pole_z*br[None]-.62).ravel()))(lata_g(Go, 0, len(s), 0, m))); _TLO[len(a)] = lata_g(Gb, 0, len(s), 0, m); B2('zastawka-otw', a, b, 'sluzowka', i='p-zastawka-okreznicy', cel=1100, bl=.2, lt=0, p=4, widok=wz)      # własna bryła: po wyborze zastawki wargi mają podpisy, ale nie są zamalowane
     lt('p-warga-gorna-zastawki', np.where(w > .7, G_-2.6, -1.), 380, 46, wz); lt('p-warga-dolna-zastawki', np.where(w < -.7, D_-2.6, -1.), 380, 46, wz); prz = np.sign(np.angle(np.exp(1j*(0-kv)))) or 1      # przód = ku taśmie swobodnej (kąt 0)
     for i, z in (('p-wedzidelko-przednie', prz), ('p-wedzidelko-tylne', -prz)): lt(i, np.where(U*z > 9.5, wed-.9, -1.), 160, 46, wz)
     lt('p-zastawka-wyrostka', ZW-1.0, 180, 40, [-34, 26]); lt('p-faldy-polksiezycowate', F-1.6, 1100, 105)
     # ujścia: obwódka szczeliny zastawki i pierścień ujścia wyrostka
     t = np.linspace(0, 2*PI, 41); jj = lambda s_, k_: (int(np.argmin(abs(s-s_))), k_); O_ = []
-    for a in t: s_ = sv+1.25*np.sin(a); k_ = kv+9.6*np.cos(a)/RS(sv); j = int(np.argmin(abs(s-s_))); c_ = int(np.argmin(np.abs(np.angle(np.exp(1j*(K[j]-k_)))))); O_.append(Gs[j, c_]-n[j, c_]*.35)
+    for a in t: s_ = sv+2.0*np.sin(a); k_ = kv+10.4*np.cos(a)/RS(sv); j = int(np.argmin(abs(s-s_))); c_ = int(np.argmin(np.abs(np.angle(np.exp(1j*(K[j]-k_)))))); O_.append(Gs[j, c_]-n[j, c_]*.35)
     O_ = np.array(O_); O_ = np.stack([g1(O_[:, k], 1., mode='wrap') for k in range(3)], 1); L_('p-ujscie-jelita-kretego', np.vstack([O_, O_[:1]]), .32, p=3, widok=wz, sc=sc(50, wz)); E['ujscie_kretego'] = O_.mean(0)
     x0 = Gs[0].mean(0); nb = norma(oś(np.array([.5, 6.]))[0][1]-oś(np.array([.5, 6.]))[0][0]+np.array([0, 0, .6])); R.punkt('p-ujscie-wyrostka', 'S', x0+nb*.8, n=nb, r=2.6, lt=1, p=3, widok=[-34, 30], sc=sc(50, [-34, 30])); E['ujscie_wyrostka'] = x0
     # koniec jelita krętego dochodzący do zastawki od zewnątrz

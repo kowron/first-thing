@@ -1,6 +1,6 @@
 """Region „usta” – pola wokselowe głowy: jedno ciągłe światło (nos, jama ustna z przedsionkiem, gardło, krtań) i bryły, które w nie wystają (język, podniebienie miękkie, łuki, migdałki, wał trąbkowy, dziąsła, wargi).
 python3 pok_src/us_pola.py → cache/us_pola.pkl (słownik nazwa → (v, t)) + cache/us_pola.npz (pola potrzebne dalej). Współrzędne: X = x − M (M = −0,65: płaszczyzna pośrodkowa głowy); prawa strona z lustra."""
-import sys, os, time, pickle; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sys, os, time, pickle, re as re_; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nar_p import *; from scipy.ndimage import gaussian_filter as gf
 M = -.65; LU = 2*M; H = .5; t0 = time.time()
 def tik(*a): print(f'{time.time()-t0:5.1f}s', *a, flush=True)
@@ -118,9 +118,10 @@ if __name__ == '__main__':
         if k == 'g': F = mx(F, -mx(mx(AX-bb-.2, -171.4-Y), 1466.5-Z))
         W['dziaslo-'+k] = siatka_(F, .3, .1)
     # jamy (wypełnienia wybieranych pozycji) i warstwy ściany gardła
-    PION = mx(Y+111.5, 1444-Z); W['j-wlasciwa'] = siatka_(mx(mx(L1, PION), mx(AX-an-.2, -177-Y)), .5, .1); W['j-przedsionek'] = siatka_(mx(mx(PR-.25, -DS+.2), 0*Y-9), .4, .1); W['j-policzkowa'] = siatka_(mx(mx(PR-.35, -DS+.1), mx(-164-Y, -AX)), .4, .2)
+    PION = mx(Y+111.5, 1444-Z); W['j-wlasciwa'] = siatka_(mx(mx(L1, PION), UW-.25), .5, .1); W['j-przedsionek'] = siatka_(mx(mx(PR-.25, -DS+.2), 0*Y-9), .4, .1); W['j-policzkowa'] = siatka_(mx(mx(PR-.35, -DS+.1), mx(-164-Y, -AX)), .4, .2)
     GARD = mx(mx(L1, -PION), mx(Y+0*Z+84, -123.8-Y)); GARD = mx(GARD, -mx(KR, -Y-140)); W['j-gardlo'] = siatka_(GARD, .5, .1); zn = 1470.; W['g-nosowa'] = siatka_(mx(GARD, 1469.5+.55*np.clip(-104-Y, 0, 30)-Z), .5, .1); W['g-ustna'] = siatka_(mx(GARD, mx(Z-(1469.3+.55*np.clip(-104-Y, 0, 30)), 1437.4-Z)), .5, .2); W['g-krtaniowa'] = siatka_(mx(GARD, Z-1437.2), .5, .1); tik('jamy')
     yk = (li(oz, (1384, -90.5), (1412, -94), (1424, -100), (1437, -104.5), (1466, -106.5), (1471, -112), (1480, -120.5), (1512, -121))[None, None]); OTW = yk-Y          # ściana tylna i boczne; z przodu trzy otwory
-    sk = lambda a, b, *q: siatka_(mx(mx(mx(G-b, -(G-a)), OTW), mx(1385-Z, Z-STROP(oy)[None, :, None]-1.5) if not q else mx(mx(1385-Z, Z-STROP(oy)[None, :, None]-1.5), q[0])), .7, .1)
-    W['gardlo'] = sk(.3, 2.3); W['w-sluzowa'] = sk(.1, 1.); W['w-wloknista'] = sk(1., 2.); W['bl-podstawna'] = sk(1.05, 2.6, 1486.5-Z); W['w-sprezysta'] = sk(1.05, 2.1, Z-1452); tik('ściana gardła')
-    pickle.dump(dict(W=W, Pl=Pl), open(T3+'/cache/us_pola.pkl', 'wb')); np.savez_compressed(T3+'/cache/us_pola.npz', J=J.astype('f2'), SP=SP.astype('f2'), GU=GU.astype('f2'), GL=GL.astype('f2'), TG=TG.astype('f2'), TD=TD.astype('f2'), L1=L1.astype('f2'), KP=KP.astype('f2'), PRZ=PRZ.astype('f2'), UW=UW.astype('f2')); tik('zapis', {k: len(v[1]) for k, v in W.items()})
+    o = przytnij_((-99, -130, 1381), (99, -84, 1512)); P_ = Siatka3([0, 0, 0], [1, 1, 1], H); P_.k = G[o].shape; GG = np.full(S.k, 9., 'f4'); GG[o] = gf(P_.odl(G[o] < 0).astype('f4'), 1.); G = GG          # prawdziwa odległość od światła gardła
+    sk = lambda a, b, *q: siatka_(mx(mx(mx(G-b, -(G-a)), OTW), mx(1385-Z, Z-STROP(oy)[None, :, None]-3.2) if not q else mx(mx(1385-Z, Z-STROP(oy)[None, :, None]-3.2), q[0])), .7, .1)
+    W['gardlo'] = sk(.25, 1.5); W['w-sluzowa'] = sk(.1, 1.); W['w-wloknista'] = sk(1., 2.); W['bl-podstawna'] = sk(1.05, 2.3, 1486.5-Z); W['w-sprezysta'] = sk(1.05, 2.1, Z-1452); tik('ściana gardła')
+    pickle.dump(dict(W=W, Pl=Pl), open(T3+'/cache/us_pola.pkl', 'wb')); np.savez_compressed(T3+'/cache/us_pola.npz', J=J.astype('f2'), SP=SP.astype('f2'), GU=GU.astype('f2'), GL=GL.astype('f2'), TG=TG.astype('f2'), TD=TD.astype('f2'), L1=L1.astype('f2'), KP=KP.astype('f2'), PRZ=PRZ.astype('f2'), UW=UW.astype('f2'), GG=GG.astype('f2')); tik('zapis', {k: len(v[1]) for k, v in W.items()})
