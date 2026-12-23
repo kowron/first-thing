@@ -3,7 +3,7 @@ Najpierw przeczytaj w całości T3/GRA.md: to słowa i decyzje użytkownika, wa�
 
 ## Zasady
 1. **Dopracowana i odjechana, a zarazem płynna na telefonie** (użytkownik: Samsung z Androidem; też tablet i komputer): cel 45–60 kl./s na telefonie średniej klasy, ≤ 250 tys. trójkątów w kadrze, ≤ 60 rysowań, jedno światło kierunkowe + otoczenie + mgła, tekstury liczone w shaderach, świat doczytywany odcinkami. Gdy karta jest otwarta albo okno niewidoczne – bez pracy.
-2. **Ładne, nie obrzydliwe:** ciepłe, wilgotne, świetliste tkanki, miękkie światło, głębia i lekka mgiełka; żadnej krwi, wymiocin, horroru.
+2. **Ładne, nie obrzydliwe:** ciepłe, wilgotne, świetliste tkanki, miękkie światło, głębia i lekka mgiełka; żadnej krwi ani horroru (treść żołądka jest jednak realistycznie mętna – GRA.md, 19:53).
 3. Prawda anatomiczna i histologiczna: kształty, kolejność, proporcje i nazwy z książek. Tekst własnymi słowami (nie przepisywać Junqueiry), po polsku, prosto; nazwy łac./ang. jak w atlasie. Zdjęcia tylko z „Przewodnika do ćwiczeń z histologii” (CC BY 4.0, podpis autorów przy każdym).
 4. Nikogo i niczego z cudzych gier; maskotka nie jest narządem ani komórką.
 5. Zapisujesz tylko w T3/gra (i dziennik T3/dziennik/GRA-<ZLECENIE>.md, ustalenia w T3/USTALENIA.md, dział GRA). Repozytorium tylko do czytania; niczego nie publikujesz. Polecenia do minuty; zatrzymujesz tylko własne procesy.

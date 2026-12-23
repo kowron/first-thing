@@ -88,3 +88,4 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - Nie blokuje to drogi: można iść dalej bez kompletu i wrócić (chodzi się swobodnie), ale temat pozostaje niezaliczony.
 - **Układ „lvl”: najpierw przeszkoda albo przejście, potem spokojne miejsce** z kuleczkami, w tym samym narządzie i przy strukturze, o której mówią. Żadnej kuleczki w soku i w zasięgu kwasu, przy zwieraczu, na fali, w pościgu, w ciasnym przejściu ani w locie.
 - W spokojnym miejscu nic nie zagraża i nic nie popycha; gdy karta jest otwarta, zagrożenia stoją.
+- **Treść żołądka (użytkownik, 19:53):** „a wiesz, jak wyglądają wymioty? bo w wersji 1 sok żołądkowy jest przezroczysty” → w żołądku mętna, żółtawobeżowa miazga pokarmowa z zawiesiną, pianą i śluzem, nie czysta woda. Znosi mój wcześniejszy zapis w BRIEF_GRA.md („żadnych wymiocin”); nadal bez krwi i bez rozpoznawalnych kawałków.
