@@ -88,3 +88,4 @@
 - Gra: PO-TABLECIE (mechanika, wf_gra15), PODPISY-W-GRZE (wf_gra16), zagęszczone karty (wf_gra14). Publikacja gry tylko za wyraźną zgodą użytkownika.
 - 21:55: próba 3 na prywatnej stronie: wersja 2 (sha1 5abef50d). Kolejne budowy: PO-TABLECIE → cache/pt/kN.out.js i linia „DO PRÓBY N” → skopiować do S/proba_gry/gra.out.js, S/work/brz/gp2.js, publish_files (slug fc9b0e85…). Rytm: po każdych 2 agentach (bez Sonnetów) i po ważnych poprawkach silnika.
 - 22:00: uruchomione FIZYKA (wf_gra17.js). Zużycie okna 18:40: ok. 69 jednostek (szac. 60%).
+- **22:03: MERYTORYKA NOCĄ (użytkownik):** Sonneci KARTY2 kończą pisanie; gdy wszyscy ośmiu skończą, zatrzymać przebieg wf_gra14 (task woy30pzre), kontrola i flagi w nocy: wf_gra18.js {naraz:3}. Wieczorem nic nowego do merytoryki.

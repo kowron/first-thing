@@ -501,7 +501,7 @@
   "str": "371",
   "fakt": "Komórki prążkowane mają w błonie podstawno-bocznej fałdy z mitochondriami, służące odzyskiwaniu elektrolitów z wydzieliny.",
   "waga": 1,
-  "karta": "k-16-faldy-podstawne",
+  "karta": "k-16-komorka-prazkowana",
   "gdzie": "podsumowanie: gruczoły ślinowe"
  },
  {
@@ -509,7 +509,7 @@
   "str": "371",
   "fakt": "Większe przewody wyprowadzające są nietypowe: ich nabłonek bywa wielowarstwowy sześcienny lub walcowaty.",
   "waga": 2,
-  "karta": "k-16-nablonek-przewodow",
+  "karta": "k-16-przewody-slinianek",
   "gdzie": "podsumowanie: gruczoły ślinowe"
  },
  {
@@ -541,7 +541,7 @@
   "str": "371",
   "fakt": "Ziarna zymogenu leżą w wąskim szczycie komórki pęcherzykowej.",
   "waga": 1,
-  "karta": "k-16-ziarna-zymogenu",
+  "karta": "k-16-komorka-pecherzykowa",
   "gdzie": "podsumowanie: trzustka"
  },
  {
@@ -557,7 +557,7 @@
   "str": "371",
   "fakt": "Komórki śródpęcherzykowe zaczynają wstawki, sięgając do światła pęcherzyka.",
   "waga": 1,
-  "karta": "k-16-komorki-srodpecherzykowe",
+  "karta": "k-16-pecherzyk-trzustkowy",
   "gdzie": "podsumowanie: trzustka"
  },
  {
@@ -565,7 +565,7 @@
   "str": "371",
   "fakt": "Wydzielane przez nie HCO3⁻ zobojętniają kwaśną treść przechodzącą z żołądka do dwunastnicy.",
   "waga": 1,
-  "karta": "k-16-wodoroweglany",
+  "karta": "k-16-wstawka-trzustki",
   "gdzie": "podsumowanie: trzustka"
  },
  {
@@ -581,7 +581,7 @@
   "str": "371",
   "fakt": "Mają duże, centralne jądra, często poliploidalne i podwójne.",
   "waga": 1,
-  "karta": "k-16-jadra",
+  "karta": "k-16-hepatocyt-wnetrze",
   "gdzie": "podsumowanie: wątroba"
  },
  {
@@ -621,7 +621,7 @@
   "str": "371",
   "fakt": "Przestrzeń wrotna (bramno-żółciowa) zawiera małe naczynie chłonne obok triady.",
   "waga": 1,
-  "karta": "k-16-chlonka",
+  "karta": "k-16-przestrzen-wrotna",
   "gdzie": "podsumowanie: wątroba"
  },
  {
@@ -637,7 +637,7 @@
   "str": "371",
   "fakt": "Żyłka i tętniczka międzypłacikowe uchodzą do zatok między blaszkami hepatocytów.",
   "waga": 1,
-  "karta": "k-16-zyla-wrotna-mp",
+  "karta": "k-16-zatoki",
   "gdzie": "podsumowanie: wątroba"
  },
  {
@@ -661,7 +661,7 @@
   "str": "371",
   "fakt": "W przestrzeni Dissego, między śródbłonkiem a hepatocytami, zachodzi wymiana z osoczem.",
   "waga": 1,
-  "karta": "k-16-przestrzen-dissego",
+  "karta": "k-16-srodblonek-okienka",
   "gdzie": "podsumowanie: wątroba"
  },
  {
@@ -685,7 +685,7 @@
   "str": "371",
   "fakt": "Krople te są magazynem witaminy A oraz pozostałych witamin tłuszczowych.",
   "waga": 1,
-  "karta": "k-16-witamina-a",
+  "karta": "k-16-gwiazdziste",
   "gdzie": "podsumowanie: wątroba"
  },
  {
@@ -693,7 +693,7 @@
   "str": "371",
   "fakt": "Między sąsiednimi hepatocytami biegną kanaliki żółciowe uszczelnione obwódkami zamykającymi.",
   "waga": 1,
-  "karta": "k-16-obwodki-zamykajace",
+  "karta": "k-16-kanalik-zolciowy",
   "gdzie": "podsumowanie: wątroba"
  },
  {
@@ -789,7 +789,7 @@
   "str": "372",
   "fakt": "Zymogeny nie powstają w komórkach przewodu ani na wolnych rybosomach, nie są też magazynowane u podstawy komórek.",
   "waga": 3,
-  "karta": "k-16-ziarna-zymogenu",
+  "karta": "k-16-komorka-pecherzykowa",
   "gdzie": "pytanie 2 (zymogeny)"
  },
  {
@@ -805,7 +805,7 @@
   "str": "372",
   "fakt": "Znakiem rozpoznawczym części zewnątrzwydzielniczej trzustki są komórki śródpęcherzykowe; przewodów prążkowanych tam nie ma.",
   "waga": 1,
-  "karta": "k-16-komorki-srodpecherzykowe",
+  "karta": "k-16-pecherzyk-trzustkowy",
   "gdzie": "pytanie 4 (cecha części zewnątrzwydzielniczej trzustki)"
  },
  {
@@ -813,7 +813,7 @@
   "str": "372",
   "fakt": "Światło kanalika jest całkowicie zamknięte połączeniami: nie ma w nim osocza i nie styka się on ze śródbłonkiem.",
   "waga": 1,
-  "karta": "k-16-obwodki-zamykajace",
+  "karta": "k-16-kanalik-zolciowy",
   "gdzie": "pytanie 5 (kanaliki żółciowe)"
  },
  {
@@ -837,7 +837,7 @@
   "str": "372",
   "fakt": "Przestrzeń Dissego styka się bezpośrednio z hepatocytami; jej zawartość nie uchodzi do kanalików Heringa.",
   "waga": 1,
-  "karta": "k-16-przestrzen-dissego",
+  "karta": "k-16-srodblonek-okienka",
   "gdzie": "pytanie 7 (przestrzeń Dissego)"
  },
  {
@@ -963,14 +963,6 @@
  },
  {
   "id": "J16-H121",
-  "str": "334",
-  "fakt": "Sekretyna z komórek S zwiększa wodę i HCO3⁻ (trzustka, pęcherzyk), a hamuje kwas i opróżnianie żołądka.",
-  "waga": 2,
-  "karta": "k-16-pecherzyk",
-  "gdzie": "tabela 15-1"
- },
- {
-  "id": "J16-H122",
   "str": "363",
   "fakt": "W płaciku żółć i krew idą w przeciwne strony: żółć ku obwodowi, krew ku żyle środkowej.",
   "waga": 2,
@@ -978,7 +970,7 @@
   "gdzie": "tekst: wątroba"
  },
  {
-  "id": "J16-H123",
+  "id": "J16-H122",
   "str": "361, 364",
   "fakt": "W przestrzeni wrotnej leży jeden lub dwa przewodziki żółciowe z nabłonkiem sześciennym lub walcowatym i pochewką łączną.",
   "waga": 2,
@@ -986,7 +978,7 @@
   "gdzie": "tekst: wątroba"
  },
  {
-  "id": "J16-H124",
+  "id": "J16-H123",
   "str": "361",
   "fakt": "Hepatocyt jest duży, wielościenny, z kwasochłonną, bogatą w mitochondria cytoplazmą (kontrast z cholangiocytem).",
   "waga": 3,
@@ -994,7 +986,7 @@
   "gdzie": "tekst: wątroba"
  },
  {
-  "id": "J16-H125",
+  "id": "J16-H124",
   "str": "368",
   "fakt": "W kanalikach Heringa są komórki progenitorowe, źródło i hepatocytów, i cholangiocytów.",
   "waga": 2,
@@ -1002,7 +994,7 @@
   "gdzie": "tekst: regeneracja wątroby"
  },
  {
-  "id": "J16-H126",
+  "id": "J16-H125",
   "str": "368",
   "fakt": "Nowotwory złośliwe wątroby w większości pochodzą z hepatocytów lub cholangiocytów.",
   "waga": 2,
@@ -1010,15 +1002,7 @@
   "gdzie": "ramka kliniczna: nowotwory wątroby"
  },
  {
-  "id": "J16-H127",
-  "str": "357",
-  "fakt": "Sok trzustkowy (ok. 1,5 l na dobę) ma HCO3⁻ i nieczynne zymogeny; trypsynogen włącza enteropeptydaza w dwunastnicy.",
-  "waga": 2,
-  "karta": "k-16-banka",
-  "gdzie": "tekst: trzustka"
- },
- {
-  "id": "J16-H128",
+  "id": "J16-H126",
   "str": "359",
   "fakt": "Kamienie żółciowe są jedną z możliwych przyczyn ostrego zapalenia trzustki (samotrawienie).",
   "waga": 2,
@@ -1026,23 +1010,15 @@
   "gdzie": "ramka kliniczna: zapalenie trzustki"
  },
  {
-  "id": "J16-H129",
-  "str": "351",
-  "fakt": "Kserostomię mogą wywołać też świnka, napromienienie i leki, np. przeciwhistaminowe.",
-  "waga": 2,
-  "karta": "k-16-przypadek-slinianka",
-  "gdzie": "ramka kliniczna: suchość w ustach"
- },
- {
-  "id": "J16-H130",
+  "id": "J16-H127",
   "str": "354",
-  "fakt": "Surowicze komórki przyusznicy dają α-amylazę i bogate w prolinę białka przeciwdrobnoustrojowe.",
+  "fakt": "Surowicze komórki przyusznicy wytwarzają α-amylazę, a ich ślina jest wodnista.",
   "waga": 2,
   "karta": "k-16-przypadek-slinianka",
   "gdzie": "tekst: ślinianki"
  },
  {
-  "id": "J16-H131",
+  "id": "J16-H128",
   "str": "354",
   "fakt": "Przewody prążkowane zabierają sód ze śliny pierwotnej, która robi się lekko hipotoniczna.",
   "waga": 2,
@@ -1050,7 +1026,7 @@
   "gdzie": "tekst: ślinianki (porównanie)"
  },
  {
-  "id": "J16-H132",
+  "id": "J16-H129",
   "str": "362",
   "fakt": "Strona zatokowa hepatocytu obsługuje krew, a szczytowa tworzy kanalik i wydziela żółć.",
   "waga": 2,
@@ -1058,7 +1034,7 @@
   "gdzie": "tekst: wątroba"
  },
  {
-  "id": "J16-H133",
+  "id": "J16-H130",
   "str": "367",
   "fakt": "Żółtaczka pojawia się, gdy sprzężona bilirubina nie powstaje albo źle trafia do kanalików.",
   "waga": 2,
@@ -1066,7 +1042,15 @@
   "gdzie": "tekst: wątroba, siateczka gładka hepatocytów"
  },
  {
-  "id": "J16-H134",
+  "id": "J16-H131",
+  "str": "362",
+  "fakt": "Komórki Ito po uszkodzeniu wątroby stają się miofibroblastami i budują macierz pozakomórkową.",
+  "waga": 2,
+  "karta": "k-16-przypadek-zoltaczka",
+  "gdzie": "tekst: wątroba"
+ },
+ {
+  "id": "J16-H132",
   "str": "365",
   "fakt": "Włóknienie wypełniające przestrzeń Dissego grozi zaburzeniami krzepnięcia i hipoalbuminemią.",
   "waga": 2,
@@ -1074,7 +1058,7 @@
   "gdzie": "ramka kliniczna: włóknienie"
  },
  {
-  "id": "J16-H135",
+  "id": "J16-H133",
   "str": "53",
   "fakt": "Ziarna glikogenu barwią się w PAS, a w TEM są elektronowo gęste; dużo ich w hepatocytach.",
   "waga": 2,
@@ -1082,7 +1066,7 @@
   "gdzie": "rozdział 2: inkluzje cytoplazmatyczne"
  },
  {
-  "id": "J16-H136",
+  "id": "J16-H134",
   "str": "12",
   "fakt": "Reakcja PAS z diastazą służy w diagnostyce glikogenoz.",
   "waga": 3,
