@@ -1,0 +1,3472 @@
+[
+ {
+  "id": "A-001",
+  "str": 314,
+  "fakt": "Układ pokarmowy tworzą przewód pokarmowy (cewa pokarmowa, układ żołądkowo-jelitowy) i gruczoły towarzyszące.",
+  "gdzie": "tekst: wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-002",
+  "str": 314,
+  "fakt": "Odcinki przewodu: jama ustna, przełyk, żołądek, jelito cienkie, jelito grube i odbyt.",
+  "gdzie": "tekst: wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-003",
+  "str": 314,
+  "fakt": "Gruczoły towarzyszące to m.in. ślinianki, wątroba i trzustka.",
+  "gdzie": "tekst: wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-004",
+  "str": 314,
+  "fakt": "Cały układ ma dostarczyć z pokarmu cząsteczki potrzebne do funkcjonowania, wzrostu i energii.",
+  "gdzie": "tekst: wstęp",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-005",
+  "str": 314,
+  "fakt": "Trawienie rozkłada białka, węglowodany złożone i tłuszcze na drobne cząsteczki.",
+  "gdzie": "tekst: wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-006",
+  "str": 314,
+  "fakt": "Drobne cząsteczki wchłania nabłonek jelita cienkiego.",
+  "gdzie": "tekst: wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-007",
+  "str": 314,
+  "fakt": "Jelito grube: wstęp rozdziału pisze, że wchłania się tam większość wody i elektrolitów.",
+  "gdzie": "tekst: wstęp",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-008",
+  "str": 314,
+  "fakt": "Wyściółka całego przewodu to bariera ochronna między treścią a środowiskiem wewnętrznym.",
+  "gdzie": "tekst: wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-009",
+  "str": 314,
+  "fakt": "Układ pobiera pokarm i płyny do jamy ustnej.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-010",
+  "str": 314,
+  "fakt": "Żucie dzieli pokarm stały na kęsy do połknięcia i strawienia.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-011",
+  "str": 314,
+  "fakt": "Perystaltyka to ruchy mięśni przesuwające pokarm.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-012",
+  "str": 314,
+  "fakt": "Wydzielane są śluz, enzymy, płyny kwaśne i zasadowe oraz żółć.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-013",
+  "str": 314,
+  "fakt": "Uwalniane hormony lokalnie sterują motoryką i wydzielaniem gruczołów.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-014",
+  "str": 314,
+  "fakt": "Trawienie chemiczne (enzymatyczne) rozkłada makrocząsteczki na podjednostki.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-015",
+  "str": 314,
+  "fakt": "Wchłanianie przenosi małe cząsteczki i wodę do krwi i chłonki.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-016",
+  "str": 314,
+  "fakt": "Wydalanie usuwa resztki niestrawione i niewchłonięte.",
+  "gdzie": "tekst: lista czynności",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-017",
+  "str": 314,
+  "fakt": "Ściana całego przewodu ma cztery główne warstwy: śluzową, podśluzową, mięśniową i surowiczą.",
+  "gdzie": "tekst: ogólna budowa",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-018",
+  "str": 314,
+  "fakt": "Przewód to cewa o zmiennej średnicy światła.",
+  "gdzie": "tekst: ogólna budowa",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-019",
+  "str": 314,
+  "fakt": "Błona śluzowa to nabłonek pokrywający i leżąca pod nim blaszka właściwa.",
+  "gdzie": "tekst: błona śluzowa",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-020",
+  "str": 314,
+  "fakt": "Blaszka właściwa to tkanka łączna luźna z licznymi naczyniami krwi i chłonki.",
+  "gdzie": "tekst: błona śluzowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-021",
+  "str": 314,
+  "fakt": "Blaszka właściwa zawiera też limfocyty i gładkie komórki mięśniowe (miocyty).",
+  "gdzie": "tekst: błona śluzowa",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-022",
+  "str": 314,
+  "fakt": "Śluzówka często zawiera małe gruczoły.",
+  "gdzie": "tekst: błona śluzowa",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-023",
+  "str": 314,
+  "fakt": "Blaszka mięśniowa to cienka warstwa mięśni gładkich w obrębie błony śluzowej.",
+  "gdzie": "tekst: błona śluzowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-024",
+  "str": 314,
+  "fakt": "Blaszka mięśniowa oddziela śluzówkę od podśluzówki.",
+  "gdzie": "tekst: błona śluzowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-025",
+  "str": 314,
+  "fakt": "Blaszka mięśniowa umożliwia lokalne ruchy błony śluzowej.",
+  "gdzie": "tekst: błona śluzowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-026",
+  "str": 314,
+  "fakt": "Podśluzówka ma gęstsze utkanie włókien łącznotkankowych niż blaszka właściwa.",
+  "gdzie": "tekst: błona podśluzowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-027",
+  "str": 314,
+  "fakt": "Biegną w niej większe naczynia krwionośne i chłonne.",
+  "gdzie": "tekst: błona podśluzowa",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-028",
+  "str": 314,
+  "fakt": "W podśluzówce leży splot nerwowy Meissnera, należący do układu autonomicznego.",
+  "gdzie": "tekst: błona podśluzowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-029",
+  "str": 314,
+  "fakt": "Podśluzówka zawiera też gruczoły.",
+  "gdzie": "tekst: błona podśluzowa",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-030",
+  "str": 314,
+  "fakt": "Podśluzówka zawiera dużo tkanki chłonnej.",
+  "gdzie": "tekst: błona podśluzowa",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-ogol-sluzowka",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-031",
+  "str": 314,
+  "fakt": "Błona mięśniowa to mięśnie gładkie w co najmniej dwóch warstwach.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-032",
+  "str": 314,
+  "fakt": "Warstwa wewnętrzna (od strony światła) ma włókna okrężne.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-033",
+  "str": 314,
+  "fakt": "Warstwa zewnętrzna ma włókna podłużne.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-034",
+  "str": 314,
+  "fakt": "Tkanka łączna między warstwami mięśni zawiera naczynia krwionośne i limfatyczne.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-035",
+  "str": 315,
+  "fakt": "Między warstwami mięśni leży splot Auerbacha (splot błony mięśniowej).",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-036",
+  "str": 315,
+  "fakt": "Splot Auerbacha tworzą skupiska wielu neuronów autonomicznych.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-037",
+  "str": 315,
+  "fakt": "Łączą się z nimi włókna przedzwojowe i zazwojowe.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-038",
+  "str": 315,
+  "fakt": "Sploty Auerbacha i Meissnera razem tworzą jelitowy układ nerwowy.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-039",
+  "str": 315,
+  "fakt": "Skurcze mieszające i przesuwające treść generują i koordynują sploty błony mięśniowej.",
+  "gdzie": "tekst: błona mięśniowa",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-040",
+  "str": 315,
+  "fakt": "Rycina pokazuje przewód od jamy ustnej przez gardło, przełyk, żołądek i jelita do odbytu.",
+  "gdzie": "ryc. 15-1",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-041",
+  "str": 315,
+  "fakt": "Narządy dodatkowe na rycinie: zęby, język, trzy ślinianki, wątroba, pęcherzyk żółciowy i trzustka.",
+  "gdzie": "ryc. 15-1",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-042",
+  "str": 315,
+  "fakt": "Gruczoły dodatkowe opisuje rozdz. 16.",
+  "gdzie": "ryc. 15-1, podpis",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "wstęp rozdziału"
+ },
+ {
+  "id": "A-043",
+  "str": 315,
+  "fakt": "Błona surowicza to cienka tkanka łączna luźna z naczyniami krwionośnymi, limfatycznymi i tłuszczem.",
+  "gdzie": "tekst: błona surowicza",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-044",
+  "str": 315,
+  "fakt": "Od zewnątrz ma nabłonek surowiczy: jednowarstwowy płaski, z mezodermy.",
+  "gdzie": "tekst: błona surowicza",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-045",
+  "str": 315,
+  "fakt": "Błona surowicza jest najbardziej zewnętrzną warstwą przewodu w jamie brzusznej.",
+  "gdzie": "tekst: błona surowicza",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-046",
+  "str": 315,
+  "fakt": "Surowicza jelita cienkiego i grubego przechodzi w sposób ciągły w części krezki.",
+  "gdzie": "tekst: błona surowicza",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-047",
+  "str": 315,
+  "fakt": "Krezka to duży fałd tkanki tłuszczowej pokryty z obu stron nabłonkiem surowiczym.",
+  "gdzie": "tekst: błona surowicza",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-048",
+  "str": 315,
+  "fakt": "Krezka zawiesza jelita i mocuje je do tylnej ściany brzucha.",
+  "gdzie": "tekst: błona surowicza",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-049",
+  "str": 315,
+  "fakt": "Krezka przechodzi w otrzewną ścienną, czyli surowiczą ścian jamy brzusznej.",
+  "gdzie": "tekst: błona surowicza",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-050",
+  "str": 315,
+  "fakt": "Przełyk nie ma surowiczej, bo nie wisi swobodnie, tylko zrasta się z sąsiadami.",
+  "gdzie": "tekst: przydanka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-051",
+  "str": 316,
+  "fakt": "Przełyk ma grubą przydankę: tkankę łączną przechodzącą w otaczające tkanki.",
+  "gdzie": "tekst: przydanka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-052",
+  "str": 316,
+  "fakt": "Żołądek wisi na więzadłach.",
+  "gdzie": "ryc. 15-2, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-053",
+  "str": 316,
+  "fakt": "Jelito cienkie i część grubego wiszą na krezce z nerwami, naczyniami krwionośnymi i limfatycznymi.",
+  "gdzie": "ryc. 15-2, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-054",
+  "str": 316,
+  "fakt": "Schemat jelita cienkiego: w śluzówce nabłonek, blaszka właściwa i mięśniowa; w podśluzówce gruczoły i naczynia.",
+  "gdzie": "ryc. 15-2",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-055",
+  "str": 316,
+  "fakt": "Na schemacie splot podśluzowy leży przy warstwie okrężnej, mięśniowy między okrężną a podłużną.",
+  "gdzie": "ryc. 15-2",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-056",
+  "str": 316,
+  "fakt": "Komórki odpornościowe i grudki chłonne śluzówki i podśluzówki tworzą MALT.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-057",
+  "str": 316,
+  "fakt": "MALT opisuje osobno rozdz. 14.",
+  "gdzie": "tekst: MALT",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-058",
+  "str": 316,
+  "fakt": "W przewodzie żyją tysiące rodzajów drobnoustrojów: pożyteczna flora i możliwe patogeny z jedzenia i picia.",
+  "gdzie": "tekst: MALT",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-059",
+  "str": 316,
+  "fakt": "Układ odpornościowy błony śluzowej wzmacnia cienką barierę nabłonkową.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-060",
+  "str": 316,
+  "fakt": "Blaszka właściwa tuż pod nabłonkiem ma liczne makrofagi i limfocyty.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-061",
+  "str": 316,
+  "fakt": "Wiele z tych limfocytów wytwarza przeciwciała IgA.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-062",
+  "str": 316,
+  "fakt": "IgA przechodzi przez nabłonek transcytozą do światła jelita.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-063",
+  "str": 316,
+  "fakt": "Przed wydzieleniem IgA wiąże białko (składnik wydzielniczy) zrobione w komórce nabłonka.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-064",
+  "str": 316,
+  "fakt": "Kompleks IgA z tym białkiem jest odporny na enzymy trawienne.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-065",
+  "str": 316,
+  "fakt": "Kompleks chroni przed określonymi wirusami i bakteriami.",
+  "gdzie": "tekst: MALT",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-malt",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-066",
+  "str": 317,
+  "fakt": "Choroba Hirschsprunga jest wrodzona i genetyczna; dotyczy unerwienia jelita grubego i rozdyma okrężnicę.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-hirschsprung",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-067",
+  "str": 317,
+  "fakt": "Choroba Chagasa to trypanosomoza, zakażenie pasożytem Trypanosoma cruzi.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-hirschsprung",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-068",
+  "str": 317,
+  "fakt": "W obu chorobach brak splotów jelitowych albo są one ciężko uszkodzone.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-hirschsprung",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-069",
+  "str": 317,
+  "fakt": "Skutkiem są zaburzenia motoryki i poszerzenie odcinków powyżej miejsca uszkodzenia.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-ogol-hirschsprung",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-070",
+  "str": 317,
+  "fakt": "Bogate unerwienie autonomiczne układu jelitowego tłumaczy objawy żołądkowe przy stresie.",
+  "gdzie": "ramka kliniczna",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-ogol-hirschsprung",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-071",
+  "str": 317,
+  "fakt": "Jamę ustną wyściela nabłonek wielowarstwowy płaski.",
+  "gdzie": "tekst: jama ustna",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-072",
+  "str": 317,
+  "fakt": "Zależnie od miejsca jest rogowaciejący, częściowo rogowaciejący albo nierogowaciejący.",
+  "gdzie": "tekst: jama ustna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-nablonek",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-073",
+  "str": 317,
+  "fakt": "Keratynizacja i połączenie nabłonka z blaszką właściwą przypominają naskórek i skórę właściwą.",
+  "gdzie": "tekst: jama ustna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-074",
+  "str": 317,
+  "fakt": "Płaskie komórki z powierzchni stale się złuszczają do światła jamy ustnej.",
+  "gdzie": "tekst: jama ustna",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-075",
+  "str": 317,
+  "fakt": "Złuszczone komórki nierogowaciejącego i częściowo rogowaciejącego nabłonka zachowują jądra, inaczej niż w naskórku.",
+  "gdzie": "tekst: jama ustna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-nablonek",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-076",
+  "str": 317,
+  "fakt": "Herpes simplex 1 zabija zakażone komórki nabłonka.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-077",
+  "str": 317,
+  "fakt": "Powstają pęcherzyki surowicze lub owrzodzenia błony śluzowej ust albo skóry wokół warg.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-078",
+  "str": 317,
+  "fakt": "Zmiana w jamie ustnej to nadżerka, na skórze to wykwit opryszczki.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-079",
+  "str": 317,
+  "fakt": "Zmiany są często bolesne i skupione.",
+  "gdzie": "ramka kliniczna",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-080",
+  "str": 317,
+  "fakt": "Pojawiają się, gdy słabnie odporność: stres, gorączka, choroba lub miejscowy uraz skóry.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-081",
+  "str": 317,
+  "fakt": "Wirus siedzący w miejscowych nerwach przechodzi wtedy do komórek nabłonka.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-082",
+  "str": 317,
+  "fakt": "Warstwy zrogowaciałe są odporne na ścieranie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-083",
+  "str": 317,
+  "fakt": "Najlepiej rozwinięte są w śluzówce żującej: dziąsła i podniebienie twarde.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-084",
+  "str": 317,
+  "fakt": "Blaszka właściwa śluzówki żującej leży wprost na okostnej.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-085",
+  "str": 317,
+  "fakt": "Śluzówka wyściełająca: podniebienie miękkie, policzki, dno jamy ustnej i gardło.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-086",
+  "str": 317,
+  "fakt": "W śluzówce wyściełającej przeważa nabłonek wielowarstwowy płaski nierogowaciejący.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-087",
+  "str": 317,
+  "fakt": "Śluzówka wyściełająca leży na grubej podśluzówce z wieloma małymi gruczołami ślinowymi.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-088",
+  "str": 317,
+  "fakt": "Ich wydzielina stale zwilża śluzówkę i obecną w niej tkankę chłonną.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-089",
+  "str": 317,
+  "fakt": "W nabłonku całej jamy ustnej są przybyłe z krwi komórki prezentujące antygen.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-nablonek",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-090",
+  "str": 317,
+  "fakt": "Nabłonek jamy ustnej jest bogato unerwiony czuciowo.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-091",
+  "str": 317,
+  "fakt": "Mięśnie poprzecznie prążkowane dają wargom dużą ruchliwość przy jedzeniu, mówieniu i mimice.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-092",
+  "str": 317,
+  "fakt": "Każda warga ma trzy powierzchnie z różnymi nabłonkami.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-usta-warga-wewnatrz",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-093",
+  "str": 317,
+  "fakt": "Powierzchnia wewnętrzna: gruby nabłonek nierogowaciejący i wiele małych gruczołów ślinowych.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-warga-wewnatrz",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-094",
+  "str": 317,
+  "fakt": "Czerwień wargowa: bardzo cienki nabłonek wielowarstwowy płaski rogowaciejący.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-czerwien",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-095",
+  "str": 317,
+  "fakt": "Czerwień to przejście między śluzówką jamy ustnej a skórą.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-czerwien",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-096",
+  "str": 317,
+  "fakt": "W czerwieni nie ma ani małych gruczołów ślinowych, ani potowych.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-czerwien",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-097",
+  "str": 317,
+  "fakt": "Czerwień nawilża ślina przenoszona z języka.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-czerwien",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-098",
+  "str": 317,
+  "fakt": "Tkanka łączna pod spodem ma bogate unerwienie czuciowe.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-czerwien",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-099",
+  "str": 317,
+  "fakt": "Liczne włośniczki w tej tkance nadają czerwieni kolor.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-100",
+  "str": 317,
+  "fakt": "Na przekroju: z jednej strony śluzówka, z drugiej skóra z mieszkami włosowymi i ich gruczołami.",
+  "gdzie": "ryc. 15-3, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-usta-warga-wewnatrz",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-101",
+  "str": 317,
+  "fakt": "Naskórek czerwieni jest lekko rogowaciejący i przezroczysty dla krwi z bogatego mikrokrążenia.",
+  "gdzie": "ryc. 15-3, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-usta-czerwien",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-102",
+  "str": 317,
+  "fakt": "Brak gruczołów łojowych i potowych sprawia, że czerwień wysycha i pęka na mrozie.",
+  "gdzie": "ryc. 15-3, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-usta-czerwien",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-103",
+  "str": 317,
+  "fakt": "Wewnątrz warg jest dużo mięśni prążkowanych i wiele małych gruczołów ślinowych.",
+  "gdzie": "ryc. 15-3, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-104",
+  "str": 318,
+  "fakt": "Powierzchnia zewnętrzna to cienka skóra: naskórek i skóra właściwa.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-warga-wewnatrz",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-105",
+  "str": 318,
+  "fakt": "Skóra wargi ma gruczoły potowe i liczne mieszki włosowe z gruczołami łojowymi.",
+  "gdzie": "tekst: wargi",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-warga-wewnatrz",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-106",
+  "str": 318,
+  "fakt": "Język to masa mięśni poprzecznie prążkowanych pokryta błoną śluzową.",
+  "gdzie": "tekst: język",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-107",
+  "str": 318,
+  "fakt": "Język przesuwa pokarm przy żuciu i połykaniu.",
+  "gdzie": "tekst: język",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-108",
+  "str": 318,
+  "fakt": "Włókna mięśniowe biegną we wszystkich kierunkach, stąd wielka ruchliwość języka.",
+  "gdzie": "tekst: język",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jezyk-grzbiet",
+  "narzad": "język"
+ },
+ {
+  "id": "A-109",
+  "str": 318,
+  "fakt": "Blaszka właściwa wnika między drobne pęczki mięśni.",
+  "gdzie": "tekst: język",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-grzbiet",
+  "narzad": "język"
+ },
+ {
+  "id": "A-110",
+  "str": 318,
+  "fakt": "Dzięki temu śluzówka mocno trzyma się mięśniowego rdzenia.",
+  "gdzie": "tekst: język",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-grzbiet",
+  "narzad": "język"
+ },
+ {
+  "id": "A-111",
+  "str": 318,
+  "fakt": "Dolna powierzchnia języka jest gładka, pokryta błoną śluzową.",
+  "gdzie": "tekst: język",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jezyk-grzbiet",
+  "narzad": "język"
+ },
+ {
+  "id": "A-112",
+  "str": 318,
+  "fakt": "Górna powierzchnia jest nierówna: na przednich 2/3 setki małych brodawek różnych typów.",
+  "gdzie": "tekst: język",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jezyk-grzbiet",
+  "narzad": "język"
+ },
+ {
+  "id": "A-113",
+  "str": 318,
+  "fakt": "Tylna 1/3, czyli korzeń języka, ma duże migdałki językowe.",
+  "gdzie": "tekst: język",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "narzad": "język"
+ },
+ {
+  "id": "A-114",
+  "str": 318,
+  "fakt": "Część z brodawkami od migdałków oddziela zagłębienie w kształcie V: bruzda graniczna.",
+  "gdzie": "tekst: język",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "narzad": "język"
+ },
+ {
+  "id": "A-115",
+  "str": 318,
+  "fakt": "Brodawki nitkowate dają tarcie, które pomaga przesuwać pokarm przy żuciu.",
+  "gdzie": "ryc. 15-4, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-116",
+  "str": 318,
+  "fakt": "Liściaste leżą po bokach języka i najlepiej rozwinięte są u małych dzieci.",
+  "gdzie": "ryc. 15-4, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jezyk-kapelusze",
+  "narzad": "język"
+ },
+ {
+  "id": "A-117",
+  "str": 318,
+  "fakt": "8–12 dużych brodawek okolonych układa się w V przy bruździe granicznej.",
+  "gdzie": "ryc. 15-4, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-118",
+  "str": 318,
+  "fakt": "Kubki smakowe są na brodawkach grzybowatych i liściastych, a najwięcej na okolonych.",
+  "gdzie": "tekst s. 319 i ryc. 15-4",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-gdzie-kubki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-119",
+  "str": 318,
+  "fakt": "W kubku są komórki zmysłowe, podporowe (funkcja słabo poznana) i macierzyste przy podstawie.",
+  "gdzie": "ryc. 15-4, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jezyk-komorki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-120",
+  "str": 318,
+  "fakt": "Dośrodkowe aksony dochodzą do podstawy kubka i tworzą z komórkami zmysłowymi synapsy.",
+  "gdzie": "ryc. 15-4, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-121",
+  "str": 318,
+  "fakt": "W nabłonku kubki widać jako skupienia komórek nawet w małym powiększeniu.",
+  "gdzie": "ryc. 15-4, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-122",
+  "str": 318,
+  "fakt": "W dużym powiększeniu widać otwór smakowy i wydłużone jądra komórek zmysłowych i podporowych.",
+  "gdzie": "ryc. 15-4, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-123",
+  "str": 318,
+  "fakt": "Schemat języka: migdałek i bruzda z tyłu, koniec z przodu, przekroje czterech typów brodawek.",
+  "gdzie": "ryc. 15-4",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-124",
+  "str": 319,
+  "fakt": "Brodawki to uwypuklenia błony śluzowej o różnej formie i funkcji; są cztery typy.",
+  "gdzie": "tekst: brodawki",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jezyk-nitkowate",
+  "narzad": "język"
+ },
+ {
+  "id": "A-125",
+  "str": 319,
+  "fakt": "Nitkowate są wydłużone, stożkowate i bardzo liczne.",
+  "gdzie": "tekst: nitkowate",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-nitkowate",
+  "narzad": "język"
+ },
+ {
+  "id": "A-126",
+  "str": 319,
+  "fakt": "Są silnie zrogowaciałe, przez co powierzchnia jest szara lub biaława.",
+  "gdzie": "tekst: nitkowate",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-nitkowate",
+  "narzad": "język"
+ },
+ {
+  "id": "A-127",
+  "str": 319,
+  "fakt": "Dają szorstkość języka, która ułatwia przesuwanie pokarmu przy żuciu.",
+  "gdzie": "tekst: nitkowate",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-nitkowate",
+  "narzad": "język"
+ },
+ {
+  "id": "A-128",
+  "str": 319,
+  "fakt": "Grzybowate są znacznie mniej liczne, rozsiane wśród nitkowatych.",
+  "gdzie": "tekst: grzybowate",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kapelusze",
+  "narzad": "język"
+ },
+ {
+  "id": "A-129",
+  "str": 319,
+  "fakt": "Grzybowate są tylko lekko zrogowaciałe (podsumowanie rozdziału zalicza je do nierogowaciejących).",
+  "gdzie": "tekst: grzybowate",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kapelusze",
+  "narzad": "język"
+ },
+ {
+  "id": "A-130",
+  "str": 319,
+  "fakt": "Mają kształt grzyba i dobrze unaczyniony, unerwiony rdzeń z blaszki właściwej.",
+  "gdzie": "tekst: grzybowate",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kapelusze",
+  "narzad": "język"
+ },
+ {
+  "id": "A-131",
+  "str": 319,
+  "fakt": "Liściaste tworzą kilka równoległych grzbietów po bokach języka, przed bruzdą graniczną.",
+  "gdzie": "tekst: liściaste",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kapelusze",
+  "narzad": "język"
+ },
+ {
+  "id": "A-132",
+  "str": 319,
+  "fakt": "U ludzi, zwłaszcza starszych, liściaste są szczątkowe.",
+  "gdzie": "tekst: liściaste",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kapelusze",
+  "narzad": "język"
+ },
+ {
+  "id": "A-133",
+  "str": 319,
+  "fakt": "Okolone to największe brodawki, o średnicy 1–3 mm.",
+  "gdzie": "tekst: okolone",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-134",
+  "str": 319,
+  "fakt": "8–12 brodawek okolonych stoi w linii przed bruzdą graniczną.",
+  "gdzie": "tekst: okolone",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-135",
+  "str": 319,
+  "fakt": "Kilka małych surowiczych gruczołów von Ebnera wlewa wydzielinę przewodami do rowka wokół każdej.",
+  "gdzie": "tekst: okolone",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-136",
+  "str": 319,
+  "fakt": "Dzięki surowiczej wydzielinie płyn stale opływa kubki smakowe.",
+  "gdzie": "tekst: okolone",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-137",
+  "str": 319,
+  "fakt": "Kubki są w dużej liczbie na bokach brodawek okolonych.",
+  "gdzie": "tekst: okolone",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-138",
+  "str": 319,
+  "fakt": "Spłukiwanie resztek pozwala odbierać nowe smaki.",
+  "gdzie": "tekst: okolone",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-139",
+  "str": 319,
+  "fakt": "Ta i inne drobne wydzieliny ślinowe zawierają lipazę.",
+  "gdzie": "tekst: okolone",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-140",
+  "str": 319,
+  "fakt": "Lipaza zapobiega tłustemu (hydrofobowemu) nalotowi, który utrudniałby czucie smaku.",
+  "gdzie": "tekst: okolone",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ },
+ {
+  "id": "A-141",
+  "str": 319,
+  "fakt": "Kubki smakowe to owalne struktury w nabłonku wielowarstwowym płaskim języka.",
+  "gdzie": "tekst: kubki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kubek",
+  "narzad": "język"
+ },
+ {
+  "id": "A-142",
+  "str": 319,
+  "fakt": "Rozpoznają ogólny skład chemiczny pokarmu.",
+  "gdzie": "tekst: kubki",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-143",
+  "str": 319,
+  "fakt": "Jedna brodawka okolona ma na boku ok. 250 kubków.",
+  "gdzie": "tekst: kubki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-gdzie-kubki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-144",
+  "str": 319,
+  "fakt": "Wiele kubków jest też na grzybowatych i liściastych, a na zrogowaciałych nitkowatych ich nie ma.",
+  "gdzie": "tekst: kubki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-gdzie-kubki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-145",
+  "str": 319,
+  "fakt": "Kubki leżą też poza brodawkami, na grzbiecie i bokach języka.",
+  "gdzie": "tekst: kubki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-gdzie-kubki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-146",
+  "str": 319,
+  "fakt": "Tam też stale płucze je wydzielina małych gruczołów ślinowych.",
+  "gdzie": "tekst: kubki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jezyk-gdzie-kubki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-147",
+  "str": 319,
+  "fakt": "Jeden kubek liczy od 50 do 100 komórek.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-komorki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-148",
+  "str": 319,
+  "fakt": "Ok. połowa to wydłużone komórki zmysłowe.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-komorki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-149",
+  "str": 319,
+  "fakt": "Komórki zmysłowe żyją od 7 do 10 dni.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-komorki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-150",
+  "str": 319,
+  "fakt": "Pozostałe to smukłe komórki podporowe, niedojrzałe w trakcie różnicowania i macierzyste.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-komorki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-151",
+  "str": 319,
+  "fakt": "Podstawne komórki macierzyste dzielą się wolno i mogą dać każdy typ komórek.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-komorki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-152",
+  "str": 320,
+  "fakt": "Podstawa kubka leży na błonie podstawnej.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kubek",
+  "narzad": "język"
+ },
+ {
+  "id": "A-153",
+  "str": 320,
+  "fakt": "Przez błonę podstawną wchodzą aksony czuciowe i tworzą z komórkami zmysłowymi synapsy.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-komorki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-154",
+  "str": 320,
+  "fakt": "Na szczycie komórki zmysłowe mają mikrokosmki skierowane do otworu smakowego (poru).",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kubek",
+  "narzad": "język"
+ },
+ {
+  "id": "A-155",
+  "str": 320,
+  "fakt": "Por smakowy ma ok. 2 µm szerokości.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jezyk-kubek",
+  "narzad": "język"
+ },
+ {
+  "id": "A-156",
+  "str": 320,
+  "fakt": "Cząsteczki z jedzenia rozpuszczone w ślinie stykają się w porze z mikrokosmkami.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kubek",
+  "narzad": "język"
+ },
+ {
+  "id": "A-157",
+  "str": 320,
+  "fakt": "Tam działają na receptory na powierzchni komórek zmysłowych.",
+  "gdzie": "tekst: budowa kubka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-kubek",
+  "narzad": "język"
+ },
+ {
+  "id": "A-158",
+  "str": 320,
+  "fakt": "Kubki wykrywają co najmniej pięć kategorii smaku.",
+  "gdzie": "tekst: smaki",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-159",
+  "str": 320,
+  "fakt": "Słony wywołują jony sodu.",
+  "gdzie": "tekst: smaki",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-160",
+  "str": 320,
+  "fakt": "Kwaśny wywołują jony wodorowe z kwasów.",
+  "gdzie": "tekst: smaki",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jezyk-smaki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-161",
+  "str": 320,
+  "fakt": "Słodki: cukry i związki pokrewne.",
+  "gdzie": "tekst: smaki",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-162",
+  "str": 320,
+  "fakt": "Gorzki: alkaloidy i niektóre toksyny.",
+  "gdzie": "tekst: smaki",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-163",
+  "str": 320,
+  "fakt": "Umami (po japońsku „smaczny”): aminokwasy, np. glutaminowy i asparaginowy.",
+  "gdzie": "tekst: smaki",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-164",
+  "str": 320,
+  "fakt": "Słony i kwaśny działają przez przepływ jonów przez kanały jonowe.",
+  "gdzie": "tekst: smaki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-smaki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-165",
+  "str": 320,
+  "fakt": "Słodki, gorzki i umami działają przez receptory sprzężone z białkiem G.",
+  "gdzie": "tekst: smaki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-smaki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-166",
+  "str": 320,
+  "fakt": "Związanie substancji z receptorem depolaryzuje komórkę zmysłową.",
+  "gdzie": "tekst: smaki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-smaki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-167",
+  "str": 320,
+  "fakt": "Pobudzone zostają włókna czuciowe, które przekazują sygnał do mózgu.",
+  "gdzie": "tekst: smaki",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jezyk-smaki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-168",
+  "str": 320,
+  "fakt": "Świadome czucie smaku wymaga poza kubkami także węchu i innych zmysłów.",
+  "gdzie": "tekst: smaki",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "język"
+ },
+ {
+  "id": "A-169",
+  "str": 320,
+  "fakt": "Dorosły ma 32 zęby stałe w dwóch symetrycznych łukach, w szczęce i żuchwie.",
+  "gdzie": "tekst: zęby",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-170",
+  "str": 320,
+  "fakt": "Każda ćwiartka to 2 siekacze, 1 kieł, 2 przedtrzonowe i 3 trzonowe.",
+  "gdzie": "tekst: zęby",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-171",
+  "str": 320,
+  "fakt": "20 zębów stałych zastępuje zęby mleczne (uzębienie pierwotne).",
+  "gdzie": "tekst: zęby",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-172",
+  "str": 320,
+  "fakt": "12 zębów trzonowych stałych nie ma mlecznych poprzedników.",
+  "gdzie": "tekst: zęby",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-173",
+  "str": 320,
+  "fakt": "Każdy ząb ma koronę ponad dziąsłem, szyjkę ściśle objętą dziąsłem i co najmniej jeden korzeń.",
+  "gdzie": "tekst: zęby",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-174",
+  "str": 320,
+  "fakt": "Korzenie są ściśle wpasowane w zębodoły kości szczęk.",
+  "gdzie": "tekst: zęby",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-175",
+  "str": 320,
+  "fakt": "Koronę pokrywa bardzo twarde, bezkomórkowe szkliwo.",
+  "gdzie": "tekst: zęby",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zab-szkliwo",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-176",
+  "str": 320,
+  "fakt": "Korzenie pokrywa cement, tkanka podobna do kości.",
+  "gdzie": "tekst: zęby",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-177",
+  "str": 320,
+  "fakt": "Szkliwo i cement łączą się na wysokości szyjki.",
+  "gdzie": "tekst: zęby",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-178",
+  "str": 320,
+  "fakt": "Większość masy zęba to zębina, która otacza komorę zęba.",
+  "gdzie": "tekst: zęby",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-179",
+  "str": 320,
+  "fakt": "Miazga jest bardzo dobrze unaczyniona i unerwiona.",
+  "gdzie": "tekst: miazga",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-180",
+  "str": 320,
+  "fakt": "Miazga to głównie mezenchymalna tkanka łączna luźna.",
+  "gdzie": "tekst: miazga",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-miazga",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-181",
+  "str": 320,
+  "fakt": "Ma dużo istoty podstawowej, cienkie włókna kolagenowe, fibroblasty i mezenchymalne komórki macierzyste.",
+  "gdzie": "tekst: miazga",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-miazga",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-182",
+  "str": 321,
+  "fakt": "W każdym korzeniu komora zwęża się w kanał korzenia sięgający otworu wierzchołkowego.",
+  "gdzie": "tekst: miazga",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-miazga",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-183",
+  "str": 321,
+  "fakt": "Przez otwór wierzchołkowy wchodzą i wychodzą naczynia krwionośne, limfatyczne i włókna nerwowe.",
+  "gdzie": "tekst: miazga",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-miazga",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-184",
+  "str": 321,
+  "fakt": "Więzadła ozębnej: włóknista tkanka łączna, której pęczki kolagenu wchodzą w cement i kość.",
+  "gdzie": "tekst: miazga",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-185",
+  "str": 320,
+  "fakt": "Wszystkie zęby mają podobne pochodzenie i budowę histologiczną.",
+  "gdzie": "ryc. 15-6, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-186",
+  "str": 320,
+  "fakt": "Terminy wyrzynania zębów stałych w szczęce, np. środkowy siekacz 7–8 lat, kieł 11–12, pierwszy trzonowy 6–7.",
+  "gdzie": "ryc. 15-6a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-187",
+  "str": 320,
+  "fakt": "Trzecie trzonowe wyrzynają się między 17 a 25 rokiem życia.",
+  "gdzie": "ryc. 15-6a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-188",
+  "str": 320,
+  "fakt": "Terminy w żuchwie, np. środkowy siekacz 6–7 lat, kieł 9–10, drugi trzonowy 11–13.",
+  "gdzie": "ryc. 15-6a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-189",
+  "str": 320,
+  "fakt": "Na zwężonej szyjce, przy dziąśle, spotykają się obie okrywy zęba.",
+  "gdzie": "ryc. 15-6b, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-190",
+  "str": 320,
+  "fakt": "Cement mocuje ząb w kości wyrostka zębodołowego.",
+  "gdzie": "ryc. 15-6b, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-191",
+  "str": 320,
+  "fakt": "Z zębiny zbudowana jest większość korzenia i szyjki.",
+  "gdzie": "ryc. 15-6b, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-192",
+  "str": 320,
+  "fakt": "Więzadła ozębnej utrzymują ząb w kości szczęki.",
+  "gdzie": "ryc. 15-6b, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-193",
+  "str": 320,
+  "fakt": "Komorę wypełnia mezenchymalna tkanka łączna; naczynia i nerwy wchodzą przez otwory na końcach korzeni.",
+  "gdzie": "ryc. 15-6b, podpis",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-194",
+  "str": 321,
+  "fakt": "Zębina to uwapniona tkanka twardsza od kości.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-zebina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-195",
+  "str": 321,
+  "fakt": "W 70% to hydroksyapatyt.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-zebina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-196",
+  "str": 321,
+  "fakt": "Macierz organiczna to kolagen typu I i proteoglikany.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-zebina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-197",
+  "str": 321,
+  "fakt": "Wydzielają je szczytowe części i wypustki odontoblastów.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-zebina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-198",
+  "str": 321,
+  "fakt": "Odontoblasty to wysokie, spolaryzowane komórki wyściełające komorę zęba.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-odontoblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-199",
+  "str": 321,
+  "fakt": "Pochodzą z czaszkowej części grzebienia nerwowego.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-pochodzenie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-200",
+  "str": 321,
+  "fakt": "Prezębina mineralizuje się dzięki pęcherzykom macierzy, podobnie jak osteoid w kości.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-zebina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-201",
+  "str": 321,
+  "fakt": "Długie wypustki szczytowe odontoblastów (włókna Tomesa) leżą w kanalikach zębiny.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-wypustki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-202",
+  "str": 321,
+  "fakt": "Kanaliki przechodzą przez całą grubość zębiny.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-wypustki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-203",
+  "str": 321,
+  "fakt": "Wypustki wydłużają się, gdy zębina grubieje.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-wypustki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-204",
+  "str": 321,
+  "fakt": "Wypustka daje delikatne odgałęzienia do bocznych rozgałęzień kanalika.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-wypustki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-205",
+  "str": 321,
+  "fakt": "Wypustki pomagają utrzymać macierz zębiny.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-wypustki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-206",
+  "str": 321,
+  "fakt": "Odontoblasty robią prezębinę także u dorosłego, powoli zmniejszając komorę zęba.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-odontoblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-207",
+  "str": 321,
+  "fakt": "Uszkodzenie zęba pobudza je do naprawy zębiny.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-odontoblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-208",
+  "str": 321,
+  "fakt": "Zimno, ciepło i kwaśne pH mogą być przez ząb odczuwane jako ból.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-209",
+  "str": 321,
+  "fakt": "Niemielinowe włókna z miazgi wnikają w kanaliki wzdłuż wypustek, w pobliżu komory.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-czucie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-210",
+  "str": 321,
+  "fakt": "Bodźce działają na płyn w kanalikach, ten pobudza włókna nerwowe i czujemy ból.",
+  "gdzie": "tekst: zębina",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-czucie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-211",
+  "str": 321,
+  "fakt": "Odporność jamy ustnej nie chroni przed wszystkimi zakażeniami.",
+  "gdzie": "ramka kliniczna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "narzad": "język"
+ },
+ {
+  "id": "A-212",
+  "str": 321,
+  "fakt": "Zapalenie gardła i migdałków często wywołuje Streptococcus pyogenes.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "narzad": "język"
+ },
+ {
+  "id": "A-213",
+  "str": 321,
+  "fakt": "Białe naloty (leukoplakię) po bokach języka może wywoływać wirus Epsteina-Barr.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "język"
+ },
+ {
+  "id": "A-214",
+  "str": 321,
+  "fakt": "Pleśniawki to białe plamki jak ścięte mleko na grzbiecie języka.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "język"
+ },
+ {
+  "id": "A-215",
+  "str": 321,
+  "fakt": "Wywołuje je drożdżak Candida albicans.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "język"
+ },
+ {
+  "id": "A-216",
+  "str": 321,
+  "fakt": "Pleśniawki występują zwykle u noworodków lub przy niedoborach odporności.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-zakazenia",
+  "narzad": "język"
+ },
+ {
+  "id": "A-217",
+  "str": 321,
+  "fakt": "Szkliwo to najtwardsza tkanka ciała człowieka.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-218",
+  "str": 321,
+  "fakt": "W 96% to hydroksyapatyt wapnia.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szkliwo",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-219",
+  "str": 321,
+  "fakt": "Składniki organiczne to tylko 2–3%.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szkliwo",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-220",
+  "str": 321,
+  "fakt": "Białek jest bardzo mało, a włókien kolagenowych nie ma wcale.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szkliwo",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-221",
+  "str": 321,
+  "fakt": "Kryształy hydroksyapatytu mogą wbudować lub zaadsorbować inne jony, np. fluorki.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szkliwo",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-222",
+  "str": 321,
+  "fakt": "Szkliwo z fluoroapatytem lepiej opiera się kwasom z przemiany materii drobnoustrojów.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szkliwo",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-223",
+  "str": 321,
+  "fakt": "Dlatego fluor dodaje się do past i wody pitnej.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-224",
+  "str": 321,
+  "fakt": "Szkliwo tworzą ciasno zazębione kolumny: pryzmaty (słupki szkliwne).",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-225",
+  "str": 321,
+  "fakt": "Pryzmat ma ok. 5 µm średnicy.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-226",
+  "str": 321,
+  "fakt": "Każdy pryzmat otacza cieńsza warstwa szkliwa bezpostaciowego (bez pryzmatów).",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-227",
+  "str": 321,
+  "fakt": "Pryzmat biegnie przez całą grubość szkliwa.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-228",
+  "str": 321,
+  "fakt": "Średnia długość pryzmatu to 2 mm.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-229",
+  "str": 321,
+  "fakt": "Równoległy układ pryzmatów daje twardość i odporność na nacisk przy żuciu.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-230",
+  "str": 321,
+  "fakt": "W zawiązku zęba macierz pryzmatów wydzielają ameloblasty.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-231",
+  "str": 321,
+  "fakt": "To wysokie, spolaryzowane komórki wyspecjalizowanego nabłonka w narządzie szkliwotwórczym.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-232",
+  "str": 321,
+  "fakt": "Ich szczyty zwrócone są ku odontoblastom robiącym prezębinę.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-warstwy",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-233",
+  "str": 321,
+  "fakt": "Szczytowa wypustka (Tomesa) ma liczne ziarnistości z białkami macierzy szkliwa.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-234",
+  "str": 321,
+  "fakt": "Wydzielona macierz mineralizuje się bardzo szybko.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-warstwy",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-235",
+  "str": 321,
+  "fakt": "Wzrost kryształów hydroksyapatytu wydłużających pryzmaty kieruje amelogenina.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-236",
+  "str": 321,
+  "fakt": "Amelogenina to małe białko (20 kD), podstawowe białko strukturalne tworzącego się szkliwa.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-237",
+  "str": 321,
+  "fakt": "Ameloblasty wywodzą się z ektodermy, która u zarodka wyściela usta.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-pochodzenie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-238",
+  "str": 321,
+  "fakt": "Odontoblasty powstają z komórek grzebienia nerwowego, które tam migrują.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-pochodzenie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-239",
+  "str": 321,
+  "fakt": "Większość tkanek miazgi pochodzi z mezodermy.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-pochodzenie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-240",
+  "str": 321,
+  "fakt": "W jamie ustnej powstają 52 zawiązki: 20 mlecznych i 32 stałych.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-241",
+  "str": 321,
+  "fakt": "Zęby mleczne kończą rozwój i zaczynają się wyrzynać ok. 6. miesiąca życia.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-242",
+  "str": 321,
+  "fakt": "Zawiązki zębów stałych zatrzymują się w stadium dzwonu.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-243",
+  "str": 321,
+  "fakt": "Trwa to do ok. 6. roku życia, gdy zęby stałe wyrzynają się w miejsce wypadających mlecznych.",
+  "gdzie": "tekst: szkliwo",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-244",
+  "str": 321,
+  "fakt": "Choroby przyzębia to zapalenie dziąseł i głębiej sięgające zapalenie przyzębia.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-245",
+  "str": 321,
+  "fakt": "Oba wywołują zwykle zakażenia bakteryjne przy złej higienie.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-246",
+  "str": 321,
+  "fakt": "Długotrwałe zapalenie przyzębia osłabia włókna ozębnej i może rozchwiać zęby.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-247",
+  "str": 321,
+  "fakt": "Głębokość szczeliny dziąsłowej w badaniu to ważny wskaźnik chorób przyzębia.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-248",
+  "str": 322,
+  "fakt": "Odontoblasty specjalizują się w syntezie kolagenu i glikozaminoglikanów.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-odontoblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-249",
+  "str": 322,
+  "fakt": "Odontoblasty pochodzą z mezenchymy rozwijającej się miazgi.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-250",
+  "str": 322,
+  "fakt": "Połączone komórkowo tworzą warstwę pozbawioną błony podstawnej.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-odontoblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-251",
+  "str": 322,
+  "fakt": "Wydzielają macierz tylko ze szczytów, na powierzchnię zębiny.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-odontoblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-252",
+  "str": 322,
+  "fakt": "Prezębina to bogata w kolagen, jeszcze niezmineralizowana macierz.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-zebina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-253",
+  "str": 322,
+  "fakt": "Ok. 1 dzień po wydzieleniu prezębina mineralizuje się w zębinę przez kryształy hydroksyapatytu.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-zebina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-254",
+  "str": 322,
+  "fakt": "Po zmineralizowaniu kolagenu nie widać w rutynowym barwieniu.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-255",
+  "str": 322,
+  "fakt": "Uwapniona macierz jest dużo bardziej kwasochłonna i barwi się inaczej niż prezębina.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-256",
+  "str": 322,
+  "fakt": "Wypustka powstaje na szczycie odontoblastu, gdy zaczyna się wydzielanie prezębiny.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-wypustki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-257",
+  "str": 322,
+  "fakt": "Po ukształtowaniu zęba odontoblasty nie zanikają.",
+  "gdzie": "ryc. 15-7a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-odontoblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-258",
+  "str": 322,
+  "fakt": "Wypustki barwi się solami srebra: rozgałęzienia widać przy granicy ze szkliwem i przy wyjściu z komórki.",
+  "gdzie": "ryc. 15-7b–d, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-259",
+  "str": 322,
+  "fakt": "Odontoblasty są ważne dla utrzymania żywotności zębiny dorosłych zębów.",
+  "gdzie": "ryc. 15-7d, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-260",
+  "str": 323,
+  "fakt": "W mikroskopie elektronowym wypustka ma mikrotubule i kilka pęcherzyków wydzielniczych.",
+  "gdzie": "ryc. 15-8a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-261",
+  "str": 323,
+  "fakt": "Wypustka leży w kanaliku w przestrzeni wypełnionej płynem.",
+  "gdzie": "ryc. 15-8a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-wypustki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-262",
+  "str": 323,
+  "fakt": "Włókno nerwowe z miazgi przylega do wypustki w pobliżu prezębiny i jest bezmielinowe.",
+  "gdzie": "ryc. 15-8b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-czucie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-263",
+  "str": 323,
+  "fakt": "Włókna reagują na bodźce, np. zimno, docierające kanalikami.",
+  "gdzie": "ryc. 15-8b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-czucie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-264",
+  "str": 323,
+  "fakt": "Szczyty ameloblastów początkowo stykają się z zębiną.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-265",
+  "str": 323,
+  "fakt": "Połączone ameloblasty tworzą warstwę, której podstawę otacza tkanka łączna.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-266",
+  "str": 323,
+  "fakt": "Macierz ameloblastów nie ma kolagenu, za to białka takie jak amelogenina.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-267",
+  "str": 323,
+  "fakt": "Białka te szybko rozpoczynają powstawanie hydroksyapatytu.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-268",
+  "str": 323,
+  "fakt": "Pryzmaty są ciasno ułożone, bo sąsiednie się uciskają.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-269",
+  "str": 323,
+  "fakt": "Każdy pryzmat to produkt jednego ameloblastu.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-270",
+  "str": 323,
+  "fakt": "W szkliwie nie ma wypustek komórek.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-271",
+  "str": 323,
+  "fakt": "Warstwa ameloblastów wokół korony całkowicie ginie przy wyrzynaniu zęba.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-272",
+  "str": 323,
+  "fakt": "Po odwapnieniu do krojenia na mikrotomie ząb traci całe szkliwo.",
+  "gdzie": "ryc. 15-9a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-slupki",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-273",
+  "str": 323,
+  "fakt": "Na szlifie widać kanaliki zębiny i słabo pryzmaty, biegnące w tym samym kierunku.",
+  "gdzie": "ryc. 15-9b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-274",
+  "str": 323,
+  "fakt": "Ukośne linie przyrostowe szkliwa powstają przez cykliczne wytwarzanie macierzy przez ameloblasty.",
+  "gdzie": "ryc. 15-9b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-275",
+  "str": 324,
+  "fakt": "Zęby zaczynają powstawać w życiu zarodkowym.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-276",
+  "str": 324,
+  "fakt": "Nabłonek ektodermalny jamy ustnej wrasta w mezenchymę rozwijających się szczęk.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-277",
+  "str": 324,
+  "fakt": "W miejscach przyszłych zębów komórki mnożą się i tworzą narząd szkliwotwórczy.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-278",
+  "str": 324,
+  "fakt": "Narząd ma kształt dzwonu (kieliszka) na nóżce, czyli listewce zębowej.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-279",
+  "str": 324,
+  "fakt": "Listewka początkowo łączy się z nabłonkiem jamy ustnej.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-280",
+  "str": 324,
+  "fakt": "Źródłem ameloblastów jest najgłębsza warstwa komórek narządu szkliwotwórczego.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-281",
+  "str": 324,
+  "fakt": "Mezenchyma we wklęsłości dzwonu to brodawka zębowa.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-282",
+  "str": 324,
+  "fakt": "Brodawka zębowa zawiera komórki grzebienia nerwowego, które stają się odontoblastami.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-283",
+  "str": 324,
+  "fakt": "Odontoblasty stykają się ze szczytami ameloblastów.",
+  "gdzie": "ryc. 15-10, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-dzwon",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-284",
+  "str": 324,
+  "fakt": "Ameloblasty od zewnętrznego nabłonka narządu dzieli gruba strefa bogata w glikozaminoglikany, z nielicznymi komórkami.",
+  "gdzie": "ryc. 15-10a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-285",
+  "str": 324,
+  "fakt": "Wokół narządu szkliwotwórczego, w mezenchymie, rozpoczyna się kostnienie błoniaste.",
+  "gdzie": "ryc. 15-10a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-286",
+  "str": 324,
+  "fakt": "Odontoblasty to najbardziej obwodowe komórki brodawki zęba, naprzeciw ameloblastów.",
+  "gdzie": "ryc. 15-10a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-287",
+  "str": 324,
+  "fakt": "Obie warstwy odsuwają się od siebie, gdy odontoblasty zaczynają wydzielać prezębinę.",
+  "gdzie": "ryc. 15-10a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-warstwy",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-288",
+  "str": 324,
+  "fakt": "Kontakt ameloblastu z zębiną uruchamia wydzielanie jego pryzmatu.",
+  "gdzie": "ryc. 15-10a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-warstwy",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-289",
+  "str": 324,
+  "fakt": "Substancja międzypryzmatyczna wapnieje dużo wolniej i skleja pryzmaty w litą masę.",
+  "gdzie": "ryc. 15-10a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-warstwy",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-290",
+  "str": 324,
+  "fakt": "Brodawka zęba, z którą stykają się odontoblasty, przekształci się w miazgę.",
+  "gdzie": "ryc. 15-10b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-pochodzenie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-291",
+  "str": 324,
+  "fakt": "Szkliwo powstaje tylko do czasu tuż przed wyrznięciem zęba.",
+  "gdzie": "ryc. 15-10b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-warstwy",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-292",
+  "str": 324,
+  "fakt": "Zębina powstaje od wyrznięcia, aż ząb się w pełni ukształtuje.",
+  "gdzie": "ryc. 15-10b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-rozwoj-warstwy",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-293",
+  "str": 324,
+  "fakt": "Odontoblasty zostają w miazdze do końca życia, a ich wypustki dają czynniki utrzymujące zębinę przy życiu.",
+  "gdzie": "tekst, podsumowanie i ryc. 15-10b",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-pochodzenie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-294",
+  "str": 324,
+  "fakt": "Mezenchyma tuż wokół narządu szkliwotwórczego daje komórki cementu i inne tkanki przyzębia.",
+  "gdzie": "ryc. 15-10b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-pochodzenie",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-295",
+  "str": 324,
+  "fakt": "Przyzębie utrzymuje zęby w szczęce i żuchwie.",
+  "gdzie": "tekst: przyzębie",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-296",
+  "str": 324,
+  "fakt": "Tworzą je cement, więzadło ozębnej, kość wyrostków zębodołowych i dziąsła.",
+  "gdzie": "tekst: przyzębie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-297",
+  "str": 324,
+  "fakt": "Cement pokrywa zębinę korzenia.",
+  "gdzie": "tekst: cement",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-298",
+  "str": 324,
+  "fakt": "Przypomina kość, ale nie ma naczyń.",
+  "gdzie": "tekst: cement",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-299",
+  "str": 324,
+  "fakt": "Jest najgrubszy wokół wierzchołka korzenia.",
+  "gdzie": "tekst: cement",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-300",
+  "str": 324,
+  "fakt": "Cementocyty leżą w jamkach, a ich wypustki idą kanalikami.",
+  "gdzie": "tekst: cement",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-301",
+  "str": 324,
+  "fakt": "Jest stabilniejszy od kości, ale cementocyty powoli go przebudowują.",
+  "gdzie": "tekst: cement",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-302",
+  "str": 324,
+  "fakt": "Cementocyty regulują otaczającą macierz i reagują na naprężenia z obciążenia zęba.",
+  "gdzie": "tekst: cement",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-303",
+  "str": 324,
+  "fakt": "Więzadło ozębnej: włóknista tkanka łączna z pęczkami kolagenu, czyli włóknami Sharpeya.",
+  "gdzie": "tekst: więzadło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-304",
+  "str": 324,
+  "fakt": "Włókna łączą cement z kością zębodołu.",
+  "gdzie": "tekst: więzadło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-305",
+  "str": 324,
+  "fakt": "Inaczej niż typowe więzadła jest bogate w komórki, naczynia i nerwy.",
+  "gdzie": "tekst: więzadło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-306",
+  "str": 324,
+  "fakt": "Dzięki temu mocuje ząb, a także go odżywia i pełni funkcje czuciowe.",
+  "gdzie": "tekst: więzadło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-307",
+  "str": 324,
+  "fakt": "Pozwala na niewielki ruch zęba w zębodole.",
+  "gdzie": "tekst: więzadło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-308",
+  "str": 324,
+  "fakt": "Chroni wyrostki zębodołowe przed powtarzanym naciskiem żucia.",
+  "gdzie": "tekst: więzadło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-309",
+  "str": 324,
+  "fakt": "Grubość 150–350 µm jest prawie jednakowa wzdłuż korzenia.",
+  "gdzie": "tekst: więzadło",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-310",
+  "str": 325,
+  "fakt": "Grubość więzadła maleje z wiekiem.",
+  "gdzie": "tekst: więzadło",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-311",
+  "str": 325,
+  "fakt": "Kość zębodołu różni się od typowej, dojrzałej kości o blaszkach.",
+  "gdzie": "tekst: kość zębodołu",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-312",
+  "str": 325,
+  "fakt": "Jej osteoblasty i osteocyty cały czas odnawiają macierz.",
+  "gdzie": "tekst: kość zębodołu",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-313",
+  "str": 325,
+  "fakt": "Więzadło ozębnej otacza tę kość i działa jak jej okostna.",
+  "gdzie": "tekst: kość zębodołu",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-314",
+  "str": 325,
+  "fakt": "Pęczki kolagenu więzadła wnikają w kość i łączą ją z cementem.",
+  "gdzie": "tekst: kość zębodołu",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-ozebna",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-315",
+  "str": 325,
+  "fakt": "Nabłonek dziąsła, wielowarstwowy płaski, silnie trzyma się okostnej obu szczęk.",
+  "gdzie": "tekst: dziąsło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-316",
+  "str": 325,
+  "fakt": "Od strony jamy ustnej rogowacieje, od strony szczeliny dziąsłowej nie.",
+  "gdzie": "tekst: dziąsło, przyp. tłum.",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-317",
+  "str": 325,
+  "fakt": "Szczelina dziąsłowa między szkliwem a dziąsłem otacza szyjkę i ma do 3 mm głębokości.",
+  "gdzie": "tekst: dziąsło",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-318",
+  "str": 325,
+  "fakt": "Nabłonek łączący to wyspecjalizowana część nabłonka szczeliny.",
+  "gdzie": "tekst: dziąsło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-319",
+  "str": 325,
+  "fakt": "Łączy się ze szkliwem przez zredukowany nabłonek szkliwa albo oszkliwie.",
+  "gdzie": "tekst: dziąsło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-320",
+  "str": 325,
+  "fakt": "Komórki trzymają się ich grubej błony podstawnej licznymi hemidesmosomami.",
+  "gdzie": "tekst: dziąsło",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zab-szczelina",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-321",
+  "str": 325,
+  "fakt": "Wolny brzeg dziąsła leży naprzeciw zębiny, widoczna jest mała bruzda dziąsła.",
+  "gdzie": "ryc. 15-11a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-322",
+  "str": 325,
+  "fakt": "Nabłonek dziąsła leży na blaszce właściwej, która przechodzi w okostną wyrostka zębodołowego.",
+  "gdzie": "ryc. 15-11a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-323",
+  "str": 325,
+  "fakt": "Więzadło ma wiele naczyń wnikających w kość i przechodzi w przylegającą warstwę cementu.",
+  "gdzie": "ryc. 15-11b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-324",
+  "str": 325,
+  "fakt": "Cienką warstwę cementu wydzielają duże, wydłużone komórki: cementoblasty.",
+  "gdzie": "ryc. 15-11b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-325",
+  "str": 325,
+  "fakt": "W świetle spolaryzowanym włókna kolagenu w zębodole łączą się z pęczkami więzadła.",
+  "gdzie": "ryc. 15-11c, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-326",
+  "str": 325,
+  "fakt": "Rycina nazywa ozębną całe przyzębie: cement, więzadło, kość zębodołu i dziąsło.",
+  "gdzie": "ryc. 15-11, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zab-cement",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-327",
+  "str": 325,
+  "fakt": "Przełyk to cewa mięśniowa długości ok. 25 cm, przenosząca kęs z gardła do żołądka.",
+  "gdzie": "tekst: przełyk",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-328",
+  "str": 325,
+  "fakt": "W przełyku dobrze widać cztery warstwy ściany.",
+  "gdzie": "tekst: przełyk",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-329",
+  "str": 325,
+  "fakt": "Śluzówkę przełyku pokrywa nabłonek wielowarstwowy płaski nierogowaciejący.",
+  "gdzie": "tekst: przełyk",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-330",
+  "str": 325,
+  "fakt": "W podśluzówce przełyku są małe gruczoły śluzowe (gruczoły przełykowe).",
+  "gdzie": "tekst: przełyk",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-331",
+  "str": 325,
+  "fakt": "Przy połączeniu z żołądkiem są skupiska gruczołów przełykowych wpustowych, też śluzowych.",
+  "gdzie": "tekst: przełyk",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-332",
+  "str": 325,
+  "fakt": "Śluz przełyku słabo chroni przed kwasem z żołądka: zgaga, refluksowe zapalenie przełyku.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-333",
+  "str": 325,
+  "fakt": "Niewydolność dolnego zwieracza daje przewlekłą zgagę i nadżerki (GERD).",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-334",
+  "str": 325,
+  "fakt": "Nieleczony GERD może dać metaplazję nabłonka: przełyk Barretta.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-335",
+  "str": 325,
+  "fakt": "Początek połykania zależy od woli, końcówka to niezależna od niej perystaltyka.",
+  "gdzie": "tekst: przełyk",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "przełyk (inna część)"
+ },
+ {
+  "id": "A-336",
+  "str": 348,
+  "fakt": "Jamę ustną wyściela głównie błona śluzowa z nabłonkiem nierogowaciejącym; rogowaciejący jest na podniebieniu twardym i dziąsłach.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-usta-nablonek",
+  "narzad": "jama ustna i wargi"
+ },
+ {
+  "id": "A-337",
+  "str": 348,
+  "fakt": "Nitkowate pokrywa nabłonek rogowaciejący; liściaste, grzybowate i okolone podsumowanie zalicza do nierogowaciejących.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-nitkowate",
+  "narzad": "język"
+ },
+ {
+  "id": "A-338",
+  "str": 348,
+  "fakt": "Wszystkie brodawki z wyjątkiem nitkowatych mają kubki smakowe na powierzchniach bocznych.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jezyk-gdzie-kubki",
+  "narzad": "język"
+ },
+ {
+  "id": "A-339",
+  "str": 348,
+  "fakt": "Podsumowanie: szkliwo pokrywa koronę i szyjkę zęba.",
+  "gdzie": "podsumowanie",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-zab-szkliwo",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-340",
+  "str": 348,
+  "fakt": "Ameloblasty to walcowate komórki nabłonkowe zawiązka zęba.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-zab-ameloblasty",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-341",
+  "str": 348,
+  "fakt": "Błonę surowiczą pokrywa nabłonek mezotelialny (mezotelium).",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-ogol-surowicza",
+  "narzad": "ściana przewodu"
+ },
+ {
+  "id": "A-342",
+  "str": 324,
+  "fakt": "Na przekroju zawiązka od środka kolejno: brodawka zęba, odontoblasty, prezębina, zębina, szkliwo, ameloblasty.",
+  "gdzie": "ryc. 15-10b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-343",
+  "str": 324,
+  "fakt": "Ameloblasty są wyraźne w dużo już cieńszym narządzie szkliwotwórczym, tuż przy powstającej kości.",
+  "gdzie": "ryc. 15-10b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "zęby i przyzębie"
+ },
+ {
+  "id": "A-344",
+  "str": 319,
+  "fakt": "Nitkowate i grzybowate to uniesienia tkanki łącznej pokryte nabłonkiem wielowarstwowym płaskim.",
+  "gdzie": "ryc. 15-5a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jezyk-nitkowate",
+  "narzad": "język"
+ },
+ {
+  "id": "A-345",
+  "str": 319,
+  "fakt": "Nitkowate mają ostre czubki i mocno rogowacieją.",
+  "gdzie": "ryc. 15-5a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jezyk-nitkowate",
+  "narzad": "język"
+ },
+ {
+  "id": "A-346",
+  "str": 319,
+  "fakt": "Na brodawkach grzybowatych jest niewielka liczba kubków smakowych.",
+  "gdzie": "ryc. 15-5a, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jezyk-kapelusze",
+  "narzad": "język"
+ },
+ {
+  "id": "A-347",
+  "str": 319,
+  "fakt": "Gruczoły stale przepłukują szczelinę wokół brodawki okolonej i odnawiają płyn przy kubkach.",
+  "gdzie": "ryc. 15-5b, podpis",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jezyk-okolone",
+  "narzad": "język"
+ }
+]

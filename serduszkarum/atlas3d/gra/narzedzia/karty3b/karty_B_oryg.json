@@ -1,0 +1,1681 @@
+[
+ {
+  "id": "k-boch-przelyk-szyjny",
+  "zr": "B",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Początek przełyku",
+   "tor": "p-przelyk",
+   "s": 0.03
+  },
+  "t": "Przełyk – część szyjna",
+  "la": "oesophagus, pars cervicalis",
+  "en": "Cervical part of oesophagus",
+  "kr": "Biegnie od chrząstki pierścieniowatej (C6) do wcięcia szyjnego mostka, z tchawicą przed sobą.",
+  "str": "III 157, 165"
+ },
+ {
+  "id": "k-boch-zwezenie-gorne",
+  "zr": "B",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "zwieracz",
+   "opis": "Przejście gardła w przełyk, na samym wejściu",
+   "tor": "p-przelyk",
+   "s": 0.0
+  },
+  "t": "Zwężenie górne",
+  "la": "",
+  "en": "Pharyngo-oesophageal constriction",
+  "kr": "Najwęższe miejsce przełyku: sam jego początek, tuż za gardłem, na wysokości szóstego kręgu szyjnego (C6).",
+  "str": "III 157, 160"
+ },
+ {
+  "id": "k-przelyk-wejscie",
+  "zr": "J",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Górny wlot przełyku, tuż za gardłem",
+   "tor": "p-przelyk",
+   "s": 0.05
+  },
+  "t": "Ściana przełyku: warstwy, fałdy i przydanka",
+  "la": "oesophagus",
+  "en": "Oesophagus",
+  "kr": "Przełyk (ok. 25 cm) ma komplet czterech wyraźnych warstw: śluzową, podśluzową, mięśniową i przydankę. Błonę surowiczą, pokrytą mezotelium (płaskim nabłonkiem), dostają tylko końcowe 1–2 cm w jamie otrzewnej.",
+  "wi": "To mięśniowa cewa między gardłem a żołądkiem i zarazem wzorcowy preparat ściany przewodu. Od światła leżą: błona śluzowa (nabłonek, blaszka właściwa z luźnej tkanki łącznej, blaszka mięśniowa), błona podśluzowa z większymi naczyniami i gruczołami, błona mięśniowa oraz okładzina zewnętrzna.\n\nNa przekroju poprzecznym światło wygląda jak wąska, nieregularna gwiazda. Śluzówka układa się w podłużne fałdy i w spoczynku w dużej mierze zamyka narząd, a przechodzący kęs ją rozprostowuje. Nie myl tych fałdów z kosmkami: kosmki to cienkie palczaste wypustki, których przełyk nie ma.\n\nNa prawie całej długości zewnętrzną warstwą jest przydanka, czyli luźna tkanka łączna bez nabłonka, która bez ostrej granicy zrasta się z otoczeniem w śródpiersiu. Surowicza jest gładka i śliska, ma cienką tkankę łączną z naczyniami i tłuszczem oraz jeden rząd płaskich komórek na wierzchu.\n\nMa to znaczenie kliniczne: bez osłonki surowiczej rak przełyku łatwiej wrasta w sąsiednie narządy, np. tchawicę czy aortę.",
+  "punkty": [
+   "Długość – ok. 25 cm",
+   "Warstwy – śluzowa, podśluzowa, mięśniowa, zewnętrzna",
+   "Światło – prawie zamknięte przez podłużne fałdy",
+   "Przydanka – większość przełyku, bez nabłonka",
+   "Surowicza – tylko dystalne 1–2 cm w jamie otrzewnej"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Przydanka",
+    "Błona surowicza"
+   ],
+   [
+    "Budowa",
+    "luźna tkanka łączna",
+    "tkanka łączna + mezotelium"
+   ],
+   [
+    "Gdzie w przełyku",
+    "prawie cała długość",
+    "końcowe 1–2 cm"
+   ],
+   [
+    "Powierzchnia",
+    "wtapia się w sąsiedztwo",
+    "gładka i śliska"
+   ]
+  ],
+  "str": "314–315, 325–326",
+  "polacz": [
+   "k-przelyk-nablonek"
+  ],
+  "swiat": "Długa rura o wilgotnej ścianie z podłużnymi grzbietami; światło jak gwiazdka rozchyla się przy fali; w otworze w ścianie cztery piętra o różnych barwach, na zewnątrz splątane włókna przydanki, a na samym dole gładka, lśniąca błona.",
+  "zast": [
+   "k-przelyk-wejscie",
+   "k-przelyk-faldy",
+   "k-przelyk-oslonka"
+  ]
+ },
+ {
+  "id": "k-przelyk-nablonek",
+  "zr": "J",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Powierzchnia ściany przełyku i tkanka tuż pod nią",
+   "tor": "p-przelyk",
+   "s": 0.15
+  },
+  "t": "Nabłonek nierogowaciejący: jak go rozpoznać",
+  "la": "epithelium stratificatum squamosum noncornificatum",
+  "en": "Stratified squamous non-keratinized epithelium",
+  "kr": "Przełyk wyściela nabłonek wielowarstwowy płaski nierogowaciejący: komórki na powierzchni są spłaszczone, ale nadal mają jądra. Dzielą się te przy błonie podstawnej, stale zastępując złuszczone z powierzchni.",
+  "wi": "Na preparacie HE widać grubą, wielopiętrową płytę. Najgłębiej leżą małe, ciasno upakowane komórki o ciemniejszej, zasadochłonnej cytoplazmie, siedzące na błonie podstawnej, i to tu trwają podziały. Wędrując ku światłu, komórki rosną, potem się spłaszczają i w końcu złuszczają.\n\nZnak rozpoznawczy: w najwyższych piętrach wciąż widać płaskie jądra i nie ma warstwy martwych, bezjądrzastych łusek, którą tworzy naskórek. Gruba wyściółka dobrze znosi tarcie twardych kęsów, ale nie jest przystosowana do długiego kontaktu z kwasem.\n\nOd spodu tkanka łączna blaszki właściwej wpukla się w nabłonek brodawkami, więc granica faluje. W blaszce leżą naczynia i rozproszone limfocyty, czyli miejscowa straż. Jeszcze głębiej biegną pasma mięśni gładkich blaszki mięśniowej; w przełyku ułożone głównie wzdłuż, więc dobrze je widać na przekroju podłużnym.\n\nKomórki kolejnych pięter spinają liczne desmosomy (punktowe „nity” między błonami), dzięki czemu płyta nie rozrywa się, gdy przesuwa się po niej kęs. Ich cytoplazma zawiera cytokeratyny, ale nie zbija się w martwą, zrogowaciałą masę. Podobną wyściółkę mają wilgotne powierzchnie narażone na tarcie: większość jamy ustnej i pochwa.",
+  "punkty": [
+   "Typ – wielowarstwowy płaski nierogowaciejący",
+   "Jądra – obecne aż do powierzchni",
+   "Odnowa – podziały w warstwie podstawnej",
+   "Pod nim – blaszka właściwa z limfocytami",
+   "Głębiej – mięśnie gładkie blaszki mięśniowej"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Nabłonek przełyku",
+    "Naskórek"
+   ],
+   [
+    "Jądra na powierzchni",
+    "są",
+    "brak"
+   ],
+   [
+    "Warstwa rogowa",
+    "brak",
+    "jest"
+   ],
+   [
+    "Powierzchnia",
+    "wilgotna",
+    "sucha"
+   ]
+  ],
+  "str": "325–327",
+  "polacz": [
+   "k-wpust-granica"
+  ],
+  "swiat": "Jasna, gładka posadzka z wielu pięter płaskich komórek; pod nią faliste wypustki tkanki łącznej, pojedyncze limfocyty, a niżej pasma włókien mięśniowych.",
+  "zast": [
+   "k-przelyk-nablonek"
+  ]
+ },
+ {
+  "id": "k-przelyk-gruczoly",
+  "zr": "J",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Ujście przewodu w ścianie; dalej w dół do gruczołu w błonie podśluzowej",
+   "tor": "p-przelyk",
+   "s": 0.2
+  },
+  "t": "Gruczoły przełykowe właściwe i wpustowe",
+  "la": "glandulae oesophageae; glandulae cardiacae oesophagi",
+  "en": "Oesophageal glands; ~oesophageal cardiac glands",
+  "kr": "Dwa zestawy gruczołów śluzowych: właściwe leżą w błonie podśluzowej, a wpustowe w dużych skupiskach przy samym żołądku. Ich śluz spływa do światła, gdzie zwilża i osłania nabłonek przełyku.",
+  "wi": "Gruczoły przełykowe właściwe to drobne gronka w błonie podśluzowej. Budują je komórki śluzowe: w HE ich cytoplazma jest blada i piankowata (mucyna słabo się barwi), a jądro spłaszczone i zepchnięte do podstawy. Tak odróżnisz je od komórek surowiczych o ciemniejszej cytoplazmie i okrągłych jądrach.\n\nŚluz nie przesiąka sam. Przewód wyprowadzający przebija blaszkę mięśniową i nabłonek, a jego ujście otwiera się na powierzchni. Gruczoły w podśluzówce to też wskazówka diagnostyczna: w przewodzie pokarmowym typowo mają je tylko przełyk i dwunastnica (tam gruczoły Brunnera).\n\nGruczoły wpustowe przełyku tworzą duże grupy tuż przed przejściem w żołądek i też dają śluz. Tekst podręcznika zalicza je do błony śluzowej, a na rycinie połączenia śluzowe gruczoły widać także pod blaszką właściwą i mięśniową. Nie myl ich z gruczołami wpustowymi samego żołądka, leżącymi już za granicą.\n\nW preparacie przewód odróżnisz od gronka po niskich, ciemniejszych komórkach ułożonych wokół wyraźnego otworu. Śluz razem ze śliną ułatwia ślizg kęsa i trochę rozcieńcza cofającą się treść, lecz przy częstym refluksie to zdecydowanie za mało.",
+  "punkty": [
+   "Właściwe – błona podśluzowa",
+   "Komórka śluzowa – blada, płaskie jądro u podstawy",
+   "Przewód – przez blaszkę mięśniową i nabłonek",
+   "Wpustowe – skupiska przy połączeniu z żołądkiem",
+   "Wydzielina – śluz, który zwilża i chroni"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Właściwe",
+    "Wpustowe przełyku"
+   ],
+   [
+    "Warstwa",
+    "błona podśluzowa",
+    "błona śluzowa"
+   ],
+   [
+    "Miejsce",
+    "wzdłuż przełyku",
+    "dolny koniec"
+   ],
+   [
+    "Wydzielina",
+    "śluz",
+    "śluz"
+   ]
+  ],
+  "str": "325, 327–328",
+  "polacz": [
+   "k-wpust-granica"
+  ],
+  "swiat": "Rzadkie otwory w ścianie sączące pasma śluzu; wąski przewód prowadzi w dół do jasnych pęcherzyków; niżej, przed granicą, gęste skupisko ujść i bardzo śliska podłoga.",
+  "zast": [
+   "k-przelyk-gruczoly",
+   "k-przelyk-gruczoly-wpustowe"
+  ]
+ },
+ {
+  "id": "k-boch-przelyk-piersiowy",
+  "zr": "B",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Długi środkowy odcinek przełyku",
+   "tor": "p-przelyk",
+   "s": 0.3
+  },
+  "t": "Przełyk – część piersiowa",
+  "la": "oesophagus, pars thoracica",
+  "en": "Thoracic part of oesophagus",
+  "kr": "Najdłuższy odcinek: przechodzi przez całe śródpiersie tylne, obok tchawicy i aorty, aż przez rozwór przepony.",
+  "str": "III 157–159, 165–166"
+ },
+ {
+  "id": "k-przelyk-polykanie",
+  "zr": "J",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Główny szlak przełyku, tu jedzie fala robaczkowa",
+   "tor": "p-przelyk",
+   "s": 0.35
+  },
+  "t": "Połykanie: mięśniówka w trzech tercjach",
+  "la": "deglutitio; tunica muscularis oesophagi",
+  "en": "Swallowing; muscular layer of oesophagus",
+  "kr": "W górnej 1/3 przełyku błonę mięśniową tworzą tylko włókna szkieletowe, w środkowej leżą oba rodzaje, a w dolnej wyłącznie gładkie. Połykanie rusza z woli, kończy je perystaltyka autonomiczna.",
+  "wi": "Pierwsze ruchy wykonują mięśnie, którymi sterujesz świadomie (w górnej tercji takie same jak w języku). Potem falę przejmuje układ autonomiczny i nie da się jej zatrzymać. Kolejność skurczów organizuje splot nerwowy w mięśniówce (Auerbacha): zacisk za kęsem, rozluźnienie przed nim.\n\nW mikroskopie włókno szkieletowe to gruby walec z poprzecznymi prążkami i wieloma jądrami tuż pod błoną. Komórka mięśnia gładkiego jest wrzecionowata, nie ma prążków, a jedno wydłużone jądro leży w środku. W środkowej części, w zewnętrznej warstwie, oba typy widać obok siebie.\n\nTakie stopniowe przejście jest bardzo ważne, żeby kęs gładko przeszedł od fazy dowolnej do automatycznej. Gdy giną neurony splotu, dolny odcinek przestaje się rozluźniać i pokarm zalega: to achalazja (utrudnione połykanie).\n\nWewnętrzny, okrężny pokład zaciska światło, a zewnętrzny, podłużny skraca odcinek i nasuwa go na kęs. Także włókna szkieletowe dostają rozkazy nerwem błędnym: całą kolejność układa ośrodek połykania w rdzeniu przedłużonym, a splot dopracowuje ją na miejscu.",
+  "punkty": [
+   "Górna 1/3 – tylko szkieletowe",
+   "Środkowa – szkieletowe i gładkie",
+   "Dolna 1/3 – tylko gładkie",
+   "Start dowolny, finisz autonomiczny",
+   "Splot Auerbacha – ustawia kolejność skurczów"
+  ],
+  "tab": [
+   [
+    "Tercja",
+    "Włókna",
+    "W mikroskopie",
+    "Sterowanie"
+   ],
+   [
+    "górna",
+    "szkieletowe",
+    "prążki, jądra na obwodzie",
+    "początek z woli"
+   ],
+   [
+    "środkowa",
+    "oba typy",
+    "mieszane przekroje",
+    "przejście"
+   ],
+   [
+    "dolna",
+    "gładkie",
+    "bez prążków, jądro w środku",
+    "autonomiczne"
+   ]
+  ],
+  "str": "315, 325–327",
+  "swiat": "Pierścień zacisku sunie w dół, a ściana przed nim się rozpręża; u góry grube włókna z prążkami, w środku mieszanka, na dole gładkie, jednolite pasma; maskotka jedzie na fali.",
+  "zast": [
+   "k-przelyk-polykanie",
+   "k-przelyk-miesnie-gora",
+   "k-przelyk-miesnie-srodek",
+   "k-przelyk-miesnie-dol"
+  ]
+ },
+ {
+  "id": "k-boch-zwezenie-srodkowe",
+  "zr": "B",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "zwieracz",
+   "opis": "Wysokość rozdwojenia tchawicy",
+   "tor": "p-przelyk",
+   "s": 0.4
+  },
+  "t": "Zwężenie środkowe",
+  "la": "",
+  "en": "Broncho-aortic constriction",
+  "kr": "Tam, gdzie rozdwaja się tchawica, przełyk przechodzi między dwoma sąsiadami: z przodu ma lewe oskrzele, z lewej i z tyłu aortę.",
+  "str": "III 160"
+ },
+ {
+  "id": "k-boch-zwezenie-dolne",
+  "zr": "B",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "zwieracz",
+   "opis": "Tuż nad wpustem, w rozworze przepony",
+   "tor": "p-przelyk",
+   "s": 0.9
+  },
+  "t": "Zwężenie dolne",
+  "la": "",
+  "en": "Diaphragmatic constriction",
+  "kr": "Leży około 3 cm powyżej wpustu, w rozworze przełykowym przepony albo tuż nad nim.",
+  "str": "III 160–161"
+ },
+ {
+  "id": "k-przelyk-refluks",
+  "zr": "J",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "zwieracz",
+   "opis": "Dolny zwieracz przełyku przed wpustem",
+   "tor": "p-przelyk",
+   "s": 0.92
+  },
+  "t": "Refluks, GERD i przełyk Barretta",
+  "la": "morbus refluxus gastrooesophagealis",
+  "en": "Gastroesophageal reflux disease (GERD)",
+  "kr": "Śluz przełyku słabo chroni przed kwasem. Gdy dolny zwieracz przełyku zawodzi, cofająca się treść daje zgagę i nadżerki (GERD), a bez leczenia może wymienić nabłonek płaski na inny: to przełyk Barretta.",
+  "wi": "Cofaniu się treści zapobiega dolny zwieracz przełyku, stale napięte mięśnie gładkie wspomagane przez włókna przepony. To zwieracz czynnościowy: w preparacie nie widać wyraźnie zgrubiałego pierścienia, jak przy odźwierniku. Rozluźnia się, gdy nadchodzi kęs.\n\nGdy jego napięcie spada (np. po obfitym posiłku, alkoholu, paleniu, w ciąży lub przy przepuklinie rozworu przełykowego), kwas i pepsyna trafiają na nabłonek, który sam nie wytwarza ochronnego żelu. Chory czuje pieczenie za mostkiem, czyli zgagę, może rozwinąć się refluksowe zapalenie przełyku, a przewlekle choroba refluksowa z ubytkami śluzówki.\n\nDługie drażnienie bywa przyczyną metaplazji (zamiany jednego dojrzałego nabłonka w inny): zamiast płaskich komórek pojawiają się walcowate, typowo z komórkami kubkowymi jak w jelicie. Przełyk Barretta zwiększa ryzyko raka gruczołowego, dlatego kontroluje się go endoskopowo. Podstawą leczenia są leki hamujące wydzielanie kwasu.\n\nRozpoznanie potwierdza wycinek: w metaplazji widać pojedynczy rząd wysokich komórek i okrągłe, jasne komórki kubkowe, które wybarwia błękit alcjanowy. Jeśli dołącza się dysplazja (nieprawidłowe jądra i zaburzony układ komórek), ryzyko raka mocno rośnie.",
+  "punkty": [
+   "Słaba tarcza – sam śluz nie wystarcza",
+   "Dolny zwieracz – czynnościowy",
+   "GERD – zgaga i nadżerki",
+   "Barrett – metaplazja płaski → walcowaty",
+   "Ryzyko – rak gruczołowy"
+  ],
+  "tab": [
+   [
+    "Stan",
+    "Nabłonek dolnego przełyku"
+   ],
+   [
+    "zdrowy",
+    "wielowarstwowy płaski"
+   ],
+   [
+    "GERD",
+    "ten sam, z nadżerkami"
+   ],
+   [
+    "Barrett",
+    "walcowaty z komórkami kubkowymi"
+   ]
+  ],
+  "klin": "Niewydolny dolny zwieracz → GERD; bez leczenia możliwa metaplazja (przełyk Barretta) i większe ryzyko raka gruczołowego.",
+  "str": "325",
+  "swiat": "Pierścień mięśni u dołu zaciska się i na chwilę otwiera; gdy zostaje nieszczelny, od dołu wraca żółtawa fala, a ściana lekko czerwienieje, bez grozy.",
+  "zast": [
+   "k-przelyk-refluks"
+  ]
+ },
+ {
+  "id": "k-boch-przelyk-brzuszny",
+  "zr": "B",
+  "kraina": "przelyk",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Krótki odcinek pod przeponą",
+   "tor": "p-przelyk",
+   "s": 0.95
+  },
+  "t": "Przełyk – część brzuszna",
+  "la": "oesophagus, pars abdominalis",
+  "en": "Abdominal part of oesophagus",
+  "kr": "Krótka, zwykle 1–3 cm, biegnie od przepony prawie poprzecznie w lewo do wpustu.",
+  "str": "III 157–159, 166"
+ },
+ {
+  "id": "k-wpust-granica",
+  "zr": "J",
+  "kraina": "wpust",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Próg między przełykiem a żołądkiem",
+   "tor": "p-przelyk",
+   "s": 1.0
+  },
+  "t": "Granica przełyk–żołądek: skok nabłonka",
+  "la": "junctio oesophagogastrica",
+  "en": "Oesophagogastric junction",
+  "kr": "Tam, gdzie przełyk przechodzi w żołądek, płaska, wielopiętrowa wyściółka urywa się ostrą linią i bez strefy pośredniej przechodzi w jednowarstwowy walcowaty, który od razu zapada się w dołki.",
+  "wi": "W preparacie HE (rycina: pow. 60×) granicę widać od razu: po jednej stronie gruba, różowa płyta z wieloma rzędami jąder, po drugiej pojedynczy rząd wysokich komórek z jądrami przy podstawie i jasnym, pełnym mucyny szczytem. Zmienia się cała błona śluzowa, bo dochodzą zagłębienia i gruczoły.\n\nObie powierzchnie bronią się inaczej. Płaska, wielopiętrowa wyściółka znosi tarcie kęsa. Walcowata sama wytwarza żel śluzowo-wodorowęglanowy i dzięki temu może godzinami stykać się z kwaśnym sokiem. Blaszka mięśniowa i głębsze warstwy biegną przez granicę bez przerwy.\n\nPrzy endoskopii przejście widać jako zygzakowatą „linię Z”: jasny, perłowy przełyk styka się z ciemniejszą, łososiową śluzówką żołądka. Jeśli języki walcowatego nabłonka wspinają się wyraźnie powyżej, lekarz pobiera wycinek, żeby sprawdzić metaplazję.\n\nSpójrz też pod nabłonek: po stronie żołądka blaszkę właściwą wypełniają śluzowe gruczoły, po stronie przełyku jest luźna, z naczyniami i pojedynczymi limfocytami. Tuż nad linią przełyk najczęściej dostaje nadżerek, bo tam kwaśna treść sięga płaskiego nabłonka.",
+  "punkty": [
+   "Przejście – ostre, bez strefy pośredniej",
+   "Przed – wielowarstwowy płaski",
+   "Za – jednowarstwowy walcowaty i dołki",
+   "Linia Z – obraz endoskopowy granicy"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Przełyk",
+    "Żołądek"
+   ],
+   [
+    "Nabłonek",
+    "wielowarstwowy płaski",
+    "jednowarstwowy walcowaty"
+   ],
+   [
+    "Dołki",
+    "brak",
+    "są"
+   ],
+   [
+    "Obrona",
+    "grubość i śluz z gruczołów",
+    "własny śluz z HCO₃⁻"
+   ]
+  ],
+  "str": "327–328",
+  "swiat": "Wyraźna, zygzakowata linia: po jednej stronie jasna, płaska posadzka, po drugiej różowy aksamit z gęstymi dołeczkami.",
+  "zast": [
+   "k-wpust-granica"
+  ]
+ },
+ {
+  "id": "k-boch-wpust",
+  "zr": "B",
+  "kraina": "wpust",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Ujście przełyku do żołądka",
+   "tor": "p-zoladek",
+   "s": 0.333
+  },
+  "t": "Wpust",
+  "la": "cardia",
+  "en": "Cardia",
+  "kr": "Ujście przełyku do żołądka na lewo od linii pośrodkowej: w leżeniu na plecach na wysokości Th10, na stojąco Th11.",
+  "str": "III 223, 228"
+ },
+ {
+  "id": "k-gruczoly-wpustowe",
+  "zr": "J",
+  "kraina": "wpust",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Długie dołki i kręte cewki we wpuście",
+   "tor": "p-zoladek",
+   "s": 0.35
+  },
+  "t": "Wpust: wąski pas gruczołów śluzowych",
+  "la": "cardia; glandulae cardiacae",
+  "en": "Cardia; ~cardiac glands",
+  "kr": "Wpust to pas szerokości 1,5–3 cm między przełykiem a żołądkiem. Długie dołki prowadzą w nim do rozgałęzionych, spiralnie zwiniętych cewek wydzielających śluz; nie ma tam komórek okładzinowych ani głównych.",
+  "wi": "To strefa przejściowa, która pod mikroskopem przypomina część odźwiernikową: obie nastawione są głównie na śluz. Od dna i trzonu odróżnisz ją po tym, że w cewkach brakuje dużych różowych komórek okładzinowych i fioletowych komórek głównych. Z tego odcinka nie płynie więc kwas ani pepsynogen.\n\nGruczoł ma długi dołek, a niżej część wydzielniczą, która się rozwidla i skręca. Na skrawku taka skręcona rurka rozpada się na grupę okrągłych i owalnych przekrojów z jasnych komórek o jądrach przy podstawie. Obfity śluz tworzy bufor między kwaśną komorą żołądka a wrażliwym przełykiem.\n\nHistologicznie i czynnościowo są tak bliskie gruczołom z drugiego końca żołądka, że na pojedynczym skrawku trudno je rozdzielić; pomaga wiedza, skąd pobrano wycinek. Nie są tym samym co gruczoły wpustowe przełyku, które leżą jeszcze przed linią zmiany nabłonka.\n\nW cewkach trafiają się pojedyncze komórki enteroendokrynowe, a powierzchnię i dołki kryje ten sam śluzowy nabłonek walcowaty co w reszcie narządu. Komórki macierzyste w cieśni odnawiają tu wyściółkę tak samo jak w pozostałych częściach.",
+  "punkty": [
+   "Szerokość – 1,5–3 cm",
+   "Produkt – głównie śluz",
+   "Budowa – długi dołek, rozgałęziona spiralna cewka",
+   "Brak – komórek okładzinowych i głównych",
+   "Podobny – do części odźwiernikowej"
+  ],
+  "tab": [
+   [
+    "Odcinek",
+    "Komórki w gruczołach",
+    "Główne produkty"
+   ],
+   [
+    "wpust",
+    "śluzowe",
+    "śluz"
+   ],
+   [
+    "dno i trzon",
+    "okładzinowe, główne i inne",
+    "HCl, pepsynogen"
+   ],
+   [
+    "odźwiernik",
+    "śluzowe, G, D",
+    "śluz, lizozym, gastryna"
+   ]
+  ],
+  "str": "326, 334–335",
+  "polacz": [
+   "k-gruczoly-odzwiernikowe"
+  ],
+  "swiat": "Krótki, śliski odcinek za progiem; dołki rozwidlają się na spiralne cewki o jasnych ścianach, śluz ciągnie się nitkami, a przed nami otwiera się duża komora.",
+  "zast": [
+   "k-gruczoly-wpustowe",
+   "k-wpust-strefa"
+  ]
+ },
+ {
+  "id": "k-boch-dno",
+  "zr": "B",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "zachylek",
+   "opis": "Kopuła nad wpustem",
+   "tor": "p-zoladek",
+   "s": 0.0
+  },
+  "t": "Dno (sklepienie) żołądka",
+  "la": "fundus ventriculi",
+  "en": "Fundus of stomach",
+  "kr": "Najwyższa, workowata część na lewo od wpustu, pod lewą kopułą przepony.",
+  "str": "III 223, 228"
+ },
+ {
+  "id": "k-zoladek-witaj",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Komora żołądka i jezioro soku, tuż za wpustem",
+   "tor": "p-zoladek",
+   "s": 0.36
+  },
+  "t": "Żołądek: części i początek trawienia",
+  "la": "ventriculus (gaster)",
+  "en": "Stomach",
+  "kr": "Żołądek miesza pokarm w gęstą papkę (treść pokarmową), trawi dalej skrobię amylazą ze śliny, zaczyna rozkład białek pepsyną i tłuszczów lipazą. Ma wpust, dno, trzon i część odźwiernikową.",
+  "wi": "To mocno rozszerzony, umięśniony odcinek, który pracuje mechanicznie i chemicznie naraz. Kęs po wymieszaniu z kwaśnym sokiem staje się treścią pokarmową (chymus). Amylaza ślinowa działa w głębi kęsa jeszcze przez pewien czas, dopóki kwas jej nie unieczynni.\n\nPepsyna tnie łańcuchy białkowe, lipazy zaczynają trawić trójglicerydy, a kwas solny rozfałdowuje (denaturuje) białka i zabija wiele drobnoustrojów. Wchłania się tu niewiele, np. alkohol i niektóre leki. Ostateczne trawienie i wchłanianie przypada dopiero jelitu cienkiemu.\n\nDno i trzon są znacznie większe od reszty i mikroskopowo identyczne: to ich gruczoły oddają kwaśny sok. Wpust i odźwiernik nastawione są na śluz. Brzegi narządu to krzywizna mniejsza (krótsza, wklęsła) i większa (dłuższa, wypukła). Na końcu leży ujście ze zwieraczem, a za nim dwunastnica.\n\nRozluźniająca się mięśniówka pozwala pojemności wzrosnąć z kilkudziesięciu mililitrów na czczo do ponad litra po posiłku bez dużego skoku ciśnienia. Płyny opuszczają go szybko, a stałe i tłuste potrawy mogą zalegać kilka godzin.",
+  "punkty": [
+   "Części – wpust, dno, trzon, odźwiernik",
+   "Dno i trzon – ta sama histologia i kwaśny sok",
+   "Treść pokarmowa – papka z sokiem",
+   "Pepsyna – białka; lipaza – tłuszcze",
+   "Amylaza śliny – działa do zakwaszenia"
+  ],
+  "tab": [
+   [
+    "Składnik pokarmu",
+    "Co na niego działa w żołądku"
+   ],
+   [
+    "skrobia",
+    "amylaza ślinowa"
+   ],
+   [
+    "białka",
+    "HCl i pepsyna"
+   ],
+   [
+    "trójglicerydy",
+    "lipazy"
+   ]
+  ],
+  "str": "326, 328",
+  "polacz": [
+   "k-kwas-etapy",
+   "k-glowna"
+  ],
+  "swiat": "Kopuła dna nad głową, szeroki trzon i jezioro żółtawego soku; ściany rytmicznie mieszają, kawałki pokarmu wirują i rozpadają się, w oddali lejek do odźwiernika.",
+  "zast": [
+   "k-zoladek-witaj",
+   "k-zoladek-czesci"
+  ]
+ },
+ {
+  "id": "k-boch-trzon",
+  "zr": "B",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Główna komora żołądka",
+   "tor": "p-zoladek",
+   "s": 0.45
+  },
+  "t": "Trzon żołądka",
+  "la": "corpus ventriculi",
+  "en": "Body of stomach",
+  "kr": "Największa, środkowa część; schodzi prawie pionowo do kolana i wcięcia kątowego.",
+  "str": "III 223–224"
+ },
+ {
+  "id": "k-boch-krzywizna-mniejsza",
+  "zr": "B",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Górna ściana trzonu, wzdłuż krzywizny mniejszej",
+   "tor": "p-zoladek",
+   "s": 0.55
+  },
+  "t": "Krzywizna mniejsza",
+  "la": "curvatura ventriculi minor",
+  "en": "Lesser curvature of stomach",
+  "kr": "Wklęsły, krótszy brzeg żołądka skierowany w prawo i ku tyłowi.",
+  "str": "III 223"
+ },
+ {
+  "id": "k-zoladek-warstwy",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Wejście w głąb ściany przez dołek i dalej w dół",
+   "tor": "p-zoladek",
+   "s": 0.5
+  },
+  "t": "Plan ściany żołądka i fałdy rugae",
+  "la": "tunicae ventriculi; plicae mucosae (rugae)",
+  "en": "~Layers of stomach wall; gastric folds",
+  "kr": "Ściana żołądka ma błonę śluzową, podśluzową, mięśniową i cienką surowiczą. W pustym narządzie śluzówka razem z podśluzówką układa się w podłużne fałdy (rugae), które znikają przy napełnianiu.",
+  "wi": "Od światła: śluzówka (nabłonek, blaszka właściwa, blaszka mięśniowa), podśluzówka, mięśniówka o włóknach ukośnych, okrężnych i podłużnych oraz surowicza. Taki sam schemat obowiązuje we wszystkich czterech częściach narządu. Skrawek z dna przy pow. ok. 12× pozwala porównać grubość tych pięter.\n\nŚluzówka jest gruba, bo jej blaszkę właściwą na całą głębokość wypełniają rozgałęzione cewki gruczołów. Przy słabym powiększeniu zlewają się one z otaczającą tkanką i nie da się ich policzyć; pojedyncze cewki rozróżnisz dopiero przy większym.\n\nFałd to dzieło dwóch warstw: jego rdzeń tworzy luźna tkanka podśluzowa z naczyniami, a wierzch śluzówka. Mięśniówka się w ten rdzeń nie wpukla. Fałdy biegną wzdłuż narządu i występują we wszystkich czterech częściach. Stanowią zapas ściany, więc po posiłku pojemność rośnie bez napinania wyściółki.\n\nSurowicza na zewnątrz jest tylko delikatną powłoką: cienka tkanka łączna i mezotelium, czyli otrzewna trzewna. Wilgotne, płaskie komórki pozwalają żołądkowi przesuwać się bez tarcia, a przy krzywiznach błona przechodzi w sieci i więzadła, którymi docierają naczynia.",
+  "punkty": [
+   "Warstwy – śluzowa, podśluzowa, mięśniowa, surowicza",
+   "Rugae – śluzowa i podśluzowa, podłużne",
+   "Gruczoły – cała grubość blaszki właściwej",
+   "Surowicza – bardzo cienka, z mezotelium"
+  ],
+  "tab": [
+   [
+    "Warstwa",
+    "Co w niej leży"
+   ],
+   [
+    "śluzowa",
+    "nabłonek, gruczoły, blaszka mięśniowa"
+   ],
+   [
+    "podśluzowa",
+    "duże naczynia, splot nerwowy"
+   ],
+   [
+    "mięśniowa",
+    "trzy pokłady mięśni gładkich"
+   ],
+   [
+    "surowicza",
+    "tkanka łączna i mezotelium"
+   ]
+  ],
+  "str": "315, 326, 328–329, 334",
+  "polacz": [
+   "k-zoladek-blaszka-wlasciwa",
+   "k-zoladek-podsluzowka",
+   "k-zoladek-miesniowka"
+  ],
+  "swiat": "Wysokie podłużne grzbiety, po których można biec, spłaszczające się przy napływie pokarmu; w przekroju las cewek, jasna tkanka, czerwone włókna i cienka lśniąca błona.",
+  "zast": [
+   "k-zoladek-warstwy",
+   "k-zoladek-faldy",
+   "k-zoladek-surowicza"
+  ]
+ },
+ {
+  "id": "k-zoladek-nablonek",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Powierzchnia śluzówki pod łapkami",
+   "tor": "p-zoladek",
+   "s": 0.45
+  },
+  "t": "Komórki śluzowe powierzchni i dołki żołądkowe",
+  "la": "mucocytus superficialis; foveolae gastricae",
+  "en": "Surface mucous cell; gastric pits",
+  "kr": "Światło i dołki wyściela nabłonek jednowarstwowy walcowaty. Jego komórki śluzowe wydzielają gruby, lepki śluz z wodorowęglanami (HCO₃⁻), który chroni ścianę przed tarciem i przed kwasem.",
+  "wi": "W HE komórki powierzchniowe poznasz po jasnym, jakby pustym szczycie (mucyna częściowo wypłukuje się przy obróbce) i jądrze u podstawy. Barwienie PAS, wykrywające cukry mucyn, barwi szczyty na purpurowo. Wydzielany płyn jest zasadowy, więc jony H⁺ są zobojętniane, zanim dotrą do błon komórek.\n\nNabłonek zapada się głęboko w blaszkę właściwą i tworzy miliony dołków, każdy otwarty do światła. W skaningowym mikroskopie elektronowym po zmyciu śluzu widać gęste otwory wśród wielokątnych wierzchołków komórek. Ta sama warstwa schodzi nieprzerwanie w głąb każdego dołka.\n\nOd dna dołka odchodzi kilka spiralnie skręconych cewek, sięgających aż do blaszki mięśniowej. Sąsiadki spinają obwódki zamykające, więc sok nie przecieka między nimi. Wytwarzanie śluzu i HCO₃⁻ wspierają prostaglandyny, dlatego leki, które je blokują, osłabiają tę tarczę.\n\nŚluzowa tarcza ma dwa piętra: zbity, nierozpuszczalny żel przy komórkach i rzadszą warstwę od światła. W żelu powstaje gradient pH, od mocno kwaśnego w świetle do prawie obojętnego przy nabłonku. Główną mucyną komórek powierzchniowych jest MUC5AC.",
+  "punkty": [
+   "Nabłonek – jednowarstwowy walcowaty",
+   "PAS – barwi szczytową mucynę",
+   "Śluz z HCO₃⁻ – tarcza przed kwasem i tarciem",
+   "Dołek → kilka rozgałęzionych cewek",
+   "Prostaglandyny – wzmacniają obronę"
+  ],
+  "str": "327–330",
+  "polacz": [
+   "k-zoladek-ciesn"
+  ],
+  "swiat": "Posadzka z wielokątnych wierzchołków pod galaretą śluzu, podziurawiona setkami dołków; można wskoczyć w otwór i zjechać do rozwidlających się tuneli.",
+  "zast": [
+   "k-zoladek-nablonek",
+   "k-zoladek-dolki"
+  ]
+ },
+ {
+  "id": "k-zoladek-ciesn",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Wąskie przejście między dołkiem a gruczołem",
+   "tor": "p-zoladek",
+   "s": 0.52
+  },
+  "t": "Cieśń i szyjka: odnowa nabłonka",
+  "la": "isthmus glandulae gastricae; mucocytus cervicalis",
+  "en": "Isthmus of gastric gland; mucous neck cell",
+  "kr": "W wąskiej cieśni między dołkiem a gruczołem dzielą się komórki macierzyste, które odnawiają cały nabłonek. W szyjce skupiają się komórki śluzowe, których śluz jest mniej zasadowy niż powierzchniowy.",
+  "wi": "Tutejsze komórki macierzyste potrafią dać każdy typ nabłonka (są pluripotencjalne). Ich podział jest asymetryczny: jedna komórka potomna zachowuje ich cechy, druga staje się progenitorem któregoś typu nabłonka. Część wędruje w górę i zastępuje powierzchniowe komórki śluzowe, żyjące tylko 4–7 dni. Reszta schodzi w głąb i przekształca się w komórki wydzielnicze o znacznie dłuższym życiu.\n\nKomórki śluzowe szyjki tworzą grupki, rzadziej leżą pojedynczo, wciśnięte między okładzinowe i macierzyste. Są walcowate, niższe od powierzchniowych, z okrągłym jądrem i ziarnami wydzieliny przy szczycie. Łatwo je przeoczyć, bo większe sąsiadki je zasłaniają. Obok nich jest tu wiele progenitorów i niedojrzałych komórek powierzchniowych.\n\nIch płyn ze śluzem schemat w podręczniku opisuje jako kwaśny. Dzięki szybkiej odnowie płytkie uszkodzenia goją się sprawnie, ale leki zatrzymujące podziały, np. cytostatyki, łatwo tę śluzówkę ranią.\n\nW preparacie właśnie w cieśni trafiają się figury podziału, a komórki niezróżnicowane są niepozorne, niskie, z owalnym jądrem przy podstawie i niemal bez ziaren. Przewlekłe zapalenie może przestawić ich program i dać metaplazję jelitową, czyli komórki typu jelitowego w żołądku.",
+  "punkty": [
+   "Cieśń – nisza komórek macierzystych",
+   "Powierzchniowe – żyją 4–7 dni",
+   "Gruczołowe – migrują w dół, żyją dłużej",
+   "Śluzowe szyjki – niskie, okrągłe jądro",
+   "Ich śluz – słabiej zasadowy"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Śluzowa powierzchni",
+    "Śluzowa szyjki"
+   ],
+   [
+    "Miejsce",
+    "światło i dołki",
+    "szyjka gruczołu"
+   ],
+   [
+    "Kształt",
+    "wysoka",
+    "niższa, ukryta"
+   ],
+   [
+    "Śluz",
+    "gruby, z HCO₃⁻",
+    "mniej zasadowy"
+   ]
+  ],
+  "str": "327, 329–330",
+  "swiat": "Wąskie gardło tunelu: komórka dzieli się na dwie, jedna wędruje ku posadzce, druga opada w dół; obok ściśnięte małe komórki śluzowe z kropelkami u szczytu.",
+  "zast": [
+   "k-zoladek-ciesn",
+   "k-komorki-szyjki"
+  ]
+ },
+ {
+  "id": "k-gruczoly-dna",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Kręta cewka pod dołkiem",
+   "tor": "p-zoladek",
+   "s": 0.55
+  },
+  "t": "Gruczoły dna i trzonu: piętra i typy komórek",
+  "la": "glandulae gastricae propriae",
+  "en": "~Fundic glands",
+  "kr": "Spiralne gruczoły dna i trzonu sięgają od dołka do blaszki mięśniowej i zajmują większość śluzówki. Ich komórki wydzielnicze to cztery typy: śluzowe szyjki, okładzinowe, główne i enteroendokrynowe.",
+  "wi": "Układ ma trzy piętra: dołek, cieśń z szyjką i właściwy gruczoł. Rozgałęzienia zaczynają się na wysokości cieśni, więc do jednego dołka uchodzi kilka cewek. Z powierzchniowymi śluzowymi daje to pięć różnych czynnościowo typów komórek na jednej ciągłej warstwie nabłonka jednowarstwowego walcowatego.\n\nTypy nie są wymieszane po równo, więc sam skład wskazuje piętro. W preparacie HE u góry dominują blade komórki śluzowe, w szyjce i środku wyskakują duże różowe okładzinowe, a ku dnu rośnie liczba fioletowych, zasadochłonnych głównych. Drobne komórki dokrewne prawie giną w tłumie. Wydzieliny wszystkich są kluczowe dla pracy żołądka.\n\nNa poprzecznym przekroju gruczołu w mikroskopie elektronowym najłatwiej odróżnić trzy z nich: okładzinową z gęstwiną mitochondriów, główną wypełnioną błonami i ziarnami oraz enteroendokrynową z drobnymi, ciemnymi ziarnami.\n\nNa skrawku prostopadłym do powierzchni cewki biegną długimi, równoległymi pasami, a cięte skośnie rozpadają się na drobne kółka i owale. Światło jest tak wąskie, że często ledwo je widać, dlatego komórki rozpoznaje się po położeniu jądra i barwie cytoplazmy.",
+  "punkty": [
+   "Piętra – dołek, cieśń i szyjka, gruczoł",
+   "Cztery typy wydzielnicze, z powierzchniowymi pięć",
+   "Wyżej okładzinowe, niżej główne",
+   "Sięgają do blaszki mięśniowej"
+  ],
+  "tab": [
+   [
+    "Komórka",
+    "Gdzie przeważa",
+    "Wygląd w HE"
+   ],
+   [
+    "śluzowa szyjki",
+    "szyjka",
+    "niska, blada"
+   ],
+   [
+    "okładzinowa",
+    "szyjka i środek",
+    "duża, różowa"
+   ],
+   [
+    "główna",
+    "dół gruczołu",
+    "zasadochłonna"
+   ],
+   [
+    "enteroendokrynowa",
+    "podstawa",
+    "mała, słabo widoczna"
+   ]
+  ],
+  "str": "327–330, 333",
+  "polacz": [
+   "k-zoladek-ciesn",
+   "k-okladzinowa",
+   "k-glowna",
+   "k-dokrewne-ec"
+  ],
+  "swiat": "Spiralny tunel w dół; ściany z komórek w różnych barwach: jasne u góry, czerwone okładzinowe w środku, fioletowe główne przy dnie i nieliczne zielonkawe dokrewne.",
+  "zast": [
+   "k-gruczoly-dna"
+  ]
+ },
+ {
+  "id": "k-zoladek-blaszka-wlasciwa",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Przeciskanie się między cewkami gruczołów",
+   "tor": "p-zoladek",
+   "s": 0.55
+  },
+  "t": "Blaszka właściwa i mięśniowa śluzówki żołądka",
+  "la": "lamina propria mucosae; lamina muscularis mucosae",
+  "en": "Lamina propria; muscularis mucosae",
+  "kr": "Cewki gruczołów otacza i podpiera unaczyniona blaszka właściwa z włóknami mięśni gładkich, komórkami limfatycznymi oraz naczyniami włosowatymi i limfatycznymi. Od podśluzówki oddziela ją blaszka mięśniowa.",
+  "wi": "Blaszka właściwa to luźna tkanka łączna wciśnięta w wąskie szpary między cewkami. Niesie mikrokrążenie: włośniczki dostarczają komórkom tlen i jony potrzebne do wydzielania, a odbierają wodorowęglany i hormony z komórek dokrewnych. Obok nich biegną drobne naczynia chłonne.\n\nPrócz naczyń spotkasz tu limfocyty, fibroblasty i inne komórki tkanki łącznej oraz pojedyncze włókna mięśni gładkich. Na skrawku jest jej tak mało, że dołki i gruczoły wydają się stać jeden przy drugim; widać ją głównie jako cienkie pasma z płaskimi jądrami.\n\nBlaszka mięśniowa to wyraźna wstęga mięśni gładkich tuż pod ślepymi, podstawnymi końcami gruczołów, widoczna nawet przy słabym powiększeniu. Jej skurcze lekko poruszają śluzówką i pomagają opróżniać cewki. Patolog mierzy nią głębokość nacieku: rak, który jej nie przekroczył, pozostaje śródśluzówkowy.\n\nNie myl tego cienkiego pasma z właściwą błoną mięśniową, leżącą dużo głębiej i wielokrotnie grubszą. W śluzówce bywają też grudki chłonne; jeśli w żołądku jest ich wiele, zwykle świadczy to o przewlekłym zakażeniu Helicobacter pylori.",
+  "punkty": [
+   "Blaszka właściwa – unaczynione rusztowanie",
+   "Zawartość – limfocyty, miocyty, włośniczki, naczynia chłonne",
+   "Blaszka mięśniowa – mięśnie gładkie pod gruczołami",
+   "Granica śluzówki z podśluzówką"
+  ],
+  "str": "314, 327–330",
+  "swiat": "Miękka jasna tkanka z siecią naczyń oplatających cewki i wędrującymi limfocytami; pod końcami cewek pas poziomych włókien, przez który trzeba się przecisnąć.",
+  "zast": [
+   "k-zoladek-blaszka-wlasciwa",
+   "k-zoladek-blaszka-miesniowa"
+  ]
+ },
+ {
+  "id": "k-okladzinowa",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Środek i głębia gruczołu, obok szyjki",
+   "tor": "p-zoladek",
+   "s": 0.57
+  },
+  "t": "Komórka okładzinowa: po czym ją poznać",
+  "la": "cellula parietalis",
+  "en": "Parietal cell",
+  "kr": "Komórki okładzinowe są duże, owalne lub piramidowe, mają okrągłe jądro pośrodku (czasem dwa) i silnie kwasochłonną, różową cytoplazmę pełną mitochondriów. Wytwarzają kwas solny i czynnik wewnętrzny.",
+  "wi": "Leżą w szyjce, między komórkami śluzowymi, oraz niżej w gruczole; przy samej podstawie jest ich mniej. W preparacie HE rzucają się w oczy jak różowe wyspy wśród bladych i fioletowych sąsiadów. Często widać w nich jasne szczeliny: to przecięte wpuklenia błony, czyli kanaliki.\n\nRóżowy kolor (powinowactwo do eozyny) bierze się z ogromnej liczby mitochondriów i ich błon. Dostarczają one ATP pompom jonowym. Szorstkiej siateczki jest mało, bo komórka zajmuje się głównie transportem jonów, a nie masową produkcją białek na eksport.\n\nW mikroskopie elektronowym zobaczysz tłok mitochondriów i liczne kanaliki. Od komórki głównej odróżnisz ją po braku ziaren zymogenu i po barwie, a od śluzowej szyjki po rozmiarze i centralnym jądrze. To jeden z ulubionych obrazków egzaminacyjnych: „jajko sadzone” w ścianie cewki.\n\nTo komórka wyraźnie spolaryzowana: od strony światła wydziela, od strony podstawnej odbiera sygnały i wymienia jony z krwią. Często wypycha się ku blaszce właściwej i wygląda, jakby stała w drugim rzędzie, dotykając światła cewki tylko wąskim przesmykiem.",
+  "punkty": [
+   "Kształt – duża, owalna lub piramidowa",
+   "Jądro – centralne, niekiedy dwa",
+   "Cytoplazma – kwasochłonna od mitochondriów",
+   "Produkty – HCl i czynnik wewnętrzny"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Okładzinowa",
+    "Główna",
+    "Śluzowa szyjki"
+   ],
+   [
+    "Barwa w HE",
+    "różowa",
+    "niebieskofioletowa",
+    "blada"
+   ],
+   [
+    "Jądro",
+    "w środku",
+    "przy podstawie",
+    "okrągłe, niżej"
+   ],
+   [
+    "Dominuje",
+    "mitochondria",
+    "szorstka siateczka",
+    "ziarna śluzu"
+   ]
+  ],
+  "str": "330, 332–333",
+  "polacz": [
+   "k-kanalik",
+   "k-kwas-etapy",
+   "k-czynnik-wewnetrzny"
+  ],
+  "swiat": "Wielka świetlista różowa komórka z okrągłym jądrem pośrodku i setkami mitochondriów jak lampeczki; pulsuje, gdy pracuje.",
+  "zast": [
+   "k-okladzinowa"
+  ]
+ },
+ {
+  "id": "k-kanalik",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Wejście w szczyt komórki okładzinowej",
+   "tor": "p-zoladek",
+   "s": 0.57
+  },
+  "t": "Kanalik wewnątrzkomórkowy: spoczynek i praca",
+  "la": "canaliculus intracellularis",
+  "en": "Intracellular canaliculus",
+  "kr": "W spoczynku pod błoną szczytową komórki okładzinowej leżą wydłużone pęcherzyki. Po pobudzeniu zlewają się z błoną i powstają głębokie kanaliki z tysiącami mikrokosmków: ogromna powierzchnia dla pomp.",
+  "wi": "W mikroskopie elektronowym czynna komórka ma głębokie, okrągłe wgłobienie błony szczytowej, sięgające daleko w cytoplazmę i otwarte do światła gruczołu. Sterczy do niego mnóstwo mikrokosmków. W spoczynku kanaliki są krótkie, mikrokosmków ledwie kilka, a dookoła leżą mitochondria i pęcherzyki aparatu Golgiego.\n\nWydłużone pęcherzyki (tubulowezykuły) to magazyn błony z pompami H⁺/K⁺-ATPazy. Ich fuzja z błoną szczytową w ciągu minut zwiększa liczbę czynnych pomp i pole, przez które jony dyfundują i są pompowane. Gdy sygnał gaśnie, błona wraca do pęcherzyków.\n\nTo elegancki przykład ruchu błon na żądanie: komórka nie musi budować nowych pomp, tylko przenosi gotowe tam, gdzie mają działać. Jeśli praca trwa długo, może też przybywać mitochondriów, bo pompowanie pochłania dużo energii.\n\nNazwa bywa myląca: to nie zamknięta rurka w środku komórki, lecz wpuklenie błony, więc jego wnętrze nadal należy do przestrzeni zewnętrznej. Żrący produkt nie trafia dzięki temu do cytoplazmy. Rdzeń każdego mikrokosmka tworzą filamenty aktynowe.",
+  "punkty": [
+   "Praca – duże kanaliki z mikrokosmkami",
+   "Spoczynek – tubulowezykuły pod błoną",
+   "Fuzja – pompy trafiają do błony szczytowej",
+   "Kanalik łączy się ze światłem gruczołu",
+   "Długa aktywność – więcej mitochondriów"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Spoczynek",
+    "Po pobudzeniu"
+   ],
+   [
+    "Pęcherzyki pod błoną",
+    "liczne, wydłużone",
+    "wtopione w błonę"
+   ],
+   [
+    "Mikrokosmki",
+    "nieliczne",
+    "tysiące"
+   ],
+   [
+    "Kanaliki",
+    "krótkie",
+    "duże i głębokie"
+   ]
+  ],
+  "str": "330–331",
+  "swiat": "Dwie wersje wnętrza: w spoczynku krótkie rowki i rurkowate pęcherzyki, po pobudzeniu rurki zlewają się z błoną i otwiera się jaskinia pełna frędzelków, do której można wejść.",
+  "zast": [
+   "k-kanalik"
+  ]
+ },
+ {
+  "id": "k-kwas-etapy",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Stacje wewnątrz komórki okładzinowej",
+   "tor": "p-zoladek",
+   "s": 0.57
+  },
+  "t": "Synteza HCl i los wodorowęglanu",
+  "la": "",
+  "en": "~Hydrochloric acid secretion",
+  "kr": "Anhydraza węglanowa dostarcza H⁺ i HCO₃⁻. Pompa H⁺/K⁺ wyrzuca H⁺ do światła, a antyport w błonie podstawnej wypuszcza HCO₃⁻ w zamian za Cl⁻. Kwas solny powstaje dopiero poza komórką.",
+  "wi": "Kolejność: woda rozpada się na H⁺ i OH⁻. Pompa H⁺/K⁺-ATPaza kosztem ATP wymienia H⁺ na K⁺. OH⁻ łączy się z CO₂ w HCO₃⁻ (anhydraza węglanowa przyspiesza reakcję dwutlenku węgla z wodą). Przy podstawie Cl⁻ wchodzi, a potem dyfunduje do kanalików i łączy się z H⁺.\n\nHCO₃⁻ trafia do płynu śródmiąższowego blaszki właściwej i do drobnych naczyń (po posiłku to tzw. przypływ zasadowy). Dlatego, choć sok może mieć pH ok. 1–2, sama śluzówka trzyma odczyn bliski obojętnemu. Część jonów przechwytują powierzchniowe komórki śluzowe i podnoszą nimi pH śluzu.\n\nKomórkę z sąsiadkami spinają kompleksy połączeń, które nie pozwalają jonom H⁺ cofać się w głąb ściany. Energii pompom dostarczają liczne mitochondria. Inhibitory pompy protonowej (np. omeprazol) blokują ostatni, wspólny etap, dlatego hamują wydzielanie silniej niż leki działające na pojedynczy receptor.\n\nNa każdy jon H⁺ oddany do soku przypada jeden HCO₃⁻ wysłany do krwi, więc po obfitym posiłku krew odpływająca z żołądka i mocz stają się lekko bardziej zasadowe.",
+  "punkty": [
+   "Anhydraza węglanowa – CO₂ i woda",
+   "Pompa H⁺/K⁺ – aktywna, w błonie szczytowej",
+   "Antyport HCO₃⁻/Cl⁻ – błona podstawna",
+   "HCl – dopiero w świetle gruczołu",
+   "HCO₃⁻ – chroni śluzówkę od strony krwi"
+  ],
+  "tab": [
+   [
+    "Etap",
+    "Co się dzieje"
+   ],
+   [
+    "1",
+    "H₂O → H⁺ + OH⁻"
+   ],
+   [
+    "2",
+    "pompa H⁺/K⁺ wyrzuca H⁺ do światła, bierze K⁺"
+   ],
+   [
+    "3",
+    "OH⁻ + CO₂ → HCO₃⁻"
+   ],
+   [
+    "4",
+    "antyport: HCO₃⁻ do krwi, Cl⁻ do komórki"
+   ],
+   [
+    "5",
+    "Cl⁻ + H⁺ → HCl w świetle"
+   ]
+  ],
+  "str": "330–332",
+  "swiat": "Świecące kulki jonów: woda pęka na dwie, pompa w błonie obraca się i wyrzuca czerwone H⁺, z krwi wpływa zielone Cl⁻, a błękitny strumień HCO₃⁻ płynie spod komórki do naczyń i ku posadzce.",
+  "zast": [
+   "k-kwas-etapy",
+   "k-kwas-zasadowa"
+  ]
+ },
+ {
+  "id": "k-pobudzenie",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Obok komórki okładzinowej w gruczole",
+   "tor": "p-zoladek",
+   "s": 0.58
+  },
+  "t": "Włączniki i hamulce wydzielania kwasu",
+  "la": "",
+  "en": "~Stimulation of parietal cells",
+  "kr": "Komórkę okładzinową pobudzają trzy sygnały: acetylocholina z nerwów przywspółczulnych, histamina działająca na sąsiadów (parakrynnie) i gastryna. Działając razem, dają znacznie silniejszy efekt niż każdy z osobna.",
+  "wi": "Droga nerwowa biegnie nerwem błędnym; acetylocholina wiąże się z receptorem muskarynowym M3. Gastryna, polipeptyd z komórek enteroendokrynowych, działa przez receptor CCK-B. Podręcznik wymienia ją przy drodze parakrynnej, choć z komórek G odźwiernika dociera tu z krwią. Oba sygnały podnoszą w komórce stężenie Ca²⁺.\n\nHistaminę wydzielają drobne komórki dokrewne tuż obok, zwane ECL; jej receptor H2 zwiększa poziom cAMP. Gastryna dodatkowo nakłania ECL do wyrzutu histaminy, więc sygnał się wzmacnia. Wspólny finał to przeniesienie pomp do błony szczytowej i ich uruchomienie.\n\nHamulcem jest somatostatyna, a także hormony jelitowe, np. sekretyna i cholecystokinina, wysyłane, gdy treść dotarła już do dwunastnicy. Blokery receptora H2 (np. famotydyna) wyłączają tylko jedną z trzech dróg, ale ponieważ histamina wzmacnia pozostałe, spadek wydzielania jest wyraźny.\n\nWydzielanie ma fazy. Głowowa: widok, zapach i smak jedzenia uruchamiają nerw błędny, zanim cokolwiek dotrze do żołądka. Żołądkowa: rozciąganie ściany i produkty białek, to wtedy powstaje większość soku. Jelitowa: sygnały z dwunastnicy przeważnie już hamują.",
+  "punkty": [
+   "Acetylocholina – nerwy przywspółczulne, M3",
+   "Histamina – komórki ECL, receptor H2",
+   "Gastryna – receptor CCK-B",
+   "Hamulec – somatostatyna i hormony jelit"
+  ],
+  "tab": [
+   [
+    "Sygnał",
+    "Skąd",
+    "Receptor",
+    "W komórce"
+   ],
+   [
+    "acetylocholina",
+    "nerwy",
+    "M3",
+    "Ca²⁺"
+   ],
+   [
+    "gastryna",
+    "komórki G",
+    "CCK-B",
+    "Ca²⁺"
+   ],
+   [
+    "histamina",
+    "komórki ECL",
+    "H2",
+    "cAMP"
+   ]
+  ],
+  "str": "330, 332",
+  "swiat": "Do komórki dochodzi włókno nerwowe z iskierką, mała sąsiadka sypie pyłek histaminy, od włośniczki dopływają kropki gastryny; komórka się rozświetla.",
+  "zast": [
+   "k-pobudzenie"
+  ]
+ },
+ {
+  "id": "k-czynnik-wewnetrzny",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Szczyt komórki okładzinowej",
+   "tor": "p-zoladek",
+   "s": 0.58
+  },
+  "t": "Czynnik wewnętrzny i witamina B12",
+  "la": "factor intrinsecus",
+  "en": "Intrinsic factor",
+  "kr": "Komórki okładzinowe wydzielają czynnik wewnętrzny, glikoproteinę, bez której witamina B12 nie wchłonie się w jelicie cienkim. Jej niedobór daje niedokrwistość megaloblastyczną (z olbrzymimi prekursorami krwinek).",
+  "wi": "B12 łączy się z czynnikiem wewnętrznym w świetle przewodu, a kompleks wychwytują enterocyty końcowego odcinka jelita krętego swoim receptorem (kubiliną). Bez tego „przewodnika” witamina przechodzi dalej, nawet gdy w diecie jest jej pod dostatkiem.\n\nB12 to kofaktor w syntezie DNA. Przy braku erytroblasty w szpiku dzielą się zbyt wolno, choć ich cytoplazma nadal rośnie: powstają megaloblasty, a z nich mniej liczne, za to za duże erytrocyty. Zapasy w wątrobie starczają na lata, więc objawy przychodzą późno; cierpią też włókna nerwowe.\n\nKlasyczna przyczyna to autoimmunologiczne zapalenie trzonu żołądka: organizm niszczy własne komórki okładzinowe, a przeciwciała mogą blokować sam czynnik. Znika wtedy również kwas, więc gastryna we krwi rośnie z braku hamulca. To niedokrwistość złośliwa, leczona B12 podawaną najczęściej w zastrzykach.\n\nZapas czynnika jest duży, więc niedobór pojawia się dopiero przy rozległym zaniku śluzówki albo po wycięciu żołądka. Inne drogi do braku B12 to dieta wegańska bez suplementów oraz choroba lub usunięcie końcowego odcinka jelita krętego.",
+  "punkty": [
+   "IF – glikoproteina z komórek okładzinowych",
+   "Wchłanianie – jelito kręte, kubilina",
+   "Brak B12 – mniej podziałów, megaloblasty",
+   "Autoimmunizacja – znika IF i HCl"
+  ],
+  "klin": "Uszkodzenie komórek okładzinowych → za mało czynnika wewnętrznego → niedobór B12 → niedokrwistość megaloblastyczna.",
+  "str": "326, 330, 332",
+  "swiat": "Z komórki wypływają koszyczki czynnika wewnętrznego i łapią złociste krople B12, płynąc z nurtem w stronę jelita.",
+  "zast": [
+   "k-czynnik-wewnetrzny"
+  ]
+ },
+ {
+  "id": "k-glowna",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Dolna część gruczołu",
+   "tor": "p-zoladek",
+   "s": 0.6
+  },
+  "t": "Komórka główna: pepsynogen i lipaza",
+  "la": "cellula principalis (zymogenica); pepsinum",
+  "en": "Chief cell; pepsin",
+  "kr": "Komórki główne przeważają w dole gruczołów. Są zasadochłonne, z jądrem przy podstawie i ziarnami przy szczycie. Wydzielają nieczynny pepsynogen, który kwas zmienia w pepsynę, oraz lipazę żołądkową.",
+  "wi": "Leżą grupami i wyglądają jak typowa fabryka białek na eksport: mają obfitą szorstką siateczkę śródplazmatyczną (stąd fioletowy kolor, bo rybosomy przyciągają barwniki zasadowe), a ziarna zymogenu czekają tuż przy świetle. Pojawiają się już koło szyjki, a przy blaszce mięśniowej jest ich dużo więcej niż okładzinowych.\n\nPułapka preparatu: po zwykłym utrwaleniu i barwieniu ziarna często znikają lub słabo się wybarwiają, więc szczyt wygląda na pusty. Od komórki śluzowej odróżnisz je po wyraźnie niebieskofioletowej części podstawnej.\n\nPepsynogen to zymogen (nieczynny prekursor), więc enzym nie trawi komórki, która go tworzy. W kwaśnym soku zmienia się w pepsynę (gr. peptein – trawić), endoproteazę o szerokiej specyficzności, tnącą wnętrze łańcucha; od niej rusza trawienie białek pokarmu. Optimum to pH 1,8–3,5. Lipaza rozkłada różne lipidy i nie boi się kwasu.\n\nWydzielanie pobudza głównie nerw błędny (acetylocholina), a wspierają je niskie pH i hormony, m.in. sekretyna i cholecystokinina, dzięki czemu enzym pojawia się razem z kwasem. Ziarna opróżniają się przez egzocytozę, czyli zlanie ich błony z błoną szczytową.",
+  "punkty": [
+   "Zasadochłonne, jądro przy podstawie",
+   "Obfita RER, ziarna zymogenu przy szczycie",
+   "Pepsynogen → pepsyna w kwasie",
+   "Pepsyna – endoproteaza, pH 1,8–3,5",
+   "Lipaza żołądkowa – trawi lipidy"
+  ],
+  "str": "330, 332–333",
+  "swiat": "Stłoczone fioletowe komórki z jądrami nisko; bursztynowe ziarna otwierają się do światła, w czerwonej strefie kwasu rozkwitają w nożyczki i tną białkowe wstążki.",
+  "zast": [
+   "k-glowna",
+   "k-pepsyna"
+  ]
+ },
+ {
+  "id": "k-dokrewne-ec",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Ściana gruczołu, także dalej w jelitach",
+   "tor": "p-zoladek",
+   "s": 0.62
+  },
+  "t": "Komórki EC: serotonina i rakowiaki",
+  "la": "cellula enterochromaffinis",
+  "en": "Enterochromaffin cell",
+  "kr": "Przy dnie gruczołów leżą małe komórki dokrewne z gęstymi ziarnami, wydzielające serotoninę (5-HT). Komórki EC żołądka i jelit dają też substancję P, nasilają ruchy jelit i mogą tworzyć rakowiaki.",
+  "wi": "To pojedyncze komórki rozsiane w nabłonku, działające na odległość przez krew (dokrewnie) lub na najbliższych sąsiadów (parakrynnie). W dnie żołądka są drobne i siedzą w podstawnej części gruczołów. Często są typu zamkniętego: nie dochodzą do światła, a produkt oddają od strony tkanki.\n\nW zwykłym HE trudno je wypatrzyć. W mikroskopie elektronowym poznasz je po bardzo gęstych ziarnach zgromadzonych głównie pod jądrem, od strony naczyń. Komórki EC (od enterochromaffin) występują w żołądku, jelicie cienkim i grubym, a 5-hydroksytryptamina i substancja P pobudzają tam motorykę.\n\nZ komórek EC powstają rakowiaki (dziś: guzy neuroendokrynne). Objawy wynikają z nadmiaru serotoniny: zbyt żywe jelita, a przy długim nadmiarze skurcz naczyń śluzówki i uszkodzenie tkanek. Pełny zespół (biegunka, napadowe czerwienienie twarzy) pojawia się zwykle po przerzutach do wątroby, która inaczej rozkłada serotoninę.\n\nŚciana jelit jest głównym magazynem serotoniny w organizmie: zdecydowana większość powstaje właśnie w komórkach EC. Pomocny test to dobowe wydalanie w moczu kwasu 5-hydroksyindolooctowego (5-HIAA), produktu jej rozkładu, który przy rakowiaku rośnie.",
+  "punkty": [
+   "EC – serotonina i substancja P",
+   "Typ zamknięty – bez kontaktu ze światłem",
+   "TEM – bardzo gęste ziarna",
+   "Rakowiak – nadmiar serotoniny",
+   "Skutek – szybsza motoryka jelit"
+  ],
+  "klin": "Rakowiaki z komórek EC: objawy z nadmiaru serotoniny – silniejsza motoryka, a przy długim nadmiarze skurcz naczyń śluzówki i uszkodzenie tkanek.",
+  "str": "333–334",
+  "polacz": [
+   "k-dokrewne-typy",
+   "k-dokrewne-nazwy"
+  ],
+  "swiat": "Nisko w spirali małe okrągłe komórki przy błonie podstawnej, część schowana pod sąsiadkami; co chwilę sypią kropki serotoniny, a fale skurczu w oddali przyspieszają.",
+  "zast": [
+   "k-dokrewne-dno",
+   "k-dokrewne-ec"
+  ]
+ },
+ {
+  "id": "k-dokrewne-nazwy",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Tablica przy komórce dokrewnej w gruczole",
+   "tor": "p-zoladek",
+   "s": 0.63
+  },
+  "t": "Skąd nazwy: argentofilne, APUD, DNES",
+  "la": "cellulae APUD (DNES)",
+  "en": "APUD cells",
+  "kr": "W zwykłym preparacie świetlnym komórki dokrewne jelit prawie giną. Uwidaczniają je sole chromu i srebra (stąd: chromatofilne i argentofilne), a dziś przeciwciała. Zwykle noszą literę od swojego hormonu.",
+  "wi": "Chromatofilne reagują z solami chromu i brunatnieją (od nich skrót EC, enterochromaffin), a argentofilne, czyli srebrochłonne, chwytają sole srebra i ciemnieją. Podręcznik mówi tu o obrazach z mikroskopu elektronowego, klasycznie opisuje się te reakcje w świetlnym. Obie nazwy opisują barwienie, nie funkcję.\n\nDziś przeciwciała (immunohistochemia) wskazują konkretny hormon w ziarnach i to od niego pochodzi litera: G od gastryny, S od sekretyny. Reguła ma wyjątki: D wytwarza somatostatynę, I cholecystokininę, K peptyd GIP, a L peptyd GLP-1, więc te pary trzeba po prostu zapamiętać.\n\nWiększość przetwarza aminy, stąd dawne określenie APUD: pobieranie prekursora aminy i jego dekarboksylacja (odcięcie grupy karboksylowej). Wszystkie zalicza się do rozproszonego układu neuroendokrynnego DNES, czyli gruczołu rozsypanego na pojedyncze komórki w nabłonkach wielu narządów.\n\nW HE to drobne komórki o jasnej cytoplazmie, z okrągłym jądrem i ziarnami skupionymi zwykle po stronie naczyń. Patolog rozpoznaje całą rodzinę po chromograninie A i synaptofizynie (białkach ziaren i pęcherzyków), a dopiero potem szuka konkretnego hormonu.",
+  "punkty": [
+   "HE – prawie niewidoczne",
+   "Chromatofilne – sole chromu, EC",
+   "Argentofilne – sole srebra",
+   "APUD – dekarboksylacja prekursorów amin",
+   "DNES – rozproszony układ neuroendokrynny"
+  ],
+  "tab": [
+   [
+    "Nazwa",
+    "Skąd się wzięła"
+   ],
+   [
+    "chromatofilne",
+    "reakcja z solami chromu"
+   ],
+   [
+    "argentofilne",
+    "reakcja z solami srebra"
+   ],
+   [
+    "APUD",
+    "przemiana prekursorów amin"
+   ],
+   [
+    "DNES",
+    "rozproszenie w narządach"
+   ]
+  ],
+  "str": "333",
+  "swiat": "Po błysku „srebrnego reflektora” wybrane komórki ciemnieją jak po barwieniu solami srebra, reszta pozostaje ledwie widoczna.",
+  "zast": [
+   "k-dokrewne-nazwy"
+  ]
+ },
+ {
+  "id": "k-boch-odzwiernikowa",
+  "zr": "B",
+  "kraina": "odzwiernik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Krótkie ramię żołądka ku odźwiernikowi",
+   "tor": "p-zoladek",
+   "s": 0.72
+  },
+  "t": "Część odźwiernikowa",
+  "la": "pars pylorica ventriculi",
+  "en": "Pyloric part",
+  "kr": "Krótsze ramię żołądka od wcięcia kątowego biegnie ku górze i w prawo do odźwiernika.",
+  "str": "III 223–224"
+ },
+ {
+  "id": "k-gruczoly-odzwiernikowe",
+  "zr": "J",
+  "kraina": "odzwiernik",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Głębokie dołki w ścianie części odźwiernikowej",
+   "tor": "p-zoladek",
+   "s": 0.83
+  },
+  "t": "Gruczoły odźwiernikowe: głębokie dołki i MALT",
+  "la": "glandulae pyloricae",
+  "en": "~Pyloric glands",
+  "kr": "W odźwierniku dołki są głębokie, a pod nimi leżą krótkie, spiralnie skręcone, rozgałęzione cewki w blaszce właściwej. Ich produkty to przede wszystkim śluz oraz lizozym, a tu i ówdzie tkwią między nimi komórki G.",
+  "wi": "Rozpoznasz je po proporcjach: na przekroju pionowym dołek zajmuje dużą część grubości śluzówki, a cewki są krótkie i mocno poskręcane, więc widać wiele ich okrągłych przekrojów. Komórki są jasne, śluzowe, z jądrem u podstawy. Brakuje okładzinowych i głównych, więc nie ma różowych i fioletowych plam.\n\nLizozym to enzym, który przecina peptydoglikan, czyli rusztowanie ściany bakterii. Obronę uzupełnia tkanka łączna między gruczołami: włośniczki, naczynia chłonne oraz MALT, tkanka limfatyczna związana ze śluzówką, której skupiska pobierają antygeny i szkolą limfocyty.\n\nBezpośrednio pod dnem cewek biegnie pas mięśni gładkich blaszki mięśniowej. Na egzaminie porównaj trzy obrazy śluzówki żołądka: w trzonie płytki dołek i długie proste cewki z kolorowymi komórkami, w odźwierniku odwrotnie, długi dołek i krótkie, jednolicie blade gruczoły.\n\nPo kilka cewek uchodzi na dnie jednego dołka, a ich śluz (mucyna MUC6) miesza się z wydzieliną powierzchni. Przy gastroskopii rutynowo pobiera się stąd wycinki, bo Helicobacter pylori szczególnie chętnie zasiedla właśnie okolicę odźwiernika.",
+  "punkty": [
+   "Dołki głębokie, cewki krótkie i kręte",
+   "Produkty – śluz i lizozym",
+   "Brak – komórek okładzinowych i głównych",
+   "MALT – obrona w blaszce właściwej",
+   "Pod spodem – blaszka mięśniowa"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Trzon i dno",
+    "Odźwiernik"
+   ],
+   [
+    "Dołek",
+    "płytki",
+    "głęboki"
+   ],
+   [
+    "Cewka",
+    "długa",
+    "krótka, spiralna"
+   ],
+   [
+    "Wydzielina",
+    "HCl, pepsynogen",
+    "śluz, lizozym"
+   ]
+  ],
+  "str": "334–335",
+  "polacz": [
+   "k-dokrewne-g",
+   "k-gruczoly-wpustowe"
+  ],
+  "swiat": "Długie studnie dołków, niżej krótkie spirale jasnych komórek; śluz jak lina do zjazdu, pod spodem pas mięśni i grudki limfocytów.",
+  "zast": [
+   "k-gruczoly-odzwiernikowe"
+  ]
+ },
+ {
+  "id": "k-dokrewne-typy",
+  "zr": "J",
+  "kraina": "odzwiernik",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Komórki dokrewne w gruczole odźwiernika",
+   "tor": "p-zoladek",
+   "s": 0.84
+  },
+  "t": "DNES: komórki otwarte i zamknięte",
+  "la": "systema neuroendocrinum diffusum (DNES)",
+  "en": "Diffuse neuroendocrine system",
+  "kr": "Komórki enteroendokrynowe są zamknięte (przykryte przez sąsiadów) albo otwarte (szczyt z chemoreceptorami sięga światła). Ich hormony regulują ruchy przewodu, wydzielanie enzymów, wody i elektrolitów oraz sytość.",
+  "wi": "Typ otwarty to czujnik: zwężony biegun z receptorami chemicznymi styka się ze światłem gruczołu lub jelita i bada skład oraz odczyn treści. Po pobudzeniu ziarna opróżniają się po przeciwnej, podstawnej stronie. Takie komórki leżą np. w odźwierniku, gdzie „sprawdzają” treść przed dwunastnicą.\n\nTyp zamknięty nie widzi światła, więc reaguje na sygnały z tkanki, nerwów i rozciągania ściany. W obu przypadkach produkt działa parakrynnie, czyli miejscowo, albo dokrewnie, po wniknięciu do włośniczek w blaszce właściwej. Zwykle są to peptydy, a ich zestawy są różne w poszczególnych odcinkach.\n\nPoza żołądkiem komórki tego typu są w całej śluzówce jelit i mają duże znaczenie dla trawienia. Razem tworzą jeden z największych narządów dokrewnych organizmu, choć żadnego skupionego gruczołu nie zobaczysz. To właśnie znaczy, że układ jest rozproszony.\n\nKomórki te powstają z tych samych komórek macierzystych co sąsiedni nabłonek (w żołądku w cieśni, w jelicie w kryptach), a nie z grzebienia nerwowego, jak dawniej przypuszczano. Po uszkodzeniu śluzówki odbudowują się więc razem z nią.",
+  "punkty": [
+   "Otwarte – chemoreceptory w świetle",
+   "Zamknięte – przykryte przez sąsiadki",
+   "Działanie parakrynne lub dokrewne",
+   "Skutki – motoryka, enzymy, woda, sytość"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Otwarta",
+    "Zamknięta"
+   ],
+   [
+    "Szczyt",
+    "sięga światła",
+    "zakryty"
+   ],
+   [
+    "Bodźce",
+    "skład i pH treści",
+    "tkanka, nerwy, rozciąganie"
+   ],
+   [
+    "Przykład",
+    "G w odźwierniku",
+    "EC w dnie"
+   ]
+  ],
+  "str": "333–334",
+  "swiat": "Dwie sąsiadki: jedna schowana pod dachem komórek, druga z cienkim peryskopem do światła i lampką, która zapala się, gdy płynie treść.",
+  "zast": [
+   "k-dokrewne-typy"
+  ]
+ },
+ {
+  "id": "k-dokrewne-g",
+  "zr": "J",
+  "kraina": "odzwiernik",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Pojedyncze komórki w gruczołach odźwiernika",
+   "tor": "p-zoladek",
+   "s": 0.86
+  },
+  "t": "Komórki G i D: gaz i hamulec kwasu",
+  "la": "cellula G; cellula D",
+  "en": "G cell; D cell",
+  "kr": "W odźwierniku komórki G sięgają światła gruczołu i oddają do krwi gastrynę, która pobudza wydzielanie kwasu. Komórki D wydzielają somatostatynę, przytłumiającą sąsiednie komórki dokrewne, także G.",
+  "wi": "Komórka G należy do typu otwartego: wąskim szczytem „kosztuje” treść. Gastrynę wyrzuca po posiłku, gdy wyczuje peptydy i aminokwasy, a także gdy ściana się rozciąga i pobudza ją nerw błędny. Hormon z krwią dociera do dna i trzonu, więc koniec żołądka steruje jego środkiem.\n\nGdy w odźwierniku robi się bardzo kwaśno, komórki D wylewają somatostatynę tuż obok i wyciszają G. To ujemne sprzężenie zwrotne: więcej kwasu oznacza mniej gastryny. D spotkasz też w dwunastnicy i w wyspach trzustkowych, gdzie hamują kolejne komórki układu DNES.\n\nGdy hamulec nie ma szans, zaczyna się kłopot. Guz produkujący gastrynę (gastrinoma, zespół Zollingera-Ellisona), zwykle w dwunastnicy lub trzustce, działa jak zacięty pedał gazu: ogromne ilości kwasu i nawracające, oporne na leczenie wrzody.\n\nGastryna pobudza też wzrost śluzówki trzonu i rozrost komórek ECL, więc przy jej stałym nadmiarze fałdy żołądka grubieją. Leki mocno obniżające kwasowość również podnoszą jej stężenie, ponieważ komórki D przestają wtedy hamować G.",
+  "punkty": [
+   "G – gastryna do krwi, typ otwarty",
+   "D – somatostatyna, parakrynnie",
+   "D – odźwiernik, dwunastnica, wyspy",
+   "Więcej kwasu → mniej gastryny"
+  ],
+  "tab": [
+   [
+    "Komórka",
+    "Hormon",
+    "Działanie"
+   ],
+   [
+    "G",
+    "gastryna",
+    "pobudza wydzielanie HCl"
+   ],
+   [
+    "D",
+    "somatostatyna",
+    "hamuje sąsiednie komórki"
+   ]
+  ],
+  "str": "330, 333–334",
+  "polacz": [
+   "k-pobudzenie"
+  ],
+  "swiat": "Zielonkawe komórki z wypustką jak peryskop wyrzucają kropki gastryny do naczynia; obok komórka z długimi miękkimi ramionami przygasza sąsiadki.",
+  "zast": [
+   "k-dokrewne-g",
+   "k-dokrewne-d"
+  ]
+ },
+ {
+  "id": "k-zoladek-wrzody",
+  "zr": "J",
+  "kraina": "odzwiernik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Odcinek przy odźwierniku",
+   "tor": "p-zoladek",
+   "s": 0.9
+  },
+  "t": "Wrzód trawienny: atak przeciw obronie",
+  "la": "ulcus pepticum",
+  "en": "Peptic ulcer",
+  "kr": "Wrzód to bolesny ubytek śluzówki, który może sięgać głębiej, od dolnego przełyku po jelito kręte. Powstaje, gdy kwas i pepsyna przeważą nad śluzem z wodorowęglanami, często przez H. pylori lub NLPZ.",
+  "wi": "Po stronie ataku stoją HCl i pepsyna, szczególnie w nadmiarze. Po stronie obrony: warstwa śluzu z HCO₃⁻, szczelne połączenia komórek, szybka odnowa, dobre ukrwienie i prostaglandyny. Gdy śluzu i wodorowęglanów jest za mało, nawet zwykła ilość kwasu może wydrążyć ubytek. Płytki, niesięgający za blaszkę mięśniową to nadżerka.\n\nHelicobacter pylori to spiralna bakteria żyjąca w śluzie. Jej ureaza rozkłada mocznik na amoniak, który otacza ją mniej kwaśną chmurką. Wywołuje przewlekłe zapalenie śluzówki, zaburza regulację wydzielania, a po latach zwiększa ryzyko raka i chłoniaka MALT.\n\nNLPZ (niesterydowe leki przeciwzapalne, np. ibuprofen i aspiryna) hamują cyklooksygenazę, więc brakuje prostaglandyn: mniej śluzu, mniej HCO₃⁻, słabsze ukrwienie. Leczenie to usunięcie przyczyny, obniżenie kwasowości i, przy zakażeniu, antybiotyki. Groźne powikłania to krwawienie i przedziurawienie ściany.\n\nDiagnostyka: endoskopia z wycinkami (w barwieniu Giemsy lub srebrem widać pałeczki w śluzie), szybki test ureazowy albo oddechowy ze znakowanym mocznikiem. Wrzód żołądka zawsze trzeba zbadać pod mikroskopem, bo rak potrafi wyglądać bardzo podobnie.",
+  "punkty": [
+   "Atak – HCl i pepsyna",
+   "Obrona – śluz, HCO₃⁻, prostaglandyny",
+   "H. pylori – ureaza, przewlekłe zapalenie",
+   "NLPZ – mniej prostaglandyn",
+   "Zakres – dolny przełyk do jelita krętego"
+  ],
+  "tab": [
+   [
+    "Zmiana",
+    "Jak głęboko"
+   ],
+   [
+    "nadżerka",
+    "nie przekracza blaszki mięśniowej"
+   ],
+   [
+    "wrzód",
+    "sięga do podśluzówki lub dalej"
+   ]
+  ],
+  "klin": "Wrzody: H. pylori, NLPZ, nadmiar HCl lub pepsyny, za mało śluzu i HCO₃⁻.",
+  "str": "327",
+  "swiat": "Płytki, zaróżowiony krater w śluzówce z przerwaną warstwą śluzu; obok maleńkie spiralne bakterie; bez krwi.",
+  "zast": [
+   "k-zoladek-wrzody"
+  ]
+ },
+ {
+  "id": "k-zoladek-podsluzowka",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Pod blaszką mięśniową: błona podśluzowa",
+   "tor": "p-zoladek",
+   "s": 0.56
+  },
+  "t": "Podśluzówka i jelitowy układ nerwowy",
+  "la": "tela submucosa; plexus submucosus, plexus myentericus",
+  "en": "Submucosa; ~submucosal and myenteric plexuses",
+  "kr": "Podśluzówka to luźna tkanka łączna z dużymi naczyniami i licznymi limfocytami, makrofagami oraz komórkami tucznymi. Leży w niej splot Meissnera, a między pokładami mięśni splot Auerbacha; razem tworzą jelitowy układ nerwowy.",
+  "wi": "Ta warstwa działa jak magistrala: biegną nią tętnice, żyły i naczynia chłonne, a cienkie odgałęzienia wnikają do blaszki właściwej. Luźne włókna pozwalają śluzówce przesuwać się po mięśniówce. Komórki tuczne (ziarna z histaminą i heparyną), makrofagi i limfocyty pilnują, co przedostało się przez barierę.\n\nSplot błony podśluzowej (Meissnera) to drobne zwoje wpływające głównie na wydzielanie i przepływ krwi w śluzówce. Splot błony mięśniowej (Auerbacha) leży między warstwą okrężną i podłużną; to większe skupiska neuronów, które wyzwalają i zgrywają skurcze mieszające i przesuwające pokarm.\n\nSieć radzi sobie w dużej mierze sama, a nerw błędny i włókna współczulne jedynie ją przyspieszają lub tłumią. W preparacie zwój poznasz po grupie dużych neuronów z jasnym jądrem i wyraźnym jąderkiem, otoczonych drobnymi komórkami glejowymi.\n\nLuźna budowa sprawia, że przy zapaleniu łatwo gromadzi się tu płyn, a endoskopista wstrzykuje w tę warstwę roztwór, by unieść polip przed wycięciem. Dla patologa wrośnięcie guza aż tutaj to ważny próg: otwiera drogę do naczyń chłonnych i przerzutów.",
+  "punkty": [
+   "Podśluzówka – duże naczynia krwionośne i chłonne",
+   "Obrona – limfocyty, makrofagi, komórki tuczne",
+   "Splot Meissnera – wydzielanie i krew",
+   "Splot Auerbacha – ruchy ściany"
+  ],
+  "tab": [
+   [
+    "Splot",
+    "Położenie",
+    "Główne zadanie"
+   ],
+   [
+    "Meissnera",
+    "błona podśluzowa",
+    "wydzielanie, przepływ krwi"
+   ],
+   [
+    "Auerbacha",
+    "między warstwami mięśni",
+    "perystaltyka i mieszanie"
+   ]
+  ],
+  "str": "314–315, 328–329, 334",
+  "swiat": "Przestronna jasna komora z luźnych włókien, naczynia jak tunele, makrofag łapiący drobinkę; żółte węzełki splotów połączone cienkimi nitkami.",
+  "zast": [
+   "k-zoladek-podsluzowka",
+   "k-zoladek-sploty"
+  ]
+ },
+ {
+  "id": "k-zoladek-miesniowka",
+  "zr": "J",
+  "kraina": "dno-trzon",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Błona mięśniowa: trzy piętra włókien",
+   "tor": "p-zoladek",
+   "s": 0.57
+  },
+  "t": "Trzy warstwy mięśni żołądka i mięśniaki",
+  "la": "tunica muscularis; leiomyoma",
+  "en": "~Muscular layer of stomach; leiomyoma",
+  "kr": "Mięśniówka żołądka to trzy pokłady gładkich włókien o nieostrych granicach: ukośny (najbliżej światła), okrężny i podłużny (zewnętrzny). Z tych komórek mogą wyrastać mięśniaki, czyli łagodne guzy.",
+  "wi": "Większość przewodu ma dwa pokłady mięśni, a żołądek dostaje dodatkowy, ukośny, od wewnątrz. Może więc ugniatać zawartość w wielu kierunkach i starannie łączyć pokarm rozdrobniony w ustach ze śluzem, kwasem i enzymami ze śluzówki, aż powstanie jednolita papka.\n\nMiocyty gładkie są wrzecionowate, mają jedno centralne jądro i nie mają prążków. Ponieważ pęczki biegną w różne strony, na jednym skrawku widać obok siebie przekroje podłużne, skośne i poprzeczne, a granice warstw są rozmyte. To odróżnia ten narząd od jelita z wyraźnymi dwiema warstwami.\n\nMięśniak gładkokomórkowy (leiomyoma) to łagodny guz z tych komórek. Podręcznik nazywa go najczęstszym nowotworem żołądka i jelita cienkiego; bywa duży, a sekcje sugerują, że w mięśniówce żołądka może go mieć nawet połowa ludzi po 50. roku życia. Dziś wiele takich guzków rozpoznaje się jako GIST, guz z komórek pokrewnych rozrusznikowym komórkom Cajala.",
+  "punkty": [
+   "Od światła – ukośna, okrężna, podłużna",
+   "Mięśnie gładkie, warstwy słabo rozdzielone",
+   "Skurcze – mieszają treść z HCl i enzymami",
+   "Leiomyoma – łagodny, częsty po 50. r.ż."
+  ],
+  "tab": [
+   [
+    "Warstwa",
+    "Położenie"
+   ],
+   [
+    "ukośna",
+    "najbliżej światła"
+   ],
+   [
+    "okrężna",
+    "w środku"
+   ],
+   [
+    "podłużna",
+    "na zewnątrz"
+   ]
+  ],
+  "klin": "Mięśniaki (leiomyoma): łagodne; według podręcznika najczęstsze nowotwory żołądka i jelita cienkiego.",
+  "str": "328, 334–335",
+  "swiat": "Trzy piętra włókien o różnych kierunkach, kurczące się kolejno; wśród nich gładka, jaśniejsza kulista grudka, bez dramatyzmu.",
+  "zast": [
+   "k-zoladek-miesniowka",
+   "k-zoladek-miesniaki"
+  ]
+ },
+ {
+  "id": "k-odzwiernik-zwieracz",
+  "zr": "J",
+  "kraina": "odzwiernik",
+  "miejsce": {
+   "typ": "zwieracz",
+   "opis": "Brama na końcu żołądka",
+   "tor": "p-zoladek",
+   "s": 0.98
+  },
+  "t": "Odźwiernik: lejek i zwieracz",
+  "la": "pars pylorica; musculus sphincter pylori",
+  "en": "Pyloric part; pyloric sphincter",
+  "kr": "Część odźwiernikowa to lejek uchodzący do jelita cienkiego. Na końcu środkowa, okrężna warstwa mięśniówki mocno grubieje w zwieracz odźwiernika, który porcjami wypuszcza treść do dwunastnicy.",
+  "wi": "Ściana lejka nadal ma cztery warstwy, ale wyściółka nie daje kwasu jak w trzonie, tylko głównie śluz. Pod tym względem przypomina wpust. Zasadowa, śliska powłoka przygotowuje treść do wyjścia i osłania ścianę, gdy mięśnie mocno ją ugniatają.\n\nZwieracz to prawdziwy anatomiczny pierścień gładkich miocytów, widoczny na przekroju, inaczej niż czynnościowy zwieracz na dole przełyku. Przepuszcza małe, płynne porcje, a większe kawałki odbijają się od niego i wracają do mieszania.\n\nZa pierścieniem obraz zmienia się od razu: pojawiają się kosmki i krypty, a w podśluzówce gruczoły Brunnera z zasadowym śluzem zobojętniającym kwas. Przerost tego mięśnia u niemowląt (przerostowe zwężenie odźwiernika) daje w pierwszych tygodniach życia chlustające wymioty bez żółci, a leczy się go nacięciem mięśniówki.\n\nFale skurczów tej części pchają papkę na zamkniętą niemal bramę i za każdym razem przeciska się tylko kilka mililitrów. Kwaśna, tłusta lub bardzo gęsta porcja w dwunastnicy wysyła sygnał zwrotny, więc opróżnianie zwalnia.",
+  "punkty": [
+   "Kształt – lejek ku jelitu cienkiemu",
+   "Śluzówka – głównie śluz",
+   "Zwieracz – pogrubiała warstwa okrężna",
+   "Za nim – kosmki i gruczoły Brunnera"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Odźwiernik",
+    "Dwunastnica"
+   ],
+   [
+    "Powierzchnia",
+    "dołki",
+    "kosmki"
+   ],
+   [
+    "Gruczoły",
+    "w blaszce właściwej",
+    "krypty i Brunnera"
+   ],
+   [
+    "Podśluzówka",
+    "bez gruczołów",
+    "gruczoły Brunnera"
+   ]
+  ],
+  "str": "326, 334",
+  "swiat": "Lejek coraz węższy, o jasnych śluzowych ścianach; gruby pierścień mięśni zaciska się i rozluźnia, trzeba trafić w moment otwarcia, a za nim pierwsze kosmki.",
+  "zast": [
+   "k-odzwiernik-zwieracz",
+   "k-odzwiernik-lejek"
+  ]
+ },
+ {
+  "id": "k-boch-odzwiernik",
+  "zr": "B",
+  "kraina": "odzwiernik",
+  "miejsce": {
+   "typ": "zwieracz",
+   "opis": "Otwór końcowy żołądka",
+   "tor": "p-zoladek",
+   "s": 1.0
+  },
+  "t": "Odźwiernik",
+  "la": "pylorus",
+  "en": "Pylorus",
+  "kr": "Otwór końcowy żołądka, w leżeniu na plecach po prawej stronie kręgu L1; przejście w dwunastnicę.",
+  "str": "III 224, 228"
+ },
+ {
+  "id": "k-dokrewne-is",
+  "zr": "J",
+  "kraina": "dwunastnica",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Ściana dwunastnicy, przy krypcie",
+   "tor": "p-dwunastnica",
+   "s": 0.2
+  },
+  "t": "Komórki I i S: CCK i sekretyna",
+  "la": "cellula I; cellula S",
+  "en": "I cell and S cell",
+  "kr": "Komórki I wydzielają cholecystokininę (CCK): trzustka oddaje enzymy, a pęcherzyk żółciowy się kurczy. Komórki S dają sekretynę, czyli wodę i HCO₃⁻. Oba hormony hamują kwas żołądka.",
+  "wi": "Siedzą w jelicie cienkim, najgęściej na początku, i sprawdzają, co przyszło z żołądka. Komórki I reagują głównie na tłuszcze i produkty trawienia białek. CCK każe pęcherzykom trzustkowym uwolnić proenzymy, a pęcherzykowi żółciowemu wypchnąć żółć, która emulguje tłuszcz (rozbija go na kropelki).\n\nKomórki S włącza kwaśny odczyn: gdy pH w dwunastnicy spada poniżej ok. 4,5, sekretyna uruchamia obfity, zasadowy płyn z przewodów trzustkowych i dróg żółciowych (tabela w podręczniku mówi o pęcherzyku). Zobojętnia on kwas, co jest konieczne, bo enzymy trzustki nie działają w kwaśnym środowisku.\n\nSekretyna opóźnia też opróżnianie żołądka, żeby jelito zdążyło przerobić poprzednią porcję. Był to pierwszy odkryty hormon. Gdy śluzówka dwunastnicy jest zniszczona, jak w celiakii, sygnału brakuje i trzustka pracuje słabiej, mimo że sama jest zdrowa.\n\nOba hormony wzajemnie wzmacniają swoje działanie: sekretyna daje objętość i wodorowęglany, CCK enzymy i żółć. CCK przekazuje też mózgowi przez włókna nerwu błędnego sygnał sytości. Są to komórki typu otwartego, z mikrokosmkami sterczącymi do światła jelita.",
+  "punkty": [
+   "I → CCK: enzymy trzustki, skurcz pęcherzyka",
+   "S → sekretyna: woda i HCO₃⁻",
+   "Oba hamują wydzielanie HCl",
+   "Sekretyna zwalnia opróżnianie żołądka"
+  ],
+  "tab": [
+   [
+    "Komórka",
+    "Główny bodziec",
+    "Hormon",
+    "Skutek"
+   ],
+   [
+    "I",
+    "tłuszcze, peptydy",
+    "CCK",
+    "enzymy, skurcz pęcherzyka"
+   ],
+   [
+    "S",
+    "kwas",
+    "sekretyna",
+    "woda i HCO₃⁻"
+   ]
+  ],
+  "str": "334",
+  "swiat": "Nad powierzchnią jelita dwie małe komórki wypuszczają dwa rodzaje kropek: jedne płyną bocznym korytarzem do trzustki, drugie cofają się ku żołądkowi, którego fale zwalniają.",
+  "zast": [
+   "k-dokrewne-is"
+  ]
+ },
+ {
+  "id": "k-dokrewne-kmo",
+  "zr": "J",
+  "kraina": "czcze",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Ściana jelita czczego, przy kosmkach",
+   "tor": "p-jelito-czcze",
+   "s": 0.2
+  },
+  "t": "Komórki K i Mo: GIP i motylina",
+  "la": "cellula K; cellula Mo",
+  "en": "K cell and Mo cell",
+  "kr": "Komórki K dwunastnicy i jelita czczego wydzielają GIP, który po posiłku pobudza wyspy trzustkowe do oddawania insuliny i hamuje kwas w żołądku. Komórki Mo wydzielają motylinę, nasilającą ruchy jelit.",
+  "wi": "GIP nazywano dawniej polipeptydem hamującym żołądek (gastric inhibitory polypeptide). Dziś: glukozozależny polipeptyd insulinotropowy, bo jego główną rolą jest pobudzanie komórek β wysp. Działa tym silniej, im więcej glukozy we krwi, więc sam nie powoduje hipoglikemii.\n\nTo podstawa efektu inkretynowego: ta sama porcja glukozy wypita wywołuje większy wyrzut insuliny niż podana dożylnie, bo jelito uprzedza trzustkę, zanim cukier dotrze z krwią. Glukozę i tłuszcze komórki K wyczuwają od strony światła.\n\nKomórki Mo leżą w jelicie cienkim. Motylina wyzwala na czczo, mniej więcej co 90–120 minut, silne fale skurczów wędrujące od żołądka w dół, które wymiatają resztki i bakterie (stąd burczenie). Antybiotyk erytromycyna pobudza jej receptory, dlatego bywa powodem skurczów i biegunki.\n\nObie są rozsiane wśród enterocytów i w zwykłym HE ich nie rozróżnisz, potrzebne są przeciwciała przeciw hormonom. Porównaj kierunki sygnału: powstają za odźwiernikiem, a GIP działa wstecz, przyciszając sok żołądkowy, gdy jelito ma już co trawić.",
+  "punkty": [
+   "K → GIP: więcej insuliny, mniej kwasu",
+   "Inkretyna – działa zależnie od glukozy",
+   "Mo → motylina: większa motoryka",
+   "Na czczo fale co 90–120 min"
+  ],
+  "tab": [
+   [
+    "Komórka",
+    "Gdzie",
+    "Hormon",
+    "Efekt"
+   ],
+   [
+    "K",
+    "dwunastnica, jelito czcze",
+    "GIP",
+    "insulina ↑, HCl ↓"
+   ],
+   [
+    "Mo",
+    "jelito cienkie",
+    "motylina",
+    "motoryka ↑"
+   ]
+  ],
+  "str": "334",
+  "swiat": "Dwie małe komórki przy kosmkach: jedna śle sygnał ku trzustce, po drugiej fala robaczkowa przetacza się i wymiata okruchy.",
+  "zast": [
+   "k-dokrewne-kmo"
+  ]
+ },
+ {
+  "id": "k-dokrewne-ln",
+  "zr": "J",
+  "kraina": "krete",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Ściana jelita krętego",
+   "tor": "p-jelito-krete",
+   "s": 0.6
+  },
+  "t": "Komórki L i N: hamulec z końca jelita",
+  "la": "cellula L; cellula N",
+  "en": "L cell and N cell",
+  "kr": "Komórki L jelita krętego i grubego wydzielają GLP-1 (więcej insuliny, mniej kwasu i głodu) oraz peptyd YY. Komórki N jelita krętego dają neurotensynę. Każdy z tych sygnałów hamuje kwas żołądkowy.",
+  "wi": "Gdy niestrawione tłuszcze i cukry docierają aż tutaj, dalsze jelito woła do początku przewodu: zwolnij (tzw. hamulec krętniczy). GLP-1, glukagonopodobny peptyd 1, to druga obok GIP inkretyna: wzmaga wyrzut insuliny zależnie od glukozy, hamuje glukagon, opóźnia opróżnianie żołądka i zmniejsza apetyt.\n\nPeptyd YY pomaga jelitu grubemu wciągać wodę razem z elektrolitami i również tłumi wydzielanie HCl. Neurotensyna z komórek N też przycisza komórki okładzinowe, choć powstaje kilka metrów od nich i musi dotrzeć z krwią.\n\nNaturalny GLP-1 znika z krwi w parę minut, bo tnie go enzym DPP-4. Leki naśladujące go, lecz odporne na rozkład (np. semaglutyd), stosuje się w cukrzycy typu 2 i w otyłości. Blokery DPP-4 wydłużają z kolei życie własnego hormonu.\n\nKomórki L należą do typu otwartego: szczytem wyczuwają cukry, kwasy tłuszczowe i kwasy żółciowe. Po operacjach bariatrycznych, które omijają część przewodu, pokarm trafia do nich wcześniej, wyrzut GLP-1 rośnie i szybko poprawia się kontrola cukru.",
+  "punkty": [
+   "L → GLP-1 i peptyd YY",
+   "N → neurotensyna (jelito kręte)",
+   "GLP-1: insulina ↑, kwas i głód ↓",
+   "PYY: woda i elektrolity w jelicie grubym"
+  ],
+  "tab": [
+   [
+    "Komórka",
+    "Hormon",
+    "Pobudza",
+    "Hamuje"
+   ],
+   [
+    "L",
+    "GLP-1",
+    "insulinę",
+    "HCl, głód"
+   ],
+   [
+    "L",
+    "peptyd YY",
+    "wchłanianie wody i jonów",
+    "HCl"
+   ],
+   [
+    "N",
+    "neurotensyna",
+    "–",
+    "HCl"
+   ]
+  ],
+  "str": "334",
+  "swiat": "Rzadkie komórki przy kosmkach; ich kropki płyną pod prąd ku żołądkowi, a kwaśne jezioro blednie.",
+  "zast": [
+   "k-dokrewne-ln"
+  ]
+ }
+]

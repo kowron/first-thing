@@ -31,7 +31,7 @@ export class Rura {
     let u = new THREE.Vector3(...(o.gora || [0, 0, 1]));
     for (let i = 0; i < N; i++) {
       const t = Q[min(n, i + 1)].clone().sub(Q[max(0, i - 1)]).normalize(); u.addScaledVector(t, -u.dot(t)).normalize();
-      const sk = o.skret ? o.skret(i * this.ds) : 0, b = new THREE.Vector3().crossVectors(t, u), U = u.clone().multiplyScalar(cos(sk)).addScaledVector(b, sin(sk)), Bv = new THREE.Vector3().crossVectors(t, U);
+      const sk = o.skret ? o.skret(i * this.ds, this.L) : 0, b = new THREE.Vector3().crossVectors(t, u), U = u.clone().multiplyScalar(cos(sk)).addScaledVector(b, sin(sk)), Bv = new THREE.Vector3().crossVectors(t, U);
       Q[i].toArray(this.C, 3 * i); t.toArray(this.T, 3 * i); U.toArray(this.U, 3 * i); Bv.toArray(this.B, 3 * i); this.r[i] = max(.02, fr(i * this.ds, L));
     }
     let rg = Float64Array.from(this.r); const w = o.wygladzR ?? 3; for (let q = 0; q < w; q++) { const a = Float64Array.from(rg); for (let i = 1; i < n; i++) rg[i] = (a[i - 1] + 2 * a[i] + a[i + 1]) / 4 } if (o.wygladzR !== 0) this.r.set(rg);

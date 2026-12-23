@@ -158,7 +158,7 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - „Dodatkowe serie sprawdzania to tylko merytoryki, bo w mechanice gry dużo lepiej sprawdza człowiek niż ty.” → mechanika: jeden krótki przebieg, bez długich serii prób; treść: porządna kontrola z książką.
 - „Lecisz całą noc, aż skończysz wszystko, co zaczęte, i pracujesz, aż będziesz myślał, że wszystko jest dobrze.”
 18. **Wygląd (23:16):** „W niektórych miejscach grafikę masz super, a w niektórych jest taka mdła. Niech nowe światy będą jeszcze lepsze!” → najsłabsze miejsca podciągnąć do poziomu najlepszych; nowe miejsca mają być najładniejsze w grze.
-- **BUDŻET (23:19):** „Pracujesz do końca następnego limitu, czyli masz 120% limitu do wykorzystania (20% do 23:40 + 100% do 4:40); wtedy już raczej ma być gotowe. Jeśli nie będzie, dostaniesz potem ostatnie 100% (do 220%) na poprawki.” → cel: gotowe przed 4:40; następne okno tylko na poprawki.
+- **BUDŻET (23:19):** „Pracujesz do końca następnego limitu, czyli masz 120% limitu do wykorzystania (20% do 23:50 + 100% do 4:50); wtedy już raczej ma być gotowe. Jeśli nie będzie, dostaniesz potem ostatnie 100% (do 220%) na poprawki.” → cel: gotowe przed 4:40; następne okno tylko na poprawki.
 
 ## GRANICA TRUDNOŚCI: PODSTAWA PROGRAMOWA (użytkownik, 23:18) – OBOWIĄZUJE KAŻDĄ KARTĘ I PYTANIE
 „Kuleczka przedstawia informacje nawet z PODSTAWÓWKI (karta „Układ pokarmowy”, S/film2/podstawowka.jpg). Tego trzeba się wyzbyć. Wyślij złotego generała na dokładne zebranie podstawy programowej rozszerzonego liceum z biologii i potem merytorykę będziesz robił tylko z rzeczy, które są albo na samym końcu tej wiedzy pod względem trudności, albo są spoza niej. Tak będą sztywne granice, jakich informacji używać. Nie mówię, żeby nic z liceum nie było, ale stąd weźmiesz połowę z tych 20–30%, które masz usunąć.”
@@ -166,3 +166,4 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Karty i pytania: P4 i P3.** P0–P2 wyrzucamy; wolno najwyżej pół zdania wprowadzenia, gdy bez tego nie da się zrozumieć reszty. Żadna kuleczka nie może mieć za temat czegoś z P0–P2.
 - Z usuwanych 20–30% materiału mniej więcej połowa to właśnie wiedza z liceum, a druga połowa to najmniej ważne tematy.
 - Źródło treści bez zmian: wyłącznie Junqueira rozdz. 15 i 16. Podstawa programowa służy tylko do odsiewania.
+- **NOC: 8 PUNKTÓW (użytkownik, 23:26):** „W nocy pracuj jednak, posiadając 8, a nie 10 punktów do dyspozycji.” (Opus 2, Sonnet 1; razem z PRZEJŚCIAMI)

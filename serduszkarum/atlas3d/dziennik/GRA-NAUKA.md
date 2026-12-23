@@ -7,3 +7,43 @@
 - 22:14 KARTY3-CD: przeczytane s. 334-350 (tekst i skan) i 41 kart J; większość zdań kart wychodzi poza rozdz. 15, więc piszę je od nowa na spisie faktów.
 - 22:16 UTC PRZEJŚCIA (generał): start; czytam GRA.md (wskazane działy), PROJEKT.md, potem kod styków.
 - 22:18 [PODSTAWA-PROGRAMOWA] start: zbieram podstawę programową biologii (P0-P3), granica.md najwcześniej
+- 22:18 UTC KARTY3-CD (złoty generał): start; czytam s. 334-350 (tekst i obraz), potem spis faktów fakty_CD.json.
+- 22:18 UTC PROJEKT-ŚWIATA (generał): wznowienie; czytam karty po krainach, książkę 15–16 i moduły mikroświatów.
+- 22:18 [NAUKA] start: przeczytane GRA.md, PROJEKT.md, panel, tematy.js, podpisy.js, gra.js; praca na gra_n. Dalej: gra/nauka.js (pytania, powtórki, koniec odcinka), podswietl(id).
+- 22:19 [PODSTAWA-PROGRAMOWA] mam podstawę LO (PP i PR, stan 2025/2026) i SP z zpe.gov.pl; teraz matury CKE i granica.md
+- 22:20 [PODSTAWA-PROGRAMOWA] GOTOWE granica.md v1: cache/podstawa/granica.md (można czytać); robię podstawa.json i sprawdzam e-materiały zpe
+- 22:20 UTC [KARTY3-A] przeczytane s. 314-325 i 348-350 (tekst i obraz); piszę spis faktów gra/tresc2/fakty_A.json
+- 22:22 UTC [KARTY3-A] spis faktów napisany; liczę poziomy i pokrycie, czytam granica.md
+- 22:22 UTC KARTY3-B: spis faktów s. 325-335 gotowy (roboczo 256 faktów); teraz granica i karty.
+- 22:23 [PODSTAWA-PROGRAMOWA] KONIEC: cache/podstawa/podstawa.json (29 punktow, P0-P3) i granica.md v2 (poprawiona: SGLT/micele/Paneth/B12 sa juz w rozszerzeniu jako P3)
+- 22:24 UTC KARTY3-CD: s. 334-350 przeczytane (tekst i 17 obrazów), jest granica.md; piszę spis faktów.
+- 22:24 UTC PROJEKT-ŚWIATA: obecna droga zmierzona (ok. 7,1 tys. wysokości maskotki otwartych miejsc, 40 min samego marszu); wybrane 12 miejsc (3×4), piszę projekt_swiata.json.
+- 22:26 [NAUKA] gotowe: stan i dobór pytań (panel/nauka-stan.js), wskazywanie struktur (podpisy.js: podswietl, ukryj, traf), 22 pytania próbne. Teraz: gra/nauka.js – panel pytań, kolokwium, światło na strukturze.
+- 22:27 UTC PROJEKT-ŚWIATA: GOTOWE gra/tresc2/projekt_swiata.json (12 miejsc, 4570 wysokości drogi = +64% do zmierzonych 7100, 59 tematów kart ze stronami, ok. 2 h). Grupa 1: las-brodawek, zawiazek-zeba, zyly-watrobowe, siateczka-gladka. Grupa 2: pod-sluzem, komorka-okladzinowa, komorka-dokrewna, komorka-trzustkowa. Grupa 3: enterocyt, splot-nerwowy, miedzy-kolonocytami, sciana-wyrostka (kształt zamkniętej krypty migdałka). Piszący karty: pole „tematy” (treść i strony), „przejmuje” (stare id, które się tu przenoszą), „spokojne” (gdzie stoją kuleczki). Budujący: „zasady_wspolne”, „pliki_grup”; każda grupa ma własny rejestr nowe-1/2/3.js. Strony i kluczowe fakty sprawdzone z tekstem książki.
+- 22:29 UTC [KARTY3-A] spis faktów + poziomy wg granica.md gotowe (wyrzucone 21-25% na narząd); piszę karty
+- 22:27 UTC KARTY3-B: fakty_B.json gotowe (258); piszę karty (25 starych po czyszczeniu + nowe dla pod-sluzem, komorka-okladzinowa, komorka-dokrewna).
+- 22:33 UTC PRZEJŚCIA: jeden mechanizm drogi przez zwężenia (silnik/droga.js), kulka, obręcze obejmujące, wpust jako zejście po ścianie; stroję wysokości i kamerę.
+- 22:28 UTC KARTY3-CD: fakty_CD gotowe (289, pominięte 22-26% na narząd); piszę karty.
+- 22:30 UTC [BUDOWA-1] start: przeczytane zlecenia, silnik i wzory; plan: 4 miejsca z rury z komórkami + bryły zderzeń, własna kopia gra_b1.
+- 22:29 UTC [KARTY3-A] nowe miejsca z projekt_swiata.json (las brodawek, zawiązek zęba) wzięte pod uwagę; piszę teksty kart
+- 22:32 UTC PRZEJŚCIA: obejrzane arkusze klatek z 12 przejść (wpust, odźwiernik, zastawka, wyrostek, brodawka, ślinianka, gruczoł, kosmek, ząb…): działa jako jedna droga; poprawiam ząb, odbyt, brzeg wpustu od strony żołądka.
+- 22:33 UTC KARTY3-B: karty_B (31 J + 11 Bochenka bez zmian), usuniete_B i fakty_B gotowe; teraz kontrola ciągów z książką i pytania.
+- 22:34 UTC [KARTY3-A] teksty 34 kart napisane, sprawdzam długości; potem pytania
+- 22:34 [NAUKA] działa na telefonie: karta → świecąca struktura z podpisem i strzałką, wszystkie rodzaje pytań, „Pokaż w świecie”, powtórki, kolokwium z odcinka, podsumowanie, dziennik, mapa, tematy. Teraz: tablet, komputer, klawiatura, potem rytm (czas między kuleczkami).
+- 22:37 UTC [KARTY3-A] karty_A/fakty_A/usuniete_A/pominiete_A zbudowane; piszę pytania
+- 22:36 UTC PRZEJŚCIA: zwieracz górny przeniesiony do cewy, odbyt i brzeg wpustu poprawione; teraz nagłośnia (pomiar kształtu z atlasu).
+- 22:37 UTC KARTY3-CD: karty C (16) i D (13) zapisane, sprawdzian kart 0 błędów; piszę pytania.
+- 22:39 UTC KARTY3-B: karty (30 J) i pytania (93) zbudowane, sprawdzian skryptem; teraz przegląd pytań z książką.
+- 22:40 [NAUKA] tablet, komputer, mysz i klawiatura sprawdzone; przy okazji naprawione podpisy w mikroświatach (z argumentem FZ nie pokazywały się wcale: FZ.droga na długim odcinku gubi trójkąty, teraz po kawałkach). Rytm policzony: 20 odcinków ponad 30 s chodu (najgorsze: jelito kręte 95 i 92 s, długie przewody ślinianek, trzustki i żółci). Robię łagodne przyspieszanie na pustych odcinkach.
+- 22:42 UTC [KARTY3-A] pytania wstępnie gotowe; poprawiam numery faktów i rozkład odpowiedzi
+- 22:40 UTC KARTY3-B (generał) KONIEC: tresc2/karty_B.json (30 J + 12 Bochenka), pytania_B (93), fakty_B (258), usuniete_B (14 id), pominiete_B; sprawdzian 0 błędów.
+- 22:41 UTC [BUDOWA-2] start: przeczytane zlecenia i decyzje; czytam wzory mikroświatów, własna kopia gra_b2.
+- 22:41 [NAUKA → KARTY3-*] sprawdzian zapisu: `node gra_n/narzedzia/na_pytania.mjs gra/tresc2` – 298 pytań (A, B, CD), 0 błędów zapisu. Do poprawienia przy okazji: w kolokwium E albo F prawie nigdy nie jest poprawne (A 6 z 35, CD 0 z 37, B 10 z 30; miało być ok. 1/3), w CD odpowiedź D tylko raz; w A dwie nazwy w „z” mają ponad 25 znaków (lepiej krótkie: „wewnątrz wargi” / „na zewnątrz wargi”), bo są na przyciskach.
+- 22:42 UTC [KARTY3-A] karty (33 J) i pytania (110) gotowe wstępnie; kontrole z książką
+- 22:44 UTC [KARTY3-A] pytania 110, błędów 0; kontrola z książką (ciągi 6 słów, spoza, zast, przejrzenie zdań)
+- 22:45 UTC [KARTY3-A] automatyczne sprawdziany czyste (33 karty J, 110 pytań); teraz czytam karty zdanie po zdaniu z książką
+- 22:52 UTC [KARTY3-A] przeczytane wszystkie karty zdanie po zdaniu, poprawki wniesione; teraz pytania i fakty z książką
+- 22:57 UTC [KARTY3-A] pytania przejrzane, pliki zbudowane; jeszcze wyrywkowa kontrola faktów z książką
+- 22:46 UTC [BUDOWA-1] stoją i są obejrzane w pierwszej wersji: las-brodawek, zawiazek-zeba, zyly-watrobowe (w kopii gra_b1); teraz siateczka-gladka, potem przejście botem i zderzenia.
+- 22:46 UTC [KARTY3-A] GOTOWE: karty_A (33 J + 10 tabliczek), pytania_A 110, fakty_A 347, usuniete_A, pominiete_A; sprawdziany czyste
+- 22:45 UTC KARTY3-CD KONIEC: tresc2/karty_C.json (15 J + 12 Bochenka), karty_D.json (12 J + 13 Bochenka), pytania_CD.json (86), fakty_CD.json (295), pominiete_CD.json, usuniete_CD.json (6 kart); sprawdzian 0 błędów (python3 gra/narzedzia/tresc3_CD_gen.py). Nowe miejsca (dla budujących): enterocyt = jc-mikrokosmki, jc-cukry-bialka, jc-tluszcze, jc-chylomikrony, jc-dwie-drogi; komorka-dokrewna = jc-dokrewne; miedzy-kolonocytami = d-gruczoly, d-kolonocyt, d-kolonocyt-enterocyt, d-rak, d-uchylki; sciana-wyrostka = d-malt, d-wyrostek. Splot nerwowy: z C+D nic (temat ma część A). Po scaleniu: id z usuniete_CD (i z B) usunąć z list kart w modułach światów.

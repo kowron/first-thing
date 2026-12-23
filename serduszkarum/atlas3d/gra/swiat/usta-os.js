@@ -8,12 +8,14 @@ const KSKALA = [[0, 3.0], [62, 3.0], [84, 2.6], [98, 2.2], [112, 1.65], [124, 1.
 const WPUST = [[13.0, -112.1, 1126.2], [16.0, -114.8, 1121.4], [20.6, -117.6, 1118.0], [26.4, -119.9, 1116.4]];
 const na = (T, s) => { let i = 0; while (i < T.length - 2 && s > T[i + 1][0]) i++; return lerp(T[i][1], T[i + 1][1], cl((s - T[i][0]) / (T[i + 1][0] - T[i][0]))) };
 /** przelyk: tor {os, r} z gra/tory/tor_zoladek.json (id p-przelyk) */
+// od połowy przełyku podłoga powoli (niezauważalnie, ok. 1° na krok) obraca się wokół osi, tak że przy wpuście „dół” przełyku przechodzi wprost w dół ściany żołądka i można iść dalej bez obracania świata
+const SKRET = 2.94;
 export function ruraGory(przelyk) {
   const P = [...przelyk.os.slice(3, -2), ...WPUST], os = [...SALA, ...P], L_ = [0]; for (let i = 1; i < os.length; i++) L_.push(L_[i - 1] + Math.hypot(...os[i].map((x, k) => x - os[i - 1][k])));
   const iK = SALA.length - 1, sP = L_[iK], Lc = L_[L_.length - 1], rP = [...przelyk.r.slice(3, -2), 5.2, 5.4, 5.6, 6.0]; // sP: tu kończy się siatka sali, dalej cewa
   const sr = s => { if (s < sP) return lerp(38, 4.6, gl(sP - 62, sP - 8, s)); let i = iK + 1; while (i < L_.length - 1 && L_[i + 1] < s) i++; const j = i - iK - 1, q = lerp(rP[j], rP[Math.min(j + 1, rP.length - 1)], cl((s - L_[i]) / Math.max(1e-6, (L_[Math.min(i + 1, L_.length - 1)] || Lc) - L_[i]))); return lerp(4.6, .95 * q + 2.9, gl(sP + 4, sP + 16, s)) };
   const ks = s => s < sP + 10 ? na(KSKALA, s) : lerp(1.15, sr(s) / 5.0, gl(sP + 6, sP + 30, s));
-  const ru = new Rura({ id: 'gora', os, r: (s, L) => sr(s / L * Lc), miara: s => sr(s) / ks(s), gora: [0, 0, 1], krok: .5, wygladz: 10, wygladzR: 3, wygladzK: 5, obwod: 24 }); ru.sP = sP / Lc * ru.L; return ru;
+  const ru = new Rura({ id: 'gora', os, r: (s, L) => sr(s / L * Lc), miara: s => sr(s) / ks(s), gora: [0, 0, 1], krok: .5, skret: (s, L) => SKRET * gl(.52 * L, .93 * L, s), wygladz: 10, wygladzR: 3, wygladzK: 5, obwod: 24 }); ru.sP = sP / Lc * ru.L; return ru;
 }
 /** miejsce na osi najbliższe punktowi świata */
 export function sPunktu(ru, p, s0 = 60) { let b = 0, bd = 1e9; for (let i = 0; i <= ru.n; i += 2) { const d = Math.hypot(ru.C[3 * i] - p[0], ru.C[3 * i + 1] - p[1], ru.C[3 * i + 2] - p[2]); if (d < bd) { bd = d; b = i } } return b * ru.ds }

@@ -112,3 +112,5 @@
 - 23:2x: użytkownik zatrzymał merytorykę (ma pomysł). Przebieg wf_5334c5ff-176 zatrzymany w całości (treści nie dało się zatrzymać osobno).
 - PRZEJŚCIA puszczone osobno (wf_gra20.js). Reszta nocy (treść, NAUKA, PROJEKT) czeka na pomysł użytkownika.
 - 23:2x: START: wf_noc.js po zmianie (PODSTAWA-PROGRAMOWA → granica P3–P4 dla kart i pytań); PUNKTY 8, bo PRZEJŚCIA (2) osobno.
+- 23:41: RESET LIMITU JEST O 23:50 (nie 23:40), następny 4:50. PRZEJŚCIA zatrzymane na życzenie użytkownika (95%), kopia gra/ w cache/przejscia_2340/gra.tar; wznowić po 23:50 w ramach 8 punktów. Przed 23:50 nikogo nie uruchamiać.
+- 23:48: cały przebieg zatrzymany do resetu 23:50 (karty A, B, CD skończone). O 23:50:30 uruchomić wf_noc2.js (8 punktów razem z PRZEJŚCIAMI, 2 zawsze dla treści; na sucho koniec po ok. 260 min).

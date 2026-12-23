@@ -88,9 +88,23 @@ for k_, d in Zb.items():
     if k_[0] == 'd': V2 = otworz(V, 1.); nv = otworz(nv+np.array([0, PST[0], PST[1]]), 1.)-np.array([0, PST[0], PST[1]]); V = V2
     a_ = ao_(V, nv); O['zeby'].append(dict(id=k_, **pakuj(V, T, nv, k=np.c_[np.clip(h, 0, 1), a_])))
 tik('zęby', sum(z['nt'] for z in O['zeby'])*2)
-V, T = zodd('o-naglosnia'); 
+# nagłośnia: cienki, sprężysty listek (Bochenek III 110, 142): obrys i zagięcie zmierzone na siatce atlasu (o-naglosnia; narzedzia/nagl_pomiar.mjs), grubość ok. 1,5 mm, brzeg wolny ku górze i lekko ku językowi; w spoczynku odchylona od nasady języka, więc między nimi są dołki nagłośniowe
+def nagl_zegnij(P, K, b=(-113.6, 1416.), A=(.262, .965), Lu=23.2):          # to samo gięcie co w usta-material.js i fizyka.js
+    d = P[:, 1:]-np.array(b); u = d@np.array(A); w = d[:, 0]*A[1]-d[:, 1]*A[0]; f = K*u/Lu; l = Lu/K; U = np.where(u > 0, l*np.sin(f)-w*np.sin(f), u); W = np.where(u > 0, l*(1-np.cos(f))+w*np.cos(f), w); return np.c_[P[:, 0], b[0]+U*A[0]+W*A[1], b[1]+U*A[1]-W*A[0]]
+uu = np.array([-5., -3, -1.5, 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 21.5, 22.8, 23.7, 24.2, 24.4]); XX = np.array([1.6, 2.8, 4.2, 5.5, 6.9, 7.5, 8.0, 8.15, 8.25, 8.35, 8.2, 7.95, 7.45, 6.55, 5.4, 3.95, 2.5, 1.3, .05])
+from scipy.interpolate import PchipInterpolator as Pch
+fX = Pch(uu, XX); fc = Pch([-5, 0, 4, 8, 14, 20, 24.4], [.4, .1, -.05, -.6, -1.25, -1.8, -2.6]); fb = Pch([-5, 0, 4, 8, 14, 18, 24.4], [.2, 1.2, 2.2, 2.9, 2.6, 2.2, 1.5]); fg = Pch([-5, 0, 4, 9, 18, 24.4], [2.8, 2.4, 1.9, 1.55, 1.35, 1.0])
+nu_, na_ = 34, 22; us = -5+29.4*(1-(1-np.linspace(0, 1, nu_+1))**1.35); al = np.cos(np.linspace(np.pi, 0, na_+1)); P_, T_ = [], []          # zagęszczone przy brzegach
+for strona in (-1, 1):
+    b0 = len(P_)
+    for u in us:
+        for a in al: x_ = a*float(fX(u)); h_ = .5*float(fg(u))*max(1-abs(a)**2.6, 0)**.5*min(1, ((24.4-u)/1.6+.02))**.5; P_.append((x_, float(fc(u))+float(fb(u))*(x_/8.)**2+strona*h_, u))
+    for i in range(nu_):
+        for k in range(na_): a, b, c, d = b0+i*(na_+1)+k, b0+i*(na_+1)+k+1, b0+(i+1)*(na_+1)+k, b0+(i+1)*(na_+1)+k+1; T_ += [(a, c, b), (b, c, d)] if strona > 0 else [(a, b, c), (b, d, c)]
+P_ = np.array(P_); A_ = np.array([.262, .965]); V = np.c_[P_[:, 0]+M, -113.6+P_[:, 2]*A_[0]+P_[:, 1]*A_[1], 1416.+P_[:, 2]*A_[1]-P_[:, 1]*A_[0]]; V = nagl_zegnij(V, .5); from trimesh import Trimesh
+_, j1, j2 = np.unique(np.round(V, 3), axis=0, return_index=True, return_inverse=True); V = V[j1]; T = j2.ravel()[np.array(T_)]; T = T[(T[:, 0] != T[:, 1]) & (T[:, 1] != T[:, 2]) & (T[:, 0] != T[:, 2])]
 if objetosc(V, T) < 0: T = T[:, ::-1]
-from trimesh import Trimesh, remesh; V, T = remesh.subdivide(V, T); V, T = remesh.subdivide(V, T); V = wygladz(V, T, 1.2) if 1 else V; tm = Trimesh(V, T, process=False); V, T = fs.simplify(np.asarray(tm.vertices, 'f4'), np.asarray(tm.faces, 'i4'), target_count=1500); tm = Trimesh(V, T, process=False); O['naglosnia'] = pakuj(np.asarray(tm.vertices), np.asarray(tm.faces), np.asarray(tm.vertex_normals), k=np.c_[np.ones(len(tm.vertices)), np.ones(len(tm.vertices))])
+tm = Trimesh(V, T, process=False); nn_ = np.asarray(tm.vertex_normals); O['naglosnia'] = pakuj(np.asarray(V), np.asarray(T), nn_, k=np.c_[np.ones(len(V)), np.ones(len(V))]); print('nagłośnia', len(V), 'wierzchołków', len(T), 'trójkątów', V.min(0).round(1), V.max(0).round(1))
 O['m'] = M; O['oko'] = OKO; O['krypty'] = np.round(N['krypty'], 2).tolist(); O['mig'] = np.round(N['mig'], 3).tolist()
 O['guzki'] = np.round(N['PJ'], 2).tolist()
 json.dump(O, open(T3+'/cache/su_siatka.json', 'w'), separators=(',', ':')); LZ = np.clip(LZ*16, -127, 127).round().astype('i1'); LZ.tofile(T3+'/cache/su_pole.raw'); json.dump(dict(x0=[float(a) for a in x0], h=H, k=list(LZ.shape), oko=N['oko'].tolist(), oslepy=N['oslepy'].tolist(), bg=N['bg'].tolist()), open(T3+'/cache/su_pole.json', 'w')); tik('koniec', os.path.getsize(T3+'/cache/su_siatka.json')//1024, 'KB')

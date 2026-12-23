@@ -1,36 +1,61 @@
 [
  {
-  "id": "k-d-zastawka",
+  "id": "k-d-tab-cienkie",
   "zr": "J",
-  "kraina": "katnica",
+  "kraina": "krete",
   "miejsce": {
-   "typ": "zwieracz",
-   "opis": "ujście jelita krętego do kątnicy",
-   "tor": "p-jelito-slepe",
-   "s": 0.98
+   "typ": "sciana",
+   "opis": "koniec jelita krętego, przed zastawką",
+   "tor": "p-jelito-krete",
+   "s": 0.92
   },
-  "t": "Próg jelita grubego: zastawka krętniczo-kątnicza",
-  "la": "valvula ileocaecalis, intestinum crassum",
-  "en": "Ileocaecal valve and large intestine",
-  "kr": "Zastawka krętniczo-kątnicza wpuszcza porcje treści z jelita krętego i hamuje ich cofanie. Za nią jelito grube: średnica 6–7 cm, długość poniżej jednej trzeciej cienkiego, praca nad wodą, elektrolitami i formowaniem kału.",
-  "wi": "Koniec jelita krętego wsuwa się do kątnicy jak krótki ryjek. Zgrubiała okrężna warstwa mięśni działa tu jak zwieracz: zwykle jest napięta, a puszcza, gdy z góry nadchodzi fala perystaltyczna albo żołądek właśnie przyjął posiłek (odruch żołądkowo-krętniczy). Rozdęcie kątnicy przeciwnie, domyka wejście. Skrawek przez wargę zastawki to ulubiona zagadka: po stronie krętniczej sterczą kosmki, po kątniczej leży płaska śluzówka z samymi kryptami, a w rdzeniu biegną miocyty.\n\nPo co ta śluza? W jelicie grubym żyje nieporównanie więcej bakterii niż w cienkim. Gdyby swobodnie wracały, rozkładałyby w jelicie krętym sole żółciowe i podbierały witaminę B12 (zespół rozrostu bakteryjnego).\n\nZa progiem czekają trzy części. Pierwsza to krótka kątnica, od której odchodzi wyrostek. Druga to okrężnica w czterech odcinkach: wstępującym, poprzecznym, zstępującym i esowatym. Trzecia to odbytnica, magazyn przed wypróżnieniem. Rura jest tu szersza, ale dużo krótsza niż w jelicie cienkim. Własne enzymy nie mają już wiele do roboty: ściana odbiera wodę i elektrolity, smaruje się śluzem, a bakterie fermentują błonnik do krótkołańcuchowych kwasów tłuszczowych. Na dobę wpływa tu około 1,5 litra płynnej treści, a ze stolcem ucieka zaledwie jakieś 100–200 ml wody.",
+  "t": "Dwunastnica, czcze czy kręte? Klucz do preparatu",
+  "la": "duodenum, jejunum, ileum",
+  "en": "Identifying segments of small intestine",
+  "kr": "Trzy odcinki jelita cienkiego mają podobny plan. Rozróżnia je to, co dochodzi ekstra: gruczoły Brunnera w dwunastnicy, najlepiej wykształcone fałdy w jelicie czczym, kępki Peyera w krętym.",
+  "wi": "## Wspólny plan\nKażdy odcinek ma fałdy, kosmki, krypty i dwie warstwy błony mięśniowej, a z wierzchu przeważnie surowiczą. W podśluzówce biegną większe naczynia krwionośne i chłonne, w tym liczne naczynia drenujące. Sama mięśniówka niczego nie rozstrzyga: patrz na śluzówkę i podśluzówkę.\n\n## Dwunastnica\nW części bliższej podśluzówkę wypełniają płaciki gruczołów dwunastniczych. Ich obecność właściwie zamyka sprawę.\n\n## Czcze i kręte\nW jelicie czczym fałdy okrężne są najokazalsze, a nie ma tu osobnego gruczołu rozpoznawczego. W jelicie krętym w blaszce właściwej i podśluzówce widać duże skupiska grudek chłonnych, kępki Peyera, przykryte komórkami M.\n\n## Od czego zacząć\nNajpierw szukaj gruczołów w podśluzówce: jeśli są, masz dwunastnicę. Potem szukaj dużych skupisk grudek: to kręte. Gdy nie ma ani jednego, ani drugiego, a fałdy są okazałe, najpewniej oglądasz jelito czcze.\n\n## Szczegóły na kolokwium\nGruczoły Brunnera należą do dwunastnicy, kępki Peyera do krętego. Jelito czcze wyróżnia fałd, nie gruczoł. Kępki Peyera mogą, ale nie muszą być widoczne na danym skrawku jelita krętego: tabela w podręczniku mówi o ich możliwej obecności. Mięśniówka nie różnicuje odcinków. Kosmki i krypty są we wszystkich trzech częściach, więc same nie pomagają.",
   "punkty": [
-   "zastawka: okrężne mięśnie końca jelita krętego",
-   "chroni jelito cienkie przed bakteriami z okrężnicy",
-   "kątnica, okrężnica (4 odcinki), odbytnica",
-   "6–7 cm średnicy, poniżej 1/3 długości cienkiego",
-   "woda, elektrolity, śluz, fermentacja, kał"
+   "Dwunastnica: gruczoły Brunnera",
+   "Czcze: najlepiej wykształcone fałdy",
+   "Kręte: kępki Peyera i komórki M",
+   "Mięśniówka nie rozróżnia odcinków"
   ],
-  "str": "342, 344",
+  "tab": [
+   [
+    "Cecha",
+    "Dwunastnica",
+    "Czcze",
+    "Kręte"
+   ],
+   [
+    "Wyróżnik",
+    "gruczoły Brunnera",
+    "najlepsze fałdy",
+    "kępki Peyera"
+   ],
+   [
+    "Warstwa",
+    "głównie podśluzowa",
+    "śluzowa i podśluzowa",
+    "blaszka właściwa i podśluzowa"
+   ],
+   [
+    "Mięśniówka",
+    "nie różnicuje",
+    "nie różnicuje",
+    "nie różnicuje"
+   ]
+  ],
+  "str": "335, 340, 342, 347",
   "polacz": [
-   "k-d-sluzowka",
-   "k-boch-d-zastawka",
-   "k-boch-d-katnica"
+   "k-jc-brunner",
+   "k-jc-faldy",
+   "k-jc-malt"
   ],
-  "swiat": "Miękki stożek z okrągłym otworem na szczycie wpukla się do wnętrza kątnicy; co kilka sekund otwór się rozszerza i wypuszcza porcję treści; przejść można tylko w tej chwili. Za plecami ostatnie kosmki, przed maskotką robi się szeroko i wysoko, a na mapie przewodu zapala się łuk jelita grubego.",
+  "swiat": "Prawdziwa ściana końca jelita krętego: kosmki, a między nimi jaśniejsze pagórki kępek Peyera, tuż przed zastawką. Tabela tylko w karcie.",
   "zast": [
-   "k-d-zastawka",
-   "k-d-grube"
+   "k-d-tab-cienkie",
+   "k-jc-podsluzowa"
   ]
  },
  {
@@ -43,16 +68,16 @@
    "tor": "p-jelito-slepe",
    "s": 0.65
   },
-  "t": "Śluzówka bez kosmków: cienkie kontra grube",
+  "t": "Jelito grube bez kosmków: czym różni się od cienkiego",
   "la": "tunica mucosa intestini crassi",
   "en": "Mucosa of large intestine",
-  "kr": "Powierzchnia jelita grubego jest płaska, bez kosmków, podziurawiona ujściami równoległych krypt. Okrywa ją nabłonek jednowarstwowy walcowaty pełen komórek kubkowych, a komórek Panetha w prawidłowej dalszej okrężnicy nie ma.",
-  "wi": "W jelicie cienkim powierzchnię powiększają trzy piętra: fałdy okrężne, kosmki i mikrokosmki. Tutaj dwa pierwsze znikają. Zostają płytkie zmarszczki, a duże fałdy wracają dopiero w odbytnicy. Cukry, aminokwasy i tłuszcze wchłonięto wyżej, więc do odzyskania wody i jonów wystarcza płaska posadzka z gęstymi, długimi kryptami. Nabłonek powierzchniowy tworzą kolonocyty i komórki kubkowe, pod nim leży blaszka właściwa z grudkami, a na granicy z podśluzową cienka blaszka mięśniowa.\n\nNa skrawku prostopadłym do ściany cewki stoją jak probówki w statywie. Widziane z góry ich ujścia tworzą regularną siatkę okrągłych otworów. Cała śluzówka jest mniej więcej tak gruba, jak długie są krypty: to ułamek milimetra.\n\nUwaga na pułapkę: skośnie przecięte krypty i pasma tkanki łącznej potrafią udawać kosmki. Kosmek to wypustka z rdzeniem z blaszki właściwej, okryta nabłonkiem od zewnątrz. Krypta to odwrotność: pusta cewka wciśnięta w tkankę. Komórki Panetha w lewej części okrężnicy zwykle zdradzają przewlekłe zapalenie (metaplazja, czyli pojawienie się komórek obcych dla danego miejsca).\n\nDwie choroby rozpoznawane właśnie na tej gładkiej powierzchni: po antybiotykach Clostridioides difficile daje żółtawe tarczki (błony rzekome z włóknika, śluzu i neutrofili), a w kolagenowym zapaleniu pod nabłonkiem powierzchniowym grubieje pas kolagenu i chory ma przewlekłą wodnistą biegunkę.",
+  "kr": "Śluzówka jelita grubego nie ma kosmków, a większe fałdy pojawiają się dopiero w odbytnicy. Prawie całą jej grubość zajmują gęsto ustawione, krótkie, proste gruczoły cewkowe.",
+  "wi": "## Płaski krajobraz\nZa jelitem krętym znika las kosmków. W kątnicy i okrężnicy wyściółka ma co najwyżej płytkie fałdy, a wyraźnych, dużych fałdów nie ma aż do odbytnicy, która jest tu wyjątkiem.\n\n## Gruczoły\nNa całej długości błonę śluzową wypełniają gruczoły jelitowe: proste cewki, których są miliony. Schodzą w głąb aż po blaszkę mięśniową śluzówki, więc na przekroju wyściółka wygląda jak rząd stojących obok siebie rurek.\n\n## Dla porównania\nW jelicie cienkim oprócz gruczołów są jeszcze kosmki i stałe fałdy. W grubym z tych trzech poziomów zostały gruczoły, których ujścia widać jako drobne otwory na równej powierzchni.\n\n## Wymiary względne\nJelito grube jest wyraźnie krótsze od cienkiego: ma mniej niż jedną trzecią jego długości. Jest za to szersze.\n\n## Szczegóły na kolokwium\nBrak kosmków to cecha całego jelita grubego. Brak większych fałdów ma wyjątek: odbytnicę. Długość to mniej niż jedna trzecia jelita cienkiego, a nie połowa. Gruczoły są krótkie, proste i cewkowe, nie rozgałęzione. Wypełniają śluzówkę na całym przebiegu, nie tylko w kątnicy. Płytkie fałdy to nie to samo co fałdy okrężne jelita cienkiego. Kosmków nie ma też w odbytnicy, mimo że ma ona większe fałdy.",
   "punkty": [
-   "brak kosmków i stałych fałdów (wyjątek: odbytnica)",
-   "nabłonek jednowarstwowy walcowaty",
-   "proste krypty, ujścia jak siatka otworów",
-   "Panetha w lewej okrężnicy = sygnał zapalenia"
+   "Brak kosmków na całej długości",
+   "Większe fałdy: wyłącznie odbytnica",
+   "Gruczoły: krótkie, proste, cewkowe, miliony",
+   "Długość: mniej niż 1/3 jelita cienkiego"
   ],
   "tab": [
    [
@@ -63,33 +88,29 @@
    [
     "Kosmki",
     "są",
-    "brak"
+    "nie ma"
    ],
    [
-    "Fałdy",
-    "okrężne, stałe",
-    "płytkie; duże w odbytnicy"
+    "Duże fałdy",
+    "okrężne",
+    "tylko w odbytnicy"
    ],
    [
-    "Komórki kubkowe",
-    "przybywa ku końcowi",
-    "bardzo liczne"
+    "Gruczoły",
+    "krypty między kosmkami",
+    "gęste proste cewki"
    ],
    [
-    "Komórki Panetha",
-    "na dnie krypt",
-    "w dalszej części brak"
-   ],
-   [
-    "Krypty",
-    "krótkie, między kosmkami",
-    "długie, gęste, równoległe"
+    "Długość",
+    "dłuższe",
+    "mniej niż 1/3 cienkiego"
    ]
   ],
-  "str": "342, 344–345",
+  "str": "342, 344–345, 349",
   "polacz": [
    "k-d-gruczoly",
-   "k-d-warstwy"
+   "k-d-tasmy",
+   "k-d-odbytnica"
   ],
   "swiat": "Równa, wilgotna posadzka z regularną siatką okrągłych ujść i tylko łagodnymi, płytkimi zmarszczkami; żadnych kosmków, wyraźny kontrast z jelitem cienkim.",
   "zast": [
@@ -97,38 +118,98 @@
   ]
  },
  {
+  "id": "k-d-malt",
+  "zr": "J",
+  "kraina": "sciana-wyrostka",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "blaszka właściwa między gruczołami",
+   "tor": "p-okreznica-poprzeczna",
+   "s": 0.6
+  },
+  "t": "Skąd tyle limfocytów w jelicie grubym",
+  "la": "lamina propria mucosae, MALT",
+  "en": "Lymphoid tissue of large intestine",
+  "kr": "Blaszka właściwa jelita grubego jest pełna komórek limfatycznych i grudek, które często sięgają podśluzówki. Tę obfitość tkanki MALT (limfatycznej) tłumaczy wielka liczba bakterii żyjących w świetle.",
+  "wi": "## Straż pod nabłonkiem\nMiędzy gruczołami leży blaszka właściwa gęsto zasiedlona przez wolne limfocyty. Pojedyncze limfocyty wchodzą też do samego nabłonka i na przekroju widać je między wysokimi komórkami gruczołu.\n\n## Grudki\nOprócz rozproszonych komórek są tu grudki chłonne. Wiele z nich nie mieści się w śluzówce i sięga aż do błony podśluzowej. Dlatego na skrawku okrężnicy okrągłe skupiska limfocytów można zobaczyć po obu stronach blaszki mięśniowej śluzówki.\n\n## Powód\nPodręcznik wiąże to bogactwo z liczną populacją bakterii, które żyją w świetle jelita grubego. Po jednej stronie nabłonka są więc mikroby, a po drugiej rozbudowana tkanka MALT (limfatyczna, związana z błonami śluzowymi).\n\n## Na preparacie\nPoprzecznie przecięte gruczoły wyglądają jak pierścienie komórek wokół światła. Przestrzenie między pierścieniami zajmuje właśnie ta blaszka, usiana drobnymi jądrami limfocytów.\n\n## Szczegóły na kolokwium\nLimfocyty występują zarówno w blaszce właściwej, jak i w nabłonku. Grudki często, choć nie zawsze, schodzą do podśluzówki. Obfitość tkanki limfatycznej ma związek z bakteriami w świetle, a nie z obecnością kosmków, których tu w ogóle nie ma. MALT to skrót od tkanki limfatycznej błon śluzowych.",
+  "punkty": [
+   "Blaszka właściwa: wolne limfocyty i grudki",
+   "Grudki: często do podśluzówki",
+   "Limfocyty także w nabłonku",
+   "Powód: liczne bakterie w świetle"
+  ],
+  "str": "343, 346",
+  "polacz": [
+   "k-d-wyrostek",
+   "k-ogol-malt",
+   "k-jc-malt"
+  ],
+  "swiat": "Za ścianą gruczołów kłębią się małe, okrągłe limfocyty; wielkie kuliste grudki wystają aż w podśluzową i miękko świecą; przez nabłonek przeciskają się pojedyncze limfocyty; po drugiej stronie, w treści, chmary drobnych bakterii.",
+  "zast": [
+   "k-d-malt"
+  ],
+  "kraina_dawna": "okreznica",
+  "gdzie_nowe": "blaszka właściwa, za pęczkiem włókien"
+ },
+ {
   "id": "k-d-wyrostek",
   "zr": "J",
-  "kraina": "wyrostek",
+  "kraina": "sciana-wyrostka",
   "miejsce": {
    "typ": "wejscie",
    "opis": "ujście wyrostka w kątnicy i jego ślepy korytarz",
    "tor": "p-wyrostek-robaczkowy",
    "s": 0.05
   },
-  "t": "Wyrostek robaczkowy: MALT, zapalenie i rakowiak",
-  "la": "appendix vermiformis, tumor carcinoides",
-  "en": "Appendix and carcinoid tumour",
-  "kr": "Ściana wyrostka kipi od grudek chłonnych (MALT), a wchłania niewiele. W nabłonku siedzą też komórki EC z serotoniną: wyrasta z nich rakowiak, niespodzianka wykrywana czasem w usuniętym wyrostku.",
-  "wi": "Ten cienki, ślepy wypustek kątnicy to pod mikroskopem miniatura okrężnicy z trzema różnicami. Krypty są krótkie i nieliczne. Grudki chłonne otaczają światło niemal pierścieniem, przerywają blaszkę mięśniową i wchodzą do podśluzowej. Warstwa podłużna mięśni jest pełna, bo trzy taśmy kątnicy schodzą się u nasady i rozlewają dookoła.\n\nGdy ujście zatka kamień kałowy albo obrzęknięte grudki, ciśnienie rośnie, ściana się niedokrwi i wnikają w nią bakterie. Ostre zapalenie potwierdzają neutrofile w błonie mięśniowej; zwlekanie grozi pęknięciem i zapaleniem otrzewnej. Ból zaczyna się zwykle koło pępka (włókna trzewne), a po kilku godzinach przenosi się do prawego dołu biodrowego, gdy zapalenie dosięgnie otrzewnej ściennej. Tętnica wyrostka jest końcowa, stąd łatwa martwica.\n\nPrzypadek: 52-latek po wycięciu wyrostka słyszy diagnozę „rakowiak”, czyli guz z komórek enteroendokrynowych EC. Tak jak kubkowe powstają one z komórek macierzystych i używają egzocytozy, lecz opróżniają ziarna od podstawy, do tkanki i krwi, a nie do światła. Wydzielają serotoninę i substancję P, które przyspieszają ruchy jelit, a długo utrzymujący się nadmiar obkurcza naczynia śluzówki i uszkadza tkanki. Serotoninę płynącą z jelita rozkłada wątroba, więc napady zaczerwienienia twarzy, biegunka i skurcz oskrzeli (zespół rakowiaka) zwykle oznaczają przerzuty do wątroby. Pomocne badanie to kwas 5-hydroksyindolooctowy (produkt rozpadu serotoniny) w moczu.",
+  "t": "Wyrostek, kępki Peyera, grudki okrężnicy: porównanie",
+  "la": "appendix vermiformis",
+  "en": "Appendix and intestinal lymphoid tissue",
+  "kr": "Wyrostek robaczkowy prawie nic nie wchłania, ale należy do ważnych części tkanki limfatycznej jelita. Zestaw go z kępkami Peyera jelita krętego i z grudkami okrężnicy: to trzy miejsca tej samej obrony.",
+  "wi": "## Wyrostek\nTo cienkie przedłużenie kątnicy. Jako powierzchnia wchłaniająca niemal się nie liczy, natomiast wnosi istotny udział do tkanki MALT.\n\n## Kępki Peyera\nW jelicie krętym duże skupiska grudek leżą w śluzówce i podśluzówce, a nad nimi siedzą komórki M, które dostarczają im drobnoustrojów. Ten punkt obrony mieści się w odcinku pełnym kosmków, czyli nastawionym na wchłanianie.\n\n## Okrężnica\nGrudki są tu rozsiane w blaszce właściwej i często sięgają podśluzówki. Ich liczność tłumaczy bogate życie bakteryjne światła. Sama okrężnica odbiera z treści wodę i elektrolity.\n\n## Po co to zestawiać\nWszystkie trzy to siedziby tkanki MALT w przewodzie pokarmowym. Różni je sąsiedztwo: kosmki i wchłanianie w jelicie krętym, płaska śluzówka z gruczołami w okrężnicy oraz cienki wyrostek, który pobieraniem treści prawie się nie zajmuje. W wyrostku, jak w całym jelicie grubym, nie szukaj kosmków.\n\n## Szczegóły na kolokwium\nKomórki M i kępki Peyera kojarz przede wszystkim z jelitem krętym. Wyrostek wchłania minimalnie, okrężnica wchłania wodę i elektrolity, jelito kręte składniki odżywcze. Wyrostek należy do jelita grubego, nie cienkiego. O kępkach Peyera mówi się przy jelicie krętym, a nie przy kątnicy ani okrężnicy.",
   "punkty": [
-   "grudki chłonne aż do podśluzowej",
-   "pełna warstwa podłużna, bez taśm",
-   "rakowiak z komórek EC: serotonina, substancja P",
-   "dokrewna wydziela od podstawy, kubkowa do światła",
-   "zapalenie: neutrofile w mięśniówce"
+   "Wyrostek: wchłanianie minimalne, ważny składnik MALT",
+   "Kępki Peyera: jelito kręte, pod komórkami M",
+   "Okrężnica: grudki często aż do podśluzówki"
   ],
-  "klin": "52-latek po appendektomii: rakowiak z komórek EC. Od kubkowych odróżnia je kierunek uwalniania wydzieliny.",
-  "str": "333–334, 343–344, 349",
+  "tab": [
+   [
+    "Cecha",
+    "Wyrostek",
+    "Kępki Peyera",
+    "Grudki okrężnicy"
+   ],
+   [
+    "Odcinek",
+    "jelito grube",
+    "jelito kręte",
+    "jelito grube"
+   ],
+   [
+    "Wchłanianie",
+    "minimalne",
+    "składniki odżywcze",
+    "woda i elektrolity"
+   ],
+   [
+    "Znak",
+    "przedłużenie kątnicy",
+    "komórki M nad grudkami",
+    "grudki do podśluzówki"
+   ]
+  ],
+  "str": "340, 342–344",
   "polacz": [
    "k-d-malt",
+   "k-jc-malt",
    "k-boch-d-wyrostek"
   ],
   "swiat": "Ciasny, ślepy tunel (maskotka maleje); w ścianach gęsto duże grudki chłonne jak świecące pagórki, krótkie gruczoły; w nabłonku kubkowa tryska śluzem w górę, a mała dokrewna sypie iskry w dół, ku naczyniom; na końcu zamknięta ściana i powrót tym samym ujściem.",
   "zast": [
    "k-d-wyrostek",
    "k-d-wyrostek-rakowiak"
-  ]
+  ],
+  "kraina_dawna": "wyrostek",
+  "gdzie_nowe": "jasny środek grudki"
  },
  {
   "id": "k-d-tasmy",
@@ -140,82 +221,49 @@
    "tor": "p-okreznica-wstepujaca",
    "s": 0.4
   },
-  "t": "Trzy taśmy i haustra okrężnicy",
+  "t": "Ściana okrężnicy: taśmy, haustra, przyczepki",
   "la": "taeniae coli, haustra coli",
   "en": "Taeniae and haustra of colon",
-  "kr": "Warstwa podłużna mięśni okrężnicy skupia się w trzy taśmy. One kształtują haustra, czyli kubełkowate wypuklenia ściany, a skurczami przesuwają kał ku odbytnicy. Warstwa okrężna pozostaje ciągła.",
-  "wi": "Błona mięśniowa to dwie warstwy miocytów gładkich. Wewnętrzna, okrężna, wygląda typowo. Zewnętrzna, podłużna, nie otacza jelita równą mufą jak w cienkim, lecz zbiera się w trzy pasma rozstawione mniej więcej co trzecią część obwodu; pomiędzy nimi prawie zanika. Taśmy należą więc do mięśniówki, nie do surowiczej ani śluzówki. Nazwy mówią, co się do której przyczepia: krezkowa, sieciowa oraz wolna, do której nic.\n\nHaustrum to po łacinie kubełek. Wypuklenia leżą szeregiem, rozdzielone wpuklonymi fałdami, i nie są sztywne: przewężenia powstają i znikają wraz ze skurczami włókien okrężnych. Treść jest dzięki temu mieszana i dociskana do ściany, która odbiera z niej wodę. Kilka razy na dobę przez długi odcinek przetacza się silny skurcz masowy, najchętniej po posiłku (odruch żołądkowo-okrężniczy). Przy zwykłym mieszaniu przesuwanie jest bardzo powolne, przejście przez okrężnicę trwa od kilkunastu do kilkudziesięciu godzin.\n\nPo drodze są dwa ostre zakręty: zgięcie prawe, za którym biegnie okrężnica poprzeczna, i lewe, gdzie zaczyna się zstępująca. Komendy wydaje splot Auerbacha, leżący między obiema warstwami mięśni. Rytm podstawowy nadają komórki Cajala, a nerwy przywspółczulne (błędny, dalej miedniczne) go przyspieszają.",
+  "kr": "W okrężnicy podłużne włókna błony mięśniowej zbierają się w trzy oddzielne taśmy, które kształtują haustra i pędzą kał ku odbytnicy. Z zewnątrz na ścianie wiszą tłuszczowe przyczepki.",
+  "wi": "## Inna mięśniówka\nSą tu dwie warstwy, okrężna i podłużna. Różnica w porównaniu z jelitem cienkim dotyczy zewnętrznej: włókna podłużne nie otaczają rury równym płaszczem, lecz biegną trzema osobnymi pasmami, rozmieszczonymi równomiernie. To taśmy okrężnicy.\n\n## Haustra i ruch\nTaśmy nadają ścianie kształt szeregu workowatych wypukleń, czyli haustrów. Same pasma, zbudowane z mięśni gładkich, wytwarzają falę perystaltyczną, która przesuwa kał do odbytnicy.\n\n## Od środka na zewnątrz\nPod śluzówką leży dobrze unaczyniona błona podśluzowa bez szczególnych cech rozpoznawczych. Na zewnątrz jelito okrywa w większości błona surowicza. Obejmuje ona części wewnątrzotrzewnowe i przechodzi ciągle w surowiczą krezki. Zwisają z niej drobne, uszypułowane (na szypułkach) grudki tłuszczu: przyczepki sieciowe.\n\n## Trzy znaki z zewnątrz\nPatrząc na okrężnicę, widzisz pasma biegnące wzdłuż, szereg wypukleń i tłuszczowe wisiorki. W jelicie cienkim warstwa podłużna nie jest rozbita na pasma, więc takiego rysunku tam nie ma.\n\n## Szczegóły na kolokwium\nTaśmy leżą w błonie mięśniowej, nie w surowiczej ani w blaszce właściwej. Są trzy i należą do warstwy zewnętrznej, podłużnej, nie okrężnej. Przyczepki sieciowe to tłuszcz na surowiczej. Haustra kształtują się dzięki taśmom. Podśluzówka nie ma tu cech rozpoznawczych, więc szukaj ich w mięśniówce.",
   "punkty": [
-   "trzy taśmy = warstwa podłużna",
-   "warstwa okrężna ciągła",
-   "haustra kształtują taśmy",
-   "zgięcie prawe i lewe",
-   "fala skurczów pcha kał do odbytnicy"
+   "Trzy taśmy: podłużna warstwa mięśni",
+   "Haustra: workowate wypuklenia ściany",
+   "Taśmy dają falę ku odbytnicy",
+   "Przyczepki: tłuszcz na surowiczej"
   ],
-  "str": "342–345, 349",
+  "tab": [
+   [
+    "Warstwa",
+    "Cecha w okrężnicy"
+   ],
+   [
+    "Śluzowa",
+    "gruczoły, bez kosmków"
+   ],
+   [
+    "Podśluzowa",
+    "dobrze unaczyniona"
+   ],
+   [
+    "Mięśniowa",
+    "okrężna i trzy taśmy"
+   ],
+   [
+    "Surowicza",
+    "przyczepki sieciowe"
+   ]
+  ],
+  "str": "343–345, 347, 349",
   "polacz": [
-   "k-d-warstwy",
    "k-d-uchylki",
+   "k-d-sluzowka",
    "k-boch-d-wstepujaca"
   ],
   "swiat": "Trzy podłużne wały pod śluzówką, równo co 120 stopni, a między progami rząd zaokrąglonych komór, które powoli się kurczą i nadymają; po wale przechodzi skurcz i niesie grudki oraz maskotkę naprzód, falę można złapać.",
   "zast": [
    "k-d-tasmy",
-   "k-d-haustry"
-  ]
- },
- {
-  "id": "k-d-warstwy",
-  "zr": "J",
-  "kraina": "okreznica",
-  "miejsce": {
-   "typ": "warstwa",
-   "opis": "wejście w głąb ściany okrężnicy",
-   "tor": "p-okreznica-wstepujaca",
-   "s": 0.65
-  },
-  "t": "Od krypt po przyczepki: warstwy ściany okrężnicy",
-  "la": "tunicae coli, appendices epiploicae",
-  "en": "Layers of colonic wall and omental appendices",
-  "kr": "Cztery piętra: śluzowa z kryptami, podśluzowa z naczyniami i splotem Meissnera, mięśniowa z taśmami i splotem Auerbacha, wreszcie surowicza, z której zwisają przyczepki sieciowe, czyli woreczki tłuszczu.",
-  "wi": "Idąc od światła mijasz nabłonek jednowarstwowy walcowaty, blaszkę właściwą z gruczołami i grudkami oraz cienką blaszkę mięśniową. Niżej leży podśluzowa z luźnej tkanki łącznej, suto ukrwiona: tętniczki, żyłki i nerwy. Nie ma w niej gruczołów, jakie znajdziesz w przełyku czy dwunastnicy. To tutaj leży splot Meissnera, zawiadujący wydzielaniem i ruchami śluzówki.\n\nMięśniówka to pełny pierścień włókien okrężnych i trzy pasma podłużne. Na przekroju poprzecznym przez okrężnicę taśma widnieje jako wyraźne zgrubienie zewnętrznej warstwy, przecięte w poprzek. Między nimi ukrywa się splot Auerbacha. Rozpoznanie jelita grubego jest więc proste: gruczoły z kubkowymi i wchłaniającymi, zero kosmków i trzy taśmy.\n\nOdcinki wewnątrzotrzewnowe okrywa surowicza, czyli tkanka łączna z mezotelium (jednowarstwowym nabłonkiem płaskim). Przechodzi ona płynnie w krezkę, którą mają poprzecznica i esica. Okrężnica wstępująca i zstępująca przyrastają do tylnej ściany brzucha i z tyłu mają przydankę, podobnie odbytnica. Na surowiczej wiszą uszypułowane płatki tłuszczu; skręcony płatek daje ostry ból udający zapalenie wyrostka lub uchyłków. Krew niosą tętnice krezkowe górna i dolna, gałęzie aorty brzusznej. Granica ukrwienia przypada około dwóch trzecich poprzecznicy: bliżej kątnicy dochodzi tętnica górna, dalej dolna, więc okolica zgięcia lewego łatwo się niedokrwi.",
-  "punkty": [
-   "śluzowa, podśluzowa, mięśniowa, surowicza",
-   "Meissner w podśluzowej, Auerbach w mięśniówce",
-   "przyczepki sieciowe zdradzają jelito grube",
-   "krezka: poprzecznica i esica",
-   "przydanka przy odbytnicy"
-  ],
-  "tab": [
-   [
-    "Warstwa",
-    "Co widać w okrężnicy"
-   ],
-   [
-    "Śluzowa",
-    "krypty, komórki kubkowe i absorpcyjne, grudki"
-   ],
-   [
-    "Podśluzowa",
-    "naczynia i nerwy, bez cech szczególnych"
-   ],
-   [
-    "Mięśniowa",
-    "okrężna ciągła i trzy taśmy"
-   ],
-   [
-    "Zewnętrzna",
-    "głównie surowicza z tłuszczowymi płatkami"
-   ]
-  ],
-  "str": "343–347",
-  "polacz": [
-   "k-d-tasmy",
-   "k-d-malt",
-   "k-d-sluzowka"
-  ],
-  "swiat": "Zamknięty tunel w głąb ściany: sito gruczołów w różowej blaszce właściwej, jasna podśluzowa z czerwonymi tętniczkami, niebieskimi żyłami i żółtymi nitkami nerwów, obręcze mięśni i grube taśmy, na końcu lśniąca surowicza; przez wąską szypułkę można wskoczyć do przyczepki z żółtych kulek tłuszczu.",
-  "zast": [
+   "k-d-haustry",
    "k-d-warstwy",
    "k-d-tab-grube",
    "k-d-surowicza"
@@ -224,105 +272,155 @@
  {
   "id": "k-d-gruczoly",
   "zr": "J",
-  "kraina": "okreznica",
+  "kraina": "miedzy-kolonocytami",
   "miejsce": {
    "typ": "wejscie",
    "opis": "ujście jednego z gruczołów w okrężnicy poprzecznej",
    "tor": "p-okreznica-poprzeczna",
    "s": 0.2
   },
-  "t": "Krypta okrężnicy: śluz, hormony i komórki macierzyste",
+  "t": "Gruczoł jelita grubego: kto w nim mieszka",
   "la": "glandulae intestinales, exocrinocyti caliciformes",
   "en": "Colonic crypt: goblet, endocrine and stem cells",
-  "kr": "W prostej cewce krypty stoją komórki absorpcyjne i kubkowe oraz nieliczne dokrewne. W dolnej jednej trzeciej dzielą się komórki macierzyste. Śluz barwi się metodą PAS, a kubkowych przybywa ku odbytnicy.",
-  "wi": "Miliony krótkich cewek wypełniają śluzówkę aż do jej mięśniowej blaszki. W przekroju poprzecznym to okrągłe rozety: wąskie światło, jedna warstwa wysokich komórek z jądrami przy podstawie i obwódka blaszki właściwej z wolnymi limfocytami. Część cewek nóż trafia wzdłuż.\n\nKomórka kubkowa gromadzi pod szczytem ziarna mucyny (głównie MUC2), a jądro spycha w wąską nóżkę. W HE wygląda jak jasny, pusty kielich, bo śluz wypłukuje się przy obróbce; PAS barwi go na purpurowo, w komórce i w świetle. Egzocytozę nasilają drażnienie i acetylocholina. Śluz chroni przed bakteriami i pozwala sunąć coraz twardszej masie. Wydzielona mucyna puchnie, wiążąc wodę, i tworzy dwie warstwy: zbitą przy nabłonku, prawie bez bakterii, i luźną od strony światła.\n\nWśród dokrewnych są komórki L: ich GLP-1 wzmaga wydzielanie insuliny, a peptyd YY zwiększa wchłanianie wody i jonów oraz hamuje produkcję kwasu w żołądku.\n\nPotomstwo komórek macierzystych wędruje ku powierzchni, dojrzewa i po kilku dniach się złuszcza. Podziały napędza sygnał Wnt, którego rozregulowanie otwiera drogę nowotworom.",
+  "kr": "Gruczoły okrężnicy i jej powierzchnię wyścielają komórki absorpcyjne, kubkowe i nieliczne enteroendokrynowe. Kubków przybywa w stronę odbytnicy, a komórki macierzyste siedzą w dolnej trzeciej części każdej cewki.",
+  "wi": "## Obsada\nGruczoły są proste, krótkie i cewkowe, a ich ujścia otwierają się wprost na płaską, pozbawioną kosmków powierzchnię. Ściany cewki i tę powierzchnię pokrywa ten sam zestaw komórek: kolonocyty, komórki kubkowe i niewielka domieszka enteroendokrynowych. W samym gruczole na pierwszy plan wychodzą dwa typy: kubkowe oraz walcowate, nastawione na pobieranie wody.\n\n## Układ na przekroju\nJednowarstwowy nabłonek walcowaty otacza wieńcem światło cewki, a z zewnątrz obejmuje ją blaszka właściwa.\n\n## Śluz\nKomórki kubkowe produkują śluz, który powleka i zwilża powierzchnię śliską warstwą. Ich udział rośnie w miarę posuwania się wzdłuż okrężnicy, a dużo jest ich także w odbytnicy.\n\n## Nisza odnowy\nKomórki macierzyste nabłonka zajmują dolną jedną trzecią długości każdego gruczołu.\n\n## Szczegóły na kolokwium\nMacierzyste są w dolnej jednej trzeciej, nie w całej cewce ani przy ujściu. Komórek enteroendokrynowych jest mało. Wśród komórek okrężnicy nie wymienia się komórek Panetha, które tak wyróżniają krypty jelita cienkiego. Kubkowych przybywa ku końcowi przewodu, nie ubywa. Gruczoł jelitowy to nie to samo co kosmek: gruczoł wnika w głąb śluzówki, a kosmek wystaje do światła i w jelicie grubym w ogóle go nie ma. Dwa główne typy komórek to kubkowe i absorpcyjne.",
   "punkty": [
-   "proste krypty do blaszki mięśniowej",
-   "kubkowe, absorpcyjne, nieliczne dokrewne",
-   "kubkowe: MUC2, PAS+, więcej dystalnie",
-   "komórki macierzyste w dolnej 1/3",
-   "komórki L: GLP-1 i peptyd YY"
+   "Komórki: absorpcyjne, kubkowe, nieliczne dokrewne",
+   "Kubkowych przybywa ku odbytnicy",
+   "Macierzyste: dolna 1/3 gruczołu",
+   "Panetha nie są tu wymieniane"
   ],
-  "str": "334, 342–343, 346, 349",
+  "tab": [
+   [
+    "Cecha",
+    "Krypta cienkiego",
+    "Gruczoł grubego"
+   ],
+   [
+    "Komórki macierzyste",
+    "powyżej komórek Panetha",
+    "dolna 1/3"
+   ],
+   [
+    "Komórki Panetha",
+    "na dnie",
+    "niewymienione"
+   ],
+   [
+    "Otoczenie",
+    "między kosmkami",
+    "bez kosmków"
+   ]
+  ],
+  "str": "342–343, 346",
   "polacz": [
    "k-d-kolonocyt",
-   "k-jc-macierzyste"
+   "k-jc-macierzyste",
+   "k-d-sluzowka"
   ],
   "swiat": "Wąska, prosta studnia: na przemian jasne kielichy kubkowe, które pękają kłębami śluzu, i smuklejsze komórki wchłaniające, rzadko drobna komórka z ziarnami u podstawy; w dole kilka komórek z jaśniejącą obwódką dzieli się na dwie, a pod nimi cienki pas mięśniowy, koniec cewki.",
   "zast": [
    "k-d-gruczoly",
    "k-d-kubkowe",
    "k-d-macierzyste"
-  ]
+  ],
+  "kraina_dawna": "okreznica",
+  "gdzie_nowe": "pod brzuchem komórki kubkowej"
  },
  {
   "id": "k-d-kolonocyt",
   "zr": "J",
-  "kraina": "okreznica",
+  "kraina": "miedzy-kolonocytami",
   "miejsce": {
    "typ": "komorka",
    "opis": "komórki wchłaniające w ścianie gruczołu",
    "tor": "p-okreznica-poprzeczna",
    "s": 0.3
   },
-  "t": "Kolonocyt: pompa sodu i powstawanie kału",
+  "t": "Sód pierwszy, woda za nim",
   "la": "colonocytus, faeces",
   "en": "Colonocyte and formation of faeces",
-  "kr": "Na⁺/K⁺-ATPaza w błonie boczno-podstawnej kolonocytu wyrzuca sód do szczelin, a woda podąża za nim biernie. Dlatego przestrzenie międzykomórkowe są rozdęte, a awaria tego układu kończy się biegunką.",
-  "wi": "Kolonocyt to komórka walcowata z krótkimi, nierównymi mikrokosmkami, znacznie skromniejszymi niż rąbek enterocytu. W mikroskopie elektronowym uwagę przyciągają boki: szerokie szczeliny, w których zazębiają się palczaste fałdy błon sąsiadów.\n\nKolejność zdarzeń: sód wchodzi ze światła przez kanały ENaC (w dalszej okrężnicy nasilane przez aldosteron) i wymienniki Na⁺/H⁺. Pompa zużywa ATP, by przerzucić go do szczelin. Płyn w nich gęstnieje osmotycznie i ściąga wodę, która odpływa do naczyń blaszki właściwej. Chlor przechodzi za sodem, częściowo w wymianie na wodorowęglany. Woda płynie przez akwaporyny i szpary przy połączeniach zamykających. Przy okazji nabłonek wydziela do światła potas, dlatego w długiej biegunce spada jego poziom we krwi.\n\nPaliwem tych komórek jest głównie maślan, który bakterie robią z błonnika. Ten krótkołańcuchowy kwas tłuszczowy spalają w mitochondriach; gdy go brakuje, np. w wyłączonej z pasażu pętli, śluzówka ulega zapaleniu.\n\nPłynna treść z jelita krętego stopniowo staje się kałem. Gdy okrężnica nie odbiera wody, bo zapalenie zniszczyło nabłonek, toksyny włączyły wydzielanie albo pasaż był za szybki, pojawia się biegunka z utratą wody, sodu i potasu. Gdy masa zalega zbyt długo, woda znika prawie cała i twardy stolec trudno wydalić. Zdrowa okrężnica ma zapas: potrafi wchłonąć kilka litrów na dobę, zanim płyn zacznie przeciekać.",
+  "kr": "Kolonocyt aktywnie pompuje sód przez swoją powierzchnię boczno-podstawną, a woda podąża za nim biernie. Ślady tego ruchu to poszerzone szczeliny między komórkami z zazębionymi wypustkami.",
+  "wi": "## Miejsce pracy\nKolonocyty to walcowate komórki absorpcyjne gruczołów i powierzchni jelita grubego. Ich zadaniem jest odciągać z treści wodę i elektrolity, z czego w końcu zostaje kał.\n\n## Kolejność\nNajpierw komórka aktywnie przerzuca sód przez boki i podstawę. Dopiero za nim przemieszcza się woda, już bez nakładu energii, czyli biernie. Kiedy okrężnica nie odbiera wody z kału, stolec pozostaje płynny.\n\n## Co z tego zostaje\nWoda i elektrolity przechodzą przez nabłonek w głąb ściany, a to, co nie zostało wchłonięte, gęstnieje i jako kał wędruje do odbytnicy. Do tej pracy nie potrzeba kosmków: wystarczają gruczoły i płaska powierzchnia.\n\n## Ślady w mikroskopie\nPrzestrzenie między sąsiednimi komórkami są rozepchnięte, a wsunięte w siebie palczaste wypustki błon bocznych wyglądają jak splecione palce. Podręcznik czyta ten obraz jako znak intensywnego przenoszenia płynu. Na szczycie komórki mają krótkie, nieregularne mikrokosmki.\n\n## Szczegóły na kolokwium\nAktywny jest transport sodu, a wchłanianie samej wody jest bierne. Pompowanie dotyczy powierzchni boczno-podstawnej, nie szczytowej. Szerokie szczeliny boczne to oznaka pracy przy wodzie. Mikrokosmki są krótkie i nieregularne, nie tworzą równego rąbka. Sód idzie pierwszy, woda druga, nigdy na odwrót.",
   "punkty": [
-   "krótkie mikrokosmki, szerokie szczeliny boczne",
-   "Na⁺/K⁺-ATPaza boczno-podstawnie",
-   "woda idzie biernie za sodem",
-   "paliwo: maślan z fermentacji",
-   "brak wchłaniania wody = biegunka"
+   "Aktywnie: sód z boków i podstawy",
+   "Biernie: woda za sodem",
+   "Poszerzone przestrzenie międzykomórkowe",
+   "Mikrokosmki krótkie i nieregularne"
   ],
-  "str": "342, 346, 349",
+  "str": "342, 346",
   "polacz": [
-   "k-d-gruczoly"
+   "k-d-gruczoly",
+   "k-d-kolonocyt-enterocyt"
   ],
   "swiat": "Z bliska komórka jak wieżyczka z krótką szczoteczką na szczycie; w szczelinach obok iskierki sodu wyskakują przez boczne błony, a za nimi płynie strumyk wody w dół; po drodze płynna treść gęstnieje w gładkie, ciepłobrązowe grudki.",
   "zast": [
    "k-d-kolonocyt",
    "k-d-woda"
-  ]
+  ],
+  "kraina_dawna": "okreznica",
+  "gdzie_nowe": "poszerzenie szczeliny między wypustkami"
  },
  {
-  "id": "k-d-malt",
+  "id": "k-d-kolonocyt-enterocyt",
   "zr": "J",
-  "kraina": "okreznica",
+  "kraina": "miedzy-kolonocytami",
   "miejsce": {
-   "typ": "warstwa",
-   "opis": "blaszka właściwa między gruczołami",
-   "tor": "p-okreznica-poprzeczna",
-   "s": 0.6
+   "typ": "komorka",
+   "opis": "zatoczka tuż pod połączeniami między komórkami"
   },
-  "t": "Garnizon w blaszce właściwej: grudki, plazmocyty, IgA",
-  "la": "lamina propria mucosae, MALT",
-  "en": "Lymphoid tissue of large intestine",
-  "kr": "Blaszka właściwa jelita grubego roi się od limfocytów i grudek chłonnych sięgających podśluzowej. To odpowiedź na ogromną liczbę bakterii w świetle; plazmocyty posyłają przeciw nim IgA do śluzu.",
-  "wi": "Między kryptami tłoczą się małe, ciemne jądra limfocytów, a obok plazmocyty (jądro z boku, z chromatyną jak tarcza zegara), makrofagi i eozynofile. Pojedyncze limfocyty wciskają się nawet między komórki nabłonka: to śródnabłonkowe, głównie T cytotoksyczne. Wszystko to należy do tkanki limfatycznej błon śluzowych, po angielsku MALT.\n\nGrudki z jasnym ośrodkiem rozmnażania (tam dzielą się limfocyty B) bywają tak duże, że rozpychają blaszkę mięśniową i schodzą do błony podśluzowej. Nabłonek nad nimi ma komórki M, które przenoszą antygeny ze światła do leżących pod nimi komórek odpornościowych. Takich skupisk jest tu dużo, bo w gramie treści okrężnicy żyje nawet sto miliardów bakterii.\n\nPobudzone limfocyty B stają się plazmocytami produkującymi dimeryczną IgA. Przeciwciało przechodzi przez enterocyt z pomocą receptora dla immunoglobulin polimerycznych i z jego fragmentem (komponentem wydzielniczym) ląduje w śluzie, gdzie zlepia drobnoustroje bez wzniecania zapalenia.\n\nTaka obsada jest prawidłowa. O ostrym zapaleniu świadczą dopiero neutrofile wdzierające się do krypt (ropień kryptowy), typowe np. dla wrzodziejącego zapalenia jelita grubego. Przewlekłą chorobę zdradzają z kolei plazmocyty zbite pod dnami krypt oraz krypty rozgałęzione i poskręcane.",
+  "t": "Kolonocyt a enterocyt: dwie komórki wchłaniające",
+  "la": "colonocytus et enterocytus",
+  "en": "Colonocyte versus enterocyte",
+  "kr": "Obie komórki są walcowate i mają mikrokosmki. Enterocyt nosi gęsty, uporządkowany rąbek z glikokaliksem i enzymami, a kolonocyt krótkie, nieregularne wypustki i szerokie przestrzenie po bokach.",
+  "wi": "## Co je łączy\nTo komórki wchłaniające jednowarstwowego nabłonka jelit: wysokie, walcowate, z mikrokosmkami po stronie światła. Obie mają za zadanie przenieść coś ze światła przez siebie dalej, w głąb ściany, i obie powstają z komórek macierzystych w zagłębieniach nabłonka.\n\n## Enterocyt\nŻyje w jelicie cienkim, na kosmkach. Jego rąbek szczoteczkowy jest gęsty i równy, pokryty glikokaliksem, w którym siedzą disacharydazy i peptydazy. Specjalizuje się w pobieraniu cukrów, aminokwasów i lipidów. Jądro ma owalne, przy podstawie, a po około tygodniu od powstania w krypcie złuszcza się ze szczytu kosmka.\n\n## Kolonocyt\nMieszka w jelicie grubym, w gruczołach i na powierzchni. Mikrokosmki ma krótkie i nieregularne, a przestrzenie między komórkami poszerzone. Zajmuje się wodą oraz elektrolitami. Jego macierzyste zaplecze leży w dolnej jednej trzeciej gruczołu.\n\n## Na preparacie\nEnterocyt leży na palczastej wypustce śluzówki, kolonocyt na płaskim terenie lub w prostej cewce. Już samo otoczenie podpowiada, którą komórkę oglądasz.\n\n## Szczegóły na kolokwium\nGęsty, uporządkowany rąbek to znak enterocytu. Poszerzone szczeliny boczne to znak kolonocytu. Enzymy powierzchniowe należą do enterocytu. Aktywne pompowanie sodu przez błonę boczno-podstawną wyjaśnia, jak okrężnica pobiera wodę.",
   "punkty": [
-   "MALT: limfocyty i grudki chłonne",
-   "grudki sięgają do podśluzowej",
-   "limfocyty także w nabłonku",
-   "IgA przez nabłonek do śluzu",
-   "powód: liczne bakterie w świetle"
+   "Enterocyt: rąbek z glikokaliksem i enzymami",
+   "Kolonocyt: krótkie nieregularne mikrokosmki",
+   "Kolonocyt: poszerzone przestrzenie boczne",
+   "Obie: walcowate, wchłaniające"
   ],
-  "str": "340, 343, 345–346",
+  "tab": [
+   [
+    "Cecha",
+    "Enterocyt",
+    "Kolonocyt"
+   ],
+   [
+    "Odcinek",
+    "jelito cienkie",
+    "jelito grube"
+   ],
+   [
+    "Mikrokosmki",
+    "gęsty, równy rąbek",
+    "krótkie, nieregularne"
+   ],
+   [
+    "Główny ładunek",
+    "cukry, aminokwasy, lipidy",
+    "woda i elektrolity"
+   ],
+   [
+    "Gdzie siedzi",
+    "na kosmkach",
+    "w gruczołach, na powierzchni"
+   ]
+  ],
+  "str": "337–338, 342, 346",
   "polacz": [
-   "k-d-wyrostek",
-   "k-ogol-malt"
+   "k-d-kolonocyt",
+   "k-jc-enterocyt",
+   "k-jc-mikrokosmki"
   ],
-  "swiat": "Za ścianą gruczołów kłębią się małe, okrągłe limfocyty; wielkie kuliste grudki wystają aż w podśluzową i miękko świecą; przez nabłonek przeciskają się pojedyncze limfocyty; po drugiej stronie, w treści, chmary drobnych bakterii.",
-  "zast": [
-   "k-d-malt"
-  ]
+  "zast": [],
+  "gdzie_nowe": "zatoczka tuż pod połączeniami między komórkami",
+  "nowa": true
  },
  {
   "id": "k-d-rak",
   "zr": "J",
-  "kraina": "okreznica",
+  "kraina": "miedzy-kolonocytami",
   "miejsce": {
    "typ": "sciana",
    "opis": "dolna część okrężnicy zstępującej",
@@ -332,55 +430,58 @@
   "t": "Od polipa do raka jelita grubego",
   "la": "adenocarcinoma coli",
   "en": "Colorectal cancer",
-  "kr": "Gruczolakorak wyrasta zwykle z polipa gruczolakowatego po mutacjach APC, potem KRAS i TP53. Polipy lubią odbytnicę, esicę i dalszą zstępnicę; szuka się ich kolonoskopią i testem na krew utajoną.",
-  "wi": "Gruczolak to łagodny rozrost nabłonka krypt: jądra wydłużone, ciemne, stłoczone i ułożone piętrowo, śluzu mniej niż u sąsiadów. Dopóki komórki nie przebijają błony podstawnej, mówimy o dysplazji, nie o raku naciekającym.\n\nDroga trwa zwykle lata. Najpierw pada gen APC, hamulec szlaku Wnt, więc komórki dzielą się tam, gdzie powinny dojrzewać. Potem dochodzą mutacje KRAS (sygnał wzrostu stale włączony) i TP53 (brak kontroli uszkodzeń DNA). W rodzinnej polipowatości, z wrodzoną wadą APC, polipów są setki.\n\nW okrężnicy przy samej powierzchni prawie nie ma naczyń chłonnych. Zmiana, która nie przekroczyła blaszki mięśniowej błony śluzowej, praktycznie nie daje przerzutów i można ją wyciąć przez endoskop. Im głębiej guz sięga (podśluzowa, mięśniówka, surowicza) i im więcej węzłów zajmuje, tym gorsze rokowanie; przerzuty idą głównie do wątroby żyłą wrotną.\n\nMało błonnika oznacza skąpy stolec i wolny pasaż, więc toksyny dłużej dotykają ściany. Przesiew: badanie krwi utajonej (naciekający guz podkrwawia, czasem aż do anemii z braku żelaza) oraz oglądanie jelita sigmoidoskopem lub kolonoskopem z usuwaniem polipów, zanim zezłośliwieją. Guz po prawej stronie, w szerokiej kątnicy, długo krwawi po cichu; po lewej, w wąskiej esicy, szybciej zmienia rytm wypróżnień i zatyka światło.",
+  "kr": "Nowotwór złośliwy jelita grubego to gruczolakorak. Początkiem są łagodne polipy gruczolakowate. Polipy upodobały sobie końcowe odcinki, a uboga w błonnik dieta wydłuża kontakt śluzówki z toksynami.",
+  "wi": "## Punkt wyjścia\nZaczyna się od łagodnych polipów gruczolakowatych wyrastających w nabłonku błony śluzowej. Z czasem może z nich powstać rak typu gruczolakorak (złośliwy nowotwór wywodzący się z nabłonka gruczołowego). Kolejność jest więc taka: najpierw polip, potem rak, dlatego polipów się szuka.\n\n## Ulubione miejsca\nPolipy pojawiają się zazwyczaj w odbytnicy, w esicy i w dalszym fragmencie okrężnicy zstępującej, czyli bliżej końca przewodu.\n\n## Dieta\nGdy w pożywieniu brakuje błonnika, mas kałowych jest mało i śluzówka dłużej styka się z zawartymi w nich toksycznymi substancjami.\n\n## Wykrywanie\nW badaniach przesiewowych ogląda się jelito wziernikiem (sigmoidoskopia, kolonoskopia), żeby potwierdzić obecność polipów. Szuka się też w stolcu krwi utajonej (niewidocznej gołym okiem). Może ona pochodzić z krwawienia, gdy gruczolakorak wnika głębiej w śluzówkę.\n\n## Szczegóły na kolokwium\nPolipy są łagodne, a rak z nich powstający to gruczolakorak, nie inny typ. Typowe lokalizacje to odbytnica, esica i dalsza zstępnica, nie kątnica. Endoskopia i test na krew utajoną to dwa różne narzędzia: pierwsza pozwala zobaczyć polipy, drugi wykrywa ślad krwawienia. Ryzyko rośnie przy małej ilości błonnika, bo mniej stolca oznacza dłuższe zaleganie toksyn przy śluzówce.",
   "punkty": [
-   "gruczolakorak z polipa gruczolakowatego",
-   "APC, potem KRAS i TP53",
-   "odbytnica, esica, dalsza zstępnica",
-   "mało błonnika: dłuższy kontakt z toksynami",
-   "krew utajona, sigmoido- lub kolonoskopia"
+   "Typ: gruczolakorak z polipów gruczolakowatych",
+   "Miejsca: odbytnica, esica, dalsza zstępnica",
+   "Ryzyko: mało błonnika, dłuższy kontakt z toksynami",
+   "Przesiew: sigmoidoskopia, kolonoskopia, krew utajona"
   ],
-  "klin": "Niedokrwistość z niedoboru żelaza u starszej osoby wymaga sprawdzenia jelita grubego.",
   "str": "343",
   "polacz": [
-   "k-d-gruczoly"
+   "k-d-gruczoly",
+   "k-d-uchylki"
   ],
   "swiat": "Na gładkiej ścianie pojedynczy mały, różowy polip na szypułce lekko się kołysze; nic krwawego ani strasznego, tylko wyraźnie inny kształt; obok świeci znak karty.",
   "zast": [
    "k-d-rak"
-  ]
+  ],
+  "kraina_dawna": "okreznica",
+  "gdzie_nowe": "blaszka właściwa"
  },
  {
   "id": "k-d-uchylki",
   "zr": "J",
-  "kraina": "okreznica",
+  "kraina": "miedzy-kolonocytami",
   "miejsce": {
    "typ": "zachylek",
    "opis": "kieszeń w ścianie esicy między taśmami",
    "tor": "p-okreznica-esowata",
    "s": 0.35
   },
-  "t": "Uchyłki: śluzówka wypchnięta między taśmami",
+  "t": "Uchyłki: przepukliny między taśmami",
   "la": "diverticulum coli, diverticulitis",
   "en": "Colonic diverticulosis",
-  "kr": "Uchyłek to śluzówka z podśluzową wypchnięta na zewnątrz przez słaby punkt mięśniówki między taśmami. Sprzyjają mu wysokie ciśnienie i zaparcia; zalegający w nim kał wywołuje zapalenie.",
-  "wi": "Między taśmami ściany pilnuje właściwie tylko warstwa okrężna, a i ją dziurawią proste tętniczki (vasa recta) idące do śluzówki. Te tunele są gotowymi furtkami. Wysuwa się przez nie błona śluzowa z podśluzową, okryta surowiczą, lecz bez pełnej mięśniówki, dlatego mówi się o uchyłku rzekomym.\n\nNajczęściej trafia to esicę. Jest wąska i mocno się kurczy, więc w odciętych odcinkach ciśnienie rośnie najwyżej. Dokładają się: uboga w błonnik dieta, przewlekłe zaparcia i słabość tkanki łącznej, wrodzona albo starcza. Po sześćdziesiątce ma je co druga osoba w krajach zachodnich.\n\nSama uchyłkowatość zwykle milczy. Kłopot zaczyna się, gdy grudka stolca utknie w kieszeni, otrze nabłonek i bakterie wnikną w ścianę: ból w lewym dole biodrowym, gorączka, czasem ropień, przetoka lub perforacja. Tętniczka rozpięta nad szyjką uchyłku może też pęknąć i obficie krwawić, często bez bólu. W ostrym rzucie bada się je tomografią, a kolonoskopię odkłada, żeby nie przebić ściany.\n\nNa preparacie szukaj kieszonki nabłonka z kryptami leżącej poza błoną mięśniową.",
+  "kr": "Uchyłkowatość to uwypuklenia lub przepukliny błony jelita grubego wciskające się między taśmy okrężnicy. Sprzyjają jej słaba ściana, wysokie ciśnienie i przewlekłe zaparcia, a uwięziony kał może wywołać zapalenie.",
+  "wi": "## Co się dzieje\nBłona jelita grubego wybrzusza się i tworzy woreczki zwane uchyłkami. Dochodzi do tego w przerwach między taśmami okrężnicy. Taki stan nazywa się uchyłkowatością.\n\n## Gdzie dokładnie\nTaśmy to trzy pasma podłużnej warstwy mięśniowej, więc w przerwach między nimi ściana nie ma tych włókien.\n\n## Przyczyny\nPodręcznik wymienia trzy możliwe powody: wady budowy samej ściany jelita, zbyt wysokie ciśnienie wewnątrz światła oraz długotrwałe zaparcia.\n\n## Powikłanie\nJeżeli w takim woreczku utkwi kał i nie może się wydostać, miejscowo rozwija się stan zapalny, nazywany zapaleniem uchyłków.\n\n## Szczegóły na kolokwium\nUchyłkowatość to sama obecność uchyłków, a zapalenie uchyłków to powikłanie po zaleganiu w nich kału. Uchyłki powstają między taśmami, nie w ich obrębie. Zaparcia należą do przyczyn, zapalenie do skutków uwięźnięcia kału. Uchyłek to nie haustrum: haustra są prawidłowymi wypukleniami ściany, uchyłki chorobowymi. Możliwych przyczyn są trzy: budowa ściany, ciśnienie i zaparcia, a skutkiem zastoju kału w woreczku bywa miejscowe zapalenie. Mowa tu o jelicie grubym: uwypuklenie leży między pasmami mięśni podłużnych, a nie w samej taśmie. Nie myl ich z polipami: polip jest rozrostem w nabłonku, uchyłek przepukliną ściany.",
   "punkty": [
-   "między taśmami, w miejscach wejścia naczyń",
-   "śluzowa i podśluzowa (uchyłek rzekomy)",
-   "wysokie ciśnienie, zaparcia, słaba ściana",
-   "zalegający kał: zapalenie uchyłków"
+   "Uchyłki: przepukliny między taśmami",
+   "Przyczyny: słaba ściana, ciśnienie, zaparcia",
+   "Zalegający kał: zapalenie uchyłków",
+   "Polip a uchyłek: rozrost nabłonka kontra przepuklina"
   ],
-  "klin": "Ból w lewym dole biodrowym z gorączką u osoby z uchyłkami: myśl o zapaleniu uchyłków.",
-  "str": "345",
+  "str": "343, 345",
   "polacz": [
-   "k-d-tasmy"
+   "k-d-tasmy",
+   "k-d-rak"
   ],
   "swiat": "Między dwiema taśmami okrągły otwór do małej, zamkniętej komory o cienkich ścianach, w środku zatrzymana grudka, lekko zaróżowiony brzeg (bez krwi); można wskoczyć i wyskoczyć.",
   "zast": [
    "k-d-uchylki"
-  ]
+  ],
+  "kraina_dawna": "okreznica",
+  "gdzie_nowe": "blaszka właściwa, obok karty o polipach"
  },
  {
   "id": "k-d-odbytnica",
@@ -392,97 +493,52 @@
    "tor": "p-odbytnica",
    "s": 0.45
   },
-  "t": "Odbytnica: zbiornik z czujnikami rozciągnięcia",
-  "la": "rectum, plicae transversales recti",
+  "t": "Odbytnica a kanał odbytu: nagła zmiana",
+  "la": "rectum",
   "en": "Rectum",
-  "kr": "Odbytnica magazynuje kał. Ma duże poprzeczne fałdy, mnóstwo komórek kubkowych, pełną warstwę podłużną zamiast taśm i w dole przydankę. Jej rozciągnięcie budzi parcie na stolec.",
-  "wi": "Odbytnica, zwana też prostnicą, różni się od okrężnicy już na pierwszy rzut oka: znikają haustra, taśmy poszerzają się i zlewają w równy płaszcz włókien podłużnych, a w światło wchodzą poprzeczne półki, które podpierają masy kałowe (zwykle trzy zastawki Houstona). Krypty są tu długie i kielichów w nich więcej niż gdziekolwiek w jelicie.\n\nOtrzewna okrywa tylko górną część. Niżej ścianę spaja z sąsiadami miednicy luźna tkanka łączna, więc nowotwór łatwo przechodzi w otaczający tłuszcz.\n\nZwykle zbiornik jest prawie pusty. Gdy skurcz masowy wepchnie do niego stolec, mechanoreceptory zawiadamiają sploty ściany i rdzeń krzyżowy (S2–S4). Włókna przywspółczulne wzmacniają skurcz i pojawia się parcie. Jeśli chwila nie sprzyja, ściana się rozluźnia i uczucie na jakiś czas mija.\n\nW chorobie Hirschsprunga komórki grzebienia nerwowego nie dotarły do końca jelita: brak zwojów Meissnera i Auerbacha, odcinek trwa w skurczu, a jelito powyżej olbrzymio się rozdyma. Rozpoznanie daje wycinek z odbytnicy sięgający błony podśluzowej.",
+  "kr": "W odbytnicy obowiązuje jeszcze nabłonek jednowarstwowy walcowaty z gruczołami. Na granicy z kanałem odbytu zostaje nagle zastąpiony wielowarstwowym płaskim. Zmienia się także rzeźba i mięśniówka.",
+  "wi": "## Odbytnica, czyli wyjątki\nTo końcowy zbiornik kału. Inaczej niż reszta jelita grubego ma większe fałdy, ale kosmków nadal w niej nie ma. Komórek kubkowych jest tu dużo, a na jej wysokości zewnętrzną osłoną jelita staje się przydanka zamiast błony surowiczej.\n\n## Granica\nW połączeniu odbytniczo-odbytowym gruczoły jelitowe i jednowarstwowy nabłonek walcowaty kończą się raptownie. Dalej leży nabłonek wielowarstwowy płaski, czyli taki, jaki ma skóra odbytu.\n\n## Co dalej w dół\nKanał odbytu z zewnątrz okrywa przydanka. Jego śluzówka układa się w podłużne fałdy, które z zatokami i zwieraczami opisuje osobna karta.\n\n## Po czym poznać preparat\nJeśli na jednym skrawku po jednej stronie widać cewkowe gruczoły i walcowate komórki, a po drugiej wiele warstw nabłonka o płaskich komórkach powierzchniowych, to patrzysz właśnie na to połączenie. Strefy pośredniej nie ma: jeden nabłonek kończy się, a drugi zaczyna.\n\n## Szczegóły na kolokwium\nZmiana nabłonka jest nagła, nie stopniowa. Kanał odbytu to nabłonek wielowarstwowy płaski, słupy i przydanka. W odbytnicy większe fałdy są wyjątkiem od reguły obowiązującej w jelicie grubym. Błona surowicza dominuje w jelicie grubym, a na wysokości odbytnicy ustępuje przydance.",
   "punkty": [
-   "magazyn kału, zwykle pusty",
-   "poprzeczne fałdy, bardzo dużo kubkowych",
-   "warstwa podłużna pełna, bez taśm",
-   "w dole przydanka",
-   "Hirschsprung: brak zwojów nerwowych"
+   "Odbytnica: większe fałdy (wyjątek)",
+   "Granica: walcowaty nagle w wielowarstwowy płaski",
+   "Kanał: słupy i zatoki żylne",
+   "Z zewnątrz: przydanka"
   ],
-  "str": "342, 344, 347",
+  "tab": [
+   [
+    "Cecha",
+    "Odbytnica",
+    "Kanał odbytu"
+   ],
+   [
+    "Nabłonek",
+    "jednowarstwowy walcowaty",
+    "wielowarstwowy płaski"
+   ],
+   [
+    "Rzeźba",
+    "większe fałdy",
+    "słupy odbytu"
+   ],
+   [
+    "Gruczoły jelitowe",
+    "są",
+    "brak"
+   ],
+   [
+    "Z zewnątrz",
+    "przydanka",
+    "przydanka"
+   ]
+  ],
+  "str": "342, 345–347, 349",
   "polacz": [
-   "k-d-kanal",
-   "k-d-zwieracz-wew",
+   "k-d-slupy",
    "k-boch-d-odbytnica"
   ],
   "swiat": "Szeroka komora z półksiężycowatymi fałdami jak półki, po których się skacze; powoli napełnia się gładkimi grudkami; błyszcząca od śluzu ściana; niżej jaśniejszy lejek kanału.",
   "zast": [
-   "k-d-odbytnica"
-  ]
- },
- {
-  "id": "k-d-kanal",
-  "zr": "J",
-  "kraina": "kanal",
-  "miejsce": {
-   "typ": "sciana",
-   "opis": "połączenie odbytniczo-odbytowe",
-   "tor": "p-odbytnica",
-   "s": 0.85
-  },
-  "t": "Kanał odbytu: granica nabłonków i dwóch unerwień",
-  "la": "canalis analis, linea pectinata",
-  "en": "Anal canal and anorectal junction",
-  "kr": "W kanale odbytu (3–4 cm) nabłonek jednowarstwowy walcowaty nagle ustępuje wielowarstwowemu płaskiemu. Ta okolica dzieli też unerwienie, odpływ krwi i typ raka: wyżej gruczolakorak, niżej płaskonabłonkowy.",
-  "wi": "To ostatni odcinek przewodu. Na skrawku podłużnym przez połączenie odbytniczo-odbytowe po jednej stronie widać cewkowe krypty, po drugiej grube piętra komórek bez gruczołów, a w tkance pod spodem mnóstwo wolnych limfocytów. Niżej, w skórze wokół odbytu, nabłonek rogowacieje i pojawiają się włosy oraz duże gruczoły apokrynowe. Między walcowatym a płaskim bywa wąski pas przejściowy.\n\nLinia grzebieniasta u podstawy słupów jest śladem rozwoju zarodkowego. Powyżej ściana pochodzi z endodermy, ma czucie trzewne, słabo reagujące na ukłucie, a krew spływa głównie do żyły wrotnej. Poniżej: ektoderma, włókna somatyczne i odpływ do żyły głównej dolnej. Oba łożyska się łączą (zespolenie wrotno-systemowe).\n\nPrzy linii uchodzą gruczoły odbytowe; ich zakażenie daje ropień i przetokę. Rak płaskonabłonkowy wiąże się z wirusem HPV.\n\nNa preparacie rozstrzygają: płaski nabłonek w wielu warstwach, podłużne słupy, w podśluzowej zatoki żylne, pogrubiała warstwa okrężna i przydanka. Ta sama kolejność pytań (nabłonek, gruczoły, podśluzowa, mięśnie, osłona) rozpozna każdy odcinek przewodu. Tabela niżej przypomina, po czym poznać każdy z nich.",
-  "punkty": [
-   "3–4 cm długości",
-   "nagła zmiana: walcowaty na wielowarstwowy płaski",
-   "linia grzebieniasta: czucie i odpływ krwi",
-   "zatoki żylne w podśluzowej",
-   "z zewnątrz przydanka"
-  ],
-  "tab": [
-   [
-    "Odcinek",
-    "Nabłonek i gruczoły",
-    "Cecha rozstrzygająca",
-    "Z zewnątrz"
-   ],
-   [
-    "Przełyk",
-    "wielowarstwowy płaski",
-    "gruczoły śluzowe w podśluzowej; mięśnie prążkowane i gładkie",
-    "przydanka"
-   ],
-   [
-    "Żołądek",
-    "dołki i gruczoły",
-    "trzy warstwy mięśni",
-    "surowicza"
-   ],
-   [
-    "Jelito cienkie",
-    "kosmki i krypty",
-    "Brunner lub Peyer",
-    "głównie surowicza"
-   ],
-   [
-    "Jelito grube",
-    "krypty bez kosmków",
-    "trzy taśmy",
-    "surowicza, niżej przydanka"
-   ],
-   [
-    "Kanał odbytu",
-    "wielowarstwowy płaski",
-    "słupy, zatoki żylne, zwieracz wewnętrzny",
-    "przydanka"
-   ]
-  ],
-  "str": "344–347, 349",
-  "polacz": [
-   "k-d-slupy",
-   "k-wpust-granica",
-   "k-d-zwieracz-wew"
-  ],
-  "swiat": "Posadzka z okrągłymi ujściami kończy się ostrą linią; dalej matowa, gruba, łuskowata wyściółka wielowarstwowa, pod spodem prześwitują drobne limfocyty; kanał zwęża się w dół, a na progu odbytu czeka spokojne miejsce widokowe z rozświetloną mapą całego przewodu, z której można przeskoczyć do dowolnego odcinka.",
-  "zast": [
+   "k-d-odbytnica",
    "k-d-kanal",
    "k-d-tab-caly"
   ]
@@ -497,475 +553,47 @@
    "tor": "p-odbytnica",
    "s": 0.89
   },
-  "t": "Słupy, zatoki i żylaki odbytu",
+  "t": "Kanał odbytu: słupy, dwa zwieracze, żylaki",
   "la": "columnae anales, sinus anales, haemorrhoides",
   "en": "Anal columns and haemorrhoids",
-  "kr": "Śluzówka kanału tworzy słupy odbytu, a pod nią kryją się sploty żylne. Stale przepełnione stają się żylakami: wewnętrzne, powyżej linii grzebieniastej, krwawią bez bólu, zewnętrzne, pod skórą, bolą.",
-  "wi": "Kilka pionowych wałków (słupy Morgagniego) tworzy śluzówka razem z podśluzową, a między nimi zostają kieszonki, zatoki odbytu. W blaszce właściwej i głębiej leżą szerokie, cienkościenne naczynia splotu odbytniczego. Nie myl dwóch znaczeń słowa zatoka: kieszonka jest na powierzchni, zatoka żylna to światło naczynia w ścianie.\n\nTe naczyniowe poduszki są prawidłowe: nabrzmiałe krwią uszczelniają kanał i pomagają zwieraczom zatrzymać gaz oraz płyn. Chorobą stają się, gdy są ciągle przekrwione, rozciągnięte i zsuwają się ku wyjściu.\n\nWinne jest ciśnienie w naczyniach, które podnoszą: brak błonnika, zaparcia, godziny na krześle, mocne parcie, także ciąża. Splot ma połączenia tętniczo-żylne, dlatego krew z pękniętego guzka bywa jasnoczerwona.\n\nGuzki wewnętrzne przykrywa nabłonek walcowaty lub przejściowy z czuciem trzewnym, więc długo nie dają o sobie znać. Zewnętrzne leżą pod wielowarstwowym płaskim z czuciem somatycznym i po zakrzepie potrafią rwać bardzo mocno.",
+  "kr": "Kanał odbytu ma podłużne fałdy zwane słupami, z zatokami splotu żylnego pod spodem, oraz dwa zwieracze: wewnętrzny z okrężnej mięśniówki i zewnętrzny, zależny od woli. Przepełnione naczynia dają żylaki.",
+  "wi": "## Słupy i zatoki\nKanał odbytu to ostatni odcinek przewodu, za odbytnicą, wysłany nabłonkiem wielowarstwowym płaskim. Błona śluzowa razem z podśluzową układa się tu w kilka podłużnych fałdów: to słupy odbytu. Między nimi leżą zatoki odbytu, które podpis ryciny określa jako żylne. W blaszce właściwej i w podśluzówce rozciągają się zatoki splotu żylnego.\n\n## Dwa zwieracze\nBlisko odbytu okrężna warstwa błony mięśniowej odbytnicy grubieje w zwieracz wewnętrzny. Dalej w kanale leży zwieracz zewnętrzny z mięśni poprzecznie prążkowanych, czyli szkieletowych. Oba uczestniczą w wydalaniu kału, ale o defekacji decyduje wola za sprawą zewnętrznego.\n\n## Żylaki\nKiedy naczynia śluzówki lub podśluzówki przepełniają się krwią, pojawia się bolesne zaburzenie: żylaki odbytu. Zwykle winne są: dieta z małą ilością błonnika, zaparcia, długie siedzenie albo silne parcie przy wypróżnieniu. Czynniki te podnoszą ciśnienie w naczyniach, a tłumacz dodaje, że żylaki bywają źródłem miejscowego krwawienia.\n\n## Szczegóły na kolokwium\nSłupy to fałdy podłużne, nie okrężne. Wewnętrzny zwieracz to pogrubiała warstwa okrężna, nie podłużna i nie taśmy. Zewnętrzny jest prążkowany i zależny od woli. Żylaki dotyczą naczyń śluzówki i podśluzówki, a nie mięśni zwieraczy.",
   "punkty": [
-   "słupy Morgagniego i zatoki między nimi",
-   "splot żylny w blaszce właściwej i podśluzowej",
-   "wzrost ciśnienia rodzi żylaki",
-   "wewnętrzne krwawią, zewnętrzne bolą"
+   "Słupy: podłużne fałdy śluzówki i podśluzówki",
+   "Zatoki splotu żylnego w blaszce i podśluzówce",
+   "Wewnętrzny: pogrubiała warstwa okrężna",
+   "Zewnętrzny: prążkowany, zależny od woli",
+   "Żylaki: mało błonnika, zaparcia, siedzenie, parcie"
   ],
-  "klin": "Świeża krew na papierze to często żylaki, ale po 45. roku życia trzeba wykluczyć raka.",
-  "str": "344–345",
+  "tab": [
+   [
+    "Cecha",
+    "Zwieracz wewnętrzny",
+    "Zwieracz zewnętrzny"
+   ],
+   [
+    "Z czego",
+    "okrężna warstwa błony mięśniowej",
+    "mięśnie szkieletowe"
+   ],
+   [
+    "Gdzie",
+    "blisko odbytu",
+    "dalsza część kanału"
+   ]
+  ],
+  "str": "344–345, 347, 349",
   "polacz": [
-   "k-d-kanal",
-   "k-boch-d-slupy"
+   "k-d-odbytnica",
+   "k-boch-d-slupy",
+   "k-boch-d-odbyt"
   ],
   "swiat": "Pionowe wałki śluzówki i głębokie kieszonki między nimi, w które można wskoczyć; pod cienką śluzówką prześwitują sinoniebieskie kłęby żył, lekko pulsujące; jedno wybrzuszenie rośnie przy parciu fali i opada, bez krwi.",
   "zast": [
    "k-d-slupy",
-   "k-d-zylaki"
-  ]
- },
- {
-  "id": "k-d-zwieracz-wew",
-  "zr": "J",
-  "kraina": "kanal",
-  "miejsce": {
-   "typ": "zwieracz",
-   "opis": "pierścień mięśni gładkich w ścianie kanału, od środka",
-   "tor": "p-odbytnica",
-   "s": 0.95
-  },
-  "t": "Dwa zwieracze i akt defekacji",
-  "la": "musculus sphincter ani internus et externus",
-  "en": "Internal and external anal sphincters",
-  "kr": "Zwieracz wewnętrzny (zgrubiała okrężna mięśniówka gładka) stale zaciska kanał bez udziału woli. Zewnętrzny, prążkowany i unerwiony przez nerw sromowy, rozluźniasz świadomie: to on wyznacza chwilę wypróżnienia.",
-  "wi": "Tuż przed ujściem okrężne włókna błony mięśniowej odbytnicy grubieją w pierścień wewnętrzny. Jest toniczny (stale napięty) i daje większość ciśnienia spoczynkowego. Układ współczulny go napina, przywspółczulny rozluźnia.\n\nZ zewnątrz i niżej obejmuje go pierścień szkieletowy, sterowany somatycznie przez nerw sromowy (S2–S4): acetylocholina działa tu na receptory nikotynowe. Pomaga mu dźwigacz odbytu, którego pętla łonowo-odbytnicza zagina przejście odbytnicy w kanał.\n\nSekwencja: odbytnica się napełnia, zwieracz wewnętrzny odruchowo puszcza (odruch odbytniczo-odbytowy przez splot Auerbacha, przekaźnik tlenek azotu), zewnętrzny na chwilę się zaciska. Gdy się zdecydujesz, rozluźniasz go razem z pętlą dźwigacza, włącza się tłocznia brzuszna, a odbytnica się kurczy.\n\nUraz nerwu sromowego lub pęknięcie pierścienia przy porodzie dają nietrzymanie gazów i stolca. Pod mikroskopem pierścienie różnią się od razu: komórki gładkie są wrzecionowate z jądrem w środku, włókna szkieletowe grube, prążkowane, z jądrami na obwodzie.",
-  "punkty": [
-   "wewnętrzny: gładki, toniczny",
-   "zewnętrzny: prążkowany, nerw sromowy",
-   "dźwigacz odbytu wspiera zwieracze",
-   "napełnienie odbytnicy rozluźnia wewnętrzny",
-   "defekacja: skurcze i rozluźnienie"
-  ],
-  "tab": [
-   [
-    "Cecha",
-    "Wewnętrzny",
-    "Zewnętrzny"
-   ],
-   [
-    "Mięsień",
-    "gładki",
-    "poprzecznie prążkowany"
-   ],
-   [
-    "Pochodzenie",
-    "mięśniówka jelita",
-    "mięsień szkieletowy"
-   ],
-   [
-    "Sterowanie",
-    "autonomiczne",
-    "somatyczne, zależne od woli"
-   ],
-   [
-    "Jądra",
-    "w środku komórki",
-    "na obwodzie włókna"
-   ]
-  ],
-  "str": "344–345, 349",
-  "polacz": [
-   "k-d-kanal",
-   "k-d-odbytnica"
-  ],
-  "swiat": "Jedno długie zwężenie z dwóch pierścieni włożonych jeden w drugi: gładki, różowy wewnętrzny zaciska się we własnym rytmie, prążkowany zewnętrzny zaczyna się za nim i sięga niżej; sam się nie otwiera, maskotka „prosi” przyciskiem i po krótkiej pauzie się rozchyla; wyżej, za ścianą, ciemniejsze pasmo dźwigacza.",
-  "zast": [
+   "k-d-zylaki",
    "k-d-zwieracz-wew",
    "k-d-zwieracz-zew"
-  ]
- },
- {
-  "id": "k-d-tab-przelyk",
-  "zr": "J",
-  "kraina": "przelyk",
-  "miejsce": {
-   "typ": "sciana",
-   "opis": "koniec przełyku, przed wpustem",
-   "tor": "p-przelyk",
-   "s": 0.93
-  },
-  "t": "Preparat z przełyku: po czym go poznać",
-  "la": "oesophagus",
-  "en": "Identifying the oesophagus",
-  "kr": "Nabłonek wielowarstwowy płaski nierogowaciejący, śluzowe gruczoły w podśluzowej i mięśniówka przechodząca z prążkowanej w gładką to podpis przełyku. Nawet sam mięsień szkieletowy w ścianie rury go wskazuje.",
-  "wi": "Cewa ma około 25 cm, a w spoczynku światło zamykają podłużne fałdy. Od środka: gruby nabłonek, którego powierzchniowe komórki zachowują jądra, dalej blaszka właściwa i wyraźna blaszka mięśniowa. W podśluzowej tkwią drobne gruczoły przełykowe właściwe, głównie śluzowe. Przy dolnym końcu dochodzą gruczoły wpustowe w błonie śluzowej. Cały ten śluz słabo broni przed kwasem z żołądka, dlatego tak ważny jest dolny zwieracz.\n\nMięśniówka ma układ okrężny wewnątrz i podłużny na zewnątrz. W górnej jednej trzeciej to włókna szkieletowe, w środkowej mieszanka, w dolnej same gładkie: płynne przejście od świadomego połknięcia do odruchowej perystaltyki. Narząd otula przydanka, spajająca go ze śródpiersiem; surowiczą ma tylko 1–2-centymetrowy odcinek w jamie brzusznej, więc nowotwory łatwo naciekają sąsiadów. Żyły błony podśluzowej w dolnym odcinku łączą układ wrotny z systemowym; przy marskości wątroby tworzą żylaki, które potrafią krwawić masywnie.\n\nZadanie egzaminacyjne: skrawek zniszczony, czytelne są jedynie włókna poprzecznie prążkowane. Najpewniej przełyk. Drugie: długi refluks zamienia dolny nabłonek na walcowaty z komórkami kubkowymi (przełyk Barretta), co grozi gruczolakorakiem.",
-  "punkty": [
-   "płaski wielowarstwowy, nierogowaciejący",
-   "gruczoły śluzowe w podśluzowej",
-   "prążkowane, mieszane, gładkie",
-   "przydanka; dolny koniec z surowiczą",
-   "same włókna prążkowane: przełyk"
-  ],
-  "tab": [
-   [
-    "Warstwa",
-    "Przełyk",
-    "Na co zwrócić uwagę"
-   ],
-   [
-    "Śluzowa",
-    "nabłonek wielowarstwowy płaski",
-    "brak dołków i kosmków"
-   ],
-   [
-    "Podśluzowa",
-    "gruczoły śluzowe",
-    "w przewodzie jeszcze tylko dwunastnica"
-   ],
-   [
-    "Mięśniowa",
-    "prążkowana, potem gładka",
-    "przejście typowe dla przełyku"
-   ],
-   [
-    "Zewnętrzna",
-    "przydanka",
-    "surowicza dopiero pod przeponą"
-   ]
-  ],
-  "str": "325–327, 347–349",
-  "polacz": [
-   "k-wpust-granica"
-  ],
-  "swiat": "Prawdziwa ściana dolnego przełyku: gładka, jasna wyściółka w podłużnych fałdach, w głębi zarys wpustu. Tabela tylko w karcie.",
-  "zast": [
-   "k-d-tab-przelyk"
-  ]
- },
- {
-  "id": "k-d-tab-cienkie",
-  "zr": "J",
-  "kraina": "krete",
-  "miejsce": {
-   "typ": "sciana",
-   "opis": "koniec jelita krętego, przed zastawką",
-   "tor": "p-jelito-krete",
-   "s": 0.92
-  },
-  "t": "Dwunastnica, czcze czy kręte? Klucz do preparatu",
-  "la": "duodenum, jejunum, ileum",
-  "en": "Identifying segments of small intestine",
-  "kr": "Kosmki i krypty znaczą jelito cienkie. Gruczoły Brunnera w podśluzowej wskazują dwunastnicę, kępki Peyera jelito kręte, a wysokie fałdy i długie kosmki bez tych dwóch cech sugerują czcze.",
-  "wi": "Wspólny plan: fałdy okrężne (śluzowa z podśluzową), na nich kosmki z enterocytami o rąbku szczoteczkowym i komórkami kubkowymi, a między kosmkami krypty z komórkami Panetha i macierzystymi. Mięśniówka (pełna okrężna i pełna podłużna) niczego nie rozstrzyga. Z zewnątrz przeważa surowicza, choć dwunastnica w dużej części leży za otrzewną.\n\nCechy rozstrzygające: Brunner to śluzowe cewki w błonie podśluzowej, których wydzielina o pH 8,1–9,3 gasi kwas z żołądka i daje trzustkowym enzymom dobre warunki. Kępki Peyera to zbite skupiska grudek w śluzowej i podśluzowej; nad nimi kosmków brak, są za to komórki M. Kubków przybywa w stronę końca.\n\nDwie choroby do zapamiętania. Leśniowskiego-Crohna lubi koniec jelita krętego i okrężnicę, a zapalenie obejmuje całą grubość ściany: ból, krwawienie, biegunka, złe wchłanianie, przetoki i zwężenia. Celiakia (reakcja na gluten) ścina kosmki, głównie w początkowym odcinku, a krypty się wydłużają.",
-  "punkty": [
-   "kosmki i krypty: jelito cienkie",
-   "Brunner: dwunastnica",
-   "Peyer: jelito kręte",
-   "Crohn: cała grubość ściany",
-   "celiakia: zanik kosmków"
-  ],
-  "tab": [
-   [
-    "Cecha",
-    "Dwunastnica",
-    "Czcze",
-    "Kręte"
-   ],
-   [
-    "Brunner",
-    "są",
-    "brak",
-    "brak"
-   ],
-   [
-    "Kępki Peyera",
-    "brak",
-    "rzadkie grudki",
-    "liczne, duże"
-   ],
-   [
-    "Fałdy okrężne",
-    "obecne",
-    "najwyższe",
-    "niskie, zanikają"
-   ],
-   [
-    "Komórki kubkowe",
-    "mało",
-    "więcej",
-    "najwięcej"
-   ]
-  ],
-  "str": "335–343, 347–348",
-  "polacz": [
-   "k-d-zastawka"
-  ],
-  "swiat": "Prawdziwa ściana końca jelita krętego: kosmki, a między nimi jaśniejsze pagórki kępek Peyera, tuż przed zastawką. Tabela tylko w karcie.",
-  "zast": [
-   "k-d-tab-cienkie"
-  ]
- },
- {
-  "id": "k-d-sploty",
-  "zr": "J",
-  "kraina": "czcze",
-  "miejsce": {
-   "typ": "warstwa",
-   "opis": "dwie głębokości ściany jelita czczego",
-   "tor": "p-jelito-czcze",
-   "s": 0.81
-  },
-  "t": "Meissner i Auerbach: dwa sploty, dwa ruchy",
-  "la": "plexus submucosus et myentericus",
-  "en": "Submucosal and myenteric plexuses",
-  "kr": "Splot Meissnera w błonie podśluzowej porusza kosmkami i reguluje wydzielanie, splot Auerbacha między warstwami mięśni napędza perystaltykę. Razem tworzą jelitowy układ nerwowy, strojony przez autonomiczny.",
-  "wi": "Na preparacie szukaj gniazd dużych, bladych neuronów z wyraźnym jąderkiem w towarzystwie drobnych komórek glejowych. W luźnej tkance pod blaszką mięśniową to Meissner; w wąskim pasie między włóknami okrężnymi a podłużnymi to Auerbach.\n\nPłytszy splot zawiaduje miocytami śluzówki i rdzeni kosmków: kosmki drgają i skracają się, wyciskając chłonkę z naczynia mleczowego. Ma też wpływ na sekrecję i przepływ krwi. Głębszy układa ruchy całej rury. Same neurony zwojowe wywodzą się z grzebienia nerwowego.\n\nOdruch perystaltyczny: treść rozciąga ścianę i pobudza neurony czuciowe; powyżej tego miejsca mięśnie okrężne kurczą się (acetylocholina, substancja P), poniżej rozluźniają (tlenek azotu, VIP). Dzięki temu pokarm jedzie w jedną stronę. Rytm podstawowy nadają komórki Cajala, rozruszniki przy splotach. Gdy w przełyku giną neurony hamujące splotu Auerbacha, dolny zwieracz nie puszcza i pokarm zalega (achalazja).\n\nJelito radzi sobie samo, lecz nerw błędny przyspiesza pracę, a włókna współczulne ją tłumią. Po operacjach brzusznych perystaltyka potrafi na pewien czas stanąć (niedrożność porażenna).",
-  "punkty": [
-   "Meissner: podśluzowa, kosmki i chłonka",
-   "Auerbach: między mięśniami, perystaltyka",
-   "powyżej kęsa ACh, poniżej NO i VIP",
-   "nerw błędny przyspiesza, współczulny hamuje"
-  ],
-  "tab": [
-   [
-    "Cecha",
-    "Meissner",
-    "Auerbach"
-   ],
-   [
-    "Gdzie",
-    "błona podśluzowa",
-    "między mięśniami okrężnymi i podłużnymi"
-   ],
-   [
-    "Steruje",
-    "kosmki, wydzielanie, ukrwienie",
-    "perystaltykę"
-   ],
-   [
-    "Po łacinie",
-    "plexus submucosus",
-    "plexus myentericus"
-   ]
-  ],
-  "str": "340–342, 347–348",
-  "polacz": [
-   "k-jc-kosmek-miesnie",
-   "k-jc-auerbach"
-  ],
-  "swiat": "Dwie siatki świecących węzłów w dwóch kolorach na różnych głębokościach: impulsy z płytszej kołyszą kosmkami, z głębszej puszczają dużą falę zaciskającą całą rurę.",
-  "zast": [
-   "k-d-sploty"
-  ]
- },
- {
-  "id": "k-d-jezyk-rogi",
-  "zr": "J",
-  "kraina": "usta",
-  "miejsce": {
-   "typ": "sciana",
-   "opis": "grzbiet języka wśród brodawek",
-   "tor": "p-jama-ustna",
-   "s": 0.54
-  },
-  "t": "Brodawki języka: które rogowacieją",
-  "la": "papillae linguales",
-  "en": "Keratinisation of lingual papillae",
-  "kr": "Brodawki nitkowate są silnie zrogowaciałe i nie mają kubków smakowych, grzybowate rogowacieją tylko lekko, a liściaste i okolone wcale. Rowy okolonych stale płuczą surowicze gruczoły von Ebnera.",
-  "wi": "Wszystkie cztery rodzaje to uwypuklenia śluzówki z rdzeniem z blaszki właściwej, rozsiane na przednich dwóch trzecich grzbietu, przed bruzdą w kształcie litery V. Za nią leżą już migdałki językowe.\n\nRozpoznanie w mikroskopie: nitkowate to ostre stożki w czapie keratyny, najliczniejsze; dają szarobiały kolor i tarkę potrzebną przy żuciu. Grzybowate mają wąską szyjkę, szeroki wierzch i mocno ukrwiony rdzeń, więc na żywym języku wyglądają jak czerwone kropki. Liściaste to równoległe grzbiety na brzegach, u starszych ludzi szczątkowe. Okolonych jest 8–12, mają 1–3 mm i głęboki rów, a każda nosi na boku około 250 kubków.\n\nDo rowu uchodzą przewody małych gruczołów surowiczych (von Ebnera). Strumień płynu zmywa resztki, żeby można było poczuć nowy smak, a zawarta w nim lipaza nie dopuszcza do powstania tłustego nalotu na kubkach. Choć brodawki okolone leżą przed bruzdą, smak z nich niesie nerw językowo-gardłowy (IX), a z reszty przednich dwóch trzecich struna bębenkowa (VII).\n\nSkojarzenia kliniczne: białe plamy na bokach języka może wywołać wirus Epsteina-Barr, a pleśniawki na grzbiecie, u niemowląt i osób z niedoborem odporności, drożdżak Candida.",
-  "punkty": [
-   "nitkowate: silne rogowacenie, bez kubków",
-   "grzybowate: lekkie rogowacenie",
-   "liściaste i okolone: miękki wierzch",
-   "8–12 okolonych, ok. 250 kubków na każdej",
-   "gruczoły von Ebnera płuczą rowy"
-  ],
-  "tab": [
-   [
-    "Brodawka",
-    "Rogowacenie",
-    "Kubki smakowe"
-   ],
-   [
-    "nitkowata",
-    "silne",
-    "brak"
-   ],
-   [
-    "grzybowata",
-    "lekkie",
-    "nieliczne"
-   ],
-   [
-    "liściasta",
-    "brak",
-    "na bokach grzbietów"
-   ],
-   [
-    "okolona",
-    "brak",
-    "najwięcej"
-   ]
-  ],
-  "str": "318–319, 348–349",
-  "polacz": [
-   "k-jezyk-nitkowate",
-   "k-jezyk-grzybowate"
-  ],
-  "swiat": "Na grzbiecie języka twarde, białawe stożki obok miękkich, różowych kopułek i wałów; maskotka czuje różnicę, skacząc po nich (twarde dźwięczą, miękkie uginają się).",
-  "zast": [
-   "k-d-jezyk-rogi"
-  ]
- },
- {
-  "id": "k-d-panetha",
-  "zr": "J",
-  "kraina": "czcze",
-  "miejsce": {
-   "typ": "gruczol",
-   "opis": "dno krypty jelitowej",
-   "tor": "p-jelito-czcze",
-   "s": 0.54
-  },
-  "t": "Dno krypty: komórki Panetha i tempo odnowy",
-  "la": "cellulae Paneth, renovatio epithelii",
-  "en": "Paneth cells and epithelial renewal",
-  "kr": "Komórki Panetha na dnie krypt sypią lizozym, fosfolipazę A2 i defensyny; gdy ich brak, bakterii przybywa. Powyżej dzielą się komórki macierzyste, a zahamowanie odnowy przerzedza nabłonek jednowarstwowy walcowaty.",
-  "wi": "W HE komórkę Panetha poznasz od razu: piramidalna, na samym dnie, z dużymi czerwonoróżowymi (kwasochłonnymi) ziarnami nad jądrem. To komórka egzokrynna z bogatą siateczką szorstką. Opróżnia ziarna do światła krypty, gdy wyczuje składniki bakterii. Lizozym tnie peptydoglikan ich ściany, fosfolipaza i defensyny rozrywają błonę. Ta odporność wrodzona osłania strefę podziałów.\n\nPrzypadek z egzaminu: mniej komórek Panetha oznacza najpewniej więcej drobnoustrojów w jelicie. Słaba praca tych komórek wiąże się między innymi z chorobą Crohna.\n\nKomórki nabłonka rodzą się w krypcie, pną się na kosmek i w ciągu tygodnia odpadają ze szczytu, każdej doby miliardami. Komórki Panetha, jako wyjątek, wędrują w dół i żyją tygodniami.\n\nDrugi przypadek: niektóre antybiotyki spowalniają tę wymianę, więc ubywa właśnie walcowatej wyściółki. Tak samo, tylko mocniej, działają cytostatyki i napromienianie: kosmki karłowacieją, pojawia się biegunka i zapalenie błon śluzowych.",
-  "punkty": [
-   "Panetha: dno krypty, kwasochłonne ziarna",
-   "lizozym, fosfolipaza A2, defensyny",
-   "mniej Panetha: więcej bakterii",
-   "odnowa nabłonka w ciągu tygodnia",
-   "zahamowane podziały: ubytek wyściółki"
-  ],
-  "klin": "Mukozytis po chemioterapii to skutek zatrzymania podziałów w kryptach.",
-  "str": "338, 340, 348–349",
-  "polacz": [
-   "k-jc-paneth",
-   "k-jc-macierzyste"
-  ],
-  "swiat": "Na dnie krypty komórki Panetha wyrzucają świecące ziarnistości, które rozbijają drobne pałeczki bakterii; na szczycie kosmka obok komórki odklejają się, a gdy od dołu długo nikt nie nadchodzi, pojawia się prześwit.",
-  "zast": [
-   "k-d-panetha",
-   "k-d-antybiotyk"
-  ]
- },
- {
-  "id": "k-d-zeby",
-  "zr": "J",
-  "kraina": "usta",
-  "miejsce": {
-   "typ": "komorka",
-   "opis": "zębina zęba, wśród kanalików",
-   "tor": "p-jama-ustna",
-   "s": 0.36
-  },
-  "t": "Przypadek: opalizujące mleczaki i wadliwa zębina",
-  "la": "dentinum, dentinogenesis imperfecta",
-  "en": "Dentine disorder",
-  "kr": "Opalizujące, kruche zęby z dużą komorą i rzadkimi, krzywymi kanalikami to wada zębiny: zmineralizowanego kolagenu, który robią odontoblasty z grzebienia nerwowego. Szkliwo odpryskuje, bo nie ma dobrej podpory.",
-  "wi": "Czternastomiesięcznej dziewczynce wyrosły mleczaki o perłowym połysku, pobrużdżone i obłamane. RTG: korony jak bańki, korzenie nitkowate, komora za szeroka. Pod mikroskopem tkanka wokół miazgi ma kanaliki bezładne i daleko od siebie. Uszkodzona jest więc zębina.\n\nPrawidłowa zawiera ok. 70% hydroksyapatytu (jest twardsza od kości), a resztę stanowią głównie kolagen typu I i proteoglikany. Odontoblasty wylewają miękką prezębinę, która po mniej więcej dobie wapnieje dzięki pęcherzykom macierzy. Cofając się ku środkowi, zostawiają w kanaliku długą wypustkę (włókno Tomesa). Żyją dalej w dojrzałym zębie, dokładają warstwy i naprawiają szkody.\n\nDla porównania szkliwo to 96% minerału bez kolagenu, produkt ameloblastów pochodzenia ektodermalnego. Przy chorobie samego szkliwa kanaliki pod spodem byłyby równe.\n\nObraz pasuje do dentinogenesis imperfecta, która bierze się z mutacji genu sialofosfoproteiny zębiny (DSPP) albo kolagenu I; w tym drugim wypadku towarzyszy wrodzonej łamliwości kości.",
-  "punkty": [
-   "zębina: kolagen I i ok. 70% minerału",
-   "odontoblasty z grzebienia nerwowego",
-   "kanaliki z włóknami Tomesa",
-   "szkliwo: 96% minerału, ameloblasty",
-   "mutacja DSPP lub kolagenu I"
-  ],
-  "tab": [
-   [
-    "Cecha",
-    "Zębina",
-    "Szkliwo"
-   ],
-   [
-    "Minerał",
-    "ok. 70%",
-    "96%"
-   ],
-   [
-    "Białko",
-    "kolagen I",
-    "amelogenina, bez kolagenu"
-   ],
-   [
-    "Komórki",
-    "odontoblasty",
-    "ameloblasty"
-   ],
-   [
-    "Pochodzenie",
-    "grzebień nerwowy",
-    "ektoderma"
-   ]
-  ],
-  "klin": "Kruche, opalizujące zęby i nieregularne kanaliki wskazują na wadę zębiny, nie szkliwa.",
-  "str": "321–322, 349",
-  "polacz": [
-   "k-zab-odontoblasty",
-   "k-zab-wypustki"
-  ],
-  "swiat": "Obok zdrowej zębiny z równymi kanalikami fragment z poplątanymi, rzadkimi kanalikami i pęknięciem; porównanie w jednym miejscu, bez krwi.",
-  "zast": [
-   "k-d-zeby"
-  ]
- },
- {
-  "id": "k-d-b12",
-  "zr": "J",
-  "kraina": "dno-trzon",
-  "miejsce": {
-   "typ": "komorka",
-   "opis": "komórki okładzinowe w gruczole trzonu",
-   "tor": "p-zoladek",
-   "s": 0.59
-  },
-  "t": "Trzon żołądka i zagadka witaminy B12",
-  "la": "gaster, anaemia perniciosa",
-  "en": "Pernicious anaemia and gastric wall",
-  "kr": "Autoprzeciwciała niszczą komórki okładzinowe: znika czynnik wewnętrzny i kwas, B12 nie wchłania się w jelicie krętym, rozwija się niedokrwistość megaloblastyczna. Sam żołądek poznasz po dołkach i trzech warstwach mięśni.",
-  "wi": "Kobieta, 39 lat: blada, zadyszana, zmęczona, z szybkim tętnem, biegunką i utratą węchu. Krwinki czerwone są za duże, retikulocytów mało, B12 niska, test Schillinga (ile znakowanej witaminy się wchłonie) wypada źle. Bez kobalaminy erytroblasty nie nadążają z syntezą DNA, więc rosną, a rzadko się dzielą. Cierpią też osłonki mielinowe. Czynnik wewnętrzny (glikoproteina) łączy się z witaminą, a cały kompleks wychwytują receptory (kubilina) w końcowym jelicie krętym. Zapasy w wątrobie wystarczają na lata, więc objawy przychodzą późno.\n\nSprawcą są przeciwciała przeciw komórkom okładzinowym (i ich pompie H⁺/K⁺) oraz przeciw czynnikowi wewnętrznemu. Gdy gruczoły zanikają, treść przestaje być kwaśna, a komórki G bez hamulca zalewają krew gastryną. Witaminę podaje się z pominięciem jelita, zwykle domięśniowo. Zdrowa komórka okładzinowa jest duża, różowa od mitochondriów, z jądrem w środku i kanalikami w głąb cytoplazmy; pobudzają ją acetylocholina, gastryna i histamina.\n\nCała ściana na preparacie: powierzchniowe komórki śluzowe, dołki i gruczoły (w dnie i trzonie z okładzinowymi i głównymi, we wpuście i odźwierniku śluzowe), podśluzowa bez znaków szczególnych, mięśniówka z trzema słabo odgraniczonymi warstwami (od środka: skośna, okrężna, podłużna) i surowicza.",
-  "punkty": [
-   "okładzinowe: HCl i czynnik wewnętrzny",
-   "B12 potrzebna do syntezy DNA",
-   "MCV w górę, retikulocyty w dół",
-   "achlorhydria i wysoka gastryna",
-   "żołądek: dołki, trzy warstwy mięśni"
-  ],
-  "tab": [
-   [
-    "Badanie",
-    "Wynik",
-    "Norma"
-   ],
-   [
-    "hematokryt",
-    "32%",
-    "36,1–44,3%"
-   ],
-   [
-    "MCV",
-    "102 fl",
-    "78–98 fl"
-   ],
-   [
-    "retikulocyty",
-    "0,3%",
-    "0,5–2,0%"
-   ],
-   [
-    "witamina B12",
-    "95 pg/ml",
-    "200–900 pg/ml"
-   ]
-  ],
-  "klin": "Przeciwciała przeciw komórkom okładzinowym: brak czynnika wewnętrznego, niedobór B12, duże krwinki.",
-  "str": "326, 330–332, 347, 350",
-  "polacz": [
-   "k-czynnik-wewnetrzny",
-   "k-okladzinowa"
-  ],
-  "swiat": "W gruczole kilka różowych komórek okładzinowych otoczonych małymi, świecącymi „przeciwciałami”; obok blade, przygaszone światło.",
-  "zast": [
-   "k-d-b12",
-   "k-d-tab-zoladek"
   ]
  },
  {

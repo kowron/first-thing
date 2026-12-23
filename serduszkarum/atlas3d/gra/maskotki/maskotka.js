@@ -405,7 +405,7 @@ export function maskotka(THREE, opcje = {}) {
   const NAZWY = 'ox oy oz ow bx by bz brx bry brz s sx sz krx kry krz gy gz grx gry grz la lb ll pa pb pl slx sly slz slr spx spy spz spr ul up uo op oy2 oc lg ld zr us ot ok ex ey pu gr'.split(' '), I = Object.fromEntries(NAZWY.map((n, i) => [n, i])), NP = NAZWY.length
   // ox oy oz ow: całe ciało (przesunięcie, obrót wokół pionu) · b…: miednica · s: rozciągnięcie w pionie · k: klatka · g: głowa · l/p a b l: łapka (do przodu, na bok, łokieć) · sl/sp: stopy · ul up uo: uszy w górę / w tył · op oy2 oc: ogon góra / bok / zwinięcie · lg ld: powieki · zr źrenice · us ot ok: buzia · ex ey: spojrzenie · pu: napuszenie · gr: ciężar uszu
   const poza = () => { const p = {}; for (const n of NAZWY) p[n] = 0; return p }, zero = p => { for (const n of NAZWY) p[n] = 0; p.la = p.pa = 0.22; p.lb = p.pb = 0.42; p.ll = p.pl = 0.45; p.lg = 0.13; p.zr = 1; p.us = 0.6; p.gr = 1; return p }
-  const RUCHY = ['stoi', 'idzie', 'biegnie', 'przysiad', 'wgore', 'szczyt', 'spada', 'laduje', 'slizg', 'ciasno', 'plywa', 'unosi', 'nurkuje', 'siedzi'], P = Object.fromEntries(RUCHY.map(r => [r, zero(poza())])), w = Object.fromEntries(RUCHY.map(r => [r, 0])); w.stoi = 1
+  const RUCHY = ['stoi', 'idzie', 'biegnie', 'przysiad', 'wgore', 'szczyt', 'spada', 'laduje', 'slizg', 'ciasno', 'plywa', 'unosi', 'nurkuje', 'siedzi', 'kulka'], P = Object.fromEntries(RUCHY.map(r => [r, zero(poza())])), w = Object.fromEntries(RUCHY.map(r => [r, 0])); w.stoi = 1
   const X = zero(poza()), G = zero(poza()) // X – suma, G – wygładzona
   const e1 = new T.Euler(), q1 = Q(), q2 = Q(), q3 = Q(), v1 = V3(), v2 = V3(), v3 = V3(), v4 = V3(), m1 = new T.Matrix4(), m2 = new T.Matrix4()
   // stopy idące za miednicą (pływanie, lot): (x, y, z) w układzie miednicy
@@ -443,6 +443,8 @@ export function maskotka(THREE, opcje = {}) {
     // przeciskanie: wąsko i długo, łapki przed sobą, wiercenie
     { p = zero(P.ciasno); const q = t * TAU * 1.5, m = 0.35 + 0.65 * gl(0, 0.2, st.ruch), a = sin(q) * m, b = cos(q) * m; stopa(p, 'sl', f, 0.6, 0.05 * drep, 0.03, 0); stopa(p, 'sp', f + 0.5, 0.6, 0.05 * drep, 0.03, 0); p.slx = 0.045; p.spx = -0.045; p.sx = -0.38; p.sz = 0.16; p.s = -0.10 + 0.04 * sin(q * 2); p.brx = -0.32; p.bry = 0.20 * a; p.brz = 0.10 * b; p.kry = -0.28 * a; p.krz = -0.10 * b; p.grx = 0.24; p.gry = 0.18 * a; p.grz = 0.14 * b; p.bz = 0.02 * sin(q * 2)
       p.la = 1.75 + 0.5 * a; p.pa = 1.75 - 0.5 * a; p.lb = p.pb = 0.12; p.ll = p.pl = 0.3; p.uo = 1; p.ul = p.up = -0.35; p.op = -0.2; p.oy2 = 0.5 * a; const zerk = gl(0.55, 0.9, sin(q * 0.5)); p.lg = mix(0.97, 0.1, zerk); p.ld = mix(0.75, 0.2, zerk); p.us = 0.3; p.pu = -0.35 }
+    // kulka (przeciskanie przez zwieracz, wskakiwanie do dołka): głowa do brzucha, łapki i stopy podkulone, uszy po sobie, ogon zawinięty; całość mieści się w kuli wokół y = 0,43
+    { p = zero(P.kulka); const q = sin(t * 7) * 0.02; p.by = 0.055; p.bz = 0.045; p.brx = 0.10; p.krx = -0.42 + q; p.gy = -0.125; p.gz = -0.045; p.grx = -0.62; p.s = -0.10; p.sx = 0.06; p.sz = 0.02; p.la = p.pa = 1.15; p.lb = p.pb = -0.22; p.ll = p.pl = 1.05; stopaZa(p, -1, -0.065, -0.115, -0.155, 0.95); stopaZa(p, 1, 0.065, -0.115, -0.155, 0.95); p.uo = 1; p.ul = p.up = -0.45; p.op = -0.9; p.oc = 0.6; p.lg = 0.97; p.ld = 0.8; p.us = 0.8; p.pu = 0.30; p.gr = 0.2 }
     // pływanie pieskiem: łapki kopią na zmianę, głowa nad powierzchnią
     const pf = st.plywFaza
     { p = zero(P.plywa); const b = sin(TAU * pf), c = cos(TAU * pf); p.by = 0.10 + 0.014 * sin(TAU * pf * 2); p.bz = 0.10; p.brx = -1.02 + 0.04 * sin(TAU * pf * 2); p.brz = 0.10 * b; p.bry = 0.06 * c; p.krx = 0.18; p.krz = -0.08 * b; p.grx = 0.86 + 0.05 * cos(TAU * pf * 2); p.grz = -0.05 * b; p.gy = 0.02
@@ -562,6 +564,7 @@ export function maskotka(THREE, opcje = {}) {
     st.gvy = we.vy ?? 0; bezwladnosc(dt)
     const plyw = !!we.plyw, nurk = plyw && !!(we.nurk || we.nurkuje), slizg = !!we.slizg && !plyw, ciasno = og(+(we.ciasno ?? we.przeciska) || 0), ruchC = og(+we.ruch || 0), biegC = ruchC > 0.05 ? og(we.bieg === true ? 1 : +we.bieg || 0) : 0, skC = we.skret != null ? og(we.skret, -1, 1) : og(-sw.om / 3.2, -1, 1)
     st.nurk = nurk; st.ruch += (ruchC - st.ruch) * wsp(dt, 0.09); st.bieg += (biegC - st.bieg) * wsp(dt, 0.12); st.skret += (skC - st.skret) * wsp(dt, 0.11); st.ciasno += (ciasno - st.ciasno) * wsp(dt, ciasno > st.ciasno ? 0.13 : 0.07)
+    st.kulka = (st.kulka || 0) + (og(+we.kulka || 0) - (st.kulka || 0)) * wsp(dt, 0.06)
     const v = we.v != null ? abs(we.v) : ruchC * mix(PRED.chod, PRED.bieg, st.bieg), dv = v - st.v; st.v += dv * wsp(dt, 0.08); st.wiatr = og(st.v * 0.34 + (slizg ? 1.1 : 0), 0, 1.5) * (plyw ? 0.25 : 1)
 
     // ── skok ──
@@ -590,7 +593,8 @@ export function maskotka(THREE, opcje = {}) {
     else if (slizg) cel.slizg = 1
     else { const idz = max(gl(0.02, 0.35, st.ruch), gl(0, 0.3, drepcze) * 0.8), b = we.v != null || PRED.chod > 1.6 ? max(gl(1.25, 2.2, st.v), 0) : gl(0.15, 0.9, st.bieg); cel.stoi = 1 - idz; cel.idzie = idz * (1 - b); cel.biegnie = idz * b; const lad = (1 - gl(0.05, 0.34, st.odLad)) * og(st.sila || 0) * (1 - 0.45 * idz); for (const r of ['stoi', 'idzie', 'biegnie']) cel[r] *= 1 - lad; cel.laduje = lad
       if (st.faza_sk === 'przysiad') { for (const r of RUCHY) cel[r] *= 0.1; cel.przysiad = 0.9 } if (senny && !aktywny) { cel.siedzi = cel.stoi; cel.stoi = 0 } const c = gl(0, 1, st.ciasno); if (c > 0.001) { for (const r of RUCHY) cel[r] *= 1 - c; cel.ciasno = c } }
-    let suma = 0; for (const r of RUCHY) { const tau = r === 'przysiad' ? 0.035 : st.wPow || st.odLad < 0.12 ? 0.05 : r === 'siedzi' && senny ? 0.35 : plyw ? 0.14 : 0.085; w[r] += (cel[r] - w[r]) * wsp(dt, tau); suma += w[r] } let naj = 'stoi'
+    { const c = gl(0, 1, st.kulka); if (c > 0.001) { for (const r of RUCHY) cel[r] = (cel[r] || 0) * (1 - c); cel.kulka = c } }
+    let suma = 0; for (const r of RUCHY) { const tau = r === 'kulka' ? 0.05 : r === 'przysiad' ? 0.035 : st.wPow || st.odLad < 0.12 ? 0.05 : r === 'siedzi' && senny ? 0.35 : plyw ? 0.14 : 0.085; w[r] += (cel[r] - w[r]) * wsp(dt, tau); suma += w[r] } let naj = 'stoi'
     pozy(dt); for (const n of NAZWY) X[n] = 0; for (const r of RUCHY) { const a = w[r] / suma; if (a > (w[naj] / suma)) naj = r; if (a < 0.002) continue; const p = P[r]; for (const n of NAZWY) X[n] += p[n] * a } zd.stan = naj
 
     // ── rozglądanie: oczy wyprzedzają głowę ──
