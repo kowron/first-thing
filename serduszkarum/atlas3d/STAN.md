@@ -104,3 +104,4 @@
 - 22:50: Ciałko 1798062624-d95d (296 plików): atlas – powrót z podwidoku do narządu, „‹ Wątroba”, krzyżyk zostawia rząd widoków.
 - 22:54: próba 7 (k5, sha1 f212414c) na prywatnej stronie: gardło, podpisy, fizyka F2.
 - 22:56: k5 sprawdzone (podpisy widać, gardło lepsze; mm 112 do poprawy). Czekam na uwagi użytkownika.
+- 23:00: PODPISY skończone (185 struktur, 3084 miejsca); resztki w dzienniku GRA-PO-TABLECIE.md. Szczelina przy języku = pod migdałkiem podniebiennym.

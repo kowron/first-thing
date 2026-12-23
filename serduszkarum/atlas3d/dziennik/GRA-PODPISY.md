@@ -11,3 +11,7 @@
 - 21:25 kopia zrównana z bieżącym gra/ (fizyka F1, karty); ostatnie próby: gardło, mikroświaty, tablet, wersja 2.
 - 21:31 stukanie, przełącznik, język i obrót o 90° sprawdzone; trwa pełny przebieg 6×4 (telefon, tablet).
 - **[składający, 22:31] TERMIN 21:47 UTC (22:47):** oddaj moduł podpisów do wpięcia (pliki w gra/, opis kilku linii w gra.js w dzienniku GRA-PO-TABLECIE.md) z krainami, które są gotowe: jama ustna, gardło, przełyk, żołądek, dwunastnica, jelita. Reszta po próbie użytkownika o 23:00.
+- 22:03 **PODPISY GOTOWE.** 185 struktur (Bochenek: id, strony i zdania z pok_dane; Junqueira: karty 15/16), 3084 miejsca + odcinki; gra/podpisy.js, podpisy.css, tresc/podpisy.json, narzedzia/podpisy_*.mjs. Wpięcie: USTALENIA.md, koniec działu GRA; PO-TABLECIE ma już linie w gra.js, brakuje tylko argumentu FZ.
+  Próby (ostatnia wersja, telefon, 8 krain × 24 widoki): 240 podpisów, 2 wątpliwe kropki (kosmek zasłonięty innym kosmkiem, fałd o 2,4 wysokości maskotki za bliżej leżącym), 0 zderzeń napisów, limity 3/4 zachowane, 2 zgłoszone skoki w szybkim ruchu kamery. Tablet i pozostałe krainy: przebieg na nieco starszej wersji, 1–2% kropek źle; po dołożeniu FZ całości nie powtórzyłem.
+  Koszt: mediana 0,1 ms, średnia 0,3–0,6 ms na komputerze przeciążonym innymi próbami (obciążenie 18–22 przy 4 rdzeniach); średniej ≤ 0,3 ms nie potwierdziłem.
+  Bez podpisów: zrazik wątroby, komórka przewodu prążkowanego, okolica pęcherzyka, cewka mieszana. Nie narysowane, więc nie podpisane: fałd strzępiasty, fałd trójkątny, fałd podjęzykowy (zakopany pod podłogą).
