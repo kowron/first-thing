@@ -171,7 +171,7 @@
        "typ": "grupa",
        "s": "270–272",
        "i": "Cztery kształty z ryciny 180, ustawione obok siebie jako modele. Różni je to, skąd odchodzi wyrostek: im silniej rozrosła się ściana przednia i boczna (prawa), tym bardziej wyrostek jest odsunięty ku tyłowi i ku ujściu jelita cienkiego.",
-       "pow": "modele poglądowe obok siebie",
+       "pow": "modele poglądowe",
        "c": [
         {
          "id": "p-slepe-ksztalt-1",
@@ -439,7 +439,7 @@
        "typ": "przekroj",
        "s": "275",
        "i": "Przekrój poprzeczny jak na rycinie 182. Od zewnątrz: błona surowicza, gruba błona mięśniowa z równomierną warstwą podłużną (taśmy tylko w 5%) i okrężną, tkanka podśluzowa, błona śluzowa pełna grudek chłonnych.",
-       "pow": "10",
+       "pow": "5",
        "c": [
         {
          "id": "p-wyrostek-surowicza",
@@ -449,7 +449,7 @@
          "typ": "warstwa",
          "s": "275",
          "i": "Otrzewna obejmująca wyrostek z zewnątrz; przy krezeczce jej blaszki odchodzą na boki.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-wyrostek-podluzna",
@@ -459,7 +459,7 @@
          "typ": "warstwa",
          "s": "275",
          "i": "Równomierna na całym obwodzie – inaczej niż w okrężnicy, gdzie skupia się w taśmach.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-wyrostek-okrezna",
@@ -469,7 +469,7 @@
          "typ": "warstwa",
          "s": "275",
          "i": "Wewnętrzna, stosunkowo gruba warstwa błony mięśniowej.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-wyrostek-podsluzowa",
@@ -479,7 +479,7 @@
          "typ": "warstwa",
          "s": "275",
          "i": "Sięgają do niej grudki chłonne, które przebijają blaszkę mięśniową błony śluzowej.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-migdalek-jelitowy",
@@ -489,7 +489,7 @@
          "typ": "grudki",
          "s": "275",
          "i": "Liczne, duże grudki ułożone wokół światła pod nabłonkiem. Z powodu podobieństwa do migdałków wyrostek nazwano migdałkiem jelitowym; jego istotna czynność nie jest wyjaśniona.",
-         "pow": "10",
+         "pow": "5",
          "alias": [
           "migdałek jelitowy"
          ]
@@ -501,7 +501,7 @@
          "typ": "jama",
          "s": "274–275",
          "i": "Wąskie; czasem niedrożne w części przebiegu, a w 2–3% nie ma go wcale. Z wiekiem zarasta częściej.",
-         "pow": "10"
+         "pow": "5"
         }
        ]
       }
@@ -1050,7 +1050,7 @@
        "typ": "grupa",
        "s": "279–281",
        "i": "Wycinek ściany zdjęty schodkowo warstwa po warstwie, z jedną taśmą i jednym fałdem półksiężycowatym (por. ryc. 185).",
-       "pow": "10",
+       "pow": "5",
        "c": [
         {
          "id": "p-okr-surowicza",
@@ -1060,7 +1060,7 @@
          "typ": "warstwa",
          "s": "279",
          "i": "Otrzewna trzewna, gruba na ok. 0,1 mm, taka sama jak na jelicie cienkim.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-podluzna",
@@ -1070,7 +1070,7 @@
          "typ": "warstwa",
          "s": "277, 279",
          "i": "Zewnętrzna. Skupiona w trzech taśmach, między nimi bardzo skąpa.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-splot-auerbacha",
@@ -1080,7 +1080,7 @@
          "typ": "nerw",
          "s": "287",
          "i": "Między obiema warstwami mięśni; kieruje ich ruchami.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-okrezna",
@@ -1090,7 +1090,7 @@
          "typ": "warstwa",
          "s": "277–279",
          "i": "Wewnętrzna, ciągła, cieńsza niż w jelicie cienkim. Wchodzi w fałdy półksiężycowate – jej skurcz je wytwarza.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-podsluzowa",
@@ -1100,7 +1100,7 @@
          "typ": "warstwa",
          "s": "279",
          "i": "Nie różni się od podśluzowej jelita cienkiego; sięgają do niej grudki chłonne.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-splot-meissnera",
@@ -1110,7 +1110,7 @@
          "typ": "nerw",
          "s": "287",
          "i": "W tkance podśluzowej; unerwia błonę śluzową.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-sluzowa",
@@ -1120,7 +1120,7 @@
          "typ": "warstwa",
          "s": "279–281",
          "i": "Gładka, bez kosmków, więc bez aksamitnego wyglądu jelita cienkiego.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-gruczoly",
@@ -1130,7 +1130,7 @@
          "typ": "gruczol",
          "s": "279, 281",
          "i": "Bardzo liczne, gęste, proste cewki, dłuższe niż w jelicie cienkim, pełne komórek kubkowych; wydzielają dużo śluzu.",
-         "pow": "10"
+         "pow": "5"
         },
         {
          "id": "p-okr-grudki",
@@ -1140,7 +1140,7 @@
          "typ": "grudki",
          "s": "279",
          "i": "Małe, okrągławe wyniosłości na gładkiej śluzówce; wnikają w głąb tkanki podśluzowej.",
-         "pow": "10"
+         "pow": "5"
         }
        ]
       }

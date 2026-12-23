@@ -50,7 +50,7 @@ for E in (W2[1], W3[1], W4[1]):
     q = R.P[0]; mapa = {}
     for n, e in enumerate(E):
         od = e['od']; k = {x: e[x] for x in ('p', 'lt', 'widok', 'bar', 'kol') if e.get(x) is not None}; s_ = SC_R.get(e['i']) or (dict(mm=46, widok=[-14, 28], pokaz=[x for x in ZR if x in B], ukryj=['p-watroba']) if e['i'] in ZR else None); mapa[n] = len(q.e)
-        q.linia(e['i'], 'S', e['P'], e['r'], **{x: y for x, y in k.items() if x != 'kol'}, **({'sc': s_} if s_ else {})); c = q.e[-1]; c.pop('l', None); c.update({'kol': k['kol']} if 'kol' in k else {}); c['od'] = [mapa[od[0]], od[1]] if isinstance(od, list) else od
+        q.linia(e['i'], 'S', e['P'], e['r'], **{x: y for x, y in k.items() if x != 'kol'}, **({'sc': s_} if s_ else {})); c = q.e[-1]; c.pop('l', None); c.update({'kol': k['kol']} if 'kol' in k else {}); c.update({'bar': 'zyla-wrotna'} if e['i'].startswith('p-w-zz-') or e['i'] == 'p-w-zyla-burowa' else {}); c['od'] = [mapa[od[0]], od[1]] if isinstance(od, list) else od
 for p in W1[2]+W2[3]+W3[3]+W4[3]: R.punkt(p['i'], 'S', p['x'], n=p.get('n'), r=p.get('r'), **{k: p[k] for k in ('p', 'lt', 'widok') if k in p}, sc=dict(mm=230 if 'punkt' in p['i'] else 110))
 ZW = ['p-w-zz-zoladkowo-watrobowe', 'p-w-zz-przeponowe', 'p-w-zz-pecherzykowe', 'p-w-zyla-burowa']
 # ——— sceny pozycji zbiorczych

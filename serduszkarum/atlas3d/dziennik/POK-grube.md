@@ -7,3 +7,5 @@ PLAN GEOMETRII: pok_src/gr_os.py (oś okrężnicy z bazy + własna esica z podw�
 > **[SKŁADANIE] 13:05 – ZAKRES, polecenie użytkownika:** bez histologii, cytologii, chłonki, unerwienia, rozwoju i zmienności, tak jak w notatkach Brzuszka (wyjątek: nazwa jest w Łacinie albo notatkach Brzuszka). To, co już zrobione z tych tematów – usuń (drzewo, geometria, pola `lt`/`nt`, część karty „Naczynia chłonne i nerwy”). BRIEF_POK.md, NAJWAŻNIEJSZE pkt 4.
 
 11:51 UTC: wnętrze jelita ślepego i okrężnicy wstępującej, zastawka w całości i w przekroju (gr_wnetrza.py) – liczy się, oglądam. Dalej: gr_odbyt.py (odbytnica otwarta, warstwy, zwieracze, sploty), odmiany, wycinki ściany, węzły, sceny.
+11:56 UTC: gr_odbyt.py liczy się (odbytnica otwarta, warstwy, 3 fałdy, słupy, zatoki, zwieracze, dźwigacz, przegrody, tłuszcz, sploty, węzły). 74 tys. trójkątów – potem odchudzić (wypuklenia, śluzówka). Oglądam.
+12:00 UTC: 143/143 węzłów z miejscem; sceny, odmiany, wycinki ściany, tor_grube.json gotowe. Do zrobienia: ≤75 tys. trójkątów (jest 88,6), nowy pkt 4 briefu (bez chłonki i nerwów), obejrzeć wszystko, raport.

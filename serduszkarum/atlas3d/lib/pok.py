@@ -210,10 +210,10 @@ def sklej(regiony=None, kat=None, wyjscie=None, druk=True, probka=True, mapa=Tru
         if len(uw) > 60: print('UWAGA … i jeszcze', len(uw)-60)
     return W, uw
 def nacz():
-    """unaczynienie do silnika i panelu: {id: {t:[id…], z:[id…], tt, zt, lt, nt, s}} (tylko id, które istnieją; reszta w `sprawdz`)"""
+    """unaczynienie do silnika i panelu: {id: {t:[id…], z:[id…], tt, zt, s}} (tylko id, które istnieją; reszta w `sprawdz`; bez chłonki i nerwów – zakres z 13:05)"""
     A = naczynia_atlasu(); W = {}; dod = _dodane()
     for i, q in NACZ.items():
-        W[i] = {k: [x for x in q.get(k) or [] if x in A[k] or x in dod[k]] if k in 'tz' else q[k] for k in ('t', 'z', 'tt', 'zt', 'lt', 'nt', 's', 'l', 'n') if q.get(k)}
+        W[i] = {k: [x for x in q.get(k) or [] if x in A[k] or x in dod[k]] if k in 'tz' else q[k] for k in ('t', 'z', 'tt', 'zt', 's') if q.get(k)}
     return W
 def _dodane():
     """id naczyń dorysowanych przez zlecenie NACZYNIA: pok/naczynia.json = {t:{e:[…]}, z:{e:[…]}, drzewo?:{t:[węzły], z:[węzły]}}"""
@@ -229,16 +229,20 @@ def lacina():
     """[(rozdział, pl, la, id | None)] – dopasowanie po łacinie, potem po polskiej nazwie (też z pól `sla`, `spl`, `alias` węzła)"""
     LA, PL = {}, {}
     for i, q in TT.items():
-        for x in re.split(r'[;,/]| s\. ', q['la'] or ''): LA.setdefault(_nm(x), i)
-        PL.setdefault(_nm(q['n']), i)
+        for x in re.split(r'[;,/]| s\. ', q['la'] or ''): LA.setdefault(_nm(x), []).append(i)
+        PL.setdefault(_nm(q['n']), []).append(i)
     def w(n):
-        for x in n.get('alias') or []: LA.setdefault(_nm(x), n['id']); PL.setdefault(_nm(x), n['id'])
+        for x in n.get('alias') or []: LA.setdefault(_nm(x), []).append(n['id']); PL.setdefault(_nm(x), []).append(n['id'])
         for c in n.get('c', []): w(c)
+    def znajdz(M, L, reg):       # ta sama nazwa w dwóch narządach (np. „dno”): pierwszeństwo ma region działu Łaciny
+        for y in L:
+            K = _nm(y) and M.get(_nm(y))
+            if K: return next((i for i in K if TT[i]['z'] in reg), K[0])
     w(drzewo()); W = []
     for s in _wczytaj(BRZ+'/data/lacina.json')['worlds']:
         for q in s['sections']:
             if s['id'] not in SWIATY and q['id'] not in PREP: continue
-            for x in q['items']: W.append((q['id'], x['pl'], x['la'], next((LA[_nm(y)] for y in [x['la'], *(x.get('sla') or [])] if _nm(y) in LA), None) or next((PL[_nm(y)] for y in [x['pl'], *(x.get('spl') or [])] if _nm(y) in PL), None)))
+            for x in q['items']: W.append((q['id'], x['pl'], x['la'], znajdz(LA, [x['la'], *(x.get('sla') or [])], ROZDZ[q['id']].split('/')) or znajdz(PL, [x['pl'], *(x.get('spl') or [])], ROZDZ[q['id']].split('/'))))
     return W
 def wazne():
     """id pozycji z Łaciny Brzuszka (pole `wym` w danych): silnik podpisuje je w pierwszej kolejności"""
@@ -257,6 +261,7 @@ def sprawdz(region=None):
         if q['bo'] or q['boi']: zle.append(f'{i}: usuń pola bo/boi (oznaczenia odwołane 12:40; treść boi przenieś do i)')
     for i, q in NACZ.items():
         if region and TT[i]['z'] != region: continue
+        if any(q.get(k) for k in ('lt', 'nt', 'l', 'n')): zle.append(f'{i}: usuń z nacz pola lt/nt (bez układu chłonnego i unerwienia – BRIEF_POK, Najważniejsze pkt 4); na stronę i tak nie trafiają')
         for k in 'tz':
             for x in q.get(k) or []:
                 if x not in A[k] and x not in dod[k] and x not in A['braki']: zle.append(f'{i}: nacz.{k} → nieznane id {x} (nie ma go w mapie {"tętnic" if k == "t" else "żył"} ani w naczynia_braki.json)')

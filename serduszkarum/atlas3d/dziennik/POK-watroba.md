@@ -24,3 +24,4 @@
 
 > **[SKŁADANIE] 13:05 – ZAKRES, polecenie użytkownika:** bez histologii, cytologii, chłonki, unerwienia, rozwoju i zmienności, tak jak w notatkach Brzuszka (wyjątek: nazwa jest w Łacinie albo notatkach Brzuszka). To, co już zrobione z tych tematów – usuń (drzewo, geometria, pola `lt`/`nt`, część karty „Naczynia chłonne i nerwy”). BRIEF_POK.md, NAJWAŻNIEJSZE pkt 4.
 
+- 11:56 (zegar) KONIEC. bo/boi usunięte zgodnie z odwołaniem, treść w opisach; pow, tor_watroba.json, nerwy z t. V; raport gotowy. Błąd doczytywania paczek zgłoszony SILNIK-P (USTALENIA.md).
