@@ -20,7 +20,7 @@ export const Odkrywanie = {
   maNosny(e) { return this.nosne(e).some(h => h.pk.d.obiekty[h.ob].krO >= .3); },
   /** bryły narządów, na których leży pole: podana w danych albo znaleziona pod nim (pole na kilku odcinkach jelita, np. wypuklenia okrężnicy) */
   nosne(e) {
-    if (!e.lt || !e.N || e.pusta) return []; const E = this.A.E, kl = E.reduce((a, x) => a + (x.br && !x.pusta ? 1 : 0), 0); if (e.nosK === kl) return e.nosB; const r = (this.A.D[e.id] || {}).r, n = e.baza ? e.baza.n : e.n, h0 = e.rb >= 0 && E[e.rb].br && !E[e.rb].pusta ? E[e.rb] : null, jest = new Set(), krok = Math.max(1, Math.floor(n / 9)); let ile = 0;
+    if (!e.lt || !e.N || e.pusta) return []; const E = this.A.E, kl = this.C.paczki.length * 2 + (this.A.laduje ? 1 : 0); if (e.nosK === kl) return e.nosB; const r = (this.A.D[e.id] || {}).r, n = e.baza ? e.baza.n : e.n, h0 = e.rb >= 0 && E[e.rb].br && !E[e.rb].pusta ? E[e.rb] : null, jest = new Set(), krok = Math.max(1, Math.floor(n / 9)); let ile = 0;
     const pod = x => { let w = 0; for (let i = 0; i < n; i += krok) { const N = [0, 1, 2].map(k => e.N[3 * i + k]); for (const z of [1, -1]) { const h = this.promien(x, [0, 1, 2].map(k => e.P[3 * i + k] + z * N[k] * 3), N.map(v => -z * v), null); if (h && h.t < 10) { w++; jest.add(i); break; } } } return w; }; for (let i = 0; i < n; i += krok) ile++;
     const L = []; if (h0) { if (pod(h0)) L.push(h0); } else for (const x of E) if (x.br && !x.lt && !x.pusta && (this.A.D[x.id] || {}).r === r && NA_POW.test(x.br.bar) && !/^(dziaslo|szkliwo|zab|warga|otrzewna)$/.test(x.br.bar) && pod(x)) L.push(x);
     e.nosK = kl; e.nosB = jest.size >= ile * .5 ? L : []; return e.nosB;       // pole wiszące w świetle narządu (zachyłek gruszkowaty) nie ma pod sobą ściany: samo jest widoczną częścią

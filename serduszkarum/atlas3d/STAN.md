@@ -73,3 +73,5 @@
 - 18:58: użytkownik: 3–4 agentów (atlas i gra równolegle), cel: gra w końcowej wersji na tym limicie (18:40–23:40). Uruchomione wf_gra8.js (GRA-WYKONCZENIE1) i wf_gra7.js {co:[trzustka]}. Następne wolne miejsca: dokończenie SWIAT-WATROBA (obrazy, opis), treść rozdz. 16 (Sonnet), potem SCALENIE2 (wersja 2).
 - 19:12: użytkownik: zużyte dopiero 6% w 23 min, wolno 2 agentów więcej (do 6). Uruchomione SWIAT-SLINIANKI (wf_gra9.js) i treść rozdz. 16 (wf_gra10.js, naraz 1: G,E,F,H). Po zwolnieniu miejsca: SCALENIE2.
 - 19:46: użytkownik: „luzik, dopiero 17%, pracuj na ile agentów chcesz, jak tylko nie wchodzą sobie w drogę i nie zmienia to znacząco ilości kredytów”. Uruchomione SCALENIE2 (wf_gra11.js).
+- 19:47: SWIAT-SLINIANKI gotowe.
+- 19:50: SWIAT-TRZUSTKA gotowe. Uruchomiona treść W (wyspy, rozdz. 20 Junqueiry, 8–12 kart; wf_gra10.js czesci [W]).

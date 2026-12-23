@@ -74,7 +74,7 @@
   "la": "enzyma pancreatica; zymogena",
   "en": "Pancreatic enzymes and zymogens",
   "kr": "W soku płyną enzymy na białka, cukry, tłuszcze i kwasy nukleinowe. Te od białek są uśpione: włącznik działa dopiero w dwunastnicy, a pierwsza rusza trypsyna.",
-  "wi": "Sok trzustkowy to komplet narzędzi: proteazy do białek, α-amylaza do węglowodanów, lipazy do tłuszczów oraz nukleazy (DNA-aza i RNA-aza) do kwasów nukleinowych. Proteazy byłyby groźne dla samego gruczołu, więc komórki wypuszczają je w wersji nieczynnej, jako zymogeny: trypsynogen, chymotrypsynogen, proelastazę, kalikreinogen i prokarboksypeptydazy. Włącznik jest dopiero w jelicie. Enteropeptydaza w dwunastnicy rozcina trypsynogen i powstaje czynna trypsyna. Ta budzi następne proteazy, jedną po drugiej, jak przewracające się klocki domina.",
+  "wi": "Sok trzustkowy to komplet narzędzi: proteazy do białek, α-amylaza do węglowodanów, lipazy do tłuszczów, a do kwasów nukleinowych nukleazy, czyli DNA-azę i RNA-azę. Proteazy byłyby groźne dla samego gruczołu, więc komórki wypuszczają je w wersji nieczynnej, jako zymogeny: trypsynogen, chymotrypsynogen, proelastazę, kalikreinogen i prokarboksypeptydazy. Włącznik jest dopiero w jelicie. Enteropeptydaza w dwunastnicy rozcina trypsynogen i powstaje czynna trypsyna. Ta budzi następne proteazy, jedną po drugiej, jak przewracające się klocki domina.",
   "str": "357",
   "swiat": "W strumieniu soku unoszą się drobne, przygaszone bryłki enzymów; rozbłyskują i zaczynają działać dopiero po wypłynięciu do dwunastnicy.",
   "tab": [
@@ -204,7 +204,7 @@
   "la": "carcinoma pancreatis",
   "en": "Pancreatic cancer",
   "kr": "Rak trzustki wyrasta zwykle z komórek przewodów, najczęściej w głowie narządu. Długo nie daje objawów, dlatego rzadko udaje się go wcześnie wykryć.",
-  "wi": "Nowotwór trzustki zazwyczaj bierze początek z nabłonka przewodów, takiego jak ten pod twoimi łapkami. Może pojawić się w każdej części gruczołu, ale najczęściej w głowie, w sąsiedztwie dwunastnicy. Najgorsze jest to, że długo milczy: objawy przychodzą dopiero, gdy guz jest duży i zdążył dać zaawansowane przerzuty. Dlatego wczesne rozpoznanie zdarza się rzadko, a śmiertelność jest wysoka. Rozsiewaniu może sprzyjać to, że wokół przewodów i naczyń krwionośnych trzustki tkanki łącznej jest niewiele.",
+  "wi": "Nowotwór trzustki zazwyczaj bierze początek z nabłonka przewodów, takiego jak ten pod twoimi łapkami. Może pojawić się w każdej części gruczołu, ale najczęściej w głowie, w sąsiedztwie dwunastnicy. Najgorsze jest to, że długo milczy: objawy przychodzą dopiero, gdy guz jest duży i zdążył dać zaawansowane przerzuty. Dlatego wczesne rozpoznanie zdarza się rzadko, a śmiertelność jest wysoka. Rozsiewaniu może sprzyjać to, że przewody i naczynia trzustki mają wokół siebie mało tkanki łącznej.",
   "str": "356",
   "klin": "Rak trzustki: zwykle z komórek przewodów, najczęściej w głowie przy dwunastnicy; długo bez objawów, więc późno wykrywany i obarczony dużą śmiertelnością. Skąpa tkanka łączna może ułatwiać przerzuty."
  },
@@ -237,7 +237,7 @@
   "t": "Brodawka mniejsza – gdzie jesteś",
   "la": "papilla duodeni minor",
   "en": "Minor duodenal papilla",
-  "kr": "Sterczy w części zstępującej dwunastnicy, 2–3 cm powyżej brodawki większej i nieco do przodu; uchodzi na niej przewód dodatkowy.",
+  "kr": "Leży w części zstępującej dwunastnicy, 2–3 cm powyżej i nieco do przodu od brodawki większej; uchodzi na niej przewód dodatkowy.",
   "str": "III 252, 341"
  },
  {
@@ -298,7 +298,7 @@
   "la": "ductus interlobulares",
   "en": "Interlobular ducts",
   "kr": "To większy przewód między płacikami. Wyścielają go komórki walcowate, a im bliżej głównego przewodu, tym stają się wyższe.",
-  "wi": "Zszedłeś z głównej drogi do mniejszego przewodu, który biegnie w tkance łącznej między płacikami. Przewód międzypłacikowy odbiera sok z drobniejszych przewodów wewnątrzpłacikowych i oddaje go do przewodu głównego. Jego nabłonek tworzą komórki walcowate, ale nie wszędzie jednakowe: ich wysokość stopniowo rośnie w stronę ujścia. Gdy idziesz w głąb, ku pęcherzykom, korytarz się zwęża, a komórki pod łapkami robią się niższe. Po tym można poznać, w którą stronę płynie sok.",
+  "wi": "To już boczna droga: mniejszy przewód biegnący w tkance łącznej między płacikami. Przewód międzypłacikowy odbiera sok z drobniejszych przewodów wewnątrzpłacikowych i oddaje go do przewodu głównego. Jego nabłonek tworzą komórki walcowate, ale nie wszędzie jednakowe: ich wysokość stopniowo rośnie w stronę ujścia. Gdy idziesz w głąb, ku pęcherzykom, korytarz się zwęża, a komórki pod łapkami robią się niższe. Po tym można poznać, w którą stronę płynie sok.",
   "str": "356–357",
   "swiat": "Węższa rura z równym brukiem komórek walcowatych; w stronę pęcherzyków komórki coraz niższe, a przejrzysty sok płynie naprzeciw maskotce.",
   "polacz": [
@@ -383,10 +383,10 @@
    "u": 0.7
   },
   "t": "Wodorowęglanowy strumień",
-  "la": "ductus intercalatus – secretio",
+  "la": "",
   "en": "Bicarbonate-rich fluid",
   "kr": "Komórki wstawek wypuszczają dużo płynu z wodorowęglanami. Alkalizuje on enzymy z pęcherzyków i niesie je w stronę jelita.",
-  "wi": "Pęcherzyki dostarczają gęstą porcję białkowych enzymów, a wstawki dokładają do niej prawdziwy potok. Ich komórki wydzielają dużą objętość płynu bogatego w jony wodorowęglanowe (HCO3⁻). Ma on dwie role. Jest środkiem transportu: porywa enzymy hydrolityczne i prowadzi je przewodami aż do dwunastnicy. Jest też środkiem uspokajającym: alkalizuje otoczenie, dzięki czemu enzymy w drodze nie stają się czynne. Ten sam wodorowęglan przyda się jeszcze w jelicie, gdzie zobojętni kwaśną treść z żołądka.",
+  "wi": "Pęcherzyki dostarczają gęstą porcję białkowych enzymów, a wstawki dokładają do niej prawdziwy potok. Ich komórki dolewają obficie płynu z dużą zawartością jonów wodorowęglanowych (HCO3⁻). Ma on dwie role. Jest środkiem transportu: porywa enzymy hydrolityczne i prowadzi je przewodami aż do dwunastnicy. Jest też środkiem uspokajającym: alkalizuje otoczenie, dzięki czemu enzymy w drodze nie stają się czynne. Ten sam wodorowęglan przyda się jeszcze w jelicie, gdzie zobojętni kwaśną treść z żołądka.",
   "str": "356–357",
   "swiat": "Ze ścian wstawki wyskakują drobne kuleczki wodorowęglanu, płynu przybywa i prąd przyspiesza w stronę przewodów.",
   "polacz": [
@@ -408,7 +408,7 @@
   "la": "ductus intercalatus",
   "en": "Intercalated duct",
   "kr": "Każdy pęcherzyk opróżnia się przez krótki, wąski przewód – wstawkę. Ma ona jedną warstwę płaskich albo niskich sześciennych komórek.",
-  "wi": "To sam początek dróg wyprowadzających trzustki. Z każdego pęcherzyka wychodzi krótka wstawka, której ścianę tworzy pojedyncza warstwa komórek, płaskich lub niskich sześciennych. Trzustka ma tu własną sztuczkę: pierwsze komórki wstawki wsuwają się aż do wnętrza pęcherzyka. Z prądem wstawki łączą się w przewody wewnątrzpłacikowe, potem w międzypłacikowe, a na końcu w przewód główny. Zwróć uwagę, czego tu nie spotkasz: przewodów prążkowanych, które mają ślinianki. Trzustka obywa się bez nich.",
+  "wi": "To sam początek dróg wyprowadzających trzustki. Z każdego pęcherzyka wychodzi krótka wstawka, której ścianę tworzy pojedyncza warstwa komórek, płaskich lub niskich sześciennych. Trzustka ma tu własną sztuczkę: pierwsze komórki wstawki wsuwają się aż do wnętrza pęcherzyka. Z prądem wstawki zlewają się w przewody wewnątrzpłacikowe, potem w międzypłacikowe, a na końcu w przewód główny. Zwróć uwagę, czego tu nie spotkasz: przewodów prążkowanych, które mają ślinianki. Trzustka obywa się bez nich.",
   "str": "356",
   "swiat": "Bardzo wąski, niski tunel z płaskich, jasnych komórek, który przy pęcherzyku zachodzi do jego wnętrza.",
   "polacz": [
@@ -495,7 +495,7 @@
   "la": "acinus pancreaticus",
   "en": "Pancreatic acinus",
   "kr": "Kilka do kilkunastu komórek surowiczych otacza maleńkie światło. Tu powstają enzymy. Komórek mioepitelialnych, które by je ściskały, brak.",
-  "wi": "Stoisz w podstawowej hali fabryki enzymów. Jej ściany to od kilku do kilkunastu komórek surowiczych ustawionych szczytami do środka, dlatego światło jest bardzo małe – specjalnie je dla ciebie poszerzyliśmy. Takie pęcherzyki tworzą większą, zewnątrzwydzielniczą część trzustki i to w nich powstają enzymy trawienne. W śliniankach pęcherzyki obejmują komórki mioepitelialne, których skurcz pomaga wycisnąć wydzielinę. Tutaj ich nie ma: enzymy w drogę zabiera płyn dolewany przez wstawki i komórki śródpęcherzykowe.",
+  "wi": "Stoisz w podstawowej hali fabryki enzymów. Jej ściany to od kilku do kilkunastu komórek surowiczych ustawionych szczytami do środka, dlatego światło jest bardzo małe (w grze trochę je poszerzyliśmy, żeby dało się w nim stanąć). Takie pęcherzyki tworzą większą, zewnątrzwydzielniczą część trzustki i to w nich powstają enzymy trawienne. W śliniankach pęcherzyki obejmują komórki mioepitelialne, których skurcz pomaga wycisnąć wydzielinę. Tutaj ich nie ma: enzymy w drogę zabiera płyn dolewany przez wstawki i komórki śródpęcherzykowe.",
   "str": "356",
   "swiat": "Kulista komora z klinowatych komórek zbiegających się ku maleńkiemu światłu, z jednym wylotem do wstawki; z zewnątrz nic jej nie ściska.",
   "polacz": [
@@ -539,7 +539,7 @@
   "la": "membrana basalis; rete capillare",
   "en": "Basement membrane around the acini",
   "kr": "Każdy pęcherzyk otacza błona podstawna, podparta tylko cienką siateczką włókien. Wokół gęsta sieć włośniczek i bardzo mało tkanki łącznej.",
-  "wi": "Przecisnąłeś się z komory pęcherzyka na jego zewnętrzną stronę. Podstawy komórek spoczywają na błonie podstawnej, a tę podtrzymuje już tylko delikatna osłonka z włókien siateczkowych – żadnej grubej ściany. Dookoła wije się bogata sieć naczyń włosowatych. Między sąsiednimi pęcherzykami jest za to bardzo ciasno: trochę tkanki łącznej, w niej spłaszczone fibroblasty i niewiele więcej. Dlatego na preparacie pęcherzyki wyglądają na ściśle upakowane, prawie bez przerw między sobą.",
+  "wi": "Z komory pęcherzyka droga wyprowadziła na jego zewnętrzną stronę. Podstawy komórek spoczywają na błonie podstawnej, a tę podtrzymuje już tylko delikatna osłonka z włókien siateczkowych – żadnej grubej ściany. Dookoła wije się bogata sieć naczyń włosowatych. Między sąsiednimi pęcherzykami jest za to bardzo ciasno: trochę tkanki łącznej, w niej spłaszczone fibroblasty i niewiele więcej. Dlatego na preparacie pęcherzyki wyglądają na ściśle upakowane, prawie bez przerw między sobą.",
   "str": "355–356, 358",
   "swiat": "Wypukłe podstawy pęcherzyków owinięte cienką siatką jasnych włókien i pętlami włośniczek, między nimi pojedyncze spłaszczone fibroblasty."
  },
@@ -557,7 +557,7 @@
   "la": "pancreas; glandula parotidea",
   "en": "Pancreas versus parotid gland",
   "kr": "Pod mikroskopem trzustka przypomina śliniankę przyuszną. Różnica: nie ma przewodów prążkowanych, za to ma wyspy, których przyusznica nie ma.",
-  "wi": "Jeśli byłeś już w przyusznicy, możesz mieć wrażenie, że wróciłeś: tu też są surowicze pęcherzyki pełne ziaren. Te dwa narządy łatwo pomylić, więc warto znać różnice. Po pierwsze w trzustce nie ma przewodów prążkowanych, tych z prążkami u podstawy komórek. Po drugie w trzustce między pęcherzykami leżą wyspy z komórek dokrewnych, a w śliniance przyusznej ich nie znajdziesz. Trzecia podpowiedź to blade komórki śródpęcherzykowe, obecne tylko w trzustce.",
+  "wi": "Po wizycie w przyusznicy może się wydawać, że to powrót w to samo miejsce: tu też są surowicze pęcherzyki pełne ziaren. Te dwa narządy łatwo pomylić, więc warto znać różnice. Po pierwsze w trzustce nie ma przewodów prążkowanych, tych z prążkami u podstawy komórek. Po drugie w trzustce między pęcherzykami leżą wyspy z komórek dokrewnych, a w śliniance przyusznej ich nie znajdziesz. Trzecia podpowiedź to blade komórki śródpęcherzykowe, obecne tylko w trzustce.",
   "str": "356",
   "swiat": "Po obu stronach szczeliny ciemne podstawy pęcherzyków, a w oddali jasna, okrągła wyspa – coś, czego w przyusznicy nie było.",
   "tab": [

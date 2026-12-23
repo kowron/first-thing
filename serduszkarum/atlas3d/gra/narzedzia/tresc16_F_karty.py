@@ -45,8 +45,8 @@ K = [
     J('k-16-enzymy-trzustkowe', 'trzustka-glowa', 'sciana', 'Głębiej w głowie, nad strumieniem soku', 'trzustkowy', {'u': 0.40},
       'Arsenał enzymów – na razie uśpiony', 'enzyma pancreatica; zymogena', 'Pancreatic enzymes and zymogens',
       'W soku płyną enzymy na białka, cukry, tłuszcze i kwasy nukleinowe. Te od białek są uśpione: włącznik działa dopiero w dwunastnicy, a pierwsza rusza trypsyna.',
-      'Sok trzustkowy to komplet narzędzi: proteazy do białek, α-amylaza do węglowodanów, lipazy do tłuszczów oraz nukleazy (DNA-aza '
-      'i RNA-aza) do kwasów nukleinowych. Proteazy byłyby groźne dla samego gruczołu, więc komórki wypuszczają je w wersji nieczynnej, '
+      'Sok trzustkowy to komplet narzędzi: proteazy do białek, α-amylaza do węglowodanów, lipazy do tłuszczów, a do kwasów nukleinowych '
+      'nukleazy, czyli DNA-azę i RNA-azę. Proteazy byłyby groźne dla samego gruczołu, więc komórki wypuszczają je w wersji nieczynnej, '
       'jako zymogeny: trypsynogen, chymotrypsynogen, proelastazę, kalikreinogen i prokarboksypeptydazy. Włącznik jest dopiero w jelicie. '
       'Enteropeptydaza w dwunastnicy rozcina trypsynogen i powstaje czynna trypsyna. Ta budzi następne proteazy, jedną po drugiej, '
       'jak przewracające się klocki domina.',
@@ -98,8 +98,8 @@ K = [
       'Nowotwór trzustki zazwyczaj bierze początek z nabłonka przewodów, takiego jak ten pod twoimi łapkami. Może pojawić się w '
       'każdej części gruczołu, ale najczęściej w głowie, w sąsiedztwie dwunastnicy. Najgorsze jest to, że długo milczy: objawy '
       'przychodzą dopiero, gdy guz jest duży i zdążył dać zaawansowane przerzuty. Dlatego wczesne rozpoznanie zdarza się rzadko, a '
-      'śmiertelność jest wysoka. Rozsiewaniu może sprzyjać to, że wokół przewodów i naczyń krwionośnych trzustki tkanki łącznej jest '
-      'niewiele.',
+      'śmiertelność jest wysoka. Rozsiewaniu może sprzyjać to, że przewody i naczynia trzustki mają wokół siebie mało tkanki '
+      'łącznej.',
       '356',
       klin='Rak trzustki: zwykle z komórek przewodów, najczęściej w głowie przy dwunastnicy; długo bez objawów, więc późno wykrywany i obarczony dużą śmiertelnością. Skąpa tkanka łączna może ułatwiać przerzuty.'),
     B('b-ogon-trzustki', 'trzustka-ogon', 'zachylek', 'Ślepy koniec przewodu', 'trzustkowy', {'u': 0.10},
@@ -110,7 +110,7 @@ K = [
     # ============ przewód dodatkowy (świat „dodatkowy”) ============
     B('b-brodawka-mniejsza', 'przewod-dodatkowy', 'wejscie', 'Przy brodawce mniejszej', 'dodatkowy', {'u': 0.80},
       'Brodawka mniejsza – gdzie jesteś', 'papilla duodeni minor', 'Minor duodenal papilla',
-      'Sterczy w części zstępującej dwunastnicy, 2–3 cm powyżej brodawki większej i nieco do przodu; uchodzi na niej przewód dodatkowy.',
+      'Leży w części zstępującej dwunastnicy, 2–3 cm powyżej i nieco do przodu od brodawki większej; uchodzi na niej przewód dodatkowy.',
       'III 252, 341'),
     J('k-16-trzustka-regulacja', 'przewod-dodatkowy', 'sciana', 'Środek przewodu dodatkowego', 'dodatkowy', {'u': 0.40},
       'Kto daje sygnał trzustce', 'cholecystokininum; secretinum', 'Control of pancreatic secretion',
@@ -131,7 +131,7 @@ K = [
     J('k-16-przewody-miedzyplacikowe', 'przewod-miedzyplacikowy', 'sciana', 'Przewód w przegrodzie między płacikami', 'placik-trzustki', {'u': 0.62},
       'Przewody międzypłacikowe', 'ductus interlobulares', 'Interlobular ducts',
       'To większy przewód między płacikami. Wyścielają go komórki walcowate, a im bliżej głównego przewodu, tym stają się wyższe.',
-      'Zszedłeś z głównej drogi do mniejszego przewodu, który biegnie w tkance łącznej między płacikami. Przewód międzypłacikowy '
+      'To już boczna droga: mniejszy przewód biegnący w tkance łącznej między płacikami. Przewód międzypłacikowy '
       'odbiera sok z drobniejszych przewodów wewnątrzpłacikowych i oddaje go do przewodu głównego. Jego nabłonek tworzą komórki '
       'walcowate, ale nie wszędzie jednakowe: ich wysokość stopniowo rośnie w stronę ujścia. Gdy idziesz w głąb, ku pęcherzykom, '
       'korytarz się zwęża, a komórki pod łapkami robią się niższe. Po tym można poznać, w którą stronę płynie sok.',
@@ -168,10 +168,10 @@ K = [
       klin='Ostre zapalenie trzustki: proenzymy uczynniają się w samym narządzie i trawią go, co grozi bardzo poważnymi powikłaniami. Możliwe przyczyny: zakażenie, kamienie żółciowe, alkoholizm, narkotyki, uraz. Przewlekłe zapalenie może dawać postępujące włóknienie i utratę czynności trzustki.',
       polacz=['k-16-enzymy-trzustkowe', 'k-16-ziarna-zymogenu']),
     J('k-16-wodoroweglany', 'wstawka-trzustki', 'sciana', 'Środek wstawki', 'placik-trzustki', {'u': 0.70},
-      'Wodorowęglanowy strumień', 'ductus intercalatus – secretio', 'Bicarbonate-rich fluid',
+      'Wodorowęglanowy strumień', '', 'Bicarbonate-rich fluid',
       'Komórki wstawek wypuszczają dużo płynu z wodorowęglanami. Alkalizuje on enzymy z pęcherzyków i niesie je w stronę jelita.',
-      'Pęcherzyki dostarczają gęstą porcję białkowych enzymów, a wstawki dokładają do niej prawdziwy potok. Ich komórki wydzielają '
-      'dużą objętość płynu bogatego w jony wodorowęglanowe (HCO3⁻). Ma on dwie role. Jest środkiem transportu: porywa enzymy '
+      'Pęcherzyki dostarczają gęstą porcję białkowych enzymów, a wstawki dokładają do niej prawdziwy potok. Ich komórki dolewają '
+      'obficie płynu z dużą zawartością jonów wodorowęglanowych (HCO3⁻). Ma on dwie role. Jest środkiem transportu: porywa enzymy '
       'hydrolityczne i prowadzi je przewodami aż do dwunastnicy. Jest też środkiem uspokajającym: alkalizuje otoczenie, dzięki czemu '
       'enzymy w drodze nie stają się czynne. Ten sam wodorowęglan przyda się jeszcze w jelicie, gdzie zobojętni kwaśną treść z '
       'żołądka.',
@@ -182,7 +182,7 @@ K = [
       'Każdy pęcherzyk opróżnia się przez krótki, wąski przewód – wstawkę. Ma ona jedną warstwę płaskich albo niskich sześciennych komórek.',
       'To sam początek dróg wyprowadzających trzustki. Z każdego pęcherzyka wychodzi krótka wstawka, której ścianę tworzy pojedyncza '
       'warstwa komórek, płaskich lub niskich sześciennych. Trzustka ma tu własną sztuczkę: pierwsze komórki wstawki wsuwają się aż do '
-      'wnętrza pęcherzyka. Z prądem wstawki łączą się w przewody wewnątrzpłacikowe, potem w międzypłacikowe, a na końcu w przewód '
+      'wnętrza pęcherzyka. Z prądem wstawki zlewają się w przewody wewnątrzpłacikowe, potem w międzypłacikowe, a na końcu w przewód '
       'główny. Zwróć uwagę, czego tu nie spotkasz: przewodów prążkowanych, które mają ślinianki. Trzustka obywa się bez nich.',
       '356', 'Bardzo wąski, niski tunel z płaskich, jasnych komórek, który przy pęcherzyku zachodzi do jego wnętrza.',
       polacz=['k-16-komorki-srodpecherzykowe', 'k-16-wstawka-slinianki']),
@@ -219,7 +219,7 @@ K = [
       'Pęcherzyk trzustkowy', 'acinus pancreaticus', 'Pancreatic acinus',
       'Kilka do kilkunastu komórek surowiczych otacza maleńkie światło. Tu powstają enzymy. Komórek mioepitelialnych, które by je ściskały, brak.',
       'Stoisz w podstawowej hali fabryki enzymów. Jej ściany to od kilku do kilkunastu komórek surowiczych ustawionych szczytami do '
-      'środka, dlatego światło jest bardzo małe – specjalnie je dla ciebie poszerzyliśmy. Takie pęcherzyki tworzą większą, '
+      'środka, dlatego światło jest bardzo małe (w grze trochę je poszerzyliśmy, żeby dało się w nim stanąć). Takie pęcherzyki tworzą większą, '
       'zewnątrzwydzielniczą część trzustki i to w nich powstają enzymy trawienne. W śliniankach pęcherzyki obejmują komórki '
       'mioepitelialne, których skurcz pomaga wycisnąć wydzielinę. Tutaj ich nie ma: enzymy w drogę zabiera płyn dolewany przez '
       'wstawki i komórki śródpęcherzykowe.',
@@ -240,7 +240,7 @@ K = [
     J('k-16-blona-podstawna-trzustki', 'miedzy-pecherzykami', 'warstwa', 'Zewnętrzna strona pęcherzyków', 'wyspa', {'s': 14},
       'Po zewnętrznej stronie pęcherzyka', 'membrana basalis; rete capillare', 'Basement membrane around the acini',
       'Każdy pęcherzyk otacza błona podstawna, podparta tylko cienką siateczką włókien. Wokół gęsta sieć włośniczek i bardzo mało tkanki łącznej.',
-      'Przecisnąłeś się z komory pęcherzyka na jego zewnętrzną stronę. Podstawy komórek spoczywają na błonie podstawnej, a tę '
+      'Z komory pęcherzyka droga wyprowadziła na jego zewnętrzną stronę. Podstawy komórek spoczywają na błonie podstawnej, a tę '
       'podtrzymuje już tylko delikatna osłonka z włókien siateczkowych – żadnej grubej ściany. Dookoła wije się bogata sieć naczyń '
       'włosowatych. Między sąsiednimi pęcherzykami jest za to bardzo ciasno: trochę tkanki łącznej, w niej spłaszczone fibroblasty i '
       'niewiele więcej. Dlatego na preparacie pęcherzyki wyglądają na ściśle upakowane, prawie bez przerw między sobą.',
@@ -248,7 +248,7 @@ K = [
     J('k-16-trzustka-mieszana', 'miedzy-pecherzykami', 'warstwa', 'Szczelina między pęcherzykami w drodze do wyspy', 'wyspa', {'s': 34},
       'Trzustka czy przyusznica?', 'pancreas; glandula parotidea', 'Pancreas versus parotid gland',
       'Pod mikroskopem trzustka przypomina śliniankę przyuszną. Różnica: nie ma przewodów prążkowanych, za to ma wyspy, których przyusznica nie ma.',
-      'Jeśli byłeś już w przyusznicy, możesz mieć wrażenie, że wróciłeś: tu też są surowicze pęcherzyki pełne ziaren. Te dwa narządy '
+      'Po wizycie w przyusznicy może się wydawać, że to powrót w to samo miejsce: tu też są surowicze pęcherzyki pełne ziaren. Te dwa narządy '
       'łatwo pomylić, więc warto znać różnice. Po pierwsze w trzustce nie ma przewodów prążkowanych, tych z prążkami u podstawy '
       'komórek. Po drugie w trzustce między pęcherzykami leżą wyspy z komórek dokrewnych, a w śliniance przyusznej ich nie znajdziesz. '
       'Trzecia podpowiedź to blade komórki śródpęcherzykowe, obecne tylko w trzustce.',

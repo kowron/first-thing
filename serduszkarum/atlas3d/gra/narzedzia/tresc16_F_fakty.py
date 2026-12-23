@@ -45,7 +45,7 @@ F = [
     ('356', 1, 'k-16-pecherzyk-trzustkowy', A2, 'Enzymy trawienne powstają w komórkach surowiczych pęcherzyków, w większej – zewnątrzwydzielniczej – części trzustki.', None),
     ('356', 1, 'k-16-trzustka-mieszana', A2, 'Pod mikroskopem część zewnątrzwydzielnicza przypomina śliniankę przyuszną.', None),
     ('356', 1, 'k-16-trzustka-mieszana', A2, 'W trzustce, inaczej niż w śliniance przyusznej, brak przewodów prążkowanych.', None),
-    ('356', 1, 'k-16-trzustka-mieszana', A2, 'W śliniance przyusznej nie ma wysp dokrewnych, które są w trzustce.', None),
+    ('356', 1, 'k-16-trzustka-mieszana', A2, 'Śliniance przyusznej brakuje wysp dokrewnych, a w trzustce one są.', None),
     ('356', 1, 'k-16-pecherzyk-trzustkowy', A2, 'Pęcherzyk trzustkowy to od kilku do kilkunastu komórek surowiczych wokół bardzo małego światła.', None),
     ('356', 1, 'k-16-pecherzyk-trzustkowy', A2, 'Pęcherzyki trzustki nie mają komórek mioepitelialnych.', None),
     ('356', 1, 'k-16-komorka-pecherzykowa', A2, 'Komórki surowicze pęcherzyka są spolaryzowane.', None),
