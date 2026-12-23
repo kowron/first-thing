@@ -108,3 +108,4 @@
 - 23:08: FIZYKA skończona (F2 da8ed304 w gra/); czekam na k6 od PO-TABLECIE i na uwagi użytkownika.
 - 23:12: PO-TABLECIE skończone; etap1.out.js (sha1 f824aeb2) sprawdzone i gotowe w S/proba_gry, NIE wrzucone (użytkownik testuje k5). Nikt teraz nie pracuje.
 - **23:18: START NOCY: wf_noc.js** (≤10 punktów naraz: Opus 2, Sonnet 1): PRZEJŚCIA → WYGLĄD (gra/), NAUKA (gra_n), PROJEKT-ŚWIATA → BUDOWA-1..3 (nowe pliki), KARTY3 → KONTROLA3 → FLAGI3 (5 części), FISZKI, potem WPIĘCIE-NAUKI, na końcu MERYTORYKA-15/16 + FLAGI-KONIEC. Uwagi użytkownika: GRA.md 15–18.
+- 23:19: budżet 120% (do 4:40), potem ewentualnie jeszcze 100% tylko na poprawki. Próba 8 (etap1, f824aeb2) na prywatnej stronie. Przebieg nocny: wf_5334c5ff-176, zadanie woucgkmfp.

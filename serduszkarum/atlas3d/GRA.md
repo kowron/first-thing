@@ -158,3 +158,4 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - „Dodatkowe serie sprawdzania to tylko merytoryki, bo w mechanice gry dużo lepiej sprawdza człowiek niż ty.” → mechanika: jeden krótki przebieg, bez długich serii prób; treść: porządna kontrola z książką.
 - „Lecisz całą noc, aż skończysz wszystko, co zaczęte, i pracujesz, aż będziesz myślał, że wszystko jest dobrze.”
 18. **Wygląd (23:16):** „W niektórych miejscach grafikę masz super, a w niektórych jest taka mdła. Niech nowe światy będą jeszcze lepsze!” → najsłabsze miejsca podciągnąć do poziomu najlepszych; nowe miejsca mają być najładniejsze w grze.
+- **BUDŻET (23:19):** „Pracujesz do końca następnego limitu, czyli masz 120% limitu do wykorzystania (20% do 23:40 + 100% do 4:40); wtedy już raczej ma być gotowe. Jeśli nie będzie, dostaniesz potem ostatnie 100% (do 220%) na poprawki.” → cel: gotowe przed 4:40; następne okno tylko na poprawki.

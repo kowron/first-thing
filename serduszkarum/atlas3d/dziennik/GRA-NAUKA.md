@@ -1,0 +1,5 @@
+- 22:13 [złoty szeregowy FISZKI] start: wyciągam fiszki rozdz. 15–16 ze Szkiełka
+- 22:13 KARTY3-CD: start; czytam GRA.md, karty C i D, listy, źródło s. 334-350.
+- 22:13 UTC KARTY3-B (generał): start; czytam zlecenie, karty_B (43) i rozdz. 15 s. 325–335.
+- 22:14 [złoty szeregowy FISZKI] gotowe: cache/fiszki/fiszki_15_16.json (311 kart: 187 z rozdz. 15, 124 z 16; bez numerów stron, str=null)
+- 22:14 [KARTY3-A] start: rozdz. 15 s. 314–325, czytam strony (tekst i obraz), potem spis faktów
