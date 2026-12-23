@@ -42,10 +42,14 @@ void main(){int nr=int(aR.w+.5);ivec2 q=ivec2(2*(nr/${KOL}),nr%${KOL});vec4 a=te
  vec3 p=S+K*(rp/px);vec4 e=viewMatrix*vec4(p,1.);vP=e.xyz;vN=mat3(viewMatrix)*K;vT=mat3(viewMatrix)*Tn;vR=vec3(max(rp,.001),s,px);vA=a;vB=b;
  gl_Position=projectionMatrix*e;if(g<=.0005)gl_Position=vec4(2.,2.,2.,1.);}`;
 const WSP = `precision highp float;precision highp int;in vec3 vN;in vec3 vT;in vec3 vP;in vec3 vR;flat in vec4 vA;flat in vec4 vB;out vec4 wy;
-uniform vec3 uZywy,uGleb,uObrysK,uTlum,uDuch,uDuchJ,uDuchT,uZloto,uPosw,uZywy2,uGleb2,uDuch2,uTlum2;uniform float uTlumM,uDuchM,uPoswM,uObrys,uImp,uImpM,uPolysk,uMgla;
+uniform vec3 uZywy,uGleb,uObrysK,uTlum,uDuch,uDuchJ,uDuchT,uZloto,uPosw,uZywy2,uGleb2,uDuch2,uTlum2,uZywy3,uGleb3,uDuch3,uTlum3;uniform float uTlumM,uDuchM,uPoswM,uObrys,uImp,uImpM,uPolysk,uMgla,uKier;
+vec3 odc(vec3 a,vec3 b,vec3 c){float k=mod(vB.z,4.);return k>1.5?c:mix(a,b,k);}
+uniform vec3 uKX[6],uImpK;uniform vec2 uImpS;uniform vec4 uTnK;uniform float uTnM;
+vec3 kX(){return uKX[int(clamp(vB.z-7.5,0.,5.))];}
+vec3 oZ(){return vB.z>7.5?kX():odc(uZywy,uZywy2,uZywy3);}vec3 oG(){return vB.z>7.5?kX()*.30:odc(uGleb,uGleb2,uGleb3);}vec3 oT(){return vB.z>7.5?mix(kX(),uTlum,.55):odc(uTlum,uTlum2,uTlum3);}
 vec3 sr(vec3 c){return mix(c*12.92,1.055*pow(max(c,0.),vec3(1./2.4))-.055,step(.0031308,c));}
-float bok(out vec3 N,out vec3 V){N=normalize(vN);V=normalize(-vP);vec3 t=normalize(vT);vec3 w=V-t*dot(V,t);float l=length(w);float c=l>.02?dot(N,w/l):1.;c=mix(1.,c,smoothstep(.05,.3,l));return sqrt(max(0.,1.-c*c));}
-float impuls(){if(vB.y<0.||uImpM<=0.)return 0.;float s=vR.y;if(s>vB.y+2.)return 0.;float d=vB.x+s-uImp;return uImpM*(d>0.?exp(-d*d/160.):exp(-d*d/9000.));}`;
+float bok(out vec3 N,out vec3 V){if(uTnM>.5&&dot(vP,uTnK.xyz)+uTnK.w<0.)discard;N=normalize(vN);V=normalize(-vP);vec3 t=normalize(vT);vec3 w=V-t*dot(V,t);float l=length(w);float c=l>.02?dot(N,w/l):1.;c=mix(1.,c,smoothstep(.05,.3,l));return sqrt(max(0.,1.-c*c));}
+float impuls(){if(vB.y<0.||uImpM<=0.)return 0.;float s=vR.y;if(s>vB.y+2.)return 0.;float d=(vB.x+(vB.z>3.5&&vB.z<7.5?-s:s)-uImp)*uKier;return uImpM*(d>0.?exp(-d*d/uImpS.x):exp(-d*d/uImpS.y));}`;
 const FS = WSP + `
 #ifdef TLUM
 ${SOCZ_UNI}uniform float uTlumA;${SOCZ_FUN}
@@ -54,14 +58,14 @@ void main(){vec3 N,V;float x=bok(N,V);float R=max(vR.x,.6),ob=uObrys/R,aa=.75/R;
  float prz=vA.y,wyr=vA.z,naj=vA.w;
  vec3 L=normalize(vec3(-.46,.66,.62)),L2=normalize(vec3(.8,-.15,.35)),H=normalize(L+V),Rf=reflect(-V,N);
  float d=clamp((dot(N,L)+.42)/1.42,0.,1.),d2=clamp(dot(N,L2)*.5+.5,0.,1.),fr=pow(1.-max(dot(N,V),0.),3.);
- vec3 zy=mix(uZywy,uZywy2,vB.z),gl=mix(uGleb,uGleb2,vB.z),tk=mix(uTlum,uTlum2,vB.z);
+ vec3 zy=oZ(),gl=oG(),tk=oT();
  vec3 c=mix(gl*.55,zy,smoothstep(.05,.95,d))*(.62+.55*d)+gl*.25*d2;                         // miąższ: ciemny, nasycony cień i żywe światło
  float sp=pow(max(dot(N,H),0.),70.)*.95+pow(max(dot(N,H),0.),16.)*.20,okno=smoothstep(.50,.62,Rf.y)*smoothstep(.93,.80,Rf.y)*smoothstep(-.6,.1,-Rf.x+.25)*.20;
  c+=vec3(1.,.90,.84)*(sp+okno)*uPolysk*smoothstep(1.2,4.,R);c+=zy*fr*.25;
  c=mix(c,zy*1.02,smoothstep(3.2,1.1,R)*.72);                                                 // cienkie na ekranie: czysty kolor zamiast cieniowania
  float im=impuls();
  vec3 tl=mix(tk*(.55+.6*d),tk,smoothstep(3.,1.2,R));c=mix(c,tl,prz*uTlumM);
- c=mix(c,c*1.18+zy*.22,wyr*.7);c=mix(c,uZloto*(.75+.5*d),vB.w*.82);c+=uZloto*(naj*.22);c=mix(c,uZloto*1.5+.25,clamp(im,0.,1.)*.92);
+ c=mix(c,c*1.18+zy*.22,wyr*.7);c=mix(c,uZloto*(.75+.5*d),vB.w*.82);c+=uZloto*(naj*.22);c=mix(c,uImpK*1.5+.25,clamp(im,0.,1.)*.92);
  vec3 o=mix(uObrysK,tk*.35,prz*.5);c=mix(c,o,k*(1.-.35*im));
  float al=1.;
 #ifdef TLUM
@@ -74,8 +78,8 @@ void main(){vec3 N,V;float x=bok(N,V);if(!gl_FrontFacing)discard;float R=max(vR.
  float k1=clamp((q1-.36)*w+.5,0.,1.),k2=clamp((q2-.36)*w*2.+.5,0.,1.),kr=mix(k1,k2,f);
  float im=impuls(),prz=vA.y,wyr=max(vA.z,max(vB.w,vA.w));float gr=1.35*uObrys/R,br=smoothstep(1.-gr*1.5,1.-gr*.9,x);br=mix(br,1.,smoothstep(3.4,1.8,R));   // brzegi kreskowane jak w podręczniku, środek ledwie zabarwiony
  float al=uDuchM*mix(1.,.16,prz)*mix(1.,1.35,wyr)*max(br*mix(mix(.22,.60,smoothstep(2.6,5.5,R/uObrys)),1.,kr),mix(.34,.24,smoothstep(3.,16.,R/uObrys))-.2*prz);
- vec3 c=mix(uDuch,mix(uDuchT,uDuchJ,smoothstep(2.6,5.5,R/uObrys)),br*kr);c=mix(c,uDuch2*mix(.45,1.,br*kr),vB.z);c=mix(c,mix(uTlum,uTlum2,vB.z),prz*.7);c=mix(c,mix(uZywy,uZywy2,vB.z),wyr*.35);c=mix(c,uZloto,max(im,vB.w*.8));al*=mix(mix(.42,1.,smoothstep(.9,3.2,R/uObrys)),1.,wyr);al=max(al,im*.85);
- float mc=smoothstep(.34,.6,vA.z);if(mc>0.){vec3 zy=mix(uZywy,uZywy2,vB.z),gg=mix(uGleb,uGleb2,vB.z);float dd=clamp((dot(N,normalize(vec3(-.46,.66,.62)))+.42)/1.42,0.,1.);vec3 cp=mix(gg*.8,zy,smoothstep(.05,.9,dd))*(.74+.42*dd);cp=mix(cp,uObrysK,smoothstep(1.-1.6*uObrys/R,1.-.7*uObrys/R,x)*smoothstep(1.,2.4,R)*.75);cp=mix(cp,uZloto*1.4,clamp(im,0.,1.)*.9);c=mix(c,cp,mc);al=mix(al,.74,mc);}       // wybrana tętnica z gałęziami: całe naczynie prześwituje przez kość, bez kresek i bez wycinania dziury
+ vec3 c=mix(uDuch,mix(uDuchT,uDuchJ,smoothstep(2.6,5.5,R/uObrys)),br*kr);if(vB.z>7.5)c=mix(kX(),vec3(1.),.22)*mix(.45,1.,br*kr);else if(vB.z>.5&&vB.z<3.5||vB.z>4.5)c=odc(uDuch2,uDuch2,uDuch3)*mix(.45,1.,br*kr);c=mix(c,oT(),prz*.7);c=mix(c,oZ(),wyr*.35);c=mix(c,uZloto,vB.w*.8);c=mix(c,uImpK,im);al*=mix(mix(.42,1.,smoothstep(.9,3.2,R/uObrys)),1.,wyr);al=max(al,im*.85);
+ float mc=smoothstep(.34,.6,vA.z);if(mc>0.){vec3 zy=oZ(),gg=oG();float dd=clamp((dot(N,normalize(vec3(-.46,.66,.62)))+.42)/1.42,0.,1.);vec3 cp=mix(gg*.8,zy,smoothstep(.05,.9,dd))*(.74+.42*dd);cp=mix(cp,uObrysK,smoothstep(1.-1.6*uObrys/R,1.-.7*uObrys/R,x)*smoothstep(1.,2.4,R)*.75);cp=mix(cp,uImpK*1.4,clamp(im,0.,1.)*.9);c=mix(c,cp,mc);al=mix(al,.74,mc);}       // wybrana tętnica z gałęziami: całe naczynie prześwituje przez kość, bez kresek i bez wycinania dziury
  wy=vec4(sr(c),clamp(al,0.,1.)*uMgla);}`;
 const FP = WSP + `
 void main(){vec3 N,V;float x=bok(N,V);if(!gl_FrontFacing)discard;float g=1.-x;float w=max(vA.z*.55,max(vA.w,vB.w*.9));float a=uPoswM*w*g*g*(.55+.45*g);vec3 c=mix(uPosw,uZloto,max(vB.w,vA.w*.45));wy=vec4(sr(c)*a,a*.35);}`;
@@ -124,10 +128,10 @@ export class Rury {
   constructor(A, socz) {
     this.A = A; this.socz = socz; const E = A.E, N = E.length; this.N = N; const kol = Math.max(1, Math.ceil(N / KOL)); this.tab = new Float32Array(2 * kol * KOL * 4); this.kol = kol;
     this.tex = new T.DataTexture(this.tab, 2 * kol, KOL, T.RGBAFormat, T.FloatType); this.tex.magFilter = this.tex.minFilter = T.NearestFilter; this.tex.needsUpdate = true;
-    for (let n = 0; n < N; n++) { this.ust(n, 1, 1, -1); this.ust(n, 1, 2, E[n].kol); }                          // bez drogi krwi
+    for (let n = 0; n < N; n++) { this.ust(n, 1, 1, -1); this.ust(n, 1, 2, E[n].kol + (E[n].wst ? 4 : 0)); }                          // bez drogi krwi
     // kolejność: poziom pojawiania się, potem miejsce w ciele → kawałki do odrzucania poza kadrem i poniżej progu
-    const poz = e => e.m0 <= 1 ? 0 : e.m0 < 2 ? 1 : e.m0 < 3.4 ? 2 : e.m0 < 6 ? 3 : 4, kom = e => Math.floor(e.b[2] / 260) * 16 + (e.b[0] < -150 ? 0 : e.b[0] > 150 ? 2 : 1), kol2 = E.map(e => e.nr).sort((a, b) => poz(E[a]) - poz(E[b]) || kom(E[a]) - kom(E[b]) || a - b);
-    const osie = E.map(osRys); let nv = 0, ni = 0, nl = 0; for (const e of E) { const k = boki(e.rs), m = osie[e.nr].n; nv += (k + 1) * m; ni += 6 * k * (m - 1); nl += 3 * k * Math.ceil((m - 1) / 2); }
+    const poz = e => e.m0 <= 1 ? 0 : e.m0 < 2 ? 1 : e.m0 < 3.4 ? 2 : e.m0 < 6 ? 3 : 4, kom = e => Math.floor(e.b[2] / 260) * 16 + (e.b[0] < -150 ? 0 : e.b[0] > 150 ? 2 : 1), kol2 = E.filter(e => !e.br).map(e => e.nr).sort((a, b) => poz(E[a]) - poz(E[b]) || kom(E[a]) - kom(E[b]) || a - b);
+    const osie = E.map(e => (e.br ? null : osRys(e))); let nv = 0, ni = 0, nl = 0; for (const e of E) { if (e.br) continue; const k = boki(e.rs), m = osie[e.nr].n; nv += (k + 1) * m; ni += 6 * k * (m - 1); nl += 3 * k * Math.ceil((m - 1) / 2); }
     const S = new Float32Array(3 * nv), Q = new Float32Array(4 * nv), K = new Int8Array(4 * nv), Z = new Int8Array(4 * nv), I = new Uint32Array(ni + nl); let v = 0, t = 0, l = ni; this.kaw = []; let kw = null;
     for (const nr of kol2) {
       const e = E[nr], O = osie[nr], m = O.n, k = boki(e.rs), { Tn, Nn, Bn } = ramka(O.P, m), rr = rozszerz(e, E, O), v0 = v, key = poz(e) * 1e4 + kom(e);
@@ -140,9 +144,9 @@ export class Rury {
       for (let j = 0; j < m - 1; j += 2) { const j2 = Math.min(m - 1, j + 2); for (let q = 0; q < k; q += 2) { const a = v0 + j * (k + 1) + q, b = v0 + j2 * (k + 1) + q; I[l++] = a; I[l++] = a + 2; I[l++] = b; I[l++] = a + 2; I[l++] = b + 2; I[l++] = b; } }
       kw.lc = l - kw.ls; kw.rm = Math.max(kw.rm, e.r[0]); kw.count = t - kw.start; kw.m0 = Math.min(kw.m0, e.m0); kw.nry.push(nr); kw.b = kw.b ? suma(kw.b, e.b) : e.b.slice(); e.trk = [t - 6 * k * (m - 1), 6 * k * (m - 1)];
     }
-    this.nv = nv; this.nt = ni / 3; this.pier = osie.reduce((a, o) => a + o.n, 0); const g = this.geo = new T.BufferGeometry();
+    this.nv = nv; this.nt = ni / 3; this.pier = osie.reduce((a, o) => a + (o ? o.n : 0), 0); const g = this.geo = new T.BufferGeometry();
     g.setAttribute('aS', new T.BufferAttribute(S, 3)); g.setAttribute('aR', new T.BufferAttribute(Q, 4)); g.setAttribute('aK', new T.BufferAttribute(K, 4, true)); g.setAttribute('aT', new T.BufferAttribute(Z, 4, true)); g.setIndex(new T.BufferAttribute(I, 1));
-    this.u = { uStan: { value: this.tex }, uPx: { value: 1 }, uGrub: { value: 1 }, uObrys: { value: 1 }, uEkr: { value: new T.Vector2(1, 1) }, uZywy: { value: new T.Vector3() }, uGleb: { value: new T.Vector3() }, uObrysK: { value: new T.Vector3() }, uTlum: { value: new T.Vector3() }, uDuch: { value: new T.Vector3() }, uDuchJ: { value: new T.Vector3() }, uDuchT: { value: new T.Vector3() }, uZloto: { value: new T.Vector3() }, uPosw: { value: new T.Vector3() }, uZywy2: { value: new T.Vector3() }, uGleb2: { value: new T.Vector3() }, uDuch2: { value: new T.Vector3() }, uTlum2: { value: new T.Vector3() }, uTlumM: { value: .8 }, uTlumA: { value: .4 }, uDuchM: { value: .6 }, uPoswM: { value: .7 }, uPolysk: { value: 1 }, uImp: { value: 0 }, uImpM: { value: 0 }, uMgla: { value: 1 } };
+    this.u = { uStan: { value: this.tex }, uPx: { value: 1 }, uGrub: { value: 1 }, uObrys: { value: 1 }, uEkr: { value: new T.Vector2(1, 1) }, uZywy: { value: new T.Vector3() }, uGleb: { value: new T.Vector3() }, uObrysK: { value: new T.Vector3() }, uTlum: { value: new T.Vector3() }, uDuch: { value: new T.Vector3() }, uDuchJ: { value: new T.Vector3() }, uDuchT: { value: new T.Vector3() }, uZloto: { value: new T.Vector3() }, uPosw: { value: new T.Vector3() }, uZywy2: { value: new T.Vector3() }, uGleb2: { value: new T.Vector3() }, uDuch2: { value: new T.Vector3() }, uTlum2: { value: new T.Vector3() }, uZywy3: { value: new T.Vector3() }, uGleb3: { value: new T.Vector3() }, uDuch3: { value: new T.Vector3() }, uTlum3: { value: new T.Vector3() }, uKier: { value: 1 }, uKX: { value: Array.from({ length: 6 }, () => new T.Vector3(1, 1, 1)) }, uImpK: { value: new T.Vector3() }, uImpS: { value: new T.Vector2(160, 9000) }, uTnK: this.socz.u.uTnK, uTnM: this.socz.u.uTnM, uTlumM: { value: .8 }, uTlumA: { value: .4 }, uDuchM: { value: .6 }, uPoswM: { value: .7 }, uPolysk: { value: 1 }, uImp: { value: 0 }, uImpM: { value: 0 }, uMgla: { value: 1 } };
     this.mat = this.material('rury', { PELNE: 1 }); this.matT = this.material('tlum', { TLUM: 1 }); this.matD = this.material('duch'); this.matP = this.material('poswiata');
     const siatka = mat => { const h = new T.BufferGeometry(); for (const a in g.attributes) h.setAttribute(a, g.attributes[a]); h.setIndex(g.index); const s = new T.Mesh(h, [mat]); s.frustumCulled = false; s.matrixAutoUpdate = false; return s; };
     this.rury = siatka(this.mat); this.tlum = siatka(this.matT); this.duch = siatka(this.matD); this.posw = siatka(this.matP);
@@ -158,7 +162,7 @@ export class Rury {
   /** barwy motywu; przy przejściu mieszanka m → n w stopniu t */
   motyw(m, n = m, t = 0) {
     const u = this.u, k = (a, p) => { const x = liniowy(m[p]), y = liniowy(n[p]); a.value.set(...x.map((v, i) => v + (y[i] - v) * t)); }, w = (a, p) => { a.value = m[p] + (n[p] - m[p]) * t; };
-    k(u.uZywy, 'zywy'); k(u.uGleb, 'gleb'); k(u.uObrysK, 'obrys'); k(u.uTlum, 'tlum'); k(u.uDuch, 'duch'); k(u.uDuchJ, 'duchJ'); k(u.uDuchT, 'duchT'); k(u.uZloto, 'zloto'); k(u.uPosw, 'poswiata'); k(u.uZywy2, 'zywy2'); k(u.uGleb2, 'gleb2'); k(u.uDuch2, 'duch2'); k(u.uTlum2, 'tlum2'); w(u.uTlumM, 'tlumMoc'); w(u.uTlumA, 'tlumA'); w(u.uDuchM, 'duchMoc'); w(u.uPoswM, 'poswiataMoc'); w(u.uPolysk, 'polysk');
+    k(u.uZywy, 'zywy'); k(u.uGleb, 'gleb'); k(u.uObrysK, 'obrys'); k(u.uTlum, 'tlum'); k(u.uDuch, 'duch'); k(u.uDuchJ, 'duchJ'); k(u.uDuchT, 'duchT'); k(u.uZloto, 'zloto'); k(u.uImpK, m.fala && n.fala ? 'fala' : 'zloto'); if (m.dod && n.dod) m.dod.forEach((h, i) => { const x = liniowy(h), y = liniowy(n.dod[i]); u.uKX.value[i].set(...x.map((v, j) => v + (y[j] - v) * t)); }); k(u.uPosw, 'poswiata'); k(u.uZywy2, 'zywy2'); k(u.uGleb2, 'gleb2'); k(u.uDuch2, 'duch2'); k(u.uTlum2, 'tlum2'); k(u.uZywy3, 'zywy3'); k(u.uGleb3, 'gleb3'); k(u.uDuch3, 'duch3'); k(u.uTlum3, 'tlum3'); w(u.uTlumM, 'tlumMoc'); w(u.uTlumA, 'tlumA'); w(u.uDuchM, 'duchMoc'); w(u.uPoswM, 'poswiataMoc'); w(u.uPolysk, 'polysk');
   }
   poz(nr, t, k) { return ((nr % KOL) * 2 * this.kol + 2 * Math.floor(nr / KOL) + t) * 4 + k; }
   ust(nr, t, k, x) { this.tab[this.poz(nr, t, k)] = x; }

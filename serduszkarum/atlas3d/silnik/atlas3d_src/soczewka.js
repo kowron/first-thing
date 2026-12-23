@@ -2,7 +2,7 @@
 // R: płycej niż tu – usunięte, G: głębiej niż tu – pełne; pomiędzy miękkie przejście. Wartości w mm względem głębokości osi obrotu.
 import * as T from 'three';
 export const PUSTE = -9000, MAKS = 220;
-export const SOCZ_UNI = `uniform highp sampler2D uSoczT;uniform vec2 uSoczE;uniform float uSoczD,uSoczM,uSzklo;`;
+export const SOCZ_UNI = `uniform highp sampler2D uSoczT;uniform vec2 uSoczE;uniform float uSoczD,uSoczM,uSzklo;`, TNIJ_UNI = `uniform vec4 uTnK;uniform float uTnM;`;       // uTnK: płaszczyzna cięcia w układzie kamery (widać stronę n·p+d ≥ 0), uTnM: 1 = tnij
 export const SOCZ_FUN = `float soczewka(vec3 pk){if(uSoczM<.001)return 1.;vec2 c=texture(uSoczT,gl_FragCoord.xy/uSoczE).rg;if(c.g<-8000.)return 1.;float d=-pk.z-uSoczD;return smoothstep(0.,1.,clamp((d-c.r)/max(c.g-c.r,.5),0.,1.));}`;
 export class Soczewka {
   constructor() {
@@ -14,7 +14,7 @@ export class Soczewka {
       // vQ: głębokość środka, zapas mm, promień w mm, siła 0–1; iB.z niewykorzystane
       fragmentShader: `precision highp float;in vec2 vU;flat in vec4 vQ;out vec4 w;float ciecie(float f){float b=smoothstep(.58,1.,f);return vQ.x-vQ.y-.95*vQ.z*f-1500.*b*b*b-(1.-vQ.w)*1500.;}void main(){float f=length(vU);if(f>=1.||vQ.w<=0.)discard;w=vec4(ciecie(f)-1.,ciecie(max(0.,f-.22))+2.5,0.,1.);}` });
     const s = this.siatka = new T.Mesh(g, this.mat); s.frustumCulled = false; this.scena = new T.Scene(); this.scena.add(s); this.scena.matrixWorldAutoUpdate = false;
-    this.u = { uSoczT: { value: this.rt.texture }, uSoczE: { value: new T.Vector2(1, 1) }, uSoczD: { value: 0 }, uSoczM: { value: 0 }, uSzklo: { value: .3 } }; this.lista = []; this.sila = 0;
+    this.u = { uSoczT: { value: this.rt.texture }, uSoczE: { value: new T.Vector2(1, 1) }, uSoczD: { value: 0 }, uSoczM: { value: 0 }, uSzklo: { value: .3 }, uTnK: { value: new T.Vector4(0, 0, 0, 1) }, uTnM: { value: 0 } }; this.lista = []; this.sila = 0;
   }
   rozmiar(W, H, dpr) { this.rt.setSize(Math.max(8, Math.ceil(W / 4)), Math.max(8, Math.ceil(H / 4))); this.W = W; this.H = H; this.u.uSoczE.value.set(W * dpr, H * dpr); }
   /** krazki: [{x,y,z, R px, zapas mm, sila}] */

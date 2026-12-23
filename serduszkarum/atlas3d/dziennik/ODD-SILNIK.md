@@ -1,0 +1,5 @@
+# ODD-SILNIK – dziennik
+- 01:31 UTC start. Twardy koniec 02:26 UTC. Czekam na „== koniec” w logi/skl_zyly.log i katalog silnik_zyly; do tego czasu czytam silnik i piszę lib/odd.py.
+- 01:35 silnik_zyly jest, log „== koniec” – od teraz zmieniam T3/silnik (wzorzec do porównań: T3/silnik_zyly). Format danych opisany w USTALENIACH (wpis 01:34).
+- 01:44 lib/odd.py (sklej, sprawdz) działa na klatka.json i _krtan.json; próbka: cache/odd_test.sh → cache/dane3d_odd_proba.json (serwer podaje ją, gdy nie ma T3/dane3d_odd.json). Silnik: nowe moduły atlas3d_src/odd.js (progi, krycie, trafianie w bryły, wybór, sceny, cięcie, oddech) i przekroj.js (zamknięty przekrój); łatki w dane/rury/soczewka/motyw/cialo/main/podpisy (zapis: cache/lat1–4.py). Podgląd: `node silnik/przeglad.js odd1 --q "o3=1&z3=1&u=o" k="lot('pluca')"`.
+- 01:48 silnik działa z prawdziwą krtanią i drzewem oskrzelowym: szklisty szkielet, płaty → oskrzela przy zbliżaniu, wybór brył/łatek/linii/punktów, zamknięty przekrój strzałkowy szyi. Teraz panel (app3d.js): schemat części, nazwy stron, sprawdzian, „W atlasie”.

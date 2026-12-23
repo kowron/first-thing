@@ -22,7 +22,7 @@ for s in W['secs']:
         if not re.match(r'(żył|zatok|splot|sieć|łuk|spływ)' if Z else r'(tętnic|gałę|gałąź|pień|łuk|aorta|krąg|koło)',it[0].lower()): continue
         if s['id'] not in(('zyly','serce') if Z else ('tetnice','serce')): continue
         k=N.get(' '.join(nm(it[0]))) or L.get(lac(it[1]))
-        k=k or {'tętnica podżebrowa':['t-podzebrowa'],'tętnica przeponowa':['t-przeponowa-dolna'],'tętnice biodrowe wspólne':['t-biodrowa-wspolna']}.get(it[0].lower())
+        k=k or {'tętnica podżebrowa':['t-podzebrowa'],'tętnica przeponowa':['t-przeponowa-dolna'],'tętnice biodrowe wspólne':['t-biodrowa-wspolna'],'żyły tarczowe dolne':['z-tarczowa-dolna'],'żyły biodrowe wspólne':['z-biodrowa-wspolna'],'żyły nerkowe':['z-nerkowa-prawa'],'żyła jądrowa albo jajnikowa prawa':['z-jadrowa-prawa'],'żyła podżebrowa prawa':['z-podzebrowa'],'żyła piersiowa wewnętrzna':['z-piersiowe-wewnetrzne'],'żyła płucna prawa górna':['z-plucna-gorna-prawa'],'żyła płucna prawa dolna':['z-plucna-dolna-prawa'],'żyła płucna lewa górna':['z-plucna-gorna-lewa'],'żyła płucna lewa dolna':['z-plucna-dolna-lewa']}.get(it[0].lower())
         kr=N.get(' '.join(nm(c['t']))) or []
         def przodek(i):
           r=set()

@@ -1,0 +1,18 @@
+# żyły: kończyna górna – 33/33 id, 269 naczyń (lewa + prawa z lustra; osobno po stronach: podobojczykowa, okolica łokcia)
+Skrypt `zyly_src/kg.py` (20 s, można puszczać od nowa bez strat) + pomoce `kg_nar_z.py` (zewnętrzna ściana skóry, `skorna` – żyła skórna na zadanej głębokości, `pk` – punkt dookoła palca, `uloz`, `lagodz`). Kontrole: `lib/zyly.py sprawdz kg` – 0 problemów; `_kg_kol.py .9 kg` – zderzenia po sklejeniu; `_kg_glebokosc.py` – głębokość pod skórą. Podgląd: `_kg_pod.sh reka|lokiec|bark|glebokie`, w silniku `_kg_sil.sh nazwa id…` → `podglad/zkg/`.
+## Przebiegi (własne; baza służyła za wskazówkę kątów i głębokości)
+- podobojczykowa: od kąta żylnego przed m. pochyłym przednim na I żebro; pachowa r 4,9→3,8 (ok. 1 cm), przyśrodkowo i do przodu od tętnicy – s. 491–492
+- żż. ramienne: boczna i przyśrodkowa z 6 mostkami, zlewają się na dolnym brzegu m. piersiowego większego; promieniowe, łokciowe, międzykostne (przednie i tylne), łuki dłoniowe głęboki i powierzchowny, dłoniowe śródręcza – podwójne; żyły palców pojedyncze – s. 490
+- międzykostne uchodzą do spływu w zgięciu łokciowym, nie do samych żż. łokciowych – s. 490
+- odpromieniowa: tabakierka → spiralnie wokół brzegu promieniowego → bruzda boczna m. dwugłowego → bruzda naramienno-piersiowa → ż. pachowa 2,6 cm od obojczyka; dodana piersiowo-barkowa u ujścia i zespolenie z ż. szyjną zewnętrzną przez obojczyk (cz 1) – s. 496–497
+- odłokciowa (najgrubsza skórna, r 2,8): w połowie ramienia pod powięź, do przyśrodkowej ż. ramiennej – s. 498
+- ręka: łuk grzbietowy na górnej połowie śródręcza, 4 żż. grzbietowe śródręcza ze zlania łuków grzbietowych palców, żż. międzygłowowe z łukami dłoniowymi i żż. międzypalcowymi, sieć skórna dłoni (dopływ ż. pośrodkowej przedramienia) – s. 494–495
+- tułów: splot otoczki (dwa wieńce wokół brodawki, odpływ do ż. piersiowej bocznej, zespolenie z gałęzią przeszywającą żż. piersiowych wewn.), żż. piersiowo-nabrzuszne podwójne na większej przestrzeni do rozworu odpiszczelowego (zespolenia z żż. przypępkowymi), żebrowo-pachowe w 7 górnych przestrzeniach (cz = numer przestrzeni; VII ma cz 0) – s. 491, 504, 544
+## Do decyzji
+1. **Łokieć: LEWA kończyna = typ M (60%), PRAWA = typ N (8%).** „Ż. pośrodkowa łokcia” pod tą nazwą istnieje tylko w typie N (s. 499–500), a musi być narysowana. Wybór jej po lewej sam przenosi na prawą i odwrotnie. Kto woli typ M po obu stronach: `PRAWA_N = False` na początku kg.py (wtedy z-posrodkowa-lokcia znika z rysunku). W karcie przydałoby się zdanie: „Na modelu: kończyna lewa – typ M, prawa – typ N”.
+2. Droga krwi w panelu bierze rodzica z drzewa, więc po lewej przy ż. pośrodkowej przedramienia i pośrodkowej głębokiej łokcia pisze „ż. pośrodkowa łokcia”, choć na rysunku (typ M) idzie przez pośrodkową odłokciową. W danych egzemplarzy `od` jest właściwe dla strony.
+3. „Sieć żylna grzbietowa ręki” jest osobną pozycją wymienianki, a nie ma węzła w mapa_zyl.json. Narysowana jako cz 1–7 łuku grzbietowego; po dodaniu węzła `z-siec-grzbietowa-reki` (rete venosum dorsale manus, od `z-luk-grzbietowy-srodrecza`, s. 494) kg.py sam przepisze ją na to id.
+4. Skóra bazy jest luźna (na ramieniu 10–20 mm od mięśni): żyły skórne leżą 2–4 mm pod jej powierzchnią, więc przy włączonych mięśniach widać między nimi odstęp.
+5. Żż. podłopatkowe i okalające ramię (s. 491: dopływy pachowej jak gałęzie tętnicy) nie mają id – nierysowane.
+6. Zderzenia z tętnicami, które zostały (1–2,3 mm): t. piersiowa najwyższa przechodzi przez ż. pachową, rozwidlenie t. międzykostnej wspólnej, styki żż. żebrowo-pachowych z tt. międzyżebrowymi tylnymi. Układy są włączane osobno, więc nie widać.
+## Poprawki danych: węzeł z pkt 3; zdanie o typach z pkt 1.

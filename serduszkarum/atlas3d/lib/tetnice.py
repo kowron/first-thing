@@ -119,7 +119,21 @@ def sklej(regiony=None, wyjscie=None, druk=True):
         K = ix.get((rod, c['s'])) or ix.get((rod, 'S')) or ix.get((rod, 'L')) or []
         if not K: uw.append(f"{c['i']} {c['s']}: brak rodzica {rod} w danych"); continue
         nb = None
-        for k in K:
+        def _w_petli(k):                                                          # k jest tym samym naczyniem albo wyrasta z niego: podpięcie zrobiłoby pętlę
+            for _ in range(60):
+                if k == n: return True
+                if not W[k].get('od'): return False
+                k = W[k]['od'][0]
+            return True
+        K2 = [k for k in K if not _w_petli(k)]
+        if not K2 and rod == c['i']:                                              # rozwidlenie bez egzemplarza głównego: rodzic z drzewa
+            r2 = TT[rod]['od']
+            while r2 and TT[r2]['gr']: r2 = TT[r2]['od']
+            if r2 and TT[r2]['typ'] not in ('serce',):
+                if c['s'] == 'P': r2 = PRAWE.get(r2, r2)
+                K2 = [k for k in (ix.get((r2, c['s'])) or ix.get((r2, 'S')) or ix.get((r2, 'L')) or []) if not _w_petli(k)]
+        if not K2: continue
+        for k in K2:
             Q = W[k]['P']; A, B = Q[:-1], Q[1:]; u = np.clip(np.einsum('ij,ij->i', c['P'][0]-A, B-A)/np.maximum(np.einsum('ij,ij->i', B-A, B-A), 1e-9), 0, 1); X = A+(B-A)*u[:, None]; D = np.linalg.norm(X-c['P'][0], axis=1); j = int(np.argmin(D))
             if nb is None or D[j] < nb[0]: l = np.r_[0, np.cumsum(np.linalg.norm(B-A, axis=1))]; nb = (D[j], k, (l[j]+u[j]*(l[j+1]-l[j]))/l[-1], X[j])
         c['od'] = [nb[1], round(float(nb[2]), 4)]

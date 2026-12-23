@@ -27,5 +27,5 @@ def mini(z):
 if __name__ == '__main__':
     Z = json.load(open(sys.argv[1])); kat = os.path.dirname(Z[0][1][0])
     with Pool(2) as p:
-        p.map(jedno, Z, chunksize=1); G = {'1': '1a', '2': '2a', '3': '3b', '4': '4a', '5': '5a', '6': '6b', '7': '7c', '8': '8a'}
+        p.map(jedno, Z, chunksize=1); G = json.loads(sys.argv[2]) if len(sys.argv) > 2 else {'1': '1a', '2': '2a', '3': '3b', '4': '4a', '5': '5a', '6': '6b', '7': '7c', '8': '8a'}
         p.map(mini, [(f'{kat}/{u}-{m}.webp', f'{kat}/mini-{n}-{m}.webp') for n, u in G.items() for m in ('noc', 'dzien') if os.path.exists(f'{kat}/{u}-{m}.webp') and any(f'{kat}/{u}-{m}.webp' in z[1] for z in Z)])

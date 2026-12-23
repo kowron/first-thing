@@ -4,6 +4,7 @@
 import { punkt } from './dane.js';
 // nazwy zrozumiałe tylko przy swoim pniu („g. prawa”) – bez wyboru schodzą na koniec kolejki
 const OGOLNE = /^gg?\. (prawa|lewa|głęboka|powierzchowna|przednia|tylna|środkowa|górna|dolna|wstępująca|zstępująca|uszna)$/;
+const OGOLNE_O = /^(część|brzeg|kąt|płytka|łuk|podstawa|powierzchnia|szczyt|róg|odnoga|gałąź|koniec|naczynia)( |$)/;
 const ogr = (x, a, b) => Math.min(b, Math.max(a, x));
 export class Podpisy {
   constructor(el, S) {
@@ -19,22 +20,37 @@ export class Podpisy {
   }
   /** rozmiar plakietki dopasowany do złamanego tekstu */
   mierz(L) { if (!L.length) return; for (const l of L) l.e.style.width = ''; const z = L.map(l => { const r = document.createRange(); r.selectNodeContents(l.e); return [r.getBoundingClientRect().width, l.e.offsetWidth, l.e.offsetHeight, l.e.classList.contains('num') || l.e.classList.contains('zak') ? 0 : parseFloat(getComputedStyle(l.e).paddingLeft) || 0]; }); L.forEach((l, i) => { const [t, w, h, p] = z[i]; l.h = h; l.w = p ? Math.min(w, Math.ceil(t + 2 * p + 1)) : w; if (l.w < w) l.e.style.width = l.w + 'px'; }); }
+  /** które (grubsze na ekranie) naczynie jest najbliżej w danym miejscu: kropka podpisu ma leżeć na widocznym kawałku nazwanego naczynia, nie na sąsiednim, które je zasłania */
+  zaslonki() {
+    const { S, o, q } = this, { A, K, wz } = S, k = 5, nx = this.zx = Math.ceil(this.W / k), ny = Math.ceil(this.H / k), N = nx * ny; if (!this.zg || this.zg.length !== N) { this.zg = new Float32Array(N); this.zi = new Int32Array(N); } const g = this.zg.fill(1e9), I = this.zi;
+    for (const e of A.E) {
+      const n = e.nr, g0 = wz[n]; if (e.br || g0 < .5 || S.przyg[n] > .5 || S.ukryte(n)) continue; K.rzut(e.b[0], e.b[1], e.b[2], o); if (o[2] < K.near) continue; const kr = K.f / o[2], rm = e.r[0] * kr, rb = e.b[3] * kr; if (rm < 2.4 || o[0] + rb < 0 || o[0] - rb > this.W || o[1] + rb < 0 || o[1] - rb > this.H) continue;
+      const dl = e.dl * Math.min(1, g0), ile = Math.min(300, Math.ceil(dl * kr / Math.max(4, rm * 1.1)));
+      for (let i = 0; i <= ile; i++) { punkt(e, dl * i / ile, q); K.rzut(q[0], q[1], q[2], o); if (o[2] < K.near) continue; const rr = Math.min(60, q[3] * K.f / o[2]) * .9, x0 = Math.max(0, Math.floor((o[0] - rr) / k)), x1 = Math.min(nx - 1, Math.floor((o[0] + rr) / k)), y0 = Math.max(0, Math.floor((o[1] - rr) / k)), y1 = Math.min(ny - 1, Math.floor((o[1] + rr) / k)); for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) { const c = y * nx + x; if (o[2] < g[c]) { g[c] = o[2]; I[c] = n; } } }
+    }
+  }
+  /** przesunięcie punktu na brzeg naczynia (b = ułamek promienia w poprzek osi na ekranie); wynik w o */
+  bok(e, s, b, q, o) { const K = this.S.K, d = Math.min(3, e.dl * .1), t = this.o2 || (this.o2 = [0, 0, 0]), u = this.q2 || (this.q2 = [0, 0, 0, 0]); punkt(e, Math.max(0, s - d), u); K.rzut(u[0], u[1], u[2], t); const ax = t[0], ay = t[1]; punkt(e, Math.min(e.dl, s + d), u); K.rzut(u[0], u[1], u[2], t); const dx = t[0] - ax, dy = t[1] - ay, l = Math.hypot(dx, dy) || 1, p = b * q[3] * K.f / Math.max(1, o[2]); o[0] -= dy / l * p; o[1] += dx / l * p; return o; }
+  podInnym(x, y, z, r, e) { const c = Math.floor(y / 5) * this.zx + Math.floor(x / 5), g = this.zg[c]; if (!(g < z - Math.max(.8, r * .6))) return false; const f = this.S.A.E[this.zi[c]]; return f.id !== e.id && f.rod !== e.nr && e.rod !== f.nr; }
   /** kandydaci: jedna pozycja na parę (id, strona); przy obu stronach w kadrze podpisujemy jedną */
   kandydaci() {
-    const { S, o, q } = this, { A, K, wz } = S, W = this.W, H = this.H, m = K.marC, x0 = m.lewy + 6, x1 = W - m.prawy - 6, y0 = m.gora + 8, y1 = H - m.dol - 8, [cx, cy] = K.srodekEkranu(), R = this.R = new Map(), dok = Math.hypot(x1 - x0, y1 - y0) / 2, glow = S.okol ? 0 : ogr((1.75 - K.m) / .5, 0, 1), sro = 13 + 36 * ogr((K.m - 1.9) / 2.2, 0, 1);
+    const { S, o, q } = this, { A, K, wz } = S, W = this.W, H = this.H, m = K.marC, x0 = m.lewy + 6, x1 = W - m.prawy - 6, y0 = m.gora + 8, y1 = H - m.dol - 8, [cx, cy] = K.srodekEkranu(), R = this.R = new Map(), dok = Math.hypot(x1 - x0, y1 - y0) / 2, glow = S.okol ? 0 : ogr((1.75 - K.m) / .5, 0, 1), sro = 13 + 36 * ogr((K.m - 1.9) / 2.2, 0, 1); this.zaslonki();
     for (const e of A.E) {
       const n = e.nr; if (wz[n] < .72 || S.ukryte(n)) continue; const prio = S.priorytet(n); if (prio < 0) continue;
       const kl = e.id + '|' + e.str; let w = R.get(kl); if (!w) R.set(kl, w = { kl, id: e.id, str: e.str, p: e.p, dl: 0, prio, pkt: [], st: 0 }); if (prio > w.prio) w.prio = prio;
+      if (e.br || e.pier) {       // bryła, łatka, pierścień: podpis zaczepiony o widoczny punkt powierzchni
+        const sr = e.pier ? 1 : e.n; w.dl += 2 * e.b[3] * K.skala; let ile = 0; const krok = e.pier ? Math.max(1, Math.floor(e.n / 6)) : 1; for (let i = 0; i < e.n; i += krok) { K.rzut(e.P[3 * i], e.P[3 * i + 1], e.P[3 * i + 2], o); if (o[0] <= x0 || o[0] >= x1 || o[1] <= y0 || o[1] >= y1 || o[2] < K.near) continue; if (S.poCieciu(e.P[3 * i], e.P[3 * i + 1], e.P[3 * i + 2])) continue; ile++; const h = (e.br ? S.zaslonB(e, i, o) : S.zaslon(o, 1)) || this.przykryte(o[0], o[1]); K.rzut(e.b[0], e.b[1], e.b[2], this.o3 || (this.o3 = [0, 0, 0])); const od = Math.min(1, Math.hypot(o[0] - this.o3[0], o[1] - this.o3[1]) / Math.max(8, e.b[3] * K.skala)); w.pkt.push({ n, s: e.pier ? e.s[i] : i, f: .5 + (e.br ? .34 * Math.abs(od - .45) : 0), x: o[0], y: o[1], h, v: false, b: 0 }); } continue;
+      }
       const ile = ogr(Math.round(e.dl * K.skala / 34), 2, 9); let pop = null;
       for (let i = 0; i <= ile; i++) { const f = .12 + .78 * i / ile, s = f * e.dl; punkt(e, s, q); K.rzut(q[0], q[1], q[2], o); const wid = o[0] > x0 && o[0] < x1 && o[1] > y0 && o[1] < y1 && o[2] > K.near;
-        if (pop && (wid || pop.w)) w.dl += Math.hypot(o[0] - pop.x, o[1] - pop.y); pop = { x: o[0], y: o[1], w: wid }; if (wid) w.pkt.push({ n, s, f, x: o[0], y: o[1], h: S.zaslon(o, q[3]) || this.przykryte(o[0], o[1]) }); }
+        if (pop && (wid || pop.w)) w.dl += Math.hypot(o[0] - pop.x, o[1] - pop.y); pop = { x: o[0], y: o[1], w: wid }; if (wid) { const h = S.zaslon(o, q[3]) || this.przykryte(o[0], o[1]) || (S.A.odd && S.poCieciu(q[0], q[1], q[2])); let v = this.podInnym(o[0], o[1], o[2], q[3], e), b = 0, x = o[0], y = o[1]; if (v && !h && q[3] * K.f / o[2] > 4) for (const z of [.62, -.62]) { const p = this.bok(e, s, z, q, [o[0], o[1], o[2]]); if (!this.podInnym(p[0], p[1], o[2], q[3], e)) { v = false; b = z; x = p[0]; y = p[1]; break; } } w.pkt.push({ n, s, f, x, y, h, v, b }); } }
     }
     const L = [];
     for (const w of R.values()) {
       if (!w.pkt.length) continue; const l = this.m.get(w.kl); let nb = null, wid = 0;
-      for (const p of w.pkt) { if (!p.h) wid++; let c = (p.h ? 26 : 0) + Math.abs(p.f - .52) * 26 - ogr(Math.abs(p.x - cx) * .02, 0, 12); if (l && l.a > .02 && l.n === p.n) c += Math.min(30, Math.abs(l.s - p.s) * K.skala * .10) - 16; const br = Math.min(p.x - x0, x1 - p.x, p.y - y0, y1 - p.y); if (br < 40) c += (40 - br) * .5; if (!nb || c < nb.c) nb = { c, p }; }
-      w.k = nb.p; w.wid = wid / w.pkt.length; if (w.dl < 15 && w.prio < 400) continue;
-      w.wart = w.prio - (w.prio < 400 && OGOLNE.test((S.A.D[w.id] || {}).n || '') ? 26 : 0) + (glow && S.wyb == null ? glow * (S.A.glowne.get(w.id) || ((S.A.D[w.id] || {}).w || 0) * 9 - 24) : 0) + (S.okol && !S.wyb && !glow ? ((S.A.D[w.id] || {}).r === S.okol ? 15 : -14 - 34 * ogr((Math.hypot(w.k.x - cx, w.k.y - cy) / dok - .25) * 2.5, 0, 1)) : 0) + Math.min(34, w.dl * .085) + sro * (1 - Math.min(1, Math.hypot(w.k.x - cx, w.k.y - cy) / dok)) - (1 - w.wid) * 24 * (1 - .8 * glow) + (l && l.cel ? 15 : 0); if (w.prio < 400 && w.wid < .12) w.wart -= 30 * (1 - .8 * glow);
+      for (const p of w.pkt) { if (!p.h) wid++; let c = (p.h ? 26 : p.v ? 23 : 0) + Math.abs(p.f - .52) * 26 - ogr(Math.abs(p.x - cx) * .02, 0, 12); if (l && l.a > .02 && l.n === p.n) c += Math.min(30, Math.abs(l.s - p.s) * K.skala * .10) - 16; const br = Math.min(p.x - x0, x1 - p.x, p.y - y0, y1 - p.y); if (br < 40) c += (40 - br) * .5; if (!nb || c < nb.c) nb = { c, p }; }
+      w.k = nb.p; w.wid = wid / w.pkt.length; if (S.A.odd && !wid && w.prio < 400) continue;       /* bryła całkiem zasłonięta */ if (w.dl < 15 && w.prio < 400) continue;
+      w.wart = w.prio - (w.prio < 400 && OGOLNE.test((S.A.D[w.id] || {}).n || '') ? 26 : S.A.odd && !S.wyb && OGOLNE_O.test((S.A.D[w.id] || {}).n || '') ? 24 : 0) + (glow && S.wyb == null ? glow * (S.A.glowne.get(w.id) || ((S.A.D[w.id] || {}).w || 0) * 9 - 24) : 0) + (S.okol && !S.wyb && !glow ? ((S.A.D[w.id] || {}).r === S.okol ? 15 : -14 - 34 * ogr((Math.hypot(w.k.x - cx, w.k.y - cy) / dok - .25) * 2.5, 0, 1)) : 0) + Math.min(34, w.dl * .085) + sro * (1 - Math.min(1, Math.hypot(w.k.x - cx, w.k.y - cy) / dok)) - (1 - w.wid) * 24 * (1 - .8 * glow) + (l && l.cel ? 15 : 0); if (w.prio < 400 && w.wid < .12) w.wart -= 30 * (1 - .8 * glow);
       L.push(w);
     }
     return L.filter(w => w.wart > 0).sort((a, b) => b.wart - a.wart);
@@ -68,7 +84,7 @@ export class Podpisy {
       const wazny = w.prio >= 400; if (ids.has(w.id) || (S.okol && !wazny && ((S.A.D[w.id] || {}).r !== S.okol) && ++obce > 2)) continue; if (!wazny && ( (B[1].length >= mks(1) && B[-1].length >= mks(-1)))) continue; let nb = null; const dr = w.prio < 1000 && w.str !== 'S' ? R.get(w.id + '|' + (w.str === 'L' ? 'P' : 'L')) : null, byl = q => { const l = this.m.get(q.kl); return l && l.cel ? l : null; }, jakis = byl(w) || (dr && byl(dr));
       for (const q of dr && dr.pkt.length && dr.wart > 0 ? [w, dr] : [w]) for (const st of [1, -1]) {
         const T = B[st]; if (T.length >= mks(st) + (wazny ? 3 : 0)) continue; const l = byl(q), c0 = (jakis && !l ? 16 : 0) + (l && l.st === st ? -17 : l ? 8 : 0) + Math.max(0, T.length - B[-st].length) * 5.5 + (w.wart - q.wart) * .3;
-        for (const p of q.pkt) { const zl = (cx - p.x) * st; let c = c0 + (p.h ? 34 : 0) + Math.abs(p.f - .5) * 20 + (K.m > 1.45 && !S.wyb ? Math.abs(p.x - cx) / (X1 - X0) * 40 : 0) + (zl > 0 ? 6 + zl * .2 : 0); if (l && l.st === st && l.n === p.n) c += Math.min(26, Math.abs(l.s - p.s) * K.skala * .09) - 9; for (const t of T) { const d = Math.abs(t.p.y - p.y); if (d < rz) c += 11 * (1 - d / rz) + (Math.hypot(t.p.x - p.x, d) < 13 ? 9 : 0); } const br = Math.min(p.y - Y0, Y1 - p.y, p.x - X0, X1 - p.x); if (br < 34) c += (34 - br) * .6; if (bok) c += Math.max(0, Math.hypot((p.x - cx) / (X1 - X0) * 2, (p.y - cy) / (Y1 - Y0) * 2) - .5) * 420;       // przy przybliżeniu podpisujemy to, na co patrzymy, nie brzegi kadru
+        for (const p of q.pkt) { const zl = (cx - p.x) * st; let c = c0 + (p.h ? 34 : p.v ? 30 : 0) + Math.abs(p.f - .5) * 20 + (K.m > 1.45 && !S.wyb ? Math.abs(p.x - cx) / (X1 - X0) * 40 : 0) + (zl > 0 ? 6 + zl * .2 : 0); if (l && l.st === st && l.n === p.n) c += Math.min(26, Math.abs(l.s - p.s) * K.skala * .09) - 9; for (const t of T) { const d = Math.abs(t.p.y - p.y); if (d < rz) c += 11 * (1 - d / rz) + (Math.hypot(t.p.x - p.x, d) < 13 ? 9 : 0); } const br = Math.min(p.y - Y0, Y1 - p.y, p.x - X0, X1 - p.x); if (br < 34) c += (34 - br) * .6; if (bok) c += Math.max(0, Math.hypot((p.x - cx) / (X1 - X0) * 2, (p.y - cy) / (Y1 - Y0) * 2) - .5) * 420;       // przy przybliżeniu podpisujemy to, na co patrzymy, nie brzegi kadru
           { const [g, d] = pasy[st]; c += Math.max(0, g + 10 - p.y, p.y - d + 10) * .22; } if (!nb || c < nb.c) nb = { c, q, p, st }; }
       }
       if (!nb || (!wazny && nb.c > 54 + w.wart * .5)) continue; ids.add(w.id); const x = { w: nb.q, p: nb.p, st: nb.st, prio: w.prio, wart: w.wart }; nb.q.prio = Math.max(nb.q.prio, w.prio); B[nb.st].push(x); W_.push(x);
@@ -85,8 +101,8 @@ export class Podpisy {
     // odnośniki z obu stron nie powinny się mijać: jeśli się przecinają, zamieniamy strony
     for (let r = 0; r < 6; r++) { let z = null; for (const a of B[1]) for (const b of B[-1]) if (!z && przec(a.p.x, a.p.y, KX[1] - 12, a.y, b.p.x, b.p.y, KX[-1] + 12, b.y)) z = [a, b]; if (!z) break; const [a, b] = z; B[1][B[1].indexOf(a)] = b; B[-1][B[-1].indexOf(b)] = a; a.st = -1; b.st = 1; for (const x of z) { x.l.stN = x.st; this.tresc(x.l, x.st); } for (const st of [1, -1]) { B[st].sort((a, b) => a.p.y - b.p.y); const wm = Math.max(...B[st].map(x => x.l.w)); KX[st] = st > 0 ? Math.min(X1 - wm, KX[st]) : Math.max(X0 + wm, KX[st]); uloz(st); } }
     yield;
-    for (const st of [1, -1]) for (const x of B[st]) { const l = x.l, k = x.p, nx = KX[st], ny = x.y; uz.add(l); const D = S.G; if (D.jest && !K.wRuchu()) l.tlo = [.12, .5, .88].some(f => D.w_(st > 0 ? nx + l.w * f : nx - l.w * f, ny) < 1e8);
-      if ((l.st !== st || l.n !== k.n) && l.a > .05 && !K.bezRuchu) { l.cel = 0; l.zmien = { st, nx, ny, n: k.n, s: k.s }; continue; } if (l.a < .05) { l.ox = nx; l.oy = ny; l.s = k.s; } l.zmien = null; l.st = st; l.cx = nx; l.cy = ny; l.n = k.n; l.sc = k.s; l.cel = 1; this.tresc(l); }
+    for (const st of [1, -1]) for (const x of B[st]) { const l = x.l, k = x.p, nx = KX[st], ny = x.y; uz.add(l); const D = S.G; if (D.jest && !K.wRuchu()) l.tlo = S.C.szkloPod && S.mNazwa === 'dzien' || [.12, .5, .88].some(f => D.w_(st > 0 ? nx + l.w * f : nx - l.w * f, ny) < 1e8);
+      if ((l.st !== st || l.n !== k.n) && l.a > .05 && !K.bezRuchu) { l.cel = 0; l.zmien = { st, nx, ny, n: k.n, s: k.s, b: k.b || 0 }; continue; } if (l.a < .05) { l.ox = nx; l.oy = ny; l.s = k.s; } l.zmien = null; l.st = st; l.cx = nx; l.cy = ny; l.n = k.n; l.sc = k.s; l.b = k.b || 0; l.cel = 1; this.tresc(l); }
     for (const l of this.m.values()) if (!uz.has(l)) { l.cel = 0; l.zmien = null; }
     const z = [...uz].map(l => l.klucz).sort().join(); if (z !== this.zestaw) { this.zestaw = z; S.zmianaListy(); }
   }
@@ -97,9 +113,9 @@ export class Podpisy {
     c.setTransform(d, 0, 0, d, 0, 0); if (!this.pusto) c.clearRect(0, 0, this.W, this.H); this.pusto = true; const kr = K.bezRuchu ? 1 : 1 - Math.exp(-dt / 85), ka = K.bezRuchu ? 1 : 1 - Math.exp(-dt / 80); this.lista.length = 0; c.lineCap = 'round';
     for (const l of this.m.values()) {
       const da = l.cel - l.a; if (Math.abs(da) > .01) { l.a += da * ka; zyje = true; } else l.a = l.cel;
-      if (l.a < .012 && !l.cel) { l.a = 0; if (l.zmien) { const z = l.zmien; l.zmien = null; Object.assign(l, { st: z.st, ox: z.nx, oy: z.ny, cx: z.nx, cy: z.ny, n: z.n, s: z.s, sc: z.s, cel: 1 }); this.tresc(l); if (!l.w) this.mierz([l]); zyje = true; } else { if (l.wid_) { l.e.classList.remove('w'); l.e.style.opacity = 0; l.wid_ = false; } continue; } }
+      if (l.a < .012 && !l.cel) { l.a = 0; if (l.zmien) { const z = l.zmien; l.zmien = null; Object.assign(l, { st: z.st, ox: z.nx, oy: z.ny, cx: z.nx, cy: z.ny, n: z.n, s: z.s, sc: z.s, b: z.b, cel: 1 }); this.tresc(l); if (!l.w) this.mierz([l]); zyje = true; } else { if (l.wid_) { l.e.classList.remove('w'); l.e.style.opacity = 0; l.wid_ = false; } continue; } }
       if (l.n == null) continue; const e = E[l.n]; if (l.sc != null && Math.abs(l.sc - l.s) > .05) { l.s += (l.sc - l.s) * kr; zyje = true; } if (Math.abs(l.cx - l.ox) + Math.abs(l.cy - l.oy) > .3) { l.ox += (l.cx - l.ox) * kr; l.oy += (l.cy - l.oy) * kr; zyje = true; } else { l.ox = l.cx; l.oy = l.cy; }
-      punkt(e, l.s, q); K.rzut(q[0], q[1], q[2], o); let x = l.st > 0 ? l.ox : l.ox - l.w, y = l.oy - l.h / 2; if (!ruch && !zyje) { x = Math.round(x); y = Math.round(y); }
+      punkt(e, l.s, q); K.rzut(q[0], q[1], q[2], o); if (l.b) this.bok(e, l.s, l.b, q, o); let x = l.st > 0 ? l.ox : l.ox - l.w, y = l.oy - l.h / 2; if (!ruch && !zyje) { x = Math.round(x); y = Math.round(y); }
       if (!l.wid_) { l.e.classList.add('w'); l.wid_ = true; } l.e.style.opacity = l.a.toFixed(3); l.e.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;
       const lx = l.st > 0 ? x + (l.akt || l.tlo ? 0 : 3) : x + l.w - (l.akt || l.tlo ? 0 : 3), ly = y + l.h / 2, sx = lx - l.st * Math.min(14, Math.abs(lx - o[0]) * .3); this.pusto = false; c.globalAlpha = l.a;
       c.beginPath(); c.moveTo(o[0], o[1]); c.lineTo(sx, ly); c.lineTo(lx, ly); c.strokeStyle = M.wlosT; c.lineWidth = 3; c.stroke(); c.strokeStyle = l.akt ? M.zloto : M.wlos; c.lineWidth = l.akt ? 1.5 : 1; c.stroke();
@@ -118,5 +134,5 @@ function rozsun(T, g, d) {
   const lo = g + T[0].l.h / 2, hi = d - T[n - 1].l.h / 2 - c[n - 1]; let i = 0; for (const b of B) for (let k = 0; k < b.n; k++, i++) T[i].y = ogr(b.s / b.n, lo, Math.max(lo, hi)) + c[i];
 }
 /** „t. ramienna” – skrót nie zostaje sam w wierszu */
-export const twarde = t => String(t).replace(/(^|\s)(tt?|gg?|mm?|nn?|r|a|aa|rr)\. /g, '$1$2.\u00a0');
+export const twarde = t => String(t).replace(/(^|\s)(tt?|żż?|gg?|mm?|nn?|r|a|aa|rr|vv?)\. /g, '$1$2.\u00a0');
 function przec(ax, ay, bx, by, cx, cy, dx, dy) { const o = (px, py, qx, qy, rx, ry) => (qx - px) * (ry - py) - (qy - py) * (rx - px); return o(ax, ay, bx, by, cx, cy) * o(ax, ay, bx, by, dx, dy) < 0 && o(cx, cy, dx, dy, ax, ay) * o(cx, cy, dx, dy, bx, by) < 0; }

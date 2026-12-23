@@ -3,7 +3,7 @@
 const { chromium } = require('/opt/node22/lib/node_modules/playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const SIL = path.dirname(__dirname), T3 = path.dirname(SIL), R = process.env.SERDUSZKARUM || '/home/user/first-thing/serduszkarum';
 const TY = { '.html': 'text/html;charset=utf-8', '.js': 'text/javascript;charset=utf-8', '.json': 'application/json', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png' };
-function drzewo() { const D = {}, L = []; (function w(n, p, r) { const q = { id: n.id, n: n.n, la: n.la, od: p, r: n.r || r, gr: n.typ === 'grupa', typ: n.typ, u: n.u }; D[n.id] = q; L.push(n.id); for (const c of n.c || []) w(c, n.id, q.r); })(JSON.parse(fs.readFileSync(R + '/data/mapa_tetnic.json', 'utf8')).drzewo, null, 'klatka'); return { D, L }; }
+function drzewo(uklad = 't') { const D = {}, L = []; (function w(n, p, r) { const q = { id: n.id, n: n.n, la: n.la, od: p, r: n.r || r, gr: n.typ === 'grupa', typ: n.typ, u: n.u }; D[n.id] = q; L.push(n.id); for (const c of n.c || []) w(c, n.id, q.r); })(JSON.parse(fs.readFileSync(R + '/data/' + (uklad === 'z' ? 'mapa_zyl' : 'mapa_tetnic') + '.json', 'utf8')).drzewo, null, 'klatka'); return { D, L }; }
 
 /* ——— kod w przeglądarce ——— */
 function wStronie() {
@@ -35,17 +35,18 @@ function wStronie() {
     return { tet, w, h };
   };
 }
-async function start({ dpr = 2, naSwiatlo } = {}) {
+async function start({ dpr = 2, uklad = 't' } = {}) {
+  const KES = uklad === 'z' ? 'plansze_z' : 'plansze', DANE = uklad === 'z' ? (process.env.PROBNE_Z || !fs.existsSync(T3 + '/dane3d_zyly.json') ? '/cache/dane3d_zyly_proba.json' : '/dane3d_zyly.json') : '/dane3d.json';
   const zap = {}; const S = http.createServer((q, r) => {
     const u = decodeURIComponent(q.url.split('?')[0]); if (u === '/zapis') { const p = new URLSearchParams(q.url.split('?')[1]), k = []; q.on('data', c => k.push(c)); q.on('end', () => { fs.writeFileSync(p.get('n') + '.' + p.get('w') + 'x' + p.get('h') + '.raw', Buffer.concat(k)); r.end('ok'); }); return; }
-    if (u === '/') { r.writeHead(200, { 'content-type': TY['.html'] }); return r.end('<!doctype html><meta charset="utf-8"><style>body{margin:0}#a{position:absolute;left:0;top:0;width:400px;height:400px}</style><div id="a"></div><script src="/cache/plansze/silnik_ciemni.js"></script>'); }
+    if (u === '/') { r.writeHead(200, { 'content-type': TY['.html'] }); return r.end('<!doctype html><meta charset="utf-8"><style>body{margin:0}#a{position:absolute;left:0;top:0;width:400px;height:400px}</style><div id="a"></div><script src="/cache/' + KES + '/silnik_ciemni.js"></script>'); }
     fs.readFile(path.join(T3, path.normalize(u)), (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': TY[path.extname(u)] || 'application/octet-stream' }); r.end(b); });
   }); await new Promise(r => S.listen(0, '127.0.0.1', r));
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width: 1300, height: 1300 }, deviceScaleFactor: dpr });
   p.on('console', m => m.type() === 'error' && !/favicon|404/.test(m.text()) && console.log('strona:', m.text().slice(0, 600))); p.on('pageerror', e => console.log('PE', (e.stack || e.message).slice(0, 900)));
-  await p.goto(`http://127.0.0.1:${S.address().port}/`); await p.evaluate(`(${wStronie})()`); const { D } = drzewo();
-  await p.evaluate(async D => { let ok; const g = new Promise(r => { ok = r; }); window.a = await Atlas3D.otworz(document.getElementById('a'), { dane: await (async () => { let j = await (await fetch('/dane3d.json')).json(); if (j.z && Atlas3D.rozkodujDane) j = await Atlas3D.rozkodujDane(j); return j; })(), cialo: '/cialo/wyjscie/', drzewo: D, motyw: 'noc', wejscie: false, nazwa: id => D[id] ? D[id].n : id, na: { gotowe: (q, n, r) => { if (n === r) ok(); }, blad: e => console.error(e.message) } }); await g; }, D);
-  const dane = () => p.evaluate(async () => { let j = await (await fetch('/dane3d.json')).json(); if (j.z && Atlas3D.rozkodujDane) j = await Atlas3D.rozkodujDane(j); return j.e; });
+  await p.goto(`http://127.0.0.1:${S.address().port}/`); await p.evaluate(`(${wStronie})()`); const { D } = drzewo(uklad);
+  await p.evaluate(async ([D, DANE, uklad]) => { let ok; const g = new Promise(r => { ok = r; }); window.a = await Atlas3D.otworz(document.getElementById('a'), { dane: await (async () => { let j = await (await fetch(DANE)).json(); if (j.z && Atlas3D.rozkodujDane) j = await Atlas3D.rozkodujDane(j); return j; })(), uklad, cialo: '/cialo/wyjscie/', drzewo: D, motyw: 'noc', wejscie: false, nazwa: id => D[id] ? D[id].n : id, na: { gotowe: (q, n, r) => { if (n === r) ok(); }, blad: e => console.error(e.message) } }); await g; }, [D, DANE, uklad]);
+  const dane = () => p.evaluate(async DANE => { let j = await (await fetch(DANE)).json(); if (j.z && Atlas3D.rozkodujDane) j = await Atlas3D.rozkodujDane(j); return j.e; }, DANE);
   return { dane, zrob: (U, m, opc) => p.evaluate(([U, m, o]) => ujecie(U, m, o), [U, m, opc]), stop: async () => { await b.close(); S.close(); }, strona: p };
 }
 module.exports = { start, drzewo, T3, SIL, R };

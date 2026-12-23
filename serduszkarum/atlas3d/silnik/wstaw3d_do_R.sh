@@ -10,5 +10,13 @@ grep -q "app_atlas2.js" "$R/tools/build_site.py" || { echo "BŁĄD: w repozytori
 cp "$T3/wyjscie/app_atlas2.js" "$T3/wyjscie/app_atlas2.css" "$R/tools/"
 (cd "$R" && python3 -I tools/build_site.py --data data --out site | tail -1)
 rm -rf "$R/site/atlas/3d" && cp -r "$T3/wyjscie/atlas3d" "$R/site/atlas/3d"
-rm -f "$R"/site/atlas/*.tlo-1000.webp      # limit 512 plików: tła tablic 2D tylko w rozmiarze 2000
-echo "gotowe: $(find "$R/site/atlas/3d" -type f | wc -l) plików w site/atlas/3d ($(du -sh "$R/site/atlas/3d" | cut -f1)); dalej: python3 -I anatomium/build_hub.py i publikacja"
+# limit hostingu 512 plików: zbędne pliki 2D (mniejsze tła; a gdy tętnice i żyły są w 3D z planszami – wszystko poza 17 tablicami układu oddechowego: .odd.json, tło 2000 i miniatura)
+python3 - "$TU" "$R/site/atlas" "$T3/wyjscie/uklady2d.json" <<'PY'
+import sys, os, json
+sys.dont_write_bytecode = True; sys.path.insert(0, sys.argv[1]); from zloz3d import zbedne2d
+Z = zbedne2d(sys.argv[2], json.load(open(sys.argv[3]))); [os.remove(sys.argv[2]+'/'+f) for f in Z]; print('usunięte zbędne pliki 2D:', len(Z))
+# lista ścieżek do parametru „remove” przy publikacji (narasta między uruchomieniami; to, co znów jest na stronie, z niej wypada)
+L = os.path.dirname(sys.argv[3])+'/usun_z_serwera.json'; s = set(json.load(open(L))) if os.path.exists(L) else set(); P = 'serduszkarum/atlas/'
+s = sorted(f for f in s | {P+f for f in Z} if not os.path.exists(sys.argv[2]+'/'+f[len(P):])); json.dump(s, open(L, 'w'), indent=0); print('do usunięcia z serwera:', len(s), '→', L)
+PY
+echo "gotowe: $(find "$R/site/atlas/3d" -type f | wc -l) plików w site/atlas/3d ($(du -sh "$R/site/atlas/3d" | cut -f1)); wszystkich plików atlasu: $(find "$R/site/atlas" -type f | wc -l); dalej: python3 -I anatomium/build_hub.py i publikacja"
