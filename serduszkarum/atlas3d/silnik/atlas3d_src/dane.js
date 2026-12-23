@@ -15,6 +15,8 @@ const GLOWNE_O = `o-tchawica o-plat-gorny-p o-plat-gorny-l o-plat-dolny-p o-plat
 const INNA = /^(pien-plucny|tt?-plucn|z-plucn|zz-plucn)/;
 // układ wrotny (trzeci odcień): ż. wrotna i wszystko, co do niej uchodzi; w jej gałęziach wątrobowych krew płynie od początku osi na obwód
 const WROTNA = /^z-wrotna/, W_GLAB = /^z-wrotna--g-/, SPLOT = /^(splot|sploty|sieć|żylny splot|zatoki międzyjamiste)/;
+// na całej postaci zostają tylko główne pnie; te wyrastają dopiero przy lekkim przybliżeniu (życzenie użytkownika 23.12: mniej naczyń na całym człowieku)
+const DRUGIE = /^(z-(watrobowe|jadrowa|krezkowa-dolna|twarzowa|zazuchwowa|gleboka-uda|piszczelowe|strzalkowe|posrodkowa|nieparzysta|biodrowa-wewnetrzna|posladkowe|zatoka|splyw|luk-|promieniowe|lokciowe)|t-(jadrowa|nasieniowodu|zaslonowa|sromowa|posladkowa|skroniowa-powierzchowna|twarzowa|gleboka-ramienia|krezkowa-dolna|strzalkowa)|pien-trzewny$)/;
 const POZIOM = [[0, 0], [0, 0], [1.3, 2.4], [2.2, 5], [4.2, 11]];     // dopuszczalne progi dla ważności 1–4
 const ogr = (x, a, b) => Math.min(b, Math.max(a, x));
 
@@ -43,7 +45,7 @@ export function przygotuj(dane, drzewo) {
     const e = E[nr], R = e.rod >= 0 ? E[e.rod] : null; if (INNA.test(e.id)) e.kol = 1; else if (wrotne(e.id)) e.kol = 2; else if (R && R.kol) e.kol = R.kol; const u = D[e.id] && D[e.id].u;
     if (R && e.ul > .965 && (u === 'dalej' || e.r[0] > R.r[R.n - 1] * .8)) { R.ciag = true; R.kon = Math.max(e.ul * R.dl, .5); }      // rodzic przechodzi w to naczynie: bez zwężonego końca
     if (e.p === 1 && (e.id === 't-jadrowa' || e.id === 't-jajnikowa')) e.p = 2;       // długa, ale cienka: nie na widoku całego człowieka
-    if (!e.p) e.p = PNIE.has(e.id) ? 1 : 0;
+    if (!e.p) e.p = PNIE.has(e.id) ? 1 : 0; if (e.p === 1 && DRUGIE.test(e.id)) e.p = 2;
     let m = 1.3 * Math.pow(2.05 / e.rs, 1.25) * ogr(Math.pow(80 / e.dl, .22), .8, 1.3);
     if (e.p) m = e.p === 1 ? 0 : ogr(m, ...POZIOM[Math.min(4, e.p)]); else { m = ogr(m, 1.35, 11); e.p = m < 2.2 ? 2 : m < 4.4 ? 3 : 4; }
     if (m > 1) m = m < 3.2 ? 1 + (m - 1) * .72 : m - .616;       // pierwsze gałęzie ruszają już przy lekkim przybliżeniu (ok. 1,2×), drobnica bez zmian

@@ -169,3 +169,4 @@ html.a3-on,html.a3-on body{overflow:hidden}html.a3-on body>:not(.a3):not(.a2):no
 .a3-czy{color:var(--t1);font-weight:500}:is(.a3[data-u=tel],.a3[data-u=tab],.a3[data-u=poz]) .a3-czi{min-height:42px;font-size:14px}:is(.a3[data-u=tel],.a3[data-u=poz]) .a3-cz.dwie{grid-template-columns:1fr}
 .a3[data-ukl=o]{--ak:#1c7482;--ak2:#86d4df;--blask:#a6ecf4}.a3[data-ukl=o][data-m=dzien]{--ak:#14606d;--ak2:#14606d}
 .a3[data-ukl=o] .a3-war input::-webkit-slider-runnable-track{background:linear-gradient(90deg,#e9b595 0,#c98268 17%,#9c3f3a 33%,#a8584a 50%,#eadcbd 67%,#d9d6c4 80%,#7fd0dc 100%)}.a3[data-ukl=o] .a3-war input::-moz-range-track{background:linear-gradient(90deg,#e9b595 0,#c98268 17%,#9c3f3a 33%,#a8584a 50%,#eadcbd 67%,#d9d6c4 80%,#7fd0dc 100%)}
+/* mniej napisów na telefonie */.a3[data-u=tel] .a3-wstep h1{font-size:19px}.a3[data-u=tel] .a3-leg{font-size:10.500px;margin:3px 0 7px}.a3[data-u=tel] .a3-leg span::before{width:10px;height:5px}

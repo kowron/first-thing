@@ -16,3 +16,6 @@ Trzeci układ obok tętnic i żył: ten sam człowiek, ta sama kamera, ten sam p
 3. Ma być piękne i czytelne; oglądaj z kilku stron, poprawiaj. Bez kości i narządów ułożonych w cokolwiek przypominającego twarz czy postać.
 4. Dziennik T3/dziennik/<ZLECENIE>.md co ok. 10 minut (co gotowe, co dalej, jak przebudować), wpisy dla innych w USTALENIA.md.
 5. **TWARDY KONIEC 3:26 czasu polskiego (02:26 UTC; sprawdzaj `date`).** Do tej godziny zapisz to, co działa, dokończ dziennik „co dalej” i oddaj raport – nawet niekompletny. Nie zostawiaj procesów w tle. Prace ruszą dalej rano o 8:43 od Twojego dziennika. Pracuj więc tak, żeby po każdych 10 minutach stan na dysku był użyteczny.
+
+## UWAGA UŻYTKOWNIKA (23.12 rano, o tętnicach i żyłach – dotyczy też oddechowego)
+„Jest super, ale za dużo napisów na ekranie, chyba za dużo żył, gdy się nie przybliży, i napisy zbyt duże; na telefonie na pewno jest rozpierdol.” Dlatego: na telefonie najwyżej 6–8 podpisów naraz, na tablecie 12, na komputerze 16 (`podpisy.js`, `maks`), małe lekkie litery; na całej postaci tylko główne części, drobne dopiero po przybliżeniu i najpierw przy środku kadru (`odsun` w main.js). Każdy nowy widok obejrzyj na telefonie 390×780, tablecie i komputerze.
