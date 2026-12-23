@@ -42,8 +42,8 @@ def wszystko():
     F_an = np.minimum(np.where(gv < 60, 34-gv, -1), 9)
     m = lambda *a: np.minimum.reduce(a); L = {}
     L['p-zoladek-sciana-przednia'] = (f-.02, [4, 26]); L['p-zoladek-sciana-tylna'] = (-f-.02, [184, -18])
-    L['p-zoladek-czesc-odzwiernikowa'] = (F_od, [-6, 14]); L['p-zoladek-czesc-zstepujaca'] = (-F_od, [12, 16]); L['p-dno-zoladka'] = (m(F_dno, rw-13, (v-WPU)@LEWO-8), [14, 22]); L['p-zoladek-czesc-wpustowa'] = (F_wp, [-20, 12])
-    kol = 30-np.linalg.norm(np.cross(v-Gk, np.broadcast_to(W, v.shape)), axis=1); L['p-kolano-zoladka'] = (m(kol, q*100-38), [8, 10]); L['p-trzon-zoladka'] = (m(-F_od, -F_dno, rw-25), [12, 16]); L['p-jama-odzwiernika'] = (F_an, [-20, 14])
+    F_od = np.minimum(F_od, 96-gv); L['p-zoladek-czesc-odzwiernikowa'] = (F_od, [-6, 14]); L['p-zoladek-czesc-zstepujaca'] = (-F_od, [12, 16]); L['p-dno-zoladka'] = (m(F_dno, rw-13, (v-WPU)@LEWO-8), [14, 22]); L['p-zoladek-czesc-wpustowa'] = (F_wp, [-20, 12])
+    Gc = I['G'][max(0, j-10)]; kol = 30-np.linalg.norm(np.cross(v-Gc, np.broadcast_to(W, v.shape)), axis=1); L['p-kolano-zoladka'] = (m(kol, q*100-38), [8, 10]); L['p-trzon-zoladka'] = (m(-F_od, -F_dno, rw-25), [12, 16]); L['p-jama-odzwiernika'] = (F_an, [-20, 14])
     # ——— pola styczne (sąsiedzi z bazy)
     def od(*x):
         V_ = []

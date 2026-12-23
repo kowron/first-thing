@@ -11,9 +11,9 @@ ZEBRA = ['zebr', 'chrzastk', 'mostek', 'wyrostek-mie']
 CP = przelyk(); LP = CP['s'][-1]; sz = lambda z: float(np.interp(-z, -CP['P'][:, 2], CP['s'])); sP = dict(mm=150, szklo=['serce', 'komory', 'przedsionek', 'pluco'])
 CP14 = przelyk(2.5, 14); B1('p-przelyk', *cewa_lekka(CP14, 0, LP, 0, (4., 13.)), 'przelyk', cel=99999, bl=.01, p=1, widok=[35, 6])
 CPg = przelyk(1.5, 36)
-for i, a, b, w in (('p-przelyk-czesc-szyjna', 1393, 1332, [40, 8]), ('p-przelyk-czesc-piersiowa', 1332, ZB.WPU[2]+22, [60, 5]), ('p-przelyk-czesc-brzuszna', ZB.WPU[2]+22, ZB.WPU[2]-1, [20, 5])): B2(i, *lata(CPg, sz(a), sz(b), .35), 'obszar', cel=300, lt=1, p=3, widok=w, sc=dict(mm=110 if a != 1332 else 200))
-for i, z, h, w in (('p-przelyk-zwezenie-gorne', Z_ZW[0], 7, [40, 5]), ('p-przelyk-zwezenie-srodkowe', Z_ZW[1], 8, [30, 5]), ('p-przelyk-zwezenie-dolne', Z_ZW[2], 7, [25, 5])): B2(i, *lata(CPg, sz(z+h), sz(z-h), .5), 'obszar', cel=180, lt=1, p=3, widok=w, sc=dict(mm=90, **(dict(pelne=['zyla-xx'], szklo=['serce', 'komory', 'przedsionek', 'pluco', 'mostek', 'zebr']) if i.endswith('srodkowe') else {})))
-B2('p-przelyk-ampulka', *lata(CPg, sz(1196), sz(1154), .4), 'obszar', cel=300, lt=1, p=3, widok=[25, 5], sc=dict(mm=100))
+for i, a, b, w in (('p-przelyk-czesc-szyjna', 1393, 1332, [40, 8]), ('p-przelyk-czesc-piersiowa', 1332, ZB.WPU[2]+22, [60, 5]), ('p-przelyk-czesc-brzuszna', ZB.WPU[2]+22, ZB.WPU[2]-1, [20, 5])): B2(i, *lata2(CPg, sz(a), sz(b), .55, 8.), 'obszar', cel=99999, bl=.01, lt=1, p=3, widok=w, sc=dict(mm=110 if a != 1332 else 200))
+for i, z, h, w in (('p-przelyk-zwezenie-gorne', Z_ZW[0], 7, [40, 5]), ('p-przelyk-zwezenie-srodkowe', Z_ZW[1], 8, [30, 5]), ('p-przelyk-zwezenie-dolne', Z_ZW[2], 7, [25, 5])): B2(i, *lata2(CPg, sz(z+h), sz(z-h), .6, 3.6), 'obszar', cel=99999, bl=.01, lt=1, p=3, widok=w, sc=dict(mm=90, **(dict(pelne=['zyla-xx'], szklo=['serce', 'komory', 'przedsionek', 'pluco', 'mostek', 'zebr']) if i.endswith('srodkowe') else {})))
+B2('p-przelyk-ampulka', *lata2(CPg, sz(1196), sz(1154), .6, 6.), 'obszar', cel=99999, bl=.01, lt=1, p=3, widok=[25, 5], sc=dict(mm=100))
 # rozwór przełykowy: owalny pierścień mięśnia przepony wokół przełyku
 u = np.linspace(0, 2*np.pi, 49); c0, _ = punkt_na(CP, sz(ZB.WPU[2]+20), 0); s0 = sz(ZB.WPU[2]+20); O_ = np.array([punkt_na(CPg, s0, a, 2.2)[0] for a in u]); L_('p-rozwor-przelykowy', O_, .9, p=3, widok=[10, 30], sc=dict(mm=90)); fq = lambda od, dz: np.array([punkt_na(CPg, s0+dz, a, od)[0] for a in u])
 B2('p-rozwor-przelykowy-pierscien', *plyta(np.stack([fq(1.6, -1.6), fq(9, 1.5), fq(15, 5)], 1), np.stack([fq(1.6, 1.4), fq(9, 4.5), fq(15, 7.5)], 1)), 'miesien', i='p-rozwor-przelykowy', cel=300, lt=1, p=3, widok=[10, 30], sc=dict(mm=90))
@@ -25,7 +25,7 @@ if os.path.exists(f) and '--od-nowa' not in sys.argv: Z = pickle.load(open(f, 'r
 else: Z = ZB.wszystko(); pickle.dump(Z, open(f, 'wb'))
 v, t, n = Z['v'], Z['t'], Z['n']; print('żołądek', round(time.time()-t0), 's', Z['obj'])
 B1('p-zoladek', v, t, 'zoladek', cel=1800, bl=.6, p=1, widok=[4, 16], sc=dict(mm=175))
-def lz(i, F, w, bar='obszar', cel=210, od=.4, **k): a, b = przytnij(v+n*od, t, F); a, b = bez_okruchow(a, b, .08); B2(i, a, b, bar, cel=cel, lt=1, p=3, widok=w, sc=dict(mm=k.pop('mm', 170)), **k)
+def lz(i, F, w, bar='obszar', od=.95, **k): a, b = przytnij(v+n*od, t, F); a, b = bez_okruchow(a, b, .08); cel = int(np.clip(pole(a, b)/42, 110, 520)); B2(i, a, b, bar, cel=cel, bl=.5, lt=1, p=3, widok=w, sc=dict(mm=k.pop('mm', 170)), **k)
 for i, (F, w) in Z['laty'].items(): lz(i, F, w)
 Z['linie']['p-wpust'] = (np.array([punkt_na(CPg, sz(ZB.WPU[2])+.5, a, 1.1)[0] for a in np.linspace(0, 2*np.pi, 33)]),   .85, [-12, 46])
 for i, (P, r, w) in Z['linie'].items(): L_(i, P, r, p=2 if 'krzywizna' in i else 3, widok=w, sc=dict(mm=170 if 'krzywizna' in i else 80))
@@ -38,8 +38,8 @@ for i, S_, K_, zP, k in (('p-n-bledny-lewy', (1274, 1250, 1220, 1190, 1160, 1135
 CD = dwun(); LD = CD['s'][-1]; print('dwunastnica', round(LD), 'mm'); B1('p-dwunastnica', *cewa_lekka(CD, 0, LD, 15, (3., 6.5)), 'jelito', cel=99999, bl=.01, p=1, widok=[-12, 8], sc=dict(mm=135))
 CDg = dwun(1.5, 36)
 for i, k, w in (('p-dwunastnica-czesc-gorna', 'gorna', [-25, 15]), ('p-opuszka-dwunastnicy', 'opuszka', [-25, 15]), ('p-dwunastnica-zgiecie-gorne', 'zg_gorne', [-40, 12]), ('p-dwunastnica-czesc-zstepujaca', 'zstep', [-20, 5]), ('p-dwunastnica-zgiecie-dolne', 'zg_dolne', [-15, -5]), ('p-dwunastnica-czesc-pozioma', 'pozioma', [0, 0]), ('p-dwunastnica-czesc-wstepujaca', 'wstep', [10, 5])):
-    a, b = DW[k]; B2(i, *lata(CDg, a, min(b, LD), .4), 'obszar', cel=260, lt=1, p=3, widok=w, sc=dict(mm=110))
-B2('p-zgiecie-dwunastniczo-jelitowe', *lata(CDg, LD-14, LD, .5), 'obszar', cel=200, lt=1, p=3, widok=[20, 10], sc=dict(mm=80))
+    a, b = DW[k]; B2(i, *lata2(CDg, a, min(b, LD), .6, 4.2, 16), 'obszar', cel=99999, bl=.01, lt=1, p=3, widok=w, sc=dict(mm=110))
+B2('p-zgiecie-dwunastniczo-jelitowe', *lata2(CDg, LD-14, LD, .7, 3.6, 16), 'obszar', cel=99999, bl=.01, lt=1, p=3, widok=[20, 10], sc=dict(mm=80))
 # mięsień Treitza: od lewej odnogi przepony przy pniu trzewnym (za trzustką) wachlarzem do górnego brzegu zgięcia
 gora = [punkt_na(CDg, LD-q, k, .3)[0] for q, k in ((20, 0), (13, 0), (6, 0), (0, 0))]; kk = [max(range(36), key=lambda j: punkt_na(CDg, LD-q, CDg['kat'][j])[0][2]) for q in (20, 13, 6, 0)]; gora = np.array([punkt_na(CDg, LD-q, CDg['kat'][j], .2)[0] for q, j in zip((20, 13, 6, 0), kk)]); p0 = np.array([[7.5, -107, 1077.], [10, -106.5, 1078], [12.5, -106, 1078], [15, -105, 1077.]])
 sr = (gora*.45+p0*.55)+np.array([0, 7., 0]); B2('p-m-wieszadlowy-dwunastnicy', *nar_p.plachta([p0, sr, gora], 1.7, 1.6), 'miesien', cel=260, lt=1, p=3, widok=[60, 12], sc=dict(mm=95, szklo=['zoladek', 'watroba', 'trzustka', 'okreznica']))

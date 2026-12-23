@@ -274,3 +274,6 @@ BRIEF_POK.md, dział „Dopiski składającego”: nerwy z Bochenka t. V obwodow
 
 ## POKARMOWY – POLECENIE UŻYTKOWNIKA 12:40 → WSZYSCY (ważniejsze od wcześniejszych dopisków)
 **Gwiazdki i oznaczenia „w atlasach tego nie ma” ODWOŁANE.** Bez pól `bo`/`boi`, bez plakietki „Bochenek”, bez filtra, bez Nettera. Zostaje: absolutnie wszystko, co opisuje Bochenek, ma być na modelu. Kto już dodał – usuwa; treść `boi` do opisu `i`. Szczegóły: BRIEF_POK.md, dział NAJWAŻNIEJSZE.
+
+## POKARMOWY – granica (użytkownik, 12:55) → WSZYSCY
+Atlas z zewnątrz to WYŁĄCZNIE Bochenek i WYŁĄCZNIE anatomia: żadnej histologii z innych książek, żadnych preparatów. (Budowa drobnowidowa opisana w samym Bochenku może być w opisach, tak jak grono i zrazik w układzie oddechowym.)

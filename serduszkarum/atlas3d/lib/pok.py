@@ -46,7 +46,7 @@ def drzewo(druk=False):
         L = d if isinstance(d, list) else d.get('wezly') or d.get('drzewo') or []; L = [L] if isinstance(L, dict) else L
         for n in L: wloz(n, None, f[:-5])
     def idz(n, od=None, r='pok', gl=0):
-        r = n.get('r') or r; n['r'] = r; TT[n['id']] = dict(id=n['id'], n=n.get('n', n['id']), la=n.get('la'), en=n.get('en'), od=od, r=r, typ=n.get('typ'), s=n.get('s', ''), i=n.get('i', ''), gl=gl, z=n.pop('_z', ''), x=n.get('x') or [], c=[c['id'] for c in n['c']])
+        r = n.get('r') or r; n['r'] = r; TT[n['id']] = dict(id=n['id'], n=n.get('n', n['id']), la=n.get('la'), en=n.get('en'), od=od, r=r, typ=n.get('typ'), s=n.get('s', ''), i=n.get('i', ''), gl=gl, z=n.pop('_z', ''), x=n.get('x') or [], bo=n.get('bo'), boi=n.get('boi') or '', c=[c['id'] for c in n['c']])
         if n.get('nacz'): NACZ[n['id']] = n['nacz']
         if r not in OKOLICE: uw.append(f"{n['id']}: nieznana okolica „{r}”")
         for c in n['c']: idz(c, n['id'], r, gl+1)
@@ -213,7 +213,7 @@ def nacz():
     """unaczynienie do silnika i panelu: {id: {t:[id…], z:[id…], tt, zt, lt, nt, s}} (tylko id, które istnieją; reszta w `sprawdz`)"""
     A = naczynia_atlasu(); W = {}; dod = _dodane()
     for i, q in NACZ.items():
-        W[i] = {k: [x for x in q.get(k) or [] if x in A[k] or x in dod[k]] if k in 'tz' else q[k] for k in ('t', 'z', 'tt', 'zt', 'lt', 'nt', 's') if q.get(k)}
+        W[i] = {k: [x for x in q.get(k) or [] if x in A[k] or x in dod[k]] if k in 'tz' else q[k] for k in ('t', 'z', 'tt', 'zt', 'lt', 'nt', 's', 'l', 'n') if q.get(k)}
     return W
 def _dodane():
     """id naczyń dorysowanych przez zlecenie NACZYNIA: pok/naczynia.json = {t:{e:[…]}, z:{e:[…]}, drzewo?:{t:[węzły], z:[węzły]}}"""
@@ -254,11 +254,13 @@ def sprawdz(region=None):
             if not re.match(r'p-[a-z0-9-]+$', i): zle.append(f'{i}: id tylko z małych liter bez polskich znaków, z początkiem p-')
         for x in q['x']:
             if x not in TT: zle.append(f'{i}: x → nieznane id {x}')
+        if q['bo'] and len(q['boi']) < 25: zle.append(f'{i}: bo bez zdania boi (co Bochenek pisze i po czym to poznać)')
     for i, q in NACZ.items():
         if region and TT[i]['z'] != region: continue
         for k in 'tz':
             for x in q.get(k) or []:
                 if x not in A[k] and x not in dod[k] and x not in A['braki']: zle.append(f'{i}: nacz.{k} → nieznane id {x} (nie ma go w mapie {"tętnic" if k == "t" else "żył"} ani w naczynia_braki.json)')
+    lb = [i for i in TT if TT[i]['bo'] and (not region or TT[i]['z'] == region)]; print(f'spoza typowych atlasów (bo:1): {len(lb)} z {len([i for i in TT if not region or TT[i]["z"] == region])}')
     NAR = [i for i in TT if TT[i]['typ'] == 'narzad' and (not region or TT[i]['z'] == region)]; b = [i for i in NAR if i not in NACZ]; print(f'unaczynienie: {len([i for i in NACZ if not region or TT[i]["z"] == region])} pozycji; narządy bez pola nacz: {", ".join(b) or "brak"}')
     for f in sorted(os.listdir(kat)):
         if not f.endswith('.json') or f.startswith('_') or f == 'naczynia.json' or (region and f[:-5] != region): continue

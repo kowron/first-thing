@@ -36,7 +36,7 @@ def bryla_watroby(W):
     return gf(D.astype('f4'), .7), dict(S1=S1, S2=S2, S3=S3, pz=PZ)
 def licz(druk=print):
     W = {k: v.astype('f4') if v.ndim == 3 else v for k, v in pole().items()}; D, F = bryla_watroby(W); np.save(T3+'/cache/pok_wt_D.npy', D); v, t = S.pow(D); v, t = bez_okruchow(v, t, .05); v = wygladz(v, t, 1.5); N = normalne(v, t); x, y, z = v.T; q = lambda G: probka(S, G, v); vor = lambda m: gf((S.odl((m) & (D < 0))-S.odl((~m) & (D < 0))).astype('f4'), 1.); g = lambda f, n=4: gladkie(f, t, n)
-    druk('objętość cm3', round(objetosc(v-v.mean(0), t)/1000), 'trójkąty', len(t)); B, LIN = {}, []; B['p-watroba'] = dict(v=v, t=t, i='p-watroba', bar='watroba', tr=6300, bl=.22, p=1, lt=0, widok=[-8, 8])
+    druk('objętość cm3', round(objetosc(v-v.mean(0), t)/1000), 'trójkąty', len(t)); B, LIN = {}, []; B['p-watroba'] = dict(v=v, t=t, i='p-watroba', bar='watroba', tr=6100, bl=.22, p=1, lt=0, widok=[-8, 8])
     def latka(i, f, bar='obszar', o=.7, tr=400, gl=3, okr=.12, wys=120, ob=None, **k):
         f = bez_wysp(g(f, gl), t, wys); a, b = przytnij(v, t, f)
         if len(b) < 12: druk('PUSTA łatka', i); return f

@@ -46,7 +46,7 @@ def zbuduj(rap):
     dod = {}; f = T3+'/pok/naczynia.json'; N = json.loads(czyt(f)) if os.path.exists(f) else {}
     # drzewo narządów: bez pola nacz (jest osobno), angielski z węzła albo ze słownika
     def pn(n):
-        q = {k: n[k] for k in ('id', 'n', 'la', 'i', 'typ', 'r', 's', 'nr', 'cz', 'x', 'alias') if n.get(k) not in (None, '', [])}; e = n.get('en') or next((EN[norma(l)] for l in re.split(r'[;,/]| s\. ', n.get('la') or '') if norma(l) in EN), None)
+        q = {k: n[k] for k in ('id', 'n', 'la', 'i', 'typ', 'r', 's', 'nr', 'cz', 'x', 'alias', 'bo', 'boi', 'pow') if n.get(k) not in (None, '', [])}; e = n.get('en') or next((EN[norma(l)] for l in re.split(r'[;,/]| s\. ', n.get('la') or '') if norma(l) in EN), None)
         if e: en[n['id']] = e
         if n.get('c'): q['c'] = [pn(c) for c in n['c']]
         return q
