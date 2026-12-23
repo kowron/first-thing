@@ -179,22 +179,22 @@
       },
       {
        "id": "p-polozenie-zewnatrzotrzewnowe",
-       "n": "położenie zewnątrzotrzewnowe (zaotrzewnowe)",
+       "n": "położenie zaotrzewnowe",
        "la": "situs extraperitonealis; situs retroperitonealis",
        "en": "~Extraperitoneal position",
        "typ": "obszar",
        "r": "otrzewna",
        "s": "170–171",
-       "i": "Otrzewna pokrywa tylko jedną powierzchnię narządu albo część jego obwodu, narząd nie ma krezki i jest nieruchomy lub mało ruchomy. Pierwotnie tak leżą nerki, nadnercza i moczowody.",
+       "i": "Inaczej położenie zewnątrzotrzewnowe. Otrzewna pokrywa tylko jedną powierzchnię narządu albo część jego obwodu, narząd nie ma krezki i jest nieruchomy lub mało ruchomy. Pierwotnie tak leżą nerki, nadnercza i moczowody.",
        "gdzie": "podświetlić nerki, nadnercza, moczowody (z bazy) drugą barwą; mały przekrój: narząd za linią otrzewnej",
        "alias": [
-        "położenie zaotrzewnowe"
+        "położenie zewnątrzotrzewnowe"
        ],
        "pow": "pod narządami schemat przekroju: narząd za otrzewną"
       },
       {
        "id": "p-polozenie-wtornie-zewnatrzotrzewnowe",
-       "n": "położenie wtórnie zewnątrzotrzewnowe",
+       "n": "położenie wtórnie zaotrzewnowe",
        "la": null,
        "en": "~Secondarily retroperitoneal position",
        "typ": "obszar",
@@ -206,6 +206,9 @@
         "p-dwunastnica",
         "p-okreznica",
         "p-trzustka"
+       ],
+       "alias": [
+        "położenie wtórnie zewnątrzotrzewnowe"
        ],
        "pow": "pod narządami schemat przekroju: narząd przyrośnięty do tylnej ściany"
       }

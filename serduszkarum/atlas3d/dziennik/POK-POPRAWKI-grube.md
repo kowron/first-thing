@@ -4,3 +4,4 @@
 14:35 przepisane gr_wnetrza, gr_odbyt, gr_reszta, gr_popr (skrypty cache/pgr/*.py już zużyte, nie puszczać); uruchamiam grube.py
 14:55 warstwy odbytnicy schodkami, zastawka, wyrostek, taśmy, zgięcia obejrzane – dobre; dalej zwieracze, mięśnie, sąsiedzi, sploty; na końcu zejść ze 101 do 75 tys. trójkątów
 15:15 74,1 tys. trójkątów, 130/130, sprawdz 0 uwag; zostaje: oglądanie reszty, naczynia (nowy przebieg t./ż. wyrostka w nacz_brzuch.py), otrzewna do przebudowy, telefon, USTALENIA, raport
+15:30 naczynia: wyrostek na nowo (funkcja wyrostek w nacz_brzuch.py, osie cache/pok_gr_wyrostek.npz), filtr gałązek; oglądam podglad/qn

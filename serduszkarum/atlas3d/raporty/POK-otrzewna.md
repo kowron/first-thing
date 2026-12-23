@@ -30,3 +30,7 @@
 - Granice okolic brzucha (łuki żebrowe, wokół pępka) wyznaczone z modelu; książka nie podaje ich linii w tym tomie.
 ## Dobre sceny do plansz
 Okolica „otrzewna” (lot), `p-otrzewna`, `p-siec-wieksza`, `p-siec-mniejsza`, `p-wiezadlo-watrobno-dwunastnicze`, `p-torba-sieciowa`, `p-torba-sciana-tylna`, `p-zachylek-sieciowy-dolny`, `p-jama-otrzewnej`, `p-podzial-jamy-otrzewnej`, `p-krezki-ogolnie`, `p-wtorna-otrzewna-scienna`, `p-wiezadla-zoladka-sledziony`, `p-zachylek-dwunastniczo-jelitowy-dolny`, `p-zachylek-kretniczo-katniczy-dolny`, `p-otrzewna-przedniej-sciany`, `p-fald-nabrzuszny`, `p-zaglebienie-odbytniczo-pecherzowe`, `p-okolice-brzucha`.
+
+## Po kontroli (14:18 UTC)
+Liczby i lista zmian: USTALENIA.md, wpis POPRAWKI-otrzewna. Nieaktualne wyżej: przebudowa (doszedł ot_popr.py), „sieć kończy się 3–4 cm nad spojeniem” (sięga teraz ok. 830, tuż nad spojenie), „zachyłek zadwunastniczy 6,5 cm” (7,8 cm), opis miednicy żeńskiej (przekrój pośrodkowy, odbytnica narysowana od nowa).
+Zostaje: umocowanie narządów (s. 220–221) to zdanie w opisie położenia narządów, nie osobna pozycja.

@@ -40,7 +40,7 @@ def wiez():
 def tylna_sciana():
     G = {}; sil = (C & (P_[..., 2] > 862) & (P_[..., 2] < 1126)).any(1); d = gf(edt(np.pad(sil, 3))[3:-3, 3:-3]*H, 3.); R0 = w_wiel([[-108, 868], [108, 868], [118, 960], [116, 1080], [84, 1118], [30, 1124], [-30, 1124], [-84, 1118], [-116, 1080], [-118, 960]], 6.); ff = gf(yt, 1.1); box = (-122, 122, 862, 1128)
     retro = [B[k] for k in ('p-okreznica-wstepujaca', 'p-okreznica-zstepujaca', 'p-jelito-slepe')]+[B['p-dwunastnica']]; dz = gf(edt(~np.logical_or.reduce(retro).any(1))*H-edt(np.logical_or.reduce(retro).any(1))*H, 1.)      # w otrzewnej otwory na okrężnicę i dwunastnicę: pokrywa je tylko z przodu
-    F = lambda x, z: np.minimum(np.minimum(m2(d, x, z)-4.5, R0(x, z)), m2(dz, x, z)+1.5); tq = lambda M, od, k=3., gr=.9: mapa(lambda x, z: m2(ff, x, z)+od, M, box, k, gr); G['tylna'] = tq(F, -.8, 2.6)
+    F = lambda x, z: np.minimum(np.minimum(m2(d, x, z)-4.5, R0(x, z)), m2(dz, x, z)+1.5); tq = lambda M, od, k=3., gr=.9: mapa(lambda x, z: m2(ff, x, z)+od, M, box, k, gr); G['tylna'] = tq(F, -.8, 2.6); import trimesh as tm; q = max(tm.Trimesh(*G['tylna'], process=False).split(only_watertight=False), key=lambda m: m.area); G['tylna'] = (np.array(q.vertices), np.array(q.faces, 'i8'))
     nerki = gf(B['nerka'].any(1).astype('f4'), 1.6); G['nerki'] = tq(lambda x, z: np.minimum((m2(nerki, x, z)-.38)*12, F(x, z)-1), -2.6, 2.4)
     m = B['miesnie']['ledzwiowy-wiekszy']; L = []
     for s in (1, -1):
@@ -60,7 +60,7 @@ def tylna_sciana():
 def zachylki2():
     G = {}; k = {}; ff = gf(yt, .8); yy = lambda x, z, d=0.: float(m2(ff, np.array([x]), np.array([z]))[0])-d; du = Pw(*narz('p-dwunastnica')); sl, ws, zs = Pw(*narz('p-jelito-slepe')), Pw(*narz('p-okreznica-wstepujaca')), Pw(*narz('p-okreznica-zstepujaca')); wp = lambda P, *q: poza_(P, q)
     # jelito czcze odsunięte w prawo (jak ryc. 144)
-    DJ = PT[0]; T0 = norma(PT[3]-PT[0]); P = krzywa(np.array([DJ-T0*3, DJ+T0*4, DJ+[3, -9, -12], DJ+[3, -20, -18], DJ+[1, -30, -21]]), 4.); T, A, B_ = ramki(P); G['czcze-poczatek'] = cewa(P, A, B_, 11.6+.6*np.sin(np.arange(len(P))*.9))[1]
+    DJ = PT[0]; T0 = norma(PT[3]-PT[0]); P = krzywa(np.array([DJ-T0*7, DJ+T0*4, DJ+[3, -9, -12], DJ+[3, -20, -18], DJ+[1, -30, -21]]), 4.); T, A, B_ = ramki(P); G['czcze-poczatek'] = cewa(P, A, B_, 11.6+.6*np.sin(np.arange(len(P))*.9))[1]
     # brzeg lewy części wstępującej: skrajne x dwunastnicy na danej wysokości
     dv = zagesc(*narz('p-dwunastnica'), 3.)[0]; xl = lambda z: float(dv[(np.abs(dv[:, 2]-z) < 7) & (dv[:, 0] > 0)][:, 0].max()); print('lewy brzeg cz. wstępującej', [(z, round(xl(z)), round(yy(xl(z)+6, z))) for z in (992, 1000, 1010, 1020, 1030)])
     a = xl(1014)+7; G['x-dj'] = a

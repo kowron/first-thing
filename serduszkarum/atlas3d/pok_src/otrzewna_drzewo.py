@@ -42,12 +42,12 @@ polozenie = W('p-polozenie-narzadow', 'położenie narządów względem otrzewne
  W('p-polozenie-wewnatrzotrzewnowe', 'położenie wewnątrzotrzewnowe', 'situs intraperitonealis', '~Intraperitoneal position', 'obszar', '170, 212',
    'Narząd jest całkowicie objęty otrzewną, zwykle zawieszony na krezce i dzięki temu ruchomy. Tak leżą: żołądek, część górna dwunastnicy, jelito czcze i kręte, wyrostek robaczkowy, okrężnica poprzeczna i esowata, wątroba i śledziona, a także jelito ślepe (zwykle bez krezki).',
    'podświetlić te narządy jedną barwą; obok mały przekrój: koło narządu w pętli otrzewnej na krezce', x=['p-zoladek', 'p-jelito-czcze', 'p-jelito-krete', 'p-wyrostek-robaczkowy', 'p-okreznica-poprzeczna', 'p-okreznica-esowata', 'p-watroba', 'p-sledziona', 'p-jelito-slepe']),
- W('p-polozenie-zewnatrzotrzewnowe', 'położenie zewnątrzotrzewnowe (zaotrzewnowe)', 'situs extraperitonealis; situs retroperitonealis', '~Extraperitoneal position', 'obszar', '170–171',
-   'Otrzewna pokrywa tylko jedną powierzchnię narządu albo część jego obwodu, narząd nie ma krezki i jest nieruchomy lub mało ruchomy. Pierwotnie tak leżą nerki, nadnercza i moczowody.',
-   'podświetlić nerki, nadnercza, moczowody (z bazy) drugą barwą; mały przekrój: narząd za linią otrzewnej', alias=['położenie zaotrzewnowe']),
- W('p-polozenie-wtornie-zewnatrzotrzewnowe', 'położenie wtórnie zewnątrzotrzewnowe', None, '~Secondarily retroperitoneal position', 'obszar', '171, 192, 212',
+ W('p-polozenie-zewnatrzotrzewnowe', 'położenie zaotrzewnowe', 'situs extraperitonealis; situs retroperitonealis', '~Extraperitoneal position', 'obszar', '170–171',
+   'Inaczej położenie zewnątrzotrzewnowe. Otrzewna pokrywa tylko jedną powierzchnię narządu albo część jego obwodu, narząd nie ma krezki i jest nieruchomy lub mało ruchomy. Pierwotnie tak leżą nerki, nadnercza i moczowody.',
+   'podświetlić nerki, nadnercza, moczowody (z bazy) drugą barwą; mały przekrój: narząd za linią otrzewnej', alias=['położenie zewnątrzotrzewnowe']),
+ W('p-polozenie-wtornie-zewnatrzotrzewnowe', 'położenie wtórnie zaotrzewnowe', None, '~Secondarily retroperitoneal position', 'obszar', '171, 192, 212',
    'Narząd miał krezkę, ale przylgnął z nią do tylnej ściany brzucha i zlepił się z otrzewną ścienną; surowicówka zostaje tylko z przodu (w okrężnicy także z boków). Dotyczy to dwunastnicy poza częścią górną, okrężnicy wstępującej i zstępującej oraz trzustki. Przy ostrożnym preparowaniu zlepione części dają się znów rozdzielić.',
-   'podświetlić dwunastnicę (bez części górnej), okrężnicę wstępującą i zstępującą, trzustkę trzecią barwą; dwa przekroje „przed zlepieniem / po zlepieniu” jak ryc. 136', x=['p-dwunastnica', 'p-okreznica', 'p-trzustka']))
+   'podświetlić dwunastnicę (bez części górnej), okrężnicę wstępującą i zstępującą, trzustkę trzecią barwą; dwa przekroje „przed zlepieniem / po zlepieniu” jak ryc. 136', x=['p-dwunastnica', 'p-okreznica', 'p-trzustka'], alias=['położenie wtórnie zewnątrzotrzewnowe']))
 # ————————————————— krezki i więzadła
 krezki = W('p-krezki-ogolnie', 'krezka (zdwojenie otrzewnej)', 'mesenterium', 'Mesentery', 'blona', '169–170, 212, 218',
  'Przejście otrzewnej ściennej w trzewną w postaci podwójnej blaszki, często cienkiej i prześwitującej. Ustala położenie trzew, a między blaszkami, w tkance łącznej i tłuszczowej, prowadzi do nich naczynia i nerwy. Po ukończeniu rozwoju mają ją żołądek, jelito czcze i kręte, okrężnica poprzeczna i esowata; odcinki krezek nazywa się często więzadłami.',

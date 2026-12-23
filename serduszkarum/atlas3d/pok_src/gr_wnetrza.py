@@ -16,7 +16,7 @@ def lata_g(G, a, b, c, d):
 def dodaj(E):
     R, B2, L_, wid = E['R'], E['B2'], E['L_'], E['wid']; JK = np.array([-74.1, -111.4, 924.3])
     # ——— siatka otwartego modelu: s od najniższego punktu dna do połowy okrężnicy wstępującej
-    H = 17.; ro = np.linspace(.14, .985, 34); s = np.concatenate([H*(1-np.sqrt(1-ro**2)), np.arange(14.6, 128, .62)]); s = np.unique(np.round(s, 4)); kO = np.radians(-50); rd = RS(s)*np.sqrt(np.clip(1-(1-np.clip(s/H, 0, 1))**2, 1e-3, 1)); hw = np.maximum(np.arccos(np.clip(.436*24/rd, 0, 1)), .01); hw = np.minimum(g1(hw, 2, mode='nearest'), 1.12); m = 132; u = np.linspace(0, 1, m); K = kO+hw[:, None]+(2*PI-2*hw[:, None])*u[None]
+    H = 17.; ro = np.linspace(.012, .985, 38); s = np.concatenate([H*(1-np.sqrt(1-ro**2)), np.arange(14.6, 128, .62)]); s = np.unique(np.round(s, 4)); kO = np.radians(-50); rd = RS(s)*np.sqrt(np.clip(1-(1-np.clip(s/H, 0, 1))**2, 1e-3, 1)); hw = np.maximum(np.arccos(np.clip(.436*24/rd, 0, 1)), .01); hw = np.minimum(g1(hw, 2, mode='nearest'), 1.12); m = 132; u = np.linspace(0, 1, m); K = kO+hw[:, None]+(2*PI-2*hw[:, None])*u[None]
     Pj, Tj, Aj, Bj = oś(s); jv = int(np.argmin(np.linalg.norm(Pj-JK*[0, 0, 1]-Pj*[1, 1, 0], axis=1))); sv = float(s[jv]); d = JK-Pj[jv]; kv = float(np.arctan2(d@Bj[jv], d@Aj[jv])); print('zastawka: s', round(sv, 1), 'kąt', round(np.degrees(kv)), 'odległość końca jelita krętego od osi', round(np.linalg.norm(d), 1))
     Rz = R_siatki(s, K); G = _g(s, K, Rz); n = norm_baz(s, K); br = sm(0, .05, u)*sm(0, .05, 1-u); ss = s[:, None]
     U = np.angle(np.exp(1j*(K-kv)))*RS(sv); w = ss-sv; maska = np.exp(-((U/19.)**2+(w/11.5)**2)**2)      # pod zastawką ściana bez fałdów

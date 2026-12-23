@@ -117,7 +117,7 @@ def wyrostek(U, a):
     """t. (ż.) wyrostka w nowym przebiegu: od naczynia krętniczo-okrężniczego za końcem jelita krętego, wolnym brzegiem krezeczki, na końcu wzdłuż wyrostka (V 384); osie z pok_src/gr_reszta.py"""
     f = T3+'/cache/pok_gr_wyrostek.npz'
     if not os.path.exists(f): return
-    z = np.load(f); W = sorted(U.L(a+'-wyrostka-robaczkowego'), key=lambda e: e['cz']); M = W[0]; P = z[a]; ro = min((e for e in U.E if e['i'].startswith(a+'-kretniczo-okreznicza') and e['i'].endswith(('okreznicza', 'katnicza-tylna', 'katnicza-przednia', 'jelita-kretego'))), key=lambda e: np.linalg.norm(e['P']-P[0], axis=1).min()); u = U.ulam(ro, P[0]); M['ro'], M['ul'] = ro, u; M['zm'].add('od'); U.ksztalt(M, gladz(np.vstack([U.pkt(ro, u), P[1:]]), 1.), np.linspace(M['R'][0], M['R'][-1]*.8, len(P)))
+    z = np.load(f); W = sorted(U.L(a+'-wyrostka-robaczkowego'), key=lambda e: e['cz']); M = W[0]; P = z[a]; _d = lambda e: np.linalg.norm(rowno(e['P'], 1.)-P[0], axis=1).min(); ro = min((e for e in U.E if e['i'].startswith(a+'-kretniczo-okreznicza') and '--g-okr' not in e['i']), key=lambda e: _d(e)+(9 if '--' in e['i'] else 0)); u = U.ulam(ro, P[0]); M['ro'], M['ul'] = ro, u; M['zm'].add('od'); U.ksztalt(M, gladz(np.vstack([U.pkt(ro, u), P[1:]]), 1.), np.linspace(M['R'][0], M['R'][-1]*.8, len(P)))
     for n in range(len([k for k in z.files if k[0] == a and len(k) > 1])):
         g = z[f'{a}{n}']
         if n+1 < len(W): e = W[n+1]; e['ro'], e['ul'] = M, U.ulam(M, g[0]); e['zm'].add('od'); U.ksztalt(e, np.vstack([U.pkt(M, e['ul']), g[1:]]))

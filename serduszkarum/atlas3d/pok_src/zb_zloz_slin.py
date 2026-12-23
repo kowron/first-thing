@@ -5,7 +5,7 @@ def Lb(id_, m, bar, cel, st='L', **k):
     v, t = m; k_, l_ = skladowe(v, t); n_ = np.bincount(l_, minlength=k_); v, t = zwarta(v, t[n_[l_] >= .06*n_.max()]) if id_ != 'p-sl-podj-mniejsze' else (v, t); D2.bryla(id_, st, v, t, bar, cel=cel, bl=k.pop('bl', .15), lt=1, p=3, l=LU, **k)
 def upr(m, cel, bl=.12): r = uprosc([(np.asarray(m[0], 'f8'), np.asarray(m[1], 'i8'), cel, bl, .5)])[0]; return zgrzej(np.asarray(r[0], 'f8'), np.asarray(r[1], 'i8'), 1e-4)
 UP = {k: upr(G_(k), c) for k, c in (('pu_przyuszna', 1400), ('po_podszczekowa', 850), ('po_podjezykowa', 500))}; G_ = lambda k: UP.get(k) or SL[k][:2]; CL = dict(cel=10**7, bl=.003)          # łatki tnie się z tej samej siatki, którą widać – nic nie przebija
-for i, m_, c in (('sl-zwacz', SL['pu__zw'][:2], 360), ('sl-zuchwowo-gnykowy', wczytaj('Left mylohyoid'), 200), ('sl-dwubrzuscowy', wczytaj('re:^Left digastric$'), 260)): (R if i == 'sl-zwacz' else D2).bryla(i, 'S', *m_, 'miesien', tlo=1, cel=c, bl=.3)          # mięśnie tła scen
+for i, m_, c in (('sl-zwacz', SL['pu__zw'][:2], 360), ('sl-zuchwowo-gnykowy', wczytaj('Left mylohyoid'), 200), ('sl-dwubrzuscowy', wczytaj('re:^Left digastric$'), 260), ('sl-mostkowy', tnij(*wczytaj('Left sternocleidomastoid'), lambda P: 1440-P[:, 2]), 240)): (R if i == 'sl-zwacz' else D2).bryla(i, 'S', *m_, 'miesien', tlo=1, cel=c, bl=.3)          # mięśnie tła scen
 # żuchwa i żwacz pełne: gruczoł widać tam, gdzie leży – na gałęzi żuchwy i za nią
 wp = dict(widok=[82, 2], sc=dict(mm=92, pelne=['zuchwa'], pokaz=['sl-zwacz'], ukryj=['p-sl-komora', 'p-sl-splot-przyuszniczy']))
 v, t = G_('pu_przyuszna'); R.bryla('p-sl-przyuszna', 'LP', v, t, 'slinianka', cel=10**7, bl=.003, l=LU, p=1, lt=0, **wp)
@@ -17,7 +17,7 @@ v, t = G_('pu_przyuszna'); sc1 = dict(mm=84, pelne=['zuchwa'], pokaz=['sl-zwacz'
 gr_b = lambda P: 50.2-P[:, 0]                      # < 0 = bocznie od gałęzi żuchwy
 Lb('p-sl-przy-powierzchowna', d3(tnij(v, t, gr_b, lambda P: 1454-P[:, 2])), 'plat1', 10**7, bl=.003, widok=[82, 4], sc=sc1); Lb('p-sl-przy-gleboka', d3(tnij(v, t, lambda P: P[:, 0]-50.2, lambda P: 38-P[:, 0], lambda P: 1454-P[:, 2])), 'plat3', 10**7, bl=.003, widok=[-160, 4], sc=sc1)
 Lb('p-sl-przy-wyrostek-szyjny', d3(tnij(v, t, lambda P: P[:, 2]-1453)), 'plat2', 10**7, bl=.003, widok=[82, 0], sc=sc1); Lb('p-sl-przy-wyrostek-gardlowy', d3(tnij(v, t, lambda P: P[:, 0]-38, lambda P: 1469-P[:, 2])), 'plat5', 10**7, bl=.003, widok=[-30, 14], sc=dict(mm=70, ukryj=['p-sl-przewod-przyuszniczy', 'zuchwa', 'skrzydlowy-przysrodkowy']+USTA))
-Lb('p-sl-dol-zazuchwowy', G_('pu_dol'), 'obszar', 300, widok=[108, 4], sc=dict(mm=92, ukryj=['p-sl-przyuszna', 'p-sl-przewod-przyuszniczy', 'p-sl-przyuszna-dodatkowa']+GOR+DOL+USTA, pelne=['zuchwa', 'kosc-skroniowa']))
+Lb('p-sl-dol-zazuchwowy', G_('pu_dol'), 'obszar', 300, widok=[108, 4], sc=dict(mm=92, ukryj=['p-sl-przyuszna', 'p-sl-przewod-przyuszniczy', 'p-sl-przyuszna-dodatkowa']+GOR+DOL+USTA, pelne=['zuchwa', 'kosc-skroniowa'], pokaz=['sl-mostkowy']))
 Lb('p-sl-torebka', G_('pu_torebka'), 'blona', 400, widok=[78, 2], sc=dict(mm=88, ukryj=['p-sl-przewod-przyuszniczy', 'p-sl-przyuszna-dodatkowa']))
 # komora: przekrój poziomy; obrys komory, naczynia i nerw w gruczole
 ZK = 1476.; kv, kt = G_('pu_komora')

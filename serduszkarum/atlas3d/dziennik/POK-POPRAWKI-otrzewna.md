@@ -8,3 +8,5 @@
 - 14:10 obejrzane op2.jpg, op2b, op2c: większość flag dobra. Do zrobienia: dziury w ot-tylna na okrężnicę i dwunastnicę, schematy na z=772, krezki = linie nasad + prawdziwe krezki, zagłębienia żeńskie w przekroju pośrodkowym, zadwunastniczy za dwunastnicę, podpisy w podziale jamy, limit 75 tys.
 - 14:11 druga runda złożona (81 tys. tr.), oglądam op4
 - 14:14 75 tys. tr., sprawdz 0 uwag; oglądam pc op5 i telefon op5
+- 14:18 UTC KONIEC. 108/108, 74 990 tr., 0 uwag; wpis w USTALENIA.md. Źródłem scen jest wprost pok_src/otrzewna.py (skrypty podmian w cache/ot/skrypty_popr/ są już zastosowane – nie puszczać; kopia źródeł sprzed zmian: cache/ot/kopia/). Obejrzane: podglad/op2, op4, op5, op6 (pc, telefon noc i dzień; na tablecie tylko zrobione zrzuty 6 pozycji, nieoglądane).
+- 14:20 UTC przebudowane po zmianie grube (14:14), obejrzane na tablecie (op7); skończone.

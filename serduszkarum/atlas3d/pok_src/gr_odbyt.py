@@ -10,7 +10,7 @@ def dodaj(E):
     WY = np.zeros_like(K); FO = {}
     for nid, hh, kd, H in (('p-fald-poprzeczny-gorny', 95, -90, 10.5), ('p-fald-kohlrauscha', 70, 90, 13.), ('p-fald-poprzeczny-dolny', 47, -90, 9.)):
         d = np.angle(np.exp(1j*(K-np.radians(kd)))); f = H*np.clip(np.cos(d*.62), 0, 1)**.5*np.exp(-np.abs((ss-nad(hh)-1.6*np.cos(d))/1.8)**2.2); FO[nid] = f; WY = np.maximum(WY, f)
-        tc = tc+(2.6 if H > 12 else 1.7)*np.clip(np.cos(d*.62), 0, 1)**.7*np.exp(-np.abs((ss-nad(hh))/3.2)**2.4)      # grubsza okrężna u podstawy (zwieracz trzeci)
+        tc = tc+(1.9 if H > 12 else 1.3)*np.clip(np.cos(d*.62), 0, 1)**.7*np.exp(-np.abs((ss-nad(hh))/3.2)**2.4)      # grubsza okrężna u podstawy (zwieracz trzeci)
     R2 = R1-tc-.02
     # zmarszczki podłużne części miednicznej, słupy, fałdziki, pierścień, promieniste fałdy skóry
     zm = .55*np.abs(np.sin(K*4.5+.5*np.sin(ss/7.)))**3*(1-sm(ODBYT-34, ODBYT-28, ss))*sm(s0+4, s0+14, ss); NS = 9; fa = np.angle(np.exp(1j*(K*NS)))/NS; sz = np.interp(ss, [ODBYT-27, ODBYT-11], [.085, .16]); slup = np.interp(ss, [ODBYT-27.5, ODBYT-23, ODBYT-13, ODBYT-10.6, ODBYT-9], [0, 1.2, 2.9, 2.8, 0])*np.exp(-np.abs(fa/sz)**2.6)
@@ -78,7 +78,7 @@ def dodaj(E):
     B2('p-m-marszczacy-skore-odbytu', *lacz(L), 'miesien', cel=99999, bl=.1, lt=1, p=3, widok=[24, -34], sc=dict(mm=64, widok=[24, -34], ukryj=['p-dol-kulszowo-odbytniczy', 'p-zwieracz-odbytu-zewnetrzny', 'p-zw-zewn-powierzchowna', 'p-zw-zewn-gleboka', 'p-zw-zewn-podskorna']+E['CIEN']))
     # ————————————————— pasma podłużne, zgięcia, granice, części
     for i, k0, w in (('p-odb-pasmo-przednie', 0., [6, 10]), ('p-odb-pasmo-tylne', PI, [176, 8])):
-        q = np.linspace(ESI_K-1, ESI_K+38, 12); p_, n_ = na_pow(q, k0, .2); B2(i, *tasma(p_, n_, np.interp(q, [ESI_K, ESI_K+38], [11., 5.]), np.interp(q, [ESI_K, ESI_K+38], [1.5, .5]), 6), 'wiezadlo', cel=99999, bl=.1, lt=1, p=3, widok=w, sc=dict(mm=110, ukryj=E['CIEN']))
+        q = np.linspace(ESI_K+(5 if k0 == 0 else -1), ESI_K+38, 12); p_, n_ = na_pow(q, k0, .2); B2(i, *tasma(p_, n_, np.interp(q, [ESI_K, ESI_K+38], [11., 5.]), np.interp(q, [ESI_K, ESI_K+38], [1.5, .5]), 6), 'wiezadlo', cel=99999, bl=.1, lt=1, p=3, widok=w, sc=dict(mm=110, ukryj=E['CIEN']))
     def lo(i, a, b, w, mm, cel=360, **k): B2(i, *lata(a, b, od=1., m=31, ds=2.), 'obszar', cel=cel, bl=.5, lt=1, p=3, widok=w, sc=dict(mm=mm, ukryj=E['CIEN'], **k))
     lo('p-odb-miedniczna', ESI_K+.5, MIE_K, [66, 4], 140, 520); lo('p-odb-kroczowa', MIE_K+.3, ODBYT-.3, [66, 0], 90, 240); lo('p-banka-odbytnicy', ODBYT-60, MIE_K-3, [40, 4], 110, 360)
     def li(i, a, b, k, w, mm, r=1.): q = np.linspace(a, b, 24); p_, _ = na_pow(q, k, .9); L_(i, p_, r, p=3, widok=w, sc=dict(mm=mm, ukryj=E['CIEN']))
@@ -100,7 +100,7 @@ def otoczenie(E):
     def S2(ob, i, v, t, bar, cel, **k): B2(ob, v, t, bar, i=i, cel=cel, bl=.6, lt=1, p=3, widok=[66, 8], sc=szp, **k)
     # sąsiedzi z przodu: pęcherz, gruczoł krokowy przy jego szyi, pęcherzyki nasienne, nasieniowody, cewka z opuszką; u kobiety macica i pochwa
     kr, kt_ = ladna(*bz('Prostate'), 3., .6); kr = (kr-[0, 0, 772])*[1, 1, 1.32]+[0, 0, 772]; ND = []
-    for z_ in (1, -1): Q = krzywa([(z_*40, -100, 834), (z_*33, -82, 834), (z_*22, -63, 828), (z_*11, -55, 819), (z_*5, -57, 808), (z_*2.2, -63, 799), (z_*1.4, -71, 792)], 1.6); ND.append(rurka(Q, np.interp(np.linspace(0, 1, len(Q)), [0, .55, .85, 1], [1.5, 1.6, 2.6, 1.3]), 8))
+    for z_ in (1, -1): Q = krzywa([(z_*40, -100, 834), (z_*33, -82, 834), (z_*22, -63, 828), (z_*17, -55.5, 820), (z_*13.5, -54.5, 810), (z_*7.5, -57.5, 802.5), (z_*3, -64, 797), (z_*1.4, -71, 792)], 1.6); ND.append(rurka(Q, np.interp(np.linspace(0, 1, len(Q)), [0, .55, .85, 1], [1.5, 1.6, 2.6, 1.3]), 8))
     S2('sasiad-pecherz', 'p-odb-s-pecherz', pv, pt, 'warga', 420); S2('sasiad-krokowy', 'p-odb-s-krokowy', *lacz([(kr, kt_), ladna(*bz('Left seminal vesicle', 'Right seminal vesicle'), 3., .6)]+ND), 'gruczol', 900)
     CW = krzywa([(0, -83, 792), (0, -82, 782), (0, -81.5, 772), (0, -82, 764), (0, -88, 758), (0, -98, 757), (0, -110, 760)], 1.5); OP = krzywa([(0, -76.5, 763), (0, -82, 758.5), (0, -92, 754.5), (0, -104, 756), (0, -114, 760)], 1.5); S2('sasiad-cewka', 'p-odb-s-cewka', *lacz([rurka(CW, np.full(len(CW), 2.6), 10), rurka(OP, np.interp(np.linspace(0, 1, len(OP)), [0, .1, .3, .7, 1], [2.5, 6.5, 8.2, 6.6, 5.6]), 12)]), 'warga', 460)
     ZN = np.load(T3+'/cialo/zenskie.npz'); S2('sasiad-pochwa', 'p-odb-s-macica', *lacz([((lambda x: (x-x.mean(0))*q_+x.mean(0))(ZN[k+'_S_v'].astype(float)), ZN[k+'_S_t'].astype('i8')) for k, q_ in (('pochwa', 1.), ('szyjka-macicy', 1.05), ('macica-trzon', 1.02))]), 'warga', 760)
