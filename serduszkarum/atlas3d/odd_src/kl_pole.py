@@ -6,7 +6,10 @@ from siatki import *; import modele
 from scipy.ndimage import gaussian_filter as gf, distance_transform_edt as edt
 PL = T3+'/cache/odd_kl_pole.npz'
 def pole():
-    if os.path.exists(PL): z = np.load(PL); return Siatka3(z['x0'], z['x0']+(np.array(z['ks'])-1)*float(z['h'])-1e-6, float(z['h'])), dict(z)
+    if os.path.exists(PL):
+        z = np.load(PL); S = Siatka3(z['x0'], z['x0']+(np.array(z['ks'])-1)*float(z['h'])-1e-6, float(z['h'])); W = dict(z)
+        # w bazie brak chrząstek VIII–X: wnętrze klatki cofa się tam od przodu schodkami – zastąpione łagodnym skosem
+        a, X, Y, Z = W['wn'].astype('f4'), *np.meshgrid(*S.osie(), indexing='ij', sparse=True); w = np.clip((1138-Z)/22., 0, 1)*np.clip((-92-Y)/18., 0, 1); w = w*w*(3-2*w); W['wn'] = a*(1-w)+w*gf(a, (2., 2., 9.)); return S, W
     K = modele._klatka(); S = K['S']; w = lambda *x: np.logical_or.reduce([S.bryla(*wczytaj(f)) for y in x for f in pliki(y)])
     kreg = w('re:thoracic vertebra$', 're:^(First|Second) lumbar vertebra$', 're:^(Sixth|Seventh) cervical vertebra$', 're:^Intervertebral dis')
     o = lambda B: np.clip(S.odl(B), -60, 120).astype('f2'); W = dict(x0=S.x0, h=S.h, ks=np.array(S.k), kreg=o(kreg), sciana=o(K['sciana'] & ~kreg), przep=o(K['przep']), srod=o(K['srod']), wn=K['D'].astype('f2'))

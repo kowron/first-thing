@@ -1,5 +1,5 @@
-// Podgląd przy komponowaniu: node plansze_src/ciemnia.js [port] [z = żyły] – trzyma otwarty silnik; potem: curl "localhost:8791/?u=1a,1b&m=noc&s=.5&o=/ścieżka.png"
-const http = require('http'), fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), { start, T3 } = require('./kamera_plansz.js'), ZY = process.argv.includes('z'), KESZ = T3 + '/cache/plansze' + (ZY ? '_z' : ''), UJ = ZY ? './ujecia_zyly.js' : './ujecia.js';
+// Podgląd przy komponowaniu: node plansze_src/ciemnia.js [port] [z = żyły | o = układ oddechowy] – trzyma otwarty silnik; potem: curl "localhost:8791/?u=1a,1b&m=noc&s=.5&o=/ścieżka.png"
+const http = require('http'), fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), ZY = process.argv.includes('z'), OD = process.argv.includes('o'), { start, T3 } = require(OD ? './kamera_odd.js' : './kamera_plansz.js'), KESZ = T3 + '/cache/plansze' + (ZY ? '_z' : OD ? '_o' : ''), UJ = ZY ? './ujecia_zyly.js' : OD ? './ujecia_odd.js' : './ujecia.js';
 (async () => {
   const k = await start({ dpr: 1, uklad: ZY ? 'z' : 't' }); let zaj = Promise.resolve(); console.log('gotowe');
   http.createServer((q, r) => { const p = new URL(q.url, 'http://x').searchParams; if (p.get('stop')) { r.end('koniec'); k.stop().then(() => process.exit(0)); return; }

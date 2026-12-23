@@ -32,6 +32,14 @@ def rurka(P, r, boki=10):
     v, t = rura(P, r, boki); n = len(v); v = np.vstack([v, P[:1], P[-1:]]); k = boki; e = n-k; a = np.arange(k); b = (a+1) % k; t = np.vstack([t, np.c_[b, a, np.full(k, n)], np.c_[e+a, e+b, np.full(k, n+1)]]); return v.astype(float), t.astype('i8')
 def elipsoida(c, a, kier=(0, 0, 1), n=1):
     import trimesh; m = trimesh.creation.icosphere(subdivisions=n); k = np.array(kier, float); k /= np.linalg.norm(k); x = np.cross(k, [.3, .8, .2]); x /= np.linalg.norm(x); y = np.cross(k, x); return np.array(c, float)+m.vertices@np.diag(a)@np.stack([x, y, k]), np.array(m.faces, 'i8')
+CZOL_T = [0, .986, .1676, -134.4]      # cięcie czołowe przez całe światło tchawicy (oś idzie w dół i ku tyłowi) i oba oskrzela główne
+def swiatlo_tch(R):
+    """jedna zamknięta bryła światła tchawicy i początku oskrzeli (powietrze w przekrojach; płaska ściana tylna)"""
+    from siatki import Siatka3, gmin, wygladz; from scipy.spatial import cKDTree; from scipy.ndimage import gaussian_filter as gf
+    S = Siatka3((-62, -116, 1232), (74, -56, 1402), 1.); X = S.punkty(); q = X.reshape(-1, 3); F = np.full(len(q), 50.)
+    for i, o in (('o-tchawica', 1.3), ('o-oskrzele-glowne-prawe', 1.7), ('o-oskrzele-glowne-lewe', 1.7), ('o-op-gorne-prawe', 1.2), ('o-op-dolne-prawe', 1.5), ('o-op-gorne-lewe', 1.3), ('o-op-dolne-lewe', 1.3)):
+        c = next(c for c in R.L if c['i'] == i and c['cz'] == 0); P, r = c['P'], c['r']; l = dl(P); u = np.linspace(0, l[-1], int(l[-1]/.6)+2); K = np.stack([np.interp(u, l, P[:, k]) for k in range(3)], 1); rr = np.interp(u, l, r); T, B, N = ramka(K); d, j = cKDTree(K).query(q); e = q-K[j]; w_ = rr[j]-o; f = np.maximum(d-w_, -(e*B[j]).sum(1)-.64*w_); kon = np.where(j == 0, -(e*T[0]).sum(1), np.where(j == len(K)-1, (e*T[-1]).sum(1), -9.)); F = gmin(F, np.maximum(f, kon), 1.2)
+    F = gf(F.reshape(S.k).astype('f4'), .6); v, t = S.pow(F); return wygladz(v, t, .6), t
 def tchawica(R):
     """id obiektu -> dict(v, t, i, s, bar, …)"""
     W = {}; P, r = next((c['P'], c['r']) for c in R.L if c['i'] == 'o-tchawica'); r = r+.5
@@ -44,21 +52,23 @@ def tchawica(R):
     for u in np.linspace(.03, .96, 28): Q, q = odcinek(P, r, u, u+.017, 1.); L.append(plyta(podkowa(Q, q-.35, 124, 1, 8), podkowa(Q, q-1.25, 124, 1, 8)))
     d('o-miesien-tchawiczy', lacz(L), 'o-miesien-tchawiczy', 'miesien', p=3, widok=[180, 5], sc=dict(szklo=['o-sciana-bloniasta', 'o-gruczoly-tchawicze', 'przelyk']))
     def cala(a, b, dr, gr, krok=5.5): Q, q = odcinek(P, r, a, b, krok); k = [np.concatenate([podkowa(Q, q+x, 128, None, 18), podkowa(Q, q+x, 128, 1, 8)[:, 1:]], 1) for x in (dr+gr, dr)]; return plyta(*k)
-    d('o-blona-sluzowa-tchawicy', cala(.0, .985, -1.9, .5, 5.5), 'o-blona-sluzowa-tchawicy', 'sluzowka', p=4, widok=[20, 40], sc=dict(szklo=['o-chrzastki-tchawicze', 'o-wiezadla-obraczkowe', 'o-sciana-bloniasta', 'o-miesien-tchawiczy']))
+    d('o-blona-sluzowa-tchawicy', cala(.0, .985, -1.9, .5, 5.5), 'o-blona-sluzowa-tchawicy', 'sluzowka', p=4, widok=[20, 12], sc=dict(tnij=CZOL_T, widok=[16, 10], ukryj=['o-miesien-tchawiczy', 'o-gruczoly-tchawicze']))
     d('o-blona-wloknista-tchawicy', cala(.42, .66, 1.7, .35), 'o-blona-wloknista-tchawicy', 'blona', p=4, lt=1, widok=[25, 5]); d('o-blona-zewnetrzna-tchawicy', cala(.66, .9, 2.3, .5), 'o-blona-zewnetrzna-tchawicy', 'blona', p=4, lt=1, widok=[25, 5])
     rng = np.random.default_rng(4); L = []
     for u in np.linspace(.04, .95, 30):
         Q, q = odcinek(P, r, u, u+.01, 1.); G = podkowa(Q, q+.9, 128, 1, 9)[0]
         for j in rng.choice(np.arange(1, 8), 2, False): L.append(elipsoida(G[j]+rng.normal(0, .4, 3), (.55, .55, .8), n=0))
     d('o-gruczoly-tchawicze', lacz(L), 'o-gruczoly-tchawicze', 'obszar', p=4, lt=1, widok=[180, 5])
-    zw = float(np.interp(-1318, -P[:, 2], dl(P)/dl(P)[-1])); d('o-czesc-szyjna', cala(.0, zw, 2.0, .3), 'o-czesc-szyjna', 'obszar', p=2, lt=1, widok=[20, 5]); d('o-czesc-piersiowa', cala(zw, .985, 2.0, .3), 'o-czesc-piersiowa', 'obszar', p=2, lt=1, widok=[20, 5])
+    zw = float(np.interp(-1325, -P[:, 2], dl(P)/dl(P)[-1])); d('o-czesc-szyjna', cala(.0, zw, 2.0, .3), 'o-czesc-szyjna', 'obszar', p=2, lt=1, widok=[20, 5]); d('o-czesc-piersiowa', cala(zw, .985, 2.0, .3), 'o-czesc-piersiowa', 'obszar', p=2, lt=1, widok=[20, 5])
     G = []
-    for i, st, ile, do in (('o-oskrzele-glowne-prawe', 'P', 6, 1.), ('o-oskrzele-glowne-lewe', 'L', 11, 1.)):
-        Q, q = next((c['P'], c['r']) for c in R.L if c['i'] == i); a = 10.5/dl(Q)[-1]; q = q+.3; d(i+'-chrzastki', pierscienie(Q, q, ile, a, .97, .6, 1.2, 128, 13), i, 'chrzastka', st, p=2, widok=[0, 5])
-        X, x = odcinek(Q, q, .0, min(.55, a+.12), 2.); G.append(plyta(np.concatenate([podkowa(X, x+1.9, 128, None, 18), podkowa(X, x+1.9, 128, 1, 8)[:, 1:]], 1), np.concatenate([podkowa(X, x+1.6, 128, None, 18), podkowa(X, x+1.6, 128, 1, 8)[:, 1:]], 1)))
-    d('o-rozdwojenie-tchawicy', lacz([cala(.87, .985, 2.0, .3)]+G), 'o-rozdwojenie-tchawicy', 'obszar', p=2, lt=1, widok=[0, 5])
-    # ostroga: strzałkowa listewka między wejściami, nieco w lewo, poszerza się ku ścianie przedniej i tylnej
-    y = np.linspace(-92, -75.5, 25); w = np.linspace(-1, 1, 25); c_ = np.c_[.8+0*y, y, 1280.2+3.2*w**2]; v_, t_ = rurka(c_, (1.0+1.1*w**2)*np.sqrt(np.clip(1-w**10, .05, 1)), 16); v_[:, 2] += (v_[:, 2]-np.interp(v_[:, 1], y, c_[:, 2]))*1.1; d('o-ostroga-tchawicy', (v_, t_), 'o-ostroga-tchawicy', 'chrzastka', p=3, lt=1, widok=[0, 45], sc=dict(szklo=['o-chrzastki-tchawicze', 'o-wiezadla-obraczkowe', 'o-tchawica', 'o-oskrzele-glowne', 'o-sciana-bloniasta', 'o-miesien-tchawiczy', 'o-blona-sluzowa-tchawicy']))
+    for i, st, ile, do in (('o-oskrzele-glowne-prawe', 'P', 5, 1.), ('o-oskrzele-glowne-lewe', 'L', 11, 1.)):
+        Q, q = next((c['P'], c['r']) for c in R.L if c['i'] == i); a = (12. if st == 'P' else 13.5)/dl(Q)[-1]; q = q+.3; d(i+'-chrzastki', pierscienie(Q, q, ile, a, .97, .6, 1.2, 128, 13), i, 'chrzastka', st, p=2, widok=[0, 5])
+        X, x = odcinek(Q, q, .0, min(.55, a+.12), 4.); G.append(plyta(np.concatenate([podkowa(X, x+1.9, 128, None, 18), podkowa(X, x+1.9, 128, 1, 8)[:, 1:]], 1), np.concatenate([podkowa(X, x+1.6, 128, None, 18), podkowa(X, x+1.6, 128, 1, 8)[:, 1:]], 1)))
+    d('o-rozdwojenie-tchawicy', lacz([cala(.89, .985, 2.0, .3, 5.)]+G), 'o-rozdwojenie-tchawicy', 'obszar', p=2, lt=1, widok=[0, 5])
+    # ostroga: strzałkowa listewka między wejściami do oskrzeli, nieco w lewo; ku ścianie przedniej i tylnej rozszerza się w trójkąty (s. 72, 75)
+    y = np.linspace(-93.5, -76, 15); w = np.linspace(-1, 1, 15); z_ = 1288.2+3.0*np.abs(w)**2.2; sp = 1+.75*np.clip((np.abs(w)-.45)/.55, 0, 1)**1.5
+    def lis(g): return np.stack([np.stack([.8+u*sp*k, y, z_-np.abs(u)**1.25*v-g*(1-.35*abs(u))], 1) for u in np.linspace(-1, 1, 11) for k, v in (((5.4, 6.2) if u < 0 else (6.2, 5.2)),)], 1)
+    d('o-ostroga-tchawicy', plyta(lis(0.), lis(1.7)), 'o-ostroga-tchawicy', 'chrzastka', p=3, lt=1, widok=[0, 10], sc=dict(tnij=CZOL_T, widok=[0, 12], mm=46, ukryj=['o-miesien-tchawiczy', 'o-gruczoly-tchawicze', 'o-blona-sluzowa-tchawicy', 'o-rozdwojenie-tchawicy']))
     return W
 def wezly(R):
     """węzły chłonne przy drogach oddechowych (s. 125–127)"""
@@ -67,8 +77,8 @@ def wezly(R):
         G = [elipsoida(c, np.array([a*.72, a*.8, a])*(1+rng.normal(0, .07, 3)), kier, 1) for c, a, kier in L]; W[i, 'S'] = dict(zip('vt', lacz(G)), i=i, s='S', bar='wezel', p=3, **k)
     P, r = q('o-tchawica'); ax = lambda z: np.array([np.interp(z, P[::-1, 2], P[::-1, k]) for k in (0, 1)]+[z])
     d('o-wezly-tchawicze', [(ax(z)+[s*(13.6+.6*np.sin(z)), 1.5+2*np.cos(z*.7), 0], 2.9+.5*np.sin(z*3), (0, .1*s, 1)) for s in (1, -1) for z in np.arange(1312, 1380, 11.)+(0 if s > 0 else 4)], widok=[35, 5])
-    d('o-wezly-tchawiczo-oskrzelowe-gorne', [((s*x, y, z), a, (s*.7, 0, -.5)) for s in (1, -1) for x, y, z, a in ((16, -83, 1297, 4.0), (15, -76, 1300, 3.2), (22, -80, 1290.5, 3.6), (17.5, -90, 1294, 2.9))], widok=[0, 8])
-    d('o-wezly-tchawiczo-oskrzelowe-dolne', [((0, -82, 1269), 4.6, (1, 0, 0)), ((-8, -79, 1265.5), 3.8, (1, 0, .6)), ((8, -80, 1266), 4.0, (1, 0, -.6)), ((1, -76, 1262), 3.6, (1, 0, 0)), ((-1.5, -88, 1268), 2.8, (0, 1, 0))], widok=[0, 0])
+    d('o-wezly-tchawiczo-oskrzelowe-gorne', [((s*x, y, z), a, (s*.7, 0, -.5)) for s in (1, -1) for x, y, z, a in ((16.5, -84, 1302, 4.0), (15.5, -77, 1305, 3.2), (21.5, -81, 1295, 3.6), (17.5, -91, 1299, 2.9))], widok=[0, 8])
+    d('o-wezly-tchawiczo-oskrzelowe-dolne', [((1, -82, 1277), 4.3, (1, 0, 0)), ((-6.5, -80, 1269.5), 3.8, (.5, 0, 1)), ((9, -80, 1270), 4.0, (.7, 0, -1)), ((1, -77, 1267), 3.6, (1, 0, 0)), ((1, -88, 1273), 2.8, (0, 1, 0))], widok=[0, 0])
     def kat(i, u, k): P, r = q(i); j = min(len(P)-1, int(u*(len(P)-1))); v = np.array(k, float); T = np.gradient(P, axis=0)[j]; T /= np.linalg.norm(T); v -= T*(v@T); v /= np.linalg.norm(v); return P[j]+v*(r[j]+3.2), T
     d('o-wezly-oskrzelowo-plucne', [(c, a, T) for (c, T), a in [(kat(i, u, k), a) for i, u, k, a in (('o-op-gorne-prawe', .5, (0, 0, -1), 3.8), ('o-op-gorne-prawe', .8, (0, .4, 1), 3.2), ('o-op-dolne-prawe', .42, (-1, .2, 0), 3.8), ('o-op-srodkowe', .8, (0, -.2, -1), 3.4), ('o-op-dolne-prawe', .62, (1, .6, 0), 3.2), ('o-op-dolne-prawe', .8, (-1, .5, 0), 3.0), ('o-op-gorne-lewe', .5, (1, .3, -.6), 3.7), ('o-galaz-gorna-l', .6, (-1, .3, 0), 3.2), ('o-galaz-dolna-l', .5, (.2, -.6, -1), 3.4), ('o-op-dolne-lewe', .35, (-1, .3, -.2), 3.6), ('o-op-dolne-lewe', .75, (1, .4, 0), 3.2), ('o-oskrzele-glowne-lewe', .85, (0, -.2, -1), 3.6))]], widok=[0, 5])
     d('o-wezly-plucne', [(c, 1.9+.4*np.sin(j*2.), T) for j, (c, T) in enumerate(kat(i, u, k) for i, u, k in (('o-os1-p', .4, (-1, 0, 0)), ('o-os2-p', .4, (0, 0, 1)), ('o-os3-p', .35, (0, 0, -1)), ('o-os4-p', .35, (0, 0, 1)), ('o-os5-p', .4, (1, 0, 0)), ('o-os6-p', .35, (0, 0, 1)), ('o-os8-p', .35, (0, 0, 1)), ('o-os9-p', .35, (0, 1, 0)), ('o-os10-p', .4, (1, 0, 0)), ('o-os1-l', .4, (1, 0, 0)), ('o-os2-l', .45, (1, 0, 0)), ('o-os3-l', .4, (0, 0, 1)), ('o-os4-l', .4, (0, 0, 1)), ('o-os5-l', .3, (-1, 0, 0)), ('o-os6-l', .4, (0, 0, -1)), ('o-os8-l', .35, (0, 0, 1)), ('o-os9-l', .35, (1, 0, 0)), ('o-os10-l', .35, (-1, 0, 0))))], widok=[0, 5])

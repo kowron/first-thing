@@ -5,7 +5,7 @@
 Dane tętnic: T3/tetnice/*.json → lib/tetnice.py sklej → dane3d.json (gdy nie ma jeszcze regionów – dane próbne panelu).
 Układy: dane3d_zyly.json i dane3d_odd.json w T3 (ten sam zapis co dane3d.json) włączają żyły i układ oddechowy na człowieku; bez nich przyciski otwierają atlas 2D.
 Żyły: T3/zyly/*.json → lib/zyly.py sklej → dane3d_zyly.json → widoki.py. Gdy żyły są w 3D i mają plansze, na stronie zostają pliki 2D tylko układu oddechowego (limit 512 plików); wyjściem awaryjnym bez WebGL są wtedy Plansze.
-Układ oddechowy: T3/odd/*.json + cialo/wyjscie/odd-*.json → lib/odd.py sklej → dane3d_odd.json; jego tablice 2D (przycisk „Rycina”) zostają na stronie, dopóki nie ma plansz oddechowych.
+Układ oddechowy: T3/odd/*.json + cialo/wyjscie/odd-*.json → lib/odd.py sklej → dane3d_odd.json; plansze: buduj_plansze.js --uklad o → plansze/o/. Gdy są, na stronie nie zostaje żaden plik atlasu 2D (U2 = []); bez nich zostaje 17 tablic oddechowych (przycisk „Rycina”).
 Opcje: --bez-odd (układ oddechowy zostaje w atlasie 2D)   --bez-sklejania (weź gotowe T3/dane3d.json)   --strona (próbna cała strona w T3/proba_site; repozytorium nietknięte)   --probne (dane próbne zamiast prawdziwych)   --atrapa (atrapa zamiast silnika: szybkie testy osadzenia)   --czytelnie (app3d bez zmniejszania)   --bez-zyl   --niepelne (żyły także wtedy, gdy brakuje regionów)."""
 import json, os, re, shutil, subprocess, sys
 sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from pakuj_dane import pakuj
@@ -68,11 +68,12 @@ def plansze(rap, U3):
     shutil.rmtree(D3+'/plansze', ignore_errors=True); js = TU+'/plansze3d.js'; ob = next((k for k in (TU+'/wyjscie/plansze', TU+'/plansze') if os.path.isdir(k) and os.listdir(k)), None)
     bud = TU+'/buduj_plansze.js'
     if os.path.exists(bud) and '--bez-plansz' not in sys.argv and '--bez-rysowania-plansz' not in sys.argv:      # po nowych osiach przerysowuje tylko zmienione ujęcia
-        for u in ['t']+(['z'] if 'z' in U3 else []):
-            r = subprocess.run(['node', bud]+(['--uklad', 'z'] if u == 'z' else []), capture_output=True, text=True); t = [l for l in r.stdout.splitlines() if l.strip()]; bp = next((l for l in t if l.startswith('BEZ PODPISU')), t[-1] if t else ''); rap.append('plansze %s: %s' % ({'t': 'tętnic', 'z': 'żył'}[u], bp[:300]) if not r.returncode else 'UWAGA – błąd buduj_plansze.js (%s): ' % u+r.stderr[-400:])
+        for u in ['t']+[x for x in 'zo' if x in U3]:
+            r = subprocess.run(['node', bud]+(['--uklad', u] if u != 't' else []), capture_output=True, text=True); t = [l for l in r.stdout.splitlines() if l.strip()]; bp = next((l for l in t if l.startswith('BEZ PODPISU')), t[-1] if t else ''); rap.append('plansze %s: %s' % ({'t': 'tętnic', 'z': 'żył', 'o': 'układu oddechowego'}[u], bp[:300]) if not r.returncode else 'UWAGA – błąd buduj_plansze.js (%s): ' % u+r.stderr[-400:])
     if not os.path.exists(js) or not ob or '--bez-plansz' in sys.argv: rap.append('plansze: nie ma jeszcze plansze3d.js albo obrazów – przycisk ukryty'); return None
-    zapisz(D3+'/plansze3d.js', mniej(czyt(js), 'js')); zapisz(D3+'/plansze3d.css', mniej(czyt(TU+'/plansze3d.css'), 'css')); shutil.copytree(ob, D3+'/plansze'); L = ['t']+(['z'] if 'z' in U3 and os.path.exists(ob+'/z/plansze.json') else []); rap.append('plansze: %d plików, %.1f MB' % (sum(len(X) for _, _, X in os.walk(D3+'/plansze')), sum(os.path.getsize(os.path.join(a, x)) for a, _, X in os.walk(D3+'/plansze') for x in X)/1048576))
-    if 'z' not in L: shutil.rmtree(D3+'/plansze/z', ignore_errors=True)
+    zapisz(D3+'/plansze3d.js', mniej(czyt(js), 'js')); zapisz(D3+'/plansze3d.css', mniej(czyt(TU+'/plansze3d.css'), 'css')); shutil.copytree(ob, D3+'/plansze'); L = ['t']+[x for x in 'zo' if x in U3 and os.path.exists(ob+'/'+x+'/plansze.json')]; rap.append('plansze: %d plików, %.1f MB' % (sum(len(X) for _, _, X in os.walk(D3+'/plansze')), sum(os.path.getsize(os.path.join(a, x)) for a, _, X in os.walk(D3+'/plansze') for x in X)/1048576))
+    for x in 'zo':
+        if x not in L: shutil.rmtree(D3+'/plansze/'+x, ignore_errors=True)
     return json.dumps(L)
 def mniej(t, jak):      # bez spacji i komentarzy (esbuild z T3/node_modules); gdy go nie ma – plik zostaje czytelny
     es = T3+'/node_modules/.bin/esbuild'
@@ -116,9 +117,9 @@ def kod(rap, U3, pl, U2):
         if r.returncode: raise SystemExit('BŁĄD składni %s: %s' % (p, r.stderr[-600:]))
     rap.append('strona działu cięższa o %.1f KB; na żądanie: app3d.js %.0f KB, app3d.css %.0f KB, atlas3d.js %.0f KB' % ((len(j.encode())-przed)/1024, kb(D3+'/app3d.js'), kb(D3+'/app3d.css'), kb(D3+'/atlas3d.js')))
 def zbedne2d(kat, U2):
-    """pliki atlasu 2D, których strona już nie potrzebuje: tła mniejsze i – gdy tętnice i żyły są w 3D z planszami – wszystko poza tablicami układu oddechowego"""
+    """pliki atlasu 2D, których strona już nie potrzebuje: tła mniejsze i – gdy tętnice i żyły są w 3D z planszami – wszystko poza tablicami układu oddechowego; gdy i on ma plansze (U2 = []) – wszystkie"""
     P = [f for f in os.listdir(kat) if os.path.isfile(kat+'/'+f)]; odd = {f[:-9] for f in P if f.endswith('.odd.json')}
-    return [f for f in P if f.endswith('.tlo-1000.webp') or (U2 == ['o'] and not (f.endswith('.odd.json') or (f.split('.')[0] in odd and (f.endswith('.min.webp') or f.endswith('.tlo-2000.webp')))))]
+    return P if not U2 else [f for f in P if f.endswith('.tlo-1000.webp') or (U2 == ['o'] and not (f.endswith('.odd.json') or (f.split('.')[0] in odd and (f.endswith('.min.webp') or f.endswith('.tlo-2000.webp')))))]
 def strona(rap, U2):
     """Cała strona działu na próbę: narzędzia R skopiowane do T3/proba_site/_narz (z łatkami atlasu 2D, jeśli jeszcze ich tam nie ma), repozytorium zostaje nietknięte."""
     sys.path.insert(0, A+'/silnik'); from latki import zmien
@@ -130,6 +131,6 @@ def strona(rap, U2):
     if r.returncode: raise SystemExit('build_site.py: '+(r.stderr or r.stdout)[-900:])
     shutil.rmtree(P+'/atlas', ignore_errors=True); shutil.copytree(A+'/silnik/wyjscie/atlas', P+'/atlas'); [os.remove(P+'/atlas/'+f) for f in zbedne2d(P+'/atlas', U2)]; shutil.copytree(D3, P+'/atlas/3d'); shutil.rmtree(N); rap.append('próbna strona: %s/index.html (%.2f MB), plików atlasu: %d' % (P, kb(P+'/index.html')/1024, sum(len(X) for _, _, X in os.walk(P+'/atlas'))))
 if __name__ == '__main__':
-    rap = []; os.makedirs(D3, exist_ok=True); dane(rap); U3 = uklady(rap); cialo(rap, U3); pl = plansze(rap, U3); U2 = ['o'] if pl and 'z' in json.loads(pl) else ['t', 'z', 'o']; kod(rap, U3, pl, U2); zapisz(W+'/uklady2d.json', json.dumps(U2))
+    rap = []; os.makedirs(D3, exist_ok=True); dane(rap); U3 = uklady(rap); cialo(rap, U3); pl = plansze(rap, U3); P3 = json.loads(pl) if pl else []; U2 = [] if 'z' in P3 and 'o' in P3 else ['o'] if 'z' in P3 else ['t', 'z', 'o']; kod(rap, U3, pl, U2); zapisz(W+'/uklady2d.json', json.dumps(U2))
     if '--strona' in sys.argv: strona(rap, U2)
     print('\n'.join(rap))

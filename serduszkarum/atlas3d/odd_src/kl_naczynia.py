@@ -23,10 +23,10 @@ def naczynia(R):
     u = rzut(A[8][0][0], A[2][0])[1]
     for c, i in ((12, 'o-tps-szczytowa-p'), (14, 'o-tps-szczytowa-p'), (13, 'o-tps-tylna-gorna-p'), (10, 'o-tps-przednia-p'), (11, 'o-tps-przednia-p'), (1, 'o-tps-tylna-dolna-p')): d(i, 'P', A[c], 't')
     m = d('o-tps-plata-srodkowego', 'P', A[2], 't', None, 3, 0, u); d('o-tps-przysrodkowa', 'P', A[2], 't', m, 3, u, 1); d('o-tps-przysrodkowa', 'P', A[8], 't', m); d('o-tps-boczna', 'P', A[5], 't')
-    for c, i in ((3, 'o-tps-gorna-pd'), (4, 'o-tps-gorna-pd'), (6, 'o-tps-podst-przednia'), (7, 'o-tps-podst-przednia'), (15, 'o-tps-podst-tylna'), (16, 'o-tps-podst-tylna'), (17, 'o-tps-podst-boczna')): d(i, 'P', A[c], 't')
+    for c, i in ((3, 'o-tps-gorna-pd'), (4, 'o-tps-gorna-pd'), (15, 'o-tps-podst-tylna'), (16, 'o-tps-podst-tylna'), (17, 'o-tps-podst-boczna')): d(i, 'P', A[c], 't')
     for c, i in ((13, 'o-tps-szczytowa-l'), (14, 'o-tps-tylna-l'), (7, 'o-tps-przednia-zstepujaca'), (12, 'o-tps-przednia-boczna'), (8, 'o-tps-jezyczka-gorna'), (6, 'o-tps-jezyczka-dolna'), (10, 'o-tps-gorna-pd'), (11, 'o-tps-gorna-pd'), (3, 'o-tps-podst-tylna'), (5, 'o-tps-podst-tylna'), (1, 'o-tps-podst-boczna'), (4, 'o-tps-podst-boczna'), (2, 'o-tps-podst-przednia'), (9, 'o-tps-podst-przednia')): d(i, 'L', B[c], 't')
-    for st, i, c, bok in (('P', 'o-os7-p', 9, -1), ('L', 'o-os7-l', 0, 1)):      # gałąź podstawowa przyśrodkowa: wzdłuż oskrzela 7, po jego bocznej stronie (s. 122)
-        P, r = os_(R, i, c); Q = P[2:]+[bok*2.6, 2.2, .6]; b = _naj(R, Q[0], 't', st); k = next(x for x in R.L if (x['i'], x['s'], x['cz']) == b[1]); x = rzut(Q[0], k['P'])[2]; R.dodaj('o-tps-podst-przysrodkowa', st, krzywa(np.vstack([x, Q[1::3], Q[-1:]]), 2.5), [1.5, .7], od=b[1], cz=cz('o-tps-podst-przysrodkowa', st), kol='t', p=3)
+    for st, i, c, bok, id_ in (('P', 'o-os8-p', 0, -1, 'o-tps-podst-przednia'), ('P', 'o-os8-p', 1, -1, 'o-tps-podst-przednia'), ('P', 'o-os7-p', 0, -1, 'o-tps-podst-przysrodkowa'), ('L', 'o-os7-l', 0, 1, 'o-tps-podst-przysrodkowa')):      # gałąź podstawowa przyśrodkowa: wzdłuż oskrzela 7, po jego bocznej stronie (s. 122)
+        P, r = os_(R, i, c); Q = P[2:]+[bok*2.6, 2.2, .6]; b = _naj(R, Q[0], 't', st); k = next(x for x in R.L if (x['i'], x['s'], x['cz']) == b[1]); x = rzut(Q[0], k['P'])[2]; R.dodaj(id_, st, krzywa(np.vstack([x, Q[1::3], Q[-1:]]), 2.5), [1.9 if '8' in i else 1.5, .7], od=b[1], cz=cz(id_, st), kol='t', p=3)
     # ——— żyły płucne
     for st, s in (('P', 'prawa'), ('L', 'lewa')):
         G = {c: v for (i, x, c), v in V.items() if i == 'z-plucna-gorna-'+s}; D = {c: v for (i, x, c), v in V.items() if i == 'z-plucna-dolna-'+s}

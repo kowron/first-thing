@@ -170,3 +170,5 @@ html.a3-on,html.a3-on body{overflow:hidden}html.a3-on body>:not(.a3):not(.a2):no
 .a3[data-ukl=o]{--ak:#1c7482;--ak2:#86d4df;--blask:#a6ecf4}.a3[data-ukl=o][data-m=dzien]{--ak:#14606d;--ak2:#14606d}
 .a3[data-ukl=o] .a3-war input::-webkit-slider-runnable-track{background:linear-gradient(90deg,#e9b595 0,#c98268 17%,#9c3f3a 33%,#a8584a 50%,#eadcbd 67%,#d9d6c4 80%,#7fd0dc 100%)}.a3[data-ukl=o] .a3-war input::-moz-range-track{background:linear-gradient(90deg,#e9b595 0,#c98268 17%,#9c3f3a 33%,#a8584a 50%,#eadcbd 67%,#d9d6c4 80%,#7fd0dc 100%)}
 /* mniej napisów na telefonie */.a3[data-u=tel] .a3-wstep h1{font-size:19px}.a3[data-u=tel] .a3-leg{font-size:10.500px;margin:3px 0 7px}.a3[data-u=tel] .a3-leg span::before{width:10px;height:5px}
+/* tytuł na tle przekroju */
+.a3[data-ukl=o] .a3-wstep.okol::before{content:'';position:absolute;z-index:-1;inset:-46px -70px -40px -60px;background:radial-gradient(ellipse at 34% 46%,#1d1310e0 0,#1d1310a8 45%,#1d131000 74%);pointer-events:none}.a3[data-ukl=o][data-m=dzien] .a3-wstep.okol::before{background:radial-gradient(ellipse at 34% 46%,#fff8eae8 0,#fff8eab0 45%,#fff8ea00 74%)}

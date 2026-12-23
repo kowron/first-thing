@@ -131,7 +131,7 @@ def sklej(regiony=None, kat=None, wyjscie=None, paczki=None, druk=True):
             k.pop('lu', None)
     e = [dict(i=w['i'], s=w['s'], **({'cz': w['cz']} if w['cz'] else {}), **({'od': w['rod']} if w['rod'] else {}), dl=round(float(np.linalg.norm(np.diff(w['P'], axis=0), axis=1).sum()), 1), os=np.round(w['P']*20).astype(int).ravel().tolist(), r=np.round(w['r']*50).astype(int).tolist(), **w['k']) for w in E]
     for c in PK: c['x'] = [round(float(x), 2) for x in c['x']]
-    W = dict(v=1, e=e, b=B, pk=PK, sc=SC, paczki=sorted({c['pak'] for c in B if c.get('pak')})); f = wyjscie or T3+'/dane3d_odd.json'; json.dump(W, open(f+'.tmp', 'w'), ensure_ascii=False, separators=(',', ':')); os.replace(f+'.tmp', f)
+    W = dict(v=1, e=e, b=B, pk=PK, sc=SC, wym=wazne(), paczki=sorted({c['pak'] for c in B if c.get('pak')})); f = wyjscie or T3+'/dane3d_odd.json'; json.dump(W, open(f+'.tmp', 'w'), ensure_ascii=False, separators=(',', ':')); os.replace(f+'.tmp', f)
     if druk:
         id_ = {c['i'] for c in e} | {c['i'] for c in B} | {c['i'] for c in PK}; print(f'{f}: rur i linii {len(e)}, brył {len(B)}, punktów {len(PK)}, scen {len(SC)}, id {len(id_)}/{len(TT)}, paczki {W["paczki"]}, {os.path.getsize(f)//1024} KB')
         for u in uw[:60]: print('UWAGA', u)
@@ -158,6 +158,10 @@ def wymienianka():
         if kar in ('o-segp', 'o-segl'): W.append((tyt+' – segmenty', p[0], f"o-s{nr}-{'p' if kar == 'o-segp' else 'l'}")); continue
         k = WYM.get(p[0]) or next(iter(N.get(_nm(p[0]), []) or LA.get(p[1].lower() if len(p) > 1 else '', [])), None); W.append((tyt, p[0], k if k in TT else None if re.match('tętnic|gałąź', p[0]) else 'BRAK WĘZŁA '+(k or '?')))
     return W
+def wazne():
+    """id pozycji z wymienianki (pole `wym` w danych): silnik i plansze podpisują je w pierwszej kolejności"""
+    W = {x[2] for x in wymienianka() if x[2] in TT}
+    return sorted(W | {i for i in ('o-oskrzele-glowne-prawe', 'o-oskrzele-glowne-lewe', 'o-tchawica', 'o-zachylek-zebrowo-srodpiersiowy-tylny') if i in TT})
 def sprawdz(region=None):
     prz = json.load(open(T3+'/przydzial_odd.json')); kat = T3+'/odd'; SP = spis_paczek(); SA = {}; zle = []; n = {}
     for f in sorted(os.listdir(kat)):
