@@ -8,6 +8,7 @@ for (const k in RODZINY) RODZINY[k] = new Set(RODZINY[k].split(' '));
 const REGION = { usta: 'usta', jezyk: 'usta', podniebienie: 'usta', gardlo: 'usta', zeby: 'zeby', slinianki: 'zeby', przelyk: 'zoladek', zoladek: 'zoladek', cienkie: 'zoladek', jelita: 'zoladek', grube: 'grube', odbytnica: 'grube', watroba: 'watroba', zolc: 'watroba', trzustka: 'watroba', sledziona: 'watroba', otrzewna: 'otrzewna' };
 /** narząd układu → to samo w ciele podstawowym (znika, gdy wczyta się własna bryła) */
 const DUBLE = [['p-zoladek', 'zoladek'], ['p-watroba', 'watroba'], ['p-pecherzyk-zolciowy', 'pecherzyk-zolciowy'], ['p-drogi-zolciowe', 'przewody-zolciowe'], ['p-trzustka', 'trzustka|przewod-trzustkowy'], ['p-sledziona', 'sledziona'], ['p-przelyk', 'przelyk'], ['p-dwunastnica', 'dwunastnica'], ['p-jelito-czcze', 'jelito-czcze'], ['p-jelito-krete', 'jelito-krete'], ['p-jelito-grube', 'okreznica|tasmy'], ['p-wyrostek-robaczkowy', 'wyrostek-robaczkowy'], ['p-odbytnica', 'odbytnica|zwieracz-odbytu'], ['p-zeby', 'zeby'], ['p-jezyk', 'jezyk'], ['p-slinianki', 'slinianka']];
+const PRZEWOD = new Set('usta jezyk podniebienie gardlo przelyk zoladek cienkie grube odbytnica'.split(' '));       // [gra]
 const POWIETRZE = /^(jama|przewod|zatoka)$/, OTRZEWNA = /^(otrzewna|siec|krezka)$/, KORZEN = 'p-uklad-pokarmowy';
 export const Pokarmowy = {
   /** czy okolica drzewa r należy do okolicy oglądanej o */
@@ -38,8 +39,14 @@ export const Pokarmowy = {
       if (e.lt && !((r === 5 && !grZ) || naj || zl)) k = 0; if (this.scT && r !== 5 && POWIETRZE.test(b)) k = 0; if (this.scU && this.scU.test(e.id) && (r !== 5 || this.scWl)) k = 0; if (this.scS && r !== 5 && this.scS.test(e.id)) k = Math.min(k, .18); if (this.scP && this.scP.has(e.br.ob) && !this.drugaStr(e.str)) k = Math.max(k, K0[0]);
       if (naj || zl) { k = Math.max(k, e.lt ? .9 : Math.min(1, K0[1])); bl = .30; } if (r === 5) bl = e.br.sw === 1 && !this.wyb.grupa ? 1 : .16;       /* sw 1: część z tej samej tkanki co otoczenie świeci barwą wyróżnienia; 2: tylko na powierzchni przekroju */ if ((this.wzC[n] < .5 && !naj && !zl) || (r && this.drugaStr(e.str))) k = 0; this.C.celO(e.pk, e.ob, +k.toFixed(3), bl);
     }
+    if (this.graP) this.kryciaGra();       // [gra]
     for (const p of this.C.paczki) if (p.odd === 'p') p.d.obiekty.forEach((o, i) => { if (!o.wpis) this.C.celO(p, i, this.scP && this.scP.has(o.id) && !this.drugaStr(o.str) ? 1 : 0); });
   },
+  // [gra] ludzik nad modelem: przewód pokarmowy świeci, reszta narządów szklista; g = {cel: id | null} albo null (koniec). Tylko Brzuszek (silnik/wejscie_gry.js)
+  graTryb(g) { if (!g && !this.graP) return; this.graP = g; this.graC = g && g.cel ? new Set([...(this.A.poId.get(g.cel) || []), ...potomkowie(this.A, g.cel)]) : null; if (this.A.k === 'p') { this.kryciaP(); this.zadanie(); } },
+  kryciaGra() { for (const e of this.A.E) { if (!e.br || e.pusta) continue; const b = e.br.bar, K0 = (KRYCIE_BAR[b] || [1, 1])[0], tr = PRZEWOD.has((this.A.D[e.id] || {}).r), ok = this.wzC[e.nr] >= .5 && !e.lt && !POWIETRZE.test(b) && b !== 'wezel' && b !== 'nerw' && b !== 'obszar' && b !== 'szklo' && !OTRZEWNA.test(b), cel = !!this.graC && this.graC.has(e.nr); this.C.celO(e.pk, e.ob, ok || (cel && !e.lt && !POWIETRZE.test(b)) ? (tr ? K0 : .035) : 0, cel ? .62 : tr ? .2 : 0); } },
+  /** karta graficzna dla gry: atlas nie rysuje i oddaje bufory obrazu; geometria zostaje, więc powrót jest natychmiastowy. false po powrocie = kontekst przepadł, trzeba otworzyć od nowa */
+  graSen(tak) { if (tak) { this.spij(true); this.graSp = true; clearTimeout(this.glT); this.glT = 0; this.R.setPixelRatio(1); this.R.setSize(2, 2, false); this.G.rozmiar(8, 8); this.gotGl = false; return true; } this.graSp = false; if (this.utr || this.R.getContext().isContextLost()) return false; this.dprM = 0; this.rozmiar(); this.spij(false); return true; },
   /** scena z polem jedna: dołożone części pokazują się tylko po wybranej stronie (np. warstwy policzka) */
   drugaStr(s) { const w = this.wyb; return !!(this.scJ && w && s !== 'S' && s !== (w.str === 'S' ? 'L' : w.str)); },
   /** sąsiad wybranego narządu nie dostaje kropki leżącej na tym narządzie (szklista wątroba przed żołądkiem wyglądałaby jak podpis żołądka) */

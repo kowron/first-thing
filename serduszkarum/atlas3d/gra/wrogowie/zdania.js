@@ -16,10 +16,11 @@ export const ZDANIA = {
     ['Mięśnie gładkie zacisnęły się jak obręcz. Ruszaj od razu, gdy przejście się otworzy.', '334'],
     ['Ściana żołądka rytmicznie się kurczy i miesza treść ze śluzem, kwasem i enzymami. Tym razem razem z Tobą.', '334']] },
   makrofag: { t: 'Makrofag był szybszy', z: [
-    ['Wziął Cię za drobnoustrój. W blaszce właściwej, tuż pod nabłonkiem, makrofagów jest bardzo dużo.', '316'],
+    ['Wziął Cię za drobnoustrój. W blaszce właściwej, tuż pod nabłonkiem, makrofagów jest bardzo dużo.', '316', /^(?!sciana$|sciana-zoladka|gruczol)/],
+    ['Makrofag zmienia kształt zależnie od tego, co robi. Fałdy i wypustki błony pomagają mu pochłaniać.', '107–108'],
     ['Makrofagi wyspecjalizowały się w fagocytozie, czyli pochłanianiu. Przez wąską szczelinę już nie przejdą.', '107'],
-    ['Sprawdza wszystko, co wygląda obco. Makrofagi i limfocyty czekają też w kieszonce pod komórką M.', '340'],
-    ['W tkance podśluzowej żołądka mieszka wiele limfocytów, makrofagów i komórek tucznych. Jeden właśnie Cię złapał.', '334']] },
+    ['Sprawdza wszystko, co wygląda obco. Makrofagi i limfocyty czekają też w kieszonce pod komórką M.', '340', /blaszka|grudka/],
+    ['W tkance podśluzowej żołądka mieszka wiele limfocytów, makrofagów i komórek tucznych. Jeden właśnie Cię złapał.', '334', /^sciana$|sciana-zoladka/]] },
   panetha: { t: 'Grad ziaren', z: [
     ['Komórki Panetha wzięły Cię za bakterię i sypnęły ziarnami pełnymi lizozymu i defensyn.', '338'],
     ['Lizozym i defensyny przyczepiają się do błony i ściany bakterii, a potem je rozkładają. Futerko odrośnie.', '338'],
@@ -29,5 +30,5 @@ export const ZDANIA = {
     ['Gdy dolny zwieracz przełyku nie działa, jak trzeba, kwas wraca raz po raz. To choroba refluksowa.', '325']] },
 };
 const nr = {};
-/** kolejne zdanie danego powodu (bez powtórek z rzędu); wlasne: zdania podane przez krainę [{t, str, zr}] */
-export function zdanie(powod, wlasne) { const D = ZDANIA[powod] || ZDANIA.kwas, L = wlasne || D.z, i = nr[powod] = nr[powod] == null ? Math.floor(Math.random() * L.length) : (nr[powod] + 1) % L.length, x = L[i]; return Array.isArray(x) ? { t: D.t, kr: x[0], str: x[1], zr: 'J' } : { t: x.tytul || D.t, kr: x.t, str: x.str, zr: x.zr || 'J' } }
+/** kolejne zdanie danego powodu (bez powtórek z rzędu); wlasne: zdania podane przez krainę [{t, str, zr}]; gdzie: id świata (niektóre zdania pasują tylko do jednego miejsca) */
+export function zdanie(powod, wlasne, gdzie = '') { const D = ZDANIA[powod] || ZDANIA.kwas, L = wlasne || D.z.filter(x => !x[2] || x[2].test(gdzie)), i = nr[powod] = nr[powod] == null ? Math.floor(Math.random() * L.length) : (nr[powod] + 1) % L.length, x = L[i]; return Array.isArray(x) ? { t: D.t, kr: x[0], str: x[1], zr: 'J' } : { t: x.tytul || D.t, kr: x.t, str: x.str, zr: x.zr || 'J' } }

@@ -74,3 +74,4 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Punkt zapisu:** wejście do każdej krainy, każde zejście do gruczołu i bezpieczne miejsca po drodze. Powrót w 1–2 sekundy, bez ekranu ładowania; odkryte karty nigdy nie przepadają.
 - Ma być słodko i śmiesznie, nigdy strasznie ani krwawo (bąbelek, „hop” i z powrotem). Ucieczka: ostrzeżenie widać i słychać wcześniej, zawsze jest droga ucieczki, trudność średnia.
 - W ustawieniach „Spokojny spacer” (bez przegrywania) dla tych, którzy chcą się tylko uczyć; domyślnie zagrożenia włączone.
+- WASD + swobodna mysz (chwytanie kursora) na komputerze: potwierdzone użytkownikowi 23.12, 17:10; prośba do SCALENIE w USTALENIA.md.

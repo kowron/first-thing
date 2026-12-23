@@ -45,7 +45,7 @@ class Atlas {
     this.tlo = new Tlo(); this.C = new Cialo(this.socz, o.motyw || 'noc'); this.G = new Glebia(); this.napisy = new Podpisy(el, this); this.dym = document.createElement('div'); this.dym.className = 'a3d-dym'; el.append(this.dym);
     this.C.uklad(this.ukl, this.A.poId.has('pien-plucny'), this.A.poId.has('z-glowna-gorna')); this.rozw = false; this.pl = o.plec || 'm'; this.C.plec = this.pl; this.diskS = 0; this.brud = true; this.klatek = 0; this.jakosc = 0; this.czasy = []; this.fr = new T.Frustum(); this.mx = new T.Matrix4(); this.oN = null; this.ost3 = [0, 0, 0];
     this.ustMotyw(o.motyw || 'noc'); this.rozmiar(); this.progi(true);
-    R.domElement.addEventListener('webglcontextlost', this.fUtr = e => { e.preventDefault(); this.utr = true; clearTimeout(this.tUtr); this.tUtr = setTimeout(() => this.utr && this.blad(Object.assign(new Error('Karta graficzna przerwała rysowanie modelu 3D.'), { kod: 'utrata' })), 2500); });
+    R.domElement.addEventListener('webglcontextlost', this.fUtr = e => { e.preventDefault(); this.utr = true; clearTimeout(this.tUtr); this.tUtr = setTimeout(() => this.utr && !this.graSp /* [gra] */ && this.blad(Object.assign(new Error('Karta graficzna przerwała rysowanie modelu 3D.'), { kod: 'utrata' })), 2500); });
     R.domElement.addEventListener('webglcontextrestored', this.fWr = () => { this.utr = false; clearTimeout(this.tUtr); this.rozmiar(); this.rury.wyslij(); this.zadanie(); });
     if (typeof ResizeObserver === 'function') { this.ob = new ResizeObserver(() => this.rozmiar()); this.ob.observe(el); } this.fWid = () => { if (!document.hidden) this.zadanie(); }; document.addEventListener('visibilitychange', this.fWid);
     if (o.stan) this.ustaw(o.stan); else if (o.wejscie !== false && !this.bez) { this.wejscie = { t: 0 }; this.K.az = -34; this.K.lnS -= .10; this.K.licz(); }
@@ -90,7 +90,7 @@ class Atlas {
   async skompiluj(p) { const { R, C, K } = this; try { if (R.compileAsync) await Promise.race([Promise.all([R.compileAsync(C.pelne, K.kam), R.compileAsync(C.szklo, K.kam), R.compileAsync(C.skora, K.kam)]), new Promise(r => setTimeout(r, 4000))]); } catch { /* skompilują się przy pierwszym rysowaniu */ } p.gotowe = true; C.zmiana = true; this.brud = true; }
   // ——— rozmiar, jakość ———
   rozmiar() {
-    if (this.koniec) return; const W = this.el.clientWidth || 1, H = this.el.clientHeight || 1, d = Math.min(window.devicePixelRatio || 1, 2); if (W === this.K.W && H === this.K.H && d === this.dprM) return; this.dprM = d; this.K.rozmiar(W, H); this.R.setPixelRatio(d); this.R.setSize(W, H, false); this.dpr = d; this.socz.rozmiar(W, H, d); this.G.rozmiar(W, H); this.napisy.rozmiar(W, H, d); this.napisy.trzeba = true; this.brud = true; this.gotGl = false; this.odnowR(); this.zadanie();
+    if (this.koniec || this.graSp /* [gra] */) return; const W = this.el.clientWidth || 1, H = this.el.clientHeight || 1, d = Math.min(window.devicePixelRatio || 1, 2); if (W === this.K.W && H === this.K.H && d === this.dprM) return; this.dprM = d; this.K.rozmiar(W, H); this.R.setPixelRatio(d); this.R.setSize(W, H, false); this.dpr = d; this.socz.rozmiar(W, H, d); this.G.rozmiar(W, H); this.napisy.rozmiar(W, H, d); this.napisy.trzeba = true; this.brud = true; this.gotGl = false; this.odnowR(); this.zadanie();
   }
   ustDpr(d) { if (Math.abs(d - this.dpr) < .01) return; this.dpr = d; this.R.setPixelRatio(d); this.socz.u.uSoczE.value.set(Math.floor(this.K.W * d), Math.floor(this.K.H * d)); this.brud = true; }
   ustMotyw(m) {
