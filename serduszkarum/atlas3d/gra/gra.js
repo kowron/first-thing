@@ -144,7 +144,7 @@ export const Gra = { startObiekt: true, /** o ile stopni (CSS rotate) gra obraca
   // [wyzwania] przegrywanie, punkty zapisu, zagrożenia: gra/wyzwania.js owija poniższe funkcje, silnik zostaje bez zmian
   const WZ = wyzwania({ TEM, S, g, c, zb, P, kam, sc, ob, ren, poz, qR, o, jak, start: 0, pytaj: true, kw: v => v == null ? kw : (kw = v), postaw, swiatP, klatkaRury, znaki, ustawNastroj, mikro: () => { J.dolacz() }, doMikro: (id, s, x, k) => doMikro(id, s, x, k), nowyWidok: () => { pierwszy = true }, zKarta: () => { kart = null } }); // [wyzwania]
   { const a = krok, b = ruch, d = krokPrzej, e = rysunek, f = wejdz; krok = dt => WZ.krok(dt, a); ruch = dt => WZ.ruch(dt, b); krokPrzej = dt => WZ.przejscie(dt, d); rysunek = dt => WZ.rysunek(dt, e); wejdz = w => WZ.wejdz(w, f) } // [wyzwania]
-  const POD = podpisy({ S, g, c, P, kam, poz, kw: () => kw }); { const e = rysunek; rysunek = dt => { e(dt); POD.klatka(dt) } } // [podpisy]
+  const POD = podpisy({ S, g, c, P, kam, poz, kw: () => kw, FZ }); { const e = rysunek; rysunek = dt => { e(dt); POD.klatka(dt) } } // [podpisy]
   // — pętla
   let ost = 0, rama = 0, praca = 0; function wymiar() { const w = P.G.clientWidth, h = P.G.clientHeight; if (!w || !h) return; ren.setPixelRatio(jk.dpr); ren.setSize(w, h, false); kam.aspect = w / h; kam.updateProjectionMatrix(); kur.material.uniforms.uPx.value = h * jk.dpr; P.roz() } const ob_ = new ResizeObserver(wymiar); const jk = straznik({ P, S, mask, kur, wymiar, staly: o.staly || o.reczny }); ob_.observe(P.G); wymiar();
   /** prace w tle, najwyżej kilka ms na klatkę: reszta trasy, materiały na zapas, mikroświat przed maskotką */

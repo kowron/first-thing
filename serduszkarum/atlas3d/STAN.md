@@ -105,3 +105,6 @@
 - 22:54: próba 7 (k5, sha1 f212414c) na prywatnej stronie: gardło, podpisy, fizyka F2.
 - 22:56: k5 sprawdzone (podpisy widać, gardło lepsze; mm 112 do poprawy). Czekam na uwagi użytkownika.
 - 23:00: PODPISY skończone (185 struktur, 3084 miejsca); resztki w dzienniku GRA-PO-TABLECIE.md. Szczelina przy języku = pod migdałkiem podniebiennym.
+- 23:08: FIZYKA skończona (F2 da8ed304 w gra/); czekam na k6 od PO-TABLECIE i na uwagi użytkownika.
+- 23:12: PO-TABLECIE skończone; etap1.out.js (sha1 f824aeb2) sprawdzone i gotowe w S/proba_gry, NIE wrzucone (użytkownik testuje k5). Nikt teraz nie pracuje.
+- **23:18: START NOCY: wf_noc.js** (≤10 punktów naraz: Opus 2, Sonnet 1): PRZEJŚCIA → WYGLĄD (gra/), NAUKA (gra_n), PROJEKT-ŚWIATA → BUDOWA-1..3 (nowe pliki), KARTY3 → KONTROLA3 → FLAGI3 (5 części), FISZKI, potem WPIĘCIE-NAUKI, na końcu MERYTORYKA-15/16 + FLAGI-KONIEC. Uwagi użytkownika: GRA.md 15–18.
