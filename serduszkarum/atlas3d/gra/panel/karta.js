@@ -21,7 +21,7 @@ export function kolejkaKart(el, { zamrozone, szeroki, naRozwin, wiecej }) {
   let k = null, stan = 'brak', wiek = 0, czeka = null, trzyma = false, najechana = false;
   const czas = x => Math.min(20, Math.max(10, 6 + String(x.kr || '').split(/\s+/).length * .42)) * (szeroki() ? 1.4 : 1);
   function pelna() { stan = 'pelna'; wiek = 0; el.className = 'gra-karta w ' + k.zr; el.innerHTML = kartaHTML(k) }
-  function pokaz(x) { k = x; czeka = null; el.className = 'gra-karta ' + k.zr; el.innerHTML = kartaHTML(k); void el.offsetWidth; pelna() }
+  function pokaz(x) { k = x; czeka = null; najechana = false; el.className = 'gra-karta ' + k.zr; el.innerHTML = kartaHTML(k); void el.offsetWidth; pelna() }
   function zwin() { if (stan != 'pelna') return; const fok = el.contains(document.activeElement); stan = 'pasek'; wiek = 0; el.className = 'gra-karta w zw ' + k.zr; el.innerHTML = chip(k); if (fok) el.firstChild.focus({ preventScroll: true }) }
   function schowaj() { stan = 'brak'; k = null; czeka = null; el.classList.remove('w') }
   el.addEventListener('click', ev => { const a = ev.target.closest('[data-a]')?.dataset.a; if (a == 'rozwin') { pelna(); naRozwin(); (el.querySelector('.gra-wi') || el.querySelector('.gra-zam'))?.focus({ preventScroll: true }) } else if (a == 'wiecej') wiecej(k); else if (a == 'schowaj') schowaj() });

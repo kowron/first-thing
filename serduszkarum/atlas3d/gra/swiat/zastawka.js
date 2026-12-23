@@ -3,7 +3,7 @@ import * as THREE from 'three'; import { szum, cl, gl, lerp, TAU } from '../siln
 const { exp, abs, pow, sin, max, sqrt } = Math, WA = barwa('#ffb3a0'), BR = barwa('#e0606c');
 export const SZCZ = { rs: 1.9, rt: 4.8, rs0: .42, rt0: 3.4 }; // [mm] połowy szczeliny: wzdłuż i w poprzek osi jelita grubego
 /** wargi jako wypukłość ściany jelita grubego wokół ujścia (w.zastawka = {s, th}) */
-export function wargi(s, th, w, h) { const z = w.zastawka; if (!z) return h; const x = s - z.s, y = kr(th, z.th) * w.r, ax = abs(x), ay = abs(y); if (ax > 16 || ay > 30) return h; const wol = gl(6, 13, sqrt((x / 1) ** 2 + (y / 1.25) ** 2)); const dl = gl(11.5, 5.0, ay), łuk = max(0, 1 - (y / 12) ** 2), os = 1.1 + 2.0 * sqrt(łuk); let v = 7.4 * dl * exp(-pow(abs(ax - os) / 2.45, 2.2)) * (1 + .05 * sin(y * 2.3)); // wargi
+export function wargi(s, th, w, h) { const z = w.zastawka; if (!z) return h; const x = s - z.s, y = kr(th, z.th) * w.r, ax = abs(x), ay = abs(y); if (ax > 16 || ay > 30) return h; const wol = gl(6, 13, sqrt((x / 1) ** 2 + (y / 1.25) ** 2)); const dl = gl(11.5, 5.0, ay), łuk = max(0, 1 - (y / 12) ** 2), os = 1.1 + 2.0 * sqrt(łuk); let v = 7.4 * dl * exp(-pow(abs(ax - os) / 2.45, 2.2)) * (1 + .02 * sin(y * 1.7)); // wargi
   v = max(v, 2.6 * gl(24, 7, ay) * exp(-((x / 1.6) ** 2)) * gl(5, 8, ay)); // wędzidełka biegną dalej po obwodzie
   return h * wol + v }
 export function barwaWarg(s, th, k, m, w) { const z = w.zastawka; if (!z) return; const x = abs(s - z.s), y = abs(kr(th, z.th) * w.r); if (x > 14 || y > 26) return; const t = gl(6, 3.6, x) * gl(12, 8, y); mieszaj(k, k, WA, t * .75); mieszaj(k, k, BR, gl(2.2, 1.0, x) * gl(8, 5.5, y) * .7); m[3] *= 1 - t }

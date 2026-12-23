@@ -1,6 +1,6 @@
 // Wnętrze dołeczka i gruczołu żołądkowego właściwego (1 jednostka = wysokość maskotki ≈ 8 µm, tyle co krwinka czerwona).
 // Tunel zamknięty dookoła, zbudowany z komórek: śluzowe powierzchniowe → macierzyste (cieśń) → śluzowe szyjki i okładzinowe → główne, okładzinowe i dokrewne (dno).
-import * as THREE from 'three'; import { Rura, szum, cl, gl, lerp, TAU, ziarno } from '../silnik/rura.js'; import { komorka, kafle, GLSL_KRATA } from '../silnik/kafle.js'; import { W, barwa, materialSciany } from '../silnik/tkanka.js';
+import * as THREE from 'three'; import { Rura, szum, cl, gl, lerp, TAU, ziarno } from '../silnik/rura.js'; import { komorka, kafle, GLSL_KRATA } from '../silnik/kafle.js'; import { W, barwa, materialSciany } from '../silnik/tkanka.js'; import { siatkiRury, pozniej } from '../silnik/pozniej.js'; import ROZ from '../tresc/rozmieszczenie.json';
 const { cos, sin, hypot, min, max, exp, abs, floor, PI } = Math; export const KAFEL = 18; // jednostek na kafel z komórkami 10×10
 export const GLSL_KOM = GLSL_KRATA + `uniform sampler2D tKom; uniform vec3 uBrz;
 struct Kom{ vec3 k,j,z; float gj,rj,pl,zi,sw; };
@@ -28,7 +28,12 @@ export function materialKomorek(o = {}) {
 }
 /** korzen: {poz (mm świata, liczby podwójne), kw} – ustawia silnik; tu tylko układ miejscowy: +Y = do światła żołądka, −Y = w głąb błony śluzowej, +Z = „góra” po wejściu */
 export default {
-  id: 'gruczol', n: 'Gruczoł żołądkowy właściwy', jedn: .008, // mm na jednostkę
+  id: 'gruczol', n: 'Gruczoł żołądkowy właściwy', jedn: .008, lataR: 54, podpis: 'maskotka ma teraz wielkość krwinki', powrot: 'Wypłyń na powierzchnię', wroc: 'Wróć do gruczołu', koniec: -9, // jedn = mm na jednostkę
+  zbuduj(jak, w) {
+    const g = new THREE.Group(), ru = this.buduj(), mat = materialKomorek({ obwod: ru.obwod }), kl = w.kolor || [1, .5, .44], br = new THREE.Vector3(lerp(kl[0], 1, .45), lerp(kl[1], .52, .45), lerp(kl[2], .46, .45)), wM = w.mat?.uniforms; siatkiRury(ru, mat, 5, .25, 96, this.barwa, jak).forEach(m => g.add(m));
+    const la = new THREE.Mesh(new THREE.BufferGeometry(), materialKomorek({ lata: true, brzeg: br })); la.frustumCulled = false; g.add(la); pozniej(() => { la.geometry.dispose(); la.geometry = this.lata(jak); la.frustumCulled = true }); if (wM?.uBrz) wM.uBrz.value.copy(br);
+    const r = ROZ.filter(x => x.swiat == 'gruczol'); return { ru, g, mat, karty: r.length ? r : this.karty, wejscia: this.wejscia.map(x => ({ ...x })), kraina: () => ({ n: this.n, k: this }), rysuj(G, S) { la.visible = G.sw.glowny || !!S.przej || G.s < 24 } };
+  },
   nastroj: { uMgla: '#e98fa0', uGlow: '#ffd2c4', uGest: .046, uNieboG: '#ffd6da', uNieboD: '#7c2b58', uKolKlucz: '#ffeee4', uKolLat: '#ffdcb8', uWodaK: '#cfc45c' },
   buduj(gestosc = 1) {
     const os = []; for (let i = 0; i <= 24; i++) { const t = i / 24 * 62; os.push([1.9 * sin(t / 13) * gl(6, 24, t) + 3.2 * gl(44, 62, t) * sin((t - 44) / 13), -t - 2.55, 2.2 * sin(t / 17 + .6) * gl(8, 26, t)]) }

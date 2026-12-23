@@ -1,0 +1,3 @@
+# GRA-SCALENIE – dziennik (diamentowy generał)
+- start 15:51 UTC. STOP_NOWYCH nie istnieje. Przeczytane: GRA.md, BRIEF, PROJEKT, USTALENIA dz. GRA, dzienniki, cały silnik, krainy żołądka, gora/sala/wpust, ciag/jelita, wyzwania.
+- Plan: podstawą silnika jest `podglad/jelita_gra.js` (najogólniejszy: kilka dużych światów, przejścia „p”, jazda, bramy) + brakujące haki ust + linie [wyzwania] + prośby panelu. Nowy `swiat/calosc.js` składa cztery duże światy: gora (usta→wpust), cienkie (żołądek+dwunastnica+czcze+kręte w JEDNEJ rurze), grube, wyrostek; wspólny rejestr mikroświatów; gruczoł i ściana żołądka owinięte w ten sam wzór mikroświata.

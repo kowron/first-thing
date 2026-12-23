@@ -134,7 +134,8 @@ export function panel(el, o) {
   };
   trzymany(sk, v => { we.skok = v; if (v) we.skokN = true }); trzymany(nu, v => we.nur = v); ak.addEventListener('click', () => { we.akcja = true });
 
-  const roz = () => { G.classList.toggle('gra-szer', G.clientWidth > 700); G.classList.toggle('gra-niski', G.clientHeight < 500); if (okna.ile()) na.odrysuj?.() };
+  // gra-niski = poziomy telefon (szerokość warunkiem, żeby pionowy z otwartą klawiaturą ekranową nie zmieniał układu)
+  const roz = () => { G.classList.toggle('gra-szer', G.clientWidth > 700); G.classList.toggle('gra-niski', G.clientHeight < 500 && G.clientWidth > 600); if (okna.ile()) na.odrysuj?.() };
   roz();
 
   return {

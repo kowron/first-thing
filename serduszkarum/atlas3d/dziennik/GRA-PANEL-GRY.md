@@ -8,3 +8,5 @@
 - 15:40 doszło zlecenie od WYZWAŃ: przełącznik „Spokojny spacer” (brzuszek:gra:spokojny) + przypis we wstępie. Sprawdzone razem z wyzwania.js.
 - Poprawione po zrzutach i testach: karta „Więcej” na tablecie przesuwana regułą pozycji karty w świecie; .gra dało się przewinąć programowo (overflow:clip); karta na poziomym telefonie ucięta; obwódka fokusu na płótnie; ramka karty obcinana na komputerze; po kliknięciu myszą spacja otwierała okno zamiast skakać.
 - Prośby do silnika: USTALENIA.md, „GRA – [PANEL-GRY → SCALENIE …]”.
+- 15:55 KONIEC. Testy panel_test.js (390×780, 820×1180, 1280×800, 780×390): wszystkie sekcje zaliczone po poprawkach; przewijanie palcem w oknach sprawdzone. Kopie usta/jelita i gra.js z wyzwaniami budują się z nowym panelem. NIE sprawdzone: prawdziwy telefon, czytnik ekranu, Safari.
+- Zostaje dla SCALENIA: uchwyty w gra.js (USTALENIA), kopiowanie preparaty/*.webp na stronę, karty rozdziału 16 (importy w panel/dane.js).

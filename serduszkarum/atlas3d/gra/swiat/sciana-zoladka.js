@@ -1,10 +1,14 @@
 // W głąb ściany żołądka: blaszka właściwa → blaszka mięśniowa błony śluzowej → tkanka podśluzowa. Trzy zamknięte wnętrza jedno za drugim, bez cięcia.
-import * as THREE from 'three'; import { Rura, szum, cl, gl, lerp, TAU, ziarno } from '../silnik/rura.js'; import { komorka, kafle, GLSL_KRATA } from '../silnik/kafle.js'; import { W, barwa, materialSciany, GLSL_SW } from '../silnik/tkanka.js';
+import * as THREE from 'three'; import { Rura, szum, cl, gl, lerp, TAU, ziarno } from '../silnik/rura.js'; import { komorka, kafle, GLSL_KRATA } from '../silnik/kafle.js'; import { W, barwa, materialSciany, GLSL_SW } from '../silnik/tkanka.js'; import { siatkiRury, pozniej } from '../silnik/pozniej.js'; import ROZ from '../tresc/rozmieszczenie.json';
 const { cos, sin, hypot, min, max, exp, abs, PI } = Math, OB = 24, C = { wl: barwa('#f6b9a8'), mi: barwa('#d8554f'), po: barwa('#f6c4a4'), cien: barwa('#7a2b45') };
 export const STREFY = [15, 31]; // granice: blaszka właściwa | mięśniowa | tkanka podśluzowa
 const zMi = s => gl(12.5, 16.5, s) * gl(33, 28.5, s), zPo = s => gl(28.5, 34, s);
 export default {
-  id: 'sciana', n: 'Ściana żołądka', 
+  id: 'sciana', n: 'Ściana żołądka', jedn: .008, podpis: 'maskotka ma teraz wielkość krwinki',
+  zbuduj(jak, w, rodzic) {
+    const g = new THREE.Group(), ru = this.buduj(rodzic.ru, w), mat = this.material({}); siatkiRury(ru, mat, 6, .36, 96, this.barwa, jak).forEach(m => g.add(m)); pozniej(() => g.add(this.obiekty(ru, jak)));
+    const r = ROZ.filter(x => x.swiat == 'sciana'); return { ru, g, mat, karty: r.length ? r : this.karty, wejscia: [], kraina: s => ({ n: s < 15 ? 'Blaszka właściwa żołądka' : s < 31 ? 'Blaszka mięśniowa błony śluzowej żołądka' : 'Tkanka podśluzowa żołądka', k: this }) };
+  },
   nastroje: [[0, { uMgla: '#eb9c98', uGlow: '#ffd8c0', uGest: .055, uNieboG: '#ffdccf', uNieboD: '#8a2f4c', uKolKlucz: '#fff0e2', uKolLat: '#ffdcb0' }], [22, { uMgla: '#cf5f58', uGlow: '#ffb48e', uGest: .060, uNieboG: '#ffc3b0', uNieboD: '#701f35', uKolKlucz: '#ffe9d6', uKolLat: '#ffcfa0' }], [40, { uMgla: '#f0c39c', uGlow: '#fff0cc', uGest: .030, uNieboG: '#ffeacc', uNieboD: '#9a4a50', uKolKlucz: '#fff6e4', uKolLat: '#ffe2b4' }]],
   buduj(gr, w) { // gr – rura gruczołu, w – wejście (s, th)
     const R = gr.R0(w.s, w.th), a = gr.punkt(w.s, w.th, R - .5), kier = gr.punkt(w.s, w.th, R + 1).sub(gr.punkt(w.s, w.th, R)), T = gr.v3(gr.T, w.s), q = kier.clone(), os = [a.toArray()], p = a.clone(); for (let i = 1; i <= 20; i++) { const t = i / 20; q.copy(kier).addScaledVector(T, .55 * sin(t * 2.6)).add(new THREE.Vector3(0, -.25 * sin(t * 5), .35 * sin(t * 4))).normalize(); p.addScaledVector(q, 4.4); os.push(p.toArray()) }
