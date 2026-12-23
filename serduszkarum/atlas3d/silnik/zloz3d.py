@@ -5,7 +5,8 @@
 Dane tętnic: T3/tetnice/*.json → lib/tetnice.py sklej → dane3d.json (gdy nie ma jeszcze regionów – dane próbne panelu).
 Układy: dane3d_zyly.json i dane3d_odd.json w T3 (ten sam zapis co dane3d.json) włączają żyły i układ oddechowy na człowieku; bez nich przyciski otwierają atlas 2D.
 Żyły: T3/zyly/*.json → lib/zyly.py sklej → dane3d_zyly.json → widoki.py. Gdy żyły są w 3D i mają plansze, na stronie zostają pliki 2D tylko układu oddechowego (limit 512 plików); wyjściem awaryjnym bez WebGL są wtedy Plansze.
-Opcje: --bez-sklejania (weź gotowe T3/dane3d.json)   --strona (próbna cała strona w T3/proba_site; repozytorium nietknięte)   --probne (dane próbne zamiast prawdziwych)   --atrapa (atrapa zamiast silnika: szybkie testy osadzenia)   --czytelnie (app3d bez zmniejszania)   --bez-zyl   --niepelne (żyły także wtedy, gdy brakuje regionów)."""
+Układ oddechowy: T3/odd/*.json + cialo/wyjscie/odd-*.json → lib/odd.py sklej → dane3d_odd.json; jego tablice 2D (przycisk „Rycina”) zostają na stronie, dopóki nie ma plansz oddechowych.
+Opcje: --bez-odd (układ oddechowy zostaje w atlasie 2D)   --bez-sklejania (weź gotowe T3/dane3d.json)   --strona (próbna cała strona w T3/proba_site; repozytorium nietknięte)   --probne (dane próbne zamiast prawdziwych)   --atrapa (atrapa zamiast silnika: szybkie testy osadzenia)   --czytelnie (app3d bez zmniejszania)   --bez-zyl   --niepelne (żyły także wtedy, gdy brakuje regionów)."""
 import json, os, re, shutil, subprocess, sys
 sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from pakuj_dane import pakuj
 TU = os.path.dirname(os.path.abspath(__file__)); T3 = os.path.dirname(TU); A = os.path.join(os.path.dirname(T3), 'atlas56'); R = os.environ.get('SERDUSZKARUM', '/home/user/first-thing/serduszkarum'); W = T3+'/wyjscie'; D3 = W+'/atlas3d'
@@ -46,9 +47,18 @@ def uklady(rap):
                 sr = dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1'); r = subprocess.run([sys.executable, T3+'/lib/zyly.py', 'sklej'], capture_output=True, text=True, env=sr)
                 if r.returncode: raise SystemExit('BŁĄD sklejania żył: '+r.stderr[-900:])
                 uw = [l for l in r.stdout.splitlines() if l.startswith('UWAGA')]; w = subprocess.run([sys.executable, TU+'/widoki.py', T3+'/'+f], capture_output=True, text=True, env=sr); rap.append('żyły z regionów: %s; uwag: %d%s%s' % (', '.join(x[:-5] for x in reg), len(uw), ' (np. '+uw[0][6:]+')' if uw else '', '' if not w.returncode else '; UWAGA – widoki.py: '+w.stderr[-200:]))
-        if not os.path.exists(zrodlo) or (u == 'z' and '--bez-zyl' in sys.argv): continue
-        d = json.loads(czyt(zrodlo)); jest = {e['i'] for e in d['e']}; brak = [i for i in id_drzewa({'z': 'mapa_zyl', 'o': 'mapa_odd'}[u]) if i not in jest]; rap.append('%s: %d egzemplarzy, %d id; bez rysunku 3D: %d%s' % (f, len(d['e']), len(jest), len(brak), ' ('+', '.join(brak[:14])+('…' if len(brak) > 14 else '')+')' if brak else ''));
+        if u == 'o' and '--bez-sklejania' not in sys.argv and '--bez-odd' not in sys.argv:                       # układ oddechowy: odd/<region>.json → lib/odd.py sklej
+            reg = [x for x in sorted(os.listdir(T3+'/odd')) if x.endswith('.json') and not x.startswith('_')] if os.path.isdir(T3+'/odd') else []
+            if reg:
+                r = subprocess.run([sys.executable, T3+'/lib/odd.py', 'sklej'], capture_output=True, text=True, env=dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1'))
+                if r.returncode: raise SystemExit('BŁĄD sklejania układu oddechowego: '+r.stderr[-900:])
+                uw = [l for l in r.stdout.splitlines() if l.startswith('UWAGA')]; rap.append('oddechowy z regionów: %s; uwag: %d%s' % (', '.join(x[:-5] for x in reg), len(uw), ' (np. '+uw[0][6:]+')' if uw else ''))
+        if not os.path.exists(zrodlo) or (u == 'z' and '--bez-zyl' in sys.argv) or (u == 'o' and '--bez-odd' in sys.argv): continue
+        d = json.loads(czyt(zrodlo)); jest = {e['i'] for e in d['e']+d.get('b', [])+d.get('pk', [])}; brak = [i for i in id_drzewa({'z': 'mapa_zyl', 'o': 'mapa_odd'}[u]) if i not in jest]; rap.append('%s: %d egzemplarzy, %d id; bez rysunku 3D: %d%s' % (f, len(d['e']), len(jest), len(brak), ' ('+', '.join(brak[:14])+('…' if len(brak) > 14 else '')+')' if brak else ''));
         if u == 'z' and len(brak) > 30 and '--niepelne' not in sys.argv: rap.append('UWAGA: żyły niepełne – pomijam ten układ (włącza go --niepelne)'); continue
+        if u == 'o':
+            zlep = [p for p in d.get('paczki', []) if not os.path.exists(T3+'/cialo/wyjscie/'+p+'.json')]
+            if zlep: rap.append('UWAGA: brak paczek siatek układu oddechowego '+', '.join(zlep)+' – pomijam ten układ'); continue
         zapisz(D3+'/'+f, json.dumps(pak(d), ensure_ascii=False, separators=(',', ':'))); L.append(u); rap.append('%s: %d KB' % (f, kb(D3+'/'+f)))
     return L
 def plansze(rap, U3):
@@ -70,10 +80,10 @@ def mniej(t, jak):      # bez spacji i komentarzy (esbuild z T3/node_modules); g
     r = subprocess.run([es, '--minify', '--charset=utf8', '--loader='+jak, '--log-level=error']+(['--target=es2020'] if jak == 'js' else ['--target=chrome100,safari15.4']), input=t, capture_output=True, text=True)
     if r.returncode: raise SystemExit('BŁĄD esbuild: '+r.stderr[-600:])
     return r.stdout
-def cialo(rap):
+def cialo(rap, U3=()):
     z, d = T3+'/cialo/wyjscie', D3+'/cialo'; shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     if not os.path.exists(z+'/spis.json'): rap.append('UWAGA: brak ciała (cialo/wyjscie/spis.json)'); return
-    sp = json.loads(czyt(z+'/spis.json')); zr = sp.get('paczki', sp); L = zr if isinstance(zr, list) else [dict(q, n=n) if isinstance(q, dict) else q for n, q in zr.items()]; pl = [p if isinstance(p, str) else p.get('plik') or (p.get('n') or p.get('id'))+'.json' for p in L]; pl = [p if p.endswith('.json') else p+'.json' for p in pl]
+    sp = json.loads(czyt(z+'/spis.json')); zr = sp.get('paczki', sp); L = zr if isinstance(zr, list) else [dict(q, n=n) if isinstance(q, dict) else q for n, q in zr.items()]; pl = [p if isinstance(p, str) else p.get('plik') or (p.get('n') or p.get('id'))+'.json' for p in L]; pl = [p if p.endswith('.json') else p+'.json' for p in pl]; pl = [p for p in pl if not p.startswith('odd-')]+([p+'.json' for p in json.loads(czyt(T3+'/dane3d_odd.json')).get('paczki', [])] if 'o' in U3 else [])      # paczki układu oddechowego silnik doczytuje sam, po włączeniu układu
     for f in ['spis.json']+pl:
         if os.path.exists(z+'/'+f): shutil.copyfile(z+'/'+f, d+'/'+f)
         else: rap.append('UWAGA: brak paczki ciała '+f)
@@ -120,6 +130,6 @@ def strona(rap, U2):
     if r.returncode: raise SystemExit('build_site.py: '+(r.stderr or r.stdout)[-900:])
     shutil.rmtree(P+'/atlas', ignore_errors=True); shutil.copytree(A+'/silnik/wyjscie/atlas', P+'/atlas'); [os.remove(P+'/atlas/'+f) for f in zbedne2d(P+'/atlas', U2)]; shutil.copytree(D3, P+'/atlas/3d'); shutil.rmtree(N); rap.append('próbna strona: %s/index.html (%.2f MB), plików atlasu: %d' % (P, kb(P+'/index.html')/1024, sum(len(X) for _, _, X in os.walk(P+'/atlas'))))
 if __name__ == '__main__':
-    rap = []; os.makedirs(D3, exist_ok=True); dane(rap); U3 = uklady(rap); cialo(rap); pl = plansze(rap, U3); U2 = ['o'] if pl and 'z' in json.loads(pl) else ['t', 'z', 'o']; kod(rap, U3, pl, U2); zapisz(W+'/uklady2d.json', json.dumps(U2))
+    rap = []; os.makedirs(D3, exist_ok=True); dane(rap); U3 = uklady(rap); cialo(rap, U3); pl = plansze(rap, U3); U2 = ['o'] if pl and 'z' in json.loads(pl) else ['t', 'z', 'o']; kod(rap, U3, pl, U2); zapisz(W+'/uklady2d.json', json.dumps(U2))
     if '--strona' in sys.argv: strona(rap, U2)
     print('\n'.join(rap))

@@ -669,6 +669,14 @@
             "s": "16–17, 24"
            },
            {
+            "id": "o-przewod-nosowo-lzowy",
+            "n": "przewód nosowo-łzowy",
+            "la": "ductus nasolacrimalis",
+            "i": "Prowadzi do przewodu nosowego dolnego; jego koniec dolny skośnie przebija błonę śluzową, dlatego ujście przykrywa od strony przyśrodkowej fałd łzowy.",
+            "typ": "przewod",
+            "s": "16, 24"
+           },
+           {
             "id": "o-fald-lzowy",
             "n": "fałd łzowy",
             "la": "plica lacrimalis",
@@ -1140,7 +1148,7 @@
        {
         "id": "o-szkielet-krtani",
         "n": "szkielet krtani",
-        "i": "3 chrząstki nieparzyste (tarczowata, pierścieniowata, nagłośniowa) i 3 parzyste (nalewkowate, rożkowate, klinowate) oraz drobne trzeszczkowate. Tarczowata, pierścieniowata i nalewkowate są w ścisłym związku z aparatem głosowym; nagłośniowa, rożkowate i klinowate – podpora fałdów i wyniosłości u wejścia do krtani. Szkliste (tarczowata, pierścieniowata, większość nalewkowatych) kostnieją: u mężczyzn od ok. 20 r.ż., u kobiet później (ok. 22 r.ż.) i mniej kompletnie; najwcześniej tarczowata; sprężyste nie kostnieją. Niestałe (nie rysowane): chrząstki klinowate (guzek klinowaty może występować i bez nich) oraz chrząstki trzeszczkowate (z wyjątkiem prawie stałych chrząstek ziarnowatych).",
+        "i": "3 chrząstki nieparzyste (tarczowata, pierścieniowata, nagłośniowa) i 3 parzyste (nalewkowate, rożkowate, klinowate) oraz drobne trzeszczkowate. Tarczowata, pierścieniowata i nalewkowate są w ścisłym związku z aparatem głosowym; nagłośniowa, rożkowate i klinowate – podpora fałdów i wyniosłości u wejścia do krtani. Szkliste (tarczowata, pierścieniowata, większość nalewkowatych) kostnieją: u mężczyzn od ok. 20 r.ż., u kobiet później (ok. 22 r.ż.) i mniej kompletnie; najwcześniej tarczowata; sprężyste nie kostnieją. Niestałe: chrząstki klinowate oraz (nie rysowane) chrząstki trzeszczkowate (z wyjątkiem prawie stałych chrząstek ziarnowatych).",
         "typ": "grupa-chrzastek",
         "r": "krtan",
         "c": [
@@ -1423,6 +1431,14 @@
           "i": "Dwie małe stożkowate grudki żółtawej chrząstki sprężystej na szczycie chrząstek nalewkowatych; wywołują guzek rożkowaty.",
           "typ": "chrzastka",
           "s": "35–37, 66"
+         },
+         {
+          "id": "o-chrzastka-klinowata",
+          "n": "chrząstki klinowate",
+          "la": "cartilagines cuneiformes",
+          "i": "Dwie małe, niestałe, wydłużone grudki chrząstki sprężystej do przodu od chrząstek rożkowatych; leżące na nich skupienie gruczołów wypukla fałd nalewkowo-nagłośniowy jako guzek klinowaty (guzek może być i bez chrząstki). Mogą się zlewać z rożkowatymi.",
+          "typ": "chrzastka",
+          "s": "36"
          },
          {
           "id": "o-chrzastka-naglosniowa",
@@ -3221,7 +3237,17 @@
        "z-glowna-gorna",
        "aorta-piersiowa"
       ],
-      "s": "88, 95–96"
+      "s": "88, 95–96",
+      "c": [
+       {
+        "id": "o-splot-plucny",
+        "n": "splot płucny",
+        "la": "plexus pulmonalis",
+        "i": "Przedni i tylny, na przedniej i tylnej ścianie oskrzela; z gałęzi oskrzelowych nerwu błędnego i włókien współczulnych. Tylny jest silniejszy; sploty obu stron łączą się na rozdwojeniu tchawicy, a gałęzie wnikają wzdłuż oskrzeli aż do oskrzelików.",
+        "typ": "naczynia",
+        "s": "127"
+       }
+      ]
      },
      {
       "id": "o-szczelina-skosna",

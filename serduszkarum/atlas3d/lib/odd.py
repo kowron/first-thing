@@ -138,7 +138,7 @@ def sklej(regiony=None, kat=None, wyjscie=None, paczki=None, druk=True):
         if len(uw) > 60: print('UWAGA … i jeszcze', len(uw)-60)
     return W, uw
 # ——— wymienianka: karta → id w drzewie (gdy nazwa się różni)
-WYM = {'małżowina nosowa górna': 'o-malzowina-gorna', 'chrząstka nalewkowata': 'o-chrzastki-nalewkowate', 'chrząstka rożkowata': 'o-chrzastki-rozkowate', 'chrząstka klinowata': 'o-chrzastki-klinowate'}
+WYM = {'małżowina nosowa górna': 'o-malzowina-gorna', 'chrząstka nalewkowata': 'o-chrzastki-nalewkowate', 'chrząstka rożkowata': 'o-chrzastki-rozkowate', 'chrząstka klinowata': 'o-chrzastka-klinowata', 'przewód nosowo-łzowy': 'o-przewod-nosowo-lzowy', 'splot płucny': 'o-splot-plucny', 'oskrzele główne': 'o-oskrzela-glowne', 'gałęzie i żyły oskrzelowe': 'o-gg-oskrzelowe', 'tętnica płucna': 'o-t-plucna-prawa', 'zachyłek żebrowo-śródpiersiowy': 'o-zachylek-zebrowo-srodpiersiowy-przedni'}
 def _nm(s): s = re.sub(r'\([^)]*\)', '', s.lower()); s = re.sub(r'\bmięsień\b', 'm.', s).replace('mięśnie', 'mm.').replace('tętnice', 'tt.').replace('tętnica', 't.').replace('żyły', 'żż.').replace('żyła', 'ż.').replace('gałęzie', 'gg.').replace('gałąź', 'g.'); return ' '.join(re.sub(r'[^a-ząćęłńóśźż ]', ' ', s).split())
 def wymienianka():
     """[(karta, pozycja, id | None)] z § oddech; segmenty rozpoznawane po numerze i stronie, naczynia tylko te, które są w drzewie oddechowym"""
@@ -156,7 +156,7 @@ def wymienianka():
         if l[0] == '>': kar = l[2:].split('|')[0].strip(); tyt = l[2:].split('|')[1].strip(); nr = 0; continue
         p = [x.strip() for x in l.split('|')]; nr += 1
         if kar in ('o-segp', 'o-segl'): W.append((tyt+' – segmenty', p[0], f"o-s{nr}-{'p' if kar == 'o-segp' else 'l'}")); continue
-        k = WYM.get(p[0]) or next(iter(N.get(_nm(p[0]), []) or LA.get(p[1].lower() if len(p) > 1 else '', [])), None); W.append((tyt, p[0], k if k in TT else None))
+        k = WYM.get(p[0]) or next(iter(N.get(_nm(p[0]), []) or LA.get(p[1].lower() if len(p) > 1 else '', [])), None); W.append((tyt, p[0], k if k in TT else None if re.match('tętnic|gałąź', p[0]) else 'BRAK WĘZŁA '+(k or '?')))
     return W
 def sprawdz(region=None):
     prz = json.load(open(T3+'/przydzial_odd.json')); kat = T3+'/odd'; SP = spis_paczek(); SA = {}; zle = []; n = {}
@@ -191,7 +191,7 @@ def sprawdz(region=None):
     for r, L in prz.items():
         if region and r != region: continue
         b = [i for i in L if not ma(i)]; print(f'{r}: ma miejsce {len(L)-len(b)}/{len(L)}'+(f'; brakuje: {", ".join(b[:80])}{" …" if len(b) > 80 else ""}' if b else ''))
-    W = wymienianka(); w0 = [x for x in W if x[2] and not ma(x[2])]; print(f'wymienianka: {len([x for x in W if x[2]])-len(w0)} z {len(W)} pokazanych; nie ma w tym układzie (tętnice, żyły): {sorted({x[1] for x in W if not x[2]})}')
+    W = wymienianka(); w0 = [x for x in W if x[2] and (x[2] not in TT or not ma(x[2]))]; print(f'wymienianka: {len([x for x in W if x[2]])-len(w0)} z {len(W)} pokazanych; w układzie Tętnice: {sorted({x[1] for x in W if not x[2]})}')
     for x in w0: print('  BRAK z wymienianki:', *x)
     tr = sum(q['tr'] for q in SP.values()); kb = sum(os.path.getsize(f'{WYJ}/{p}.json') for p in SP if os.path.exists(f'{WYJ}/{p}.json'))/1024; print(f'paczki odd-*: {len(SP)} plików, {tr} trójkątów (limit 260 tys.), {kb:.0f} KB (limit 1600)')
     if len(SP) > 5: zle.append('za dużo paczek odd-* (najwyżej 5)')
