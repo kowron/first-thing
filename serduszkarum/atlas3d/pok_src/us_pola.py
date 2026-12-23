@@ -39,9 +39,15 @@ UVU = [(0, -108.8, 1467.6), (0, -106.8, 1462.6), (0, -105.7, 1457.6), (0, -105.2
 MIG_C = np.array([15.3, -109.8, 1454.4]); u_ = np.array([.05, .42, -.9]); u_ /= np.linalg.norm(u_); w_ = np.array([1, 0, 0])-u_*u_[0]; w_ /= np.linalg.norm(w_); MIG_O = [u_, w_, np.cross(u_, w_)]; MIG_R = (9.6, 4.9, 5.2)
 WAL = [(12.8, -113.6, 1494.2), (11.9, -111., 1496.2), (11., -108.6, 1494.8), (10.6, -107.3, 1490.4), (11., -106.6, 1485.)]; WALR = [1.5, 2.2, 2.4, 2.3, 1.8]; FTG = [(11., -106.6, 1485.), (11.6, -105., 1477), (12.8, -102.6, 1467), (13.8, -100.8, 1456), (14.4, -99, 1446)]; FTGR = [2., 1.5, 1.2, 1., .6]
 WPR = [(12.8, -113.6, 1494.2), (12.2, -115.6, 1491.4), (12.2, -116.4, 1487.4)]; FTP = [(12.2, -116.4, 1487.4), (12.2, -117, 1482), (11.8, -117, 1477.4)]; FDZ = [(12.6, -109.6, 1486.4), (11.2, -109., 1482.4), (8.8, -109.6, 1477.6)]; TRB = [(11., -111.8, 1490.2), (16.5, -109.6, 1493.2), (22, -106.5, 1496.6)]
+FEP = [(6.6, -108.9, 1434.2), (9.2, -106.6, 1434.4), (12.4, -104.6, 1435.2), (15.8, -102.6, 1436.6)]; FEPR = [.9, 1.15, 1.15, .9]          # fałd gardłowo-nagłośniowy
+RYM = np.array([(0, -96.4, 1410.6), (1.7, -95.6, 1412.4), (3.4, -96.2, 1414.4), (4.5, -98.1, 1417), (5.6, -100.4, 1420.2), (6.6, -102.6, 1423.4), (7.3, -104.9, 1426.8), (7.5, -107., 1430.2), (6.9, -108.3, 1432.8), (5.3, -109.2, 1435.4), (2.9, -110.2, 1437.6), (0, -110.5, 1438.2)])          # brzeg wejścia do krtani: od fałdu międzynalewkowego przez fałd nalewkowo-nagłośniowy do nagłośni (X, y, z)
 TYL = lambda z: li(z, (1510, -110), (1500, -102.4), (1480, -99.6), (1460, -96.2), (1440, -93.2), (1415, -90.8), (1385, -88.9))
+def ytyl(X, z):
+    """tylna ściana światła gardła na wysokości z (część ustna i nosowa)"""
+    a = float(np.interp(z, [1458, 1465, 1470, 1476, 1490], [16.6, 15.4, 13.6, 12.8, 13.4])); p = -118. if z < 1470 else -120.; q = float(TYL(z))-.9; return p+(q-p)*(.5+.5*(1-min(abs(X)/a, .999)**2)**(1/2.2))
+PAS = [(x, ytyl(x, 1469.5)+.55, 1469.5) for x in (0, 3., 6., 9., 11.4)]; PASR = [2.1, 2.05, 1.9, 1.5, .8]          # wał Passavanta
 STROP = lambda y: np.interp(y, [-126, -118, -108, -101, -98], [1505, 1505, 1501.5, 1492, 1484])
-ADE = [[(x0*f, y, z) for (y, z), f in zip(((-110.5, 1501.4), (-106.5, 1499.6), (-103.2, 1495.4), (-101.2, 1489.6), (-100.4, 1484.4)), (.8, 1, 1.05, 1, .85))] for x0 in (1.7, 5.2, 8.6)]
+ADE = [[(x0*f, y, z) for (y, z), f in zip(((-110.8, 1501.2), (-106.8, 1499.2), (-103.6, 1494.8), (-101.7, 1489.4), (-100.9, 1484.2)), (.8, 1, 1.05, 1, .85))] for x0 in (0., 3.5, 6.9, 10.)]
 PIN = [(-181, 0), (-176, 5.), (-172, 11.5), (-168, 14.5), (-160, 19.8), (-150, 24.), (-141, 25.6), (-134, 25.), (-130, 21.5), (-126, 18.8), (-122, 17.6), (-118, 16.6), (-112, 15.6)]          # środek łuku zębowego: granica przedsionka i jamy ustnej właściwej
 ZR = lambda x: 1456.8-.0032*np.abs(x)**2          # linia szpary ustnej (z na wargach)
 def siatka_(F, wg=.7, prog=.03, poziom=0.):
@@ -65,30 +71,32 @@ if __name__ == '__main__':
     a = AX[..., 0]; SP = np.full(S.k, 9., 'f4'); o = przytnij_((-99, -134, 1448), (99, -98, 1484)); yy, zz = Y[:, o[1]][0], Z[..., o[2]][0]
     for i in range(S.k[0]):
         x = float(AX[i, 0, 0])
-        if x > 19: continue
-        d = .013*x*x; K = np.array([(-129.6, 1477.3-.5*d), (-122.5, 1475.7-.8*d), (-115.5, 1472.3-.8*d), (-110.8, 1469.2-.55*d), (-107.6-.05*x, 1467.2-.25*d)]); r = np.array([2.3, 2.7, 2.9, 2.6, 1.7])*(1 if x < 13 else 1+.05*(x-13)); q = np.full((yy.shape[0], zz.shape[1]), 9., 'f4')
+        if x > 20.5: continue
+        wz_ = np.sqrt(np.clip((np.array([16.6, 18.8, 19.6, 18.2, 15.6])-x)/2.6, 0, 1)); d = .013*x*x; K = np.array([(-129.6, 1477.3-.5*d), (-122.5, 1475.7-.8*d), (-115.5, 1472.3-.8*d), (-110.8, 1469.2-.55*d), (-107.6-.05*x, 1467.2-.25*d)]); r = np.array([2.3, 2.7, 2.9, 2.6, 1.7])*(1 if x < 13 else 1+.05*(x-13))*wz_-1.2*(wz_ <= 0); q = np.full((yy.shape[0], zz.shape[1]), 9., 'f4')
         for A_, B_, ra, rb in zip(K[:-1], K[1:], r[:-1], r[1:]): e = B_-A_; u = np.clip(((yy-A_[0])*e[0]+(zz-A_[1])*e[1])/(e@e), 0, 1); q = mi(q, np.hypot(yy-A_[0]-u*e[0], zz-A_[1]-u*e[1])-(ra+(rb-ra)*u))
         SP[i, o[1], o[2]] = q
     SP = gf(SP, (.8, .5, .5)); UV = kap(UVU, UVR, .8); SP = gmin(SP, UV, 1.6); tik('podniebienie miękkie')
     A1 = fald(kraw(LUK1), rown(kraw(LUK1W), len(kraw(LUK1))), 1.25); A2 = fald(kraw(LUK2), rown(kraw(LUK2W), len(kraw(LUK2))), 1.3); tik('łuki')
     # ——— migdałek: elipsoida z dołkami
-    MG = elip(MIG_C, MIG_R, MIG_O); rng = np.random.default_rng(4); DOL = []
+    MG = elip(MIG_C, MIG_R, MIG_O); rng = np.random.default_rng(4); DOL = []; KIER = []
     for i in range(90):
         f1, f2 = rng.uniform(-.82, .82), rng.uniform(-.8, .8)
         if f1*f1+f2*f2 > .8: continue
         n = u_*f1*MIG_R[0]+MIG_O[2]*f2*MIG_R[2]-w_*MIG_R[1]*np.sqrt(max(1-f1*f1-f2*f2, .05)); p = MIG_C+n
-        if all(np.linalg.norm(p-q) > 2.35 for q in DOL): DOL.append(p)
-    for p in DOL: k_ = MIG_O[2]*.7+u_*rng.uniform(-.4, .4); MG = mx(MG, -kap([p-k_*1.1, p+k_*1.1], .5)); MG = mx(MG, -kap([p, p+w_*2.2], .45))
-    MG = MG+.18*np.sin(1.9*Y+1.1*Z)*np.sin(1.6*Z-.8*Y); print('dołki', len(DOL)); Pl['dolki'] = np.array(DOL); FT = fald(kraw([(13.4, -115., 1461), (13.6, -116.4, 1456.5), (14, -117.4, 1452.5)]), kraw([(12.9, -113.8, 1461), (12.4, -112.6, 1456), (12.6, -112.4, 1450.6)]), .6); tik('migdałek')
+        if all(np.linalg.norm(p-q) > 2.8 for q in DOL): DOL.append(p)
+    for p in DOL: k_ = MIG_O[2]*.75+u_*rng.uniform(-.45, .45); KIER.append(k_); MG = mx(MG, -kap([p-k_*1.5, p+k_*1.5], .62)); MG = mx(MG, -kap([p+w_*.2-k_*.8, p+w_*2.4, p+w_*.2+k_*.8], .55))
+    MG = MG+.18*np.sin(1.9*Y+1.1*Z)*np.sin(1.6*Z-.8*Y); print('dołki', len(DOL)); Pl['dolki'] = np.array(DOL); Pl['dolkik'] = np.array(KIER); FT = fald(kraw([(11.9, -114.6, 1462.4), (10.7, -113.6, 1457.6), (10.7, -113.2, 1451.4), (11.4, -113.4, 1447.5)]), kraw([(14., -116.2, 1463.6), (14.7, -118.2, 1457.6), (15., -120.6, 1451.4), (14.8, -122, 1446.6)]), .6); tik('migdałek')
     # ——— część nosowa: wał, fałdy, ujście, zachyłek, migdałek gardłowy
     WT = kap(WAL, WALR, 1.); FG = kap(FTG, FTGR, .6); WP = kap(WPR, [1.4, 1.15, .95], .5); FP = kap(FTP, [.95, .8, .5], .4); FD = kap(FDZ, [1.9, 1.7, 1.], .6); AD = None
-    for l in ADE: q = kap(kraw(l), [2.2]+[2.3]*(len(kraw(l))-2)+[1.2]); AD = q if AD is None else mi(AD, q)
-    AD = gmin(AD, kap([(0, -110.5, 1503), (0, -103.6, 1497.5), (0, -101., 1487)], 1.2), .5); AD = mx(AD, -kap([(0, -101.6, 1488.6), (0, -99, 1489.4)], [1.3, .8])); UJ = kap(TRB, [2.5, 1.5, .8], .5); ZG = elip((12.6, -102.9, 1491.), (5.6, 2.5, 9.5)); tik('część nosowa')
+    for l in ADE: q = kap(kraw(l), [1.7]+[1.95]*(len(kraw(l))-2)+[1.]); AD = q if AD is None else mi(AD, q)          # listewki poprzedzielane bruzdami
+    AD = mi(AD, mi(*[kap([(x0*.8, -109.4, 1503.2), (x0, -105.4, 1501.2), (x0*1.05, -101.8, 1496.2), (x0, -99.8, 1489.8), (x0*.85, -99, 1484.6)], 1.75) for x0 in (3.3, 8.2)])); AD = mx(AD, -kap([(0, -101.6, 1488.6), (0, -99, 1489.4)], [1.3, .8])); UJ = kap(TRB, [2.7, 1.7, .9], .5); WT_, FD_ = WT, FD; przesun = lambda P, r, k=0.: mi(kap(P, r, k), mi(kap([(x+1.7, y, z) for x, y, z in P], r, k), kap([(x+3.6, y, z) for x, y, z in P], r, k))); WT, FG, WP, FP, FD = przesun(WAL, WALR, 1.), przesun(FTG, FTGR, .6), przesun(WPR, [1.6, 1.35, 1.05], .5), przesun(FTP, [1.05, .9, .6], .4), przesun(FDZ, [1.7, 1.5, .9], .6); PV = kap(PAS, PASR, .5); PE = kap(FEP, FEPR, .4); PE = mi(PE, kap([(x, y-1.6, z-.7) for x, y, z in FEP], FEPR, .4));          # wypukłości sięgają w bok do ściany – bez szpar za fałdami
+    ZG = elip((12.6, -102.9, 1491.), (5.6, 2.5, 9.5)); tik('część nosowa')
     # ——— światło gardła
     szg = li(oz, (1381, 5.), (1384, 5.5), (1392, 9.5), (1405, 13.5), (1420, 15.5), (1436, 16.2), (1450, 16.6), (1458, 16.6), (1465, 15.4), (1470, 13.6), (1476, 12.8), (1490, 13.4), (1500, 11.5), (1508, 7))[None, None]; tl = (TYL(oz)-.9)[None, None]
     pz = li(oz, (1384, -92.5), (1400, -93.6), (1412, -95.2), (1424, -104), (1430, -108), (1434, -112), (1440, -118), (1466, -118), (1470, -118), (1476, -120), (1480, -124.6), (1512, -124.6))[None, None]; pz = pz-8.*np.clip((AX-7.6)/2.6, 0, 1)*li(oz, (1394, 0), (1402, .75), (1412, 1), (1426, 1), (1433, .3), (1438, 0))[None, None]          # zachyłki gruszkowate otwarte ku tyłowi do gardła
     sg = np.clip((Y-pz)/np.maximum(tl-pz, .5), 0, 1); ksz = np.where((Z > 1439) & (Z < 1512), np.power(np.clip(1-np.abs(np.clip(2*sg-1, 0, 1))**2.2, 0, 1), .5), np.power(np.clip(1-np.abs(2*sg-1)**2.6, 0, 1), .42)); G = mx(mx(AX-szg*ksz, pz-Y), Y-tl)
     G = mx(G, (Z-STROP(oy)[None, :, None])*np.where(Y > -126, 1, 0)); G = mi(G, ZG); KC = bry(*baza_(['Sphenoid bone', 'Occipital bone', 'Atlas'], 1.6, 0), gl=.35); G = mx(G, np.where(Z > 1462, np.where((Z > 1480) & (AX > 7), .5, 1.2)-KC, -9)); G = gf(G, .8); tik('gardło')
+    import shapely; rp = shapely.Polygon(np.vstack([RYM[:, [0, 2]], RYM[::-1][1:-1, [0, 2]]*[-1, 1]])).buffer(-1.15).buffer(.6); gx, gz = np.meshgrid(ox-M, oz, indexing='ij'); pp = shapely.points(np.c_[gx.ravel(), gz.ravel()]); dr = (np.where(shapely.contains(rp, pp), -1, 1)*shapely.distance(rp.exterior, pp)).reshape(gx.shape)[:, None, :]; WEJ = mx(dr, mx(pz-9.-Y, Y-(pz+2.2))).astype('f4'); G = mi(G, gf(WEJ, .5)); tik('wejście do krtani')
     # ——— jama ustna właściwa: do środka od łuku zębowego, pod podniebieniem, nad dnem
     an = li(oy, *PIN)[None, :, None]; dno = li(oy, (-181, 1450), (-166, 1446), (-162, 1442.5), (-158, 1441.6), (-150, 1443), (-140, 1446), (-130, 1449), (-124, 1447), (-118, 1440))[None, :, None]+.012*np.clip(AX-6, 0, 30)**2; dach = li(oy, (-181, 1466), (-172, 1474), (-164, 1475.6), (-146, 1475), (-128, 1474.8), (-120, 1474), (-110, 1470), (-106, 1468))[None, :, None]-.004*AX**2
     UW = mx(mx(mx(AX-an, dno-Z), Z-dach), mx(-181-Y, Y+112)); DS = mi(mi(GU, GL), mi(TG, TD))
@@ -96,14 +104,15 @@ if __name__ == '__main__':
     zd = li(oy, (-190, 1440), (-181, 1440.4), (-170, 1441), (-150, 1444), (-133, 1449))[None, :, None]; zg = li(oy, (-190, 1474), (-181, 1474.4), (-165, 1474.6), (-150, 1473.6), (-133, 1472))[None, :, None]; PR = mx(mx(mx(DS-1.5, an-1.-AX), mx(zd-Z, Z-zg)), Y+133.5)
     SZ = mx(mx(np.abs(Z-ZR(ox-M)[:, None, None]).astype('f4')-.55, mx(AX-24.5, Y+176.5)), -(187.4-.022*AX**2)-Y); PRZ = mi(PR, SZ); UW2 = mi(UW, PRZ); tik('jama ustna')
     BR = mi(mi(J, SP), mi(mi(A1, A2), mi(MG, FT))); PELNE = mi(BR, DS)-.15          # to, co wystaje do światła
-    SPEW = mi(gmin(UW, G, 1.6), PRZ); L1 = mx(SPEW, -PELNE); L1 = mx(L1, -mi(mi(WT, FG), mi(mi(WP, FP), mi(FD, AD)))); L1 = mi(L1, mx(UJ, -mi(FD, WT)+.2)); L1 = mx(L1, -NAG+.1)
+    SPEW = mi(gmin(UW, G, 1.6), PRZ); L1 = mx(SPEW, -PELNE); L1 = mx(L1, -mi(mi(mi(WT, FG), mi(mi(WP, FP), mi(FD, AD))), mi(PV, PE))); L1 = mi(L1, mx(UJ, -mi(FD_, WT_)+.2)); L1 = mx(L1, -NAG+.1)
     KR = bry(*zodd('swiatlo-krtani')); GRU = mi(bry(*zodd('o-zachylek-gruszkowaty', 'L')), bry(*zodd('o-zachylek-gruszkowaty', 'P'))); DOLN = mi(bry(*zodd('o-dolek-naglosniowy', 'L')), bry(*zodd('o-dolek-naglosniowy', 'P'))); NO = mi(bry(*zodd('swiatlo-nosa', 'L'), gl=.35), bry(*zodd('swiatlo-nosa', 'P'), gl=.35)); NO = mx(NO, Y+123.6); FJ = bry(*zodd('o-fald-jezykowo-naglosniowy-posrodkowy')); FJ = mi(FJ, mi(bry(*zodd('o-faldy-jezykowo-naglosniowe-boczne', 'L')), bry(*zodd('o-faldy-jezykowo-naglosniowe-boczne', 'P'))))
-    L1 = mi(L1, mx(mi(KR, mi(GRU, DOLN)), -mi(NAG, FJ)+.1)); L1 = mi(L1, NO); tik('jedno światło')
+    L1 = mi(L1, mx(mi(KR, mi(GRU, DOLN)), -mi(NAG, FJ)+.1)); FJ = mi(fald([(0, -119.5, 1438.4), (0, -116., 1437.), (0, -112.6, 1437.2)], [(0, -120, 1430.5), (0, -116, 1430), (0, -112, 1430)], .75, 7), fald([(6.2, -119.4, 1438.6), (7., -115.4, 1437), (7., -111.4, 1436.4)], [(6.6, -119, 1430.5), (7.2, -115, 1430), (7.2, -111, 1430)], .95, 7)); DNO = mx(mx(Z-1431.4, Y+111.), AX-8); L1 = mx(L1, -gmin(FJ, DNO, 1.5)); L1 = mi(L1, NO)          # fałdy językowo-nagłośniowe i dno dołków
+    tik('jedno światło')
     W['swiatlo'] = siatka_(L1, .5, .02); tik('siatka światła', len(W['swiatlo'][1]))
     # ——— siatki brył (z zapasem .12, żeby nie było szpar przy świetle)
     bez = lambda F, *Q: mx(F, -mi(*Q)) if len(Q) > 1 else mx(F, -Q[0])
     W['jezyk'] = siatka_(J, .4); W['podn-miekkie'] = siatka_(SP-.1, .6); W['luk1'] = siatka_(mx(A1-.1, -(MG-.1)), .5, .2); W['luk2'] = siatka_(mx(A2-.1, -(MG-.1)), .5, .2); W['migdalek'] = siatka_(MG-.1, .2, .2); W['fald-trojkatny'] = siatka_(FT-.1, .4, .2)
-    W['wal'] = siatka_(WT-.1, .5, .2); W['fald-tg'] = siatka_(FG-.1, .4, .2); W['warga-p'] = siatka_(WP-.1, .4, .2); W['fald-tp'] = siatka_(FP-.1, .4, .2); W['fald-dzw'] = siatka_(FD-.1, .5, .2); W['adenoid'] = siatka_(mx(AD-.1, Z-1507), .4); W['jezyczek'] = siatka_(mx(UV-.12, Z-1466.), .5); tik('bryły')
+    W['wal'] = siatka_(WT-.1, .5, .2); W['fald-tg'] = siatka_(FG-.1, .4, .2); W['warga-p'] = siatka_(WP-.1, .4, .2); W['fald-tp'] = siatka_(FP-.1, .4, .2); W['fald-dzw'] = siatka_(FD-.1, .5, .2); W['adenoid'] = siatka_(mx(AD-.1, Z-1507), .4); W['jezyczek'] = siatka_(mx(UV-.32, Z-1466.), .5); tik('bryły')
     # podniebienie twarde: dolna powierzchnia z(X, y) z dziąsła bazy, ku tyłowi do rozcięgna; rzeźba: szew, fałdy poprzeczne, brodawka przysieczna
     bP = li(oy, *PIN)-6.3; bP = np.where(oy > -131, np.interp(oy, [-131, -128.5], [np.interp(-131, oy, li(oy, *PIN)-6.3), 15.5]), bP); zd_ = np.full(S.k[:2], np.nan)
     for i in range(S.k[0]):
@@ -118,12 +127,14 @@ if __name__ == '__main__':
     for k in ('g', 'd'):          # dziąsła: skorupa 2 mm bez zębów; górne bez podniebienia i bez pokrywy od strony kości
         Q = {'g': GU, 'd': GL}[k]; T_ = {'g': TG, 'd': TD}[k]; F = mx(Q, -Q-2.1); F = mx(F, -T_+.1); F = mx(F, (Z-1476.3) if k == 'g' else (1436.5-Z))
         if k == 'g': F = mx(F, -mx(mx(AX-bb-.2, -171.4-Y), 1466.5-Z))
-        W['dziaslo-'+k] = siatka_(F, .3, .1)
+        W['dziaslo-'+k] = siatka_(F, .3, .1); from scipy.ndimage import distance_transform_edt as edt_; tl2 = edt_(~(T_ < 0).any(2))*H; an2 = np.abs(ox-M)[:, None]-li(oy, *PIN)[None]; tlo2 = tl2 > 3.2; wsr = tlo2 & (an2 < 0) & (oy[None] > (-176 if k == 'g' else -171)); d1, d2 = edt_(~wsr)*H, edt_(~(tlo2 & ~wsr))*H; wn = gf(np.repeat(((d1-d2)*.5)[..., None], S.k[2], 2).astype('f4'), .9); F2 = F          # obie powierzchnie dziąsła: dwie połowy tej samej skorupy, granica w połowie szerokości zębów
+        W['dz-zew-'+k] = siatka_(mx(F2, -wn), .5, .05); W['dz-wew-'+k] = siatka_(mx(F2, wn), .5, .05)
     # jamy (wypełnienia wybieranych pozycji) i warstwy ściany gardła
     PION = mx(Y+111.5, 1444-Z); W['j-usta'] = siatka_(mi(mx(mx(L1, PION), UW-.25), mx(PR-.25, -DS+.2)), .5, .05); W['j-wlasciwa'] = siatka_(mx(mx(L1, PION), UW-.25), .5, .1); W['j-przedsionek'] = siatka_(mx(mx(PR-.25, -DS+.2), 0*Y-9), .4, .1); W['j-policzkowa'] = siatka_(mx(mx(PR-.35, -DS+.1), mx(-164-Y, -AX)), .4, .2)
     GARD = mx(mx(L1, -PION), mx(Y+0*Z+84, -123.8-Y)); GARD = mx(GARD, -mx(KR, -Y-140)); W['j-gardlo'] = siatka_(GARD, .5, .1); zn = 1470.; W['g-nosowa'] = siatka_(mx(GARD, 1469.5+.55*np.clip(-104-Y, 0, 30)-Z), .5, .1); W['g-ustna'] = siatka_(mx(GARD, mx(Z-(1469.3+.55*np.clip(-104-Y, 0, 30)), 1437.4-Z)), .5, .2); W['g-krtaniowa'] = siatka_(mx(GARD, Z-1437.2), .5, .1); tik('jamy')
     yk = (li(oz, (1384, -90.5), (1412, -94), (1424, -100), (1437, -104.5), (1466, -106.5), (1471, -112), (1480, -120.5), (1512, -121))[None, None]); OTW = yk-Y          # ściana tylna i boczne; z przodu trzy otwory
     o = przytnij_((-99, -130, 1381), (99, -84, 1512)); P_ = Siatka3([0, 0, 0], [1, 1, 1], H); P_.k = G[o].shape; GG = np.full(S.k, 9., 'f4'); GG[o] = gf(P_.odl(G[o] < 0).astype('f4'), 1.); G = GG          # prawdziwa odległość od światła gardła
-    sk = lambda a, b, *q: siatka_(mx(mx(mx(G-b, -(G-a)), OTW), mx(1385-Z, Z-STROP(oy)[None, :, None]-3.2) if not q else mx(mx(1385-Z, Z-STROP(oy)[None, :, None]-3.2), q[0])), .7, .1)
+    GORA = mx(1385-Z, Z-np.maximum(STROP(oy)[None, :, None], np.where(AX > 5.5, 1498.5, 0))-3.2); GORA = gf(GORA.astype('f4'), .8)
+    sk = lambda a, b, *q: siatka_(mx(mx(mx(G-b, -(G-a)), OTW), GORA if not q else mx(GORA, q[0])), .7, .1)
     W['gardlo'] = sk(1.25, 2.2); W['w-sluzowa'] = sk(.1, 1.); W['w-wloknista'] = sk(1., 2.); W['bl-podstawna'] = sk(1.05, 2.3, 1486.5-Z); W['w-sprezysta'] = sk(1.05, 2.1, Z-1452); tik('ściana gardła')
-    pickle.dump(dict(W=W, Pl=Pl), open(T3+'/cache/us_pola.pkl', 'wb')); np.savez_compressed(T3+'/cache/us_pola.npz', J=J.astype('f2'), SP=SP.astype('f2'), GU=GU.astype('f2'), GL=GL.astype('f2'), TG=TG.astype('f2'), TD=TD.astype('f2'), L1=L1.astype('f2'), KP=KP.astype('f2'), PRZ=PRZ.astype('f2'), UW=UW.astype('f2'), GG=GG.astype('f2')); tik('zapis', {k: len(v[1]) for k, v in W.items()})
+    pickle.dump(dict(W=W, Pl=Pl), open(T3+'/cache/us_pola.pkl', 'wb')); np.savez_compressed(T3+'/cache/us_pola.npz', J=J.astype('f2'), SP=SP.astype('f2'), GU=GU.astype('f2'), GL=GL.astype('f2'), TG=TG.astype('f2'), TD=TD.astype('f2'), L1=L1.astype('f2'), KP=KP.astype('f2'), PRZ=PRZ.astype('f2'), UW=UW.astype('f2'), GG=GG.astype('f2'), FJ=mi(FJ, mi(GRU, 9)).astype('f2') if 0 else FJ.astype('f2'), DOLN=DOLN.astype('f2')); tik('zapis', {k: len(v[1]) for k, v in W.items()})

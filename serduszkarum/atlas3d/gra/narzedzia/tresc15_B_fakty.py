@@ -239,7 +239,7 @@ f(2, 'k-dokrewne-nazwy', 'Można je uwidocznić w TEM na tkankach traktowanych s
 f(2, 'k-dokrewne-nazwy', 'Stąd nazwy: komórki chromatofilne (EC, enterochromaffin) i argentofilne (srebrochłonne).')
 f(2, 'k-dokrewne-nazwy', 'Dziś wykrywa się je immunohistochemicznie i nazywa od pierwszej litery głównego hormonu.')
 f(2, 'k-dokrewne-nazwy', 'Większość przetwarza aminy, dlatego nazywane są też komórkami APUD (pobieranie prekursora aminy i dekarboksylacja).')
-f(2, 'k-dokrewne-nazwy', 'Wszystkie uważa się za część rozproszonego układu neuroendokrynnego (DNES), omawianego w rozdz. 20.')
+f(2, 'k-dokrewne-nazwy', 'Wszystkie uważa się za część rozproszonego układu neuroendokrynnego (DNES).')
 
 f = s('333', 'ramka kliniczna: rakowiaki')
 f(2, 'k-dokrewne-ec', 'Rakowiaki to guzy powstające z enteroendokrynowych komórek EC.')

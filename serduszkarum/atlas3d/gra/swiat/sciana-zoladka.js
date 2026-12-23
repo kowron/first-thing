@@ -17,9 +17,9 @@ export default {
    float mi=vMix.r, po=vMix.a, lu=1.-max(mi,po); vec4 fa=texture2D(tWl,vUv.xy/${OB}.*vec2(1.,2.)), fb=texture2D(tWl,vUv.yx/${OB}.*vec2(2.,2.)+.3), fc=texture2D(tWl,(vUv.xy*mat2(.8,.6,-.6,.8))/12.);
    vec2 n1=(fa.xy-.5)*2.,n2=(fb.yx-.5)*2.; float h=mix(fa.b,fb.b,mi); N=normalize(N+T*mix(n1.x,n2.x,mi)*.55+B*mix(n1.y,n2.y,mi)*.55); Nw=N; alb*=mix(.74,1.12,smoothstep(.15,.85,h)); alb*=.82+.38*r2.r; ao*=mix(.72,1.,smoothstep(.15,.6,h));
    // blaszka właściwa: komórki wędrujące między włókienkami; mięśniowa: wrzecionowate jądra; podśluzowa: fibroblasty
-   vec4 k=krata(tKom,vUv.xy/${OB}.*2.); float l=smoothstep(.36,.27,length(k.xy))*step(.62,k.w)*lu; N=normalize(N-(T*k.x+B*k.y)*l*1.6); vec4 kk=k; alb=mix(alb,mix(vec3(.30,.20,.62),vec3(.62,.30,.60),step(.8,k.w)),l*.85); alb=mix(alb,vec3(.16,.08,.42),l*smoothstep(.20,.14,length(kk.xy+.04))*.7);
-   vec4 k2=krata(tKom,vUv.xy*vec2(1.5,.5)/${OB}.*2.+.37); float j=smoothstep(.26,.17,length(k2.xy))*mi*step(.45,k2.w); alb=mix(alb,vec3(.36,.12,.38),j*.75);
-   vec4 k3=krata(tKom,vUv.xy*vec2(.5,1.5)/${OB}.*2.+.11); float f3=smoothstep(.22,.13,length(k3.xy))*po*step(.70,k3.w); alb=mix(alb,vec3(.52,.26,.50),f3*.6); prze=.85; mokro=mix(.55,.22,mi);` }),
+   vec4 k=vec4(9.); if(lu>.01) k=krata(tKom,vUv.xy/${OB}.*2.); float l=smoothstep(.36,.27,length(k.xy))*step(.62,k.w)*lu; if(l>.0) N=normalize(N-(T*k.x+B*k.y)*l*1.6); vec4 kk=k; alb=mix(alb,mix(vec3(.30,.20,.62),vec3(.62,.30,.60),step(.8,k.w)),l*.85); alb=mix(alb,vec3(.16,.08,.42),l*smoothstep(.20,.14,length(kk.xy+.04))*.7);
+   vec4 k2=vec4(9.); if(mi>.01) k2=krata(tKom,vUv.xy*vec2(1.5,.5)/${OB}.*2.+.37); float j=smoothstep(.26,.17,length(k2.xy))*mi*step(.45,k2.w); alb=mix(alb,vec3(.36,.12,.38),j*.75);
+   vec4 k3=vec4(9.); if(po>.01) k3=krata(tKom,vUv.xy*vec2(.5,1.5)/${OB}.*2.+.11); float f3=smoothstep(.22,.13,length(k3.xy))*po*step(.70,k3.w); alb=mix(alb,vec3(.52,.26,.50),f3*.6); prze=.85; mokro=mix(.55,.22,mi);` }),
   /** wyposażenie wnętrza: naczynia włosowate, pęczki kolagenowe, tętniczka i żyłka z krwinkami, splot podśluzowy (Meissnera) */
   obiekty(ru, gest = 1) {
     const r = ziarno(12), G = []; const rur = (P, rad, boki, seg, rodz, kol, fala = 0) => G.push({ P, rad, boki: Math.max(5, Math.round(boki * gest)), seg, rodz, kol });

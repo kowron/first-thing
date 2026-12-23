@@ -4,7 +4,8 @@ const { floor, sqrt, abs, min, max, sin, cos, hypot, pow } = Math;
 /** krata Woronoja n×n w kaflu; waga: komórki o id > .72 są większe */
 export function krata(n, sd, waga = 1, roz = .86) {
   const r = ziarno(sd), K = []; for (let i = 0; i < n * n; i++) K.push([(i % n) + .5 + (r() - .5) * roz, floor(i / n) + .5 + (r() - .5) * roz, r()]);
-  const W = K.map(k => k[2] > .72 ? waga : 1); return { n, K, W, szukaj(x, y, o) { const X = floor(x), Y = floor(y); let a = 9, b = 9, c = 0, dx = 0, dy = 0; for (let j = -2; j <= 2; j++) for (let i = -2; i <= 2; i++) { const q = ((Y + j) % n + n) % n * n + ((X + i) % n + n) % n, k = K[q], ex = k[0] + floor((X + i) / n) * n - x, ey = k[1] + floor((Y + j) / n) * n - y, d = hypot(ex, ey) / W[q]; if (d < a) { b = a; a = d; c = q; dx = ex; dy = ey } else if (d < b) b = d } o.d1 = a; o.e = b - a; o.id = K[c][2]; o.dx = dx; o.dy = dy; o.c = c; return o } };
+  const W = K.map(k => k[2] > .72 ? waga : 1), N = n * n, X = Float64Array.from(K, k => k[0]), Y = Float64Array.from(K, k => k[1]), J = Float64Array.from(W, w => 1 / w), z = waga > 1.25 ? 2 : 1;
+  return { n, K, W, szukaj(x, y, o) { const cx = floor(x), cy = floor(y); let a = 9, b = 9, c = 0, dx = 0, dy = 0; for (let j = cy - z; j <= cy + z; j++) { const fy = floor(j / n) * n, w = (j - fy) * n, oy = fy - y; for (let i = cx - z; i <= cx + z; i++) { const fx = floor(i / n) * n, q = w + i - fx, ex = X[q] + fx - x, ey = Y[q] + oy, d = sqrt(ex * ex + ey * ey) * J[q]; if (d < a) { b = a; a = d; c = q; dx = ex; dy = ey } else if (d < b) b = d } } o.d1 = a; o.e = b - a; o.id = K[c][2]; o.dx = dx; o.dy = dy; o.c = c; return o } };
 }
 function mapa(N, f, sila, an = 4) { // f(x,y,o) → wysokość; o[3] = dodatek
   const h = new Float32Array(N * N), d = new Uint8Array(4 * N * N), o = { a: 0 }; for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { h[j * N + i] = f(i / N, j / N, o); d[4 * (j * N + i) + 3] = cl(o.a) * 255 }

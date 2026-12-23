@@ -25,7 +25,7 @@ def B(id, kraina, typ, opis, t, str_, kr, la, en, swiat=None, **kw):
 
 # ═════════════ USTA: wejście ═════════════
 B('k-usta-tab', 'usta', 'wejscie', 'tuż za szparą ustną, punkt startu spaceru', 'Jama ustna', '30–33',
-  'Początek przewodu pokarmowego, od szpary ustnej do cieśni gardła. Zęby dzielą ją na przedsionek i jamę ustną właściwą.',
+  'Początek przewodu pokarmowego, od szpary ustnej do cieśni gardła; zęby dzielą ją na przedsionek i jamę ustną właściwą.',
   'cavitas oris', 'Oral cavity',
   swiat='Zamknięta dookoła komora: przed tobą zęby i język, nad głową podniebienie, po bokach policzki, za plecami wargi, które otwierają się i zamykają.')
 
@@ -45,7 +45,8 @@ J('k-ogol-zadania', 'usta', 'sciana', 'przy łukach zębowych, gdzie zaczyna si�
 
 # ═════════════ USTA: ściany, wargi, policzki ═════════════
 B('k-usta-tab-przedsionek', 'usta', 'sciana', 'wąska przestrzeń między zębami a wargami i policzkami', 'Przedsionek jamy ustnej', '32–33',
-  'Jesteś w podkowiastej szczelinie: z zewnątrz wargi i policzki, od środka dziąsła i zęby.', 'vestibulum oris', 'Oral vestibule')
+  'Jesteś w podkowiastej szczelinie: z zewnątrz wargi i policzki, od środka dziąsła i zęby.', 'vestibulum oris', 'Oral vestibule',
+  swiat='Wąski, wygięty w podkowę korytarz; po jednej stronie miękka ściana policzka i wargi, po drugiej dziąsła z zębami.')
 
 B('k-usta-tab-wargi', 'usta', 'wejscie', 'przy szparze ustnej, od środka', 'Wargi', '33–36',
   'Przednia ściana jamy ustnej: dwa fałdy zamykające szparę ustną, z mięśniem okrężnym ust w środku.', 'labia oris', 'Lips',
@@ -74,7 +75,8 @@ J('k-usta-warga-wewnatrz', 'usta', 'warstwa', 'w głąb wargi przez ujście gruc
   polacz=['k-usta-warga-sluzowa', 'k-usta-czerwien'])
 
 B('k-usta-tab-policzek', 'usta', 'sciana', 'boczna ściana przedsionka', 'Policzek', '36–37',
-  'Boczna ściana przedsionka, od kąta ust do ucha i od łuku jarzmowego po brzeg żuchwy.', 'bucca', 'Cheek')
+  'Boczna ściana przedsionka, od kąta ust do ucha i od łuku jarzmowego po brzeg żuchwy.', 'bucca', 'Cheek',
+  swiat='Luźna, ruchoma ściana: przy zamkniętych ustach marszczy się w drobne fałdki, przy otwartych wygładza.')
 
 J('k-usta-nablonek', 'usta', 'sciana', 'wewnętrzna strona policzka', 'Nabłonek jamy ustnej', '317',
   'Całe usta wyściela nabłonek wielowarstwowy płaski. Jego wierzchnie, spłaszczone komórki wciąż się łuszczą i spływają ze śliną.',
@@ -92,7 +94,8 @@ J('k-usta-sluzowka-wyscielajaca', 'usta', 'sciana', 'policzek, dno jamy ustnej, 
   polacz=['k-usta-sluzowka-zujaca'])
 
 B('k-usta-tab-podniebienie', 'usta', 'sciana', 'sklepienie jamy ustnej', 'Podniebienie', '120–125',
-  'Sklepienie jamy ustnej: z przodu twarde, oparte na kości, z tyłu miękkie, ruchomy fałd mięśniowy.', 'palatum', 'Palate')
+  'Sklepienie jamy ustnej: z przodu twarde, oparte na kości, z tyłu miękkie, ruchomy fałd mięśniowy.', 'palatum', 'Palate',
+  swiat='Wysklepiony strop: z przodu nieruchomy i twardy, z tyłu opadający jak żagiel; przy połykaniu tylna część ustawia się poziomo i zamyka drogę w górę.')
 
 J('k-usta-sluzowka-zujaca', 'usta', 'sciana', 'podniebienie twarde i dziąsła', 'Śluzówka do żucia', '317',
   'Na dziąsłach i podniebieniu twardym nabłonek jest zrogowaciały i odporny na ścieranie. Pod śluzówką od razu okostna.',
@@ -102,7 +105,8 @@ J('k-usta-sluzowka-zujaca', 'usta', 'sciana', 'podniebienie twarde i dziąsła',
   polacz=['k-usta-sluzowka-wyscielajaca', 'k-zab-dziaslo'])
 
 B('k-usta-tab-dno', 'usta', 'sciana', 'dno jamy ustnej pod uniesionym językiem', 'Okolica podjęzykowa', '119–120',
-  'Dno jamy ustnej pod językiem; jego podstawą jest przepona jamy ustnej.', 'regio sublingualis', '~Sublingual region')
+  'Dno jamy ustnej pod językiem; jego podstawą jest przepona jamy ustnej.', 'regio sublingualis', '~Sublingual region',
+  swiat='Cienka, gładka śluzówka pod uniesionym językiem, pośrodku fałd wędzidełka; język co chwilę się unosi i opada.')
 
 # ═════════════ JĘZYK ═════════════
 B('k-jezyk-tab', 'usta', 'sciana', 'u podnóża języka, przy jego czubku', 'Język', '99–103',
@@ -130,7 +134,7 @@ J('k-jezyk-nitkowate', 'usta', 'sciana', 'przednia część grzbietu języka', '
 
 J('k-jezyk-grzybowate', 'usta', 'sciana', 'rozsiane między nitkowatymi na grzbiecie', 'Brodawki grzybowate', '319',
   'Czerwonawe „grzybki” rozrzucone wśród białych stożków. Jest ich dużo mniej i mają kubki smakowe.',
-  'Są dużo mniej liczne niż nitkowate i rozproszone między nimi po całej powierzchni grzbietowej. Kształtem przypominają grzyb. Nabłonek rogowacieje tu tylko lekko, a w środku biegnie rdzeń z blaszki właściwej, dobrze unaczyniony i unerwiony. Kubki smakowe siedzą na nich nielicznie, choć razem z liściastymi grzybowate niosą ich sporo. Spośród czterech odmian łatwo je wypatrzyć: kopulaste czubki wystają między spiczastymi nitkami.',
+  'Są dużo mniej liczne niż nitkowate i rozproszone między nimi po całej powierzchni grzbietowej. Kształtem przypominają grzyb. Nabłonek rogowacieje tu tylko lekko, a w środku biegnie rdzeń z blaszki właściwej, dobrze unaczyniony i unerwiony. Na pojedynczej grzybowatej kubków jest niewiele, choć razem z liściastymi dźwigają ich sporo. Spośród czterech odmian łatwo je wypatrzyć: ich kopulaste czubki wystają spomiędzy spiczastych, białawych nitek.',
   la='papillae fungiformes', en='Fungiform papillae',
   swiat='Pojedyncze, czerwonawe kopułki na trzonkach między białymi stożkami; na szczycie maleńkie otworki kubków.')
 
@@ -181,7 +185,7 @@ J('k-jezyk-smaki', 'usta', 'komorka', 'u podstawy komórki zmysłowej, przy syna
 
 J('k-jezyk-zakazenia', 'usta', 'sciana', 'grzbiet i brzegi języka', 'Zakażenia na języku', '321',
   'Obrona jamy ustnej nie zatrzyma wszystkiego: na języku mogą pojawić się pleśniawki albo białe plamy po bokach.',
-  'Śluzówka ust ma własne komórki odpornościowe, ale nie chroni przed każdym drobnoustrojem. Dwie zmiany łatwo zobaczyć na języku. Pleśniawki to białe plamki na grzbiecie, przypominające ścięte mleko; wywołuje je drożdżak Candida albicans i zwykle pojawiają się u noworodków oraz u osób z niedoborami odporności. Białe naloty, czyli leukoplakia, po bokach języka mogą być wywołane przez wirusa Epsteina–Barr. Przy osłabionej obronie grzyb lub wirus łatwiej się tu rozgości.',
+  'Śluzówka ust ma własne komórki odpornościowe, ale nie chroni przed każdym drobnoustrojem. Dwie zmiany łatwo zobaczyć na języku. Pleśniawki to białe plamki na grzbiecie, przypominające ścięte mleko; wywołuje je drożdżak Candida albicans i zwykle pojawiają się u noworodków oraz u osób z niedoborami odporności. Białe naloty, czyli leukoplakia, po bokach języka mogą być wywołane przez wirusa Epsteina–Barr. Pleśniawki pokazują, jak dużo zależy od sprawnej odporności.',
   klin='Pleśniawki: białe plamki jak ścięte mleko na grzbiecie języka (Candida albicans), zwykle u noworodków i przy niedoborach odporności. Leukoplakia po bokach języka może być wywołana wirusem Epsteina–Barr.',
   swiat='W świecie niczego chorego nie pokazujemy; wystarczy karta.')
 
@@ -206,7 +210,7 @@ J('k-gardlo-sluzowka', 'gardlo', 'sciana', 'boczna ściana części ustnej gard�
   'Gardło wyściela ten sam rodzaj śluzówki co policzki i dno jamy ustnej, czyli śluzówka wyściełająca. Przeważa w niej nabłonek wielowarstwowy płaski nierogowaciejący, a pod błoną śluzową leży gruba warstwa podśluzowa z licznymi małymi gruczołami ślinowymi. Ich wydzielina stale zwilża śluzówkę i jej tkankę limfatyczną. Porównaj to z twardym, rogowaciejącym podniebieniem z początku spaceru: tam kęs trze mocno, tu śluzówka jest miękka i wilgotna.',
   la='tunica mucosa pharyngis', en='Mucosa of pharynx',
   swiat='Gładka, wilgotna, różowa ściana; przy każdym przełknięciu fala skurczu przesuwa się w dół ku przełykowi.',
-  polacz=['k-usta-sluzowka-wyscielajaca'])
+  polacz=['k-usta-sluzowka-wyscielajaca', 'k-przelyk-polykanie'])
 
 J('k-gardlo-zapalenie', 'gardlo', 'sciana', 'przy migdałkach w cieśni gardła', 'Zapalenie gardła i migdałków', '321',
   'Zapalenie gardła i migdałków często wywołuje paciorkowiec Streptococcus pyogenes.',
@@ -216,7 +220,8 @@ J('k-gardlo-zapalenie', 'gardlo', 'sciana', 'przy migdałkach w cieśni gardła'
 
 # ═════════════ ZĘBY ═════════════
 B('k-zab-tab', 'usta', 'sciana', 'między dwoma łukami zębowymi', 'Zęby', '38–39',
-  'Dwa łukowate szeregi zębów w zębodołach szczęk i żuchwy, na granicy przedsionka i jamy ustnej właściwej.', 'dentes', 'Teeth')
+  'Dwa łukowate szeregi zębów w zębodołach szczęk i żuchwy, na granicy przedsionka i jamy ustnej właściwej.', 'dentes', 'Teeth',
+  swiat='Dwa łuki zębów dookoła; przy żuciu dolny łuk opuszcza się i unosi, zęby zwierają się z cichym stuknięciem.')
 
 J('k-zab-uzebienie', 'usta', 'sciana', 'na środku łuków zębowych', '32 zęby stałe', '320',
   'Dwa symetryczne łuki, górny i dolny. W każdej ćwiartce 2 siekacze, kieł, 2 przedtrzonowce i 3 trzonowce.',
@@ -228,7 +233,7 @@ J('k-zab-uzebienie', 'usta', 'sciana', 'na środku łuków zębowych', '32 zęby
 
 J('k-zab-wyrzynanie', 'usta', 'sciana', 'na końcu łuku, przy zębie mądrości', 'Kiedy wyrastają zęby', '320',
   'Stałe zęby wyrzynają się od ok. 6. roku życia; trzeci trzonowiec, ząb mądrości, dopiero w wieku 17–25 lat.',
-  'Każdy ząb stały ma swój termin. Najpierw, w wieku około 6–7 lat, pojawiają się pierwsze trzonowce i dolne siekacze środkowe. Potem przychodzą kolejne siekacze, kły i przedtrzonowce. Drugie trzonowce wychodzą około 11–13 lat, a trzecie dopiero między 17. a 25. rokiem życia. Łuk górny i dolny nie zawsze idą równo, a dokładne liczby dla obu znajdziesz w tabeli poniżej. Przez kilka lat zęby mleczne i stałe mieszkają więc obok siebie.',
+  'Każdy ząb stały ma swój termin. Najpierw, w wieku około 6–7 lat, pojawiają się pierwsze trzonowce i dolne siekacze środkowe. Potem przychodzą kolejne siekacze, kły i przedtrzonowce. Drugie trzonowce wychodzą około 11–13 lat, a trzecie dopiero między 17. a 25. rokiem życia. Łuk górny i dolny nie zawsze idą równo, a dokładne liczby dla obu znajdziesz w tabeli poniżej. Ponieważ zęby stałe wyrzynają się stopniowo, przez kilka lat w ustach sąsiadują ze sobą zęby mleczne i stałe.',
   en='~Tooth eruption',
   tab=[['Ząb', 'Górny (lata)', 'Dolny (lata)'], ['siekacz środkowy', '7–8', '6–7'], ['siekacz boczny', '8–9', '7–8'], ['kieł', '11–12', '9–10'], ['1. przedtrzonowy', '10–11', '10–12'], ['2. przedtrzonowy', '10–12', '11–12'], ['1. trzonowy', '6–7', '6–7'], ['2. trzonowy', '12–13', '11–13'], ['3. trzonowy', '17–25', '17–25']],
   swiat='Rząd zębów od siekaczy po ząb mądrości; po „więcej” podświetlają się po kolei w kolejności wyrzynania.',
@@ -277,7 +282,7 @@ J('k-zab-rozwoj-dzwon', 'usta', 'warstwa', 'w dziąśle nad korzeniami; historia
 
 J('k-zab-rozwoj-warstwy', 'usta', 'warstwa', 'w dziąśle nad korzeniami; dalszy ciąg historii', 'Od dzwonu do zęba', '324',
   'Odontoblasty i ameloblasty odsuwają się od siebie: pierwsze budują zębinę, drugie szkliwo, słupek po słupku.',
-  'W dzwonie ameloblasty od zewnętrznego nabłonka narządu dzieli szeroka strefa bogata w glikozaminoglikany z nielicznymi, luźnymi komórkami. Dookoła jest mezenchyma, miejscami już kostniejąca na podłożu błoniastym. Odontoblasty to obwodowe komórki brodawki, na wprost ameloblastów; reszta brodawki stanie się miazgą. Gdy zaczną wydzielać prezębinę, obie warstwy się rozsuwają, a dotyk zębiny skłania każdy ameloblast do tworzenia swojego pryzmatu. Wolniej wapniejąca substancja międzypryzmatyczna spaja słupki w mocną, litą masę. Mezenchyma tuż wokół dzwonu daje komórki cementu i inne tkanki przyzębia.',
+  'W dzwonie ameloblasty od zewnętrznego nabłonka narządu dzieli szeroka strefa bogata w glikozaminoglikany z nielicznymi, luźnymi komórkami. Dookoła jest mezenchyma, miejscami już kostniejąca na podłożu błoniastym. Odontoblasty to obwodowe komórki brodawki, na wprost ameloblastów; reszta brodawki, bogata w komórki, stanie się miazgą. Gdy zaczną wydzielać prezębinę, obie warstwy się rozsuwają, a dotyk zębiny skłania każdy ameloblast do tworzenia swojego pryzmatu. Wolniej wapniejąca substancja międzypryzmatyczna spaja słupki w mocną, litą masę. Mezenchyma tuż wokół dzwonu daje komórki cementu i inne tkanki przyzębia.',
   punkty=['Szkliwo powstaje tylko do chwili tuż przed wyrznięciem zęba', 'Zębina narasta także po wyrznięciu, aż ząb zostanie w pełni ukształtowany', 'W końcowej fazie narząd szkliwotwórczy jest dużo cieńszy, a ameloblasty leżą blisko powstającej kości'],
   swiat='Tylko w karcie: dwa rzędy komórek oddalające się od siebie, między nimi rosnące warstwy zębiny i szkliwa.')
 
@@ -296,7 +301,7 @@ J('k-zab-dziaslo', 'usta', 'sciana', 'dziąsło przy szyjce zęba', 'Dziąsło',
 
 J('k-zab-szczelina', 'usta', 'zachylek', 'szczelina między szyjką zęba a dziąsłem', 'Szczelina dziąsłowa', '321–325',
   'Wąska fosa wokół szyjki, do 3 mm. Na jej dnie nabłonek łączący trzyma się zęba hemidesmosomami.',
-  'Między szkliwem a nabłonkiem dziąsła biegnie szczelina dziąsłowa, otaczająca szyjkę zęba i głęboka do 3 mm. Wyspecjalizowany fragment jej nabłonka to nabłonek łączący. Łączy się ze szkliwem przez zredukowany nabłonek szkliwa albo oszkliwie, do którego grubej błony podstawnej komórki przyczepione są licznymi hemidesmosomami. Zatrzymaj się tu na chwilę: głębiej zaczyna się ozębna, a to, jak głęboka jest ta fosa, mówi dentyście dużo o zdrowiu przyzębia.',
+  'Między szkliwem a nabłonkiem dziąsła biegnie szczelina dziąsłowa, otaczająca szyjkę zęba i głęboka do 3 mm. Wyspecjalizowany fragment jej nabłonka to nabłonek łączący. Trzyma się szkliwa przez zredukowany nabłonek szkliwa albo przez oszkliwie, a do tej grubej błony podstawnej komórki są przyczepione licznymi hemidesmosomami. Zatrzymaj się tu na chwilę: głębiej zaczyna się ozębna, a to, jak głęboka jest ta fosa, mówi dentyście dużo o zdrowiu przyzębia.',
   la='sulcus gingivalis', en='Gingival sulcus',
   klin='Choroby przyzębia: zapalenie dziąseł, a gdy sięga głębiej, zapalenie przyzębia. Zwykle to zakażenia bakteryjne przy słabej higienie jamy ustnej. Przewlekłe zapalenie przyzębia osłabia więzadła ozębnej i ząb może się obluzować. Głębokość szczeliny mierzona w badaniu stomatologicznym to ważny wskaźnik potencjalnej choroby.',
   swiat='Rowek otaczający ząb jak fosa, do którego można wskoczyć; na dnie komórki przylegają do zęba „guzikami” (hemidesmosomy); po „więcej” sonda stomatologa mierzy głębokość.')
@@ -336,7 +341,7 @@ J('k-zab-miazga', 'usta', 'zachylek', 'komora zęba, wewnątrz korony', 'Miazga 
 
 J('k-zab-odontoblasty', 'usta', 'komorka', 'brzeg komory zęba', 'Odontoblasty', '321–324',
   'Rząd wysokich komórek wokół miazgi. Pochodzą z grzebienia nerwowego i przez całe życie dokładają zębinę.',
-  'Odontoblasty to wysokie, spolaryzowane komórki z czaszkowej części grzebienia nerwowego, które wyścielają komorę zęba. Spojone połączeniami tworzą warstwę bez błony podstawnej i specjalizują się w syntezie kolagenu oraz glikozaminoglikanów. Po ukształtowaniu zęba nie znikają: zostają w miazdze na całe życie, a ich wypustki wytwarzają czynniki utrzymujące zębinę jako żywą tkankę. Stale dokładają prezębinę, przez co komora z wiekiem się zmniejsza, a po uszkodzeniu zęba są pobudzane do naprawy.',
+  'Odontoblasty to wysokie, spolaryzowane komórki z czaszkowej części grzebienia nerwowego, które wyścielają komorę zęba. Spojone połączeniami tworzą warstwę bez błony podstawnej i specjalizują się w syntezie kolagenu oraz glikozaminoglikanów. Po ukształtowaniu zęba nie znikają: zostają w miazdze na całe życie, a ich wypustki, wciąż obecne w kanalikach, wytwarzają czynniki utrzymujące zębinę jako żywą tkankę. Stale dokładają prezębinę, przez co komora z wiekiem się zmniejsza, a po uszkodzeniu zęba są pobudzane do naprawy.',
   la='odontoblasti', en='~Odontoblasts',
   swiat='Palisada wysokich komórek z jądrami przy podstawie; od ich szczytów biegną długie nitki w ścianę zębiny, a przy nich świeża, jaśniejsza prezębina.',
   polacz=['k-zab-prezebina', 'k-zab-wypustki'])
@@ -364,7 +369,7 @@ J('k-zab-wypustki', 'usta', 'wejscie', 'wejście do kanalika zębinowego od stro
 
 J('k-zab-czucie', 'usta', 'komorka', 'w kanaliku blisko komory, przy włóknie nerwowym', 'Dlaczego ząb boli', '321–323',
   'Zimno, ciepło i kwas ząb odczuwa jako ból. Przy wypustce biegnie bezmielinowe włókno nerwowe.',
-  'Zęby są wrażliwe na takie bodźce jak zimno, ciepło i kwaśne pH, a każdy z nich może być odczuwany jako ból. Miazga jest bardzo dobrze unerwiona. Niemielinowe włókna nerwowe wnikają z niej w kanaliki zębinowe wzdłuż wypustek odontoblastów, w pobliżu komory. W mikroskopie elektronowym wypustka i włókno leżą tuż obok siebie przy prezębinie. Bodziec, na przykład zimno, dociera przez kanaliki, może działać na znajdujący się w nich płyn, a ten ruch pobudza włókna.',
+  'Zęby są wrażliwe na takie bodźce jak zimno, ciepło i kwaśne pH, a każdy z nich może być odczuwany jako ból. Miazga jest bardzo dobrze unerwiona. Bezmielinowe włókna nerwowe wnikają z niej w kanaliki zębinowe wzdłuż wypustek odontoblastów, w pobliżu komory. W mikroskopie elektronowym wypustka i włókno leżą tuż obok siebie przy prezębinie. Bodziec, na przykład zimno, dociera przez kanaliki, może działać na znajdujący się w nich płyn i w ten sposób pobudzać włókna.',
   swiat='Obok wypustki biegnie cienkie, świecące włókno nerwowe; gdy od strony korony nadchodzi chłód, płyn faluje i włókno rozbłyska.')
 
 # ═════════════ PRZEŁYK: ściana w ogólnym planie ═════════════
@@ -396,7 +401,7 @@ J('k-ogol-miesniowka', 'przelyk', 'warstwa', 'trzecia warstwa, włókna mięśni
 
 J('k-ogol-uklad-jelitowy', 'przelyk', 'komorka', 'splot nerwowy między warstwami mięśniówki', 'Jelitowy układ nerwowy', '315, 317',
   'Węzełki między mięśniami to własny układ nerwowy przewodu. Steruje falami, które mieszają i pchają treść.',
-  'Splot Auerbacha to skupiska wielkiej liczby neuronów autonomicznych razem z włóknami przedzwojowymi i zazwojowymi. Razem ze splotem Meissnera z błony podśluzowej tworzy jelitowy układ nerwowy. To sploty błony mięśniowej wywołują i koordynują skurcze mięśniówki, które mieszają treść i przesuwają ją dalej. Unerwienie autonomiczne jest tu bardzo bogate, dlatego napięcie emocjonalne potrafi dać objawy ze strony żołądka i innych odcinków przewodu. Stąd znane uczucie ściśniętego brzucha przed egzaminem.',
+  'Splot Auerbacha to skupiska wielkiej liczby neuronów autonomicznych razem z włóknami przedzwojowymi i zazwojowymi. Razem ze splotem Meissnera z błony podśluzowej tworzy jelitowy układ nerwowy. To sploty błony mięśniowej wywołują i koordynują skurcze mięśniówki, które mieszają treść i przesuwają ją dalej. Unerwienie autonomiczne jest tu bardzo bogate, dlatego napięcie emocjonalne potrafi dać objawy ze strony żołądka i innych odcinków przewodu.',
   la='plexus entericus', en='~Enteric nervous system',
   klin='Bogate unerwienie autonomiczne przewodu tłumaczy, dlaczego stres i emocje dają objawy ze strony żołądka i jelit.',
   swiat='Węzełki połączone nitkami w siatkę; po rozbłysku impulsu sąsiednie włókna mięśni kurczą się i fala idzie dalej.',
@@ -404,14 +409,14 @@ J('k-ogol-uklad-jelitowy', 'przelyk', 'komorka', 'splot nerwowy między warstwam
 
 J('k-ogol-przydanka', 'przelyk', 'warstwa', 'najdalsza warstwa ściany przełyku', 'Przydanka przełyku', '315–316',
   'Przełyk nie wisi swobodnie, tylko jest zrośnięty z sąsiadami. Dlatego na zewnątrz ma grubą przydankę.',
-  'Na zewnątrz ściany nie wszędzie jest to samo. Przełyk nie jest swobodnie zawieszony w klatce piersiowej, lecz bezpośrednio związany z sąsiednimi strukturami. Dlatego nie ma błony surowiczej, tylko grubą przydankę, czyli warstwę tkanki łącznej, która przechodzi w otaczające tkanki bez wyraźnej granicy. Na żołądku i jelitach, które leżą w jamie brzusznej, ostatnią warstwą jest już błona surowicza. Zobaczysz ją w dalszej części spaceru, przy jelicie cienkim.',
+  'Na zewnątrz ściany nie wszędzie jest to samo. Przełyk nie jest swobodnie zawieszony w klatce piersiowej, lecz bezpośrednio związany z sąsiednimi strukturami. Dlatego nie ma błony surowiczej, tylko grubą przydankę, czyli warstwę tkanki łącznej, która przechodzi w otaczające tkanki bez wyraźnej granicy. Na żołądku i jelitach, a także na samym końcu przełyku, już w jamie brzusznej, ostatnią warstwą jest błona surowicza. Zobaczysz ją w dalszej części spaceru, przy jelicie cienkim.',
   la='tunica adventitia oesophagi', en='Adventitia of esophagus',
   swiat='Ostatnia komora: luźne, grube włókna, które zlewają się z otoczeniem; na zewnątrz nie ma gładkiej błony.')
 
 # ═════════════ JELITA: surowicza, MALT ═════════════
 J('k-ogol-surowicza', 'czcze', 'warstwa', 'najbardziej zewnętrzna warstwa jelita cienkiego', 'Błona surowicza', '315',
   'Ostatnia warstwa w brzuchu: luźna tkanka łączna z naczyniami i tłuszczem, a na niej płaski nabłonek surowiczy.',
-  'Błona surowicza to cienka warstwa luźnej tkanki łącznej, bogatej w naczynia krwionośne i chłonne oraz tkankę tłuszczową. Pokrywa ją jednowarstwowy płaski nabłonek surowiczy, który pochodzi z mezodermy. W obrębie jamy brzusznej to najbardziej zewnętrzna warstwa przewodu pokarmowego. Za nią nie ma już ściany jelita, tylko wolna jama otrzewnej, a w miejscu zawieszenia błona przechodzi w krezkę, do której prowadzi stąd wąski korytarz.',
+  'Błona surowicza to cienka warstwa luźnej tkanki łącznej, bogatej w naczynia krwionośne i chłonne oraz tkankę tłuszczową. Pokrywa ją jednowarstwowy płaski nabłonek surowiczy, który pochodzi z mezodermy. W obrębie jamy brzusznej to najbardziej zewnętrzna warstwa przewodu pokarmowego. Dalej nie ma już żadnej kolejnej warstwy ściany, a w miejscu zawieszenia jelita błona surowicza przechodzi w krezkę, o której mówi następna karta.',
   la='tunica serosa', en='Serosa',
   swiat='Cienka, lśniąca błonka z płaskich komórek jak kafelki, pod nią grudki tłuszczu i naczynia; maskotka jest „pod dachem”, nie wychodzi na zewnątrz.',
   polacz=['k-ogol-krezka'])
@@ -437,8 +442,33 @@ J('k-ogol-iga', 'krete', 'komorka', 'nabłonek i tkanka tuż pod nim', 'Przeciwc
 
 J('k-ogol-hirschsprung', 'okreznica', 'warstwa', 'splot nerwowy w ścianie okrężnicy', 'Gdy brakuje splotów', '317',
   'Tu splot nerwowy zgrywa pracę mięśni. Przy chorobie Hirschsprunga lub Chagasa go brakuje i jelito rozdyma się powyżej.',
-  'Splot Auerbacha leży między warstwami mięśni i zgrywa skurcze, które pchają treść. Gdy go zabraknie albo jest ciężko uszkodzony, motoryka jelita się zaburza. Fala nie przechodzi normalnie dalej, więc odcinki leżące powyżej uszkodzenia rozszerzają się. Dzieje się tak w dwóch chorobach: wrodzonej i uwarunkowanej genetycznie chorobie Hirschsprunga oraz w chorobie Chagasa wywołanej przez pasożyta. Obie opisane są w ramce klinicznej.',
+  'Splot Auerbacha leży między warstwami mięśni i zgrywa skurcze, które pchają treść. Gdy go zabraknie albo jest ciężko uszkodzony, motoryka jelita się zaburza. Fala nie przechodzi normalnie dalej, więc odcinki leżące powyżej uszkodzenia rozszerzają się. Dzieje się tak w dwóch chorobach: wrodzonej i uwarunkowanej genetycznie chorobie Hirschsprunga oraz w chorobie Chagasa wywołanej przez pasożyta. Obie choroby uderzają właśnie w tę nerwową siatkę.',
   en='~Hirschsprung disease',
   klin='Choroba Hirschsprunga: wrodzone, genetyczne zaburzenie unerwienia jelita grubego z patologicznym poszerzeniem okrężnicy. Choroba Chagasa (trypanosomoza): zakażenie pasożytem Trypanosoma cruzi. W obu splotów jelitowych brakuje lub są poważnie uszkodzone.',
   swiat='Ściana okrężnicy z siatką splotu; po „więcej” jeden odcinek bez węzełków, na którym fala skurczu zatrzymuje się; bez grozy.',
   polacz=['k-ogol-uklad-jelitowy'])
+
+
+# ═════════════ położenie na torach (tor, s = ułamek długości osi) – jak w części B; pomocnicze dla składającego ═════════════
+TOR = {
+    'p-jama-ustna': {0.0: ['k-usta-tab', 'k-usta-tab-wargi'], 0.02: ['k-usta-czerwien'], 0.03: ['k-ogol-sklad'], 0.06: ['k-usta-warga-sluzowa'], 0.07: ['k-usta-warga-wewnatrz'],
+        0.1: ['k-usta-tab-przedsionek'], 0.12: ['k-usta-tab-policzek'], 0.14: ['k-usta-nablonek'], 0.16: ['k-usta-sluzowka-wyscielajaca'], 0.18: ['k-zab-tab'],
+        0.2: ['k-ogol-zadania', 'k-zab-uzebienie'], 0.22: ['k-zab-wyrzynanie'], 0.24: ['k-zab-budowa'], 0.26: ['k-zab-szkliwo', 'k-zab-pryzmaty'], 0.27: ['k-zab-ameloblasty'],
+        0.28: ['k-zab-przyzebie', 'k-zab-dziaslo'], 0.29: ['k-zab-szczelina'], 0.3: ['k-zab-ozebna', 'k-zab-cement'], 0.31: ['k-zab-kosc'], 0.32: ['k-zab-kanal'],
+        0.33: ['k-zab-miazga', 'k-zab-odontoblasty'], 0.34: ['k-zab-prezebina', 'k-zab-zebina'], 0.35: ['k-zab-wypustki', 'k-zab-czucie'], 0.36: ['k-zab-zawiazki'],
+        0.37: ['k-zab-rozwoj-dzwon', 'k-zab-rozwoj-warstwy'], 0.38: ['k-usta-tab-podniebienie'], 0.4: ['k-usta-sluzowka-zujaca'], 0.45: ['k-usta-tab-dno'],
+        0.5: ['k-jezyk-tab'], 0.52: ['k-jezyk-grzbiet'], 0.54: ['k-jezyk-miesnie'], 0.56: ['k-jezyk-nitkowate'], 0.6: ['k-jezyk-grzybowate'], 0.62: ['k-jezyk-zakazenia'],
+        0.68: ['k-jezyk-lisciaste'], 0.75: ['k-jezyk-okolone'], 0.77: ['k-jezyk-ebner'], 0.78: ['k-jezyk-kubek'], 0.79: ['k-jezyk-por'], 0.8: ['k-jezyk-komorki'],
+        0.81: ['k-jezyk-smaki'], 1.0: ['k-gardlo-tab-ciesn']},
+    'p-gardlo': {0.05: ['k-gardlo-migdalek-jezykowy'], 0.1: ['k-gardlo-zapalenie'], 0.17: ['k-gardlo-tab'], 0.25: ['k-gardlo-sluzowka']},
+    'p-przelyk': {0.55: ['k-ogol-warstwy'], 0.58: ['k-ogol-sluzowka'], 0.62: ['k-ogol-podsluzowka'], 0.66: ['k-ogol-miesniowka'], 0.7: ['k-ogol-uklad-jelitowy'], 0.82: ['k-ogol-przydanka']},
+    'p-jelito-czcze': {0.5: ['k-ogol-surowicza'], 0.55: ['k-ogol-krezka']},
+    'p-jelito-krete': {0.5: ['k-ogol-malt'], 0.55: ['k-ogol-iga']},
+    'p-okreznica-poprzeczna': {0.5: ['k-ogol-hirschsprung']},
+}
+_po = {k['id']: k for k in K}
+for tor, d in TOR.items():
+    for s_, ids in d.items():
+        for i in ids:
+            _po[i]['miejsce'].update(tor=tor, s=s_)
+assert all('tor' in k['miejsce'] for k in K), [k['id'] for k in K if 'tor' not in k['miejsce']]

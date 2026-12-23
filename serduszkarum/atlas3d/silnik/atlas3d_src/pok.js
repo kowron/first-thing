@@ -35,11 +35,13 @@ export const Pokarmowy = {
       if (!e.br || e.pusta) continue; const n = e.nr, r = rola[n], b = e.br.bar, naj = this.najN === n || (this.najZ && this.najZ.has(n)), zl = this.zlC[n], K0 = KRYCIE_BAR[b] || [1, 1]; let k = K0[0], bl = 0;
       if (jest) k = r === 5 ? K0[1] : r === 4 || r === 3 ? (e.lt ? 0 : K0[0]) : r === 9 ? (e.lt ? 0 : this.scT ? K0[0] : ogolny ? .14 * Math.min(1, K0[0] * 1.2) : Math.min(K0[0], .55)) : this.scT && !e.lt ? (K0[0] >= 1 ? 1 : K0[0] * .3) : tlo(K0[0]);
       else if (okP && !this.wOkol((A.D[e.id] || {}).r, okP)) k = this.scT ? K0[0] : okP === 'otrzewna' ? Math.min(K0[0], .5) : tlo(K0[0]) * 1.3;
-      if (e.lt && !((r === 5 && !grZ) || naj || zl)) k = 0; if (this.scT && r !== 5 && POWIETRZE.test(b)) k = 0; if (this.scU && this.scU.test(e.id) && (r !== 5 || this.scWl)) k = 0; if (this.scS && r !== 5 && this.scS.test(e.id)) k = Math.min(k, .18); if (this.scP && this.scP.has(e.br.ob)) k = Math.max(k, K0[0]);
-      if (naj || zl) { k = Math.max(k, e.lt ? .9 : Math.min(1, K0[1])); bl = .30; } if (r === 5) bl = e.br.sw ? 1 : .16;       /* sw: część z tej samej tkanki co otoczenie świeci barwą wyróżnienia */ if (this.wzC[n] < .5 && !naj && !zl) k = 0; this.C.celO(e.pk, e.ob, +k.toFixed(3), bl);
+      if (e.lt && !((r === 5 && !grZ) || naj || zl)) k = 0; if (this.scT && r !== 5 && POWIETRZE.test(b)) k = 0; if (this.scU && this.scU.test(e.id) && (r !== 5 || this.scWl)) k = 0; if (this.scS && r !== 5 && this.scS.test(e.id)) k = Math.min(k, .18); if (this.scP && this.scP.has(e.br.ob) && !this.drugaStr(e.str)) k = Math.max(k, K0[0]);
+      if (naj || zl) { k = Math.max(k, e.lt ? .9 : Math.min(1, K0[1])); bl = .30; } if (r === 5) bl = e.br.sw === 1 && !this.wyb.grupa ? 1 : .16;       /* sw 1: część z tej samej tkanki co otoczenie świeci barwą wyróżnienia; 2: tylko na powierzchni przekroju */ if ((this.wzC[n] < .5 && !naj && !zl) || (r && this.drugaStr(e.str))) k = 0; this.C.celO(e.pk, e.ob, +k.toFixed(3), bl);
     }
-    for (const p of this.C.paczki) if (p.odd === 'p') p.d.obiekty.forEach((o, i) => { if (!o.wpis) this.C.celO(p, i, this.scP && this.scP.has(o.id) ? 1 : 0); });
+    for (const p of this.C.paczki) if (p.odd === 'p') p.d.obiekty.forEach((o, i) => { if (!o.wpis) this.C.celO(p, i, this.scP && this.scP.has(o.id) && !this.drugaStr(o.str) ? 1 : 0); });
   },
+  /** scena z polem jedna: dołożone części pokazują się tylko po wybranej stronie (np. warstwy policzka) */
+  drugaStr(s) { const w = this.wyb; return !!(this.scJ && w && s !== 'S' && s !== (w.str === 'S' ? 'L' : w.str)); },
   /** sąsiad wybranego narządu nie dostaje kropki leżącej na tym narządzie (szklista wątroba przed żołądkiem wyglądałaby jak podpis żołądka) */
   naWybranym(p) { const w = this.wyb; if (this.A.k !== 'p' || !w || this.rola[p.n] !== 9) return false; const K = this.K, O = K.P, q = K.zEkranu(p.x, p.y, 1000), D = [q[0] - O[0], q[1] - O[1], q[2] - O[2]], l = Math.hypot(...D); for (let i = 0; i < 3; i++) D[i] /= l; for (const n of w.nry) { const e = this.A.E[n]; if (e.br && !e.lt && !e.pusta && e.pk.d.obiekty[e.ob].krO > .3 && this.promien(e, O, D, null)) return true; } return false; },
   /** czy bryły pozycji id są jeszcze w drodze (paczki doczytywane na żądanie) */

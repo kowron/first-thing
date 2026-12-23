@@ -36,17 +36,22 @@ void main(){ float pch; float f=zwez(aUv.z,aOs.w,pch); vec3 os=position+aOs.xyz;
 /** Ściana. kafel/kafel2: mapy powierzchni (kafel2 mieszany przez aMix.a), skala: ile kafli na jednostkę uv, tresc: wstawka GLSL (zmienia alb, N, mokro, prze, ao). */
 export function materialSciany(o = {}) {
   const u = { ...W, uFale: { value: o.fale || [0, 1, 2, 3].map(() => new THREE.Vector4(-999, 1, 0, 0)) }, tA: { value: o.kafel ? kafle[o.kafel]() : null }, tB: { value: kafle[o.kafel2 || o.kafel || 'pola']() }, tC: { value: o.kafel3 ? kafle[o.kafel3]() : null }, uSk: { value: new THREE.Vector4(o.skala || .125, o.skala2 || o.skala || .125, o.sila ?? 1, o.sila2 ?? o.sila ?? 1) }, uZbl: { value: 0 }, uZblM: { value: 0 }, uBrz: { value: o.brzeg || v3(1, .5, .44) }, uDziury: { value: [0, 1, 2].map(() => new THREE.Vector4(-999, 0, 0, 0)) }, uObw: { value: o.obwod || 24 }, uFar: { value: kol(o.rowek || '#a8323c') }, ...(o.zmienne || {}) }; u.tRozne.value ||= kafle.rozne();
-  return new THREE.ShaderMaterial({ uniforms: u, side: o.strona ?? THREE.FrontSide, defines: { ...(o.plyn ? { PLYN: 1 } : {}), ...(o.kafel3 ? { ZBLIZ: 1 } : {}), ...(o.def || {}) }, vertexShader: GLSL_ODK + VERT, fragmentShader: `${GLSL_SW} uniform sampler2D tA,tB,tC; uniform vec4 uSk; uniform float uZbl,uZblM,uObw;${o.kafel3 ? ' uniform vec3 uBrz;' : ''} uniform vec4 uDziury[3]; uniform vec3 uFar;
+  return new THREE.ShaderMaterial({ uniforms: u, side: o.strona ?? THREE.FrontSide, defines: { ...(o.plyn ? { PLYN: 1 } : {}), ...(o.kafel3 ? { ZBLIZ: 1 } : {}), ...(o.kafel2 ? { DWA: 1 } : {}), ...(o.dziury ? { DZIURY: 1 } : {}), ...(o.def || {}) }, vertexShader: GLSL_ODK + VERT, fragmentShader: `${GLSL_SW} uniform sampler2D tA,tB,tC; uniform vec4 uSk; uniform float uZbl,uZblM,uObw;${o.kafel3 ? ' uniform vec3 uBrz;' : ''} uniform vec4 uDziury[3]; uniform vec3 uFar;
 #ifdef PLYN
 varying float vPoz;
 #endif
 varying vec3 vP,vN,vT,vBar,vUv; varying vec4 vMix; varying float vTh;
 ${o.funkcje || ''}
 void main(){ vec3 V=normalize(cameraPosition-vP), N=normalize(vN), T=normalize(vT-N*dot(vN,vT)), B=cross(T,N); float ao=vMix.g, mokro=.55+.45*vMix.b, prze=vMix.b; vec3 alb=vBar,Nw=N; float brzeg=0., odl=length(cameraPosition-vP);
+ #ifdef DZIURY
  for(int i=0;i<3;i++){ vec4 z=uDziury[i]; if(z.z>0.){ vec2 d=vUv.xy-z.xy; d.y-=uObw*floor(d.y/uObw+.5); float a=length(d*vec2(1.,z.w)); if(a<z.z) discard; brzeg=max(brzeg,smoothstep(z.z*2.1,z.z,a)); } }
+ #endif
  vec4 t=vec4(.5,.5,.5,0.); float w=vMix.a;
  #ifndef BEZKAFLA
- vec4 a=texture2D(tA,vUv.xy*uSk.x), b=texture2D(tB,vUv.xy*uSk.y); vec3 na=vec3((a.xy-.5)*2.*uSk.z,0.), nb=vec3((b.xy-.5)*2.*uSk.w,0.); vec2 nn=mix(na.xy,nb.xy,w); t=mix(a,b,w);
+ t=texture2D(tA,vUv.xy*uSk.x); vec2 nn=(t.xy-.5)*2.*uSk.z;
+ #ifdef DWA
+ vec4 b=texture2D(tB,vUv.xy*uSk.y); nn=mix(nn,(b.xy-.5)*2.*uSk.w,w); t=mix(t,b,w);
+ #endif
  Nw=normalize(N+(T*nn.x+B*nn.y)*.45); N=normalize(N+T*nn.x+B*nn.y);
  #endif
  vec2 uO=vec2(1.,1./uObw); vec4 r=texture2D(tRozne,vUv.xy*vec2(.031,1.)*uO), r2=texture2D(tRozne,vUv.xy*vec2(.12,floor(uObw*.13+.5))*uO);
@@ -56,7 +61,7 @@ void main(){ vec3 V=normalize(cameraPosition-vP), N=normalize(vN), T=normalize(v
  #endif
  brzeg*=1.-uZblM; alb=mix(alb,alb*uFar*.55,brzeg); ao*=1.-.55*brzeg;
  #ifdef PLYN
- float pod=smoothstep(.12,-.05,vPoz); mokro=mix(mokro,.3,pod); float kau=texture2D(tRozne,vUv.xy*.11+vec2(uCzas*.02,uCzas*.013)).a*texture2D(tRozne,vUv.xy*.083-vec2(uCzas*.017,uCzas*.021)).a; alb=mix(alb,alb*mix(vec3(1.),uWodaK*1.5,.40),pod); 
+ float pod=smoothstep(.12,-.05,vPoz), kau=0.; mokro=mix(mokro,.3,pod); if(pod>.01) kau=texture2D(tRozne,vUv.xy*.11+vec2(uCzas*.02,uCzas*.013)).a*texture2D(tRozne,vUv.xy*.083-vec2(uCzas*.017,uCzas*.021)).a; alb=mix(alb,alb*mix(vec3(1.),uWodaK*1.5,.40),pod); 
  #endif
  vec3 c=swiatlo2(alb,N,Nw,V,vP,ao,mokro,prze);
  #ifdef PLYN
@@ -72,33 +77,33 @@ export function tlo() { const m = new THREE.Mesh(new THREE.SphereGeometry(100, 2
 /** Kosmki (jedno rysowanie na odcinek i poziom szczegółu): kołyszą się, rozchylają przed maskotką. */
 export function materialKosmkow(o = {}) {
   return new THREE.ShaderMaterial({ uniforms: { ...W, uFale: { value: o.fale }, uK1: { value: kol(o.dol || '#b8434a') }, uK2: { value: kol(o.gora || '#ffc2a4') }, uZlot: { value: kol('#f3c35c') }, uNiv: { value: 1 } }, side: THREE.FrontSide,
-    vertexShader: GLSL_ODK + `uniform vec3 uMask; uniform float uCzas; attribute vec4 aI0,aI1,aI2; varying vec3 vP,vN; varying vec4 vI; varying float vH;
-void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI2.w,0.,pch); vec3 baza=aI0.xyz+n*(1.-f)*aI2.z; vec3 x=normalize(cross(n,vec3(.31,.77,.55))), z=cross(n,x); float c=cos(aI2.x), s=sin(aI2.x); vec3 X=x*c+z*s, Z=z*c-x*s;
+    vertexShader: GLSL_ODK + `uniform vec3 uMask; uniform float uCzas; attribute vec4 aI0,aI1,aI2,aI3; varying vec3 vP,vN; varying vec4 vI; varying float vH;
+void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI2.w,0.,pch); vec3 baza=aI0.xyz+aI3.xyz*(1.-f)*aI2.z; vec3 x=normalize(cross(n,vec3(.31,.77,.55))), z=cross(n,x); float c=cos(aI2.x), s=sin(aI2.x); vec3 X=x*c+z*s, Z=z*c-x*s;
  float h=aI1.w, w=aI0.w; vec3 p=baza+(X*position.x+Z*position.z)*w+n*t*h; vec3 N=normalize(X*normal.x+Z*normal.z+n*normal.y*.55);
  vec4 b=modelMatrix*vec4(baza,1.), q=modelMatrix*vec4(p,1.); vec3 m=normalize(mat3(modelMatrix)*n); float H=length(mat3(modelMatrix)*n)*h; float fa=aI2.x*3.+dot(b.xyz,vec3(.9,.7,.8));
  vec3 od=normalize(mat3(modelMatrix)*X)*sin(uCzas*1.6+fa)*.10+normalize(mat3(modelMatrix)*Z)*cos(uCzas*1.15+fa*1.7)*.08; vec3 d=b.xyz-uMask; d-=m*dot(d,m); float l=length(b.xyz-uMask), nac=smoothstep(1.05,.25,l); od+=normalize(d+1e-4)*nac*1.15; q.xyz+=(od*t*t-m*nac*t*t*.42)*H;
  vP=q.xyz; vN=normalize(mat3(modelMatrix)*N+od*.6*t); vI=vec4(t,aI2.y,aI2.x,nac); vH=pch; gl_Position=projectionMatrix*viewMatrix*q; }`,
     fragmentShader: GLSL_SW + `uniform vec3 uK1,uK2,uZlot; varying vec3 vP,vN; varying vec4 vI; varying float vH; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); float t=vI.x; vec3 a=mix(uK1*.55,uK1*1.35,smoothstep(0.,.45,t)); a=mix(a,uK2,smoothstep(.25,1.05,t)); a*=.74+.42*vI.y; float ao=mix(.22,1.,smoothstep(0.,.8,t));
  float gob=smoothstep(.80,.9,texture2D(tRozne,vec2(vI.z*2.1+dot(N,vec3(.5,.2,.7))*.35,t*.45+vI.y)).g); a=mix(a,vec3(1.,.95,.86),gob*.55*smoothstep(.1,.4,t));
- vec3 c=swiatlo(a,N,V,vP,ao,.75,1.); float nv=max(dot(N,V),0.); c+=vec3(1.,.25,.2)*pow(nv,2.)*.10*ao; c+=uGlow*pow(1.-nv,2.5)*.30*ao*a; gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
+ vec3 c=swiatlo(a,N,V,vP,ao,.75,1.); float nv=max(dot(N,V),0.); c+=vec3(1.,.25,.2)*pow(nv,2.)*.10*ao; c+=uGlow*pow(1.-nv,2.)*.42*ao*a; c=mix(c,c*vec3(1.08,.86,.86),.6*(1.-nv)*t); gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
  #include <colorspace_fragment>
 }` });
 }
 /** bryła kosmka: listek (dwunastnica) albo palec; w: spłaszczenie; boki × piętra */
 export function bryla_kosmka(boki, T, plaski = .55, szer = .5, garb = .12) { // T: wysokości pięter
-  const p = [], n = [], ix = [], pr = t => szer * (t < .55 ? 1.02 - .10 * t : .965 * Math.sqrt(Math.max(0, 1 - ((t - .55) / .45) ** 2.4))) * (1 + .35 * Math.exp(-t * 11));
+  const p = [], n = [], ix = [], pr = t => szer * (t < .5 ? .90 + .16 * t : .98 * Math.sqrt(Math.max(0, 1 - ((t - .5) / .5) ** 3.4))) * (1 + .35 * Math.exp(-t * 11));
   for (const t of T) { const r = pr(t), sp = Math.max(0, (pr(t - .02) - pr(t + .02)) / .04) * .55; for (let j = 0; j < boki; j++) { const a = j / boki * Math.PI * 2, x = Math.cos(a), z = Math.sin(a); p.push(x * r + garb * t * t, t, z * r * plaski); const nx = x * plaski, l = Math.hypot(nx, z) || 1; n.push(nx / l, sp, z / l) } }
-  p.push(garb, 1, 0); n.push(.1, 2.2, 0); const pi = T.length, top = pi * boki; for (let i = 0; i < pi; i++) for (let j = 0; j < boki; j++) { const a = i * boki + j, b = i * boki + (j + 1) % boki; if (i < pi - 1) ix.push(a, a + boki, b, b, a + boki, b + boki); else ix.push(a, top, b) }
+  p.push(garb, .985, 0); n.push(.1, 2.2, 0); const pi = T.length, top = pi * boki; for (let i = 0; i < pi; i++) for (let j = 0; j < boki; j++) { const a = i * boki + j, b = i * boki + (j + 1) % boki; if (i < pi - 1) ix.push(a, b, a + boki, b, b + boki, a + boki); else ix.push(a, b, top) }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(n, 3)); g.setIndex(ix); return g;
 }
 /** Ciecz: poziome lustro w ramie rury; głębokość na brzegu miękko znika. */
 export function materialCieczy(o = {}) {
-  return new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: { ...W, uK: { value: kol(o.barwa || '#c8bf55') }, uSk: { value: o.skala || .14 } }, vertexShader: `attribute float aGl; attribute vec2 aUw; uniform float uCzas; varying vec3 vP; varying float vG; varying vec2 vU; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; vG=aGl; vU=aUw; gl_Position=projectionMatrix*viewMatrix*w; }`,
-    fragmentShader: GLSL_SW + `uniform vec3 uK; uniform float uSk; varying vec3 vP; varying float vG; varying vec2 vU; void main(){ if(vG<0.) discard; vec3 V=normalize(cameraPosition-vP); float od=length(cameraPosition-vP), zan=1./(1.+od*.10); vec2 a=texture2D(tRozne,vU*uSk+vec2(uCzas*.018,uCzas*.011)).rg, b=texture2D(tRozne,vU*uSk*2.3-vec2(uCzas*.022,-uCzas*.015)).rg; vec2 n=(a+b-1.); 
- vec2 md=vP.xz-uMask.xz; float ml=length(vP-uMask); vec3 T1=normalize(cross(uGora,vec3(.37,.21,.9))),T2=cross(uGora,T1); float fala=sin(ml*7.-uCzas*7.)*exp(-ml*1.1)*.5; vec3 N=normalize(uGora+T1*(n.x*.5*zan+fala*.4)+T2*(n.y*.5*zan+fala*.4)); float strona=sign(dot(uGora,V)); if(strona<0.) N=-N;
- float fr=pow(1.-max(dot(N,V),0.),4.); vec3 R=reflect(-V,N); float okno=smoothstep(.2,.9,abs(dot(R,uGora))), sp=pow(max(dot(N,normalize(uKlucz+V)),0.),160.); vec3 l=normalize(uLat-vP); float sl=pow(max(dot(N,normalize(l+V)),0.),90.)/(1.+dot(uLat-vP,uLat-vP)*.03);
- vec3 c=uK*(uNieboG*.40+.10)+uK*uKolKlucz*.25+(uNieboG*okno*.45+uMgla*.75)*fr+uKolKlucz*sp*1.8+uKolLat*sl*1.2; float g=smoothstep(0.,.9,vG); float pian=smoothstep(.17,.02,vG)*(.35+.65*smoothstep(.45,.7,a.r)); c=mix(c,uNieboG*.95,pian*.55);
- float al=mix(.08,.46,g); al=max(al,fr*.85)*smoothstep(0.,.06,vG); al=max(al,pian*.6); if(strona<0.) al=.35+.4*fr; c=zamgl(wyjscie(c),vP); gl_FragColor=vec4(c,min(1.,al+min(1.,sp+sl)));
+  return new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: { ...W, uK: { value: kol(o.barwa || '#c8bf55') }, uSk: { value: o.skala || .14 } }, vertexShader: `attribute float aGl; attribute vec2 aUw; attribute vec3 aGora; uniform float uCzas; varying vec3 vP,vG0; varying float vG; varying vec2 vU; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; vG=aGl; vU=aUw; vG0=normalize(mat3(modelMatrix)*aGora); gl_Position=projectionMatrix*viewMatrix*w; }`,
+    fragmentShader: GLSL_SW + `uniform vec3 uK; uniform float uSk; varying vec3 vP,vG0; varying float vG; varying vec2 vU; void main(){ if(vG<0.) discard; vec3 V=normalize(cameraPosition-vP), G=normalize(vG0); if(dot(G,V)<0. && uPodWoda<.4) discard; float od=length(cameraPosition-vP), zan=1./(1.+od*.10); vec2 a=texture2D(tRozne,vU*uSk+vec2(uCzas*.018,uCzas*.011)).rg, b=texture2D(tRozne,vU*uSk*2.3-vec2(uCzas*.022,-uCzas*.015)).rg; vec2 n=(a+b-1.); 
+ vec2 md=vP.xz-uMask.xz; float ml=length(vP-uMask); vec3 T1=normalize(cross(G,vec3(.37,.21,.9))),T2=cross(G,T1); float fala=sin(ml*7.-uCzas*7.)*exp(-ml*1.1)*.5; vec3 N=normalize(G+T1*(n.x*.5*zan+fala*.4)+T2*(n.y*.5*zan+fala*.4)); float strona=sign(dot(G,V)); if(strona<0.) N=-N;
+ float fr=pow(1.-max(dot(N,V),0.),4.); vec3 R=reflect(-V,N); float okno=smoothstep(.2,.9,abs(dot(R,G))), sp=pow(max(dot(N,normalize(uKlucz+V)),0.),160.); vec3 l=normalize(uLat-vP); float sl=pow(max(dot(N,normalize(l+V)),0.),90.)/(1.+dot(uLat-vP,uLat-vP)*.03);
+ vec3 c=uK*(uNieboG*.40+.10)+uK*uKolKlucz*.25+(uNieboG*okno*.45+uMgla*.75)*fr+uKolKlucz*sp*.75+uKolLat*sl*.5; float g=smoothstep(0.,.9,vG); float pian=smoothstep(.17,.02,vG)*(.35+.65*smoothstep(.45,.7,a.r)); c=mix(c,uNieboG*1.25,pian*.40);
+ float al=mix(.08,.46,g); al=max(al,fr*.85)*smoothstep(0.,.06,vG); al=max(al,pian*.35); al*=smoothstep(0.,.16,dot(G,V)); if(strona<0.) al=.35+.4*fr; c=zamgl(wyjscie(c),vP); gl_FragColor=vec4(c,min(1.,al+min(.5,sp*.5+sl*.4)));
  #include <colorspace_fragment>
 }` });
 }

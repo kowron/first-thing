@@ -4,11 +4,13 @@
 import sys, os, time, pickle; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from us_pola import *; import us_pola, nar_p, wlokna; from nar_p import Region; import zol_wlokna as WL; from baza import rura as rura0
 t0 = time.time(); R = Region('usta'); D2 = R.paczka(2); Q = pickle.load(open(T3+'/cache/us_pola.pkl', 'rb')); W, Pl = Q['W'], Q['Pl']; pole_ = np.load(T3+'/cache/us_pola.npz'); WLK = {}; G = {}
+SW_ = ('warga', 'droga', 'sluzowka', 'krete', 'dziaslo', 'jezyk', 'miazga')
 def B(id_, st, m, bar, p2=0, tlo=0, i=None, cel=1200, bl=.3, **k):
+    if k.get('lt') and bar in SW_ and not tlo: k.setdefault('sw', 1)          # część z tej samej tkanki co otoczenie: po wyborze barwa wyróżnienia (silnik)
     v, t = np.asarray(m[0], 'f8'), np.asarray(m[1], 'i8')
     if len(m) > 2: WLK[id_] = (cKDTree(v), np.asarray(m[2], float), dict(sz=int(min(255, m[3])), dl=int(min(255, m[4]))))
     if not len(t): print('PUSTE', id_); return
-    if p2 and cel < 1e6 and id_ not in ('us-swiatlo',): cel, bl = max(60, int(cel*.43)), bl*1.85          # drugi budżet trójkątów
+    if p2 and cel < 1e6 and id_ not in ('us-swiatlo',): cel, bl = max(60, int(cel*.35)), bl*2.05          # drugi budżet trójkątów
     if cel < 1e6 and len(t) <= cel: cel = 10**7
     if cel >= 1e6: bl = .005
     G[id_] = (v, t, bar); (D2 if p2 else R).bryla(id_, st, v, t, bar, w=i, tlo=tlo, cel=cel, bl=bl, l=LU, **k)
@@ -17,6 +19,19 @@ def ob(id_, S_, *F, cel=260, d=.35, st='S', bar='obszar', bl=.2, **k):
     v, t = tnij(*S_, *F)
     if not len(t): print('PUSTY OBSZAR', id_); return
     k_, l = skladowe(v, t); c = np.bincount(l, minlength=k_); v, t = zwarta(v, t[c[l] >= .12*c.max()]); B(id_, st, (odsun(v, t, d), t), bar, p2=1, lt=1, p=3, cel=cel, bl=bl, **k)
+def dl_(P, r):
+    """odległość od łamanej P (X, y, z) minus promień r (w węzłach): funkcja punktów siatki"""
+    P = np.asarray(P, float); r = np.broadcast_to(np.asarray(r, float), (len(P),)); Q = rown(krzywa(P, .6), max(12, 4*len(P))); u = np.linspace(0, 1, len(Q)); s_ = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]; rr = np.interp(u, s_/s_[-1], r)
+    def f(v):
+        X = v-[M, 0, 0]; w = np.full(len(X), 1e9)
+        for a, b, ra, rb in zip(Q[:-1], Q[1:], rr[:-1], rr[1:]): e = b-a; t = np.clip((X-a)@e/max(e@e, 1e-9), 0, 1); w = np.minimum(w, np.linalg.norm(X-a-t[:, None]*e, axis=1)-ra-(rb-ra)*t)
+        return w
+    return f
+def pas(id_, P, r, *F, cel=220, d=.3, st='S', **k): ob(id_, E['swiatlo_od'], dl_(P, r), *F, cel=cel, d=d, st=st, bl=.08, **k)          # łatka na ścianie światła wzdłuż linii P
+KOTW = []
+def kot(id_, m, p, st='LP'):
+    """miejsce podpisu: najbliższy punkt siatki m (maleńki punkt, na którym staje kropka)"""
+    q, _, n = Pw(np.asarray(m[0], 'f8'), np.asarray(m[1], 'i8')).naj([p]); KOTW.append((id_, st, q[0]+n[0]*.15, n[0]))
 def pol(m): v, t = m; c = v[t].mean(1)[:, 0] > M; return zwarta(v, t[c])
 def wzor(m, cel, bl=.25): r = uprosc([(np.asarray(m[0], 'f8'), np.asarray(m[1], 'i8'), cel, bl, .5)])[0]; return zgrzej(np.asarray(r[0], 'f8'), np.asarray(r[1], 'i8'), 1e-4)
 def oba(m):
@@ -29,19 +44,20 @@ PRZEG = ['lemiesz', 'kosc-sitowa', 'malzowina-dolna']; JAMY = ['p-jama-gardla', 
 BROD = ['p-brodawki-nitkowate', 'p-brodawki-stozkowate', 'p-brodawki-grzybowate', 'p-brodawki-okolone', 'p-brodawki-lisciaste', 'p-mieszki-jezykowe', 'p-wal-kolisty']; U_GORA = ['p-podniebienie-twarde', 'p-podniebienie-miekkie', 'p-luk-jezykowo-podniebienny', 'p-luk-gardlowo-podniebienny', 'p-migdalek-podniebienny', 'p-dziaslo-gorne', 'p-zeby', 'zeby-gorne']; U_DOL = ['p-dziaslo-dolne', 'zeby-dolne']; ZW_ = ['p-zwieracz-gorny', 'p-zwieracz-srodkowy', 'p-zwieracz-dolny', 'p-szew-gardla', 'p-przestrzen-pozagardlowa']; U_TYL = ['p-gardlo', 'p-m-gardlowo-podniebienny', 'p-m-rylcowo-gardlowy', 'p-m-trabkowo-gardlowy']+ZW_
 MPOD = ['p-m-dzwigacz-podniebienia', 'p-m-naprezacz-podniebienia', 'p-m-jezykowo-podniebienny', 'p-m-gardlowo-podniebienny', 'p-m-jezyczka', 'p-m-trabkowo-gardlowy']; MWN = MPOD+['p-m-brodkowo-jezykowy', 'p-m-gnykowo-jezykowy', 'p-m-rylcowo-jezykowy', 'p-m-podluzny-gorny', 'p-m-podluzny-dolny', 'p-m-poprzeczny-jezyka', 'p-m-pionowy-jezyka', 'p-m-rylcowo-gardlowy']; kk = 12.8/114; nr_ = np.hypot(1, kk); OTP = [0, round(-1/nr_, 5), round(-kk/nr_, 5), round((-103.9+kk*1500)/nr_, 3)]
 _sw = uprosc([(W['swiatlo'][0], W['swiatlo'][1], 60000, .08, .5)])[0]; _sw = zgrzej(np.asarray(_sw[0], 'f8'), np.asarray(_sw[1], 'i8'), 1e-4); swo = (_sw[0], _sw[1][:, ::-1]); zL = Pw(*_sw); strop = lambda y: zL.rzut((M, y, 1492), (0, 0, 1))[0]
-E = dict(oba=oba, probka=probka, swiatlo_od=swo, zL=zL, strop=strop, G=G, R=R, B=B, D2=D2, Pl=Pl, W=W, pole=pole_, ob=ob, pol=pol, wzor=wzor, J=wzor(W['jezyk'], 2300, .16), Jp=gf(pole_['J'].astype('f4'), .5), S_=_S(), rura=lambda P, r, n: (lambda q: (q[0].astype('f8'), q[1].astype('i8')))(rura0(np.array(P), np.array(r), n)), BROD=BROD, U_GORA=U_GORA, U_DOL=U_DOL, U_TYL=U_TYL, ZW_=ZW_, U_BOK=['p-m-policzkowy'], U_WN=JAMY+['p-m-gnykowo-jezykowy_'], M_ZEW=['p-m-brodkowo-jezykowy', 'p-m-gnykowo-jezykowy', 'p-m-rylcowo-jezykowy'],
-    ST=dict(tnij=[1, 0, 0, -1.4], ukryj=PRZEG+BROD+MWN), CN=dict(tnij=[1, 0, 0, -1.4], ukryj=PRZEG+MWN), OT=dict(tnij=OTP, ukryj=JAMY+MWN), OT1=dict(tnij=[*OTP[:3], round((-106.5+kk*1500)/nr_, 3)], ukryj=JAMY+MWN), DO=dict(mm=44, ukryj=U_GORA+U_TYL+MPOD, pokaz=['us-naglosnia', 'p-mieszki-jezykowe', 'p-jezyk']), CZ=dict(tnij=[0, 1, 0, 146.5], ukryj=BROD+MWN), CZ1=dict(tnij=[1, 0, 0, -1.4], ukryj=PRZEG+BROD+['p-jezyk', 'p-zeby', 'zeby']),
-    OD=dict(mm=82, ukryj=['p-jezyk', 'p-dziaslo-dolne', 'zuchwa', 'zeby-dolne', 'p-gardlo']+BROD+ZW_, pokaz=['p-dziaslo-gorne', 'p-podniebienie-twarde', 'p-podniebienie-miekkie', 'p-luk-jezykowo-podniebienny', 'p-luk-gardlowo-podniebienny', 'p-migdalek-podniebienny', 'p-jezyczek']))
-E['FA'] = dict(mm=72, ukryj=['p-jezyk', 'p-dziaslo-dolne', 'p-dziaslo-gorne', 'zuchwa', 'p-zeby', 'zeby']+BROD, pokaz=['us-jezyk-opuszczony', 'us-gardlo-tyl', 'p-podniebienie-twarde', 'p-podniebienie-miekkie', 'p-jezyczek', 'p-luk-jezykowo-podniebienny', 'p-luk-gardlowo-podniebienny', 'p-migdalek-podniebienny'])
+E = dict(kot=kot, pas=pas, oba=oba, probka=probka, swiatlo_od=swo, zL=zL, strop=strop, G=G, R=R, B=B, D2=D2, Pl=Pl, W=W, pole=pole_, ob=ob, pol=pol, wzor=wzor, J=wzor(W['jezyk'], 2050, .18), Jp=gf(pole_['J'].astype('f4'), .5), S_=_S(), rura=lambda P, r, n: (lambda q: (q[0].astype('f8'), q[1].astype('i8')))(rura0(np.array(P), np.broadcast_to(np.array(r, float), (len(P),)), n)), BROD=BROD, U_GORA=U_GORA, U_DOL=U_DOL, U_TYL=U_TYL, ZW_=ZW_, U_BOK=['p-m-policzkowy'], U_WN=JAMY+['p-m-gnykowo-jezykowy_'], M_ZEW=['p-m-brodkowo-jezykowy', 'p-m-gnykowo-jezykowy', 'p-m-rylcowo-jezykowy'],
+    ST=dict(tnij=[1, 0, 0, -1.4], ukryj=PRZEG+BROD+MWN), CN=dict(tnij=[1, 0, 0, -1.4], ukryj=PRZEG+MWN), OT=dict(tnij=OTP, ukryj=JAMY+MWN+['p-przelyk']), OT2=dict(tnij=[*OTP[:3], round((-117.5+kk*1500)/nr_, 3)], ukryj=JAMY+MWN+['p-przelyk']), OT1=dict(tnij=[*OTP[:3], round((-106.5+kk*1500)/nr_, 3)], ukryj=JAMY+MWN+['p-przelyk']), DO=dict(mm=36, ukryj=U_GORA+U_TYL+MPOD, pokaz=['us-dolki', 'us-naglosnia', 'p-mieszki-jezykowe', 'p-jezyk']), CZ=dict(tnij=[0, 1, 0, 146.5], ukryj=BROD+MWN), CZ1=dict(tnij=[1, 0, 0, -1.4], ukryj=PRZEG+BROD+['p-jezyk', 'p-zeby', 'zeby']),
+    OD=dict(mm=82, ukryj=['p-jezyk', 'p-dziaslo-dolne', 'zuchwa', 'zeby-dolne', 'p-gardlo']+BROD+ZW_, pokaz=['p-dziaslo-gorne', 'p-podniebienie-twarde', 'p-podniebienie-miekkie', 'p-luk-jezykowo-podniebienny', 'p-luk-gardlowo-podniebienny', 'p-migdalek-podniebienny', 'p-jezyczek', 'us-bok', 'ZGORNE']))
+E['FA'] = dict(mm=72, ukryj=['p-jezyk', 'p-dziaslo-dolne', 'p-dziaslo-gorne', 'zuchwa', 'p-zeby', 'zeby']+BROD, pokaz=['us-bok', 'us-jezyk-opuszczony', 'us-gardlo-tyl', 'p-podniebienie-twarde', 'p-podniebienie-miekkie', 'p-jezyczek', 'p-luk-jezykowo-podniebienny', 'p-luk-gardlowo-podniebienny', 'p-migdalek-podniebienny'])
 B('p-jezyk', 'S', E['J'], 'jezyk', p=1, cel=1e7, widok=[38, 30]); import us_jezyk, us_gardlo, us_usta
 us_jezyk.dodaj(E); print('język', round(time.time()-t0), 's'); us_gardlo.dodaj(E); print('gardło', round(time.time()-t0), 's'); us_usta.dodaj(E); print('usta', round(time.time()-t0), 's')
 # ——— tła scen: światło (przekroje), nagłośnia, język przyciśnięty ku dołowi, tylna ściana gardła widziana przez cieśń
-B('us-swiatlo', 'S', W['swiatlo'], 'jama', p2=0, tlo=1, cel=6500, bl=.65); B('us-naglosnia', 'S', zodd('o-naglosnia'), 'sluzowka', p2=1, tlo=1, cel=700, bl=.1)
+B('us-swiatlo', 'S', W['swiatlo'], 'jama', p2=0, tlo=1, cel=5800, bl=.7); B('us-naglosnia', 'S', zodd('o-naglosnia'), 'sluzowka', p2=1, tlo=1, cel=700, bl=.1)
 v = E['J'][0].copy(); u = np.clip((-112-v[:, 1])/24, 0, 1); u = u*u*(3-2*u); v[:, 2] -= 12.5*u*np.clip((v[:, 2]-1434)/22, 0, 1); B('us-jezyk-opuszczony', 'S', (v, E['J'][1]), 'jezyk', p2=1, tlo=1, cel=900, bl=.35)
 ts = tnij(*W['w-sluzowa'], lambda q: q[:, 2]-1476, lambda q: 1434-q[:, 2], lambda q: -103-q[:, 1]); B('us-gardlo-tyl', 'S', ts, 'sluzowka', p2=1, tlo=1, cel=420, bl=.3)
+bok_ = [krzywa([(M+x+4.2*np.clip((-122-y)/10, 0, 1)-2.*np.clip((y+106)/8, 0, 1), y, z) for z, x in ((1442.5, 18.4), (1448, 19.4), (1454, 19.9), (1460, 19.5), (1465.5, 18.2), (1470, 15.6), (1472.5, 12.4))], 1.2) for y in np.linspace(-133, -98, 13)]; B('us-bok', 'LP', plachta(bok_, 1.4, .9), 'sluzowka', p2=1, tlo=1, cel=760, bl=.25)          # boczna ściana cieśni gardła, w którą wtapiają się łuki i brzeg podniebienia
 # ——— sceny pozycji zbiorczych
 SC = R.scena; ST, OT = E['ST'], E['OT']; WK = JAMY+E['MP']+E['M_ZEW']+['p-m-podluzny-dolny', 'p-m-podluzny-gorny', 'p-m-poprzeczny-jezyka', 'p-m-pionowy-jezyka', 'p-m-policzkowy', 'p-przestrzen-pozagardlowa', 'p-m-rylcowo-gardlowy']
-B('p-jama-ustna', 'S', W['j-usta'], 'otrzewna', p2=1, p=2, lt=1, cel=1500, bl=.4, widok=[-90, 4]); SC('p-jama-ustna', tnij=ST['tnij'], widok=[-90, 4], mm=120, ukryj=PRZEG+WK+BROD); SC('p-podniebienie', widok=[0, -70], **{**E['OD'], 'mm': 88, 'ukryj': E['OD']['ukryj']+E['MP']}); SC('p-wargi', widok=[24, 6], mm=88, ukryj=['p-warga-czesc-skorna', 'p-warga-czesc-sluzowa', 'p-warga-czesc-kosmkowata', 'p-rynienka-wargowa', 'p-guzek-wargi-gornej', 'p-m-okrezny-ust', 'p-gruczoly-wargowe'], pokaz=['p-warga-gorna', 'p-warga-dolna', 'p-warga-czesc-posrednia']); SC('p-policzki', widok=[74, 6], mm=100, ukryj=['zwacz', 'slinianka-przyuszna', 'szeroki-szyi'], pokaz=['p-policzek-skora', 'p-poduszeczka-tluszczowa', 'p-powiez-policzkowo-gardlowa', 'p-gruczoly-policzkowe', 'p-gruczoly-trzonowe', 'p-policzek-blona-sluzowa']); SC('p-dziasla', widok=[24, 4], mm=88, pokaz=['p-zeby'])
+B('p-jama-ustna', 'S', W['j-usta'], 'otrzewna', p2=1, p=2, lt=1, cel=1500, bl=.4, widok=[-90, 4]); SC('p-jama-ustna', tnij=ST['tnij'], widok=[-90, 4], mm=120, ukryj=PRZEG+WK+BROD); SC('p-podniebienie', widok=[0, -70], **{**E['OD'], 'mm': 88, 'ukryj': E['OD']['ukryj']+E['MP']}); SC('p-wargi', widok=[24, 6], mm=88, ukryj=['p-bruzda-nosowo-wargowa', 'p-bruzda-brodkowo-wargowa', 'p-katy-ust', 'p-szpara-ustna', 'p-mm-proste-wargi', 'p-kolo-tetnicze-ust', 'p-ciesn-gardla', 'p-warga-czesc-skorna', 'p-warga-czesc-sluzowa', 'p-warga-czesc-kosmkowata', 'p-rynienka-wargowa', 'p-guzek-wargi-gornej', 'p-m-okrezny-ust', 'p-gruczoly-wargowe'], pokaz=['p-warga-czesc-posrednia']); SC('p-policzki', widok=[74, 6], mm=100, jedna=1, ukryj=['zwacz', 'slinianka-przyuszna', 'szeroki-szyi'], pokaz=['p-policzek-skora', 'p-poduszeczka-tluszczowa', 'p-powiez-policzkowo-gardlowa', 'p-gruczoly-policzkowe', 'p-gruczoly-trzonowe', 'p-policzek-blona-sluzowa']); SC('p-dziasla', widok=[24, 4], mm=88, pokaz=['p-zeby'])
 SC('p-okolica-podjezykowa', **{k: v for k, v in E['PU'].items()}); SC('p-przepona-jamy-ustnej', widok=[24, -42], mm=95, szklo=['zuchwa', 'p-dziaslo-dolne'], ukryj=['p-jezyk']+U_GORA+BROD); SC('p-brodawki-jezykowe', widok=[0, 58], mm=62, ukryj=U_GORA, pokaz=['us-naglosnia', 'p-jezyk']); SC('p-faldy-jezykowo-naglosniowe', widok=[172, 52], **E['DO']); SC('p-gruczoly-jezyka', widok=[70, 16], mm=78, szklo=['p-jezyk'], ukryj=U_GORA+BROD+U_DOL)
 MZ = dict(mm=100, ukryj=['p-jezyk', 'p-dziaslo-dolne', 'p-dziaslo-gorne']+U_GORA+BROD, szklo=['zuchwa', 'p-zeby', 'zeby', 'szczeka', 'slinianka', 'p-slinianki', 'p-m-zuchwowo-gnykowy'])
 SC('p-miesnie-jezyka', widok=[80, 8], **{**MZ, 'ukryj': MZ['ukryj']+['p-m-poprzeczny-jezyka', 'p-m-pionowy-jezyka']}); SC('p-miesnie-zewnetrzne-jezyka', widok=[80, 6], **MZ); SC('p-miesnie-wewnetrzne-jezyka', widok=[8, 8], **E['WEW']); SC('p-miesnie-podniebienia', widok=[166, 14], **E['PT'])
@@ -63,15 +79,24 @@ for i in ('p-jama-ustna', 'p-gardlo', 'p-podniebienie'): R.sc[i]['ukryj'] = list
 R.sc['p-okolica-podjezykowa']['ukryj'] = R.sc['p-okolica-podjezykowa']['ukryj']+['p-szpara-ustna', 'p-ciesn-gardla']; R.sc['p-jezyk'] = dict(mm=82, ukryj=E['M_ZEW']+['p-m-podluzny-dolny', 'p-m-podluzny-gorny', 'p-m-poprzeczny-jezyka', 'p-m-pionowy-jezyka']+sorted(LIN & set(potom('p-jezyk')))+['p-szpara-ustna', 'p-ciesn-gardla'], widok=[38, 30])
 fz = T3+'/pok/zeby.json'
 if os.path.exists(fz):          # „p-zeby” w moich scenach = zęby stałe regionu zeby (każdy ząb to osobna bryła)
-    zb = [c for c in json.load(open(fz))['b'] if re_.match(r'p-zb-(siekacz|kiel|przedtrzonowy|trzonowy)-(gorny|dolny)', c['i']) and not c.get('lt')]; OBZ, IDZ = sorted({c.get('ob', c['i']) for c in zb}), sorted({c['i'] for c in zb}); print('zęby w scenach:', len(OBZ))
+    zb = [c for c in json.load(open(fz))['b'] if re_.match(r'p-zb-(siekacz|kiel|przedtrzonowy|trzonowy)-(gorny|dolny)', c['i']) and not c.get('lt')]; OBZ, IDZ = sorted({c.get('ob', c['i']) for c in zb if not str(c.get('ob')).endswith('korzen')}), sorted({c['i'] for c in zb});          # w scenach same korony: korzenie tkwią w kości
+    print('zęby w scenach:', len(OBZ))
     if OBZ:
         for sc in [c['sc'] for P_ in R.P for q in (P_.b, P_.e, P_.pk) for c in q if c.get('sc')]+list(R.sc.values()):
+            if 'ZGORNE' in (sc.get('pokaz') or []): sc['pokaz'] = [x for x in sc['pokaz'] if x != 'ZGORNE']+[x for x in OBZ if '-gorny' in x]
             for k, L in (('pokaz', OBZ), ('ukryj', IDZ), ('szklo', IDZ)):
                 if 'p-zeby' in (sc.get(k) or []): sc[k] = [x for x in sc[k] if x != 'p-zeby']+L+(['p-zeby'] if k != 'pokaz' else [])
 fz = T3+'/pok/zeby.json'          # linie i przewody regionu zeby nie rysują się w przekrojach całej jamy ustnej (po zmianie regionu zeby puścić usta.py jeszcze raz)
 if os.path.exists(fz):
     dz = json.load(open(fz)); LZ = sorted({c['i'] for k in ('e', 'pk') for c in dz.get(k, [])})
     for i in ('p-jama-ustna', 'p-gardlo', 'p-podniebienie', 'p-jezyk', 'p-miesnie-wewnetrzne-jezyka', 'p-okolica-podjezykowa'): R.sc[i]['ukryj'] = list(dict.fromkeys(list(R.sc[i].get('ukryj') or [])+LZ)); print('linie regionu zeby w ukryj:', len(LZ)) if i == 'p-jama-ustna' else None
+if os.path.exists(fz):          # szkliste przewody ślinianek nie przecinają scen, w których nic do nich nie uchodzi
+    RZ = sorted({c['i'] for c in dz.get('e', []) if not c.get('l') and not c.get('lt')}); print('rury regionu zeby:', RZ)
+    zost = ('p-brodawka-slinowa-gorna', 'p-brodawka-podjezykowa', 'p-fald-podjezykowy'); wid_ = set()
+    for sc, i in [(c['sc'], c['i']) for P_ in R.P for q in (P_.b, P_.e, P_.pk) for c in q if c.get('sc')]+[(sc, i) for i, sc in R.sc.items()]:
+        if i not in zost and id(sc) not in wid_: wid_.add(id(sc)); sc['ukryj'] = list(dict.fromkeys(list(sc.get('ukryj') or [])+RZ+[x for x in ('p-lancuch-okolomigdalkowy', 'p-splot-gardlowy', 'p-kolo-tetnicze-ust', 'p-sploty-zylne-gardla') if x != i]+(['p-wargi'] if not re_.match('p-(warg|wargi|rynien|guzek-w|katy|bruzda-(nos|brod)|szpara|kolo|m-okr|mm-pro|gruczoly-war)', i) else [])))
+for id_, st, p, n in KOTW:          # miejsca podpisów: scena ta sama co przy bryle
+    w = next((c for P_ in R.P for c in P_.b if c['i'] == id_), {}); D2.P.punkt(id_, st, p, n=n, r=.16, l=LU, p=3, lt=1, **({'widok': w['widok']} if w.get('widok') else {}))
 for i, q in R.sc.items():
     if not q.get('tnij'): q['ukryj'] = list(dict.fromkeys((q.get('ukryj') or [])+['p-jama-ustna', 'p-jama-ustna-wlasciwa', 'p-przedsionek-ust', 'p-jama-policzkowa']))
 # ——— zapis z włóknami mięśni
@@ -84,4 +109,4 @@ def fw(ob_, v, t):
     try: w, d = wlokna.wlokna(v, np.asarray(t, 'i8')); return (w*[1, 1, 1, 0] if ob_.startswith(BEZ_SC) else w), d
     except Exception as e: return np.tile([0, 128, 128, 0.], (len(v), 1)), dict(sz=20, dl=40)
 R.P[0].zapisz = lambda: WL.zapisz(R.P[0], fw); D2.P.zapisz = lambda: WL.zapisz(D2.P, fw)
-pickle.dump(dict(b=G, e=[dict(i=e['i'], os=e['os'], r=e['r']) for P_ in R.P for e in P_.e]), open(T3+'/cache/pok_usta.pkl', 'wb')); R.zapisz(); print('razem', round(time.time()-t0), 's'); tr = sorted(((o['nt']*(2 if o.get('l') is not None else 1), o['id']) for k in ('pok-usta', 'pok-usta-2') for o in json.load(open(f'{T3}/cialo/wyjscie/{k}.json'))['ob']), reverse=True); print('najcięższe', tr[:46])
+pickle.dump(dict(b=G, e=[dict(i=e['i'], os=e['os'], r=e['r']) for P_ in R.P for e in P_.e]), open(T3+'/cache/pok_usta.pkl', 'wb')); R.zapisz(); print('razem', round(time.time()-t0), 's'); tr = sorted(((o['nt']*(2 if o.get('l') is not None else 1), o['id']) for k in ('pok-usta', 'pok-usta-2') for o in json.load(open(f'{T3}/cialo/wyjscie/{k}.json'))['ob']), reverse=True); print('najcięższe', tr[:46]); print('małe', sum(a for a, _ in tr[46:]))

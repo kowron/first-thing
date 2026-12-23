@@ -7,21 +7,23 @@ export const ziarno = n => { let a = n >>> 0; return () => { a = a + 0x6D2B79F5 
 // szum gradientowy 2D, okresowy w y (pz komórek na obwód), wartości ok. −1…1
 const H = new Float32Array(512); { const r = ziarno(7); for (let i = 0; i < 256; i++) H[i] = H[i + 256] = r() * TAU }
 const PM = new Uint8Array(512); { const r = ziarno(11), p = [...Array(256).keys()]; for (let i = 255; i; i--) { const j = floor(r() * (i + 1));[p[i], p[j]] = [p[j], p[i]] } for (let i = 0; i < 512; i++) PM[i] = p[i & 255] }
+const GX = Float64Array.from({ length: 256 }, (_, i) => cos(H[i]) * 1.5), GY = Float64Array.from({ length: 256 }, (_, i) => sin(H[i]) * 1.5);
 export function szum(x, y, py = 256) {
-  const i = floor(x), j = floor(y), u = x - i, v = y - j, a = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), m = q => ((q % py) + py) % py & 255;
-  const g = (I, J, X, Y) => { const h = H[PM[(I & 255)] + m(J) & 255]; return cos(h) * X + sin(h) * Y };
-  return 1.5 * lerp(lerp(g(i, j, u, v), g(i + 1, j, u - 1, v), a), lerp(g(i, j + 1, u, v - 1), g(i + 1, j + 1, u - 1, v - 1), a), b);
+  const i = floor(x), j = floor(y), u = x - i, v = y - j, a = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), i0 = PM[i & 255], i1 = PM[(i + 1) & 255], j0 = (((j % py) + py) % py) & 255, j1 = (((j + 1) % py + py) % py) & 255;
+  const p = (i0 + j0) & 255, q = (i1 + j0) & 255, r = (i0 + j1) & 255, t = (i1 + j1) & 255, u1 = u - 1, v1 = v - 1, A = GX[p] * u + GY[p] * v, B = GX[q] * u1 + GY[q] * v, C = GX[r] * u + GY[r] * v1, D = GX[t] * u1 + GY[t] * v1, E = A + (B - A) * a; return E + (C + (D - C) * a - E) * b;
 }
 const V = (a, i) => new THREE.Vector3(a[3 * i], a[3 * i + 1], a[3 * i + 2]);
 function rowno(P, krok) { // Catmull-Rom → równe odcinki
   const c = new THREE.CatmullRomCurve3(P.map(p => new THREE.Vector3(...p)), false, 'centripetal'); c.arcLengthDivisions = 1200; const L = c.getLength(), n = max(8, Math.ceil(L / krok)); return { L, n, P: c.getSpacedPoints(n) };
 }
+/** wygładzenie osi (splot z krzywą dzwonową, końce odbite punktowo) */
+function wygladzOs(P, ds, sigma) { const n = P.length - 1, v = new THREE.Vector3(), pt = i => i < 0 ? v.copy(P[0]).multiplyScalar(2).sub(P[min(n, -i)]) : i > n ? v.copy(P[n]).multiplyScalar(2).sub(P[max(0, 2 * n - i)]) : v.copy(P[i]); return P.map((p, i) => { const sig = typeof sigma == 'function' ? sigma(i * ds, n * ds) : sigma, m = Math.ceil(2.6 * sig / ds), q = new THREE.Vector3(); let W = 0; for (let j = -m; j <= m; j++) { const w = exp(-.5 * (j * ds / sig) ** 2); q.addScaledVector(pt(i + j), w); W += w } return q.divideScalar(W) }) }
 export class Rura {
   /** o: {id, os:[[x,y,z]], r:[…] lub f(s), gora:[x,y,z] (początkowa góra), skret(s) [rad], miara(s) = promień w wysokościach maskotki, relief(s,th), przekroj(s,th) (mnożnik promienia), wygladz, krok} */
   constructor(o) {
-    Object.assign(this, { obwod: 24, kafel: 3, plyn: null, krok: .5 }, o); const { L, n, P } = rowno(o.os, this.krok); this.L = L; this.n = n; this.ds = L / n; const N = n + 1;
+    Object.assign(this, { obwod: 24, kafel: 3, plyn: null, krok: .5 }, o); let { L, n, P } = rowno(o.os, this.krok); if (o.wygladz) { P = wygladzOs(P, L / n, o.wygladz); const d = [0]; for (let i = 1; i < P.length; i++) d.push(d[i - 1] + P[i].distanceTo(P[i - 1])); L = d[P.length - 1]; n = Math.ceil(L / this.krok); let j = 0; P = Array.from({ length: n + 1 }, (_, i) => { const s = i / n * L; while (j < d.length - 2 && d[j + 1] < s) j++; return P[j].clone().lerp(P[j + 1], cl((s - d[j]) / (d[j + 1] - d[j]))) }) } this.L = L; this.n = n; this.ds = L / n; const N = n + 1;
     const A = k => this[k] = new Float64Array(k.length > 1 || k == 'r' || k == 'k' ? N : 3 * N); this.C = new Float64Array(3 * N); this.T = new Float64Array(3 * N); this.U = new Float64Array(3 * N); this.B = new Float64Array(3 * N); this.r = new Float64Array(N); this.k = new Float64Array(N); this.su = new Float64Array(N);
-    let Q = P; for (let w = 0; w < (o.wygladz || 0); w++) Q = Q.map((p, i) => i && i < n ? p.clone().multiplyScalar(.5).addScaledVector(Q[i - 1], .25).addScaledVector(Q[i + 1], .25) : p);
+    const Q = P;
     const fr = typeof o.r == 'function' ? o.r : (() => { const R = o.r, m = R.length - 1; return s => { const x = cl(s / L) * m, i = min(m - 1, floor(x)); return lerp(R[i], R[i + 1], x - i) } })();
     let u = new THREE.Vector3(...(o.gora || [0, 0, 1]));
     for (let i = 0; i < N; i++) {
@@ -30,9 +32,11 @@ export class Rura {
       Q[i].toArray(this.C, 3 * i); t.toArray(this.T, 3 * i); U.toArray(this.U, 3 * i); Bv.toArray(this.B, 3 * i); this.r[i] = max(.02, fr(i * this.ds, L));
     }
     let rg = Float64Array.from(this.r); const w = o.wygladzR ?? 3; for (let q = 0; q < w; q++) { const a = Float64Array.from(rg); for (let i = 1; i < n; i++) rg[i] = (a[i - 1] + 2 * a[i] + a[i + 1]) / 4 } if (o.wygladzR !== 0) this.r.set(rg);
-    const ks = Float64Array.from(rg, (r, i) => r / o.miara(i * this.ds)), W = Math.round((o.wygladzK ?? 10) / this.ds); // skala maskotki: średnia krocząca promienia
+    const ks = Float64Array.from(rg, (r, i) => r / o.miara(i * this.ds, L)), W = Math.round((o.wygladzK ?? 10) / this.ds); // skala maskotki: średnia krocząca promienia
     if (W) for (let q = 0; q < 2; q++) { const p = [0]; for (let i = 0; i < N; i++) p.push(p[i] + ks[i]); for (let i = 0; i < N; i++) { const a = max(0, i - W), b = min(n, i + W); ks[i] = (p[b + 1] - p[a]) / (b + 1 - a) } }
     for (let i = 0; i < N; i++) { this.k[i] = max(ks[i], o.kMin || 0); this.su[i] = i ? this.su[i - 1] + this.ds * 2 / (this.k[i] + this.k[i - 1]) : 0 }
+    // krzywizna osi (wygładzona): po wewnętrznej stronie zakrętu promień nie może przekroczyć promienia zakrętu, bo ściana zawinęłaby się sama w siebie
+    { const m = max(1, Math.round((o.oknoK ?? 2) / this.ds)), kx = new Float64Array(N), ky = new Float64Array(N); for (let i = 0; i < N; i++) { const a = max(0, i - m), b = min(n, i + m), h = max(1e-6, (b - a) * this.ds); for (let c = 0; c < 3; c++) { const d = (this.T[3 * b + c] - this.T[3 * a + c]) / h; kx[i] += d * this.B[3 * i + c]; ky[i] += d * this.U[3 * i + c] } } for (let q = 0; q < 5; q++) for (const a of [kx, ky]) { const z = Float64Array.from(a); for (let i = 1; i < n; i++) a[i] = (z[max(0, i - (m >> 1))] + 2 * z[i] + z[min(n, i + (m >> 1))]) / 4 } this.kx = kx; this.ky = ky }
     this.fale = [0, 1, 2, 3].map(() => new THREE.Vector4(-999, 1, 0, 0)); // (s środka, 1/szerokość, głębokość 0–1, rozeta 0–1)
   }
   ix(s) { const x = cl(s / this.ds, 0, this.n - 1e-6), i = floor(x); this._f = x - i; return i }
@@ -40,7 +44,7 @@ export class Rura {
   v3(a, s, o = new THREE.Vector3()) { const i = 3 * this.ix(s), f = this._f; return o.set(lerp(a[i], a[i + 3], f), lerp(a[i + 1], a[i + 4], f), lerp(a[i + 2], a[i + 5], f)) }
   promien(s) { return this.sk(this.r, s) } skala(s) { return this.sk(this.k, s) } miarka(s) { return this.sk(this.su, s) }
   s_z_miarki(m) { let a = 0, b = this.n; while (b - a > 1) { const c = (a + b) >> 1; this.su[c] > m ? b = c : a = c } return (a + (m - this.su[a]) / max(1e-9, this.su[b] - this.su[a])) * this.ds }
-  R0(s, th) { return max(.02, this.promien(s) * (this.przekroj ? this.przekroj(s, th) : 1) - (this.relief ? this.relief(s, th) : 0)) }
+  R0(s, th) { let R = this.promien(s) * (this.przekroj ? this.przekroj(s, th) : 1); const i = this.ix(s), f = this._f, z = lerp(this.kx[i], this.kx[i + 1], f) * sin(th) - lerp(this.ky[i], this.ky[i + 1], f) * cos(th); if (z * R > .3) { const l = .80 / z, q = R / l; R = q > .4 ? l * (1 - .6 * exp(-(q - .4) / .6)) : R } return max(.02, R - (this.relief ? this.relief(s, th) : 0)) }
   zw(s, th = 0) { let f = 1; for (const w of this.fale) if (w.z) { const x = (s - w.x) * w.y; if (abs(x) < 3) { const e = exp(-x * x); f *= 1 - w.z * e * (1 + w.w * .22 * cos(th * 7)) } } return max(f, .03) }
   R(s, th) { return this.R0(s, th) * this.zw(s, th) }
   punkt(s, th, R, o = new THREE.Vector3()) { const c = cos(th), q = sin(th), i = 3 * this.ix(s), f = this._f, C = this.C, U = this.U, B = this.B; for (let k = 0; k < 3; k++) o.setComponent(k, lerp(C[i + k], C[i + 3 + k], f) - lerp(U[i + k], U[i + 3 + k], f) * c * R + lerp(B[i + k], B[i + 3 + k], f) * q * R); return o }

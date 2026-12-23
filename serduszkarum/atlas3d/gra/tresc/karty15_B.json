@@ -28,8 +28,8 @@
   "t": "Zwężenie górne",
   "la": "",
   "en": "Pharyngo-oesophageal constriction",
-  "kr": "Leży w przejściu gardła w przełyk na wysokości C6; to najwęższe miejsce przełyku.",
-  "str": "III 159–160"
+  "kr": "Najwęższe miejsce przełyku: sam jego początek, tuż za gardłem, na wysokości szóstego kręgu szyjnego (C6).",
+  "str": "III 157, 160"
  },
  {
   "id": "k-przelyk-wejscie",
@@ -85,7 +85,7 @@
   "la": "epithelium stratificatum squamosum noncornificatum",
   "en": "Stratified squamous non-keratinized epithelium",
   "kr": "Stąpasz po nabłonku wielowarstwowym płaskim nierogowaciejącym: wiele warstw komórek, bez twardej, rogowej skorupki.",
-  "wi": "Wyściółkę przełyku stanowi nabłonek wielowarstwowy płaski nierogowaciejący. W preparacie to gruby pas komórek ułożonych piętrami, którego dolna granica faluje w stronę tkanki pod spodem. Ta tkanka to blaszka właściwa z rozproszonymi limfocytami. Niżej biegną pasma mięśni gładkich blaszki mięśniowej błony śluzowej, a za nią zaczyna się błona podśluzowa. Ten sam układ widać na preparatach ciętych wzdłuż i w poprzek. Za wpustem posadzka zmieni się nagle w jedną warstwę wysokich komórek.",
+  "wi": "Wyściółkę przełyku stanowi nabłonek wielowarstwowy płaski nierogowaciejący. To gruby pas komórek ułożonych piętrami, którego dolna granica faluje w stronę tkanki pod spodem. Ta tkanka to blaszka właściwa z rozproszonymi limfocytami. Niżej biegną pasma mięśni gładkich blaszki mięśniowej błony śluzowej, a za nią zaczyna się błona podśluzowa. Ten sam układ towarzyszy ci aż do końca przełyku. Tam, na samym połączeniu z żołądkiem, posadzka zmieni się nagle w jedną warstwę wysokich komórek.",
   "str": "325–327",
   "swiat": "Jasna, gładka posadzka z wielu warstw płaskich komórek; pod nią faliste wypustki tkanki łącznej, pojedyncze limfocyty, a niżej pasma włókien mięśniowych.",
   "polacz": [
@@ -180,7 +180,7 @@
   "t": "Zwężenie środkowe",
   "la": "",
   "en": "Broncho-aortic constriction",
-  "kr": "Na wysokości rozdwojenia tchawicy aorta obejmuje przełyk od lewej i od tyłu, a lewe oskrzele od przodu.",
+  "kr": "Tam, gdzie rozdwaja się tchawica, przełyk przechodzi między dwoma sąsiadami: z przodu ma lewe oskrzele, z lewej i z tyłu aortę.",
   "str": "III 160"
  },
  {
@@ -302,7 +302,7 @@
   "la": "glandulae cardiacae oesophagi",
   "en": "~Oesophageal cardiac glands",
   "kr": "Tuż przed żołądkiem leżą duże skupiska śluzowych gruczołów wpustowych przełyku. Dokładają śluzu na granicy.",
-  "wi": "Przy samym końcu przełyku, tam gdzie łączy się z żołądkiem, znajdują się duże skupiska gruczołów nazywanych gruczołami wpustowymi przełyku. Podobnie jak gruczoły przełykowe wydzielają śluz. Uwaga dla dociekliwych: tekst podręcznika umieszcza je w błonie śluzowej, natomiast na zdjęciu połączenia przełyku z żołądkiem są pokazane głęboko, pod blaszką właściwą i blaszką mięśniową błony śluzowej. W grze rozpoznasz to miejsce po obfitym śluzie tuż przed progiem żołądka.",
+  "wi": "Przy samym końcu przełyku, tam gdzie łączy się z żołądkiem, znajdują się duże skupiska gruczołów nazywanych gruczołami wpustowymi przełyku. Podobnie jak gruczoły przełykowe wydzielają śluz. Zalicza się je do błony śluzowej, ale ich skupiska mogą leżeć głęboko, nawet pod jej blaszką właściwą i mięśniową. W grze rozpoznasz to miejsce po obfitym śluzie na ścianie, tuż przed progiem, za którym zaczyna się już żołądek.",
   "str": "325, 328",
   "swiat": "Gęste skupisko ujść przed linią granicy; z każdego sączy się śluz, podłoga robi się bardzo śliska.",
   "polacz": [
@@ -323,7 +323,7 @@
   "la": "junctio oesophagogastrica",
   "en": "Oesophagogastric junction",
   "kr": "Tu kończy się wielowarstwowy płaski nabłonek przełyku i od razu zaczyna jedna warstwa wysokich, walcowatych komórek żołądka.",
-  "wi": "Połączenie przełykowo-żołądkowe to ostre przejście. Po stronie przełyku masz grubą, wielopiętrową wyściółkę z płaskich komórek. Krok dalej leży już tylko jedna warstwa wysokich, walcowatych komórek, która zaczyna zapadać się w dołki. W tym miejscu błona śluzowa zmienia się więc bardzo wyraźnie. Na preparacie z tej okolicy widać też śluzowe gruczoły wpustowe leżące pod blaszką mięśniową błony śluzowej. Gdy przejdziesz dalej, zaczną się już dołki żołądka.",
+  "wi": "Połączenie przełykowo-żołądkowe to ostre przejście. Po stronie przełyku masz grubą, wielopiętrową wyściółkę z płaskich komórek. Krok dalej leży już tylko jedna warstwa wysokich, walcowatych komórek, która zaczyna zapadać się w dołki. W tym miejscu błona śluzowa zmienia się więc bardzo wyraźnie. W głębi, pod blaszką mięśniową błony śluzowej, leżą śluzowe gruczoły wpustowe przełyku; to nie to samo co gruczoły wpustowe żołądka. Gdy przejdziesz dalej, zaczną się już dołki żołądka.",
   "str": "327–328",
   "swiat": "Wyraźna linia: po jednej stronie jasna, gładka, płaska powierzchnia, po drugiej różowy aksamit z gęstymi dołeczkami. Żadnej strefy pośredniej."
  },
@@ -437,7 +437,7 @@
   "la": "partes ventriculi",
   "en": "~Parts of stomach",
   "kr": "Żołądek ma wpust, dno, trzon i część odźwiernikową. Dno i trzon pod mikroskopem wyglądają tak samo.",
-  "wi": "Żołądek dzieli się na wpust, dno, trzon i część odźwiernikową. Dno i trzon są znacznie większe od pozostałych i mają identyczną budowę mikroskopową. To ich gruczoły żołądkowe wydzielają kwaśny sok. Wpust i odźwiernik zajmują się głównie śluzem. Na rycinie żołądka widać też krzywiznę mniejszą i większą, zwieracz i ujście odźwiernika oraz dwunastnicę za nim. Idąc dalej wzdłuż ściany, po rodzaju gruczołów poznasz, w której części jesteś.",
+  "wi": "Żołądek dzieli się na wpust, dno, trzon i część odźwiernikową. Dno i trzon są znacznie większe od pozostałych i mają identyczną budowę mikroskopową. To ich gruczoły żołądkowe wydzielają kwaśny sok. Wpust i odźwiernik zajmują się głównie śluzem. Krótszy, wklęsły brzeg żołądka to krzywizna mniejsza, a dłuższy, wypukły – krzywizna większa. Na końcu czeka ujście odźwiernika ze zwieraczem, a za nim dwunastnica. Idąc dalej wzdłuż ściany, po rodzaju gruczołów poznasz, w której części jesteś.",
   "str": "326, 328",
   "swiat": "Kopuła dna nad głową, przed tobą szeroki trzon, w oddali zwężający się lejek prowadzący do odźwiernika."
  },
@@ -487,7 +487,7 @@
   "la": "plicae mucosae (rugae)",
   "en": "Gastric folds",
   "kr": "Pusty żołądek marszczy się w grube, podłużne fałdy. Gdy się napełnia, fałdy się wygładzają.",
-  "wi": "W pustym żołądku błona śluzowa razem z błoną podśluzową układa się w duże fałdy, po łacinie rugae, biegnące wzdłuż narządu. Takie podłużne fałdy mają wszystkie cztery części żołądka. Kiedy żołądek wypełnia się pokarmem, fałdy się spłaszczają i ściana staje się równiejsza. Na preparacie przez dno widać, że w środku każdego z nich siedzi tkanka podśluzowa z naczyniami, a na wierzchu leży błona śluzowa pełna gruczołów.",
+  "wi": "W pustym żołądku błona śluzowa razem z błoną podśluzową układa się w duże fałdy, po łacinie rugae, biegnące wzdłuż narządu. Takie podłużne fałdy mają wszystkie cztery części żołądka. Kiedy żołądek wypełnia się pokarmem, fałdy się spłaszczają i ściana staje się równiejsza. W środku każdego fałdu siedzi luźna tkanka podśluzowa z naczyniami krwionośnymi i limfatycznymi, a na wierzchu leży błona śluzowa pełna gruczołów.",
   "str": "326, 328–329",
   "swiat": "Wysokie podłużne grzbiety, po których można biec i przeskakiwać; gdy spływa porcja pokarmu, grzbiety się spłaszczają, a komora się poszerza."
  },
@@ -505,7 +505,7 @@
   "la": "tunicae ventriculi",
   "en": "~Layers of stomach wall",
   "kr": "Ściana żołądka ma cztery piętra: błonę śluzową, podśluzową, mięśniową i surowiczą.",
-  "wi": "Cała ściana żołądka, w każdej części, ma cztery zasadnicze piętra. Od światła: błona śluzowa (nabłonek, blaszka właściwa, blaszka mięśniowa), błona podśluzowa, błona mięśniowa (włókna skośne, okrężne i podłużne) i błona surowicza. Na mikrofotografii ściany dna można porównać ich grubość. Śluzówkę po brzegi wypełniają rozgałęzione cewki, sięgające przez całą blaszkę właściwą, choć przy małym powiększeniu trudno je rozróżnić. Przed tobą kolejno cztery zamknięte wnętrza.",
+  "wi": "Cała ściana żołądka, w każdej części, ma cztery zasadnicze piętra. Od światła: błona śluzowa (nabłonek, blaszka właściwa, blaszka mięśniowa), błona podśluzowa, błona mięśniowa (włókna skośne, okrężne i podłużne) i błona surowicza. W dnie żołądka mięśniówka jest wyraźnie grubsza od śluzówki, a błona surowicza to tylko cieniutka powłoka. Śluzówkę po brzegi wypełniają rozgałęzione cewki, sięgające przez całą blaszkę właściwą, choć przy małym powiększeniu trudno je rozróżnić. Przed tobą kolejno cztery zamknięte wnętrza.",
   "str": "326, 328–329",
   "swiat": "Cztery zamknięte wnętrza jedno za drugim: las krętych cewek, jasna luźna tkanka z naczyniami, warstwy czerwonych włókien, wreszcie cienka lśniąca błona.",
   "polacz": [
@@ -530,7 +530,7 @@
   "la": "mucocytus superficialis",
   "en": "Surface mucous cell",
   "kr": "Posadzka to jedna warstwa wysokich komórek. Wylewają na siebie gruby, lepki śluz z wodorowęglanami, czyli własną tarczę.",
-  "wi": "Wnętrze żołądka wyściela nabłonek jednowarstwowy walcowaty, który wpukla się głęboko w blaszkę właściwą. Komórki śluzowe powierzchni pokrywają i światło, i ściany dołków. Wytwarzają gęsty, lepki śluz, który mocno trzyma się nabłonka, tworzy grubą powłokę i jest pełen jonów HCO₃⁻. Ta osłona chroni wyściółkę przed tarciem treści pokarmowej i przed żrącym działaniem kwasu. Wydzielany przez nie płyn jest zasadowy. To on stoi między ścianą a kwaśnym sokiem w świetle żołądka.",
+  "wi": "Pod łapkami masz nabłonek jednowarstwowy walcowaty. Co krok zapada się on daleko w głąb blaszki właściwej i tak powstają dołki. Komórki śluzowe powierzchni wyścielają i światło żołądka, i dołki. Wytwarzają gęsty, lepki śluz, który mocno trzyma się nabłonka, tworzy grubą powłokę i jest pełen jonów HCO₃⁻. Ta osłona chroni wyściółkę przed tarciem treści pokarmowej i przed żrącym działaniem kwasu. Wydzielany przez nie płyn jest zasadowy. To on stoi między ścianą a kwaśnym sokiem w świetle żołądka.",
   "str": "327, 330",
   "swiat": "Mozaika wielokątnych wierzchołków komórek pod grubą, galaretowatą warstwą śluzu; maskotka ślizga się i zostawia ślad."
  },
@@ -629,7 +629,7 @@
   "la": "lamina muscularis mucosae",
   "en": "Muscularis mucosae",
   "kr": "Pod dnem gruczołów biegnie cienki pas mięśni gładkich. To granica między błoną śluzową a podśluzową.",
-  "wi": "Blaszka mięśniowa błony śluzowej jest zbudowana z mięśni gładkich i rozgranicza śluzówkę i błonę podśluzową. Leży tuż pod podstawami gruczołów żołądkowych, więc każda cewka kończy się nad nią. Na mikrofotografii ściany dna widać ją jako wyraźne pasmo, które faluje razem z fałdami śluzówki. Przejście przez nią oznacza, że zostawiasz piętro gruczołów i wchodzisz do luźniejszej, pełnej naczyń warstwy podśluzowej po drugiej stronie.",
+  "wi": "Blaszka mięśniowa błony śluzowej jest zbudowana z mięśni gładkich i rozgranicza śluzówkę i błonę podśluzową. Leży tuż pod podstawami gruczołów żołądkowych, więc każda cewka kończy się nad nią. Nawet przy małym powiększeniu widać ją jako wyraźne pasmo, które faluje razem z fałdami śluzówki. Przejście przez nią oznacza, że zostawiasz piętro gruczołów i wchodzisz do luźniejszej, pełnej naczyń warstwy podśluzowej po drugiej stronie.",
   "str": "327, 329",
   "swiat": "Pas poziomych włókien pod końcami cewek, falujący razem z fałdami; przeciskamy się przez szczelinę."
  },
@@ -647,7 +647,7 @@
   "la": "mucocytus cervicalis",
   "en": "Mucous neck cell",
   "kr": "W szyjkach gruczołów skupiają się mniejsze komórki śluzowe. Ich śluz jest mniej zasadowy niż ten z powierzchni.",
-  "wi": "Komórki śluzowe szyjki leżą głównie w skupiskach, czasem pojedynczo, w szyjkach gruczołów, między okładzinowymi i macierzystymi. Wśród nich wiele to komórki progenitorowe i niedojrzałe powierzchniowe śluzowe. Są walcowate, nieco niższe od tych z powierzchni i często schowane za sąsiadkami. Mają okrągłe jądra, a ziarnistości wydzielnicze zbierają się przy ich szczycie. Ich śluz jest mniej zasadowy niż powierzchniowy; na schemacie gruczołu podpisano go jako płyn kwaśny.",
+  "wi": "Komórki śluzowe szyjki leżą głównie w skupiskach, czasem pojedynczo, w szyjkach gruczołów, między okładzinowymi i macierzystymi. Wśród nich wiele to komórki progenitorowe i niedojrzałe powierzchniowe śluzowe. Są walcowate, nieco niższe od tych z powierzchni i często schowane za sąsiadkami. Mają okrągłe jądra, a ziarnistości wydzielnicze zbierają się przy ich szczycie. Ich śluz jest mniej zasadowy niż powierzchniowy, a płyn, który go zawiera, Junqueira określa nawet jako kwaśny.",
   "str": "329–330",
   "swiat": "Małe różowe komórki ściśnięte, ledwo widoczne zza sąsiadek; z wierzchołków wypuszczają kropelki ziarnistości."
  },
@@ -703,7 +703,7 @@
    "s": 0.57
   },
   "t": "Jak powstaje kwas solny",
-  "la": "secretio acidi hydrochlorici",
+  "la": "",
   "en": "~Hydrochloric acid secretion",
   "kr": "Woda rozpada się na H⁺ i OH⁻, pompa wyrzuca H⁺ do gruczołu, Cl⁻ płynie z krwi. W świetle powstaje HCl.",
   "wi": "Kwas powstaje dopiero w świetle gruczołu, z części dostarczonych osobno. Woda w komórce rozpada się na H⁺ i OH⁻. Pompa H⁺/K⁺ aktywnie przerzuca H⁺ do światła, biorąc w zamian K⁺. OH⁻ łączy się z CO₂ i powstaje wodorowęglan HCO₃⁻; reakcję wody z CO₂ prowadzi enzym anhydraza węglanowa. Przy podstawie komórki antyporter wymienia HCO₃⁻ na Cl⁻ z krwi. Cl⁻ przenika do kanalików i łączy się z H⁺: oto HCl.",
@@ -747,7 +747,7 @@
    "s": 0.58
   },
   "t": "Zasadowa strona komórki",
-  "la": "transportus bicarbonatis",
+  "la": "",
   "en": "~Bicarbonate release",
   "kr": "Od podstawy komórka oddaje HCO₃⁻ do tkanki i krwi, dzięki czemu śluzówka nie kwaśnieje, choć sok jest bardzo kwaśny.",
   "wi": "Gdy komórka wyrzuca H⁺ do gruczołu, po swojej drugiej stronie oddaje HCO₃⁻. Ten jon wychodzi przez błonę podstawną do płynu śródmiąższowego, blaszki właściwej i drobnych naczyń. Dzięki temu, choć wydzielina robi się silnie kwaśna, błona śluzowa trzyma odczyn bliższy obojętnemu. Część wodorowęglanów przechwytują powierzchniowe komórki śluzowe i dodają do śluzu, podnosząc jego pH. Sąsiadujące komórki spięte są kompleksami połączeń, a liczne mitochondria dają energię pompom.",
@@ -765,10 +765,10 @@
    "s": 0.58
   },
   "t": "Kto włącza pompy kwasu",
-  "la": "regulatio secretionis acidi",
+  "la": "",
   "en": "~Stimulation of parietal cells",
-  "kr": "Komórki okładzinowe rozkręcają nerwy przywspółczulne oraz histamina i gastryna z komórek enteroendokrynowych.",
-  "wi": "Wydzielanie kwasu nie odbywa się samo. Komórki okładzinowe pobudza unerwienie przywspółczulne. Działają na nie również substancje uwalniane przez komórki enteroendokrynowe: histamina i polipeptyd gastryna. Podręcznik opisuje tę drogę jako parakrynną, czyli przez bliskich sąsiadów. Po sygnale komórka przebudowuje swój szczyt, otwiera kanaliki i włącza pompy. Sygnał płynie więc dwiema drogami: nerwową i chemiczną. Komórki wytwarzające gastrynę spotkasz dalej, w części odźwiernikowej.",
+  "kr": "Komórka okładzinowa rusza na sygnał: od nerwów przywspółczulnych oraz od histaminy i gastryny z komórek enteroendokrynowych.",
+  "wi": "Wydzielanie kwasu nie odbywa się samo. Komórki okładzinowe są pobudzane przez nerwy przywspółczulne. Działają na nie również substancje uwalniane przez komórki enteroendokrynowe: histamina i polipeptyd gastryna. To droga parakrynna: cząsteczki działają na komórki leżące w pobliżu. Po sygnale komórka przebudowuje swój szczyt, otwiera kanaliki i włącza pompy. Sygnał płynie więc dwiema drogami: nerwową i chemiczną. Komórki G, które oddają gastrynę do krwi, spotkasz dalej, w części odźwiernikowej.",
   "str": "332",
   "swiat": "Do komórki dochodzi cienkie włókno nerwowe z iskierką; obok mała komórka sypie pyłek histaminy, a od naczynia włosowatego dopływają kropki gastryny; okładzinowa się rozświetla."
  },
@@ -843,10 +843,10 @@
   "t": "Komórki dokrewne w dnie",
   "la": "cellula enteroendocrina",
   "en": "Enteroendocrine cell",
-  "kr": "Przy dnie gruczołów kryją się małe komórki, które wytwarzają serotoninę. Komórka zamknięta nie sięga światła.",
-  "wi": "Między innymi komórkami rozproszone są komórki enteroendokrynowe: należą do nabłonka błony śluzowej i działają dokrewnie albo parakrynnie. W dnie żołądka są małe, leżą w podstawnej części gruczołów i wytwarzają serotoninę, czyli 5-hydroksytryptaminę. W mikroskopie elektronowym widać w nich bardzo gęste ziarnistości. Na zdjęciu przekroju gruczołu taka komórka jest typu zamkniętego: nie styka się ze światłem, więc swój produkt oddaje do krwi lub do sąsiednich komórek.",
+  "kr": "Przy dnie gruczołów kryją się małe komórki, które wytwarzają serotoninę. Komórki dokrewne, które nie sięgają światła, to typ zamknięty.",
+  "wi": "Między innymi komórkami rozproszone są komórki enteroendokrynowe: należą do nabłonka błony śluzowej i działają dokrewnie albo parakrynnie. W dnie żołądka są małe, leżą w podstawnej części gruczołów i wytwarzają serotoninę, czyli 5-hydroksytryptaminę. Komórki enteroendokrynowe poznasz w mikroskopie elektronowym po bardzo gęstych ziarnistościach. Część z nich jest typu zamkniętego: nie styka się ze światłem gruczołu, więc swój produkt oddaje do krwi lub sąsiednim komórkom.",
   "str": "333",
-  "swiat": "Nisko w spirali małe okrągłe komórki tuż przy błonie podstawnej, schowane pod sąsiadkami; co chwilę wyrzucają na zewnątrz kropki serotoniny.",
+  "swiat": "Nisko w spirali małe okrągłe komórki tuż przy błonie podstawnej, niektóre schowane pod sąsiadkami; co chwilę wyrzucają na zewnątrz kropki serotoniny.",
   "polacz": [
    "k-dokrewne-typy",
    "k-dokrewne-nazwy"
@@ -884,8 +884,8 @@
   "t": "Skąd te litery: EC, G, D i inne",
   "la": "cellulae APUD (DNES)",
   "en": "APUD cells",
-  "kr": "W zwykłym mikroskopie prawie ich nie widać. Nazywa się je pierwszą literą głównego hormonu.",
-  "wi": "Komórek dokrewnych w zwykłym preparacie świetlnym prawie się nie dostrzega. Pokazują je mikroskop elektronowy i tkanki traktowane solami chromu lub srebra; stąd dawne nazwy: chromatofilne (EC, od enterochromaffin) i argentofilne, czyli srebrochłonne. Dziś wykrywa się je przeciwciałami (immunohistochemicznie) i nazywa od pierwszej litery głównego hormonu. Większość przetwarza aminy, więc mówi się też o komórkach APUD (pobieranie prekursorów amin i dekarboksylacja). Wszystkie należą do rozproszonego układu neuroendokrynnego, DNES, omawianego w rozdziale 20.",
+  "kr": "W zwykłym mikroskopie prawie ich nie widać. Litera zwykle pochodzi od hormonu, jak G od gastryny, ale nie zawsze.",
+  "wi": "Komórek dokrewnych w zwykłym preparacie świetlnym prawie się nie dostrzega. Pokazuje je mikroskop elektronowy, gdy tkankę potraktuje się solami chromu lub srebra; stąd nazwy: chromatofilne (EC, od enterochromaffin) i argentofilne, czyli srebrochłonne. Dziś wykrywa się je przeciwciałami (immunohistochemicznie) i na ogół oznacza pierwszą literą głównego hormonu. Nie każda litera do tego pasuje: EC to skrót od enterochromaffin, a komórki D wydzielają somatostatynę. Większość przetwarza aminy, więc mówi się też o komórkach APUD (pobieranie prekursorów amin i dekarboksylacja). Wszystkie należą do rozproszonego układu neuroendokrynnego, DNES.",
   "str": "333",
   "swiat": "Po błysku „srebrnego reflektora” wybrane komórki ciemnieją jak po barwieniu solami srebra, resztę ledwie widać."
  },
@@ -920,7 +920,7 @@
   "en": "Pyloric part",
   "kr": "Żołądek zwęża się w lejek prowadzący do jelita cienkiego. Tu błona śluzowa zajmuje się głównie śluzem.",
   "wi": "Część odźwiernikowa to lejkowaty obszar, który uchodzi do jelita cienkiego. Podobnie jak wpust jest przede wszystkim wytwórcą śluzu i ma z nim zbliżoną budowę histologiczną. Nie ma tu komórek, które produkowałyby kwas tak jak w dnie i trzonie. Idąc lejkiem, masz przed sobą zwieracz odźwiernika, a za nim dwunastnicę. Ściana wciąż ma cztery warstwy, ale na końcu okrężna warstwa mięśni będzie wyraźnie grubsza.",
-  "str": "326",
+  "str": "326, 334",
   "swiat": "Tunel w kształcie lejka, coraz węższy, o jaśniejszych, śluzowych ścianach; w oddali widać pierścień zwieracza."
  },
  {
@@ -959,7 +959,7 @@
   "la": "systema neuroendocrinum diffusum (DNES)",
   "en": "Diffuse neuroendocrine system",
   "kr": "Dwa rodzaje: zamknięte chowają się pod sąsiadami, otwarte sięgają szczytem do światła i „kosztują”, co płynie.",
-  "wi": "Komórki dokrewne przewodu pokarmowego należą do DNES, a w jelitach występują z wieloma innymi hormonami, zwykle peptydowymi. Typ zamknięty ma wierzchołek przykryty przez sąsiadki. Typ otwarty sięga zwężonym szczytem do światła i ma tam chemoreceptory, które badają treść gruczołu lub jelita; takie komórki są w odźwierniku. Po pobudzeniu hormony uwalniane są parakrynnie, obok, albo dokrewnie, przez krew. Sterują ruchami przewodu, wydzielaniem enzymów, wody i elektrolitów oraz uczuciem sytości.",
+  "wi": "Komórki dokrewne przewodu pokarmowego należą do DNES. Są nie tylko w żołądku: w śluzówce jelit leżą komórki, które wydzielają wiele innych hormonów, zwykle peptydowych. Typ zamknięty ma wierzchołek przykryty przez sąsiadki. Typ otwarty sięga zwężonym szczytem do światła i ma tam chemoreceptory, które badają treść gruczołu lub jelita; takie komórki są w odźwierniku. Po pobudzeniu hormony uwalniane są parakrynnie, obok, albo dokrewnie, przez krew. Sterują ruchami przewodu, wydzielaniem enzymów, wody i elektrolitów oraz uczuciem sytości.",
   "str": "333–334",
   "swiat": "Dwie sąsiadki: jedna schowana pod dachem sąsiednich komórek, druga z cienkim „peryskopem” do światła i lampką-czujnikiem, która zapala się, gdy płynie treść.",
   "tab": [
@@ -1056,7 +1056,7 @@
   "la": "cellula G",
   "en": "G cell",
   "kr": "W odźwierniku komórki G dotykają światła gruczołu i oddają do krwi gastrynę, która pobudza kwas.",
-  "wi": "Komórki G to komórki dokrewne typu otwartego w odźwierniku: ich szczyt dochodzi do światła gruczołu. Wytwarzają gastrynę i, jak pokazuje schemat w książce, oddają ją do krwi. Zadanie gastryny to pobudzanie wydzielania kwasu solnego, więc sygnał z końcówki żołądka trafia do komórek okładzinowych w dnie i trzonie. Rozproszone są wśród komórek gruczołów odźwiernikowych, które same wydzielają śluz i lizozym. To dobry przykład, jak jedna komórka steruje inną.",
+  "wi": "Komórki G to komórki dokrewne typu otwartego w odźwierniku: ich szczyt dochodzi do światła gruczołu. Wytwarzają gastrynę i oddają ją do krwi. Zadanie gastryny to pobudzanie wydzielania kwasu solnego, więc sygnał z końcówki żołądka trafia do komórek okładzinowych w dnie i trzonie. Rozproszone są wśród komórek gruczołów odźwiernikowych, które same wydzielają śluz i lizozym. To dobry przykład, jak jedna komórka steruje inną.",
   "str": "330, 333–335",
   "swiat": "Zielonkawe komórki z wypustką jak peryskop; co chwilę wyrzucają kropki gastryny w dół, do czerwonego naczynia płynącego ku dnu żołądka.",
   "polacz": [
@@ -1095,7 +1095,7 @@
   "la": "ulcus pepticum",
   "en": "Peptic ulcer",
   "kr": "Wrzód to bolesny ubytek śluzówki, który może sięgać głębiej. Może powstać od dolnego przełyku po jelito kręte.",
-  "wi": "Wrzody żołądka i dwunastnicy to bolesne ubytki błony śluzowej, które mogą sięgać głębszych warstw ściany. Owrzodzenia bywają w różnych miejscach, od dolnego przełyku do jelita krętego. Przyczyn jest kilka: zakażenie bakterią Helicobacter pylori, niesterydowe leki przeciwzapalne, nadprodukcja kwasu solnego lub pepsyny oraz zbyt słabe wytwarzanie albo wydzielanie śluzu i jonów wodorowęglanowych. Widać tu dwie strony: nadmiar tego, co trawi, i niedobór tego, co chroni.",
+  "wi": "Wrzód to miejsce, w którym śluzówka żołądka lub dwunastnicy uległa zniszczeniu, czasem aż po dalsze piętra ściany. Taki ubytek boli. Owrzodzenia bywają w różnych miejscach, od dolnego przełyku do jelita krętego. Przyczyn jest kilka: zakażenie bakterią Helicobacter pylori, niesterydowe leki przeciwzapalne, nadprodukcja kwasu solnego lub pepsyny, a także zbyt słaba osłona, gdy śluzu i jonów HCO₃⁻ powstaje lub wydostaje się za mało. Widać tu dwie strony: nadmiar tego, co trawi, i niedobór tego, co chroni.",
   "str": "327",
   "swiat": "Płytki, zaróżowiony krater w śluzówce, z przerwaną warstwą śluzu; obok maleńkie pałeczki bakterii; żadnej krwi.",
   "klin": "Wrzody: H. pylori, NLPZ, nadmiar HCl lub pepsyny, za mało śluzu i HCO₃⁻."
@@ -1132,7 +1132,7 @@
   "la": "plexus nervosus submucosus; plexus nervosus myentericus",
   "en": "~Submucosal and myenteric plexuses",
   "kr": "W ścianie żołądka wiją się naczynia i dwa piętra splotów nerwowych: podśluzowy i mięśniowy.",
-  "wi": "Na schemacie ściany żołądka widać, że w błonie podśluzowej biegną tętnice i żyły, a cienkie odgałęzienia wchodzą wraz z naczyniami limfatycznymi do blaszki właściwej. Są też dwa piętra splotów nerwowych: splot błony podśluzowej oraz splot błony mięśniowej, ułożony między warstwą okrężną i podłużną. To sieci nerwowe wbudowane w samą ścianę. Przechodząc przez nią, zobaczysz żółtawe węzełki połączone cienkimi nitkami tuż obok czerwonych i niebieskich rurek naczyń.",
+  "wi": "W błonie podśluzowej biegną tętnice i żyły, a ich cienkie odgałęzienia wchodzą wraz z naczyniami limfatycznymi do blaszki właściwej. Są też dwa piętra splotów nerwowych: splot błony podśluzowej oraz splot błony mięśniowej, ułożony między warstwą okrężną i podłużną. To sieci nerwowe wbudowane w samą ścianę. Przechodząc przez nią, zobaczysz żółtawe węzełki połączone cienkimi nitkami tuż obok czerwonych i niebieskich rurek naczyń.",
   "str": "328",
   "swiat": "Żółte węzełki połączone nitkami: między warstwą okrężną i podłużną oraz w podśluzówce; obok czerwone tętnice, niebieskie żyły i blade naczynia limfatyczne."
  },
@@ -1167,8 +1167,8 @@
   "t": "Mięśniaki gładkokomórkowe",
   "la": "leiomyoma",
   "en": "Leiomyoma",
-  "kr": "W mięśniówce mogą rosnąć łagodne guzy z komórek mięśni gładkich. W żołądku i jelicie cienkim są najczęstsze.",
-  "wi": "Mięśniaki gładkokomórkowe, czyli leiomyoma, to łagodne nowotwory wywodzące się z komórek mięśni gładkich. Spośród guzów nowotworowych żołądka i jelita cienkiego należą do nich najczęściej spotykane. Potrafią osiągać duże rozmiary. Dane z sekcji zwłok sugerują, że w błonie mięśniowej żołądka może je mieć nawet co druga osoba po pięćdziesiątym roku życia. Wśród gładkich włókien może więc trafić się taki zaokrąglony guzek.",
+  "kr": "W mięśniówce mogą rosnąć łagodne guzy z komórek mięśni gładkich. To najczęstsze guzy nowotworowe żołądka i jelita cienkiego.",
+  "wi": "Mięśniaki gładkokomórkowe, czyli leiomyoma, to łagodne nowotwory wywodzące się z komórek mięśni gładkich. Żaden inny guz nowotworowy nie zdarza się w żołądku i jelicie cienkim tak często. Potrafią osiągać duże rozmiary. Dane z sekcji zwłok sugerują, że w błonie mięśniowej żołądka może je mieć nawet co druga osoba po pięćdziesiątym roku życia. Wśród gładkich włókien może więc trafić się taki zaokrąglony guzek.",
   "str": "335",
   "swiat": "Gładka, jaśniejsza kulista grudka wśród włókien mięśniówki, bez dramatyzmu.",
   "klin": "Mięśniaki (leiomyoma): łagodne, najczęstsze guzy żołądka i jelita cienkiego; po 50. roku życia mogą być nawet u połowy osób."
@@ -1187,7 +1187,7 @@
   "la": "tunica serosa",
   "en": "Serosa",
   "kr": "Cienka błona surowicza to ostatnia warstwa. Dalej ściana żołądka się kończy.",
-  "wi": "Z zewnątrz żołądek pokrywa cienka błona surowicza. Idąc od światła, minąłeś błonę śluzową z nabłonkiem i gruczołami, błonę podśluzową i trzy warstwy mięśniówki, a teraz stajesz pod ostatnią okładziną. Na mikrofotografii ściany dna jest to cienka linia oznaczona literą S na samym brzegu. Przeszedłeś więc całą ścianę żołądka. Żeby wrócić do światła żołądka, cofnij się przez te same warstwy w odwrotnej kolejności.",
+  "wi": "Z zewnątrz żołądek pokrywa cienka błona surowicza. Idąc od światła, minąłeś błonę śluzową z nabłonkiem i gruczołami, błonę podśluzową i trzy warstwy mięśniówki, a teraz stajesz pod ostatnią okładziną. Jest dużo cieńsza od mięśniówki, która została za tobą: to tylko delikatna powłoka. Przeszedłeś więc całą ścianę żołądka. Żeby wrócić do światła żołądka, cofnij się przez te same warstwy w odwrotnej kolejności.",
   "str": "328–329, 334",
   "swiat": "Cienka, napięta, lśniąca błona jak kopuła nad głową; tuż pod nią podłużne włókna mięśniówki."
  },
@@ -1274,7 +1274,7 @@
   "t": "Komórki L i N",
   "la": "cellula L; cellula N",
   "en": "L cell and N cell",
-  "kr": "W dalszej części jelit komórki L i N hamują kwas w żołądku. Hormony L pobudzają też insulinę i gaszą głód.",
+  "kr": "Komórki L i N z dalszych części jelit hamują kwas w żołądku. GLP-1 z komórek L pobudza też wydzielanie insuliny i tłumi głód.",
   "wi": "Komórki L znajdują się w jelicie krętym i grubym i wytwarzają dwa hormony. GLP-1, czyli glukagonopodobny peptyd 1, pobudza wydzielanie insuliny, a hamuje kwas solny i poczucie głodu. Peptyd YY pomaga jelitu grubemu wciągać wodę i elektrolity i również tłumi kwas. Komórki N, typowe dla jelita krętego, wydzielają neurotensynę, która hamuje wydzielanie kwasu solnego. Sygnał płynie z daleka, aż do żołądka.",
   "str": "334",
   "swiat": "Rzadkie komórki przy kosmkach; ich kropki płyną „pod prąd” ku żołądkowi, a kwaśne jezioro blednie."

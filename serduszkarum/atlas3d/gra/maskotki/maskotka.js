@@ -13,7 +13,7 @@
 //   zdarzenia: {wybij: 0 | 1 | 0.62…  (w tej klatce nadać prędkość w górę: m.skoki.v0*wybij), laduj: 0–1 (siła), krokL, krokP, otrzepuje, wys, stan}
 //   m.predkosc {chod, bieg} – prędkości przyjmowane dla ruch/bieg, gdy nie ma v (można zmienić na własne); m.skoki {v0, g, opoznienie}
 //   m.warstwy(n) – liczba powłok futra w locie (np. mniej, gdy brakuje klatek); m.trojkaty(); m.zwolnij(); m.kolory; m.cien (Mesh plamy cienia)
-// Rysowania: futro 2, części gładkie 1, oczy 1, buzia 1, cień 1 (kropelki tylko przy otrzepywaniu i nurkowaniu). Futro jest półprzezroczyste
+// Rysowania: futro 3, części gładkie 1, oczy 1, buzia 1, cień 1 (kropelki tylko przy otrzepywaniu i nurkowaniu). Futro jest półprzezroczyste
 // na końcach: renderOrder 2; powierzchnia płynu powinna mieć renderOrder ≥ 5.
 
 const JAKOSC = {
@@ -175,7 +175,7 @@ function zbudujSiatki(THREE, J, KO) {
   for (const s of [-1, 1]) {
     const N = norm([s * OKO.n[0], OKO.n[1], OKO.n[2]]), X = norm(kr(N, [0, 1, 0])).map(x => -x * 1), Y = kr(X, N).map(x => -x), c = [s * OKO.x, OKO.y, OKO.z], b0 = O.ile
     const Y2 = Y[1] < 0 ? Y.map(x => -x) : Y, X2 = X[0] < 0 ? X.map(x => -x) : X
-    const pk = (r, a) => dod(dod(dod(c, X2, cos(a) * r * OKO.rx), Y2, sin(a) * r * OKO.ry), N, OKO.wyp * sqrt(max(0, 1 - r * r * 0.92)) - 0.012 - 0.022 * max(0, cos(a) * r * s) ** 2)
+    const pk = (r, a) => dod(dod(dod(c, X2, cos(a) * r * OKO.rx), Y2, sin(a) * r * OKO.ry), N, OKO.wyp * sqrt(max(0, 1 - r * r * 0.92)) - 0.012 - 0.026 * max(0, cos(a) * r * s) ** 2)
     const nn = (r, a) => norm(dod(dod(dod([0, 0, 0], X2, cos(a) * r * 0.62), Y2, sin(a) * r * 0.62), N, sqrt(max(0.02, 1 - r * r * 0.6))))
     wierz(O, pk(0, 0), N, [0, 0], { k: [s, 0, 0], b: [K.glow, 0, 0] })
     for (let j = 1; j <= pier; j++) for (let i = 0; i < no; i++) { const r = Math.pow(j / pier, 0.8), a = i / no * TAU; wierz(O, pk(r, a), nn(r, a), [cos(a) * r, sin(a) * r], { k: [s, 0, 0], b: [K.glow, 0, 0] }) }
@@ -186,8 +186,8 @@ function zbudujSiatki(THREE, J, KO) {
   for (let j = 0; j <= 4; j++) for (let i = 0; i <= mb; i++) { const u = i / mb * 2 - 1, v = j / 4 * 2 - 1, x = u * 0.085, y = 0.583 + v * 0.055; wierz(U, [x, y, powierzchnia(x, y) - 0.0165], norm([x * 6, 0, -1]), [u, v], { k: [1, 1, 1], b: [K.glow, 0, 0] }) }
   for (let j = 0; j < 4; j++) for (let i = 0; i < mb; i++) { const q = j * (mb + 1) + i, r = q + mb + 1; U.ix.push(q, r, r + 1, q, r + 1, q + 1) }
   const geo = (Z, inst) => { const g = inst ? new THREE.InstancedBufferGeometry() : new THREE.BufferGeometry(), a = (n, t, k) => g.setAttribute(n, new THREE.BufferAttribute(new Float32Array(t), k)); a('position', Z.p, 3); a('normal', Z.n, 3); a('uv', Z.uv, 2); a('aKol', Z.kol, 3); a('aDl', Z.dl, 2); a('aCzes', Z.cz, 3); a('aKosc', Z.kk, 3); a('aTyp', Z.ty, 1); g.setIndex(Z.ix); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(0, 0.6, 0), 1.6); return g }
-  const gf = geo(F, true), gf2 = geo(F2, true); gf.instanceCount = J.warstw; gf2.instanceCount = J.warstw2
-  return { futro: gf, futro2: gf2, gladkie: geo(G), oczy: geo(O), buzia: geo(U), tri: { futro: F.ix.length / 3, futro2: F2.ix.length / 3, reszta: (G.ix.length + O.ix.length + U.ix.length) / 3 } }
+  const gf = geo(F, true), gf2 = geo(F2, true); gf.instanceCount = J.warstw; gf2.instanceCount = J.warstw2 - 1; const gs = new THREE.InstancedBufferGeometry(); for (const n in gf2.attributes) gs.setAttribute(n, gf2.attributes[n]); gs.setIndex(gf2.index); gs.boundingSphere = gf2.boundingSphere; gs.instanceCount = 1
+  return { futro: gf, futro2: gf2, skora: gs, gladkie: geo(G), oczy: geo(O), buzia: geo(U), tri: { futro: F.ix.length / 3, futro2: F2.ix.length / 3, reszta: (G.ix.length + O.ix.length + U.ix.length) / 3 } }
 }
 
 // ───────── tekstura włosów: R wysokość włosa, G odcień, B kępki, A drobny szum ─────────
@@ -239,11 +239,11 @@ const GL_KON = /* glsl */`
 `
 const FUTRO_V = /* glsl */`
 ${GL_KOSCI}
-uniform float uWarstw, uDlug, uOpad, uMokre, uPuch; uniform vec3 uBez[${NB}];
+uniform float uWarstw, uOd, uDlug, uOpad, uMokre, uPuch; uniform vec3 uBez[${NB}];
 varying vec2 vUv; varying vec3 vKol, vN, vR, vPoz; varying float vH, vAo, vGl;
 #include <fog_pars_vertex>
 void main(){
-  float h = float(gl_InstanceID)/max(1.,uWarstw-1.); h = pow(h,.9);
+  float h = (float(gl_InstanceID)+uOd)/max(1.,uWarstw-1.); h = pow(h,.9);
   mat4 M = kosc(); mat3 R = mat3(M);
   vec3 n = normalize(R*normal), p = (M*vec4(position,1.)).xyz;
   vec3 b = uBez[int(aKosc.x+.5)]*(1.-aKosc.z)+uBez[int(aKosc.y+.5)]*aKosc.z;
@@ -336,7 +336,7 @@ void main(){
   float b1=1.-smoothstep(.17,.17+aa*2.+.03,length(o1*vec2(1.,.86))), b2=1.-smoothstep(.07,.07+aa*2.+.03,length(o2)), b3=smoothstep(.62,.74,r)*(1.-smoothstep(.78,.86,r))*smoothstep(.25,.95,-q.y);
   c+=vec3(1.,.97,.92)*lum*(b1*1.5+b2*.85)+uTecz2*lum*b3*.55;
   // powieki: górna i dolna spotykają się na łuku; uśmiechnięte oczy zamykają się w „∩”, śpiące w „∪”
-  float zam=mix(-.34+.42*q.x*q.x, .20-.62*q.x*q.x, ld), gorna=mix(1.22-.12*q.x*s, zam, lg)-1.7*lg*(1.-lg)*q.x*q.x, dolna=mix(-1.25,zam-.02,max(ld,smoothstep(.72,1.,lg)));
+  float zam=mix(-.34+.42*q.x*q.x, .20-.62*q.x*q.x, ld), gorna=mix(1.22-.12*q.x*s, zam, lg)-(2.6*q.x*q.x-.45+1.5*q.x*s)*lg*(1.-lg), dolna=mix(-1.25,zam-.02,max(ld,smoothstep(.72,1.,lg)));
   float pow=max(smoothstep(gorna-aa,gorna+aa,q.y), 1.-smoothstep(dolna-aa,dolna+aa,q.y));
   float cien=smoothstep(gorna-.30,gorna,q.y)*.42*step(.02,lg); c*=1.-cien;
   vec4 fw=texture2D(uWlos,vUv*vec2(.26,.22)+.1); vec3 kp=uPow*irr*mix(.86,1.04,smoothstep(1.,.3,r))*(.74+.42*fw.r+.12*fw.b);
@@ -384,13 +384,13 @@ export function maskotka(THREE, opcje = {}) {
   // wspólne dane dla karty graficznej
   const kosciGl = new Float32Array(NB * 16), bezGl = new Float32Array(NB * 3), W = { value: kosciGl }
   for (let i = 0; i < NB; i++) for (const j of [0, 5, 10, 15]) kosciGl[i * 16 + j] = 1
-  const U = { uK: W, uBez: { value: bezGl }, uWlos: { value: wlos }, uWarstw: { value: J.warstw }, uDlug: { value: J.dlug }, uOpad: { value: 0.32 }, uMokre: { value: 0 }, uPuch: { value: 0 }, uGest: { value: 1.12 }, uObrys: { value: opcje.obrys ?? 0.55 }, uChusta2: { value: kv(KO.chusta2) }, uLid: { value: new T.Vector4() }, uWzrok: { value: new T.Vector2() }, uZren: { value: new T.Vector2(1, 1) }, uPow: { value: kv(0xf9e2ba) }, uBuzia: { value: V3(0.6, 0, 0) }, uCzas: { value: 0 },
+  const U = { uK: W, uBez: { value: bezGl }, uWlos: { value: wlos }, uWarstw: { value: J.warstw }, uOd: { value: 0 }, uDlug: { value: J.dlug }, uOpad: { value: 0.32 }, uMokre: { value: 0 }, uPuch: { value: 0 }, uGest: { value: 1.12 }, uObrys: { value: opcje.obrys ?? 0.55 }, uChusta2: { value: kv(KO.chusta2) }, uLid: { value: new T.Vector4() }, uWzrok: { value: new T.Vector2() }, uZren: { value: new T.Vector2(1, 1) }, uPow: { value: kv(0xf9e2ba) }, uBuzia: { value: V3(0.6, 0, 0) }, uCzas: { value: 0 },
     uTecz1: { value: kv(opcje.oczy === 'zielone' ? 0x2f5d2a : 0x8a3f0a) }, uTecz2: { value: kv(opcje.oczy === 'zielone' ? 0xa9d24a : 0xffb52e) } }
   const mat = (vs, fs, o = {}) => { const m = new T.ShaderMaterial({ vertexShader: vs, fragmentShader: fs, lights: true, fog: true, ...o }); m.uniforms = { ...T.UniformsUtils.merge([T.UniformsLib.lights, T.UniformsLib.fog]), ...U }; return m }
   const mf = mat(FUTRO_V, FUTRO_F, { transparent: true, depthWrite: true }), mf2 = mat(FUTRO_V, FUTRO_F, { transparent: true, depthWrite: true }), mg = mat(GLADKIE_V, GLADKIE_F, { side: T.DoubleSide }), mo = mat(OCZY_V, OCZY_F), mb = mat(GLADKIE_V, BUZIA_F, { transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })
-  mf2.uniforms.uWarstw = { value: J.warstw2 }
+  const ms = mat(FUTRO_V, FUTRO_F); mf2.uniforms.uWarstw = { value: J.warstw2 }; mf2.uniforms.uOd = { value: 1 }
   const obj = new T.Group(); obj.name = 'maskotka'
-  const S = [[siatki.gladkie, mg, 1], [siatki.oczy, mo, 1], [siatki.futro, mf, 2], [siatki.futro2, mf2, 2.5], [siatki.buzia, mb, 3]].map(([g, m, r]) => { const s = new T.Mesh(g, m); s.renderOrder = r; s.frustumCulled = false; obj.add(s); return s })
+  const S = [[siatki.gladkie, mg, 1], [siatki.oczy, mo, 1], [siatki.skora, ms, 1], [siatki.futro, mf, 2], [siatki.futro2, mf2, 2.5], [siatki.buzia, mb, 3]].map(([g, m, r]) => { const s = new T.Mesh(g, m); s.renderOrder = r; s.frustumCulled = false; obj.add(s); return s })
   // plama cienia pod stopami
   const cien = new T.Mesh(new T.CircleGeometry(0.42, 20), new T.ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, uniforms: { uMoc: { value: 0.4 }, uKol: { value: kv(opcje.kolorCienia ?? 0x2a0a10) } }, vertexShader: 'varying vec2 u; void main(){u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 u; uniform float uMoc; uniform vec3 uKol; void main(){float r=length(u); float a=uMoc*pow(max(0.,1.-r),1.5); gl_FragColor=vec4(uKol,a);\n#include <colorspace_fragment>\n}' }))
   cien.rotation.x = -PI / 2; cien.position.y = 0.012; cien.renderOrder = 0; cien.visible = opcje.cien !== false; obj.add(cien)
@@ -574,7 +574,7 @@ export function maskotka(THREE, opcje = {}) {
     else if (!plyw) { if (st.wys > 0 || st.vy > 0) { const g = SKOK.g * (abs(st.vy) < 1.1 ? 0.72 : st.vy < 0 ? 1.12 : 1); st.vy -= g * dt; st.wys += st.vy * dt; if (st.wys <= 0) { st.wys = 0; st.silaLad = -st.vy; st.vy = 0 } } st.wPow = st.wys > 0 || !!we.spada; st.vyWid = st.wys > 0 ? st.vy : we.spada ? max(-4.5, (st.vyWid || 0) - 11 * dt) : 0 }
     if (plyw) { if (st.sama) st.wys = st.wys > 0.002 ? st.wys * exp(-dt / 0.09) : 0; st.vy = 0; st.faza_sk = ''; st.kolejka = 0; st.wPow = false }
     if (st.wPow) { st.tPow = bylo ? st.tPow + dt : 0; st.vyMin = min(bylo ? st.vyMin : 0, st.vyWid) }
-    if (bylo && !st.wPow) { const si = og(-(st.vyMin || 0) / 4.2, 0.25, 1.35); st.vyMin = 0; if (!plyw) { zd.laduj = min(1, si); st.odLad = 0; st.sila = si; st.sqv -= 4.6 * si; st.mruga = max(st.mruga, 0.6); if (st.bufor > 0 && !st.kolejka) { st.kolejka = 2; st.bufor = 0 } if (st.kolejka > 0) zacznijSkok(true) } }
+    if (bylo && !st.wPow) { const si = og(-(st.vyMin || 0) / 4.2, 0.25, 1.35); st.vyMin = 0; if (!plyw) { zd.laduj = min(1, si); st.odLad = 0; st.sila = si; st.sqv -= 4.6 * si; if (si > 0.6) st.mruga = max(st.mruga, 0.85); if (st.bufor > 0 && !st.kolejka) { st.kolejka = 2; st.bufor = 0 } if (st.kolejka > 0) zacznijSkok(true) } }
 
     // ── faza kroku: długość kroku rośnie z prędkością, więc stopy się nie ślizgają ──
     const drepcze = max(0, abs(st.skret) - 0.12) * (1 - gl(0.05, 0.25, st.ruch)), dlk = (mix(0.47, 1.02, gl(0.66, 2.5, st.v)) + 0.19 * max(0, st.v - 2.5)) * (1 - 0.45 * st.ciasno), cz = st.v / dlk + drepcze * 1.7, f0 = st.faza
@@ -630,7 +630,7 @@ export function maskotka(THREE, opcje = {}) {
     if (nurk && los() < dt * (2.2 + 3 * st.ruch)) { v1.set((los() - 0.5) * 0.06, 0.60, -0.31).applyMatrix4(MK[K.glow]); kropla(v1, [(los() - 0.5) * 0.2, 0.9 + los() * 0.5, 0.2], 0.012 + los() * 0.018, 1.2) }
 
     // ── mruganie ──
-    if ((st.nastMrug -= dt) < 0) { st.mruga = 1; st.nastMrug = los() < 0.18 ? 0.28 : 2.2 + los() * 3.4 } st.mruga = max(0, st.mruga - dt / 0.17); const mr = st.mruga > 0 ? sin(PI * og(st.mruga)) : 0
+    if (st.wPow || st.odLad < 0.5 || (st.zdziwT >= 0 && st.zdziwT < 1.1)) st.nastMrug = max(st.nastMrug, 0.4); if ((st.nastMrug -= dt) < 0) { st.mruga = 1; st.nastMrug = los() < 0.18 ? 0.28 : 2.2 + los() * 3.4 } st.mruga = max(0, st.mruga - dt / 0.17); const mr = st.mruga > 0 ? sin(PI * og(st.mruga)) : 0
 
     // ── wygładzenie całości i sprężyna ciała ──
     const szyb = { lg: 0.02, ld: 0.04, ex: 0.02, ey: 0.02, oy: 0.008, slx: 0.02, sly: 0.016, slz: 0.016, slr: 0.02, spx: 0.02, spy: 0.016, spz: 0.016, spr: 0.02, s: 0.022, gry: 0.026, grz: 0.026, kry: 0.026, bry: 0.026, by: 0.022, ow: 0.03 }
@@ -641,7 +641,7 @@ export function maskotka(THREE, opcje = {}) {
     futro(dt); for (let i = 0; i < NB; i++) MK[i].toArray(kosciGl, i * 16)
 
     // ── karta graficzna: twarz, futro, cień ──
-    U.uCzas.value = st.t; U.uLid.value.set(max(G.lg, mr), G.ld, max(G.lg, mr), G.ld); U.uWzrok.value.set(og(G.ex, -1, 1), og(G.ey, -1, 1)); U.uZren.value.x = G.zr; U.uBuzia.value.set(G.us, og(G.ot), og(G.ok)); U.uMokre.value = st.mokre; U.uDlug.value = J.dlug * (1 - 0.30 * st.mokre); U.uPuch.value = G.pu
+    U.uCzas.value = st.t; { const g = max(G.lg, mr), d = max(G.ld, 0.55 * mr); U.uLid.value.set(g, d, g, d) }; U.uWzrok.value.set(og(G.ex, -1, 1), og(G.ey, -1, 1)); U.uZren.value.x = G.zr; U.uBuzia.value.set(G.us, og(G.ot), og(G.ok)); U.uMokre.value = st.mokre; U.uDlug.value = J.dlug * (1 - 0.30 * st.mokre); U.uPuch.value = G.pu
     zd.wys = st.wys + G.oy; const wc = max(0, (st.sama ? st.wys : +we.wys || 0) + G.oy); cien.position.y = 0.012 - (st.sama ? 0 : +we.wys || 0); const sc = 1 + 0.35 * min(1, wc) + 0.25 * (w.slizg + w.siedzi) / suma; cien.scale.set(sc * (1 + G.sx), sc * (1 + G.sz), 1); cien.material.uniforms.uMoc.value = plyw ? 0 : 0.62 / (1 + 2.4 * wc)
     let zyje = false; for (let i = 0; i < NK; i++) if (krZ[i] > 0) { zyje = true; krZ[i] -= dt; const j = i * 3; if (nurk) krV[j + 1] = mix(krV[j + 1], 1.2, dt * 2); else krV[j + 1] -= 9 * dt; krP[j] += krV[j] * dt; krP[j + 1] += krV[j + 1] * dt; krP[j + 2] += krV[j + 2] * dt; if (krZ[i] <= 0 || (!nurk && krP[j + 1] < -0.02)) { krZ[i] = 0; krR[i] = 0 } }
     krople.visible = zyje; if (zyje) { gk.attributes.position.needsUpdate = true; gk.attributes.aR.needsUpdate = true }
@@ -653,7 +653,7 @@ export function maskotka(THREE, opcje = {}) {
   return {
     obj, krok, cien, kolory: { ...KO }, jakosc: jn, predkosc: PRED, skoki: SKOK, stan: st, material: { futro: mf, futro2: mf2, gladkie: mg, oczy: mo, buzia: mb }, jednostki: U,
     gest(n) { if (GESTY[n]) { st.gest = n; st.gt = 0; st.gz = 1; st.gwyj = false; st.gsila = 1; st.odRuchu = 3; st.odGestu = 0; st.nastGest = 9 } }, gesty: Object.keys(GESTY),
-    warstwy(n) { n = Math.round(og(n, 4, 40)); const n2 = max(3, Math.round(n * J.warstw2 / J.warstw)); siatki.futro.instanceCount = n; siatki.futro2.instanceCount = n2; mf.uniforms.uWarstw.value = n; mf2.uniforms.uWarstw.value = n2 }, trojkaty: () => siatki.tri.futro * siatki.futro.instanceCount + siatki.tri.futro2 * siatki.futro2.instanceCount + siatki.tri.reszta, trojkatySiatki: siatki.tri,
+    warstwy(n) { n = Math.round(og(n, 4, 40)); const n2 = max(3, Math.round(n * J.warstw2 / J.warstw)); siatki.futro.instanceCount = n; siatki.futro2.instanceCount = n2 - 1; mf.uniforms.uWarstw.value = n; mf2.uniforms.uWarstw.value = n2 }, trojkaty: () => siatki.tri.futro * siatki.futro.instanceCount + siatki.tri.futro2 * (siatki.futro2.instanceCount + 1) + siatki.tri.reszta, trojkatySiatki: siatki.tri,
     przenies() { sw.nowy = true; for (const c of L) c.nowy = true; for (const f of fu) f.n = true }, // po nagłym przeniesieniu
     zwolnij() { for (const s of S) { s.geometry.dispose(); s.material.dispose() } gk.dispose(); mk.dispose(); cien.geometry.dispose(); cien.material.dispose(); wlos.dispose(); obj.removeFromParent() },
   }

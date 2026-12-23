@@ -24,7 +24,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   float gran=smoothstep(.13,.015,e); c=mix(c,c*vec3(.62,.26,.34),gran*.8); ao*=mix(.52,1.,smoothstep(0.,.34,e)); alb=c; prze=.95; mokro=.9*mk+.1; swieci=q.sw*(1.-gran)*(1.-jad*.8); }
 `;
 export function materialKomorek(o = {}) {
-  return materialSciany({ ...o, def: { BEZKAFLA: 1, ...(o.def || {}) }, zmienne: { tKom: { value: kafle.komorki() }, uBrz: { value: o.brzeg || new THREE.Vector3(1, .5, .44) } }, funkcje: GLSL_KOM, tresc: `float sw; komorki(vUv.xy,vUv.z,${o.lata ? '-999.' : '0.'},V,T,B,N,Nw,alb,ao,mokro,prze,sw); alb*=vBar; ${o.lata ? 'float kb=smoothstep(30.,58.,length(vUv.xy)+6.*(r.r-.5)); alb=mix(alb,uBrz*(.75+.5*r2.r),kb); Nw=N=normalize(mix(N,normalize(vN),kb)); ao=mix(ao,vMix.g,kb);' : ''}`, po: `c+=alb*sw*(1.6+.5*sin(uCzas*1.3+vUv.x*.4));` });
+  return materialSciany({ ...o, dziury: !o.lata, def: { BEZKAFLA: 1, ...(o.def || {}) }, zmienne: { tKom: { value: kafle.komorki() }, uBrz: { value: o.brzeg || new THREE.Vector3(1, .5, .44) } }, funkcje: GLSL_KOM, tresc: `float sw; komorki(vUv.xy,vUv.z,${o.lata ? '-999.' : '0.'},V,T,B,N,Nw,alb,ao,mokro,prze,sw); alb*=vBar; ${o.lata ? 'float kb=smoothstep(30.,58.,length(vUv.xy)+6.*(r.r-.5)); alb=mix(alb,uBrz*(.75+.5*r2.r),kb); Nw=N=normalize(mix(N,normalize(vN),kb)); ao=mix(ao,vMix.g,kb);' : ''}`, po: `c+=alb*sw*(1.6+.5*sin(uCzas*1.3+vUv.x*.4));` });
 }
 /** korzen: {poz (mm świata, liczby podwójne), kw} – ustawia silnik; tu tylko układ miejscowy: +Y = do światła żołądka, −Y = w głąb błony śluzowej, +Z = „góra” po wejściu */
 export default {

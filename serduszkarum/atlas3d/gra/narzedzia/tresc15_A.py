@@ -19,6 +19,11 @@ for n, (strona, waga, karta, gdzie, fakt, dlaczego) in enumerate(F, 1):
 
 slow = lambda s: len([w for w in re.split(r'\s+', s) if re.search(r'\w', w)])
 ids = [k['id'] for k in K]
+try:
+    obce = {k['id'] for k in json.load(open(os.path.join(OUT, 'karty15_B.json'), encoding='utf-8'))}
+except OSError:
+    obce = set()
+assert not obce & set(ids), 'id kart zderzają się z częścią B'
 err = []
 assert len(ids) == len(set(ids)), 'powtórzone id kart'
 TYPY = {'sciana', 'gruczol', 'warstwa', 'komorka', 'zachylek', 'zwieracz', 'wejscie'}
@@ -31,7 +36,7 @@ for k in K:
         n = slow(k['wi'])
         if not 60 <= n <= 180: err.append('%s wi %d słów' % (k['id'], n))
     for p in k.get('polacz', []):
-        if p not in ids: err.append(k['id'] + ' polacz→' + p)
+        if p not in ids and p not in obce: err.append(k['id'] + ' polacz→' + p)
 uzyte = Counter(r['karta'] for r in lista if r['karta'])
 for c in uzyte:
     if c not in ids: err.append('lista wskazuje brak karty ' + c)

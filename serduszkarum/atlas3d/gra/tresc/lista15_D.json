@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "J15-D001",
+  "str": "342",
+  "fakt": "Jelito grube zapewnia wchłanianie wody i elektrolitów.",
+  "waga": 1,
+  "karta": "k-d-grube",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D002",
+  "str": "342",
+  "fakt": "Jelito grube formuje kał z niestrawionego pokarmu.",
+  "waga": 1,
+  "karta": "k-d-grube",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D003",
+  "str": "342",
+  "fakt": "Dzieli się na kątnicę, okrężnicę i odbytnicę.",
+  "waga": 1,
+  "karta": "k-d-grube",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D004",
+  "str": "342",
+  "fakt": "Kątnica jest krótka; należą do niej zastawka krętniczo-kątnicza i wyrostek robaczkowy.",
+  "waga": 1,
+  "karta": "k-d-zastawka",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D005",
+  "str": "342",
+  "fakt": "Okrężnica ma cztery części: wstępującą, poprzeczną, zstępującą i esowatą.",
+  "waga": 1,
+  "karta": "k-d-grube",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D006",
+  "str": "342",
+  "fakt": "W odbytnicy magazynowany jest kał przed wydaleniem.",
+  "waga": 1,
+  "karta": "k-d-odbytnica",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D007",
+  "str": "342",
+  "fakt": "Błona śluzowa jelita grubego nie ma kosmków.",
+  "waga": 1,
+  "karta": "k-d-sluzowka",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D008",
+  "str": "342",
+  "fakt": "Poza odbytnicą błona śluzowa nie ma większych fałdów.",
+  "waga": 1,
+  "karta": "k-d-sluzowka",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D009",
+  "str": "342",
+  "fakt": "Jelito grube ma długość mniejszą niż jedna trzecia jelita cienkiego.",
+  "waga": 2,
+  "karta": "k-d-grube",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D010",
+  "str": "342",
+  "fakt": "Średnica jelita grubego jest większa niż cienkiego: 6–7 cm.",
+  "waga": 2,
+  "karta": "k-d-grube",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D011",
+  "str": "342",
+  "fakt": "Ściana ma szeregowo ułożone workowate uwypuklenia – wypuklenia okrężnicy (haustra coli, haustrum = kubełek).",
+  "waga": 1,
+  "karta": "k-d-haustry",
+  "gdzie": "tekst: Jelito grube (wstęp)"
+ },
+ {
+  "id": "J15-D012",
+  "str": "342",
+  "fakt": "Na całej długości błona śluzowa jest gęsto wypełniona cewkowatymi gruczołami jelitowymi.",
+  "waga": 1,
+  "karta": "k-d-gruczoly",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D013",
+  "str": "342",
+  "fakt": "Gruczoły i powierzchnię jelita wyścielają komórki kubkowe i komórki absorpcyjne.",
+  "waga": 1,
+  "karta": "k-d-gruczoly",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D014",
+  "str": "342",
+  "fakt": "Wśród nich jest niewielka liczba komórek enteroendokrynowych.",
+  "waga": 2,
+  "karta": "k-d-gruczoly",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D015",
+  "str": "342",
+  "fakt": "Walcowate komórki absorpcyjne (kolonocyty) mają nieregularne mikrokosmki.",
+  "waga": 1,
+  "karta": "k-d-kolonocyt",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D016",
+  "str": "342",
+  "fakt": "Kolonocyty mają rozszerzone przestrzenie międzykomórkowe, co wskazuje na aktywne wchłanianie płynów.",
+  "waga": 1,
+  "karta": "k-d-kolonocyt",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D017",
+  "str": "342",
+  "fakt": "Komórki kubkowe produkują śluz zwilżający powierzchnię.",
+  "waga": 1,
+  "karta": "k-d-kubkowe",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D018",
+  "str": "342",
+  "fakt": "Komórki kubkowe są coraz liczniejsze wzdłuż okrężnicy i w odbytnicy.",
+  "waga": 1,
+  "karta": "k-d-kubkowe",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D019",
+  "str": "342–343",
+  "fakt": "Komórki macierzyste nabłonka leżą w dolnej jednej trzeciej długości każdego gruczołu.",
+  "waga": 1,
+  "karta": "k-d-macierzyste",
+  "gdzie": "tekst: błona śluzowa jelita grubego"
+ },
+ {
+  "id": "J15-D020",
+  "str": "343",
+  "fakt": "Blaszka właściwa jelita grubego jest bogata w komórki limfatyczne i grudki chłonne.",
+  "waga": 1,
+  "karta": "k-d-malt",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D021",
+  "str": "343",
+  "fakt": "Grudki chłonne często sięgają aż do błony podśluzowej.",
+  "waga": 2,
+  "karta": "k-d-malt",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D022",
+  "str": "343",
+  "fakt": "Duża ilość MALT wiąże się z dużą populacją bakterii w świetle jelita grubego.",
+  "waga": 1,
+  "karta": "k-d-malt",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D023",
+  "str": "343",
+  "fakt": "Wyrostek robaczkowy ma minimalną funkcję absorpcyjną.",
+  "waga": 1,
+  "karta": "k-d-wyrostek",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D024",
+  "str": "343",
+  "fakt": "Wyrostek robaczkowy jest istotnym składnikiem tkanki MALT (por. rozdz. 14).",
+  "waga": 1,
+  "karta": "k-d-wyrostek",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D025",
+  "str": "343",
+  "fakt": "Błona mięśniowa okrężnicy ma warstwę okrężną i podłużną, ale podłużna różni się od tej w jelicie cienkim.",
+  "waga": 1,
+  "karta": "k-d-tasmy",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D026",
+  "str": "343",
+  "fakt": "Włókna warstwy zewnętrznej są zebrane w trzy oddzielne podłużne pasma – taśmy okrężnicy (taeniae coli).",
+  "waga": 1,
+  "karta": "k-d-tasmy",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D027",
+  "str": "343",
+  "fakt": "Wewnątrzotrzewnowa część jelita grubego jest pokryta błoną surowiczą.",
+  "waga": 1,
+  "karta": "k-d-surowicza",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D028",
+  "str": "343",
+  "fakt": "Błona surowicza ma małe, uszypułowane uwypuklenia tkanki tłuszczowej – przyczepki sieciowe (nazwa z przypisu tłumaczy).",
+  "waga": 1,
+  "karta": "k-d-surowicza",
+  "gdzie": "tekst: blaszka właściwa, błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-D029",
+  "str": "343",
+  "fakt": "Rak jelita grubego jest gruczolakorakiem.",
+  "waga": 2,
+  "karta": "k-d-rak",
+  "gdzie": "ramka kliniczna: rak jelita grubego"
+ },
+ {
+  "id": "J15-D030",
+  "str": "343",
+  "fakt": "Początkowo rozwija się z łagodnych polipów gruczolakowatych w nabłonku błony śluzowej.",
+  "waga": 2,
+  "karta": "k-d-rak",
+  "gdzie": "ramka kliniczna: rak jelita grubego"
+ },
+ {
+  "id": "J15-D031",
+  "str": "343",
+  "fakt": "Polipy występują zwykle w nabłonku odbytnicy, okrężnicy esowatej i dystalnego odcinka zstępującej.",
+  "waga": 2,
+  "karta": "k-d-rak",
+  "gdzie": "ramka kliniczna: rak jelita grubego"
+ },
+ {
+  "id": "J15-D032",
+  "str": "343",
+  "fakt": "Częściej pojawiają się przy diecie ubogiej w błonnik: mniejsza objętość mas kałowych wydłuża kontakt śluzówki z toksynami w kale.",
+  "waga": 2,
+  "karta": "k-d-rak",
+  "gdzie": "ramka kliniczna: rak jelita grubego"
+ },
+ {
+  "id": "J15-D033",
+  "str": "343",
+  "fakt": "Badania przesiewowe: sigmoidoskopia lub kolonoskopia w celu potwierdzenia polipów.",
+  "waga": 2,
+  "karta": "k-d-rak",
+  "gdzie": "ramka kliniczna: rak jelita grubego"
+ },
+ {
+  "id": "J15-D034",
+  "str": "343",
+  "fakt": "Test na krew utajoną w kale: krwawienie może wynikać z naciekania gruczolakoraka w głąb błony śluzowej.",
+  "waga": 2,
+  "karta": "k-d-rak",
+  "gdzie": "ramka kliniczna: rak jelita grubego"
+ },
+ {
+  "id": "J15-D035",
+  "str": "344",
+  "fakt": "Jelito grube to kątnica, okrężnica (wstępująca, poprzeczna, zstępująca, esowata) i odbytnica.",
+  "waga": 1,
+  "karta": "k-d-grube",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D036",
+  "str": "344",
+  "fakt": "Zastawka krętniczo-kątnicza leży między końcem jelita krętego a początkowym, workowatym poszerzeniem jelita grubego (kątnicą).",
+  "waga": 1,
+  "karta": "k-d-zastawka",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D037",
+  "str": "344",
+  "fakt": "Wyrostek robaczkowy to cienkie przedłużenie kątnicy.",
+  "waga": 1,
+  "karta": "k-d-wyrostek",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D038",
+  "str": "344",
+  "fakt": "Błona śluzowa ma tylko płytkie fałdy i nie tworzy kosmków.",
+  "waga": 2,
+  "karta": "k-d-sluzowka",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D039",
+  "str": "344",
+  "fakt": "Zewnętrzna warstwa podłużna składa się tylko z trzech wyraźnych pasm – taśm okrężnicy.",
+  "waga": 1,
+  "karta": "k-d-tasmy",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D040",
+  "str": "344",
+  "fakt": "Taśmy kształtują wypuklenia okrężnicy w jej ścianie.",
+  "waga": 1,
+  "karta": "k-d-haustry",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D041",
+  "str": "344",
+  "fakt": "Błona surowicza przechodzi w sposób ciągły z krezki, która jelito podtrzymuje.",
+  "waga": 2,
+  "karta": "k-d-surowicza",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D042",
+  "str": "344",
+  "fakt": "Na błonie surowiczej są liczne uszypułowane grudki tłuszczu – przyczepki sieciowe.",
+  "waga": 1,
+  "karta": "k-d-surowicza",
+  "gdzie": "ryc. 15-31: podpis – jelito grube z przodu"
+ },
+ {
+  "id": "J15-D043",
+  "str": "344",
+  "fakt": "Na dalszym końcu odbytnicy jest kanał odbytu.",
+  "waga": 1,
+  "karta": "k-d-kanal",
+  "gdzie": "ryc. 15-31b: podpis – kanał odbytu"
+ },
+ {
+  "id": "J15-D044",
+  "str": "344",
+  "fakt": "Błona śluzowa i podśluzowa kanału odbytu są mocno unaczynione i zawierają zatoki żylne.",
+  "waga": 1,
+  "karta": "k-d-slupy",
+  "gdzie": "ryc. 15-31b: podpis – kanał odbytu"
+ },
+ {
+  "id": "J15-D045",
+  "str": "344",
+  "fakt": "Tworzą ciąg podłużnych fałdów: słupy odbytu (słupy Morgagniego).",
+  "waga": 1,
+  "karta": "k-d-slupy",
+  "gdzie": "ryc. 15-31b: podpis – kanał odbytu"
+ },
+ {
+  "id": "J15-D046",
+  "str": "344",
+  "fakt": "Między słupami leżą zatoki odbytu (w podpisie nazwane „żylnymi”).",
+  "waga": 2,
+  "karta": "k-d-slupy",
+  "gdzie": "ryc. 15-31b: podpis – kanał odbytu"
+ },
+ {
+  "id": "J15-D047",
+  "str": "344",
+  "fakt": "Kał gromadzący się w odbytnicy jest wydalany w wyniku skurczu mięśni.",
+  "waga": 1,
+  "karta": "k-d-zwieracz-zew",
+  "gdzie": "ryc. 15-31b: podpis – kanał odbytu"
+ },
+ {
+  "id": "J15-D048",
+  "str": "344",
+  "fakt": "Zwieracz wewnętrzny odbytu jest przedłużeniem warstwy okrężnej błony mięśniowej.",
+  "waga": 1,
+  "karta": "k-d-zwieracz-wew",
+  "gdzie": "ryc. 15-31b: podpis – kanał odbytu"
+ },
+ {
+  "id": "J15-D049",
+  "str": "344",
+  "fakt": "Zwieracz zewnętrzny tworzą mięśnie poprzecznie prążkowane, zależne od woli.",
+  "waga": 1,
+  "karta": "k-d-zwieracz-zew",
+  "gdzie": "ryc. 15-31b: podpis – kanał odbytu"
+ },
+ {
+  "id": "J15-D050",
+  "str": "344",
+  "fakt": "Okrężnica ma zgięcie prawe i zgięcie lewe.",
+  "waga": 2,
+  "karta": "k-d-haustry",
+  "gdzie": "ryc. 15-31: etykiety"
+ },
+ {
+  "id": "J15-D051",
+  "str": "344",
+  "fakt": "Okrężnica poprzeczna i esowata mają krezki; tętnice krezkowe górna i dolna odchodzą od aorty brzusznej i zaopatrują jelito.",
+  "waga": 3,
+  "karta": "k-d-surowicza",
+  "gdzie": "ryc. 15-31: etykiety"
+ },
+ {
+  "id": "J15-D052",
+  "str": "344",
+  "fakt": "Na schemacie odbytnicy zaznaczony jest fałd opisany jako „zastawka odbytu”.",
+  "waga": 3,
+  "karta": "k-d-odbytnica",
+  "gdzie": "ryc. 15-31: etykiety"
+ },
+ {
+  "id": "J15-D053",
+  "str": "344",
+  "fakt": "Po bokach kanału odbytu leży mięsień dźwigacz odbytu; pod nim żyły i oba zwieracze.",
+  "waga": 3,
+  "karta": "k-d-zwieracz-wew",
+  "gdzie": "ryc. 15-31: etykiety"
+ },
+ {
+  "id": "J15-D054",
+  "str": "344",
+  "fakt": "Etykiety schematu: „prostnica” jako inna nazwa odbytnicy, odbyt.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-31: etykiety",
+  "dlaczego": "powtórzenie nazw z podpisu; odbytnica i odbyt są na kartach"
+ },
+ {
+  "id": "J15-D055",
+  "str": "345",
+  "fakt": "Ściana jelita grubego składa się z czterech typowych warstw.",
+  "waga": 1,
+  "karta": "k-d-warstwy",
+  "gdzie": "ryc. 15-32a: ściana jelita grubego (schemat)"
+ },
+ {
+  "id": "J15-D056",
+  "str": "345",
+  "fakt": "Błona śluzowa: nabłonek jednowarstwowy walcowaty, gruczoły jelitowe, blaszka właściwa z grudkami chłonnymi, blaszka mięśniowa błony śluzowej.",
+  "waga": 2,
+  "karta": "k-d-warstwy",
+  "gdzie": "ryc. 15-32a: ściana jelita grubego (schemat)"
+ },
+ {
+  "id": "J15-D057",
+  "str": "345",
+  "fakt": "Na powierzchni widać ujścia gruczołów jelitowych.",
+  "waga": 2,
+  "karta": "k-d-sluzowka",
+  "gdzie": "ryc. 15-32a: ściana jelita grubego (schemat)"
+ },
+ {
+  "id": "J15-D058",
+  "str": "345",
+  "fakt": "Błona podśluzowa jest dobrze unaczyniona; biegną w niej tętniczki, żyły i nerwy.",
+  "waga": 2,
+  "karta": "k-d-warstwy",
+  "gdzie": "ryc. 15-32a: ściana jelita grubego (schemat)"
+ },
+ {
+  "id": "J15-D059",
+  "str": "345",
+  "fakt": "Błona mięśniowa ma typową okrężną warstwę wewnętrzną, a warstwa podłużna występuje tylko w trzech równomiernie rozmieszczonych pasmach.",
+  "waga": 1,
+  "karta": "k-d-tasmy",
+  "gdzie": "ryc. 15-32a: ściana jelita grubego (schemat)"
+ },
+ {
+  "id": "J15-D060",
+  "str": "345",
+  "fakt": "Na zewnątrz leży błona surowicza.",
+  "waga": 2,
+  "karta": "k-d-warstwy",
+  "gdzie": "ryc. 15-32a: ściana jelita grubego (schemat)"
+ },
+ {
+  "id": "J15-D061",
+  "str": "345",
+  "fakt": "Błonę śluzową zajmują głównie cewkowe gruczoły jelitowe sięgające do blaszki mięśniowej błony śluzowej.",
+  "waga": 1,
+  "karta": "k-d-gruczoly",
+  "gdzie": "ryc. 15-32b: błona śluzowa i podśluzowa (mikrofotografia)"
+ },
+ {
+  "id": "J15-D062",
+  "str": "345",
+  "fakt": "W blaszce właściwej są liczne elementy tkanki MALT.",
+  "waga": 2,
+  "karta": "k-d-malt",
+  "gdzie": "ryc. 15-32b: błona śluzowa i podśluzowa (mikrofotografia)"
+ },
+ {
+  "id": "J15-D063",
+  "str": "345",
+  "fakt": "Preparat ryc. 15-32b: 80×, barwienie HE.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-32b: błona śluzowa i podśluzowa (mikrofotografia)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację) – bez wartości w grze"
+ },
+ {
+  "id": "J15-D064",
+  "str": "345",
+  "fakt": "Nadmierne wypełnienie naczyń błony śluzowej lub podśluzowej kanału odbytu może powodować bolesne żylaki odbytu.",
+  "waga": 2,
+  "karta": "k-d-zylaki",
+  "gdzie": "ramka kliniczna: żylaki odbytu"
+ },
+ {
+  "id": "J15-D065",
+  "str": "345",
+  "fakt": "Zwykle przyczyną jest dieta uboga w błonnik, zaparcia, długie siedzenie lub duży wysiłek przy defekacji.",
+  "waga": 2,
+  "karta": "k-d-zylaki",
+  "gdzie": "ramka kliniczna: żylaki odbytu"
+ },
+ {
+  "id": "J15-D066",
+  "str": "345",
+  "fakt": "Czynniki te zwiększają ciśnienie w naczyniach (według tłumacza bywają też przyczyną miejscowego krwawienia).",
+  "waga": 2,
+  "karta": "k-d-zylaki",
+  "gdzie": "ramka kliniczna: żylaki odbytu"
+ },
+ {
+  "id": "J15-D067",
+  "str": "345",
+  "fakt": "Kanał odbytu to dystalny koniec przewodu pokarmowego, długości 3–4 cm.",
+  "waga": 1,
+  "karta": "k-d-kanal",
+  "gdzie": "tekst: kanał odbytu"
+ },
+ {
+  "id": "J15-D068",
+  "str": "345",
+  "fakt": "W połączeniu odbytniczo-odbytowym nabłonek jednowarstwowy walcowaty odbytnicy zastępuje nabłonek wielowarstwowy płaski.",
+  "waga": 1,
+  "karta": "k-d-kanal",
+  "gdzie": "tekst: kanał odbytu"
+ },
+ {
+  "id": "J15-D069",
+  "str": "345",
+  "fakt": "Błona śluzowa i podśluzowa kanału odbytu tworzą kilka podłużnych fałdów – słupy odbytu.",
+  "waga": 1,
+  "karta": "k-d-slupy",
+  "gdzie": "tekst: kanał odbytu"
+ },
+ {
+  "id": "J15-D070",
+  "str": "345",
+  "fakt": "Blaszka właściwa i błona podśluzowa słupów zawierają zatoki splotu żylnego odbytu.",
+  "waga": 1,
+  "karta": "k-d-slupy",
+  "gdzie": "tekst: kanał odbytu"
+ },
+ {
+  "id": "J15-D071",
+  "str": "345",
+  "fakt": "Blisko odbytu warstwa okrężna mięśni odbytnicy tworzy zwieracz wewnętrzny odbytu.",
+  "waga": 1,
+  "karta": "k-d-zwieracz-wew",
+  "gdzie": "tekst: kanał odbytu"
+ },
+ {
+  "id": "J15-D072",
+  "str": "345",
+  "fakt": "Defekacja jest wynikiem działania zależnych od woli mięśni szkieletowych zwieracza zewnętrznego.",
+  "waga": 1,
+  "karta": "k-d-zwieracz-zew",
+  "gdzie": "tekst: kanał odbytu"
+ },
+ {
+  "id": "J15-D073",
+  "str": "345",
+  "fakt": "Tabela 15-2 podsumowuje histologiczne cechy części przewodu pokarmowego.",
+  "waga": 3,
+  "karta": "k-d-tab-caly",
+  "gdzie": "tekst: kanał odbytu"
+ },
+ {
+  "id": "J15-D074",
+  "str": "345",
+  "fakt": "Błona jelita grubego może uwypuklić się między taśmami okrężnicy w uchyłki – to uchyłkowatość.",
+  "waga": 2,
+  "karta": "k-d-uchylki",
+  "gdzie": "ramka kliniczna: uchyłkowatość jelita grubego"
+ },
+ {
+  "id": "J15-D075",
+  "str": "345",
+  "fakt": "Może wynikać z wad budowy ściany, wysokiego ciśnienia w świetle lub przewlekłych zaparć.",
+  "waga": 2,
+  "karta": "k-d-uchylki",
+  "gdzie": "ramka kliniczna: uchyłkowatość jelita grubego"
+ },
+ {
+  "id": "J15-D076",
+  "str": "345",
+  "fakt": "Kał unieruchomiony w uchyłku może wywołać miejscowy stan zapalny – zapalenie uchyłków.",
+  "waga": 2,
+  "karta": "k-d-uchylki",
+  "gdzie": "ramka kliniczna: uchyłkowatość jelita grubego"
+ },
+ {
+  "id": "J15-D077",
+  "str": "346",
+  "fakt": "Widać warstwę mięśniówki zewnętrznej z taśmami (przeciętymi poprzecznie), błonę podśluzową i śluzową z gruczołami.",
+  "waga": 2,
+  "karta": "k-d-warstwy",
+  "gdzie": "ryc. 15-33a: przekrój poprzeczny okrężnicy"
+ },
+ {
+  "id": "J15-D078",
+  "str": "346",
+  "fakt": "Na przekroju większość gruczołów jest przecięta poprzecznie, niektóre podłużnie.",
+  "waga": 2,
+  "karta": "k-d-gruczoly",
+  "gdzie": "ryc. 15-33a: przekrój poprzeczny okrężnicy"
+ },
+ {
+  "id": "J15-D079",
+  "str": "346",
+  "fakt": "Gruczoły to nabłonek jednowarstwowy walcowaty wokół światła, otoczony blaszką właściwą z wieloma wolnymi limfocytami.",
+  "waga": 1,
+  "karta": "k-d-gruczoly",
+  "gdzie": "ryc. 15-33b: gruczoły w przekroju poprzecznym"
+ },
+ {
+  "id": "J15-D080",
+  "str": "346",
+  "fakt": "Limfocyty widać też w obrębie nabłonka.",
+  "waga": 2,
+  "karta": "k-d-malt",
+  "gdzie": "ryc. 15-33b: gruczoły w przekroju poprzecznym"
+ },
+ {
+  "id": "J15-D081",
+  "str": "346",
+  "fakt": "Barwienie na glikoproteiny uwidacznia śluz w świetle gruczołu.",
+  "waga": 2,
+  "karta": "k-d-kubkowe",
+  "gdzie": "ryc. 15-33c: barwienie na glikoproteiny (PAS)"
+ },
+ {
+  "id": "J15-D082",
+  "str": "346",
+  "fakt": "W nabłonku są dwa główne rodzaje komórek: kubkowe i walcowate wyspecjalizowane w absorpcji wody.",
+  "waga": 1,
+  "karta": "k-d-gruczoly",
+  "gdzie": "ryc. 15-33c: barwienie na glikoproteiny (PAS)"
+ },
+ {
+  "id": "J15-D083",
+  "str": "346",
+  "fakt": "Kolonocyty mają na szczytach krótkie mikrokosmki.",
+  "waga": 1,
+  "karta": "k-d-kolonocyt",
+  "gdzie": "ryc. 15-33d: TEM kolonocytów"
+ },
+ {
+  "id": "J15-D084",
+  "str": "346",
+  "fakt": "Poszerzone przestrzenie międzykomórkowe z palczastymi wypustkami błon to oznaka aktywnego transportu wody.",
+  "waga": 1,
+  "karta": "k-d-kolonocyt",
+  "gdzie": "ryc. 15-33d: TEM kolonocytów"
+ },
+ {
+  "id": "J15-D085",
+  "str": "346",
+  "fakt": "Wchłanianie wody jest bierne i następuje wtórnie do aktywnego transportu sodu przez powierzchnię boczno-podstawną.",
+  "waga": 1,
+  "karta": "k-d-kolonocyt",
+  "gdzie": "ryc. 15-33d: TEM kolonocytów"
+ },
+ {
+  "id": "J15-D086",
+  "str": "346",
+  "fakt": "Preparaty ryc. 15-33: 14× HE, 200× HE, 400× PAS, TEM 2500×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-33d: TEM kolonocytów",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację) – bez wartości w grze"
+ },
+ {
+  "id": "J15-D087",
+  "str": "346",
+  "fakt": "Nabłonek jednowarstwowy walcowaty z cewkowymi gruczołami odbytnicy zmienia się nagle w wielowarstwowy płaski w kanale odbytu.",
+  "waga": 1,
+  "karta": "k-d-kanal",
+  "gdzie": "ryc. 15-34: połączenie odbytniczo-odbytowe"
+ },
+ {
+  "id": "J15-D088",
+  "str": "346",
+  "fakt": "Tkanka łączna blaszki właściwej ma dużo wolnych limfocytów.",
+  "waga": 2,
+  "karta": "k-d-kanal",
+  "gdzie": "ryc. 15-34: połączenie odbytniczo-odbytowe"
+ },
+ {
+  "id": "J15-D089",
+  "str": "346",
+  "fakt": "Preparat ryc. 15-34: 40×, HE, przekrój podłużny.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-34: połączenie odbytniczo-odbytowe",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację) – bez wartości w grze"
+ },
+ {
+  "id": "J15-D090",
+  "str": "347",
+  "fakt": "Przełyk: nabłonek wielowarstwowy płaski nierogowaciejący; gruczoły wpustowe na dolnym końcu.",
+  "waga": 2,
+  "karta": "k-d-tab-przelyk",
+  "gdzie": "tabela 15-2: przełyk"
+ },
+ {
+  "id": "J15-D091",
+  "str": "347",
+  "fakt": "Przełyk: w błonie podśluzowej małe gruczoły przełykowe, głównie śluzowe.",
+  "waga": 2,
+  "karta": "k-d-tab-przelyk",
+  "gdzie": "tabela 15-2: przełyk"
+ },
+ {
+  "id": "J15-D092",
+  "str": "347",
+  "fakt": "Przełyk: w górnej części dwie warstwy mięśni poprzecznie prążkowanych, w dolnej gładkich, w środkowej przemieszane.",
+  "waga": 2,
+  "karta": "k-d-tab-przelyk",
+  "gdzie": "tabela 15-2: przełyk"
+ },
+ {
+  "id": "J15-D093",
+  "str": "347",
+  "fakt": "Przełyk: z zewnątrz przydanka, z wyjątkiem dolnego końca pokrytego błoną surowiczą.",
+  "waga": 2,
+  "karta": "k-d-tab-przelyk",
+  "gdzie": "tabela 15-2: przełyk"
+ },
+ {
+  "id": "J15-D094",
+  "str": "347",
+  "fakt": "Żołądek: powierzchniowe komórki śluzowe i dołki prowadzące do gruczołów z komórkami okładzinowymi i głównymi (dno, trzon) albo śluzowych wpustowych i odźwiernikowych.",
+  "waga": 2,
+  "karta": "k-d-tab-zoladek",
+  "gdzie": "tabela 15-2: żołądek (wpust, dno, trzon, odźwiernik)"
+ },
+ {
+  "id": "J15-D095",
+  "str": "347",
+  "fakt": "Żołądek: błona podśluzowa bez cech różnicujących.",
+  "waga": 2,
+  "karta": "k-d-tab-zoladek",
+  "gdzie": "tabela 15-2: żołądek (wpust, dno, trzon, odźwiernik)"
+ },
+ {
+  "id": "J15-D096",
+  "str": "347",
+  "fakt": "Żołądek: trzy niezbyt wyraźne warstwy mięśni gładkich – wewnętrzna skośna, środkowa okrężna, zewnętrzna podłużna.",
+  "waga": 2,
+  "karta": "k-d-tab-zoladek",
+  "gdzie": "tabela 15-2: żołądek (wpust, dno, trzon, odźwiernik)"
+ },
+ {
+  "id": "J15-D097",
+  "str": "347",
+  "fakt": "Żołądek: z zewnątrz błona surowicza.",
+  "waga": 2,
+  "karta": "k-d-tab-zoladek",
+  "gdzie": "tabela 15-2: żołądek (wpust, dno, trzon, odźwiernik)"
+ },
+ {
+  "id": "J15-D098",
+  "str": "347",
+  "fakt": "Jelito cienkie: fałdy okrężne, kosmki z enterocytami i komórkami kubkowymi, krypty z komórkami Panetha i macierzystymi; kępki Peyera w krętym.",
+  "waga": 2,
+  "karta": "k-d-tab-cienkie",
+  "gdzie": "tabela 15-2: jelito cienkie"
+ },
+ {
+  "id": "J15-D099",
+  "str": "347",
+  "fakt": "Jelito cienkie: w podśluzowej gruczoły dwunastnicze (Brunnera), całkowicie śluzowe; w krętym możliwe kępki Peyera.",
+  "waga": 2,
+  "karta": "k-d-tab-cienkie",
+  "gdzie": "tabela 15-2: jelito cienkie"
+ },
+ {
+  "id": "J15-D100",
+  "str": "347",
+  "fakt": "Jelito cienkie: błona mięśniowa bez cech różnicujących.",
+  "waga": 2,
+  "karta": "k-d-tab-cienkie",
+  "gdzie": "tabela 15-2: jelito cienkie"
+ },
+ {
+  "id": "J15-D101",
+  "str": "347",
+  "fakt": "Jelito cienkie: głównie błona surowicza.",
+  "waga": 2,
+  "karta": "k-d-tab-cienkie",
+  "gdzie": "tabela 15-2: jelito cienkie"
+ },
+ {
+  "id": "J15-D102",
+  "str": "347",
+  "fakt": "Jelito grube (kątnica, okrężnica, odbytnica): gruczoły jelitowe z komórkami kubkowymi i absorpcyjnymi.",
+  "waga": 2,
+  "karta": "k-d-tab-grube",
+  "gdzie": "tabela 15-2: jelito grube"
+ },
+ {
+  "id": "J15-D103",
+  "str": "347",
+  "fakt": "Jelito grube: błona podśluzowa bez cech różnicujących.",
+  "waga": 2,
+  "karta": "k-d-tab-grube",
+  "gdzie": "tabela 15-2: jelito grube"
+ },
+ {
+  "id": "J15-D104",
+  "str": "347",
+  "fakt": "Jelito grube: zewnętrzna warstwa mięśniowa w trzech odrębnych taśmach okrężnicy.",
+  "waga": 2,
+  "karta": "k-d-tab-grube",
+  "gdzie": "tabela 15-2: jelito grube"
+ },
+ {
+  "id": "J15-D105",
+  "str": "347",
+  "fakt": "Jelito grube: głównie błona surowicza, na wysokości odbytnicy przydanka.",
+  "waga": 1,
+  "karta": "k-d-tab-grube",
+  "gdzie": "tabela 15-2: jelito grube"
+ },
+ {
+  "id": "J15-D106",
+  "str": "347",
+  "fakt": "Kanał odbytu: nabłonek wielowarstwowy płaski; podłużne słupy odbytu.",
+  "waga": 2,
+  "karta": "k-d-tab-caly",
+  "gdzie": "tabela 15-2: kanał odbytu"
+ },
+ {
+  "id": "J15-D107",
+  "str": "347",
+  "fakt": "Kanał odbytu: w błonie podśluzowej zatoki żylne.",
+  "waga": 2,
+  "karta": "k-d-tab-caly",
+  "gdzie": "tabela 15-2: kanał odbytu"
+ },
+ {
+  "id": "J15-D108",
+  "str": "347",
+  "fakt": "Kanał odbytu: pogrubiała okrężna warstwa wewnętrzna tworzy zwieracz wewnętrzny.",
+  "waga": 2,
+  "karta": "k-d-tab-caly",
+  "gdzie": "tabela 15-2: kanał odbytu"
+ },
+ {
+  "id": "J15-D109",
+  "str": "347",
+  "fakt": "Kanał odbytu: z zewnątrz przydanka.",
+  "waga": 2,
+  "karta": "k-d-tab-caly",
+  "gdzie": "tabela 15-2: kanał odbytu"
+ },
+ {
+  "id": "J15-D110",
+  "str": "347",
+  "fakt": "Błona podśluzowa zawiera sploty nerwowe podśluzowe, a błona mięśniowa splot między warstwą okrężną i podłużną.",
+  "waga": 3,
+  "karta": "k-d-sploty",
+  "gdzie": "tabela 15-2: nagłówki kolumn"
+ },
+ {
+  "id": "J15-D111",
+  "str": "348",
+  "fakt": "Jama ustna jest wyścielona głównie śluzówką z nabłonkiem wielowarstwowym płaskim nierogowaciejącym.",
+  "waga": 2,
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D112",
+  "str": "348",
+  "fakt": "Na podniebieniu twardym i dziąsłach nabłonek wielowarstwowy płaski rogowaciejący.",
+  "waga": 2,
+  "karta": "k-usta-sluzowka-zujaca",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D113",
+  "str": "348",
+  "fakt": "Nitkowate brodawki pokrywa nabłonek rogowaciejący, a liściaste, grzybowate i okolone – nierogowaciejący.",
+  "waga": 2,
+  "karta": "k-d-jezyk-rogi",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D114",
+  "str": "348",
+  "fakt": "Brodawki poza nitkowatymi mają na powierzchniach bocznych kubki smakowe.",
+  "waga": 2,
+  "karta": "k-jezyk-kubek",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D115",
+  "str": "348",
+  "fakt": "Kubek ma komórki czuciowe z synapsami do włókien nerwowych, komórki podporowe i otwór smakowy na wierzchołku.",
+  "waga": 2,
+  "karta": "k-jezyk-komorki",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D116",
+  "str": "348",
+  "fakt": "Szkliwo pokrywa (według podsumowania) koronę i szyjkę zęba.",
+  "waga": 2,
+  "karta": "k-zab-budowa",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D117",
+  "str": "348",
+  "fakt": "Komora zęba z unaczynioną i unerwioną miazgą jest otoczona zębiną korony i korzenia.",
+  "waga": 2,
+  "karta": "k-zab-miazga",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D118",
+  "str": "348",
+  "fakt": "Szkliwo mineralizuje w równoległe pryzmaty pod kontrolą amelogeniny; wydzielają je ameloblasty narządu szkliwotwórczego.",
+  "waga": 2,
+  "karta": "k-zab-ameloblasty",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D119",
+  "str": "348",
+  "fakt": "Przedzębinę wydzielają odontoblasty na obwodzie miazgi; trwają w dojrzałym zębie, a ich wypustki leżą w kanalikach zębiny.",
+  "waga": 2,
+  "karta": "k-zab-odontoblasty",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D120",
+  "str": "348",
+  "fakt": "Ozębna: cement wokół zębiny korzenia oraz więzadło ozębinowe łączące cement z kością zębodołu.",
+  "waga": 2,
+  "karta": "k-zab-ozebna",
+  "gdzie": "podsumowanie: jama ustna"
+ },
+ {
+  "id": "J15-D121",
+  "str": "348",
+  "fakt": "Od przełyku do odbytnicy cztery warstwy: śluzowa, podśluzowa, mięśniowa i przydanka lub błona surowicza z mezotelium.",
+  "waga": 1,
+  "karta": "k-ogol-warstwy",
+  "gdzie": "podsumowanie: warstwy przewodu"
+ },
+ {
+  "id": "J15-D122",
+  "str": "348",
+  "fakt": "Błona śluzowa zmienia się wzdłuż przewodu, ale zawsze ma nabłonek, blaszkę właściwą i blaszkę mięśniową.",
+  "waga": 1,
+  "karta": "k-ogol-sluzowka",
+  "gdzie": "podsumowanie: warstwy przewodu"
+ },
+ {
+  "id": "J15-D123",
+  "str": "348",
+  "fakt": "Przełyk ma nabłonek wielowarstwowy płaski nierogowaciejący.",
+  "waga": 2,
+  "karta": "k-przelyk-nablonek",
+  "gdzie": "podsumowanie: przełyk"
+ },
+ {
+  "id": "J15-D124",
+  "str": "348",
+  "fakt": "Mięśnie przełyku: prążkowane w górnej części, gładkie w dolnej, oba rodzaje w środkowej.",
+  "waga": 2,
+  "karta": "k-przelyk-miesnie-srodek",
+  "gdzie": "podsumowanie: przełyk"
+ },
+ {
+  "id": "J15-D125",
+  "str": "348",
+  "fakt": "Większość warstwy zewnętrznej przełyku to przydanka łącząca go z innymi strukturami śródpiersia.",
+  "waga": 2,
+  "karta": "k-d-tab-przelyk",
+  "gdzie": "podsumowanie: przełyk"
+ },
+ {
+  "id": "J15-D126",
+  "str": "348",
+  "fakt": "W połączeniu przełykowo-żołądkowym nabłonek zmienia się nagle w walcowaty, który wpukla się w rozgałęzione gruczoły cewkowe.",
+  "waga": 1,
+  "karta": "k-wpust-granica",
+  "gdzie": "podsumowanie: przełyk"
+ },
+ {
+  "id": "J15-D127",
+  "str": "348",
+  "fakt": "Żołądek ma cztery części; wpust i odźwiernik są histologicznie podobne, tak samo dno i trzon.",
+  "waga": 2,
+  "karta": "k-zoladek-czesci",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D128",
+  "str": "348",
+  "fakt": "W dnie i trzonie są liczne dołki wyścielone powierzchniowymi komórkami śluzowymi.",
+  "waga": 2,
+  "karta": "k-zoladek-dolki",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D129",
+  "str": "348",
+  "fakt": "Dołki prowadzą do rozgałęzionych gruczołów żołądkowych.",
+  "waga": 2,
+  "karta": "k-gruczoly-dna",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D130",
+  "str": "348",
+  "fakt": "Powierzchniowe komórki śluzowe dają gruby, lepki śluz z wodorowęglanami, chroniący je i blaszkę właściwą.",
+  "waga": 1,
+  "karta": "k-zoladek-nablonek",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D131",
+  "str": "348",
+  "fakt": "Gruczoły żołądkowe mają cztery rodzaje komórek i komórki macierzyste w wąskiej szyjce.",
+  "waga": 2,
+  "karta": "k-zoladek-ciesn",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D132",
+  "str": "348",
+  "fakt": "Komórki śluzowe szyjki to niedojrzałe prekursory powierzchniowych; po drodze do dołków dają śluz mniej alkaliczny.",
+  "waga": 2,
+  "karta": "k-komorki-szyjki",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D133",
+  "str": "348",
+  "fakt": "Komórki okładzinowe: duże, z wieloma mitochondriami i kanalikami; wytwarzają HCl do soku żołądkowego.",
+  "waga": 1,
+  "karta": "k-okladzinowa",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D134",
+  "str": "348",
+  "fakt": "Komórki okładzinowe wydzielają czynnik wewnętrzny niezbędny do wchłaniania witaminy B12.",
+  "waga": 1,
+  "karta": "k-czynnik-wewnetrzny",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D135",
+  "str": "348",
+  "fakt": "Komórki główne skupione w dolnej połowie gruczołów wydzielają pepsynogen, przekształcany w pepsynę przy niskim pH.",
+  "waga": 1,
+  "karta": "k-pepsyna",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D136",
+  "str": "348",
+  "fakt": "Komórki enteroendokrynowe należą do układu DNES i uwalniają hormony peptydowe regulujące trawienie.",
+  "waga": 2,
+  "karta": "k-dokrewne-nazwy",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D137",
+  "str": "348",
+  "fakt": "Gruczoły odźwiernikowe i wpustowe to prawie same walcowate komórki śluzowe, bez okładzinowych i głównych.",
+  "waga": 2,
+  "karta": "k-gruczoly-odzwiernikowe",
+  "gdzie": "podsumowanie: żołądek"
+ },
+ {
+  "id": "J15-D138",
+  "str": "348",
+  "fakt": "Jelito cienkie: dwunastnica z gruczołami śluzowymi w podśluzowej (dwunastniczymi), czcze i kręte.",
+  "waga": 2,
+  "karta": "k-jc-brunner",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D139",
+  "str": "348",
+  "fakt": "Jelito kręte ma duże kępki Peyera w błonie śluzowej i podśluzowej.",
+  "waga": 2,
+  "karta": "k-jc-malt",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D140",
+  "str": "348",
+  "fakt": "We wszystkich częściach miliony kosmków: nabłonek walcowaty okrywa rdzeń z blaszki właściwej.",
+  "waga": 2,
+  "karta": "k-jc-kosmki",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D141",
+  "str": "348",
+  "fakt": "Między kosmkami są proste cewkowe gruczoły jelitowe (krypty).",
+  "waga": 2,
+  "karta": "k-jc-krypty",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D142",
+  "str": "348",
+  "fakt": "Z komórek macierzystych krypt powstają kubkowe i enterocyty, a także komórki Panetha.",
+  "waga": 2,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D143",
+  "str": "348",
+  "fakt": "Komórki Panetha produkują defensyny i leżą na dnie gruczołów.",
+  "waga": 2,
+  "karta": "k-jc-paneth",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D144",
+  "str": "348",
+  "fakt": "Cukry proste i aminokwasy powstają dzięki enzymom glikokaliksu i po przejściu przez enterocyt trafiają do naczyń włosowatych.",
+  "waga": 2,
+  "karta": "k-jc-cukry-bialka",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D145",
+  "str": "348",
+  "fakt": "Lipidy w enterocytach stają się triglicerydami z apoproteinami i jako chylomikrony wchodzą do naczynia mleczowego (lacteal).",
+  "waga": 2,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D146",
+  "str": "348",
+  "fakt": "Mięśnie gładkie blaszki właściwej i śluzówki, sterowane splotem Meissnera, poruszają kosmki i pomagają przepływać chłonce.",
+  "waga": 1,
+  "karta": "k-d-sploty",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D147",
+  "str": "348",
+  "fakt": "Warstwy błony mięśniowej, sterowane splotem Auerbacha, dają silne ruchy perystaltyczne.",
+  "waga": 1,
+  "karta": "k-d-sploty",
+  "gdzie": "podsumowanie: jelito cienkie"
+ },
+ {
+  "id": "J15-D148",
+  "str": "349",
+  "fakt": "Jelito grube: krótka kątnica z wyrostkiem, czteroczęściowa okrężnica i odbytnica.",
+  "waga": 2,
+  "karta": "k-d-grube",
+  "gdzie": "podsumowanie: jelito grube"
+ },
+ {
+  "id": "J15-D149",
+  "str": "349",
+  "fakt": "Miliony krótkich, prostych gruczołów cewkowych z komórkami kubkowymi i absorpcyjnymi (woda i elektrolity).",
+  "waga": 1,
+  "karta": "k-d-gruczoly",
+  "gdzie": "podsumowanie: jelito grube"
+ },
+ {
+  "id": "J15-D150",
+  "str": "349",
+  "fakt": "Taśmy okrężnicy wytwarzają falę perystaltyczną przesuwającą kał do odbytnicy.",
+  "waga": 1,
+  "karta": "k-d-tasmy",
+  "gdzie": "podsumowanie: jelito grube"
+ },
+ {
+  "id": "J15-D151",
+  "str": "349",
+  "fakt": "Nabłonek walcowaty odbytnicy przechodzi nagle w wielowarstwowy płaski skóry odbytu.",
+  "waga": 2,
+  "karta": "k-d-kanal",
+  "gdzie": "podsumowanie: kanał odbytu"
+ },
+ {
+  "id": "J15-D152",
+  "str": "349",
+  "fakt": "Warstwa okrężna tworzy zwieracz wewnętrzny, a dalej defekacją kieruje prążkowany zwieracz zewnętrzny.",
+  "waga": 2,
+  "karta": "k-d-zwieracz-wew",
+  "gdzie": "podsumowanie: kanał odbytu"
+ },
+ {
+  "id": "J15-D153",
+  "str": "349",
+  "fakt": "Pyt. 1: najwięcej kubków smakowych mają brodawki okolone.",
+  "waga": 2,
+  "karta": "k-jezyk-kubek",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D154",
+  "str": "349",
+  "fakt": "Pyt. 2: antybiotyki spowalniające wymianę komórek jelita cienkiego mogą dać ubytek nabłonka jednowarstwowego walcowatego.",
+  "waga": 2,
+  "karta": "k-d-antybiotyk",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D155",
+  "str": "349",
+  "fakt": "Pyt. 3: taśmy okrężnicy leżą w błonie mięśniowej.",
+  "waga": 2,
+  "karta": "k-d-tasmy",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D156",
+  "str": "349",
+  "fakt": "Pyt. 4: mniej komórek Panetha to najpewniej więcej bakterii jelitowych.",
+  "waga": 2,
+  "karta": "k-d-panetha",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D157",
+  "str": "349",
+  "fakt": "Pyt. 5: preparat, w którym zachowały się tylko włókna poprzecznie prążkowane, pochodzi z przełyku.",
+  "waga": 2,
+  "karta": "k-d-tab-przelyk",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D158",
+  "str": "349",
+  "fakt": "Pyt. 6: zaburzenie wchłaniania wody z kału w okrężnicy może dać biegunkę.",
+  "waga": 2,
+  "karta": "k-d-woda",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D159",
+  "str": "349",
+  "fakt": "Pyt. 7: enterocyty syntetyzują triglicerydy z wchłoniętych lipidów.",
+  "waga": 2,
+  "karta": "k-jc-tluszcze-ser",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D160",
+  "str": "349",
+  "fakt": "Pyt. 8: przypadek 52-latka – rakowiak wykryty po wycięciu wyrostka.",
+  "waga": 2,
+  "karta": "k-d-wyrostek-rakowiak",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D161",
+  "str": "349",
+  "fakt": "Pyt. 8: komórki enteroendokrynowe różnią się od kubkowych kierunkiem uwalniania wydzieliny.",
+  "waga": 2,
+  "karta": "k-d-wyrostek-rakowiak",
+  "gdzie": "pytania i przypadki: 1–8"
+ },
+ {
+  "id": "J15-D162",
+  "str": "349",
+  "fakt": "14-miesięczna dziewczynka: zęby mleczne opalizujące, nadłamane, pobrużdżone.",
+  "waga": 2,
+  "karta": "k-d-zeby",
+  "gdzie": "pytanie 9: przypadek dziewczynki"
+ },
+ {
+  "id": "J15-D163",
+  "str": "349",
+  "fakt": "RTG: korony kuliste, korzenie cienkie, komora zęba poszerzona; biopsja: nieregularne, rzadko rozmieszczone kanaliki.",
+  "waga": 2,
+  "karta": "k-d-zeby",
+  "gdzie": "pytanie 9: przypadek dziewczynki"
+ },
+ {
+  "id": "J15-D164",
+  "str": "349",
+  "fakt": "Wadliwa warstwa (zębina) to zmineralizowany kolagen wydzielany przez komórki z grzebieni nerwowych.",
+  "waga": 2,
+  "karta": "k-d-zeby",
+  "gdzie": "pytanie 9: przypadek dziewczynki"
+ },
+ {
+  "id": "J15-D165",
+  "str": "350",
+  "fakt": "39-latka: duszność, męczliwość, bladość, tachykardia, brak węchu i biegunka.",
+  "waga": 2,
+  "karta": "k-d-b12",
+  "gdzie": "pytanie 10: przypadek kobiety"
+ },
+ {
+  "id": "J15-D166",
+  "str": "350",
+  "fakt": "Ht 32% (36,1–44,3), MCV 102 fl (78–98), retikulocyty 0,3% (0,5–2,0), B12 95 pg/ml (200–900), nieprawidłowy test Schillinga.",
+  "waga": 2,
+  "karta": "k-d-b12",
+  "gdzie": "pytanie 10: przypadek kobiety"
+ },
+ {
+  "id": "J15-D167",
+  "str": "350",
+  "fakt": "Autoprzeciwciała przeciw komórkom trzonu żołądka (okładzinowym) dają niedobór B12.",
+  "waga": 2,
+  "karta": "k-d-b12",
+  "gdzie": "pytanie 10: przypadek kobiety"
+ },
+ {
+  "id": "J15-D168",
+  "str": "350",
+  "fakt": "Klucz odpowiedzi: 1e, 2c, 3d, 4e, 5b, 6c, 7d, 8a, 9d, 10b.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "pytanie 10: przypadek kobiety",
+  "dlaczego": "treść odpowiedzi jest rozpisana w kartach przypadków i pytań"
+ }
+]

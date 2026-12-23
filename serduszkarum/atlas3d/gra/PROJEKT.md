@@ -1,0 +1,62 @@
+# GRA „Spacer po przewodzie pokarmowym” – projekt i wzór (WZOR, 23.12)
+Działający odcinek wzorcowy: dno i trzon żołądka → część odźwiernikowa → odźwiernik → dwunastnica do zgięcia dolnego, z zejściem przez dołeczek do gruczołu i dalej do tkanki podśluzowej. Strona próbna: `gra/podglad/gra.html` (najpierw `node gra/narzedzia/buduj_gre.mjs`). Oglądanie scen: `bash gra/narzedzia/p.sh tel|tab|pc nazwa "js@@js"` (przykłady w `gra/narzedzia/sceny/*.txt`; `krok(n)` = n klatek), próba z prawdziwym dotykiem i klawiszami oraz pomiarem: `node gra/narzedzia/zywa.js tel|tab|pc`.
+
+## 1. Pomysł techniczny (dlaczego można zmniejszyć się 500 razy bez cięcia)
+- **Rysujemy zawsze w jednostkach maskotki**: stoi w punkcie (0,0,0) i ma wysokość 1, a cały świat jest dzielony przez jej skalę `k` [mm]. Pozycje liczy JavaScript w liczbach podwójnej dokładności, karta graficzna dostaje już małe liczby. Dlatego przejście z 4 mm do 8 µm jest zwykłym ruchem.
+- **`silnik/rura.js`**: świat to rury zamknięte dookoła. Punkt = (s wzdłuż osi, kąt `th`: 0 = podłoga, + w prawo, wysokość). Rama (T przód, B prawo, U góra) jest przenoszona równolegle, więc „dół” zawsze jest dolną ścianą. `R(s,th)` = promień − `relief` z falami; ta sama funkcja daje siatkę, kolizje i kamerę. `fale[4]` = zwężenia ruchome (perystaltyka, zwieracze), liczone też w cieniowaniu.
+- **`swiat/glowna.js`** składa odcinki `trasa.json` w JEDNĄ rurę; krainy mieszają się na 5 mm, więc nie ma granic.
+- **Mikroświaty** (gruczoł, krypta, warstwy ściany) to osobne rury w skali 1 jednostka = maskotka (≈ 8 µm), zakotwiczone w trójkącie ściany; łata śluzówki z dołeczkami łączy obie skale.
+
+## 2. Ruch, kamera, sterowanie
+| Co | Wartość |
+|---|---|
+| chód / bieg / pływanie | 3,1 / 5,6 / 2,7 wysokości na sekundę |
+| skok | 1,7 wysokości; powtórzony w 0,45 s to niższy „hops”; bufor 0,16 s i 0,12 s po zejściu z krawędzi |
+| stromo | do 69° wchodzi, stromiej ześlizguje się |
+| kamera | 3,4 za maskotką (1,7–5,5 kółkiem), sama wraca za plecy po 1,1 s; ślizga się po ścianie (`dosun`), unosi się nad fałdem, który zasłania; przy zwieraczu podjeżdża |
+| komputer | WASD/strzałki, mysz, spacja, Shift, C, E = wejście, F = „więcej” |
+| dotyk | lewa połowa = gałka tam, gdzie kciuk; prawa = kamera; duży „Skok”, „Nurkuj” tylko w płynie, przycisk wejścia tylko w zasięgu |
+
+**Skala:** `miara(u)` = ile wysokości maskotki ma promień światła. Brief mówi ok. 5; w wielkiej jamie żołądka dałem 8,6–7,4 (hala robi wrażenie, a spacer trwa dłużej), w kanale odźwiernika 4,4, w dwunastnicy 5,2–6,2, w gruczole 2,6–4.
+
+## 3. Wygląd
+- Jedno światło kierunkowe, latarenka nad maskotką, otoczenie góra/dół, prześwit (czerwień w cieniu), mokry połysk, mgła z poświatą w głębi. Barwy krainy w `nastroj`; przejście samo się miesza.
+- Mapy powierzchni (`kafle.js`) liczą się raz przy starcie, zero plików. Nowa kraina wybiera kafel i barwy, nie pisze własnego światła.
+- Prawdziwe proporcje: pola żołądkowe 2–5 mm, dołeczki co ok. 0,16 mm, kosmki 0,5–1,4 mm (do pasa maskotki, rozchylają się przed nią), fałdy okrężne co 6–10 mm, gruczoł z komórek 10–20 µm. Uproszczone świadomie: gruczoł krótszy (ok. 0,5 zamiast ok. 1 mm) i z szerszym światłem, kosmki rzadsze niż w naturze, na dole fałdy okrężne niższe, żeby dało się iść.
+- Barwy komórek jak w H+E: okładzinowe różowe z jądrem w środku, główne fioletowe z ziarnami, śluzowe jasne, macierzyste niebieskawe, dokrewne złote.
+- **Zakaz:** cięcia ścian, okna, pustka za ścianą. Każda rura ma zamknięte końce; tło za mgłą ma jej barwę.
+
+## 4. Karty
+Znak źródła zawsze w lewym górnym rogu: **Junqueira** = fioletowa zakładka z komórką, jasna zaokrąglona karta, przycisk „Więcej”; **Bochenek** = ciemnozielona tabliczka z pinezką, bez „więcej”. W świecie: fioletowa / zielona kropla. Karta wyskakuje w promieniu 3,6 wysokości, na telefonie po 8 s zwija się do paska. „Więcej” zatrzymuje grę. Treść bierze się z `tresc/karty15_*.json`, miejsca z `tresc/rozmieszczenie.json`: `{karta, kraina, u (0–1 wzdłuż krainy), th}` albo `{karta, swiat:'gruczol|sciana', s, th}`.
+
+## 5. Przeszkody z czynności narządu (wzór: `ruch` w odzwiernik.js, `rytm()` w gra.js)
+Co 11 s fala idzie przez część odźwiernikową, tuż przed nią zwieracz otwiera się na ok. 3 s. Zamknięty: miękkie odbicie. Kto jest w środku przy zamykaniu, zostaje wypchnięty dalej – nikt nie utyka, nie ma kar. Brodawka co 6,5 s wypuszcza porcję żółci (wejście do przewodu: wersja 2).
+
+## 6. Budżet i pomiary (23.12)
+Granice: telefon ≤ 200 tys. trójkątów i ≤ 60 rysowań, komputer ≤ 340 tys. i ≤ 85; praca procesora ≤ 2 ms na klatkę. Rozdzielczość sama schodzi i wraca zależnie od płynności.
+
+| Zmierzone | żołądek | odźwiernik | dwunastnica | gruczoł | podśluzowa |
+|---|---|---|---|---|---|
+| telefon: trójkąty / rysowania | 40–47 tys. / 19 | 75–80 tys. / 45 | 177–185 tys. / 57 | 29 tys. / 16 | 47 tys. / 15 |
+| tablet | 74–84 tys. / 21 | 101 tys. / 45 | 199 tys. / 56 | – | – |
+| komputer | 115–180 tys. / 32 | 168–182 tys. / 64 | 250–337 tys. / 81 | 100–165 tys. / 22 | 130–170 tys. / 19 |
+
+Procesor 0,3–1 ms na klatkę (przy obciążonym komputerze do 2,2). Klatki są tu mierzone na grafice PROGRAMOWEJ (390×780): gra 5,6–7,8 na sekundę, opublikowany atlas przy obracaniu 6,0 – czyli podobny ciężar. **Na prawdziwym telefonie jeszcze nie sprawdzone.** Start: 0,7 s liczenia + przygotowanie materiałów. Paczka 334 KB po spakowaniu (z three.js, maskotką i kartami; bez drugiego three.js w atlasie będzie mniejsza).
+
+## 7. Jak dodać krainę (kontrakt)
+Plik `swiat/<kraina>.js`: `{id, n, miara(u), gest, ln, margines, nastroj, relief(s,th,w) mm, przekroj?, barwa(s,th,i,k,m,w), material(o), plyn?, rozsiew?, karty, wejscia, ruch?}`; `w` = {s0, s1, u, r, k, …}. Wzory: gładka z fałdami i płynem = dno-trzon; zwieracz = odzwiernik; kosmki i brodawka = dwunastnica; tunel z komórek = gruczol-zoladkowy; warstwy = sciana-zoladka. Wpis w `trasa.json` i w `KRAINY` (gra.js).
+
+Uwaga na zakręty: promień po wewnętrznej stronie nie może przekroczyć promienia zakrętu osi, inaczej ściana zawija się w siebie; pilnuje tego `R0`, a sprawdza `narzedzia/sceny/zawijanie.txt` (druga lista ma być pusta).
+
+## 8. Podział reszty pracy
+**Sonnet (każde z miarą):**
+1. *Krainy proste* (po jednej): przelyk, wpust, czcze, krete, katnica, wyrostek, okreznica, odbytnica, gardlo. Miara: `zywa.js` bez błędów na trzech ekranach, budżet z pkt 6, bot z `narzedzia/sceny/bot.txt` 24 tys. kroków: 0 NaN, kamera poza ścianą < 0,5% klatek, maskotka przechodzi od końca do końca; 6 zrzutów na ekran.
+2. *Mikroświaty z gotowych klocków:* krypta jelitowa, gruczoł przełykowy, gruczoł jelita grubego, kubek smakowy. Miara: rodzaje komórek, kolejność i udział zgodne z listą Junqueiry (tabelka: komórka – strona – gdzie).
+3. *Rozmieszczenie kart:* wszystkie karty rozdziału, odstęp ≥ 3,5 wysokości, żadna w ścianie. Miara: 100% kart wag 1–2 na trasie, spis braków.
+4. *Dziennik miejsc, ustawienia, preparaty w karcie, wersja angielska.*
+5. *Testy i galerie* na 390×780, 820×1180, 1280×800.
+**Opus:** jama ustna (nie jest zwykłą rurą: język, zęby, podniebienie), skrzyżowanie w gardle, wejście z przełyku z boku żołądka, zastawka krętniczo-kątnicza, składanie całości, osadzenie w atlasie, ocena wrażenia.
+
+## 9. Do rozstrzygnięcia
+- Trasa z przełyku wchodzi do żołądka Z BOKU (wpust), a dno jest ślepą kopułą; potrzebne wejście boczne o tej samej skali (mechanizm przejścia „p” w gra.js już to umie).
+- Odcinki długie (jelito kręte 1,3 m w modelu): przelot z falą albo skrót z mapy.
