@@ -18,3 +18,4 @@
 
 > **[SKŁADANIE] 12:35:** nowe źródła (Netter do sprawdzania `bo:1`, Bochenek o nerwach) i mały plik `pok/tor_<region>.json` – patrz „Dopiski składającego” na końcu BRIEF_POK.md.
 
+- 11:32 (zegar) Struktury z Bochenka spoza atlasów wpięte (paczka 2, W4): 152/152 z miejscem, 75,9 tys. tr. Oglądam nowe w silniku (podglad/watbo).
