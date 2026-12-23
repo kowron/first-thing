@@ -158,3 +158,4 @@ Wszystkie działy mają tryb angielski w każdej zakładce (przełącznik ŁAC/A
 
 - **Atlas 3D: mało napisów** (użytkownik, 23.12): na telefonie najwyżej 6–8 podpisów naraz, tablet 12, komputer 16, drobne litery; na całym człowieku tylko główne naczynia, reszta dopiero po przybliżeniu. Każdą zmianę oglądać na telefonie, tablecie i komputerze.
 - **Atlas 3D: sterowanie** (użytkownik, 23.12): jeden palec obraca w każdą stronę, także od góry (nigdy nie przesuwa); dwa palce przybliżają i przesuwają. Kliknięcie naczynia nigdy nie oddala: kadr zostaje albo idealnie ustawia się na to naczynie.
+- **Atlas 3D układu pokarmowego** (użytkownik, 23.12): taki sam jak w Serduszkarum, jako zakładka w Brzuszku, razem z unaczynieniem narządów z właściwych tomów Bochenka (t. III i V). Do 13:40 pracuje 2–3 agentów, od 13:40 może więcej. Model ciała BodyParts3D wolno używać także w tym atlasie.
