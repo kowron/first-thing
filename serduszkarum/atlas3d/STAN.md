@@ -76,3 +76,5 @@
 - 19:47: SWIAT-SLINIANKI gotowe.
 - 19:50: SWIAT-TRZUSTKA gotowe. Uruchomiona treść W (wyspy, rozdz. 20 Junqueiry, 8–12 kart; wf_gra10.js czesci [W]).
 - 19:52: nowa zasada: kuleczki obowiązkowe do zaliczenia tematu, tylko w spokojnych miejscach po „lvl” (GRA.md). Uruchomione KULECZKI (wf_gra12.js), wejdzie jako aktualizacja po wersji 1.
+- 20:0x: treść W (wyspy) gotowa po kontroli.
+- 20:22: treść rozdz. 16 kompletna (151 kart E–H, W). Uruchomione SOK-I-ODZWIERNIK (wf_gra13.js) – GRA-WYKONCZENIE1 nie odnotował tych uwag. Wersja 1 do publikacji po nim i po ODKRYWANIE.

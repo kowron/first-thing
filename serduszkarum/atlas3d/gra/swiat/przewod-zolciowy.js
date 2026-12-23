@@ -12,6 +12,6 @@ const kraina = {
   id: 'przewod-zolciowy', n: 'Przewód żółciowy wspólny', miara: () => MIARA, gest: .42, ln: 72, margines: .5, szew: 2, nastroj: nastrojZolci,
   relief: (s, th, w) => faldyPodluzne(s, th, w, lerp(.07, .17, gl(.45, 1, w.u))) + wal(s, th, w, w.pech) + wal(s, th, w, w.trz), barwa: (s, th, i, k, m, w) => { sciana(s, th, i, k, m, w); for (const o of [w.pech, w.trz]) if (o) { const d = hypot(s - o.s, kr(th, o.th) * w.r), t = gl(o.r * 2.1, o.r * 1.0, d); mieszaj(k, k, C.dno, t * .55); m[1] *= 1 - .45 * t } },
   material: o => materialZolci(o), plyn: { barwa: '#f0b42e', poziom: (s, w) => -(w.r - .30 * w.k) },
-  karty: w => [{ karta: 'k-16-przewod-zolciowy', u: .80, th: -.75 }, { karta: 'k-16-cholangiocyty', u: .56, th: .8 }, { karta: 'k-16-przewody-warstwy', u: .32, th: -.8 }, { karta: 'k-16-bilirubina-droga', u: .15, th: .8 }], wejscia: [], zapis: [{ u: .90, th: 0, n: 'nad brodawką' }, { u: .12, th: 0, n: 'przy przewodzie pęcherzykowym' }], groza: [], przystanki: [],
+  karty: w => [{ karta: 'b-przewod-zolciowy', u: .92, th: .8 }, { karta: 'k-16-przewod-zolciowy', u: .80, th: -.75 }, { karta: 'k-16-cholangiocyty', u: .56, th: .8 }, { karta: 'k-16-przewody-warstwy', u: .32, th: -.8 }, { karta: 'k-16-bilirubina-droga', u: .15, th: .8 }], wejscia: [], zapis: [{ u: .90, th: 0, n: 'nad brodawką' }, { u: .12, th: 0, n: 'przy przewodzie pęcherzykowym' }], groza: [], przystanki: [],
 };
 export default kraina;

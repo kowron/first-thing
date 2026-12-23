@@ -1,0 +1,199 @@
+{
+ "pokrycie_proc": 97.4,
+ "jak_liczone": "Lista 198 faktów, z czego 5 to dane techniczne zdjęć (G059, G071, G099, G120, G137) – zostaje 193. W kartach 192 (brakuje tylko G013: błąd książki o żyle wątrobowej wychodzącej przez wnękę, pominięty słusznie) = 99,5%. Po odjęciu 4 faktów oddanych z błędem lub niepełnie (G038, G085, G130, G149): 188/193 = 97,4%. Surowo wobec całej listy: 192/198 = 97,0%. Faktów ze skanów s. 360–368 (do nagłówka o przewodzie i pęcherzyku) brakujących na samej liście nie znalazłem. S. 358–359 to trzustka (część F), nie G.",
+ "sprawdzone": "54 karty (52 J, 2 B – obie zgodne z Bochenkiem t. III s. 299 i 303); ciągi ≥5 słów z książki: tylko krótkie zwroty terminologiczne, zdań przepisanych brak; długości kr i wi w normie; wszystkie odsyłacze polacz istnieją.",
+ "flagi": [
+  {
+   "id": "k-16-kierunek-krwi",
+   "co": "[błąd, ważne] wi: „Wszystko, co przyniosła z jelit, czyli tlen, produkty przemiany…” – tlen nie przychodzi z jelit (krew wrotna jest uboga w O2, tlen daje głównie tętnica wątrobowa). Poprawić np.: „Tlen i metabolity, a także to, co wchłonęły jelita (szkodliwe i obojętne), spotykają najpierw komórki na obwodzie”.",
+   "ksiazka": "„tlen i metabolity, a także wszystkie inne toksyczne lub nietoksyczne substancje wchłonięte w jelitach najpierw docierają do komórek położonych na obwodzie płacika” – „wchłonięte w jelitach” nie obejmuje tlenu; s. 360: krew wrotna uboga w O2.",
+   "strona": "362"
+  },
+  {
+   "id": "k-16-krew-watroby",
+   "co": "[błąd, ważne] wi: „Wszystko, co jelito cienkie wchłonie, najpierw trafia tutaj” – fałsz: większość tłuszczów idzie chylomikronami do naczynia chłonnego kosmka i omija wątrobę w pierwszym przejściu; przeczy kartom wersji 1 (k-jc-chylomikrony, k-jc-kosmek-naczynia). Dać: „To, co z jelita trafia do krwi (np. cukry i aminokwasy), idzie najpierw tutaj; większość tłuszczów wędruje chłonką”. Przy okazji „resztą krwi” → „a krwią całego ciała”.",
+   "ksiazka": "„substancje odżywcze wchłonięte w jelicie cienkim ulegają przemianom, zanim krew rozprowadzi je po całym organizmie” (o krwi, nie o „wszystkim”); transport tłuszczów chłonką – rozdz. 15, s. 338–339.",
+   "strona": "360"
+  },
+  {
+   "id": "k-16-watroba-funkcje",
+   "co": "[błąd, ważne] kr pod tytułem „co robią hepatocyty” przypisuje hepatocytom magazynowanie witamin (i żelaza bez zastrzeżeń): „hepatocyty… magazynują cukier, tłuszcz, witaminy i żelazo”. Witaminę A trzymają komórki gwiaździste, a kompleksy ferrytyny występują głównie w komórkach Kupffera. Tabela też zgubiła „w komórkach gwiaździstych” (fakt G028 z listy). Napisać „Wątroba (hepatocyty i sąsiedzi)…” i dopisać w tabeli, która komórka.",
+   "ksiazka": "„hepatocyty i inne komórki wątroby przetwarzają zawartość krwi…”; „przechowywanie witaminy A i jej estrów (w wątrobowych komórkach gwiaździstych)”; s. 367: kompleksy ferrytyny „występują głównie w komórkach Kupffera”.",
+   "strona": "360, 367"
+  },
+  {
+   "id": "k-16-ser",
+   "co": "[przekręcenie] kr: „utlenia, metyluje i sprzęga sterydy, leki i bilirubinę” – wychodzi, że bilirubinę też się utlenia i metyluje. Bilirubina jest tylko sprzęgana z glukuronianem (wi jest dobre). Np.: „utlenia, metyluje i sprzęga sterydy i leki, a bilirubinę łączy z glukuronianem”.",
+   "ksiazka": "Utlenianie, metylacja i sprzęganie dotyczą „sterydów, barbituranów, leków…”; osobno: „transferazy glukuronylowe sprzęgają bilirubinę z glukuronianem”.",
+   "strona": "365–366"
+  },
+  {
+   "id": "k-16-mitochondria",
+   "co": "[wymyślona liczba] kr: „Setki mitochondriów” – książka nie podaje liczby. Dać „Liczne mitochondria”.",
+   "ksiazka": "„Liczne mitochondria dostarczają energii”; „bogatą w mitochondria cytoplazmą”.",
+   "strona": "360, 367"
+  },
+  {
+   "id": "k-16-przewod-zolciowy-mp",
+   "co": "[przekręcenie nazwy] wi: „Ten okrągły, złotawy kanalik to przewód żółciowy międzypłacikowy” – „kanalik żółciowy” to inna struktura (szpara między hepatocytami), a gra ma właśnie uczyć tej różnicy. Dać „przewodzik”.",
+   "ksiazka": "„przewody żółciowe międzypłacikowe – 1–2 małe przewody wyścielone sześciennym nabłonkiem”; „kanaliki żółciowe” osobno (s. 362–363).",
+   "strona": "360, 363"
+  },
+  {
+   "id": "k-16-zyla-srodkowa",
+   "co": "[błąd] kr: „żyłki łączą się w coraz większe, aż w żyły wątrobowe i żyłę główną dolną” – żyły nie łączą się w żyłę główną dolną z żyłek; żyły wątrobowe do niej uchodzą (wi ma to dobrze). Np.: „…aż w żyły wątrobowe, które uchodzą do żyły głównej dolnej”.",
+   "ksiazka": "„tworzą co najmniej dwie duże żyły wątrobowe, które uchodzą do żyły głównej dolnej”.",
+   "strona": "362"
+  },
+  {
+   "id": "k-16-tetnica-miedzyplacikowa",
+   "co": "[przekręcenie] kr: „Ta mała, pulsująca rurka… Przynosi tylko ćwierć krwi wątroby” – ćwierć daje cała tętnica wątrobowa, nie ta jedna gałązka (wi to prostuje, kr nie). Np.: „To gałąź tętnicy wątrobowej, która daje tylko ćwierć krwi wątroby, ale za to tlen”.",
+   "ksiazka": "„Pozostałe 25% krwi pochodzi z tętnicy wątrobowej”.",
+   "strona": "360"
+  },
+  {
+   "id": "k-16-przewody-lacza-sie",
+   "co": "[sprzeczność] kr: „Idziesz pod prąd: małe przewody łączą się po drodze i grubieją” – idąc pod prąd widzi się rozgałęzianie i zwężanie (wi mówi właśnie, że korytarz robi się węższy). Np.: „Żółć płynie ci naprzeciw: po jej drodze małe przewody łączą się i grubieją…”.",
+   "ksiazka": "„Przewody stopniowo łączą się, powiększają i ostatecznie tworzą prawy oraz lewy przewód wątrobowy”.",
+   "strona": "364"
+  },
+  {
+   "id": "k-16-miedzyplacikowe",
+   "co": "[odwołanie do książki + niejasne] wi: „Na schemacie w książce pochewka wydaje się zaczynać zbyt wcześnie: tłumacz wyjaśnia…” – gracz nie ma ani schematu, ani tłumacza; „zaczynać zbyt wcześnie” to własna wykładnia. Zostawić sam fakt: „Własną cienką warstwę tkanki łącznej przewód dostaje dopiero poza płacikiem”.",
+   "ksiazka": "[przyp. tłum. do ryc. 16-17]: „przewód zostaje otoczony drobną warstwą tkanki łącznej poza obrębem płacika”.",
+   "strona": "366"
+  },
+  {
+   "id": "k-16-srodblonek-okienka",
+   "co": "[odwołanie do książki] wi: „a tłumacz dodaje, że u człowieka błony podstawnej… nie ma” – usunąć „tłumacz dodaje”, podać fakt wprost.",
+   "ksiazka": "„[u człowieka brak jest błony podstawnej w ścianie sinusoidów wątroby – przyp. tłum.]”.",
+   "strona": "361"
+  },
+  {
+   "id": "k-16-hepatocyt-wnetrze",
+   "co": "[odwołanie do książki, zdanie zepsute, strona] wi: „a na schemacie w książce także lizosomy” (gracz nie ma schematu); „siateczkę śródplazmatyczną szorstką, gęstą gładką z cewkowatych pęcherzyków” – nieczytelne (brak „siateczkę” przed „gładką”). str nie obejmuje s. 367, skąd są peroksysomy.",
+   "ksiazka": "Ryc. 16-16 (lizosomy w schemacie); peroksysomy – s. 367.",
+   "strona": "364–367"
+  },
+  {
+   "id": "k-16-chlonka",
+   "co": "[odwołanie do podręcznika, brak logiki] wi: „To właśnie dlatego podręcznik przy triadzie wymienia je osobno” – „dlatego” nic nie wyjaśnia i mowa o podręczniku; opis „mały, cienki otwór z prawie pustym wnętrzem” na „zdjęciu”, którego w karcie nie ma, nie pochodzi z tekstu. Usunąć.",
+   "ksiazka": "„Większość przestrzeni wrotnych… zawiera także naczynia limfatyczne i włókna nerwowe”; ryc. 16-11c tylko oznacza naczynie limfatyczne (L).",
+   "strona": "360–361"
+  },
+  {
+   "id": "k-16-triada",
+   "co": "[dopisek spoza książki / odwołanie do zdjęcia] wi: „Na zdjęciu mikroskopowym triada leży…” (karta nie ma preparatu) oraz własna reguła „samotna żyłka bez towarzyszy to raczej żyła środkowa” pod znakiem Junqueiry. Usunąć albo oprzeć na ryc. 16-12 (żyła środkowa w środku płacika, triada na obwodzie).",
+   "ksiazka": "Ryc. 16-11c, 16-12: żyła środkowa w centrum płacika, triada w przestrzeni wrotnej na obwodzie; reguły o „samotnej żyłce” brak.",
+   "strona": "361–362"
+  },
+  {
+   "id": "k-16-witamina-a",
+   "co": "[wymyślone, źle przypisane źródło] wi: „Na skrawku półcienkim przy barwieniu PT widać je lepiej” – książka tego nie mówi, a skrót „PT” nic graczowi nie powie. Usunąć zdanie.",
+   "ksiazka": "Ryc. 16-15b: skrawek półcienki, barwienie PT (w podpisie); o komórkach gwiaździstych tylko, że „trudno je zaobserwować w rutynowo wybarwionych preparatach”.",
+   "strona": "365"
+  },
+  {
+   "id": "k-16-przestrzen-dissego",
+   "co": "[przekręcenie] kr: „las krótkich mikrokosmków” – o przestrzeni okołozatokowej książka mówi „wiele nieregularnych mikrokosmków”; „krótkie” dotyczy mikrokosmków w kanaliku żółciowym. Dać „nieregularnych”.",
+   "ksiazka": "s. 361: „wiele nieregularnych mikrokosmków”; s. 363: „wielu krótkich mikrokosmków” (kanaliki).",
+   "strona": "361"
+  },
+  {
+   "id": "k-16-zwloknienie",
+   "co": "[przekręcenie: możliwość jako pewnik] kr i wi: „Wątroba przestaje oddawać do krwi…”, „wymiana… się urywa” – książka mówi „może”. Dać „może przestać”, „bywa zakłócona”.",
+   "ksiazka": "„tkanka łączna, która może wypełniać przestrzeń okołozatokową i zakłócać wymianę… może powodować zaburzenia krzepnięcia…”.",
+   "strona": "365"
+  },
+  {
+   "id": "k-16-bilirubina-droga",
+   "co": "[niepełne] wi: wchłonięte barwniki „wracają… do wątroby i są znów wydzielane z żółcią” – brak, że w wątrobie są przedtem ponownie przekształcane (tak samo fakt J16-G130).",
+   "ksiazka": "„co prowadzi do ich przekształcenia w wątrobie i ponownego wydzielenia z żółcią albo wydalenia z moczem”.",
+   "strona": "365"
+  },
+  {
+   "id": "k-16-zyla-srodkowa",
+   "co": "[forma + dopisek] wi: „Jej śródbłonek opiera się… i ma w ścianie więcej kolagenu” – wychodzi, że śródbłonek ma ścianę; powinno być: „a cała jej ściana ma więcej kolagenu niż zatoki”. „dlatego barwi się wyraźniej w barwieniu Mallory’ego” – własny wniosek, nie z książki.",
+   "ksiazka": "Ryc. 16-13c: żyła środkowa „ma więcej kolagenu niż uchodzące do niej… sinusoidy” (barwienie Mallory’ego podane tylko jako metoda).",
+   "strona": "362–363"
+  },
+  {
+   "id": "k-16-placik-czynnosciowy",
+   "co": "[forma, niezrozumiałe] kr: „Zbiera ona z trójkątnego obszaru” – brak dopełnienia: „Zbiera ona żółć z trójkątnego obszaru…”.",
+   "ksiazka": "„Obszar wątroby odprowadzający żółć do każdej przestrzeni wrotnej ma z grubsza kształt trójkątny”.",
+   "strona": "367"
+  },
+  {
+   "id": "k-16-zyla-miedzyplacikowa",
+   "co": "[forma] wi: „najpierw spotykają hepatocyty, a dopiero potem reszta ciała” → „a dopiero potem trafiają do reszty ciała”.",
+   "ksiazka": "–",
+   "strona": "360"
+  },
+  {
+   "id": "k-16-placik",
+   "co": "[forma] wi: „a jest ich tysiące” → „a są ich tysiące”.",
+   "ksiazka": "–",
+   "strona": "360–361"
+  },
+  {
+   "id": "k-16-watroba",
+   "co": "[przekręcenie, drobne] kr: „W przewodzie pokarmowym robi głównie żółć” – wątroba nie jest częścią przewodu; „Jej główne zadanie trawienne to żółć”. wi: „Prawie w całości okrywa ją…” – w książce „w większości”.",
+   "ksiazka": "„Główną funkcją trawienną wątroby jest wytwarzanie żółci”; płaty „w większości pokryte są cienką torebką i nabłonkiem surowiczym”.",
+   "strona": "360"
+  },
+  {
+   "id": "k-16-watroba-wneka / k-16-krew-watroby / k-16-zyla-wrotna-mp",
+   "co": "[forma] „dwie krwi” (dwa tytuły), „obie krwie” (wi) – niepoprawnie i niejednolicie. Np. „dwa dopływy krwi”.",
+   "ksiazka": "„podwójne ukrwienie wątroby”.",
+   "strona": "360"
+  },
+  {
+   "id": "k-16-glikogen",
+   "co": "[zła strona] str „360, 365–366” – na s. 365 nie ma nic o glikogenie; powinno być „360, 366–367”.",
+   "ksiazka": "„Ziarna glikogenu i małe kropelki lipidów…” zaczyna się na s. 366 i przechodzi na s. 367; ryc. 16-16 na s. 366.",
+   "strona": "366–367"
+  },
+  {
+   "id": "k-16-strefa-1",
+   "co": "[przekręcenie, drobne] kr: „robią głównie rzeczy wymagające tlenu” – książka: „mogą najłatwiej pełnić funkcje wymagające metabolizmu tlenowego”. Dać „najłatwiej im robić…”.",
+   "ksiazka": "Strefa I „otrzymuje najwięcej tlenu… i mogą najłatwiej pełnić funkcje wymagające metabolizmu tlenowego”.",
+   "strona": "367"
+  },
+  {
+   "id": "k-16-przestrzen-wrotna",
+   "co": "[drobne] kr: „prawie cała jej zbita część” – książka: „większość”.",
+   "ksiazka": "„większość zbitej tkanki łącznej znajduje się tylko w przestrzeniach… wrotnych”.",
+   "strona": "360"
+  },
+  {
+   "id": "k-16-golgi",
+   "co": "[nazwa] wi: „Jeden narząd w komórce obsługuje więc obie drogi” – aparat Golgiego to organellum, nie „narząd” (w wątrobie, która jest narządem, myli). Dać „Jedno organellum”.",
+   "ksiazka": "–",
+   "strona": "367"
+  },
+  {
+   "id": "k-16-kierunek-krwi (la)",
+   "co": "[nazwa] la „circulatio lobuli” – taki termin nie występuje w książce i nie jest nazwą anatomiczną; lepiej pominąć pole la.",
+   "ksiazka": "Brak terminu łacińskiego w tekście.",
+   "strona": "362"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "W płaciku hepatocyty tworzą setki (nieregularnych) blaszek – liczby „setki” nie ma w żadnej karcie (J16-G038, k-16-placik).",
+   "strona": "360"
+  },
+  {
+   "fakt": "Endokrynna (wewnątrzwydzielnicza) strona pracy hepatocytów nie jest w żadnej karcie nazwana tym terminem (jest tylko „zewnątrzwydzielnicza”) – dodać w k-16-placik lub k-16-hepatocyt-wnetrze.",
+   "strona": "360, 367"
+  },
+  {
+   "fakt": "Kwasy żółciowe pobrane z przestrzeni okołozatokowej przechodzą przez enzymy SER i wracają do kanalików (schemat funkcji, punkt 2) – k-16-ser mówi o lekach i bilirubinie, o kwasach żółciowych nie (J16-G149).",
+   "strona": "366"
+  },
+  {
+   "fakt": "Barwniki z bilirubiny wchłonięte w jelicie są w wątrobie ponownie przekształcane przed wydzieleniem (J16-G130, k-16-bilirubina-droga).",
+   "strona": "365"
+  }
+ ]
+}

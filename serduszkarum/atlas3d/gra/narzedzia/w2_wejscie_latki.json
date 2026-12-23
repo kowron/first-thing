@@ -1,0 +1,50 @@
+[
+[
+"const TORY = OSIE.map(t => ({...t, N: t.p.length / 4}))",
+"const NARZADY = OSIE.some(t => t.id === 'p-watroba'); /* wersja 2 gry: da się wejść także do ślinianek, trzustki i wątroby; pola osi: b – bryła narządu, w – wąski przewód, c – tylko dla karty i powrotu */\nconst TORY = OSIE.map(t => ({...t, N: t.p.length / 4}))"
+],
+[
+"WKROTCE = {slinianki: 'ślinianki', watroba: 'wątroba', zolc: 'drogi żółciowe', trzustka: 'trzustka'};",
+"WKROTCE = NARZADY ? {} : {slinianki: 'ślinianki', watroba: 'wątroba', zolc: 'drogi żółciowe', trzustka: 'trzustka'};\nif (NARZADY) Object.assign(REG, {slinianki: ['p-sl-przyuszna', 'p-sl-podszczekowa', 'p-sl-podjezykowa'], watroba: ['p-watroba'], zolc: ['p-z-przewod-zolciowy', 'p-z-przewod-watrobowy', 'p-z-przewod-pecherzykowy', 'p-pecherzyk-zolciowy'], trzustka: ['p-trzustka']});"
+],
+[
+"['Odbytnica', 'p-odbytnica']];",
+"['Odbytnica', 'p-odbytnica']];\nif (NARZADY) { LISTA.splice(5, 0, ['Trzustka', 'p-trzustka'], ['Drogi żółciowe', 'p-z-przewod-zolciowy'], ['Pęcherzyk żółciowy', 'p-pecherzyk-zolciowy'], ['Wątroba', 'p-watroba']); LISTA.splice(1, 0, ['Ślinianki', 'p-sl-przyuszna']); Object.assign(START, {'p-z-przewod-zolciowy': .35, 'p-pecherzyk-zolciowy': .3, 'p-watroba': .45, 'p-trzustka': .3, 'p-t-przewod-trzustkowy': .7, 'p-sl-przyuszna': .5}); }"
+],
+[
+"for (const t of TORY) { if (tylko && !tylko.includes(t.id)) continue;",
+"for (const t of TORY) { if (t.c || tylko && !tylko.includes(t.id)) continue;"
+],
+[
+"r = mix(e[a + 3], e[a + 7], v), z =",
+"r = Math.max(t.w && !t.b ? 7 : 0, mix(e[a + 3], e[a + 7], v)), z ="
+],
+[
+"z * .02 + d / r * .5 - 1e3 : poza",
+"z * .02 + d / r * .5 - 1e3 - (t.w ? 500 : 0) : poza"
+],
+[
+"for (const q of TORY) { let r = 0;",
+"for (const q of TORY) { if (q.c) continue; let r = 0;"
+],
+[
+"for (const q of TORY) linia(q.e, 0, q.N - 1, 2.6,",
+"for (const q of TORY) if (!q.c && !q.b) linia(q.e, 0, q.N - 1, 2.6,"
+],
+[
+"linia(e, a, b, 3.4, dz ? '#a45a08' : '#fff3c4');",
+"if (!cel.t.b) linia(e, a, b, 3.4, dz ? '#a45a08' : '#fff3c4');"
+],
+[
+"lista.append(g, L, el('p', 'wg-lw', 'Wkrótce: ślinianki, wątroba, drogi żółciowe i trzustka'));",
+"lista.append(g, L); if (!NARZADY) lista.append(el('p', 'wg-lw', 'Wkrótce: ślinianki, wątroba, drogi żółciowe i trzustka'));"
+],
+[
+"' – spacer wewnątrz przewodu pokarmowego');",
+"(WNETRZE.test(D[id].r) ? ' – spacer po wnętrzu narządu' : ' – spacer wewnątrz przewodu pokarmowego'));"
+],
+[
+"/* krótka lista przy wyborze",
+"const WNETRZE = /^(slinianki|watroba|zolc|trzustka)$/;\n/* krótka lista przy wyborze"
+]
+]

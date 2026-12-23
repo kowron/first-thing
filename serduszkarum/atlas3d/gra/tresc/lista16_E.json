@@ -914,7 +914,7 @@
  {
   "id": "J16-E115",
   "str": "352",
-  "fakt": "Rycina pokazuje położenie i względną wielkość ślinianek oraz mięsień żuchwowo-gnykowy między nimi a dnem jamy ustnej.",
+  "fakt": "Rycina pokazuje położenie i względną wielkość ślinianek oraz mięsień żuchwowo-gnykowy podpierający dno jamy ustnej (podjęzykowa nad nim, podżuchwowa za nim i niżej).",
   "waga": 3,
   "karta": "k-16-glowne-gruczoly-slinowe",
   "gdzie": "ryc. 16-1"
@@ -1066,7 +1066,7 @@
  {
   "id": "J16-E134",
   "str": "355",
-  "fakt": "Kształt półksiężyców bywa częściowo sztuczny: w trakcie obróbki preparatu pobliskie komórki śluzowe puchną nierównomiernie i spychają surowicze na bok.",
+  "fakt": "Kształt półksiężyców bywa częściowo sztuczny: w trakcie obróbki preparatu pobliskie komórki śluzowe puchną nieproporcjonalnie mocno i spychają surowicze na bok.",
   "waga": 1,
   "karta": "k-16-polksiezyc",
   "gdzie": "ryc. 16-5"
@@ -1135,5 +1135,13 @@
   "karta": null,
   "gdzie": "ryc. 16-6",
   "dlaczego": "dane techniczne preparatów, nie wiedza o narządzie"
+ },
+ {
+  "id": "J16-E143",
+  "str": "352",
+  "fakt": "Na schemacie piramidowe są nie tylko komórki surowicze, ale i śluzowe (według tekstu ze s. 353 nieco bardziej walcowate).",
+  "waga": 2,
+  "karta": "k-16-komorki-sluzowe",
+  "gdzie": "ryc. 16-2"
  }
 ]

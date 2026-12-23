@@ -9,7 +9,7 @@ F = []
 
 def s(strona, gdzie):
     def f(waga, karta, fakt, dlaczego=None):
-        F.append((strona, waga, ('k-' + karta[1:] if karta and karta.startswith('#') else karta), gdzie, fakt, dlaczego))
+        F.append((strona, waga, karta, gdzie, fakt, dlaczego))
     return f
 
 
@@ -27,7 +27,7 @@ f(1, K('przewod-zolciowy'), 'Po tym połączeniu droga do dwunastnicy nosi nazw�
 f = s('368–369', 'tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)')
 f(1, K('cholangiocyty'), 'Przewody wątrobowe, pęcherzykowy i żółciowy wspólny wyściela błona śluzowa z nabłonkiem jednowarstwowym walcowatym.')
 f(1, K('cholangiocyty'), 'Komórki tego nabłonka to cholangiocyty.')
-f(2, K('przewody-warstwy'), 'Blaszka właściwa błony śluzowej i błona podśluzowa przewodów żółciowych są dość cienkie.')
+f(2, K('przewody-warstwy'), 'Tkanka pod nabłonkiem przewodów żółciowych (blaszka właściwa i warstwa podśluzowa) jest dość cienka.')
 f(2, K('przewod-pecherzykowy'), 'W niektórych odcinkach przewodu pęcherzykowego ściana zawiera gruczoły śluzowe.')
 f(2, K('przewody-warstwy'), 'Od zewnątrz przewody obejmuje cienka warstwa mięśniówki.')
 f(1, K('przewody-warstwy'), 'Mięśniówka gładka przewodu grubieje, im bliżej dwunastnicy.')
@@ -52,7 +52,7 @@ f(1, K('cck'), 'Zgromadzoną żółć wypycha do dwunastnicy skurcz mięśniówk
 f(1, K('cck'), 'CCK uwalniają komórki enteroendokrynne jelita cienkiego.')
 f(1, K('cck'), 'Do uwolnienia CCK pobudzają tłuszcze z pokarmu obecne w jelicie cienkim.')
 f(2, K('cck'), 'Pęcherzyk usuwa się przy jego niedrożności lub przewlekłym zapaleniu; żółć spływa wtedy z wątroby prosto do jelit.')
-f(2, K('cck'), 'Według podręcznika usunięcie pęcherzyka ma kilka istotnych następstw dla trawienia.')
+f(2, K('cck'), 'Według podręcznika usunięcie pęcherzyka ma kilka poważnych następstw dla trawienia.')
 
 # ————— ryc. 16-19 —————
 f = s('369', 'ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)')
@@ -60,18 +60,18 @@ f(1, K('drogi-zolciowe'), 'Lewy i prawy przewód wątrobowy łączą się w prze
 f(1, K('przewod-zolciowy'), 'Przewód wątrobowy wspólny i przewód pęcherzykowy po zespoleniu dają przewód żółciowy wspólny.')
 f(1, K('cholangiocyty'), 'Wszystkie przewody transportujące żółć wyścielają cholangiocyty sześcienne albo niskie walcowate.')
 f(2, K('cholangiocyty'), 'Są podobne do komórek drobnych przewodów żółciowych wewnątrz wątroby.')
-f(1, K('banka'), 'Główny przewód trzustkowy łączy się z przewodem żółciowym wspólnym w bańce wątrobowo-trzustkowej.')
+f(1, K('banka'), 'W bańce wątrobowo-trzustkowej zbiegają się przewód żółciowy wspólny i główny trzustkowy.')
 f(1, K('banka'), 'Bańka otwiera się do dwunastnicy na brodawce większej (brodawce Vatera).')
 f(2, K('banka'), 'Dodatkowy przewód trzustkowy ma własne ujście na brodawce mniejszej.')
 f(1, K('banka'), 'Żółć i sok trzustkowy mieszają się jeszcze przed wypłynięciem do światła dwunastnicy.')
-f(1, K('zwieracz'), 'Bańka wątrobowo-trzustkowa ma własny zwieracz.')
+f(1, K('zwieracz'), 'Na schemacie bańka wątrobowo-trzustkowa ma własny zwieracz.')
 f(2, K('pecherzyk'), 'Na schemacie pęcherzyk jest magazynem żółci.')
 
 # ————— ryc. 16-20 —————
 f = s('370', 'ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)')
 f(1, K('pecherzyk'), 'Pęcherzyk to worek, który przechowuje i zagęszcza żółć, a po posiłku oddaje ją do dwunastnicy.')
 f(2, K('pecherzyk-sciana'), '(a) Ścianę tworzy głównie mocno pofałdowana błona śluzowa: nabłonek walcowaty na typowej blaszce właściwej.')
-f(1, K('pecherzyk-sciana'), '(a) Włókna mięśniowe biegną we wszystkich kierunkach, co ułatwia opróżnianie narządu.')
+f(1, K('pecherzyk-sciana'), '(a) Pęczki mięśni są ułożone w każdą stronę i dzięki temu zbiornik łatwo się opróżnia.')
 f(1, K('pecherzyk-sciana'), '(a) Przydanka jest tam, gdzie pęcherzyk styka się z wątrobą, a błona surowicza na powierzchni odsłoniętej.')
 f(1, K('pecherzyk-mikrokosmki'), '(b) Komórki są przystosowane do pobierania wody przez mikrokosmki na swoim szczycie.')
 f(1, K('przestrzenie-miedzykomorkowe'), '(b) Wodę oddają do przestrzeni międzykomórkowych wzdłuż pofałdowanych błon podstawno-bocznych.')
@@ -85,7 +85,7 @@ f = s('370', 'ramka kliniczna: kamica żółciowa')
 f(2, K('kamica'), 'Odciąganie wody z żółci w pęcherzyku sprzyja powstawaniu kamieni w pęcherzyku lub drogach żółciowych (kamica, cholelithiasis).')
 f(2, K('kamica'), 'Zwykle dotyczy to żółci, w której jest już za dużo jej prawidłowych składników.')
 f(2, K('kamica'), 'Przesycenie cholesterolem daje kamienie cholesterolowe, najczęstszą postać choroby.')
-f(2, K('kamica'), 'Brązowe lub czarne kamienie barwnikowe mogą się tworzyć przy nadmiarze niesprzężonej bilirubiny.')
+f(2, K('kamica'), 'Brązowe lub czarne kamienie barwnikowe (pigmentowe) mogą się tworzyć przy nadmiarze niesprzężonej bilirubiny.')
 f(2, K('kamica'), 'Źródłem tego nadmiaru bywa przewlekła hemoliza, np. w anemii sierpowatej.')
 f(2, K('kamica'), 'Kamienie mogą zatkać drogi żółciowe.')
 f(2, K('kamica'), 'Częściej prowadzą do ostrego lub przewlekłego zapalenia pęcherzyka (cholecystitis).')
@@ -103,7 +103,7 @@ f(1, K('faldy-podstawne'), 'Komórki prążkowane mają w błonie podstawno-bocz
 f(2, K('nablonek-przewodow'), 'Większe przewody wyprowadzające są nietypowe: ich nabłonek bywa wielowarstwowy sześcienny lub walcowaty.')
 
 f = s('371', 'podsumowanie: trzustka')
-f(2, 'k-20-wyspa', 'Wyspy z komórek dokrewnych są rozrzucone w części zewnątrzwydzielniczej, która tworzy zdecydowaną większość trzustki.')
+f(2, 'k-20-wyspy-gdzie', 'Wyspy z komórek dokrewnych są rozrzucone w części zewnątrzwydzielniczej, która tworzy zdecydowaną większość trzustki.')
 f(1, K('enzymy-trzustkowe'), 'Surowicze komórki pęcherzyków dostarczają do dwunastnicy hydrolityczne enzymy trawienne.')
 f(1, K('komorka-pecherzykowa'), 'Komórka pęcherzykowa jest piramidalna, z dużym jądrem u podstawy, obfitą RER i licznymi aparatami Golgiego.')
 f(1, K('ziarna-zymogenu'), 'Ziarna zymogenu leżą w wąskim szczycie komórki pęcherzykowej.')
@@ -126,9 +126,9 @@ f(1, K('srodblonek-okienka'), 'Śródbłonek zatok jest przerywany i porowaty.')
 f(1, K('przestrzen-dissego'), 'W przestrzeni Dissego, między śródbłonkiem a hepatocytami, zachodzi wymiana z osoczem.')
 f(1, K('kupffer'), 'Liczne makrofagi Kupffera usuwają zużyte erytrocyty i uwalniają żelazo oraz bilirubinę, którą wychwytują hepatocyty.')
 f(1, K('gwiazdziste'), 'W przestrzeniach okołozatokowych leżą komórki gwiaździste (Ito) z licznymi drobnymi kroplami lipidów.')
-f(1, K('witamina-a'), 'W tych kroplach magazynowane są witamina A i inne witaminy rozpuszczalne w tłuszczach.')
+f(1, K('witamina-a'), 'Krople te są magazynem witaminy A oraz pozostałych witamin tłuszczowych.')
 f(1, K('obwodki-zamykajace'), 'Między sąsiednimi hepatocytami biegną kanaliki żółciowe uszczelnione obwódkami zamykającymi.')
-f(1, K('sklad-zolci'), 'Do kanalików hepatocyty wydzielają wodę i składniki żółci, m.in. bilirubinę i kwasy żółciowe.')
+f(1, K('sklad-zolci'), 'Komórki wlewają do kanalików wodę oraz to, z czego powstaje żółć, np. bilirubinę i kwasy żółciowe.')
 f(1, K('hering'), 'Kanaliki żółciowe płacika zbiegają się w kanaliki Heringa.')
 f(1, K('miedzyplacikowe'), 'Te przechodzą w przewody okołopłacikowe, a dalej w międzypłacikowe w przestrzeniach wrotnych.')
 f(1, K('przewody-lacza-sie'), 'Ostatecznie przewody łączą się w przewód wątrobowy lewy i prawy.')
@@ -153,14 +153,14 @@ f(1, K('komorki-srodpecherzykowe'), 'Znakiem rozpoznawczym części zewnątrzwyd
 f = s('372', 'pytanie 5 (kanaliki żółciowe)')
 f(1, K('obwodki-zamykajace'), 'Światło kanalika jest całkowicie zamknięte połączeniami: nie ma w nim osocza i nie styka się on ze śródbłonkiem.')
 f = s('372', 'pytanie 6 (pęcherzyk)')
-f(1, K('pecherzyk-nablonek'), 'Pęcherzyk żółciowy wydziela śluz (żółci nie rozcieńcza ani nie wchłania w całości).')
+f(1, K('pecherzyk-nablonek'), 'Pęcherzyk żółciowy wydziela śluz (żółci nie rozcieńcza, tylko ją zagęszcza).')
 f(2, K('pecherzyk-sciana'), 'Pęcherzyk nie ma grubej błony podśluzowej i nie jest ze wszystkich stron pokryty błoną surowiczą.')
 f = s('372', 'pytanie 7 (przestrzeń Dissego)')
 f(1, K('przestrzen-dissego'), 'Przestrzeń Dissego styka się bezpośrednio z hepatocytami; jej zawartość nie uchodzi do kanalików Heringa.')
 
 f = s('372', 'pytanie 8: przypadek (alkohol i żółtaczka)')
-f(2, K('przypadek-zoltaczka'), 'Przypadek: 50-latka pije codziennie sześć piw, w weekendy więcej; ma podwyższone aminotransferazy i zażółcone twardówki.')
-f(2, K('przypadek-zoltaczka'), 'Jej bilirubina w surowicy to 2,5 mg/dl przy podanej normie 0,3–1,9 mg/dl.')
+f(2, K('przypadek-zoltaczka'), 'Przypadek: 50-latka pije codziennie sześć piw, w weekendy więcej; ma podwyższoną aminotransferazę alaninową (książka mylnie skraca ją „AST”) i zażółcone twardówki.')
+f(2, K('przypadek-zoltaczka'), 'Jej bilirubina w surowicy to 2,5 mg/dl przy normie od 0,3 do 1,9 mg/dl.')
 f(2, K('przypadek-zoltaczka'), 'Biopsja: zwłóknienie wątroby ze znacznym rozbiciem prawidłowego układu płacików.')
 f(2, K('przypadek-zoltaczka'), 'Żółtaczka bierze się tu najpewniej z zaburzonego położenia lub ustawienia hepatocytów.')
 
@@ -173,7 +173,7 @@ f(2, K('przypadek-slinianka'), 'Po zniszczeniu przewodów prążkowanych najbard
 
 f = s('372', 'pytanie 10: przypadek (choroba von Gierkego)')
 f(2, K('przypadek-gierke'), 'Choroba von Gierkego to niedobór glukozo-6-fosfatazy.')
-f(2, K('przypadek-gierke'), 'Dziecko ma powiększoną wątrobę i nerki, zaburzenia rozwoju, zahamowany wzrost i niski cukier we krwi.')
+f(2, K('przypadek-gierke'), 'U chorego dziecka powiększają się wątroba i nerki, rozwój się opóźnia, wzrost hamuje, a cukier we krwi spada.')
 f(2, K('przypadek-gierke'), 'W miarę postępu choroby w hepatocytach gromadzą się ziarna glikogenu.')
 
 f = s('372', 'klucz odpowiedzi')

@@ -5,7 +5,7 @@ export const wspolny = {
   id: 'przewod-watrobowy', n: 'Przewód wątrobowy wspólny', miara: () => MIARA, gest: .42, ln: 72, margines: .5, szew: 2, nastroj: { ...nastrojZolci, uMgla: '#e2935e', uGlow: '#d8a070' },
   relief: (s, th, w) => faldyPodluzne(s, th, w, .08) + wal(s, th, w, w.pech) + wal(s, th, w, w.lewy), barwa: (s, th, i, k, m, w) => { sciana(s, th, i, k, m, w); const t = dolek(s, th, w, [w.pech, w.lewy]); mieszaj(k, k, C.dno, t * .55); m[1] *= 1 - .45 * t },
   material: o => materialZolci(o), plyn: { barwa: '#f0b42e', poziom: (s, w) => -(w.r - .28 * w.k) },
-  karty: [{ karta: 'k-16-drogi-zolciowe', u: .62, th: -.8 }], wejscia: [], zapis: [{ u: .3, th: 0, n: 'u wrót wątroby' }], groza: [],
+  karty: [{ karta: 'b-przewod-watrobowy', u: .80, th: .8 }, { karta: 'k-16-drogi-zolciowe', u: .66, th: -.8 }, { karta: 'k-16-boch-watroba', u: .56, th: .8 }, { karta: 'k-16-watroba', u: .46, th: -.8 }, { karta: 'k-16-boch-watroba-wneka', u: .36, th: .8 }, { karta: 'k-16-watroba-wneka', u: .26, th: -.8 }, { karta: 'k-16-watroba-funkcje', u: .13, th: .8 }], wejscia: [], zapis: [{ u: .3, th: 0, n: 'u wrót wątroby' }], groza: [],
 };
 export const wewnatrz = {
   id: 'przewody-wewnatrz', n: 'Przewody żółciowe w wątrobie', miara: () => MIARA, gest: .42, ln: 68, margines: .45, szew: 1.2, nastroj: { ...nastrojZolci, uMgla: '#dc8854', uGlow: '#d49c68', uGest: .046, uNieboD: '#943c30' },

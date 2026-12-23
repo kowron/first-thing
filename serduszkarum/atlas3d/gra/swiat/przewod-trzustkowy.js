@@ -22,7 +22,7 @@ export const ogon = { ...wspolne, id: 'trzustka-ogon', n: 'Przewód trzustkowy: 
   karty: [{ karta: 'k-16-trzustka', u: .93, th: -.8 }, { karta: 'k-16-trzustka-budowa', u: .74, th: .8 }, { karta: 'k-16-trzustka-torebka', u: .55, th: -.8 }, { karta: 'k-16-rak-trzustki', u: .36, th: .8 }, { karta: 'b-ogon-trzustki', u: .10, th: -.8 }], zapis: [{ u: .12, th: 0, n: 'w ogonie trzustki' }, { u: .6, th: 0, n: 'w trzonie trzustki' }] };
 /** głowa: od szyjki do bańki; ujście przewodu dodatkowego i wejście do przewodu międzyzrazikowego */
 export const glowa = { ...wspolne, id: 'trzustka-glowa', n: 'Przewód trzustkowy: głowa', ...zLejkami(.10, 1000),
-  karty: [{ karta: 'k-16-przewod-trzustkowy', u: .80, th: -.8 }, { karta: 'k-16-sok-trzustkowy', u: .60, th: .8 }, { karta: 'k-16-enzymy-trzustkowe', u: .40, th: -.8 }, { karta: 'b-przewod-dodatkowy', u: .12, th: .8 }], zapis: [{ u: .82, th: 0, n: 'przy ujściu przewodu trzustkowego' }] };
+  karty: [{ karta: 'b-trzustka', u: .94, th: .8 }, { karta: 'k-16-przewod-trzustkowy', u: .80, th: -.8 }, { karta: 'k-16-sok-trzustkowy', u: .60, th: .8 }, { karta: 'k-16-enzymy-trzustkowe', u: .40, th: -.8 }, { karta: 'b-przewod-dodatkowy', u: .12, th: .8 }], zapis: [{ u: .82, th: 0, n: 'przy ujściu przewodu trzustkowego' }] };
 // ——— 1 jednostka = 1 µm
 const N1 = { ...nastrojT, uMgla: '#eea49c', uGlow: '#e2b4a6', uGest: .046, uNieboD: '#93466a' };
 export const miedzyplacikowy = { ...wspolne, id: 'przewod-miedzyplacikowy', n: 'Przewód międzypłacikowy trzustki', gest: .34, ln: 80, szew: 6, nastroj: N1,

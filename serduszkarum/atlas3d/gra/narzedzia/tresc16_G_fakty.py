@@ -50,7 +50,7 @@ f(1, 'k-16-watroba-funkcje', 'Deaminacja aminokwasów prowadząca do powstania m
 f(1, 'k-16-watroba-funkcje', 'Magazynowanie glukozy w ziarnach glikogenu i triglicerydów w małych kropelkach lipidów.')
 f(1, 'k-16-watroba-funkcje', 'Przechowują witaminę A (także jako estry) w komórkach gwiaździstych, a również inne witaminy rozpuszczalne w tłuszczach.')
 f(1, 'k-16-watroba-funkcje', 'Usuwanie niesprawnych erytrocytów przez wyspecjalizowane makrofagi (komórki Kupffera, Browicza-Kupffera).')
-f(1, 'k-16-watroba-funkcje', 'Magazynowanie żelaza w kompleksach z białkiem ferrytyną.')
+f(1, 'k-16-watroba-funkcje', 'Magazynowanie żelaza w kompleksach z białkiem ferrytyną (według s. 367 głównie w komórkach Kupffera).')
 
 # ————— Hepatocyty i płaciki —————
 f = s('360', 'tekst: Hepatocyty i płaciki wątrobowe')
@@ -126,7 +126,7 @@ f(1, 'k-16-zyla-srodkowa', 'Żyły środkowe łączą się w coraz grubsze, a z 
 
 f = s('362', 'tekst: kierunek przepływu krwi')
 f(1, 'k-16-kierunek-krwi', 'Kierunek krwi w płaciku jest stały: z brzegu ku środkowi.')
-f(1, 'k-16-kierunek-krwi', 'Tlen, metabolity i wszystkie substancje wchłonięte w jelitach (toksyczne i nie) najpierw docierają do komórek na obwodzie, potem do środkowych.')
+f(1, 'k-16-kierunek-krwi', 'Tlen i metabolity, a oprócz nich wszystkie substancje wchłonięte w jelitach (toksyczne i nie) najpierw docierają do komórek na obwodzie, potem do środkowych.')
 f(1, 'k-16-kierunek-krwi', 'Kierunek przepływu częściowo tłumaczy różnice między hepatocytami okołowrotnymi (periportalnymi) a centrolobularnymi.')
 f(1, 'k-16-strefa-1', 'Komórki przy przestrzeniach wrotnych mają dość tlenu do przemiany tlenowej i często mocniej niż środkowe wytwarzają białka.')
 f(1, 'k-16-strefa-3', 'Hepatocyty środkowe działają przy niższym stężeniu składników i tlenu; bardziej zajmują się detoksykacją i metabolizmem glikogenu.')
@@ -188,7 +188,7 @@ f(1, 'k-16-bilirubina', 'Bilirubina to barwnik powstający z rozpadu hemu.')
 f(1, 'k-16-bilirubina', 'Uwalniają ją głównie makrofagi śledziony, także komórki Kupffera.')
 f(1, 'k-16-bilirubina', 'Do hepatocytów płynie w kompleksie z albuminą.')
 f(1, 'k-16-bilirubina-droga', 'Po wydzieleniu z żółcią do dwunastnicy bakterie jelitowe przekształcają bilirubinę w inne barwniki.')
-f(2, 'k-16-bilirubina-droga', 'Niektóre z nich wchłania błona śluzowa jelit: wracają do wątroby i są znów wydzielane z żółcią (krążenie jelitowo-wątrobowe) lub nerki wydalają je z moczem.')
+f(2, 'k-16-bilirubina-droga', 'Niektóre z nich wchłania błona śluzowa jelit: wracają do wątroby, tam są ponownie przekształcane i znów wydzielane z żółcią (krążenie jelitowo-wątrobowe) lub nerki wydalają je z moczem.')
 f(1, 'k-16-bilirubina-droga', 'Pochodne bilirubiny w stolcu i moczu nadają im charakterystyczne zabarwienie.')
 
 # ————— ryc. 16-15 —————

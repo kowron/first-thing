@@ -235,7 +235,7 @@
  {
   "id": "J16-G030",
   "str": "360",
-  "fakt": "Magazynowanie żelaza w kompleksach z białkiem ferrytyną.",
+  "fakt": "Magazynowanie żelaza w kompleksach z białkiem ferrytyną (według s. 367 głównie w komórkach Kupffera).",
   "waga": 1,
   "karta": "k-16-watroba-funkcje",
   "gdzie": "tekst: hepatocyty i ich funkcje"
@@ -677,7 +677,7 @@
  {
   "id": "J16-G085",
   "str": "362",
-  "fakt": "Tlen, metabolity i wszystkie substancje wchłonięte w jelitach (toksyczne i nie) najpierw docierają do komórek na obwodzie, potem do środkowych.",
+  "fakt": "Tlen i metabolity, a oprócz nich wszystkie substancje wchłonięte w jelitach (toksyczne i nie) najpierw docierają do komórek na obwodzie, potem do środkowych.",
   "waga": 1,
   "karta": "k-16-kierunek-krwi",
   "gdzie": "tekst: kierunek przepływu krwi"
@@ -1039,7 +1039,7 @@
  {
   "id": "J16-G130",
   "str": "364–365",
-  "fakt": "Niektóre z nich wchłania błona śluzowa jelit: wracają do wątroby i są znów wydzielane z żółcią (krążenie jelitowo-wątrobowe) lub nerki wydalają je z moczem.",
+  "fakt": "Niektóre z nich wchłania błona śluzowa jelit: wracają do wątroby, tam są ponownie przekształcane i znów wydzielane z żółcią (krążenie jelitowo-wątrobowe) lub nerki wydalają je z moczem.",
   "waga": 2,
   "karta": "k-16-bilirubina-droga",
   "gdzie": "tekst: żółć"

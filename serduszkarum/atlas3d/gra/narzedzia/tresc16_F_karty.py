@@ -27,7 +27,7 @@ K = [
     J('k-16-przewod-trzustkowy', 'trzustka-glowa', 'sciana', 'Główny przewód w głowie trzustki, niedaleko bańki', 'trzustkowy', {'u': 0.80},
       'Główny przewód trzustkowy', 'ductus pancreaticus', 'Main pancreatic duct',
       'Ta rura biegnie przez całą trzustkę i zbiera sok z mniejszych przewodów. Przy dwunastnicy spotyka przewód żółciowy w bańce na brodawce większej.',
-      'Idziesz główną magistralą trzustki. Spływa tu sok z całego gruczołu: z ogona, trzonu i głowy wpadają do niej mniejsze przewody. '
+      'Idziesz główną magistralą trzustki. Spływa tu sok z prawie całego gruczołu: z ogona, trzonu i głowy wpadają do niej mniejsze przewody. '
       'Na końcu, tuż przy dwunastnicy, łączy się z przewodem żółciowym wspólnym w bańce wątrobowo-trzustkowej, a ta otwiera się na '
       'brodawce większej. Trzustka ma też drugi przewód, mniejszy, zwany dodatkowym. Idąc pod prąd, oddalasz się od jelita; boczne '
       'ujścia w ścianie to drogi do mniejszych przewodów, które zaprowadzą cię aż do miejsc, gdzie powstają enzymy.',
@@ -71,7 +71,7 @@ K = [
       'wyspach wytwarzają hormony i oddają je do krwi. Obie mieszczą się w jednym gruczole, wyspy siedzą wśród pęcherzyków jak '
       'rodzynki w cieście. Przewód, którym idziesz, obsługuje tylko pierwszą z nich; na wyspę dostaniesz się, przeciskając się między '
       'pęcherzykami.',
-      '355', 'Przez cienką, półprzejrzystą ścianę przewodu majaczą ciemniejsze grona pęcherzyków i gdzieniegdzie jasne, okrągłe plamy wysp.',
+      '355–356', 'Przez cienką, półprzejrzystą ścianę przewodu majaczą ciemniejsze grona pęcherzyków i gdzieniegdzie jasne, okrągłe plamy wysp.',
       polacz=['k-16-pecherzyk-trzustkowy', 'k-20-wyspa']),
     J('k-16-trzustka-budowa', 'trzustka-ogon', 'sciana', 'W trzonie trzustki', 'trzustkowy', {'u': 0.74},
       'Głowa, trzon i ogon', 'caput, corpus et cauda pancreatis', 'Head, body and tail of the pancreas',
@@ -110,13 +110,13 @@ K = [
     # ============ przewód dodatkowy (świat „dodatkowy”) ============
     B('b-brodawka-mniejsza', 'przewod-dodatkowy', 'wejscie', 'Przy brodawce mniejszej', 'dodatkowy', {'u': 0.80},
       'Brodawka mniejsza – gdzie jesteś', 'papilla duodeni minor', 'Minor duodenal papilla',
-      'Leży w części zstępującej dwunastnicy, 2–3 cm powyżej i nieco do przodu od brodawki większej; uchodzi na niej przewód dodatkowy.',
+      'Bardzo częsta, choć nie każdy ją ma. Siedzi w części zstępującej dwunastnicy, 2–3 cm wyżej niż brodawka większa i trochę bliżej przodu. Tu otwiera się przewód dodatkowy.',
       'III 252, 341'),
     J('k-16-trzustka-regulacja', 'przewod-dodatkowy', 'sciana', 'Środek przewodu dodatkowego', 'dodatkowy', {'u': 0.40},
-      'Kto daje sygnał trzustce', 'cholecystokininum; secretinum', 'Control of pancreatic secretion',
-      'Trzustką sterują głównie dwa hormony z jelita cienkiego: CCK zamawia enzymy, sekretyna – wodę z wodorowęglanami. Pomagają też nerwy przywspółczulne.',
-      'Skąd trzustka wie, że czas do pracy? Podpowiadają jej komórki enteroendokrynowe z jelita cienkiego, które wytwarzają dwa '
-      'hormony polipeptydowe. Cholecystokinina działa na komórki pęcherzykowe i każe im wydzielić enzymy. Sekretyna działa na '
+      'Kto zamawia sok trzustkowy', 'cholecystokininum; secretinum', 'Control of pancreatic secretion',
+      'Wydzielaniem soku trzustkowego sterują głównie dwa hormony z jelita cienkiego: CCK zamawia enzymy, sekretyna – wodę z wodorowęglanami. Pomagają też nerwy przywspółczulne.',
+      'Skąd trzustka wie, że czas na sok? Chodzi tu tylko o jej część zewnątrzwydzielniczą, czyli pęcherzyki z przewodami, a nie o wyspy. '
+      'Podpowiadają jej komórki enteroendokrynowe z jelita cienkiego, które wytwarzają dwa hormony polipeptydowe. Cholecystokinina działa na komórki pęcherzykowe i każe im wydzielić enzymy. Sekretyna działa na '
       'komórki przewodów, a te dolewają wody z jonami wodorowęglanowymi. Jeden sygnał dostarcza więc narzędzi, drugi płynu, który je '
       'niesie i zobojętnia kwas. Trzeci głos ma układ nerwowy: autonomiczne włókna przywspółczulne pobudzają wydzielanie zarówno w '
       'pęcherzykach, jak i w przewodach.',
@@ -130,9 +130,9 @@ K = [
     # ============ płacik (świat „placik-trzustki”): przewody → wstawka → pęcherzyk ============
     J('k-16-przewody-miedzyplacikowe', 'przewod-miedzyplacikowy', 'sciana', 'Przewód w przegrodzie między płacikami', 'placik-trzustki', {'u': 0.62},
       'Przewody międzypłacikowe', 'ductus interlobulares', 'Interlobular ducts',
-      'To większy przewód między płacikami. Wyścielają go komórki walcowate, a im bliżej głównego przewodu, tym stają się wyższe.',
-      'To już boczna droga: mniejszy przewód biegnący w tkance łącznej między płacikami. Przewód międzypłacikowy '
-      'odbiera sok z drobniejszych przewodów wewnątrzpłacikowych i oddaje go do przewodu głównego. Jego nabłonek tworzą komórki '
+      'Boczny przewód między płacikami, większy od wewnątrzpłacikowych. Wyścielają go komórki walcowate, a im bliżej głównego przewodu, tym stają się wyższe.',
+      'To już boczna droga w tkance łącznej między płacikami: przewód większy od wewnątrzpłacikowych, ale mniejszy od głównego. '
+      'Z tych drobniejszych odbiera sok i oddaje go do przewodu głównego. Jego nabłonek tworzą komórki '
       'walcowate, ale nie wszędzie jednakowe: ich wysokość stopniowo rośnie w stronę ujścia. Gdy idziesz w głąb, ku pęcherzykom, '
       'korytarz się zwęża, a komórki pod łapkami robią się niższe. Po tym można poznać, w którą stronę płynie sok.',
       '356–357', 'Węższa rura z równym brukiem komórek walcowatych; w stronę pęcherzyków komórki coraz niższe, a przejrzysty sok płynie naprzeciw maskotce.',
@@ -164,11 +164,11 @@ K = [
       'trypsyny, gotów zablokować enzym, który włączyłby się za wcześnie. Trzecie: komórki śródpęcherzykowe i komórki wstawek dolewają '
       'wodorowęglanów, więc w pęcherzykach i przewodach pH jest wyższe i enzymy pozostają nieczynne. Gdy te zapory zawiodą, narząd '
       'zaczyna trawić własną tkankę – tak wygląda ostre zapalenie trzustki.',
-      '357, 359', 'Któreś ziarno pęka za wcześnie: żółknie i puchnie, ale niebieskie kuleczki inhibitora z tego samego ziarna wyłapują żółte drobiny enzymu.',
+      '357, 359', 'Wstawką płyną z pęcherzyka uśpione enzymy, otoczone tłumem kuleczek wodorowęglanu. Samych ziaren tu nie ma, zostały w komórkach pęcherzyka; inhibitor wypłynął z nich razem z trypsynogenem i pilnuje go w drodze.',
       klin='Ostre zapalenie trzustki: proenzymy uczynniają się w samym narządzie i trawią go, co grozi bardzo poważnymi powikłaniami. Możliwe przyczyny: zakażenie, kamienie żółciowe, alkoholizm, narkotyki, uraz. Przewlekłe zapalenie może dawać postępujące włóknienie i utratę czynności trzustki.',
       polacz=['k-16-enzymy-trzustkowe', 'k-16-ziarna-zymogenu']),
     J('k-16-wodoroweglany', 'wstawka-trzustki', 'sciana', 'Środek wstawki', 'placik-trzustki', {'u': 0.70},
-      'Wodorowęglanowy strumień', '', 'Bicarbonate-rich fluid',
+      'Wodorowęglanowy strumień', 'hydrogenocarbonas', 'Bicarbonate-rich fluid',
       'Komórki wstawek wypuszczają dużo płynu z wodorowęglanami. Alkalizuje on enzymy z pęcherzyków i niesie je w stronę jelita.',
       'Pęcherzyki dostarczają gęstą porcję białkowych enzymów, a wstawki dokładają do niej prawdziwy potok. Ich komórki dolewają '
       'obficie płynu z dużą zawartością jonów wodorowęglanowych (HCO3⁻). Ma on dwie role. Jest środkiem transportu: porywa enzymy '
@@ -193,7 +193,7 @@ K = [
       'śródpęcherzykowe. Należą już do przewodu: wstawka nie kończy się na progu pęcherzyka, tylko wchodzi do jego światła. Taki układ '
       'jest swoisty dla trzustki, więc jeśli zobaczysz go na preparacie, nie pomylisz jej ze ślinianką. Razem z komórkami wstawki '
       'odpowiadają za płyn z wodorowęglanami, który podnosi pH i zabiera enzymy w dalszą drogę.',
-      '356', 'U wylotu pęcherzyka kilka płaskich, jasnych komórek wsuniętych do środka, bez ziaren; sączy się z nich przejrzysty płyn.',
+      '356–358', 'U wylotu pęcherzyka kilka płaskich, jasnych komórek wsuniętych do środka, bez ziaren; sączy się z nich przejrzysty płyn.',
       polacz=['k-16-wodoroweglany', 'k-16-trzustka-mieszana']),
     J('k-16-cck-trzustka', 'pecherzyk-trzustkowy', 'komorka', 'Ściana pęcherzyka przy świetle', 'placik-trzustki', {'s': 25},
       'CCK: wyrzut enzymów', 'cholecystokininum', 'Cholecystokinin',
@@ -207,13 +207,13 @@ K = [
       polacz=['k-16-trzustka-regulacja', 'k-16-ziarna-zymogenu']),
     J('k-16-komorka-pecherzykowa', 'pecherzyk-trzustkowy', 'komorka', 'Jedna komórka ściany, od podstawy po szczyt', 'placik-trzustki', {'s': 20},
       'Komórka w kształcie piramidy', 'cellula acinosa', 'Pancreatic acinar cell',
-      'Komórka pęcherzykowa to piramida o dwóch różnych końcach: u podstawy okrągłe jądro i szorstka siateczka, u szczytu ziarna z enzymami.',
+      'Komórka pęcherzykowa to piramida o dwóch różnych końcach: u podstawy duże, okrągłe jądro i szorstka siateczka, u szczytu ziarna z enzymami.',
       'Przyjrzyj się jednej komórce. Ma kształt piramidy: szeroka podstawa patrzy na zewnątrz pęcherzyka, a wąski szczyt na światło. '
-      'Jest spolaryzowana, czyli jej dwa końce wyraźnie się różnią. Przy podstawie leży okrągłe jądro, a wokół niego cytoplazma '
-      'wypchana cysternami szorstkiej siateczki śródplazmatycznej, gdzie powstają białka. Bliżej szczytu, po tej stronie jądra, czeka '
-      'aparat Golgiego, a pod samą błoną szczytową zapas ziaren. Cała linia produkcyjna biegnie więc w jedną stronę: od podstawy ku '
+      'Jest spolaryzowana, czyli jej dwa końce wyraźnie się różnią. Przy podstawie leży duże, okrągłe jądro, a wokół niego cytoplazma '
+      'wypchana cysternami szorstkiej siateczki śródplazmatycznej, gdzie powstają białka. Bliżej szczytu, po tej stronie jądra, czekają '
+      'liczne kompleksy Golgiego, a pod samą błoną szczytową zapas ziaren. Cała linia produkcyjna biegnie więc w jedną stronę: od podstawy ku '
       'światłu.',
-      '356, 359', 'Jedna komórka podświetlona od podstawy po szczyt: okrągłe jądro, gęste warstwy siateczki, wyżej stos Golgiego i ziarna przy świetle.',
+      '356, 359, 371', 'Jedna komórka podświetlona od podstawy po szczyt: okrągłe jądro, gęste warstwy siateczki, wyżej stos Golgiego i ziarna przy świetle.',
       polacz=['k-16-ziarna-zymogenu']),
     J('k-16-pecherzyk-trzustkowy', 'pecherzyk-trzustkowy', 'gruczol', 'Komora pęcherzyka', 'placik-trzustki', {'s': 15},
       'Pęcherzyk trzustkowy', 'acinus pancreaticus', 'Pancreatic acinus',
@@ -223,7 +223,7 @@ K = [
       'zewnątrzwydzielniczą część trzustki i to w nich powstają enzymy trawienne. W śliniankach pęcherzyki obejmują komórki '
       'mioepitelialne, których skurcz pomaga wycisnąć wydzielinę. Tutaj ich nie ma: enzymy w drogę zabiera płyn dolewany przez '
       'wstawki i komórki śródpęcherzykowe.',
-      '356', 'Kulista komora z klinowatych komórek zbiegających się ku maleńkiemu światłu, z jednym wylotem do wstawki; z zewnątrz nic jej nie ściska.',
+      '353, 356, 358', 'Kulista komora z klinowatych komórek zbiegających się ku maleńkiemu światłu, z jednym wylotem do wstawki; z zewnątrz nic jej nie ściska.',
       polacz=['k-16-komorka-pecherzykowa', 'k-16-blona-podstawna-trzustki']),
     J('k-16-ziarna-zymogenu', 'pecherzyk-trzustkowy', 'komorka', 'Ściana pełna ziaren w głębi pęcherzyka', 'placik-trzustki', {'s': 9},
       'Ziarna zymogenu – magazyn przy świetle', 'granula zymogeni', 'Zymogen granules',
@@ -240,7 +240,7 @@ K = [
     J('k-16-blona-podstawna-trzustki', 'miedzy-pecherzykami', 'warstwa', 'Zewnętrzna strona pęcherzyków', 'wyspa', {'s': 14},
       'Po zewnętrznej stronie pęcherzyka', 'membrana basalis; rete capillare', 'Basement membrane around the acini',
       'Każdy pęcherzyk otacza błona podstawna, podparta tylko cienką siateczką włókien. Wokół gęsta sieć włośniczek i bardzo mało tkanki łącznej.',
-      'Z komory pęcherzyka droga wyprowadziła na jego zewnętrzną stronę. Podstawy komórek spoczywają na błonie podstawnej, a tę '
+      'Z komory pęcherzyka droga wyprowadziła cię na jego zewnętrzną stronę. Podstawy komórek spoczywają na błonie podstawnej, a tę '
       'podtrzymuje już tylko delikatna osłonka z włókien siateczkowych – żadnej grubej ściany. Dookoła wije się bogata sieć naczyń '
       'włosowatych. Między sąsiednimi pęcherzykami jest za to bardzo ciasno: trochę tkanki łącznej, w niej spłaszczone fibroblasty i '
       'niewiele więcej. Dlatego na preparacie pęcherzyki wyglądają na ściśle upakowane, prawie bez przerw między sobą.',
@@ -260,22 +260,5 @@ K = [
            ['komórki śródpęcherzykowe', 'są', 'brak'],
            ['komórki mioepitelialne', 'brak', 'są']],
       polacz=['k-16-slinianka-przyuszna', 'k-16-komorki-srodpecherzykowe']),
-    J('k-20-wyspy-gdzie', 'miedzy-pecherzykami', 'wejscie', 'Przed torebką wyspy', 'wyspa', {'s': 56},
-      'Wyspy wśród pęcherzyków', 'insulae pancreaticae', 'Islets among the acini',
-      'Gdzieś między pęcherzykami leży wyspa. Pod małym powiększeniem widać kilka takich wysp, każdą otoczoną mnóstwem surowiczych pęcherzyków.',
-      'Obejrzana pod małym powiększeniem trzustka to przede wszystkim gęste grona pęcherzyków, a wśród nich tu i ówdzie odrębne, '
-      'zaokrąglone skupisko innych komórek. To właśnie wyspy. Każdą oblega wiele pęcherzyków surowiczych, więc część dokrewna '
-      'dosłownie tonie w części zewnątrzwydzielniczej. Pod większym powiększeniem różnica jest wyraźna: obok klinowatych komórek '
-      'pęcherzyków z ich maleńkimi światłami widać zwarty zespół drobniejszych komórek bez przewodu. Ruszaj w jego stronę.',
-      '356–358', 'Między gronami pęcherzyków pojawia się okrągłe, odmiennie zabarwione skupisko w cienkiej otoczce, do którego prowadzi szczelina.',
-      polacz=['k-20-wyspa']),
-    J('k-20-wyspa', 'wyspa-obwod', 'gruczol', 'Wejście na wyspę, obwód', 'wyspa', {'s': 84},
-      'Wyspa Langerhansa', 'insula pancreatica', 'Pancreatic islet of Langerhans',
-      'To skupisko drobnych komórek dokrewnych, podobnych do enteroendokrynowych z jelita. Takie wyspy, małe i duże, robią hormony trzustki.',
-      'Witaj na wyspie. Jej mieszkanki są mniejsze niż komórki pęcherzykowe i przypominają komórki enteroendokrynowe, które siedzą w '
-      'nabłonku jelita. Nie przygotowują soku trawiennego: to one w głównej mierze odpowiadają za wewnątrzwydzielniczą, hormonalną '
-      'pracę trzustki. Zbijają się w skupiska różnej wielkości, rozsiane po gruczole i nazwane na cześć Langerhansa. Bliższy opis '
-      'rodzajów komórek i ich hormonów Junqueira odkłada do rozdziału o narządach dokrewnych, czyli dwudziestego.',
-      '356', 'Komórki wyraźnie mniejsze niż w pęcherzykach, ułożone w sznury między włośniczkami; nie ma tu światła ani żadnego przewodu.',
-      polacz=['k-20-wyspy-gdzie', 'k-16-trzustka']),
+    # k-20-wyspy-gdzie i k-20-wyspa: tylko w tresc16_W_karty.py (pełne wersje); fakty F014–F016, F078, F079 wskazują na nie
 ]

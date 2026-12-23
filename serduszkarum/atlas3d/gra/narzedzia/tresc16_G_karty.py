@@ -35,34 +35,36 @@ B('k-16-boch-watroba-wneka', PW, 'zolc', 'wejscie', 'U wrót wątroby', 'Wrota (
 
 J('k-16-watroba', PW, 'zolc', 'wejscie', 'Przewód wątrobowy wspólny, przy wejściu do miąższu',
   'Wątroba: największy narząd w brzuchu', 'hepar', 'Liver', '360–361',
-  'Wchodzisz do największego narządu wewnętrznego: ok. 1,5 kg, prawy górny róg brzucha, tuż pod przeponą. W przewodzie pokarmowym robi głównie żółć.',
-  'Wątroba waży u dorosłego średnio około 1,5 kg, czyli jakieś 2% masy ciała. Siedzi w prawej górnej części brzucha, przyklejona do przepony od dołu. Ma dwa duże płaty, prawy i lewy, oraz dwa mniejsze na spodzie. Prawie w całości okrywa ją cienka torebka łącznotkankowa i mezotelium otrzewnej trzewnej. Dla przewodu pokarmowego najważniejsza jest żółć: dzięki niej tłuszcze w dwunastnicy rozpadają się na drobne kropelki, dają się rozłożyć i wchłonąć. Ale to dopiero początek: ten narząd to także wielka przetwórnia krwi. Po drodze zajrzysz do jego małych jednostek, płacików, których są tysiące.',
+  'Wchodzisz do największego narządu wewnętrznego: ok. 1,5 kg, prawy górny róg brzucha, tuż pod przeponą. Główne zadanie wątroby w trawieniu to wytwarzanie żółci.',
+  'Wątroba waży u dorosłego średnio około 1,5 kg, czyli jakieś 2% masy ciała. Siedzi w prawej górnej części brzucha, przyklejona do przepony od dołu. Ma dwa duże płaty, prawy i lewy, oraz dwa mniejsze na spodzie. W większości okrywa ją cienka torebka łącznotkankowa i mezotelium otrzewnej trzewnej. Dla trawienia najważniejsza jest żółć: dzięki niej tłuszcze w dwunastnicy rozpadają się na drobne kropelki, dają się rozłożyć i wchłonąć. Ale to dopiero początek: ten narząd to także wielka przetwórnia krwi. Po drodze zajrzysz do jego małych jednostek, płacików, których są tysiące.',
   'Za plecami maskotki złocisty przewód z żółcią; z przodu ściana otwiera się ku ogromnemu, ciemnobrązowemu wnętrzu o lekko połyskującej, gładkiej torebce; rytmiczne, powolne pulsowanie jak oddech przepony.',
   poz=dict(u=.45), polacz=['k-16-watroba-wneka', 'k-16-watroba-funkcje', 'k-16-placik'])
 
 J('k-16-watroba-wneka', PW, 'zolc', 'wejscie', 'Wrota wątroby: rozgałęzienia naczyń i przewodów',
-  'Wrota: dwie krwi wchodzą, żółć wychodzi', 'porta hepatis', 'Porta hepatis', '360',
+  'Wrota: krew wchodzi dwiema drogami, żółć wychodzi', 'porta hepatis', 'Porta hepatis', '360',
   'W tej bramie na spodzie wątroby torebka grubieje. Wchodzą żyła wrotna i tętnica wątrobowa, wychodzą naczynia chłonne i przewód wątrobowy wspólny.',
-  'Na dolnej stronie wątroby jest miejsce, przez które przechodzi większość „instalacji”: wnęka, czyli wrota. Tutaj torebka okrywająca narząd robi się grubsza. Do środka wpływa krew dwoma naraz kanałami: żyłą wrotną, niosącą to, co zebrano z przewodu pokarmowego i śledziony, oraz tętnicą wątrobową, niosącą świeży tlen. To właśnie nazywa się podwójnym ukrwieniem. W przeciwną stronę, na zewnątrz, wychodzi przewód wątrobowy wspólny z żółcią (to nim idziesz pod prąd) i naczynia chłonne. Żyły wątrobowe odprowadzające krew z wątroby wpadają natomiast do żyły głównej dolnej, co zobaczysz przy żyle środkowej.',
+  'Na dolnej stronie wątroby jest miejsce, przez które przechodzi większość „instalacji”: wnęka, czyli wrota. Tutaj torebka okrywająca narząd robi się grubsza. Do środka krew wpływa dwiema drogami naraz: żyłą wrotną, niosącą to, co zebrano z przewodu pokarmowego i śledziony, oraz tętnicą wątrobową, niosącą świeży tlen. To właśnie nazywa się podwójnym ukrwieniem. W przeciwną stronę, na zewnątrz, wychodzi przewód wątrobowy wspólny z żółcią (to nim idziesz pod prąd) i naczynia chłonne. Żyły wątrobowe odprowadzające krew z wątroby wpadają natomiast do żyły głównej dolnej, co zobaczysz przy żyle środkowej.',
   'Gruba, jaśniejsza obwódka wokół bramy; obok przewodu widać przebiegające w ścianie dwa naczynia o różnych barwach: żylne fioletowe, płynące wolno, i tętnicze czerwone, pulsujące.',
   poz=dict(u=.28), polacz=['k-16-krew-watroby', 'k-16-zyla-srodkowa'])
 
 J('k-16-watroba-funkcje', PW, 'zolc', 'sciana', 'Tuż za wrotami, w grubszym przewodzie',
-  'Przetwórnia: co robią hepatocyty', 'hepatocytus', 'Hepatocyte', '360',
-  'Komórki wątroby, hepatocyty, to wielozadaniowcy: wytwarzają żółć i białka krwi, odtruwają, magazynują cukier, tłuszcz, witaminy i żelazo.',
-  'Hepatocyt (od greckiego „hepar”, wątroba) należy do najbardziej wszechstronnych komórek ciała. Ma jednocześnie dwa rodzaje zadań. Na zewnątrz, do przewodów, wydziela składniki żółci. Do krwi natomiast oddaje to, co sam wytworzył, i z niej wyciąga to, co trzeba przerobić albo schować. Razem z innymi komórkami wątroby przepuszcza przez siebie krew i ją „obrabia”. Poniżej masz całą listę: każda pozycja ma swoje miejsce w dalszej drodze, gdzie zobaczysz odpowiedni kawałek komórki albo zatoki. Dlatego warto do tej tabeli wracać, gdy już tam dotrzesz. Uwaga: deaminacja aminokwasów kończy się mocznikiem, który z krwi wyławiają potem nerki.',
+  'Przetwórnia: hepatocyty i ich sąsiedzi', 'hepatocytus', 'Hepatocyte', '360, 362, 367',
+  'Hepatocyty wytwarzają żółć i białka krwi, odtruwają, magazynują cukier i tłuszcz. Pomagają im sąsiedzi: komórki gwiaździste trzymają witaminę A, a komórki Kupffera żelazo.',
+  'Hepatocyt (od greckiego „hepar”, wątroba) należy do najbardziej wszechstronnych komórek ciała. Ma jednocześnie dwa rodzaje zadań. Na zewnątrz, do przewodów, wydziela składniki żółci. Do krwi natomiast oddaje to, co sam wytworzył, i z niej wyciąga to, co trzeba przerobić albo schować. Razem z innymi komórkami wątroby przepuszcza przez siebie krew i ją „obrabia”. Poniżej masz całą listę zadań wątroby, z dopiskiem, gdy robi to inna komórka niż hepatocyt. Każda pozycja ma swoje miejsce w dalszej drodze, gdzie zobaczysz odpowiedni kawałek komórki albo zatoki. Warto do tej tabeli wracać, gdy już tam dotrzesz. Uwaga: deaminacja aminokwasów kończy się mocznikiem, który z krwi wyławiają potem nerki.',
   'Na ściankach świecą małe ikony-kształty: kropelka żółci, cząsteczki białka, ziarenka glikogenu, krople tłuszczu i czerwone krwinki krążące wokół jednej wielkiej komórki-modelu.',
   poz=dict(u=.12),
   tab=[['Zadanie', 'Co robi'], ['białka osocza', 'albuminy, fibrynogen, apolipoproteiny, transferyna i inne – wydzielane do krwi'],
-       ['cukier', 'glukoza z aminokwasów (glukoneogeneza), magazyn w glikogenie'], ['odtruwanie', 'rozkład i sprzęganie toksyn, w tym wielu leków'],
-       ['azot', 'deaminacja aminokwasów → mocznik (usuwają go nerki)'], ['magazyn', 'triglicerydy w kroplach, witamina A i inne rozpuszczalne w tłuszczach, żelazo w ferrytynie'],
+       ['cukier', 'glukoza z aminokwasów (glukoneogeneza), zapas w ziarnach glikogenu'], ['odtruwanie', 'rozkład i sprzęganie toksyn, w tym wielu leków'],
+       ['azot', 'deaminacja aminokwasów → mocznik (usuwają go nerki)'], ['tłuszcz', 'triglicerydy w małych kroplach'],
+       ['witaminy', 'witamina A i inne rozpuszczalne w tłuszczach – w komórkach gwiaździstych'],
+       ['żelazo', 'w kompleksach z ferrytyną – głównie w komórkach Kupffera'],
        ['porządki we krwi', 'niesprawne erytrocyty usuwają komórki Kupffera'], ['żółć', 'składniki wydzielane do kanalików']],
   polacz=['k-16-rer', 'k-16-ser', 'k-16-glikogen', 'k-16-witamina-a'])
 
 # ================= PRZEWODY W WĄTROBIE (pod prąd żółci) =================
 J('k-16-przewody-lacza-sie', WW, 'zolc', 'sciana', 'Miejsce, gdzie cienkie przewody zbiegają się w grubsze',
   'Rzeczki żółci łączą się w rzeki', 'ductus biliferi', 'Bile ducts', '364, 368–369',
-  'Idziesz pod prąd: małe przewody łączą się po drodze i grubieją, aż powstają prawy i lewy przewód wątrobowy, które wychodzą z wątroby.',
+  'Żółć płynie ci naprzeciw. Po jej drodze małe przewody łączą się i grubieją, aż powstają prawy i lewy przewód wątrobowy, które wychodzą z wątroby.',
   'Układ dróg żółciowych przypomina dorzecze oglądane od ujścia w stronę źródeł. Daleko w głębi są cieniutkie kanaliki między komórkami. Po kolei przechodzą w kanaliki Heringa, a te w przewody międzypłacikowe, które biegną w tkance łącznej. Potem przewody stopniowo się łączą i powiększają, aż tworzą prawy i lewy przewód wątrobowy. Te dwa opuszczają narząd i zlewają się w przewód wątrobowy wspólny. Ty idziesz tą drogą wstecz, od wrót ku miąższowi, więc z każdym rozwidleniem korytarz robi się węższy. Żółć w tym czasie płynie w przeciwną stronę, do dwunastnicy.',
   'Rozwidlenia korytarza; z każdej odnogi sączy się strużka złocistego płynu i zlewa w jeden nurt na dnie; ściany zwężają się krok po kroku, płyn płynie w stronę maskotki.',
   poz=dict(u=.72), polacz=['k-16-miedzyplacikowe', 'k-16-hering'])
@@ -78,7 +80,7 @@ J('k-16-rak-watroby', WW, 'zolc', 'sciana', 'Spokojna boczna ściana przewodu w 
 J('k-16-miedzyplacikowe', PZ, 'przewodzik', 'sciana', 'Przewód międzypłacikowy w tkance łącznej wokół płacika',
   'Przewód międzypłacikowy i jego pochewka', 'ductus bilifer interlobularis', 'Interlobular bile duct', '364, 366',
   'Teraz idziesz przewodem z sześciennych lub walcowatych cholangiocytów. Otacza go wyraźna pochewka z tkanki łącznej.',
-  'Ściany tego korytarza tworzą cholangiocyty, czyli komórki nabłonka przewodów żółciowych, w kształcie kostek albo niewysokich walców. Dookoła nich leży wyraźna pochewka z tkanki łącznej, która oddziela przewód od sąsiednich hepatocytów. Droga żółci wygląda tak: kanaliki Heringa, potem przewody w tkance łącznej wokół płacika, potem przewody międzypłacikowe, a dalej coraz większe drogi wyższego rzędu. Na schemacie w książce pochewka wydaje się zaczynać zbyt wcześnie: tłumacz wyjaśnia, że cienka warstwa łącznotkankowa pojawia się dopiero poza płacikiem. Im bliżej wyjścia z wątroby, tym przewód grubszy.',
+  'Ściany tego korytarza tworzą cholangiocyty, czyli komórki nabłonka przewodów żółciowych, w kształcie kostek albo niewysokich walców. Dookoła nich leży wyraźna pochewka z tkanki łącznej, która oddziela przewód od sąsiednich hepatocytów. Droga żółci wygląda tak: kanaliki Heringa, potem przewody w tkance łącznej wokół płacika, potem przewody międzypłacikowe, a dalej coraz większe drogi wyższego rzędu. Własną cienką warstwę tkanki łącznej przewód dostaje dopiero poza płacikiem. Im bliżej wyjścia z wątroby, tym przewód grubszy.',
   'Kanał z wypukłych komórek o dużych jądrach, przez szpary widać jaśniejszą, włóknistą pochewkę; na dnie płynie złota żółć; komórki większe od maskotki.',
   poz=dict(u=.62), polacz=['k-16-hering', 'k-16-przewody-lacza-sie'])
 
@@ -99,15 +101,15 @@ J('k-16-hering', KH, 'kanalik', 'sciana', 'Kanalik żółcionośny Heringa, zara
 # ================= PRZESTRZEŃ WROTNA =================
 J('k-16-przestrzen-wrotna', PWR, 'wrotna', 'wejscie', 'Wejście do przestrzeni wrotnej: łąka z włókien',
   'Przestrzeń wrotna: węzeł na rogu płacika', 'spatium portale', 'Portal space (portal tract)', '360, 362',
-  'Na obwodzie płacika jest 3–6 takich węzłów z większą ilością tkanki łącznej. W zdrowej wątrobie właśnie tu leży prawie cała jej zbita część.',
+  'Na obwodzie płacika jest 3–6 takich węzłów z większą ilością tkanki łącznej. W zdrowej wątrobie właśnie tu leży większość zbitej tkanki łącznej.',
   'Płacik wątrobowy ma na obwodzie od trzech do sześciu miejsc, w których spotyka się kilka rurek. To przestrzenie wrotne, zwane też bramno-żółciowymi. Są wypełnione włóknistą tkanką łączną i to tu, a nie między komórkami, leży większość zbitej tkanki łącznej zdrowej wątroby. U świni takie pasma otaczają każdy płacik ze wszystkich stron, więc od razu widać jego granice. U człowieka tkanki łącznej jest dużo mniej i płaciki trudniej od siebie odróżnić. Po wyjściu z tej „łąki” znajdziesz trzy drogi: żyłę, tętnicę i przewód żółciowy.',
-  'Jasna komora z gęstym splotem włókien i wrzecionowatymi fibroblastami; trzy naczynia tworzą ściany: fioletowa żyłka, czerwona tętniczka i kanalik z sześciennych komórek; w tle w oddali łagodny trójkąt wejść do zatok.',
+  'Jasna komora z gęstym splotem włókien i wrzecionowatymi fibroblastami; trzy naczynia tworzą ściany: fioletowa żyłka, czerwona tętniczka i przewodzik z sześciennych komórek; w tle w oddali łagodny trójkąt wejść do zatok.',
   poz=dict(s=13), polacz=['k-16-triada', 'k-16-siateczkowe', 'k-16-marskosc'])
 
 J('k-16-triada', PWR, 'wrotna', 'sciana', 'Miejsce, gdzie widać jednocześnie trzy rurki',
   'Triada wątrobowa: trzy w jednym', 'trias hepatica', 'Portal triad', '360–363',
   'W każdej przestrzeni wrotnej biegnie trio: gałąź żyły wrotnej, gałąź tętnicy wątrobowej i przewód żółciowy. To triada wątrobowa.',
-  'Trzy struktury idące razem przez przestrzeń wrotną to triada. Są to: międzypłacikowa gałąź żyły wrotnej, gałąź tętnicy wątrobowej oraz przewód żółciowy (jeden albo dwa). Dwie pierwsze doprowadzają krew do płacika, trzeci wywozi żółć w przeciwną stronę. Na zdjęciu mikroskopowym triada leży zaraz obok płacika, a w tej samej przestrzeni bywa widoczne jeszcze małe naczynie chłonne. Jeśli w preparacie widzisz taki zestaw w kępce tkanki łącznej, to jesteś na obwodzie płacika; samotna żyłka bez towarzyszy to raczej żyła środkowa.',
+  'Trzy struktury idące razem przez przestrzeń wrotną to triada. Są to: międzypłacikowa gałąź żyły wrotnej, gałąź tętnicy wątrobowej oraz przewód żółciowy (jeden albo dwa). Dwie pierwsze doprowadzają krew do płacika, trzeci wywozi żółć w przeciwną stronę. Triady leżą w tkance łącznej na obwodzie płacika, a w samym jego środku jest żyła środkowa. Gdy więc w preparacie widzisz żyłkę, tętniczkę i przewodzik razem w kępce tkanki łącznej, jesteś na brzegu płacika. W tej samej przestrzeni bywa jeszcze niewielkie naczynie chłonne.',
   'Trzy rurki obok siebie biegną w głąb, każda w swoim rytmie: żyłka płynie spokojnie, tętniczka pulsuje, a w przewodziku płynie złoty blask w przeciwnym kierunku.',
   poz=dict(s=26), punkty=['żyła międzypłacikowa (gałąź żyły wrotnej)', 'tętnica międzypłacikowa (gałąź tętnicy wątrobowej)', 'międzypłacikowy przewód żółciowy (1–2)'],
   polacz=['k-16-zyla-miedzyplacikowa', 'k-16-tetnica-miedzyplacikowa', 'k-16-przewod-zolciowy-mp'])
@@ -115,13 +117,13 @@ J('k-16-triada', PWR, 'wrotna', 'sciana', 'Miejsce, gdzie widać jednocześnie t
 J('k-16-zyla-miedzyplacikowa', PWR, 'wrotna', 'sciana', 'Ściana żyłki wrotnej po lewej stronie',
   'Żyłka wrotna: krew z jelit', 'vena interlobularis', 'Interlobular vein', '360, 362',
   'To gałązka żyły wrotnej. Niesie krew pełną tego, co wchłonęło jelito, ale mało w niej tlenu.',
-  'Ta szeroka, cienkościenna rura to międzypłacikowa gałąź żyły wrotnej. Krew, która w niej płynie, przybywa prosto z naczyń żołądka, jelit i śledziony. Jest więc bogata w substancje wchłonięte z pokarmu, ale uboga w tlen, bo już raz oddała go po drodze. To z niej pochodzi większość krwi płynącej przez wątrobę, około trzech czwartych. Krótkie odgałęzienia tej żyłki wchodzą do płacika i rozlewają krew po zatokach. Dzięki temu cukry, aminokwasy i toksyny z jelit najpierw spotykają hepatocyty, a dopiero potem reszta ciała.',
+  'Ta szeroka, cienkościenna rura to międzypłacikowa gałąź żyły wrotnej. Krew, która w niej płynie, przybywa prosto z naczyń żołądka, jelit i śledziony. Jest więc bogata w substancje wchłonięte z pokarmu, ale uboga w tlen, bo już raz oddała go po drodze. To z niej pochodzi większość krwi płynącej przez wątrobę, około trzech czwartych. Krótkie odgałęzienia tej żyłki wchodzą do płacika i rozlewają krew po zatokach. Dzięki temu cukry, aminokwasy i toksyny z jelit najpierw spotykają hepatocyty, a dopiero potem trafiają do reszty ciała.',
   'Duża, fioletowa rura z cienką ścianą, przez którą widać płynące powoli krwinki i jasne cząstki pokarmowe; na końcu rozgałęzia się ku zatokom.',
   poz=dict(s=36), polacz=['k-16-krew-watroby', 'k-16-zyla-wrotna-mp'])
 
 J('k-16-tetnica-miedzyplacikowa', PWR, 'wrotna', 'sciana', 'Tętniczka po prawej stronie',
   'Tętniczka: dostawa tlenu', 'arteria interlobularis', 'Interlobular artery', '360, 363',
-  'Ta mała, pulsująca rurka to gałąź tętnicy wątrobowej. Przynosi tylko ćwierć krwi wątroby, ale za to tlen.',
+  'Ta mała, pulsująca rurka to gałąź tętnicy wątrobowej. Cała tętnica daje tylko ćwierć krwi wątroby, ale to ona dostarcza tlen.',
   'Obok dużej żyłki biegnie mała tętniczka, gałąź tętnicy wątrobowej. Jest węższa, ale za to przynosi to, czego żyłce brakuje: tlen. Cała tętnica wątrobowa daje około jednej czwartej krwi dopływającej do wątroby. Jej odgałęzienia też wpadają do zatok płacika i tam krew tętnicza miesza się z żylną. Komórki położone najbliżej tego dopływu mają więc najlepsze warunki tlenowe; dalsze muszą sobie radzić z resztkami. Właśnie z tego rozkładu tlenu wynikają strefy gronka, które zobaczysz w środku płacika.',
   'Czerwona rurka z pierścieniami mięśni gładkich w ścianie, rytmiczne skurcze i jasne krwinki pędzące szybciej niż w żyłce; lekka poświata tlenu.',
   poz=dict(s=43), polacz=['k-16-zatoki', 'k-16-strefa-1'])
@@ -129,14 +131,14 @@ J('k-16-tetnica-miedzyplacikowa', PWR, 'wrotna', 'sciana', 'Tętniczka po prawej
 J('k-16-przewod-zolciowy-mp', PWR, 'wrotna', 'sciana', 'Przewodzik żółciowy u góry',
   'Przewodzik żółciowy: trzeci z triady', 'ductus bilifer interlobularis', 'Interlobular bile duct', '360, 363',
   'Jeden albo dwa małe przewody z sześciennym nabłonkiem. W nich żółć zbiera się z płacika i płynie dalej, przeciwnie do krwi.',
-  'Ten okrągły, złotawy kanalik to przewód żółciowy międzypłacikowy. W przestrzeni wrotnej leży jeden lub dwa takie przewody, a każdy wyściela nabłonek z niskich, sześciennych komórek. Należą do układu, który odprowadza żółć z wątroby, czyli do początku drogi do dwunastnicy. Zauważ kontrast: z żyłki i tętniczki krew wpływa do płacika, a przewód żółciowy zabiera płyn na zewnątrz. Ta sama przestrzeń obsługuje więc ruch w obie strony, jak skrzyżowanie z dwoma pasami jadącymi w przeciwnych kierunkach.',
+  'Ten okrągły, złotawy przewodzik to przewód żółciowy międzypłacikowy. W przestrzeni wrotnej leży jeden lub dwa takie przewody, a każdy wyściela nabłonek z niskich, sześciennych komórek. Należą do układu, który odprowadza żółć z wątroby, czyli do początku drogi do dwunastnicy. Zauważ kontrast: z żyłki i tętniczki krew wpływa do płacika, a przewód żółciowy zabiera płyn na zewnątrz. Ta sama przestrzeń obsługuje więc ruch w obie strony, jak skrzyżowanie z dwoma pasami jadącymi w przeciwnych kierunkach.',
   'Niski pierścień sześciennych komórek z jasnym światłem, w którym połyskuje żółć płynąca w przeciwną stronę niż krew w sąsiednich naczyniach.',
   poz=dict(s=50), polacz=['k-16-hering', 'k-16-prad-zolci'])
 
 J('k-16-chlonka', PWR, 'wrotna', 'sciana', 'Delikatne przejście obok naczyń, pod sklepieniem',
   'Naczynia chłonne i nerwy w przestrzeni wrotnej', 'vasa lymphatica et nervi', 'Lymphatic vessels and nerve fibres', '360–361',
   'Obok triady w większości przestrzeni wrotnych biegną też naczynia limfatyczne i włókna nerwowe.',
-  'Triada nie jest całą załogą przestrzeni wrotnej. W większości takich przestrzeni są jeszcze naczynia limfatyczne oraz włókna nerwowe. Na zdjęciu mikroskopowym naczynie chłonne to mały, cienki otwór z prawie pustym wnętrzem, leżący tuż obok żyłki, tętniczki i przewodu. To właśnie dlatego podręcznik przy triadzie wymienia je osobno: nie należą do samej trójki, ale dzielą z nią tę samą kępkę tkanki łącznej. Jeśli uczysz się rozpoznawać preparat, patrz najpierw na trzy duże struktury, a potem szukaj czwartej, słabiej widocznej.',
+  'Triada nie jest całą załogą przestrzeni wrotnej. W większości takich przestrzeni są jeszcze naczynia limfatyczne, czyli chłonne, oraz włókna nerwowe. Do triady ich nie zaliczamy, bo tworzą ją tylko trzy rurki: żyłka wrotna, tętniczka i przewód żółciowy. Dzielą z nią jednak tę samą kępkę tkanki łącznej. Naczynie chłonne jest niewielkie i biegnie tuż obok tamtej trójki. Chłonka opuszcza wątrobę przez wnękę, tę samą bramę, którą wchodzi krew i wychodzi żółć.',
   'Cienkie, prawie przezroczyste naczynie z jasnym płynem płynącym spokojnie ku wrotom, a obok kilka delikatnych żółtych nitek nerwów, lekko pobłyskujących.',
   poz=dict(s=57), polacz=['k-16-triada'])
 
@@ -144,14 +146,14 @@ J('k-16-chlonka', PWR, 'wrotna', 'sciana', 'Delikatne przejście obok naczyń, p
 J('k-16-zyla-wrotna-mp', ZR, 'zrazik', 'wejscie', 'Żyłka wrotna na obwodzie płacika, gdzie krew wpada do zatok',
   'Krew wlewa się do płacika', 'venae et arteriae interlobulares', 'Interlobular vessels', '360–361',
   'Tu krótkie gałązki obu naczyń triady, żyłki wrotnej i tętniczki, wlewają krew do zatok płacika.',
-  'Jesteś na obwodzie płacika. Tu gałązki dwóch naczyń z triady, żyły wrotnej i tętnicy wątrobowej, rozdzielają się na krótkie odnogi i wpuszczają swoją krew do zatok, czyli sinusoidów. Od tego miejsca obie krwie płyną razem i mieszają się w tych samych korytarzach. Dalej korytarze prowadzą ku środkowi, do żyły środkowej. To kierunek, w którym będziesz teraz szedł: od dostawy, przez przetwórnię, do odbioru. Pamiętaj, że z żółcią jest odwrotnie, ona płynie od środka ku obwodowi.',
+  'Jesteś na obwodzie płacika. Tu gałązki dwóch naczyń z triady, żyły wrotnej i tętnicy wątrobowej, rozdzielają się na krótkie odnogi i wpuszczają swoją krew do zatok, czyli sinusoidów. Od tego miejsca krew z obu naczyń płynie razem i miesza się w tych samych korytarzach. Dalej korytarze prowadzą ku środkowi, do żyły środkowej. To kierunek, w którym będziesz teraz szedł: od dostawy, przez przetwórnię, do odbioru. Pamiętaj, że z żółcią jest odwrotnie, ona płynie od środka ku obwodowi.',
   'Fioletowa żyłka i czerwona nitka tętnicza rozpływają się w szeroką sieć korytarzy; dwa strumienie krwinek o różnych odcieniach stykają się i mieszają, płynąc w głąb.',
   polacz=['k-16-zatoki', 'k-16-kierunek-krwi'])
 
 J('k-16-krew-watroby', ZR, 'zrazik', 'sciana', 'Szeroka zatoka przy obwodzie, z mieszaną krwią',
-  'Dwie krwi wątroby: 75 i 25', 'vena portae et arteria hepatica', 'Portal vein and hepatic artery', '360',
+  'Dwa dopływy krwi: 75% i 25%', 'vena portae et arteria hepatica', 'Portal vein and hepatic artery', '338–339, 360',
   'Ok. 3/4 krwi przychodzi żyłą wrotną z żołądka, jelit i śledziony, bogata w pokarm. 1/4 to krew tętnicza z tlenem.',
-  'Wątroba dostaje krew dwoma źródłami. Trzy czwarte to krew żyły wrotnej, powstałej z naczyń żołądka, jelit i śledziony: pełna wchłoniętego pokarmu, ale z małym zapasem tlenu. Ostatnia ćwiartka to krew tętnicza, która zapewnia natlenienie. To sprawia, że wątroba jest głównym przejściem między układem trawiennym a resztą krwi. Wszystko, co jelito cienkie wchłonie, najpierw trafia tutaj, jest przerabiane, a dopiero potem rozprowadzane po ciele. Cukry, aminokwasy czy leki przechodzą więc „kontrolę na wejściu” jeszcze przed dalszą podróżą.',
+  'Wątroba dostaje krew z dwóch źródeł. Trzy czwarte to krew żyły wrotnej, powstałej z naczyń żołądka, jelit i śledziony: pełna wchłoniętego pokarmu, ale z małym zapasem tlenu. Ostatnia ćwiartka to krew tętnicza, która zapewnia natlenienie. To sprawia, że wątroba jest głównym przejściem między układem trawiennym a krwią całego ciała. To, co z jelita cienkiego trafia do krwi, na przykład cukry i aminokwasy, idzie najpierw tutaj, jest przerabiane, a dopiero potem rozprowadzane po ciele. Większość tłuszczów omija tę „kontrolę na wejściu”, bo odpływa z kosmków chłonką.',
   'Szeroki korytarz: ciemniejsze krwinki z jedną stroną i jaśniejsze z drugiej płyną razem, mieszając się; wśród nich błyszczące drobiny pokarmu.',
   tab=[['Skąd', 'Udział', 'Co niesie'], ['żyła wrotna (żołądek, jelita, śledziona)', 'ok. 75%', 'składniki odżywcze, mało tlenu'], ['tętnica wątrobowa', 'ok. 25%', 'tlen']],
   polacz=['k-16-zyla-miedzyplacikowa', 'k-16-tetnica-miedzyplacikowa'])
@@ -173,14 +175,14 @@ J('k-16-hepatocyty', ZR, 'zrazik', 'sciana', 'Blaszki komórek po obu stronach k
 J('k-16-placik', ZR, 'zrazik', 'warstwa', 'Znak na podłodze: sześciokąt z żyłą w środku',
   'Płacik wątrobowy (zrazik)', 'lobulus hepatis', 'Hepatic lobule', '360–362, 367–368',
   'Wątroba to tysiące małych płacików (ok. 0,7 × 2 mm). Blaszki komórek biegną promieniście ku żyle środkowej. Oto jeden płacik.',
-  'Płacik wątrobowy (w starszym polskim nazewnictwie: zrazik) to podstawowa jednostka czynnościowa wątroby. Ma około 0,7 na 2 mm, w przekroju wygląda jak wielokąt, a jest ich tysiące. Wewnątrz blaszki hepatocytów rozchodzą się jak szprychy od małej żyły środkowej. Na rogach leżą przestrzenie wrotne. To obraz klasyczny, tak zwany płacik anatomiczny: krew płynie od przestrzeni wrotnych ku środkowi. Ten model dobrze pokazuje, jak komórki wydzielają do krwi przepływającej obok nich różne substancje, które potem krążą po całym organizmie. Są jeszcze dwa inne sposoby patrzenia na te same komórki: płacik czynnościowy i gronko.',
+  'Płacik wątrobowy (w starszym polskim nazewnictwie: zrazik) to podstawowa jednostka czynnościowa wątroby. Ma około 0,7 na 2 mm, w przekroju wygląda jak wielokąt, a w wątrobie są ich tysiące. Wewnątrz hepatocyty tworzą setki nieregularnych blaszek, które rozchodzą się jak szprychy od małej żyły środkowej. Na rogach leżą przestrzenie wrotne. To obraz klasyczny, tak zwany płacik anatomiczny: krew płynie od przestrzeni wrotnych ku środkowi. Ten model dobrze pokazuje pracę wewnątrzwydzielniczą (endokrynną): komórki wydzielają do krwi przepływającej obok nich różne substancje, a te potem krążą po całym organizmie. Są jeszcze dwa inne sposoby patrzenia na te same komórki: płacik czynnościowy i gronko.',
   'Na podłodze świecący sześciokąt z fioletowymi punktami w rogach i niebieskim punktem w środku; czerwone smugi krwi płyną od rogów ku środkowi.',
-  tab=[['Model', 'Środek', 'Co pokazuje'], ['płacik klasyczny (anatomiczny)', 'żyła środkowa', 'wydzielanie do krwi'], ['płacik czynnościowy (wrotny)', 'przestrzeń wrotna', 'wydzielanie żółci'], ['gronko', 'naczynia między dwiema triadami', 'gradient tlenu (strefy I–III)']],
+  tab=[['Model', 'Środek', 'Co pokazuje'], ['płacik klasyczny (anatomiczny)', 'żyła środkowa', 'wydzielanie do krwi (endokrynne)'], ['płacik czynnościowy (wrotny)', 'przestrzeń wrotna', 'wydzielanie żółci (egzokrynne)'], ['gronko', 'naczynia między dwiema triadami', 'gradient tlenu (strefy I–III)']],
   polacz=['k-16-placik-czynnosciowy', 'k-16-gronko', 'k-16-zyla-srodkowa'])
 
 J('k-16-placik-czynnosciowy', ZR, 'zrazik', 'warstwa', 'Znak na podłodze: trójkąt z przestrzenią wrotną w środku',
   'Płacik czynnościowy: licząc od żółci', 'lobulus portalis', 'Portal lobule', '367–368',
-  'Gdy patrzysz na żółć, środkiem jest przestrzeń wrotna. Zbiera ona z trójkątnego obszaru, ograniczonego trzema żyłami środkowymi.',
+  'Gdy patrzysz na żółć, środkiem jest przestrzeń wrotna. Zbiera ona żółć z trójkątnego obszaru ograniczonego trzema żyłami środkowymi.',
   'Ten sam miąższ można podzielić inaczej. Żółć płynie przeciwnie niż krew, od środka klasycznych płacików na zewnątrz, i zbiera się w przewodzie żółciowym w przestrzeni wrotnej. Jeśli weźmiemy za środek właśnie ten przewód, to obszar, który on odwadnia, ma kształt mniej więcej trójkąta. Jego rogami są żyły środkowe trzech sąsiednich płacików. Tak powstaje płacik czynnościowy, zwany też wrotnym. Jest przydatny, gdy rozważamy pracę zewnątrzwydzielniczą, czyli wytwarzanie żółci, a nie oddawanie substancji do krwi.',
   'Zielonkawy trójkąt na podłodze, strzałki z trzech stron biegną do jego środka, gdzie świeci punkt przestrzeni wrotnej; w rogach trzy niebieskie punkty żył środkowych.',
   polacz=['k-16-placik', 'k-16-prad-zolci'])
@@ -195,7 +197,7 @@ J('k-16-gronko', ZR, 'zrazik', 'warstwa', 'Znak na podłodze: romb z trzema kolo
 
 J('k-16-strefa-1', ZR, 'zrazik', 'sciana', 'Ściana korytarza przy obwodzie: ciepła, jasna barwa',
   'Strefa I: komórki z pierwszej kolejki', 'zona I (periportalis)', 'Zone I (periportal)', '362, 367–368',
-  'Tu krew jest najświeższa: najwięcej tlenu i pokarmu. Te hepatocyty robią głównie rzeczy wymagające tlenu, np. produkują białka.',
+  'Tu krew jest najświeższa: najwięcej tlenu i pokarmu. Tym hepatocytom najłatwiej robić to, co wymaga tlenu, np. budować białka.',
   'Hepatocyty strefy I leżą tuż przy przestrzeni wrotnej, najbliżej tętniczki. Krew dopływa do nich jako pierwsza, z największą porcją tlenu i składników z jelit. Mogą więc korzystać z przemiany tlenowej i intensywniej niż sąsiedzi dalej budują białka. To widać po cytoplazmie: przy przestrzeniach wrotnych bywa wyraźniej zasadochłonna, bo pełno w niej szorstkiej siateczki. Pierwszeństwo ma też swoją cenę: toksyny wchłonięte w jelicie docierają właśnie do nich w pierwszej kolejności. Metaboliczna aktywność tej strefy zasadniczo różni się od aktywności komórek przy żyle środkowej.',
   'Ściany w ciepłym, pomarańczowym świetle; komórki z gęstymi fioletowymi płatami siateczki szorstkiej; na granicy strefy jeden świetlisty pas na podłodze.',
   polacz=['k-16-rer', 'k-16-kierunek-krwi'])
@@ -215,16 +217,16 @@ J('k-16-strefa-3', ZR, 'zrazik', 'sciana', 'Komórki przy żyle środkowej, przy
   polacz=['k-16-zyla-srodkowa', 'k-16-stluszczenie'])
 
 J('k-16-kierunek-krwi', ZR, 'zrazik', 'sciana', 'Korytarz z wyraźnym prądem osocza ku środkowi',
-  'Krew płynie zawsze do środka', 'circulatio lobuli', 'Direction of blood flow', '362',
+  'Krew płynie zawsze do środka', '', 'Direction of blood flow', '362',
   'Krew zawsze biegnie od obwodu płacika do żyły środkowej. Dlatego to komórki na brzegu jako pierwsze dostają tlen, pokarm i toksyny.',
-  'W płaciku krew ma jeden kierunek: od przestrzeni wrotnych na obwodzie do żyły w środku. Wszystko, co przyniosła z jelit, czyli tlen, produkty przemiany i substancje toksyczne albo obojętne, spotyka najpierw komórki na obwodzie, a dopiero potem te bliżej środka. Dzięki temu można zrozumieć, dlaczego hepatocyty okołowrotne i centralne (centrolobularne) różnią się funkcjami. Podążaj za prądem, a zobaczysz, jak z każdym krokiem krew staje się „uboższa”. Pamiętaj: żółć robi dokładnie odwrotnie.',
+  'W płaciku krew ma jeden kierunek: od przestrzeni wrotnych na obwodzie do żyły w środku. Tlen i metabolity, a także to, co do krwi wchłonęły jelita (szkodliwe czy obojętne), docierają najpierw do komórek na brzegu, a dopiero potem do tych bliżej środka. To częściowo tłumaczy, dlaczego hepatocyty okołowrotne i centralne (centrolobularne) różnią się funkcjami. Podążaj za prądem, a zobaczysz, jak z każdym krokiem krew staje się „uboższa”. Pamiętaj: żółć robi dokładnie odwrotnie.',
   'Strzałki-smugi z jasnych kropel płyną w stronę środka; krwinki zwalniają i ciemnieją; obok zielonozłote nitki żółci biegną pod prąd.',
   polacz=['k-16-prad-zolci', 'k-16-strefa-1'])
 
 J('k-16-zyla-srodkowa', ZR, 'zrazik', 'sciana', 'Komora w samym środku płacika',
   'Żyła środkowa: meta podróży krwi', 'vena centralis', 'Central vein', '362–363',
-  'Do tej żyłki wpadają zatoki ze wszystkich stron. Dalej żyłki łączą się w coraz większe, aż w żyły wątrobowe i żyłę główną dolną.',
-  'Żyła środkowa to mała żyła w samym centrum płacika. Uchodzą do niej zatoki ze wszystkich stron, dlatego blaszki hepatocytów wyglądają, jakby wychodziły z niej jak promienie. Jej śródbłonek opiera się na bardzo cienkiej warstwie włóknistej tkanki łącznej i ma w ścianie więcej kolagenu niż zatoki, które do niej wpadają, dlatego barwi się wyraźniej w barwieniu Mallory’ego. Żyły środkowe z kolejnych płacików zbiegają się w większe żyły, a te ostatecznie w co najmniej dwie duże żyły wątrobowe, uchodzące do żyły głównej dolnej. Tędy przerobiona krew wraca do krwiobiegu.',
+  'Do tej żyłki wpadają zatoki ze wszystkich stron. Dalej żyłki łączą się w coraz większe, aż w żyły wątrobowe. Te wpadają do żyły głównej dolnej.',
+  'Żyła środkowa to mała żyła w samym centrum płacika. Uchodzą do niej zatoki ze wszystkich stron, dlatego blaszki hepatocytów wyglądają, jakby wychodziły z niej jak promienie. Jej śródbłonek opiera się na bardzo cienkiej warstwie włóknistej tkanki łącznej, a cała jej ściana ma więcej kolagenu niż zatoki, które do niej wpadają. Żyły środkowe z kolejnych płacików zbiegają się w większe żyły, a te ostatecznie w co najmniej dwie duże żyły wątrobowe, uchodzące do żyły głównej dolnej. Tędy przerobiona krew wraca do krwiobiegu.',
   'Okrągła, fioletowa komora z gładką ścianą i delikatnymi włóknami, z wielu stron dopływają strumienie krwi; na górze otwiera się większy kanał odpływowy.',
   polacz=['k-16-zatoki', 'k-16-strefa-3'])
 
@@ -261,13 +263,13 @@ J('k-16-kupffer', ZR, 'zrazik', 'komorka', 'Duża komórka żerna rozpięta w ś
 J('k-16-srodblonek-okienka', ZA, 'zatoka', 'wejscie', 'Pod dachem śródbłonka z okienkami',
   'Śródbłonek z okienkami: sito zatoki', 'endothelium fenestratum', 'Fenestrated endothelium', '361, 364',
   'Nad głową masz cienki, dziurawy śródbłonek: pory zebrane w grupki. Przez nie osocze wpływa do szczeliny przy hepatocytach.',
-  'Ściana sinusoidu jest nadzwyczaj przepuszczalna. Komórki śródbłonka są bardzo cienkie, a w ich cytoplazmie widać grupy otworków, czyli okienek; w mikroskopie skaningowym wyglądają jak sito. Ściana jest przy tym nieciągła. Na zewnątrz leży jedynie skąpa błona podstawna i włókna siateczkowe, a tłumacz dodaje, że u człowieka błony podstawnej w tym miejscu w ogóle nie ma. Dlatego płynna część krwi, czyli osocze, swobodnie wychodzi z zatoki i dociera aż do powierzchni hepatocytów, a krwinki zostają w korytarzu. Przez te dziurki można się przecisnąć i zajrzeć pod spód.',
+  'Ściana sinusoidu jest nadzwyczaj przepuszczalna. Komórki śródbłonka są bardzo cienkie, a w ich cytoplazmie widać grupy otworków, czyli okienek; w mikroskopie skaningowym wyglądają jak sito. Ściana jest przy tym nieciągła. Na zewnątrz leżą jedynie włókna siateczkowe i skąpa błona podstawna, a u człowieka tej błony nie ma tu wcale. Dlatego płynna część krwi, czyli osocze, swobodnie wychodzi z zatoki i dociera aż do powierzchni hepatocytów, a krwinki zostają w korytarzu. Przez te dziurki można się przecisnąć i zajrzeć pod spód.',
   'Cienki, lekko przezroczysty sufit z grupkami okrągłych otworków, przez które wpada ciepłe światło i przesuwają się cienie krwinek; maskotka może przejść przez większe okienko.',
   poz=dict(s=14), polacz=['k-16-przestrzen-dissego', 'k-16-zwloknienie'])
 
 J('k-16-przestrzen-dissego', ZA, 'zatoka', 'warstwa', 'W szczelinie, na lesie mikrokosmków',
   'Przestrzeń Dissego: kąpiel dla komórek', 'spatium perisinusoideum', 'Perisinusoidal space (Disse)', '361, 364–365',
-  'Stoisz w wąskiej szczelinie między śródbłonkiem a hepatocytem. Pełna osocza, a pod łapkami las krótkich mikrokosmków komórki.',
+  'Stoisz w wąskiej szczelinie między śródbłonkiem a hepatocytem. Pełno w niej osocza, a pod łapkami masz las nieregularnych mikrokosmków komórki.',
   'Przestrzeń okołozatokowa, zwana też przestrzenią Dissego, to bardzo wąska szpara oddzielająca śródbłonek zatoki od hepatocytów. Prawie całą zajmują nieregularne mikrokosmki, które wysuwają się z powierzchni komórki i są obmywane przez osocze. Dzięki temu hepatocyt ma ogromną powierzchnię kontaktu z krwią, choć wcale nie dotyka krwinek. W tej szczelinie mieszkają też komórki gwiaździste. W mikroskopie elektronowym widać tu kolejno: światło zatoki, okienkowaty śródbłonek, przestrzeń z mikrokosmkami i dopiero cytoplazmę hepatocytu.',
   'Niska komora: pod nogami miękki dywan z palczastych mikrokosmków uginających się pod maskotką, nad głową cienki sufit z okienkami; jasny, przepływający płyn osocza.',
   poz=dict(s=30), polacz=['k-16-wymiana', 'k-16-gwiazdziste'])
@@ -282,7 +284,7 @@ J('k-16-gwiazdziste', ZA, 'zatoka', 'komorka', 'Przy ciele komórki gwiaździste
 J('k-16-witamina-a', ZA, 'zatoka', 'komorka', 'Wnętrze komórki Ito: złote krople',
   'Złote krople: magazyn witaminy A', 'vitaminum A', 'Vitamin A storage', '360, 362, 365',
   'W małych kroplach tłuszczu komórki gwiaździste trzymają witaminę A i jej estry, a także inne witaminy rozpuszczalne w tłuszczach.',
-  'Te złote kuleczki to krople lipidów w komórkach Ito. Przechowują witaminę A, także w postaci estrów, oraz inne witaminy rozpuszczalne w tłuszczach. To jedno z zadań magazynowych wątroby, obok cukru, triglicerydów i żelaza. Choć komórek gwiaździstych jest dużo, w zwykłym preparacie łatwo je przegapić, bo kropelki giną wśród sąsiednich struktur. Na skrawku półcienkim przy barwieniu PT widać je lepiej, w wąskiej przestrzeni między śródbłonkiem a hepatocytami.',
+  'Te złote kuleczki to krople lipidów w komórkach Ito. Przechowują witaminę A, także w postaci estrów, oraz inne witaminy rozpuszczalne w tłuszczach. To jedno z zadań magazynowych wątroby, obok cukru, triglicerydów i żelaza. Komórki gwiaździste leżą w wąskiej przestrzeni między śródbłonkiem a hepatocytami. Choć jest ich dużo, w rutynowo barwionym preparacie trudno je zauważyć. Magazyn to zresztą nie jedyna ich praca: wytwarzają też składniki macierzy pozakomórkowej.',
   'Kilka dużych, okrągłych, złocistych kropel w przezroczystej komórce; światło rozprasza się w nich jak w miodzie, maskotka może je trącać.',
   poz=dict(s=68), polacz=['k-16-gwiazdziste', 'k-16-watroba-funkcje'])
 
@@ -295,17 +297,17 @@ J('k-16-wymiana', ZA, 'zatoka', 'warstwa', 'Przy domenie podstawno-bocznej hepat
 
 J('k-16-zwloknienie', ZA, 'zatoka', 'warstwa', 'Gęstsze włókna zatykające szczelinę',
   'W klinice: włókna w przestrzeni Dissego', 'fibrosis hepatis', 'Liver fibrosis', '365',
-  'Gdy w szczelinie przybywa włókien, komórki tracą kontakt z krwią. Wątroba przestaje oddawać do krwi to, czego ciało potrzebuje.',
-  'Włóknienie, typowe dla marskości, polega na nadmiernym wytwarzaniu tkanki łącznej. Ta może wypełnić przestrzeń okołozatokową, czyli akurat miejsce, przez które hepatocyt rozmawia z krwią. Wtedy wymiana substancji między komórkami a zatokami się urywa. Skutkiem jest to, że wątroba nie oddaje do krwi tego, co wytworzyła. Stąd mogą wynikać zaburzenia krzepnięcia krwi, zbyt mała ilość albumin w osoczu (hipoalbuminemia) i inne choroby. Dlatego tak ważne jest, by ta szczelina pozostała drożna.',
+  'Gdy w szczelinie przybywa włókien, komórki mogą stracić kontakt z krwią. Wątroba może wtedy przestać oddawać do niej to, czego ciało potrzebuje.',
+  'Włóknienie, typowe dla marskości, polega na nadmiernym wytwarzaniu tkanki łącznej. Ta może wypełnić przestrzeń okołozatokową, czyli akurat miejsce, przez które hepatocyt rozmawia z krwią. Wtedy wymiana substancji między komórkami a zatokami bywa zakłócona. Jeśli wątroba nie może oddać do krwi tego, co wytworzyła, mogą się pojawić zaburzenia krzepnięcia krwi, zbyt mała ilość albumin w osoczu (hipoalbuminemia) i inne choroby. Dlatego tak ważne jest, by ta szczelina pozostała drożna.',
   'Grube, gęste pasma kolagenu wypełniają szparę, mikrokosmki są przygniecione, maskotka musi się przeciskać; strumień osocza ledwo cieknie.',
-  poz=dict(s=97), klin='Włókna wypełniające przestrzeń Dissego blokują wymianę hepatocyt–zatoka; skutki: zaburzenia krzepnięcia, hipoalbuminemia i inne.',
+  poz=dict(s=97), klin='Włókna wypełniające przestrzeń Dissego mogą zakłócać wymianę hepatocyt–zatoka; możliwe skutki: zaburzenia krzepnięcia, hipoalbuminemia i inne.',
   polacz=['k-16-marskosc', 'k-16-gwiazdziste'])
 
 # ================= WNĘTRZE HEPATOCYTU =================
 J('k-16-hepatocyt-wnetrze', HE, 'hepatocyt', 'wejscie', 'Wielka hala: wnętrze jednej komórki',
-  'Wnętrze hepatocytu: fabryka od środka', 'hepatocytus', 'Hepatocyte', '360, 364–366',
+  'Wnętrze hepatocytu: fabryka od środka', 'hepatocytus', 'Hepatocyte', '360, 364–367',
   'Jesteś w hepatocycie. Jego budowa zdradza, ile ma pracy: siateczki, mitochondria, aparaty Golgiego, glikogen, krople tłuszczu i lizosomy.',
-  'Ta hala to jeden hepatocyt. Sposób, w jaki wątroba jest zbudowana i ukrwiona, pozwala mu pracować na dwa fronty: wydzielać do przewodów i oddawać do krwi. Ta wielozadaniowość ma ślad w budowie. Dookoła widać rozbudowaną siateczkę śródplazmatyczną szorstką, gęstą gładką z cewkowatych pęcherzyków, mnóstwo mitochondriów, aparaty Golgiego, ziarenka glikogenu, kropelki lipidów, peroksysomy, a na schemacie w książce także lizosomy. Jądro (czasem dwa) zajmuje środek. Idź po kolei: każde miejsce tłumaczy, co dana część robi.',
+  'Ta hala to jeden hepatocyt. Sposób, w jaki wątroba jest zbudowana i ukrwiona, pozwala mu pracować na dwa fronty: wydzielać żółć do przewodów (egzokrynnie) i oddawać substancje do krwi (endokrynnie). Ta wielozadaniowość ma ślad w budowie. Dookoła widać rozbudowaną siateczkę śródplazmatyczną szorstką, obfitą siateczkę gładką z cewkowatych pęcherzyków, mnóstwo mitochondriów, aparaty Golgiego, ziarenka glikogenu, kropelki lipidów, peroksysomy i lizosomy. Jądro (czasem dwa) zajmuje środek. Idź po kolei: każde miejsce tłumaczy, co dana część robi.',
   'Ogromna, ciepło oświetlona komora z siecią cienkich włókien pod błoną; pośrodku wielkie jądro, dookoła stosy błon, rurki, owale mitochondriów i kolorowe kuleczki, wszystko w powolnym ruchu.',
   poz=dict(s=8), polacz=['k-16-rer', 'k-16-ser', 'k-16-mitochondria'])
 
@@ -317,7 +319,7 @@ J('k-16-rer', HE, 'hepatocyt', 'sciana', 'Stosy zakrzywionych błon usianych ryb
   poz=dict(s=15), polacz=['k-16-golgi', 'k-16-strefa-1'])
 
 J('k-16-glikogen', HE, 'hepatocyt', 'sciana', 'Rozetki glikogenu i krople tłuszczu',
-  'Magazyn: cukier i tłuszcz na później', 'glycogenum', 'Glycogen and lipid droplets', '360, 365–366',
+  'Magazyn: cukier i tłuszcz na później', 'glycogenum', 'Glycogen and lipid droplets', '360, 366–367',
   'Ziarna glikogenu to zapas cukru, kropelki to triglicerydy. Gdy ciało potrzebuje glukozy, komórka rozkłada zapas i oddaje ją do krwi.',
   'Jeśli krew przynosi dużo glukozy, hepatocyt pobiera ją z przestrzeni okołozatokowej i układa w ziarna glikogenu. Kiedy organizm zgłasza zapotrzebowanie, proces idzie w drugą stronę i glukoza wraca do krwi. Obok ziarenek leżą małe krople lipidów, czyli czasowy magazyn triglicerydów. Pamiętaj też, że wątroba potrafi budować glukozę od nowa z aminokwasów, co nazywa się glukoneogenezą. Zapas rośnie więc, gdy cukru jest pod dostatkiem, a maleje, gdy go brakuje.',
   'Grona małych, różowych rozetek i kilka dużych, gładkich kropel; co jakiś czas część rozetek rozpada się na świecące punkty, które uciekają ku ścianie przy zatoce.',
@@ -332,14 +334,14 @@ J('k-16-jadra', HE, 'hepatocyt', 'sciana', 'Przy dwóch wielkich kulach jąder',
 
 J('k-16-ser', HE, 'hepatocyt', 'sciana', 'Plątanina cienkich rurek',
   'Siateczka gładka: oczyszczalnia', 'reticulum endoplasmicum nongranulosum', 'Smooth endoplasmic reticulum', '365–366',
-  'Plątanina rurek bez rybosomów odtruwa: utlenia, metyluje i sprzęga sterydy, leki i bilirubinę. Potem wydala je z żółcią.',
-  'Siateczka gładka (SER) jest w hepatocycie obfita i rozłożona dość równo. Jej enzymy biotransformują i odtruwają substancje z krwi: utleniają, metylują i sprzęgają między innymi sterydy, barbiturany, leki przeciwhistaminowe i przeciwdrgawkowe. Produkty zwykle wychodzą z żółcią. Długie stosowanie takich leków może zwiększać ilość SER, a wraz z nią zdolność odtruwania. Inne enzymy, transferazy glukuronylowe, przyłączają do bilirubiny kwas glukuronowy; powstaje forma lepiej rozpuszczalna w wodzie i łatwiejsza do wydalenia. Część składników żółci też powstaje właśnie tutaj.',
+  'Plątanina rurek odtruwa: utlenia, metyluje i sprzęga sterydy oraz leki, a bilirubinę łączy z glukuronianem. Produkty zwykle odpływają z żółcią.',
+  'Siateczka gładka (SER) jest w hepatocycie obfita i rozłożona dość równo. Jej enzymy biotransformują i odtruwają substancje z krwi: utleniają, metylują i sprzęgają między innymi sterydy, barbiturany, leki przeciwhistaminowe i przeciwdrgawkowe. Produkty zwykle wychodzą z żółcią. Długie stosowanie takich leków może zwiększać ilość SER, a wraz z nią zdolność odtruwania. Inne enzymy, transferazy glukuronylowe, przyłączają do bilirubiny kwas glukuronowy; powstaje forma lepiej rozpuszczalna w wodzie i łatwiejsza do wydalenia. Przez te rurki przechodzą też kwasy żółciowe pobrane z przestrzeni okołozatokowej: enzymy je przerabiają, a komórka wydziela je do kanalików. Część składników żółci powstaje właśnie tutaj.',
   'Gęsta sieć wąskich, rozgałęzionych rurek w błękitnym świetle; do środka wpływają ciemne kuleczki, a wypływają jaśniejsze, w stronę kanalika.',
   poz=dict(s=30), polacz=['k-16-zoltaczka', 'k-16-sklad-zolci'])
 
 J('k-16-mitochondria', HE, 'hepatocyt', 'sciana', 'Wśród licznych podłużnych mitochondriów',
   'Mitochondria: elektrownie', 'mitochondrion', 'Mitochondrion', '360, 367',
-  'Setki mitochondriów dają energię na całą tę robotę i sprawiają, że cytoplazma hepatocytu jest tak różowa w barwieniu HE.',
+  'Liczne mitochondria dają energię na całą tę robotę i sprawiają, że cytoplazma hepatocytu jest tak różowa w barwieniu HE.',
   'Cytoplazma hepatocytu jest kwasochłonna, czyli różowa po barwieniu HE, bo jest w niej bardzo dużo mitochondriów. To one dostarczają energii wszystkim zadaniom, które wątroba wykonuje naraz: budowaniu białek, wytwarzaniu żółci, odtruwaniu czy przemianom cukrów i tłuszczów. Bez tych elektrowni żadna z linii produkcyjnych nie ruszy. W mikroskopie elektronowym wyglądają jak gęsto upakowane owale z wewnętrznymi grzebieniami, rozrzucone między błonami siateczek.',
   'Dziesiątki podłużnych, ciepłoczerwonych owali z pofałdowanym wnętrzem, pulsujących lekko; od nich rozchodzą się świetliste iskierki energii.',
   poz=dict(s=35), polacz=['k-16-hepatocyt-wnetrze'])
@@ -354,7 +356,7 @@ J('k-16-peroksysomy', HE, 'hepatocyt', 'komorka', 'Małe kulki z ciemnym rdzenie
 J('k-16-golgi', HE, 'hepatocyt', 'sciana', 'Stosy płaskich miseczek',
   'Aparaty Golgiego: pakowalnia', 'apparatus golgiensis', 'Golgi apparatus', '367',
   'W hepatocycie aparatów Golgiego jest wiele. Przygotowują zarówno białka dla krwi, jak i składniki żółci.',
-  'Hepatocyt ma nie jeden, lecz wiele kompleksów aparatu Golgiego. To taka pakowalnia i sortownia, która bierze udział w przygotowaniu dwóch rodzajów towaru. Pierwszy to białka osocza, świeżo powstałe w siateczce szorstkiej, które dalej wędrują ku zatoce. Drugi to składniki żółci, które mają trafić na przeciwną stronę komórki, do kanalika. Jeden narząd w komórce obsługuje więc obie drogi: do krwi i do dróg żółciowych. To dobrze pokazuje, dlaczego hepatocyt potrzebuje tak dużo tych stosików.',
+  'Hepatocyt ma nie jeden, lecz wiele kompleksów aparatu Golgiego. To taka pakowalnia i sortownia, która bierze udział w przygotowaniu dwóch rodzajów towaru. Pierwszy to białka osocza, świeżo powstałe w siateczce szorstkiej, które dalej wędrują ku zatoce. Drugi to składniki żółci, które mają trafić na przeciwną stronę komórki, do kanalika. Jedno organellum obsługuje więc obie drogi: do krwi i do dróg żółciowych. To dobrze pokazuje, dlaczego hepatocyt potrzebuje tak dużo tych stosików.',
   'Ułożone piętrami płaskie, lekko wygięte dyski; od ich brzegów odrywają się pęcherzyki, jedne płyną ku zatoce, drugie ku kanalikowi.',
   poz=dict(s=43), polacz=['k-16-rer', 'k-16-kanalik-zolciowy'])
 
@@ -414,7 +416,7 @@ J('k-16-prad-zolci', KA, 'kanalik', 'sciana', 'Środek nurtu żółci w kanaliku
 # ================= PRZEWÓD ŻÓŁCIOWY WSPÓLNY (w drodze do dwunastnicy) =================
 J('k-16-bilirubina-droga', 'przewod-zolciowy', 'zolc', 'sciana', 'Górny odcinek przewodu żółciowego wspólnego, w drodze ku dwunastnicy',
   'Dalszy los bilirubiny: stolec, mocz i powrót', 'circulatio enterohepatica', 'Enterohepatic circulation', '365',
-  'W jelicie bakterie przerabiają bilirubinę na inne barwniki. Część wraca do wątroby, reszta barwi stolec i mocz.',
-  'Po wydzieleniu z żółcią bilirubina trafia do dwunastnicy. Tam w grę wchodzą bakterie jelitowe: przekształcają ją w inne barwne związki. Część z nich błona śluzowa jelit wchłania z powrotem. Wracają wtedy do wątroby i są znów wydzielane z żółcią (to krążenie jelitowo-wątrobowe) albo wydalane przez nerki z moczem. To właśnie pochodne bilirubiny odpowiadają za charakterystyczny kolor stolca i moczu. Jeden barwnik ma więc długą wycieczkę: krwinka, śledziona, wątroba, jelito i z powrotem.',
+  'W jelicie bakterie przerabiają bilirubinę na inne barwniki. Część wchłania się i wraca do wątroby. Te barwniki nadają kolor stolcowi i moczowi.',
+  'Po wydzieleniu z żółcią bilirubina trafia do dwunastnicy. Tam w grę wchodzą bakterie jelitowe: przekształcają ją w inne barwne związki. Część z nich błona śluzowa jelit wchłania z powrotem. Wracają wtedy do wątroby, tam są ponownie przekształcane i znów wydzielane z żółcią (to krążenie jelitowo-wątrobowe) albo wydalane przez nerki z moczem. To właśnie pochodne bilirubiny odpowiadają za charakterystyczny kolor stolca i moczu. Jeden barwnik ma więc długą wycieczkę: krwinka, śledziona, wątroba, jelito i z powrotem.',
   'Złocisty strumień płynie w stronę jelita; na małym drogowskazie na ścianie widać, jak żółty barwnik brunatnieje po spotkaniu z bakteriami i jak część kropli zawraca do wątroby.',
   poz=dict(u=.15), polacz=['k-16-bilirubina'])

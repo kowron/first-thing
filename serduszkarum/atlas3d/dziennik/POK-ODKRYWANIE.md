@@ -33,3 +33,8 @@
 - 20:50 punkty dosiewane działają (Przełyk ×2,3: 2→6 nazw); zęby ważniejsze niż ich powierzchnie; końcowe pomiary w kolejkach: cache/odkr/kolejka.sh 1–4 → f_*.log. Potem zloz_pok --strona + testy.
 - 21:05 wargi/policzek (płachty bez podłoża) i zęby za nimi nigdy naraz; pierwsze 6 nazw okolicy ma pierwszeństwo na wejściu; oglądam odkrC6, potem kolejki pomiarów 1–4 od nowa.
 - 21:48 telefon: 435 kropek, 0 na obcym, 0 w pustce (8 okolic × 3 powiększenia × 4 kierunki). Krzywa pc (×1→×4,5): Usta 6→10, Gardło 6→13, Przełyk 6→10, Żołądek 6→15. Nowe testy w testy_pok.js: odkrywanie, quiz2. Czekam na: f_naz2/f_naz3 (nazwy), f_krzt (tętnice), f_kropc; potem kolejka 4 (oddechowy), zloz_pok --strona, testy.
+- 21:59 szczypanie od całej postaci (×1…×15, naraz/łącznie): pokarmowy 10/10 → 16/29 → 13/33, tętnice 16/16 → 16/44 (przedtem 6 nazw stale do ×5,5). Silnik zbudowany; zostały: f_naz2 (Otrzewna…), f_naz3, kropki pc od nowa, oddechowy (kolejka 4), zloz_pok --strona, testy.
+- 22:03 zloz_pok.py --strona złożone na końcowym silniku; testy ruszają: cache/odkr/t/f_*.log
+- 22:12 testy_pok: odkrywanie 20/20, narządy+naczynia tel 113/113; Otrzewna: przybliżanie zdejmuje zasłonę (narządy, potem sieć robią się przejrzyste) – mierzę f_naz5; oddechowy Krtań 80% (przed 39%).
+- 22:22 Otrzewna: pola i zachyłki dostają podpis także przy przejrzystych narządach (z 8 ujęć 38/77 nazw, przedtem 18); mierzę f_naz5 i kropki pc od nowa (f_kropc).
+- 22:33 bezczynność: 0 klatek po ustaniu (bez migotania); części żeńskie nie pokazują się na mężczyźnie i odwrotnie; końcowy silnik – mierzę wszystkie kropki od nowa.

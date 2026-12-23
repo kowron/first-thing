@@ -34,6 +34,8 @@ ids = [k['id'] for k in K]
 if len(ids) != len(set(ids)):
     bledy.append('powtórzone id kart')
 obce = set()
+# karty innej części, na które wskazują fakty F (wyspy: szkice usunięte, zostały pełne karty z karty16_W.json)
+W_INNEJ = {'k-20-wyspy-gdzie', 'k-20-wyspa'}
 for p in glob.glob(os.path.join(GRA, 'tresc', 'karty*.json')):
     if os.path.basename(p) == 'karty16_F.json':
         continue
@@ -43,7 +45,7 @@ for i in ids:
     if i in obce:
         bledy.append('zderzenie id z inną częścią: ' + i)
 for r in lista:
-    if r['karta'] and r['karta'] not in ids:
+    if r['karta'] and r['karta'] not in ids and not (r['karta'] in W_INNEJ and r['karta'] in obce):
         bledy.append('fakt %s -> brak karty %s' % (r['id'], r['karta']))
     if r['karta'] is None and (r['waga'] < 3 or not r['dlaczego']):
         bledy.append('fakt %s bez karty: waga %d' % (r['id'], r['waga']))
