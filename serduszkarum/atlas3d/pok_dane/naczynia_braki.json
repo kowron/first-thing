@@ -62,5 +62,37 @@
   "od": "t-zoladkowa-lewa",
   "s": "III 319; V 377–378",
   "opis": "Od t. żołądkowej lewej, przeważnie przez więzadło wątrobowo-żołądkowe, do płata lewego wątroby; zastępuje całkowicie lub częściowo gałąź lewą t. wątrobowej właściwej. Odmiana – rysować tylko po wybraniu."
+ },
+ {
+  "id": "t-twarzowa--gg-gruczolowe",
+  "n": "gg. gruczołowe t. twarzowej",
+  "la": "rami glandulares",
+  "od": "t-twarzowa",
+  "s": "V 290",
+  "opis": "3–4 gałązki (częściowo od t. podbródkowej) do ślinianki podszczękowej."
+ },
+ {
+  "id": "t-zebodolowa-dolna--gg-zebowe",
+  "n": "gg. zębowe t. zębodołowej dolnej",
+  "la": "rami dentales",
+  "od": "t-zebodolowa-dolna",
+  "s": "III 81; V 298",
+  "opis": "Liczne krótkie gałązki wzdłuż kanału żuchwy do zębodołów, dziąseł i przez otwory szczytowe do miazgi każdego korzenia zębów dolnych."
+ },
+ {
+  "id": "t-zebodolowa-gorna-tylna--gg-zebowe",
+  "n": "gg. zębowe t. zębodołowej górnej tylnej",
+  "la": "rami dentales",
+  "od": "t-zebodolowa-gorna-tylna",
+  "s": "III 81; V 298",
+  "opis": "Kanalikami szczęki do korzeni górnych trzonowców i przedtrzonowców."
+ },
+ {
+  "id": "tt-zebodolowe-gorne-przednie--gg-zebowe",
+  "n": "gg. zębowe tt. zębodołowych górnych przednich",
+  "la": "rami dentales",
+  "od": "tt-zebodolowe-gorne-przednie",
+  "s": "III 81; V 299",
+  "opis": "Do korzeni górnych siekaczy i kłów; zespalają się z tylnymi."
  }
 ]
