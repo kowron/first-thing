@@ -1,0 +1,10 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Atlas układu pokarmowego – próba panelu</title>
+<link rel="stylesheet" href="/narz/fonts.css"><link rel="stylesheet" href="app3d.css"><style>:root{--sans:'Jakarta Var',system-ui,sans-serif;--serif:'Fraunces Var',Georgia,serif}body{margin:0;background:#eff6e9}</style>
+<body><button id="wejscie">Otwórz atlas</button><script src="schemat3d.js"></script><script src="app3d.js"></script><script src="osadzenie_pok_opcje.js"></script><script>
+/* panel z układem pokarmowym bez strony działu: node silnik/serwer3d.js → /silnik/panel_pok.html?id=p-zoladek&un=t&m=dzien&en=1&o=zoladek (dane: python3 silnik/zloz_pok.py) */
+const q=new URLSearchParams(location.search),j=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()}),skrypt=u=>new Promise((k,z)=>{const s=document.createElement('script');s.src=u;s.onload=k;s.onerror=()=>z(new Error('brak '+u));document.head.append(s)});
+if(!q.get('pamiec'))for(const k of Object.keys(localStorage))if(k.startsWith('brzuszek:'))localStorage.removeItem(k);if(!q.get('gesty'))localStorage.setItem('brzuszek:atlas:gesty2','1');if(q.get('m'))localStorage.setItem('brzuszek:atlas:a3',JSON.stringify({m:q.get('m')}));
+window.gotowe=Promise.all([j('/wyjscie_pok/atlas/atlas.json'),...['600 13px "Jakarta Var"','italic 500 11px "Jakarta Var"','650 15px "Fraunces Var"'].map(f=>document.fonts.load(f,'ąęł ab'))]).then(async([x])=>{
+window.ap=Atlas3App({...window.opcjePok(x),dane3:u=>j(u==='p'?'/wyjscie_pok/atlas/dane3d_pok.json':'/dane3d'+(u==='z'?'_zyly':'')+'.json'),cialo:'/cialo/wyjscie/',jezyk:()=>q.get('en')?'en':'la',silnik:async()=>{await(window._sil||(window._sil=skrypt('wyjscie/atlas3d.js')));return Atlas3D},otworz2D:()=>{}});
+document.getElementById('wejscie').onclick=()=>ap.otworz({});if(q.get('zamkniety'))return 1;await ap.otworz({id:q.get('id')||undefined,str:q.get('s')||undefined,okolica:q.get('o')||undefined,uklad:q.get('u')||undefined});if(q.get('un'))await ap._t.unaczynienie(q.get('un'));return 1});
+</script></body></html>

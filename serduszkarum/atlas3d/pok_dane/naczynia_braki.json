@@ -1,0 +1,50 @@
+[
+ {
+  "id": "t-zoladkowa-lewa--gg-przelykowe",
+  "n": "gg. przełykowe t. żołądkowej lewej",
+  "la": "rami oesophagei",
+  "od": "t-zoladkowa-lewa",
+  "s": "V 375",
+  "opis": "2–3 gałązki z kolana t. żołądkowej lewej wstępują przez rozwór przełykowy na dolną część przełyku; zespalają się z gałęziami przełykowymi aorty."
+ },
+ {
+  "id": "t-zoladkowa-lewa--gg-wpustowe",
+  "n": "gg. wpustowe",
+  "la": "rami cardiaci",
+  "od": "t-zoladkowa-lewa",
+  "s": "V 375",
+  "opis": "Do części wpustowej żołądka, z przodu i z tyłu; zespalają się z gałązkami żołądkowymi t. śledzionowej."
+ },
+ {
+  "id": "t-zoladkowa-lewa--gg-zoladkowe",
+  "n": "gg. żołądkowe",
+  "la": "rami gastrici",
+  "od": "t-zoladkowa-lewa",
+  "s": "V 375",
+  "opis": "Z części zstępującej na obie ściany żołądka, przednią i tylną; tworzą sieci z innymi tętnicami żołądka."
+ },
+ {
+  "id": "t-tarczowa-dolna--gg-przelykowe",
+  "n": "gg. przełykowe t. tarczowej dolnej",
+  "la": "rami oesophagei",
+  "od": "t-tarczowa-dolna",
+  "s": "III 166; V 313–314, 360",
+  "opis": "Drobne gałązki do części szyjnej przełyku; zespalają się z górnymi gałęziami przełykowymi aorty."
+ },
+ {
+  "id": "tt-jelitowe-krotkie",
+  "n": "tt. krótkie (proste) jelita",
+  "la": "aa. breves s. rectae",
+  "od": "tt-jelita-czczego-i-kretego",
+  "s": "V 382; III 264",
+  "opis": "Z wypukłości ostatniej arkady prostopadle do jelita; przy brzegu krezkowym rozdwajają się i obejmują cewę; nie zespalają się ze sobą. Najlepiej pokazać na pętli otwartej jelita czczego i krętego (brzeg krezkowy w pok/zoladek.json: p-brzeg-krezkowy)."
+ },
+ {
+  "id": "z-przelyk-splot-podsluzowy",
+  "n": "splot żylny podśluzowy przełyku",
+  "la": null,
+  "od": "z-przelykowe",
+  "s": "III 163, 166",
+  "opis": "Rysuje region zoladek jako p-przelyk-sploty-zylne (kol z); w układzie Żyły można go dołożyć jako połączenie ż. żołądkowej lewej z żż. przełykowymi."
+ }
+]

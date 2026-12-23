@@ -39,13 +39,13 @@ void main(){int nr=int(aR.w+.5);ivec2 q=ivec2(2*(nr/${KOL}),nr%${KOL});vec4 a=te
 #ifdef TYLKO_WYR
  if(max(max(a.z,a.w),b.w)<.02)g=0.;
 #endif
- vec3 p=S+K*(rp/px);vec4 e=viewMatrix*vec4(p,1.);vP=e.xyz;if(b.z>11.5)e.xyz*=1.-2.2/max(9.,length(e.xyz));vN=mat3(viewMatrix)*K;vT=mat3(viewMatrix)*Tn;vR=vec3(max(rp,.001),s,px);vA=a;vB=b;
+ vec3 p=S+K*(rp/px);vec4 e=viewMatrix*vec4(p,1.);vP=e.xyz;if(b.z>11.5&&b.z<13.5)e.xyz*=1.-2.2/max(9.,length(e.xyz));vN=mat3(viewMatrix)*K;vT=mat3(viewMatrix)*Tn;vR=vec3(max(rp,.001),s,px);vA=a;vB=b;
  gl_Position=projectionMatrix*e;if(g<=.0005)gl_Position=vec4(2.,2.,2.,1.);}`;
 const WSP = `precision highp float;precision highp int;in vec3 vN;in vec3 vT;in vec3 vP;in vec3 vR;flat in vec4 vA;flat in vec4 vB;out vec4 wy;
 uniform vec3 uZywy,uGleb,uObrysK,uTlum,uDuch,uDuchJ,uDuchT,uZloto,uPosw,uZywy2,uGleb2,uDuch2,uTlum2,uZywy3,uGleb3,uDuch3,uTlum3;uniform float uTlumM,uDuchM,uPoswM,uObrys,uImp,uImpM,uPolysk,uMgla,uKier;
 vec3 odc(vec3 a,vec3 b,vec3 c){float k=mod(vB.z,4.);return k>1.5?c:mix(a,b,k);}
-uniform vec3 uKX[6],uImpK;uniform vec2 uImpS;uniform vec4 uTnK;uniform float uTnM;
-vec3 kX(){return uKX[int(clamp(vB.z-7.5,0.,5.))];}
+uniform vec3 uKX[7],uImpK;uniform vec2 uImpS;uniform vec4 uTnK;uniform float uTnM;
+vec3 kX(){return uKX[int(clamp(vB.z-7.5,0.,6.))];}
 vec3 oZ(){return vB.z>7.5?kX():odc(uZywy,uZywy2,uZywy3);}vec3 oG(){return vB.z>7.5?kX()*.30:odc(uGleb,uGleb2,uGleb3);}vec3 oT(){return vB.z>7.5?mix(kX(),uTlum,.55):odc(uTlum,uTlum2,uTlum3);}
 vec3 sr(vec3 c){return mix(c*12.92,1.055*pow(max(c,0.),vec3(1./2.4))-.055,step(.0031308,c));}
 float bok(out vec3 N,out vec3 V){if(uTnM>.5&&dot(vP,uTnK.xyz)+uTnK.w<0.)discard;N=normalize(vN);V=normalize(-vP);vec3 t=normalize(vT);vec3 w=V-t*dot(V,t);float l=length(w);float c=l>.02?dot(N,w/l):1.;c=mix(1.,c,smoothstep(.05,.3,l));return sqrt(max(0.,1.-c*c));}
@@ -128,7 +128,7 @@ export class Rury {
   constructor(A, socz) {
     this.A = A; this.socz = socz; const E = A.E, N = E.length; this.N = N; const kol = Math.max(1, Math.ceil(N / KOL)); this.tab = new Float32Array(2 * kol * KOL * 4); this.kol = kol;
     this.tex = new T.DataTexture(this.tab, 2 * kol, KOL, T.RGBAFormat, T.FloatType); this.tex.magFilter = this.tex.minFilter = T.NearestFilter; this.tex.needsUpdate = true;
-    for (let n = 0; n < N; n++) { this.ust(n, 1, 1, -1); this.ust(n, 1, 2, E[n].kol + (E[n].wst ? 4 : 0)); }                          // bez drogi krwi
+    for (let n = 0; n < N; n++) { this.ust(n, 1, 1, -1); this.ust(n, 1, 2, (E[n].kolS || E[n].kol) + (E[n].wst ? 4 : 0)); }                          // bez drogi krwi
     // kolejność: poziom pojawiania się, potem miejsce w ciele → kawałki do odrzucania poza kadrem i poniżej progu
     const poz = e => e.m0 <= 1 ? 0 : e.m0 < 2 ? 1 : e.m0 < 3.4 ? 2 : e.m0 < 6 ? 3 : 4, kom = e => Math.floor(e.b[2] / 260) * 16 + (e.b[0] < -150 ? 0 : e.b[0] > 150 ? 2 : 1), kol2 = E.filter(e => !e.br).map(e => e.nr).sort((a, b) => poz(E[a]) - poz(E[b]) || kom(E[a]) - kom(E[b]) || a - b);
     const osie = E.map(e => (e.br ? null : osRys(e))); let nv = 0, ni = 0, nl = 0; for (const e of E) { if (e.br) continue; const k = boki(e.rs), m = osie[e.nr].n; nv += (k + 1) * m; ni += 6 * k * (m - 1); nl += 3 * k * Math.ceil((m - 1) / 2); }
@@ -146,7 +146,7 @@ export class Rury {
     }
     this.nv = nv; this.nt = ni / 3; this.pier = osie.reduce((a, o) => a + (o ? o.n : 0), 0); const g = this.geo = new T.BufferGeometry();
     g.setAttribute('aS', new T.BufferAttribute(S, 3)); g.setAttribute('aR', new T.BufferAttribute(Q, 4)); g.setAttribute('aK', new T.BufferAttribute(K, 4, true)); g.setAttribute('aT', new T.BufferAttribute(Z, 4, true)); g.setIndex(new T.BufferAttribute(I, 1));
-    this.u = { uStan: { value: this.tex }, uPx: { value: 1 }, uGrub: { value: 1 }, uObrys: { value: 1 }, uEkr: { value: new T.Vector2(1, 1) }, uZywy: { value: new T.Vector3() }, uGleb: { value: new T.Vector3() }, uObrysK: { value: new T.Vector3() }, uTlum: { value: new T.Vector3() }, uDuch: { value: new T.Vector3() }, uDuchJ: { value: new T.Vector3() }, uDuchT: { value: new T.Vector3() }, uZloto: { value: new T.Vector3() }, uPosw: { value: new T.Vector3() }, uZywy2: { value: new T.Vector3() }, uGleb2: { value: new T.Vector3() }, uDuch2: { value: new T.Vector3() }, uTlum2: { value: new T.Vector3() }, uZywy3: { value: new T.Vector3() }, uGleb3: { value: new T.Vector3() }, uDuch3: { value: new T.Vector3() }, uTlum3: { value: new T.Vector3() }, uKier: { value: 1 }, uKX: { value: Array.from({ length: 6 }, () => new T.Vector3(1, 1, 1)) }, uImpK: { value: new T.Vector3() }, uImpS: { value: new T.Vector2(160, 9000) }, uTnK: this.socz.u.uTnK, uTnM: this.socz.u.uTnM, uTlumM: { value: .8 }, uTlumA: { value: .4 }, uDuchM: { value: .6 }, uPoswM: { value: .7 }, uPolysk: { value: 1 }, uImp: { value: 0 }, uImpM: { value: 0 }, uMgla: { value: 1 } };
+    this.u = { uStan: { value: this.tex }, uPx: { value: 1 }, uGrub: { value: 1 }, uObrys: { value: 1 }, uEkr: { value: new T.Vector2(1, 1) }, uZywy: { value: new T.Vector3() }, uGleb: { value: new T.Vector3() }, uObrysK: { value: new T.Vector3() }, uTlum: { value: new T.Vector3() }, uDuch: { value: new T.Vector3() }, uDuchJ: { value: new T.Vector3() }, uDuchT: { value: new T.Vector3() }, uZloto: { value: new T.Vector3() }, uPosw: { value: new T.Vector3() }, uZywy2: { value: new T.Vector3() }, uGleb2: { value: new T.Vector3() }, uDuch2: { value: new T.Vector3() }, uTlum2: { value: new T.Vector3() }, uZywy3: { value: new T.Vector3() }, uGleb3: { value: new T.Vector3() }, uDuch3: { value: new T.Vector3() }, uTlum3: { value: new T.Vector3() }, uKier: { value: 1 }, uKX: { value: Array.from({ length: 7 }, () => new T.Vector3(1, 1, 1)) }, uImpK: { value: new T.Vector3() }, uImpS: { value: new T.Vector2(160, 9000) }, uTnK: this.socz.u.uTnK, uTnM: this.socz.u.uTnM, uTlumM: { value: .8 }, uTlumA: { value: .4 }, uDuchM: { value: .6 }, uPoswM: { value: .7 }, uPolysk: { value: 1 }, uImp: { value: 0 }, uImpM: { value: 0 }, uMgla: { value: 1 } };
     this.mat = this.material('rury', { PELNE: 1 }); this.matT = this.material('tlum', { TLUM: 1 }); this.matD = this.material('duch'); this.matP = this.material('poswiata');
     const siatka = mat => { const h = new T.BufferGeometry(); for (const a in g.attributes) h.setAttribute(a, g.attributes[a]); h.setIndex(g.index); const s = new T.Mesh(h, [mat]); s.frustumCulled = false; s.matrixAutoUpdate = false; return s; };
     this.rury = siatka(this.mat); this.tlum = siatka(this.matT); this.duch = siatka(this.matD); this.posw = siatka(this.matP);

@@ -17,6 +17,8 @@ sys.dont_write_bytecode = True; sys.path.insert(0, sys.argv[1]); from zloz3d imp
 Z = zbedne2d(sys.argv[2], json.load(open(sys.argv[3]))); [os.remove(sys.argv[2]+'/'+f) for f in Z]; print('usunięte zbędne pliki 2D:', len(Z))
 # lista ścieżek do parametru „remove” przy publikacji (narasta między uruchomieniami; to, co znów jest na stronie, z niej wypada)
 L = os.path.dirname(sys.argv[3])+'/usun_z_serwera.json'; s = set(json.load(open(L))) if os.path.exists(L) else set(); P = 'serduszkarum/atlas/'
+# obrazy plansz są teraz w paczkach (p<nr>-<motyw>.json): dawne osobne .webp trzeba usunąć z serwera, inaczej liczą się do limitu
+s |= {P+'3d/plansze/'+pod+u['id']+'-'+m+'.webp' for pod in ('', 'z/', 'o/') if os.path.exists(sys.argv[2]+'/3d/plansze/'+pod+'plansze.json') for p in json.load(open(sys.argv[2]+'/3d/plansze/'+pod+'plansze.json'))['pl'] for u in [*p['uj'], {'id': 'mini-%s' % p['nr']}] for m in ('noc', 'dzien')}
 s = sorted(f for f in s | {P+f for f in Z} if not os.path.exists(sys.argv[2]+'/'+f[len(P):])); json.dump(s, open(L, 'w'), indent=0); print('do usunięcia z serwera:', len(s), '→', L)
 PY
 echo "gotowe: $(find "$R/site/atlas/3d" -type f | wc -l) plików w site/atlas/3d ($(du -sh "$R/site/atlas/3d" | cut -f1)); wszystkich plików atlasu: $(find "$R/site/atlas" -type f | wc -l); dalej: python3 -I anatomium/build_hub.py i publikacja"

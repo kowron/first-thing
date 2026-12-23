@@ -11,15 +11,21 @@ export const UKLADY = {
   t: { noc: DRUGIE.noc, dzien: DRUGIE.dzien },
   z: { noc: { zywy: '#3a6fd6', gleb: '#10265f', obrys: '#040919', polysk: .92, tlum: '#32405c', duch: '#24468f', duchJ: '#a9c8ff', duchT: '#4f7fd8', poswiata: '#4f8dff', zywy2: '#e0232c', gleb2: '#7d0a14', duch2: '#ff9f8a', tlum2: '#6b3a37' }, dzien: { zywy: '#2a5ab8', gleb: '#122a58', obrys: '#0a1733', polysk: .72, tlum: '#a9b6cf', duch: '#27478c', duchJ: '#bcd2f7', duchT: '#4470bd', poswiata: '#5b93f0', zywy2: '#cf1f2a', gleb2: '#86101b', duch2: '#ffcdbb', tlum2: '#d9a99c' } },
   o: { noc: { zywy: '#e8c9a8', gleb: '#8a5a3c', obrys: '#20120a', tlum: '#5f4c3d', duch: '#8a6a4e', duchJ: '#ffe7c8', duchT: '#d8b48c', poswiata: '#ffd9a0', zywy2: '#8fc7c4', gleb2: '#2f5f60', duch2: '#c8f0ec', tlum2: '#47605f', fala: '#bfe9ff', dod: ['#e0343a', '#4a7be0', '#63b56b', '#f0c94a', '#ffdf9a', '#7fe0e6'] }, dzien: { zywy: '#efcfa6', gleb: '#b98455', obrys: '#6b4526', tlum: '#dcc8b0', duch: '#7a5a40', duchJ: '#f3dcc0', duchT: '#a87c56', poswiata: '#e8b070', zywy2: '#4f9a98', gleb2: '#24595a', duch2: '#9ad4d0', tlum2: '#b9d0ce', fala: '#5fb4d8', dod: ['#cf1f2a', '#2a5ab8', '#3d8f4a', '#c99a12', '#8a4a12', '#0f7f8c'] } },
+  /* pokarmowy: rury to przewody – żółciowe (zielone), trzustkowe (`*2`, złote), ślinowe (`*3`, kość słoniowa) */
+  p: { noc: { zywy: '#93bf46', gleb: '#3d5a14', obrys: '#10160a', tlum: '#4d5a36', duch: '#5d7a30', duchJ: '#e2f3bd', duchT: '#a5cc70', poswiata: '#e4f29a', zywy2: '#ecb75c', gleb2: '#7c5418', duch2: '#ffe3ab', tlum2: '#6b573a', zywy3: '#e6cdb4', gleb3: '#7d6250', duch3: '#fff1e2', tlum3: '#66554a', fala: '#fff0b0', dod: ['#e0343a', '#4a7be0', '#63b56b', '#f0c94a', '#ffe08c', '#ffb06a', '#1f9aa6'] }, dzien: { zywy: '#6f9a28', gleb: '#38500f', obrys: '#26350c', tlum: '#c3cfa6', duch: '#5d7a30', duchJ: '#dcebbd', duchT: '#7fa23f', poswiata: '#a8c85a', zywy2: '#d1922a', gleb2: '#7a4f10', duch2: '#f3d08e', tlum2: '#e0cba4', zywy3: '#c99f7c', gleb3: '#7a5438', duch3: '#ecd5bf', tlum3: '#dccabb', fala: '#e8a53a', dod: ['#cf1f2a', '#2a5ab8', '#3d8f4a', '#c99a12', '#8a3f12', '#b8560f', '#0f7f8c'] } },
 };
 /* barwy brył układu oddechowego: [noc, dzień, rysunek powierzchni w materiale „narzad”: 0 gładki, 1 gruczoł, 3 pasma, 4 matowy] */
 export const BARWY_O = {
   chrzastka: ['#a9cfd6', '#8fbcc6', 4], miesien: ['#9c4a42', '#a8544a', 3], wiezadlo: ['#d9ccb0', '#c9b894', 3], blona: ['#d8c3a6', '#cbb18e', 4], kosc: ['#e2d3b4', '#d8c6a2', 4], sluzowka: ['#d98c84', '#d4827a', 0], oplucna: ['#86c5d8', '#5aa6c0', 0], wezel: ['#7fb872', '#5f9e55', 1], obszar: ['#ffc35a', '#e79a1c', 4], jama: ['#6fd0dc', '#2f9fb4', 0], przewod: ['#6fd0dc', '#2f9fb4', 0], zatoka: ['#b79ae6', '#8a68c8', 0], jama2: ['#e0ab6c', '#cf8f3e', 0], gruczol: ['#d8b070', '#c0924c', 1], droga: ['#e8c9a8', '#c79a72', 0], szklo: ['#cfe0e6', '#9fb8c2', 0],
+  /* układ pokarmowy (2 = rysunek jelita) */
+  jelito: ['#d89a86', '#dda995', 2], krete: ['#cb857c', '#d1978c', 2], okreznica: ['#c99e80', '#d0ab8d', 2], zoladek: ['#d68f7d', '#dba290', 3], przelyk: ['#cb8776', '#d09886', 3], watroba: ['#87463a', '#985a4b', 1], zolc: ['#7d9640', '#82a04c', 0], trzustka: ['#dfb581', '#e2c190', 1], slinianka: ['#dcb492', '#debb9b', 1], sledziona: ['#80485f', '#8e5a71', 1],
+  zab: ['#f3ead4', '#f0e4c8', 4], szkliwo: ['#fcf8ee', '#f8f2e2', 0], zebina: ['#e8d29c', '#dec384', 4], cement: ['#cfbb90', '#bfa876', 4], miazga: ['#da5a50', '#cb4a41', 0], dziaslo: ['#df8986', '#d27571', 0], jezyk: ['#d2736c', '#c5625a', 0], warga: ['#d87b70', '#cb685c', 0],
+  otrzewna: ['#8fd0d8', '#5fb3c0', 0], krezka: ['#e4cb92', '#d5b670', 0], siec: ['#ecc976', '#deb352', 1], tluszcz: ['#f0d68e', '#e4c268', 1], nerw: ['#f0c94a', '#d8ab1e', 0],
   plat1: ['#e89a8c', '#e0877a', 0], plat2: ['#f0c27a', '#e6ad55', 0], plat3: ['#c98fd0', '#b574c0', 0], plat4: ['#8fc4e8', '#66a8d8', 0], plat5: ['#92d0a0', '#68b87c', 0],
   segment1: ['#e8877c', '#dc6f64', 0], segment2: ['#f0b46a', '#e49c42', 0], segment3: ['#e8d877', '#d2be4a', 0], segment4: ['#a8d67a', '#86bd52', 0], segment5: ['#6fcf9f', '#46b37e', 0], segment6: ['#62c8d2', '#3aa9b6', 0], segment7: ['#7aaef0', '#5590dc', 0], segment8: ['#a596ee', '#8573d8', 0], segment9: ['#d68fe0', '#bf70cc', 0], segment10: ['#ee92b4', '#dc7098', 0],
 };
 /* krycie brył: [bez wyboru, wybrana] – wartości < 1 rysuje przebieg szklany */
-export const KRYCIE_BAR = { blona: [.8, 1], sluzowka: [1, 1], oplucna: [.16, .5], obszar: [0, 1], jama: [.45, .85], przewod: [.45, .85], zatoka: [.62, .9], szklo: [.12, .4] };
+export const KRYCIE_BAR = { blona: [.8, 1], sluzowka: [1, 1], oplucna: [.16, .5], obszar: [0, 1], jama: [.45, .85], przewod: [.45, .85], zatoka: [.62, .9], szklo: [.12, .4], otrzewna: [.16, .5], krezka: [.55, .92], siec: [.62, .95], tluszcz: [.7, 1] };
 export const barwyUkladu = (motyw, uklad) => ({ ...MOTYWY[motyw], ...DRUGIE[motyw], ...((UKLADY[uklad] || UKLADY.t)[motyw]) });
 export const CSS = `
 .a3d{position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;cursor:grab;outline:0}
@@ -49,5 +55,10 @@ export const CSS = `
 .a3d.uo.noc .a3d-n.akt{background:#1c7482;color:#f3fcff}.a3d.uo.dzien .a3d-n.akt{background:#14606d;color:#fffaf0}
 .a3d.uo.noc .a3d-n.num:not(.akt){background:#12191be6;border-color:#6fb9c4;color:#e3f6f8}.a3d.uo.dzien .a3d-n.num:not(.akt){border-color:#1d7f8e;color:#0d5663}
 .a3d.uo .a3d-n.zak{background:#1c7482!important}
+.a3d.up.noc .a3d-n{color:#fbeedd;text-shadow:0 0 2px #140c08,0 0 4px #140c08,0 0 7px #140c08,0 1px 10px #140c08}.a3d.up.dzien .a3d-n{color:#5a2f14}
+.a3d.up.noc .a3d-n.rodz{color:#cfe39a}.a3d.up.dzien .a3d-n.rodz{color:#4c6a1c}
+.a3d.up.noc .a3d-n.akt{background:#b5471f;color:#fff8ee}.a3d.up.dzien .a3d-n.akt{background:#a43f1a;color:#fffaf0}
+.a3d.up.noc .a3d-n.num:not(.akt){background:#1c130de6;border-color:#dd8a5c;color:#ffe9d8}.a3d.up.dzien .a3d-n.num:not(.akt){border-color:#b5562c;color:#7a3212}
+.a3d.up .a3d-n.zak{background:#b5471f!important}
 @media (prefers-reduced-motion:reduce){.a3d-n,.a3d-dym{transition:none}}`;
 export const liniowy = h => { const n = parseInt(h.slice(1, 7), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255].map(x => { x /= 255; return x <= .04045 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); }); };
