@@ -1,4 +1,4 @@
-# CEL KOŃCOWY (użytkownik, 23.12, 12:25) – NIE ROBIĆ TERAZ, dopiero gdy powie „rób”
+# GRA – cel końcowy (użytkownik, 23.12); zgoda na start równolegle, gdy atlas pokarmowy będzie w 75% (patrz „ZGODA NA START”)
 **Spacer po wnętrzu przewodu pokarmowego: anatomia połączona z histologią.**
 - W atlasie układu pokarmowego (Brzuszek) jest ludzik jak w Google Maps, podpis „Połącz anatomię z histologią”. Chwytasz go i zrzucasz na układ pokarmowy – pojawiasz się w środku, na początku w jamie ustnej.
 - Widok z trzeciej osoby, kamera ok. 2 m za postacią (jak w Wiedźminie). Chodzi się swobodnie: WASD na komputerze, przyciski na telefonie i tablecie. **Bez questów i zadań**, samo chodzenie i oglądanie.
@@ -50,3 +50,6 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Opus (diament) – to, gdzie błąd psuje całość:** projekt gry i kontrakt, ruch postaci i kamera, kolizje w krętym wnętrzu, silnik świata i jego doczytywanie, wygląd ścian (materiały, kosmki, śluz, światło), maskotka i jej animacja, przeszkody z ruchem narządów, składanie całości, rozstrzyganie flag.
 - **Jak pilnować jakości:** każde zlecenie Sonneta ma wzór zrobiony raz przez Opusa (jeden odcinek trasy od początku do końca), jasny kontrakt i sprawdzian, który da się policzyć; wynik przechodzi przez drugiego Sonneta, a Opus patrzy tylko na flagi i końcowe wrażenie. Dwa–trzy niezależne podejścia Sonneta do tego samego i wybór najlepszego, gdy chodzi o wygląd lub tekst.
 - **Poziomy (użytkownik, 23.12, 13:10): żadnych marszałków (max).** Do gry generałowie (xhigh) i często pułkownicy (high), zarówno Opus, jak i Sonnet; bez chorążych (medium) i szeregowych (low), bo gra ma być dopracowana i odjechana. Domyślnie: Sonnet pułkownik, a teksty z Junqueiry, wygląd i ich kontrola – Sonnet generał; Opus generał tylko do kamery i ruchu, wyglądu świata, maskotki i składania, poza tym Opus pułkownik.
+
+## ZGODA NA START (użytkownik, 23.12, 13:30): „Tak, możesz równolegle robić grę, gdy atlas będzie w 75% skończony”
+75% liczymy tak: silnik i zakładka 15, regiony (6 × 7,5) 45, naczynia 10, kontrole i poprawki 15, plansze 7, składanie, testy i publikacja 8. Próg = wszystkie sześć regionów narysowane + silnik z zakładką + naczynia (albo równowartość). Od tej chwili gra idzie równolegle, ale atlas ma pierwszeństwo w miejscach dla agentów. Kolejność w grze: lista treści z Junqueiry i teksty (Sonnet), projekt gry i wzorcowy odcinek (Opus generał), propozycje maskotki do wyboru użytkownika, dopiero potem reszta trasy.
