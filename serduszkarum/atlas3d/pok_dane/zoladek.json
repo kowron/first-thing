@@ -22,7 +22,6 @@
     "z": [
      "z-tarczowa-dolna",
      "z-przelykowe",
-     "z-nk--przelykowe",
      "z-nieparzysta",
      "z-nieparzysta-krotka",
      "z-zoladkowa-lewa"
@@ -68,7 +67,6 @@
       ],
       "z": [
        "z-przelykowe",
-       "z-nk--przelykowe",
        "z-nieparzysta",
        "z-nieparzysta-krotka"
       ],

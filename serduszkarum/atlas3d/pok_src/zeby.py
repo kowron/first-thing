@@ -199,7 +199,7 @@ m = PR['model']; ZM = m['_']['z']; X0 = float(ZM['o'][0]); MOD = ['zb-m-'+x for 
 for n, bar, i, cel in (('szkliwo', 'szkliwo', 'p-zb-szkliwo', 900), ('zebina', 'zebina', 'p-zb-zebina', 900), ('kostniwo', 'cement', 'p-zb-kostniwo', 720), ('miazga', 'miazga', 'p-zb-miazga', 580), ('ozebna', 'dziaslo', 'p-zb-ozebna', 560), ('kosc', 'droga', 'p-zb-budowa-zeba', 480), ('dziaslo', 'warga', None, 520)):
     if n == 'miazga':      # miazga tylko w zębie środkowym, wygładzona; komory zębów sąsiednich (ucięte brzegiem modelu) wypełnia zębina
         v, t = tnij(*m[n], lambda P: X0-1.1-P[:, 0], lambda P: np.abs(ZM['o'][1]-P[:, 1]+.1)-6.2); z_ = v[:, 2]-ZM['o'][2]; v = v.copy(); v[:, 2] = np.where(z_ > 1., ZM['o'][2]+1.+(z_-1.)*.42, v[:, 2]); v, t = gladka(v, t, 24)      # rogi miazgi krótkie i zaokrąglone
-        import trimesh; pl_ = lambda y0, y1, z0, z1: (lambda q: (np.asarray(q.vertices)*[.28, y1-y0, z1-z0]+[X0-.16, ZM['o'][1]+(y0+y1)/2, ZM['o'][2]+(z0+z1)/2], np.asarray(q.faces)))(trimesh.creation.box())
+        pl_ = lambda y0, y1, z0, z1: (np.array([[X0-.02, ZM['o'][1]+y, ZM['o'][2]+z] for y, z in ((y0, z0), (y1, z0), (y1, z1), (y0, z1))]), np.array([[0, 1, 2], [0, 2, 3]]))      # płaskie łatki tuż pod powierzchnią przekroju
         PLOMBA = polacz_(pl_(9.3, 12.78, -3.6, .9), pl_(-3.4, 4.2, 1.7, 5.1)); D2.bryla('zb-m-plomba', 'S', *PLOMBA, 'zebina', w='p-zb-zebina', cel=10**7, bl=.001, lt=1, p=3, **SM())
     else: v, t = ostre(m[n], cel)
     D2.bryla('zb-m-'+n, 'S', v, t, bar, w=i, tlo=0 if i else 1, cel=700 if n == 'miazga' else 10**7, bl=.02 if n == 'miazga' else .003, lt=1, p=3, **(dict(sw=1) if n == 'szkliwo' else {}), **SM())

@@ -10,3 +10,5 @@
 - 16:44 Strona próbna przeniesiona na scalony silnik gra/gra.js (kopia 16:44). STOP_NOWYCH pojawił się o 16:33 – ja kończę normalnie.
 - **[składający, 17:47]** Limit może się skończyć przed 18:00. Zostaw stan, który się buduje, i wpisz tu, co zrobione i co dalej.
 - 16:52 Wpis dla scalającego w USTALENIA.md (dział GRA wersja 2). Jądra hepatocytu na dnie hali, szczelina przy ujściu przewodu pęcherzykowego usunięta. Trwa szukanie prześwitów (tło na różowo) i końcowe sprawdziany.
+- 17:01 Kamera w zraziku bez skoków (ru.trzymaj z miękką poprawką), cieniowanie zrazika odchudzone: koszt kadru jak w dwunastnicy. Prześwity na stykach rur usunięte (próba z różowym tłem: $T3/cache/wt/q.txt).
+- **[składający, 1803] LIMIT KOŃCZY SIĘ ZA CHWILĘ: natychmiast wpisz tu 3 linie: co gotowe, co w połowie (plik i miejsce), następny krok.** Po wznowieniu czytaj tylko ten dziennik i swoje pliki, nie całe opisy od nowa.

@@ -1,5 +1,22 @@
-# GRA „Spacer po przewodzie pokarmowym” – projekt i wzór (WZOR, 23.12)
-Działający odcinek wzorcowy: dno i trzon żołądka → część odźwiernikowa → odźwiernik → dwunastnica do zgięcia dolnego, z zejściem przez dołeczek do gruczołu i dalej do tkanki podśluzowej. Strona próbna: `gra/podglad/gra.html` (najpierw `node gra/narzedzia/buduj_gre.mjs`). Oglądanie scen: `bash gra/narzedzia/p.sh tel|tab|pc nazwa "js@@js"` (przykłady w `gra/narzedzia/sceny/*.txt`; `krok(n)` = n klatek), próba z prawdziwym dotykiem i klawiszami oraz pomiarem: `node gra/narzedzia/zywa.js tel|tab|pc`.
+# GRA „Spacer po przewodzie pokarmowym” – projekt (WZOR, potem SCALENIE, 23.12)
+Cała trasa rozdziału 15 w jednej grze, w obie strony, bez ekranów ładowania: wargi → gardło → przełyk → wpust → żołądek → odźwiernik → dwunastnica → czcze → kręte → zastawka → jelito grube → odbyt, do tego wyrostek i 14 zejść w głąb ściany.
+**Budowa:** `node gra/narzedzia/buduj_gre.mjs` → `podglad/calosc.out.js` i taki sam `podglad/gra.out.js` (window.GRA, window.DANE); strona próbna `podglad/calosc.html`. Po zmianie torów, krain albo rozmieszczenia kart najpierw `node gra/narzedzia/trasa_licz.mjs --braki` (→ `trasa_licz.json`: kąty, miejsca na mapie, spis kart w mikroświatach, lista kart bez miejsca).
+
+## 0. Jak to jest złożone (stan po scaleniu)
+- **Duże światy** (`swiat/calosc.js`): `gora` (wargi → wpust), `cienkie` (żołądek + dwunastnica + czcze + kręte w JEDNEJ rurze), `grube`, `wyrostek` – wspólne milimetry atlasu. Wspólne API: `ru, g, K, karty, wejscia, wsp, przystanki, zapis, groza, kraina(s), ramka(w), otworz, zblizenie, rytm(S,g,dt), pchnij(g,S,dt), rysuj(e), dobuduj(s, ms, przód, tył, kier), unos?(g)`. Start buduje tylko `gora`; reszta dołącza się krokami w tle (`J.krok()`), a od razu (`J.dolacz()`), gdy ktoś skacze z mapy.
+- **Przejścia** między światami (`J.przejscia`): wpust, przelyk (bąbel powietrza), zastawka, kretnica (pod prąd, tylko gdy otwarta), wyrostek, grube. Silnik zna jedno przejście „p” (`przejdz`): łuk w mm, wielkość wykładniczo, `dip` = ściśnięcie.
+- **Mikroświaty** (`swiat/mikro.js`): moduł `{id, n, jedn, lataR, nastroj|nastroje, podpis, powrot, wroc, koniec, zbuduj(jakosc, wejscie, rodzic, telefon) → {id?, koniec?, ru, g, karty, wejscia, kraina(s), mat?, rysuj?, rytm?, groza?, zapis?}}`. Odmiana przez `wariant` w wejściu (gruczoł: dno | odzwiernik | wpust; ściana: cienkie | grube | zoladek).
+- **Budowa w tle** (`silnik/pozniej.js`): ciężkie siatki odkłada się przez `siatkaPozniej(obiekt, () => generator)`; mikroświat przed maskotką powstaje po kilka ms na klatkę.
+- **Tekstury** (`silnik/kafle.js`): liczone raz w dwóch wątkach w tle; bez wątków – na głównym.
+- **Strażnik jakości** (`silnik/jakosc.js`): poniżej 40 kl./s schodzi po 6 stopniach (rozdzielczość, trójkąty, warstwy futra, drobinki), wraca powoli.
+- **Karty:** miejsca w plikach krain albo w `tresc/rozmieszczenie.json` (żołądek, dwunastnica, gruczoły, ściana żołądka); treść `tresc/karty14_*.json`, `karty15_*.json`; zdjęcia preparatów `panel/preparaty.json` (przypięcie przez pole `karty`; ryc. 5c = rogówka, z ostrzeżeniem w tytule i opisie).
+- **Kamera:** miejsce docelowe z jednego rozstrzygnięcia zderzeń na klatkę, prowadzi do niego tłumiona sprężyna (`dojdz`); rozsiew kładzie się przy kamerze (`GLSL_USTAP`). Nic w kamerze nie może zależeć od własnego wyniku z poprzedniej klatki inaczej niż przez sprężynę – wtedy drga.
+- **Poziom** (`panel/obrot.js`): przy pionowym trzymaniu cała gra obrócona o 90°; zdarzenia dotyku zawsze przez `Ob.punkt(ev)`. **Mysz** (`panel/mysz.js`): chwytanie kursora, w ramce bez zgody przeciąganie.
+- **Zagrożenia i zapis:** `wyzwania.js`, `wrogowie/*` (opis w USTALENIA.md).
+- **Z atlasu:** `GRA.otworz(el, {...DANE, start: {tor, s, mm}, na: {wyjdz(m)}})`, `GRA.obrot()`, `zamknij()` (można dwa razy).
+**Próby** (`gra/narzedzia/`): `calosc_bot.js poz|tab|pc droga|wstecz|zejscia`, `calosc_karty.js`, `calosc_kamera.js`, `calosc_przegrana.js`, `calosc_pamiec.js`, `calosc_obrot.js`, `calosc_mysz2.js`, `calosc_czas.js`, `mikro_czas.mjs`, `wyz_bot.js`; zrzuty: `cs.sh tel|tab|pc nazwa kolumny szer "js@@js"`.
+
+*Działy 1–9 niżej to opis odcinka wzorcowego; glowna.js, trasa.json „kraina po krainie” i podział pracy są już historią.*
 
 ## 1. Pomysł techniczny (dlaczego można zmniejszyć się 500 razy bez cięcia)
 - **Rysujemy zawsze w jednostkach maskotki**: stoi w punkcie (0,0,0) i ma wysokość 1, a cały świat jest dzielony przez jej skalę `k` [mm]. Pozycje liczy JavaScript w liczbach podwójnej dokładności, karta graficzna dostaje już małe liczby. Dlatego przejście z 4 mm do 8 µm jest zwykłym ruchem.

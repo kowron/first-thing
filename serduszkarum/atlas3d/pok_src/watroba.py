@@ -37,8 +37,9 @@ for ob, o in B.items():
     if ob in MI: sc.update(mm=36, widok=[-8, 10], pokaz=MI, ukryj=['p-trzustka'])
     if ob in WSPO: sc.update(mm=34, widok=[-20, 4], pokaz=WSPO, ukryj=['p-z-przewod-zolciowy', 'p-t-przewod-dodatkowy'], szklo=['p-trzustka'])
     if ob in SL_SC: sc.update(SL_SC[ob])
-    if ob in ('p-t-zwieracz', 'p-z-zwieracz-oddiego'): sc.update(mm=74, tnij=[0, 1, 0, 121.5], widok=[-4, 8], pokaz=['p-t-zwieracz', 'p-z-zwieracz-oddiego', 'p-dwunastnica', 'p-trzustka'], ukryj=['p-t-glowa', 'p-t-doplywy', 'p-t-blaszka-treitza', 'p-watroba', 'p-okreznica-poprzeczna', 'p-okreznica-wstepujaca', 'p-jelito-czcze', 'p-jelito-krete', 'p-zoladek']); o['sw'] = 1      # w przekroju: ściana dwunastnicy, brodawka, głowa trzustki
-    if ob.startswith('p-z-cz-') or ob == 'p-z-uchylek-vatera': sc.update(mm=max(mm, 96), pokaz=['p-dwunastnica'], szklo=['p-trzustka'], ukryj=sc.get('ukryj', [])+['p-z-faldy-podluzne', 'p-z-gruczoly', 'p-t-doplywy', 'p-t-blaszka-treitza'])
+    if ob in ('p-t-zwieracz', 'p-z-zwieracz-oddiego'): sc.update(mm=66, widok=[14, 10], pokaz=['p-t-zwieracz', 'p-z-zwieracz-oddiego', 'dwun-otw-miesnie', 'dwun-otw-sluzowka'], szklo=['p-trzustka'], ukryj=['p-dwunastnica', 'p-t-glowa', 'p-t-doplywy', 'p-t-blaszka-treitza', 'p-watroba', 'p-okreznica-poprzeczna', 'p-okreznica-wstepujaca', 'p-jelito-czcze', 'p-jelito-krete', 'p-zoladek', 'p-pecherzyk-zolciowy']); o['sw'] = 1      # na tle otwartej dwunastnicy z brodawką
+    if ob == 'p-z-cz-naddwunastnicza': o['widok'] = [-150, 24]
+    if ob.startswith('p-z-cz-') or ob == 'p-z-uchylek-vatera': sc.update(mm=max(mm, 96), **(dict(pokaz=['p-dwunastnica'], szklo=['p-trzustka']) if 'dwunastnicza' in ob else dict(szklo=['p-trzustka', 'p-dwunastnica'])), ukryj=sc.get('ukryj', [])+['p-z-faldy-podluzne', 'p-z-gruczoly', 'p-t-doplywy', 'p-t-blaszka-treitza'])
     if ob.startswith('p-t-') and ob not in ('p-t-zwieracz', 'p-t-blaszka-treitza') and ob not in MI: sc['ukryj'] = sc.get('ukryj', [])+['p-t-blaszka-treitza', 'p-t-doplywy']
     if ob in ('p-w-plat-prawy', 'p-w-plat-lewy'): o['v'] = o['v']+normalne(o['v'], o['t'])*.9      # nad guzkami powierzchni: narząd nie przebija przez podświetlenie
     if ob == 'p-s-torebka': bar = 'oplucna'; o['sw'] = 1

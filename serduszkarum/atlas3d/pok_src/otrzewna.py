@@ -41,7 +41,7 @@ b2('p-krezka-grzbietowa', z['grzbietowa'], 'plat2', 99999, p=4, lt=1, bl=.15, sc
 ff_ = gf(yt, 1.1)
 def tyl(x, z, od=-.8): return m2(ff_, x, z)+od
 krz = lin('p-nasada-krezki'); krz = krz[np.argsort(krz[:, 2])]; kx = lambda z: np.interp(z, krz[:, 2], krz[:, 0]); TB_ = (-116, 116, 872, 1064); tq = lambda F, od, k=3., gr=.9: mapa(lambda x, z: tyl(x, z, od), F, TB_, k, gr)
-CALA = w_wiel([[-114, 876], [114, 876], [116, 960], [114, 1056], [60, 1062], [-60, 1062], [-114, 1056], [-116, 960]]); tlo('ot-tylna', TS['tylna'], 'blona', 1500, bl=.6)
+CALA = w_wiel([[-114, 876], [114, 876], [116, 960], [114, 1056], [60, 1062], [-60, 1062], [-114, 1056], [-116, 960]]); tlo('ot-tylna', TS['tylna'], 'wiezadlo', 1500, bl=.6)
 PW = w_wiel([[21, 1024], [-4, 1012], [-40, 1010], [-66, 1030], [-74, 1022], [-75, 980], [-73, 940], [-66, 926], [-50, 936], [-21, 960], [4, 990]], 3.); PZ = w_wiel([[66, 1046], [73, 1030], [75, 980], [77, 934], [60, 914], [44, 912], [24, 930], [16, 960], [22, 1000], [36, 1034]], 3.)
 TY = dict(mm=300, widok=[0, 6], ukryj=JC+OP+['p-siec-wieksza', 'p-siec-mniejsza', 'p-otrzewna', 'p-krezka-jelita', 'p-zoladek', 'p-watroba', 'p-pecherzyk-zolciowy', 'p-okreznica-esowata', 'p-krezka-okreznicy-esowatej', 'p-krezka-grzbietowa', 'p-krezka-brzuszna', 'p-trzustka', 'p-sledziona', 'p-dwunastnica-wnetrze'], pokaz=['ot-tylna', 'p-dwunastnica', 'p-okreznica-wstepujaca', 'p-okreznica-zstepujaca', 'p-jelito-slepe'])
 b2('p-wtorna-otrzewna-scienna', lacz([tq(PW, -3., 4.), tq(PZ, -3., 4.)]), 'plat3', 620, p=3, lt=1, sc=TY); b2('p-pole-przyrosniete-wstepujacej', tq(PW, -3.6, 4.), 'plat1', 420, p=3, lt=1, sc=TY); b2('p-pole-przyrosniete-zstepujacej', tq(PZ, -3.6, 4.), 'plat2', 420, p=3, lt=1, sc=TY)
@@ -99,7 +99,7 @@ b2('p-otrzewna-miednicy', MI['miednica'], 'blona', 900, sw=1, p=3, lt=1, bl=.4, 
 F = A['zenska']; N = F['N']; ZB = dict(macica='warga', szyjka='jezyk', pochwa='sluzowka', pecherz='chrzastka', odbytnica='wiezadlo', jajnik='kosc', jajowod='sluzowka'); n = {}
 for (i, s), q in N.items():
     if i not in ('wiezadlo-szerokie', 'pecherz-moczowy'): n.setdefault(i, []).append(q)
-n['odbytnica'] = [MI['zen-odbytnica']]; tlo('zen-otrzewna', MI['zen-otrzewna'], 'blona', 900, bl=.4)
+n['odbytnica'] = [MI['zen-odbytnica']]; tlo('zen-otrzewna', MI['zen-otrzewna'], 'wiezadlo', 900, bl=.4)
 for i, L in n.items(): b2('zen-'+i, lacz(L), ZB[i.split('-')[0]], dict([('macica-trzon', 420), ('odbytnica', 420), ('jajowod', 520), ('szyjka-macicy', 260), ('jajnik', 200)]).get(i, 280), tlo=1, bl=.4)
 ZE = ['ot-pecherz', 'zen-otrzewna']+['zen-'+i for i in n]; ZS = dict(mm=170, widok=[20, 36], ukryj=UM+['p-odbytnica']+MAL, pokaz=ZE); ZP = dict(tnij=[-1, 0, 0, 0.], widok=[78, 6], mm=180, ukryj=UM+['p-odbytnica']+MAL, pokaz=['ot-pecherz', 'zen-macica-trzon', 'zen-szyjka-macicy', 'zen-pochwa', 'zen-odbytnica', 'zen-linia', 'ot-spojenie']); tlo('zen-linia', MI['zen-linia'], 'szkliwo', 380); tlo('zen-odbytnica-krotka', MI['zen-odbytnica-krotka'], 'wiezadlo', 260); ZT = {**ZS, 'widok': [160, 30]}
 b2('p-zaglebienie-pecherzowo-maciczne', MI['zen-pm'], 'plat2', 360, p=4, lt=1, bl=.3, sc=ZP); b2('p-zaglebienie-odbytniczo-maciczne', MI['zen-om'], 'plat2', 360, p=4, lt=1, bl=.3, sc={**ZP, 'mm': 150}); b2('p-fald-odbytniczo-maciczny', lacz(MI['zen-faldy']), 'plat2', 460, p=4, lt=1, bl=.2, sc={**ZT, 'widok': [150, 48], 'mm': 120, 'pokaz': [i for i in ZE if 'jaj' not in i and i != 'zen-odbytnica']+['zen-odbytnica-krotka']})

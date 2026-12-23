@@ -52,25 +52,31 @@ def potrzebne(U, ids, k, glowne=()):
     for n, e in enumerate(zb):
         d = D[gr[n]:gr[n+1]]-e['R'][-1]; J = np.where(d <= 1.7)[0]; kont[id(e)] = float(J[-1]/max(len(d)-1, 1)) if len(J) else 0.
         if U is Z and not watroba and e['i'] in WATR: kont[id(e)] = 0.
-        q = e['P'][-1]; lacz[id(e)] = {id(zb[N[j]]): float((j-gr[N[j]])/max(gr[N[j]+1]-gr[N[j]]-1, 1)) for j in kd.query_ball_point(q, 1.4+e['R'][-1]) if N[j] != n and zb[N[j]] is not e['ro'] and zb[N[j]]['ro'] is not e}
-    kol = sorted(W, key=U.gl, reverse=True); f = {id(e): 1. if id(e) in wz else 0. for e in W}
-    for _ in range(9):
-        nowe = {}
-        for e in kol:
-            i = id(e); m = max([c['ul'] for c in dz.get(i, []) if nowe.get(id(c), f[id(c)]) > 0], default=0.)
-            if i in wz:
-                m = max(m, kont[i]); 
-                if m < 1 and any(f.get(j, 0) >= u-.02 and f.get(j, 0) > 0 for j, u in lacz[i].items()): m = 1.
-            if e['i'] in PNIE: m = 1. if m > 0 else 0.
-            nowe[i] = m
-        if nowe == f: break
-        f = nowe
-    # wspólna pętla dwóch naczyń, które tylko trzymają się nawzajem, bez kontaktu z narządem: nie świeci
-    ok = {id(e) for e in zb if kont[id(e)] > 0}
-    for _ in range(12):
-        n0 = len(ok); ok |= {id(e['ro']) for e in W if id(e) in ok and e['ro'] is not None}|{i for i in f if f[i] > 0 and i in lacz and any(j in ok for j in lacz[i])}
-        if len(ok) == n0: break
-    return {i: (x if i in ok else 0.) for i, x in f.items()}, W
+        q = e['P'][-1]; lacz[id(e)] = {id(zb[N[j]]): float((j-gr[N[j]])/max(gr[N[j]+1]-gr[N[j]]-1, 1)) for j in kd.query_ball_point(q, 1.4+min(e['R'][-1], 2.5)) if N[j] != n and np.linalg.norm(XA[j]-q) <= 1.4+zb[N[j]]['R'].mean() and zb[N[j]] is not e['ro'] and zb[N[j]]['ro'] is not e}
+    kol = sorted(W, key=U.gl, reverse=True); zle = set(); okr = {id(e): dlg(e['P'])[-1] for e in W}
+    for _o in range(6):
+        f = {id(e): 0. if id(e) in zle or id(e) not in wz else 1. for e in W}
+        for _ in range(12):
+            nowe = {}
+            for e in kol:
+                i = id(e); m = max([c['ul'] for c in dz.get(i, []) if nowe.get(id(c), f[id(c)]) > 0], default=0.)
+                if i in zle: nowe[i] = 0.; continue
+                if i in wz:
+                    m = max(m, kont[i])
+                    if m < 1 and any(f.get(j, 0) > 0 and f[j]*okr[j] >= u*okr[j]-.6 for j, u in lacz[i].items()): m = 1.
+                if e['i'] in PNIE: m = 1. if m > 0 else 0.
+                nowe[i] = m
+            if nowe == f: break
+            f = nowe
+        # pętla naczyń, które tylko trzymają się nawzajem, bez kontaktu z narządem: nie świeci
+        ok = {id(e) for e in zb if kont[id(e)] > 0 and f[id(e)] > 0}
+        for _ in range(60):
+            n0 = len(ok); ok |= {id(e['ro']) for e in W if id(e) in ok and e['ro'] is not None}|{i for i in f if f[i] > 0 and i in lacz and any(j in ok for j in lacz[i])}
+            if len(ok) == n0: break
+        nz = {i for i in f if f[i] > 0 and i not in ok}
+        if not nz: break
+        zle |= nz
+    return f, W
 def tnij_w(U, e, u):
     """dzieli e w ułamku u (dokładnie w tym punkcie); dalszy ciąg = nowa część tego samego id"""
     P, R = e['P'], e['R']; d = dlg(P); x = u*d[-1]; j = int(np.searchsorted(d, x)); p = U.pkt(e, u); r = float(np.interp(x, d, R)); L = d[-1]; A_ = np.vstack([P[:j][d[:j] < x-.3], p]); B_ = np.vstack([p, P[j:][d[j:] > x+.3]]); RA = np.r_[R[:j][d[:j] < x-.3], r]; RB_ = np.r_[r, R[j:][d[j:] > x+.3]]
@@ -96,7 +102,7 @@ _t1 = time.time(); _c, _mx = {}, {}; _skr = 0
 def _zbierz(U, org, ids, f, W):
     for e in W:
         x = f.get(id(e), 0); _mx[id(e)] = max(_mx.get(id(e), 0), x)
-        if 0 < x < 1 and (1-x)*dlg(e['P'])[-1] > 1.6: _c.setdefault((U.u, id(e)), (U, e, []))[2].append(x*dlg(e['P'])[-1])
+        if 0 < x < 1 and (1-x)*dlg(e["P"])[-1] > .9: _c.setdefault((U.u, id(e)), (U, e, []))[2].append(x*dlg(e['P'])[-1])
 # gałązka dochodząca: naczynie z listy (pole nacz), które kończy się tuż obok narządu (do 14 mm), dostaje krótkie dojście do jego ściany
 _doj = {}
 def _dojscia(U, org, ids, f, W):
@@ -126,13 +132,13 @@ def _podziel_wszystko():
             d = dlg(e['P']); x = L[-1]; p = U.pkt(e, x/d[-1]); m = d < x-.3; r = float(np.interp(x, d, e['R']))
             if m.sum() >= 1:
                 for c in U.dzieci(e): c['ul'] = min(1., c['ul']*d[-1]/x); c['zm'].add('od')
-                e['P'], e['R'] = np.vstack([e['P'][m], p]), np.r_[e['R'][m], r]; e['zm'].add('os'); L = [y for y in L if y < x-1.6]; _skr += 1
+                e['P'], e['R'] = np.vstack([e['P'][m], p]), np.r_[e['R'][m], r]; e['zm'].add('os'); L = [y for y in L if y < x-.5]; _skr += 1
                 if not L: continue
                 G = [[L[0]]]
-        for x in L[1:]: (G[-1].append(x) if x-G[-1][0] < 1.5 else G.append([x]))
+        for x in L[1:]: (G[-1].append(x) if x-G[-1][0] < .5 else G.append([x]))
         y = e; pocz = 0.; cal = dlg(e['P'])[-1]
         for g in G:
-            x = max(g); q = tnij_w(U, y, (x-pocz)/(cal-pocz)) if x-pocz > .8 and cal-x > .8 else None
+            x = max(g); q = tnij_w(U, y, (x-pocz)/(cal-pocz)) if x-pocz > .4 and cal-x > .4 else None
             if q is not None: y, pocz = q, x; _n += 1
     return _n+_skr-n0
 for _k in range(4):
@@ -142,11 +148,11 @@ for U in (T, Z):
     for e in sorted(U.E, key=U.gl):
         if e['ro'] is None: continue
         o = np.linalg.norm(U.pkt(e['ro'], e['ul'])-e['P'][0])
-        if .6 < o < 25:
-            u = U.ulam(e['ro'], e['P'][0]); q = U.pkt(e['ro'], u); d = q-e['P'][0]
-            if np.linalg.norm(d) < o-.2 and np.linalg.norm(d) < 3: e['ul'] = u; e['zm'].add('od')
+        if o > .6:
+            u = U.ulam(e['ro'], e['P'][0]); d = U.pkt(e['ro'], u)-e['P'][0]
+            if np.linalg.norm(d) < min(o-.2, 3 if o < 25 else 6): e['ul'] = u; e['zm'].add('od')
             else: d = U.pkt(e['ro'], e['ul'])-e['P'][0]
-            if .3 < np.linalg.norm(d) < 6: v = dlg(e['P'])/max(dlg(e['P'])[-1], 1e-6); U.ksztalt(e, e['P']+d*np.clip(1-v*1.6, 0, 1)[:, None])
+            if .3 < np.linalg.norm(d) < 20: v = dlg(e['P'])/max(dlg(e['P'])[-1], 1e-6); U.ksztalt(e, e['P']+d*np.clip(1-v*1.6, 0, 1)[:, None])
 print('do podziału', len(_c), 'cięć', _n, 'skrócone gałązki', _skr, round(time.time()-_t1, 1), 's'); BEZ_CIECIA.clear()
 def _spakuj(L):
     G = {}

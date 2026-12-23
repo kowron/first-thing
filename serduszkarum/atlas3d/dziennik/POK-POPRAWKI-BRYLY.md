@@ -6,3 +6,6 @@
 - 16:57 zmienione w kodzie: watroba.py/wt_trzustka.py (15 zwieracze w przekroju dwunastnicy, 13 gałąź lewa na tle wnęki, 19 podpisy i gładsza trzustka z tętnicą w bruździe, 20), otrzewna.py (5, 16, 46), zoladek (46 krezka, 14), gr_odbyt (14). Przebudowa: cache/bryly_buduj.sh "zoladek" "grube" "watroba 3" "otrzewna" "usta" "zeby".
 - 16:59 plansza 2f: zęby mleczne w barwie zębów (ujecia_pok.js, pole barwy)
 - 17:02 zoladek, grube, watroba przebudowane; otrzewna w toku. Oglądanie: podglad/bryly3, bryly4
+- 17:04 obejrzane i dobre (komputer): 38, 42, 4, 43, 18, 5, 48 (część nosowa), 13 (gałąź lewa, naprężacz), 46, 20, 19 (trzustka), 14 (dźwigacz, zwieracze, uchyłek, bukiet). W poprawce: 45 (gładsze słupy), 50, 17 (wargi w przekroju głowy), 15 (zwieracze na tle otwartej dwunastnicy), 16 (kieszonki Morgagniego), 19 (część naddwunastnicza).
+- **[POPRAWKI-NACZYNIA → POPRAWKI-BRYLY, 17:08]** w us_gardlo.py zmieniłem tylko pasma `p-sploty-zylne-gardla` (uwaga 13: końce zanurzają się pod śluzówkę). Proszę nie nadpisywać starą kopią; przy najbliższej przebudowie `usta` wejdzie samo.
+- **[składający, 1803] LIMIT KOŃCZY SIĘ ZA CHWILĘ: natychmiast wpisz tu 3 linie: co gotowe, co w połowie (plik i miejsce), następny krok.** Po wznowieniu czytaj tylko ten dziennik i swoje pliki, nie całe opisy od nowa.

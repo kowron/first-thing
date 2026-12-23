@@ -66,6 +66,8 @@ for org, L in (('p-dziasla', ('z-zebodolowe-gorne', 'z-zebodolowa-dolna')), ('p-
     if org in _m: NACZ_ORG.setdefault(org, {}).setdefault('z', []).extend(x for x in L if x not in _m[org].get('z', []))
 for u, L in (('t', ('gg-przyusznicze', 't-podbrodkowa')), ('z', ('z-przyusznicze', 'z-podbrodkowa'))):
     if 'p-slinianki' in _m: NACZ_ORG.setdefault('p-slinianki', {}).setdefault(u, []).extend(x for x in L if x not in _m['p-slinianki'].get(u, []))
+for org in ('p-przelyk', 'p-przelyk-czesc-piersiowa', 'p-przelyk-czesc-brzuszna', 'p-przelyk-sploty-zylne'):       # uchodzące do ż. nieparzystej krótkiej świecą, ale podpis „żż. przełykowe” nie stoi dwa razy
+    if 'z-przelykowe' in (_m.get(org, {}).get('z') or []) and 'z-nk--przelykowe' not in _m[org]['z']: NACZ_ORG.setdefault(org, {}).setdefault('z', []).append('z-nk--przelykowe')
 # jelito grube: przy każdej części świecą tylko te gałązki, które ją zaopatrują (III 276, 286; V 382–384)
 _TYLKO = {'p-jelito-grube': '--g-okreznicza --g-jelita-kretego --g-katnicza --g-wstepujaca --g-zstepujaca --g-prawa --g-lewa', 'p-jelito-slepe': '--g-katnicza', 'p-wyrostek-robaczkowy': '-', 'p-wyrostek-tetnica': '-', 'p-okreznica': '--g-okreznicza --g-wstepujaca --g-zstepujaca --g-prawa --g-lewa', 'p-okreznica-wstepujaca': '--g-okreznicza prawa--g-', 'p-zgiecie-okreznicy-prawe': 'okreznicza-prawa--g-wstepujaca srodkowa--g-prawa', 'p-okreznica-poprzeczna': 'srodkowa--g- lewa--g-wstepujaca', 'p-krezka-okreznicy-poprzecznej': 'srodkowa--g- lewa--g-wstepujaca'}
 for org, w_ in _TYLKO.items():

@@ -51,8 +51,14 @@ for st, m in (('L', 1), ('P', -1)):
     for U, i, r in ((T, 't-gleboka-jezyka', (.45, .32)), (Z, 'z-gleboka-jezyka', (.55, .4))):
         e = U.w(i, min(x['cz'] for x in U.L(i, st)), st)
         for n, u in enumerate((.12, .28, .44, .6, .76, .9)):
-            s = U.pkt(e, u); K = np.array([s+A(m*x*(.55 if n % 2 else -.12), -.25*x+(.8 if n % 2 else 0), x) for x in np.linspace(0, 16, 6)]); w_ = JEZ.wewn(K)&(JEZ.odl(K) > 1.2); w_[0] = True; j = int(np.argmin(w_)) if not w_.all() else len(K)
-            if j > 2: U.dodaj(i, K[:j], r, e, st=st, ul=u, k=2.)
+            # łukowate gałązki w miąższu, na przemian ku grzbietowi i ku brzegowi, każda z boczną odnogą (żyły idą innym łukiem niż tętnice)
+            s = U.pkt(e, u); bok = .62 if n % 2 else -.10; pw = (.34 if n % 2 else -.30)*(1 if U is T else -.8); L = 15.-(n % 3)*2.; x = np.linspace(0, L, 8); t_ = x/L; K = s+np.c_[m*(bok*x*t_+1.5*np.sin(t_*2.6+n)*(t_ > 0)*t_), pw*x+2.2*np.sin(t_*np.pi)*(-1)**n*(1 if U is T else .5), x*(1-.16*t_)]
+            w_ = JEZ.wewn(K)&(JEZ.odl(K) > 1.2); w_[0] = True; j = int(np.argmin(w_)) if not w_.all() else len(K)
+            if j > 2:
+                G = U.dodaj(i, K[:j], (r[0], r[1]*.8), e, st=st, ul=u, k=1.8)
+                for v, z_ in ((.45, 1), (.7, -1)):
+                    a_ = U.pkt(G, v); kr = U.kier(G, v); b_ = jedn(np.cross(kr, A(m*.4, 1, .2)))*z_; Q = np.array([a_+kr*y*.75+b_*(y*.55+.05*y*y) for y in (0, 1.8, 3.6, 5.4)]); o_ = JEZ.wewn(Q)&(JEZ.odl(Q) > .9)
+                    if o_[1:].all(): U.dodaj(i, Q, (r[1]*.9, r[1]*.65), G, st=st, ul=v, k=1.5)
     e = T.w('gg-grzbietowe-jezyka', 1, st)
     for cz_ in (1, 2, 3):
         e = T.w('gg-grzbietowe-jezyka', cz_, st); s = T.pkt(e, .72); T.dodaj('gg-grzbietowe-jezyka', chod(JEZ, s, (m*(1 if cz_ != 3 else -1), .5*(-1)**cz_, .2), 9, -.6, krok=1.8, faza=cz_), (.4, .3), e, st=st, ul=.72, k=1.8)
