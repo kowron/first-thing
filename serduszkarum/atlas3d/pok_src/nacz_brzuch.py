@@ -113,6 +113,16 @@ os_ = np.load(T3+'/cache/pok_zol_petle.npz')['P']; bk = json.load(open(T3+'/pok/
 pr = [e for e in T.L(J) if e.get('p') == 4 and e['R'][0] < .435]; prs = {id(e) for e in pr}; rodz = {id(e['ro']): e['ro'] for e in pr if id(e['ro']) not in prs}; AR = list(rodz.values())+[e for e in T.L(J) if id(e) not in prs and id(e) not in rodz and e.get('p') == 4]
 wie = np.vstack([e['P'][1:-1] for e in AR]); czyj = np.concatenate([[n]*(len(e['P'])-2) for n, e in enumerate(AR)]); nrw = np.concatenate([np.arange(1, len(e['P'])-1) for e in AR]); kd = cKDTree(wie); TJ = gf(np.gradient(os_, axis=0), 3, axis=0); TJ /= np.linalg.norm(TJ, axis=1)[:, None]
 wolny_slot = list(pr); zaj = {}; PROSTE = []; dl_max = 40.
+def wyrostek(U, a):
+    """t. (ż.) wyrostka w nowym przebiegu: od naczynia krętniczo-okrężniczego za końcem jelita krętego, wolnym brzegiem krezeczki, na końcu wzdłuż wyrostka (V 384); osie z pok_src/gr_reszta.py"""
+    f = T3+'/cache/pok_gr_wyrostek.npz'
+    if not os.path.exists(f): return
+    z = np.load(f); W = sorted(U.L(a+'-wyrostka-robaczkowego'), key=lambda e: e['cz']); M = W[0]; P = z[a]; ro = min((e for e in U.E if e['i'].startswith(a+'-kretniczo-okreznicza') and e['i'].endswith(('okreznicza', 'katnicza-tylna', 'katnicza-przednia', 'jelita-kretego'))), key=lambda e: np.linalg.norm(e['P']-P[0], axis=1).min()); u = U.ulam(ro, P[0]); M['ro'], M['ul'] = ro, u; M['zm'].add('od'); U.ksztalt(M, gladz(np.vstack([U.pkt(ro, u), P[1:]]), 1.), np.linspace(M['R'][0], M['R'][-1]*.8, len(P)))
+    for n in range(len([k for k in z.files if k[0] == a and len(k) > 1])):
+        g = z[f'{a}{n}']
+        if n+1 < len(W): e = W[n+1]; e['ro'], e['ul'] = M, U.ulam(M, g[0]); e['zm'].add('od'); U.ksztalt(e, np.vstack([U.pkt(M, e['ul']), g[1:]]))
+        else: U.dodaj(a+'-wyrostka-robaczkowego', g, (.5, .34) if a == 't' else (.62, .45), M, k=1.4)
+    print('wyrostek', a, 'od', ro['i'], round(u, 2), 'gałązek', len(W)-1)
 def arkady(U, id, Pkt, Wn, zrodla, r, kr, L_ods=13., co=2, sl=1.3, przes=0., p=3, dl_l=105.):
     """łuki przyjelitowe dla odcinka jelita bez dojścia: Pkt – kolejne punkty brzegu krezkowego, Wn – kierunki ku krezce; łuk biegnie L_ods mm od jelita, zaczyna się na najbliższym naczyniu zrodla; długi odcinek → kilka łuków, każdy z własnym dojściem"""
     Q = Pkt+Wn*L_ods+przes; Q = np.stack([gf(Q[:, k], sl, mode='nearest') for k in range(3)], 1) if len(Q) > 3 else Q; d = dlg(Q); n = max(1, int(round(d[-1]/dl_l))); gr = np.linspace(0, len(Q)-1, n+1).round().astype(int); W = []
@@ -178,7 +188,7 @@ for U, a in ((T, 't'), (Z, 'z')):
                 if x is not e and x['ro'] is not None and x['ro']['i'] != i: x['i'] = x['ro']['i']; x['zm'].add('i')
     G_ = [x for x in U.E if (x['i'].startswith(KO) or x['i'].startswith(a+'-okreznicza-')) and x.get('p') == 4]; U.dociagnij([x for x in G_ if '-lewa--g-zstep' in x['i']], OE, .4 if a == 't' else .8, 20., .3, .6); G_ = [x for x in G_ if '-lewa--g-zstep' not in x['i']]; U.dociagnij(G_, OKR, .4 if a == 't' else .8, 20., .3, .6, 'okrężnica '+a)
     U.dociagnij(U.L(KO+'--g-katnicza-przednia')+U.L(KO+'--g-katnicza-tylna'), OKR, .5, 14., .45, .7, 'kątnica '+a)
-    E_ = U.L('tt-esicze' if a == 't' else 'z-esicze'); U.dociagnij([x for x in E_ if x.get('p') == 4], ESI, .4 if a == 't' else .8, 24., .2, .5, 'esica '+a); U.dociagnij(U.L(a+'-wyrostka-robaczkowego')[1:], WYR, .4, 6., .3, .6)
+    E_ = U.L('tt-esicze' if a == 't' else 'z-esicze'); U.dociagnij([x for x in E_ if x.get('p') == 4], ESI, .4 if a == 't' else .8, 24., .2, .5, 'esica '+a); wyrostek(U, a)
 # esica: łuk wzdłuż brzegu krezkowego i gałązki na obie ściany tam, gdzie arkady atlasu nie sięgają
 g_ = np.load(T3+'/cache/pok_gr_osie.npz'); EP, ew = g_['P'], g_['w']; TE = np.gradient(gf(EP, 4, axis=0), axis=0); TE /= np.linalg.norm(TE, axis=1)[:, None]; KE = ob('p-krezka-okreznicy-esowatej'); ESW = ob('p-okreznica-esowata'); I_e = np.arange(int(ew[5])+8, int(ew[6])-4, 7); cE = EP[I_e]; q, _, _ = KE.naj(cE); uE = q-cE; uE -= TE[I_e]*np.einsum('ij,ij->i', uE, TE[I_e])[:, None]; uE /= np.maximum(np.linalg.norm(uE, axis=1), 1e-6)[:, None]; uE = gf(uE, 2, axis=0); uE /= np.linalg.norm(uE, axis=1)[:, None]
 _s = ESW.naj(cE+uE*14)[0]; rE = np.clip(np.einsum('ij,ij->i', _s-cE, uE), 7, 24); bE = cE+uE*(rE+.6)[:, None]

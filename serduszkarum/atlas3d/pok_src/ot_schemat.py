@@ -16,7 +16,7 @@ def wst2(P, w, gr, y, zam=False, krok=2.6):
     if zam: T[0] = T[-1] = Q_[1]-Q_[-2]
     T /= np.linalg.norm(T, axis=1)[:, None]; N = np.c_[-T[:, 1], T[:, 0]]; a, b = Q_+N*w/2, Q_-N*w/2; s = lambda q, d: np.c_[q[:, 0], np.full(len(q), y+d), q[:, 1]]; U = np.stack([s(a, -gr/2), s(b, -gr/2)], 1); V = np.stack([s(a, gr/2), s(b, gr/2)], 1); return plyta(U, V)
 def pier(c, r1, r0, y, gr, n=44): q = luki(c, (.5*(r1[0]+r0[0]), .5*(r1[1]+r0[1])), 0, 360, 80); return wst2(q, r1[0]-r0[0], gr, y, True, 2*np.pi*r1[0]/n)
-def panele(o=(0., -165., 985.)):
+def panele(o=(0., -165., 772.), skala=1.4, z0=756.):
     """trzy przekroje poprzeczne: narząd na krezce (wewnątrz) – za otrzewną – przyrośnięty; kręgosłup u dołu ryciny"""
     G = []; y = o[1]
     for j, dx in enumerate((-60., 0., 60.)):
@@ -28,7 +28,7 @@ def panele(o=(0., -165., 985.)):
             g = (c[0]+12.5, c[1]-7.5); L = [np.vstack([luki(c, r, 16, 236, 44), [c[0]-7, c[1]-11.6], [c[0], c[1]-9.2], [c[0]+3, c[1]-9], luki(g, (7.2, 7.2), 205, 0, 18), [c[0]+20.4, c[1]+1.], [c[0]+20.8, c[1]+5.2]])]; G.append(('sch-jelito-c', pier(g, (6.4, 6.4), (3.8, 3.8), y, 6., 28), 'okreznica'))
             d0 = luki((c[0]+1, c[1]+1), (19.4, 17.6), -76, -20, 12); G.append(('sch-zlepienie', lacz([wst2(d0[k:k+2], 1.1, 6.2, y) for k in range(0, 12, 2)]), 'wiezadlo'))
         G.append(('sch-otrzewna-'+'abc'[j], lacz([wst2(q, 1.3, 6.6, y, krok=2.7) for q in L]), 'obszar'))
-    return G
+    return [(i, ((v-[0, o[1], o[2]])*[skala*.98, 1.2, skala]+[0, o[1], z0], t), b) for i, (v, t), b in G]
 def zarodek(o=(0., -165., 985.)):
     c = (o[0], o[2]); y = o[1]; box = (c[0]-36, c[0]+36, c[1]-38, c[1]+38); r = (26.6, 29.6); G = {}
     tlo = [('zar-sciana', pier(c, (33, 36), (27.5, 30.5), y, 5.), 'miesien'), ('zar-kregi', plaski(okrag(c[0], c[1]-30, 8, 7), y, box, 5.6), 'kosc'), ('zar-aorta', plaski(okrag(c[0], c[1]-20.5, 2.4), y, box, 6.), 'miazga'), ('zar-cewa', pier((c[0], c[1]-2), (6.2, 6.2), (3.4, 3.4), y, 6.4, 30), 'jelito'), ('zar-watroba', plaski(okrag(c[0], c[1]+14.5, 9.6, 6.2), y, box, 6.), 'watroba'), ('zar-otrzewna', lacz([wst2(luki(c, r, -52, 82, 40), 1.2, 6.2, y), wst2(luki(c, r, 98, 232, 40), 1.2, 6.2, y)]), 'obszar'), ('zar-naczynie', plaski(pas([(c[0], c[1]-20), (c[0], c[1]-9)], .9), y, box, 5.8), 'miazga')]
@@ -46,11 +46,11 @@ def warstwy(o=(30., -170., 985.)):
 def strzalkowy(x0=14.):
     """sieć większa i zachyłek dolny w przekroju strzałkowym (rozsunięte blaszki); płaty szerokości 16 mm"""
     ix = int(round((x0-S.x0[0])/H)); sl = lambda i: np.argwhere(B[i][ix])*H+[S.x0[1], S.x0[2]]; ok = sl('p-okreznica-poprzeczna'); zo = sl('p-zoladek'); W_ = lin('p-krzywizna-wieksza'); W_ = W_[W_[:, 2] < 1100]; j = np.argmin(np.abs(W_[:, 0]-x0)); kw = W_[j, 1:]; g0 = mapa_przodu(); y0 = lambda z: float(m2(g0, np.array([x0]), np.array([z]))[0])
-    oc = ok.mean(0); oy, od, og = ok[:, 0].min(), ok[:, 1].min(), ok[:, 1].max(); tr = lin('p-nasada-krezki-okr-poprzecznej'); t = tr[np.argmin(np.abs(tr[:, 0]-x0)), 1:]; dol = 862.
-    P1 = [[kw[0]+1, kw[1]-1], [min(kw[0], oy)-3, kw[1]-14], [oy-5.5, oc[1]]]+[[y0(z)-3.4, z] for z in np.arange(od-16, dol+8, -18)]+[[y0(dol)-2.6, dol+2], [y0(dol)+.6, dol-1.5]]
+    oc = ok.mean(0); oy, od, og = ok[:, 0].min(), ok[:, 1].min(), ok[:, 1].max(); tr = lin('p-nasada-krezki-okr-poprzecznej'); t = tr[np.argmin(np.abs(tr[:, 0]-x0)), 1:]; dol = 836.
+    P1 = [[kw[0]+1, kw[1]-1], [min(kw[0], oy)-4, kw[1]-14], [oy-7, oc[1]]]+[[y0(z)-4.6, z] for z in np.arange(od-16, dol+8, -18)]+[[y0(dol)-3.6, dol+2], [y0(dol)-.4, dol-1.5]]
     P2 = [[y0(dol)+3, dol+2]]+[[y0(z)+1.6, z] for z in np.arange(dol+14, od-10, 18)]+[[oy-1.4, od+3], [oy-1.6, oc[1]], [oy+5, og-1], [oc[0]+4, og+2.4], [.5*(oc[0]+t[0])+6, .5*(og+t[1])+2], [t[0]+1, t[1]+1]]
     def wst(P, gr, sz=16.): Q_ = krzywa(np.c_[0*np.array(P)[:, :1], np.array(P)], 1.5); return Q_, tasma(Q_+[x0, 0, 0], [1., 0, 0], gr, sz, 12)
-    q1, a = wst(P1, 1.9); q2, b = wst(P2, 1.9); z1 = q1[q1[:, 2] > od-14]; z2 = q2[(q2[:, 2] > od-14)]; ob_ = np.vstack([z1[:, 1:], z2[:, 1:]]); kon = np.vstack([ob_, ])
+    q1, a = wst(P1, 2.6); q2, b = wst(P2, 2.6); z1 = q1[q1[:, 2] > od-14]; z2 = q2[(q2[:, 2] > od-14)]; ob_ = np.vstack([z1[:, 1:], z2[:, 1:]]); kon = np.vstack([ob_, ])
     F = w_wiel(np.vstack([z1[::3, 1:], z2[::3, 1:]])); G = {'przednia': a, 'tylna': b}
     v, t_ = plaski(lambda x, z: F(x, z)-.9, 0., (-200, -120, od-20, 1070), 13., 1.2); G['zachylek'] = (np.c_[x0+v[:, 1], v[:, 0], v[:, 2]], t_[:, ::-1]); G['x0'] = x0; return G
 if __name__ == '__main__':

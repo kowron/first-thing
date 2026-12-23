@@ -10,7 +10,8 @@ ODB_L = ODBYT-ESI_K; F_ODB = [('p-fald-poprzeczny-gorny', ODBYT-.665*95, -90, 8.
 _x = np.zeros(len(S0))
 for _, a, k, h in F_ODB: _x += np.sign(k)*3.6*np.exp(-((S0-a)/11.)**2)      # wcięcie z lewej → oś odsuwa się w prawo
 T0 = norma(np.gradient(P0, axis=0)); P0 = P0.copy(); P0[:, 0] += _x*sm(ESI_K-4, ESI_K+12, S0)
-BIEG = np.array([9., 7., 7.]); P0 += BIEG*(np.clip(1-S0/30., 0, 1)**2)[:, None]      # biegun dna (początek wyrostka) przesunięty ku tyłowi i przyśrodkowo: ściana przednia i boczna wypuklają się najniżej (s. 271)
+BIEG = np.array([2., 3., 1.]); OR_S, OR_K = 31., 1.92;      # ujście wyrostka: ściana tylno-przyśrodkowa, ok. 2,5 cm poniżej zastawki okrężnicy
+P0 += BIEG*(np.clip(1-S0/30., 0, 1)**2)[:, None]      # dno wypukla się najniżej z przodu i z boku (s. 271)
 def _ramka():
     K = np.zeros_like(P0); w = [0, KON_SL, WST_K-10, ZGP_K+6, (ZGP_K+POP_K)/2, POP_K-8, ZGL_K-8, ZST_K, ZST_K+60, ESI_K-70, ESI_K-14, ESI_K+10, LC]; k = np.array([(0, -1, 0), (0, -1, 0), (.1, -1, 0), (0, -.62, -.8), (0, -.42, -.9), (0, -.62, -.8), (0, -1, 0), (0, -1, 0), (0, -1, -.2), (0, -.75, -.7), (0, -.6, -.8), (0, -1, -.35), (0, -1, 0)], float)
     for j in range(3): K[:, j] = np.interp(S0, w, k[:, j])

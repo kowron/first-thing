@@ -2,9 +2,10 @@
 """Składa atlas układu pokarmowego dla Brzuszka do T3/wyjscie_pok:
   atlas/atlas.json          – drzewo narządów z opisami, przycięte drzewa tętnic i żył (tylko naczynia narządów pokarmowych i ich droga do serca), unaczynienie, angielski, dane schematów, naczynia dorysowane
   atlas/dane3d_pok.json     – geometria układu (spakowana); atlas/pok-*.json – siatki regionów, doczytywane okolicami
+  atlas/plansze/p/          – osiem plansz w paczkach (obrazy: buduj_plansze.js --uklad p – przerysowuje tylko zmienione ujęcia)
   app_atlas_pok.js / .css   – osadzenie w stronie działu (zakładka „Atlas”, przyciski „W atlasie”)
 Silnik, panel, ciało i osie naczyń strona bierze z ../serduszkarum/atlas/3d/ – tu ich nie ma.
-python3 silnik/zloz_pok.py [--bez-sklejania] [--strona] (--strona: próbna strona Brzuszka i Serduszkarum obok siebie w T3/proba_brz)"""
+python3 silnik/zloz_pok.py [--bez-sklejania] [--rysuj-plansze] [--bez-plansz] [--strona] (--strona: próbna strona Brzuszka i Serduszkarum obok siebie w T3/proba_brz)"""
 import json, os, re, shutil, subprocess, sys
 sys.dont_write_bytecode = True; TU = os.path.dirname(os.path.abspath(__file__)); T3 = os.path.dirname(TU); sys.path.insert(0, TU); sys.path.insert(0, T3+'/lib')
 from pakuj_dane import pakuj
@@ -38,6 +39,7 @@ def droga_osi(u, ch):
             e = E[e['od'][0]]; W.add(e['i'])
     return W
 def zbuduj(rap):
+    global AT; cel = AT       # składane obok i podmieniane na końcu: przerwanie w połowie nie zostawia pustego atlasu
     if '--bez-sklejania' not in sys.argv or not os.path.exists(T3+'/dane3d_pok.json'):
         r = subprocess.run([sys.executable, T3+'/lib/pok.py', 'sklej'], capture_output=True, text=True, env=dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1'))
         if r.returncode: raise SystemExit('BŁĄD lib/pok.py sklej: '+r.stderr[-900:])
@@ -80,11 +82,21 @@ def zbuduj(rap):
     nz = [r for r in reg if r['id'] in ('glowa', 'klatka', 'brzuch', 'miednica')]
     X = dict(v=1, drzewa=drz, regiony=reg, regionyU=dict(p=[dict(id=a, n=b) for a, b, _ in OKOLICE], t=nz, z=nz), okolice={a: c.split() for a, _, c in OKOLICE}, unacz=un, zrodlo='Bochenek, Anatomia człowieka, t. III', zrodla=dict(p='Bochenek, Anatomia człowieka, t. III', t='Bochenek, Anatomia człowieka, t. V', z='Bochenek, Anatomia człowieka, t. V'),
              dane=dict(en=en, linie=[l for l in dane2['linie'] if l[0] in zost], boki={k: v for k, v in dane2['boki'].items() if k in zost}, id={}, indeks={}, tablice={}), dodatki=dod, notatki=notatki(m['drzewo'], rap))
-    os.makedirs(AT, exist_ok=True); [os.remove(AT+'/'+f) for f in os.listdir(AT)]; zapisz(AT+'/atlas.json', js(X)); zapisz(AT+'/dane3d_pok.json', js(pakuj(d)))
+    AT = W+'/_nowy_%d' % os.getpid(); shutil.rmtree(AT, ignore_errors=True); os.makedirs(AT, exist_ok=True); X['plansze'] = plansze(rap); zapisz(AT+'/atlas.json', js(X)); zapisz(AT+'/dane3d_pok.json', js(pakuj(d)))
     for p in d['paczki']: shutil.copyfile(f'{T3}/cialo/wyjscie/{p}.json', f'{AT}/{p}.json')
     def licz(n): return 1+sum(licz(c) for c in n.get('c', []))
-    rap.append(f"atlas.json {kb(AT+'/atlas.json'):.0f} KB: narządy {licz(P)}, tętnice {ile['t']}, żyły {ile['z']}, unaczynienie {len(un)}, angielski {len(en)}; dane3d_pok.json {kb(AT+'/dane3d_pok.json'):.0f} KB; paczki {len(d['paczki'])} ({sum(kb(f'{AT}/{p}.json') for p in d['paczki']):.0f} KB); plików {len(os.listdir(AT))}")
+    rap.append(f"atlas.json {kb(AT+'/atlas.json'):.0f} KB: narządy {licz(P)}, tętnice {ile['t']}, żyły {ile['z']}, unaczynienie {len(un)}, angielski {len(en)}; dane3d_pok.json {kb(AT+'/dane3d_pok.json'):.0f} KB; paczki {len(d['paczki'])} ({sum(kb(f'{AT}/{p}.json') for p in d['paczki']):.0f} KB); plików {sum(len(F) for _, _, F in os.walk(AT))}")
+    shutil.rmtree(cel, ignore_errors=True); os.rename(AT, cel); AT = cel
     return X
+def plansze(rap):
+    """osiem plansz: kopia gotowych obrazów z silnik/wyjscie/plansze/p (rysuje je buduj_plansze.js --uklad p, do 7 minut; z --rysuj-plansze robi to ten skrypt) i paczki p<nr>-<motyw>.json; 0 = plansz jeszcze nie ma (przycisk ukryty)"""
+    from zloz3d import pakuj_plansze
+    z = TU+'/wyjscie/plansze/p'
+    if '--bez-plansz' in sys.argv: return 0
+    if '--rysuj-plansze' in sys.argv:
+        r = subprocess.run(['node', TU+'/buduj_plansze.js', '--uklad', 'p'], capture_output=True, text=True); t = [l for l in r.stdout.splitlines() if l.strip()]; bp = next((l for l in t if l.startswith('BEZ PODPISU')), t[-1] if t else ''); rap.append('plansze: '+bp[:400] if not r.returncode else 'UWAGA – błąd buduj_plansze.js: '+r.stderr[-400:])
+    if not os.path.exists(z+'/plansze.json'): rap.append('plansze: jeszcze nie zbudowane – przycisk ukryty'); return 0
+    shutil.copytree(z, AT+'/plansze/p'); pakuj_plansze(AT+'/plansze/p', rap, ()); return 1
 def notatki(drzewo, rap):
     """przyciski „W atlasie” w notatkach: {"rozdział/podrozdział[/część]": id} – zob. silnik/notatki_pok.py"""
     try: import notatki_pok

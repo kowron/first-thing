@@ -9,7 +9,7 @@
    "en": "Large intestine",
    "typ": "narzad",
    "s": "268–299",
-   "i": "Ostatni odcinek przewodu pokarmowego, od zastawki okrężnicy do odbytu: jelito ślepe z wyrostkiem, okrężnica i odbytnica. Długość 120–150 cm (ok. 1/4 jelita cienkiego), średnica w rozkurczu 5–8 cm; najszersze jest jelito ślepe, ku końcowi się zwęża. Wchłania wodę, obficie wydziela śluz i zagęszcza treść w kał; żyje w nim obfita flora bakteryjna.",
+   "i": "Ostatni odcinek przewodu pokarmowego, od zastawki okrężnicy do odbytu: jelito ślepe z wyrostkiem, okrężnica i odbytnica. Długość 120–150 cm (ok. 1/4 jelita cienkiego), średnica w rozkurczu 5–8 cm; najszersze jest jelito ślepe, ku końcowi się zwęża. Wchłania wodę, obficie wydziela śluz i zagęszcza treść w kał; żyje w nim obfita flora bakteryjna. Na modelu jest krótsze (ok. 86 cm) i węższe (3,5–4,5 cm).",
    "nacz": {
     "t": [
      "t-krezkowa-gorna",
@@ -39,7 +39,7 @@
      "z-odbytnicze-dolne"
     ],
     "tt": "Dwie tętnice: krezkowa górna do jelita ślepego, wyrostka, okrężnicy wstępującej i prawych 2/3 poprzecznej, krezkowa dolna do reszty okrężnicy i prawie całej odbytnicy. Sąsiednie gałęzie łączą się łukami, zwykle tylko w dwóch piętrach.",
-    "zt": "Towarzyszą tętnicom i uchodzą do ż. wrotnej przez ż. krezkową górną i dolną. Tylko dolna część odbytnicy oddaje krew także do ż. biodrowej wewnętrznej (ż. główna dolna).",
+    "zt": "Towarzyszą tętnicom i uchodzą do ż. wrotnej przez ż. krezkową górną i dolną. Do dorzecza ż. głównej dolnej krew odpływa też z odbytnicy (żż. odbytnicze środkowe i dolne) oraz drobnymi żyłami zaotrzewnowymi z tylnej ściany okrężnicy wstępującej i zstępującej.",
     "s": "III 276, 286–287, 296; V 380–390, 538–539"
    },
    "r": "grube",
@@ -51,7 +51,7 @@
      "en": "Caecum",
      "typ": "narzad",
      "s": "269–273",
-     "i": "Początek jelita grubego: ślepe wypuklenie poniżej ujścia jelita krętego, w prawym dole biodrowym na mięśniu biodrowo-lędźwiowym. Ma 7–8 cm długości i tyle samo średnicy, taśmy i wypuklenia. Zwykle (92%) całe pokryte otrzewną, więc ruchome; często zwisa nad brzegiem miednicy małej. Puste przykrywają pętle jelita cienkiego, wypełnione przylega do przedniej ściany brzucha.",
+     "i": "Początek jelita grubego: ślepe wypuklenie poniżej ujścia jelita krętego, w prawym dole biodrowym na mięśniu biodrowo-lędźwiowym. Ma 7–8 cm długości i tyle samo średnicy, taśmy i wypuklenia. Zwykle (92%) całe pokryte otrzewną, więc ruchome; często zwisa nad brzegiem miednicy małej. Razem z wyrostkiem często przykrywa prawy moczowód tam, gdzie krzyżuje się on z naczyniami biodrowymi wspólnymi. Puste przykrywają pętle jelita cienkiego, wypełnione przylega do przedniej ściany brzucha.",
      "nacz": {
       "t": [
        "t-krezkowa-gorna",
@@ -203,7 +203,7 @@
        "en": "Orifice of vermiform appendix",
        "typ": "otwor",
        "s": "271, 273–274",
-       "i": "Mały otwór, ostro odgraniczony od jelita ślepego, znacznie mniejszy niż ujście jelita krętego. Zwykle przesunięty przyśrodkowo i ku tyłowi. Na przedniej ścianie brzucha odpowiada mu punkt McBurneya albo Lanza.",
+       "i": "Mały otwór, ostro odgraniczony od jelita ślepego, znacznie mniejszy niż ujście jelita krętego. Zwykle przesunięty przyśrodkowo i ku tyłowi. Na przedniej ścianie brzucha odpowiada mu punkt McBurneya albo punkt Lanza.",
        "x": [
         "p-punkt-mcburneya"
        ]
@@ -236,7 +236,7 @@
        "en": "Appendicular artery",
        "typ": "naczynie",
        "s": "180, 276; V 384",
-       "i": "Odchodzi od t. krętniczo-okrężniczej, przechodzi za końcem jelita krętego i biegnie wzdłuż wolnego brzegu krezeczki. Tworzy tylko drobne zespolenia z tętnicami jelita ślepego.",
+       "i": "Odchodzi od t. krętniczo-okrężniczej, przechodzi za końcem jelita krętego, wchodzi w krezeczkę i w końcowym odcinku biegnie wzdłuż wyrostka. Tworzy tylko drobne zespolenia z tętnicami jelita ślepego.",
        "nacz": {
         "t": [
          "t-wyrostka-robaczkowego",
@@ -258,15 +258,7 @@
        "en": "~McBurney's point",
        "typ": "punkt",
        "s": "273, 298",
-       "i": "Rzut ujścia wyrostka na przednią ścianę brzucha: na linii od pępka do prawego kolca biodrowego przedniego górnego, 6 cm od kolca."
-      },
-      {
-       "id": "p-punkt-lanza",
-       "n": "punkt Lanza",
-       "en": "~Lanz's point",
-       "typ": "punkt",
-       "s": "273",
-       "i": "Drugi punkt, któremu może odpowiadać rzut ujścia wyrostka. Na modelu: na linii łączącej oba kolce biodrowe przednie górne, w jednej trzeciej drogi od prawej strony. Bochenek odsyła tu do t. II (s. 90)."
+       "i": "Rzut ujścia wyrostka na przednią ścianę brzucha: na linii od pępka do prawego kolca biodrowego przedniego górnego, 6 cm od kolca. Na modelu ujście wypada ok. 2 cm niżej."
       },
       {
        "id": "p-wyrostek-polozenia",
@@ -274,7 +266,7 @@
        "en": "~Positions of vermiform appendix",
        "typ": "grupa",
        "s": "272, 274",
-       "i": "Położenie wyrostka jest bardzo zmienne i zależy też od położenia jelita ślepego. Na modelu pokazano naraz pięć opisanych położeń.",
+       "i": "Położenie wyrostka jest bardzo zmienne i zależy też od położenia jelita ślepego. Na modelu widać naraz położenie typowe i cztery inne.",
        "c": [
         {
          "id": "p-wyrostek-poloz-1",
@@ -373,6 +365,16 @@
          "pow": "5"
         },
         {
+         "id": "p-wyrostek-sluzowa",
+         "n": "błona śluzowa wyrostka",
+         "la": "tunica mucosa",
+         "en": "~Mucosa of vermiform appendix",
+         "typ": "warstwa",
+         "s": "275",
+         "i": "Podobna do błony śluzowej okrężnicy; leżą w niej liczne grudki chłonne.",
+         "pow": "5"
+        },
+        {
          "id": "p-migdalek-jelitowy",
          "n": "migdałek jelitowy (grudki chłonne wyrostka)",
          "la": "tonsilla intestinalis",
@@ -391,7 +393,7 @@
          "en": "~Lumen of appendix",
          "typ": "jama",
          "s": "274–275",
-         "i": "Wąskie; czasem niedrożne w części przebiegu, a w 2–3% nie ma go wcale. Z wiekiem zarasta częściej.",
+         "i": "Wąskie; w późniejszym wieku częściej zarasta.",
          "pow": "5"
         }
        ]
@@ -414,10 +416,7 @@
        "t-okreznicza-srodkowa",
        "t-krezkowa-dolna",
        "t-okreznicza-lewa",
-       "tt-esicze",
-       "t-odbytnicza-gorna",
-       "t-odbytnicza-srodkowa",
-       "t-odbytnicza-dolna"
+       "tt-esicze"
       ],
       "z": [
        "z-krezkowa-gorna",
@@ -427,14 +426,11 @@
        "z-krezkowa-dolna",
        "z-okreznicza-lewa",
        "z-esicze",
-       "z-odbytnicza-gorna",
-       "z-wrotna",
-       "z-odbytnicze-srodkowe",
-       "z-odbytnicze-dolne"
+       "z-wrotna"
       ],
-      "tt": "Dwie tętnice: krezkowa górna do jelita ślepego, wyrostka, okrężnicy wstępującej i prawych 2/3 poprzecznej, krezkowa dolna do reszty okrężnicy i prawie całej odbytnicy. Sąsiednie gałęzie łączą się łukami, zwykle tylko w dwóch piętrach.",
-      "zt": "Towarzyszą tętnicom i uchodzą do ż. wrotnej przez ż. krezkową górną i dolną. Tylko dolna część odbytnicy oddaje krew także do ż. biodrowej wewnętrznej (ż. główna dolna).",
-      "s": "III 276, 286–287, 296; V 380–390, 538–539"
+      "tt": "T. krezkowa górna: okrężnica wstępująca i prawe 2/3 poprzecznej (gałąź okrężnicza t. krętniczo-okrężniczej, tt. okrężnicze prawa i środkowa). T. krezkowa dolna: lewa 1/3 poprzecznej, zstępująca i esowata (t. okrężnicza lewa, tt. esowate). Sąsiednie gałęzie łączą się łukami, zwykle tylko w dwóch piętrach.",
+      "zt": "Towarzyszą tętnicom i uchodzą do ż. krezkowej górnej i dolnej → ż. wrotna. Z tylnej ściany okrężnicy wstępującej i zstępującej odchodzą też drobne żyły zaotrzewnowe do dorzecza ż. głównej dolnej.",
+      "s": "III 286–287; V 382–388, 538–539, 543"
      },
      "r": "grube",
      "c": [
@@ -529,7 +525,7 @@
        "en": "Ascending colon",
        "typ": "odcinek",
        "s": "279–282",
-       "i": "Przedłużenie jelita ślepego, 15–20 cm, mniej więcej pionowe, do dolnej powierzchni wątroby. Z tyłu leży na mięśniu biodrowym, wyżej w rowku między mięśniem lędźwiowo-udowym a czworobocznym lędźwi, i sięga dolnego końca nerki prawej. Zwykle zaotrzewnowa: otrzewna pokrywa ją z przodu i z boków; krezkę ma w ok. 1/3 przypadków.",
+       "i": "Przedłużenie jelita ślepego, 15–20 cm, mniej więcej pionowe, do dolnej powierzchni wątroby. Z tyłu leży na mięśniu biodrowym, wyżej w rowku między mięśniem lędźwiowo-udowym a czworobocznym lędźwi, i sięga dolnego końca nerki prawej. Przyśrodkowo mięsień lędźwiowo-udowy i pętle jelita cienkiego, bocznie ściana brzucha, z przodu pętle jelita, a gdy jest wypełniona – przednia ściana brzucha. Zwykle zaotrzewnowa: otrzewna pokrywa ją z przodu i z boków; krezkę ma w ok. 1/3 przypadków.",
        "nacz": {
         "t": [
          "t-okreznicza-prawa",
@@ -567,22 +563,25 @@
        "en": "Right colic flexure",
        "typ": "czesc",
        "s": "282",
-       "i": "Przejście okrężnicy wstępującej w poprzeczną, na przedniej powierzchni dolnej 1/3 nerki prawej; dalej schodzi na część zstępującą dwunastnicy, z którą jest zrośnięte. Z przodu wątroba – zostaje na niej wycisk okrężniczy. W linii pachowej na wysokości ok. 8. żebra. Kąt prosty lub rozwarty; bardziej przesuwalne niż lewe.",
+       "i": "Przejście okrężnicy wstępującej w poprzeczną, na przedniej powierzchni dolnej 1/3 nerki prawej; dalej schodzi na część zstępującą dwunastnicy, z którą jest zrośnięte. Z przodu wątroba – zostaje na niej wycisk okrężniczy. W linii pachowej na wysokości ok. 8. żebra. Kąt prosty lub rozwarty; bardziej przesuwalne niż lewe: często trzyma je tylko słabe więzadło wątrobno-okrężnicze.",
+       "x": [
+        "p-wiezadlo-watrobno-okreznicze"
+       ],
        "nacz": {
         "t": [
          "t-okreznicza-prawa",
-         "t-kretniczo-okreznicza",
+         "t-okreznicza-srodkowa",
          "t-krezkowa-gorna"
         ],
         "z": [
          "z-okreznicza-prawa",
-         "z-kretniczo-okreznicza",
+         "z-okreznicza-srodkowa",
          "z-krezkowa-gorna",
          "z-wrotna"
         ],
-        "tt": "T. okrężnicza prawa biegnie zaotrzewnowo poprzecznie w prawo, przed naczyniami jądrowymi (jajnikowymi), prawym moczowodem i mięśniem lędźwiowo-udowym; przy jelicie dzieli się na gałąź wstępującą i zstępującą. Od dołu dochodzi gałąź okrężnicza t. krętniczo-okrężniczej.",
-        "zt": "Do ż. krezkowej górnej → ż. wrotna; drobne żyły w tylnej ścianie łączą się z żyłami zaotrzewnowymi (dorzecze ż. głównej dolnej).",
-        "s": "III 286–287; V 383, 538, 543"
+        "tt": "Łuk, w który łączą się gałąź wstępująca t. okrężniczej prawej i t. okrężnicza środkowa (obie z t. krezkowej górnej).",
+        "zt": "Ż. okrężnicza prawa i środkowa → ż. krezkowa górna → ż. wrotna.",
+        "s": "V 382–383, 538"
        },
        "alias": [
         "zgięcie wątrobne",
@@ -601,7 +600,6 @@
        "nacz": {
         "t": [
          "t-okreznicza-srodkowa",
-         "t-okreznicza-prawa",
          "t-okreznicza-lewa"
         ],
         "z": [
@@ -648,7 +646,6 @@
          "nacz": {
           "t": [
            "t-okreznicza-srodkowa",
-           "t-okreznicza-prawa",
            "t-okreznicza-lewa"
           ],
           "z": [
@@ -658,7 +655,7 @@
            "z-krezkowa-dolna",
            "z-wrotna"
           ],
-          "tt": "Prawe 2/3 zaopatruje t. okrężnicza środkowa (z krezkowej górnej), biegnąca w krezce okrężnicy poprzecznej; lewą 1/3 gałąź wstępująca t. okrężniczej lewej (z krezkowej dolnej). Obie zespalają się łukiem, ale po podwiązaniu t. środkowej to zespolenie nie wystarcza i odcinek jelita obumiera.",
+          "tt": "Prawe 2/3 zaopatruje t. okrężnicza środkowa (z krezkowej górnej), biegnąca w krezce okrężnicy poprzecznej; lewą 1/3 gałąź wstępująca t. okrężniczej lewej (z krezkowej dolnej). Obie zespalają się łukiem, ale po podwiązaniu t. środkowej to zespolenie nie wystarcza i odcinek jelita obumiera. Pomagają też gałęzie sieciowe t. śledzionowej, biegnące w tylnej ścianie sieci większej.",
           "zt": "Z prawych 2/3 do ż. krezkowej górnej, z lewej 1/3 do krezkowej dolnej → ż. wrotna.",
           "s": "III 286–287; V 382–383, 388"
          }
@@ -914,7 +911,7 @@
        "z-sromowa-wewnetrzna",
        "z-biodrowa-wewnetrzna"
       ],
-      "tt": "Trzy tętnice, licznie zespolone: nieparzysta odbytnicza górna (koniec krezkowej dolnej) – główny dopływ, do części kroczowej; parzyste odbytnicza środkowa (z biodrowej wewnętrznej) i dolna (ze sromowej wewnętrznej) – dolny odcinek i skóra odbytu. Do tylnej ściany dochodzą drobne gałązki t. krzyżowej pośrodkowej.",
+      "tt": "Trzy tętnice, licznie zespolone: nieparzysta odbytnicza górna (koniec krezkowej dolnej) – główny dopływ, do części kroczowej; parzyste odbytnicza środkowa (z biodrowej wewnętrznej) i dolna (ze sromowej wewnętrznej) – dolny odcinek i skóra odbytu. T. odbytnicza górna zespala się u góry z tt. esowatymi; podwiązana poniżej tego zespolenia grozi martwicą odbytnicy. Do tylnej ściany dochodzą drobne gałązki t. krzyżowej pośrodkowej.",
       "zt": "Ze splotów odbytniczych w dwie strony: ż. odbytnicza górna → krezkowa dolna → ż. wrotna; żż. odbytnicze środkowe → ż. biodrowa wewnętrzna, dolne → ż. sromowa wewnętrzna → ż. biodrowa wewnętrzna; dalej ż. główna dolna. To jedno z czterech zespoleń obu układów.",
       "s": "III 296; V 388, 390, 407–410, 535, 543"
      },
@@ -936,7 +933,7 @@
          "en": "Rectal ampulla",
          "typ": "obszar",
          "s": "287–288",
-         "i": "Stale rozszerzona część miedniczna, zwłaszcza jej dolny odcinek. Obwód do 24 cm, pojemność ponad 500 ml. Główną przyczyną jej powstania nie jest gromadzenie się kału."
+         "i": "Stale rozszerzona część miedniczna, zwłaszcza jej dolny odcinek. Obwód do 24 cm, pojemność ponad 500 ml."
         },
         {
          "id": "p-zgiecie-krzyzowe",
@@ -1166,7 +1163,7 @@
        "en": "~Interior of rectum",
        "typ": "przekroj",
        "s": "293–295",
-       "i": "Odbytnica otwarta od przodu, jak na rycinie 191: u góry trzy fałdy poprzeczne, na przemian z lewej, z prawej i z lewej, niżej słupy, zatoki, pierścień odbytniczy i oba zwieracze w przekroju. Zmarszczki podłużne poza fałdami stałymi wygładzają się przy rozciągnięciu.",
+       "i": "Odbytnica otwarta od przodu (por. ryc. 191): u góry trzy fałdy poprzeczne, na przemian z lewej, z prawej i z lewej, niżej słupy, zatoki, pierścień odbytniczy i oba zwieracze w przekroju. Zmarszczki podłużne poza fałdami stałymi wygładzają się przy rozciągnięciu.",
        "x": [
         "p-faldy-poprzeczne-odbytnicy",
         "p-slupy-odbytnicze",
@@ -1179,9 +1176,35 @@
        "n": "ściana odbytnicy i zwieracze",
        "en": "~Wall of rectum and sphincters",
        "typ": "grupa",
-       "s": "291–293",
+       "s": "291–295",
        "i": "Błona zewnętrzna (u góry otrzewna, niżej tkanka łączna z naczyniami), bardzo gruba błona mięśniowa z dwóch warstw gładkich i błona śluzowa. Tkanka podśluzowa w części miednicznej jest wiotka i mieści splot żylny, w kroczowej zbita, zrośnięta z mięśniówką.",
        "c": [
+        {
+         "id": "p-odb-zewnetrzna",
+         "n": "błona zewnętrzna odbytnicy",
+         "en": "~Outer coat of rectum",
+         "typ": "warstwa",
+         "s": "291",
+         "i": "U góry otrzewna, a tam, gdzie jej nie ma – tkanka łączna. Biegną w niej naczynia odbytnicy, zanim wejdą w błonę mięśniową."
+        },
+        {
+         "id": "p-odb-sluzowa",
+         "n": "błona śluzowa odbytnicy",
+         "la": "tunica mucosa",
+         "en": "~Mucosa of rectum",
+         "typ": "warstwa",
+         "s": "293–295",
+         "i": "W części miednicznej gładka, bez kosmków, z trzema stałymi fałdami poprzecznymi; w kroczowej ma trzy pasy: fałdów odbytniczych, pośredni i skórny."
+        },
+        {
+         "id": "p-odb-podsluzowa",
+         "n": "tkanka podśluzowa odbytnicy",
+         "la": "tela submucosa",
+         "en": "~Submucosa of rectum",
+         "typ": "warstwa",
+         "s": "295",
+         "i": "W części miednicznej wiotka, mieści splot żylny odbytniczy wewnętrzny; w kroczowej zbita i silnie zrośnięta z warstwą okrężną."
+        },
         {
          "id": "p-odb-warstwa-podluzna",
          "n": "warstwa podłużna odbytnicy",
@@ -1239,13 +1262,14 @@
           "t": [
            "t-odbytnicza-dolna",
            "t-odbytnicza-srodkowa",
+           "t-kroczowa",
            "t-sromowa-wewnetrzna"
           ],
           "z": [
            "z-odbytnicze-dolne",
            "z-sromowa-wewnetrzna"
           ],
-          "tt": "T. odbytnicza dolna (ze sromowej wewnętrznej) i środkowa (z biodrowej wewnętrznej).",
+          "tt": "T. odbytnicza dolna i t. kroczowa (obie ze sromowej wewnętrznej) oraz t. odbytnicza środkowa (z biodrowej wewnętrznej).",
           "zt": "Do żż. odbytniczych dolnych → ż. sromowa wewnętrzna.",
           "s": "IV 403; V 410"
          },
@@ -1268,7 +1292,11 @@
            "typ": "miesien",
            "s": "IV 403",
            "i": "Główna warstwa: połowa prawa i lewa po bokach odbytu, od kości guzicznej i więzadła odbytowo-guzicznego do środka ścięgnistego krocza.",
-           "nr": 2
+           "nr": 2,
+           "x": [
+            "p-wiezadlo-odbytowo-guziczne",
+            "p-srodek-sciegnisty-krocza"
+           ]
           },
           {
            "id": "p-zw-zewn-gleboka",
@@ -1279,6 +1307,36 @@
            "s": "IV 403",
            "i": "Najwyższa, ściśle okrężna, bez przyczepów kostnych; od góry wnikają między oba zwieracze włókna dźwigacza odbytu.",
            "nr": 3
+          },
+          {
+           "id": "p-wiezadlo-odbytowo-guziczne",
+           "n": "więzadło odbytowo-guziczne",
+           "la": "ligamentum anococcygeum",
+           "en": "Anococcygeal ligament",
+           "typ": "wiezadlo",
+           "s": "IV 401, 403",
+           "i": "Pasmo między kością guziczną a odbytem; razem z kością guziczną jest tylnym przyczepem części środkowej zwieracza zewnętrznego."
+          },
+          {
+           "id": "p-srodek-sciegnisty-krocza",
+           "n": "środek ścięgnisty krocza",
+           "la": "centrum tendineum perinei",
+           "en": "Perineal body",
+           "typ": "wiezadlo",
+           "s": "IV 403",
+           "i": "Leży przed odbytem; tu kończy się od przodu część środkowa zwieracza zewnętrznego."
+          },
+          {
+           "id": "p-m-marszczacy-skore-odbytu",
+           "n": "mięsień marszczący skórę odbytu",
+           "la": "musculus corrugator cutis ani",
+           "en": "~Corrugator cutis ani muscle",
+           "typ": "miesien",
+           "s": "IV 403–404",
+           "i": "Pasma podłużnej mięśniówki odbytnicy, które zstępują do tkanki podskórnej i przyczepiają się do skóry. Według niektórych autorów ich napięcie wytwarza promieniste fałdy kołoodbytowe.",
+           "x": [
+            "p-faldy-kolodbytowe"
+           ]
           }
          ]
         },
@@ -1289,7 +1347,18 @@
          "en": "Rectococcygeus muscle",
          "typ": "miesien",
          "s": "292–293; IV 403",
-         "i": "Pasmo gładkich włókien od więzadła krzyżowo-guzicznego przedniego do warstwy podłużnej odbytnicy; częściowo obejmuje ją dokoła."
+         "i": "Pasmo gładkich włókien od więzadła krzyżowo-guzicznego przedniego do warstwy podłużnej odbytnicy; częściowo obejmuje ją dokoła.",
+         "c": [
+          {
+           "id": "p-wiezadlo-krzyzowo-guziczne-przednie",
+           "n": "więzadło krzyżowo-guziczne przednie",
+           "la": "ligamentum sacrococcygeum anterius",
+           "en": "Anterior sacrococcygeal ligament",
+           "typ": "wiezadlo",
+           "s": "292",
+           "i": "Na przedniej powierzchni kości krzyżowej i guzicznej; zaczyna się na nim mięsień odbytniczo-guziczny."
+          }
+         ]
         },
         {
          "id": "p-m-odbytniczo-pecherzowy",
@@ -1298,7 +1367,22 @@
          "en": "Rectovesicalis muscle",
          "typ": "miesien",
          "s": "IV 403",
-         "i": "U mężczyzny: gładkie pasmo podłużnej mięśniówki odbytnicy ku przodowi, do pęcherza. U kobiety odpowiada mu mięsień odbytniczo-maciczny (m. rectouterinus)."
+         "i": "U mężczyzny: gładkie pasmo podłużnej mięśniówki odbytnicy ku przodowi, do pęcherza.",
+         "x": [
+          "p-m-odbytniczo-maciczny"
+         ]
+        },
+        {
+         "id": "p-m-odbytniczo-maciczny",
+         "n": "mięsień odbytniczo-maciczny",
+         "la": "musculus rectouterinus",
+         "en": "Uterosacral muscle",
+         "typ": "miesien",
+         "s": "IV 403",
+         "i": "U kobiety: gładkie pasmo podłużnej mięśniówki odbytnicy ku przodowi, do macicy. Odpowiada mięśniowi odbytniczo-pęcherzowemu mężczyzny.",
+         "x": [
+          "p-m-odbytniczo-pecherzowy"
+         ]
         },
         {
          "id": "p-m-odbytniczo-cewkowy",
@@ -1307,7 +1391,22 @@
          "en": "~Recto-urethral muscle",
          "typ": "miesien",
          "s": "IV 403",
-         "i": "U mężczyzny, poniżej poprzedniego: do cewki moczowej. U kobiety odpowiada mu mięsień odbytniczo-pochwowy (m. rectovaginalis)."
+         "i": "U mężczyzny, poniżej poprzedniego: do cewki moczowej.",
+         "x": [
+          "p-m-odbytniczo-pochwowy"
+         ]
+        },
+        {
+         "id": "p-m-odbytniczo-pochwowy",
+         "n": "mięsień odbytniczo-pochwowy",
+         "la": "musculus rectovaginalis",
+         "en": "~Rectovaginal muscle",
+         "typ": "miesien",
+         "s": "IV 403",
+         "i": "U kobiety, poniżej odbytniczo-macicznego: pasmo do tylnej ściany pochwy. Odpowiada mięśniowi odbytniczo-cewkowemu mężczyzny.",
+         "x": [
+          "p-m-odbytniczo-cewkowy"
+         ]
         },
         {
          "id": "p-dzwigacz-odbytu",
@@ -1340,8 +1439,7 @@
          "z-biodrowa-wewnetrzna"
         ],
         "zt": "Zespolenie odbytnicze: ż. odbytnicza górna → krezkowa dolna → ż. wrotna; żż. środkowe i dolne → ż. biodrowa wewnętrzna → ż. główna dolna.",
-        "s": "III 296; V 535, 543",
-        "t": []
+        "s": "III 296; V 535, 543"
        },
        "c": [
         {
@@ -1359,7 +1457,7 @@
            "en": "~Venous glomera of rectum",
            "typ": "naczynia",
            "s": "296; V 535",
-           "i": "Bańkowate wypuklenia żylne u podstaw słupów i w pierścieniu odbytniczym. U dorosłego stale powiększone, u noworodka nigdy; gdy krew zalega, łączą się w guzy krwawnicze (żylaki odbytu)."
+           "i": "Bańkowate wypuklenia żylne u podstaw słupów i w pierścieniu odbytniczym. U dorosłego są stale powiększone; gdy krew zalega, łączą się w guzy krwawnicze (żylaki odbytu)."
           }
          ]
         },
@@ -1380,7 +1478,7 @@
        "en": "~Relations of rectum",
        "typ": "grupa",
        "s": "289–291",
-       "i": "Z tyłu kość krzyżowa i guziczna, z boków u góry zachyłki przyodbytnicze, niżej mięsień guziczny i dźwigacz odbytu. Z przodu u mężczyzny pęcherz, pęcherzyki nasienne, nasieniowody i gruczoł krokowy, u kobiety macica i pochwa.",
+       "i": "Część miedniczna: z tyłu kość krzyżowa i guziczna, z boków u góry zachyłki przyodbytnicze z pętlami jelita krętego albo esicą, niżej mięsień guziczny i dźwigacz odbytu; z przodu u mężczyzny pęcherz, nasieniowody, pęcherzyki nasienne i gruczoł krokowy, u kobiety macica i pochwa. Część kroczowa: z przodu u mężczyzny opuszka cewki moczowej, u kobiety tkanka tłuszczowa krocza, po bokach dół kulszowo-odbytniczy.",
        "c": [
         {
          "id": "p-granica-otrzewnej-odbytnicy",
@@ -1439,6 +1537,49 @@
          "typ": "tluszcz",
          "s": "291; IV 402",
          "i": "Po obu stronach części kroczowej, pod dźwigaczem odbytu. Miękki tłuszcz pozwala jej poszerzyć się przy wypróżnieniu; przechodzą przezeń naczynia odbytnicze dolne."
+        },
+        {
+         "id": "p-odb-s-pecherz",
+         "n": "pęcherz moczowy (sąsiad)",
+         "la": "vesica urinaria",
+         "en": "Urinary bladder",
+         "typ": "sasiad",
+         "s": "290",
+         "i": "U mężczyzny przed odbytnicą, oddzielony od niej zagłębieniem odbytniczo-pęcherzowym; poniżej jego dna odbytnica przylega wprost do dna pęcherza."
+        },
+        {
+         "id": "p-odb-s-krokowy",
+         "n": "gruczoł krokowy, pęcherzyki nasienne i nasieniowody (sąsiedzi)",
+         "en": "~Prostate, seminal glands and deferent ducts",
+         "typ": "sasiad",
+         "s": "290",
+         "i": "U mężczyzny przylegają do przedniej ściany odbytnicy poniżej dna zagłębienia odbytniczo-pęcherzowego."
+        },
+        {
+         "id": "p-odb-s-cewka",
+         "n": "cewka moczowa męska z opuszką (sąsiad)",
+         "la": "urethra",
+         "en": "~Male urethra with bulb of penis",
+         "typ": "sasiad",
+         "s": "291; IV 403",
+         "i": "U mężczyzny opuszka cewki przylega z przodu do części kroczowej odbytnicy; do cewki biegnie mięsień odbytniczo-cewkowy."
+        },
+        {
+         "id": "p-odb-s-macica",
+         "n": "macica i pochwa (sąsiedzi)",
+         "en": "~Uterus and vagina",
+         "typ": "sasiad",
+         "s": "290–291",
+         "i": "U kobiety leżą przed odbytnicą: u góry oddziela je zagłębienie odbytniczo-maciczne, niżej odbytnicę łączy z pochwą przegroda odbytniczo-pochwowa, a część kroczową oddziela od pochwy tkanka tłuszczowa krocza."
+        },
+        {
+         "id": "p-odb-s-guziczny",
+         "n": "mięsień guziczny (sąsiad)",
+         "la": "musculus coccygeus",
+         "en": "Coccygeus muscle",
+         "typ": "sasiad",
+         "s": "290; IV 402",
+         "i": "Od kolca kulszowego do brzegu dolnych kręgów krzyżowych i górnych guzicznych; sąsiaduje z boczną ścianą części miednicznej odbytnicy."
         }
        ]
       }

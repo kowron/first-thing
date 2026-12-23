@@ -17,10 +17,12 @@ def kosc():
             q = fz(l+n, P)[0]; x = lok(D[l+n], P); op = D[l+n]['op']; dl = -F[l+n][0][2]-2.2; d2 = np.hypot(x[:, 0]/max(op['MD'], 2), x[:, 1]/max(op['BL'], 2)*.8)*4+np.maximum(0, -x[:, 2]-dl)*.5; m = d2 < dn; dn[m] = d2[m]; hb[m] = (x[:, 2]-op['A']*(np.clip(x[:, 0]/op['MD'], -1.1, 1.1)**2)*.9)[m]; hk[m] = dl; bb[m] = x[m, 1]; r = np.minimum(r, q)
             if n in ('i1',): x2 = P*[-1, 1, 1]+[LU, 0, 0]; r = np.minimum(r, fz(l+n, x2)[0])
         b = gmin(f, np.maximum(r-1.25, hb+1.2), 1.6)                        # ściana zębodołu wszędzie co najmniej 1 mm (wały zębodołowe)
-        b = gx(b, hb+1.35, .8); b = gx(b, -(hb+hk+3.6), 1.5)                                              # brzeg 1,3 mm pod szyjką; dół: 3,5 mm poniżej wierzchołków
-        b = gx(gx(b, bb-7.5, 2), -bb-9.5, 2) if l == 'g' else b; zeb = r-.16; b = np.maximum(b, -zeb); b = np.maximum(b, M-P[:, 0]); G = b.reshape(S.k)
+        b = gx(b, hb+1.35, .8); zn = -1 if l == 'g' else 1; KO_ = np.array([D[l+n]['r'][0][(D[l+n]['r'][0][:, 2]*zn).argmin()] for n in NZ]); A_ = lambda q: np.c_[np.ones(len(q)), q[:, 1]+150, (q[:, 1]+150)**2]; w3 = np.linalg.lstsq(A_(KO_), KO_[:, 2]*zn, rcond=None)[0]; zap = float((A_(KO_)@w3-KO_[:, 2]*zn).max()); b = gx(b, (A_(P)@w3-zap-3.)-P[:, 2]*zn, 1.5)                                              # brzeg 1,3 mm pod szyjką; dół: 3,5 mm poniżej wierzchołków
+        b = gx(gx(b, bb-8.5, 2), -bb-10.5, 2) if l == 'g' else b; OS3 = D[l+'m3']['o']-D[l+'m2']['o']; OS3 = OS3*[1, 1, 0]/np.linalg.norm(OS3[:2]); b = gx(b, (P-D[l+'m3']['o'])@OS3-(9.5 if l == 'g' else 10.5), 1.6)          # tylny koniec: równo za zębem mądrości
+        dv, dt = pickle.load(open(T3+'/cache/us_pola.pkl', 'rb'))['W']['dziaslo-'+l][:2]; gu = S.odl(S.bryla(np.asarray(dv, 'f8'), np.asarray(dt, 'i8'))).ravel(); b = np.maximum(b, .28-np.maximum(gu, -3.))          # kość schodzi pod dziąsło, żeby nic go nie przebijało
+        zeb = r-.16; b = np.maximum(b, -zeb); G = b.reshape(S.k).copy(); G[:6] = G[12:6:-1]          # lustro w linii pośrodkowej – bez szwu
         if l == 'g': pass
-        v, t = siatka_(S, G, .6, 4); sc = np.minimum(np.abs(probka(S, zeb.reshape(S.k), v)), 9); W[l] = (v, t, sc); print('kość', l, S.k, len(t), round(time.time()-t0, 1), 's', flush=True)
+        v, t = siatka_(S, G, .6, 4); v, t = tnij(v, t, lambda P: M-P[:, 0]); sc = np.minimum(np.abs(probka(S, zeb.reshape(S.k), v)), 9); W[l] = (v, t, sc); print('kość', l, S.k, len(t), round(time.time()-t0, 1), 's', flush=True)
     pickle.dump(W, open(T3+'/cache/pok_zb_kosc.pkl', 'wb')); return W
 def warstwy(S, P, ks, okno=None, gr=1.45, kan=None):
     """pola warstw zębów ks w punktach P (świat): szkliwo, zębina, kostniwo, komora (z kanałami) – wszystkie SDF (− wewnątrz); u = wysokość nad szyjką najbliższego zęba, f = pole zęba"""
@@ -63,7 +65,7 @@ def model():
     # osobno ząb środkowy: korona/szyjka/korzeń biorą się z całego zęba; włókna na przekroju
     np.savez(T3+'/cache/pok_zb_modelsdf.npz', f=f.reshape(S.k).astype('f4'), u=u.reshape(S.k).astype('f4'), nr=nr.reshape(S.k).astype('i1'), D2=D2[1].reshape(S.k).astype('f4'), x0=S.x0, h=S.h, dl=dl)
     komora = np.maximum(PU, np.maximum(-u-2.9, cie)); v, t = siatka_(S, np.where(nr == 1, np.maximum(np.maximum(PU, f-.1), cie), 9).reshape(S.k), .5, 2); v[v[:, 1] > -.12, 1] = 0; R_['jama'] = (swiat(zm, v), t)
-    for k, g in (('korona', -u+.02), ('szyjka', np.maximum(u-.05, -u-1.5)), ('korzen', u+1.45), ('wierzcholek', h+dl-2.6)): v, t = siatka_(S, np.maximum(np.maximum(np.where(nr == 1, f-.12, 9), g), cie).reshape(S.k), .4, 2); v[v[:, 1] > -.12, 1] = 0; R_[k] = (swiat(zm, v)+[.16, 0, 0], t)
+    for k, g in (('korona', -u+.02), ('szyjka', np.maximum(u-.05, -u-1.5)), ('korzen', u+1.45), ('wierzcholek', h-np.where(m > np.interp(h, np.sort(kan[0][:, 2]), .5*(kan[0][np.argsort(kan[0][:, 2]), 0]+np.interp(np.sort(kan[0][:, 2]), np.sort(kan[1][:, 2]), kan[1][np.argsort(kan[1][:, 2]), 0]))), kan[0][-1, 2], kan[1][-1, 2])-2.3)): v, t = siatka_(S, np.maximum(np.maximum(np.where(nr == 1, f-.12, 9), g), cie).reshape(S.k), .4, 2); v[v[:, 1] > -.12, 1] = 0; R_[k] = (swiat(zm, v)+[.16, 0, 0], t)
     R_['_'] = dict(kan=[swiat(zm, K) for K in kan], rog=[(swiat(zm, A), swiat(zm, B)) for A, B in rog], z=zm, dl=dl, z0=dict(o=z['o'], R=z['R'])); print('model', round(time.time()-t0, 1), 's', S.k); return R_
 def siekacze():
     """siekacze przyśrodkowe lewe rozcięte strzałkowo; zostaje część przyśrodkowa, widok od lewej (ryc. 62)"""

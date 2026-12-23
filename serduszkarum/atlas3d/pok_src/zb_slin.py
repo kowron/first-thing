@@ -30,15 +30,20 @@ def przyuszna():
     t0 = time.time(); S = Siatka3([22, -138, 1432], [72, -66, 1512], .6); P = S.punkty().reshape(-1, 3); X, Y, Z = P.T; sk = gf(_wn_skora(S), 2.).ravel(); zw = modele.zwacz('L'); sp = modele.skrzydlowy_przysrodkowy('L'); B = {}
     ko = odl_od(S, 'Mandible', 'Left temporal bone', 'Left zygomatic bone'); mi = odl_od(S, 'Left sternocleidomastoid', 're:^Left digastric$', 'Left stylohyoid', 'Left styloglossus' if pliki('Left styloglossus') else 'Left stylohyoid', wz=[zw[:2], sp[:2]])
     tr = wielokat(P[:, 1:], [(-125, 1499), (-104, 1501.5), (-84, 1503), (-80, 1488), (-88, 1462), (-99, 1447), (-109, 1450), (-118, 1475)])                     # część powierzchowna: trójkąt podstawą do łuku jarzmowego
-    f = gx(tr, sk+3.0, 3.5); f = gx(f, 41-X, 3)
+    f = gx(tr, sk+2.0, 2.5); f = gx(f, 41-X, 3)
     gl = E(P, (46, -88, 1476), (11, 9.5, 21)); gar = kapsula([(44, -88, 1477), (36, -94, 1478), (29.5, -99, 1478.5)], [7.5, 5.2, 2.6])(P); szy = kapsula([(51, -98, 1455), (48, -103, 1445), (45, -108, 1439)], [6.5, 5, 2.8])(P)
-    f = gmin(gmin(gmin(f, gl, 5), gar, 3), szy, 4); zr = zrazy(P, .75, .62); f = f+zr; f = nie(f, (ko, .7), (mi, .35)); f = np.maximum(f, sk+2.8+.8*zr); sc = Pw(*siatka('Left superior pharyngeal constrictor')) if False else None
-    v, t = iso(S, f, .9); print('przyuszna cm3', round(objetosc(v, t)/1000, 1), len(t), round(time.time()-t0, 1), 's'); B['przyuszna'] = (v, t); fp = f
+    f = gmin(gmin(gmin(f, gl, 5), gar, 3), szy, 4); zr = zrazy(P, .75, .62); f = f+zr; f = nie(f, (ko, .7), (mi, .35)); f = np.maximum(f, sk+1.8+.8*zr)
+    # ku przodowi od tylnego brzegu gałęzi żuchwy gruczoł leży tylko na żwaczu, nie między nim a kością
+    mv_ = wczytaj('Mandible')[0]; mv_ = mv_[mv_[:, 0] > 36]; zz_ = np.arange(1440, 1497, 3.); ty_ = gf1(np.array([mv_[abs(mv_[:, 2]-q) < 3][:, 1].max() for q in zz_]), 1.); bz_ = S.bryla(np.asarray(zw[0], 'f8'), np.asarray(zw[1], 'i8')); pod = np.maximum.accumulate(bz_[::-1], 0)[::-1] & (Y < np.interp(Z, zz_, ty_)-1.).reshape(S.k); f = nie(f, (np.clip(S.odl(pod), -9, 40).ravel(), .3))
+    d_ = np.clip(S.odl((f+1.5 < 0).reshape(S.k)), -9, 9).ravel(); f = np.maximum(f, gf(d_.reshape(S.k), .8).ravel()-1.9)          # bez cienkich strzępów: zostaje to, co ma co najmniej 3 mm grubości
+    sc = Pw(*siatka('Left superior pharyngeal constrictor')) if False else None
+    v, t = iso(S, f, .9, okr=.2); print('przyuszna cm3', round(objetosc(v, t)/1000, 1), len(t), round(time.time()-t0, 1), 's'); B['przyuszna'] = (v, t); fp = f
     # dodatkowa: kilka zrazików nad przewodem na żwaczu
     # torebka: powierzchnia 1 mm nad gruczołem, przechodzi ku przodowi na żwacz
     tb = gmin(f, odl_od(S, wz=[zw[:2]])-.2+np.maximum(0, 1452-Z)*.6+np.maximum(0, Z-1494)*.6+np.maximum(0, -128-Y)*.5, 2.5)-1.1; v2, t2 = iso(S, tb, 1., 10); v2, t2 = tnij(v2, t2, lambda q: 43-q[:, 0]+np.clip((-88-q[:, 1])*0, 0, 9)); k_, l = skladowe(v2, t2); c = np.bincount(l, minlength=k_); B['torebka'] = zwarta(v2, t2[c[l] == c.max()])
     # dół zażuchwowy i komora: przestrzeń zajmowana przez część głęboką
-    dz = np.maximum(np.maximum(E(P, (45, -88, 1477), (17, 12, 24)), sk+2.4), np.maximum(X-57, 34-X)); dz = nie(dz, (ko, .3), (mi, .15)); v3, t3 = iso(S, dz, 1.); k_, l = skladowe(v3, t3); c = np.bincount(l, minlength=k_); B['dol'] = zwarta(v3, t3[c[l] == c.max()])
+    dz = np.maximum(np.maximum(E(P, (45, -88, 1477), (17, 12, 24)), sk+2.4), np.maximum(X-57, 34-X)); dz = gx(dz, np.interp(Z, zz_, ty_)-1.-Y, 1.5)          # dopiero za tylnym brzegiem gałęzi żuchwy, nie na jej powierzchni bocznej
+    mt_ = odl_od(S, 'Left sternocleidomastoid', wz=[sp[:2]]); scm = S.bryla(*wczytaj('Left sternocleidomastoid')); zas = np.maximum.accumulate(scm, 1); dz = nie(dz, (ko, .3), (mt_, .3), (np.clip(S.odl(zas), -9, 40).ravel(), .3)); v3, t3 = iso(S, dz, 1.); k_, l = skladowe(v3, t3); c = np.bincount(l, minlength=k_); B['dol'] = zwarta(v3, t3[c[l] == c.max()])
     km = np.maximum(gmin(f, dz, 2)-.4, sk+1.8); km = nie(km, (ko, .15), (mi, .05)); B['komora'] = iso(S, km, .9)
     B['_zw'] = zw[:2]; B['_sp'] = sp[:2]; return B
 def podszczekowa():

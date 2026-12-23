@@ -5,17 +5,18 @@ def Lb(id_, m, bar, cel, st='L', **k):
     v, t = m; k_, l_ = skladowe(v, t); n_ = np.bincount(l_, minlength=k_); v, t = zwarta(v, t[n_[l_] >= .06*n_.max()]) if id_ != 'p-sl-podj-mniejsze' else (v, t); D2.bryla(id_, st, v, t, bar, cel=cel, bl=k.pop('bl', .15), lt=1, p=3, l=LU, **k)
 def upr(m, cel, bl=.12): r = uprosc([(np.asarray(m[0], 'f8'), np.asarray(m[1], 'i8'), cel, bl, .5)])[0]; return zgrzej(np.asarray(r[0], 'f8'), np.asarray(r[1], 'i8'), 1e-4)
 UP = {k: upr(G_(k), c) for k, c in (('pu_przyuszna', 1400), ('po_podszczekowa', 850), ('po_podjezykowa', 500))}; G_ = lambda k: UP.get(k) or SL[k][:2]; CL = dict(cel=10**7, bl=.003)          # łatki tnie się z tej samej siatki, którą widać – nic nie przebija
-for i, m_, c in (('sl-zwacz', SL['pu__zw'][:2], 360), ('sl-zuchwowo-gnykowy', wczytaj('Left mylohyoid'), 200), ('sl-dwubrzuscowy', wczytaj('re:^Left digastric$'), 260)): D2.bryla(i, 'S', *m_, 'miesien', tlo=1, cel=c, bl=.3)          # mięśnie tła scen
-wp = dict(widok=[82, 2], sc=dict(mm=92, ukryj=['p-sl-komora', 'p-sl-splot-przyuszniczy']))
+for i, m_, c in (('sl-zwacz', SL['pu__zw'][:2], 360), ('sl-zuchwowo-gnykowy', wczytaj('Left mylohyoid'), 200), ('sl-dwubrzuscowy', wczytaj('re:^Left digastric$'), 260)): (R if i == 'sl-zwacz' else D2).bryla(i, 'S', *m_, 'miesien', tlo=1, cel=c, bl=.3)          # mięśnie tła scen
+# żuchwa i żwacz pełne: gruczoł widać tam, gdzie leży – na gałęzi żuchwy i za nią
+wp = dict(widok=[82, 2], sc=dict(mm=92, pelne=['zuchwa'], pokaz=['sl-zwacz'], ukryj=['p-sl-komora', 'p-sl-splot-przyuszniczy']))
 v, t = G_('pu_przyuszna'); R.bryla('p-sl-przyuszna', 'LP', v, t, 'slinianka', cel=10**7, bl=.003, l=LU, p=1, lt=0, **wp)
 v, t = G_('po_podszczekowa'); R.bryla('p-sl-podszczekowa', 'LP', v, t, 'slinianka', cel=10**7, bl=.003, l=LU, p=1, lt=0, widok=[66, -22], sc=dict(mm=74, ukryj=['p-sl-przyuszna', 'p-sl-komora-podszczekowa', 'p-sl-szczelina-komory']+GOR+DOL))
 v, t = G_('po_podjezykowa'); R.bryla('p-sl-podjezykowa', 'LP', v, t, 'slinianka', cel=10**7, bl=.003, l=LU, p=2, lt=0, widok=[-58, 24], sc=dict(mm=58, ukryj=USTA+['p-sl-przyuszna']+GOR, pokaz=['sl-zuchwowo-gnykowy']))
-R.scena('p-slinianki', widok=[70, -2], mm=104, ukryj=['p-sl-komora', 'p-sl-splot-przyuszniczy', 'p-sl-komora-podszczekowa', 'p-sl-szczelina-komory']+GOR+DOL)
+R.scena('p-slinianki', widok=[70, -2], mm=104, pelne=['zuchwa'], pokaz=['sl-zwacz', 'sl-zuchwowo-gnykowy'], ukryj=['p-sl-komora', 'p-sl-splot-przyuszniczy', 'p-sl-komora-podszczekowa', 'p-sl-szczelina-komory']+GOR+DOL)
 # ——— przyuszna: części ———
-v, t = G_('pu_przyuszna'); sc1 = dict(mm=84, ukryj=['p-sl-przewod-przyuszniczy']); d3 = lambda a, d=.3: (odsun(a[0], a[1], d), a[1])
+v, t = G_('pu_przyuszna'); sc1 = dict(mm=84, pelne=['zuchwa'], pokaz=['sl-zwacz'], ukryj=['p-sl-przewod-przyuszniczy', 'p-sl-przyuszna-dodatkowa']); d3 = lambda a, d=.3: (odsun(a[0], a[1], d), a[1])
 gr_b = lambda P: 50.2-P[:, 0]                      # < 0 = bocznie od gałęzi żuchwy
 Lb('p-sl-przy-powierzchowna', d3(tnij(v, t, gr_b, lambda P: 1454-P[:, 2])), 'plat1', 10**7, bl=.003, widok=[82, 4], sc=sc1); Lb('p-sl-przy-gleboka', d3(tnij(v, t, lambda P: P[:, 0]-50.2, lambda P: 38-P[:, 0], lambda P: 1454-P[:, 2])), 'plat3', 10**7, bl=.003, widok=[-160, 4], sc=sc1)
-Lb('p-sl-przy-wyrostek-szyjny', d3(tnij(v, t, lambda P: P[:, 2]-1453)), 'plat2', 10**7, bl=.003, widok=[82, 0], sc=sc1); Lb('p-sl-przy-wyrostek-gardlowy', d3(tnij(v, t, lambda P: P[:, 0]-38)), 'plat5', 10**7, bl=.003, widok=[-30, 14], sc=dict(mm=70, ukryj=['p-sl-przewod-przyuszniczy', 'zuchwa', 'skrzydlowy-przysrodkowy']+USTA))
+Lb('p-sl-przy-wyrostek-szyjny', d3(tnij(v, t, lambda P: P[:, 2]-1453)), 'plat2', 10**7, bl=.003, widok=[82, 0], sc=sc1); Lb('p-sl-przy-wyrostek-gardlowy', d3(tnij(v, t, lambda P: P[:, 0]-38, lambda P: 1469-P[:, 2])), 'plat5', 10**7, bl=.003, widok=[-30, 14], sc=dict(mm=70, ukryj=['p-sl-przewod-przyuszniczy', 'zuchwa', 'skrzydlowy-przysrodkowy']+USTA))
 Lb('p-sl-dol-zazuchwowy', G_('pu_dol'), 'obszar', 300, widok=[108, 4], sc=dict(mm=92, ukryj=['p-sl-przyuszna', 'p-sl-przewod-przyuszniczy', 'p-sl-przyuszna-dodatkowa']+GOR+DOL+USTA, pelne=['zuchwa', 'kosc-skroniowa']))
 Lb('p-sl-torebka', G_('pu_torebka'), 'blona', 400, widok=[78, 2], sc=dict(mm=88, ukryj=['p-sl-przewod-przyuszniczy', 'p-sl-przyuszna-dodatkowa']))
 # komora: przekrój poziomy; obrys komory, naczynia i nerw w gruczole
@@ -24,7 +25,8 @@ def obrys(v, t, os_, w):
     """najdłuższa pętla przecięcia siatki płaszczyzną x[os_] = w"""
     import trimesh; q = trimesh.Trimesh(v, t, process=False).section(plane_origin=np.eye(3)[os_]*w, plane_normal=np.eye(3)[os_]); L = sorted(q.discrete, key=lambda P: -np.linalg.norm(np.diff(P, axis=0), axis=1).sum()); return L[0]
 def pet(P, krok=1.): P = rowno(P, krok); return np.stack([gf1(P[:, j], 1.2, mode='wrap') for j in range(3)], 1)[list(range(len(P)))+[0]]
-sK = dict(tnij=[0, 0, -1, ZK], widok=[0, 84], mm=62, ukryj=['p-sl-splot-przyuszniczy', 'p-sl-przewod-przyuszniczy'], pelne=['zwacz', 'skrzydlowy-przysrodkowy', 'mostkowo-obojczykowo', 'dwubrzuscowy', 'rylcowo', 'zuchwa', 'kosc-skroniowa']); wK2 = dict(widok=[0, 84], sc=sK)
+DALEKO = sorted({b_['i'] for r_ in ('zoladek', 'grube', 'watroba', 'otrzewna') if os.path.exists(T3+f'/pok/{r_}.json') for b_ in json.load(open(T3+f'/pok/{r_}.json'))['b'] if not b_.get('lt') and b_.get('p', 3) < 3})          # narządy brzucha, które w tym widoku (z góry) prześwitywałyby obok przekroju głowy
+sK = dict(tnij=[0, 0, -1, ZK], widok=[0, 84], mm=62, ukryj=['p-sl-splot-przyuszniczy', 'p-sl-przewod-przyuszniczy']+DALEKO, pelne=['zwacz', 'skrzydlowy-przysrodkowy', 'mostkowo-obojczykowo', 'dwubrzuscowy', 'rylcowo', 'zuchwa', 'kosc-skroniowa']); wK2 = dict(widok=[0, 84], sc=sK)
 E2.linia('p-sl-komora', 'LP', pet(obrys(kv, kt, 2, ZK))-[0, 0, .3], .42, l=LU, p=3, **wK2)
 for kol, P, r in (('t', [(41, -90, 1452), (42.5, -90, 1465), (43, -89, ZK-.05)], 1.9), ('z', [(47.5, -91, 1452), (47.5, -90, 1465), (48, -89, ZK-.05)], 1.7), ('n', [(50, -98, 1455), (51.5, -95, 1466), (52.6, -91.5, ZK-.05)], 1.0)): E2.linia('p-sl-komora', 'LP', rowno(krzywa(np.array(P, float), 1.), 1.5), r, kol, l=LU, p=3, **wK2)
 # splot przyuszniczy: pasma od pnia ku przodowi (nerw twarzowy)
@@ -32,7 +34,7 @@ pg = Pw(*G_('pu_przyuszna')); W0 = [(45.5, -80, 1488), (49, -82.5, 1484.5), (52,
 for K in ([(54, -95, 1489), (56.5, -104, 1498), (58, -110, 1505)], [(54.5, -96, 1486), (58, -108, 1491), (60, -121, 1494)], [(54.5, -96, 1481), (57, -108, 1481), (57.5, -122, 1480)], [(53, -95, 1473), (52.5, -106, 1463), (49.5, -119, 1452)], [(52, -93, 1470), (50.5, -99, 1456), (47, -104, 1441)]): E2.linia('p-sl-splot-przyuszniczy', 'LP', rowno(krzywa(np.array(W0+K, float), 1.), 1.5), [.9, .8, .55, .4], 'n', l=LU, p=3, widok=[84, 2], sc=dict(mm=80, szklo=['p-sl-przyuszna']))
 # przewód przyuszniczy: od ujścia przez m. policzkowy, po żwaczu, do przedniego brzegu gruczołu (ok. 1 cm pod łukiem jarzmowym)
 zw = Pw(*SL['pu__zw']); naz = lambda y, z, d=1.9: (lambda q: np.array([q[0][0]+d, y, z]))(zw.rzut([90, y, z], [-1, 0, 0])); r_ = 1.35
-PP = np.array([UJ_G, UJ_G+[3.4, -1.3, 1.2], (39, -146, 1470), (46, -148.2, 1476), naz(-142.5, 1481.5)+[.4, -.8, 0], naz(-135, 1484.5), naz(-127, 1485.3), naz(-120, 1485)+[-.6, 0, 0]]); PP = rowno(krzywa(PP, .6), 1.); dlg = np.linalg.norm(np.diff(PP, axis=0), axis=1).sum(); print('przewód przyuszniczy', round(dlg), 'mm')
+PP = np.array([UJ_G, UJ_G+[3.4, -1.3, 1.2], (39, -146, 1470), (46, -148.2, 1476), naz(-142.5, 1481.5)+[.4, -.8, 0], naz(-135, 1484.5), naz(-127, 1485.3), naz(-120, 1485)+[-.3, 0, 0], naz(-114, 1484.4)+[-.3, 0, 0], naz(-109, 1483.8)+[.2, 0, 0]]); PP = rowno(krzywa(PP, .6), 1.); dlg = np.linalg.norm(np.diff(PP, axis=0), axis=1).sum(); print('przewód przyuszniczy', round(dlg), 'mm')
 R.rura('p-sl-przewod-przyuszniczy', 'LP', PP, [.75, r_, r_, r_, 1.2, 1.], l=LU, od=False, bar='slinianka', p=2, widok=[72, 2], sc=dict(mm=84, pokaz=['sl-zwacz']))
 # dodatkowa: 6 zrazików nad przewodem
 S_ = Siatka3([44, -148, 1478], [70, -118, 1500], .35); P_ = S_.punkty().reshape(-1, 3); from zb_slin import E as EL, iso, zrazy; g = np.full(len(P_), 9.)
@@ -55,7 +57,9 @@ Z1 = [[dolz(y) for y in YB], [skraj(y, -25, .8) for y in YB], [skraj(y, -65, .8)
 sB = dict(mm=62, tnij=[0, 1, 0, 128], widok=[0, 4], ukryj=['p-sl-przyuszna']+USTA, pelne=['zuchwa', 'zuchwowo-gnykowy', 'dwubrzuscowy', 'kosc-gnykowa'])
 Lb('p-sl-blaszka-zewnetrzna', plachta(Z1, .55, 1.3), 'obszar', 300, widok=[56, -26], sc=dict(sB)); Lb('p-sl-blaszka-wewnetrzna', plachta(Z2, .45, 1.3), 'blona', 260, widok=[-50, 4], sc=dict(sB))
 ck = SL['po_komora']; q = pet(obrys(*ck[:2], 1, -127.95)); E2.linia('p-sl-komora-podszczekowa', 'LP', q+[0, .3, 0], .36, l=LU, p=3, widok=[0, 4], sc=dict(sB, mm=50))
-E2.punkt('p-sl-szczelina-komory', 'LP', [23.4, -121.2, 1450.8], n=[-.55, .55, .62], r=3.4, l=LU, p=3, widok=[-64, 40], sc=dict(mm=48, ukryj=su, pokaz=['sl-zuchwowo-gnykowy']))
+# szczelina: wydłużony otwór w blaszce wewnętrznej przy tylnym brzegu m. żuchwowo-gnykowego (nie pierścień)
+bl_v, bl_t = plachta(Z2, .45, 1.3); pB = Pw(bl_v, bl_t); sB_, _, sN = pB.naj(np.array([[23.4, -121.2, 1450.8]])); sN = sN[0]*(1 if sN[0][0] < 0 else -1); oL = np.array([0, .93, -.36]); oL = oL-sN*(oL@sN); oL /= np.linalg.norm(oL); oK = np.cross(sN, oL); a_ = np.linspace(0, 2*np.pi, 33); ob_s = np.array([sB_[0]+oL*5.2*np.cos(x)+oK*1.25*np.sin(x)*abs(np.sin(x))**.3 for x in a_]); ob_s = pB.naj(ob_s)[0]+sN*.75
+E2.linia('p-sl-szczelina-komory', 'LP', ob_s, .24, l=LU, p=3, widok=[-64, 40], sc=dict(mm=48, ukryj=su+['p-sl-podszczekowa', 'p-sl-podjezykowa'], pokaz=['sl-zuchwowo-gnykowy', 'p-sl-blaszka-wewnetrzna'])); sr_s = ob_s[:-1].mean(0); D2.bryla('p-sl-szczelina-komory', 'LP', *grubo(np.concatenate([ob_s[:-1], [sr_s]]), np.array([(i, (i+1) % 32, 32) for i in range(32)]), .12), 'miazga', cel=10**7, bl=.003, lt=1, p=3, l=LU)
 # dołki na wewnętrznej ścianie żuchwy
 zv, zt = zagesc(zu_v, zu_t, 1.2)[:2]; m_ = zv[zt].mean(1); zt = zt[(m_[:, 0] > 1) & (m_[:, 1] < -108) & (m_[:, 2] < 1462)]; zv, zt = zwarta(zv, zt); zn = normalne(zv, zt)
 def dolek(m, prog, bar, id_, **k): d = cKDTree(m[0]).query(zv)[0]; c = m[0].mean(0); do = np.einsum('ij,ij->i', zn, (c-zv)/np.linalg.norm(c-zv, axis=1)[:, None]); f_ = np.maximum(d-prog, (.15-do)*4); import swiatlo; f_ = swiatlo.rozmyj(f_, zt, 6, .6); a = tnij(zv, zt, f_); k_, l_ = skladowe(*a); n_ = np.bincount(l_, minlength=k_); a = zwarta(a[0], a[1][n_[l_] >= .3*n_.max()]); Lb(id_, d3(a, .2), bar, 220, bl=.08, **k)
@@ -67,9 +71,7 @@ PS = rowno(krzywa(np.array([UJ_D, UJ_D+[.5, .8, -1.0], (4.2, -156.5, 1446.6), (6
 R.rura('p-sl-przewod-podszczekowy', 'LP', PS, [.5, 1., 1.05, 1.05, 1.05, 1., .8], l=LU, od=False, bar='slinianka', p=2, widok=[-64, 24], sc=dict(sd))
 PJ = rowno(krzywa(np.array([UJ_D+[.75, .55, -.1], UJ_D+[1.6, 1.4, -1.2], (5.6, -157, 1446.4), (8, -154.5, 1447.4), (10, -151.8, 1448.2)]), .4), .7); R.rura('p-sl-przewod-podj-wiekszy', 'LP', PJ, [.34, .6, .6, .5], l=LU, od=False, bar='slinianka', p=3, widok=[-60, 26], sc=dict(sd, mm=44))
 Lb('p-sl-podj-wieksza', d3(tnij(*G_('po_podjezykowa'), lambda P: (P[:, 1]+151.5)+.32*(P[:, 0]-11)), .2), 'plat1', 10**7, bl=.003, widok=[-46, 34], sc=dict(sd, mm=48)); Lb('p-sl-podj-mniejsze', G_('po_mniejsze'), 'plat3', 420, bl=.10, widok=[-58, 28], sc=dict(sd, mm=44))
-from baza import rura as rura_; MN = []
-for c in SL['po__mn']: gk_ = np.array([c[0]-1.7, c[1]-.3, max(c[2]+2.6, 1455.2)]); a_ = rura_(rown(krzywa(np.array([gk_, (gk_+c)/2+[-.35, 0, .3], c]), .3), 4), [.26, .34, .34, .34], 5); v_, t_ = a_[0].astype('f8'), a_[1].astype('i8'); n_ = normalne(v_, t_); zn_ = np.sign((n_*(v_-v_.reshape(-1, 5, 3).mean(1).repeat(5, 0))).sum()); MN.append((v_, t_ if zn_ > 0 else t_[:, ::-1]))
-D2.bryla('p-sl-przewody-podj-mniejsze', 'LP', *polacz_(*MN), 'zab', cel=10**7, bl=.003, l=LU, lt=0, p=3, widok=[-58, 28], sc=dict(sd, mm=40))
+for c in SL['po__mn']: gk_ = np.array([c[0]-1.7, c[1]-.3, max(c[2]+2.6, 1455.2)]); E2.linia('p-sl-przewody-podj-mniejsze', 'LP', rowno(krzywa(np.array([gk_, (gk_+c)/2+[-.35, 0, .3], c]), .3), .4), .27, l=LU, p=3, widok=[-58, 28], sc=dict(sd, mm=40))
 # ——— tor wnętrza (GRA.md): od gruczołu do ujścia ———
 NZW = {}; _w = lambda q: (NZW.__setitem__(q['id'], q['n']), [_w(c) for c in q.get('c', [])]); [_w(q) for q in json.load(open(T3+'/pok_dane/zeby.json'))['wezly']]
 def tor_(i, P, r, gl, uj, un, pk=()): P = rowno(P[::-1], 3.); n = len(P); return dict(id=i, n=NZW[i], os=np.round(P, 1).tolist(), r=np.round(np.interp(np.linspace(0, 1, n), np.linspace(0, 1, len(r)), r[::-1])*.75, 2).tolist(), laczy=[gl, 'p-jama-ustna'], punkty=[dict(s=round(a, 3), id=b, n=NZW.get(b, c)) for a, b, c in pk]+[dict(s=1., id=uj, n=un)])

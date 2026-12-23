@@ -1,5 +1,5 @@
 """Drzewo regionu „watroba” (wątroba, drogi żółciowe, pęcherzyk, trzustka, śledziona) → pok_dane/watroba.json   (python3 pok_src/watroba_drzewo.py)
-Treść wyłącznie z Bochenka: t. III s. 299–347 (śledziona: wzmianki w t. III i V – osobnego rozdziału o niej w tych tomach nie ma), naczynia t. V s. 374–384, 529, 536–543."""
+Treść wyłącznie z Bochenka: t. III s. 299–347 (śledziona: t. V s. 89–106, w watroba_popr.py), naczynia t. V s. 374–384, 529, 536–543."""
 import json, os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 T3 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def N(id, n, la, en, typ, s, i, c=(), **k):
@@ -164,6 +164,8 @@ L = N('p-sledziona', 'śledziona', 'lien', 'Spleen', 'narzad', '176–177, 180, 
   r='sledziona', nacz=dict(t=['t-sledzionowa'], z=['z-sledzionowa', 'z-wrotna'], tt='Tętnica śledzionowa, najsilniejsza gałąź pnia trzewnego. Biegnie wężowato wzdłuż górnego brzegu trzustki i przed wnęką dzieli się na 5–8 gałęzi. W śledzionie są one tętnicami typu końcowego: zamknięcie jednej powoduje zawał.', zt='5–6 żył wnęki łączy się w żyłę śledzionową, która biegnie za trzustką i razem z krezkową górną tworzy żyłę wrotną.', lt='Węzły trzustkowo-śledzionowe wzdłuż tętnicy śledzionowej, dalej węzły trzewne.', nt='Splot śledzionowy na tętnicy śledzionowej.', s='V 378–379, 538–539; III 210, 244'))
 from watroba_bo import dopisz
 dopisz(N, W, Z, T, L)
+from watroba_popr import popraw, nacz_popraw
+popraw(N, W, Z, T, L); nacz_popraw([W, Z, T, L])
 if __name__ == '__main__':
     D = dict(v=1, region='watroba', drzewo=[W, Z, T, L]); f = T3+'/pok_dane/watroba.json'; json.dump(D, open(f+'.tmp', 'w'), ensure_ascii=False, indent=0, separators=(',', ':')); os.replace(f+'.tmp', f)
     I = {}

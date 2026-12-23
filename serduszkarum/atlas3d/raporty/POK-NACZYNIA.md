@@ -1,7 +1,7 @@
-# POK-NACZYNIA – unaczynienie narządów układu pokarmowego (23.12, 12:37–13:15 UTC)
+# POK-NACZYNIA – unaczynienie narządów układu pokarmowego (23.12, 12:37–13:20 UTC)
 
 ## Wynik
-`pok/naczynia.json` (657 KB; w atlas.json spakowany, ok. 95 KB po kompresji): tętnice 622 nowe odcinki i 413 zmienionych, żyły 413 nowych i 420 zmienionych; 60 nowych pozycji drzewa z opisami (35 tętnic, 25 żył), łaciną, stronami i angielskim. Atlas Serduszkarum i jego dane (`dane3d.json`, `dane3d_zyly.json`) bez zmian.
+`pok/naczynia.json` (657 KB; w atlas.json spakowany, ok. 80 KB po kompresji): tętnice 622 nowe odcinki i 413 zmienionych, żyły 413 nowych i 420 zmienionych; 60 nowych pozycji drzewa z opisami (35 tętnic, 25 żył), łaciną, stronami i angielskim. Atlas Serduszkarum i jego dane (`dane3d.json`, `dane3d_zyly.json`) bez zmian.
 
 Przebudowa: `python3 pok_src/naczynia.py [--siatki]` (12 s), potem `python3 silnik/zloz_pok.py`. **Po każdej zmianie geometrii narządów albo pól `nacz`: `python3 lib/pok.py sklej` → `naczynia.py --siatki` → `zloz_pok.py`** (gałązki układają się na powierzchni aktualnych narządów). Kontrola: `python3 cache/nacz/stat2.py`.
 Pliki: `pok_src/nacz_lib.py` (model, zapis różnic), `nacz_brzuch.py`, `nacz_glowa.py`, `nacz_opisy.py`.
@@ -19,12 +19,12 @@ Pliki: `pok_src/nacz_lib.py` (model, zapis różnic), `nacz_brzuch.py`, `nacz_gl
 - Żołądek: po obu stronach krzywizn gałązki na przednią i tylną ścianę, gg. wpustowe, przełykowe, sieciowe; tt. i żż. osobno.
 - Trzustka, dwunastnica, śledziona: gg. trzustkowe, t. trzustkowa wielka, gg. dwunastnicze i trzustkowe obu łuków, gg. sieciowe t. śledzionowej, 6 gg. śledzionowych.
 - Wątroba, pęcherzyk: g. płata ogoniastego (t.), g. płata czworobocznego (ż.), g. powierzchowna i głęboka t. pęcherzykowej, żż. pęcherzykowe głębokie, żż. wrotne dodatkowe (sieciowe, przeponowe).
-- Jelito cienkie: 173 miejsca z rozdwajającą się tętniczką prostą na nowych pętlach (co 12 mm), 10 dodatkowych łuków dla pętli, do których arkady atlasu nie sięgały.
+- Jelito cienkie: 173 miejsca z rozdwajającą się tętniczką prostą na nowych pętlach (co 12 mm), dodatkowe łuki dla 10 odcinków, do których arkady atlasu nie sięgały.
 - Jelito grube: osobne gałęzie t. krętniczo-okrężniczej i tt. okrężniczych, łuk i gałązki całej esicy, żż. zaotrzewnowe; odbytnica: wszystkie trzy tętnice, splot i żyły dociągnięte do nowej ściany, gałązki t. krzyżowej pośrodkowej.
 - Głowa i szyja: gałązka do każdego otworu wierzchołka korzenia i między zęby (tt. i żż.), ślinianki, język, podniebienie (z nowymi żż. podniebiennymi, III 133), migdałek, gardło, przełyk szyjny.
 
 ## (3) Kontrola w silniku
-Obejrzane na komputerze: żołądek, jelito cienkie, okrężnica, esica, jelito ślepe, odbytnica, wątroba, trzustka, dwunastnica, śledziona, pęcherzyk, przełyk, gardło, podniebienie, język, zęby, dziąsła, wargi, migdałek, ślinianki; na telefonie: żołądek, jelito cienkie, wątroba, zęby, język, ślinianki, przełyk, okrężnica zstępująca, krezka i pojedyncze gałęzie. Tabletu i wyrostka robaczkowego nie oglądałem. Zrzuty: `podglad/nacz/`.
+Obejrzane na komputerze: żołądek, jelito cienkie, okrężnica, esica, jelito ślepe, odbytnica, wątroba, trzustka, dwunastnica, śledziona, pęcherzyk, przełyk, gardło, podniebienie, język, zęby, dziąsła, wargi, migdałek, ślinianki; na telefonie: żołądek, jelito cienkie, wątroba, zęby, język, ślinianki, przełyk, okrężnica zstępująca, krezka i pojedyncze gałęzie; na tablecie: wyrostek, żołądek, gardło i część brzuszna przełyku (tętnice), wyrostek, ślinianki, okrężnica, zęby, gardło, jelito cienkie, odbytnica, trzustka (żyły). Zrzuty: `podglad/nacz/`.
 Pomiar końców: żołądek, trzustka, jelito cienkie, odbytnica, przełyk, język, podniebienie, wyrostek – 99–100% na powierzchni lub w narządzie; poza ścianą kończą się tylko naczynia, które mają iść dalej (łuki, zespolenia, żyły do wątroby).
 
 ## Zmiany we wspólnych plikach
@@ -33,7 +33,9 @@ Pomiar końców: żołądek, trzustka, jelito cienkie, odbytnica, przełyk, jęz
 - `silnik/testy_pok.js`: gałązki dodatkowe nie muszą być w spisie, muszą być narysowane.
 
 ## Testy
-@@TESTY@@
+- `testy_pok --tylko dane,naczynia,uklady,szukaj --ekran tel`: 110/113 (stan końcowy). `--tylko naczynia --ekran pc`: 455/457 (przebieg z 13:07, przed ostatnią przebudową). Wszystkie niepowodzenia to dwa pierwsze punkty z „Zostaje dla składającego”.
+- `testy_panel` (panel Serduszkarum na tym samym silniku): 218/218. `testy3d` i `testy_linkow` nie puszczałem.
+- Po drodze naprawione: `zloz_pok.py` gubił id wpisów `zam` (znikały np. tt. odbytnicze); jeden trójkąt zerowej wielkości w siatce gardła dawał błędną liczbę i żyły przestawały się wczytywać – skrypt teraz to omija, a błędnej osi nie zapisze.
 
 ## Zostaje dla składającego
 - `p-wargi` nie ma własnej bryły (region usta) – po „Tętnice/Żyły” warg nie widać pod naczyniami.

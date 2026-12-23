@@ -20,7 +20,7 @@ def zoladek(h=1.25, otw=False):
     # lejek wpustu: prawy obwód przełyku przechodzi łagodnym łukiem w krzywiznę mniejszą
     a = (X-WPU)@DW_; r = np.linalg.norm(X-WPU-a[..., None]*DW_, axis=-1); lej = np.maximum(r-np.interp(a, [-6, 0, 5], [7.6, 8.0, 8.4]), np.maximum(-a-22., a-4)); D = gmin(D, lej, 5.); cW = np.where((r < 13) & (a < 0), -a-5.5, -9.)
     # wcięcie wpustowe: po lewej stronie wpustu, między przełykiem a dnem
-    kw = WPU+LEWO*14.-DW_*9.; D = smax(D, -elips(X, kw, (4.4, 26., 11.), np.stack([LEWO, W, DW_])), 6.)
+    kw = WPU+LEWO*14.-DW_*9.; D = smax(D, -elips(X, kw, (5.6, 26., 12.), np.stack([LEWO, W, DW_])), 6.)
     # wcięcie kątowe: na krzywiźnie mniejszej, ku odźwiernikowi; klin wzdłuż W
     k = p(.555); nk = norma(np.array([-.62, .25, .62])); nk = norma(nk-W*(nk@W)); D = smax(D, -elips(X, k+nk*KAT_[0], (KAT_[1], 26., KAT_[2]), rama(nk, np.cross(W, nk))), 6.)
     # rowek odźwiernika i koniec żołądka
@@ -109,8 +109,8 @@ def sciany(Z, h=1.0):
     zw = np.maximum(W1, np.abs(a+3.5)-5.); zw = np.maximum(np.maximum(zw, ra-19), cie); r['zwieracz'] = sm_(zw, .6, 0)
     b_ = np.maximum(gf(np.clip(D, -12, 9)+4.6, 1.6/h), 1137-X[..., 2]); v, t = S.pow(b_); r['banka'] = (wygladz(*bez_okruchow(v, t), 1.5), t) if False else (lambda q_: (wygladz(*q_, 1.5), q_[1]))(bez_okruchow(v, t))
     # pola na śluzówce modelu otwartego
-    v, t = r['sluzowka']; dm, im = cKDTree(I['M']).query(v); dg, ig = cKDTree(I['G']).query(v); qv = dm/(dm+dg+1e-6); gv = probka(S0, Z['g'], v); av = (v-PYL)@I['T_pyl']; Dv = probka(S, D, v); wew = Dv+2.6+.8*sm(60, 25, gv)+1.5*np.exp(-((av+3.2)/3.2)**2); kat, nk = Z['F']['od']; odz = (v-kat)@nk; rw = np.linalg.norm(v-WPU, axis=1); m = np.minimum; wn_ = np.clip(-Dv-(1.7+.8*sm(60, 25, gv)+1.7*np.exp(-((av+3.2)/3.2)**2))-.55, -2, 2)*2; od_ = m(odz-7*np.clip(qv-.3, 0, 1), 100-gv); gl = lambda F_: gladkie(bez_wysp(gladkie(F_, t, 3), t, 700), t, 8)
-    r['laty'] = {'p-droga-zoladkowa': (m(m(13.5-dm, wn_), m(gv-8, rw-8)), [-10, 30]), 'p-gruczoly-wpustowe': (gl(m(m(19-rw, wn_), (v-WPU)@DW_+1.5)), [0, 30]), 'p-gruczoly-dna': (gl(m(m(rw-20, wn_), -od_-1)), [6, 26]), 'p-gruczoly-odzwiernikowe': (gl(m(m(od_, wn_), gv-6)), [-10, 24]), 'p-zastawka-odzwiernika': (m(m(5.2-np.abs(av+3.6), wn_+.2), 16-np.linalg.norm(v-PYL, axis=1)), [-20, 28]), 'p-fald-wpustowy': (m(m(9.5-np.linalg.norm(v-(I['wciecie']+DW_*5), axis=1), wn_), 9.), [-10, 34])}
+    v, t = r['sluzowka']; dm, im = cKDTree(I['M']).query(v); dg, ig = cKDTree(I['G']).query(v); qv = dm/(dm+dg+1e-6); gv = probka(S0, Z['g'], v); av = (v-PYL)@I['T_pyl']; Dv = probka(S, D, v); wew = Dv+2.6+.8*sm(60, 25, gv)+1.5*np.exp(-((av+3.2)/3.2)**2); kat, nk = Z['F']['od']; odz = (v-kat)@nk; rw = np.linalg.norm(v-WPU, axis=1); m = np.minimum; wn_ = np.clip(-Dv-(1.7+.8*sm(60, 25, gv)+1.7*np.exp(-((av+3.2)/3.2)**2))-.55, -2, 2)*2; od_ = m(odz-7*np.clip(qv-.3, 0, 1), 100-gv); gl = lambda F_: rozmyte(bez_wysp(gladkie(F_, t, 3), t, 700), v, 3.)
+    r['laty'] = {'p-droga-zoladkowa': (gl(m(m(14.5-np.minimum(cKDTree(Z['M']).query(v)[0], np.linalg.norm(v-I['kat'], axis=1)-1), wn_), m(gv-8, rw-8))), [-10, 30]), 'p-gruczoly-wpustowe': (rozmyte(bez_wysp(m(m(20-rw, np.clip((-Dv-2.1)*3, -3, 3)), (v-WPU)@DW_+1.5), t, 1500), v, 4.5, 3), [0, 30]), 'p-gruczoly-dna': (gl(m(m(rw-20, wn_), -od_-1)), [6, 26]), 'p-gruczoly-odzwiernikowe': (gl(m(m(od_, wn_), gv-6)), [-10, 24]), 'p-zastawka-odzwiernika': (m(m(5.2-np.abs(av+3.6), wn_+.2), 16-np.linalg.norm(v-PYL, axis=1)), [-20, 28]), 'p-fald-wpustowy': (m(m(9.5-np.linalg.norm(v-(I['wciecie']+DW_*5), axis=1), wn_), 9.), [-10, 34])}
     r['S'] = (S.x0, S.k, S.h); return r
 import re as re_
 if __name__ == '__main__':

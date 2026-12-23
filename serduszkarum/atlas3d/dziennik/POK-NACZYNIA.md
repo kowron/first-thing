@@ -6,3 +6,4 @@
 - 13:0x: nacz_glowa.py działa (zęby, ślinianki, język, podniebienie, migdałek, gardło, przełyk). Dalej: oglądanie każdego narządu pc/tel, raport.
 - 13:02: naprawione zloz_pok.py (wpis zam bez pola i tracił id – znikały np. tt. odbytnicze).
 - 13:10: dodatki spakowane (pakuj_dane), atlas.json 588 KB; testy_pok rozszerzone o gałązki; idą testy tel i pc w tle (cache/nacz/testy_*.txt).
+- 13:20 UTC: SKOŃCZONE. Raport raporty/POK-NACZYNIA.md; wpis w USTALENIA.md.

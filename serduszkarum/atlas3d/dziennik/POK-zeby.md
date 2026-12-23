@@ -17,3 +17,7 @@
 - 13:01 UTC: sceny na wierzchu pliku (jedna na pozycję), model w przekroju wyostrzony, korona/szyjka/korzeń na modelu; dalej oglądanie części: bash cache/pzb_podg.sh nazwa:id … → podglad/zeby/_s.png
 - 13:06 UTC: zęby obejrzane i poprawione; ślinianki: łatki cięte z tej samej uproszczonej siatki co gruczoł. Potem ostatnie części ślinianek, telefon/tablet, nacz, raport.
 - 13:13 UTC: wszystkie sceny obejrzane na komputerze, ostatnie: tablet/telefon, unaczynienie, raport.
+- 13:17 UTC: sprawdzam nazwy z książki (s. 38–99) z drzewem, potem raport.
+- 13:26 UTC: raport raporty/POK-zeby.md zapisany; oglądam resztę scen, lecą testy_pok (cache/pzb_test.txt).
+- 13:31 UTC: KONIEC. Raport raporty/POK-zeby.md, tor pok/tor_zeby.json, wpis w USTALENIA.md, strona próbna złożona. testy_pok (dane, narzady, naczynia; komputer i telefon) 586/591 – 5 niepowodzeń dotyczy regionu usta (p-wargi bez bryły, 9 podpisów w jamie ustnej na telefonie), puszczone przed ostatnią drobną zmianą łatek korzeni i krawędzi siecznej.
+- 13:36 UTC: sprostowanie: złożenie strony próbnej o 13:31 przerwał limit czasu (pusty atlas); powtórzone, paczki pok-zeby i pok-zeby-2 na stronie próbnej zgodne z ostatecznymi. Szczegóły w USTALENIA.md.

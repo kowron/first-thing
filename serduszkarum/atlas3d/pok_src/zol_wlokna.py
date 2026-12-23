@@ -12,8 +12,9 @@ def pasuje(E):
             j = Tz.query(v)[1]; q, h = hq[j], g[j]/260.
             tri = lambda x, n: 1-np.abs((x*n) % 2-1)      # zagęszczenie wzoru włókien
             if 'podluzna' in ob: return w(h, tri(q, 3.), .5+.4*st[j]), dict(sz=170, dl=255)
-            if 'skosne' in ob: return w(.5*h+.5*q, tri(np.clip(.75*h-.42*q+.5, 0, 2), 2.6), .5+.4*st[j]), dict(sz=230, dl=255)
-            return w(q, tri(h, 2.6), .5+.4*st[j]), dict(sz=255, dl=170)
+            if 'skosne' in ob: sk = E['sko'][j]; return w(1-h, tri(sk, 3.), .5+.4*st[j]), dict(sz=200, dl=255)
+            return w(q, tri(E['okr'][j], 2.6), .5+.4*st[j]), dict(sz=255, dl=170)
+        if ob.startswith('p-m-') and ob.endswith('przelykowy'): c = v-v.mean(0); return w(.5+0*c[:, 0], np.abs(np.sin(c[:, 2]*2.))), dict(sz=20, dl=20)
         C = None; i = None
         if ob.startswith(('czcze-otw', 'sc-')): C, i = E['CJ'], (E['CJ']['s'] >= E['JO'][0]) & (E['CJ']['s'] <= E['JO'][1])
         elif ob.startswith('krete-otw'): C, i = E['CJ'], (E['CJ']['s'] >= E['KO'][0]) & (E['CJ']['s'] <= E['KO'][1])

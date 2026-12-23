@@ -19,8 +19,15 @@ def esica():
         P[2:-2] += (f+.12*L+.35*L2+.0015*(P0-P))[2:-2]
         if it % 60 == 59: P = rowno(P, dl(P)[-1]/(n-1))[:n]; P[-1] = P0[-1]
     d = probka(S, D, P); print('esica', round(dl(P)[-1]), 'mm; luz', (d-r).min().round(1), np.percentile(d-r, [10, 50]).round(1)); return P
+def ogon(P, w, gotowe=False):
+    """dolna część odbytnicy: część kroczowa załamana względem miednicznej o ok. 60° (s. 287)"""
+    if gotowe: return P, w
+    s = dl(P); i = int(np.argmin(abs(s-(w[6]+16)))); T_ = [(1.2, -31.6, 829), (1, -29.2, 818), (.5, -30.4, 807), (0, -35, 796.5), (0, -40.2, 788), (0, -43.2, 782.6), (0, -41.6, 777.4), (0, -36.4, 770), (0, -27.4, 757.2)]
+    C = krzywa(np.vstack([P[max(0, i-24):i+1:6], T_]), .5); k = np.array([1, 2, 1])/4.
+    for _ in range(26): C[1:-1] = C[:-2]*.25+C[1:-1]*.5+C[2:]*.25
+    Q = np.vstack([P[:max(0, i-24)], rowno(C, 1.)]); s = dl(Q); w = w.copy(); w[7] = s[np.argmin(np.linalg.norm(Q-np.array(T_[5], float), axis=1))]; w[8] = s[-1]; np.savez(PLIK, P=Q, w=w, v60=1); return Q, w
 def osie():
-    if os.path.exists(PLIK) and '--od-nowa' not in sys.argv: z = np.load(PLIK); return z['P'], z['w']
+    if os.path.exists(PLIK) and '--od-nowa' not in sys.argv: z = np.load(PLIK); return ogon(z['P'], z['w'], 'v60' in z.files)
     O = np.load(T3+'/cache/pok_gr_os.npz'); A, T_, D, B = O['ascending'], O['transverse'], O['descending'], O['rectum']; E = esica()
     kon = krzywa([(-88, -119, 870), (-91.5, -117, 880), (-94.5, -115, 892), (-95.5, -113.5, 907)], 1.); A = A[(A[:, 2] > 909) & (A[:, 2] < 1027)]; T_ = T_[(T_[:, 0] > -66) & (T_[:, 0] < 66)]; T_ = T_-np.array([0, 0, 1.])*5*np.exp(-((T_[:, 0]-0)/36)**2)[:, None]
     D = D[(D[:, 2] < 1022) & (D[:, 2] > 946)]; zp = [(-81, -120, 1040), (-73.5, -128, 1045)]; zl = [(79, -128, 1050), (90, -117, 1055), (95.5, -107, 1048), (92, -107, 1035)]      # zgięcia: prawe niżej i łagodniejsze, lewe wyżej, dalej z tyłu i ostre

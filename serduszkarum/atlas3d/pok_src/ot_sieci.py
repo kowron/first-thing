@@ -12,7 +12,8 @@ def lekko(v, t, ile):
 def worek():
     v, t = lekko(*z_wok(WO, 1.6, 3., ile=26000), 26000); n = normalne(v, t); G = {}
     okno = np.minimum((1-(np.abs(v[:, 0]/90)**3.5+np.abs((v[:, 2]-982)/134)**3.5)**(1/3.5))*90, -(150+18*(1-np.clip(np.abs(v[:, 0])/90, 0, 1)**2))-v[:, 1]); a, b = przytnij(v, t, -okno); G['worek'] = (a, b); G['worek-caly'] = (v, t)
-    vi, ti = przytnij(v-n*1.2, t, -okno); G['blaszka-scienna'] = grubo(vi, ti, 1.7); G['jama-brzuszna'] = lekko(*z_wok(C & (P_[..., 2] > 866), 1.6, 3.), 16000); return G
+    vi, ti = przytnij(v-n*1.2, t, -okno); wg = bd(C, iterations=1) & (P_[..., 2] > 806); wg = gf(np.pad(wg, 6).astype('f4'), (3.4, 3.4, 4.)); q = lekko(*mc(.5-wg, H, S.x0-6*H, 5., 20000), 20000)      # otrzewna ścienna wygładzona: bez wypukleń od narządów zaotrzewnowych
+    okn = lambda w: np.minimum((1-(np.abs(w[:, 0]/98)**3.2+np.abs((w[:, 2]-985)/146)**3.2)**(1/3.2))*90, -(118+26*(1-np.clip(np.abs(w[:, 0])/98, 0, 1)**2))-w[:, 1]); G['blaszka-scienna'] = grubo(*przytnij(q[0], q[1], -okn(q[0])), 1.8); G['jama-brzuszna'] = lekko(*z_wok(C & (P_[..., 2] > 866), 1.6, 3.), 16000); return G
 # ——— sieć mniejsza
 WAT = np.array([[15.5, -127, 1133], [14, -140, 1126], [6, -151.5, 1117], [-6, -153, 1108], [-17, -152, 1101], [-24, -148, 1099], [-31, -144, 1096]], float)      # przyczep na wątrobie (dno przewodu żylnego → wnęka)
 def siec_mniejsza():
@@ -26,10 +27,10 @@ def siec_mniejsza():
         g = gr/2*np.ones(q.shape[:2]); 
         if fal: g = g+fal*np.clip(np.sin(J*1.9+1.3*np.sin(I*.6))*np.sin(I*.9+J*.35), 0, 1)
         return plyta(q+N*g[..., None], q-N*g[..., None])
-    G['siec-mniejsza'] = pas(0, .80, gr=1.); G['watrobno-zoladkowe'] = pas(0, .75, .02, .98, .9, 1.2); G['zbita'] = pas(.05, .30, .03, .97, 1.2, 1.4, .9); G['wiotka'] = pas(.32, .73, .05, .95, .5, 1.3); G['watrobno-przelykowe'] = pas(0, .085, .0, 1., 1.6, 1.4)
+    G['siec-mniejsza'] = pas(0, .80, gr=1.); G['watrobno-zoladkowe'] = pas(0, .75, .02, .98, .9, 1.2); G['zbita'] = pas(.0, .36, .01, .99, 1.8, 1.5, 1.3); G['wiotka'] = pas(.37, .745, .02, .98, .6, 1.3); G['watrobno-przelykowe'] = pas(0, .085, .0, 1., 1.6, 1.4)
     # więzadło wątrobno-dwunastnicze: sznur wokół przewodu żółciowego (z prawej), tętnicy (z lewej), żyły wrotnej (z tyłu)
     zc = lin('p-z-przewod-zolciowy'); zc = zc[zc[:, 2] > 1050]; zc = np.vstack([zc[np.argsort(zc[:, 2])], lin('p-z-przewod-watrobowy')[np.argsort(lin('p-z-przewod-watrobowy')[:, 2])]]); vp = lin('p-w-zyla-wrotna', 0); vp = vp[vp[:, 2] > 1065]; ta = lin('p-w-tetnica-watrobowa', 0); s = Siatka3([-52, -166, 1040], [6, -104, 1122], 1.2); q = s.punkty(); D3 = gmin(gmin(kapsula(zc[::3], 6.2)(q), kapsula(vp[::3], 9.)(q), 6.), kapsula(np.vstack([[-14, -141, 1064], ta]), 5.4)(q), 7.); D3 = gmin(D3, kapsula([[-29, -138, 1060], [-26, -136, 1076], [-24, -145, 1098]], [6.6, 8, 7.])(q), 7.); D3 = gmin(D3, kapsula([[-24, -136, 1061], [-20, -136, 1078]], [6.5, 7.])(q), 7.)
-    z0 = 1057+np.clip(-(q[..., 0]+24), 0, 9)*.35; D3 = np.maximum(D3, np.maximum(z0-q[..., 2], q[..., 2]-1107)); yo = np.interp(q[..., 2], [1060, 1075, 1090, 1107], [-132, -135, -141, -146]); D3 = np.maximum(D3, -np.maximum(np.maximum(1078-q[..., 2], q[..., 2]-1101), q[..., 1]-yo)); v, t = s.pow(gf(D3, .8)); G['watrobno-dwunastnicze'] = (wygladz(v, t, 2.), t); G['brzeg-wolny'] = np.array([[-37, -139, 1058], [-38.5, -135, 1070], [-37, -136, 1083], [-34, -142, 1095], [-31, -146, 1103]]); G['triada'] = (zc, vp, ta)
+    z0 = 1057+np.clip(-(q[..., 0]+24), 0, 9)*.35; D3 = np.maximum(D3, np.maximum(z0-q[..., 2], q[..., 2]-1107)); yo = np.interp(q[..., 2], [1060, 1075, 1090, 1107], [-132, -135, -141, -146]); D3 = np.maximum(D3, -np.maximum(np.maximum(1078-q[..., 2], q[..., 2]-1101), q[..., 1]-yo)); v, t = s.pow(gf(D3, .8)); G['watrobno-dwunastnicze'] = (wygladz(v, t, 2.), t); gd = Pw(*narz('p-dwunastnica')).rzut([-38., -136., 1120.], [0, 0, -1.])[0]; G['brzeg-wolny'] = np.array([gd+[0, 0, .8], gd+[2.2, -.8, 6], [-34.6, -139, 1093], [-34, -143, 1100], [-31.5, -146, 1106]]); G['triada'] = (zc, vp, ta)
     pz = np.array([[-60, -176, 1058], [-52, -160, 1064], [-44, -146, 1072]]); okr = lin('p-w-brzeg-przedni')
     return G
 def mapa_przodu():
@@ -37,34 +38,35 @@ def mapa_przodu():
     m = B['p-jelito-czcze'] | B['p-jelito-krete'] | B['p-okreznica-poprzeczna'] | B['p-jelito-slepe']*0 | B['p-okreznica-esowata']; yo = ymin(m); ok = yo < 50; y = wyp(yo, ok); y = minimum_filter(y, 7); y = gf(y, 3.); y = np.minimum(y, gf(np.where(ok, yo, y), .7))-1.6; w = wyp(yp, yp < 50); w = gf(w, 1.5); y3 = minimum_filter(np.where(ok, yo, 99.), 5)-1.8; y = np.maximum(y, w+1.); y = gf(y, 1.); return np.minimum(y, gf(np.minimum(y, y3), .5))
 def siec_wieksza():
     g0 = mapa_przodu(); W_ = lin('p-krzywizna-wieksza'); W_ = W_[(W_[:, 2] < 1100)]; ks = Lx(W_); zx = lambda x: np.interp(x, ks[:, 0], ks[:, 2]); yx = lambda x: np.interp(x, ks[:, 0], ks[:, 1])
-    xs = np.linspace(-26, 101, 60); gora = np.c_[xs, zx(xs)]; bok_l = [[101, 1062], [104, 1040], [104, 1010], [103, 975], [100, 940], [96, 912]]; rg = np.random.default_rng(7); xd = np.linspace(92, -78, 26); dol = np.c_[xd, 866+9*np.sin(xd/13.)+6*np.sin(xd/5.3+1)-14*np.exp(-((xd-18)/42)**2)+10*np.exp(-((xd+70)/22)**2)]; bok_p = [[-86, 905], [-90, 940], [-91, 975], [-88, 1003], [-78, 1026], [-58, 1044], [-38, 1056]]
+    xs = np.linspace(-26, 101, 60); gora = np.c_[xs, zx(xs)]; bok_l = [[101, 1062], [104, 1040], [104, 1010], [103, 975], [100, 940], [97, 905], [94, 880]]; rg = np.random.default_rng(7); xd = np.linspace(92, -78, 26); dol = np.c_[xd, 838+.0022*(xd-8)**2+7*np.sin(xd/13.)+6*np.sin(xd/5.3+1)-8*np.exp(-((xd-8)/30)**2)+8*np.exp(-((xd+70)/22)**2)]; bok_p = [[-82, 872], [-86, 905], [-90, 940], [-91, 975], [-88, 1003], [-78, 1026], [-58, 1044], [-38, 1056]]
     obr = np.vstack([gora, bok_l, dol, bok_p]); F = w_wiel(obr); G = {'obrys': obr}
     def y0(x, z): d = np.clip(zx(x)-z, 0, 60); y = m2(g0, x, z); q = sm(1, 20, d); return np.where((x > -26) & (x < 101), yx(x)*(1-q)+y*q, y)
     # płaciki tłuszczu wzdłuż naczyń sieciowych (biegną z góry na dół, rozgałęziają się)
     NA = []; 
     for x0 in np.linspace(-14, 90, 9):
-        z = np.linspace(zx(x0)-6, 880+rg.uniform(-8, 12), 40); cel = x0*1.02-14*(1-(x0+14)/104)*2.2; x = np.linspace(x0, cel, 40)+3.2*np.sin(z/14+x0)+1.6*np.sin(z/6+x0*2); NA.append(np.c_[x, z])
+        z = np.linspace(zx(x0)-6, 858+rg.uniform(-8, 12), 40); cel = x0*1.02-14*(1-(x0+14)/104)*2.2; x = np.linspace(x0, cel, 40)+3.2*np.sin(z/14+x0)+1.6*np.sin(z/6+x0*2); NA.append(np.c_[x, z])
         for k in (10, 18, 26, 32): s_ = rg.choice([-1, 1]); l = np.linspace(0, 1, 9); NA.append(np.c_[x[k]+s_*(3+9*l*rg.uniform(.7, 1.2)), z[k]-l*rg.uniform(12, 24)])
     pk = np.concatenate([rown(q, max(4, int(np.linalg.norm(np.diff(q, axis=0), axis=1).sum()/1.2))) for q in NA]); T = cKDTree(pk)
     def gruba(x, z): d = T.query(np.c_[x, z])[0]; pl = .5+.5*np.sin(x*.55+1.6*np.sin(z*.21))*np.sin(z*.5+1.2*np.sin(x*.3)); return .7+2.7*np.exp(-(d/3.0)**2)*(.5+.5*pl)+.35*pl
     def plat(maska, krok, od=0., k=1.):
-        v, t = mapa(y0, maska, (-94, 107, 836, 1102), krok); d = np.clip(maska(v[:, 0], v[:, 2]), 0, 9); q = gruba(v[:, 0], v[:, 2])*sm(-.5, 5, d)*k+.35; n = normalne(v, t); n = n*np.sign((n[:, 1] < 0)-.5)[:, None]; m = len(v); a, b = v+n*(q*.9+od)[:, None], v-n*(q*.5-od)[:, None]; e = np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]); Q_ = {(x, y) for x, y in e.tolist()}; Br = np.array([(x, y) for x, y in Q_ if (y, x) not in Q_], 'i8'); V = np.concatenate([a, b]); T_ = np.concatenate([t, t[:, ::-1]+m, np.c_[Br[:, 1], Br[:, 0], Br[:, 0]+m], np.c_[Br[:, 1], Br[:, 0]+m, Br[:, 1]+m]]); return (V, T_[:, ::-1]) if objetosc(V-V.mean(0), T_) < 0 else (V, T_)
+        v, t = mapa(y0, maska, (-94, 107, 804, 1102), krok); d = np.clip(maska(v[:, 0], v[:, 2]), 0, 9); q = gruba(v[:, 0], v[:, 2])*sm(-.5, 5, d)*k+.35; n = normalne(v, t); n = n*np.sign((n[:, 1] < 0)-.5)[:, None]; m = len(v); a, b = v+n*(q*.9+od)[:, None], v-n*(q*.5-od)[:, None]; e = np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]); Q_ = {(x, y) for x, y in e.tolist()}; Br = np.array([(x, y) for x, y in Q_ if (y, x) not in Q_], 'i8'); V = np.concatenate([a, b]); T_ = np.concatenate([t, t[:, ::-1]+m, np.c_[Br[:, 1], Br[:, 0], Br[:, 0]+m], np.c_[Br[:, 1], Br[:, 0]+m, Br[:, 1]+m]]); return (V, T_[:, ::-1]) if objetosc(V-V.mean(0), T_) < 0 else (V, T_)
     G['siec-wieksza'] = plat(F, 1.7); tc = B['p-okreznica-poprzeczna'];
-    ok = tc.any(1).any(1); zt = np.where(ok, Z[S.k[2]-1-tc.any(1)[:, ::-1].argmax(1)], 0); zt = gf(np.interp(X, X[ok], zt[ok]), 3); F2 = lambda x, z: np.minimum(F(x, z)-1, z-np.interp(x, X, zt)+6); G['zoladkowo-okreznicze'] = plat(F2, 2.2, .5, .7)
+    ok = tc.any(1).any(1); zt = np.where(ok, Z[S.k[2]-1-tc.any(1)[:, ::-1].argmax(1)], 0); zt = gf(np.interp(X, X[ok], zt[ok]), 3); F2 = lambda x, z: np.minimum(F(x, z)-1, z-np.interp(x, X, zt)+6); G['zoladkowo-okreznicze'] = plat(F2, 2.2, .5, .7); q = G['zoladkowo-okreznicze']; import trimesh as tm; q = max(tm.Trimesh(*q, process=False).split(only_watertight=False), key=lambda m: m.area); G['zoladkowo-okreznicze'] = (np.array(q.vertices), np.array(q.faces, 'i8'))
     br = np.vstack([bok_l[2:], dol, bok_p[:-1]]); br = krzywa(np.c_[br, 0*br[:, :1]], 2.)[:, :2]; G['brzeg'] = np.c_[br[:, 0], y0(br[:, 0], br[:, 1])-1.2, br[:, 1]]
     pl = []; 
     for q in NA[::2]:
         for k in rg.integers(2, len(q)-1, 2):
             x, z = q[k]+rg.uniform(-3, 3, 2)
             if z < 985 and F(np.array([x]), np.array([z]))[0] > 6: pl.append(elipsoida([x, y0(np.array([x]), np.array([z]))[0]-1.6, z], (1.5, .8, 1.3), (0, 0, 1), 1))
-    G['plamy'] = lacz(pl); G['y0'] = y0; G['NA'] = NA; return G
+    G['plamy'] = lacz(pl); G['naczynia'] = [np.c_[q[:, 0], y0(q[:, 0], q[:, 1])-2.6, q[:, 1]] for q in NA if len(q) == 40 or q[0, 1] < 985]; G['y0'] = y0; G['NA'] = NA; return G
+GLOWNA = [[9, 1064], [9, 1088], [13, 1110], [24, 1121], [44, 1126], [60, 1122], [68, 1108], [70, 1090], [66, 1074], [54, 1062], [36, 1052], [18, 1048]]
 def torba(SM):
     """torba sieciowa: przestrzeń za żołądkiem, siecią mniejszą i płatem ogoniastym, przed otrzewną tylną; lekko rozdęta"""
     zol = B['p-zoladek']; U = SM['U'].reshape(-1, 3); sieć = np.full(XX.shape, -999.); i = np.round((U-S.x0)/H).astype(int); np.maximum.at(sieć, (i[:, 0], i[:, 2]), U[:, 1]); og = B['p-watroba'] & (P_[..., 0] > -36) & (P_[..., 0] < 13) & (P_[..., 1] > -146) & (P_[..., 2] > 1096)
     fr = np.maximum.reduce([ymax(zol), sieć, ymax(og)]); ok = fr > -900; fr = gf(wyp(fr, ok), 1.4); ty = gf(yt, 1.); mid = np.minimum((fr+ty)/2, ty-2.4); pol = np.clip((ty-fr)/2, 2.6, 7.); ty2 = np.minimum(ty-.6, mid+pol); fr2 = np.minimum(ty2-5.2, fr+.4)
     f0 = lambda x, z: m2(fr2, x, z); f1 = lambda x, z: m2(ty2, x, z)
     obr = [[-27, 1077], [-28, 1086], [-24, 1094], [-16, 1099], [-9, 1108], [-7, 1125], [-6, 1145], [1, 1157], [10, 1155], [14, 1140], [18, 1126], [30, 1122], [48, 1128], [64, 1126], [76, 1112], [79, 1096], [77, 1082], [70, 1072], [58, 1064], [44, 1057], [30, 1050], [14, 1044], [0, 1046], [-8, 1056], [-13, 1066], [-20, 1071]]; F = w_wiel(obr, 4.); G = {'obrys': obr, 'f0': f0, 'f1': f1, 'F': F}; box = (-32, 84, 1036, 1162); G['torba'] = warstwa_y(f0, f1, F, box, 2.2)
-    cz = dict(przedsionek=lambda x, z: np.minimum(6-x, 1108-z), glowna=lambda x, z: np.minimum.reduce([x-8, 62-x, z-1048-.18*(x-10), 1124-z]), sledzionowy=lambda x, z: x-63, gorny=lambda x, z: np.minimum(z-1109, 19-x)); G['cz'] = {k: warstwa_y(lambda x, z: f0(x, z)-.4, lambda x, z: f1(x, z)+.4, lambda x, z, f=f: np.minimum(F(x, z), f(x, z)), box, 2.2) for k, f in cz.items()}
+    cz = dict(przedsionek=lambda x, z: np.minimum(6-x, 1108-z), glowna=w_wiel(GLOWNA, 4.), sledzionowy=lambda x, z: x-63, gorny=lambda x, z: np.minimum(z-1109, 19-x)); G['cz'] = {k: warstwa_y(lambda x, z: f0(x, z)-.4, lambda x, z: f1(x, z)+.4, lambda x, z, f=f: np.minimum(F(x, z), f(x, z)), box, 2.2) for k, f in cz.items()}
     G['sciana-przednia'] = mapa(lambda x, z: f0(x, z)-1.2, F, box, 3., .7); G['sciana-tylna'] = mapa(lambda x, z: f1(x, z)+.8, F, box, 3., .7); return G
 if __name__ == '__main__':
     from zol_podglad import rysuj; G = worek(); SM = siec_mniejsza(); SW = siec_wieksza(); TB = torba(SM); pickle.dump(dict(worek=G, sm={k: v for k, v in SM.items()}, sw={k: v for k, v in SW.items() if k != 'y0'}, tb={k: TB[k] for k in ('torba', 'cz', 'sciana-przednia', 'sciana-tylna')}), open(KO+'sieci.pkl', 'wb'), -1); print({k: len(v[1]) for q in (G, SM, SW) for k, v in q.items() if isinstance(v, tuple) and len(v) == 2 and np.ndim(v[1]) == 2})

@@ -1098,7 +1098,7 @@
      "en": "Coeliac nodes",
      "typ": "wezly",
      "s": "243–244",
-     "i": "Wokół pnia trzewnego.",
+     "i": "Leżą wokół pnia trzewnego; wspólne dla całego żołądka.",
      "r": "zoladek"
     },
     {
@@ -1372,8 +1372,19 @@
        "s": "253–254, 259",
        "i": "Otwarta pętla: fałdy okrężne gęste i wysokie (6–8 mm), ustawione jeden przy drugim, śluzówka jak aksamit od kosmków. Grudki limfatyczne przeważnie samotne; skupione rzadko, tylko w dolnym odcinku.",
        "x": [
-        "p-krete-wnetrze",
-        "p-faldy-okrezne"
+        "p-krete-wnetrze"
+       ],
+       "c": [
+        {
+         "id": "p-faldy-okrezne",
+         "n": "fałdy okrężne (Kerckringa)",
+         "la": "plicae circulares",
+         "en": "Circular folds",
+         "typ": "fald",
+         "s": "246, 251, 258–259",
+         "i": "Śluzówka z tkanką podśluzową wpuklona do światła na 6–8 mm; obejmują cały obwód albo 1/3–2/3, często o rozdwojonych końcach. Zaczynają się 2–5 cm od odźwiernika, do połowy jelita czczego stoją gęsto, poniżej połowy krętego zanikają. Nie znikają przy wypełnieniu jelita i powiększają powierzchnię o ok. 35%.",
+         "r": "cienkie"
+        }
        ],
        "r": "cienkie"
       }
@@ -1412,8 +1423,19 @@
        "s": "253–254, 259",
        "i": "Otwarta pętla: światło węższe, fałdy rzadkie i niskie (poniżej połowy jelita krętego zwykle zanikają), na brzegu wolnym pole grudek limfatycznych skupionych.",
        "x": [
-        "p-czcze-wnetrze",
-        "p-grudki-skupione"
+        "p-czcze-wnetrze"
+       ],
+       "c": [
+        {
+         "id": "p-grudki-skupione",
+         "n": "grudki limfatyczne skupione (kępy Peyera)",
+         "la": "noduli lymphatici aggregati",
+         "en": "Aggregated lymphoid nodules of ileum",
+         "typ": "grudki",
+         "s": "254, 261–262",
+         "i": "Gromady grudek samotnych po 25–50 (do 400). Tworzą wydłużone pola, szerokie na 1–2 cm i długie na 3–4 cm (do 10–12), na brzegu wolnym, naprzeciw przyczepu krezki. Występują przede wszystkim w jelicie krętym.",
+         "r": "cienkie"
+        }
        ],
        "r": "cienkie"
       },
@@ -1559,18 +1581,12 @@
        "en": "Mucosa of small intestine",
        "typ": "warstwa",
        "s": "258–264",
-       "i": "Aksamitna od kosmków. Trawi i wchłania: woda, cukry i aminokwasy idą do krwi (ż. wrotna), tłuszcze do naczyń mleczowych.",
+       "i": "Aksamitna od kosmków. Trawi i wchłania: woda, cukry i aminokwasy idą do krwi (ż. wrotna), tłuszcze do naczyń mleczowych. Tworzy fałdy okrężne i kosmki.",
+       "x": [
+        "p-faldy-okrezne",
+        "p-grudki-skupione"
+       ],
        "c": [
-        {
-         "id": "p-faldy-okrezne",
-         "n": "fałdy okrężne (Kerckringa)",
-         "la": "plicae circulares",
-         "en": "Circular folds",
-         "typ": "fald",
-         "s": "246, 251, 258–259",
-         "i": "Śluzówka z tkanką podśluzową wpuklona do światła na 6–8 mm; obejmują cały obwód albo 1/3–2/3, często o rozdwojonych końcach. Zaczynają się 2–5 cm od odźwiernika, do połowy jelita czczego stoją gęsto, poniżej połowy krętego zanikają. Nie znikają przy wypełnieniu jelita i powiększają powierzchnię o ok. 35%.",
-         "r": "cienkie"
-        },
         {
          "id": "p-kosmki-jelitowe",
          "n": "kosmki jelitowe",
@@ -1603,16 +1619,6 @@
          "i": "Drobne grudki wielkości ziarna prosa, rozsiane w błonie śluzowej całego jelita.",
          "r": "cienkie",
          "pow": "10"
-        },
-        {
-         "id": "p-grudki-skupione",
-         "n": "grudki limfatyczne skupione (kępy Peyera)",
-         "la": "noduli lymphatici aggregati",
-         "en": "Aggregated lymphoid nodules of ileum",
-         "typ": "grudki",
-         "s": "254, 261–262",
-         "i": "Gromady grudek samotnych po 25–50 (do 400). Tworzą wydłużone pola, szerokie na 1–2 cm i długie na 3–4 cm (do 10–12), na brzegu wolnym, naprzeciw przyczepu krezki. Występują przede wszystkim w jelicie krętym.",
-         "r": "cienkie"
         }
        ],
        "r": "cienkie",

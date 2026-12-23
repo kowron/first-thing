@@ -44,7 +44,7 @@ def licz_zolc(INF, druk=print):
     T = np.gradient(Q, axis=0); T /= np.linalg.norm(T, axis=1)[:, None]
     def pierscien(c, k_, R, r, m=16, w=5): k_ = np.array(k_, float)/np.linalg.norm(k_); x = np.cross(k_, [.2, .9, .3]); x /= np.linalg.norm(x); y = np.cross(k_, x); f = np.linspace(0, 2*np.pi, m, endpoint=False); g = np.linspace(0, 2*np.pi, w, endpoint=False); e = np.cos(f)[:, None]*x+np.sin(f)[:, None]*y; V = c+(R+r*np.cos(g))[None, :, None]*e[:, None]+(r*np.sin(g))[None, :, None]*k_; I = np.arange(m*w).reshape(m, w); a, b, c_, d = I, np.roll(I, -1, 0), np.roll(np.roll(I, -1, 0), -1, 1), np.roll(I, -1, 1); return V.reshape(-1, 3), np.concatenate([np.c_[a.ravel(), b.ravel(), c_.ravel()], np.c_[a.ravel(), c_.ravel(), d.ravel()]])
     for j in range(len(Q)): h = np.interp(j, [0, len(Q)-1], [1.05, .45]); k.append(pierscien(Q[j], T[j], q[j]+h*.75, h*.62))
-    B['p-z-zwieracz-oddiego'] = dict(zip('vt', lacz(k)), i='p-z-zwieracz-oddiego', bar='miesien', tr=1100, bl=.06, p=4, lt=0, widok=[-14, -6])
+    B['p-z-zwieracz-oddiego'] = dict(zip('vt', lacz(k)), i='p-z-zwieracz-oddiego', bar='miesien', tr=850, bl=.06, p=4, lt=0, widok=[-14, -6])
     # ——— pęcherzyk żółciowy
     h = .7; lo, hi = np.array([-74., -216, 1024]), np.array([-24., -124, 1098]); S2 = Siatka3(lo, hi, h); G_ = S2.punkty(); Pp, rp = pecherzyk(); from scipy.interpolate import PchipInterpolator as pc
     Q = krzywa(Pp, .8); l = dl(Q)/dl(Q)[-1]; lp = np.array([l[np.argmin(np.linalg.norm(Q-p, axis=1))] for p in Pp]); lp[0], lp[-1] = 0, 1; rr = pc(lp, rp)(l); g = G_.reshape(-1, 3); F = np.full(len(g), 60.); Us = np.zeros(len(g))
@@ -53,27 +53,29 @@ def licz_zolc(INF, druk=print):
     F = gf(F, 1.); vp, tp = S2.pow(F); vp = wygladz(vp, tp, 1.6); Np = normalne(vp, tp); up = probka(S2, Us, vp); B['p-pecherzyk-zolciowy'] = dict(v=vp, t=tp, i='p-pecherzyk-zolciowy', bar='zolc', tr=1150, p=1, lt=0, widok=[-24, -14])
     for i, a, b, w, bb in (('p-pz-dno', -1, .22, [-10, 0], 'plat2'), ('p-pz-trzon', .22, .60, [-72, -6], 'plat3'), ('p-pz-szyjka', .60, 2, [-70, 10], 'plat4')):
         f = np.minimum(up-a, b-up)*60; a_, b_ = przytnij(vp, tp, gladkie(f, tp, 3)); nn = Np[cKDTree(vp).query(a_)[1]]; B[i] = dict(v=a_+nn*.45, t=b_, i=i, bar=bb, tr=420, n0=nn, p=3, lt=1, widok=w)
-    # wcięcie i węzeł po lewej stronie szyjki, fałd w świetle
-    B['p-pz-wezel'] = dict(zip('vt', elipsoida((-37.4, -143.4, 1080.6), (2., 1.6, 2.9), (.3, .3, 1), 2)), i='p-pz-wezel', bar='wezel', tr=None, p=4, lt=0, widok=[20, 2])
     # ——— przekrój podłużny: ściana w warstwach, siatka fałdów, fałd szyjki (gotowy model otwarty, widok od prawej)
     ax = Pp[5]-Pp[1]; ns = np.cross(ax, [0, 0, 1.]); ns /= np.linalg.norm(ns); ns = ns if ns[0] > 0 else -ns; osx = np.stack([np.interp(probka(S2, Us, g), l, Q[:, c]) for c in range(3)], 1); pl = -(((g-osx)@ns)+.0).reshape(S2.k)       # zostaje połowa lewa (ku płatowi czworobocznemu)
     pl = gf(pl.astype('f4'), 1.5); wat = probka(S, D, g).reshape(S2.k)      # odległość od wątroby: strona przytwierdzona
-    vin, tin = S2.pow(F+2.4); rng = np.random.default_rng(3); K = []
+    S3_ = Siatka3(np.array([-74., -216, 1024]), np.array([-24., -124, 1098]), .55); g3 = S3_.punkty().reshape(-1, 3); pr3 = lambda A_: probka(S2, A_, g3).reshape(S3_.k).astype('f4'); F3, U3, pl3, wat3 = gf(pr3(F), 1.), pr3(Us), pr3(pl), probka(S, D, g3).reshape(S3_.k).astype('f4')
+    vin, tin = S2.pow(F+3.4); rng = np.random.default_rng(3); K = []
     for j in rng.permutation(len(vin)):
         if all(np.linalg.norm(vin[j]-vin[a]) > 5.4 for a in K): K.append(j)
-    d2 = np.sort(cKDTree(vin[K]).query(g, k=2)[0], 1); grz = np.exp(-((d2[:, 1]-d2[:, 0])/1.35)**2).reshape(S2.k)*np.clip((.86-Us)*8, 0, 1); K2 = [j for j in rng.permutation(len(vin))[:4000]]; K3 = []
-    for j in K2:
+    d2 = np.sort(cKDTree(vin[K]).query(g3, k=2)[0], 1); grz = np.exp(-((d2[:, 1]-d2[:, 0])/1.35)**2).reshape(S3_.k)*np.clip((.86-U3)*8, 0, 1); K3 = []
+    for j in rng.permutation(len(vin))[:4000]:
         if all(np.linalg.norm(vin[j]-vin[a]) > 2.7 for a in K3): K3.append(j)
-    d3 = np.sort(cKDTree(vin[K3]).query(g, k=2)[0], 1); grz = np.maximum(grz, .42*np.exp(-((d3[:, 1]-d3[:, 0])/.9)**2).reshape(S2.k)*np.clip((.8-Us)*8, 0, 1)).astype('f4')
-    gru = np.interp(Us, [0, .7, .9, 1], [1., 1., .8, .7]).astype('f4'); fc = np.linalg.norm((g-[-42.6, -139., 1083.6])/[1, 1, 1], axis=1).reshape(S2.k); sier = mx(np.abs((g-[-42.2, -139.6, 1082.6])@np.array([-.62, .35, .70])).reshape(S2.k)-.55, fc-4.6)      # sierpowaty fałd szyjki
-    sluz = mx(F+1.6*gru, -(F+(3.0+1.9*grz)*gru), pl, Us-.955); mies = mx(F+.7*gru, -(F+2.1*gru), pl, Us-.965); suro = mx(F, -(F+.85*gru), pl, 2.6-wat+0*F, Us-.97)
-    for i, f, bb, tr in (('p-pz-sluzowka', sluz, 'sluzowka', 2400), ('p-pz-miesniowka', mies, 'miesien', 760), ('p-pz-surowicza', suro, 'otrzewna', 600)): a, b = S2.pow(gf(f.astype('f4'), .5)); a, b = bez_okruchow(a, b, .05); a = wygladz(a, b, .5); B[i] = dict(v=a, t=b, i=i, bar=bb, tr=tr, p=2, lt=1, model='pech', widok=[-78, 6])
-    a, b = S2.pow(gf(mx(sier, F+1., pl-.6).astype('f4'), .5)); a, b = bez_okruchow(a, b, .1); B['p-pz-fald-szyjki'] = dict(v=wygladz(a, b, .5), t=b, i='p-pz-fald-szyjki', bar='obszar', tr=220, p=2, lt=1, model='pech', widok=[-78, 6])
+    d3 = np.sort(cKDTree(vin[K3]).query(g3, k=2)[0], 1); grz = np.maximum(grz, .42*np.exp(-((d3[:, 1]-d3[:, 0])/.9)**2).reshape(S3_.k)*np.clip((.8-U3)*8, 0, 1)).astype('f4')
+    gru = np.interp(U3, [0, .58, .74, .9, 1], [1., 1., .72, .42, .36]).astype('f4'); fc = np.linalg.norm(g3-[-42.6, -139., 1083.6], axis=1).reshape(S3_.k); sier = mx(np.abs((g3-[-42.2, -139.6, 1082.6])@np.array([-.62, .35, .70])).reshape(S3_.k)-.6, fc-4.8); UK_ = .885      # sierpowaty fałd szyjki; tu kończy się przekrój
+    T_UK = (U3-UK_)*70      # równe cięcie w poprzek szyjki
+    sluz = mx(F3+2.95*gru, -(F3+(4.3+1.7*grz)*gru), pl3, T_UK); mies = mx(F3+1.25*gru, -(F3+2.95*gru), pl3, T_UK); suro = mx(F3, -(F3+1.25*gru), pl3, 2.6-wat3+0*F3, T_UK)
+    for i, f, bb, tr in (('p-pz-sluzowka', sluz, 'sluzowka', 2000), ('p-pz-miesniowka', mies, 'miesien', 900), ('p-pz-surowicza', suro, 'otrzewna', 700)):
+        a, b = S3_.pow(gf(f, .55)); a, b = bez_okruchow(a, b, .05); a = wygladz(a, b, .45); B[i] = dict(v=a, t=b, i=i, bar='krezka' if bb == 'otrzewna' else bb, tr=tr, p=2, lt=1, model='pech', widok=[-78, 6]); nn = normalne(a, b); B['wybor-'+i[5:]] = dict(v=a+nn*.32, t=b, i=i, bar='obszar', tr=int(tr*.62), p=2, lt=1, model='pech')
+    a, b = S3_.pow(gf(mx(sier, F3+1.6, pl3-.6), .55)); a, b = bez_okruchow(a, b, .1); B['p-pz-fald-szyjki'] = dict(v=wygladz(a, b, .5), t=b, i='p-pz-fald-szyjki', bar='obszar', tr=220, p=2, lt=1, model='pech', widok=[-78, 6])
+    a, b = przytnij(vp, tp, (up-UK_)*60); a, b = bez_okruchow(a, b, .2); ed = np.concatenate([b[:, [0, 1]], b[:, [1, 2]], b[:, [2, 0]]]); kl_ = {(int(p), int(q_)) for p, q_ in ed}; br = np.array([e for e in kl_ if (e[1], e[0]) not in kl_]); c0 = a[br[:, 0]].mean(0); dn = np.c_[br[:, 1], br[:, 0], np.full(len(br), len(a))]; B['koniec-szyjki'] = dict(v=np.vstack([a, c0]), t=np.vstack([b, dn]), i='p-pz-szyjka', bar='zolc', tr=260, p=2, lt=1)      # dalszy, lejkowato zwężony ciąg szyjki aż do przewodu pęcherzykowego
     # ——— przewód pęcherzykowy otwarty: rynienka i 9 półksiężycowatych fałdzików na przemian (zastawka wężownicowata)
     P2, r2 = E[n2]['P'], E[n2]['r']; P2 = rowno(P2, .5); r2 = np.interp(np.linspace(0, 1, len(P2)), np.linspace(0, 1, len(r2)), r2); l2 = dl(P2); T2 = np.gradient(P2, axis=0); T2 /= np.linalg.norm(T2, axis=1)[:, None]; k = np.array([-.94, -.3, .1]); E1 = k-T2*(T2@k)[:, None]; E1 /= np.linalg.norm(E1, axis=1)[:, None]; E2 = np.cross(T2, E1); FL = []
     for j, s_ in enumerate(np.linspace(5, l2[-1]-3.5, 9)):
         m = np.argmin(np.abs(l2-s_)); f0 = j*np.pi+.5*np.sin(j); f = f0+np.linspace(-1.55, 1.55, 15); R = r2[m]*.98; zew = P2[m]+R*(np.cos(f)[:, None]*E1[m]+np.sin(f)[:, None]*E2[m])+T2[m]*(np.linspace(-1, 1, 15)[:, None]*.55); wew = P2[m]+(R*(1-1.15*np.cos((f-f0)*.98)))[:, None]*(np.cos(f)[:, None]*E1[m]+np.sin(f)[:, None]*E2[m])+T2[m]*(np.linspace(-1, 1, 15)[:, None]*.55); U = np.stack([zew, .5*zew+.5*wew, wew]); FL.append(plyta(U+T2[m]*.16, U-T2[m]*.16))
-    B['p-z-zastawka'] = dict(zip('vt', lacz(FL)), i='p-z-zastawka', bar='sluzowka', tr=1000, bl=.05, p=2, lt=1, widok=[-72, 4])
+    B['p-z-zastawka'] = dict(zip('vt', lacz(FL)), i='p-z-zastawka', bar='sluzowka', tr=850, bl=.05, p=2, lt=1, widok=[-72, 4])
     f = np.linspace(-1.95, 1.95, 15)+np.pi; ii = np.arange(2, len(P2)-2, 2); U = P2[ii, None]+(r2[ii]+.35)[:, None, None]*(np.cos(f)[None, :, None]*E1[ii, None]+np.sin(f)[None, :, None]*E2[ii, None]); V = P2[ii, None]+(r2[ii]-.02)[:, None, None]*(np.cos(f)[None, :, None]*E1[ii, None]+np.sin(f)[None, :, None]*E2[ii, None]); B['rynienka-przewodu'] = dict(zip('vt', plyta(U, V)), i=None, bar='zolc', tr=900, bl=.06, tlo=1)
     # ——— naczynia śródwątrobowe z danych atlasu (te same osie)
     def z_atlasu(plik, wz, i, kol, prog=0., bar=None):
@@ -93,8 +95,6 @@ def licz_zolc(INF, druk=print):
                 P, r = np.array(c['os'], float).reshape(-1, 3)/20, np.array(c['r'], float)/50; m = war(P); P, r = P[m], r[m]
                 if len(P) > 1: Q = krzywa(P, 1.6); l, lp = dl(Q)/dl(Q)[-1], dl(P)/dl(P)[-1]; E.append(dict(i=i2, P=Q, r=np.interp(l, lp, r), kol=kol, od=False, cz=cz2, p=3, lt=1, widok=w)); return
         druk('brak odcinka', i, cz)
-    for cz2, (i, cz, war) in enumerate((('z-wrotna', 0, lambda P: P[:, 2] > 1058), ('z-wrotna--g-prawa', 1, lambda P: P[:, 0] > -46), ('z-wrotna--g-lewa', 1, lambda P: np.arange(len(P)) < len(P)*.62))): odc('dane3d_zyly.json', i, cz, 'p-w-zyla-wrotna', 'z', war, [-6, -50], cz2)
-    for cz2, (i, cz, war) in enumerate((('t-watrobowa-wlasciwa', 0, lambda P: P[:, 2] > 0), ('t-watrobowa-wlasciwa--g-prawa', 1, lambda P: P[:, 2] > 0), ('t-watrobowa-wlasciwa--g-lewa', 1, lambda P: P[:, 2] > 0))): odc('dane3d.json', i, cz, 'p-w-tetnica-watrobowa', 't', war, [-6, -50], cz2)
     for cz2, cz in enumerate((1, 2)): odc('dane3d_zyly.json', 'z-przypepkowe', cz, 'p-w-zyly-przypepkowe', 'z', lambda P: P[:, 2] > 962, [24, -6], cz2)
     n0_ = len(E); dz_ = json.load(open(T3+'/dane3d.json'))['e']
     for cz2, c in enumerate([c for c in dz_ if c['i'] == 't-pecherzykowa']): P = np.array(c['os'], float).reshape(-1, 3)/20; r = np.maximum(np.array(c['r'], float)/50, .5); E.append(dict(i='p-pz-tetnica', P=P, r=r, kol='t', od=False, cz=cz2, p=3, lt=1, widok=[-24, -14]))

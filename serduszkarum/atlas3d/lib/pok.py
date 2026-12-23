@@ -11,7 +11,7 @@ T3 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = os.environ
 REGIONY = ['usta', 'zeby', 'zoladek', 'grube', 'watroba', 'otrzewna']; LUSTRO = {'usta', 'zeby'}
 OKOLICE = {'usta', 'jezyk', 'podniebienie', 'gardlo', 'zeby', 'slinianki', 'przelyk', 'zoladek', 'cienkie', 'grube', 'odbytnica', 'watroba', 'zolc', 'trzustka', 'otrzewna', 'sledziona', 'pok'}
 CZESCI = {'czesc', 'powierzchnia', 'sciana', 'obszar', 'warstwa', 'kat', 'brzeg', 'bruzda', 'linia', 'linia-or', 'zachylek', 'otwor', 'fald', 'grupa-linii'}
-BARY = {'chrzastka', 'miesien', 'wiezadlo', 'blona', 'kosc', 'sluzowka', 'wezel', 'obszar', 'jama', 'przewod', 'zatoka', 'gruczol', 'droga', 'szklo', 'oplucna',
+BARY = {'mleczny', 'mleczny-korzen', 'chrzastka', 'miesien', 'wiezadlo', 'blona', 'kosc', 'sluzowka', 'wezel', 'obszar', 'jama', 'przewod', 'zatoka', 'gruczol', 'droga', 'szklo', 'oplucna',
         'jelito', 'krete', 'okreznica', 'zoladek', 'watroba', 'zolc', 'trzustka', 'slinianka', 'zab', 'szkliwo', 'zebina', 'cement', 'miazga', 'dziaslo', 'jezyk', 'otrzewna', 'krezka', 'siec', 'tluszcz', 'sledziona', 'przelyk', 'nerw', 'warga'} | {f'plat{i}' for i in range(1, 6)} | {f'segment{i}' for i in range(1, 11)}
 P_TYP = {'narzad': 1, 'uklad': 1, 'miesien': 3, 'kosc': 2, 'jama': 2, 'wiezadlo': 3, 'blona': 3, 'wezly': 3, 'przewod': 2, 'plat': 2, 'zab': 2, 'gruczol': 2, 'grupa': 2}
 TT = {}; NACZ = {}; UWAGI_D = []

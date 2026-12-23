@@ -13,3 +13,5 @@
 - 13:04 UTC obejrzane 4 galerie (podglad/ot1–ot4.jpg), poprawiam: tło bez barwy (tlo → mat), blaszka trzewna jako otoczka w h=1, ukrywanie zbędnych podpisów, limit trójkątów.
 - 13:10 UTC 2. runda poprawek: barwy plat* zamiast przewod (przewod/jama wycina dziury w każdym przekroju!), 76 tys. trójkątów; galeria ot6
 - 13:13 UTC 74,7 tys. trójkątów, 107/107; teraz telefon/tablet/dzień, panel, raport.
+- 13:26 UTC raport raporty/POK-otrzewna.md, wpis w USTALENIA. Zostaje: końcowe sklejenie po testach.
+- 13:39 UTC KONIEC. Region przeliczony po zmianie paczki pok-zoladek, sklejony, naczynia.py --siatki i zloz_pok.py --strona puszczone. Otwarte: test „bez grafiki 3D” (nie badany), przeróbka tekstu „powiększenie …” w app3d.js (nie mój plik).

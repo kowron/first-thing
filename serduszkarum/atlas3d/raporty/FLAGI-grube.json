@@ -1,0 +1,369 @@
+{
+ "region": "grube",
+ "sprawdzone": 116,
+ "flagi": [
+  {
+   "id": "p-punkt-lanza",
+   "waga": "blad",
+   "co": "Punkt i linia na modelu „w 1/3 drogi od prawej między kolcami” – położenie z wiedzy ogólnej, nie z książki; w opisie zdanie techniczne „Bochenek odsyła tu do t. II (s. 90)” (t. II nie ma w źródłach).",
+   "ksiazka": "Tylko: ujście „w rzucie na przednią ścianę brzucha odpowiada punktowi McBurneya lub też punktowi Lanza (t. II str. 90)” – bez położenia. Nazwać bez położenia albo sprawdzić w t. II.",
+   "strona": "III 273"
+  },
+  {
+   "id": "p-punkt-mcburneya",
+   "waga": "blad",
+   "co": "Ujście wyrostka na modelu (z=880) leży ok. 4 cm pionowo POD punktem McBurneya (z=920), choć x się zgadza; widok z przodu nie pokazuje rzutu ujścia w punkt. Sam punkt (6 cm od kolca na linii do pępka) jest dobrze.",
+   "ksiazka": "„w rzucie na przednią ścianę brzucha odpowiada ono [ujście] punktowi McBurneya”; 6 cm od kolca.",
+   "strona": "III 273, 298"
+  },
+  {
+   "id": "p-okreznica",
+   "waga": "blad",
+   "co": "Unaczynienie okrężnicy (tętnice i żyły, świecą i są w drzewku) obejmuje t./ż. odbytniczą środkową i dolną, odbytniczą górną – skopiowane z jelita grubego; tt też mówi o „prawie całej odbytnicy”.",
+   "ksiazka": "Okrężnicę zaopatrują t. krezkowa górna i dolna (krętniczo-okrężnicza, okrężnicza prawa, środkowa, lewa, esowate); tt. odbytnicze środkowa i dolna należą do odbytnicy.",
+   "strona": "III 286, 296"
+  },
+  {
+   "id": "p-wyrostek-robaczkowy",
+   "waga": "blad",
+   "co": "Po „Tętnice/Żyły” wyrostka (i p-wyrostek-tetnica) świecą wszystkie gałęzie t./ż. krętniczo-okrężniczej: okrężnicza, jelita krętego, przednia i tylna jelita ślepego (nadpisanie w pok/naczynia.json → nacz).",
+   "ksiazka": "Wyrostek zaopatruje tylko t. wyrostka robaczkowego; z tętnicami jelita ślepego „tylko drobne zespolenia”. Pozostałe gałęzie idą do jelita ślepego, krętego i okrężnicy.",
+   "strona": "III 276; V 383–384"
+  },
+  {
+   "id": "p-okreznica-poprzeczna",
+   "waga": "blad",
+   "co": "(także p-krezka-okreznicy-poprzecznej) Świecą: g. zstępująca t. okrężniczej prawej, g. zstępująca t. okrężniczej lewej oraz żyły zaotrzewnowe (zespół Retziusa, widać ż. nerkową) – żadne nie należy do okrężnicy poprzecznej.",
+   "ksiazka": "Poprzeczna: t. okrężnicza środkowa (prawe 2/3) i g. wstępująca lewej; g. zstępujące idą do okrężnicy wstępującej i zstępującej; zespolenia zaotrzewnowe dotyczą okrężnicy wstępującej, zstępującej i dwunastnicy.",
+   "strona": "III 286; V 383, 388, 543"
+  },
+  {
+   "id": "p-zastawka-okreznicy",
+   "waga": "blad",
+   "co": "Ujście to osobny żółty pierścień, a pod „wargą dolną” jest druga czarna szczelina; wargi nie ograniczają jednej poprzecznej szczeliny ani stożka. Łatki warg to płaskie klocki zachodzące na ujście.",
+   "ksiazka": "Na zwłokach „kształt poprzecznej szczeliny ograniczonej dwoma wyniosłymi fałdami” (warga górna i dolna), połączonymi wędzidełkami; u żywego stożek z okrągławym otworem.",
+   "strona": "III 269–270"
+  },
+  {
+   "id": "p-m-odbytniczo-cewkowy",
+   "waga": "blad",
+   "co": "Mięsień kończy się w powietrzu – cewki moczowej w scenie nie ma; w m-odbytniczo-pecherzowy stercz wisi oddzielony od pęcherza.",
+   "ksiazka": "Pasma do przodu: m. odbytniczo-pęcherzowy, „oraz poniżej m. odbytniczo-cewkowy”.",
+   "strona": "IV 403"
+  },
+  {
+   "id": "p-przegroda-odbytniczo-pochwowa",
+   "waga": "blad",
+   "co": "W scenie żeńskiej podpisy „trójkąt odbytniczo-pęcherzowy” i „powięź śródmiedniczna” wskazują pochwę, a „przegroda odbytniczo-pęcherzowa” tę samą blaszkę; w scenie męskiej (przegroda-pęcherzowa) widnieje podpis „przegroda odbytniczo-pochwowa”.",
+   "ksiazka": "Trójkąt i przegroda odbytniczo-pęcherzowa – u mężczyzny; przegroda odbytniczo-pochwowa – u kobiety.",
+   "strona": "III 290–291"
+  },
+  {
+   "id": "p-granica-otrzewnej-odbytnicy",
+   "waga": "blad",
+   "co": "Podpisy „powięź śródmiedniczna”, „trójkąt”, „przegroda pochwowa”, „tłuszcz dołu” mają kropki w pustym ciemnym polu (nic tam nie widać).",
+   "ksiazka": "—",
+   "strona": "III 289–290"
+  },
+  {
+   "id": "p-odb-kroczowa",
+   "waga": "blad",
+   "co": "Podpisy „pas skórny” i „wnętrze odbytnicy” wskazują puste miejsce obok odbytu (także p-zgiecie-kroczowe, p-odbyt); w widokach jelita ślepego/wyrostka (też na telefonie) „odbytnica” wskazuje pustkę, a w widoku odbytnicy „jelito ślepe” i „wyrostek” – wygaszone narządy.",
+   "ksiazka": "—",
+   "strona": "III 294–295"
+  },
+  {
+   "id": "p-okreznica-wstepujaca",
+   "waga": "podejrzane",
+   "co": "(także p-zgiecie-okreznicy-prawe) Świecą gałęzie jelita krętego i przednia/tylna jelita ślepego t./ż. krętniczo-okrężniczej, które nie zaopatrują okrężnicy wstępującej.",
+   "ksiazka": "Do okrężnicy wstępującej: t. okrężnicza prawa i tylko g. okrężnicza t. krętniczo-okrężniczej.",
+   "strona": "V 383"
+  },
+  {
+   "id": "p-zgiecie-okreznicy-prawe",
+   "waga": "podejrzane",
+   "co": "nacz i tt skopiowane z okrężnicy wstępującej: brak t./ż. okrężniczej środkowej; wymieniona krętniczo-okrężnicza. Brak też wzmianki o więzadle wątrobno-okrężniczym (lewe zgięcie ma link do swojego więzadła).",
+   "ksiazka": "G. prawa t. okrężniczej środkowej tworzy łuk z t. okrężniczą prawą; zgięcie prawe ma „słabe więzadło wątrobno-okrężnicze”.",
+   "strona": "V 382–383; III 282"
+  },
+  {
+   "id": "p-zwieracz-odbytu-zewnetrzny",
+   "waga": "podejrzane",
+   "co": "W nacz brak t. kroczowej (jest w atlasie tętnic jako t-kroczowa).",
+   "ksiazka": "„t. kroczowa zaopatruje mięśnie dna miednicy (… zwieracz zewnętrzny odbytu …)” – obok t. odbytniczej środkowej i dolnej (t. IV 403).",
+   "strona": "V 410"
+  },
+  {
+   "id": "p-jelito-grube",
+   "waga": "podejrzane",
+   "co": "zt: „Tylko dolna część odbytnicy oddaje krew także do ż. biodrowej wewnętrznej (ż. główna dolna)” – nieprawda jako „tylko”, inne karty tego regionu same podają zespolenia zaotrzewnowe.",
+   "ksiazka": "Ściany okrężnicy wstępującej i zstępującej też łączą się z dorzeczem ż. głównej dolnej; z odbytnicy uchodzą żż. środkowe i dolne.",
+   "strona": "V 543, 535"
+  },
+  {
+   "id": "p-jelito-slepe",
+   "waga": "podejrzane",
+   "co": "Opis pomija, że jelito ślepe (z wyrostkiem) przykrywa prawy moczowód (jest to w notatce Brzuszka).",
+   "ksiazka": "„Jelito ślepe, jak również wyrostek robaczkowy, często przykrywają prawy moczowód w miejscu, gdzie… krzyżuje się z naczyniami biodrowymi wspólnymi.”",
+   "strona": "III 272"
+  },
+  {
+   "id": "p-wyrostek-polozenia",
+   "waga": "podejrzane",
+   "co": "„pokazano naraz pięć opisanych położeń” – książka numeruje sześć.",
+   "ksiazka": "6) przy wysokim położeniu kątnicy długi wyrostek układa się wzdłuż nasady krezki jelita cienkiego i jest do niej przyrośnięty (notatka tego nie ma – zmienność; wtedy nie pisać „pięć opisanych”).",
+   "strona": "III 274"
+  },
+  {
+   "id": "p-odbytnica",
+   "waga": "podejrzane",
+   "co": "tt nie mówi, że t. odbytnicza górna zespala się z tt. esowatymi i że podwiązanie poniżej grozi martwicą (jest w notatce).",
+   "ksiazka": "„zespala się u góry z tt. esowatymi i podwiązanie jej poniżej tego zespolenia grozi martwicą”.",
+   "strona": "III 296"
+  },
+  {
+   "id": "p-odb-otoczenie",
+   "waga": "podejrzane",
+   "co": "Brak sąsiedztwa części kroczowej z przodu (opuszka cewki, u kobiety tłuszcz krocza) i z tyłu; z boków u góry także pętle jelita krętego/esica. W scenie brak nasieniowodów, m. guzicznego, pętli jelit.",
+   "ksiazka": "„U mężczyzn powierzchnia przednia części kroczowej przylega do opuszki cewki moczowej… u kobiet… tkanka tłuszczowa krocza”.",
+   "strona": "III 290–291"
+  },
+  {
+   "id": "p-jelito-grube",
+   "waga": "podejrzane",
+   "co": "Wymiary modelu (wg raportu regionu): całość ok. 86 cm, poprzeczna 24 cm, esica 23 cm, średnica 3,5–4,5 cm, a opisy podają liczby książkowe; karta nie mówi, że model jest skrócony.",
+   "ksiazka": "Długość 120–150 cm; poprzeczna 50–60 cm; esica ok. 40 cm; średnica 5–8 cm.",
+   "strona": "III 268, 282, 285"
+  },
+  {
+   "id": "p-zgiecie-kroczowe",
+   "waga": "podejrzane",
+   "co": "Załamanie między częścią miedniczną a kroczową na modelu ma ok. 35° (oś pok_gr_osie), a widać prawie prostą rurę.",
+   "ksiazka": "Części „załamane są w stosunku do siebie mniej więcej pod kątem 60°”.",
+   "strona": "III 287"
+  },
+  {
+   "id": "p-krezka-jelita-slepego",
+   "waga": "podejrzane",
+   "co": "Krezka to wąski prostokątny pasek odstający za kątnicą (od przodu i z boku wygląda jak patyk), nie sięga tylnej ściany brzucha.",
+   "ksiazka": "„zdwojenie otrzewnej łączy to jelito z tylną ścianą brzucha”.",
+   "strona": "III 273"
+  },
+  {
+   "id": "p-wyrostek-poloz-1",
+   "waga": "podejrzane",
+   "co": "Położenie „typowe” biegnie prawie poziomo ku środkowi i opada tylko ok. 2 cm – nie widać, że zwiesza się nad brzegiem miednicy i krzyżuje naczynia biodrowe (naczyń w scenie brak).",
+   "ksiazka": "„zwiesza się swobodnie nad brzegiem miednicy małej; krzyżuje się wtenczas z naczyniami biodrowymi wspólnymi”.",
+   "strona": "III 274"
+  },
+  {
+   "id": "p-wyrostek-tetnica",
+   "waga": "podejrzane",
+   "co": "Tętnica to krótkie rozgałęzienie przy urwanym końcu jelita krętego; nie biegnie wzdłuż końcowego odcinka wyrostka (koniec wyrostka bez gałązek), urywa się bez pnia w widoku „Narząd”.",
+   "ksiazka": "Wstępuje w krezeczkę i „w swym końcowym odcinku biegnie wzdłuż wyrostka”.",
+   "strona": "V 384"
+  },
+  {
+   "id": "p-faldy-poprzeczne-odbytnicy",
+   "waga": "podejrzane",
+   "co": "Fałdy to wąskie języczki (ok. 1/3 szerokości) z plamami migotania barw; strony dobre.",
+   "ksiazka": "„fałdy poprzeczne zajmują więcej niż połowę obwodu odbytnicy”.",
+   "strona": "III 293"
+  },
+  {
+   "id": "p-okreznica-wstepujaca",
+   "waga": "wyglad",
+   "co": "Opis bez sąsiedztwa przyśrodkowego, bocznego i przedniego.",
+   "ksiazka": "Przyśrodkowo m. lędźwiowo-udowy i pętle jelita cienkiego, bocznie ściana brzucha, z przodu pętle / przednia ściana brzucha.",
+   "strona": "III 281"
+  },
+  {
+   "id": "p-karb-odbytu",
+   "waga": "wyglad",
+   "co": "Karb odbytu to goła żółta linia od krocza ku tyłowi i w górę; w widoku sceny (od przodu) wygląda jak pręt przechodzący przez bańkę i kanał odbytu, pośladków ani szczeliny nie widać (także p-odbyt).",
+   "ksiazka": "Odbyt leży „głęboko między pośladkami w szczelinie strzałkowej, zwanej karbem odbytu”.",
+   "strona": "III 295–296"
+  },
+  {
+   "id": "p-zgiecie-okreznicy-lewe",
+   "waga": "wyglad",
+   "co": "Żółta łatka zgięcia poszarpana: dziury, kolce, czarna wyrwa.",
+   "ksiazka": "—",
+   "strona": "III 284"
+  },
+  {
+   "id": "p-zgiecie-okreznicy-prawe",
+   "waga": "wyglad",
+   "co": "Łatka zgięcia rozcięta ciemną szczeliną.",
+   "ksiazka": "—",
+   "strona": "III 282"
+  },
+  {
+   "id": "p-wypuklenia-okreznicy",
+   "waga": "wyglad",
+   "co": "Łatki to żółto-czarne paski jak drabinka (przerwy zieją czernią, okrężnica pod nimi znika); urywają się przed jelitem ślepym i esicą.",
+   "ksiazka": "„Wypuklenia ściany na zewnątrz… między nimi wcięcia”.",
+   "strona": "III 278"
+  },
+  {
+   "id": "p-wciecia-polksiezycowate",
+   "waga": "wyglad",
+   "co": "Wcięcia to odstające żółte druty-pętle na urwanym walcu; podpis „wypuklenia okrężnicy” wskazuje kręgosłup.",
+   "ksiazka": "Głębokie wcięcia w ścianie.",
+   "strona": "III 278"
+  },
+  {
+   "id": "p-faldy-polksiezycowate",
+   "waga": "wyglad",
+   "co": "Łatki fałdów postrzępione, nieregularne plamy na brzegach przekroju; jeden podpis w scenie.",
+   "ksiazka": "Poprzeczne półksiężycowate fałdy na 1/3 obwodu między taśmami.",
+   "strona": "III 278"
+  },
+  {
+   "id": "p-slepe-dno",
+   "waga": "wyglad",
+   "co": "Łatka dna ząbkowana, z odstającym płatem i ciemnymi trójkątami; podpis „wnętrze” na powierzchni zewnętrznej.",
+   "ksiazka": "—",
+   "strona": "III 270–271"
+  },
+  {
+   "id": "p-jelito-slepe",
+   "waga": "wyglad",
+   "co": "Po wybraniu kątnica nie jest niczym wyróżniona od okrężnicy wstępującej, kadr ucina ją od góry; jelito kręte to urwany kikut.",
+   "ksiazka": "Kątnica: 7–8 cm poniżej ujścia jelita krętego.",
+   "strona": "III 269"
+  },
+  {
+   "id": "p-zwieracz-odbytu-trzeci",
+   "waga": "wyglad",
+   "co": "Zwieracz trzeci i zgrubienia to trzy rurki/patyczki sterczące z przekroju mięśniówki.",
+   "ksiazka": "Nieco grubsza warstwa okrężna u podstaw fałdów.",
+   "strona": "III 293"
+  },
+  {
+   "id": "p-zwieracz-odbytu-zewnetrzny",
+   "waga": "wyglad",
+   "co": "Od zewnątrz trzy osobne, luźne pierścienie-opony z przerwami; część środkowa bez połówek i przyczepów do kości guzicznej i środka ścięgnistego; podskórna bez skrzyżowania włókien. Dźwigacz (p-dzwigacz-odbytu) to dwie rozsunięte płachty, nie lejek obejmujący odbytnicę.",
+   "ksiazka": "„jak pierścieniem wysokości 2–3 cm obejmuje on kanał”; część środkowa: połowa prawa i lewa, od kości guzicznej do środka ścięgnistego.",
+   "strona": "IV 401–403"
+  },
+  {
+   "id": "p-odb-sciana",
+   "waga": "wyglad",
+   "co": "(oraz warstwy: podłużna, okrężna, zwieracz wewnętrzny; warstwy ściany wyrostka; taśmy; zwieracz zastawki) Po wybraniu warstwy/taśmy nic nie zmienia barwy – zostaje sam podpis, warstw w przekroju nie da się odróżnić.",
+   "ksiazka": "—",
+   "strona": "III 277, 292–293"
+  },
+  {
+   "id": "p-odb-wnetrze",
+   "waga": "wyglad",
+   "co": "W scenie wnętrza tylko jeden podpis (także na telefonie) – brak nazw fałdów, słupów, zatok, pierścienia, zwieraczy; w p-slepe-wnetrze brak podpisu ujścia wyrostka i fałdów.",
+   "ksiazka": "Ryc. 191 i 179 są podpisane.",
+   "strona": "III 271, 295"
+  },
+  {
+   "id": "p-okr-podsluzowa",
+   "waga": "wyglad",
+   "co": "Wycinek ściany: kropki podpisów leżą na sąsiednich warstwach (np. „tkanka podśluzowa” na czerwonej płycie); nie widać zapowiedzianej w opisie taśmy, fałd to zygzak płaskich płyt.",
+   "ksiazka": "Ryc. 185; warstwa podłużna skupiona w taśmy.",
+   "strona": "III 279–280"
+  },
+  {
+   "id": "p-pierscien-odbytniczy",
+   "waga": "wyglad",
+   "co": "Pierścień to odstająca, łamana żółta rurka przed błoną; fałdziki i pas skórny poszarpane/z ciemnymi plamami; gruczoły kołoodbytowe jako żółte kostki.",
+   "ksiazka": "Gładkie wypuklenie pasa pośredniego.",
+   "strona": "III 294–295"
+  },
+  {
+   "id": "p-klebki-zylne",
+   "waga": "wyglad",
+   "co": "Kłębki to luźno wiszące niebieskie „kryształki”; sploty to druciany kosz z urwanymi końcami, bez przejścia w żż. odbytnicze.",
+   "ksiazka": "Bańkowate wypuklenia splotu wewnętrznego u podstaw słupów.",
+   "strona": "III 296"
+  },
+  {
+   "id": "p-wyrostek-robaczkowy",
+   "waga": "wyglad",
+   "co": "Telefon: długie podpisy po prawej („tętnica wyrostka robaczkowego”, „okrężnica esowata”) wchodzą pod okrągłe przyciski.",
+   "ksiazka": "—",
+   "strona": "III 274"
+  },
+  {
+   "id": "p-tasma-swobodna",
+   "waga": "wyglad",
+   "co": "Taśma ma przerwy (okrężnica zstępująca i przy zgięciu wątrobowym).",
+   "ksiazka": "Taśmy ciągną się nieprzerwanie od ujścia wyrostka do odbytnicy.",
+   "strona": "III 277"
+  },
+  {
+   "id": "p-klebki-zylne",
+   "waga": "wyglad",
+   "co": "Zakres (rozwój/wiek): „u noworodka nigdy”.",
+   "ksiazka": "Zakres z 13:05: bez rozwoju i zmienności.",
+   "strona": "III 296"
+  },
+  {
+   "id": "p-wyrostek-swiatlo",
+   "waga": "wyglad",
+   "co": "Zakres (zmienność/wiek): „czasem niedrożne…, w 2–3% nie ma go wcale. Z wiekiem zarasta częściej” (notatka ma tylko zarastanie z wiekiem).",
+   "ksiazka": "Zakres z 13:05.",
+   "strona": "III 274"
+  },
+  {
+   "id": "p-banka-odbytnicy",
+   "waga": "wyglad",
+   "co": "Zdanie urwane z embriologii: „Główną przyczyną jej powstania nie jest gromadzenie się kału” – bez wyjaśnienia nic nie mówi (rozwój).",
+   "ksiazka": "Bańka zaznacza się już u 6-tygodniowego zarodka.",
+   "strona": "III 287–288"
+  }
+ ],
+ "braki": [
+  {
+   "n": "mięsień marszczący skórę odbytu (m. corrugator cutis ani)",
+   "strona": "IV 404",
+   "opis": "nazwany w książce („według niektórych autorów”), brak węzła i wzmianki"
+  },
+  {
+   "n": "mięsień odbytniczo-maciczny (m. rectouterinus)",
+   "strona": "IV 403",
+   "opis": "jest w Łacinie (narządy żeńskie); tu tylko zdanie w opisie m. odbytniczo-pęcherzowego, brak węzła i geometrii w scenie żeńskiej"
+  },
+  {
+   "n": "mięsień odbytniczo-pochwowy (m. rectovaginalis)",
+   "strona": "IV 403",
+   "opis": "tylko zdanie w opisie m. odbytniczo-cewkowego"
+  },
+  {
+   "n": "błona śluzowa i tkanka podśluzowa odbytnicy",
+   "strona": "III 291, 294–295",
+   "opis": "brak węzłów (okrężnica je ma)"
+  },
+  {
+   "n": "błona zewnętrzna odbytnicy (otrzewna + tkanka łączna z naczyniami)",
+   "strona": "III 291",
+   "opis": "tylko zdanie w p-odb-sciana"
+  },
+  {
+   "n": "błona śluzowa wyrostka robaczkowego",
+   "strona": "III 275",
+   "opis": "w przekroju narysowana, ale bez węzła i podpisu (są surowicza, dwie mięśniowe, podśluzowa)"
+  },
+  {
+   "n": "więzadło odbytowo-guziczne i środek ścięgnisty krocza (przyczepy zwieracza zewnętrznego)",
+   "strona": "IV 403",
+   "opis": "nazwane w opisie części środkowej, nie ma ich na modelu w scenie"
+  },
+  {
+   "n": "więzadło krzyżowo-guziczne przednie (początek m. odbytniczo-guzicznego)",
+   "strona": "III 292",
+   "opis": "nie widać go w scenie mięśnia"
+  },
+  {
+   "n": "cewka moczowa (opuszka) jako sąsiad części kroczowej i cel m. odbytniczo-cewkowego",
+   "strona": "III 291; IV 403",
+   "opis": "brak w scenach"
+  }
+ ],
+ "uwagi": "Kontrola bez poprawek; zrzuty w podglad/grkontr i podglad/grkontrp. Pól bo/boi/lt/nt i porównań z atlasami nie znaleziono. 5 pozycji Łaciny otrzewnowych jest w pok/otrzewna.json."
+}

@@ -71,13 +71,14 @@ def plansze(rap, U3):
         for u in ['t']+[x for x in 'zo' if x in U3]:
             r = subprocess.run(['node', bud]+(['--uklad', u] if u != 't' else []), capture_output=True, text=True); t = [l for l in r.stdout.splitlines() if l.strip()]; bp = next((l for l in t if l.startswith('BEZ PODPISU')), t[-1] if t else ''); rap.append('plansze %s: %s' % ({'t': 'tętnic', 'z': 'żył', 'o': 'układu oddechowego'}[u], bp[:300]) if not r.returncode else 'UWAGA – błąd buduj_plansze.js (%s): ' % u+r.stderr[-400:])
     if not os.path.exists(js) or not ob or '--bez-plansz' in sys.argv: rap.append('plansze: nie ma jeszcze plansze3d.js albo obrazów – przycisk ukryty'); return None
-    zapisz(D3+'/plansze3d.js', mniej(czyt(js), 'js')); zapisz(D3+'/plansze3d.css', mniej(czyt(TU+'/plansze3d.css'), 'css')); shutil.copytree(ob, D3+'/plansze'); L = ['t']+[x for x in 'zo' if x in U3 and os.path.exists(ob+'/'+x+'/plansze.json')]; rap.append('plansze: %d plików, %.1f MB' % (sum(len(X) for _, _, X in os.walk(D3+'/plansze')), sum(os.path.getsize(os.path.join(a, x)) for a, _, X in os.walk(D3+'/plansze') for x in X)/1048576))
+    zapisz(D3+'/plansze3d.js', mniej(czyt(js), 'js')); zapisz(D3+'/plansze3d.css', mniej(czyt(TU+'/plansze3d.css'), 'css')); shutil.copytree(ob, D3+'/plansze', ignore=lambda k, L: ['p'] if os.path.samefile(k, ob) else [])       # plansze układu pokarmowego (p) idą do Brzuszka: zloz_pok.py
+    L = ['t']+[x for x in 'zo' if x in U3 and os.path.exists(ob+'/'+x+'/plansze.json')]; rap.append('plansze: %d plików, %.1f MB' % (sum(len(X) for _, _, X in os.walk(D3+'/plansze')), sum(os.path.getsize(os.path.join(a, x)) for a, _, X in os.walk(D3+'/plansze') for x in X)/1048576))
     for x in 'zo':
         if x not in L: shutil.rmtree(D3+'/plansze/'+x, ignore_errors=True)
     if '--bez-paczek' not in sys.argv: pakuj_plansze(D3+'/plansze', rap)
     return json.dumps(L)
 ZWIASTUNY = {'mini-3-dzien.webp', 'mini-8-dzien.webp', 'z/mini-7-dzien.webp', 'o/mini-2-dzien.webp'}      # miniatury na karcie w notatkach (osadzenie3d.js: teaser)
-def pakuj_plansze(kat, rap):
+def pakuj_plansze(kat, rap, zostaw=ZWIASTUNY):
     """limit hostingu 512 plików: obrazy planszy w jednym motywie w jednym pliku p<nr>-<motyw>.json (obraz główny pierwszy – pokazuje się, zanim dojdzie reszta), miniatury w mini-<motyw>.json; plansze.json dostaje pak:1"""
     import base64; ile = [0, 0]
     for pod in [''] + [x+'/' for x in 'zo' if os.path.isdir(kat+'/'+x)]:
@@ -88,7 +89,7 @@ def pakuj_plansze(kat, rap):
                 if O: zapisz(f"{K}p{p['nr']}-{m}.json", json.dumps(O, separators=(',', ':')))
             M = {str(p['nr']): b(f"mini-{p['nr']}-{m}.webp") for p in d['pl'] if os.path.exists(f"{K}mini-{p['nr']}-{m}.webp")}; zapisz(f'{K}mini-{m}.json', json.dumps(M, separators=(',', ':')))
         for f in os.listdir(K):
-            if f.endswith('.webp'): ile[0] += 1; (os.remove(K+f) if pod+f not in ZWIASTUNY else None)
+            if f.endswith('.webp'): ile[0] += 1; (os.remove(K+f) if pod+f not in zostaw else None)
         d['pak'] = 1; zapisz(K+'plansze.json', json.dumps(d, ensure_ascii=False, separators=(',', ':')))
     n = sum(len(X) for _, _, X in os.walk(kat)); rap.append('plansze w paczkach: %d obrazów → %d plików, %.1f MB' % (ile[0], n, sum(os.path.getsize(os.path.join(a, x)) for a, _, X in os.walk(kat) for x in X)/1048576))
 def mniej(t, jak):      # bez spacji i komentarzy (esbuild z T3/node_modules); gdy go nie ma – plik zostaje czytelny

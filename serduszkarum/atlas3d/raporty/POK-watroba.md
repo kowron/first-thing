@@ -1,4 +1,5 @@
 # POK-watroba – wątroba, drogi żółciowe, trzustka, śledziona
+> Uwaga (POPRAWKI-watroba): rozdział „Śledziona” JEST w t. V s. 89–106; dział zrobiono od nowa, lista zmian w USTALENIA.md.
 
 ## Co jest
 - `pok_dane/watroba.json`: 152 pozycji z opisami, odsyłaczami i stronami; unaczynienie przy 17 pozycjach (przy każdym narządzie). Skrypty: `pok_src/watroba_drzewo.py` + `pok_src/watroba_bo.py`.

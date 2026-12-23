@@ -33,25 +33,28 @@ def przelyk(krok=2.5, m=24):
     c, s = np.cos(kat), np.sin(kat); R = 1/((np.abs(c)[None]/b[:, None])**2.4+(np.abs(s)[None]/a[:, None])**2.4)**(1/2.4); return _cewa(P, A, B, R, kat)
 # ——— dwunastnica
 # dwunastnica bazy ma w osi 19 cm (Bochenek 25–30), odległości z książki pomniejszone w tej samej proporcji (ok. 0,7)
-DW = dict(opuszka=(0, 24), gorna=(0, 44), zg_gorne=(32, 54), zstep=(46, 94), zg_dolne=(88, 116), pozioma=(110, 151), wstep=(151, 192), brodawka=84., mniejsza=59.)
+DW = dict(opuszka=(0, 24), gorna=(0, 44), zg_gorne=(32, 54), zstep=(46, 94), zg_dolne=(88, 116), pozioma=(110, 151), wstep=(151, 999), brodawka=84., mniejsza=59.)
 def dwunastnica(krok=2., m=28):
     f = T3+'/cache/pok_zol_dwun.npz'
     if os.path.exists(f): P = np.load(f)['P']
     else:
         from skimage.graph import route_through_array as rta; from scipy.ndimage import distance_transform_edt as edt
         v, t = wczytaj('Duodenum'); S = Siatka3(v.min(0)-6, v.max(0)+6, 1.); D = edt(S.bryla(v, t)); K = np.where(D > 0, 1/(D+.3)**2.2, 60.); k = lambda p: tuple(np.round((np.array(p)-S.x0)/S.h).astype(int)); p, _ = rta(K, k(PYL+[-3, 0, .5]), k([20, -139, 1021.]), fully_connected=True, geometric=True); P = np.array(p)*S.h+S.x0; P = g1(rowno(P, 1.), 5, axis=0, mode='nearest'); np.savez(f, P=P)
-    P = np.vstack([PYL+[.6, 0, -.2], P[5:]]); P = rowno(krzywa(P[::6].tolist()+[P[-1]], 1.), krok); L = dl(P); r = np.interp(L, [0, 4, 10, 17, 26, 36, 46, 80, 110, 130, 150, 175, L[-1]], [8.6, 11.2, 14.8, 15.2, 13.6, 12.6, 12.6, 13.2, 13.2, 12.8, 12.2, 11.9, 11.8]); T, A, B = ramki(P, [0, -1., .3]); return P, r, T, A, B, KAT(m)
+    P = np.vstack([PYL+[.6, 0, -.2], P[5:]]); L = dl(P); P = rowno(krzywa(P[L < L[-1]-24][::6].tolist()+ZGD[:4], 1.), krok); L = dl(P); r = np.interp(L, [0, 4, 10, 17, 26, 36, 46, 80, 110, 130, 150, 175, L[-1]], [8.6, 11.2, 14.8, 15.2, 13.6, 12.6, 12.6, 13.2, 13.2, 12.8, 12.2, 11.6, 11.2]); T, A, B = ramki(P, [0, -1., .3]); return P, r, T, A, B, KAT(m)
+ZGD = [(9.5, -139.6, 1024.5), (15., -139.6, 1029.5), (22.5, -139.3, 1030.), (28.2, -139., 1024.5), (29.2, -138.4, 1015.5)]      # zgięcie dwunastniczo-jelitowe: łuk o promieniu większym niż cewa
 def dwun(krok=2., m=28): P, r, T, A, B, kat = dwunastnica(krok, m); w = 1+.025*np.sin(dl(P)/5.2)*np.clip((dl(P)-26)/20, 0, 1); return _cewa(P, A, B, np.repeat((r*w)[:, None], m, 1), kat)
 # ——— jelito krezkowe
 def nasada():
     """nasada krezki: od lewego obwodu L2 (zgięcie dwunastniczo-jelitowe) do prawego dołu biodrowego; tuż przed aortą, żyłą główną i m. lędźwiowym"""
     return rowno(krzywa([(21, -134, 1024), (12, -137, 1004), (2, -137, 986), (-14, -133, 966), (-32, -126, 947), (-52, -117, 932), (-70, -112, 921)], 1.), 2.)
 def jelito(krok=2., m=14):
-    P = rowno(np.load(T3+'/cache/pok_zol_petle.npz')['P'], krok); L = dl(P); u = L/L[-1]; N = nasada(); T = norma(np.gradient(P, axis=0)); K = np.stack([np.interp(np.clip(u*1.02-.01, 0, 1), np.linspace(0, 1, len(N)), N[:, k]) for k in range(3)], 1)-P
-    A, B = ku(P, T, K, 9); r = np.interp(u, [0, .1, .4, .6, 1], [12.0, 12.0, 11.5, 10.9, 10.0]); r = r*(1+.030*np.sin(L/6.1+1.7*np.sin(L/47.))+.02*np.sin(L/17.)); return _cewa(P, A, B, np.repeat(r[:, None], m, 1), KAT(m)), .4*L[-1]      # A = kierunek ku krezce (brzeg krezkowy = kąt 0, wolny = π)
-def krezka(C, od=0., do=None, ile=9, gr=.0):
-    """płat krezki: od nasady do brzegu krezkowego; fałduje się, bo przyczep jelitowy jest wielokrotnie dłuższy (s. 256)"""
-    i = np.arange(0, len(C['P']), 4); N = nasada(); u = C['s'][i]/C['s'][-1]; R0 = np.stack([np.interp(u, np.linspace(0, 1, len(N)), N[:, k]) for k in range(3)], 1); M = C['P'][i]+C['A'][i]*(C['R'][i, 0][:, None]-.6); w = np.linspace(0, 1, ile); d = M-R0; l = np.linalg.norm(d, axis=1)[:, None]
-    g = C['A'][i]; h = norma(d)*.55-g*.45; W = []
-    for q in w: c = (q**2*(1-q)*1.4)*l*.35; W.append(R0+d*q-(C['A'][i]*-1)*c)      # dochodzi do jelita od strony brzegu krezkowego
-    G = np.stack(W, 1); return G
+    P = np.load(T3+'/cache/pok_zol_petle.npz')['P']; P = rowno(np.vstack([krzywa([(25.8, -139.2, 1027.4)]+ZGD[3:]+P[dl(P) > 24][:3].tolist(), 1.), P[dl(P) > 24][3:]]), krok); L = dl(P); u = L/L[-1]; N = nasada(); T = norma(np.gradient(P, axis=0)); K = np.stack([np.interp(np.clip(u*1.02-.01, 0, 1), np.linspace(0, 1, len(N)), N[:, k]) for k in range(3)], 1)-P
+    A, B = ku(P, T, K, 9); r = np.interp(u, [0, .003, .012, .1, .4, .6, 1], [10.6, 10.8, 12.0, 12.0, 11.5, 10.9, 10.0]); r = r*(1+.030*np.sin(L/6.1+1.7*np.sin(L/47.))+.02*np.sin(L/17.)); return _cewa(P, A, B, np.repeat(r[:, None], m, 1), KAT(m)), .4*L[-1]      # A = kierunek ku krezce (brzeg krezkowy = kąt 0, wolny = π)
+def krezka(C, ile=16, co=2, sig=40.):
+    """płat krezki od nasady do brzegu krezkowego: przy nasadzie gładki, ku jelitu coraz mocniej pofałdowany, bo przyczep jelitowy jest wielokrotnie dłuższy (s. 256)"""
+    i = np.arange(0, len(C['P']), co); ds = C['s'][i[1]]-C['s'][0]; N = nasada(); u = C['s'][i]/C['s'][-1]; R0 = np.stack([np.interp(u, np.linspace(0, 1, len(N)), N[:, k]) for k in range(3)], 1); M = C['P'][i]+C['A'][i]*(C['R'][i, 0][:, None]-.6); W = []
+    for w in np.linspace(0, 1, ile): s = sig*(1-w)/ds; W.append(R0*(1-w)+(g1(M, s, axis=0, mode='nearest') if s > .3 else M)*w)
+    return np.stack(W, 1)
+def kat_ku(C, s, d):
+    """kąt na obwodzie cewy zwrócony w kierunku d"""
+    j = int(np.argmin(np.abs(C['s']-s))); d = np.asarray(d, float); return float(np.arctan2(C['B'][j]@d, C['A'][j]@d))

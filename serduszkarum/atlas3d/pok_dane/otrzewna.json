@@ -60,7 +60,7 @@
        "typ": "blona",
        "r": "otrzewna",
        "s": "168, 218–219",
-       "i": "Wyściela od wewnątrz ściany jamy brzusznej i miednicy, grubości 100–130 µm. Z powięzią poprzeczną łączy się luźno (poza okolicą pępka), z powięzią dolnej powierzchni przepony ściśle. Jest wrażliwa na ból przy dotyku i przecinaniu.",
+       "i": "Wyściela od wewnątrz ściany jamy brzusznej i miednicy, grubości 100–130 µm. Z powięzią poprzeczną łączy się luźno (poza okolicą pępka), z powięzią dolnej powierzchni przepony ściśle.",
        "gdzie": "płachta 1–2 mm po wewnętrznej stronie przedniej, bocznej i tylnej ściany brzucha i po spodzie przepony; widok z przodu z oknem i na przekroju poprzecznym",
        "alias": [
         "otrzewna ścienna",
@@ -82,7 +82,8 @@
         "tt": "Gałęzie tętnic zaopatrujących ściany brzucha i miednicy.",
         "zt": "Drobne żyły tkanki podsurowiczej uchodzą do żył ścian brzucha i miednicy.",
         "s": "III 218–219"
-       }
+       },
+       "pow": "grubość powiększona, z przodu okno"
       },
       {
        "id": "p-blaszka-trzewna",
@@ -92,7 +93,7 @@
        "typ": "blona",
        "r": "otrzewna",
        "s": "168–169, 218–219",
-       "i": "Pokrywa narządy i tworzy ich błonę surowiczą; zalicza się do niej także powłokę krezek. Jest o połowę cieńsza od ściennej, a z torebką wątroby i śledziony mocno zrośnięta. Na dotyk i przecięcie nie jest wrażliwa, boli dopiero rozciąganie.",
+       "i": "Pokrywa narządy i tworzy ich błonę surowiczą; zalicza się do niej także powłokę krezek. Jest o połowę cieńsza od ściennej, a z torebką wątroby i śledziony mocno zrośnięta.",
        "gdzie": "płaszcz na żołądku, jelicie czczym i krętym, wątrobie i śledzionie; pokazać jako barwioną otoczkę narządu w przekroju obok blaszki ściennej",
        "alias": [
         "otrzewna trzewna",
@@ -113,7 +114,8 @@
         "tt": "Gałęzie oplatające narząd, który blaszka pokrywa; w tkance podsurowiczej tworzą sieć widoczną gołym okiem.",
         "zt": "Żyły zbierają się w tkance podsurowiczej do większych pni narządu.",
         "s": "III 218–219"
-       }
+       },
+       "pow": "grubość powiększona"
       },
       {
        "id": "p-jama-otrzewnej",
@@ -124,7 +126,8 @@
        "r": "otrzewna",
        "s": "168–169",
        "i": "Szczelina między blaszką ścienną a trzewną; w zdrowiu tylko potencjalna, bo trzewa przylegają do siebie i do ścian. Zawiera trochę jasnego płynu surowiczego. U mężczyzny jest zamknięta całkowicie, u kobiety łączy się ze światem przez ujścia brzuszne jajowodów i drogi płciowe.",
-       "gdzie": "bryła „jama” między otrzewną ścienną a narządami; na przekroju poprzecznym celowo poszerzona do widocznej szczeliny (ok. 3 mm), pow:\"schemat\""
+       "gdzie": "bryła „jama” między otrzewną ścienną a narządami; na przekroju poprzecznym celowo poszerzona do widocznej szczeliny (ok. 3 mm), pow:\"schemat\"",
+       "pow": "szczelina poszerzona, żeby było ją widać"
       },
       {
        "id": "p-tkanka-podsurowicza",
@@ -135,7 +138,8 @@
        "r": "otrzewna",
        "s": "170, 218",
        "i": "Warstwa tkanki łącznej pod otrzewną, łącząca ją ze ścianą jamy albo z narządem, miejscami bogata w tłuszcz. Biegną w niej sieci tętnicze i większe żyły otrzewnej.",
-       "gdzie": "na powiększonym wycinku ściany brzucha w przekroju: otrzewna, pod nią ta warstwa (z grudkami tłuszczu), powięź, mięśnie; pow:\"schemat\""
+       "gdzie": "na powiększonym wycinku ściany brzucha w przekroju: otrzewna, pod nią ta warstwa (z grudkami tłuszczu), powięź, mięśnie; pow:\"schemat\"",
+       "pow": "wycinek ściany brzucha, schemat w powiększeniu"
       }
      ]
     },
@@ -147,7 +151,7 @@
      "typ": "grupa",
      "r": "otrzewna",
      "s": "170–172, 212, 222",
-     "i": "Narząd można sobie wyobrazić jako wpuklony mniej lub bardziej w zamknięty worek otrzewnej. Od tego, ile go ona obejmuje i czy ma krezkę, zależy jego ruchomość. Część narządów ruchomych w życiu płodowym przyrasta potem do tylnej ściany brzucha.",
+     "i": "Narząd można sobie wyobrazić jako wpuklony mniej lub bardziej w zamknięty worek otrzewnej. Od tego, ile go ona obejmuje i czy ma krezkę, zależy jego ruchomość. Część narządów, pierwotnie ruchomych, przyrosła do tylnej ściany brzucha. Oprócz więzadeł i krezek narządy utrzymują w miejscu przyleganie do siebie i do ścian oraz ssanie podprzeponowe.",
      "gdzie": "trzy przekroje poprzeczne obok siebie (schemat), oraz mapa narządów od przodu w trzech barwach na całym brzuchu",
      "c": [
       {
@@ -170,7 +174,8 @@
         "p-watroba",
         "p-sledziona",
         "p-jelito-slepe"
-       ]
+       ],
+       "pow": "pod narządami schemat przekroju: narząd na krezce"
       },
       {
        "id": "p-polozenie-zewnatrzotrzewnowe",
@@ -184,7 +189,8 @@
        "gdzie": "podświetlić nerki, nadnercza, moczowody (z bazy) drugą barwą; mały przekrój: narząd za linią otrzewnej",
        "alias": [
         "położenie zaotrzewnowe"
-       ]
+       ],
+       "pow": "pod narządami schemat przekroju: narząd za otrzewną"
       },
       {
        "id": "p-polozenie-wtornie-zewnatrzotrzewnowe",
@@ -193,16 +199,18 @@
        "en": "~Secondarily retroperitoneal position",
        "typ": "obszar",
        "r": "otrzewna",
-       "s": "171, 212",
+       "s": "171, 192, 212",
        "i": "Narząd miał krezkę, ale przylgnął z nią do tylnej ściany brzucha i zlepił się z otrzewną ścienną; surowicówka zostaje tylko z przodu (w okrężnicy także z boków). Dotyczy to dwunastnicy poza częścią górną, okrężnicy wstępującej i zstępującej oraz trzustki. Przy ostrożnym preparowaniu zlepione części dają się znów rozdzielić.",
        "gdzie": "podświetlić dwunastnicę (bez części górnej), okrężnicę wstępującą i zstępującą, trzustkę trzecią barwą; dwa przekroje „przed zlepieniem / po zlepieniu” jak ryc. 136",
        "x": [
         "p-dwunastnica",
         "p-okreznica",
         "p-trzustka"
-       ]
+       ],
+       "pow": "pod narządami schemat przekroju: narząd przyrośnięty do tylnej ściany"
       }
-     ]
+     ],
+     "pow": "pod narządami trzy schematy przekroju poprzecznego, bez skali"
     },
     {
      "id": "p-krezki-ogolnie",
@@ -250,7 +258,8 @@
         "mesooesophageum dorsale",
         "mesogastrium dorsale",
         "mesoduodenum dorsale"
-       ]
+       ],
+       "pow": "schemat przekroju poprzecznego, bez skali"
       },
       {
        "id": "p-krezka-brzuszna",
@@ -265,7 +274,8 @@
        "x": [
         "p-w-wiezadlo-sierpowate",
         "p-siec-mniejsza"
-       ]
+       ],
+       "pow": "schemat przekroju poprzecznego, bez skali"
       },
       {
        "id": "p-wtorna-otrzewna-scienna",
@@ -286,7 +296,7 @@
        "typ": "obszar",
        "r": "otrzewna",
        "s": "181, 198–199",
-       "i": "Trójkątne pole na tylnej ścianie brzucha, na prawo od tętnicy krezkowej górnej, gdzie krezka okrężnicy wstępującej zlepiła się z otrzewną ścienną. Podstawę tworzy okrężnica wstępująca, brzeg dolny biegnie wzdłuż naczyń krętniczo-okrężniczych, górny od zgięcia dwunastniczo-jelitowego do zgięcia prawego okrężnicy. Krezka bywa zachowana (mniej więcej w 1/3 przypadków).",
+       "i": "Trójkątne pole na tylnej ścianie brzucha, na prawo od tętnicy krezkowej górnej, gdzie krezka okrężnicy wstępującej zlepiła się z otrzewną ścienną. Podstawę tworzy okrężnica wstępująca, brzeg dolny biegnie wzdłuż naczyń krętniczo-okrężniczych, górny od zgięcia dwunastniczo-jelitowego do zgięcia prawego okrężnicy.",
        "gdzie": "łatka trójkątna: wierzchołki zgięcie dwunastniczo-czcze (ok. 21,−134,1024), zgięcie wątrobowe okrężnicy, ujście krętnicy (−70,−112,921); widok z przodu",
        "x": [
         "p-nasada-krezki"
@@ -303,7 +313,7 @@
        "typ": "obszar",
        "r": "otrzewna",
        "s": "181, 199",
-       "i": "Pole na lewo od kręgosłupa, gdzie krezka okrężnicy zstępującej zlepiła się z otrzewną ścienną; po jego dolnej granicy biegnie częściowo nasada krezki esicy. W części przypadków (około 1/4) krezka zostaje.",
+       "i": "Pole na lewo od kręgosłupa, gdzie krezka okrężnicy zstępującej zlepiła się z otrzewną ścienną; po jego dolnej granicy biegnie częściowo nasada krezki esicy.",
        "gdzie": "łatka między aortą a okrężnicą zstępującą od zgięcia śledzionowego (74,−104,1062) do początku esicy (96,−91,922)",
        "alias": [
         "mesocolon descendens"
@@ -415,7 +425,8 @@
         "tt": "Prowadzi tętnicę wątrobową właściwą do wnęki wątroby.",
         "zt": "Prowadzi żyłę wrotną do wnęki wątroby.",
         "s": "III 209"
-       }
+       },
+       "pow": "przednia blaszka częściowo zdjęta"
       },
       {
        "id": "p-wiezadlo-watrobno-okreznicze",
@@ -464,7 +475,7 @@
      "typ": "blona",
      "r": "otrzewna",
      "s": "174, 201–203, 210–211, 219–220",
-     "i": "Fartuch otrzewnej zwisający z krzywizny większej żołądka przed okrężnicą poprzeczną i pętlami jelita cienkiego; dobrze rozwinięta sięga spojenia łonowego i więzadeł pachwinowych. Ma małe oczka, a między blaszkami naczynia i tłuszcz, którego u otyłych bywa bardzo dużo. Otacza ogniska zapalne, przytrzymuje jelita i nie jest wrażliwa na ból.",
+     "i": "Fartuch otrzewnej zwisający z krzywizny większej żołądka przed okrężnicą poprzeczną i pętlami jelita cienkiego; dobrze rozwinięta sięga spojenia łonowego i więzadeł pachwinowych. Ma małe oczka, a między blaszkami naczynia i tłuszcz, którego u otyłych bywa bardzo dużo. Otacza ogniska zapalne i przytrzymuje jelita we właściwym położeniu.",
      "gdzie": "płaszcz o nieregularnym dolnym brzegu od krzywizny większej ((27,−109,1128)→(102,−126,1123)→(58,−185,1055)→(−25,−153,1068)) w dół przed poprzecznicą i jelitem cienkim do z ok. 830–870, przed pętlami (y ok. −175…−195) za mięśniami brzucha; grubość 3–6 mm, delikatne płaty tłuszczu wzdłuż naczyń; widok z przodu i z boku; p:2",
      "x": [
       "p-zachylek-sieciowy-dolny"
@@ -492,7 +503,8 @@
        "r": "otrzewna",
        "s": "201–203, 211",
        "i": "Dwie przednie blaszki, które wzdłuż krzywizny większej przechodzą w surowicówkę przedniej i tylnej ściany żołądka. U dorosłego zrastają się ze ścianą tylną w jedną płytę.",
-       "gdzie": "przednia warstwa na przekroju strzałkowym (x = 0), osobna od tylnej o 3 mm; pow:\"schemat\" w przekroju"
+       "gdzie": "przednia warstwa na przekroju strzałkowym (x = 0), osobna od tylnej o 3 mm; pow:\"schemat\" w przekroju",
+       "pow": "blaszki sieci rozsunięte"
       },
       {
        "id": "p-siec-sciana-tylna",
@@ -506,7 +518,8 @@
        "gdzie": "tylna warstwa na przekroju strzałkowym od dolnego brzegu do poprzecznicy i dalej do trzustki (p-nasada-krezki-okr-poprzecznej)",
        "x": [
         "p-tasma-sieciowa"
-       ]
+       ],
+       "pow": "blaszki sieci rozsunięte"
       },
       {
        "id": "p-siec-brzeg-wolny",
@@ -562,9 +575,9 @@
     },
     {
      "id": "p-wiezadla-zoladka-sledziony",
-     "n": "więzadła śledziony i okrężnicy",
+     "n": "więzadła żołądka, śledziony i okrężnicy",
      "la": null,
-     "en": "~Ligaments of spleen and colon",
+     "en": "~Ligaments of stomach, spleen and colon",
      "typ": "grupa",
      "r": "otrzewna",
      "s": "176–177, 201, 210",
@@ -611,16 +624,14 @@
        ],
        "nacz": {
         "t": [
-         "t-zoladkowo-sieciowa-lewa",
-         "tt-zoladkowe-krotkie"
+         "t-zoladkowo-sieciowa-lewa"
         ],
         "z": [
-         "z-zoladkowo-sieciowa-lewa",
-         "z-zoladkowe-krotkie"
+         "z-zoladkowo-sieciowa-lewa"
         ],
-        "tt": "Naczynia żołądkowo-sieciowe lewe (gałąź t. śledzionowej) dochodzą w nim do krzywizny.",
-        "zt": "Krew wraca do żyły śledzionowej.",
-        "s": "III 210, 231"
+        "tt": "Tętnica żołądkowo-sieciowa lewa (gałąź t. śledzionowej) dochodzi w nim do krzywizny większej.",
+        "zt": "Żyła żołądkowo-sieciowa lewa uchodzi do żyły śledzionowej.",
+        "s": "III 210, 242"
        }
       },
       {
@@ -825,9 +836,11 @@
        "gdzie": "szczelina w sieci większej poniżej krzywizny większej do poprzecznicy; na przekroju strzałkowym dalsza część (zarośnięta) jako przerywana, ryc. 137–138",
        "x": [
         "p-siec-wieksza"
-       ]
+       ],
+       "pow": "blaszki sieci rozsunięte"
       }
-     ]
+     ],
+     "pow": "szczelina lekko rozdęta, żołądek i sieć mniejsza zdjęte"
     },
     {
      "id": "p-podzial-jamy-otrzewnej",
@@ -884,7 +897,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "213",
-       "i": "Lewa część piętra górnego, na lewo od więzadła sierpowatego, przed żołądkiem i siecią mniejszą, wokół lewego płata wątroby i śledziony.",
+       "i": "Lewa część piętra górnego, na lewo od więzadła sierpowatego, przed żołądkiem.",
        "gdzie": "przestrzeń przed żołądkiem i nad lewym płatem (x > 0, y < −150)"
       },
       {
@@ -965,7 +978,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "182, 213–214",
-       "i": "Po lewej od górnej części wstępującej dwunastnicy, otwór zwrócony w dół, głębokość około 2 cm. Występuje mniej więcej w połowie przypadków, praktycznie najważniejszy: tu powstaje przepuklina Treitza.",
+       "i": "Po lewej od górnej części wstępującej dwunastnicy, otwór zwrócony w dół, głębokość około 2 cm. Praktycznie najważniejszy: tu powstaje przepuklina Treitza.",
        "gdzie": "lejek 20 mm otwarty ku dołowi, po lewej od zgięcia dwunastniczo-czczego (ok. 28,−134,1022); widok od przodu po uniesieniu poprzecznicy i odsunięciu jelita w prawo (ryc. 144); model powiększony zgięcia",
        "c": [
         {
@@ -998,7 +1011,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "182–183, 214",
-       "i": "Nieco niżej, na wysokości L3, po lewej od dolnego odcinka części wstępującej; otwór zwrócony w górę, głębokość około 3 cm (mieści jeden–dwa palce). Występuje w 3/4 przypadków, zwykle razem z górnym i z jednym owalnym otworem.",
+       "i": "Nieco niżej, na wysokości L3, po lewej od dolnego odcinka części wstępującej; otwór zwrócony w górę, głębokość około 3 cm (mieści koniec jednego lub dwóch palców). Zwykle ma z zachyłkiem górnym jeden wspólny, owalny otwór.",
        "gdzie": "lejek 30 mm otwarty ku górze, ok. (24,−134,995)",
        "c": [
         {
@@ -1022,7 +1035,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "214",
-       "i": "Niewielka, rzadka kieszonka w lewo od części wstępującej, między zachyłkami górnym i dolnym, za żyłą krezkową dolną. Częstsza u noworodków; z oboma zachyłkami dwunastniczo-jelitowymi tworzy czasem jeden duży.",
+       "i": "Niewielka kieszonka w lewo od części wstępującej, między zachyłkami górnym i dolnym, za żyłą krezkową dolną. Otwór ogranicza fałd przydwunastniczy; z oboma zachyłkami dwunastniczo-jelitowymi tworzy czasem jeden duży.",
        "gdzie": "płytka kieszeń w lewo od części wstępującej (x ≈ 35, z ≈ 1008), otwarta w prawo",
        "c": [
         {
@@ -1057,7 +1070,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "214",
-       "i": "Między górnym obwodem zgięcia dwunastniczo-jelitowego a nasadą krezki okrężnicy poprzecznej (co piąty przypadek). Sięga około 3 cm ku górze, otwór patrzy w dół i w lewo.",
+       "i": "Między górnym obwodem zgięcia dwunastniczo-jelitowego a nasadą krezki okrężnicy poprzecznej. Sięga około 3 cm ku górze, otwór patrzy w dół i w lewo.",
        "gdzie": "lejek nad zgięciem dwunastniczo-czczym (21,−134,1030→1055)"
       },
       {
@@ -1068,7 +1081,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "214",
-       "i": "Największy, ale rzadki: za częścią wstępującą (i poziomą) dwunastnicy, przed aortą, gdy te części nie przykleiły się do tylnej ściany. Otwór zwrócony w dół i w lewo, głębokość około 8–10 cm.",
+       "i": "Największy zachyłek tej okolicy: za częścią wstępującą (i poziomą) dwunastnicy, przed aortą, gdy te części nie przykleiły się do tylnej ściany. Otwór zwrócony w dół i w lewo, głębokość około 8–10 cm.",
        "gdzie": "długa kieszeń za częścią wstępującą dwunastnicy przed aortą (x ≈ 10, z 960–1030); przekrój strzałkowy x = 12"
       },
       {
@@ -1079,7 +1092,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "214–215",
-       "i": "Mały i niestały, powyżej ujścia jelita krętego do grubego, częściej wyraźny u dzieci; otwiera się w lewo.",
+       "i": "Niewielka kieszonka powyżej połączenia jelita krętego z grubym, przykryta od góry i od przodu fałdem krętniczo-kątniczym górnym; otwiera się w lewo.",
        "gdzie": "mała kieszonka nad końcem jelita krętego (−66,−115,932), otwór w lewo; widok od przodu–lewej kątnicy (ryc. 145)",
        "c": [
         {
@@ -1090,7 +1103,7 @@
          "typ": "fald",
          "r": "otrzewna",
          "s": "215",
-         "i": "Biegnie od krezki jelita cienkiego na dolną część jelita ślepego przed końcem jelita krętego; prowadzi końcowe gałązki naczyń krętniczo-okrężniczych. Często słaby lub go brak (w połowie przypadków).",
+         "i": "Biegnie od krezki jelita cienkiego na dolną część jelita ślepego przed końcem jelita krętego; prowadzi końcowe gałązki naczyń krętniczo-okrężniczych do jelita ślepego. Tworzy przednią ścianę zachyłka górnego.",
          "gdzie": "fałd od krezki krętnicy (−60,−118,940) do przedniej ściany kątnicy, z gałązką naczyniową",
          "nacz": {
           "t": [
@@ -1114,7 +1127,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "215–216",
-       "i": "Stalszy i głębszy, poniżej końca jelita krętego, między nim a jelitem ślepym i wyrostkiem. Otwiera się w dół i w lewo; może w nim uwięznąć wyrostek robaczkowy.",
+       "i": "Głębszy od górnego, poniżej końca jelita krętego, między nim a jelitem ślepym i wyrostkiem. Otwiera się w dół i w lewo; może w nim uwięznąć wyrostek robaczkowy.",
        "gdzie": "kieszeń pod końcem krętnicy (−68,−115,905), otwór w dół–lewo",
        "c": [
         {
@@ -1141,7 +1154,7 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "216",
-       "i": "Zagłębienie za jelitem ślepym, bardzo zmiennej wielkości; bywa, że sięga za okrężnicę wstępującą. Może w nim leżeć wyrostek robaczkowy.",
+       "i": "Zagłębienie za jelitem ślepym, sięgające niekiedy za okrężnicę wstępującą. Może w nim leżeć wyrostek robaczkowy.",
        "gdzie": "wnęka za kątnicą (kątnica −118…, −136, 874), sięgająca w górę; przekrój strzałkowy przez kątnicę x = −80",
        "alias": [
         "dół zakątniczy",
@@ -1205,18 +1218,18 @@
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "217",
-       "i": "Bardzo rzadka kieszonka blisko zachyłka międzyesowatego, po jego obu stronach, wciskająca się między powięź biodrową a mięsień biodrowo-lędźwiowy (albo mięsień lędźwiowy mniejszy).",
+       "i": "Kieszonkowate wpuklenie otrzewnej blisko zachyłka międzyesowatego, po jego obu stronach. Leży między powięzią biodrową a mięśniem lędźwiowo-udowym albo między tym mięśniem a mięśniem lędźwiowym małym.",
        "gdzie": "mała kieszeń pod powięzią na mięśniu lędźwiowym lewym (x ≈ 55, z ≈ 895)"
       },
       {
        "id": "p-zachylek-przeponowo-watrobny",
        "n": "zachyłek przeponowo-wątrobny",
        "la": "recessus phrenicohepaticus",
-       "en": "Subphrenic space",
+       "en": "~Phrenicohepatic recess",
        "typ": "zachylek",
        "r": "otrzewna",
        "s": "217",
-       "i": "Kieszonka nad lewym płatem wątroby, gdy więzadło trójkątne lewe wtórnie zrasta się z otrzewną; może leżeć przed lub za tym więzadłem.",
+       "i": "Kieszonka nad lewym płatem wątroby, między przeponą a wątrobą, powstająca, gdy więzadło trójkątne lewe wtórnie zrośnie się z otrzewną. Może leżeć przed tym więzadłem albo za nim.",
        "gdzie": "płytka kieszeń między lewym płatem a przeponą przy końcu więzadła trójkątnego lewego (x ≈ 50, z ≈ 1160)",
        "x": [
         "p-w-wiezadlo-trojkatne-lewe"
@@ -1261,20 +1274,7 @@
        "gdzie": "bryła „jama” w kształcie klina; dno = przedni punkt p-granica-otrzewnej-odbytnicy (0, −53, 822), przód na tylnej ścianie pęcherza; przekrój strzałkowy x = 0",
        "x": [
         "p-granica-otrzewnej-odbytnicy"
-       ],
-       "nacz": {
-        "t": [
-         "gg-pecherzowe-gorne",
-         "t-odbytnicza-gorna"
-        ],
-        "z": [
-         "z-pecherzowe",
-         "z-odbytnicza-gorna"
-        ],
-        "tt": "Otrzewna dna dostaje gałązki od narządów, które pokrywa: pęcherza i odbytnicy.",
-        "zt": "Krew wraca żyłami tych narządów.",
-        "s": "III 218–219, 289"
-       }
+       ]
       },
       {
        "id": "p-zachylki-przyodbytnicze",
@@ -1313,7 +1313,8 @@
        "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; kieszeń przed macicą",
        "alias": [
         "excavatio vesico-uterina"
-       ]
+       ],
+       "pow": "model pomocniczy miednicy żeńskiej"
       },
       {
        "id": "p-zaglebienie-odbytniczo-maciczne",
@@ -1328,7 +1329,8 @@
        "alias": [
         "zatoka Douglasa",
         "excavatio recto-uterina"
-       ]
+       ],
+       "pow": "model pomocniczy miednicy żeńskiej"
       },
       {
        "id": "p-fald-odbytniczo-maciczny",
@@ -1339,7 +1341,8 @@
        "r": "otrzewna",
        "s": "184",
        "i": "Dwa fałdy ograniczające z boków zagłębienie odbytniczo-maciczne.",
-       "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; dwa sierpy od szyjki macicy do tyłu po bokach odbytnicy"
+       "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; dwa sierpy od szyjki macicy do tyłu po bokach odbytnicy",
+       "pow": "model pomocniczy miednicy żeńskiej"
       },
       {
        "id": "p-wiezadlo-szerokie-macicy",
@@ -1351,20 +1354,6 @@
        "s": "184, 218",
        "i": "Poprzeczny fałd otrzewnej od brzegów macicy do ścian miednicy po obu stronach; zawiera wiązki mięśniówki gładkiej.",
        "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; poprzeczna płachta po obu stronach macicy, widok od tyłu",
-       "nacz": {
-        "t": [
-         "t-nasieniowodu-t-maciczna",
-         "t-jadrowa-t-jajnikowa"
-        ],
-        "z": [
-         "z-maciczne",
-         "z-jadrowa-lewa",
-         "z-jadrowa-prawa"
-        ],
-        "tt": "Między blaszkami biegną naczynia maciczne i jajnikowe.",
-        "zt": "Żyły maciczne do ż. podbrzusznej, jajnikowe do ż. głównej dolnej (prawa) i nerkowej lewej.",
-        "s": "III 184, 218–219"
-       },
        "c": [
         {
          "id": "p-krezka-jajowodu",
@@ -1375,7 +1364,8 @@
          "r": "otrzewna",
          "s": "184",
          "i": "Górna, cieńsza część więzadła szerokiego obejmująca jajowód.",
-         "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; górny pas płachty pod jajowodem"
+         "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; górny pas płachty pod jajowodem",
+         "pow": "model pomocniczy miednicy żeńskiej"
         },
         {
          "id": "p-krezka-macicy",
@@ -1386,7 +1376,8 @@
          "r": "otrzewna",
          "s": "184",
          "i": "Dolna, grubsza część więzadła szerokiego przy trzonie macicy.",
-         "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; dolna część płachty"
+         "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; dolna część płachty",
+         "pow": "model pomocniczy miednicy żeńskiej"
         },
         {
          "id": "p-krezka-jajnika",
@@ -1397,9 +1388,11 @@
          "r": "otrzewna",
          "s": "184",
          "i": "Mały wtórny fałd z tylnej powierzchni więzadła szerokiego, obejmujący jajnik.",
-         "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; krótki fałd do tyłu z jajnikiem"
+         "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; krótki fałd do tyłu z jajnikiem",
+         "pow": "model pomocniczy miednicy żeńskiej"
         }
-       ]
+       ],
+       "pow": "model pomocniczy miednicy żeńskiej"
       },
       {
        "id": "p-wiezadlo-wieszadlowe-jajnika",
@@ -1410,19 +1403,8 @@
        "r": "otrzewna",
        "s": "184–185",
        "i": "Fałd od jajnika pionowo w górę do ściany miednicy, krzyżujący naczynia biodrowe zewnętrzne; prowadzi naczynia jajnikowe.",
-       "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; fałd od górnego końca jajnika do ściany nad kresą graniczną",
-       "nacz": {
-        "t": [
-         "t-jadrowa-t-jajnikowa"
-        ],
-        "z": [
-         "z-jadrowa-lewa",
-         "z-jadrowa-prawa"
-        ],
-        "tt": "Prowadzi t. jajnikową od aorty.",
-        "zt": "Prowadzi żyły jajnikowe.",
-        "s": "III 185"
-       }
+       "gdzie": "model pomocniczy miednicy kobiecej (przekrój pośrodkowy i widok z góry, osobne bryły: macica, jajniki, jajowody jako tło), pow:\"schemat\"; postać na atlasie jest męska; fałd od górnego końca jajnika do ściany nad kresą graniczną, w środku tętnica i żyła jajnikowa",
+       "pow": "model pomocniczy miednicy żeńskiej"
       }
      ]
     },
@@ -1472,11 +1454,30 @@
        "s": "186–187",
        "i": "Parzysty fałd z boku od pośrodkowego, wznoszący się ku pępkowi; pod nim leży więzadło pępkowe boczne.",
        "gdzie": "po obu stronach wałek od boku pęcherza (x ≈ ±28) ukośnie do pępka",
+       "x": [
+        "p-wiezadlo-pepkowe-boczne"
+       ],
        "alias": [
         "fałdy pępkowe boczne",
-        "plicae umbilicales laterales",
-        "więzadło pępkowe boczne",
-        "ligamentum umbilicale laterale"
+        "plicae umbilicales laterales"
+       ]
+      },
+      {
+       "id": "p-wiezadlo-pepkowe-boczne",
+       "n": "więzadło pępkowe boczne",
+       "la": "ligamentum umbilicale laterale",
+       "en": "Medial umbilical ligament",
+       "typ": "wiezadlo",
+       "r": "otrzewna",
+       "s": "186–187; V 405",
+       "i": "Parzysty łącznotkankowy powrózek, pozostałość zarośniętej tętnicy pępkowej. Biegnie z boku pęcherza skośnie w górę i przyśrodkowo do pępka; pokrywająca go otrzewna tworzy fałd pępkowy boczny.",
+       "gdzie": "powrózek 2–3 mm od boku pęcherza (x ≈ ±28) do pępka; po lewej stronie ciała odsłonięty (ryc. 130), po prawej pod fałdem",
+       "x": [
+        "p-fald-pepkowy-boczny"
+       ],
+       "alias": [
+        "więzadła pępkowe boczne",
+        "ligamenta umbilicalia lateralia"
        ]
       },
       {
@@ -1538,7 +1539,8 @@
        "i": "Zagłębienie bocznie od fałdu nabrzusznego, nad więzadłem pachwinowym.",
        "gdzie": "niecka x ≈ ±78, z ≈ 825"
       }
-     ]
+     ],
+     "pow": "widok od tyłu; po lewej stronie ciała otrzewna zdjęta"
     },
     {
      "id": "p-przestrzen-zaotrzewnowa",
@@ -1601,7 +1603,7 @@
        "en": "Subperitoneal space",
        "typ": "jama",
        "r": "otrzewna",
-       "s": "186",
+       "s": "IV 179, 411, 423",
        "i": "Przedłużenie przestrzeni zaotrzewnowej w dół: tkanka łączna miednicy pod otrzewną.",
        "gdzie": "bryła w miednicy między otrzewną a dnem miednicy wokół pęcherza i odbytnicy; przekrój czołowy"
       }
@@ -1626,7 +1628,7 @@
        "typ": "obszar",
        "r": "otrzewna",
        "s": "172–173, 299, 338",
-       "i": "Między łukami żebrowymi nad pępkiem. Po otwarciu ściany widać tu wątrobę (cały niemal lewy płat) i część żołądka (ok. 1/4); tu leży też większość trzustki.",
+       "i": "Między łukami żebrowymi nad pępkiem. Większą jej część wypełnia lewy płat wątroby, poniżej niego widać część żołądka (ok. 1/4); tu leży też większość trzustki.",
        "gdzie": "trójkątna łatka na skórze między łukami żebrowymi, z ok. 1040–1150"
       },
       {
@@ -1664,7 +1666,8 @@
       }
      ]
     }
-   ]
+   ],
+   "pow": "z przodu okno, przez które widać narządy"
   }
  ]
 }

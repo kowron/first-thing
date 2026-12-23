@@ -72,3 +72,12 @@
 .p3-op{position:absolute;left:0;top:0;pointer-events:none;font:italic 500 11.500px/1 var(--ss);color:#fff3e2;opacity:.72;text-shadow:0 0 3px #1a0f0c,0 0 5px #1a0f0c;white-space:nowrap}.p3[data-m=dzien] .p3-op{color:#3a2418;text-shadow:0 0 3px #fffaf0,0 0 5px #fffaf0}.p3.sel .p3-op{opacity:.2}@media (max-width:679px){.p3-op{font-size:10px}}
 .p3-ok4{grid-template-columns:repeat(2,1fr);max-width:1180px;margin:0 auto}.p3-ok4 .p3-mr{height:clamp(150px,30vh,360px)}
 .p3 .p3-wsz{display:block;margin:8px auto 0;padding:8px 16px;border-radius:17px;background:var(--rz);color:var(--t2);font-weight:600;font-size:12.500px;line-height:1.2}
+
+/* ——— plansze układu pokarmowego (Brzuszek): zieleń działu; wyróżnienie jak w oddechowym ——— */
+.p3[data-ukl=p]{--t1:#f4f8e6;--t2:#c5d6bd;--t3:#93ab93;--kar:#10271c;--kar9:#10271cf5;--kar7:#10271cc9;--kr:#d8f5a52b;--kr2:#d8f5a517;--rz:#d8f5a51a;--rz2:#d8f5a52e;--li:#e6f5cfa0;--lit:#07130dcc;--ak:#c8f26a;--na:#173405;--zl:#f0c95e;--ob:#07130d;--blask:#c8f26a;background:radial-gradient(120% 90% at 42% 40%,#1c3a2c 0,#0f2318 46%,#07130d 100%)}
+.p3[data-ukl=p][data-m=dzien]{--t1:#0d2f21;--t2:#3a5847;--t3:#557060;--kar:#fffdf6;--kar9:#fffdf6f5;--kar7:#fffdf6cc;--kr:#bcd3b6;--kr2:#d6e5cf;--rz:#e4f0da;--rz2:#d3e7c7;--li:#3a584780;--lit:#fffdf6d9;--ak:#17814f;--na:#fffdf6;--zl:#765000;--ob:#0d2f21;--blask:#0f7a45;background:radial-gradient(120% 90% at 42% 38%,#fbfdf4 0,#eff6e9 52%,#d9e8cf 100%)}
+.p3[data-ukl=p].sel .p3-uj.jest .p3-sc img{opacity:.40}.p3[data-ukl=p].sel .p3-uj.bezw.jest .p3-sc img{opacity:.30}
+.p3[data-ukl=p] .p3-e.num,.p3[data-ukl=p] .p3-e.zak{border-color:#a9cf5c;background:#0f2318}.p3[data-ukl=p][data-m=dzien] .p3-e.num,.p3[data-ukl=p][data-m=dzien] .p3-e.zak{background:#fffdf6;border-color:#17814f;color:#0f3d2b}.p3[data-ukl=p][data-m=dzien] .p3-l circle{fill:#0f3d2b}
+/* dużo ujęć: trzy obok głównego, reszta w siatce na całą szerokość (osobno od .p3-ark, bo główne ujęcie jest przyklejone do góry w swojej części) */
+.p3-siatka{gap:26px 22px;padding:14px clamp(8px,1.600vw,28px) 10px;max-width:2100px;margin:0 auto}.p3-siatka.szer{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}.p3-siatka.bszer{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:679px){.p3-siatka{padding:16px 8px 6px;gap:22px}}

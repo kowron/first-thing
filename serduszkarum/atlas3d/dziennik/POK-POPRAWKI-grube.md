@@ -1,0 +1,6 @@
+13:46 UTC start: czytam brief, flagi, źródła regionu; kopia sprzed zmian cache/pgr/przed
+13:55 obejrzane wszystkie oflagowane sceny (podglad/pgr0–4). Plan: (1) teksty i nacz w grube_drzewo.py (+ filtr gałązek w nacz_opisy.py), (2) nowy moduł pok_src/gr_popr.py + zmiany w gr_*.py: zastawka (dwie wargi, jedna szczelina), łatki z próbkowania siatki, schodkowe warstwy odbytnicy, zwieracz zewn. z połówkami i przyczepami, lejek dźwigacza, cewka, pośladki, sploty z odpływem, wyrostek zwisający nad kresą; zgięcie kroczowe 60° (gr_os.py); (3) sceny: ukryj wolno stojące części bez łatek → brak podpisów w pustce; (4) naczynia.py --siatki, otrzewna, sklej, sprawdz.
+14:10 teksty+nacz gotowe (grube_drzewo.py 135 węzłów; _TYLKO w nacz_opisy.py). Teraz geometria: gr_os (60°), gr_wnetrza, gr_odbyt, gr_reszta; w silniku odd.js pole sceny podpisz:[id]
+14:35 przepisane gr_wnetrza, gr_odbyt, gr_reszta, gr_popr (skrypty cache/pgr/*.py już zużyte, nie puszczać); uruchamiam grube.py
+14:55 warstwy odbytnicy schodkami, zastawka, wyrostek, taśmy, zgięcia obejrzane – dobre; dalej zwieracze, mięśnie, sąsiedzi, sploty; na końcu zejść ze 101 do 75 tys. trójkątów
+15:15 74,1 tys. trójkątów, 130/130, sprawdz 0 uwag; zostaje: oglądanie reszty, naczynia (nowy przebieg t./ż. wyrostka w nacz_brzuch.py), otrzewna do przebudowy, telefon, USTALENIA, raport

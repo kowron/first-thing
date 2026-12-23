@@ -9,6 +9,11 @@ def dl(P): return np.r_[0, np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))
 def probka(S, F, P): return _mc(np.asarray(F, 'f4'), ((np.asarray(P)-S.x0)/S.h).T, order=1, mode='nearest')
 def gladkie(f, t, ile=6):
     import swiatlo; return swiatlo.rozmyj(np.asarray(f, float), t, ile, .6)
+def rozmyte(f, v, r=4., ile=2):
+    """średnia pola z kuli o promieniu r (gładkie izolinie, bez ząbków siatki)"""
+    j = cKDTree(v).query(v, k=max(12, int(28*(r/4.)**2)), distance_upper_bound=r); w = np.where(np.isfinite(j[0]), 1-j[0]/r, 0.); k = np.minimum(j[1], len(v)-1); f = np.asarray(f, float)
+    for _ in range(ile): f = (np.clip(f, -8, 8)[k]*w).sum(1)/w.sum(1)
+    return f
 def norma(v): return v/np.maximum(np.linalg.norm(v, axis=-1, keepdims=True), 1e-9)
 def przytnij(v, t, f):
     """część siatki, gdzie f > 0; brzeg gładki (cięcie trójkątów po izolinii)"""
@@ -115,7 +120,7 @@ def zamknij(G, konce=True, c0=None, c1=None):
 def powloka(G, H, zam=True):
     """zamknięta powłoka (rura o grubej ścianie, otwarte końce wykończone pierścieniem) między siatkami G (zewn.) i H (wewn.); zam – siatki domknięte w kącie"""
     if zam: G = np.concatenate([G, G[:, :1]], 1); H = np.concatenate([H, H[:, :1]], 1); n, m = G.shape[:2]
-    v, t = plyta(G, H); return zgrzej(v, t, 1e-4) if zam else (v, t)
+    v, t = plyta(G, H); v, t = zgrzej(v, t, 1e-4) if zam else (v, t); return (v, t) if objetosc(v-v.mean(0), t) > 0 else (v, t[:, ::-1])
 def lata_cewy(P, A, B, R, kat, od=.3):
     """łatka (otwarta powierzchnia) nad cewą"""
     G = P[:, None]+(R[..., None]+od)*(np.cos(kat)[None, :, None]*A[:, None]+np.sin(kat)[None, :, None]*B[:, None]); n, m = G.shape[:2]; I = np.arange(n*m).reshape(n, m); a, b, c, d = I[:-1, :-1].ravel(), I[:-1, 1:].ravel(), I[1:, 1:].ravel(), I[1:, :-1].ravel(); return G.reshape(-1, 3), np.concatenate([np.c_[a, b, c], np.c_[a, c, d]])
