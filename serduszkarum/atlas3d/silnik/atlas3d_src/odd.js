@@ -61,7 +61,7 @@ export const Oddechowy = {
   /** czy punkt zaczepienia podpisu naprawdę widać: 0 – zasłania go nieprzejrzysta bryła albo powierzchnia przekroju, 1 – widać przez szklistą bryłę, 2 – odsłonięty */
   odkryty(e, s) {
     const O = this.K.P, q = punkt(e, s, [0, 0, 0, 0]), D = [q[0] - O[0], q[1] - O[1], q[2] - O[2]], l = Math.hypot(...D); for (let i = 0; i < 3; i++) D[i] /= l; const t0 = this.tnO && this.tnO.t > .5 ? this.tnO.v : null, il = v => v[0] * t0[0] + v[1] * t0[1] + v[2] * t0[2], tp = t0 ? -(il(O) + t0[3]) / (il(D) || 1e-9) : 0;
-    let wyn = 2; for (const x of this.A.E) { if (!x.br || x.pusta || x.lt) continue; const kr = x.pk.d.obiekty[x.ob].krO; if (kr < .12 || (kr < .6 && (x === e || wyn < 2))) continue; const h = this.promien(x, O, D, t0); if (h && (t0 && h.wy ? tp : h.t) < l - (x === e ? Math.max(1.4, e.b[3] * .06) : x.nr === e.rb ? 1.6 : e.br && !e.lt ? .2 : 1.2)) { if (kr >= .6) return 0; wyn = 1; } } return wyn;
+    let wyn = 2; for (const x of this.A.E) { if (!x.br || x.pusta || (x.lt && !(this.scP && this.A.k === 'p' && this.scP.has(x.br.ob)))) continue;       /* warstwy modelu otwartego (sc.pokaz) też zasłaniają */ const kr = x.pk.d.obiekty[x.ob].krO; if (kr < .12 || (kr < .6 && (x === e || wyn < 2))) continue; const h = this.promien(x, O, D, t0); if (h && (t0 && h.wy ? tp : h.t) < l - (x === e ? Math.max(1.4, e.b[3] * .06) : x.nr === e.rb ? 1.6 : e.br && !e.lt ? .2 : 1.2)) { if (kr >= .6) return 0; wyn = 1; } } return wyn;
   },
   /** punkty zaczepienia na powierzchni przekroju: najszersze miejsca przecięcia bryły płaszczyzną (dołożone do punktów bryły na czas cięcia) */
   punktyCiecia(v) {
@@ -129,7 +129,7 @@ export const Oddechowy = {
   ustawCiecie() {
     const o = this.tnO, u = this.socz.u; if (!o || o.t <= 0) { u.uTnM.value = 0; return false; } const K = this.K, s = o.t * o.t * (3 - 2 * o.t), n = o.v, d = n[3] + (1 - s) * 105, il = v => n[0] * v[0] + n[1] * v[1] + n[2] * v[2]; u.uTnM.value = 1; u.uTnK.value.set(il(K.R), il(K.U), -il(K.F), il(K.P) + d); return this.C.prz.licz(this.R, K, [n[0], n[1], n[2], d], K.W, K.H, this.dpr);
   },
-  zaslonB(e, i, o) { const F = this.K.F, N = e.N; if (e.br && !e.pier && N[3 * i] * F[0] + N[3 * i + 1] * F[1] + N[3 * i + 2] * F[2] > .15) return true; return this.poCieciu(e.P[3 * i], e.P[3 * i + 1], e.P[3 * i + 2]) || this.G.w_(o[0], o[1]) < o[2] - 1.6 - Math.min(4, e.b[3] * .05); },
+  zaslonB(e, i, o) { const F = this.K.F, N = e.N; if (e.br && !e.pier && N[3 * i] * F[0] + N[3 * i + 1] * F[1] + N[3 * i + 2] * F[2] > .15) return true; return this.poCieciu(e.P[3 * i], e.P[3 * i + 1], e.P[3 * i + 2]) || this.G.w_(o[0], o[1]) < o[2] - (e.lt && this.scP && this.A.k === 'p' && this.scP.has(e.br.ob) ? .7 : 1.6 + Math.min(4, e.b[3] * .05)); },
   poCieciu(x, y, z) { const t = this.tnO && this.tnO.cel && this.tnO.v; return !!t && x * t[0] + y * t[1] + z * t[2] + t[3] < -.3; },
 };
 let rozpakujO = null; export const ustawRozpakuj = f => { rozpakujO = f; };

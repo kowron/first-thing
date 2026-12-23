@@ -1,0 +1,14 @@
+// Część odźwiernikowa i odźwiernik: jama zwęża się w kanał, fale robaczkowe suną do zwieracza, który przepuszcza treść porcjami.
+import { szum, cl, gl, lerp, TAU } from '../silnik/rura.js'; import { barwa, materialSciany } from '../silnik/tkanka.js'; import { faldy } from './dno-trzon.js';
+const { cos, sin, exp } = Math, C = { dno: barwa('#9c2f47'), bok: barwa('#e58279'), gora: barwa('#ffb5a3'), zw: barwa('#f6a79c') }, mieszaj = (o, a, b, t) => { for (let i = 0; i < 3; i++) o[i] = lerp(a[i], b[i], t) };
+export default {
+  id: 'odzwiernik', n: 'Część odźwiernikowa', miara: u => lerp(7.4, 4.4, gl(0, .85, u)), kafel: 'pola', kafel2: 'kosmki', gest: .32, ln: 144, margines: .4,
+  nastroj: { uMgla: '#e98a7e', uGlow: '#ffc79c', uGest: .027, uNieboG: '#ffcabd', uNieboD: '#86283f', uKolKlucz: '#ffe9d4', uKolLat: '#ffcf9f', uWodaK: '#cfc45c' },
+  relief(s, th, w) { const z = w.zwieracz - s, H = lerp(3.0, 1.25, gl(0, .7, w.u)); return H * cl(1.7 * faldy(s, th, 14, 1.3) - .4, -.2, 1.2) * .7 * gl(-3, 8, z) + (.55 + .45 * cos(th * 7 + sin(s / 5))) * 1.0 * exp(-((z / 7) ** 2)) + .2 * szum(s / 4, th * 40 / TAU, 40) },
+  barwa(s, th, i, k, m, w) { const g = cl(.45 - i.zag * 1.5); mieszaj(k, g < .5 ? C.dno : C.bok, g < .5 ? C.bok : C.gora, g < .5 ? g * 2 : g * 2 - 1); mieszaj(k, k, C.zw, .5 * exp(-(((s - w.zwieracz) / 6) ** 2))); m[2] = cl(.35 + g * .5); m[3] = gl(w.zwieracz - .5, w.zwieracz + 2.5, s) },
+  plyn: { barwa: '#c9c052', poziom: (s, w) => -w.r * .93 - w.k * .5 },
+  material: o => materialSciany({ ...o, kafel: 'pola', kafel2: 'kosmki', skala: .2, skala2: .2, sila: .8, sila2: .9, rowek: '#a02c42', plyn: true }),
+  karty: [{ karta: 'k-proba-odzwiernikowa', u: .28, th: -.4 }, { karta: 'k-proba-odzwiernik', u: .82, th: -.2 }], wejscia: [],
+  // fala rodzi się w trzonie, przyspiesza ku odźwiernikowi; zwieracz otwiera się tuż przed nią i zaraz zamyka
+  ruch: { okres: 11, od: -46, otwarty: [.52, .80] },
+};

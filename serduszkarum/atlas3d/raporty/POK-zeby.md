@@ -155,11 +155,11 @@ Nazwy łacińskie z nawiasów na s. 38–42 i 51–99 porównane automatycznie z
 ## Celowo pominięte (zakres)
 Rozwój i wyrzynanie jako proces, filogeneza, odmiany i nadliczbowe zęby (s. 75–80), budowa drobnowidowa, unerwienie i chłonka. Splot przyuszniczy i nerw twarzowy zostały, bo nazwy są w Łacinie i notatkach. Zwarcie dachówkowate i postacie nieprawidłowe są w opisie zwarcia, bez osobnego rysunku.
 ## Różnice modelu względem Bochenka
-- Kieł górny ma 31,5 mm (książka ok. 27): długości korzeni i ustawienie zębów pochodzą z bazy.
-- Przewód przyuszniczy ma w osi 60 mm razem z odcinkiem w gruczole (książka 3–5 cm), podszczękowy 57 mm (5–6 cm).
-- Objętości: przyuszna 18 cm³ (książka 20–30 g), podszczękowa 6,6 cm³ (10–15 g), podjęzykowa 1,3 cm³ (3–5 g) – dwie ostatnie mniejsze, bo tyle miejsca zostawiają żuchwa, mięśnie i język modelu.
+- Po poprawkach (23.12): długości i układ korzeni według książki – kieł górny 27,1 mm (najdłuższy), siekacze 25,5 / 24,0 u góry i 22,0 / 23,2 na dole; ustawienie w łuku z bazy.
+- Przewód przyuszniczy ma w osi 73 mm razem z odcinkiem w gruczole (książka 3–5 cm), podszczękowy 57 mm (5–6 cm).
+- Objętości: przyuszna 15 cm³ (bez strzępów między żwaczem a kością) (książka 20–30 g), podszczękowa 6,6 cm³ (10–15 g), podjęzykowa 1,3 cm³ (3–5 g) – mniejsze, bo tyle miejsca zostawiają żuchwa, mięśnie i język modelu.
 - Ozębna na przekroju jest celowo pogrubiona (0,45 mm zamiast 0,1–0,3 mm), a model ustawiony pionowo.
-- W scenach zwarcia dolny siekacz jest dosunięty o 2 mm do przodu, żeby stykał się z górnym; w łukach (ustawienie z bazy) między siekaczami zostaje mała szpara.
+- W scenach zwarcia dolny siekacz jest przestawiony tak, żeby stykał się z górnym jak w książce; w łukach (ustawienie z bazy) między siekaczami zostaje mała szpara.
 - Łatki części (powierzchnie, guzki, dołki) są narysowane po stronie lewej, żeby zmieścić się w limicie trójkątów; całe zęby, ślinianki i przewody po obu stronach.
 ## Otwarte
 - W widoku okolicy „usta” 6 z 16 podpisów to zęby; jeżeli ma być ich mniej, trzeba obniżyć ich pierwszeństwo w `podpisy.js`.

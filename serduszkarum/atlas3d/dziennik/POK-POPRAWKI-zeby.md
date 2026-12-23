@@ -6,3 +6,5 @@
 - 14:01 drzewo: 141 pozycji (nowe: zgryz, antagoniści, zwarcie dachówkowate), opisy i łacina poprawione w zeby_drzewo.py. Oglądanie.
 - 14:04 obejrzane: zęby, mleczne, przekrój, kości – dobre; teraz ślinianki (dół zażuchwowy, wygładzenie przyusznicy, komora, szczelina) i zwarcia.
 - 14:16 wszystkie flagi geometrii zrobione; zostało: usta.py + naczynia.py po zmianie, tętnice zębów, telefon, sprawdz, raport, USTALENIA.
+- 14:24 UTC: wpis w USTALENIA.md, raport POK-zeby.md poprawiony, lecą testy (cache/pzb_test2.txt). Zostaje tylko odczytać wynik.
+- 14:26 UTC: KONIEC. Po ostatniej poprawce (cecha kąta po obrysie korony, podpisy przy śliniance podszczękowej) sklej + sprawdz zeby: 0 uwag, 75,0 tys. tr. testy_pok narzady/pc 17/17 (puszczone przed tą ostatnią poprawką, na stronie złożonej o 14:16).

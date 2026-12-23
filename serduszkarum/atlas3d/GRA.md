@@ -62,3 +62,6 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 
 ## OTOCZENIE (użytkownik, 23.12, 14:15)
 „W grze musimy być otoczeni narządem z każdej strony, żadnych przekrojów i takich tam, wiadomo.” Świat jest zawsze zamknięty dookoła. Budowę ściany pokazujemy, wchodząc maskotką DO gruczołów i w głąb warstw (też zamkniętych dookoła), nie rozcinając niczego. (Przekroje zostają tylko w atlasie z zewnątrz.)
+
+## KOLEJNOŚĆ ROBÓT (użytkownik, 23.12, 15:30)
+„Następny agent od gry to niech nie będzie treść, tylko to, co zajmie najdłużej, a musi to robić jeden agent, a nie kilku.” Czyli: najdłuższe niepodzielne roboty zaczynać JAK NAJWCZEŚNIEJ, żeby na końcu nie czekać dwóch godzin na jednego agenta; krótkie i podzielne (teksty, zdjęcia, kontrole) wciskać w wolne miejsca. Najdłuższe niepodzielne: silnik z odcinkiem wzorcowym (WZOR, idzie), jama ustna + gardło + przełyk (SWIAT-USTA), całe jelita (SWIAT-JELITA), potem scalenie całej trasy (ten sam silnik, jeden agent).
