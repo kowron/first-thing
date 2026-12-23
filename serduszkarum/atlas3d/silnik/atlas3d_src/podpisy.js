@@ -36,7 +36,7 @@ export class Podpisy {
   kandydaci() {
     const { S, o, q } = this, { A, K, wz } = S, W = this.W, H = this.H, m = K.marC, x0 = m.lewy + 6, x1 = W - m.prawy - 6, y0 = m.gora + 8, y1 = H - m.dol - 8, [cx, cy] = K.srodekEkranu(), R = this.R = new Map(), dok = Math.hypot(x1 - x0, y1 - y0) / 2, glow = S.okol ? 0 : ogr((1.75 - K.m) / .5, 0, 1), sro = 13 + 36 * ogr((K.m - 1.9) / 2.2, 0, 1); if (S.A.odd) S.punktyCiecia(S.tnO && S.tnO.cel && S.tnO.t > .98 ? S.tnO.v : null); this.zaslonki();
     for (const e of A.E) {
-      const n = e.nr, odk = !!S.odkG && S.odkMozna(e); if ((wz[n] < .72 && !odk) || S.ukryte(n)) continue; const prio = S.priorytet(n); if (prio < 0) continue; if (A.odd && !S.wyb && S.okO === 'srodpiersie' && !S.rozw && /^o-plat-/.test(e.id)) continue;       // w śródpiersiu płaty są tylko tłem za szkłem
+      const n = e.nr, odk = !!S.odkG && S.odkMozna(e); if ((wz[n] < .72 && !odk) || S.ukryte(n) || (!odk && S.odkW && S.odkW.has(n))) continue; const prio = S.priorytet(n); if (prio < 0) continue; if (A.odd && !S.wyb && S.okO === 'srodpiersie' && !S.rozw && /^o-plat-/.test(e.id)) continue;       // w śródpiersiu płaty są tylko tłem za szkłem
       const kl = e.id + '|' + e.str; let w = R.get(kl); if (!w) R.set(kl, w = { kl, id: e.id, str: e.str, p: e.p, dl: 0, prio, pkt: [], st: 0, odk: odk ? e : null }); if (prio > w.prio) w.prio = prio;
       if (e.br && !odk && !S.rola[n] && !S.zlC[n] && S.najN !== n && e.pk.d.obiekty[e.ob].krO < (A.k === 'p' && !S.wOkol((A.D[e.id] || {}).r, S.okO) ? .3 : .04) && !S.scOk) continue;       // np. segmenty, gdy widać jeszcze całe płaty
       if (e.br || e.pier) {       // bryła, łatka, pierścień: podpis zaczepiony o widoczny punkt powierzchni
@@ -51,7 +51,7 @@ export class Podpisy {
       if (!w.pkt.length) continue; const l = this.m.get(w.kl); let nb = null, wid = 0;
       for (const p of w.pkt) { if (!p.h) wid++; let c = (p.h ? 26 : p.v ? 23 : 0) + Math.abs(p.f - .52) * 26 - ogr(Math.abs(p.x - cx) * .02, 0, 12); if (l && l.a > .02 && l.n === p.n) c += Math.min(30, Math.abs(l.s - p.s) * K.skala * .10) - 16; const br = Math.min(p.x - x0, x1 - p.x, p.y - y0, y1 - p.y); if (br < 40) c += (40 - br) * .5; if (!nb || c < nb.c) nb = { c, p }; }
       w.k = nb.p; w.wid = w.prz ? 1 : wid / w.pkt.length; if (S.A.odd && !wid && w.prio < 900) continue;       /* bryła całkiem zasłonięta */ if (w.dl < 15 && w.prio < 400 && !(w.odk && w.dl > 7)) continue;
-      if (w.odk && w.prio < 400) w.wart = S.odkWartosc(w.odk, w.dl) + 13 * (1 - Math.min(1, Math.hypot(w.k.x - cx, w.k.y - cy) / dok)) - (1 - w.wid) * 14 - (w.wid < .12 ? 8 : 0) + (l && l.cel ? 12 : 0); else
+      if (w.odk && w.prio < 400) w.wart = S.odkWartosc(w.odk, w.dl) + 13 * (1 - Math.min(1, Math.hypot(w.k.x - cx, w.k.y - cy) / dok)) - Math.max(0, .34 - w.wid) * (w.odk.lt ? 70 : 40) + (l && l.cel ? 12 : 0); else
       w.wart = w.prio - (w.prio < 400 && OGOLNE.test((S.A.D[w.id] || {}).n || '') ? 26 : S.A.odd && !S.wyb && OGOLNE_O.test((S.A.D[w.id] || {}).n || '') ? 24 : 0) + (glow && S.wyb == null ? glow * (S.A.glowne.get(w.id) || ((S.A.D[w.id] || {}).w || 0) * 9 - 24) : 0) + (S.okol && !S.wyb && !glow ? (S.wOkol((S.A.D[w.id] || {}).r, S.okol) ? 15 : -14 - 34 * ogr((Math.hypot(w.k.x - cx, w.k.y - cy) / dok - .25) * 2.5, 0, 1)) : 0) + Math.min(34, w.dl * .085) + sro * (1 - Math.min(1, Math.hypot(w.k.x - cx, w.k.y - cy) / dok)) - (1 - w.wid) * 24 * (1 - .8 * glow) + (l && l.cel ? 15 : 0); if (w.prio < 400 && w.wid < .12) w.wart -= 30 * (1 - .8 * glow);
       L.push(w);
     }

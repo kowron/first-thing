@@ -74,6 +74,8 @@ void main(){ vec3 V=normalize(cameraPosition-vP), N=normalize(vN), T=normalize(v
 }
 /** Tło za wszystkim: ta sama mgła i poświata, więc koniec widoczności nie ma krawędzi. */
 export function tlo() { const m = new THREE.Mesh(new THREE.SphereGeometry(100, 24, 16), new THREE.ShaderMaterial({ uniforms: W, side: THREE.BackSide, depthWrite: false, vertexShader: `varying vec3 vP; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; }`, fragmentShader: GLSL_SW + `varying vec3 vP; void main(){ gl_FragColor=vec4(zamgl(uMgla,cameraPosition+normalize(vP-cameraPosition)*400.),1.);\n#include <colorspace_fragment>\n}` })); m.renderOrder = -10; m.frustumCulled = false; return m }
+/** rozsiew ustępuje: 0 = kosmek leży (stoi tuż przy kamerze albo na drodze jej wzroku do maskotki), 1 = stoi normalnie. b – nasada, m – kierunek (jednostkowy), H – wysokość; wymaga uniform uGora */
+export const GLSL_USTAP = `float ustap(vec3 b, vec3 m, float H){ vec3 o=b+m*H*.55-cameraPosition, c=uGora*.55-cameraPosition; float t=clamp(dot(o,c)/max(dot(c,c),.01),0.,.90), d=length(o-c*t), z=max(0.,H-.35)*.5; return min(smoothstep(.30+z,.85+z,d),smoothstep(.55+z,1.30+z,length(o))); }\n`;
 /** Kosmki (jedno rysowanie na odcinek i poziom szczegółu): kołyszą się, rozchylają przed maskotką. */
 export function materialKosmkow(o = {}) {
   return new THREE.ShaderMaterial({ uniforms: { ...W, uFale: { value: o.fale }, uK1: { value: kol(o.dol || '#b8434a') }, uK2: { value: kol(o.gora || '#ffc2a4') }, uZlot: { value: kol('#f3c35c') }, uNiv: { value: 1 } }, side: THREE.FrontSide,

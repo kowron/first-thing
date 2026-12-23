@@ -10,7 +10,7 @@ export const wspolny = {
 export const wewnatrz = {
   id: 'przewody-wewnatrz', n: 'Przewody żółciowe w wątrobie', miara: () => MIARA, gest: .42, ln: 68, margines: .45, szew: 1.2, nastroj: { ...nastrojZolci, uMgla: '#dc8854', uGlow: '#d49c68', uGest: .042, uNieboD: '#943c30' },
   relief: (s, th, w) => faldyPodluzne(s, th, w, .06, 7) + wal(s, th, w, w.lewy) + (w.odnogi || []).reduce((a, o) => a + wal(s, th, w, o), 0), barwa: (s, th, i, k, m, w) => { sciana(s, th, i, k, m, w); const t = dolek(s, th, w, [w.lewy, ...(w.odnogi || [])]); mieszaj(k, k, C.dno, t * .55); m[1] *= 1 - .45 * t },
-  material: o => materialZolci(o), karty: [{ karta: 'k-16-przewody-lacza-sie', u: .70, th: .8 }, { karta: 'k-16-rak-watroby', u: .40, th: -.8 }], wejscia: [], zapis: [{ u: .55, th: 0, n: 'w głębi wątroby' }], groza: [],
+  material: o => materialZolci(o), karty: [{ karta: 'k-16-przewody-lacza-sie', u: .72, th: .8 }, { karta: 'k-16-rak-watroby', u: .30, th: -.8 }], wejscia: [], zapis: [{ u: .55, th: 0, n: 'w głębi wątroby' }], groza: [],
 };
 /** jednostka = 1 µm: kanalik Heringa (5–6 komórek na obwodzie) → przewód międzypłacikowy → ujście do większych przewodów */
 export const przewodzik = {

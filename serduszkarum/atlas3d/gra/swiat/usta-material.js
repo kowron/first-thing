@@ -1,5 +1,5 @@
 // Materiały sali jamy ustnej i gardła: śluzówka (trójpłaszczyznowo, bez uv), szkliwo, brodawki języka, nagłośnia, strużki śliny. Światło, mgła i barwienie – wspólne z całą grą (silnik/tkanka.js).
-import * as THREE from 'three'; import { W, GLSL_SW, GLSL_ODK, barwa } from '../silnik/tkanka.js'; import { kafle, GLSL_KRATA } from '../silnik/kafle.js';
+import * as THREE from 'three'; import { W, GLSL_SW, GLSL_ODK, barwa, GLSL_USTAP } from '../silnik/tkanka.js'; import { kafle, GLSL_KRATA } from '../silnik/kafle.js';
 const v3 = (...a) => new THREE.Vector3(...a), kol = h => v3(...barwa(h));
 export const RUCH = { uPodn: { value: 0 }, uNagl: { value: 0 }, uFala: { value: 0 } }; export const MM = { value: 3 }; // mm na wysokość maskotki – przy zmniejszaniu na ścianach wychodzą komórki nabłonka // podniebienie miękkie uniesione, nagłośnia zamknięta (0–1), oddech
 /** gięcia: podniebienie obraca się wokół tylnego brzegu podniebienia twardego, nagłośnia wygina się łukiem nad wejście do krtani */
@@ -58,7 +58,7 @@ export function materialSzkliwa() {
 }
 /** Brodawki nitkowate (tryb 0) i grzybowate (tryb 1): jedno rysowanie na pole; nitkowate sztywne, pochylone ku gardłu, rozchylają się pod maskotką */
 export function materialBrodawek(tryb = 0) {
-  return new THREE.ShaderMaterial({ defines: tryb ? { GRZYB: 1 } : {}, uniforms: { ...W }, vertexShader: `uniform vec3 uMask; uniform float uCzas; attribute vec4 aI0,aI1; attribute vec3 aI2; varying vec3 vP,vN; varying vec4 vI;
+  return new THREE.ShaderMaterial({ defines: tryb ? { GRZYB: 1 } : {}, uniforms: { ...W }, vertexShader: `uniform vec3 uGora;\n` + GLSL_USTAP + `uniform vec3 uMask; uniform float uCzas; attribute vec4 aI0,aI1; attribute vec3 aI2; varying vec3 vP,vN; varying vec4 vI;
 void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cross(n,vec3(.05,.99,.1))), z=cross(n,x); float c=cos(aI2.x), s=sin(aI2.x); vec3 X=x*c+z*s, Z=z*c-x*s; float h=aI1.w,w=aI0.w; vec3 p=aI0.xyz+(X*position.x+Z*position.z)*w+n*t*h; vec3 N=normalize(X*normal.x+Z*normal.z+n*normal.y*(w/h));
  vec4 b=modelMatrix*vec4(aI0.xyz,1.), q=modelMatrix*vec4(p,1.); vec3 m=normalize(mat3(modelMatrix)*n); float H=length(mat3(modelMatrix)*n)*h; vec3 d=b.xyz-uMask; float l=length(d); d-=m*dot(d,m); float nac=smoothstep(.95,.22,l);
  #ifndef GRZYB
@@ -66,7 +66,7 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
  #else
  q.xyz-=m*nac*t*H*.10;
  #endif
- vP=q.xyz; vN=normalize(mat3(modelMatrix)*N); vI=vec4(t,aI2.y,aI2.z,nac); gl_Position=projectionMatrix*viewMatrix*q; }`,
+ vP=q.xyz; vN=normalize(mat3(modelMatrix)*N); vI=vec4(t,aI2.y,aI2.z,nac); q.xyz=mix(b.xyz,q.xyz,mix(.05,1.,ustap(b.xyz,m,H))); vP=q.xyz; gl_Position=projectionMatrix*viewMatrix*q; }`,
     fragmentShader: GLSL_SW + `varying vec3 vP,vN; varying vec4 vI; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); float t=vI.x;
  #ifdef GRZYB
  vec4 r=texture2D(tRozne,N.xz*.22+vI.y*7.); vec3 a=mix(vec3(.72,.17,.19),vec3(.98,.36,.33),smoothstep(.25,1.,t)); a=mix(a,a*vec3(.72,.30,.34),smoothstep(.55,.85,r.g)*.5*smoothstep(.5,.8,t)); a*=.86+.3*vI.y; float ao=mix(.30,1.,smoothstep(.05,.75,t))*vI.z; vec3 c=swiatlo(a,N,V,vP,ao,.85,1.);

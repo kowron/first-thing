@@ -5,3 +5,5 @@
 - 16:23 zrazik DZIAŁA (hepatocyty z jądrami w głębi ściany, kanaliki, śródbłonek z okienkami, krwinki, makrofagi, strefy, żyła środkowa). Teraz: przestrzen-wrotna.js, zatoka.js, komora-hepatocytu.js, kanalik-zolciowy.js + przejścia między małymi światami (świat przestawiany w chwili przejścia: funkcja zestaw w watroba.js).
 - 16:26 Wszystkie 9 światów rysuje się (przewodzik, wrotna, zatoka, hepatocyt, kanalik też). Teraz: poprawki wyglądu, sprawdzenie przejść po kolei, potem telefon, bot, dopieszczanie.
 - 16:29 Wszystkie przejścia tam i z powrotem działają (pętla: brodawka → przewody → wrotna → zrazik → zatoka → hepatocyt → kanalik → przewody). Dalej: skurcz pęcherzyka z wyrzutem, telefon, bot, budżet, dopieszczanie.
+- 16:35 Zjazd z prądem żółci jednym ciągiem kanalik → dwunastnica (ok. 45 s) działa; skurcz pęcherzyka wyrzuca aż do dwunastnicy; marsz bez utknięć (narzedzia/watroba_marsz.js), budżet telefonu ≤ 75 tys. trójkątów. Teraz oglądanie z bliska i dopieszczanie.
+- 16:38 Znaki na podłodze (płacik klasyczny, czynnościowy, gronko), skurcz pęcherzyka z dymkiem, pęknięcia siatki zrazika naprawione. Trwa dopieszczanie i sprawdziany.

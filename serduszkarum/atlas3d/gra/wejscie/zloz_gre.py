@@ -4,7 +4,7 @@
   gra.js                              – cała gra (gra/podglad/gra.out.js; z --buduj najpierw node gra/narzedzia/buduj_gre.mjs)
   preparaty/*.webp                    – zdjęcia do kart
 python3 gra/wejscie/zloz_gre.py [--buduj] [--gra PLIK.js]; woła je też silnik/zloz_pok.py --gra"""
-import os, re, shutil, subprocess, sys
+import os, re, shutil, subprocess, sys, time
 D = os.path.dirname(os.path.abspath(__file__)); G = os.path.dirname(D); T3 = os.path.dirname(G); W = os.environ.get('WYJSCIE_POK', T3+'/wyjscie_pok')+'/gra'; MAKS = 40
 czyt = lambda p: open(p, encoding='utf8').read()
 def mniej(t, jak):
@@ -22,7 +22,10 @@ def zloz(rap, arg=()):
     open(N+'/wejscie.js', 'w', encoding='utf8').write(mniej(j.replace(zn, czyt(D+'/osie.json')), 'js')); open(N+'/wejscie.css', 'w', encoding='utf8').write(mniej(czyt(T3+'/silnik/wejscie_gry.css'), 'css')); shutil.copyfile(D+'/ludzik.webp', N+'/ludzik.webp')
     g = arg[arg.index('--gra')+1] if '--gra' in arg and arg.index('--gra')+1 < len(arg) and arg[arg.index('--gra')+1].endswith('.js') else max((f for f in (G+'/podglad/gra.out.js', G+'/podglad/calosc.out.js') if os.path.exists(f)), key=os.path.getmtime, default=G+'/podglad/gra.out.js')
     if not os.path.exists(g): raise SystemExit('BŁĄD: brak '+g+' (node gra/narzedzia/buduj_gre.mjs)')
-    shutil.copyfile(g, N+'/gra.js'); r = subprocess.run(['node', '--check', N+'/gra.js'], capture_output=True, text=True)
+    for _ in range(5):       # ktoś może właśnie budować grę
+        shutil.copyfile(g, N+'/gra.js'); r = subprocess.run(['node', '--check', N+'/gra.js'], capture_output=True, text=True)
+        if not r.returncode: break
+        time.sleep(2)
     if r.returncode or 'window.GRA=' not in czyt(N+'/gra.js'): raise SystemExit('BŁĄD: '+g+' jest niepełny (ktoś go właśnie buduje?) – spróbuj jeszcze raz')
     P = [f for f in sorted(os.listdir(G+'/preparaty')) if f.endswith('.webp')] if os.path.isdir(G+'/preparaty') else []
     if P: os.makedirs(N+'/preparaty'); [shutil.copyfile(G+'/preparaty/'+f, N+'/preparaty/'+f) for f in P]

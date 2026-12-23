@@ -909,8 +909,8 @@
     const uuid = _lut[d0 & 255] + _lut[d0 >> 8 & 255] + _lut[d0 >> 16 & 255] + _lut[d0 >> 24 & 255] + "-" + _lut[d1 & 255] + _lut[d1 >> 8 & 255] + "-" + _lut[d1 >> 16 & 15 | 64] + _lut[d1 >> 24 & 255] + "-" + _lut[d2 & 63 | 128] + _lut[d2 >> 8 & 255] + "-" + _lut[d2 >> 16 & 255] + _lut[d2 >> 24 & 255] + _lut[d3 & 255] + _lut[d3 >> 8 & 255] + _lut[d3 >> 16 & 255] + _lut[d3 >> 24 & 255];
     return uuid.toLowerCase();
   }
-  function clamp(value, min44, max46) {
-    return Math.max(min44, Math.min(max46, value));
+  function clamp(value, min45, max47) {
+    return Math.max(min45, Math.min(max47, value));
   }
   function euclideanModulo(n, m) {
     return (n % m + m) % m;
@@ -934,16 +934,16 @@
   function pingpong(x, length = 1) {
     return length - Math.abs(euclideanModulo(x, length * 2) - length);
   }
-  function smoothstep(x, min44, max46) {
-    if (x <= min44) return 0;
-    if (x >= max46) return 1;
-    x = (x - min44) / (max46 - min44);
+  function smoothstep(x, min45, max47) {
+    if (x <= min45) return 0;
+    if (x >= max47) return 1;
+    x = (x - min45) / (max47 - min45);
     return x * x * (3 - 2 * x);
   }
-  function smootherstep(x, min44, max46) {
-    if (x <= min44) return 0;
-    if (x >= max46) return 1;
-    x = (x - min44) / (max46 - min44);
+  function smootherstep(x, min45, max47) {
+    if (x <= min45) return 0;
+    if (x >= max47) return 1;
+    x = (x - min45) / (max47 - min45);
     return x * x * x * (x * (x * 6 - 15) + 10);
   }
   function randInt(low, high) {
@@ -978,16 +978,16 @@
     return Math.pow(2, Math.floor(Math.log2(value)));
   }
   function setQuaternionFromProperEuler(q, a, b, c, order) {
-    const cos45 = Math.cos;
-    const sin44 = Math.sin;
-    const c2 = cos45(b / 2);
-    const s2 = sin44(b / 2);
-    const c13 = cos45((a + c) / 2);
-    const s13 = sin44((a + c) / 2);
-    const c1_3 = cos45((a - c) / 2);
-    const s1_3 = sin44((a - c) / 2);
-    const c3_1 = cos45((c - a) / 2);
-    const s3_1 = sin44((c - a) / 2);
+    const cos46 = Math.cos;
+    const sin45 = Math.sin;
+    const c2 = cos46(b / 2);
+    const s2 = sin45(b / 2);
+    const c13 = cos46((a + c) / 2);
+    const s13 = sin45((a + c) / 2);
+    const c1_3 = cos46((a - c) / 2);
+    const s1_3 = sin45((a - c) / 2);
+    const c3_1 = cos46((c - a) / 2);
+    const s3_1 = sin45((c - a) / 2);
     switch (order) {
       case "XYX":
         q.set(c2 * s13, s2 * c1_3, s2 * s1_3, c2 * c13);
@@ -1588,9 +1588,9 @@
      * @param {Vector2} max - The maximum x and y values in the desired range.
      * @return {Vector2} A reference to this vector.
      */
-    clamp(min44, max46) {
-      this.x = clamp(this.x, min44.x, max46.x);
-      this.y = clamp(this.y, min44.y, max46.y);
+    clamp(min45, max47) {
+      this.x = clamp(this.x, min45.x, max47.x);
+      this.y = clamp(this.y, min45.y, max47.y);
       return this;
     }
     /**
@@ -1618,9 +1618,9 @@
      * @param {number} max - The maximum value the vector length will be clamped to.
      * @return {Vector2} A reference to this vector.
      */
-    clampLength(min44, max46) {
+    clampLength(min45, max47) {
       const length = this.length();
-      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min44, max46));
+      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min45, max47));
     }
     /**
      * The components of this vector are rounded down to the nearest integer value.
@@ -1940,9 +1940,9 @@
         let s = 1 - t;
         if (dot < 0.9995) {
           const theta = Math.acos(dot);
-          const sin44 = Math.sin(theta);
-          s = Math.sin(s * theta) / sin44;
-          t = Math.sin(t * theta) / sin44;
+          const sin45 = Math.sin(theta);
+          s = Math.sin(s * theta) / sin45;
+          t = Math.sin(t * theta) / sin45;
           x0 = x0 * s + x1 * t;
           y0 = y0 * s + y1 * t;
           z0 = z0 * s + z1 * t;
@@ -2093,14 +2093,14 @@
      */
     setFromEuler(euler, update = true) {
       const x = euler._x, y = euler._y, z = euler._z, order = euler._order;
-      const cos45 = Math.cos;
-      const sin44 = Math.sin;
-      const c1 = cos45(x / 2);
-      const c2 = cos45(y / 2);
-      const c3 = cos45(z / 2);
-      const s1 = sin44(x / 2);
-      const s2 = sin44(y / 2);
-      const s3 = sin44(z / 2);
+      const cos46 = Math.cos;
+      const sin45 = Math.sin;
+      const c1 = cos46(x / 2);
+      const c2 = cos46(y / 2);
+      const c3 = cos46(z / 2);
+      const s1 = sin45(x / 2);
+      const s2 = sin45(y / 2);
+      const s3 = sin45(z / 2);
       switch (order) {
         case "XYZ":
           this._x = s1 * c2 * c3 + c1 * s2 * s3;
@@ -2390,9 +2390,9 @@
       let s = 1 - t;
       if (dot < 0.9995) {
         const theta = Math.acos(dot);
-        const sin44 = Math.sin(theta);
-        s = Math.sin(s * theta) / sin44;
-        t = Math.sin(t * theta) / sin44;
+        const sin45 = Math.sin(theta);
+        s = Math.sin(s * theta) / sin45;
+        t = Math.sin(t * theta) / sin45;
         this._x = this._x * s + x * t;
         this._y = this._y * s + y * t;
         this._z = this._z * s + z * t;
@@ -2936,10 +2936,10 @@
      * @param {Vector3} max - The maximum x, y and z values in the desired range.
      * @return {Vector3} A reference to this vector.
      */
-    clamp(min44, max46) {
-      this.x = clamp(this.x, min44.x, max46.x);
-      this.y = clamp(this.y, min44.y, max46.y);
-      this.z = clamp(this.z, min44.z, max46.z);
+    clamp(min45, max47) {
+      this.x = clamp(this.x, min45.x, max47.x);
+      this.y = clamp(this.y, min45.y, max47.y);
+      this.z = clamp(this.z, min45.z, max47.z);
       return this;
     }
     /**
@@ -2968,9 +2968,9 @@
      * @param {number} max - The maximum value the vector length will be clamped to.
      * @return {Vector3} A reference to this vector.
      */
-    clampLength(min44, max46) {
+    clampLength(min45, max47) {
       const length = this.length();
-      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min44, max46));
+      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min45, max47));
     }
     /**
      * The components of this vector are rounded down to the nearest integer value.
@@ -5030,11 +5030,11 @@
      * @param {Vector4} max - The maximum x, y and z values in the desired range.
      * @return {Vector4} A reference to this vector.
      */
-    clamp(min44, max46) {
-      this.x = clamp(this.x, min44.x, max46.x);
-      this.y = clamp(this.y, min44.y, max46.y);
-      this.z = clamp(this.z, min44.z, max46.z);
-      this.w = clamp(this.w, min44.w, max46.w);
+    clamp(min45, max47) {
+      this.x = clamp(this.x, min45.x, max47.x);
+      this.y = clamp(this.y, min45.y, max47.y);
+      this.z = clamp(this.z, min45.z, max47.z);
+      this.w = clamp(this.w, min45.w, max47.w);
       return this;
     }
     /**
@@ -5064,9 +5064,9 @@
      * @param {number} max - The maximum value the vector length will be clamped to.
      * @return {Vector4} A reference to this vector.
      */
-    clampLength(min44, max46) {
+    clampLength(min45, max47) {
       const length = this.length();
-      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min44, max46));
+      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min45, max47));
     }
     /**
      * The components of this vector are rounded down to the nearest integer value.
@@ -8902,17 +8902,17 @@
     getHSL(target, colorSpace = ColorManagement.workingColorSpace) {
       ColorManagement.workingToColorSpace(_color.copy(this), colorSpace);
       const r = _color.r, g = _color.g, b = _color.b;
-      const max46 = Math.max(r, g, b);
-      const min44 = Math.min(r, g, b);
+      const max47 = Math.max(r, g, b);
+      const min45 = Math.min(r, g, b);
       let hue, saturation;
-      const lightness = (min44 + max46) / 2;
-      if (min44 === max46) {
+      const lightness = (min45 + max47) / 2;
+      if (min45 === max47) {
         hue = 0;
         saturation = 0;
       } else {
-        const delta = max46 - min44;
-        saturation = lightness <= 0.5 ? delta / (max46 + min44) : delta / (2 - max46 - min44);
-        switch (max46) {
+        const delta = max47 - min45;
+        saturation = lightness <= 0.5 ? delta / (max47 + min45) : delta / (2 - max47 - min45);
+        switch (max47) {
           case r:
             hue = (g - b) / delta + (g < b ? 6 : 0);
             break;
@@ -9695,10 +9695,10 @@
      * @param {Vector3} [min=(Infinity,Infinity,Infinity)] - A vector representing the lower boundary of the box.
      * @param {Vector3} [max=(-Infinity,-Infinity,-Infinity)] - A vector representing the upper boundary of the box.
      */
-    constructor(min44 = new Vector3(Infinity, Infinity, Infinity), max46 = new Vector3(-Infinity, -Infinity, -Infinity)) {
+    constructor(min45 = new Vector3(Infinity, Infinity, Infinity), max47 = new Vector3(-Infinity, -Infinity, -Infinity)) {
       this.isBox3 = true;
-      this.min = min44;
-      this.max = max46;
+      this.min = min45;
+      this.max = max47;
     }
     /**
      * Sets the lower and upper boundaries of this box.
@@ -9708,9 +9708,9 @@
      * @param {Vector3} max - The upper boundary of the box.
      * @return {Box3} A reference to this bounding box.
      */
-    set(min44, max46) {
-      this.min.copy(min44);
-      this.max.copy(max46);
+    set(min45, max47) {
+      this.min.copy(min45);
+      this.max.copy(max47);
       return this;
     }
     /**
@@ -9991,29 +9991,29 @@
      * @return {boolean} Whether the given plane intersects with this bounding box.
      */
     intersectsPlane(plane) {
-      let min44, max46;
+      let min45, max47;
       if (plane.normal.x > 0) {
-        min44 = plane.normal.x * this.min.x;
-        max46 = plane.normal.x * this.max.x;
+        min45 = plane.normal.x * this.min.x;
+        max47 = plane.normal.x * this.max.x;
       } else {
-        min44 = plane.normal.x * this.max.x;
-        max46 = plane.normal.x * this.min.x;
+        min45 = plane.normal.x * this.max.x;
+        max47 = plane.normal.x * this.min.x;
       }
       if (plane.normal.y > 0) {
-        min44 += plane.normal.y * this.min.y;
-        max46 += plane.normal.y * this.max.y;
+        min45 += plane.normal.y * this.min.y;
+        max47 += plane.normal.y * this.max.y;
       } else {
-        min44 += plane.normal.y * this.max.y;
-        max46 += plane.normal.y * this.min.y;
+        min45 += plane.normal.y * this.max.y;
+        max47 += plane.normal.y * this.min.y;
       }
       if (plane.normal.z > 0) {
-        min44 += plane.normal.z * this.min.z;
-        max46 += plane.normal.z * this.max.z;
+        min45 += plane.normal.z * this.min.z;
+        max47 += plane.normal.z * this.max.z;
       } else {
-        min44 += plane.normal.z * this.max.z;
-        max46 += plane.normal.z * this.min.z;
+        min45 += plane.normal.z * this.max.z;
+        max47 += plane.normal.z * this.min.z;
       }
-      return min44 <= -plane.constant && max46 >= -plane.constant;
+      return min45 <= -plane.constant && max47 >= -plane.constant;
     }
     /**
      * Returns `true` if the given triangle intersects with this bounding box.
@@ -13335,21 +13335,21 @@
         _worldScale.multiplyScalar(-_mvPosition.z);
       }
       const rotation = this.material.rotation;
-      let sin44, cos45;
+      let sin45, cos46;
       if (rotation !== 0) {
-        cos45 = Math.cos(rotation);
-        sin44 = Math.sin(rotation);
+        cos46 = Math.cos(rotation);
+        sin45 = Math.sin(rotation);
       }
       const center = this.center;
-      transformVertex(_vA$1.set(-0.5, -0.5, 0), _mvPosition, center, _worldScale, sin44, cos45);
-      transformVertex(_vB$1.set(0.5, -0.5, 0), _mvPosition, center, _worldScale, sin44, cos45);
-      transformVertex(_vC$1.set(0.5, 0.5, 0), _mvPosition, center, _worldScale, sin44, cos45);
+      transformVertex(_vA$1.set(-0.5, -0.5, 0), _mvPosition, center, _worldScale, sin45, cos46);
+      transformVertex(_vB$1.set(0.5, -0.5, 0), _mvPosition, center, _worldScale, sin45, cos46);
+      transformVertex(_vC$1.set(0.5, 0.5, 0), _mvPosition, center, _worldScale, sin45, cos46);
       _uvA$1.set(0, 0);
       _uvB$1.set(1, 0);
       _uvC$1.set(1, 1);
       let intersect2 = raycaster.ray.intersectTriangle(_vA$1, _vB$1, _vC$1, false, _intersectPoint);
       if (intersect2 === null) {
-        transformVertex(_vB$1.set(-0.5, 0.5, 0), _mvPosition, center, _worldScale, sin44, cos45);
+        transformVertex(_vB$1.set(-0.5, 0.5, 0), _mvPosition, center, _worldScale, sin45, cos46);
         _uvB$1.set(0, 1);
         intersect2 = raycaster.ray.intersectTriangle(_vA$1, _vC$1, _vB$1, false, _intersectPoint);
         if (intersect2 === null) {
@@ -13380,11 +13380,11 @@
       return data;
     }
   };
-  function transformVertex(vertexPosition, mvPosition, center, scale, sin44, cos45) {
+  function transformVertex(vertexPosition, mvPosition, center, scale, sin45, cos46) {
     _alignedPosition.subVectors(vertexPosition, center).addScalar(0.5).multiply(scale);
-    if (sin44 !== void 0) {
-      _rotatedPosition.x = cos45 * _alignedPosition.x - sin44 * _alignedPosition.y;
-      _rotatedPosition.y = sin44 * _alignedPosition.x + cos45 * _alignedPosition.y;
+    if (sin45 !== void 0) {
+      _rotatedPosition.x = cos46 * _alignedPosition.x - sin45 * _alignedPosition.y;
+      _rotatedPosition.y = sin45 * _alignedPosition.x + cos46 * _alignedPosition.y;
     } else {
       _rotatedPosition.copy(_alignedPosition);
     }
@@ -17870,9 +17870,9 @@
           const x0 = uvBuffer[i + 0];
           const x1 = uvBuffer[i + 2];
           const x2 = uvBuffer[i + 4];
-          const max46 = Math.max(x0, x1, x2);
-          const min44 = Math.min(x0, x1, x2);
-          if (max46 > 0.9 && min44 < 0.1) {
+          const max47 = Math.max(x0, x1, x2);
+          const min45 = Math.min(x0, x1, x2);
+          if (max47 > 0.9 && min45 < 0.1) {
             if (x0 < 0.2) uvBuffer[i + 0] += 1;
             if (x1 < 0.2) uvBuffer[i + 2] += 1;
             if (x2 < 0.2) uvBuffer[i + 4] += 1;
@@ -18445,19 +18445,19 @@
       }
       normals[0] = new Vector3();
       binormals[0] = new Vector3();
-      let min44 = Number.MAX_VALUE;
+      let min45 = Number.MAX_VALUE;
       const tx = Math.abs(tangents[0].x);
       const ty = Math.abs(tangents[0].y);
       const tz = Math.abs(tangents[0].z);
-      if (tx <= min44) {
-        min44 = tx;
+      if (tx <= min45) {
+        min45 = tx;
         normal.set(1, 0, 0);
       }
-      if (ty <= min44) {
-        min44 = ty;
+      if (ty <= min45) {
+        min45 = ty;
         normal.set(0, 1, 0);
       }
-      if (tz <= min44) {
+      if (tz <= min45) {
         normal.set(0, 0, 1);
       }
       vec.crossVectors(tangents[0], normal).normalize();
@@ -18598,12 +18598,12 @@
       let x = this.aX + this.xRadius * Math.cos(angle);
       let y = this.aY + this.yRadius * Math.sin(angle);
       if (this.aRotation !== 0) {
-        const cos45 = Math.cos(this.aRotation);
-        const sin44 = Math.sin(this.aRotation);
+        const cos46 = Math.cos(this.aRotation);
+        const sin45 = Math.sin(this.aRotation);
         const tx = x - this.aX;
         const ty = y - this.aY;
-        x = tx * cos45 - ty * sin44 + this.aX;
-        y = tx * sin44 + ty * cos45 + this.aY;
+        x = tx * cos46 - ty * sin45 + this.aX;
+        y = tx * sin45 + ty * cos46 + this.aY;
       }
       return point.set(x, y);
     }
@@ -18746,10 +18746,10 @@
         p3 = tmp;
       }
       if (this.curveType === "centripetal" || this.curveType === "chordal") {
-        const pow14 = this.curveType === "chordal" ? 0.5 : 0.25;
-        let dt0 = Math.pow(p0.distanceToSquared(p1), pow14);
-        let dt1 = Math.pow(p1.distanceToSquared(p2), pow14);
-        let dt2 = Math.pow(p2.distanceToSquared(p3), pow14);
+        const pow15 = this.curveType === "chordal" ? 0.5 : 0.25;
+        let dt0 = Math.pow(p0.distanceToSquared(p1), pow15);
+        let dt1 = Math.pow(p1.distanceToSquared(p2), pow15);
+        let dt2 = Math.pow(p2.distanceToSquared(p3), pow15);
         if (dt1 < 1e-4) dt1 = 1;
         if (dt0 < 1e-4) dt0 = dt1;
         if (dt2 < 1e-4) dt2 = dt1;
@@ -20843,19 +20843,19 @@
       }
       for (let i = 0; i <= segments; i++) {
         const phi = phiStart + i * inverseSegments * phiLength;
-        const sin44 = Math.sin(phi);
-        const cos45 = Math.cos(phi);
+        const sin45 = Math.sin(phi);
+        const cos46 = Math.cos(phi);
         for (let j = 0; j <= points.length - 1; j++) {
-          vertex2.x = points[j].x * sin44;
+          vertex2.x = points[j].x * sin45;
           vertex2.y = points[j].y;
-          vertex2.z = points[j].x * cos45;
+          vertex2.z = points[j].x * cos46;
           vertices.push(vertex2.x, vertex2.y, vertex2.z);
           uv.x = i / segments;
           uv.y = j / (points.length - 1);
           uvs.push(uv.x, uv.y);
-          const x = initNormals[3 * j + 0] * sin44;
+          const x = initNormals[3 * j + 0] * sin45;
           const y = initNormals[3 * j + 1];
-          const z = initNormals[3 * j + 0] * cos45;
+          const z = initNormals[3 * j + 0] * cos46;
           normals.push(x, y, z);
         }
       }
@@ -21599,11 +21599,11 @@
         const B = frames.binormals[i];
         for (let j = 0; j <= radialSegments; j++) {
           const v = j / radialSegments * Math.PI * 2;
-          const sin44 = Math.sin(v);
-          const cos45 = -Math.cos(v);
-          normal.x = cos45 * N3.x + sin44 * B.x;
-          normal.y = cos45 * N3.y + sin44 * B.y;
-          normal.z = cos45 * N3.z + sin44 * B.z;
+          const sin45 = Math.sin(v);
+          const cos46 = -Math.cos(v);
+          normal.x = cos46 * N3.x + sin45 * B.x;
+          normal.y = cos46 * N3.y + sin45 * B.y;
+          normal.z = cos46 * N3.z + sin45 * B.z;
           normal.normalize();
           normals.push(normal.x, normal.y, normal.z);
           vertex2.x = P2.x + radius * normal.x;
@@ -30960,10 +30960,10 @@
      * @param {Vector2} [min=(Infinity,Infinity)] - A vector representing the lower boundary of the box.
      * @param {Vector2} [max=(-Infinity,-Infinity)] - A vector representing the upper boundary of the box.
      */
-    constructor(min44 = new Vector2(Infinity, Infinity), max46 = new Vector2(-Infinity, -Infinity)) {
+    constructor(min45 = new Vector2(Infinity, Infinity), max47 = new Vector2(-Infinity, -Infinity)) {
       this.isBox2 = true;
-      this.min = min44;
-      this.max = max46;
+      this.min = min45;
+      this.max = max47;
     }
     /**
      * Sets the lower and upper boundaries of this box.
@@ -30973,9 +30973,9 @@
      * @param {Vector2} max - The upper boundary of the box.
      * @return {Box2} A reference to this bounding box.
      */
-    set(min44, max46) {
-      this.min.copy(min44);
-      this.max.copy(max46);
+    set(min45, max47) {
+      this.min.copy(min45);
+      this.max.copy(max47);
       return this;
     }
     /**
@@ -32130,34 +32130,34 @@
         _box.setFromObject(this.object);
       }
       if (_box.isEmpty()) return;
-      const min44 = _box.min;
-      const max46 = _box.max;
+      const min45 = _box.min;
+      const max47 = _box.max;
       const position = this.geometry.attributes.position;
       const array = position.array;
-      array[0] = max46.x;
-      array[1] = max46.y;
-      array[2] = max46.z;
-      array[3] = min44.x;
-      array[4] = max46.y;
-      array[5] = max46.z;
-      array[6] = min44.x;
-      array[7] = min44.y;
-      array[8] = max46.z;
-      array[9] = max46.x;
-      array[10] = min44.y;
-      array[11] = max46.z;
-      array[12] = max46.x;
-      array[13] = max46.y;
-      array[14] = min44.z;
-      array[15] = min44.x;
-      array[16] = max46.y;
-      array[17] = min44.z;
-      array[18] = min44.x;
-      array[19] = min44.y;
-      array[20] = min44.z;
-      array[21] = max46.x;
-      array[22] = min44.y;
-      array[23] = min44.z;
+      array[0] = max47.x;
+      array[1] = max47.y;
+      array[2] = max47.z;
+      array[3] = min45.x;
+      array[4] = max47.y;
+      array[5] = max47.z;
+      array[6] = min45.x;
+      array[7] = min45.y;
+      array[8] = max47.z;
+      array[9] = max47.x;
+      array[10] = min45.y;
+      array[11] = max47.z;
+      array[12] = max47.x;
+      array[13] = max47.y;
+      array[14] = min45.z;
+      array[15] = min45.x;
+      array[16] = max47.y;
+      array[17] = min45.z;
+      array[18] = min45.x;
+      array[19] = min45.y;
+      array[20] = min45.z;
+      array[21] = max47.x;
+      array[22] = min45.y;
+      array[23] = min45.z;
       position.needsUpdate = true;
       this.geometry.computeBoundingSphere();
     }
@@ -44723,8 +44723,8 @@ void main() {
   var GY = Float64Array.from({ length: 256 }, (_, i) => sin(H[i]) * 1.5);
   function szum(x, y, py2 = 256) {
     const i = floor(x), j = floor(y), u = x - i, v = y - j, a = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), i0 = PM[i & 255], i1 = PM[i + 1 & 255], j0 = (j % py2 + py2) % py2 & 255, j1 = ((j + 1) % py2 + py2) % py2 & 255;
-    const p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A = GX[p] * u + GY[p] * v, B = GX[q] * u1 + GY[q] * v, C11 = GX[r] * u + GY[r] * v1, D = GX[t] * u1 + GY[t] * v1, E2 = A + (B - A) * a;
-    return E2 + (C11 + (D - C11) * a - E2) * b;
+    const p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A = GX[p] * u + GY[p] * v, B = GX[q] * u1 + GY[q] * v, C12 = GX[r] * u + GY[r] * v1, D = GX[t] * u1 + GY[t] * v1, E2 = A + (B - A) * a;
+    return E2 + (C12 + (D - C12) * a - E2) * b;
   }
   function rowno(P2, krok) {
     const c = new CatmullRomCurve3(P2.map((p) => new Vector3(...p)), false, "centripetal");
@@ -44914,13 +44914,13 @@ void main() {
       return this.R0(s, th) * this.zw(s, th);
     }
     punkt(s, th, R2, o = new Vector3()) {
-      const c = cos(th), q = sin(th), i = 3 * this.ix(s), f2 = this._f, C11 = this.C, U = this.U, B = this.B;
-      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C11[i + k], C11[i + 3 + k], f2) - lerp2(U[i + k], U[i + 3 + k], f2) * c * R2 + lerp2(B[i + k], B[i + 3 + k], f2) * q * R2);
+      const c = cos(th), q = sin(th), i = 3 * this.ix(s), f2 = this._f, C12 = this.C, U = this.U, B = this.B;
+      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C12[i + k], C12[i + 3 + k], f2) - lerp2(U[i + k], U[i + 3 + k], f2) * c * R2 + lerp2(B[i + k], B[i + 3 + k], f2) * q * R2);
       return o;
     }
     xy(s, x, y, o = new Vector3()) {
-      const i = 3 * this.ix(s), f2 = this._f, C11 = this.C, U = this.U, B = this.B;
-      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C11[i + k], C11[i + 3 + k], f2) + lerp2(U[i + k], U[i + 3 + k], f2) * y + lerp2(B[i + k], B[i + 3 + k], f2) * x);
+      const i = 3 * this.ix(s), f2 = this._f, C12 = this.C, U = this.U, B = this.B;
+      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C12[i + k], C12[i + 3 + k], f2) + lerp2(U[i + k], U[i + 3 + k], f2) * y + lerp2(B[i + k], B[i + 3 + k], f2) * x);
       return o;
     }
     /** przekrój pionowy w x: podłoga (gora=false) albo sklepienie; zwraca y względem osi; this._th = kąt */
@@ -45123,7 +45123,7 @@ void main() {
     }
   } };
   function liczKafel(nazwa2) {
-    const { floor: floor17, sqrt: sqrt33, abs: abs40, min: min44, max: max46, sin: sin44, cos: cos45, hypot: hypot31, pow: pow14, PI: PI38 } = Math, TAU3 = 2 * PI38, cl2 = (x, a2 = 0, b = 1) => x < a2 ? a2 : x > b ? b : x, gl3 = (a2, b, x) => {
+    const { floor: floor17, sqrt: sqrt34, abs: abs41, min: min45, max: max47, sin: sin45, cos: cos46, hypot: hypot31, pow: pow15, PI: PI39 } = Math, TAU3 = 2 * PI39, cl2 = (x, a2 = 0, b = 1) => x < a2 ? a2 : x > b ? b : x, gl3 = (a2, b, x) => {
       x = cl2((x - a2) / (b - a2));
       return x * x * (3 - 2 * x);
     };
@@ -45150,10 +45150,10 @@ void main() {
       }
       for (let i = 0; i < 512; i++) PM2[i] = p[i & 255];
     }
-    const GX2 = Float64Array.from({ length: 256 }, (_, i) => cos45(H2[i]) * 1.5), GY2 = Float64Array.from({ length: 256 }, (_, i) => sin44(H2[i]) * 1.5);
+    const GX2 = Float64Array.from({ length: 256 }, (_, i) => cos46(H2[i]) * 1.5), GY2 = Float64Array.from({ length: 256 }, (_, i) => sin45(H2[i]) * 1.5);
     const szum3 = (x, y, py2 = 256) => {
-      const i = floor17(x), j = floor17(y), u = x - i, v = y - j, a2 = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), i0 = PM2[i & 255], i1 = PM2[i + 1 & 255], j0 = (j % py2 + py2) % py2 & 255, j1 = ((j + 1) % py2 + py2) % py2 & 255, p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A2 = GX2[p] * u + GY2[p] * v, B = GX2[q] * u1 + GY2[q] * v, C11 = GX2[r] * u + GY2[r] * v1, D = GX2[t] * u1 + GY2[t] * v1, E2 = A2 + (B - A2) * a2;
-      return E2 + (C11 + (D - C11) * a2 - E2) * b;
+      const i = floor17(x), j = floor17(y), u = x - i, v = y - j, a2 = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), i0 = PM2[i & 255], i1 = PM2[i + 1 & 255], j0 = (j % py2 + py2) % py2 & 255, j1 = ((j + 1) % py2 + py2) % py2 & 255, p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A2 = GX2[p] * u + GY2[p] * v, B = GX2[q] * u1 + GY2[q] * v, C12 = GX2[r] * u + GY2[r] * v1, D = GX2[t] * u1 + GY2[t] * v1, E2 = A2 + (B - A2) * a2;
+      return E2 + (C12 + (D - C12) * a2 - E2) * b;
     };
     const krata2 = (n, sd, waga = 1, roz = 0.86) => {
       const r = ziarno2(sd), K3 = [];
@@ -45165,7 +45165,7 @@ void main() {
         for (let j = cy - z; j <= cy + z; j++) {
           const fy = floor17(j / n) * n, w = (j - fy) * n, oy = fy - y;
           for (let i = cx - z; i <= cx + z; i++) {
-            const fx = floor17(i / n) * n, q = w + i - fx, ex = X[q] + fx - x, ey = Y[q] + oy, d2 = sqrt33(ex * ex + ey * ey) * J[q];
+            const fx = floor17(i / n) * n, q = w + i - fx, ex = X[q] + fx - x, ey = Y[q] + oy, d2 = sqrt34(ex * ex + ey * ey) * J[q];
             if (d2 < a2) {
               b = a2;
               a2 = d2;
@@ -45189,7 +45189,7 @@ void main() {
       }
       const g = (i, j) => h[(j + N4) % N4 * N4 + (i + N4) % N4];
       for (let j = 0; j < N4; j++) for (let i = 0; i < N4; i++) {
-        const x = (g(i - 1, j) - g(i + 1, j)) * sila * N4 / 512, y = (g(i, j - 1) - g(i, j + 1)) * sila * N4 / 512, l = 1 / sqrt33(x * x + y * y + 1), q = 4 * (j * N4 + i);
+        const x = (g(i - 1, j) - g(i + 1, j)) * sila * N4 / 512, y = (g(i, j - 1) - g(i, j + 1)) * sila * N4 / 512, l = 1 / sqrt34(x * x + y * y + 1), q = 4 * (j * N4 + i);
         d2[q] = (x * l * 0.5 + 0.5) * 255;
         d2[q + 1] = (y * l * 0.5 + 0.5) * 255;
         d2[q + 2] = cl2(g(i, j)) * 255;
@@ -45222,13 +45222,13 @@ void main() {
         D.szukaj(x * 26, y * 26, b);
         const t = cl2(1 - b.d1 / 0.66);
         o.a = b.id;
-        return 0.08 + 0.86 * pow14(t, 0.55);
+        return 0.08 + 0.86 * pow15(t, 0.55);
       }, 20);
     }
     if (nazwa2 == "wlokna") return mapa2(512, (x, y, o) => {
       const w = y + 0.035 * szum3(x * 4, y * 4, 4);
       let a2 = 0;
-      for (const [n, l, z] of [[14, 2, 0.5], [34, 3, 0.32], [70, 5, 0.18]]) a2 += z * (1 - abs40(szum3(x * l + n, w * n, n))) ** 2;
+      for (const [n, l, z] of [[14, 2, 0.5], [34, 3, 0.32], [70, 5, 0.18]]) a2 += z * (1 - abs41(szum3(x * l + n, w * n, n))) ** 2;
       o.a = cl2(0.5 + 0.5 * szum3(x * 5, y * 5, 5));
       return a2;
     }, 16);
@@ -45237,8 +45237,8 @@ void main() {
       const x = i / N3, y = j / N3, q = 4 * (j * N3 + i), f2 = (n, p) => szum3(x * n + p, y * n, n);
       d[q] = cl2(0.5 + 0.34 * f2(4, 0) + 0.2 * f2(9, 3) + 0.1 * f2(21, 1)) * 255;
       d[q + 1] = cl2(0.5 + 0.3 * f2(16, 5) + 0.25 * f2(40, 7)) * 255;
-      const wx = x + 0.05 * f2(5, 2) + 0.012 * f2(17, 6), wy = y + 0.05 * f2(5, 8) + 0.012 * f2(17, 1), v1 = 1 - abs40(szum3(wx * 5 + 2, wy * 5, 5)) * 13, v2 = (1 - abs40(szum3(wx * 12, wy * 12 + 5, 12)) * 9) * 0.55;
-      d[q + 2] = cl2(max46(v1, v2)) * 255;
+      const wx = x + 0.05 * f2(5, 2) + 0.012 * f2(17, 6), wy = y + 0.05 * f2(5, 8) + 0.012 * f2(17, 1), v1 = 1 - abs41(szum3(wx * 5 + 2, wy * 5, 5)) * 13, v2 = (1 - abs41(szum3(wx * 12, wy * 12 + 5, 12)) * 9) * 0.55;
+      d[q + 2] = cl2(max47(v1, v2)) * 255;
       A.szukaj((x + 0.03 * f2(6, 1)) * 6, (y + 0.03 * f2(6, 4)) * 6, a);
       d[q + 3] = cl2(1 - a.e * 3.2) ** 2 * 255;
     }
@@ -45425,6 +45425,8 @@ void main(){ vec3 V=normalize(cameraPosition-vP), N=normalize(vN), T=normalize(v
     m.frustumCulled = false;
     return m;
   }
+  var GLSL_USTAP = `float ustap(vec3 b, vec3 m, float H){ vec3 o=b+m*H*.55-cameraPosition, c=uGora*.55-cameraPosition; float t=clamp(dot(o,c)/max(dot(c,c),.01),0.,.90), d=length(o-c*t), z=max(0.,H-.35)*.5; return min(smoothstep(.30+z,.85+z,d),smoothstep(.55+z,1.30+z,length(o))); }
+`;
   function materialKosmkow(o = {}) {
     return new ShaderMaterial({
       uniforms: { ...W, uFale: { value: o.fale }, uK1: { value: kol(o.dol || "#b8434a") }, uK2: { value: kol(o.gora || "#ffc2a4") }, uZlot: { value: kol("#f3c35c") }, uNiv: { value: 1 } },
@@ -50848,14 +50850,14 @@ void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI
   var KOL = ["kanal", "odbytnica", "krete", "czcze", "okreznica", "katnica", "wyrostek", "dwunastnica", "dno-trzon", "odzwiernik", "wpust", "przelyk", "gardlo", "usta"];
   var NS = 'viewBox="-122 -1512 244 772" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"';
   var f = (v) => Math.round(v * 10) / 10;
-  function rysunek(kr6, razy = 1, min44 = 0) {
+  function rysunek(kr6, razy = 1, min45 = 0) {
     const kawalki = [];
     for (const [tor, a, b] of kr6.tory) {
       if (kr6.id == "gardlo" && tor != "p-gardlo") continue;
       const P2 = odcinekToru(tor, a, b).map((p) => rzut(p, tor));
       if (P2.length > 1) kawalki.push(P2);
     }
-    const [w0, w1] = GR[kr6.id].map((w) => Math.max(min44, w * razy)), rys = (kl, dod2) => kawalki.map((P2) => {
+    const [w0, w1] = GR[kr6.id].map((w) => Math.max(min45, w * razy)), rys = (kl, dod2) => kawalki.map((P2) => {
       if (Math.abs(w0 - w1) < 2) return `<polyline class="${kl}" points="${P2.map((p) => f(p[0]) + "," + f(p[1])).join(" ")}" stroke-width="${f((w0 + w1) / 2 + dod2)}"/>`;
       return P2.slice(1).map((p, i) => `<line class="${kl}" x1="${f(P2[i][0])}" y1="${f(P2[i][1])}" x2="${f(p[0])}" y2="${f(p[1])}" stroke-width="${f(w0 + (w1 - w0) * (i + 0.5) / (P2.length - 1) + dod2)}"/>`).join("");
     }).join("");
@@ -51794,8 +51796,8 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
               per[i] = per[j];
               per[j] = t;
             }
-            const mk = (T, C11, nor) => {
-              const t = new C11(4 * n_);
+            const mk = (T, C12, nor) => {
+              const t = new C12(4 * n_);
               for (let i = 0; i < n_; i++) for (let y = 0; y < 4; y++) t[4 * i + y] = T[4 * per[i] + y];
               return new InstancedBufferAttribute(t, 4, nor);
             }, B = [mk(a0, Float32Array), mk(a1, Float32Array), mk(a2, Float32Array), mk(a3, Int8Array, true)], kula2 = new Sphere(V(), sqrt3(rad) + kk);
@@ -52129,7 +52131,8 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
   function materialPalcow(o = {}) {
     const m1 = new ShaderMaterial({
       uniforms: { ...W, uFale: { value: o.fale }, uA1: { value: kol2(o.dol || "#a02a3e") }, uA2: { value: kol2(o.gora || "#ff9e8a") }, uB1: { value: kol2(o.dol2 || o.dol || "#a02a3e") }, uB2: { value: kol2(o.gora2 || o.gora || "#ff9e8a") }, uS: { value: new Vector2(...o.s || [0, 1]) }, uSzer: { value: 1 } },
-      vertexShader: GLSL_ODK + `uniform vec3 uMask; uniform float uCzas,uSzer; attribute vec4 aI0,aI1,aI2,aI3; varying vec3 vP,vN; varying vec4 vI; varying float vS,vA0; varying vec3 vK;
+      vertexShader: GLSL_ODK + `uniform vec3 uGora;
+` + GLSL_USTAP + `uniform vec3 uMask; uniform float uCzas,uSzer; attribute vec4 aI0,aI1,aI2,aI3; varying vec3 vP,vN; varying vec4 vI; varying float vS,vA0; varying vec3 vK;
 float prof(float t,float k){ float p=k<0.?mix(6.5,5.,-k):mix(6.5,4.2,k); float c=sqrt(max(0.,1.-pow(t,p))); return c*(1.+.42*exp(-t*9.))*(k>0.?mix(1.,.76+.42*t,k):1.); }
 #ifdef TARCZA
 varying vec4 vQ; varying vec3 vBok,vD2,vV0,vNn,vB0; varying float vHH;
@@ -52138,10 +52141,10 @@ void main(){ float t=position.y,k=aI3.w,pch,los=fract(aI2.y); vA0=floor(aI2.y)/3
  float lis=max(0.,-k), ax=1.+.75*lis, az=1.-.52*lis, h=aI1.w,w=aI0.w*.5*uSzer; float r=prof(t,k), dr=(prof(min(1.,t+.012),k)-prof(max(0.,t-.012),k))/.024; float fd=1.+.05*sin(t*34.+aI2.x*9.)*smoothstep(.05,.3,t)*smoothstep(1.,.8,t);
  float gn=(los-.5)*.5; vec3 p=baza+(X*position.x*ax+Z*position.z*az)*w*r*fd+n*t*h+X*gn*t*t*h*.5; vec2 q0=normalize(position.xz+1e-5); vec3 N=t>.995?n:normalize(X*q0.x/ax+Z*q0.y/az-n*dr*w/h*.9);
  vec4 b=modelMatrix*vec4(baza,1.),q=modelMatrix*vec4(p,1.); mat3 m3=mat3(modelMatrix); vec3 m=normalize(m3*n); float H=length(m3*n)*h; float fa=aI2.x*3.+dot(b.xyz,vec3(.9,.7,.8));
- vec3 od=normalize(m3*X)*sin(uCzas*1.5+fa)*.09+normalize(m3*Z)*cos(uCzas*1.1+fa*1.7)*.07; vec3 d=b.xyz-uMask; d-=m*dot(d,m); float l=length(b.xyz-uMask),nac=smoothstep(1.05,.25,l); vec3 odn=normalize(d+1e-4)*nac*1.1; od+=odn; vec3 cm=-cameraPosition; float cl_=max(dot(cm,cm),.01),cq=clamp(dot(b.xyz+m*.3-cameraPosition,cm)/cl_,0.,.86); float cd=length(b.xyz+m*.3-cameraPosition-cm*cq); float niz=smoothstep(1.15,.35,cd)*.62*smoothstep(.34,.66,H); h*=1.; q.xyz-=m*H*t*niz; float dal=length(b.xyz-cameraPosition); q.xyz-=m*H*t*smoothstep(11.,19.5,dal)*.9; float skr=.06*sin(uCzas*2.1+fa*2.3); q.xyz+=(od*t*t-m*(nac*t*t*.42+skr*t))*H;
+ vec3 od=normalize(m3*X)*sin(uCzas*1.5+fa)*.09+normalize(m3*Z)*cos(uCzas*1.1+fa*1.7)*.07; vec3 d=b.xyz-uMask; d-=m*dot(d,m); float l=length(b.xyz-uMask),nac=smoothstep(1.05,.25,l); vec3 odn=normalize(d+1e-4)*nac*1.1; od+=odn; float niz=(1.-ustap(b.xyz,m,H))*.95; h*=1.; q.xyz-=m*H*t*niz; float dal=length(b.xyz-cameraPosition); q.xyz-=m*H*t*smoothstep(11.,19.5,dal)*.9; float skr=.06*sin(uCzas*2.1+fa*2.3); q.xyz+=(od*t*t-m*(nac*t*t*.42+skr*t))*H;
  vP=q.xyz; vN=normalize(m3*N+od*.5*t); vI=vec4(t,los,aI2.x,nac); vS=aI2.w; vK=vec3(q0,h/max(w,1e-4));
 #ifdef TARCZA
- { float sk=length(m3*n), r=w*sk*(k>0.?mix(1.,1.08,k):1.-.18*k), Hs=H*(1.-niz)*(1.-nac*.85)*(1.-smoothstep(12.,20.5,dal)*.85); vec3 sz=b.xyz+m*Hs+(od-odn*.8)*H*(1.-nac*.6)+normalize(m3*X)*gn*H*.5, os=sz-b.xyz; float HH=max(length(os),1e-3); vec3 nn=os/HH; r=min(r,HH*.62); float rc=r*.84; vec3 a1=nn*(HH-rc), V0=normalize(cameraPosition-b.xyz-a1*.6), a2=a1-V0*dot(a1,V0); float L2=length(a2); vec3 d2=L2>1e-4?a2/L2:normalize(cross(V0,vec3(.31,.83,.47))), bo=cross(d2,V0); float y=mix(-r*1.15,L2+rc,position.y); vec3 p=b.xyz+d2*y+bo*position.x*r*1.24+V0*r*.4; vQ=vec4(position.x*r*1.24,y,L2,r); vBok=bo; vD2=d2; vV0=V0; vNn=nn; vB0=b.xyz; vHH=HH; vP=p; q=vec4(p,1.); }
+ { float sk=length(m3*n), r=w*sk*(k>0.?mix(1.,1.08,k):1.-.18*k), Hs=H*(1.-niz)*(1.-nac*.85)*(1.-smoothstep(12.,20.5,dal)*.85); vec3 sz=b.xyz+m*Hs+(od-odn*.8)*H*(1.-nac*.6)+normalize(m3*X)*gn*H*.5, os=sz-b.xyz; float HH=max(length(os),1e-3); vec3 nn=os/HH; r*=1.-niz*.55; r=min(r,HH*.62); float rc=r*.84; vec3 a1=nn*(HH-rc), V0=normalize(cameraPosition-b.xyz-a1*.6), a2=a1-V0*dot(a1,V0); float L2=length(a2); vec3 d2=L2>1e-4?a2/L2:normalize(cross(V0,vec3(.31,.83,.47))), bo=cross(d2,V0); float y=mix(-r*1.15,L2+rc,position.y); vec3 p=b.xyz+d2*y+bo*position.x*r*1.24+V0*r*.4; vQ=vec4(position.x*r*1.24,y,L2,r); vBok=bo; vD2=d2; vV0=V0; vNn=nn; vB0=b.xyz; vHH=HH; vP=p; q=vec4(p,1.); }
 #endif
  gl_Position=projectionMatrix*viewMatrix*q; }`,
       fragmentShader: GLSL_SW + `uniform vec3 uA1,uA2,uB1,uB2; uniform vec2 uS; varying vec3 vP,vN; varying vec4 vI; varying float vS,vA0; varying vec3 vK;
@@ -52224,11 +52227,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     return g;
   };
   function kule(lista2, o = {}) {
-    const kul = kwadrat(), n = lista2.length, C11 = new Float32Array(3 * n), J = new Float32Array(3 * n), D = new Float32Array(4 * n), M2 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), rn = ziarno(o.los || 5);
+    const kul = kwadrat(), n = lista2.length, C12 = new Float32Array(3 * n), J = new Float32Array(3 * n), D = new Float32Array(4 * n), M2 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), rn = ziarno(o.los || 5);
     const im = new InstancedMesh(kul, o.mat || materialKul(o), n);
     lista2.forEach((k, i) => {
       const t = { ...KOMORKI[k.t], ...k.inne || {} }, c = barwa(t.c), j = barwa(t.j), ja = 0.9 + 0.2 * rn();
-      C11.set(c.map((x) => x * ja), 3 * i);
+      C12.set(c.map((x) => x * ja), 3 * i);
       J.set(j, 3 * i);
       D.set([rn(), t.rj, t.zi, t.prz ?? 0.08], 4 * i);
       if (k.q) Q.copy(k.q);
@@ -52236,7 +52239,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       M2.compose(k.p, Q, new Vector3(k.r * (k.sp?.[0] ?? 1), k.r * (k.sp?.[1] ?? 1), k.r * (k.sp?.[2] ?? 1)));
       im.setMatrixAt(i, M2);
     });
-    kul.setAttribute("aC", new InstancedBufferAttribute(C11, 3));
+    kul.setAttribute("aC", new InstancedBufferAttribute(C12, 3));
     kul.setAttribute("aJ", new InstancedBufferAttribute(J, 3));
     kul.setAttribute("aD", new InstancedBufferAttribute(D, 4));
     im.computeBoundingSphere();
@@ -52371,9 +52374,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var MIARA = 4.6;
   var TYPY = `q.k=vec3(1.,.66,.50); q.j=vec3(.46,.20,.56); q.z=vec3(1.,.90,.70); q.gj=.42; q.rj=.46; q.zi=.30; q.sw=.07; q.rs=.55; if(id>.90){ q.k=vec3(1.,.78,.52); q.sw=.12; } if(i2>.93){ q.j=vec3(.34,.16,.62); q.rj=.52; }`;
   function materialZolci(o = {}) {
-    return materialSciany({ ...o, kafel: "dolki", skala: 0.17, sila: 0.34, dziury: true, zmienne: { tKom: { value: kafle.komorki() }, uBrz: { value: V2(1, 0.7, 0.5) }, uKaf: { value: 18 }, uDal: { value: new Vector4(1, 0.6, 0.4, 0) }, uKon: { value: new Vector2(1e6, 1e6) }, uPor: { value: 0 }, ...o.zmienne || {} }, funkcje: GLSL_KOM(TYPY) + "uniform float uPor;", tresc: `
+    return materialSciany({ ...o, kafel: "dolki", skala: 0.345, sila: 0.26, dziury: true, zmienne: { tKom: { value: kafle.komorki() }, uBrz: { value: V2(1, 0.7, 0.5) }, uKaf: { value: 18 }, uDal: { value: new Vector4(1, 0.6, 0.4, 0) }, uKon: { value: new Vector2(1e6, 1e6) }, uPor: { value: 0 }, ...o.zmienne || {} }, funkcje: GLSL_KOM(TYPY) + "uniform float uPor;", tresc: `
  float zl=vMix.a, ln=vMix.r*14., wid=smoothstep(2.4,4.6,exp2(8.6-ln)); // im mniej kom\xF3rek na obwodzie, tym s\u0105 wi\u0119ksze
- float gz=mix(1.,smoothstep(.10,.55,t.b),smoothstep(16.,5.,odl)*(1.-wid)*(1.-zl*.6)); vec3 zlo=vec3(.96,.62,.10); alb*=.84+.30*r.r; alb=mix(alb*vec3(.80,.48,.42),alb*1.06,gz); alb=mix(alb,alb*vec3(1.05,1.02,.92),smoothstep(.45,.75,r2.g)*.35); alb=mix(alb,alb*vec3(.98,.55,.50),r2.b*.38*(1.-zl)*(1.-wid)); mokro*=1.05; prze*=.9; Nw=normalize(mix(Nw,normalize(vN),.75));
+ float gz=mix(1.,smoothstep(.10,.55,t.b),smoothstep(13.,3.,odl)*(1.-wid)*(1.-zl*.6)*.8); vec3 zlo=vec3(.96,.62,.10); alb*=.84+.30*r.r; alb=mix(alb*vec3(.80,.48,.42),alb*1.06,gz); alb=mix(alb,alb*vec3(1.05,1.02,.92),smoothstep(.45,.75,r2.g)*.35); alb=mix(alb,alb*vec3(.98,.55,.50),r2.b*.38*(1.-zl)*(1.-wid)); mokro*=1.05; prze*=.9; Nw=normalize(mix(Nw,normalize(vN),.88));
  // drobna mozaika nab\u0142onka ju\u017C z daleka
  { float ln2=max(ln,5.2); float j=floor(ln2-3.32), n0=10.*exp2(j), f=smoothstep(.55,.95,fract(ln2-3.32)); vec3 a1=alb,N1=N,W1=Nw; float o1=ao,m1=mokro,p1=prze,s1=0.; float ws=smoothstep(8.4,6.0,ln2);
   if(ws>.01){ float sk=n0*1.8/uObw; komorki(vUv.xy*sk,vUv.z,-999.,V,T,B,N1,W1,a1,o1,m1,p1,s1); if(f>.01&&f<.99){ vec3 a2=alb,N2=N,W2=Nw; float o2=ao,m2=mokro,p2=prze,s2=0.; komorki(vUv.xy*sk*2.,vUv.z,-999.,V,T,B,N2,W2,a2,o2,m2,p2,s2); a1=mix(a1,a2,f); N1=normalize(mix(N1,N2,f)); W1=normalize(mix(W1,W2,f)); o1=mix(o1,o2,f); m1=mix(m1,m2,f); p1=mix(p1,p2,f); s1=mix(s1,s2,f); }
@@ -52577,7 +52580,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       m[1] *= 1 - 0.45 * t;
     },
     material: (o) => materialZolci(o),
-    karty: [{ karta: "k-16-przewody-lacza-sie", u: 0.7, th: 0.8 }, { karta: "k-16-rak-watroby", u: 0.4, th: -0.8 }],
+    karty: [{ karta: "k-16-przewody-lacza-sie", u: 0.72, th: 0.8 }, { karta: "k-16-rak-watroby", u: 0.3, th: -0.8 }],
     wejscia: [],
     zapis: [{ u: 0.55, th: 0, n: "w g\u0142\u0119bi w\u0105troby" }],
     groza: []
@@ -52692,7 +52695,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     nastroj: { uMgla: "#d08634", uGlow: "#d8a850", uGest: 0.026, uNieboG: "#ffe2ac", uNieboD: "#8c4422", uKolKlucz: "#fff0c4", uKolLat: "#ffd68a", uWodaK: "#c98a14" },
     relief(s, th, w) {
       const [a, b] = siatka(s, th, w), f2 = lerp2(1, 0.55, gl(1, 0.2, abs9(kr3(th)))) * gl(0, 0.12, w.u), k = w.k;
-      return k * f2 * (1.05 * a + 0.4 * b) + k * 0.1 * szum(s / (k * 0.8), th * 20 / TAU, 20);
+      return k * f2 * gl(0, 0.16, w.u) * (1.05 * a + 0.4 * b) + k * 0.1 * szum(s / (k * 0.8), th * 20 / TAU, 20);
     },
     barwa(s, th, i, k, m, w) {
       const g = cl(0.42 - i.zag * 1.1), t = gl(0.8, 1, w.u);
@@ -52709,9 +52712,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       m[3] = t;
     },
     material: (o) => materialSciany({ ...o, plyn: true, kafel: "pola", skala: 0.3, sila: 0.55, rowek: "#8a4a1c", def: { DZIURY: 1 }, zmienne: { uCck, uWodaP, uKat }, funkcje: "uniform float uCck,uWodaP,uKat; float swP;", tresc: `
- float gz=smoothstep(.12,.62,t.b); vec4 r3=texture2D(tRozne,vUv.xy*vec2(.30,7.)*uO); alb*=mix(.82,1.10,gz); alb*=.82+.34*r.r; float bl=smoothstep(9.,2.5,odl);
+ float bieg=smoothstep(1.5,13.,vUv.z); N=normalize(mix(normalize(vN),N,bieg)); float gz=mix(.8,smoothstep(.12,.62,t.b),bieg); vec4 r3=texture2D(tRozne,vUv.xy*vec2(.30,7.)*uO); alb*=mix(.82,1.10,gz); alb*=.82+.34*r.r; float bl=smoothstep(9.,2.5,odl);
  // naczynia blaszki w\u0142a\u015Bciwej prze\u015Bwituj\u0105 przez nab\u0142onek; po posi\u0142ku nios\u0105 cholecystokinin\u0119
- float na=smoothstep(.30,.75,r2.b)*(1.-vMix.r*.6); alb=mix(alb,alb*vec3(.92,.42,.36),na*.55); float imp=pow(max(0.,sin(vUv.x*.55+vUv.y*.35-uCzas*3.4)),14.); swP=na*imp*uCck*1.8;
+ float na=smoothstep(.30,.75,r2.b)*(1.-vMix.r*.6)*bieg; alb=mix(alb,alb*vec3(.92,.42,.36),na*.55); float imp=pow(max(0.,sin(vUv.x*.55+vUv.y*.35-uCzas*3.4)),14.); swP=na*imp*uCck*3.6;
  // wysoki nab\u0142onek: aksamit z drobnych kom\xF3rek na grzbietach fa\u0142d\xF3w, z bliska wida\u0107 ich szczyty; woda odchodzi mi\u0119dzy kom\xF3rkami jako ch\u0142odne iskry
  float ks=smoothstep(.35,.62,texture2D(tRozne,vUv.xy*vec2(.62,13.)*uO).g); alb=mix(alb,alb*1.16+vec3(.03,.02,0.),ks*bl*.5); float isk=smoothstep(.66,.74,texture2D(tRozne,vUv.xy*vec2(.41,9.)*uO+vec2(0.,uCzas*.012)).g)*bl; alb=mix(alb,vec3(.78,.93,1.),isk*uWodaP*.55); swP+=isk*uWodaP*.35; mokro=1.15; ao*=mix(.90,1.03,gz); prze*=.9;`, po: `c+=(swP>1.?vec3(1.,.72,.62):vec3(1.,.80,.62))*swP*.55;` }),
     plyn: { barwa: "#d99a18", poziom: (s, w) => lerp2(-0.2, 0.12, uKat.value * 0) * w.rm * gl(0, 0.1, w.u) * gl(1.06, 0.72, w.u) - w.r * lerp2(0, 0.9, gl(0.7, 0.9, w.u)) },
@@ -52731,7 +52734,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return { rysuj(e2, s0) {
         const t = e2.S.t, k = ru.skala(cl(s0, 6, 72)), aw = uWodaP.value * gl(84, 74, s0), ac = uCck.value;
         F2.forEach((f2, i) => {
-          const s = os(s0, f2[0], k), w = s > 5 && s < 70, u = (t * 0.13 * f2[4] + f2[2]) % 1, R0 = w ? ru.promien(s) : 1, th = w ? f2[1] * (Math.PI - Math.acos(cl(ru.plyn(s) / R0, -0.98, 0.98)) - 0.1 - f2[3] * 0.55) : 0, q = u * u;
+          const s = os(s0, f2[0], k), w = s > 5 && s < 70, u = (t * 0.13 * f2[4] + f2[2]) % 1, R02 = w ? ru.promien(s) : 1, th = w ? f2[1] * (Math.PI - Math.acos(cl(ru.plyn(s) / R02, -0.98, 0.98)) - 0.1 - f2[3] * 0.55) : 0, q = u * u;
           let d = 0;
           if (w && aw > 0.02) {
             const R2 = ru.R(s, th);
@@ -52745,8 +52748,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             const a = f2[1] * (0.5 + f2[3] * 2.5) + 0.3 * sin8(t + i), s2 = os(s0, f2[0] - t * 0.09 * f2[4], k);
             if (s2 > 5 && s2 < 70) {
               const R2 = ru.R(s2, a);
-              ru.punkt(s2, a, R2 - 0.16 * k, p);
-              d = k * 0.15 * f2[4] * ac;
+              ru.punkt(s2, a, R2 - 0.24 * k, p);
+              d = k * 0.27 * f2[4] * ac;
             }
           }
           M2.compose(p, Q, z.set(d, d, d));
@@ -53000,7 +53003,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       w.x = p.x;
       w.y = p.y;
       if (w.s < 1 || w.s > L - 1) return false;
-      if (ru.wciagnij(w, 1.9, 0.55 + q * 0.32) < 0) return false;
+      if (F2(w.s, w.x) < -1.5 || ru.wciagnij(w, 3.1, 0.36 + q * 0.16) < 0) return false;
       const f2 = F2(w.s, w.x), y = yc(w.s, w.x), lo = y - dolH(f2) + 0.3, hi = y + goraH(f2, cent(w.s, w.x)) - 0.3;
       if (hi - lo < 0.4) return false;
       w.y = cl(w.y, lo, hi);
@@ -53037,7 +53040,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     if (!jest) return null;
     const D = N3.G3.filter((d) => d.P.some((p) => p[0] > s0 - 5 && p[0] < s0 + KAF + 5 && p[2] > x0 - 5 && p[2] < x0 + KAF + 5));
     for (const d of D) hi = max11(hi, d.P[2][1] + d.rho);
-    lo -= 1.6 * H2;
+    lo = (floor8(lo / H2) - 2) * H2;
     const ny = ceil2((hi + 1.6 * H2 - lo) / H2) + 1, g3 = new Float32Array(m * m * ny);
     const seg3 = (d, s, y, x) => {
       let v2 = -99;
@@ -53111,13 +53114,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }, k_ = [1, 1, 1], m_ = [0, 1, 0.7, 0], nn = new Vector3();
     for (let i = 0; i < nv; i++) {
       if (i % 160 == 159) yield;
-      let s = P2[3 * i], y = P2[3 * i + 1], x = P2[3 * i + 2], a = 0, b = 0, c = 0;
+      let s = P2[3 * i], y = P2[3 * i + 1], x = P2[3 * i + 2], a = 0, b = 0, c = 0, stro = 1;
       for (let t2 = 0; t2 < 2; t2++) {
         const e2 = 0.3, g = G_(s, y, x);
         a = (G_(s + e2, y, x) - G_(s - e2, y, x)) / (2 * e2);
         b = (G_(s, y + e2, x) - G_(s, y - e2, x)) / (2 * e2);
         c = (G_(s, y, x + e2) - G_(s, y, x - e2)) / (2 * e2);
         const l = a * a + b * b + c * c;
+        stro = l;
         if (!t2 && l > 0.3) {
           const w = cl(g / l, -0.12, 0.12);
           s -= a * w;
@@ -53126,7 +53130,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         }
       }
       nn.set(c, b, -a).normalize();
-      const nac = N3.naczynie(s, x), h_ = hep3(x - nn.x * 0.9, y - nn.y * 0.9, -s - nn.z * 0.9), t = cl(h_.e / 0.5), wy = (t * t * (3 - 2 * t) * 0.62 - 0.3) * (1 - nac * 0.85);
+      const nac = N3.naczynie(s, x), h_ = hep3(x - nn.x * 0.9, y - nn.y * 0.9, -s - nn.z * 0.9), t = cl(h_.e / 0.5), wy = (t * t * (3 - 2 * t) * 0.62 - 0.3) * (1 - nac * 0.85) * gl(0.4, 3, stro);
       x += nn.x * wy;
       y += nn.y * wy;
       s -= nn.z * wy;
@@ -53169,15 +53173,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
  float zi=smoothstep(.46,.62,z2.g); vec3 a=alb*(.84+.30*zz.r); a=mix(a,a*vec3(1.05,.80,.74),zi*.45); a=mix(a,vec3(.74,.46,.78),smoothstep(.54,.68,z2.r)*(1.-smoothstep(.15,.6,st))*.38); a=mix(a,vec3(1.,.90,.80),smoothstep(.58,.70,z2.r)*smoothstep(.45,.9,st)*.40);
  float od=fract(id*17.3); a*=.90+.22*od;
  // j\u0105dro (co czwarta kom\xF3rka ma dwa) \u2013 prawdziwa kula w g\u0142\u0119bi \u015Bciany
- { vec3 D=-V, q1=normalize(vec3(fract(id*7.7),fract(id*13.1),fract(id*23.9))-.5); float dwa=step(.72,fract(id*5.3)); for(int i=0;i<2;i++){ vec3 o=c1+q1*(dwa>.5?(i==0?1.12:-1.12):0.); if(i==1&&dwa<.5) break; float r_=mix(1.18,.98,dwa), b=dot(o-P,D), q=dot(o-P,o-P)-b*b; if(q<r_*r_){ float t=b-sqrt(r_*r_-q); if(t>-.8){ vec3 n=(P+D*t-o)/r_; float k_=exp(-max(t,0.)*.17)*(1.-na); float ch=.74+.5*smoothstep(.4,.7,texture2D(tRozne,n.xy*.34+id).g); vec3 jc=vec3(.50,.24,.62)*ch*(.70+.5*max(dot(n,-D),0.)); float br=smoothstep(0.,.30,sqrt(r_*r_-q)); jc=mix(vec3(.80,.56,.80),jc,smoothstep(.1,.5,br)); jc=mix(jc,vec3(.26,.08,.40),smoothstep(.90,.95,dot(n,normalize(-D+q1*.4)))); a=mix(a,jc,br*k_*.92); } } } }
+ { vec3 D=-V, q1=normalize(vec3(fract(id*7.7),fract(id*13.1),fract(id*23.9))-.5); float dwa=step(.72,fract(id*5.3)); for(int i=0;i<2;i++){ vec3 o=c1+q1*(dwa>.5?(i==0?.98:-.98):0.); if(i==1&&dwa<.5) break; float r_=mix(1.12,.86,dwa), b=dot(o-P,D), q=dot(o-P,o-P)-b*b; if(q<r_*r_){ float t=b-sqrt(r_*r_-q); if(t>-.8){ vec3 n=(P+D*t-o)/r_; float k_=exp(-max(t,0.)*.17)*(1.-na)*smoothstep(.0,.10,e); float ch=.74+.5*smoothstep(.4,.7,texture2D(tRozne,n.xy*.34+id).g); vec3 jc=vec3(.50,.24,.62)*ch*(.70+.5*max(dot(n,-D),0.)); float br=smoothstep(0.,.30,sqrt(r_*r_-q)); jc=mix(vec3(.80,.56,.80),jc,smoothstep(.1,.5,br)); jc=mix(jc,vec3(.26,.08,.40),smoothstep(.90,.95,dot(n,normalize(-D+q1*.4)))); a=mix(a,jc,br*k_*.92); } } } }
  // granica kom\xF3rek i \u2013 g\u0142\u0119biej, wzd\u0142u\u017C promienia \u2013 kanalik \u017C\xF3\u0142ciowy: zielonoz\u0142ota nitka, w kt\xF3rej porcje \u017C\xF3\u0142ci p\u0142yn\u0105 ku przestrzeni wrotnej
- float mk=smoothstep(.015,.085,e); a=mix(a*vec3(.62,.30,.38),a,mix(1.,mk,1.-na)); ao*=mix(1.,mix(.62,1.,smoothstep(0.,.22,e)),1.-na); vec3 c2; float i2; vec4 h2=hep3(tKom,P-N*.7-V*1.15,c2,i2); float kan=smoothstep(.060,.018,h2.y)*(1.-na)*bl; float R_=length(P.xz-vec2(0.,-${S0.toFixed(1)})); float por=.35+.65*pow(.5+.5*sin(R_*1.15-uCzas*2.6+i2*3.),3.); a=mix(a,vec3(.62,.78,.20),kan*.72); swW+=kan*por*.62;
+ float mk=smoothstep(.015,.085,e); a=mix(a*vec3(.62,.30,.38),a,mix(1.,mk,1.-na)); ao*=mix(1.,mix(.62,1.,smoothstep(0.,.22,e)),1.-na); vec3 c2; float i2; vec4 h2=hep3(tKom,P-N*.7-V*1.15,c2,i2); float kan=smoothstep(.036,.010,h2.y)*(1.-na)*bl; float R_=length(P.xz-vec2(0.,-${S0.toFixed(1)})); float por=.35+.65*pow(.5+.5*sin(R_*1.15-uCzas*2.6+i2*3.),3.); a=mix(a,vec3(.52,.74,.14),kan*.80); swW+=kan*por*.50;
  // \u015Br\xF3db\u0142onek: cienka b\u0142ona z sitowatymi polami okienek
  vec4 pr=tri(tPor,P*.28,w3); float pole=smoothstep(.50,.62,tri(tRozne,P*.075+.3,w3).g), ok=smoothstep(.35,.75,pr.a)*pole*smoothstep(9.,3.,odl); vec3 ve=mix(vec3(1.,.80,.72),vec3(.86,.76,.94),na); a=mix(a,ve*(.75+.4*zz.g),(.20+.62*na)*(1.-ok*.9)); a=mix(a,a*vec3(1.16,1.06,.98),ok*.6*(1.-na)); ao*=1.-.22*ok; N=normalize(N+(tri(tPor,P*.28,w3).xyz-.5)*.22*pole*smoothstep(9.,3.,odl)); Nw=normalize(mix(N,normalize(vN),.35));
  // \u015Bciana \u017Cy\u0142ki i \u017Cy\u0142y \u015Brodkowej: delikatne w\u0142\xF3kna i j\u0105dra \u015Br\xF3db\u0142onka
  if(na>.02){ float jw=smoothstep(.66,.74,tri(tRozne,P*vec3(.09,.16,.09)+.7,w3).g); a=mix(a,vec3(.52,.36,.74),jw*na*.45); a*=mix(1.,.86+.28*z2.r,na); }
  // znaki stref: na granicy \u015Bwietliste pasy \u2013 jeden przed stref\u0105 I, dwa przed II, trzy przed III
- float ps=0.; for(int i=0;i<3;i++){ float g=i==0?.045:i==1?.355:.67; for(int j=0;j<=i;j++) ps=max(ps,smoothstep(.0042,.0012,abs(st-g-float(j)*.0125))); } ps*=(1.-na)*smoothstep(34.,10.,odl); a=mix(a,vec3(1.,.90,.55),ps*.8); swW+=ps*(.55+.25*sin(uCzas*2.));
+ float ps=0.; for(int i=0;i<3;i++){ float g=i==0?.045:i==1?.355:.67; for(int j=0;j<=i;j++) ps=max(ps,smoothstep(.0042,.0012,abs(st-g-float(j)*.0125))); } ps*=(1.-na)*smoothstep(34.,10.,odl); a=mix(a,vec3(1.,.80,.36),ps*.85); swW+=ps*(.32+.16*sin(uCzas*2.));
  // pr\u0105d osocza: smugi ku \u015Brodkowi
  float sm=pow(texture2D(tRozne,vec2(R_*.035+uCzas*.10,atan(P.x,-P.z-${S0.toFixed(1)})*2.2+P.y*.03)).r,6.)*2.2; swW+=sm*.10*(1.-kan); alb=a; prze=.95;`, po: `c+=alb*swW*1.5;` });
   function krew(N3, ile, los) {
@@ -53226,7 +53230,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (d > 44) b.t = 1, b.e = null;
         const y = yc(ps, px2), rr = b.e?.typ == "w" ? 1.7 : 0.95;
         p.set(px2 + cos12(b.a + t * 0.3) * rr * b.q, y + 0.55 + sin10(b.a + t * 0.4) * 0.75, -ps);
-        const r = (i % 13 == 12 ? 1.05 : 0.86) * b.w * gl(44, 36, d);
+        const r = (i % 13 == 12 ? 1 : 0.8) * b.w * gl(44, 36, d) * lerp2(0.45, 1, gl(1.5, 5, d));
         Q.setFromEuler(E2.set(t * 0.9 + b.f, t * 0.6 + b.f * 2, b.f));
         M2.compose(p, Q, z.set(r, r * (i % 13 == 12 ? 0.95 : 0.36), r));
         im.setMatrixAt(i, M2);
@@ -53235,9 +53239,55 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     };
     return im;
   }
+  function znak(ru, typ, s, x, R2 = 1.75, wisi) {
+    const n = 20, po = [], uv = [], ix = [], za = [], y0 = ru.y(s, x), a = atan24(-x, S0 - s), c = cos12(a), q = sin10(a);
+    for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) {
+      const u = i / n * 2 - 1, v = j / n * 2 - 1, ds = (v * c - u * q) * R2, dx = (v * q + u * c) * R2;
+      {
+        const y = ru.y(s + ds, x + dx), z = gl(1.05, 0.55, abs11(y - y0));
+        za.push(z);
+        po.push(x + dx, lerp2(y0, y, z) + 0.07, -s - ds);
+      }
+      uv.push(u, v);
+      if (i < n && j < n) {
+        const k = j * (n + 1) + i;
+        ix.push(k, k + 1, k + n + 1, k + 1, k + n + 2, k + n + 1);
+      }
+    }
+    const ge = new BufferGeometry();
+    ge.setAttribute("position", new Float32BufferAttribute(po, 3));
+    ge.setAttribute("uv", new Float32BufferAttribute(uv, 2));
+    ge.setAttribute("aZ", new Float32BufferAttribute(za, 1));
+    {
+      const c2 = [x, y0 + 2.35, -s], q2 = [];
+      for (let i = 0; i < za.length; i++) q2.push(...c2);
+      ge.setAttribute("aSr", new Float32BufferAttribute(q2, 3));
+    }
+    ge.setIndex(ix);
+    ge.computeBoundingSphere();
+    const m = new Mesh(ge, new ShaderMaterial({ transparent: true, depthWrite: false, side: DoubleSide, uniforms: { ...W, uT: { value: typ }, uR: { value: R2 } }, defines: wisi ? { WISI: 1 } : {}, vertexShader: `attribute float aZ; attribute vec3 aSr; uniform float uR,uCzas; uniform vec3 uGora; varying float vZ; varying vec2 u; varying vec3 vP; void main(){ u=uv; vZ=aZ; vec4 w=modelMatrix*vec4(position,1.); 
+#ifdef WISI
+ { vec3 c=(modelMatrix*vec4(aSr,1.)).xyz+uGora*.10*sin(uCzas*1.3), D=normalize(cameraPosition-c); D=normalize(D-uGora*dot(D,uGora)*.7); vec3 X=normalize(cross(uGora,D)),Y=cross(D,X); float sk=length(mat3(modelMatrix)[0]); w.xyz=c+(X*uv.x+Y*uv.y)*uR*sk; vZ=smoothstep(1.5,3.,length(cameraPosition-c)); }
+#endif
+ vP=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; gl_Position.z-=.004*gl_Position.w; }`, fragmentShader: `uniform float uCzas,uT; varying float vZ; varying vec2 u; varying vec3 vP; const float P=3.14159265; float lin(vec2 p,vec2 a,vec2 b){ vec2 q=p-a,r=b-a; return length(q-r*clamp(dot(q,r)/dot(r,r),0.,1.)); } vec2 kie(float a){ return vec2(sin(a),cos(a)); }
+ void main(){ vec3 c=vec3(0.); float al=0.; vec2 p=u; float obr=9.; vec3 K=vec3(1.,.93,.80);
+  if(uT<.5){ for(int i=0;i<6;i++){ float a=float(i)*P/3.; vec2 A=kie(a)*.82,B=kie(a+P/3.)*.82; obr=min(obr,lin(p,A,B)); float w=smoothstep(.10,.06,length(p-A)); c=mix(c,vec3(.72,.42,.92),w); al=max(al,w); float t=dot(p,normalize(A)); float dl=lin(p,A*.88,A*.22); float st=smoothstep(.030,.012,dl)*smoothstep(.25,.6,fract(t*4.2+uCzas*.9)); c=mix(c,vec3(1.,.36,.32),st); al=max(al,st); } float s0=smoothstep(.13,.09,length(p)); c=mix(c,vec3(.45,.50,1.),s0); al=max(al,s0); }
+  else if(uT<1.5){ for(int i=0;i<3;i++){ float a=float(i)*P*2./3.; vec2 A=kie(a)*.86,B=kie(a+P*2./3.)*.86; obr=min(obr,lin(p,A,B)); float w=smoothstep(.12,.08,length(p-A)); c=mix(c,vec3(.45,.50,1.),w); al=max(al,w); float t=dot(p,normalize(A)); float dl=lin(p,A*.82,A*.2); float st=smoothstep(.034,.014,dl)*smoothstep(.25,.6,fract(t*3.6+uCzas*.8)); c=mix(c,vec3(.62,.86,.22),st); al=max(al,st); } float s0=smoothstep(.14,.10,length(p)); c=mix(c,vec3(.42,.78,.24),s0); al=max(al,s0); }
+  else { float r=abs(p.x)/.52+abs(p.y)/.88; float y=abs(p.y)/.88; vec3 z=y<.30?vec3(1.,.42,.34):y<.62?vec3(1.,.70,.52):vec3(.60,.56,.95); float w=smoothstep(1.,.97,r); c=z; al=w*.62; obr=min(obr,abs(r-1.)*.42); float gr=min(abs(y-.30),abs(y-.62))*.8; al=max(al,smoothstep(.02,.008,gr)*w*.9); for(int i=0;i<2;i++){ float g=i==0?1.:-1.; float a=smoothstep(.10,.06,length(p-vec2(g*.52,0.))),b=smoothstep(.10,.06,length(p-vec2(0.,g*.88))); c=mix(c,vec3(.72,.42,.92),a); c=mix(c,vec3(.45,.50,1.),b); al=max(al,max(a,b)); } }
+  float o=smoothstep(.030,.012,obr); c=mix(c,K,o*(1.-step(.9,al))); al=max(al,o*.95); float bl=exp(-obr*obr*60.)*.35; c=mix(K,c,al/(al+bl+1e-4)); al=max(al,bl); 
+#ifdef WISI
+ { float t=smoothstep(1.,.94,length(u)); vec3 tl=vec3(.20,.06,.18); c=mix(tl,c,al/(al+t*.55*(1.-al)+1e-4)); al=al+t*.55*(1.-al); }
+#endif
+ float d=length(vP-cameraPosition); gl_FragColor=vec4(c,al*vZ*(.82+.18*sin(uCzas*1.7))*smoothstep(26.,12.,d));
+  #include <colorspace_fragment>
+ }` }));
+    m.renderOrder = 2;
+    if (wisi) m.frustumCulled = false;
+    return m;
+  }
   var zrazik = { id: "zrazik", n: "Zrazik w\u0105trobowy", nastroj: NS2.I };
   function swiatZrazika({ jakosc: jakosc2 = 1, telefon }) {
-    const N3 = siec(), ru = ruraSieci(N3), g = new Group(), mat6 = material(), h = telefon ? 0.86 : 0.66 / (jakosc2 || 1), KF = /* @__PURE__ */ new Map(), k_ = Array.from({ length: 6 }, (_, i) => N3.naroza[i]), k0 = N3.naroza[0].p;
+    const N3 = siec(), ru = ruraSieci(N3), g = new Group(), mat6 = material(), h = telefon ? 0.74 : 0.56 / (jakosc2 || 1), KF = /* @__PURE__ */ new Map(), k_ = Array.from({ length: 6 }, (_, i) => N3.naroza[i]), k0 = N3.naroza[0].p;
     let gx = 0, gs = 14;
     const barwaW = (s, y, x, nac, hh, k, m) => {
       const t = strefa(s, x), c = hypot11(s - S0, x) < 24 ? C3.sr : C3.wr;
@@ -53295,28 +53345,35 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return { p: V2(P2[1], y, -P2[0]).addScaledVector(v, rr), v, t: V2(dy / l, 0, -dx / l) };
     };
     for (const e2 of N3.E) {
-      if (e2.typ == "w" || r() < 0.35) continue;
+      if (e2.typ == "w" || !e2.dok || r() < 0.35) continue;
       const q = naSc(e2, 1 + floor9(r() * 4), r() * TAU), T = q.t, B = V2().crossVectors(q.v, T).normalize();
-      SR.push({ t: "srodblonek", p: q.p.addScaledVector(q.v, -0.02), r: 1.05, sp: [1.7, 0.3, 0.8], q: new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(T, q.v, V2().crossVectors(T, q.v))) });
+      SR.push({ t: "srodblonek", p: q.p.addScaledVector(q.v, 0.1), r: 1, sp: [1.2, 0.27, 0.66], q: new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(T, q.v, V2().crossVectors(T, q.v))) });
     }
     let nk = 0;
     for (const e2 of N3.E) {
-      if (e2.typ != "z" || r() > 0.16 || nk > 26) continue;
+      if (e2.typ != "z" || !e2.dok || r() > 0.17 || nk > 26) continue;
       nk++;
       const a = r() * 0.9 + (r() < 0.5 ? 0.25 : PI8 - 1.1), q = naSc(e2, 3, a), p = q.p.addScaledVector(q.v, -0.75);
-      KU.push({ t: "makrofag", p, r: 1.35, sp: [1.25, 0.8, 1], inne: { c: "#ffcf8e", j: "#8a4f9c", rj: 0.42 } });
-      for (let i = 0; i < 6; i++) {
-        const b = i / 6 * TAU + r(), d = V2().addScaledVector(q.t, cos12(b) * (1.6 + r())).addScaledVector(V2().crossVectors(q.v, q.t), sin10(b) * 1.7).addScaledVector(q.v, 0.55 + r() * 0.3);
-        RU.dodaj([p.clone().addScaledVector(d, 0.28), p.clone().addScaledVector(d, 0.72).addScaledVector(q.v, -0.12), p.clone().add(d).addScaledVector(d.clone().normalize(), 0.3)], 0.3, 0, "#ffd29a", { boki: 7, seg: 8, f: (t) => 1.05 - 0.82 * t });
+      KU.push({ t: "makrofag", p, r: 1.12, sp: [1.35, 0.74, 1.12], q: new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(q.t, q.v, V2().crossVectors(q.t, q.v))), inne: { c: "#ffc583", j: "#8a4f9c", rj: 0.46, zi: 0.34 } });
+      for (let i = 0; i < 9; i++) {
+        const b = i / 9 * TAU + r() * 0.5, l = 1.7 + r() * 1.5, d = V2().addScaledVector(q.t, cos12(b) * l).addScaledVector(V2().crossVectors(q.v, q.t), sin10(b) * min12(l, 2.1)).addScaledVector(q.v, 0.35 + (i % 3 ? 0.5 : -1) * r() * 0.9);
+        RU.dodaj([p.clone().addScaledVector(d, 0.28), p.clone().addScaledVector(d, 0.72).addScaledVector(q.v, -0.12), p.clone().add(d).addScaledVector(d.clone().normalize(), 0.3)], 0.4, 0, "#ffcb8e", { boki: 7, seg: 12, f: (t) => 1.1 * (1 - t) ** 0.7 + 0.16 });
       }
       if (r() < 0.6) KU.push({ t: "erytrocyt", p: p.clone().addScaledVector(q.v, -0.1).addScaledVector(q.t, 0.35), r: 0.62, sp: [1, 0.5, 1], inne: { c: "#c8402e" } });
     }
     const mKu = kule(KU, { falista: 0.1 }), mSr = kule(SR, { falista: 0.02 }), mRu = RU.siatka(), krw = krew(N3, telefon ? 26 : 48, 77);
+    const ZN = [], kup = KU.filter((k) => k.t == "makrofag").map((k) => ({ s: -k.p.z, x: k.p.x, y: k.p.y }));
+    for (const [i, r_, a] of [[0, 47, PI8 + 0.22], [1, 74, PI8 + 1], [2, 70, PI8 + 0.55], [1, 72, PI8 + 0.02], [2, 35, PI8 + 0.12], [0, 13.5, PI8]]) {
+      const p = biegun(r_, a);
+      ZN.push({ i, ...p });
+      g.add(znak(ru, i, p.s, p.x, r_ < 20 ? 2.9 : r_ > 73 || i == 2 && r_ > 60 ? 2.1 : 0.8, !(r_ < 20 || r_ > 73 || i == 2 && r_ > 60)));
+    }
     for (const m of [mKu, mSr, mRu, krw]) {
       m.frustumCulled = false;
       g.add(m);
     }
     const sw = {
+      znaki: ZN,
       id: "zrazik",
       n: "Zrazik w\u0105trobowy",
       glowny: true,
@@ -53347,11 +53404,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       },
       karty: [kar("k-16-zyla-wrotna-mp", 82, PI8 - 0.1), kar("k-16-krew-watroby", 74, PI8 + 0.05), kar("k-16-zatoki", 64, PI8 + 0.02), kar("k-16-hepatocyty", 55, PI8 - 0.12), kar("k-16-placik", 47, PI8 + 0.22), kar("k-16-strefa-1", 71, PI8 - 0.28), kar("k-16-kupffer", 40, PI8 - 0.06), kar("k-16-strefa-2", 33, PI8 + 0.12), kar("k-16-kierunek-krwi", 26, PI8 - 0.25), kar("k-16-strefa-3", 19, PI8 + 0.05), kar("k-16-zyla-srodkowa", 6, PI8, 1.6), kar("k-16-placik-czynnosciowy", 74, PI8 + 1), kar("k-16-gronko", 70, PI8 + 0.55), kar("k-16-regeneracja", 45, PI8 + 0.85), kar("k-16-marskosc", 52, PI8 - 0.8), kar("k-16-siateczkowe", 36, PI8 + 0.6)],
       wejscia: [wej, ...okna2],
-      groza: [{ typ: "makrofag", s: biegun(36, PI8 + 0.35).s, x: biegun(36, PI8 + 0.35).x, th: 0, r: 1.4 }],
+      groza: kup.slice(0, 8).map((k) => ({ typ: "kupffer", s: k.s, x: k.x, th: 0, r: 1.4 })),
       zapis: [biegun(76, PI8), biegun(50, PI8), biegun(24, PI8), biegun(4, PI8)].map((p, i) => ({ s: p.s, x: p.x, th: 0, n: ["u wlotu zatok", "w strefie I", "w strefie III", "w \u017Cyle \u015Brodkowej"][i] })),
       ramka: (w) => w._r ||= { p: V2(w.w.x, w.w.y, -w.w.s), n: w.w.n, przod: V2(0, 0, -1) },
       stan: { gs: 14, gx: 0 },
       rytm(S, G2, dt) {
+        sw.wPrzej = S.przej?.cel == sw;
+        if (G2.sw == sw && hypot11(G2.x - gx, G2.s - gs) > 7) {
+          gx = G2.x;
+          gs = G2.s;
+          sw.dobuduj(gs, 500, 24);
+        }
         if (G2.sw == sw) {
           gx = G2.x;
           gs = G2.s;
@@ -53367,6 +53430,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       },
       /** krew znosi ku środkowi zrazika */
       pchnij(G2, S, dt) {
+        for (const k of kup) {
+          const d = hypot11(k.s - G2.s, k.x - G2.x);
+          if (d < 2.3 && abs11(k.y - G2.y) < 2.4) {
+            G2.x -= G2.vx * dt * 0.5;
+            if (!k.byl) {
+              k.byl = 1;
+              G2.zdziw = 1;
+            }
+            return -G2.vs * 0.5;
+          } else if (d > 5) k.byl = 0;
+        }
         if (abs11(G2.vs) + abs11(G2.vx) < 0.3) return 0;
         const rs = S0 - G2.s, rx = -G2.x, r_ = hypot11(rs, rx);
         if (r_ < 9) return 0;
@@ -53376,6 +53450,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         return rs / r_ * m;
       },
       dobuduj(s, ms = 3, zas = 40) {
+        if (sw.wPrzej) ms *= 2.5;
         const t0 = performance.now(), x = gx, Z4 = max12(26, min12(zas, 46)) + KAF * 0.5;
         let n = 0;
         const Lp = [];
@@ -53515,7 +53590,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const K3 = [];
       for (let i = 0; i < 16; i++) {
         const s = lerp2(9, L2 - 6, r()), z_ = r() < 0.5 ? -1 : 1, t = i % 3 ? z_ * (0.36 + r() * 0.25) : PI9 + (r() - 0.5) * 0.8;
-        K3.push({ t: ["fibroblast", "limfocyt", "fibroblast", "plazmatyczna"][i % 4], p: pt(s, t, abs12(kr3(t)) < 1 ? 1.02 : 0.82), r: 0.55 + r() * 0.3, sp: i % 2 ? null : [2.2, 0.5, 0.7] });
+        K3.push({ t: ["fibroblast", "limfocyt", "fibroblast", "plazmatyczna"][i % 4], p: pt(s, t, abs12(kr3(t)) < 1 ? 1.02 : 0.82), r: 0.5 + r() * 0.25, sp: i % 2 ? null : [1.9, 0.55, 0.7] });
       }
       const m = kule(K3, {});
       m.frustumCulled = false;
@@ -53713,7 +53788,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       mM.frustumCulled = false;
       g.add(mM);
       {
-        const po = [], no = [], uv = [], ix = [], n1 = tel ? 20 : 30, n2 = tel ? 10 : 14, war = 9;
+        const po = [], no = [], uv = [], ix = [], n1 = tel ? 26 : 46, n2 = tel ? 12 : 18, war = 9;
         for (let q = 0; q < war; q++) {
           const R2 = 4.6 + q * 1.02, b = po.length / 3, c0 = at(RER.s + 1.5, RER.x + 1.5, pod(RER.s, RER.x) - 1.4), a0 = -2.7 + 0.1 * q, a1 = 0.7 - 0.06 * q;
           for (let i = 0; i <= n1; i++) for (let j = 0; j <= n2; j++) {
@@ -53733,7 +53808,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         ge.setAttribute("normal", new Float32BufferAttribute(no, 3));
         ge.setAttribute("aUv", new Float32BufferAttribute(uv, 3));
         ge.setIndex(ix);
-        const m = new Mesh(ge, new ShaderMaterial({ side: DoubleSide, uniforms: { ...W, tKom: { value: kafle.komorki() } }, vertexShader: "attribute vec3 aUv; varying vec3 vP,vN,vU; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*normal); vU=aUv; gl_Position=projectionMatrix*viewMatrix*w; }", fragmentShader: GLSL_SW + GLSL_KRATA + `uniform sampler2D tKom; varying vec3 vP,vN,vU; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN)*(gl_FrontFacing?1.:-1.); float od=length(cameraPosition-vP),bl=smoothstep(22.,4.,od); vec4 r=texture2D(tRozne,vU.xy*.05); vec3 a=mix(vec3(.80,.56,.84),vec3(.95,.76,.92),r.r); vec4 k=krata(tKom,vU.xy*.155); float ryb=smoothstep(.36,.28,length(k.xy)); vec3 al=mix(a,vec3(.40,.20,.62),ryb*.9*bl+.25*(1.-bl)); N=normalize(N+cross(N,vec3(k.y,.2,k.x))*ryb*.9*bl); vec3 c=swiatlo(al,N,V,vP,.95,.8,1.); c+=a*uGlow*pow(1.-max(dot(N,V),0.),2.)*.45; float sw=pow(max(0.,sin(vU.x*.8-uCzas*1.6+vU.z*2.)),24.)*ryb; c+=vec3(1.,.80,.55)*sw*.5*bl; gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
+        const m = new Mesh(ge, new ShaderMaterial({ side: DoubleSide, uniforms: { ...W, tKom: { value: kafle.komorki() } }, vertexShader: "attribute vec3 aUv; varying vec3 vP,vN,vU; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*normal); vU=aUv; gl_Position=projectionMatrix*viewMatrix*w; }", fragmentShader: GLSL_SW + GLSL_KRATA + `uniform sampler2D tKom; varying vec3 vP,vN,vU; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN)*(gl_FrontFacing?1.:-1.); float od=length(cameraPosition-vP),bl=smoothstep(22.,4.,od); vec4 r=texture2D(tRozne,vU.xy*.05); vec3 a=mix(vec3(.80,.56,.84),vec3(.95,.76,.92),r.r); vec4 k=krata(tKom,vU.xy*.32); float ryb=smoothstep(.36,.28,length(k.xy)); vec3 al=mix(a,vec3(.40,.20,.62),ryb*.9*bl+.25*(1.-bl)); N=normalize(N+cross(N,vec3(k.y,.2,k.x))*ryb*.9*bl); vec3 c=swiatlo(al,N,V,vP,.95,.8,1.); c+=a*uGlow*pow(1.-max(dot(N,V),0.),2.)*.45; float sw=pow(max(0.,sin(vU.x*.8-uCzas*1.6+vU.z*2.)),24.)*ryb; c+=vec3(1.,.80,.55)*sw*.5*bl; gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
 #include <colorspace_fragment>
 }` }));
         m.frustumCulled = false;
@@ -53747,6 +53822,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const A = P0[i], B = P0[j], q = (p) => at(p[0], p[1], pod(p[0], p[1]) + 1 + p[2]), a = q(A), b = q(B), c = a.clone().lerp(b, 0.5).add(V2(r() - 0.5, r() - 0.5, r() - 0.5).multiplyScalar(1.6));
           G2.dodaj([a, c, b], 0.34, 3, ["#ffd9b0", "#ffc8a0", "#ffe2ba"][i % 3], { boki: 8, seg: 14, f: (t) => 1 + 0.55 * (abs14(t - 0.5) * 2) ** 3 });
         }
+      }
+      for (let i = 0; i < (tel ? 16 : 28); i++) {
+        const a = i * 2.4, s0 = 29 + 5 * sin13(i * 1.7), e2 = 13 + r() * 14, s1 = cl(s0 + (i % 2 ? 1 : -1) * e2, 2, DL2 - 2), x1 = cl(cos15(a) * r0(s1 / DL2) * 0.8, -18, 18), A = at(s0, cos15(a) * 3, max15(pod(s0, cos15(a) * 3) + 1.5, -3 + sin13(a) * 6)), B = at(s1, x1, max15(pod(s1, x1) + 0.5, sin13(a) * r0(s1 / DL2) * 0.7));
+        G2.dodaj([A, A.clone().lerp(B, 0.35).add(V2(0, 0.6, 0)), A.clone().lerp(B, 0.7).add(V2(0, 0.3, 0)), B], 0.085, 5, ["#d8f0dc", "#c4e4e0"][i % 2], { boki: 5, seg: 14 });
       }
       for (let q = 0; q < 6; q++) {
         const y = pod(GOL.s, GOL.x) + 2 + q * 0.62, w_ = 3.9 - 0.35 * abs14(q - 2.2);
@@ -53791,6 +53870,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const PE = Array.from({ length: tel ? 14 : 24 }, (_, i) => ({ f: r(), z: i % 2, x: (r() - 0.5) * 13, y: 2 + r() * 9, a: r() * TAU })), me = kule(PE.map((p) => ({ t: p.z ? "zolc" : "bialko", p: V2(), r: 1, inne: p.z ? { c: "#d8c23a", j: "#8fae2a", rj: 0.6 } : { c: "#ffd9b4", j: "#ff9a6a", rj: 0.55 } })), { falista: 0.02 }), M2 = new Matrix4(), Q = new Quaternion(), z = V2();
       me.frustumCulled = false;
       g.add(me);
+      {
+        const RB = [];
+        for (let i = 0; i < (tel ? 90 : 170); i++) {
+          const s = 4 + r() * (DL2 - 8), x = (r() - 0.5) * 26 * (r0(s / DL2) / RH);
+          RB.push({ t: "pan", p: at(s, x, pod(s, x) + 0.12 + r() * 0.5), r: 0.13 + r() * 0.1, inne: { c: ["#9a62b8", "#c878b0", "#7a56b0"][i % 3], j: "#e0b0f0", rj: 0.3, zi: 0 } });
+        }
+        const m = kule(RB, { falista: 0.05 });
+        m.frustumCulled = false;
+        g.add(m);
+      }
       return {
         rysuj(e2) {
           const t = e2.S.t;
@@ -53826,11 +53915,76 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
   var komora_hepatocytu_default = hala;
 
+  // swiat/nablonek-pecherzyka.js
+  var { sin: sin14, cos: cos16, min: min16, max: max16, abs: abs15, exp: exp15, sqrt: sqrt12, PI: PI12, pow: pow9 } = Math;
+  var DL3 = 74;
+  var R0 = 6.4;
+  var C7 = { bl: barwa("#f2a274"), ci: barwa("#8a3c30"), po: barwa("#e09a72"), zl: barwa("#ffd27a") };
+  var szczelina = {
+    id: "nablonek-pecherzyka",
+    n: "Mi\u0119dzy kom\xF3rkami nab\u0142onka p\u0119cherzyka",
+    miara: () => R0,
+    gest: 0.36,
+    ln: 112,
+    margines: 0.4,
+    szew: 1,
+    nastroj: { uMgla: "#d68e6c", uGlow: "#c09a80", uGest: 0.036, uNieboG: "#ffdcbc", uNieboD: "#6c3040", uKolKlucz: "#fff6e0", uKolLat: "#ffe6ba" },
+    przekroj: (s, th) => {
+      const c = cos16(th), q = abs15(sin14(th)), a = lerp2(0.6, 0.84, gl(0, 26, s));
+      return 1 / sqrt12((c / 1.12) ** 2 + (q / a) ** 2);
+    },
+    relief(s, th, w) {
+      const b = lerp2(0.55, 1, gl(0.35, 0.9, abs15(sin14(th)))), x = th / TAU;
+      return b * (0.95 * (0.5 + 0.5 * sin14(s * 0.95 + 1.4 * szum(s / 6, x * 5, 5) + cos16(th) * 2.2)) + 0.3 * szum(s / 2.2, x * 14, 14)) * lerp2(0.4, 1, gl(2, 14, s)) + (1 - b) * 0.25 * szum(s / 5, x * 6, 6);
+    },
+    barwa(s, th, i, k, m, w) {
+      const g = cl(0.55 - i.zag * 0.8), b = lerp2(0.7, 1, gl(0.35, 0.9, abs15(sin14(th))));
+      mieszaj2(k, C7.ci, C7.bl, 0.15 + 0.85 * g);
+      mieszaj2(k, C7.po, k, b);
+      mieszaj2(k, k, C7.zl, gl(12, 1, s) * 0.6);
+      m[0] = b;
+      m[2] = 0.85;
+      m[3] = gl(DL3 - 13, DL3 - 6, s);
+    },
+    material: (o) => materialSciany({ ...o, dziury: true, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() }, tWl: { value: kafle.wlokna() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom,tWl; float swW;", tresc: `
+ swW=0.; float bo=vMix.r, pd=vMix.a, bl=smoothstep(18.,4.,odl); vec2 X=vec2(vUv.z,vTh*${R0.toFixed(1)}); alb*=.86+.28*r.r; vec3 Vt=vec3(dot(V,T),dot(V,B),max(dot(V,N),.35)); vec2 par=Vt.xy/Vt.z;
+ // za b\u0142on\u0105: pod\u0142u\u017Cne mitochondria i co jaki\u015B czas j\u0105dro przy podstawie wysokiej kom\xF3rki
+ vec4 k=krata(tKom,(X-par*.7)*vec2(.5,1.45)/20.); float dm=length(k.xy), mi=smoothstep(.42,.34,dm)*step(.28,k.w)*bo*(1.-pd); float gr=smoothstep(.35,.9,abs(sin(k.x*15.+k.w*6.+k.y*3.)))*smoothstep(.38,.2,dm); vec3 mc=mix(vec3(.80,.17,.07),vec3(.36,.05,.05),gr*.75)*(.75+.5*smoothstep(.42,.0,dm)); mc=mix(mc,vec3(1.,.74,.56),smoothstep(.30,.40,dm)*.6); alb=mix(alb,mc,mi*.80*bl); vec4 kj=krata(tKom,(X-par*1.6)/74.+.31); float ja=smoothstep(.36,.32,length(kj.xy*vec2(1.,1.2)))*step(.40,kj.w)*bo*(1.-pd); { float dj=length(kj.xy*vec2(1.,1.2)); float ch=smoothstep(.42,.66,texture2D(tRozne,kj.xy*1.7+kj.w).g); vec3 jc=mix(vec3(.42,.20,.58),vec3(.18,.06,.32),ch)*(.8+.5*smoothstep(.36,.1,dj)); jc=mix(jc,vec3(.90,.72,.92),smoothstep(.29,.34,dj)); jc=mix(jc,vec3(.28,.10,.42),smoothstep(.10,.07,length(kj.xy-vec2(.10,.06)))); alb=mix(alb,jc,ja*.86); }
+ // pompy sodowe w b\u0142onie: b\u0142yski rozchodz\u0105ce si\u0119 rytmicznie
+ vec4 kp=krata(tKom,X/6.5); float dp=length(kp.xy), po=smoothstep(.20,.12,dp)*step(.55,kp.w)*bo*(1.-pd)*bl, im=pow(.5+.5*sin(uCzas*2.6+kp.w*60.),6.); alb=mix(alb,alb*vec3(.55,.42,.50),smoothstep(.34,.20,dp)*step(.55,kp.w)*bo*(1.-pd)*bl*.6); alb=mix(alb,mix(vec3(.20,.42,.62),vec3(.60,.90,1.),im),po*.9); N=normalize(N-(T*kp.x+B*kp.y)*po*2.); swW+=po*im*.6;
+ // granica kom\xF3rek i obw\xF3dka zamykaj\u0105ca u szczytu (tam, sk\u0105d wchodzimy): plecionka nici, za ni\u0105 z\u0142ota \u017C\xF3\u0142\u0107
+ float tj=0.; for(int i=0;i<4;i++){ float f=float(i); tj=max(tj,smoothstep(.10,.03,abs(vUv.z-1.6-f*.75-.25*sin(vTh*(5.+f)+f*2.)))); } alb=mix(alb,vec3(1.,.90,.62),tj*.8); swW+=tj*.18+smoothstep(2.2,.0,vUv.z)*.35;
+ // u do\u0142u b\u0142ona podstawna z w\u0142\xF3knami, a za ni\u0105 naczynie w\u0142osowate z krwinkami
+ { vec4 w=texture2D(tWl,X/22.); vec4 kw=krata(tKom,vec2(vTh*.55-uCzas*.09,vUv.z*.09)); float kr_=smoothstep(.46,.38,length(kw.xy))*step(.2,kw.w); vec3 c=mix(vec3(.96,.70,.54)*(.7+.45*w.b),vec3(.92,.30,.26),kr_*.6); alb=mix(alb,c,pd); swW+=pd*kr_*.10; } prze=.95; mokro=1.05;`, po: "c+=alb*swW*1.3;" }),
+    karty: [{ karta: "k-16-pecherzyk-mikrokosmki", s: 9, th: -0.6 }, { karta: "k-16-pompy-sodowe", s: 27, th: 0.7 }, { karta: "k-16-przestrzenie-miedzykomorkowe", s: 44, th: -0.6 }, { karta: "k-16-naczynia-blaszki", s: 64, th: 0.4 }],
+    zapis: [{ s: 9, th: 0, n: "mi\u0119dzy kom\xF3rkami" }],
+    groza: [],
+    wejscia: [{ id: "do-pecherzyka", n: "p\u0119cherzyk \u017C\xF3\u0142ciowy", s: 3.4, th: 0, rura: "pecherzyk2", przycisk: "Wr\xF3\u0107 do jeziora \u017C\xF3\u0142ci", zasieg: 3.2, blask: 0.7 }, { id: "do-pecherzyka-b", n: "p\u0119cherzyk \u017C\xF3\u0142ciowy", s: DL3 - 4, th: 0, rura: "pecherzyk2", przycisk: "Wr\xF3\u0107 do jeziora \u017C\xF3\u0142ci", zasieg: 3.6, blask: 0.7 }],
+    dodatki({ ru, g, telefon }) {
+      const m = niesione(ru, telefon ? 34 : 60, { t: "woda", r: 0.34, v: 3.2, q: [0.05, 0.8], zas: 26, kreci: 0.4, przezr: true, mat: { przezr: true, alfaF: "(.30+.65*pow(fr,1.4))", jadro: "" } }), s2 = niesione(ru, telefon ? 12 : 22, { t: "cck", r: 0.13, v: 4.2, q: [0.3, 0.95], zas: 24, inne: { c: "#bfe6ff", j: "#ffffff", rj: 0.6, zi: 0 }, mat: { po: "c+=a*.5;" } });
+      g.add(m, s2);
+      return { rysuj(e2, s) {
+        m.rusz(e2.S.t, s);
+        s2.rusz(e2.S.t, s);
+      }, pchnij: (G2) => abs15(G2.vs) < 0.3 ? 0 : G2.vs > 0 ? 1.3 : 0 };
+    }
+  };
+  var torSzczeliny = () => {
+    const os = [], r = [];
+    for (let i = 0; i <= 37; i++) {
+      const t = i * 2;
+      os.push([4.5 * sin14(t / 15), 2.2 * sin14(t / 21), -t]);
+      r.push(R0);
+    }
+    return { os, r };
+  };
+  var nablonek_pecherzyka_default = szczelina;
+
   // swiat/kanalik-zolciowy.js
-  var { sin: sin14, cos: cos16, min: min16, max: max16, abs: abs15, exp: exp15, sqrt: sqrt12, PI: PI12, pow: pow9, hypot: hypot13, floor: floor11, log2: log22 } = Math;
+  var { sin: sin15, cos: cos17, min: min17, max: max17, abs: abs16, exp: exp16, sqrt: sqrt13, PI: PI13, pow: pow10, hypot: hypot13, floor: floor11, log2: log22 } = Math;
   var LK = 170;
   var LH = 380;
-  var C7 = { a: barwa("#f2a07e"), b: barwa("#ee9686"), cien: barwa("#8a4438"), zi: barwa("#cfd05a") };
+  var C8 = { a: barwa("#f2a07e"), b: barwa("#ee9686"), cien: barwa("#8a4438"), zi: barwa("#cfd05a") };
   var N1 = { uMgla: "#cfb25e", uGlow: "#b8a868", uGest: 0.042, uNieboG: "#fbf0c4", uNieboD: "#7a5034", uKolKlucz: "#fffad8", uKolLat: "#f6eea0", uWodaK: "#c8c03a" };
   var kanalik = {
     id: "kanalik-zolciowy",
@@ -53842,22 +53996,22 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     szew: 6,
     nastroj: N1,
     relief(s, th, w) {
-      const sz = max16(exp15(-((kr3(th) / 0.13) ** 2)), exp15(-((kr3(th, PI12) / 0.13) ** 2))), k = w.k;
+      const sz = max17(exp16(-((kr3(th) / 0.13) ** 2)), exp16(-((kr3(th, PI13) / 0.13) ** 2))), k = w.k;
       return -k * 0.3 * sz * gl(1, 0, w.u * 0) + k * (0.42 * szum(s / (k * 7), th * 4 / TAU, 4) + 0.16 * szum(s / (k * 2.4), th * 11 / TAU, 11));
     },
     barwa(s, th, i, k, m, w) {
-      const g = cl(0.55 - i.zag * 0.8), lewa = gl(-0.05, 0.05, sin14(th));
-      mieszaj2(k, C7.a, C7.b, lewa);
-      mieszaj2(k, C7.cien, k, 0.3 + 0.7 * g);
-      mieszaj2(k, k, C7.zi, 0.16 * gl(2.4, 0.3, abs15(kr3(th))));
+      const g = cl(0.55 - i.zag * 0.8), lewa = gl(-0.05, 0.05, sin15(th));
+      mieszaj2(k, C8.a, C8.b, lewa);
+      mieszaj2(k, C8.cien, k, 0.3 + 0.7 * g);
+      mieszaj2(k, k, C8.zi, 0.16 * gl(2.4, 0.3, abs16(kr3(th))));
       {
-        const a = abs15(kr3(th)), c = gl(0.55, 0.85, a) * gl(PI12 - 0.14, PI12 - 0.34, a) * gl(3, 10, s) * gl(LK + 4, LK - 10, s);
-        mieszaj2(k, k, C7.cien, c * 0.8);
+        const a = abs16(kr3(th)), c = gl(0.55, 0.85, a) * gl(PI13 - 0.14, PI13 - 0.34, a) * gl(3, 10, s) * gl(LK + 4, LK - 10, s);
+        mieszaj2(k, k, C8.cien, c * 0.8);
         m[1] *= 1 - 0.55 * c;
       }
       m[0] = lewa;
       m[2] = 0.85;
-      m[3] = max16(gl(0.2, 0.1, abs15(kr3(th))), gl(0.2, 0.1, abs15(kr3(th, PI12))));
+      m[3] = max17(gl(0.2, 0.1, abs16(kr3(th))), gl(0.2, 0.1, abs16(kr3(th, PI13))));
     },
     material: (o) => materialSciany({ ...o, dziury: true, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom; float swW;", tresc: `
  swW=0.; float bl=smoothstep(12.,3.,odl), dn=vTh, dg=abs(abs(vTh)-3.14159), q=min(abs(dn),dg)*4.6; alb*=.86+.28*r.r; vec4 k=krata(tKom,vUv.xy/29.*2.);
@@ -53868,9 +54022,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
  // \u017C\xF3\u0142\u0107: zielonoz\u0142ota, p\u0142ynie ku przestrzeni wrotnej
  float nur=texture2D(tRozne,vec2(vUv.x*.060-uCzas*.10,vUv.y*.10)).r, rz=smoothstep(.75,.35,abs(vTh)-.5*(nur-.5)); alb=mix(alb,vec3(.84,.74,.20)*(.6+.6*nur),rz*.42); swW+=rz*.05*nur; mokro=1.25; prze=.95;`, po: "c+=alb*swW*1.6;" }),
     rozsiew: [{ typ: "mikrokosmek-zolciowy", gestosc: 9, lod: LOD_KOSMKOW, lodTel: LOD_KOSMKOW_TEL, filtr: (s, th, w) => {
-      const a = abs15(kr3(th));
-      return gl(0.62, 0.9, a) * gl(PI12 - 0.16, PI12 - 0.3, a) * gl(3, 10, s) * gl(LK + 4, LK - 10, s);
-    }, postac: (s, th, w, rn) => ({ h: lerp2(0.46, 0.92, rn()) * lerp2(0.7, 1, gl(0.6, 1.4, abs15(kr3(th)))), w: lerp2(0.3, 0.4, rn()), k: 0.1 }), material: (o) => materialPalcow({ ...o, dol: "#a4583e", gora: "#f0c07a", dol2: "#a4583e", gora2: "#ecd07c", s: [0, 160] }) }],
+      const a = abs16(kr3(th));
+      return gl(0.62, 0.9, a) * gl(PI13 - 0.16, PI13 - 0.3, a) * gl(3, 10, s) * gl(LK + 4, LK - 10, s);
+    }, postac: (s, th, w, rn) => ({ h: lerp2(0.46, 0.92, rn()) * lerp2(0.7, 1, gl(0.6, 1.4, abs16(kr3(th)))), w: lerp2(0.3, 0.4, rn()), k: 0.1 }), material: (o) => materialPalcow({ ...o, dol: "#a4583e", gora: "#f0c07a", dol2: "#a4583e", gora2: "#ecd07c", s: [0, 160] }) }],
     karty: [{ karta: "k-16-kanalik-zolciowy", s: 18, th: -0.55 }, { karta: "k-16-obwodki-zamykajace", s: 48, th: 0.5 }, { karta: "k-16-sklad-zolci", s: 78, th: -0.55 }, { karta: "k-16-bilirubina", s: 108, th: 0.55 }, { karta: "k-16-prad-zolci", s: 138, th: -0.5 }],
     wejscia: [],
     zapis: [{ s: 14, th: 0, n: "w kanaliku \u017C\xF3\u0142ciowym" }],
@@ -53900,7 +54054,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       mieszaj2(k, C2.bok, C2.gora, cl(0.5 - i.zag));
       m[0] = ileKom(w.r, 0.1);
       m[2] = 0.7;
-      m[3] = 0.6 * gl(2.2, 0.2, abs15(kr3(th)));
+      m[3] = 0.6 * gl(2.2, 0.2, abs16(kr3(th)));
     },
     material: (o) => materialZolci(o),
     karty: [{ karta: "k-16-hering", u: 0.45, th: 0.75 }],
@@ -53908,13 +54062,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     zapis: [],
     groza: []
   };
-  var rKan = (s) => s < LK ? 4.7 + 0.5 * sin14(s / 11) : lerp2(4.7, 80, (s - LK) / LH);
+  var rKan = (s) => s < LK ? 4.7 + 0.5 * sin15(s / 11) : lerp2(4.7, 80, (s - LK) / LH);
   var torKanalika = () => {
     const f2 = (a, b, n) => {
       const os = [], r = [];
       for (let i = 0; i <= n; i++) {
         const s = lerp2(a, b, i / n), z = gl(LK + 60, LK - 10, s);
-        os.push([11 * z * sin14(s / 17) + 5 * z * sin14(s / 7.3), 5 * z * sin14(s / 13 + 1), -s]);
+        os.push([11 * z * sin15(s / 17) + 5 * z * sin15(s / 7.3), 5 * z * sin15(s / 13 + 1), -s]);
         r.push(rKan(s));
       }
       return { os, r };
@@ -53924,7 +54078,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var kanalik_zolciowy_default = kanalik;
 
   // swiat/watroba.js
-  var { max: max17, min: min17, abs: abs16, exp: exp16, hypot: hypot14, atan2: atan25, sin: sin15, cos: cos17, PI: PI13, sqrt: sqrt13 } = Math;
+  var { max: max18, min: min18, abs: abs17, exp: exp17, hypot: hypot14, atan2: atan25, sin: sin16, cos: cos18, PI: PI14, sqrt: sqrt14 } = Math;
   var wek = (a) => new Vector3(...a);
   var tn = (p) => p.toArray();
   function watroba({ tor, jakosc: jakosc2 = 1, telefon, dwunastnica: DW }) {
@@ -53985,7 +54139,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           w.trz = { s: s0, th: o.th, r: 0.66, d };
         }
         w.odnogi = (We.odnogi || []).map((q) => {
-          const o = g(wek(q.x).addScaledVector(wek(q.kier), 0.6), K3[0].s1 * 0.4), r = min17(q.r * 0.62, ru.promien(o.s) * 0.62);
+          const o = g(wek(q.x).addScaledVector(wek(q.kier), 0.6), K3[0].s1 * 0.4), r = min18(q.r * 0.62, ru.promien(o.s) * 0.62);
           return { s: o.s, th: o.th, r, d: wek(q.kier) };
         }).filter((o) => o.s > 3).slice(0, 2);
         return w;
@@ -54010,7 +54164,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (!o) return;
         const k = zr.skala(o.s), R2 = zr.R0(o.s, o.th), w = TAU * R2 / OBW / k;
         m.uniforms.uZblM.value = 1;
-        m.uniforms.uDziury.value[nr2].set(zr.miarka(o.s), (o.th + PI13) / TAU % 1 * OBW, o.r / k, w);
+        m.uniforms.uDziury.value[nr2].set(zr.miarka(o.s), (o.th + PI14) / TAU % 1 * OBW, o.r / k, w);
       };
       u(mt[0], 0, wZ.odnogi[0]);
       u(mt[0], 1, wZ.odnogi[1]);
@@ -54051,7 +54205,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       })() }],
       wsp: (K3, ru) => {
         let rm = 0;
-        for (let i = 0; i <= ru.n; i++) rm = max17(rm, ru.r[i]);
+        for (let i = 0; i <= ru.n; i++) rm = max18(rm, ru.r[i]);
         return { rm };
       },
       rytm: rytmP,
@@ -54061,9 +54215,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const k = zr.skala(wZ.pech.s), nr2 = 1, R2 = zr.R0(wZ.pech.s, wZ.pech.th);
     }
     function rytmZ(S, G2, dt, sw) {
+      plyn(S, G2, dt, sw);
       const f2 = sw.ru.fale, L2 = sw.ru.L, w = sw.wsp, bl = S.przej?.brama == "brodawka";
-      let o = max17(otwarcie(S.t), stan2.wyrzut > 0 || bl ? 1 : 0);
-      stan2.otw += (o - stan2.otw) * min17(1, dt * (o > stan2.otw ? 4 : 6));
+      let o = max18(otwarcie(S.t), stan2.wyrzut > 0 || bl ? 1 : 0);
+      stan2.otw += (o - stan2.otw) * min18(1, dt * (o > stan2.otw ? 4 : 6));
       f2[2].set(w.zwieracz, 1 / 0.85, lerp2(0.95, 0.06, stan2.otw), lerp2(1, 0.3, stan2.otw));
       f2[3].z = 0;
       const p = S.t * 0.9 % 26;
@@ -54081,10 +54236,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     function pchnijZ(G2, S, dt, sw) {
       if (S.jazda) return 0;
-      const stoi = abs16(G2.vs) < 0.3;
-      S.naFali = G2.s < sw.ru.L - 14 ? 1 : 0;
-      let p = stoi ? 0 : 0.8;
-      if (stan2.otw > 0.5 && G2.s > sw.wsp.zwieracz - 5) p = max17(p, G2.s > sw.wsp.zwieracz - 0.6 ? 6 : 1.6);
+      const stoi = abs17(G2.vs) < 0.3;
+      S.naFali = cos18(G2.kier) > 0.2 ? 1 : 0;
+      let p = stoi || G2.vs < 0 ? 0 : 1;
+      if (stan2.otw > 0.5 && G2.s > sw.wsp.zwieracz - 5) p = max18(p, G2.s > sw.wsp.zwieracz - 0.6 ? 6 : 1.6);
       return p;
     }
     const CY = { spokoj: 40, sygnal: 5, skurcz: 4.5 };
@@ -54093,15 +54248,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       stan2.cykl = (stan2.cykl ?? 0) + dt * (tu ? 1 : 0.4);
       const c = stan2.cykl, a = c - CY.spokoj, b = a - CY.sygnal;
       stan2.cck = gl(0, 1.2, a) * gl(CY.skurcz, 0, b - 0.5);
-      stan2.skurcz = b > 0 ? sin15(PI13 * cl(b / CY.skurcz)) : 0;
+      stan2.skurcz = b > 0 ? sin16(PI14 * cl(b / CY.skurcz)) : 0;
       if (b > CY.skurcz) stan2.cykl = 0;
       uCck.value = stan2.cck;
       uKat.value = stan2.skurcz;
-      uWodaP.value += ((stan2.cck > 0.1 ? 0 : 1) - uWodaP.value) * min17(1, dt);
+      uWodaP.value += ((stan2.cck > 0.1 ? 0 : 1) - uWodaP.value) * min18(1, dt);
       const q = cl(b / CY.skurcz);
       f2[0].set(b > 0 ? lerp2(4, 62, q) : -900, 1 / 17, b > 0 ? 0.3 * gl(0, 0.15, q) * gl(1, 0.8, q) : 0, 0.15);
       f2[1].set(b > 0 ? 26 : -900, 1 / 40, 0.1 * stan2.skurcz, 0);
-      if (tu && a > 0 && a < dt * 2) S.sygnalCCK = S.t;
+      if (tu && a > 0 && !stan2.dymek) {
+        stan2.dymek = 1;
+        S.dymek = "Jelito da\u0142o znak: cholecystokinina p\u0142ynie naczyniami \u015Bciany. Zaraz p\u0119cherzyk si\u0119 skurczy!";
+      }
+      if (a < 0) stan2.dymek = 0;
       if (tu && b > 0.5 && q < 0.8 && !S.jazda && !S.przej && !stan2.wyrzut_ && G2.s > 6) {
         stan2.wyrzut_ = 1;
         stan2.wyrzut = 18;
@@ -54112,25 +54271,30 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     function pchnijP(G2, S) {
       if (S.jazda) return 0;
-      const stoi = abs16(G2.vs) < 0.3;
+      const stoi = abs17(G2.vs) < 0.3;
       return G2.s > pr.L - 34 && !stoi ? 0.5 : 0;
     }
     if (DW) {
       const n = (d, o = 0) => pw.clone().addScaledVector(nw, d), kD = DW.ru.skala(br.s);
-      przejscia.brodawka = () => ({ z: DW.id, do: "zolc", T: 3.3, przez: [n(-1.4 * kD), n(-0.2), n(2.4)], s: Lz - 7.4, x: 0, yB: PI13, zGory: 0.1, dip: 0.15, ciasno: 1, brama: "brodawka" });
-      przejscia.dwunastnica = () => ({ z: "zolc", do: DW.id, T: 2.8, przez: [n(1.2), n(-0.6), n(-1.3 * kD)], s: br.s + 4.5, x: DW.ru.promien(br.s) * sin15(br.th) * 0.62, yB: 0, zGory: 0.9, dip: 0.1, ciasno: 0.8, brama: "brodawka", lad: 1 });
+      przejscia.brodawka = () => ({ z: DW.id, do: "zolc", T: 3.3, przez: [n(-1.4 * kD), n(-0.2), n(2.4)], s: Lz - 7.4, x: 0, yB: PI14, zGory: 0.1, dip: 0.15, ciasno: 1, brama: "brodawka" });
+      przejscia.dwunastnica = () => ({ z: "zolc", do: DW.id, T: 2.8, przez: [n(1.2), n(-0.6), n(-1.3 * kD)], s: br.s + 4.5, x: DW.ru.promien(br.s) * sin16(br.th) * 0.62, yB: 0, zGory: 0.9, dip: 0.1, ciasno: 0.8, brama: "brodawka", lad: 1 });
       sas.push([DW.id, () => br.s, "zolc", Lz - 1], ["zolc", () => Lz, DW.id, br.s]);
       autoL.push((G2) => G2.sw == zolc && G2.s > Lz - 1.15 ? "dwunastnica" : null);
     }
     {
       const n = (d) => pP.clone().addScaledVector(nP, d), k = zr.skala(wZ.pech.s), kP = pr.skala(pr.L - 2);
       zolc.wejscia.push({ id: "pecherzyk", n: "przew\xF3d p\u0119cherzykowy", s: wZ.pech.s, th: wZ.pech.th, kr: 2, rura: "pecherzyk", przycisk: "Skr\u0119\u0107 do przewodu p\u0119cherzykowego", zasieg: 3, blask: 0.7 });
-      przejscia.pecherzyk = () => ({ z: "zolc", do: "pecherzyk", T: 2.2, przez: [n(-1.2 * k), n(0.5), n(1.6)], s: pr.L - 3.6, yB: PI13, zGory: 0.1, dip: 0.1, ciasno: 0.5 });
+      przejscia.pecherzyk = () => ({ z: "zolc", do: "pecherzyk", T: 2.2, przez: [n(-1.2 * k), n(0.5), n(1.6)], s: pr.L - 3.6, yB: PI14, zGory: 0.1, dip: 0.1, ciasno: 0.5 });
       przejscia.zpecherzyka = () => ({ z: "pecherzyk", do: "zolc", T: 1.9, przez: [n(1.4), n(0.2), n(-1.1 * k)], s: wZ.pech.s + 4.2, x: 0, yB: 0, zGory: 0.3, dip: 0.1, ciasno: 0.5 });
       sas.push(["zolc", () => wZ.pech.s, "pecherzyk", pr.L - 1], ["pecherzyk", () => pr.L, "zolc", wZ.pech.s]);
       autoL.push((G2) => {
         if (G2.sw == pech && G2.s > pr.L - 1.35) return "zpecherzyka";
       });
+    }
+    function plyn(S, G2, dt, sw) {
+      if (G2.sw != sw) return;
+      if (S.jazda) stan2.plynie = S.t;
+      else if (!S.przej && stan2.plynie && S.t - stan2.plynie < 2.4 && G2.s < 14 * sw.ru.skala(0)) S.jazda = { cel: sw.przystanki[0], t: 0.4, v: 7, vm: telefon ? 17 : 20, moc: 0 };
     }
     const maly = (id, n, odc, skala, o = {}) => {
       const sw = ciag({ id, n, jakosc: jakosc2, telefon, gora: [0, 1, 0], krok: o.krok || 0.25, wygladz: o.wygladz || 1.2, wygladzK: o.wygladzK ?? 2, obwod: o.obwod || 24, oknoK: o.oknoK || 1.5, koniecA: o.kA ?? 0, koniecB: o.kB ?? 0, odcinki: odc, wsp: o.wsp, rytm: o.rytm, pchnij: o.pchnij });
@@ -54151,18 +54315,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const os2 = [], r = [];
       for (let i = 0; i <= 140; i++) {
         const s = i / 140 * LP;
-        os2.push([26 * sin15(s / 95) * gl(0, 90, s) * gl(LP, LP - 120, s), 9 * sin15(s / 70) * gl(0, 90, s) * gl(LP, LP - 120, s), -s]);
+        os2.push([26 * sin16(s / 95) * gl(0, 90, s) * gl(LP, LP - 120, s), 9 * sin16(s / 70) * gl(0, 90, s) * gl(LP, LP - 120, s), -s]);
         r.push(lerp2(8, zr.promien(0) * 1e3, s / LP));
       }
       return { os: os2, r };
-    })() }], 1e-3, { krok: 0.5, wygladz: 3, wygladzK: 4, obwod: OBW, oknoK: 4, podpis: "maskotka maleje do wielko\u015Bci kom\xF3rki", rytm: rytmPz, pchnij: pradZ });
+    })() }], 1e-3, { krok: 0.5, wygladz: 3, wygladzK: 4, obwod: OBW, oknoK: 4, podpis: "maskotka maleje do wielko\u015Bci kom\xF3rki", rytm: plyn, pchnij: pradZ });
     {
       const q = osadz(zolc, 0.02, pz2.ru, pz2.ru.L);
       pz2.korzen.q.copy(q);
       pz2.korzen.poz.copy(zr.v3(zr.C, 0)).sub(pz2.ru.v3(pz2.ru.C, pz2.ru.L).applyQuaternion(q).multiplyScalar(1e-3));
       skalowanyOdswiez(pz2);
     }
-    const [tK, tH] = torKanalika(), kn = maly("kanalik", "Kanalik \u017C\xF3\u0142ciowy", [{ id: "kanalik-zolciowy", n: kanalik_zolciowy_default.n, k: kanalik_zolciowy_default, tor: tK }, { id: "kanalik-heringa", n: hering.n, k: hering, tor: tH }], 1e-4, { krok: 0.3, wygladz: 2, wygladzK: 3, obwod: OBW, oknoK: 2, kA: 5, podpis: "maskotka ma teraz ok. 0,1 \xB5m", pchnij: pradZ });
+    const [tK, tH] = torKanalika(), kn = maly("kanalik", "Kanalik \u017C\xF3\u0142ciowy", [{ id: "kanalik-zolciowy", n: kanalik_zolciowy_default.n, k: kanalik_zolciowy_default, tor: tK }, { id: "kanalik-heringa", n: hering.n, k: hering, tor: tH }], 1e-4, { krok: 0.3, wygladz: 2, wygladzK: 3, obwod: OBW, oknoK: 2, kA: 5, podpis: "maskotka ma teraz ok. 0,1 \xB5m", rytm: plyn, pchnij: pradZ });
     {
       const q = osadz(pz2, 0.2, kn.ru, kn.ru.L);
       kn.korzen.q.copy(q);
@@ -54170,25 +54334,29 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       skalowanyOdswiez(kn);
     }
     const wr = maly("wrotna", "Przestrze\u0144 wrotna", [{ id: "przestrzen-wrotna", n: przestrzen_wrotna_default.n, k: przestrzen_wrotna_default, tor: torWrotnej() }], 8e-3, { jedn: 1, kB: 7, podpis: "maskotka ma teraz wielko\u015B\u0107 krwinki", wygladz: 1.5 }), zra = dod2(swiatZrazika({ jakosc: jakosc2, telefon })), za = maly("zatoka", "Przestrze\u0144 oko\u0142ozatokowa", [{ id: "przestrzen-okolozatokowa", n: zatoka_default.n, k: zatoka_default, tor: torDissego() }], 15e-5, { jedn: 1, kA: 6, kB: 6, wsp: () => ({ wej: { s: 107 } }), podpis: "maskotka ma teraz ok. 0,15 \xB5m \u2013 tyle co okienko \u015Br\xF3db\u0142onka" }), he = maly("hepatocyt", "Wn\u0119trze hepatocytu", [{ id: "hepatocyt", n: komora_hepatocytu_default.n, k: komora_hepatocytu_default, tor: torHali() }], 5e-4, { jedn: 1, podpis: "maskotka ma teraz p\xF3\u0142 mikrometra" });
+    const nb = maly("nablonek", "Nab\u0142onek p\u0119cherzyka", [{ id: "nablonek-pecherzyka", n: nablonek_pecherzyka_default.n, k: nablonek_pecherzyka_default, tor: torSzczeliny() }], 4e-4, { jedn: 1, kA: 3, kB: 8, podpis: "maskotka ma teraz ok. 0,4 \xB5m" });
+    const wN = { s: 46, th: 0.98 };
+    pech.wejscia.push({ id: "nablonek", n: "nab\u0142onek p\u0119cherzyka", s: wN.s, th: wN.th, kr: 0, rura: "nablonek", przycisk: "Wci\u015Bnij si\u0119 z wod\u0105 mi\u0119dzy kom\xF3rki", zasieg: 3.4, blask: 0.9 });
     zra.korzen.poz.copy(zr.v3(zr.C, 0));
     skalowanyOdswiez(zra);
-    function rytmPz() {
-    }
     function pradZ(G2, S) {
       if (S.jazda) return 0;
-      const stoi = abs16(G2.vs) < 0.3;
-      S.naFali = 0;
-      return stoi ? 0 : 0.7;
+      S.naFali = cos18(G2.kier) > 0.2 ? 1 : 0;
+      return abs17(G2.vs) < 0.3 || G2.vs < 0 ? 0 : 1;
     }
     const styk = (A, B, a, b) => {
-      const kA = A.ru.skala(A.ru.L), kB = B.ru.skala(0), na = `${A.id}>${B.id}`, nb = `${B.id}>${A.id}`;
+      const kA = A.ru.skala(A.ru.L), kB = B.ru.skala(0), na = `${A.id}>${B.id}`, nb2 = `${B.id}>${A.id}`;
       przejscia[na] = () => ({ z: A.id, do: B.id, T: 0.9, przez: [doMm(A, A.ru.xy(A.ru.L - 0.8 * kA, 0, -A.ru.promien(A.ru.L) * 0.8))], s: 5.2 * kB, x: 0, yB: 0, zGory: 0.05, ciasno: 0, rowno: 1 });
-      przejscia[nb] = () => ({ z: B.id, do: A.id, T: 0.9, przez: [doMm(B, B.ru.xy(0.8 * kB, 0, -B.ru.promien(0) * 0.8))], s: A.ru.L - 5.2 * kA, x: 0, yB: PI13, zGory: 0.05, ciasno: 0, rowno: 1 });
+      przejscia[nb2] = () => ({ z: B.id, do: A.id, T: 0.9, przez: [doMm(B, B.ru.xy(0.8 * kB, 0, -B.ru.promien(0) * 0.8))], s: A.ru.L - 5.2 * kA, x: 0, yB: PI14, zGory: 0.05, ciasno: 0, rowno: 1 });
       sas.push([A.id, () => A.ru.L, B.id, 0.5 * kB], [B.id, () => 0, A.id, A.ru.L - 0.5 * kA]);
-      autoL.push((G2) => G2.sw == A && G2.s > A.ru.L - 2.2 * kA ? na : G2.sw == B && G2.s < 2.2 * kB ? nb : null);
+      autoL.push((G2) => G2.sw == A && G2.s > A.ru.L - 2.2 * kA ? na : G2.sw == B && G2.s < 2.2 * kB ? nb2 : null);
     };
     styk(kn, pz2);
     styk(pz2, zolc);
+    for (const x of [kn, pz2, zolc]) {
+      x.przystanki = [x == zolc ? Lz - 5.4 : x.ru.L - x.ru.skala(x.ru.L)];
+      x.naFali = "Pop\u0142y\u0144 z pr\u0105dem \u017C\xF3\u0142ci";
+    }
     const zestaw2 = (B, pB, dB, pA, dA, bezObrotu) => {
       const K3 = B.korzen;
       if (!bezObrotu) K3.q.setFromUnitVectors(dB.clone().normalize(), dA.clone().normalize());
@@ -54226,7 +54394,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     };
     przejscia.wrotna2 = () => {
       const a = doZr();
-      return { z: "zrazik", do: "wrotna", brama: "blona", T: 2.4, przez: [mm(zra, wejZ.w.s + 1, 0, zra.ru.y(wejZ.w.s + 1, 0) + 1.5), a.p.clone().addScaledVector(a.n, 4e-3), a.p.clone().addScaledVector(a.n, -0.014)], s: 52, x: 0, yB: PI13, zGory: 0.3, ciasno: 0.8, dip: 0.2 };
+      return { z: "zrazik", do: "wrotna", brama: "blona", T: 2.4, przez: [mm(zra, wejZ.w.s + 1, 0, zra.ru.y(wejZ.w.s + 1, 0) + 1.5), a.p.clone().addScaledVector(a.n, 4e-3), a.p.clone().addScaledVector(a.n, -0.014)], s: 52, x: 0, yB: PI14, zGory: 0.3, ciasno: 0.8, dip: 0.2 };
     };
     wejZ.rura = "wrotna2";
     let okno2 = zra.okna[0];
@@ -54258,7 +54426,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     };
     przejscia.zatoka2 = () => {
       const a = ustHe();
-      return { z: "hepatocyt", do: "zatoka", brama: "blona", T: 2.8, przez: [mm(he, 1.2, 0, he.ru.y(1.5, 0) + 1.4), a.p.clone().addScaledVector(a.n, 1e-4), a.p.clone().addScaledVector(a.n, -4e-4)], s: 97, yB: PI13, zGory: 0.3, ciasno: 1, dip: 0.3 };
+      return { z: "hepatocyt", do: "zatoka", brama: "blona", T: 2.8, przez: [mm(he, 1.2, 0, he.ru.y(1.5, 0) + 1.4), a.p.clone().addScaledVector(a.n, 1e-4), a.p.clone().addScaledVector(a.n, -4e-4)], s: 97, yB: PI14, zGory: 0.3, ciasno: 1, dip: 0.3 };
+    };
+    const doNb = () => {
+      const a = naSc(pech, wN.s, wN.th);
+      zestaw2(nb, nb.ru.v3(nb.ru.C, 0.6), kierA(nb, 0.6), a.p, a.n);
+      return a;
+    };
+    przejscia.nablonek = () => {
+      const a = doNb(), k = pr.skala(wN.s);
+      return { z: "pecherzyk", do: "nablonek", T: 3.8, brama: "blona", przez: [a.p.clone().addScaledVector(a.n, -0.9 * k), a.p.clone().addScaledVector(a.n, -0.02), mm(nb, 3)], s: 7.5, yB: 0, zGory: 0.2, ciasno: 1, dip: 0 };
+    };
+    przejscia.pecherzyk2 = () => {
+      const a = doNb(), k = pr.skala(wN.s);
+      return { z: "nablonek", do: "pecherzyk", T: 3.4, brama: "blona", przez: [mm(nb, 2), a.p.clone().addScaledVector(a.n, -0.02), a.p.clone().addScaledVector(a.n, -1.1 * k)], s: wN.s + 1.5 * k, x: pr.promien(wN.s) * 0.5, yB: 0, zGory: 0.3, ciasno: 1, dip: 0 };
     };
     const HE = DL2 - 1.8;
     przejscia.kanalik = () => {
@@ -54266,7 +54447,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       zestaw2(he, he.ru.xy(DL2 - 0.4, 0, he.ru.y(HE, 0) + 1.4), kierA(he, HE), p, d);
       return { z: "hepatocyt", do: "kanalik", brama: "blona", T: 3.2, przez: [mm(he, DL2 - 1.6, 0, he.ru.y(HE, 0) + 1.4), p, doMm(kn, kn.ru.v3(kn.ru.C, 8))], s: 14, yB: 0, zGory: 0.2, ciasno: 1, dip: 0.3, lad: 1 };
     };
-    for (const x of [pz2, wr, zra, za, he, kn]) {
+    for (const x of [pz2, wr, zra, za, he, kn, nb]) {
       const r02 = x.rysuj;
       x.rysuj = (e2) => {
         const z = e2.S.przej;
@@ -54280,7 +54461,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         r02(e2);
       };
     }
-    const sasiedzi = (sw, s) => sas.filter(([a, f2]) => a == sw.id && abs16(f2() - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 26).map(([, , b, sb]) => ({ sw: b == DW?.id ? DW : swiaty[b], s: sb })), auto = (G2) => {
+    const sasiedzi = (sw, s) => sas.filter(([a, f2]) => a == sw.id && abs17(f2() - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 26).map(([, , b, sb]) => ({ sw: b == DW?.id ? DW : swiaty[b], s: sb })), auto = (G2) => {
       for (const f2 of autoL) {
         const a = f2(G2);
         if (a) return a;
@@ -54292,7 +54473,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
 
   // podglad/watroba_przed.js
-  var { atan2: atan26, hypot: hypot15, PI: PI14 } = Math;
+  var { atan2: atan26, hypot: hypot15, PI: PI15 } = Math;
   var kr4 = (d) => d - TAU * Math.round(d / TAU);
   function calosc({ dane, jakosc: jakosc2 = 1, telefon, naNowy }) {
     const T = Object.fromEntries(dane.zoladek.tory.map((t) => [t.id, t])), Br = new Vector3(-48.5, -117, 1020);
@@ -54313,10 +54494,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
 
   // swiat/mikro-wspolne.js
-  var { cos: cos18, sin: sin16, max: max18, min: min18, round: round6 } = Math;
+  var { cos: cos19, sin: sin17, max: max19, min: min19, round: round6 } = Math;
   var V3 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   function odcinki(ru, mat6, barwaF, { gest = 0.3, ln = 96, dl = 13, jak = 1 } = {}) {
-    const L2 = ru.miarka(ru.L), n = max18(1, round6(L2 / dl)), o = [];
+    const L2 = ru.miarka(ru.L), n = max19(1, round6(L2 / dl)), o = [];
     for (let z = 0; z < n; z++) {
       const a = z ? ru.s_z_miarki(L2 * z / n) : 0, b = z < n - 1 ? ru.s_z_miarki(L2 * (z + 1) / n) : ru.L, me = siatkaPozniej(pusta(mat6), () => ru.odcinekKrokami(a, b, { gest: gest / jak, ln: round6(ln * jak / 4) * 4, barwa: barwaF }));
       o.push({ me, a, b });
@@ -54335,7 +54516,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function* ksztaltPrzewodow(G2, gest) {
     let nv = 0, ni = 0;
     for (const g of G2) {
-      g.boki = max18(5, round6(g.boki * gest));
+      g.boki = max19(5, round6(g.boki * gest));
       nv += (g.seg + 1) * (g.boki + 1);
       ni += g.seg * g.boki * 6;
     }
@@ -54347,11 +54528,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (nr2 % 2) yield;
       const c = new CatmullRomCurve3(g.P), F2 = c.computeFrenetFrames(g.seg), L2 = c.getLength(), b0 = q;
       for (let i = 0; i <= g.seg; i++) {
-        const t = i / g.seg, u_ = min18(t, 1 - t) * L2 / (g.rad * 1.6), r = g.rad * (g.kon === false || u_ >= 1 ? 1 : Math.sqrt(max18(0, 1 - (1 - u_) ** 2)));
+        const t = i / g.seg, u_ = min19(t, 1 - t) * L2 / (g.rad * 1.6), r = g.rad * (g.kon === false || u_ >= 1 ? 1 : Math.sqrt(max19(0, 1 - (1 - u_) ** 2)));
         c.getPointAt(t, v);
         for (let j = 0; j <= g.boki; j++, q++) {
           const a = j / g.boki * TAU;
-          n.copy(F2.normals[i]).multiplyScalar(cos18(a)).addScaledVector(F2.binormals[i], sin16(a));
+          n.copy(F2.normals[i]).multiplyScalar(cos19(a)).addScaledVector(F2.binormals[i], sin17(a));
           b.copy(v).addScaledVector(n, r).toArray(po, 3 * q);
           n.toArray(no, 3 * q);
           uv.set([t * L2, a / TAU, g.rodz, nr2 * 0.618 % 1], 4 * q);
@@ -54416,12 +54597,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
 
   // swiat/kubek-smakowy.js
-  var { cos: cos19, sin: sin17, abs: abs17, exp: exp17, log: log4, max: max19, min: min19, sqrt: sqrt14, PI: PI15 } = Math;
+  var { cos: cos20, sin: sin18, abs: abs18, exp: exp18, log: log4, max: max20, min: min20, sqrt: sqrt15, PI: PI16 } = Math;
   var OB = 18;
   var NK = 16;
   var E = { por: 38, kubek: 34, dno: 11 };
-  var skret = (s) => 0.9 * sin17(s * 0.11);
-  var log23 = (a, b, t) => exp17(lerp2(log4(a), log4(b), t));
+  var skret = (s) => 0.9 * sin18(s * 0.11);
+  var log23 = (a, b, t) => exp18(lerp2(log4(a), log4(b), t));
   var SMAK = ["#ffffff", "#c8ff4a", "#ff8ad0", "#7ad0ff", "#ffb347"];
   var mat = (L2) => materialSciany({ obwod: OB, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() }, uKon: { value: L2 } }, funkcje: GLSL_KRATA + `uniform sampler2D tKom; uniform float uKon; float los(float x){ return fract(sin(x*12.9898)*43758.5453); }`, tresc: `
   float dyt=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if(vUv.z<70.*dyt) discard; float e=uKon-vUv.z, sw=0.; vec3 Vt=vec3(dot(V,T),dot(V,B),max(dot(V,N),.35)); vec2 par=Vt.xy/Vt.z; par*=min(1.,1.1/max(length(par),.01)); float kub=smoothstep(${E.por + 1}.,${E.kubek}.,e), dno=smoothstep(${E.dno + 1.5},${E.dno - 1}.,e);
@@ -54456,15 +54637,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         let i = 0;
         while (i < pr.length - 2 && e2 > pr[i + 1][0]) i++;
         const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], e2));
-        return e2 < 4.4 ? r * sqrt14(max19(4e-4, 1 - (1 - e2 / 4.4) ** 2)) : r;
+        return e2 < 4.4 ? r * sqrt15(max20(4e-4, 1 - (1 - e2 / 4.4) ** 2)) : r;
       };
       let L2 = 0;
-      const ru = new Rura({ id: "kubek-smakowy", os, r: (s, l) => rf2(s, L2 = l), miara: () => 1, gora: [0, 0, -1], wygladz: 12, wygladzR: 0, wygladzK: 0, krok: 0.22, obwod: OB, przekroj: (s, th) => 1 + 1.15 * sin17(th) ** 2 * gl(62, 130, L2 - s), relief: (s, th) => {
+      const ru = new Rura({ id: "kubek-smakowy", os, r: (s, l) => rf2(s, L2 = l), miara: () => 1, gora: [0, 0, -1], wygladz: 12, wygladzR: 0, wygladzK: 0, krok: 0.22, obwod: OB, przekroj: (s, th) => 1 + 1.15 * sin18(th) ** 2 * gl(62, 130, L2 - s), relief: (s, th) => {
         const e2 = L2 - s, z2 = gl(E.por, E.kubek - 2, e2) * gl(E.dno - 1, E.dno + 2, e2);
         let h = 0;
         if (z2 > 0) {
           const u = (th / TAU + 0.5) * NK + skret(s), f2 = u - Math.floor(u) - 0.5;
-          h += z2 * 0.95 * (cos19(f2 * PI15) ** 0.8 - 0.45);
+          h += z2 * 0.95 * (cos20(f2 * PI16) ** 0.8 - 0.45);
         }
         if (e2 < E.dno + 1) h += gl(E.dno + 1, E.dno - 1, e2) * 0.35 * szum(s * 0.8, th / TAU * 14, 14);
         if (e2 > 50) h += 0.35 * kk(e2) * 0.35 * szum(s / 40, th / TAU * 6, 6) * gl(50, 90, e2);
@@ -54486,12 +54667,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const rn = ziarno(8), G2 = [], pt = (e2, th, q) => ru.punkt(L2 - e2, th, ru.R0(L2 - e2, th) * q);
       for (let i = 0; i < 30; i++) {
         const t = i / 30 * TAU + rn() * 0.2, o = [];
-        for (let j = 0; j <= 4; j++) o.push(pt(E.kubek - 0.5 + j * 1.25, t + 0.1 * sin17(j + i), lerp2(0.95, 0.72, j / 4)));
+        for (let j = 0; j <= 4; j++) o.push(pt(E.kubek - 0.5 + j * 1.25, t + 0.1 * sin18(j + i), lerp2(0.95, 0.72, j / 4)));
         G2.push({ P: o, rad: 0.1, boki: 5, seg: 8, rodz: 0, kol: barwa("#ffe6b8"), zwez: 0 });
       }
       for (let i = 0; i < 7; i++) {
         const t = i / 7 * TAU + 0.3, o = [];
-        for (let j = 0; j <= 7; j++) o.push(pt(3.2 + j * 1.9, t + 0.22 * sin17(j * 1.1 + i * 2), 0.93 - 0.02 * j));
+        for (let j = 0; j <= 7; j++) o.push(pt(3.2 + j * 1.9, t + 0.22 * sin18(j * 1.1 + i * 2), 0.93 - 0.02 * j));
         G2.push({ P: o, rad: 0.2, boki: 7, seg: 30, rodz: 2, kol: barwa("#ffd35e") });
       }
       g.add(przewody(G2, jak));
@@ -54509,9 +54690,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         widoczne(O, G_, 30);
         for (let i = 0; i < N3; i++) {
           const q = i * 0.618 % 1, t = (S.t * 0.055 + q) % 1, e2 = t < 0.8 ? log23(300, E.por, t / 0.8) : lerp2(E.por, 15 + 14 * q, (t - 0.8) / 0.2), s = L2 - e2, k = ru.skala(s), th = q * 40 + S.t * 0.2, R2 = ru.R0(s, th);
-          ru.punkt(s, th, R2 * (0.25 + 0.4 * (i * 0.37 % 1)) * (abs17(e2 - E.por) < 4 ? 0.5 : 1), p);
-          const r = k * lerp2(0.075, 0.12, q) * sin17(PI15 * min19(1, t * 12, (1 - t) * 12));
-          im.setMatrixAt(i, M2.compose(p, Q, z.setScalar(max19(r, 1e-4))));
+          ru.punkt(s, th, R2 * (0.25 + 0.4 * (i * 0.37 % 1)) * (abs18(e2 - E.por) < 4 ? 0.5 : 1), p);
+          const r = k * lerp2(0.075, 0.12, q) * sin18(PI16 * min20(1, t * 12, (1 - t) * 12));
+          im.setMatrixAt(i, M2.compose(p, Q, z.setScalar(max20(r, 1e-4))));
         }
         im.instanceMatrix.needsUpdate = true;
       };
@@ -54521,7 +54702,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var kubek_smakowy_default = MOD;
 
   // swiat/krypta-migdalka.js
-  var { cos: cos20, sin: sin18, max: max20, sqrt: sqrt15 } = Math;
+  var { cos: cos21, sin: sin19, max: max21, sqrt: sqrt16 } = Math;
   var OB2 = 24;
   var STREFY = [60, 73, 86];
   var mat2 = () => materialSciany({ obwod: OB2, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom;", tresc: `
@@ -54548,8 +54729,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         let i = 0;
         while (i < pr.length - 2 && s > pr[i + 1][0]) i++;
         const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], s)), z = L3 - s;
-        return z < 15 ? r * sqrt15(max20(4e-4, 1 - (1 - z / 15) ** 2)) : r;
-      }, przekroj: (s, th) => 1 + 0.22 * cos20(2 * th + s * 0.05) * gl(60, 50, s), relief: (s, th) => {
+        return z < 15 ? r * sqrt16(max21(4e-4, 1 - (1 - z / 15) ** 2)) : r;
+      }, przekroj: (s, th) => 1 + 0.22 * cos21(2 * th + s * 0.05) * gl(60, 50, s), relief: (s, th) => {
         const a = th / TAU;
         let h = gl(60, 50, s) * (1.1 * szum(s / 9, a * 5, 5) + 0.4 * szum(s / 3.6, a * 9, 9));
         h += 0.3 * komorka(s * 0.036, a * 2 + 0.5).h * gl(76, 70, s);
@@ -54571,7 +54752,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       for (let i = 0; i < 22; i++) K3.push({ p: pt(lerp2(8, 56, rn()), rn() * TAU, lerp2(0.35, 0.92, rn())), r: lerp2(0.38, 0.5, rn()), typ: 0, dryf: 0.35 });
       for (let i = 0; i < 9; i++) {
         const c = pt(lerp2(10, 50, rn()), rn() * TAU, lerp2(0.3, 0.75, rn())), d = V3(rn() - 0.5, rn() - 0.5, rn() - 0.5).normalize(), q = rn();
-        for (let j = 0; j < 6; j++) K3.push({ p: c.clone().addScaledVector(d, j * 0.17).add(V3(sin18(j) * 0.05, cos20(j * 1.3) * 0.05, 0)), r: 0.095, typ: 0, los: q, dryf: 0.6 });
+        for (let j = 0; j < 6; j++) K3.push({ p: c.clone().addScaledVector(d, j * 0.17).add(V3(sin19(j) * 0.05, cos21(j * 1.3) * 0.05, 0)), r: 0.095, typ: 0, los: q, dryf: 0.6 });
       }
       for (let i = 0; i < 230 * jak; i++) {
         const s = lerp2(72, 90, rn()), t = rn() * TAU;
@@ -54587,12 +54768,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const G2 = [];
       for (let i = 0; i < 9; i++) {
         const s0 = 88 + i * 4.4, t0 = rn() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(cl(s0 + sin18(j * 0.8 + i) * 2.4, 76, L2 - 2), t0 + (j / 8 - 0.5) * 2.4, 1.05 - 0.16 * sin18(j / 8 * Math.PI)));
+        for (let j = 0; j <= 8; j++) o.push(pt(cl(s0 + sin19(j * 0.8 + i) * 2.4, 76, L2 - 2), t0 + (j / 8 - 0.5) * 2.4, 1.05 - 0.16 * sin19(j / 8 * Math.PI)));
         G2.push({ P: o, rad: 0.12 + 0.1 * rn(), boki: 6, seg: 22, rodz: 0, kol: barwa("#ffd9dc") });
       }
       {
         const o = [];
-        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(77, L2 - 5, j / 12), 2.3 + 0.5 * sin18(j * 0.7), 0.9));
+        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(77, L2 - 5, j / 12), 2.3 + 0.5 * sin19(j * 0.7), 0.9));
         G2.push({ P: o, rad: 0.85, boki: 14, seg: 80, rodz: 1, kol: barwa("#d2352f") });
       }
       g.add(przewody(G2, jak));
@@ -54605,7 +54786,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var krypta_migdalka_default = MOD2;
 
   // swiat/sciana-przelyku.js
-  var { cos: cos21, sin: sin19, abs: abs18, max: max21, min: min20, sqrt: sqrt16, PI: PI16, floor: floor12, hypot: hypot16, exp: exp18 } = Math;
+  var { cos: cos22, sin: sin20, abs: abs19, max: max22, min: min21, sqrt: sqrt17, PI: PI17, floor: floor12, hypot: hypot16, exp: exp19 } = Math;
   var OB3 = 24;
   var Z = { nabl: 26, wlasciwa: 42, miesniowa: 54, podsluz: 96, okrezna: 122, splot: 131, podluzna: 152 };
   var NAZWY2 = [[Z.nabl, "Nab\u0142onek wielowarstwowy p\u0142aski"], [Z.wlasciwa, "Blaszka w\u0142a\u015Bciwa"], [Z.miesniowa, "Blaszka mi\u0119\u015Bniowa b\u0142ony \u015Bluzowej"], [Z.podsluz, "Tkanka pod\u015Bluzowa"], [Z.okrezna, "Mi\u0119\u015Bni\xF3wka: warstwa okr\u0119\u017Cna"], [Z.splot, "Splot mi\u0119dzy warstwami mi\u0119\u015Bni"], [Z.podluzna, "Mi\u0119\u015Bni\xF3wka: warstwa pod\u0142u\u017Cna"], [1e9, "Przydanka"]];
@@ -54649,13 +54830,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           let i = 0;
           while (i < pr.length - 2 && s > pr[i + 1][0]) i++;
           const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], s)), z = L3 - s;
-          return z < 11 ? r * sqrt16(max21(4e-4, 1 - (1 - z / 11) ** 2)) : r;
+          return z < 11 ? r * sqrt17(max22(4e-4, 1 - (1 - z / 11) ** 2)) : r;
         },
         relief: (s, th) => {
-          const a = th / TAU, l = 1 - gl(Z.nabl - 1, Z.nabl + 1, s), m = okno(Z.wlasciwa, Z.miesniowa, s), k = max21(okno(Z.podsluz, Z.okrezna, s), okno(Z.splot, Z.podluzna, s)), r = max21(0, 1 - l - m - k);
+          const a = th / TAU, l = 1 - gl(Z.nabl - 1, Z.nabl + 1, s), m = okno(Z.wlasciwa, Z.miesniowa, s), k = max22(okno(Z.podsluz, Z.okrezna, s), okno(Z.splot, Z.podluzna, s)), r = max22(0, 1 - l - m - k);
           let h = l * (0.2 * komorka(s * 0.11, a * 2 + 0.5).h + 0.16 * szum(s / 5, a * 4, 4));
           if (m) {
-            const f2 = a * 11 + 0.3 * szum(s / 8, a * 5, 5), g2 = abs18(f2 - Math.round(f2)) * 2;
+            const f2 = a * 11 + 0.3 * szum(s / 8, a * 5, 5), g2 = abs19(f2 - Math.round(f2)) * 2;
             h += m * 0.42 * (1 - g2 * g2);
           }
           if (r) h += r * (0.5 * szum(s / 3, a * 7, 7) + 0.3 * szum(s / 1.4, a * 14, 14));
@@ -54666,37 +54847,37 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       ru.k.fill(1);
       for (let i = 0; i <= ru.n; i++) ru.su[i] = i * ru.ds;
       ru.margines = 0.36;
-      const L2 = ru.L, C11 = { n: barwa("#ffffff"), wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c8a8"), mm: barwa(["#c23a3c", "#c84a48", "#d8605a"][typ]), pz: barwa("#fbe0b0"), cien: barwa("#7a2b45") };
+      const L2 = ru.L, C12 = { n: barwa("#ffffff"), wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c8a8"), mm: barwa(["#c23a3c", "#c84a48", "#d8605a"][typ]), pz: barwa("#fbe0b0"), cien: barwa("#7a2b45") };
       const bar = (s, th, i, k, m) => {
-        const wM2 = okno(Z.wlasciwa, Z.miesniowa, s), wK = max21(okno(Z.podsluz, Z.okrezna, s), okno(Z.splot, Z.podluzna, s)), po = gl(Z.miesniowa - 2, Z.miesniowa + 4, s), pz2 = gl(Z.podluzna - 2, Z.podluzna + 4, s), g2 = cl(0.55 - i.zag * 0.8), na = 1 - gl(Z.nabl - 1, Z.nabl + 1, s);
+        const wM2 = okno(Z.wlasciwa, Z.miesniowa, s), wK = max22(okno(Z.podsluz, Z.okrezna, s), okno(Z.splot, Z.podluzna, s)), po = gl(Z.miesniowa - 2, Z.miesniowa + 4, s), pz2 = gl(Z.podluzna - 2, Z.podluzna + 4, s), g2 = cl(0.55 - i.zag * 0.8), na = 1 - gl(Z.nabl - 1, Z.nabl + 1, s);
         for (let t = 0; t < 3; t++) {
-          let c = lerp2(C11.wl[t], C11.po[t], po);
-          c = lerp2(c, C11.pz[t], pz2);
-          c = lerp2(c, C11.mi[t], wM2);
-          c = lerp2(c, C11.mm[t], wK);
-          k[t] = lerp2(lerp2(C11.cien[t], c, 0.35 + 0.65 * g2), cl(1 - i.zag * 0.5, 0.6, 1), na);
+          let c = lerp2(C12.wl[t], C12.po[t], po);
+          c = lerp2(c, C12.pz[t], pz2);
+          c = lerp2(c, C12.mi[t], wM2);
+          c = lerp2(c, C12.mm[t], wK);
+          k[t] = lerp2(lerp2(C12.cien[t], c, 0.35 + 0.65 * g2), cl(1 - i.zag * 0.5, 0.6, 1), na);
         }
         m[2] = 0.75;
         m[1] = cl(m[1] * lerp2(0.7, 1, gl(0, 4, s)));
       };
       const g = new Group(), O = odcinki(ru, mat3(), bar, { gest: 0.3, ln: 104, dl: 13, jak });
       O.forEach((o) => g.add(o.me));
-      const rn = ziarno(40 + typ), G2 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs18(t - TAU * Math.round(t / TAU));
+      const rn = ziarno(40 + typ), G2 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs19(t - TAU * Math.round(t / TAU));
       for (let i = 0; i < 5; i++) {
         const s = Z.nabl + 3 + i * 2.6, t = rn() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(s + sin19(j / 8 * PI16) * 2.4, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin19(j / 8 * PI16)));
+        for (let j = 0; j <= 8; j++) o.push(pt(s + sin20(j / 8 * PI17) * 2.4, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin20(j / 8 * PI17)));
         G2.push({ P: o, rad: 0.32, boki: 9, seg: 26, rodz: 1, kol: barwa("#e8574f") });
       }
       for (let i = 0; i < 14; i++) {
         const s = lerp2(Z.nabl + 1, Z.wlasciwa, rn()), t = rn() * TAU, o = [];
-        for (let j = 0; j <= 5; j++) o.push(pt(s + (j / 5 - 0.5) * 7 * (rn() * 0.3 + 0.7), t + (j / 5 - 0.5) * 1.4, 1.05 - 0.22 * sin19(j / 5 * PI16) * (kat3(t) < 1.1 ? 0.3 : 1)));
+        for (let j = 0; j <= 5; j++) o.push(pt(s + (j / 5 - 0.5) * 7 * (rn() * 0.3 + 0.7), t + (j / 5 - 0.5) * 1.4, 1.05 - 0.22 * sin20(j / 5 * PI17) * (kat3(t) < 1.1 ? 0.3 : 1)));
         G2.push({ P: o, rad: 0.08 + rn() * 0.1, boki: 6, seg: 16, rodz: 0, kol: barwa("#ffd9c8") });
       }
       const gron = (s, t, r) => {
         const c = pt(s, t, 0.93), n = pt(s, t, 0.5).sub(c).normalize(), a = V3().crossVectors(n, V3(0.3, 0.8, 0.5)).normalize(), b = V3().crossVectors(n, a);
         for (let j = 0; j < 9; j++) {
           const u = j ? j / 8 * TAU : 0, d = j ? r * 1.12 : 0;
-          K3.push({ p: c.clone().addScaledVector(a, cos21(u) * d).addScaledVector(b, sin19(u) * d).addScaledVector(n, j ? -0.25 * r : 0.35 * r), r: r * lerp2(0.82, 1.02, rn()), typ: 3, dryf: 0 });
+          K3.push({ p: c.clone().addScaledVector(a, cos22(u) * d).addScaledVector(b, sin20(u) * d).addScaledVector(n, j ? -0.25 * r : 0.35 * r), r: r * lerp2(0.82, 1.02, rn()), typ: 3, dryf: 0 });
         }
         return c;
       };
@@ -54707,12 +54888,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       {
         const o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(Z.nabl - 2, 66, j / 8), 1.75 + 0.25 * sin19(j), lerp2(1.04, 0.86, gl(3, 7, j))));
+        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(Z.nabl - 2, 66, j / 8), 1.75 + 0.25 * sin20(j), lerp2(1.04, 0.86, gl(3, 7, j))));
         G2.push({ P: o, rad: 0.62, boki: 12, seg: 50, rodz: 5, kol: barwa("#ffc4b2") });
       }
       const wzdl = (a, b, t0, q, rad, kol4, rodz, f2, n = 12) => {
         const o = [];
-        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.4 * sin19(j * 0.8 + f2), q + 0.04 * sin19(j * 1.3 + f2)));
+        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.4 * sin20(j * 0.8 + f2), q + 0.04 * sin20(j * 1.3 + f2)));
         G2.push({ P: o, rad, boki: 13, seg: 70, rodz, kol: kol4 });
       };
       wzdl(57, 97, -1.35, 0.86, 0.95, barwa("#d8332f"), 1, 0);
@@ -54735,7 +54916,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const o = [], f2 = rn() * TAU, r_ = st3 ? 0.98 : 0.56, dz = (q - (n - 1) / 2) * 0.72;
           for (let j = 0; j <= 28; j++) {
             const t = f2 + j / 28 * TAU * 1;
-            const S_ = s + dz + 0.22 * sin19(t * 2 + s);
+            const S_ = s + dz + 0.22 * sin20(t * 2 + s);
             o.push(ru.punkt(S_, t, ru.R0(S_, t) + r_ * 0.86));
           }
           G2.push({ P: o, rad: r_, kon: false, boki: st3 ? 11 : 8, seg: 84, rodz: st3 ? 4 : 3, kol: barwa(st3 ? "#d0453f" : "#e07a70") });
@@ -54747,7 +54928,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         for (let q = 0; q < n; q++) {
           const o = [];
           for (let j = 0; j <= 9; j++) {
-            const S_ = lerp2(Z.splot + 1, Z.podluzna + 1.5, j / 9), T_ = t + (q - (n - 1) / 2) * 0.17 + 0.05 * sin19(j + i);
+            const S_ = lerp2(Z.splot + 1, Z.podluzna + 1.5, j / 9), T_ = t + (q - (n - 1) / 2) * 0.17 + 0.05 * sin20(j + i);
             o.push(ru.punkt(S_, T_, ru.R0(S_, T_) + (st3 ? 1.02 : 0.6) * 0.84));
           }
           G2.push({ P: o, rad: st3 ? 1.02 : 0.6, boki: st3 ? 11 : 8, seg: 46, rodz: st3 ? 4 : 3, kol: barwa(st3 ? "#cc423e" : "#dd746a") });
@@ -54759,7 +54940,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       for (const q of [-1.6, 1.4]) {
         const o = [];
-        for (let j = 0; j <= 24; j++) o.push(pt(126.4 + q + 0.5 * sin19(j * 1.7), j / 24 * TAU, 0.98));
+        for (let j = 0; j <= 24; j++) o.push(pt(126.4 + q + 0.5 * sin20(j * 1.7), j / 24 * TAU, 0.98));
         G2.push({ P: o, rad: 0.26, boki: 8, seg: 90, rodz: 2, kol: barwa("#ffd76a") });
       }
       for (let i = 0; i < 24; i++) {
@@ -54809,10 +54990,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         while (R2[R2.length - 1] < 48) R2.push(R2[R2.length - 1] * 1.09 + 0.15);
         const M2 = Math.round(96 * jak / 4) * 4, n = R2.length, wys = (x, z) => {
           const q = hypot16(x, z);
-          return 5 + 1.6 * exp18(-(((q - 9) / 3.4) ** 2)) - 4.6 * gl(8.5, 5.6, q) + 0.9 * szum(x / 9 + 3, z / 9 + 5) - 3.4 * gl(36, 47, q);
+          return 5 + 1.6 * exp19(-(((q - 9) / 3.4) ** 2)) - 4.6 * gl(8.5, 5.6, q) + 0.9 * szum(x / 9 + 3, z / 9 + 5) - 3.4 * gl(36, 47, q);
         }, N3 = n * (M2 + 1), po = new Float32Array(3 * N3), no = new Float32Array(3 * N3), ta = new Float32Array(4 * N3), uv = new Float32Array(3 * N3), o4 = new Float32Array(4 * N3), ba = new Float32Array(4 * N3), mi = new Float32Array(4 * N3), v = V3(), ix = [];
         for (let i = 0; i < n; i++) for (let j = 0; j <= M2; j++) {
-          const a = j / M2 * TAU, q = i * (M2 + 1) + j, x = cos21(a) * R2[i], z = sin19(a) * R2[i], e2 = 0.15, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
+          const a = j / M2 * TAU, q = i * (M2 + 1) + j, x = cos22(a) * R2[i], z = sin20(a) * R2[i], e2 = 0.15, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
           po.set([x, wys(x, z), z], 3 * q);
           v.set(-dx, 1, -dz).normalize().toArray(no, 3 * q);
           v.set(1, dx, 0).normalize().toArray(ta, 4 * q);
@@ -54853,7 +55034,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var sciana_przelyku_default = MOD3;
 
   // swiat/wnetrze-zeba.js
-  var { cos: cos22, sin: sin20, abs: abs19, max: max22, sqrt: sqrt17, PI: PI17, exp: exp19 } = Math;
+  var { cos: cos23, sin: sin21, abs: abs20, max: max23, sqrt: sqrt18, PI: PI18, exp: exp20 } = Math;
   var OB4 = 24;
   var Z2 = { szczelina: 22, ozebna: 62, otwor: 76, kanal: 96, komora: 130, odonto: 139, prez: 146, zebina: 174, szkliwo: 210 };
   var NAZWY3 = [[Z2.szczelina, "Szczelina dzi\u0105s\u0142owa"], [Z2.ozebna, "Oz\u0119bna"], [Z2.otwor, "Otw\xF3r wierzcho\u0142ka korzenia"], [Z2.kanal, "Kana\u0142 korzenia"], [Z2.komora, "Komora z\u0119ba: miazga"], [Z2.odonto, "Warstwa odontoblast\xF3w"], [Z2.prez, "Prez\u0119bina"], [Z2.zebina, "Z\u0119bina"], [1e9, "Szkliwo"]];
@@ -54901,18 +55082,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           let i = 0;
           while (i < pr.length - 2 && s > pr[i + 1][0]) i++;
           const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], s)), z = L3 - s;
-          return z < 8 ? r * sqrt17(max22(4e-4, 1 - (1 - z / 8) ** 2)) : r;
+          return z < 8 ? r * sqrt18(max23(4e-4, 1 - (1 - z / 8) ** 2)) : r;
         },
-        przekroj: (s, th) => 1 + 0.55 * sin20(th) ** 2 * gl(26, 16, s) - 0.25 * cos22(th) ** 2 * ok(26, 58, s, 5),
+        przekroj: (s, th) => 1 + 0.55 * sin21(th) ** 2 * gl(26, 16, s) - 0.25 * cos23(th) ** 2 * ok(26, 58, s, 5),
         relief: (s, th) => {
           const a = th / TAU;
           let h = 0;
           const zS = gl(Z2.zebina - 2, Z2.zebina + 2, s), zO = ok(Z2.komora, Z2.odonto, s);
           h += 0.35 * szum(s / 5, a * 6, 6) * (1 - zS) + 0.18 * szum(s / 1.7, a * 14, 14) * ok(Z2.szczelina, Z2.kanal, s, 4);
-          const u = (a + 0.5) * 40 + 1.1 * sin20(s * 0.13) + 0.35 * sin20(s * 0.41 + th * 2), f2 = u - Math.floor(u) - 0.5;
-          h += zS * 0.3 * cos22(f2 * PI17);
-          const uo = (a + 0.5) * 14 + 0.5 * sin20(s * 0.3), fo = uo - Math.floor(uo) - 0.5;
-          h += zO * 0.42 * cos22(fo * PI17);
+          const u = (a + 0.5) * 40 + 1.1 * sin21(s * 0.13) + 0.35 * sin21(s * 0.41 + th * 2), f2 = u - Math.floor(u) - 0.5;
+          h += zS * 0.3 * cos23(f2 * PI18);
+          const uo = (a + 0.5) * 14 + 0.5 * sin21(s * 0.3), fo = uo - Math.floor(uo) - 0.5;
+          h += zO * 0.42 * cos23(fo * PI18);
           return h * gl(0, 2, s);
         }
       });
@@ -54926,9 +55107,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m[1] = cl(m[1] * lerp2(0.7, 1, gl(0, 5, s)));
       }, { gest: 0.29, ln: 120, dl: 13, jak });
       O.forEach((o) => g.add(o.me));
-      const rn = ziarno(64), G2 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs19(t - TAU * Math.round(t / TAU));
+      const rn = ziarno(64), G2 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs20(t - TAU * Math.round(t / TAU));
       for (let i = 0; i < 64 * jak; i++) {
-        const s = lerp2(Z2.szczelina + 3, Z2.ozebna - 4, rn()), x = (rn() < 0.5 ? -1 : 1) * lerp2(0.55, 1.25, rn()), a = pt(cl(s + 3.5, 24, 62), x, 1.05), b = pt(cl(s - 3.5, 22, 60), PI17 - x * lerp2(0.6, 1.1, rn()), 1.05), c = a.clone().lerp(b, 0.5).add(V3(rn() - 0.5, rn() - 0.5, rn() - 0.5));
+        const s = lerp2(Z2.szczelina + 3, Z2.ozebna - 4, rn()), x = (rn() < 0.5 ? -1 : 1) * lerp2(0.55, 1.25, rn()), a = pt(cl(s + 3.5, 24, 62), x, 1.05), b = pt(cl(s - 3.5, 22, 60), PI18 - x * lerp2(0.6, 1.1, rn()), 1.05), c = a.clone().lerp(b, 0.5).add(V3(rn() - 0.5, rn() - 0.5, rn() - 0.5));
         G2.push({ P: [a, a.clone().lerp(c, 0.5), c, c.clone().lerp(b, 0.5), b], rad: 0.1 + 0.2 * rn(), boki: 7, seg: 18, rodz: 0, kol: barwa(["#ffe6d4", "#f9d0b4", "#ffdcc4"][i % 3]) });
       }
       for (let i = 0; i < 26; i++) {
@@ -54938,7 +55119,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       const wzdl = (a, b, t0, q, rad, kol4, rodz, f2, n = 16) => {
         const o = [];
-        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.35 * sin20(j * 0.8 + f2), q + 0.03 * sin20(j * 1.3 + f2)));
+        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.35 * sin21(j * 0.8 + f2), q + 0.03 * sin21(j * 1.3 + f2)));
         G2.push({ P: o, rad, boki: 12, seg: 90, rodz, kol: barwa(kol4) });
       };
       wzdl(52, 126, 1.75, 0.8, 0.62, "#d8332f", 1, 0);
@@ -54947,7 +55128,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       wzdl(30, 60, 2.6, 0.86, 0.55, "#d8332f", 1, 3, 9);
       for (let i = 0; i < 13; i++) {
         const t = i / 13 * TAU + rn() * 0.3, s0 = lerp2(100, 112, rn()), o = [], n = i % 3 == 0;
-        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(s0, 128, j / 8), t + 0.5 * sin20(j * 0.7 + i), lerp2(0.8, 0.97, j / 8)));
+        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(s0, 128, j / 8), t + 0.5 * sin21(j * 0.7 + i), lerp2(0.8, 0.97, j / 8)));
         if (kat3(t) < 0.5) continue;
         G2.push({ P: o, rad: n ? 0.16 : 0.28, boki: 8, seg: 34, rodz: n ? 2 : 1, kol: barwa(n ? "#ffd76a" : "#e0504a") });
       }
@@ -54955,11 +55136,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       for (let i = 0; i < 9; i++) {
         const t = 1 + i / 9 * 4.6, o = [];
         const k = lerp2(158, 172, rn());
-        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z2.odonto - 3, k, j / 9), t + 0.1 * sin20(j + i), 0.93));
+        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z2.odonto - 3, k, j / 9), t + 0.1 * sin21(j + i), 0.93));
         G2.push({ P: o, rad: 0.17, boki: 7, seg: 44, rodz: 0, kol: barwa("#ff9d94") });
         if (i % 4 == 1) {
           const q = [];
-          for (let j = 0; j <= 8; j++) q.push(pt(lerp2(126, 153, j / 8), t + 0.16 + 0.12 * sin20(j * 1.2), 0.91));
+          for (let j = 0; j <= 8; j++) q.push(pt(lerp2(126, 153, j / 8), t + 0.16 + 0.12 * sin21(j * 1.2), 0.91));
           G2.push({ P: q, rad: 0.1, boki: 6, seg: 40, rodz: 2, kol: barwa("#ffd76a") });
         }
       }
@@ -55003,14 +55184,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var usta_mikro_default = { "kubek-smakowy": kubek_smakowy_default, "krypta-migdalka": krypta_migdalka_default, "sciana-przelyku": sciana_przelyku_default, "wnetrze-zeba": wnetrze_zeba_default };
 
   // swiat/jelito-mikro-wspolne.js
-  var { cos: cos23, sin: sin21, hypot: hypot17, min: min21, max: max23, exp: exp20, abs: abs20, PI: PI18, sqrt: sqrt18, round: round7, floor: floor13 } = Math;
+  var { cos: cos24, sin: sin22, hypot: hypot17, min: min22, max: max24, exp: exp21, abs: abs21, PI: PI19, sqrt: sqrt19, round: round7, floor: floor13 } = Math;
   var V4 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   var kom = (a, b) => komorka(a, b).h;
   function wieze(K3, m, kaf, jak) {
     const g = new Group();
     for (const [x, z, r, H2, y0 = -2] of K3) pozniej(() => g.add(kosmekZKomorek(x, z, (t) => {
-      const y = y0 + (H2 - y0) * (t < 0.8 ? t / 0.8 * 0.86 : 0.86 + 0.14 * sin21((t - 0.8) / 0.2 * PI18 / 2)), c = t < 0.8 ? 1 + 0.3 * exp20(-t * 9) + 0.04 * sin21(t * 21 + x) : max23(0, cos23((t - 0.8) / 0.2 * PI18 / 2)) ** 0.62;
-      return [max23(0.05, r * c), y];
+      const y = y0 + (H2 - y0) * (t < 0.8 ? t / 0.8 * 0.86 : 0.86 + 0.14 * sin22((t - 0.8) / 0.2 * PI19 / 2)), c = t < 0.8 ? 1 + 0.3 * exp21(-t * 9) + 0.04 * sin22(t * 21 + x) : max24(0, cos24((t - 0.8) / 0.2 * PI19 / 2)) ** 0.62;
+      return [max24(0.05, r * c), y];
     }, 0.8, kaf, m, { boki: round7(44 * jak), pietra: round7(44 * jak), kom, cien: (t, y) => lerp2(0.62, 1, gl(y0, y0 + 28, y)) })));
     return g;
   }
@@ -55022,7 +55203,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function ruraMikro(o) {
     const f2 = wezly(o.r), ku = o.kopula ?? 3.4, ru = new Rura({ id: o.id, os: o.os, gora: o.gora || [0, 0, 1], wygladzR: 0, wygladzK: 0, krok: o.krok || 0.2, obwod: o.kafel || 18, oknoK: o.oknoK, miara: () => 1, r: (s, L2) => {
       const z = L2 - s;
-      return ku && z < ku ? f2(s) * sqrt18(max23(4e-4, 1 - (1 - z / ku) ** 2)) : f2(s);
+      return ku && z < ku ? f2(s) * sqrt19(max24(4e-4, 1 - (1 - z / ku) ** 2)) : f2(s);
     }, relief: o.relief });
     ru.k.fill(1);
     for (let i = 0; i <= ru.n; i++) ru.su[i] = i * ru.ds;
@@ -55045,7 +55226,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function srodki(ru, kaf, test) {
     const o = [];
     for (let t = 0; t * kaf < ru.L; t++) for (const k of KOM.K) {
-      const s = (k[0] / KOM.n + t) * kaf, th = k[1] / KOM.n * TAU - PI18;
+      const s = (k[0] / KOM.n + t) * kaf, th = k[1] / KOM.n * TAU - PI19;
       if (s < ru.L - 1 && test(s, k[2], k[2] * 47.7 % 1)) o.push({ s, th, id: k[2] });
     }
     return o;
@@ -55058,12 +55239,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const d = hypot17(D[i][0] - x, D[i][1] - z), r = D[i][2];
         if (d < r * 2.6) {
           const t = d / r;
-          h += (o.wal ?? 0.9) * exp20(-(((t - 1.55) / 0.5) ** 2)) - (i ? gleb : 9) * (1 - gl(0.55, 1.28, t));
+          h += (o.wal ?? 0.9) * exp21(-(((t - 1.55) / 0.5) ** 2)) - (i ? gleb : 9) * (1 - gl(0.55, 1.28, t));
         }
       }
       for (const k of K3) {
         const d = hypot17(k[0] - x, k[1] - z) - k[2];
-        if (d < 12) h += 5 * exp20(-max23(0, d) / 3.2);
+        if (d < 12) h += 5 * exp21(-max24(0, d) / 3.2);
       }
       const c = komorka(x / kaf, z / kaf);
       return h + (o.kom ?? 0.42) * c.h - 3.4 * gl(R2 * 0.8, R2, q) - 16 * gl(R2, R2 * 1.3, q);
@@ -55072,13 +55253,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const M2 = round7(200 * jak), Rg = [wejR];
       while (Rg[Rg.length - 1] < R2 * 1.3) {
         const q = Rg[Rg.length - 1];
-        Rg.push(q + max23(0.36, q * 0.036) / jak);
+        Rg.push(q + max24(0.36, q * 0.036) / jak);
       }
       const n = Rg.length, N3 = n * (M2 + 1), po = new Float32Array(3 * N3), no = new Float32Array(3 * N3), ta = new Float32Array(4 * N3), uv = new Float32Array(3 * N3), os = new Float32Array(4 * N3), ba = new Float32Array(4 * N3), mi = new Float32Array(4 * N3), v = V4();
       for (let i = 0; i < n; i++) {
         if (i % 2) yield;
         for (let j = 0; j <= M2; j++) {
-          const a = j / M2 * TAU, q = i * (M2 + 1) + j, x = cos23(a) * Rg[i], z = sin21(a) * Rg[i], y = wys(x, z), e2 = 0.12, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
+          const a = j / M2 * TAU, q = i * (M2 + 1) + j, x = cos24(a) * Rg[i], z = sin22(a) * Rg[i], y = wys(x, z), e2 = 0.12, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
           po.set([x, y, z], 3 * q);
           v.set(-dx, 1, -dz).normalize().toArray(no, 3 * q);
           v.set(1, dx, 0).normalize().toArray(ta, 4 * q);
@@ -55134,8 +55315,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const T = o.T || 7, od2 = o.odplyw || 9;
     im.rusz = (t) => {
       for (let i = 0; i < n; i++) {
-        const q = zrodla[i], f2 = (t / T * F2[i][1] + F2[i][0]) % 1, w = gl(0, 0.3, f2), l = gl(0.3, 1, f2), s = q.s - l * l * od2 * (o.kier ?? 1), R2 = ru.R0(max23(0.5, min21(ru.L - 0.5, s)), q.th), h = lerp2(0 + 0.55 * w * r02, R2 * 0.55, l * (1 - 0.3 * F2[i][2]));
-        ru.punkt(max23(0.1, min21(ru.L - 0.1, s)), q.th + l * (F2[i][2] - 0.5) * 1.6, R2 - h, p);
+        const q = zrodla[i], f2 = (t / T * F2[i][1] + F2[i][0]) % 1, w = gl(0, 0.3, f2), l = gl(0.3, 1, f2), s = q.s - l * l * od2 * (o.kier ?? 1), R2 = ru.R0(max24(0.5, min22(ru.L - 0.5, s)), q.th), h = lerp2(0 + 0.55 * w * r02, R2 * 0.55, l * (1 - 0.3 * F2[i][2]));
+        ru.punkt(max24(0.1, min22(ru.L - 0.1, s)), q.th + l * (F2[i][2] - 0.5) * 1.6, R2 - h, p);
         const e2 = r02 * (0.75 + 0.5 * F2[i][2]) * w * (1 - gl(0.82, 1, f2));
         M2.compose(p, Q, z.set(e2, e2, e2));
         im.setMatrixAt(i, M2);
@@ -55151,7 +55332,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // swiat/krypta-jelitowa.js
-  var { sin: sin22, cos: cos24, exp: exp21, max: max24, min: min22, abs: abs21, PI: PI19, sqrt: sqrt19 } = Math;
+  var { sin: sin23, cos: cos25, exp: exp22, max: max25, min: min23, abs: abs22, PI: PI20, sqrt: sqrt20 } = Math;
   var KAF2 = 18;
   var TYPY2 = `
  // enterocyt: wysoka kom\xF3rka wch\u0142aniaj\u0105ca, j\u0105dro przy podstawie, na szczycie r\u0105bek szczoteczkowy
@@ -55175,7 +55356,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const g = new Group(), os = [];
       for (let i = 0; i <= 26; i++) {
         const t = i / 26 * 66;
-        os.push([1.6 * sin22(t / 12) * gl(6, 24, t), -t - 2.55, 2.4 * sin22(t / 16 + 0.5) * gl(8, 26, t)]);
+        os.push([1.6 * sin23(t / 12) * gl(6, 24, t), -t - 2.55, 2.4 * sin23(t / 16 + 0.5) * gl(8, 26, t)]);
       }
       const ru = ruraMikro({ id: "krypta-jelitowa", os, kafel: KAF2, r: [[0, 4.42], [2.5, 4.1], [8, 3.7], [18, 3.15], [40, 2.95], [50, 3.2], [58, 3.9], [66, 3.7]], kopula: 4, relief: (s, th) => {
         const id = komId(s, th, KAF2), pan2 = s > 50;
@@ -55185,7 +55366,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       me.forEach((m) => g.add(m));
       const r = ziarno(3), D = [[0, 0, 4.7]], K3 = [[-34, 24, 15.5, 116], [27, 34, 16.5, 128], [44, -15, 15, 108], [2, -47, 16, 122], [-46, -20, 14.5, 104], [-8, 62, 15, 112], [66, 26, 15, 118], [-72, 26, 15, 110], [44, -60, 15, 116], [-38, -62, 15, 120]];
       for (let i = 0; i < 900 && D.length < 22; i++) {
-        const a = r() * TAU, q = sqrt19(r()) * 74, x = cos24(a) * q, z2 = sin22(a) * q;
+        const a = r() * TAU, q = sqrt20(r()) * 74, x = cos25(a) * q, z2 = sin23(a) * q;
         if (D.every((d) => Math.hypot(d[0] - x, d[1] - z2) > 15) && K3.every((k) => Math.hypot(k[0] - x, k[1] - z2) > k[2] + 6.5)) D.push([x, z2, 3.7 + r() * 1.1]);
       }
       const la = lata({ D, kol: K3, R: 104, jak, typy: TYPY2, sTyp: 4, brzeg: brzeg(w), zanik: [66, 96] });
@@ -55200,7 +55381,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const M2 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), p = V4(), z = V4();
       const lim = [];
       for (let i = 0; i < 26; i++) {
-        const s = 8 + r() * 34, th = r() * TAU - PI19;
+        const s = 8 + r() * 34, th = r() * TAU - PI20;
         lim.push({ t: "limfocyt", p: ru.punkt(s, th, ru.R0(s, th) + 0.3), r: 0.52 });
       }
       g.add(kule(lim, { szcz: 2 }));
@@ -55221,7 +55402,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           kr6.rusz(t);
           zi.rusz(t);
           B.forEach((b, i) => {
-            const zy = 0.5 + 0.5 * sin22(t * 0.5 + b.f), s = b.s + 2.5 * sin22(t * 0.23 + b.f), R2 = ru.promien(cl(s, 0, ru.L - 2)) * b.q;
+            const zy = 0.5 + 0.5 * sin23(t * 0.5 + b.f), s = b.s + 2.5 * sin23(t * 0.23 + b.f), R2 = ru.promien(cl(s, 0, ru.L - 2)) * b.q;
             ru.punkt(cl(s, 1, ru.L - 2), b.th + t * 0.12, R2, p);
             Q.setFromEuler(E2.set(t * 0.6 + b.f, t * 0.4, 0));
             const e3 = b.r * gl(0.02, 0.2, zy);
@@ -55235,7 +55416,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // swiat/kosmek-wnetrze.js
-  var { sin: sin23, cos: cos25, exp: exp22, max: max25, min: min23, abs: abs22, PI: PI20, sqrt: sqrt20, hypot: hypot18, pow: pow10 } = Math;
+  var { sin: sin24, cos: cos26, exp: exp23, max: max26, min: min24, abs: abs23, PI: PI21, sqrt: sqrt21, hypot: hypot18, pow: pow11 } = Math;
   var KAF3 = 18;
   var mn = (s) => s < 11 ? 2 : 4;
   var TYPY3 = `q.k=vec3(1.,.62,.52); q.j=vec3(.52,.17,.50); q.z=vec3(1.,.90,.80); q.gj=.10; q.rj=.44; q.zi=.35; q.sw=.26; if(id>.82){ q.k=vec3(.93,.72,.92); q.z=vec3(1.); q.rj=.30; q.j=vec3(.40,.18,.55); q.zi=.8; q.sw=.34; } if(id>.10&&id<.14){ q.k=vec3(1.,.68,.24); q.z=vec3(1.,.36,.10); q.zi=1.; q.sw=.30; }`;
@@ -55251,13 +55432,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const g = new Group(), H2 = (w.wys || 1.18) / this.jedn, os = [], L02 = H2 * 0.8;
       for (let i = 0; i <= 28; i++) {
         const t = i / 28 * L02;
-        os.push([2.6 * sin23(t / 24) * gl(10, 40, t), -t - 2.2, 2.4 * sin23(t / 31 + 0.4) * gl(10, 40, t)]);
+        os.push([2.6 * sin24(t / 24) * gl(10, 40, t), -t - 2.2, 2.4 * sin24(t / 31 + 0.4) * gl(10, 40, t)]);
       }
       const ru = ruraMikro({ id: "kosmek-wnetrze", os, kafel: KAF3, r: [[0, 4.4], [3, 3.5], [8, 4.4], [18, 8.6], [40, 10.6], [80, 11.4], [118, 12.4]], kopula: 13, margines: 0.5, relief: (s, th) => wyp(s, th, KAF3, 0.42, mn(s)) * gl(1, 6, s) + 0.8 * szum(s / 9, th / TAU * 5, 5) * gl(8, 20, s) - 0.1 }), L2 = ru.L, r = ziarno(8), pt = (s, th, q2) => ru.punkt(s, th, ru.promien(s) * q2);
       const mat6 = materialKom({ typy: TYPY3, kafel: KAF3, obwod: KAF3, koncowka: ru.koncowka, mnoz: "vUv.z<11.?2.:4.", tresc2: `vec4 wb=texture2D(tWl,vUv.xy*vec2(.045,.07)), wc=texture2D(tWl,vUv.yx*vec2(.05,.05)+.4); float si=max(smoothstep(.42,.75,wb.b),smoothstep(.45,.78,wc.b))*.55; alb=mix(alb,vec3(1.,.86,.76),si*.55); sw*=1.-si*.5;`, funkcje: "uniform sampler2D tWl;", zmienne: { tWl: { value: kafle.wlokna() } } }), me = siatki(ru, mat6, 5, 0.42, 112, null, jak);
       me.forEach((m) => g.add(m));
       const zew = new Group(), R1 = 23, pr = (t) => {
-        const y = -H2 + H2 * (t < 0.82 ? t / 0.82 * 0.9 : 0.9 + 0.1 * sin23((t - 0.82) / 0.18 * PI20 / 2)), k = t < 0.82 ? 1 + 0.34 * exp22(-t * 9) + 0.035 * sin23(t * 25) : lerp2(4.42 / R1, 1, max25(0, cos25((t - 0.82) / 0.18 * PI20 / 2)) ** 0.75);
+        const y = -H2 + H2 * (t < 0.82 ? t / 0.82 * 0.9 : 0.9 + 0.1 * sin24((t - 0.82) / 0.18 * PI21 / 2)), k = t < 0.82 ? 1 + 0.34 * exp23(-t * 9) + 0.035 * sin24(t * 25) : lerp2(4.42 / R1, 1, max26(0, cos26((t - 0.82) / 0.18 * PI21 / 2)) ** 0.75);
         return [R1 * k, y + 1 * gl(0.86, 0.95, t) - 3.6 * gl(0.955, 1, t)];
       };
       const kaf0 = 18, mz = materialKom({ lata: true, typy: "s=4.;" + TYPY2, kafel: kaf0, zanik: [1e5, 2e5] });
@@ -55267,14 +55448,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const G2 = new Rurki(jak), ml = [];
       for (let i = 0; i <= 12; i++) {
         const s = lerp2(17, L2 - 1, i / 12);
-        ml.push(ru.xy(s, 1 * sin23(s / 21), ru.promien(s) * 0.3 + 0.8 * sin23(s / 17)));
+        ml.push(ru.xy(s, 1 * sin24(s / 21), ru.promien(s) * 0.3 + 0.8 * sin24(s / 17)));
       }
-      G2.dodaj(ml, 2.5, 3, "#f7edc9", { boki: 20, seg: 70, f: (t) => t < 0.06 ? sqrt20(max25(0.02, 1 - (1 - t / 0.06) ** 2)) : 1 + 0.08 * sin23(t * 40) });
+      G2.dodaj(ml, 2.5, 3, "#f7edc9", { boki: 20, seg: 70, f: (t) => t < 0.06 ? sqrt21(max26(0.02, 1 - (1 - t / 0.06) ** 2)) : 1 + 0.08 * sin24(t * 40) });
       const wzd = (th, q2, rad, k, rodz, s0 = 12, fz = 0) => {
         const o = [];
         for (let i = 0; i <= 14; i++) {
           const s = lerp2(s0, L2 - 1.5, i / 14);
-          o.push(pt(s, th + 0.22 * sin23(s / 13 + fz), q2 + 0.03 * sin23(s / 6 + fz)));
+          o.push(pt(s, th + 0.22 * sin24(s / 13 + fz), q2 + 0.03 * sin24(s / 6 + fz)));
         }
         G2.dodaj(o, rad, rodz, k, { boki: 12, seg: 80 });
       };
@@ -55282,32 +55463,32 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       wzd(-1.95, 0.8, 1.15, "#93519e", 1, 10, 2);
       for (let i = 0; i < 9; i++) {
         const s = 14 + i * (L2 - 26) / 9 + r() * 3, o = [];
-        const a = 1.95 + 0.22 * sin23(s / 13), b = TAU - 1.95 + 0.22 * sin23(s / 13 + 2);
+        const a = 1.95 + 0.22 * sin24(s / 13), b = TAU - 1.95 + 0.22 * sin24(s / 13 + 2);
         for (let j = 0; j <= 9; j++) {
           const t = j / 9;
-          o.push(pt(cl(s + 4.5 * sin23(t * PI20 * 2 + i), 6, L2 - 2), lerp2(a, b, t), 0.93 + 0.02 * sin23(j * 2)));
+          o.push(pt(cl(s + 4.5 * sin24(t * PI21 * 2 + i), 6, L2 - 2), lerp2(a, b, t), 0.93 + 0.02 * sin24(j * 2)));
         }
         G2.dodaj(o, 0.52, 1, i % 2 ? "#e4564c" : "#d8527a", { boki: 9, seg: 34 });
         const u = [];
         for (let j = 0; j <= 9; j++) {
           const t = j / 9;
-          u.push(pt(cl(s + 5 + 4 * sin23(t * PI20 * 2 + i * 2), 6, L2 - 2), lerp2(1.95, -1.95, t), j == 0 || j == 9 ? 0.84 : 0.985));
+          u.push(pt(cl(s + 5 + 4 * sin24(t * PI21 * 2 + i * 2), 6, L2 - 2), lerp2(1.95, -1.95, t), j == 0 || j == 9 ? 0.84 : 0.985));
         }
         G2.dodaj(u, 0.42, 1, i % 2 ? "#d8527a" : "#e4564c", { boki: 8, seg: 34 });
       }
       for (let i = 0; i < 16; i++) {
         const th = [0.95, -0.95, 2.6, -2.6][i % 4] + (r() - 0.5) * 0.3, s0 = 14 + (i >> 2) * (L2 - 40) / 4 + r() * 5, o = [];
-        for (let j = 0; j <= 6; j++) o.push(pt(cl(s0 + j * 5.4, 8, L2 - 2), th + 0.05 * sin23(j + i), 0.72 + 0.03 * sin23(j * 1.3 + i)));
-        G2.dodaj(o, 0.62, 4, "#e8706a", { boki: 9, seg: 26, f: (t) => 0.12 + pow10(sin23(PI20 * t), 0.8) });
+        for (let j = 0; j <= 6; j++) o.push(pt(cl(s0 + j * 5.4, 8, L2 - 2), th + 0.05 * sin24(j + i), 0.72 + 0.03 * sin24(j * 1.3 + i)));
+        G2.dodaj(o, 0.62, 4, "#e8706a", { boki: 9, seg: 26, f: (t) => 0.12 + pow11(sin24(PI21 * t), 0.8) });
       }
       const ner = [];
-      for (let i = 0; i <= 12; i++) ner.push(pt(lerp2(16, L2 - 2, i / 12), -0.55 + 0.3 * sin23(i), 0.93));
+      for (let i = 0; i <= 12; i++) ner.push(pt(lerp2(16, L2 - 2, i / 12), -0.55 + 0.3 * sin24(i), 0.93));
       G2.dodaj(ner, 0.2, 2, "#ffd76a", { boki: 7, seg: 60 });
       for (let i = 0; i < 26; i++) {
         const s = 14 + r() * (L2 - 24), t = r() * TAU, o = [], d = (r() - 0.5) * 9, sz = 0.5 + r() * 0.8;
         for (let j = 0; j <= 5; j++) {
           const x = j / 5 * 2 - 1;
-          o.push(pt(cl(s + x * d, 5, L2 - 2), t + x * sz, 1.02 - (0.12 + 0.25 * gl(1.1, 2, abs22(t - PI20) < 1.6 ? 2 : 1) * r()) * (1 - x * x)));
+          o.push(pt(cl(s + x * d, 5, L2 - 2), t + x * sz, 1.02 - (0.12 + 0.25 * gl(1.1, 2, abs23(t - PI21) < 1.6 ? 2 : 1) * r()) * (1 - x * x)));
         }
         G2.dodaj(o, 0.07 + r() * 0.08, 0, ["#ffe6d2", "#f7cdb4"][i % 2], { boki: 5, seg: 14 });
       }
@@ -55315,15 +55496,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       g.add(G2.siatka({ skurcz }));
       const K3 = [], T = ["limfocyt", "limfocyt", "plazmatyczna", "plazmatyczna", "fibroblast", "makrofag"];
       for (let i = 0; i < 46; i++) {
-        const t = T[i % 6], s = 12 + r() * (L2 - 18), th = r() * TAU - PI20, rr = { limfocyt: 0.55, plazmatyczna: 0.85, fibroblast: 0.7, makrofag: 1.25 }[t];
+        const t = T[i % 6], s = 12 + r() * (L2 - 18), th = r() * TAU - PI21, rr = { limfocyt: 0.55, plazmatyczna: 0.85, fibroblast: 0.7, makrofag: 1.25 }[t];
         K3.push({ t, p: ru.punkt(s, th, ru.R0(s, th) - rr * 0.55), r: rr, sp: t == "fibroblast" ? [2.1, 0.55, 0.7] : t == "plazmatyczna" ? [1.25, 0.9, 0.9] : t == "makrofag" ? [1.1, 0.85, 1] : null });
       }
       for (let i = 0; i < 9; i++) {
         const a = r() * TAU, q2 = 5 + r() * 10;
-        K3.push({ t: "limfoblast", inne: { c: "#ffb9a4", j: "#8c4a94", rj: 0.42 }, p: V4(cos25(a) * q2, 2.5 + r() * 11, sin23(a) * q2), r: 0.8 + r() * 0.3, sp: [1, 1.35, 1] });
+        K3.push({ t: "limfoblast", inne: { c: "#ffb9a4", j: "#8c4a94", rj: 0.42 }, p: V4(cos26(a) * q2, 2.5 + r() * 11, sin24(a) * q2), r: 0.8 + r() * 0.3, sp: [1, 1.35, 1] });
       }
       g.add(kule(K3, { szcz: 3 }));
-      const C11 = Array.from({ length: jak < 0.9 ? 46 : 70 }, () => ({ t: "chylomikron", p: V4(), r: 0.16 + r() * 0.14, s: 16 + r() * (L2 - 52), th: r() * TAU, f: r(), v: 0.8 + r() * 0.5 })), ch = kule(C11, { szcz: 2, po: "c+=a*.35;" });
+      const C12 = Array.from({ length: jak < 0.9 ? 46 : 70 }, () => ({ t: "chylomikron", p: V4(), r: 0.16 + r() * 0.14, s: 16 + r() * (L2 - 52), th: r() * TAU, f: r(), v: 0.8 + r() * 0.5 })), ch = kule(C12, { szcz: 2, po: "c+=a*.35;" });
       ch.frustumCulled = false;
       g.add(ch);
       const mk = new CatmullRomCurve3(ml), M2 = new Matrix4(), Q = new Quaternion(), p = V4(), q = V4(), z = V4();
@@ -55344,19 +55525,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           zew.visible = G_.sw.glowny || !!S.przej;
           mz.uniforms.uDal.value.set(1, 0.46, 0.42, gl(9, 48, e2.kw / 8e-3) * 0.96);
           const t = S.t, tl = S.t % 5.2, pom = gl(0.2, 1.2, tl);
-          C11.forEach((c, i) => {
+          C12.forEach((c, i) => {
             const f2 = (t * 0.055 * c.v + c.f) % 1, sL = (c.s - 17) / (L2 - 18);
             if (f2 < 0.55) {
               const e4 = gl(0, 0.55, f2);
               ru.punkt(c.s, c.th, ru.promien(c.s) * 1, p);
               mk.getPoint(cl(sL), q);
               p.lerp(q, e4 * 0.97);
-              p.x += 0.5 * sin23(t + c.f * 40) * (1 - e4);
+              p.x += 0.5 * sin24(t + c.f * 40) * (1 - e4);
             } else {
               const e4 = (f2 - 0.55) / 0.45;
               mk.getPoint(cl(sL + e4 * e4 * 0.8), p);
-              p.x += 0.9 * sin23(c.f * 60);
-              p.z += 0.9 * cos25(c.f * 60);
+              p.x += 0.9 * sin24(c.f * 60);
+              p.z += 0.9 * cos26(c.f * 60);
             }
             const e3 = c.r * gl(0, 0.06, f2) * gl(1, 0.95, f2);
             M2.compose(p, Q, z.set(e3, e3, e3));
@@ -55369,7 +55550,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // swiat/grudka-chlonna.js
-  var { sin: sin24, cos: cos26, exp: exp23, max: max26, min: min24, abs: abs23, PI: PI21, sqrt: sqrt21, hypot: hypot19, pow: pow11 } = Math;
+  var { sin: sin25, cos: cos27, exp: exp24, max: max27, min: min25, abs: abs24, PI: PI22, sqrt: sqrt22, hypot: hypot19, pow: pow12 } = Math;
   var KAF4 = 12;
   var mn2 = (s) => s < 15 ? 2 : s < 49 ? 2 : 5;
   var TNAB = `q.k=vec3(1.,.70,.62); q.j=vec3(.48,.18,.52); q.z=vec3(1.,.90,.82); q.gj=.7; q.rj=.36; q.zi=.35; q.rs=.8; q.sw=.09; if(id>.93){ q.ku=1.; } if(id>.55&&id<.70){ q.rs=0.; q.k=vec3(1.,.84,.66); q.z=vec3(1.,.95,.86); q.gj=.8; q.rj=.30; q.sw=.16; }`;
@@ -55389,9 +55570,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const g = new Group(), os = [];
       for (let i = 0; i <= 26; i++) {
         const t = i / 26 * 88;
-        os.push([1.8 * sin24(t / 15) * gl(12, 30, t), -t - 2.2, 2.6 * sin24(t / 19 + 0.5) * gl(12, 30, t)]);
+        os.push([1.8 * sin25(t / 15) * gl(12, 30, t), -t - 2.2, 2.6 * sin25(t / 19 + 0.5) * gl(12, 30, t)]);
       }
-      const ru = ruraMikro({ id: "grudka-chlonna", os, kafel: KAF4, r: [[0, 4.42], [4, 3.7], [9, 5.6], [14, 3.4], [18, 2.7], [26, 3.2], [42, 3.8], [56, 9.6], [78, 10.4], [88, 9]], kopula: 11, margines: 0.4, relief: (s, th) => s < 15 ? 0.22 * sin24(th * 7 + s) * gl(0, 2, s) * gl(7, 4, s) + 0.25 * szum(s / 2.4, th / TAU * 6, 6) : wyp(s, th, KAF4, 0.45, mn2(s)) + 0.5 * gl(46, 56, s) * szum(s / 7, th / TAU * 6, 6) }), L2 = ru.L, r = ziarno(21), pt = (s, th, q) => ru.punkt(s, th, ru.promien(s) * q);
+      const ru = ruraMikro({ id: "grudka-chlonna", os, kafel: KAF4, r: [[0, 4.42], [4, 3.7], [9, 5.6], [14, 3.4], [18, 2.7], [26, 3.2], [42, 3.8], [56, 9.6], [78, 10.4], [88, 9]], kopula: 11, margines: 0.4, relief: (s, th) => s < 15 ? 0.22 * sin25(th * 7 + s) * gl(0, 2, s) * gl(7, 4, s) + 0.25 * szum(s / 2.4, th / TAU * 6, 6) : wyp(s, th, KAF4, 0.45, mn2(s)) + 0.5 * gl(46, 56, s) * szum(s / 7, th / TAU * 6, 6) }), L2 = ru.L, r = ziarno(21), pt = (s, th, q) => ru.punkt(s, th, ru.promien(s) * q);
       const mat6 = materialKom({ typy: TYPY4, kafel: KAF4, obwod: KAF4, koncowka: ru.koncowka, mnoz: "vUv.z<49.?2.:5." });
       siatki(ru, mat6, 5, 0.27, 108, null, jak).forEach((m) => g.add(m));
       const la = lata({ D: [[0, 0, 4.7]], R: 53, jak, typy: TNAB, brzeg: brzeg(w, [1, 0.82, 0.74]), kopula: 1 / 380, fal: 0.6 });
@@ -55401,9 +55582,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const a = i / 54 * TAU * 3 + r() * 0.2, q = 5.9 + i % 4 * 0.85 + r() * 0.3, o = [];
         for (let j = 0; j <= 3; j++) {
           const b = a + (j / 3 - 0.5) * 0.24;
-          o.push(V4(cos26(b) * q, la.wys(cos26(b) * q, sin24(b) * q) + 0.06, sin24(b) * q));
+          o.push(V4(cos27(b) * q, la.wys(cos27(b) * q, sin25(b) * q) + 0.06, sin25(b) * q));
         }
-        F2.dodaj(o, 0.15 + r() * 0.05, 0, "#ffd2b8", { boki: 6, seg: 8, f: (t) => 0.35 + 0.65 * sin24(PI21 * t) });
+        F2.dodaj(o, 0.15 + r() * 0.05, 0, "#ffd2b8", { boki: 6, seg: 8, f: (t) => 0.35 + 0.65 * sin25(PI22 * t) });
       }
       const fm = F2.siatka();
       g.add(fm);
@@ -55423,13 +55604,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       for (const [s, th, q] of [[58, 2.5, 0.55], [66, -2.2, 0.6], [73, 2.9, 0.5], [60, -1.3, 0.8]]) {
         const c = pt(s, th, q);
         for (let i = 0; i < 8; i++) {
-          const a = r() * TAU, b = r() * PI21 - PI21 / 2, d = V4(cos26(a) * cos26(b), sin24(b), sin24(a) * cos26(b)), l = 2.6 + r() * 2.6, o = [];
+          const a = r() * TAU, b = r() * PI22 - PI22 / 2, d = V4(cos27(a) * cos27(b), sin25(b), sin25(a) * cos27(b)), l = 2.6 + r() * 2.6, o = [];
           for (let j = 0; j <= 4; j++) o.push(c.clone().addScaledVector(d, l * j / 4).add(V4((r() - 0.5) * 0.5 * j / 2, (r() - 0.5) * 0.5 * j / 2, (r() - 0.5) * 0.5 * j / 2)));
           G2.dodaj(o, 0.3, 0, "#ffe0ea", { boki: 6, seg: 12, f: (t) => 1.1 - t * 0.95 });
         }
       }
       const ve = [];
-      for (let i = 0; i <= 10; i++) ve.push(pt(lerp2(46, L2 - 1, i / 10), 1.45 + 0.2 * sin24(i), 0.93));
+      for (let i = 0; i <= 10; i++) ve.push(pt(lerp2(46, L2 - 1, i / 10), 1.45 + 0.2 * sin25(i), 0.93));
       G2.dodaj(ve, 1.15, 1, "#b8528f", { boki: 14, seg: 60 });
       g.add(G2.siatka());
       const B = Array.from({ length: 9 }, () => ({ t: "bakteria", p: V4(), r: 0.2, f: r(), a: r() * TAU })), ba = kule(B, { szcz: 2 });
@@ -55449,11 +55630,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           la.dal(e2.kw / 8e-3, w.kolor);
           const t = S.t;
           B.forEach((b, i) => {
-            const f2 = (t * 0.06 + b.f) % 1, s = lerp2(-6, 10.5, f2), q = s < 0 ? lerp2(3.2, 2.2, (s + 6) / 6) : 1.8 + 0.9 * sin24(t * 0.3 + b.a);
+            const f2 = (t * 0.06 + b.f) % 1, s = lerp2(-6, 10.5, f2), q = s < 0 ? lerp2(3.2, 2.2, (s + 6) / 6) : 1.8 + 0.9 * sin25(t * 0.3 + b.a);
             if (s < 0) {
               ru.v3(ru.C, 0, p);
-              p.x += cos26(b.a) * q;
-              p.z += sin24(b.a) * q;
+              p.x += cos27(b.a) * q;
+              p.z += sin25(b.a) * q;
               p.y -= s;
             } else ru.punkt(s, b.a, q, p);
             Q.setFromEuler(E2.set(t * 0.7 + b.a, t * 0.5, b.a));
@@ -55468,7 +55649,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // swiat/krypta-okreznicy.js
-  var { sin: sin25, cos: cos27, PI: PI22, hypot: hypot20, sqrt: sqrt22 } = Math;
+  var { sin: sin26, cos: cos28, PI: PI23, hypot: hypot20, sqrt: sqrt23 } = Math;
   var KAF5 = 18;
   var TYPY5 = `
  q.k=vec3(1.,.66,.60); q.j=vec3(.46,.16,.50); q.z=vec3(1.,.90,.84); q.gj=.72; q.rj=.36; q.zi=.35; q.rs=.45; q.szp=.9; q.sw=.09;                 // kolonocyt: nieregularne mikrokosmki, szerokie szczeliny z wod\u0105
@@ -55489,7 +55670,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const g = new Group(), os = [];
       for (let i = 0; i <= 26; i++) {
         const t = i / 26 * 72;
-        os.push([0.7 * sin25(t / 19), -t - 2.55, 0.8 * sin25(t / 23 + 0.5) * gl(8, 26, t)]);
+        os.push([0.7 * sin26(t / 19), -t - 2.55, 0.8 * sin26(t / 23 + 0.5) * gl(8, 26, t)]);
       }
       const ru = ruraMikro({ id: "krypta-okreznicy", os, kafel: KAF5, r: [[0, 4.42], [3, 3.9], [8, 3.55], [40, 3.35], [60, 3.6], [72, 3.5]], kopula: 3.8, relief: (s, th) => wyp(s, th, KAF5, komId(s, th, KAF5) > 0.4 && s < 44 ? 0.6 : 0.42) * gl(0, 3, s) - 0.12 }), mat6 = materialKom({ typy: TYPY5, kafel: KAF5, obwod: KAF5, koncowka: ru.koncowka });
       siatki(ru, mat6, 5, 0.24, 100, null, jak).forEach((m) => g.add(m));
@@ -55505,7 +55686,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       g.add(kr6);
       const lim = [];
       for (let i = 0; i < 16; i++) {
-        const s = 6 + r() * 50, th = r() * TAU - PI22;
+        const s = 6 + r() * 50, th = r() * TAU - PI23;
         lim.push({ t: "limfocyt", p: ru.punkt(s, th, ru.R0(s, th) + 0.3), r: 0.52 });
       }
       g.add(kule(lim, { szcz: 2 }));
@@ -55574,7 +55755,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   ];
 
   // swiat/sciana-jelita.js
-  var { sin: sin26, cos: cos28, exp: exp24, max: max27, min: min25, abs: abs24, PI: PI23, sqrt: sqrt23, hypot: hypot21, pow: pow12, floor: floor14 } = Math;
+  var { sin: sin27, cos: cos29, exp: exp25, max: max28, min: min26, abs: abs25, PI: PI24, sqrt: sqrt24, hypot: hypot21, pow: pow13, floor: floor14 } = Math;
   var OB5 = 24;
   var STREFY2 = { mm: 14, pod: 30, ok: 74, au: 102, pl: 122, sur: 148 };
   var Z3 = STREFY2;
@@ -55586,7 +55767,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var zAU = (s) => st(Z3.au, Z3.pl, s);
   var zPL = (s) => st(Z3.pl, Z3.sur, s);
   var zSU = (s) => gl(Z3.sur - 2, Z3.sur + 3, s);
-  var C8 = { wl: barwa("#f8bcaa"), mm: barwa("#e07a70"), po: barwa("#fbd3b2"), ok: barwa("#e2675f"), au: barwa("#f9c79c"), pl: barwa("#d95a5c"), su: barwa("#ffe9da"), cien: barwa("#7a2b45") };
+  var C9 = { wl: barwa("#f8bcaa"), mm: barwa("#e07a70"), po: barwa("#fbd3b2"), ok: barwa("#e2675f"), au: barwa("#f9c79c"), pl: barwa("#d95a5c"), su: barwa("#ffe9da"), cien: barwa("#7a2b45") };
   var sciana_jelita_default = {
     id: "sciana-jelita",
     n: "\u015Aciana jelita",
@@ -55596,25 +55777,25 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const gr = rodzic.ru, grube = w.wariant == "grube", zol = w.wariant == "zoladek", R2 = gr.R0(w.s, w.th), a = gr.punkt(w.s, w.th, R2 + 0.05), kier = gr.punkt(w.s, w.th, R2 + 1).sub(gr.punkt(w.s, w.th, R2)), T = gr.v3(gr.T, w.s), q = V4(), os = [a.toArray()], p = a.clone();
       for (let i = 1; i <= 40; i++) {
         const t = i / 40;
-        q.copy(kier).multiplyScalar(lerp2(1, 0.25, gl(0, 0.25, t))).addScaledVector(T, lerp2(0.35, 1, gl(0, 0.25, t))).add(V4(0.42 * sin26(t * 9), 0, 0.38 * sin26(t * 7 + 1)).multiplyScalar(gl(0.05, 0.3, t))).normalize();
+        q.copy(kier).multiplyScalar(lerp2(1, 0.25, gl(0, 0.25, t))).addScaledVector(T, lerp2(0.35, 1, gl(0, 0.25, t))).add(V4(0.42 * sin27(t * 9), 0, 0.38 * sin27(t * 7 + 1)).multiplyScalar(gl(0.05, 0.3, t))).normalize();
         p.addScaledVector(q, L0 / 40);
         os.push(p.toArray());
       }
       const pech = grube ? 1.15 : 1, ru = ruraMikro({ id: "sciana-jelita", os, gora: gr.v3(gr.U, w.s).toArray(), krok: 0.25, kafel: OB5, r: [[0, 1.35], [3, 2.4], [9, 3.3], [Z3.mm, 2.3], [Z3.pod - 2, 2.3], [Z3.pod + 10, 7.6], [Z3.ok - 9, 8], [Z3.ok + 2, 3.5], [Z3.au - 3, 3.7], [Z3.au + 7, 7.2], [Z3.pl - 6, 7], [Z3.pl + 2, 3.6 * pech], [Z3.sur - 2, 3.8 * pech], [Z3.sur + 12, 10], [L0, 10]], kopula: 13, margines: 0.42, relief: (s, th) => {
-        const x = th / TAU, m = zMM(s), po = max27(zPO(s), zAU(s)), ok2 = zOK(s), pl = zPL(s), su = zSU(s), lu = max27(0, 1 - max27(m, po, ok2, pl, su));
+        const x = th / TAU, m = zMM(s), po = max28(zPO(s), zAU(s)), ok2 = zOK(s), pl = zPL(s), su = zSU(s), lu = max28(0, 1 - max28(m, po, ok2, pl, su));
         let h = 0;
         if (lu > 0) h += lu * (0.55 * szum(s / 2.6, x * 7, 7) + 0.28 * szum(s / 1.1, x * 16, 16));
         if (m > 0) {
-          const f2 = s * 0.62 + 0.45 * szum(s / 5, x * 5, 5), g2 = abs24(f2 - Math.round(f2)) * 2;
+          const f2 = s * 0.62 + 0.45 * szum(s / 5, x * 5, 5), g2 = abs25(f2 - Math.round(f2)) * 2;
           h += m * 0.42 * (1 - g2 * g2);
         }
-        if (po > 0) h += po * (0.95 * szum(s / 9, x * 6, 6) + 0.55 * (1 - abs24(szum(s / 22 + 3, x * 13 + s * 0.06, 13)) * 2.4));
+        if (po > 0) h += po * (0.95 * szum(s / 9, x * 6, 6) + 0.55 * (1 - abs25(szum(s / 22 + 3, x * 13 + s * 0.06, 13)) * 2.4));
         if (ok2 > 0) {
-          const f2 = s * 0.4 + 0.55 * szum(s / 9, x * 4, 4), g2 = abs24(f2 - Math.round(f2)) * 2;
+          const f2 = s * 0.4 + 0.55 * szum(s / 9, x * 4, 4), g2 = abs25(f2 - Math.round(f2)) * 2;
           h += ok2 * (0.62 * (1 - g2 * g2) * (1 + 0.3 * szum(f2, x * 8, 8)) - 0.2);
         }
         if (pl > 0) {
-          const f2 = x * 15 + 0.5 * szum(s / 14, x * 5, 5), g2 = abs24(f2 - Math.round(f2)) * 2;
+          const f2 = x * 15 + 0.5 * szum(s / 14, x * 5, 5), g2 = abs25(f2 - Math.round(f2)) * 2;
           h += pl * (0.58 * (1 - g2 * g2) - 0.2);
         }
         if (su > 0) h += su * (0.55 * szum(s / 8, x * 6, 6) + 0.1);
@@ -55626,10 +55807,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const c = [0, 0, 0];
         for (const [n, x] of w_) {
           W2 += x;
-          for (let t = 0; t < 3; t++) c[t] += C8[n][t] * x;
+          for (let t = 0; t < 3; t++) c[t] += C9[n][t] * x;
         }
-        for (let t = 0; t < 3; t++) k[t] = lerp2(C8.cien[t], c[t] / (W2 || 1), 0.35 + 0.65 * g_);
-        m[0] = max27(zMM(s), zOK(s));
+        for (let t = 0; t < 3; t++) k[t] = lerp2(C9.cien[t], c[t] / (W2 || 1), 0.35 + 0.65 * g_);
+        m[0] = max28(zMM(s), zOK(s));
         m[1] *= lerp2(0.5, 1, gl(-1, 4, s));
         m[2] = 0.7;
         m[3] = zPL(s);
@@ -55647,23 +55828,23 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
  if(su>0.){ vec4 m=krata(tKom,vUv.xy/${OB5}.*.85+.2); float gr=smoothstep(.0,.07,m.z), ja=smoothstep(.17,.11,length(m.xy*vec2(1.,1.35))); vec3 su3=mix(vec3(.80,.40,.42),vec3(.98,.80,.72),gr); su3=mix(su3,vec3(.52,.30,.62),ja*.8); alb=mix(alb,su3*(.92+.16*fa.b),su); }
  prze=.85; mokro=mix(mix(.55,.24,max(mi,pl)),.75,su);`, po: `{ float su=smoothstep(${(Z3.sur - 1).toFixed(1)},${(Z3.sur + 4).toFixed(1)},vUv.z); c+=alb*su*(.10+.05*sin(uCzas*.6+vUv.x*.1)); }` });
       siatki(ru, mat6, 9, 0.4, 100, barwaS, jak).forEach((m) => g.add(m));
-      const G2 = new Rurki(jak), pt = (s, th, q2) => ru.punkt(cl(s, 0.2, L2 - 0.6), th, ru.R0(cl(s, 0.2, L2 - 0.6), th) * q2), luk = (t) => gl(1.9, 1, abs24(t > PI23 ? t - TAU : t)), kolag = (n, s0, s1) => {
+      const G2 = new Rurki(jak), pt = (s, th, q2) => ru.punkt(cl(s, 0.2, L2 - 0.6), th, ru.R0(cl(s, 0.2, L2 - 0.6), th) * q2), luk = (t) => gl(1.9, 1, abs25(t > PI24 ? t - TAU : t)), kolag = (n, s0, s1) => {
         for (let i = 0; i < n; i++) {
           const s = lerp2(s0, s1, r()), t = r() * TAU, sz = 0.5 + r() * 1.3, d = (r() - 0.5) * 18, o = [], w_ = lerp2(0.72 + r() * 0.26, 1, luk(t));
           for (let j = 0; j <= 6; j++) {
             const x = j / 6 * 2 - 1;
-            o.push(pt(cl(s + x * d * 0.5, s0 - 3, s1 + 3), t + x * sz, 1.06 - (1.06 - w_) * (1 - x * x) + 0.03 * sin26(j * 2 + i)));
+            o.push(pt(cl(s + x * d * 0.5, s0 - 3, s1 + 3), t + x * sz, 1.06 - (1.06 - w_) * (1 - x * x) + 0.03 * sin27(j * 2 + i)));
           }
-          G2.dodaj(o, 0.15 + r() * 0.3, 0, ["#ffe2cc", "#f9cbb0", "#ffd6be"][i % 3], { boki: 7, seg: 18, f: (t2) => 0.12 + 0.88 * pow12(sin26(PI23 * t2), 0.45) });
+          G2.dodaj(o, 0.15 + r() * 0.3, 0, ["#ffe2cc", "#f9cbb0", "#ffd6be"][i % 3], { boki: 7, seg: 18, f: (t2) => 0.12 + 0.88 * pow13(sin27(PI24 * t2), 0.45) });
         }
       }, wzd = (s0, s1, th, q2, rad, rodz, h, f2, bo = 13) => {
         const o = [];
-        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(s0, s1, j / 12), th + 0.35 * sin26(j * 0.8 + f2), q2 + 0.05 * sin26(j * 1.3 + f2)));
+        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(s0, s1, j / 12), th + 0.35 * sin27(j * 0.8 + f2), q2 + 0.05 * sin27(j * 1.3 + f2)));
         G2.dodaj(o, rad, rodz, h, { boki: bo, seg: 66 });
       };
       for (let i = 0; i < 4; i++) {
         const s = 3 + i * 2.6, t = r() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(s + sin26(j / 8 * PI23) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin26(j / 8 * PI23)));
+        for (let j = 0; j <= 8; j++) o.push(pt(s + sin27(j / 8 * PI24) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin27(j / 8 * PI24)));
         G2.dodaj(o, 0.3, 1, "#e8574f", { boki: 9, seg: 26 });
       }
       kolag(24, Z3.pod + 6, Z3.ok - 6);
@@ -55678,23 +55859,23 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       for (let i = 0; i < 9; i++) {
         const s = Z3.ok + 4 + i * 2.7, o = [], f2 = r() * TAU, n = 18, ar = 4.4 + r() * 1.2, uk = zol && i < 4 ? i % 2 ? 9 : -9 : 0;
-        for (let j = 0; j <= n; j++) o.push(pt(s + 0.5 * sin26(j * 0.7 + i) + uk * (j / n - 0.5), PI23 + (j / n - 0.5) * ar, 0.96 + 0.02 * sin26(j + f2)));
-        G2.dodaj(o, 0.52 + r() * 0.16, 4, ["#ea7a70", "#df675f", "#f08d80"][i % 3], { boki: 9, seg: 54, f: (t) => 0.25 + 0.75 * pow12(sin26(PI23 * t), 0.5) });
+        for (let j = 0; j <= n; j++) o.push(pt(s + 0.5 * sin27(j * 0.7 + i) + uk * (j / n - 0.5), PI24 + (j / n - 0.5) * ar, 0.96 + 0.02 * sin27(j + f2)));
+        G2.dodaj(o, 0.52 + r() * 0.16, 4, ["#ea7a70", "#df675f", "#f08d80"][i % 3], { boki: 9, seg: 54, f: (t) => 0.25 + 0.75 * pow13(sin27(PI24 * t), 0.5) });
       }
       for (let i = 0; i < 13; i++) {
         const th = 0.8 + i / 13 * (TAU - 1.6), o = [];
-        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z3.pl + 1, Z3.sur - 1, j / 9), th + 0.08 * sin26(j * 0.9 + i), 0.95 + 0.02 * sin26(j + i)));
-        G2.dodaj(o, (0.46 + r() * 0.16) * pech, 4, ["#e4706c", "#d85c5e", "#ee857c"][i % 3], { boki: 9, seg: 40, f: (t) => 0.3 + 0.7 * pow12(sin26(PI23 * t), 0.4) });
+        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z3.pl + 1, Z3.sur - 1, j / 9), th + 0.08 * sin27(j * 0.9 + i), 0.95 + 0.02 * sin27(j + i)));
+        G2.dodaj(o, (0.46 + r() * 0.16) * pech, 4, ["#e4706c", "#d85c5e", "#ee857c"][i % 3], { boki: 9, seg: 40, f: (t) => 0.3 + 0.7 * pow13(sin27(PI24 * t), 0.4) });
       }
       kolag(10, Z3.au + 5, Z3.pl - 5);
-      const zw = [[Z3.au + 8, -1.05], [Z3.au + 12, 1.1], [Z3.au + 14, 2.35], [Z3.au + 14, -2.15], [Z3.au + 11, 0 + PI23]], N3 = [];
+      const zw = [[Z3.au + 8, -1.05], [Z3.au + 12, 1.1], [Z3.au + 14, 2.35], [Z3.au + 14, -2.15], [Z3.au + 11, 0 + PI24]], N3 = [];
       const lacz = (A, B, rad) => {
         let d = B[1] - A[1];
         d -= TAU * Math.round(d / TAU);
         const o = [];
         for (let j = 0; j <= 7; j++) {
           const t = j / 7;
-          o.push(pt(lerp2(A[0], B[0], t) + 0.5 * sin26(t * 9), A[1] + d * t, 0.86 + 0.07 * sin26(t * PI23)));
+          o.push(pt(lerp2(A[0], B[0], t) + 0.5 * sin27(t * 9), A[1] + d * t, 0.86 + 0.07 * sin27(t * PI24)));
         }
         G2.dodaj(o, rad, 2, "#ffd36a", { boki: 9, seg: 34 });
       };
@@ -55746,7 +55927,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // swiat/gruczol-brunnera.js
-  var { sin: sin27, cos: cos29, exp: exp25, max: max28, min: min26, abs: abs25, PI: PI24, sqrt: sqrt24, hypot: hypot22, pow: pow13 } = Math;
+  var { sin: sin28, cos: cos30, exp: exp26, max: max29, min: min27, abs: abs26, PI: PI25, sqrt: sqrt25, hypot: hypot22, pow: pow14 } = Math;
   var KAF6 = 18;
   var mn3 = (s) => s < 38 ? 1 : 3;
   var sP = 34;
@@ -55772,13 +55953,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const g = new Group(), os = [];
       for (let i = 0; i <= 30; i++) {
         const t = i / 30 * 104;
-        os.push([2.2 * sin27(t / 13) * gl(8, 26, t), -t - 2.4, 3 * sin27(t / 19 + 0.5) * gl(8, 28, t)]);
+        os.push([2.2 * sin28(t / 13) * gl(8, 26, t), -t - 2.4, 3 * sin28(t / 19 + 0.5) * gl(8, 28, t)]);
       }
       const ru = ruraMikro({ id: "gruczol-brunnera", os, kafel: KAF6, r: [[0, 4.42], [3, 3.9], [9, 3.4], [15, 2.2], [24, 2.15], [32, 2.7], [44, 5.6], [92, 5.8], [104, 6]], kopula: 8, margines: 0.4, relief: (s, th) => {
         let h = wyp(s, th, KAF6, s > 36 ? 0.5 : 0.42, mn3(s)) * gl(0, 3, s) - 0.12;
         if (s > 36) for (const q of GR2) {
           const d = hypot22(s - q.s, kr(th, q.th) * 6) / q.r;
-          if (d < 1.25) h -= q.g * (d < 1 ? pow13(1 - d * d, 0.6) : 0) - 0.7 * exp25(-(((d - 1.08) / 0.12) ** 2));
+          if (d < 1.25) h -= q.g * (d < 1 ? pow14(1 - d * d, 0.6) : 0) - 0.7 * exp26(-(((d - 1.08) / 0.12) ** 2));
         }
         return h;
       } }), L2 = ru.L;
@@ -55786,7 +55967,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       siatki(ru, mat6, 6, 0.3, 116, null, jak).forEach((m) => g.add(m));
       const r = ziarno(3), D = [[0, 0, 4.7]], K3 = [[-36, 22, 17, 92], [28, 36, 18, 100], [46, -14, 16.5, 86], [0, -48, 17.5, 96], [-48, -22, 16, 84], [-6, 64, 17, 90], [68, 28, 16.5, 94], [44, -62, 17, 92], [-40, -64, 16.5, 94], [-74, 30, 16, 88]];
       for (let i = 0; i < 700 && D.length < 18; i++) {
-        const a = r() * TAU, q = sqrt24(r()) * 70, x = cos29(a) * q, z = sin27(a) * q;
+        const a = r() * TAU, q = sqrt25(r()) * 70, x = cos30(a) * q, z = sin28(a) * q;
         if (D.every((d) => hypot22(d[0] - x, d[1] - z) > 15) && K3.every((k) => hypot22(k[0] - x, k[1] - z) > k[2] + 6.5)) D.push([x, z, 3.7 + r()]);
       }
       const la = lata({ D, kol: K3, R: 104, jak, typy: TNAB2, brzeg: brzeg(w), zanik: [66, 96] });
@@ -55794,15 +55975,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const G2 = new Rurki(jak);
       for (let i = 0; i < 5; i++) {
         const s = 15.5 + i * 1.7, o = [];
-        for (let j = 0; j <= 14; j++) o.push(ru.punkt(s + 0.25 * sin27(j + i), 1.1 + j / 14 * (TAU - 2.2), ru.R0(s, PI24) * 0.97));
-        G2.dodaj(o, 0.24, 4, i % 2 ? "#e77a70" : "#f0908a", { boki: 7, seg: 40, f: (t) => 0.3 + 0.7 * pow13(sin27(PI24 * t), 0.5) });
+        for (let j = 0; j <= 14; j++) o.push(ru.punkt(s + 0.25 * sin28(j + i), 1.1 + j / 14 * (TAU - 2.2), ru.R0(s, PI25) * 0.97));
+        G2.dodaj(o, 0.24, 4, i % 2 ? "#e77a70" : "#f0908a", { boki: 7, seg: 40, f: (t) => 0.3 + 0.7 * pow14(sin28(PI25 * t), 0.5) });
       }
       const uS = { value: 0 };
       g.add(G2.siatka({ skurcz: uS }));
       const zr = GR2.map((q) => ({ s: q.s, th: q.th })).concat(srodki(ru, KAF6, (s, id) => id > 0.8 && s > 3 && s < 13)), sl = krople(ru, zr.slice(0, 34), { r: 1.05, T: 8, odplyw: 20 });
       g.add(sl);
       return { ru, g, mat: mat6, kraina: (s) => ({ n: s < 13 ? "Krypta dwunastnicy" : s < sP ? "Przew\xF3d gruczo\u0142u dwunastniczego" : "P\u0142acik gruczo\u0142u dwunastniczego (Brunnera)", k: this }), karty: [{ karta: "k-jc-brunner", s: 40, th: -0.5 }], wejscia: [], zapis: [{ s: 6, th: 0 }], rytm(S) {
-        uS.value = 0.5 + 0.5 * sin27(S.t * 1.1);
+        uS.value = 0.5 + 0.5 * sin28(S.t * 1.1);
       }, rysuj(G_, S, e2) {
         la.visible = G_.sw.glowny || !!S.przej || G_.s < 24;
         la.dal(e2.kw / 8e-3, w.kolor, [1, 0.52, 0.42]);
@@ -55816,7 +55997,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var jelita_mikro_default = { "krypta-jelitowa": krypta_jelitowa_default, "kosmek-wnetrze": kosmek_wnetrze_default, "grudka-chlonna": grudka_chlonna_default, "krypta-okreznicy": krypta_okreznicy_default, "sciana-jelita": sciana_jelita_default, "gruczol-brunnera": gruczol_brunnera_default };
 
   // swiat/gruczol-zoladkowy.js
-  var { cos: cos30, sin: sin28, hypot: hypot23, min: min27, max: max29, exp: exp26, abs: abs26, floor: floor15, PI: PI25 } = Math;
+  var { cos: cos31, sin: sin29, hypot: hypot23, min: min28, max: max30, exp: exp27, abs: abs27, floor: floor15, PI: PI26 } = Math;
   var KAFEL = 18;
   var GLSL_KOM2 = GLSL_KRATA + `uniform sampler2D tKom; uniform vec3 uBrz; uniform float uWar;
 struct Kom{ vec3 k,j,z; float gj,rj,pl,zi,sw; };
@@ -55874,14 +56055,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const os = [];
       for (let i = 0; i <= 24; i++) {
         const t = i / 24 * 62;
-        os.push([1.9 * kre * sin28(t / (war ? 8.5 : 13)) * gl(6, 24, t) + 3.2 * gl(44, 62, t) * sin28((t - 44) / 13), -t - 2.55, 2.2 * kre * sin28(t / (war ? 10 : 17) + 0.6) * gl(8, 26, t)]);
+        os.push([1.9 * kre * sin29(t / (war ? 8.5 : 13)) * gl(6, 24, t) + 3.2 * gl(44, 62, t) * sin29((t - 44) / 13), -t - 2.55, 2.2 * kre * sin29(t / (war ? 10 : 17) + 0.6) * gl(8, 26, t)]);
       }
       const rura2 = new Rura({ id: "gruczol", os, gora: [0, 0, 1], wygladzR: 0, wygladzK: 0, krok: 0.2, obwod: KAFEL, miara: () => 1, r: (s, L2) => {
         const b = [[0, 4.42], [2.5, 4], [8, 3.55], [14, 2.95], [18, 2.7], [30, 2.65], [44, 2.9], [56, 3.35], [64, 3.4]];
         let i = 0;
         while (i < b.length - 2 && s > b[i + 1][0]) i++;
         const r = lerp2(b[i][1], b[i + 1][1], gl(b[i][0], b[i + 1][0], s)), z = L2 - s;
-        return z < 3.4 ? r * Math.sqrt(max29(4e-4, 1 - (1 - z / 3.4) ** 2)) : r;
+        return z < 3.4 ? r * Math.sqrt(max30(4e-4, 1 - (1 - z / 3.4) ** 2)) : r;
       }, relief: (s, th) => {
         const o = komorka(s / KAFEL, th / TAU + 0.5), duza = !war && o.id > 0.72 && s > 17.5;
         return (duza ? 0.72 : 0.46) * o.h * gl(0, 3, s) - 0.12;
@@ -55895,7 +56076,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     *lata(rozdz = 1) {
       const r = ziarno(3), D = [[0, 0, 4.7]];
       for (let i = 0; i < 900 && D.length < 40; i++) {
-        const a = r() * TAU, q = Math.sqrt(r()) * 60, x = cos30(a) * q, z = sin28(a) * q;
+        const a = r() * TAU, q = Math.sqrt(r()) * 60, x = cos31(a) * q, z = sin29(a) * q;
         if (D.every((d) => hypot23(d[0] - x, d[1] - z) > 15.5)) D.push([x, z, 3.7 + r() * 1.3]);
       }
       const wys = (x, z) => {
@@ -55905,7 +56086,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const d = hypot23(D[i][0] - x, D[i][1] - z), R2 = D[i][2];
           if (d < R2 * 2.6) {
             const t = d / R2;
-            h += 0.9 * exp26(-(((t - 1.55) / 0.5) ** 2)) - (i ? 7.5 : 9) * (1 - gl(0.55, 1.28, t));
+            h += 0.9 * exp27(-(((t - 1.55) / 0.5) ** 2)) - (i ? 7.5 : 9) * (1 - gl(0.55, 1.28, t));
           }
         }
         const o = komorka(x / KAFEL, z / KAFEL);
@@ -55914,13 +56095,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const M2 = Math.round(200 * rozdz), Rg = [4.35];
       while (Rg[Rg.length - 1] < 64) {
         const q = Rg[Rg.length - 1];
-        Rg.push(q + max29(0.34, q * 0.034) / rozdz);
+        Rg.push(q + max30(0.34, q * 0.034) / rozdz);
       }
       const n = Rg.length, N3 = n * (M2 + 1), po = new Float32Array(3 * N3), no = new Float32Array(3 * N3), ta = new Float32Array(4 * N3), uv = new Float32Array(3 * N3), os = new Float32Array(4 * N3), ba = new Float32Array(4 * N3), mi = new Float32Array(4 * N3), v = new Vector3();
       for (let i = 0; i < n; i++) {
         yield;
         for (let j = 0; j <= M2; j++) {
-          const a = j / M2 * TAU, q = i * (M2 + 1) + j, x = cos30(a) * Rg[i], z = sin28(a) * Rg[i], y = wys(x, z), e2 = 0.12, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
+          const a = j / M2 * TAU, q = i * (M2 + 1) + j, x = cos31(a) * Rg[i], z = sin29(a) * Rg[i], y = wys(x, z), e2 = 0.12, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
           po.set([x, y, z], 3 * q);
           v.set(-dx, 1, -dz).normalize().toArray(no, 3 * q);
           v.set(1, dx, 0).normalize().toArray(ta, 4 * q);
@@ -55966,14 +56147,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var mikro_default = { ...usta_mikro_default, ...jelita_mikro_default, gruczol: gruczol_zoladkowy_default, sciana: sciana2 };
 
   // silnik/jakosc.js
-  var { max: max30, min: min28, round: round8 } = Math;
+  var { max: max31, min: min29, round: round8 } = Math;
   var ST = [[1, 1, 1, 1], [0.9, 0.92, 1, 1], [0.8, 0.8, 0.85, 0.8], [0.72, 0.66, 0.7, 0.6], [0.64, 0.52, 0.55, 0.4], [0.56, 0.4, 0.42, 0.25]];
   function jakosc({ P: P2, S, mask, kur, wymiar, staly }) {
     const G2 = P2.G, tab = P2.dot && G2.clientWidth > 700, FUTRO = P2.dot ? tab ? 20 : 14 : 30, Q = { sr: 16, poziom: 0, dpr: 1, limit: 2e5, ms: P2.dot ? 2.4 : 3.2, spadki: 0 };
     let licz = 0, dobrze = 0, zakaz = -1, zakazDo = 0;
     Q.ustaw = () => {
-      const j = P2.jakosc, s = ST[Q.poziom], d0 = min28(devicePixelRatio || 1, j?.dpr || (P2.dot ? 1.6 : 1.75));
-      Q.dpr = max30(P2.dot ? 0.7 : 0.8, round8(d0 * s[0] * 100) / 100);
+      const j = P2.jakosc, s = ST[Q.poziom], d0 = min29(devicePixelRatio || 1, j?.dpr || (P2.dot ? 1.6 : 1.75));
+      Q.dpr = max31(P2.dot ? 0.7 : 0.8, round8(d0 * s[0] * 100) / 100);
       Q.limit = (P2.dot ? tab ? 24e4 : 19e4 : 32e4) * s[1];
       if (Q.poziom || Q.ruszane) {
         mask.warstwy?.(round8((mask.warstw0 || FUTRO) * s[2]));
@@ -55996,10 +56177,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (Q.sr > 25 && licz > 45 && Q.poziom < ST.length - 1) {
         if (Q.poziom < zakaz || zakaz < 0) zakaz = Q.poziom;
         zakazDo = S.t + 90;
-        zmien(min28(ST.length - 1, Q.poziom + (Q.sr > 40 ? 2 : 1)));
+        zmien(min29(ST.length - 1, Q.poziom + (Q.sr > 40 ? 2 : 1)));
       } else if (Q.sr < 17.6) {
         if (++dobrze > 420 && Q.poziom && !(Q.poziom - 1 <= zakaz && S.t < zakazDo)) zmien(Q.poziom - 1);
-      } else dobrze = max30(0, dobrze - 3);
+      } else dobrze = max31(0, dobrze - 3);
     };
     Q.ustaw();
     return Q;
@@ -56043,18 +56224,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
 
   // wrogowie/wspolne.js
-  var { sin: sin29, cos: cos31, max: max31, min: min29, abs: abs27, sqrt: sqrt25, hypot: hypot24, PI: PI26 } = Math;
+  var { sin: sin30, cos: cos32, max: max32, min: min30, abs: abs28, sqrt: sqrt26, hypot: hypot24, PI: PI27 } = Math;
   var V5 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   var kol3 = (h) => V5(...barwa(h));
   var kat = (d) => d - TAU * Math.round(d / TAU);
   function naScianie(ru, s, th, h = 0) {
-    const k = ru.skala(s), R2 = ru.R(s, th), e2 = 0.12 * k, p = ru.punkt(s, th, R2), a = ru.punkt(min29(ru.L, s + e2), th, ru.R(min29(ru.L, s + e2), th)).sub(p), b = ru.punkt(s, th + e2 / max31(R2, 0.1), ru.R(s, th + e2 / max31(R2, 0.1))).sub(p), n = V5().crossVectors(b, a).normalize(), o = ru.punkt(s, th, 0).sub(p).normalize();
+    const k = ru.skala(s), R2 = ru.R(s, th), e2 = 0.12 * k, p = ru.punkt(s, th, R2), a = ru.punkt(min30(ru.L, s + e2), th, ru.R(min30(ru.L, s + e2), th)).sub(p), b = ru.punkt(s, th + e2 / max32(R2, 0.1), ru.R(s, th + e2 / max32(R2, 0.1))).sub(p), n = V5().crossVectors(b, a).normalize(), o = ru.punkt(s, th, 0).sub(p).normalize();
     if (n.dot(o) < 0) n.negate();
     n.lerp(o, 0.25).normalize();
     const t = a.normalize().addScaledVector(n, -a.dot(n)).normalize();
     return { p: p.addScaledVector(n, h * k), n, t, b: V5().crossVectors(t, n).normalize(), k, s, th };
   }
-  var xZ = (ru, s, th) => ru.R(s, th) * sin29(th);
+  var xZ = (ru, s, th) => ru.R(s, th) * sin30(th);
   var _a = V5();
   var _b = V5();
   function doOdcinka(p, a, b) {
@@ -56139,7 +56320,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           rel(q.sw, q.p, p_);
           const r = (q.r + q.rosn * q.t) * q.k * sk(q.sw);
           A.setXYZW(n, p_.x, p_.y, p_.z, r);
-          const a = q.a * (q.typ == DR.krag ? sin29(PI26 * u) : gl(0, 0.12, u) * gl(1, q.typ == DR.ziarno || q.typ == DR.kropla ? 0.85 : 0.45, u));
+          const a = q.a * (q.typ == DR.krag ? sin30(PI27 * u) : gl(0, 0.12, u) * gl(1, q.typ == DR.ziarno || q.typ == DR.kropla ? 0.85 : 0.45, u));
           B.setXYZW(n, q.kol.x, q.kol.y, q.kol.z, q.typ + cl(a, 0, 0.97));
           n++;
         }
@@ -56154,8 +56335,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function rurki(lista2, gest = 1) {
     let nv = 0, ni = 0;
     for (const g of lista2) {
-      g.boki = max31(5, Math.round((g.boki || 7) * gest));
-      g.seg = max31(4, Math.round((g.seg || 16) * gest));
+      g.boki = max32(5, Math.round((g.boki || 7) * gest));
+      g.seg = max32(4, Math.round((g.seg || 16) * gest));
       nv += (g.seg + 1) * (g.boki + 1);
       ni += g.seg * g.boki * 6;
     }
@@ -56168,7 +56349,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         c.getPointAt(i / g.seg, v);
         for (let j = 0; j <= g.boki; j++, q++) {
           const a = j / g.boki * TAU;
-          n.copy(F2.normals[i]).multiplyScalar(cos31(a)).addScaledVector(F2.binormals[i], sin29(a));
+          n.copy(F2.normals[i]).multiplyScalar(cos32(a)).addScaledVector(F2.binormals[i], sin30(a));
           po.set([v.x + n.x * r, v.y + n.y * r, v.z + n.z * r], 3 * q);
           n.toArray(no, 3 * q);
           uv.set([i / g.seg * L2, a / TAU, g.rodz || 0], 3 * q);
@@ -56293,7 +56474,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
 
   // wrogowie/oslonka.js
-  var { min: min30, exp: exp27 } = Math;
+  var { min: min31, exp: exp28 } = Math;
   function oslona(tel) {
     W.tRozne.value ||= kafle.rozne();
     const u = { ...W, uV: { value: 1 }, uM: { value: 0 } }, m = new Mesh(new SphereGeometry(1, tel ? 20 : 32, tel ? 13 : 20), new ShaderMaterial({
@@ -56311,8 +56492,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     m.renderOrder = 6;
     m.frustumCulled = false;
     const o = { m, v: 1, moc: 0, krok(dt, S, X) {
-      u.uV.value += (o.v - u.uV.value) * min30(1, dt * 7);
-      u.uM.value += (o.moc - u.uM.value) * min30(1, dt * 5);
+      u.uV.value += (o.v - u.uV.value) * min31(1, dt * 7);
+      u.uM.value += (o.moc - u.uM.value) * min31(1, dt * 5);
       m.visible = u.uM.value > 0.02 && u.uV.value > 0.01;
     } };
     return o;
@@ -56331,12 +56512,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     m.frustumCulled = false;
     m.visible = false;
     const o = { m, r: 0, rr: 0, tint, krok(dt, S) {
-      o.rr = o.r > o.rr ? lerp2(o.rr, o.r, min30(1, dt * 14)) : o.r;
+      o.rr = o.r > o.rr ? lerp2(o.rr, o.r, min31(1, dt * 14)) : o.r;
       m.visible = o.rr > 0.02;
       if (!m.visible) return;
       if (S.U) m.position.copy(S.U).multiplyScalar(0.52);
       m.scale.setScalar(o.rr);
-      u.uA.value = min30(1, o.rr / 0.5);
+      u.uA.value = min31(1, o.rr / 0.5);
     } };
     return o;
   }
@@ -56345,7 +56526,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var wyzwania_default = "/* Zagro\u017Cenia i punkty zapisu: wska\u017Anik os\u0142onki pod nazw\u0105 miejsca, para przy brzegach, znak zapisu, zdanie po przegranej. Animacje prowadzi gra (pauza je zatrzymuje). */\n.wyz-pasek{position:absolute;right:calc(10px + var(--sr));top:calc(59px + var(--st));display:flex;flex-direction:column;align-items:flex-end;pointer-events:none;color:#fff;text-shadow:0 1px 6px rgba(80,10,30,.8)}.gra-niski .wyz-pasek{right:calc(118px + var(--sr));top:calc(18px + var(--st))}\n.wyz-osl{display:flex;align-items:center;opacity:0;transition:opacity .5s;height:24px}.wyz-osl.w{opacity:1}\n.wyz-osl svg{width:20px;height:24px;margin-right:-9px;position:relative;z-index:1;filter:drop-shadow(0 1px 2px rgba(60,5,30,.5))}\n.wyz-osl .tor{width:86px;height:13px;border-radius:8px;background:rgba(62,10,36,.62);padding:2.5px;box-shadow:0 1px 6px rgba(60,5,30,.35);overflow:hidden}\n.wyz-osl .tor i{display:block;height:100%;border-radius:6px;transform-origin:0 50%;background:linear-gradient(180deg,#f4fffb 0,#b9f3e2 38%,#6fd3bd 100%);transition:background-color .4s}\n.wyz-osl.zle .tor i{background:linear-gradient(180deg,#fffbe6 0,#ffe07a 40%,#ffab3d 100%)}.wyz-osl.zle .tor{box-shadow:0 0 0 2px #ffd45e,0 1px 6px rgba(60,5,30,.35)}\n.wyz-zapis{display:flex;align-items:center;gap:6px;margin-top:0;font-weight:700;font-size:calc(12.5px * var(--lit));opacity:0;transform:translateY(4px);transition:opacity .35s,transform .35s}.wyz-zapis.w{opacity:.95;transform:none}\n.wyz-zapis i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 1.6px #fff,inset 3px 3px 0 -1px rgba(255,255,255,.75)}\n.wyz-syk{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 55%,transparent 42%,rgba(255,240,170,.38) 78%,rgba(255,250,222,.85) 112%)}\n.wyz-mgla{position:absolute;inset:0;pointer-events:none;opacity:0;--x:50%;--y:60%;--r:120px;background:radial-gradient(circle at var(--x) var(--y),rgba(255,238,222,0) calc(var(--r)*.92),rgba(255,236,218,.72) calc(var(--r)*1.35),#ffeedd calc(var(--r)*2.1),#ffdcc8 calc(var(--r)*5))}\n.wyz-w-locie>.gra-akcja{opacity:0!important;visibility:hidden!important}\n.wyz-czuj{position:absolute;inset:-20%;pointer-events:none;opacity:0;background:radial-gradient(circle closest-side at 50% 50%,rgba(158,92,224,.85),rgba(158,92,224,0) 62%)}\n.wyz-podp{position:absolute;left:50%;top:16%;transform:translate(-50%,-8px);z-index:3;pointer-events:none;background:rgba(62,10,36,.78);color:#fff6ee;font-weight:700;font-size:calc(15px * var(--lit));line-height:1.35;border-radius:18px;padding:10px 18px;width:max-content;max-width:min(430px,calc(100% - 32px));text-align:center;text-wrap:balance;opacity:0;transition:opacity .3s,transform .3s}.wyz-podp.w{opacity:1;transform:translate(-50%,0)}\n.gra-tel .wyz-podp{top:calc(338px + var(--st));font-size:calc(14.5px * var(--lit))}.gra-tel.gra-szer .wyz-podp{top:calc(40px + var(--st))}.gra-niski .wyz-podp{top:calc(62px + var(--st));max-width:46%}\n.gra.wyz-mowi>.gra-karta:not(.wyz-karta){opacity:0;visibility:hidden}.gra>.wyz-karta{z-index:4}\n.gra-tel .wyz-karta .cialo{padding-bottom:13px}\n.gra-spok .wyz-osl,.gra-spok .wyz-zapis{transition:none}\n";
 
   // wrogowie/ekran.js
-  var { max: max32, min: min31, abs: abs28, sin: sin30, cos: cos32 } = Math;
+  var { max: max33, min: min32, abs: abs29, sin: sin31, cos: cos33 } = Math;
   var KROPLA = '<svg viewBox="0 0 24 28" aria-hidden="true" focusable="false"><path d="M12 1.5C15.500 7.500 21 12 21 17.800a9 9 0 0 1-18 0C3 12 8.500 7.500 12 1.500z" fill="#f2fffa" stroke="#0f5c55" stroke-width="1.6"/><path d="M7.200 18.500a5 5 0 0 0 3.600 4.600" fill="none" stroke="#5cc7b2" stroke-width="2.2" stroke-linecap="round"/></svg>';
   function ekran(G2, { tel }) {
     const st3 = document.createElement("style");
@@ -56378,8 +56559,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         osl.classList.toggle("w", widac);
         osl.classList.toggle("zle", zle);
         vO += (v - vO) * 0.2;
-        if (abs28(v - vO) < 4e-3) vO = v;
-        wyp2.style.transform = `scaleX(${max32(0, vO).toFixed(3)})`;
+        if (abs29(v - vO) < 4e-3) vO = v;
+        wyp2.style.transform = `scaleX(${max33(0, vO).toFixed(3)})`;
         const a = Math.round(v * 10) * 10;
         if (a != ostA) {
           ostA = a;
@@ -56410,7 +56591,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       /** kier: kąt względem widoku (0 = przed kamerą, + w prawo) */
       czuj(s, kier) {
         s = s < 0.02 ? 0 : +s.toFixed(2);
-        if (s) czuj.style.transform = `translate(${(sin30(kier) * 50).toFixed(1)}%,${(-cos32(kier) * 50).toFixed(1)}%)`;
+        if (s) czuj.style.transform = `translate(${(sin31(kier) * 50).toFixed(1)}%,${(-cos33(kier) * 50).toFixed(1)}%)`;
         if (s != cO) {
           cO = s;
           czuj.style.opacity = s;
@@ -56482,7 +56663,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
 
   // wrogowie/kwas.js
-  var { sin: sin31, cos: cos33, min: min32, max: max33, PI: PI27, floor: floor16 } = Math;
+  var { sin: sin32, cos: cos34, min: min33, max: max34, PI: PI28, floor: floor16 } = Math;
   var WIDAC = 32;
   var zestawy = /* @__PURE__ */ new WeakMap();
   var ILE = 14;
@@ -56495,7 +56676,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const po = [], uv = [], ix = [], B = 14, H2 = 14;
     for (let i = 0; i <= H2; i++) for (let j = 0; j <= B; j++) {
       const a = j / B * TAU;
-      po.push(cos33(a), i / H2, sin31(a));
+      po.push(cos34(a), i / H2, sin32(a));
       uv.push(j / B, i / H2);
     }
     for (let i = 0; i < H2; i++) for (let j = 0; j < B; j++) {
@@ -56507,7 +56688,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     uv.push(0, -1);
     for (let r = 1; r <= 2; r++) for (let j = 0; j <= 20; j++) {
       const a = j / 20 * TAU;
-      po.push(cos33(a) * r / 2, 0, sin31(a) * r / 2);
+      po.push(cos34(a) * r / 2, 0, sin32(a) * r / 2);
       uv.push(r / 2, -1);
     }
     for (let j = 0; j < 20; j++) {
@@ -56559,7 +56740,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const ru = sw.ru;
     let { s, th } = p;
     if (p.kraina == "gruczol" || p.komorka) [s, th] = okladzinowa(ru, s, th);
-    const Z4 = zestaw(sw), nr2 = Z4.n++, f2 = naScianie(ru, s, th), k = f2.k, mikro = !sw.K, dl = p.dl || (mikro ? min32(3.2, ru.promien(s) * 1.45 / k) : 3.5), gr = p.gr || (mikro ? 0.36 : 0.42), okres = p.okres || 11, sila = p.sila || 0.62, U = ru.v3(ru.U, s), dol2 = U.clone().negate(), cel = ru.xy(s, 0, ru.y(s, 0) + 0.55 * k).sub(f2.p), kier = Math.abs(th) > 0.45 && Math.abs(th) < 1.7 && (p.celuj ?? mikro) ? cel.normalize().addScaledVector(f2.n, 0.25).normalize() : f2.n.clone().addScaledVector(U, 0.15).normalize(), pt = f2.p.clone().addScaledVector(f2.n, 0.03 * k), kon = pt.clone().addScaledVector(kier, dl * k);
+    const Z4 = zestaw(sw), nr2 = Z4.n++, f2 = naScianie(ru, s, th), k = f2.k, mikro = !sw.K, dl = p.dl || (mikro ? min33(3.2, ru.promien(s) * 1.45 / k) : 3.5), gr = p.gr || (mikro ? 0.36 : 0.42), okres = p.okres || 11, sila = p.sila || 0.62, U = ru.v3(ru.U, s), dol2 = U.clone().negate(), cel = ru.xy(s, 0, ru.y(s, 0) + 0.55 * k).sub(f2.p), kier = Math.abs(th) > 0.45 && Math.abs(th) < 1.7 && (p.celuj ?? mikro) ? cel.normalize().addScaledVector(f2.n, 0.25).normalize() : f2.n.clone().addScaledVector(U, 0.15).normalize(), pt = f2.p.clone().addScaledVector(f2.n, 0.03 * k), kon = pt.clone().addScaledVector(kier, dl * k);
     const M2 = new Matrix4(), z = dol2.clone().addScaledVector(kier, -dol2.dot(kier));
     if (z.lengthSq() < 0.02) z.copy(f2.t);
     z.normalize();
@@ -56573,7 +56754,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     return {
       stan: "spok\xF3j",
       krok(dt) {
-        const L2 = X.latwo(p.id), ost = lerp2(1.6, 2.6, L2), ogien = lerp2(1.25, 0.8, L2), posilek = 0.5 + 0.5 * sin31(X.S.t / 44 * TAU + 1), slabo = posilek < 0.22 && nr2 % 2;
+        const L2 = X.latwo(p.id), ost = lerp2(1.6, 2.6, L2), ogien = lerp2(1.25, 0.8, L2), posilek = 0.5 + 0.5 * sin32(X.S.t / 44 * TAU + 1), slabo = posilek < 0.22 && nr2 % 2;
         const t = ((X.S.t / okres - (p.faza || 0)) % 1 + 1) % 1 * okres, o = gl(0, ost * 0.8, t) * gl(ost + ogien, ost + ogien - 0.2, t), glowa = slabo ? 0 : gl(ost, ost + 0.28, t), ogon = gl(ost + ogien - 0.15, ost + ogien + 0.22, t);
         Z4.aF.setXYZW(nr2, slabo ? 0 : o, glowa * (ogon < 1 ? 1 : 0), ogon, los);
         Z4.aF.needsUpdate = true;
@@ -56590,12 +56771,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (tI < 0 && t < ost) {
             tI = 0.11;
             const a = Math.random() * TAU, r = 1.1 * (1 - t / ost) + 0.25;
-            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(f2.t, cos33(a) * r * k).addScaledVector(f2.b, sin31(a) * r * k).addScaledVector(f2.n, 0.2 * k), v: V5().addScaledVector(f2.t, -cos33(a) * r * 1.3).addScaledVector(f2.b, -sin31(a) * r * 1.3).addScaledVector(f2.n, 0.4), r: 0.1, zycie: 0.7, typ: X.DR.blask, kol: SYG, k });
+            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(f2.t, cos34(a) * r * k).addScaledVector(f2.b, sin32(a) * r * k).addScaledVector(f2.n, 0.2 * k), v: V5().addScaledVector(f2.t, -cos34(a) * r * 1.3).addScaledVector(f2.b, -sin32(a) * r * 1.3).addScaledVector(f2.n, 0.4), r: 0.1, zycie: 0.7, typ: X.DR.blask, kol: SYG, k });
           }
           if (tI < 0 && pali) {
             tI = X.tel ? 0.07 : 0.045;
             const a = Math.random() * TAU, q = 0.35 + Math.random() * 0.7;
-            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(kier, dl * k * (0.5 + 0.5 * Math.random())), v: kier.clone().multiplyScalar(1.6 + Math.random() * 1.8).addScaledVector(f2.t, cos33(a) * q * 1.6).addScaledVector(f2.b, sin31(a) * q * 1.6), r: 0.04 + 0.06 * Math.random(), zycie: 0.9, typ: X.DR.kropla, kol: KW, k, graw: 8, dol: dol2 });
+            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(kier, dl * k * (0.5 + 0.5 * Math.random())), v: kier.clone().multiplyScalar(1.6 + Math.random() * 1.8).addScaledVector(f2.t, cos34(a) * q * 1.6).addScaledVector(f2.b, sin32(a) * q * 1.6), r: 0.04 + 0.06 * Math.random(), zycie: 0.9, typ: X.DR.kropla, kol: KW, k, graw: 8, dol: dol2 });
           }
         }
         if (pali) {
@@ -56603,7 +56784,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (d.d < (gr + 0.42) * k && sw == X.g.sw) {
             X.ubytek(sila * dt * lerp2(1, 0.6, L2) * (X.oslonka < 0.3 ? 0.75 : 1), "strumien", p.id);
             if (!X.cisza) {
-              X.pchnij(sin31(X.S.t * 3) * 0.3 + (X.g.s >= s ? 1.6 : -1.6), (X.g.x >= ru.R(s, th) * sin31(th) ? 1 : -1) * 1.2);
+              X.pchnij(sin32(X.S.t * 3) * 0.3 + (X.g.s >= s ? 1.6 : -1.6), (X.g.x >= ru.R(s, th) * sin32(th) ? 1 : -1) * 1.2);
               if (!bylo) {
                 bylo = 1;
                 X.g.zdziw = 1;
@@ -56614,13 +56795,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           }
         } else bylo = 0;
       },
-      grozi: (a, b) => Math.abs(a - s) < 1.6 * k && Math.abs(b - ru.R(s, th) * sin31(th)) < 1.6 * k,
+      grozi: (a, b) => Math.abs(a - s) < 1.6 * k && Math.abs(b - ru.R(s, th) * sin32(th)) < 1.6 * k,
       info: () => ({ s, th, dl, k })
     };
   } };
 
   // wrogowie/sluz.js
-  var { sin: sin32, cos: cos34, min: min33, max: max34, sqrt: sqrt26 } = Math;
+  var { sin: sin33, cos: cos35, min: min34, max: max35, sqrt: sqrt27 } = Math;
   var SL = kol3("#d4fff0");
   var mat5;
   var material2 = () => mat5 ||= new ShaderMaterial({
@@ -56638,7 +56819,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     let t = 0, pelna = 0;
     im.position.copy(sr.p);
     for (let i = 0; i < ile; i++) {
-      const a = i / (ile - 1) * TAU + r() * 0.5, q = i ? 0.52 + 0.32 * r() : 0, f2 = naScianie(ru, p.s + cos34(a) * q * k, p.th + sin32(a) * q * k / Rs), z = k * (i ? 0.2 + 0.16 * r() : 0.4);
+      const a = i / (ile - 1) * TAU + r() * 0.5, q = i ? 0.52 + 0.32 * r() : 0, f2 = naScianie(ru, p.s + cos35(a) * q * k, p.th + sin33(a) * q * k / Rs), z = k * (i ? 0.2 + 0.16 * r() : 0.4);
       M2.makeBasis(f2.b.clone().multiplyScalar(-z), f2.n.clone().multiplyScalar(z * 0.8), f2.t.clone().multiplyScalar(z)).setPosition(f2.p.sub(sr.p));
       im.setMatrixAt(i, M2);
     }
@@ -56651,7 +56832,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if ((t -= dt) < 0) {
         t = d < R2 ? 0.1 : 0.55;
         const a = Math.random() * TAU, q = Math.random() * 0.7;
-        X.dr.dodaj({ sw, p: sr.p.clone().addScaledVector(sr.b, cos34(a) * q * k).addScaledVector(sr.t, sin32(a) * q * k).addScaledVector(sr.n, 0.25 * k), v: sr.n.clone().multiplyScalar(0.45 + 0.4 * Math.random()), r: 0.05 + 0.06 * Math.random(), zycie: 1.6, typ: X.DR.babel, kol: SL, k });
+        X.dr.dodaj({ sw, p: sr.p.clone().addScaledVector(sr.b, cos35(a) * q * k).addScaledVector(sr.t, sin33(a) * q * k).addScaledVector(sr.n, 0.25 * k), v: sr.n.clone().multiplyScalar(0.45 + 0.4 * Math.random()), r: 0.05 + 0.06 * Math.random(), zycie: 1.6, typ: X.DR.babel, kol: SL, k });
       }
       if (d < R2 && !X.cisza) {
         const byl = X.oslonka;
@@ -56667,18 +56848,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           }
         } else pelna = 0;
       }
-    }, info: () => ({ s: p.s, x: ru.R(p.s, p.th) * sin32(p.th) }), zniszcz() {
+    }, info: () => ({ s: p.s, x: ru.R(p.s, p.th) * sin33(p.th) }), zniszcz() {
       sw.g.remove(im);
     } };
   } };
 
   // wrogowie/zwieracz.js
-  var { sin: sin33, cos: cos35, abs: abs29, max: max35, PI: PI28 } = Math;
+  var { sin: sin34, cos: cos36, abs: abs30, max: max36, PI: PI29 } = Math;
   var zwieracz_default = { typ: "zwieracz", zbuduj(X, p, sw) {
-    const ru = sw.ru, q0 = sw.K?.find((q) => q.k.ruch && abs29(q.s1 - p.s) < 12)?.k.ruch || {}, plan = !!(p.otwarty || q0.otwarty), fala = () => {
+    const ru = sw.ru, q0 = sw.K?.find((q) => q.k.ruch && abs30(q.s1 - p.s) < 12)?.k.ruch || {}, plan = !!(p.otwarty || q0.otwarty), fala = () => {
       let b = null, d = 7;
-      for (const w of ru.fale) if (abs29(w.x - p.s) < d) {
-        d = abs29(w.x - p.s);
+      for (const w of ru.fale) if (abs30(w.x - p.s) < d) {
+        d = abs30(w.x - p.s);
         b = w;
       }
       return b;
@@ -56715,7 +56896,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       obiekt: m,
       stan: "",
       krok(dt) {
-        const g = X.g, L2 = X.latwo(p.id), f2 = X.S.t % okres / okres, Z4 = fala(), dZ = Z4 ? Z4.z - zP : 0, zam = plan ? f2 > ot[1] - 1.2 / okres && f2 < ot[1] + 0.03 : dZ > 0.15 * dt && Z4.z > 0.2, otw = plan ? gl(ot[0] - 0.01, ot[0] + 0.03, f2) * gl(ot[1] + 0.025, ot[1], f2) : Z4 ? 1 - gl(0.25, 0.75, Z4.z) : 0, bl = abs29(ru.miarka(g.s) - ru.miarka(p.s));
+        const g = X.g, L2 = X.latwo(p.id), f2 = X.S.t % okres / okres, Z4 = fala(), dZ = Z4 ? Z4.z - zP : 0, zam = plan ? f2 > ot[1] - 1.2 / okres && f2 < ot[1] + 0.03 : dZ > 0.15 * dt && Z4.z > 0.2, otw = plan ? gl(ot[0] - 0.01, ot[0] + 0.03, f2) * gl(ot[1] + 0.025, ot[1], f2) : Z4 ? 1 - gl(0.25, 0.75, Z4.z) : 0, bl = abs30(ru.miarka(g.s) - ru.miarka(p.s));
         if (Z4) zP = Z4.z;
         this.stan = zam ? "zamyka si\u0119" : otw > 0.5 ? "otwarty" : "zamkni\u0119ty";
         u.uO.value = otw;
@@ -56724,7 +56905,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m.visible = bl < 30 && (otw > 0.02 || u.uZ.value > 0.02);
         if (m.visible) {
           for (let i = 0; i <= N3; i++) {
-            const th = i / N3 * TAU - PI28;
+            const th = i / N3 * TAU - PI29;
             for (let j = 0; j < 2; j++) {
               const s = sP2 + (j - 0.5) * 1.15 * k;
               ru.punkt(s, th, ru.R(s, th) - 0.2 * k * gl(0.1, 0.6, ru.zw(s)), v).sub(sr);
@@ -56745,7 +56926,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (plan && zam && !X.cisza && dz < -0.5 * pas && dz > -9 * k && !(X.P.we.y > 0.25 && Math.cos(X.c.yaw) > 0)) X.pchnij(-5.4, 0);
         if (plan && Z4 && !X.cisza && !X.spokojny && L2 < 0.5 && f2 > ot[1] + 6e-3 && f2 < ot[1] + 0.07 && Z4.z > 0.28 && dz > -pas && dz < pas * 0.55 && !(X.S.wyrzut > 0)) X.przegrana("zwieracz", p.id, p.zdania, { cofnij: p.s - 5.2 * k });
       },
-      grozi: (s) => plan && abs29(s - p.s) < pas * 1.3,
+      grozi: (s) => plan && abs30(s - p.s) < pas * 1.3,
       zniszcz() {
         sw.g.remove(m);
       }
@@ -56753,7 +56934,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // wrogowie/komorka-m.js
-  var { sin: sin34, cos: cos36, min: min34, max: max36, abs: abs30, hypot: hypot25, atan2: atan27, sqrt: sqrt27, PI: PI29 } = Math;
+  var { sin: sin35, cos: cos37, min: min35, max: max37, abs: abs31, hypot: hypot25, atan2: atan27, sqrt: sqrt28, PI: PI30 } = Math;
   var BAK = kol3("#7fc58a");
   var RK = 2.75;
   var odl = (ru, p, s, th) => hypot25(s - p.s, kat(th - p.th) * p.Rp) / p.kp;
@@ -56770,11 +56951,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       p.baza = r02(p.s, p.th);
       ru.relief = (s, th) => {
         const h = r02(s, th);
-        if (abs30(s - p.s) > 4 * p.kp) return h;
+        if (abs31(s - p.s) > 4 * p.kp) return h;
         const d = odl(ru, p, s, th);
         return d > 3.6 ? h : lerp2(h, 0.1 * p.kp, gl(3.6, 2.6, d)) + (kopula(d) - dolek2(d)) * p.kp;
       };
-      for (const q of sw.K || []) if (q.s1 > p.s - 4 * p.kp && q.s0 < p.s + 4 * p.kp && q.k.rozsiew) q.k = { ...q.k, rozsiew: q.k.rozsiew.map((z) => ({ ...z, filtr: (s, th, w) => z.filtr(s, th, w) * (abs30(s - p.s) < 4 * p.kp ? gl(2.45, 2.75, odl(ru, p, s, th)) : 1) })) };
+      for (const q of sw.K || []) if (q.s1 > p.s - 4 * p.kp && q.s0 < p.s + 4 * p.kp && q.k.rozsiew) q.k = { ...q.k, rozsiew: q.k.rozsiew.map((z) => ({ ...z, filtr: (s, th, w) => z.filtr(s, th, w) * (abs31(s - p.s) < 4 * p.kp ? gl(2.45, 2.75, odl(ru, p, s, th)) : 1) })) };
       for (const c of sw.kawalki || []) if (c.m && c.b > p.s - 4 * p.kp && c.a < p.s + 4 * p.kp) {
         sw.g.remove(c.m);
         for (const r of c.roz || []) sw.g.remove(r.me);
@@ -56785,19 +56966,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     },
     zbuduj(X, p, sw) {
       const ru = sw.ru, k = p.kp, B = X.tel ? 40 : 64, H2 = X.tel ? 20 : 30, po = [], no = [], uv = [], ix = [], pt = (r, a, bezD) => {
-        const s = p.s + cos36(a) * r * k, th = p.th + sin34(a) * r * k / p.Rp;
+        const s = p.s + cos37(a) * r * k, th = p.th + sin35(a) * r * k / p.Rp;
         return ru.punkt(s, th, ru.R0(s, th) - (bezD ? dolek2(r) * k : 0) - (0.05 - 0.12 * gl(2.3, RK, r)) * k);
       }, c0 = pt(0, 0, true), u0 = ru.v3(ru.U, p.s);
       for (let i = 0; i <= H2; i++) {
         const r = RK * 1.04 * (i / H2) ** 1.15;
         for (let j = 0; j <= B; j++) {
-          const a = j / B * TAU, q = pt(r, a, true), e2 = 0.06, n = V5().crossVectors(pt(r + e2, a, true).sub(q), pt(r + 1e-3, a + e2 / max36(r, 0.1), true).sub(q));
+          const a = j / B * TAU, q = pt(r, a, true), e2 = 0.06, n = V5().crossVectors(pt(r + e2, a, true).sub(q), pt(r + 1e-3, a + e2 / max37(r, 0.1), true).sub(q));
           if (n.dot(ru.punkt(p.s, p.th, 0).sub(q)) < 0) n.negate();
           n.normalize();
           q.sub(c0);
           po.push(q.x, q.y, q.z);
           no.push(n.x, n.y, n.z);
-          uv.push(cos36(a) * r, sin34(a) * r);
+          uv.push(cos37(a) * r, sin35(a) * r);
           if (i < H2 && j < B) {
             const o = i * (B + 1) + j;
             ix.push(o, o + B + 1, o + 1, o + 1, o + B + 1, o + B + 2);
@@ -56853,14 +57034,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           polk = false;
         },
         krok(dt) {
-          const g = X.g, tu = g.sw == sw && !X.S.przej, ds = g.s - p.s, dx = g.x - ru.R(p.s, p.th) * sin34(p.th), d = hypot25(ds, dx) / k, nad = (g.y - ru.y(g.s, g.x)) / k;
+          const g = X.g, tu = g.sw == sw && !X.S.przej, ds = g.s - p.s, dx = g.x - ru.R(p.s, p.th) * sin35(p.th), d = hypot25(ds, dx) / k, nad = (g.y - ru.y(g.s, g.x)) / k;
           if (tu && d < 11 && !bud) {
             bud = 1;
             const q = X.otworz({ cel: p.cel || "wz-blaszka", s: p.s, th: p.th });
             if (q) X.h.ren.compileAsync?.(q.g, X.h.kam, X.sc).catch?.(() => {
             });
           }
-          u.uOd.value += ((tu && d < 3.4 ? 1 : 0.15) - u.uOd.value) * min34(1, dt * 3);
+          u.uOd.value += ((tu && d < 3.4 ? 1 : 0.15) - u.uOd.value) * min35(1, dt * 3);
           if (d < 16 && (tB -= dt) < 0) {
             tB = X.tel ? 0.55 : 0.38;
             const a = Math.random() * TAU, r = 2.2 + Math.random() * 0.5, T = V5().fromArray([0, 0, 0]), q = c0.clone().addScaledVector(n0, (0.75 + Math.random() * 0.5) * k);
@@ -56876,14 +57057,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             const f2 = gl(1.75, 0.75, d) * 2.3;
             if (d > 0.05 && f2) X.pchnij(-ds / k / d * f2, -dx / k / d * f2);
           }
-          if (d < 0.8 && nad < 0.6 && !spok) wc = min34(1, wc + dt * lerp2(1.05, 0.6, X.latwo("makrofag")));
-          else wc = max36(0, wc - dt * 1.6);
+          if (d < 0.8 && nad < 0.6 && !spok) wc = min35(1, wc + dt * lerp2(1.05, 0.6, X.latwo("makrofag")));
+          else wc = max37(0, wc - dt * 1.6);
           if (wc > 0.12) {
-            X.wolno = min34(X.wolno, 1 - 0.55 * wc);
+            X.wolno = min35(X.wolno, 1 - 0.55 * wc);
             g.przeciska = 0.5 * wc;
-            if (wc < 1) g.zdziw = max36(g.zdziw || 0, 0.3);
+            if (wc < 1) g.zdziw = max37(g.zdziw || 0, 0.3);
           }
-          u.uWc.value += (max36(wc, 0.1) - u.uWc.value) * min34(1, dt * 9);
+          u.uWc.value += (max37(wc, 0.1) - u.uWc.value) * min35(1, dt * 9);
           if (wc >= 1 && !polk) {
             polk = true;
             X.otworz({ cel: p.cel || "wz-blaszka", s: p.s, th: p.th });
@@ -56895,7 +57076,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             } });
           }
         },
-        grozi: (s, x) => hypot25(s - p.s, x - ru.R(p.s, p.th) * sin34(p.th)) < 2.6 * k,
+        grozi: (s, x) => hypot25(s - p.s, x - ru.R(p.s, p.th) * sin35(p.th)) < 2.6 * k,
         zniszcz() {
           sw.g.remove(m);
         }
@@ -56904,7 +57085,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // wrogowie/makrofag.js
-  var { sin: sin35, cos: cos37, min: min35, max: max37, abs: abs31, hypot: hypot26, atan2: atan28, exp: exp28, PI: PI30, sign: sign2, sqrt: sqrt28 } = Math;
+  var { sin: sin36, cos: cos38, min: min36, max: max38, abs: abs32, hypot: hypot26, atan2: atan28, exp: exp29, PI: PI31, sign: sign2, sqrt: sqrt29 } = Math;
   var NOG = 8;
   var LILA = kol3("#d7c0ff");
   var KSZ = `uniform vec4 uNog[${NOG}]; uniform float uFaza,uNap; vec3 ksz(vec3 n){ float t=uCzas; float f=1.+.050*sin(n.x*5.+t*1.1)*sin(n.z*6.-t*.8)+.030*sin(n.y*9.+n.x*7.+t*1.6)+.018*sin(n.z*17.-t*2.2+n.x*5.); f*=1.+.05*uNap*sin(t*7.); vec3 p=n*f; for(int i=0;i<${NOG};i++){ vec4 q=uNog[i]; float d=max(dot(n,q.xyz),0.); float e=pow(d,mix(26.,9.,clamp(q.w*.7,0.,1.)))*q.w; p+=q.xyz*e*(1.+.10*sin(t*6.+float(i)*2.)); } float h=p.y; p.y*=.80; float dol=smoothstep(.25,-.45,h); p.xz*=1.+.24*dol; p.y=mix(p.y,max(p.y,-.40+.05*sin(p.x*6.+t)*sin(p.z*6.)),dol); return p; }`;
@@ -56912,7 +57093,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var geJ;
   var wn = V5();
   function jadro() {
-    const a = new IcosahedronGeometry(1, 5), P2 = [], N3 = [], C11 = [], v = V5(), n = V5(), f2 = (n2) => {
+    const a = new IcosahedronGeometry(1, 5), P2 = [], N3 = [], C12 = [], v = V5(), n = V5(), f2 = (n2) => {
       const z = n2.x;
       return V5(n2.x * 0.56, n2.y * 0.36 + 0.1, n2.z * 0.36 - 0.26 * (1 - z * z * 1.2));
     };
@@ -56924,22 +57105,22 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (n.dot(v) < 0) n.negate();
       P2.push(p.x, p.y, p.z);
       N3.push(n.x, n.y, n.z);
-      C11.push(0, 0);
+      C12.push(0, 0);
     }
     const b = new IcosahedronGeometry(1, 1).attributes.position;
     for (let k = 0; k < 13; k++) {
-      const w = k * 2.4, q = 0.5 + 0.2 * (k * 0.618 % 1), c = V5(cos37(w) * q, 0.3 * sin35(k * 1.7), sin35(w) * q), r = 0.055 + 0.05 * (k * 0.37 % 1);
+      const w = k * 2.4, q = 0.5 + 0.2 * (k * 0.618 % 1), c = V5(cos38(w) * q, 0.3 * sin36(k * 1.7), sin36(w) * q), r = 0.055 + 0.05 * (k * 0.37 % 1);
       for (let i = 0; i < b.count; i++) {
         v.fromBufferAttribute(b, i).normalize();
         P2.push(c.x + v.x * r, c.y + v.y * r, c.z + v.z * r);
         N3.push(v.x, v.y, v.z);
-        C11.push(1, k);
+        C12.push(1, k);
       }
     }
     const g = new BufferGeometry();
     g.setAttribute("position", new Float32BufferAttribute(P2, 3));
     g.setAttribute("normal", new Float32BufferAttribute(N3, 3));
-    g.setAttribute("aC", new Float32BufferAttribute(C11, 2));
+    g.setAttribute("aC", new Float32BufferAttribute(C12, 2));
     return g;
   }
   function cialoMakrofaga(tel) {
@@ -56966,7 +57147,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }));
     s.renderOrder = 3;
     j.frustumCulled = s.frustumCulled = false;
-    const ci = new Mesh(new CircleGeometry(1.45, 24).rotateX(-PI30 / 2), new ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, vertexShader: "varying vec2 u; void main(){ u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }", fragmentShader: "varying vec2 u; void main(){ gl_FragColor=vec4(.22,.03,.12,.50*smoothstep(1.,.25,length(u))); }" }));
+    const ci = new Mesh(new CircleGeometry(1.45, 24).rotateX(-PI31 / 2), new ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, vertexShader: "varying vec2 u; void main(){ u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }", fragmentShader: "varying vec2 u; void main(){ gl_FragColor=vec4(.22,.03,.12,.50*smoothstep(1.,.25,length(u))); }" }));
     ci.position.y = -0.38;
     ci.renderOrder = 1;
     g.add(ci, j, s);
@@ -56975,14 +57156,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function teren(ru, p, k, R2) {
     const [a, b] = p.dom || [p.s - 22 * k, p.s + 22 * k], ok2 = (s) => ru.promien(s) / k > R2 + 1.45;
     let x = p.s, y = p.s;
-    while (x - 0.5 * k > max37(a, k) && ok2(x - 0.5 * k)) x -= 0.5 * k;
-    while (y + 0.5 * k < min35(b, ru.L - k) && ok2(y + 0.5 * k)) y += 0.5 * k;
+    while (x - 0.5 * k > max38(a, k) && ok2(x - 0.5 * k)) x -= 0.5 * k;
+    while (y + 0.5 * k < min36(b, ru.L - k) && ok2(y + 0.5 * k)) y += 0.5 * k;
     return [x, y];
   }
   var makrofag_default = { typ: "makrofag", zbuduj(X, p, sw) {
-    const ru = sw.ru, k = ru.skala(p.s), R0 = ru.promien(p.s) / k, R2 = min35(p.R || p.r || 1.9, max37(0.8, R0 - 1.8)), luz = gl(2, 5.2, R0 - R2), V0 = (p.v || 3.8) * lerp2(0.68, 1, luz), ZAS = p.zasieg || 12, lagodny = R0 - R2 < 1.5, dom = teren(ru, p, k, R2), c = cialoMakrofaga(X.tel), g = X.g;
+    const ru = sw.ru, k = ru.skala(p.s), R02 = ru.promien(p.s) / k, R2 = min36(p.R || p.r || 1.9, max38(0.8, R02 - 1.8)), luz = gl(2, 5.2, R02 - R2), V0 = (p.v || 3.8) * lerp2(0.68, 1, luz), ZAS = p.zasieg || 12, lagodny = R02 - R2 < 1.5, dom = teren(ru, p, k, R2), c = cialoMakrofaga(X.tel), g = X.g;
     sw.g.add(c.g);
-    const m = { s: p.s, x: xZ(ru, p.s, p.th), kier: PI30, v: 0, stan: "drzemie", t: 0, faza: 0, up: ru.v3(ru.U, p.s), nap: 0, wd: 0, y: 0 }, nogi = Array.from({ length: NOG }, (_, i) => ({ a: i / NOG * TAU, w: 0.2, y: -0.25 })), M2 = new Matrix4(), po = V5(), B = V5(), T = V5(), U = V5(), F2 = V5();
+    const m = { s: p.s, x: xZ(ru, p.s, p.th), kier: PI31, v: 0, stan: "drzemie", t: 0, faza: 0, up: ru.v3(ru.U, p.s), nap: 0, wd: 0, y: 0 }, nogi = Array.from({ length: NOG }, (_, i) => ({ a: i / NOG * TAU, w: 0.2, y: -0.25 })), M2 = new Matrix4(), po = V5(), B = V5(), T = V5(), U = V5(), F2 = V5();
     let tI = 0, tD = 0;
     const w = { x: p.s, y: 0 }, ustaw = (st3) => {
       m.stan = st3;
@@ -57012,9 +57193,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (m.stan == "drzemie") {
           m.wd += dt;
           const a = m.wd * 0.32;
-          const cs = p.s + 3.2 * k * sin35(a), cx = xZ(ru, p.s, p.th) + 2 * k * cos37(a * 1.7);
+          const cs = p.s + 3.2 * k * sin36(a), cx = xZ(ru, p.s, p.th) + 2 * k * cos38(a * 1.7);
           ck = krokDo(cs, cx);
-          cv = min35(0.8, hypot26(cs - m.s, cx - m.x) / k);
+          cv = min36(0.8, hypot26(cs - m.s, cx - m.x) / k);
           if (tu && wDomu && d < ZAS * lerp2(1, 0.75, L2) && (!spok || d < 5)) {
             ustaw("wyczul");
             X.ostrzez(X.tel ? "Makrofag Ci\u0119 wyczu\u0142! Biegnij (wychyl ga\u0142k\u0119 dalej) i okr\u0105\u017C go. Przez w\u0105skie szczeliny si\u0119 nie przeci\u015Bnie." : "Makrofag Ci\u0119 wyczu\u0142! Biegnij (Shift) i okr\u0105\u017C go. Przez w\u0105skie szczeliny si\u0119 nie przeci\u015Bnie.", "makrofag", [60, 60, 60]);
@@ -57023,18 +57204,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           ck = krokDo(g.s, g.x);
           cv = 0;
           siega = gl(0.2, 1, m.t) * 0.55;
-          m.nap = lerp2(m.nap, 1, min35(1, dt * 4));
+          m.nap = lerp2(m.nap, 1, min36(1, dt * 4));
           if (!tu || !wDomu) ustaw("zgubil");
-          else if (m.t > lerp2(1.35, 2.3, max37(L2, 1 - luz))) ustaw(spok ? "wacha" : "goni");
+          else if (m.t > lerp2(1.35, 2.3, max38(L2, 1 - luz))) ustaw(spok ? "wacha" : "goni");
         } else if (m.stan == "goni" && X.cisza) {
           cv = 0;
-          m.nap = lerp2(m.nap, 0, min35(1, dt * 2));
+          m.nap = lerp2(m.nap, 0, min36(1, dt * 2));
           if (!X.S.przej && m.t > 40) dom0();
         } else if (m.stan == "goni") {
           ck = krokDo(g.s + g.vs * k * 0.25, g.x + g.vx * k * 0.25);
-          cv = V0 * lerp2(1, 0.58, L2) * (0.8 + 0.42 * sin35(m.faza * 2)) * (1 - 0.35 * gl(7, 14, m.t)) * (d > 7 ? 1.12 : 1);
+          cv = V0 * lerp2(1, 0.58, L2) * (0.8 + 0.42 * sin36(m.faza * 2)) * (1 - 0.35 * gl(7, 14, m.t)) * (d > 7 ? 1.12 : 1);
           siega = gl(5, 2.2, d) * 0.9;
-          m.nap = lerp2(m.nap, 1, min35(1, dt * 2));
+          m.nap = lerp2(m.nap, 1, min36(1, dt * 2));
           if (!tu) dom0();
           else if (!wDomu) ustaw("zgubil");
           else if (d > ZAS * 1.9 || m.t > lerp2(26, 12, L2)) ustaw("zgubil");
@@ -57044,43 +57225,43 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           ck = krokDo(g.s, g.x);
           cv = d > R2 + 1.6 ? 1.6 : 0;
           siega = gl(6, 2.5, d) * 0.5;
-          m.nap = lerp2(m.nap, 0.2, min35(1, dt));
+          m.nap = lerp2(m.nap, 0.2, min36(1, dt));
           if (m.t > 7 || !wDomu) ustaw("zgubil");
         } else if (m.stan == "zgubil") {
-          m.nap = lerp2(m.nap, 0, min35(1, dt));
+          m.nap = lerp2(m.nap, 0, min36(1, dt));
           if (m.t < 2) {
             ck = krokDo(g.s, g.x);
             cv = d > R2 + 1 && m.t < 1.2 && !spok ? 1.8 : 0;
-            siega = g.sw == sw ? 0.8 * sin35(PI30 * cl(m.t / 2)) : 0;
+            siega = g.sw == sw ? 0.8 * sin36(PI31 * cl(m.t / 2)) : 0;
           } else {
             const h = hypot26(p.s - m.s, xZ(ru, p.s, p.th) - m.x) / k;
             ck = krokDo(p.s, xZ(ru, p.s, p.th));
-            cv = min35(1.7, h);
+            cv = min36(1.7, h);
             if (h < 1.5 || m.t > 4.5 && tu && wDomu && d < ZAS * 0.7 && !spok) ustaw("drzemie");
           }
         }
         const obr = lerp2(2.5, 1.7, L2) * (m.stan == "goni" ? 1 : 0.8), dk = kat(ck - m.kier);
         m.kier += cl(dk, -obr * dt, obr * dt);
-        m.v += (cv * (1 - 0.45 * gl(0.6, 2.2, abs31(dk))) - m.v) * min35(1, dt * 3.2);
+        m.v += (cv * (1 - 0.45 * gl(0.6, 2.2, abs32(dk))) - m.v) * min36(1, dt * 3.2);
         m.faza += dt * (1.1 + m.v * 0.75);
-        let s2 = m.s + cos37(m.kier) * m.v * k * dt, x2 = m.x + sin35(m.kier) * m.v * k * dt;
+        let s2 = m.s + cos38(m.kier) * m.v * k * dt, x2 = m.x + sin36(m.kier) * m.v * k * dt;
         s2 = cl(s2, dom[0], dom[1]);
-        const lim = max37(0.1, ru.promien(s2) * 0.93 - R2 * 0.55 * k);
+        const lim = max38(0.1, ru.promien(s2) * 0.93 - R2 * 0.55 * k);
         if (ru.promien(s2) < R2 * 1.05 * k) s2 = m.s;
         x2 = cl(x2, -lim, lim);
         m.s = s2;
         m.x = x2;
-        const y1 = ru.y(m.s, m.x), e2 = R2 * 0.5 * k, ns = (ru.y(min35(ru.L, m.s + e2), m.x) - ru.y(max37(0, m.s - e2), m.x)) / (2 * e2), nx = (ru.y(m.s, m.x + e2) - ru.y(m.s, m.x - e2)) / (2 * e2);
-        m.y = m.y == null ? y1 : lerp2(m.y, y1, min35(1, dt * 7));
+        const y1 = ru.y(m.s, m.x), e2 = R2 * 0.5 * k, ns = (ru.y(min36(ru.L, m.s + e2), m.x) - ru.y(max38(0, m.s - e2), m.x)) / (2 * e2), nx = (ru.y(m.s, m.x + e2) - ru.y(m.s, m.x - e2)) / (2 * e2);
+        m.y = m.y == null ? y1 : lerp2(m.y, y1, min36(1, dt * 7));
         ru.v3(ru.U, m.s, U);
         ru.v3(ru.B, m.s, B);
         ru.v3(ru.T, m.s, T);
         F2.copy(U).addScaledVector(T, -cl(ns, -1, 1) * 0.7).addScaledVector(B, -cl(nx, -1, 1) * 0.7).normalize();
-        m.up.lerp(F2, min35(1, dt * 5)).normalize();
-        F2.copy(T).multiplyScalar(cos37(m.kier)).addScaledVector(B, sin35(m.kier));
+        m.up.lerp(F2, min36(1, dt * 5)).normalize();
+        F2.copy(T).multiplyScalar(cos38(m.kier)).addScaledVector(B, sin36(m.kier));
         F2.addScaledVector(m.up, -F2.dot(m.up)).normalize();
         B.crossVectors(F2, m.up).normalize();
-        const pul = sin35(m.faza * 2), ro = min35(1, m.v / 4), sx = R2 * k * (1 - 0.1 * ro * pul), sz = R2 * k * (1 + 0.16 * ro + 0.13 * ro * pul), sy = R2 * k * (1 + 0.06 * m.nap - 0.07 * ro * pul);
+        const pul = sin36(m.faza * 2), ro = min36(1, m.v / 4), sx = R2 * k * (1 - 0.1 * ro * pul), sz = R2 * k * (1 + 0.16 * ro + 0.13 * ro * pul), sy = R2 * k * (1 + 0.06 * m.nap - 0.07 * ro * pul);
         M2.makeBasis(B.multiplyScalar(sx), po.copy(m.up).multiplyScalar(sy), F2.negate().multiplyScalar(sz));
         F2.normalize();
         ru.xy(m.s, m.x, m.y, po).addScaledVector(m.up, 0.38 * R2 * k);
@@ -57092,27 +57273,27 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const f2 = m.faza + i * 2.4, przod = i < 3;
           let a, w_, y;
           if (przod) {
-            a = (i - 1) * 0.62 + 0.18 * sin35(f2 * 0.7) + cl(kD, -0.7, 0.7) * (siega > 0.1 ? 0.8 : 0.2);
-            w_ = 0.16 + 0.34 * ro * max37(0, sin35(f2)) + siega * (i == 1 ? 1.15 : 0.75) * (0.85 + 0.15 * sin35(m.t * 5 + i));
+            a = (i - 1) * 0.62 + 0.18 * sin36(f2 * 0.7) + cl(kD, -0.7, 0.7) * (siega > 0.1 ? 0.8 : 0.2);
+            w_ = 0.16 + 0.34 * ro * max38(0, sin36(f2)) + siega * (i == 1 ? 1.15 : 0.75) * (0.85 + 0.15 * sin36(m.t * 5 + i));
             y = lerp2(-0.38, -0.1, siega);
           } else {
-            a = i / NOG * TAU + 0.35 * sin35(f2 * 0.5);
-            w_ = 0.2 + 0.22 * max37(0, sin35(f2)) * (1 + ro);
+            a = i / NOG * TAU + 0.35 * sin36(f2 * 0.5);
+            w_ = 0.2 + 0.22 * max38(0, sin36(f2)) * (1 + ro);
             y = -0.42;
           }
-          n.a += kat(a - n.a) * min35(1, dt * 6);
-          n.w += (w_ - n.w) * min35(1, dt * 5);
-          n.y += (y - n.y) * min35(1, dt * 5);
-          const h = sqrt28(1 - n.y * n.y);
-          c.u.uNog.value[i].set(sin35(n.a) * h, n.y, -cos37(n.a) * h, n.w);
+          n.a += kat(a - n.a) * min36(1, dt * 6);
+          n.w += (w_ - n.w) * min36(1, dt * 5);
+          n.y += (y - n.y) * min36(1, dt * 5);
+          const h = sqrt29(1 - n.y * n.y);
+          c.u.uNog.value[i].set(sin36(n.a) * h, n.y, -cos38(n.a) * h, n.w);
         });
         c.u.uNap.value = m.nap;
         if (g.sw == sw && !X.S.przej) {
           const zagr = m.stan == "goni" ? gl(13, 3, d) * 0.75 : m.stan == "wyczul" ? 0.5 : 0;
-          if (zagr > 0.02) X.czuj(kat(atan28(m.x - g.x, m.s - g.s) - X.c.yaw), zagr * (0.78 + 0.22 * sin35(m.faza * 2)));
+          if (zagr > 0.02) X.czuj(kat(atan28(m.x - g.x, m.s - g.s) - X.c.yaw), zagr * (0.78 + 0.22 * sin36(m.faza * 2)));
           if (m.stan == "goni" && d < 7 && (tD -= dt) < 0) {
             tD = 0.5;
-            if (Math.random() < 0.4) g.zdziw = max37(g.zdziw || 0, 0.5);
+            if (Math.random() < 0.4) g.zdziw = max38(g.zdziw || 0, 0.5);
           }
           if ((tI -= dt) < 0 && m.v > 1) {
             tI = 0.22;
@@ -57128,17 +57309,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // wrogowie/iga.js
-  var { sin: sin36, cos: cos38, min: min36, max: max38, abs: abs32, PI: PI31 } = Math;
+  var { sin: sin37, cos: cos39, min: min37, max: max39, abs: abs33, PI: PI32 } = Math;
   var ZL = kol3("#ffe7a0");
   var geY;
   function bryla() {
-    const P2 = [], N3 = [], C11 = [], ix = [], rur = (a, b, r, c) => {
+    const P2 = [], N3 = [], C12 = [], ix = [], rur = (a, b, r, c) => {
       const d = b.clone().sub(a), n1 = V5(0, 0, 1), n2 = V5().crossVectors(d, n1).normalize(), b0 = P2.length / 3;
       for (const [q, m] of [[-0.12, 0.3], [0, 1], [1, 1], [1.12, 0.3]]) for (let j = 0; j < 8; j++) {
-        const w = j / 8 * TAU, n = n1.clone().multiplyScalar(cos38(w)).addScaledVector(n2, sin36(w)), p = a.clone().addScaledVector(d, q).addScaledVector(n, r * m);
+        const w = j / 8 * TAU, n = n1.clone().multiplyScalar(cos39(w)).addScaledVector(n2, sin37(w)), p = a.clone().addScaledVector(d, q).addScaledVector(n, r * m);
         P2.push(p.x, p.y, p.z);
         N3.push(n.x, n.y, n.z);
-        C11.push(c);
+        C12.push(c);
       }
       for (let i = 0; i < 3; i++) for (let j = 0; j < 8; j++) {
         const x = b0 + i * 8 + j, y = b0 + i * 8 + (j + 1) % 8;
@@ -57156,13 +57337,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const g = new BufferGeometry();
     g.setAttribute("position", new Float32BufferAttribute(P2, 3));
     g.setAttribute("normal", new Float32BufferAttribute(N3, 3));
-    g.setAttribute("aC", new Float32BufferAttribute(C11, 1));
+    g.setAttribute("aC", new Float32BufferAttribute(C12, 1));
     g.setIndex(ix);
     return g;
   }
   var iga_default = { typ: "iga", widac: 24, zbuduj(X, p, sw) {
     geY ||= bryla();
-    const ru = sw.ru, k = ru.skala(p.s), ile = X.tel ? min36(p.ile || 9, 9) : p.ile || 12, MAX = p.maks || 5, roz = p.rozrzut || p.r || 6, r = ziarno(Math.round(p.s * 3) + 5), im = new InstancedMesh(geY, new ShaderMaterial({ uniforms: W, vertexShader: `attribute float aC; varying vec3 vP,vN; varying float vC; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); vC=aC; gl_Position=projectionMatrix*viewMatrix*w; }`, fragmentShader: GLSL_SW + `varying vec3 vP,vN; varying float vC; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec3 a=vC<.5?vec3(.95,.52,.10):vC<1.5?vec3(1.,.80,.42):vec3(.16,.55,.66); float nv=max(dot(N,V),0.); vec3 c=swiatlo(a,N,V,vP,1.,.8,1.)+a*.45*pow(1.-nv,2.); gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
+    const ru = sw.ru, k = ru.skala(p.s), ile = X.tel ? min37(p.ile || 9, 9) : p.ile || 12, MAX = p.maks || 5, roz = p.rozrzut || p.r || 6, r = ziarno(Math.round(p.s * 3) + 5), im = new InstancedMesh(geY, new ShaderMaterial({ uniforms: W, vertexShader: `attribute float aC; varying vec3 vP,vN; varying float vC; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); vC=aC; gl_Position=projectionMatrix*viewMatrix*w; }`, fragmentShader: GLSL_SW + `varying vec3 vP,vN; varying float vC; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec3 a=vC<.5?vec3(.95,.52,.10):vC<1.5?vec3(1.,.80,.42):vec3(.16,.55,.66); float nv=max(dot(N,V),0.); vec3 c=swiatlo(a,N,V,vP,1.,.8,1.)+a*.45*pow(1.-nv,2.); gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
 #include <colorspace_fragment>
 }` }), ile);
     im.frustumCulled = false;
@@ -57199,19 +57380,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             X.dr.dodaj({ sw, p: X.srodek.clone(), v: U.clone().multiplyScalar(1.5), r: 0.1, zycie: 0.5, typ: X.DR.blask, kol: ZL, k });
           } else {
             const a = y.f + g.kier, R2 = 0.37 * g.k, hy = (0.22 + 0.55 * (i * 0.618 % 1)) * g.k;
-            ru.xy(g.s, g.x, g.y, po).addScaledVector(U, hy).addScaledVector(T, cos38(a) * R2).addScaledVector(B, sin36(a) * R2);
-            v.copy(T).multiplyScalar(cos38(a)).addScaledVector(B, sin36(a));
+            ru.xy(g.s, g.x, g.y, po).addScaledVector(U, hy).addScaledVector(T, cos39(a) * R2).addScaledVector(B, sin37(a) * R2);
+            v.copy(T).multiplyScalar(cos39(a)).addScaledVector(B, sin37(a));
             Q.setFromUnitVectors(z.set(0, 0, 1), v);
-            Q.multiply(new Quaternion().setFromAxisAngle(z.set(0, 0, 1), y.f * 3 + 0.2 * sin36(t * 5 + i)));
+            Q.multiply(new Quaternion().setFromAxisAngle(z.set(0, 0, 1), y.f * 3 + 0.2 * sin37(t * 5 + i)));
             sz = 0.3 * g.k;
           }
         }
         if (!y.kl) {
-          y.od = max38(0, y.od - dt);
+          y.od = max39(0, y.od - dt);
           y.x ??= xZ(ru, y.s, p.th) + y.q * 2.4 * k;
-          y.s += 0.18 * k * sin36(t * 0.4 + y.f) * dt;
-          const x = cl(y.x + 0.5 * k * sin36(t * 0.5 + y.f * 2), -ru.promien(y.s) * 0.85, ru.promien(y.s) * 0.85);
-          ru.xy(y.s, x, ru.y(y.s, x) + (y.h + 0.16 * sin36(t * 1.1 + y.f)) * k, po);
+          y.s += 0.18 * k * sin37(t * 0.4 + y.f) * dt;
+          const x = cl(y.x + 0.5 * k * sin37(t * 0.5 + y.f * 2), -ru.promien(y.s) * 0.85, ru.promien(y.s) * 0.85);
+          ru.xy(y.s, x, ru.y(y.s, x) + (y.h + 0.16 * sin37(t * 1.1 + y.f)) * k, po);
           const d = tu ? po.distanceTo(X.srodek) / k : 99;
           if (d < 2.4 && !y.od) po.lerp(X.srodek, 0.25 * gl(2.4, 0.8, d));
           if (d < 0.85 && !y.od && n < MAX) {
@@ -57228,14 +57409,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         im.setMatrixAt(i, M2);
       });
       im.instanceMatrix.needsUpdate = true;
-      if (n) X.wolno = min36(X.wolno, X.spokojny ? 1 - 0.05 * n : 1 - 0.105 * n * (1 - 0.4 * X.latwo("makrofag")));
+      if (n) X.wolno = min37(X.wolno, X.spokojny ? 1 - 0.05 * n : 1 - 0.105 * n * (1 - 0.4 * X.latwo("makrofag")));
     }, zniszcz() {
       sw.g.remove(im);
     } };
   } };
 
   // wrogowie/panetha.js
-  var { sin: sin37, cos: cos39, min: min37, max: max39, abs: abs33, PI: PI32, sqrt: sqrt29 } = Math;
+  var { sin: sin38, cos: cos40, min: min38, max: max40, abs: abs34, PI: PI33, sqrt: sqrt30 } = Math;
   var POM = kol3("#ff7a35");
   var ZAR = kol3("#ff9a4a");
   var panetha_default = { typ: "panetha", zbuduj(X, p, sw) {
@@ -57273,7 +57454,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if ((tI -= dt) < 0) {
             tI = 0.07;
             const a = Math.random() * TAU, r = 1 * (1 - sal.t / ost) + 0.12;
-            X.dr.dodaj({ sw, p: z.p.clone().addScaledVector(z.t, cos39(a) * r * k).addScaledVector(z.b, sin37(a) * r * k).addScaledVector(z.n, 0.25 * k), v: V5().addScaledVector(z.t, -cos39(a) * r * 1.6).addScaledVector(z.b, -sin37(a) * r * 1.6), r: 0.07 + 0.07 * sal.t / ost, zycie: 0.55, typ: X.DR.ziarno, kol: POM, k });
+            X.dr.dodaj({ sw, p: z.p.clone().addScaledVector(z.t, cos40(a) * r * k).addScaledVector(z.b, sin38(a) * r * k).addScaledVector(z.n, 0.25 * k), v: V5().addScaledVector(z.t, -cos40(a) * r * 1.6).addScaledVector(z.b, -sin38(a) * r * 1.6), r: 0.07 + 0.07 * sal.t / ost, zycie: 0.55, typ: X.DR.ziarno, kol: POM, k });
           }
           if (!sal.kr) {
             sal.kr = 1;
@@ -57284,7 +57465,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (!sal.cel) sal.cel = X.srodek.clone();
           while (sal.n < ile && sal.t > ost + sal.n * 0.07) {
             sal.n++;
-            const cel = sal.cel.clone().addScaledVector(z.t, (Math.random() - 0.5) * 1.3 * k).addScaledVector(z.b, (Math.random() - 0.5) * 1.3 * k), st3 = z.p.clone().addScaledVector(z.n, 0.3 * k), D = cel.sub(st3).divideScalar(k), T = max39(0.45, D.length() / 7.5), G2 = 5, dol2 = ru.v3(ru.U, z.s).negate(), v = D.divideScalar(T).addScaledVector(dol2, -0.5 * G2 * T);
+            const cel = sal.cel.clone().addScaledVector(z.t, (Math.random() - 0.5) * 1.3 * k).addScaledVector(z.b, (Math.random() - 0.5) * 1.3 * k), st3 = z.p.clone().addScaledVector(z.n, 0.3 * k), D = cel.sub(st3).divideScalar(k), T = max40(0.45, D.length() / 7.5), G2 = 5, dol2 = ru.v3(ru.U, z.s).negate(), v = D.divideScalar(T).addScaledVector(dol2, -0.5 * G2 * T);
             X.dr.dodaj({ sw, p: st3, v, r: 0.13 + 0.05 * Math.random(), zycie: T * 1.5, typ: X.DR.ziarno, kol: POM, k, graw: G2, dol: dol2, wazne: 1, traf: (q) => {
               if (g.sw != sw || q.p.distanceTo(X.srodek) > 0.52 * k) return false;
               X.ubytek(sila * lerp2(1, 0.5, L2), "panetha", p.id);
@@ -57303,7 +57484,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // wrogowie/cofka.js
-  var { sin: sin38, min: min38, max: max40, abs: abs34, hypot: hypot27 } = Math;
+  var { sin: sin39, min: min39, max: max41, abs: abs35, hypot: hypot27 } = Math;
   var KW2 = kol3("#f6e27a");
   var N = 26;
   var M = 9;
@@ -57348,13 +57529,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m.visible = h > 0.02 && bl > -6 && bl < 30;
         if (m.visible) {
           for (let i = 0; i <= N; i++) {
-            const s = cl(lerp2(czolo - 0.4 * k, p.s + 2.2 * k, i / N), 0.1, ru.L - 0.1), R2 = ru.promien(s), kk = ru.skala(s), wys = h * gl(0, 2.6 * k, s - czolo) * (0.95 + 0.1 * sin38(s / k * 1.7 - X.S.t * 5)), y = -R2 * lerp2(1.02, -0.12, wys);
+            const s = cl(lerp2(czolo - 0.4 * k, p.s + 2.2 * k, i / N), 0.1, ru.L - 0.1), R2 = ru.promien(s), kk = ru.skala(s), wys = h * gl(0, 2.6 * k, s - czolo) * (0.95 + 0.1 * sin39(s / k * 1.7 - X.S.t * 5)), y = -R2 * lerp2(1.02, -0.12, wys);
             ru.v3(ru.U, s, U);
             for (let j = 0; j <= M; j++) {
               const q = i * (M + 1) + j, x = (j / M * 2 - 1) * R2 * 0.98;
               ru.xy(s, x, y, v).sub(c0).toArray(po, 3 * q);
               U.toArray(go, 3 * q);
-              gb[q] = min38((R2 * 0.86 - hypot27(x, y)) / kk * 2.2, wys * 4 - 0.06);
+              gb[q] = min39((R2 * 0.86 - hypot27(x, y)) / kk * 2.2, wys * 4 - 0.06);
               uw[2 * q] = ru.miarka(s) + X.S.t * 0.6 * (t < 5 ? 1 : -1);
               uw[2 * q + 1] = x / kk;
             }
@@ -57388,9 +57569,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // swiat/sciana-zoladka.js
-  var { cos: cos40, sin: sin39, hypot: hypot28, min: min39, max: max41, exp: exp29, abs: abs35, PI: PI33 } = Math;
+  var { cos: cos41, sin: sin40, hypot: hypot28, min: min40, max: max42, exp: exp30, abs: abs36, PI: PI34 } = Math;
   var OB6 = 24;
-  var C9 = { wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c4a4"), cien: barwa("#7a2b45") };
+  var C10 = { wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c4a4"), cien: barwa("#7a2b45") };
   var zMi = (s) => gl(12.5, 16.5, s) * gl(33, 28.5, s);
   var zPo = (s) => gl(28.5, 34, s);
   var sciana_zoladka_default = {
@@ -57410,7 +57591,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const R2 = gr.R0(w.s, w.th), a = gr.punkt(w.s, w.th, R2 - 0.5), kier = gr.punkt(w.s, w.th, R2 + 1).sub(gr.punkt(w.s, w.th, R2)), T = gr.v3(gr.T, w.s), q = kier.clone(), os = [a.toArray()], p = a.clone();
       for (let i = 1; i <= 20; i++) {
         const t = i / 20;
-        q.copy(kier).addScaledVector(T, 0.55 * sin39(t * 2.6)).add(new Vector3(0, -0.25 * sin39(t * 5), 0.35 * sin39(t * 4))).normalize();
+        q.copy(kier).addScaledVector(T, 0.55 * sin40(t * 2.6)).add(new Vector3(0, -0.25 * sin40(t * 5), 0.35 * sin40(t * 4))).normalize();
         p.addScaledVector(q, 4.4);
         os.push(p.toArray());
       }
@@ -57428,17 +57609,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           let i = 0;
           while (i < b.length - 2 && s > b[i + 1][0]) i++;
           const r = lerp2(b[i][1], b[i + 1][1], gl(b[i][0], b[i + 1][0], s)), z = L2 - s;
-          return z < 14 ? r * Math.sqrt(max41(4e-4, 1 - (1 - z / 14) ** 2)) : r;
+          return z < 14 ? r * Math.sqrt(max42(4e-4, 1 - (1 - z / 14) ** 2)) : r;
         },
         relief: (s, th) => {
-          const m = zMi(s), p2 = zPo(s), l = 1 - max41(m, p2), a2 = th / TAU;
+          const m = zMi(s), p2 = zPo(s), l = 1 - max42(m, p2), a2 = th / TAU;
           let h = 0;
           if (l > 0) h += l * (0.55 * szum(s / 2.6, a2 * 7, 7) + 0.28 * szum(s / 1.1, a2 * 16, 16));
           if (m > 0) {
-            const f2 = s * 0.62 + 0.45 * szum(s / 5, a2 * 5, 5), g = abs35(f2 - Math.round(f2)) * 2;
+            const f2 = s * 0.62 + 0.45 * szum(s / 5, a2 * 5, 5), g = abs36(f2 - Math.round(f2)) * 2;
             h += m * (0.42 * (1 - g * g) * (1 + 0.4 * szum(f2, a2 * 9, 9)));
           }
-          if (p2 > 0) h += p2 * (0.95 * szum(s / 9, a2 * 6, 6) + 0.55 * (1 - abs35(szum(s / 22 + 3, a2 * 13 + s * 0.06, 13)) * 2.4));
+          if (p2 > 0) h += p2 * (0.95 * szum(s / 9, a2 * 6, 6) + 0.55 * (1 - abs36(szum(s / 22 + 3, a2 * 13 + s * 0.06, 13)) * 2.4));
           return h * gl(0, 2, s);
         }
       });
@@ -57450,9 +57631,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     barwa(s, th, i, k, m) {
       const a = zMi(s), p = zPo(s), g = cl(0.55 - i.zag * 0.8);
       for (let t = 0; t < 3; t++) {
-        let c = lerp2(C9.wl[t], C9.mi[t], a);
-        c = lerp2(c, C9.po[t], p);
-        k[t] = lerp2(C9.cien[t], c, 0.35 + 0.65 * g);
+        let c = lerp2(C10.wl[t], C10.mi[t], a);
+        c = lerp2(c, C10.po[t], p);
+        k[t] = lerp2(C10.cien[t], c, 0.35 + 0.65 * g);
       }
       m[0] = a;
       m[2] = 0.7;
@@ -57473,14 +57654,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const pt = (s, th, q2) => ru.punkt(s, th, ru.R0(s, th) * q2);
       for (let i = 0; i < 5; i++) {
         const s = 2.5 + i * 2.3, t = r() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(s + sin39(j / 8 * PI33) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.16 - 0.3 * sin39(j / 8 * PI33) + 0.06 * (r() - 0.5)));
+        for (let j = 0; j <= 8; j++) o.push(pt(s + sin40(j / 8 * PI34) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.16 - 0.3 * sin40(j / 8 * PI34) + 0.06 * (r() - 0.5)));
         rur(o, 0.3, 9, 26, 1, barwa("#e8574f"));
       }
       for (let i = 0; i < 34; i++) {
-        const s = lerp2(37, ru.L - 9, r()), t = r() * TAU, sz = 0.5 + r() * 1.3, d = (r() - 0.5) * 20, o = [], w = lerp2(0.72 + r() * 0.26, 1, gl(1.9, 1, abs35(t > PI33 ? t - TAU : t)));
+        const s = lerp2(37, ru.L - 9, r()), t = r() * TAU, sz = 0.5 + r() * 1.3, d = (r() - 0.5) * 20, o = [], w = lerp2(0.72 + r() * 0.26, 1, gl(1.9, 1, abs36(t > PI34 ? t - TAU : t)));
         for (let j = 0; j <= 6; j++) {
           const x = j / 6 * 2 - 1;
-          o.push(pt(cl(s + x * d * 0.5, 33, ru.L - 1.5), t + x * sz, 1.06 - (1.06 - w) * (1 - x * x) + 0.03 * sin39(j * 2 + i)));
+          o.push(pt(cl(s + x * d * 0.5, 33, ru.L - 1.5), t + x * sz, 1.06 - (1.06 - w) * (1 - x * x) + 0.03 * sin40(j * 2 + i)));
         }
         rur(o, 0.16 + r() * 0.34, 8, 20, 0, barwa(["#ffdcc4", "#f7c3a4", "#ffcdb4"][i % 3]));
       }
@@ -57488,7 +57669,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const o = [];
         for (let j = 0; j <= 14; j++) {
           const s = lerp2(32, ru.L - 1, j / 14);
-          o.push(pt(s, t0 + 0.5 * sin39(j * 0.8 + f2), q2 + 0.05 * sin39(j * 1.3 + f2)));
+          o.push(pt(s, t0 + 0.5 * sin40(j * 0.8 + f2), q2 + 0.05 * sin40(j * 1.3 + f2)));
         }
         rur(o, rad, 14, 90, 1, kol4);
       };
@@ -57497,7 +57678,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const ner = [], gl_ = [];
       for (let j = 0; j <= 12; j++) {
         const s = lerp2(33, ru.L - 2, j / 12);
-        ner.push(pt(s, -1.75 + 0.28 * sin39(j * 0.7), 0.8));
+        ner.push(pt(s, -1.75 + 0.28 * sin40(j * 0.7), 0.8));
       }
       rur(ner, 0.42, 10, 80, 2, barwa("#ffd76a"));
       for (let i = 0; i < 4; i++) {
@@ -57521,7 +57702,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           c.getPointAt(i / g.seg, v);
           for (let j = 0; j <= g.boki; j++, q++) {
             const a = j / g.boki * TAU;
-            n.copy(F2.normals[i]).multiplyScalar(cos40(a)).addScaledVector(F2.binormals[i], sin39(a));
+            n.copy(F2.normals[i]).multiplyScalar(cos41(a)).addScaledVector(F2.binormals[i], sin40(a));
             b.copy(v).addScaledVector(n, g.rad).toArray(po, 3 * q);
             n.toArray(no, 3 * q);
             uv.set([i / g.seg * L2, a / TAU, g.rodz], 3 * q);
@@ -57575,8 +57756,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // wrogowie/blaszka.js
-  var { sin: sin40, cos: cos41, max: max42, min: min40, abs: abs36, sqrt: sqrt30, PI: PI34 } = Math;
-  var C10 = { ko: barwa("#ffd2ba"), wl: barwa("#f7a9a4"), ty: barwa("#f6b0a4"), cien: barwa("#7a2b45") };
+  var { sin: sin41, cos: cos42, max: max43, min: min41, abs: abs37, sqrt: sqrt31, PI: PI35 } = Math;
+  var C11 = { ko: barwa("#ffd2ba"), wl: barwa("#f7a9a4"), ty: barwa("#f6b0a4"), cien: barwa("#7a2b45") };
   var R = [[0, 2.6], [3, 4.4], [9, 5.4], [14, 3.5], [20, 6.6], [32, 7.8], [46, 7.2], [52, 3], [55.5, 1.02], [60.5, 1.02], [64, 2.7], [71, 5.8], [84, 6.4], [96, 5.2]];
   var blaszka_default = {
     id: "wz-blaszka",
@@ -57588,16 +57769,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const g = new Group(), os = [], OB7 = 24;
       for (let i = 0; i <= 30; i++) {
         const t = i / 30 * 96;
-        os.push([4.5 * sin40(t / 19) * gl(10, 34, t), -t - 1.8, 4 * sin40(t / 23 + 0.4) * gl(10, 34, t)]);
+        os.push([4.5 * sin41(t / 19) * gl(10, 34, t), -t - 1.8, 4 * sin41(t / 23 + 0.4) * gl(10, 34, t)]);
       }
       const ru = new Rura({ id: "wz-blaszka", os, gora: [0, 0, 1], wygladzR: 0, wygladzK: 0, krok: 0.25, obwod: OB7, miara: () => 1, r: (s, L2) => {
         let i = 0;
         while (i < R.length - 2 && s > R[i + 1][0]) i++;
         const r2 = lerp2(R[i][1], R[i + 1][1], gl(R[i][0], R[i + 1][0], s)), z = L2 - s;
-        return z < 9 ? r2 * sqrt30(max42(4e-4, 1 - (1 - z / 9) ** 2)) : r2;
+        return z < 9 ? r2 * sqrt31(max43(4e-4, 1 - (1 - z / 9) ** 2)) : r2;
       }, relief: (s, th) => {
-        const r2 = gl(1.2, 6, s < 55 ? min40(6, s) : 6), a = th / TAU, sz = gl(49, 54, s) * gl(63, 59, s), d = gl(3.2, 6.5, s > 14 && s < 50 ? 7 : 4);
-        return ((0.46 + 0.5 * d) * lerp2(0.42, 1.15, gl(0.5, 1.5, abs36(th))) * szum(s / lerp2(3, 5.5, d), a * 7, 7) + 0.26 * szum(s / 1.3, a * 16, 16)) * lerp2(1, 0.16, sz) * r2 * gl(0, 2, s);
+        const r2 = gl(1.2, 6, s < 55 ? min41(6, s) : 6), a = th / TAU, sz = gl(49, 54, s) * gl(63, 59, s), d = gl(3.2, 6.5, s > 14 && s < 50 ? 7 : 4);
+        return ((0.46 + 0.5 * d) * lerp2(0.42, 1.15, gl(0.5, 1.5, abs37(th))) * szum(s / lerp2(3, 5.5, d), a * 7, 7) + 0.26 * szum(s / 1.3, a * 16, 16)) * lerp2(1, 0.16, sz) * r2 * gl(0, 2, s);
       } });
       ru.k.fill(1);
       for (let i = 0; i <= ru.n; i++) ru.su[i] = i * ru.ds;
@@ -57606,8 +57787,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const kol4 = (s, th, i, k, m) => {
         const q = cl(0.55 - i.zag * 0.7), a = gl(12, 19, s), b = gl(62, 70, s), sz = gl(50, 55, s) * gl(62, 58, s);
         for (let t = 0; t < 3; t++) {
-          const c = lerp2(lerp2(C10.ko[t], C10.wl[t], a), C10.ty[t], b * 0.5 + sz * 0.4);
-          k[t] = lerp2(C10.cien[t], c, 0.35 + 0.65 * q);
+          const c = lerp2(lerp2(C11.ko[t], C11.wl[t], a), C11.ty[t], b * 0.5 + sz * 0.4);
+          k[t] = lerp2(C11.cien[t], c, 0.35 + 0.65 * q);
         }
         m[0] = 0.35 * sz;
         m[2] = 0.7;
@@ -57631,12 +57812,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       for (const [t0, f2] of [[1.55, 0], [-1.75, 2]]) {
         const o = [];
-        for (let j = 0; j <= 10; j++) o.push(pt(lerp2(17, 50, j / 10), t0 + 0.5 * sin40(j * 0.9 + f2), 0.9 + 0.05 * sin40(j * 1.7 + f2)));
+        for (let j = 0; j <= 10; j++) o.push(pt(lerp2(17, 50, j / 10), t0 + 0.5 * sin41(j * 0.9 + f2), 0.9 + 0.05 * sin41(j * 1.7 + f2)));
         P2.push({ P: o, rad: 0.46, kol: barwa("#e8574f"), rodz: 1, boki: 10, seg: 60 });
       }
       {
         const o = [];
-        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(65, 93, j / 9), 1.5 + 0.4 * sin40(j), 0.9));
+        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(65, 93, j / 9), 1.5 + 0.4 * sin41(j), 0.9));
         P2.push({ P: o, rad: 0.5, kol: barwa("#e8574f"), rodz: 1, boki: 10, seg: 44 });
       }
       g.add(rurki(P2, jak));
@@ -57656,7 +57837,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         kraina: (s) => ({ n: s < 14 ? "Kieszonka pod kom\xF3rk\u0105 M" : s < 52 ? "Blaszka w\u0142a\u015Bciwa" : s < 64 ? "Szczelina mi\u0119dzy kom\xF3rkami" : "Zak\u0105tek przeciwcia\u0142 IgA", k: this }),
         karty: [{ karta: "k-jc-komorki-m", s: 9, th: -0.55 }, { karta: "k-jc-blaszka", s: 65.5, th: 0.5 }, { karta: "k-ogol-iga", s: 78, th: -0.5 }],
         wejscia: [{ id: "wz-wyjscie", s: ru.L - 8, th: 0, zasieg: 4.5, przycisk: "Wyp\u0142y\u0144 razem z IgA do \u015Bwiat\u0142a jelita", wz: (X, w) => {
-          const q = X.swiat("wz-blaszka").skad, r2 = q.sw.ru, k = r2.skala(q.s), s = min40(r2.L - k, q.s + 5.2 * k);
+          const q = X.swiat("wz-blaszka").skad, r2 = q.sw.ru, k = r2.skala(q.s), s = min41(r2.L - k, q.s + 5.2 * k);
           X.przejdz({ do: q.sw, s, x: 0, wciag: 0.9, tint: "#fff3c8", po: () => X.iskry(X.DR.blask, 6, 0.1, X.kolory.blask, 0.9) });
         } }]
       };
@@ -57664,7 +57845,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // wyzwania.js
-  var { sin: sin41, cos: cos42, min: min41, max: max43, abs: abs37, exp: exp30, log: log5, hypot: hypot29, PI: PI35, sign: sign3 } = Math;
+  var { sin: sin42, cos: cos43, min: min42, max: max44, abs: abs38, exp: exp31, log: log5, hypot: hypot29, PI: PI36, sign: sign3 } = Math;
   var MODULY = Object.fromEntries([kwas_default, sluz_default, zwieracz_default, komorka_m_default, makrofag_default, iga_default, panetha_default, cofka_default].map((m) => [m.typ, m]));
   var KWASNE = /^(dno-trzon|odzwiernik|trzon|wpust-zoladka)$/;
   var KONIEC = { zasieg: 46, odpornosc: 2.6 };
@@ -57711,21 +57892,21 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       },
       ubytek(o, powod, id) {
         if (this.cisza || spokojny) return;
-        this.oslonka = max43(0, this.oslonka - o);
+        this.oslonka = max44(0, this.oslonka - o);
         ubylo = S.t;
         this.id = id;
         this.powod = powod;
         if (this.oslonka <= 0) przegrana(powod, id);
       },
       przybytek(o) {
-        this.oslonka = min41(1, this.oslonka + o);
+        this.oslonka = min42(1, this.oslonka + o);
       },
       przegrana: (powod, id, w, o) => przegrana(powod, id, w, o),
       pchnij(s, x, y = 0) {
         pch.s += s;
         pch.x += x;
         if (y && !prz) {
-          g.vy = max43(g.vy, y);
+          g.vy = max44(g.vy, y);
           g.ziemia = false;
         }
       },
@@ -57789,8 +57970,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           z.push({ p, M: MODULY[x.typ], m: null });
           MODULY[x.typ].teren?.(X, p, sw);
         }
-        const k = sw.ru.skala(q.s0), we = min41(q.s1, q.s0 + (sw.K ? 5.5 : 6) * k);
-        if (sw.K) pz2.push({ s: q === K3[0] ? max43(we, h.start * sw.ru.L) : we + (sw.wsp?.zwieracz == q.s0 ? 2.5 * k : 0), th: 0, n: q.n, we: 1 });
+        const k = sw.ru.skala(q.s0), we = min42(q.s1, q.s0 + (sw.K ? 5.5 : 6) * k);
+        if (sw.K) pz2.push({ s: q === K3[0] ? max44(we, h.start * sw.ru.L) : we + (sw.wsp?.zwieracz == q.s0 ? 2.5 * k : 0), th: 0, n: q.n, we: 1 });
         for (const x of (sw.K ? q.k?.zapis : sw.zapis || q.k?.zapis) || R2.zapis || []) pz2.push({ s: gdzie(x), th: x.th || 0, n: x.n || q.n });
       }
       for (const p of pz2) {
@@ -57806,12 +57987,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       p.x ??= xZ(ru, p.s, p.th);
       const ok2 = (s, x) => {
         const y = ru.y(s, x);
-        return !(ru.plyn && ru.plyn(s) > y - 0.05 * k) && abs37(ru.y(s, x + 0.3 * k) - ru.y(s, x - 0.3 * k)) < 0.8 * k && abs37(ru.y(min41(ru.L, s + 0.3 * k), x) - ru.y(max43(0, s - 0.3 * k), x)) < 0.8 * k;
+        return !(ru.plyn && ru.plyn(s) > y - 0.05 * k) && abs38(ru.y(s, x + 0.3 * k) - ru.y(s, x - 0.3 * k)) < 0.8 * k && abs38(ru.y(min42(ru.L, s + 0.3 * k), x) - ru.y(max44(0, s - 0.3 * k), x)) < 0.8 * k;
       };
       if (ok2(p.s, p.x)) return p;
       for (let d = 1; d < 40; d++) for (const [a, b] of [[0, 1], [0, -1], [1, 0], [-1, 0], [1, 0.7], [-1, -0.7], [1, -0.7], [-1, 0.7]]) {
         const s = cl(p.s + a * d * 0.45 * k, k, ru.L - k), x = p.x + b * d * 0.3 * k;
-        if (abs37(x) < ru.promien(s) * 0.72 && ok2(s, x)) {
+        if (abs38(x) < ru.promien(s) * 0.72 && ok2(s, x)) {
           p.s = s;
           p.x = x;
           return p;
@@ -57841,7 +58022,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function pilnujZapisu() {
       const sw = g.sw, ru = g.ru, m = ru.miarka(g.s);
       if (S.przej || prz || lad) return;
-      const skok = ostSw && (sw != ostSw || abs37(m - ostS) > 6);
+      const skok = ostSw && (sw != ostSw || abs38(m - ostS) > 6);
       if (!zapis) {
         const p = suche({ sw, s: g.s, x: g.x, n: sw.kraina(g.s)?.n, id: "start", kier: 0 });
         ustawZapis(p, true);
@@ -57854,8 +58035,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       ostSw = sw;
       ostS = m;
       if (S.t < 1 || !(g.ziemia || g.plywa)) return;
-      for (const p of swiaty.get(sw)?.pz || []) if (abs37(ru.miarka(p.s) - m) < 1.6 && p.id != zapis.id) {
-        p.kier = abs37(kat(c.yaw)) < PI35 / 2 ? 0 : PI35;
+      for (const p of swiaty.get(sw)?.pz || []) if (abs38(ru.miarka(p.s) - m) < 1.6 && p.id != zapis.id) {
+        p.kier = abs38(kat(c.yaw)) < PI36 / 2 ? 0 : PI36;
         ustawZapis(p, S.t < odp);
       }
     }
@@ -57879,7 +58060,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       for (let i = 0; i < (tel ? 9 : 16); i++) {
         const a = i / 16 * TAU * 2.6;
-        iskra(powod == "makrofag" ? DR.babel : powod == "panetha" ? DR.ziarno : powod == "zwieracz" ? DR.blask : DR.para, V5(cos42(a) * 0.3, 0.3 + i % 4 * 0.15, sin41(a) * 0.3), powod == "panetha" ? 0.06 : 0.16, 1.1, powod == "makrofag" ? kol3("#d9c2ff") : powod == "panetha" ? kol3("#ff8a3c") : kolory.para, 1.1, 0.5);
+        iskra(powod == "makrofag" ? DR.babel : powod == "panetha" ? DR.ziarno : powod == "zwieracz" ? DR.blask : DR.para, V5(cos43(a) * 0.3, 0.3 + i % 4 * 0.15, sin42(a) * 0.3), powod == "panetha" ? 0.06 : 0.16, 1.1, powod == "makrofag" ? kol3("#d9c2ff") : powod == "panetha" ? kol3("#ff8a3c") : kolory.para, 1.1, 0.5);
       }
       powroty = powroty.filter((t) => S.t - t < 30);
       if (powroty.length && S.t - powroty[powroty.length - 1] < 6) wLoku++;
@@ -57891,7 +58072,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return true;
     }
     const bezpieczny = (p) => !(swiaty.get(p.sw)?.z || []).some((z) => z.m?.grozi?.(p.s, p.x));
-    const GAG = { zwieracz: (t) => [1 - 0.38 * gl(0, 0.12, t) * gl(0.5, 0.3, t), 1 + 0.42 * gl(0, 0.12, t) * gl(0.5, 0.3, t)], kwas: (t) => [1 + 0.05 * sin41(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], cofka: (t) => [1 + 0.05 * sin41(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], strumien: (t) => [1 + 0.16 * gl(0, 0.1, t) * gl(0.5, 0.2, t), 1 - 0.22 * gl(0, 0.1, t) * gl(0.5, 0.2, t)], makrofag: (t) => [1 - 0.22 * gl(0, 0.25, t) * gl(0.6, 0.4, t), 1 - 0.12 * gl(0, 0.25, t) * gl(0.6, 0.4, t)], panetha: (t) => [1 + 0.07 * sin41(t * 36) * gl(0.5, 0, t), 1] };
+    const GAG = { zwieracz: (t) => [1 - 0.38 * gl(0, 0.12, t) * gl(0.5, 0.3, t), 1 + 0.42 * gl(0, 0.12, t) * gl(0.5, 0.3, t)], kwas: (t) => [1 + 0.05 * sin42(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], cofka: (t) => [1 + 0.05 * sin42(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], strumien: (t) => [1 + 0.16 * gl(0, 0.1, t) * gl(0.5, 0.2, t), 1 - 0.22 * gl(0, 0.1, t) * gl(0.5, 0.2, t)], makrofag: (t) => [1 - 0.22 * gl(0, 0.25, t) * gl(0.6, 0.4, t), 1 - 0.12 * gl(0, 0.25, t) * gl(0.6, 0.4, t)], panetha: (t) => [1 + 0.07 * sin42(t * 36) * gl(0.5, 0, t), 1] };
     function krokPrzegranej(dt) {
       P2.we.akcja = false;
       const z = prz;
@@ -57903,10 +58084,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         g.s = lerp2(z.s0, z.cofnij, u);
         g.x = z.x0 * (1 - 0.7 * u);
         g.k = g.ru.skala(g.s);
-        z.y0 = g.y = g.ru.y(g.s, g.x) + 0.9 * g.k * sin41(PI35 * u) * (u < 1);
+        z.y0 = g.y = g.ru.y(g.s, g.x) + 0.9 * g.k * sin42(PI36 * u) * (u < 1);
       }
-      g.y = max43(g.y, min41(z.y0 + 1.5 * k * gl(0.32, 1.15, t), yc2 - 1.35 * k));
-      bab.r = 0.7 * gl(0.18, 0.5, t) * (1 + 0.06 * sin41(t * 13) * q);
+      g.y = max44(g.y, min42(z.y0 + 1.5 * k * gl(0.32, 1.15, t), yc2 - 1.35 * k));
+      bab.r = 0.7 * gl(0.18, 0.5, t) * (1 + 0.06 * sin42(t * 13) * q);
       const f2 = (GAG[z.powod] || GAG.kwas)(t);
       ob.scale.set(1 + (f2[0] - 1) * q, 1 + (f2[1] - 1) * q, 1 + (f2[0] - 1) * q);
       X.mgla = gl(0.62, TP - 0.02, t);
@@ -57938,8 +58119,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     };
     function laduj(sw, s, x, kier, T, po) {
       dobuduj(sw, s);
-      const wys = min41(1.5, (sw.ru.y(s, x, true) - sw.ru.y(s, x)) / sw.ru.skala(s) - 1.35);
-      h.postaw(sw, s, x, kier, max43(0.1, wys));
+      const wys = min42(1.5, (sw.ru.y(s, x, true) - sw.ru.y(s, x)) / sw.ru.skala(s) - 1.35);
+      h.postaw(sw, s, x, kier, max44(0.1, wys));
       h.ustawNastroj(1);
       h.nowyWidok();
       g.radosc = 0;
@@ -57955,7 +58136,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     const dobuduj = (sw, s) => {
       if (sw.dobuduj) sw.dobuduj(s, 1e4, 34, 14);
-      else for (const k of sw.kawalki || []) if (sw.buduj && !k.m && abs37(k.a - s) < 32 * sw.ru.skala(s)) sw.buduj(k);
+      else for (const k of sw.kawalki || []) if (sw.buduj && !k.m && abs38(k.a - s) < 32 * sw.ru.skala(s)) sw.buduj(k);
     };
     function krokLadowania(dt) {
       const z = lad;
@@ -57963,7 +58144,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       stoj();
       const u = z.t / z.T, k = g.k;
       g.y = lerp2(z.y0, g.ru.y(g.s, g.x) + 0.1 * k, gl(0.1, 1, u));
-      bab.r = 0.7 * (1 + 0.05 * sin41(z.t * 13));
+      bab.r = 0.7 * (1 + 0.05 * sin42(z.t * 13));
       X.mgla = 1 - gl(0.05, 0.85, u);
       if (u < 1) return;
       lad = null;
@@ -57973,7 +58154,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       g.radosc = 1;
       for (let i = 0; i < 9; i++) {
         const a = i / 9 * TAU;
-        iskra(DR.babel, V5(cos42(a) * 0.45, 0.5 + 0.35 * sin41(a * 2), sin41(a) * 0.45), 0.05 + 0.05 * (i % 3), 0.7, kolory.babel, 0.8, 1.4);
+        iskra(DR.babel, V5(cos43(a) * 0.45, 0.5 + 0.35 * sin42(a * 2), sin42(a) * 0.45), 0.05 + 0.05 * (i % 3), 0.7, kolory.babel, 0.8, 1.4);
       }
       z.po?.();
     }
@@ -57991,9 +58172,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function krokPrzejscia(dt) {
       const z = S.przej;
       z.t += dt;
-      const p = min41(1, z.t / z.T);
+      const p = min42(1, z.t / z.T);
       stoj();
-      bab.r = 0.74 * gl(0.12, 0.5, p) * (1 + 0.05 * sin41(z.t * 9));
+      bab.r = 0.74 * gl(0.12, 0.5, p) * (1 + 0.05 * sin42(z.t * 9));
       X.mgla = gl(0.46, 0.96, p);
       g.przeciska = 0.8 * gl(0, 0.28, p) * gl(0.8, 0.56, p);
       g.leci = 0;
@@ -58049,7 +58230,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function iskry(typ, n, r, kolor, v = 0.8) {
       for (let i = 0; i < n; i++) {
         const a = Math.random() * TAU, q = 0.25 + Math.random() * 0.25;
-        iskra(typ, V5(cos42(a) * q, Math.random() * 0.9, sin41(a) * q), r * (0.6 + 0.8 * Math.random()), 0.7 + Math.random() * 0.7, kolor, v * (0.6 + 0.8 * Math.random()), 0.2);
+        iskra(typ, V5(cos43(a) * q, Math.random() * 0.9, sin42(a) * q), r * (0.6 + 0.8 * Math.random()), 0.7 + Math.random() * 0.7, kolor, v * (0.6 + 0.8 * Math.random()), 0.2);
       }
     }
     let bylLot = false, ostrz = 0, tS = 0, ostO = 1;
@@ -58064,27 +58245,27 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if ((tS -= dt) < 0) {
           tS = lerp2(0.1, 0.42, X.oslonka);
           const a = Math.random() * TAU, n = g.ru.plyn ? (g.ru.plyn(g.s) - g.y) / g.k : 0.5;
-          iskra(Math.random() < 0.45 + 0.3 * X.oslonka ? DR.babel : DR.para, V5(cos42(a) * 0.42, min41(1, n), sin41(a) * 0.42), 0.045 + 0.07 * Math.random() * (1.6 - X.oslonka), 0.9, kolory.para, 0.9 + Math.random() * 0.5, 0.15);
+          iskra(Math.random() < 0.45 + 0.3 * X.oslonka ? DR.babel : DR.para, V5(cos43(a) * 0.42, min42(1, n), sin42(a) * 0.42), 0.045 + 0.07 * Math.random() * (1.6 - X.oslonka), 0.9, kolory.para, 0.9 + Math.random() * 0.5, 0.15);
         }
       } else if (S.t - ubylo > 0.8) {
         const dol2 = id == "gruczol" ? g.s < 15 ? 0.34 : g.s < 31 ? 0.07 : 0.04 : KWASNE.test(id) ? 0.11 : 0.16;
         X.przybytek(dt * dol2);
       }
       const o = X.oslonka, zle = o < 0.36 && S.t - ubylo < 0.8;
-      ostrz += ((zle ? 1 : 0) - ostrz) * min41(1, dt * 5);
+      ostrz += ((zle ? 1 : 0) - ostrz) * min42(1, dt * 5);
       if (zle) {
         if (ostO >= 0.36) {
           g.zdziw = 1;
           X.ostrzez(kwasnie ? "Os\u0142onka ju\u017C prawie znikn\u0119\u0142a \u2013 uciekaj z kwasu!" : "Os\u0142onka ju\u017C prawie znikn\u0119\u0142a \u2013 odsu\u0144 si\u0119!", kwasnie ? "kwas2" : "osl2", [30, 40, 30]);
         }
         const f2 = gl(0.36, 0.05, o);
-        if (!X.cicho && !prz) ob.scale.set(1 + 0.035 * f2 * sin41(S.t * 31), 1 - 0.06 * f2 + 0.03 * f2 * sin41(S.t * 27), 1 + 0.035 * f2 * sin41(S.t * 31 + 1));
+        if (!X.cicho && !prz) ob.scale.set(1 + 0.035 * f2 * sin42(S.t * 31), 1 - 0.06 * f2 + 0.03 * f2 * sin42(S.t * 27), 1 + 0.035 * f2 * sin42(S.t * 31 + 1));
       } else if (ostrz < 0.05 && !prz && !X.scisk) ob.scale.set(1, 1, 1);
       ostO = o;
       osl.v = o;
-      osl.moc = lerp2(osl.moc, KWASNE.test(id) || id == "gruczol" || o < 0.98 ? kwasnie || S.t - ubylo < 1 ? 1 : 0.55 : 0, min41(1, dt * 3));
-      if (spokojny) osl.moc = min41(osl.moc, 0.35);
-      E2.syk(spokojny ? 0 : ostrz * (0.6 + 0.4 * sin41(S.t * 5)));
+      osl.moc = lerp2(osl.moc, KWASNE.test(id) || id == "gruczol" || o < 0.98 ? kwasnie || S.t - ubylo < 1 ? 1 : 0.55 : 0, min42(1, dt * 3));
+      if (spokojny) osl.moc = min42(osl.moc, 0.35);
+      E2.syk(spokojny ? 0 : ostrz * (0.6 + 0.4 * sin42(S.t * 5)));
       E2.wskaznik(o, !spokojny && (KWASNE.test(id) || id == "gruczol" || o < 0.985 || (g.sw.groza || kr6.k?.groza || []).some((x) => /kwas|panetha|cofka/.test(x.typ) && !g.sw.K)), ostrz > 0.5);
     }
     function start2() {
@@ -58092,7 +58273,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const z = czytaj("zapis", {});
       if (z.v != 1 || !Number.isFinite(z.s)) return;
       const g0 = zb[z.sw];
-      if (g0?.K && g0 == g.sw && abs37(g0.ru.miarka(z.s) - g0.ru.miarka(g.s)) < 9) return;
+      if (g0?.K && g0 == g.sw && abs38(g0.ru.miarka(z.s) - g0.ru.miarka(g.s)) < 9) return;
       stop = true;
       E2.pytanie((z.n || "") + (z.gl && !zb[z.sw] && !h.doMikro ? " (przy wej\u015Bciu)" : ""), h.o.start != null, (d) => {
         stop = false;
@@ -58187,7 +58368,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (l && !S.przej) {
           const m = g.ru.miarka(g.s);
           for (const z of l.z) {
-            const d = abs37(g.ru.miarka(cl(z.p.s, 0, g.ru.L)) - m);
+            const d = abs38(g.ru.miarka(cl(z.p.s, 0, g.ru.L)) - m);
             if (!z.m) {
               if (d < KONIEC.zasieg * 0.7) z.m = z.M.zbuduj(X, z.p, sw);
             }
@@ -58203,7 +58384,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         oslonka(dt);
         pilnujZapisu();
         k0(dt);
-        czuc.w += (czuc.sila - czuc.w) * min41(1, dt * 4);
+        czuc.w += (czuc.sila - czuc.w) * min42(1, dt * 4);
         E2.czuj(spokojny ? 0 : czuc.w, czuc.kier);
         E2.krok(dt, S.pauza);
       },
@@ -58231,8 +58412,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         let ds = pch.s, dx = pch.x;
         pch.s = pch.x = 0;
         if (kwasnie && g.plywa && ostrz > 0.3) {
-          ds += (g.s - sB) / g.k * 0.3 / max43(dt, 1e-3);
-          dx += (g.x - xB) / g.k * 0.3 / max43(dt, 1e-3);
+          ds += (g.s - sB) / g.k * 0.3 / max44(dt, 1e-3);
+          dx += (g.x - xB) / g.k * 0.3 / max44(dt, 1e-3);
         }
         if (ds || dx) {
           const ru = g.ru, k = g.k, s2 = cl(g.s + ds * k * dt, 0.5 * k, ru.L - 0.5 * k), lim = ru.promien(s2) * 0.93, x2 = cl(g.x + dx * k * dt, -lim, lim), y1 = ru.y(s2, x2);
@@ -58289,7 +58470,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (m > 0 || lot || bylLot) {
           vR.copy(S.U).multiplyScalar(0.52).project(h.kam);
           const H2 = P2.G.clientHeight, od2 = h.kam.position.length();
-          E2.mgla(gl(0.25, 0.95, m), vR.x * 0.5 + 0.5, 0.5 - vR.y * 0.5, max43(60, bab.rr / od2 / Math.tan(h.kam.fov * PI35 / 360) * H2 * 0.5), lot);
+          E2.mgla(gl(0.25, 0.95, m), vR.x * 0.5 + 0.5, 0.5 - vR.y * 0.5, max44(60, bab.rr / od2 / Math.tan(h.kam.fov * PI36 / 360) * H2 * 0.5), lot);
           bylLot = lot || m > 0;
         }
       }
@@ -58300,7 +58481,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
 
   // podglad/watroba_gra.js
   zacznijKafle();
-  var { sin: sin42, cos: cos43, min: min42, max: max44, abs: abs38, exp: exp31, sqrt: sqrt31, hypot: hypot30, atan2: atan29, sign: sign4, PI: PI36, log: log6 } = Math;
+  var { sin: sin43, cos: cos44, min: min43, max: max45, abs: abs39, exp: exp32, sqrt: sqrt32, hypot: hypot30, atan2: atan29, sign: sign4, PI: PI37, log: log6 } = Math;
   var V6 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   var kat2 = (d) => d - TAU * Math.round(d / TAU);
   var GR3 = 17;
@@ -58373,7 +58554,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const { w: b, zadania } = zbieraj(() => m.zbuduj(jak, w, rodzic, P2.dot));
       if (rodzic) {
         const r = rodzic.ru;
-        w.dz = rodzic.mat.uniforms.uDziury.value[0].set(w.s, (w.th + PI36) / TAU * r.obwod, 1, TAU * r.R0(w.s, w.th) / r.obwod);
+        w.dz = rodzic.mat.uniforms.uDziury.value[0].set(w.s, (w.th + PI37) / TAU * r.obwod, 1, TAU * r.R0(w.s, w.th) / r.obwod);
       }
       const q = zb[m.id] = { id: m.id, klucz: id, ...b, w, m, korzen, rodzic, dom: rodzic ? rodzic.dom : G0, zadania, dokoncz() {
         while (zadania.length) zadania.shift()();
@@ -58393,7 +58574,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       for (const k of sw.karty) {
         k.dane = kartyId[k.karta];
         if (!k.dane) continue;
-        const R2 = k.naPodlodze ? 0 : sw.ru.R0(k.s, k.th), kk = sw.ru.skala(k.s), p = k.naPodlodze ? sw.ru.xy(k.s, k.x, min42(sw.ru.y(k.s, k.x) + (k.h || 1.25) * kk, sw.ru.y(k.s, k.x, true) - 0.3 * kk)) : sw.ru.punkt(k.s, k.th, R2 - 1.25 * kk);
+        const R2 = k.naPodlodze ? 0 : sw.ru.R0(k.s, k.th), kk = sw.ru.skala(k.s), p = k.naPodlodze ? sw.ru.xy(k.s, k.x, min43(sw.ru.y(k.s, k.x) + (k.h || 1.25) * kk, sw.ru.y(k.s, k.x, true) - 0.3 * kk)) : sw.ru.punkt(k.s, k.th, R2 - 1.25 * kk);
         k.p = p;
         k.kk = kk;
         k.up = sw.ru.v3(sw.ru.U, k.s);
@@ -58436,10 +58617,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       naMiejsce(J.lista[i], v - i * 1e4);
     }
     function naMiejsce(sw, s, x = null, zGory = 1.2) {
-      const s2 = cl(s, 1.5 * sw.ru.skala(s), sw.ru.L - 8 * min42(1, sw.ru.L / 80));
+      const s2 = cl(s, 1.5 * sw.ru.skala(s), sw.ru.L - 8 * min43(1, sw.ru.L / 80));
       J.stan.final = 0;
       sw.dobuduj(s2, 1e4, 34, 12);
-      postaw(sw, s2, x ?? (sw == J.start.sw && abs38(s2 - J.start.s) < 1 ? J.start.x : 0), 0, zGory);
+      postaw(sw, s2, x ?? (sw == J.start.sw && abs39(s2 - J.start.s) < 1 ? J.start.x : 0), 0, zGory);
       rytm(1);
       ustawNastroj(1);
       P2.karta(null);
@@ -58451,8 +58632,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       for (const sw of J.lista) {
         const k = sw.karty.find((x) => x.karta == m.id);
         if (k) {
-          const kk = sw.ru.skala(k.s), s = max44(1.5 * kk, k.s - 1.3 * kk);
-          naMiejsce(sw, s, (k.x ?? sw.ru.promien(s) * sin42(k.th) * 0.5) * 0.8, 0.5);
+          const kk = sw.ru.skala(k.s), s = max45(1.5 * kk, k.s - 1.3 * kk);
+          naMiejsce(sw, s, (k.x ?? sw.ru.promien(s) * sin43(k.th) * 0.5) * 0.8, 0.5);
           return true;
         }
       }
@@ -58468,7 +58649,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             const e2 = q.wejscia.find((e3) => e3.cel == p.dalej);
             if (e2) q = mikro(e2, q);
           }
-          const s = max44(q == mk0 ? 6 * q.ru.skala(0) : 4.6, p.s - 1.5 * q.ru.skala(p.s));
+          const s = max45(q == mk0 ? 6 * q.ru.skala(0) : 4.6, p.s - 1.5 * q.ru.skala(p.s));
           postaw(q, s, 0, 0);
           rytm(1);
           ustawNastroj(1);
@@ -58484,7 +58665,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const a = w.id == "cienkie" ? 34 : 5, p = V6(), q = V6();
       let W_ = 0;
       for (let i = -4; i <= 4; i++) {
-        const e2 = exp31(-(i * i) / 5);
+        const e2 = exp32(-(i * i) / 5);
         p.addScaledVector(w.ru.v3(w.ru.C, cl(s + i * a, 0, w.ru.L), q), e2);
         W_ += e2;
       }
@@ -58510,7 +58691,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     const osM = (sg) => {
       const r = mk0.ru;
-      return sg < 0 ? r.v3(r.C, 0).addScaledVector(r.v3(r.T, 0), sg) : r.v3(r.C, min42(sg, r.L));
+      return sg < 0 ? r.v3(r.C, 0).addScaledVector(r.v3(r.T, 0), sg) : r.v3(r.C, min43(sg, r.L));
     }, kwat = (sw, s) => klatkaRury(sw.ru, s).premultiply(sw.korzen.q);
     function przejdz({ do: cel2, przez, s, x = 0, yB = 0, zGory = 0, T = 2.6, dip = 0, ciasno = 1, dalej, brama, lad, lot, babel: babel2 }) {
       const A = swiatP(g.sw, g.ru.xy(g.s, g.x, g.y)), kA = g.k * g.sw.korzen.skala, kB = cel2.ru.skala(s) * cel2.korzen.skala, kr_ = przez[0].clone().sub(A).applyQuaternion(kwat(g.sw, g.s).invert()), ob_2 = atan29(kr_.x, -kr_.z), B = swiatP(cel2, cel2.ru.xy(s, x, cel2.ru.y(s, x) + zGory * cel2.ru.skala(s)));
@@ -58536,10 +58717,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const m = mk0, e2 = M1.w, r = m.ru, d = M1.ru, dr = [];
         for (let q = g.s - 5; q > 4; q -= 6) dr.push(d.v3(d.C, q));
         const s2 = cl(e2.s - 4 * r.skala(e2.s), 5, r.L - 2);
-        przejdz({ do: m, przez: [...dr, d.v3(d.C, 0.8), r.punkt(e2.s, e2.th, r.R0(e2.s, e2.th) * 0.6)].map((p) => swiatP(m, p)), s: s2, yB: PI36, T: 2 + g.s * 0.022, dalej: w.cel == "wyplyn" });
+        przejdz({ do: m, przez: [...dr, d.v3(d.C, 0.8), r.punkt(e2.s, e2.th, r.R0(e2.s, e2.th) * 0.6)].map((p) => swiatP(m, p)), s: s2, yB: PI37, T: 2 + g.s * 0.022, dalej: w.cel == "wyplyn" });
       } else if (w.cel == "wyplyn") {
         const e2 = mk0.w, r = G0.ru, sB = cl(e2.s + (e2.ds ?? 3), 1, r.L - 1);
-        S.przej = { typ: "z", t: 0, T: 6, s0: g.s, p0: g.ru.xy(g.s, g.x, g.y), qA: klatkaRury(r, sB), qM: klatkaRury(g.ru, g.s), yA: c.yaw, sB, xB: (e2.x ?? r.promien(e2.s) * sin42(e2.th) * 0.8) * (e2.kx ?? 0.8), w: e2 };
+        S.przej = { typ: "z", t: 0, T: 6, s0: g.s, p0: g.ru.xy(g.s, g.x, g.y), qA: klatkaRury(r, sB), qM: klatkaRury(g.ru, g.s), yA: c.yaw, sB, xB: (e2.x ?? r.promien(e2.s) * sin43(e2.th) * 0.8) * (e2.kx ?? 0.8), w: e2 };
       } else if (!g.sw.glowny) {
         const m = mk0, q = mikro(w, m), r = m.ru, d = q.ru;
         przejdz({ do: q, przez: [r.punkt(w.s, w.th, r.R0(w.s, w.th) * 0.62), r.punkt(w.s, w.th, r.R0(w.s, w.th)), d.v3(d.C, 2.2)].map((p) => swiatP(m, p)), s: 4.6, T: 2.8 });
@@ -58558,14 +58739,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function krokPrzej(dt) {
       const z = S.przej;
       z.t += dt;
-      const p = min42(1, z.t / z.T);
+      const p = min43(1, z.t / z.T);
       if (z.typ == "p") {
         const p2 = cl((p - 0.14) / 0.86), e2 = p2 * p2 * (3 - 2 * p2);
         z.P.getPoint(e2, poz);
-        kw = exp31(lerp2(log6(z.kA), log6(z.kB), gl(0.1, 0.9, p))) * (1 - z.dip * sin42(PI36 * cl((p - 0.08) / 0.8)) ** 2);
+        kw = exp32(lerp2(log6(z.kA), log6(z.kB), gl(0.1, 0.9, p))) * (1 - z.dip * sin43(PI37 * cl((p - 0.08) / 0.8)) ** 2);
         qR.copy(z.qA).slerp(z.qB, gl(0.25, 0.85, p));
         g.przeciska = z.ciasno * gl(0.1, 0.32, p) * gl(0.92, 0.7, p);
-        if (mk1?.w.dz && (z.cel == mk1 || z.z == mk1)) mk1.w.dz.z = lerp2(1, 1.5, sin42(PI36 * p) ** 0.5);
+        if (mk1?.w.dz && (z.cel == mk1 || z.z == mk1)) mk1.w.dz.z = lerp2(1, 1.5, sin43(PI37 * p) ** 0.5);
         g.leci = z.babel ? 1 : 0;
         {
           const y1 = z.yA + kat2(z.ob - z.yA) * gl(0, 0.24, p);
@@ -58591,14 +58772,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       g.przeciska = 0;
       const we = z.typ == "w", zo = we ? gl(0.05, 0.7, p) : 1 - gl(0.32, 0.95, p), kH = we ? z.kA : z.kA ||= G0.ru.skala(z.sB), B0 = swiatP(M2, osM(-9 * k0));
       if (!z.A) z.A = swiatP(G0, G0.ru.xy(z.sB, z.xB, G0.ru.y(z.sB, z.xB)));
-      kw = exp31(lerp2(log6(kH), log6(kB), zo));
+      kw = exp32(lerp2(log6(kH), log6(kB), zo));
       G0.zblizenie?.(z.w, M2.m, zo);
       const sg = we ? lerp2(-9, 6, ((e2) => e2 * e2 * (2 - e2))(cl((p - 0.6) / 0.4))) : p < 0.4 ? lerp2(z.s0 / k0, -9, gl(0, 0.4, p)) : -9;
       poz.copy(swiatP(M2, osM(sg * k0)));
       if (!we && p < 0.12) poz.lerp(swiatP(M2, z.p0), 1 - gl(0, 0.12, p));
       poz.addScaledVector(z.A.clone().sub(B0), (kw - kB) / (kH - kB));
       const n = V6(0, 1, 0).applyQuaternion(M2.korzen.q);
-      poz.addScaledVector(n, kw * 2.6 * sin42(PI36 * cl(we ? p / 0.62 : (1 - p) / 0.6)));
+      poz.addScaledVector(n, kw * 2.6 * sin43(PI37 * cl(we ? p / 0.62 : (1 - p) / 0.6)));
       Q1.copy(klatkaRury(M2.ru, cl(sg * k0, 0, M2.ru.L)));
       if (!we && p < 0.15) Q1.copy(z.qM).slerp(klatkaRury(M2.ru, cl(sg * k0, 0, M2.ru.L)), p / 0.15);
       Q1.premultiply(M2.korzen.q);
@@ -58607,7 +58788,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       g.kier = c.yaw;
       c.wst = we ? -0.62 * gl(0.04, 0.25, p) * gl(0.86, 0.55, p) : -0.35 * gl(0.3, 0.45, p) * gl(0.98, 0.7, p);
       g.leci = 1;
-      ustawNastroj(min42(1, dt * 2.2), zo > (we ? 0.4 : 0.5) ? M2.m.nastroj || M2.m.nastroje[0][1] : G0.kraina(z.w.s).k.nastroj);
+      ustawNastroj(min43(1, dt * 2.2), zo > (we ? 0.4 : 0.5) ? M2.m.nastroj || M2.m.nastroje[0][1] : G0.kraina(z.w.s).k.nastroj);
       if (p >= 1) {
         g.leci = 0;
         c.wst = 0;
@@ -58626,20 +58807,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       j.t += dt;
       const zo = (j.cel - g.s) / k;
       j.moc = gl(0, 0.5, j.t) * gl(0, 9, zo + 2);
-      j.v = min42(j.v + dt * 16, j.vm, 4 + max44(0, zo) * 1.5);
+      j.v = min43(j.v + dt * 16, j.vm, 4 + max45(0, zo) * 1.5);
       g.vs = j.v;
-      g.vx += (w.x * 2.4 - g.x / k * 1.2 - g.vx) * min42(1, dt * 5);
-      const s2 = min42(j.cel, g.s + j.v * dt * k / r.krzyw(g.s, g.x, g.y));
+      g.vx += (w.x * 2.4 - g.x / k * 1.2 - g.vx) * min43(1, dt * 5);
+      const s2 = min43(j.cel, g.s + j.v * dt * k / r.krzyw(g.s, g.x, g.y));
       g.s = s2;
       const kn = r.skala(s2);
       g.x += g.vx * dt * kn;
       const lim = r.promien(s2) * 0.4;
       g.x = cl(g.x, -lim, lim);
-      const yp = min42(-r.promien(s2) + (1.75 + 0.14 * sin42(S.t * 5)) * kn, r.y(s2, g.x, true) - 1.5 * kn), yd = max44(yp, r.y(s2, g.x) + 0.05 * kn);
-      g.y += (yd - g.y) * min42(1, dt * 7);
+      const yp = min43(-r.promien(s2) + (1.75 + 0.14 * sin43(S.t * 5)) * kn, r.y(s2, g.x, true) - 1.5 * kn), yd = max45(yp, r.y(s2, g.x) + 0.05 * kn);
+      g.y += (yd - g.y) * min43(1, dt * 7);
       g.k = kn;
-      g.kier += kat2(g.vx * 0.06 - g.kier) * min42(1, dt * 6);
-      c.yaw += kat2(0 - c.yaw) * (S.t - c.reka > 1.1 ? min42(1, dt * 2.5) : 0);
+      g.kier += kat2(g.vx * 0.06 - g.kier) * min43(1, dt * 6);
+      c.yaw += kat2(0 - c.yaw) * (S.t - c.reka > 1.1 ? min43(1, dt * 2.5) : 0);
       g.skret = cl(g.vx * 0.3, -1, 1);
       g.vy = 0;
       g.ziemia = false;
@@ -58662,16 +58843,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function ruch(dt) {
       if (S.jazda) return jazda(dt);
       g.ru.ratuj?.(g, dt);
-      const w = P2.we, r = g.ru, k = g.k = r.skala(g.s), pl = w.y, bk = w.x, il2 = min42(1, hypot30(pl, bk)), bieg = w.bieg || w.biegG;
-      const a = c.yaw + atan29(bk, pl), v = il2 * (g.plywa ? 2.7 : bieg ? BIEG : CHOD), cs = il2 ? cos43(a) * v : 0, cx = il2 ? sin42(a) * v : 0, ac = 1 - exp31(-dt * (g.ziemia ? 9 : g.plywa ? 3.2 : 3));
+      const w = P2.we, r = g.ru, k = g.k = r.skala(g.s), pl = w.y, bk = w.x, il2 = min43(1, hypot30(pl, bk)), bieg = w.bieg || w.biegG;
+      const a = c.yaw + atan29(bk, pl), v = il2 * (g.plywa ? 2.7 : bieg ? BIEG : CHOD), cs = il2 ? cos44(a) * v : 0, cx = il2 ? sin43(a) * v : 0, ac = 1 - exp32(-dt * (g.ziemia ? 9 : g.plywa ? 3.2 : 3));
       g.vs += (cs - g.vs) * ac;
       g.vx += (cx - g.vx) * ac;
       if (il2 > 0.05) {
         const d = kat2(a - g.kier);
-        g.skret = lerp2(g.skret, cl(d * 1.4, -1, 1), min42(1, dt * 7));
-        g.kier += d * (1 - exp31(-dt * 11));
-      } else g.skret *= exp31(-dt * 6);
-      const e2 = 0.14 * k, y0 = r.y(g.s, g.x), gs = cl((r.y(min42(r.L, g.s + e2), g.x) - r.y(max44(0, g.s - e2), g.x)) / (2 * e2), -6, 6), gx = cl((r.y(g.s, g.x + e2) - r.y(g.s, g.x - e2)) / (2 * e2), -6, 6);
+        g.skret = lerp2(g.skret, cl(d * 1.4, -1, 1), min43(1, dt * 7));
+        g.kier += d * (1 - exp32(-dt * 11));
+      } else g.skret *= exp32(-dt * 6);
+      const e2 = 0.14 * k, y0 = r.y(g.s, g.x), gs = cl((r.y(min43(r.L, g.s + e2), g.x) - r.y(max45(0, g.s - e2), g.x)) / (2 * e2), -6, 6), gx = cl((r.y(g.s, g.x + e2) - r.y(g.s, g.x - e2)) / (2 * e2), -6, 6);
       g.ns = gs;
       g.nx = gx;
       let vs = g.vs, vx = g.vx;
@@ -58684,7 +58865,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           vx -= q * gx;
           g.pcha = 1;
         } else {
-          const f2 = 1 / sqrt31(1 + nach * nach * 0.8);
+          const f2 = 1 / sqrt32(1 + nach * nach * 0.8);
           vs *= f2;
           vx *= f2;
           g.pcha = 0;
@@ -58697,7 +58878,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       let pw = 0;
       if (g.sw.glowny || g.sw.pchnij) {
         pw = g.sw.pchnij(g, S, dt);
-        if (abs38(g.vs) < 0.3 && w.y == 0 && pw < 5 && !g.sw.pcha) pw *= 0.5;
+        if (abs39(g.vs) < 0.3 && w.y == 0 && pw < 5 && !g.sw.pcha) pw *= 0.5;
         if (S.wyrzut > 0) {
           S.wyrzut -= dt;
           pw = 11;
@@ -58711,15 +58892,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       x2 = cl(x2, -lim, lim);
       let y1 = r.y(s2, x2), yc2 = r.y(s2, x2, true);
       const wol = (yc2 - y1) / k;
-      if (wol < (r.sala && s2 < r.sP ? 1.3 : r.fale.some((q) => q.z > 0.3 && abs38(s2 - q.x) * q.y < 2.4) ? 0.95 : 0.55) && !(S.wyrzut > 0)) {
-        const Z4 = bramy().find((q) => abs38(g.s - q.x) < 2.2 / q.y * 0.5 && q.z > 0.5 && g.s > q.x - 0.3 / q.y);
+      if (wol < (r.sala && s2 < r.sP ? 1.3 : r.fale.some((q) => q.z > 0.3 && abs39(s2 - q.x) * q.y < 2.4) ? 0.95 : 0.55) && !(S.wyrzut > 0)) {
+        const Z4 = bramy().find((q) => abs39(g.s - q.x) < 2.2 / q.y * 0.5 && q.z > 0.5 && g.s > q.x - 0.3 / q.y);
         if (g.sw.glowny && Z4) {
           S.wyrzut = 0.75;
           S.strona = 1;
           g.radosc = 1;
           plusk(1);
         } else {
-          if (abs38(g.vs) > 1) {
+          if (abs39(g.vs) > 1) {
             S.odbij = 1;
             g.zdziw = 1;
           }
@@ -58734,7 +58915,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const roz = (y1 - g.y) / k;
         if (roz > 0.75) {
           const ya = r.y(s2, g.x), yb = r.y(g.s, x2), oa = (ya - g.y) / k < 0.6 && r.y(s2, g.x, true) - ya > 0.95 * k, ob_2 = (yb - g.y) / k < 0.6 && r.y(g.s, x2, true) - yb > 0.95 * k;
-          if (oa && (!ob_2 || abs38(ds) > abs38(dx))) {
+          if (oa && (!ob_2 || abs39(ds) > abs39(dx))) {
             x2 = g.x;
             y1 = ya;
           } else if (ob_2) {
@@ -58758,7 +58939,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         } else if (y1 > g.y + 0.5 * k) {
           s2 = g.s;
           x2 = g.x;
-          y1 = min42(y0, g.y);
+          y1 = min43(y0, g.y);
         }
         yc2 = r.y(s2, x2, true);
       }
@@ -58772,11 +58953,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         w.skokN = false;
         g.bufor = 0.16;
       }
-      g.bufor = max44(0, (g.bufor || 0) - dt);
-      g.kojot = g.ziemia ? 0.12 : max44(0, (g.kojot || 0) - dt);
+      g.bufor = max45(0, (g.bufor || 0) - dt);
+      g.kojot = g.ziemia ? 0.12 : max45(0, (g.kojot || 0) - dt);
       if (g.plywa) {
         const cy = niv - 0.5 * kn;
-        if (w.nur) g.vy += (-2.6 - g.vy) * min42(1, dt * 4);
+        if (w.nur) g.vy += (-2.6 - g.vy) * min43(1, dt * 4);
         else {
           g.vy += ((cy - g.y) / kn * 26 - g.vy * 5.5) * dt;
           if (g.bufor > 0 && (niv - g.y) / kn < 0.75) {
@@ -58823,15 +59004,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           g.ost = S.t;
         }
         g.y = y1;
-        g.vy = max44(0, g.vy) * 0;
+        g.vy = max45(0, g.vy) * 0;
         g.ziemia = true;
       } else {
         g.ziemia = false;
         g.lot = (g.lot || 0) + dt;
       }
       if (g.y > yc2 - 1.02 * kn) {
-        g.y = max44(y1, yc2 - 1.02 * kn);
-        g.vy = min42(0, g.vy);
+        g.y = max45(y1, yc2 - 1.02 * kn);
+        g.vy = min43(0, g.vy);
       }
       if (g.vy < -13) g.vy = -13;
       g.k = kn;
@@ -58851,8 +59032,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       r.gdzie(p, wR.s ?? g.s, wR);
       if (wR.s <= 0.1 || wR.s >= r.L - 0.1) return false;
-      const k = r.skala(wR.s), m = min42(g.sw.kraina(wR.s).k.margines ?? r.margines ?? 0.4, 0.22 + q * 0.4) * k, th = atan29(wR.x, -wR.y);
-      let R2 = min42(r.R(wR.s, th), r.R(min42(r.L, wR.s + 0.3 * k), th), r.R(max44(0, wR.s - 0.3 * k), th)) - m;
+      const k = r.skala(wR.s), m = min43(g.sw.kraina(wR.s).k.margines ?? r.margines ?? 0.4, 0.22 + q * 0.4) * k, th = atan29(wR.x, -wR.y);
+      let R2 = min43(r.R(wR.s, th), r.R(min43(r.L, wR.s + 0.3 * k), th), r.R(max45(0, wR.s - 0.3 * k), th)) - m;
       if (R2 < 0.3 * k || R2 < 0.45 * r.R(g.s, th)) return q < 0.7;
       const ro = hypot30(wR.x, wR.y);
       if (ro > R2) {
@@ -58881,12 +59062,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const il2 = hypot30(w.x, w.y);
       if (S.t - c.reka > 1.1 && il2 > 0.2 && !S.przej) {
         const d2 = kat2(g.kier - c.yaw);
-        if (abs38(d2) < 2.3) c.yaw += d2 * (1 - exp31(-dt * 1.7 * il2));
-        c.pit += ((g.plywa ? 0.3 : P2.dot ? 0.13 : 0.18) - c.pit) * (1 - exp31(-dt * 0.9));
+        if (abs39(d2) < 2.3) c.yaw += d2 * (1 - exp32(-dt * 1.7 * il2));
+        c.pit += ((g.plywa ? 0.3 : P2.dot ? 0.13 : 0.18) - c.pit) * (1 - exp32(-dt * 0.9));
       }
-      const cy = cos43(c.yaw), sy = sin42(c.yaw), pi = cl(c.pit - c.wst + (c.lift || 0), -1.2, 1.35), cp = cos43(pi), sp = sin42(pi), X = V6(1, 0, 0).applyQuaternion(qR), U = V6(0, 1, 0).applyQuaternion(qR), T = V6(0, 0, -1).applyQuaternion(qR), wys = P2.dot && P2.G.clientHeight > P2.G.clientWidth ? 0.95 : 0.85, tg = U.clone().multiplyScalar(wys), od2 = T.clone().multiplyScalar(-cy * cp).addScaledVector(X, -sy * cp).addScaledVector(U, sp);
+      const cy = cos44(c.yaw), sy = sin43(c.yaw), pi = cl(c.pit - c.wst + (c.lift || 0), -1.2, 1.35), cp = cos44(pi), sp = sin43(pi), X = V6(1, 0, 0).applyQuaternion(qR), U = V6(0, 1, 0).applyQuaternion(qR), T = V6(0, 0, -1).applyQuaternion(qR), wys = P2.dot && P2.G.clientHeight > P2.G.clientWidth ? 0.95 : 0.85, tg = U.clone().multiplyScalar(wys), od2 = T.clone().multiplyScalar(-cy * cp).addScaledVector(X, -sy * cp).addScaledVector(U, sp);
       let d = c.zoom;
-      const po = V6(), dzw = g.sw.glowny ? min42(99, ...[g.ru.fale[2], g.ru.fale[3]].map((q) => q.x > -900 && q.z > 0.3 && !S.jazda ? abs38(g.s - q.x - 1.5 * g.k) / g.k * 2.2 : 99)) : 99, zo_ = (S.jazda ? min42(4.4, c.zoom * 1.15) : c.zoom) * lerp2(0.62, 1, gl(3, 10, dzw));
+      const po = V6(), dzw = g.sw.glowny ? min43(99, ...[g.ru.fale[2], g.ru.fale[3]].map((q) => q.x > -900 && q.z > 0.3 && !S.jazda ? abs39(g.s - q.x - 1.5 * g.k) / g.k * 2.2 : 99)) : 99, zo_ = (S.jazda ? min43(4.4, c.zoom * 1.15) : c.zoom) * lerp2(0.62, 1, gl(3, 10, dzw));
       if (!S.przej) {
         const iq = Q1.copy(g.sw.korzen.q).invert(), o0 = g.ru.xy(g.s, g.x, g.y), t2 = tg.clone().applyQuaternion(iq).multiplyScalar(g.k), o22 = od2.clone().applyQuaternion(iq).multiplyScalar(g.k), p = V6();
         wR.s = g.s;
@@ -58905,21 +59086,21 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             p.copy(gl_).lerp(po, q);
             g.ru.gdzie(p, g.s, wR);
             const th = atan29(wR.x, -wR.y), k = g.ru.skala(wR.s);
-            zas = max44(zas, (hypot30(wR.x, wR.y) - g.ru.R(wR.s, th)) / k + 0.3 + ((g.sw.kraina(wR.s).k.margines || 0.4) > 0.7 ? 0.24 : 0) - (q < 0.2 ? 0.25 : 0));
+            zas = max45(zas, (hypot30(wR.x, wR.y) - g.ru.R(wR.s, th)) / k + 0.3 + ((g.sw.kraina(wR.s).k.margines || 0.4) > 0.7 ? 0.24 : 0) - (q < 0.2 ? 0.25 : 0));
           }
-          c.lift = cl((c.lift || 0) + (zas > 0.02 ? min42(zas * 4, 2) : zas > -0.12 ? 0 : -0.5) * dt, 0, 0.6);
+          c.lift = cl((c.lift || 0) + (zas > 0.02 ? min43(zas * 4, 2) : zas > -0.12 ? 0 : -0.5) * dt, 0, 0.6);
         }
         po.sub(o0).divideScalar(g.k).applyQuaternion(g.sw.korzen.q);
         d = ok2;
       } else {
-        if (g.przeciska) d = min42(d, lerp2(c.zoom, 1.5, g.przeciska));
+        if (g.przeciska) d = min43(d, lerp2(c.zoom, 1.5, g.przeciska));
         po.copy(tg).addScaledVector(od2, d);
       }
       const lo = V6(po.dot(X), po.dot(U), po.dot(T));
       if (!c.lo || pierwszy) c.lo = lo.clone();
       const obr = w0 ? 1 : 0;
-      c.lo.lerp(lo, 1 - exp31(-dt * (obr ? 30 : lo.length() < c.lo.length() ? 14 : 5)));
-      if (abs38(c.yaw - (c.yawO ?? c.yaw)) > 1e-4) {
+      c.lo.lerp(lo, 1 - exp32(-dt * (obr ? 30 : lo.length() < c.lo.length() ? 14 : 5)));
+      if (abs39(c.yaw - (c.yawO ?? c.yaw)) > 1e-4) {
         c.lo.lerp(lo, 0.55);
       }
       c.yawO = c.yaw;
@@ -58938,13 +59119,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       kam.up.copy(U);
       kam.position.copy(X).multiplyScalar(c.lo.x).addScaledVector(U, c.lo.y).addScaledVector(T, c.lo.z);
       const lk = tg.clone().addScaledVector(od2, -2.2).addScaledVector(U, (kam.aspect < 1 ? 1 : 0.72) - (c.lift || 0) * 0.75);
-      c.lag = (c.lag || 0) + ((S.przej || g.plywa ? 0 : cl(g.pod || 0, 0, 1.7) * 0.42) - (c.lag || 0)) * (1 - exp31(-dt * 9));
+      c.lag = (c.lag || 0) + ((S.przej || g.plywa ? 0 : cl(g.pod || 0, 0, 1.7) * 0.42) - (c.lag || 0)) * (1 - exp32(-dt * 9));
       kam.position.addScaledVector(U, -c.lag);
       lk.addScaledVector(U, -c.lag);
       kam.lookAt(lk);
-      const fv = (P2.dot && kam.aspect < 1 ? 68 : 58) + (P2.ust?.spokoj ? 0 : 1) * min42(10, (g.pchnieta || 0) * 0.9) + (P2.ust?.spokoj ? 0 : S.przej && S.przej.typ != "p" ? 9 * sin42(PI36 * cl(S.przej.t / S.przej.T)) : 0);
-      c.fov += (fv - c.fov) * min42(1, dt * 4);
-      if (abs38(kam.fov - c.fov) > 0.05) {
+      const fv = (P2.dot && kam.aspect < 1 ? 68 : 58) + (P2.ust?.spokoj ? 0 : 1) * min43(10, (g.pchnieta || 0) * 0.9) + (P2.ust?.spokoj ? 0 : S.przej && S.przej.typ != "p" ? 9 * sin43(PI37 * cl(S.przej.t / S.przej.T)) : 0);
+      c.fov += (fv - c.fov) * min43(1, dt * 4);
+      if (abs39(kam.fov - c.fov) > 0.05) {
         kam.fov = c.fov;
         kam.updateProjectionMatrix();
       }
@@ -58990,7 +59171,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (M2.g.visible) M2.rysuj?.(g, S, { poz, kw });
       }
       if (mk1) {
-        mk1.g.visible = g.sw == mk1 || S.przej?.typ == "p" && (S.przej.cel == mk1 || S.przej.z == mk1) || g.sw == M2 && abs38(g.s - mk1.w.s) < 14;
+        mk1.g.visible = g.sw == mk1 || S.przej?.typ == "p" && (S.przej.cel == mk1 || S.przej.z == mk1) || g.sw == M2 && abs39(g.s - mk1.w.s) < 14;
         if (mk1.g.visible) mk1.rysuj?.(g, S, { poz, kw });
       }
       kamera(dt);
@@ -59000,22 +59181,22 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       W.uKlucz.value.copy(S.U).multiplyScalar(0.78).addScaledVector(S.X, -0.42).addScaledVector(S.T, -0.3).normalize();
       W.uLat.value.copy(S.U).multiplyScalar(2.5).addScaledVector(S.od, 1);
       W.uMask.value.set(0, 0, 0).addScaledVector(S.U, -(S.przej ? 5 : g.pod || 0));
-      W.uCien.value = 0.62 * exp31(-(S.przej ? 9 : g.pod || 0) * 0.9);
+      W.uCien.value = 0.62 * exp32(-(S.przej ? 9 : g.pod || 0) * 0.9);
       swK.position.copy(W.uKlucz.value).multiplyScalar(10);
       swH.position.copy(S.U);
-      const prz = cos43(c.yaw) >= 0 ? 1 : -1;
+      const prz = cos44(c.yaw) >= 0 ? 1 : -1;
       if (!S.przej) {
         const s2 = cl(g.s + prz * 24 * g.k, 0, g.ru.L), p2 = swiatP(g.sw, g.ru.v3(g.ru.C, s2)).sub(poz).divideScalar(kw).sub(kX).normalize();
-        W.uCel.value.lerp(p2, pierwszy ? 1 : min42(1, dt * 3)).normalize();
-      } else W.uCel.value.lerp(vA.set(0, 0, -1).applyQuaternion(qR), min42(1, dt * 3)).normalize();
+        W.uCel.value.lerp(p2, pierwszy ? 1 : min43(1, dt * 3)).normalize();
+      } else W.uCel.value.lerp(vA.set(0, 0, -1).applyQuaternion(qR), min43(1, dt * 3)).normalize();
       for (const [x, s] of sas) if (x.g.visible) {
         const li = jk.limit;
-        x.rysuj({ poz, kw, kam: kX, zas: 3 / max44(W.uGest.value, 0.01) * 0.62, mik, g, S, s, tr: ren.info.render.triangles, limit: li });
+        x.rysuj({ poz, kw, kam: kX, zas: 3 / max45(W.uGest.value, 0.01) * 0.62, mik, g, S, s, tr: ren.info.render.triangles, limit: li });
       }
       {
         const t0 = S.jazda ? 6 : jk.ms;
         let q = 0;
-        if (!wM) for (const [x, s] of sas) q += x.dobuduj(s, t0, x == G0 ? min42(62, 2 / max44(W.uGest.value, 0.01) + (S.jazda ? 12 : 0)) : 14, x == G0 ? 13 : 14, x == G0 && cos43(c.yaw) < 0 && !S.jazda ? -1 : 1);
+        if (!wM) for (const [x, s] of sas) q += x.dobuduj(s, t0, x == G0 ? min43(62, 2 / max45(W.uGest.value, 0.01) + (S.jazda ? 12 : 0)) : 14, x == G0 ? 13 : 14, x == G0 && cos44(c.yaw) < 0 && !S.jazda ? -1 : 1);
         S.buduje = q;
       }
       let nurk = 0;
@@ -59023,7 +59204,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         g.ru.gdzie(vA.copy(kX).multiplyScalar(kw).add(poz).sub(g.sw.korzen.poz).applyQuaternion(Q1.copy(g.sw.korzen.q).invert()).divideScalar(g.sw.korzen.skala), g.s, wR);
         nurk = wR.y < g.ru.plyn(wR.s) ? 1 : 0;
       }
-      podW += (nurk - podW) * min42(1, dt * 9);
+      podW += (nurk - podW) * min43(1, dt * 9);
       W.uPodWoda.value = podW;
       kur.material.uniforms.uIle.value = 1;
       vA.copy(poz).sub(ostP).divideScalar(kw);
@@ -59036,8 +59217,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const U = S.U;
         vC.copy(U);
         if (g.ziemia && !S.przej && !g.plywa) vC.addScaledVector(S.T, -cl(g.ns, -1.6, 1.6) * 0.55).addScaledVector(S.X, -cl(g.nx, -1.6, 1.6) * 0.55).normalize();
-        g.up.lerp(vC, pierwszy ? 1 : min42(1, dt * 11)).normalize();
-        vA.copy(S.T).multiplyScalar(cos43(g.kier)).addScaledVector(S.X, sin42(g.kier));
+        g.up.lerp(vC, pierwszy ? 1 : min43(1, dt * 11)).normalize();
+        vA.copy(S.T).multiplyScalar(cos44(g.kier)).addScaledVector(S.X, sin43(g.kier));
         vA.addScaledVector(g.up, -vA.dot(g.up)).normalize();
         vB.crossVectors(vA, g.up).normalize();
         Mb.makeBasis(vB, g.up, vC.copy(vA).negate());
@@ -59048,8 +59229,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (ev && ev.wybij) g.wybOk = ev.wybij;
         g.lad = 0;
         g.hop = 0;
-        if (g.radosc) g.radosc = max44(0, g.radosc - dt * 0.8);
-        if (g.zdziw) g.zdziw = max44(0, g.zdziw - dt * 1.2);
+        if (g.radosc) g.radosc = max45(0, g.radosc - dt * 0.8);
+        if (g.zdziw) g.zdziw = max45(0, g.zdziw - dt * 1.2);
       }
       let naj = null, dn = S.jazda ? 0 : 9;
       for (const id in zb) {
@@ -59057,7 +59238,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         for (const k of sw.karty) {
           if (!k.m) continue;
           const ak = sw == g.sw && !S.przej;
-          k.m.visible = ak && abs38(k.s - g.s) < 34 * g.k;
+          k.m.visible = ak && abs39(k.s - g.s) < 34 * g.k;
           if (!k.m.visible) continue;
           const d = vA.copy(k.p).sub(vB.copy(g.ru.xy(g.s, g.x, g.y))).length() / g.k;
           k.m.visible = d < (sw.zasiegKart || 34);
@@ -59065,10 +59246,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             dn = d;
             naj = k;
           }
-          k.w += ((d < 3.6 ? 0 : 1) - k.w) * min42(1, dt * 5);
-          const r = k.kk * 0.17 * max44(1e-3, k.w);
-          k.m.scale.set(r, r * (1 + 0.1 * sin42(S.t * 2.6 + k.s)), r);
-          k.m.position.copy(k.p).addScaledVector(k.up, k.kk * 0.13 * sin42(S.t * 1.9 + k.s));
+          k.w += ((d < 3.6 ? 0 : 1) - k.w) * min43(1, dt * 5);
+          const r = k.kk * 0.17 * max45(1e-3, k.w);
+          k.m.scale.set(r, r * (1 + 0.1 * sin43(S.t * 2.6 + k.s)), r);
+          k.m.position.copy(k.p).addScaledVector(k.up, k.kk * 0.13 * sin43(S.t * 1.9 + k.s));
         }
       }
       if (naj && dn < 3.6 && naj != kart) {
@@ -59088,7 +59269,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (!S.przej) {
         let t = null, w = null;
         for (const q of g.sw.wejscia) {
-          if (abs38(q.s - g.s) > 5 * g.k) continue;
+          if (abs39(q.s - g.s) > 5 * g.k) continue;
           const p = G0 == g.sw ? G0.ramka(q).p.clone() : g.ru.punkt(q.s, q.th, g.ru.R0(q.s, q.th)), d = p.sub(g.ru.xy(g.s, g.x, g.y)).length() / g.k;
           if (d < (q.zasieg || 2.7)) {
             w = q;
@@ -59142,7 +59323,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       {
         let e2 = null, bd = 26;
         for (const q of G0.wejscia) {
-          if (q.zamkniete || abs38(q.s - g.s) > 60 * g.k && G0 == g.sw) continue;
+          if (q.zamkniete || abs39(q.s - g.s) > 60 * g.k && G0 == g.sw) continue;
           const d = vA.copy(swiatP(G0, G0.ramka(q).p)).sub(poz).length() / kw;
           if (d < bd) {
             bd = d;
@@ -59232,7 +59413,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       zapT = S.t;
       if (!g.sw.glowny) {
         if (g.sw == mk0) {
-          const e2 = mk0.wejscia.find((e3) => mikro_default[e3.cel] && abs38(e3.s - g.s) < 16);
+          const e2 = mk0.wejscia.find((e3) => mikro_default[e3.cel] && abs39(e3.s - g.s) < 16);
           if (e2 && !(mk1 && mk1.klucz == e2.cel + "|" + e2.id)) mikro(e2, mk0, true);
         }
         return;
@@ -59240,7 +59421,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       let b = null, bd = 24;
       for (const w of G0.wejscia) {
         if (!mikro_default[w.cel]) continue;
-        const d = abs38(w.s - g.s) / g.k;
+        const d = abs39(w.s - g.s) / g.k;
         if (d < bd) {
           bd = d;
           b = w;
@@ -59278,6 +59459,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     function krok(dt) {
       S.t += dt;
+      if (S.dymek) {
+        P2.dymek?.(S.dymek);
+        S.dymek = null;
+      }
       wTle(dt);
       rytm(dt);
       if (S.przej) krokPrzej(dt);
@@ -59285,7 +59470,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const n = dt > 0.02 ? 2 : 1;
         for (let i = 0; i < n; i++) ruch(dt / n);
       }
-      if (!S.przej || S.przej.typ == "p") ustawNastroj(min42(1, dt * 1.4));
+      if (!S.przej || S.przej.typ == "p") ustawNastroj(min43(1, dt * 1.4));
       if (!S.przej && g.sw.glowny) {
         const a = J.auto(g);
         if (a) {
@@ -59300,10 +59485,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function petla(t) {
       rama = 0;
       if (!S.zywy || S.pauza || document.hidden) return;
-      const d = min42(0.1, (t - ost) / 1e3);
+      const d = min43(0.1, (t - ost) / 1e3);
       ost = t;
       const a = performance.now();
-      if (d > 0) krok(min42(d, 0.05));
+      if (d > 0) krok(min43(d, 0.05));
       praca = lerp2(praca, performance.now() - a, 0.05);
       if (d > 0 && d < 0.1) jk.klatka(d * 1e3);
       rama = requestAnimationFrame(petla);
@@ -59402,10 +59587,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var tor_zoladek_default = { tory: [{ id: "p-przelyk", n: "prze\u0142yk", os: [[4.6, -90, 1393], [5.6, -92.5, 1388.8], [6, -92.7, 1383.9], [6.2, -92.2, 1378.9], [6.2, -91.7, 1373.9], [6.1, -91.1, 1368.9], [5.9, -90.3, 1363.9], [5.7, -89.4, 1359], [5.6, -88.4, 1354.1], [5.5, -87.4, 1349.2], [5.2, -86.3, 1344.3], [4.7, -85.2, 1339.4], [4.3, -84, 1334.6], [3.9, -82.9, 1329.7], [3.6, -81.8, 1324.8], [3.3, -80.7, 1319.9], [2.9, -79.5, 1315.1], [2.5, -78.2, 1310.2], [1.9, -76.9, 1305.4], [1.1, -75.7, 1300.6], [0.4, -74.6, 1295.7], [-0.1, -73.7, 1290.8], [-0.6, -72.8, 1285.9], [-0.9, -72.1, 1280.9], [-1, -71.6, 1276], [-1, -71.2, 1271], [-1.1, -70.9, 1265.9], [-1, -70.9, 1260.9], [-0.5, -70.9, 1255.9], [0, -71.1, 1250.9], [0.5, -71.3, 1245.9], [0.8, -71.5, 1240.9], [1, -71.8, 1235.9], [1, -72.3, 1230.9], [1.1, -72.9, 1226], [1.1, -73.7, 1221], [1.2, -74.6, 1216.1], [1.3, -75.6, 1211.1], [1.4, -76.6, 1206.2], [1.6, -77.8, 1201.4], [1.9, -79.1, 1196.5], [2.3, -80.6, 1191.7], [2.7, -82.1, 1187], [3.1, -83.8, 1182.3], [3.6, -85.6, 1177.6], [4.1, -87.6, 1173], [4.6, -89.7, 1168.5], [5.2, -91.9, 1164], [5.8, -94.3, 1159.7], [6.5, -96.9, 1155.4], [7.3, -99.5, 1151.2], [8.1, -102.2, 1147], [9.1, -104.8, 1142.9], [10.1, -107.2, 1138.6], [11, -109.3, 1134.1], [12, -111, 1129.5], [13.9, -113.1, 1125.4], [16.1, -115.1, 1121.3], [18.1, -117.1, 1117.2]], r: [3.4, 3.5, 3.7, 3.9, 4.1, 4.1, 4.2, 4.2, 4.3, 4.3, 4.3, 4.3, 4.3, 4.3, 4.4, 4.4, 4.4, 4.4, 4.5, 4.5, 4.5, 4.4, 4.1, 3.8, 3.7, 4, 4.4, 4.8, 4.9, 5.1, 5.2, 5.3, 5.4, 5.5, 5.7, 5.8, 6, 6.1, 6.2, 6.4, 6.5, 6.7, 7, 7.2, 7.5, 7.6, 7.3, 6.8, 6.2, 5.5, 4.8, 4.3, 4.3, 4.5, 4.8, 5, 5.3, 5.6, 5.9], laczy: ["p-gardlo", "p-zoladek"], punkty: [] }, { id: "p-zoladek", n: "\u017Co\u0142\u0105dek", os: [[70.8, -108.4, 1153.4], [71.8, -108.6, 1149.5], [72.5, -108.9, 1145.7], [73.1, -109.4, 1141.8], [73.4, -110.1, 1137.9], [73.3, -111.1, 1134], [72.8, -112.6, 1130.4], [72, -114.6, 1127.1], [71.2, -117, 1124], [70.2, -119.7, 1121.3], [69.1, -122.6, 1118.8], [67.5, -125.4, 1116.5], [65.3, -128, 1114.5], [62.8, -130.4, 1112.6], [60.2, -132.7, 1110.7], [57.9, -135.2, 1108.6], [56.3, -137.9, 1106.2], [55.5, -140.7, 1103.5], [55.1, -143.4, 1100.6], [54.9, -145.9, 1097.5], [54.4, -148.3, 1094.4], [53.6, -150.6, 1091.3], [52.1, -152.8, 1088.3], [50.2, -154.8, 1085.5], [47.9, -156.7, 1082.8], [45.5, -158.4, 1080.2], [42.8, -160.1, 1077.7], [40.1, -161.7, 1075.3], [37.3, -163.2, 1073], [34.4, -164.8, 1070.8], [31.3, -166.3, 1068.8], [28, -167.7, 1067.1], [24.5, -168.9, 1065.6], [20.8, -169.5, 1064.4], [16.9, -169.7, 1063.6], [13, -169.4, 1063], [9.1, -168.6, 1062.7], [5.3, -167.5, 1062.7], [1.6, -166.2, 1062.9], [-2, -164.7, 1063.3], [-5.5, -162.8, 1063.9], [-8.8, -160.7, 1064.5], [-11.9, -158.3, 1065.1], [-14.8, -155.7, 1065.6], [-17.6, -152.9, 1066.1], [-20.5, -150.2, 1066.6]], r: [0.4, 18, 21.9, 24.8, 27.3, 29.7, 31.8, 33.6, 35.2, 36.4, 37.6, 38.9, 40.2, 40.8, 40.3, 41.2, 39.7, 38.1, 37.1, 36.3, 35.5, 34.7, 33.9, 33, 31.8, 30.2, 28.6, 26.4, 22.7, 20.2, 19.8, 19.9, 19.1, 18.2, 17.5, 16.9, 16.4, 15.7, 14.6, 13.1, 11.1, 9, 7.6, 7.2, 6.8, 5.5], przekroj: { opis: "16 promieni co 22,5\xB0, od kierunku A = \u201Ew d\xF3\u0142\u201D (rama przeniesiona r\xF3wnolegle)", A0: [-0.943, 0.235, -0.235], R: [[0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4], [37, 22.2, 8.1, 3.6, 1.8, 1.1, 1, 1.5, 2.9, 5.5, 11.1, 22.3, 34.9, 48.4, 46.8, 39.6], [38.4, 28.2, 13.3, 7.8, 5.5, 4.7, 4.7, 5.5, 7.4, 10.8, 18.1, 29, 39.5, 50.6, 47.1, 39.1], [38.8, 32.1, 18, 11.7, 9.2, 8.3, 8.5, 9.3, 11.2, 15.1, 23.8, 33, 41.4, 50.4, 47.1, 38.8], [38.8, 34.9, 23.5, 15.8, 13.2, 12.5, 12.8, 13.6, 15.2, 19.3, 27.6, 34.9, 41.1, 48.3, 46.8, 38.8], [38.5, 37.4, 29.1, 20.8, 17.9, 17.3, 17.5, 18.2, 19.6, 23.2, 30.1, 35.2, 39.3, 45.2, 46.1, 39.1], [37.6, 39.6, 34.7, 26.8, 22.7, 22.2, 22.9, 23, 23.5, 26.5, 31.3, 34.7, 37.3, 42.3, 45, 39.1], [35.9, 40.7, 39.1, 33.1, 27.9, 26.7, 27.3, 27.1, 26.7, 28.7, 31.8, 34, 35.9, 40.6, 44.4, 38.2], [34.2, 41.7, 42.6, 37.9, 32.8, 30.5, 31, 30.3, 29.1, 30.3, 32.3, 33.8, 35.4, 40, 44.3, 36.6], [33.5, 43.1, 44.4, 40.3, 35.7, 33.4, 33.9, 33.1, 31.2, 32, 33.2, 34.2, 35.5, 39.9, 44.3, 35.5], [33.3, 43.5, 44.9, 41.3, 37.1, 35.8, 36.6, 36.1, 33.9, 34, 34.6, 34.9, 36, 39.9, 44.2, 35.3], [33.6, 43.5, 44.9, 42.1, 38.4, 37.2, 39.5, 40, 37.1, 36.5, 36.3, 35.9, 36.5, 39.9, 43.9, 36.6], [34.4, 43.6, 44.9, 42.5, 39.4, 38.8, 42.5, 43.9, 40, 39, 38.1, 36.7, 37, 40, 43.7, 39.1], [33.4, 43.3, 44.5, 42.7, 40.3, 40.2, 44.8, 46.6, 42.3, 40.4, 39.1, 37.3, 37.5, 40.3, 43.7, 36.9], [31.3, 41.7, 42.9, 42.4, 40.8, 40.9, 45.4, 47.2, 42.8, 40.9, 39.4, 37.6, 37.8, 40.7, 42.5, 30.3], [48.8, 38, 40, 41.9, 41, 40.9, 44.9, 46.5, 42.4, 40.9, 39.4, 37.7, 37.9, 40.4, 35.7, 43.1], [34.6, 32.3, 37.2, 41.2, 41, 40.8, 44.4, 45.9, 42.2, 40.9, 39.3, 37.5, 37.7, 39.4, 40.4, 40.5], [27.6, 29, 35.8, 40.5, 40.9, 40.8, 44.6, 45.9, 42.3, 40.9, 38.9, 37.2, 37.2, 38.8, 37.4, 31.7], [25.2, 27.9, 35.2, 40, 40.7, 40.8, 44.6, 45.8, 41.9, 40.2, 38.3, 36.6, 36.8, 38.2, 33.6, 27.3], [24.7, 27.7, 34.8, 39.5, 40.1, 40.2, 43.9, 45, 40.9, 38.9, 37.6, 35.9, 36.5, 37.4, 31.7, 25.9], [24.6, 27.6, 34.4, 38.7, 38.8, 39.1, 42.4, 43.3, 39.5, 37.3, 37, 35.5, 36.1, 36.8, 31.1, 25.5], [24.5, 27.6, 34.1, 37.6, 36.8, 37.6, 40.8, 41.5, 38.3, 36.3, 36.5, 35, 35.8, 36.5, 31, 25.4], [24.5, 27.4, 33.4, 36.2, 34.4, 35.5, 39.4, 40, 37.4, 35.9, 36, 34.5, 35.4, 36.3, 31, 25.4], [24.1, 27, 32.4, 34.6, 32.2, 33.1, 37.9, 38.7, 36.8, 35.6, 35.4, 33.9, 34.8, 35.7, 30.6, 24.9], [23.2, 25.9, 30.9, 32.8, 30.4, 31, 36.1, 37.6, 36, 35.1, 34.9, 33, 34, 34.4, 29.1, 23.8], [21.7, 24.2, 28.9, 30.7, 28.8, 29.1, 33.9, 36.5, 34.9, 34.4, 34, 32.1, 32.9, 32.6, 26.7, 22.3], [19.7, 21.7, 26.4, 28.4, 27.1, 27.4, 31.8, 35.2, 34.1, 33.5, 32.7, 31.3, 31.8, 30.8, 24.5, 20.6], [15.8, 17.2, 22.4, 25.4, 25.3, 25.8, 29.7, 33.8, 33.2, 32.4, 31.7, 30.3, 30.7, 29.2, 22.2, 17.5], [7.6, 7.5, 10.6, 21.1, 23, 24.4, 27.9, 32, 32.2, 31.1, 30.2, 29.2, 29.5, 27.3, 18.4, 10.7], [4.3, 4.5, 6.6, 17.3, 20.9, 23.1, 26.1, 30.3, 30.9, 29.5, 28.3, 27.8, 28.1, 25.1, 14.2, 6.2], [6.2, 6.8, 11.4, 18.3, 20, 21.9, 24.6, 28.6, 28.8, 27.2, 26.4, 26.2, 26.4, 22.6, 13.6, 7.8], [10.6, 12.8, 18, 18.9, 19.4, 20.9, 23.4, 26.6, 25.8, 24.2, 23.5, 24.1, 24.1, 20.5, 14.5, 11.2], [12.7, 15.4, 19.1, 18.6, 18.7, 20.2, 22.3, 24.1, 22.3, 20.8, 21, 21.7, 21.6, 18.9, 15, 12.8], [13.5, 16.3, 19.3, 18.3, 18.3, 19.7, 21.5, 21.6, 19.1, 18, 18.8, 20, 20, 17.6, 15.1, 13.5], [13.9, 16.6, 19.1, 17.8, 17.9, 19.3, 20.4, 19.5, 17.1, 16.3, 17.6, 19.2, 19.1, 17, 15, 13.7], [14, 16.6, 18.6, 17.1, 17.2, 18.6, 18.9, 18.1, 16.1, 15.7, 17.1, 18.9, 19, 16.7, 14.8, 13.7], [13.8, 16.2, 17.6, 15.9, 16, 17.2, 17.7, 17.2, 15.7, 15.5, 16.9, 18.8, 19.1, 16.6, 14.7, 13.4], [13.3, 15.1, 15.8, 14.3, 14.2, 15.4, 16.3, 16.6, 15.7, 15.4, 16.7, 18.5, 19, 16.7, 14.5, 13.1], [12.5, 13.6, 13.8, 12.3, 12.1, 13.4, 14.9, 15.8, 15.4, 15, 16, 17.5, 18.2, 16.4, 14.2, 12.6], [11.2, 11.6, 11.4, 10.2, 10.1, 11.1, 13, 14.6, 14.5, 14.1, 14.7, 15.8, 16.5, 15.2, 13.3, 11.8], [9.4, 9.3, 8.9, 8.2, 8.2, 9.1, 10.9, 12.8, 13.3, 12.6, 12.5, 13.1, 13.8, 13.1, 11.9, 10.5], [7.7, 7.4, 7, 6.8, 7, 7.6, 8.8, 10.4, 11.1, 10.5, 10.3, 10.5, 10.8, 10.3, 9.7, 8.7], [7, 6.7, 6.6, 6.4, 6.5, 6.8, 7.3, 8.2, 8.6, 8.5, 8.5, 8.5, 8.6, 8.3, 7.9, 7.5], [6.9, 6.8, 6.8, 6.7, 6.7, 6.7, 6.8, 7.2, 7.4, 7.6, 7.7, 7.7, 7.8, 7.6, 7.4, 7.2], [6.7, 6.7, 6.7, 6.8, 6.7, 6.5, 6.4, 6.6, 6.7, 6.9, 7.1, 7.1, 7.2, 7.1, 7, 6.9], [5.4, 5.2, 5.5, 5.9, 5.8, 5.6, 5.4, 5.3, 5.4, 5.5, 5.6, 5.6, 5.4, 5.4, 5.4, 5.5]] }, laczy: ["p-przelyk", "p-dwunastnica"], punkty: [{ s: 0, id: "p-dno-zoladka", n: "dno \u017Co\u0142\u0105dka (sklepienie)" }, { s: 0.333, id: "p-wpust", n: "wpust \u2013 wej\u015Bcie z prze\u0142yku z boku", x: [17.5, -116.5, 1118.5], r: 7.5 }, { s: 0.644, id: "p-wciecie-katowe", n: "wci\u0119cie k\u0105towe", x: [30.5, -154.7, 1069.2] }, { s: 0.8, id: "p-bruzda-posrednia", n: "jama od\u017Awiernika \u2192 kana\u0142 od\u017Awiernika" }, { s: 1, id: "p-odzwiernik", n: "od\u017Awiernik" }] }, { id: "p-dwunastnica", n: "dwunastnica", os: [[-19.9, -150.2, 1066.4], [-22.6, -147.2, 1066.5], [-25.2, -144.2, 1066.6], [-27.7, -141.1, 1066.6], [-29.7, -137.6, 1066.6], [-32.2, -134.5, 1066.6], [-34.9, -131.6, 1066.4], [-37.7, -128.8, 1066], [-40.5, -126.1, 1065], [-43.1, -123.5, 1063.4], [-45.6, -121.3, 1061.2], [-47.8, -119.5, 1058.5], [-49.6, -117.9, 1055.3], [-50.9, -116.6, 1051.7], [-51.8, -115.7, 1047.9], [-52.4, -115.2, 1044], [-52.8, -115, 1040], [-53.2, -114.9, 1036], [-53.5, -115, 1032], [-53.6, -115.2, 1028], [-53.5, -115.7, 1024.1], [-53.2, -116.3, 1020.1], [-52.7, -117.1, 1016.2], [-51.8, -118.3, 1012.5], [-50.4, -119.9, 1009.2], [-48.4, -121.6, 1006.1], [-46.1, -123.1, 1003.3], [-43.4, -124.6, 1000.7], [-40.4, -126.1, 998.6], [-36.9, -127.7, 997.3], [-33.4, -129.4, 996.7], [-29.8, -131.2, 996.7], [-26.2, -132.9, 996.9], [-22.5, -134.4, 997.5], [-18.8, -135.6, 998.4], [-15, -136.6, 999.3], [-11.3, -137.3, 1000.4], [-7.7, -138, 1002], [-4.4, -138.5, 1004.2], [-1.5, -138.9, 1007], [0.9, -139.3, 1010.1], [2.9, -139.6, 1013.5], [4.8, -139.8, 1017.1], [6.8, -139.7, 1020.5], [9, -139.6, 1023.9], [11.6, -139.6, 1026.9], [14.7, -139.6, 1029.4], [18.6, -139.5, 1030.4], [22.5, -139.3, 1030], [25.6, -139.1, 1027.5], [28.2, -139, 1024.5]], r: [7, 9.6, 12, 13.3, 13.5, 13.1, 12.4, 11.8, 11.4, 11.1, 11.2, 11.2, 11.1, 10.9, 10.9, 11, 11.2, 11.5, 11.8, 11.8, 11.7, 11.5, 11.3, 11.3, 11.5, 11.7, 11.9, 11.9, 11.7, 11.4, 11.1, 11, 11.1, 11.2, 11.3, 11.2, 11, 10.6, 10.3, 10.2, 10.2, 10.3, 10.4, 10.4, 10.2, 9.9, 9.6, 9.5, 9.5, 9.7, 9.8], laczy: ["p-zoladek", "p-jelito-czcze"], punkty: [{ s: 0, id: "p-odzwiernik", n: "od\u017Awiernik" }, { s: 0.06, id: "p-opuszka", n: "opuszka" }, { s: 0.215, id: "p-zgiecie-dwunastnicy-gorne", n: "zgi\u0119cie g\xF3rne" }, { s: 0.295, id: "p-brodawka-dwunastnicy-mniejsza", n: "brodawka mniejsza" }, { s: 0.42, id: "p-brodawka-dwunastnicy-wieksza", n: "brodawka wi\u0119ksza", x: [-48.5, -117, 1020] }, { s: 0.51, id: "p-zgiecie-dwunastnicy-dolne", n: "zgi\u0119cie dolne" }, { s: 1, id: "p-zgiecie-dwunastniczo-czcze", n: "zgi\u0119cie dwunastniczo-czcze" }], uwaga: "w modelu 19 cm (Bochenek 25\u201330 cm)" }, { id: "p-jelito-czcze", n: "jelito czcze", os: [[25.8, -139.2, 1027.4], [28.8, -139, 1022.4], [29.2, -138.6, 1016.4], [28.3, -136.5, 1011], [26.8, -133.6, 1005.9], [25.2, -130.4, 1001.1], [25.3, -125.3, 998.4], [27.5, -119.8, 997.9], [31.2, -115.3, 999.3], [35.5, -112.5, 1002.3], [39.6, -111.9, 1006.5], [43.1, -113.9, 1010.8], [46, -117.9, 1014.2], [49.1, -122.9, 1015.2], [52.8, -127.3, 1013.6], [57, -130.8, 1011.1], [61.6, -133.8, 1008.8], [66.1, -136.5, 1005.9], [70, -138.7, 1001.9], [72.8, -139.3, 996.8], [71.9, -136.7, 991.7], [68.6, -133.3, 988.1], [64.3, -129.7, 985.9], [59.3, -126.7, 985], [53.6, -125.6, 986.1], [49, -128.3, 988.5], [46.7, -133.2, 990.9], [46.8, -139, 992.3], [49, -144.4, 991.8], [52.6, -148.3, 989], [56.7, -150.6, 985.4], [61.4, -151.4, 981.7], [66.1, -150.8, 978], [70.5, -149, 974.5], [74, -145.7, 971], [74.7, -140.8, 967.9], [72.2, -135.9, 965.6], [68.4, -131.6, 963.8], [64, -127.7, 962.3], [59.3, -124.1, 961.7], [54.2, -121, 962.1], [48.9, -118.8, 963.7], [43.5, -117.8, 966.1], [38.3, -118.4, 968.8], [33.5, -120.7, 971.6], [29.5, -124.5, 973.8], [26.7, -129.5, 975.6], [25.6, -135.1, 977.2], [26.2, -140.7, 979.2], [28.2, -146, 981.1], [30.6, -151.5, 981.8], [32.5, -156.9, 980.4], [33.2, -161.4, 976.7], [32.1, -164.3, 971.6], [29.2, -165.3, 966.5], [25.3, -163.9, 962.4], [21.7, -160.3, 959.2], [19.6, -155.4, 956.6], [19.7, -149.9, 954.3], [22.3, -144.7, 953], [26.5, -140.6, 953.3], [31.7, -138.4, 955.1], [36.8, -138.6, 958.1], [41.1, -141.1, 961.4], [44.6, -145.4, 963.6], [48.1, -150.2, 963.4], [52.2, -153.9, 961.3], [56.9, -155.1, 957.9], [61.2, -153.5, 954.1], [64, -149.8, 950.5], [65.5, -145.1, 947.1], [67.3, -140.3, 944], [71.4, -136.4, 942.4], [77.1, -135.2, 943.3], [82.6, -135.5, 945.6], [88, -136.2, 948.2], [93.8, -136.9, 949.2], [99.3, -137.3, 947], [103.1, -137.4, 942.5], [104.4, -137.6, 936.7], [102.5, -138.2, 931.2], [98.2, -138.9, 927.1], [93, -139.5, 924.4], [87.3, -140.3, 922.6], [81.6, -141.9, 921.6], [76.4, -144.8, 920.8], [71.5, -148.1, 920.2], [66.6, -151.5, 920.7], [62.3, -154.4, 923.7], [58.4, -155.8, 927.9], [54, -154.4, 931.6], [49.6, -151.8, 934.9], [45.2, -151.5, 938.7], [41.3, -154.6, 941.9], [37.8, -159.3, 943.1], [33.8, -163.6, 942.1], [28.8, -166.5, 940.3], [23.4, -168.7, 938.9], [17.9, -170, 937], [12.6, -170.2, 934.3], [7.9, -168.5, 931.1], [4.3, -164.6, 928.4], [0.8, -160, 927], [-3.7, -156.1, 927.4], [-9.2, -155.3, 929.2], [-13.9, -158.2, 931.4], [-17.3, -162.2, 934.3], [-18.9, -165.7, 938.7], [-18.1, -167.9, 944.2], [-14.9, -168.6, 949.2], [-10.6, -167.1, 953], [-6.5, -164, 956.1], [-2.6, -162.7, 960.2], [0.2, -165.5, 964.6], [3.2, -168, 969.1], [6.9, -167.6, 973.7], [9.9, -165, 978.2], [10.5, -161.7, 983], [8.5, -158.4, 987.6], [4.2, -155.8, 990.7], [-1.6, -154.9, 991.7], [-7.6, -155.1, 991.3], [-13.3, -156.5, 990.6], [-18.6, -159.3, 990.1], [-23.7, -162.1, 988.5], [-28.2, -163.7, 985], [-31.4, -164.1, 980], [-33.1, -163.6, 974.3], [-32.9, -161.9, 968.5], [-30.4, -158.8, 964.1], [-27.3, -154.4, 961.7], [-24.5, -149.2, 961.4], [-23.4, -143.6, 963], [-24.9, -138.5, 965.6], [-29, -134.8, 967.9], [-34.5, -133, 969.2], [-40.4, -133.7, 969.6], [-45.5, -136.6, 969.7], [-49.5, -141.1, 970.5], [-52.4, -146, 972.4]], r: [9.2, 9.8, 10.1, 10.2, 10.4, 10.7, 11.1, 11.1, 10.7, 10.3, 10.2, 10.4, 10.7, 10.7, 10.5, 10.2, 10.1, 10.3, 10.6, 11, 11.1, 11, 10.8, 10.5, 10.4, 10.5, 10.7, 10.9, 10.9, 10.7, 10.3, 10.1, 10, 10.2, 10.6, 10.9, 10.9, 10.7, 10.4, 10.5, 10.8, 11.1, 11.1, 10.6, 10.3, 10.3, 10.6, 10.7, 10.4, 10, 10, 10.4, 10.7, 10.7, 10.4, 10.3, 10.6, 11, 11.1, 10.8, 10.4, 10.3, 10.4, 10.6, 10.7, 10.5, 10.1, 9.9, 9.9, 10.1, 10.5, 10.7, 10.8, 10.7, 10.5, 10.3, 10.3, 10.5, 10.7, 10.8, 10.7, 10.5, 10.1, 9.8, 9.9, 10.1, 10.4, 10.5, 10.3, 10, 10.1, 10.4, 10.8, 10.8, 10.5, 10.2, 10.3, 10.6, 10.7, 10.3, 9.8, 9.8, 10.1, 10.4, 10.2, 9.9, 9.8, 10.1, 10.6, 10.7, 10.6, 10.3, 10.1, 10.2, 10.5, 10.6, 10.5, 10.2, 9.9, 9.7, 9.7, 9.9, 10.2, 10.4, 10.4, 10.3, 10.1, 10, 10.1, 10.3, 10.6, 10.7, 10.5, 10.2, 9.8, 9.7, 9.9, 10.2, 10.2, 10], laczy: ["p-dwunastnica", "p-jelito-krete"], punkty: [] }, { id: "p-jelito-krete", n: "jelito kr\u0119te", os: [[-53.5, -149.1, 974.5], [-53.6, -152.7, 979.2], [-51.6, -154, 984.7], [-49.1, -152.7, 989.9], [-48, -149.1, 994.5], [-50.4, -145.2, 998.3], [-54.6, -142.2, 1001.2], [-59.7, -139.4, 1002.7], [-65, -137.1, 1001.5], [-69.3, -136.5, 997.5], [-71.5, -136.3, 992], [-70.9, -134.4, 986.5], [-68, -130.6, 982.9], [-65, -126.3, 979.9], [-63.3, -122.6, 975.6], [-63.8, -121.7, 969.9], [-65.6, -124.3, 964.9], [-67.5, -128.6, 961.1], [-68.2, -133.5, 957.8], [-66, -138.1, 954.6], [-62, -141.5, 951.9], [-57.3, -144.7, 949.8], [-52.6, -148.1, 948.6], [-47.9, -151.5, 947.2], [-43.1, -153.6, 944.3], [-38.3, -152.6, 940.9], [-34, -149.1, 938.8], [-30.3, -144.4, 938.4], [-27.7, -139.2, 939.8], [-27.4, -133.9, 942.3], [-29.5, -129, 945], [-33, -124.8, 947.3], [-37.5, -121.2, 949.1], [-42.6, -118.1, 949.7], [-48.1, -115.9, 948.8], [-53.5, -115.5, 946.4], [-58.1, -117.4, 943.2], [-61.4, -121.1, 939.8], [-62.8, -125.5, 936], [-61.3, -129.9, 932.3], [-57.5, -133.6, 929.6], [-53, -136.8, 927.3], [-49, -139.9, 924.1], [-45.7, -143, 920.1], [-43.8, -145.1, 915], [-43.1, -146.3, 909.1], [-41.4, -148.2, 903.7], [-38.2, -151, 899.6], [-33.7, -154.6, 899.4], [-29.8, -157.5, 902.9], [-26.2, -159.7, 907.1], [-21.4, -161.8, 909.8], [-16.1, -163.1, 907.9], [-12.8, -163, 902.9], [-9.7, -162.2, 897.8], [-4.8, -161.8, 894.6], [0.9, -162.4, 895.7], [5.2, -163.6, 899.6], [8.9, -165.3, 904], [13.3, -166.9, 907.8], [18.2, -167.6, 911.2], [23.2, -167.2, 914.4], [28.5, -165.7, 916.6], [33.3, -162.3, 917.5], [35.8, -156.9, 917.4], [36.4, -151, 917.2], [36.1, -145, 916.7], [35.9, -139.3, 914.9], [36.7, -134.6, 911.4], [38.9, -131.4, 906.8], [42.7, -130.1, 902.4], [47.6, -130.9, 899.3], [52.8, -133.5, 898], [57.6, -137.1, 897.9], [62.3, -140.8, 897.9], [67.6, -143.6, 897.8], [73.5, -144.6, 898.2], [79.5, -144.3, 898.3], [85.3, -143.6, 897.1], [90.7, -142.8, 894.7], [95.8, -141.9, 891.7], [100.6, -140.8, 888.2], [104.8, -139.6, 884.2], [107.6, -138.7, 879], [107.7, -138.3, 873], [106, -137.9, 867.3], [103.1, -137.6, 862.1], [99.3, -137.4, 857.5], [94.8, -137.5, 853.5], [89.7, -138.2, 850.5], [84, -139.6, 849.4], [78.7, -141.8, 850.9], [74.3, -144, 854.3], [70.4, -146, 858.4], [66.7, -147.7, 862.8], [63, -149, 867.3], [59.3, -149.5, 872], [55, -149, 876.2], [50, -149, 879.3], [45.1, -151.8, 881.2], [40.4, -155.5, 881.9], [35.2, -158.1, 883.1], [30.3, -158.9, 886.3], [27, -157.4, 890.9], [24.9, -153.7, 895.1], [22.5, -149, 897.7], [19.1, -144.1, 897.7], [15.4, -140.3, 895.1], [11.7, -138.6, 890.8], [8.6, -139.8, 885.9], [6.4, -143.2, 881.5], [4.1, -147.5, 878], [0.1, -151, 875.5], [-5.5, -152.7, 874.4], [-11.5, -152.5, 874.8], [-16.7, -150.7, 877], [-20, -147.2, 880.5], [-21.7, -142.7, 884], [-23.5, -137.9, 887.1], [-26.6, -133.6, 889.8], [-31, -130.3, 892.1], [-36.6, -128.6, 893.3], [-42.5, -128.8, 893], [-47.9, -130.7, 891.4], [-52.2, -133.6, 888.4], [-54.2, -136.5, 883.7], [-53.8, -138.7, 878.2], [-51.1, -140.5, 873.1], [-46.6, -141.9, 869.6], [-41.1, -141.6, 867.4], [-36.3, -138.4, 866.3], [-32.7, -133.9, 864.7], [-29.8, -130.1, 861.2], [-27.5, -129.8, 855.8], [-25.4, -132.8, 851.1], [-22.6, -137.2, 848.4], [-18.4, -141.4, 848.5], [-13.5, -143.6, 850.8], [-8.5, -143.2, 853.9], [-4.5, -139.9, 857], [-1.1, -135.6, 859.3], [3, -131.4, 859.5], [7.7, -129.7, 856.6], [11.7, -131.2, 852.4], [15.2, -134.5, 848.9], [19, -138.9, 847.7], [22.7, -142.8, 850.1], [26.1, -145.6, 854.1], [30.2, -147.8, 857.9], [35.9, -148.8, 859.2], [41.3, -148.5, 857], [45.6, -147.5, 853], [49.2, -146, 848.4], [52.2, -144.3, 843.5], [54.4, -142.3, 838.3], [54.3, -140.3, 832.8], [50.8, -139.2, 828.1], [45.5, -138.7, 825.6], [39.5, -138.2, 825.3], [34, -136.3, 826.3], [30.1, -131.9, 826.3], [27.2, -127, 824.4], [23.6, -123.3, 821.4], [18.5, -122.8, 818.7], [13.5, -125.8, 817.9], [9.2, -129.5, 819.6], [5.3, -132.3, 823.1], [1.5, -133.7, 827.5], [-1.9, -132.6, 832.2], [-4.5, -129, 836.2], [-7.4, -124.3, 838.4], [-11.2, -119.8, 838], [-15.1, -116.3, 835], [-18.4, -113.8, 830.8], [-21.8, -111.4, 826.4], [-25.8, -108.5, 823.1], [-30, -104.5, 821.9], [-33.9, -100.1, 823.1], [-37.3, -96.8, 826.7], [-40, -96.1, 831.9], [-41.6, -98, 837.3], [-42.1, -102, 841.7], [-41.6, -107.5, 843.7], [-40.8, -113.3, 842.6], [-41, -118.2, 839.3], [-43, -122.3, 835.4], [-47.3, -125.6, 832.9], [-52.6, -128.1, 833.2], [-57.4, -129.6, 836.4], [-60.6, -130.4, 841.4], [-62.6, -130.9, 847], [-64.8, -130.9, 852.5], [-68.2, -130.2, 857.4], [-71.2, -128.5, 862.3], [-71.8, -125.9, 867.6], [-69.5, -122.7, 872], [-65.9, -119.2, 875.3], [-62, -115.6, 878], [-58.1, -112, 880.9], [-54.3, -108.9, 884.3], [-50.7, -106.8, 888.6], [-47.8, -106.1, 893.8], [-46.7, -107.5, 899.5], [-48.1, -110.6, 904.3], [-51.6, -114.2, 907.5], [-56.5, -117.2, 909.3], [-62.1, -118.1, 911], [-67, -115.9, 913.5], [-70.6, -113.1, 917.3], [-73.3, -111.7, 922.4]], r: [9.7, 9.6, 9.9, 10.3, 10.5, 10.2, 9.9, 10, 10.4, 10.6, 10.3, 9.8, 9.7, 9.9, 10.1, 10, 9.7, 9.4, 9.5, 9.9, 10.2, 10.2, 10, 9.8, 9.8, 10, 10.3, 10.4, 10.3, 10, 9.6, 9.4, 9.4, 9.6, 9.8, 9.9, 9.9, 9.7, 9.5, 9.5, 9.6, 9.9, 10.2, 10.3, 10.1, 9.7, 9.5, 9.5, 9.8, 9.9, 9.7, 9.3, 9.1, 9.3, 9.7, 9.8, 9.5, 9.3, 9.5, 9.9, 10.1, 9.9, 9.5, 9.4, 9.7, 9.9, 9.7, 9.3, 9, 9.1, 9.3, 9.6, 9.6, 9.4, 9.2, 9.2, 9.4, 9.7, 9.9, 10, 9.8, 9.5, 9.3, 9.1, 9.1, 9.3, 9.5, 9.5, 9.4, 9.1, 8.9, 9, 9.2, 9.6, 9.8, 9.7, 9.4, 9.2, 9.3, 9.6, 9.7, 9.5, 9, 8.8, 9, 9.3, 9.3, 9, 8.8, 9, 9.4, 9.6, 9.4, 9.1, 9.2, 9.5, 9.7, 9.6, 9.2, 8.9, 8.8, 9, 9.2, 9.3, 9.1, 8.9, 8.7, 8.8, 9, 9.3, 9.5, 9.6, 9.4, 9.2, 9, 8.9, 9, 9.2, 9.3, 9.2, 9, 8.7, 8.5, 8.7, 9, 9.3, 9.3, 9, 8.8, 9, 9.3, 9.5, 9.3, 8.9, 8.7, 8.9, 9.1, 9, 8.6, 8.4, 8.6, 9, 9.1, 8.9, 8.7, 8.7, 9, 9.3, 9.3, 9.1, 8.8, 8.7, 8.8, 8.9, 9, 8.9, 8.7, 8.4, 8.3, 8.4, 8.6, 8.9, 9.1, 9.1, 9, 8.8, 8.7, 8.7, 8.8, 9, 9.1, 8.9, 8.5, 8.3, 8.3, 8.5, 8.8, 8.8, 8.5, 8.4, 8.5, 8.9, 9.1, 8.9, 8.6, 8.5, 8.8, 9, 8.8, 8.4], laczy: ["p-jelito-czcze", "p-jelito-slepe"], punkty: [] }] };
 
   // tory/tor_watroba.json
-  var tor_watroba_default = { opis: "mm atlasu, kolejno\u015B\u0107 zgodna z pr\u0105dem \u017C\xF3\u0142ci", tory: [{ id: "p-z-wewnatrzwatrobowe", n: "przewody \u017C\xF3\u0142ciowe wewn\u0105trzw\u0105trobowe i ga\u0142\u0105\u017A prawa", os: [[-59.38, -149.27, 1128.17], [-58.07, -149.07, 1126.68], [-56.77, -148.89, 1125.17], [-55.47, -148.74, 1123.66], [-54.15, -148.64, 1122.15], [-52.81, -148.6, 1120.67], [-51.4, -148.6, 1119.25], [-49.96, -148.63, 1117.87], [-48.47, -148.7, 1116.53], [-46.91, -148.84, 1115.29], [-45.29, -148.95, 1114.13], [-43.62, -149.05, 1113.03], [-41.86, -149.15, 1112.09], [-40.08, -149.2, 1111.18], [-38.27, -149.17, 1110.32], [-36.48, -148.91, 1109.49], [-34.68, -148.5, 1108.7], [-32.9, -147.95, 1108], [-31.13, -147.19, 1107.47], [-29.4, -146.3, 1107], [-26.8, -148.3, 1107.1], [-24, -148, 1105]], r: [0.112, 0.154, 0.196, 0.238, 0.28, 0.364, 0.448, 0.532, 0.616, 0.7, 0.753, 0.807, 0.86, 0.913, 0.967, 1.02, 1.07, 1.12, 1.17, 1.22, 1.55, 1.62], dl: 44.8, odnogi: [{ x: [-43.65, -149.05, 1113.05], kier: [-0.961, -0.122, -0.25], r: 0.69 }, { x: [-50.65, -148.6, 1118.5], kier: [-0.299, 0.612, 0.733], r: 0.79 }, { x: [-56.45, -148.85, 1124.8], kier: [-0.903, 0.331, 0.273], r: 0.46 }] }, { id: "p-z-przewod-watrobowy", n: "przew\xF3d w\u0105trobowy wsp\xF3lny", os: [[-24, -148, 1105], [-24.7, -147.1, 1101.1], [-25.3, -145.9, 1097.2], [-25.7, -144.6, 1093.4], [-26.1, -142.9, 1089.7], [-26.4, -141, 1086.2], [-26.6, -138.6, 1082.9], [-26.6, -136, 1079.8]], r: [1.78, 1.76, 1.73, 1.71, 1.73, 1.77, 1.93, 2.12], dl: 28.4 }, { id: "p-z-przewod-zolciowy", n: "przew\xF3d \u017C\xF3\u0142ciowy wsp\xF3lny", os: [[-26.6, -136, 1079.8], [-26.6, -133, 1077], [-26.6, -129.8, 1074.5], [-26.8, -126.4, 1072.3], [-27, -123, 1070.1], [-27.3, -119.7, 1067.8], [-27.6, -116.7, 1065], [-28, -114.3, 1061.8], [-28.4, -112.5, 1058.1], [-29, -111.6, 1054.2], [-29.7, -111.6, 1050.2], [-30.8, -111.8, 1046.3], [-32.1, -112.4, 1042.5], [-33.8, -113.3, 1038.9], [-35.7, -114.4, 1035.5], [-37.9, -115.3, 1032.2], [-40.3, -116, 1029], [-43, -116.5, 1026], [-45.7, -116.8, 1022.9], [-48.5, -117, 1020]], r: [2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.11, 2.09, 2.03, 1.97, 1.81, 1.68, 1.75, 1.95, 1.25], dl: 77.3, punkty: [{ s: 0.101, id: "p-z-cz-naddwunastnicza", n: "cz\u0119\u015B\u0107 naddwunastnicza" }, { s: 0.318, id: "p-z-cz-zadwunastnicza", n: "cz\u0119\u015B\u0107 zadwunastnicza" }, { s: 0.423, id: "p-z-faldy-podluzne", n: "fa\u0142dy pod\u0142u\u017Cne przewodu \u017C\xF3\u0142ciowego wsp\xF3lnego" }, { s: 0.646, id: "p-z-cz-trzustkowa", n: "cz\u0119\u015B\u0107 trzustkowa" }, { s: 0.939, id: "p-z-cz-srodscienna", n: "cz\u0119\u015B\u0107 \u015Br\xF3d\u015Bcienna" }, { s: 0.939, id: "p-z-zwieracz-oddiego", n: "zwieracz Oddiego" }, { s: 0.975, id: "p-z-uchylek-vatera", n: "uchy\u0142ek Vatera" }, { s: 1, id: "p-brodawka-dwunastnicy-wieksza", n: "brodawka dwunastnicy wi\u0119ksza" }] }, { id: "p-pecherzyk-zolciowy", n: "p\u0119cherzyk \u017C\xF3\u0142ciowy", os: [[-54.5, -196, 1046], [-54.3, -192.4, 1047.8], [-54, -188.8, 1049.6], [-53.7, -185.2, 1051.5], [-53.3, -181.6, 1053.3], [-53, -178.1, 1055.2], [-52.5, -174.6, 1057.1], [-52.1, -171.1, 1059.1], [-51.6, -167.6, 1061.1], [-51, -164.2, 1063.3], [-50.4, -160.9, 1065.5], [-49.8, -157.6, 1067.7], [-49, -154.4, 1070], [-48.1, -151.2, 1072.4], [-47.1, -148.2, 1074.9], [-45.8, -145.2, 1077.3], [-44.4, -142.3, 1079.8], [-42.6, -139.6, 1082.2], [-40.5, -137.2, 1084.7], [-37.9, -135.8, 1087.3], [-34.7, -136.4, 1089.5], [-31, -136, 1089.5]], r: [6.75, 9.48, 12.11, 13.16, 14.19, 15.13, 15.24, 15.35, 15.46, 14.93, 14.25, 13.56, 12.51, 11.26, 10, 8.75, 7.49, 6.32, 5.21, 4.16, 3.15, 2.07], dl: 84.4, punkty: [{ s: 0.074, id: "p-pz-dno", n: "dno" }, { s: 0.421, id: "p-pz-trzon", n: "trzon" }, { s: 0.778, id: "p-pz-szyjka", n: "szyjka" }, { s: 0.823, id: "p-pz-fald-szyjki", n: "fa\u0142d szyjki p\u0119cherzyka" }] }, { id: "p-z-przewod-pecherzykowy", n: "przew\xF3d p\u0119cherzykowy", os: [[-31, -136, 1089.5], [-31.9, -137.1, 1093.3], [-32.3, -139.8, 1096.2], [-31.6, -143.4, 1095.5], [-31, -144.6, 1091.6], [-30.7, -143.6, 1087.7], [-30, -141.7, 1084.2], [-28.6, -139.2, 1081.2], [-26.6, -136, 1079.8]], r: [1.78, 1.43, 1.31, 1.27, 1.23, 1.26, 1.26, 1.23, 1.27], dl: 32.2 }, { id: "p-z-galaz-lewa", n: "przew\xF3d w\u0105trobowy lewy", os: [[-24, -148, 1105], [-21.5, -149.8, 1107.5], [-18.6, -151.2, 1109.8], [-15.5, -152.2, 1112], [-12.5, -153.1, 1114.4], [-9.5, -153.9, 1116.9]], r: [1.62, 1.52, 1.46, 1.41, 1.38, 1.36], dl: 19.8 }, { id: "p-t-przewod-trzustkowy", n: "przew\xF3d trzustkowy \u2013 ostatni odcinek", os: [[-33.6, -127, 1027.8], [-35.9, -124.8, 1025.2], [-38.3, -122.5, 1022.9], [-41.4, -120.7, 1021], [-44.8, -119, 1019.7], [-48.5, -117.4, 1019.3]], r: [1.57, 1.5, 1.42, 1.26, 1.1, 0.94], dl: 20.3 }] };
+  var tor_watroba_default = { opis: "mm atlasu, kolejno\u015B\u0107 zgodna z pr\u0105dem \u017C\xF3\u0142ci", tory: [{ id: "p-z-wewnatrzwatrobowe", n: "przewody \u017C\xF3\u0142ciowe wewn\u0105trzw\u0105trobowe i ga\u0142\u0105\u017A prawa", os: [[-46.91, -148.84, 1115.29], [-45.91, -148.91, 1114.54], [-44.87, -148.98, 1113.85], [-43.83, -149.04, 1113.17], [-42.74, -149.1, 1112.56], [-41.64, -149.17, 1111.97], [-40.53, -149.2, 1111.4], [-39.4, -149.2, 1110.86], [-38.27, -149.17, 1110.32], [-37.15, -149.01, 1109.8], [-36.03, -148.84, 1109.28], [-34.91, -148.56, 1108.8], [-33.79, -148.25, 1108.33], [-32.68, -147.86, 1107.93], [-31.57, -147.39, 1107.6], [-30.48, -146.86, 1107.29], [-29.4, -146.3, 1107], [-26.8, -148.3, 1107.1], [-24, -148, 1105]], r: [0.112, 0.155, 0.198, 0.241, 0.31, 0.385, 0.46, 0.535, 0.617, 0.7, 0.783, 0.867, 0.95, 1.018, 1.085, 1.152, 1.22, 1.55, 1.62], dl: 26.8, odnogi: [{ x: [-43.65, -149.05, 1113.05], kier: [-0.961, -0.122, -0.25], r: 0.69 }] }, { id: "p-z-przewod-watrobowy", n: "przew\xF3d w\u0105trobowy wsp\xF3lny", os: [[-24, -148, 1105], [-24.7, -147.1, 1101.1], [-25.3, -145.9, 1097.2], [-25.7, -144.6, 1093.4], [-26.1, -142.9, 1089.7], [-26.4, -141, 1086.2], [-26.6, -138.6, 1082.9], [-26.6, -136, 1079.8]], r: [1.78, 1.76, 1.73, 1.71, 1.73, 1.77, 1.93, 2.12], dl: 28.4 }, { id: "p-z-przewod-zolciowy", n: "przew\xF3d \u017C\xF3\u0142ciowy wsp\xF3lny", os: [[-26.6, -136, 1079.8], [-26.6, -133, 1077], [-26.6, -129.8, 1074.5], [-26.8, -126.4, 1072.3], [-27, -123, 1070.1], [-27.3, -119.7, 1067.8], [-27.6, -116.7, 1065], [-28, -114.3, 1061.8], [-28.4, -112.5, 1058.1], [-29, -111.6, 1054.2], [-29.7, -111.6, 1050.2], [-30.8, -111.8, 1046.3], [-32.1, -112.4, 1042.5], [-33.8, -113.3, 1038.9], [-35.7, -114.4, 1035.5], [-37.9, -115.3, 1032.2], [-40.3, -116, 1029], [-43, -116.5, 1026], [-45.7, -116.8, 1022.9], [-48.5, -117, 1020]], r: [2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.12, 2.11, 2.09, 2.03, 1.97, 1.81, 1.68, 1.75, 1.95, 1.25], dl: 77.3, punkty: [{ s: 0.101, id: "p-z-cz-naddwunastnicza", n: "cz\u0119\u015B\u0107 naddwunastnicza" }, { s: 0.318, id: "p-z-cz-zadwunastnicza", n: "cz\u0119\u015B\u0107 zadwunastnicza" }, { s: 0.423, id: "p-z-faldy-podluzne", n: "fa\u0142dy pod\u0142u\u017Cne przewodu \u017C\xF3\u0142ciowego wsp\xF3lnego" }, { s: 0.646, id: "p-z-cz-trzustkowa", n: "cz\u0119\u015B\u0107 trzustkowa" }, { s: 0.939, id: "p-z-cz-srodscienna", n: "cz\u0119\u015B\u0107 \u015Br\xF3d\u015Bcienna" }, { s: 0.939, id: "p-z-zwieracz-oddiego", n: "zwieracz Oddiego" }, { s: 0.975, id: "p-z-uchylek-vatera", n: "uchy\u0142ek Vatera" }, { s: 1, id: "p-brodawka-dwunastnicy-wieksza", n: "brodawka dwunastnicy wi\u0119ksza" }] }, { id: "p-pecherzyk-zolciowy", n: "p\u0119cherzyk \u017C\xF3\u0142ciowy", os: [[-54.5, -196, 1046], [-54.3, -192.4, 1047.8], [-54, -188.8, 1049.6], [-53.7, -185.2, 1051.5], [-53.3, -181.6, 1053.3], [-53, -178.1, 1055.2], [-52.5, -174.6, 1057.1], [-52.1, -171.1, 1059.1], [-51.6, -167.6, 1061.1], [-51, -164.2, 1063.3], [-50.4, -160.9, 1065.5], [-49.8, -157.6, 1067.7], [-49, -154.4, 1070], [-48.1, -151.2, 1072.4], [-47.1, -148.2, 1074.9], [-45.8, -145.2, 1077.3], [-44.4, -142.3, 1079.8], [-42.6, -139.6, 1082.2], [-40.5, -137.2, 1084.7], [-37.9, -135.8, 1087.3], [-34.7, -136.4, 1089.5], [-31, -136, 1089.5]], r: [6.75, 9.48, 12.11, 13.16, 14.19, 15.13, 15.24, 15.35, 15.46, 14.93, 14.25, 13.56, 12.51, 11.26, 10, 8.75, 7.49, 6.32, 5.21, 4.16, 3.15, 2.07], dl: 84.4, punkty: [{ s: 0.074, id: "p-pz-dno", n: "dno" }, { s: 0.421, id: "p-pz-trzon", n: "trzon" }, { s: 0.778, id: "p-pz-szyjka", n: "szyjka" }, { s: 0.823, id: "p-pz-fald-szyjki", n: "fa\u0142d szyjki p\u0119cherzyka" }] }, { id: "p-z-przewod-pecherzykowy", n: "przew\xF3d p\u0119cherzykowy", os: [[-31, -136, 1089.5], [-31.9, -137.1, 1093.3], [-32.3, -139.8, 1096.2], [-31.6, -143.4, 1095.5], [-31, -144.6, 1091.6], [-30.7, -143.6, 1087.7], [-30, -141.7, 1084.2], [-28.6, -139.2, 1081.2], [-26.6, -136, 1079.8]], r: [1.78, 1.43, 1.31, 1.27, 1.23, 1.26, 1.26, 1.23, 1.27], dl: 32.2 }, { id: "p-z-galaz-lewa", n: "przew\xF3d w\u0105trobowy lewy", os: [[-24, -148, 1105], [-21.5, -149.8, 1107.5], [-18.6, -151.2, 1109.8], [-15.5, -152.2, 1112], [-12.5, -153.1, 1114.4], [-9.5, -153.9, 1116.9]], r: [1.62, 1.52, 1.46, 1.41, 1.38, 1.36], dl: 19.8 }, { id: "p-t-przewod-trzustkowy", n: "przew\xF3d trzustkowy \u2013 ostatni odcinek", os: [[-33.6, -127, 1027.8], [-35.9, -124.8, 1025.2], [-38.3, -122.5, 1022.9], [-41.4, -120.7, 1021], [-44.8, -119, 1019.7], [-48.5, -117.4, 1019.3]], r: [1.57, 1.5, 1.42, 1.26, 1.1, 0.94], dl: 20.3 }] };
 
   // podglad/watroba_karty.js
-  var N2 = ["k-16-banka", "k-16-bilirubina", "k-16-bilirubina-droga", "k-16-cck", "k-16-chlonka", "k-16-cholangiocyty", "k-16-drogi-zolciowe", "k-16-glikogen", "k-16-golgi", "k-16-gronko", "k-16-gwiazdziste", "k-16-hepatocyt-wnetrze", "k-16-hepatocyty", "k-16-hering", "k-16-jadra", "k-16-kamica", "k-16-kanalik-zolciowy", "k-16-kierunek-krwi", "k-16-komorki-macierzyste", "k-16-krew-watroby", "k-16-kupffer", "k-16-marskosc", "k-16-miedzyplacikowe", "k-16-mitochondria", "k-16-obwodki-zamykajace", "k-16-pecherzyk", "k-16-pecherzyk-nablonek", "k-16-pecherzyk-sciana", "k-16-peroksysomy", "k-16-placik", "k-16-placik-czynnosciowy", "k-16-prad-zolci", "k-16-przestrzen-dissego", "k-16-przestrzen-wrotna", "k-16-przewod-pecherzykowy", "k-16-przewod-zolciowy", "k-16-przewod-zolciowy-mp", "k-16-przewody-lacza-sie", "k-16-przewody-warstwy", "k-16-rak-watroby", "k-16-regeneracja", "k-16-rer", "k-16-ser", "k-16-siateczkowe", "k-16-sklad-zolci", "k-16-srodblonek-okienka", "k-16-stluszczenie", "k-16-strefa-1", "k-16-strefa-2", "k-16-strefa-3", "k-16-tetnica-miedzyplacikowa", "k-16-triada", "k-16-witamina-a", "k-16-wymiana", "k-16-zageszczanie", "k-16-zatoki", "k-16-zoltaczka", "k-16-zwieracz", "k-16-zwloknienie", "k-16-zyla-miedzyplacikowa", "k-16-zyla-srodkowa", "k-16-zyla-wrotna-mp"];
+  var N2 = ["k-16-banka", "k-16-bilirubina", "k-16-bilirubina-droga", "k-16-cck", "k-16-chlonka", "k-16-cholangiocyty", "k-16-drogi-zolciowe", "k-16-glikogen", "k-16-golgi", "k-16-gronko", "k-16-gwiazdziste", "k-16-hepatocyt-wnetrze", "k-16-hepatocyty", "k-16-hering", "k-16-jadra", "k-16-kamica", "k-16-kanalik-zolciowy", "k-16-kierunek-krwi", "k-16-komorki-macierzyste", "k-16-krew-watroby", "k-16-kupffer", "k-16-marskosc", "k-16-miedzyplacikowe", "k-16-mitochondria", "k-16-naczynia-blaszki", "k-16-obwodki-zamykajace", "k-16-pecherzyk", "k-16-pecherzyk-mikrokosmki", "k-16-pecherzyk-nablonek", "k-16-pecherzyk-sciana", "k-16-peroksysomy", "k-16-placik", "k-16-placik-czynnosciowy", "k-16-pompy-sodowe", "k-16-prad-zolci", "k-16-przestrzen-dissego", "k-16-przestrzen-wrotna", "k-16-przestrzenie-miedzykomorkowe", "k-16-przewod-pecherzykowy", "k-16-przewod-zolciowy", "k-16-przewod-zolciowy-mp", "k-16-przewody-lacza-sie", "k-16-przewody-warstwy", "k-16-rak-watroby", "k-16-regeneracja", "k-16-rer", "k-16-ser", "k-16-siateczkowe", "k-16-sklad-zolci", "k-16-srodblonek-okienka", "k-16-stluszczenie", "k-16-strefa-1", "k-16-strefa-2", "k-16-strefa-3", "k-16-tetnica-miedzyplacikowa", "k-16-triada", "k-16-witamina-a", "k-16-wymiana", "k-16-zageszczanie", "k-16-zatoki", "k-16-zoltaczka", "k-16-zwieracz", "k-16-zwloknienie", "k-16-zyla-miedzyplacikowa", "k-16-zyla-srodkowa", "k-16-zyla-wrotna-mp"];
   var KARTY_ROBOCZE = N2.map((id) => ({ id, zr: "J", t: id.slice(5).replace(/-/g, " "), la: "", en: "", kr: "Miejsce na kart\u0119 z rozdzia\u0142u 16 (tre\u015B\u0107 w przygotowaniu).", wi: "", str: "360\u2013371" }));
 
   // maskotki/maskotka.js
@@ -59416,16 +59601,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
   var KOL2 = { futro: 16439200, jasne: 16775144, grzbiet: 15777148, konce: 16289118, lapki: 15643258, srodekUcha: 16564134, poduszki: 9065800, nos: 4860712, chusta: 2071699, chusta2: 16773590 };
   var TAU2 = Math.PI * 2;
-  var { sin: sin43, cos: cos44, abs: abs39, min: min43, max: max45, exp: exp32, sqrt: sqrt32, PI: PI37 } = Math;
+  var { sin: sin44, cos: cos45, abs: abs40, min: min44, max: max46, exp: exp33, sqrt: sqrt33, PI: PI38 } = Math;
   var og = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
   var mix = (a, b, t) => a + (b - a) * t;
   var gl2 = (a, b, x) => {
     const t = og((x - a) / (b - a));
     return t * t * (3 - 2 * t);
   };
-  var wsp = (dt, tau) => 1 - exp32(-dt / tau);
-  var dzwon = (x, s) => exp32(-x * x / (s * s));
-  var szum2 = (t, z = 0) => (sin43(t * 0.73 + z * 5.1) + sin43(t * 1.27 + z * 2.3) * 0.7 + sin43(t * 0.31 + z * 9.7)) / 2.7;
+  var wsp = (dt, tau) => 1 - exp33(-dt / tau);
+  var dzwon = (x, s) => exp33(-x * x / (s * s));
+  var szum2 = (t, z = 0) => (sin44(t * 0.73 + z * 5.1) + sin44(t * 1.27 + z * 2.3) * 0.7 + sin44(t * 0.31 + z * 9.7)) / 2.7;
   function losowe(z) {
     let s = z >>> 0;
     return () => {
@@ -59491,12 +59676,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     S.forEach(([a, b, c], sc) => {
       const b0 = Z4.ile;
       for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) {
-        const u = i / n * 2 - 1, v = j / n * 2 - 1, tu = Math.tan(u * PI37 / 4), tv = Math.tan(v * PI37 / 4);
+        const u = i / n * 2 - 1, v = j / n * 2 - 1, tu = Math.tan(u * PI38 / 4), tv = Math.tan(v * PI38 / 4);
         const d = norm([0, 1, 2].map((k) => a[k] + b[k] * tu + c[k] * tv)), p = f2(d);
-        const t1 = norm(kr5(d, abs39(d[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0])), t2 = kr5(d, t1), e2 = 0.04;
+        const t1 = norm(kr5(d, abs40(d[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0])), t2 = kr5(d, t1), e2 = 0.04;
         let N3 = norm(kr5(od(f2(norm(dod(d, t1, e2))), f2(norm(dod(d, t1, -e2)))), od(f2(norm(dod(d, t2, e2))), f2(norm(dod(d, t2, -e2))))));
         if (il(N3, d) < 0) N3 = N3.map((x) => -x);
-        wierz(Z4, p, N3, [(u * R2 * PI37 / 4 + sc * 0.137) / tile, (v * R2 * PI37 / 4 + sc * 0.31) / tile], w(p, N3, d));
+        wierz(Z4, p, N3, [(u * R2 * PI38 / 4 + sc * 0.137) / tile, (v * R2 * PI38 / 4 + sc * 0.31) / tile], w(p, N3, d));
       }
       const zwrot = il(kr5(b, c), a) > 0;
       for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
@@ -59506,13 +59691,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     });
   }
   function rura(Z4, nu, nv, P0, D, dlug, A, prof, w, tile = 0.42) {
-    const B = kr5(D, A), obw = max45(1, Math.round(TAU2 * max45(...prof(0.6)) / tile)), pk = (u, t) => {
+    const B = kr5(D, A), obw = max46(1, Math.round(TAU2 * max46(...prof(0.6)) / tile)), pk = (u, t) => {
       const [ra, rb, wyp2 = 0] = prof(t), c = dod(P0, D, t * dlug + wyp2);
-      return dod(dod(c, A, cos44(u) * ra), B, sin43(u) * rb);
+      return dod(dod(c, A, cos45(u) * ra), B, sin44(u) * rb);
     };
     const b0 = Z4.ile, T = (j) => {
       const x = j / nv;
-      return mix(x, 0.5 - 0.5 * cos44(PI37 * x), 0.72);
+      return mix(x, 0.5 - 0.5 * cos45(PI38 * x), 0.72);
     };
     for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) {
       const u = i / nu * TAU2, t = T(j), p = pk(u, t), e2 = 0.02;
@@ -59520,8 +59705,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (t < 4e-3) N3 = D.map((x) => -x);
       else if (t > 0.996) N3 = D.slice();
       else {
-        N3 = norm(kr5(od(pk(u + 0.05, t), pk(u - 0.05, t)), od(pk(u, min43(1, t + e2)), pk(u, max45(0, t - e2)))));
-        if (il(N3, dod(dod([0, 0, 0], A, cos44(u)), B, sin43(u))) < 0) N3 = N3.map((x) => -x);
+        N3 = norm(kr5(od(pk(u + 0.05, t), pk(u - 0.05, t)), od(pk(u, min44(1, t + e2)), pk(u, max46(0, t - e2)))));
+        if (il(N3, dod(dod([0, 0, 0], A, cos45(u)), B, sin44(u))) < 0) N3 = N3.map((x) => -x);
       }
       wierz(Z4, p, N3, [i / nu * obw, t * dlug / tile], w(p, N3, t, u));
     }
@@ -59533,17 +59718,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
   var lancuchWaga = (baza, n, t) => {
     const x = og(t * n - 0.5, 0, n - 1 - 1e-6), i = Math.floor(x);
-    return [baza + i, baza + min43(n - 1, i + 1), mix(x - i, gl2(0, 1, x - i), 0.5)];
+    return [baza + i, baza + min44(n - 1, i + 1), mix(x - i, gl2(0, 1, x - i), 0.5)];
   };
   function zbudujSiatki(THREE, J, KO) {
     const kol4 = (h) => {
       const c = new THREE.Color(h);
       return [c.r, c.g, c.b];
-    }, C11 = Object.fromEntries(Object.entries(KO).map(([k, v]) => [k, kol4(v)])), mk = (a, b, t) => a.map((x, i) => mix(x, b[i], og(t)));
+    }, C12 = Object.fromEntries(Object.entries(KO).map(([k, v]) => [k, kol4(v)])), mk = (a, b, t) => a.map((x, i) => mix(x, b[i], og(t)));
     const bryly = [[GC, GR4], [TC, TR2], [[0.1, 0.05, -0.05], [0.07, 0.05, 0.1]], [[-0.1, 0.05, -0.05], [0.07, 0.05, 0.1]]];
     const wBryle = (p, i) => {
       const [c, r] = bryly[i], q = Math.hypot((p[0] - c[0]) / r[0], (p[1] - c[1]) / r[1], (p[2] - c[2]) / r[2]);
-      return (q - 1) * min43(...r);
+      return (q - 1) * min44(...r);
     };
     const ao = (p, n, bez2) => {
       let o = 0;
@@ -59551,36 +59736,36 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const q = dod(p, n, d);
         let m = d;
         bryly.forEach((_, i) => {
-          if (i !== bez2) m = min43(m, wBryle(q, i));
+          if (i !== bez2) m = min44(m, wBryle(q, i));
         });
-        m = min43(m, q[1] + 0.03);
+        m = min44(m, q[1] + 0.03);
         o += w * og(1 - m / d);
       }
       return 1 - 0.75 * og(o);
     };
     const F2 = Zbior(), F22 = Zbior();
     const glowa = (d) => {
-      const pol = dzwon(abs39(d[0]) - 0.7, 0.42) * dzwon(d[1] + 0.42, 0.42) * gl2(0.75, -0.25, d[2]), pysk = d[2] < 0 ? dzwon(d[0], 0.27) * dzwon(d[1] + 0.36, 0.25) : 0;
-      const oczod = d[2] < 0 ? dzwon(abs39(d[0]) - 0.42, 0.24) * dzwon(d[1] + 0.02, 0.3) : 0, k = 1 + 0.115 * pol + 0.2 * pysk - 0.06 * oczod;
+      const pol = dzwon(abs40(d[0]) - 0.7, 0.42) * dzwon(d[1] + 0.42, 0.42) * gl2(0.75, -0.25, d[2]), pysk = d[2] < 0 ? dzwon(d[0], 0.27) * dzwon(d[1] + 0.36, 0.25) : 0;
+      const oczod = d[2] < 0 ? dzwon(abs40(d[0]) - 0.42, 0.24) * dzwon(d[1] + 0.02, 0.3) : 0, k = 1 + 0.115 * pol + 0.2 * pysk - 0.06 * oczod;
       return [GC[0] + d[0] * GR4[0] * k, GC[1] + d[1] * GR4[1] * (k - 0.05 * pol), GC[2] + d[2] * GR4[2] * k];
     };
     const powierzchnia = (x, y) => {
       let a = x / GR4[0], b = (y - GC[1]) / GR4[1], p;
       for (let i = 0; i < 9; i++) {
-        p = glowa([a, b, -sqrt32(max45(0.02, 1 - a * a - b * b))]);
+        p = glowa([a, b, -sqrt33(max46(0.02, 1 - a * a - b * b))]);
         a += (x - p[0]) / GR4[0] * 0.8;
         b += (y - p[1]) / GR4[1] * 0.8;
       }
       return p[2];
     };
     kula(F2, J.gl, 0.29, glowa, (p, n, d) => {
-      const pysk = d[2] < 0 ? dzwon(d[0], 0.42) * dzwon(d[1] + 0.36, 0.34) : 0, pol = dzwon(abs39(d[0]) - 0.72, 0.34) * dzwon(d[1] + 0.38, 0.4) * gl2(0.6, -0.1, d[2]);
-      const okoD = min43(...[-1, 1].map((s) => Math.hypot((p[0] - s * OKO.x) / 0.1, (p[1] - OKO.y) / 0.115))), oko = d[2] < 0 ? 1 - gl2(0.85, 1.75, okoD) : 0;
-      let k = mk(C11.futro, C11.grzbiet, 0.75 * gl2(0, 1, d[2] * 0.75 + d[1] * 0.45));
-      k = mk(k, C11.jasne, max45(pysk * 1.1, gl2(0.1, -0.75, d[1]) * gl2(0.4, -0.5, d[2]) * 0.9));
-      k = mk(k, C11.jasne, 0.35 * oko);
-      k = mk(k, C11.konce, 0.5 * dzwon(abs39(d[0]) - 0.68, 0.17) * dzwon(d[1] + 0.38, 0.16) * (d[2] < 0 ? 1 : 0));
-      const dl = mix(mix(0.082, 0.108, pol), 0.014, max45(pysk, oko)) * (1 + 0.12 * gl2(0.4, 1, d[1]));
+      const pysk = d[2] < 0 ? dzwon(d[0], 0.42) * dzwon(d[1] + 0.36, 0.34) : 0, pol = dzwon(abs40(d[0]) - 0.72, 0.34) * dzwon(d[1] + 0.38, 0.4) * gl2(0.6, -0.1, d[2]);
+      const okoD = min44(...[-1, 1].map((s) => Math.hypot((p[0] - s * OKO.x) / 0.1, (p[1] - OKO.y) / 0.115))), oko = d[2] < 0 ? 1 - gl2(0.85, 1.75, okoD) : 0;
+      let k = mk(C12.futro, C12.grzbiet, 0.75 * gl2(0, 1, d[2] * 0.75 + d[1] * 0.45));
+      k = mk(k, C12.jasne, max46(pysk * 1.1, gl2(0.1, -0.75, d[1]) * gl2(0.4, -0.5, d[2]) * 0.9));
+      k = mk(k, C12.jasne, 0.35 * oko);
+      k = mk(k, C12.konce, 0.5 * dzwon(abs40(d[0]) - 0.68, 0.17) * dzwon(d[1] + 0.38, 0.16) * (d[2] < 0 ? 1 : 0));
+      const dl = mix(mix(0.082, 0.108, pol), 0.014, max46(pysk, oko)) * (1 + 0.12 * gl2(0.4, 1, d[1]));
       const c = [d[0] * 0.35, -0.55 + 0.35 * gl2(0.5, 1, d[1]), 0.55];
       if (d[2] < -0.2) c[2] = 0.25;
       return { k, d: dl, c, b: [K.glow, K.klat, 0], ao: ao(p, n, 0) };
@@ -59590,55 +59775,55 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return [TC[0] + d[0] * TR2[0] * k, TC[1] + d[1] * TR2[1], TC[2] + d[2] * TR2[2] * (k + 0.08 * zad)];
     };
     kula(F2, J.tu, 0.21, tulow, (p, n, d) => {
-      let k = mk(C11.futro, C11.grzbiet, 0.85 * gl2(-0.1, 0.9, d[2]));
-      k = mk(k, C11.jasne, gl2(0.62, 0.15, Math.hypot(d[0] * 1, (d[1] + 0.15) * 0.62)) * gl2(-0.15, -0.6, d[2]));
+      let k = mk(C12.futro, C12.grzbiet, 0.85 * gl2(-0.1, 0.9, d[2]));
+      k = mk(k, C12.jasne, gl2(0.62, 0.15, Math.hypot(d[0] * 1, (d[1] + 0.15) * 0.62)) * gl2(-0.15, -0.6, d[2]));
       return { k, d: 0.078 * mix(1, 0.24, dzwon(p[1] - 0.445, 0.05)) * mix(1, 0.75, gl2(-0.5, -1, d[1])), c: [0, -0.8, 0.15], b: [K.mied, K.klat, gl2(0.24, 0.45, p[1])], ao: ao(p, n, 1) };
     });
     for (const s of [-1, 1]) {
-      const D = [s * SP.uchD[0], SP.uchD[1], 0], P0 = [s * SP.ucho[0], SP.ucho[1], SP.ucho[2]], ul = SP.uchL * 4, fi = 0.66, UN = [cos44(fi) * 0.866 * s, cos44(fi) * 0.5, sin43(fi)], UA = [-sin43(fi) * 0.866 * s, -sin43(fi) * 0.5, cos44(fi)];
+      const D = [s * SP.uchD[0], SP.uchD[1], 0], P0 = [s * SP.ucho[0], SP.ucho[1], SP.ucho[2]], ul = SP.uchL * 4, fi = 0.66, UN = [cos45(fi) * 0.866 * s, cos45(fi) * 0.5, sin44(fi)], UA = [-sin44(fi) * 0.866 * s, -sin44(fi) * 0.5, cos45(fi)];
       rura(F22, J.uch[0], J.uch[1], dod(P0, D, -0.02), D, ul + 0.02, UA, (t) => {
-        const k = sqrt32(max45(0, 1 - Math.pow(og((t - 0.62) / 0.38), 2.2))) * sqrt32(og(t * 14));
+        const k = sqrt33(max46(0, 1 - Math.pow(og((t - 0.62) / 0.38), 2.2))) * sqrt33(og(t * 14));
         return [mix(0.056, 0.088, gl2(0, 0.62, t)) * k, mix(0.036, 0.032, t) * k];
       }, (p, n, t) => {
         const wew = gl2(-0.1, -0.7, il(n, UN)), kon = gl2(0.42, 0.92, t);
-        let k = mk(C11.futro, C11.grzbiet, 0.95 - 0.35 * t);
-        k = mk(k, C11.konce, kon);
-        k = mk(k, C11.srodekUcha, wew * 0.75);
+        let k = mk(C12.futro, C12.grzbiet, 0.95 - 0.35 * t);
+        k = mk(k, C12.konce, kon);
+        k = mk(k, C12.srodekUcha, wew * 0.75);
         return { k, d: mix(0.046, 0.013, wew) * (1 + 0.4 * kon), c: dod([0, 0, 0], D, 0.9), b: lancuchWaga(s < 0 ? K.uchL : K.uchP, 4, t), ao: mix(0.72, 1, gl2(0, 0.3, t)) * mix(1, 0.8, wew) };
       });
-      const RD = norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]]), R0 = [s * SP.bark[0], SP.bark[1], SP.bark[2]];
-      rura(F22, J.ra[0], J.ra[1], dod(R0, RD, -0.045), RD, 0.245, norm(kr5(RD, [0, 0, 1])), (t) => {
-        const k = sqrt32(max45(0, 1 - Math.pow(abs39(t - 0.5) * 2, 3.4)));
+      const RD = norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]]), R02 = [s * SP.bark[0], SP.bark[1], SP.bark[2]];
+      rura(F22, J.ra[0], J.ra[1], dod(R02, RD, -0.045), RD, 0.245, norm(kr5(RD, [0, 0, 1])), (t) => {
+        const k = sqrt33(max46(0, 1 - Math.pow(abs40(t - 0.5) * 2, 3.4)));
         const r = mix(0.05, 0.057, gl2(0.4, 0.8, t)) * k;
         return [r, r];
       }, (p, n, t) => {
-        return { k: mk(C11.futro, C11.lapki, gl2(0.45, 0.95, t)), d: mix(0.036, 0.022, gl2(0.55, 0.95, t)), c: dod([0, 0, 0], RD, 0.8), b: [s < 0 ? K.raL : K.raP, s < 0 ? K.dlL : K.dlP, gl2(0.42, 0.72, t)], ao: mix(0.7, 1, gl2(0, 0.5, t)) };
+        return { k: mk(C12.futro, C12.lapki, gl2(0.45, 0.95, t)), d: mix(0.036, 0.022, gl2(0.55, 0.95, t)), c: dod([0, 0, 0], RD, 0.8), b: [s < 0 ? K.raL : K.raP, s < 0 ? K.dlL : K.dlP, gl2(0.42, 0.72, t)], ao: mix(0.7, 1, gl2(0, 0.5, t)) };
       });
-      kula(F22, J.st, 0.07, (d) => [s * 0.098 + d[0] * 0.067 * (1 + 0.12 * gl2(0, -1, d[2])), 0.05 + d[1] * 0.048 * (d[1] < 0 ? 0.92 : 1), -0.045 + d[2] * 0.103], (p, n, d) => ({ k: mk(C11.lapki, C11.futro, gl2(0.1, 0.9, d[1]) * 0.6), d: 0.026 * mix(1, 0.2, gl2(-0.35, -0.8, d[1])), c: [0, -0.4, -0.4], b: [s < 0 ? K.stL : K.stP, K.mied, 0], ao: mix(0.62, 1, gl2(0, 0.09, p[1])) }));
-      kula(F22, J.no, 0.085, (d) => [s * 0.102 + d[0] * 0.082, 0.155 + d[1] * 0.1, 0 + d[2] * 0.09], (p, n, d) => ({ k: mk(C11.futro, C11.grzbiet, 0.6 * gl2(0, 1, d[2])), d: 0.036, c: [0, -0.8, 0], b: [s < 0 ? K.stL : K.stP, K.mied, gl2(0.075, 0.2, p[1])], ao: ao(p, n, 1) * 0.92 }));
+      kula(F22, J.st, 0.07, (d) => [s * 0.098 + d[0] * 0.067 * (1 + 0.12 * gl2(0, -1, d[2])), 0.05 + d[1] * 0.048 * (d[1] < 0 ? 0.92 : 1), -0.045 + d[2] * 0.103], (p, n, d) => ({ k: mk(C12.lapki, C12.futro, gl2(0.1, 0.9, d[1]) * 0.6), d: 0.026 * mix(1, 0.2, gl2(-0.35, -0.8, d[1])), c: [0, -0.4, -0.4], b: [s < 0 ? K.stL : K.stP, K.mied, 0], ao: mix(0.62, 1, gl2(0, 0.09, p[1])) }));
+      kula(F22, J.no, 0.085, (d) => [s * 0.102 + d[0] * 0.082, 0.155 + d[1] * 0.1, 0 + d[2] * 0.09], (p, n, d) => ({ k: mk(C12.futro, C12.grzbiet, 0.6 * gl2(0, 1, d[2])), d: 0.036, c: [0, -0.8, 0], b: [s < 0 ? K.stL : K.stP, K.mied, gl2(0.075, 0.2, p[1])], ao: ao(p, n, 1) * 0.92 }));
     }
     rura(F2, J.og[0], J.og[1], dod(SP.ogon, SP.ogD, -0.03), SP.ogD, SP.ogL * 4 + 0.05, [1, 0, 0], (t) => {
-      const r = mix(0.032, 0.085, gl2(0.02, 0.6, t)) * sqrt32(max45(0, 1 - Math.pow(og((t - 0.55) / 0.45), 2.4))) * sqrt32(og(t * 12));
+      const r = mix(0.032, 0.085, gl2(0.02, 0.6, t)) * sqrt33(max46(0, 1 - Math.pow(og((t - 0.55) / 0.45), 2.4))) * sqrt33(og(t * 12));
       return [r, r];
     }, (p, n, t) => {
-      let k = mk(C11.grzbiet, C11.futro, gl2(0.1, 0.5, t));
-      k = mk(k, C11.konce, gl2(0.5, 0.86, t));
+      let k = mk(C12.grzbiet, C12.futro, gl2(0.1, 0.5, t));
+      k = mk(k, C12.konce, gl2(0.5, 0.86, t));
       return { k, d: mix(0.045, 0.088, gl2(0.1, 0.55, t)), c: dod([0, 0, 0], SP.ogD, 0.95), b: lancuchWaga(K.ogon, 4, t), ao: mix(0.7, 1, gl2(0, 0.25, t)) };
     });
     rura(F2, 5, 3, dod(SP.czub, SP.czD, -0.03), SP.czD, 0.115, [1, 0, 0], (t) => {
-      const r = 0.03 * sqrt32(max45(0, 1 - t * t)) * sqrt32(og(t * 9));
+      const r = 0.03 * sqrt33(max46(0, 1 - t * t)) * sqrt33(og(t * 9));
       return [r, r];
-    }, (p, n, t) => ({ k: mk(C11.futro, C11.jasne, t * 0.7), d: 0.06, c: dod([0, 0, 0], SP.czD, 1.5), b: lancuchWaga(K.czub, 2, t), ao: 1 }));
+    }, (p, n, t) => ({ k: mk(C12.futro, C12.jasne, t * 0.7), d: 0.06, c: dod([0, 0, 0], SP.czD, 1.5), b: lancuchWaga(K.czub, 2, t), ao: 1 }));
     const G2 = Zbior(), st3 = J.detal ? 6 : 5;
-    const elip = (c, r, k, b, t, nu = 8, nv = 5, D = [0, 0, -1], pol = false) => rura(G2, nu, nv, dod(c, D, pol ? 0 : -r[2]), D, r[2] * (pol ? 1 : 2), abs39(D[1]) > 0.9 ? [1, 0, 0] : norm(kr5([0, 1, 0], D)), (x) => {
-      const q = pol ? sqrt32(max45(0, 1 - x * x)) : sqrt32(max45(0, 1 - (2 * x - 1) ** 2));
+    const elip = (c, r, k, b, t, nu = 8, nv = 5, D = [0, 0, -1], pol = false) => rura(G2, nu, nv, dod(c, D, pol ? 0 : -r[2]), D, r[2] * (pol ? 1 : 2), abs40(D[1]) > 0.9 ? [1, 0, 0] : norm(kr5([0, 1, 0], D)), (x) => {
+      const q = pol ? sqrt33(max46(0, 1 - x * x)) : sqrt33(max46(0, 1 - (2 * x - 1) ** 2));
       return [r[0] * q, r[1] * q];
     }, () => ({ k, b, t, ao: 1 }), 1);
     const nosP = [0, 0.6365, powierzchnia(0, 0.6365) - 0.01];
     rura(G2, J.detal ? 14 : 10, J.detal ? 7 : 5, dod(nosP, [0, 0, 1], 0.012), [0, 0, -1], 0.04, [1, 0, 0], (t) => {
-      const q = sqrt32(max45(0, 1 - (2 * t - 1) ** 2));
+      const q = sqrt33(max46(0, 1 - (2 * t - 1) ** 2));
       return [0.034 * q, 0.0235 * q];
-    }, () => ({ k: C11.nos, b: [K.glow, K.glow, 0], t: 0, ao: 1 }), 1);
+    }, () => ({ k: C12.nos, b: [K.glow, K.glow, 0], t: 0, ao: 1 }), 1);
     for (let i = 0; i < G2.ile; i++) {
       const y = G2.p[i * 3 + 1] - nosP[1];
       G2.p[i * 3] *= y < 0 ? 1 + y * 17 : 1;
@@ -59646,17 +59831,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     for (const s of [-1, 1]) {
       const b = [s < 0 ? K.stL : K.stP, 0, 0], h = s < 0 ? K.dlL : K.dlP, dl = [0, -1, 0];
-      elip([s * 0.098, 9e-3, -0.02], [0.036, 0.036, 0.012], C11.poduszki, b, 1, st3 + 2, 2, dl, true);
-      for (const [x, z] of J.detal ? [[-0.043, -0.085], [-0.015, -0.115], [0.015, -0.115], [0.043, -0.085]] : [[-0.036, -0.092], [0, -0.115], [0.036, -0.092]]) elip([s * 0.098 + x, 0.012, z], [0.0145, 0.017, 0.012], C11.poduszki, b, 1, st3, 2, dl, true);
+      elip([s * 0.098, 9e-3, -0.02], [0.036, 0.036, 0.012], C12.poduszki, b, 1, st3 + 2, 2, dl, true);
+      for (const [x, z] of J.detal ? [[-0.043, -0.085], [-0.015, -0.115], [0.015, -0.115], [0.043, -0.085]] : [[-0.036, -0.092], [0, -0.115], [0.036, -0.092]]) elip([s * 0.098 + x, 0.012, z], [0.0145, 0.017, 0.012], C12.poduszki, b, 1, st3, 2, dl, true);
       const RD = norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]]), dc = dod([s * SP.bark[0], SP.bark[1], SP.bark[2]], RD, 0.158), wd = norm([-s * 0.25, 0.1, 1]);
-      elip(dod(dc, wd, 0.053), [0.023, 0.021, 0.011], C11.poduszki, [h, 0, 0], 1, 7, 2, wd, true);
-      if (J.detal) for (const [a, c] of [[-0.024, 0.026], [0, 0.034], [0.024, 0.026]]) elip(dod(dod(dod(dc, wd, 0.049), RD, c), norm(kr5(RD, wd)), a), [95e-4, 95e-4, 0.012], C11.poduszki, [h, 0, 0], 1, 5, 2, wd, true);
+      elip(dod(dc, wd, 0.053), [0.023, 0.021, 0.011], C12.poduszki, [h, 0, 0], 1, 7, 2, wd, true);
+      if (J.detal) for (const [a, c] of [[-0.024, 0.026], [0, 0.034], [0.024, 0.026]]) elip(dod(dod(dod(dc, wd, 0.049), RD, c), norm(kr5(RD, wd)), a), [95e-4, 95e-4, 0.012], C12.poduszki, [h, 0, 0], 1, 5, 2, wd, true);
     }
     {
       const [nu, nv] = J.chu, b0 = G2.ile, R2 = [0.196, 0.18];
       for (let i = 0; i <= nu; i++) for (let j = 0; j <= nv; j++) {
-        const u = i / nu * TAU2, w = j / nv * TAU2, przod = -cos44(u), c = [sin43(u) * R2[0], 0.448 - 0.02 * (1 - przod) * 0.5 - 0.012 * przod, cos44(u) * R2[1] * 1.03], r = 0.031 + 4e-3 * sin43(u * 5 + 1) + 2e-3 * sin43(u * 11), n = norm([sin43(u) * cos44(w), sin43(w) * 1, cos44(u) * cos44(w)]);
-        wierz(G2, [c[0] + sin43(u) * cos44(w) * r * 0.85, c[1] + sin43(w) * r * 1.18, c[2] + cos44(u) * cos44(w) * r * 0.85], n, [i / nu * 9, j / nv * 1.5 + 0.25], { k: C11.chusta, b: [K.klat, 0, 0], t: 2, ao: mix(1, 0.6, gl2(0.2, 1, sin43(w))) });
+        const u = i / nu * TAU2, w = j / nv * TAU2, przod = -cos45(u), c = [sin44(u) * R2[0], 0.448 - 0.02 * (1 - przod) * 0.5 - 0.012 * przod, cos45(u) * R2[1] * 1.03], r = 0.031 + 4e-3 * sin44(u * 5 + 1) + 2e-3 * sin44(u * 11), n = norm([sin44(u) * cos45(w), sin44(w) * 1, cos45(u) * cos45(w)]);
+        wierz(G2, [c[0] + sin44(u) * cos45(w) * r * 0.85, c[1] + sin44(w) * r * 1.18, c[2] + cos45(u) * cos45(w) * r * 0.85], n, [i / nu * 9, j / nv * 1.5 + 0.25], { k: C12.chusta, b: [K.klat, 0, 0], t: 2, ao: mix(1, 0.6, gl2(0.2, 1, sin44(w))) });
       }
       for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
         const q = b0 + i * (nv + 1) + j, r = q + nv + 1;
@@ -59664,20 +59849,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       const m = J.detal ? 8 : 4, b1 = G2.ile;
       for (let j = 0; j <= m; j++) for (let i = 0; i <= m; i++) {
-        const v = j / m, u = i / m * 2 - 1, sz = 0.158 * (1 - v * 0.93), x = u * sz, y = 0.437 - 0.135 * v + 0.012 * u * u * (1 - v), vz = Math.pow(v, 0.6), z = -mix(0.2, 0.236, vz) * sqrt32(max45(0, 1 - (x / mix(0.206, 0.27, vz)) ** 2)) - 6e-3;
-        wierz(G2, [x, y, z], norm([x * 3.4, 0.12, -1]), [u * sz * 9 + 0.5, (1 - v) * 1.2], { k: C11.chusta, b: [K.klat, K.mied, 0.25 * v], t: 2 + min43(1, min43(1 - abs39(u), 1 - v) * 0), ao: mix(0.7, 1, gl2(0, 0.35, v)) });
+        const v = j / m, u = i / m * 2 - 1, sz = 0.158 * (1 - v * 0.93), x = u * sz, y = 0.437 - 0.135 * v + 0.012 * u * u * (1 - v), vz = Math.pow(v, 0.6), z = -mix(0.2, 0.236, vz) * sqrt33(max46(0, 1 - (x / mix(0.206, 0.27, vz)) ** 2)) - 6e-3;
+        wierz(G2, [x, y, z], norm([x * 3.4, 0.12, -1]), [u * sz * 9 + 0.5, (1 - v) * 1.2], { k: C12.chusta, b: [K.klat, K.mied, 0.25 * v], t: 2 + min44(1, min44(1 - abs40(u), 1 - v) * 0), ao: mix(0.7, 1, gl2(0, 0.35, v)) });
       }
       for (let j = 0; j < m; j++) for (let i = 0; i < m; i++) {
         const q = b1 + j * (m + 1) + i, r = q + m + 1;
         G2.ix.push(q, q + 1, r + 1, q, r + 1, r);
       }
-      elip(dod(SP.wezel, [0, 0, 1], 0.012), [0.034, 0.029, 0.026], C11.chusta, [K.klat, 0, 0], 2, J.detal ? 10 : 7, J.detal ? 6 : 4, [0, 0, 1]);
+      elip(dod(SP.wezel, [0, 0, 1], 0.012), [0.034, 0.029, 0.026], C12.chusta, [K.klat, 0, 0], 2, J.detal ? 10 : 7, J.detal ? 6 : 4, [0, 0, 1]);
       for (const s of [-1, 1]) {
         const D = norm([s * SP.chuD[0], SP.chuD[1], SP.chuD[2]]), A = norm(kr5(D, [0, 0, 1])), nk = J.detal ? 6 : 4, b2 = G2.ile;
         for (let j = 0; j <= nk; j++) for (let i = 0; i <= 2; i++) {
-          const t = j / nk, u = i - 1, sz = mix(0.016, 0.056, gl2(0, 0.8, t)), p = dod(dod(SP.wezel, D, t * SP.chuL * 3 - (i === 1 ? 0 : 0) + abs39(u) * -0.022 * gl2(0.6, 1, t)), A, u * sz);
+          const t = j / nk, u = i - 1, sz = mix(0.016, 0.056, gl2(0, 0.8, t)), p = dod(dod(SP.wezel, D, t * SP.chuL * 3 - (i === 1 ? 0 : 0) + abs40(u) * -0.022 * gl2(0.6, 1, t)), A, u * sz);
           p[2] += 0.02 + 0.012 * (1 - u * u) * (1 - t * 0.4);
-          wierz(G2, p, norm([u * 0.5 * s * 0, 0.1, 1]), [u * 0.6, t * 2], { k: C11.chusta, b: lancuchWaga(s < 0 ? K.chuL : K.chuP, 3, t), t: 3, ao: mix(0.75, 1, t) });
+          wierz(G2, p, norm([u * 0.5 * s * 0, 0.1, 1]), [u * 0.6, t * 2], { k: C12.chusta, b: lancuchWaga(s < 0 ? K.chuL : K.chuP, 3, t), t: 3, ao: mix(0.75, 1, t) });
         }
         for (let j = 0; j < nk; j++) for (let i = 0; i < 2; i++) {
           const q = b2 + j * 3 + i, r = q + 3;
@@ -59689,12 +59874,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     for (const s of [-1, 1]) {
       const N3 = norm([s * OKO.n[0], OKO.n[1], OKO.n[2]]), X = norm(kr5(N3, [0, 1, 0])).map((x) => -x * 1), Y = kr5(X, N3).map((x) => -x), c = [s * OKO.x, OKO.y, OKO.z], b0 = O.ile;
       const Y2 = Y[1] < 0 ? Y.map((x) => -x) : Y, X2 = X[0] < 0 ? X.map((x) => -x) : X;
-      const pk = (r, a) => dod(dod(dod(c, X2, cos44(a) * r * OKO.rx), Y2, sin43(a) * r * OKO.ry), N3, OKO.wyp * sqrt32(max45(0, 1 - r * r * 0.92)) - 0.012 - 0.026 * max45(0, cos44(a) * r * s) ** 2);
-      const nn = (r, a) => norm(dod(dod(dod([0, 0, 0], X2, cos44(a) * r * 0.62), Y2, sin43(a) * r * 0.62), N3, sqrt32(max45(0.02, 1 - r * r * 0.6))));
+      const pk = (r, a) => dod(dod(dod(c, X2, cos45(a) * r * OKO.rx), Y2, sin44(a) * r * OKO.ry), N3, OKO.wyp * sqrt33(max46(0, 1 - r * r * 0.92)) - 0.012 - 0.026 * max46(0, cos45(a) * r * s) ** 2);
+      const nn = (r, a) => norm(dod(dod(dod([0, 0, 0], X2, cos45(a) * r * 0.62), Y2, sin44(a) * r * 0.62), N3, sqrt33(max46(0.02, 1 - r * r * 0.6))));
       wierz(O, pk(0, 0), N3, [0, 0], { k: [s, 0, 0], b: [K.glow, 0, 0] });
       for (let j = 1; j <= pier; j++) for (let i = 0; i < no; i++) {
         const r = Math.pow(j / pier, 0.8), a = i / no * TAU2;
-        wierz(O, pk(r, a), nn(r, a), [cos44(a) * r, sin43(a) * r], { k: [s, 0, 0], b: [K.glow, 0, 0] });
+        wierz(O, pk(r, a), nn(r, a), [cos45(a) * r, sin44(a) * r], { k: [s, 0, 0], b: [K.glow, 0, 0] });
       }
       for (let i = 0; i < no; i++) {
         const i2 = (i + 1) % no;
@@ -59758,9 +59943,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const k = y * N3 + x;
       let m = 9, m2 = 9;
       for (const [a, b] of kp) {
-        let u = abs39(x / N3 - a), v = abs39(y / N3 - b);
-        u = min43(u, 1 - u);
-        v = min43(v, 1 - v);
+        let u = abs40(x / N3 - a), v = abs40(y / N3 - b);
+        u = min44(u, 1 - u);
+        v = min44(v, 1 - v);
         const q = Math.hypot(u, v) * KE;
         if (q < m) {
           m2 = m;
@@ -59989,7 +60174,7 @@ ${GL_KON}
   function maskotka2(THREE, opcje = {}) {
     const T = THREE, autoJ = () => {
       try {
-        return matchMedia("(pointer:coarse)").matches ? min43(innerWidth, innerHeight) < 600 ? "telefon" : "tablet" : "komputer";
+        return matchMedia("(pointer:coarse)").matches ? min44(innerWidth, innerHeight) < 600 ? "telefon" : "tablet" : "komputer";
       } catch (e2) {
         return "telefon";
       }
@@ -60044,7 +60229,7 @@ ${GL_KON}
       return s;
     });
     const cien = new T.Mesh(new T.CircleGeometry(0.42, 20), new T.ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, uniforms: { uMoc: { value: 0.4 }, uKol: { value: kv(opcje.kolorCienia ?? 2755088) } }, vertexShader: "varying vec2 u; void main(){u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}", fragmentShader: "varying vec2 u; uniform float uMoc; uniform vec3 uKol; void main(){float r=length(u); float a=uMoc*pow(max(0.,1.-r),1.5); gl_FragColor=vec4(uKol,a);\n#include <colorspace_fragment>\n}" }));
-    cien.rotation.x = -PI37 / 2;
+    cien.rotation.x = -PI38 / 2;
     cien.position.y = 0.012;
     cien.renderOrder = 0;
     cien.visible = opcje.cien !== false;
@@ -60111,8 +60296,8 @@ ${GL_KON}
       } else {
         const u = (f2 - d) / (1 - d), e2 = u * u * (3 - 2 * u);
         p[k + "z"] = A - 2 * A * e2;
-        p[k + "y"] = H2 * sin43(PI37 * Math.pow(u, 0.85));
-        p[k + "r"] = -(0.55 + (0.85 + 0.5 * bieg) * sin43(PI37 * min43(1, u * 1.25)) * (1 - u)) * (1 - gl2(0.55, 0.95, u)) + 0.32 * gl2(0.6, 1, u);
+        p[k + "y"] = H2 * sin44(PI38 * Math.pow(u, 0.85));
+        p[k + "r"] = -(0.55 + (0.85 + 0.5 * bieg) * sin44(PI38 * min44(1, u * 1.25)) * (1 - u)) * (1 - gl2(0.55, 0.95, u)) + 0.32 * gl2(0.6, 1, u);
       }
     };
     const st3 = { t: 0, faza: 0, v: 0, ruch: 0, bieg: 0, skret: 0, odRuchu: 0, odGestu: 0, nastGest: 4.5, gest: null, gt: 0, sen: 0, wys: 0, vy: 0, lot: 0, faza_sk: "", tsk: 0, moc: 1, kolejka: 0, bufor: 0, odLad: 9, silaLad: 0, wPow: false, tPow: 0, poprzSkok: false, mokre: 0, bylPlyn: false, trzep: 0, trzepT: -1, radoscT: -1, zdziwT: -1, popRad: false, popZdz: false, mruga: 0, nastMrug: 2, sq: 1, sqv: 0, poch: 0, pochv: 0, plywFaza: 0, ciasno: 0, hop: 0, odSlizgu: 0, wiatr: 0, resztaDt: 0, obrDod: 0, gvy: 0, grunt: 1 };
@@ -60123,7 +60308,7 @@ ${GL_KON}
       let p;
       {
         p = zero(P2.stoi);
-        const b = sin43(t * TAU2 * 0.36), b2 = sin43(t * TAU2 * 0.36 - 0.7), prz = gl2(-0.35, 0.35, szum2(t * 0.8, 3)) * 2 - 1;
+        const b = sin44(t * TAU2 * 0.36), b2 = sin44(t * TAU2 * 0.36 - 0.7), prz = gl2(-0.35, 0.35, szum2(t * 0.8, 3)) * 2 - 1;
         p.s = 0.016 * b;
         p.krx = 0.02 * b;
         p.gy = 6e-3 * b2;
@@ -60134,18 +60319,18 @@ ${GL_KON}
         p.grz = 0.035 * prz + 0.03 * szum2(t, 1);
         p.lb = 0.42 + 0.05 * b;
         p.pb = 0.42 + 0.05 * b;
-        p.oy2 = 0.35 * sin43(t * 1.5) * (0.6 + 0.4 * szum2(t * 0.5, 7));
+        p.oy2 = 0.35 * sin44(t * 1.5) * (0.6 + 0.4 * szum2(t * 0.5, 7));
         p.op = 0.05 * b;
         p.pl = p.ll = 0.5;
       }
-      const f2 = st3.faza, c1 = cos44(TAU2 * f2), s1 = sin43(TAU2 * f2), pol = 2 * f2 % 1, drep = gl2(0.02, 0.2, st3.ruch);
+      const f2 = st3.faza, c1 = cos45(TAU2 * f2), s1 = sin44(TAU2 * f2), pol = 2 * f2 % 1, drep = gl2(0.02, 0.2, st3.ruch);
       {
         p = zero(P2.idzie);
         const A = 0.105 * drep, H2 = 0.062;
         stopa(p, "sl", f2, 0.52, A, H2, 0);
         stopa(p, "sp", f2 + 0.5, 0.52, A, H2, 0);
-        p.by = -0.012 + 0.032 * (0.5 - 0.5 * cos44(TAU2 * Math.pow(pol, 0.85)));
-        p.s = -0.045 * cos44(TAU2 * (pol - 0.13));
+        p.by = -0.012 + 0.032 * (0.5 - 0.5 * cos45(TAU2 * Math.pow(pol, 0.85)));
+        p.s = -0.045 * cos45(TAU2 * (pol - 0.13));
         p.bx = -0.021 * s1;
         p.brz = 0.095 * s1;
         p.bry = -0.12 * c1;
@@ -60153,24 +60338,24 @@ ${GL_KON}
         p.kry = 0.21 * c1;
         p.krz = -0.05 * s1;
         p.krx = -0.03;
-        p.grz = -0.1 * sin43(TAU2 * f2 - 0.5);
+        p.grz = -0.1 * sin44(TAU2 * f2 - 0.5);
         p.gry = -0.06 * c1;
-        p.grx = 0.09 + 0.035 * cos44(TAU2 * (pol - 0.25));
-        p.gy = 6e-3 * cos44(TAU2 * (pol - 0.4));
+        p.grx = 0.09 + 0.035 * cos45(TAU2 * (pol - 0.25));
+        p.gy = 6e-3 * cos45(TAU2 * (pol - 0.4));
         p.la = 0.2 - 0.62 * c1;
         p.pa = 0.2 + 0.62 * c1;
         p.lb = p.pb = 0.5;
         p.ll = p.pl = 0.6;
-        p.oy2 = 0.36 * sin43(TAU2 * f2 - 0.6);
-        p.op = 0.12 + 0.08 * cos44(TAU2 * pol);
+        p.oy2 = 0.36 * sin44(TAU2 * f2 - 0.6);
+        p.op = 0.12 + 0.08 * cos45(TAU2 * pol);
         p.us = 0.75;
       }
       {
         p = zero(P2.biegnie);
         stopa(p, "sl", f2, 0.36, 0.15, 0.13, 1);
         stopa(p, "sp", f2 + 0.5, 0.36, 0.15, 0.13, 1);
-        p.by = -0.022 + 0.098 * (0.5 - 0.5 * cos44(TAU2 * Math.pow(pol, 0.8)));
-        p.s = -0.105 * cos44(TAU2 * (pol - 0.14));
+        p.by = -0.022 + 0.098 * (0.5 - 0.5 * cos45(TAU2 * Math.pow(pol, 0.8)));
+        p.s = -0.105 * cos45(TAU2 * (pol - 0.14));
         p.bx = -0.014 * s1;
         p.brz = 0.07 * s1;
         p.bry = -0.2 * c1;
@@ -60178,15 +60363,15 @@ ${GL_KON}
         p.kry = 0.34 * c1;
         p.krx = -0.09;
         p.krz = -0.04 * s1;
-        p.grz = -0.07 * sin43(TAU2 * f2 - 0.6);
+        p.grz = -0.07 * sin44(TAU2 * f2 - 0.6);
         p.gry = -0.12 * c1;
-        p.grx = 0.36 + 0.07 * cos44(TAU2 * (pol - 0.3));
-        p.gy = 0.012 * cos44(TAU2 * (pol - 0.45));
+        p.grx = 0.36 + 0.07 * cos45(TAU2 * (pol - 0.3));
+        p.gy = 0.012 * cos45(TAU2 * (pol - 0.45));
         p.la = 0.15 - 1.15 * c1;
         p.pa = 0.15 + 1.15 * c1;
         p.lb = p.pb = 0.62;
         p.ll = p.pl = 1.05;
-        p.oy2 = 0.3 * sin43(TAU2 * f2 - 0.7);
+        p.oy2 = 0.3 * sin44(TAU2 * f2 - 0.7);
         p.op = 0.3;
         p.oc = -0.25;
         p.uo = 0.35;
@@ -60236,7 +60421,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.szczyt);
-        const m = sin43(t * 9) * 0.12;
+        const m = sin44(t * 9) * 0.12;
         p.s = 0;
         p.brx = 0.03;
         p.grx = 0.05;
@@ -60254,7 +60439,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.spada);
-        const m = sin43(t * 21) * 0.22 * gl2(0.5, 1.2, st3.tPow);
+        const m = sin44(t * 21) * 0.22 * gl2(0.5, 1.2, st3.tPow);
         p.s = 0.075;
         p.brx = 0.05;
         p.grx = -0.2;
@@ -60263,7 +60448,7 @@ ${GL_KON}
         p.pa -= m;
         p.lb = p.pb = 0.95;
         p.ll = p.pl = 0.15;
-        const k = sin43(t * 17) * 0.05 * gl2(0.5, 1.2, st3.tPow);
+        const k = sin44(t * 17) * 0.05 * gl2(0.5, 1.2, st3.tPow);
         stopaZa(p, -1, -0.11, -0.232, -0.045 + k, 0.16);
         stopaZa(p, 1, 0.11, -0.232, -0.045 - k, 0.16);
         p.op = 0.75;
@@ -60293,7 +60478,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.slizg);
-        const d = szum2(t * 9, 2) * 0.012, k = sin43(t * 11);
+        const d = szum2(t * 9, 2) * 0.012, k = sin44(t * 11);
         p.by = -0.165 + d;
         p.brx = 0.42 + 0.05 * szum2(t * 3, 4);
         p.brz = -0.22 * st3.skret + 0.04 * szum2(t * 5, 5);
@@ -60318,14 +60503,14 @@ ${GL_KON}
       }
       {
         p = zero(P2.ciasno);
-        const q = t * TAU2 * 1.5, m = 0.35 + 0.65 * gl2(0, 0.2, st3.ruch), a = sin43(q) * m, b = cos44(q) * m;
+        const q = t * TAU2 * 1.5, m = 0.35 + 0.65 * gl2(0, 0.2, st3.ruch), a = sin44(q) * m, b = cos45(q) * m;
         stopa(p, "sl", f2, 0.6, 0.05 * drep, 0.03, 0);
         stopa(p, "sp", f2 + 0.5, 0.6, 0.05 * drep, 0.03, 0);
         p.slx = 0.045;
         p.spx = -0.045;
         p.sx = -0.38;
         p.sz = 0.16;
-        p.s = -0.1 + 0.04 * sin43(q * 2);
+        p.s = -0.1 + 0.04 * sin44(q * 2);
         p.brx = -0.32;
         p.bry = 0.2 * a;
         p.brz = 0.1 * b;
@@ -60334,7 +60519,7 @@ ${GL_KON}
         p.grx = 0.24;
         p.gry = 0.18 * a;
         p.grz = 0.14 * b;
-        p.bz = 0.02 * sin43(q * 2);
+        p.bz = 0.02 * sin44(q * 2);
         p.la = 1.75 + 0.5 * a;
         p.pa = 1.75 - 0.5 * a;
         p.lb = p.pb = 0.12;
@@ -60343,7 +60528,7 @@ ${GL_KON}
         p.ul = p.up = -0.35;
         p.op = -0.2;
         p.oy2 = 0.5 * a;
-        const zerk = gl2(0.55, 0.9, sin43(q * 0.5));
+        const zerk = gl2(0.55, 0.9, sin44(q * 0.5));
         p.lg = mix(0.97, 0.1, zerk);
         p.ld = mix(0.75, 0.2, zerk);
         p.us = 0.3;
@@ -60352,15 +60537,15 @@ ${GL_KON}
       const pf = st3.plywFaza;
       {
         p = zero(P2.plywa);
-        const b = sin43(TAU2 * pf), c = cos44(TAU2 * pf);
-        p.by = 0.1 + 0.014 * sin43(TAU2 * pf * 2);
+        const b = sin44(TAU2 * pf), c = cos45(TAU2 * pf);
+        p.by = 0.1 + 0.014 * sin44(TAU2 * pf * 2);
         p.bz = 0.1;
-        p.brx = -1.02 + 0.04 * sin43(TAU2 * pf * 2);
+        p.brx = -1.02 + 0.04 * sin44(TAU2 * pf * 2);
         p.brz = 0.1 * b;
         p.bry = 0.06 * c;
         p.krx = 0.18;
         p.krz = -0.08 * b;
-        p.grx = 0.86 + 0.05 * cos44(TAU2 * pf * 2);
+        p.grx = 0.86 + 0.05 * cos45(TAU2 * pf * 2);
         p.grz = -0.05 * b;
         p.gy = 0.02;
         p.la = 1.75 + 0.75 * b;
@@ -60369,10 +60554,10 @@ ${GL_KON}
         p.pl = 0.55 + 0.65 * c;
         p.lb = p.pb = 0.28;
         const k = 2 * TAU2 * pf;
-        stopaZa(p, -1, -0.09, -0.235, 0.03 + 0.085 * sin43(k), -0.85 + 0.5 * cos44(k));
-        stopaZa(p, 1, 0.09, -0.235, 0.03 - 0.085 * sin43(k), -0.85 - 0.5 * cos44(k));
+        stopaZa(p, -1, -0.09, -0.235, 0.03 + 0.085 * sin44(k), -0.85 + 0.5 * cos45(k));
+        stopaZa(p, 1, 0.09, -0.235, 0.03 - 0.085 * sin44(k), -0.85 - 0.5 * cos45(k));
         p.op = -0.55;
-        p.oy2 = 0.5 * sin43(TAU2 * pf - 0.5);
+        p.oy2 = 0.5 * sin44(TAU2 * pf - 0.5);
         p.oc = -0.1;
         p.us = 0.75;
         p.lg = 0.04;
@@ -60380,40 +60565,40 @@ ${GL_KON}
       }
       {
         p = zero(P2.unosi);
-        const q = t * TAU2 * 0.95, b = sin43(q);
-        p.by = 0.03 + 0.016 * sin43(t * TAU2 * 0.5);
+        const q = t * TAU2 * 0.95, b = sin44(q);
+        p.by = 0.03 + 0.016 * sin44(t * TAU2 * 0.5);
         p.brx = -0.16 + 0.03 * b;
         p.brz = 0.04 * szum2(t * 1.5, 8);
         p.grx = 0.18;
-        p.la = 0.95 + 0.25 * sin43(q);
-        p.pa = 0.95 + 0.25 * sin43(q + PI37 * 0.9);
-        p.lb = 1 + 0.32 * cos44(q);
-        p.pb = 1 + 0.32 * cos44(q + PI37 * 0.9);
+        p.la = 0.95 + 0.25 * sin44(q);
+        p.pa = 0.95 + 0.25 * sin44(q + PI38 * 0.9);
+        p.lb = 1 + 0.32 * cos45(q);
+        p.pb = 1 + 0.32 * cos45(q + PI38 * 0.9);
         p.ll = p.pl = 0.35;
         stopaZa(p, -1, -0.1, -0.215, 0.06 * b, -0.35 + 0.3 * b);
         stopaZa(p, 1, 0.1, -0.215, -0.06 * b, -0.35 - 0.3 * b);
         p.op = 0.25;
-        p.oy2 = 0.4 * sin43(t * 1.9);
+        p.oy2 = 0.4 * sin44(t * 1.9);
         p.gr = 0.15;
       }
       {
         p = zero(P2.nurkuje);
         const f22 = pf * 0.62 % 1, k = TAU2 * pf * 0.62, od2 = gl2(0, 0.4, f22), wr = gl2(0.45, 0.95, f22), z = od2 * (1 - wr);
-        p.by = 0.09 + 0.02 * sin43(k);
+        p.by = 0.09 + 0.02 * sin44(k);
         p.bz = 0.12;
-        p.brx = -1.42 + 0.13 * sin43(k + 0.5);
-        p.krx = 0.12 + 0.1 * sin43(k + 1.4);
-        p.grx = 0.98 - 0.1 * sin43(k + 1.9);
+        p.brx = -1.42 + 0.13 * sin44(k + 0.5);
+        p.krx = 0.12 + 0.1 * sin44(k + 1.4);
+        p.grx = 0.98 - 0.1 * sin44(k + 1.9);
         p.brz = 0.05 * szum2(t, 6);
-        p.s = 0.04 + 0.05 * sin43(k + 0.9);
+        p.s = 0.04 + 0.05 * sin44(k + 0.9);
         p.la = p.pa = mix(2.75, 0.55, z);
-        p.lb = p.pb = 0.22 + 1.05 * sin43(PI37 * z);
+        p.lb = p.pb = 0.22 + 1.05 * sin44(PI38 * z);
         p.ll = p.pl = 0.1;
-        const kop = sin43(k - 0.7);
-        stopaZa(p, -1, -0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos44(k - 0.7));
-        stopaZa(p, 1, 0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos44(k - 0.7));
+        const kop = sin44(k - 0.7);
+        stopaZa(p, -1, -0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos45(k - 0.7));
+        stopaZa(p, 1, 0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos45(k - 0.7));
         p.op = -1.45;
-        p.oc = -0.25 + 0.3 * sin43(k - 1.2);
+        p.oc = -0.25 + 0.3 * sin44(k - 1.2);
         p.uo = 0.5;
         p.us = 0.35;
         p.lg = 0;
@@ -60422,7 +60607,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.siedzi);
-        const o = sin43(t * TAU2 * 0.2), sn = st3.sen;
+        const o = sin44(t * TAU2 * 0.2), sn = st3.sen;
         p.by = -0.155;
         p.brx = 0.1 - 0.16 * sn;
         p.krx = -0.05 - 0.14 * sn + 0.02 * o;
@@ -60451,7 +60636,7 @@ ${GL_KON}
         p[z > 0 ? "ul" : "up"] += 0.35 * e2;
       }],
       drapie: [2.4, (p, u, e2) => {
-        const d = sin43(u * 2.4 * TAU2 * 6.5) * gl2(0.18, 0.28, u) * gl2(0.92, 0.8, u);
+        const d = sin44(u * 2.4 * TAU2 * 6.5) * gl2(0.18, 0.28, u) * gl2(0.92, 0.8, u);
         p.pa = mix(p.pa, 2.75 + 0.14 * d, e2);
         p.pb = mix(p.pb, 1.05, e2);
         p.pl = mix(p.pl, 0.25 + 0.4 * d, e2);
@@ -60468,7 +60653,7 @@ ${GL_KON}
         p.grx -= 0.16 * e2;
         p.kry += 0.38 * z * e2;
         p.bry += 0.16 * z * e2;
-        p.oy2 += (0.45 * z + 0.65 * sin43(u * 2.8 * TAU2 * 2.6) * gl2(0.25, 0.35, u)) * e2;
+        p.oy2 += (0.45 * z + 0.65 * sin44(u * 2.8 * TAU2 * 2.6) * gl2(0.25, 0.35, u)) * e2;
         p.op += 0.4 * e2;
         p.ey -= 0.5 * e2;
         p.ex -= 0.6 * z * e2;
@@ -60478,8 +60663,8 @@ ${GL_KON}
         const n = gl2(0.05, 0.45, u) * gl2(0.95, 0.66, u);
         p.la = mix(p.la, 2.95, n);
         p.pa = mix(p.pa, 2.95, n);
-        p.lb = mix(p.lb, 0.5 + 0.12 * sin43(u * 40) * n, n);
-        p.pb = mix(p.pb, 0.5 - 0.12 * sin43(u * 40) * n, n);
+        p.lb = mix(p.lb, 0.5 + 0.12 * sin44(u * 40) * n, n);
+        p.pb = mix(p.pb, 0.5 - 0.12 * sin44(u * 40) * n, n);
         p.ll = mix(p.ll, 0.05, n);
         p.pl = mix(p.pl, 0.05, n);
         p.s += 0.13 * n;
@@ -60499,23 +60684,23 @@ ${GL_KON}
         p.up += 0.15 * n;
       }],
       kolysze: [3.4, (p, u, e2) => {
-        const k = u * 3.4 * TAU2 * 0.9, a = sin43(k);
+        const k = u * 3.4 * TAU2 * 0.9, a = sin44(k);
         p.brx += 0.1 * a * e2;
         p.bz += -0.022 * a * e2;
         p.slr += (a > 0 ? 0.22 * a : 0.3 * a) * e2;
         p.spr += (a > 0 ? 0.22 * a : 0.3 * a) * e2;
-        p.by += 0.012 * abs39(a) * e2;
+        p.by += 0.012 * abs40(a) * e2;
         p.la = mix(p.la, -0.55, e2);
         p.pa = mix(p.pa, -0.55, e2);
         p.lb = mix(p.lb, 0.1, e2);
         p.pb = mix(p.pb, 0.1, e2);
-        p.grz += 0.17 * sin43(k * 0.5) * e2;
+        p.grz += 0.17 * sin44(k * 0.5) * e2;
         p.grx -= 0.08 * a * e2;
-        p.oy2 += 0.5 * sin43(k) * e2;
+        p.oy2 += 0.5 * sin44(k) * e2;
         p.us = mix(p.us, 1, e2);
       }],
       macha: [4, (p, u, e2) => {
-        const o = gl2(0, 0.17, u) * gl2(1, 0.83, u), n = gl2(0.17, 0.27, u) * gl2(0.86, 0.74, u), ma = sin43(u * 4 * TAU2 * 2.6), dr = sin43(PI37 * og(u / 0.17)) + sin43(PI37 * og((1 - u) / 0.17));
+        const o = gl2(0, 0.17, u) * gl2(1, 0.83, u), n = gl2(0.17, 0.27, u) * gl2(0.86, 0.74, u), ma = sin44(u * 4 * TAU2 * 2.6), dr = sin44(PI38 * og(u / 0.17)) + sin44(PI38 * og((1 - u) / 0.17));
         p.ow += 2.62 * o;
         p.by += 0.045 * dr;
         p.s += 0.05 * dr;
@@ -60532,11 +60717,11 @@ ${GL_KON}
         p.ld = mix(p.ld, 0.42, n);
         p.ot = mix(p.ot, 0.55, n);
         p.us = mix(p.us, 1, o);
-        p.oy2 += 0.7 * sin43(u * 4 * TAU2 * 2.4) * n;
+        p.oy2 += 0.7 * sin44(u * 4 * TAU2 * 2.4) * n;
         p.grx += 0.14 * o;
       }],
       chusta: [2.4, (p, u, e2) => {
-        const d = sin43(u * 2.4 * TAU2 * 2.4) * gl2(0.2, 0.3, u) * gl2(0.9, 0.8, u);
+        const d = sin44(u * 2.4 * TAU2 * 2.4) * gl2(0.2, 0.3, u) * gl2(0.9, 0.8, u);
         p.la = mix(p.la, 1.55 + 0.1 * d, e2);
         p.pa = mix(p.pa, 1.55 - 0.1 * d, e2);
         p.lb = mix(p.lb, -0.25, e2);
@@ -60550,7 +60735,7 @@ ${GL_KON}
         p.us = mix(p.us, 0.9, e2);
       }],
       hopki: [1.5, (p, u, e2) => {
-        const a = abs39(sin43(u * PI37 * 3)) * gl2(0, 0.05, u) * gl2(1, 0.95, u);
+        const a = abs40(sin44(u * PI38 * 3)) * gl2(0, 0.05, u) * gl2(1, 0.95, u);
         p.oy += 0.085 * a;
         p.s += (a - 0.45) * 0.15 * e2;
         p.la = mix(p.la, 1.1, e2);
@@ -60559,14 +60744,14 @@ ${GL_KON}
         p.pb = mix(p.pb, 0.7, e2);
         p.ll = mix(p.ll, 0.8, e2);
         p.pl = mix(p.pl, 0.8, e2);
-        p.grz += 0.09 * sin43(u * PI37 * 6) * e2;
+        p.grz += 0.09 * sin44(u * PI38 * 6) * e2;
         p.slr -= 0.4 * a;
         p.spr -= 0.4 * a;
         p.us = mix(p.us, 1, e2);
         p.ot = mix(p.ot, 0.35, e2);
       }],
       uszko: [3, (p, u, e2) => {
-        const k = u * 3 * TAU2 * 1.05, d = 0.5 + 0.5 * sin43(k);
+        const k = u * 3 * TAU2 * 1.05, d = 0.5 + 0.5 * sin44(k);
         p.pa = mix(p.pa, 2.25 - 0.6 * d, e2);
         p.pb = mix(p.pb, 0.62, e2);
         p.pl = mix(p.pl, 0.55, e2);
@@ -60594,7 +60779,7 @@ ${GL_KON}
     const elipsy = [{ c: V32(...GC), r: V32(GR4[0], GR4[1], GR4[2]) }, { c: V32(TC[0], TC[1], TC[2]), r: V32(TR2[0] + 0.012, TR2[1], TR2[2] + 0.012) }];
     const wypchnij = (x, odw, M2, el, pr) => {
       v33.copy(x).applyMatrix4(odw).sub(el.c);
-      const a = el.r.x + pr, b = el.r.y + pr, c = el.r.z + pr, q = sqrt32((v33.x / a) ** 2 + (v33.y / b) ** 2 + (v33.z / c) ** 2);
+      const a = el.r.x + pr, b = el.r.y + pr, c = el.r.z + pr, q = sqrt33((v33.x / a) ** 2 + (v33.y / b) ** 2 + (v33.z / c) ** 2);
       if (q >= 1 || q < 1e-4) return false;
       v33.multiplyScalar(1 / q).add(el.c).applyMatrix4(M2);
       x.copy(v33);
@@ -60604,7 +60789,7 @@ ${GL_KON}
     function bezwladnosc(dt) {
       obj.updateWorldMatrix(true, false);
       obj.matrixWorld.decompose(wp, wq, ws);
-      const sk = abs39(ws.y) || 1;
+      const sk = abs40(ws.y) || 1;
       if (sw.nowy) {
         sw.p.copy(wp);
         sw.q.copy(wq);
@@ -60617,16 +60802,16 @@ ${GL_KON}
         v1.set(0, 0, 0);
         sw.v.set(0, 0, 0);
       }
-      v1.divideScalar(max45(dt, 1e-3) * sk).applyQuaternion(q1.copy(wq).invert());
+      v1.divideScalar(max46(dt, 1e-3) * sk).applyQuaternion(q1.copy(wq).invert());
       if (v1.lengthSq() < 4e-4) v1.set(0, st3.gvy, -st3.v);
-      v2.subVectors(v1, sw.v).divideScalar(max45(dt, 1e-3));
+      v2.subVectors(v1, sw.v).divideScalar(max46(dt, 1e-3));
       const l = v2.length();
       if (l > 45) v2.multiplyScalar(45 / l);
       sw.a.lerp(v2, wsp(dt, 0.03));
       sw.v.copy(v1);
       q2.copy(sw.q).invert().multiply(wq);
-      const om = 2 * Math.atan2(q2.y, q2.w), o22 = og((abs39(om) > PI37 ? om - TAU2 * Math.sign(om) : om) / max45(dt, 1e-3), -14, 14);
-      sw.alfa = mix(sw.alfa, og((o22 - sw.om) / max45(dt, 1e-3), -160, 160), wsp(dt, 0.03));
+      const om = 2 * Math.atan2(q2.y, q2.w), o22 = og((abs40(om) > PI38 ? om - TAU2 * Math.sign(om) : om) / max46(dt, 1e-3), -14, 14);
+      sw.alfa = mix(sw.alfa, og((o22 - sw.om) / max46(dt, 1e-3), -160, 160), wsp(dt, 0.03));
       sw.om = mix(sw.om, o22, wsp(dt, 0.05));
       sw.p.copy(wp);
       sw.q.copy(wq);
@@ -60647,7 +60832,7 @@ ${GL_KON}
           const s = c.s;
           if (ucho) {
             const g2 = s < 0 ? G2.ul : G2.up;
-            kat3 = [0.92 + 0.88 * g2, -0.55 + 0.45 * max45(0, g2) - 0.35 * max45(0, -g2), -0.55 + 0.48 * max45(0, g2), -0.22][i];
+            kat3 = [0.92 + 0.88 * g2, -0.55 + 0.45 * max46(0, g2) - 0.35 * max46(0, -g2), -0.55 + 0.48 * max46(0, g2), -0.22][i];
             q2.setFromAxisAngle(OSZ, kat3 * s);
             if (i === 0) {
               q3.setFromAxisAngle(OSX, -0.75 * G2.uo + 0.05);
@@ -60680,14 +60865,14 @@ ${GL_KON}
           } else if (woda) tl = 8;
           v33.y -= g;
           v33.addScaledVector(sw.a, -0.55);
-          v33.z += st3.wiatr * c.wiatr * (1 + 0.45 * sin43(st3.t * 23 + i * 1.3 + c.s));
-          v33.y += st3.wiatr * c.wiatr * 0.35 * sin43(st3.t * 17 + i + c.s * 2);
+          v33.z += st3.wiatr * c.wiatr * (1 + 0.45 * sin44(st3.t * 23 + i * 1.3 + c.s));
+          v33.y += st3.wiatr * c.wiatr * 0.35 * sin44(st3.t * 17 + i + c.s * 2);
           if (st3.wPow) {
             v33.y -= og(st3.vyWid, -5, 5) * (ucho ? 3.4 : ch ? 4.2 : 0.8);
           }
           v33.x -= x.z * sw.alfa * 0.5;
           v33.z += x.x * sw.alfa * 0.5;
-          v.addScaledVector(v33, h).multiplyScalar(exp32(-tl * h));
+          v.addScaledVector(v33, h).multiplyScalar(exp33(-tl * h));
           x.addScaledVector(v, h);
           for (let it = 0; it < 2; it++) {
             v33.subVectors(x, v1);
@@ -60702,7 +60887,7 @@ ${GL_KON}
               if (c.ztu && wypchnij(x, odwT, MK[K.klat], elipsy[1], c.prom - 0.01)) v.multiplyScalar(0.92);
               if (x.y < 0.03) {
                 x.y = 0.03;
-                v.y = max45(0, v.y);
+                v.y = max46(0, v.y);
               }
             }
           }
@@ -60710,12 +60895,12 @@ ${GL_KON}
           if (vl > 14) v.multiplyScalar(14 / vl);
           v33.subVectors(x, v1).normalize();
           const kz = og(v33.dot(v2), -1, 1), gn = c.gn[i];
-          if (kz < cos44(gn)) {
+          if (kz < cos45(gn)) {
             v4.copy(v33).addScaledVector(v2, -kz);
             if (v4.lengthSq() < 1e-6) v4.set(1, 0, 0).addScaledVector(v2, -v2.x);
             v4.normalize();
             const zp = v.dot(v33);
-            v33.copy(v2).multiplyScalar(cos44(gn)).addScaledVector(v4, sin43(gn));
+            v33.copy(v2).multiplyScalar(cos45(gn)).addScaledVector(v4, sin44(gn));
             x.copy(v1).addScaledVector(v33, c.dl);
             v.multiplyScalar(0.9);
             void zp;
@@ -60735,9 +60920,9 @@ ${GL_KON}
     }
     const JEDEN = V32(1, 1, 1);
     const RAM = [-1, 1].map((s) => ({ s, S: V32(s * SP.bark[0], SP.bark[1], SP.bark[2]), D: V32(...norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]])) })), skala = V32(), WM = new T.Matrix4(), qO = Q();
-    const kierLapki = (a, b, s, o) => o.set(s * sin43(b), -cos44(b) * cos44(a), -cos44(b) * sin43(a));
+    const kierLapki = (a, b, s, o) => o.set(s * sin44(b), -cos45(b) * cos45(a), -cos45(b) * sin44(a));
     function ustawKosci(g, sq) {
-      const sy = og(1 + g.s + (sq - 1), 0.5, 1.45), sb = 1 / sqrt32(sy);
+      const sy = og(1 + g.s + (sq - 1), 0.5, 1.45), sb = 1 / sqrt33(sy);
       skala.set(sb * (1 + g.sx), sy, sb * (1 + g.sz));
       qO.setFromAxisAngle(OSY, g.ow + st3.obrDod);
       const air = (1 - st3.grunt) * (1 - sy) * 0.42;
@@ -60800,16 +60985,16 @@ ${GL_KON}
           f2.p.copy(v1);
           f2.n = false;
         }
-        v2.subVectors(v1, f2.p).divideScalar(max45(dt, 1e-3));
+        v2.subVectors(v1, f2.p).divideScalar(max46(dt, 1e-3));
         f2.p.copy(v1);
         v2.x = og(v2.x, -9, 9);
         v2.y = og(v2.y, -9, 9);
         v2.z = og(v2.z, -9, 9);
-        v33.subVectors(v2, f2.v).multiplyScalar(0.5 / max45(dt, 1e-3));
+        v33.subVectors(v2, f2.v).multiplyScalar(0.5 / max46(dt, 1e-3));
         f2.v.copy(v2);
-        const n = max45(1, Math.ceil(dt / 0.012)), h = dt / n;
+        const n = max46(1, Math.ceil(dt / 0.012)), h = dt / n;
         for (let j = 0; j < n; j++) {
-          f2.u.addScaledVector(f2.x, -k * h).addScaledVector(v33, -h).addScaledVector(sw.a, -0.3 * h).multiplyScalar(exp32(-c * h));
+          f2.u.addScaledVector(f2.x, -k * h).addScaledVector(v33, -h).addScaledVector(sw.a, -0.3 * h).multiplyScalar(exp33(-c * h));
           f2.u.z += st3.wiatr * 14 * h;
           f2.x.addScaledVector(f2.u, h);
         }
@@ -60846,14 +61031,14 @@ ${GL_KON}
       st3.bieg += (biegC - st3.bieg) * wsp(dt, 0.12);
       st3.skret += (skC - st3.skret) * wsp(dt, 0.11);
       st3.ciasno += (ciasno - st3.ciasno) * wsp(dt, ciasno > st3.ciasno ? 0.13 : 0.07);
-      const v = we.v != null ? abs39(we.v) : ruchC * mix(PRED.chod, PRED.bieg, st3.bieg), dv = v - st3.v;
+      const v = we.v != null ? abs40(we.v) : ruchC * mix(PRED.chod, PRED.bieg, st3.bieg), dv = v - st3.v;
       st3.v += dv * wsp(dt, 0.08);
       st3.wiatr = og(st3.v * 0.34 + (slizg ? 1.1 : 0), 0, 1.5) * (plyw ? 0.25 : 1);
       const graLiczy = we.wPowietrzu != null || we.vy != null, wLocie = we.wPowietrzu ?? !!(we.skok || we.spada);
       st3.sama = !graLiczy;
       const wcisk = !!we.skok && !st3.poprzSkok && !(graLiczy && we.wPowietrzu == null && wLocie);
       st3.poprzSkok = !!we.skok;
-      st3.bufor = max45(0, st3.bufor - dt);
+      st3.bufor = max46(0, st3.bufor - dt);
       st3.odLad += dt;
       if (wcisk && !plyw) {
         if (st3.wPow || st3.faza_sk) st3.bufor = 0.9;
@@ -60882,10 +61067,10 @@ ${GL_KON}
         }
         const d = we.vy ?? (st3.wPow ? st3.vyWid - SKOK2.g * dt : 0);
         st3.vyWid = d;
-        st3.wys = max45(0, +we.wys || 0);
+        st3.wys = max46(0, +we.wys || 0);
       } else if (!plyw) {
         if (st3.wys > 0 || st3.vy > 0) {
-          const g = SKOK2.g * (abs39(st3.vy) < 1.1 ? 0.72 : st3.vy < 0 ? 1.12 : 1);
+          const g = SKOK2.g * (abs40(st3.vy) < 1.1 ? 0.72 : st3.vy < 0 ? 1.12 : 1);
           st3.vy -= g * dt;
           st3.wys += st3.vy * dt;
           if (st3.wys <= 0) {
@@ -60895,10 +61080,10 @@ ${GL_KON}
           }
         }
         st3.wPow = st3.wys > 0 || !!we.spada;
-        st3.vyWid = st3.wys > 0 ? st3.vy : we.spada ? max45(-4.5, (st3.vyWid || 0) - 11 * dt) : 0;
+        st3.vyWid = st3.wys > 0 ? st3.vy : we.spada ? max46(-4.5, (st3.vyWid || 0) - 11 * dt) : 0;
       }
       if (plyw) {
-        if (st3.sama) st3.wys = st3.wys > 2e-3 ? st3.wys * exp32(-dt / 0.09) : 0;
+        if (st3.sama) st3.wys = st3.wys > 2e-3 ? st3.wys * exp33(-dt / 0.09) : 0;
         st3.vy = 0;
         st3.faza_sk = "";
         st3.kolejka = 0;
@@ -60906,17 +61091,17 @@ ${GL_KON}
       }
       if (st3.wPow) {
         st3.tPow = bylo ? st3.tPow + dt : 0;
-        st3.vyMin = min43(bylo ? st3.vyMin : 0, st3.vyWid);
+        st3.vyMin = min44(bylo ? st3.vyMin : 0, st3.vyWid);
       }
       if (bylo && !st3.wPow) {
         const si = og(-(st3.vyMin || 0) / 4.2, 0.25, 1.35);
         st3.vyMin = 0;
         if (!plyw) {
-          zd.laduj = min43(1, si);
+          zd.laduj = min44(1, si);
           st3.odLad = 0;
           st3.sila = si;
           st3.sqv -= 4.6 * si;
-          if (si > 0.6) st3.mruga = max45(st3.mruga, 0.85);
+          if (si > 0.6) st3.mruga = max46(st3.mruga, 0.85);
           if (st3.bufor > 0 && !st3.kolejka) {
             st3.kolejka = 2;
             st3.bufor = 0;
@@ -60924,14 +61109,14 @@ ${GL_KON}
           if (st3.kolejka > 0) zacznijSkok(true);
         }
       }
-      const drepcze = max45(0, abs39(st3.skret) - 0.12) * (1 - gl2(0.05, 0.25, st3.ruch)), dlk = (mix(0.47, 1.02, gl2(0.66, 2.5, st3.v)) + 0.19 * max45(0, st3.v - 2.5)) * (1 - 0.45 * st3.ciasno), cz = st3.v / dlk + drepcze * 1.7, f0 = st3.faza;
+      const drepcze = max46(0, abs40(st3.skret) - 0.12) * (1 - gl2(0.05, 0.25, st3.ruch)), dlk = (mix(0.47, 1.02, gl2(0.66, 2.5, st3.v)) + 0.19 * max46(0, st3.v - 2.5)) * (1 - 0.45 * st3.ciasno), cz = st3.v / dlk + drepcze * 1.7, f0 = st3.faza;
       st3.faza = (st3.faza + cz * dt) % 1;
       if (!st3.wPow && !plyw && !slizg && cz > 0.2) {
         if (st3.faza < f0) zd.krokL = true;
         if (f0 < 0.5 && st3.faza >= 0.5) zd.krokP = true;
       }
       st3.plywFaza += dt * mix(0.9, nurk ? 1.15 : 1.75, og(st3.ruch));
-      const aktywny = ruchC > 0.05 || wcisk || plyw || slizg || ciasno > 0.05 || st3.wPow || st3.faza_sk || abs39(skC) > 0.25 || we.radosc || we.zdziwienie || st3.trzepT >= 0;
+      const aktywny = ruchC > 0.05 || wcisk || plyw || slizg || ciasno > 0.05 || st3.wPow || st3.faza_sk || abs40(skC) > 0.25 || we.radosc || we.zdziwienie || st3.trzepT >= 0;
       if (aktywny && !we.spij) {
         if (st3.sen > 0.3) {
           st3.mruga = 1;
@@ -60958,10 +61143,10 @@ ${GL_KON}
         const y = st3.vyWid;
         cel.wgore = gl2(0.5, 2.1, y);
         cel.spada = gl2(-0.4, -2.4, y);
-        cel.szczyt = max45(0, 1 - cel.wgore - cel.spada);
+        cel.szczyt = max46(0, 1 - cel.wgore - cel.spada);
       } else if (slizg) cel.slizg = 1;
       else {
-        const idz = max45(gl2(0.02, 0.35, st3.ruch), gl2(0, 0.3, drepcze) * 0.8), b = we.v != null || PRED.chod > 1.6 ? max45(gl2(1.25, 2.2, st3.v), 0) : gl2(0.15, 0.9, st3.bieg);
+        const idz = max46(gl2(0.02, 0.35, st3.ruch), gl2(0, 0.3, drepcze) * 0.8), b = we.v != null || PRED.chod > 1.6 ? max46(gl2(1.25, 2.2, st3.v), 0) : gl2(0.15, 0.9, st3.bieg);
         cel.stoi = 1 - idz;
         cel.idzie = idz * (1 - b);
         cel.biegnie = idz * b;
@@ -60999,7 +61184,7 @@ ${GL_KON}
         for (const n of NAZWY4) X[n] += p[n] * a;
       }
       zd.stan = naj;
-      const spok = w.stoi / suma * (1 - st3.sen), pl = max45(spok, 0.35 * (w.idzie + w.unosi) / suma);
+      const spok = w.stoi / suma * (1 - st3.sen), pl = max46(spok, 0.35 * (w.idzie + w.unosi) / suma);
       if (we.patrzNa) {
         v1.copy(we.patrzNa).applyMatrix4(m1.copy(obj.matrixWorld).invert()).sub(v2.set(0, 0.7, 0));
         wz.cy = og(Math.atan2(-v1.x, -v1.z), -1.1, 1.1);
@@ -61010,7 +61195,7 @@ ${GL_KON}
         const c0 = wz.cy;
         wz.cy = los() < 0.3 ? 0 : (los() * 2 - 1) * 0.85;
         wz.cp = (los() * 2 - 1) * 0.22 + 0.04;
-        if (abs39(wz.cy - c0) > 0.6 && st3.mruga <= 0) st3.mruga = 1;
+        if (abs40(wz.cy - c0) > 0.6 && st3.mruga <= 0) st3.mruga = 1;
       }
       {
         const k = we.patrzNa ? 1 : pl, cy = wz.cy * k, cp = wz.cp * k, om = 8.5, z = 0.85, n = 2, h = dt / n;
@@ -61028,8 +61213,8 @@ ${GL_KON}
         X.grz -= wz.y * 0.1;
         X.ex += -wz.ey;
         X.ey += wz.ep;
-        X.ul += 0.1 * max45(0, wz.y);
-        X.up += 0.1 * max45(0, -wz.y);
+        X.ul += 0.1 * max46(0, wz.y);
+        X.up += 0.1 * max46(0, -wz.y);
       }
       const zk = st3.skret * (0.35 + 0.65 * og(st3.v / PRED.bieg));
       X.gry -= 0.42 * st3.skret;
@@ -61089,14 +61274,14 @@ ${GL_KON}
         st3.nastGest = GESTY[st3.gest][0] + 2.2 + los() * 3;
       }
       if (st3.sen > 0.02) {
-        const sn = st3.sen, kiw = sen ? 0 : Math.pow(max45(0, sin43(st3.t * 1.35)), 3) - 0.5 * dzwon(st3.t * 1.35 / TAU2 % 1 - 0.47, 0.035);
+        const sn = st3.sen, kiw = sen ? 0 : Math.pow(max46(0, sin44(st3.t * 1.35)), 3) - 0.5 * dzwon(st3.t * 1.35 / TAU2 % 1 - 0.47, 0.035);
         X.grx -= 0.38 * kiw * sn;
-        X.lg = mix(X.lg, sen ? 1 : 0.62 + 0.36 * max45(0, kiw), gl2(0, 0.6, sn));
+        X.lg = mix(X.lg, sen ? 1 : 0.62 + 0.36 * max46(0, kiw), gl2(0, 0.6, sn));
         X.ld *= 1 - sn;
         X.us = mix(X.us, 0.75, sn);
         X.zr = mix(X.zr, 0.9, sn);
         if (sen) {
-          X.ot = max45(X.ot, 0.1 * (0.5 + 0.5 * sin43(st3.t * TAU2 * 0.2)) * gl2(0.8, 1, sn));
+          X.ot = max46(X.ot, 0.1 * (0.5 + 0.5 * sin44(st3.t * TAU2 * 0.2)) * gl2(0.8, 1, sn));
           X.ok = 0.6 * gl2(0.8, 1, sn);
         }
       }
@@ -61114,10 +61299,10 @@ ${GL_KON}
           return 4 * u * (1 - u);
         }, h1 = par(0.16, 0.6), h2 = par(0.7, 1.2), wl = st3.grunt;
         X.oy += (0.24 * h1 + 0.36 * h2) * mix(0.35, 1, spk) * wl;
-        X.s += ((t < 0.16 ? -0.24 * sin43(PI37 * t / 0.16) : 0) + 0.1 * h1 + 0.14 * h2 - 0.17 * (dzwon(t - 0.65, 0.05) + dzwon(t - 1.25, 0.06))) * wl;
+        X.s += ((t < 0.16 ? -0.24 * sin44(PI38 * t / 0.16) : 0) + 0.1 * h1 + 0.14 * h2 - 0.17 * (dzwon(t - 0.65, 0.05) + dzwon(t - 1.25, 0.06))) * wl;
         st3.obrDod = -TAU2 * gl2(0.68, 1.22, t) * (spk > 0.6 || st3.radObr ? 1 : 0);
         st3.radObr = st3.obrDod !== 0 && t < D - 0.05;
-        const ma = sin43(t * TAU2 * 4.2);
+        const ma = sin44(t * TAU2 * 4.2);
         X.la = mix(X.la, 2.7 + 0.22 * ma, e2);
         X.pa = mix(X.pa, 2.7 - 0.22 * ma, e2);
         X.lb = mix(X.lb, 0.62, e2);
@@ -61125,8 +61310,8 @@ ${GL_KON}
         X.ll = mix(X.ll, 0.12, e2);
         X.pl = mix(X.pl, 0.12, e2);
         X.grx += 0.16 * e2;
-        X.grz += 0.1 * sin43(t * TAU2 * 2.1) * e2;
-        X.oy2 += 0.95 * sin43(t * TAU2 * 3.6) * e2;
+        X.grz += 0.1 * sin44(t * TAU2 * 2.1) * e2;
+        X.oy2 += 0.95 * sin44(t * TAU2 * 3.6) * e2;
         X.op += 0.35 * e2;
         X.lg = mix(X.lg, 0.92, e2);
         X.ld = mix(X.ld, 1, e2);
@@ -61151,7 +61336,7 @@ ${GL_KON}
       st3.popZdz = !!we.zdziwienie;
       if (st3.zdziwT >= 0) {
         st3.zdziwT += dt;
-        const t = st3.zdziwT, D = 2, a = gl2(0, 0.07, t) * gl2(1, 0.62, t), c = gl2(0.62, 1, t) * gl2(D, D - 0.4, t), h = t < 0.3 ? 4 * (t / 0.3) * (1 - t / 0.3) : 0, dr = sin43(t * 55) * 0.02 * a;
+        const t = st3.zdziwT, D = 2, a = gl2(0, 0.07, t) * gl2(1, 0.62, t), c = gl2(0.62, 1, t) * gl2(D, D - 0.4, t), h = t < 0.3 ? 4 * (t / 0.3) * (1 - t / 0.3) : 0, dr = sin44(t * 55) * 0.02 * a;
         X.oy += 0.1 * h * st3.grunt;
         X.s += 0.07 * a;
         X.brx += 0.13 * a - 0.17 * c;
@@ -61169,7 +61354,7 @@ ${GL_KON}
         X.la = mix(X.la, 1.5, c);
         X.lb = mix(X.lb, -0.1, c);
         X.ll = mix(X.ll, 1.25, c);
-        X.lg = mix(X.lg, -0.05, max45(a, c));
+        X.lg = mix(X.lg, -0.05, max46(a, c));
         X.zr = mix(X.zr, 0.66, a);
         X.zr = mix(X.zr, 1.2, c);
         X.ot = mix(X.ot, 0.62, a);
@@ -61195,7 +61380,7 @@ ${GL_KON}
       zd.otrzepuje = st3.trzepT >= 0;
       if (st3.trzepT >= 0) {
         st3.trzepT += dt;
-        const t = st3.trzepT, D = 1.75, e2 = gl2(0.12, 0.42, t) * gl2(1.42, 1.08, t), cz2 = TAU2 * 5.6, r = mix(1, 0.6, og(st3.ruch)), a = (i) => sin43(cz2 * (t - i * 0.028)) * e2 * r;
+        const t = st3.trzepT, D = 1.75, e2 = gl2(0.12, 0.42, t) * gl2(1.42, 1.08, t), cz2 = TAU2 * 5.6, r = mix(1, 0.6, og(st3.ruch)), a = (i) => sin44(cz2 * (t - i * 0.028)) * e2 * r;
         const prz = gl2(0, 0.16, t) * gl2(0.5, 0.2, t);
         X.s += -0.13 * prz - 0.05 * e2;
         X.brx -= 0.16 * (prz + e2) * r;
@@ -61208,8 +61393,8 @@ ${GL_KON}
         X.bry += 0.2 * a(3);
         X.bx += 0.014 * a(3);
         X.oy2 += 1.2 * a(4.4);
-        X.lg = mix(X.lg, 1, max45(e2, prz));
-        X.ld = mix(X.ld, 0.85, max45(e2, prz));
+        X.lg = mix(X.lg, 1, max46(e2, prz));
+        X.ld = mix(X.ld, 0.85, max46(e2, prz));
         X.us = mix(X.us, 0.25, e2);
         X.la += 0.45 * a(2);
         X.pa -= 0.45 * a(2);
@@ -61220,8 +61405,8 @@ ${GL_KON}
           const ile = los() < dt * 46 ? 2 : 0;
           for (let i = 0; i < ile; i++) {
             const kt = los() * TAU2, yy = 0.3 + los() * 0.6;
-            v1.set(cos44(kt) * 0.26, yy, sin43(kt) * 0.24);
-            kropla(v1, [cos44(kt) * (1.4 + los() * 1.6), 0.8 + los() * 1.8, sin43(kt) * (1.4 + los() * 1.4)], 0.014 + los() * 0.02, 0.75);
+            v1.set(cos45(kt) * 0.26, yy, sin44(kt) * 0.24);
+            kropla(v1, [cos45(kt) * (1.4 + los() * 1.6), 0.8 + los() * 1.8, sin44(kt) * (1.4 + los() * 1.4)], 0.014 + los() * 0.02, 0.75);
           }
         }
         if (t >= D + 0.5) st3.trzepT = -1;
@@ -61230,17 +61415,17 @@ ${GL_KON}
         v1.set((los() - 0.5) * 0.06, 0.6, -0.31).applyMatrix4(MK[K.glow]);
         kropla(v1, [(los() - 0.5) * 0.2, 0.9 + los() * 0.5, 0.2], 0.012 + los() * 0.018, 1.2);
       }
-      if (st3.wPow || st3.odLad < 0.5 || st3.zdziwT >= 0 && st3.zdziwT < 1.1) st3.nastMrug = max45(st3.nastMrug, 0.4);
+      if (st3.wPow || st3.odLad < 0.5 || st3.zdziwT >= 0 && st3.zdziwT < 1.1) st3.nastMrug = max46(st3.nastMrug, 0.4);
       if ((st3.nastMrug -= dt) < 0) {
         st3.mruga = 1;
         st3.nastMrug = los() < 0.18 ? 0.28 : 2.2 + los() * 3.4;
       }
-      st3.mruga = max45(0, st3.mruga - dt / 0.17);
-      const mr = st3.mruga > 0 ? sin43(PI37 * og(st3.mruga)) : 0;
+      st3.mruga = max46(0, st3.mruga - dt / 0.17);
+      const mr = st3.mruga > 0 ? sin44(PI38 * og(st3.mruga)) : 0;
       const szyb = { lg: 0.02, ld: 0.04, ex: 0.02, ey: 0.02, oy: 8e-3, slx: 0.02, sly: 0.016, slz: 0.016, slr: 0.02, spx: 0.02, spy: 0.016, spz: 0.016, spr: 0.02, s: 0.022, gry: 0.026, grz: 0.026, kry: 0.026, bry: 0.026, by: 0.022, ow: 0.03 };
       for (const n of NAZWY4) G2[n] += (X[n] - G2[n]) * wsp(dt, szyb[n] ?? 0.042);
       {
-        const n = max45(1, Math.ceil(dt / 8e-3)), h = dt / n, om = TAU2 * 3.7, z = 0.27;
+        const n = max46(1, Math.ceil(dt / 8e-3)), h = dt / n, om = TAU2 * 3.7, z = 0.27;
         for (let i = 0; i < n; i++) {
           st3.sqv += (om * om * (1 - st3.sq) - 2 * z * om * st3.sqv) * h;
           st3.sq += st3.sqv * h;
@@ -61248,7 +61433,7 @@ ${GL_KON}
         st3.sq = og(st3.sq, 0.62, 1.32);
       }
       ustawKosci(G2, st3.sq);
-      st3.resztaDt = min43(0.07, st3.resztaDt + dt);
+      st3.resztaDt = min44(0.07, st3.resztaDt + dt);
       const H2 = 1 / 110;
       while (st3.resztaDt >= H2) {
         symuluj(H2, plyw);
@@ -61258,7 +61443,7 @@ ${GL_KON}
       for (let i = 0; i < NB; i++) MK[i].toArray(kosciGl, i * 16);
       U.uCzas.value = st3.t;
       {
-        const g = max45(G2.lg, mr), d = max45(G2.ld, 0.55 * mr);
+        const g = max46(G2.lg, mr), d = max46(G2.ld, 0.55 * mr);
         U.uLid.value.set(g, d, g, d);
       }
       ;
@@ -61269,9 +61454,9 @@ ${GL_KON}
       U.uDlug.value = J.dlug * (1 - 0.3 * st3.mokre);
       U.uPuch.value = G2.pu;
       zd.wys = st3.wys + G2.oy;
-      const wc = max45(0, (st3.sama ? st3.wys : +we.wys || 0) + G2.oy);
+      const wc = max46(0, (st3.sama ? st3.wys : +we.wys || 0) + G2.oy);
       cien.position.y = 0.012 - (st3.sama ? 0 : +we.wys || 0);
-      const sc = 1 + 0.35 * min43(1, wc) + 0.25 * (w.slizg + w.siedzi) / suma;
+      const sc = 1 + 0.35 * min44(1, wc) + 0.25 * (w.slizg + w.siedzi) / suma;
       cien.scale.set(sc * (1 + G2.sx), sc * (1 + G2.sz), 1);
       cien.material.uniforms.uMoc.value = plyw ? 0 : 0.62 / (1 + 2.4 * wc);
       let zyje = false;
@@ -61325,7 +61510,7 @@ ${GL_KON}
       gesty: Object.keys(GESTY),
       warstwy(n) {
         n = Math.round(og(n, 4, 40));
-        const n2 = max45(3, Math.round(n * J.warstw2 / J.warstw));
+        const n2 = max46(3, Math.round(n * J.warstw2 / J.warstw));
         siatki2.futro.instanceCount = n;
         siatki2.futro2.instanceCount = n2 - 1;
         mf.uniforms.uWarstw.value = n;

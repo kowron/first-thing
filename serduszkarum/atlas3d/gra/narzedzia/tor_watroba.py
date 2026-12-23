@@ -1,12 +1,12 @@
 """tor_watroba.py → gra/tory/tor_watroba.json: osie dróg żółciowych [mm atlasu] zgodnie z prądem żółci (wątroba → brodawka), z pok/tor_watroba.json i gałęzi śródwątrobowych z pok/watroba.json.
-Świadome skrócenie: od gałęzi prawej do przewodu międzypłacikowego jest w modelu 38 mm (ostatnie 18 mm zwęża się do 0,11 mm); w naturze to kilkanaście kolejnych podziałów."""
+Świadome skrócenie: od gałęzi prawej do przewodu międzypłacikowego jest w modelu 20 mm (światło zwęża się od 1,2 do 0,11 mm); w naturze to kilkanaście kolejnych podziałów."""
 import json, os; import numpy as np
 T3 = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); tw = {t['id']: t for t in json.load(open(T3+'/pok/tor_watroba.json'))['tory']}; D = json.load(open(T3+'/pok/watroba.json'))['e']
 dl = lambda P: np.r_[0, np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]; A = lambda i: (np.array(tw[i]['os'], float), np.array(tw[i]['r'], float))
 galezie = [(np.array(e['os'], float).reshape(-1, 3)/20, np.array(e['r'], float)/80) for e in D if e['i'] == 'p-z-wewnatrzwatrobowe']; prom = lambda e: e
 # gałąź, która odchodzi od gałęzi prawej blisko jej końca i biegnie w głąb płata prawego
-P, r = next(g for g in galezie if np.linalg.norm(g[0][0]-[-29.4, -146.3, 1107]) < .3); l = dl(P); DL = 38.; s = np.arange(0, DL+.01, 2.); W = np.stack([np.interp(s, l, P[:, c]) for c in range(3)], 1)
-rw = np.interp(s, [0, 8, 20, 30, 38], [1.22, 1.02, .70, .28, .112])
+P, r = next(g for g in galezie if np.linalg.norm(g[0][0]-[-29.4, -146.3, 1107]) < .3); l = dl(P); DL = 20.; s = np.arange(0, DL+.01, 1.25); W = np.stack([np.interp(s, l, P[:, c]) for c in range(3)], 1)
+rw = np.interp(s, [0, 5, 11, 16, 20], [1.22, .95, .55, .25, .112])
 GP, gr = A('p-z-galaz-prawa'); j = int(np.argmin(np.linalg.norm(GP-W[0], axis=1))); pr = np.vstack([W[::-1], GP[j+1:]]); rp = np.r_[rw[::-1], gr[j+1:]]
 wat, rwat = A('p-z-przewod-watrobowy'); zol, rz = A('p-z-przewod-zolciowy'); rz = rz.copy(); rz[-3:] = [1.75, 1.95, 1.25]     # bańka i ujście
 pe, rpe = A('p-pecherzyk-zolciowy'); pp, rpp = A('p-z-przewod-pecherzykowy'); tr, rt = A('p-t-przewod-trzustkowy'); le, rl = A('p-z-galaz-lewa')

@@ -1,0 +1,368 @@
+[
+ {
+  "gdzie": "Tętnice: p-wyrostek-robaczkowy i p-jelito-slepe (un_p-wyrostek-robaczkowy_t/z, un_p-jelito-slepe_t)",
+  "co": "Blady, krótki odcinek podpisany „t. krezkowa górna” (w żyłach „ż. krezkowa górna”) wisi w powietrzu: nie łączy się z resztą i oba końce ma urwane. T. krętniczo-okrężnicza jest w drzewku karty, a na modelu nie ma jej napisu (przy wyrostku i kątnicy). Sam narząd ledwo widać.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Okolica Otrzewna (13-otrz-2x.jpg)",
+  "co": "Kropki podpisów leżą na narządach zasłaniających. „Więzadło wątrobno-dwunastnicze” i „przeponowo-śledzionowe” wskazują żołądek, „przeponowo-żołądkowe” i „otrzewna” wątrobę, „okrężnica poprzeczna” prawy bok okrężnicy. Student nauczy się złych miejsc. Jest 9 napisów, przy wcześniejszym wejściu było 7. Ciemne kanciaste płaty nad wątrobą wyglądają jak błąd rysowania.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Sprawdź się → Wskaż (żołądek, wyrostek)",
+  "co": "Po przełączeniu z „Nazwij” na „Wskaż” na modelu zostaje znacznik „?” z odnośnikiem i złote podświetlenie z poprzedniego pytania. Pokazują coś innego niż to, o co pyta nowe zadanie (np. „komora żołądka” lub „punkt McBurneya”).",
+  "waga": "blad",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "ANG: karta narządu w trybie Tętnice/Żyły (p-zoladek)",
+  "co": "Przy ANG karta „Narząd” ma podtytuł „Stomach”, a po dotknięciu „Tętnice” wraca łacina „ventriculus (gaster)”. Karty samych naczyń są po angielsku.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-zb-szkliwo, przekrój zęba (z-szkliwo.jpg; to samo na planszy 2)",
+  "co": "Wybrane szkliwo nie jest podświetlone. Miazga to poszarpana czerwona gwiazda z ostrymi kolcami, szkliwo jest niebieskie, na szkliwie siedzi niezrozumiały pomarańczowy „ślimaczek”, sąsiednie zęby są ucięte.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-polozenie-zewnatrzotrzewnowe (z-polozenie.jpg)",
+  "co": "Widać tylko nerki, moczowody i dużą czerwoną obręcz w miednicy na wysokości pęcherza i krocza, bez napisu. Wygląda jak błąd. Nic nie jest podświetlone na pomarańczowo, a innych narządów zaotrzewnowych (trzustka, dwunastnica) nie ma.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Sprawdź się z „Całość” (cały człowiek)",
+  "co": "Pada polecenie „Wskaż na ciele: zastawka okrężnicy (Bauhina)” przy widoku całej postaci z boku. To drobna struktura wewnątrz jelita, nie da się jej wskazać. W kolejce są też np. naprężacz podniebienia i komora żołądka (jama niedostępna z zewnątrz).",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Przyciski po prawej (ludzik, warstwy, kadr): widok Całość, karty i tryb Tętnice",
+  "co": "Zasłaniają i ucinają napisy: „żołąde…” na całej postaci (noc po przybliżeniu i dzień), „t. żołądkowo-sieciowa le…”, „aorta brzusz…”, „krzywizna żołądka mniejsza”, „sieć mniejsza”, „blaszka wewnętrzna powięzi szyi”, „drogi żółciowe wewnątrzwątrobowe”.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Tętnice: p-jelito-cienkie, p-jelito-czcze, p-jelito-krete (także żyły)",
+  "co": "Gęsty kłąb setek krótkich gałązek całkowicie zakrywa jelito i sterczy końcami w powietrzu, nie widać, co jest unaczynione. W żyłach czczego i krętego część odcinków jest szara, jakby niepomalowana.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Tętnice proste jelita po dotknięciu (g9 w gc.jpg)",
+  "co": "Jedno dotknięcie tętniczki daje skok powiększenia z ok. 2,4 do 9,5, traci się orientację. Tętnice proste kończą się w powietrzu nad ścianą jelita zamiast na niej.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Żyły: p-zoladek, p-sledziona, p-pecherzyk-zolciowy, p-drogi-zolciowe, p-trzustka",
+  "co": "Całe drzewo żył wewnątrz wątroby (duża granatowa miotła w lewym górnym rogu) zajmuje więcej miejsca niż żyły oglądanego narządu i odciąga wzrok.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Tętnice/Żyły: p-przelyk",
+  "co": "Kadr obejmuje pół ciała z głową, a samego przełyku prawie nie widać. W żyłach napis „żż. przełykowe” występuje dwa razy naraz.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Żyły: p-migdalek-podniebienny, p-jezyk",
+  "co": "Przy migdałku kropka „ż. szyjna wewnętrzna” leży obok urwanego kikuta, żyła u góry kończy się w powietrzu. Żyły języka to proste, krzyżujące się patyczki urwane na końcach.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-sploty-zylne-gardla, p-z-galaz-lewa, p-m-naprezacz-podniebienia",
+  "co": "Naczynia, przewód lub mięśnie wiszą w powietrzu z urwanymi końcami: kratka splotu, sama zielona rurka gałęzi lewej, mięśnie naprężacza bez kości.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Wybrane mięśnie: p-m-przeponowo-przelykowy, p-zw-zewn-powierzchowna, p-dzwigacz-odbytu, p-bukiet-riolana; także p-uchylek-kretniczy",
+  "co": "Wybrana struktura nie świeci się na pomarańczowo, wskazuje ją tylko kropka napisu. Uchyłek Meckela wygląda jak zwykła pętla jelita.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-z-zwieracz-oddiego, p-t-zwieracz",
+  "co": "Zwieracze to karbowana „harmonijka” z krążków wisząca osobno, bez brodawki i ściany dwunastnicy. Student nie zrozumie, co to i gdzie leży.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-kieszonki-morgagniego, p-zachylki-przyodbytnicze, p-przysadka-gardlowa, p-zachylek-przydwunastniczy",
+  "co": "Nieczytelne bryły: trzy żółte „robaki” w poszarpanym przekroju, dwa płatki na niebieskiej bryle, kołek na poszarpanej „beczce”, drobny skrawek między uciętymi jelitami.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-policzki, p-wargi (Tętnice/Żyły), p-guzek-wargi-gornej",
+  "co": "Policzek to osobne płaskie klocki w powietrzu, wargi w trybie naczyń to kanciasta oliwkowa płyta, w widoku narządu to owalny płat skóry z ustami (wygląda jak wycinek twarzy lub maska).",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-zb-zwarcie, p-zb-zabki-sieczne",
+  "co": "Przy zwarciu ze szpar między zębami sterczą złote „gwoździe”, a zęby bez dziąseł z gołymi korzeniami wyglądają jak szczotka. „Ząbki i listewki” to trzy płaskie paski namalowane na zębie, ząbków na brzegu siecznym nie widać.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-t-szyjka, p-t-bruzda-tetnicy, p-t-zwieracz, p-z-cz-naddwunastnicza",
+  "co": "Kropki „blaszka Treitza” i „dopływy przewodu trzustkowego” wiszą w pustym miejscu. Napisy „gruczoły przewodów żółciowych” i „fałdy podłużne” nakładają się bez czytelnego celu. Powierzchnia trzustki jest bardzo grudkowata, bruzdy tętnicy śledzionowej prawie nie widać.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "p-w-plat-prawy (z-plat.jpg), p-s-brzeg-dolny, p-s-torebka",
+  "co": "Na płacie prawym brunatne plamki przebijają przez podświetlenie, brzeg jest poszarpany. Linia brzegu dolnego śledziony biegnie oderwana pod narządem. Torebka śledziony wygląda jak biała dziura lub naklejka.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Okolica Jelita",
+  "co": "9 napisów (limit 6–8) i drobiazgi (taśma swobodna, taśma sieciowa, przyczepki sieciowe) zamiast jelita ślepego, wyrostka i okrężnicy wstępującej. Dwunastnica to ucięty kikut, a jej kropka leży na okrężnicy.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Całość po przybliżeniu (g1–g5 w g.jpg i gb.jpg)",
+  "co": "Długie odnośniki krzyżują się w pęku, znów taśmy i przyczepki. Przez żołądek i okrężnicę przebijają żółte przerywane linie (chyba drogi żółciowe), które wyglądają jak szew lub usterka.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Okolica Usta",
+  "co": "Zestaw napisów zmienia się między wejściami (raz język, podniebienie, dziąsła, łuk; raz głównie pojedyncze zęby trzonowe i przedtrzonowe). Nie ma warg ani przedsionka. Po ponownym otwarciu atlasu przez chwilę jest sam napis „język”. Napisy zasłaniają przekrój.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Więcej → Rozwiń wszystko (r1 w rz.jpg)",
+  "co": "Sieć większa zakrywa jelita, a napisy „jelito czcze” i „jelito kręte” trafiają w sieć lub w bok brzucha.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Plansze → Powiększ (plansza 1, przekrój strzałkowy)",
+  "co": "Około 40 napisów naraz wypełnia ekran telefonu, obraz zostaje malutki w środku, u góry napisy się nakładają.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Tętnice i Żyły: p-jama-ustna",
+  "co": "Za dużo napisów na telefonie (ok. 9 przy tętnicach) na gęstej plątaninie naczyń.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Karta w trybie Żyły: „do serca przez: ż. główna dolna › żż. wątrobowe” (i „ż. główna górna › ż. ramienno-głowowa”)",
+  "co": "Strzałki „›” sugerują odwrotny kierunek przepływu niż rzeczywisty (krew płynie z żył wątrobowych do żyły głównej dolnej).",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Tytuł i ścieżka drzewa",
+  "co": "Ekran główny mówi „Układ pokarmowy”, a ścieżka, wyszukiwarka i karta korzenia „układ trawienny”.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Karta każdej pozycji bez części",
+  "co": "Domyślnie otwiera się lista „Należy do” zamiast „Opis”, więc opis wymaga dodatkowego dotknięcia.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Wyszukiwarka „żyła wrotna”; p-dol-kulszowo-odbytniczy",
+  "co": "Są dwie pozycje „Żyła wrotna” (naczynie i miejsce we wnęce wątroby), łatwo je pomylić. „Tłuszcz dołu kulszowo-odbytniczego” ma łacinę samego dołu (fossa ischiorectalis).",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Notatki: przyciski „W atlasie”",
+  "co": "Przyciski otwierające tętnice i żyły wyglądają i nazywają się tak samo jak te do narządu. Przy składaniu jeden cel nie został znaleziony (uchyłek krętniczy / Meckela). Przy ANG w notatce o żołądku jest „(Stomach, Stomach)”.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Źródła (menu Więcej)",
+  "co": "Wymieniony tylko Bochenek t. III, a naczynia pochodzą też z t. V.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Konsola",
+  "co": "Błędów nie było. Przy otwarciu pojawia się ostrzeżenie „Multiple instances of Three.js being imported”.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Zakres przeglądu (informacja, nie usterka)",
+  "co": "Telefon 390×780 w Chromium z rysowaniem programowym, noc i częściowo dzień. Wszystkie 876 pozycji dały się wybrać automatem i coś pokazują; 96 obejrzałem wzrokiem, do tego 25 narządów × Tętnice i Żyły. Gesty działają, dotknięcie modelu nie oddalało. Przyciski z notatek tylko z rozdziału o żołądku, plansze 1, 2, 3, 6, 7, 8 wyrywkowo (bez 4 i 5). Nie sprawdzone na prawdziwym telefonie. Zrzuty: /tmp/claude-0/s/560123589124/scratchpad/t3d/cache/przeglad_tel/sh/",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-telefon"
+ },
+ {
+  "gdzie": "Sprawdź się → Wskaż, błędna odpowiedź (silnik/app3d.js linia 438, funkcja toByl)",
+  "co": "Błąd gramatyczny: „To była jelito kręte.” Funkcja daje „To była” każdej nazwie spoza kilku wyjątków, więc tak samo wyjdzie przy „przełyk”, „żołądek”, „język”, „wyrostek”, „gardło”.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Okolica Jelita, komputer 1440×900, podpisy",
+  "co": "Kropka podpisu „okrężnica esowata (esica)” leży na czerwonej pętli jelita czczego po lewej stronie pacjenta, nie na esicy. Kropka „jelito ślepe (kątnica)” stoi na taśmie okrężnicy wstępującej, powyżej kątnicy. Student nauczy się złego miejsca.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Okolica Otrzewna, komputer i tablet, podpisy",
+  "co": "Podpisy wskazują nie to, co nazywają: „więzadło przeponowo-śledzionowe” i (na tablecie) „więzadło wątrobno-dwunastnicze” mają kropkę na żołądku, „wątroba” na komputerze w okolicy sieci mniejszej. „Więzadło przeponowo-okrężnicze” to blady patyk sterczący samotnie w bok z sieci większej.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Żołądek → ściana przednia / przestrzeń półksiężycowata Traubego (p-przestrzen-traubego)",
+  "co": "Granice przestrzeni Traubego to długie żółte pręty wiszące w powietrzu pod żołądkiem, bez widocznych żeber ani innego punktu odniesienia. Po przybliżeniu i kliknięciu żołądka przecinają cały ekran jak włócznie i zasłaniają narząd.",
+  "waga": "blad",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Po wybraniu narządu: Śledziona, Trzustka, Dwunastnica, Żołądek; także wargi („język”) i policzki („błona śluzowa”, „gruczoły policzkowe”)",
+  "co": "Podpisy sąsiadów (przełyk, żołądek, wątroba, trzustka, otrzewna, jelito czcze i kręte) mają kropki w pustym ciemnym miejscu, bo te narządy są prawie całkiem wygaszone. Przy śledzionie i trzustce to 4–5 napisów wskazujących nic; „otrzewna” chowa się przy trzustce pod paskiem ścieżki.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Żyły: żołądek, dwunastnica, jelito czcze, śledziona, pęcherzyk, drogi żółciowe, trzustka",
+  "co": "Gęsty niebieski krzak żył wątrobowych wisi w powietrzu (wątroba wygaszona), wystaje poza narządy i zasłania to, o co pytał student. Przy żołądku przykrywa jego lewą górną część.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Tętnice: wątroba i pęcherzyk żółciowy",
+  "co": "Droga od aorty nie jest podpisana: brak napisów „pień trzewny” i „t. wątrobowa wspólna”, za to są trzy napisy aorty (wstępująca, piersiowa, brzuszna). Przy pęcherzyku górny koniec gałęzi prawej urywa się w powietrzu i nie widać, skąd wychodzi t. pęcherzykowa.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Zęby → budowa zęba, szkliwo, ozębna, osadzenie (komputer, tablet, plansza 2)",
+  "co": "Z sąsiedniego zęba po prawej sterczy czerwony prostokątny klocek (wygląda jak błąd rysunku). Na tablecie czerwone i niebieskie naczynia wystają pod dolną krawędź bloczka i kończą się w powietrzu.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Zęby → szkliwo",
+  "co": "Wybrane szkliwo świeci na niebiesko tylko jako pas pod białymi wierzchołkami koron. Student może uznać, że szkliwo to niebieska warstwa, a biała część nad nią to coś innego.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Plansza 2, ujęcie „Zęby mleczne”",
+  "co": "Zęby mleczne są całe łososiowo-czerwone i wyglądają jak dziąsło albo mięso, nie jak zęby (w widoku 3D są jasne).",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Odbytnica → fałdy (słupy) odbytnicze",
+  "co": "Słupy to osobne żółte ostrza stojące w świetle, odstające od ściany. Wyglądają jak płomyki lub zęby, nie jak podłużne fałdy błony śluzowej.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Jelito cienkie → krezka; Otrzewna → zachyłek dwunastniczo-jelitowy górny; fałd pępkowy boczny",
+  "co": "Bryły schematyczne i poszarpane: krezka to płaskie żółte trójkąty jak z kartonu; tło zachyłka to pomarszczona blada płachta z postrzępionymi dziurami; przednia ściana brzucha to płaski czerwony i niebieski panel z patykami, bez wyjaśnienia barw.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Okolica Usta, tablet 820×1180 (oraz wybór „jama ustna” na obu ekranach)",
+  "co": "Podpisy to głównie pojedyncze zęby (trzeci trzonowiec, przedtrzonowce, siekacze) i „powierzchnia podniebienna”, „wyrostek zębodołowy szczęki”. W okolicy Usta na tablecie brak „język”, „podniebienie”, „wargi”. Światło jamy ustnej to pełny jasnoniebieski pas w barwie chrząstek i krążków, więc wygląda jak twarda struktura.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Gardło → część nosowa gardła; migdałek gardłowy",
+  "co": "Część nosowa gardła świeci jako płaski błękitny wielokąt podobny do krążka międzykręgowego. Migdałek gardłowy to prążkowany pomarańczowy blok w obciętym „pudle” z wiszącym żółtym kółkiem.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Okolice Przełyk, Jelita i Odbytnica",
+  "co": "Narządy kończą się płaskim obciętym otworem w powietrzu, bo sąsiad jest wygaszony: dół przełyku, początek dwunastnicy, górny koniec odbytnicy (brak esicy). Dolny brzeg zwieraczy odbytu jest postrzępiony. W okolicach Przełyk, Żołądek i Odbytnica jest przy tym tylko 1 napis (na 33, 61 i 65 części).",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Jama ustna → cieśń gardła",
+  "co": "Cieśń obrysowana jest żółtą linią w kształcie litery M („uszy”) na pełnej bryle; nie widać żadnego otworu ani jego granic.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Żołądek → fałdy błony śluzowej (żołądek otwarty)",
+  "co": "Kropka podpisu „fałdy błony śluzowej” trafia w dolny koniec przełyku, nie w fałdy żołądka.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Wątroba i drogi żółciowe: okolica Wątroba, komputer",
+  "co": "Kropka „pęcherzyk żółciowy” nakłada się na kropkę „przewód trzustkowy dodatkowy” i leży na brzegu trzustki, nie na pęcherzyku. Kropka „wątroba” leży na przewodach żółciowych.",
+  "waga": "przeszkadza",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Komputer, najechanie myszą po przelocie kamery",
+  "co": "Dymek i podświetlenie części spod kursora zostają po zmianie widoku: czarny napis „mięsień bródkowo-gnykowy” wisiał na języku i podniebieniu przez kolejne wybory, a mięsień sterczał jako ciemny kolec przed podniebieniem, aż mysz się ruszyła.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Sprawdź się (komputer i tablet)",
+  "co": "Odsłaniaj daje 20 znaków zapytania (limit napisów na komputerze to 16). W Nazwij zdarzają się zupełnie niepasujące odpowiedzi („zęby” przy śliniankach, „koniec tylny” przy narządach), kadr bywa bardzo ciasny, a na tablecie góra żołądka jest ucięta.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Wyszukiwarka",
+  "co": "„woreczek” nic nie znajduje („Nie ma takiej nazwy”). „Żyła wrotna” i „Tętnica wątrobowa właściwa” pojawiają się po dwa razy pod tą samą nazwą (naczynie i część wątroby). Tekst zachęty w polu jest ucięty: „Szukaj narządu lub …”.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Ścieżka i lista nad modelem",
+  "co": "Korzeń drzewa nazywa się „układ trawienny”, a tytuł i przycisk mówią „Układ pokarmowy” / „Pokarmowy”.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Plansze 1 i 5",
+  "co": "W jamie nosowej na przekroju strzałkowym stoi samotny żółty pręt. „Torebka Glissona” pokazana jest jako okrągła brunatna plama, która wygląda jak dziura w wątrobie.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Okolica Jelita, pętle jelita cienkiego",
+  "co": "Na pętlach widać szwy i pierścienie w miejscach łączenia odcinków siatki.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Komputer: dolny pasek, napis okolicy, stopka, ponowne wejście",
+  "co": "„Kości” i „Same narządy” prawie się zlewają. W okolicy Usta napis „272 części w tej okolicy” i podpis autorów ciała leżą na modelu i są nieczytelne. Po ponownym wejściu zdarza się, że przycisk „Całość” świeci, a kadr jest mocno przybliżony na wątrobę i żołądek.",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ },
+ {
+  "gdzie": "Konsola przeglądarki",
+  "co": "Błędów i 404 brak. Jest tylko ostrzeżenie „Multiple instances of Three.js being imported” (i o KHR_parallel_shader_compile z przeglądarki testowej).",
+  "waga": "drobiazg",
+  "kto": "PRZEGLAD-komputer"
+ }
+]

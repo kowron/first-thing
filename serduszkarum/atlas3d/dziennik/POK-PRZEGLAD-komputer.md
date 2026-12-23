@@ -1,2 +1,3 @@
 # POK-PRZEGLAD-komputer – dziennik
 - 15:52 UTC start. Migawka próbnej strony w przeglad_komp/strona (z wyjscie_pok 15:45; proba_brz nie ruszam, żeby nie przeszkadzać innym). Skrypty i zrzuty: przeglad_komp/.
+- 16:43 UTC KONIEC. Przejrzane na komputerze: wejścia (zakładka, „W atlasie”), 8 okolic, 96 pozycji (po 6), 24 narządy w Tętnicach i Żyłach, wyszukiwarka, „Sprawdź się” (3 tryby), ANG, 8 plansz, klik na modelu (nie oddala). Tablet 820×1180: wejście, 8 okolic, gesty (1 i 2 palce, stuknięcie), kilka narządów, sprawdzian, plansze. Konsola bez błędów (tylko ostrzeżenia THREE). Nic nie poprawiane. Zrzuty: przeglad_komp/zrzuty/. Flagi oddane w wyniku zlecenia. Serwer próbny zatrzymany.

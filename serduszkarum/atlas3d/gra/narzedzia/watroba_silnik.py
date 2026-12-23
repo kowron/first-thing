@@ -17,5 +17,7 @@ z("g.ru.gdzie(vA.copy(kX).multiplyScalar(kw).add(poz), g.s, wR); nurk", "g.ru.gd
 z("P.dymek?.('Zastawka puszcza", "P.dymek?.(w.dymek || 'Zastawka puszcza", '2a'); z("t = 'Złap falę robaczkową'", "t = g.sw.naFali || 'Złap falę robaczkową'", '2b'); z("t = q.zamkniete && J.otwarte(q) ? 'Wślizgnij się, póki otwarta' : q.przycisk", "t = q.przycisk", '2c')
 # (3) podpis (skala) także w dużym świecie
 z("g.sw.glowny ? '' : g.sw.m.podpis || ''", "g.sw.glowny ? g.sw.podpis?.(g.s) || '' : g.sw.m.podpis || ''", '3')
+# (5) świat może poprosić o krótki dymek: S.dymek = 'tekst'
+z("function krok(dt) { S.t += dt;", "function krok(dt) { S.t += dt; if (S.dymek) { P.dymek?.(S.dymek); S.dymek = null }", '5')
 # (4) skok z mapy i postaw() nie mogą zakładać długiej rury (światy mikro mają L od 60 jednostek)
 open(D+'watroba_gra.js', 'w').write(s)
