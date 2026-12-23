@@ -53,6 +53,9 @@ def uklady(rap):
                 r = subprocess.run([sys.executable, T3+'/lib/odd.py', 'sklej'], capture_output=True, text=True, env=dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1'))
                 if r.returncode: raise SystemExit('BŁĄD sklejania układu oddechowego: '+r.stderr[-900:])
                 uw = [l for l in r.stdout.splitlines() if l.startswith('UWAGA')]; rap.append('oddechowy z regionów: %s; uwag: %d%s' % (', '.join(x[:-5] for x in reg), len(uw), ' (np. '+uw[0][6:]+')' if uw else ''))
+        if u == 'o' and os.path.exists(zrodlo) and '--bez-odd' not in sys.argv:       # co widać z zewnątrz i w jakiej kolejności to podpisywać przy przybliżaniu (pole odk w dane3d_odd.json)
+            if '"odk"' not in czyt(zrodlo) or os.path.getmtime(TU+'/odkryj.mjs') > os.path.getmtime(zrodlo):
+                r = subprocess.run(['node', TU+'/odkryj.mjs', 'o'], capture_output=True, text=True); rap.append('odkrywanie (oddechowy): '+(r.stdout.strip().splitlines() or ['?'])[-1][:200] if not r.returncode else 'UWAGA – błąd odkryj.mjs o: '+r.stderr[-300:])
         if not os.path.exists(zrodlo) or (u == 'z' and '--bez-zyl' in sys.argv) or (u == 'o' and '--bez-odd' in sys.argv): continue
         d = json.loads(czyt(zrodlo)); jest = {e['i'] for e in d['e']+d.get('b', [])+d.get('pk', [])}; brak = [i for i in id_drzewa({'z': 'mapa_zyl', 'o': 'mapa_odd'}[u]) if i not in jest]; rap.append('%s: %d egzemplarzy, %d id; bez rysunku 3D: %d%s' % (f, len(d['e']), len(jest), len(brak), ' ('+', '.join(brak[:14])+('…' if len(brak) > 14 else '')+')' if brak else ''));
         if u == 'z' and len(brak) > 30 and '--niepelne' not in sys.argv: rap.append('UWAGA: żyły niepełne – pomijam ten układ (włącza go --niepelne)'); continue

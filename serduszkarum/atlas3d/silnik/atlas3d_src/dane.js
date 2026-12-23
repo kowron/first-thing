@@ -101,7 +101,9 @@ export function droga(A, nr) {
   let d = 0; for (const q of L) { q.od = d; d += q.do; } L.razem = d; return L;
 }
 /** punkt osi w miejscu s [mm] → out[x,y,z,r] */
+export const DOD = 1000;       // punkty zaczepienia dosiane w kadrze (odkryj.js, dosiej): numer punktu = DOD + i
 export function punkt(e, s, out) {
+  if (s >= DOD && e.dod) { const i = 3 * Math.min(e.dod.n - 1, Math.round(s) - DOD); out[0] = e.dod.P[i]; out[1] = e.dod.P[i + 1]; out[2] = e.dod.P[i + 2]; out[3] = .4; return out; }
   let a = 0, b = e.n - 1; s = ogr(s, 0, e.dl);
   while (b - a > 1) { const c = (a + b) >> 1; if (e.s[c] <= s) a = c; else b = c; }
   const t = (s - e.s[a]) / Math.max(1e-6, e.s[b] - e.s[a]), i = 3 * a, j = 3 * b;

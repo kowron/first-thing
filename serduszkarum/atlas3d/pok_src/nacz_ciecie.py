@@ -166,7 +166,7 @@ def _wpisz(U, org, ids, f, W):
     zyje = {e['i'] for e in W if f.get(id(e), 0) > 0}; nic = [i for i in ids if i not in zyje]
     if nic: PUSTE.append((org, U.u, nic))
     if len(nic) == len(ids): return
-    H = [e for e in W if f.get(id(e), 0) <= 0]; q = NACZ_ORG.setdefault(org, {}).setdefault(U.u, []); q[:] = [x for x in q if x[0] not in '-~']
+    H = [e for e in W if f.get(id(e), 0) <= 0]; q = NACZ_ORG.setdefault(org, {}).setdefault(U.u, []); q[:] = [x for x in q if x[0] not in '-~' and x not in nic]
     if H: q.append('-'+_spakuj(H))
     # jelito cienkie: na początku pnie, łuki i pojedyncze tętniczki proste, żeby było widać jelito; reszta po przybliżeniu
     B = [e for e in W if f.get(id(e), 0) > 0 and (org == 'p-jelito-czcze' and e.get('blisko') or org in ('p-jelito-cienkie', 'p-jelito-krete', 'p-krezka-jelita') and e.get('p') == 4 and e['i'] in ('tt-jelita-czczego-i-kretego', 'z-jelita-czczego-i-kretego', 'tt-jelitowe-krotkie') and (e.get('rzad') is None and not (e['ro'] is not None and e['ro'].get('rzad') is not None) or (e.get('rzad') or 0) % 12 != 0))]

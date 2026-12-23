@@ -909,8 +909,8 @@
     const uuid = _lut[d0 & 255] + _lut[d0 >> 8 & 255] + _lut[d0 >> 16 & 255] + _lut[d0 >> 24 & 255] + "-" + _lut[d1 & 255] + _lut[d1 >> 8 & 255] + "-" + _lut[d1 >> 16 & 15 | 64] + _lut[d1 >> 24 & 255] + "-" + _lut[d2 & 63 | 128] + _lut[d2 >> 8 & 255] + "-" + _lut[d2 >> 16 & 255] + _lut[d2 >> 24 & 255] + _lut[d3 & 255] + _lut[d3 >> 8 & 255] + _lut[d3 >> 16 & 255] + _lut[d3 >> 24 & 255];
     return uuid.toLowerCase();
   }
-  function clamp(value, min66, max71) {
-    return Math.max(min66, Math.min(max71, value));
+  function clamp(value, min67, max72) {
+    return Math.max(min67, Math.min(max72, value));
   }
   function euclideanModulo(n, m) {
     return (n % m + m) % m;
@@ -934,16 +934,16 @@
   function pingpong(x, length = 1) {
     return length - Math.abs(euclideanModulo(x, length * 2) - length);
   }
-  function smoothstep(x, min66, max71) {
-    if (x <= min66) return 0;
-    if (x >= max71) return 1;
-    x = (x - min66) / (max71 - min66);
+  function smoothstep(x, min67, max72) {
+    if (x <= min67) return 0;
+    if (x >= max72) return 1;
+    x = (x - min67) / (max72 - min67);
     return x * x * (3 - 2 * x);
   }
-  function smootherstep(x, min66, max71) {
-    if (x <= min66) return 0;
-    if (x >= max71) return 1;
-    x = (x - min66) / (max71 - min66);
+  function smootherstep(x, min67, max72) {
+    if (x <= min67) return 0;
+    if (x >= max72) return 1;
+    x = (x - min67) / (max72 - min67);
     return x * x * x * (x * (x * 6 - 15) + 10);
   }
   function randInt(low, high) {
@@ -978,16 +978,16 @@
     return Math.pow(2, Math.floor(Math.log2(value)));
   }
   function setQuaternionFromProperEuler(q, a, b, c, order) {
-    const cos69 = Math.cos;
-    const sin71 = Math.sin;
-    const c2 = cos69(b / 2);
-    const s2 = sin71(b / 2);
-    const c13 = cos69((a + c) / 2);
-    const s13 = sin71((a + c) / 2);
-    const c1_3 = cos69((a - c) / 2);
-    const s1_3 = sin71((a - c) / 2);
-    const c3_1 = cos69((c - a) / 2);
-    const s3_1 = sin71((c - a) / 2);
+    const cos70 = Math.cos;
+    const sin72 = Math.sin;
+    const c2 = cos70(b / 2);
+    const s2 = sin72(b / 2);
+    const c13 = cos70((a + c) / 2);
+    const s13 = sin72((a + c) / 2);
+    const c1_3 = cos70((a - c) / 2);
+    const s1_3 = sin72((a - c) / 2);
+    const c3_1 = cos70((c - a) / 2);
+    const s3_1 = sin72((c - a) / 2);
     switch (order) {
       case "XYX":
         q.set(c2 * s13, s2 * c1_3, s2 * s1_3, c2 * c13);
@@ -1588,9 +1588,9 @@
      * @param {Vector2} max - The maximum x and y values in the desired range.
      * @return {Vector2} A reference to this vector.
      */
-    clamp(min66, max71) {
-      this.x = clamp(this.x, min66.x, max71.x);
-      this.y = clamp(this.y, min66.y, max71.y);
+    clamp(min67, max72) {
+      this.x = clamp(this.x, min67.x, max72.x);
+      this.y = clamp(this.y, min67.y, max72.y);
       return this;
     }
     /**
@@ -1618,9 +1618,9 @@
      * @param {number} max - The maximum value the vector length will be clamped to.
      * @return {Vector2} A reference to this vector.
      */
-    clampLength(min66, max71) {
+    clampLength(min67, max72) {
       const length = this.length();
-      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min66, max71));
+      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min67, max72));
     }
     /**
      * The components of this vector are rounded down to the nearest integer value.
@@ -1940,9 +1940,9 @@
         let s = 1 - t;
         if (dot < 0.9995) {
           const theta = Math.acos(dot);
-          const sin71 = Math.sin(theta);
-          s = Math.sin(s * theta) / sin71;
-          t = Math.sin(t * theta) / sin71;
+          const sin72 = Math.sin(theta);
+          s = Math.sin(s * theta) / sin72;
+          t = Math.sin(t * theta) / sin72;
           x0 = x0 * s + x1 * t;
           y0 = y0 * s + y1 * t;
           z0 = z0 * s + z1 * t;
@@ -2093,14 +2093,14 @@
      */
     setFromEuler(euler, update = true) {
       const x = euler._x, y = euler._y, z = euler._z, order = euler._order;
-      const cos69 = Math.cos;
-      const sin71 = Math.sin;
-      const c1 = cos69(x / 2);
-      const c2 = cos69(y / 2);
-      const c3 = cos69(z / 2);
-      const s1 = sin71(x / 2);
-      const s2 = sin71(y / 2);
-      const s3 = sin71(z / 2);
+      const cos70 = Math.cos;
+      const sin72 = Math.sin;
+      const c1 = cos70(x / 2);
+      const c2 = cos70(y / 2);
+      const c3 = cos70(z / 2);
+      const s1 = sin72(x / 2);
+      const s2 = sin72(y / 2);
+      const s3 = sin72(z / 2);
       switch (order) {
         case "XYZ":
           this._x = s1 * c2 * c3 + c1 * s2 * s3;
@@ -2390,9 +2390,9 @@
       let s = 1 - t;
       if (dot < 0.9995) {
         const theta = Math.acos(dot);
-        const sin71 = Math.sin(theta);
-        s = Math.sin(s * theta) / sin71;
-        t = Math.sin(t * theta) / sin71;
+        const sin72 = Math.sin(theta);
+        s = Math.sin(s * theta) / sin72;
+        t = Math.sin(t * theta) / sin72;
         this._x = this._x * s + x * t;
         this._y = this._y * s + y * t;
         this._z = this._z * s + z * t;
@@ -2936,10 +2936,10 @@
      * @param {Vector3} max - The maximum x, y and z values in the desired range.
      * @return {Vector3} A reference to this vector.
      */
-    clamp(min66, max71) {
-      this.x = clamp(this.x, min66.x, max71.x);
-      this.y = clamp(this.y, min66.y, max71.y);
-      this.z = clamp(this.z, min66.z, max71.z);
+    clamp(min67, max72) {
+      this.x = clamp(this.x, min67.x, max72.x);
+      this.y = clamp(this.y, min67.y, max72.y);
+      this.z = clamp(this.z, min67.z, max72.z);
       return this;
     }
     /**
@@ -2968,9 +2968,9 @@
      * @param {number} max - The maximum value the vector length will be clamped to.
      * @return {Vector3} A reference to this vector.
      */
-    clampLength(min66, max71) {
+    clampLength(min67, max72) {
       const length = this.length();
-      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min66, max71));
+      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min67, max72));
     }
     /**
      * The components of this vector are rounded down to the nearest integer value.
@@ -3508,16 +3508,16 @@
      */
     copy(m) {
       const te = this.elements;
-      const me = m.elements;
-      te[0] = me[0];
-      te[1] = me[1];
-      te[2] = me[2];
-      te[3] = me[3];
-      te[4] = me[4];
-      te[5] = me[5];
-      te[6] = me[6];
-      te[7] = me[7];
-      te[8] = me[8];
+      const me2 = m.elements;
+      te[0] = me2[0];
+      te[1] = me2[1];
+      te[2] = me2[2];
+      te[3] = me2[3];
+      te[4] = me2[4];
+      te[5] = me2[5];
+      te[6] = me2[6];
+      te[7] = me2[7];
+      te[8] = me2[8];
       return this;
     }
     /**
@@ -3541,17 +3541,17 @@
      * @return {Matrix3} A reference to this matrix.
      */
     setFromMatrix4(m) {
-      const me = m.elements;
+      const me2 = m.elements;
       this.set(
-        me[0],
-        me[4],
-        me[8],
-        me[1],
-        me[5],
-        me[9],
-        me[2],
-        me[6],
-        me[10]
+        me2[0],
+        me2[4],
+        me2[8],
+        me2[1],
+        me2[5],
+        me2[9],
+        me2[2],
+        me2[6],
+        me2[10]
       );
       return this;
     }
@@ -3854,9 +3854,9 @@
      */
     equals(matrix) {
       const te = this.elements;
-      const me = matrix.elements;
+      const me2 = matrix.elements;
       for (let i = 0; i < 9; i++) {
-        if (te[i] !== me[i]) return false;
+        if (te[i] !== me2[i]) return false;
       }
       return true;
     }
@@ -5030,11 +5030,11 @@
      * @param {Vector4} max - The maximum x, y and z values in the desired range.
      * @return {Vector4} A reference to this vector.
      */
-    clamp(min66, max71) {
-      this.x = clamp(this.x, min66.x, max71.x);
-      this.y = clamp(this.y, min66.y, max71.y);
-      this.z = clamp(this.z, min66.z, max71.z);
-      this.w = clamp(this.w, min66.w, max71.w);
+    clamp(min67, max72) {
+      this.x = clamp(this.x, min67.x, max72.x);
+      this.y = clamp(this.y, min67.y, max72.y);
+      this.z = clamp(this.z, min67.z, max72.z);
+      this.w = clamp(this.w, min67.w, max72.w);
       return this;
     }
     /**
@@ -5064,9 +5064,9 @@
      * @param {number} max - The maximum value the vector length will be clamped to.
      * @return {Vector4} A reference to this vector.
      */
-    clampLength(min66, max71) {
+    clampLength(min67, max72) {
       const length = this.length();
-      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min66, max71));
+      return this.divideScalar(length || 1).multiplyScalar(clamp(length, min67, max72));
     }
     /**
      * The components of this vector are rounded down to the nearest integer value.
@@ -5795,23 +5795,23 @@
      */
     copy(m) {
       const te = this.elements;
-      const me = m.elements;
-      te[0] = me[0];
-      te[1] = me[1];
-      te[2] = me[2];
-      te[3] = me[3];
-      te[4] = me[4];
-      te[5] = me[5];
-      te[6] = me[6];
-      te[7] = me[7];
-      te[8] = me[8];
-      te[9] = me[9];
-      te[10] = me[10];
-      te[11] = me[11];
-      te[12] = me[12];
-      te[13] = me[13];
-      te[14] = me[14];
-      te[15] = me[15];
+      const me2 = m.elements;
+      te[0] = me2[0];
+      te[1] = me2[1];
+      te[2] = me2[2];
+      te[3] = me2[3];
+      te[4] = me2[4];
+      te[5] = me2[5];
+      te[6] = me2[6];
+      te[7] = me2[7];
+      te[8] = me2[8];
+      te[9] = me2[9];
+      te[10] = me2[10];
+      te[11] = me2[11];
+      te[12] = me2[12];
+      te[13] = me2[13];
+      te[14] = me2[14];
+      te[15] = me2[15];
       return this;
     }
     /**
@@ -5822,10 +5822,10 @@
      * @return {Matrix4} A reference to this matrix.
      */
     copyPosition(m) {
-      const te = this.elements, me = m.elements;
-      te[12] = me[12];
-      te[13] = me[13];
-      te[14] = me[14];
+      const te = this.elements, me2 = m.elements;
+      te[12] = me2[12];
+      te[13] = me2[13];
+      te[14] = me2[14];
       return this;
     }
     /**
@@ -5836,19 +5836,19 @@
      * @return {Matrix4} A reference to this matrix.
      */
     setFromMatrix3(m) {
-      const me = m.elements;
+      const me2 = m.elements;
       this.set(
-        me[0],
-        me[3],
-        me[6],
+        me2[0],
+        me2[3],
+        me2[6],
         0,
-        me[1],
-        me[4],
-        me[7],
+        me2[1],
+        me2[4],
+        me2[7],
         0,
-        me[2],
-        me[5],
-        me[8],
+        me2[2],
+        me2[5],
+        me2[8],
         0,
         0,
         0,
@@ -5920,21 +5920,21 @@
         return this.identity();
       }
       const te = this.elements;
-      const me = m.elements;
+      const me2 = m.elements;
       const scaleX = 1 / _v1$7.setFromMatrixColumn(m, 0).length();
       const scaleY = 1 / _v1$7.setFromMatrixColumn(m, 1).length();
       const scaleZ = 1 / _v1$7.setFromMatrixColumn(m, 2).length();
-      te[0] = me[0] * scaleX;
-      te[1] = me[1] * scaleX;
-      te[2] = me[2] * scaleX;
+      te[0] = me2[0] * scaleX;
+      te[1] = me2[1] * scaleX;
+      te[2] = me2[2] * scaleX;
       te[3] = 0;
-      te[4] = me[4] * scaleY;
-      te[5] = me[5] * scaleY;
-      te[6] = me[6] * scaleY;
+      te[4] = me2[4] * scaleY;
+      te[5] = me2[5] * scaleY;
+      te[6] = me2[6] * scaleY;
       te[7] = 0;
-      te[8] = me[8] * scaleZ;
-      te[9] = me[9] * scaleZ;
-      te[10] = me[10] * scaleZ;
+      te[8] = me2[8] * scaleZ;
+      te[9] = me2[9] * scaleZ;
+      te[10] = me2[10] * scaleZ;
       te[11] = 0;
       te[12] = 0;
       te[13] = 0;
@@ -6747,9 +6747,9 @@
      */
     equals(matrix) {
       const te = this.elements;
-      const me = matrix.elements;
+      const me2 = matrix.elements;
       for (let i = 0; i < 16; i++) {
-        if (te[i] !== me[i]) return false;
+        if (te[i] !== me2[i]) return false;
       }
       return true;
     }
@@ -8902,17 +8902,17 @@
     getHSL(target, colorSpace = ColorManagement.workingColorSpace) {
       ColorManagement.workingToColorSpace(_color.copy(this), colorSpace);
       const r = _color.r, g = _color.g, b = _color.b;
-      const max71 = Math.max(r, g, b);
-      const min66 = Math.min(r, g, b);
+      const max72 = Math.max(r, g, b);
+      const min67 = Math.min(r, g, b);
       let hue, saturation;
-      const lightness = (min66 + max71) / 2;
-      if (min66 === max71) {
+      const lightness = (min67 + max72) / 2;
+      if (min67 === max72) {
         hue = 0;
         saturation = 0;
       } else {
-        const delta = max71 - min66;
-        saturation = lightness <= 0.5 ? delta / (max71 + min66) : delta / (2 - max71 - min66);
-        switch (max71) {
+        const delta = max72 - min67;
+        saturation = lightness <= 0.5 ? delta / (max72 + min67) : delta / (2 - max72 - min67);
+        switch (max72) {
           case r:
             hue = (g - b) / delta + (g < b ? 6 : 0);
             break;
@@ -9695,10 +9695,10 @@
      * @param {Vector3} [min=(Infinity,Infinity,Infinity)] - A vector representing the lower boundary of the box.
      * @param {Vector3} [max=(-Infinity,-Infinity,-Infinity)] - A vector representing the upper boundary of the box.
      */
-    constructor(min66 = new Vector3(Infinity, Infinity, Infinity), max71 = new Vector3(-Infinity, -Infinity, -Infinity)) {
+    constructor(min67 = new Vector3(Infinity, Infinity, Infinity), max72 = new Vector3(-Infinity, -Infinity, -Infinity)) {
       this.isBox3 = true;
-      this.min = min66;
-      this.max = max71;
+      this.min = min67;
+      this.max = max72;
     }
     /**
      * Sets the lower and upper boundaries of this box.
@@ -9708,9 +9708,9 @@
      * @param {Vector3} max - The upper boundary of the box.
      * @return {Box3} A reference to this bounding box.
      */
-    set(min66, max71) {
-      this.min.copy(min66);
-      this.max.copy(max71);
+    set(min67, max72) {
+      this.min.copy(min67);
+      this.max.copy(max72);
       return this;
     }
     /**
@@ -9991,29 +9991,29 @@
      * @return {boolean} Whether the given plane intersects with this bounding box.
      */
     intersectsPlane(plane) {
-      let min66, max71;
+      let min67, max72;
       if (plane.normal.x > 0) {
-        min66 = plane.normal.x * this.min.x;
-        max71 = plane.normal.x * this.max.x;
+        min67 = plane.normal.x * this.min.x;
+        max72 = plane.normal.x * this.max.x;
       } else {
-        min66 = plane.normal.x * this.max.x;
-        max71 = plane.normal.x * this.min.x;
+        min67 = plane.normal.x * this.max.x;
+        max72 = plane.normal.x * this.min.x;
       }
       if (plane.normal.y > 0) {
-        min66 += plane.normal.y * this.min.y;
-        max71 += plane.normal.y * this.max.y;
+        min67 += plane.normal.y * this.min.y;
+        max72 += plane.normal.y * this.max.y;
       } else {
-        min66 += plane.normal.y * this.max.y;
-        max71 += plane.normal.y * this.min.y;
+        min67 += plane.normal.y * this.max.y;
+        max72 += plane.normal.y * this.min.y;
       }
       if (plane.normal.z > 0) {
-        min66 += plane.normal.z * this.min.z;
-        max71 += plane.normal.z * this.max.z;
+        min67 += plane.normal.z * this.min.z;
+        max72 += plane.normal.z * this.max.z;
       } else {
-        min66 += plane.normal.z * this.max.z;
-        max71 += plane.normal.z * this.min.z;
+        min67 += plane.normal.z * this.max.z;
+        max72 += plane.normal.z * this.min.z;
       }
-      return min66 <= -plane.constant && max71 >= -plane.constant;
+      return min67 <= -plane.constant && max72 >= -plane.constant;
     }
     /**
      * Returns `true` if the given triangle intersects with this bounding box.
@@ -13270,7 +13270,7 @@
      *
      * @param {(SpriteMaterial|SpriteNodeMaterial)} [material] - The sprite material.
      */
-    constructor(material4 = new SpriteMaterial()) {
+    constructor(material5 = new SpriteMaterial()) {
       super();
       this.isSprite = true;
       this.type = "Sprite";
@@ -13304,7 +13304,7 @@
         _geometry.setAttribute("uv", new InterleavedBufferAttribute(interleavedBuffer, 2, 3, false));
       }
       this.geometry = _geometry;
-      this.material = material4;
+      this.material = material5;
       this.center = new Vector2(0.5, 0.5);
       this.count = 1;
     }
@@ -13335,21 +13335,21 @@
         _worldScale.multiplyScalar(-_mvPosition.z);
       }
       const rotation = this.material.rotation;
-      let sin71, cos69;
+      let sin72, cos70;
       if (rotation !== 0) {
-        cos69 = Math.cos(rotation);
-        sin71 = Math.sin(rotation);
+        cos70 = Math.cos(rotation);
+        sin72 = Math.sin(rotation);
       }
       const center = this.center;
-      transformVertex(_vA$1.set(-0.5, -0.5, 0), _mvPosition, center, _worldScale, sin71, cos69);
-      transformVertex(_vB$1.set(0.5, -0.5, 0), _mvPosition, center, _worldScale, sin71, cos69);
-      transformVertex(_vC$1.set(0.5, 0.5, 0), _mvPosition, center, _worldScale, sin71, cos69);
+      transformVertex(_vA$1.set(-0.5, -0.5, 0), _mvPosition, center, _worldScale, sin72, cos70);
+      transformVertex(_vB$1.set(0.5, -0.5, 0), _mvPosition, center, _worldScale, sin72, cos70);
+      transformVertex(_vC$1.set(0.5, 0.5, 0), _mvPosition, center, _worldScale, sin72, cos70);
       _uvA$1.set(0, 0);
       _uvB$1.set(1, 0);
       _uvC$1.set(1, 1);
       let intersect2 = raycaster.ray.intersectTriangle(_vA$1, _vB$1, _vC$1, false, _intersectPoint);
       if (intersect2 === null) {
-        transformVertex(_vB$1.set(-0.5, 0.5, 0), _mvPosition, center, _worldScale, sin71, cos69);
+        transformVertex(_vB$1.set(-0.5, 0.5, 0), _mvPosition, center, _worldScale, sin72, cos70);
         _uvB$1.set(0, 1);
         intersect2 = raycaster.ray.intersectTriangle(_vA$1, _vC$1, _vB$1, false, _intersectPoint);
         if (intersect2 === null) {
@@ -13380,11 +13380,11 @@
       return data;
     }
   };
-  function transformVertex(vertexPosition, mvPosition, center, scale, sin71, cos69) {
+  function transformVertex(vertexPosition, mvPosition, center, scale, sin72, cos70) {
     _alignedPosition.subVectors(vertexPosition, center).addScalar(0.5).multiply(scale);
-    if (sin71 !== void 0) {
-      _rotatedPosition.x = cos69 * _alignedPosition.x - sin71 * _alignedPosition.y;
-      _rotatedPosition.y = sin71 * _alignedPosition.x + cos69 * _alignedPosition.y;
+    if (sin72 !== void 0) {
+      _rotatedPosition.x = cos70 * _alignedPosition.x - sin72 * _alignedPosition.y;
+      _rotatedPosition.y = sin72 * _alignedPosition.x + cos70 * _alignedPosition.y;
     } else {
       _rotatedPosition.copy(_alignedPosition);
     }
@@ -14121,12 +14121,12 @@
      * @param {BufferGeometry} [geometry] - The mesh geometry.
      * @param {Material|Array<Material>} [material] - The mesh material.
      */
-    constructor(geometry = new BufferGeometry(), material4 = new MeshBasicMaterial()) {
+    constructor(geometry = new BufferGeometry(), material5 = new MeshBasicMaterial()) {
       super();
       this.isMesh = true;
       this.type = "Mesh";
       this.geometry = geometry;
-      this.material = material4;
+      this.material = material5;
       this.morphTargetDictionary = void 0;
       this.morphTargetInfluences = void 0;
       this.count = 1;
@@ -14230,9 +14230,9 @@
      */
     raycast(raycaster, intersects2) {
       const geometry = this.geometry;
-      const material4 = this.material;
+      const material5 = this.material;
       const matrixWorld = this.matrixWorld;
-      if (material4 === void 0) return;
+      if (material5 === void 0) return;
       if (geometry.boundingSphere === null) geometry.computeBoundingSphere();
       _sphere$6.copy(geometry.boundingSphere);
       _sphere$6.applyMatrix4(matrixWorld);
@@ -14251,7 +14251,7 @@
     _computeIntersections(raycaster, intersects2, rayLocalSpace) {
       let intersection;
       const geometry = this.geometry;
-      const material4 = this.material;
+      const material5 = this.material;
       const index = geometry.index;
       const position = geometry.attributes.position;
       const uv = geometry.attributes.uv;
@@ -14260,10 +14260,10 @@
       const groups = geometry.groups;
       const drawRange = geometry.drawRange;
       if (index !== null) {
-        if (Array.isArray(material4)) {
+        if (Array.isArray(material5)) {
           for (let i = 0, il2 = groups.length; i < il2; i++) {
             const group = groups[i];
-            const groupMaterial = material4[group.materialIndex];
+            const groupMaterial = material5[group.materialIndex];
             const start2 = Math.max(group.start, drawRange.start);
             const end = Math.min(index.count, Math.min(group.start + group.count, drawRange.start + drawRange.count));
             for (let j = start2, jl = end; j < jl; j += 3) {
@@ -14285,7 +14285,7 @@
             const a = index.getX(i);
             const b = index.getX(i + 1);
             const c = index.getX(i + 2);
-            intersection = checkGeometryIntersection(this, material4, raycaster, rayLocalSpace, uv, uv1, normal, a, b, c);
+            intersection = checkGeometryIntersection(this, material5, raycaster, rayLocalSpace, uv, uv1, normal, a, b, c);
             if (intersection) {
               intersection.faceIndex = Math.floor(i / 3);
               intersects2.push(intersection);
@@ -14293,10 +14293,10 @@
           }
         }
       } else if (position !== void 0) {
-        if (Array.isArray(material4)) {
+        if (Array.isArray(material5)) {
           for (let i = 0, il2 = groups.length; i < il2; i++) {
             const group = groups[i];
-            const groupMaterial = material4[group.materialIndex];
+            const groupMaterial = material5[group.materialIndex];
             const start2 = Math.max(group.start, drawRange.start);
             const end = Math.min(position.count, Math.min(group.start + group.count, drawRange.start + drawRange.count));
             for (let j = start2, jl = end; j < jl; j += 3) {
@@ -14318,7 +14318,7 @@
             const a = i;
             const b = i + 1;
             const c = i + 2;
-            intersection = checkGeometryIntersection(this, material4, raycaster, rayLocalSpace, uv, uv1, normal, a, b, c);
+            intersection = checkGeometryIntersection(this, material5, raycaster, rayLocalSpace, uv, uv1, normal, a, b, c);
             if (intersection) {
               intersection.faceIndex = Math.floor(i / 3);
               intersects2.push(intersection);
@@ -14328,12 +14328,12 @@
       }
     }
   };
-  function checkIntersection$1(object, material4, raycaster, ray, pA, pB, pC, point) {
+  function checkIntersection$1(object, material5, raycaster, ray, pA, pB, pC, point) {
     let intersect2;
-    if (material4.side === BackSide) {
+    if (material5.side === BackSide) {
       intersect2 = ray.intersectTriangle(pC, pB, pA, true, point);
     } else {
-      intersect2 = ray.intersectTriangle(pA, pB, pC, material4.side === FrontSide, point);
+      intersect2 = ray.intersectTriangle(pA, pB, pC, material5.side === FrontSide, point);
     }
     if (intersect2 === null) return null;
     _intersectionPointWorld.copy(point);
@@ -14346,11 +14346,11 @@
       object
     };
   }
-  function checkGeometryIntersection(object, material4, raycaster, ray, uv, uv1, normal, a, b, c) {
+  function checkGeometryIntersection(object, material5, raycaster, ray, uv, uv1, normal, a, b, c) {
     object.getVertexAttribute("position", a, _vA);
     object.getVertexAttribute("position", b, _vB);
     object.getVertexAttribute("position", c, _vC);
-    const intersection = checkIntersection$1(object, material4, raycaster, ray, _vA, _vB, _vC, _intersectionPoint);
+    const intersection = checkIntersection$1(object, material5, raycaster, ray, _vA, _vB, _vC, _intersectionPoint);
     if (intersection) {
       const barycoord = new Vector3();
       Triangle.getBarycoord(_intersectionPoint, _vA, _vB, _vC, barycoord);
@@ -14404,8 +14404,8 @@
      * @param {BufferGeometry} [geometry] - The mesh geometry.
      * @param {Material|Array<Material>} [material] - The mesh material.
      */
-    constructor(geometry, material4) {
-      super(geometry, material4);
+    constructor(geometry, material5) {
+      super(geometry, material5);
       this.isSkinnedMesh = true;
       this.type = "SkinnedMesh";
       this.bindMode = AttachedBindMode;
@@ -14461,9 +14461,9 @@
       return this;
     }
     raycast(raycaster, intersects2) {
-      const material4 = this.material;
+      const material5 = this.material;
       const matrixWorld = this.matrixWorld;
-      if (material4 === void 0) return;
+      if (material5 === void 0) return;
       if (this.boundingSphere === null) this.computeBoundingSphere();
       _sphere$5.copy(this.boundingSphere);
       _sphere$5.applyMatrix4(matrixWorld);
@@ -14857,8 +14857,8 @@
      * @param {Material|Array<Material>} [material] - The mesh material.
      * @param {number} count - The number of instances.
      */
-    constructor(geometry, material4, count) {
-      super(geometry, material4);
+    constructor(geometry, material5, count) {
+      super(geometry, material5);
       this.isInstancedMesh = true;
       this.instanceMatrix = new InstancedBufferAttribute(new Float32Array(count * 16), 16);
       this.instanceColor = null;
@@ -15124,24 +15124,24 @@
      */
     setFromProjectionMatrix(m, coordinateSystem = WebGLCoordinateSystem, reversedDepth = false) {
       const planes = this.planes;
-      const me = m.elements;
-      const me0 = me[0], me1 = me[1], me2 = me[2], me3 = me[3];
-      const me4 = me[4], me5 = me[5], me6 = me[6], me7 = me[7];
-      const me8 = me[8], me9 = me[9], me10 = me[10], me11 = me[11];
-      const me12 = me[12], me13 = me[13], me14 = me[14], me15 = me[15];
+      const me2 = m.elements;
+      const me0 = me2[0], me1 = me2[1], me22 = me2[2], me3 = me2[3];
+      const me4 = me2[4], me5 = me2[5], me6 = me2[6], me7 = me2[7];
+      const me8 = me2[8], me9 = me2[9], me10 = me2[10], me11 = me2[11];
+      const me12 = me2[12], me13 = me2[13], me14 = me2[14], me15 = me2[15];
       planes[0].setComponents(me3 - me0, me7 - me4, me11 - me8, me15 - me12).normalize();
       planes[1].setComponents(me3 + me0, me7 + me4, me11 + me8, me15 + me12).normalize();
       planes[2].setComponents(me3 + me1, me7 + me5, me11 + me9, me15 + me13).normalize();
       planes[3].setComponents(me3 - me1, me7 - me5, me11 - me9, me15 - me13).normalize();
       if (reversedDepth) {
-        planes[4].setComponents(me2, me6, me10, me14).normalize();
-        planes[5].setComponents(me3 - me2, me7 - me6, me11 - me10, me15 - me14).normalize();
+        planes[4].setComponents(me22, me6, me10, me14).normalize();
+        planes[5].setComponents(me3 - me22, me7 - me6, me11 - me10, me15 - me14).normalize();
       } else {
-        planes[4].setComponents(me3 - me2, me7 - me6, me11 - me10, me15 - me14).normalize();
+        planes[4].setComponents(me3 - me22, me7 - me6, me11 - me10, me15 - me14).normalize();
         if (coordinateSystem === WebGLCoordinateSystem) {
-          planes[5].setComponents(me3 + me2, me7 + me6, me11 + me10, me15 + me14).normalize();
+          planes[5].setComponents(me3 + me22, me7 + me6, me11 + me10, me15 + me14).normalize();
         } else if (coordinateSystem === WebGPUCoordinateSystem) {
-          planes[5].setComponents(me2, me6, me10, me14).normalize();
+          planes[5].setComponents(me22, me6, me10, me14).normalize();
         } else {
           throw new Error("THREE.Frustum.setFromProjectionMatrix(): Invalid coordinate system: " + coordinateSystem);
         }
@@ -15475,8 +15475,8 @@
      * @param {number} [maxIndexCount=maxVertexCount*2] - The maximum number of indices to be used by all unique geometries
      * @param {Material|Array<Material>} [material] - The mesh material.
      */
-    constructor(maxInstanceCount, maxVertexCount, maxIndexCount = maxVertexCount * 2, material4) {
-      super(new BufferGeometry(), material4);
+    constructor(maxInstanceCount, maxVertexCount, maxIndexCount = maxVertexCount * 2, material5) {
+      super(new BufferGeometry(), material5);
       this.isBatchedMesh = true;
       this.perObjectFrustumCulled = true;
       this.sortObjects = true;
@@ -16365,14 +16365,14 @@
      * @param {('multiDraw'|'merged')} [drawFormat='multiDraw'] - The format of the draw parameters.
      * @param {DataTexture} [indirectTexture=this._indirectTexture] - The indirect texture of the next draw.
      */
-    _updateDrawParameters(camera, geometry, material4, drawFormat = "multiDraw", indirectTexture = this._indirectTexture) {
+    _updateDrawParameters(camera, geometry, material5, drawFormat = "multiDraw", indirectTexture = this._indirectTexture) {
       if (!this._visibilityChanged && !this.perObjectFrustumCulled && !this.sortObjects) {
         return;
       }
       const index = geometry.getIndex();
       let bytesPerElement = index === null ? 1 : index.array.BYTES_PER_ELEMENT;
       let multiDrawMultiplier = 1;
-      if (material4.wireframe) {
+      if (material5.wireframe) {
         multiDrawMultiplier = 2;
         bytesPerElement = geometry.attributes.position.count > 65535 ? 4 : 2;
       }
@@ -16423,7 +16423,7 @@
         const list = _renderList.list;
         const customSort = this.customSort;
         if (customSort === null) {
-          list.sort(material4.transparent ? sortTransparent : sortOpaque);
+          list.sort(material5.transparent ? sortTransparent : sortOpaque);
         } else {
           customSort.call(this, list, camera);
         }
@@ -16487,13 +16487,13 @@
       this._multiDrawBytesPerElement = bytesPerElement;
       this._visibilityChanged = false;
     }
-    onBeforeRender(renderer, scene, camera, geometry, material4) {
+    onBeforeRender(renderer, scene, camera, geometry, material5) {
       if (renderer.isWebGPURenderer === true) {
         if (this._visibilityChanged || this.perObjectFrustumCulled || this.sortObjects) {
           this._indirectTexture.needsUpdate = true;
         }
       } else {
-        this._updateDrawParameters(camera, geometry, material4);
+        this._updateDrawParameters(camera, geometry, material5);
       }
     }
     onBeforeShadow(renderer, object, camera, shadowCamera, geometry, depthMaterial) {
@@ -16549,12 +16549,12 @@
      * @param {BufferGeometry} [geometry] - The line geometry.
      * @param {Material|Array<Material>} [material] - The line material.
      */
-    constructor(geometry = new BufferGeometry(), material4 = new LineBasicMaterial()) {
+    constructor(geometry = new BufferGeometry(), material5 = new LineBasicMaterial()) {
       super();
       this.isLine = true;
       this.type = "Line";
       this.geometry = geometry;
-      this.material = material4;
+      this.material = material5;
       this.morphTargetDictionary = void 0;
       this.morphTargetInfluences = void 0;
       this.updateMorphTargets();
@@ -16720,8 +16720,8 @@
      * @param {BufferGeometry} [geometry] - The line geometry.
      * @param {Material|Array<Material>} [material] - The line material.
      */
-    constructor(geometry, material4) {
-      super(geometry, material4);
+    constructor(geometry, material5) {
+      super(geometry, material5);
       this.isLineSegments = true;
       this.type = "LineSegments";
     }
@@ -16750,8 +16750,8 @@
      * @param {BufferGeometry} [geometry] - The line geometry.
      * @param {Material|Array<Material>} [material] - The line material.
      */
-    constructor(geometry, material4) {
-      super(geometry, material4);
+    constructor(geometry, material5) {
+      super(geometry, material5);
       this.isLineLoop = true;
       this.type = "LineLoop";
     }
@@ -16800,12 +16800,12 @@
      * @param {BufferGeometry} [geometry] - The points geometry.
      * @param {Material|Array<Material>} [material] - The points material.
      */
-    constructor(geometry = new BufferGeometry(), material4 = new PointsMaterial()) {
+    constructor(geometry = new BufferGeometry(), material5 = new PointsMaterial()) {
       super();
       this.isPoints = true;
       this.type = "Points";
       this.geometry = geometry;
-      this.material = material4;
+      this.material = material5;
       this.morphTargetDictionary = void 0;
       this.morphTargetInfluences = void 0;
       this.updateMorphTargets();
@@ -17870,9 +17870,9 @@
           const x0 = uvBuffer[i + 0];
           const x1 = uvBuffer[i + 2];
           const x2 = uvBuffer[i + 4];
-          const max71 = Math.max(x0, x1, x2);
-          const min66 = Math.min(x0, x1, x2);
-          if (max71 > 0.9 && min66 < 0.1) {
+          const max72 = Math.max(x0, x1, x2);
+          const min67 = Math.min(x0, x1, x2);
+          if (max72 > 0.9 && min67 < 0.1) {
             if (x0 < 0.2) uvBuffer[i + 0] += 1;
             if (x1 < 0.2) uvBuffer[i + 2] += 1;
             if (x2 < 0.2) uvBuffer[i + 4] += 1;
@@ -18445,19 +18445,19 @@
       }
       normals[0] = new Vector3();
       binormals[0] = new Vector3();
-      let min66 = Number.MAX_VALUE;
+      let min67 = Number.MAX_VALUE;
       const tx = Math.abs(tangents[0].x);
       const ty = Math.abs(tangents[0].y);
       const tz = Math.abs(tangents[0].z);
-      if (tx <= min66) {
-        min66 = tx;
+      if (tx <= min67) {
+        min67 = tx;
         normal.set(1, 0, 0);
       }
-      if (ty <= min66) {
-        min66 = ty;
+      if (ty <= min67) {
+        min67 = ty;
         normal.set(0, 1, 0);
       }
-      if (tz <= min66) {
+      if (tz <= min67) {
         normal.set(0, 0, 1);
       }
       vec.crossVectors(tangents[0], normal).normalize();
@@ -18598,12 +18598,12 @@
       let x = this.aX + this.xRadius * Math.cos(angle);
       let y = this.aY + this.yRadius * Math.sin(angle);
       if (this.aRotation !== 0) {
-        const cos69 = Math.cos(this.aRotation);
-        const sin71 = Math.sin(this.aRotation);
+        const cos70 = Math.cos(this.aRotation);
+        const sin72 = Math.sin(this.aRotation);
         const tx = x - this.aX;
         const ty = y - this.aY;
-        x = tx * cos69 - ty * sin71 + this.aX;
-        y = tx * sin71 + ty * cos69 + this.aY;
+        x = tx * cos70 - ty * sin72 + this.aX;
+        y = tx * sin72 + ty * cos70 + this.aY;
       }
       return point.set(x, y);
     }
@@ -18746,10 +18746,10 @@
         p3 = tmp;
       }
       if (this.curveType === "centripetal" || this.curveType === "chordal") {
-        const pow27 = this.curveType === "chordal" ? 0.5 : 0.25;
-        let dt0 = Math.pow(p0.distanceToSquared(p1), pow27);
-        let dt1 = Math.pow(p1.distanceToSquared(p2), pow27);
-        let dt2 = Math.pow(p2.distanceToSquared(p3), pow27);
+        const pow28 = this.curveType === "chordal" ? 0.5 : 0.25;
+        let dt0 = Math.pow(p0.distanceToSquared(p1), pow28);
+        let dt1 = Math.pow(p1.distanceToSquared(p2), pow28);
+        let dt2 = Math.pow(p2.distanceToSquared(p3), pow28);
         if (dt1 < 1e-4) dt1 = 1;
         if (dt0 < 1e-4) dt0 = dt1;
         if (dt2 < 1e-4) dt2 = dt1;
@@ -20843,19 +20843,19 @@
       }
       for (let i = 0; i <= segments; i++) {
         const phi = phiStart + i * inverseSegments * phiLength;
-        const sin71 = Math.sin(phi);
-        const cos69 = Math.cos(phi);
+        const sin72 = Math.sin(phi);
+        const cos70 = Math.cos(phi);
         for (let j = 0; j <= points.length - 1; j++) {
-          vertex2.x = points[j].x * sin71;
+          vertex2.x = points[j].x * sin72;
           vertex2.y = points[j].y;
-          vertex2.z = points[j].x * cos69;
+          vertex2.z = points[j].x * cos70;
           vertices.push(vertex2.x, vertex2.y, vertex2.z);
           uv.x = i / segments;
           uv.y = j / (points.length - 1);
           uvs.push(uv.x, uv.y);
-          const x = initNormals[3 * j + 0] * sin71;
+          const x = initNormals[3 * j + 0] * sin72;
           const y = initNormals[3 * j + 1];
-          const z = initNormals[3 * j + 0] * cos69;
+          const z = initNormals[3 * j + 0] * cos70;
           normals.push(x, y, z);
         }
       }
@@ -21599,11 +21599,11 @@
         const B2 = frames.binormals[i];
         for (let j = 0; j <= radialSegments; j++) {
           const v = j / radialSegments * Math.PI * 2;
-          const sin71 = Math.sin(v);
-          const cos69 = -Math.cos(v);
-          normal.x = cos69 * N5.x + sin71 * B2.x;
-          normal.y = cos69 * N5.y + sin71 * B2.y;
-          normal.z = cos69 * N5.z + sin71 * B2.z;
+          const sin72 = Math.sin(v);
+          const cos70 = -Math.cos(v);
+          normal.x = cos70 * N5.x + sin72 * B2.x;
+          normal.y = cos70 * N5.y + sin72 * B2.y;
+          normal.z = cos70 * N5.z + sin72 * B2.z;
           normal.normalize();
           normals.push(normal.x, normal.y, normal.z);
           vertex2.x = P2.x + radius * normal.x;
@@ -26325,9 +26325,9 @@
      * @return {Material} The parsed material.
      */
     parse(json) {
-      const material4 = this.createMaterialFromType(json.type);
-      material4.fromJSON(json, this.textures);
-      return material4;
+      const material5 = this.createMaterialFromType(json.type);
+      material5.fromJSON(json, this.textures);
+      return material5;
     }
     /**
      * Textures are not embedded in the material JSON so they have
@@ -27058,7 +27058,7 @@
         }
         return textures[uuid];
       }
-      let geometry, material4;
+      let geometry, material5;
       switch (data.type) {
         case "Scene":
           object = new Scene();
@@ -27130,32 +27130,32 @@
           break;
         case "SkinnedMesh":
           geometry = getGeometry(data.geometry);
-          material4 = getMaterial(data.material);
-          object = new SkinnedMesh(geometry, material4);
+          material5 = getMaterial(data.material);
+          object = new SkinnedMesh(geometry, material5);
           if (data.bindMode !== void 0) object.bindMode = data.bindMode;
           if (data.bindMatrix !== void 0) object.bindMatrix.fromArray(data.bindMatrix);
           if (data.skeleton !== void 0) object.skeleton = data.skeleton;
           break;
         case "Mesh":
           geometry = getGeometry(data.geometry);
-          material4 = getMaterial(data.material);
-          object = new Mesh(geometry, material4);
+          material5 = getMaterial(data.material);
+          object = new Mesh(geometry, material5);
           break;
         case "InstancedMesh":
           geometry = getGeometry(data.geometry);
-          material4 = getMaterial(data.material);
+          material5 = getMaterial(data.material);
           const count = data.count;
           const instanceMatrix = data.instanceMatrix;
           const instanceColor = data.instanceColor;
-          object = new InstancedMesh(geometry, material4, count);
+          object = new InstancedMesh(geometry, material5, count);
           object.instanceMatrix = new InstancedBufferAttribute(new Float32Array(instanceMatrix.array), 16);
           if (instanceColor !== void 0) object.instanceColor = new InstancedBufferAttribute(new Float32Array(instanceColor.array), instanceColor.itemSize);
           if (data.morphTexture !== void 0) object.morphTexture = getTexture(data.morphTexture.uuid);
           break;
         case "BatchedMesh":
           geometry = getGeometry(data.geometry);
-          material4 = getMaterial(data.material);
-          object = new BatchedMesh(data.maxInstanceCount, data.maxVertexCount, data.maxIndexCount, material4);
+          material5 = getMaterial(data.material);
+          object = new BatchedMesh(data.maxInstanceCount, data.maxVertexCount, data.maxIndexCount, material5);
           object.geometry = geometry;
           object.perObjectFrustumCulled = data.perObjectFrustumCulled;
           object.sortObjects = data.sortObjects;
@@ -30960,10 +30960,10 @@
      * @param {Vector2} [min=(Infinity,Infinity)] - A vector representing the lower boundary of the box.
      * @param {Vector2} [max=(-Infinity,-Infinity)] - A vector representing the upper boundary of the box.
      */
-    constructor(min66 = new Vector2(Infinity, Infinity), max71 = new Vector2(-Infinity, -Infinity)) {
+    constructor(min67 = new Vector2(Infinity, Infinity), max72 = new Vector2(-Infinity, -Infinity)) {
       this.isBox2 = true;
-      this.min = min66;
-      this.max = max71;
+      this.min = min67;
+      this.max = max72;
     }
     /**
      * Sets the lower and upper boundaries of this box.
@@ -30973,9 +30973,9 @@
      * @param {Vector2} max - The upper boundary of the box.
      * @return {Box2} A reference to this bounding box.
      */
-    set(min66, max71) {
-      this.min.copy(min66);
-      this.max.copy(max71);
+    set(min67, max72) {
+      this.min.copy(min67);
+      this.max.copy(max72);
       return this;
     }
     /**
@@ -31474,8 +31474,8 @@
         );
       }
       geometry.setAttribute("position", new Float32BufferAttribute(positions, 3));
-      const material4 = new LineBasicMaterial({ fog: false, toneMapped: false });
-      this.cone = new LineSegments(geometry, material4);
+      const material5 = new LineBasicMaterial({ fog: false, toneMapped: false });
+      this.cone = new LineSegments(geometry, material5);
       this.add(this.cone);
       this.update();
     }
@@ -31540,8 +31540,8 @@
       }
       geometry.setAttribute("position", new Float32BufferAttribute(vertices, 3));
       geometry.setAttribute("color", new Float32BufferAttribute(colors, 3));
-      const material4 = new LineBasicMaterial({ vertexColors: true, depthTest: false, depthWrite: false, toneMapped: false, transparent: true });
-      super(geometry, material4);
+      const material5 = new LineBasicMaterial({ vertexColors: true, depthTest: false, depthWrite: false, toneMapped: false, transparent: true });
+      super(geometry, material5);
       this.isSkeletonHelper = true;
       this.type = "SkeletonHelper";
       this.root = object;
@@ -31620,8 +31620,8 @@
      */
     constructor(light, sphereSize, color) {
       const geometry = new SphereGeometry(sphereSize, 4, 2);
-      const material4 = new MeshBasicMaterial({ wireframe: true, fog: false, toneMapped: false });
-      super(geometry, material4);
+      const material5 = new MeshBasicMaterial({ wireframe: true, fog: false, toneMapped: false });
+      super(geometry, material5);
       this.light = light;
       this.color = color;
       this.type = "PointLightHelper";
@@ -31745,8 +31745,8 @@
       const geometry = new BufferGeometry();
       geometry.setAttribute("position", new Float32BufferAttribute(vertices, 3));
       geometry.setAttribute("color", new Float32BufferAttribute(colors, 3));
-      const material4 = new LineBasicMaterial({ vertexColors: true, toneMapped: false });
-      super(geometry, material4);
+      const material5 = new LineBasicMaterial({ vertexColors: true, toneMapped: false });
+      super(geometry, material5);
       this.type = "GridHelper";
     }
     /**
@@ -31806,8 +31806,8 @@
       const geometry = new BufferGeometry();
       geometry.setAttribute("position", new Float32BufferAttribute(vertices, 3));
       geometry.setAttribute("color", new Float32BufferAttribute(colors, 3));
-      const material4 = new LineBasicMaterial({ vertexColors: true, toneMapped: false });
-      super(geometry, material4);
+      const material5 = new LineBasicMaterial({ vertexColors: true, toneMapped: false });
+      super(geometry, material5);
       this.type = "PolarGridHelper";
     }
     /**
@@ -31858,12 +31858,12 @@
         size,
         0
       ], 3));
-      const material4 = new LineBasicMaterial({ fog: false, toneMapped: false });
-      this.lightPlane = new Line(geometry, material4);
+      const material5 = new LineBasicMaterial({ fog: false, toneMapped: false });
+      this.lightPlane = new Line(geometry, material5);
       this.add(this.lightPlane);
       geometry = new BufferGeometry();
       geometry.setAttribute("position", new Float32BufferAttribute([0, 0, 0, 0, 0, 1], 3));
-      this.targetLine = new Line(geometry, material4);
+      this.targetLine = new Line(geometry, material5);
       this.add(this.targetLine);
       this.update();
     }
@@ -31911,7 +31911,7 @@
      */
     constructor(camera) {
       const geometry = new BufferGeometry();
-      const material4 = new LineBasicMaterial({ color: 16777215, vertexColors: true, toneMapped: false });
+      const material5 = new LineBasicMaterial({ color: 16777215, vertexColors: true, toneMapped: false });
       const vertices = [];
       const colors = [];
       const pointMap = {};
@@ -31954,7 +31954,7 @@
       }
       geometry.setAttribute("position", new Float32BufferAttribute(vertices, 3));
       geometry.setAttribute("color", new Float32BufferAttribute(colors, 3));
-      super(geometry, material4);
+      super(geometry, material5);
       this.type = "CameraHelper";
       this.camera = camera;
       if (this.camera.updateProjectionMatrix) this.camera.updateProjectionMatrix();
@@ -32130,34 +32130,34 @@
         _box.setFromObject(this.object);
       }
       if (_box.isEmpty()) return;
-      const min66 = _box.min;
-      const max71 = _box.max;
+      const min67 = _box.min;
+      const max72 = _box.max;
       const position = this.geometry.attributes.position;
       const array = position.array;
-      array[0] = max71.x;
-      array[1] = max71.y;
-      array[2] = max71.z;
-      array[3] = min66.x;
-      array[4] = max71.y;
-      array[5] = max71.z;
-      array[6] = min66.x;
-      array[7] = min66.y;
-      array[8] = max71.z;
-      array[9] = max71.x;
-      array[10] = min66.y;
-      array[11] = max71.z;
-      array[12] = max71.x;
-      array[13] = max71.y;
-      array[14] = min66.z;
-      array[15] = min66.x;
-      array[16] = max71.y;
-      array[17] = min66.z;
-      array[18] = min66.x;
-      array[19] = min66.y;
-      array[20] = min66.z;
-      array[21] = max71.x;
-      array[22] = min66.y;
-      array[23] = min66.z;
+      array[0] = max72.x;
+      array[1] = max72.y;
+      array[2] = max72.z;
+      array[3] = min67.x;
+      array[4] = max72.y;
+      array[5] = max72.z;
+      array[6] = min67.x;
+      array[7] = min67.y;
+      array[8] = max72.z;
+      array[9] = max72.x;
+      array[10] = min67.y;
+      array[11] = max72.z;
+      array[12] = max72.x;
+      array[13] = max72.y;
+      array[14] = min67.z;
+      array[15] = min67.x;
+      array[16] = max72.y;
+      array[17] = min67.z;
+      array[18] = min67.x;
+      array[19] = min67.y;
+      array[20] = min67.z;
+      array[21] = max72.x;
+      array[22] = min67.y;
+      array[23] = min67.z;
       position.needsUpdate = true;
       this.geometry.computeBoundingSphere();
     }
@@ -32406,8 +32406,8 @@
       const geometry = new BufferGeometry();
       geometry.setAttribute("position", new Float32BufferAttribute(vertices, 3));
       geometry.setAttribute("color", new Float32BufferAttribute(colors, 3));
-      const material4 = new LineBasicMaterial({ vertexColors: true, toneMapped: false });
-      super(geometry, material4);
+      const material5 = new LineBasicMaterial({ vertexColors: true, toneMapped: false });
+      super(geometry, material5);
       this.type = "AxesHelper";
     }
     /**
@@ -33510,7 +33510,7 @@
         )
       };
       const geometry = new BoxGeometry(5, 5, 5);
-      const material4 = new ShaderMaterial({
+      const material5 = new ShaderMaterial({
         name: "CubemapFromEquirect",
         uniforms: cloneUniforms(shader.uniforms),
         vertexShader: shader.vertexShader,
@@ -33518,8 +33518,8 @@
         side: BackSide,
         blending: NoBlending
       });
-      material4.uniforms.tEquirect.value = texture;
-      const mesh = new Mesh(geometry, material4);
+      material5.uniforms.tEquirect.value = texture;
+      const mesh = new Mesh(geometry, material5);
       const currentMinFilter = texture.minFilter;
       if (texture.minFilter === LinearMipmapLinearFilter) texture.minFilter = LinearFilter;
       const camera = new CubeCamera(1, 10, this);
@@ -33569,21 +33569,21 @@
      * @return {WebGLCubeRenderTarget} The render target.
      */
     fromTexture(texture, renderTarget) {
-      let material4;
+      let material5;
       if (texture.mapping === CubeReflectionMapping || texture.mapping === CubeRefractionMapping) {
         if (this._cubemapMaterial === null) {
           this._cubemapMaterial = _getCubemapMaterial(this._name);
         }
-        material4 = this._cubemapMaterial;
-        material4.uniforms.flipEnvMap.value = texture.isRenderTargetTexture === false ? -1 : 1;
+        material5 = this._cubemapMaterial;
+        material5.uniforms.flipEnvMap.value = texture.isRenderTargetTexture === false ? -1 : 1;
       } else {
         if (this._equirectMaterial === null) {
           this._equirectMaterial = _getEquirectMaterial(this._name);
         }
-        material4 = this._equirectMaterial;
+        material5 = this._equirectMaterial;
       }
-      material4.uniforms.envMap.value = texture;
-      this.render(renderTarget, 0, material4);
+      material5.uniforms.envMap.value = texture;
+      this.render(renderTarget, 0, material5);
       return renderTarget;
     }
     /**
@@ -33593,10 +33593,10 @@
      * @param {number} lod - The mip level to render into.
      * @param {ShaderMaterial} material - The material.
      */
-    render(target, lod, material4) {
+    render(target, lod, material5) {
       const boxMesh = this._boxMesh;
       const cubeCamera = this._cubeCamera;
-      boxMesh.material = material4;
+      boxMesh.material = material5;
       cubeCamera.renderTarget = target;
       cubeCamera.activeMipmapLevel = lod;
       const size = target.width >> lod;
@@ -33630,8 +33630,8 @@
       if (this._equirectMaterial !== null) this._equirectMaterial.dispose();
       this._boxMesh.geometry.dispose();
     }
-    _compileMaterial(material4) {
-      this._boxMesh.material = material4;
+    _compileMaterial(material5) {
+      this._boxMesh.material = material5;
       this._renderer.compile(this._boxMesh, this._cubeCamera.children[0]);
     }
   };
@@ -34594,9 +34594,9 @@
     const defaultState = createBindingState(null);
     let currentState = defaultState;
     let forceUpdate = false;
-    function setup(object, material4, program, geometry, index) {
+    function setup(object, material5, program, geometry, index) {
       let updateBuffers = false;
-      const state = getBindingState(object, geometry, program, material4);
+      const state = getBindingState(object, geometry, program, material5);
       if (currentState !== state) {
         currentState = state;
         bindVertexArrayObject(currentState.object);
@@ -34608,7 +34608,7 @@
       }
       if (updateBuffers || forceUpdate) {
         forceUpdate = false;
-        setupVertexAttributes(object, material4, program, geometry);
+        setupVertexAttributes(object, material5, program, geometry);
         if (index !== null) {
           gl3.bindBuffer(gl3.ELEMENT_ARRAY_BUFFER, attributes.get(index).buffer);
         }
@@ -34623,8 +34623,8 @@
     function deleteVertexArrayObject(vao) {
       return gl3.deleteVertexArray(vao);
     }
-    function getBindingState(object, geometry, program, material4) {
-      const wireframe = material4.wireframe === true;
+    function getBindingState(object, geometry, program, material5) {
+      const wireframe = material5.wireframe === true;
       let objectMap = bindingStates[geometry.id];
       if (objectMap === void 0) {
         objectMap = {};
@@ -34760,11 +34760,11 @@
         gl3.vertexAttribPointer(index, size, type, normalized, stride, offset);
       }
     }
-    function setupVertexAttributes(object, material4, program, geometry) {
+    function setupVertexAttributes(object, material5, program, geometry) {
       initAttributes();
       const geometryAttributes = geometry.attributes;
       const programAttributes = program.getAttributes();
-      const materialDefaultAttributeValues = material4.defaultAttributeValues;
+      const materialDefaultAttributeValues = material5.defaultAttributeValues;
       for (const name in programAttributes) {
         const programAttribute = programAttributes[name];
         if (programAttribute.location >= 0) {
@@ -35091,9 +35091,9 @@
     this.setGlobalState = function(planes, camera) {
       globalState = projectPlanes(planes, camera, 0);
     };
-    this.setState = function(material4, camera, useCache) {
-      const planes = material4.clippingPlanes, clipIntersection = material4.clipIntersection, clipShadows = material4.clipShadows;
-      const materialProperties = properties.get(material4);
+    this.setState = function(material5, camera, useCache) {
+      const planes = material5.clippingPlanes, clipIntersection = material5.clipIntersection, clipShadows = material5.clipShadows;
+      const materialProperties = properties.get(material5);
       if (!localClippingEnabled || planes === null || planes.length === 0 || renderingShadows && !clipShadows) {
         if (renderingShadows) {
           projectPlanes(null);
@@ -35359,14 +35359,14 @@
       if (this._blurMaterial === null) {
         this._blurMaterial = _getBlurMaterial();
       }
-      const material4 = this._blurMaterial;
-      const uniforms = material4.uniforms;
+      const material5 = this._blurMaterial;
+      const uniforms = material5.uniforms;
       const sourceTarget = this._sourceTarget;
       uniforms.sigma.value = Math.min(sigma, Math.PI) / Math.SQRT2;
       uniforms.envMap.value = sourceTarget.texture;
-      this._cubeMapGenerator.render(pmremTarget, 0, material4);
+      this._cubeMapGenerator.render(pmremTarget, 0, material5);
       uniforms.envMap.value = pmremTarget.texture;
-      this._cubeMapGenerator.render(sourceTarget, 0, material4);
+      this._cubeMapGenerator.render(sourceTarget, 0, material5);
     }
   };
   function _getGGXMaterial() {
@@ -36100,7 +36100,7 @@
     const geometry = new BufferGeometry();
     geometry.setAttribute("position", new Float32BufferAttribute([-1, 3, 0, -1, -1, 0, 3, -1, 0], 3));
     geometry.setAttribute("uv", new Float32BufferAttribute([0, 2, 0, 0, 2, 0], 2));
-    const material4 = new RawShaderMaterial({
+    const material5 = new RawShaderMaterial({
       uniforms: {
         tDiffuse: { value: null }
       },
@@ -36161,7 +36161,7 @@
       depthTest: false,
       depthWrite: false
     });
-    const mesh = new Mesh(geometry, material4);
+    const mesh = new Mesh(geometry, material5);
     const camera = new OrthographicCamera(-1, 1, 1, -1, 0, 1);
     let _outputColorSpace = null;
     let _outputToneMapping = null;
@@ -36250,13 +36250,13 @@
       if (_outputColorSpace !== renderer.outputColorSpace || _outputToneMapping !== renderer.toneMapping) {
         _outputColorSpace = renderer.outputColorSpace;
         _outputToneMapping = renderer.toneMapping;
-        material4.defines = {};
-        if (ColorManagement.getTransfer(_outputColorSpace) === SRGBTransfer) material4.defines.SRGB_TRANSFER = "";
+        material5.defines = {};
+        if (ColorManagement.getTransfer(_outputColorSpace) === SRGBTransfer) material5.defines.SRGB_TRANSFER = "";
         const toneMapping = toneMappingMap[_outputToneMapping];
-        if (toneMapping) material4.defines[toneMapping] = "";
-        material4.needsUpdate = true;
+        if (toneMapping) material5.defines[toneMapping] = "";
+        material5.needsUpdate = true;
       }
-      material4.uniforms.tDiffuse.value = readBuffer.texture;
+      material5.uniforms.tDiffuse.value = readBuffer.texture;
       renderer.setRenderTarget(_savedRenderTarget);
       renderer.render(mesh, camera);
       _savedRenderTarget = null;
@@ -36271,7 +36271,7 @@
       if (targetB !== null) targetB.dispose();
       if (depthTexture !== null) depthTexture.dispose();
       geometry.dispose();
-      material4.dispose();
+      material5.dispose();
     };
   }
   var emptyTexture = /* @__PURE__ */ new Texture();
@@ -37557,8 +37557,8 @@
       this.shaderCache = /* @__PURE__ */ new Map();
       this.materialCache = /* @__PURE__ */ new Map();
     }
-    update(material4, vertexShaderStage, fragmentShaderStage) {
-      const materialShaders = this._getShaderCacheForMaterial(material4);
+    update(material5, vertexShaderStage, fragmentShaderStage) {
+      const materialShaders = this._getShaderCacheForMaterial(material5);
       if (materialShaders.has(vertexShaderStage) === false) {
         materialShaders.add(vertexShaderStage);
         vertexShaderStage.usedTimes++;
@@ -37569,31 +37569,31 @@
       }
       return this;
     }
-    remove(material4) {
-      const materialShaders = this.materialCache.get(material4);
+    remove(material5) {
+      const materialShaders = this.materialCache.get(material5);
       for (const shaderStage of materialShaders) {
         shaderStage.usedTimes--;
         if (shaderStage.usedTimes === 0) this.shaderCache.delete(shaderStage.code);
       }
-      this.materialCache.delete(material4);
+      this.materialCache.delete(material5);
       return this;
     }
-    getVertexShaderStage(material4) {
-      return this._getShaderStage(material4.vertexShader);
+    getVertexShaderStage(material5) {
+      return this._getShaderStage(material5.vertexShader);
     }
-    getFragmentShaderStage(material4) {
-      return this._getShaderStage(material4.fragmentShader);
+    getFragmentShaderStage(material5) {
+      return this._getShaderStage(material5.fragmentShader);
     }
     dispose() {
       this.shaderCache.clear();
       this.materialCache.clear();
     }
-    _getShaderCacheForMaterial(material4) {
+    _getShaderCacheForMaterial(material5) {
       const cache = this.materialCache;
-      let set = cache.get(material4);
+      let set = cache.get(material5);
       if (set === void 0) {
         set = /* @__PURE__ */ new Set();
-        cache.set(material4, set);
+        cache.set(material5, set);
       }
       return set;
     }
@@ -37646,18 +37646,18 @@
       if (value === 0) return "uv";
       return `uv${value}`;
     }
-    function getParameters(material4, lights, shadows, scene, object, lightProbeGrids) {
+    function getParameters(material5, lights, shadows, scene, object, lightProbeGrids) {
       const fog = scene.fog;
       const geometry = object.geometry;
-      const environment = material4.isMeshStandardMaterial || material4.isMeshLambertMaterial || material4.isMeshPhongMaterial ? scene.environment : null;
-      const usePMREM = material4.isMeshStandardMaterial || material4.isMeshLambertMaterial && !material4.envMap || material4.isMeshPhongMaterial && !material4.envMap;
-      const envMap = environments.get(material4.envMap || environment, usePMREM);
-      const shaderID = shaderIDs[material4.type];
+      const environment = material5.isMeshStandardMaterial || material5.isMeshLambertMaterial || material5.isMeshPhongMaterial ? scene.environment : null;
+      const usePMREM = material5.isMeshStandardMaterial || material5.isMeshLambertMaterial && !material5.envMap || material5.isMeshPhongMaterial && !material5.envMap;
+      const envMap = environments.get(material5.envMap || environment, usePMREM);
+      const shaderID = shaderIDs[material5.type];
       let precision = capabilities.precision;
-      if (material4.precision !== null) {
-        precision = capabilities.getMaxPrecision(material4.precision);
-        if (precision !== material4.precision) {
-          warn("WebGLProgram.getParameters:", material4.precision, "not supported, using", precision, "instead.");
+      if (material5.precision !== null) {
+        precision = capabilities.getMaxPrecision(material5.precision);
+        if (precision !== material5.precision) {
+          warn("WebGLProgram.getParameters:", material5.precision, "not supported, using", precision, "instead.");
         }
       }
       const morphAttribute = geometry.morphAttributes.position || geometry.morphAttributes.normal || geometry.morphAttributes.color;
@@ -37673,11 +37673,11 @@
         vertexShader = shader.vertexShader;
         fragmentShader = shader.fragmentShader;
       } else {
-        vertexShader = material4.vertexShader;
-        fragmentShader = material4.fragmentShader;
-        const vertexShaderStage = _customShaders.getVertexShaderStage(material4);
-        const fragmentShaderStage = _customShaders.getFragmentShaderStage(material4);
-        _customShaders.update(material4, vertexShaderStage, fragmentShaderStage);
+        vertexShader = material5.vertexShader;
+        fragmentShader = material5.fragmentShader;
+        const vertexShaderStage = _customShaders.getVertexShaderStage(material5);
+        const fragmentShaderStage = _customShaders.getFragmentShaderStage(material5);
+        _customShaders.update(material5, vertexShaderStage, fragmentShaderStage);
         customVertexShaderID = vertexShaderStage.id;
         customFragmentShaderID = fragmentShaderStage.id;
       }
@@ -37685,47 +37685,47 @@
       const reversedDepthBuffer = renderer.state.buffers.depth.getReversed();
       const IS_INSTANCEDMESH = object.isInstancedMesh === true;
       const IS_BATCHEDMESH = object.isBatchedMesh === true;
-      const HAS_MAP = !!material4.map;
-      const HAS_MATCAP = !!material4.matcap;
+      const HAS_MAP = !!material5.map;
+      const HAS_MATCAP = !!material5.matcap;
       const HAS_ENVMAP = !!envMap;
       const HAS_PMREM = HAS_ENVMAP && envMap.isPMREMTexture === true;
-      const HAS_AOMAP = !!material4.aoMap;
-      const HAS_LIGHTMAP = !!material4.lightMap;
-      const HAS_BUMPMAP = !!material4.bumpMap && material4.wireframe === false;
-      const HAS_NORMALMAP = !!material4.normalMap;
-      const HAS_DISPLACEMENTMAP = !!material4.displacementMap;
-      const HAS_EMISSIVEMAP = !!material4.emissiveMap;
-      const HAS_METALNESSMAP = !!material4.metalnessMap;
-      const HAS_ROUGHNESSMAP = !!material4.roughnessMap;
-      const HAS_ANISOTROPY = material4.anisotropy > 0;
-      const HAS_CLEARCOAT = material4.clearcoat > 0;
-      const HAS_DIFFUSE_ROUGHNESS = material4.diffuseRoughness > 0;
-      const HAS_DISPERSION = material4.dispersion > 0;
-      const HAS_RETROREFLECTION = material4.retroreflectivity > 0;
-      const HAS_IRIDESCENCE = material4.iridescence > 0;
-      const HAS_SHEEN = material4.sheen > 0;
-      const HAS_TRANSMISSION = material4.transmission > 0;
-      const HAS_ANISOTROPYMAP = HAS_ANISOTROPY && !!material4.anisotropyMap;
-      const HAS_CLEARCOATMAP = HAS_CLEARCOAT && !!material4.clearcoatMap;
-      const HAS_CLEARCOAT_NORMALMAP = HAS_CLEARCOAT && !!material4.clearcoatNormalMap;
-      const HAS_CLEARCOAT_ROUGHNESSMAP = HAS_CLEARCOAT && !!material4.clearcoatRoughnessMap;
-      const HAS_DIFFUSE_ROUGHNESSMAP = HAS_DIFFUSE_ROUGHNESS && !!material4.diffuseRoughnessMap;
-      const HAS_IRIDESCENCEMAP = HAS_IRIDESCENCE && !!material4.iridescenceMap;
-      const HAS_IRIDESCENCE_THICKNESSMAP = HAS_IRIDESCENCE && !!material4.iridescenceThicknessMap;
-      const HAS_SHEEN_COLORMAP = HAS_SHEEN && !!material4.sheenColorMap;
-      const HAS_SHEEN_ROUGHNESSMAP = HAS_SHEEN && !!material4.sheenRoughnessMap;
-      const HAS_SPECULARMAP = !!material4.specularMap;
-      const HAS_SPECULAR_COLORMAP = !!material4.specularColorMap;
-      const HAS_SPECULAR_INTENSITYMAP = !!material4.specularIntensityMap;
-      const HAS_TRANSMISSIONMAP = HAS_TRANSMISSION && !!material4.transmissionMap;
-      const HAS_THICKNESSMAP = HAS_TRANSMISSION && !!material4.thicknessMap;
-      const HAS_GRADIENTMAP = !!material4.gradientMap;
-      const HAS_ALPHAMAP = !!material4.alphaMap;
-      const HAS_ALPHATEST = material4.alphaTest > 0;
-      const HAS_ALPHAHASH = !!material4.alphaHash;
-      const HAS_EXTENSIONS = !!material4.extensions;
+      const HAS_AOMAP = !!material5.aoMap;
+      const HAS_LIGHTMAP = !!material5.lightMap;
+      const HAS_BUMPMAP = !!material5.bumpMap && material5.wireframe === false;
+      const HAS_NORMALMAP = !!material5.normalMap;
+      const HAS_DISPLACEMENTMAP = !!material5.displacementMap;
+      const HAS_EMISSIVEMAP = !!material5.emissiveMap;
+      const HAS_METALNESSMAP = !!material5.metalnessMap;
+      const HAS_ROUGHNESSMAP = !!material5.roughnessMap;
+      const HAS_ANISOTROPY = material5.anisotropy > 0;
+      const HAS_CLEARCOAT = material5.clearcoat > 0;
+      const HAS_DIFFUSE_ROUGHNESS = material5.diffuseRoughness > 0;
+      const HAS_DISPERSION = material5.dispersion > 0;
+      const HAS_RETROREFLECTION = material5.retroreflectivity > 0;
+      const HAS_IRIDESCENCE = material5.iridescence > 0;
+      const HAS_SHEEN = material5.sheen > 0;
+      const HAS_TRANSMISSION = material5.transmission > 0;
+      const HAS_ANISOTROPYMAP = HAS_ANISOTROPY && !!material5.anisotropyMap;
+      const HAS_CLEARCOATMAP = HAS_CLEARCOAT && !!material5.clearcoatMap;
+      const HAS_CLEARCOAT_NORMALMAP = HAS_CLEARCOAT && !!material5.clearcoatNormalMap;
+      const HAS_CLEARCOAT_ROUGHNESSMAP = HAS_CLEARCOAT && !!material5.clearcoatRoughnessMap;
+      const HAS_DIFFUSE_ROUGHNESSMAP = HAS_DIFFUSE_ROUGHNESS && !!material5.diffuseRoughnessMap;
+      const HAS_IRIDESCENCEMAP = HAS_IRIDESCENCE && !!material5.iridescenceMap;
+      const HAS_IRIDESCENCE_THICKNESSMAP = HAS_IRIDESCENCE && !!material5.iridescenceThicknessMap;
+      const HAS_SHEEN_COLORMAP = HAS_SHEEN && !!material5.sheenColorMap;
+      const HAS_SHEEN_ROUGHNESSMAP = HAS_SHEEN && !!material5.sheenRoughnessMap;
+      const HAS_SPECULARMAP = !!material5.specularMap;
+      const HAS_SPECULAR_COLORMAP = !!material5.specularColorMap;
+      const HAS_SPECULAR_INTENSITYMAP = !!material5.specularIntensityMap;
+      const HAS_TRANSMISSIONMAP = HAS_TRANSMISSION && !!material5.transmissionMap;
+      const HAS_THICKNESSMAP = HAS_TRANSMISSION && !!material5.thicknessMap;
+      const HAS_GRADIENTMAP = !!material5.gradientMap;
+      const HAS_ALPHAMAP = !!material5.alphaMap;
+      const HAS_ALPHATEST = material5.alphaTest > 0;
+      const HAS_ALPHAHASH = !!material5.alphaHash;
+      const HAS_EXTENSIONS = !!material5.extensions;
       let toneMapping = NoToneMapping;
-      if (material4.toneMapped) {
+      if (material5.toneMapped) {
         if (currentRenderTarget === null || currentRenderTarget.isXRRenderTarget === true) {
           toneMapping = renderer.toneMapping;
         }
@@ -37733,15 +37733,15 @@
       const envMapMipmaps = HAS_PMREM ? envMap.isCompressedCubeTexture ? envMap.image[0].mipmaps : envMap.mipmaps : null;
       const parameters = {
         shaderID,
-        shaderType: material4.type,
-        shaderName: material4.name,
+        shaderType: material5.type,
+        shaderName: material5.name,
         vertexShader,
         fragmentShader,
-        defines: material4.defines,
+        defines: material5.defines,
         customVertexShaderID,
         customFragmentShaderID,
-        isRawShaderMaterial: material4.isRawShaderMaterial === true,
-        glslVersion: material4.glslVersion,
+        isRawShaderMaterial: material5.isRawShaderMaterial === true,
+        glslVersion: material5.glslVersion,
         precision,
         batching: IS_BATCHEDMESH,
         batchingColor: IS_BATCHEDMESH && object._colorsTexture !== null,
@@ -37749,7 +37749,7 @@
         instancingColor: IS_INSTANCEDMESH && object.instanceColor !== null,
         instancingMorph: IS_INSTANCEDMESH && object.morphTexture !== null,
         outputColorSpace: currentRenderTarget === null ? renderer.outputColorSpace : currentRenderTarget.isXRRenderTarget === true ? currentRenderTarget.texture.colorSpace : ColorManagement.workingColorSpace,
-        alphaToCoverage: !!material4.alphaToCoverage,
+        alphaToCoverage: !!material5.alphaToCoverage,
         map: HAS_MAP,
         matcap: HAS_MATCAP,
         envMap: HAS_ENVMAP,
@@ -37763,9 +37763,9 @@
         normalMap: HAS_NORMALMAP,
         displacementMap: HAS_DISPLACEMENTMAP,
         emissiveMap: HAS_EMISSIVEMAP,
-        normalMapObjectSpace: HAS_NORMALMAP && material4.normalMapType === ObjectSpaceNormalMap,
-        normalMapTangentSpace: HAS_NORMALMAP && material4.normalMapType === TangentSpaceNormalMap,
-        packedNormalMap: HAS_NORMALMAP && material4.normalMapType === TangentSpaceNormalMap && isPackedRGFormat(material4.normalMap.format),
+        normalMapObjectSpace: HAS_NORMALMAP && material5.normalMapType === ObjectSpaceNormalMap,
+        normalMapTangentSpace: HAS_NORMALMAP && material5.normalMapType === TangentSpaceNormalMap,
+        packedNormalMap: HAS_NORMALMAP && material5.normalMapType === TangentSpaceNormalMap && isPackedRGFormat(material5.normalMap.format),
         metalnessMap: HAS_METALNESSMAP,
         roughnessMap: HAS_ROUGHNESSMAP,
         anisotropy: HAS_ANISOTROPY,
@@ -37791,47 +37791,47 @@
         transmissionMap: HAS_TRANSMISSIONMAP,
         thicknessMap: HAS_THICKNESSMAP,
         gradientMap: HAS_GRADIENTMAP,
-        opaque: material4.transparent === false && material4.blending === NormalBlending && material4.alphaToCoverage === false,
+        opaque: material5.transparent === false && material5.blending === NormalBlending && material5.alphaToCoverage === false,
         alphaMap: HAS_ALPHAMAP,
         alphaTest: HAS_ALPHATEST,
         alphaHash: HAS_ALPHAHASH,
-        combine: material4.combine,
+        combine: material5.combine,
         //
-        mapUv: HAS_MAP && getChannel(material4.map.channel),
-        aoMapUv: HAS_AOMAP && getChannel(material4.aoMap.channel),
-        lightMapUv: HAS_LIGHTMAP && getChannel(material4.lightMap.channel),
-        bumpMapUv: HAS_BUMPMAP && getChannel(material4.bumpMap.channel),
-        normalMapUv: HAS_NORMALMAP && getChannel(material4.normalMap.channel),
-        displacementMapUv: HAS_DISPLACEMENTMAP && getChannel(material4.displacementMap.channel),
-        emissiveMapUv: HAS_EMISSIVEMAP && getChannel(material4.emissiveMap.channel),
-        metalnessMapUv: HAS_METALNESSMAP && getChannel(material4.metalnessMap.channel),
-        roughnessMapUv: HAS_ROUGHNESSMAP && getChannel(material4.roughnessMap.channel),
-        anisotropyMapUv: HAS_ANISOTROPYMAP && getChannel(material4.anisotropyMap.channel),
-        clearcoatMapUv: HAS_CLEARCOATMAP && getChannel(material4.clearcoatMap.channel),
-        clearcoatNormalMapUv: HAS_CLEARCOAT_NORMALMAP && getChannel(material4.clearcoatNormalMap.channel),
-        clearcoatRoughnessMapUv: HAS_CLEARCOAT_ROUGHNESSMAP && getChannel(material4.clearcoatRoughnessMap.channel),
-        diffuseRoughnessMapUv: HAS_DIFFUSE_ROUGHNESSMAP && getChannel(material4.diffuseRoughnessMap.channel),
-        iridescenceMapUv: HAS_IRIDESCENCEMAP && getChannel(material4.iridescenceMap.channel),
-        iridescenceThicknessMapUv: HAS_IRIDESCENCE_THICKNESSMAP && getChannel(material4.iridescenceThicknessMap.channel),
-        sheenColorMapUv: HAS_SHEEN_COLORMAP && getChannel(material4.sheenColorMap.channel),
-        sheenRoughnessMapUv: HAS_SHEEN_ROUGHNESSMAP && getChannel(material4.sheenRoughnessMap.channel),
-        specularMapUv: HAS_SPECULARMAP && getChannel(material4.specularMap.channel),
-        specularColorMapUv: HAS_SPECULAR_COLORMAP && getChannel(material4.specularColorMap.channel),
-        specularIntensityMapUv: HAS_SPECULAR_INTENSITYMAP && getChannel(material4.specularIntensityMap.channel),
-        transmissionMapUv: HAS_TRANSMISSIONMAP && getChannel(material4.transmissionMap.channel),
-        thicknessMapUv: HAS_THICKNESSMAP && getChannel(material4.thicknessMap.channel),
-        alphaMapUv: HAS_ALPHAMAP && getChannel(material4.alphaMap.channel),
+        mapUv: HAS_MAP && getChannel(material5.map.channel),
+        aoMapUv: HAS_AOMAP && getChannel(material5.aoMap.channel),
+        lightMapUv: HAS_LIGHTMAP && getChannel(material5.lightMap.channel),
+        bumpMapUv: HAS_BUMPMAP && getChannel(material5.bumpMap.channel),
+        normalMapUv: HAS_NORMALMAP && getChannel(material5.normalMap.channel),
+        displacementMapUv: HAS_DISPLACEMENTMAP && getChannel(material5.displacementMap.channel),
+        emissiveMapUv: HAS_EMISSIVEMAP && getChannel(material5.emissiveMap.channel),
+        metalnessMapUv: HAS_METALNESSMAP && getChannel(material5.metalnessMap.channel),
+        roughnessMapUv: HAS_ROUGHNESSMAP && getChannel(material5.roughnessMap.channel),
+        anisotropyMapUv: HAS_ANISOTROPYMAP && getChannel(material5.anisotropyMap.channel),
+        clearcoatMapUv: HAS_CLEARCOATMAP && getChannel(material5.clearcoatMap.channel),
+        clearcoatNormalMapUv: HAS_CLEARCOAT_NORMALMAP && getChannel(material5.clearcoatNormalMap.channel),
+        clearcoatRoughnessMapUv: HAS_CLEARCOAT_ROUGHNESSMAP && getChannel(material5.clearcoatRoughnessMap.channel),
+        diffuseRoughnessMapUv: HAS_DIFFUSE_ROUGHNESSMAP && getChannel(material5.diffuseRoughnessMap.channel),
+        iridescenceMapUv: HAS_IRIDESCENCEMAP && getChannel(material5.iridescenceMap.channel),
+        iridescenceThicknessMapUv: HAS_IRIDESCENCE_THICKNESSMAP && getChannel(material5.iridescenceThicknessMap.channel),
+        sheenColorMapUv: HAS_SHEEN_COLORMAP && getChannel(material5.sheenColorMap.channel),
+        sheenRoughnessMapUv: HAS_SHEEN_ROUGHNESSMAP && getChannel(material5.sheenRoughnessMap.channel),
+        specularMapUv: HAS_SPECULARMAP && getChannel(material5.specularMap.channel),
+        specularColorMapUv: HAS_SPECULAR_COLORMAP && getChannel(material5.specularColorMap.channel),
+        specularIntensityMapUv: HAS_SPECULAR_INTENSITYMAP && getChannel(material5.specularIntensityMap.channel),
+        transmissionMapUv: HAS_TRANSMISSIONMAP && getChannel(material5.transmissionMap.channel),
+        thicknessMapUv: HAS_THICKNESSMAP && getChannel(material5.thicknessMap.channel),
+        alphaMapUv: HAS_ALPHAMAP && getChannel(material5.alphaMap.channel),
         //
         vertexTangents: !!geometry.attributes.tangent && (HAS_NORMALMAP || HAS_ANISOTROPY),
         vertexNormals: !!geometry.attributes.normal,
-        vertexColors: material4.vertexColors,
-        vertexAlphas: material4.vertexColors === true && !!geometry.attributes.color && geometry.attributes.color.itemSize === 4,
+        vertexColors: material5.vertexColors,
+        vertexAlphas: material5.vertexColors === true && !!geometry.attributes.color && geometry.attributes.color.itemSize === 4,
         pointsUvs: object.isPoints === true && !!geometry.attributes.uv && (HAS_MAP || HAS_ALPHAMAP),
         fog: !!fog,
-        useFog: material4.fog === true,
+        useFog: material5.fog === true,
         fogExp2: !!fog && fog.isFogExp2,
-        flatShading: material4.wireframe === false && (material4.flatShading === true || geometry.attributes.normal === void 0 && HAS_NORMALMAP === false && (material4.isMeshLambertMaterial || material4.isMeshPhongMaterial || material4.isMeshStandardMaterial || material4.isMeshPhysicalMaterial)),
-        sizeAttenuation: material4.sizeAttenuation === true,
+        flatShading: material5.wireframe === false && (material5.flatShading === true || geometry.attributes.normal === void 0 && HAS_NORMALMAP === false && (material5.isMeshLambertMaterial || material5.isMeshPhongMaterial || material5.isMeshStandardMaterial || material5.isMeshPhysicalMaterial)),
+        sizeAttenuation: material5.sizeAttenuation === true,
         logarithmicDepthBuffer,
         reversedDepthBuffer,
         skinning: object.isSkinnedMesh === true,
@@ -37856,22 +37856,22 @@
         numLightProbeGrids: lightProbeGrids.filter((grid) => grid.texture !== null).length,
         numClippingPlanes: clipping.numPlanes,
         numClipIntersection: clipping.numIntersection,
-        dithering: material4.dithering,
+        dithering: material5.dithering,
         shadowMapEnabled: renderer.shadowMap.enabled && shadows.length > 0,
         shadowMapType: renderer.shadowMap.type,
         toneMapping,
-        decodeVideoTexture: HAS_MAP && material4.map.isVideoTexture === true && ColorManagement.getTransfer(material4.map.colorSpace) === SRGBTransfer,
-        decodeVideoTextureEmissive: HAS_EMISSIVEMAP && material4.emissiveMap.isVideoTexture === true && ColorManagement.getTransfer(material4.emissiveMap.colorSpace) === SRGBTransfer,
-        premultipliedAlpha: material4.premultipliedAlpha,
-        doubleSided: material4.side === DoubleSide,
-        flipSided: material4.side === BackSide,
-        useDepthPacking: material4.depthPacking >= 0,
-        depthPacking: material4.depthPacking || 0,
-        index0AttributeName: material4.index0AttributeName,
-        extensionClipCullDistance: HAS_EXTENSIONS && material4.extensions.clipCullDistance === true && extensions.has("WEBGL_clip_cull_distance"),
-        extensionMultiDraw: (HAS_EXTENSIONS && material4.extensions.multiDraw === true || IS_BATCHEDMESH) && extensions.has("WEBGL_multi_draw"),
+        decodeVideoTexture: HAS_MAP && material5.map.isVideoTexture === true && ColorManagement.getTransfer(material5.map.colorSpace) === SRGBTransfer,
+        decodeVideoTextureEmissive: HAS_EMISSIVEMAP && material5.emissiveMap.isVideoTexture === true && ColorManagement.getTransfer(material5.emissiveMap.colorSpace) === SRGBTransfer,
+        premultipliedAlpha: material5.premultipliedAlpha,
+        doubleSided: material5.side === DoubleSide,
+        flipSided: material5.side === BackSide,
+        useDepthPacking: material5.depthPacking >= 0,
+        depthPacking: material5.depthPacking || 0,
+        index0AttributeName: material5.index0AttributeName,
+        extensionClipCullDistance: HAS_EXTENSIONS && material5.extensions.clipCullDistance === true && extensions.has("WEBGL_clip_cull_distance"),
+        extensionMultiDraw: (HAS_EXTENSIONS && material5.extensions.multiDraw === true || IS_BATCHEDMESH) && extensions.has("WEBGL_multi_draw"),
         rendererExtensionParallelShaderCompile: extensions.has("KHR_parallel_shader_compile"),
-        customProgramCacheKey: material4.customProgramCacheKey()
+        customProgramCacheKey: material5.customProgramCacheKey()
       };
       parameters.vertexUv1s = _activeChannels.has(1);
       parameters.vertexUv2s = _activeChannels.has(2);
@@ -38060,14 +38060,14 @@
         _programLayers.enable(23);
       array.push(_programLayers.mask);
     }
-    function getUniforms(material4) {
-      const shaderID = shaderIDs[material4.type];
+    function getUniforms(material5) {
+      const shaderID = shaderIDs[material5.type];
       let uniforms;
       if (shaderID) {
         const shader = ShaderLib[shaderID];
         uniforms = UniformsUtils.clone(shader.uniforms);
       } else {
-        uniforms = material4.uniforms;
+        uniforms = material5.uniforms;
       }
       return uniforms;
     }
@@ -38091,8 +38091,8 @@
         program.destroy();
       }
     }
-    function releaseShaderCache(material4) {
-      _customShaders.remove(material4);
+    function releaseShaderCache(material5) {
+      _customShaders.remove(material5);
     }
     function dispose() {
       _customShaders.dispose();
@@ -38183,14 +38183,14 @@
       if (object.isSkinnedMesh) variant += 1;
       return variant;
     }
-    function getNextRenderItem(object, geometry, material4, groupOrder, z, group) {
+    function getNextRenderItem(object, geometry, material5, groupOrder, z, group) {
       let renderItem = renderItems[renderItemsIndex];
       if (renderItem === void 0) {
         renderItem = {
           id: object.id,
           object,
           geometry,
-          material: material4,
+          material: material5,
           materialVariant: materialVariant(object),
           groupOrder,
           renderOrder: object.renderOrder,
@@ -38202,7 +38202,7 @@
         renderItem.id = object.id;
         renderItem.object = object;
         renderItem.geometry = geometry;
-        renderItem.material = material4;
+        renderItem.material = material5;
         renderItem.materialVariant = materialVariant(object);
         renderItem.groupOrder = groupOrder;
         renderItem.renderOrder = object.renderOrder;
@@ -38212,22 +38212,22 @@
       renderItemsIndex++;
       return renderItem;
     }
-    function push(object, geometry, material4, groupOrder, z, group, camera) {
+    function push(object, geometry, material5, groupOrder, z, group, camera) {
       if (camera.reversedDepth === true) z = -z;
-      const renderItem = getNextRenderItem(object, geometry, material4, groupOrder, z, group);
-      if (material4.transmission > 0) {
+      const renderItem = getNextRenderItem(object, geometry, material5, groupOrder, z, group);
+      if (material5.transmission > 0) {
         transmissive.push(renderItem);
-      } else if (material4.transparent === true) {
+      } else if (material5.transparent === true) {
         transparent.push(renderItem);
       } else {
         opaque.push(renderItem);
       }
     }
-    function unshift(object, geometry, material4, groupOrder, z, group) {
-      const renderItem = getNextRenderItem(object, geometry, material4, groupOrder, z, group);
-      if (material4.transmission > 0) {
+    function unshift(object, geometry, material5, groupOrder, z, group) {
+      const renderItem = getNextRenderItem(object, geometry, material5, groupOrder, z, group);
+      if (material5.transmission > 0) {
         transmissive.unshift(renderItem);
-      } else if (material4.transparent === true) {
+      } else if (material5.transparent === true) {
         transparent.unshift(renderItem);
       } else {
         opaque.unshift(renderItem);
@@ -39007,15 +39007,15 @@
       renderer.clear();
       renderer.renderBufferDirect(camera, null, geometry, shadowMaterialHorizontal, fullScreenMesh, null);
     }
-    function getDepthMaterial(object, material4, light, type) {
+    function getDepthMaterial(object, material5, light, type) {
       let result = null;
       const customMaterial = light.isPointLight === true ? object.customDistanceMaterial : object.customDepthMaterial;
       if (customMaterial !== void 0) {
         result = customMaterial;
       } else {
         result = light.isPointLight === true ? _distanceMaterial : _depthMaterial;
-        if (renderer.localClippingEnabled && material4.clipShadows === true && Array.isArray(material4.clippingPlanes) && material4.clippingPlanes.length !== 0 || material4.displacementMap && material4.displacementScale !== 0 || material4.alphaMap && material4.alphaTest > 0 || material4.map && material4.alphaTest > 0 || material4.alphaToCoverage === true) {
-          const keyA = result.uuid, keyB = material4.uuid;
+        if (renderer.localClippingEnabled && material5.clipShadows === true && Array.isArray(material5.clippingPlanes) && material5.clippingPlanes.length !== 0 || material5.displacementMap && material5.displacementScale !== 0 || material5.alphaMap && material5.alphaTest > 0 || material5.map && material5.alphaTest > 0 || material5.alphaToCoverage === true) {
+          const keyA = result.uuid, keyB = material5.uuid;
           let materialsForVariant = _materialCache[keyA];
           if (materialsForVariant === void 0) {
             materialsForVariant = {};
@@ -39025,29 +39025,29 @@
           if (cachedMaterial === void 0) {
             cachedMaterial = result.clone();
             materialsForVariant[keyB] = cachedMaterial;
-            material4.addEventListener("dispose", onMaterialDispose);
+            material5.addEventListener("dispose", onMaterialDispose);
           }
           result = cachedMaterial;
         }
       }
-      result.visible = material4.visible;
-      result.wireframe = material4.wireframe;
+      result.visible = material5.visible;
+      result.wireframe = material5.wireframe;
       if (type === VSMShadowMap) {
-        result.side = material4.shadowSide !== null ? material4.shadowSide : material4.side;
+        result.side = material5.shadowSide !== null ? material5.shadowSide : material5.side;
       } else {
-        result.side = material4.shadowSide !== null ? material4.shadowSide : shadowSide[material4.side];
+        result.side = material5.shadowSide !== null ? material5.shadowSide : shadowSide[material5.side];
       }
-      result.alphaMap = material4.alphaMap;
-      result.alphaTest = material4.alphaToCoverage === true ? 0.5 : material4.alphaTest;
-      result.map = material4.map;
-      result.clipShadows = material4.clipShadows;
-      result.clippingPlanes = material4.clippingPlanes;
-      result.clipIntersection = material4.clipIntersection;
-      result.displacementMap = material4.displacementMap;
-      result.displacementScale = material4.displacementScale;
-      result.displacementBias = material4.displacementBias;
-      result.wireframeLinewidth = material4.wireframeLinewidth;
-      result.linewidth = material4.linewidth;
+      result.alphaMap = material5.alphaMap;
+      result.alphaTest = material5.alphaToCoverage === true ? 0.5 : material5.alphaTest;
+      result.map = material5.map;
+      result.clipShadows = material5.clipShadows;
+      result.clippingPlanes = material5.clippingPlanes;
+      result.clipIntersection = material5.clipIntersection;
+      result.displacementMap = material5.displacementMap;
+      result.displacementScale = material5.displacementScale;
+      result.displacementBias = material5.displacementBias;
+      result.wireframeLinewidth = material5.wireframeLinewidth;
+      result.linewidth = material5.linewidth;
       if (light.isPointLight === true && result.isMeshDistanceMaterial === true) {
         const materialProperties = renderer.properties.get(result);
         materialProperties.light = light;
@@ -39061,12 +39061,12 @@
         if ((object.castShadow || object.receiveShadow && type === VSMShadowMap) && (!object.frustumCulled || object.intersectsFrustum(_frustum2))) {
           object.modelViewMatrix.multiplyMatrices(shadowCamera.matrixWorldInverse, object.matrixWorld);
           const geometry = objects.update(object);
-          const material4 = object.material;
-          if (Array.isArray(material4)) {
+          const material5 = object.material;
+          if (Array.isArray(material5)) {
             const groups = geometry.groups;
             for (let k = 0, kl = groups.length; k < kl; k++) {
               const group = groups[k];
-              const groupMaterial = material4[group.materialIndex];
+              const groupMaterial = material5[group.materialIndex];
               if (groupMaterial && groupMaterial.visible) {
                 const depthMaterial = getDepthMaterial(object, groupMaterial, light, type);
                 object.onBeforeShadow(renderer, object, camera, shadowCamera, geometry, depthMaterial, group);
@@ -39074,8 +39074,8 @@
                 object.onAfterShadow(renderer, object, camera, shadowCamera, geometry, depthMaterial, group);
               }
             }
-          } else if (material4.visible) {
-            const depthMaterial = getDepthMaterial(object, material4, light, type);
+          } else if (material5.visible) {
+            const depthMaterial = getDepthMaterial(object, material5, light, type);
             object.onBeforeShadow(renderer, object, camera, shadowCamera, geometry, depthMaterial, null);
             renderer.renderBufferDirect(shadowCamera, null, geometry, depthMaterial, object, null);
             object.onAfterShadow(renderer, object, camera, shadowCamera, geometry, depthMaterial, null);
@@ -39088,8 +39088,8 @@
       }
     }
     function onMaterialDispose(event) {
-      const material4 = event.target;
-      material4.removeEventListener("dispose", onMaterialDispose);
+      const material5 = event.target;
+      material5.removeEventListener("dispose", onMaterialDispose);
       for (const id in _materialCache) {
         const cache = _materialCache[id];
         const uuid = event.target.uuid;
@@ -39543,25 +39543,25 @@
       currentBlending = blending;
       currentPremultipledAlpha = false;
     }
-    function setMaterial(material4, frontFaceCW) {
-      material4.side === DoubleSide ? disable(gl3.CULL_FACE) : enable(gl3.CULL_FACE);
-      let flipSided = material4.side === BackSide;
+    function setMaterial(material5, frontFaceCW) {
+      material5.side === DoubleSide ? disable(gl3.CULL_FACE) : enable(gl3.CULL_FACE);
+      let flipSided = material5.side === BackSide;
       if (frontFaceCW) flipSided = !flipSided;
       setFlipSided(flipSided);
-      material4.blending === NormalBlending && material4.transparent === false ? setBlending(NoBlending) : setBlending(material4.blending, material4.blendEquation, material4.blendSrc, material4.blendDst, material4.blendEquationAlpha, material4.blendSrcAlpha, material4.blendDstAlpha, material4.blendColor, material4.blendAlpha, material4.premultipliedAlpha);
-      depthBuffer.setFunc(material4.depthFunc);
-      depthBuffer.setTest(material4.depthTest);
-      depthBuffer.setMask(material4.depthWrite);
-      colorBuffer.setMask(material4.colorWrite);
-      const stencilWrite = material4.stencilWrite;
+      material5.blending === NormalBlending && material5.transparent === false ? setBlending(NoBlending) : setBlending(material5.blending, material5.blendEquation, material5.blendSrc, material5.blendDst, material5.blendEquationAlpha, material5.blendSrcAlpha, material5.blendDstAlpha, material5.blendColor, material5.blendAlpha, material5.premultipliedAlpha);
+      depthBuffer.setFunc(material5.depthFunc);
+      depthBuffer.setTest(material5.depthTest);
+      depthBuffer.setMask(material5.depthWrite);
+      colorBuffer.setMask(material5.colorWrite);
+      const stencilWrite = material5.stencilWrite;
       stencilBuffer.setTest(stencilWrite);
       if (stencilWrite) {
-        stencilBuffer.setMask(material4.stencilWriteMask);
-        stencilBuffer.setFunc(material4.stencilFunc, material4.stencilRef, material4.stencilFuncMask);
-        stencilBuffer.setOp(material4.stencilFail, material4.stencilZFail, material4.stencilZPass);
+        stencilBuffer.setMask(material5.stencilWriteMask);
+        stencilBuffer.setFunc(material5.stencilFunc, material5.stencilRef, material5.stencilFuncMask);
+        stencilBuffer.setOp(material5.stencilFail, material5.stencilZFail, material5.stencilZPass);
       }
-      setPolygonOffset(material4.polygonOffset, material4.polygonOffsetFactor, material4.polygonOffsetUnits);
-      material4.alphaToCoverage === true ? enable(gl3.SAMPLE_ALPHA_TO_COVERAGE) : disable(gl3.SAMPLE_ALPHA_TO_COVERAGE);
+      setPolygonOffset(material5.polygonOffset, material5.polygonOffsetFactor, material5.polygonOffsetUnits);
+      material5.alphaToCoverage === true ? enable(gl3.SAMPLE_ALPHA_TO_COVERAGE) : disable(gl3.SAMPLE_ALPHA_TO_COVERAGE);
     }
     function setFlipSided(flipSided) {
       if (currentFlipSided !== flipSided) {
@@ -41417,7 +41417,7 @@ void main() {
       if (this.texture !== null) {
         if (this.mesh === null) {
           const viewport = cameraXR.cameras[0].viewport;
-          const material4 = new ShaderMaterial({
+          const material5 = new ShaderMaterial({
             vertexShader: _occlusion_vertex,
             fragmentShader: _occlusion_fragment,
             uniforms: {
@@ -41426,7 +41426,7 @@ void main() {
               depthHeight: { value: viewport.w }
             }
           });
-          this.mesh = new Mesh(new PlaneGeometry(20, 20), material4);
+          this.mesh = new Mesh(new PlaneGeometry(20, 20), material5);
         }
       }
       return this.mesh;
@@ -41934,107 +41934,107 @@ void main() {
         uniforms.fogDensity.value = fog.density;
       }
     }
-    function refreshMaterialUniforms(uniforms, material4, pixelRatio, height, transmissionRenderTarget) {
-      if (material4.isNodeMaterial) {
-        material4.uniformsNeedUpdate = false;
-      } else if (material4.isMeshBasicMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-      } else if (material4.isMeshLambertMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-        if (material4.envMap) {
-          uniforms.envMapIntensity.value = material4.envMapIntensity;
+    function refreshMaterialUniforms(uniforms, material5, pixelRatio, height, transmissionRenderTarget) {
+      if (material5.isNodeMaterial) {
+        material5.uniformsNeedUpdate = false;
+      } else if (material5.isMeshBasicMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+      } else if (material5.isMeshLambertMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+        if (material5.envMap) {
+          uniforms.envMapIntensity.value = material5.envMapIntensity;
         }
-      } else if (material4.isMeshToonMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-        refreshUniformsToon(uniforms, material4);
-      } else if (material4.isMeshPhongMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-        refreshUniformsPhong(uniforms, material4);
-        if (material4.envMap) {
-          uniforms.envMapIntensity.value = material4.envMapIntensity;
+      } else if (material5.isMeshToonMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+        refreshUniformsToon(uniforms, material5);
+      } else if (material5.isMeshPhongMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+        refreshUniformsPhong(uniforms, material5);
+        if (material5.envMap) {
+          uniforms.envMapIntensity.value = material5.envMapIntensity;
         }
-      } else if (material4.isMeshStandardMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-        refreshUniformsStandard(uniforms, material4);
-        if (material4.isMeshPhysicalMaterial) {
-          refreshUniformsPhysical(uniforms, material4, transmissionRenderTarget);
+      } else if (material5.isMeshStandardMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+        refreshUniformsStandard(uniforms, material5);
+        if (material5.isMeshPhysicalMaterial) {
+          refreshUniformsPhysical(uniforms, material5, transmissionRenderTarget);
         }
-      } else if (material4.isMeshMatcapMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-        refreshUniformsMatcap(uniforms, material4);
-      } else if (material4.isMeshDepthMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-      } else if (material4.isMeshDistanceMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-        refreshUniformsDistance(uniforms, material4);
-      } else if (material4.isMeshNormalMaterial) {
-        refreshUniformsCommon(uniforms, material4);
-      } else if (material4.isLineBasicMaterial) {
-        refreshUniformsLine(uniforms, material4);
-        if (material4.isLineDashedMaterial) {
-          refreshUniformsDash(uniforms, material4);
+      } else if (material5.isMeshMatcapMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+        refreshUniformsMatcap(uniforms, material5);
+      } else if (material5.isMeshDepthMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+      } else if (material5.isMeshDistanceMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+        refreshUniformsDistance(uniforms, material5);
+      } else if (material5.isMeshNormalMaterial) {
+        refreshUniformsCommon(uniforms, material5);
+      } else if (material5.isLineBasicMaterial) {
+        refreshUniformsLine(uniforms, material5);
+        if (material5.isLineDashedMaterial) {
+          refreshUniformsDash(uniforms, material5);
         }
-      } else if (material4.isPointsMaterial) {
-        refreshUniformsPoints(uniforms, material4, pixelRatio, height);
-      } else if (material4.isSpriteMaterial) {
-        refreshUniformsSprites(uniforms, material4);
-      } else if (material4.isShadowMaterial) {
-        uniforms.color.value.copy(material4.color);
-        uniforms.opacity.value = material4.opacity;
-      } else if (material4.isShaderMaterial) {
-        material4.uniformsNeedUpdate = false;
+      } else if (material5.isPointsMaterial) {
+        refreshUniformsPoints(uniforms, material5, pixelRatio, height);
+      } else if (material5.isSpriteMaterial) {
+        refreshUniformsSprites(uniforms, material5);
+      } else if (material5.isShadowMaterial) {
+        uniforms.color.value.copy(material5.color);
+        uniforms.opacity.value = material5.opacity;
+      } else if (material5.isShaderMaterial) {
+        material5.uniformsNeedUpdate = false;
       }
     }
-    function refreshUniformsCommon(uniforms, material4) {
-      uniforms.opacity.value = material4.opacity;
-      if (material4.color) {
-        uniforms.diffuse.value.copy(material4.color);
+    function refreshUniformsCommon(uniforms, material5) {
+      uniforms.opacity.value = material5.opacity;
+      if (material5.color) {
+        uniforms.diffuse.value.copy(material5.color);
       }
-      if (material4.emissive) {
-        uniforms.emissive.value.copy(material4.emissive).multiplyScalar(material4.emissiveIntensity);
+      if (material5.emissive) {
+        uniforms.emissive.value.copy(material5.emissive).multiplyScalar(material5.emissiveIntensity);
       }
-      if (material4.map) {
-        uniforms.map.value = material4.map;
-        refreshTransformUniform(material4.map, uniforms.mapTransform);
+      if (material5.map) {
+        uniforms.map.value = material5.map;
+        refreshTransformUniform(material5.map, uniforms.mapTransform);
       }
-      if (material4.alphaMap) {
-        uniforms.alphaMap.value = material4.alphaMap;
-        refreshTransformUniform(material4.alphaMap, uniforms.alphaMapTransform);
+      if (material5.alphaMap) {
+        uniforms.alphaMap.value = material5.alphaMap;
+        refreshTransformUniform(material5.alphaMap, uniforms.alphaMapTransform);
       }
-      if (material4.bumpMap) {
-        uniforms.bumpMap.value = material4.bumpMap;
-        refreshTransformUniform(material4.bumpMap, uniforms.bumpMapTransform);
-        uniforms.bumpScale.value = material4.bumpScale;
-        if (material4.side === BackSide) {
+      if (material5.bumpMap) {
+        uniforms.bumpMap.value = material5.bumpMap;
+        refreshTransformUniform(material5.bumpMap, uniforms.bumpMapTransform);
+        uniforms.bumpScale.value = material5.bumpScale;
+        if (material5.side === BackSide) {
           uniforms.bumpScale.value *= -1;
         }
       }
-      if (material4.normalMap) {
-        uniforms.normalMap.value = material4.normalMap;
-        refreshTransformUniform(material4.normalMap, uniforms.normalMapTransform);
-        uniforms.normalScale.value.copy(material4.normalScale);
-        if (material4.side === BackSide) {
+      if (material5.normalMap) {
+        uniforms.normalMap.value = material5.normalMap;
+        refreshTransformUniform(material5.normalMap, uniforms.normalMapTransform);
+        uniforms.normalScale.value.copy(material5.normalScale);
+        if (material5.side === BackSide) {
           uniforms.normalScale.value.negate();
         }
       }
-      if (material4.displacementMap) {
-        uniforms.displacementMap.value = material4.displacementMap;
-        refreshTransformUniform(material4.displacementMap, uniforms.displacementMapTransform);
-        uniforms.displacementScale.value = material4.displacementScale;
-        uniforms.displacementBias.value = material4.displacementBias;
+      if (material5.displacementMap) {
+        uniforms.displacementMap.value = material5.displacementMap;
+        refreshTransformUniform(material5.displacementMap, uniforms.displacementMapTransform);
+        uniforms.displacementScale.value = material5.displacementScale;
+        uniforms.displacementBias.value = material5.displacementBias;
       }
-      if (material4.emissiveMap) {
-        uniforms.emissiveMap.value = material4.emissiveMap;
-        refreshTransformUniform(material4.emissiveMap, uniforms.emissiveMapTransform);
+      if (material5.emissiveMap) {
+        uniforms.emissiveMap.value = material5.emissiveMap;
+        refreshTransformUniform(material5.emissiveMap, uniforms.emissiveMapTransform);
       }
-      if (material4.specularMap) {
-        uniforms.specularMap.value = material4.specularMap;
-        refreshTransformUniform(material4.specularMap, uniforms.specularMapTransform);
+      if (material5.specularMap) {
+        uniforms.specularMap.value = material5.specularMap;
+        refreshTransformUniform(material5.specularMap, uniforms.specularMapTransform);
       }
-      if (material4.alphaTest > 0) {
-        uniforms.alphaTest.value = material4.alphaTest;
+      if (material5.alphaTest > 0) {
+        uniforms.alphaTest.value = material5.alphaTest;
       }
-      const materialProperties = properties.get(material4);
+      const materialProperties = properties.get(material5);
       const envMap = materialProperties.envMap;
       const envMapRotation = materialProperties.envMapRotation;
       if (envMap) {
@@ -42043,193 +42043,193 @@ void main() {
         if (envMap.isCubeTexture && envMap.isRenderTargetTexture === false) {
           uniforms.envMapRotation.value.premultiply(_m);
         }
-        uniforms.reflectivity.value = material4.reflectivity;
-        uniforms.ior.value = material4.ior;
-        uniforms.refractionRatio.value = material4.refractionRatio;
+        uniforms.reflectivity.value = material5.reflectivity;
+        uniforms.ior.value = material5.ior;
+        uniforms.refractionRatio.value = material5.refractionRatio;
       }
-      if (material4.lightMap) {
-        uniforms.lightMap.value = material4.lightMap;
-        uniforms.lightMapIntensity.value = material4.lightMapIntensity;
-        refreshTransformUniform(material4.lightMap, uniforms.lightMapTransform);
+      if (material5.lightMap) {
+        uniforms.lightMap.value = material5.lightMap;
+        uniforms.lightMapIntensity.value = material5.lightMapIntensity;
+        refreshTransformUniform(material5.lightMap, uniforms.lightMapTransform);
       }
-      if (material4.aoMap) {
-        uniforms.aoMap.value = material4.aoMap;
-        uniforms.aoMapIntensity.value = material4.aoMapIntensity;
-        refreshTransformUniform(material4.aoMap, uniforms.aoMapTransform);
-      }
-    }
-    function refreshUniformsLine(uniforms, material4) {
-      uniforms.diffuse.value.copy(material4.color);
-      uniforms.opacity.value = material4.opacity;
-      if (material4.map) {
-        uniforms.map.value = material4.map;
-        refreshTransformUniform(material4.map, uniforms.mapTransform);
+      if (material5.aoMap) {
+        uniforms.aoMap.value = material5.aoMap;
+        uniforms.aoMapIntensity.value = material5.aoMapIntensity;
+        refreshTransformUniform(material5.aoMap, uniforms.aoMapTransform);
       }
     }
-    function refreshUniformsDash(uniforms, material4) {
-      uniforms.dashSize.value = material4.dashSize;
-      uniforms.totalSize.value = material4.dashSize + material4.gapSize;
-      uniforms.scale.value = material4.scale;
+    function refreshUniformsLine(uniforms, material5) {
+      uniforms.diffuse.value.copy(material5.color);
+      uniforms.opacity.value = material5.opacity;
+      if (material5.map) {
+        uniforms.map.value = material5.map;
+        refreshTransformUniform(material5.map, uniforms.mapTransform);
+      }
     }
-    function refreshUniformsPoints(uniforms, material4, pixelRatio, height) {
-      uniforms.diffuse.value.copy(material4.color);
-      uniforms.opacity.value = material4.opacity;
-      uniforms.size.value = material4.size * pixelRatio;
+    function refreshUniformsDash(uniforms, material5) {
+      uniforms.dashSize.value = material5.dashSize;
+      uniforms.totalSize.value = material5.dashSize + material5.gapSize;
+      uniforms.scale.value = material5.scale;
+    }
+    function refreshUniformsPoints(uniforms, material5, pixelRatio, height) {
+      uniforms.diffuse.value.copy(material5.color);
+      uniforms.opacity.value = material5.opacity;
+      uniforms.size.value = material5.size * pixelRatio;
       uniforms.scale.value = height * 0.5;
-      if (material4.map) {
-        uniforms.map.value = material4.map;
-        refreshTransformUniform(material4.map, uniforms.uvTransform);
+      if (material5.map) {
+        uniforms.map.value = material5.map;
+        refreshTransformUniform(material5.map, uniforms.uvTransform);
       }
-      if (material4.alphaMap) {
-        uniforms.alphaMap.value = material4.alphaMap;
-        refreshTransformUniform(material4.alphaMap, uniforms.alphaMapTransform);
+      if (material5.alphaMap) {
+        uniforms.alphaMap.value = material5.alphaMap;
+        refreshTransformUniform(material5.alphaMap, uniforms.alphaMapTransform);
       }
-      if (material4.alphaTest > 0) {
-        uniforms.alphaTest.value = material4.alphaTest;
-      }
-    }
-    function refreshUniformsSprites(uniforms, material4) {
-      uniforms.diffuse.value.copy(material4.color);
-      uniforms.opacity.value = material4.opacity;
-      uniforms.rotation.value = material4.rotation;
-      if (material4.map) {
-        uniforms.map.value = material4.map;
-        refreshTransformUniform(material4.map, uniforms.mapTransform);
-      }
-      if (material4.alphaMap) {
-        uniforms.alphaMap.value = material4.alphaMap;
-        refreshTransformUniform(material4.alphaMap, uniforms.alphaMapTransform);
-      }
-      if (material4.alphaTest > 0) {
-        uniforms.alphaTest.value = material4.alphaTest;
+      if (material5.alphaTest > 0) {
+        uniforms.alphaTest.value = material5.alphaTest;
       }
     }
-    function refreshUniformsPhong(uniforms, material4) {
-      uniforms.specular.value.copy(material4.specular);
-      uniforms.shininess.value = Math.max(material4.shininess, 1e-4);
-    }
-    function refreshUniformsToon(uniforms, material4) {
-      if (material4.gradientMap) {
-        uniforms.gradientMap.value = material4.gradientMap;
+    function refreshUniformsSprites(uniforms, material5) {
+      uniforms.diffuse.value.copy(material5.color);
+      uniforms.opacity.value = material5.opacity;
+      uniforms.rotation.value = material5.rotation;
+      if (material5.map) {
+        uniforms.map.value = material5.map;
+        refreshTransformUniform(material5.map, uniforms.mapTransform);
+      }
+      if (material5.alphaMap) {
+        uniforms.alphaMap.value = material5.alphaMap;
+        refreshTransformUniform(material5.alphaMap, uniforms.alphaMapTransform);
+      }
+      if (material5.alphaTest > 0) {
+        uniforms.alphaTest.value = material5.alphaTest;
       }
     }
-    function refreshUniformsStandard(uniforms, material4) {
-      uniforms.metalness.value = material4.metalness;
-      if (material4.metalnessMap) {
-        uniforms.metalnessMap.value = material4.metalnessMap;
-        refreshTransformUniform(material4.metalnessMap, uniforms.metalnessMapTransform);
-      }
-      uniforms.roughness.value = material4.roughness;
-      if (material4.roughnessMap) {
-        uniforms.roughnessMap.value = material4.roughnessMap;
-        refreshTransformUniform(material4.roughnessMap, uniforms.roughnessMapTransform);
-      }
-      if (material4.envMap) {
-        uniforms.envMapIntensity.value = material4.envMapIntensity;
+    function refreshUniformsPhong(uniforms, material5) {
+      uniforms.specular.value.copy(material5.specular);
+      uniforms.shininess.value = Math.max(material5.shininess, 1e-4);
+    }
+    function refreshUniformsToon(uniforms, material5) {
+      if (material5.gradientMap) {
+        uniforms.gradientMap.value = material5.gradientMap;
       }
     }
-    function refreshUniformsPhysical(uniforms, material4, transmissionRenderTarget) {
-      uniforms.ior.value = material4.ior;
-      if (material4.diffuseRoughness > 0) {
-        uniforms.diffuseRoughness.value = material4.diffuseRoughness;
-        if (material4.diffuseRoughnessMap) {
-          uniforms.diffuseRoughnessMap.value = material4.diffuseRoughnessMap;
-          refreshTransformUniform(material4.diffuseRoughnessMap, uniforms.diffuseRoughnessMapTransform);
+    function refreshUniformsStandard(uniforms, material5) {
+      uniforms.metalness.value = material5.metalness;
+      if (material5.metalnessMap) {
+        uniforms.metalnessMap.value = material5.metalnessMap;
+        refreshTransformUniform(material5.metalnessMap, uniforms.metalnessMapTransform);
+      }
+      uniforms.roughness.value = material5.roughness;
+      if (material5.roughnessMap) {
+        uniforms.roughnessMap.value = material5.roughnessMap;
+        refreshTransformUniform(material5.roughnessMap, uniforms.roughnessMapTransform);
+      }
+      if (material5.envMap) {
+        uniforms.envMapIntensity.value = material5.envMapIntensity;
+      }
+    }
+    function refreshUniformsPhysical(uniforms, material5, transmissionRenderTarget) {
+      uniforms.ior.value = material5.ior;
+      if (material5.diffuseRoughness > 0) {
+        uniforms.diffuseRoughness.value = material5.diffuseRoughness;
+        if (material5.diffuseRoughnessMap) {
+          uniforms.diffuseRoughnessMap.value = material5.diffuseRoughnessMap;
+          refreshTransformUniform(material5.diffuseRoughnessMap, uniforms.diffuseRoughnessMapTransform);
         }
       }
-      if (material4.sheen > 0) {
-        uniforms.sheenColor.value.copy(material4.sheenColor).multiplyScalar(material4.sheen);
-        uniforms.sheenRoughness.value = material4.sheenRoughness;
-        if (material4.sheenColorMap) {
-          uniforms.sheenColorMap.value = material4.sheenColorMap;
-          refreshTransformUniform(material4.sheenColorMap, uniforms.sheenColorMapTransform);
+      if (material5.sheen > 0) {
+        uniforms.sheenColor.value.copy(material5.sheenColor).multiplyScalar(material5.sheen);
+        uniforms.sheenRoughness.value = material5.sheenRoughness;
+        if (material5.sheenColorMap) {
+          uniforms.sheenColorMap.value = material5.sheenColorMap;
+          refreshTransformUniform(material5.sheenColorMap, uniforms.sheenColorMapTransform);
         }
-        if (material4.sheenRoughnessMap) {
-          uniforms.sheenRoughnessMap.value = material4.sheenRoughnessMap;
-          refreshTransformUniform(material4.sheenRoughnessMap, uniforms.sheenRoughnessMapTransform);
+        if (material5.sheenRoughnessMap) {
+          uniforms.sheenRoughnessMap.value = material5.sheenRoughnessMap;
+          refreshTransformUniform(material5.sheenRoughnessMap, uniforms.sheenRoughnessMapTransform);
         }
       }
-      if (material4.clearcoat > 0) {
-        uniforms.clearcoat.value = material4.clearcoat;
-        uniforms.clearcoatRoughness.value = material4.clearcoatRoughness;
-        if (material4.clearcoatMap) {
-          uniforms.clearcoatMap.value = material4.clearcoatMap;
-          refreshTransformUniform(material4.clearcoatMap, uniforms.clearcoatMapTransform);
+      if (material5.clearcoat > 0) {
+        uniforms.clearcoat.value = material5.clearcoat;
+        uniforms.clearcoatRoughness.value = material5.clearcoatRoughness;
+        if (material5.clearcoatMap) {
+          uniforms.clearcoatMap.value = material5.clearcoatMap;
+          refreshTransformUniform(material5.clearcoatMap, uniforms.clearcoatMapTransform);
         }
-        if (material4.clearcoatRoughnessMap) {
-          uniforms.clearcoatRoughnessMap.value = material4.clearcoatRoughnessMap;
-          refreshTransformUniform(material4.clearcoatRoughnessMap, uniforms.clearcoatRoughnessMapTransform);
+        if (material5.clearcoatRoughnessMap) {
+          uniforms.clearcoatRoughnessMap.value = material5.clearcoatRoughnessMap;
+          refreshTransformUniform(material5.clearcoatRoughnessMap, uniforms.clearcoatRoughnessMapTransform);
         }
-        if (material4.clearcoatNormalMap) {
-          uniforms.clearcoatNormalMap.value = material4.clearcoatNormalMap;
-          refreshTransformUniform(material4.clearcoatNormalMap, uniforms.clearcoatNormalMapTransform);
-          uniforms.clearcoatNormalScale.value.copy(material4.clearcoatNormalScale);
-          if (material4.side === BackSide) {
+        if (material5.clearcoatNormalMap) {
+          uniforms.clearcoatNormalMap.value = material5.clearcoatNormalMap;
+          refreshTransformUniform(material5.clearcoatNormalMap, uniforms.clearcoatNormalMapTransform);
+          uniforms.clearcoatNormalScale.value.copy(material5.clearcoatNormalScale);
+          if (material5.side === BackSide) {
             uniforms.clearcoatNormalScale.value.negate();
           }
         }
       }
-      if (material4.dispersion > 0) {
-        uniforms.dispersion.value = material4.dispersion;
+      if (material5.dispersion > 0) {
+        uniforms.dispersion.value = material5.dispersion;
       }
-      if (material4.retroreflectivity > 0) {
-        uniforms.retroreflectivity.value = material4.retroreflectivity;
+      if (material5.retroreflectivity > 0) {
+        uniforms.retroreflectivity.value = material5.retroreflectivity;
       }
-      if (material4.iridescence > 0) {
-        uniforms.iridescence.value = material4.iridescence;
-        uniforms.iridescenceIOR.value = material4.iridescenceIOR;
-        uniforms.iridescenceThicknessMinimum.value = material4.iridescenceThicknessMinimum;
-        uniforms.iridescenceThicknessMaximum.value = material4.iridescenceThicknessMaximum;
-        if (material4.iridescenceMap) {
-          uniforms.iridescenceMap.value = material4.iridescenceMap;
-          refreshTransformUniform(material4.iridescenceMap, uniforms.iridescenceMapTransform);
+      if (material5.iridescence > 0) {
+        uniforms.iridescence.value = material5.iridescence;
+        uniforms.iridescenceIOR.value = material5.iridescenceIOR;
+        uniforms.iridescenceThicknessMinimum.value = material5.iridescenceThicknessMinimum;
+        uniforms.iridescenceThicknessMaximum.value = material5.iridescenceThicknessMaximum;
+        if (material5.iridescenceMap) {
+          uniforms.iridescenceMap.value = material5.iridescenceMap;
+          refreshTransformUniform(material5.iridescenceMap, uniforms.iridescenceMapTransform);
         }
-        if (material4.iridescenceThicknessMap) {
-          uniforms.iridescenceThicknessMap.value = material4.iridescenceThicknessMap;
-          refreshTransformUniform(material4.iridescenceThicknessMap, uniforms.iridescenceThicknessMapTransform);
+        if (material5.iridescenceThicknessMap) {
+          uniforms.iridescenceThicknessMap.value = material5.iridescenceThicknessMap;
+          refreshTransformUniform(material5.iridescenceThicknessMap, uniforms.iridescenceThicknessMapTransform);
         }
       }
-      if (material4.transmission > 0) {
-        uniforms.transmission.value = material4.transmission;
+      if (material5.transmission > 0) {
+        uniforms.transmission.value = material5.transmission;
         uniforms.transmissionSamplerMap.value = transmissionRenderTarget.texture;
         uniforms.transmissionSamplerSize.value.set(transmissionRenderTarget.width, transmissionRenderTarget.height);
-        if (material4.transmissionMap) {
-          uniforms.transmissionMap.value = material4.transmissionMap;
-          refreshTransformUniform(material4.transmissionMap, uniforms.transmissionMapTransform);
+        if (material5.transmissionMap) {
+          uniforms.transmissionMap.value = material5.transmissionMap;
+          refreshTransformUniform(material5.transmissionMap, uniforms.transmissionMapTransform);
         }
-        uniforms.thickness.value = material4.thickness;
-        if (material4.thicknessMap) {
-          uniforms.thicknessMap.value = material4.thicknessMap;
-          refreshTransformUniform(material4.thicknessMap, uniforms.thicknessMapTransform);
+        uniforms.thickness.value = material5.thickness;
+        if (material5.thicknessMap) {
+          uniforms.thicknessMap.value = material5.thicknessMap;
+          refreshTransformUniform(material5.thicknessMap, uniforms.thicknessMapTransform);
         }
-        uniforms.attenuationDistance.value = material4.attenuationDistance;
-        uniforms.attenuationColor.value.copy(material4.attenuationColor);
+        uniforms.attenuationDistance.value = material5.attenuationDistance;
+        uniforms.attenuationColor.value.copy(material5.attenuationColor);
       }
-      if (material4.anisotropy > 0) {
-        uniforms.anisotropyVector.value.set(material4.anisotropy * Math.cos(material4.anisotropyRotation), material4.anisotropy * Math.sin(material4.anisotropyRotation));
-        if (material4.anisotropyMap) {
-          uniforms.anisotropyMap.value = material4.anisotropyMap;
-          refreshTransformUniform(material4.anisotropyMap, uniforms.anisotropyMapTransform);
+      if (material5.anisotropy > 0) {
+        uniforms.anisotropyVector.value.set(material5.anisotropy * Math.cos(material5.anisotropyRotation), material5.anisotropy * Math.sin(material5.anisotropyRotation));
+        if (material5.anisotropyMap) {
+          uniforms.anisotropyMap.value = material5.anisotropyMap;
+          refreshTransformUniform(material5.anisotropyMap, uniforms.anisotropyMapTransform);
         }
       }
-      uniforms.specularIntensity.value = material4.specularIntensity;
-      uniforms.specularColor.value.copy(material4.specularColor);
-      if (material4.specularColorMap) {
-        uniforms.specularColorMap.value = material4.specularColorMap;
-        refreshTransformUniform(material4.specularColorMap, uniforms.specularColorMapTransform);
+      uniforms.specularIntensity.value = material5.specularIntensity;
+      uniforms.specularColor.value.copy(material5.specularColor);
+      if (material5.specularColorMap) {
+        uniforms.specularColorMap.value = material5.specularColorMap;
+        refreshTransformUniform(material5.specularColorMap, uniforms.specularColorMapTransform);
       }
-      if (material4.specularIntensityMap) {
-        uniforms.specularIntensityMap.value = material4.specularIntensityMap;
-        refreshTransformUniform(material4.specularIntensityMap, uniforms.specularIntensityMapTransform);
+      if (material5.specularIntensityMap) {
+        uniforms.specularIntensityMap.value = material5.specularIntensityMap;
+        refreshTransformUniform(material5.specularIntensityMap, uniforms.specularIntensityMapTransform);
       }
     }
-    function refreshUniformsMatcap(uniforms, material4) {
-      if (material4.matcap) {
-        uniforms.matcap.value = material4.matcap;
+    function refreshUniformsMatcap(uniforms, material5) {
+      if (material5.matcap) {
+        uniforms.matcap.value = material5.matcap;
       }
     }
-    function refreshUniformsDistance(uniforms, material4) {
-      const light = properties.get(material4).light;
+    function refreshUniformsDistance(uniforms, material5) {
+      const light = properties.get(material5).light;
       uniforms.referencePosition.value.setFromMatrixPosition(light.matrixWorld);
       uniforms.nearDistance.value = light.shadow.camera.near;
       uniforms.farDistance.value = light.shadow.camera.far;
@@ -43425,33 +43425,33 @@ void main() {
         error("WebGLRenderer: A WebGL context could not be created. Reason: ", event.statusMessage);
       }
       function onMaterialDispose(event) {
-        const material4 = event.target;
-        material4.removeEventListener("dispose", onMaterialDispose);
-        deallocateMaterial(material4);
+        const material5 = event.target;
+        material5.removeEventListener("dispose", onMaterialDispose);
+        deallocateMaterial(material5);
       }
-      function deallocateMaterial(material4) {
-        releaseMaterialProgramReferences(material4);
-        properties.remove(material4);
+      function deallocateMaterial(material5) {
+        releaseMaterialProgramReferences(material5);
+        properties.remove(material5);
       }
-      function releaseMaterialProgramReferences(material4) {
-        const programs = properties.get(material4).programs;
+      function releaseMaterialProgramReferences(material5) {
+        const programs = properties.get(material5).programs;
         if (programs !== void 0) {
           programs.forEach(function(program) {
             programCache.releaseProgram(program);
           });
-          if (material4.isShaderMaterial || material4.isNodeMaterial) {
-            programCache.releaseShaderCache(material4);
+          if (material5.isShaderMaterial || material5.isNodeMaterial) {
+            programCache.releaseShaderCache(material5);
           }
         }
       }
-      this.renderBufferDirect = function(camera, scene, geometry, material4, object, group) {
+      this.renderBufferDirect = function(camera, scene, geometry, material5, object, group) {
         if (scene === null) scene = _emptyScene;
         const frontFaceCW = object.isMesh && object.matrixWorld.determinantAffine() < 0;
-        const program = setProgram(camera, scene, geometry, material4, object);
-        state.setMaterial(material4, frontFaceCW);
+        const program = setProgram(camera, scene, geometry, material5, object);
+        state.setMaterial(material5, frontFaceCW);
         let index = geometry.index;
         let rangeFactor = 1;
-        if (material4.wireframe === true) {
+        if (material5.wireframe === true) {
           index = geometries.getWireframeAttribute(geometry);
           if (index === void 0) return;
           rangeFactor = 2;
@@ -43473,7 +43473,7 @@ void main() {
         }
         const drawCount = drawEnd - drawStart;
         if (drawCount < 0 || drawCount === Infinity) return;
-        bindingStates.setup(object, material4, program, geometry, index);
+        bindingStates.setup(object, material5, program, geometry, index);
         let attribute;
         let renderer = bufferRenderer;
         if (index !== null) {
@@ -43482,14 +43482,14 @@ void main() {
           renderer.setIndex(attribute);
         }
         if (object.isMesh) {
-          if (material4.wireframe === true) {
-            state.setLineWidth(material4.wireframeLinewidth * getTargetPixelRatio());
+          if (material5.wireframe === true) {
+            state.setLineWidth(material5.wireframeLinewidth * getTargetPixelRatio());
             renderer.setMode(_gl.LINES);
           } else {
             renderer.setMode(_gl.TRIANGLES);
           }
         } else if (object.isLine) {
-          let lineWidth = material4.linewidth;
+          let lineWidth = material5.linewidth;
           if (lineWidth === void 0) lineWidth = 1;
           state.setLineWidth(lineWidth * getTargetPixelRatio());
           if (object.isLineSegments) {
@@ -43510,7 +43510,7 @@ void main() {
             const counts = object._multiDrawCounts;
             const drawCount2 = object._multiDrawCount;
             const bytesPerElement = index ? attributes.get(index).bytesPerElement : 1;
-            const uniforms = properties.get(material4).currentProgram.getUniforms();
+            const uniforms = properties.get(material5).currentProgram.getUniforms();
             for (let i = 0; i < drawCount2; i++) {
               uniforms.setValue(_gl, "_gl_DrawID", i);
               renderer.render(starts[i] / bytesPerElement, counts[i]);
@@ -43528,19 +43528,19 @@ void main() {
           renderer.render(drawStart, drawCount);
         }
       };
-      function prepareMaterial(material4, scene, camera, object) {
-        if (_nodesHandler !== null && material4.isNodeMaterial) _nodesHandler.setObject(object, material4);
-        if (_clippingEnabled === true) clipping.setState(material4, camera, false);
-        if (material4.transparent === true && material4.side === DoubleSide && material4.forceSinglePass === false) {
-          material4.side = BackSide;
-          material4.needsUpdate = true;
-          getProgram(material4, scene, object);
-          material4.side = FrontSide;
-          material4.needsUpdate = true;
-          getProgram(material4, scene, object);
-          material4.side = DoubleSide;
+      function prepareMaterial(material5, scene, camera, object) {
+        if (_nodesHandler !== null && material5.isNodeMaterial) _nodesHandler.setObject(object, material5);
+        if (_clippingEnabled === true) clipping.setState(material5, camera, false);
+        if (material5.transparent === true && material5.side === DoubleSide && material5.forceSinglePass === false) {
+          material5.side = BackSide;
+          material5.needsUpdate = true;
+          getProgram(material5, scene, object);
+          material5.side = FrontSide;
+          material5.needsUpdate = true;
+          getProgram(material5, scene, object);
+          material5.side = DoubleSide;
         } else {
-          getProgram(material4, scene, object);
+          getProgram(material5, scene, object);
         }
       }
       this.compile = function(scene, camera, targetScene = null) {
@@ -43578,17 +43578,17 @@ void main() {
           if (!(object.isMesh || object.isPoints || object.isLine || object.isSprite)) {
             return;
           }
-          const material4 = object.material;
-          if (material4) {
-            if (Array.isArray(material4)) {
-              for (let i = 0; i < material4.length; i++) {
-                const material22 = material4[i];
+          const material5 = object.material;
+          if (material5) {
+            if (Array.isArray(material5)) {
+              for (let i = 0; i < material5.length; i++) {
+                const material22 = material5[i];
                 prepareMaterial(material22, targetScene, camera, object);
                 materials2.add(material22);
               }
             } else {
-              prepareMaterial(material4, targetScene, camera, object);
-              materials2.add(material4);
+              prepareMaterial(material5, targetScene, camera, object);
+              materials2.add(material5);
             }
           }
         });
@@ -43600,11 +43600,11 @@ void main() {
         const materials2 = this.compile(scene, camera, targetScene);
         return new Promise((resolve) => {
           function checkMaterialsReady() {
-            materials2.forEach(function(material4) {
-              const materialProperties = properties.get(material4);
+            materials2.forEach(function(material5) {
+              const materialProperties = properties.get(material5);
               const program = materialProperties.currentProgram;
               if (program === void 0 || program.isReady()) {
-                materials2.delete(material4);
+                materials2.delete(material5);
               }
             });
             if (materials2.size === 0) {
@@ -43768,16 +43768,16 @@ void main() {
                 _vector42.setFromMatrixPosition(object.matrixWorld).applyMatrix4(_projScreenMatrix3);
               }
               const geometry = objects.update(object);
-              const material4 = object.material;
-              if (material4.visible) {
-                currentRenderList.push(object, geometry, material4, groupOrder, _vector42.z, null, camera);
+              const material5 = object.material;
+              if (material5.visible) {
+                currentRenderList.push(object, geometry, material5, groupOrder, _vector42.z, null, camera);
               }
             }
           } else if (object.isMesh || object.isLine || object.isPoints) {
             const frustum = camera.isArrayCamera ? _frustumArray2 : _frustum2;
             if (!object.frustumCulled || object.intersectsFrustum(frustum)) {
               const geometry = objects.update(object);
-              const material4 = object.material;
+              const material5 = object.material;
               if (sortObjects) {
                 if (object.boundingSphere !== void 0) {
                   if (object.boundingSphere === null) object.computeBoundingSphere();
@@ -43788,17 +43788,17 @@ void main() {
                 }
                 _vector42.applyMatrix4(object.matrixWorld).applyMatrix4(_projScreenMatrix3);
               }
-              if (Array.isArray(material4)) {
+              if (Array.isArray(material5)) {
                 const groups = geometry.groups;
                 for (let i = 0, l = groups.length; i < l; i++) {
                   const group = groups[i];
-                  const groupMaterial = material4[group.materialIndex];
+                  const groupMaterial = material5[group.materialIndex];
                   if (groupMaterial && groupMaterial.visible) {
                     currentRenderList.push(object, geometry, groupMaterial, groupOrder, _vector42.z, group, camera);
                   }
                 }
-              } else if (material4.visible) {
-                currentRenderList.push(object, geometry, material4, groupOrder, _vector42.z, null, camera);
+              } else if (material5.visible) {
+                currentRenderList.push(object, geometry, material5, groupOrder, _vector42.z, null, camera);
               }
             }
           }
@@ -43867,14 +43867,14 @@ void main() {
           let renderTargetNeedsUpdate = false;
           for (let i = 0, l = transmissiveObjects.length; i < l; i++) {
             const renderItem = transmissiveObjects[i];
-            const { object, geometry, material: material4, group } = renderItem;
-            if (material4.side === DoubleSide && object.layers.test(camera.layers)) {
-              const currentSide = material4.side;
-              material4.side = BackSide;
-              material4.needsUpdate = true;
-              renderObject(object, scene, camera, geometry, material4, group);
-              material4.side = currentSide;
-              material4.needsUpdate = true;
+            const { object, geometry, material: material5, group } = renderItem;
+            if (material5.side === DoubleSide && object.layers.test(camera.layers)) {
+              const currentSide = material5.side;
+              material5.side = BackSide;
+              material5.needsUpdate = true;
+              renderObject(object, scene, camera, geometry, material5, group);
+              material5.side = currentSide;
+              material5.needsUpdate = true;
               renderTargetNeedsUpdate = true;
             }
           }
@@ -43893,55 +43893,55 @@ void main() {
         for (let i = 0, l = renderList.length; i < l; i++) {
           const renderItem = renderList[i];
           const { object, geometry, group } = renderItem;
-          let material4 = renderItem.material;
-          if (material4.allowOverride === true && overrideMaterial !== null) {
-            material4 = overrideMaterial;
+          let material5 = renderItem.material;
+          if (material5.allowOverride === true && overrideMaterial !== null) {
+            material5 = overrideMaterial;
           }
           if (object.layers.test(camera.layers)) {
-            renderObject(object, scene, camera, geometry, material4, group);
+            renderObject(object, scene, camera, geometry, material5, group);
           }
         }
       }
-      function renderObject(object, scene, camera, geometry, material4, group) {
-        if (_nodesHandler !== null && material4.isNodeMaterial) _nodesHandler.setObject(object, material4);
-        object.onBeforeRender(_this, scene, camera, geometry, material4, group);
+      function renderObject(object, scene, camera, geometry, material5, group) {
+        if (_nodesHandler !== null && material5.isNodeMaterial) _nodesHandler.setObject(object, material5);
+        object.onBeforeRender(_this, scene, camera, geometry, material5, group);
         object.modelViewMatrix.multiplyMatrices(camera.matrixWorldInverse, object.matrixWorld);
         object.normalMatrix.getNormalMatrix(object.modelViewMatrix);
-        material4.onBeforeRender(_this, scene, camera, geometry, object, group);
-        if (material4.transparent === true && material4.side === DoubleSide && material4.forceSinglePass === false) {
-          material4.side = BackSide;
-          material4.needsUpdate = true;
-          _this.renderBufferDirect(camera, scene, geometry, material4, object, group);
-          material4.side = FrontSide;
-          material4.needsUpdate = true;
-          _this.renderBufferDirect(camera, scene, geometry, material4, object, group);
-          material4.side = DoubleSide;
+        material5.onBeforeRender(_this, scene, camera, geometry, object, group);
+        if (material5.transparent === true && material5.side === DoubleSide && material5.forceSinglePass === false) {
+          material5.side = BackSide;
+          material5.needsUpdate = true;
+          _this.renderBufferDirect(camera, scene, geometry, material5, object, group);
+          material5.side = FrontSide;
+          material5.needsUpdate = true;
+          _this.renderBufferDirect(camera, scene, geometry, material5, object, group);
+          material5.side = DoubleSide;
         } else {
-          _this.renderBufferDirect(camera, scene, geometry, material4, object, group);
+          _this.renderBufferDirect(camera, scene, geometry, material5, object, group);
         }
-        object.onAfterRender(_this, scene, camera, geometry, material4, group);
+        object.onAfterRender(_this, scene, camera, geometry, material5, group);
       }
       function countLightProbeGrids(grids) {
         let count = 0;
         for (const grid of grids) if (grid.texture !== null) count++;
         return count;
       }
-      function getProgram(material4, scene, object) {
+      function getProgram(material5, scene, object) {
         if (scene.isScene !== true) scene = _emptyScene;
-        const materialProperties = properties.get(material4);
+        const materialProperties = properties.get(material5);
         const lights = currentRenderState.state.lights;
         const shadowsArray = currentRenderState.state.shadowsArray;
         const lightsStateVersion = lights.state.version;
-        const parameters2 = programCache.getParameters(material4, lights.state, shadowsArray, scene, object, currentRenderState.state.lightProbeGridArray);
+        const parameters2 = programCache.getParameters(material5, lights.state, shadowsArray, scene, object, currentRenderState.state.lightProbeGridArray);
         const programCacheKey = programCache.getProgramCacheKey(parameters2);
         let programs = materialProperties.programs;
-        materialProperties.environment = material4.isMeshStandardMaterial || material4.isMeshLambertMaterial || material4.isMeshPhongMaterial ? scene.environment : null;
+        materialProperties.environment = material5.isMeshStandardMaterial || material5.isMeshLambertMaterial || material5.isMeshPhongMaterial ? scene.environment : null;
         materialProperties.fog = scene.fog;
-        const usePMREM = material4.isMeshStandardMaterial || material4.isMeshLambertMaterial && !material4.envMap || material4.isMeshPhongMaterial && !material4.envMap;
-        materialProperties.envMap = environments.get(material4.envMap || materialProperties.environment, usePMREM);
-        materialProperties.envMapRotation = materialProperties.environment !== null && material4.envMap === null ? scene.environmentRotation : material4.envMapRotation;
+        const usePMREM = material5.isMeshStandardMaterial || material5.isMeshLambertMaterial && !material5.envMap || material5.isMeshPhongMaterial && !material5.envMap;
+        materialProperties.envMap = environments.get(material5.envMap || materialProperties.environment, usePMREM);
+        materialProperties.envMapRotation = materialProperties.environment !== null && material5.envMap === null ? scene.environmentRotation : material5.envMapRotation;
         if (programs === void 0) {
-          material4.addEventListener("dispose", onMaterialDispose);
+          material5.addEventListener("dispose", onMaterialDispose);
           programs = /* @__PURE__ */ new Map();
           materialProperties.programs = programs;
           materialProperties.programVariants = /* @__PURE__ */ new Map();
@@ -43949,25 +43949,25 @@ void main() {
         let program = programs.get(programCacheKey);
         if (program !== void 0) {
           if (materialProperties.currentProgram === program && materialProperties.lightsStateVersion === lightsStateVersion) {
-            updateCommonMaterialProperties(material4, parameters2);
+            updateCommonMaterialProperties(material5, parameters2);
             return program;
           }
         } else {
-          parameters2.uniforms = programCache.getUniforms(material4);
-          if (_nodesHandler !== null && material4.isNodeMaterial) {
-            _nodesHandler.build(material4, object, parameters2);
+          parameters2.uniforms = programCache.getUniforms(material5);
+          if (_nodesHandler !== null && material5.isNodeMaterial) {
+            _nodesHandler.build(material5, object, parameters2);
           }
-          material4.onBeforeCompile(parameters2, _this);
+          material5.onBeforeCompile(parameters2, _this);
           program = programCache.acquireProgram(parameters2, programCacheKey);
           programs.set(programCacheKey, program);
           materialProperties.uniforms = parameters2.uniforms;
         }
         const uniforms = materialProperties.uniforms;
-        if (!material4.isShaderMaterial && !material4.isRawShaderMaterial || material4.clipping === true) {
+        if (!material5.isShaderMaterial && !material5.isRawShaderMaterial || material5.clipping === true) {
           uniforms.clippingPlanes = clipping.uniform;
         }
-        updateCommonMaterialProperties(material4, parameters2);
-        materialProperties.needsLights = materialNeedsLights(material4);
+        updateCommonMaterialProperties(material5, parameters2);
+        materialProperties.needsLights = materialNeedsLights(material5);
         materialProperties.lightsStateVersion = lightsStateVersion;
         if (materialProperties.needsLights) {
           uniforms.ambientLightColor.value = lights.state.ambient;
@@ -43995,12 +43995,12 @@ void main() {
         materialProperties.uniformsList = null;
         return program;
       }
-      function getProgramVariant(material4, scene, object, colorSpace, toneMapping) {
-        const materialProperties = properties.get(material4);
+      function getProgramVariant(material5, scene, object, colorSpace, toneMapping) {
+        const materialProperties = properties.get(material5);
         const programVariantKey = materialProperties.currentProgram.id + "," + colorSpace + "," + toneMapping;
         let program = materialProperties.programVariants.get(programVariantKey);
         if (program === void 0) {
-          program = getProgram(material4, scene, object);
+          program = getProgram(material5, scene, object);
           materialProperties.programVariants.set(programVariantKey, program);
         } else {
           materialProperties.currentProgram = program;
@@ -44017,8 +44017,8 @@ void main() {
         }
         return materialProperties.uniformsList;
       }
-      function updateCommonMaterialProperties(material4, parameters2) {
-        const materialProperties = properties.get(material4);
+      function updateCommonMaterialProperties(material5, parameters2) {
+        const materialProperties = properties.get(material5);
         materialProperties.outputColorSpace = parameters2.outputColorSpace;
         materialProperties.batching = parameters2.batching;
         materialProperties.batchingColor = parameters2.batchingColor;
@@ -44036,38 +44036,38 @@ void main() {
         materialProperties.vertexTangents = parameters2.vertexTangents;
         materialProperties.toneMapping = parameters2.toneMapping;
       }
-      function setProgram(camera, scene, geometry, material4, object) {
+      function setProgram(camera, scene, geometry, material5, object) {
         if (scene.isScene !== true) scene = _emptyScene;
         textures.resetTextureUnits();
         const fog = scene.fog;
-        const environment = material4.isMeshStandardMaterial || material4.isMeshLambertMaterial || material4.isMeshPhongMaterial ? scene.environment : null;
+        const environment = material5.isMeshStandardMaterial || material5.isMeshLambertMaterial || material5.isMeshPhongMaterial ? scene.environment : null;
         const colorSpace = _currentRenderTarget === null ? _this.outputColorSpace : _currentRenderTarget.isXRRenderTarget === true ? _currentRenderTarget.texture.colorSpace : ColorManagement.workingColorSpace;
-        const usePMREM = material4.isMeshStandardMaterial || material4.isMeshLambertMaterial && !material4.envMap || material4.isMeshPhongMaterial && !material4.envMap;
-        const envMap = environments.get(material4.envMap || environment, usePMREM);
-        const vertexAlphas = material4.vertexColors === true && !!geometry.attributes.color && geometry.attributes.color.itemSize === 4;
-        const vertexTangents = !!geometry.attributes.tangent && (!!material4.normalMap || material4.anisotropy > 0);
+        const usePMREM = material5.isMeshStandardMaterial || material5.isMeshLambertMaterial && !material5.envMap || material5.isMeshPhongMaterial && !material5.envMap;
+        const envMap = environments.get(material5.envMap || environment, usePMREM);
+        const vertexAlphas = material5.vertexColors === true && !!geometry.attributes.color && geometry.attributes.color.itemSize === 4;
+        const vertexTangents = !!geometry.attributes.tangent && (!!material5.normalMap || material5.anisotropy > 0);
         const morphTargets = !!geometry.morphAttributes.position;
         const morphNormals = !!geometry.morphAttributes.normal;
         const morphColors = !!geometry.morphAttributes.color;
         let toneMapping = NoToneMapping;
-        if (material4.toneMapped) {
+        if (material5.toneMapped) {
           if (_currentRenderTarget === null || _currentRenderTarget.isXRRenderTarget === true) {
             toneMapping = _this.toneMapping;
           }
         }
         const morphAttribute = geometry.morphAttributes.position || geometry.morphAttributes.normal || geometry.morphAttributes.color;
         const morphTargetsCount = morphAttribute !== void 0 ? morphAttribute.length : 0;
-        const materialProperties = properties.get(material4);
+        const materialProperties = properties.get(material5);
         const lights = currentRenderState.state.lights;
         if (_clippingEnabled === true) {
           if (_localClippingEnabled === true || camera !== _currentCamera) {
-            const useCache = camera === _currentCamera && material4.id === _currentMaterialId;
-            clipping.setState(material4, camera, useCache);
+            const useCache = camera === _currentCamera && material5.id === _currentMaterialId;
+            clipping.setState(material5, camera, useCache);
           }
         }
         let needsProgramChange = false;
         let needsProgramVariant = false;
-        if (material4.version === materialProperties.__version) {
+        if (material5.version === materialProperties.__version) {
           if (materialProperties.needsLights && materialProperties.lightsStateVersion !== lights.state.version) {
             needsProgramChange = true;
           } else if (object.isBatchedMesh && materialProperties.batching === false) {
@@ -44096,7 +44096,7 @@ void main() {
             needsProgramChange = true;
           } else if (materialProperties.envMap !== envMap) {
             needsProgramChange = true;
-          } else if (material4.fog === true && materialProperties.fog !== fog) {
+          } else if (material5.fog === true && materialProperties.fog !== fog) {
             needsProgramChange = true;
           } else if (materialProperties.numClippingPlanes !== void 0 && (materialProperties.numClippingPlanes !== clipping.numPlanes || materialProperties.numIntersection !== clipping.numIntersection)) {
             needsProgramChange = true;
@@ -44119,13 +44119,13 @@ void main() {
           }
         } else {
           needsProgramChange = true;
-          materialProperties.__version = material4.version;
+          materialProperties.__version = material5.version;
         }
         let program = materialProperties.currentProgram;
         if (needsProgramChange === true || needsProgramVariant === true) {
-          program = needsProgramVariant === true ? getProgramVariant(material4, scene, object, colorSpace, toneMapping) : getProgram(material4, scene, object);
-          if (_nodesHandler && material4.isNodeMaterial) {
-            _nodesHandler.onUpdateProgram(material4, program, materialProperties);
+          program = needsProgramVariant === true ? getProgramVariant(material5, scene, object, colorSpace, toneMapping) : getProgram(material5, scene, object);
+          if (_nodesHandler && material5.isNodeMaterial) {
+            _nodesHandler.onUpdateProgram(material5, program, materialProperties);
           }
         }
         let refreshProgram = false;
@@ -44137,8 +44137,8 @@ void main() {
           refreshMaterial = true;
           refreshLights = true;
         }
-        if (material4.id !== _currentMaterialId) {
-          _currentMaterialId = material4.id;
+        if (material5.id !== _currentMaterialId) {
+          _currentMaterialId = material5.id;
           refreshMaterial = true;
         }
         if (refreshProgram || _currentCamera !== camera) {
@@ -44160,7 +44160,7 @@ void main() {
               2 / (Math.log(camera.far + 1) / Math.LN2)
             );
           }
-          if (material4.isMeshPhongMaterial || material4.isMeshToonMaterial || material4.isMeshLambertMaterial || material4.isMeshBasicMaterial || material4.isMeshStandardMaterial || material4.isShaderMaterial) {
+          if (material5.isMeshPhongMaterial || material5.isMeshToonMaterial || material5.isMeshLambertMaterial || material5.isMeshBasicMaterial || material5.isMeshStandardMaterial || material5.isShaderMaterial) {
             p_uniforms.setValue(_gl, "isOrthographic", camera.isOrthographicCamera === true);
           }
           if (_currentCamera !== camera) {
@@ -44210,7 +44210,7 @@ void main() {
           materialProperties.receiveShadow = object.receiveShadow;
           p_uniforms.setValue(_gl, "receiveShadow", object.receiveShadow);
         }
-        if ((material4.isMeshStandardMaterial || material4.isMeshLambertMaterial || material4.isMeshPhongMaterial) && material4.envMap === null && scene.environment !== null) {
+        if ((material5.isMeshStandardMaterial || material5.isMeshLambertMaterial || material5.isMeshPhongMaterial) && material5.envMap === null && scene.environment !== null) {
           m_uniforms.envMapIntensity.value = scene.environmentIntensity;
         }
         if (m_uniforms.dfgLUT !== void 0) {
@@ -44221,10 +44221,10 @@ void main() {
           if (materialProperties.needsLights) {
             markUniformsLightsNeedsUpdate(m_uniforms, refreshLights);
           }
-          if (fog && material4.fog === true) {
+          if (fog && material5.fog === true) {
             materials.refreshFogUniforms(m_uniforms, fog);
           }
-          materials.refreshMaterialUniforms(m_uniforms, material4, _pixelRatio, _height, currentRenderState.state.transmissionRenderTarget[camera.id]);
+          materials.refreshMaterialUniforms(m_uniforms, material5, _pixelRatio, _height, currentRenderState.state.transmissionRenderTarget[camera.id]);
           if (materialProperties.needsLights && materialProperties.numLightProbeGrids > 0) {
             const grids = lightProbeGridUniforms;
             let count = 0;
@@ -44246,18 +44246,18 @@ void main() {
           }
           WebGLUniforms.upload(_gl, getUniformList(materialProperties), m_uniforms, textures);
         }
-        if (material4.isShaderMaterial && material4.uniformsNeedUpdate === true) {
+        if (material5.isShaderMaterial && material5.uniformsNeedUpdate === true) {
           WebGLUniforms.upload(_gl, getUniformList(materialProperties), m_uniforms, textures);
-          material4.uniformsNeedUpdate = false;
+          material5.uniformsNeedUpdate = false;
         }
-        if (material4.isSpriteMaterial) {
+        if (material5.isSpriteMaterial) {
           p_uniforms.setValue(_gl, "center", object.center);
         }
         p_uniforms.setValue(_gl, "modelViewMatrix", object.modelViewMatrix);
         p_uniforms.setValue(_gl, "normalMatrix", object.normalMatrix);
         p_uniforms.setValue(_gl, "modelMatrix", object.matrixWorld);
-        if (material4.uniformsGroups !== void 0) {
-          const groups = material4.uniformsGroups;
+        if (material5.uniformsGroups !== void 0) {
+          const groups = material5.uniformsGroups;
           for (let i = 0, l = groups.length; i < l; i++) {
             const group = groups[i];
             uniformsGroups.update(group, program);
@@ -44279,8 +44279,8 @@ void main() {
         uniforms.rectAreaLights.needsUpdate = value;
         uniforms.hemisphereLights.needsUpdate = value;
       }
-      function materialNeedsLights(material4) {
-        return material4.isMeshLambertMaterial || material4.isMeshToonMaterial || material4.isMeshPhongMaterial || material4.isMeshStandardMaterial || material4.isShadowMaterial || material4.isShaderMaterial && material4.lights === true;
+      function materialNeedsLights(material5) {
+        return material5.isMeshLambertMaterial || material5.isMeshToonMaterial || material5.isMeshPhongMaterial || material5.isMeshStandardMaterial || material5.isShadowMaterial || material5.isShaderMaterial && material5.lights === true;
       }
       this.getActiveCubeFace = function() {
         return _currentActiveCubeFace;
@@ -44723,8 +44723,8 @@ void main() {
   var GY = Float64Array.from({ length: 256 }, (_, i) => sin(H[i]) * 1.5);
   function szum(x, y, py2 = 256) {
     const i = floor(x), j = floor(y), u = x - i, v = y - j, a = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), i0 = PM[i & 255], i1 = PM[i + 1 & 255], j0 = (j % py2 + py2) % py2 & 255, j1 = ((j + 1) % py2 + py2) % py2 & 255;
-    const p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A = GX[p] * u + GY[p] * v, B2 = GX[q] * u1 + GY[q] * v, C23 = GX[r] * u + GY[r] * v1, D = GX[t] * u1 + GY[t] * v1, E2 = A + (B2 - A) * a;
-    return E2 + (C23 + (D - C23) * a - E2) * b;
+    const p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A = GX[p] * u + GY[p] * v, B2 = GX[q] * u1 + GY[q] * v, C24 = GX[r] * u + GY[r] * v1, D2 = GX[t] * u1 + GY[t] * v1, E2 = A + (B2 - A) * a;
+    return E2 + (C24 + (D2 - C24) * a - E2) * b;
   }
   function rowno(P2, krok) {
     const c = new CatmullRomCurve3(P2.map((p) => new Vector3(...p)), false, "centripetal");
@@ -44802,7 +44802,7 @@ void main() {
       this.r = new Float64Array(N5);
       this.k = new Float64Array(N5);
       this.su = new Float64Array(N5);
-      const Q = P2;
+      const Q2 = P2;
       const fr = typeof o.r == "function" ? o.r : (() => {
         const R2 = o.r, m = R2.length - 1;
         return (s) => {
@@ -44812,10 +44812,10 @@ void main() {
       })();
       let u = new Vector3(...o.gora || [0, 0, 1]);
       for (let i = 0; i < N5; i++) {
-        const t = Q[min(n, i + 1)].clone().sub(Q[max(0, i - 1)]).normalize();
+        const t = Q2[min(n, i + 1)].clone().sub(Q2[max(0, i - 1)]).normalize();
         u.addScaledVector(t, -u.dot(t)).normalize();
         const sk = o.skret ? o.skret(i * this.ds) : 0, b = new Vector3().crossVectors(t, u), U = u.clone().multiplyScalar(cos(sk)).addScaledVector(b, sin(sk)), Bv = new Vector3().crossVectors(t, U);
-        Q[i].toArray(this.C, 3 * i);
+        Q2[i].toArray(this.C, 3 * i);
         t.toArray(this.T, 3 * i);
         U.toArray(this.U, 3 * i);
         Bv.toArray(this.B, 3 * i);
@@ -44914,13 +44914,13 @@ void main() {
       return this.R0(s, th) * this.zw(s, th);
     }
     punkt(s, th, R2, o = new Vector3()) {
-      const c = cos(th), q = sin(th), i = 3 * this.ix(s), f2 = this._f, C23 = this.C, U = this.U, B2 = this.B;
-      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C23[i + k], C23[i + 3 + k], f2) - lerp2(U[i + k], U[i + 3 + k], f2) * c * R2 + lerp2(B2[i + k], B2[i + 3 + k], f2) * q * R2);
+      const c = cos(th), q = sin(th), i = 3 * this.ix(s), f2 = this._f, C24 = this.C, U = this.U, B2 = this.B;
+      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C24[i + k], C24[i + 3 + k], f2) - lerp2(U[i + k], U[i + 3 + k], f2) * c * R2 + lerp2(B2[i + k], B2[i + 3 + k], f2) * q * R2);
       return o;
     }
     xy(s, x, y, o = new Vector3()) {
-      const i = 3 * this.ix(s), f2 = this._f, C23 = this.C, U = this.U, B2 = this.B;
-      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C23[i + k], C23[i + 3 + k], f2) + lerp2(U[i + k], U[i + 3 + k], f2) * y + lerp2(B2[i + k], B2[i + 3 + k], f2) * x);
+      const i = 3 * this.ix(s), f2 = this._f, C24 = this.C, U = this.U, B2 = this.B;
+      for (let k = 0; k < 3; k++) o.setComponent(k, lerp2(C24[i + k], C24[i + 3 + k], f2) + lerp2(U[i + k], U[i + 3 + k], f2) * y + lerp2(B2[i + k], B2[i + 3 + k], f2) * x);
       return o;
     }
     /** przekrój pionowy w x: podłoga (gora=false) albo sklepienie; zwraca y względem osi; this._th = kąt */
@@ -44930,9 +44930,9 @@ void main() {
       let R2 = 1;
       for (let q = 0; q < 5; q++) {
         R2 = this.R(s, th);
-        const d = 0.02, g = R2 * sin(th) - x, R22 = this.R(s, th + d), g2 = R22 * sin(th + d) - x, D = (g2 - g) / d;
-        if (abs(D) < 1e-4 * R2) break;
-        th -= cl(g / D, -0.25, 0.25);
+        const d = 0.02, g = R2 * sin(th) - x, R22 = this.R(s, th + d), g2 = R22 * sin(th + d) - x, D2 = (g2 - g) / d;
+        if (abs(D2) < 1e-4 * R2) break;
+        th -= cl(g / D2, -0.25, 0.25);
         if (gora2) th = cl(th, PI / 2 + 0.1, 1.5 * PI - 0.1);
         else th = cl(th, -1.47, 1.47);
       }
@@ -45018,13 +45018,13 @@ void main() {
         }
         if (S.length > 2 && S[S.length - 1] - S[S.length - 2] < 0.2 * (S[S.length - 2] - S[S.length - 3])) S.splice(S.length - 2, 1);
       }
-      const M3 = ln, m1 = M3 + 1, n = S.length, e0 = max(0, a - (S[1] - S[0])), e1 = min(this.L, b + (S[n - 1] - S[n - 2])), Z4 = [e0, ...S, e1], G3 = new Float64Array((n + 2) * M3), P2 = new Float64Array((n + 2) * M3 * 3), v = new Vector3(), w = new Vector3(), c = this.xy((a + b) / 2, 0, 0);
+      const M3 = ln, m1 = M3 + 1, n = S.length, e0 = max(0, a - (S[1] - S[0])), e1 = min(this.L, b + (S[n - 1] - S[n - 2])), Z5 = [e0, ...S, e1], G4 = new Float64Array((n + 2) * M3), P2 = new Float64Array((n + 2) * M3 * 3), v = new Vector3(), w = new Vector3(), c = this.xy((a + b) / 2, 0, 0);
       for (let i = 0; i < n + 2; i++) {
         if (++licz_ % 3 == 0) yield;
         for (let j = 0; j < M3; j++) {
-          const th = j / M3 * TAU - PI, R2 = this.R0(Z4[i], th);
-          G3[i * M3 + j] = R2;
-          this.punkt(Z4[i], th, R2, v);
+          const th = j / M3 * TAU - PI, R2 = this.R0(Z5[i], th);
+          G4[i * M3 + j] = R2;
+          this.punkt(Z5[i], th, R2, v);
           P2[3 * (i * M3 + j)] = v.x - c.x;
           P2[3 * (i * M3 + j) + 1] = v.y - c.y;
           P2[3 * (i * M3 + j) + 2] = v.z - c.z;
@@ -45038,10 +45038,10 @@ void main() {
         this.v3(this.U, s, U);
         const niv = plyn2 ? this.plyn(s) : 0;
         for (let j = 0; j < m1; j++) {
-          const q = i * m1 + j, f2 = g(I2, j), th = j / M3 * TAU - PI, D = (o, A2, B2) => o.set(P2[3 * A2] - P2[3 * B2], P2[3 * A2 + 1] - P2[3 * B2 + 1], P2[3 * A2 + 2] - P2[3 * B2 + 2]);
+          const q = i * m1 + j, f2 = g(I2, j), th = j / M3 * TAU - PI, D2 = (o, A2, B2) => o.set(P2[3 * A2] - P2[3 * B2], P2[3 * A2 + 1] - P2[3 * B2 + 1], P2[3 * A2 + 2] - P2[3 * B2 + 2]);
           for (let t2 = 0; t2 < 3; t2++) po[3 * q + t2] = P2[3 * f2 + t2];
-          D(u, g(I2 + 1, j), g(I2 - 1, j));
-          D(w, g(I2, j + 1), g(I2, j - 1));
+          D2(u, g(I2 + 1, j), g(I2 - 1, j));
+          D2(w, g(I2, j + 1), g(I2, j - 1));
           z.crossVectors(w, u);
           if (z.lengthSq() < 1e-14) z.copy(ax).sub(v.fromArray(po, 3 * q));
           z.normalize();
@@ -45055,8 +45055,8 @@ void main() {
             ta[4 * q + t2] = u.getComponent(t2) * 127;
           }
           let av = 0;
-          for (const [di, dj] of [[0, 2], [0, -2], [0, 5], [0, -5], [1, 1], [1, -1], [-1, 1], [-1, -1]]) av += G3[g(cl(I2 + di, 0, n + 1), j + dj)];
-          const zag = (G3[f2] - av / 8) / k, ao = cl(1 - zag * 1.9, 0.25, 1);
+          for (const [di, dj] of [[0, 2], [0, -2], [0, 5], [0, -5], [1, 1], [1, -1], [-1, 1], [-1, -1]]) av += G4[g(cl(I2 + di, 0, n + 1), j + dj)];
+          const zag = (G4[f2] - av / 8) / k, ao = cl(1 - zag * 1.9, 0.25, 1);
           uv[3 * q] = su;
           uv[3 * q + 1] = j / M3 * this.obwod;
           uv[3 * q + 2] = s;
@@ -45068,10 +45068,10 @@ void main() {
           mm2[1] = ao;
           mm2[2] = cl(0.35 - zag);
           mm2[3] = 0;
-          barwa2(s, th, { ao, zag, R: G3[f2], k }, kol4, mm2);
+          barwa2(s, th, { ao, zag, R: G4[f2], k }, kol4, mm2);
           for (let t2 = 0; t2 < 3; t2++) ba[4 * q + t2] = cl(sqrt(kol4[t2])) * 255;
           for (let t2 = 0; t2 < 4; t2++) mi[4 * q + t2] = cl(mm2[t2]) * 255;
-          if (plyn2) plyn2[q] = (-G3[f2] * cos(th) - niv) / k;
+          if (plyn2) plyn2[q] = (-G4[f2] * cos(th) - niv) / k;
         }
       }
       const ix = new (N5 > 65535 ? Uint32Array : Uint16Array)((n - 1) * M3 * 6);
@@ -45152,7 +45152,7 @@ void main() {
     }
   } };
   function liczKafel(nazwa2) {
-    const { floor: floor26, sqrt: sqrt48, abs: abs67, min: min66, max: max71, sin: sin71, cos: cos69, hypot: hypot50, pow: pow27, PI: PI57 } = Math, TAU3 = 2 * PI57, cl2 = (x, a2 = 0, b = 1) => x < a2 ? a2 : x > b ? b : x, gl3 = (a2, b, x) => {
+    const { floor: floor27, sqrt: sqrt49, abs: abs68, min: min67, max: max72, sin: sin72, cos: cos70, hypot: hypot51, pow: pow28, PI: PI58 } = Math, TAU3 = 2 * PI58, cl2 = (x, a2 = 0, b = 1) => x < a2 ? a2 : x > b ? b : x, gl3 = (a2, b, x) => {
       x = cl2((x - a2) / (b - a2));
       return x * x * (3 - 2 * x);
     };
@@ -45173,28 +45173,28 @@ void main() {
     {
       const r = ziarno2(11), p = [...Array(256).keys()];
       for (let i = 255; i; i--) {
-        const j = floor26(r() * (i + 1)), t = p[i];
+        const j = floor27(r() * (i + 1)), t = p[i];
         p[i] = p[j];
         p[j] = t;
       }
       for (let i = 0; i < 512; i++) PM2[i] = p[i & 255];
     }
-    const GX2 = Float64Array.from({ length: 256 }, (_, i) => cos69(H2[i]) * 1.5), GY2 = Float64Array.from({ length: 256 }, (_, i) => sin71(H2[i]) * 1.5);
+    const GX2 = Float64Array.from({ length: 256 }, (_, i) => cos70(H2[i]) * 1.5), GY2 = Float64Array.from({ length: 256 }, (_, i) => sin72(H2[i]) * 1.5);
     const szum3 = (x, y, py2 = 256) => {
-      const i = floor26(x), j = floor26(y), u = x - i, v = y - j, a2 = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), i0 = PM2[i & 255], i1 = PM2[i + 1 & 255], j0 = (j % py2 + py2) % py2 & 255, j1 = ((j + 1) % py2 + py2) % py2 & 255, p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A2 = GX2[p] * u + GY2[p] * v, B2 = GX2[q] * u1 + GY2[q] * v, C23 = GX2[r] * u + GY2[r] * v1, D = GX2[t] * u1 + GY2[t] * v1, E2 = A2 + (B2 - A2) * a2;
-      return E2 + (C23 + (D - C23) * a2 - E2) * b;
+      const i = floor27(x), j = floor27(y), u = x - i, v = y - j, a2 = u * u * u * (u * (u * 6 - 15) + 10), b = v * v * v * (v * (v * 6 - 15) + 10), i0 = PM2[i & 255], i1 = PM2[i + 1 & 255], j0 = (j % py2 + py2) % py2 & 255, j1 = ((j + 1) % py2 + py2) % py2 & 255, p = i0 + j0 & 255, q = i1 + j0 & 255, r = i0 + j1 & 255, t = i1 + j1 & 255, u1 = u - 1, v1 = v - 1, A2 = GX2[p] * u + GY2[p] * v, B2 = GX2[q] * u1 + GY2[q] * v, C24 = GX2[r] * u + GY2[r] * v1, D2 = GX2[t] * u1 + GY2[t] * v1, E2 = A2 + (B2 - A2) * a2;
+      return E2 + (C24 + (D2 - C24) * a2 - E2) * b;
     };
     const krata2 = (n, sd, waga = 1, roz = 0.86) => {
       const r = ziarno2(sd), K3 = [];
-      for (let i = 0; i < n * n; i++) K3.push([i % n + 0.5 + (r() - 0.5) * roz, floor26(i / n) + 0.5 + (r() - 0.5) * roz, r()]);
+      for (let i = 0; i < n * n; i++) K3.push([i % n + 0.5 + (r() - 0.5) * roz, floor27(i / n) + 0.5 + (r() - 0.5) * roz, r()]);
       const X = Float64Array.from(K3, (k) => k[0]), Y = Float64Array.from(K3, (k) => k[1]), J = Float64Array.from(K3, (k) => 1 / (k[2] > 0.72 ? waga : 1)), z = waga > 1.25 ? 2 : 1;
       return { szukaj(x, y, o) {
-        const cx = floor26(x), cy = floor26(y);
+        const cx = floor27(x), cy = floor27(y);
         let a2 = 9, b = 9, c = 0, dx = 0, dy = 0;
         for (let j = cy - z; j <= cy + z; j++) {
-          const fy = floor26(j / n) * n, w = (j - fy) * n, oy = fy - y;
+          const fy = floor27(j / n) * n, w = (j - fy) * n, oy = fy - y;
           for (let i = cx - z; i <= cx + z; i++) {
-            const fx = floor26(i / n) * n, q = w + i - fx, ex = X[q] + fx - x, ey = Y[q] + oy, d2 = sqrt48(ex * ex + ey * ey) * J[q];
+            const fx = floor27(i / n) * n, q = w + i - fx, ex = X[q] + fx - x, ey = Y[q] + oy, d2 = sqrt49(ex * ex + ey * ey) * J[q];
             if (d2 < a2) {
               b = a2;
               a2 = d2;
@@ -45218,7 +45218,7 @@ void main() {
       }
       const g = (i, j) => h[(j + N6) % N6 * N6 + (i + N6) % N6];
       for (let j = 0; j < N6; j++) for (let i = 0; i < N6; i++) {
-        const x = (g(i - 1, j) - g(i + 1, j)) * sila * N6 / 512, y = (g(i, j - 1) - g(i, j + 1)) * sila * N6 / 512, l = 1 / sqrt48(x * x + y * y + 1), q = 4 * (j * N6 + i);
+        const x = (g(i - 1, j) - g(i + 1, j)) * sila * N6 / 512, y = (g(i, j - 1) - g(i, j + 1)) * sila * N6 / 512, l = 1 / sqrt49(x * x + y * y + 1), q = 4 * (j * N6 + i);
         d2[q] = (x * l * 0.5 + 0.5) * 255;
         d2[q + 1] = (y * l * 0.5 + 0.5) * 255;
         d2[q + 2] = cl2(g(i, j)) * 255;
@@ -45226,38 +45226,38 @@ void main() {
       return { d: d2, N: N6 };
     };
     if (nazwa2 == "pola") {
-      const A2 = krata2(9, 5, 1.2, 0.8), D = krata2(40, 9, 1, 0.7), a2 = {}, b = {};
+      const A2 = krata2(9, 5, 1.2, 0.8), D2 = krata2(40, 9, 1, 0.7), a2 = {}, b = {};
       return mapa2(512, (x, y, o) => {
         const wx = x + 0.022 * szum3(x * 7, y * 7, 7) + 8e-3 * szum3(x * 19, y * 19, 19), wy = y + 0.022 * szum3(x * 7 + 3.3, y * 7, 7);
         A2.szukaj(wx * 9, wy * 9, a2);
-        D.szukaj(x * 40, y * 40, b);
+        D2.szukaj(x * 40, y * 40, b);
         const e2 = cl2(a2.e / 0.62), p = e2 * e2 * (3 - 2 * e2), d2 = gl3(0.4, 0.1, b.d1) * gl3(0.12, 0.4, a2.e);
         o.a = d2;
         return 0.22 + 0.52 * p + 0.12 * szum3(x * 6 + 4, y * 6, 6) - 0.16 * d2;
       }, 15);
     }
     if (nazwa2 == "dolki") {
-      const D = krata2(8, 23, 1, 0.6), b = {};
+      const D2 = krata2(8, 23, 1, 0.6), b = {};
       return mapa2(512, (x, y, o) => {
-        D.szukaj(x * 8, y * 8, b);
+        D2.szukaj(x * 8, y * 8, b);
         const r = b.d1 + 0.05 * szum3(x * 32, y * 32, 32), d2 = gl3(0.36, 0.1, r);
         o.a = d2;
         return 0.62 + 0.16 * cl2(b.e) + 0.05 * szum3(x * 32 + 9, y * 32, 32) - 0.6 * d2;
       }, 30);
     }
     if (nazwa2 == "kosmki") {
-      const D = krata2(26, 31, 1.1, 0.75), b = {};
+      const D2 = krata2(26, 31, 1.1, 0.75), b = {};
       return mapa2(512, (x, y, o) => {
-        D.szukaj(x * 26, y * 26, b);
+        D2.szukaj(x * 26, y * 26, b);
         const t = cl2(1 - b.d1 / 0.66);
         o.a = b.id;
-        return 0.08 + 0.86 * pow27(t, 0.55);
+        return 0.08 + 0.86 * pow28(t, 0.55);
       }, 20);
     }
     if (nazwa2 == "wlokna") return mapa2(512, (x, y, o) => {
       const w = y + 0.035 * szum3(x * 4, y * 4, 4);
       let a2 = 0;
-      for (const [n, l, z] of [[14, 2, 0.5], [34, 3, 0.32], [70, 5, 0.18]]) a2 += z * (1 - abs67(szum3(x * l + n, w * n, n))) ** 2;
+      for (const [n, l, z] of [[14, 2, 0.5], [34, 3, 0.32], [70, 5, 0.18]]) a2 += z * (1 - abs68(szum3(x * l + n, w * n, n))) ** 2;
       o.a = cl2(0.5 + 0.5 * szum3(x * 5, y * 5, 5));
       return a2;
     }, 16);
@@ -45266,8 +45266,8 @@ void main() {
       const x = i / N5, y = j / N5, q = 4 * (j * N5 + i), f2 = (n, p) => szum3(x * n + p, y * n, n);
       d[q] = cl2(0.5 + 0.34 * f2(4, 0) + 0.2 * f2(9, 3) + 0.1 * f2(21, 1)) * 255;
       d[q + 1] = cl2(0.5 + 0.3 * f2(16, 5) + 0.25 * f2(40, 7)) * 255;
-      const wx = x + 0.05 * f2(5, 2) + 0.012 * f2(17, 6), wy = y + 0.05 * f2(5, 8) + 0.012 * f2(17, 1), v1 = 1 - abs67(szum3(wx * 5 + 2, wy * 5, 5)) * 13, v2 = (1 - abs67(szum3(wx * 12, wy * 12 + 5, 12)) * 9) * 0.55;
-      d[q + 2] = cl2(max71(v1, v2)) * 255;
+      const wx = x + 0.05 * f2(5, 2) + 0.012 * f2(17, 6), wy = y + 0.05 * f2(5, 8) + 0.012 * f2(17, 1), v1 = 1 - abs68(szum3(wx * 5 + 2, wy * 5, 5)) * 13, v2 = (1 - abs68(szum3(wx * 12, wy * 12 + 5, 12)) * 9) * 0.55;
+      d[q + 2] = cl2(max72(v1, v2)) * 255;
       A.szukaj((x + 0.03 * f2(6, 1)) * 6, (y + 0.03 * f2(6, 4)) * 6, a);
       d[q + 3] = cl2(1 - a.e * 3.2) ** 2 * 255;
     }
@@ -50567,12 +50567,12 @@ void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI
 
   // panel/okna.js
   var OGN = 'button,[href],input,select,textarea,[tabindex]:not([tabindex="-1"])';
-  function okna(G3, { pauza, fokusGry }) {
+  function okna(G4, { pauza, fokusGry }) {
     const stos = [];
     let stoi = false;
     const stan4 = () => {
       const v = stos.length > 0;
-      G3.classList.toggle("gra-stoi", v);
+      G4.classList.toggle("gra-stoi", v);
       if (v != stoi) {
         stoi = v;
         pauza(v);
@@ -50588,7 +50588,7 @@ void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI
       if (stos.length) gora2().el.setAttribute("inert", "");
       const o = { el, nazwa: nazwa2, skad, tlo: tlo2, poZamknieciu };
       stos.push(o);
-      G3.append(el);
+      G4.append(el);
       let wcisniete = null;
       el.addEventListener("pointerdown", (ev) => {
         wcisniete = ev.target;
@@ -50609,7 +50609,7 @@ void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI
       if (stos.length) gora2().el.removeAttribute("inert");
       stan4();
       const s = o.skad;
-      if (s && s.isConnected && s != document.body && s.getClientRects().length && G3.contains(s)) s.focus({ preventScroll: true });
+      if (s && s.isConnected && s != document.body && s.getClientRects().length && G4.contains(s)) s.focus({ preventScroll: true });
       else if (stos.length) widoczne2(gora2().el)[0]?.focus({ preventScroll: true });
       else fokusGry();
     }
@@ -50650,7 +50650,7 @@ void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI
   var zrodlo = (k) => `<div class="zr">${IKONY[k.zr] || ""}${k.zr == "J" ? "Junqueira" : "Bochenek"}<i>${esc(strona(k))}</i></div>`;
   var nazwa = (k) => {
     const la = jezyk() == "la", v = (la ? k.la : k.en) || (la ? k.en : k.la), l = (la ? k.la : k.en) ? la ? "la" : "en" : la ? "en" : "la";
-    return v ? `<div class="ob"><span lang="${l}">${esc(v)}</span></div>` : "";
+    return v ? `<div class="ob"><span lang="${l}">${esc(v.replace(/^~/, ""))}</span></div>` : "";
   };
   function kartaHTML(k) {
     const J = k.zr == "J", c = `<button type="button" class="gra-zam" data-a="schowaj" aria-label="Schowaj kart\u0119">${IKONY.x}</button><h3>${esc(k.t)}</h3>${nazwa(k)}<p>${esc(k.kr)}</p>${J && (k.wi || k.punkty || k.tab) ? '<button type="button" class="gra-wi" data-a="wiecej">Wi\u0119cej<kbd>F</kbd></button>' : ""}`;
@@ -50957,14 +50957,14 @@ void main(){ float t=position.y, pch; vec3 n=normalize(aI1.xyz); float f=zwez(aI
   var KOL = ["kanal", "odbytnica", "krete", "czcze", "okreznica", "katnica", "wyrostek", "dwunastnica", "dno-trzon", "odzwiernik", "wpust", "przelyk", "gardlo", "usta"];
   var NS = 'viewBox="-122 -1512 244 772" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"';
   var f = (v) => Math.round(v * 10) / 10;
-  function rysunek(kr5, razy = 1, min66 = 0) {
+  function rysunek(kr5, razy = 1, min67 = 0) {
     const kawalki = [];
     for (const [tor, a, b] of kr5.tory) {
       if (kr5.id == "gardlo" && tor != "p-gardlo") continue;
       const P2 = odcinekToru(tor, a, b).map((p) => rzut(p, tor));
       if (P2.length > 1) kawalki.push(P2);
     }
-    const [w02, w1] = GR[kr5.id].map((w) => Math.max(min66, w * razy)), rys = (kl, dod2) => kawalki.map((P2) => {
+    const [w02, w1] = GR[kr5.id].map((w) => Math.max(min67, w * razy)), rys = (kl, dod2) => kawalki.map((P2) => {
       if (Math.abs(w02 - w1) < 2) return `<polyline class="${kl}" points="${P2.map((p) => f(p[0]) + "," + f(p[1])).join(" ")}" stroke-width="${f((w02 + w1) / 2 + dod2)}"/>`;
       return P2.slice(1).map((p, i) => `<line class="${kl}" x1="${f(P2[i][0])}" y1="${f(P2[i][1])}" x2="${f(p[0])}" y2="${f(p[1])}" stroke-width="${f(w02 + (w1 - w02) * (i + 0.5) / (P2.length - 1) + dod2)}"/>`).join("");
     }).join("");
@@ -51323,7 +51323,7 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
   // panel/obrot.js
   var dotykowe = () => matchMedia("(pointer:coarse)").matches || navigator.maxTouchPoints > 1 && Math.min(innerWidth, innerHeight) < 1100;
   var obrot = (w = innerWidth, h = innerHeight) => dotykowe() && h > w ? 90 : 0;
-  function obracanie({ el, G: G3, zmiana }) {
+  function obracanie({ el, G: G4, zmiana }) {
     let stan4 = null, wym = "";
     const dot = dotykowe();
     function ustaw() {
@@ -51331,9 +51331,9 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
       if (o == stan4 && wym == w + "x" + h) return;
       stan4 = o;
       wym = w + "x" + h;
-      G3.classList.toggle("gra-obr", !!o);
-      G3.style.width = o ? h + "px" : "";
-      G3.style.height = o ? w + "px" : "";
+      G4.classList.toggle("gra-obr", !!o);
+      G4.style.width = o ? h + "px" : "";
+      G4.style.height = o ? w + "px" : "";
       zmiana?.();
     }
     const ob = new ResizeObserver(ustaw);
@@ -51346,7 +51346,7 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
       ustaw,
       /** punkt zdarzenia w układzie gry: x w prawo, y w dół, niezależnie od obrotu */
       punkt(ev) {
-        const b = G3.getBoundingClientRect();
+        const b = G4.getBoundingClientRect();
         return stan4 ? { x: ev.clientY - b.top, y: b.right - ev.clientX } : { x: ev.clientX - b.left, y: ev.clientY - b.top };
       },
       /** pełny ekran i blokada poziomu, jeśli przeglądarka pozwala; tylko po dotknięciu, po cichu */
@@ -51365,7 +51365,7 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
         zapisz("obrot", czytaj("obrot", 0) + 1);
         const d = e("div", "gra-obroc", '<div><svg viewBox="0 0 120 120" aria-hidden="true"><g class="tel"><rect x="38" y="14" width="44" height="92" rx="9" fill="#3b0f2a" stroke="#fff0e6" stroke-width="4"/><rect x="44" y="24" width="32" height="70" rx="3" fill="#ffb8a0"/><circle cx="60" cy="19" r="1.8" fill="#fff0e6"/></g><path d="M22 44A42 42 0 0 1 50 19" fill="none" stroke="#ffd45e" stroke-width="5" stroke-linecap="round"/><path d="M33 47L21 47 21 34" fill="none" stroke="#ffd45e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Obr\xF3\u0107 telefon w lewo</b><span>Gra jest na poziomy ekran</span></div>');
         d.setAttribute("role", "status");
-        G3.append(d);
+        G4.append(d);
         let bylo = false;
         const z = () => {
           if (bylo) return;
@@ -51395,11 +51395,11 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
     const na2 = o.na || {};
     if (o.dane) ustawDane(o.dane);
     const dot = dotykowe();
-    const G3 = e("div", "gra " + (dot ? "gra-tel" : "gra-pc"));
-    el.append(G3);
-    G3.lang = "pl";
-    G3.addEventListener("scroll", () => {
-      G3.scrollTop = G3.scrollLeft = 0;
+    const G4 = e("div", "gra " + (dot ? "gra-tel" : "gra-pc"));
+    el.append(G4);
+    G4.lang = "pl";
+    G4.addEventListener("scroll", () => {
+      G4.scrollTop = G4.scrollLeft = 0;
     });
     let ust = ustawienia(), zwiniety = false;
     const pl = e("canvas");
@@ -51419,8 +51419,8 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
     const st3 = e("div", "gra-start", "<b>Zmniejszam si\u0119\u2026</b>"), wsk = e("div", "gra-wsk", "<span>Lewy kciuk: chodzenie</span><span>Prawy kciuk: rozgl\u0105danie</span>");
     const dym = e("div", "gra-dymek");
     dym.setAttribute("role", "status");
-    G3.append(pl, win, go, ka, ga, sk, nu, ak, kl, wsk, dym, st3);
-    G3.addEventListener("click", (ev) => {
+    G4.append(pl, win, go, ka, ga, sk, nu, ak, kl, wsk, dym, st3);
+    G4.addEventListener("click", (ev) => {
       if (ev.detail > 0 && !okna2.ile() && ev.target.closest("button") && !ev.target.closest(".gra-karta")) pl.focus({ preventScroll: true });
     });
     let my = null;
@@ -51452,7 +51452,7 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
       pusc();
       for (const b of [sk, nu]) b.classList.remove("w");
     };
-    const okna2 = okna(G3, { pauza: (v) => {
+    const okna2 = okna(G4, { pauza: (v) => {
       if (v) {
         zer();
         dymek("");
@@ -51525,7 +51525,7 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
     const wiecej = (k) => {
       if (k) otworzKarte(okna2, k, { idz: przenies });
     };
-    const kolejka2 = kolejkaKart(ka, { zamrozone: () => okna2.ile() > 0, szeroki: () => G3.clientWidth > 700 || !dot, naRozwin: () => na2.rozwin?.(), wiecej });
+    const kolejka2 = kolejkaKart(ka, { zamrozone: () => okna2.ile() > 0, szeroki: () => G4.clientWidth > 700 || !dot, naRozwin: () => na2.rozwin?.(), wiecej });
     const licznik = () => {
       const n = czytaj("nowe", 0), em = dz.querySelector("em");
       em.hidden = !n;
@@ -51544,9 +51544,9 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
     };
     function zastosuj(u, co) {
       ust = u;
-      G3.style.setProperty("--lit", u.litery);
-      G3.classList.toggle("gra-spok", u.spokoj);
-      G3.classList.toggle("gra-bezpodp", !u.podpowiedzi);
+      G4.style.setProperty("--lit", u.litery);
+      G4.classList.toggle("gra-spok", u.spokoj);
+      G4.classList.toggle("gra-bezpodp", !u.podpowiedzi);
       if (co == "jezyk") kolejka2.odswiez();
       if (co == "jakosc") na2.jakosc?.(u.jakosc);
       if (co == "spokojny") na2.spokojny?.(czytaj("spokojny", false));
@@ -51608,10 +51608,10 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
       } catch {
       }
       const q = lok(ev);
-      if (ev.pointerType != "mouse" && gal == null && q.x < G3.clientWidth * 0.46) {
+      if (ev.pointerType != "mouse" && gal == null && q.x < G4.clientWidth * 0.46) {
         gal = { id: ev.pointerId, x: q.x, y: q.y };
         ga.style.left = q.x + "px";
-        ga.style.bottom = G3.clientHeight - q.y + "px";
+        ga.style.bottom = G4.clientHeight - q.y + "px";
         ga.classList.add("w");
       } else if (kam == null) kam = { id: ev.pointerId, x: q.x, y: q.y };
     });
@@ -51692,21 +51692,25 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
     ak.addEventListener("click", () => {
       we.akcja = true;
     });
-    const Ob = obracanie({ el, G: G3, zmiana: () => roz() }), lok = (ev) => Ob.punkt(ev);
+    const Ob = obracanie({ el, G: G4, zmiana: () => roz() }), lok = (ev) => Ob.punkt(ev);
     function roz() {
-      G3.classList.toggle("gra-szer", G3.clientWidth > 700);
-      G3.classList.toggle("gra-niski", G3.clientHeight < 500 && G3.clientWidth > 600);
+      G4.classList.toggle("gra-szer", G4.clientWidth > 700);
+      G4.classList.toggle("gra-niski", G4.clientHeight < 500 && G4.clientWidth > 600);
       if (okna2.ile()) na2.odrysuj?.();
     }
     roz();
     return {
-      G: G3,
+      G: G4,
       pl,
       we,
       dot,
       tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600,
       get obrot() {
         return Ob.stopnie;
+      },
+      /** 1, gdy na niskim ekranie po lewej leży otwarta karta – kamera odsuwa wtedy maskotkę w prawo */
+      get zKarta() {
+        return G4.classList.contains("gra-niski") && ka.classList.contains("w") && !ka.classList.contains("zw") && !okna2.ile() ? 1 : 0;
       },
       roz,
       dymek,
@@ -51817,7 +51821,7 @@ ${klaw(36, 134, "spacja", 118)}<text x="178" y="155" font-size="13" text-anchor=
         my?.zniszcz();
         Ob.zniszcz();
         kolejka2.zniszcz();
-        G3.remove();
+        G4.remove();
       }
     };
   }
@@ -51861,26 +51865,26 @@ void naglosnia(inout vec3 p, inout vec3 n){ vec2 b=vec2(-113.6,1416.)-uSrod.yz, 
     let t;
     return () => {
       if (t) return t;
-      const { sin: sin71, abs: abs67, exp: exp58, max: max71, min: min66 } = Math, ss = (a, b, x) => {
-        x = min66(1, max71(0, (x - a) / (b - a)));
+      const { sin: sin72, abs: abs68, exp: exp59, max: max72, min: min67 } = Math, ss = (a, b, x) => {
+        x = min67(1, max72(0, (x - a) / (b - a)));
         return x * x * (3 - 2 * x);
       }, f2 = (px2, py2) => {
-        const x = abs67(px2), sg = px2 > 0 ? 1 : -1;
+        const x = abs68(px2), sg = px2 > 0 ? 1 : -1;
         let h = 0;
         for (let k = 0; k < 7; k++) {
-          const y0 = -171 + k * 3.05 + 0.5 * sin71(k * 2.3) + sg * 0.35 * sin71(k * 1.7 + 1), y = y0 + 0.02 * x * x + 0.75 * sin71(x * 0.62 + k * 1.9 + sg * 0.9) + 0.38 * sin71(x * 1.7 + k * 2.7 + sg * 1.7), dl = 11.5 + 2 * sin71(k * 1.3 + sg) - abs67(k - 2.5) * 0.9, w = 0.42 + 0.12 * sin71(x * 1.1 + k + sg), d2 = (py2 - y) / w;
-          h += (0.7 + 0.3 * sin71(x * 1.45 + k * 3 + sg)) * exp58(-d2 * d2) * ss(0.7 + 0.5 * (k % 2), 2.2, x) * ss(dl, dl - 3, x);
+          const y0 = -171 + k * 3.05 + 0.5 * sin72(k * 2.3) + sg * 0.35 * sin72(k * 1.7 + 1), y = y0 + 0.02 * x * x + 0.75 * sin72(x * 0.62 + k * 1.9 + sg * 0.9) + 0.38 * sin72(x * 1.7 + k * 2.7 + sg * 1.7), dl = 11.5 + 2 * sin72(k * 1.3 + sg) - abs68(k - 2.5) * 0.9, w = 0.42 + 0.12 * sin72(x * 1.1 + k + sg), d2 = (py2 - y) / w;
+          h += (0.7 + 0.3 * sin72(x * 1.45 + k * 3 + sg)) * exp59(-d2 * d2) * ss(0.7 + 0.5 * (k % 2), 2.2, x) * ss(dl, dl - 3, x);
         }
-        h += 0.38 * exp58(-x * x * 5.5) * ss(-170, -166, py2) * ss(-136, -142, py2);
+        h += 0.38 * exp59(-x * x * 5.5) * ss(-170, -166, py2) * ss(-136, -142, py2);
         const q = 1 - (x / 1.7) ** 2 - ((py2 + 173.6) / 2.6) ** 2;
-        return h + 1.1 * max71(0, q);
+        return h + 1.1 * max72(0, q);
       };
       const N5 = 256, d = new Uint8Array(4 * N5 * N5), e2 = 0.1;
       for (let j = 0; j < N5; j++) for (let i = 0; i < N5; i++) {
         const x = (i + 0.5) / N5 * 34 - 17, y = (j + 0.5) / N5 * 42 - 177, h = f2(x, y), k = 4 * (j * N5 + i);
-        d[k] = min66(255, max71(0, 127.5 + (f2(x + e2, y) - h) / e2 * 40));
-        d[k + 1] = min66(255, max71(0, 127.5 + (f2(x, y + e2) - h) / e2 * 40));
-        d[k + 2] = min66(255, h * 150);
+        d[k] = min67(255, max72(0, 127.5 + (f2(x + e2, y) - h) / e2 * 40));
+        d[k + 1] = min67(255, max72(0, 127.5 + (f2(x, y + e2) - h) / e2 * 40));
+        d[k + 2] = min67(255, h * 150);
         d[k + 3] = 255;
       }
       t = new DataTexture(d, N5, N5, RGBAFormat);
@@ -51891,6 +51895,8 @@ void naglosnia(inout vec3 p, inout vec3 n){ vec2 b=vec2(-113.6,1416.)-uSrod.yz, 
       return t;
     };
   })();
+  var GLSL_OKNO = `void okno(vec3 p){ vec3 c=uGora*.5-cameraPosition, o=p-cameraPosition; float cc=dot(c,c), t=dot(o,c)/max(cc,.01); if(t<.66&&t>-.2&&cc<40.){ float d=length(o-c*t), r=.07+.54*max(t,0.), a=smoothstep(r*.75,r*1.3,d); if(a<.999){ float si=fract(52.9829189*fract(dot(floor(gl_FragCoord.xy),vec2(.06711056,.00583715)))); if(si>a) discard; } } }
+`;
   var GLSL_TRI = `float lod0; vec4 plat(sampler2D t, vec3 p, int o, float k){ return textureLod(t,(o==0?p.zy:o==1?p.xz:p.xy)*k,lod0+log2(k)); }
 vec3 osie(vec4 a, int o){ vec2 q=a.rg-.5; return o==0?vec3(0.,q.g,q.r):o==1?vec3(q.r,0.,q.g):vec3(q.r,q.g,0.); }
 int o1,o2; float w2;
@@ -51910,8 +51916,8 @@ void main(){ vec3 p=position,N=normal; vM=position+uSrod; vNm=normal; vBar=aKol.
  podniebienie(p,N,aMix.z); float pch, f=zwez(aSs,aOs.w,pch); p=p+aOs.xyz*(1.-f); vAo*=mix(.55,1.,f);
  #endif
  vec4 w=modelMatrix*vec4(p,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*N); gl_Position=projectionMatrix*viewMatrix*w; }`,
-      fragmentShader: GLSL_SW + GLSL_TRI + GLSL_KRATA + `uniform sampler2D tPola,tKos,tDol,tKom,tFald; uniform float uKoniec,uMm; varying vec3 vP,vN,vM,vNm,vBar; varying vec4 vMix; varying float vAo,vS;
-void main(){ if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if((vS-uKoniec)*.4>d) discard; }
+      fragmentShader: GLSL_SW + GLSL_OKNO + GLSL_TRI + GLSL_KRATA + `uniform sampler2D tPola,tKos,tDol,tKom,tFald; uniform float uKoniec,uMm; varying vec3 vP,vN,vM,vNm,vBar; varying vec4 vMix; varying float vAo,vS;
+void main(){ okno(vP); if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if((vS-uKoniec)*.4>d) discard; }
  vec3 V=normalize(cameraPosition-vP),N=normalize(vN),d1,d2; wagi3(vNm); { vec3 qx=dFdx(vM),qy=dFdy(vM); float a=dot(qx,qx),b=dot(qy,qy); lod0=9.-.25+.5*log2(sqrt(a*b)+1e-12); } float odl=length(cameraPosition-vP), nit=vMix.x, zuj=vMix.y, chl=vMix.w; vec3 alb=vBar; float ao=vAo;
  vec4 r=tri(tRozne,vM,.021,d1); float blisko=smoothstep(24.,6.,odl); float mokro=.85, prze=.75, gl=(1.-nit)*(1.-zuj)*(1.-chl);
  // \u015Bluz\xF3wka wy\u015Bcie\u0142aj\u0105ca: g\u0142adka, wilgotna, prze\u015Bwiecaj\u0105ce naczynia; \u017Cuj\u0105ca: ja\u015Bniejsza, matowa, drobno groszkowana; ch\u0142onna: guzkowata z uj\u015Bciami krypt
@@ -51937,7 +51943,7 @@ void main(){ if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy
     return new ShaderMaterial({
       uniforms: { ...W },
       vertexShader: `attribute vec2 aH; varying vec3 vP,vN,vM; varying vec2 vH; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; vM=position; vN=normalize(mat3(modelMatrix)*normal); vH=aH; gl_Position=projectionMatrix*viewMatrix*w; }`,
-      fragmentShader: GLSL_SW + `varying vec3 vP,vN,vM; varying vec2 vH; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec4 r=texture2D(tRozne,vM.xz*.035+vM.y*.021), q=texture2D(tRozne,vec2(vM.z*.30,dot(vM.xy,vec2(.7,.6))*.05)); float h=vH.x, ao=vH.y; vec3 a=mix(vec3(.93,.80,.60),vec3(.97,.92,.82),smoothstep(.0,.45,h)); a=mix(a,vec3(.90,.93,.96),smoothstep(.72,1.,h)*.55); a*=.93+.12*r.r; a*=.97+.05*q.g; a=mix(a,vec3(.98,.66,.58),smoothstep(.10,.0,h)*.35); N=normalize(N+vec3(q.g-.5,r.g-.5,0.)*.05);
+      fragmentShader: GLSL_SW + GLSL_OKNO + `varying vec3 vP,vN,vM; varying vec2 vH; void main(){ okno(vP); vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec4 r=texture2D(tRozne,vM.xz*.035+vM.y*.021), q=texture2D(tRozne,vec2(vM.z*.30,dot(vM.xy,vec2(.7,.6))*.05)); float h=vH.x, ao=vH.y; vec3 a=mix(vec3(.93,.80,.60),vec3(.97,.92,.82),smoothstep(.0,.45,h)); a=mix(a,vec3(.90,.93,.96),smoothstep(.72,1.,h)*.55); a*=.93+.12*r.r; a*=.97+.05*q.g; a=mix(a,vec3(.98,.66,.58),smoothstep(.10,.0,h)*.35); N=normalize(N+vec3(q.g-.5,r.g-.5,0.)*.05);
  float nv=max(dot(N,V),0.), fr=pow(1.-nv,4.); vec3 c=swiatlo(a,N,V,vP,mix(ao*ao,ao,.4)*1.12,1.,.35); c=mix(c,vec3(dot(c,vec3(.36,.52,.12)))*vec3(1.09,1.,.87),.60)*1.24+a*.05; vec3 R=reflect(-V,N); float okno=smoothstep(.35,1.,dot(R,normalize(uGora+uKlucz*.6))); c+=(uNieboG*okno*okno*.38+uGlow*fr*.30)*ao; c+=a*vec3(1.,.55,.42)*.05*(1.-ao); gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
 #include <colorspace_fragment>
 }`
@@ -52018,12 +52024,12 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
     };
     return { nv, p, n, ix: I2, pas };
   }
-  function podepnij(ru, D) {
-    const m = D.mapa, sum = (s) => {
+  function podepnij(ru, D2) {
+    const m = D2.mapa, sum = (s) => {
       const a = new Int16Array(b64(s, Uint16Array).buffer);
       for (let i = m.nx; i < a.length; i++) a[i] += a[i - m.nx];
       return a;
-    }, F3 = sum(m.podloga), S = sum(m.sklepienie), d = m.d, nx = m.nx, e2 = D.nag, E2 = e2.m.map((s) => b64(s, Int16Array));
+    }, F3 = sum(m.podloga), S = sum(m.sklepienie), d = m.d, nx = m.nx, e2 = D2.nag, E2 = e2.m.map((s) => b64(s, Int16Array));
     const pr = (A, s, x) => {
       const u = cl(s / d, 0, m.ns - 1.001), v = cl(x / d + m.x0, 0, nx - 1.001), i = floor3(u), j = floor3(v), a = u - i, b = v - j, q = i * nx + j;
       return ((A[q] * (1 - b) + A[q + 1] * b) * (1 - a) + (A[q + nx] * (1 - b) + A[q + nx + 1] * b) * a) / 100;
@@ -52141,8 +52147,8 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
   // swiat/jama-ustna.js
   var { cos: cos4, sin: sin4, hypot: hypot4, min: min4, max: max4, exp: exp2, floor: floor4, PI: PI2, sqrt: sqrt4, abs: abs4 } = Math;
   var V = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
-  function buduj_sale(ru, D, fale, koniec) {
-    const m = siatka(D.sala), kol4 = m.pas(D.sala.k, 4), mix2 = m.pas(D.sala.m, 4), ss = new Float32Array(m.nv), os = new Float32Array(4 * m.nv), w = {}, p = V(), c = V();
+  function buduj_sale(ru, D2, fale, koniec) {
+    const m = siatka(D2.sala), kol4 = m.pas(D2.sala.k, 4), mix2 = m.pas(D2.sala.m, 4), ss = new Float32Array(m.nv), os = new Float32Array(4 * m.nv), w = {}, p = V(), c = V();
     let g0 = 60;
     const pr = [];
     for (let i = 0; i <= ru.sP + 6; i += 4) {
@@ -52208,14 +52214,14 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
       g.setIndex(new BufferAttribute(I2, 1));
       g.computeBoundingSphere();
       g.boundingSphere.radius += 4;
-      const me = new Mesh(g, materialSali({ fale, srodek: sr, koniec }));
-      me.position.copy(sr);
-      me.userData = { sr, siatka: m, kol: kol4, mix: mix2 };
-      return me;
+      const me2 = new Mesh(g, materialSali({ fale, srodek: sr, koniec }));
+      me2.position.copy(sr);
+      me2.userData = { sr, siatka: m, kol: kol4, mix: mix2 };
+      return me2;
     });
   }
-  function naglosnia(D) {
-    const m = siatka(D.naglosnia), g = new BufferGeometry(), sr = V(D.m, -111, 1427), po = m.p.slice(), n = m.nv, ko = new Uint8Array(4 * n), mi = new Uint8Array(4 * n);
+  function naglosnia(D2) {
+    const m = siatka(D2.naglosnia), g = new BufferGeometry(), sr = V(D2.m, -111, 1427), po = m.p.slice(), n = m.nv, ko = new Uint8Array(4 * n), mi = new Uint8Array(4 * n);
     for (let i = 0; i < n; i++) {
       po[3 * i] -= sr.x;
       po[3 * i + 1] -= sr.y;
@@ -52234,19 +52240,19 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
     g.setIndex(new BufferAttribute(m.ix, 1));
     g.computeBoundingSphere();
     g.boundingSphere.radius += 14;
-    const me = new Mesh(g, materialSali({ fale: [0, 1, 2, 3].map(() => new Vector4(-999, 1, 0, 0)), srodek: sr, nagl: true }));
-    me.position.copy(sr);
-    return me;
+    const me2 = new Mesh(g, materialSali({ fale: [0, 1, 2, 3].map(() => new Vector4(-999, 1, 0, 0)), srodek: sr, nagl: true }));
+    me2.position.copy(sr);
+    return me2;
   }
-  function zeby(D) {
-    const P2 = [], N5 = [], H2 = [], I2 = [], sr = V(D.m, -156, 1455);
-    for (const z of D.zeby) {
+  function zeby(D2) {
+    const P2 = [], N5 = [], H2 = [], I2 = [], sr = V(D2.m, -156, 1455);
+    for (const z of D2.zeby) {
       const m = siatka(z), h = m.pas(z.k, 2);
       for (const s of [1, -1]) {
         const b = P2.length / 3;
         for (let i = 0; i < m.nv; i++) {
           const x = m.p[3 * i];
-          P2.push((s > 0 ? x : 2 * D.m - x) - sr.x, m.p[3 * i + 1] - sr.y, m.p[3 * i + 2] - sr.z);
+          P2.push((s > 0 ? x : 2 * D2.m - x) - sr.x, m.p[3 * i + 1] - sr.y, m.p[3 * i + 2] - sr.z);
           N5.push(s * m.n[4 * i], m.n[4 * i + 1], m.n[4 * i + 2], 0);
           H2.push(h[2 * i], h[2 * i + 1]);
         }
@@ -52259,9 +52265,9 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
     g.setAttribute("aH", new BufferAttribute(new Uint8Array(H2), 2, true));
     g.setIndex(I2);
     g.computeBoundingSphere();
-    const me = new Mesh(g, materialSzkliwa());
-    me.position.copy(sr);
-    return me;
+    const me2 = new Mesh(g, materialSzkliwa());
+    me2.position.copy(sr);
+    return me2;
   }
   function toczona(pr, boki, falda = 0) {
     const p = [], n = [], ix = [];
@@ -52302,14 +52308,14 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
       o.a1.push(nn.x, nn.y, nn.z, h);
       o.a2.push(rn() * TAU, rn(), ao);
     };
-    for (const me of czesci) {
-      const g = me.geometry, po = g.attributes.position, no = g.attributes.normal, mi = g.attributes.aMix, kl = g.attributes.aKol, ix = g.index.array, sr = me.userData.sr;
+    for (const me2 of czesci) {
+      const g = me2.geometry, po = g.attributes.position, no = g.attributes.normal, mi = g.attributes.aMix, kl = g.attributes.aKol, ix = g.index.array, sr = me2.userData.sr;
       for (let i = 0; i < ix.length; i += 3) {
-        const [A, B2, C23] = [ix[i], ix[i + 1], ix[i + 2]], w = (mi.getX(A) + mi.getX(B2) + mi.getX(C23)) / 3;
+        const [A, B2, C24] = [ix[i], ix[i + 1], ix[i + 2]], w = (mi.getX(A) + mi.getX(B2) + mi.getX(C24)) / 3;
         if (w < 0.35) continue;
         a.fromBufferAttribute(po, A);
         b.fromBufferAttribute(po, B2);
-        c.fromBufferAttribute(po, C23);
+        c.fromBufferAttribute(po, C24);
         const F3 = q.copy(b).sub(a).cross(n.copy(c).sub(a)).length() / 2, ile = F3 * 3.3 * jakosc2 * w;
         for (let t = floor4(ile + rn()); t > 0; t--) {
           let u = rn(), v = rn();
@@ -52317,7 +52323,7 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
             u = 1 - u;
             v = 1 - v;
           }
-          const r = V().copy(a).addScaledVector(q.copy(b).sub(a), u).addScaledVector(q.copy(c).sub(a), v).add(sr), nn = V().fromBufferAttribute(no, A).lerp(V().fromBufferAttribute(no, B2), u).lerp(V().fromBufferAttribute(no, C23), v).normalize(), ao = cl((kl.getW(A) + kl.getW(B2)) / 2 * 1.3, 0.4, 1);
+          const r = V().copy(a).addScaledVector(q.copy(b).sub(a), u).addScaledVector(q.copy(c).sub(a), v).add(sr), nn = V().fromBufferAttribute(no, A).lerp(V().fromBufferAttribute(no, B2), u).lerp(V().fromBufferAttribute(no, C24), v).normalize(), ao = cl((kl.getW(A) + kl.getW(B2)) / 2 * 1.3, 0.4, 1);
           if (oko.some((o) => hypot4(r.x - o[0], r.y - o[1]) < o[6] + 1.55)) continue;
           const brzeg2 = abs4(r.x + 0.65) / 16, gz = 0.018 + 0.035 * gl(-146, -157, r.y) + 0.025 * gl(0.6, 1, brzeg2);
           if (rn() < gz && grzy.every((z) => z.distanceTo(r) > 1.9)) {
@@ -52340,21 +52346,21 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
         A.forEach((y, i) => x.setAttribute("aI" + i, y));
         x.boundingSphere = new Sphere(V(), pola[o.typ] * 0.8 + 2);
         return x;
-      }), me = new Mesh(gs[0], o.typ ? m2 : m1);
-      me.position.copy(o.sr);
-      me.userData = { ge: gs, ile: o.a1.length / 4, typ: o.typ, lod: o.typ ? [[4, 0, 1], [24, 1, 1]] : [[2.6, 0, 1], [7, 1, 1], [22, 2, 0.5]] };
-      out.push(me);
+      }), me2 = new Mesh(gs[0], o.typ ? m2 : m1);
+      me2.position.copy(o.sr);
+      me2.userData = { ge: gs, ile: o.a1.length / 4, typ: o.typ, lod: o.typ ? [[4, 0, 1], [24, 1, 1]] : [[2.6, 0, 1], [7, 1, 1], [22, 2, 0.5]] };
+      out.push(me2);
     }
     return out;
   }
-  function okolone(D) {
-    const P2 = [], N5 = [], K3 = [], M3 = [], I2 = [], boki = 64, q = new Quaternion(), v = V(), sr = V(D.m, -128, 1460), sl = [0.985, 0.5, 0.47], cien = [0.66, 0.2, 0.25], wal3 = [0.965, 0.46, 0.46];
-    for (const [x, y, z, nx, ny, nz, R2] of D.oko) {
+  function okolone(D2) {
+    const P2 = [], N5 = [], K3 = [], M3 = [], I2 = [], boki = 64, q = new Quaternion(), v = V(), sr = V(D2.m, -128, 1460), sl = [0.985, 0.5, 0.47], cien = [0.66, 0.2, 0.25], wal3 = [0.965, 0.46, 0.46];
+    for (const [x, y, z, nx, ny, nz, R2] of D2.oko) {
       q.setFromUnitVectors(V(0, 1, 0), V(nx, ny, nz));
-      const G3 = 0.38, pr = [[1e-3, 0.42], [R2 * 0.35, 0.47], [R2 * 0.68, 0.44], [R2 * 0.88, 0.3], [R2 * 0.97, 0.05], [R2 * 0.95, -0.45], [R2 * 0.86, -0.95], [R2 * 0.84, -1.22], [R2 + G3 * 0.35, -1.36], [R2 + G3 * 0.9, -1.22], [R2 + G3, -0.8], [R2 + G3 * 0.95, -0.25], [R2 + G3 * 1.15, 0.16], [R2 + G3 + 0.42, 0.3], [R2 + G3 + 0.85, 0.2], [R2 + G3 + 1.35, -0.12], [R2 + G3 + 1.7, -0.6]].reverse(), t = toczona(pr, boki, 0.012), b = P2.length / 3;
+      const G4 = 0.38, pr = [[1e-3, 0.42], [R2 * 0.35, 0.47], [R2 * 0.68, 0.44], [R2 * 0.88, 0.3], [R2 * 0.97, 0.05], [R2 * 0.95, -0.45], [R2 * 0.86, -0.95], [R2 * 0.84, -1.22], [R2 + G4 * 0.35, -1.36], [R2 + G4 * 0.9, -1.22], [R2 + G4, -0.8], [R2 + G4 * 0.95, -0.25], [R2 + G4 * 1.15, 0.16], [R2 + G4 + 0.42, 0.3], [R2 + G4 + 0.85, 0.2], [R2 + G4 + 1.35, -0.12], [R2 + G4 + 1.7, -0.6]].reverse(), t = toczona(pr, boki, 0.012), b = P2.length / 3;
       for (let i = 0; i < t.p.length; i += 3) {
         v.set(t.p[i], t.p[i + 1], t.p[i + 2]);
-        const h = v.y, r = hypot4(v.x, v.z), g2 = r < R2 * 0.99 ? sl : wal3, d = cl((0.1 - h) / 1.1), gr2 = r > R2 + G3 * 1.1 ? 1 : 0;
+        const h = v.y, r = hypot4(v.x, v.z), g2 = r < R2 * 0.99 ? sl : wal3, d = cl((0.1 - h) / 1.1), gr2 = r > R2 + G4 * 1.1 ? 1 : 0;
         const ka = Math.atan2(v.z, v.x);
         v.y += 0.05 * cos4(ka * 5 + Math.floor(i / 3 / boki) * 0.7) * (r > R2 * 0.3 && r < R2 * 0.9 ? 1 : 0);
         v.applyQuaternion(q);
@@ -52376,9 +52382,9 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
     g.setAttribute("aSs", new BufferAttribute(new Float32Array(P2.length / 3), 1));
     g.setIndex(I2);
     g.computeBoundingSphere();
-    const me = new Mesh(g, materialSali({ fale: [0, 1, 2, 3].map(() => new Vector4(-999, 1, 0, 0)), srodek: sr }));
-    me.position.copy(sr);
-    return me;
+    const me2 = new Mesh(g, materialSali({ fale: [0, 1, 2, 3].map(() => new Vector4(-999, 1, 0, 0)), srodek: sr }));
+    me2.position.copy(sr);
+    return me2;
   }
   var SLINA = { z: 1437.4, s0: 1.5, s1: 36 };
   var plyn = (ru) => {
@@ -52452,7 +52458,7 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
     return p < 1 ? sin4(PI2 * p) ** 0.6 : 0;
   } };
   function wytrysk(ru) {
-    const N5 = 34, g = new InstancedMesh(new IcosahedronGeometry(1, 2), new ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { ...W }, vertexShader: "varying vec3 vN,vP; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); gl_Position=projectionMatrix*viewMatrix*w; }", fragmentShader: "uniform vec3 uGora,uNieboG,uKolKlucz,uKlucz; varying vec3 vN,vP; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); float f=pow(1.-max(dot(N,V),0.),2.); float s=pow(max(dot(N,normalize(uKlucz+V)),0.),60.); gl_FragColor=vec4(uNieboG*(.75+.5*f)+uKolKlucz*s,.28+.6*f+s);\n#include <colorspace_fragment>\n}" }), N5), M3 = new Matrix4(), Q = new Quaternion(), p = V(), z = V();
+    const N5 = 34, g = new InstancedMesh(new IcosahedronGeometry(1, 2), new ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { ...W }, vertexShader: "varying vec3 vN,vP; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); gl_Position=projectionMatrix*viewMatrix*w; }", fragmentShader: "uniform vec3 uGora,uNieboG,uKolKlucz,uKlucz; varying vec3 vN,vP; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); float f=pow(1.-max(dot(N,V),0.),2.); float s=pow(max(dot(N,normalize(uKlucz+V)),0.),60.); gl_FragColor=vec4(uNieboG*(.75+.5*f)+uKolKlucz*s,.28+.6*f+s);\n#include <colorspace_fragment>\n}" }), N5), M3 = new Matrix4(), Q2 = new Quaternion(), p = V(), z = V();
     g.frustumCulled = false;
     g.renderOrder = 4;
     g.userData.krok = (t) => {
@@ -52462,7 +52468,7 @@ void main(){ float t=position.y; vec3 n=normalize(aI1.xyz); vec3 x=normalize(cro
       for (let i = 0; i < N5; i++) {
         const q = i * 0.618 % 1, st3 = i % 2 ? 1 : -1, t0 = q * 1, u = t % 6.5 - t0, zy = u > 0 && u < 1.25, s = WYTRYSK.s + u * (10.5 + 3 * (i * 0.37 % 1)), x = st3 * (2.3 + u * 1.6 * q), y0 = ru.y(WYTRYSK.s, st3 * 2.3), y = y0 + 34 * u - 25 * u * u + q * 0.8, r = zy ? (0.22 + 0.34 * (i * 0.23 % 1)) * min4(1, u * 8, (1.25 - u) * 6) : 1e-4;
         ru.xy(min4(s, 60), x, max4(y, zy ? ru.y(min4(s, 60), x) : y0), p);
-        g.setMatrixAt(i, M3.compose(p, Q, z.set(r, r, r)));
+        g.setMatrixAt(i, M3.compose(p, Q2, z.set(r, r, r)));
       }
       g.instanceMatrix.needsUpdate = true;
     };
@@ -52583,7 +52589,7 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
     },
     // u = ułamek długości przełyku (Junqueira 325–327; zwężenia: Bochenek)
     karty: [{ karta: "k-boch-zwezenie-gorne", mm: -3, x: 0 }, { karta: "k-boch-przelyk-szyjny", u: 0.035, x: -2 }, { karta: "k-przelyk-wejscie", u: 0.07, x: 2 }, { karta: "k-przelyk-faldy", u: 0.115, x: -2 }, { karta: "k-przelyk-nablonek", u: 0.16, x: 2 }, { karta: "k-przelyk-gruczoly", u: 0.2, x: -2 }, { karta: "k-boch-przelyk-piersiowy", u: 0.29, x: 0 }, { karta: "k-przelyk-polykanie", u: 0.355, x: 2 }, { karta: "k-boch-zwezenie-srodkowe", u: 0.425, x: 0 }, { karta: "k-boch-zwezenie-dolne", u: 0.885, x: 0 }, { karta: "k-d-tab-przelyk", u: 0.902, x: 2 }, { karta: "k-przelyk-refluks", u: 0.918, x: -2 }, { karta: "k-boch-przelyk-brzuszny", u: 0.936, x: 2 }, { karta: "k-przelyk-gruczoly-wpustowe", u: 0.952, x: -2 }, { karta: "k-wpust-granica", u: 0.9615, x: 2.2 }, { karta: "k-boch-wpust", u: 0.967, x: -2.4 }, { karta: "k-wpust-strefa", u: 0.9735, x: 2 }],
-    wejscia: [{ id: "gruczol-przelyku-gora", n: "uj\u015Bcie gruczo\u0142u prze\u0142ykowego", u: 0.215, th: 0.55, cel: "sciana-przelyku", miesnie: 0, przycisk: "Wejd\u017A w g\u0142\u0105b \u015Bciany" }, { id: "gruczol-przelyku-srodek", n: "uj\u015Bcie gruczo\u0142u prze\u0142ykowego", u: 0.52, th: -0.5, cel: "sciana-przelyku", miesnie: 1, przycisk: "Wejd\u017A w g\u0142\u0105b \u015Bciany" }, { id: "gruczol-przelyku-dol", n: "uj\u015Bcie gruczo\u0142u prze\u0142ykowego", u: 0.78, th: 0.5, cel: "sciana-przelyku", miesnie: 2, przycisk: "Wejd\u017A w g\u0142\u0105b \u015Bciany" }, { id: "gruczol-wpustu", n: "uj\u015Bcie gruczo\u0142u wpustowego", u: 0.9585, th: 0.5, cel: "gruczol", wariant: "wpust", przycisk: "Wskocz do gruczo\u0142u wpustowego" }],
+    wejscia: [{ id: "gruczol-przelyku-gora", n: "uj\u015Bcie gruczo\u0142u prze\u0142ykowego", u: 0.215, th: 0.55, cel: "sciana-przelyku", miesnie: 0, przycisk: "Wejd\u017A w g\u0142\u0105b \u015Bciany" }, { id: "gruczol-przelyku-srodek", n: "uj\u015Bcie gruczo\u0142u prze\u0142ykowego", u: 0.52, th: -0.5, cel: "sciana-przelyku", miesnie: 1, przycisk: "Wejd\u017A w g\u0142\u0105b \u015Bciany" }, { id: "gruczol-przelyku-dol", n: "uj\u015Bcie gruczo\u0142u prze\u0142ykowego", u: 0.78, th: 0.5, cel: "sciana-przelyku", miesnie: 2, przycisk: "Wejd\u017A w g\u0142\u0105b \u015Bciany" }, { id: "gruczol-wpustu", n: "uj\u015Bcie gruczo\u0142u wpustowego", u: 0.9585, th: 0.5, cel: "gruczol", wariant: "wpust", ds: -6, przycisk: "Wskocz do gruczo\u0142u wpustowego" }],
     ruch: { okres: 9, predkosc: 11, wpust: { okres: 9, otwarty: [0.44, 0.8] } }
   };
 
@@ -52591,19 +52597,19 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
   var { min: min6, max: max6, abs: abs6, hypot: hypot5, exp: exp4, PI: PI3, sin: sin6, cos: cos6, floor: floor5 } = Math;
   var V2 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   function gora({ tor, przelykTor, jakosc: jakosc2 = 1 }) {
-    const D = tor.sala, ru = ruraGory(przelykTor);
-    podepnij(ru, D);
+    const D2 = tor.sala, ru = ruraGory(przelykTor);
+    podepnij(ru, D2);
     const L4 = ru.L, sP2 = ru.sP, sZ = sP2 - 7, sW = L4 - 9, g = new Group();
     const K3 = [{ id: "jama-ustna", n: jama_ustna_default.n, k: jama_ustna_default, s0: 0, s1: 79 }, { id: "gardlo", n: gardlo_default.n, k: gardlo_default, s0: 79, s1: sZ }, { id: "przelyk", n: przelyk_default.n, k: przelyk_default, s0: sZ, s1: L4 }], ix = (s) => s >= K3[2].s0 ? 2 : s >= K3[1].s0 ? 1 : 0;
-    const sala = buduj_sale(ru, D, ru.fale, sP2 + 1.8);
+    const sala = buduj_sale(ru, D2, ru.fale, sP2 + 1.8);
     sala.forEach((m) => g.add(m));
-    const zb = zeby(D);
+    const zb = zeby(D2);
     g.add(zb);
-    const na2 = naglosnia(D);
+    const na2 = naglosnia(D2);
     g.add(na2);
-    const ok2 = okolone(D);
+    const ok2 = okolone(D2);
     g.add(ok2);
-    const br = brodawki(sala.slice(0, 2), D.oko, jakosc2);
+    const br = brodawki(sala.slice(0, 2), D2.oko, jakosc2);
     br.forEach((m) => g.add(m));
     const jez = jeziorko(ru);
     g.add(jez);
@@ -52623,7 +52629,7 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
       }
       return ru.gdzie(p, b, {});
     };
-    const okS = D.oko.map((o3) => ({ ...wOs(V2(o3[0], o3[1], o3[2])), R: o3[6] }));
+    const okS = D2.oko.map((o3) => ({ ...wOs(V2(o3[0], o3[1], o3[2])), R: o3[6] }));
     ru.dodatki.push((s, x) => {
       for (const o3 of okS) {
         const d = hypot5(s - o3.s, x - o3.x);
@@ -52666,12 +52672,12 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
     const wP = (p) => {
       const w = wOs(p);
       return { s: w.s, x: w.x, y: w.y, p };
-    }, o12 = D.oko[1], kr5 = D.krypty.map((p) => V2(D.m + p[0], p[1], p[2])).sort((a, b) => abs6(a.z - 1455) + abs6(a.y + 111) - abs6(b.z - 1455) - abs6(b.y + 111))[0], wO = V2(o12[3], o12[4], o12[5]), nK = (() => {
-      const [C23, u, w, q] = D.mig.map((a) => V2(...a)), d = V2(kr5.x - D.m, kr5.y, kr5.z).sub(C23);
+    }, o12 = D2.oko[1], kr5 = D2.krypty.map((p) => V2(D2.m + p[0], p[1], p[2])).sort((a, b) => abs6(a.z - 1455) + abs6(a.y + 111) - abs6(b.z - 1455) - abs6(b.y + 111))[0], wO = V2(o12[3], o12[4], o12[5]), nK = (() => {
+      const [C24, u, w, q] = D2.mig.map((a) => V2(...a)), d = V2(kr5.x - D2.m, kr5.y, kr5.z).sub(C24);
       return u.clone().multiplyScalar(d.dot(u) / 92).addScaledVector(w, d.dot(w) / 24).addScaledVector(q, d.dot(q) / 27).normalize();
     })();
     const wZ = (() => {
-      const z = siatka(D.zeby.find((q) => q.id == "dm1")), h = z.pas(D.zeby.find((q) => q.id == "dm1").k, 2);
+      const z = siatka(D2.zeby.find((q) => q.id == "dm1")), h = z.pas(D2.zeby.find((q) => q.id == "dm1").k, 2);
       let b = 0, bd = -1e9;
       const c = V2();
       let n = 0;
@@ -52704,8 +52710,8 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
     })();
     const wejscia = [{ id: "szczelina", n: "szczelina dzi\u0105s\u0142owa", cel: "wnetrze-zeba", przycisk: "Wci\u015Bnij si\u0119 pod dzi\u0105s\u0142o", zasieg: 3.2, blask: 0.7, os: V2(0.62, 0.05, 0.78).normalize(), kx: 1.1, ...wP(wZ) }, { id: "rowek", n: "rowek brodawki okolonej", cel: "kubek-smakowy", przycisk: "Wskocz w rowek brodawki", zasieg: 2.4, blask: 0.42, os: wO, ...wP(V2(o12[0], o12[1] - o12[6] - 0.2, o12[2] - 0.1)), brodawka: o12 }, { id: "krypta", n: "krypta migda\u0142ka", cel: "krypta-migdalka", przycisk: "Wejd\u017A do krypty", zasieg: 3.4, blask: 0.8, os: nK, ...wP(kr5) }, ...przelyk_default.wejscia.map((w) => ({ ...w, s: lerp2(sP2, L4, w.u) }))];
     const o = { id: "gora", glowny: true, barwa: (s, th, i, k, m) => przelyk_default.barwa(s, th, i, k, m, cx(s)), zasiegKart: 17, ru, g, K: K3, sP: sP2, sZ, sW, L: L4, karty, wejscia, kawalki: kaw, buduj, mat: [sala[0].material, mP], korzen: { poz: V2(), q: new Quaternion(), skala: 1 }, kraina: (s) => K3[ix(s)], czesci: { sala, zb, na: na2, ok: ok2, br, jez, st: st3 }, wOs, stan: { otw: 0, wpust: 0, fala: 0 } };
-    o.rytm = (S, G3, dt) => {
-      const f2 = ru.fale, s = G3.sw == o ? o.sKot = G3.s : o.sKot ?? L4, q = gardlo_default.stan(S.t);
+    o.rytm = (S, G4, dt) => {
+      const f2 = ru.fale, s = G4.sw == o ? o.sKot = G4.s : o.sKot ?? L4, q = gardlo_default.stan(S.t);
       gardlo_default.zastosuj(q, dt || 1);
       o.stan.otw = q.otw;
       const T = przelyk_default.ruch, od2 = 78, x0 = sZ - od2 + S.t * T.predkosc % od2, n = floor5((s - x0) / od2), fa = (x) => 0.6 * gl(sZ + 4, sZ + 16, x) * gl(sW + 2, sW - 8, x);
@@ -52732,35 +52738,35 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
       f2[2].set(...dol3 ? zd : zg);
       f2[3].set(...dol3 ? zg : zd);
       const k = ru.skala(cl(s, 0, L4));
-      stan2.uZw.value.set(s, 7.5 * k, 6.2 * k, 0.93 * gl(sP2 - 4, sP2 + 12, s < sP2 - 10 ? sP2 - 4 : 1e3));
+      stan2.uZw.value.set(s, 8 * k, 9.5 * k, 0.93 * gl(sP2 - 4, sP2 + 12, s < sP2 - 10 ? sP2 - 4 : 1e3));
       const a = S.t * 1.15 % 1, t = exp4(-(((a - 0.12) / 0.07) ** 2)) + 0.45 * exp4(-(((a - 0.36) / 0.08) ** 2));
       stan2.uPuls.value.set(lerp2(sP2, L4, 0.43), 1 / 9, 0.06 + 0.2 * t, 2.6);
     };
-    o.pchnij = (G3, S, dt) => {
+    o.pchnij = (G4, S, dt) => {
       S.naFali = 0;
       let p = 0;
       {
         const m = WYTRYSK.moc(S.t);
-        if (m > 0.5 && abs6(G3.s - WYTRYSK.s) < 3.2 && abs6(G3.x) < 5 && G3.ziemia && !(S.lot > S.t)) {
-          G3.vy = 13;
-          G3.ziemia = false;
-          G3.radosc = 1;
+        if (m > 0.5 && abs6(G4.s - WYTRYSK.s) < 3.2 && abs6(G4.x) < 5 && G4.ziemia && !(S.lot > S.t)) {
+          G4.vy = 13;
+          G4.ziemia = false;
+          G4.radosc = 1;
           S.lot = S.t + 1.3;
         }
         if (S.lot > S.t) p = 3.4;
       }
-      const f2 = ru.fale, k = G3.k;
-      if (G3.s < K3[1].s0) return p;
-      if (G3.s < sZ + 6) {
-        const q = gardlo_default.stan(S.t), d = G3.s - f2[0].x;
+      const f2 = ru.fale, k = G4.k;
+      if (G4.s < K3[1].s0) return p;
+      if (G4.s < sZ + 6) {
+        const q = gardlo_default.stan(S.t), d = G4.s - f2[0].x;
         if (q.fala > 0 && q.fala < 1 && d > -4 && d < 20) p = 26 / k * gl(-4, 3, d) * gl(20, 10, d) * 0.55;
-        if (q.otw > 0.6 && G3.s > sZ - 16 && G3.s < sZ + 8) p = max6(p, 7);
-        if (G3.vs < -0.5 && G3.s > sZ - 22) p = min6(p, 0.7);
-        if (G3.ziemia && G3.y < -12.5 && abs6(G3.x) < 6 && G3.s > 108) {
-          G3.vy = 15;
-          G3.vs = -5;
-          G3.ziemia = false;
-          G3.zdziw = 1;
+        if (q.otw > 0.6 && G4.s > sZ - 16 && G4.s < sZ + 8) p = max6(p, 7);
+        if (G4.vs < -0.5 && G4.s > sZ - 22) p = min6(p, 0.7);
+        if (G4.ziemia && G4.y < -12.5 && abs6(G4.x) < 6 && G4.s > 108) {
+          G4.vy = 15;
+          G4.vs = -5;
+          G4.ziemia = false;
+          G4.zdziw = 1;
           S.kaszel = 0.7;
           o.kaszel?.();
         }
@@ -52768,19 +52774,19 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
           S.kaszel -= dt;
           p = -6;
         }
-      } else if (G3.s >= sZ + 6) for (const w of [f2[0], f2[1]]) {
-        const d = (G3.s - w.x) * w.y;
+      } else if (G4.s >= sZ + 6) for (const w of [f2[0], f2[1]]) {
+        const d = (G4.s - w.x) * w.y;
         if (w.z > 0.1 && d > -0.6 && d < 2) p = max6(p, przelyk_default.ruch.predkosc / k * 1.12 * gl(-0.6, 0.2, d) * gl(2, 1.1, d) * w.z / 0.6);
       }
-      if (G3.vs < -0.5) p = min6(p, 1.1);
+      if (G4.vs < -0.5) p = min6(p, 1.1);
       return p;
     };
     const vA = V2(), zas_ = new Frustum();
     o.rysuj = (e2) => {
       MM.value = e2.kw;
-      const wys = e2.mik, vid = (me, dod2 = 0) => {
-        const b = me.geometry.boundingSphere;
-        return vA.copy(b.center).add(me.position).sub(e2.poz).divideScalar(e2.kw).sub(e2.kam).length() - b.radius / e2.kw < e2.zas + dod2;
+      const wys = e2.mik, vid = (me2, dod2 = 0) => {
+        const b = me2.geometry.boundingSphere;
+        return vA.copy(b.center).add(me2.position).sub(e2.poz).divideScalar(e2.kw).sub(e2.kam).length() - b.radius / e2.kw < e2.zas + dod2;
       }, sy = e2.g.sw == o ? e2.g.s : e2.s ?? o.sKot ?? 0;
       o.zwolniony = false;
       const wg = sy < sP2 + 26;
@@ -53039,16 +53045,16 @@ float zwoj(float s, float th, out vec2 d){ float x=s-uZw.x, o=x<0.?smoothstep(uZ
     }
     return true;
   }
-  function siatkaPozniej(me, f2) {
+  function siatkaPozniej(me2, f2) {
     pozniej(function* () {
       let g = f2();
       if (g?.next) g = yield* g;
-      me.geometry.dispose();
-      me.geometry = g;
-      if (g.userData?.c) me.position.copy(g.userData.c);
-      me.userData.jest = true;
+      me2.geometry.dispose();
+      me2.geometry = g;
+      if (g.userData?.c) me2.position.copy(g.userData.c);
+      me2.userData.jest = true;
     });
-    return me;
+    return me2;
   }
   var pusta = (mat6) => new Mesh(new BufferGeometry(), mat6);
   function siatkiRury(ru, mat6, ile, gest, ln, barwa2, jak = 1) {
@@ -53190,21 +53196,21 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     return g;
   };
   function kule(lista2, o = {}) {
-    const kul = kwadrat(), n = lista2.length, C23 = new Float32Array(3 * n), J = new Float32Array(3 * n), D = new Float32Array(4 * n), M3 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), rn = ziarno(o.los || 5);
+    const kul = kwadrat(), n = lista2.length, C24 = new Float32Array(3 * n), J = new Float32Array(3 * n), D2 = new Float32Array(4 * n), M3 = new Matrix4(), Q2 = new Quaternion(), E2 = new Euler(), rn = ziarno(o.los || 5);
     const im = new InstancedMesh(kul, o.mat || materialKul(o), n);
     lista2.forEach((k, i) => {
       const t = { ...KOMORKI[k.t], ...k.inne || {} }, c = barwa(t.c), j = barwa(t.j), ja = 0.9 + 0.2 * rn();
-      C23.set(c.map((x) => x * ja), 3 * i);
+      C24.set(c.map((x) => x * ja), 3 * i);
       J.set(j, 3 * i);
-      D.set([rn(), t.rj, t.zi, t.prz ?? 0.08], 4 * i);
-      if (k.q) Q.copy(k.q);
-      else Q.setFromEuler(E2.set(rn() * TAU, rn() * TAU, 0));
-      M3.compose(k.p, Q, new Vector3(k.r * (k.sp?.[0] ?? 1), k.r * (k.sp?.[1] ?? 1), k.r * (k.sp?.[2] ?? 1)));
+      D2.set([rn(), t.rj, t.zi, t.prz ?? 0.08], 4 * i);
+      if (k.q) Q2.copy(k.q);
+      else Q2.setFromEuler(E2.set(rn() * TAU, rn() * TAU, 0));
+      M3.compose(k.p, Q2, new Vector3(k.r * (k.sp?.[0] ?? 1), k.r * (k.sp?.[1] ?? 1), k.r * (k.sp?.[2] ?? 1)));
       im.setMatrixAt(i, M3);
     });
-    kul.setAttribute("aC", new InstancedBufferAttribute(C23, 3));
+    kul.setAttribute("aC", new InstancedBufferAttribute(C24, 3));
     kul.setAttribute("aJ", new InstancedBufferAttribute(J, 3));
-    kul.setAttribute("aD", new InstancedBufferAttribute(D, 4));
+    kul.setAttribute("aD", new InstancedBufferAttribute(D2, 4));
     im.computeBoundingSphere();
     im.instanceMatrix.needsUpdate = true;
     return im;
@@ -53222,9 +53228,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return siatkaPozniej(pusta(materialRurek(zm)), () => this.ksztalt());
     }
     *ksztalt() {
-      const { G: G3 } = this;
+      const { G: G4 } = this;
       let nv = 0, ni = 0;
-      for (const g of G3) {
+      for (const g of G4) {
         nv += (g.seg + 1) * (g.boki + 1);
         ni += g.seg * g.boki * 6;
       }
@@ -53232,7 +53238,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       let q = 0, z = 0;
       const v = v33(), n = v33(), b = v33();
       let nr2 = 0;
-      for (const g of G3) {
+      for (const g of G4) {
         if (++nr2 % 2 == 0) yield;
         const c = new CatmullRomCurve3(g.P), F3 = c.computeFrenetFrames(g.seg), L4 = c.getLength(), b0 = q;
         for (let i = 0; i <= g.seg; i++) {
@@ -53285,12 +53291,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     return g;
   }
   function kolumna(x, z, pr, o = {}) {
-    const M3 = o.boki || 40, Z4 = o.pietra || 30, N5 = (Z4 + 1) * (M3 + 1), po = new Float32Array(3 * N5), no = new Float32Array(3 * N5), ta = new Float32Array(4 * N5), uv = new Float32Array(3 * N5), os = new Float32Array(4 * N5), ba = new Float32Array(4 * N5), mi = new Float32Array(4 * N5), ix = [], n = v33();
-    const G3 = o.wyp || (() => 0);
-    for (let i = 0; i <= Z4; i++) {
-      const t = i / Z4, a = pr(max9(0, t - 0.01)), b = pr(min9(1, t + 0.01)), [R2, H2] = pr(t);
+    const M3 = o.boki || 40, Z5 = o.pietra || 30, N5 = (Z5 + 1) * (M3 + 1), po = new Float32Array(3 * N5), no = new Float32Array(3 * N5), ta = new Float32Array(4 * N5), uv = new Float32Array(3 * N5), os = new Float32Array(4 * N5), ba = new Float32Array(4 * N5), mi = new Float32Array(4 * N5), ix = [], n = v33();
+    const G4 = o.wyp || (() => 0);
+    for (let i = 0; i <= Z5; i++) {
+      const t = i / Z5, a = pr(max9(0, t - 0.01)), b = pr(min9(1, t + 0.01)), [R2, H2] = pr(t);
       for (let j = 0; j <= M3; j++) {
-        const f2 = j / M3 * TAU, c = cos10(f2), s = sin9(f2), q = i * (M3 + 1) + j, Ro = o.obwod || TAU * R2, w = o.plaska ? o.wypP ? o.wypP(c * R2, s * R2) : 0 : G3(H2, j / M3 * (o.kaf || 72));
+        const f2 = j / M3 * TAU, c = cos10(f2), s = sin9(f2), q = i * (M3 + 1) + j, Ro = o.obwod || TAU * R2, w = o.plaska ? o.wypP ? o.wypP(c * R2, s * R2) : 0 : G4(H2, j / M3 * (o.kaf || 72));
         po.set([x + c * (R2 + w), H2, z + s * (R2 + w)], 3 * q);
         const dR = b[0] - a[0], dH = b[1] - a[1];
         n.set(c * dH, -dR, s * dH).normalize();
@@ -53302,7 +53308,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const g = o.cien ? o.cien(t, H2) : 1;
         ba.set([g, g, g, 1], 4 * q);
         mi.set([0, g, 0.7, 0], 4 * q);
-        if (i < Z4 && j < M3) {
+        if (i < Z5 && j < M3) {
           const e2 = q, d = q + M3 + 1;
           ix.push(e2, d, e2 + 1, e2 + 1, d, d + 1);
         }
@@ -53379,11 +53385,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     return o;
   }
   function lata(o) {
-    const { D, R: R2 = 62, jak = 1, kaf = 18, kopula: kopula2 = 0, wejR = 4.35, gleb = 7.5 } = o, K3 = o.kol || [], wys = (x, z) => {
+    const { D: D2, R: R2 = 62, jak = 1, kaf = 18, kopula: kopula2 = 0, wejR = 4.35, gleb = 7.5 } = o, K3 = o.kol || [], wys = (x, z) => {
       const q = hypot8(x, z);
       let h = (o.baza ?? 1.5) + 0.8 * szum(x / 11 + 9, z / 11 + 9) * (o.fal ?? 1) - kopula2 * q * q;
-      for (let i = 0; i < D.length; i++) {
-        const d = hypot8(D[i][0] - x, D[i][1] - z), r = D[i][2];
+      for (let i = 0; i < D2.length; i++) {
+        const d = hypot8(D2[i][0] - x, D2[i][1] - z), r = D2[i][2];
         if (d < r * 2.6) {
           const t = d / r;
           h += (o.wal ?? 0.9) * exp9(-(((t - 1.55) / 0.5) ** 2)) - (i ? gleb : 9) * (1 - gl(0.55, 1.28, t));
@@ -53456,7 +53462,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     return g;
   }
   function krople(ru, zrodla, o = {}) {
-    const n = zrodla.length, r02 = o.r || 0.5, rn = ziarno(17), F3 = zrodla.map(() => [rn(), 0.75 + rn() * 0.5, rn()]), im = kule(zrodla.map(() => ({ t: o.t || "sluz", p: V3(), r: 1 })), { szcz: 2, falista: 0.09, przezr: true, alfaF: "(.26+.60*pow(fr,1.6))", jadro: "a=mix(a,vC,.7);" }), M3 = new Matrix4(), Q = new Quaternion(), p = V3(), z = V3();
+    const n = zrodla.length, r02 = o.r || 0.5, rn = ziarno(17), F3 = zrodla.map(() => [rn(), 0.75 + rn() * 0.5, rn()]), im = kule(zrodla.map(() => ({ t: o.t || "sluz", p: V3(), r: 1 })), { szcz: 2, falista: 0.09, przezr: true, alfaF: "(.26+.60*pow(fr,1.6))", jadro: "a=mix(a,vC,.7);" }), M3 = new Matrix4(), Q2 = new Quaternion(), p = V3(), z = V3();
     im.frustumCulled = false;
     im.renderOrder = 2;
     const T = o.T || 7, od2 = o.odplyw || 9;
@@ -53465,7 +53471,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const q = zrodla[i], f2 = (t / T * F3[i][1] + F3[i][0]) % 1, w = gl(0, 0.3, f2), l = gl(0.3, 1, f2), s = q.s - l * l * od2 * (o.kier ?? 1), R2 = ru.R0(max10(0.5, min10(ru.L - 0.5, s)), q.th), h = lerp2(0 + 0.55 * w * r02, R2 * 0.55, l * (1 - 0.3 * F3[i][2]));
         ru.punkt(max10(0.1, min10(ru.L - 0.1, s)), q.th + l * (F3[i][2] - 0.5) * 1.6, R2 - h, p);
         const e2 = r02 * (0.75 + 0.5 * F3[i][2]) * w * (1 - gl(0.82, 1, f2));
-        M3.compose(p, Q, z.set(e2, e2, e2));
+        M3.compose(p, Q2, z.set(e2, e2, e2));
         im.setMatrixAt(i, M3);
       }
       im.instanceMatrix.needsUpdate = true;
@@ -53489,10 +53495,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var probki = (P2, R2, a, b) => {
     const L4 = [0];
     for (let i = 1; i < P2.length; i++) L4.push(L4[i - 1] + hypot9(...P2[i].map((x, k) => x - P2[i - 1][k])));
-    const D = L4[L4.length - 1], n = max11(2, round3((b - a) * D / 2)), o = [], r = [];
+    const D2 = L4[L4.length - 1], n = max11(2, round3((b - a) * D2 / 2)), o = [], r = [];
     let j = 0;
     for (let i = 0; i <= n; i++) {
-      const s = (a + (b - a) * i / n) * D;
+      const s = (a + (b - a) * i / n) * D2;
       while (j < P2.length - 2 && L4[j + 1] < s) j++;
       const t = cl((s - L4[j]) / (L4[j + 1] - L4[j]));
       o.push(P2[j].map((x, k) => lerp2(x, P2[j + 1][k], t)));
@@ -53596,7 +53602,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       c.roz = [];
       yield;
       for (const z of q.k.rozsiew || []) {
-        const M3 = kosm[z.typ] ||= { mat: z.material({ fale: ru.fale, w: ctx[c.i], K: K3 }), opis: telefon && z.lodTel || z.lod, lod: (telefon && z.lodTel || z.lod).map((l) => l[2]()) }, rn = ziarno(c.los), S = z.sektory || 4, A = ge.attributes, P2 = A.position.array, N5 = A.normal.array, O = A.aOs.array, Q = A.aUv.array, X = A.aMix.array, W2 = ge.userData.S.length, m1 = P2.length / 3 / W2, M_ = m1 - 1, u = V4(), v = V4(), d1 = V4(), d2 = V4(), nn = V4(), nr2 = V4(), kk = ru.skala((c.a + c.b) / 2);
+        const M3 = kosm[z.typ] ||= { mat: z.material({ fale: ru.fale, w: ctx[c.i], K: K3 }), opis: telefon && z.lodTel || z.lod, lod: (telefon && z.lodTel || z.lod).map((l) => l[2]()) }, rn = ziarno(c.los), S = z.sektory || 4, A = ge.attributes, P2 = A.position.array, N5 = A.normal.array, O = A.aOs.array, Q2 = A.aUv.array, X = A.aMix.array, W2 = ge.userData.S.length, m1 = P2.length / 3 / W2, M_ = m1 - 1, u = V4(), v = V4(), d1 = V4(), d2 = V4(), nn = V4(), nr2 = V4(), kk = ru.skala((c.a + c.b) / 2);
         for (let e2 = 0; e2 < S; e2++) {
           const j0 = floor9(e2 * M_ / S), j1 = floor9((e2 + 1) * M_ / S), a0 = [], a1 = [], a2 = [], a3 = [], ce = V4();
           {
@@ -53615,8 +53621,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
               zapas += min11(pole2, 1.2) * z.gestosc * lerp2(0.6, 1, jakosc2) * (telefon ? 0.86 : 1);
               while (zapas >= 1) {
                 zapas--;
-                const x = z.rowno ? 0.5 + (rn() - 0.5) * z.rowno : rn(), y = z.rowno ? 0.5 + (rn() - 0.5) * z.rowno : rn(), wa = (1 - x) * (1 - y), wb = x * (1 - y), wc = (1 - x) * y, wd = x * y, mi = (T, s2, o_) => T[s2 * a + o_] * wa + T[s2 * b + o_] * wb + T[s2 * c_ + o_] * wc + T[s2 * d + o_] * wd, s = mi(Q, 3, 2), th = (j + x) / M_ * TAU - PI7, los = rn(), f2 = z.filtr(s, th, cx(c.i, s));
-                if (los > f2) continue;
+                const x = z.rowno ? 0.5 + (rn() - 0.5) * z.rowno : rn(), y = z.rowno ? 0.5 + (rn() - 0.5) * z.rowno : rn(), wa = (1 - x) * (1 - y), wb = x * (1 - y), wc = (1 - x) * y, wd = x * y, mi = (T, s2, o_) => T[s2 * a + o_] * wa + T[s2 * b + o_] * wb + T[s2 * c_ + o_] * wc + T[s2 * d + o_] * wd, s = mi(Q2, 3, 2), th = (j + x) / M_ * TAU - PI7, los2 = rn(), f2 = z.filtr(s, th, cx(c.i, s));
+                if (los2 > f2) continue;
                 u.set(mi(P2, 3, 0), mi(P2, 3, 1), mi(P2, 3, 2));
                 nn.set(mi(N5, 4, 0), mi(N5, 4, 1), mi(N5, 4, 2)).normalize();
                 nr2.set(mi(O, 4, 0), mi(O, 4, 1), mi(O, 4, 2));
@@ -53641,8 +53647,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
               per[i] = per[j];
               per[j] = t;
             }
-            const mk = (T, C23, nor) => {
-              const t = new C23(4 * n_);
+            const mk = (T, C24, nor) => {
+              const t = new C24(4 * n_);
               for (let i = 0; i < n_; i++) for (let y = 0; y < 4; y++) t[4 * i + y] = T[4 * per[i] + y];
               return new InstancedBufferAttribute(t, 4, nor);
             }, B2 = [mk(a0, Float32Array), mk(a1, Float32Array), mk(a2, Float32Array), mk(a3, Int8Array, true)], kula2 = new Sphere(V4(), sqrt7(rad) + kk);
@@ -53654,11 +53660,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
               B2.forEach((y, i) => x.setAttribute("aI" + i, y));
               x.boundingSphere = kula2;
               return x;
-            }), me = new Mesh(gg[0], M3.mat);
-            me.position.copy(ce).add(c.c);
-            me.visible = false;
-            g.add(me);
-            c.roz.push({ me, ge: gg, ile: n_, m: M3.mat, t: M3.mat.userData.tarcza, lod: M3.opis, ce: me.position, rad: sqrt7(rad) });
+            }), me2 = new Mesh(gg[0], M3.mat);
+            me2.position.copy(ce).add(c.c);
+            me2.visible = false;
+            g.add(me2);
+            c.roz.push({ me: me2, ge: gg, ile: n_, m: M3.mat, t: M3.mat.userData.tarcza, lod: M3.opis, ce: me2.position, rad: sqrt7(rad) });
           }
           yield;
         }
@@ -53780,13 +53786,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       for (const c of ciecze) c.m.visible = s > c.s0 - 60 && s < c.s1 + 60;
       for (const d of dod2) d.rysuj?.(e2, s);
     };
-    sw.rytm = (S, G3, dt) => {
-      o.rytm?.(S, G3, dt, sw);
-      for (const d of dod2) d.rytm?.(S, G3, dt);
+    sw.rytm = (S, G4, dt) => {
+      o.rytm?.(S, G4, dt, sw);
+      for (const d of dod2) d.rytm?.(S, G4, dt);
     };
-    sw.pchnij = (G3, S, dt) => {
-      let p = o.pchnij ? o.pchnij(G3, S, dt, sw) : 0;
-      for (const d of dod2) if (d.pchnij) p += d.pchnij(G3, S, dt);
+    sw.pchnij = (G4, S, dt) => {
+      let p = o.pchnij ? o.pchnij(G4, S, dt, sw) : 0;
+      for (const d of dod2) if (d.pchnij) p += d.pchnij(G4, S, dt);
       return p;
     };
     const mm2 = (q, x) => x.s ?? (x.mm != null ? q.s0 + x.mm : lerp2(q.s0, q.s1, x.u));
@@ -53858,21 +53864,21 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       } }), L4 = ru.L;
       const mat6 = materialKom({ typy: TYPY, kafel: KAF, obwod: KAF, mnoz: `vUv.z<38.?1.:3.`, koncowka: ru.koncowka });
       siatki(ru, mat6, 6, 0.3, 116, null, jak).forEach((m) => g.add(m));
-      const r = ziarno(3), D = [[0, 0, 4.7]], K3 = [[-36, 22, 17, 92], [28, 36, 18, 100], [46, -14, 16.5, 86], [0, -48, 17.5, 96], [-48, -22, 16, 84], [-6, 64, 17, 90], [68, 28, 16.5, 94], [44, -62, 17, 92], [-40, -64, 16.5, 94], [-74, 30, 16, 88]];
-      for (let i = 0; i < 700 && D.length < 18; i++) {
+      const r = ziarno(3), D2 = [[0, 0, 4.7]], K3 = [[-36, 22, 17, 92], [28, 36, 18, 100], [46, -14, 16.5, 86], [0, -48, 17.5, 96], [-48, -22, 16, 84], [-6, 64, 17, 90], [68, 28, 16.5, 94], [44, -62, 17, 92], [-40, -64, 16.5, 94], [-74, 30, 16, 88]];
+      for (let i = 0; i < 700 && D2.length < 18; i++) {
         const a = r() * TAU, q = sqrt8(r()) * 70, x = cos13(a) * q, z = sin12(a) * q;
-        if (D.every((d) => hypot10(d[0] - x, d[1] - z) > 15) && K3.every((k) => hypot10(k[0] - x, k[1] - z) > k[2] + 6.5)) D.push([x, z, 3.7 + r()]);
+        if (D2.every((d) => hypot10(d[0] - x, d[1] - z) > 15) && K3.every((k) => hypot10(k[0] - x, k[1] - z) > k[2] + 6.5)) D2.push([x, z, 3.7 + r()]);
       }
-      const la = lata({ D, kol: K3, R: 104, jak, typy: TNAB, brzeg: brzeg(w), zanik: [66, 96] });
+      const la = lata({ D: D2, kol: K3, R: 104, jak, typy: TNAB, brzeg: brzeg(w), zanik: [66, 96] });
       g.add(la);
-      const G3 = new Rurki(jak);
+      const G4 = new Rurki(jak);
       for (let i = 0; i < 5; i++) {
         const s = 15.5 + i * 1.7, o = [];
         for (let j = 0; j <= 14; j++) o.push(ru.punkt(s + 0.25 * sin12(j + i), 1.1 + j / 14 * (TAU - 2.2), ru.R0(s, PI8) * 0.97));
-        G3.dodaj(o, 0.24, 4, i % 2 ? "#e77a70" : "#f0908a", { boki: 7, seg: 40, f: (t) => 0.3 + 0.7 * pow4(sin12(PI8 * t), 0.5) });
+        G4.dodaj(o, 0.24, 4, i % 2 ? "#e77a70" : "#f0908a", { boki: 7, seg: 40, f: (t) => 0.3 + 0.7 * pow4(sin12(PI8 * t), 0.5) });
       }
       const uS = { value: 0 };
-      g.add(G3.siatka({ skurcz: uS }));
+      g.add(G4.siatka({ skurcz: uS }));
       const zr = GR2.map((q) => ({ s: q.s, th: q.th })).concat(srodki(ru, KAF, (s, id) => id > 0.8 && s > 3 && s < 13)), sl = krople(ru, zr.slice(0, 34), { r: 1.05, T: 8, odplyw: 20 });
       g.add(sl);
       return { ru, g, mat: mat6, kraina: (s) => ({ n: s < 13 ? "Krypta dwunastnicy" : s < sP ? "Przew\xF3d gruczo\u0142u dwunastniczego" : "P\u0142acik gruczo\u0142u dwunastniczego (Brunnera)", k: this }), karty: [{ karta: "k-jc-brunner", s: 40, th: -0.5 }], wejscia: [], zapis: [{ s: 6, th: 0 }], rytm(S) {
@@ -54030,14 +54036,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       im.renderOrder = 2;
       im.frustumCulled = false;
       g.add(im);
-      const M3 = new Matrix4(), Q = new Quaternion(), p = new Vector3(), z = new Vector3();
+      const M3 = new Matrix4(), Q2 = new Quaternion(), p = new Vector3(), z = new Vector3();
       return { rysuj(e2, s) {
         im.visible = abs12(s - s0) < 75 && !e2.mik;
         if (!im.visible) return;
         const t = e2.S.t;
         L4.forEach((k, i) => {
           ru.punkt(k.s + 0.8 * sin13(t * 0.3 + k.f), k.th, max13(1, ru.R0(k.s, k.th) - k.h - 0.4 * sin13(t * 0.5 + k.f * 2)), p);
-          M3.compose(p, Q, z.setScalar(k.r * (1 + 0.04 * sin13(t * 1.7 + k.f))));
+          M3.compose(p, Q2, z.setScalar(k.r * (1 + 0.04 * sin13(t * 1.7 + k.f))));
           im.setMatrixAt(i, M3);
         });
         im.instanceMatrix.needsUpdate = true;
@@ -54116,13 +54122,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function zoladek(tz, trasa) {
     const T = Object.fromEntries(tz.tory.map((t) => [t.id, t])), pkt = (id) => {
       for (const t of tz.tory) for (const p of t.punkty || []) if (p.id == id && p.x) return new Vector3(...p.x);
-    }, Wp = pkt("p-wpust"), Br = pkt("p-brodawka-dwunastnicy-wieksza"), Q = trasa.skret;
+    }, Wp = pkt("p-wpust"), Br = pkt("p-brodawka-dwunastnicy-wieksza"), Q2 = trasa.skret;
     const o = {
       koniecA: 24,
       pomiar: null,
       odcinki: trasa.odcinki.filter((q) => KR2[q.kraina]).map((q) => ({ id: q.id, n: q.n, k: zKartami(KR2[q.kraina]), tor: T[q.tor], od: q.od, do: q.do })),
       wygladz: (s, L4) => lerp2(lerp2(15, 7, gl(90, 156, s)), 5, gl(290, 340, s)),
-      skret: (s) => Q ? Q[0] + (Q[1] - Q[0]) * gl(Q[2] - 25, Q[2] + 45, s) : 0,
+      skret: (s) => Q2 ? Q2[0] + (Q2[1] - Q2[0]) * gl(Q2[2] - 25, Q2[2] + 45, s) : 0,
       wsp(K3, ru) {
         const kat3 = (x, s0) => {
           const g = ru.gdzie(x, s0);
@@ -54148,7 +54154,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         return w;
       },
       /** fala robaczkowa i porcje przez odźwiernik */
-      rytm(S, G3, dt, sw) {
+      rytm(S, G4, dt, sw) {
         const R2 = odzwiernik_default.ruch, z = sw.wsp.zwieracz, f2 = sw.ru.fale, p = S.t % R2.okres / R2.okres, s0 = lerp2(z + R2.od, z + 2, p ** 1.15);
         f2[0].set(s0, 1 / lerp2(9, 5.5, p), 0.56 * gl(0, 0.25, p) * gl(1, 0.93, p) * gl(0, 1, 0.4 + p), 0);
         const q = (S.t + R2.okres * 0.5) % R2.okres / R2.okres;
@@ -54159,15 +54165,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         f2[2].set(z, 1 / 6, lerp2(0.9, 0.1, ot), lerp2(1, 0.3, ot));
       },
       /** treść płynie: fala popycha, przez otwarty zwieracz porcja wypływa do dwunastnicy; kto idzie pod prąd (kamera w tył), czuje tylko lekki opór */
-      pchnij(G3, S, dt, sw) {
+      pchnij(G4, S, dt, sw) {
         S.naFali = 0;
-        const f2 = sw.ru.fale, Z4 = f2[2];
+        const f2 = sw.ru.fale, Z5 = f2[2];
         let p = 0;
         for (const q of [f2[0], f2[1]]) if (q.z > 0.1) {
-          const d = (G3.s - q.x) * q.y;
+          const d = (G4.s - q.x) * q.y;
           if (d > 0 && d < 1.8) p = max14(p, q.z * 7 * exp13(-((d - 0.7) ** 2) * 2));
         }
-        if (abs13(G3.s - Z4.x) < 13 && Z4.z < 0.45) p += G3.vs < -0.5 ? 0.9 : 4.2;
+        if (abs13(G4.s - Z5.x) < 13 && Z5.z < 0.45) p += G4.vs < -0.5 ? 0.9 : 4.2;
         return p;
       }
     };
@@ -54592,25 +54598,25 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       im.renderOrder = 4;
       im.frustumCulled = false;
       g.add(im);
-      const M3 = new Matrix4(), Q = new Quaternion(), p = new Vector3(), z = new Vector3();
+      const M3 = new Matrix4(), Q2 = new Quaternion(), p = new Vector3(), z = new Vector3();
       let moja = 0;
       return { rysuj(e2, s) {
-        const G3 = e2.g, wS = gl(s0 + 11, s0 + 15, s);
+        const G4 = e2.g, wS = gl(s0 + 11, s0 + 15, s);
         moja += (wS - moja) * 0.06;
         im.visible = s > s0 - 14 && e2.g.sw.id == "grube";
         if (!im.visible) return;
         const t = e2.S.t;
         L4.forEach((k, i) => {
           if (!i) {
-            ru.xy(G3.s, G3.x, G3.y + 0.5 * G3.k, p);
-            const r = 1.02 * G3.k * moja * (1 + 0.025 * sin19(t * 2.3));
-            M3.compose(p, Q, z.set(r, r * (1 + 0.03 * sin19(t * 3.1)), r));
+            ru.xy(G4.s, G4.x, G4.y + 0.5 * G4.k, p);
+            const r = 1.02 * G4.k * moja * (1 + 0.025 * sin19(t * 2.3));
+            M3.compose(p, Q2, z.set(r, r * (1 + 0.03 * sin19(t * 3.1)), r));
             im.setMatrixAt(0, M3);
             return;
           }
           const x = s0 + 1.5 + (k.x + t * 0.012 * (1 + k.q)) % 1 * (ru.L - s0 - 4), R2 = max20(0.5, ru.promien(x) * k.q);
           ru.punkt(x, k.th + 0.15 * sin19(t * 0.4 + k.f), R2, p);
-          M3.compose(p, Q, z.setScalar(k.r * (1 + 0.03 * sin19(t * 2 + k.f))));
+          M3.compose(p, Q2, z.setScalar(k.r * (1 + 0.03 * sin19(t * 2 + k.f))));
           im.setMatrixAt(i, M3);
         });
         im.instanceMatrix.needsUpdate = true;
@@ -54622,7 +54628,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var { max: max21, min: min18, abs: abs21, exp: exp21, floor: floor14, hypot: hypot17, atan2: atan23, sin: sin20, PI: PI13 } = Math;
   var wek = (a) => new Vector3(...a);
   function* jelitaKroki({ tor, jakosc: jakosc2 = 1, telefon, gora: gora2, styk = false, przed = null, katGrube = null }) {
-    const T = Object.fromEntries(tor.tory.map((t) => [t.id, t])), Z4 = tor.zastawka, stan4 = { otw: 0, wew: 0, zew: 0, prosi: 0, final: 0 };
+    const T = Object.fromEntries(tor.tory.map((t) => [t.id, t])), Z5 = tor.zastawka, stan4 = { otw: 0, wew: 0, zew: 0, prosi: 0, final: 0 };
     const fale = { okres: 78, v: 4.6 };
     let grube, za;
     const cienkie = ciag({
@@ -54636,9 +54642,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       koniecA: przed ? przed.koniecA ?? 24 : styk ? 0 : 8,
       odcinki: [...przed?.odcinki || [], { id: "dwunastnica-dalsza", n: dalsza.n, k: dalsza, tor: T["p-dwunastnica-dalsza"] }, { id: "czcze", n: czcze_default.n, k: czcze_default, tor: T["p-jelito-czcze"] }, { id: "krete", n: krete_default.n, k: krete_default, tor: T["p-jelito-krete"] }],
       wsp: (K3, ru) => ({ ...przed?.wsp?.(K3, ru) || {}, sJ0: K3.find((q) => q.id == "czcze").s0, polany: [...czcze_default.wejscia.map((w) => ({ s: K3.find((q) => q.id == "czcze").s0 + w.mm, th: w.th, r: w.id == "krypta" ? 2.1 : 1.1 }))] }),
-      rytm(S, G3, dt, sw) {
-        const ru = sw.ru, f2 = ru.fale, L4 = ru.L, sZ = L4 - 3.2, s = G3.sw == sw ? G3.s : sw.sKot, sD = sw.K[0].id == "dwunastnica-dalsza" ? -99 : sw.K.find((q) => q.id == "dwunastnica-dalsza").s0;
-        if (s < sD) return przed.rytm?.(S, G3, dt, sw);
+      rytm(S, G4, dt, sw) {
+        const ru = sw.ru, f2 = ru.fale, L4 = ru.L, sZ = L4 - 3.2, s = G4.sw == sw ? G4.s : sw.sKot, sD = sw.K[0].id == "dwunastnica-dalsza" ? -99 : sw.K.find((q) => q.id == "dwunastnica-dalsza").s0;
+        if (s < sD) return przed.rytm?.(S, G4, dt, sw);
         const m = ru.miarka(s), od3 = fale.okres, x0 = S.t * fale.v % od3, n = floor14((m - x0 + od3 * 0.5) / od3);
         sw.sZ = sZ;
         const ust = (i, j) => {
@@ -54653,7 +54659,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           f2[3].set(s - 3.1 * k, 1 / (1.5 * k), 0.66 * z, 0.14);
           sw.fala = S.jazda;
         } else f2[3].z = max21(0, f2[3].z - dt * 1.6);
-        const bl = L4 - s < 16 && G3.sw == sw && !S.przej;
+        const bl = L4 - s < 16 && G4.sw == sw && !S.przej;
         stan4.czeka = bl ? (stan4.czeka || 0) + dt : 0;
         const cel = max21(otwarcie(S.t), stan4.czeka > 1.6 ? 1 : 0, S.przej?.brama == "zastawka" ? 1 : 0);
         stan4.otw += (cel - stan4.otw) * min18(1, dt * (cel ? 3.5 : 5));
@@ -54661,14 +54667,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         grube?.dziura(1, za.s, za.th, lerp2(SZCZ.rs0, SZCZ.rs, stan4.otw), lerp2(SZCZ.rt0, SZCZ.rt, stan4.otw));
         f2[2].set(sZ, 1 / 4.6, lerp2(0.965, 0.02, stan4.otw), 0.14);
       },
-      pchnij(G3, S, dt, sw) {
-        const ru = sw.ru, k = G3.k, f2 = ru.fale;
+      pchnij(G4, S, dt, sw) {
+        const ru = sw.ru, k = G4.k, f2 = ru.fale;
         if (S.jazda) return 0;
-        if (przed && G3.s < sw.K.find((q) => q.id == "dwunastnica-dalsza").s0) return przed.pchnij?.(G3, S, dt, sw) || 0;
+        if (przed && G4.s < sw.K.find((q) => q.id == "dwunastnica-dalsza").s0) return przed.pchnij?.(G4, S, dt, sw) || 0;
         let p = 0;
         S.naFali = 0;
         for (const w of [f2[0], f2[1]]) if (w.z > 0.1) {
-          const d = (G3.s - w.x) * w.y;
+          const d = (G4.s - w.x) * w.y;
           if (d > -0.7 && d < 2.6) {
             p = max21(p, fale.v * 1.1 * gl(-0.7, 0.3, d) * gl(2.6, 1.2, d));
             S.naFali = 1;
@@ -54686,9 +54692,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const kanT = (() => {
       const L4 = [0];
       for (let i = 1; i < O.os.length; i++) L4.push(L4[i - 1] + hypot17(...O.os[i].map((x, j) => x - O.os[i - 1][j])));
-      const D = L4[L4.length - 1], os = [], r = [];
+      const D2 = L4[L4.length - 1], os = [], r = [];
       for (let i = 0; i <= 10; i++) {
-        const s = lerp2(uK, 1, i / 10) * D;
+        const s = lerp2(uK, 1, i / 10) * D2;
         let j = 0;
         while (j < L4.length - 2 && L4[j + 1] < s) j++;
         const t = cl((s - L4[j]) / (L4[j + 1] - L4[j]));
@@ -54702,7 +54708,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const po = (x, s0) => {
         const g = ru.gdzie(wek(x), s0);
         return { s: g.s, th: atan23(g.x, -g.y) };
-      }, za2 = po(Z4.x, K3[0].s1), wy2 = po(T["p-wyrostek-robaczkowy"].os[1], K3[0].s1 * 0.5), w = { zastawka: { s: za2.s, th: za2.th }, wyrostek: { s: wy2.s, th: wy2.th }, dl: 0 };
+      }, za2 = po(Z5.x, K3[0].s1), wy2 = po(T["p-wyrostek-robaczkowy"].os[1], K3[0].s1 * 0.5), w = { zastawka: { s: za2.s, th: za2.th }, wyrostek: { s: wy2.s, th: wy2.th }, dl: 0 };
       w.rzedy = [0, 1, 2].map((r) => {
         const a = [];
         for (const q of K3) {
@@ -54736,8 +54742,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     };
     const bud = (skret2) => ciag({ id: "grube", n: "Jelito grube", jakosc: jakosc2, telefon, gora: [0, 1, 0], wygladz: 6, wygladzK: 7, koniecA: 20, koniecB: 16, oknoK: 3, skret: skret2, odcinki: lista2.map((q) => ({ ...q })), wsp: wspG, rytm: rytmG, pchnij: pchnijG });
     const KW3 = 6.4;
-    function rytmG(S, G3, dt, sw) {
-      const ru = sw.ru, f2 = ru.fale, w = sw.wsp, s = G3.sw == sw ? G3.s : 0, k = ru.skala(s), kan = sw.K[sw.K.length - 1];
+    function rytmG(S, G4, dt, sw) {
+      const ru = sw.ru, f2 = ru.fale, w = sw.wsp, s = G4.sw == sw ? G4.s : 0, k = ru.skala(s), kan = sw.K[sw.K.length - 1];
       const m = ru.miarka(s), od3 = 95, x0 = S.t * 3.4 % od3, n = floor14((m - x0 + od3 * 0.5) / od3), x = x0 + n * od3, mK = ru.miarka(kan.s0 - 60), a = x > 24 && x < mK ? ru.s_z_miarki(x) : -999;
       if (S.jazda) {
         f2[0].set(s - 3 * k, 1 / (1.7 * k), 0.6 * S.jazda.moc, 0.1);
@@ -54756,25 +54762,26 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       stan4.zew += (cz - stan4.zew) * min18(1, dt * (cz ? 2.2 : 3));
       f2[2].set(zw, 1 / 3, lerp2(0.965, 0.12, stan4.wew) * gl(40, 24, zw - s), 0.13);
       f2[3].set(zz, 1 / 2.6, lerp2(0.97, 0.04, stan4.zew) * gl(46, 30, zz - s), 0.11);
-      stan4.swiatlo = G3.sw == sw && s > zz + 5 ? (stan4.swiatlo || 0) + dt : 0;
+      stan4.swiatlo = G4.sw == sw && s > zz + 5 ? (stan4.swiatlo || 0) + dt : 0;
       if (stan4.swiatlo > 6.5 && !stan4.final) stan4.final = 1;
     }
-    function pchnijG(G3, S, dt, sw) {
+    function pchnijG(G4, S, dt, sw) {
       const f2 = sw.ru.fale, w = sw.wsp, ru = sw.ru;
       if (S.jazda) return 0;
       let p = 0;
       S.naFali = 0;
       const q = f2[0];
       if (q.z > 0.1) {
-        const d = (G3.s - q.x) * q.y;
+        const d = (G4.s - q.x) * q.y;
         if (d > -0.7 && d < 2.4) {
           p = 3.6 * gl(-0.7, 0.3, d) * gl(2.4, 1.2, d);
           S.naFali = 1;
         }
       }
       const [zw, zz] = w.zwieracze;
-      if (stan4.zew > 0.55 && G3.s > zz - 9 && G3.s < zz + 9) p = max21(p, 7.5);
-      if (G3.s > zz + 3 && G3.s < ru.L - 15) p = max21(p, 1.9);
+      if (stan4.zew > 0.55 && G4.s > zz - 9 && G4.s < zz + 9) p = max21(p, 7.5);
+      if (G4.s > zz + 3 && G4.s < ru.L - 15) p = max21(p, 1.9);
+      if (G4.vs < -0.5) p = min18(p, 0.9);
       return p;
     }
     yield;
@@ -54792,7 +54799,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     {
       const k = grube.K[grube.K.length - 1], w = grube.wsp;
       kanal_odbytu_default.nastroje = [[0, kanal_odbytu_default.nastroj], [w.zwieracze[1] + 5, kanal_odbytu_default.swiatlo]];
-      grube.unos = (G3) => G3.s > w.zwieracze[1] + 5.5 ? -grube.ru.promien(G3.s) * 0.3 - 0.5 * G3.k : null;
+      grube.unos = (G4) => G4.s > w.zwieracze[1] + 5.5 ? -grube.ru.promien(G4.s) * 0.3 - 0.5 * G4.k : null;
     }
     za = grube.wsp.zastawka;
     const wr = grube.wsp.wyrostek;
@@ -54827,7 +54834,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       oknoK: 1,
       koniecB: 2.4,
       odcinki: [{ id: "wyrostek", n: wyrostek_default.n, k: wyrostek_default, tor: { os: [pw.clone().addScaledVector(nw, 0.2).toArray(), pw.clone().addScaledVector(nw, 2.5).toArray(), pw.clone().addScaledVector(nw, 5).toArray(), ...W2.os.slice(2)], r: [2.3, 2, ...W2.r.slice(1)] } }],
-      rytm(S, G3, dt, sw) {
+      rytm(S, G4, dt, sw) {
         const ru = sw.ru, f2 = ru.fale, p = S.t % 13 / 13, k = ru.skala(5);
         f2[0].set(lerp2(ru.L - 6, 4, p), 1 / (2.2 * k), 0.3 * gl(0, 0.1, p) * gl(1, 0.9, p), 0.1);
       }
@@ -54849,14 +54856,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     };
     const sas = [["cienkie", () => cienkie.ru.L, "grube", za.s], ["grube", () => za.s, "cienkie", cienkie.ru.L], ["grube", () => wr.s, "wyrostek", 1], ["wyrostek", () => 0, "grube", wr.s]];
     const sasiedzi = (sw, s) => sas.filter(([a, f2]) => a == sw.id && abs21(f2() - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 26).map(([, , b, sb]) => ({ sw: swiaty[b], s: sb }));
-    const auto = (G3) => G3.sw == cienkie && cienkie.ru.L - G3.s < 2.4 * G3.k && stan4.otw > 0.55 ? "zastawka" : null;
+    const auto = (G4) => G4.sw == cienkie && cienkie.ru.L - G4.s < 2.4 * G4.k && stan4.otw > 0.55 ? "zastawka" : null;
     return { swiaty, auto, lista: [cienkie, grube, wyr], stan: stan4, przejscia, sasiedzi, FINAL, start: { sw: cienkie, s: przed ? 20 : 14 } };
   }
 
   // swiat/wpust.js
   var { PI: PI14 } = Math;
   function kolnierz(GO, GZ, w, r, kon, Tk) {
-    const ro = GO.ru, ru = GZ.ru, M3 = 72, N5 = 9, m1 = M3 + 1, po = [], ix = [], ba = [], uv = [], mi = [], ta = [], os = [], A = new Vector3(), B2 = new Vector3(), C23 = new Vector3(), O = new Vector3(), p = new Vector3(), o = {}, c = ru.punkt(w.s, w.th, ru.R0(w.s, w.th)), za = (q) => {
+    const ro = GO.ru, ru = GZ.ru, M3 = 72, N5 = 9, m1 = M3 + 1, po = [], ix = [], ba = [], uv = [], mi = [], ta = [], os = [], A = new Vector3(), B2 = new Vector3(), C24 = new Vector3(), O = new Vector3(), p = new Vector3(), o = {}, c = ru.punkt(w.s, w.th, ru.R0(w.s, w.th)), za = (q) => {
       ru.gdzie(q, w.s, o);
       return Math.hypot(o.x, o.y) - ru.R0(o.s, Math.atan2(o.x, -o.y));
     };
@@ -54871,13 +54878,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     for (let i = 0; i <= N5; i++) for (let j = 0; j <= M3; j++) {
       const a = j % M3 / M3 * TAU - PI14, t = i / N5, e2 = t * t * (3 - 2 * t);
       ro.punkt(sC - 0.1, a, ro.R0(sC - 0.1, a), A);
-      C23.copy(A).sub(O);
-      C23.addScaledVector(T, -C23.dot(T)).normalize();
+      C24.copy(A).sub(O);
+      C24.addScaledVector(T, -C24.dot(T)).normalize();
       {
-        const fi = Math.atan2(C23.dot(tB), C23.dot(tS)), s_ = w.s + rO * Math.cos(fi), th = w.th + rO * Math.sin(fi) / R02;
+        const fi = Math.atan2(C24.dot(tB), C24.dot(tS)), s_ = w.s + rO * Math.cos(fi), th = w.th + rO * Math.sin(fi) / R02;
         ru.punkt(s_, th, ru.R0(s_, th) + 0.15, B2);
       }
-      p.copy(A).lerp(B2, e2).addScaledVector(T, Math.sin(t * PI14) * 0.9).addScaledVector(C23, -Math.sin(t * PI14) * 0.35);
+      p.copy(A).lerp(B2, e2).addScaledVector(T, Math.sin(t * PI14) * 0.9).addScaledVector(C24, -Math.sin(t * PI14) * 0.35);
       po.push(p.x - c.x, p.y - c.y, p.z - c.z);
       GO.barwa(sC, a, { ao: 1, zag: lerp2(ro.R0(sC, a) / ro.promien(sC) - 0.8, 0, t), R: 5, k: kk }, k, m);
       for (let q = 0; q < 3; q++) ba.push(Math.sqrt(k[q]));
@@ -54923,11 +54930,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         n.array[x] = n.array[y] = z2;
       }
     }
-    const me = new Mesh(ge, GO.mat[1]);
-    me.position.copy(c);
-    me.frustumCulled = false;
-    GO.g.add(me);
-    GO.kolnierz = me;
+    const me2 = new Mesh(ge, GO.mat[1]);
+    me2.position.copy(c);
+    me2.frustumCulled = false;
+    GO.g.add(me2);
+    GO.kolnierz = me2;
     const ost = GO.kawalki[GO.kawalki.length - 1];
     if (ost.m) {
       GO.g.remove(ost.m);
@@ -54985,15 +54992,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       J.FINAL = jl.FINAL;
       J.stan = Object.assign(jl.stan, { final: 0 });
       J.zoladek = prz;
-      const C23 = jl.swiaty.cienkie, B2 = jl.swiaty.grube, za = B2.wsp.zastawka, ru = C23.ru, w = C23.wsp.wpust;
-      wp = polacz(go, C23);
-      C23.mat[0].uniforms.uZblM.value = 1;
-      C23.wejscia.push({ id: "do-przelyku", n: "powr\xF3t do prze\u0142yku", s: dane.trasa.babel?.s ?? w.s + 6, th: dane.trasa.babel?.th ?? 0.72, kr: 0, rura: "przelyk", przycisk: "Unie\u015B si\u0119 z b\u0105blem powietrza do wpustu", zasieg: 3.2, wys: 0.3 });
-      wp.w = C23.wejscia[C23.wejscia.length - 1];
+      const C24 = jl.swiaty.cienkie, B2 = jl.swiaty.grube, za = B2.wsp.zastawka, ru = C24.ru, w = C24.wsp.wpust;
+      wp = polacz(go, C24);
+      C24.mat[0].uniforms.uZblM.value = 1;
+      C24.wejscia.push({ id: "do-przelyku", n: "powr\xF3t do prze\u0142yku", s: dane.trasa.babel?.s ?? w.s + 6, th: dane.trasa.babel?.th ?? 0.72, kr: 0, rura: "przelyk", przycisk: "Unie\u015B si\u0119 z b\u0105blem powietrza do wpustu", zasieg: 4, wys: 0.3 });
+      wp.w = C24.wejscia[C24.wejscia.length - 1];
       const Tk = go.ru.v3(go.ru.T, go.ru.L), kon = go.ru.v3(go.ru.C, go.ru.L), pt = (d, b) => kon.clone().addScaledVector(Tk, d).addScaledVector(ru.v3(ru.U, w.s), b || 0), k = ru.skala(wp.sB);
       {
         const z = B2.wejscia.find((q) => q.id == "zastawka");
-        if (z) z.zasieg = 3.8;
+        if (z) z.zasieg = 4.8;
       }
       J.przejscia = {
         ...jl.przejscia,
@@ -55008,11 +55015,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const s0 = jl.sasiedzi;
       J.sasiedzi = (sw, s) => {
         const o = s0(sw, s), k2 = sw.ru.skala(cl(s, 0, sw.ru.L));
-        if (sw == go && go.ru.L - s < 30 * k2) o.push({ sw: C23, s: w.s });
-        if (sw == C23 && abs22(s - w.s) < 24 * k2) o.push({ sw: go, s: go.ru.L - 2 });
+        if (sw == go && go.ru.L - s < 30 * k2) o.push({ sw: C24, s: w.s });
+        if (sw == C24 && abs22(s - w.s) < 24 * k2) o.push({ sw: go, s: go.ru.L - 2 });
         return o;
       };
-      J.auto = (G3) => G3.sw == go && G3.s > wp.sA ? "wpust" : jl.auto(G3);
+      J.auto = (G4) => G4.sw == go && G4.s > wp.sA ? "wpust" : jl.auto(G4);
       for (const x of jl.lista) naNowy?.(x);
     }
     ;
@@ -55112,20 +55119,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const kk = k || ru.skala(s), r2 = new Rura({ id: "kikut", os, gora: ru.v3(ru.T, s).toArray(), r: (x, L4) => r * (1 - 0.35 * x / L4) * sqrt15(max23(9e-4, 1 - max23(0, (x - L4 + r) / r) ** 2)), miara: () => MIARA, wygladzR: 0, wygladzK: 0, krok: min20(0.5, dl / 60), obwod: OBW, relief: () => 0 });
     r2.k.fill(kk);
     for (let i = 0; i <= r2.n; i++) r2.su[i] = i * r2.ds / kk;
-    const ge = r2.odcinek(0, r2.L, { gest, ln, barwa: barwaF }), me = new Mesh(ge, mat6);
-    me.position.copy(ge.userData.c);
-    return { me, ru: r2, p, n };
+    const ge = r2.odcinek(0, r2.L, { gest, ln, barwa: barwaF }), me2 = new Mesh(ge, mat6);
+    me2.position.copy(ge.userData.c);
+    return { me: me2, ru: r2, p, n };
   }
   function niesione(ru, n, o) {
-    const rn = ziarno(o.los || 9), F3 = Array.from({ length: n }, () => [rn(), rn() * TAU, rn(), rn(), 0.7 + rn() * 0.6]), im = kule(F3.map((f2) => ({ t: Array.isArray(o.t) ? o.t[floor15(f2[2] * o.t.length)] : o.t, p: V5(), r: 1, inne: o.inne })), { ...o.mat || {} }), M3 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), p = V5(), z = V5();
+    const rn = ziarno(o.los || 9), F3 = Array.from({ length: n }, () => [rn(), rn() * TAU, rn(), rn(), 0.7 + rn() * 0.6]), im = kule(F3.map((f2) => ({ t: Array.isArray(o.t) ? o.t[floor15(f2[2] * o.t.length)] : o.t, p: V5(), r: 1, inne: o.inne })), { ...o.mat || {} }), M3 = new Matrix4(), Q2 = new Quaternion(), E2 = new Euler(), p = V5(), z = V5();
     im.frustumCulled = false;
     if (o.przezr) im.renderOrder = 2;
     const sp = o.sp || [1, 1, 1];
     im.rusz = (t, s0, k = 1, kier = 1, ruch = 1) => {
-      const Z4 = o.zas * k;
+      const Z5 = o.zas * k;
       for (let i = 0; i < n; i++) {
         const f2 = F3[i];
-        let x = ((f2[0] * 2 * Z4 + t * o.v * k * f2[4] * kier - s0) % (2 * Z4) + 2 * Z4) % (2 * Z4) - Z4;
+        let x = ((f2[0] * 2 * Z5 + t * o.v * k * f2[4] * kier - s0) % (2 * Z5) + 2 * Z5) % (2 * Z5) - Z5;
         const s = s0 + x, a = f2[1] + (o.kreci || 0.25) * t * (f2[2] - 0.5) * 2, q = lerp2(o.q[0], o.q[1], f2[3]);
         if (s < 0.3 * k || s > ru.L - 0.3 * k) {
           M3.makeScale(0, 0, 0);
@@ -55134,9 +55141,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         }
         const R2 = ru.R(s, a) * q;
         ru.punkt(s, a, R2, p);
-        const e2 = o.r * k * (0.65 + 0.7 * f2[2]) * gl(Z4, Z4 * 0.8, abs23(x)) * ruch;
-        Q.setFromEuler(E2.set(t * 0.5 * f2[4] + f2[1], t * 0.4 * f2[2] + f2[0] * 6, 0));
-        M3.compose(p, Q, z.set(e2 * sp[0], e2 * sp[1], e2 * sp[2]));
+        const e2 = o.r * k * (0.65 + 0.7 * f2[2]) * gl(Z5, Z5 * 0.8, abs23(x)) * ruch;
+        Q2.setFromEuler(E2.set(t * 0.5 * f2[4] + f2[1], t * 0.4 * f2[2] + f2[0] * 6, 0));
+        M3.compose(p, Q2, z.set(e2 * sp[0], e2 * sp[1], e2 * sp[2]));
         im.setMatrixAt(i, M3);
       }
       im.instanceMatrix.needsUpdate = true;
@@ -55148,17 +55155,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var md = (a, b) => (a % b + b) % b;
   var _h = { d1: 0, e: 0, id: 0, cx: 0, cy: 0, cz: 0 };
   function hep3(x, y, z, o = _h) {
-    const X = x / HK - 0.5, Y = y / HK - 0.5, Z4 = z / HK - 0.5, i0 = floor15(X), j0 = floor15(Y), k0 = floor15(Z4);
+    const X = x / HK - 0.5, Y = y / HK - 0.5, Z5 = z / HK - 0.5, i0 = floor15(X), j0 = floor15(Y), k0 = floor15(Z5);
     let a = 9, b = 9;
     for (let k = k0; k <= k0 + 1; k++) for (let j = j0; j <= j0 + 1; j++) for (let i = i0; i <= i0 + 1; i++) {
-      const m = md(i + 3 * k, 10), n = md(j + 7 * k + 2 * i, 10), q = KOM.K[n * 10 + m], jx = (q[0] - m - 0.5) * JIT, jy = (q[1] - n - 0.5) * JIT, jz = (q[2] - 0.5) * JIT, ex = i + jx - X, ey = j + jy - Y, ez = k + jz - Z4, d = sqrt15(ex * ex + ey * ey + ez * ez);
+      const m = md(i + 3 * k, 10), n = md(j + 7 * k + 2 * i, 10), q = KOM.K[n * 10 + m], jx = (q[0] - m - 0.5) * JIT, jy = (q[1] - n - 0.5) * JIT, jz = (q[2] - 0.5) * JIT, ex = i + jx - X, ey = j + jy - Y, ez = k + jz - Z5, d = sqrt15(ex * ex + ey * ey + ez * ez);
       if (d < a) {
         b = a;
         a = d;
         o.id = q[2];
         o.cx = (ex + X + 0.5) * HK;
         o.cy = (ey + Y + 0.5) * HK;
-        o.cz = (ez + Z4 + 0.5) * HK;
+        o.cz = (ez + Z5 + 0.5) * HK;
       } else if (d < b) b = d;
     }
     o.d1 = a;
@@ -55420,10 +55427,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m.renderOrder = 2;
         g.add(m);
         return m;
-      }, wo = mk("woda", { przezr: true, alfaF: "(.30+.65*pow(fr,1.4))", jadro: "", stale: true }), ck = mk("cck", { stale: true, po: "c+=a*.55;" }), M3 = new Matrix4(), Q = new Quaternion(), p = V5(), z = V5(), hor = (s, R2) => PI17 - Math.acos(cl(ru.plyn(s) / R2, -1, 1));
+      }, wo = mk("woda", { przezr: true, alfaF: "(.30+.65*pow(fr,1.4))", jadro: "", stale: true }), ck = mk("cck", { stale: true, po: "c+=a*.55;" }), M3 = new Matrix4(), Q2 = new Quaternion(), p = V5(), z = V5(), hor = (s, R2) => PI17 - Math.acos(cl(ru.plyn(s) / R2, -1, 1));
       const os = (s0, f2, k) => {
-        const Z4 = 17 * k;
-        return s0 + ((f2 * 2 * Z4 - s0) % (2 * Z4) + 2 * Z4) % (2 * Z4) - Z4;
+        const Z5 = 17 * k;
+        return s0 + ((f2 * 2 * Z5 - s0) % (2 * Z5) + 2 * Z5) % (2 * Z5) - Z5;
       };
       return { rysuj(e2, s0) {
         const t = e2.S.t, k = ru.skala(cl(s0, 6, 72)), aw = uWodaP.value * gl(84, 74, s0), ac = uCck.value;
@@ -55435,7 +55442,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             ru.punkt(s, th, lerp2(R2 * 0.8, R2 - 0.02 * k, q), p);
             d = k * 0.19 * f2[4] * gl(0, 0.15, u) * gl(1, 0.8, u) * aw;
           }
-          M3.compose(p, Q, z.set(d, d, d));
+          M3.compose(p, Q2, z.set(d, d, d));
           wo.setMatrixAt(i, M3);
           d = 0;
           if (w && ac > 0.02) {
@@ -55446,7 +55453,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
               d = k * 0.27 * f2[4] * ac;
             }
           }
-          M3.compose(p, Q, z.set(d, d, d));
+          M3.compose(p, Q2, z.set(d, d, d));
           ck.setMatrixAt(i, M3);
         });
         wo.instanceMatrix.needsUpdate = ck.instanceMatrix.needsUpdate = true;
@@ -55554,15 +55561,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       n.we = dodaj(luk(p, n.p, 1.4, 4), 3, "z", null, n);
     }
     const izby = [{ p: [S0, 0], rho: 10.5, typ: "c" }, ...naroza.map((n) => ({ p: n.p, rho: 7.2, typ: "n" }))];
-    const G3 = 8, NB2 = 28, x0 = -NB2 * G3 / 2, bk = Array.from({ length: NB2 * NB2 }, () => []);
+    const G4 = 8, NB2 = 28, x0 = -NB2 * G4 / 2, bk = Array.from({ length: NB2 * NB2 }, () => []);
     const wk = (s, x) => {
-      const i = floor17((s - S0 - x0) / G3), j = floor17((x - x0) / G3);
+      const i = floor17((s - S0 - x0) / G4), j = floor17((x - x0) / G4);
       return i < 0 || j < 0 || i >= NB2 || j >= NB2 ? null : bk[j * NB2 + i];
     };
     for (const e2 of E2) {
       const zb = /* @__PURE__ */ new Set();
       for (let k = 0; k < e2.P.length - 1; k++) {
-        const [a, b] = [e2.P[k], e2.P[k + 1]], z = 5.6, i0 = floor17((min25(a[0], b[0]) - z - S0 - x0) / G3), i1 = floor17((max28(a[0], b[0]) + z - S0 - x0) / G3), j0 = floor17((min25(a[1], b[1]) - z - x0) / G3), j1 = floor17((max28(a[1], b[1]) + z - x0) / G3);
+        const [a, b] = [e2.P[k], e2.P[k + 1]], z = 5.6, i0 = floor17((min25(a[0], b[0]) - z - S0 - x0) / G4), i1 = floor17((max28(a[0], b[0]) + z - S0 - x0) / G4), j0 = floor17((min25(a[1], b[1]) - z - x0) / G4), j1 = floor17((max28(a[1], b[1]) + z - x0) / G4);
         for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) if (i >= 0 && j >= 0 && i < NB2 && j < NB2) {
           const q = j * NB2 + i;
           let l = bk[q].find((o) => o.e == e2);
@@ -55781,8 +55788,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (j % 5 == 4) yield;
     }
     if (!jest) return null;
-    const D = N5.G3.filter((d) => d.P.some((p) => p[0] > s0 - 5 && p[0] < s0 + KAF2 + 5 && p[2] > x0 - 5 && p[2] < x0 + KAF2 + 5));
-    for (const d of D) hi = max28(hi, d.P[2][1] + d.rho);
+    const D2 = N5.G3.filter((d) => d.P.some((p) => p[0] > s0 - 5 && p[0] < s0 + KAF2 + 5 && p[2] > x0 - 5 && p[2] < x0 + KAF2 + 5));
+    for (const d of D2) hi = max28(hi, d.P[2][1] + d.rho);
     lo = (floor17(lo / H2) - 2) * H2;
     const ny = ceil2((hi + 1.6 * H2 - lo) / H2) + 1, g3 = new Float32Array(m * m * ny);
     const seg3 = (d, s, y, x) => {
@@ -55797,9 +55804,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const dy = y - y_, H_ = f2 > 0.05 ? dy < 0 ? dolH(f2) : goraH(f2, c) : 1;
       let g = f2 > 0.05 ? f2 * (1 - (dy / H_) ** 2) : f2 - dy * dy;
       if (g < -20) g = -20;
-      if (D.length && y > y_ - 1) {
+      if (D2.length && y > y_ - 1) {
         let q = 0;
-        for (const d of D) {
+        for (const d of D2) {
           const v2 = seg3(d, s, y, x);
           if (v2 > -14) q += exp27(0.42 * v2);
         }
@@ -55927,15 +55934,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
  float ps=0.; for(int i=0;i<3;i++){ float g=i==0?.045:i==1?.355:.67; for(int j=0;j<=i;j++) ps=max(ps,smoothstep(.0042,.0012,abs(st-g-float(j)*.0125))); } ps*=(1.-na)*smoothstep(34.,10.,odl); a=mix(a,vec3(1.,.80,.36),ps*.85); swW+=ps*(.32+.16*sin(uCzas*2.));
  // pr\u0105d osocza: smugi ku \u015Brodkowi
  float sm=pow(texture2D(tRozne,vec2(R_*.035+uCzas*.10,atan(P.x,-P.z-${S0.toFixed(1)})*2.2+P.y*.03)).r,6.)*2.2; swW+=sm*.10*(1.-kan); alb=a; prze=.95;`, po: `c+=alb*swW*1.5;` });
-  function krew(N5, ile, los) {
-    const rn = ziarno(los), K3 = N5.E.filter((e2) => e2.typ != "x"), dl = (e2) => {
+  function krew(N5, ile, los2) {
+    const rn = ziarno(los2), K3 = N5.E.filter((e2) => e2.typ != "x"), dl = (e2) => {
       let l = 0;
       for (let i = 1; i < e2.P.length; i++) l += hypot24(e2.P[i][0] - e2.P[i - 1][0], e2.P[i][1] - e2.P[i - 1][1]);
       return e2.dl = l;
     };
     K3.forEach(dl);
     const B2 = Array.from({ length: ile }, () => ({ e: null, t: 0, a: rn() * TAU, q: rn(), v: 3.6 + rn() * 2, f: rn() * 9 }));
-    const im = kule(B2.map((b, i) => ({ t: i % 13 == 12 ? "limfocyt" : "erytrocyt", p: V5(), r: 1 })), { jadro: "", barwa: "float wk=vD.y<.1?smoothstep(.62,.12,length(vL.xz)):0.; a=mix(a*mix(vec3(1.),vec3(.72,.55,.95),uSt),a*.62,wk*.75); N=normalize(N-vR*vec3(vL.x,0.,vL.z)*wk*.0);", zmienne: { uSt: { value: 0 } } }), M3 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), p = V5(), z = V5();
+    const im = kule(B2.map((b, i) => ({ t: i % 13 == 12 ? "limfocyt" : "erytrocyt", p: V5(), r: 1 })), { jadro: "", barwa: "float wk=vD.y<.1?smoothstep(.62,.12,length(vL.xz)):0.; a=mix(a*mix(vec3(1.),vec3(.72,.55,.95),uSt),a*.62,wk*.75); N=normalize(N-vR*vec3(vL.x,0.,vL.z)*wk*.0);", zmienne: { uSt: { value: 0 } } }), M3 = new Matrix4(), Q2 = new Quaternion(), E2 = new Euler(), p = V5(), z = V5();
     im.material.fragmentShader = im.material.fragmentShader.replace("uniform float uAlfa;", "uniform float uAlfa,uSt;");
     im.frustumCulled = false;
     const nowa = (b, s, x, r02) => {
@@ -55974,8 +55981,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const y = yc(ps, px2), rr = b.e?.typ == "w" ? 1.7 : 0.95;
         p.set(px2 + cos27(b.a + t * 0.3) * rr * b.q, y + 0.55 + sin27(b.a + t * 0.4) * 0.75, -ps);
         const r = (i % 13 == 12 ? 1 : 0.8) * b.w * gl(44, 36, d) * lerp2(0.45, 1, gl(1.5, 5, d));
-        Q.setFromEuler(E2.set(t * 0.9 + b.f, t * 0.6 + b.f * 2, b.f));
-        M3.compose(p, Q, z.set(r, r * (i % 13 == 12 ? 0.95 : 0.36), r));
+        Q2.setFromEuler(E2.set(t * 0.9 + b.f, t * 0.6 + b.f * 2, b.f));
+        M3.compose(p, Q2, z.set(r, r * (i % 13 == 12 ? 0.95 : 0.36), r));
         im.setMatrixAt(i, M3);
       });
       im.instanceMatrix.needsUpdate = true;
@@ -56087,7 +56094,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       wej.s = k0[0] - r2 + 0.8;
     }
     const r = ziarno(41), SR = [], KU = [], RU = new Rurki(telefon ? 0.5 : 1), naSc2 = (e2, t, a) => {
-      const P2 = e2.P[t], y = yc(P2[0], P2[1]), Q = e2.P[min26(t + 1, e2.P.length - 1)], dx = Q[0] - P2[0], dy = Q[1] - P2[1], l = hypot24(dx, dy) || 1, nx = -dy / l, nz = dx / l, c = cos27(a), q = sin27(a), o = V5(P2[1] + nz * c * 1, y, -P2[0] - nx * c), R2 = e2.rho;
+      const P2 = e2.P[t], y = yc(P2[0], P2[1]), Q2 = e2.P[min26(t + 1, e2.P.length - 1)], dx = Q2[0] - P2[0], dy = Q2[1] - P2[1], l = hypot24(dx, dy) || 1, nx = -dy / l, nz = dx / l, c = cos27(a), q = sin27(a), o = V5(P2[1] + nz * c * 1, y, -P2[0] - nx * c), R2 = e2.rho;
       let rr = R2 * 0.8;
       const v = V5(nz * c, q, -nx * c);
       while (rr < R2 * 1.35) {
@@ -56161,16 +56168,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       zapis: [biegun(76, PI19), biegun(50, PI19), biegun(24, PI19), biegun(4, PI19)].map((p, i) => ({ s: p.s, x: p.x, th: 0, n: ["u wlotu zatok", "w strefie I", "w strefie III", "w \u017Cyle \u015Brodkowej"][i] })),
       ramka: (w) => w._r ||= { p: V5(w.w.x, w.w.y, -w.w.s), n: w.w.n, przod: V5(0, 0, -1) },
       stan: { gs: 14, gx: 0 },
-      rytm(S, G3, dt) {
+      rytm(S, G4, dt) {
         sw.wPrzej = S.przej?.cel == sw;
-        if (G3.sw == sw && hypot24(G3.x - gx, G3.s - gs) > 7) {
-          gx = G3.x;
-          gs = G3.s;
+        if (G4.sw == sw && hypot24(G4.x - gx, G4.s - gs) > 7) {
+          gx = G4.x;
+          gs = G4.s;
           sw.dobuduj(gs, 500, 24);
         }
-        if (G3.sw == sw) {
-          gx = G3.x;
-          gs = G3.s;
+        if (G4.sw == sw) {
+          gx = G4.x;
+          gs = G4.s;
           sw.xKot = gx;
         } else if (S.przej?.cel == sw) {
           gx = S.przej.x;
@@ -56182,35 +56189,35 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         sw.dt = dt;
       },
       /** krew znosi ku środkowi zrazika */
-      pchnij(G3, S, dt) {
+      pchnij(G4, S, dt) {
         for (const k of kup) {
-          const d = hypot24(k.s - G3.s, k.x - G3.x);
-          if (d < 2.3 && abs29(k.y - G3.y) < 2.4) {
-            G3.x -= G3.vx * dt * 0.5;
+          const d = hypot24(k.s - G4.s, k.x - G4.x);
+          if (d < 2.3 && abs29(k.y - G4.y) < 2.4) {
+            G4.x -= G4.vx * dt * 0.5;
             if (!k.byl) {
               k.byl = 1;
-              G3.zdziw = 1;
+              G4.zdziw = 1;
             }
-            return -G3.vs * 0.5;
+            return -G4.vs * 0.5;
           } else if (d > 5) k.byl = 0;
         }
-        if (abs29(G3.vs) + abs29(G3.vx) < 0.3) return 0;
-        const rs = S0 - G3.s, rx = -G3.x, r_ = hypot24(rs, rx);
+        if (abs29(G4.vs) + abs29(G4.vx) < 0.3) return 0;
+        const rs = S0 - G4.s, rx = -G4.x, r_ = hypot24(rs, rx);
         if (r_ < 9) return 0;
-        const e2 = 0.5, f0 = ru.F(G3.s, G3.x), a = ru.F(G3.s + rs / r_ * e2, G3.x + rx / r_ * e2);
+        const e2 = 0.5, f0 = ru.F(G4.s, G4.x), a = ru.F(G4.s + rs / r_ * e2, G4.x + rx / r_ * e2);
         const m = a > 1.5 ? 0.85 : 0.2;
-        G3.x += rx / r_ * m * dt;
+        G4.x += rx / r_ * m * dt;
         return rs / r_ * m;
       },
       dobuduj(s, ms = 3, zas = 40) {
         if (sw.wPrzej) ms *= 2.5;
-        const t0 = performance.now(), x = gx, Z4 = max29(26, min26(zas, 46)) + KAF2 * 0.5;
+        const t0 = performance.now(), x = gx, Z5 = max29(26, min26(zas, 46)) + KAF2 * 0.5;
         let n = 0;
         const Lp = [];
-        const i0 = floor18((s - S0 - Z4) / KAF2), i1 = floor18((s - S0 + Z4) / KAF2), j0 = floor18((x - Z4) / KAF2), j1 = floor18((x + Z4) / KAF2);
+        const i0 = floor18((s - S0 - Z5) / KAF2), i1 = floor18((s - S0 + Z5) / KAF2), j0 = floor18((x - Z5) / KAF2), j1 = floor18((x + Z5) / KAF2);
         for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) {
           const cs = S0 + (i + 0.5) * KAF2, cx = (j + 0.5) * KAF2, d = hypot24(cs - s, cx - x), r2 = hypot24(cs - S0, cx);
-          if (d > Z4 || r2 > RZ + 22) continue;
+          if (d > Z5 || r2 > RZ + 22) continue;
           const k = i + "," + j;
           let c = KF.get(k);
           if (!c) KF.set(k, c = { i, j, cs, cx, m: null, gotowy: false, r: null });
@@ -56220,7 +56227,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           }
         }
         Lp.sort((a, b) => a.d - b.d);
-        for (const [k, c] of KF) if (hypot24(c.cs - s, c.cx - x) > Z4 * 1.7 + 10) {
+        for (const [k, c] of KF) if (hypot24(c.cs - s, c.cx - x) > Z5 * 1.7 + 10) {
           if (c.m) {
             g.remove(c.m);
             c.m.geometry.dispose();
@@ -56325,21 +56332,21 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     zapis: [{ s: 14, th: 0, n: "w przestrzeni wrotnej" }],
     groza: [],
     dodatki({ ru, g, w, jakosc: jakosc2, telefon }) {
-      const G3 = new Rurki(jakosc2), r = ziarno(8), L4 = ru.L, pt = (s, th, q) => ru.punkt(cl(s, 0.3, L4 - 0.6), th, ru.R0(cl(s, 0.3, L4 - 0.6), th) * q);
+      const G4 = new Rurki(jakosc2), r = ziarno(8), L4 = ru.L, pt = (s, th, q) => ru.punkt(cl(s, 0.3, L4 - 0.6), th, ru.R0(cl(s, 0.3, L4 - 0.6), th) * q);
       for (let i = 0; i < (telefon ? 16 : 26); i++) {
         const s = lerp2(9, L4 - 5, r()), t = (r() < 0.5 ? 0.1 : PI20) + (r() - 0.5) * 1.2, o = [], d = (r() - 0.5) * 16;
         for (let j = 0; j <= 6; j++) {
           const x = j / 6 * 2 - 1;
           o.push(pt(cl(s + x * d * 0.5, 5, L4 - 2), t + x * (0.5 + r() * 0.2), 1.05 - (abs30(kr3(t)) < 1 ? 0.1 : 0.32) * (1 - x * x)));
         }
-        G3.dodaj(o, 0.14 + r() * 0.26, 0, ["#ffe4cc", "#fcd0b0", "#ffdcc0"][i % 3], { boki: 7, seg: 18, f: (t2) => 0.15 + 0.85 * pow15(sin28(PI20 * t2), 0.45) });
+        G4.dodaj(o, 0.14 + r() * 0.26, 0, ["#ffe4cc", "#fcd0b0", "#ffdcc0"][i % 3], { boki: 7, seg: 18, f: (t2) => 0.15 + 0.85 * pow15(sin28(PI20 * t2), 0.45) });
       }
       {
         const o = [];
         for (let j = 0; j <= 14; j++) o.push(pt(lerp2(7, L4 - 2, j / 14), 0.52 + 0.1 * sin28(j * 0.9), 0.93));
-        G3.dodaj(o, 0.34, 2, "#ffd76a", { boki: 9, seg: 60 });
+        G4.dodaj(o, 0.34, 2, "#ffd76a", { boki: 9, seg: 60 });
       }
-      g.add(G3.siatka());
+      g.add(G4.siatka());
       const K3 = [];
       for (let i = 0; i < 16; i++) {
         const s = lerp2(9, L4 - 6, r()), z_ = r() < 0.5 ? -1 : 1, t = i % 3 ? z_ * (0.36 + r() * 0.25) : PI20 + (r() - 0.5) * 0.8;
@@ -56416,7 +56423,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     zapis: [{ s: 10, th: 0, n: "za okienkiem" }, { s: 74, th: 0, n: "za kom\xF3rk\u0105 gwia\u017Adzist\u0105" }],
     groza: [],
     dodatki({ ru, g, w, jakosc: jakosc2, telefon }) {
-      const G3 = new Rurki(jakosc2), r = ziarno(5), at = (s, x, h) => {
+      const G4 = new Rurki(jakosc2), r = ziarno(5), at = (s, x, h) => {
         const y = ru.y(s, x);
         return ru.xy(s, x, y + h);
       }, szc = (s, x) => ru.y(s, x, true) - ru.y(s, x), K3 = [], c0 = at(GW.s, GW.x, 2.5);
@@ -56427,7 +56434,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const t = j / 7, s = GW.s + cos29(a + 0.5 * sin29(i) * t) * (1.6 + l * t), x = cl(GW.x + sin29(a + 0.5 * sin29(i) * t) * (1.3 + l * 0.8 * t), -13, 13);
           o.push(at(s, x, lerp2(2.4, szc(s, x) - 0.25, gl(0.1, 0.8, t))));
         }
-        G3.dodaj(o, 0.72, 0, "#ffc8a0", { boki: 9, seg: 34, f: (t) => 1.25 * (1 - t) ** 0.8 + 0.18 });
+        G4.dodaj(o, 0.72, 0, "#ffc8a0", { boki: 9, seg: 34, f: (t) => 1.25 * (1 - t) ** 0.8 + 0.18 });
       }
       const KR3 = [];
       for (let i = 0; i < 17; i++) {
@@ -56440,9 +56447,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const t = j / 8 - 0.5, q = cl(s + t * l, 2, DL - 2), x = cl(x0 + sin29(j * 0.9 + i) * 1.6 + t * (r() * 0.5 + i % 3 - 1) * 3, -13.4, 13.4);
           o.push(at(q, x, szc(q, x) * (0.8 + 0.08 * sin29(j + i))));
         }
-        G3.dodaj(o, 0.09 + r() * 0.12, 0, "#ffeacf", { boki: 6, seg: 30 });
+        G4.dodaj(o, 0.09 + r() * 0.12, 0, "#ffeacf", { boki: 6, seg: 30 });
       }
-      const mk = kule(K3, { falista: 0.05 }), mt = kule(KR3, { falista: 0.01, po: "c+=a*.20+vec3(1.,.96,.75)*pow(fr,3.)*.5;" }), mg = G3.siatka(), bi = niesione(ru, telefon ? 26 : 44, { t: ["bialko", "cck", "bialko"], r: 0.2, v: 1.5, q: [0.15, 0.78], zas: 26, kreci: 0.1 });
+      const mk = kule(K3, { falista: 0.05 }), mt = kule(KR3, { falista: 0.01, po: "c+=a*.20+vec3(1.,.96,.75)*pow(fr,3.)*.5;" }), mg = G4.siatka(), bi = niesione(ru, telefon ? 26 : 44, { t: ["bialko", "cck", "bialko"], r: 0.2, v: 1.5, q: [0.15, 0.78], zas: 26, kreci: 0.1 });
       for (const m of [mk, mt, mg, bi]) {
         m.frustumCulled = false;
         g.add(m);
@@ -56516,7 +56523,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     dodatki({ ru, g, w, jakosc: jakosc2, telefon }) {
       for (const j of JADRA) j.y = ru.y(j.s, j.x) + j.r - 0.9;
       const r = ziarno(14), at = (s, x, y) => ru.xy(s, x, y), wol = (p, rr, tylko) => JADRA.every((j) => hypot25(p.s - j.s, p.x - j.x, p.y - j.y) > j.r + rr + 0.3), pod = (s, x) => ru.y(cl(s, 0.5, DL2 - 0.5), x), tel = telefon;
-      const los = (rr, f2) => {
+      const los2 = (rr, f2) => {
         for (let i = 0; i < 60; i++) {
           const s = 3 + r() * (DL2 - 6), R2 = r0(s / DL2), a = r() * TAU, q = sqrt21(r()) * (R2 - 2), p = { s, x: cos30(a) * q, y: sin30(a) * q };
           const d = pod(p.s, p.x);
@@ -56533,7 +56540,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       g.add(J);
       const MI = [], ile = tel ? 74 : 135;
       for (let i = 0; i < ile; i++) {
-        const p = los(1.3, (q) => hypot25(q.s - RER.s, q.x - RER.x) > 6 && hypot25(q.s - SER.s, q.x - SER.x) > 5.5 && hypot25(q.s - TL.s, q.x - TL.x) > 5);
+        const p = los2(1.3, (q) => hypot25(q.s - RER.s, q.x - RER.x) > 6 && hypot25(q.s - SER.s, q.x - SER.x) > 5.5 && hypot25(q.s - TL.s, q.x - TL.x) > 5);
         if (!p) continue;
         const l = 1.9 + r() * 1.7;
         MI.push({ t: "pan", p: at(p.s, p.x, p.y), r: 0.92 + r() * 0.25, sp: [l, 1, 1], inne: { c: ["#f0734e", "#e8604a", "#f58a5c"][i % 3], j: "#ffb080", rj: 0.01, zi: 0 }, f: r() * 9 });
@@ -56568,18 +56575,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m.frustumCulled = false;
         g.add(m);
       }
-      const G3 = new Rurki(jakosc2), P0 = [], SW_ = [];
+      const G4 = new Rurki(jakosc2), P0 = [], SW_ = [];
       for (let i = 0; i < (tel ? 22 : 34); i++) P0.push([SER.s + (r() - 0.5) * 9, SER.x + (r() - 0.5) * 8, r() * 9]);
       for (let i = 0; i < P0.length; i++) {
         const L4 = P0.map((p, j) => [hypot25(p[0] - P0[i][0], p[1] - P0[i][1], p[2] - P0[i][2]), j]).filter((q) => q[1] > i).sort((a, b) => a[0] - b[0]).slice(0, 2);
         for (const [, j] of L4) {
           const A = P0[i], B2 = P0[j], q = (p) => at(p[0], p[1], pod(p[0], p[1]) + 1 + p[2]), a = q(A), b = q(B2), c = a.clone().lerp(b, 0.5).add(V5(r() - 0.5, r() - 0.5, r() - 0.5).multiplyScalar(1.6));
-          G3.dodaj([a, c, b], 0.34, 3, ["#ffd9b0", "#ffc8a0", "#ffe2ba"][i % 3], { boki: 8, seg: 14, f: (t) => 1 + 0.55 * (abs32(t - 0.5) * 2) ** 3 });
+          G4.dodaj([a, c, b], 0.34, 3, ["#ffd9b0", "#ffc8a0", "#ffe2ba"][i % 3], { boki: 8, seg: 14, f: (t) => 1 + 0.55 * (abs32(t - 0.5) * 2) ** 3 });
         }
       }
       for (let i = 0; i < (tel ? 9 : 14); i++) {
         const a = i * 2.4, s0 = 29 + 5 * sin30(i * 1.7), e2 = 13 + r() * 14, s1 = cl(s0 + (i % 2 ? 1 : -1) * e2, 2, DL2 - 2), x1 = cl(cos30(a) * r0(s1 / DL2) * 0.8, -18, 18), A = at(s0, cos30(a) * 3, max32(pod(s0, cos30(a) * 3) + 1.5, -3 + sin30(a) * 6)), B2 = at(s1, x1, max32(pod(s1, x1) + 0.5, sin30(a) * r0(s1 / DL2) * 0.7));
-        G3.dodaj([A, A.clone().lerp(B2, 0.35).add(V5(0, 0.6, 0)), A.clone().lerp(B2, 0.7).add(V5(0, 0.3, 0)), B2], 0.1, 3, ["#ffe2b8", "#ffd6c0"][i % 2], { boki: 5, seg: 14 });
+        G4.dodaj([A, A.clone().lerp(B2, 0.35).add(V5(0, 0.6, 0)), A.clone().lerp(B2, 0.7).add(V5(0, 0.3, 0)), B2], 0.1, 3, ["#ffe2b8", "#ffd6c0"][i % 2], { boki: 5, seg: 14 });
       }
       for (let q = 0; q < 6; q++) {
         const y = pod(GOL.s, GOL.x) + 2 + q * 0.62, w_ = 3.9 - 0.35 * abs32(q - 2.2);
@@ -56589,11 +56596,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             const t = j / 10 * 2 - 1;
             o.push(at(GOL.s + t * w_, GOL.x + (i - 0.5) * 1.1 + 0.5 * sin30(t * 2 + q), y + 0.85 * t * t));
           }
-          G3.dodaj(o, 0.3, 3, ["#ffcf7a", "#ffc070", "#ffdc92"][q % 3], { boki: 8, seg: 26, f: (t) => 0.95 + 0.55 * (abs32(t - 0.5) * 2) ** 6 });
+          G4.dodaj(o, 0.3, 3, ["#ffcf7a", "#ffc070", "#ffdc92"][q % 3], { boki: 8, seg: 26, f: (t) => 0.95 + 0.55 * (abs32(t - 0.5) * 2) ** 6 });
         }
       }
       for (const p of P0) SW_.push({ t: "pan", p: at(p[0], p[1], pod(p[0], p[1]) + 1 + p[2]), r: 0.56, inne: { c: "#ffcfa4", j: "#ffe6c8", rj: 0.3, zi: 0 } });
-      const mG = G3.siatka();
+      const mG = G4.siatka();
       mG.frustumCulled = false;
       g.add(mG);
       const GK = [];
@@ -56607,13 +56614,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         TLU.push({ t: "tluszcz", p: at(s, x, pod(s, x) + R2 * 0.92 + (i > 8 ? 3 + r() * 3 : 0)), r: R2 });
       }
       for (let i = 0; i < 9; i++) {
-        const p = los(1);
+        const p = los2(1);
         if (p) TLU.push({ t: "tluszcz", p: at(p.s, p.x, p.y), r: 0.5 + r() * 0.7 });
       }
       const PX = [];
       for (const q of SW_) TLU.push(q);
       for (let i = 0; i < 26; i++) {
-        const p = los(0.8);
+        const p = los2(0.8);
         if (p) PX.push({ t: "neuron", p: at(p.s, p.x, p.y), r: 0.62 + r() * 0.3, inne: { c: "#7fc4b4", j: "#2f6a78", rj: 0.42, zi: 0 } });
       }
       const mg = kule(GK, { falista: 0.08 }), mt = kule(TLU, { falista: 6e-3, po: "c+=a*.16+vec3(1.,.97,.82)*pow(fr,3.)*.5;" }), mp = kule(PX, { falista: 0.03 });
@@ -56621,9 +56628,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m.frustumCulled = false;
         g.add(m);
       }
-      const PE = Array.from({ length: tel ? 14 : 24 }, (_, i) => ({ f: r(), z: i % 2, x: (r() - 0.5) * 13, y: 2 + r() * 9, a: r() * TAU })), me = kule(PE.map((p) => ({ t: p.z ? "zolc" : "bialko", p: V5(), r: 1, inne: p.z ? { c: "#d8c23a", j: "#8fae2a", rj: 0.6 } : { c: "#ffd9b4", j: "#ff9a6a", rj: 0.55 } })), { falista: 0.02 }), M3 = new Matrix4(), Q = new Quaternion(), z = V5();
-      me.frustumCulled = false;
-      g.add(me);
+      const PE = Array.from({ length: tel ? 14 : 24 }, (_, i) => ({ f: r(), z: i % 2, x: (r() - 0.5) * 13, y: 2 + r() * 9, a: r() * TAU })), me2 = kule(PE.map((p) => ({ t: p.z ? "zolc" : "bialko", p: V5(), r: 1, inne: p.z ? { c: "#d8c23a", j: "#8fae2a", rj: 0.6 } : { c: "#ffd9b4", j: "#ff9a6a", rj: 0.55 } })), { falista: 0.02 }), M3 = new Matrix4(), Q2 = new Quaternion(), z = V5();
+      me2.frustumCulled = false;
+      g.add(me2);
       {
         const RB = [];
         for (let i = 0; i < (tel ? 90 : 170); i++) {
@@ -56639,10 +56646,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const t = e2.S.t;
           PE.forEach((p, i) => {
             const f2 = (p.f + t / (p.z ? 15 : 19)) % 1, s = p.z ? lerp2(GOL.s - 5, DL2 - 1.4, f2) : lerp2(GOL.s, 1.5, f2), x = lerp2(p.z ? 5 : GOL.x, p.x, gl(0, 0.4, f2)) * (p.z ? lerp2(1, 0.25, gl(0.6, 1, f2)) : 1) + sin30(t * 0.7 + p.a) * 0.5, y = pod(s, x) + lerp2(3, p.y, gl(0, 0.4, f2)) * (p.z ? lerp2(1, 0.5, gl(0.7, 1, f2)) : 1) + sin30(t * 0.9 + p.a * 2) * 0.3, R2 = (0.42 + 0.22 * sin30(p.a) ** 2) * gl(0, 0.08, f2) * gl(1, 0.94, f2);
-            M3.compose(at(s, x, y), Q, z.set(R2, R2, R2));
-            me.setMatrixAt(i, M3);
+            M3.compose(at(s, x, y), Q2, z.set(R2, R2, R2));
+            me2.setMatrixAt(i, M3);
           });
-          me.instanceMatrix.needsUpdate = true;
+          me2.instanceMatrix.needsUpdate = true;
         },
         // cząsteczka po cząsteczce: przez stosy siateczki i gniazda organelli nie da się przejść na wylot
         pchnij(G_) {
@@ -56720,7 +56727,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return { rysuj(e2, s) {
         m.rusz(e2.S.t, s);
         s2.rusz(e2.S.t, s);
-      }, pchnij: (G3) => abs33(G3.vs) < 0.3 ? 0 : G3.vs > 0 ? 1.3 : 0 };
+      }, pchnij: (G4) => abs33(G4.vs) < 0.3 ? 0 : G4.vs > 0 ? 1.3 : 0 };
     }
   };
   var torSzczeliny = () => {
@@ -56842,19 +56849,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       lista2.push(x);
       return x;
     };
-    const br = DW2?.wsp.brodawka, Z4 = T["p-z-przewod-zolciowy"], os = Z4.os.map(wek2), pw = DW2 ? DW2.ru.punkt(br.s, br.th, DW2.ru.R0(br.s, br.th)) : os[os.length - 1].clone(), nw = DW2 ? pw.clone().sub(DW2.ru.v3(DW2.ru.C, br.s)).normalize() : os[os.length - 2].clone().sub(pw).normalize();
+    const br = DW2?.wsp.brodawka, Z5 = T["p-z-przewod-zolciowy"], os = Z5.os.map(wek2), pw = DW2 ? DW2.ru.punkt(br.s, br.th, DW2.ru.R0(br.s, br.th)) : os[os.length - 1].clone(), nw = DW2 ? pw.clone().sub(DW2.ru.v3(DW2.ru.C, br.s)).normalize() : os[os.length - 2].clone().sub(pw).normalize();
     while (os.length && os[os.length - 1].distanceTo(pw) < 9) {
       os.pop();
-      Z4.r.pop();
+      Z5.r.pop();
     }
     os.push(pw.clone().addScaledVector(nw, 5.2), pw.clone().addScaledVector(nw, 2.4), pw.clone().addScaledVector(nw, 0.9), pw.clone().addScaledVector(nw, -0.35));
-    Z4.r.push(1.95, 1.75, 1.35, 1.4);
-    const zolT = { os: os.map(tn), r: Z4.r };
+    Z5.r.push(1.95, 1.75, 1.35, 1.4);
+    const zolT = { os: os.map(tn), r: Z5.r };
     const DLB = 8.2, uB = (() => {
       let L4 = 0;
       for (let i = 1; i < os.length; i++) L4 += os[i].distanceTo(os[i - 1]);
       return 1 - DLB / L4;
-    })(), Pe = T["p-z-przewod-pecherzykowy"], Le = T["p-z-galaz-lewa"], Tr = T["p-t-przewod-trzustkowy"], We = T["p-z-wewnatrzwatrobowe"], sr = wek2(Z4.os[0]);
+    })(), Pe = T["p-z-przewod-pecherzykowy"], Le = T["p-z-galaz-lewa"], Tr = T["p-t-przewod-trzustkowy"], We = T["p-z-wewnatrzwatrobowe"], sr = wek2(Z5.os[0]);
     const bud = (katy) => ciag({
       ciecz: !!katy,
       id: "zolc",
@@ -56970,8 +56977,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       pchnij: pchnijP
     })), pr = pech.ru;
     yield;
-    function rytmZ(S, G3, dt, sw) {
-      plyn2(S, G3, dt, sw);
+    function rytmZ(S, G4, dt, sw) {
+      plyn2(S, G4, dt, sw);
       const f2 = sw.ru.fale, L4 = sw.ru.L, w = sw.wsp, bl = S.przej?.brama == "brodawka";
       let o = max35(otwarcie2(S.t), stan4.wyrzut > 0 || bl ? 1 : 0);
       stan4.otw += (o - stan4.otw) * min32(1, dt * (o > stan4.otw ? 4 : 6));
@@ -56980,27 +56987,27 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const p = S.t * 0.9 % 26;
       f2[0].set(lerp2(20, L4 - 6, p / 26), 1 / 5.5, 0.1 * gl(0, 3, p) * gl(26, 22, p), 0.2);
       if (stan4.wyrzut > 0) {
-        stan4.wyrzut = G3.sw == DW2 && !S.przej ? 0 : stan4.wyrzut - dt;
-        if (G3.sw == sw && !S.jazda && !S.przej && G3.s < L4 - 9) S.jazda = { cel: L4 - 5.4, t: 0, v: 8, vm: telefon ? 19 : 22, moc: 0 };
+        stan4.wyrzut = G4.sw == DW2 && !S.przej ? 0 : stan4.wyrzut - dt;
+        if (G4.sw == sw && !S.jazda && !S.przej && G4.s < L4 - 9) S.jazda = { cel: L4 - 5.4, t: 0, v: 8, vm: telefon ? 19 : 22, moc: 0 };
       }
-      if (DW2 && (S.przej || G3.sw == sw || G3.sw == DW2 && abs35(G3.s - br.s) < 60 * G3.k)) {
+      if (DW2 && (S.przej || G4.sw == sw || G4.sw == DW2 && abs35(G4.s - br.s) < 60 * G4.k)) {
         const m = lerp2(0.3, 0.92, stan4.otw);
         DW2.dziura(2, br.s, br.th, m, m * 1.05);
         const we = DW2.wejscia.find((q) => q.id == "brodawka");
         if (we) we.zamkniete = stan4.otw < 0.55;
       }
     }
-    function pchnijZ(G3, S, dt, sw) {
+    function pchnijZ(G4, S, dt, sw) {
       if (S.jazda) return 0;
-      const stoi = abs35(G3.vs) < 0.3;
-      S.naFali = cos33(G3.kier) > 0.2 ? 1 : 0;
-      let p = stoi || G3.vs < 0 ? 0 : 1;
-      if (stan4.otw > 0.5 && G3.s > sw.wsp.zwieracz - 5) p = max35(p, G3.vs < -0.3 ? 1.2 : G3.s > sw.wsp.zwieracz - 0.6 ? 8 : 5.5);
+      const stoi = abs35(G4.vs) < 0.3;
+      S.naFali = cos33(G4.kier) > 0.2 ? 1 : 0;
+      let p = stoi || G4.vs < 0 ? 0 : 1;
+      if (stan4.otw > 0.5 && G4.s > sw.wsp.zwieracz - 5) p = max35(p, G4.vs < -0.3 ? 1.2 : G4.s > sw.wsp.zwieracz - 0.6 ? 8 : 5.5);
       return p;
     }
     const CY = { spokoj: 40, sygnal: 5, skurcz: 4.5 };
-    function rytmP(S, G3, dt, sw) {
-      const tu = G3.sw == sw, w = sw.wsp, f2 = sw.ru.fale;
+    function rytmP(S, G4, dt, sw) {
+      const tu = G4.sw == sw, w = sw.wsp, f2 = sw.ru.fale;
       stan4.cykl = (stan4.cykl ?? 0) + dt * (tu ? 1 : 0.4);
       const c = stan4.cykl, a = c - CY.spokoj, b = a - CY.sygnal;
       stan4.cck = gl(0, 1.2, a) * gl(CY.skurcz, 0, b - 0.5);
@@ -57017,18 +57024,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         S.dymek = "Jelito da\u0142o znak: cholecystokinina p\u0142ynie naczyniami \u015Bciany. Zaraz p\u0119cherzyk si\u0119 skurczy!";
       }
       if (a < 0) stan4.dymek = 0;
-      if (tu && b > 0.5 && q < 0.8 && !S.jazda && !S.przej && !stan4.wyrzut_ && G3.s > 6) {
+      if (tu && b > 0.5 && q < 0.8 && !S.jazda && !S.przej && !stan4.wyrzut_ && G4.s > 6) {
         stan4.wyrzut_ = 1;
         stan4.wyrzut = 18;
-        S.jazda = { cel: sw.ru.L - 1.6 * G3.k * 0 - 0.9, t: 0, v: 6, vm: telefon ? 17 : 20, moc: 0 };
-        G3.radosc = 1;
+        S.jazda = { cel: sw.ru.L - 1.6 * G4.k * 0 - 0.9, t: 0, v: 6, vm: telefon ? 17 : 20, moc: 0 };
+        G4.radosc = 1;
       }
       if (b < 0) stan4.wyrzut_ = 0;
     }
-    function pchnijP(G3, S) {
+    function pchnijP(G4, S) {
       if (S.jazda) return 0;
-      const stoi = abs35(G3.vs) < 0.3;
-      return G3.s > pr.L - 34 && !stoi ? 0.5 : 0;
+      const stoi = abs35(G4.vs) < 0.3;
+      return G4.s > pr.L - 34 && !stoi ? 0.5 : 0;
     }
     if (DW2 && !DW2.wejscia.some((w) => w.id == "brodawka")) {
       const i = DW2.K.findIndex((q) => br.s >= q.s0 && br.s < q.s1);
@@ -57043,7 +57050,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       przejscia.brodawka = () => ({ z: DW2.id, do: "zolc", T: 3.3, przez: [n(-1.4 * kD), n(-0.2), n(2.4)], s: Lz - 7.4, x: 0, yB: PI25, zGory: 0.1, dip: 0.15, ciasno: 1, brama: "brodawka" });
       przejscia.dwunastnica = () => ({ z: "zolc", do: DW2.id, T: 2.8, przez: [n(1.2), n(-0.6), n(-1.3 * kD)], s: br.s + 4.5, x: DW2.ru.promien(br.s) * sin33(br.th) * 0.62, yB: 0, zGory: 0.9, dip: 0.1, ciasno: 0.8, brama: "brodawka", lad: 1 });
       sas.push([DW2.id, () => br.s, "zolc", Lz - 1], ["zolc", () => Lz, DW2.id, br.s]);
-      autoL.push((G3) => G3.sw == zolc && G3.s > Lz - 1.15 ? "dwunastnica" : null);
+      autoL.push((G4) => G4.sw == zolc && G4.s > Lz - 1.15 ? "dwunastnica" : null);
     }
     {
       const n = (d) => pP.clone().addScaledVector(nP, d), k = zr.skala(wZ.pech.s), kP = pr.skala(pr.L - 2);
@@ -57051,14 +57058,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       przejscia.pecherzyk = () => ({ z: "zolc", do: "pecherzyk", T: 2.2, przez: [n(-1.2 * k), n(0.5), n(1.6)], s: pr.L - 3.6, yB: PI25, zGory: 0.1, dip: 0.1, ciasno: 0.5 });
       przejscia.zpecherzyka = () => ({ z: "pecherzyk", do: "zolc", T: 1.9, przez: [n(1.4), n(0.2), n(-1.1 * k)], s: wZ.pech.s + 4.2, x: 0, yB: 0, zGory: 0.3, dip: 0.1, ciasno: 0.5 });
       sas.push(["zolc", () => wZ.pech.s, "pecherzyk", pr.L - 1], ["pecherzyk", () => pr.L, "zolc", wZ.pech.s]);
-      autoL.push((G3) => {
-        if (G3.sw == pech && G3.s > pr.L - 1.35) return "zpecherzyka";
+      autoL.push((G4) => {
+        if (G4.sw == pech && G4.s > pr.L - 1.35) return "zpecherzyka";
       });
     }
-    function plyn2(S, G3, dt, sw) {
-      if (G3.sw != sw) return;
+    function plyn2(S, G4, dt, sw) {
+      if (G4.sw != sw) return;
       if (S.jazda) stan4.plynie = S.t;
-      else if (!S.przej && stan4.plynie && S.t - stan4.plynie < 2.4 && G3.s < 14 * sw.ru.skala(0)) S.jazda = { cel: sw.przystanki[0], t: 0.4, v: 7, vm: telefon ? 17 : 20, moc: 0 };
+      else if (!S.przej && stan4.plynie && S.t - stan4.plynie < 2.4 && G4.s < 14 * sw.ru.skala(0)) S.jazda = { cel: sw.przystanki[0], t: 0.4, v: 7, vm: telefon ? 17 : 20, moc: 0 };
     }
     const maly2 = (id, n, odc, skala, o = {}) => {
       const sw = ciag({ id, n, jakosc: jakosc2, telefon, gora: [0, 1, 0], krok: o.krok || 0.25, wygladz: o.wygladz || 1.2, wygladzK: o.wygladzK ?? 2, obwod: o.obwod || 24, oknoK: o.oknoK || 1.5, koniecA: o.kA ?? 0, koniecB: o.kB ?? 0, odcinki: odc, wsp: o.wsp, rytm: o.rytm, pchnij: o.pchnij });
@@ -57112,17 +57119,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     pech.wejscia.push({ id: "nablonek", n: "nab\u0142onek p\u0119cherzyka", s: wN.s, th: wN.th, kr: 0, rura: "nablonek", przycisk: "Wci\u015Bnij si\u0119 z wod\u0105 mi\u0119dzy kom\xF3rki", zasieg: 3.4, blask: 0.9 });
     zra.korzen.poz.copy(zr.v3(zr.C, 0));
     skalowanyOdswiez(zra);
-    function pradZ(G3, S) {
+    function pradZ(G4, S) {
       if (S.jazda) return 0;
-      S.naFali = cos33(G3.kier) > 0.2 ? 1 : 0;
-      return abs35(G3.vs) < 0.3 || G3.vs < 0 ? 0 : 1;
+      S.naFali = cos33(G4.kier) > 0.2 ? 1 : 0;
+      return abs35(G4.vs) < 0.3 || G4.vs < 0 ? 0 : 1;
     }
     const styk = (A, B2, a, b) => {
       const kA = A.ru.skala(A.ru.L), kB = B2.ru.skala(0), na2 = `${A.id}>${B2.id}`, nb2 = `${B2.id}>${A.id}`;
       przejscia[na2] = () => ({ z: A.id, do: B2.id, T: 0.9, przez: [doMm(A, A.ru.xy(A.ru.L - 0.8 * kA, 0, -A.ru.promien(A.ru.L) * 0.8))], s: 5.2 * kB, x: 0, yB: 0, zGory: 0.05, ciasno: 0, rowno: 1 });
       przejscia[nb2] = () => ({ z: B2.id, do: A.id, T: 0.9, przez: [doMm(B2, B2.ru.xy(0.8 * kB, 0, -B2.ru.promien(0) * 0.8))], s: A.ru.L - 5.2 * kA, x: 0, yB: PI25, zGory: 0.05, ciasno: 0, rowno: 1 });
       sas.push([A.id, () => A.ru.L, B2.id, 0.5 * kB], [B2.id, () => 0, A.id, A.ru.L - 0.5 * kA]);
-      autoL.push((G3) => G3.sw == A && G3.s > A.ru.L - 2.2 * kA ? na2 : G3.sw == B2 && G3.s < 2.2 * kB ? nb2 : null);
+      autoL.push((G4) => G4.sw == A && G4.s > A.ru.L - 2.2 * kA ? na2 : G4.sw == B2 && G4.s < 2.2 * kB ? nb2 : null);
     };
     styk(kn, pz2);
     styk(pz2, zolc);
@@ -57234,9 +57241,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         r02(e2);
       };
     }
-    const sasiedzi = (sw, s) => sas.filter(([a, f2]) => a == sw.id && abs35(f2() - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 26).map(([, , b, sb]) => ({ sw: b == DW2?.id ? DW2 : swiaty[b], s: sb })), auto = (G3) => {
+    const sasiedzi = (sw, s) => sas.filter(([a, f2]) => a == sw.id && abs35(f2() - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 26).map(([, , b, sb]) => ({ sw: b == DW2?.id ? DW2 : swiaty[b], s: sb })), auto = (G4) => {
       for (const f2 of autoL) {
-        const a = f2(G3);
+        const a = f2(G4);
         if (a) return a;
       }
       return null;
@@ -57259,7 +57266,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       J.przejscia = Object.assign(wt.przejscia, { ...p0, ...wt.przejscia });
       J.stanWatroby = wt.stan;
       J.sasiedzi = (sw, s) => [...sw.id in wt.swiaty ? [] : s0(sw, s), ...wt.sasiedzi(sw, s)];
-      J.auto = (G3) => (G3.sw.id in wt.swiaty ? null : a0(G3)) || wt.auto(G3);
+      J.auto = (G4) => (G4.sw.id in wt.swiaty ? null : a0(G4)) || wt.auto(G4);
       J.otwarte = (w) => ot0(w) || wt.otwarte(w);
       for (const x of wt.lista) o.naNowy?.(x);
     };
@@ -57289,7 +57296,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
 
   // swiat/gruczol-tkanka.js
   var { sin: sin34, cos: cos34, min: min33, max: max36, abs: abs36, exp: exp35, sqrt: sqrt25, PI: PI26, pow: pow20, floor: floor21, round: round7, hypot: hypot28, log2: log23 } = Math;
-  Object.assign(KOMORKI, { zymogen: { c: "#e0375c", j: "#ffb0b4", rj: 0.35, zi: 0 }, enzym: { c: "#ff8a6a", j: "#fff0c8", rj: 0.5, zi: 0 }, wodor: { c: "#bfe8ff", j: "#ffffff", rj: 0.55, zi: 0 }, sod: { c: "#ffd34a", j: "#fff6c8", rj: 0.5, zi: 0 }, chlor: { c: "#8fe6b0", j: "#f0fff0", rj: 0.5, zi: 0 }, amylaza: { c: "#c79af0", j: "#fff0ff", rj: 0.5, zi: 0 }, sluzS: { c: "#fff4e6", j: "#ffffff", rj: 0.6, zi: 0.1 }, insulina: { c: "#b59cff", j: "#ffffff", rj: 0.5, zi: 0 }, glukagon: { c: "#ff6f8e", j: "#ffe0e4", rj: 0.5, zi: 0 } });
+  Object.assign(KOMORKI, { zymogen: { c: "#e0304e", j: "#ffb0b4", rj: 0.01, zi: 0 }, enzym: { c: "#ff8a5a", j: "#fff0c8", rj: 0.01, zi: 0 }, wodor: { c: "#a9e2ff", j: "#ffffff", rj: 0.01, zi: 0 }, sod: { c: "#ffd34a", j: "#fff6c8", rj: 0.5, zi: 0 }, chlor: { c: "#8fe6b0", j: "#f0fff0", rj: 0.5, zi: 0 }, amylaza: { c: "#c79af0", j: "#fff0ff", rj: 0.5, zi: 0 }, sluzS: { c: "#fff4e6", j: "#ffffff", rj: 0.6, zi: 0.1 }, insulina: { c: "#a486ff", j: "#ffffff", rj: 0.01, zi: 0 }, glukagon: { c: "#ff5f84", j: "#ffe0e4", rj: 0.01, zi: 0 } });
   var _q = {};
   var komorka3 = (s, th, r, rozm) => {
     const q = HK / rozm, o = hep3(r * cos34(th) * q, r * sin34(th) * q, s * q, _q), t = cl(o.e / 0.5);
@@ -57311,11 +57318,11 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
  float dn=max(dot(dl,nl),.12); vec3 cp=cC-nl*dot(cC-X,nl); float mk=smoothstep(.02,.16,e);
  // g\u0142\u0119bia: r\xF3\u017Cowy szczyt \u2192 zasadoch\u0142onna podstawa z pr\u0105\u017Ckami siateczki szorstkiej
  vec3 P1=X+dl*(q.gle*.9/dn); float pr1=texture2D(tRozne,vec2(dot(P1,et)*.10+P1.x*.03,P1.z*.07)+id).r; vec3 bg=mix(q.d,q.g,.30+.34*smoothstep(.55,.0,e)); bg*=.80+.42*pr1; { vec3 P2=X+dl*(q.gj*.8/dn)-cp; float la=length(P2-nl*dot(P2,nl)); bg*=1.-q.rer*.20*smoothstep(.35,.9,sin(la*7.+pr1*7.)); }
- ${o.kosz ? `{ vec3 P3=X+dl*(${o.kosz.toFixed(1)}/dn), c3; float i3; vec4 h3=hep3(tKom,P3*.36+7.3,c3,i3); c3=(c3-7.3)/.36; vec3 v3_=P3-c3; v3_-=nl*dot(v3_,nl); vec3 tt=normalize(cross(nl,vec3(.31,.77,.55))),bb=cross(nl,tt); float x3=dot(v3_,tt),y3=dot(v3_,bb),l3=length(v3_),a3=atan(y3,x3); float ra=abs(sin(a3*2.5+i3*9.+.25*sin(l3*.7)))*l3, sz=mix(1.0,1.9,uKosz)*smoothstep(12.5,3.,l3)+.05; float rm=max(smoothstep(sz,sz*.45,ra)*smoothstep(12.5,8.,l3),smoothstep(3.6,2.4,l3)); vec3 km=mix(vec3(.80,.16,.26),vec3(1.,.40,.30),uKosz)*(.75+.4*sin(l3*3.-uCzas*uKosz*9.)*uKosz+.25*pr1); bg=mix(bg,km,rm*.82); bg=mix(bg,vec3(.42,.12,.36),smoothstep(1.7,1.2,l3)*.8); swW+=rm*uKosz*.10; }` : ""}
+ ${o.kosz ? `{ vec3 P3=X+dl*(${o.kosz.toFixed(1)}/dn), c3; float i3; vec4 h3=hep3(tKom,P3*.36+7.3,c3,i3); c3=(c3-7.3)/.36; vec3 v3_=P3-c3; v3_-=nl*dot(v3_,nl); vec3 tt=normalize(cross(nl,vec3(.31,.77,.55))),bb=cross(nl,tt); float x3=dot(v3_,tt),y3=dot(v3_,bb),l3=length(v3_),a3=atan(y3,x3); float ra=abs(sin(a3*2.5+i3*9.+.25*sin(l3*.7)))*l3, sz=mix(1.0,1.9,uKosz)*smoothstep(12.5,3.,l3)+.05; float rm=max(smoothstep(sz,sz*.45,ra)*smoothstep(12.5,8.,l3),smoothstep(3.6,2.4,l3)); vec3 km=mix(vec3(.80,.16,.26),vec3(1.,.40,.30),uKosz)*(.75+.4*sin(l3*3.-uCzas*uKosz*9.)*uKosz+.25*pr1); rm*=smoothstep(.02,.22,h3.y); bg=mix(bg,km,rm*.82); bg=mix(bg,vec3(.42,.12,.36),smoothstep(1.7,1.2,l3)*.8); swW+=rm*uKosz*.10; }` : ""}
  // j\u0105dro: sp\u0142aszczona albo okr\u0105g\u0142a bry\u0142a w g\u0142\u0119bi kom\xF3rki
  float tz=1e3; vec3 ko=bg; { vec3 cn=cp+nl*q.gj, v=X-cn; float a=1./q.sp-1.; vec3 v2=v+nl*dot(v,nl)*a, d2=dl+nl*dot(dl,nl)*a; float A=dot(d2,d2),b=dot(v2,d2)/A,D=b*b-(dot(v2,v2)-q.rj*q.rj)/A; if(D>0.){ float t=-b-sqrt(D); vec3 nn=normalize(v2+d2*t); float ch=.86+.32*smoothstep(.35,.72,texture2D(tRozne,nn.xy*.33+nn.z*.2+id).g), jd=smoothstep(.80,.90,dot(nn,normalize(-dl+et*.35+ez*.25))); vec3 kj=q.j*(ch*(.62+.6*max(dot(nn,-dl),0.)))*1.25; kj=mix(kj,q.j*.42,jd*.75); ko=mix(ko,kj,smoothstep(0.,.5,sqrt(D)/q.rj*2.)*mk*.92); } }
  // ziarna: marsz promienia przez krat\u0119 kulek
- float zn=0.; if(q.ges>.01){ vec3 oo=X/q.sk,p=floor(oo),st=vec3(dl.x<0.?-1.:1.,dl.y<0.?-1.:1.,dl.z<0.?-1.:1.),iv=st/max(abs(dl),vec3(1e-3)),tM=(p+step(vec3(0.),dl)-oo)*iv; iv=abs(iv); float gw=q.gle/q.sk,gst=q.ges*smoothstep(.02,.13,e); for(int i=0;i<KROKI;i++){ vec4 hh=los3(p); float rr=q.rz*(.80+.28*hh.w); vec3 cc=p+.5+hh.xyz*(1.-2.*rr)*.95-oo; float gd=dot(cc,nl)/gw; if(fract(hh.w*7.3)<gst*(1.-smoothstep(.45,1.05,gd))&&gd>-.1){ float b=dot(cc,dl),D=b*b-dot(cc,cc)+rr*rr; if(D>0.&&b>0.){ float t=b-sqrt(D); vec3 nn=normalize(dl*t-cc); vec3 kz=mix(q.z1,q.z2,hh.w); float up=dot(nn,ul)*.5+.5, fr=pow(1.-max(dot(nn,-dl),0.),2.); vec3 cz=kz*(.55+.62*up)+kz*fr*.45; cz=mix(cz,mix(kz*(.80+.26*up),kz*kz*vec3(.86,.62,.80),smoothstep(.30,.95,fr)),q.prz); float sp=pow(max(dot(reflect(dl,nn),normalize(ul-dl*.6)),0.),24.); cz+=vec3(1.,.92,.84)*sp*.65; float gg=clamp(gd,0.,1.); cz=mix(cz,bg*1.02,gg*gg*.72); float kra=smoothstep(0.,.10,sqrt(D)); float al=kra*mix(1.,.62,q.prz); ko=mix(ko,cz,al); zn=al*(1.-gg); break; } } if(tM.x<tM.y&&tM.x<tM.z){ p.x+=st.x; tM.x+=iv.x; } else if(tM.y<tM.z){ p.y+=st.y; tM.y+=iv.y; } else { p.z+=st.z; tM.z+=iv.z; } } }
+ float zn=0.; if(q.ges>.01){ vec3 oo=X/q.sk,p=floor(oo),st=vec3(dl.x<0.?-1.:1.,dl.y<0.?-1.:1.,dl.z<0.?-1.:1.),iv=st/max(abs(dl),vec3(1e-3)),tM=(p+step(vec3(0.),dl)-oo)*iv; iv=abs(iv); float gw=q.gle/q.sk,gst=q.ges,brg=smoothstep(.02,.11,e); for(int i=0;i<KROKI;i++){ vec4 hh=los3(p); float rr=q.rz*(.80+.28*hh.w); vec3 cc=p+.5+hh.xyz*(1.-2.*rr)*.95-oo; float gd=dot(cc,nl)/gw; if(fract(hh.w*7.3)<gst*(1.-smoothstep(.45,1.05,gd))${o.cale ? "&&dot(cc,nl)>rr*.94)" : "&&gd>-.1)"}{ float b=dot(cc,dl),D=b*b-dot(cc,cc)+rr*rr; if(D>0.&&b>0.){ float t=b-sqrt(D); vec3 nn=normalize(dl*t-cc); vec3 kz=mix(q.z1,q.z2,hh.w); float up=dot(nn,ul)*.5+.5, fr=pow(1.-max(dot(nn,-dl),0.),2.); vec3 cz=kz*(.55+.62*up)+kz*fr*.45; cz=mix(cz,mix(kz*(.80+.26*up),kz*kz*vec3(.86,.62,.80),smoothstep(.30,.95,fr)),q.prz); float sp=pow(max(dot(reflect(dl,nn),normalize(ul-dl*.6)),0.),24.); cz+=vec3(1.,.92,.84)*sp*.65; float gg=clamp(gd,0.,1.); cz=mix(cz,bg*1.02,gg*gg*.72); float kra=smoothstep(0.,.10,sqrt(D)); float al=kra*mix(1.,.62,q.prz)*brg; ko=mix(ko,cz,al); zn=al*(1.-gg); break; } } if(tM.x<tM.y&&tM.x<tM.z){ p.x+=st.x; tM.x+=iv.x; } else if(tM.y<tM.z){ p.y+=st.y; tM.y+=iv.y; } else { p.z+=st.z; tM.z+=iv.z; } } }
  ${o.wglebi || ""}
  // granice: obw\xF3dki zamykaj\u0105ce \u2013 ciemniejszy rowek z cienk\u0105 jasn\u0105 nitk\u0105
  float ro=smoothstep(.20,.02,e), ni=smoothstep(.030,.006,e); ko=mix(ko,ko*vec3(.52,.34,.50),ro*.9*(1.-q.kan)); ko=mix(ko,vec3(1.,.86,.80),ni*.55*bl); ko=mix(ko,mix(q.g,vec3(1.,.95,.98),.5),smoothstep(.20,.05,e)*q.kan*.75); swW+=q.kan*smoothstep(.12,.0,e)*.12; ao*=mix(.62,1.,smoothstep(0.,.26,e));
@@ -57334,11 +57341,11 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
  void prazki(vec2 uv,float sila,inout vec3 a,inout vec3 N,vec3 T,vec3 B,inout float sw){ vec4 k=krata(tKom,uv/uKaf); vec2 p=-k.xy*uKaf*.1; float e=k.z,r=length(p),a0=atan(p.y,p.x),n=floor(13.+4.*fract(k.w*31.)),x=a0*n/6.28318+.18*sin(r*5.+k.w*20.); float f=abs(fract(x)-.5)*2., pas=smoothstep(.30,.75,r)*smoothstep(.02,.12,e), zi=smoothstep(.62,.25,f)*(.55+.45*sin(r*11.-uCzas*2.2+k.w*30.+floor(x)*2.4)); a=mix(a,mix(vec3(.62,.20,.22),vec3(1.,.55,.36),smoothstep(.75,.15,f)),pas*sila*.72); N=normalize(N+(T*-sin(a0)+B*cos(a0))*cos(fract(x)*6.28318)*.35*pas*sila); sw+=pas*sila*max(zi,0.)*.10; }` : ""), tresc: `
  float swi=0., ln=vMix.r*14., wid=smoothstep(2.4,4.6,exp2(8.6-ln)), zl=vMix.a;
  float gz=mix(1.,smoothstep(.10,.55,t.b),smoothstep(13.,3.,odl)*(1.-wid)*.5); alb*=.86+.26*r.r; alb=mix(alb*vec3(.86,.60,.58),alb*1.05,gz); alb=mix(alb,alb*vec3(1.,.62,.62),r2.b*.34*(1.-wid)); mokro*=1.12; prze*=.95; { vec3 n0=normalize(vN); float gz0=smoothstep(.60,.15,abs(dot(V,n0))); Nw=normalize(mix(Nw,n0,.85)); N=normalize(mix(N,n0,.25+.65*gz0)); mokro*=1.-.40*gz0; }
- { float ln2=max(ln,${(o.minLn ?? 3.33).toFixed(2)}); float j=floor(ln2-3.32), n0=10.*exp2(j), f=smoothstep(.55,.95,fract(ln2-3.32)); vec3 a1=alb,N1=N,W1=Nw; float o1=ao,m1=mokro,p1=prze,s1=0.; float ws=smoothstep(8.6,6.2,ln2);
-  if(ws>.01){ float sk=n0*1.8/uObw; komorki(vUv.xy*sk,vUv.z,-999.,V,T,B,N1,W1,a1,o1,m1,p1,s1); ${pr ? "prazki(vUv.xy*sk,(1.-f*.999)*smoothstep(7.2,5.2,ln2),a1,N1,T,B,s1);" : ""} if(f>.01&&f<.99){ vec3 a2=alb,N2=N,W2=Nw; float o2=ao,m2=mokro,p2=prze,s2=0.; komorki(vUv.xy*sk*2.,vUv.z,-999.,V,T,B,N2,W2,a2,o2,m2,p2,s2); ${pr ? "prazki(vUv.xy*sk*2.,smoothstep(7.2,5.2,ln2),a2,N2,T,B,s2);" : ""} a1=mix(a1,a2,f); N1=normalize(mix(N1,N2,f)); W1=normalize(mix(W1,W2,f)); o1=mix(o1,o2,f); m1=mix(m1,m2,f); p1=mix(p1,p2,f); s1=mix(s1,s2,f); }
+ { float ln2=max(ln,${(o.minLn ?? 3.33).toFixed(2)}); float j=floor(ln2-3.32), n0=10.*exp2(j), f=smoothstep(.55,.95,fract(ln2-3.32)); if(f>=.99){ n0*=2.; f=0.; } vec3 a1=alb,N1=N,W1=Nw; float o1=ao,m1=mokro,p1=prze,s1=0.; float ws=smoothstep(8.6,6.2,ln2);
+  if(ws>.01){ float sk=n0*1.8/uObw; komorki(vUv.xy*sk,vUv.z,-999.,V,T,B,N1,W1,a1,o1,m1,p1,s1); ${pr ? "prazki(vUv.xy*sk,smoothstep(7.2,5.2,ln2),a1,N1,T,B,s1);" : ""} if(f>.01&&f<.99){ vec3 a2=alb,N2=N,W2=Nw; float o2=ao,m2=mokro,p2=prze,s2=0.; komorki(vUv.xy*sk*2.,vUv.z,-999.,V,T,B,N2,W2,a2,o2,m2,p2,s2); ${pr ? "prazki(vUv.xy*sk*2.,smoothstep(7.2,5.2,ln2),a2,N2,T,B,s2);" : ""} a1=mix(a1,a2,f); N1=normalize(mix(N1,N2,f)); W1=normalize(mix(W1,W2,f)); o1=mix(o1,o2,f); m1=mix(m1,m2,f); p1=mix(p1,p2,f); s1=mix(s1,s2,f); }
    a1*=mix(vec3(1.),alb*1.35,.45); float q=ws*mix(.55,1.,wid); alb=mix(alb,a1,q); N=normalize(mix(N,N1,q)); Nw=normalize(mix(Nw,W1,q)); ao=mix(ao,o1,q); mokro=mix(mokro,m1,q); swi=s1*q; } }
  // sok: przejrzysta, l\u015Bni\u0105ca pow\u0142oka i strumie\u0144 po dnie; po sygnale przebiega fala
- float cz=abs(vTh), nur=texture2D(tRozne,vec2(vUv.x*.055-uCzas*.085,vUv.y*.10)).r, n2=texture2D(tRozne,vec2(vUv.x*.13-uCzas*.17,vUv.y*.21+.3)).g; float rz=smoothstep(.55,.15,cz-.42*(nur-.5))*zl, fl=uFalaS.z*exp(-pow((vUv.z-uFalaS.x)*uFalaS.y,2.)); alb=mix(alb,alb*vec3(.90,.94,1.)+uSok*.10,zl*.5); alb=mix(alb,uSok*(.62+.55*nur),rz*${(o.moc ?? 0.42).toFixed(2)}+fl*.45); mokro=mix(mokro,1.45,max(rz,zl*.5)); N=normalize(N+(T*(nur-.5)+B*(n2-.5))*.9*rz); Nw=N; swi+=rz*.10*smoothstep(.55,.72,n2)+fl*.22; ${o.tresc2 || ""}`, po: `c+=alb*swi*1.6; ${o.po || ""}` });
+ float cz=abs(vTh), nur=texture2D(tRozne,vec2(vUv.x*.055-uCzas*.085,vUv.y*.10)).r, n2=texture2D(tRozne,vec2(vUv.x*.13-uCzas*.17,vUv.y*.21+.3)).g; float rz=smoothstep(.62,.30,cz-.34*(nur-.5))*zl, kau=texture2D(tRozne,vUv.xy*.10+vec2(-uCzas*.05,uCzas*.013)).a*texture2D(tRozne,vUv.xy*.077+vec2(-uCzas*.037,-uCzas*.02)).a, brzS=smoothstep(.0,.25,rz)*smoothstep(.85,.35,rz), fl=uFalaS.z*exp(-pow((vUv.z-uFalaS.x)*uFalaS.y,2.)); alb=mix(alb,alb*vec3(.90,.94,1.)+uSok*.10,zl*.5); alb=mix(alb,uSok*(dot(alb,vec3(.4,.45,.15))*.95+.05),rz*.62); alb=mix(alb,uSok*(.36+.4*nur),rz*.35*${(o.moc ?? 0.42).toFixed(2)}+fl*.45); mokro=mix(mokro,1.45,max(rz,zl*.5)); N=normalize(N+(T*(nur-.5)+B*(n2-.5))*.9*rz); Nw=N; swi+=rz*(.05*smoothstep(.55,.72,n2)+.75*kau)+brzS*.05+fl*.22; ${o.tresc2 || ""}`, po: `c+=alb*swi*1.6; ${o.po || ""}` });
   }
   var reliefKom = (s, th, w, wys = 0.24, sr = 10) => {
     const ln = log23(max36(10, TAU * w.r / sr)) - 3.32, j = max36(0, floor21(ln)), f2 = gl(0.55, 0.95, ln - j), su = w.rura.miarka(s), wy = (q) => TAU * w.r / (10 * 2 ** q) * wys * gl(2.4, 1.2, q);
@@ -57367,7 +57374,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     } };
   };
   function egzocytoza(ru, lista2, t, o = {}) {
-    const im = kule(lista2.map((k) => ({ t, p: V5(), r: 1, inne: o.inne })), { falista: 0.02, stale: true, ...o.mat || {} }), M3 = new Matrix4(), Q = new Quaternion(), p = V5(), z = V5();
+    const im = kule(lista2.map((k) => ({ t, p: V5(), r: 1, inne: o.inne })), { falista: 0.02, stale: true, ...o.mat || {} }), M3 = new Matrix4(), Q2 = new Quaternion(), p = V5(), z = V5();
     im.frustumCulled = false;
     im.rusz = (t2, moc, s0, zas = 40) => {
       for (let i = 0; i < lista2.length; i++) {
@@ -57379,7 +57386,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         }
         const f2 = (t2 * (k.v || 0.09) + k.f) % 1, ak = k.f2 < moc ? 1 : 0, wy = ak ? gl(0, 0.45, f2) : 0.25 + 0.04 * sin34(t2 * 1.3 + k.f * 9), roz = ak ? gl(0.45, 0.62, f2) : 0, r = k.r * (ak ? gl(0, 0.2, f2) * (1 + 0.35 * roz) * gl(1, 0.72, f2) : 1), R2 = ru.R(k.s, k.th);
         ru.punkt(k.s, k.th, R2 + k.r * lerp2(1.1, -0.45, wy) - roz * k.r * 1.6 * f2, p);
-        M3.compose(p, Q, z.set(r * (1 + roz * 0.2), r * (1 - roz * 0.3), r));
+        M3.compose(p, Q2, z.set(r * (1 + roz * 0.2), r * (1 - roz * 0.3), r));
         im.setMatrixAt(i, M3);
       }
       im.instanceMatrix.needsUpdate = true;
@@ -57434,21 +57441,6 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var mm = (sw, s, x = 0, y = 0) => doMm(sw, sw.ru.xy(s, x, y));
   var osT = (sw, s) => sw.ru.v3(sw.ru.T, s);
   var osC = (sw, s) => sw.ru.v3(sw.ru.C, s);
-  var blona = (x) => {
-    const r02 = x.rysuj;
-    x.rysuj = (e2) => {
-      const z = e2.S.przej;
-      if (z?.brama == "blona") {
-        const p = z.t / z.T;
-        if (z.cel == x && p < 0.42 || z.z == x && z.cel != x && p > 0.6) {
-          x.g.visible = false;
-          return;
-        }
-      }
-      r02(e2);
-    };
-    return x;
-  };
   function przezSciane(A, sA, thA, B2, o = {}) {
     const kA = A.ru.skala(sA) * A.korzen.skala, kB = B2.ru.skala(o.sB ?? 6) * B2.korzen.skala, LB = B2.ru.L, k0 = o.kon ? LB - 0.6 * B2.ru.skala(LB) : 0.6 * B2.ru.skala(0), ustaw = () => {
       const a = naSc(A, sA, thA, 0);
@@ -57457,17 +57449,99 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     };
     return { ustaw, tam: () => {
       const a = ustaw();
-      return { z: A.id, do: B2.id, brama: "blona", T: o.T || 3.2, przez: [a.p.clone().addScaledVector(a.n, -0.9 * kA), a.p.clone().addScaledVector(a.n, -0.5 * kB), mm(B2, o.kon ? LB - 2.4 * B2.ru.skala(LB) : 2.4 * B2.ru.skala(0))], s: o.sB ?? 6, x: 0, yB: o.kon ? PI27 : 0, zGory: 0.3, ciasno: 1, dip: 0.15, lad: 1 };
+      return { z: A.id, do: B2.id, brama: "blona", T: o.T || 3.2, przez: [a.p.clone().addScaledVector(a.n, -0.9 * kA), a.p.clone().addScaledVector(a.n, -0.5 * kB), mm(B2, o.kon ? LB - 2.4 * B2.ru.skala(LB) : 2.4 * B2.ru.skala(0))], s: o.sB ?? 6, x: 0, yB: o.kon ? PI27 : 0, zGory: 0.3, ciasno: 1, dip: 0.5, lad: 1 };
     }, zPowrotem: () => {
       const a = ustaw();
-      return { z: B2.id, do: A.id, brama: "blona", T: o.T2 || 3, przez: [mm(B2, o.kon ? LB - 1.6 * B2.ru.skala(LB) : 1.6 * B2.ru.skala(0)), a.p.clone().addScaledVector(a.n, -0.5 * kB), a.p.clone().addScaledVector(a.n, -1.1 * kA)], s: sA + (o.obok ?? 1.5) * A.ru.skala(sA), x: A.ru.promien(sA) * sin35(thA) * 0.5, yB: o.yA ?? 0, zGory: 0.3, ciasno: 1, dip: 0.1 };
+      return { z: B2.id, do: A.id, brama: "blona", T: o.T2 || 3, przez: [mm(B2, o.kon ? LB - 1.6 * B2.ru.skala(LB) : 1.6 * B2.ru.skala(0)), a.p.clone().addScaledVector(a.n, -0.5 * kB), a.p.clone().addScaledVector(a.n, -1.1 * kA)], s: sA + (o.obok ?? 1.5) * A.ru.skala(sA), x: A.ru.promien(sA) * sin35(thA) * 0.5, yB: o.yA ?? 0, zGory: 0.3, ciasno: 1, dip: 0.45 };
     } };
   }
-  var blisko = (S, G3, sw) => G3.sw == sw || S.przej?.cel == sw || S.przej?.z == sw;
+  var blisko = (S, G4, sw) => G4.sw == sw || S.przej?.cel == sw || S.przej?.z == sw;
+
+  // swiat/szczelina.js
+  var A0 = -7;
+  var A1 = 15;
+  var me = null;
+  function bryla() {
+    const n = 40, m = 56, p = [], ix = [];
+    for (let i = 0; i <= m; i++) for (let j = 0; j <= n; j++) {
+      const t = i / m;
+      p.push(lerp2(A0, A1, t ** 1.25), j / n * TAU, 0);
+      if (i < m && j < n) {
+        const o = i * (n + 1) + j;
+        ix.push(o, o + 1, o + n + 1, o + 1, o + n + 2, o + n + 1);
+      }
+    }
+    const g = new BufferGeometry();
+    g.setAttribute("position", new Float32BufferAttribute(p, 3));
+    g.setIndex(ix);
+    return g;
+  }
+  var material2 = () => new ShaderMaterial({
+    side: DoubleSide,
+    uniforms: { ...W, tKom: { value: kafle.komorki() }, uDr: { value: 0 }, uOd: { value: 99 }, uDo: { value: 99 }, uB1: { value: V5(1, 0.6, 0.6) }, uB2: { value: V5(0.7, 0.4, 0.7) } },
+    vertexShader: `uniform float uDr,uCzas; varying vec3 vP,vN; varying vec3 vU; vec3 pt(float a,float f){ float s=a+uDr; float r=1.72+.30*sin(f*2.+s*.55)+.20*sin(f*3.-s*.9+1.)+.10*sin(f*5.+s*1.9)+.05*sin(uCzas*2.+s); r*=mix(1.,1.25,smoothstep(1.,-4.,a)); return vec3(cos(f)*r*1.12,sin(f)*r,a); }
+void main(){ float a=position.x,f=position.y; vec3 p=pt(a,f),x=pt(a+.05,f)-p,y=pt(a,f+.04)-p; vec4 w=modelMatrix*vec4(p,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*cross(x,y)); vU=vec3(a,f,a+uDr); gl_Position=projectionMatrix*viewMatrix*w; }`,
+    fragmentShader: GLSL_SW + GLSL_KRATA + `uniform mat4 projectionMatrix; uniform sampler2D tKom; uniform vec3 uB1,uB2; uniform float uOd,uDo; varying vec3 vP,vN,vU; void main(){ vec4 r=texture2D(tRozne,vec2(vU.z*.055,vU.y/6.28318)), r2=texture2D(tRozne,vec2(vU.z*.16,vU.y/6.28318*2.)); float ra=(r.g-.5)*3.+.5*sin(vU.y*3.+vU.z); if(vU.x<uOd+ra||vU.x>uDo+ra) discard; float br=smoothstep(.0,.55,min(vU.x-uOd-ra,uDo+ra-vU.x));
+ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); if(dot(N,V)<0.) N=-N; float nv=max(dot(N,V),0.); float st=smoothstep(-.35,.35,sin(vU.y+.4*sin(vU.z*.3))); vec3 a=mix(uB1,uB2,st)*(.72+.5*r.r); a=mix(a,mix(vec3(1.,.93,.88),a,.35),smoothstep(.55,.72,r2.r)*.35);
+ // dwie b\u0142ony stykaj\u0105 si\u0119 w dw\xF3ch szwach; przy szwie jasna listewka i guziczki desmosom\xF3w
+ float sz=abs(sin((vU.y+.4*sin(vU.z*.3))*.5+.785*2.)*cos((vU.y+.4*sin(vU.z*.3))*.5+.785*2.)); float li=smoothstep(.10,.02,sz); a=mix(a,a*.55,smoothstep(.22,.06,sz)*.6); a=mix(a,vec3(1.,.90,.80),li*.75); vec4 k=krata(tKom,vec2(vU.z*.075,vU.y/6.28318)); float de=smoothstep(.30,.20,length(k.xy))*step(.55,k.w); a=mix(a,mix(uB2*.75,vec3(1.,.82,.66),smoothstep(.20,.08,length(k.xy))),de*.55); N=normalize(N+(vec3(r2.r,r2.g,r2.b)-.5)*.35-cross(N,vec3(k.y,.2,k.x))*de*.4);
+ a=mix(vec3(1.,.92,.84),a,br); vec3 c=swiatlo(a,N,V,vP,mix(.6,1.,nv),1.1,1.)+a*uGlow*pow(1.-nv,2.)*.4+a*.10;
+ // zas\u0142ania wszystko, co jest dalej ni\u017C maskotka: \u015Bwiaty zamieniaj\u0105 si\u0119 za szczelin\u0105
+ float od=length(vP-cameraPosition), mk=length(cameraPosition-uGora*.45)+1.25; vec3 Q=cameraPosition+(vP-cameraPosition)*min(1.,mk/od); vec4 cl_=projectionMatrix*viewMatrix*vec4(Q,1.); gl_FragDepth=clamp(cl_.z/cl_.w*.5+.5,0.,1.);
+ gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
+ #include <colorspace_fragment>
+}`
+  });
+  var Q = new Quaternion();
+  var D = V5();
+  var Z = V5(0, 0, 1);
+  var G3 = V5();
+  var CZAS_SZ = { a: [0.07, 0.27], b: [0.5, 0.8], zamiana: 0.36, wejscie: 0.47 };
+  function zeSzczelina(x, barwa2) {
+    const r02 = x.rysuj;
+    x.barwaSz = barwa2;
+    x.rysuj = (e2) => {
+      const z = e2.S.przej;
+      if (z?.brama == "blona" && (z.cel == x || z.z == x)) {
+        const p = z.t / z.T, C24 = CZAS_SZ;
+        if (z.cel == x) rusz(e2, z, p);
+        if (z.cel == x && p < C24.wejscie || z.z == x && z.cel != x && p > C24.zamiana) {
+          x.g.visible = false;
+          return;
+        }
+      } else if (me && e2.g.sw == x) me.visible = false;
+      r02(e2);
+    };
+    return x;
+  }
+  function rusz(e2, z, p) {
+    const sc = e2.S.scena || z.cel.g.parent;
+    if (!sc) return;
+    if (!me) {
+      me = new Mesh(bryla(), material2());
+      me.frustumCulled = false;
+      me.name = "szczelina";
+    }
+    if (me.parent != sc) sc.add(me);
+    const C24 = CZAS_SZ, u = me.material.uniforms;
+    me.visible = p > C24.a[0] && p < C24.b[1] + 0.06;
+    if (!me.visible) return;
+    G3.copy(W.uGora.value).multiplyScalar(0.45);
+    D.copy(G3).sub(e2.kam).normalize();
+    Q.setFromUnitVectors(Z, D);
+    me.quaternion.copy(Q);
+    me.position.copy(G3);
+    u.uDr.value = 26 * gl(0, 1, p) + 4 * p;
+    u.uOd.value = lerp2(A1 + 2, A0 - 3, gl(C24.a[0], C24.a[1], p));
+    u.uDo.value = lerp2(A1 + 4, A0 - 3, gl(C24.b[0], C24.b[1], p));
+    const a = z.z.barwaSz || [1, 0.6, 0.55], b = z.cel.barwaSz || a;
+    u.uB1.value.set(...a);
+    u.uB2.value.set(...b);
+  }
 
   // swiat/przewod-trzustkowy.js
   var { cos: cos36, exp: exp36, abs: abs38, max: max38, min: min35, hypot: hypot30, PI: PI28, sin: sin36 } = Math;
-  var C17 = { dno: barwa("#b0505a"), bok: barwa("#f2a398"), gora: barwa("#ffd6c6"), perla: barwa("#ffeade") };
+  var C17 = { dno: barwa("#b0505a"), bok: barwa("#f2a398"), gora: barwa("#ffd6c6"), perla: barwa("#ffeade"), sok: barwa("#c8ecf6") };
   var TYPY_T = `q.k=vec3(1.,.74,.68); q.j=vec3(.48,.22,.58); q.z=vec3(1.,.94,.86); q.gj=.62; q.rj=.40; q.zi=.34; q.sw=.06; q.rs=.30; if(id>.88){ q.k=vec3(1.,.84,.74); q.sw=.10; } if(i2>.94){ q.j=vec3(.36,.18,.62); q.rj=.46; }`;
   var nastrojT = { uMgla: "#f0a69a", uGlow: "#e6b8a8", uGest: 0.034, uNieboG: "#ffeae0", uNieboD: "#a04a5e", uKolKlucz: "#fff8ee", uKolLat: "#ffe6c8", uWodaK: "#9fd4dc" };
   function sciana2(s, th, i, k, m, w, um = 1e3, wil = 0.8) {
@@ -57483,14 +57557,32 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     const r = w.r;
     return r * f2 * (0.5 + 0.5 * cos36(th * n + 1.3 * szum(s / (r * 3.4), th * 5 / TAU, 5) * 2.2)) ** 1.8 * (1 + 0.5 * szum(s / (r * 2.3) + 5, th * 4 / TAU, 4)) + r * 0.04 * szum(s / (r * 0.6), th * 13 / TAU, 13);
   };
-  var wspolne = { miara: () => MIARA, gest: 0.42, ln: 72, margines: 0.5, szew: 2, nastroj: nastrojT, material: (o) => materialPrzewodu({ ...o, typy: TYPY_T }), plyn: { barwa: "#9fdcec", poziom: (s, w) => -(w.r - 0.3 * w.k * gl(0, 1.5, w.s1 - s) * gl(0, 4, s - w.s0 + 2)) }, groza: [], przystanki: [] };
+  var wspolne = { miara: () => MIARA, gest: 0.42, ln: 72, margines: 0.5, szew: 2, nastroj: nastrojT, material: (o) => materialPrzewodu({ ...o, typy: TYPY_T, sok: "#45c2ee", moc: 0.55 }), groza: [], przystanki: [] };
+  var dodatkowy = { ...wspolne, id: "przewod-dodatkowy", n: "Przew\xF3d trzustkowy dodatkowy", nastroj: { ...nastrojT, uMgla: "#eaa08e", uGlow: "#e8b8a0", uGest: 0.038 }, relief: (s, th, w) => faldy3(s, th, w, 0.11, 6), barwa: (s, th, i, k, m, w) => {
+    sciana2(s, th, i, k, m, w, 1e3, 0.8);
+    mieszaj6(k, k, C17.dno, 0.5 * gl(3, 0.3, w.s1 - s));
+  }, karty: [{ karta: "b-brodawka-mniejsza", u: 0.8, th: -0.8 }, { karta: "k-16-trzustka-regulacja", u: 0.4, th: 0.8 }], wejscia: [], zapis: [{ u: 0.5, th: 0, n: "w przewodzie dodatkowym" }] };
   var dop = (w) => (w.dop || []).filter((o) => o.s > w.s0 - 3 && o.s < w.s1 + 3);
   var zLejkami = (f2, um) => ({ relief: (s, th, w) => faldy3(s, th, w, f2) + lejek(s, th, w, w._d ||= dop(w)) + (w.wej || []).reduce((a, o) => a + wal2(s, th, w, o), 0), barwa: (s, th, i, k, m, w) => {
     sciana2(s, th, i, k, m, w, um);
     const t = max38(lejekT(s, th, w, w._d ||= dop(w)), (w.wej || []).reduce((a, o) => max38(a, gl(o.r * 2.2, o.r, hypot30(s - o.s, kr3(th, o.th) * w.r)) * 0.7), 0));
     mieszaj6(k, k, C17.dno, t * 0.75);
     m[1] *= 1 - 0.6 * t;
+    const st3 = struga(s, th, w, w._d);
+    mieszaj6(k, k, C17.sok, st3 * 0.55);
+    m[2] = max38(m[2], st3);
+    m[1] = min35(1, m[1] + 0.25 * st3);
   } });
+  var struga = (s, th, w, L4) => {
+    let t = 0;
+    for (const o of L4) {
+      const a = kr3(o.th), b = kr3(th);
+      if (b * a <= 0 || abs38(b) > abs38(a)) continue;
+      const u = 1 - abs38(b) / abs38(a), sr = o.s + o.r * 0.5 * u + 1.4 * u * u + 0.05 * sin36(b * 9);
+      t = max38(t, exp36(-(((s - sr) / (0.1 + 0.1 * u)) ** 2)) * gl(0, 0.1, u));
+    }
+    return t;
+  };
   var wal2 = (s, th, w, o) => {
     const d = hypot30(s - o.s, kr3(th, o.th) * w.r);
     return o.r * 0.45 * exp36(-(((d - o.r * 1.5) / (o.r * 0.42)) ** 2));
@@ -57515,8 +57607,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var miedzyplacikowy = {
     ...wspolne,
     id: "przewod-miedzyplacikowy",
-    n: "Przew\xF3d mi\u0119dzyzrazikowy trzustki",
-    plyn: null,
+    n: "Przew\xF3d mi\u0119dzyp\u0142acikowy trzustki",
     gest: 0.34,
     ln: 80,
     szew: 6,
@@ -57528,12 +57619,12 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       m[3] = 0.7 * gl(2.4, 0.2, abs38(kr3(th)));
     },
     karty: [{ karta: "k-16-przewody-miedzyplacikowe", u: 0.62, th: -0.8 }, { karta: "k-16-sekretyna", u: 0.22, th: 0.8 }],
-    zapis: [{ u: 0.5, th: 0, n: "w przewodzie mi\u0119dzyzrazikowym" }]
+    zapis: [{ u: 0.5, th: 0, n: "w przewodzie mi\u0119dzyp\u0142acikowym" }]
   };
   var wewnatrzplacikowy = {
     ...miedzyplacikowy,
     id: "przewod-wewnatrzplacikowy",
-    n: "Przew\xF3d wewn\u0105trzzrazikowy trzustki",
+    n: "Przew\xF3d wewn\u0105trzp\u0142acikowy trzustki",
     gest: 0.3,
     ln: 84,
     nastroj: { ...N12, uMgla: "#eaa09e", uGest: 0.05 },
@@ -57555,21 +57646,22 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   // swiat/pecherzyk-trzustkowy.js
   var { sin: sin37, cos: cos37, min: min36, max: max39, abs: abs39, exp: exp37, sqrt: sqrt26, PI: PI29, pow: pow21, hypot: hypot31 } = Math;
   var LA = 36;
-  var LW = 62;
+  var LW = 50;
   var ROZ = 6.6;
   var blada = (cz, id) => cz > LA - 3 || cz > 20 && id > lerp2(1.02, 0.3, gl(20, 32, cz));
   var promienP = (s) => s < LA ? lerp2(8.6, 5, gl(20, LA, s)) * (1 + 0.05 * sin37(s * 0.5)) : lerp2(5, 5.6, gl(LA, LA + LW, s)) + 0.25 * sin37((s - LA) * 0.16);
   var C18 = { cien: barwa("#8c4a78"), pel: barwa("#ffffff"), kremT: barwa("#fff0dc") };
   var stan3 = { t: 0, sek: 0, cck: 0, dym: 0, wyb: 0 };
   var uFalaP = { value: new Vector4(-999, 1, 0, 0) };
-  var material2 = (o) => materialGruczolu({
+  var material3 = (o) => materialGruczolu({
     ...o,
+    cale: 1,
     rozm: ROZ,
     zmienne: { uSek, uCck: uCck2 },
     funkcje: "uniform float uSek,uCck;",
     typy: `
  float bld=max(step(${(LA - 3).toFixed(1)},s),step(20.,s)*step(mix(1.02,.30,smoothstep(20.,32.,s)),id));
- if(bld>.5){ q.g=vec3(1.,.93,.82); q.d=vec3(.98,.80,.66); q.z1=vec3(1.,.66,.46); q.z2=vec3(1.,.80,.60); q.j=vec3(.52,.26,.62); q.ges=0.; q.gle=4.2; q.gj=2.7; q.rj=1.75; q.sp=.80; q.rer=0.; q.prz=.3; q.mik=.15; q.sw=.05+.30*uSek; }
+ if(bld>.5){ q.g=vec3(1.,.90,.74); q.d=vec3(.96,.70,.50); q.z1=vec3(.96,.56,.36); q.z2=vec3(1.,.72,.50); q.j=vec3(.52,.26,.62); q.ges=.42; q.sk=.95; q.rz=.27; q.gle=3.4; q.gj=2.7; q.rj=1.75; q.sp=.80; q.rer=0.; q.prz=.3; q.mik=.15; q.sw=.05+.30*uSek; }
  else { q.g=vec3(1.,.64,.66); q.d=vec3(.52,.34,.82); q.z1=vec3(.82,.10,.32); q.z2=vec3(1.,.36,.36); q.j=vec3(.38,.18,.66); q.ges=mix(.96,.62,uCck*fract(id*13.7)); q.sk=mix(1.15,1.4,i2); q.rz=.42; q.gle=6.2; q.gj=9.4; q.rj=3.0; q.rer=.9; q.mik=.35; q.sw=.03+.10*uCck; }`,
     po: "c=mix(c,c*vec3(.90,.97,1.06)+vec3(.02,.05,.07),uSek*.55);"
   });
@@ -57589,6 +57681,65 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     m[3] = 0;
   };
   var nas = { uMgla: "#e58ca2", uGlow: "#f0bcb0", uGest: 0.03, uNieboG: "#ffe6ea", uNieboD: "#7a3a86", uKolKlucz: "#fff6ee", uKolLat: "#ffe6cc", uWodaK: "#a8d8e6" };
+  var TRY = { s: 9.5, th: -0.62, okres: 21, ost: 2.4 };
+  function trypsyna(ru, telefon) {
+    const n = telefon ? 9 : 14, m = telefon ? 7 : 10, r = ziarno(77), F3 = Array.from({ length: n + m }, () => [r() * TAU, r(), r() * TAU, 0.7 + r() * 0.6]), im = kule([{ t: "zymogen", p: V5(), r: 1, inne: { c: "#f2d21e" } }, { t: "zymogen", p: V5(), r: 1 }, ...F3.map((_, i) => ({ t: "enzym", p: V5(), r: 1, inne: { c: i < n ? "#ffe13a" : "#4f9dff" } }))], { falista: 0.02, stale: true, po: "c+=a*.35;" }), M3 = new Matrix4(), Q2 = new Quaternion(), p = V5(), q = V5(), z = V5(), T = ru.v3(ru.T, TRY.s), X = V5();
+    im.frustumCulled = false;
+    const R02 = ru.R0(TRY.s, TRY.th), o = ru.punkt(TRY.s, TRY.th, R02 - 0.7), d = ru.v3(ru.C, TRY.s).sub(o).normalize();
+    X.crossVectors(T, d);
+    let faza4 = 0, byl = 0;
+    const daj = (i, v, k) => im.setMatrixAt(i, M3.compose(v, Q2, z.set(k, k, k)));
+    return {
+      im,
+      faza: () => faza4,
+      krok(S, G4, dt, tu) {
+        if (!tu) return;
+        const f0 = faza4;
+        faza4 = (faza4 + dt) % TRY.okres;
+        const a = faza4 - 9, b = a - TRY.ost;
+        if (f0 - 9 - TRY.ost < 0 && b >= 0 && !S.przej && !S.jazda) {
+          const k = G4.k, dl = G4.ru.xy(G4.s, G4.x, G4.y).distanceTo(o) / k;
+          if (dl < 3.6) {
+            G4.vy = 7;
+            G4.ziemia = false;
+            G4.vs = G4.s >= TRY.s ? 6 : -4;
+            G4.vx = 3;
+            G4.zdziw = 1;
+            if (!byl) {
+              byl = 1;
+              S.dymek = "To ziarno p\u0119k\u0142o za wcze\u015Bnie! Trypsyna trawi\u0142aby sam\u0105 trzustk\u0119 \u2013 wy\u0142apuje j\u0105 inhibitor trypsyny z tego samego ziarna.";
+            }
+          }
+        }
+      },
+      rysuj(t) {
+        const a = faza4 - 9, b = a - TRY.ost, pu = cl(a / TRY.ost), roz = gl(0, 0.18, b), dr = a > 0 && b < 0 ? 0.06 * sin37(t * 34) * pu : 0, w = (a < 0 ? gl(-3, 0, a) : 1) * (0.62 + 0.55 * pu + dr) * (1 - roz);
+        daj(0, o, a > 0 ? w * (0.2 + 0.8 * pu) * 1.02 : 0);
+        daj(1, o, w * (1 - 0.02 * pu) * (a > 0 ? 1 - 0.06 * pu : 1));
+        if (a > 0) {
+          daj(1, q.copy(o).addScaledVector(d, -0.35 * pu), w * (1 - 0.5 * pu));
+        }
+        for (let i = 0; i < n + m; i++) {
+          const f2 = F3[i], jest = b > 0 && b < 4.2;
+          if (!jest) {
+            daj(i + 2, o, 0);
+            continue;
+          }
+          if (i < n) {
+            const u = 1 - exp37(-b * 2.4 * f2[3]);
+            p.copy(o).addScaledVector(d, (1.2 + 2.6 * f2[1]) * u).addScaledVector(T, cos37(f2[0]) * 2.6 * u).addScaledVector(X, sin37(f2[0]) * 2.6 * u);
+            daj(i + 2, p, 0.17 * gl(0, 0.15, b) * gl(3.9, 2.6, b));
+          } else {
+            const j = (i - n) % n, g = F3[j], u = 1 - exp37(-b * 2.4 * g[3]), h = gl(0.5, 2, b);
+            q.copy(o).addScaledVector(d, (1.2 + 2.6 * g[1]) * u).addScaledVector(T, cos37(g[0]) * 2.6 * u).addScaledVector(X, sin37(g[0]) * 2.6 * u);
+            p.copy(o).addScaledVector(d, 3.4 + f2[1] * 1.5).addScaledVector(T, cos37(f2[2]) * 4).addScaledVector(X, sin37(f2[2]) * 4).lerp(q, h);
+            daj(i + 2, p, 0.2 * gl(0.25, 0.8, b) * gl(4.2, 3, b));
+          }
+        }
+        im.instanceMatrix.needsUpdate = true;
+      }
+    };
+  }
   var pecherzyk2 = {
     id: "pecherzyk-trzustkowy",
     n: "P\u0119cherzyk trzustkowy",
@@ -57600,10 +57751,10 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     nastroj: nas,
     relief,
     barwa: bar,
-    material: material2,
+    material: material3,
     karty: [{ karta: "k-16-ziarna-zymogenu", s: 9, th: -0.55 }, { karta: "k-16-pecherzyk-trzustkowy", s: 15, th: 0.75 }, { karta: "k-16-komorka-pecherzykowa", s: 20, th: -0.85 }, { karta: "k-16-cck-trzustka", s: 25, th: 0.55 }, { karta: "k-16-komorki-srodpecherzykowe", s: 31, th: -0.6 }],
     zapis: [{ s: 16, th: 0, n: "w p\u0119cherzyku trzustkowym" }],
-    groza: [],
+    groza: [{ typ: "trypsyna", s: TRY.s, th: TRY.th, okres: TRY.okres, zdania: [{ tytul: "Trypsyna za wcze\u015Bnie", t: "Enzymy trzustki maj\u0105 si\u0119 w\u0142\u0105czy\u0107 dopiero w dwunastnicy. Gdy zadzia\u0142aj\u0105 ju\u017C tutaj, trawi\u0105 sam\u0105 trzustk\u0119.", str: "357\u2013359", zr: "J" }] }],
     wejscia: [{ id: "miedzy-komorki", n: "mi\u0119dzy kom\xF3rkami p\u0119cherzyka", s: 8.5, th: 1.05, rura: "wyspa", przycisk: "Przeci\u015Bnij si\u0119 mi\u0119dzy kom\xF3rkami ku wyspie", zasieg: 3.4, blask: 0.8 }],
     dodatki({ sw, ru, g, w, jakosc: jakosc2, telefon }) {
       const r = ziarno(31), n = telefon ? 46 : 80, L4 = [];
@@ -57615,7 +57766,8 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       const eg = egzocytoza(ru, L4, "zymogen", { mat: { po: "c+=a*uGlow*pow(fr,2.)*.5;" } });
       g.add(eg);
       const wo = strumien(ru, telefon ? 34 : 60, { t: "wodor", r: 0.2, v: 3.4, q: [0.15, 0.86], zas: 24, przezr: 1, mat: { przezr: 1, alfa: 0.85 }, los: 4 }), en = strumien(ru, telefon ? 40 : 76, { t: ["enzym", "zymogen", "enzym"], r: 0.16, v: 5.2, q: [0.05, 0.85], zas: 24, los: 6 });
-      g.add(wo.im, en.im);
+      const tr = trypsyna(ru, telefon);
+      g.add(wo.im, en.im, tr.im);
       let t0 = 0;
       return {
         rysuj(e2, s) {
@@ -57628,10 +57780,13 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           const k = ru.skala(s);
           wo.rusz(t, s, k, tu ? 0.25 + 0.75 * stan3.sek : 0);
           en.rusz(t, s, k, tu ? stan3.cck : 0);
+          tr.im.visible = s < LA + 10;
+          if (tr.im.visible) tr.rysuj(t);
         },
-        rytm(S, G3, dt) {
+        rytm(S, G4, dt) {
           uSek.value = stan3.sek;
           uCck2.value = stan3.cck;
+          tr.krok(S, G4, dt, G4.sw == sw && G4.s < LA + 6 && stan3.cck < 0.1);
         }
       };
     }
@@ -57651,13 +57806,13 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     zapis: [],
     wejscia: []
   };
-  var LI = 128;
-  var LM = 330;
+  var LI = 94;
+  var LM = 280;
   var LP = LA + LW + LI + LM;
   var torPlacika = () => {
     const os = [], r = [], kr_ = (s) => gl(LA, LA + 40, s);
     for (let i = 0; i <= LP / 2; i++) {
-      const s = i / (LP / 2) * LP, a = kr_(s) * gl(LP, LP - 170, s);
+      const s = i / (LP / 2) * LP, a = kr_(s) * gl(LA + LW + LI + 60, LA + LW + LI - 30, s);
       os.push([(9 * sin37((s - LA) / 26) + 16 * sin37(s / 74)) * a, (4.5 * sin37((s - LA) / 19 + 1) + 8 * sin37(s / 61)) * a, -s]);
       r.push(s < LA + LW ? promienP(s) : s < LA + LW + LI ? exp37(lerp2(Math.log(5.6), Math.log(19), gl(LA + LW, LA + LW + LI, s))) : exp37(lerp2(Math.log(19), Math.log(262), ((s - LA - LW - LI) / LM) ** 1.05)));
     }
@@ -57665,12 +57820,13 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   };
   var UL = [0, LA / LP, (LA + LW) / LP, (LA + LW + LI) / LP, 1];
   var PORY = { spokoj: 24, sek: 9, cck: 9 };
-  function rytmTrzustki(S, G3, dt, tu, wSrodku) {
+  function rytmTrzustki(S, G4, dt, tu, wSrodku) {
     const s = stan3;
-    if (tu && s.byl === void 0) {
+    if (tu && wSrodku && s.byl === void 0) {
       s.byl = 1;
-      s.t = PORY.spokoj - 9;
+      s.t = PORY.spokoj - 11;
     }
+    s.wew = wSrodku ? (s.wew || 0) + dt : 0;
     s.t += dt * (tu ? 1 : 0.35);
     const a = s.t - PORY.spokoj, b = a - PORY.sek, c = b - PORY.cck;
     s.sek = gl(0, 1.6, a) * gl(2, 0, c);
@@ -57683,10 +57839,10 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       s.dym = 2;
       S.dymek = "Cholecystokinina! Ziarna zymogenu sun\u0105 do szczytu kom\xF3rek i otwieraj\u0105 si\u0119 do \u015Bwiat\u0142a.";
     }
-    if (tu && wSrodku && b > 5.5 && !s.wyb && !S.jazda && !S.przej) {
+    if (tu && s.wew > 9 && b > 5.5 && !s.wyb && !S.jazda && !S.przej) {
       s.wyb = 1;
       S.jazda = { cel: LA + LW * 0.72, t: 0, v: 4, vm: 13, moc: 0 };
-      G3.radosc = 1;
+      G4.radosc = 1;
     }
     if (c > 3) {
       s.t = 0;
@@ -57742,30 +57898,31 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       k[2] *= lerp2(1, 0.8, t);
       m[3] = t;
     },
-    material: (o) => materialGruczolu({ ...o, rozm: RA, typy: `q.g=vec3(.66,.50,.90); q.d=vec3(.96,.52,.62); q.z1=vec3(.90,.22,.40); q.z2=vec3(1.,.46,.46); q.j=vec3(.36,.18,.62); q.ges=.55; q.sk=1.9; q.rz=.40; q.gle=30.; q.gj=3.5; q.rj=2.7; q.rer=.9; q.mik=0.; q.sw=.03;`, tresc2: `{ float tk=vMix.a; vec4 wl=texture2D(tRozne,vec2(vUv.x*.21+r.r*.2,vUv.y*.9)); vec3 k9=mix(vec3(.98,.80,.74),vec3(1.,.93,.86),wl.g); alb=mix(alb,k9*(.8+.3*wl.r),tk*.85); float bp=pow(1.-max(dot(V,normalize(vN)),0.),2.); alb=mix(alb,vec3(1.,.86,.90),bp*.35); mokro*=1.-.4*tk; }` }),
+    material: (o) => materialGruczolu({ ...o, cale: 1, rozm: RA, typy: `q.g=vec3(.66,.50,.90); q.d=vec3(.96,.52,.62); q.z1=vec3(.90,.22,.40); q.z2=vec3(1.,.46,.46); q.j=vec3(.36,.18,.62); q.ges=.55; q.sk=1.9; q.rz=.40; q.gle=30.; q.gj=3.5; q.rj=2.7; q.rer=.9; q.mik=0.; q.sw=.03;`, tresc2: `{ float tk=vMix.a; vec4 wl=texture2D(tRozne,vec2(vUv.x*.21+r.r*.2,vUv.y*.9)); vec3 k9=mix(vec3(.98,.58,.56),vec3(1.,.80,.72),wl.g); alb=mix(alb,k9*(.8+.3*wl.r),tk*.72); float bp=pow(1.-max(dot(V,normalize(vN)),0.),2.); alb=mix(alb,vec3(1.,.86,.90),bp*.35); mokro*=1.-.4*tk; }` }),
     karty: [{ karta: "k-16-blona-podstawna-trzustki", s: 14, th: -0.75 }, { karta: "k-16-trzustka-mieszana", s: 34, th: 0.8 }, { karta: "k-20-wyspy-gdzie", s: 56, th: -0.8 }],
     wejscia: [{ id: "do-pecherzyka", n: "p\u0119cherzyk trzustkowy", s: 4.2, th: 0, rura: "zwyspy", przycisk: "Wr\xF3\u0107 do \u015Bwiat\u0142a p\u0119cherzyka", zasieg: 3.2, blask: 0.6 }],
     zapis: [{ s: 14, th: 0, n: "mi\u0119dzy p\u0119cherzykami" }],
     groza: []
   };
   var TYPY_W = `
- float ob=1.-smoothstep(${(L1 + L2 - 16).toFixed(1)},${(L1 + L2 + 12).toFixed(1)},s), pa=mix(.05,.52,ob), pd=pa+mix(.05,.14,ob), pp=pd+mix(.012,.075,ob);
+ float ob=1.-smoothstep(${(L1 + L2 - 16).toFixed(1)},${(L1 + L2 + 12).toFixed(1)},s), pa=mix(.05,.52,ob), pd=pa+mix(.05,.14,ob), pp=pd+mix(.012,.075,ob)*uPP;
  q.rer=.15; q.gj=5.6; q.rj=3.15; q.sp=.92; q.mik=0.; q.gle=5.2; q.sk=1.12; q.rz=.36;
  if(id<pa){ q.g=vec3(1.,.60,.62); q.d=vec3(.96,.36,.46); q.z1=vec3(.62,.03,.20); q.z2=vec3(.86,.14,.28); q.j=vec3(.46,.12,.40); q.ges=.72; q.sw=.05; }
  else if(id<pd){ q.g=vec3(1.,.84,.56); q.d=vec3(1.,.62,.28); q.z1=vec3(.90,.38,.04); q.z2=vec3(1.,.62,.16); q.j=vec3(.56,.24,.36); q.ges=.62; q.sk=1.3; q.sw=.08; }
  else if(id<pp){ q.g=vec3(.78,.96,.76); q.d=vec3(.46,.78,.56); q.z1=vec3(.06,.46,.30); q.z2=vec3(.24,.70,.42); q.j=vec3(.20,.34,.46); q.ges=.66; q.sk=1.0; q.sw=.08; }
  else { q.g=vec3(.90,.84,1.); q.d=vec3(.70,.58,.98); q.z1=vec3(.40,.24,.86); q.z2=vec3(.62,.44,.98); q.j=vec3(.34,.20,.62); q.ges=mix(.58,.34,uIns); q.sk=1.42; q.rz=.36; q.prz=.30; q.sw=.05+.10*uIns; }`;
   var uIns = { value: 0 };
-  var matW = (o) => materialGruczolu({ ...o, rozm: RK, zmienne: { uIns }, funkcje: "uniform float uIns;", typy: TYPY_W });
+  var uPP = { value: 1 };
+  var matW = (o) => materialGruczolu({ ...o, cale: 1, rozm: RK, zmienne: { uIns, uPP }, funkcje: "uniform float uIns,uPP;", typy: TYPY_W });
   var relW = (s, th, w) => {
     const o = komorka3(s, th, w.r, RK);
     return 2.5 * o.h + 1.1 * szum(s / 17 + 9, th * 3 / TAU, 3) - 1.2;
   };
-  var obwod = { id: "wyspa-obwod", n: "Wyspa trzustkowa: obw\xF3d", miara: () => 4.4, gest: 0.32, ln: 112, margines: 0.5, szew: 4, nastroj: N2, relief: (s, th, w) => relW(s, th, w) + 2.6 * exp38(-(((s - w.s0 - 1) / 2.2) ** 2)), barwa: bar2, material: matW, karty: [{ karta: "k-20-wyspa", s: L1 + 8, th: -0.7 }, { karta: "k-20-komorki-a", s: L1 + 24, th: 0.75 }, { karta: "k-20-komorki-d", s: L1 + 42, th: -0.75 }, { karta: "k-20-komorki-pp", s: L1 + 60, th: 0.75 }], zapis: [{ s: L1 + 14, th: 0, n: "na obwodzie wyspy" }], wejscia: [], groza: [] };
+  var obwod = { id: "wyspa-obwod", n: "Wyspa trzustkowa (Langerhansa): obw\xF3d", miara: () => 4.4, gest: 0.32, ln: 112, margines: 0.5, szew: 4, nastroj: N2, relief: (s, th, w) => relW(s, th, w) + 2.6 * exp38(-(((s - w.s0 - 1) / 2.2) ** 2)), barwa: bar2, material: matW, karty: [{ karta: "k-20-wyspa", s: L1 + 8, th: -0.7 }, { karta: "k-20-komorki-a", s: L1 + 24, th: 0.75 }, { karta: "k-20-komorki-d", s: L1 + 42, th: -0.75 }, { karta: "k-20-komorki-pp", s: L1 + 60, th: 0.75 }], zapis: [{ s: L1 + 14, th: 0, n: "na obwodzie wyspy" }], wejscia: [], groza: [] };
   var srodek = {
     ...obwod,
     id: "wyspa-srodek",
-    n: "Wyspa trzustkowa: \u015Brodek",
+    n: "Wyspa trzustkowa (Langerhansa): \u015Brodek",
     miara: () => 6.6,
     gest: 0.36,
     ln: 124,
@@ -57775,8 +57932,8 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     zapis: [{ s: L1 + L2 + 40, th: 0, n: "w \u015Brodku wyspy" }],
     wejscia: [{ id: "okienko", n: "naczynie w\u0142osowate wyspy", s: L1 + L2 + 62, th: -0.62, rura: "naczynie", przycisk: "Wskocz przez okienko do naczynia", zasieg: 3.4, blask: 1 }],
     dodatki({ sw, ru, g, q, jakosc: jakosc2, telefon }) {
-      const r = ziarno(12), G3 = new Rurki(jakosc2), at = (s, th, f2) => ru.punkt(cl(s, 1, ru.L - 8), th, ru.promien(cl(s, 1, ru.L - 8)) * f2), s0 = L1 + L2;
-      const dod2 = (P2, rad, o) => G3.dodaj(P2, rad, 1, ["#f0787a", "#ee8a86", "#f59a90"][G3.G.length % 3], { boki: 11, seg: 40, ...o });
+      const r = ziarno(12), G4 = new Rurki(jakosc2), at = (s, th, f2) => ru.punkt(cl(s, 1, ru.L - 8), th, ru.promien(cl(s, 1, ru.L - 8)) * f2), s0 = L1 + L2;
+      const dod2 = (P2, rad, o) => G4.dodaj(P2, rad, 1, ["#f0787a", "#ee8a86", "#f59a90"][G4.G.length % 3], { boki: 11, seg: 40, ...o });
       dod2(Array.from({ length: 12 }, (_, i) => at(lerp2(6, L1 + 14, i / 11), 2.25 + 0.35 * sin38(i * 0.9), 0.84 + 0.04 * sin38(i * 2))), 2.5, { seg: 70 });
       for (const [z, a] of [[1, 2.6], [-1, 2.5], [1, 1.5], [-1, 1.45]]) dod2(Array.from({ length: 11 }, (_, i) => at(lerp2(L1 + 6, s0 + 26, i / 10), z * (a + 0.3 * sin38(i * 1.1 + a)), 0.9 + 0.05 * sin38(i * 1.7))), 1.75, { seg: 60 });
       for (let i = 0; i < (telefon ? 9 : 13); i++) {
@@ -57792,13 +57949,13 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         for (let i = 0; i <= 12; i++) o.push(at(lerp2(s0 + 6, ru.L - 14, i / 12), PI30 + 0.55 * sin38(i * 0.8), 0.62 + 0.1 * sin38(i * 1.3)));
         dod2(o, 3.1, { seg: 84 });
       }
-      const m = G3.siatka();
+      const m = G4.siatka();
       m.material = materialNaczynia();
       m.frustumCulled = false;
       g.add(m);
       const F3 = new Rurki(jakosc2);
       for (let i = 0; i < (telefon ? 18 : 34); i++) {
-        const s = i % 3 ? 6 + r() * (L1 - 10) : L1 + (r() - 0.5) * 6, a = r() * TAU, l = 0.8 + r() * 1.3, o = [];
+        const s = i % 3 ? 6 + r() * (L1 - 10) : L1 + (r() - 0.5) * 6, l = 0.8 + r() * 1.3, a = i % 3 ? lerp2(1.3 + l / 2, TAU - 1.3 - l / 2, r()) : r() * TAU, o = [];
         for (let j = 0; j <= 5; j++) {
           const t = j / 5;
           o.push(at(s + (r() - 0.5) * 2 + (t - 0.5) * 18 * (i % 3 ? 1 : 0.2), a + (t - 0.5) * l, 1 - 0.13 * sin38(PI30 * t) * (abs40(kr3(a)) < 1 ? 0.4 : 1)));
@@ -57810,7 +57967,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       g.add(mf);
       {
         const K3 = [];
-        for (let i = 0; i < 9; i++) K3.push({ t: "fibroblast", p: at(8 + r() * (L1 - 14), r() * TAU, 1), r: 1.7, sp: [2.1, 0.5, 0.7] });
+        for (let i = 0; i < 9; i++) K3.push({ t: "fibroblast", p: at(8 + r() * (L1 - 14), 1.2 + r() * 3.9, 1), r: 1.1, sp: [2.6, 0.42, 0.8] });
         const mk = kule(K3, {});
         mk.frustumCulled = false;
         g.add(mk);
@@ -57848,18 +58005,18 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   };
   var wspWyspy = () => ({});
   var cyk = 0;
-  function rytmWyspy(S, G3, dt, sw) {
-    if (G3.sw != sw) return;
+  function rytmWyspy(S, G4, dt, sw) {
+    if (G4.sw != sw) return;
     cyk = (cyk + dt) % 26;
     uIns.value = gl(8, 11, cyk) * gl(20, 16, cyk);
-    if (cyk > 8 && !sw._d && G3.s > L1 + L2) {
+    if (cyk > 8 && !sw._d && G4.s > L1 + L2) {
       sw._d = 1;
       S.dymek = "Glukozy we krwi przyby\u0142o \u2013 kom\xF3rki B uwalniaj\u0105 insulin\u0119 do naczy\u0144.";
     }
   }
   var pchnijWyspy = () => 0;
   var LN = 190;
-  var MN = { uMgla: "#f09a92", uGlow: "#ffd0bc", uGest: 0.042, uNieboG: "#ffe4dc", uNieboD: "#a03a56", uKolKlucz: "#fff4ea", uKolLat: "#ffe0c4", uWodaK: "#f0b0a0" };
+  var MN = { uMgla: "#ea8f92", uGlow: "#ffc4ae", uGest: 0.036, uNieboG: "#ffe4dc", uNieboD: "#a03a56", uKolKlucz: "#fff4ea", uKolLat: "#ffe0c4", uWodaK: "#f0b0a0" };
   var naczynie = {
     id: "naczynie-wyspy",
     n: "Naczynie w\u0142osowate wyspy",
@@ -57875,20 +58032,20 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     },
     barwa: (s, th, i, k, m, w) => {
       const g = cl(1 - i.zag * 0.5, 0.6, 1.1), b = gl(LN * 0.55, LN * 0.2, s), a = kr3(th, 2.4 * sin38(s / 30)), z = (s % 47 - 23) / 8, j = exp38(-(z * z) * 1.6 - (a / 0.4) ** 2);
-      k[0] = lerp2(1, 0.86, b * 0.5) * g;
-      k[1] = 0.66 * g;
-      k[2] = lerp2(0.6, 0.84, b) * g;
+      k[0] = lerp2(1, 0.92, b * 0.5) * g;
+      k[1] = 0.62 * g;
+      k[2] = lerp2(0.56, 0.8, b) * g;
       m[0] = j;
       m[2] = 0.8;
       m[3] = b;
     },
-    material: (o) => materialSciany({ ...o, dziury: true, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom; float swW;", tresc: `float bl=smoothstep(16.,4.,odl); swW=0.; alb*=.84+.32*r.r; vec4 s=krata(tKom,vUv.xy/29.); float sito=smoothstep(.66,.46,length(s.xy))*step(.22,s.w)*(1.-vMix.r); vec4 p=krata(tKom,vUv.xy/29.*9.); float dp=length(p.xy),o=smoothstep(.30,.23,dp)*sito,ob=(smoothstep(.44,.34,dp)-smoothstep(.30,.23,dp))*sito; vec3 gl9=mix(vec3(1.,.60,.52),vec3(.62,.44,1.),vMix.a); alb=mix(alb,vec3(1.,.90,.86),ob*.75*bl); alb=mix(alb,gl9*(.7+.5*r2.g),o*.95); swW+=o*(.34+.16*sin(uCzas*1.7+s.w*30.)); N=normalize(N-(T*p.x+B*p.y)*ob*1.4); Nw=N; ao*=1.-.18*o; float gr=smoothstep(.10,.02,s.z); alb=mix(alb,alb*vec3(.80,.52,.60),gr*.5*bl); float jd=smoothstep(.45,.62,vMix.r+.10*(r2.r-.5)); alb=mix(alb,mix(vec3(.50,.26,.66),vec3(.72,.46,.80),smoothstep(.45,.65,r2.g)),jd*.8); prze=.95; mokro=1.1;`, po: "c+=alb*swW*1.7;" }),
+    material: (o) => materialSciany({ ...o, dziury: true, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom; float swW;", tresc: `float bl=smoothstep(16.,4.,odl); swW=0.; alb*=.84+.32*r.r; vec4 s=krata(tKom,vUv.xy/29.); float sito=smoothstep(.66,.46,length(s.xy))*step(.22,s.w)*(1.-vMix.r); vec4 p=krata(tKom,vUv.xy/29.*9.); float dp=length(p.xy),o=smoothstep(.30,.23,dp)*sito,ob=(smoothstep(.44,.34,dp)-smoothstep(.30,.23,dp))*sito; vec3 gl9=mix(vec3(.95,.34,.34),vec3(.50,.30,.98),vMix.a); alb=mix(alb,vec3(1.,.86,.80),ob*.85*bl); alb=mix(alb,gl9*(.7+.5*r2.g),o*.95); swW+=o*(.34+.16*sin(uCzas*1.7+s.w*30.)); N=normalize(N-(T*p.x+B*p.y)*ob*1.4); Nw=N; ao*=1.-.18*o; float gr=smoothstep(.10,.02,s.z); alb=mix(alb,alb*vec3(.80,.52,.60),gr*.5*bl); float jd=smoothstep(.45,.62,vMix.r+.10*(r2.r-.5)); alb=mix(alb,mix(vec3(.50,.26,.66),vec3(.72,.46,.80),smoothstep(.45,.65,r2.g)),jd*.8); alb=pow(max(alb,0.),vec3(1.75)); prze=.95; mokro=.8;`, po: "c+=alb*swW*1.9;" }),
     karty: [{ karta: "k-20-okienka", s: 26, th: -0.7 }, { karta: "k-20-krew-z-wyspy", s: 92, th: 0.7 }],
     wejscia: [{ id: "z-powrotem", n: "wyspa", s: 4.5, th: 0, rura: "naczynie-wstecz", przycisk: "Wr\xF3\u0107 przez okienko do wyspy", zasieg: 3, blask: 0.7 }],
     zapis: [{ s: 12, th: 0, n: "w naczyniu wyspy" }],
     groza: [],
     dodatki({ ru, g, telefon }) {
-      const n = telefon ? 10 : 14, r = ziarno(3), F3 = Array.from({ length: n }, (_, i) => ({ f: i / n + r() * 0.03, a: PI30 + (r() - 0.5) * 2.6, q: 0.3 + r() * 0.22, w: r() * 9 })), im = kule(F3.map(() => ({ t: "erytrocyt", p: V5(), r: 1 })), { falista: 0.01, stale: true, barwa: "{ float rz=length(vL.xy); a=mix(a,a*vec3(.80,.55,.60),smoothstep(.62,.15,rz)*.9); a=mix(a,vec3(1.,.62,.52),smoothstep(.70,.95,rz)*.35); }" }), M3 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), p = V5(), z = V5();
+      const n = telefon ? 10 : 14, r = ziarno(3), F3 = Array.from({ length: n }, (_, i) => ({ f: i / n + r() * 0.03, a: PI30 + (r() - 0.5) * 2.6, q: 0.3 + r() * 0.22, w: r() * 9 })), im = kule(F3.map(() => ({ t: "erytrocyt", p: V5(), r: 1 })), { falista: 0.01, stale: true, barwa: "{ float rz=length(vL.xy); a=mix(a,a*vec3(.80,.55,.60),smoothstep(.62,.15,rz)*.9); a=mix(a,vec3(1.,.62,.52),smoothstep(.70,.95,rz)*.35); }" }), M3 = new Matrix4(), Q2 = new Quaternion(), E2 = new Euler(), p = V5(), z = V5();
       im.frustumCulled = false;
       g.add(im);
       const ins = strumien(ru, telefon ? 40 : 70, { t: ["insulina", "insulina", "glukagon"], r: 0.1, v: 5, q: [0.2, 0.9], zas: 22, los: 5 });
@@ -57898,8 +58055,8 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         F3.forEach((f2, i) => {
           const x = (f2.f * LN + t * 9) % LN, R2 = ru.promien(x) * f2.q, a = f2.a + 0.4 * sin38(t * 0.3 + f2.w), k = 2.35 * gl(0, 8, x) * gl(LN, LN - 8, x);
           ru.punkt(x, a, R2, p);
-          Q.setFromEuler(E2.set(t * 0.7 + f2.w, t * 0.4 + f2.w * 2, 0));
-          M3.compose(p, Q, z.set(k, k, k * 0.36));
+          Q2.setFromEuler(E2.set(t * 0.7 + f2.w, t * 0.4 + f2.w * 2, 0));
+          M3.compose(p, Q2, z.set(k, k, k * 0.36));
           im.setMatrixAt(i, M3);
         });
         im.instanceMatrix.needsUpdate = true;
@@ -57918,17 +58075,17 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   };
   function rytmNaczynia() {
   }
-  var pchnijNaczynia = (G3, S) => {
+  var pchnijNaczynia = (G4, S) => {
     if (S.jazda) return 0;
-    S.naFali = cos38(G3.kier) > 0.2 ? 1 : 0;
-    return abs40(G3.vs) < 0.3 ? 0.6 : G3.vs < 0 ? 0.3 : 1.8;
+    S.naFali = cos38(G4.kier) > 0.2 ? 1 : 0;
+    return abs40(G4.vs) < 0.3 ? 0.6 : G4.vs < 0 ? 0.3 : 1.8;
   };
 
   // swiat/trzustka.js
   var { max: max41, min: min38, abs: abs41, exp: exp39, hypot: hypot33, atan2: atan29, sin: sin39, cos: cos39, PI: PI31, sqrt: sqrt28 } = Math;
   var wek3 = (a) => new Vector3(...a);
   var tn2 = (p) => p.toArray();
-  function* trzustkaKroki({ tor, jakosc: jakosc2 = 1, telefon, zolc }) {
+  function* trzustkaKroki({ tor, jakosc: jakosc2 = 1, telefon, zolc, dwunastnica: DW2 }) {
     const T = Object.fromEntries(tor.tory.map((t) => [t.id, t])), P2 = T["p-t-przewod-trzustkowy"], swiaty = {}, lista2 = [], przejscia = {}, sas = [], autoL = [], stan4 = {}, dod2 = (x) => {
       swiaty[x.id] = dwustronny(x);
       lista2.push(x);
@@ -57939,22 +58096,23 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     if (tz) {
       pT = zr.punkt(tz.s, tz.th, zr.R0(tz.s, tz.th));
       nT = pT.clone().sub(zr.v3(zr.C, tz.s)).normalize();
-      while (os[os.length - 1].distanceTo(pT) < 5.4) {
+      while (os[os.length - 1].distanceTo(pT) < 9) {
         os.pop();
         r.pop();
       }
-      os.push(pT.clone().addScaledVector(nT, 3.4), pT.clone().addScaledVector(nT, 1.7), pT.clone().addScaledVector(nT, 0.7), pT.clone().addScaledVector(nT, -0.32));
-      r.push(1.15, 1.02, 0.96, 1);
+      os.push(pT.clone().addScaledVector(nT, 3.6), pT.clone().addScaledVector(nT, 1.7), pT.clone().addScaledVector(nT, 0.7), pT.clone().addScaledVector(nT, -0.32));
+      r.push(1.05, 0.98, 0.95, 1);
     }
-    const DL4 = P2.dl, uG = 86 / DL4, odc = { os: os.map(tn2), r }, W0 = [{ od: 0.6, th: 1.12, r: 0.2, n: "glowa" }, { mm: 12, th: -1.12, r: 0.16, n: "ogon" }];
-    const gl_ = dod2(ciag({
+    const DL5 = P2.dl, uG = 86 / DL5, odc = { os: os.map(tn2), r }, W0 = [{ od: 0.6, th: 1.12, r: 0.2, n: "glowa" }, { mm: 12, th: -1.12, r: 0.16, n: "ogon" }];
+    const budG = (a) => ciag({
+      skret: a == null ? null : () => a,
       id: "trzustkowy",
       n: "Przew\xF3d trzustkowy",
       jakosc: jakosc2,
       telefon,
       gora: [0, 0, 1],
       krok: 0.1,
-      wygladz: (s, L4) => lerp2(3, 0.9, gl(L4 - 9, L4 - 4, s)),
+      wygladz: (s, L4) => lerp2(3, 1.15, gl(L4 - 6, L4 - 1.5, s)),
       wygladzK: 2,
       obwod: OBW,
       oknoK: 0.8,
@@ -57962,43 +58120,48 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       odcinki: [{ id: "trzustka-ogon", n: ogon.n, k: ogon, tor: odc, od: 0, do: uG }, { id: "trzustka-glowa", n: przewod_trzustkowy_default.n, k: przewod_trzustkowy_default, tor: odc, od: uG, do: 1 }],
       wsp(K3, ru) {
         const g = (m, d) => {
-          const s = m / DL4 * ru.L, c = ru.v3(ru.C, s), o = ru.gdzie(c.addScaledVector(wek3(d), 1), s);
+          const s = m / DL5 * ru.L, c = ru.v3(ru.C, s), o = ru.gdzie(c.addScaledVector(wek3(d), 1), s);
           return { s, th: atan29(o.x, -o.y) };
         }, w = { sG: K3[1].s0 };
         w.wej = W0.map((q) => ({ ...q, s: q.mm ?? lerp2(K3[1].s0, ru.L, q.od) }));
         w.dop = P2.doplywy.map((q, i) => ({ ...g(q.mm, q.kier), r: 0.3 + 0.12 * (i * 7 % 5) / 4 }));
         w.dod = { ...g(P2.dodatkowy.mm, P2.dodatkowy.kier), r: P2.dodatkowy.r * 0.85, gl: 2.4 };
-        w.dop.push(w.dod);
+        if (DW2) w.wej = [...w.wej, w.dod = { ...w.dod, r: 0.5, n: "dodatkowy" }];
+        else w.dop.push(w.dod);
         w.dop = w.dop.filter((o) => o.s > 3 && o.s < ru.L - 6 && w.wej.every((e2) => abs41(e2.s - o.s) > 2.2));
         return w;
       },
       rytm: rytmG,
       pchnij: prad
-    }));
+    });
+    let gl_ = budG(null);
+    yield;
+    if (DW2) gl_ = budG(kr3(1.12 - gl_.wsp.dod.th));
+    dod2(gl_);
     const gr2 = gl_.ru, wG = gl_.wsp;
     yield;
     wG.wej.forEach((o, i) => {
-      const mt = gl_.mat[i ? 0 : 1], k = gr2.skala(o.s), R2 = gr2.R0(o.s, o.th), w = TAU * R2 / OBW / k;
+      const mt = gl_.mat[i == 1 ? 0 : 1], k = gr2.skala(o.s), R2 = gr2.R0(o.s, o.th), w = TAU * R2 / OBW / k;
       mt.uniforms.uZblM.value = 1;
-      mt.uniforms.uDziury.value[0].set(gr2.miarka(o.s), (o.th + PI31) / TAU % 1 * OBW, o.r / k, w);
-      gl_.wejscia.push({ id: "placik-" + o.n, n: "przew\xF3d mi\u0119dzyzrazikowy", s: o.s, th: o.th, kr: i ? 0 : 1, rura: "placik-" + o.n, przycisk: i ? "W\u015Blizgnij si\u0119 w g\u0142\u0105b ogona trzustki" : "W\u015Blizgnij si\u0119 do przewodu mi\u0119dzyzrazikowego", zasieg: 3, blask: 0.8 });
+      mt.uniforms.uDziury.value[i == 2 ? 1 : 0].set(gr2.miarka(o.s), (o.th + PI31) / TAU % 1 * OBW, o.r / k, w);
+      if (i < 2) gl_.wejscia.push({ id: "placik-" + o.n, n: "przew\xF3d mi\u0119dzyp\u0142acikowy", s: o.s, th: o.th, kr: i ? 0 : 1, rura: "placik-" + o.n, przycisk: i ? "W\u015Blizgnij si\u0119 w g\u0142\u0105b ogona trzustki" : "W\u015Blizgnij si\u0119 do przewodu mi\u0119dzyp\u0142acikowego", zasieg: 3, blask: 0.8 });
     });
     gl_.przystanki = [gr2.L - (tz ? 1 : 4)];
     gl_.naFali = "Pop\u0142y\u0144 z pr\u0105dem soku";
     gl_.podpis = () => "";
-    function rytmG(S, G3, dt, sw) {
+    function rytmG(S, G4, dt, sw) {
       const f2 = sw.ru.fale;
-      if (G3.sw != sw) return;
-      niesDalej(S, G3, sw);
+      if (G4.sw != sw) return;
+      niesDalej(S, G4, sw);
       const p = S.t * 0.9 % 30;
-      f2[0].set(lerp2(G3.s - 12, G3.s + 14, p / 30), 1 / 3.5, 0.08 * gl(0, 4, p) * gl(30, 25, p), 0.2);
+      f2[0].set(lerp2(G4.s - 12, G4.s + 14, p / 30), 1 / 3.5, 0.08 * gl(0, 4, p) * gl(30, 25, p), 0.2);
     }
-    function prad(G3, S) {
+    function prad(G4, S) {
       if (S.jazda) return 0;
-      S.naFali = cos39(G3.kier) > 0.2 ? 1 : 0;
-      return abs41(G3.vs) < 0.3 || G3.vs < 0 ? 0 : 1;
+      S.naFali = cos39(G4.kier) > 0.2 ? 1 : 0;
+      return abs41(G4.vs) < 0.3 || G4.vs < 0 ? 0 : 1;
     }
-    function niesDalej(S, G3, sw) {
+    function niesDalej(S, G4, sw) {
       if (S.jazda) stan4.plynie = S.t;
       else if (!S.przej && stan4.plynie && S.t - stan4.plynie < 2.4) S.jazda = { cel: sw.przystanki[0], t: 0.4, v: 7, vm: telefon ? 17 : 20, moc: 0 };
     }
@@ -58022,7 +58185,43 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       przejscia.trzustka = () => ({ z: "zolc", do: "trzustkowy", T: 2.4, przez: [n(-1.1 * k), n(0.4), n(1.4)], s: gr2.L - 3.4, yB: PI31, zGory: 0.1, dip: 0.1, ciasno: 0.5 });
       przejscia.ztrzustki = () => ({ z: "trzustkowy", do: "zolc", T: 2, przez: [n(1.3), n(0.2), n(-0.9 * k)], s: tz.s + 0.9, x: 0, yB: 0, zGory: 0.3, dip: 0.1, ciasno: 0.5 });
       sas.push(["zolc", () => tz.s, "trzustkowy", () => gr2.L - 0.6], ["trzustkowy", () => gr2.L, "zolc", () => tz.s]);
-      autoL.push((G3) => G3.sw == gl_ && G3.s > gr2.L - 1.15 ? "ztrzustki" : null);
+      autoL.push((G4) => G4.sw == gl_ && G4.s > gr2.L - 1.15 ? "ztrzustki" : null);
+    }
+    yield;
+    if (DW2) {
+      const Q2 = T["p-t-przewod-dodatkowy"], o = wG.dod, R2 = gr2.R0(o.s, o.th), a0 = gr2.punkt(o.s, o.th, R2), na_ = a0.clone().sub(gr2.v3(gr2.C, o.s)).normalize(), M3 = wek3(Q2.os[Q2.os.length - 1]);
+      let sD = 0, bd = 1e9;
+      const v = V5(), dr = DW2.ru, K3 = DW2.K.find((q) => /dwunastnica/.test(q.k.id)) || DW2.K[0];
+      for (let s = K3.s0; s <= K3.s1; s += 1) {
+        const d = dr.v3(dr.C, s, v).distanceTo(M3);
+        if (d < bd) {
+          bd = d;
+          sD = s;
+        }
+      }
+      const g_ = dr.gdzie(M3, sD), sB = g_.s, thB = atan29(g_.x, -g_.y), pB = dr.punkt(sB, thB, dr.R0(sB, thB)), nB = pB.clone().sub(dr.v3(dr.C, sB)).normalize(), kD = dr.skala(sB), n0 = (d) => a0.clone().addScaledVector(na_, d), nD = (d) => pB.clone().addScaledVector(nB, d);
+      const P22 = [n0(-0.12), n0(0.6), n0(1.7), n0(3.2), ...Q2.os.map(wek3).filter((p) => p.distanceTo(a0) > 7 && p.distanceTo(pB) > 7), nD(3.2), nD(1.5), nD(0.6), nD(-0.05)], dd = dod2(ciag({ id: "dodatkowy", n: "Przew\xF3d trzustkowy dodatkowy", jakosc: jakosc2, telefon, gora: [0, 0, 1], krok: 0.08, wygladz: 1.3, wygladzK: 1.4, obwod: OBW, oknoK: 0.6, odcinki: [{ id: "przewod-dodatkowy", n: dodatkowy.n, k: dodatkowy, tor: { os: P22.map(tn2), r: P22.map((_, i) => i < 3 ? 0.62 : lerp2(0.6, 0.44, i / P22.length)) } }], pchnij: prad, rytm(S, G4, dt, sw) {
+        if (G4.sw == sw) niesDalej(S, G4, sw);
+      } })), dru = dd.ru, k = gr2.skala(o.s);
+      dd.przystanki = [dru.L - 0.5];
+      dd.naFali = "Pop\u0142y\u0144 z pr\u0105dem soku";
+      dd.podpis = () => "";
+      gl_.wejscia.push({ id: "dodatkowy", n: "przew\xF3d trzustkowy dodatkowy", s: o.s, th: o.th, kr: 1, rura: "dodatkowy", przycisk: "Skr\u0119\u0107 do przewodu dodatkowego", zasieg: 3.2, blask: 0.7 });
+      przejscia.dodatkowy = () => ({ z: "trzustkowy", do: "dodatkowy", T: 2.3, przez: [n0(-1 * k), n0(0.3), n0(1.1)], s: 2.6, yB: 0, zGory: 0.1, dip: 0.15, ciasno: 0.6 });
+      przejscia["dodatkowy-wstecz"] = () => ({ z: "dodatkowy", do: "trzustkowy", T: 2, przez: [n0(0.9), n0(0.1), n0(-0.9 * k)], s: o.s + 1.2, x: 0, yB: 0, zGory: 0.3, dip: 0.1, ciasno: 0.5 });
+      autoL.push((G4) => G4.sw == dd ? G4.s < 1.1 ? "dodatkowy-wstecz" : G4.s > dru.L - 1.2 * dru.skala(dru.L) ? "zdodatkowego" : null : null);
+      sas.push(["trzustkowy", () => o.s, "dodatkowy", () => 0.6], ["dodatkowy", () => 0, "trzustkowy", () => o.s]);
+      const W02 = { id: "brodawka-mniejsza", n: "brodawka mniejsza dwunastnicy", s: sB, th: thB, kr: DW2.K.indexOf(K3), rura: "do-dodatkowego", przycisk: "W\u015Blizgnij si\u0119 przez brodawk\u0119 mniejsz\u0105", zasieg: 3.2, blask: 0.7 };
+      DW2.wejscia.push(W02);
+      DW2.g.add(brodawkaMala(pB, nB.clone().negate(), 1.25 * kD));
+      przejscia["do-dodatkowego"] = () => {
+        dd.dobuduj(dru.L - 1, 30, 14, 14);
+        return { z: DW2.id, do: "dodatkowy", brama: "blona", T: 4.2, przez: [nD(-1.1 * kD), nD(-0.1), nD(0.6), nD(2.4)], s: dru.L - 5, yB: PI31, zGory: 0.1, ciasno: 1, dip: 0.6, lad: 1 };
+      };
+      przejscia.zdodatkowego = () => ({ z: "dodatkowy", do: DW2.id, brama: "blona", T: 3, przez: [nD(0.4), nD(-0.3), nD(-1.4 * kD)], s: sB + 3, x: dr.promien(sB) * sin39(thB) * 0.6, yB: 0, zGory: 0.8, ciasno: 1, dip: 0.55, lad: 1 });
+      zeSzczelina(dd, [1, 0.72, 0.66]);
+      if (!DW2.barwaSz) zeSzczelina(DW2, [0.98, 0.56, 0.42]);
+      stan4.mniejsza = { s: sB, th: thB };
     }
     yield;
     const tP = torPlacika(), odP = [["pecherzyk-trzustkowy", pecherzyk_trzustkowy_default], ["wstawka-trzustki", wstawka], ["przewod-wewnatrzplacikowy", wewnatrzplacikowy], ["przewod-miedzyplacikowy", miedzyplacikowy]].map(([id, k], i) => ({ id, n: k.n, k, tor: tP, od: UL[i], do: UL[i + 1] }));
@@ -58035,26 +58234,26 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       kA: 8.4,
       oknoK: 2,
       podpis: (s) => s > LA + LW + LI ? "maskotka maleje do wielko\u015Bci kom\xF3rki" : s > LA + LW ? "maskotka ma teraz kilka mikrometr\xF3w" : "maskotka ma teraz ok. 1 \xB5m \u2013 tyle co ziarno zymogenu",
-      wsp: (K3, ru) => ({ wst: [{ s: K3[2].s0 + 22, th: 2, r: 3 }, { s: K3[2].s0 + 48, th: -1.7, r: 3.4 }, { s: K3[2].s0 + 82, th: 1.6, r: 4.2 }, { s: K3[2].s0 + 104, th: -2.4, r: 4.4 }] }),
-      rytm(S, G3, dt, sw) {
-        const tu = blisko(S, G3, sw);
-        rytmTrzustki(S, G3, dt, tu, G3.sw == sw && G3.s < LA);
-        if (G3.sw == sw) {
-          if (!(S.jazda && S.jazda.cel < LA + LW)) niesDalej(S, G3, sw);
-          const f2 = sw.ru.fale, k = sw.ru.skala(G3.s), p = S.t * 1.1 % 9;
-          f2[0].set(G3.s + lerp2(-9, 13, p / 9) * k, 1 / (3 * k), 0.07 * gl(LA, LA + 20, G3.s) * gl(0, 2, p) * gl(9, 7, p), 0);
+      wsp: (K3, ru) => ({ wst: [{ s: K3[2].s0 + 17, th: 2, r: 2.9 }, { s: K3[2].s0 + 36, th: -1.7, r: 3.3 }, { s: K3[2].s0 + 58, th: 1.6, r: 4 }, { s: K3[2].s0 + 78, th: -2.4, r: 4.6 }] }),
+      rytm(S, G4, dt, sw) {
+        const tu = blisko(S, G4, sw);
+        rytmTrzustki(S, G4, dt, tu, G4.sw == sw && G4.s < LA);
+        if (G4.sw == sw) {
+          if (!(S.jazda && S.jazda.cel < LA + LW)) niesDalej(S, G4, sw);
+          const f2 = sw.ru.fale, k = sw.ru.skala(G4.s), p = S.t * 1.1 % 9;
+          f2[0].set(G4.s + lerp2(-9, 13, p / 9) * k, 1 / (3 * k), 0.07 * gl(LA, LA + 20, G4.s) * gl(0, 2, p) * gl(9, 7, p), 0);
           const m = sw.mat[2].uniforms.uFalaS.value, z = S.t * 34 % 420;
           for (const i of [2, 3]) sw.mat[i].uniforms.uFalaS.value.set(LA + LW + z, 1 / 26, stan3.sek * 0.8, 0);
         }
       },
-      pchnij(G3, S) {
+      pchnij(G4, S) {
         if (S.jazda) return 0;
-        S.naFali = cos39(G3.kier) > 0.2 && G3.s > LA - 6 ? 1 : 0;
-        const st3 = abs41(G3.vs) < 0.3, m = max41(stan3.sek * 0.9, stan3.cck * 1.6) * gl(4, 20, G3.s);
-        return st3 || G3.vs < 0 ? G3.s < LA + LW ? m * 0.5 : 0 : 0.5 + m;
+        S.naFali = cos39(G4.kier) > 0.2 && G4.s > LA - 6 ? 1 : 0;
+        const st3 = abs41(G4.vs) < 0.3, m = max41(stan3.sek * 0.9, stan3.cck * 1.6) * gl(4, 20, G4.s);
+        return st3 || G4.vs < 0 ? G4.s < LA + LW ? m * 0.5 : 0 : 0.5 + m;
       }
     })), pr = pl.ru;
-    pl.przystanki = [LP - pr.skala(LP) * 0.6];
+    pl.przystanki = [pr.L - pr.skala(pr.L) * 0.6];
     pl.naFali = "Pop\u0142y\u0144 z pr\u0105dem soku";
     let gdzie = -1;
     const przystaw = (i) => {
@@ -58062,25 +58261,26 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       if (gdzie != i) {
         zestaw(pl, osC(pl, pr.L), osT(pl, pr.L), a.p.clone().addScaledVector(a.n, -0.012), a.n.clone().negate(), gr2.v3(gr2.U, o.s));
         gdzie = i;
+        uPP.value = i ? 0.5 : 1.7;
       }
       return a;
     };
     przystaw(0);
     yield;
-    wG.wej.forEach((o, i) => {
+    wG.wej.slice(0, 2).forEach((o, i) => {
       const k = gr2.skala(o.s);
       przejscia["placik-" + o.n] = () => {
         const a = przystaw(i);
-        return { z: "trzustkowy", do: "placik-trzustki", T: 3, przez: [a.p.clone().addScaledVector(a.n, -0.8 * k), a.p.clone().addScaledVector(a.n, 0.01), mm(pl, LP - 60)], s: LP - 118, yB: PI31, zGory: 0.1, dip: 0.1, ciasno: 0.8 };
+        return { z: "trzustkowy", do: "placik-trzustki", T: 3, przez: [a.p.clone().addScaledVector(a.n, -0.8 * k), a.p.clone().addScaledVector(a.n, 0.01), mm(pl, pr.L - 60)], s: pr.L - 118, yB: PI31, zGory: 0.1, dip: 0.35, ciasno: 1 };
       };
-      sas.push(["trzustkowy", () => o.s, "placik-trzustki", () => (przystaw(i), LP - 20)]);
+      sas.push(["trzustkowy", () => o.s, "placik-trzustki", () => (przystaw(i), pr.L - 20)]);
     });
     przejscia.zplacika = () => {
       const o = wG.wej[max41(0, gdzie)], k = gr2.skala(o.s), a = przystaw(max41(0, gdzie));
-      return { z: "placik-trzustki", do: "trzustkowy", T: 2.3, przez: [mm(pl, LP - 22), a.p.clone().addScaledVector(a.n, -0.06), a.p.clone().addScaledVector(a.n, -0.9 * k)], s: o.s + 1.3 * k, x: gr2.promien(o.s) * sin39(o.th) * 0.3, yB: 0, zGory: 0.4, dip: 0.05, ciasno: 0.6 };
+      return { z: "placik-trzustki", do: "trzustkowy", T: 2.3, przez: [mm(pl, pr.L - 22), a.p.clone().addScaledVector(a.n, -0.06), a.p.clone().addScaledVector(a.n, -0.9 * k)], s: o.s + 1.3 * k, x: gr2.promien(o.s) * sin39(o.th) * 0.3, yB: 0, zGory: 0.4, dip: 0.62, ciasno: 1, brama: "blona", lad: 1 };
     };
-    autoL.push((G3) => G3.sw == pl && G3.s > LP - 1.7 * pr.skala(LP) ? "zplacika" : null);
-    sas.push(["placik-trzustki", () => LP, "trzustkowy", () => wG.wej[max41(0, gdzie)].s]);
+    autoL.push((G4) => G4.sw == pl && G4.s > pr.L - 1.7 * pr.skala(pr.L) ? "zplacika" : null);
+    sas.push(["placik-trzustki", () => pr.L, "trzustkowy", () => wG.wej[max41(0, gdzie)].s]);
     const wy = dod2(maly("wyspa", "Wyspa trzustkowa", odcinkiWyspy(), 1e-3, { jakosc: jakosc2, telefon, krok: 0.4, wygladz: 2, wygladzK: 4, kB: 14, podpis: "maskotka ma teraz ok. 3 \xB5m", wsp: wspWyspy, rytm: rytmWyspy, pchnij: pchnijWyspy }));
     yield;
     const na2 = dod2(maly("naczynie-wyspy", "Naczynie w\u0142osowate wyspy", odcinkiNaczynia(), 1e-3, { jakosc: jakosc2, telefon, krok: 0.3, wygladz: 2, wygladzK: 3, kA: 3, kB: 3, podpis: "maskotka jest mniejsza od krwinki", rytm: rytmNaczynia, pchnij: pchnijNaczynia }));
@@ -58095,10 +58295,15 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       przejscia.naczynie = b.tam;
       const c = przezSciane(wy, 20, -1.15, na2, { kon: 1, sB: na2.ru.L - 8, gl: 1e-3, T2: 3.2, obok: 1 });
       przejscia.znaczynia = c.zPowrotem;
-      autoL.push((G3) => G3.sw == na2 && G3.s > na2.ru.L - 5.5 ? "znaczynia" : null);
+      a.ustaw();
+      b.ustaw();
+      autoL.push((G4) => G4.sw == na2 && G4.s > na2.ru.L - 5.5 ? "znaczynia" : null);
       przejscia["naczynie-wstecz"] = b.zPowrotem;
     }
-    for (const x of [pl, wy, na2]) blona(x);
+    zeSzczelina(gl_, [1, 0.74, 0.68]);
+    zeSzczelina(pl, [0.93, 0.42, 0.52]);
+    zeSzczelina(wy, [0.72, 0.56, 0.95]);
+    zeSzczelina(na2, [0.98, 0.58, 0.54]);
     yield;
     const sasiedzi = (sw, s) => {
       const o = [];
@@ -58108,21 +58313,52 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         if (abs41(x - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 24) o.push({ sw: b == "zolc" ? zolc : swiaty[b], s: sb() });
       }
       return o;
-    }, auto = (G3) => {
+    }, auto = (G4) => {
       for (const f2 of autoL) {
-        const a = f2(G3);
+        const a = f2(G4);
         if (a) return a;
       }
       return null;
     };
     return { swiaty, lista: lista2, stan: stan4, przejscia, sasiedzi, auto, otwarte: (w) => null, pory: stan3 };
   }
+  function brodawkaMala(p0, n0, R2) {
+    const po = [], no = [], u = [], ix = [], n = 36, Z5 = [[0, -0.2], [0.07, -0.16], [0.11, 0.14], [0.18, 0.36], [0.28, 0.42], [0.44, 0.34], [0.64, 0.2], [0.84, 0.08], [1, 0.02]], q = new Quaternion().setFromUnitVectors(V5(0, 0, 1), n0), v = V5();
+    Z5.forEach(([r, h], a) => {
+      const b = Z5[max41(0, a - 1)], c = Z5[min38(Z5.length - 1, a + 1)], dr = c[0] - b[0], dh = c[1] - b[1];
+      for (let j = 0; j <= n; j++) {
+        const t = j / n * TAU;
+        v.set(cos39(t) * r * R2, sin39(t) * r * R2, h * R2 * 1.2).applyQuaternion(q);
+        po.push(v.x, v.y, v.z);
+        v.set(-cos39(t) * dh * 1.2, -sin39(t) * dh * 1.2, dr).normalize().applyQuaternion(q);
+        no.push(v.x, v.y, v.z);
+        u.push(r, t);
+        if (a < Z5.length - 1 && j < n) {
+          const o = a * (n + 1) + j;
+          ix.push(o, o + n + 1, o + 1, o + 1, o + n + 1, o + n + 2);
+        }
+      }
+    });
+    const g = new BufferGeometry();
+    g.setAttribute("position", new Float32BufferAttribute(po, 3));
+    g.setAttribute("normal", new Float32BufferAttribute(no, 3));
+    g.setAttribute("aU", new Float32BufferAttribute(u, 2));
+    g.setIndex(ix);
+    g.computeBoundingSphere();
+    const m = new Mesh(g, new ShaderMaterial({ side: DoubleSide, transparent: true, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, uniforms: { ...W, uK: { value: kol2("#f0907c") }, uD: { value: kol2("#7c2434") } }, vertexShader: "attribute vec2 aU; varying vec3 vP,vN; varying vec2 vU; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*normal); vU=aU; gl_Position=projectionMatrix*viewMatrix*w; }", fragmentShader: GLSL_SW + "uniform vec3 uK,uD; varying vec3 vP,vN; varying vec2 vU; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); if(dot(N,V)<0.) N=-N; vec4 r=texture2D(tRozne,vU.yx*vec2(.16,.4)),q=texture2D(tRozne,vU.yx*vec2(.8,1.7)); float o=smoothstep(.13,.08,vU.x); vec3 a=mix(uK*(.80+.30*r.r+.18*q.g),uD,o); a=mix(a,vec3(1.,.74,.62),smoothstep(.10,.16,vU.x)*smoothstep(.42,.2,vU.x)*.5); gl_FragColor=vec4(zamgl(wyjscie(swiatlo(a,N,V,vP,mix(1.,.4,o),1.2,.9)),vP),smoothstep(1.,.55,vU.x+.2*(r.g-.5)));\n#include <colorspace_fragment>\n}" }));
+    m.renderOrder = 1;
+    m.position.copy(p0);
+    m.name = "brodawka-mniejsza";
+    return m;
+  }
 
   // swiat/przewod-slinowy.js
   var { cos: cos40, exp: exp40, abs: abs42, max: max42, min: min39, hypot: hypot34, PI: PI32, sin: sin40, log2: log24 } = Math;
   var C19 = { dno: barwa("#a43c4e"), bok: barwa("#f08f8c"), gora: barwa("#ffc8bc"), jama: barwa("#e8716c"), jamaG: barwa("#ff9c8e") };
+  var UJS = [1.25, 1.06, 0.86];
   var nastrojS = { uMgla: "#ee9c96", uGlow: "#f2bca8", uGest: 0.036, uNieboG: "#ffe6e0", uNieboD: "#983c54", uKolKlucz: "#fff6ee", uKolLat: "#ffe2c6", uWodaK: "#b4dcea" };
   var TYPY_S = `q.k=vec3(1.,.66,.62); q.j=vec3(.46,.16,.50); q.z=vec3(1.,.90,.84); q.gj=.62; q.rj=.40; q.zi=.40; q.sw=.05; q.rs=.25; if(id>.80){ q.k=vec3(1.,.80,.72); } if(i2>.90){ q.k=vec3(.94,.86,.98); q.ku=1.; } else if(i2<.08){ q.k=vec3(.66,.60,.94); q.j=vec3(.26,.12,.52); q.rj=.48; }`;
+  var typyG = (L4) => `{ float u=s/${L4.toFixed(2)}, pl=step(${(1 - 4.2 / L4).toFixed(3)}+.05*(id-.5),u), wr=smoothstep(.22,.42,u); q.k=mix(vec3(1.,.70,.64),vec3(1.,.62,.60),wr); q.j=vec3(.46,.16,.50); q.z=vec3(1.,.90,.84); q.gj=.66; q.rj=.40; q.zi=.36; q.sw=.05; q.rs=.30; if(id>.80) q.k=vec3(1.,.80,.72); if(i2>1.-.24*wr){ q.k=vec3(.95,.87,.98); q.ku=1.; } else if(i2<.18*wr){ q.k=vec3(.70,.58,.92); q.j=vec3(.26,.12,.52); q.rj=.50; } else if(i2>.50&&i2<.50+.035*wr){ q.k=vec3(1.,.86,.46); q.sw=.22; } if(pl>.5){ q.k=mix(vec3(1.,.74,.66),vec3(1.,.84,.76),id); q.j=vec3(.56,.22,.44); q.z=vec3(1.,.92,.86); q.ku=0.; q.rs=0.; q.gj=.10; q.rj=.19; q.zi=.15; q.sw=.05; } }`;
   var TYPY_P = `q.k=vec3(1.,.60,.50); q.j=vec3(.46,.16,.52); q.z=vec3(1.,.80,.64); q.gj=.40; q.rj=.36; q.zi=.18; q.sw=.05; q.rs=.18; if(id>.85){ q.k=vec3(1.,.68,.58); }`;
   var sciana3 = (s, th, i, k, m, w, um, sr, wil) => {
     const g = cl(0.48 - i.zag * 1.3);
@@ -58143,20 +58379,26 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     ln: 72,
     margines: 0.5,
     szew: 2,
-    nastroj: nastrojS,
-    material: (m) => materialPrzewodu({ ...m, typy: TYPY_S, sok: "#c6e8f6", moc: 0.36 }),
-    plyn: { barwa: "#a8dcf2", poziom: (s, w) => -(w.r - 0.3 * w.k * gl(0, 1.5, w.s1 - s) * gl(0, 6 * w.k, s - w.s0)) },
-    relief: (s, th, w) => faldy4(s, th, w, 0.1) * gl(0, 3 * w.k, s) + lejek(s, th, w, w.dop || []),
+    nastroj: { ...nastrojS, ...o.nastroj },
+    material: (m) => materialPrzewodu({ ...m, typy: o.L ? typyG(o.L) : TYPY_S, sok: o.sok || "#c6e8f6", moc: 0.36 + 0.2 * (o.gesty || 0) }),
+    plyn: { barwa: o.sok || "#a8dcf2", poziom: (s, w) => -(w.r - (0.3 + 0.06 * (o.gesty || 0)) * w.k * gl(0, 1.5, w.s1 - s) * gl(0, 6 * w.k, s - w.s0)) },
+    relief: (s, th, w) => faldy4(s, th, w, 0.1, o.fald || 6) * gl(0, 3 * w.k, s) + lejek(s, th, w, w.dop || []),
     barwa: (s, th, i, k, m, w) => {
       sciana3(s, th, i, k, m, w, 1e3, 10, 0.8);
-      const u = gl(4.5, 1.2, w.s1 - s);
+      const u = gl(5.2, 3.4, w.s1 - s);
       if (u) {
-        mieszaj6(k, k, i.zag > 0 ? C19.jama : C19.jamaG, u * 0.75);
-        m[0] = lerp2(m[0], 0.62, u);
+        mieszaj6(k, k, i.zag > 0 ? C19.jama : C19.jamaG, u * 0.55);
+        m[0] = lerp2(m[0], 0.5, u);
       }
       const t = lejekT(s, th, w, w.dop || []);
       mieszaj6(k, k, C19.dno, t * 0.7);
       m[1] *= 1 - 0.6 * t;
+      if (o.ton) for (let c = 0; c < 3; c++) k[c] *= lerp2(o.ton[c], 1, u * 0.8);
+      if (o.kap) {
+        const z = gl(o.kap * 0.75, o.kap * 0.05, w.s1 - s), a = 0.5 + 0.5 * cos40(th * 9 + 2 * szum(th * 6 / TAU, s * 3, 6));
+        mieszaj6(k, k, UJS, z * lerp2(0.55, 1, a));
+        m[1] = lerp2(m[1], 1.25, z);
+      }
     },
     karty: o.karty,
     wejscia: [],
@@ -58164,7 +58406,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     groza: [],
     przystanki: []
   });
-  var miedzy = (o) => ({ ...glowny2({}), id: "przewod-slinowy-miedzyplacikowy", n: "Przew\xF3d mi\u0119dzyzrazikowy \u015Blinianki", gest: 0.34, ln: 80, szew: 6, plyn: null, nastroj: { ...nastrojS, uGest: 0.046, uNieboD: "#8c3a5e" }, relief: (s, th, w) => reliefKom(s, th, w, 0.22, 11) + faldy4(s, th, w, 0.05, 5), barwa: (s, th, i, k, m, w) => sciana3(s, th, i, k, m, w, 1, 11, 0.7), karty: o.karty, zapis: [] });
+  var miedzy = (o) => ({ ...glowny2({}), id: "przewod-slinowy-miedzyplacikowy", n: "Przew\xF3d mi\u0119dzyp\u0142acikowy \u015Blinianki", gest: 0.34, ln: 80, szew: 6, nastroj: { ...nastrojS, uGest: 0.046, uNieboD: "#8c3a5e" }, relief: (s, th, w) => reliefKom(s, th, w, 0.22, 11) + faldy4(s, th, w, 0.05, 5), barwa: (s, th, i, k, m, w) => sciana3(s, th, i, k, m, w, 1, 11, 0.7), karty: o.karty, zapis: [] });
   var prazkowany = (o) => ({
     ...miedzy({}),
     id: "przewod-prazkowany",
@@ -58173,7 +58415,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     ln: 92,
     szew: 5,
     nastroj: { uMgla: "#ee9684", uGlow: "#f8c0a0", uGest: 0.046, uNieboG: "#ffe6d8", uNieboD: "#8a3450", uKolKlucz: "#fff4e8", uKolLat: "#ffe0bc", uWodaK: "#b4dcea" },
-    material: (m) => materialPrzewodu({ ...m, typy: TYPY_P, prazki: 1, sok: "#c6e8f6", moc: 0.3, minLn: 3.33 }),
+    material: (m) => materialPrzewodu({ ...m, typy: TYPY_P, prazki: 1, sok: "#9fe0f6", moc: 0.3, minLn: 3.33 }),
     relief: (s, th, w) => reliefKom(s, th, w, 0.34, 10) + w.r * 0.04 * szum(s / (w.r * 2), th * 4 / TAU, 4) + lejek(s, th, w, w.wst || []) + w.r * 0.22 * exp40(-(((s - w.s0 - 0.6) / 1.5) ** 2)),
     barwa: (s, th, i, k, m, w) => {
       sciana3(s, th, i, k, m, w, 1, 10, 0.5);
@@ -58182,9 +58424,10 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       m[1] *= 1 - 0.6 * t;
     },
     karty: o.karty,
+    wejscia: o.wejscia || [],
     zapis: [{ u: 0.5, th: 0, n: "w przewodzie pr\u0105\u017Ckowanym" }],
     dodatki({ ru, g, q, telefon }) {
-      const n = telefon ? 44 : 80, r = ziarno(6), F3 = Array.from({ length: n }, (_, i) => ({ s: lerp2(q.s0 + 2, q.s1 - 2, r()), a: r() * TAU, f: r(), v: 0.16 + r() * 0.14, c: i % 3 == 0, d: (r() - 0.5) * 1.2 })), im = kule(F3.map((f2) => ({ t: f2.c ? "chlor" : "sod", p: V5(), r: 1 })), { falista: 0.02, po: "c+=a*.35;" }), M3 = new Matrix4(), Q = new Quaternion(), p = V5(), z = V5();
+      const n = telefon ? 44 : 80, r = ziarno(6), F3 = Array.from({ length: n }, (_, i) => ({ s: lerp2(q.s0 + 2, q.s1 - 2, r()), a: r() * TAU, f: r(), v: 0.16 + r() * 0.14, c: i % 3 == 0, d: (r() - 0.5) * 1.2 })), im = kule(F3.map((f2) => ({ t: f2.c ? "chlor" : "sod", p: V5(), r: 1 })), { falista: 0.02, po: "c+=a*.35;" }), M3 = new Matrix4(), Q2 = new Quaternion(), p = V5(), z = V5();
       im.frustumCulled = false;
       g.add(im);
       return { rysuj(e2, s) {
@@ -58195,7 +58438,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           const u = (t * f2.v + f2.f) % 1, k = ru.skala(f2.s), R2 = ru.R(f2.s, f2.a), x = f2.s - 3 * k * (1 - u) + 1.2 * k;
           ru.punkt(cl(x, 1, ru.L - 1), f2.a + f2.d * (1 - u), R2 * lerp2(0.45, 1.03, u ** 1.4), p);
           const h = 0.1 * k * gl(0, 0.12, u) * gl(1, 0.93, u) * (f2.c ? 0.85 : 1);
-          M3.compose(p, Q, z.set(h, h, h));
+          M3.compose(p, Q2, z.set(h, h, h));
           im.setMatrixAt(i, M3);
         });
         im.instanceMatrix.needsUpdate = true;
@@ -58225,6 +58468,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     PORA: () => PORA,
     czesc: () => czesc,
     default: () => slinianka_przyuszna_default,
+    materialSl: () => materialSl,
     nowyStan: () => nowyStan,
     okolica: () => okolica,
     pecherzyk: () => pecherzyk3,
@@ -58234,6 +58478,11 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     torOkolicy: () => torOkolicy
   });
   var { sin: sin41, cos: cos41, min: min40, max: max43, abs: abs43, exp: exp41, sqrt: sqrt29, PI: PI33, pow: pow23, hypot: hypot35 } = Math;
+  var materialSl = (o) => {
+    const m = materialGruczolu({ ...o, cale: 1 });
+    m.fragmentShader = m.fragmentShader.replace("&&dot(cc,nl)>rr*.94)", "&&dot(cc,nl)>rr*.55)").replace("float al=kra*", "float al=smoothstep(rr*.55,rr*1.05,dot(cc,nl))*kra*");
+    return m;
+  };
   var NAST = { uMgla: "#b98ad8", uGlow: "#f0c4d4", uGest: 0.031, uNieboG: "#f6e8ff", uNieboD: "#5a3a92", uKolKlucz: "#fff6f2", uKolLat: "#ffe4d2", uWodaK: "#b8d8f0" };
   var czesc = (o) => {
     const R2 = o.rozm;
@@ -58251,11 +58500,11 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         return q.h * (o.wyp?.(q, s) ?? 1.5) + (o.relief?.(s, th, w, q) ?? 0.6 * szum(s / 9 + 4, th * 3 / TAU, 3)) - 0.25;
       },
       barwa: bar3,
-      material: (m) => materialGruczolu({ ...m, rozm: R2, typy: o.typy, kosz: o.kosz ?? 13, zmienne: { uKosz: o.uKosz, uWyd: o.uWyd }, funkcje: "uniform float uWyd;", wglebi: o.wglebi }),
+      material: (m) => materialSl({ ...m, rozm: R2, typy: o.typy, kosz: o.kosz ?? 13, zmienne: { uKosz: o.uKosz, uWyd: o.uWyd }, funkcje: "uniform float uWyd;", wglebi: o.wglebi }),
       karty: o.karty,
       wejscia: o.wejscia || [],
       zapis: [{ s: o.L * 0.5, th: 0, n: o.n.toLowerCase() }],
-      groza: [],
+      groza: o.groza || [],
       dodatki({ ru, g, telefon }) {
         const r = ziarno(o.los || 17), n = telefon ? 40 : 72, L4 = [];
         let p = 0;
@@ -58272,20 +58521,37 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           const t = e2.S.t, k = ru.skala(s), tu = s < o.L + 60;
           eg.visible = s < o.L + 24;
           if (eg.visible) eg.rusz(t, 0.15 + 0.85 * o.uWyd.value, s, 60);
-          for (const x of st3) x.s.rusz(t, s, k, tu ? lerp2(x.min ?? 0.2, 1, o.uWyd.value) : 0);
+          for (const x of st3) x.s.rusz(t, s, k, tu ? lerp2(x.min ?? 0.2, 1, o.uWyd.value) * (1 - 0.95 * (o.sucho?.() || 0)) : 0);
         } };
       }
     };
   };
   var round_ = Math.round;
   var PORA = { spokoj: 17, sygnal: 4, skurcz: 2.6 };
-  function rytmSl(S, G3, dt, sw, st3, o) {
-    const tu = G3.sw == sw, f2 = sw.ru.fale;
+  function rytmSl(S, G4, dt, sw, st3, o) {
+    const tu = G4.sw == sw, f2 = sw.ru.fale;
     if (tu && !st3.byl) {
       st3.byl = 1;
       st3.t = PORA.spokoj - 8;
     }
     st3.t += dt * (tu ? 1 : 0.3);
+    if (st3.nr % 3 == 2) {
+      const a2 = st3.t - PORA.spokoj, q2 = gl(0, 1.5, a2) * gl(9, 6.5, a2);
+      st3.wyd.value = 0;
+      st3.kosz.value = 0;
+      st3.sucho = q2;
+      f2[1].x = -900;
+      if (tu && a2 > 0 && !st3.dym) {
+        st3.dym = 1;
+        S.dymek = "Kto\u015B si\u0119 przestraszy\u0142! Nerwy wsp\xF3\u0142czulne hamuj\u0105 wydzielanie \u2013 w ustach robi si\u0119 sucho.";
+      }
+      if (a2 > 9) {
+        st3.t = PORA.spokoj * 0.45;
+        st3.dym = st3.wyb = st3.sucho = 0;
+        st3.nr++;
+      }
+      return st3;
+    }
     const a = st3.t - PORA.spokoj, b = a - PORA.sygnal, q = cl(b / PORA.skurcz);
     st3.wyd.value = gl(0, 1.5, a) * gl(PORA.skurcz + 2.5, PORA.skurcz, b);
     st3.kosz.value = max43(0.25 * gl(0, 1, a) * (0.5 + 0.5 * sin41(S.t * 9)) * (b < 0 ? 1 : 0), b > 0 ? sin41(PI33 * q) ** 0.7 : 0);
@@ -58294,20 +58560,21 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       st3.dym = 1;
       S.dymek = o.dymek || "Zapach i smak jedzenia! Nerwy przywsp\xF3\u0142czulne pobudzaj\u0105 gruczo\u0142 \u2013 zaraz kom\xF3rki mioepitelialne \u015Bcisn\u0105 p\u0119cherzyk.";
     }
-    if (tu && b > 0.35 && q < 0.7 && !st3.wyb && G3.s < o.LA && !S.jazda && !S.przej) {
+    if (tu && b > 0.35 && q < 0.7 && !st3.wyb && G4.s < o.LA && !S.jazda && !S.przej) {
       st3.wyb = 1;
       S.jazda = { cel: o.cel, t: 0, v: 6, vm: 17, moc: 0 };
-      G3.radosc = 1;
+      G4.radosc = 1;
     }
     if (b > PORA.skurcz + 2) {
       st3.t = 0;
       st3.dym = st3.wyb = 0;
+      st3.nr++;
     }
     return st3;
   }
-  var nowyStan = () => ({ t: 0, kosz: { value: 0 }, wyd: { value: 0 }, dym: 0, wyb: 0 });
+  var nowyStan = () => ({ t: 0, nr: 0, sucho: 0, kosz: { value: 0 }, wyd: { value: 0 }, dym: 0, wyb: 0 });
   var LA2 = 34;
-  var surowiczy = `q.g=vec3(.84,.66,.92); q.d=vec3(.42,.30,.80); q.z1=vec3(.30,.10,.62); q.z2=vec3(.60,.26,.82); q.j=vec3(.30,.12,.56); q.ges=mix(.95,.60,uWyd*fract(id*13.7)); q.sk=mix(.88,1.05,i2); q.rz=.41; q.gle=5.6; q.gj=9.; q.rj=2.9; q.rer=.9; q.mik=.25; q.kan=.35; q.sw=.03+.08*uWyd;`;
+  var surowiczy = `q.g=vec3(.84,.66,.92); q.d=vec3(.42,.30,.80); q.z1=vec3(.30,.10,.62); q.z2=vec3(.60,.26,.82); q.j=vec3(.30,.12,.56); q.ges=mix(.95,.60,uWyd*fract(id*13.7)); q.sk=.96; q.rz=.41; q.gle=5.6; q.gj=9.; q.rj=2.9; q.rer=.9; q.mik=.25; q.kan=.35; q.sw=.03+.08*uWyd;`;
   var pecherzyk3 = (st3) => czesc({
     id: "pecherzyk-surowiczy",
     n: "P\u0119cherzyk surowiczy \u015Blinianki przyusznej",
@@ -58317,6 +58584,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     nastroj: NAST,
     uKosz: st3.kosz,
     uWyd: st3.wyd,
+    sucho: () => st3.sucho,
     kosz: 12,
     los: 21,
     ziarnoT: "amylaza",
@@ -58329,7 +58597,8 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   });
   var promien2 = (s) => lerp2(8.4, 4.9, gl(18, LA2, s)) * (1 + 0.05 * sin41(s * 0.5));
   var LO = 92;
-  var okolica = (st3) => ({
+  var JAMY = [{ t: "q.g=vec3(.66,.54,.92); q.d=vec3(.52,.28,.80); q.z1=vec3(.36,.14,.66); q.z2=vec3(.60,.30,.82); q.j=vec3(.28,.12,.54); q.ges=.5; q.sk=1.7; q.rz=.40;" }, { t: "q.g=vec3(.96,.62,.62); q.d=vec3(.66,.26,.56); q.z1=vec3(.60,.10,.46); q.z2=vec3(.86,.28,.60); q.j=vec3(.36,.10,.46); q.ges=.5; q.sk=1.7; q.rz=.40; if(id>.50){ q.g=vec3(1.,.84,.64); q.d=vec3(.86,.58,.52); q.z1=vec3(1.,.90,.70); q.z2=vec3(1.,.78,.54); q.ges=.85; q.sk=2.2; q.rz=.45; q.prz=.7; q.sp=.4; }" }, { t: "q.g=vec3(.95,.95,.92); q.d=vec3(.72,.70,.82); q.z1=vec3(.98,.98,.94); q.z2=vec3(.86,.93,.94); q.j=vec3(.40,.30,.60); q.ges=.9; q.sk=2.6; q.rz=.45; q.prz=.75; q.sp=.35;" }];
+  var okolica = (st3, odm) => ({
     id: "okolica-pecherzyka",
     n: "Wok\xF3\u0142 p\u0119cherzyka: kom\xF3rki mioepitelialne",
     miara: () => 4.6,
@@ -58337,7 +58606,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     ln: 104,
     margines: 0.5,
     szew: 2,
-    nastroj: { uMgla: "#d49cc4", uGlow: "#f8ccc0", uGest: 0.031, uNieboG: "#fff0ee", uNieboD: "#6a3a80", uKolKlucz: "#fff8f0", uKolLat: "#ffe8d0", uWodaK: "#d8d0f0" },
+    nastroj: { uMgla: "#dba4c0", uGlow: "#f8ccc0", uGest: 0.031, uNieboG: "#fff0ee", uNieboD: "#6a3a70", uKolKlucz: "#fff8f0", uKolLat: "#ffe8d0", uWodaK: "#d8d0f0" },
     relief: (s, th, w) => {
       const o = komorka3(s, th, w.r, 9.5), a = komorka3(s, th, w.r + 3, 30);
       return 0.5 * o.h + 3 * a.h - 1.6 - 2.2 * gl(0.18, 0.02, a.e);
@@ -58349,36 +58618,46 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       k[2] *= lerp2(1, 0.82, t);
       m[3] = t;
     },
-    material: (m) => materialGruczolu({ ...m, rozm: 9.5, zmienne: { uKosz: st3.kosz }, typy: "q.g=vec3(.66,.54,.92); q.d=vec3(.52,.28,.80); q.z1=vec3(.36,.14,.66); q.z2=vec3(.60,.30,.82); q.j=vec3(.28,.12,.54); q.ges=.5; q.sk=1.7; q.rz=.40; q.gle=26.; q.gj=3.5; q.rj=2.7; q.rer=.9; q.mik=0.; q.sw=.03;", tresc2: "{ float tk=vMix.a; vec4 wl=texture2D(tRozne,vec2(vUv.x*.21+r.r*.2,vUv.y*.9)); alb=mix(alb,mix(vec3(.96,.66,.62),vec3(1.,.86,.78),wl.g)*(.75+.3*wl.r),tk*.8); mokro*=1.-.4*tk; }" }),
-    karty: [{ karta: "k-16-mioepitelialne", s: 18, th: -0.7 }, { karta: "k-16-iga-slina", s: 38, th: 0.75 }, { karta: "k-16-unerwienie-slinianek", s: 58, th: -0.75 }, { karta: "k-16-naczynia-slinianek", s: 76, th: 0.7 }],
-    wejscia: [{ id: "z-okolicy", n: "\u015Bwiat\u0142o p\u0119cherzyka", s: 4.2, th: 0, rura: "z-okolicy", przycisk: "Wr\xF3\u0107 do \u015Bwiat\u0142a p\u0119cherzyka", zasieg: 3.2, blask: 0.6 }],
+    material: (m) => materialSl({ ...m, rozm: 9.5, zmienne: { uKosz: st3.kosz, uOdm: odm }, funkcje: "uniform float uOdm;", typy: `q.gle=26.; q.gj=3.5; q.rj=2.7; q.rer=.9; q.mik=0.; q.sw=.03; if(uOdm<.5){ ${JAMY[0].t} } else if(uOdm<1.5){ ${JAMY[1].t} } else { ${JAMY[2].t} }`, tresc2: "{ float tk=vMix.a; vec4 wl=texture2D(tRozne,vec2(vUv.x*.21+r.r*.2,vUv.y*.9)); alb=mix(alb,mix(vec3(.96,.66,.62),vec3(1.,.86,.78),wl.g)*(.75+.3*wl.r),tk*.8); mokro*=1.-.4*tk; }" }),
+    karty: [{ karta: "k-16-mioepitelialne", s: 18, th: -0.7 }, { karta: "k-16-iga-slina", s: 37, th: 0.75 }, { karta: "k-16-unerwienie-slinianek", s: 58, th: -0.75 }, { karta: "k-16-naczynia-slinianek", s: 76, th: 0.7 }],
+    wejscia: [{ id: "z-okolicy", n: "\u015Bwiat\u0142o p\u0119cherzyka", s: 4.2, th: 0, rura: "z-okolicy", przycisk: "Wr\xF3\u0107 do \u015Bwiat\u0142a p\u0119cherzyka", zasieg: 3.2, blask: 0.6 }, { id: "do-przewodu", n: "podstawa kom\xF3rki przewodu", s: 47, th: -1.05, rura: "okolica-prazki", przycisk: "Przejd\u017A z IgA przez kom\xF3rk\u0119 przewodu", zasieg: 3.4, blask: 0.9 }],
     zapis: [{ s: 14, th: 0, n: "przy kom\xF3rkach mioepitelialnych" }],
-    groza: [],
+    groza: [{ typ: "iga", s: 50, th: 0, ile: 9, r: 7 }],
     dodatki({ ru, g, jakosc: jakosc2, telefon }) {
-      const r = ziarno(9), G3 = new Rurki(jakosc2), pt = (s, th, f2 = 1) => {
+      const r = ziarno(9), G4 = new Rurki(jakosc2), brz = (s, th) => komorka3(cl(s, 0.5, ru.L - 1.5), th, ru.promien(cl(s, 0.5, ru.L - 1.5)) + 3, 30).e, pt = (s, th, f2 = 1) => {
         s = cl(s, 0.5, ru.L - 1.5);
-        const a = komorka3(s, th, ru.promien(s) + 3, 30);
         return ru.punkt(s, th, ru.R0(s, th) - f2, V5());
-      }, ciala = [], N5 = telefon ? 11 : 17;
-      for (let i = 0; i < N5; i++) {
-        const s0 = 8 + (i + 0.5) / N5 * (ru.L - 14), th0 = (i * 2.399 + 0.8) % TAU, m = 5 + i % 2, Rr = ru.promien(s0);
-        if (abs43(kr3(th0)) < 0.35) continue;
+      }, ciala = [], N5 = telefon ? 12 : 20, odmiany = [0, 1, 2].map(() => {
+        const x = new Group();
+        g.add(x);
+        return x;
+      });
+      let p0 = 0;
+      for (let i = 0; i < N5 && p0 < 400; p0++) {
+        const s0 = 7 + p0 * 0.618 % 1 * (ru.L - 13), th0 = (p0 * 2.399 + 0.8) % TAU, m = 6 + i % 2, Rr = ru.promien(s0);
+        if (abs43(kr3(th0)) < 0.38 || brz(s0, th0) < 0.3 || ciala.some((c) => hypot35(c.s - s0, kr3(c.th, th0) * Rr) < 9)) continue;
+        i++;
         ciala.push({ s: s0, th: th0, p: pt(s0, th0, 0.45) });
         for (let j = 0; j < m; j++) {
-          const a = j / m * TAU + r() * 0.6, l = 8 + r() * 6, o = [], kz = (r() - 0.5) * 0.8;
-          for (let q = 0; q <= 7; q++) {
-            const t = q / 7, b = a + kz * t, d = l * t;
-            o.push(pt(s0 + cos41(b) * d, th0 + sin41(b) * d / Rr, 0.42 - 0.12 * t));
+          const a = j / m * TAU + r() * 0.5, l = 9 + r() * 5, o = [], kz = (r() - 0.5) * 0.9;
+          for (let q = 0; q <= 11; q++) {
+            const t = q / 11, b = a + kz * t, d = l * t, x = s0 + cos41(b) * d, y = th0 + sin41(b) * d / Rr;
+            if (q > 3 && (brz(x, y) < 0.08 || q == 11)) {
+              o.push(pt(x, y, -0.7));
+              break;
+            }
+            o.push(pt(x, y, 0.3 - 0.1 * t));
           }
-          G3.dodaj(o, 1.15, 4, ["#d8485a", "#e2584e", "#c83a5c"][i % 3], { boki: 8, seg: 20, f: (t) => (1 - 0.82 * t ** 0.8) * (1 + 0.12 * sin41(t * 17)) });
+          if (o.length < 5) continue;
+          G4.dodaj(o, 0.86, 4, ["#d8485a", "#e2584e", "#c83a5c"][i % 3], { boki: 7, seg: 22, f: (t) => (1 - 0.88 * t ** 1.1) * (1 + 0.1 * sin41(t * 17)) });
         }
       }
-      const mM = G3.siatka({ skurcz: st3.kosz });
+      const mM = G4.siatka({ skurcz: st3.kosz });
       mM.frustumCulled = false;
       g.add(mM);
       const bC = kule(ciala.map((c) => {
         const n = c.p.clone().sub(ru.v3(ru.C, c.s)).normalize(), T = ru.v3(ru.T, c.s), q = new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(T, n, V5().crossVectors(T, n)));
-        return { t: "fibroblast", p: c.p, r: 2.1, sp: [1.25, 0.52, 1], q, inne: { c: "#e0566a", j: "#6a2a72", rj: 0.62, zi: 0.1, prz: 0 } };
+        return { t: "fibroblast", p: c.p, r: 2, sp: [1.25, 0.5, 1], q, inne: { c: "#e0566a", j: "#6a2a72", rj: 0.62, zi: 0.1, prz: 0 } };
       }), { stale: true });
       bC.frustumCulled = false;
       g.add(bC);
@@ -58394,28 +58673,71 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         H2.dodaj(o, 0.7, 2, "#ffd76a", { boki: 8, seg: 60 });
         for (let j = 0; j < 5; j++) {
           const b = o[2 + j * 2], s1 = lerp2(4, ru.L - 3, (2 + j * 2) / 14);
-          H2.dodaj([b, pt(s1 + 4, -1.7, 1.4), pt(s1 + 7, -1.2 - 0.1 * j, 0.6)], 0.3, 2, "#ffdf86", { boki: 6, seg: 16 });
+          H2.dodaj([b, pt(s1 + 4, -1.7, 1.4), pt(s1 + 7, -1.2 - 0.1 * j, 0.4), pt(s1 + 8, -1.15 - 0.1 * j, -0.4)], 0.3, 2, "#ffdf86", { boki: 6, seg: 16 });
         }
       }
-      for (let i = 0; i < (telefon ? 14 : 26); i++) {
-        const s = 5 + r() * (ru.L - 10), a = r() * TAU, l = 0.8 + r(), o = [];
-        for (let j = 0; j <= 5; j++) {
-          const t = j / 5;
-          o.push(pt(s + (t - 0.5) * 18, a + (t - 0.5) * l, 0.5 + (abs43(kr3(a)) < 1 ? 0.3 : 1.6) * sin41(PI33 * t)));
+      for (let i = 0; i < (telefon ? 16 : 30); i++) {
+        let s, a, q = 0;
+        do {
+          s = 6 + r() * (ru.L - 12);
+          a = r() * TAU;
+        } while (brz(s, a) > 0.16 && q++ < 30);
+        const l = (r() - 0.5) * 1.1, o = [], dl = 11 + r() * 9;
+        for (let j = 0; j <= 9; j++) {
+          const t = j / 9;
+          o.push(pt(s + (t - 0.5) * dl, a + (t - 0.5) * l + 0.035 * sin41(t * 15 + i), -0.5 + (abs43(kr3(a)) < 1 ? 0.85 : 1.9) * sin41(PI33 * t) ** 0.6));
         }
-        H2.dodaj(o, 0.12 + r() * 0.14, 0, ["#ffe4dc", "#ffd4cc"][i % 2], { boki: 5, seg: 16, f: (t) => 0.1 + sin41(PI33 * t) ** 0.5 });
+        H2.dodaj(o, 0.13 + r() * 0.13, 0, ["#ffe4dc", "#ffd4cc"][i % 2], { boki: 5, seg: 22 });
       }
       const mH = H2.siatka();
       mH.frustumCulled = false;
       g.add(mH);
-      const K3 = [];
-      for (let i = 0; i < 7; i++) K3.push({ t: "plazmatyczna", p: pt(30 + i * 5 + r() * 3, (i % 2 ? 1 : -1) * (1.7 + r() * 0.7), 1.6), r: 2.1, sp: [1.25, 1, 1] });
-      const mk = kule(K3, {});
+      const plaz = (n, z) => Array.from({ length: n }, (_, i) => ({ t: "plazmatyczna", p: pt(28 + i / n * 40 + r() * 3, (i % 2 ? 1 : -1) * (1.55 + r() * 0.8), 1.6 + z * r()), r: 2.1, sp: [1.25, 1, 1] })), mk = kule(plaz(7, 0), {});
       mk.frustumCulled = false;
       g.add(mk);
+      {
+        const m = kule(plaz(9, 2.2), { los: 12 });
+        m.frustumCulled = false;
+        odmiany[1].add(m);
+      }
       const ig = strumien(ru, telefon ? 26 : 44, { t: "bialko", r: 0.16, v: 0.9, q: [0.45, 1], zas: 14, kreci: 0.5, inne: { c: "#ffd36a", j: "#fff4c0", rj: 0.5 } });
       g.add(ig.im);
+      {
+        const T = [], S_ = [];
+        let q = 0;
+        while (T.length < (telefon ? 9 : 15) && q++ < 300) {
+          const s = 12 + r() * (ru.L - 20), a2 = (r() < 0.5 ? -1 : 1) * (1.25 + r() * 1.8), R2 = 3 + r() * 1.3, p = pt(s, a2, R2 * 0.72);
+          if (T.some((t) => t.p.distanceTo(p) < (t.r + R2) * 0.86)) continue;
+          T.push({ t: "tluszczowa", p, r: R2, inne: { c: "#ffdc8c", j: "#fff2c4", rj: 0.01, zi: 0, prz: 0.06 } });
+          const d = p.clone().sub(ru.v3(ru.C, s)).normalize().add(V5(r() - 0.5, r() - 0.5, r() - 0.5).multiplyScalar(1.2)).normalize();
+          S_.push({ t: "fibroblast", p: p.clone().addScaledVector(d, R2 * 0.95), r: 1, sp: [1.3, 0.42, 1], q: new Quaternion().setFromUnitVectors(V5(0, 1, 0), d), inne: { c: "#b58ad8", j: "#5a2a86", rj: 0.7, zi: 0, prz: 0 } });
+        }
+        const a = kule(T, { falista: 8e-3, stale: true, po: "c+=a*.20+vec3(1.,.95,.74)*pow(fr,3.)*.55;" }), b = kule(S_, { stale: true });
+        for (const m of [a, b]) {
+          m.frustumCulled = false;
+          odmiany[0].add(m);
+        }
+      }
+      {
+        const M3 = new Rurki(jakosc2);
+        for (const [a0, s0, s1] of [[1.75, 16, 58], [-1.9, 40, 86], [2.9, 8, 44]]) for (let i = 0; i < (telefon ? 3 : 5); i++) {
+          const o = [], b = i * 1.257;
+          for (let j = 0; j <= 10; j++) {
+            const t = j / 10;
+            o.push(pt(lerp2(s0, s1, t), a0 + 0.22 * sin41(t * 4 + a0) + 0.2 * cos41(b) * (i ? 1 : 0), 2.4 + 1.5 * sin41(b) * (i ? 1 : 0) - 3.6 * (1 - sin41(PI33 * t) ** 0.35)));
+          }
+          M3.dodaj(o, 1.35, 6, "#e8606a", { boki: 9, seg: 46 });
+        }
+        const m = M3.siatka();
+        m.frustumCulled = false;
+        const f0 = m.material.fragmentShader;
+        m.material.fragmentShader = f0.replace(" else { mokro=.7;", " else if(vU.z>5.5){ mokro=.7; vec4 w=texture2D(tWl,vec2(vU.x*.02,vU.y*.8)); float pr=smoothstep(-.25,.45,sin(vU.x*5.2)), zl=smoothstep(.90,1.,sin(vU.x*5.2)); a=mix(a*vec3(.62,.30,.40),a*vec3(1.12,1.0,.96),pr)*(.80+.36*w.b); a=mix(a,a*.6,zl*.5); vec4 k=krata(tKom,vec2(vU.x*.05,vU.y*.4)); a=mix(a,vec3(.40,.14,.46),smoothstep(.20,.13,length(k.xy*vec2(.8,2.2)))*step(.62,k.w)*.8); }\n else { mokro=.7;");
+        odmiany[2].add(m);
+      }
       return { rysuj(e2, s) {
+        odmiany.forEach((x, i) => {
+          x.visible = i == odm.value;
+        });
         ig.rusz(e2.S.t, s, ru.skala(s), s > 18 && s < 72 ? 0.9 : 0);
       } };
     }
@@ -58437,6 +58759,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     LA: () => LA3,
     LP: () => LP2,
     SLUZOWA: () => SLUZOWA,
+    SUROWICZA: () => SUROWICZA,
     default: () => slinianka_podszczekowa_default,
     jednostka: () => jednostka,
     promien: () => promien3,
@@ -58445,7 +58768,8 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var { sin: sin42, exp: exp42 } = Math;
   var LA3 = 62;
   var LP2 = 19;
-  var SLUZOWA = `q.g=vec3(.93,.72,.80); q.d=vec3(.72,.46,.74); q.z1=vec3(.97,.86,.80); q.z2=vec3(.84,.72,.94); q.j=vec3(.40,.16,.50); q.ges=.96; q.sk=mix(1.5,1.9,i2); q.rz=.47; q.gle=8.5; q.prz=.80; q.gj=8.2; q.rj=3.4; q.sp=.34; q.rer=0.; q.mik=0.; q.kan=.30; q.sw=.05+.10*uWyd;`;
+  var SLUZOWA = `q.g=vec3(1.,.82,.62); q.d=vec3(.82,.50,.50); q.z1=vec3(1.,.90,.70); q.z2=vec3(.99,.76,.50); q.j=vec3(.44,.15,.42); q.ges=.96; q.sk=1.7; q.rz=.45; q.gle=8.5; q.prz=.72; q.gj=8.2; q.rj=3.4; q.sp=.34; q.rer=0.; q.mik=0.; q.kan=.30; q.sw=.05+.10*uWyd;`;
+  var SUROWICZA = `${surowiczy} q.g=vec3(.94,.58,.72); q.d=vec3(.58,.20,.50); q.z1=vec3(.48,.07,.36); q.z2=vec3(.78,.22,.48); q.j=vec3(.32,.08,.42);`;
   var surowicza = (cz, id) => cz < LP2 - 4 || cz < LP2 + 6 && id > 0.55;
   var jednostka = (st3) => czesc({
     id: "cewka-mieszana",
@@ -58457,15 +58781,18 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     kosz: 13,
     uKosz: st3.kosz,
     uWyd: st3.wyd,
+    sucho: () => st3.sucho,
     wyp: (q, s) => surowicza(q.cz * 7.4 / 6.2, q.id) ? 1.4 : 1.9,
-    typy: `float su=max(step(s,${(LP2 - 4).toFixed(1)}),step(s,${(LP2 + 6).toFixed(1)})*step(.55,id)); if(su>.5){ ${surowiczy} } else { ${SLUZOWA} }`,
-    nastroj: { uMgla: "#e6b6d2", uGlow: "#ffdccc", uGest: 0.029, uNieboG: "#fff2f4", uNieboD: "#7e4a92", uKolKlucz: "#fff8f0", uKolLat: "#ffe8d4", uWodaK: "#c8dcf0" },
+    typy: `float su=max(step(s,${(LP2 - 4).toFixed(1)}),step(s,${(LP2 + 6).toFixed(1)})*step(.55,id)); if(su>.5){ ${SUROWICZA} } else { ${SLUZOWA} }`,
+    nastroj: { uMgla: "#f2b9a2", uGlow: "#ffdcae", uGest: 0.029, uNieboG: "#fff3e4", uNieboD: "#8a3a62", uKolKlucz: "#fff6e8", uKolLat: "#ffe4c0", uWodaK: "#c8dcf0" },
     ziarnoT: "sluzS",
     ziarnoR: [0.55, 0.45],
     filtrE: (q, cz) => !surowicza(cz, q.id),
-    ziarnoPo: "c+=vec3(.10,.08,.10)*fr;",
+    ziarnoI: { c: "#ffe2b4", j: "#fff6e0", rj: 0.55 },
+    ziarnoPo: "c+=vec3(.12,.09,.05)*fr;",
     strum: [{ n: 46, t: ["amylaza", "wodor"], r: 0.16, v: 3.4, q: [0.1, 0.85], zas: 24, los: 6, min: 0.2 }, { n: 26, t: "sluzS", r: 0.42, v: 2.2, q: [0.1, 0.75], zas: 24, los: 9, min: 0.1, przezr: 1, mat: { przezr: 1, alfa: 0.75 } }],
     karty: [{ karta: "k-16-polksiezyc", s: 9, th: -0.6 }, { karta: "k-16-lizozym-slina", s: 15, th: 0.75 }, { karta: "k-16-komorki-sluzowe", s: 27, th: -0.8 }, { karta: "k-16-slinianka-podszczekowa", s: 38, th: 0.8 }, { karta: "k-16-slina-sklad", s: 50, th: -0.75 }],
+    groza: [{ typ: "lizozym", s: 9, th: 0.5, r: 8 }, { typ: "sluz", s: 41, th: -0.55 }],
     wejscia: [{ id: "do-okolicy2", n: "mi\u0119dzy p\u0119cherzykami", s: 33, th: 1.05, rura: "okolica2", przycisk: "Przeci\u015Bnij si\u0119 do kom\xF3rek mioepitelialnych", zasieg: 3.4, blask: 0.7 }]
   });
   var promien3 = (s) => lerp2(lerp2(9, 7.6, gl(12, 24, s)), 5, gl(48, LA3, s)) * (1 + 0.04 * sin42(s * 0.45));
@@ -58495,29 +58822,34 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     kosz: 14,
     uKosz: st3.kosz,
     uWyd: st3.wyd,
+    sucho: () => st3.sucho,
     wyp: (q, s) => surowicza2(q.cz * ROZ2 / 6.2, q.id) ? 1.2 : 2.5,
-    typy: `float su=step(s,26.)*step(.80,id); if(su>.5){ ${surowiczy} } else { ${SLUZOWA} q.sk=mix(1.9,2.4,i2); q.gle=9.5; q.gj=9.5; q.rj=4.2; q.g=vec3(.98,.80,.80); q.z1=vec3(.99,.90,.80); q.z2=vec3(.92,.80,.90); }`,
-    nastroj: { uMgla: "#f2cdd2", uGlow: "#fff0dc", uGest: 0.026, uNieboG: "#fff6f2", uNieboD: "#96608e", uKolKlucz: "#fffaf2", uKolLat: "#fff0da", uWodaK: "#e6e0ee" },
+    typy: `float su=step(s,26.)*step(.80,id); if(su>.5){ ${surowiczy} q.g=vec3(.80,.74,.94); q.z1=vec3(.44,.30,.78); q.z2=vec3(.68,.50,.90); } else { ${SLUZOWA} q.sk=2.1; q.gle=9.5; q.gj=9.5; q.rj=4.2; q.g=vec3(.94,.89,.86); q.d=vec3(.66,.60,.80); q.z1=vec3(.98,.90,.86); q.z2=vec3(.72,.88,.92); q.j=vec3(.38,.26,.60); q.prz=.62; q.sw=.05+.12*uWyd; }`,
+    nastroj: { uMgla: "#e8cfca", uGlow: "#ffe6cc", uGest: 0.027, uNieboG: "#fbeee8", uNieboD: "#6a5c9c", uKolKlucz: "#fff4e6", uKolLat: "#ffe8cc", uWodaK: "#e6e0ee" },
+    wglebi: "{ float pf=dot(normalize(V),n0); vec3 pe=.5+.5*cos(6.2832*(pf*1.1+id*.35+pr1*.4+vec3(0.,.33,.67))); ko=mix(ko,ko*(.72+.56*pe),.34*(1.-step(s,26.)*step(.80,id))); }",
     ziarnoT: "sluzS",
     ziarnoR: [0.7, 0.6],
     filtrE: (q, cz) => !surowicza2(cz, q.id),
-    ziarnoPo: "c+=vec3(.10,.08,.08)*fr;",
+    ziarnoI: { c: "#f2faf6", j: "#ffffff", rj: 0.6 },
+    ziarnoPo: "c+=vec3(.08,.10,.10)*fr;",
     strum: [{ n: 40, t: "sluzS", r: 0.52, v: 1.6, q: [0.1, 0.8], zas: 24, los: 9, min: 0.25, przezr: 1, mat: { przezr: 1, alfa: 0.72 } }],
-    karty: [{ karta: "k-16-slinianka-podjezykowa", s: 12, th: -0.65 }, { karta: "k-16-sluz-mucyny", s: 26, th: 0.8 }, { karta: "k-16-male-slinianki", s: 40, th: -0.8 }, { karta: "k-16-slinotok", s: 53, th: 0.75 }]
+    karty: [{ karta: "k-16-slinianka-podjezykowa", s: 12, th: -0.65 }, { karta: "k-16-sluz-mucyny", s: 26, th: 0.8 }, { karta: "k-16-male-slinianki", s: 40, th: -0.8 }, { karta: "k-16-slinotok", s: 53, th: 0.75 }],
+    groza: [{ typ: "sluz", s: 20, th: 0.5 }, { typ: "sluz", s: 46, th: -0.5 }],
+    wejscia: [{ id: "do-okolicy3", n: "mi\u0119dzy cewkami", s: 34, th: 1.05, rura: "okolica3", przycisk: "Przeci\u015Bnij si\u0119 do kom\xF3rek mioepitelialnych", zasieg: 3.4, blask: 0.7 }]
   });
   var cewka = (st3) => {
     const b = baza(st3), d0 = b.dodatki;
     return { ...b, dodatki(x) {
-      const a = d0(x), { ru, g, jakosc: jakosc2, telefon } = x, r = ziarno(5), G3 = new Rurki(jakosc2);
+      const a = d0(x), { ru, g, jakosc: jakosc2, telefon } = x, r = ziarno(5), G4 = new Rurki(jakosc2);
       for (let i = 0; i < (telefon ? 9 : 15); i++) {
         const s = 6 + r() * (LA4 - 14), a0 = r() * TAU, d = 1.7 + r() * 1.3, o = [];
         for (let j = 0; j <= 8; j++) {
           const t = j / 8, th = a0 + (t - 0.5) * d, zw = sin43(PI34 * t);
           o.push(ru.punkt(cl(s + (t - 0.5) * 7, 1, ru.L - 1), th, ru.promien(s) * (1.16 - (cos42(th) > 0.3 ? 0.2 : 0.56) * zw), V5()));
         }
-        G3.dodaj(o, 0.22, 3, "#ffe9e2", { boki: 7, seg: 30, f: (t) => 0.35 + 1.9 * (abs44(t - 0.5) * 2) ** 4 + 0.25 * sin43(t * 40) ** 2 });
+        G4.dodaj(o, 0.22, 3, "#ffe9e2", { boki: 7, seg: 30, f: (t) => 0.35 + 1.9 * (abs44(t - 0.5) * 2) ** 4 + 0.25 * sin43(t * 40) ** 2 });
       }
-      const m = G3.siatka();
+      const m = G4.siatka();
       m.frustumCulled = false;
       g.add(m);
       return a;
@@ -58526,13 +58858,154 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var promien4 = (s) => lerp2(10.2, 5.4, gl(50, LA4, s)) * (1 + 0.05 * sin43(s * 0.3));
   var slinianka_podjezykowa_default = cewka;
 
+  // swiat/komorka-prazkowana.js
+  var { sin: sin44, cos: cos43, min: min41, max: max44, abs: abs45, exp: exp43, sqrt: sqrt30, PI: PI35, pow: pow24, floor: floor22, hypot: hypot36, round: round8 } = Math;
+  var DL4 = 80;
+  var RH2 = 19;
+  var NF2 = 9;
+  var JADRO = { s: 25, y: 4.6, r: 8.2 };
+  var PF = [36, 47];
+  var C20 = { dno: barwa("#b0504a"), g: barwa("#f6a582"), bl: barwa("#ffd6ba"), pod: barwa("#ffc48c"), wia: barwa("#e7a6d8") };
+  var prom = (s) => lerp2(15.4, RH2, gl(4, 40, s)) * (1 + 0.03 * sin44(s * 0.21));
+  var los = (j) => {
+    const x = sin44((j + 1) * 78.233) * 437.585;
+    return x - floor22(x);
+  };
+  var faluj = (s) => 0.085 * sin44(s / 6.5) + 0.05 * sin44(s / 3.1 + 2);
+  var strefa2 = (s) => gl(PF[0], PF[1], s) * gl(DL4 + 1, DL4 - 6, s);
+  var fald = (s, th) => {
+    const x = (th - faluj(s)) * NF2 / TAU, j = floor22(x), f2 = x - j, h = 0.72 + 0.42 * los((j % NF2 + NF2) % NF2);
+    return { q: exp43(-(((f2 - 0.5) / 0.135) ** 2)), h };
+  };
+  var komorka2 = {
+    id: "komorka-prazkowana",
+    n: "Kom\xF3rka przewodu pr\u0105\u017Ckowanego",
+    miara: (u) => prom(u * DL4),
+    gest: 0.52,
+    ln: 156,
+    margines: 0.6,
+    szew: 1,
+    nastroj: { uMgla: "#f3ad8a", uGlow: "#ffd2a4", uGest: 0.0175, uNieboG: "#ffeeda", uNieboD: "#8e3c4c", uKolKlucz: "#fff4e2", uKolLat: "#ffe4ba", uWodaK: "#ffe2b0" },
+    relief(s, th, w) {
+      const c = max44(0, cos43(th)), z = strefa2(s), f2 = z ? fald(s, th) : 0;
+      return w.r * 0.13 * c ** 3 * (1 - 0.7 * z) + 0.5 * szum(s / 8, th * 9 / TAU, 9) + 0.22 * szum(s / 3, th * 22 / TAU, 22) + (z ? z * f2.q * f2.h * 8.6 * (1 + 0.12 * szum(s / 5 + 3, th * 9 / TAU, 9)) : 0);
+    },
+    barwa(s, th, i, k, m, w) {
+      const z = strefa2(s), f2 = z ? fald(s, th).q * z : 0, g = cl(0.62 - i.zag * 0.5);
+      mieszaj6(k, C20.dno, C20.g, 0.34 + 0.66 * g);
+      mieszaj6(k, k, C20.bl, 0.28 * (0.5 + 0.5 * szum(s / 7 + 3, th * 6 / TAU, 6)));
+      mieszaj6(k, k, C20.pod, f2 * 0.75);
+      mieszaj6(k, k, C20.wia, gl(DL4 - 7, DL4 - 1, s) * 0.55);
+      m[0] = z;
+      m[2] = 0.85;
+      m[3] = f2;
+    },
+    // błona od środka: pompy i kanały jonowe jako drobne guziczki, w fałdach gęste i żarzące się, przez brzeg fałdu prześwituje światło
+    material: (o) => materialSciany({ ...o, dziury: true, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom; float swW;", tresc: `
+ swW=0.; vec2 X=vUv.xy/24.; float bl=smoothstep(30.,5.,odl), z=vMix.r, f=vMix.a; alb*=.84+.32*r.r; vec4 k=krata(tKom,X*2.); float sz=smoothstep(.10,.01,k.z)*(1.-z); alb=mix(alb,vec3(1.,.90,.80),sz*.30*bl); N=normalize(N-(T*k.x+B*k.y)*.30*(1.-z)); Nw=N;
+ vec4 p1=krata(tKom,X*6.); float gu=smoothstep(.33,.20,length(p1.xy))*step(1.-(.22+.70*z),p1.w)*bl; float mig=pow(max(0.,sin(uCzas*2.4+p1.w*70.)),6.); vec3 kg=mix(vec3(.96,.62,.34),vec3(1.,.86,.42),mig); alb=mix(alb,kg,gu*.80); N=normalize(N-(T*p1.x+B*p1.y)*gu*1.5); Nw=N; swW+=gu*z*(.06+.50*mig);
+ float nv=max(dot(N,V),0.); alb=mix(alb,vec3(1.,.90,.74),smoothstep(.55,1.,f)*.42); swW+=pow(1.-nv,2.)*(.10+.22*f); ao*=mix(1.,mix(.55,1.05,smoothstep(0.,.6,f)),z); float pl=smoothstep(.58,.76,texture2D(tRozne,X*vec2(1.6,2.6)+vec2(-uCzas*.05,0.)).r)*z; alb=mix(alb,vec3(1.,.82,.44),pl*.35); swW+=pl*.10; prze=1.; mokro=.95;`, po: "c+=alb*swW;" }),
+    karty: [{ karta: "k-16-komorka-prazkowana", s: 11, th: -0.42 }, { karta: "k-16-faldy-podstawne", s: 45, th: -0.3 }, { karta: "k-16-mitochondria-prazkow", s: 56, th: 0.26 }, { karta: "k-16-slina-hipotoniczna", s: 65, th: -0.26 }],
+    wejscia: [{ id: "do-swiatla", n: "\u015Bwiat\u0142o przewodu", s: 4.4, th: 0, rura: "z-prazkow", przycisk: "Wr\xF3\u0107 do \u015Bwiat\u0142a przewodu", zasieg: 3.4, blask: 0.8 }, { id: "przez-podstawe", n: "b\u0142ona podstawna", s: DL4 - 4.6, th: 0, rura: "prazki-okolica", przycisk: "Przeci\u015Bnij si\u0119 przez b\u0142on\u0119 podstawn\u0105", zasieg: 3.8, blask: 1 }],
+    zapis: [{ s: 8, th: 0, n: "w kom\xF3rce przewodu pr\u0105\u017Ckowanego" }, { s: 60, th: 0, n: "mi\u0119dzy fa\u0142dami podstawnymi" }],
+    groza: [],
+    przystanki: [],
+    dodatki({ ru, g, jakosc: jakosc2, telefon }) {
+      const r = ziarno(31), tel = telefon, pt = (s, th, h, o = 0) => {
+        const R2 = prom(s) - 1.2 - h;
+        return ru.punkt(s, th + o / R2, R2, V5());
+      };
+      const MI = [], KOL3 = ["#ee6a48", "#e85a46", "#f58352"], M4 = new Matrix4();
+      const dodaj = (s, th, h, o, l, rr) => {
+        const a = pt(s - 2, th + faluj(s - 2), h, o), b = pt(s + 2, th + faluj(s + 2), h, o), t = b.clone().sub(a).normalize().add(V5(r() - 0.5, r() - 0.5, r() - 0.5).multiplyScalar(0.1)).normalize();
+        MI.push({ t: "pan", p: a.add(b).multiplyScalar(0.5), r: rr, sp: [l / rr, 1, 1], q: new Quaternion().setFromUnitVectors(V5(1, 0, 0), t), inne: { c: KOL3[MI.length % 3], j: "#ffb080", rj: 0.01, zi: 0 } });
+      };
+      for (let j = 0; j < NF2; j++) {
+        const th = kr3(j * TAU / NF2), dol3 = abs45(th) < 0.2;
+        for (const [h, o] of dol3 ? [[0.5, -4.2], [0.5, 4.2], [3, -4.4], [3, 4.4], [5.5, -4.3], [5.5, 4.3]] : tel ? [[0.2, -2.6], [0.2, 2.6], [3.1, 0], [5.8, -1.5]] : [[0.1, -3.3], [0.1, 0], [0.1, 3.3], [2.9, -1.9], [2.9, 1.9], [5.6, 0]]) {
+          let s = 43 + r() * 5 + h * 0.5;
+          while (s < DL4 - 6) {
+            const l = 3.4 + r() * 1.7;
+            if (r() < 0.97) dodaj(s + l, th, h + (r() - 0.5) * 0.5, o + (r() - 0.5) * 0.5, l, 1.12 + r() * 0.24);
+            s += 2 * l + 0.25 + r() * 0.5;
+          }
+        }
+      }
+      for (let i = 0; i < (tel ? 10 : 18); i++) dodaj(8 + r() * 28, (r() < 0.5 ? 1 : -1) * (0.75 + r() * 2.2), 0.4 + r() * 3, 0, 2.6 + r(), 1.05);
+      const mM = kule(MI, { los: 8, falista: 0.028, barwa: `{ float z=vL.x*9.+1.2*sin(vL.y*3.+vD.x*9.)+.7*sin(vL.z*5.+vD.x*20.); float gz=smoothstep(.50,.95,abs(sin(z*1.57))); a=mix(a*1.10,a*vec3(.58,.30,.34),gz*smoothstep(1.,.7,abs(vL.x))*.75); }`, po: "c+=vec3(1.,.55,.22)*pow(max(0.,sin(uCzas*1.5+vD.x*60.)),16.)*.34+a*uGlow*pow(fr,2.)*.42;" });
+      mM.frustumCulled = false;
+      g.add(mM);
+      const mJ = kule([{ t: "neuron", p: ru.xy(JADRO.s, 0, JADRO.y), r: JADRO.r, sp: [1, 1, 1], q: new Quaternion(), inne: { c: "#b996dc", j: "#5a2a86", rj: 0.24, zi: 0, prz: 0.3 } }], { stale: true, falista: 0.012, jadro: "a=mix(a,vec3(.36,.14,.52)*(.8+.4*max(dot(n,-d),0.)),br*.85);", barwa: `{ vec3 q=vL*9.; vec3 f0=floor(q); float pm=9.; for(int i=0;i<8;i++){ vec3 c=f0+vec3(float(i&1),float((i>>1)&1),float((i>>2)&1)); vec3 h=fract(sin(vec3(dot(c,vec3(12.9,78.2,37.7)),dot(c,vec3(39.3,11.1,83.2)),dot(c,vec3(73.1,52.2,9.1))))*4375.5)-.5; pm=min(pm,length(q-normalize(c+h*.36)*9.)); } float por=smoothstep(.215,.15,pm), ob=smoothstep(.33,.235,pm)*(1.-por); float hh=texture2D(tRozne,vL.xy*.6+vL.z*.35).r; a=mix(a,mix(vec3(.50,.30,.68),vec3(.86,.70,.94),smoothstep(.35,.65,hh)),.45); a=mix(a,vec3(.94,.82,1.),ob*.75); a=mix(a,vec3(.30,.14,.44),por*.85); }`, po: "c+=a*uGlow*pow(fr,2.5)*.45;" });
+      mJ.frustumCulled = false;
+      g.add(mJ);
+      const G4 = new Rurki(jakosc2);
+      for (let i = 0; i < (tel ? 9 : 16); i++) {
+        const a = i * 2.399 + 0.7, s1 = 34 + r() * 22;
+        if (abs45(kr3(a)) < 0.55) continue;
+        G4.dodaj([pt(3 + r() * 3, a, 0.3), pt(12, a + 0.1, 2.4 + r() * 2), pt(26, a + 0.2, 2.2 + r() * 2), pt(s1, a + 0.1, 1.6)], 0.11, 3, ["#ffe2c0", "#ffd0b8"][i % 2], { boki: 5, seg: 18 });
+      }
+      const mG = G4.siatka();
+      mG.frustumCulled = false;
+      g.add(mG);
+      const n = tel ? 64 : 120, F3 = Array.from({ length: n }, (_, i) => {
+        const st3 = 46 + r() * (DL4 - 53), j = floor22(r() * NF2), th = j * TAU / NF2 + faluj(st3) + (r() < 0.5 ? -1 : 1) * TAU / NF2 * (0.3 + 0.1 * r()), a0 = r() * TAU, q0 = sqrt30(r()) * 9;
+        return { s0: 2 + r() * 5, st: st3, th, x0: cos43(a0) * q0, y0: sin44(a0) * q0 - 3, f: r(), v: 0.055 + r() * 0.04, c: i % 3 == 0 };
+      }), im = kule(F3.map((f2) => ({ t: f2.c ? "chlor" : "sod", p: V5(), r: 1 })), { falista: 0.02, po: "c+=a*.40;" }), M3 = new Matrix4(), Q2 = new Quaternion(), p = V5(), z = V5();
+      im.frustumCulled = false;
+      g.add(im);
+      F3.forEach((f2) => {
+        const R2 = ru.R0(f2.st, f2.th) + 0.5;
+        f2.x1 = R2 * sin44(f2.th);
+        f2.y1 = -R2 * cos43(f2.th);
+      });
+      const IG = Array.from({ length: tel ? 7 : 12 }, (_, i) => ({ f: i / (tel ? 7 : 12) + r() * 0.05, a: (i % 2 ? 1 : -1) * (0.5 + r() * 1.6), h: 3 + r() * 4 })), mI = kule(IG.flatMap(() => [{ t: "bialko", p: V5(), r: 1, inne: { c: "#ffe6c4", j: "#ffb03a", rj: 0.46, zi: 0, prz: 0.3 } }]), { falista: 0.02, przezr: 1, alfa: 0.92 });
+      mI.frustumCulled = false;
+      mI.renderOrder = 2;
+      g.add(mI);
+      return { rysuj(e2) {
+        const t = e2.S.t;
+        F3.forEach((f2, i) => {
+          const u = (t * f2.v + f2.f) % 1, s = lerp2(f2.s0, f2.st, u), q = gl(0.35, 0.98, u), wok = gl(10, 16, abs45(s - JADRO.s));
+          let x = lerp2(f2.x0, f2.x1, q), y = lerp2(f2.y0, f2.y1, q);
+          const d = hypot36(x, y - JADRO.y) || 1, m = JADRO.r + 1.2;
+          if (wok < 1 && d < m) {
+            const o = lerp2(m / d, 1, wok);
+            x *= o;
+            y = JADRO.y + (y - JADRO.y) * o;
+          }
+          ru.xy(s, x + 0.4 * sin44(t + f2.f * 20), y + 0.4 * sin44(t * 1.3 + f2.f * 30), p);
+          const h = (f2.c ? 0.3 : 0.36) * gl(0, 0.05, u) * gl(1, 0.96, u);
+          M3.compose(p, Q2, z.set(h, h, h));
+          im.setMatrixAt(i, M3);
+        });
+        im.instanceMatrix.needsUpdate = true;
+        IG.forEach((f2, i) => {
+          const u = (t * 0.03 + f2.f) % 1, s = lerp2(DL4 - 2, 2, u), h = 1 * gl(0, 0.06, u) * gl(1, 0.95, u);
+          p.copy(pt(s, f2.a + 0.1 * sin44(t * 0.5 + i), f2.h + 4.5 * strefa2(s)));
+          M3.compose(p, Q2, z.set(h, h, h));
+          mI.setMatrixAt(i, M3);
+        });
+        mI.instanceMatrix.needsUpdate = true;
+      } };
+    }
+  };
+  var torKomorki = () => {
+    const os = [], r = [];
+    for (let i = 0; i <= 40; i++) {
+      const s = i * DL4 / 40;
+      os.push([2.2 * sin44(s / 22), 1.1 * sin44(s / 17 + 1), -s]);
+      r.push(prom(s));
+    }
+    return { os, r };
+  };
+
   // swiat/slinianki.js
-  var { max: max44, min: min41, abs: abs45, exp: exp43, hypot: hypot36, atan2: atan210, sin: sin44, cos: cos43, PI: PI35, sqrt: sqrt30, log: log4 } = Math;
+  var { max: max45, min: min42, abs: abs46, exp: exp44, hypot: hypot37, atan2: atan210, sin: sin45, cos: cos44, PI: PI36, sqrt: sqrt31, log: log4 } = Math;
   var wek4 = (a) => new Vector3(...a);
   var GR3 = [
-    { id: "przyuszny", n: "Przew\xF3d \u015Blinianki przyusznej", tor: "p-sl-przewod-przyuszniczy", m: slinianka_przyuszna_exports, cz: pecherzyk3, d: [LA2, 46, 150, 300], we: { n: "brodawka przyusznicza", przycisk: "W\u015Blizgnij si\u0119 do przewodu \u015Blinianki przyusznej" }, karty: [{ karta: "b-przewod-przyuszniczy", u: 0.86, th: -0.8 }, { karta: "k-16-glowne-gruczoly-slinowe", u: 0.62, th: 0.8 }, { karta: "k-16-nablonek-ujscia", u: 0.94, th: 0.75 }, { karta: "k-16-slina-czynnosc", u: 0.36, th: -0.8 }], kP: [{ karta: "k-16-przewody-prazkowane", u: 0.32, th: -0.75 }, { karta: "k-16-resorpcja-sodu", u: 0.72, th: 0.75 }], kM: [{ karta: "k-16-przewody-slinianek", u: 0.45, th: -0.8 }], kW: [{ karta: "k-16-wstawka-slinianki", u: 0.5, th: 0.75 }] },
-    { id: "podszczekowy", n: "Przew\xF3d \u015Blinianki podszcz\u0119kowej", tor: "p-sl-przewod-podszczekowy", m: slinianka_podszczekowa_exports, cz: jednostka, d: [LA3, 36, 170, 300], we: { n: "brodawka podj\u0119zykowa", przycisk: "W\u015Blizgnij si\u0119 do przewodu \u015Blinianki podszcz\u0119kowej" }, karty: [{ karta: "b-przewod-podszczekowy", u: 0.88, th: -0.8 }, { karta: "k-16-kamica-slinowa", u: 0.5, th: 0.8 }], kP: [{ karta: "k-16-prazki-budowa", u: 0.5, th: -0.75 }], kM: [], kW: [] },
-    { id: "podjezykowy", n: "Przew\xF3d podj\u0119zykowy wi\u0119kszy", tor: "p-sl-przewod-podj-wiekszy", lustro: 1, m: slinianka_podjezykowa_exports, cz: cewka, d: [LA4, 26, 110, 260], we: { n: "brodawka podj\u0119zykowa (druga strona)", przycisk: "W\u015Blizgnij si\u0119 do przewodu podj\u0119zykowego wi\u0119kszego" }, karty: [{ karta: "b-przewod-podjezykowy", u: 0.75, th: -0.8 }], kP: [], kM: [], kW: [] }
+    { id: "przyuszny", n: "Przew\xF3d \u015Blinianki przyusznej", tor: "p-sl-przewod-przyuszniczy", m: slinianka_przyuszna_exports, cz: pecherzyk3, d: [LA2, 46, 150, 300], barwa: [0.62, 0.42, 0.88], szata: { ton: [1.02, 0.98, 0.92], sok: "#bfe6f6", fald: 6 }, we: { n: "brodawka przyusznicza", przycisk: "W\u015Blizgnij si\u0119 do przewodu \u015Blinianki przyusznej" }, karty: [{ karta: "b-przewod-przyuszniczy", u: 0.86, th: -0.8 }, { karta: "k-16-glowne-gruczoly-slinowe", u: 0.62, th: 0.8 }, { karta: "k-16-nablonek-ujscia", u: 0.94, th: 0.75 }, { karta: "k-16-slina-czynnosc", u: 0.36, th: -0.8 }], kP: [{ karta: "k-16-przewody-prazkowane", u: 0.32, th: -0.75 }, { karta: "k-16-resorpcja-sodu", u: 0.72, th: 0.75 }], kM: [{ karta: "k-16-przewody-slinianek", u: 0.45, th: -0.8 }], kW: [{ karta: "k-16-wstawka-slinianki", u: 0.5, th: 0.75 }] },
+    { id: "podszczekowy", n: "Przew\xF3d \u015Blinianki podszcz\u0119kowej", tor: "p-sl-przewod-podszczekowy", m: slinianka_podszczekowa_exports, cz: jednostka, d: [LA3, 36, 170, 300], barwa: [0.96, 0.72, 0.58], szata: { ton: [1, 0.93, 0.97], sok: "#cfe2f4", fald: 5, gesty: 0.4, nastroj: { uMgla: "#e8989e", uGlow: "#f4c0b2", uNieboG: "#ffe4e6", uNieboD: "#8a3458" } }, we: { n: "brodawka podj\u0119zykowa", przycisk: "W\u015Blizgnij si\u0119 do przewodu \u015Blinianki podszcz\u0119kowej" }, karty: [{ karta: "b-przewod-podszczekowy", u: 0.88, th: -0.8 }, { karta: "k-16-suchosc-w-ustach", u: 0.5, th: 0.8 }], kP: [{ karta: "k-16-slina-modyfikacja", u: 0.5, th: -0.75 }], kM: [{ karta: "k-16-torebka-slinianek", u: 0.5, th: 0.8 }], kW: [] },
+    { id: "podjezykowy", n: "Przew\xF3d podj\u0119zykowy wi\u0119kszy", tor: "p-sl-przewod-podj-wiekszy", lustro: 1, m: slinianka_podjezykowa_exports, cz: cewka, d: [LA4, 26, 110, 260], barwa: [0.9, 0.8, 0.84], szata: { ton: [1, 1.06, 1.06], sok: "#eef0ee", fald: 7, gesty: 1, nastroj: { uMgla: "#efb6a8", uGlow: "#fbdcc4", uNieboG: "#fff2e8", uNieboD: "#96506a" } }, we: { n: "brodawka podj\u0119zykowa (druga strona)", przycisk: "W\u015Blizgnij si\u0119 do przewodu podj\u0119zykowego wi\u0119kszego" }, karty: [{ karta: "b-przewod-podjezykowy", u: 0.75, th: -0.8 }], kP: [], kM: [{ karta: "k-16-nablonek-przewodow", u: 0.5, th: -0.8 }], kW: [] }
   ];
   function* sliniankiKroki({ tor, jakosc: jakosc2 = 1, telefon, gora: gora2 }) {
     const T = Object.fromEntries(tor.tory.map((t) => [t.id, t])), swiaty = {}, lista2 = [], przejscia = {}, sas = [], autoL = [], stan4 = {}, dod2 = (x) => {
@@ -58540,14 +59013,15 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       lista2.push(x);
       return x;
     }, SR = -1.3;
-    const niesDalej = (S, G3, sw) => {
+    const niesDalej = (S, G4, sw) => {
       if (S.jazda) stan4.plynie = S.t;
-      else if (!S.przej && stan4.plynie && S.t - stan4.plynie < 2.4 && G3.s < sw.przystanki[0] - 4 * G3.k) S.jazda = { cel: sw.przystanki[0], t: 0.4, v: 7, vm: telefon ? 17 : 20, moc: 0 };
-    }, prad = (G3, S) => {
+      else if (!S.przej && stan4.plynie && S.t - stan4.plynie < 2.4 && G4.s < sw.przystanki[0] - 4 * G4.k) S.jazda = { cel: sw.przystanki[0], t: 0.4, v: 7, vm: telefon ? 17 : 20, moc: 0 };
+    }, prad = (G4, S) => {
       if (S.jazda) return 0;
-      S.naFali = cos43(G3.kier) > 0.2 ? 1 : 0;
-      return abs45(G3.vs) < 0.3 || G3.vs < 0 ? 0 : 1;
+      S.naFali = cos44(G4.kier) > 0.2 ? 1 : 0;
+      return abs46(G4.vs) < 0.3 || G4.vs < 0 ? 0 : 1;
     };
+    const W_ = [];
     const st0 = GR3.map(() => nowyStan());
     for (let i = 0; i < GR3.length; i++) {
       const q = GR3[i], t = T[q.tor], st3 = st0[i], os = t.os.map((p2) => q.lustro ? [SR - p2[0], p2[1], p2[2]] : p2), rA = [...t.r];
@@ -58555,47 +59029,50 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       if (gora2) {
         const P2 = os.map(wek4), n = P2.length - 1, pU = P2[n].clone();
         W0 = wejscieUst(gora2, pU, pU.clone().sub(P2[n - 2]), q, i);
-        const D = [0];
-        for (let j = 1; j <= n; j++) D.push(D[j - 1] + P2[j].distanceTo(P2[j - 1]));
-        const dl = D[n], zas = min41(13, dl * 0.7), cel_ = W0.p.clone().addScaledVector(W0.os, -2.6), de = cel_.clone().sub(pU);
-        P2.forEach((p2, j) => p2.addScaledVector(de, gl(dl - zas, dl, D[j])));
+        const D2 = [0];
+        for (let j = 1; j <= n; j++) D2.push(D2[j - 1] + P2[j].distanceTo(P2[j - 1]));
+        const dl = D2[n], zas = min42(13, dl * 0.7), cel_ = W0.p.clone().addScaledVector(W0.os, -2.6), de = cel_.clone().sub(pU);
+        P2.forEach((p2, j) => p2.addScaledVector(de, gl(dl - zas, dl, D2[j])));
         P2.push(...[1.3, 0.5, -0.05].map((z) => W0.p.clone().addScaledVector(W0.os, -z)));
         os.length = 0;
         os.push(...P2.map((p2) => p2.toArray()));
         const e2 = rA[rA.length - 1];
         rA.push(e2, e2 * 0.95, e2 * 1.05);
       }
-      const A = dod2(ciag({ id: "sl-" + q.id, n: q.n, jakosc: jakosc2, telefon, gora: [0, 0, 1], krok: 0.05, wygladz: 1, wygladzK: 1.2, obwod: OBW, oknoK: 0.6, odcinki: [{ id: "przewod-" + q.id, n: q.n, k: glowny2({ id: "przewod-" + q.id, n: q.n, karty: q.karty, zapis: [{ u: 0.5, th: 0, n: q.n.toLowerCase() }] }), tor: { os, r: rA } }], wsp: (K3, ru) => ({ dop: Array.from({ length: Math.round(ru.L / 4.5) }, (_, j) => {
+      let dlug = 0;
+      for (let j = 1; j < os.length; j++) dlug += hypot37(...os[j].map((x, c) => x - os[j - 1][c]));
+      const kap = gora2 ? rA[rA.length - 1] * 1.25 : 0;
+      const A = dod2(ciag({ id: "sl-" + q.id, n: q.n, jakosc: jakosc2, telefon, gora: [0, 0, 1], krok: 0.05, wygladz: 1, wygladzK: 1.2, obwod: OBW, oknoK: 0.6, koniecB: kap, odcinki: [{ id: "przewod-" + q.id, n: q.n, k: glowny2({ id: "przewod-" + q.id, n: q.n, L: dlug, kap, ...q.szata, karty: q.karty, zapis: [{ u: 0.5, th: 0, n: q.n.toLowerCase() }] }), tor: { os, r: rA } }], wsp: (K3, ru) => ({ dop: Array.from({ length: Math.round(ru.L / 4.5) }, (_, j) => {
         const s = 3 + j * 4.3;
         return { s, th: 1.3 + j * 2.4 % 3.4, r: ru.promien(s) * 0.28 };
-      }).filter((o) => o.s < ru.L - 6) }), pchnij: prad, rytm(S, G3, dt, sw) {
-        if (G3.sw != sw) return;
-        niesDalej(S, G3, sw);
-        const f2 = sw.ru.fale, p2 = S.t * 1.1 % 11, k = sw.ru.skala(G3.s);
-        f2[0].set(G3.s + lerp2(-12, 14, p2 / 11) * k, 1 / (3.2 * k), 0.1 * gl(0, 2, p2) * gl(11, 9, p2), 0.2);
+      }).filter((o) => o.s < ru.L - 6) }), pchnij: prad, rytm(S, G4, dt, sw) {
+        if (G4.sw != sw) return;
+        niesDalej(S, G4, sw);
+        const f2 = sw.ru.fale, p2 = S.t * 1.1 % 11, k = sw.ru.skala(G4.s);
+        f2[0].set(G4.s + lerp2(-12, 14, p2 / 11) * k, 1 / (3.2 * k), 0.1 * gl(0, 2, p2) * gl(11, 9, p2), 0.2);
       } })), ra = A.ru;
-      A.przystanki = [ra.L - 0.5];
+      A.przystanki = [ra.L - (gora2 ? kap * 0.5 : 0.5)];
       A.naFali = "Pop\u0142y\u0144 ze \u015Blin\u0105";
       A.podpis = () => "";
       yield;
       const [a, w, p, m] = q.d, L4 = a + w + p + m, r02 = ra.promien(0) * 1e3, os2 = [], r2 = [];
       for (let j = 0; j <= L4 / 2; j++) {
-        const s = j * 2, g_ = gl(a, a + 40, s) * gl(L4, L4 - 150, s), f2 = i * 1.7;
-        os2.push([(8 * sin44((s - a) / 24 + f2) + 14 * sin44(s / 70 + f2)) * g_, (4 * sin44((s - a) / 17 + 1) + 7 * sin44(s / 57 + f2)) * g_, -s]);
+        const s = j * 2, g_ = gl(a, a + 40, s) * gl(a + w + p + 70, a + w + p - 40, s), f2 = i * 1.7;
+        os2.push([(8 * sin45((s - a) / 24 + f2) + 14 * sin45(s / 70 + f2)) * g_, (4 * sin45((s - a) / 17 + 1) + 7 * sin45(s / 57 + f2)) * g_, -s]);
         const e2 = q.m.promien(a);
-        r2.push(s < a ? q.m.promien(s) : s < a + w ? e2 + 0.3 * sin44((s - a) * 0.17) : s < a + w + p ? exp43(lerp2(log4(e2 + 0.4), log4(25), gl(a + w, a + w + p, s))) : exp43(lerp2(log4(25), log4(r02 * 0.985), ((s - a - w - p) / m) ** 1.05)));
+        r2.push(s < a ? q.m.promien(s) : s < a + w ? e2 + 0.3 * sin45((s - a) * 0.17) : s < a + w + p ? exp44(lerp2(log4(e2 + 0.4), log4(25), gl(a + w, a + w + p, s))) : exp44(lerp2(log4(25), log4(r02 * 0.985), ((s - a - w - p) / m) ** 1.05)));
       }
-      const to = { os: os2, r: r2 }, kr_ = [q.cz(st3), wstawkaS({ uKosz: st3.kosz, karty: q.kW }), prazkowany({ karty: q.kP }), miedzy({ karty: q.kM })], u = [0, a / L4, (a + w) / L4, (a + w + p) / L4, 1];
-      const B2 = dod2(maly("gr-" + q.id, "\u015Alinianka", kr_.map((k, j) => ({ id: k.id, n: k.n, k, tor: to, od: u[j], do: u[j + 1] })), 1e-3, { jakosc: jakosc2, telefon, krok: 0.3, wygladz: 1.5, wygladzK: 3, kA: 8.6, oknoK: 2, podpis: (s) => s > a + w + p ? "maskotka maleje do wielko\u015Bci kom\xF3rki" : s > a + w ? "maskotka ma teraz kilka mikrometr\xF3w" : "maskotka ma teraz ok. 1 \xB5m", wsp: (K3, ru) => ({ wst: [0.18, 0.42, 0.66, 0.86].map((x, j) => ({ s: lerp2(K3[2].s0, K3[2].s1, x), th: [2, -1.8, 1.6, -2.4][j], r: 2.6 + 3 * x })) }), rytm(S, G3, dt, sw) {
-        rytmSl(S, G3, dt, sw, st3, { LA: a, cel: a + w * 0.8 });
-        if (G3.sw != sw) return;
-        if (!(S.jazda && S.jazda.cel < a + w)) niesDalej(S, G3, sw);
+      const to = { os: os2, r: r2 }, kr_ = [q.cz(st3), wstawkaS({ uKosz: st3.kosz, karty: q.kW }), prazkowany({ karty: q.kP, wejscia: [{ id: "do-prazkow", n: "kom\xF3rka przewodu pr\u0105\u017Ckowanego", u: 0.46, th: 1, rura: "prazki" + i, przycisk: "Wejd\u017A do kom\xF3rki przewodu pr\u0105\u017Ckowanego", zasieg: 3.2, blask: 0.9 }] }), miedzy({ karty: q.kM })], u = [0, a / L4, (a + w) / L4, (a + w + p) / L4, 1];
+      const B2 = dod2(maly("gr-" + q.id, "\u015Alinianka", kr_.map((k, j) => ({ id: k.id, n: k.n, k, tor: to, od: u[j], do: u[j + 1] })), 1e-3, { jakosc: jakosc2, telefon, krok: 0.3, wygladz: 1.5, wygladzK: 3, kA: 8.6, oknoK: 2, podpis: (s) => s > a + w + p ? "maskotka maleje do wielko\u015Bci kom\xF3rki" : s > a + w ? "maskotka ma teraz kilka mikrometr\xF3w" : "maskotka ma teraz ok. 1 \xB5m", wsp: (K3, ru) => ({ wst: [0.18, 0.42, 0.66, 0.86].map((x, j) => ({ s: lerp2(K3[2].s0, K3[2].s1, x), th: [2, -1.8, 1.6, -2.4][j], r: 2.6 + 3 * x })) }), rytm(S, G4, dt, sw) {
+        rytmSl(S, G4, dt, sw, st3, { LA: a, cel: a + w * 0.8 });
+        if (G4.sw != sw) return;
+        if (!(S.jazda && S.jazda.cel < a + w)) niesDalej(S, G4, sw);
         const z = S.t * 36 % 420;
         for (const j of [2, 3]) sw.mat[j].uniforms.uFalaS.value.set(a + w + z, 1 / 26, 0.25 + 0.6 * st3.wyd.value, 0);
-      }, pchnij(G3, S) {
+      }, pchnij(G4, S) {
         if (S.jazda) return 0;
-        S.naFali = cos43(G3.kier) > 0.2 && G3.s > a - 6 ? 1 : 0;
-        return abs45(G3.vs) < 0.3 || G3.vs < 0 ? 0 : 0.6 + 1.6 * st3.wyd.value * gl(3, 16, G3.s);
+        S.naFali = cos44(G4.kier) > 0.2 && G4.s > a - 6 ? 1 : 0;
+        return abs46(G4.vs) < 0.3 || G4.vs < 0 ? 0 : 0.6 + 1.6 * st3.wyd.value * gl(3, 16, G4.s);
       } })), rb = B2.ru;
       {
         const qq = osadz(A, 2e-3, rb, rb.L);
@@ -58605,67 +59082,99 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       }
       B2.przystanki = [rb.L - rb.skala(rb.L)];
       B2.naFali = "Pop\u0142y\u0144 ze \u015Blin\u0105";
-      blona(B2);
+      zeSzczelina(B2, q.barwa);
       yield;
       {
         const kA = rb.skala(rb.L), kB = ra.skala(0), na2 = `${B2.id}>${A.id}`, nb = `${A.id}>${B2.id}`;
         przejscia[na2] = () => ({ z: B2.id, do: A.id, T: 0.9, przez: [doMm(B2, rb.xy(rb.L - 0.8 * kA, 0, -rb.promien(rb.L) * 0.8))], s: 5.2 * kB, x: 0, yB: 0, zGory: 0.05, ciasno: 0, rowno: 1 });
-        przejscia[nb] = () => ({ z: A.id, do: B2.id, T: 0.9, przez: [doMm(A, ra.xy(0.8 * kB, 0, -ra.promien(0) * 0.8))], s: rb.L - 5.2 * kA, x: 0, yB: PI35, zGory: 0.05, ciasno: 0, rowno: 1 });
+        przejscia[nb] = () => ({ z: A.id, do: B2.id, T: 0.9, przez: [doMm(A, ra.xy(0.8 * kB, 0, -ra.promien(0) * 0.8))], s: rb.L - 5.2 * kA, x: 0, yB: PI36, zGory: 0.05, ciasno: 0, rowno: 1 });
         sas.push([B2.id, () => rb.L, A.id, () => 0.5 * kB], [A.id, () => 0, B2.id, () => rb.L - 0.5 * kA]);
-        autoL.push((G3) => G3.sw == B2 && G3.s > rb.L - 2.2 * kA ? na2 : G3.sw == A && G3.s < 2.2 * kB ? nb : null);
+        autoL.push((G4) => G4.sw == B2 && G4.s > rb.L - 2.2 * kA ? na2 : G4.sw == A && G4.s < 2.2 * kB ? nb : null);
       }
       if (gora2) {
         const go = gora2, kG = go.ru.skala(W0.s), o\u015B = (z) => ra.v3(ra.C, ra.L - z);
         go.wejscia.push(W0);
-        go.g.add(brodawka2(W0, i));
-        przejscia["slina-" + q.id] = () => {
-          const kk = kG, zL = min41(11, ra.L * 0.45);
-          return { z: "gora", do: A.id, brama: "blona", T: 4.6, przez: [W0.p.clone().addScaledVector(W0.os, 0.9 * kk), W0.p.clone().addScaledVector(W0.os, 0.12), o\u015B(0.6), o\u015B(2.2), o\u015B(zL * 0.5), o\u015B(zL * 0.8)], s: ra.L - zL, x: 0, yB: PI35, zGory: 0.1, ciasno: 1, dip: 0.2, lad: 1 };
+        if (i) W_.push(W0);
+        const mBr = brodawka2(W0, i), r9 = go.rysuj;
+        go.g.add(mBr);
+        go.rysuj = (e2) => {
+          const z = e2.S.przej, p2 = z ? z.t / z.T : 0;
+          mBr.visible = !(z?.brama == "blona" && (z.cel == A || z.z == A) && p2 > 0.13 && p2 < 0.84);
+          r9(e2);
         };
-        przejscia["zslina-" + q.id] = () => ({ z: A.id, do: "gora", brama: "blona", T: 3, przez: [o\u015B(0.5), W0.p.clone().addScaledVector(W0.os, 0.4), W0.p.clone().addScaledVector(W0.os, 1.3 * kG)], s: W0.lad.s, x: W0.lad.x, yB: PI35, zGory: W0.lad.z, ciasno: 0.8, dip: 0, lad: 1, lot: 1 });
-        autoL.push((G3) => G3.sw == A && G3.s > ra.L - 1.25 * ra.skala(ra.L) ? "zslina-" + q.id : null);
+        przejscia["slina-" + q.id] = () => {
+          const kk = kG, zL = min42(6, ra.L * 0.45);
+          A.dobuduj(ra.L - 1, 30, 14, 14);
+          return { z: "gora", do: A.id, brama: "blona", T: 4.6, przez: [W0.p.clone().addScaledVector(W0.os, 0.9 * kk), W0.p.clone().addScaledVector(W0.os, 0.12), o\u015B(0.6), o\u015B(2.2), o\u015B(zL * 0.5), o\u015B(zL * 0.8)], s: ra.L - zL, x: 0, yB: PI36, zGory: 0.1, ciasno: 1, dip: 0.65, lad: 1 };
+        };
+        przejscia["zslina-" + q.id] = () => ({ z: A.id, do: "gora", brama: "blona", T: 3, przez: [o\u015B(0.5), W0.p.clone().addScaledVector(W0.os, 0.4), W0.p.clone().addScaledVector(W0.os, 1.3 * kG)], s: W0.lad.s, x: W0.lad.x, yB: i ? 0 : -PI36 / 2 * (W0.lad.x < 0 ? -1 : 1), zGory: W0.lad.z, ciasno: 1, dip: 0.6, lad: 1, lot: 1 });
+        autoL.push((G4) => G4.sw == A && G4.s > ra.L - kap * 0.72 ? "zslina-" + q.id : null);
       }
-      blona(A);
+      zeSzczelina(A, [1, 0.62, 0.56]);
+      if (gora2 && !gora2.barwaSz) zeSzczelina(gora2, [1, 0.6, 0.54]);
       yield;
     }
-    const ok2 = dod2(blona(maly("okolica", "Wok\xF3\u0142 p\u0119cherzyka", [{ id: "okolica-pecherzyka", n: "Wok\xF3\u0142 p\u0119cherzyka: kom\xF3rki mioepitelialne", k: okolica(st0[0]), tor: torOkolicy() }], 1e-3, { jakosc: jakosc2, telefon, krok: 0.4, wygladz: 2, wygladzK: 4, kB: 9, podpis: "maskotka ma teraz ok. 2 \xB5m", rytm(S, G3, dt, sw) {
-      const f2 = sw.ru.fale, z = skad;
-      if (G3.sw != sw) return;
-      const s = st0[z];
-      if (z) st0[0].kosz.value = s.kosz.value;
-      rytmSl.call(null, S, { sw: null, s: -99 }, dt * 2.4, swiaty["gr-" + GR3[z].id], s, { LA: GR3[z].d[0], cel: 0 });
-      f2[0].set(sw.ru.L * 0.5, 1 / sw.ru.L, -0.1 * s.kosz.value, 0);
-      if (s.kosz.value > 0.8 && !ok_.d) {
-        ok_.d = 1;
+    const odm = { value: 0 }, wspolny2 = { kosz: { value: 0 } };
+    let skad = 0, dym = 0;
+    const wejdzDo = (i) => {
+      skad = i;
+      odm.value = i;
+    };
+    const kom2 = dod2(zeSzczelina(maly("prazki", "Kom\xF3rka przewodu pr\u0105\u017Ckowanego", [{ id: komorka2.id, n: komorka2.n, k: komorka2, tor: torKomorki() }], 25e-5, { jakosc: jakosc2, telefon, krok: 0.4, wygladz: 2, wygladzK: 4, kA: 9, kB: 8, obwod: 120, podpis: "maskotka ma teraz ok. 0,25 \xB5m", pchnij(G4, S) {
+      if (S.jazda) return 0;
+      S.naFali = cos44(G4.kier) > 0.2 ? 1 : 0;
+      return abs46(G4.vs) < 0.3 || G4.vs < 0 ? 0 : 0.35;
+    } }), [0.98, 0.62, 0.46]));
+    kom2.przystanki = [kom2.ru.L - 9];
+    kom2.naFali = "Pop\u0142y\u0144 z jonami sodu w g\u0142\u0105b fa\u0142d\xF3w";
+    yield;
+    const ok2 = dod2(zeSzczelina(maly("okolica", "Wok\xF3\u0142 p\u0119cherzyka", [{ id: "okolica-pecherzyka", n: "Wok\xF3\u0142 p\u0119cherzyka: kom\xF3rki mioepitelialne", k: okolica(wspolny2, odm), tor: torOkolicy() }], 1e-3, { jakosc: jakosc2, telefon, krok: 0.4, wygladz: 2, wygladzK: 4, kA: 8.6, kB: 9, podpis: "maskotka ma teraz ok. 2 \xB5m", rytm(S, G4, dt, sw) {
+      if (G4.sw != sw) return;
+      const s = st0[skad];
+      rytmSl.call(null, S, { sw: null, s: -99 }, dt * 2.4, swiaty["gr-" + GR3[skad].id], s, { LA: GR3[skad].d[0], cel: 0 });
+      wspolny2.kosz.value = s.kosz.value;
+      sw.ru.fale[0].set(sw.ru.L * 0.5, 1 / sw.ru.L, -0.1 * s.kosz.value, 0);
+      if (s.kosz.value > 0.8 && !dym) {
+        dym = 1;
         S.dymek = "Kom\xF3rki mioepitelialne kurcz\u0105 si\u0119 i wyciskaj\u0105 \u015Blin\u0119 z p\u0119cherzyka!";
       }
-      if (s.kosz.value < 0.1 && s.t < 2) ok_.d = 0;
-    } }))), ok_ = {};
-    let skad = 0;
+      if (s.kosz.value < 0.1 && s.t < 2) dym = 0;
+    } }), [0.98, 0.74, 0.66]));
     {
-      const w02 = [[0, "okolica"], [1, "okolica2"]];
-      let wr = null;
-      for (const [i, id] of w02) {
-        const B2 = swiaty["gr-" + GR3[i].id], w = B2.wejscia.find((w2) => w2.rura == id);
-        if (!w) continue;
-        const x = przezSciane(B2, w.s, w.th, ok2, { sB: 9, gl: 0.015, obok: 2 });
-        przejscia[id] = () => {
-          skad = i;
-          wr = x;
-          return x.tam();
+      const X1 = [], X2 = [], we = (sw, id) => sw.wejscia.find((w) => w.rura == id);
+      GR3.forEach((q, i) => {
+        const B2 = swiaty["gr-" + q.id], a = we(B2, ["okolica", "okolica2", "okolica3"][i]), b = we(B2, "prazki" + i);
+        X1[i] = przezSciane(B2, a.s, a.th, ok2, { sB: 9, gl: 0.015, obok: 2 });
+        X2[i] = przezSciane(B2, b.s, b.th, kom2, { sB: 9, gl: 2e-3, obok: 2 });
+        przejscia[a.rura] = () => {
+          wejdzDo(i);
+          return X1[i].tam();
         };
-        wr ||= x;
-      }
-      przejscia["z-okolicy"] = () => wr.zPowrotem();
+        przejscia[b.rura] = () => {
+          wejdzDo(i);
+          return X2[i].tam();
+        };
+      });
+      const wp = we(ok2, "okolica-prazki"), X3 = przezSciane(ok2, wp.s, wp.th, kom2, { kon: 1, sB: kom2.ru.L - 9, gl: 2e-3, obok: 1.5 });
+      przejscia["z-okolicy"] = () => X1[skad].zPowrotem();
+      przejscia["z-prazkow"] = () => X2[skad].zPowrotem();
+      przejscia["okolica-prazki"] = () => X3.tam();
+      przejscia["prazki-okolica"] = () => X3.zPowrotem();
     }
     yield;
     const sasiedzi = (sw, s) => {
       const o = [];
-      for (const [a, f2, b, sb] of sas) if (a == sw.id && abs45(f2() - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 24) o.push({ sw: swiaty[b], s: sb() });
+      for (const [a, f2, b, sb] of sas) if (a == sw.id && abs46(f2() - s) / sw.ru.skala(cl(s, 0, sw.ru.L)) < 46) o.push({ sw: swiaty[b], s: sb() });
       return o;
-    }, auto = (G3) => {
+    }, auto = (G4) => {
+      if (gora2 && G4.sw == gora2 && W_.length > 1) {
+        const p = G4.ru.xy(G4.s, G4.x, G4.y), d = W_.map((w) => w.p.distanceTo(p));
+        W_.forEach((w, i) => {
+          w.zasieg = d[i] == min42(...d) ? 3.4 : 0.01;
+        });
+      }
       for (const f2 of autoL) {
-        const a = f2(G3);
+        const a = f2(G4);
         if (a) return a;
       }
       return null;
@@ -58692,21 +59201,21 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       }
     }
     const lad = { s: w.s + (i ? 5 : 2), x: w.x * (i ? 1.6 : 0.82), z: 0 };
-    lad.z = max44(0.3, (w.y - go.ru.y(lad.s, lad.x)) / k);
-    return { id: "ujscie-" + q.id, n: q.we.n, rura: "slina-" + q.id, przycisk: q.we.przycisk, zasieg: i ? 3.2 : 6.5, blask: 0.8, os: n, p: p.clone(), s: w.s, x: w.x, y: w.y, lad };
+    lad.z = max45(0.3, (w.y - go.ru.y(lad.s, lad.x)) / k);
+    return { id: "ujscie-" + q.id, n: q.we.n, rura: "slina-" + q.id, przycisk: q.we.przycisk, zasieg: i ? 3.4 : 6.5, blask: 0.8, os: n, p: p.clone(), s: w.s, x: w.x, y: w.y, lad };
   }
   function brodawka2(w, i) {
-    const po = [], no = [], u = [], ix = [], n = 40, Z4 = [[0, -0.22], [0.08, -0.18], [0.13, 0.1], [0.2, 0.3], [0.3, 0.34], [0.46, 0.24], [0.66, 0.11], [0.84, 0.04], [1, 0.02]], R2 = i ? 1.9 : 3.2, q = new Quaternion().setFromUnitVectors(V5(0, 0, 1), w.os), v = V5();
-    Z4.forEach(([r, h], a) => {
-      const b = Z4[max44(0, a - 1)], c = Z4[min41(Z4.length - 1, a + 1)], dr = c[0] - b[0], dh = c[1] - b[1];
+    const po = [], no = [], u = [], ix = [], n = 40, Z5 = [[0, -0.22], [0.08, -0.18], [0.13, 0.1], [0.2, 0.3], [0.3, 0.34], [0.46, 0.24], [0.66, 0.11], [0.84, 0.04], [1, 0.02]], R2 = i ? 1.9 : 3.2, q = new Quaternion().setFromUnitVectors(V5(0, 0, 1), w.os), v = V5();
+    Z5.forEach(([r, h], a) => {
+      const b = Z5[max45(0, a - 1)], c = Z5[min42(Z5.length - 1, a + 1)], dr = c[0] - b[0], dh = c[1] - b[1];
       for (let j = 0; j <= n; j++) {
         const t = j / n * TAU;
-        v.set(cos43(t) * r * R2, sin44(t) * r * R2, h * R2 * 0.8).applyQuaternion(q).add(w.p);
+        v.set(cos44(t) * r * R2, sin45(t) * r * R2, h * R2 * 0.8).applyQuaternion(q).add(w.p);
         po.push(v.x, v.y, v.z);
-        v.set(-cos43(t) * dh * 0.8, -sin44(t) * dh * 0.8, dr).normalize().applyQuaternion(q);
+        v.set(-cos44(t) * dh * 0.8, -sin45(t) * dh * 0.8, dr).normalize().applyQuaternion(q);
         no.push(v.x, v.y, v.z);
         u.push(r, t);
-        if (a < Z4.length - 1 && j < n) {
+        if (a < Z5.length - 1 && j < n) {
           const o = a * (n + 1) + j;
           ix.push(o, o + n + 1, o + 1, o + 1, o + n + 1, o + n + 2);
         }
@@ -58742,13 +59251,13 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       J.lista.push(...w.lista);
       J.przejscia = Object.assign({}, p0, w.przejscia);
       J.sasiedzi = (sw, s) => [...sw.id in w.swiaty ? [] : s0(sw, s), ...w.sasiedzi(sw, s)];
-      J.auto = (G3) => (G3.sw.id in w.swiaty ? null : a0(G3)) || w.auto(G3);
+      J.auto = (G4) => (G4.sw.id in w.swiaty ? null : a0(G4)) || w.auto(G4);
       J.otwarte = (q) => o12(q) || w.otwarte(q);
       for (const x of w.lista) o.naNowy?.(x);
     };
     const krokT = () => {
       if (faza4 > 1) return true;
-      if (!kr5) kr5 = faza4 ? sliniankiKroki({ tor: o.dane.slinianki, jakosc: o.jakosc, telefon: o.telefon, gora: J.swiaty.gora }) : trzustkaKroki({ tor: o.dane.trzustka, jakosc: o.jakosc, telefon: o.telefon, zolc: J.swiaty.zolc });
+      if (!kr5) kr5 = faza4 ? sliniankiKroki({ tor: o.dane.slinianki, jakosc: o.jakosc, telefon: o.telefon, gora: J.swiaty.gora }) : trzustkaKroki({ tor: o.dane.trzustka, jakosc: o.jakosc, telefon: o.telefon, zolc: J.swiaty.zolc, dwunastnica: J.swiaty.cienkie });
       const q = kr5.next();
       if (q.done) {
         zlacz(q.value);
@@ -58772,13 +59281,13 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   }
 
   // swiat/mikro-wspolne.js
-  var { cos: cos44, sin: sin45, max: max45, min: min42, round: round8 } = Math;
+  var { cos: cos45, sin: sin46, max: max46, min: min43, round: round9 } = Math;
   var V6 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   function odcinki(ru, mat6, barwaF, { gest = 0.3, ln = 96, dl = 13, jak = 1 } = {}) {
-    const L4 = ru.miarka(ru.L), n = max45(1, round8(L4 / dl)), o = [];
+    const L4 = ru.miarka(ru.L), n = max46(1, round9(L4 / dl)), o = [];
     for (let z = 0; z < n; z++) {
-      const a = z ? ru.s_z_miarki(L4 * z / n) : 0, b = z < n - 1 ? ru.s_z_miarki(L4 * (z + 1) / n) : ru.L, me = siatkaPozniej(pusta(mat6), () => ru.odcinekKrokami(a, b, { gest: gest / jak, ln: round8(ln * jak / 4) * 4, barwa: barwaF }));
-      o.push({ me, a, b });
+      const a = z ? ru.s_z_miarki(L4 * z / n) : 0, b = z < n - 1 ? ru.s_z_miarki(L4 * (z + 1) / n) : ru.L, me2 = siatkaPozniej(pusta(mat6), () => ru.odcinekKrokami(a, b, { gest: gest / jak, ln: round9(ln * jak / 4) * 4, barwa: barwaF }));
+      o.push({ me: me2, a, b });
     }
     return o;
   }
@@ -58788,29 +59297,29 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       o.me.visible = o.b > g.s - przod * 0.7 * k && o.a < g.s + przod * k;
     }
   };
-  function przewody(G3, gest = 1) {
-    return siatkaPozniej(pusta(materialPrzewodow()), () => ksztaltPrzewodow(G3, gest));
+  function przewody(G4, gest = 1) {
+    return siatkaPozniej(pusta(materialPrzewodow()), () => ksztaltPrzewodow(G4, gest));
   }
-  function* ksztaltPrzewodow(G3, gest) {
+  function* ksztaltPrzewodow(G4, gest) {
     let nv = 0, ni = 0;
-    for (const g of G3) {
-      g.boki = max45(5, round8(g.boki * gest));
+    for (const g of G4) {
+      g.boki = max46(5, round9(g.boki * gest));
       nv += (g.seg + 1) * (g.boki + 1);
       ni += g.seg * g.boki * 6;
     }
     const po = new Float32Array(3 * nv), no = new Float32Array(3 * nv), uv = new Float32Array(4 * nv), ko = new Float32Array(3 * nv), ix = new Uint32Array(ni);
     let q = 0, z = 0;
     const v = V6(), n = V6(), b = V6();
-    for (let nr2 = 0; nr2 < G3.length; nr2++) {
-      const g = G3[nr2];
+    for (let nr2 = 0; nr2 < G4.length; nr2++) {
+      const g = G4[nr2];
       if (nr2 % 2) yield;
       const c = new CatmullRomCurve3(g.P), F3 = c.computeFrenetFrames(g.seg), L4 = c.getLength(), b0 = q;
       for (let i = 0; i <= g.seg; i++) {
-        const t = i / g.seg, u_ = min42(t, 1 - t) * L4 / (g.rad * 1.6), r = g.rad * (g.kon === false || u_ >= 1 ? 1 : Math.sqrt(max45(0, 1 - (1 - u_) ** 2)));
+        const t = i / g.seg, u_ = min43(t, 1 - t) * L4 / (g.rad * 1.6), r = g.rad * (g.kon === false || u_ >= 1 ? 1 : Math.sqrt(max46(0, 1 - (1 - u_) ** 2)));
         c.getPointAt(t, v);
         for (let j = 0; j <= g.boki; j++, q++) {
           const a = j / g.boki * TAU;
-          n.copy(F3.normals[i]).multiplyScalar(cos44(a)).addScaledVector(F3.binormals[i], sin45(a));
+          n.copy(F3.normals[i]).multiplyScalar(cos45(a)).addScaledVector(F3.binormals[i], sin46(a));
           b.copy(v).addScaledVector(n, r).toArray(po, 3 * q);
           n.toArray(no, 3 * q);
           uv.set([t * L4, a / TAU, g.rodz, nr2 * 0.618 % 1], 4 * q);
@@ -58860,7 +59369,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     ge.setAttribute("aA", new InstancedBufferAttribute(a, 4));
     ge.setAttribute("aB", new InstancedBufferAttribute(b, 4));
     ge.instanceCount = n;
-    const me = new Mesh(ge, new ShaderMaterial({
+    const me2 = new Mesh(ge, new ShaderMaterial({
       uniforms: { ...W },
       vertexShader: `attribute vec4 aA,aB; uniform float uCzas; varying vec3 vP,vN,vL; varying vec2 vB; void main(){ float q=aB.y; vec3 u=position; float fal=aB.x>5.5?.16:aB.x>2.5&&aB.x<3.5?.02:.06; float d=1.+fal*sin(u.x*5.+q*30.+uCzas*.7)*sin(u.y*4.+q*11.); vec3 l=u*d; float an=q*40.+uCzas*.15*step(.001,aB.z); mat3 R=mat3(cos(an),0.,-sin(an),0.,1.,0.,sin(an),0.,cos(an)); l.y*=aB.w; vec3 nn=vec3(u.x,u.y/aB.w,u.z); l=R*l; nn=normalize(R*nn); vec3 cw=(modelMatrix*vec4(aA.xyz,1.)).xyz, ab=vec3(0.)-cameraPosition; float rw=length(mat3(modelMatrix)[0])*aA.w, od=length(cw-cameraPosition)-rw, tt=clamp(dot(cw-cameraPosition,ab)/dot(ab,ab),0.,1.); l*=smoothstep(.10,1.0,od)*mix(1.,smoothstep(.10,.75,length(cw-cameraPosition-ab*tt)-rw),step(tt,.86)); vec3 p=aA.xyz+l*aA.w+aB.z*vec3(sin(uCzas*.23+q*50.),cos(uCzas*.19+q*70.),sin(uCzas*.17+q*90.)); vec4 w=modelMatrix*vec4(p,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*nn); vL=u; vB=aB.xy; gl_Position=projectionMatrix*viewMatrix*w; }`,
       fragmentShader: GLSL_SW + `varying vec3 vP,vN,vL; varying vec2 vB; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); float nv=max(dot(N,V),0.),t=vB.x; vec3 wl=pow(abs(vL),vec3(4.)); wl/=wl.x+wl.y+wl.z; vec4 r=texture2D(tRozne,vL.zy*.30+vB.y)*wl.x+texture2D(tRozne,vL.xz*.30+vB.y*2.)*wl.y+texture2D(tRozne,vL.xy*.30+vB.y*3.)*wl.z; vec3 a,j; float r1,g=0.,sw=0.,prze=1.,mokro=.7;
@@ -58870,17 +59379,17 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
 #include <colorspace_fragment>
 }`
     }));
-    me.frustumCulled = false;
-    return me;
+    me2.frustumCulled = false;
+    return me2;
   }
 
   // swiat/kubek-smakowy.js
-  var { cos: cos45, sin: sin46, abs: abs46, exp: exp44, log: log5, max: max46, min: min43, sqrt: sqrt31, PI: PI36 } = Math;
+  var { cos: cos46, sin: sin47, abs: abs47, exp: exp45, log: log5, max: max47, min: min44, sqrt: sqrt32, PI: PI37 } = Math;
   var OB = 18;
   var NK = 16;
   var E = { por: 38, kubek: 34, dno: 11 };
-  var skret = (s) => 0.9 * sin46(s * 0.11);
-  var log25 = (a, b, t) => exp44(lerp2(log5(a), log5(b), t));
+  var skret = (s) => 0.9 * sin47(s * 0.11);
+  var log25 = (a, b, t) => exp45(lerp2(log5(a), log5(b), t));
   var SMAK = ["#ffffff", "#c8ff4a", "#ff8ad0", "#7ad0ff", "#ffb347"];
   var mat = (L4) => materialSciany({ obwod: OB, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() }, uKon: { value: L4 } }, funkcje: GLSL_KRATA + `uniform sampler2D tKom; uniform float uKon; float los(float x){ return fract(sin(x*12.9898)*43758.5453); }`, tresc: `
   float dyt=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if(vUv.z<70.*dyt) discard; float e=uKon-vUv.z, sw=0.; vec3 Vt=vec3(dot(V,T),dot(V,B),max(dot(V,N),.35)); vec2 par=Vt.xy/Vt.z; par*=min(1.,1.1/max(length(par),.01)); float kub=smoothstep(${E.por + 1}.,${E.kubek}.,e), dno=smoothstep(${E.dno + 1.5},${E.dno - 1}.,e);
@@ -58915,15 +59424,15 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         let i = 0;
         while (i < pr.length - 2 && e2 > pr[i + 1][0]) i++;
         const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], e2));
-        return e2 < 4.4 ? r * sqrt31(max46(4e-4, 1 - (1 - e2 / 4.4) ** 2)) : r;
+        return e2 < 4.4 ? r * sqrt32(max47(4e-4, 1 - (1 - e2 / 4.4) ** 2)) : r;
       };
       let L4 = 0;
-      const ru = new Rura({ id: "kubek-smakowy", os, r: (s, l) => rf2(s, L4 = l), miara: () => 1, gora: [0, 0, -1], wygladz: 12, wygladzR: 0, wygladzK: 0, krok: 0.22, obwod: OB, przekroj: (s, th) => 1 + 1.15 * sin46(th) ** 2 * gl(62, 130, L4 - s), relief: (s, th) => {
+      const ru = new Rura({ id: "kubek-smakowy", os, r: (s, l) => rf2(s, L4 = l), miara: () => 1, gora: [0, 0, -1], wygladz: 12, wygladzR: 0, wygladzK: 0, krok: 0.22, obwod: OB, przekroj: (s, th) => 1 + 1.15 * sin47(th) ** 2 * gl(62, 130, L4 - s), relief: (s, th) => {
         const e2 = L4 - s, z2 = gl(E.por, E.kubek - 2, e2) * gl(E.dno - 1, E.dno + 2, e2);
         let h = 0;
         if (z2 > 0) {
           const u = (th / TAU + 0.5) * NK + skret(s), f2 = u - Math.floor(u) - 0.5;
-          h += z2 * 0.95 * (cos45(f2 * PI36) ** 0.8 - 0.45);
+          h += z2 * 0.95 * (cos46(f2 * PI37) ** 0.8 - 0.45);
         }
         if (e2 < E.dno + 1) h += gl(E.dno + 1, E.dno - 1, e2) * 0.35 * szum(s * 0.8, th / TAU * 14, 14);
         if (e2 > 50) h += 0.35 * kk(e2) * 0.35 * szum(s / 40, th / TAU * 6, 6) * gl(50, 90, e2);
@@ -58942,25 +59451,25 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         m[1] = cl(m[1] * lerp2(0.75, 1, gl(0, 60, s)));
       }, { gest: 0.26, ln: 128, dl: 9, jak });
       O.forEach((o) => g.add(o.me));
-      const rn = ziarno(8), G3 = [], pt = (e2, th, q) => ru.punkt(L4 - e2, th, ru.R0(L4 - e2, th) * q);
+      const rn = ziarno(8), G4 = [], pt = (e2, th, q) => ru.punkt(L4 - e2, th, ru.R0(L4 - e2, th) * q);
       for (let i = 0; i < 30; i++) {
         const t = i / 30 * TAU + rn() * 0.2, o = [];
-        for (let j = 0; j <= 4; j++) o.push(pt(E.kubek - 0.5 + j * 1.25, t + 0.1 * sin46(j + i), lerp2(0.95, 0.72, j / 4)));
-        G3.push({ P: o, rad: 0.1, boki: 5, seg: 8, rodz: 0, kol: barwa("#ffe6b8"), zwez: 0 });
+        for (let j = 0; j <= 4; j++) o.push(pt(E.kubek - 0.5 + j * 1.25, t + 0.1 * sin47(j + i), lerp2(0.95, 0.72, j / 4)));
+        G4.push({ P: o, rad: 0.1, boki: 5, seg: 8, rodz: 0, kol: barwa("#ffe6b8"), zwez: 0 });
       }
       for (let i = 0; i < 7; i++) {
         const t = i / 7 * TAU + 0.3, o = [];
-        for (let j = 0; j <= 7; j++) o.push(pt(3.2 + j * 1.9, t + 0.22 * sin46(j * 1.1 + i * 2), 0.93 - 0.02 * j));
-        G3.push({ P: o, rad: 0.2, boki: 7, seg: 30, rodz: 2, kol: barwa("#ffd35e") });
+        for (let j = 0; j <= 7; j++) o.push(pt(3.2 + j * 1.9, t + 0.22 * sin47(j * 1.1 + i * 2), 0.93 - 0.02 * j));
+        G4.push({ P: o, rad: 0.2, boki: 7, seg: 30, rodz: 2, kol: barwa("#ffd35e") });
       }
-      g.add(przewody(G3, jak));
+      g.add(przewody(G4, jak));
       const kl = [];
       for (let i = 0; i < 26; i++) {
         const s = lerp2(30, L4 - 90, rn()), k = ru.skala(s), t = rn() * TAU;
         kl.push({ p: ru.punkt(s, t, ru.R0(s, t) * lerp2(0.3, 0.8, rn())), r: k * lerp2(0.12, 0.24, rn()), typ: i % 3 ? 5 : 4, spl: i % 3 ? 1 : 0.22, dryf: k * 0.5 });
       }
       g.add(kule2(kl));
-      const N5 = 40, im = new InstancedMesh(new IcosahedronGeometry(1, 2), new ShaderMaterial({ uniforms: { ...W }, vertexShader: "varying vec3 vN,vP,vK; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); vK=instanceColor; gl_Position=projectionMatrix*viewMatrix*w; }", fragmentShader: "varying vec3 vN,vP,vK; void main(){ vec3 V=normalize(cameraPosition-vP); float f=1.-max(dot(normalize(vN),V),0.); gl_FragColor=vec4(vK*(.75+.35*f)+vec3(1.)*pow(f,3.)*.5+vec3(1.)*smoothstep(.86,.95,1.-f)*.35,1.);\n#include <colorspace_fragment>\n}" }), N5), M3 = new Matrix4(), Q = new Quaternion(), p = V6(), z = V6();
+      const N5 = 40, im = new InstancedMesh(new IcosahedronGeometry(1, 2), new ShaderMaterial({ uniforms: { ...W }, vertexShader: "varying vec3 vN,vP,vK; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); vK=instanceColor; gl_Position=projectionMatrix*viewMatrix*w; }", fragmentShader: "varying vec3 vN,vP,vK; void main(){ vec3 V=normalize(cameraPosition-vP); float f=1.-max(dot(normalize(vN),V),0.); gl_FragColor=vec4(vK*(.75+.35*f)+vec3(1.)*pow(f,3.)*.5+vec3(1.)*smoothstep(.86,.95,1.-f)*.35,1.);\n#include <colorspace_fragment>\n}" }), N5), M3 = new Matrix4(), Q2 = new Quaternion(), p = V6(), z = V6();
       for (let i = 0; i < N5; i++) im.setColorAt(i, new Color(SMAK[i % 5]));
       im.frustumCulled = false;
       g.add(im);
@@ -58968,9 +59477,9 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         widoczne(O, G_, 30);
         for (let i = 0; i < N5; i++) {
           const q = i * 0.618 % 1, t = (S.t * 0.055 + q) % 1, e2 = t < 0.8 ? log25(300, E.por, t / 0.8) : lerp2(E.por, 15 + 14 * q, (t - 0.8) / 0.2), s = L4 - e2, k = ru.skala(s), th = q * 40 + S.t * 0.2, R2 = ru.R0(s, th);
-          ru.punkt(s, th, R2 * (0.25 + 0.4 * (i * 0.37 % 1)) * (abs46(e2 - E.por) < 4 ? 0.5 : 1), p);
-          const r = k * lerp2(0.075, 0.12, q) * sin46(PI36 * min43(1, t * 12, (1 - t) * 12));
-          im.setMatrixAt(i, M3.compose(p, Q, z.setScalar(max46(r, 1e-4))));
+          ru.punkt(s, th, R2 * (0.25 + 0.4 * (i * 0.37 % 1)) * (abs47(e2 - E.por) < 4 ? 0.5 : 1), p);
+          const r = k * lerp2(0.075, 0.12, q) * sin47(PI37 * min44(1, t * 12, (1 - t) * 12));
+          im.setMatrixAt(i, M3.compose(p, Q2, z.setScalar(max47(r, 1e-4))));
         }
         im.instanceMatrix.needsUpdate = true;
       };
@@ -58980,7 +59489,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var kubek_smakowy_default = MOD;
 
   // swiat/krypta-migdalka.js
-  var { cos: cos46, sin: sin47, max: max47, sqrt: sqrt32 } = Math;
+  var { cos: cos47, sin: sin48, max: max48, sqrt: sqrt33 } = Math;
   var OB2 = 24;
   var STREFY = [60, 73, 86];
   var mat2 = () => materialSciany({ obwod: OB2, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom;", tresc: `
@@ -59007,8 +59516,8 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         let i = 0;
         while (i < pr.length - 2 && s > pr[i + 1][0]) i++;
         const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], s)), z = L5 - s;
-        return z < 15 ? r * sqrt32(max47(4e-4, 1 - (1 - z / 15) ** 2)) : r;
-      }, przekroj: (s, th) => 1 + 0.22 * cos46(2 * th + s * 0.05) * gl(60, 50, s), relief: (s, th) => {
+        return z < 15 ? r * sqrt33(max48(4e-4, 1 - (1 - z / 15) ** 2)) : r;
+      }, przekroj: (s, th) => 1 + 0.22 * cos47(2 * th + s * 0.05) * gl(60, 50, s), relief: (s, th) => {
         const a = th / TAU;
         let h = gl(60, 50, s) * (1.1 * szum(s / 9, a * 5, 5) + 0.4 * szum(s / 3.6, a * 9, 9));
         h += 0.3 * komorka(s * 0.036, a * 2 + 0.5).h * gl(76, 70, s);
@@ -59030,7 +59539,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       for (let i = 0; i < 22; i++) K3.push({ p: pt(lerp2(8, 56, rn()), rn() * TAU, lerp2(0.35, 0.92, rn())), r: lerp2(0.38, 0.5, rn()), typ: 0, dryf: 0.35 });
       for (let i = 0; i < 9; i++) {
         const c = pt(lerp2(10, 50, rn()), rn() * TAU, lerp2(0.3, 0.75, rn())), d = V6(rn() - 0.5, rn() - 0.5, rn() - 0.5).normalize(), q = rn();
-        for (let j = 0; j < 6; j++) K3.push({ p: c.clone().addScaledVector(d, j * 0.17).add(V6(sin47(j) * 0.05, cos46(j * 1.3) * 0.05, 0)), r: 0.095, typ: 0, los: q, dryf: 0.6 });
+        for (let j = 0; j < 6; j++) K3.push({ p: c.clone().addScaledVector(d, j * 0.17).add(V6(sin48(j) * 0.05, cos47(j * 1.3) * 0.05, 0)), r: 0.095, typ: 0, los: q, dryf: 0.6 });
       }
       for (let i = 0; i < 230 * jak; i++) {
         const s = lerp2(72, 90, rn()), t = rn() * TAU;
@@ -59043,18 +59552,18 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       for (let i = 0; i < 12; i++) K3.push({ p: pt(lerp2(92, L4 - 8, rn()), rn() * TAU, lerp2(0.35, 0.7, rn())), r: i < 3 ? 1.3 : lerp2(0.4, 0.8, rn()), typ: i < 3 ? 6 : i % 3 ? 1 : 0, dryf: 0.7 });
       const ku = kule2(K3, 0, jak < 0.9 ? 1 : 2);
       g.add(ku);
-      const G3 = [];
+      const G4 = [];
       for (let i = 0; i < 9; i++) {
         const s0 = 88 + i * 4.4, t0 = rn() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(cl(s0 + sin47(j * 0.8 + i) * 2.4, 76, L4 - 2), t0 + (j / 8 - 0.5) * 2.4, 1.05 - 0.16 * sin47(j / 8 * Math.PI)));
-        G3.push({ P: o, rad: 0.12 + 0.1 * rn(), boki: 6, seg: 22, rodz: 0, kol: barwa("#ffd9dc") });
+        for (let j = 0; j <= 8; j++) o.push(pt(cl(s0 + sin48(j * 0.8 + i) * 2.4, 76, L4 - 2), t0 + (j / 8 - 0.5) * 2.4, 1.05 - 0.16 * sin48(j / 8 * Math.PI)));
+        G4.push({ P: o, rad: 0.12 + 0.1 * rn(), boki: 6, seg: 22, rodz: 0, kol: barwa("#ffd9dc") });
       }
       {
         const o = [];
-        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(77, L4 - 5, j / 12), 2.3 + 0.5 * sin47(j * 0.7), 0.9));
-        G3.push({ P: o, rad: 0.85, boki: 14, seg: 80, rodz: 1, kol: barwa("#d2352f") });
+        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(77, L4 - 5, j / 12), 2.3 + 0.5 * sin48(j * 0.7), 0.9));
+        G4.push({ P: o, rad: 0.85, boki: 14, seg: 80, rodz: 1, kol: barwa("#d2352f") });
       }
-      g.add(przewody(G3, jak));
+      g.add(przewody(G4, jak));
       return { ru, g, wejscia: [], rysuj: (G_) => {
         widoczne(O, G_, 32);
         ku.visible = true;
@@ -59064,20 +59573,20 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var krypta_migdalka_default = MOD2;
 
   // swiat/sciana-przelyku.js
-  var { cos: cos47, sin: sin48, abs: abs47, max: max48, min: min44, sqrt: sqrt33, PI: PI37, floor: floor22, hypot: hypot37, exp: exp45 } = Math;
+  var { cos: cos48, sin: sin49, abs: abs48, max: max49, min: min45, sqrt: sqrt34, PI: PI38, floor: floor23, hypot: hypot38, exp: exp46 } = Math;
   var OB3 = 24;
-  var Z = { nabl: 26, wlasciwa: 42, miesniowa: 54, podsluz: 96, okrezna: 122, splot: 131, podluzna: 152 };
-  var NAZWY2 = [[Z.nabl, "Nab\u0142onek wielowarstwowy p\u0142aski"], [Z.wlasciwa, "Blaszka w\u0142a\u015Bciwa"], [Z.miesniowa, "Blaszka mi\u0119\u015Bniowa b\u0142ony \u015Bluzowej"], [Z.podsluz, "Tkanka pod\u015Bluzowa"], [Z.okrezna, "Mi\u0119\u015Bni\xF3wka: warstwa okr\u0119\u017Cna"], [Z.splot, "Splot mi\u0119dzy warstwami mi\u0119\u015Bni"], [Z.podluzna, "Mi\u0119\u015Bni\xF3wka: warstwa pod\u0142u\u017Cna"], [1e9, "Przydanka"]];
+  var Z2 = { nabl: 26, wlasciwa: 42, miesniowa: 54, podsluz: 96, okrezna: 122, splot: 131, podluzna: 152 };
+  var NAZWY2 = [[Z2.nabl, "Nab\u0142onek wielowarstwowy p\u0142aski"], [Z2.wlasciwa, "Blaszka w\u0142a\u015Bciwa"], [Z2.miesniowa, "Blaszka mi\u0119\u015Bniowa b\u0142ony \u015Bluzowej"], [Z2.podsluz, "Tkanka pod\u015Bluzowa"], [Z2.okrezna, "Mi\u0119\u015Bni\xF3wka: warstwa okr\u0119\u017Cna"], [Z2.splot, "Splot mi\u0119dzy warstwami mi\u0119\u015Bni"], [Z2.podluzna, "Mi\u0119\u015Bni\xF3wka: warstwa pod\u0142u\u017Cna"], [1e9, "Przydanka"]];
   var okno = (a, b, s, e2 = 2.2) => gl(a - e2, a + e2, s) * gl(b + e2, b - e2, s);
   var mat3 = (lata2) => materialSciany({ obwod: OB3, def: { BEZKAFLA: 1, ...lata2 ? { LATA: 1 } : {} }, zmienne: { tKom: { value: kafle.komorki() }, tWl: { value: kafle.wlokna() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom,tWl; float ok(float a,float b,float s){ return smoothstep(a-2.2,a+2.2,s)*smoothstep(b+2.2,b-2.2,s); }", tresc: `
-  float s=vUv.z, zn=1.-smoothstep(${Z.nabl - 1}.,${Z.nabl + 1}.,s), zm=ok(${Z.wlasciwa}.,${Z.miesniowa}.,s), zk=max(ok(${Z.podsluz}.,${Z.okrezna}.,s),ok(${Z.splot}.,${Z.podluzna}.,s)), lu=clamp(1.-zn-zm-zk,0.,1.); vec3 Vt=vec3(dot(V,T),dot(V,B),max(dot(V,N),.35)); vec2 par=Vt.xy/Vt.z; par*=min(1.,1.1/max(length(par),.01)); vec4 zi=texture2D(tRozne,vUv.xy*.11), z2=texture2D(tRozne,vUv.xy*.37);
+  float s=vUv.z, zn=1.-smoothstep(${Z2.nabl - 1}.,${Z2.nabl + 1}.,s), zm=ok(${Z2.wlasciwa}.,${Z2.miesniowa}.,s), zk=max(ok(${Z2.podsluz}.,${Z2.okrezna}.,s),ok(${Z2.splot}.,${Z2.podluzna}.,s)), lu=clamp(1.-zn-zm-zk,0.,1.); vec3 Vt=vec3(dot(V,T),dot(V,B),max(dot(V,N),.35)); vec2 par=Vt.xy/Vt.z; par*=min(1.,1.1/max(length(par),.01)); vec4 zi=texture2D(tRozne,vUv.xy*.11), z2=texture2D(tRozne,vUv.xy*.37);
   // nab\u0142onek: przy \u015Bwietle kom\xF3rki sp\u0142aszczone (cienkie w g\u0142\u0105b, d\u0142ugie w poprzek), po\u015Brodku wieloboczne z jasn\u0105 cytoplazm\u0105, u podstawy ma\u0142e i ciemne
-  float gb=clamp(s/${Z.nabl}.,0.,1.); vec4 k1=s<${Z.nabl + 2}.&&gb<.46?krata(tKom,vec2(vUv.x*.110,vUv.y*2./${OB3}.)):vec4(9.,9.,1.,0.), k2=s<${Z.nabl + 2}.&&gb>.28&&gb<.86?krata(tKom,vec2(vUv.x*.052,vUv.y*2./${OB3}.+.3)):vec4(9.,9.,1.,0.), k3=s<${Z.nabl + 2}.&&gb>.72?krata(tKom,vec2(vUv.x*.085+.2,vUv.y*4./${OB3}.)):vec4(9.,9.,1.,0.); float w1=smoothstep(.44,.30,gb), w3=smoothstep(.74,.84,gb), w2=1.-w1-w3;
+  float gb=clamp(s/${Z2.nabl}.,0.,1.); vec4 k1=s<${Z2.nabl + 2}.&&gb<.46?krata(tKom,vec2(vUv.x*.110,vUv.y*2./${OB3}.)):vec4(9.,9.,1.,0.), k2=s<${Z2.nabl + 2}.&&gb>.28&&gb<.86?krata(tKom,vec2(vUv.x*.052,vUv.y*2./${OB3}.+.3)):vec4(9.,9.,1.,0.), k3=s<${Z2.nabl + 2}.&&gb>.72?krata(tKom,vec2(vUv.x*.085+.2,vUv.y*4./${OB3}.)):vec4(9.,9.,1.,0.); float w1=smoothstep(.44,.30,gb), w3=smoothstep(.74,.84,gb), w2=1.-w1-w3;
   float j1=smoothstep(.20,.13,length(k1.xy*vec2(1.5,.75)+par*.03)), j2=smoothstep(.22,.16,length(k2.xy+par*.07)), j3=smoothstep(.36,.29,length(k3.xy*vec2(.8,1.1)+par*.06)); vec3 c1=mix(vec3(1.,.72,.66),vec3(1.,.82,.74),fract(k1.w*7.)), c2=mix(vec3(1.,.86,.80),vec3(1.,.78,.74),fract(k2.w*5.)), c3=mix(vec3(.80,.52,.80),vec3(.70,.44,.76),fract(k3.w*5.)); c1=mix(c1,vec3(.56,.24,.44),j1*.8); c2*=.90+.2*z2.g; c2=mix(c2,vec3(.52,.24,.52)*(.7+.8*z2.g),j2*.88); c3=mix(c3,vec3(.28,.11,.42)*(.7+.8*z2.g),j3*.92);
   c1=mix(c1,c1*vec3(.62,.30,.40),smoothstep(.10,.0,k1.z)*.8); c2=mix(c2,c2*vec3(.62,.32,.44),smoothstep(.09,.0,k2.z)*.85); c3=mix(c3,c3*.5,smoothstep(.10,.0,k3.z)*.8); vec3 an=c1*w1+c2*w2+c3*w3; an*=.88+.24*zi.r;
   // tkanka \u0142\u0105czna i mi\u0119\u015Bnie: w\u0142\xF3kna; w blaszce w\u0142a\u015Bciwej limfocyty i fibroblasty
-  vec4 fa=texture2D(tWl,vUv.xy/${OB3}.*vec2(1.,2.)), fb=texture2D(tWl,vUv.yx/${OB3}.*vec2(2.,2.)+.3); float mi=max(zm,zk), h=mix(fa.b,fb.b,mi); vec2 n1=(fa.xy-.5)*2., n2=(fb.yx-.5)*2.; vec3 at=vBar*mix(.74,1.12,smoothstep(.15,.85,h))*(.82+.38*r2.r); float bw=smoothstep(${Z.wlasciwa + 2}.,${Z.wlasciwa - 2}.,s)*lu;
-  vec4 q=s>${Z.nabl - 2}.?krata(tKom,vUv.xy/${OB3}.*2.):vec4(9.,9.,1.,0.); float li=smoothstep(.36,.27,length(q.xy))*step(.66,q.w)*bw, fi=smoothstep(.22,.13,length(q.xy*vec2(.6,1.8)))*step(.35,q.w)*step(q.w,.66)*lu; at=mix(at,mix(vec3(.60,.56,.92),vec3(.26,.14,.52),smoothstep(.28,.20,length(q.xy+par*.04))),li*.9); at=mix(at,vec3(.52,.26,.50),fi*.6);
+  vec4 fa=texture2D(tWl,vUv.xy/${OB3}.*vec2(1.,2.)), fb=texture2D(tWl,vUv.yx/${OB3}.*vec2(2.,2.)+.3); float mi=max(zm,zk), h=mix(fa.b,fb.b,mi); vec2 n1=(fa.xy-.5)*2., n2=(fb.yx-.5)*2.; vec3 at=vBar*mix(.74,1.12,smoothstep(.15,.85,h))*(.82+.38*r2.r); float bw=smoothstep(${Z2.wlasciwa + 2}.,${Z2.wlasciwa - 2}.,s)*lu;
+  vec4 q=s>${Z2.nabl - 2}.?krata(tKom,vUv.xy/${OB3}.*2.):vec4(9.,9.,1.,0.); float li=smoothstep(.36,.27,length(q.xy))*step(.66,q.w)*bw, fi=smoothstep(.22,.13,length(q.xy*vec2(.6,1.8)))*step(.35,q.w)*step(q.w,.66)*lu; at=mix(at,mix(vec3(.60,.56,.92),vec3(.26,.14,.52),smoothstep(.28,.20,length(q.xy+par*.04))),li*.9); at=mix(at,vec3(.52,.26,.50),fi*.6);
   alb=mix(at,an*mix(vec3(1.),vBar,.35),zn); vec2 kn=k1.xy*vec2(.9,.4)*w1+k2.xy*.55*w2+k3.xy*.9*w3; N=normalize(N-(T*kn.x+B*kn.y)*zn-(T*q.x+B*q.y)*li*1.6+(T*mix(n1.x,n2.x,mi)+B*mix(n1.y,n2.y,mi))*.55*(1.-zn)); Nw=N; ao*=mix(mix(.72,1.,smoothstep(.15,.6,h)),mix(.80,1.,smoothstep(.0,.12,min(min(k1.z+1.-w1,k2.z+1.-w2),k3.z+1.-w3))),zn); prze=.9; mokro=mix(mix(.55,.25,mi),.9,zn);
   #ifdef LATA
   float dyt=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); float br=vMix.r; if(br>.55&&(br-.55)*2.2>dyt) discard; alb=mix(alb,vec3(.90,.50,.42)*(.85+.3*r2.r),smoothstep(.05,.6,br)*.75);
@@ -59091,7 +59600,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     podpis: "maskotka ma teraz wielko\u015B\u0107 kom\xF3rki",
     powrot: "Wyp\u0142y\u0144 ze \u015Bluzem do prze\u0142yku",
     margines: 0.36,
-    nastroje: [[0, { uMgla: "#efa596", uGlow: "#ffe0bc", uGest: 0.046, uNieboG: "#ffe0d2", uNieboD: "#93374e", uKolKlucz: "#fff2e0", uKolLat: "#ffdcb0" }], [Z.nabl + 6, { uMgla: "#eda29a", uGlow: "#ffdcc4", uGest: 0.05, uNieboG: "#ffddd0", uNieboD: "#8a304c", uKolKlucz: "#fff0e2", uKolLat: "#ffdcb0" }], [Z.wlasciwa + 6, { uMgla: "#d86c62", uGlow: "#ffc09a", uGest: 0.056, uNieboG: "#ffcabb", uNieboD: "#74203a", uKolKlucz: "#ffebd8", uKolLat: "#ffd2a6" }], [Z.miesniowa + 8, { uMgla: "#efbf9c", uGlow: "#ffdcae", uGest: 0.03, uNieboG: "#ffecd2", uNieboD: "#a04c52", uKolKlucz: "#fff6e6", uKolLat: "#ffe4b8" }], [Z.podsluz + 6, { uMgla: "#d4685c", uGlow: "#ffbf98", uGest: 0.04, uNieboG: "#ffc8b8", uNieboD: "#701c34", uKolKlucz: "#ffecd8", uKolLat: "#ffd0a2" }], [Z.okrezna + 5, { uMgla: "#eaa884", uGlow: "#ffdca4", uGest: 0.046, uNieboG: "#ffe6c6", uNieboD: "#8c3c48", uKolKlucz: "#fff4de", uKolLat: "#ffe0ac" }], [Z.splot + 5, { uMgla: "#d4685c", uGlow: "#ffbf98", uGest: 0.04, uNieboG: "#ffc8b8", uNieboD: "#701c34", uKolKlucz: "#ffecd8", uKolLat: "#ffd0a2" }], [Z.podluzna + 6, { uMgla: "#efcfa0", uGlow: "#ffe0b0", uGest: 0.03, uNieboG: "#ffe6c4", uNieboD: "#a0564e", uKolKlucz: "#fff2dc", uKolLat: "#ffeac0" }]],
+    nastroje: [[0, { uMgla: "#efa596", uGlow: "#ffe0bc", uGest: 0.046, uNieboG: "#ffe0d2", uNieboD: "#93374e", uKolKlucz: "#fff2e0", uKolLat: "#ffdcb0" }], [Z2.nabl + 6, { uMgla: "#eda29a", uGlow: "#ffdcc4", uGest: 0.05, uNieboG: "#ffddd0", uNieboD: "#8a304c", uKolKlucz: "#fff0e2", uKolLat: "#ffdcb0" }], [Z2.wlasciwa + 6, { uMgla: "#d86c62", uGlow: "#ffc09a", uGest: 0.056, uNieboG: "#ffcabb", uNieboD: "#74203a", uKolKlucz: "#ffebd8", uKolLat: "#ffd2a6" }], [Z2.miesniowa + 8, { uMgla: "#efbf9c", uGlow: "#ffdcae", uGest: 0.03, uNieboG: "#ffecd2", uNieboD: "#a04c52", uKolKlucz: "#fff6e6", uKolLat: "#ffe4b8" }], [Z2.podsluz + 6, { uMgla: "#d4685c", uGlow: "#ffbf98", uGest: 0.04, uNieboG: "#ffc8b8", uNieboD: "#701c34", uKolKlucz: "#ffecd8", uKolLat: "#ffd0a2" }], [Z2.okrezna + 5, { uMgla: "#eaa884", uGlow: "#ffdca4", uGest: 0.046, uNieboG: "#ffe6c6", uNieboD: "#8c3c48", uKolKlucz: "#fff4de", uKolLat: "#ffe0ac" }], [Z2.splot + 5, { uMgla: "#d4685c", uGlow: "#ffbf98", uGest: 0.04, uNieboG: "#ffc8b8", uNieboD: "#701c34", uKolKlucz: "#ffecd8", uKolLat: "#ffd0a2" }], [Z2.podluzna + 6, { uMgla: "#efcfa0", uGlow: "#ffe0b0", uGest: 0.03, uNieboG: "#ffe6c4", uNieboD: "#a0564e", uKolKlucz: "#fff2dc", uKolLat: "#ffeac0" }]],
     zbuduj(jak, w = {}) {
       const typ = w.miesnie ?? 0, os = [[0, 5, 0], [0, -8, 0], [1, -20, 1], [2, -34, 4], [0, -50, 7], [-3, -68, 6], [-3, -88, 2], [0, -106, 0], [3, -124, 2], [3, -140, 6], [0, -156, 7], [-2, -176, 4]], pr = [[0, 6.2], [4, 3.8], [12, 3.1], [24, 2.9], [30, 3.6], [38, 3.4], [44, 2.5], [54, 2.6], [60, 5], [72, 11], [88, 10.5], [96, 6.2], [102, 5.8], [120, 5.8], [126, 6.6], [132, 5.6], [150, 5.8], [157, 8.5], [200, 9]];
       const ru = new Rura({
@@ -59108,13 +59617,13 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           let i = 0;
           while (i < pr.length - 2 && s > pr[i + 1][0]) i++;
           const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], s)), z = L5 - s;
-          return z < 11 ? r * sqrt33(max48(4e-4, 1 - (1 - z / 11) ** 2)) : r;
+          return z < 11 ? r * sqrt34(max49(4e-4, 1 - (1 - z / 11) ** 2)) : r;
         },
         relief: (s, th) => {
-          const a = th / TAU, l = 1 - gl(Z.nabl - 1, Z.nabl + 1, s), m = okno(Z.wlasciwa, Z.miesniowa, s), k = max48(okno(Z.podsluz, Z.okrezna, s), okno(Z.splot, Z.podluzna, s)), r = max48(0, 1 - l - m - k);
+          const a = th / TAU, l = 1 - gl(Z2.nabl - 1, Z2.nabl + 1, s), m = okno(Z2.wlasciwa, Z2.miesniowa, s), k = max49(okno(Z2.podsluz, Z2.okrezna, s), okno(Z2.splot, Z2.podluzna, s)), r = max49(0, 1 - l - m - k);
           let h = l * (0.2 * komorka(s * 0.11, a * 2 + 0.5).h + 0.16 * szum(s / 5, a * 4, 4));
           if (m) {
-            const f2 = a * 11 + 0.3 * szum(s / 8, a * 5, 5), g2 = abs47(f2 - Math.round(f2)) * 2;
+            const f2 = a * 11 + 0.3 * szum(s / 8, a * 5, 5), g2 = abs48(f2 - Math.round(f2)) * 2;
             h += m * 0.42 * (1 - g2 * g2);
           }
           if (r) h += r * (0.5 * szum(s / 3, a * 7, 7) + 0.3 * szum(s / 1.4, a * 14, 14));
@@ -59125,54 +59634,54 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       ru.k.fill(1);
       for (let i = 0; i <= ru.n; i++) ru.su[i] = i * ru.ds;
       ru.margines = 0.36;
-      const L4 = ru.L, C23 = { n: barwa("#ffffff"), wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c8a8"), mm: barwa(["#c23a3c", "#c84a48", "#d8605a"][typ]), pz: barwa("#fbe0b0"), cien: barwa("#7a2b45") };
+      const L4 = ru.L, C24 = { n: barwa("#ffffff"), wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c8a8"), mm: barwa(["#c23a3c", "#c84a48", "#d8605a"][typ]), pz: barwa("#fbe0b0"), cien: barwa("#7a2b45") };
       const bar4 = (s, th, i, k, m) => {
-        const wM2 = okno(Z.wlasciwa, Z.miesniowa, s), wK = max48(okno(Z.podsluz, Z.okrezna, s), okno(Z.splot, Z.podluzna, s)), po = gl(Z.miesniowa - 2, Z.miesniowa + 4, s), pz2 = gl(Z.podluzna - 2, Z.podluzna + 4, s), g2 = cl(0.55 - i.zag * 0.8), na2 = 1 - gl(Z.nabl - 1, Z.nabl + 1, s);
+        const wM2 = okno(Z2.wlasciwa, Z2.miesniowa, s), wK = max49(okno(Z2.podsluz, Z2.okrezna, s), okno(Z2.splot, Z2.podluzna, s)), po = gl(Z2.miesniowa - 2, Z2.miesniowa + 4, s), pz2 = gl(Z2.podluzna - 2, Z2.podluzna + 4, s), g2 = cl(0.55 - i.zag * 0.8), na2 = 1 - gl(Z2.nabl - 1, Z2.nabl + 1, s);
         for (let t = 0; t < 3; t++) {
-          let c = lerp2(C23.wl[t], C23.po[t], po);
-          c = lerp2(c, C23.pz[t], pz2);
-          c = lerp2(c, C23.mi[t], wM2);
-          c = lerp2(c, C23.mm[t], wK);
-          k[t] = lerp2(lerp2(C23.cien[t], c, 0.35 + 0.65 * g2), cl(1 - i.zag * 0.5, 0.6, 1), na2);
+          let c = lerp2(C24.wl[t], C24.po[t], po);
+          c = lerp2(c, C24.pz[t], pz2);
+          c = lerp2(c, C24.mi[t], wM2);
+          c = lerp2(c, C24.mm[t], wK);
+          k[t] = lerp2(lerp2(C24.cien[t], c, 0.35 + 0.65 * g2), cl(1 - i.zag * 0.5, 0.6, 1), na2);
         }
         m[2] = 0.75;
         m[1] = cl(m[1] * lerp2(0.7, 1, gl(0, 4, s)));
       };
       const g = new Group(), O = odcinki(ru, mat3(), bar4, { gest: 0.3, ln: 104, dl: 13, jak });
       O.forEach((o) => g.add(o.me));
-      const rn = ziarno(40 + typ), G3 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs47(t - TAU * Math.round(t / TAU));
+      const rn = ziarno(40 + typ), G4 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs48(t - TAU * Math.round(t / TAU));
       for (let i = 0; i < 5; i++) {
-        const s = Z.nabl + 3 + i * 2.6, t = rn() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(s + sin48(j / 8 * PI37) * 2.4, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin48(j / 8 * PI37)));
-        G3.push({ P: o, rad: 0.32, boki: 9, seg: 26, rodz: 1, kol: barwa("#e8574f") });
+        const s = Z2.nabl + 3 + i * 2.6, t = rn() * TAU, o = [];
+        for (let j = 0; j <= 8; j++) o.push(pt(s + sin49(j / 8 * PI38) * 2.4, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin49(j / 8 * PI38)));
+        G4.push({ P: o, rad: 0.32, boki: 9, seg: 26, rodz: 1, kol: barwa("#e8574f") });
       }
       for (let i = 0; i < 14; i++) {
-        const s = lerp2(Z.nabl + 1, Z.wlasciwa, rn()), t = rn() * TAU, o = [];
-        for (let j = 0; j <= 5; j++) o.push(pt(s + (j / 5 - 0.5) * 7 * (rn() * 0.3 + 0.7), t + (j / 5 - 0.5) * 1.4, 1.05 - 0.22 * sin48(j / 5 * PI37) * (kat3(t) < 1.1 ? 0.3 : 1)));
-        G3.push({ P: o, rad: 0.08 + rn() * 0.1, boki: 6, seg: 16, rodz: 0, kol: barwa("#ffd9c8") });
+        const s = lerp2(Z2.nabl + 1, Z2.wlasciwa, rn()), t = rn() * TAU, o = [];
+        for (let j = 0; j <= 5; j++) o.push(pt(s + (j / 5 - 0.5) * 7 * (rn() * 0.3 + 0.7), t + (j / 5 - 0.5) * 1.4, 1.05 - 0.22 * sin49(j / 5 * PI38) * (kat3(t) < 1.1 ? 0.3 : 1)));
+        G4.push({ P: o, rad: 0.08 + rn() * 0.1, boki: 6, seg: 16, rodz: 0, kol: barwa("#ffd9c8") });
       }
       const gron = (s, t, r) => {
         const c = pt(s, t, 0.93), n = pt(s, t, 0.5).sub(c).normalize(), a = V6().crossVectors(n, V6(0.3, 0.8, 0.5)).normalize(), b = V6().crossVectors(n, a);
         for (let j = 0; j < 9; j++) {
           const u = j ? j / 8 * TAU : 0, d = j ? r * 1.12 : 0;
-          K3.push({ p: c.clone().addScaledVector(a, cos47(u) * d).addScaledVector(b, sin48(u) * d).addScaledVector(n, j ? -0.25 * r : 0.35 * r), r: r * lerp2(0.82, 1.02, rn()), typ: 3, dryf: 0 });
+          K3.push({ p: c.clone().addScaledVector(a, cos48(u) * d).addScaledVector(b, sin49(u) * d).addScaledVector(n, j ? -0.25 * r : 0.35 * r), r: r * lerp2(0.82, 1.02, rn()), typ: 3, dryf: 0 });
         }
         return c;
       };
       const g1 = [[64.5, 2, 1.15], [70, 1.5, 1.3], [71, 2.5, 1.35], [77, 2, 1.4], [82, 1.35, 1.2], [84, 2.6, 1.2], [68, -2.9, 1.1]].map((q) => gron(...q));
       for (let i = 0; i < 6; i++) {
         const a = g1[i], b = pt(60, 1.9, 0.84);
-        G3.push({ P: [a, a.clone().lerp(b, 0.5).add(V6(0, 0.4, 0)), b], rad: 0.42, boki: 9, seg: 18, rodz: 5, kol: barwa("#ffc9b8") });
+        G4.push({ P: [a, a.clone().lerp(b, 0.5).add(V6(0, 0.4, 0)), b], rad: 0.42, boki: 9, seg: 18, rodz: 5, kol: barwa("#ffc9b8") });
       }
       {
         const o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(Z.nabl - 2, 66, j / 8), 1.75 + 0.25 * sin48(j), lerp2(1.04, 0.86, gl(3, 7, j))));
-        G3.push({ P: o, rad: 0.62, boki: 12, seg: 50, rodz: 5, kol: barwa("#ffc4b2") });
+        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(Z2.nabl - 2, 66, j / 8), 1.75 + 0.25 * sin49(j), lerp2(1.04, 0.86, gl(3, 7, j))));
+        G4.push({ P: o, rad: 0.62, boki: 12, seg: 50, rodz: 5, kol: barwa("#ffc4b2") });
       }
       const wzdl = (a, b, t0, q, rad, kol4, rodz, f2, n = 12) => {
         const o = [];
-        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.4 * sin48(j * 0.8 + f2), q + 0.04 * sin48(j * 1.3 + f2)));
-        G3.push({ P: o, rad, boki: 13, seg: 70, rodz, kol: kol4 });
+        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.4 * sin49(j * 0.8 + f2), q + 0.04 * sin49(j * 1.3 + f2)));
+        G4.push({ P: o, rad, boki: 13, seg: 70, rodz, kol: kol4 });
       };
       wzdl(57, 97, -1.35, 0.86, 0.95, barwa("#d8332f"), 1, 0);
       wzdl(57, 97, -1.95, 0.84, 1.2, barwa("#7d4a9c"), 1, 2);
@@ -59182,22 +59691,22 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           const x = j / 6 * 2 - 1;
           o.push(pt(cl(s + x * (rn() - 0.5) * 9, 57, 95), t + x * 0.8, 1.06 - (1.06 - v) * (1 - x * x)));
         }
-        G3.push({ P: o, rad: 0.14 + rn() * 0.28, boki: 7, seg: 18, rodz: 0, kol: barwa(["#ffdcc4", "#f7c3a4", "#ffcdb4"][i % 3]) });
+        G4.push({ P: o, rad: 0.14 + rn() * 0.28, boki: 7, seg: 18, rodz: 0, kol: barwa(["#ffdcc4", "#f7c3a4", "#ffcdb4"][i % 3]) });
       }
       wzdl(60, 96, -2.75, 0.84, 0.3, barwa("#ffd76a"), 2, 1);
       for (let i = 0; i < 6; i++) K3.push({ p: pt(76 + i % 3 * 1.9 + rn(), -2.75 + (i < 3 ? 0.13 : -0.13), 0.84), r: 0.72 + rn() * 0.3, typ: 2, dryf: 0 });
       const prazk = (i) => typ == 0 || typ == 1 && i % 2 == 0, wM = (s) => 1;
       let nr2 = 0;
-      for (let s = Z.podsluz + 2.4; s < Z.okrezna - 1; s += 2.05) {
+      for (let s = Z2.podsluz + 2.4; s < Z2.okrezna - 1; s += 2.05) {
         const st3 = prazk(nr2++), n = st3 ? 1 : 3;
         for (let q = 0; q < n; q++) {
           const o = [], f2 = rn() * TAU, r_ = st3 ? 0.98 : 0.56, dz = (q - (n - 1) / 2) * 0.72;
           for (let j = 0; j <= 28; j++) {
             const t = f2 + j / 28 * TAU * 1;
-            const S_ = s + dz + 0.22 * sin48(t * 2 + s);
+            const S_ = s + dz + 0.22 * sin49(t * 2 + s);
             o.push(ru.punkt(S_, t, ru.R0(S_, t) + r_ * 0.86));
           }
-          G3.push({ P: o, rad: r_, kon: false, boki: st3 ? 11 : 8, seg: 84, rodz: st3 ? 4 : 3, kol: barwa(st3 ? "#d0453f" : "#e07a70") });
+          G4.push({ P: o, rad: r_, kon: false, boki: st3 ? 11 : 8, seg: 84, rodz: st3 ? 4 : 3, kol: barwa(st3 ? "#d0453f" : "#e07a70") });
         }
       }
       const ile = 17;
@@ -59206,10 +59715,10 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         for (let q = 0; q < n; q++) {
           const o = [];
           for (let j = 0; j <= 9; j++) {
-            const S_ = lerp2(Z.splot + 1, Z.podluzna + 1.5, j / 9), T_ = t + (q - (n - 1) / 2) * 0.17 + 0.05 * sin48(j + i);
+            const S_ = lerp2(Z2.splot + 1, Z2.podluzna + 1.5, j / 9), T_ = t + (q - (n - 1) / 2) * 0.17 + 0.05 * sin49(j + i);
             o.push(ru.punkt(S_, T_, ru.R0(S_, T_) + (st3 ? 1.02 : 0.6) * 0.84));
           }
-          G3.push({ P: o, rad: st3 ? 1.02 : 0.6, boki: st3 ? 11 : 8, seg: 46, rodz: st3 ? 4 : 3, kol: barwa(st3 ? "#cc423e" : "#dd746a") });
+          G4.push({ P: o, rad: st3 ? 1.02 : 0.6, boki: st3 ? 11 : 8, seg: 46, rodz: st3 ? 4 : 3, kol: barwa(st3 ? "#cc423e" : "#dd746a") });
         }
       }
       for (let i = 0; i < 4; i++) {
@@ -59218,25 +59727,25 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       }
       for (const q of [-1.6, 1.4]) {
         const o = [];
-        for (let j = 0; j <= 24; j++) o.push(pt(126.4 + q + 0.5 * sin48(j * 1.7), j / 24 * TAU, 0.98));
-        G3.push({ P: o, rad: 0.26, boki: 8, seg: 90, rodz: 2, kol: barwa("#ffd76a") });
+        for (let j = 0; j <= 24; j++) o.push(pt(126.4 + q + 0.5 * sin49(j * 1.7), j / 24 * TAU, 0.98));
+        G4.push({ P: o, rad: 0.26, boki: 8, seg: 90, rodz: 2, kol: barwa("#ffd76a") });
       }
       for (let i = 0; i < 24; i++) {
-        const s = lerp2(Z.podluzna + 5, L4 - 3, rn()), t = rn() * TAU;
+        const s = lerp2(Z2.podluzna + 5, L4 - 3, rn()), t = rn() * TAU;
         if (kat3(t) < 0.9 && i % 3) continue;
         K3.push({ p: pt(s, t, 1), r: lerp2(1.2, 1.9, rn()), typ: 5, dryf: 0 });
       }
       for (let i = 0; i < 18; i++) {
-        const s = lerp2(Z.podluzna + 4, L4 - 5, rn()), t = rn() * TAU, o = [];
+        const s = lerp2(Z2.podluzna + 4, L4 - 5, rn()), t = rn() * TAU, o = [];
         for (let j = 0; j <= 6; j++) {
           const x = j / 6 * 2 - 1;
-          o.push(pt(cl(s + x * (rn() - 0.5) * 8, Z.podluzna + 2, L4 - 1), t + x * 0.8, 1.06 - (kat3(t) < 1 ? 0.05 : 0.3 * rn()) * (1 - x * x)));
+          o.push(pt(cl(s + x * (rn() - 0.5) * 8, Z2.podluzna + 2, L4 - 1), t + x * 0.8, 1.06 - (kat3(t) < 1 ? 0.05 : 0.3 * rn()) * (1 - x * x)));
         }
-        G3.push({ P: o, rad: 0.12 + rn() * 0.2, boki: 7, seg: 18, rodz: 0, kol: barwa("#ffe9c8") });
+        G4.push({ P: o, rad: 0.12 + rn() * 0.2, boki: 7, seg: 18, rodz: 0, kol: barwa("#ffe9c8") });
       }
-      wzdl(Z.podluzna + 3, L4 - 2, 1.7, 0.82, 0.9, barwa("#d8332f"), 1, 1, 7);
-      wzdl(Z.podluzna + 3, L4 - 2, -1.7, 0.82, 0.55, barwa("#ffd76a"), 2, 2, 7);
-      for (let i = 0; i < 10; i++) K3.push({ p: pt(lerp2(2, Z.nabl, rn()), rn() * TAU, lerp2(0.2, 0.6, rn())), r: 0.14 + 0.12 * rn(), typ: 5, dryf: 0.4 });
+      wzdl(Z2.podluzna + 3, L4 - 2, 1.7, 0.82, 0.9, barwa("#d8332f"), 1, 1, 7);
+      wzdl(Z2.podluzna + 3, L4 - 2, -1.7, 0.82, 0.55, barwa("#ffd76a"), 2, 2, 7);
+      for (let i = 0; i < 10; i++) K3.push({ p: pt(lerp2(2, Z2.nabl, rn()), rn() * TAU, lerp2(0.2, 0.6, rn())), r: 0.14 + 0.12 * rn(), typ: 5, dryf: 0.4 });
       const gr2 = [[-9, 57], [57, 97.5], [97.5, 128.5], [128.5, 999]], sP2 = (p) => {
         let b = 0, d = 1e9;
         const c = V6();
@@ -59250,15 +59759,15 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         }
         return b;
       }, cz = gr2.map(([a, b]) => {
-        const h = new Group(), P2 = G3.filter((q) => {
+        const h = new Group(), P2 = G4.filter((q) => {
           const s = sP2(q.P[q.P.length >> 1]);
           return s >= a && s < b;
-        }), Q = K3.filter((q) => {
+        }), Q2 = K3.filter((q) => {
           const s = sP2(q.p);
           return s >= a && s < b;
         });
         if (P2.length) h.add(przewody(P2, jak));
-        if (Q.length) h.add(kule2(Q, 0, jak < 0.9 ? 2 : 3));
+        if (Q2.length) h.add(kule2(Q2, 0, jak < 0.9 ? 2 : 3));
         h.userData = { a, b };
         g.add(h);
         return h;
@@ -59267,11 +59776,11 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         const R2 = [5.9];
         while (R2[R2.length - 1] < 48) R2.push(R2[R2.length - 1] * 1.09 + 0.15);
         const M3 = Math.round(96 * jak / 4) * 4, n = R2.length, wys = (x, z) => {
-          const q = hypot37(x, z);
-          return 5 + 1.6 * exp45(-(((q - 9) / 3.4) ** 2)) - 4.6 * gl(8.5, 5.6, q) + 0.9 * szum(x / 9 + 3, z / 9 + 5) - 3.4 * gl(36, 47, q);
+          const q = hypot38(x, z);
+          return 5 + 1.6 * exp46(-(((q - 9) / 3.4) ** 2)) - 4.6 * gl(8.5, 5.6, q) + 0.9 * szum(x / 9 + 3, z / 9 + 5) - 3.4 * gl(36, 47, q);
         }, N5 = n * (M3 + 1), po = new Float32Array(3 * N5), no = new Float32Array(3 * N5), ta = new Float32Array(4 * N5), uv = new Float32Array(3 * N5), o4 = new Float32Array(4 * N5), ba = new Float32Array(4 * N5), mi = new Float32Array(4 * N5), v = V6(), ix = [];
         for (let i = 0; i < n; i++) for (let j = 0; j <= M3; j++) {
-          const a = j / M3 * TAU, q = i * (M3 + 1) + j, x = cos47(a) * R2[i], z = sin48(a) * R2[i], e2 = 0.15, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
+          const a = j / M3 * TAU, q = i * (M3 + 1) + j, x = cos48(a) * R2[i], z = sin49(a) * R2[i], e2 = 0.15, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
           po.set([x, wys(x, z), z], 3 * q);
           v.set(-dx, 1, -dz).normalize().toArray(no, 3 * q);
           v.set(1, dx, 0).normalize().toArray(ta, 4 * q);
@@ -59295,9 +59804,9 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         A("aMix", mi, 4);
         ge.setIndex(ix);
         ge.computeBoundingSphere();
-        const me = new Mesh(ge, mat3(true));
-        g.add(me);
-        g.userData.lata = me;
+        const me2 = new Mesh(ge, mat3(true));
+        g.add(me2);
+        g.userData.lata = me2;
       }
       const rysuj = (G_, S) => {
         const tu = G_.sw.id == MOD3.id && !S.przej ? G_.s : 3;
@@ -59312,14 +59821,14 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var sciana_przelyku_default = MOD3;
 
   // swiat/wnetrze-zeba.js
-  var { cos: cos48, sin: sin49, abs: abs48, max: max49, sqrt: sqrt34, PI: PI38, exp: exp46 } = Math;
+  var { cos: cos49, sin: sin50, abs: abs49, max: max50, sqrt: sqrt35, PI: PI39, exp: exp47 } = Math;
   var OB4 = 24;
-  var Z2 = { szczelina: 22, ozebna: 62, otwor: 76, kanal: 96, komora: 130, odonto: 139, prez: 146, zebina: 174, szkliwo: 210 };
-  var NAZWY3 = [[Z2.szczelina, "Szczelina dzi\u0105s\u0142owa"], [Z2.ozebna, "Oz\u0119bna"], [Z2.otwor, "Otw\xF3r wierzcho\u0142ka korzenia"], [Z2.kanal, "Kana\u0142 korzenia"], [Z2.komora, "Komora z\u0119ba: miazga"], [Z2.odonto, "Warstwa odontoblast\xF3w"], [Z2.prez, "Prez\u0119bina"], [Z2.zebina, "Z\u0119bina"], [1e9, "Szkliwo"]];
+  var Z3 = { szczelina: 22, ozebna: 62, otwor: 76, kanal: 96, komora: 130, odonto: 139, prez: 146, zebina: 174, szkliwo: 210 };
+  var NAZWY3 = [[Z3.szczelina, "Szczelina dzi\u0105s\u0142owa"], [Z3.ozebna, "Oz\u0119bna"], [Z3.otwor, "Otw\xF3r wierzcho\u0142ka korzenia"], [Z3.kanal, "Kana\u0142 korzenia"], [Z3.komora, "Komora z\u0119ba: miazga"], [Z3.odonto, "Warstwa odontoblast\xF3w"], [Z3.prez, "Prez\u0119bina"], [Z3.zebina, "Z\u0119bina"], [1e9, "Szkliwo"]];
   var ok = (a, b, s, e2 = 2) => gl(a - e2, a + e2, s) * gl(b + e2, b - e2, s);
   var mat4 = () => materialSciany({ obwod: OB4, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() }, tWl: { value: kafle.wlokna() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom,tWl; float ok(float a,float b,float s){ return smoothstep(a-2.,a+2.,s)*smoothstep(b+2.,b-2.,s); } float los(float x){ return fract(sin(x*12.9898)*43758.5453); }", tresc: `
   float dyt=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if(vUv.z<4.*dyt) discard; float s=vUv.z, dol=smoothstep(-.15,.15,cos(vTh)), sw=0.; vec4 zi=texture2D(tRozne,vUv.xy*.11), z2=texture2D(tRozne,vUv.xy*.37); vec3 Vt=vec3(dot(V,T),dot(V,B),max(dot(V,N),.35)); vec2 par=Vt.xy/Vt.z; par*=min(1.,1.1/max(length(par),.01));
-  float zA=1.-smoothstep(${Z2.szczelina - 2}.,${Z2.szczelina + 2}.,s), zB=ok(${Z2.szczelina}.,${Z2.ozebna}.,s), zC=ok(${Z2.ozebna}.,${Z2.otwor}.,s), zM=ok(${Z2.otwor}.,${Z2.kanal + 6}.,s), zE=ok(${Z2.kanal + 6}.,${Z2.komora}.,s), zO=ok(${Z2.komora}.,${Z2.odonto}.,s), zP=ok(${Z2.odonto}.,${Z2.prez}.,s), zD=ok(${Z2.prez}.,${Z2.zebina}.,s), zS=smoothstep(${Z2.zebina - 2}.,${Z2.zebina + 2}.,s);
+  float zA=1.-smoothstep(${Z3.szczelina - 2}.,${Z3.szczelina + 2}.,s), zB=ok(${Z3.szczelina}.,${Z3.ozebna}.,s), zC=ok(${Z3.ozebna}.,${Z3.otwor}.,s), zM=ok(${Z3.otwor}.,${Z3.kanal + 6}.,s), zE=ok(${Z3.kanal + 6}.,${Z3.komora}.,s), zO=ok(${Z3.komora}.,${Z3.odonto}.,s), zP=ok(${Z3.odonto}.,${Z3.prez}.,s), zD=ok(${Z3.prez}.,${Z3.zebina}.,s), zS=smoothstep(${Z3.zebina - 2}.,${Z3.zebina + 2}.,s);
   // kom\xF3rki nab\u0142onka szczeliny (strona dzi\u0105s\u0142a)
   vec4 k=zA<.001?vec4(9.,9.,1.,0.):krata(tKom,vec2(vUv.x*.060,vUv.y*2./${OB4}.)); vec3 kn=mix(vec3(1.,.70,.64),vec3(1.,.82,.76),fract(k.w*7.3)); kn=mix(kn,vec3(.56,.26,.48),smoothstep(.20,.14,length(k.xy+par*.06))*.8); kn=mix(kn,kn*vec3(.62,.30,.38),smoothstep(.09,.0,k.z)*.75);
   // szkliwo: r\xF3wnoleg\u0142e pryzmaty z pr\u0105\u017Ckami poprzecznymi, w pasmach skr\u0119cone
@@ -59330,7 +59839,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   vec4 m=zM<.001?vec4(9.,9.,1.,0.):krata(tKom,vec2(vUv.x*.036,vUv.y*3./${OB4}.)); float am=atan(m.y,m.x), rm=length(m.xy); float gw=smoothstep(.06,.0,rm-.11-.20*pow(abs(sin(am*2.5+m.w*9.)),6.)), jm=smoothstep(.11,.08,rm); vec4 wl=texture2D(tWl,vUv.xy/${OB4}.*vec2(1.,2.)); vec3 mi=mix(vec3(.96,.62,.62),vec3(1.,.76,.72),wl.b)*(.84+.28*zi.r); mi=mix(mi,vec3(.86,.44,.56),gw*.7); mi=mix(mi,vec3(.44,.18,.46),jm*.85);
   // odontoblasty: od strony komory palisada (podstawy kom\xF3rek), mi\u0119dzy nimi \u2013 wysokie kom\xF3rki wzd\u0142u\u017C drogi
   vec4 o=zE<.001?vec4(9.,9.,1.,0.):krata(tKom,vec2(vUv.x*.085,vUv.y*5./${OB4}.)); vec3 oe=mix(vec3(.96,.62,.66),vec3(.90,.52,.62),fract(o.w*5.)); oe=mix(oe,vec3(.36,.15,.46)*(.7+.8*z2.g),smoothstep(.34,.27,length(o.xy+par*.08))*.92); oe=mix(oe,oe*.5,smoothstep(.11,.0,o.z)*.8);
-  float uo=(vTh/${TAU.toFixed(5)}+.5)*14.+.5*sin(s*.3), no=floor(uo), fo=fract(uo)-.5; vec3 ow=mix(vec3(.96,.60,.64),vec3(1.,.72,.70),los(mod(no,14.)+2.))*(.86+.26*zi.r); float dj=length(vec2((s-${Z2.komora + 2.5}-1.4*los(mod(no,14.)))/1.9,(fo-par.y*.03)/.30)); ow=mix(ow,vec3(.36,.15,.46)*(.7+.8*z2.g),smoothstep(1.05,.88,dj)*.92); ow=mix(ow,ow*vec3(.5,.24,.32),smoothstep(.40,.5,abs(fo))*.85);
+  float uo=(vTh/${TAU.toFixed(5)}+.5)*14.+.5*sin(s*.3), no=floor(uo), fo=fract(uo)-.5; vec3 ow=mix(vec3(.96,.60,.64),vec3(1.,.72,.70),los(mod(no,14.)+2.))*(.86+.26*zi.r); float dj=length(vec2((s-${Z3.komora + 2.5}-1.4*los(mod(no,14.)))/1.9,(fo-par.y*.03)/.30)); ow=mix(ow,vec3(.36,.15,.46)*(.7+.8*z2.g),smoothstep(1.05,.88,dj)*.92); ow=mix(ow,ow*vec3(.5,.24,.32),smoothstep(.40,.5,abs(fo))*.85);
   // z\u0119bina: kanaliki wzd\u0142u\u017C drogi i ich wyloty; prez\u0119bina bledsza, bez zwapnienia
   float ut=(vTh/${TAU.toFixed(5)}+.5)*34.+.7*sin(s*.10+vTh), ft=abs(fract(ut)-.5), nt=los(mod(floor(ut),34.)); vec4 w3=zD<.001?vec4(9.,9.,1.,0.):krata(tKom,vec2(vUv.x*.045+.3,vUv.y*4./${OB4}.)); float pr=smoothstep(.13,.09,length(w3.xy)), ob=smoothstep(.22,.18,length(w3.xy))*(1.-pr); vec3 zb=mix(vec3(.98,.78,.46),vec3(1.,.88,.62),zi.r); zb*=.90+.16*z2.r; zb=mix(zb,vec3(.70,.40,.20),smoothstep(.16,.06,ft)*.62); zb=mix(zb,vec3(1.,.94,.78),ob*.7); zb=mix(zb,vec3(.40,.16,.12),pr*.9); float pl=exp(-pow((fract(s*.03-uCzas*.22+nt)-.5)*12.,2.))*smoothstep(.16,.06,ft); sw+=pl*zD*.5; vec3 pz=mix(vec3(1.,.80,.76),vec3(1.,.90,.86),wl.b); pz=mix(pz,vec3(.90,.52,.54),smoothstep(.14,.05,ft)*.6);
   vec3 a0=mix(sz,kn,dol); alb=a0*zA+kc*(zB+zC)+mi*zM+oe*zE+ow*zO+pz*zP+zb*zD+sz*zS; alb*=vBar; 
@@ -59343,7 +59852,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
     podpis: "maskotka ma teraz wielko\u015B\u0107 kom\xF3rki",
     powrot: "Wyjd\u017A z z\u0119ba",
     margines: 0.34,
-    nastroje: [[0, { uMgla: "#eeb2a4", uGlow: "#ffe6cc", uGest: 0.046, uNieboG: "#ffe6dc", uNieboD: "#9a4a58", uKolKlucz: "#fff4e6", uKolLat: "#ffe4c4" }], [Z2.szczelina + 4, { uMgla: "#e8b088", uGlow: "#ffd8a4", uGest: 0.038, uNieboG: "#ffe4c8", uNieboD: "#8e4a48", uKolKlucz: "#fff2dc", uKolLat: "#ffdfae" }], [Z2.otwor + 4, { uMgla: "#e08c86", uGlow: "#ffd0b4", uGest: 0.036, uNieboG: "#ffd6cc", uNieboD: "#86304a", uKolKlucz: "#fff0e0", uKolLat: "#ffdab0" }], [Z2.odonto + 5, { uMgla: "#e8b46c", uGlow: "#ffdc9a", uGest: 0.044, uNieboG: "#ffe8c0", uNieboD: "#965430", uKolKlucz: "#fff4dc", uKolLat: "#ffe2a4" }], [Z2.zebina + 5, { uMgla: "#b9c8dc", uGlow: "#d8e4f8", uGest: 0.038, uNieboG: "#eef4ff", uNieboD: "#6c7c9c", uKolKlucz: "#ffffff", uKolLat: "#fff2dc" }]],
+    nastroje: [[0, { uMgla: "#eeb2a4", uGlow: "#ffe6cc", uGest: 0.046, uNieboG: "#ffe6dc", uNieboD: "#9a4a58", uKolKlucz: "#fff4e6", uKolLat: "#ffe4c4" }], [Z3.szczelina + 4, { uMgla: "#e8b088", uGlow: "#ffd8a4", uGest: 0.038, uNieboG: "#ffe4c8", uNieboD: "#8e4a48", uKolKlucz: "#fff2dc", uKolLat: "#ffdfae" }], [Z3.otwor + 4, { uMgla: "#e08c86", uGlow: "#ffd0b4", uGest: 0.036, uNieboG: "#ffd6cc", uNieboD: "#86304a", uKolKlucz: "#fff0e0", uKolLat: "#ffdab0" }], [Z3.odonto + 5, { uMgla: "#e8b46c", uGlow: "#ffdc9a", uGest: 0.044, uNieboG: "#ffe8c0", uNieboD: "#965430", uKolKlucz: "#fff4dc", uKolLat: "#ffe2a4" }], [Z3.zebina + 5, { uMgla: "#b9c8dc", uGlow: "#d8e4f8", uGest: 0.038, uNieboG: "#eef4ff", uNieboD: "#6c7c9c", uKolKlucz: "#ffffff", uKolLat: "#fff2dc" }]],
     zbuduj(jak) {
       const os = [[0, 5, 0], [0, -8, 0], [0, -24, 1], [1, -44, 4], [2, -62, 3], [6, -76, -2], [18, -84, -6], [32, -80, -6], [44, -68, -4], [52, -52, -2], [58, -36, 0], [64, -20, 0], [72, -4, 2], [82, 10, 4], [89, 17, 4]], pr = [[0, 5.5], [6, 4.4], [20, 4.2], [28, 8.4], [54, 8.8], [62, 5], [68, 2.7], [74, 2.9], [80, 4.4], [94, 5.2], [105, 12.5], [115, 12.5], [123, 9], [130, 5.4], [136, 3], [144, 2.5], [152, 3.4], [172, 3.8], [182, 5.2], [260, 6]];
       const ru = new Rura({
@@ -59360,18 +59869,18 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           let i = 0;
           while (i < pr.length - 2 && s > pr[i + 1][0]) i++;
           const r = lerp2(pr[i][1], pr[i + 1][1], gl(pr[i][0], pr[i + 1][0], s)), z = L5 - s;
-          return z < 8 ? r * sqrt34(max49(4e-4, 1 - (1 - z / 8) ** 2)) : r;
+          return z < 8 ? r * sqrt35(max50(4e-4, 1 - (1 - z / 8) ** 2)) : r;
         },
-        przekroj: (s, th) => 1 + 0.55 * sin49(th) ** 2 * gl(26, 16, s) - 0.25 * cos48(th) ** 2 * ok(26, 58, s, 5),
+        przekroj: (s, th) => 1 + 0.55 * sin50(th) ** 2 * gl(26, 16, s) - 0.25 * cos49(th) ** 2 * ok(26, 58, s, 5),
         relief: (s, th) => {
           const a = th / TAU;
           let h = 0;
-          const zS = gl(Z2.zebina - 2, Z2.zebina + 2, s), zO = ok(Z2.komora, Z2.odonto, s);
-          h += 0.35 * szum(s / 5, a * 6, 6) * (1 - zS) + 0.18 * szum(s / 1.7, a * 14, 14) * ok(Z2.szczelina, Z2.kanal, s, 4);
-          const u = (a + 0.5) * 40 + 1.1 * sin49(s * 0.13) + 0.35 * sin49(s * 0.41 + th * 2), f2 = u - Math.floor(u) - 0.5;
-          h += zS * 0.3 * cos48(f2 * PI38);
-          const uo = (a + 0.5) * 14 + 0.5 * sin49(s * 0.3), fo = uo - Math.floor(uo) - 0.5;
-          h += zO * 0.42 * cos48(fo * PI38);
+          const zS = gl(Z3.zebina - 2, Z3.zebina + 2, s), zO = ok(Z3.komora, Z3.odonto, s);
+          h += 0.35 * szum(s / 5, a * 6, 6) * (1 - zS) + 0.18 * szum(s / 1.7, a * 14, 14) * ok(Z3.szczelina, Z3.kanal, s, 4);
+          const u = (a + 0.5) * 40 + 1.1 * sin50(s * 0.13) + 0.35 * sin50(s * 0.41 + th * 2), f2 = u - Math.floor(u) - 0.5;
+          h += zS * 0.3 * cos49(f2 * PI39);
+          const uo = (a + 0.5) * 14 + 0.5 * sin50(s * 0.3), fo = uo - Math.floor(uo) - 0.5;
+          h += zO * 0.42 * cos49(fo * PI39);
           return h * gl(0, 2, s);
         }
       });
@@ -59385,10 +59894,10 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         m[1] = cl(m[1] * lerp2(0.7, 1, gl(0, 5, s)));
       }, { gest: 0.29, ln: 120, dl: 13, jak });
       O.forEach((o) => g.add(o.me));
-      const rn = ziarno(64), G3 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs48(t - TAU * Math.round(t / TAU));
+      const rn = ziarno(64), G4 = [], K3 = [], pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), kat3 = (t) => abs49(t - TAU * Math.round(t / TAU));
       for (let i = 0; i < 64 * jak; i++) {
-        const s = lerp2(Z2.szczelina + 3, Z2.ozebna - 4, rn()), x = (rn() < 0.5 ? -1 : 1) * lerp2(0.55, 1.25, rn()), a = pt(cl(s + 3.5, 24, 62), x, 1.05), b = pt(cl(s - 3.5, 22, 60), PI38 - x * lerp2(0.6, 1.1, rn()), 1.05), c = a.clone().lerp(b, 0.5).add(V6(rn() - 0.5, rn() - 0.5, rn() - 0.5));
-        G3.push({ P: [a, a.clone().lerp(c, 0.5), c, c.clone().lerp(b, 0.5), b], rad: 0.1 + 0.2 * rn(), boki: 7, seg: 18, rodz: 0, kol: barwa(["#ffe6d4", "#f9d0b4", "#ffdcc4"][i % 3]) });
+        const s = lerp2(Z3.szczelina + 3, Z3.ozebna - 4, rn()), x = (rn() < 0.5 ? -1 : 1) * lerp2(0.55, 1.25, rn()), a = pt(cl(s + 3.5, 24, 62), x, 1.05), b = pt(cl(s - 3.5, 22, 60), PI39 - x * lerp2(0.6, 1.1, rn()), 1.05), c = a.clone().lerp(b, 0.5).add(V6(rn() - 0.5, rn() - 0.5, rn() - 0.5));
+        G4.push({ P: [a, a.clone().lerp(c, 0.5), c, c.clone().lerp(b, 0.5), b], rad: 0.1 + 0.2 * rn(), boki: 7, seg: 18, rodz: 0, kol: barwa(["#ffe6d4", "#f9d0b4", "#ffdcc4"][i % 3]) });
       }
       for (let i = 0; i < 26; i++) {
         const s = lerp2(26, 58, rn()), t = rn() * TAU;
@@ -59397,8 +59906,8 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       }
       const wzdl = (a, b, t0, q, rad, kol4, rodz, f2, n = 16) => {
         const o = [];
-        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.35 * sin49(j * 0.8 + f2), q + 0.03 * sin49(j * 1.3 + f2)));
-        G3.push({ P: o, rad, boki: 12, seg: 90, rodz, kol: barwa(kol4) });
+        for (let j = 0; j <= n; j++) o.push(pt(lerp2(a, b, j / n), t0 + 0.35 * sin50(j * 0.8 + f2), q + 0.03 * sin50(j * 1.3 + f2)));
+        G4.push({ P: o, rad, boki: 12, seg: 90, rodz, kol: barwa(kol4) });
       };
       wzdl(52, 126, 1.75, 0.8, 0.62, "#d8332f", 1, 0);
       wzdl(52, 124, 2.35, 0.8, 0.72, "#7d4a9c", 1, 2);
@@ -59406,20 +59915,20 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       wzdl(30, 60, 2.6, 0.86, 0.55, "#d8332f", 1, 3, 9);
       for (let i = 0; i < 13; i++) {
         const t = i / 13 * TAU + rn() * 0.3, s0 = lerp2(100, 112, rn()), o = [], n = i % 3 == 0;
-        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(s0, 128, j / 8), t + 0.5 * sin49(j * 0.7 + i), lerp2(0.8, 0.97, j / 8)));
+        for (let j = 0; j <= 8; j++) o.push(pt(lerp2(s0, 128, j / 8), t + 0.5 * sin50(j * 0.7 + i), lerp2(0.8, 0.97, j / 8)));
         if (kat3(t) < 0.5) continue;
-        G3.push({ P: o, rad: n ? 0.16 : 0.28, boki: 8, seg: 34, rodz: n ? 2 : 1, kol: barwa(n ? "#ffd76a" : "#e0504a") });
+        G4.push({ P: o, rad: n ? 0.16 : 0.28, boki: 8, seg: 34, rodz: n ? 2 : 1, kol: barwa(n ? "#ffd76a" : "#e0504a") });
       }
       for (let i = 0; i < 44 * jak; i++) K3.push({ p: pt(lerp2(84, 124, rn()), rn() * TAU, lerp2(0.45, 0.92, rn())), r: lerp2(0.35, 0.6, rn()), typ: i % 5 ? 1 : 0, spl: 0.7, dryf: 0.25 });
       for (let i = 0; i < 9; i++) {
         const t = 1 + i / 9 * 4.6, o = [];
         const k = lerp2(158, 172, rn());
-        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z2.odonto - 3, k, j / 9), t + 0.1 * sin49(j + i), 0.93));
-        G3.push({ P: o, rad: 0.17, boki: 7, seg: 44, rodz: 0, kol: barwa("#ff9d94") });
+        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z3.odonto - 3, k, j / 9), t + 0.1 * sin50(j + i), 0.93));
+        G4.push({ P: o, rad: 0.17, boki: 7, seg: 44, rodz: 0, kol: barwa("#ff9d94") });
         if (i % 4 == 1) {
           const q = [];
-          for (let j = 0; j <= 8; j++) q.push(pt(lerp2(126, 153, j / 8), t + 0.16 + 0.12 * sin49(j * 1.2), 0.91));
-          G3.push({ P: q, rad: 0.1, boki: 6, seg: 40, rodz: 2, kol: barwa("#ffd76a") });
+          for (let j = 0; j <= 8; j++) q.push(pt(lerp2(126, 153, j / 8), t + 0.16 + 0.12 * sin50(j * 1.2), 0.91));
+          G4.push({ P: q, rad: 0.1, boki: 6, seg: 40, rodz: 2, kol: barwa("#ffd76a") });
         }
       }
       const gr2 = [[-9, 66], [66, 999]], cz = gr2.map(([a, b]) => {
@@ -59434,15 +59943,15 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
             }
           }
           return z;
-        }, h = new Group(), P2 = G3.filter((q) => {
+        }, h = new Group(), P2 = G4.filter((q) => {
           const s = sP2(q.P[q.P.length >> 1]);
           return s >= a && s < b;
-        }), Q = K3.filter((q) => {
+        }), Q2 = K3.filter((q) => {
           const s = sP2(q.p);
           return s >= a && s < b;
         });
         if (P2.length) h.add(przewody(P2, jak));
-        if (Q.length) h.add(kule2(Q, 0, jak < 0.9 ? 1 : 2));
+        if (Q2.length) h.add(kule2(Q2, 0, jak < 0.9 ? 1 : 2));
         h.userData = { a, b };
         g.add(h);
         return h;
@@ -59462,7 +59971,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var usta_mikro_default = { "kubek-smakowy": kubek_smakowy_default, "krypta-migdalka": krypta_migdalka_default, "sciana-przelyku": sciana_przelyku_default, "wnetrze-zeba": wnetrze_zeba_default };
 
   // swiat/krypta-jelitowa.js
-  var { sin: sin50, cos: cos49, exp: exp47, max: max50, min: min45, abs: abs49, PI: PI39, sqrt: sqrt35 } = Math;
+  var { sin: sin51, cos: cos50, exp: exp48, max: max51, min: min46, abs: abs50, PI: PI40, sqrt: sqrt36 } = Math;
   var KAF3 = 18;
   var TYPY3 = `
  // enterocyt: wysoka kom\xF3rka wch\u0142aniaj\u0105ca, j\u0105dro przy podstawie, na szczycie r\u0105bek szczoteczkowy
@@ -59486,20 +59995,20 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       const g = new Group(), os = [];
       for (let i = 0; i <= 26; i++) {
         const t = i / 26 * 66;
-        os.push([1.6 * sin50(t / 12) * gl(6, 24, t), -t - 2.55, 2.4 * sin50(t / 16 + 0.5) * gl(8, 26, t)]);
+        os.push([1.6 * sin51(t / 12) * gl(6, 24, t), -t - 2.55, 2.4 * sin51(t / 16 + 0.5) * gl(8, 26, t)]);
       }
       const ru = ruraMikro({ id: "krypta-jelitowa", os, kafel: KAF3, r: [[0, 4.42], [2.5, 4.1], [8, 3.7], [18, 3.15], [40, 2.95], [50, 3.2], [58, 3.9], [66, 3.7]], kopula: 4, relief: (s, th) => {
         const id = komId(s, th, KAF3), pan2 = s > 50;
         return wyp(s, th, KAF3, pan2 ? 0.72 : id > 0.8 ? 0.62 : 0.44) * gl(0, 3, s) - 0.12;
       } });
-      const mat6 = materialKom({ typy: TYPY3, kafel: KAF3, obwod: KAF3, koncowka: ru.koncowka }), me = siatki(ru, mat6, 5, 0.24, 100, null, jak);
-      me.forEach((m) => g.add(m));
-      const r = ziarno(3), D = [[0, 0, 4.7]], K3 = [[-34, 24, 15.5, 116], [27, 34, 16.5, 128], [44, -15, 15, 108], [2, -47, 16, 122], [-46, -20, 14.5, 104], [-8, 62, 15, 112], [66, 26, 15, 118], [-72, 26, 15, 110], [44, -60, 15, 116], [-38, -62, 15, 120]];
-      for (let i = 0; i < 900 && D.length < 22; i++) {
-        const a = r() * TAU, q = sqrt35(r()) * 74, x = cos49(a) * q, z2 = sin50(a) * q;
-        if (D.every((d) => Math.hypot(d[0] - x, d[1] - z2) > 15) && K3.every((k) => Math.hypot(k[0] - x, k[1] - z2) > k[2] + 6.5)) D.push([x, z2, 3.7 + r() * 1.1]);
+      const mat6 = materialKom({ typy: TYPY3, kafel: KAF3, obwod: KAF3, koncowka: ru.koncowka }), me2 = siatki(ru, mat6, 5, 0.24, 100, null, jak);
+      me2.forEach((m) => g.add(m));
+      const r = ziarno(3), D2 = [[0, 0, 4.7]], K3 = [[-34, 24, 15.5, 116], [27, 34, 16.5, 128], [44, -15, 15, 108], [2, -47, 16, 122], [-46, -20, 14.5, 104], [-8, 62, 15, 112], [66, 26, 15, 118], [-72, 26, 15, 110], [44, -60, 15, 116], [-38, -62, 15, 120]];
+      for (let i = 0; i < 900 && D2.length < 22; i++) {
+        const a = r() * TAU, q = sqrt36(r()) * 74, x = cos50(a) * q, z2 = sin51(a) * q;
+        if (D2.every((d) => Math.hypot(d[0] - x, d[1] - z2) > 15) && K3.every((k) => Math.hypot(k[0] - x, k[1] - z2) > k[2] + 6.5)) D2.push([x, z2, 3.7 + r() * 1.1]);
       }
-      const la = lata({ D, kol: K3, R: 104, jak, typy: TYPY3, sTyp: 4, brzeg: brzeg(w), zanik: [66, 96] });
+      const la = lata({ D: D2, kol: K3, R: 104, jak, typy: TYPY3, sTyp: 4, brzeg: brzeg(w), zanik: [66, 96] });
       g.add(la);
       const kub = srodki(ru, KAF3, (s, id) => id > 0.8 && s > 3 && s < 48), kr5 = krople(ru, kub.slice(0, 26), { r: 0.46, T: 7.5, odplyw: 11 });
       g.add(kr5);
@@ -59508,10 +60017,10 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       const B2 = Array.from({ length: 7 }, (_, i) => ({ t: "bakteria", p: V3(), r: 0.22, sp: [1.9, 1, 1], f: r() * TAU, s: 47 + r() * 12, th: r() * TAU, q: 0.25 + r() * 0.35 })), ba = kule(B2, { szcz: 2 });
       ba.frustumCulled = false;
       g.add(ba);
-      const M3 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), p = V3(), z = V3();
+      const M3 = new Matrix4(), Q2 = new Quaternion(), E2 = new Euler(), p = V3(), z = V3();
       const lim = [];
       for (let i = 0; i < 26; i++) {
-        const s = 8 + r() * 34, th = r() * TAU - PI39;
+        const s = 8 + r() * 34, th = r() * TAU - PI40;
         lim.push({ t: "limfocyt", p: ru.punkt(s, th, ru.R0(s, th) + 0.3), r: 0.52 });
       }
       g.add(kule(lim, { szcz: 2 }));
@@ -59525,18 +60034,18 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         mat: mat6,
         zapis: [{ s: 6, th: 0 }, { s: 42, th: 0 }],
         groza: [{ typ: "panetha", s: 56, th: 0, r: 7 }, { typ: "iga", s: 24, th: 0, r: 3 }],
-        rysuj(G3, S, e2) {
-          la.visible = G3.sw.glowny || !!S.przej || G3.s < 24;
+        rysuj(G4, S, e2) {
+          la.visible = G4.sw.glowny || !!S.przej || G4.s < 24;
           la.dal(e2.kw / 8e-3, w.kolor, [1, 0.46, 0.42]);
           const t = S.t;
           kr5.rusz(t);
           zi.rusz(t);
           B2.forEach((b, i) => {
-            const zy = 0.5 + 0.5 * sin50(t * 0.5 + b.f), s = b.s + 2.5 * sin50(t * 0.23 + b.f), R2 = ru.promien(cl(s, 0, ru.L - 2)) * b.q;
+            const zy = 0.5 + 0.5 * sin51(t * 0.5 + b.f), s = b.s + 2.5 * sin51(t * 0.23 + b.f), R2 = ru.promien(cl(s, 0, ru.L - 2)) * b.q;
             ru.punkt(cl(s, 1, ru.L - 2), b.th + t * 0.12, R2, p);
-            Q.setFromEuler(E2.set(t * 0.6 + b.f, t * 0.4, 0));
+            Q2.setFromEuler(E2.set(t * 0.6 + b.f, t * 0.4, 0));
             const e3 = b.r * gl(0.02, 0.2, zy);
-            M3.compose(p, Q, z.set(e3 * 1.9, e3, e3));
+            M3.compose(p, Q2, z.set(e3 * 1.9, e3, e3));
             ba.setMatrixAt(i, M3);
           });
           ba.instanceMatrix.needsUpdate = true;
@@ -59546,7 +60055,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   };
 
   // swiat/kosmek-wnetrze.js
-  var { sin: sin51, cos: cos50, exp: exp48, max: max51, min: min46, abs: abs50, PI: PI40, sqrt: sqrt36, hypot: hypot38, pow: pow24 } = Math;
+  var { sin: sin52, cos: cos51, exp: exp49, max: max52, min: min47, abs: abs51, PI: PI41, sqrt: sqrt37, hypot: hypot39, pow: pow25 } = Math;
   var KAF4 = 18;
   var mn2 = (s) => s < 11 ? 2 : 4;
   var TYPY4 = `q.k=vec3(1.,.62,.52); q.j=vec3(.52,.17,.50); q.z=vec3(1.,.90,.80); q.gj=.10; q.rj=.44; q.zi=.35; q.sw=.26; if(id>.82){ q.k=vec3(.93,.72,.92); q.z=vec3(1.); q.rj=.30; q.j=vec3(.40,.18,.55); q.zi=.8; q.sw=.34; } if(id>.10&&id<.14){ q.k=vec3(1.,.68,.24); q.z=vec3(1.,.36,.10); q.zi=1.; q.sw=.30; }`;
@@ -59562,82 +60071,82 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       const g = new Group(), H2 = (w.wys || 1.18) / this.jedn, os = [], L02 = H2 * 0.8;
       for (let i = 0; i <= 28; i++) {
         const t = i / 28 * L02;
-        os.push([2.6 * sin51(t / 24) * gl(10, 40, t), -t - 2.2, 2.4 * sin51(t / 31 + 0.4) * gl(10, 40, t)]);
+        os.push([2.6 * sin52(t / 24) * gl(10, 40, t), -t - 2.2, 2.4 * sin52(t / 31 + 0.4) * gl(10, 40, t)]);
       }
       const ru = ruraMikro({ id: "kosmek-wnetrze", os, kafel: KAF4, r: [[0, 4.4], [3, 3.5], [8, 4.4], [18, 8.6], [40, 10.6], [80, 11.4], [118, 12.4]], kopula: 13, margines: 0.5, relief: (s, th) => wyp(s, th, KAF4, 0.42, mn2(s)) * gl(1, 6, s) + 0.8 * szum(s / 9, th / TAU * 5, 5) * gl(8, 20, s) - 0.1 }), L4 = ru.L, r = ziarno(8), pt = (s, th, q2) => ru.punkt(s, th, ru.promien(s) * q2);
-      const mat6 = materialKom({ typy: TYPY4, kafel: KAF4, obwod: KAF4, koncowka: ru.koncowka, mnoz: "vUv.z<11.?2.:4.", tresc2: `vec4 wb=texture2D(tWl,vUv.xy*vec2(.045,.07)), wc=texture2D(tWl,vUv.yx*vec2(.05,.05)+.4); float si=max(smoothstep(.42,.75,wb.b),smoothstep(.45,.78,wc.b))*.55; alb=mix(alb,vec3(1.,.86,.76),si*.55); sw*=1.-si*.5;`, funkcje: "uniform sampler2D tWl;", zmienne: { tWl: { value: kafle.wlokna() } } }), me = siatki(ru, mat6, 5, 0.42, 112, null, jak);
-      me.forEach((m) => g.add(m));
+      const mat6 = materialKom({ typy: TYPY4, kafel: KAF4, obwod: KAF4, koncowka: ru.koncowka, mnoz: "vUv.z<11.?2.:4.", tresc2: `vec4 wb=texture2D(tWl,vUv.xy*vec2(.045,.07)), wc=texture2D(tWl,vUv.yx*vec2(.05,.05)+.4); float si=max(smoothstep(.42,.75,wb.b),smoothstep(.45,.78,wc.b))*.55; alb=mix(alb,vec3(1.,.86,.76),si*.55); sw*=1.-si*.5;`, funkcje: "uniform sampler2D tWl;", zmienne: { tWl: { value: kafle.wlokna() } } }), me2 = siatki(ru, mat6, 5, 0.42, 112, null, jak);
+      me2.forEach((m) => g.add(m));
       const zew = new Group(), R1 = 23, pr = (t) => {
-        const y = -H2 + H2 * (t < 0.82 ? t / 0.82 * 0.9 : 0.9 + 0.1 * sin51((t - 0.82) / 0.18 * PI40 / 2)), k = t < 0.82 ? 1 + 0.34 * exp48(-t * 9) + 0.035 * sin51(t * 25) : lerp2(4.42 / R1, 1, max51(0, cos50((t - 0.82) / 0.18 * PI40 / 2)) ** 0.75);
+        const y = -H2 + H2 * (t < 0.82 ? t / 0.82 * 0.9 : 0.9 + 0.1 * sin52((t - 0.82) / 0.18 * PI41 / 2)), k = t < 0.82 ? 1 + 0.34 * exp49(-t * 9) + 0.035 * sin52(t * 25) : lerp2(4.42 / R1, 1, max52(0, cos51((t - 0.82) / 0.18 * PI41 / 2)) ** 0.75);
         return [R1 * k, y + 1 * gl(0.86, 0.95, t) - 3.6 * gl(0.955, 1, t)];
       };
       const kaf0 = 18, mz = materialKom({ lata: true, typy: "s=4.;" + TYPY3, kafel: kaf0, zanik: [1e5, 2e5] });
       zew.add(kosmekZKomorek(0, 0, pr, 0.82, kaf0, mz, { boki: Math.round(60 * jak), pietra: Math.round(60 * jak), kom, cien: (t, y) => lerp2(0.55, 1, gl(-H2, -H2 * 0.6, y)) }));
       zew.add(wieze([[-62, 20, 21, -8], [48, 46, 22, 6], [62, -30, 20, -16], [-22, -66, 22, 2], [-50, -58, 19, -26], [8, 78, 21, -4], [-84, -24, 20, -14], [92, 14, 21, 4], [22, -96, 20, -8], [-54, 84, 22, 2]].map(([x, z2, r2, h]) => [x, z2, r2, h, -H2 - 4]), mz, kaf0, jak));
       g.add(zew);
-      const G3 = new Rurki(jak), ml = [];
+      const G4 = new Rurki(jak), ml = [];
       for (let i = 0; i <= 12; i++) {
         const s = lerp2(17, L4 - 1, i / 12);
-        ml.push(ru.xy(s, 1 * sin51(s / 21), ru.promien(s) * 0.3 + 0.8 * sin51(s / 17)));
+        ml.push(ru.xy(s, 1 * sin52(s / 21), ru.promien(s) * 0.3 + 0.8 * sin52(s / 17)));
       }
-      G3.dodaj(ml, 2.5, 3, "#f7edc9", { boki: 20, seg: 70, f: (t) => t < 0.06 ? sqrt36(max51(0.02, 1 - (1 - t / 0.06) ** 2)) : 1 + 0.08 * sin51(t * 40) });
+      G4.dodaj(ml, 2.5, 3, "#f7edc9", { boki: 20, seg: 70, f: (t) => t < 0.06 ? sqrt37(max52(0.02, 1 - (1 - t / 0.06) ** 2)) : 1 + 0.08 * sin52(t * 40) });
       const wzd = (th, q2, rad, k, rodz, s0 = 12, fz = 0) => {
         const o = [];
         for (let i = 0; i <= 14; i++) {
           const s = lerp2(s0, L4 - 1.5, i / 14);
-          o.push(pt(s, th + 0.22 * sin51(s / 13 + fz), q2 + 0.03 * sin51(s / 6 + fz)));
+          o.push(pt(s, th + 0.22 * sin52(s / 13 + fz), q2 + 0.03 * sin52(s / 6 + fz)));
         }
-        G3.dodaj(o, rad, rodz, k, { boki: 12, seg: 80 });
+        G4.dodaj(o, rad, rodz, k, { boki: 12, seg: 80 });
       };
       wzd(1.95, 0.8, 0.95, "#e23a34", 1, 10);
       wzd(-1.95, 0.8, 1.15, "#93519e", 1, 10, 2);
       for (let i = 0; i < 9; i++) {
         const s = 14 + i * (L4 - 26) / 9 + r() * 3, o = [];
-        const a = 1.95 + 0.22 * sin51(s / 13), b = TAU - 1.95 + 0.22 * sin51(s / 13 + 2);
+        const a = 1.95 + 0.22 * sin52(s / 13), b = TAU - 1.95 + 0.22 * sin52(s / 13 + 2);
         for (let j = 0; j <= 9; j++) {
           const t = j / 9;
-          o.push(pt(cl(s + 4.5 * sin51(t * PI40 * 2 + i), 6, L4 - 2), lerp2(a, b, t), 0.93 + 0.02 * sin51(j * 2)));
+          o.push(pt(cl(s + 4.5 * sin52(t * PI41 * 2 + i), 6, L4 - 2), lerp2(a, b, t), 0.93 + 0.02 * sin52(j * 2)));
         }
-        G3.dodaj(o, 0.52, 1, i % 2 ? "#e4564c" : "#d8527a", { boki: 9, seg: 34 });
+        G4.dodaj(o, 0.52, 1, i % 2 ? "#e4564c" : "#d8527a", { boki: 9, seg: 34 });
         const u = [];
         for (let j = 0; j <= 9; j++) {
           const t = j / 9;
-          u.push(pt(cl(s + 5 + 4 * sin51(t * PI40 * 2 + i * 2), 6, L4 - 2), lerp2(1.95, -1.95, t), j == 0 || j == 9 ? 0.84 : 0.985));
+          u.push(pt(cl(s + 5 + 4 * sin52(t * PI41 * 2 + i * 2), 6, L4 - 2), lerp2(1.95, -1.95, t), j == 0 || j == 9 ? 0.84 : 0.985));
         }
-        G3.dodaj(u, 0.42, 1, i % 2 ? "#d8527a" : "#e4564c", { boki: 8, seg: 34 });
+        G4.dodaj(u, 0.42, 1, i % 2 ? "#d8527a" : "#e4564c", { boki: 8, seg: 34 });
       }
       for (let i = 0; i < 16; i++) {
         const th = [0.95, -0.95, 2.6, -2.6][i % 4] + (r() - 0.5) * 0.3, s0 = 14 + (i >> 2) * (L4 - 40) / 4 + r() * 5, o = [];
-        for (let j = 0; j <= 6; j++) o.push(pt(cl(s0 + j * 5.4, 8, L4 - 2), th + 0.05 * sin51(j + i), 0.72 + 0.03 * sin51(j * 1.3 + i)));
-        G3.dodaj(o, 0.62, 4, "#e8706a", { boki: 9, seg: 26, f: (t) => 0.12 + pow24(sin51(PI40 * t), 0.8) });
+        for (let j = 0; j <= 6; j++) o.push(pt(cl(s0 + j * 5.4, 8, L4 - 2), th + 0.05 * sin52(j + i), 0.72 + 0.03 * sin52(j * 1.3 + i)));
+        G4.dodaj(o, 0.62, 4, "#e8706a", { boki: 9, seg: 26, f: (t) => 0.12 + pow25(sin52(PI41 * t), 0.8) });
       }
       const ner = [];
-      for (let i = 0; i <= 12; i++) ner.push(pt(lerp2(16, L4 - 2, i / 12), -0.55 + 0.3 * sin51(i), 0.93));
-      G3.dodaj(ner, 0.2, 2, "#ffd76a", { boki: 7, seg: 60 });
+      for (let i = 0; i <= 12; i++) ner.push(pt(lerp2(16, L4 - 2, i / 12), -0.55 + 0.3 * sin52(i), 0.93));
+      G4.dodaj(ner, 0.2, 2, "#ffd76a", { boki: 7, seg: 60 });
       for (let i = 0; i < 26; i++) {
         const s = 14 + r() * (L4 - 24), t = r() * TAU, o = [], d = (r() - 0.5) * 9, sz = 0.5 + r() * 0.8;
         for (let j = 0; j <= 5; j++) {
           const x = j / 5 * 2 - 1;
-          o.push(pt(cl(s + x * d, 5, L4 - 2), t + x * sz, 1.02 - (0.12 + 0.25 * gl(1.1, 2, abs50(t - PI40) < 1.6 ? 2 : 1) * r()) * (1 - x * x)));
+          o.push(pt(cl(s + x * d, 5, L4 - 2), t + x * sz, 1.02 - (0.12 + 0.25 * gl(1.1, 2, abs51(t - PI41) < 1.6 ? 2 : 1) * r()) * (1 - x * x)));
         }
-        G3.dodaj(o, 0.07 + r() * 0.08, 0, ["#ffe6d2", "#f7cdb4"][i % 2], { boki: 5, seg: 14 });
+        G4.dodaj(o, 0.07 + r() * 0.08, 0, ["#ffe6d2", "#f7cdb4"][i % 2], { boki: 5, seg: 14 });
       }
       const skurcz = { value: 0 };
-      g.add(G3.siatka({ skurcz }));
+      g.add(G4.siatka({ skurcz }));
       const K3 = [], T = ["limfocyt", "limfocyt", "plazmatyczna", "plazmatyczna", "fibroblast", "makrofag"];
       for (let i = 0; i < 46; i++) {
-        const t = T[i % 6], s = 12 + r() * (L4 - 18), th = r() * TAU - PI40, rr = { limfocyt: 0.55, plazmatyczna: 0.85, fibroblast: 0.7, makrofag: 1.25 }[t];
+        const t = T[i % 6], s = 12 + r() * (L4 - 18), th = r() * TAU - PI41, rr = { limfocyt: 0.55, plazmatyczna: 0.85, fibroblast: 0.7, makrofag: 1.25 }[t];
         K3.push({ t, p: ru.punkt(s, th, ru.R0(s, th) - rr * 0.55), r: rr, sp: t == "fibroblast" ? [2.1, 0.55, 0.7] : t == "plazmatyczna" ? [1.25, 0.9, 0.9] : t == "makrofag" ? [1.1, 0.85, 1] : null });
       }
       for (let i = 0; i < 9; i++) {
         const a = r() * TAU, q2 = 5 + r() * 10;
-        K3.push({ t: "limfoblast", inne: { c: "#ffb9a4", j: "#8c4a94", rj: 0.42 }, p: V3(cos50(a) * q2, 2.5 + r() * 11, sin51(a) * q2), r: 0.8 + r() * 0.3, sp: [1, 1.35, 1] });
+        K3.push({ t: "limfoblast", inne: { c: "#ffb9a4", j: "#8c4a94", rj: 0.42 }, p: V3(cos51(a) * q2, 2.5 + r() * 11, sin52(a) * q2), r: 0.8 + r() * 0.3, sp: [1, 1.35, 1] });
       }
       g.add(kule(K3, { szcz: 3 }));
-      const C23 = Array.from({ length: jak < 0.9 ? 46 : 70 }, () => ({ t: "chylomikron", p: V3(), r: 0.16 + r() * 0.14, s: 16 + r() * (L4 - 52), th: r() * TAU, f: r(), v: 0.8 + r() * 0.5 })), ch = kule(C23, { szcz: 2, po: "c+=a*.35;" });
+      const C24 = Array.from({ length: jak < 0.9 ? 46 : 70 }, () => ({ t: "chylomikron", p: V3(), r: 0.16 + r() * 0.14, s: 16 + r() * (L4 - 52), th: r() * TAU, f: r(), v: 0.8 + r() * 0.5 })), ch = kule(C24, { szcz: 2, po: "c+=a*.35;" });
       ch.frustumCulled = false;
       g.add(ch);
-      const mk = new CatmullRomCurve3(ml), M3 = new Matrix4(), Q = new Quaternion(), p = V3(), q = V3(), z = V3();
+      const mk = new CatmullRomCurve3(ml), M3 = new Matrix4(), Q2 = new Quaternion(), p = V3(), q = V3(), z = V3();
       return {
         ru,
         g,
@@ -59655,22 +60164,22 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           zew.visible = G_.sw.glowny || !!S.przej;
           mz.uniforms.uDal.value.set(1, 0.46, 0.42, gl(9, 48, e2.kw / 8e-3) * 0.96);
           const t = S.t, tl = S.t % 5.2, pom = gl(0.2, 1.2, tl);
-          C23.forEach((c, i) => {
+          C24.forEach((c, i) => {
             const f2 = (t * 0.055 * c.v + c.f) % 1, sL = (c.s - 17) / (L4 - 18);
             if (f2 < 0.55) {
               const e4 = gl(0, 0.55, f2);
               ru.punkt(c.s, c.th, ru.promien(c.s) * 1, p);
               mk.getPoint(cl(sL), q);
               p.lerp(q, e4 * 0.97);
-              p.x += 0.5 * sin51(t + c.f * 40) * (1 - e4);
+              p.x += 0.5 * sin52(t + c.f * 40) * (1 - e4);
             } else {
               const e4 = (f2 - 0.55) / 0.45;
               mk.getPoint(cl(sL + e4 * e4 * 0.8), p);
-              p.x += 0.9 * sin51(c.f * 60);
-              p.z += 0.9 * cos50(c.f * 60);
+              p.x += 0.9 * sin52(c.f * 60);
+              p.z += 0.9 * cos51(c.f * 60);
             }
             const e3 = c.r * gl(0, 0.06, f2) * gl(1, 0.95, f2);
-            M3.compose(p, Q, z.set(e3, e3, e3));
+            M3.compose(p, Q2, z.set(e3, e3, e3));
             ch.setMatrixAt(i, M3);
           });
           ch.instanceMatrix.needsUpdate = true;
@@ -59680,7 +60189,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   };
 
   // swiat/grudka-chlonna.js
-  var { sin: sin52, cos: cos51, exp: exp49, max: max52, min: min47, abs: abs51, PI: PI41, sqrt: sqrt37, hypot: hypot39, pow: pow25 } = Math;
+  var { sin: sin53, cos: cos52, exp: exp50, max: max53, min: min48, abs: abs52, PI: PI42, sqrt: sqrt38, hypot: hypot40, pow: pow26 } = Math;
   var KAF5 = 12;
   var mn3 = (s) => s < 15 ? 2 : s < 49 ? 2 : 5;
   var TNAB2 = `q.k=vec3(1.,.70,.62); q.j=vec3(.48,.18,.52); q.z=vec3(1.,.90,.82); q.gj=.7; q.rj=.36; q.zi=.35; q.rs=.8; q.sw=.09; if(id>.93){ q.ku=1.; } if(id>.55&&id<.70){ q.rs=0.; q.k=vec3(1.,.84,.66); q.z=vec3(1.,.95,.86); q.gj=.8; q.rj=.30; q.sw=.16; }`;
@@ -59700,9 +60209,9 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       const g = new Group(), os = [];
       for (let i = 0; i <= 26; i++) {
         const t = i / 26 * 88;
-        os.push([1.8 * sin52(t / 15) * gl(12, 30, t), -t - 2.2, 2.6 * sin52(t / 19 + 0.5) * gl(12, 30, t)]);
+        os.push([1.8 * sin53(t / 15) * gl(12, 30, t), -t - 2.2, 2.6 * sin53(t / 19 + 0.5) * gl(12, 30, t)]);
       }
-      const ru = ruraMikro({ id: "grudka-chlonna", os, kafel: KAF5, r: [[0, 4.42], [4, 3.7], [9, 5.6], [14, 3.4], [18, 2.7], [26, 3.2], [42, 3.8], [56, 9.6], [78, 10.4], [88, 9]], kopula: 11, margines: 0.4, relief: (s, th) => s < 15 ? 0.22 * sin52(th * 7 + s) * gl(0, 2, s) * gl(7, 4, s) + 0.25 * szum(s / 2.4, th / TAU * 6, 6) : wyp(s, th, KAF5, 0.45, mn3(s)) + 0.5 * gl(46, 56, s) * szum(s / 7, th / TAU * 6, 6) }), L4 = ru.L, r = ziarno(21), pt = (s, th, q) => ru.punkt(s, th, ru.promien(s) * q);
+      const ru = ruraMikro({ id: "grudka-chlonna", os, kafel: KAF5, r: [[0, 4.42], [4, 3.7], [9, 5.6], [14, 3.4], [18, 2.7], [26, 3.2], [42, 3.8], [56, 9.6], [78, 10.4], [88, 9]], kopula: 11, margines: 0.4, relief: (s, th) => s < 15 ? 0.22 * sin53(th * 7 + s) * gl(0, 2, s) * gl(7, 4, s) + 0.25 * szum(s / 2.4, th / TAU * 6, 6) : wyp(s, th, KAF5, 0.45, mn3(s)) + 0.5 * gl(46, 56, s) * szum(s / 7, th / TAU * 6, 6) }), L4 = ru.L, r = ziarno(21), pt = (s, th, q) => ru.punkt(s, th, ru.promien(s) * q);
       const mat6 = materialKom({ typy: TYPY5, kafel: KAF5, obwod: KAF5, koncowka: ru.koncowka, mnoz: "vUv.z<49.?2.:5." });
       siatki(ru, mat6, 5, 0.27, 108, null, jak).forEach((m) => g.add(m));
       const la = lata({ D: [[0, 0, 4.7]], R: 53, jak, typy: TNAB2, brzeg: brzeg(w, [1, 0.82, 0.74]), kopula: 1 / 380, fal: 0.6 });
@@ -59712,9 +60221,9 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         const a = i / 54 * TAU * 3 + r() * 0.2, q = 5.9 + i % 4 * 0.85 + r() * 0.3, o = [];
         for (let j = 0; j <= 3; j++) {
           const b = a + (j / 3 - 0.5) * 0.24;
-          o.push(V3(cos51(b) * q, la.wys(cos51(b) * q, sin52(b) * q) + 0.06, sin52(b) * q));
+          o.push(V3(cos52(b) * q, la.wys(cos52(b) * q, sin53(b) * q) + 0.06, sin53(b) * q));
         }
-        F3.dodaj(o, 0.15 + r() * 0.05, 0, "#ffd2b8", { boki: 6, seg: 8, f: (t) => 0.35 + 0.65 * sin52(PI41 * t) });
+        F3.dodaj(o, 0.15 + r() * 0.05, 0, "#ffd2b8", { boki: 6, seg: 8, f: (t) => 0.35 + 0.65 * sin53(PI42 * t) });
       }
       const fm = F3.siatka();
       g.add(fm);
@@ -59730,23 +60239,23 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       }
       for (let i = 0; i < 7; i++) dod2("makrofag", lerp2(52, L4 - 8, r()), 1.2 + r() * 3.9, 1.7 + r() * 0.5, 0.8, { sp: [1.15, 0.9, 1], inne: { zi: 1 } });
       g.add(kule(K3, { szcz: 2 }));
-      const G3 = new Rurki(jak);
+      const G4 = new Rurki(jak);
       for (const [s, th, q] of [[58, 2.5, 0.55], [66, -2.2, 0.6], [73, 2.9, 0.5], [60, -1.3, 0.8]]) {
         const c = pt(s, th, q);
         for (let i = 0; i < 8; i++) {
-          const a = r() * TAU, b = r() * PI41 - PI41 / 2, d = V3(cos51(a) * cos51(b), sin52(b), sin52(a) * cos51(b)), l = 2.6 + r() * 2.6, o = [];
+          const a = r() * TAU, b = r() * PI42 - PI42 / 2, d = V3(cos52(a) * cos52(b), sin53(b), sin53(a) * cos52(b)), l = 2.6 + r() * 2.6, o = [];
           for (let j = 0; j <= 4; j++) o.push(c.clone().addScaledVector(d, l * j / 4).add(V3((r() - 0.5) * 0.5 * j / 2, (r() - 0.5) * 0.5 * j / 2, (r() - 0.5) * 0.5 * j / 2)));
-          G3.dodaj(o, 0.3, 0, "#ffe0ea", { boki: 6, seg: 12, f: (t) => 1.1 - t * 0.95 });
+          G4.dodaj(o, 0.3, 0, "#ffe0ea", { boki: 6, seg: 12, f: (t) => 1.1 - t * 0.95 });
         }
       }
       const ve = [];
-      for (let i = 0; i <= 10; i++) ve.push(pt(lerp2(46, L4 - 1, i / 10), 1.45 + 0.2 * sin52(i), 0.93));
-      G3.dodaj(ve, 1.15, 1, "#b8528f", { boki: 14, seg: 60 });
-      g.add(G3.siatka());
+      for (let i = 0; i <= 10; i++) ve.push(pt(lerp2(46, L4 - 1, i / 10), 1.45 + 0.2 * sin53(i), 0.93));
+      G4.dodaj(ve, 1.15, 1, "#b8528f", { boki: 14, seg: 60 });
+      g.add(G4.siatka());
       const B2 = Array.from({ length: 9 }, () => ({ t: "bakteria", p: V3(), r: 0.2, f: r(), a: r() * TAU })), ba = kule(B2, { szcz: 2 });
       ba.frustumCulled = false;
       g.add(ba);
-      const M3 = new Matrix4(), Q = new Quaternion(), p = V3(), z = V3(), E2 = new Euler();
+      const M3 = new Matrix4(), Q2 = new Quaternion(), p = V3(), z = V3(), E2 = new Euler();
       return {
         ru,
         g,
@@ -59760,16 +60269,16 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
           la.dal(e2.kw / 8e-3, w.kolor);
           const t = S.t;
           B2.forEach((b, i) => {
-            const f2 = (t * 0.06 + b.f) % 1, s = lerp2(-6, 10.5, f2), q = s < 0 ? lerp2(3.2, 2.2, (s + 6) / 6) : 1.8 + 0.9 * sin52(t * 0.3 + b.a);
+            const f2 = (t * 0.06 + b.f) % 1, s = lerp2(-6, 10.5, f2), q = s < 0 ? lerp2(3.2, 2.2, (s + 6) / 6) : 1.8 + 0.9 * sin53(t * 0.3 + b.a);
             if (s < 0) {
               ru.v3(ru.C, 0, p);
-              p.x += cos51(b.a) * q;
-              p.z += sin52(b.a) * q;
+              p.x += cos52(b.a) * q;
+              p.z += sin53(b.a) * q;
               p.y -= s;
             } else ru.punkt(s, b.a, q, p);
-            Q.setFromEuler(E2.set(t * 0.7 + b.a, t * 0.5, b.a));
+            Q2.setFromEuler(E2.set(t * 0.7 + b.a, t * 0.5, b.a));
             const e3 = b.r * gl(0, 0.1, f2) * gl(1, 0.9, f2);
-            M3.compose(p, Q, z.set(e3 * 2, e3, e3));
+            M3.compose(p, Q2, z.set(e3 * 2, e3, e3));
             ba.setMatrixAt(i, M3);
           });
           ba.instanceMatrix.needsUpdate = true;
@@ -59779,7 +60288,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   };
 
   // swiat/krypta-okreznicy.js
-  var { sin: sin53, cos: cos52, PI: PI42, hypot: hypot40, sqrt: sqrt38 } = Math;
+  var { sin: sin54, cos: cos53, PI: PI43, hypot: hypot41, sqrt: sqrt39 } = Math;
   var KAF6 = 18;
   var TYPY6 = `
  q.k=vec3(1.,.66,.60); q.j=vec3(.46,.16,.50); q.z=vec3(1.,.90,.84); q.gj=.72; q.rj=.36; q.zi=.35; q.rs=.45; q.szp=.9; q.sw=.09;                 // kolonocyt: nieregularne mikrokosmki, szerokie szczeliny z wod\u0105
@@ -59800,28 +60309,28 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
       const g = new Group(), os = [];
       for (let i = 0; i <= 26; i++) {
         const t = i / 26 * 72;
-        os.push([0.7 * sin53(t / 19), -t - 2.55, 0.8 * sin53(t / 23 + 0.5) * gl(8, 26, t)]);
+        os.push([0.7 * sin54(t / 19), -t - 2.55, 0.8 * sin54(t / 23 + 0.5) * gl(8, 26, t)]);
       }
       const ru = ruraMikro({ id: "krypta-okreznicy", os, kafel: KAF6, r: [[0, 4.42], [3, 3.9], [8, 3.55], [40, 3.35], [60, 3.6], [72, 3.5]], kopula: 3.8, relief: (s, th) => wyp(s, th, KAF6, komId(s, th, KAF6) > 0.4 && s < 44 ? 0.6 : 0.42) * gl(0, 3, s) - 0.12 }), mat6 = materialKom({ typy: TYPY6, kafel: KAF6, obwod: KAF6, koncowka: ru.koncowka });
       siatki(ru, mat6, 5, 0.24, 100, null, jak).forEach((m) => g.add(m));
-      const r = ziarno(5), D = [[0, 0, 4.7]];
+      const r = ziarno(5), D2 = [[0, 0, 4.7]];
       for (let i = -5; i <= 5; i++) for (let j = -5; j <= 5; j++) {
         if (!i && !j) continue;
         const x = (i + (j & 1) * 0.5) * 14.6 + (r() - 0.5) * 2.4, z = j * 12.8 + (r() - 0.5) * 2.4;
-        if (hypot40(x, z) < 49) D.push([x, z, 4 + r() * 0.7]);
+        if (hypot41(x, z) < 49) D2.push([x, z, 4 + r() * 0.7]);
       }
-      const la = lata({ D, R: 64, jak, typy: TYPY6, sTyp: 4, brzeg: brzeg(w), fal: 0.5, gleb: 8.5 });
+      const la = lata({ D: D2, R: 64, jak, typy: TYPY6, sTyp: 4, brzeg: brzeg(w), fal: 0.5, gleb: 8.5 });
       g.add(la);
       const kr5 = krople(ru, srodki(ru, KAF6, (s, id) => id > 0.52 && s > 3 && s < 43).filter((x, i) => i % 2 == 0).slice(0, 44), { r: 0.52, T: 6.5, odplyw: 13 });
       g.add(kr5);
       const lim = [];
       for (let i = 0; i < 16; i++) {
-        const s = 6 + r() * 50, th = r() * TAU - PI42;
+        const s = 6 + r() * 50, th = r() * TAU - PI43;
         lim.push({ t: "limfocyt", p: ru.punkt(s, th, ru.R0(s, th) + 0.3), r: 0.52 });
       }
       g.add(kule(lim, { szcz: 2 }));
-      return { ru, g, mat: mat6, kraina: (s) => ({ n: s < 44 ? "Gruczo\u0142 jelitowy okr\u0119\u017Cnicy" : "Dno gruczo\u0142u okr\u0119\u017Cnicy", k: this }), karty: [{ karta: "k-d-gruczoly", s: 7, th: -0.8 }, { karta: "k-d-kolonocyt", s: 19, th: 0.8 }, { karta: "k-d-kubkowe", s: 32, th: -0.8 }, { karta: "k-d-macierzyste", s: 50, th: 0.8 }], wejscia: [{ id: "w-glab", n: "w g\u0142\u0105b \u015Bciany", s: 61.5, th: 0.15, cel: "sciana-jelita", wariant: "grube", przycisk: "Przeci\u015Bnij si\u0119 w g\u0142\u0105b \u015Bciany", zasieg: 3.6 }], zapis: [{ s: 6, th: 0 }], groza: [{ typ: "iga", s: 28, th: 0, r: 3 }], rysuj(G3, S, e2) {
-        la.visible = G3.sw.glowny || !!S.przej || G3.s < 26;
+      return { ru, g, mat: mat6, kraina: (s) => ({ n: s < 44 ? "Gruczo\u0142 jelitowy okr\u0119\u017Cnicy" : "Dno gruczo\u0142u okr\u0119\u017Cnicy", k: this }), karty: [{ karta: "k-d-gruczoly", s: 7, th: -0.8 }, { karta: "k-d-kolonocyt", s: 19, th: 0.8 }, { karta: "k-d-kubkowe", s: 32, th: -0.8 }, { karta: "k-d-macierzyste", s: 50, th: 0.8 }], wejscia: [{ id: "w-glab", n: "w g\u0142\u0105b \u015Bciany", s: 61.5, th: 0.15, cel: "sciana-jelita", wariant: "grube", przycisk: "Przeci\u015Bnij si\u0119 w g\u0142\u0105b \u015Bciany", zasieg: 3.6 }], zapis: [{ s: 6, th: 0 }], groza: [{ typ: "iga", s: 28, th: 0, r: 3 }], rysuj(G4, S, e2) {
+        la.visible = G4.sw.glowny || !!S.przej || G4.s < 26;
         la.dal(e2.kw / 8e-3, w.kolor);
         kr5.rusz(S.t);
       } };
@@ -59829,68 +60338,68 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   };
 
   // swiat/sciana-jelita.js
-  var { sin: sin54, cos: cos53, exp: exp50, max: max53, min: min48, abs: abs52, PI: PI43, sqrt: sqrt39, hypot: hypot41, pow: pow26, floor: floor23 } = Math;
+  var { sin: sin55, cos: cos54, exp: exp51, max: max54, min: min49, abs: abs53, PI: PI44, sqrt: sqrt40, hypot: hypot42, pow: pow27, floor: floor24 } = Math;
   var OB5 = 24;
   var STREFY2 = { mm: 14, pod: 30, ok: 74, au: 102, pl: 122, sur: 148 };
-  var Z3 = STREFY2;
+  var Z4 = STREFY2;
   var L0 = 176;
   var st = (a, b, s) => gl(a - 2, a + 2, s) * gl(b + 2, b - 2, s);
-  var zMM = (s) => st(Z3.mm, Z3.pod - 1, s);
-  var zPO = (s) => st(Z3.pod, Z3.ok, s);
-  var zOK = (s) => st(Z3.ok, Z3.au, s);
-  var zAU = (s) => st(Z3.au, Z3.pl, s);
-  var zPL = (s) => st(Z3.pl, Z3.sur, s);
-  var zSU = (s) => gl(Z3.sur - 2, Z3.sur + 3, s);
-  var C20 = { wl: barwa("#f8bcaa"), mm: barwa("#e07a70"), po: barwa("#fbd3b2"), ok: barwa("#e2675f"), au: barwa("#f9c79c"), pl: barwa("#d95a5c"), su: barwa("#ffe9da"), cien: barwa("#7a2b45") };
+  var zMM = (s) => st(Z4.mm, Z4.pod - 1, s);
+  var zPO = (s) => st(Z4.pod, Z4.ok, s);
+  var zOK = (s) => st(Z4.ok, Z4.au, s);
+  var zAU = (s) => st(Z4.au, Z4.pl, s);
+  var zPL = (s) => st(Z4.pl, Z4.sur, s);
+  var zSU = (s) => gl(Z4.sur - 2, Z4.sur + 3, s);
+  var C21 = { wl: barwa("#f8bcaa"), mm: barwa("#e07a70"), po: barwa("#fbd3b2"), ok: barwa("#e2675f"), au: barwa("#f9c79c"), pl: barwa("#d95a5c"), su: barwa("#ffe9da"), cien: barwa("#7a2b45") };
   var sciana_jelita_default = {
     id: "sciana-jelita",
     n: "\u015Aciana jelita",
     podpis: "maskotka ma teraz wielko\u015B\u0107 krwinki",
-    nastroje: [[0, { uMgla: "#ef9f9a", uGlow: "#ffdcc4", uGest: 0.055, uNieboG: "#ffe0d4", uNieboD: "#8a2f4c", uKolKlucz: "#fff0e2", uKolLat: "#ffdcb0" }], [Z3.mm + 3, { uMgla: "#d8766c", uGlow: "#ffbe98", uGest: 0.058, uNieboG: "#ffcdbc", uNieboD: "#76233a", uKolKlucz: "#ffe9d6", uKolLat: "#ffcfa0" }], [Z3.pod + 5, { uMgla: "#f5cba6", uGlow: "#fff2d2", uGest: 0.03, uNieboG: "#ffeed4", uNieboD: "#a0525a", uKolKlucz: "#fff6e4", uKolLat: "#ffe4ba" }], [Z3.ok + 4, { uMgla: "#d56a64", uGlow: "#ffbc9a", uGest: 0.046, uNieboG: "#ffcfc0", uNieboD: "#701f38", uKolKlucz: "#ffecdc", uKolLat: "#ffd0a4" }], [Z3.au + 4, { uMgla: "#f2bd8c", uGlow: "#ffeab8", uGest: 0.038, uNieboG: "#ffe8c8", uNieboD: "#964a50", uKolKlucz: "#fff4dc", uKolLat: "#ffe0a8" }], [Z3.pl + 4, { uMgla: "#d0605e", uGlow: "#ffb896", uGest: 0.046, uNieboG: "#ffc9ba", uNieboD: "#6c1d38", uKolKlucz: "#ffeadb", uKolLat: "#ffcc9e" }], [Z3.sur + 4, { uMgla: "#fbd2bf", uGlow: "#fff0da", uGest: 0.028, uNieboG: "#ffe2d4", uNieboD: "#b8707c", uKolKlucz: "#f6dfd0", uKolLat: "#f8d8b8" }]],
+    nastroje: [[0, { uMgla: "#ef9f9a", uGlow: "#ffdcc4", uGest: 0.055, uNieboG: "#ffe0d4", uNieboD: "#8a2f4c", uKolKlucz: "#fff0e2", uKolLat: "#ffdcb0" }], [Z4.mm + 3, { uMgla: "#d8766c", uGlow: "#ffbe98", uGest: 0.058, uNieboG: "#ffcdbc", uNieboD: "#76233a", uKolKlucz: "#ffe9d6", uKolLat: "#ffcfa0" }], [Z4.pod + 5, { uMgla: "#f5cba6", uGlow: "#fff2d2", uGest: 0.03, uNieboG: "#ffeed4", uNieboD: "#a0525a", uKolKlucz: "#fff6e4", uKolLat: "#ffe4ba" }], [Z4.ok + 4, { uMgla: "#d56a64", uGlow: "#ffbc9a", uGest: 0.046, uNieboG: "#ffcfc0", uNieboD: "#701f38", uKolKlucz: "#ffecdc", uKolLat: "#ffd0a4" }], [Z4.au + 4, { uMgla: "#f2bd8c", uGlow: "#ffeab8", uGest: 0.038, uNieboG: "#ffe8c8", uNieboD: "#964a50", uKolKlucz: "#fff4dc", uKolLat: "#ffe0a8" }], [Z4.pl + 4, { uMgla: "#d0605e", uGlow: "#ffb896", uGest: 0.046, uNieboG: "#ffc9ba", uNieboD: "#6c1d38", uKolKlucz: "#ffeadb", uKolLat: "#ffcc9e" }], [Z4.sur + 4, { uMgla: "#fbd2bf", uGlow: "#fff0da", uGest: 0.028, uNieboG: "#ffe2d4", uNieboD: "#b8707c", uKolKlucz: "#f6dfd0", uKolLat: "#f8d8b8" }]],
     zbuduj(jak, w, rodzic) {
       const gr2 = rodzic.ru, grube = w.wariant == "grube", zol = w.wariant == "zoladek", R2 = gr2.R0(w.s, w.th), a = gr2.punkt(w.s, w.th, R2 + 0.05), kier = gr2.punkt(w.s, w.th, R2 + 1).sub(gr2.punkt(w.s, w.th, R2)), T = gr2.v3(gr2.T, w.s), q = V3(), os = [a.toArray()], p = a.clone();
       for (let i = 1; i <= 40; i++) {
         const t = i / 40;
-        q.copy(kier).multiplyScalar(lerp2(1, 0.25, gl(0, 0.25, t))).addScaledVector(T, lerp2(0.35, 1, gl(0, 0.25, t))).add(V3(0.42 * sin54(t * 9), 0, 0.38 * sin54(t * 7 + 1)).multiplyScalar(gl(0.05, 0.3, t))).normalize();
+        q.copy(kier).multiplyScalar(lerp2(1, 0.25, gl(0, 0.25, t))).addScaledVector(T, lerp2(0.35, 1, gl(0, 0.25, t))).add(V3(0.42 * sin55(t * 9), 0, 0.38 * sin55(t * 7 + 1)).multiplyScalar(gl(0.05, 0.3, t))).normalize();
         p.addScaledVector(q, L0 / 40);
         os.push(p.toArray());
       }
-      const pech = grube ? 1.15 : 1, ru = ruraMikro({ id: "sciana-jelita", os, gora: gr2.v3(gr2.U, w.s).toArray(), krok: 0.25, kafel: OB5, r: [[0, 1.35], [3, 2.4], [9, 3.3], [Z3.mm, 2.3], [Z3.pod - 2, 2.3], [Z3.pod + 10, 7.6], [Z3.ok - 9, 8], [Z3.ok + 2, 3.5], [Z3.au - 3, 3.7], [Z3.au + 7, 7.2], [Z3.pl - 6, 7], [Z3.pl + 2, 3.6 * pech], [Z3.sur - 2, 3.8 * pech], [Z3.sur + 12, 10], [L0, 10]], kopula: 13, margines: 0.42, relief: (s, th) => {
-        const x = th / TAU, m = zMM(s), po = max53(zPO(s), zAU(s)), ok2 = zOK(s), pl = zPL(s), su = zSU(s), lu = max53(0, 1 - max53(m, po, ok2, pl, su));
+      const pech = grube ? 1.15 : 1, ru = ruraMikro({ id: "sciana-jelita", os, gora: gr2.v3(gr2.U, w.s).toArray(), krok: 0.25, kafel: OB5, r: [[0, 1.35], [3, 2.4], [9, 3.3], [Z4.mm, 2.3], [Z4.pod - 2, 2.3], [Z4.pod + 10, 7.6], [Z4.ok - 9, 8], [Z4.ok + 2, 3.5], [Z4.au - 3, 3.7], [Z4.au + 7, 7.2], [Z4.pl - 6, 7], [Z4.pl + 2, 3.6 * pech], [Z4.sur - 2, 3.8 * pech], [Z4.sur + 12, 10], [L0, 10]], kopula: 13, margines: 0.42, relief: (s, th) => {
+        const x = th / TAU, m = zMM(s), po = max54(zPO(s), zAU(s)), ok2 = zOK(s), pl = zPL(s), su = zSU(s), lu = max54(0, 1 - max54(m, po, ok2, pl, su));
         let h = 0;
         if (lu > 0) h += lu * (0.55 * szum(s / 2.6, x * 7, 7) + 0.28 * szum(s / 1.1, x * 16, 16));
         if (m > 0) {
-          const f2 = s * 0.62 + 0.45 * szum(s / 5, x * 5, 5), g2 = abs52(f2 - Math.round(f2)) * 2;
+          const f2 = s * 0.62 + 0.45 * szum(s / 5, x * 5, 5), g2 = abs53(f2 - Math.round(f2)) * 2;
           h += m * 0.42 * (1 - g2 * g2);
         }
-        if (po > 0) h += po * (0.95 * szum(s / 9, x * 6, 6) + 0.55 * (1 - abs52(szum(s / 22 + 3, x * 13 + s * 0.06, 13)) * 2.4));
+        if (po > 0) h += po * (0.95 * szum(s / 9, x * 6, 6) + 0.55 * (1 - abs53(szum(s / 22 + 3, x * 13 + s * 0.06, 13)) * 2.4));
         if (ok2 > 0) {
-          const f2 = s * 0.4 + 0.55 * szum(s / 9, x * 4, 4), g2 = abs52(f2 - Math.round(f2)) * 2;
+          const f2 = s * 0.4 + 0.55 * szum(s / 9, x * 4, 4), g2 = abs53(f2 - Math.round(f2)) * 2;
           h += ok2 * (0.62 * (1 - g2 * g2) * (1 + 0.3 * szum(f2, x * 8, 8)) - 0.2);
         }
         if (pl > 0) {
-          const f2 = x * 15 + 0.5 * szum(s / 14, x * 5, 5), g2 = abs52(f2 - Math.round(f2)) * 2;
+          const f2 = x * 15 + 0.5 * szum(s / 14, x * 5, 5), g2 = abs53(f2 - Math.round(f2)) * 2;
           h += pl * (0.58 * (1 - g2 * g2) - 0.2);
         }
         if (su > 0) h += su * (0.55 * szum(s / 8, x * 6, 6) + 0.1);
         return h * gl(0, 2, s);
       } }), L4 = ru.L, g = new Group(), r = ziarno(12 + (grube ? 7 : 0));
       const barwaS = (s, th, i, k, m) => {
-        const g_ = cl(0.55 - i.zag * 0.8), w_ = [["wl", 1 - gl(Z3.mm - 2, Z3.mm + 2, s)], ["mm", zMM(s)], ["po", zPO(s)], ["ok", zOK(s)], ["au", zAU(s)], ["pl", zPL(s)], ["su", zSU(s)]];
+        const g_ = cl(0.55 - i.zag * 0.8), w_ = [["wl", 1 - gl(Z4.mm - 2, Z4.mm + 2, s)], ["mm", zMM(s)], ["po", zPO(s)], ["ok", zOK(s)], ["au", zAU(s)], ["pl", zPL(s)], ["su", zSU(s)]];
         let W2 = 0;
         const c = [0, 0, 0];
         for (const [n, x] of w_) {
           W2 += x;
-          for (let t = 0; t < 3; t++) c[t] += C20[n][t] * x;
+          for (let t = 0; t < 3; t++) c[t] += C21[n][t] * x;
         }
-        for (let t = 0; t < 3; t++) k[t] = lerp2(C20.cien[t], c[t] / (W2 || 1), 0.35 + 0.65 * g_);
-        m[0] = max53(zMM(s), zOK(s));
+        for (let t = 0; t < 3; t++) k[t] = lerp2(C21.cien[t], c[t] / (W2 || 1), 0.35 + 0.65 * g_);
+        m[0] = max54(zMM(s), zOK(s));
         m[1] *= lerp2(0.5, 1, gl(-1, 4, s));
         m[2] = 0.7;
         m[3] = zPL(s);
       };
       const uSk = { value: 0 }, mat6 = materialSciany({ def: { BEZKAFLA: 1 }, obwod: OB5, zmienne: { tWl: { value: kafle.wlokna() }, tKom: { value: kafle.komorki() }, uSku: uSk }, funkcje: GLSL_KRATA + "uniform sampler2D tWl,tKom; uniform float uSku;", tresc: `
- float s=vUv.z, mi=vMix.r, pl=vMix.a, su=smoothstep(${(Z3.sur - 1).toFixed(1)},${(Z3.sur + 4).toFixed(1)},s), wl=1.-smoothstep(${(Z3.mm - 2).toFixed(1)},${(Z3.mm + 2).toFixed(1)},s), pod=max(0.,1.-max(max(mi,pl),max(su,wl)));
+ float s=vUv.z, mi=vMix.r, pl=vMix.a, su=smoothstep(${(Z4.sur - 1).toFixed(1)},${(Z4.sur + 4).toFixed(1)},s), wl=1.-smoothstep(${(Z4.mm - 2).toFixed(1)},${(Z4.mm + 2).toFixed(1)},s), pod=max(0.,1.-max(max(mi,pl),max(su,wl)));
  vec4 fa=texture2D(tWl,vUv.xy/${OB5}.*vec2(1.,2.)), fb=texture2D(tWl,vUv.yx/${OB5}.*vec2(2.,2.)+.3); vec2 n1=(fa.xy-.5)*2.,n2=(fb.yx-.5)*2.; float h=mix(fa.b,fb.b,mi), sila=1.-su*.85; N=normalize(N+(T*mix(n1.x,n2.x,mi)+B*mix(n1.y,n2.y,mi))*.55*sila); Nw=N; alb*=mix(1.,mix(.74,1.12,smoothstep(.15,.85,h)),sila); alb*=.84+.34*r2.r; ao*=mix(1.,mix(.72,1.,smoothstep(.15,.6,h)),sila);
  // blaszka w\u0142a\u015Bciwa: g\u0119sto od limfocyt\xF3w i kom\xF3rek plazmatycznych
  vec4 k=krata(tKom,vUv.xy/${OB5}.*2.); float l=smoothstep(.36,.27,length(k.xy))*step(.5,k.w)*wl; N=normalize(N-(T*k.x+B*k.y)*l*1.6); alb=mix(alb,mix(vec3(.34,.22,.66),vec3(.68,.34,.62),step(.8,k.w)),l*.85); alb=mix(alb,vec3(.16,.08,.42),l*smoothstep(.20,.14,length(k.xy+.04))*.7);
@@ -59900,63 +60409,63 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
  vec4 k3=krata(tKom,vUv.xy*vec2(.5,1.5)/${OB5}.*2.+.11); float f3=smoothstep(.22,.13,length(k3.xy))*pod*step(.70,k3.w); alb=mix(alb,vec3(.56,.30,.54),f3*.6);
  // b\u0142ona surowicza od wewn\u0105trz: cienka warstwa w\u0142\xF3kien, za ni\u0105 pojedyncza warstwa p\u0142askich kom\xF3rek nab\u0142onka, przez kt\xF3r\u0105 wpada \u015Bwiat\u0142o
  if(su>0.){ vec4 m=krata(tKom,vUv.xy/${OB5}.*.85+.2); float gr=smoothstep(.0,.07,m.z), ja=smoothstep(.17,.11,length(m.xy*vec2(1.,1.35))); vec3 su3=mix(vec3(.80,.40,.42),vec3(.98,.80,.72),gr); su3=mix(su3,vec3(.52,.30,.62),ja*.8); alb=mix(alb,su3*(.92+.16*fa.b),su); }
- prze=.85; mokro=mix(mix(.55,.24,max(mi,pl)),.75,su);`, po: `{ float su=smoothstep(${(Z3.sur - 1).toFixed(1)},${(Z3.sur + 4).toFixed(1)},vUv.z); c+=alb*su*(.10+.05*sin(uCzas*.6+vUv.x*.1)); }` });
+ prze=.85; mokro=mix(mix(.55,.24,max(mi,pl)),.75,su);`, po: `{ float su=smoothstep(${(Z4.sur - 1).toFixed(1)},${(Z4.sur + 4).toFixed(1)},vUv.z); c+=alb*su*(.10+.05*sin(uCzas*.6+vUv.x*.1)); }` });
       siatki(ru, mat6, 9, 0.4, 100, barwaS, jak).forEach((m) => g.add(m));
-      const G3 = new Rurki(jak), pt = (s, th, q2) => ru.punkt(cl(s, 0.2, L4 - 0.6), th, ru.R0(cl(s, 0.2, L4 - 0.6), th) * q2), luk = (t) => gl(1.9, 1, abs52(t > PI43 ? t - TAU : t)), kolag = (n, s0, s1) => {
+      const G4 = new Rurki(jak), pt = (s, th, q2) => ru.punkt(cl(s, 0.2, L4 - 0.6), th, ru.R0(cl(s, 0.2, L4 - 0.6), th) * q2), luk = (t) => gl(1.9, 1, abs53(t > PI44 ? t - TAU : t)), kolag = (n, s0, s1) => {
         for (let i = 0; i < n; i++) {
           const s = lerp2(s0, s1, r()), t = r() * TAU, sz = 0.5 + r() * 1.3, d = (r() - 0.5) * 18, o = [], w_ = lerp2(0.72 + r() * 0.26, 1, luk(t));
           for (let j = 0; j <= 6; j++) {
             const x = j / 6 * 2 - 1;
-            o.push(pt(cl(s + x * d * 0.5, s0 - 3, s1 + 3), t + x * sz, 1.06 - (1.06 - w_) * (1 - x * x) + 0.03 * sin54(j * 2 + i)));
+            o.push(pt(cl(s + x * d * 0.5, s0 - 3, s1 + 3), t + x * sz, 1.06 - (1.06 - w_) * (1 - x * x) + 0.03 * sin55(j * 2 + i)));
           }
-          G3.dodaj(o, 0.15 + r() * 0.3, 0, ["#ffe2cc", "#f9cbb0", "#ffd6be"][i % 3], { boki: 7, seg: 18, f: (t2) => 0.12 + 0.88 * pow26(sin54(PI43 * t2), 0.45) });
+          G4.dodaj(o, 0.15 + r() * 0.3, 0, ["#ffe2cc", "#f9cbb0", "#ffd6be"][i % 3], { boki: 7, seg: 18, f: (t2) => 0.12 + 0.88 * pow27(sin55(PI44 * t2), 0.45) });
         }
       }, wzd = (s0, s1, th, q2, rad, rodz, h, f2, bo = 13) => {
         const o = [];
-        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(s0, s1, j / 12), th + 0.35 * sin54(j * 0.8 + f2), q2 + 0.05 * sin54(j * 1.3 + f2)));
-        G3.dodaj(o, rad, rodz, h, { boki: bo, seg: 66 });
+        for (let j = 0; j <= 12; j++) o.push(pt(lerp2(s0, s1, j / 12), th + 0.35 * sin55(j * 0.8 + f2), q2 + 0.05 * sin55(j * 1.3 + f2)));
+        G4.dodaj(o, rad, rodz, h, { boki: bo, seg: 66 });
       };
       for (let i = 0; i < 4; i++) {
         const s = 3 + i * 2.6, t = r() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(s + sin54(j / 8 * PI43) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin54(j / 8 * PI43)));
-        G3.dodaj(o, 0.3, 1, "#e8574f", { boki: 9, seg: 26 });
+        for (let j = 0; j <= 8; j++) o.push(pt(s + sin55(j / 8 * PI44) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.14 - 0.28 * sin55(j / 8 * PI44)));
+        G4.dodaj(o, 0.3, 1, "#e8574f", { boki: 9, seg: 26 });
       }
-      kolag(24, Z3.pod + 6, Z3.ok - 6);
-      wzd(Z3.pod + 1, Z3.ok - 1, 1.35, 0.82, 1, 1, "#d8332f", 0);
-      wzd(Z3.pod + 1, Z3.ok - 1, 2, 0.8, 1.35, 1, "#7d4a9c", 2);
-      wzd(Z3.pod + 1, Z3.ok - 1, 2.75, 0.82, 1.15, 3, "#f4ecc4", 1);
-      wzd(Z3.pod + 2, Z3.ok - 2, -1.75, 0.8, 0.42, 2, "#ffd76a", 4, 10);
+      kolag(24, Z4.pod + 6, Z4.ok - 6);
+      wzd(Z4.pod + 1, Z4.ok - 1, 1.35, 0.82, 1, 1, "#d8332f", 0);
+      wzd(Z4.pod + 1, Z4.ok - 1, 2, 0.8, 1.35, 1, "#7d4a9c", 2);
+      wzd(Z4.pod + 1, Z4.ok - 1, 2.75, 0.82, 1.15, 3, "#f4ecc4", 1);
+      wzd(Z4.pod + 2, Z4.ok - 2, -1.75, 0.8, 0.42, 2, "#ffd76a", 4, 10);
       for (let i = 0; i < 4; i++) {
         const o = [];
-        for (let j = 0; j <= 6; j++) o.push(pt(Z3.pod + 11 + i * 8 + j * 1.1, -1.75 + 0.1 - j / 6 * (i % 2 ? -1.5 : 1.35), 0.82 + 0.1 * j / 6));
-        G3.dodaj(o, 0.16, 2, "#ffd76a", { boki: 6, seg: 18 });
+        for (let j = 0; j <= 6; j++) o.push(pt(Z4.pod + 11 + i * 8 + j * 1.1, -1.75 + 0.1 - j / 6 * (i % 2 ? -1.5 : 1.35), 0.82 + 0.1 * j / 6));
+        G4.dodaj(o, 0.16, 2, "#ffd76a", { boki: 6, seg: 18 });
       }
       for (let i = 0; i < 9; i++) {
-        const s = Z3.ok + 4 + i * 2.7, o = [], f2 = r() * TAU, n = 18, ar = 4.4 + r() * 1.2, uk = zol && i < 4 ? i % 2 ? 9 : -9 : 0;
-        for (let j = 0; j <= n; j++) o.push(pt(s + 0.5 * sin54(j * 0.7 + i) + uk * (j / n - 0.5), PI43 + (j / n - 0.5) * ar, 0.96 + 0.02 * sin54(j + f2)));
-        G3.dodaj(o, 0.52 + r() * 0.16, 4, ["#ea7a70", "#df675f", "#f08d80"][i % 3], { boki: 9, seg: 54, f: (t) => 0.25 + 0.75 * pow26(sin54(PI43 * t), 0.5) });
+        const s = Z4.ok + 4 + i * 2.7, o = [], f2 = r() * TAU, n = 18, ar = 4.4 + r() * 1.2, uk = zol && i < 4 ? i % 2 ? 9 : -9 : 0;
+        for (let j = 0; j <= n; j++) o.push(pt(s + 0.5 * sin55(j * 0.7 + i) + uk * (j / n - 0.5), PI44 + (j / n - 0.5) * ar, 0.96 + 0.02 * sin55(j + f2)));
+        G4.dodaj(o, 0.52 + r() * 0.16, 4, ["#ea7a70", "#df675f", "#f08d80"][i % 3], { boki: 9, seg: 54, f: (t) => 0.25 + 0.75 * pow27(sin55(PI44 * t), 0.5) });
       }
       for (let i = 0; i < 13; i++) {
         const th = 0.8 + i / 13 * (TAU - 1.6), o = [];
-        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z3.pl + 1, Z3.sur - 1, j / 9), th + 0.08 * sin54(j * 0.9 + i), 0.95 + 0.02 * sin54(j + i)));
-        G3.dodaj(o, (0.46 + r() * 0.16) * pech, 4, ["#e4706c", "#d85c5e", "#ee857c"][i % 3], { boki: 9, seg: 40, f: (t) => 0.3 + 0.7 * pow26(sin54(PI43 * t), 0.4) });
+        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(Z4.pl + 1, Z4.sur - 1, j / 9), th + 0.08 * sin55(j * 0.9 + i), 0.95 + 0.02 * sin55(j + i)));
+        G4.dodaj(o, (0.46 + r() * 0.16) * pech, 4, ["#e4706c", "#d85c5e", "#ee857c"][i % 3], { boki: 9, seg: 40, f: (t) => 0.3 + 0.7 * pow27(sin55(PI44 * t), 0.4) });
       }
-      kolag(10, Z3.au + 5, Z3.pl - 5);
-      const zw = [[Z3.au + 8, -1.05], [Z3.au + 12, 1.1], [Z3.au + 14, 2.35], [Z3.au + 14, -2.15], [Z3.au + 11, 0 + PI43]], N5 = [];
+      kolag(10, Z4.au + 5, Z4.pl - 5);
+      const zw = [[Z4.au + 8, -1.05], [Z4.au + 12, 1.1], [Z4.au + 14, 2.35], [Z4.au + 14, -2.15], [Z4.au + 11, 0 + PI44]], N5 = [];
       const lacz = (A, B2, rad) => {
         let d = B2[1] - A[1];
         d -= TAU * Math.round(d / TAU);
         const o = [];
         for (let j = 0; j <= 7; j++) {
           const t = j / 7;
-          o.push(pt(lerp2(A[0], B2[0], t) + 0.5 * sin54(t * 9), A[1] + d * t, 0.86 + 0.07 * sin54(t * PI43)));
+          o.push(pt(lerp2(A[0], B2[0], t) + 0.5 * sin55(t * 9), A[1] + d * t, 0.86 + 0.07 * sin55(t * PI44)));
         }
-        G3.dodaj(o, rad, 2, "#ffd36a", { boki: 9, seg: 34 });
+        G4.dodaj(o, rad, 2, "#ffd36a", { boki: 9, seg: 34 });
       };
       [[0, 3], [3, 4], [4, 2], [2, 1], [0, 4], [1, 4]].forEach(([a_, b_]) => lacz(zw[a_], zw[b_], 0.38));
-      for (const z_ of zw) for (let i = 0; i < 2; i++) lacz(z_, [i ? Z3.pl + 1 : Z3.au - 1, z_[1] + (r() - 0.5)], 0.2);
+      for (const z_ of zw) for (let i = 0; i < 2; i++) lacz(z_, [i ? Z4.pl + 1 : Z4.au - 1, z_[1] + (r() - 0.5)], 0.2);
       for (const [s, th] of zw) for (let i = 0; i < 4; i++) N5.push({ t: "neuron", p: pt(s + (i % 2 - 0.5) * 2.3 + (r() - 0.5), th + (i < 2 ? 0.2 : -0.2), 0.82), r: 1.15 + r() * 0.5, sp: [1.12, 0.9, 1] });
-      for (let i = 0; i < 6; i++) N5.push({ t: "neuron", p: pt(Z3.pod + 21 + (i % 3 - 1) * 2.4 + r(), -1.75 + (i < 3 ? 0.16 : -0.17), 0.8), r: 0.8 + r() * 0.4, sp: [1.1, 0.9, 1] });
+      for (let i = 0; i < 6; i++) N5.push({ t: "neuron", p: pt(Z4.pod + 21 + (i % 3 - 1) * 2.4 + r(), -1.75 + (i < 3 ? 0.16 : -0.17), 0.8), r: 0.8 + r() * 0.4, sp: [1.1, 0.9, 1] });
       g.add(kule(N5, { szcz: 3, falista: 0.1, jadro: "float jj=smoothstep(.93,.96,dot(n,-d)); a=mix(a,vec3(.46,.14,.44),jj);", po: "c+=vec3(1.,.72,.3)*pow(max(0.,sin(uCzas*1.7+vD.x*40.)),12.)*.30;" }));
       const K3 = [];
       for (let i = 0; i < 26; i++) {
@@ -59964,36 +60473,36 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
         K3.push({ t, p: ru.punkt(s, th, ru.R0(s, th) - 0.2), r: 0.5 + r() * 0.25, sp: t == "fibroblast" ? [2, 0.55, 0.7] : null });
       }
       for (let i = 0; i < 8; i++) {
-        const s = lerp2(Z3.pod + 8, Z3.ok - 8, r()), th = 1 + r() * 4.2;
+        const s = lerp2(Z4.pod + 8, Z4.ok - 8, r()), th = 1 + r() * 4.2;
         K3.push({ t: ["fibroblast", "limfocyt"][i % 2], p: pt(s, th, 0.9), r: 0.7, sp: i % 2 ? null : [2.2, 0.5, 0.7] });
       }
       g.add(kule(K3, { szcz: 2 }));
       const TL2 = [];
       if (grube) for (let i = 0; i < 26; i++) {
-        const s = lerp2(Z3.sur + 9, L4 - 5, r()), th = 0.95 + r() * (TAU - 1.9);
+        const s = lerp2(Z4.sur + 9, L4 - 5, r()), th = 0.95 + r() * (TAU - 1.9);
         TL2.push({ t: "tluszczowa", p: ru.punkt(s, th, ru.R0(s, th) - 0.3 + r() * 0.8), r: 1.6 + r() * 1.4 });
       }
       else for (let i = 0; i < 6; i++) {
-        const s = lerp2(Z3.sur + 10, L4 - 6, r()), th = 1.4 + r() * 3.4;
+        const s = lerp2(Z4.sur + 10, L4 - 6, r()), th = 1.4 + r() * 3.4;
         TL2.push({ t: "tluszczowa", p: ru.punkt(s, th, ru.R0(s, th) + 0.1), r: 1.2 + r() * 0.6 });
       }
       g.add(kule(TL2, { szcz: 3, falista: 0.02, po: "c+=a*.18+vec3(1.,.95,.8)*pow(fr,3.)*.4;" }));
-      wzd(Z3.sur + 5, L4 - 4, 2.4, 0.95, 0.7, 1, "#d8433c", 1, 10);
-      wzd(Z3.sur + 5, L4 - 4, -2.3, 0.95, 0.85, 1, "#8a55a8", 3, 10);
-      g.add(G3.siatka({ skurcz: uSk }));
+      wzd(Z4.sur + 5, L4 - 4, 2.4, 0.95, 0.7, 1, "#d8433c", 1, 10);
+      wzd(Z4.sur + 5, L4 - 4, -2.3, 0.95, 0.85, 1, "#8a55a8", 3, 10);
+      g.add(G4.siatka({ skurcz: uSk }));
       return {
         ru,
         g,
-        kraina: (s) => ({ n: s < Z3.mm ? "Blaszka w\u0142a\u015Bciwa" : s < Z3.pod ? "Blaszka mi\u0119\u015Bniowa b\u0142ony \u015Bluzowej" : s < Z3.ok ? "Tkanka pod\u015Bluzowa" : s < Z3.au ? zol && s < Z3.ok + 12 ? "B\u0142ona mi\u0119\u015Bniowa \u017Co\u0142\u0105dka: warstwa uko\u015Bna" : "B\u0142ona mi\u0119\u015Bniowa: warstwa okr\u0119\u017Cna" : s < Z3.pl ? "Splot mi\u0119\u015Bni\xF3wkowy (Auerbacha)" : s < Z3.sur ? grube ? "Ta\u015Bma okr\u0119\u017Cnicy (warstwa pod\u0142u\u017Cna)" : "B\u0142ona mi\u0119\u015Bniowa: warstwa pod\u0142u\u017Cna" : "B\u0142ona surowicza", k: this }),
+        kraina: (s) => ({ n: s < Z4.mm ? "Blaszka w\u0142a\u015Bciwa" : s < Z4.pod ? "Blaszka mi\u0119\u015Bniowa b\u0142ony \u015Bluzowej" : s < Z4.ok ? "Tkanka pod\u015Bluzowa" : s < Z4.au ? zol && s < Z4.ok + 12 ? "B\u0142ona mi\u0119\u015Bniowa \u017Co\u0142\u0105dka: warstwa uko\u015Bna" : "B\u0142ona mi\u0119\u015Bniowa: warstwa okr\u0119\u017Cna" : s < Z4.pl ? "Splot mi\u0119\u015Bni\xF3wkowy (Auerbacha)" : s < Z4.sur ? grube ? "Ta\u015Bma okr\u0119\u017Cnicy (warstwa pod\u0142u\u017Cna)" : "B\u0142ona mi\u0119\u015Bniowa: warstwa pod\u0142u\u017Cna" : "B\u0142ona surowicza", k: this }),
         karty: zol ? rozmieszczenie_default.filter((x) => x.swiat == "sciana") : grube ? [{ karta: "k-d-malt", s: 9, th: -0.6 }, { karta: "k-d-warstwy", s: 46, th: 0.5 }, { karta: "k-ogol-hirschsprung", s: 111, th: 0.5 }, { karta: "k-d-surowicza", s: 158, th: -0.4 }] : [{ karta: "k-jc-blaszka", s: 9, th: -0.6 }, { karta: "k-jc-podsluzowa", s: 48, th: 0.5 }, { karta: "k-jc-miesniowa", s: 86, th: -0.6 }, { karta: "k-jc-auerbach", s: 109, th: 0.5 }, { karta: "k-d-sploty", s: 119, th: -0.45 }, { karta: "k-jc-surowicza", s: 154, th: 0.4 }, { karta: "k-ogol-surowicza", s: 160.5, th: -0.4 }, { karta: "k-ogol-krezka", s: 167, th: 0.35 }],
         wejscia: [],
-        zapis: [{ s: 5, th: 0 }, { s: Z3.pod + 6, th: 0 }, { s: Z3.au + 4, th: 0 }],
+        zapis: [{ s: 5, th: 0 }, { s: Z4.pod + 6, th: 0 }, { s: Z4.au + 4, th: 0 }],
         groza: [{ typ: "makrofag", s: 10.5, th: 0.7, r: 1.2 }],
         // skurcz mięśniówki: fala zwężenia przesuwa się przez obie warstwy
         rytm(S, G_) {
           const p2 = S.t % 6 / 6, a2 = gl(0, 0.15, p2) * gl(0.6, 0.35, p2);
           uSk.value = a2;
-          const po = /^sciana/.test(G_.sw.id) ? G_.s : 0, s = lerp2(Z3.ok - 4, Z3.sur, p2);
+          const po = /^sciana/.test(G_.sw.id) ? G_.s : 0, s = lerp2(Z4.ok - 4, Z4.sur, p2);
           ru.fale[0].set(s, 1 / 7, 0.2 * gl(0, 0.1, p2) * gl(1, 0.9, p2), 0);
         }
       };
@@ -60004,7 +60513,7 @@ vec4 los3(vec3 q){ vec2 m=mod(vec2(q.x+3.*q.z,q.y+7.*q.z+2.*q.x),10.); vec4 h=te
   var jelita_mikro_default = { "krypta-jelitowa": krypta_jelitowa_default, "kosmek-wnetrze": kosmek_wnetrze_default, "grudka-chlonna": grudka_chlonna_default, "krypta-okreznicy": krypta_okreznicy_default, "sciana-jelita": sciana_jelita_default, "gruczol-brunnera": gruczol_brunnera_default };
 
   // swiat/gruczol-zoladkowy.js
-  var { cos: cos54, sin: sin55, hypot: hypot42, min: min49, max: max54, exp: exp51, abs: abs53, floor: floor24, PI: PI44 } = Math;
+  var { cos: cos55, sin: sin56, hypot: hypot43, min: min50, max: max55, exp: exp52, abs: abs54, floor: floor25, PI: PI45 } = Math;
   var KAFEL = 18;
   var GLSL_KOM2 = GLSL_KRATA + `uniform sampler2D tKom; uniform vec3 uBrz; uniform float uWar;
 struct Kom{ vec3 k,j,z; float gj,rj,pl,zi,sw; };
@@ -60052,8 +60561,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const la = siatkaPozniej(pusta(materialKomorek({ lata: true, brzeg: br })), () => this.lata(jak));
       g.add(la);
       if (wM?.uBrz) wM.uBrz.value.copy(br);
-      return { id, koniec: war ? 12 : -9, ru, g, mat: mat6, karty: rozmieszczenie_default.filter((x) => x.swiat == id), wejscia: war ? [] : this.wejscia.map((x) => ({ ...x })), kraina: () => ({ n, k: this }), rysuj(G3, S) {
-        la.visible = G3.sw.glowny || !!S.przej || G3.s < 24;
+      return { id, koniec: war ? 12 : -9, ru, g, mat: mat6, karty: rozmieszczenie_default.filter((x) => x.swiat == id), wejscia: war ? [] : this.wejscia.map((x) => ({ ...x })), kraina: () => ({ n, k: this }), rysuj(G4, S) {
+        la.visible = G4.sw.glowny || !!S.przej || G4.s < 24;
       } };
     },
     nastroj: { uMgla: "#e98fa0", uGlow: "#ffd2c4", uGest: 0.046, uNieboG: "#ffd6da", uNieboD: "#7c2b58", uKolKlucz: "#ffeee4", uKolLat: "#ffdcb8", uWodaK: "#cfc45c" },
@@ -60062,14 +60571,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const os = [];
       for (let i = 0; i <= 24; i++) {
         const t = i / 24 * 62;
-        os.push([1.9 * kre * sin55(t / (war ? 8.5 : 13)) * gl(6, 24, t) + 3.2 * gl(44, 62, t) * sin55((t - 44) / 13), -t - 2.55, 2.2 * kre * sin55(t / (war ? 10 : 17) + 0.6) * gl(8, 26, t)]);
+        os.push([1.9 * kre * sin56(t / (war ? 8.5 : 13)) * gl(6, 24, t) + 3.2 * gl(44, 62, t) * sin56((t - 44) / 13), -t - 2.55, 2.2 * kre * sin56(t / (war ? 10 : 17) + 0.6) * gl(8, 26, t)]);
       }
       const rura2 = new Rura({ id: "gruczol", os, gora: [0, 0, 1], wygladzR: 0, wygladzK: 0, krok: 0.2, obwod: KAFEL, miara: () => 1, r: (s, L4) => {
         const b = [[0, 4.42], [2.5, 4], [8, 3.55], [14, 2.95], [18, 2.7], [30, 2.65], [44, 2.9], [56, 3.35], [64, 3.4]];
         let i = 0;
         while (i < b.length - 2 && s > b[i + 1][0]) i++;
         const r = lerp2(b[i][1], b[i + 1][1], gl(b[i][0], b[i + 1][0], s)), z = L4 - s;
-        return z < 3.4 ? r * Math.sqrt(max54(4e-4, 1 - (1 - z / 3.4) ** 2)) : r;
+        return z < 3.4 ? r * Math.sqrt(max55(4e-4, 1 - (1 - z / 3.4) ** 2)) : r;
       }, relief: (s, th) => {
         const o = komorka(s / KAFEL, th / TAU + 0.5), duza = !war && o.id > 0.72 && s > 17.5;
         return (duza ? 0.72 : 0.46) * o.h * gl(0, 3, s) - 0.12;
@@ -60081,19 +60590,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     },
     /** śluzówka wokół dołeczka: krajobraz komórek śluzowych z innymi dołeczkami; brzeg chowa się pod ścianę żołądka */
     *lata(rozdz = 1) {
-      const r = ziarno(3), D = [[0, 0, 4.7]];
-      for (let i = 0; i < 900 && D.length < 40; i++) {
-        const a = r() * TAU, q = Math.sqrt(r()) * 60, x = cos54(a) * q, z = sin55(a) * q;
-        if (D.every((d) => hypot42(d[0] - x, d[1] - z) > 15.5)) D.push([x, z, 3.7 + r() * 1.3]);
+      const r = ziarno(3), D2 = [[0, 0, 4.7]];
+      for (let i = 0; i < 900 && D2.length < 40; i++) {
+        const a = r() * TAU, q = Math.sqrt(r()) * 60, x = cos55(a) * q, z = sin56(a) * q;
+        if (D2.every((d) => hypot43(d[0] - x, d[1] - z) > 15.5)) D2.push([x, z, 3.7 + r() * 1.3]);
       }
       const wys = (x, z) => {
-        const q = hypot42(x, z);
+        const q = hypot43(x, z);
         let h = 1.5 + 0.8 * szum(x / 11 + 9, z / 11 + 9);
-        for (let i = 0; i < D.length; i++) {
-          const d = hypot42(D[i][0] - x, D[i][1] - z), R2 = D[i][2];
+        for (let i = 0; i < D2.length; i++) {
+          const d = hypot43(D2[i][0] - x, D2[i][1] - z), R2 = D2[i][2];
           if (d < R2 * 2.6) {
             const t = d / R2;
-            h += 0.9 * exp51(-(((t - 1.55) / 0.5) ** 2)) - (i ? 7.5 : 9) * (1 - gl(0.55, 1.28, t));
+            h += 0.9 * exp52(-(((t - 1.55) / 0.5) ** 2)) - (i ? 7.5 : 9) * (1 - gl(0.55, 1.28, t));
           }
         }
         const o = komorka(x / KAFEL, z / KAFEL);
@@ -60102,13 +60611,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const M3 = Math.round(200 * rozdz), Rg = [4.35];
       while (Rg[Rg.length - 1] < 64) {
         const q = Rg[Rg.length - 1];
-        Rg.push(q + max54(0.34, q * 0.034) / rozdz);
+        Rg.push(q + max55(0.34, q * 0.034) / rozdz);
       }
       const n = Rg.length, N5 = n * (M3 + 1), po = new Float32Array(3 * N5), no = new Float32Array(3 * N5), ta = new Float32Array(4 * N5), uv = new Float32Array(3 * N5), os = new Float32Array(4 * N5), ba = new Float32Array(4 * N5), mi = new Float32Array(4 * N5), v = new Vector3();
       for (let i = 0; i < n; i++) {
         yield;
         for (let j = 0; j <= M3; j++) {
-          const a = j / M3 * TAU, q = i * (M3 + 1) + j, x = cos54(a) * Rg[i], z = sin55(a) * Rg[i], y = wys(x, z), e2 = 0.12, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
+          const a = j / M3 * TAU, q = i * (M3 + 1) + j, x = cos55(a) * Rg[i], z = sin56(a) * Rg[i], y = wys(x, z), e2 = 0.12, dx = (wys(x + e2, z) - wys(x - e2, z)) / (2 * e2), dz = (wys(x, z + e2) - wys(x, z - e2)) / (2 * e2);
           po.set([x, y, z], 3 * q);
           v.set(-dx, 1, -dz).normalize().toArray(no, 3 * q);
           v.set(1, dx, 0).normalize().toArray(ta, 4 * q);
@@ -60154,51 +60663,51 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var mikro_default = { ...usta_mikro_default, ...jelita_mikro_default, gruczol: gruczol_zoladkowy_default, sciana: sciana4 };
 
   // silnik/jakosc.js
-  var { max: max55, min: min50, round: round9 } = Math;
+  var { max: max56, min: min51, round: round10 } = Math;
   var ST = [[1, 1, 1, 1], [0.9, 0.92, 1, 1], [0.8, 0.8, 0.85, 0.8], [0.72, 0.66, 0.7, 0.6], [0.64, 0.52, 0.55, 0.4], [0.56, 0.4, 0.42, 0.25]];
   function jakosc({ P: P2, S, mask, kur, wymiar, staly }) {
-    const G3 = P2.G, tab = P2.dot && P2.tablet, FUTRO = P2.dot ? tab ? 20 : 14 : 30, Q = { sr: 16, poziom: 0, dpr: 1, limit: 2e5, ms: P2.dot ? 2.4 : 3.2, spadki: 0 };
+    const G4 = P2.G, tab = P2.dot && P2.tablet, FUTRO = P2.dot ? tab ? 20 : 14 : 30, Q2 = { sr: 16, poziom: 0, dpr: 1, limit: 2e5, ms: P2.dot ? 2.4 : 3.2, spadki: 0 };
     let licz = 0, dobrze = 0, zakaz = -1, zakazDo = 0;
-    Q.ustaw = () => {
-      const j = P2.jakosc, s = ST[Q.poziom], d0 = min50(devicePixelRatio || 1, j?.dpr || (P2.dot ? 1.6 : 1.75));
-      Q.dpr = max55(P2.dot ? 0.7 : 0.8, round9(d0 * s[0] * 100) / 100);
-      Q.limit = (P2.dot ? tab ? 24e4 : 19e4 : 32e4) * s[1];
-      if (Q.poziom || Q.ruszane) {
-        mask.warstwy?.(round9((mask.warstw0 || FUTRO) * s[2]));
-        Q.ruszane = true;
+    Q2.ustaw = () => {
+      const j = P2.jakosc, s = ST[Q2.poziom], d0 = min51(devicePixelRatio || 1, j?.dpr || (P2.dot ? 1.6 : 1.75));
+      Q2.dpr = max56(P2.dot ? 0.7 : 0.8, round10(d0 * s[0] * 100) / 100);
+      Q2.limit = (P2.dot ? tab ? 24e4 : 19e4 : 32e4) * s[1];
+      if (Q2.poziom || Q2.ruszane) {
+        mask.warstwy?.(round10((mask.warstw0 || FUTRO) * s[2]));
+        Q2.ruszane = true;
       }
-      if (kur.geometry.drawRange) kur.geometry.setDrawRange(0, round9(kur.geometry.attributes.position.count * s[3]));
+      if (kur.geometry.drawRange) kur.geometry.setDrawRange(0, round10(kur.geometry.attributes.position.count * s[3]));
     };
     const zmien = (n) => {
-      Q.poziom = n;
-      Q.ustaw();
+      Q2.poziom = n;
+      Q2.ustaw();
       wymiar();
       licz = dobrze = 0;
-      Q.spadki++;
+      Q2.spadki++;
     };
-    Q.klatka = (ms) => {
+    Q2.klatka = (ms) => {
       if (ms > 500) return;
-      ms = min50(ms, 140);
-      Q.sr += (ms - Q.sr) * min50(0.3, ms / 600);
+      ms = min51(ms, 140);
+      Q2.sr += (ms - Q2.sr) * min51(0.3, ms / 600);
       if (staly || S.t < 1.2) return;
-      if (Q.sr > 25) {
+      if (Q2.sr > 25) {
         dobrze = 0;
         licz += ms;
-        if (licz > 900 && Q.poziom < ST.length - 1) {
-          zakaz = Q.poziom;
+        if (licz > 900 && Q2.poziom < ST.length - 1) {
+          zakaz = Q2.poziom;
           zakazDo = S.t + 90;
-          zmien(min50(ST.length - 1, Q.poziom + (Q.sr > 40 ? 2 : 1)));
+          zmien(min51(ST.length - 1, Q2.poziom + (Q2.sr > 40 ? 2 : 1)));
         }
       } else {
-        licz = max55(0, licz - ms * 0.5);
-        if (Q.sr < 17.6) {
+        licz = max56(0, licz - ms * 0.5);
+        if (Q2.sr < 17.6) {
           dobrze += ms;
-          if (dobrze > 7e3 && Q.poziom && !(Q.poziom - 1 <= zakaz && S.t < zakazDo)) zmien(Q.poziom - 1);
-        } else dobrze = max55(0, dobrze - ms);
+          if (dobrze > 7e3 && Q2.poziom && !(Q2.poziom - 1 <= zakaz && S.t < zakazDo)) zmien(Q2.poziom - 1);
+        } else dobrze = max56(0, dobrze - ms);
       }
     };
-    Q.ustaw();
-    return Q;
+    Q2.ustaw();
+    return Q2;
   }
 
   // silnik/maskotka_zast.js
@@ -60239,18 +60748,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
 
   // wrogowie/wspolne.js
-  var { sin: sin56, cos: cos55, max: max56, min: min51, abs: abs54, sqrt: sqrt40, hypot: hypot43, PI: PI45 } = Math;
+  var { sin: sin57, cos: cos56, max: max57, min: min52, abs: abs55, sqrt: sqrt41, hypot: hypot44, PI: PI46 } = Math;
   var V7 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   var kol3 = (h) => V7(...barwa(h));
   var kat = (d) => d - TAU * Math.round(d / TAU);
   function naScianie(ru, s, th, h = 0) {
-    const k = ru.skala(s), R2 = ru.R(s, th), e2 = 0.12 * k, p = ru.punkt(s, th, R2), a = ru.punkt(min51(ru.L, s + e2), th, ru.R(min51(ru.L, s + e2), th)).sub(p), b = ru.punkt(s, th + e2 / max56(R2, 0.1), ru.R(s, th + e2 / max56(R2, 0.1))).sub(p), n = V7().crossVectors(b, a).normalize(), o = ru.punkt(s, th, 0).sub(p).normalize();
+    const k = ru.skala(s), R2 = ru.R(s, th), e2 = 0.12 * k, p = ru.punkt(s, th, R2), a = ru.punkt(min52(ru.L, s + e2), th, ru.R(min52(ru.L, s + e2), th)).sub(p), b = ru.punkt(s, th + e2 / max57(R2, 0.1), ru.R(s, th + e2 / max57(R2, 0.1))).sub(p), n = V7().crossVectors(b, a).normalize(), o = ru.punkt(s, th, 0).sub(p).normalize();
     if (n.dot(o) < 0) n.negate();
     n.lerp(o, 0.25).normalize();
     const t = a.normalize().addScaledVector(n, -a.dot(n)).normalize();
     return { p: p.addScaledVector(n, h * k), n, t, b: V7().crossVectors(t, n).normalize(), k, s, th };
   }
-  var xZ = (ru, s, th) => ru.R(s, th) * sin56(th);
+  var xZ = (ru, s, th) => ru.R(s, th) * sin57(th);
   var _a = V7();
   var _b = V7();
   function doOdcinka(p, a, b) {
@@ -60260,7 +60769,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   }
   var DR = { para: 0, babel: 1, kropla: 2, blask: 3, ziarno: 4, krag: 5 };
   function drobiny(ile) {
-    const Q = [], ge = new InstancedBufferGeometry(), A = new InstancedBufferAttribute(new Float32Array(4 * ile), 4), B2 = new InstancedBufferAttribute(new Float32Array(4 * ile), 4);
+    const Q2 = [], ge = new InstancedBufferGeometry(), A = new InstancedBufferAttribute(new Float32Array(4 * ile), 4), B2 = new InstancedBufferAttribute(new Float32Array(4 * ile), 4);
     A.setUsage(DynamicDrawUsage);
     B2.setUsage(DynamicDrawUsage);
     ge.setAttribute("position", new Float32BufferAttribute([-1, -1, 0, 1, -1, 0, 1, 1, 0, -1, 1, 0], 3));
@@ -60295,47 +60804,47 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const p_ = V7();
     return {
       m,
-      Q,
+      Q: Q2,
       ile,
-      wolne: () => ile - Q.length,
+      wolne: () => ile - Q2.length,
       czysc() {
-        Q.length = 0;
+        Q2.length = 0;
       },
       dodaj(o) {
-        if (Q.length >= ile) {
+        if (Q2.length >= ile) {
           if (!o.wazne) return null;
-          const i = Q.findIndex((x) => !x.wazne);
+          const i = Q2.findIndex((x) => !x.wazne);
           if (i < 0) return null;
-          Q.splice(i, 1);
+          Q2.splice(i, 1);
         }
         const q = { r: 0.1, zycie: 1, typ: 0, graw: 0, opor: 0, rosn: 0, t: 0, a: 1, ...o };
-        Q.push(q);
+        Q2.push(q);
         return q;
       },
       krok(dt, zderz) {
-        for (let i = Q.length - 1; i >= 0; i--) {
-          const q = Q[i];
+        for (let i = Q2.length - 1; i >= 0; i--) {
+          const q = Q2[i];
           q.t += dt;
           if (q.t >= q.zycie || q.sw.martwy) {
-            Q.splice(i, 1);
+            Q2.splice(i, 1);
             continue;
           }
           if (q.graw) q.v.addScaledVector(q.dol, q.graw * dt);
           if (q.opor) q.v.multiplyScalar(Math.exp(-q.opor * dt));
           if (q.v) q.p.addScaledVector(q.v, dt * q.k);
-          if (q.traf && zderz(q)) Q.splice(i, 1);
+          if (q.traf && zderz(q)) Q2.splice(i, 1);
         }
       },
       /** rel(sw, p, o): układ świata → przestrzeń rysowania; sk(sw) = ile jednostek rysowania ma 1 jednostka świata */
       rysuj(rel, sk) {
         let n = 0;
-        for (const q of Q) {
+        for (const q of Q2) {
           if (q.sw.g && !q.sw.g.visible && !q.zawsze) continue;
           const u = q.t / q.zycie;
           rel(q.sw, q.p, p_);
           const r = (q.r + q.rosn * q.t) * q.k * sk(q.sw);
           A.setXYZW(n, p_.x, p_.y, p_.z, r);
-          const a = q.a * (q.typ == DR.krag ? sin56(PI45 * u) : gl(0, 0.12, u) * gl(1, q.typ == DR.ziarno || q.typ == DR.kropla ? 0.85 : 0.45, u));
+          const a = q.a * (q.typ == DR.krag ? sin57(PI46 * u) : gl(0, 0.12, u) * gl(1, q.typ == DR.ziarno || q.typ == DR.kropla ? 0.85 : 0.45, u));
           B2.setXYZW(n, q.kol.x, q.kol.y, q.kol.z, q.typ + cl(a, 0, 0.97));
           n++;
         }
@@ -60350,8 +60859,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function rurki(lista2, gest = 1) {
     let nv = 0, ni = 0;
     for (const g of lista2) {
-      g.boki = max56(5, Math.round((g.boki || 7) * gest));
-      g.seg = max56(4, Math.round((g.seg || 16) * gest));
+      g.boki = max57(5, Math.round((g.boki || 7) * gest));
+      g.seg = max57(4, Math.round((g.seg || 16) * gest));
       nv += (g.seg + 1) * (g.boki + 1);
       ni += g.seg * g.boki * 6;
     }
@@ -60364,7 +60873,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         c.getPointAt(i / g.seg, v);
         for (let j = 0; j <= g.boki; j++, q++) {
           const a = j / g.boki * TAU;
-          n.copy(F3.normals[i]).multiplyScalar(cos55(a)).addScaledVector(F3.binormals[i], sin56(a));
+          n.copy(F3.normals[i]).multiplyScalar(cos56(a)).addScaledVector(F3.binormals[i], sin57(a));
           po.set([v.x + n.x * r, v.y + n.y * r, v.z + n.z * r], 3 * q);
           n.toArray(no, 3 * q);
           uv.set([i / g.seg * L4, a / TAU, g.rodz || 0], 3 * q);
@@ -60404,10 +60913,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
      vec3 c=swiatlo(a,N,V,vP,1.,.8,1.)+a*pow(1.-nv,2.)*.35; gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
 #include <colorspace_fragment>
 }`
-    }), lista2.length), M3 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), z = V7(), aR = new Float32Array(2 * lista2.length), r = ziarno(5);
+    }), lista2.length), M3 = new Matrix4(), Q2 = new Quaternion(), E2 = new Euler(), z = V7(), aR = new Float32Array(2 * lista2.length), r = ziarno(5);
     lista2.forEach((k, i) => {
       const [x, y, w] = k.sp || [1, 1, 1];
-      M3.compose(k.p, Q.setFromEuler(E2.set(r() * 6, r() * 6, r() * 6)), z.set(k.r * x, k.r * y, k.r * w));
+      M3.compose(k.p, Q2.setFromEuler(E2.set(r() * 6, r() * 6, r() * 6)), z.set(k.r * x, k.r * y, k.r * w));
       im.setMatrixAt(i, M3);
       aR[2 * i] = k.rodz || 0;
       aR[2 * i + 1] = r();
@@ -60484,12 +60993,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
   var nr = {};
   function zdanie(powod, wlasne, gdzie = "") {
-    const D = ZDANIA[powod] || ZDANIA.kwas, L4 = wlasne || D.z.filter((x2) => !x2[2] || x2[2].test(gdzie)), i = nr[powod] = nr[powod] == null ? Math.floor(Math.random() * L4.length) : (nr[powod] + 1) % L4.length, x = L4[i];
-    return Array.isArray(x) ? { t: D.t, kr: x[0], str: x[1], zr: "J" } : { t: x.tytul || D.t, kr: x.t, str: x.str, zr: x.zr || "J" };
+    const D2 = ZDANIA[powod] || ZDANIA.kwas, L4 = wlasne || D2.z.filter((x2) => !x2[2] || x2[2].test(gdzie)), i = nr[powod] = nr[powod] == null ? Math.floor(Math.random() * L4.length) : (nr[powod] + 1) % L4.length, x = L4[i];
+    return Array.isArray(x) ? { t: D2.t, kr: x[0], str: x[1], zr: "J" } : { t: x.tytul || D2.t, kr: x.t, str: x.str, zr: x.zr || "J" };
   }
 
   // wrogowie/oslonka.js
-  var { min: min52, exp: exp52 } = Math;
+  var { min: min53, exp: exp53 } = Math;
   function oslona(tel) {
     W.tRozne.value ||= kafle.rozne();
     const u = { ...W, uV: { value: 1 }, uM: { value: 0 } }, m = new Mesh(new SphereGeometry(1, tel ? 20 : 32, tel ? 13 : 20), new ShaderMaterial({
@@ -60507,8 +61016,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     m.renderOrder = 6;
     m.frustumCulled = false;
     const o = { m, v: 1, moc: 0, krok(dt, S, X) {
-      u.uV.value += (o.v - u.uV.value) * min52(1, dt * 7);
-      u.uM.value += (o.moc - u.uM.value) * min52(1, dt * 5);
+      u.uV.value += (o.v - u.uV.value) * min53(1, dt * 7);
+      u.uM.value += (o.moc - u.uM.value) * min53(1, dt * 5);
       m.visible = u.uM.value > 0.02 && u.uV.value > 0.01;
     } };
     return o;
@@ -60527,12 +61036,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     m.frustumCulled = false;
     m.visible = false;
     const o = { m, r: 0, rr: 0, tint, krok(dt, S) {
-      o.rr = o.r > o.rr ? lerp2(o.rr, o.r, min52(1, dt * 14)) : o.r;
+      o.rr = o.r > o.rr ? lerp2(o.rr, o.r, min53(1, dt * 14)) : o.r;
       m.visible = o.rr > 0.02;
       if (!m.visible) return;
       if (S.U) m.position.copy(S.U).multiplyScalar(0.52);
       m.scale.setScalar(o.rr);
-      u.uA.value = min52(1, o.rr / 0.5);
+      u.uA.value = min53(1, o.rr / 0.5);
     } };
     return o;
   }
@@ -60541,12 +61050,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var wyzwania_default = "/* Zagro\u017Cenia i punkty zapisu: wska\u017Anik os\u0142onki pod nazw\u0105 miejsca, para przy brzegach, znak zapisu, zdanie po przegranej. Animacje prowadzi gra (pauza je zatrzymuje). */\n.wyz-pasek{position:absolute;right:calc(10px + var(--sr));top:calc(59px + var(--st));display:flex;flex-direction:column;align-items:flex-end;pointer-events:none;color:#fff;text-shadow:0 1px 6px rgba(80,10,30,.8)}.gra-niski .wyz-pasek{right:calc(118px + var(--sr));top:calc(18px + var(--st))}\n.wyz-osl{display:flex;align-items:center;opacity:0;transition:opacity .5s;height:24px}.wyz-osl.w{opacity:1}\n.wyz-osl svg{width:20px;height:24px;margin-right:-9px;position:relative;z-index:1;filter:drop-shadow(0 1px 2px rgba(60,5,30,.5))}\n.wyz-osl .tor{width:86px;height:13px;border-radius:8px;background:rgba(62,10,36,.62);padding:2.5px;box-shadow:0 1px 6px rgba(60,5,30,.35);overflow:hidden}\n.wyz-osl .tor i{display:block;height:100%;border-radius:6px;transform-origin:0 50%;background:linear-gradient(180deg,#f4fffb 0,#b9f3e2 38%,#6fd3bd 100%);transition:background-color .4s}\n.wyz-osl.zle .tor i{background:linear-gradient(180deg,#fffbe6 0,#ffe07a 40%,#ffab3d 100%)}.wyz-osl.zle .tor{box-shadow:0 0 0 2px #ffd45e,0 1px 6px rgba(60,5,30,.35)}\n.wyz-zapis{display:flex;align-items:center;gap:6px;margin-top:0;font-weight:700;font-size:calc(12.5px * var(--lit));opacity:0;transform:translateY(4px);transition:opacity .35s,transform .35s}.wyz-zapis.w{opacity:.95;transform:none}\n.wyz-zapis i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 1.6px #fff,inset 3px 3px 0 -1px rgba(255,255,255,.75)}\n.wyz-syk{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 55%,transparent 42%,rgba(255,240,170,.38) 78%,rgba(255,250,222,.85) 112%)}\n.wyz-mgla{position:absolute;inset:0;pointer-events:none;opacity:0;--x:50%;--y:60%;--r:120px;background:radial-gradient(circle at var(--x) var(--y),rgba(255,238,222,0) calc(var(--r)*.92),rgba(255,236,218,.72) calc(var(--r)*1.35),#ffeedd calc(var(--r)*2.1),#ffdcc8 calc(var(--r)*5))}\n.wyz-w-locie>.gra-akcja{opacity:0!important;visibility:hidden!important}\n.wyz-czuj{position:absolute;inset:-20%;pointer-events:none;opacity:0;background:radial-gradient(circle closest-side at 50% 50%,rgba(158,92,224,.85),rgba(158,92,224,0) 62%)}\n.wyz-podp{position:absolute;left:50%;top:16%;transform:translate(-50%,-8px);z-index:3;pointer-events:none;background:rgba(62,10,36,.78);color:#fff6ee;font-weight:700;font-size:calc(15px * var(--lit));line-height:1.35;border-radius:18px;padding:10px 18px;width:max-content;max-width:min(430px,calc(100% - 32px));text-align:center;text-wrap:balance;opacity:0;transition:opacity .3s,transform .3s}.wyz-podp.w{opacity:1;transform:translate(-50%,0)}\n.gra-tel .wyz-podp{top:calc(338px + var(--st));font-size:calc(14.5px * var(--lit))}.gra-tel.gra-szer .wyz-podp{top:calc(40px + var(--st))}.gra-niski .wyz-podp{top:calc(62px + var(--st));max-width:46%}\n.gra.wyz-mowi>.gra-karta:not(.wyz-karta){opacity:0;visibility:hidden}.gra>.wyz-karta{z-index:4}\n.gra-tel .wyz-karta .cialo{padding-bottom:13px}\n.gra-spok .wyz-osl,.gra-spok .wyz-zapis{transition:none}\n";
 
   // wrogowie/ekran.js
-  var { max: max57, min: min53, abs: abs55, sin: sin57, cos: cos56 } = Math;
+  var { max: max58, min: min54, abs: abs56, sin: sin58, cos: cos57 } = Math;
   var KROPLA = '<svg viewBox="0 0 24 28" aria-hidden="true" focusable="false"><path d="M12 1.5C15.500 7.500 21 12 21 17.800a9 9 0 0 1-18 0C3 12 8.500 7.500 12 1.500z" fill="#f2fffa" stroke="#0f5c55" stroke-width="1.6"/><path d="M7.200 18.500a5 5 0 0 0 3.600 4.600" fill="none" stroke="#5cc7b2" stroke-width="2.2" stroke-linecap="round"/></svg>';
-  function ekran(G3, { tel }) {
+  function ekran(G4, { tel }) {
     const st3 = document.createElement("style");
     st3.textContent = wyzwania_default;
-    G3.append(st3);
+    G4.append(st3);
     const syk = e("div", "wyz-syk"), mg = e("div", "wyz-mgla"), czuj = e("div", "wyz-czuj"), osl = e("div", "wyz-osl", `${KROPLA}<div class="tor"><i></i></div>`), zap = e("div", "wyz-zapis", "<i></i>zapisane"), ka = e("section", "gra-karta wyz-karta J"), pod = e("div", "wyz-podp");
     pod.setAttribute("role", "status");
     let podT = 0;
@@ -60555,27 +61064,28 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     osl.setAttribute("aria-valuemin", 0);
     osl.setAttribute("aria-valuemax", 100);
     ka.setAttribute("role", "status");
-    const win = G3.querySelector(".gra-win");
-    (win || G3.firstChild).after(syk, czuj, mg);
+    const win = G4.querySelector(".gra-win");
+    (win || G4.firstChild).after(syk, czuj, mg);
     const pas = e("div", "wyz-pasek");
     pas.append(osl, zap);
-    (G3.querySelector(".gra-gora") || G3).after(pas);
-    G3.append(ka, pod);
+    (G4.querySelector(".gra-gora") || G4).after(pas);
+    G4.append(ka, pod);
     const wyp2 = osl.querySelector("i");
     let zapT = 0, karT = 0, vO = 1, ostA = -1, sO = 0, cO = 0, mO = 0;
     const zgas = () => {
       karT = 0;
       ka.classList.remove("w");
-      G3.classList.remove("wyz-mowi");
+      G4.classList.remove("wyz-mowi");
     };
     ka.addEventListener("click", zgas);
+    let zdejmij = null;
     return {
       wskaznik(v, widac, zle) {
         osl.classList.toggle("w", widac);
         osl.classList.toggle("zle", zle);
         vO += (v - vO) * 0.2;
-        if (abs55(v - vO) < 4e-3) vO = v;
-        wyp2.style.transform = `scaleX(${max57(0, vO).toFixed(3)})`;
+        if (abs56(v - vO) < 4e-3) vO = v;
+        wyp2.style.transform = `scaleX(${max58(0, vO).toFixed(3)})`;
         const a = Math.round(v * 10) * 10;
         if (a != ostA) {
           ostA = a;
@@ -60588,13 +61098,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (m != mO) {
           mO = m;
           mg.style.opacity = m;
-          G3.classList.toggle("wyz-w-locie", wLocie);
+          G4.classList.toggle("wyz-w-locie", wLocie);
         }
         if (m) {
           mg.style.setProperty("--x", (x * 100).toFixed(1) + "%");
           mg.style.setProperty("--y", (y * 100).toFixed(1) + "%");
           mg.style.setProperty("--r", r.toFixed(0) + "px");
-        } else if (G3.classList.contains("wyz-w-locie") != wLocie) G3.classList.toggle("wyz-w-locie", wLocie);
+        } else if (G4.classList.contains("wyz-w-locie") != wLocie) G4.classList.toggle("wyz-w-locie", wLocie);
       },
       syk(a) {
         a = a < 0.01 ? 0 : +a.toFixed(2);
@@ -60606,7 +61116,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       /** kier: kąt względem widoku (0 = przed kamerą, + w prawo) */
       czuj(s, kier) {
         s = s < 0.02 ? 0 : +s.toFixed(2);
-        if (s) czuj.style.transform = `translate(${(sin57(kier) * 50).toFixed(1)}%,${(-cos56(kier) * 50).toFixed(1)}%)`;
+        if (s) czuj.style.transform = `translate(${(sin58(kier) * 50).toFixed(1)}%,${(-cos57(kier) * 50).toFixed(1)}%)`;
         if (s != cO) {
           cO = s;
           czuj.style.opacity = s;
@@ -60626,7 +61136,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         ka.innerHTML = `<div class="zr">${IKONY[z.zr] || IKONY.J}${z.zr == "B" ? "Bochenek" : "Junqueira"}<i>s. ${esc(z.str)}</i></div><div class="cialo"><button type="button" class="gra-zam" aria-label="Schowaj">${IKONY.x}</button><h3>${esc(z.t)}</h3><p>${esc(z.kr)}</p></div>`;
         void ka.offsetWidth;
         ka.classList.add("w");
-        G3.classList.add("wyz-mowi");
+        G4.classList.add("wyz-mowi");
         podT = 0;
         pod.classList.remove("w");
         karT = 30;
@@ -60648,7 +61158,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         o.setAttribute("role", "dialog");
         o.setAttribute("aria-modal", "true");
         o.setAttribute("aria-labelledby", "wyz-pyt-t");
-        G3.append(o);
+        G4.append(o);
         const kl = (ev) => {
           if (ev.key == "Tab") {
             ev.preventDefault();
@@ -60667,18 +61177,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           f2(d);
         };
         addEventListener("keydown", kl, true);
+        zdejmij = () => removeEventListener("keydown", kl, true);
         a.addEventListener("click", () => wyb(true));
         b.addEventListener("click", () => wyb(false));
         setTimeout(() => a.focus({ preventScroll: true }), 0);
       },
       zniszcz() {
+        zdejmij?.();
         for (const x of [st3, syk, mg, czuj, pas, ka, pod]) x.remove();
       }
     };
   }
 
   // wrogowie/kwas.js
-  var { sin: sin58, cos: cos57, min: min54, max: max58, PI: PI46, floor: floor25 } = Math;
+  var { sin: sin59, cos: cos58, min: min55, max: max59, PI: PI47, floor: floor26 } = Math;
   var WIDAC = 32;
   var zestawy = /* @__PURE__ */ new WeakMap();
   var ILE = 14;
@@ -60691,7 +61203,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const po = [], uv = [], ix = [], B2 = 14, H2 = 14;
     for (let i = 0; i <= H2; i++) for (let j = 0; j <= B2; j++) {
       const a = j / B2 * TAU;
-      po.push(cos57(a), i / H2, sin58(a));
+      po.push(cos58(a), i / H2, sin59(a));
       uv.push(j / B2, i / H2);
     }
     for (let i = 0; i < H2; i++) for (let j = 0; j < B2; j++) {
@@ -60703,7 +61215,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     uv.push(0, -1);
     for (let r = 1; r <= 2; r++) for (let j = 0; j <= 20; j++) {
       const a = j / 20 * TAU;
-      po.push(cos57(a) * r / 2, 0, sin58(a) * r / 2);
+      po.push(cos58(a) * r / 2, 0, sin59(a) * r / 2);
       uv.push(r / 2, -1);
     }
     for (let j = 0; j < 20; j++) {
@@ -60755,29 +61267,29 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const ru = sw.ru;
     let { s, th } = p;
     if (p.kraina == "gruczol" || p.komorka) [s, th] = okladzinowa(ru, s, th);
-    const Z4 = zestaw2(sw), nr2 = Z4.n++, f2 = naScianie(ru, s, th), k = f2.k, mikro = !sw.K, dl = p.dl || (mikro ? min54(3.2, ru.promien(s) * 1.45 / k) : 3.5), gr2 = p.gr || (mikro ? 0.36 : 0.42), okres = p.okres || 11, sila = p.sila || 0.62, U = ru.v3(ru.U, s), dol3 = U.clone().negate(), cel = ru.xy(s, 0, ru.y(s, 0) + 0.55 * k).sub(f2.p), kier = Math.abs(th) > 0.45 && Math.abs(th) < 1.7 && (p.celuj ?? mikro) ? cel.normalize().addScaledVector(f2.n, 0.25).normalize() : f2.n.clone().addScaledVector(U, 0.15).normalize(), pt = f2.p.clone().addScaledVector(f2.n, 0.03 * k), kon = pt.clone().addScaledVector(kier, dl * k);
+    const Z5 = zestaw2(sw), nr2 = Z5.n++, f2 = naScianie(ru, s, th), k = f2.k, mikro = !sw.K, dl = p.dl || (mikro ? min55(3.2, ru.promien(s) * 1.45 / k) : 3.5), gr2 = p.gr || (mikro ? 0.36 : 0.42), okres = p.okres || 11, sila = p.sila || 0.62, U = ru.v3(ru.U, s), dol3 = U.clone().negate(), cel = ru.xy(s, 0, ru.y(s, 0) + 0.55 * k).sub(f2.p), kier = Math.abs(th) > 0.45 && Math.abs(th) < 1.7 && (p.celuj ?? mikro) ? cel.normalize().addScaledVector(f2.n, 0.25).normalize() : f2.n.clone().addScaledVector(U, 0.15).normalize(), pt = f2.p.clone().addScaledVector(f2.n, 0.03 * k), kon = pt.clone().addScaledVector(kier, dl * k);
     const M3 = new Matrix4(), z = dol3.clone().addScaledVector(kier, -dol3.dot(kier));
     if (z.lengthSq() < 0.02) z.copy(f2.t);
     z.normalize();
     const x = V7().crossVectors(kier, z).normalize();
     M3.makeBasis(x.multiplyScalar(gr2 * k), kier.clone().multiplyScalar(dl * k), z.multiplyScalar(gr2 * k)).setPosition(pt);
-    Z4.m.setMatrixAt(nr2, M3);
-    Z4.m.instanceMatrix.needsUpdate = true;
-    Z4.m.count = Z4.n;
-    const los = nr2 * 0.37 % 1;
+    Z5.m.setMatrixAt(nr2, M3);
+    Z5.m.instanceMatrix.needsUpdate = true;
+    Z5.m.count = Z5.n;
+    const los2 = nr2 * 0.37 % 1;
     let tI = 0, bylo = 0;
     return {
       stan: "spok\xF3j",
       krok(dt) {
-        const L4 = X.latwo(p.id), ost = lerp2(1.6, 2.6, L4), ogien = lerp2(1.25, 0.8, L4), posilek = 0.5 + 0.5 * sin58(X.S.t / 44 * TAU + 1), slabo = posilek < 0.22 && nr2 % 2;
+        const L4 = X.latwo(p.id), ost = lerp2(1.6, 2.6, L4), ogien = lerp2(1.25, 0.8, L4), posilek = 0.5 + 0.5 * sin59(X.S.t / 44 * TAU + 1), slabo = posilek < 0.22 && nr2 % 2;
         const t = ((X.S.t / okres - (p.faza || 0)) % 1 + 1) % 1 * okres, o = gl(0, ost * 0.8, t) * gl(ost + ogien, ost + ogien - 0.2, t), glowa2 = slabo ? 0 : gl(ost, ost + 0.28, t), ogon2 = gl(ost + ogien - 0.15, ost + ogien + 0.22, t);
-        Z4.aF.setXYZW(nr2, slabo ? 0 : o, glowa2 * (ogon2 < 1 ? 1 : 0), ogon2, los);
-        Z4.aF.needsUpdate = true;
-        if (Z4.t != X.S.t) {
-          Z4.t = X.S.t;
-          Z4.m.visible = false;
+        Z5.aF.setXYZW(nr2, slabo ? 0 : o, glowa2 * (ogon2 < 1 ? 1 : 0), ogon2, los2);
+        Z5.aF.needsUpdate = true;
+        if (Z5.t != X.S.t) {
+          Z5.t = X.S.t;
+          Z5.m.visible = false;
         }
-        if (o > 0.01 || glowa2 * (ogon2 < 1) > 0) Z4.m.visible = true;
+        if (o > 0.01 || glowa2 * (ogon2 < 1) > 0) Z5.m.visible = true;
         const pali = !slabo && t > ost + 0.1 && t < ost + ogien;
         this.stan = pali ? "strumie\u0144" : t < ost ? "ostrze\u017Cenie" : "spok\xF3j";
         const blisko2 = X.odleglosc(sw, pt);
@@ -60786,12 +61298,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (tI < 0 && t < ost) {
             tI = 0.11;
             const a = Math.random() * TAU, r = 1.1 * (1 - t / ost) + 0.25;
-            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(f2.t, cos57(a) * r * k).addScaledVector(f2.b, sin58(a) * r * k).addScaledVector(f2.n, 0.2 * k), v: V7().addScaledVector(f2.t, -cos57(a) * r * 1.3).addScaledVector(f2.b, -sin58(a) * r * 1.3).addScaledVector(f2.n, 0.4), r: 0.1, zycie: 0.7, typ: X.DR.blask, kol: SYG, k });
+            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(f2.t, cos58(a) * r * k).addScaledVector(f2.b, sin59(a) * r * k).addScaledVector(f2.n, 0.2 * k), v: V7().addScaledVector(f2.t, -cos58(a) * r * 1.3).addScaledVector(f2.b, -sin59(a) * r * 1.3).addScaledVector(f2.n, 0.4), r: 0.1, zycie: 0.7, typ: X.DR.blask, kol: SYG, k });
           }
           if (tI < 0 && pali) {
             tI = X.tel ? 0.07 : 0.045;
             const a = Math.random() * TAU, q = 0.35 + Math.random() * 0.7;
-            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(kier, dl * k * (0.5 + 0.5 * Math.random())), v: kier.clone().multiplyScalar(1.6 + Math.random() * 1.8).addScaledVector(f2.t, cos57(a) * q * 1.6).addScaledVector(f2.b, sin58(a) * q * 1.6), r: 0.04 + 0.06 * Math.random(), zycie: 0.9, typ: X.DR.kropla, kol: KW, k, graw: 8, dol: dol3 });
+            X.dr.dodaj({ sw, p: pt.clone().addScaledVector(kier, dl * k * (0.5 + 0.5 * Math.random())), v: kier.clone().multiplyScalar(1.6 + Math.random() * 1.8).addScaledVector(f2.t, cos58(a) * q * 1.6).addScaledVector(f2.b, sin59(a) * q * 1.6), r: 0.04 + 0.06 * Math.random(), zycie: 0.9, typ: X.DR.kropla, kol: KW, k, graw: 8, dol: dol3 });
           }
         }
         if (pali) {
@@ -60799,7 +61311,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (d.d < (gr2 + 0.42) * k && sw == X.g.sw) {
             X.ubytek(sila * dt * lerp2(1, 0.6, L4) * (X.oslonka < 0.3 ? 0.75 : 1), "strumien", p.id);
             if (!X.cisza) {
-              X.pchnij(sin58(X.S.t * 3) * 0.3 + (X.g.s >= s ? 1.6 : -1.6), (X.g.x >= ru.R(s, th) * sin58(th) ? 1 : -1) * 1.2);
+              X.pchnij(sin59(X.S.t * 3) * 0.3 + (X.g.s >= s ? 1.6 : -1.6), (X.g.x >= ru.R(s, th) * sin59(th) ? 1 : -1) * 1.2);
               if (!bylo) {
                 bylo = 1;
                 X.g.zdziw = 1;
@@ -60810,16 +61322,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           }
         } else bylo = 0;
       },
-      grozi: (a, b) => Math.abs(a - s) < 1.6 * k && Math.abs(b - ru.R(s, th) * sin58(th)) < 1.6 * k,
+      grozi: (a, b) => Math.abs(a - s) < 1.6 * k && Math.abs(b - ru.R(s, th) * sin59(th)) < 1.6 * k,
       info: () => ({ s, th, dl, k })
     };
   } };
 
   // wrogowie/sluz.js
-  var { sin: sin59, cos: cos58, min: min55, max: max59, sqrt: sqrt41 } = Math;
+  var { sin: sin60, cos: cos59, min: min56, max: max60, sqrt: sqrt42 } = Math;
   var SL = kol3("#d4fff0");
   var mat5;
-  var material3 = () => mat5 ||= new ShaderMaterial({
+  var material4 = () => mat5 ||= new ShaderMaterial({
     uniforms: W,
     transparent: true,
     depthWrite: false,
@@ -60830,11 +61342,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   });
   var sluz_default = { typ: "sluz", widac: 20, zbuduj(X, p, sw) {
     W.tRozne.value ||= kafle.rozne();
-    const ru = sw.ru, r = ziarno(Math.round(p.s * 7)), ile = 8, im = new InstancedMesh(new IcosahedronGeometry(1, X.tel ? 3 : 5), material3(), ile), M3 = new Matrix4(), k = ru.skala(p.s), sr = naScianie(ru, p.s, p.th), R2 = p.r || 1.5, Rs = ru.promien(p.s), c0 = sr.p.clone().addScaledVector(sr.n, 0.3 * k);
+    const ru = sw.ru, r = ziarno(Math.round(p.s * 7)), ile = 8, im = new InstancedMesh(new IcosahedronGeometry(1, X.tel ? 3 : 5), material4(), ile), M3 = new Matrix4(), k = ru.skala(p.s), sr = naScianie(ru, p.s, p.th), R2 = p.r || 1.5, Rs = ru.promien(p.s), c0 = sr.p.clone().addScaledVector(sr.n, 0.3 * k);
     let t = 0, pelna = 0;
     im.position.copy(sr.p);
     for (let i = 0; i < ile; i++) {
-      const a = i / (ile - 1) * TAU + r() * 0.5, q = i ? 0.52 + 0.32 * r() : 0, f2 = naScianie(ru, p.s + cos58(a) * q * k, p.th + sin59(a) * q * k / Rs), z = k * (i ? 0.2 + 0.16 * r() : 0.4);
+      const a = i / (ile - 1) * TAU + r() * 0.5, q = i ? 0.52 + 0.32 * r() : 0, f2 = naScianie(ru, p.s + cos59(a) * q * k, p.th + sin60(a) * q * k / Rs), z = k * (i ? 0.2 + 0.16 * r() : 0.4);
       M3.makeBasis(f2.b.clone().multiplyScalar(-z), f2.n.clone().multiplyScalar(z * 0.8), f2.t.clone().multiplyScalar(z)).setPosition(f2.p.sub(sr.p));
       im.setMatrixAt(i, M3);
     }
@@ -60847,7 +61359,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if ((t -= dt) < 0) {
         t = d < R2 ? 0.1 : 0.55;
         const a = Math.random() * TAU, q = Math.random() * 0.7;
-        X.dr.dodaj({ sw, p: sr.p.clone().addScaledVector(sr.b, cos58(a) * q * k).addScaledVector(sr.t, sin59(a) * q * k).addScaledVector(sr.n, 0.25 * k), v: sr.n.clone().multiplyScalar(0.45 + 0.4 * Math.random()), r: 0.05 + 0.06 * Math.random(), zycie: 1.6, typ: X.DR.babel, kol: SL, k });
+        X.dr.dodaj({ sw, p: sr.p.clone().addScaledVector(sr.b, cos59(a) * q * k).addScaledVector(sr.t, sin60(a) * q * k).addScaledVector(sr.n, 0.25 * k), v: sr.n.clone().multiplyScalar(0.45 + 0.4 * Math.random()), r: 0.05 + 0.06 * Math.random(), zycie: 1.6, typ: X.DR.babel, kol: SL, k });
       }
       if (d < R2 && !X.cisza) {
         const byl = X.oslonka;
@@ -60863,18 +61375,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           }
         } else pelna = 0;
       }
-    }, info: () => ({ s: p.s, x: ru.R(p.s, p.th) * sin59(p.th) }), zniszcz() {
+    }, info: () => ({ s: p.s, x: ru.R(p.s, p.th) * sin60(p.th) }), zniszcz() {
       sw.g.remove(im);
     } };
   } };
 
   // wrogowie/zwieracz.js
-  var { sin: sin60, cos: cos59, abs: abs56, max: max60, PI: PI47 } = Math;
+  var { sin: sin61, cos: cos60, abs: abs57, max: max61, PI: PI48 } = Math;
   var zwieracz_default = { typ: "zwieracz", zbuduj(X, p, sw) {
-    const ru = sw.ru, q0 = sw.K?.find((q) => q.k.ruch && abs56(q.s1 - p.s) < 12)?.k.ruch || {}, plan = !!(p.otwarty || q0.otwarty), fala = () => {
+    const ru = sw.ru, q0 = sw.K?.find((q) => q.k.ruch && abs57(q.s1 - p.s) < 12)?.k.ruch || {}, plan = !!(p.otwarty || q0.otwarty), fala = () => {
       let b = null, d = 7;
-      for (const w of ru.fale) if (abs56(w.x - p.s) < d) {
-        d = abs56(w.x - p.s);
+      for (const w of ru.fale) if (abs57(w.x - p.s) < d) {
+        d = abs57(w.x - p.s);
         b = w;
       }
       return b;
@@ -60911,8 +61423,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       obiekt: m,
       stan: "",
       krok(dt) {
-        const g = X.g, L4 = X.latwo(p.id), f2 = X.S.t % okres / okres, Z4 = fala(), dZ = Z4 ? Z4.z - zP : 0, zam = plan ? f2 > ot[1] - 1.2 / okres && f2 < ot[1] + 0.03 : dZ > 0.15 * dt && Z4.z > 0.2, otw = plan ? gl(ot[0] - 0.01, ot[0] + 0.03, f2) * gl(ot[1] + 0.025, ot[1], f2) : Z4 ? 1 - gl(0.25, 0.75, Z4.z) : 0, bl = abs56(ru.miarka(g.s) - ru.miarka(p.s));
-        if (Z4) zP = Z4.z;
+        const g = X.g, L4 = X.latwo(p.id), f2 = X.S.t % okres / okres, Z5 = fala(), dZ = Z5 ? Z5.z - zP : 0, zam = plan ? f2 > ot[1] - 1.2 / okres && f2 < ot[1] + 0.03 : dZ > 0.15 * dt && Z5.z > 0.2, otw = plan ? gl(ot[0] - 0.01, ot[0] + 0.03, f2) * gl(ot[1] + 0.025, ot[1], f2) : Z5 ? 1 - gl(0.25, 0.75, Z5.z) : 0, bl = abs57(ru.miarka(g.s) - ru.miarka(p.s));
+        if (Z5) zP = Z5.z;
         this.stan = zam ? "zamyka si\u0119" : otw > 0.5 ? "otwarty" : "zamkni\u0119ty";
         u.uO.value = otw;
         u.uZ.value += ((zam ? 1 : 0) - u.uZ.value) * cl(dt * 5);
@@ -60920,7 +61432,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m.visible = bl < 30 && (otw > 0.02 || u.uZ.value > 0.02);
         if (m.visible) {
           for (let i = 0; i <= N5; i++) {
-            const th = i / N5 * TAU - PI47;
+            const th = i / N5 * TAU - PI48;
             for (let j = 0; j < 2; j++) {
               const s = sP2 + (j - 0.5) * 1.15 * k;
               ru.punkt(s, th, ru.R(s, th) - 0.2 * k * gl(0.1, 0.6, ru.zw(s)), v).sub(sr);
@@ -60939,9 +61451,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (!zam) byl = 0;
         const dz = g.s - p.s;
         if (plan && zam && !X.cisza && dz < -0.5 * pas && dz > -9 * k && !(X.P.we.y > 0.25 && Math.cos(X.c.yaw) > 0)) X.pchnij(-5.4, 0);
-        if (plan && Z4 && !X.cisza && !X.spokojny && L4 < 0.5 && f2 > ot[1] + 6e-3 && f2 < ot[1] + 0.07 && Z4.z > 0.28 && dz > -pas && dz < pas * 0.55 && !(X.S.wyrzut > 0)) X.przegrana("zwieracz", p.id, p.zdania, { cofnij: p.s - 5.2 * k });
+        if (plan && Z5 && !X.cisza && !X.spokojny && L4 < 0.5 && f2 > ot[1] + 6e-3 && f2 < ot[1] + 0.07 && Z5.z > 0.28 && dz > -pas && dz < pas * 0.55 && !(X.S.wyrzut > 0)) X.przegrana("zwieracz", p.id, p.zdania, { cofnij: p.s - 5.2 * k });
       },
-      grozi: (s) => plan && abs56(s - p.s) < pas * 1.3,
+      grozi: (s) => plan && abs57(s - p.s) < pas * 1.3,
       zniszcz() {
         sw.g.remove(m);
       }
@@ -60949,10 +61461,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // wrogowie/komorka-m.js
-  var { sin: sin61, cos: cos60, min: min56, max: max61, abs: abs57, hypot: hypot44, atan2: atan211, sqrt: sqrt42, PI: PI48 } = Math;
+  var { sin: sin62, cos: cos61, min: min57, max: max62, abs: abs58, hypot: hypot45, atan2: atan211, sqrt: sqrt43, PI: PI49 } = Math;
   var BAK = kol3("#7fc58a");
   var RK2 = 2.75;
-  var odl = (ru, p, s, th) => hypot44(s - p.s, kat(th - p.th) * p.Rp) / p.kp;
+  var odl = (ru, p, s, th) => hypot45(s - p.s, kat(th - p.th) * p.Rp) / p.kp;
   var kopula = (d) => 0.72 * gl(RK2, 1.15, d);
   var dolek2 = (d) => 0.66 * gl(0.98, 0.3, d);
   var komorka_m_default = {
@@ -60966,11 +61478,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       p.baza = r02(p.s, p.th);
       ru.relief = (s, th) => {
         const h = r02(s, th);
-        if (abs57(s - p.s) > 4 * p.kp) return h;
+        if (abs58(s - p.s) > 4 * p.kp) return h;
         const d = odl(ru, p, s, th);
         return d > 3.6 ? h : lerp2(h, 0.1 * p.kp, gl(3.6, 2.6, d)) + (kopula(d) - dolek2(d)) * p.kp;
       };
-      for (const q of sw.K || []) if (q.s1 > p.s - 4 * p.kp && q.s0 < p.s + 4 * p.kp && q.k.rozsiew) q.k = { ...q.k, rozsiew: q.k.rozsiew.map((z) => ({ ...z, filtr: (s, th, w) => z.filtr(s, th, w) * (abs57(s - p.s) < 4 * p.kp ? gl(2.45, 2.75, odl(ru, p, s, th)) : 1) })) };
+      for (const q of sw.K || []) if (q.s1 > p.s - 4 * p.kp && q.s0 < p.s + 4 * p.kp && q.k.rozsiew) q.k = { ...q.k, rozsiew: q.k.rozsiew.map((z) => ({ ...z, filtr: (s, th, w) => z.filtr(s, th, w) * (abs58(s - p.s) < 4 * p.kp ? gl(2.45, 2.75, odl(ru, p, s, th)) : 1) })) };
       for (const c of sw.kawalki || []) if (c.m && c.b > p.s - 4 * p.kp && c.a < p.s + 4 * p.kp) {
         sw.g.remove(c.m);
         for (const r of c.roz || []) sw.g.remove(r.me);
@@ -60981,19 +61493,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     },
     zbuduj(X, p, sw) {
       const ru = sw.ru, k = p.kp, B2 = X.tel ? 40 : 64, H2 = X.tel ? 20 : 30, po = [], no = [], uv = [], ix = [], pt = (r, a, bezD) => {
-        const s = p.s + cos60(a) * r * k, th = p.th + sin61(a) * r * k / p.Rp;
+        const s = p.s + cos61(a) * r * k, th = p.th + sin62(a) * r * k / p.Rp;
         return ru.punkt(s, th, ru.R0(s, th) - (bezD ? dolek2(r) * k : 0) - (0.05 - 0.12 * gl(2.3, RK2, r)) * k);
       }, c0 = pt(0, 0, true), u0 = ru.v3(ru.U, p.s);
       for (let i = 0; i <= H2; i++) {
         const r = RK2 * 1.04 * (i / H2) ** 1.15;
         for (let j = 0; j <= B2; j++) {
-          const a = j / B2 * TAU, q = pt(r, a, true), e2 = 0.06, n = V7().crossVectors(pt(r + e2, a, true).sub(q), pt(r + 1e-3, a + e2 / max61(r, 0.1), true).sub(q));
+          const a = j / B2 * TAU, q = pt(r, a, true), e2 = 0.06, n = V7().crossVectors(pt(r + e2, a, true).sub(q), pt(r + 1e-3, a + e2 / max62(r, 0.1), true).sub(q));
           if (n.dot(ru.punkt(p.s, p.th, 0).sub(q)) < 0) n.negate();
           n.normalize();
           q.sub(c0);
           po.push(q.x, q.y, q.z);
           no.push(n.x, n.y, n.z);
-          uv.push(cos60(a) * r, sin61(a) * r);
+          uv.push(cos61(a) * r, sin62(a) * r);
           if (i < H2 && j < B2) {
             const o = i * (B2 + 1) + j;
             ix.push(o, o + B2 + 1, o + 1, o + 1, o + B2 + 1, o + B2 + 2);
@@ -61049,14 +61561,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           polk = false;
         },
         krok(dt) {
-          const g = X.g, tu = g.sw == sw && !X.S.przej, ds = g.s - p.s, dx = g.x - ru.R(p.s, p.th) * sin61(p.th), d = hypot44(ds, dx) / k, nad = (g.y - ru.y(g.s, g.x)) / k;
+          const g = X.g, tu = g.sw == sw && !X.S.przej, ds = g.s - p.s, dx = g.x - ru.R(p.s, p.th) * sin62(p.th), d = hypot45(ds, dx) / k, nad = (g.y - ru.y(g.s, g.x)) / k;
           if (tu && d < 11 && !bud) {
             bud = 1;
             const q = X.otworz({ cel: p.cel || "wz-blaszka", s: p.s, th: p.th });
             if (q) X.h.ren.compileAsync?.(q.g, X.h.kam, X.sc).catch?.(() => {
             });
           }
-          u.uOd.value += ((tu && d < 3.4 ? 1 : 0.15) - u.uOd.value) * min56(1, dt * 3);
+          u.uOd.value += ((tu && d < 3.4 ? 1 : 0.15) - u.uOd.value) * min57(1, dt * 3);
           if (d < 16 && (tB -= dt) < 0) {
             tB = X.tel ? 0.55 : 0.38;
             const a = Math.random() * TAU, r = 2.2 + Math.random() * 0.5, T = V7().fromArray([0, 0, 0]), q = c0.clone().addScaledVector(n0, (0.75 + Math.random() * 0.5) * k);
@@ -61072,14 +61584,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             const f2 = gl(1.75, 0.75, d) * 2.3;
             if (d > 0.05 && f2) X.pchnij(-ds / k / d * f2, -dx / k / d * f2);
           }
-          if (d < 0.8 && nad < 0.6 && !spok) wc = min56(1, wc + dt * lerp2(1.05, 0.6, X.latwo("makrofag")));
-          else wc = max61(0, wc - dt * 1.6);
+          if (d < 0.8 && nad < 0.6 && !spok) wc = min57(1, wc + dt * lerp2(1.05, 0.6, X.latwo("makrofag")));
+          else wc = max62(0, wc - dt * 1.6);
           if (wc > 0.12) {
-            X.wolno = min56(X.wolno, 1 - 0.55 * wc);
+            X.wolno = min57(X.wolno, 1 - 0.55 * wc);
             g.przeciska = 0.5 * wc;
-            if (wc < 1) g.zdziw = max61(g.zdziw || 0, 0.3);
+            if (wc < 1) g.zdziw = max62(g.zdziw || 0, 0.3);
           }
-          u.uWc.value += (max61(wc, 0.1) - u.uWc.value) * min56(1, dt * 9);
+          u.uWc.value += (max62(wc, 0.1) - u.uWc.value) * min57(1, dt * 9);
           if (wc >= 1 && !polk) {
             polk = true;
             X.otworz({ cel: p.cel || "wz-blaszka", s: p.s, th: p.th });
@@ -61091,7 +61603,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             } });
           }
         },
-        grozi: (s, x) => hypot44(s - p.s, x - ru.R(p.s, p.th) * sin61(p.th)) < 2.6 * k,
+        grozi: (s, x) => hypot45(s - p.s, x - ru.R(p.s, p.th) * sin62(p.th)) < 2.6 * k,
         zniszcz() {
           sw.g.remove(m);
         }
@@ -61100,7 +61612,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // wrogowie/makrofag.js
-  var { sin: sin62, cos: cos61, min: min57, max: max62, abs: abs58, hypot: hypot45, atan2: atan212, exp: exp53, PI: PI49, sign: sign2, sqrt: sqrt43 } = Math;
+  var { sin: sin63, cos: cos62, min: min58, max: max63, abs: abs59, hypot: hypot46, atan2: atan212, exp: exp54, PI: PI50, sign: sign2, sqrt: sqrt44 } = Math;
   var NOG = 8;
   var LILA = kol3("#d7c0ff");
   var KSZ = `uniform vec4 uNog[${NOG}]; uniform float uFaza,uNap; vec3 ksz(vec3 n){ float t=uCzas; float f=1.+.050*sin(n.x*5.+t*1.1)*sin(n.z*6.-t*.8)+.030*sin(n.y*9.+n.x*7.+t*1.6)+.018*sin(n.z*17.-t*2.2+n.x*5.); f*=1.+.05*uNap*sin(t*7.); vec3 p=n*f; for(int i=0;i<${NOG};i++){ vec4 q=uNog[i]; float d=max(dot(n,q.xyz),0.); float e=pow(d,mix(26.,9.,clamp(q.w*.7,0.,1.)))*q.w; p+=q.xyz*e*(1.+.10*sin(t*6.+float(i)*2.)); } float h=p.y; p.y*=.80; float dol=smoothstep(.25,-.45,h); p.xz*=1.+.24*dol; p.y=mix(p.y,max(p.y,-.40+.05*sin(p.x*6.+t)*sin(p.z*6.)),dol); return p; }`;
@@ -61108,7 +61620,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var geJ;
   var wn = V7();
   function jadro() {
-    const a = new IcosahedronGeometry(1, 5), P2 = [], N5 = [], C23 = [], v = V7(), n = V7(), f2 = (n2) => {
+    const a = new IcosahedronGeometry(1, 5), P2 = [], N5 = [], C24 = [], v = V7(), n = V7(), f2 = (n2) => {
       const z = n2.x;
       return V7(n2.x * 0.56, n2.y * 0.36 + 0.1, n2.z * 0.36 - 0.26 * (1 - z * z * 1.2));
     };
@@ -61120,22 +61632,22 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (n.dot(v) < 0) n.negate();
       P2.push(p.x, p.y, p.z);
       N5.push(n.x, n.y, n.z);
-      C23.push(0, 0);
+      C24.push(0, 0);
     }
     const b = new IcosahedronGeometry(1, 1).attributes.position;
     for (let k = 0; k < 13; k++) {
-      const w = k * 2.4, q = 0.5 + 0.2 * (k * 0.618 % 1), c = V7(cos61(w) * q, 0.3 * sin62(k * 1.7), sin62(w) * q), r = 0.055 + 0.05 * (k * 0.37 % 1);
+      const w = k * 2.4, q = 0.5 + 0.2 * (k * 0.618 % 1), c = V7(cos62(w) * q, 0.3 * sin63(k * 1.7), sin63(w) * q), r = 0.055 + 0.05 * (k * 0.37 % 1);
       for (let i = 0; i < b.count; i++) {
         v.fromBufferAttribute(b, i).normalize();
         P2.push(c.x + v.x * r, c.y + v.y * r, c.z + v.z * r);
         N5.push(v.x, v.y, v.z);
-        C23.push(1, k);
+        C24.push(1, k);
       }
     }
     const g = new BufferGeometry();
     g.setAttribute("position", new Float32BufferAttribute(P2, 3));
     g.setAttribute("normal", new Float32BufferAttribute(N5, 3));
-    g.setAttribute("aC", new Float32BufferAttribute(C23, 2));
+    g.setAttribute("aC", new Float32BufferAttribute(C24, 2));
     return g;
   }
   function cialoMakrofaga(tel) {
@@ -61162,7 +61674,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }));
     s.renderOrder = 3;
     j.frustumCulled = s.frustumCulled = false;
-    const ci = new Mesh(new CircleGeometry(1.45, 24).rotateX(-PI49 / 2), new ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, vertexShader: "varying vec2 u; void main(){ u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }", fragmentShader: "varying vec2 u; void main(){ gl_FragColor=vec4(.22,.03,.12,.50*smoothstep(1.,.25,length(u))); }" }));
+    const ci = new Mesh(new CircleGeometry(1.45, 24).rotateX(-PI50 / 2), new ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, vertexShader: "varying vec2 u; void main(){ u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }", fragmentShader: "varying vec2 u; void main(){ gl_FragColor=vec4(.22,.03,.12,.50*smoothstep(1.,.25,length(u))); }" }));
     ci.position.y = -0.38;
     ci.renderOrder = 1;
     g.add(ci, j, s);
@@ -61171,14 +61683,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   function teren(ru, p, k, R2) {
     const [a, b] = p.dom || [p.s - 22 * k, p.s + 22 * k], ok2 = (s) => ru.promien(s) / k > R2 + 1.45;
     let x = p.s, y = p.s;
-    while (x - 0.5 * k > max62(a, k) && ok2(x - 0.5 * k)) x -= 0.5 * k;
-    while (y + 0.5 * k < min57(b, ru.L - k) && ok2(y + 0.5 * k)) y += 0.5 * k;
+    while (x - 0.5 * k > max63(a, k) && ok2(x - 0.5 * k)) x -= 0.5 * k;
+    while (y + 0.5 * k < min58(b, ru.L - k) && ok2(y + 0.5 * k)) y += 0.5 * k;
     return [x, y];
   }
   var makrofag_default = { typ: "makrofag", zbuduj(X, p, sw) {
-    const ru = sw.ru, k = ru.skala(p.s), R02 = ru.promien(p.s) / k, R2 = min57(p.R || p.r || 1.9, max62(0.8, R02 - 1.8)), luz = gl(2, 5.2, R02 - R2), V0 = (p.v || 3.8) * lerp2(0.68, 1, luz), ZAS = p.zasieg || 12, lagodny = R02 - R2 < 1.5, dom = teren(ru, p, k, R2), c = cialoMakrofaga(X.tel), g = X.g;
+    const ru = sw.ru, k = ru.skala(p.s), R02 = ru.promien(p.s) / k, R2 = min58(p.R || p.r || 1.9, max63(0.8, R02 - 1.8)), luz = gl(2, 5.2, R02 - R2), V0 = (p.v || 3.8) * lerp2(0.68, 1, luz), ZAS = p.zasieg || 12, lagodny = R02 - R2 < 1.5, dom = teren(ru, p, k, R2), c = cialoMakrofaga(X.tel), g = X.g;
     sw.g.add(c.g);
-    const m = { s: p.s, x: xZ(ru, p.s, p.th), kier: PI49, v: 0, stan: "drzemie", t: 0, faza: 0, up: ru.v3(ru.U, p.s), nap: 0, wd: 0, y: 0 }, nogi = Array.from({ length: NOG }, (_, i) => ({ a: i / NOG * TAU, w: 0.2, y: -0.25 })), M3 = new Matrix4(), po = V7(), B2 = V7(), T = V7(), U = V7(), F3 = V7();
+    const m = { s: p.s, x: xZ(ru, p.s, p.th), kier: PI50, v: 0, stan: "drzemie", t: 0, faza: 0, up: ru.v3(ru.U, p.s), nap: 0, wd: 0, y: 0 }, nogi = Array.from({ length: NOG }, (_, i) => ({ a: i / NOG * TAU, w: 0.2, y: -0.25 })), M3 = new Matrix4(), po = V7(), B2 = V7(), T = V7(), U = V7(), F3 = V7();
     let tI = 0, tD = 0;
     const w = { x: p.s, y: 0 }, ustaw = (st3) => {
       m.stan = st3;
@@ -61200,7 +61712,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         return m.stan;
       },
       krok(dt) {
-        const L4 = X.latwo(p.id), tu = g.sw == sw && !X.cisza, ds = g.s - m.s, dx = g.x - m.x, d = hypot45(ds, dx) / k;
+        const L4 = X.latwo(p.id), tu = g.sw == sw && !X.cisza, ds = g.s - m.s, dx = g.x - m.x, d = hypot46(ds, dx) / k;
         m.t += dt;
         const wasko = ru.promien(g.s) < R2 * k * 1.02, wDomu = g.s > dom[0] - 1.2 * k && g.s < dom[1] + 1.2 * k && !wasko, spok = X.spokojny || lagodny;
         let cv = 0, ck = m.kier, siega = 0;
@@ -61208,9 +61720,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (m.stan == "drzemie") {
           m.wd += dt;
           const a = m.wd * 0.32;
-          const cs = p.s + 3.2 * k * sin62(a), cx = xZ(ru, p.s, p.th) + 2 * k * cos61(a * 1.7);
+          const cs = p.s + 3.2 * k * sin63(a), cx = xZ(ru, p.s, p.th) + 2 * k * cos62(a * 1.7);
           ck = krokDo(cs, cx);
-          cv = min57(0.8, hypot45(cs - m.s, cx - m.x) / k);
+          cv = min58(0.8, hypot46(cs - m.s, cx - m.x) / k);
           if (tu && wDomu && d < ZAS * lerp2(1, 0.75, L4) && (!spok || d < 5)) {
             ustaw("wyczul");
             X.ostrzez(X.tel ? "Makrofag Ci\u0119 wyczu\u0142! Biegnij (wychyl ga\u0142k\u0119 dalej) i okr\u0105\u017C go. Przez w\u0105skie szczeliny si\u0119 nie przeci\u015Bnie." : "Makrofag Ci\u0119 wyczu\u0142! Biegnij (Shift) i okr\u0105\u017C go. Przez w\u0105skie szczeliny si\u0119 nie przeci\u015Bnie.", "makrofag", [60, 60, 60]);
@@ -61219,18 +61731,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           ck = krokDo(g.s, g.x);
           cv = 0;
           siega = gl(0.2, 1, m.t) * 0.55;
-          m.nap = lerp2(m.nap, 1, min57(1, dt * 4));
+          m.nap = lerp2(m.nap, 1, min58(1, dt * 4));
           if (!tu || !wDomu) ustaw("zgubil");
-          else if (m.t > lerp2(1.35, 2.3, max62(L4, 1 - luz))) ustaw(spok ? "wacha" : "goni");
+          else if (m.t > lerp2(1.35, 2.3, max63(L4, 1 - luz))) ustaw(spok ? "wacha" : "goni");
         } else if (m.stan == "goni" && X.cisza) {
           cv = 0;
-          m.nap = lerp2(m.nap, 0, min57(1, dt * 2));
+          m.nap = lerp2(m.nap, 0, min58(1, dt * 2));
           if (!X.S.przej && m.t > 40) dom0();
         } else if (m.stan == "goni") {
           ck = krokDo(g.s + g.vs * k * 0.25, g.x + g.vx * k * 0.25);
-          cv = V0 * lerp2(1, 0.58, L4) * (0.8 + 0.42 * sin62(m.faza * 2)) * (1 - 0.35 * gl(7, 14, m.t)) * (d > 7 ? 1.12 : 1);
+          cv = V0 * lerp2(1, 0.58, L4) * (0.8 + 0.42 * sin63(m.faza * 2)) * (1 - 0.35 * gl(7, 14, m.t)) * (d > 7 ? 1.12 : 1);
           siega = gl(5, 2.2, d) * 0.9;
-          m.nap = lerp2(m.nap, 1, min57(1, dt * 2));
+          m.nap = lerp2(m.nap, 1, min58(1, dt * 2));
           if (!tu) dom0();
           else if (!wDomu) ustaw("zgubil");
           else if (d > ZAS * 1.9 || m.t > lerp2(26, 12, L4)) ustaw("zgubil");
@@ -61240,43 +61752,43 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           ck = krokDo(g.s, g.x);
           cv = d > R2 + 1.6 ? 1.6 : 0;
           siega = gl(6, 2.5, d) * 0.5;
-          m.nap = lerp2(m.nap, 0.2, min57(1, dt));
+          m.nap = lerp2(m.nap, 0.2, min58(1, dt));
           if (m.t > 7 || !wDomu) ustaw("zgubil");
         } else if (m.stan == "zgubil") {
-          m.nap = lerp2(m.nap, 0, min57(1, dt));
+          m.nap = lerp2(m.nap, 0, min58(1, dt));
           if (m.t < 2) {
             ck = krokDo(g.s, g.x);
             cv = d > R2 + 1 && m.t < 1.2 && !spok ? 1.8 : 0;
-            siega = g.sw == sw ? 0.8 * sin62(PI49 * cl(m.t / 2)) : 0;
+            siega = g.sw == sw ? 0.8 * sin63(PI50 * cl(m.t / 2)) : 0;
           } else {
-            const h = hypot45(p.s - m.s, xZ(ru, p.s, p.th) - m.x) / k;
+            const h = hypot46(p.s - m.s, xZ(ru, p.s, p.th) - m.x) / k;
             ck = krokDo(p.s, xZ(ru, p.s, p.th));
-            cv = min57(1.7, h);
+            cv = min58(1.7, h);
             if (h < 1.5 || m.t > 4.5 && tu && wDomu && d < ZAS * 0.7 && !spok) ustaw("drzemie");
           }
         }
         const obr = lerp2(2.5, 1.7, L4) * (m.stan == "goni" ? 1 : 0.8), dk = kat(ck - m.kier);
         m.kier += cl(dk, -obr * dt, obr * dt);
-        m.v += (cv * (1 - 0.45 * gl(0.6, 2.2, abs58(dk))) - m.v) * min57(1, dt * 3.2);
+        m.v += (cv * (1 - 0.45 * gl(0.6, 2.2, abs59(dk))) - m.v) * min58(1, dt * 3.2);
         m.faza += dt * (1.1 + m.v * 0.75);
-        let s2 = m.s + cos61(m.kier) * m.v * k * dt, x2 = m.x + sin62(m.kier) * m.v * k * dt;
+        let s2 = m.s + cos62(m.kier) * m.v * k * dt, x2 = m.x + sin63(m.kier) * m.v * k * dt;
         s2 = cl(s2, dom[0], dom[1]);
-        const lim = max62(0.1, ru.promien(s2) * 0.93 - R2 * 0.55 * k);
+        const lim = max63(0.1, ru.promien(s2) * 0.93 - R2 * 0.55 * k);
         if (ru.promien(s2) < R2 * 1.05 * k) s2 = m.s;
         x2 = cl(x2, -lim, lim);
         m.s = s2;
         m.x = x2;
-        const y1 = ru.y(m.s, m.x), e2 = R2 * 0.5 * k, ns = (ru.y(min57(ru.L, m.s + e2), m.x) - ru.y(max62(0, m.s - e2), m.x)) / (2 * e2), nx = (ru.y(m.s, m.x + e2) - ru.y(m.s, m.x - e2)) / (2 * e2);
-        m.y = m.y == null ? y1 : lerp2(m.y, y1, min57(1, dt * 7));
+        const y1 = ru.y(m.s, m.x), e2 = R2 * 0.5 * k, ns = (ru.y(min58(ru.L, m.s + e2), m.x) - ru.y(max63(0, m.s - e2), m.x)) / (2 * e2), nx = (ru.y(m.s, m.x + e2) - ru.y(m.s, m.x - e2)) / (2 * e2);
+        m.y = m.y == null ? y1 : lerp2(m.y, y1, min58(1, dt * 7));
         ru.v3(ru.U, m.s, U);
         ru.v3(ru.B, m.s, B2);
         ru.v3(ru.T, m.s, T);
         F3.copy(U).addScaledVector(T, -cl(ns, -1, 1) * 0.7).addScaledVector(B2, -cl(nx, -1, 1) * 0.7).normalize();
-        m.up.lerp(F3, min57(1, dt * 5)).normalize();
-        F3.copy(T).multiplyScalar(cos61(m.kier)).addScaledVector(B2, sin62(m.kier));
+        m.up.lerp(F3, min58(1, dt * 5)).normalize();
+        F3.copy(T).multiplyScalar(cos62(m.kier)).addScaledVector(B2, sin63(m.kier));
         F3.addScaledVector(m.up, -F3.dot(m.up)).normalize();
         B2.crossVectors(F3, m.up).normalize();
-        const pul = sin62(m.faza * 2), ro = min57(1, m.v / 4), sx = R2 * k * (1 - 0.1 * ro * pul), sz = R2 * k * (1 + 0.16 * ro + 0.13 * ro * pul), sy = R2 * k * (1 + 0.06 * m.nap - 0.07 * ro * pul);
+        const pul = sin63(m.faza * 2), ro = min58(1, m.v / 4), sx = R2 * k * (1 - 0.1 * ro * pul), sz = R2 * k * (1 + 0.16 * ro + 0.13 * ro * pul), sy = R2 * k * (1 + 0.06 * m.nap - 0.07 * ro * pul);
         M3.makeBasis(B2.multiplyScalar(sx), po.copy(m.up).multiplyScalar(sy), F3.negate().multiplyScalar(sz));
         F3.normalize();
         ru.xy(m.s, m.x, m.y, po).addScaledVector(m.up, 0.38 * R2 * k);
@@ -61288,27 +61800,27 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const f2 = m.faza + i * 2.4, przod = i < 3;
           let a, w_, y;
           if (przod) {
-            a = (i - 1) * 0.62 + 0.18 * sin62(f2 * 0.7) + cl(kD, -0.7, 0.7) * (siega > 0.1 ? 0.8 : 0.2);
-            w_ = 0.16 + 0.34 * ro * max62(0, sin62(f2)) + siega * (i == 1 ? 1.15 : 0.75) * (0.85 + 0.15 * sin62(m.t * 5 + i));
+            a = (i - 1) * 0.62 + 0.18 * sin63(f2 * 0.7) + cl(kD, -0.7, 0.7) * (siega > 0.1 ? 0.8 : 0.2);
+            w_ = 0.16 + 0.34 * ro * max63(0, sin63(f2)) + siega * (i == 1 ? 1.15 : 0.75) * (0.85 + 0.15 * sin63(m.t * 5 + i));
             y = lerp2(-0.38, -0.1, siega);
           } else {
-            a = i / NOG * TAU + 0.35 * sin62(f2 * 0.5);
-            w_ = 0.2 + 0.22 * max62(0, sin62(f2)) * (1 + ro);
+            a = i / NOG * TAU + 0.35 * sin63(f2 * 0.5);
+            w_ = 0.2 + 0.22 * max63(0, sin63(f2)) * (1 + ro);
             y = -0.42;
           }
-          n.a += kat(a - n.a) * min57(1, dt * 6);
-          n.w += (w_ - n.w) * min57(1, dt * 5);
-          n.y += (y - n.y) * min57(1, dt * 5);
-          const h = sqrt43(1 - n.y * n.y);
-          c.u.uNog.value[i].set(sin62(n.a) * h, n.y, -cos61(n.a) * h, n.w);
+          n.a += kat(a - n.a) * min58(1, dt * 6);
+          n.w += (w_ - n.w) * min58(1, dt * 5);
+          n.y += (y - n.y) * min58(1, dt * 5);
+          const h = sqrt44(1 - n.y * n.y);
+          c.u.uNog.value[i].set(sin63(n.a) * h, n.y, -cos62(n.a) * h, n.w);
         });
         c.u.uNap.value = m.nap;
         if (g.sw == sw && !X.S.przej) {
           const zagr = m.stan == "goni" ? gl(13, 3, d) * 0.75 : m.stan == "wyczul" ? 0.5 : 0;
-          if (zagr > 0.02) X.czuj(kat(atan212(m.x - g.x, m.s - g.s) - X.c.yaw), zagr * (0.78 + 0.22 * sin62(m.faza * 2)));
+          if (zagr > 0.02) X.czuj(kat(atan212(m.x - g.x, m.s - g.s) - X.c.yaw), zagr * (0.78 + 0.22 * sin63(m.faza * 2)));
           if (m.stan == "goni" && d < 7 && (tD -= dt) < 0) {
             tD = 0.5;
-            if (Math.random() < 0.4) g.zdziw = max62(g.zdziw || 0, 0.5);
+            if (Math.random() < 0.4) g.zdziw = max63(g.zdziw || 0, 0.5);
           }
           if ((tI -= dt) < 0 && m.v > 1) {
             tI = 0.22;
@@ -61316,7 +61828,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           }
         }
       },
-      grozi: (s, x) => hypot45(s - p.s, x - xZ(ru, p.s, p.th)) < 7 * k && ru.promien(s) > R2 * k,
+      grozi: (s, x) => hypot46(s - p.s, x - xZ(ru, p.s, p.th)) < 7 * k && ru.promien(s) > R2 * k,
       zniszcz() {
         sw.g.remove(c.g);
       }
@@ -61324,17 +61836,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // wrogowie/iga.js
-  var { sin: sin63, cos: cos62, min: min58, max: max63, abs: abs59, PI: PI50 } = Math;
+  var { sin: sin64, cos: cos63, min: min59, max: max64, abs: abs60, PI: PI51 } = Math;
   var ZL = kol3("#ffe7a0");
   var geY;
-  function bryla() {
-    const P2 = [], N5 = [], C23 = [], ix = [], rur = (a, b, r, c) => {
+  function bryla2() {
+    const P2 = [], N5 = [], C24 = [], ix = [], rur = (a, b, r, c) => {
       const d = b.clone().sub(a), n1 = V7(0, 0, 1), n2 = V7().crossVectors(d, n1).normalize(), b0 = P2.length / 3;
       for (const [q, m] of [[-0.12, 0.3], [0, 1], [1, 1], [1.12, 0.3]]) for (let j = 0; j < 8; j++) {
-        const w = j / 8 * TAU, n = n1.clone().multiplyScalar(cos62(w)).addScaledVector(n2, sin63(w)), p = a.clone().addScaledVector(d, q).addScaledVector(n, r * m);
+        const w = j / 8 * TAU, n = n1.clone().multiplyScalar(cos63(w)).addScaledVector(n2, sin64(w)), p = a.clone().addScaledVector(d, q).addScaledVector(n, r * m);
         P2.push(p.x, p.y, p.z);
         N5.push(n.x, n.y, n.z);
-        C23.push(c);
+        C24.push(c);
       }
       for (let i = 0; i < 3; i++) for (let j = 0; j < 8; j++) {
         const x = b0 + i * 8 + j, y = b0 + i * 8 + (j + 1) % 8;
@@ -61352,18 +61864,18 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     const g = new BufferGeometry();
     g.setAttribute("position", new Float32BufferAttribute(P2, 3));
     g.setAttribute("normal", new Float32BufferAttribute(N5, 3));
-    g.setAttribute("aC", new Float32BufferAttribute(C23, 1));
+    g.setAttribute("aC", new Float32BufferAttribute(C24, 1));
     g.setIndex(ix);
     return g;
   }
   var iga_default = { typ: "iga", widac: 24, zbuduj(X, p, sw) {
-    geY ||= bryla();
-    const ru = sw.ru, k = ru.skala(p.s), ile = X.tel ? min58(p.ile || 9, 9) : p.ile || 12, MAX = p.maks || 5, roz = p.rozrzut || p.r || 6, r = ziarno(Math.round(p.s * 3) + 5), im = new InstancedMesh(geY, new ShaderMaterial({ uniforms: W, vertexShader: `attribute float aC; varying vec3 vP,vN; varying float vC; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); vC=aC; gl_Position=projectionMatrix*viewMatrix*w; }`, fragmentShader: GLSL_SW + `varying vec3 vP,vN; varying float vC; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec3 a=vC<.5?vec3(.95,.52,.10):vC<1.5?vec3(1.,.80,.42):vec3(.16,.55,.66); float nv=max(dot(N,V),0.); vec3 c=swiatlo(a,N,V,vP,1.,.8,1.)+a*.45*pow(1.-nv,2.); gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
+    geY ||= bryla2();
+    const ru = sw.ru, k = ru.skala(p.s), ile = X.tel ? min59(p.ile || 9, 9) : p.ile || 12, MAX = p.maks || 5, roz = p.rozrzut || p.r || 6, r = ziarno(Math.round(p.s * 3) + 5), im = new InstancedMesh(geY, new ShaderMaterial({ uniforms: W, vertexShader: `attribute float aC; varying vec3 vP,vN; varying float vC; void main(){ vec4 w=modelMatrix*instanceMatrix*vec4(position,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*mat3(instanceMatrix)*normal); vC=aC; gl_Position=projectionMatrix*viewMatrix*w; }`, fragmentShader: GLSL_SW + `varying vec3 vP,vN; varying float vC; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec3 a=vC<.5?vec3(.95,.52,.10):vC<1.5?vec3(1.,.80,.42):vec3(.16,.55,.66); float nv=max(dot(N,V),0.); vec3 c=swiatlo(a,N,V,vP,1.,.8,1.)+a*.45*pow(1.-nv,2.); gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);
 #include <colorspace_fragment>
 }` }), ile);
     im.frustumCulled = false;
     sw.g.add(im);
-    const Y = Array.from({ length: ile }, () => ({ s: cl(p.s + (r() - 0.5) * 2 * roz * k, k, ru.L - k), a: r() * TAU, q: (r() - 0.5) * 1.5, h: 0.5 + r() * 0.55, f: r() * TAU, kl: 0, t: 0, od: 0 })), M3 = new Matrix4(), Q = new Quaternion(), E2 = new Euler(), z = V7(), po = V7(), v = V7(), B2 = V7(), U = V7(), T = V7();
+    const Y = Array.from({ length: ile }, () => ({ s: cl(p.s + (r() - 0.5) * 2 * roz * k, k, ru.L - k), a: r() * TAU, q: (r() - 0.5) * 1.5, h: 0.5 + r() * 0.55, f: r() * TAU, kl: 0, t: 0, od: 0 })), M3 = new Matrix4(), Q2 = new Quaternion(), E2 = new Euler(), z = V7(), po = V7(), v = V7(), B2 = V7(), U = V7(), T = V7();
     let bylaZ = true;
     return { obiekt: im, przyklejone: () => Y.filter((y) => y.kl).length, odNowa() {
       for (const y of Y) {
@@ -61395,19 +61907,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             X.dr.dodaj({ sw, p: X.srodek.clone(), v: U.clone().multiplyScalar(1.5), r: 0.1, zycie: 0.5, typ: X.DR.blask, kol: ZL, k });
           } else {
             const a = y.f + g.kier, R2 = 0.37 * g.k, hy = (0.22 + 0.55 * (i * 0.618 % 1)) * g.k;
-            ru.xy(g.s, g.x, g.y, po).addScaledVector(U, hy).addScaledVector(T, cos62(a) * R2).addScaledVector(B2, sin63(a) * R2);
-            v.copy(T).multiplyScalar(cos62(a)).addScaledVector(B2, sin63(a));
-            Q.setFromUnitVectors(z.set(0, 0, 1), v);
-            Q.multiply(new Quaternion().setFromAxisAngle(z.set(0, 0, 1), y.f * 3 + 0.2 * sin63(t * 5 + i)));
+            ru.xy(g.s, g.x, g.y, po).addScaledVector(U, hy).addScaledVector(T, cos63(a) * R2).addScaledVector(B2, sin64(a) * R2);
+            v.copy(T).multiplyScalar(cos63(a)).addScaledVector(B2, sin64(a));
+            Q2.setFromUnitVectors(z.set(0, 0, 1), v);
+            Q2.multiply(new Quaternion().setFromAxisAngle(z.set(0, 0, 1), y.f * 3 + 0.2 * sin64(t * 5 + i)));
             sz = 0.3 * g.k;
           }
         }
         if (!y.kl) {
-          y.od = max63(0, y.od - dt);
+          y.od = max64(0, y.od - dt);
           y.x ??= xZ(ru, y.s, p.th) + y.q * 2.4 * k;
-          y.s += 0.18 * k * sin63(t * 0.4 + y.f) * dt;
-          const x = cl(y.x + 0.5 * k * sin63(t * 0.5 + y.f * 2), -ru.promien(y.s) * 0.85, ru.promien(y.s) * 0.85);
-          ru.xy(y.s, x, ru.y(y.s, x) + (y.h + 0.16 * sin63(t * 1.1 + y.f)) * k, po);
+          y.s += 0.18 * k * sin64(t * 0.4 + y.f) * dt;
+          const x = cl(y.x + 0.5 * k * sin64(t * 0.5 + y.f * 2), -ru.promien(y.s) * 0.85, ru.promien(y.s) * 0.85);
+          ru.xy(y.s, x, ru.y(y.s, x) + (y.h + 0.16 * sin64(t * 1.1 + y.f)) * k, po);
           const d = tu ? po.distanceTo(X.srodek) / k : 99;
           if (d < 2.4 && !y.od) po.lerp(X.srodek, 0.25 * gl(2.4, 0.8, d));
           if (d < 0.85 && !y.od && n < MAX) {
@@ -61417,21 +61929,21 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             X.iskry(X.DR.blask, 2, 0.09, ZL, 0.7);
             X.ostrzez("IgA przyklei\u0142y si\u0119 do futra i Ci\u0119 spowalniaj\u0105. Strz\u0105\u015Bnij je skokiem.", "iga");
           }
-          Q.setFromEuler(E2.set(t * 0.5 + y.f, t * 0.37 + i, y.f));
+          Q2.setFromEuler(E2.set(t * 0.5 + y.f, t * 0.37 + i, y.f));
           sz *= 1 - 0.7 * gl(2.4, 3.5, y.od);
         }
-        M3.compose(po, Q, z.set(sz, sz, sz));
+        M3.compose(po, Q2, z.set(sz, sz, sz));
         im.setMatrixAt(i, M3);
       });
       im.instanceMatrix.needsUpdate = true;
-      if (n) X.wolno = min58(X.wolno, X.spokojny ? 1 - 0.05 * n : 1 - 0.105 * n * (1 - 0.4 * X.latwo("makrofag")));
+      if (n) X.wolno = min59(X.wolno, X.spokojny ? 1 - 0.05 * n : 1 - 0.105 * n * (1 - 0.4 * X.latwo("makrofag")));
     }, zniszcz() {
       sw.g.remove(im);
     } };
   } };
 
   // wrogowie/panetha.js
-  var { sin: sin64, cos: cos63, min: min59, max: max64, abs: abs60, PI: PI51, sqrt: sqrt44 } = Math;
+  var { sin: sin65, cos: cos64, min: min60, max: max65, abs: abs61, PI: PI52, sqrt: sqrt45 } = Math;
   var POM = kol3("#ff7a35");
   var ZAR = kol3("#ff9a4a");
   var panetha_default = { typ: "panetha", zbuduj(X, p, sw) {
@@ -61469,7 +61981,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if ((tI -= dt) < 0) {
             tI = 0.07;
             const a = Math.random() * TAU, r = 1 * (1 - sal.t / ost) + 0.12;
-            X.dr.dodaj({ sw, p: z.p.clone().addScaledVector(z.t, cos63(a) * r * k).addScaledVector(z.b, sin64(a) * r * k).addScaledVector(z.n, 0.25 * k), v: V7().addScaledVector(z.t, -cos63(a) * r * 1.6).addScaledVector(z.b, -sin64(a) * r * 1.6), r: 0.07 + 0.07 * sal.t / ost, zycie: 0.55, typ: X.DR.ziarno, kol: POM, k });
+            X.dr.dodaj({ sw, p: z.p.clone().addScaledVector(z.t, cos64(a) * r * k).addScaledVector(z.b, sin65(a) * r * k).addScaledVector(z.n, 0.25 * k), v: V7().addScaledVector(z.t, -cos64(a) * r * 1.6).addScaledVector(z.b, -sin65(a) * r * 1.6), r: 0.07 + 0.07 * sal.t / ost, zycie: 0.55, typ: X.DR.ziarno, kol: POM, k });
           }
           if (!sal.kr) {
             sal.kr = 1;
@@ -61480,8 +61992,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (!sal.cel) sal.cel = X.srodek.clone();
           while (sal.n < ile && sal.t > ost + sal.n * 0.07) {
             sal.n++;
-            const cel = sal.cel.clone().addScaledVector(z.t, (Math.random() - 0.5) * 1.3 * k).addScaledVector(z.b, (Math.random() - 0.5) * 1.3 * k), st3 = z.p.clone().addScaledVector(z.n, 0.3 * k), D = cel.sub(st3).divideScalar(k), T = max64(0.45, D.length() / 7.5), G3 = 5, dol3 = ru.v3(ru.U, z.s).negate(), v = D.divideScalar(T).addScaledVector(dol3, -0.5 * G3 * T);
-            X.dr.dodaj({ sw, p: st3, v, r: 0.13 + 0.05 * Math.random(), zycie: T * 1.5, typ: X.DR.ziarno, kol: POM, k, graw: G3, dol: dol3, wazne: 1, traf: (q) => {
+            const cel = sal.cel.clone().addScaledVector(z.t, (Math.random() - 0.5) * 1.3 * k).addScaledVector(z.b, (Math.random() - 0.5) * 1.3 * k), st3 = z.p.clone().addScaledVector(z.n, 0.3 * k), D2 = cel.sub(st3).divideScalar(k), T = max65(0.45, D2.length() / 7.5), G4 = 5, dol3 = ru.v3(ru.U, z.s).negate(), v = D2.divideScalar(T).addScaledVector(dol3, -0.5 * G4 * T);
+            X.dr.dodaj({ sw, p: st3, v, r: 0.13 + 0.05 * Math.random(), zycie: T * 1.5, typ: X.DR.ziarno, kol: POM, k, graw: G4, dol: dol3, wazne: 1, traf: (q) => {
               if (g.sw != sw || q.p.distanceTo(X.srodek) > 0.52 * k) return false;
               X.ubytek(sila * lerp2(1, 0.5, L4), "panetha", p.id);
               if (!X.cisza) {
@@ -61499,7 +62011,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // wrogowie/cofka.js
-  var { sin: sin65, min: min60, max: max65, abs: abs61, hypot: hypot46 } = Math;
+  var { sin: sin66, min: min61, max: max66, abs: abs62, hypot: hypot47 } = Math;
   var KW2 = kol3("#f6e27a");
   var N3 = 26;
   var M2 = 9;
@@ -61544,13 +62056,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         m.visible = h > 0.02 && bl > -6 && bl < 30;
         if (m.visible) {
           for (let i = 0; i <= N3; i++) {
-            const s = cl(lerp2(czolo - 0.4 * k, p.s + 2.2 * k, i / N3), 0.1, ru.L - 0.1), R2 = ru.promien(s), kk = ru.skala(s), wys = h * gl(0, 2.6 * k, s - czolo) * (0.95 + 0.1 * sin65(s / k * 1.7 - X.S.t * 5)), y = -R2 * lerp2(1.02, -0.12, wys);
+            const s = cl(lerp2(czolo - 0.4 * k, p.s + 2.2 * k, i / N3), 0.1, ru.L - 0.1), R2 = ru.promien(s), kk = ru.skala(s), wys = h * gl(0, 2.6 * k, s - czolo) * (0.95 + 0.1 * sin66(s / k * 1.7 - X.S.t * 5)), y = -R2 * lerp2(1.02, -0.12, wys);
             ru.v3(ru.U, s, U);
             for (let j = 0; j <= M2; j++) {
               const q = i * (M2 + 1) + j, x = (j / M2 * 2 - 1) * R2 * 0.98;
               ru.xy(s, x, y, v).sub(c0).toArray(po, 3 * q);
               U.toArray(go, 3 * q);
-              gb[q] = min60((R2 * 0.86 - hypot46(x, y)) / kk * 2.2, wys * 4 - 0.06);
+              gb[q] = min61((R2 * 0.86 - hypot47(x, y)) / kk * 2.2, wys * 4 - 0.06);
               uw[2 * q] = ru.miarka(s) + X.S.t * 0.6 * (t < 5 ? 1 : -1);
               uw[2 * q + 1] = x / kk;
             }
@@ -61584,9 +62096,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   } };
 
   // swiat/sciana-zoladka.js
-  var { cos: cos64, sin: sin66, hypot: hypot47, min: min61, max: max66, exp: exp54, abs: abs62, PI: PI52 } = Math;
+  var { cos: cos65, sin: sin67, hypot: hypot48, min: min62, max: max67, exp: exp55, abs: abs63, PI: PI53 } = Math;
   var OB6 = 24;
-  var C21 = { wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c4a4"), cien: barwa("#7a2b45") };
+  var C22 = { wl: barwa("#f6b9a8"), mi: barwa("#d8554f"), po: barwa("#f6c4a4"), cien: barwa("#7a2b45") };
   var zMi = (s) => gl(12.5, 16.5, s) * gl(33, 28.5, s);
   var zPo = (s) => gl(28.5, 34, s);
   var sciana_zoladka_default = {
@@ -61606,7 +62118,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const R2 = gr2.R0(w.s, w.th), a = gr2.punkt(w.s, w.th, R2 - 0.5), kier = gr2.punkt(w.s, w.th, R2 + 1).sub(gr2.punkt(w.s, w.th, R2)), T = gr2.v3(gr2.T, w.s), q = kier.clone(), os = [a.toArray()], p = a.clone();
       for (let i = 1; i <= 20; i++) {
         const t = i / 20;
-        q.copy(kier).addScaledVector(T, 0.55 * sin66(t * 2.6)).add(new Vector3(0, -0.25 * sin66(t * 5), 0.35 * sin66(t * 4))).normalize();
+        q.copy(kier).addScaledVector(T, 0.55 * sin67(t * 2.6)).add(new Vector3(0, -0.25 * sin67(t * 5), 0.35 * sin67(t * 4))).normalize();
         p.addScaledVector(q, 4.4);
         os.push(p.toArray());
       }
@@ -61624,17 +62136,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           let i = 0;
           while (i < b.length - 2 && s > b[i + 1][0]) i++;
           const r = lerp2(b[i][1], b[i + 1][1], gl(b[i][0], b[i + 1][0], s)), z = L4 - s;
-          return z < 14 ? r * Math.sqrt(max66(4e-4, 1 - (1 - z / 14) ** 2)) : r;
+          return z < 14 ? r * Math.sqrt(max67(4e-4, 1 - (1 - z / 14) ** 2)) : r;
         },
         relief: (s, th) => {
-          const m = zMi(s), p2 = zPo(s), l = 1 - max66(m, p2), a2 = th / TAU;
+          const m = zMi(s), p2 = zPo(s), l = 1 - max67(m, p2), a2 = th / TAU;
           let h = 0;
           if (l > 0) h += l * (0.55 * szum(s / 2.6, a2 * 7, 7) + 0.28 * szum(s / 1.1, a2 * 16, 16));
           if (m > 0) {
-            const f2 = s * 0.62 + 0.45 * szum(s / 5, a2 * 5, 5), g = abs62(f2 - Math.round(f2)) * 2;
+            const f2 = s * 0.62 + 0.45 * szum(s / 5, a2 * 5, 5), g = abs63(f2 - Math.round(f2)) * 2;
             h += m * (0.42 * (1 - g * g) * (1 + 0.4 * szum(f2, a2 * 9, 9)));
           }
-          if (p2 > 0) h += p2 * (0.95 * szum(s / 9, a2 * 6, 6) + 0.55 * (1 - abs62(szum(s / 22 + 3, a2 * 13 + s * 0.06, 13)) * 2.4));
+          if (p2 > 0) h += p2 * (0.95 * szum(s / 9, a2 * 6, 6) + 0.55 * (1 - abs63(szum(s / 22 + 3, a2 * 13 + s * 0.06, 13)) * 2.4));
           return h * gl(0, 2, s);
         }
       });
@@ -61646,9 +62158,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     barwa(s, th, i, k, m) {
       const a = zMi(s), p = zPo(s), g = cl(0.55 - i.zag * 0.8);
       for (let t = 0; t < 3; t++) {
-        let c = lerp2(C21.wl[t], C21.mi[t], a);
-        c = lerp2(c, C21.po[t], p);
-        k[t] = lerp2(C21.cien[t], c, 0.35 + 0.65 * g);
+        let c = lerp2(C22.wl[t], C22.mi[t], a);
+        c = lerp2(c, C22.po[t], p);
+        k[t] = lerp2(C22.cien[t], c, 0.35 + 0.65 * g);
       }
       m[0] = a;
       m[2] = 0.7;
@@ -61664,19 +62176,19 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
    vec4 k3=vec4(9.); if(po>.01) k3=krata(tKom,vUv.xy*vec2(.5,1.5)/${OB6}.*2.+.11); float f3=smoothstep(.22,.13,length(k3.xy))*po*step(.70,k3.w); alb=mix(alb,vec3(.52,.26,.50),f3*.6); prze=.85; mokro=mix(.55,.22,mi);` }),
     /** wyposażenie wnętrza: naczynia włosowate, pęczki kolagenowe, tętniczka i żyłka z krwinkami, splot podśluzowy (Meissnera) */
     obiekty(ru, gest = 1) {
-      const r = ziarno(12), G3 = [];
-      const rur = (P2, rad, boki, seg, rodz, kol4, fala = 0) => G3.push({ P: P2, rad, boki: Math.max(5, Math.round(boki * gest)), seg, rodz, kol: kol4 });
+      const r = ziarno(12), G4 = [];
+      const rur = (P2, rad, boki, seg, rodz, kol4, fala = 0) => G4.push({ P: P2, rad, boki: Math.max(5, Math.round(boki * gest)), seg, rodz, kol: kol4 });
       const pt = (s, th, q2) => ru.punkt(s, th, ru.R0(s, th) * q2);
       for (let i = 0; i < 5; i++) {
         const s = 2.5 + i * 2.3, t = r() * TAU, o = [];
-        for (let j = 0; j <= 8; j++) o.push(pt(s + sin66(j / 8 * PI52) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.16 - 0.3 * sin66(j / 8 * PI52) + 0.06 * (r() - 0.5)));
+        for (let j = 0; j <= 8; j++) o.push(pt(s + sin67(j / 8 * PI53) * 2.6, t + (j / 8 - 0.5) * 2.6, 1.16 - 0.3 * sin67(j / 8 * PI53) + 0.06 * (r() - 0.5)));
         rur(o, 0.3, 9, 26, 1, barwa("#e8574f"));
       }
       for (let i = 0; i < 34; i++) {
-        const s = lerp2(37, ru.L - 9, r()), t = r() * TAU, sz = 0.5 + r() * 1.3, d = (r() - 0.5) * 20, o = [], w = lerp2(0.72 + r() * 0.26, 1, gl(1.9, 1, abs62(t > PI52 ? t - TAU : t)));
+        const s = lerp2(37, ru.L - 9, r()), t = r() * TAU, sz = 0.5 + r() * 1.3, d = (r() - 0.5) * 20, o = [], w = lerp2(0.72 + r() * 0.26, 1, gl(1.9, 1, abs63(t > PI53 ? t - TAU : t)));
         for (let j = 0; j <= 6; j++) {
           const x = j / 6 * 2 - 1;
-          o.push(pt(cl(s + x * d * 0.5, 33, ru.L - 1.5), t + x * sz, 1.06 - (1.06 - w) * (1 - x * x) + 0.03 * sin66(j * 2 + i)));
+          o.push(pt(cl(s + x * d * 0.5, 33, ru.L - 1.5), t + x * sz, 1.06 - (1.06 - w) * (1 - x * x) + 0.03 * sin67(j * 2 + i)));
         }
         rur(o, 0.16 + r() * 0.34, 8, 20, 0, barwa(["#ffdcc4", "#f7c3a4", "#ffcdb4"][i % 3]));
       }
@@ -61684,7 +62196,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const o = [];
         for (let j = 0; j <= 14; j++) {
           const s = lerp2(32, ru.L - 1, j / 14);
-          o.push(pt(s, t0 + 0.5 * sin66(j * 0.8 + f2), q2 + 0.05 * sin66(j * 1.3 + f2)));
+          o.push(pt(s, t0 + 0.5 * sin67(j * 0.8 + f2), q2 + 0.05 * sin67(j * 1.3 + f2)));
         }
         rur(o, rad, 14, 90, 1, kol4);
       };
@@ -61693,7 +62205,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const ner = [], gl_ = [];
       for (let j = 0; j <= 12; j++) {
         const s = lerp2(33, ru.L - 2, j / 12);
-        ner.push(pt(s, -1.75 + 0.28 * sin66(j * 0.7), 0.8));
+        ner.push(pt(s, -1.75 + 0.28 * sin67(j * 0.7), 0.8));
       }
       rur(ner, 0.42, 10, 80, 2, barwa("#ffd76a"));
       for (let i = 0; i < 4; i++) {
@@ -61703,7 +62215,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         rur(o, 0.16, 6, 20, 2, barwa("#ffd76a"));
       }
       let nv = 0, ni = 0;
-      for (const g of G3) {
+      for (const g of G4) {
         nv += (g.seg + 1) * (g.boki + 1);
         ni += g.seg * g.boki * 6;
       }
@@ -61711,13 +62223,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const po = new Float32Array(3 * nv), no = new Float32Array(3 * nv), uv = new Float32Array(3 * nv), ko = new Float32Array(3 * nv), ix = new Uint32Array(ni);
       let q = 0, z = 0;
       const v = new Vector3(), n = new Vector3(), b = new Vector3();
-      for (const g of G3) {
+      for (const g of G4) {
         const c = new CatmullRomCurve3(g.P), F3 = c.computeFrenetFrames(g.seg), L4 = c.getLength(), b0 = q;
         for (let i = 0; i <= g.seg; i++) {
           c.getPointAt(i / g.seg, v);
           for (let j = 0; j <= g.boki; j++, q++) {
             const a = j / g.boki * TAU;
-            n.copy(F3.normals[i]).multiplyScalar(cos64(a)).addScaledVector(F3.binormals[i], sin66(a));
+            n.copy(F3.normals[i]).multiplyScalar(cos65(a)).addScaledVector(F3.binormals[i], sin67(a));
             b.copy(v).addScaledVector(n, g.rad).toArray(po, 3 * q);
             n.toArray(no, 3 * q);
             uv.set([i / g.seg * L4, a / TAU, g.rodz], 3 * q);
@@ -61756,10 +62268,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         fragmentShader: GLSL_SW + `varying vec3 vP,vN,vL; varying float vQ; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); float nv=max(dot(N,V),0.); vec3 a=vec3(.98,.66,.42); vec4 r=texture2D(tRozne,vL.xy*.35+vQ*.13); a=mix(a,vec3(.72,.38,.62),smoothstep(.45,.65,r.g)*.45); float j=smoothstep(.80,.88,nv),jj=smoothstep(.985,.992,nv); a=mix(a,vec3(1.,.90,.86),j*.75); a=mix(a,vec3(.42,.12,.40),jj); float b=pow(max(0.,sin(uCzas*1.7+vQ*2.)),12.); vec3 c=swiatlo(a,N,V,vP,1.,.8,1.)+vec3(1.,.72,.3)*b*.28; gl_FragColor=vec4(wyjscie(zamgl(c,vP)),1.);
 #include <colorspace_fragment>
 }`
-      }), komN2), M3 = new Matrix4(), Q = new Quaternion();
+      }), komN2), M3 = new Matrix4(), Q2 = new Quaternion();
       for (let i = 0; i < komN2; i++) {
         const t = pt(s0 + (i % 4 - 1.5) * 2.3 + r(), -1.75 + (i < 4 ? 0.16 : -0.17) + (r() - 0.5) * 0.1, 0.8), e2 = 0.85 + r() * 0.45;
-        M3.compose(t, Q.identity(), new Vector3(e2, e2 * 0.92, e2));
+        M3.compose(t, Q2.identity(), new Vector3(e2, e2 * 0.92, e2));
         im.setMatrixAt(i, M3);
       }
       im.computeBoundingSphere();
@@ -61771,8 +62283,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // wrogowie/blaszka.js
-  var { sin: sin67, cos: cos65, max: max67, min: min62, abs: abs63, sqrt: sqrt45, PI: PI53 } = Math;
-  var C22 = { ko: barwa("#ffd2ba"), wl: barwa("#f7a9a4"), ty: barwa("#f6b0a4"), cien: barwa("#7a2b45") };
+  var { sin: sin68, cos: cos66, max: max68, min: min63, abs: abs64, sqrt: sqrt46, PI: PI54 } = Math;
+  var C23 = { ko: barwa("#ffd2ba"), wl: barwa("#f7a9a4"), ty: barwa("#f6b0a4"), cien: barwa("#7a2b45") };
   var R = [[0, 2.6], [3, 4.4], [9, 5.4], [14, 3.5], [20, 6.6], [32, 7.8], [46, 7.2], [52, 3], [55.5, 1.02], [60.5, 1.02], [64, 2.7], [71, 5.8], [84, 6.4], [96, 5.2]];
   var blaszka_default = {
     id: "wz-blaszka",
@@ -61784,16 +62296,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const g = new Group(), os = [], OB7 = 24;
       for (let i = 0; i <= 30; i++) {
         const t = i / 30 * 96;
-        os.push([4.5 * sin67(t / 19) * gl(10, 34, t), -t - 1.8, 4 * sin67(t / 23 + 0.4) * gl(10, 34, t)]);
+        os.push([4.5 * sin68(t / 19) * gl(10, 34, t), -t - 1.8, 4 * sin68(t / 23 + 0.4) * gl(10, 34, t)]);
       }
       const ru = new Rura({ id: "wz-blaszka", os, gora: [0, 0, 1], wygladzR: 0, wygladzK: 0, krok: 0.25, obwod: OB7, miara: () => 1, r: (s, L4) => {
         let i = 0;
         while (i < R.length - 2 && s > R[i + 1][0]) i++;
         const r2 = lerp2(R[i][1], R[i + 1][1], gl(R[i][0], R[i + 1][0], s)), z = L4 - s;
-        return z < 9 ? r2 * sqrt45(max67(4e-4, 1 - (1 - z / 9) ** 2)) : r2;
+        return z < 9 ? r2 * sqrt46(max68(4e-4, 1 - (1 - z / 9) ** 2)) : r2;
       }, relief: (s, th) => {
-        const r2 = gl(1.2, 6, s < 55 ? min62(6, s) : 6), a = th / TAU, sz = gl(49, 54, s) * gl(63, 59, s), d = gl(3.2, 6.5, s > 14 && s < 50 ? 7 : 4);
-        return ((0.46 + 0.5 * d) * lerp2(0.42, 1.15, gl(0.5, 1.5, abs63(th))) * szum(s / lerp2(3, 5.5, d), a * 7, 7) + 0.26 * szum(s / 1.3, a * 16, 16)) * lerp2(1, 0.16, sz) * r2 * gl(0, 2, s);
+        const r2 = gl(1.2, 6, s < 55 ? min63(6, s) : 6), a = th / TAU, sz = gl(49, 54, s) * gl(63, 59, s), d = gl(3.2, 6.5, s > 14 && s < 50 ? 7 : 4);
+        return ((0.46 + 0.5 * d) * lerp2(0.42, 1.15, gl(0.5, 1.5, abs64(th))) * szum(s / lerp2(3, 5.5, d), a * 7, 7) + 0.26 * szum(s / 1.3, a * 16, 16)) * lerp2(1, 0.16, sz) * r2 * gl(0, 2, s);
       } });
       ru.k.fill(1);
       for (let i = 0; i <= ru.n; i++) ru.su[i] = i * ru.ds;
@@ -61802,8 +62314,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const kol4 = (s, th, i, k, m) => {
         const q = cl(0.55 - i.zag * 0.7), a = gl(12, 19, s), b = gl(62, 70, s), sz = gl(50, 55, s) * gl(62, 58, s);
         for (let t = 0; t < 3; t++) {
-          const c = lerp2(lerp2(C22.ko[t], C22.wl[t], a), C22.ty[t], b * 0.5 + sz * 0.4);
-          k[t] = lerp2(C22.cien[t], c, 0.35 + 0.65 * q);
+          const c = lerp2(lerp2(C23.ko[t], C23.wl[t], a), C23.ty[t], b * 0.5 + sz * 0.4);
+          k[t] = lerp2(C23.cien[t], c, 0.35 + 0.65 * q);
         }
         m[0] = 0.35 * sz;
         m[2] = 0.7;
@@ -61812,9 +62324,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       };
       const N5 = 7;
       for (let z = 0; z < N5; z++) {
-        const ge = ru.odcinek(z * ru.L / N5, (z + 1) * ru.L / N5, { gest: 0.34 / jak, ln: Math.round(92 * jak / 4) * 4, barwa: kol4 }), me = new Mesh(ge, mat6);
-        me.position.copy(ge.userData.c);
-        g.add(me);
+        const ge = ru.odcinek(z * ru.L / N5, (z + 1) * ru.L / N5, { gest: 0.34 / jak, ln: Math.round(92 * jak / 4) * 4, barwa: kol4 }), me2 = new Mesh(ge, mat6);
+        me2.position.copy(ge.userData.c);
+        g.add(me2);
       }
       const r = ziarno(31), pt = (s, th, q) => ru.punkt(s, th, ru.R0(s, th) * q), P2 = [];
       for (let i = 0; i < 15; i++) {
@@ -61827,12 +62339,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       for (const [t0, f2] of [[1.55, 0], [-1.75, 2]]) {
         const o = [];
-        for (let j = 0; j <= 10; j++) o.push(pt(lerp2(17, 50, j / 10), t0 + 0.5 * sin67(j * 0.9 + f2), 0.9 + 0.05 * sin67(j * 1.7 + f2)));
+        for (let j = 0; j <= 10; j++) o.push(pt(lerp2(17, 50, j / 10), t0 + 0.5 * sin68(j * 0.9 + f2), 0.9 + 0.05 * sin68(j * 1.7 + f2)));
         P2.push({ P: o, rad: 0.46, kol: barwa("#e8574f"), rodz: 1, boki: 10, seg: 60 });
       }
       {
         const o = [];
-        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(65, 93, j / 9), 1.5 + 0.4 * sin67(j), 0.9));
+        for (let j = 0; j <= 9; j++) o.push(pt(lerp2(65, 93, j / 9), 1.5 + 0.4 * sin68(j), 0.9));
         P2.push({ P: o, rad: 0.5, kol: barwa("#e8574f"), rodz: 1, boki: 10, seg: 44 });
       }
       g.add(rurki(P2, jak));
@@ -61852,7 +62364,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         kraina: (s) => ({ n: s < 14 ? "Kieszonka pod kom\xF3rk\u0105 M" : s < 52 ? "Blaszka w\u0142a\u015Bciwa" : s < 64 ? "Szczelina mi\u0119dzy kom\xF3rkami" : "Zak\u0105tek przeciwcia\u0142 IgA", k: this }),
         karty: [{ karta: "k-jc-komorki-m", s: 9, th: -0.55 }, { karta: "k-jc-blaszka", s: 65.5, th: 0.5 }, { karta: "k-ogol-iga", s: 78, th: -0.5 }],
         wejscia: [{ id: "wz-wyjscie", s: ru.L - 8, th: 0, zasieg: 4.5, przycisk: "Wyp\u0142y\u0144 razem z IgA do \u015Bwiat\u0142a jelita", wz: (X, w) => {
-          const q = X.swiat("wz-blaszka").skad, r2 = q.sw.ru, k = r2.skala(q.s), s = min62(r2.L - k, q.s + 5.2 * k);
+          const q = X.swiat("wz-blaszka").skad, r2 = q.sw.ru, k = r2.skala(q.s), s = min63(r2.L - k, q.s + 5.2 * k);
           X.przejdz({ do: q.sw, s, x: 0, wciag: 0.9, tint: "#fff3c8", po: () => X.iskry(X.DR.blask, 6, 0.1, X.kolory.blask, 0.9) });
         } }]
       };
@@ -61860,12 +62372,30 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // wyzwania.js
-  var { sin: sin68, cos: cos66, min: min63, max: max68, abs: abs64, exp: exp55, log: log6, hypot: hypot48, PI: PI54, sign: sign3 } = Math;
+  var { sin: sin69, cos: cos67, min: min64, max: max69, abs: abs65, exp: exp56, log: log6, hypot: hypot49, PI: PI55, sign: sign3 } = Math;
   var MODULY = Object.fromEntries([kwas_default, sluz_default, zwieracz_default, komorka_m_default, makrofag_default, iga_default, panetha_default, cofka_default].map((m) => [m.typ, m]));
   var KWASNE = /^(dno-trzon|odzwiernik|trzon|wpust-zoladka)$/;
   var KONIEC = { zasieg: 46, odpornosc: 2.6 };
   function wyzwania(h) {
     const { S, g, c, zb, P: P2, sc, ob, poz, qR } = h, tel = P2.dot, dr = drobiny(tel ? 80 : 150), osl = oslona(tel), bab = babel(tel), E2 = ekran(P2.G, { tel });
+    const KS = "brzuszek:gra:spotkania", typId = {}, spot = (() => {
+      try {
+        return JSON.parse(localStorage.getItem(KS)) || {};
+      } catch {
+        return {};
+      }
+    })();
+    function spotkaj(p) {
+      typId[p.id] = p.typ;
+      const L4 = spot[p.typ] ||= [];
+      if (L4.length < 2 && !L4.includes(p.id)) {
+        L4.push(p.id);
+        try {
+          localStorage.setItem(KS, JSON.stringify(spot));
+        } catch {
+        }
+      }
+    }
     sc.add(dr.m, bab.m);
     ob.add(osl.m);
     const swiaty = /* @__PURE__ */ new Map(), moje = {}, porazki = /* @__PURE__ */ new Map(), kolory = { para: kol3("#fff3c4"), kwas: kol3("#f0dc5a"), sluz: kol3("#c8f5e6"), blask: kol3("#fff2c0"), babel: kol3("#ffffff") };
@@ -61899,29 +62429,32 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         return S.t < odp || !!prz || !!lad || !!S.przej;
       },
       // cisza = zagrożenia widać, ale nie krzywdzą
-      latwo: (id) => cl(((porazki.get(id) || 0) - 2) / 2),
-      // po trzech przegranych w tym samym miejscu 0,5, potem 1
+      latwo: (id) => {
+        const t = typId[id] || id, L4 = spot[t], i = L4 ? L4.indexOf(id) : -1;
+        return max69(cl(((porazki.get(id) || 0) - 1) / 2), i == 0 || t == id && (!L4 || L4.length < 2) ? 0.65 : i == 1 ? 0.3 : 0);
+      },
+      // pierwsze spotkanie z danym rodzajem zagrożenia łagodne, drugie trochę; po dwóch przegranych w tym samym miejscu 0,5, potem 1
       odleglosc: (sw, p) => sw == g.sw ? p.distanceTo(srodek2) / g.k : 1e4,
       get srodek() {
         return srodek2;
       },
       ubytek(o, powod, id) {
         if (this.cisza || spokojny) return;
-        this.oslonka = max68(0, this.oslonka - o);
+        this.oslonka = max69(0, this.oslonka - o);
         ubylo = S.t;
         this.id = id;
         this.powod = powod;
         if (this.oslonka <= 0) przegrana(powod, id);
       },
       przybytek(o) {
-        this.oslonka = min63(1, this.oslonka + o);
+        this.oslonka = min64(1, this.oslonka + o);
       },
       przegrana: (powod, id, w, o) => przegrana(powod, id, w, o),
       pchnij(s, x, y = 0) {
         pch.s += s;
         pch.x += x;
         if (y && !prz) {
-          g.vy = max68(g.vy, y);
+          g.vy = max69(g.vy, y);
           g.ziemia = false;
         }
       },
@@ -61930,7 +62463,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           navigator.vibrate?.(sila);
         } catch {
         }
-        if (!t || !klucz || P2.ust?.podpowiedzi === false) return;
+        if (!t || !klucz || P2.ust?.podpowiedzi === false || spokojny && /^(kwas|kwas2|osl2|makrofag|cofka|zwieracz|panetha)$/.test(klucz)) return;
         const b = czytaj("wyz-podp", {});
         if (b[klucz]) return;
         b[klucz] = 1;
@@ -61985,8 +62518,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           z.push({ p, M: MODULY[x.typ], m: null });
           MODULY[x.typ].teren?.(X, p, sw);
         }
-        const k = sw.ru.skala(q.s0), we = min63(q.s1, q.s0 + (sw.K ? 5.5 : 6) * k);
-        if (sw.K) pz2.push({ s: q === K3[0] ? max68(we, h.start * sw.ru.L) : we + (sw.wsp?.zwieracz == q.s0 ? 2.5 * k : 0), th: 0, n: q.n, we: 1 });
+        const k = sw.ru.skala(q.s0), we = min64(q.s1, q.s0 + (sw.K ? 5.5 : 6) * k);
+        if (sw.K) pz2.push({ s: q === K3[0] ? max69(we, h.start * sw.ru.L) : we + (sw.wsp?.zwieracz == q.s0 ? 2.5 * k : 0), th: 0, n: q.n, we: 1 });
         for (const x of (sw.K ? q.k?.zapis : sw.zapis || q.k?.zapis) || R2.zapis || []) pz2.push({ s: gdzie(x), th: x.th || 0, n: x.n || q.n });
       }
       for (const p of pz2) {
@@ -62002,12 +62535,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       p.x ??= xZ(ru, p.s, p.th);
       const ok2 = (s, x) => {
         const y = ru.y(s, x);
-        return !(ru.plyn && ru.plyn(s) > y - 0.05 * k) && abs64(ru.y(s, x + 0.3 * k) - ru.y(s, x - 0.3 * k)) < 0.8 * k && abs64(ru.y(min63(ru.L, s + 0.3 * k), x) - ru.y(max68(0, s - 0.3 * k), x)) < 0.8 * k;
+        return !(ru.plyn && ru.plyn(s) > y - 0.05 * k) && abs65(ru.y(s, x + 0.3 * k) - ru.y(s, x - 0.3 * k)) < 0.8 * k && abs65(ru.y(min64(ru.L, s + 0.3 * k), x) - ru.y(max69(0, s - 0.3 * k), x)) < 0.8 * k;
       };
       if (ok2(p.s, p.x)) return p;
       for (let d = 1; d < 40; d++) for (const [a, b] of [[0, 1], [0, -1], [1, 0], [-1, 0], [1, 0.7], [-1, -0.7], [1, -0.7], [-1, 0.7]]) {
         const s = cl(p.s + a * d * 0.45 * k, k, ru.L - k), x = p.x + b * d * 0.3 * k;
-        if (abs64(x) < ru.promien(s) * 0.72 && ok2(s, x)) {
+        if (abs65(x) < ru.promien(s) * 0.72 && ok2(s, x)) {
           p.s = s;
           p.x = x;
           return p;
@@ -62037,7 +62570,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function pilnujZapisu() {
       const sw = g.sw, ru = g.ru, m = ru.miarka(g.s);
       if (S.przej || prz || lad) return;
-      const skok = ostSw && (sw != ostSw || abs64(m - ostS) > 6);
+      const skok = ostSw && (sw != ostSw || abs65(m - ostS) > 6);
       if (!zapis) {
         const p = suche({ sw, s: g.s, x: g.x, n: sw.kraina(g.s)?.n, id: "start", kier: 0 });
         ustawZapis(p, true);
@@ -62050,8 +62583,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       ostSw = sw;
       ostS = m;
       if (S.t < 1 || !(g.ziemia || g.plywa)) return;
-      for (const p of swiaty.get(sw)?.pz || []) if (abs64(ru.miarka(p.s) - m) < 1.6 && p.id != zapis.id) {
-        p.kier = abs64(kat(c.yaw)) < PI54 / 2 ? 0 : PI54;
+      for (const p of swiaty.get(sw)?.pz || []) if (abs65(ru.miarka(p.s) - m) < 1.6 && p.id != zapis.id) {
+        p.kier = abs65(kat(c.yaw)) < PI55 / 2 ? 0 : PI55;
         ustawZapis(p, S.t < odp);
       }
     }
@@ -62075,7 +62608,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       for (let i = 0; i < (tel ? 9 : 16); i++) {
         const a = i / 16 * TAU * 2.6;
-        iskra(powod == "makrofag" ? DR.babel : powod == "panetha" ? DR.ziarno : powod == "zwieracz" ? DR.blask : DR.para, V7(cos66(a) * 0.3, 0.3 + i % 4 * 0.15, sin68(a) * 0.3), powod == "panetha" ? 0.06 : 0.16, 1.1, powod == "makrofag" ? kol3("#d9c2ff") : powod == "panetha" ? kol3("#ff8a3c") : kolory.para, 1.1, 0.5);
+        iskra(powod == "makrofag" ? DR.babel : powod == "panetha" ? DR.ziarno : powod == "zwieracz" ? DR.blask : DR.para, V7(cos67(a) * 0.3, 0.3 + i % 4 * 0.15, sin69(a) * 0.3), powod == "panetha" ? 0.06 : 0.16, 1.1, powod == "makrofag" ? kol3("#d9c2ff") : powod == "panetha" ? kol3("#ff8a3c") : kolory.para, 1.1, 0.5);
       }
       powroty = powroty.filter((t) => S.t - t < 30);
       if (powroty.length && S.t - powroty[powroty.length - 1] < 6) wLoku++;
@@ -62087,7 +62620,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return true;
     }
     const bezpieczny = (p) => !(swiaty.get(p.sw)?.z || []).some((z) => z.m?.grozi?.(p.s, p.x));
-    const GAG = { zwieracz: (t) => [1 - 0.38 * gl(0, 0.12, t) * gl(0.5, 0.3, t), 1 + 0.42 * gl(0, 0.12, t) * gl(0.5, 0.3, t)], kwas: (t) => [1 + 0.05 * sin68(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], cofka: (t) => [1 + 0.05 * sin68(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], strumien: (t) => [1 + 0.16 * gl(0, 0.1, t) * gl(0.5, 0.2, t), 1 - 0.22 * gl(0, 0.1, t) * gl(0.5, 0.2, t)], makrofag: (t) => [1 - 0.22 * gl(0, 0.25, t) * gl(0.6, 0.4, t), 1 - 0.12 * gl(0, 0.25, t) * gl(0.6, 0.4, t)], panetha: (t) => [1 + 0.07 * sin68(t * 36) * gl(0.5, 0, t), 1] };
+    const GAG = { zwieracz: (t) => [1 - 0.38 * gl(0, 0.12, t) * gl(0.5, 0.3, t), 1 + 0.42 * gl(0, 0.12, t) * gl(0.5, 0.3, t)], kwas: (t) => [1 + 0.05 * sin69(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], cofka: (t) => [1 + 0.05 * sin69(t * 42) * gl(0.45, 0, t), 1 - 0.16 * gl(0, 0.3, t) * gl(0.6, 0.4, t)], strumien: (t) => [1 + 0.16 * gl(0, 0.1, t) * gl(0.5, 0.2, t), 1 - 0.22 * gl(0, 0.1, t) * gl(0.5, 0.2, t)], makrofag: (t) => [1 - 0.22 * gl(0, 0.25, t) * gl(0.6, 0.4, t), 1 - 0.12 * gl(0, 0.25, t) * gl(0.6, 0.4, t)], panetha: (t) => [1 + 0.07 * sin69(t * 36) * gl(0.5, 0, t), 1] };
     function krokPrzegranej(dt) {
       P2.we.akcja = false;
       const z = prz;
@@ -62099,10 +62632,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         g.s = lerp2(z.s0, z.cofnij, u);
         g.x = z.x0 * (1 - 0.7 * u);
         g.k = g.ru.skala(g.s);
-        z.y0 = g.y = g.ru.y(g.s, g.x) + 0.9 * g.k * sin68(PI54 * u) * (u < 1);
+        z.y0 = g.y = g.ru.y(g.s, g.x) + 0.9 * g.k * sin69(PI55 * u) * (u < 1);
       }
-      g.y = max68(g.y, min63(z.y0 + 1.5 * k * gl(0.32, 1.15, t), yc2 - 1.35 * k));
-      bab.r = 0.7 * gl(0.18, 0.5, t) * (1 + 0.06 * sin68(t * 13) * q);
+      g.y = max69(g.y, min64(z.y0 + 1.5 * k * gl(0.32, 1.15, t), yc2 - 1.35 * k));
+      bab.r = 0.7 * gl(0.18, 0.5, t) * (1 + 0.06 * sin69(t * 13) * q);
       const f2 = (GAG[z.powod] || GAG.kwas)(t);
       ob.scale.set(1 + (f2[0] - 1) * q, 1 + (f2[1] - 1) * q, 1 + (f2[0] - 1) * q);
       X.mgla = gl(0.62, TP - 0.02, t);
@@ -62134,8 +62667,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     };
     function laduj(sw, s, x, kier, T, po) {
       dobuduj(sw, s);
-      const wys = min63(1.5, (sw.ru.y(s, x, true) - sw.ru.y(s, x)) / sw.ru.skala(s) - 1.35);
-      h.postaw(sw, s, x, kier, max68(0.1, wys));
+      const wys = min64(1.5, (sw.ru.y(s, x, true) - sw.ru.y(s, x)) / sw.ru.skala(s) - 1.35);
+      h.postaw(sw, s, x, kier, max69(0.1, wys));
       h.ustawNastroj(1);
       h.nowyWidok();
       g.radosc = 0;
@@ -62151,7 +62684,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     const dobuduj = (sw, s) => {
       if (sw.dobuduj) sw.dobuduj(s, 1e4, 34, 14);
-      else for (const k of sw.kawalki || []) if (sw.buduj && !k.m && abs64(k.a - s) < 32 * sw.ru.skala(s)) sw.buduj(k);
+      else for (const k of sw.kawalki || []) if (sw.buduj && !k.m && abs65(k.a - s) < 32 * sw.ru.skala(s)) sw.buduj(k);
     };
     function krokLadowania(dt) {
       const z = lad;
@@ -62159,7 +62692,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       stoj();
       const u = z.t / z.T, k = g.k;
       g.y = lerp2(z.y0, g.ru.y(g.s, g.x) + 0.1 * k, gl(0.1, 1, u));
-      bab.r = 0.7 * (1 + 0.05 * sin68(z.t * 13));
+      bab.r = 0.7 * (1 + 0.05 * sin69(z.t * 13));
       X.mgla = 1 - gl(0.05, 0.85, u);
       if (u < 1) return;
       lad = null;
@@ -62169,7 +62702,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       g.radosc = 1;
       for (let i = 0; i < 9; i++) {
         const a = i / 9 * TAU;
-        iskra(DR.babel, V7(cos66(a) * 0.45, 0.5 + 0.35 * sin68(a * 2), sin68(a) * 0.45), 0.05 + 0.05 * (i % 3), 0.7, kolory.babel, 0.8, 1.4);
+        iskra(DR.babel, V7(cos67(a) * 0.45, 0.5 + 0.35 * sin69(a * 2), sin69(a) * 0.45), 0.05 + 0.05 * (i % 3), 0.7, kolory.babel, 0.8, 1.4);
       }
       z.po?.();
     }
@@ -62187,9 +62720,9 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     function krokPrzejscia(dt) {
       const z = S.przej;
       z.t += dt;
-      const p = min63(1, z.t / z.T);
+      const p = min64(1, z.t / z.T);
       stoj();
-      bab.r = 0.74 * gl(0.12, 0.5, p) * (1 + 0.05 * sin68(z.t * 9));
+      bab.r = 0.74 * gl(0.12, 0.5, p) * (1 + 0.05 * sin69(z.t * 9));
       X.mgla = gl(0.46, 0.96, p);
       g.przeciska = 0.8 * gl(0, 0.28, p) * gl(0.8, 0.56, p);
       g.leci = 0;
@@ -62239,13 +62772,13 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     }
     const vR = V7();
     function iskra(typ, p, r, zycie, kolor, v = 0.8, bok = 0, inne) {
-      const sw = g.sw, k = g.k, ru = g.ru, B2 = ru.v3(ru.B, g.s), U = ru.v3(ru.U, g.s), T = ru.v3(ru.T, g.s), q = ru.xy(g.s, g.x, g.y).addScaledVector(B2, p.x * k).addScaledVector(U, p.y * k).addScaledVector(T, p.z * k), l = hypot48(p.x, p.z) || 1;
+      const sw = g.sw, k = g.k, ru = g.ru, B2 = ru.v3(ru.B, g.s), U = ru.v3(ru.U, g.s), T = ru.v3(ru.T, g.s), q = ru.xy(g.s, g.x, g.y).addScaledVector(B2, p.x * k).addScaledVector(U, p.y * k).addScaledVector(T, p.z * k), l = hypot49(p.x, p.z) || 1;
       return dr.dodaj({ sw, p: q, v: V7().addScaledVector(U, v).addScaledVector(B2, p.x / l * bok).addScaledVector(T, p.z / l * bok), r, zycie, typ, kol: kolor, k, opor: 1.2, ...inne });
     }
     function iskry(typ, n, r, kolor, v = 0.8) {
       for (let i = 0; i < n; i++) {
         const a = Math.random() * TAU, q = 0.25 + Math.random() * 0.25;
-        iskra(typ, V7(cos66(a) * q, Math.random() * 0.9, sin68(a) * q), r * (0.6 + 0.8 * Math.random()), 0.7 + Math.random() * 0.7, kolor, v * (0.6 + 0.8 * Math.random()), 0.2);
+        iskra(typ, V7(cos67(a) * q, Math.random() * 0.9, sin69(a) * q), r * (0.6 + 0.8 * Math.random()), 0.7 + Math.random() * 0.7, kolor, v * (0.6 + 0.8 * Math.random()), 0.2);
       }
     }
     let bylLot = false, ostrz = 0, tS = 0, ostO = 1;
@@ -62260,27 +62793,27 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if ((tS -= dt) < 0) {
           tS = lerp2(0.1, 0.42, X.oslonka);
           const a = Math.random() * TAU, n = g.ru.plyn ? (g.ru.plyn(g.s) - g.y) / g.k : 0.5;
-          iskra(Math.random() < 0.45 + 0.3 * X.oslonka ? DR.babel : DR.para, V7(cos66(a) * 0.42, min63(1, n), sin68(a) * 0.42), 0.045 + 0.07 * Math.random() * (1.6 - X.oslonka), 0.9, kolory.para, 0.9 + Math.random() * 0.5, 0.15);
+          iskra(Math.random() < 0.45 + 0.3 * X.oslonka ? DR.babel : DR.para, V7(cos67(a) * 0.42, min64(1, n), sin69(a) * 0.42), 0.045 + 0.07 * Math.random() * (1.6 - X.oslonka), 0.9, kolory.para, 0.9 + Math.random() * 0.5, 0.15);
         }
       } else if (S.t - ubylo > 0.8) {
         const dol3 = id == "gruczol" ? g.s < 15 ? 0.34 : g.s < 31 ? 0.07 : 0.04 : KWASNE.test(id) ? 0.11 : 0.16;
         X.przybytek(dt * dol3);
       }
       const o = X.oslonka, zle = o < 0.36 && S.t - ubylo < 0.8;
-      ostrz += ((zle ? 1 : 0) - ostrz) * min63(1, dt * 5);
+      ostrz += ((zle ? 1 : 0) - ostrz) * min64(1, dt * 5);
       if (zle) {
         if (ostO >= 0.36) {
           g.zdziw = 1;
           X.ostrzez(kwasnie ? "Os\u0142onka ju\u017C prawie znikn\u0119\u0142a \u2013 uciekaj z kwasu!" : "Os\u0142onka ju\u017C prawie znikn\u0119\u0142a \u2013 odsu\u0144 si\u0119!", kwasnie ? "kwas2" : "osl2", [30, 40, 30]);
         }
         const f2 = gl(0.36, 0.05, o);
-        if (!X.cicho && !prz) ob.scale.set(1 + 0.035 * f2 * sin68(S.t * 31), 1 - 0.06 * f2 + 0.03 * f2 * sin68(S.t * 27), 1 + 0.035 * f2 * sin68(S.t * 31 + 1));
+        if (!X.cicho && !prz) ob.scale.set(1 + 0.035 * f2 * sin69(S.t * 31), 1 - 0.06 * f2 + 0.03 * f2 * sin69(S.t * 27), 1 + 0.035 * f2 * sin69(S.t * 31 + 1));
       } else if (ostrz < 0.05 && !prz && !X.scisk) ob.scale.set(1, 1, 1);
       ostO = o;
       osl.v = o;
-      osl.moc = lerp2(osl.moc, KWASNE.test(id) || id == "gruczol" || o < 0.98 ? kwasnie || S.t - ubylo < 1 ? 1 : 0.55 : 0, min63(1, dt * 3));
-      if (spokojny) osl.moc = min63(osl.moc, 0.35);
-      E2.syk(spokojny ? 0 : ostrz * (0.6 + 0.4 * sin68(S.t * 5)));
+      osl.moc = lerp2(osl.moc, KWASNE.test(id) || id == "gruczol" || o < 0.98 ? kwasnie || S.t - ubylo < 1 ? 1 : 0.55 : 0, min64(1, dt * 3));
+      if (spokojny) osl.moc = min64(osl.moc, 0.35);
+      E2.syk(spokojny ? 0 : ostrz * (0.6 + 0.4 * sin69(S.t * 5)));
       E2.wskaznik(o, !spokojny && (KWASNE.test(id) || id == "gruczol" || o < 0.985 || (g.sw.groza || kr5.k?.groza || []).some((x) => /kwas|panetha|cofka/.test(x.typ) && !g.sw.K)), ostrz > 0.5);
     }
     function start2() {
@@ -62288,7 +62821,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const z = czytaj("zapis", {});
       if (z.v != 1 || !Number.isFinite(z.s)) return;
       const g0 = zb[z.sw];
-      if (g0?.K && g0 == g.sw && abs64(g0.ru.miarka(z.s) - g0.ru.miarka(g.s)) < 9) return;
+      if (g0?.K && g0 == g.sw && abs65(g0.ru.miarka(z.s) - g0.ru.miarka(g.s)) < 9) return;
       stop = true;
       E2.pytanie((z.n || "") + (z.gl && !zb[z.sw] && !h.doMikro ? " (przy wej\u015Bciu)" : ""), h.o.start != null, (d) => {
         stop = false;
@@ -62356,6 +62889,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       swiaty,
       wczytaj,
       porazkiZer: () => porazki.clear(),
+      spotkania: spot,
       ustawSpokojny(v) {
         spokojny = v;
         zapisz("spokojny", v);
@@ -62383,13 +62917,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (l && !S.przej) {
           const m = g.ru.miarka(g.s);
           for (const z of l.z) {
-            const d = abs64(g.ru.miarka(cl(z.p.s, 0, g.ru.L)) - m);
+            const d = abs65(g.ru.miarka(cl(z.p.s, 0, g.ru.L)) - m);
             if (!z.m) {
               if (d < KONIEC.zasieg * 0.7) z.m = z.M.zbuduj(X, z.p, sw);
             }
             if (z.m) {
               const bl = d < (z.M.widac || KONIEC.zasieg);
               if (z.m.obiekt) z.m.obiekt.visible = bl;
+              if (d < 16) spotkaj(z.p);
               if (bl) z.m.krok(dt);
             }
           }
@@ -62399,7 +62934,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         oslonka(dt);
         pilnujZapisu();
         k0(dt);
-        czuc.w += (czuc.sila - czuc.w) * min63(1, dt * 4);
+        czuc.w += (czuc.sila - czuc.w) * min64(1, dt * 4);
         E2.czuj(spokojny ? 0 : czuc.w, czuc.kier);
         E2.krok(dt, S.pauza);
       },
@@ -62427,8 +62962,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         let ds = pch.s, dx = pch.x;
         pch.s = pch.x = 0;
         if (kwasnie && g.plywa && ostrz > 0.3) {
-          ds += (g.s - sB) / g.k * 0.3 / max68(dt, 1e-3);
-          dx += (g.x - xB) / g.k * 0.3 / max68(dt, 1e-3);
+          ds += (g.s - sB) / g.k * 0.3 / max69(dt, 1e-3);
+          dx += (g.x - xB) / g.k * 0.3 / max69(dt, 1e-3);
         }
         if (ds || dx) {
           const ru = g.ru, k = g.k, s2 = cl(g.s + ds * k * dt, 0.5 * k, ru.L - 0.5 * k), lim = ru.promien(s2) * 0.93, x2 = cl(g.x + dx * k * dt, -lim, lim), y1 = ru.y(s2, x2);
@@ -62485,7 +63020,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (m > 0 || lot || bylLot) {
           vR.copy(S.U).multiplyScalar(0.52).project(h.kam);
           const H2 = P2.G.clientHeight, od2 = h.kam.position.length();
-          E2.mgla(gl(0.25, 0.95, m), vR.x * 0.5 + 0.5, 0.5 - vR.y * 0.5, max68(60, bab.rr / od2 / Math.tan(h.kam.fov * PI54 / 360) * H2 * 0.5), lot);
+          E2.mgla(gl(0.25, 0.95, m), vR.x * 0.5 + 0.5, 0.5 - vR.y * 0.5, max69(60, bab.rr / od2 / Math.tan(h.kam.fov * PI55 / 360) * H2 * 0.5), lot);
           bylLot = lot || m > 0;
         }
       }
@@ -62496,7 +63031,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
 
   // podglad/trzustka_calosc_gra.js
   zacznijKafle();
-  var { sin: sin69, cos: cos67, min: min64, max: max69, abs: abs65, exp: exp56, sqrt: sqrt46, hypot: hypot49, atan2: atan213, sign: sign4, PI: PI55, log: log7 } = Math;
+  var { sin: sin70, cos: cos68, min: min65, max: max70, abs: abs66, exp: exp57, sqrt: sqrt47, hypot: hypot50, atan2: atan213, sign: sign4, PI: PI56, log: log7 } = Math;
   var V8 = (x = 0, y = 0, z = 0) => new Vector3(x, y, z);
   var kat2 = (d) => d - TAU * Math.round(d / TAU);
   var GR4 = 17;
@@ -62542,7 +63077,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         }
       } });
       let G0 = J.start.sw, mk0 = null, mk1 = null;
-      const tK = performance.now(), sO = o.start && typeof o.start == "object" ? miejsceNaTorze(o.start) : null, start2 = sO ? (G0 = sO.sw, sO.s / G0.ru.L) : typeof o.start == "number" ? o.start : J.start.s / G0.ru.L, g = { sw: G0, ru: G0.ru, s: 0, x: 0, y: 0, vs: 0, vx: 0, vy: 0, ziemia: false, plywa: false, kier: 0, k: 1, wPow: 0, hop: 0, ost: 0, up: V8(0, 1, 0), skret: 0 }, c = { yaw: 0, pit: 0.22, d: 3.4, dc: 3.4, zoom: 3.4, reka: -9, wst: 0, fov: 60, q: null, vyaw: 0, nad: 0, niz: 0, lag: 0, lift: 0, of: V8(), kor: V8() };
+      const tK = performance.now(), sO = o.start && typeof o.start == "object" ? miejsceNaTorze(o.start) : null, start2 = sO ? (G0 = sO.sw, sO.s / G0.ru.L) : typeof o.start == "number" ? o.start : J.start.s / G0.ru.L, g = { sw: G0, ru: G0.ru, s: 0, x: 0, y: 0, vs: 0, vx: 0, vy: 0, ziemia: false, plywa: false, kier: 0, k: 1, wPow: 0, hop: 0, ost: 0, up: V8(0, 1, 0), skret: 0 }, c = { yaw: 0, pit: 0.22, d: 3.4, dc: 3.4, zoom: 3.4, reka: -9, wst: 0, fov: 60, q: null, vyaw: 0, nad: 0, niz: 0, lag: 0, lift: 0, ob: 0, bok: 0, kg: 0, palec: 0, of: V8(), kor: V8() };
       function miejsceNaTorze(m) {
         const T = m.tor || "", id = /jama-ustna|gardlo|przelyk/.test(T) ? "gora" : /zoladek|dwunastnica|czcze|krete/.test(T) ? "cienkie" : /wyrostek/.test(T) ? "wyrostek" : "grube", q = m.mm || naTorze(T, m.s ?? 0);
         if (!q || T == "p-jama-ustna" && (m.s ?? 0) < 0.75) return null;
@@ -62593,15 +63128,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const m = mikro_default[w.cel];
         let korzen;
         if (!rodzic) {
-          const f2 = G0.ramka(w), n = f2.n.clone().normalize(), Z4 = f2.przod.clone().addScaledVector(n, -f2.przod.dot(n)).normalize(), X = V8().crossVectors(n, Z4);
+          const f2 = G0.ramka(w), n = f2.n.clone().normalize(), Z5 = f2.przod.clone().addScaledVector(n, -f2.przod.dot(n)).normalize(), X = V8().crossVectors(n, Z5);
           w.pw = f2.p.clone();
           w.mat = G0.mat?.[w.kr ?? 0];
-          korzen = { poz: f2.p.clone(), q: new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(X, n, Z4)), skala: m.jedn };
+          korzen = { poz: f2.p.clone(), q: new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(X, n, Z5)), skala: m.jedn };
         } else korzen = rodzic.korzen;
         const { w: b, zadania } = zbieraj(() => m.zbuduj(jak, w, rodzic, P2.dot));
         if (rodzic) {
           const r = rodzic.ru;
-          w.dz = rodzic.mat.uniforms.uDziury.value[0].set(w.s, (w.th + PI55) / TAU * r.obwod, 1, TAU * r.R0(w.s, w.th) / r.obwod);
+          w.dz = rodzic.mat.uniforms.uDziury.value[0].set(w.s, (w.th + PI56) / TAU * r.obwod, 1, TAU * r.R0(w.s, w.th) / r.obwod);
         }
         const q = zb[b.id || m.id] = { id: m.id, klucz: id, ...b, w, m, korzen, rodzic, dom: rodzic ? rodzic.dom : G0, zadania, dokoncz() {
           wykonaj(zadania);
@@ -62621,7 +63156,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         for (const k of sw.karty) {
           k.dane = kartyId[k.karta];
           if (!k.dane) continue;
-          const R2 = k.naPodlodze ? 0 : sw.ru.R0(k.s, k.th), kk = sw.ru.skala(k.s), p = k.naPodlodze ? sw.ru.xy(k.s, k.x, min64(sw.ru.y(k.s, k.x) + (k.h || 1.25) * kk, sw.ru.y(k.s, k.x, true) - 0.3 * kk)) : sw.ru.punkt(k.s, k.th, R2 - 1.25 * kk);
+          const R2 = k.naPodlodze ? 0 : sw.ru.R0(k.s, k.th), kk = sw.ru.skala(k.s), p = k.naPodlodze ? sw.ru.xy(k.s, k.x, min65(sw.ru.y(k.s, k.x) + (k.h || 1.25) * kk, sw.ru.y(k.s, k.x, true) - 0.3 * kk)) : sw.ru.punkt(k.s, k.th, R2 - 1.25 * kk);
           k.p = p;
           k.kk = kk;
           k.up = sw.ru.v3(sw.ru.U, k.s);
@@ -62674,10 +63209,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         naMiejsce(J.lista[i], v - i * 1e4);
       }
       function naMiejsce(sw, s, x = null, zGory2 = 1.2) {
-        const s2 = cl(s, 1.5 * sw.ru.skala(s), sw.ru.L - 8 * min64(1, sw.ru.L / 80));
+        const s2 = cl(s, 1.5 * sw.ru.skala(s), sw.ru.L - 8 * min65(1, sw.ru.L / 80));
         J.stan.final = 0;
         sw.dobuduj(s2, 1e4, 34, 12);
-        postaw(sw, s2, x ?? (sw == J.start.sw && abs65(s2 - J.start.s) < 1 ? J.start.x : 0), 0, zGory2);
+        postaw(sw, s2, x ?? (sw == J.start.sw && abs66(s2 - J.start.s) < 1 ? J.start.x : 0), 0, zGory2);
         rytm(1);
         ustawNastroj(1);
         P2.karta(null);
@@ -62718,8 +63253,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         for (const sw of J.lista) {
           const k = sw.karty.find((x) => x.karta == m.id);
           if (k) {
-            const kk = sw.ru.skala(k.s), s = max69(1.5 * kk, k.s - 1.3 * kk);
-            naMiejsce(sw, s, (k.x ?? sw.ru.promien(s) * sin69(k.th) * 0.5) * 0.8, 0.5);
+            const kk = sw.ru.skala(k.s), s = max70(1.5 * kk, k.s - 1.3 * kk);
+            naMiejsce(sw, s, (k.x ?? sw.ru.promien(s) * sin70(k.th) * 0.5) * 0.8, 0.5);
             return true;
           }
         }
@@ -62736,7 +63271,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
               const e2 = q.wejscia.find((e3) => e3.cel == p.dalej);
               if (e2) q = mikro(e2, q);
             }
-            const s = max69(q == mk0 ? 6 * q.ru.skala(0) : 4.6, p.s - 1.5 * q.ru.skala(p.s));
+            const s = max70(q == mk0 ? 6 * q.ru.skala(0) : 4.6, p.s - 1.5 * q.ru.skala(p.s));
             postaw(q, s, 0, 0);
             rytm(1);
             ustawNastroj(1);
@@ -62746,13 +63281,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             return true;
           }
         }
+        if (m.tor) {
+          const q = miejsceNaTorze(m);
+          if (q) {
+            naMiejsce(q.sw, q.s);
+            return true;
+          }
+        }
         return false;
       }
       const naM = (w, s) => {
         const a = w.id == "cienkie" ? 34 : 5, p = V8(), q = V8();
         let W_ = 0;
         for (let i = -4; i <= 4; i++) {
-          const e2 = exp56(-(i * i) / 5);
+          const e2 = exp57(-(i * i) / 5);
           p.addScaledVector(w.ru.v3(w.ru.C, cl(s + i * a, 0, w.ru.L), q), e2);
           W_ += e2;
         }
@@ -62778,7 +63320,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       const osM = (sg) => {
         const r = mk0.ru;
-        return sg < 0 ? r.v3(r.C, 0).addScaledVector(r.v3(r.T, 0), sg) : r.v3(r.C, min64(sg, r.L));
+        return sg < 0 ? r.v3(r.C, 0).addScaledVector(r.v3(r.T, 0), sg) : r.v3(r.C, min65(sg, r.L));
       }, kwat = (sw, s) => klatkaRury(sw.ru, s).premultiply(sw.korzen.q);
       function przejdz({ do: cel2, przez, s, x = 0, yB = 0, zGory: zGory2 = 0, T = 2.6, dip = 0, ciasno = 1, dalej, brama, lad, lot, babel: babel2 }) {
         const A = swiatP(g.sw, g.ru.xy(g.s, g.x, g.y)), kA = g.k * g.sw.korzen.skala, kB = cel2.ru.skala(s) * cel2.korzen.skala, kr_ = przez[0].clone().sub(A).applyQuaternion(kwat(g.sw, g.s).invert()), ob_2 = atan213(kr_.x, -kr_.z), B2 = swiatP(cel2, cel2.ru.xy(s, x, cel2.ru.y(s, x) + zGory2 * cel2.ru.skala(s)));
@@ -62804,10 +63346,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const m = mk0, e2 = M1.w, r = m.ru, d = M1.ru, dr = [];
           for (let q = g.s - 5; q > 4; q -= 6) dr.push(d.v3(d.C, q));
           const s2 = cl(e2.s - 4 * r.skala(e2.s), 5, r.L - 2);
-          przejdz({ do: m, przez: [...dr, d.v3(d.C, 0.8), r.punkt(e2.s, e2.th, r.R0(e2.s, e2.th) * 0.6)].map((p) => swiatP(m, p)), s: s2, yB: PI55, T: 2 + g.s * 0.022, dalej: w.cel == "wyplyn" });
+          przejdz({ do: m, przez: [...dr, d.v3(d.C, 0.8), r.punkt(e2.s, e2.th, r.R0(e2.s, e2.th) * 0.6)].map((p) => swiatP(m, p)), s: s2, yB: PI56, T: 2 + g.s * 0.022, dalej: w.cel == "wyplyn" });
         } else if (w.cel == "wyplyn") {
           const e2 = mk0.w, r = G0.ru, sB = cl(e2.s + (e2.ds ?? 3), 1, r.L - 1);
-          S.przej = { typ: "z", t: 0, T: 6, s0: g.s, p0: g.ru.xy(g.s, g.x, g.y), qA: klatkaRury(r, sB), qM: klatkaRury(g.ru, g.s), yA: c.yaw, sB, xB: (e2.x ?? r.promien(e2.s) * sin69(e2.th) * 0.8) * (e2.kx ?? 0.8), w: e2 };
+          S.przej = { typ: "z", t: 0, T: 6, s0: g.s, p0: g.ru.xy(g.s, g.x, g.y), qA: klatkaRury(r, sB), qM: klatkaRury(g.ru, g.s), yA: c.yaw, sB, xB: (e2.x ?? r.promien(e2.s) * sin70(e2.th) * 0.8) * (e2.kx ?? 0.8), w: e2 };
         } else if (!g.sw.glowny) {
           const m = mk0, q = mikro(w, m, true), r = m.ru, d = q.ru;
           przejdz({ do: q, przez: [r.punkt(w.s, w.th, r.R0(w.s, w.th) * 0.62), r.punkt(w.s, w.th, r.R0(w.s, w.th)), d.v3(d.C, 2.2)].map((p) => swiatP(m, p)), s: 4.6, T: 2.8 });
@@ -62826,15 +63368,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       function krokPrzej(dt) {
         const z = S.przej;
         z.t += dt;
-        const p = min64(1, z.t / z.T);
+        const p = min65(1, z.t / z.T);
         for (const m of [mk0, mk1]) if (m?.zadania.length) wykonaj(m.zadania, p > (m == mk1 ? 0.25 : 0.45) ? 1e9 : 8);
         if (z.typ == "p") {
           const p2 = cl((p - 0.14) / 0.86), e2 = p2 * p2 * (3 - 2 * p2);
           z.P.getPoint(e2, poz);
-          kw = exp56(lerp2(log7(z.kA), log7(z.kB), gl(0.1, 0.9, p))) * (1 - z.dip * sin69(PI55 * cl((p - 0.08) / 0.8)) ** 2);
+          kw = exp57(lerp2(log7(z.kA), log7(z.kB), gl(0.1, 0.9, p))) * (1 - z.dip * sin70(PI56 * cl((p - 0.08) / 0.8)) ** 2);
           qR.copy(z.qA).slerp(z.qB, gl(0.25, 0.85, p));
           g.przeciska = z.ciasno * gl(0.1, 0.32, p) * gl(0.92, 0.7, p);
-          if (mk1?.w.dz && (z.cel == mk1 || z.z == mk1)) mk1.w.dz.z = lerp2(1, 1.5, sin69(PI55 * p) ** 0.5);
+          if (mk1?.w.dz && (z.cel == mk1 || z.z == mk1)) mk1.w.dz.z = lerp2(1, 1.5, sin70(PI56 * p) ** 0.5);
           g.leci = z.babel ? 1 : 0;
           {
             const y1 = z.yA + kat2(z.ob - z.yA) * gl(0, 0.24, p);
@@ -62860,14 +63402,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         g.przeciska = 0;
         const we = z.typ == "w", zo = we ? gl(0.05, 0.7, p) : 1 - gl(0.32, 0.95, p), kH2 = we ? z.kA : z.kA ||= G0.ru.skala(z.sB), B0 = swiatP(M3, osM(-9 * k0));
         if (!z.A) z.A = swiatP(G0, G0.ru.xy(z.sB, z.xB, G0.ru.y(z.sB, z.xB)));
-        kw = exp56(lerp2(log7(kH2), log7(kB), zo));
+        kw = exp57(lerp2(log7(kH2), log7(kB), zo));
         G0.zblizenie?.(z.w, M3.m, zo);
         const sg = we ? lerp2(-9, 6, ((e2) => e2 * e2 * (2 - e2))(cl((p - 0.6) / 0.4))) : p < 0.4 ? lerp2(z.s0 / k0, -9, gl(0, 0.4, p)) : -9;
         poz.copy(swiatP(M3, osM(sg * k0)));
         if (!we && p < 0.12) poz.lerp(swiatP(M3, z.p0), 1 - gl(0, 0.12, p));
         poz.addScaledVector(z.A.clone().sub(B0), (kw - kB) / (kH2 - kB));
         const n = V8(0, 1, 0).applyQuaternion(M3.korzen.q);
-        poz.addScaledVector(n, kw * 2.6 * sin69(PI55 * cl(we ? p / 0.62 : (1 - p) / 0.6)));
+        poz.addScaledVector(n, kw * 2.6 * sin70(PI56 * cl(we ? p / 0.62 : (1 - p) / 0.6)));
         Q1.copy(klatkaRury(M3.ru, cl(sg * k0, 0, M3.ru.L)));
         if (!we && p < 0.15) Q1.copy(z.qM).slerp(klatkaRury(M3.ru, cl(sg * k0, 0, M3.ru.L)), p / 0.15);
         Q1.premultiply(M3.korzen.q);
@@ -62876,7 +63418,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         g.kier = c.yaw;
         c.wst = we ? -0.62 * gl(0.04, 0.25, p) * gl(0.86, 0.55, p) : -0.35 * gl(0.3, 0.45, p) * gl(0.98, 0.7, p);
         g.leci = 1;
-        ustawNastroj(min64(1, dt * 2.2), zo > (we ? 0.4 : 0.5) ? M3.m.nastroj || M3.m.nastroje[0][1] : G0.kraina(z.w.s).k.nastroj);
+        ustawNastroj(min65(1, dt * 2.2), zo > (we ? 0.4 : 0.5) ? M3.m.nastroj || M3.m.nastroje[0][1] : G0.kraina(z.w.s).k.nastroj);
         if (p >= 1) {
           g.leci = 0;
           c.wst = 0;
@@ -62895,20 +63437,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         j.t += dt;
         const zo = (j.cel - g.s) / k;
         j.moc = gl(0, 0.5, j.t) * gl(0, 9, zo + 2);
-        j.v = min64(j.v + dt * 16, j.vm, 4 + max69(0, zo) * 1.5);
+        j.v = min65(j.v + dt * 16, j.vm, 4 + max70(0, zo) * 1.5);
         g.vs = j.v;
-        g.vx += (w.x * 2.4 - g.x / k * 1.2 - g.vx) * min64(1, dt * 5);
-        const s2 = min64(j.cel, g.s + j.v * dt * k / r.krzyw(g.s, g.x, g.y));
+        g.vx += (w.x * 2.4 - g.x / k * 1.2 - g.vx) * min65(1, dt * 5);
+        const s2 = min65(j.cel, g.s + j.v * dt * k / r.krzyw(g.s, g.x, g.y));
         g.s = s2;
         const kn = r.skala(s2);
         g.x += g.vx * dt * kn;
         const lim = r.promien(s2) * 0.4;
         g.x = cl(g.x, -lim, lim);
-        const yp = min64(-r.promien(s2) + (1.75 + 0.14 * sin69(S.t * 5)) * kn, r.y(s2, g.x, true) - 1.5 * kn), yd = max69(yp, r.y(s2, g.x) + 0.05 * kn);
-        g.y += (yd - g.y) * min64(1, dt * 7);
+        const yp = min65(-r.promien(s2) + (1.75 + 0.14 * sin70(S.t * 5)) * kn, r.y(s2, g.x, true) - 1.5 * kn), yd = max70(yp, r.y(s2, g.x) + 0.05 * kn);
+        g.y += (yd - g.y) * min65(1, dt * 7);
         g.k = kn;
-        g.kier += kat2(g.vx * 0.06 - g.kier) * min64(1, dt * 6);
-        c.yaw += kat2(0 - c.yaw) * (S.t - c.reka > 1.1 ? min64(1, dt * 2.5) : 0);
+        g.kier += kat2(g.vx * 0.06 - g.kier) * min65(1, dt * 6);
+        c.yaw += kat2(0 - c.yaw) * (S.t - c.reka > 1.1 ? min65(1, dt * 2.5) : 0);
         g.skret = cl(g.vx * 0.3, -1, 1);
         g.vy = 0;
         g.ziemia = false;
@@ -62931,35 +63473,35 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       function ruch(dt) {
         if (S.jazda) return jazda(dt);
         g.ru.ratuj?.(g, dt);
-        const w = P2.we, r = g.ru, k = g.k = r.skala(g.s), pl = w.y, bk = w.x, il2 = min64(1, hypot49(pl, bk)), bieg = w.bieg || w.biegG;
-        const a = c.yaw + atan213(bk, pl), v = il2 * (g.plywa ? 2.7 : bieg ? BIEG : CHOD), cs = il2 ? cos67(a) * v : 0, cx = il2 ? sin69(a) * v : 0, ac = 1 - exp56(-dt * (g.ziemia ? 9 : g.plywa ? 3.2 : 3));
+        const w = P2.we, r = g.ru, k = g.k = r.skala(g.s), pl = w.y, bk = w.x, il2 = min65(1, hypot50(pl, bk)), bieg = w.bieg || w.biegG;
+        const a = c.yaw + atan213(bk, pl), v = il2 * (g.plywa ? 2.7 : bieg ? BIEG : CHOD), cs = il2 ? cos68(a) * v : 0, cx = il2 ? sin70(a) * v : 0, ac = 1 - exp57(-dt * (g.ziemia ? 9 : g.plywa ? 3.2 : 3));
         g.vs += (cs - g.vs) * ac;
         g.vx += (cx - g.vx) * ac;
         if (il2 > 0.05) {
           const d = kat2(a - g.kier);
-          g.skret = lerp2(g.skret, cl(d * 1.4, -1, 1), min64(1, dt * 7));
-          g.kier += d * (1 - exp56(-dt * 11));
-        } else g.skret *= exp56(-dt * 6);
-        const e2 = 0.14 * k, y0 = r.y(g.s, g.x), gs = cl((r.y(min64(r.L, g.s + e2), g.x) - r.y(max69(0, g.s - e2), g.x)) / (2 * e2), -6, 6), gx = cl((r.y(g.s, g.x + e2) - r.y(g.s, g.x - e2)) / (2 * e2), -6, 6);
+          g.skret = lerp2(g.skret, cl(d * 1.4, -1, 1), min65(1, dt * 7));
+          g.kier += d * (1 - exp57(-dt * 11));
+        } else g.skret *= exp57(-dt * 6);
+        const e2 = 0.14 * k, y0 = r.y(g.s, g.x), gs = cl((r.y(min65(r.L, g.s + e2), g.x) - r.y(max70(0, g.s - e2), g.x)) / (2 * e2), -6, 6), gx = cl((r.y(g.s, g.x + e2) - r.y(g.s, g.x - e2)) / (2 * e2), -6, 6);
         g.ns = gs;
         g.nx = gx;
         let vs = g.vs, vx = g.vx;
-        const sp = hypot49(vs, vx), nach = sp > 0.01 ? (vs * gs + vx * gx) / sp : 0;
+        const sp = hypot50(vs, vx), nach = sp > 0.01 ? (vs * gs + vx * gx) / sp : 0;
         if (g.ziemia) {
-          const E2 = 0.34 * k, a1 = 1 - exp56(-dt * 9), ga = cl((r.y(min64(r.L, g.s + E2), g.x) - r.y(max69(0, g.s - E2), g.x)) / (2 * E2), -4, 4), gb = cl((r.y(g.s, g.x + E2) - r.y(g.s, g.x - E2)) / (2 * E2), -4, 4);
+          const E2 = 0.34 * k, a1 = 1 - exp57(-dt * 9), ga = cl((r.y(min65(r.L, g.s + E2), g.x) - r.y(max70(0, g.s - E2), g.x)) / (2 * E2), -4, 4), gb = cl((r.y(g.s, g.x + E2) - r.y(g.s, g.x - E2)) / (2 * E2), -4, 4);
           g.fs = lerp2(g.fs ?? ga, ga, a1);
           g.fx = lerp2(g.fx ?? gb, gb, a1);
-          const st3 = hypot49(g.fs, g.fx), pod = sp > 0.01 && st3 > 0.01 ? max69(0, (vs * g.fs + vx * g.fx) / st3) : 0, opor = gl(STROME * 0.62, STROME * 1.02, st3);
-          g.op = lerp2(g.op || 0, opor, 1 - exp56(-dt * 7));
+          const st3 = hypot50(g.fs, g.fx), pod = sp > 0.01 && st3 > 0.01 ? max70(0, (vs * g.fs + vx * g.fx) / st3) : 0, opor = gl(STROME * 0.62, STROME * 1.02, st3);
+          g.op = lerp2(g.op || 0, opor, 1 - exp57(-dt * 7));
           if (st3 > 0.01) {
             vs -= pod * g.op * g.fs / st3;
             vx -= pod * g.op * g.fx / st3;
           }
           g.pcha = g.op > 0.6 && pod > 0.3 ? 1 : 0;
-          const f2 = 1 / sqrt46(1 + max69(0, nach) ** 2 * 0.8);
+          const f2 = 1 / sqrt47(1 + max70(0, nach) ** 2 * 0.8);
           vs *= f2;
           vx *= f2;
-          const z = 2.6 * gl(STROME * 1.02, STROME * 1.5, st3), a2 = 1 - exp56(-dt * 6);
+          const z = 2.6 * gl(STROME * 1.02, STROME * 1.5, st3), a2 = 1 - exp57(-dt * 6);
           g.zs = lerp2(g.zs || 0, st3 > 0.01 ? -g.fs / st3 * z : 0, a2);
           g.zx = lerp2(g.zx || 0, st3 > 0.01 ? -g.fx / st3 * z : 0, a2);
           vs += g.zs;
@@ -62971,7 +63513,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         let pw = 0;
         if (g.sw.glowny || g.sw.pchnij) {
           pw = g.sw.pchnij(g, S, dt);
-          if (abs65(g.vs) < 0.3 && w.y == 0 && pw < 5 && !g.sw.pcha) pw *= 0.5;
+          if (abs66(g.vs) < 0.3 && w.y == 0 && pw < 5 && !g.sw.pcha) pw *= 0.5;
           if (S.wyrzut > 0) {
             S.wyrzut -= dt;
             pw = 11;
@@ -62981,31 +63523,35 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         g.pchnieta = pw;
         const ds = vs * dt * k / r.krzyw(g.s, g.x, g.y), dx = vx * dt * k;
         let s2 = cl(g.s + ds, 0.5 * k, r.L - 0.5 * k), x2 = g.x + dx;
-        const lim = r.promien(s2) * r.zw(s2) * 0.955;
-        if (abs65(x2) > lim) x2 = sign4(x2) * max69(lim, min64(abs65(x2), abs65(g.x)) - 5 * k * dt);
+        let lim = r.promien(s2) * r.zw(s2) * 0.955;
+        if (!(r.sala && s2 < r.sP) && !r.dosun_ && abs66(x2) > 0.5 * lim) {
+          const sg = sign4(x2);
+          lim = min65(lim, r.R(s2, sg * 1.2) * 1.02, r.R(s2, sg * 1.42));
+        }
+        if (abs66(x2) > lim) x2 = sign4(x2) * max70(lim, min65(abs66(x2), abs66(g.x)) - min65(5 * k * dt, (abs66(g.x) - lim) * 0.25 + 1e-4 * k));
         let y1 = r.y(s2, x2), yc2 = r.y(s2, x2, true);
         const wol = (yc2 - y1) / k;
-        if (wol < (r.sala && s2 < r.sP ? 1.3 : r.fale.some((q) => q.z > 0.3 && abs65(s2 - q.x) * q.y < 2.4) ? 0.95 : 0.55) && !(S.wyrzut > 0)) {
-          const Z4 = bramy().find((q) => abs65(g.s - q.x) < 2.2 / q.y * 0.5 && q.z > 0.5 && g.s > q.x - 0.3 / q.y);
-          if (g.sw.glowny && Z4) {
+        if (wol < (r.sala && s2 < r.sP ? 1.3 : r.fale.some((q) => q.z > 0.3 && abs66(s2 - q.x) * q.y < 2.4) ? 0.95 : 0.55) && !(S.wyrzut > 0)) {
+          const Z5 = bramy().find((q) => abs66(g.s - q.x) < 2.2 / q.y * 0.5 && q.z > 0.5 && g.s > q.x - 0.3 / q.y);
+          if (g.sw.glowny && Z5) {
             S.wyrzut = 0.75;
             S.strona = 1;
             g.radosc = 1;
             plusk(1);
           } else {
-            if (abs65(g.vs) > 1) {
+            if (abs66(g.vs) > 1) {
               S.odbij = 1;
-              g.zdziw = max69(g.zdziw || 0, 0.75);
+              g.zdziw = max70(g.zdziw || 0, 0.75);
             }
-            g.vs *= exp56(-dt * 30);
+            g.vs *= exp57(-dt * 30);
             s2 = g.s;
             const xs = g.x + dx, l1 = r.y(s2, xs, true) - r.y(s2, xs);
             x2 = l1 >= (r.y(s2, g.x, true) - r.y(s2, g.x)) * 0.999 && l1 > 0.9 * k ? xs : g.x;
-            if (x2 == g.x) g.vx *= exp56(-dt * 30);
+            if (x2 == g.x) g.vx *= exp57(-dt * 30);
             y1 = r.y(s2, x2);
             yc2 = r.y(s2, x2, true);
             if ((yc2 - y1) / k < 0.9) {
-              x2 += -sign4(x2) * min64(abs65(x2), 0.6 * k * dt);
+              x2 += -sign4(x2) * min65(abs66(x2), 0.6 * k * dt);
               y1 = r.y(s2, x2);
               yc2 = r.y(s2, x2, true);
             }
@@ -63015,7 +63561,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const roz = (y1 - g.y) / k;
           if (roz > (r.sala && s2 < r.sP ? 0.55 : 0.36)) {
             const ya = r.y(s2, g.x), yb = r.y(g.s, x2), oa = (ya - g.y) / k < 0.6 && r.y(s2, g.x, true) - ya > 0.95 * k, ob_2 = (yb - g.y) / k < 0.6 && r.y(g.s, x2, true) - yb > 0.95 * k;
-            if (oa && (!ob_2 || abs65(ds) > abs65(dx))) {
+            if (oa && (!ob_2 || abs66(ds) > abs66(dx))) {
               x2 = g.x;
               y1 = ya;
             } else if (ob_2) {
@@ -63039,7 +63585,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           } else if (y1 > g.y + 0.5 * k) {
             s2 = g.s;
             x2 = g.x;
-            y1 = min64(y0, g.y);
+            y1 = min65(y0, g.y);
           }
           yc2 = r.y(s2, x2, true);
         }
@@ -63053,11 +63599,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           w.skokN = false;
           g.bufor = 0.16;
         }
-        g.bufor = max69(0, (g.bufor || 0) - dt);
-        g.kojot = g.ziemia ? 0.12 : max69(0, (g.kojot || 0) - dt);
+        g.bufor = max70(0, (g.bufor || 0) - dt);
+        g.kojot = g.ziemia ? 0.12 : max70(0, (g.kojot || 0) - dt);
         if (g.plywa) {
           const cy = niv - 0.5 * kn;
-          if (w.nur) g.vy += (-2.6 - g.vy) * min64(1, dt * 4);
+          if (w.nur) g.vy += (-2.6 - g.vy) * min65(1, dt * 4);
           else {
             g.vy += ((cy - g.y) / kn * 26 - g.vy * 5.5) * dt;
             if (g.bufor > 0 && (niv - g.y) / kn < 0.75) {
@@ -63103,16 +63649,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             g.lad = cl(-g.vy / 10);
             g.ost = S.t;
           }
-          g.y = st0 ? cl(lerp2(g.y, y1, 1 - exp56(-dt * 18)), y1 - 0.2 * kn, y1 + 0.08 * kn) : y1;
-          g.vy = max69(0, g.vy) * 0;
+          g.y = st0 ? cl(lerp2(g.y, y1, 1 - exp57(-dt * 18)), y1 - 0.2 * kn, y1 + 0.08 * kn) : y1;
+          g.vy = max70(0, g.vy) * 0;
           g.ziemia = true;
         } else {
           g.ziemia = false;
           g.lot = (g.lot || 0) + dt;
         }
         if (g.y > yc2 - 1.02 * kn) {
-          g.y = max69(y1, yc2 - 1.02 * kn);
-          g.vy = min64(0, g.vy);
+          g.y = max70(y1, yc2 - 1.02 * kn);
+          g.vy = min65(0, g.vy);
         }
         if (g.vy < -13) g.vy = -13;
         g.k = kn;
@@ -63124,7 +63670,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         pluski.push(s);
       }
       const wR = {}, dojdz = (o3, k, cel2, czas, dt) => {
-        const w = 2 / max69(1e-3, czas), x = w * dt, e2 = 1 / (1 + x + 0.48 * x * x + 0.235 * x * x * x), v = o3["v_" + k] || 0, d = o3[k] - cel2, t = (v + w * d) * dt;
+        const w = 2 / max70(1e-3, czas), x = w * dt, e2 = 1 / (1 + x + 0.48 * x * x + 0.235 * x * x * x), v = o3["v_" + k] || 0, d = o3[k] - cel2, t = (v + w * d) * dt;
         o3["v_" + k] = (v - w * t) * e2;
         o3[k] = cel2 + (d + t) * e2;
       };
@@ -63138,22 +63684,22 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         r.gdzie(p, wR.s ?? g.s, wR);
         if (wR.s <= 0.1 || wR.s >= r.L - 0.1) return 1;
         const k = r.skala(wR.s);
-        if (r.sala && wR.s < r.sP - 2) return max69(r.y(wR.s, wR.x) - wR.y, wR.y - r.y(wR.s, wR.x, true)) / k + marg;
-        return (hypot49(wR.x, wR.y) - r.R(wR.s, atan213(wR.x, -wR.y))) / k + marg;
+        if (r.sala && wR.s < r.sP - 2) return max70(r.y(wR.s, wR.x) - wR.y, wR.y - r.y(wR.s, wR.x, true)) / k + marg;
+        return (hypot50(wR.x, wR.y) - r.R(wR.s, atan213(wR.x, -wR.y))) / k + marg;
       }
       let luzG = 0;
-      const margK = () => min64(g.sw.kraina(wR.s).k.margines ?? g.ru.margines ?? 0.4, 1.05);
+      const margK = () => min65(g.sw.kraina(wR.s).k.margines ?? g.ru.margines ?? 0.4, 1.05);
       function wolne(maks) {
         let ok2 = 0.25;
         wR.s = g.s;
-        for (let q = 0.35; ; q = min64(q + 0.38, maks)) {
-          const m = min64(margK(), 0.08 + q * 0.3, luzG * 0.8 + q * 0.34);
+        for (let q = 0.35; ; q = min65(q + 0.38, maks)) {
+          const m = min65(margK(), 0.08 + q * 0.36, luzG * 0.8 + q * 0.4);
           if (wScianie(kP.copy(kH).addScaledVector(kD, q), m, q) > 0) {
             let a = ok2, b = q;
             for (let i = 0; i < 5; i++) {
               const c_ = (a + b) / 2;
               wR.s = g.s;
-              wScianie(kP.copy(kH).addScaledVector(kD, c_), min64(margK(), 0.08 + c_ * 0.3, luzG * 0.8 + c_ * 0.34), c_) > 0 ? b = c_ : a = c_;
+              wScianie(kP.copy(kH).addScaledVector(kD, c_), min65(margK(), 0.08 + c_ * 0.36, luzG * 0.8 + c_ * 0.4), c_) > 0 ? b = c_ : a = c_;
             }
             return a;
           }
@@ -63163,6 +63709,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
       function kamera(dt) {
         const w = P2.we, wR0 = 52e-4, reka = w.dx || w.dy;
+        c.palec = hypot50(w.dx, w.dy) * wR0;
         if (reka) {
           c.yaw += w.dx * wR0;
           c.pit = cl(c.pit + w.dy * wR0 * 0.8, -0.75, 1.25);
@@ -63173,12 +63720,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           c.zoom = cl(c.zoom + w.zoom * 0.35, 1.7, 5.5);
           w.zoom = 0;
         }
-        const il2 = hypot49(w.x, w.y);
+        const il2 = hypot50(w.x, w.y);
         if (S.t - c.reka > 1.1 && il2 > 0.2 && !S.przej) {
           const d = kat2(g.kier - c.yaw);
-          dojdz(c, "vyaw", (abs65(d) < 2.3 ? cl(d * 1.7 * il2, -1.45, 1.45) : 0) * gl(0.5, 1.7, c.q ?? 3), 0.16, dt);
+          dojdz(c, "vyaw", (abs66(d) < 2.3 ? cl(d * 1.7 * il2, -1.45, 1.45) : 0) * gl(0.5, 1.7, c.q ?? 3), 0.16, dt);
           c.yaw += c.vyaw * dt;
-          c.pit += ((g.plywa ? 0.3 : P2.dot ? 0.13 : 0.18) - c.pit) * (1 - exp56(-dt * 0.9));
+          c.pit += ((g.plywa ? 0.3 : P2.dot ? 0.13 : 0.18) - c.pit) * (1 - exp57(-dt * 0.9));
         } else {
           dojdz(c, "vyaw", 0, 0.12, dt);
           if (!S.przej && !reka) c.yaw += c.vyaw * dt;
@@ -63191,32 +63738,38 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           c.of.set(0, 0, 0);
           c.nad = 0;
         }
-        const cy = cos67(c.yaw), sy = sin69(c.yaw), X = V8(1, 0, 0).applyQuaternion(qR), U = V8(0, 1, 0).applyQuaternion(qR), T = V8(0, 0, -1).applyQuaternion(qR), pion = P2.dot && P2.G.clientHeight > P2.G.clientWidth, wys = pion ? 0.95 : 0.85, tg = U.clone().multiplyScalar(wys), kier = (pi) => T.clone().multiplyScalar(-cy * cos67(pi)).addScaledVector(X, -sy * cos67(pi)).addScaledVector(U, sin69(pi));
+        const cy = cos68(c.yaw), sy = sin70(c.yaw), X = V8(1, 0, 0).applyQuaternion(qR), U = V8(0, 1, 0).applyQuaternion(qR), T = V8(0, 0, -1).applyQuaternion(qR), pion = P2.dot && P2.G.clientHeight > P2.G.clientWidth, wys = pion ? 0.95 : 0.85, tg = U.clone().multiplyScalar(wys), kier = (pi) => T.clone().multiplyScalar(-cy * cos68(pi)).addScaledVector(X, -sy * cos68(pi)).addScaledVector(U, sin70(pi));
         const pi0 = c.pit - c.wst, od2 = kier(cl(pi0 + (c.nad || 0), -1.2, 1.38)), lo = V8();
         if (!S.przej) {
           const r = g.ru, k = g.k;
           kIQ.copy(g.sw.korzen.q).invert();
           r.xy(g.s, g.x, g.y, kO);
           kH.copy(tg).applyQuaternion(kIQ).multiplyScalar(k).add(kO);
-          const dzw = g.sw.glowny ? min64(99, ...[r.fale[2], r.fale[3]].map((q) => q.x > -900 && q.z > 0.3 && !S.jazda ? abs65(g.s - q.x - 1.5 * k) / k * 2.2 : 99)) : 99, chce = (S.jazda ? min64(4.4, c.zoom * 1.15) : c.zoom) * lerp2(0.62, 1, gl(3, 10, dzw));
+          const dzw = g.sw.glowny ? min65(99, ...[r.fale[2], r.fale[3]].map((q) => q.x > -900 && q.z > 0.3 && !S.jazda ? abs66(g.s - q.x - 1.5 * k) / k * 2.2 : 99)) : 99, chce = (S.jazda ? min65(4.4, c.zoom * 1.15) : c.zoom) * lerp2(0.62, 1, gl(3, 10, dzw));
           const od0 = kier(cl(pi0, -1.2, 1.38));
           wR.s = g.s;
           r.gdzie(kP.copy(kH), g.s, wR);
-          luzG = max69(0.02, -wScianie(kP.copy(kH), 0, 0));
+          luzG = max70(0.02, -wScianie(kP.copy(kH), 0, 0));
           if (r.sala && g.s < r.sP - 2) kN.copy(U);
           else {
-            const ro = hypot49(wR.x, wR.y) / k;
+            const ro = hypot50(wR.x, wR.y) / k;
             kN.copy(U).multiplyScalar(lerp2(1, 0.25, gl(0.6, 3, ro)));
             if (ro > 0.05) kN.addScaledVector(X, -wR.x / k / ro * gl(0.6, 3, ro)).addScaledVector(U, -wR.y / k / ro * gl(0.6, 3, ro));
-            kN.normalize();
+            const th = atan213(wR.x, -wR.y), Rk = (s_) => s_ < 0.2 || s_ > r.L - 0.2 ? 0 : r.R(s_, th), gR = cl((Rk(wR.s + 1.3 * k) - Rk(wR.s - 1.3 * k)) / (2.6 * k) * 1.3, -1.3, 1.3);
+            if (pierwszy) {
+              c.kg = gR;
+              c.v_kg = 0;
+            }
+            dojdz(c, "kg", gR, 0.25, dt);
+            kN.addScaledVector(T, c.kg || 0).normalize();
           }
           {
-            const d = cl(0.42 - luzG, 0, 0.8);
+            const d = cl(0.5 - luzG, 0, 0.8);
             if (d > 0) {
               kV.copy(kN).applyQuaternion(kIQ).multiplyScalar(k * d);
               kH.add(kV);
               wR.s = g.s;
-              luzG = max69(0.02, -wScianie(kP.copy(kH), 0, 0));
+              luzG = max70(0.02, -wScianie(kP.copy(kH), 0, 0));
             }
             kH0.copy(kH);
           }
@@ -63224,23 +63777,23 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             kD.copy(o3).multiplyScalar(1 - f2).addScaledVector(kN, f2 * 1.15).addScaledVector(o3, 0.08).normalize();
             kR.copy(kD);
             kD.applyQuaternion(kIQ).multiplyScalar(k);
-          }, widac = (o3, D2) => {
+          }, widac = (o3, D3) => {
             let f0 = 0, w02 = 0, naj = 0, najW = -1;
             for (let i = 0; i < 6; i++) {
               const f2 = i * 0.18;
               kie(o3, f2);
-              const w2 = wolne(D2);
+              const w2 = wolne(D3);
               if (w2 > najW + 0.05) {
                 najW = w2;
                 naj = f2;
               }
-              if (w2 >= D2 * 0.985) return [i ? lerp2(f0, f2, cl((D2 * 0.985 - w02) / max69(0.05, w2 - w02))) : 0, D2];
+              if (w2 >= D3 * 0.985) return [i ? lerp2(f0, f2, cl((D3 * 0.985 - w02) / max70(0.05, w2 - w02))) : 0, D3];
               f0 = f2;
               w02 = w2;
             }
             return [naj, najW];
           };
-          const D = min64(chce, 3.4), [fT, wT] = widac(od0, D);
+          const D2 = min65(chce, 3.4), wd = widac(od0, D2), wT = wd[1], fT = max70(wd[0], r.sala && g.s < r.sP ? 0 : 0.28 * cl(1 - kN.dot(U)));
           if (pierwszy) {
             c.lift = fT;
             c.v_lift = 0;
@@ -63254,20 +63807,20 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           wR.s = g.s;
           const ok22 = wScianie(kP.copy(kH), 0.12, 0) > 0 ? ok2 : wolne(chce);
           kH.copy(kH0);
-          const cel2 = min64(chce, max69(min64(ok2, max69(ok22, ok2 * 0.6)), min64(wT * 0.72, 2.4), 0.6));
+          const cel2 = min65(chce, max70(min65(ok2, max70(ok22, ok2 * 0.6)), min65(wT * 0.72, 2.4), 0.6));
           {
             let ob_2 = 0;
             if (wT < 1.9 && S.t - c.reka > 0.5 && !S.jazda) {
               const pr = (a2) => {
-                const cy_ = cos67(c.yaw + a2), sy_ = sin69(c.yaw + a2), p_ = cl(pi0, -1.2, 1.38);
-                kie(V8().copy(T).multiplyScalar(-cy_ * cos67(p_)).addScaledVector(X, -sy_ * cos67(p_)).addScaledVector(U, sin69(p_)), 0.3);
+                const cy_ = cos68(c.yaw + a2), sy_ = sin70(c.yaw + a2), p_ = cl(pi0, -1.2, 1.38);
+                kie(V8().copy(T).multiplyScalar(-cy_ * cos68(p_)).addScaledVector(X, -sy_ * cos68(p_)).addScaledVector(U, sin70(p_)), 0.3);
                 return wolne(2.6);
               }, a = pr(0.6), b = pr(-0.6);
-              ob_2 = abs65(a - b) < 0.12 ? max69(a, b) > wT + 0.5 ? sign4(c.v_ob || 1) : 0 : cl((a - b) * 1.6, -1, 1);
+              ob_2 = abs66(a - b) < 0.12 ? max70(a, b) > wT + 0.5 ? sign4(c.v_ob || 1) : 0 : cl((a - b) * 1.6, -1, 1);
               ob_2 *= 1.35 * gl(1.9, 1.1, wT);
             }
             dojdz(c, "ob", ob_2, 0.22, dt);
-            if (abs65(c.ob) > 2e-3) c.yaw += c.ob * dt;
+            if (abs66(c.ob) > 2e-3) c.yaw += c.ob * dt;
           }
           if (o.reczny) c.dbg = [fT, wT, ok2, ok22, cel2, luzG];
           if (c.q == null) c.q = cel2;
@@ -63307,11 +63860,11 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           dojdz(kLo, a, lo[a], cz, dt);
           c.lo[a] = kLo[a];
         }
-        c.dc = hypot49(c.lo.x, c.lo.y - wys, c.lo.z);
+        c.dc = hypot50(c.lo.x, c.lo.y - wys, c.lo.z);
         dojdz(c, "lag", S.przej || g.plywa ? 0 : cl(g.pod || 0, 0, 1.7) * 0.42, 0.12, dt);
         kam.up.copy(U);
         kam.position.copy(X).multiplyScalar(c.lo.x).addScaledVector(U, c.lo.y - c.lag).addScaledVector(T, c.lo.z).add(c.of);
-        const lk = tg.clone().addScaledVector(od2, -2.2).addScaledVector(U, (kam.aspect < 1 ? 1 : 0.72) - min64(0.72, c.lift * 1.1 + c.nad * 0.75) - c.lag).add(c.of);
+        const lk = tg.clone().addScaledVector(od2, -2.2).addScaledVector(U, (kam.aspect < 1 ? 1 : 0.72) - min65(0.72, c.lift * 1.1 + c.nad * 0.75) - c.lag).add(c.of);
         if (!S.przej) {
           const r = g.ru, p = kP.copy(kam.position).applyQuaternion(kIQ).multiplyScalar(g.k).add(kO);
           r.gdzie(p, g.s, wR);
@@ -63320,15 +63873,15 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (r.sala && g.s < r.sP) {
             const w02 = (t2) => {
               r.gdzie(kD.copy(kH).lerp(p, t2), g.s, wR);
-              if (wR.s >= r.sP - 2) return hypot49(wR.x, wR.y) < r.R(wR.s, atan213(wR.x, -wR.y));
+              if (wR.s >= r.sP - 2) return hypot50(wR.x, wR.y) < r.R(wR.s, atan213(wR.x, -wR.y));
               const lo_ = r.y(wR.s, wR.x), hi = r.y(wR.s, wR.x, true), m = 0.12 * r.skala(wR.s);
               return wR.y > lo_ + m && wR.y < hi - m;
             };
             let t = 1;
             if (!w02(1)) {
               while (t > 0.1 && !w02(t)) t -= 0.12;
-              let u = min64(1, t + 0.12);
-              t = max69(t, 0.08);
+              let u = min65(1, t + 0.12);
+              t = max70(t, 0.08);
               for (let i = 0; i < 4; i++) {
                 const q = (t + u) / 2;
                 w02(q) ? t = q : u = q;
@@ -63345,7 +63898,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
             }
           } else {
             c.tk = null;
-            const ro = hypot49(wR.x, wR.y), R2 = r.R(wR.s, atan213(wR.x, -wR.y)) - 0.13 * k, Rm = max69(R2, 0.1 * k);
+            const ro = hypot50(wR.x, wR.y), R2 = r.R(wR.s, atan213(wR.x, -wR.y)) - 0.13 * k, Rm = max70(R2, 0.1 * k);
             if (ro > Rm) {
               wR.x *= Rm / ro;
               wR.y *= Rm / ro;
@@ -63356,35 +63909,41 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         }
         kR.copy(kam.position).sub(c.of);
         if (c.rel && !pierwszy && !S.przej && c.byl) {
-          const v = kV.copy(kR).sub(c.rel), l = v.length(), lm = max69(1, c.dc) * (2.6 * dt + 1.15 * hypot49(kat2(c.yaw - c.yaw0), c.pit - c.pit0)) + 4e-3;
+          const v = kV.copy(kR).sub(c.rel), l = v.length(), lm = max70(1, c.dc) * (2.75 * dt + 1.15 * c.palec) - 0.85 * (c.ofd || 0);
           if (l > lm) {
             kR.copy(c.rel).addScaledVector(v, lm / l);
             kam.position.copy(kR).add(c.of);
           }
         }
         (c.rel ||= V8()).copy(kR);
-        const reczny_ = hypot49(kat2(c.yaw - (c.yaw0 ?? c.yaw)), c.pit - (c.pit0 ?? c.pit));
-        c.yaw0 = c.yaw;
-        c.pit0 = c.pit;
         kQ0.copy(kam.quaternion);
         kam.lookAt(lk);
         {
-          const h = Math.tan(kam.fov * PI55 / 360), M3 = Q1.copy(kam.quaternion).invert(), q = V8().copy(U).multiplyScalar(0.45).sub(kam.position).applyQuaternion(M3), y = -q.y / q.z / h, cel_ = q.z < -0.1 && y > -0.62 ? 0 : cl((-0.62 - y) * 0.9, 0, 1);
+          const h = Math.tan(kam.fov * PI56 / 360), M3 = Q1.copy(kam.quaternion).invert(), q = V8().copy(U).multiplyScalar(0.45).sub(kam.position).applyQuaternion(M3), y = -q.y / q.z / h, cel_ = q.z < -0.1 && y > -0.62 ? 0 : cl((-0.62 - y) * 0.9, 0, 1);
           if (pierwszy) c.niz = cel_;
           else dojdz(c, "niz", cel_, 0.18, dt);
-          if (c.niz > 4e-3) kam.lookAt(lk.lerp(tg, min64(0.95, c.niz * 1.6)));
+          if (c.niz > 4e-3) kam.lookAt(lk.lerp(tg, min65(0.95, c.niz * 1.6)));
         }
         if (!pierwszy && !S.przej && c.byl) {
-          const a = kQ0.angleTo(kam.quaternion), lm = 2.8 * dt + reczny_ * 1.1;
+          const a = kQ0.angleTo(kam.quaternion), lm = 2.8 * dt + c.palec * 1.1;
           if (a > lm) {
             Q1.copy(kam.quaternion);
             kam.quaternion.copy(kQ0).rotateTowards(Q1, lm);
           }
         }
         c.byl = !S.przej;
-        const fv = (P2.dot && kam.aspect < 1 ? 68 : 58) + (P2.ust?.spokoj ? 0 : 1) * min64(10, (g.pchnieta || 0) * 0.9) + (P2.ust?.spokoj ? 0 : S.przej && S.przej.typ != "p" ? 9 * sin69(PI55 * cl(S.przej.t / S.przej.T)) : 0);
-        c.fov += (fv - c.fov) * min64(1, dt * 4);
-        if (abs65(kam.fov - c.fov) > 0.05) {
+        const fv = (P2.dot && kam.aspect < 1 ? 68 : 58) + (P2.ust?.spokoj ? 0 : 1) * min65(10, (g.pchnieta || 0) * 0.9) + (P2.ust?.spokoj ? 0 : S.przej && S.przej.typ != "p" ? 9 * sin70(PI56 * cl(S.przej.t / S.przej.T)) : 0);
+        c.fov += (fv - c.fov) * min65(1, dt * 4);
+        {
+          const b = c.bok || 0;
+          if ((c.nrK = (c.nrK || 0) + 1) % 8 == 1) c.bokC = P2.zKarta ? 0.17 : 0;
+          dojdz(c, "bok", c.bokC, 0.35, dt);
+          if (abs66(c.bok - (c.bokU || 0)) > 1e-3) {
+            c.bokU = c.bok;
+            kam.setViewOffset(1e3 * kam.aspect, 1e3, -c.bok * 500 * kam.aspect, 0, 1e3 * kam.aspect, 1e3);
+          }
+        }
+        if (abs66(kam.fov - c.fov) > 0.05) {
           kam.fov = c.fov;
           kam.updateProjectionMatrix();
         }
@@ -63430,16 +63989,21 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (M3.g.visible) M3.rysuj?.(g, S, { poz, kw });
         }
         if (mk1) {
-          mk1.g.visible = g.sw == mk1 || S.przej?.typ == "p" && (S.przej.cel == mk1 || S.przej.z == mk1) || g.sw == M3 && abs65(g.s - mk1.w.s) < 14;
+          mk1.g.visible = g.sw == mk1 || S.przej?.typ == "p" && (S.przej.cel == mk1 || S.przej.z == mk1) || g.sw == M3 && abs66(g.s - mk1.w.s) < 14;
           if (mk1.g.visible) mk1.rysuj?.(g, S, { poz, kw });
         }
         {
           vA.copy(poz).sub(ostP).divideScalar(kw);
           const l = vA.length();
           if (l < 1.5 && !S.przej && !pierwszy) {
-            c.of.sub(vA).multiplyScalar(exp56(-dt * 15));
+            c.of.sub(vA);
+            {
+              const l_ = c.of.length();
+              if (l_ > 1e-6) c.of.multiplyScalar(max70(exp57(-dt * 15), 1 - 1.7 * dt * max70(1, c.dc) / l_));
+              c.ofd = l_ - c.of.length();
+            }
             if (c.of.length() > 0.6) c.of.setLength(0.6);
-          } else c.of.multiplyScalar(l > 4 && !S.przej ? 0 : exp56(-dt * 15));
+          } else c.of.multiplyScalar(l > 4 && !S.przej ? 0 : exp57(-dt * 15));
         }
         kamera(dt);
         const kX = kam.position;
@@ -63448,22 +64012,22 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         W.uKlucz.value.copy(S.U).multiplyScalar(0.78).addScaledVector(S.X, -0.42).addScaledVector(S.T, -0.3).normalize();
         W.uLat.value.copy(S.U).multiplyScalar(2.5).addScaledVector(S.od, 1);
         W.uMask.value.set(0, 0, 0).addScaledVector(S.U, -(S.przej ? 5 : g.pod || 0));
-        W.uCien.value = 0.62 * exp56(-(S.przej ? 9 : g.pod || 0) * 0.9);
+        W.uCien.value = 0.62 * exp57(-(S.przej ? 9 : g.pod || 0) * 0.9);
         swK.position.copy(W.uKlucz.value).multiplyScalar(10);
         swH.position.copy(S.U);
-        const prz = cos67(c.yaw) >= 0 ? 1 : -1;
+        const prz = cos68(c.yaw) >= 0 ? 1 : -1;
         if (!S.przej) {
           const s2 = cl(g.s + prz * 24 * g.k, 0, g.ru.L), p2 = swiatP(g.sw, g.ru.v3(g.ru.C, s2)).sub(poz).divideScalar(kw).sub(kX).normalize();
-          W.uCel.value.lerp(p2, pierwszy ? 1 : min64(1, dt * 3)).normalize();
-        } else W.uCel.value.lerp(vA.set(0, 0, -1).applyQuaternion(qR), min64(1, dt * 3)).normalize();
+          W.uCel.value.lerp(p2, pierwszy ? 1 : min65(1, dt * 3)).normalize();
+        } else W.uCel.value.lerp(vA.set(0, 0, -1).applyQuaternion(qR), min65(1, dt * 3)).normalize();
         for (const [x, s] of sas) if (x.g.visible) {
           const li = jk.limit;
-          x.rysuj({ poz, kw, kam: kX, zas: 3 / max69(W.uGest.value, 0.01) * 0.62, mik, g, S, s, tr: ren.info.render.triangles, limit: li });
+          x.rysuj({ poz, kw, kam: kX, zas: 3 / max70(W.uGest.value, 0.01) * 0.62, mik, g, S, s, tr: ren.info.render.triangles, limit: li });
         }
         {
           const t0 = S.jazda ? 6 : jk.ms;
           let q = 0;
-          if (!wM) for (const [x, s] of sas) q += x.dobuduj(s, t0, x == G0 ? min64(62, 2 / max69(W.uGest.value, 0.01) + (S.jazda ? 12 : 0)) : 14, x == G0 ? 13 : 14, x == G0 && cos67(c.yaw) < 0 && !S.jazda ? -1 : 1);
+          if (!wM) for (const [x, s] of sas) q += x.dobuduj(s, t0, x == G0 ? min65(62, 2 / max70(W.uGest.value, 0.01) + (S.jazda ? 12 : 0)) : 14, x == G0 ? 13 : 14, x == G0 && cos68(c.yaw) < 0 && !S.jazda ? -1 : 1);
           S.buduje = q;
         }
         let nurk = 0;
@@ -63471,7 +64035,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           g.ru.gdzie(vA.copy(kX).multiplyScalar(kw).add(poz).sub(g.sw.korzen.poz).applyQuaternion(Q1.copy(g.sw.korzen.q).invert()).divideScalar(g.sw.korzen.skala), g.s, wR);
           nurk = wR.y < g.ru.plyn(wR.s) ? 1 : 0;
         }
-        podW += (nurk - podW) * min64(1, dt * 9);
+        podW += (nurk - podW) * min65(1, dt * 9);
         W.uPodWoda.value = podW;
         kur.material.uniforms.uIle.value = 1;
         vA.copy(poz).sub(ostP).divideScalar(kw);
@@ -63484,24 +64048,24 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const U = S.U;
           vC.copy(U);
           if (g.ziemia && !S.przej && !g.plywa) vC.addScaledVector(S.T, -cl(g.ns, -1.6, 1.6) * 0.55).addScaledVector(S.X, -cl(g.nx, -1.6, 1.6) * 0.55).normalize();
-          g.up.lerp(vC, pierwszy ? 1 : min64(1, dt * 11)).normalize();
-          vA.copy(S.T).multiplyScalar(cos67(g.kier)).addScaledVector(S.X, sin69(g.kier));
+          g.up.lerp(vC, pierwszy ? 1 : min65(1, dt * 11)).normalize();
+          vA.copy(S.T).multiplyScalar(cos68(g.kier)).addScaledVector(S.X, sin70(g.kier));
           vA.addScaledVector(g.up, -vA.dot(g.up)).normalize();
           vB.crossVectors(vA, g.up).normalize();
           Mb.makeBasis(vB, g.up, vC.copy(vA).negate());
           ob.quaternion.setFromRotationMatrix(Mb);
-          const sp = hypot49(g.vs, g.vx);
+          const sp = hypot50(g.vs, g.vx);
           {
             const zn = S.przej ? 1 : lerp2(0.3, 1, gl(0.75, 1.35, c.dc));
-            mZnik.value += (zn - mZnik.value) * min64(1, dt * 8);
+            mZnik.value += (zn - mZnik.value) * min65(1, dt * 8);
             ob.visible = c.dc > 0.32;
           }
-          const wp = !g.ziemia && !g.plywa && !S.przej, ev = mask.krok(dt, { ruch: S.przej ? 0 : cl(sp / CHOD), bieg: cl((sp - CHOD) / (BIEG - CHOD)), v: S.przej ? 0 : sp, skok: g.wyb > 0 || wp && g.vy > 0 || !!g.leci, spada: wp && g.vy <= 0 && (g.lot || 0) > 0.08, wPowietrzu: wp && (g.lot || 0) > 0.04 || !!g.leci, vy: g.leci ? 1 : g.vy, plyw: g.plywa || !!g.unosi, nurk: g.plywa && P2.we.nur, nurkuje: g.plywa && P2.we.nur, skret: g.skret, slizg: g.ziemia && hypot49(g.ns || 0, g.nx || 0) > STROME * 1.05, radosc: g.radosc > 0.75, zdziwienie: g.zdziw > 0.7, ciasno: g.przeciska || 0, przeciska: g.przeciska || 0, mokra: g.mokro > 0.1, laduje: g.lad || 0 });
+          const wp = !g.ziemia && !g.plywa && !S.przej, ev = mask.krok(dt, { ruch: S.przej ? 0 : cl(sp / CHOD), bieg: cl((sp - CHOD) / (BIEG - CHOD)), v: S.przej ? 0 : sp, skok: g.wyb > 0 || wp && g.vy > 0 || !!g.leci, spada: wp && g.vy <= 0 && (g.lot || 0) > 0.08, wPowietrzu: wp && (g.lot || 0) > 0.04 || !!g.leci, vy: g.leci ? 1 : g.vy, plyw: g.plywa || !!g.unosi, nurk: g.plywa && P2.we.nur, nurkuje: g.plywa && P2.we.nur, skret: g.skret, slizg: g.ziemia && hypot50(g.ns || 0, g.nx || 0) > STROME * 1.05, radosc: g.radosc > 0.75, zdziwienie: g.zdziw > 0.7, ciasno: g.przeciska || 0, przeciska: g.przeciska || 0, mokra: g.mokro > 0.1, laduje: g.lad || 0 });
           if (ev && ev.wybij) g.wybOk = ev.wybij;
           g.lad = 0;
           g.hop = 0;
-          if (g.radosc) g.radosc = max69(0, g.radosc - dt * 0.8);
-          if (g.zdziw) g.zdziw = max69(0, g.zdziw - dt * 1.2);
+          if (g.radosc) g.radosc = max70(0, g.radosc - dt * 0.8);
+          if (g.zdziw) g.zdziw = max70(0, g.zdziw - dt * 1.2);
         }
         let naj = null, dn = S.jazda ? 0 : 9;
         for (const id in zb) {
@@ -63509,7 +64073,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           for (const k of sw.karty) {
             if (!k.m) continue;
             const ak = sw == g.sw && !S.przej;
-            k.m.visible = ak && abs65(k.s - g.s) < 34 * g.k;
+            k.m.visible = ak && abs66(k.s - g.s) < 34 * g.k;
             if (!k.m.visible) continue;
             const d = vA.copy(k.p).sub(vB.copy(g.ru.xy(g.s, g.x, g.y))).length() / g.k;
             k.m.visible = d < (sw.zasiegKart || 34);
@@ -63517,10 +64081,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
               dn = d;
               naj = k;
             }
-            k.w += ((d < 3.6 ? 0 : 1) - k.w) * min64(1, dt * 5);
-            const r = k.kk * 0.17 * max69(1e-3, k.w);
-            k.m.scale.set(r, r * (1 + 0.1 * sin69(S.t * 2.6 + k.s)), r);
-            k.m.position.copy(k.p).addScaledVector(k.up, k.kk * 0.13 * sin69(S.t * 1.9 + k.s));
+            k.w += ((d < 3.6 ? 0 : 1) - k.w) * min65(1, dt * 5);
+            const r = k.kk * 0.17 * max70(1e-3, k.w);
+            k.m.scale.set(r, r * (1 + 0.1 * sin70(S.t * 2.6 + k.s)), r);
+            k.m.position.copy(k.p).addScaledVector(k.up, k.kk * 0.13 * sin70(S.t * 1.9 + k.s));
           }
         }
         if (naj && dn < 3.6 && naj != kart) {
@@ -63540,7 +64104,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         if (!S.przej) {
           let t = null, w = null;
           for (const q of g.sw.wejscia) {
-            if (abs65(q.s - g.s) > 5 * g.k) continue;
+            if (abs66(q.s - g.s) > 5 * g.k) continue;
             const p = G0 == g.sw ? G0.ramka(q).p.clone() : g.ru.punkt(q.s, q.th, g.ru.R0(q.s, q.th)), d = p.sub(g.ru.xy(g.s, g.x, g.y)).length() / g.k;
             if (d < (q.zasieg || 2.7)) {
               w = q;
@@ -63594,7 +64158,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         {
           let e2 = null, bd = 26;
           for (const q of G0.wejscia) {
-            if (q.zamkniete || abs65(q.s - g.s) > 60 * g.k && G0 == g.sw) continue;
+            if (q.zamkniete || abs66(q.s - g.s) > 60 * g.k && G0 == g.sw) continue;
             const d = vA.copy(swiatP(G0, G0.ramka(q).p)).sub(poz).length() / kw;
             if (d < bd) {
               bd = d;
@@ -63683,7 +64247,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         zapT = S.t;
         if (!g.sw.glowny) {
           if (g.sw == mk0) {
-            const e2 = mk0.wejscia.find((e3) => mikro_default[e3.cel] && abs65(e3.s - g.s) < 16);
+            const e2 = mk0.wejscia.find((e3) => mikro_default[e3.cel] && abs66(e3.s - g.s) < 16);
             if (e2 && !(mk1 && mk1.klucz == e2.cel + "|" + e2.id)) mikro(e2, mk0, true);
           }
           return;
@@ -63691,7 +64255,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         let b = null, bd = 24;
         for (const w of G0.wejscia) {
           if (!mikro_default[w.cel]) continue;
-          const d = abs65(w.s - g.s) / g.k;
+          const d = abs66(w.s - g.s) / g.k;
           if (d < bd) {
             bd = d;
             b = w;
@@ -63740,7 +64304,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           const n = dt > 0.02 ? 2 : 1;
           for (let i = 0; i < n; i++) ruch(dt / n);
         }
-        if (!S.przej || S.przej.typ == "p") ustawNastroj(min64(1, dt * 1.4));
+        if (!S.przej || S.przej.typ == "p") ustawNastroj(min65(1, dt * 1.4));
         if (!S.przej && g.sw.glowny) {
           const a = J.auto(g);
           if (a) {
@@ -63755,10 +64319,10 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       function petla(t) {
         rama = 0;
         if (!S.zywy || S.pauza || document.hidden) return;
-        const d0 = t - ost, d = min64(0.1, d0 / 1e3);
+        const d0 = t - ost, d = min65(0.1, d0 / 1e3);
         ost = t;
         const a = performance.now();
-        if (d > 0) krok(min64(d, 0.05));
+        if (d > 0) krok(min65(d, 0.05));
         praca = lerp2(praca, performance.now() - a, 0.05);
         if (d0 > 0) jk.klatka(d0);
         rama = requestAnimationFrame(petla);
@@ -63840,7 +64404,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
 
   // panel.css
-  var panel_default = '/* Obs\u0142uga gry. Wielko\u015B\u0107 liter: --lit (1 / 1.15 / 1.3). Pola dotyku \u2265 44 px, marginesy bezpieczne telefonu. */\n.gra{--lit:1;--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);position:absolute;inset:0;overflow:hidden;overflow:clip;background:#e98f7f;font-family:var(--gra-font,"Nunito","Segoe UI",system-ui,sans-serif);color:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;text-align:left;line-height:1.35}\n.gra *,.gra *::before,.gra *::after{box-sizing:border-box}.gra [hidden]{display:none!important}\n.gra canvas{position:absolute;inset:0;width:100%;height:100%;display:block;outline:none}\n.gra-win{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 52%,transparent 52%,rgba(74,10,34,.42) 115%);transition:opacity .6s}\n.gra button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;margin:0}\n.gra :focus-visible{outline:3px solid #ffd45e;outline-offset:2px;box-shadow:0 0 0 6px rgba(40,4,24,.6)}.gra canvas:focus-visible{outline:none;box-shadow:none}\n.gra h2,.gra h3,.gra p,.gra ul,.gra figure{margin:0;padding:0}\n.gra svg{flex:none}\n.gra kbd{font:inherit;font-weight:800;border-radius:7px;padding:1px 7px;background:rgba(58,8,40,.55)}\n\n/* \u2014\u2014\u2014 g\xF3ra: mapa, miejsce, dziennik, pauza */\n.gra-gora{position:absolute;left:0;right:0;top:0;padding:calc(10px + var(--st)) calc(10px + var(--sr)) 0 calc(10px + var(--sl));display:flex;gap:8px;align-items:flex-start;pointer-events:none}.gra-gora>*{pointer-events:auto}\n.gra-miejsce{flex:1;min-width:0;text-shadow:0 1px 8px rgba(80,10,30,.75),0 0 2px rgba(80,10,30,.5);pointer-events:none!important;padding-top:3px}.gra-miejsce b{display:block;font-weight:800;font-size:calc(16px * var(--lit));line-height:1.15;text-wrap:balance}.gra-miejsce span{font-size:calc(12.5px * var(--lit));opacity:.95}\n.gra .gra-mapa{width:54px;height:88px;border-radius:27px;background:rgba(62,10,36,.62);padding:5px 4px;flex:none;box-shadow:0 2px 14px rgba(60,5,30,.35)}.gra-mapa svg{width:100%;height:100%;display:block}\n.gra .gra-kolo{position:relative;width:44px;height:44px;border-radius:50%;background:rgba(62,10,36,.62);flex:none;padding:0;display:grid;place-items:center}.gra-kolo svg{width:23px;height:23px}\n.gra .gra-dzb em{position:absolute;top:-4px;right:-4px;min-width:19px;height:19px;margin:0;border-radius:10px;background:#ffd45e;color:#3b0f2a;font-weight:800;font-size:11.5px;line-height:19px;font-style:normal;padding:0 5px;text-align:center}\n.gra-dzb.nowe{animation:granowe .9s ease-out 2}@keyframes granowe{30%{transform:scale(1.18);background:rgba(150,60,110,.9)}}\n\n/* \u2014\u2014\u2014 karta w \u015Bwiecie */\n.gra-karta{position:absolute;pointer-events:auto;text-align:left;width:min(360px,calc(100% - 24px));transition:transform .45s cubic-bezier(.2,1.25,.4,1),opacity .3s,visibility 0s .3s;opacity:0;transform:translateY(-14px) scale(.96);visibility:hidden;color:#2b1030}\n.gra-karta.w{opacity:1;transform:none;visibility:visible;transition:transform .45s cubic-bezier(.2,1.25,.4,1),opacity .3s}\n.gra-karta .zr,.gra .zr{display:inline-flex;align-items:center;gap:7px;font-weight:800;letter-spacing:.01em;font-size:calc(14px * var(--lit));line-height:1;padding:7px 12px 7px 9px;font-style:normal}.gra .zr i{font-style:normal;font-weight:600;opacity:.88;font-size:.89em}.gra .zr svg{width:20px;height:20px}\n.gra-karta h3{font-size:calc(17.5px * var(--lit));line-height:1.2;font-weight:800;text-wrap:balance;padding-right:30px}.gra-karta .ob{font-size:calc(12.5px * var(--lit));opacity:.78;margin-top:1px;font-style:italic}.gra-karta .ob [lang=en]{font-style:normal}.gra-karta p{margin:6px 0 0;font-size:calc(14.5px * var(--lit));line-height:1.42}\n/* Junqueira: fiolet hematoksyliny, zaokr\u0105glona, znak \u017Ar\xF3d\u0142a na zak\u0142adce nad kart\u0105 */\n.gra-karta.J>.zr{background:#5b2a91;color:#fff;border-radius:14px 14px 0 0;margin-bottom:-6px;padding-bottom:13px}.gra-karta.J>.cialo{position:relative;background:#fff6fa;border-radius:4px 20px 20px 20px;padding:11px 14px 12px;box-shadow:0 0 0 2px #5b2a91,0 8px 26px rgba(70,10,60,.28)}.gra-karta.J h3{color:#4a1f7c}\n/* Bochenek: tabliczka \u201Etu jeste\u015B\u201D, ciemna ziele\u0144, ostre rogi */\n.gra-karta.B{width:min(330px,calc(100% - 24px))}.gra-karta.B>.cialo{position:relative;background:#12473a;color:#f4fbf3;border-radius:3px;padding:0 14px 12px;box-shadow:inset 0 0 0 2px #12473a,inset 0 0 0 3.5px #cfe6b8,0 8px 24px rgba(20,30,20,.3)}.gra .B .zr,.gra-arkusz .B>.zr{color:#12473a;background:#cfe6b8}.gra-karta.B>.cialo>.zr{margin:0 0 9px -14px;border-radius:3px 0 0 0;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,0 100%);padding-right:24px}\n.gra .gra-zam{position:absolute;right:0;top:0;width:44px;height:44px;display:grid;place-items:center;border-radius:14px;opacity:.6}.gra-zam svg{width:19px;height:19px}.gra-karta.B .gra-zam{opacity:.85}\n.gra .gra-wi{display:inline-flex;align-items:center;gap:9px;margin-top:9px;background:#5b2a91;color:#fff;font-weight:700;font-size:calc(14px * var(--lit));border-radius:13px;padding:9px 18px;min-height:44px}.gra-wi kbd{font-size:12px;background:rgba(255,255,255,.2)}.gra-tel .gra-wi kbd{display:none}\n/* gdy otwarte jest okno, karta w \u015Bwiecie chowa si\u0119 (nie ma dw\xF3ch naraz) */\n.gra-stoi>.gra-karta{visibility:hidden!important}\n/* po chwili karta zwija si\u0119 do paska; dotkni\u0119cie rozwija */\n.gra-karta.zw{width:auto;max-width:min(330px,calc(100% - 24px))}.gra .gra-pasek{display:flex;align-items:center;gap:9px;min-height:46px;width:100%;padding:6px 14px 6px 11px;text-align:left;color:#fff;background:#5b2a91;border-radius:4px 16px 16px 16px;box-shadow:0 0 0 1.5px rgba(255,255,255,.55),0 6px 18px rgba(60,10,50,.3)}.gra .B .gra-pasek{background:#12473a;border-radius:3px;box-shadow:inset 0 0 0 1.5px #cfe6b8,0 6px 18px rgba(20,30,20,.3)}.gra-pasek svg{width:22px;height:22px}.gra-pasek span{min-width:0;display:block;font-weight:800;font-size:calc(14.5px * var(--lit));line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gra-pasek b{display:block;font-size:.74em;font-weight:700;opacity:.82}\n\n/* po\u0142o\u017Cenie karty: telefon \u2013 pod paskiem u g\xF3ry; komputer \u2013 w prawym dolnym rogu; tablet \u2013 z lewej; telefon poziomo \u2013 z prawej u g\xF3ry */\n.gra-tel>.gra-karta{left:calc(10px + var(--sl));top:calc(106px + var(--st))}\n.gra-pc>.gra-karta{right:18px;bottom:22px}\n.gra-tel.gra-szer>.gra-karta{top:calc(150px + var(--st))}\n/* telefon w poziomie: karta obok mapy, pod nazw\u0105 miejsca \u2013 \u015Brodek kadru (maskotka) i oba kciuki zostaj\u0105 wolne */\n.gra-tel.gra-niski>.gra-karta{left:calc(76px + var(--sl));right:auto;top:calc(38px + var(--st));width:min(292px,36%);max-height:calc(100% - 128px - var(--st) - var(--sb));overflow-y:auto;touch-action:pan-y;scrollbar-width:thin;padding:0 2px 2px}\n.gra-tel.gra-niski>.gra-karta h3{font-size:calc(15.5px * var(--lit))}.gra-tel.gra-niski>.gra-karta p{font-size:calc(13px * var(--lit));margin-top:4px;line-height:1.36}.gra-tel.gra-niski>.gra-karta .ob{font-size:calc(11.5px * var(--lit))}.gra-tel.gra-niski>.gra-karta>.zr{padding-top:6px;padding-bottom:11px}.gra-tel.gra-niski>.gra-karta>.cialo{padding-top:8px;padding-bottom:9px}.gra-tel.gra-niski>.gra-karta .gra-wi{margin-top:6px;padding-top:6px;padding-bottom:6px}\n.gra-niski>.gra-karta.w~.gra-wsk{display:none}\n.gra-pc.gra-niski>.gra-karta{width:min(320px,42%)}\n.gra-tel.gra-niski>.gra-karta.zw{overflow:visible}\n\n/* \u2014\u2014\u2014 okna na wierzchu */\n.gra-okno{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;background:rgba(44,5,30,.58);pointer-events:auto;touch-action:auto;animation:graokno .22s ease-out}@keyframes graokno{from{opacity:0}}\n.gra .gra-x{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(120,50,90,.16);flex:none;padding:0}.gra-x svg{width:22px;height:22px}\n.gra-nagl{display:flex;align-items:center;gap:12px;padding:0 0 8px;flex:none}.gra-nagl h2{font-size:calc(21px * var(--lit));font-weight:800;line-height:1.15;margin-right:auto}\n\n/* pe\u0142na karta */\n.gra-arkusz{align-items:flex-end}\n.gra-arkusz>.gra-karta{position:relative;inset:auto;opacity:1;transform:none;visibility:visible;width:min(640px,100%);max-height:calc(100% - 44px - var(--st));display:flex;flex-direction:column;align-items:flex-start;overflow:visible;animation:graw .35s cubic-bezier(.2,1,.3,1)}@keyframes graw{from{transform:translateY(40px);opacity:0}}\n.gra-arkusz>.gra-karta>.zr{flex:none;font-size:calc(15px * var(--lit));padding:9px 16px 14px 12px}\n.gra-arkusz>.gra-karta>.cialo{position:relative;overflow:auto;width:100%;flex:1 1 auto;min-height:0;border-radius:4px 22px 0 0;padding:16px calc(18px + var(--sr)) 20px calc(18px + var(--sl));-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:#fff6fa;color:#2b1030;box-shadow:none;outline-offset:-4px;user-select:text;-webkit-user-select:text}\n.gra-arkusz>.gra-karta.J>.cialo{border-top:3px solid #5b2a91}\n.gra-arkusz>.gra-karta.B{width:min(640px,100%)}\n.gra-arkusz>.gra-karta.B>.zr{border-radius:3px 0 0 0;margin-bottom:-6px;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,0 100%);padding-right:26px}\n.gra-arkusz>.gra-karta.B>.cialo{border-radius:3px 3px 0 0;border-top:3px solid #12473a;background:#f6fbf2;color:#12352c}\n.gra-arkusz>.gra-karta.nie>.zr{background:#6d5563;color:#fff;border-radius:14px 14px 0 0;margin-bottom:-6px}\n.gra-arkusz h2{font-size:calc(22px * var(--lit));font-weight:800;line-height:1.18;color:#4a1f7c;text-wrap:balance}.gra-arkusz .B h2{color:#12473a}\n.gra-arkusz .ob{font-size:calc(14px * var(--lit))}\n.gra-arkusz p{font-size:calc(16px * var(--lit));line-height:1.55;margin-top:9px}.gra-arkusz p.wstep{font-weight:700}\n.gra-arkusz ul{margin:10px 0 0;padding-left:20px;font-size:calc(16px * var(--lit));line-height:1.5}\n.gra-tab{overflow-x:auto;margin-top:12px}.gra-arkusz table{border-collapse:collapse;width:100%;font-size:calc(14px * var(--lit));line-height:1.4}.gra-arkusz th{text-align:left;color:#4a1f7c;border-bottom:2px solid #c9a9e6;padding:5px 9px 5px 0;vertical-align:bottom}.gra-arkusz td{vertical-align:top;border-bottom:1px solid #ecd9ef;padding:6px 9px 6px 0}\n.gra-klin{margin-top:14px;background:#ffe3ea;border-radius:14px;padding:11px 14px;color:#3d0d22}.gra-klin b{color:#b3174b;font-size:calc(14px * var(--lit))}.gra-arkusz .gra-klin p{margin-top:3px;font-size:calc(15.5px * var(--lit))}\n.gra-gdzie{display:flex;gap:6px;align-items:flex-start;font-size:calc(12.5px * var(--lit));opacity:.75;margin:0 52px 8px 0;line-height:1.3}.gra-gdzie svg{width:15px;height:15px;margin-top:1px}\n.gra-arkusz>.gra-karta>.gra-x{position:absolute;right:calc(10px + var(--sr));top:44px;z-index:2;color:#4a1f7c;background:#f1e3f4}.gra-arkusz>.gra-karta.B>.gra-x{color:#12473a;background:#dcefd0}\n.gra-stopka{display:flex;gap:8px;align-items:center;justify-content:center;width:100%;flex:none;background:#fff6fa;border-top:1px solid #ecd9ef;padding:10px calc(12px + var(--sr)) calc(10px + var(--sb)) calc(12px + var(--sl));color:#3b0f2a}.gra-arkusz .B .gra-stopka{background:#f6fbf2;border-color:#d3e8c6}\n.gra .gra-glowny,.gra .gra-druk{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:15px;padding:9px 18px;font-weight:800;font-size:calc(15px * var(--lit));line-height:1.15;text-align:center}\n.gra .gra-glowny{background:#5b2a91;color:#fff}.gra .gra-druk{background:rgba(91,42,145,.12);color:#4a1f7c}.gra-druk svg,.gra-glowny svg{width:20px;height:20px}\n.gra-arkusz .B .gra-glowny{background:#12473a}.gra-arkusz .B .gra-druk{background:#dcefd0;color:#12473a}\n.gra .gra-krok{width:46px;height:46px;border-radius:50%;background:rgba(91,42,145,.12);color:#4a1f7c;display:grid;place-items:center;flex:none;padding:0}.gra-krok svg{width:24px;height:24px}.gra button:disabled{opacity:.35;cursor:default}\n.gra-prep{margin-top:16px;border-radius:14px;overflow:hidden;background:#2f1240;color:#fbf0ff}.gra .gra-foto{display:block;width:100%;padding:0;cursor:zoom-in}.gra-prep img{display:block;width:100%;height:auto;max-height:52vh;object-fit:contain;background:#170820}.gra-prep figcaption{padding:10px 13px 11px}.gra-prep figcaption b{display:block;font-size:calc(14.5px * var(--lit));line-height:1.3}.gra-prep .co{display:block;font-size:calc(12.5px * var(--lit));opacity:.82;margin-top:3px}.gra-arkusz .gra-prep p{font-size:calc(14px * var(--lit));line-height:1.45;margin-top:6px}.gra-prep small{display:block;margin-top:8px;font-size:calc(11.5px * var(--lit));opacity:.8;line-height:1.35;border-top:1px solid rgba(255,255,255,.18);padding-top:7px}.gra-prep.bez .gra-foto{display:none}\n.gra-linki{margin-top:18px}.gra-linki h3{font-size:calc(13px * var(--lit));text-transform:uppercase;letter-spacing:.06em;opacity:.65;margin-bottom:7px}.gra .gra-link{display:flex;align-items:center;gap:9px;width:100%;min-height:46px;text-align:left;padding:8px 12px;border-radius:13px;margin-top:6px;background:#f1e3f4;color:#3b1466;font-weight:700;font-size:calc(14.5px * var(--lit))}.gra-link svg{width:20px;height:20px}.gra .gra-link.B{background:#dcefd0;color:#12473a;border-radius:3px}.gra .gra-link.nie{background:transparent;box-shadow:inset 0 0 0 1.5px #cbb3c2;color:#6d4a5e;font-weight:600}.gra-link i{width:20px;height:20px;border-radius:50%;border:1.5px dashed currentColor;font-style:normal;font-size:12px;display:grid;place-items:center;flex:none}\n.gra-lupa{flex-direction:column;background:rgba(20,3,16,.92);padding:calc(60px + var(--st)) 10px calc(10px + var(--sb))}.gra-lupa .gra-x{position:absolute;right:calc(10px + var(--sr));top:calc(10px + var(--st));background:rgba(255,255,255,.18);color:#fff}.gra-lupa .gra-prep{margin:0;display:flex;flex-direction:column;min-height:0;max-height:100%;width:min(1100px,100%)}.gra-pan{flex:1 1 auto;min-height:0;overflow:auto;touch-action:pan-x pan-y;background:#170820}.gra .gra-zoom{display:block;width:100%;padding:0;cursor:zoom-in}.gra-lupa .gra-prep .gra-zoom img{max-height:64vh}.gra .gra-zoom[aria-pressed=true]{width:260%;cursor:zoom-out}.gra-lupa .gra-prep .gra-zoom[aria-pressed=true] img{max-height:none}.gra-lupa figcaption{overflow:auto;flex:0 1 auto;min-height:70px}\n\n@media(max-width:430px){.gra-stopka{gap:6px}.gra .gra-stopka .gra-druk,.gra .gra-stopka .gra-glowny{padding:9px 11px;font-size:calc(14px * var(--lit))}.gra-stopka .gra-druk svg{display:none}}\n\n/* dziennik */\n.gra-dz .gra-pudlo{display:flex;flex-direction:column;width:100%;height:100%;background:#43112d;padding:calc(10px + var(--st)) calc(12px + var(--sr)) 0 calc(12px + var(--sl))}\n.gra-dz .gra-x,.gra-menu .gra-x,.gra-mapad .gra-x{background:rgba(255,235,225,.16);color:#fff}\n.gra-licz{font-size:calc(13px * var(--lit));opacity:.85;text-align:right}.gra-licz b{font-size:1.35em;color:#ffd45e}\n.gra-narz{flex:none;display:flex;flex-direction:column;gap:8px;padding-bottom:9px}\n.gra-szukaj{display:flex;align-items:center;gap:8px;background:#fff6fa;color:#6d3a58;border-radius:14px;padding:0 12px;min-height:46px}.gra-szukaj svg{width:20px;height:20px}.gra-szukaj input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:calc(16px * var(--lit));color:#2b1030;height:44px;user-select:text;-webkit-user-select:text}.gra-szukaj:focus-within{box-shadow:0 0 0 3px #ffd45e}.gra .gra-szukaj input:focus-visible{outline:0;box-shadow:none}\n.gra-seg{display:flex;gap:3px;background:rgba(255,235,225,.12);border-radius:15px;padding:3px;min-width:0}.gra .gra-seg button{flex:1 1 auto;min-height:44px;min-width:44px;border-radius:12px;padding:5px 8px;font-weight:800;font-size:calc(13.5px * var(--lit));display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}.gra-seg svg{width:17px;height:17px}.gra .gra-seg button[aria-pressed=true]{background:#fff6ee;color:#6a1440}\n.gra-narz2{display:flex;gap:8px}.gra .gra-ptaszek,.gra .gra-powtorka{flex:1;min-height:44px;border-radius:13px;background:rgba(255,235,225,.12);font-weight:700;font-size:calc(13.5px * var(--lit));display:flex;align-items:center;justify-content:center;gap:7px;padding:5px 8px}.gra-powtorka svg{width:17px;height:17px}.gra .gra-ptaszek[aria-pressed=true]{background:#ffd45e;color:#3b0f2a}\n.gra-spis{flex:1;min-height:0;overflow:auto;position:relative;padding:2px 3px calc(18px + var(--sb));-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#8a5270 transparent}\n.gra-kraina{margin-top:7px}.gra-kraina h3{font-size:inherit}.gra .gra-krain{position:relative;display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:8px 12px 12px;border-radius:14px;background:rgba(255,235,225,.11);text-align:left;font-weight:800;font-size:calc(15.5px * var(--lit))}.gra-krain i{width:12px;height:12px;border-radius:50%;flex:none}.gra-krain .n{flex:1;min-width:0}.gra em{font-style:normal;font-size:11.5px;font-weight:800;border-radius:8px;padding:2px 7px;margin-left:8px;background:#ffd45e;color:#3b0f2a;white-space:nowrap;vertical-align:1px}.gra-krain .c{font-weight:700;font-size:.85em;opacity:.85;white-space:nowrap}.gra-krain svg{width:20px;height:20px;transition:transform .2s}.gra-krain[aria-expanded=true] svg{transform:rotate(180deg)}.gra-krain .pas{position:absolute;left:12px;right:12px;bottom:5px;height:3px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}.gra-krain .pas span{display:block;height:100%}\n.gra-kraina ul{list-style:none;display:grid;gap:6px;padding:7px 0 3px}\n.gra .gra-poz{display:flex;gap:10px;align-items:flex-start;width:100%;min-height:52px;text-align:left;padding:9px 12px;border-radius:13px}.gra .gra-poz.J{background:#fff6fa;color:#2b1030;border-radius:4px 16px 16px 16px;box-shadow:inset 4px 0 0 #5b2a91}.gra .gra-poz.B{background:#f1f8ec;color:#12352c;border-radius:3px;box-shadow:inset 4px 0 0 #12473a}.gra .gra-poz.nie{border:1.5px dashed rgba(255,225,215,.34);color:#f3d9e2;min-height:48px;padding:7px 12px}\n.gra-poz .zn{width:24px;flex:none;display:grid;place-items:center;padding-top:1px}.gra-poz .zn svg{width:21px;height:21px}.gra-poz.nie .zn{font-weight:800;opacity:.6;font-size:15px}.gra-poz .tx{min-width:0;flex:1}.gra-poz b{display:block;font-size:calc(15px * var(--lit));line-height:1.25}.gra-poz .tx>span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:calc(13px * var(--lit));line-height:1.35;opacity:.85}.gra-poz small{display:block;font-size:calc(11.5px * var(--lit));font-weight:700;opacity:.65;margin-top:2px}\n.gra-pusto{padding:26px 14px;text-align:center;font-size:calc(15px * var(--lit));opacity:.85}\n\n/* mapa */\n.gra-mapad .gra-pudlo{display:flex;flex-direction:column;width:100%;height:100%;background:#43112d;padding:calc(10px + var(--st)) calc(12px + var(--sr)) calc(8px + var(--sb)) calc(12px + var(--sl))}\n.gra-mapcialo{flex:1;min-height:0;display:flex;gap:10px}.gra-plan{flex:1;min-width:0;min-height:0;background:radial-gradient(ellipse at 50% 40%,#6b2247,#4a1231 75%);border-radius:20px;padding:6px}.gra-plan svg{width:100%;height:100%;display:block}.gra-plan [data-mkr]{cursor:pointer}\n.gra-mapbok{width:56%;max-width:290px;display:flex;flex-direction:column;min-height:0}.gra-mapbok ul{list-style:none;overflow:auto;display:grid;gap:4px;align-content:start;flex:1;min-height:0;padding:3px;scrollbar-width:thin}\n.gra .gra-mapbok li button{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;text-align:left;background:rgba(255,235,225,.13);border-radius:12px;padding:5px 9px;font-weight:700;font-size:calc(13.5px * var(--lit));line-height:1.2}.gra-mapbok li i{width:11px;height:11px;border-radius:50%;flex:none}.gra-mapbok li .n{flex:1;min-width:0}.gra-mapbok li .c{font-size:.82em;opacity:.75;font-variant-numeric:tabular-nums}.gra .gra-mapbok li button[aria-current]{background:#fff6ee;color:#6a1440}.gra .gra-mapbok li button.niedostepna{opacity:.6}.gra-mapbok em{display:block;width:max-content;margin:2px 0 0;font-size:10.5px}.gra .gra-mapbok em.nd{background:none;color:inherit;padding:0;font-weight:600;opacity:.8}\n.gra-legenda{flex:none;font-size:calc(11.5px * var(--lit));opacity:.8;padding:7px 4px 0;line-height:1.5;text-align:center}.gra-legenda span{white-space:nowrap;margin-right:8px}.gra-legenda i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;border:1.5px solid #fff}.gra-legenda i.J{background:#7b3fc0}.gra-legenda i.B{background:#1f8a62}\n.gra svg .ob,.gra svg .wn{fill:none;stroke-linecap:round;stroke-linejoin:round}.gra svg .ob{stroke:#270617}.gra svg .wn{stroke:#9d7286}.gra svg .byl .wn,.gra svg .tu .wn{stroke:var(--k)}.gra svg .tu .ob{stroke:#fff;stroke-opacity:.85}\n.gra-plan .kr{stroke:#fff;stroke-width:1.6}.gra-plan .kr.J{fill:#6a2fb0}.gra-plan .kr.B{fill:#146b4c}\n.gra-tu .leb{fill:#ffdcae;stroke:#5a1f30;stroke-width:2.2}.gra-tu .ucho{fill:#f4a57c;stroke:#5a1f30;stroke-width:1.8}.gra-tu .oko{fill:#3a1a10}.gra-tu .puls{fill:#fff;opacity:.3;animation:grapuls 1.6s ease-in-out infinite alternate}@keyframes grapuls{from{opacity:.08}to{opacity:.42}}\n.gra-mapa .gra-tu .leb{stroke-width:6}.gra-mapa .gra-tu .ucho{stroke-width:4}\n\n/* pauza, ustawienia, \u017Ar\xF3d\u0142a, wst\u0119p */\n.gra-menu .gra-pudlo{display:flex;flex-direction:column;width:min(480px,calc(100% - 20px - var(--sl) - var(--sr)));max-height:calc(100% - 20px - var(--st) - var(--sb));overflow:auto;background:#451230;border-radius:24px;padding:14px 16px 16px;box-shadow:0 16px 50px rgba(20,0,10,.5);overscroll-behavior:contain;scrollbar-width:thin}\n.gra-menu .gra-pudlo.waskie{width:min(360px,calc(100% - 24px))}\n.gra-przyciski{display:grid;gap:8px}.gra .gra-przyciski button{display:flex;align-items:center;gap:11px;min-height:50px;width:100%;border-radius:15px;padding:9px 16px;background:rgba(255,235,225,.13);font-weight:800;font-size:calc(16px * var(--lit));text-align:left;justify-content:flex-start}.gra .gra-przyciski .gra-glowny{background:#fff6ee;color:#8c1d47}.gra-przyciski svg{width:22px;height:22px}.gra .gra-przyciski .gra-wyjdz{background:none;box-shadow:inset 0 0 0 1.5px rgba(255,225,215,.4)}\n.gra-wiersz{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,225,215,.16);flex-wrap:wrap}.gra-wiersz .et{flex:1 1 140px;min-width:0}.gra-wiersz b{display:block;font-size:calc(15px * var(--lit));line-height:1.25}.gra-wiersz small{display:block;font-size:calc(12px * var(--lit));opacity:.75;line-height:1.3}.gra-wiersz.pion{flex-direction:column;align-items:stretch;gap:7px}.gra-wiersz.pion .et{flex:none}.gra-wiersz.klik{cursor:pointer}\n.gra-suwak{display:flex;align-items:center;gap:8px;flex:0 1 210px;min-width:170px}.gra-suwak input{flex:1;min-width:0;height:44px;accent-color:#ffc56b;margin:0}.gra-suwak output{font-size:13px;font-weight:800;width:42px;text-align:right;font-variant-numeric:tabular-nums}\n.gra .gra-przel{width:60px;height:44px;padding:6px 2px;flex:none;border-radius:16px}.gra-przel i{display:block;position:relative;width:56px;height:32px;border-radius:16px;background:rgba(255,235,225,.22);box-shadow:inset 0 0 0 2px rgba(255,235,225,.45);transition:background .2s}.gra-przel i::after{content:"";position:absolute;width:24px;height:24px;left:4px;top:4px;border-radius:50%;background:#fff6ee;transition:transform .2s}.gra-przel[aria-checked=true] i{background:#ffc56b;box-shadow:none}.gra-przel[aria-checked=true] i::after{transform:translateX(24px);background:#451230}\n.gra-ust .gra-jeszcze{margin-top:12px;width:100%}.gra-ust .gra-druk{background:rgba(255,235,225,.14);color:#fff}.gra-uwaga{display:block;font-size:calc(12.5px * var(--lit));color:#ffd45e}.gra-uwaga .gra-druk{margin-left:6px;min-height:44px}\n.gra-zrodla .zr-b{margin-bottom:11px;border-radius:14px;background:rgba(255,235,225,.1);padding:11px 13px}.gra-zrodla .zr{border-radius:9px;margin-bottom:7px;background:#5b2a91;color:#fff}.gra-zrodla .B .zr{background:#cfe6b8;color:#12473a;border-radius:3px}.gra-zrodla p{font-size:calc(13.5px * var(--lit));line-height:1.5}.gra-zrodla a{color:#ffd45e;display:inline-block;padding:4px 0}\n.gra-menu h2{font-size:calc(21px * var(--lit));font-weight:800}.gra-menu .waskie>p{font-size:calc(15px * var(--lit));margin:6px 0;line-height:1.5}.gra-menu .waskie>.gra-przyciski{margin-top:10px}\n.gra-wstep .gra-pudlo{text-align:center;align-items:stretch;gap:10px;width:min(460px,calc(100% - 20px))}.gra-wstep h2{font-size:calc(25px * var(--lit))}.gra-wstep .zdanie{font-size:calc(15.5px * var(--lit));line-height:1.5}.gra-wstep .obraz svg{width:100%;height:auto;display:block}.gra-wstep .dwa{display:flex;gap:8px;flex-wrap:wrap}.gra-wstep .dwa span{flex:1 1 170px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:calc(12.5px * var(--lit));padding:7px 9px;min-height:36px}.gra-wstep .dwa .J{background:#5b2a91;border-radius:4px 13px 13px 13px}.gra-wstep .dwa .B{background:#cfe6b8;color:#12473a;border-radius:3px}.gra-wstep .dwa svg{width:18px;height:18px}.gra .gra-wstep .gra-glowny{background:#fff6ee;color:#8c1d47;min-height:52px;font-size:calc(18px * var(--lit))}\n.gra-wstep .uwaga{font-size:calc(12.5px * var(--lit));opacity:.85;line-height:1.4}\n.gra-niski .gra-wstep .gra-pudlo{display:grid;grid-template-columns:1fr 1fr;width:min(760px,calc(100% - 20px));align-content:center}.gra-niski .gra-wstep .obraz{grid-column:2;grid-row:1/6;align-self:center}.gra-niski .gra-wstep .gra-pudlo>:not(.obraz){grid-column:1}\n\n/* \u2014\u2014\u2014 komunikat */\n.gra-dymek{position:absolute;left:50%;top:44%;transform:translate(-50%,10px);z-index:12;background:#fff6ee;color:#5a1033;font-weight:800;font-size:calc(14px * var(--lit));line-height:1.3;border-radius:16px;padding:10px 16px;box-shadow:0 8px 26px rgba(60,5,30,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;width:max-content;max-width:calc(100% - 28px);text-align:center}.gra-dymek.w{opacity:1;transform:translate(-50%,0)}.gra-niski .gra-dymek{top:auto;bottom:calc(20px + var(--sb))}\n\n/* \u2014\u2014\u2014 sterowanie */\n.gra .gra-skok,.gra .gra-nur{position:absolute;right:calc(18px + var(--sr));bottom:calc(26px + var(--sb));width:92px;height:92px;border-radius:50%;background:rgba(255,246,238,.26);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.75),0 4px 18px rgba(80,10,30,.25);font-weight:800;font-size:15px;pointer-events:auto;text-shadow:0 1px 6px rgba(80,10,30,.6);touch-action:none}\n.gra .gra-skok:active,.gra .gra-nur:active,.gra .gra-skok.w,.gra .gra-nur.w{background:rgba(255,246,238,.5);transform:scale(.95)}.gra .gra-nur{width:66px;height:66px;right:calc(120px + var(--sr));bottom:calc(20px + var(--sb));font-size:13px;display:none}\n.gra .gra-akcja{position:absolute;left:50%;bottom:calc(132px + var(--sb));transform:translate(-50%,20px);opacity:0;visibility:hidden;pointer-events:none;background:#fff6ee;color:#8c1d47;font-weight:800;font-size:calc(16px * var(--lit));border-radius:26px;padding:14px 22px;min-height:50px;box-shadow:0 6px 24px rgba(90,10,40,.35);transition:.3s;width:max-content;max-width:calc(100% - 24px);text-align:center}.gra .gra-akcja.w{opacity:1;visibility:visible;transform:translate(-50%,0);pointer-events:auto}.gra-akcja kbd{background:#8c1d47;color:#fff;margin-left:9px;font-size:14px}.gra-tel .gra-akcja kbd{display:none}\n.gra-niski .gra-akcja{bottom:calc(20px + var(--sb))}\n.gra-galka{position:absolute;width:112px;height:112px;margin:0 0 -56px -56px;border-radius:50%;box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.55);background:rgba(255,240,230,.13);pointer-events:none;opacity:.55;transition:opacity .3s;left:calc(84px + var(--sl));bottom:calc(82px + var(--sb))}.gra-galka i{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:rgba(255,248,240,.72);box-shadow:0 2px 10px rgba(80,10,30,.3)}.gra-galka.w{opacity:1}\n.gra-pc .gra-skok,.gra-pc .gra-nur,.gra-pc .gra-galka{display:none!important}.gra-klaw{display:none}.gra-pc .gra-klaw{display:block;position:absolute;left:14px;bottom:12px;max-width:min(780px,calc(100% - 400px));min-width:240px;font-size:12.5px;line-height:1.9;text-shadow:0 1px 6px rgba(80,10,30,.8);pointer-events:none;transition:opacity 1s}.gra-pc .gra-klaw.z{opacity:0}\n.gra-wsk{position:absolute;left:0;right:0;top:56%;display:flex;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s}.gra-wsk.w{opacity:1;visibility:visible;transition:opacity .6s}.gra-wsk span{flex:1;text-align:center;font-weight:700;font-size:calc(15px * var(--lit));padding:0 12px;text-shadow:0 1px 8px rgba(90,10,35,.8)}.gra-wsk span+span{border-left:2px dashed rgba(255,255,255,.45)}\n.gra-bezpodp .gra-klaw,.gra-bezpodp .gra-wsk{display:none!important}\n\n/* \u2014\u2014\u2014 start */\n.gra-start{position:absolute;inset:0;z-index:9;display:grid;place-items:center;background:radial-gradient(circle at 50% 46%,#ffd9ac,#f2a48e 38%,#a93f55 100%);transition:opacity .8s;font-size:20px;text-shadow:0 1px 10px rgba(120,20,50,.5)}.gra-start b{animation:grap 1.1s ease-in-out infinite alternate}@keyframes grap{from{transform:scale(1.12)}to{transform:scale(.82)}}.gra-start.z{opacity:0;pointer-events:none}\n\n/* \u2014\u2014\u2014 szersze ekrany */\n@media(min-width:700px) and (min-height:500px){\n .gra .gra-mapa{width:76px;height:128px;border-radius:38px;padding:8px 6px}.gra-miejsce b{font-size:calc(21px * var(--lit))}\n .gra-arkusz{align-items:center}.gra-arkusz>.gra-karta{max-height:calc(100% - 56px)}.gra-arkusz .gra-stopka{border-radius:0 0 22px 22px;padding-bottom:12px}\n .gra-dz .gra-pudlo{width:min(720px,calc(100% - 40px));height:calc(100% - 40px);border-radius:26px;padding:16px 18px 0}\n .gra-dz .gra-narz{display:grid;grid-template-columns:1fr auto;gap:9px}.gra-dz .gra-narz2{grid-column:1/-1}\n .gra-mapad .gra-pudlo{width:min(660px,calc(100% - 40px));height:min(900px,calc(100% - 40px));border-radius:26px;padding:16px 18px}\n}\n/* telefon poziomo: dziennik i mapa w dw\xF3ch kolumnach */\n.gra-niski .gra-dz .gra-pudlo{display:grid;grid-template-columns:minmax(230px,38%) 1fr;grid-template-rows:auto 1fr;column-gap:12px}.gra-niski .gra-dz .gra-nagl{grid-column:1/-1}.gra-niski .gra-dz .gra-narz{overflow:auto;padding:3px}\n.gra-niski .gra-mapad .gra-nagl{padding-bottom:4px}\n.gra-niski .gra-arkusz>.gra-karta{max-height:calc(100% - 8px)}.gra-niski .gra-arkusz>.gra-karta>.zr{padding-top:7px;padding-bottom:11px}.gra-niski .gra-stopka{padding-top:6px;padding-bottom:calc(6px + var(--sb))}\n\n/* \u2014\u2014\u2014 mniej ruchu */\n.gra-spok *{animation:none!important;transition:none!important;scroll-behavior:auto!important}\n@media(prefers-reduced-motion:reduce){.gra-start b{animation:none}}\n\n/* \u2014\u2014\u2014 gra zawsze w poziomie: przy pionowym trzymaniu ca\u0142y ekran gry obr\xF3cony o 90\xB0 (panel/obrot.js); marginesy bezpieczne id\u0105 razem z obrotem */\n.gra.gra-obr{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);transform-origin:50% 50%;--sl:env(safe-area-inset-top,0px);--st:env(safe-area-inset-right,0px);--sr:env(safe-area-inset-bottom,0px);--sb:env(safe-area-inset-left,0px)}\n.gra-obroc{position:absolute;inset:0;z-index:60;display:grid;place-items:center;background:rgba(44,8,30,.88);transition:opacity .35s;touch-action:none}.gra-obroc.z{opacity:0;pointer-events:none}.gra-obroc>div{display:grid;justify-items:center;gap:6px;text-align:center;width:min(300px,80vmin)}.gra-obr .gra-obroc>div{transform:rotate(-90deg)}.gra-obroc svg{width:132px;height:132px}.gra-obroc b{font-size:20px}.gra-obroc span{opacity:.9;font-size:15px}.gra-obroc .tel{transform-origin:60px 60px;animation:graobroc 1.7s cubic-bezier(.5,0,.2,1) infinite}@keyframes graobroc{0%,18%{transform:none}62%,100%{transform:rotate(-90deg)}}\n@media(prefers-reduced-motion:reduce){.gra-obroc .tel{animation:none;transform:rotate(-90deg)}}\n.gra-tel.gra-niski>.gra-karta .gra-wi{min-height:38px;padding:6px 16px;margin-top:6px}.gra-tel.gra-niski>.gra-karta>.cialo{padding-bottom:7px}\n.gra.gra-tel.gra-niski .wyz-podp{left:auto;right:calc(12px + var(--sr));top:calc(64px + var(--st));max-width:min(300px,38%);transform:none}\n';
+  var panel_default = '/* Obs\u0142uga gry. Wielko\u015B\u0107 liter: --lit (1 / 1.15 / 1.3). Pola dotyku \u2265 44 px, marginesy bezpieczne telefonu. */\n.gra{--lit:1;--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);position:absolute;inset:0;overflow:hidden;overflow:clip;background:#e98f7f;font-family:var(--gra-font,"Nunito","Segoe UI",system-ui,sans-serif);color:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;text-align:left;line-height:1.35}\n.gra *,.gra *::before,.gra *::after{box-sizing:border-box}.gra [hidden]{display:none!important}\n.gra canvas{position:absolute;inset:0;width:100%;height:100%;display:block;outline:none}\n.gra-win{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 52%,transparent 52%,rgba(74,10,34,.42) 115%);transition:opacity .6s}\n.gra button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;margin:0}\n.gra :focus-visible{outline:3px solid #ffd45e;outline-offset:2px;box-shadow:0 0 0 6px rgba(40,4,24,.6)}.gra canvas:focus-visible{outline:none;box-shadow:none}\n.gra h2,.gra h3,.gra p,.gra ul,.gra figure{margin:0;padding:0}\n.gra svg{flex:none}\n.gra kbd{font:inherit;font-weight:800;border-radius:7px;padding:1px 7px;background:rgba(58,8,40,.55)}\n\n/* \u2014\u2014\u2014 g\xF3ra: mapa, miejsce, dziennik, pauza */\n.gra-gora{position:absolute;left:0;right:0;top:0;padding:calc(10px + var(--st)) calc(10px + var(--sr)) 0 calc(10px + var(--sl));display:flex;gap:8px;align-items:flex-start;pointer-events:none}.gra-gora>*{pointer-events:auto}\n.gra-miejsce{flex:1;min-width:0;text-shadow:0 1px 8px rgba(80,10,30,.75),0 0 2px rgba(80,10,30,.5);pointer-events:none!important;padding-top:3px}.gra-miejsce b{display:block;font-weight:800;font-size:calc(16px * var(--lit));line-height:1.15;text-wrap:balance}.gra-miejsce span{font-size:calc(12.5px * var(--lit));opacity:.95}\n.gra .gra-mapa{width:54px;height:88px;border-radius:27px;background:rgba(62,10,36,.62);padding:5px 4px;flex:none;box-shadow:0 2px 14px rgba(60,5,30,.35)}.gra-mapa svg{width:100%;height:100%;display:block}\n.gra .gra-kolo{position:relative;width:44px;height:44px;border-radius:50%;background:rgba(62,10,36,.62);flex:none;padding:0;display:grid;place-items:center}.gra-kolo svg{width:23px;height:23px}\n.gra .gra-dzb em{position:absolute;top:-4px;right:-4px;min-width:19px;height:19px;margin:0;border-radius:10px;background:#ffd45e;color:#3b0f2a;font-weight:800;font-size:11.5px;line-height:19px;font-style:normal;padding:0 5px;text-align:center}\n.gra-dzb.nowe{animation:granowe .9s ease-out 2}@keyframes granowe{30%{transform:scale(1.18);background:rgba(150,60,110,.9)}}\n\n/* \u2014\u2014\u2014 karta w \u015Bwiecie */\n.gra-karta{position:absolute;pointer-events:auto;text-align:left;width:min(360px,calc(100% - 24px));transition:transform .45s cubic-bezier(.2,1.25,.4,1),opacity .3s,visibility 0s .3s;opacity:0;transform:translateY(-14px) scale(.96);visibility:hidden;color:#2b1030}\n.gra-karta.w{opacity:1;transform:none;visibility:visible;transition:transform .45s cubic-bezier(.2,1.25,.4,1),opacity .3s}\n.gra-karta .zr,.gra .zr{display:inline-flex;align-items:center;gap:7px;font-weight:800;letter-spacing:.01em;font-size:calc(14px * var(--lit));line-height:1;padding:7px 12px 7px 9px;font-style:normal}.gra .zr i{font-style:normal;font-weight:600;opacity:.88;font-size:.89em}.gra .zr svg{width:20px;height:20px}\n.gra-karta h3{font-size:calc(17.5px * var(--lit));line-height:1.2;font-weight:800;text-wrap:balance;padding-right:30px}.gra-karta .ob{font-size:calc(12.5px * var(--lit));opacity:.78;margin-top:1px;font-style:italic}.gra-karta .ob [lang=en]{font-style:normal}.gra-karta p{margin:6px 0 0;font-size:calc(14.5px * var(--lit));line-height:1.42}\n/* Junqueira: fiolet hematoksyliny, zaokr\u0105glona, znak \u017Ar\xF3d\u0142a na zak\u0142adce nad kart\u0105 */\n.gra-karta.J>.zr{background:#5b2a91;color:#fff;border-radius:14px 14px 0 0;margin-bottom:-6px;padding-bottom:13px}.gra-karta.J>.cialo{position:relative;background:#fff6fa;border-radius:4px 20px 20px 20px;padding:11px 14px 12px;box-shadow:0 0 0 2px #5b2a91,0 8px 26px rgba(70,10,60,.28)}.gra-karta.J h3{color:#4a1f7c}\n/* Bochenek: tabliczka \u201Etu jeste\u015B\u201D, ciemna ziele\u0144, ostre rogi */\n.gra-karta.B{width:min(330px,calc(100% - 24px))}.gra-karta.B>.cialo{position:relative;background:#12473a;color:#f4fbf3;border-radius:3px;padding:0 14px 12px;box-shadow:inset 0 0 0 2px #12473a,inset 0 0 0 3.5px #cfe6b8,0 8px 24px rgba(20,30,20,.3)}.gra .B .zr,.gra-arkusz .B>.zr{color:#12473a;background:#cfe6b8}.gra-karta.B>.cialo>.zr{margin:0 0 9px -14px;border-radius:3px 0 0 0;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,0 100%);padding-right:24px}\n.gra .gra-zam{position:absolute;right:0;top:0;width:44px;height:44px;display:grid;place-items:center;border-radius:14px;opacity:.6}.gra-zam svg{width:19px;height:19px}.gra-karta.B .gra-zam{opacity:.85}\n.gra .gra-wi{display:inline-flex;align-items:center;gap:9px;margin-top:9px;background:#5b2a91;color:#fff;font-weight:700;font-size:calc(14px * var(--lit));border-radius:13px;padding:9px 18px;min-height:44px}.gra-wi kbd{font-size:12px;background:rgba(255,255,255,.2)}.gra-tel .gra-wi kbd{display:none}\n/* gdy otwarte jest okno, karta w \u015Bwiecie chowa si\u0119 (nie ma dw\xF3ch naraz) */\n.gra-stoi>.gra-karta{visibility:hidden!important}\n/* po chwili karta zwija si\u0119 do paska; dotkni\u0119cie rozwija */\n.gra-karta.zw{width:auto;max-width:min(330px,calc(100% - 24px))}.gra .gra-pasek{display:flex;align-items:center;gap:9px;min-height:46px;width:100%;padding:6px 14px 6px 11px;text-align:left;color:#fff;background:#5b2a91;border-radius:4px 16px 16px 16px;box-shadow:0 0 0 1.5px rgba(255,255,255,.55),0 6px 18px rgba(60,10,50,.3)}.gra .B .gra-pasek{background:#12473a;border-radius:3px;box-shadow:inset 0 0 0 1.5px #cfe6b8,0 6px 18px rgba(20,30,20,.3)}.gra-pasek svg{width:22px;height:22px}.gra-pasek span{min-width:0;display:block;font-weight:800;font-size:calc(14.5px * var(--lit));line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gra-pasek b{display:block;font-size:.74em;font-weight:700;opacity:.82}\n\n/* po\u0142o\u017Cenie karty: telefon \u2013 pod paskiem u g\xF3ry; komputer \u2013 w prawym dolnym rogu; tablet \u2013 z lewej; telefon poziomo \u2013 z prawej u g\xF3ry */\n.gra-tel>.gra-karta{left:calc(10px + var(--sl));top:calc(106px + var(--st))}\n.gra-pc>.gra-karta{right:18px;bottom:22px}\n.gra-tel.gra-szer>.gra-karta{top:calc(150px + var(--st))}\n/* telefon w poziomie: karta obok mapy, pod nazw\u0105 miejsca \u2013 \u015Brodek kadru (maskotka) i oba kciuki zostaj\u0105 wolne */\n.gra-tel.gra-niski>.gra-karta{left:calc(76px + var(--sl));right:auto;top:calc(38px + var(--st));width:min(292px,36%);max-height:calc(100% - 128px - var(--st) - var(--sb));overflow-y:auto;touch-action:pan-y;scrollbar-width:thin;padding:0 2px 2px}\n.gra-tel.gra-niski>.gra-karta h3{font-size:calc(15.5px * var(--lit))}.gra-tel.gra-niski>.gra-karta p{font-size:calc(13px * var(--lit));margin-top:4px;line-height:1.36}.gra-tel.gra-niski>.gra-karta .ob{font-size:calc(11.5px * var(--lit))}.gra-tel.gra-niski>.gra-karta>.zr{padding-top:6px;padding-bottom:11px}.gra-tel.gra-niski>.gra-karta>.cialo{padding-top:8px;padding-bottom:9px}.gra-tel.gra-niski>.gra-karta .gra-wi{margin-top:6px;padding-top:6px;padding-bottom:6px}\n.gra-niski>.gra-karta.w~.gra-wsk{display:none}\n.gra-pc.gra-niski>.gra-karta{width:min(320px,42%)}\n.gra-tel.gra-niski>.gra-karta.zw{overflow:visible}\n\n/* \u2014\u2014\u2014 okna na wierzchu */\n.gra-okno{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;background:rgba(44,5,30,.58);pointer-events:auto;touch-action:auto;animation:graokno .22s ease-out}@keyframes graokno{from{opacity:0}}\n.gra .gra-x{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(120,50,90,.16);flex:none;padding:0}.gra-x svg{width:22px;height:22px}\n.gra-nagl{display:flex;align-items:center;gap:12px;padding:0 0 8px;flex:none}.gra-nagl h2{font-size:calc(21px * var(--lit));font-weight:800;line-height:1.15;margin-right:auto}\n\n/* pe\u0142na karta */\n.gra-arkusz{align-items:flex-end}\n.gra-arkusz>.gra-karta{position:relative;inset:auto;opacity:1;transform:none;visibility:visible;width:min(640px,100%);max-height:calc(100% - 44px - var(--st));display:flex;flex-direction:column;align-items:flex-start;overflow:visible;animation:graw .35s cubic-bezier(.2,1,.3,1)}@keyframes graw{from{transform:translateY(40px);opacity:0}}\n.gra-arkusz>.gra-karta>.zr{flex:none;font-size:calc(15px * var(--lit));padding:9px 16px 14px 12px}\n.gra-arkusz>.gra-karta>.cialo{position:relative;overflow:auto;width:100%;flex:1 1 auto;min-height:0;border-radius:4px 22px 0 0;padding:16px calc(18px + var(--sr)) 20px calc(18px + var(--sl));-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:#fff6fa;color:#2b1030;box-shadow:none;outline-offset:-4px;user-select:text;-webkit-user-select:text}\n.gra-arkusz>.gra-karta.J>.cialo{border-top:3px solid #5b2a91}\n.gra-arkusz>.gra-karta.B{width:min(640px,100%)}\n.gra-arkusz>.gra-karta.B>.zr{border-radius:3px 0 0 0;margin-bottom:-6px;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,0 100%);padding-right:26px}\n.gra-arkusz>.gra-karta.B>.cialo{border-radius:3px 3px 0 0;border-top:3px solid #12473a;background:#f6fbf2;color:#12352c}\n.gra-arkusz>.gra-karta.nie>.zr{background:#6d5563;color:#fff;border-radius:14px 14px 0 0;margin-bottom:-6px}\n.gra-arkusz h2{font-size:calc(22px * var(--lit));font-weight:800;line-height:1.18;color:#4a1f7c;text-wrap:balance}.gra-arkusz .B h2{color:#12473a}\n.gra-arkusz .ob{font-size:calc(14px * var(--lit))}\n.gra-arkusz p{font-size:calc(16px * var(--lit));line-height:1.55;margin-top:9px}.gra-arkusz p.wstep{font-weight:700}\n.gra-arkusz ul{margin:10px 0 0;padding-left:20px;font-size:calc(16px * var(--lit));line-height:1.5}\n.gra-tab{overflow-x:auto;margin-top:12px}.gra-arkusz table{border-collapse:collapse;width:100%;font-size:calc(14px * var(--lit));line-height:1.4}.gra-arkusz th{text-align:left;color:#4a1f7c;border-bottom:2px solid #c9a9e6;padding:5px 9px 5px 0;vertical-align:bottom}.gra-arkusz td{vertical-align:top;border-bottom:1px solid #ecd9ef;padding:6px 9px 6px 0}\n.gra-klin{margin-top:14px;background:#ffe3ea;border-radius:14px;padding:11px 14px;color:#3d0d22}.gra-klin b{color:#b3174b;font-size:calc(14px * var(--lit))}.gra-arkusz .gra-klin p{margin-top:3px;font-size:calc(15.5px * var(--lit))}\n.gra-gdzie{display:flex;gap:6px;align-items:flex-start;font-size:calc(12.5px * var(--lit));opacity:.75;margin:0 52px 8px 0;line-height:1.3}.gra-gdzie svg{width:15px;height:15px;margin-top:1px}\n.gra-arkusz>.gra-karta>.gra-x{position:absolute;right:calc(10px + var(--sr));top:44px;z-index:2;color:#4a1f7c;background:#f1e3f4}.gra-arkusz>.gra-karta.B>.gra-x{color:#12473a;background:#dcefd0}\n.gra-stopka{display:flex;gap:8px;align-items:center;justify-content:center;width:100%;flex:none;background:#fff6fa;border-top:1px solid #ecd9ef;padding:10px calc(12px + var(--sr)) calc(10px + var(--sb)) calc(12px + var(--sl));color:#3b0f2a}.gra-arkusz .B .gra-stopka{background:#f6fbf2;border-color:#d3e8c6}\n.gra .gra-glowny,.gra .gra-druk{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:15px;padding:9px 18px;font-weight:800;font-size:calc(15px * var(--lit));line-height:1.15;text-align:center}\n.gra .gra-glowny{background:#5b2a91;color:#fff}.gra .gra-druk{background:rgba(91,42,145,.12);color:#4a1f7c}.gra-druk svg,.gra-glowny svg{width:20px;height:20px}\n.gra-arkusz .B .gra-glowny{background:#12473a}.gra-arkusz .B .gra-druk{background:#dcefd0;color:#12473a}\n.gra .gra-krok{width:46px;height:46px;border-radius:50%;background:rgba(91,42,145,.12);color:#4a1f7c;display:grid;place-items:center;flex:none;padding:0}.gra-krok svg{width:24px;height:24px}.gra button:disabled{opacity:.35;cursor:default}\n.gra-prep{margin-top:16px;border-radius:14px;overflow:hidden;background:#2f1240;color:#fbf0ff}.gra .gra-foto{display:block;width:100%;padding:0;cursor:zoom-in}.gra-prep img{display:block;width:100%;height:auto;max-height:52vh;object-fit:contain;background:#170820}.gra-prep figcaption{padding:10px 13px 11px}.gra-prep figcaption b{display:block;font-size:calc(14.5px * var(--lit));line-height:1.3}.gra-prep .co{display:block;font-size:calc(12.5px * var(--lit));opacity:.82;margin-top:3px}.gra-arkusz .gra-prep p{font-size:calc(14px * var(--lit));line-height:1.45;margin-top:6px}.gra-prep small{display:block;margin-top:8px;font-size:calc(11.5px * var(--lit));opacity:.8;line-height:1.35;border-top:1px solid rgba(255,255,255,.18);padding-top:7px}.gra-prep.bez .gra-foto{display:none}\n.gra-linki{margin-top:18px}.gra-linki h3{font-size:calc(13px * var(--lit));text-transform:uppercase;letter-spacing:.06em;opacity:.65;margin-bottom:7px}.gra .gra-link{display:flex;align-items:center;gap:9px;width:100%;min-height:46px;text-align:left;padding:8px 12px;border-radius:13px;margin-top:6px;background:#f1e3f4;color:#3b1466;font-weight:700;font-size:calc(14.5px * var(--lit))}.gra-link svg{width:20px;height:20px}.gra .gra-link.B{background:#dcefd0;color:#12473a;border-radius:3px}.gra .gra-link.nie{background:transparent;box-shadow:inset 0 0 0 1.5px #cbb3c2;color:#6d4a5e;font-weight:600}.gra-link i{width:20px;height:20px;border-radius:50%;border:1.5px dashed currentColor;font-style:normal;font-size:12px;display:grid;place-items:center;flex:none}\n.gra-lupa{flex-direction:column;background:rgba(20,3,16,.92);padding:calc(60px + var(--st)) 10px calc(10px + var(--sb))}.gra-lupa .gra-x{position:absolute;right:calc(10px + var(--sr));top:calc(10px + var(--st));background:rgba(255,255,255,.18);color:#fff}.gra-lupa .gra-prep{margin:0;display:flex;flex-direction:column;min-height:0;max-height:100%;width:min(1100px,100%)}.gra-pan{flex:1 1 auto;min-height:0;overflow:auto;touch-action:pan-x pan-y;background:#170820}.gra .gra-zoom{display:block;width:100%;padding:0;cursor:zoom-in}.gra-lupa .gra-prep .gra-zoom img{max-height:64vh}.gra .gra-zoom[aria-pressed=true]{width:260%;cursor:zoom-out}.gra-lupa .gra-prep .gra-zoom[aria-pressed=true] img{max-height:none}.gra-lupa figcaption{overflow:auto;flex:0 1 auto;min-height:70px}\n\n@media(max-width:430px){.gra-stopka{gap:6px}.gra .gra-stopka .gra-druk,.gra .gra-stopka .gra-glowny{padding:9px 11px;font-size:calc(14px * var(--lit))}.gra-stopka .gra-druk svg{display:none}}\n\n/* dziennik */\n.gra-dz .gra-pudlo{display:flex;flex-direction:column;width:100%;height:100%;background:#43112d;padding:calc(10px + var(--st)) calc(12px + var(--sr)) 0 calc(12px + var(--sl))}\n.gra-dz .gra-x,.gra-menu .gra-x,.gra-mapad .gra-x{background:rgba(255,235,225,.16);color:#fff}\n.gra-licz{font-size:calc(13px * var(--lit));opacity:.85;text-align:right}.gra-licz b{font-size:1.35em;color:#ffd45e}\n.gra-narz{flex:none;display:flex;flex-direction:column;gap:8px;padding-bottom:9px}\n.gra-szukaj{display:flex;align-items:center;gap:8px;background:#fff6fa;color:#6d3a58;border-radius:14px;padding:0 12px;min-height:46px}.gra-szukaj svg{width:20px;height:20px}.gra-szukaj input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:calc(16px * var(--lit));color:#2b1030;height:44px;user-select:text;-webkit-user-select:text}.gra-szukaj:focus-within{box-shadow:0 0 0 3px #ffd45e}.gra .gra-szukaj input:focus-visible{outline:0;box-shadow:none}\n.gra-seg{display:flex;gap:3px;background:rgba(255,235,225,.12);border-radius:15px;padding:3px;min-width:0}.gra .gra-seg button{flex:1 1 auto;min-height:44px;min-width:44px;border-radius:12px;padding:5px 8px;font-weight:800;font-size:calc(13.5px * var(--lit));display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}.gra-seg svg{width:17px;height:17px}.gra .gra-seg button[aria-pressed=true]{background:#fff6ee;color:#6a1440}\n.gra-narz2{display:flex;gap:8px}.gra .gra-ptaszek,.gra .gra-powtorka{flex:1;min-height:44px;border-radius:13px;background:rgba(255,235,225,.12);font-weight:700;font-size:calc(13.5px * var(--lit));display:flex;align-items:center;justify-content:center;gap:7px;padding:5px 8px}.gra-powtorka svg{width:17px;height:17px}.gra .gra-ptaszek[aria-pressed=true]{background:#ffd45e;color:#3b0f2a}\n.gra-spis{flex:1;min-height:0;overflow:auto;position:relative;padding:2px 3px calc(18px + var(--sb));-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#8a5270 transparent}\n.gra-kraina{margin-top:7px}.gra-kraina h3{font-size:inherit}.gra .gra-krain{position:relative;display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:8px 12px 12px;border-radius:14px;background:rgba(255,235,225,.11);text-align:left;font-weight:800;font-size:calc(15.5px * var(--lit))}.gra-krain i{width:12px;height:12px;border-radius:50%;flex:none}.gra-krain .n{flex:1;min-width:0}.gra em{font-style:normal;font-size:11.5px;font-weight:800;border-radius:8px;padding:2px 7px;margin-left:8px;background:#ffd45e;color:#3b0f2a;white-space:nowrap;vertical-align:1px}.gra-krain .c{font-weight:700;font-size:.85em;opacity:.85;white-space:nowrap}.gra-krain svg{width:20px;height:20px;transition:transform .2s}.gra-krain[aria-expanded=true] svg{transform:rotate(180deg)}.gra-krain .pas{position:absolute;left:12px;right:12px;bottom:5px;height:3px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}.gra-krain .pas span{display:block;height:100%}\n.gra-kraina ul{list-style:none;display:grid;gap:6px;padding:7px 0 3px}\n.gra .gra-poz{display:flex;gap:10px;align-items:flex-start;width:100%;min-height:52px;text-align:left;padding:9px 12px;border-radius:13px}.gra .gra-poz.J{background:#fff6fa;color:#2b1030;border-radius:4px 16px 16px 16px;box-shadow:inset 4px 0 0 #5b2a91}.gra .gra-poz.B{background:#f1f8ec;color:#12352c;border-radius:3px;box-shadow:inset 4px 0 0 #12473a}.gra .gra-poz.nie{border:1.5px dashed rgba(255,225,215,.34);color:#f3d9e2;min-height:48px;padding:7px 12px}\n.gra-poz .zn{width:24px;flex:none;display:grid;place-items:center;padding-top:1px}.gra-poz .zn svg{width:21px;height:21px}.gra-poz.nie .zn{font-weight:800;opacity:.6;font-size:15px}.gra-poz .tx{min-width:0;flex:1}.gra-poz b{display:block;font-size:calc(15px * var(--lit));line-height:1.25}.gra-poz .tx>span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:calc(13px * var(--lit));line-height:1.35;opacity:.85}.gra-poz small{display:block;font-size:calc(11.5px * var(--lit));font-weight:700;opacity:.65;margin-top:2px}\n.gra-pusto{padding:26px 14px;text-align:center;font-size:calc(15px * var(--lit));opacity:.85}\n\n/* mapa */\n.gra-mapad .gra-pudlo{display:flex;flex-direction:column;width:100%;height:100%;background:#43112d;padding:calc(10px + var(--st)) calc(12px + var(--sr)) calc(8px + var(--sb)) calc(12px + var(--sl))}\n.gra-mapcialo{flex:1;min-height:0;display:flex;gap:10px}.gra-plan{flex:1;min-width:0;min-height:0;background:radial-gradient(ellipse at 50% 40%,#6b2247,#4a1231 75%);border-radius:20px;padding:6px}.gra-plan svg{width:100%;height:100%;display:block}.gra-plan [data-mkr]{cursor:pointer}\n.gra-mapbok{width:56%;max-width:290px;display:flex;flex-direction:column;min-height:0}.gra-mapbok ul{list-style:none;overflow:auto;display:grid;gap:4px;align-content:start;flex:1;min-height:0;padding:3px;scrollbar-width:thin}\n.gra .gra-mapbok li button{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;text-align:left;background:rgba(255,235,225,.13);border-radius:12px;padding:5px 9px;font-weight:700;font-size:calc(13.5px * var(--lit));line-height:1.2}.gra-mapbok li i{width:11px;height:11px;border-radius:50%;flex:none}.gra-mapbok li .n{flex:1;min-width:0}.gra-mapbok li .c{font-size:.82em;opacity:.75;font-variant-numeric:tabular-nums}.gra .gra-mapbok li button[aria-current]{background:#fff6ee;color:#6a1440}.gra .gra-mapbok li button.niedostepna{opacity:.6}.gra-mapbok em{display:block;width:max-content;margin:2px 0 0;font-size:10.5px}.gra .gra-mapbok em.nd{background:none;color:inherit;padding:0;font-weight:600;opacity:.8}\n.gra-legenda{flex:none;font-size:calc(11.5px * var(--lit));opacity:.8;padding:7px 4px 0;line-height:1.5;text-align:center}.gra-legenda span{white-space:nowrap;margin-right:8px}.gra-legenda i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;border:1.5px solid #fff}.gra-legenda i.J{background:#7b3fc0}.gra-legenda i.B{background:#1f8a62}\n.gra svg .ob,.gra svg .wn{fill:none;stroke-linecap:round;stroke-linejoin:round}.gra svg .ob{stroke:#270617}.gra svg .wn{stroke:#9d7286}.gra svg .byl .wn,.gra svg .tu .wn{stroke:var(--k)}.gra svg .tu .ob{stroke:#fff;stroke-opacity:.85}\n.gra-plan .kr{stroke:#fff;stroke-width:1.6}.gra-plan .kr.J{fill:#6a2fb0}.gra-plan .kr.B{fill:#146b4c}\n.gra-tu .leb{fill:#ffdcae;stroke:#5a1f30;stroke-width:2.2}.gra-tu .ucho{fill:#f4a57c;stroke:#5a1f30;stroke-width:1.8}.gra-tu .oko{fill:#3a1a10}.gra-tu .puls{fill:#fff;opacity:.3;animation:grapuls 1.6s ease-in-out infinite alternate}@keyframes grapuls{from{opacity:.08}to{opacity:.42}}\n.gra-mapa .gra-tu .leb{stroke-width:6}.gra-mapa .gra-tu .ucho{stroke-width:4}\n\n/* pauza, ustawienia, \u017Ar\xF3d\u0142a, wst\u0119p */\n.gra-menu .gra-pudlo{display:flex;flex-direction:column;width:min(480px,calc(100% - 20px - var(--sl) - var(--sr)));max-height:calc(100% - 20px - var(--st) - var(--sb));overflow:auto;background:#451230;border-radius:24px;padding:14px 16px 16px;box-shadow:0 16px 50px rgba(20,0,10,.5);overscroll-behavior:contain;scrollbar-width:thin}\n.gra-menu .gra-pudlo.waskie{width:min(360px,calc(100% - 24px))}\n.gra-przyciski{display:grid;gap:8px}.gra .gra-przyciski button{display:flex;align-items:center;gap:11px;min-height:50px;width:100%;border-radius:15px;padding:9px 16px;background:rgba(255,235,225,.13);font-weight:800;font-size:calc(16px * var(--lit));text-align:left;justify-content:flex-start}.gra .gra-przyciski .gra-glowny{background:#fff6ee;color:#8c1d47}.gra-przyciski svg{width:22px;height:22px}.gra .gra-przyciski .gra-wyjdz{background:none;box-shadow:inset 0 0 0 1.5px rgba(255,225,215,.4)}\n.gra-wiersz{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,225,215,.16);flex-wrap:wrap}.gra-wiersz .et{flex:1 1 140px;min-width:0}.gra-wiersz b{display:block;font-size:calc(15px * var(--lit));line-height:1.25}.gra-wiersz small{display:block;font-size:calc(12px * var(--lit));opacity:.75;line-height:1.3}.gra-wiersz.pion{flex-direction:column;align-items:stretch;gap:7px}.gra-wiersz.pion .et{flex:none}.gra-wiersz.klik{cursor:pointer}\n.gra-suwak{display:flex;align-items:center;gap:8px;flex:0 1 210px;min-width:170px}.gra-suwak input{flex:1;min-width:0;height:44px;accent-color:#ffc56b;margin:0}.gra-suwak output{font-size:13px;font-weight:800;width:42px;text-align:right;font-variant-numeric:tabular-nums}\n.gra .gra-przel{width:60px;height:44px;padding:6px 2px;flex:none;border-radius:16px}.gra-przel i{display:block;position:relative;width:56px;height:32px;border-radius:16px;background:rgba(255,235,225,.22);box-shadow:inset 0 0 0 2px rgba(255,235,225,.45);transition:background .2s}.gra-przel i::after{content:"";position:absolute;width:24px;height:24px;left:4px;top:4px;border-radius:50%;background:#fff6ee;transition:transform .2s}.gra-przel[aria-checked=true] i{background:#ffc56b;box-shadow:none}.gra-przel[aria-checked=true] i::after{transform:translateX(24px);background:#451230}\n.gra-ust .gra-jeszcze{margin-top:12px;width:100%}.gra-ust .gra-druk{background:rgba(255,235,225,.14);color:#fff}.gra-uwaga{display:block;font-size:calc(12.5px * var(--lit));color:#ffd45e}.gra-uwaga .gra-druk{margin-left:6px;min-height:44px}\n.gra-zrodla .zr-b{margin-bottom:11px;border-radius:14px;background:rgba(255,235,225,.1);padding:11px 13px}.gra-zrodla .zr{border-radius:9px;margin-bottom:7px;background:#5b2a91;color:#fff}.gra-zrodla .B .zr{background:#cfe6b8;color:#12473a;border-radius:3px}.gra-zrodla p{font-size:calc(13.5px * var(--lit));line-height:1.5}.gra-zrodla a{color:#ffd45e;display:inline-block;padding:4px 0}\n.gra-menu h2{font-size:calc(21px * var(--lit));font-weight:800}.gra-menu .waskie>p{font-size:calc(15px * var(--lit));margin:6px 0;line-height:1.5}.gra-menu .waskie>.gra-przyciski{margin-top:10px}\n.gra-wstep .gra-pudlo{text-align:center;align-items:stretch;gap:10px;width:min(460px,calc(100% - 20px))}.gra-wstep h2{font-size:calc(25px * var(--lit))}.gra-wstep .zdanie{font-size:calc(15.5px * var(--lit));line-height:1.5}.gra-wstep .obraz svg{width:100%;height:auto;display:block}.gra-wstep .dwa{display:flex;gap:8px;flex-wrap:wrap}.gra-wstep .dwa span{flex:1 1 170px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:calc(12.5px * var(--lit));padding:7px 9px;min-height:36px}.gra-wstep .dwa .J{background:#5b2a91;border-radius:4px 13px 13px 13px}.gra-wstep .dwa .B{background:#cfe6b8;color:#12473a;border-radius:3px}.gra-wstep .dwa svg{width:18px;height:18px}.gra .gra-wstep .gra-glowny{background:#fff6ee;color:#8c1d47;min-height:52px;font-size:calc(18px * var(--lit))}\n.gra-wstep .uwaga{font-size:calc(12.5px * var(--lit));opacity:.85;line-height:1.4}\n.gra-niski .gra-wstep .gra-pudlo{display:grid;grid-template-columns:1fr 1fr;width:min(760px,calc(100% - 20px));align-content:center}.gra-niski .gra-wstep .obraz{grid-column:2;grid-row:1/6;align-self:center}.gra-niski .gra-wstep .gra-pudlo>:not(.obraz){grid-column:1}\n\n/* \u2014\u2014\u2014 komunikat */\n.gra-dymek{position:absolute;left:50%;top:44%;transform:translate(-50%,10px);z-index:12;background:#fff6ee;color:#5a1033;font-weight:800;font-size:calc(14px * var(--lit));line-height:1.3;border-radius:16px;padding:10px 16px;box-shadow:0 8px 26px rgba(60,5,30,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;width:max-content;max-width:calc(100% - 28px);text-align:center}.gra-dymek.w{opacity:1;transform:translate(-50%,0)}.gra-niski .gra-dymek{top:auto;bottom:calc(20px + var(--sb))}\n\n/* \u2014\u2014\u2014 sterowanie */\n.gra .gra-skok,.gra .gra-nur{position:absolute;right:calc(18px + var(--sr));bottom:calc(26px + var(--sb));width:92px;height:92px;border-radius:50%;background:rgba(255,246,238,.26);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.75),0 4px 18px rgba(80,10,30,.25);font-weight:800;font-size:15px;pointer-events:auto;text-shadow:0 1px 6px rgba(80,10,30,.6);touch-action:none}\n.gra .gra-skok:active,.gra .gra-nur:active,.gra .gra-skok.w,.gra .gra-nur.w{background:rgba(255,246,238,.5);transform:scale(.95)}.gra .gra-nur{width:66px;height:66px;right:calc(120px + var(--sr));bottom:calc(20px + var(--sb));font-size:13px;display:none}\n.gra .gra-akcja{position:absolute;left:50%;bottom:calc(132px + var(--sb));transform:translate(-50%,20px);opacity:0;visibility:hidden;pointer-events:none;background:#fff6ee;color:#8c1d47;font-weight:800;font-size:calc(16px * var(--lit));border-radius:26px;padding:14px 22px;min-height:50px;box-shadow:0 6px 24px rgba(90,10,40,.35);transition:.3s;width:max-content;max-width:calc(100% - 24px);text-align:center}.gra .gra-akcja.w{opacity:1;visibility:visible;transform:translate(-50%,0);pointer-events:auto}.gra-akcja kbd{background:#8c1d47;color:#fff;margin-left:9px;font-size:14px}.gra-tel .gra-akcja kbd{display:none}\n.gra-niski .gra-akcja{bottom:calc(20px + var(--sb))}\n.gra-galka{position:absolute;width:112px;height:112px;margin:0 0 -56px -56px;border-radius:50%;box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.55);background:rgba(255,240,230,.13);pointer-events:none;opacity:.55;transition:opacity .3s;left:calc(84px + var(--sl));bottom:calc(82px + var(--sb))}.gra-galka i{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:rgba(255,248,240,.72);box-shadow:0 2px 10px rgba(80,10,30,.3)}.gra-galka.w{opacity:1}\n.gra-pc .gra-skok,.gra-pc .gra-nur,.gra-pc .gra-galka{display:none!important}.gra-klaw{display:none}.gra-pc .gra-klaw{display:block;position:absolute;left:14px;bottom:12px;max-width:min(780px,calc(100% - 400px));min-width:240px;font-size:12.5px;line-height:1.9;text-shadow:0 1px 6px rgba(80,10,30,.8);pointer-events:none;transition:opacity 1s}.gra-pc .gra-klaw.z{opacity:0}\n.gra-wsk{position:absolute;left:0;right:0;top:56%;display:flex;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s}.gra-wsk.w{opacity:1;visibility:visible;transition:opacity .6s}.gra-wsk span{flex:1;text-align:center;font-weight:700;font-size:calc(15px * var(--lit));padding:0 12px;text-shadow:0 1px 8px rgba(90,10,35,.8)}.gra-wsk span+span{border-left:2px dashed rgba(255,255,255,.45)}\n.gra-bezpodp .gra-klaw,.gra-bezpodp .gra-wsk{display:none!important}\n\n/* \u2014\u2014\u2014 start */\n.gra-start{position:absolute;inset:0;z-index:9;display:grid;place-items:center;background:radial-gradient(circle at 50% 46%,#ffd9ac,#f2a48e 38%,#a93f55 100%);transition:opacity .8s;font-size:20px;text-shadow:0 1px 10px rgba(120,20,50,.5)}.gra-start b{animation:grap 1.1s ease-in-out infinite alternate}@keyframes grap{from{transform:scale(1.12)}to{transform:scale(.82)}}.gra-start.z{opacity:0;pointer-events:none}\n\n/* \u2014\u2014\u2014 szersze ekrany */\n@media(min-width:700px) and (min-height:500px){\n .gra .gra-mapa{width:76px;height:128px;border-radius:38px;padding:8px 6px}.gra-miejsce b{font-size:calc(21px * var(--lit))}\n .gra-arkusz{align-items:center}.gra-arkusz>.gra-karta{max-height:calc(100% - 56px)}.gra-arkusz .gra-stopka{border-radius:0 0 22px 22px;padding-bottom:12px}\n .gra-dz .gra-pudlo{width:min(720px,calc(100% - 40px));height:calc(100% - 40px);border-radius:26px;padding:16px 18px 0}\n .gra-dz .gra-narz{display:grid;grid-template-columns:1fr auto;gap:9px}.gra-dz .gra-narz2{grid-column:1/-1}\n .gra-mapad .gra-pudlo{width:min(660px,calc(100% - 40px));height:min(900px,calc(100% - 40px));border-radius:26px;padding:16px 18px}\n}\n/* telefon poziomo: dziennik i mapa w dw\xF3ch kolumnach */\n.gra-niski .gra-dz .gra-pudlo{display:grid;grid-template-columns:minmax(230px,38%) 1fr;grid-template-rows:auto 1fr;column-gap:12px}.gra-niski .gra-dz .gra-nagl{grid-column:1/-1}.gra-niski .gra-dz .gra-narz{overflow:auto;padding:3px}\n.gra-niski .gra-mapad .gra-nagl{padding-bottom:4px}\n.gra-niski .gra-arkusz>.gra-karta{max-height:calc(100% - 8px)}.gra-niski .gra-arkusz>.gra-karta>.zr{padding-top:7px;padding-bottom:11px}.gra-niski .gra-stopka{padding-top:6px;padding-bottom:calc(6px + var(--sb))}\n\n/* \u2014\u2014\u2014 mniej ruchu */\n.gra-spok *{animation:none!important;transition:none!important;scroll-behavior:auto!important}\n@media(prefers-reduced-motion:reduce){.gra-start b{animation:none}}\n\n/* \u2014\u2014\u2014 gra zawsze w poziomie: przy pionowym trzymaniu ca\u0142y ekran gry obr\xF3cony o 90\xB0 (panel/obrot.js); marginesy bezpieczne id\u0105 razem z obrotem */\n.gra.gra-obr{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);transform-origin:50% 50%;--sl:env(safe-area-inset-top,0px);--st:env(safe-area-inset-right,0px);--sr:env(safe-area-inset-bottom,0px);--sb:env(safe-area-inset-left,0px)}\n.gra-obroc{position:absolute;inset:0;z-index:60;display:grid;place-items:center;background:rgba(44,8,30,.88);transition:opacity .35s;touch-action:none}.gra-obroc.z{opacity:0;pointer-events:none}.gra-obroc>div{display:grid;justify-items:center;gap:6px;text-align:center;width:min(300px,80vmin)}.gra-obr .gra-obroc>div{transform:rotate(-90deg)}.gra-obroc svg{width:132px;height:132px}.gra-obroc b{font-size:20px}.gra-obroc span{opacity:.9;font-size:15px}.gra-obroc .tel{transform-origin:60px 60px;animation:graobroc 1.7s cubic-bezier(.5,0,.2,1) infinite}@keyframes graobroc{0%,18%{transform:none}62%,100%{transform:rotate(-90deg)}}\n@media(prefers-reduced-motion:reduce){.gra-obroc .tel{animation:none;transform:rotate(-90deg)}}\n.gra-tel.gra-niski>.gra-karta .gra-wi{min-height:38px;padding:6px 16px;margin-top:6px}.gra-tel.gra-niski>.gra-karta>.cialo{padding-bottom:7px}\n.gra.gra-tel.gra-niski .wyz-podp{left:auto;right:calc(12px + var(--sr));top:calc(64px + var(--st));max-width:min(300px,38%);transform:none}\n\n/* wyko\u0144czenie: karta na niskim ekranie nie le\u017Cy na podpisie miejsca, a spoczynkowa ga\u0142ka nie konkuruje z kart\u0105; zamkni\u0119cie karty ma pe\u0142ne pole dotyku */\n.gra-tel.gra-niski:has(>.gra-karta.w:not(.zw)) .gra-miejsce span{opacity:0}\n.gra-tel.gra-niski>.gra-karta.w:not(.zw)~.gra-galka:not(.w){opacity:.35}\n.gra-tel .gra-karta .gra-zam::after{content:"";position:absolute;inset:-3px;min-width:46px;min-height:46px}\n';
 
   // trasa.json
   var trasa_default = { v: 1, odcinki: [
@@ -63871,7 +64435,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var tor_slinianki_default = { opis: "mm atlasu, kolejno\u015B\u0107 zgodna z pr\u0105dem \u015Bliny (gruczo\u0142 \u2192 brodawka)", tory: [{ id: "p-sl-przewod-przyuszniczy", n: "przew\xF3d \u015Blinianki przyusznej", os: [[53.66, -144.46, 1480.66], [52.53, -145.38, 1480.02], [51.3, -146.1, 1479.3], [50.07, -146.81, 1478.58], [48.78, -147.35, 1477.83], [47.49, -147.84, 1477.04], [46.22, -148.05, 1476.09], [44.97, -148.14, 1475.13], [43.75, -147.93, 1474.12], [42.57, -147.62, 1473.11], [41.45, -147.13, 1472.09], [40.3, -146.63, 1471.11], [39.14, -146.1, 1470.16], [37.96, -145.52, 1469.26], [36.78, -144.9, 1468.38], [35.6, -144.23, 1467.55], [34.42, -143.53, 1466.75], [33.14, -142.89, 1466.05], [31.84, -142.27, 1465.37], [30.43, -141.73, 1464.88], [29, -141.2, 1464.4]], r: [0.34, 0.392, 0.545, 0.779, 0.985, 1.01, 1.01, 1.01, 1.01, 1.01, 1.01, 0.991, 0.954, 0.908, 0.857, 0.807, 0.759, 0.712, 0.665, 0.613, 0.56], dl: 31.8, punkty: [{ s: 1, id: "p-brodawka-slinowa-gorna", n: "brodawka przyusznicza \u2013 uj\u015Bcie" }] }, { id: "p-sl-przewod-podszczekowy", n: "przew\xF3d \u015Blinianki podszcz\u0119kowej", os: [[13.36, -136.18, 1454.37], [12.7, -137.55, 1453.82], [12.05, -138.92, 1453.26], [11.4, -140.27, 1452.66], [10.75, -141.64, 1452.09], [10.11, -143.02, 1451.56], [9.49, -144.42, 1451.05], [8.89, -145.84, 1450.56], [8.27, -147.23, 1450.04], [7.63, -148.62, 1449.51], [7.02, -150.03, 1449.01], [6.42, -151.45, 1448.52], [5.82, -152.86, 1448.03], [5.22, -154.27, 1447.52], [4.57, -155.62, 1446.93], [3.95, -156.91, 1446.22], [3.41, -158.04, 1445.19], [2.78, -159.29, 1444.66], [2, -160.7, 1444.8]], r: [0.34, 0.381, 0.491, 0.646, 0.767, 0.773, 0.767, 0.762, 0.756, 0.751, 0.724, 0.691, 0.648, 0.605, 0.561, 0.518, 0.475, 0.429, 0.38], dl: 28.9, punkty: [{ s: 1, id: "p-brodawka-podjezykowa", n: "brodawka podj\u0119zykowa \u2013 uj\u015Bcie" }] }, { id: "p-sl-przewod-podj-wiekszy", n: "przew\xF3d podj\u0119zykowy wi\u0119kszy", os: [[10, -151.8, 1448.2], [8.98, -153.14, 1447.82], [7.94, -154.47, 1447.44], [6.81, -155.71, 1447.01], [5.76, -156.87, 1446.37], [4.91, -157.82, 1445.21], [3.92, -158.88, 1444.56], [2.7, -160.1, 1444.7]], r: [0.3, 0.353, 0.441, 0.45, 0.435, 0.382, 0.325, 0.3], dl: 11.9, punkty: [{ s: 1, id: "p-brodawka-podjezykowa", n: "brodawka podj\u0119zykowa \u2013 uj\u015Bcie" }] }] };
 
   // podglad/trzustka_karty.js
-  var KARTY_TZ = [{ "id": "k-16-trzustka", "zr": "J", "t": "trzustka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka-budowa", "zr": "J", "t": "trzustka budowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka-torebka", "zr": "J", "t": "trzustka torebka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-rak-trzustki", "zr": "J", "t": "rak trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "b-ogon-trzustki", "zr": "B", "t": "ogon trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewod-trzustkowy", "zr": "J", "t": "przewod trzustkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-sok-trzustkowy", "zr": "J", "t": "sok trzustkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-enzymy-trzustkowe", "zr": "J", "t": "enzymy trzustkowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "b-przewod-dodatkowy", "zr": "B", "t": "przewod dodatkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewody-miedzyplacikowe", "zr": "J", "t": "przewody miedzyplacikowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-sekretyna", "zr": "J", "t": "sekretyna", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewody-wewnatrzplacikowe", "zr": "J", "t": "przewody wewnatrzplacikowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-ziarna-zymogenu", "zr": "J", "t": "ziarna zymogenu", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-pecherzyk-trzustkowy", "zr": "J", "t": "pecherzyk trzustkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-komorka-pecherzykowa", "zr": "J", "t": "komorka pecherzykowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-cck-trzustka", "zr": "J", "t": "cck trzustka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-komorki-srodpecherzykowe", "zr": "J", "t": "komorki srodpecherzykowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-wstawka-trzustki", "zr": "J", "t": "wstawka trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-wodoroweglany", "zr": "J", "t": "wodoroweglany", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-ochrona-samotrawienie", "zr": "J", "t": "ochrona samotrawienie", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-blona-podstawna-trzustki", "zr": "J", "t": "blona podstawna trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka-mieszana", "zr": "J", "t": "trzustka mieszana", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-20-wyspy-gdzie", "zr": "J", "t": "wyspy gdzie", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-wyspa", "zr": "J", "t": "wyspa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-a", "zr": "J", "t": "komorki a", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-d", "zr": "J", "t": "komorki d", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-pp", "zr": "J", "t": "komorki pp", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-b", "zr": "J", "t": "komorki b", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-naczynia-wyspy", "zr": "J", "t": "naczynia wyspy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-hormony-wyspy", "zr": "J", "t": "hormony wyspy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-cukrzyca", "zr": "J", "t": "cukrzyca", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-okienka", "zr": "J", "t": "okienka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-krew-z-wyspy", "zr": "J", "t": "krew z wyspy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-16-slinianka-przyuszna", "zr": "J", "t": "slinianka przyuszna", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-komorki-surowicze", "zr": "J", "t": "komorki surowicze", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-amylaza", "zr": "J", "t": "amylaza", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-kanaliki-miedzykomorkowe", "zr": "J", "t": "kanaliki miedzykomorkowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-mioepitelialne", "zr": "J", "t": "mioepitelialne", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-iga-slina", "zr": "J", "t": "iga slina", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-unerwienie-slinianek", "zr": "J", "t": "unerwienie slinianek", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-naczynia-slinianek", "zr": "J", "t": "naczynia slinianek", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-polksiezyc", "zr": "J", "t": "polksiezyc", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-lizozym-slina", "zr": "J", "t": "lizozym slina", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-komorki-sluzowe", "zr": "J", "t": "komorki sluzowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-slinianka-podszczekowa", "zr": "J", "t": "slinianka podszczekowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-slina-sklad", "zr": "J", "t": "slina sklad", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-slinianka-podjezykowa", "zr": "J", "t": "slinianka podjezykowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-sluz-mucyny", "zr": "J", "t": "sluz mucyny", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-male-slinianki", "zr": "J", "t": "male slinianki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-slinotok", "zr": "J", "t": "slinotok", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "b-przewod-przyuszniczy", "zr": "B", "t": "przewod przyuszniczy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-glowne-gruczoly-slinowe", "zr": "J", "t": "glowne gruczoly slinowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-nablonek-ujscia", "zr": "J", "t": "nablonek ujscia", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-slina-czynnosc", "zr": "J", "t": "slina czynnosc", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewody-prazkowane", "zr": "J", "t": "przewody prazkowane", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-resorpcja-sodu", "zr": "J", "t": "resorpcja sodu", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewody-slinianek", "zr": "J", "t": "przewody slinianek", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-wstawka-slinianki", "zr": "J", "t": "wstawka slinianki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "b-przewod-podszczekowy", "zr": "B", "t": "przewod podszczekowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-kamica-slinowa", "zr": "J", "t": "kamica slinowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-prazki-budowa", "zr": "J", "t": "prazki budowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "b-przewod-podjezykowy", "zr": "B", "t": "przewod podjezykowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }];
+  var KARTY_TZ = [{ "id": "b-brodawka-mniejsza", "zr": "B", "t": "brodawka mniejsza", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka-regulacja", "zr": "J", "t": "trzustka regulacja", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka", "zr": "J", "t": "trzustka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka-budowa", "zr": "J", "t": "trzustka budowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka-torebka", "zr": "J", "t": "trzustka torebka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-rak-trzustki", "zr": "J", "t": "rak trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "b-ogon-trzustki", "zr": "B", "t": "ogon trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewod-trzustkowy", "zr": "J", "t": "przewod trzustkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-sok-trzustkowy", "zr": "J", "t": "sok trzustkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-enzymy-trzustkowe", "zr": "J", "t": "enzymy trzustkowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "b-przewod-dodatkowy", "zr": "B", "t": "przewod dodatkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewody-miedzyplacikowe", "zr": "J", "t": "przewody miedzyplacikowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-sekretyna", "zr": "J", "t": "sekretyna", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-przewody-wewnatrzplacikowe", "zr": "J", "t": "przewody wewnatrzplacikowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-ziarna-zymogenu", "zr": "J", "t": "ziarna zymogenu", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-pecherzyk-trzustkowy", "zr": "J", "t": "pecherzyk trzustkowy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-komorka-pecherzykowa", "zr": "J", "t": "komorka pecherzykowa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-cck-trzustka", "zr": "J", "t": "cck trzustka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-komorki-srodpecherzykowe", "zr": "J", "t": "komorki srodpecherzykowe", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-wstawka-trzustki", "zr": "J", "t": "wstawka trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-wodoroweglany", "zr": "J", "t": "wodoroweglany", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-ochrona-samotrawienie", "zr": "J", "t": "ochrona samotrawienie", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-blona-podstawna-trzustki", "zr": "J", "t": "blona podstawna trzustki", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-16-trzustka-mieszana", "zr": "J", "t": "trzustka mieszana", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "351\u2013359" }, { "id": "k-20-wyspy-gdzie", "zr": "J", "t": "wyspy gdzie", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-wyspa", "zr": "J", "t": "wyspa", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-a", "zr": "J", "t": "komorki a", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-d", "zr": "J", "t": "komorki d", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-pp", "zr": "J", "t": "komorki pp", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-komorki-b", "zr": "J", "t": "komorki b", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-naczynia-wyspy", "zr": "J", "t": "naczynia wyspy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-hormony-wyspy", "zr": "J", "t": "hormony wyspy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-cukrzyca", "zr": "J", "t": "cukrzyca", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-okienka", "zr": "J", "t": "okienka", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }, { "id": "k-20-krew-z-wyspy", "zr": "J", "t": "krew z wyspy", "la": "", "en": "", "kr": "Miejsce na kart\u0119 (tre\u015B\u0107 w przygotowaniu).", "wi": "", "str": "457\u2013459" }];
 
   // podglad/watroba_karty.js
   var N4 = ["k-16-banka", "k-16-bilirubina", "k-16-bilirubina-droga", "k-16-cck", "k-16-chlonka", "k-16-cholangiocyty", "k-16-drogi-zolciowe", "k-16-glikogen", "k-16-golgi", "k-16-gronko", "k-16-gwiazdziste", "k-16-hepatocyt-wnetrze", "k-16-hepatocyty", "k-16-hering", "k-16-jadra", "k-16-kamica", "k-16-kanalik-zolciowy", "k-16-kierunek-krwi", "k-16-komorki-macierzyste", "k-16-krew-watroby", "k-16-kupffer", "k-16-marskosc", "k-16-miedzyplacikowe", "k-16-mitochondria", "k-16-naczynia-blaszki", "k-16-obwodki-zamykajace", "k-16-pecherzyk", "k-16-pecherzyk-mikrokosmki", "k-16-pecherzyk-nablonek", "k-16-pecherzyk-sciana", "k-16-peroksysomy", "k-16-placik", "k-16-placik-czynnosciowy", "k-16-pompy-sodowe", "k-16-prad-zolci", "k-16-przestrzen-dissego", "k-16-przestrzen-wrotna", "k-16-przestrzenie-miedzykomorkowe", "k-16-przewod-pecherzykowy", "k-16-przewod-zolciowy", "k-16-przewod-zolciowy-mp", "k-16-przewody-lacza-sie", "k-16-przewody-warstwy", "k-16-rak-watroby", "k-16-regeneracja", "k-16-rer", "k-16-ser", "k-16-siateczkowe", "k-16-sklad-zolci", "k-16-srodblonek-okienka", "k-16-stluszczenie", "k-16-strefa-1", "k-16-strefa-2", "k-16-strefa-3", "k-16-tetnica-miedzyplacikowa", "k-16-triada", "k-16-witamina-a", "k-16-wymiana", "k-16-zageszczanie", "k-16-zatoki", "k-16-zoltaczka", "k-16-zwieracz", "k-16-zwloknienie", "k-16-zyla-miedzyplacikowa", "k-16-zyla-srodkowa", "k-16-zyla-wrotna-mp"];
@@ -63885,16 +64449,16 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   };
   var KOL2 = { futro: 16439200, jasne: 16775144, grzbiet: 15777148, konce: 16289118, lapki: 15643258, srodekUcha: 16564134, poduszki: 9065800, nos: 4860712, chusta: 2071699, chusta2: 16773590 };
   var TAU2 = Math.PI * 2;
-  var { sin: sin70, cos: cos68, abs: abs66, min: min65, max: max70, exp: exp57, sqrt: sqrt47, PI: PI56 } = Math;
+  var { sin: sin71, cos: cos69, abs: abs67, min: min66, max: max71, exp: exp58, sqrt: sqrt48, PI: PI57 } = Math;
   var og = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
   var mix = (a, b, t) => a + (b - a) * t;
   var gl2 = (a, b, x) => {
     const t = og((x - a) / (b - a));
     return t * t * (3 - 2 * t);
   };
-  var wsp = (dt, tau) => 1 - exp57(-dt / tau);
-  var dzwon = (x, s) => exp57(-x * x / (s * s));
-  var szum2 = (t, z = 0) => (sin70(t * 0.73 + z * 5.1) + sin70(t * 1.27 + z * 2.3) * 0.7 + sin70(t * 0.31 + z * 9.7)) / 2.7;
+  var wsp = (dt, tau) => 1 - exp58(-dt / tau);
+  var dzwon = (x, s) => exp58(-x * x / (s * s));
+  var szum2 = (t, z = 0) => (sin71(t * 0.73 + z * 5.1) + sin71(t * 1.27 + z * 2.3) * 0.7 + sin71(t * 0.31 + z * 9.7)) / 2.7;
   function losowe(z) {
     let s = z >>> 0;
     return () => {
@@ -63944,75 +64508,75 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
   var od = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
   var dod = (a, b, s = 1) => [a[0] + b[0] * s, a[1] + b[1] * s, a[2] + b[2] * s];
   var il = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-  function wierz(Z4, p, n, uv, o) {
-    Z4.p.push(...p);
-    Z4.n.push(...n);
-    Z4.uv.push(...uv);
-    Z4.kol.push(...o.k);
-    Z4.dl.push(o.d ?? 0, o.ao ?? 1);
-    Z4.cz.push(...o.c || [0, 0, 0]);
-    Z4.kk.push(...o.b);
-    Z4.ty.push(o.t ?? 0);
-    return Z4.ile++;
+  function wierz(Z5, p, n, uv, o) {
+    Z5.p.push(...p);
+    Z5.n.push(...n);
+    Z5.uv.push(...uv);
+    Z5.kol.push(...o.k);
+    Z5.dl.push(o.d ?? 0, o.ao ?? 1);
+    Z5.cz.push(...o.c || [0, 0, 0]);
+    Z5.kk.push(...o.b);
+    Z5.ty.push(o.t ?? 0);
+    return Z5.ile++;
   }
-  function kula(Z4, n, R2, f2, w, tile = 0.42) {
+  function kula(Z5, n, R2, f2, w, tile = 0.42) {
     const S = [[[1, 0, 0], [0, 1, 0], [0, 0, 1]], [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], [[0, 1, 0], [0, 0, 1], [1, 0, 0]], [[0, -1, 0], [1, 0, 0], [0, 0, 1]], [[0, 0, 1], [1, 0, 0], [0, 1, 0]], [[0, 0, -1], [0, 1, 0], [1, 0, 0]]];
     S.forEach(([a, b, c], sc) => {
-      const b0 = Z4.ile;
+      const b0 = Z5.ile;
       for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) {
-        const u = i / n * 2 - 1, v = j / n * 2 - 1, tu = Math.tan(u * PI56 / 4), tv = Math.tan(v * PI56 / 4);
+        const u = i / n * 2 - 1, v = j / n * 2 - 1, tu = Math.tan(u * PI57 / 4), tv = Math.tan(v * PI57 / 4);
         const d = norm([0, 1, 2].map((k) => a[k] + b[k] * tu + c[k] * tv)), p = f2(d);
-        const t1 = norm(kr4(d, abs66(d[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0])), t2 = kr4(d, t1), e2 = 0.04;
+        const t1 = norm(kr4(d, abs67(d[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0])), t2 = kr4(d, t1), e2 = 0.04;
         let N5 = norm(kr4(od(f2(norm(dod(d, t1, e2))), f2(norm(dod(d, t1, -e2)))), od(f2(norm(dod(d, t2, e2))), f2(norm(dod(d, t2, -e2))))));
         if (il(N5, d) < 0) N5 = N5.map((x) => -x);
-        wierz(Z4, p, N5, [(u * R2 * PI56 / 4 + sc * 0.137) / tile, (v * R2 * PI56 / 4 + sc * 0.31) / tile], w(p, N5, d));
+        wierz(Z5, p, N5, [(u * R2 * PI57 / 4 + sc * 0.137) / tile, (v * R2 * PI57 / 4 + sc * 0.31) / tile], w(p, N5, d));
       }
       const zwrot = il(kr4(b, c), a) > 0;
       for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
         const q = b0 + j * (n + 1) + i, r = q + 1, s = q + n + 1, t = s + 1;
-        zwrot ? Z4.ix.push(q, r, t, q, t, s) : Z4.ix.push(q, t, r, q, s, t);
+        zwrot ? Z5.ix.push(q, r, t, q, t, s) : Z5.ix.push(q, t, r, q, s, t);
       }
     });
   }
-  function rura(Z4, nu, nv, P0, D, dlug, A, prof, w, tile = 0.42) {
-    const B2 = kr4(D, A), obw = max70(1, Math.round(TAU2 * max70(...prof(0.6)) / tile)), pk = (u, t) => {
-      const [ra, rb, wyp2 = 0] = prof(t), c = dod(P0, D, t * dlug + wyp2);
-      return dod(dod(c, A, cos68(u) * ra), B2, sin70(u) * rb);
+  function rura(Z5, nu, nv, P0, D2, dlug, A, prof, w, tile = 0.42) {
+    const B2 = kr4(D2, A), obw = max71(1, Math.round(TAU2 * max71(...prof(0.6)) / tile)), pk = (u, t) => {
+      const [ra, rb, wyp2 = 0] = prof(t), c = dod(P0, D2, t * dlug + wyp2);
+      return dod(dod(c, A, cos69(u) * ra), B2, sin71(u) * rb);
     };
-    const b0 = Z4.ile, T = (j) => {
+    const b0 = Z5.ile, T = (j) => {
       const x = j / nv;
-      return mix(x, 0.5 - 0.5 * cos68(PI56 * x), 0.72);
+      return mix(x, 0.5 - 0.5 * cos69(PI57 * x), 0.72);
     };
     for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) {
       const u = i / nu * TAU2, t = T(j), p = pk(u, t), e2 = 0.02;
       let N5;
-      if (t < 4e-3) N5 = D.map((x) => -x);
-      else if (t > 0.996) N5 = D.slice();
+      if (t < 4e-3) N5 = D2.map((x) => -x);
+      else if (t > 0.996) N5 = D2.slice();
       else {
-        N5 = norm(kr4(od(pk(u + 0.05, t), pk(u - 0.05, t)), od(pk(u, min65(1, t + e2)), pk(u, max70(0, t - e2)))));
-        if (il(N5, dod(dod([0, 0, 0], A, cos68(u)), B2, sin70(u))) < 0) N5 = N5.map((x) => -x);
+        N5 = norm(kr4(od(pk(u + 0.05, t), pk(u - 0.05, t)), od(pk(u, min66(1, t + e2)), pk(u, max71(0, t - e2)))));
+        if (il(N5, dod(dod([0, 0, 0], A, cos69(u)), B2, sin71(u))) < 0) N5 = N5.map((x) => -x);
       }
-      wierz(Z4, p, N5, [i / nu * obw, t * dlug / tile], w(p, N5, t, u));
+      wierz(Z5, p, N5, [i / nu * obw, t * dlug / tile], w(p, N5, t, u));
     }
     for (let j = 0; j < nv; j++) for (let i = 0; i < nu; i++) {
       const q = b0 + j * (nu + 1) + i, r = q + 1, s = q + nu + 1, t = s + 1;
-      if (j > 0) Z4.ix.push(q, r, t);
-      if (j < nv - 1) Z4.ix.push(q, t, s);
+      if (j > 0) Z5.ix.push(q, r, t);
+      if (j < nv - 1) Z5.ix.push(q, t, s);
     }
   }
   var lancuchWaga = (baza2, n, t) => {
     const x = og(t * n - 0.5, 0, n - 1 - 1e-6), i = Math.floor(x);
-    return [baza2 + i, baza2 + min65(n - 1, i + 1), mix(x - i, gl2(0, 1, x - i), 0.5)];
+    return [baza2 + i, baza2 + min66(n - 1, i + 1), mix(x - i, gl2(0, 1, x - i), 0.5)];
   };
   function zbudujSiatki(THREE, J, KO) {
     const kol4 = (h) => {
       const c = new THREE.Color(h);
       return [c.r, c.g, c.b];
-    }, C23 = Object.fromEntries(Object.entries(KO).map(([k, v]) => [k, kol4(v)])), mk = (a, b, t) => a.map((x, i) => mix(x, b[i], og(t)));
+    }, C24 = Object.fromEntries(Object.entries(KO).map(([k, v]) => [k, kol4(v)])), mk = (a, b, t) => a.map((x, i) => mix(x, b[i], og(t)));
     const bryly = [[GC, GR5], [TC, TR2], [[0.1, 0.05, -0.05], [0.07, 0.05, 0.1]], [[-0.1, 0.05, -0.05], [0.07, 0.05, 0.1]]];
     const wBryle = (p, i) => {
       const [c, r] = bryly[i], q = Math.hypot((p[0] - c[0]) / r[0], (p[1] - c[1]) / r[1], (p[2] - c[2]) / r[2]);
-      return (q - 1) * min65(...r);
+      return (q - 1) * min66(...r);
     };
     const ao = (p, n, bez3) => {
       let o = 0;
@@ -64020,36 +64584,36 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         const q = dod(p, n, d);
         let m = d;
         bryly.forEach((_, i) => {
-          if (i !== bez3) m = min65(m, wBryle(q, i));
+          if (i !== bez3) m = min66(m, wBryle(q, i));
         });
-        m = min65(m, q[1] + 0.03);
+        m = min66(m, q[1] + 0.03);
         o += w * og(1 - m / d);
       }
       return 1 - 0.75 * og(o);
     };
     const F3 = Zbior(), F22 = Zbior();
     const glowa2 = (d) => {
-      const pol = dzwon(abs66(d[0]) - 0.7, 0.42) * dzwon(d[1] + 0.42, 0.42) * gl2(0.75, -0.25, d[2]), pysk = d[2] < 0 ? dzwon(d[0], 0.27) * dzwon(d[1] + 0.36, 0.25) : 0;
-      const oczod = d[2] < 0 ? dzwon(abs66(d[0]) - 0.42, 0.24) * dzwon(d[1] + 0.02, 0.3) : 0, k = 1 + 0.115 * pol + 0.2 * pysk - 0.06 * oczod;
+      const pol = dzwon(abs67(d[0]) - 0.7, 0.42) * dzwon(d[1] + 0.42, 0.42) * gl2(0.75, -0.25, d[2]), pysk = d[2] < 0 ? dzwon(d[0], 0.27) * dzwon(d[1] + 0.36, 0.25) : 0;
+      const oczod = d[2] < 0 ? dzwon(abs67(d[0]) - 0.42, 0.24) * dzwon(d[1] + 0.02, 0.3) : 0, k = 1 + 0.115 * pol + 0.2 * pysk - 0.06 * oczod;
       return [GC[0] + d[0] * GR5[0] * k, GC[1] + d[1] * GR5[1] * (k - 0.05 * pol), GC[2] + d[2] * GR5[2] * k];
     };
     const powierzchnia = (x, y) => {
       let a = x / GR5[0], b = (y - GC[1]) / GR5[1], p;
       for (let i = 0; i < 9; i++) {
-        p = glowa2([a, b, -sqrt47(max70(0.02, 1 - a * a - b * b))]);
+        p = glowa2([a, b, -sqrt48(max71(0.02, 1 - a * a - b * b))]);
         a += (x - p[0]) / GR5[0] * 0.8;
         b += (y - p[1]) / GR5[1] * 0.8;
       }
       return p[2];
     };
     kula(F3, J.gl, 0.29, glowa2, (p, n, d) => {
-      const pysk = d[2] < 0 ? dzwon(d[0], 0.42) * dzwon(d[1] + 0.36, 0.34) : 0, pol = dzwon(abs66(d[0]) - 0.72, 0.34) * dzwon(d[1] + 0.38, 0.4) * gl2(0.6, -0.1, d[2]);
-      const okoD = min65(...[-1, 1].map((s) => Math.hypot((p[0] - s * OKO.x) / 0.1, (p[1] - OKO.y) / 0.115))), oko = d[2] < 0 ? 1 - gl2(0.85, 1.75, okoD) : 0;
-      let k = mk(C23.futro, C23.grzbiet, 0.75 * gl2(0, 1, d[2] * 0.75 + d[1] * 0.45));
-      k = mk(k, C23.jasne, max70(pysk * 1.1, gl2(0.1, -0.75, d[1]) * gl2(0.4, -0.5, d[2]) * 0.9));
-      k = mk(k, C23.jasne, 0.35 * oko);
-      k = mk(k, C23.konce, 0.5 * dzwon(abs66(d[0]) - 0.68, 0.17) * dzwon(d[1] + 0.38, 0.16) * (d[2] < 0 ? 1 : 0));
-      const dl = mix(mix(0.082, 0.108, pol), 0.014, max70(pysk, oko)) * (1 + 0.12 * gl2(0.4, 1, d[1]));
+      const pysk = d[2] < 0 ? dzwon(d[0], 0.42) * dzwon(d[1] + 0.36, 0.34) : 0, pol = dzwon(abs67(d[0]) - 0.72, 0.34) * dzwon(d[1] + 0.38, 0.4) * gl2(0.6, -0.1, d[2]);
+      const okoD = min66(...[-1, 1].map((s) => Math.hypot((p[0] - s * OKO.x) / 0.1, (p[1] - OKO.y) / 0.115))), oko = d[2] < 0 ? 1 - gl2(0.85, 1.75, okoD) : 0;
+      let k = mk(C24.futro, C24.grzbiet, 0.75 * gl2(0, 1, d[2] * 0.75 + d[1] * 0.45));
+      k = mk(k, C24.jasne, max71(pysk * 1.1, gl2(0.1, -0.75, d[1]) * gl2(0.4, -0.5, d[2]) * 0.9));
+      k = mk(k, C24.jasne, 0.35 * oko);
+      k = mk(k, C24.konce, 0.5 * dzwon(abs67(d[0]) - 0.68, 0.17) * dzwon(d[1] + 0.38, 0.16) * (d[2] < 0 ? 1 : 0));
+      const dl = mix(mix(0.082, 0.108, pol), 0.014, max71(pysk, oko)) * (1 + 0.12 * gl2(0.4, 1, d[1]));
       const c = [d[0] * 0.35, -0.55 + 0.35 * gl2(0.5, 1, d[1]), 0.55];
       if (d[2] < -0.2) c[2] = 0.25;
       return { k, d: dl, c, b: [K.glow, K.klat, 0], ao: ao(p, n, 0) };
@@ -64059,98 +64623,98 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       return [TC[0] + d[0] * TR2[0] * k, TC[1] + d[1] * TR2[1], TC[2] + d[2] * TR2[2] * (k + 0.08 * zad)];
     };
     kula(F3, J.tu, 0.21, tulow, (p, n, d) => {
-      let k = mk(C23.futro, C23.grzbiet, 0.85 * gl2(-0.1, 0.9, d[2]));
-      k = mk(k, C23.jasne, gl2(0.62, 0.15, Math.hypot(d[0] * 1, (d[1] + 0.15) * 0.62)) * gl2(-0.15, -0.6, d[2]));
+      let k = mk(C24.futro, C24.grzbiet, 0.85 * gl2(-0.1, 0.9, d[2]));
+      k = mk(k, C24.jasne, gl2(0.62, 0.15, Math.hypot(d[0] * 1, (d[1] + 0.15) * 0.62)) * gl2(-0.15, -0.6, d[2]));
       return { k, d: 0.078 * mix(1, 0.24, dzwon(p[1] - 0.445, 0.05)) * mix(1, 0.75, gl2(-0.5, -1, d[1])), c: [0, -0.8, 0.15], b: [K.mied, K.klat, gl2(0.24, 0.45, p[1])], ao: ao(p, n, 1) };
     });
     for (const s of [-1, 1]) {
-      const D = [s * SP.uchD[0], SP.uchD[1], 0], P0 = [s * SP.ucho[0], SP.ucho[1], SP.ucho[2]], ul = SP.uchL * 4, fi = 0.66, UN = [cos68(fi) * 0.866 * s, cos68(fi) * 0.5, sin70(fi)], UA = [-sin70(fi) * 0.866 * s, -sin70(fi) * 0.5, cos68(fi)];
-      rura(F22, J.uch[0], J.uch[1], dod(P0, D, -0.02), D, ul + 0.02, UA, (t) => {
-        const k = sqrt47(max70(0, 1 - Math.pow(og((t - 0.62) / 0.38), 2.2))) * sqrt47(og(t * 14));
+      const D2 = [s * SP.uchD[0], SP.uchD[1], 0], P0 = [s * SP.ucho[0], SP.ucho[1], SP.ucho[2]], ul = SP.uchL * 4, fi = 0.66, UN = [cos69(fi) * 0.866 * s, cos69(fi) * 0.5, sin71(fi)], UA = [-sin71(fi) * 0.866 * s, -sin71(fi) * 0.5, cos69(fi)];
+      rura(F22, J.uch[0], J.uch[1], dod(P0, D2, -0.02), D2, ul + 0.02, UA, (t) => {
+        const k = sqrt48(max71(0, 1 - Math.pow(og((t - 0.62) / 0.38), 2.2))) * sqrt48(og(t * 14));
         return [mix(0.056, 0.088, gl2(0, 0.62, t)) * k, mix(0.036, 0.032, t) * k];
       }, (p, n, t) => {
         const wew = gl2(-0.1, -0.7, il(n, UN)), kon = gl2(0.42, 0.92, t);
-        let k = mk(C23.futro, C23.grzbiet, 0.95 - 0.35 * t);
-        k = mk(k, C23.konce, kon);
-        k = mk(k, C23.srodekUcha, wew * 0.75);
-        return { k, d: mix(0.046, 0.013, wew) * (1 + 0.4 * kon), c: dod([0, 0, 0], D, 0.9), b: lancuchWaga(s < 0 ? K.uchL : K.uchP, 4, t), ao: mix(0.72, 1, gl2(0, 0.3, t)) * mix(1, 0.8, wew) };
+        let k = mk(C24.futro, C24.grzbiet, 0.95 - 0.35 * t);
+        k = mk(k, C24.konce, kon);
+        k = mk(k, C24.srodekUcha, wew * 0.75);
+        return { k, d: mix(0.046, 0.013, wew) * (1 + 0.4 * kon), c: dod([0, 0, 0], D2, 0.9), b: lancuchWaga(s < 0 ? K.uchL : K.uchP, 4, t), ao: mix(0.72, 1, gl2(0, 0.3, t)) * mix(1, 0.8, wew) };
       });
       const RD = norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]]), R02 = [s * SP.bark[0], SP.bark[1], SP.bark[2]];
       rura(F22, J.ra[0], J.ra[1], dod(R02, RD, -0.045), RD, 0.245, norm(kr4(RD, [0, 0, 1])), (t) => {
-        const k = sqrt47(max70(0, 1 - Math.pow(abs66(t - 0.5) * 2, 3.4)));
+        const k = sqrt48(max71(0, 1 - Math.pow(abs67(t - 0.5) * 2, 3.4)));
         const r = mix(0.05, 0.057, gl2(0.4, 0.8, t)) * k;
         return [r, r];
       }, (p, n, t) => {
-        return { k: mk(C23.futro, C23.lapki, gl2(0.45, 0.95, t)), d: mix(0.036, 0.022, gl2(0.55, 0.95, t)), c: dod([0, 0, 0], RD, 0.8), b: [s < 0 ? K.raL : K.raP, s < 0 ? K.dlL : K.dlP, gl2(0.42, 0.72, t)], ao: mix(0.7, 1, gl2(0, 0.5, t)) };
+        return { k: mk(C24.futro, C24.lapki, gl2(0.45, 0.95, t)), d: mix(0.036, 0.022, gl2(0.55, 0.95, t)), c: dod([0, 0, 0], RD, 0.8), b: [s < 0 ? K.raL : K.raP, s < 0 ? K.dlL : K.dlP, gl2(0.42, 0.72, t)], ao: mix(0.7, 1, gl2(0, 0.5, t)) };
       });
-      kula(F22, J.st, 0.07, (d) => [s * 0.098 + d[0] * 0.067 * (1 + 0.12 * gl2(0, -1, d[2])), 0.05 + d[1] * 0.048 * (d[1] < 0 ? 0.92 : 1), -0.045 + d[2] * 0.103], (p, n, d) => ({ k: mk(C23.lapki, C23.futro, gl2(0.1, 0.9, d[1]) * 0.6), d: 0.026 * mix(1, 0.2, gl2(-0.35, -0.8, d[1])), c: [0, -0.4, -0.4], b: [s < 0 ? K.stL : K.stP, K.mied, 0], ao: mix(0.62, 1, gl2(0, 0.09, p[1])) }));
-      kula(F22, J.no, 0.085, (d) => [s * 0.102 + d[0] * 0.082, 0.155 + d[1] * 0.1, 0 + d[2] * 0.09], (p, n, d) => ({ k: mk(C23.futro, C23.grzbiet, 0.6 * gl2(0, 1, d[2])), d: 0.036, c: [0, -0.8, 0], b: [s < 0 ? K.stL : K.stP, K.mied, gl2(0.075, 0.2, p[1])], ao: ao(p, n, 1) * 0.92 }));
+      kula(F22, J.st, 0.07, (d) => [s * 0.098 + d[0] * 0.067 * (1 + 0.12 * gl2(0, -1, d[2])), 0.05 + d[1] * 0.048 * (d[1] < 0 ? 0.92 : 1), -0.045 + d[2] * 0.103], (p, n, d) => ({ k: mk(C24.lapki, C24.futro, gl2(0.1, 0.9, d[1]) * 0.6), d: 0.026 * mix(1, 0.2, gl2(-0.35, -0.8, d[1])), c: [0, -0.4, -0.4], b: [s < 0 ? K.stL : K.stP, K.mied, 0], ao: mix(0.62, 1, gl2(0, 0.09, p[1])) }));
+      kula(F22, J.no, 0.085, (d) => [s * 0.102 + d[0] * 0.082, 0.155 + d[1] * 0.1, 0 + d[2] * 0.09], (p, n, d) => ({ k: mk(C24.futro, C24.grzbiet, 0.6 * gl2(0, 1, d[2])), d: 0.036, c: [0, -0.8, 0], b: [s < 0 ? K.stL : K.stP, K.mied, gl2(0.075, 0.2, p[1])], ao: ao(p, n, 1) * 0.92 }));
     }
     rura(F3, J.og[0], J.og[1], dod(SP.ogon, SP.ogD, -0.03), SP.ogD, SP.ogL * 4 + 0.05, [1, 0, 0], (t) => {
-      const r = mix(0.032, 0.085, gl2(0.02, 0.6, t)) * sqrt47(max70(0, 1 - Math.pow(og((t - 0.55) / 0.45), 2.4))) * sqrt47(og(t * 12));
+      const r = mix(0.032, 0.085, gl2(0.02, 0.6, t)) * sqrt48(max71(0, 1 - Math.pow(og((t - 0.55) / 0.45), 2.4))) * sqrt48(og(t * 12));
       return [r, r];
     }, (p, n, t) => {
-      let k = mk(C23.grzbiet, C23.futro, gl2(0.1, 0.5, t));
-      k = mk(k, C23.konce, gl2(0.5, 0.86, t));
+      let k = mk(C24.grzbiet, C24.futro, gl2(0.1, 0.5, t));
+      k = mk(k, C24.konce, gl2(0.5, 0.86, t));
       return { k, d: mix(0.045, 0.088, gl2(0.1, 0.55, t)), c: dod([0, 0, 0], SP.ogD, 0.95), b: lancuchWaga(K.ogon, 4, t), ao: mix(0.7, 1, gl2(0, 0.25, t)) };
     });
     rura(F3, 5, 3, dod(SP.czub, SP.czD, -0.03), SP.czD, 0.115, [1, 0, 0], (t) => {
-      const r = 0.03 * sqrt47(max70(0, 1 - t * t)) * sqrt47(og(t * 9));
+      const r = 0.03 * sqrt48(max71(0, 1 - t * t)) * sqrt48(og(t * 9));
       return [r, r];
-    }, (p, n, t) => ({ k: mk(C23.futro, C23.jasne, t * 0.7), d: 0.06, c: dod([0, 0, 0], SP.czD, 1.5), b: lancuchWaga(K.czub, 2, t), ao: 1 }));
-    const G3 = Zbior(), st3 = J.detal ? 6 : 5;
-    const elip = (c, r, k, b, t, nu = 8, nv = 5, D = [0, 0, -1], pol = false) => rura(G3, nu, nv, dod(c, D, pol ? 0 : -r[2]), D, r[2] * (pol ? 1 : 2), abs66(D[1]) > 0.9 ? [1, 0, 0] : norm(kr4([0, 1, 0], D)), (x) => {
-      const q = pol ? sqrt47(max70(0, 1 - x * x)) : sqrt47(max70(0, 1 - (2 * x - 1) ** 2));
+    }, (p, n, t) => ({ k: mk(C24.futro, C24.jasne, t * 0.7), d: 0.06, c: dod([0, 0, 0], SP.czD, 1.5), b: lancuchWaga(K.czub, 2, t), ao: 1 }));
+    const G4 = Zbior(), st3 = J.detal ? 6 : 5;
+    const elip = (c, r, k, b, t, nu = 8, nv = 5, D2 = [0, 0, -1], pol = false) => rura(G4, nu, nv, dod(c, D2, pol ? 0 : -r[2]), D2, r[2] * (pol ? 1 : 2), abs67(D2[1]) > 0.9 ? [1, 0, 0] : norm(kr4([0, 1, 0], D2)), (x) => {
+      const q = pol ? sqrt48(max71(0, 1 - x * x)) : sqrt48(max71(0, 1 - (2 * x - 1) ** 2));
       return [r[0] * q, r[1] * q];
     }, () => ({ k, b, t, ao: 1 }), 1);
     const nosP = [0, 0.6365, powierzchnia(0, 0.6365) - 0.01];
-    rura(G3, J.detal ? 14 : 10, J.detal ? 7 : 5, dod(nosP, [0, 0, 1], 0.012), [0, 0, -1], 0.04, [1, 0, 0], (t) => {
-      const q = sqrt47(max70(0, 1 - (2 * t - 1) ** 2));
+    rura(G4, J.detal ? 14 : 10, J.detal ? 7 : 5, dod(nosP, [0, 0, 1], 0.012), [0, 0, -1], 0.04, [1, 0, 0], (t) => {
+      const q = sqrt48(max71(0, 1 - (2 * t - 1) ** 2));
       return [0.034 * q, 0.0235 * q];
-    }, () => ({ k: C23.nos, b: [K.glow, K.glow, 0], t: 0, ao: 1 }), 1);
-    for (let i = 0; i < G3.ile; i++) {
-      const y = G3.p[i * 3 + 1] - nosP[1];
-      G3.p[i * 3] *= y < 0 ? 1 + y * 17 : 1;
-      if (y > 0) G3.p[i * 3 + 1] -= y * 0.15;
+    }, () => ({ k: C24.nos, b: [K.glow, K.glow, 0], t: 0, ao: 1 }), 1);
+    for (let i = 0; i < G4.ile; i++) {
+      const y = G4.p[i * 3 + 1] - nosP[1];
+      G4.p[i * 3] *= y < 0 ? 1 + y * 17 : 1;
+      if (y > 0) G4.p[i * 3 + 1] -= y * 0.15;
     }
     for (const s of [-1, 1]) {
       const b = [s < 0 ? K.stL : K.stP, 0, 0], h = s < 0 ? K.dlL : K.dlP, dl = [0, -1, 0];
-      elip([s * 0.098, 9e-3, -0.02], [0.036, 0.036, 0.012], C23.poduszki, b, 1, st3 + 2, 2, dl, true);
-      for (const [x, z] of J.detal ? [[-0.043, -0.085], [-0.015, -0.115], [0.015, -0.115], [0.043, -0.085]] : [[-0.036, -0.092], [0, -0.115], [0.036, -0.092]]) elip([s * 0.098 + x, 0.012, z], [0.0145, 0.017, 0.012], C23.poduszki, b, 1, st3, 2, dl, true);
+      elip([s * 0.098, 9e-3, -0.02], [0.036, 0.036, 0.012], C24.poduszki, b, 1, st3 + 2, 2, dl, true);
+      for (const [x, z] of J.detal ? [[-0.043, -0.085], [-0.015, -0.115], [0.015, -0.115], [0.043, -0.085]] : [[-0.036, -0.092], [0, -0.115], [0.036, -0.092]]) elip([s * 0.098 + x, 0.012, z], [0.0145, 0.017, 0.012], C24.poduszki, b, 1, st3, 2, dl, true);
       const RD = norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]]), dc = dod([s * SP.bark[0], SP.bark[1], SP.bark[2]], RD, 0.158), wd = norm([-s * 0.25, 0.1, 1]);
-      elip(dod(dc, wd, 0.053), [0.023, 0.021, 0.011], C23.poduszki, [h, 0, 0], 1, 7, 2, wd, true);
-      if (J.detal) for (const [a, c] of [[-0.024, 0.026], [0, 0.034], [0.024, 0.026]]) elip(dod(dod(dod(dc, wd, 0.049), RD, c), norm(kr4(RD, wd)), a), [95e-4, 95e-4, 0.012], C23.poduszki, [h, 0, 0], 1, 5, 2, wd, true);
+      elip(dod(dc, wd, 0.053), [0.023, 0.021, 0.011], C24.poduszki, [h, 0, 0], 1, 7, 2, wd, true);
+      if (J.detal) for (const [a, c] of [[-0.024, 0.026], [0, 0.034], [0.024, 0.026]]) elip(dod(dod(dod(dc, wd, 0.049), RD, c), norm(kr4(RD, wd)), a), [95e-4, 95e-4, 0.012], C24.poduszki, [h, 0, 0], 1, 5, 2, wd, true);
     }
     {
-      const [nu, nv] = J.chu, b0 = G3.ile, R2 = [0.196, 0.18];
+      const [nu, nv] = J.chu, b0 = G4.ile, R2 = [0.196, 0.18];
       for (let i = 0; i <= nu; i++) for (let j = 0; j <= nv; j++) {
-        const u = i / nu * TAU2, w = j / nv * TAU2, przod = -cos68(u), c = [sin70(u) * R2[0], 0.448 - 0.02 * (1 - przod) * 0.5 - 0.012 * przod, cos68(u) * R2[1] * 1.03], r = 0.031 + 4e-3 * sin70(u * 5 + 1) + 2e-3 * sin70(u * 11), n = norm([sin70(u) * cos68(w), sin70(w) * 1, cos68(u) * cos68(w)]);
-        wierz(G3, [c[0] + sin70(u) * cos68(w) * r * 0.85, c[1] + sin70(w) * r * 1.18, c[2] + cos68(u) * cos68(w) * r * 0.85], n, [i / nu * 9, j / nv * 1.5 + 0.25], { k: C23.chusta, b: [K.klat, 0, 0], t: 2, ao: mix(1, 0.6, gl2(0.2, 1, sin70(w))) });
+        const u = i / nu * TAU2, w = j / nv * TAU2, przod = -cos69(u), c = [sin71(u) * R2[0], 0.448 - 0.02 * (1 - przod) * 0.5 - 0.012 * przod, cos69(u) * R2[1] * 1.03], r = 0.031 + 4e-3 * sin71(u * 5 + 1) + 2e-3 * sin71(u * 11), n = norm([sin71(u) * cos69(w), sin71(w) * 1, cos69(u) * cos69(w)]);
+        wierz(G4, [c[0] + sin71(u) * cos69(w) * r * 0.85, c[1] + sin71(w) * r * 1.18, c[2] + cos69(u) * cos69(w) * r * 0.85], n, [i / nu * 9, j / nv * 1.5 + 0.25], { k: C24.chusta, b: [K.klat, 0, 0], t: 2, ao: mix(1, 0.6, gl2(0.2, 1, sin71(w))) });
       }
       for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
         const q = b0 + i * (nv + 1) + j, r = q + nv + 1;
-        G3.ix.push(q, r, r + 1, q, r + 1, q + 1);
+        G4.ix.push(q, r, r + 1, q, r + 1, q + 1);
       }
-      const m = J.detal ? 8 : 4, b1 = G3.ile;
+      const m = J.detal ? 8 : 4, b1 = G4.ile;
       for (let j = 0; j <= m; j++) for (let i = 0; i <= m; i++) {
-        const v = j / m, u = i / m * 2 - 1, sz = 0.158 * (1 - v * 0.93), x = u * sz, y = 0.437 - 0.135 * v + 0.012 * u * u * (1 - v), vz = Math.pow(v, 0.6), z = -mix(0.2, 0.236, vz) * sqrt47(max70(0, 1 - (x / mix(0.206, 0.27, vz)) ** 2)) - 6e-3;
-        wierz(G3, [x, y, z], norm([x * 3.4, 0.12, -1]), [u * sz * 9 + 0.5, (1 - v) * 1.2], { k: C23.chusta, b: [K.klat, K.mied, 0.25 * v], t: 2 + min65(1, min65(1 - abs66(u), 1 - v) * 0), ao: mix(0.7, 1, gl2(0, 0.35, v)) });
+        const v = j / m, u = i / m * 2 - 1, sz = 0.158 * (1 - v * 0.93), x = u * sz, y = 0.437 - 0.135 * v + 0.012 * u * u * (1 - v), vz = Math.pow(v, 0.6), z = -mix(0.2, 0.236, vz) * sqrt48(max71(0, 1 - (x / mix(0.206, 0.27, vz)) ** 2)) - 6e-3;
+        wierz(G4, [x, y, z], norm([x * 3.4, 0.12, -1]), [u * sz * 9 + 0.5, (1 - v) * 1.2], { k: C24.chusta, b: [K.klat, K.mied, 0.25 * v], t: 2 + min66(1, min66(1 - abs67(u), 1 - v) * 0), ao: mix(0.7, 1, gl2(0, 0.35, v)) });
       }
       for (let j = 0; j < m; j++) for (let i = 0; i < m; i++) {
         const q = b1 + j * (m + 1) + i, r = q + m + 1;
-        G3.ix.push(q, q + 1, r + 1, q, r + 1, r);
+        G4.ix.push(q, q + 1, r + 1, q, r + 1, r);
       }
-      elip(dod(SP.wezel, [0, 0, 1], 0.012), [0.034, 0.029, 0.026], C23.chusta, [K.klat, 0, 0], 2, J.detal ? 10 : 7, J.detal ? 6 : 4, [0, 0, 1]);
+      elip(dod(SP.wezel, [0, 0, 1], 0.012), [0.034, 0.029, 0.026], C24.chusta, [K.klat, 0, 0], 2, J.detal ? 10 : 7, J.detal ? 6 : 4, [0, 0, 1]);
       for (const s of [-1, 1]) {
-        const D = norm([s * SP.chuD[0], SP.chuD[1], SP.chuD[2]]), A = norm(kr4(D, [0, 0, 1])), nk = J.detal ? 6 : 4, b2 = G3.ile;
+        const D2 = norm([s * SP.chuD[0], SP.chuD[1], SP.chuD[2]]), A = norm(kr4(D2, [0, 0, 1])), nk = J.detal ? 6 : 4, b2 = G4.ile;
         for (let j = 0; j <= nk; j++) for (let i = 0; i <= 2; i++) {
-          const t = j / nk, u = i - 1, sz = mix(0.016, 0.056, gl2(0, 0.8, t)), p = dod(dod(SP.wezel, D, t * SP.chuL * 3 - (i === 1 ? 0 : 0) + abs66(u) * -0.022 * gl2(0.6, 1, t)), A, u * sz);
+          const t = j / nk, u = i - 1, sz = mix(0.016, 0.056, gl2(0, 0.8, t)), p = dod(dod(SP.wezel, D2, t * SP.chuL * 3 - (i === 1 ? 0 : 0) + abs67(u) * -0.022 * gl2(0.6, 1, t)), A, u * sz);
           p[2] += 0.02 + 0.012 * (1 - u * u) * (1 - t * 0.4);
-          wierz(G3, p, norm([u * 0.5 * s * 0, 0.1, 1]), [u * 0.6, t * 2], { k: C23.chusta, b: lancuchWaga(s < 0 ? K.chuL : K.chuP, 3, t), t: 3, ao: mix(0.75, 1, t) });
+          wierz(G4, p, norm([u * 0.5 * s * 0, 0.1, 1]), [u * 0.6, t * 2], { k: C24.chusta, b: lancuchWaga(s < 0 ? K.chuL : K.chuP, 3, t), t: 3, ao: mix(0.75, 1, t) });
         }
         for (let j = 0; j < nk; j++) for (let i = 0; i < 2; i++) {
           const q = b2 + j * 3 + i, r = q + 3;
-          G3.ix.push(q, r + 1, r, q, q + 1, r + 1);
+          G4.ix.push(q, r + 1, r, q, q + 1, r + 1);
         }
       }
     }
@@ -64158,12 +64722,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     for (const s of [-1, 1]) {
       const N5 = norm([s * OKO.n[0], OKO.n[1], OKO.n[2]]), X = norm(kr4(N5, [0, 1, 0])).map((x) => -x * 1), Y = kr4(X, N5).map((x) => -x), c = [s * OKO.x, OKO.y, OKO.z], b0 = O.ile;
       const Y2 = Y[1] < 0 ? Y.map((x) => -x) : Y, X2 = X[0] < 0 ? X.map((x) => -x) : X;
-      const pk = (r, a) => dod(dod(dod(c, X2, cos68(a) * r * OKO.rx), Y2, sin70(a) * r * OKO.ry), N5, OKO.wyp * sqrt47(max70(0, 1 - r * r * 0.92)) - 0.012 - 0.026 * max70(0, cos68(a) * r * s) ** 2);
-      const nn = (r, a) => norm(dod(dod(dod([0, 0, 0], X2, cos68(a) * r * 0.62), Y2, sin70(a) * r * 0.62), N5, sqrt47(max70(0.02, 1 - r * r * 0.6))));
+      const pk = (r, a) => dod(dod(dod(c, X2, cos69(a) * r * OKO.rx), Y2, sin71(a) * r * OKO.ry), N5, OKO.wyp * sqrt48(max71(0, 1 - r * r * 0.92)) - 0.012 - 0.026 * max71(0, cos69(a) * r * s) ** 2);
+      const nn = (r, a) => norm(dod(dod(dod([0, 0, 0], X2, cos69(a) * r * 0.62), Y2, sin71(a) * r * 0.62), N5, sqrt48(max71(0.02, 1 - r * r * 0.6))));
       wierz(O, pk(0, 0), N5, [0, 0], { k: [s, 0, 0], b: [K.glow, 0, 0] });
       for (let j = 1; j <= pier; j++) for (let i = 0; i < no; i++) {
         const r = Math.pow(j / pier, 0.8), a = i / no * TAU2;
-        wierz(O, pk(r, a), nn(r, a), [cos68(a) * r, sin70(a) * r], { k: [s, 0, 0], b: [K.glow, 0, 0] });
+        wierz(O, pk(r, a), nn(r, a), [cos69(a) * r, sin71(a) * r], { k: [s, 0, 0], b: [K.glow, 0, 0] });
       }
       for (let i = 0; i < no; i++) {
         const i2 = (i + 1) % no;
@@ -64183,17 +64747,17 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const q = j * (mb + 1) + i, r = q + mb + 1;
       U.ix.push(q, r, r + 1, q, r + 1, q + 1);
     }
-    const geo2 = (Z4, inst) => {
+    const geo2 = (Z5, inst) => {
       const g = inst ? new THREE.InstancedBufferGeometry() : new THREE.BufferGeometry(), a = (n, t, k) => g.setAttribute(n, new THREE.BufferAttribute(new Float32Array(t), k));
-      a("position", Z4.p, 3);
-      a("normal", Z4.n, 3);
-      a("uv", Z4.uv, 2);
-      a("aKol", Z4.kol, 3);
-      a("aDl", Z4.dl, 2);
-      a("aCzes", Z4.cz, 3);
-      a("aKosc", Z4.kk, 3);
-      a("aTyp", Z4.ty, 1);
-      g.setIndex(Z4.ix);
+      a("position", Z5.p, 3);
+      a("normal", Z5.n, 3);
+      a("uv", Z5.uv, 2);
+      a("aKol", Z5.kol, 3);
+      a("aDl", Z5.dl, 2);
+      a("aCzes", Z5.cz, 3);
+      a("aKosc", Z5.kk, 3);
+      a("aTyp", Z5.ty, 1);
+      g.setIndex(Z5.ix);
       g.boundingSphere = new THREE.Sphere(new THREE.Vector3(0, 0.6, 0), 1.6);
       return g;
     };
@@ -64205,12 +64769,12 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     gs.setIndex(gf2.index);
     gs.boundingSphere = gf2.boundingSphere;
     gs.instanceCount = 1;
-    return { futro: gf, futro2: gf2, skora: gs, gladkie: geo2(G3), oczy: geo2(O), buzia: geo2(U), tri: { futro: F3.ix.length / 3, futro2: F22.ix.length / 3, reszta: (G3.ix.length + O.ix.length + U.ix.length) / 3 } };
+    return { futro: gf, futro2: gf2, skora: gs, gladkie: geo2(G4), oczy: geo2(O), buzia: geo2(U), tri: { futro: F3.ix.length / 3, futro2: F22.ix.length / 3, reszta: (G4.ix.length + O.ix.length + U.ix.length) / 3 } };
   }
   function teksturaWlosow(THREE, N5) {
-    const los = losowe(77), d = new Uint8Array(N5 * N5 * 4), H2 = new Float32Array(N5 * N5), O = new Float32Array(N5 * N5), ile = 46, kom2 = N5 / ile;
+    const los2 = losowe(77), d = new Uint8Array(N5 * N5 * 4), H2 = new Float32Array(N5 * N5), O = new Float32Array(N5 * N5), ile = 46, kom2 = N5 / ile;
     for (let j = 0; j < ile; j++) for (let i = 0; i < ile; i++) {
-      const x = (i + 0.5 + (los() - 0.5) * 0.95) * kom2, y = (j + 0.5 + (los() - 0.5) * 0.95) * kom2, h = 0.5 + 0.5 * los(), od2 = los(), r = kom2 * (0.95 + 0.35 * los()), R2 = Math.ceil(r);
+      const x = (i + 0.5 + (los2() - 0.5) * 0.95) * kom2, y = (j + 0.5 + (los2() - 0.5) * 0.95) * kom2, h = 0.5 + 0.5 * los2(), od2 = los2(), r = kom2 * (0.95 + 0.35 * los2()), R2 = Math.ceil(r);
       for (let b = -R2; b <= R2; b++) for (let a = -R2; a <= R2; a++) {
         const X = Math.floor(x) + a, Y = Math.floor(y) + b, q = Math.hypot(X + 0.5 - x, Y + 0.5 - y) / r;
         if (q >= 1) continue;
@@ -64222,14 +64786,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       }
     }
     const KE = 5, kp = [];
-    for (let j = 0; j < KE; j++) for (let i = 0; i < KE; i++) kp.push([(i + los()) / KE, (j + los()) / KE, los()]);
+    for (let j = 0; j < KE; j++) for (let i = 0; i < KE; i++) kp.push([(i + los2()) / KE, (j + los2()) / KE, los2()]);
     for (let y = 0; y < N5; y++) for (let x = 0; x < N5; x++) {
       const k = y * N5 + x;
       let m = 9, m2 = 9;
       for (const [a, b] of kp) {
-        let u = abs66(x / N5 - a), v = abs66(y / N5 - b);
-        u = min65(u, 1 - u);
-        v = min65(v, 1 - v);
+        let u = abs67(x / N5 - a), v = abs67(y / N5 - b);
+        u = min66(u, 1 - u);
+        v = min66(v, 1 - v);
         const q = Math.hypot(u, v) * KE;
         if (q < m) {
           m2 = m;
@@ -64239,7 +64803,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       d[k * 4] = 255 * og(H2[k]);
       d[k * 4 + 1] = 255 * O[k];
       d[k * 4 + 2] = 255 * og(1 - m * 0.95);
-      d[k * 4 + 3] = 255 * los();
+      d[k * 4 + 3] = 255 * los2();
     }
     const t = new THREE.DataTexture(d, N5, N5, THREE.RGBAFormat);
     t.wrapS = t.wrapT = THREE.RepeatWrapping;
@@ -64458,14 +65022,14 @@ ${GL_KON}
   function maskotka2(THREE, opcje = {}) {
     const T = THREE, autoJ = () => {
       try {
-        return matchMedia("(pointer:coarse)").matches ? min65(innerWidth, innerHeight) < 600 ? "telefon" : "tablet" : "komputer";
+        return matchMedia("(pointer:coarse)").matches ? min66(innerWidth, innerHeight) < 600 ? "telefon" : "tablet" : "komputer";
       } catch (e2) {
         return "telefon";
       }
     };
     const jn = JAKOSC2[opcje.jakosc] ? opcje.jakosc : autoJ(), J = { ...JAKOSC2[jn] }, KO = { ...KOL2, ...opcje.kolory || {} };
     if (opcje.chusta != null) KO.chusta = opcje.chusta;
-    const V32 = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), Q = () => new T.Quaternion(), los = losowe(opcje.ziarno ?? 4242), kv = (h) => {
+    const V32 = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), Q2 = () => new T.Quaternion(), los2 = losowe(opcje.ziarno ?? 4242), kv = (h) => {
       const c = new T.Color(h);
       return V32(c.r, c.g, c.b);
     };
@@ -64513,7 +65077,7 @@ ${GL_KON}
       return s;
     });
     const cien = new T.Mesh(new T.CircleGeometry(0.42, 20), new T.ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, uniforms: { uMoc: { value: 0.4 }, uKol: { value: kv(opcje.kolorCienia ?? 2755088) } }, vertexShader: "varying vec2 u; void main(){u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}", fragmentShader: "varying vec2 u; uniform float uMoc; uniform vec3 uKol; void main(){float r=length(u); float a=uMoc*pow(max(0.,1.-r),1.5); gl_FragColor=vec4(uKol,a);\n#include <colorspace_fragment>\n}" }));
-    cien.rotation.x = -PI56 / 2;
+    cien.rotation.x = -PI57 / 2;
     cien.position.y = 0.012;
     cien.renderOrder = 0;
     cien.visible = opcje.cien !== false;
@@ -64559,8 +65123,8 @@ ${GL_KON}
     };
     const RUCHY = ["stoi", "idzie", "biegnie", "przysiad", "wgore", "szczyt", "spada", "laduje", "slizg", "ciasno", "plywa", "unosi", "nurkuje", "siedzi"], P2 = Object.fromEntries(RUCHY.map((r) => [r, zero(poza())])), w = Object.fromEntries(RUCHY.map((r) => [r, 0]));
     w.stoi = 1;
-    const X = zero(poza()), G3 = zero(poza());
-    const e1 = new T.Euler(), q1 = Q(), q2 = Q(), q3 = Q(), v1 = V32(), v2 = V32(), v34 = V32(), v4 = V32(), m1 = new T.Matrix4(), m2 = new T.Matrix4();
+    const X = zero(poza()), G4 = zero(poza());
+    const e1 = new T.Euler(), q1 = Q2(), q2 = Q2(), q3 = Q2(), v1 = V32(), v2 = V32(), v34 = V32(), v4 = V32(), m1 = new T.Matrix4(), m2 = new T.Matrix4();
     const stopaZa = (p, s, x, y, z, r) => {
       q1.setFromEuler(e1.set(p.brx, p.bry, p.brz, "YXZ"));
       v1.set(x, y, z).applyQuaternion(q1);
@@ -64580,8 +65144,8 @@ ${GL_KON}
       } else {
         const u = (f2 - d) / (1 - d), e2 = u * u * (3 - 2 * u);
         p[k + "z"] = A - 2 * A * e2;
-        p[k + "y"] = H2 * sin70(PI56 * Math.pow(u, 0.85));
-        p[k + "r"] = -(0.55 + (0.85 + 0.5 * bieg) * sin70(PI56 * min65(1, u * 1.25)) * (1 - u)) * (1 - gl2(0.55, 0.95, u)) + 0.32 * gl2(0.6, 1, u);
+        p[k + "y"] = H2 * sin71(PI57 * Math.pow(u, 0.85));
+        p[k + "r"] = -(0.55 + (0.85 + 0.5 * bieg) * sin71(PI57 * min66(1, u * 1.25)) * (1 - u)) * (1 - gl2(0.55, 0.95, u)) + 0.32 * gl2(0.6, 1, u);
       }
     };
     const st3 = { t: 0, faza: 0, v: 0, ruch: 0, bieg: 0, skret: 0, odRuchu: 0, odGestu: 0, nastGest: 4.5, gest: null, gt: 0, sen: 0, wys: 0, vy: 0, lot: 0, faza_sk: "", tsk: 0, moc: 1, kolejka: 0, bufor: 0, odLad: 9, silaLad: 0, wPow: false, tPow: 0, poprzSkok: false, mokre: 0, bylPlyn: false, trzep: 0, trzepT: -1, radoscT: -1, zdziwT: -1, popRad: false, popZdz: false, mruga: 0, nastMrug: 2, sq: 1, sqv: 0, poch: 0, pochv: 0, plywFaza: 0, ciasno: 0, hop: 0, odSlizgu: 0, wiatr: 0, resztaDt: 0, obrDod: 0, gvy: 0, grunt: 1 };
@@ -64592,7 +65156,7 @@ ${GL_KON}
       let p;
       {
         p = zero(P2.stoi);
-        const b = sin70(t * TAU2 * 0.36), b2 = sin70(t * TAU2 * 0.36 - 0.7), prz = gl2(-0.35, 0.35, szum2(t * 0.8, 3)) * 2 - 1;
+        const b = sin71(t * TAU2 * 0.36), b2 = sin71(t * TAU2 * 0.36 - 0.7), prz = gl2(-0.35, 0.35, szum2(t * 0.8, 3)) * 2 - 1;
         p.s = 0.016 * b;
         p.krx = 0.02 * b;
         p.gy = 6e-3 * b2;
@@ -64603,18 +65167,18 @@ ${GL_KON}
         p.grz = 0.035 * prz + 0.03 * szum2(t, 1);
         p.lb = 0.42 + 0.05 * b;
         p.pb = 0.42 + 0.05 * b;
-        p.oy2 = 0.35 * sin70(t * 1.5) * (0.6 + 0.4 * szum2(t * 0.5, 7));
+        p.oy2 = 0.35 * sin71(t * 1.5) * (0.6 + 0.4 * szum2(t * 0.5, 7));
         p.op = 0.05 * b;
         p.pl = p.ll = 0.5;
       }
-      const f2 = st3.faza, c1 = cos68(TAU2 * f2), s1 = sin70(TAU2 * f2), pol = 2 * f2 % 1, drep = gl2(0.02, 0.2, st3.ruch);
+      const f2 = st3.faza, c1 = cos69(TAU2 * f2), s1 = sin71(TAU2 * f2), pol = 2 * f2 % 1, drep = gl2(0.02, 0.2, st3.ruch);
       {
         p = zero(P2.idzie);
         const A = 0.105 * drep, H2 = 0.062;
         stopa(p, "sl", f2, 0.52, A, H2, 0);
         stopa(p, "sp", f2 + 0.5, 0.52, A, H2, 0);
-        p.by = -0.012 + 0.032 * (0.5 - 0.5 * cos68(TAU2 * Math.pow(pol, 0.85)));
-        p.s = -0.045 * cos68(TAU2 * (pol - 0.13));
+        p.by = -0.012 + 0.032 * (0.5 - 0.5 * cos69(TAU2 * Math.pow(pol, 0.85)));
+        p.s = -0.045 * cos69(TAU2 * (pol - 0.13));
         p.bx = -0.021 * s1;
         p.brz = 0.095 * s1;
         p.bry = -0.12 * c1;
@@ -64622,24 +65186,24 @@ ${GL_KON}
         p.kry = 0.21 * c1;
         p.krz = -0.05 * s1;
         p.krx = -0.03;
-        p.grz = -0.1 * sin70(TAU2 * f2 - 0.5);
+        p.grz = -0.1 * sin71(TAU2 * f2 - 0.5);
         p.gry = -0.06 * c1;
-        p.grx = 0.09 + 0.035 * cos68(TAU2 * (pol - 0.25));
-        p.gy = 6e-3 * cos68(TAU2 * (pol - 0.4));
+        p.grx = 0.09 + 0.035 * cos69(TAU2 * (pol - 0.25));
+        p.gy = 6e-3 * cos69(TAU2 * (pol - 0.4));
         p.la = 0.2 - 0.62 * c1;
         p.pa = 0.2 + 0.62 * c1;
         p.lb = p.pb = 0.5;
         p.ll = p.pl = 0.6;
-        p.oy2 = 0.36 * sin70(TAU2 * f2 - 0.6);
-        p.op = 0.12 + 0.08 * cos68(TAU2 * pol);
+        p.oy2 = 0.36 * sin71(TAU2 * f2 - 0.6);
+        p.op = 0.12 + 0.08 * cos69(TAU2 * pol);
         p.us = 0.75;
       }
       {
         p = zero(P2.biegnie);
         stopa(p, "sl", f2, 0.36, 0.15, 0.13, 1);
         stopa(p, "sp", f2 + 0.5, 0.36, 0.15, 0.13, 1);
-        p.by = -0.022 + 0.098 * (0.5 - 0.5 * cos68(TAU2 * Math.pow(pol, 0.8)));
-        p.s = -0.105 * cos68(TAU2 * (pol - 0.14));
+        p.by = -0.022 + 0.098 * (0.5 - 0.5 * cos69(TAU2 * Math.pow(pol, 0.8)));
+        p.s = -0.105 * cos69(TAU2 * (pol - 0.14));
         p.bx = -0.014 * s1;
         p.brz = 0.07 * s1;
         p.bry = -0.2 * c1;
@@ -64647,15 +65211,15 @@ ${GL_KON}
         p.kry = 0.34 * c1;
         p.krx = -0.09;
         p.krz = -0.04 * s1;
-        p.grz = -0.07 * sin70(TAU2 * f2 - 0.6);
+        p.grz = -0.07 * sin71(TAU2 * f2 - 0.6);
         p.gry = -0.12 * c1;
-        p.grx = 0.36 + 0.07 * cos68(TAU2 * (pol - 0.3));
-        p.gy = 0.012 * cos68(TAU2 * (pol - 0.45));
+        p.grx = 0.36 + 0.07 * cos69(TAU2 * (pol - 0.3));
+        p.gy = 0.012 * cos69(TAU2 * (pol - 0.45));
         p.la = 0.15 - 1.15 * c1;
         p.pa = 0.15 + 1.15 * c1;
         p.lb = p.pb = 0.62;
         p.ll = p.pl = 1.05;
-        p.oy2 = 0.3 * sin70(TAU2 * f2 - 0.7);
+        p.oy2 = 0.3 * sin71(TAU2 * f2 - 0.7);
         p.op = 0.3;
         p.oc = -0.25;
         p.uo = 0.35;
@@ -64705,7 +65269,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.szczyt);
-        const m = sin70(t * 9) * 0.12;
+        const m = sin71(t * 9) * 0.12;
         p.s = 0;
         p.brx = 0.03;
         p.grx = 0.05;
@@ -64723,7 +65287,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.spada);
-        const m = sin70(t * 21) * 0.22 * gl2(0.5, 1.2, st3.tPow);
+        const m = sin71(t * 21) * 0.22 * gl2(0.5, 1.2, st3.tPow);
         p.s = 0.075;
         p.brx = 0.05;
         p.grx = -0.2;
@@ -64732,7 +65296,7 @@ ${GL_KON}
         p.pa -= m;
         p.lb = p.pb = 0.95;
         p.ll = p.pl = 0.15;
-        const k = sin70(t * 17) * 0.05 * gl2(0.5, 1.2, st3.tPow);
+        const k = sin71(t * 17) * 0.05 * gl2(0.5, 1.2, st3.tPow);
         stopaZa(p, -1, -0.11, -0.232, -0.045 + k, 0.16);
         stopaZa(p, 1, 0.11, -0.232, -0.045 - k, 0.16);
         p.op = 0.75;
@@ -64762,7 +65326,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.slizg);
-        const d = szum2(t * 9, 2) * 0.012, k = sin70(t * 11);
+        const d = szum2(t * 9, 2) * 0.012, k = sin71(t * 11);
         p.by = -0.165 + d;
         p.brx = 0.42 + 0.05 * szum2(t * 3, 4);
         p.brz = -0.22 * st3.skret + 0.04 * szum2(t * 5, 5);
@@ -64787,14 +65351,14 @@ ${GL_KON}
       }
       {
         p = zero(P2.ciasno);
-        const q = t * TAU2 * 1.5, m = 0.35 + 0.65 * gl2(0, 0.2, st3.ruch), a = sin70(q) * m, b = cos68(q) * m;
+        const q = t * TAU2 * 1.5, m = 0.35 + 0.65 * gl2(0, 0.2, st3.ruch), a = sin71(q) * m, b = cos69(q) * m;
         stopa(p, "sl", f2, 0.6, 0.05 * drep, 0.03, 0);
         stopa(p, "sp", f2 + 0.5, 0.6, 0.05 * drep, 0.03, 0);
         p.slx = 0.045;
         p.spx = -0.045;
         p.sx = -0.38;
         p.sz = 0.16;
-        p.s = -0.1 + 0.04 * sin70(q * 2);
+        p.s = -0.1 + 0.04 * sin71(q * 2);
         p.brx = -0.32;
         p.bry = 0.2 * a;
         p.brz = 0.1 * b;
@@ -64803,7 +65367,7 @@ ${GL_KON}
         p.grx = 0.24;
         p.gry = 0.18 * a;
         p.grz = 0.14 * b;
-        p.bz = 0.02 * sin70(q * 2);
+        p.bz = 0.02 * sin71(q * 2);
         p.la = 1.75 + 0.5 * a;
         p.pa = 1.75 - 0.5 * a;
         p.lb = p.pb = 0.12;
@@ -64812,7 +65376,7 @@ ${GL_KON}
         p.ul = p.up = -0.35;
         p.op = -0.2;
         p.oy2 = 0.5 * a;
-        const zerk = gl2(0.55, 0.9, sin70(q * 0.5));
+        const zerk = gl2(0.55, 0.9, sin71(q * 0.5));
         p.lg = mix(0.97, 0.1, zerk);
         p.ld = mix(0.75, 0.2, zerk);
         p.us = 0.3;
@@ -64821,15 +65385,15 @@ ${GL_KON}
       const pf = st3.plywFaza;
       {
         p = zero(P2.plywa);
-        const b = sin70(TAU2 * pf), c = cos68(TAU2 * pf);
-        p.by = 0.1 + 0.014 * sin70(TAU2 * pf * 2);
+        const b = sin71(TAU2 * pf), c = cos69(TAU2 * pf);
+        p.by = 0.1 + 0.014 * sin71(TAU2 * pf * 2);
         p.bz = 0.1;
-        p.brx = -1.02 + 0.04 * sin70(TAU2 * pf * 2);
+        p.brx = -1.02 + 0.04 * sin71(TAU2 * pf * 2);
         p.brz = 0.1 * b;
         p.bry = 0.06 * c;
         p.krx = 0.18;
         p.krz = -0.08 * b;
-        p.grx = 0.86 + 0.05 * cos68(TAU2 * pf * 2);
+        p.grx = 0.86 + 0.05 * cos69(TAU2 * pf * 2);
         p.grz = -0.05 * b;
         p.gy = 0.02;
         p.la = 1.75 + 0.75 * b;
@@ -64838,10 +65402,10 @@ ${GL_KON}
         p.pl = 0.55 + 0.65 * c;
         p.lb = p.pb = 0.28;
         const k = 2 * TAU2 * pf;
-        stopaZa(p, -1, -0.09, -0.235, 0.03 + 0.085 * sin70(k), -0.85 + 0.5 * cos68(k));
-        stopaZa(p, 1, 0.09, -0.235, 0.03 - 0.085 * sin70(k), -0.85 - 0.5 * cos68(k));
+        stopaZa(p, -1, -0.09, -0.235, 0.03 + 0.085 * sin71(k), -0.85 + 0.5 * cos69(k));
+        stopaZa(p, 1, 0.09, -0.235, 0.03 - 0.085 * sin71(k), -0.85 - 0.5 * cos69(k));
         p.op = -0.55;
-        p.oy2 = 0.5 * sin70(TAU2 * pf - 0.5);
+        p.oy2 = 0.5 * sin71(TAU2 * pf - 0.5);
         p.oc = -0.1;
         p.us = 0.75;
         p.lg = 0.04;
@@ -64849,40 +65413,40 @@ ${GL_KON}
       }
       {
         p = zero(P2.unosi);
-        const q = t * TAU2 * 0.95, b = sin70(q);
-        p.by = 0.03 + 0.016 * sin70(t * TAU2 * 0.5);
+        const q = t * TAU2 * 0.95, b = sin71(q);
+        p.by = 0.03 + 0.016 * sin71(t * TAU2 * 0.5);
         p.brx = -0.16 + 0.03 * b;
         p.brz = 0.04 * szum2(t * 1.5, 8);
         p.grx = 0.18;
-        p.la = 0.95 + 0.25 * sin70(q);
-        p.pa = 0.95 + 0.25 * sin70(q + PI56 * 0.9);
-        p.lb = 1 + 0.32 * cos68(q);
-        p.pb = 1 + 0.32 * cos68(q + PI56 * 0.9);
+        p.la = 0.95 + 0.25 * sin71(q);
+        p.pa = 0.95 + 0.25 * sin71(q + PI57 * 0.9);
+        p.lb = 1 + 0.32 * cos69(q);
+        p.pb = 1 + 0.32 * cos69(q + PI57 * 0.9);
         p.ll = p.pl = 0.35;
         stopaZa(p, -1, -0.1, -0.215, 0.06 * b, -0.35 + 0.3 * b);
         stopaZa(p, 1, 0.1, -0.215, -0.06 * b, -0.35 - 0.3 * b);
         p.op = 0.25;
-        p.oy2 = 0.4 * sin70(t * 1.9);
+        p.oy2 = 0.4 * sin71(t * 1.9);
         p.gr = 0.15;
       }
       {
         p = zero(P2.nurkuje);
         const f22 = pf * 0.62 % 1, k = TAU2 * pf * 0.62, od2 = gl2(0, 0.4, f22), wr = gl2(0.45, 0.95, f22), z = od2 * (1 - wr);
-        p.by = 0.09 + 0.02 * sin70(k);
+        p.by = 0.09 + 0.02 * sin71(k);
         p.bz = 0.12;
-        p.brx = -1.42 + 0.13 * sin70(k + 0.5);
-        p.krx = 0.12 + 0.1 * sin70(k + 1.4);
-        p.grx = 0.98 - 0.1 * sin70(k + 1.9);
+        p.brx = -1.42 + 0.13 * sin71(k + 0.5);
+        p.krx = 0.12 + 0.1 * sin71(k + 1.4);
+        p.grx = 0.98 - 0.1 * sin71(k + 1.9);
         p.brz = 0.05 * szum2(t, 6);
-        p.s = 0.04 + 0.05 * sin70(k + 0.9);
+        p.s = 0.04 + 0.05 * sin71(k + 0.9);
         p.la = p.pa = mix(2.75, 0.55, z);
-        p.lb = p.pb = 0.22 + 1.05 * sin70(PI56 * z);
+        p.lb = p.pb = 0.22 + 1.05 * sin71(PI57 * z);
         p.ll = p.pl = 0.1;
-        const kop = sin70(k - 0.7);
-        stopaZa(p, -1, -0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos68(k - 0.7));
-        stopaZa(p, 1, 0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos68(k - 0.7));
+        const kop = sin71(k - 0.7);
+        stopaZa(p, -1, -0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos69(k - 0.7));
+        stopaZa(p, 1, 0.07, -0.258, 0.05 + 0.09 * kop, -1.05 + 0.4 * cos69(k - 0.7));
         p.op = -1.45;
-        p.oc = -0.25 + 0.3 * sin70(k - 1.2);
+        p.oc = -0.25 + 0.3 * sin71(k - 1.2);
         p.uo = 0.5;
         p.us = 0.35;
         p.lg = 0;
@@ -64891,7 +65455,7 @@ ${GL_KON}
       }
       {
         p = zero(P2.siedzi);
-        const o = sin70(t * TAU2 * 0.2), sn = st3.sen;
+        const o = sin71(t * TAU2 * 0.2), sn = st3.sen;
         p.by = -0.155;
         p.brx = 0.1 - 0.16 * sn;
         p.krx = -0.05 - 0.14 * sn + 0.02 * o;
@@ -64920,7 +65484,7 @@ ${GL_KON}
         p[z > 0 ? "ul" : "up"] += 0.35 * e2;
       }],
       drapie: [2.4, (p, u, e2) => {
-        const d = sin70(u * 2.4 * TAU2 * 6.5) * gl2(0.18, 0.28, u) * gl2(0.92, 0.8, u);
+        const d = sin71(u * 2.4 * TAU2 * 6.5) * gl2(0.18, 0.28, u) * gl2(0.92, 0.8, u);
         p.pa = mix(p.pa, 2.75 + 0.14 * d, e2);
         p.pb = mix(p.pb, 1.05, e2);
         p.pl = mix(p.pl, 0.25 + 0.4 * d, e2);
@@ -64937,7 +65501,7 @@ ${GL_KON}
         p.grx -= 0.16 * e2;
         p.kry += 0.38 * z * e2;
         p.bry += 0.16 * z * e2;
-        p.oy2 += (0.45 * z + 0.65 * sin70(u * 2.8 * TAU2 * 2.6) * gl2(0.25, 0.35, u)) * e2;
+        p.oy2 += (0.45 * z + 0.65 * sin71(u * 2.8 * TAU2 * 2.6) * gl2(0.25, 0.35, u)) * e2;
         p.op += 0.4 * e2;
         p.ey -= 0.5 * e2;
         p.ex -= 0.6 * z * e2;
@@ -64947,8 +65511,8 @@ ${GL_KON}
         const n = gl2(0.05, 0.45, u) * gl2(0.95, 0.66, u);
         p.la = mix(p.la, 2.95, n);
         p.pa = mix(p.pa, 2.95, n);
-        p.lb = mix(p.lb, 0.5 + 0.12 * sin70(u * 40) * n, n);
-        p.pb = mix(p.pb, 0.5 - 0.12 * sin70(u * 40) * n, n);
+        p.lb = mix(p.lb, 0.5 + 0.12 * sin71(u * 40) * n, n);
+        p.pb = mix(p.pb, 0.5 - 0.12 * sin71(u * 40) * n, n);
         p.ll = mix(p.ll, 0.05, n);
         p.pl = mix(p.pl, 0.05, n);
         p.s += 0.13 * n;
@@ -64968,23 +65532,23 @@ ${GL_KON}
         p.up += 0.15 * n;
       }],
       kolysze: [3.4, (p, u, e2) => {
-        const k = u * 3.4 * TAU2 * 0.9, a = sin70(k);
+        const k = u * 3.4 * TAU2 * 0.9, a = sin71(k);
         p.brx += 0.1 * a * e2;
         p.bz += -0.022 * a * e2;
         p.slr += (a > 0 ? 0.22 * a : 0.3 * a) * e2;
         p.spr += (a > 0 ? 0.22 * a : 0.3 * a) * e2;
-        p.by += 0.012 * abs66(a) * e2;
+        p.by += 0.012 * abs67(a) * e2;
         p.la = mix(p.la, -0.55, e2);
         p.pa = mix(p.pa, -0.55, e2);
         p.lb = mix(p.lb, 0.1, e2);
         p.pb = mix(p.pb, 0.1, e2);
-        p.grz += 0.17 * sin70(k * 0.5) * e2;
+        p.grz += 0.17 * sin71(k * 0.5) * e2;
         p.grx -= 0.08 * a * e2;
-        p.oy2 += 0.5 * sin70(k) * e2;
+        p.oy2 += 0.5 * sin71(k) * e2;
         p.us = mix(p.us, 1, e2);
       }],
       macha: [4, (p, u, e2) => {
-        const o = gl2(0, 0.17, u) * gl2(1, 0.83, u), n = gl2(0.17, 0.27, u) * gl2(0.86, 0.74, u), ma = sin70(u * 4 * TAU2 * 2.6), dr = sin70(PI56 * og(u / 0.17)) + sin70(PI56 * og((1 - u) / 0.17));
+        const o = gl2(0, 0.17, u) * gl2(1, 0.83, u), n = gl2(0.17, 0.27, u) * gl2(0.86, 0.74, u), ma = sin71(u * 4 * TAU2 * 2.6), dr = sin71(PI57 * og(u / 0.17)) + sin71(PI57 * og((1 - u) / 0.17));
         p.ow += 2.62 * o;
         p.by += 0.045 * dr;
         p.s += 0.05 * dr;
@@ -65001,11 +65565,11 @@ ${GL_KON}
         p.ld = mix(p.ld, 0.42, n);
         p.ot = mix(p.ot, 0.55, n);
         p.us = mix(p.us, 1, o);
-        p.oy2 += 0.7 * sin70(u * 4 * TAU2 * 2.4) * n;
+        p.oy2 += 0.7 * sin71(u * 4 * TAU2 * 2.4) * n;
         p.grx += 0.14 * o;
       }],
       chusta: [2.4, (p, u, e2) => {
-        const d = sin70(u * 2.4 * TAU2 * 2.4) * gl2(0.2, 0.3, u) * gl2(0.9, 0.8, u);
+        const d = sin71(u * 2.4 * TAU2 * 2.4) * gl2(0.2, 0.3, u) * gl2(0.9, 0.8, u);
         p.la = mix(p.la, 1.55 + 0.1 * d, e2);
         p.pa = mix(p.pa, 1.55 - 0.1 * d, e2);
         p.lb = mix(p.lb, -0.25, e2);
@@ -65019,7 +65583,7 @@ ${GL_KON}
         p.us = mix(p.us, 0.9, e2);
       }],
       hopki: [1.5, (p, u, e2) => {
-        const a = abs66(sin70(u * PI56 * 3)) * gl2(0, 0.05, u) * gl2(1, 0.95, u);
+        const a = abs67(sin71(u * PI57 * 3)) * gl2(0, 0.05, u) * gl2(1, 0.95, u);
         p.oy += 0.085 * a;
         p.s += (a - 0.45) * 0.15 * e2;
         p.la = mix(p.la, 1.1, e2);
@@ -65028,14 +65592,14 @@ ${GL_KON}
         p.pb = mix(p.pb, 0.7, e2);
         p.ll = mix(p.ll, 0.8, e2);
         p.pl = mix(p.pl, 0.8, e2);
-        p.grz += 0.09 * sin70(u * PI56 * 6) * e2;
+        p.grz += 0.09 * sin71(u * PI57 * 6) * e2;
         p.slr -= 0.4 * a;
         p.spr -= 0.4 * a;
         p.us = mix(p.us, 1, e2);
         p.ot = mix(p.ot, 0.35, e2);
       }],
       uszko: [3, (p, u, e2) => {
-        const k = u * 3 * TAU2 * 1.05, d = 0.5 + 0.5 * sin70(k);
+        const k = u * 3 * TAU2 * 1.05, d = 0.5 + 0.5 * sin71(k);
         p.pa = mix(p.pa, 2.25 - 0.6 * d, e2);
         p.pb = mix(p.pb, 0.62, e2);
         p.pl = mix(p.pl, 0.55, e2);
@@ -65053,27 +65617,27 @@ ${GL_KON}
         p.up += -0.12 * d * e2;
       }]
     }, KOLEJ = ["przechyl", "ogonek", "uszko", "kolysze", "macha", "drapie", "przeciaga", "chusta", "hopki"];
-    let nrGestu = Math.floor(los() * 3);
+    let nrGestu = Math.floor(los2() * 3);
     const L4 = [];
     for (const s of [-1, 1]) L4.push(new Lancuch(T, { nazwa: "ucho", s, kosc: s < 0 ? K.uchL : K.uchP, n: 4, P0: V32(s * SP.ucho[0], SP.ucho[1], SP.ucho[2]), D: [s * SP.uchD[0], SP.uchD[1], 0], dl: SP.uchL, rodzic: K.glow, k: [980, 330, 200, 150], gn: [0.85, 0.6, 0.55, 0.55], tlum: 7, ciag: 0.38, graw: 15, wiatr: 5.2, prom: 0.052, zgl: true, ztu: true }));
     L4.push(new Lancuch(T, { nazwa: "ogon", s: 0, kosc: K.ogon, n: 4, P0: V32(...SP.ogon), D: SP.ogD, dl: SP.ogL, rodzic: K.mied, k: [620, 330, 210, 150], gn: [0.6, 0.55, 0.55, 0.55], tlum: 6, ciag: 0.3, graw: 3, wiatr: 1.6, prom: 0.06, ztu: false }));
     for (const s of [-1, 1]) L4.push(new Lancuch(T, { nazwa: "chusta", s, kosc: s < 0 ? K.chuL : K.chuP, n: 3, P0: V32(...SP.wezel), D: norm([s * SP.chuD[0], SP.chuD[1], SP.chuD[2]]), dl: SP.chuL, rodzic: K.klat, k: [150, 70, 45], gn: [1.3, 0.9, 0.9], tlum: 5.5, ciag: 0.15, graw: 9, wiatr: 6.5, prom: 0.055, ztu: true }));
     L4.push(new Lancuch(T, { nazwa: "czub", s: 0, kosc: K.czub, n: 2, P0: V32(...SP.czub), D: SP.czD, dl: SP.czL, rodzic: K.glow, k: [900, 520], gn: [0.7, 0.7], tlum: 7, ciag: 0, graw: 4, wiatr: 3, prom: 0 }));
-    const MK = Array.from({ length: NB }, () => new T.Matrix4()), QK = Array.from({ length: NB }, () => Q()), odwG = new T.Matrix4(), odwT = new T.Matrix4(), OSZ = V32(0, 0, 1), OSX = V32(1, 0, 0), OSY = V32(0, 1, 0);
+    const MK = Array.from({ length: NB }, () => new T.Matrix4()), QK = Array.from({ length: NB }, () => Q2()), odwG = new T.Matrix4(), odwT = new T.Matrix4(), OSZ = V32(0, 0, 1), OSX = V32(1, 0, 0), OSY = V32(0, 1, 0);
     const elipsy = [{ c: V32(...GC), r: V32(GR5[0], GR5[1], GR5[2]) }, { c: V32(TC[0], TC[1], TC[2]), r: V32(TR2[0] + 0.012, TR2[1], TR2[2] + 0.012) }];
     const wypchnij = (x, odw, M3, el, pr) => {
       v34.copy(x).applyMatrix4(odw).sub(el.c);
-      const a = el.r.x + pr, b = el.r.y + pr, c = el.r.z + pr, q = sqrt47((v34.x / a) ** 2 + (v34.y / b) ** 2 + (v34.z / c) ** 2);
+      const a = el.r.x + pr, b = el.r.y + pr, c = el.r.z + pr, q = sqrt48((v34.x / a) ** 2 + (v34.y / b) ** 2 + (v34.z / c) ** 2);
       if (q >= 1 || q < 1e-4) return false;
       v34.multiplyScalar(1 / q).add(el.c).applyMatrix4(M3);
       x.copy(v34);
       return true;
     };
-    const sw = { nowy: true, p: V32(), q: Q(), v: V32(), a: V32(), om: 0, alfa: 0, sk: 1 }, wp = V32(), wq = Q(), ws = V32();
+    const sw = { nowy: true, p: V32(), q: Q2(), v: V32(), a: V32(), om: 0, alfa: 0, sk: 1 }, wp = V32(), wq = Q2(), ws = V32();
     function bezwladnosc(dt) {
       obj.updateWorldMatrix(true, false);
       obj.matrixWorld.decompose(wp, wq, ws);
-      const sk = abs66(ws.y) || 1;
+      const sk = abs67(ws.y) || 1;
       if (sw.nowy) {
         sw.p.copy(wp);
         sw.q.copy(wq);
@@ -65086,16 +65650,16 @@ ${GL_KON}
         v1.set(0, 0, 0);
         sw.v.set(0, 0, 0);
       }
-      v1.divideScalar(max70(dt, 1e-3) * sk).applyQuaternion(q1.copy(wq).invert());
+      v1.divideScalar(max71(dt, 1e-3) * sk).applyQuaternion(q1.copy(wq).invert());
       if (v1.lengthSq() < 4e-4) v1.set(0, st3.gvy, -st3.v);
-      v2.subVectors(v1, sw.v).divideScalar(max70(dt, 1e-3));
+      v2.subVectors(v1, sw.v).divideScalar(max71(dt, 1e-3));
       const l = v2.length();
       if (l > 45) v2.multiplyScalar(45 / l);
       sw.a.lerp(v2, wsp(dt, 0.03));
       sw.v.copy(v1);
       q2.copy(sw.q).invert().multiply(wq);
-      const om = 2 * Math.atan2(q2.y, q2.w), o22 = og((abs66(om) > PI56 ? om - TAU2 * Math.sign(om) : om) / max70(dt, 1e-3), -14, 14);
-      sw.alfa = mix(sw.alfa, og((o22 - sw.om) / max70(dt, 1e-3), -160, 160), wsp(dt, 0.03));
+      const om = 2 * Math.atan2(q2.y, q2.w), o22 = og((abs67(om) > PI57 ? om - TAU2 * Math.sign(om) : om) / max71(dt, 1e-3), -14, 14);
+      sw.alfa = mix(sw.alfa, og((o22 - sw.om) / max71(dt, 1e-3), -160, 160), wsp(dt, 0.03));
       sw.om = mix(sw.om, o22, wsp(dt, 0.05));
       sw.p.copy(wp);
       sw.q.copy(wq);
@@ -65115,20 +65679,20 @@ ${GL_KON}
           let kat3 = 0;
           const s = c.s;
           if (ucho) {
-            const g2 = s < 0 ? G3.ul : G3.up;
-            kat3 = [0.92 + 0.88 * g2, -0.55 + 0.45 * max70(0, g2) - 0.35 * max70(0, -g2), -0.55 + 0.48 * max70(0, g2), -0.22][i];
+            const g2 = s < 0 ? G4.ul : G4.up;
+            kat3 = [0.92 + 0.88 * g2, -0.55 + 0.45 * max71(0, g2) - 0.35 * max71(0, -g2), -0.55 + 0.48 * max71(0, g2), -0.22][i];
             q2.setFromAxisAngle(OSZ, kat3 * s);
             if (i === 0) {
-              q3.setFromAxisAngle(OSX, -0.75 * G3.uo + 0.05);
+              q3.setFromAxisAngle(OSX, -0.75 * G4.uo + 0.05);
               q2.premultiply(q3);
             }
             if (i === 1) {
-              q3.setFromAxisAngle(OSX, -0.35 * G3.uo);
+              q3.setFromAxisAngle(OSX, -0.35 * G4.uo);
               q2.premultiply(q3);
             }
           } else if (ogon2) {
-            q2.setFromAxisAngle(OSX, [-0.02 - 0.8 * G3.op, -0.22 - 0.35 * G3.op - 0.5 * G3.oc, -0.42 - 0.7 * G3.oc, -0.5 - 0.7 * G3.oc][i]);
-            q3.setFromAxisAngle(OSY, G3.oy2 * [0.55, 0.45, 0.4, 0.35][i]);
+            q2.setFromAxisAngle(OSX, [-0.02 - 0.8 * G4.op, -0.22 - 0.35 * G4.op - 0.5 * G4.oc, -0.42 - 0.7 * G4.oc, -0.5 - 0.7 * G4.oc][i]);
+            q3.setFromAxisAngle(OSY, G4.oy2 * [0.55, 0.45, 0.4, 0.35][i]);
             q2.premultiply(q3);
           } else if (ch) {
             q2.setFromAxisAngle(OSX, i === 0 ? -0.1 : 0.02);
@@ -65142,21 +65706,21 @@ ${GL_KON}
           }
           const k = c.k[i];
           v34.copy(v1).addScaledVector(v2, c.dl).sub(x).multiplyScalar(k);
-          let g = c.graw * (ucho ? G3.gr : ch ? woda ? 0.2 : 1 : 1), tl = c.tlum;
+          let g = c.graw * (ucho ? G4.gr : ch ? woda ? 0.2 : 1 : 1), tl = c.tlum;
           if (woda && !st3.nurk && x.y < 0.56 && (ucho || ch)) {
             g = -14 * og((0.56 - x.y) * 8);
             tl = 9;
           } else if (woda) tl = 8;
           v34.y -= g;
           v34.addScaledVector(sw.a, -0.55);
-          v34.z += st3.wiatr * c.wiatr * (1 + 0.45 * sin70(st3.t * 23 + i * 1.3 + c.s));
-          v34.y += st3.wiatr * c.wiatr * 0.35 * sin70(st3.t * 17 + i + c.s * 2);
+          v34.z += st3.wiatr * c.wiatr * (1 + 0.45 * sin71(st3.t * 23 + i * 1.3 + c.s));
+          v34.y += st3.wiatr * c.wiatr * 0.35 * sin71(st3.t * 17 + i + c.s * 2);
           if (st3.wPow) {
             v34.y -= og(st3.vyWid, -5, 5) * (ucho ? 3.4 : ch ? 4.2 : 0.8);
           }
           v34.x -= x.z * sw.alfa * 0.5;
           v34.z += x.x * sw.alfa * 0.5;
-          v.addScaledVector(v34, h).multiplyScalar(exp57(-tl * h));
+          v.addScaledVector(v34, h).multiplyScalar(exp58(-tl * h));
           x.addScaledVector(v, h);
           for (let it = 0; it < 2; it++) {
             v34.subVectors(x, v1);
@@ -65171,7 +65735,7 @@ ${GL_KON}
               if (c.ztu && wypchnij(x, odwT, MK[K.klat], elipsy[1], c.prom - 0.01)) v.multiplyScalar(0.92);
               if (x.y < 0.03) {
                 x.y = 0.03;
-                v.y = max70(0, v.y);
+                v.y = max71(0, v.y);
               }
             }
           }
@@ -65179,12 +65743,12 @@ ${GL_KON}
           if (vl > 14) v.multiplyScalar(14 / vl);
           v34.subVectors(x, v1).normalize();
           const kz = og(v34.dot(v2), -1, 1), gn = c.gn[i];
-          if (kz < cos68(gn)) {
+          if (kz < cos69(gn)) {
             v4.copy(v34).addScaledVector(v2, -kz);
             if (v4.lengthSq() < 1e-6) v4.set(1, 0, 0).addScaledVector(v2, -v2.x);
             v4.normalize();
             const zp = v.dot(v34);
-            v34.copy(v2).multiplyScalar(cos68(gn)).addScaledVector(v4, sin70(gn));
+            v34.copy(v2).multiplyScalar(cos69(gn)).addScaledVector(v4, sin71(gn));
             x.copy(v1).addScaledVector(v34, c.dl);
             v.multiplyScalar(0.9);
             void zp;
@@ -65203,10 +65767,10 @@ ${GL_KON}
       }
     }
     const JEDEN = V32(1, 1, 1);
-    const RAM = [-1, 1].map((s) => ({ s, S: V32(s * SP.bark[0], SP.bark[1], SP.bark[2]), D: V32(...norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]])) })), skala = V32(), WM = new T.Matrix4(), qO = Q();
-    const kierLapki = (a, b, s, o) => o.set(s * sin70(b), -cos68(b) * cos68(a), -cos68(b) * sin70(a));
+    const RAM = [-1, 1].map((s) => ({ s, S: V32(s * SP.bark[0], SP.bark[1], SP.bark[2]), D: V32(...norm([s * SP.ramD[0], SP.ramD[1], SP.ramD[2]])) })), skala = V32(), WM = new T.Matrix4(), qO = Q2();
+    const kierLapki = (a, b, s, o) => o.set(s * sin71(b), -cos69(b) * cos69(a), -cos69(b) * sin71(a));
     function ustawKosci(g, sq) {
-      const sy = og(1 + g.s + (sq - 1), 0.5, 1.45), sb = 1 / sqrt47(sy);
+      const sy = og(1 + g.s + (sq - 1), 0.5, 1.45), sb = 1 / sqrt48(sy);
       skala.set(sb * (1 + g.sx), sy, sb * (1 + g.sz));
       qO.setFromAxisAngle(OSY, g.ow + st3.obrDod);
       const air = (1 - st3.grunt) * (1 - sy) * 0.42;
@@ -65269,16 +65833,16 @@ ${GL_KON}
           f2.p.copy(v1);
           f2.n = false;
         }
-        v2.subVectors(v1, f2.p).divideScalar(max70(dt, 1e-3));
+        v2.subVectors(v1, f2.p).divideScalar(max71(dt, 1e-3));
         f2.p.copy(v1);
         v2.x = og(v2.x, -9, 9);
         v2.y = og(v2.y, -9, 9);
         v2.z = og(v2.z, -9, 9);
-        v34.subVectors(v2, f2.v).multiplyScalar(0.5 / max70(dt, 1e-3));
+        v34.subVectors(v2, f2.v).multiplyScalar(0.5 / max71(dt, 1e-3));
         f2.v.copy(v2);
-        const n = max70(1, Math.ceil(dt / 0.012)), h = dt / n;
+        const n = max71(1, Math.ceil(dt / 0.012)), h = dt / n;
         for (let j = 0; j < n; j++) {
-          f2.u.addScaledVector(f2.x, -k * h).addScaledVector(v34, -h).addScaledVector(sw.a, -0.3 * h).multiplyScalar(exp57(-c * h));
+          f2.u.addScaledVector(f2.x, -k * h).addScaledVector(v34, -h).addScaledVector(sw.a, -0.3 * h).multiplyScalar(exp58(-c * h));
           f2.u.z += st3.wiatr * 14 * h;
           f2.x.addScaledVector(f2.u, h);
         }
@@ -65315,14 +65879,14 @@ ${GL_KON}
       st3.bieg += (biegC - st3.bieg) * wsp(dt, 0.12);
       st3.skret += (skC - st3.skret) * wsp(dt, 0.11);
       st3.ciasno += (ciasno - st3.ciasno) * wsp(dt, ciasno > st3.ciasno ? 0.13 : 0.07);
-      const v = we.v != null ? abs66(we.v) : ruchC * mix(PRED.chod, PRED.bieg, st3.bieg), dv = v - st3.v;
+      const v = we.v != null ? abs67(we.v) : ruchC * mix(PRED.chod, PRED.bieg, st3.bieg), dv = v - st3.v;
       st3.v += dv * wsp(dt, 0.08);
       st3.wiatr = og(st3.v * 0.34 + (slizg ? 1.1 : 0), 0, 1.5) * (plyw ? 0.25 : 1);
       const graLiczy = we.wPowietrzu != null || we.vy != null, wLocie = we.wPowietrzu ?? !!(we.skok || we.spada);
       st3.sama = !graLiczy;
       const wcisk = !!we.skok && !st3.poprzSkok && !(graLiczy && we.wPowietrzu == null && wLocie);
       st3.poprzSkok = !!we.skok;
-      st3.bufor = max70(0, st3.bufor - dt);
+      st3.bufor = max71(0, st3.bufor - dt);
       st3.odLad += dt;
       if (wcisk && !plyw) {
         if (st3.wPow || st3.faza_sk) st3.bufor = 0.9;
@@ -65351,10 +65915,10 @@ ${GL_KON}
         }
         const d = we.vy ?? (st3.wPow ? st3.vyWid - SKOK2.g * dt : 0);
         st3.vyWid = d;
-        st3.wys = max70(0, +we.wys || 0);
+        st3.wys = max71(0, +we.wys || 0);
       } else if (!plyw) {
         if (st3.wys > 0 || st3.vy > 0) {
-          const g = SKOK2.g * (abs66(st3.vy) < 1.1 ? 0.72 : st3.vy < 0 ? 1.12 : 1);
+          const g = SKOK2.g * (abs67(st3.vy) < 1.1 ? 0.72 : st3.vy < 0 ? 1.12 : 1);
           st3.vy -= g * dt;
           st3.wys += st3.vy * dt;
           if (st3.wys <= 0) {
@@ -65364,10 +65928,10 @@ ${GL_KON}
           }
         }
         st3.wPow = st3.wys > 0 || !!we.spada;
-        st3.vyWid = st3.wys > 0 ? st3.vy : we.spada ? max70(-4.5, (st3.vyWid || 0) - 11 * dt) : 0;
+        st3.vyWid = st3.wys > 0 ? st3.vy : we.spada ? max71(-4.5, (st3.vyWid || 0) - 11 * dt) : 0;
       }
       if (plyw) {
-        if (st3.sama) st3.wys = st3.wys > 2e-3 ? st3.wys * exp57(-dt / 0.09) : 0;
+        if (st3.sama) st3.wys = st3.wys > 2e-3 ? st3.wys * exp58(-dt / 0.09) : 0;
         st3.vy = 0;
         st3.faza_sk = "";
         st3.kolejka = 0;
@@ -65375,17 +65939,17 @@ ${GL_KON}
       }
       if (st3.wPow) {
         st3.tPow = bylo ? st3.tPow + dt : 0;
-        st3.vyMin = min65(bylo ? st3.vyMin : 0, st3.vyWid);
+        st3.vyMin = min66(bylo ? st3.vyMin : 0, st3.vyWid);
       }
       if (bylo && !st3.wPow) {
         const si = og(-(st3.vyMin || 0) / 4.2, 0.25, 1.35);
         st3.vyMin = 0;
         if (!plyw) {
-          zd.laduj = min65(1, si);
+          zd.laduj = min66(1, si);
           st3.odLad = 0;
           st3.sila = si;
           st3.sqv -= 4.6 * si;
-          if (si > 0.6) st3.mruga = max70(st3.mruga, 0.85);
+          if (si > 0.6) st3.mruga = max71(st3.mruga, 0.85);
           if (st3.bufor > 0 && !st3.kolejka) {
             st3.kolejka = 2;
             st3.bufor = 0;
@@ -65393,14 +65957,14 @@ ${GL_KON}
           if (st3.kolejka > 0) zacznijSkok(true);
         }
       }
-      const drepcze = max70(0, abs66(st3.skret) - 0.12) * (1 - gl2(0.05, 0.25, st3.ruch)), dlk = (mix(0.47, 1.02, gl2(0.66, 2.5, st3.v)) + 0.19 * max70(0, st3.v - 2.5)) * (1 - 0.45 * st3.ciasno), cz = st3.v / dlk + drepcze * 1.7, f0 = st3.faza;
+      const drepcze = max71(0, abs67(st3.skret) - 0.12) * (1 - gl2(0.05, 0.25, st3.ruch)), dlk = (mix(0.47, 1.02, gl2(0.66, 2.5, st3.v)) + 0.19 * max71(0, st3.v - 2.5)) * (1 - 0.45 * st3.ciasno), cz = st3.v / dlk + drepcze * 1.7, f0 = st3.faza;
       st3.faza = (st3.faza + cz * dt) % 1;
       if (!st3.wPow && !plyw && !slizg && cz > 0.2) {
         if (st3.faza < f0) zd.krokL = true;
         if (f0 < 0.5 && st3.faza >= 0.5) zd.krokP = true;
       }
       st3.plywFaza += dt * mix(0.9, nurk ? 1.15 : 1.75, og(st3.ruch));
-      const aktywny = ruchC > 0.05 || wcisk || plyw || slizg || ciasno > 0.05 || st3.wPow || st3.faza_sk || abs66(skC) > 0.25 || we.radosc || we.zdziwienie || st3.trzepT >= 0;
+      const aktywny = ruchC > 0.05 || wcisk || plyw || slizg || ciasno > 0.05 || st3.wPow || st3.faza_sk || abs67(skC) > 0.25 || we.radosc || we.zdziwienie || st3.trzepT >= 0;
       if (aktywny && !we.spij) {
         if (st3.sen > 0.3) {
           st3.mruga = 1;
@@ -65408,7 +65972,7 @@ ${GL_KON}
         }
         st3.odRuchu = 0;
         st3.odGestu = 0;
-        st3.nastGest = 4 + 2 * los();
+        st3.nastGest = 4 + 2 * los2();
       } else {
         st3.odRuchu += dt;
         st3.odGestu += dt;
@@ -65427,10 +65991,10 @@ ${GL_KON}
         const y = st3.vyWid;
         cel.wgore = gl2(0.5, 2.1, y);
         cel.spada = gl2(-0.4, -2.4, y);
-        cel.szczyt = max70(0, 1 - cel.wgore - cel.spada);
+        cel.szczyt = max71(0, 1 - cel.wgore - cel.spada);
       } else if (slizg) cel.slizg = 1;
       else {
-        const idz = max70(gl2(0.02, 0.35, st3.ruch), gl2(0, 0.3, drepcze) * 0.8), b = we.v != null || PRED.chod > 1.6 ? max70(gl2(1.25, 2.2, st3.v), 0) : gl2(0.15, 0.9, st3.bieg);
+        const idz = max71(gl2(0.02, 0.35, st3.ruch), gl2(0, 0.3, drepcze) * 0.8), b = we.v != null || PRED.chod > 1.6 ? max71(gl2(1.25, 2.2, st3.v), 0) : gl2(0.15, 0.9, st3.bieg);
         cel.stoi = 1 - idz;
         cel.idzie = idz * (1 - b);
         cel.biegnie = idz * b;
@@ -65468,18 +66032,18 @@ ${GL_KON}
         for (const n of NAZWY4) X[n] += p[n] * a;
       }
       zd.stan = naj;
-      const spok = w.stoi / suma * (1 - st3.sen), pl = max70(spok, 0.35 * (w.idzie + w.unosi) / suma);
+      const spok = w.stoi / suma * (1 - st3.sen), pl = max71(spok, 0.35 * (w.idzie + w.unosi) / suma);
       if (we.patrzNa) {
         v1.copy(we.patrzNa).applyMatrix4(m1.copy(obj.matrixWorld).invert()).sub(v2.set(0, 0.7, 0));
         wz.cy = og(Math.atan2(-v1.x, -v1.z), -1.1, 1.1);
         wz.cp = og(Math.atan2(v1.y, Math.hypot(v1.x, v1.z)), -0.6, 0.7);
       } else if ((wz.nast -= dt) < 0) {
-        const du = los() < 0.35;
-        wz.nast = du ? 0.6 + los() * 1.2 : 1.4 + los() * 2.8;
+        const du = los2() < 0.35;
+        wz.nast = du ? 0.6 + los2() * 1.2 : 1.4 + los2() * 2.8;
         const c0 = wz.cy;
-        wz.cy = los() < 0.3 ? 0 : (los() * 2 - 1) * 0.85;
-        wz.cp = (los() * 2 - 1) * 0.22 + 0.04;
-        if (abs66(wz.cy - c0) > 0.6 && st3.mruga <= 0) st3.mruga = 1;
+        wz.cy = los2() < 0.3 ? 0 : (los2() * 2 - 1) * 0.85;
+        wz.cp = (los2() * 2 - 1) * 0.22 + 0.04;
+        if (abs67(wz.cy - c0) > 0.6 && st3.mruga <= 0) st3.mruga = 1;
       }
       {
         const k = we.patrzNa ? 1 : pl, cy = wz.cy * k, cp = wz.cp * k, om = 8.5, z = 0.85, n = 2, h = dt / n;
@@ -65497,8 +66061,8 @@ ${GL_KON}
         X.grz -= wz.y * 0.1;
         X.ex += -wz.ey;
         X.ey += wz.ep;
-        X.ul += 0.1 * max70(0, wz.y);
-        X.up += 0.1 * max70(0, -wz.y);
+        X.ul += 0.1 * max71(0, wz.y);
+        X.up += 0.1 * max71(0, -wz.y);
       }
       const zk = st3.skret * (0.35 + 0.65 * og(st3.v / PRED.bieg));
       X.gry -= 0.42 * st3.skret;
@@ -65551,21 +66115,21 @@ ${GL_KON}
       } else if (!senny && st3.odRuchu > 3 && st3.odGestu > st3.nastGest) {
         st3.gest = KOLEJ[nrGestu++ % KOLEJ.length];
         st3.gt = 0;
-        st3.gz = los() < 0.5 ? -1 : 1;
+        st3.gz = los2() < 0.5 ? -1 : 1;
         st3.gwyj = false;
         st3.gsila = 1;
         st3.odGestu = 0;
-        st3.nastGest = GESTY[st3.gest][0] + 2.2 + los() * 3;
+        st3.nastGest = GESTY[st3.gest][0] + 2.2 + los2() * 3;
       }
       if (st3.sen > 0.02) {
-        const sn = st3.sen, kiw = sen ? 0 : Math.pow(max70(0, sin70(st3.t * 1.35)), 3) - 0.5 * dzwon(st3.t * 1.35 / TAU2 % 1 - 0.47, 0.035);
+        const sn = st3.sen, kiw = sen ? 0 : Math.pow(max71(0, sin71(st3.t * 1.35)), 3) - 0.5 * dzwon(st3.t * 1.35 / TAU2 % 1 - 0.47, 0.035);
         X.grx -= 0.38 * kiw * sn;
-        X.lg = mix(X.lg, sen ? 1 : 0.62 + 0.36 * max70(0, kiw), gl2(0, 0.6, sn));
+        X.lg = mix(X.lg, sen ? 1 : 0.62 + 0.36 * max71(0, kiw), gl2(0, 0.6, sn));
         X.ld *= 1 - sn;
         X.us = mix(X.us, 0.75, sn);
         X.zr = mix(X.zr, 0.9, sn);
         if (sen) {
-          X.ot = max70(X.ot, 0.1 * (0.5 + 0.5 * sin70(st3.t * TAU2 * 0.2)) * gl2(0.8, 1, sn));
+          X.ot = max71(X.ot, 0.1 * (0.5 + 0.5 * sin71(st3.t * TAU2 * 0.2)) * gl2(0.8, 1, sn));
           X.ok = 0.6 * gl2(0.8, 1, sn);
         }
       }
@@ -65578,15 +66142,15 @@ ${GL_KON}
       st3.grunt += ((st3.wPow ? 0 : 1) - st3.grunt) * wsp(dt, 0.07);
       if (st3.radoscT >= 0) {
         st3.radoscT += dt;
-        const t = st3.radoscT, D = 1.85, e2 = gl2(0, 0.1, t) * gl2(D, D - 0.35, t), spk = 1 - og((w.idzie + w.biegnie + w.plywa + w.nurkuje + w.slizg + w.ciasno) / suma), par = (a, b) => {
+        const t = st3.radoscT, D2 = 1.85, e2 = gl2(0, 0.1, t) * gl2(D2, D2 - 0.35, t), spk = 1 - og((w.idzie + w.biegnie + w.plywa + w.nurkuje + w.slizg + w.ciasno) / suma), par = (a, b) => {
           const u = og((t - a) / (b - a));
           return 4 * u * (1 - u);
         }, h1 = par(0.16, 0.6), h2 = par(0.7, 1.2), wl = st3.grunt;
         X.oy += (0.24 * h1 + 0.36 * h2) * mix(0.35, 1, spk) * wl;
-        X.s += ((t < 0.16 ? -0.24 * sin70(PI56 * t / 0.16) : 0) + 0.1 * h1 + 0.14 * h2 - 0.17 * (dzwon(t - 0.65, 0.05) + dzwon(t - 1.25, 0.06))) * wl;
+        X.s += ((t < 0.16 ? -0.24 * sin71(PI57 * t / 0.16) : 0) + 0.1 * h1 + 0.14 * h2 - 0.17 * (dzwon(t - 0.65, 0.05) + dzwon(t - 1.25, 0.06))) * wl;
         st3.obrDod = -TAU2 * gl2(0.68, 1.22, t) * (spk > 0.6 || st3.radObr ? 1 : 0);
-        st3.radObr = st3.obrDod !== 0 && t < D - 0.05;
-        const ma = sin70(t * TAU2 * 4.2);
+        st3.radObr = st3.obrDod !== 0 && t < D2 - 0.05;
+        const ma = sin71(t * TAU2 * 4.2);
         X.la = mix(X.la, 2.7 + 0.22 * ma, e2);
         X.pa = mix(X.pa, 2.7 - 0.22 * ma, e2);
         X.lb = mix(X.lb, 0.62, e2);
@@ -65594,8 +66158,8 @@ ${GL_KON}
         X.ll = mix(X.ll, 0.12, e2);
         X.pl = mix(X.pl, 0.12, e2);
         X.grx += 0.16 * e2;
-        X.grz += 0.1 * sin70(t * TAU2 * 2.1) * e2;
-        X.oy2 += 0.95 * sin70(t * TAU2 * 3.6) * e2;
+        X.grz += 0.1 * sin71(t * TAU2 * 2.1) * e2;
+        X.oy2 += 0.95 * sin71(t * TAU2 * 3.6) * e2;
         X.op += 0.35 * e2;
         X.lg = mix(X.lg, 0.92, e2);
         X.ld = mix(X.ld, 1, e2);
@@ -65607,7 +66171,7 @@ ${GL_KON}
         X.pu += 0.18 * e2;
         X.ul += 0.12 * e2;
         X.up += 0.12 * e2;
-        if (t >= D) {
+        if (t >= D2) {
           st3.radoscT = -1;
           st3.obrDod = 0;
           st3.radObr = false;
@@ -65620,7 +66184,7 @@ ${GL_KON}
       st3.popZdz = !!we.zdziwienie;
       if (st3.zdziwT >= 0) {
         st3.zdziwT += dt;
-        const t = st3.zdziwT, D = 2, a = gl2(0, 0.07, t) * gl2(1, 0.62, t), c = gl2(0.62, 1, t) * gl2(D, D - 0.4, t), h = t < 0.3 ? 4 * (t / 0.3) * (1 - t / 0.3) : 0, dr = sin70(t * 55) * 0.02 * a;
+        const t = st3.zdziwT, D2 = 2, a = gl2(0, 0.07, t) * gl2(1, 0.62, t), c = gl2(0.62, 1, t) * gl2(D2, D2 - 0.4, t), h = t < 0.3 ? 4 * (t / 0.3) * (1 - t / 0.3) : 0, dr = sin71(t * 55) * 0.02 * a;
         X.oy += 0.1 * h * st3.grunt;
         X.s += 0.07 * a;
         X.brx += 0.13 * a - 0.17 * c;
@@ -65638,7 +66202,7 @@ ${GL_KON}
         X.la = mix(X.la, 1.5, c);
         X.lb = mix(X.lb, -0.1, c);
         X.ll = mix(X.ll, 1.25, c);
-        X.lg = mix(X.lg, -0.05, max70(a, c));
+        X.lg = mix(X.lg, -0.05, max71(a, c));
         X.zr = mix(X.zr, 0.66, a);
         X.zr = mix(X.zr, 1.2, c);
         X.ot = mix(X.ot, 0.62, a);
@@ -65646,7 +66210,7 @@ ${GL_KON}
         X.us = mix(X.us, 0.35, a);
         X.pu += 0.75 * a + 0.25 * c;
         X.op += 0.55 * a;
-        if (t >= D) st3.zdziwT = -1;
+        if (t >= D2) st3.zdziwT = -1;
       }
       if (plyw) {
         st3.mokre += (1 - st3.mokre) * wsp(dt, 0.25);
@@ -65664,7 +66228,7 @@ ${GL_KON}
       zd.otrzepuje = st3.trzepT >= 0;
       if (st3.trzepT >= 0) {
         st3.trzepT += dt;
-        const t = st3.trzepT, D = 1.75, e2 = gl2(0.12, 0.42, t) * gl2(1.42, 1.08, t), cz2 = TAU2 * 5.6, r = mix(1, 0.6, og(st3.ruch)), a = (i) => sin70(cz2 * (t - i * 0.028)) * e2 * r;
+        const t = st3.trzepT, D2 = 1.75, e2 = gl2(0.12, 0.42, t) * gl2(1.42, 1.08, t), cz2 = TAU2 * 5.6, r = mix(1, 0.6, og(st3.ruch)), a = (i) => sin71(cz2 * (t - i * 0.028)) * e2 * r;
         const prz = gl2(0, 0.16, t) * gl2(0.5, 0.2, t);
         X.s += -0.13 * prz - 0.05 * e2;
         X.brx -= 0.16 * (prz + e2) * r;
@@ -65677,47 +66241,47 @@ ${GL_KON}
         X.bry += 0.2 * a(3);
         X.bx += 0.014 * a(3);
         X.oy2 += 1.2 * a(4.4);
-        X.lg = mix(X.lg, 1, max70(e2, prz));
-        X.ld = mix(X.ld, 0.85, max70(e2, prz));
+        X.lg = mix(X.lg, 1, max71(e2, prz));
+        X.ld = mix(X.ld, 0.85, max71(e2, prz));
         X.us = mix(X.us, 0.25, e2);
         X.la += 0.45 * a(2);
         X.pa -= 0.45 * a(2);
         if (t > 0.3) st3.mokre += (0 - st3.mokre) * wsp(dt, 0.28);
-        X.pu += 0.42 * gl2(1.02, 1.28, t) * gl2(D + 0.5, 1.42, t);
+        X.pu += 0.42 * gl2(1.02, 1.28, t) * gl2(D2 + 0.5, 1.42, t);
         if (t > 1.3 && t - dt <= 1.3) st3.sqv += 1.9;
         if (e2 > 0.35 && J) {
-          const ile = los() < dt * 46 ? 2 : 0;
+          const ile = los2() < dt * 46 ? 2 : 0;
           for (let i = 0; i < ile; i++) {
-            const kt = los() * TAU2, yy = 0.3 + los() * 0.6;
-            v1.set(cos68(kt) * 0.26, yy, sin70(kt) * 0.24);
-            kropla(v1, [cos68(kt) * (1.4 + los() * 1.6), 0.8 + los() * 1.8, sin70(kt) * (1.4 + los() * 1.4)], 0.014 + los() * 0.02, 0.75);
+            const kt = los2() * TAU2, yy = 0.3 + los2() * 0.6;
+            v1.set(cos69(kt) * 0.26, yy, sin71(kt) * 0.24);
+            kropla(v1, [cos69(kt) * (1.4 + los2() * 1.6), 0.8 + los2() * 1.8, sin71(kt) * (1.4 + los2() * 1.4)], 0.014 + los2() * 0.02, 0.75);
           }
         }
-        if (t >= D + 0.5) st3.trzepT = -1;
+        if (t >= D2 + 0.5) st3.trzepT = -1;
       }
-      if (nurk && los() < dt * (2.2 + 3 * st3.ruch)) {
-        v1.set((los() - 0.5) * 0.06, 0.6, -0.31).applyMatrix4(MK[K.glow]);
-        kropla(v1, [(los() - 0.5) * 0.2, 0.9 + los() * 0.5, 0.2], 0.012 + los() * 0.018, 1.2);
+      if (nurk && los2() < dt * (2.2 + 3 * st3.ruch)) {
+        v1.set((los2() - 0.5) * 0.06, 0.6, -0.31).applyMatrix4(MK[K.glow]);
+        kropla(v1, [(los2() - 0.5) * 0.2, 0.9 + los2() * 0.5, 0.2], 0.012 + los2() * 0.018, 1.2);
       }
-      if (st3.wPow || st3.odLad < 0.5 || st3.zdziwT >= 0 && st3.zdziwT < 1.1) st3.nastMrug = max70(st3.nastMrug, 0.4);
+      if (st3.wPow || st3.odLad < 0.5 || st3.zdziwT >= 0 && st3.zdziwT < 1.1) st3.nastMrug = max71(st3.nastMrug, 0.4);
       if ((st3.nastMrug -= dt) < 0) {
         st3.mruga = 1;
-        st3.nastMrug = los() < 0.18 ? 0.28 : 2.2 + los() * 3.4;
+        st3.nastMrug = los2() < 0.18 ? 0.28 : 2.2 + los2() * 3.4;
       }
-      st3.mruga = max70(0, st3.mruga - dt / 0.17);
-      const mr = st3.mruga > 0 ? sin70(PI56 * og(st3.mruga)) : 0;
+      st3.mruga = max71(0, st3.mruga - dt / 0.17);
+      const mr = st3.mruga > 0 ? sin71(PI57 * og(st3.mruga)) : 0;
       const szyb = { lg: 0.02, ld: 0.04, ex: 0.02, ey: 0.02, oy: 8e-3, slx: 0.02, sly: 0.016, slz: 0.016, slr: 0.02, spx: 0.02, spy: 0.016, spz: 0.016, spr: 0.02, s: 0.022, gry: 0.026, grz: 0.026, kry: 0.026, bry: 0.026, by: 0.022, ow: 0.03 };
-      for (const n of NAZWY4) G3[n] += (X[n] - G3[n]) * wsp(dt, szyb[n] ?? 0.042);
+      for (const n of NAZWY4) G4[n] += (X[n] - G4[n]) * wsp(dt, szyb[n] ?? 0.042);
       {
-        const n = max70(1, Math.ceil(dt / 8e-3)), h = dt / n, om = TAU2 * 3.7, z = 0.27;
+        const n = max71(1, Math.ceil(dt / 8e-3)), h = dt / n, om = TAU2 * 3.7, z = 0.27;
         for (let i = 0; i < n; i++) {
           st3.sqv += (om * om * (1 - st3.sq) - 2 * z * om * st3.sqv) * h;
           st3.sq += st3.sqv * h;
         }
         st3.sq = og(st3.sq, 0.62, 1.32);
       }
-      ustawKosci(G3, st3.sq);
-      st3.resztaDt = min65(0.07, st3.resztaDt + dt);
+      ustawKosci(G4, st3.sq);
+      st3.resztaDt = min66(0.07, st3.resztaDt + dt);
       const H2 = 1 / 110;
       while (st3.resztaDt >= H2) {
         symuluj(H2, plyw);
@@ -65727,21 +66291,21 @@ ${GL_KON}
       for (let i = 0; i < NB; i++) MK[i].toArray(kosciGl, i * 16);
       U.uCzas.value = st3.t;
       {
-        const g = max70(G3.lg, mr), d = max70(G3.ld, 0.55 * mr);
+        const g = max71(G4.lg, mr), d = max71(G4.ld, 0.55 * mr);
         U.uLid.value.set(g, d, g, d);
       }
       ;
-      U.uWzrok.value.set(og(G3.ex, -1, 1), og(G3.ey, -1, 1));
-      U.uZren.value.x = G3.zr;
-      U.uBuzia.value.set(G3.us, og(G3.ot), og(G3.ok));
+      U.uWzrok.value.set(og(G4.ex, -1, 1), og(G4.ey, -1, 1));
+      U.uZren.value.x = G4.zr;
+      U.uBuzia.value.set(G4.us, og(G4.ot), og(G4.ok));
       U.uMokre.value = st3.mokre;
       U.uDlug.value = J.dlug * (1 - 0.3 * st3.mokre);
-      U.uPuch.value = G3.pu;
-      zd.wys = st3.wys + G3.oy;
-      const wc = max70(0, (st3.sama ? st3.wys : +we.wys || 0) + G3.oy);
+      U.uPuch.value = G4.pu;
+      zd.wys = st3.wys + G4.oy;
+      const wc = max71(0, (st3.sama ? st3.wys : +we.wys || 0) + G4.oy);
       cien.position.y = 0.012 - (st3.sama ? 0 : +we.wys || 0);
-      const sc = 1 + 0.35 * min65(1, wc) + 0.25 * (w.slizg + w.siedzi) / suma;
-      cien.scale.set(sc * (1 + G3.sx), sc * (1 + G3.sz), 1);
+      const sc = 1 + 0.35 * min66(1, wc) + 0.25 * (w.slizg + w.siedzi) / suma;
+      cien.scale.set(sc * (1 + G4.sx), sc * (1 + G4.sz), 1);
       cien.material.uniforms.uMoc.value = plyw ? 0 : 0.62 / (1 + 2.4 * wc);
       let zyje = false;
       for (let i = 0; i < NK2; i++) if (krZ[i] > 0) {
@@ -65767,7 +66331,7 @@ ${GL_KON}
     }
     const KOP2 = poza();
     krok(1 / 60, {});
-    st3.t = los() * 20;
+    st3.t = los2() * 20;
     return {
       obj,
       krok,
@@ -65794,7 +66358,7 @@ ${GL_KON}
       gesty: Object.keys(GESTY),
       warstwy(n) {
         n = Math.round(og(n, 4, 40));
-        const n2 = max70(3, Math.round(n * J.warstw2 / J.warstw));
+        const n2 = max71(3, Math.round(n * J.warstw2 / J.warstw));
         siatki2.futro.instanceCount = n;
         siatki2.futro2.instanceCount = n2 - 1;
         mf.uniforms.uWarstw.value = n;

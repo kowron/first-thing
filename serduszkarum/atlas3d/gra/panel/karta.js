@@ -6,7 +6,7 @@ import { BAZA, KR, preparatyKarty } from './dane.js';
 
 export const strona = k => { const m = /^([IVX]+)\s+(.*)$/.exec(k.str || ''); return m ? `t. ${m[1]}, s. ${m[2]}` : (k.tom ? k.tom + (k.str ? ', ' : '') : '') + (k.str ? 's. ' + k.str : '') };
 export const zrodlo = k => `<div class="zr">${IKONY[k.zr] || ''}${k.zr == 'J' ? 'Junqueira' : 'Bochenek'}<i>${esc(strona(k))}</i></div>`;
-export const nazwa = k => { const la = jezyk() == 'la', v = (la ? k.la : k.en) || (la ? k.en : k.la), l = (la ? k.la : k.en) ? (la ? 'la' : 'en') : (la ? 'en' : 'la'); return v ? `<div class="ob"><span lang="${l}">${esc(v)}</span></div>` : '' };
+export const nazwa = k => { const la = jezyk() == 'la', v = (la ? k.la : k.en) || (la ? k.en : k.la), l = (la ? k.la : k.en) ? (la ? 'la' : 'en') : (la ? 'en' : 'la'); return v ? `<div class="ob"><span lang="${l}">${esc(v.replace(/^~/, ''))}</span></div>` : '' };
 
 /** treść karty krótkiej */
 export function kartaHTML(k) {

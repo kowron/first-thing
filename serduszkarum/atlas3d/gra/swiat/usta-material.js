@@ -1,5 +1,5 @@
 // Materiały sali jamy ustnej i gardła: śluzówka (trójpłaszczyznowo, bez uv), szkliwo, brodawki języka, nagłośnia, strużki śliny. Światło, mgła i barwienie – wspólne z całą grą (silnik/tkanka.js).
-import * as THREE from 'three'; import { W, GLSL_SW, GLSL_ODK, barwa, GLSL_USTAP } from '../silnik/tkanka.js'; import { kafle, GLSL_KRATA } from '../silnik/kafle.js';
+import * as THREE from 'three'; import { W, GLSL_SW, GLSL_ODK, barwa, GLSL_USTAP, GLSL_OKNO } from '../silnik/tkanka.js'; import { kafle, GLSL_KRATA } from '../silnik/kafle.js';
 const v3 = (...a) => new THREE.Vector3(...a), kol = h => v3(...barwa(h));
 export const RUCH = { uPodn: { value: 0 }, uNagl: { value: 0 }, uFala: { value: 0 } }; export const MM = { value: 3 }; // mm na wysokość maskotki – przy zmniejszaniu na ścianach wychodzą komórki nabłonka // podniebienie miękkie uniesione, nagłośnia zamknięta (0–1), oddech
 /** gięcia: podniebienie obraca się wokół tylnego brzegu podniebienia twardego, nagłośnia wygina się łukiem nad wejście do krtani */
@@ -28,8 +28,8 @@ void main(){ vec3 p=position,N=normal; vM=position+uSrod; vNm=normal; vBar=aKol.
  podniebienie(p,N,aMix.z); float pch, f=zwez(aSs,aOs.w,pch); p=p+aOs.xyz*(1.-f); vAo*=mix(.55,1.,f);
  #endif
  vec4 w=modelMatrix*vec4(p,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*N); gl_Position=projectionMatrix*viewMatrix*w; }`,
-    fragmentShader: GLSL_SW + GLSL_TRI + GLSL_KRATA + `uniform sampler2D tPola,tKos,tDol,tKom,tFald; uniform float uKoniec,uMm; varying vec3 vP,vN,vM,vNm,vBar; varying vec4 vMix; varying float vAo,vS;
-void main(){ if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if((vS-uKoniec)*.4>d) discard; }
+    fragmentShader: GLSL_SW + GLSL_OKNO + GLSL_TRI + GLSL_KRATA + `uniform sampler2D tPola,tKos,tDol,tKom,tFald; uniform float uKoniec,uMm; varying vec3 vP,vN,vM,vNm,vBar; varying vec4 vMix; varying float vAo,vS;
+void main(){ okno(vP); if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if((vS-uKoniec)*.4>d) discard; }
  vec3 V=normalize(cameraPosition-vP),N=normalize(vN),d1,d2; wagi3(vNm); { vec3 qx=dFdx(vM),qy=dFdy(vM); float a=dot(qx,qx),b=dot(qy,qy); lod0=9.-.25+.5*log2(sqrt(a*b)+1e-12); } float odl=length(cameraPosition-vP), nit=vMix.x, zuj=vMix.y, chl=vMix.w; vec3 alb=vBar; float ao=vAo;
  vec4 r=tri(tRozne,vM,.021,d1); float blisko=smoothstep(24.,6.,odl); float mokro=.85, prze=.75, gl=(1.-nit)*(1.-zuj)*(1.-chl);
  // śluzówka wyściełająca: gładka, wilgotna, przeświecające naczynia; żująca: jaśniejsza, matowa, drobno groszkowana; chłonna: guzkowata z ujściami krypt
@@ -53,7 +53,7 @@ void main(){ if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy
 /** Szkliwo: kość słoniowa przy szyjce, chłodniejsze i prześwitujące przy brzegu; mocny, mokry połysk */
 export function materialSzkliwa() {
   return new THREE.ShaderMaterial({ uniforms: { ...W }, vertexShader: `attribute vec2 aH; varying vec3 vP,vN,vM; varying vec2 vH; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; vM=position; vN=normalize(mat3(modelMatrix)*normal); vH=aH; gl_Position=projectionMatrix*viewMatrix*w; }`,
-    fragmentShader: GLSL_SW + `varying vec3 vP,vN,vM; varying vec2 vH; void main(){ vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec4 r=texture2D(tRozne,vM.xz*.035+vM.y*.021), q=texture2D(tRozne,vec2(vM.z*.30,dot(vM.xy,vec2(.7,.6))*.05)); float h=vH.x, ao=vH.y; vec3 a=mix(vec3(.93,.80,.60),vec3(.97,.92,.82),smoothstep(.0,.45,h)); a=mix(a,vec3(.90,.93,.96),smoothstep(.72,1.,h)*.55); a*=.93+.12*r.r; a*=.97+.05*q.g; a=mix(a,vec3(.98,.66,.58),smoothstep(.10,.0,h)*.35); N=normalize(N+vec3(q.g-.5,r.g-.5,0.)*.05);
+    fragmentShader: GLSL_SW + GLSL_OKNO + `varying vec3 vP,vN,vM; varying vec2 vH; void main(){ okno(vP); vec3 V=normalize(cameraPosition-vP),N=normalize(vN); vec4 r=texture2D(tRozne,vM.xz*.035+vM.y*.021), q=texture2D(tRozne,vec2(vM.z*.30,dot(vM.xy,vec2(.7,.6))*.05)); float h=vH.x, ao=vH.y; vec3 a=mix(vec3(.93,.80,.60),vec3(.97,.92,.82),smoothstep(.0,.45,h)); a=mix(a,vec3(.90,.93,.96),smoothstep(.72,1.,h)*.55); a*=.93+.12*r.r; a*=.97+.05*q.g; a=mix(a,vec3(.98,.66,.58),smoothstep(.10,.0,h)*.35); N=normalize(N+vec3(q.g-.5,r.g-.5,0.)*.05);
  float nv=max(dot(N,V),0.), fr=pow(1.-nv,4.); vec3 c=swiatlo(a,N,V,vP,mix(ao*ao,ao,.4)*1.12,1.,.35); c=mix(c,vec3(dot(c,vec3(.36,.52,.12)))*vec3(1.09,1.,.87),.60)*1.24+a*.05; vec3 R=reflect(-V,N); float okno=smoothstep(.35,1.,dot(R,normalize(uGora+uKlucz*.6))); c+=(uNieboG*okno*okno*.38+uGlow*fr*.30)*ao; c+=a*vec3(1.,.55,.42)*.05*(1.-ao); gl_FragColor=vec4(zamgl(wyjscie(c),vP),1.);\n#include <colorspace_fragment>\n}` });
 }
 /** Brodawki nitkowate (tryb 0) i grzybowate (tryb 1): jedno rysowanie na pole; nitkowate sztywne, pochylone ku gardłu, rozchylają się pod maskotką */

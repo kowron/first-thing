@@ -157,3 +157,8 @@
 @media(prefers-reduced-motion:reduce){.gra-obroc .tel{animation:none;transform:rotate(-90deg)}}
 .gra-tel.gra-niski>.gra-karta .gra-wi{min-height:38px;padding:6px 16px;margin-top:6px}.gra-tel.gra-niski>.gra-karta>.cialo{padding-bottom:7px}
 .gra.gra-tel.gra-niski .wyz-podp{left:auto;right:calc(12px + var(--sr));top:calc(64px + var(--st));max-width:min(300px,38%);transform:none}
+
+/* wykończenie: karta na niskim ekranie nie leży na podpisie miejsca, a spoczynkowa gałka nie konkuruje z kartą; zamknięcie karty ma pełne pole dotyku */
+.gra-tel.gra-niski:has(>.gra-karta.w:not(.zw)) .gra-miejsce span{opacity:0}
+.gra-tel.gra-niski>.gra-karta.w:not(.zw)~.gra-galka:not(.w){opacity:.35}
+.gra-tel .gra-karta .gra-zam::after{content:"";position:absolute;inset:-3px;min-width:46px;min-height:46px}

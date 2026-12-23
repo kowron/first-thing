@@ -13,9 +13,9 @@ export function calosc({ dane, jakosc = 1, telefon, naNowy }) {
   function* kroki() { const prz = zoladek(dane.zoladek, dane.trasa); jl = yield* jelitaKroki({ tor: dane.jelita, jakosc, telefon, przed: prz, katGrube: dane.trasa.katGrube }); yield; J.gotowe = true; Object.assign(J.swiaty, jl.swiaty); J.lista.push(...jl.lista); J.FINAL = jl.FINAL; J.stan = Object.assign(jl.stan, { final: 0 }); J.zoladek = prz;
     const C = jl.swiaty.cienkie, B = jl.swiaty.grube, za = B.wsp.zastawka, ru = C.ru, w = C.wsp.wpust; wp = polacz(go, C); C.mat[0].uniforms.uZblM.value = 1;
     // powrót: bąbel powietrza (odbicie) unosi maskotkę z krzywizny większej do wpustu
-    C.wejscia.push({ id: 'do-przelyku', n: 'powrót do przełyku', s: dane.trasa.babel?.s ?? w.s + 6, th: dane.trasa.babel?.th ?? .72, kr: 0, rura: 'przelyk', przycisk: 'Unieś się z bąblem powietrza do wpustu', zasieg: 3.2, wys: .3 }); wp.w = C.wejscia[C.wejscia.length - 1];
+    C.wejscia.push({ id: 'do-przelyku', n: 'powrót do przełyku', s: dane.trasa.babel?.s ?? w.s + 6, th: dane.trasa.babel?.th ?? .72, kr: 0, rura: 'przelyk', przycisk: 'Unieś się z bąblem powietrza do wpustu', zasieg: 4, wys: .3 }); wp.w = C.wejscia[C.wejscia.length - 1];
     const Tk = go.ru.v3(go.ru.T, go.ru.L), kon = go.ru.v3(go.ru.C, go.ru.L), pt = (d, b) => kon.clone().addScaledVector(Tk, d).addScaledVector(ru.v3(ru.U, w.s), b || 0), k = ru.skala(wp.sB);
-    { const z = B.wejscia.find(q => q.id == 'zastawka'); if (z) z.zasieg = 3.8 }
+    { const z = B.wejscia.find(q => q.id == 'zastawka'); if (z) z.zasieg = 4.8 }
     J.przejscia = { ...jl.przejscia,
       wpust: () => ({ z: 'gora', do: 'cienkie', T: 2.9, przez: [kon.clone(), pt(9), pt(18, -4)], s: wp.sB, x: wp.xB, yB: 0, zGory: max(.5, (wp.yB - ru.y(wp.sB, wp.xB)) / k), ciasno: .5, dip: .12, brama: 'wpust', lad: 1, lot: 1 }),
       przelyk: () => ({ z: 'cienkie', do: 'gora', T: 5.2, przez: [ru.xy(w.s + 4, wp.xB * .9, -ru.promien(w.s) * .35), pt(22, -6), pt(7), pt(-2)], s: go.ru.L - 26, x: 0, yB: Math.PI, zGory: .1, ciasno: .45, dip: .25, brama: 'wpust', babel: 1 }),

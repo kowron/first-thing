@@ -2,7 +2,7 @@
 import * as THREE from 'three'; import { kafle } from './kafle.js';
 const v3 = (...a) => new THREE.Vector3(...a), kol = h => { const c = new THREE.Color(h); return v3(c.r, c.g, c.b) }; export const barwa = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b] };
 // wspólne zmienne świata (jedna kopia dla wszystkich materiałów)
-export const W = { uCzas: { value: 0 }, uMask: { value: v3() }, uCien: { value: .5 }, uKlucz: { value: v3(.3, .8, .4).normalize() }, uGora: { value: v3(0, 1, 0) }, uLat: { value: v3(0, 3, 0) }, uCel: { value: v3(0, 0, -1) }, uMgla: { value: kol('#f0a08c') }, uGlow: { value: kol('#ffdcb8') }, uGest: { value: .03 }, uNieboG: { value: kol('#ffd9cc') }, uNieboD: { value: kol('#a03a44') }, uKolKlucz: { value: kol('#fff0dc') }, uKolLat: { value: kol('#ffd9a8') }, uWodaK: { value: kol('#c9c25a') }, uPodWoda: { value: 0 }, tRozne: { value: null }, uEksp: { value: 1.25 } };
+export const W = { uCzas: { value: 0 }, uOkno: { value: 0 }, uMask: { value: v3() }, uCien: { value: .5 }, uKlucz: { value: v3(.3, .8, .4).normalize() }, uGora: { value: v3(0, 1, 0) }, uLat: { value: v3(0, 3, 0) }, uCel: { value: v3(0, 0, -1) }, uMgla: { value: kol('#f0a08c') }, uGlow: { value: kol('#ffdcb8') }, uGest: { value: .03 }, uNieboG: { value: kol('#ffd9cc') }, uNieboD: { value: kol('#a03a44') }, uKolKlucz: { value: kol('#fff0dc') }, uKolLat: { value: kol('#ffd9a8') }, uWodaK: { value: kol('#c9c25a') }, uPodWoda: { value: 0 }, tRozne: { value: null }, uEksp: { value: 1.25 } };
 export const nastroj = o => { for (const k in o) typeof o[k] == 'number' ? W[k].value = o[k] : W[k].value.copy(kol(o[k])) };
 export const GLSL_ODK = `uniform vec4 uFale[4]; float zwez(float s, float th, out float pch){ float f=1.; pch=0.; for(int i=0;i<4;i++){ vec4 w=uFale[i]; float x=(s-w.x)*w.y; if(w.z>0. && abs(x)<3.){ float e=exp(-x*x); float a=w.z*e*(1.+w.w*.22*cos(th*7.)); f*=1.-a; pch+=2.*x*w.y*a; } } return max(f,.03); }\n`;
 export const GLSL_SW = `uniform vec3 uMask,uKlucz,uGora,uLat,uCel,uMgla,uGlow,uNieboG,uNieboD,uKolKlucz,uKolLat,uWodaK; uniform float uCzas,uCien,uGest,uPodWoda,uEksp; uniform sampler2D tRozne;
@@ -34,6 +34,8 @@ void main(){ float pch; float f=zwez(aUv.z,aOs.w,pch); vec3 os=position+aOs.xyz;
  #endif
  gl_Position=projectionMatrix*viewMatrix*w; }`;
 /** Ściana. kafel/kafel2: mapy powierzchni (kafel2 mieszany przez aMix.a), skala: ile kafli na jednostkę uv, tresc: wstawka GLSL (zmienia alb, N, mokro, prze, ao). */
+/** prześwit na linii wzroku: ząb, dziąsło, krtań – a gdy ściana zaciska się na maskotce (uOkno → 1), także ona – robi się sitem, tylko wokół maskotki i tylko gdy naprawdę coś zasłania */
+export const GLSL_OKNO = `uniform float uOkno; void okno(vec3 p){ vec3 c=uGora*.5-cameraPosition, o=p-cameraPosition; float cc=dot(c,c), t=dot(o,c)/max(cc,.01), tk=mix(.66,1.02,uOkno); if(t<tk&&t>-.2&&cc<40.){ float d=length(o-c*t), r=.07+(.54+.16*uOkno)*max(t,0.), a=max(smoothstep(r*.75,r*1.3,d),smoothstep(tk-.12*uOkno-.001,tk,t)*uOkno); if(a<.999){ float si=fract(52.9829189*fract(dot(floor(gl_FragCoord.xy),vec2(.06711056,.00583715)))); if(si>a) discard; } } }\n`;
 export function materialSciany(o = {}) {
   const u = { ...W, uFale: { value: o.fale || [0, 1, 2, 3].map(() => new THREE.Vector4(-999, 1, 0, 0)) }, tA: { value: o.kafel ? kafle[o.kafel]() : null }, tB: { value: kafle[o.kafel2 || o.kafel || 'pola']() }, tC: { value: o.kafel3 ? kafle[o.kafel3]() : null }, uSk: { value: new THREE.Vector4(o.skala || .125, o.skala2 || o.skala || .125, o.sila ?? 1, o.sila2 ?? o.sila ?? 1) }, uZbl: { value: 0 }, uZblM: { value: 0 }, uBrz: { value: o.brzeg || v3(1, .5, .44) }, uDziury: { value: [0, 1, 2].map(() => new THREE.Vector4(-999, 0, 0, 0)) }, uObw: { value: o.obwod || 24 }, uFar: { value: kol(o.rowek || '#a8323c') }, ...(o.zmienne || {}) }; u.tRozne.value ||= kafle.rozne();
   return new THREE.ShaderMaterial({ uniforms: u, side: o.strona ?? THREE.FrontSide, defines: { ...(o.plyn ? { PLYN: 1 } : {}), ...(o.kafel3 ? { ZBLIZ: 1 } : {}), ...(o.kafel2 ? { DWA: 1 } : {}), ...(o.dziury ? { DZIURY: 1 } : {}), ...(o.def || {}) }, vertexShader: GLSL_ODK + VERT, fragmentShader: `${GLSL_SW} uniform sampler2D tA,tB,tC; uniform vec4 uSk; uniform float uZbl,uZblM,uObw;${o.kafel3 ? ' uniform vec3 uBrz;' : ''} uniform vec4 uDziury[3]; uniform vec3 uFar;
@@ -41,8 +43,8 @@ export function materialSciany(o = {}) {
 varying float vPoz;
 #endif
 varying vec3 vP,vN,vT,vBar,vUv; varying vec4 vMix; varying float vTh;
-${o.funkcje || ''}
-void main(){ vec3 V=normalize(cameraPosition-vP), N=normalize(vN), T=normalize(vT-N*dot(vN,vT)), B=cross(T,N); float ao=vMix.g, mokro=.55+.45*vMix.b, prze=vMix.b; vec3 alb=vBar,Nw=N; float brzeg=0., odl=length(cameraPosition-vP);
+${GLSL_OKNO}${o.funkcje || ''}
+void main(){ if(uOkno>.01) okno(vP); vec3 V=normalize(cameraPosition-vP), N=normalize(vN), T=normalize(vT-N*dot(vN,vT)), B=cross(T,N); float ao=vMix.g, mokro=.55+.45*vMix.b, prze=vMix.b; vec3 alb=vBar,Nw=N; float brzeg=0., odl=length(cameraPosition-vP);
  #ifdef DZIURY
  for(int i=0;i<3;i++){ vec4 z=uDziury[i]; if(z.z>0.){ vec2 d=vUv.xy-z.xy; d.y-=uObw*floor(d.y/uObw+.5); float a=length(d*vec2(1.,z.w)); if(a<z.z) discard; brzeg=max(brzeg,smoothstep(z.z*2.1,z.z,a)); } }
  #endif

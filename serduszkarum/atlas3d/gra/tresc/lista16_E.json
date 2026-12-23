@@ -1,0 +1,1139 @@
+[
+ {
+  "id": "J16-E001",
+  "str": "351",
+  "fakt": "Do narządów towarzyszących przewodowi pokarmowemu należą duże gruczoły ślinowe, trzustka, wątroba i pęcherzyk żółciowy.",
+  "waga": 1,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E002",
+  "str": "351",
+  "fakt": "Wytwory tych narządów ułatwiają przesuwanie pokarmu i jego trawienie w przewodzie pokarmowym.",
+  "waga": 1,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E003",
+  "str": "351",
+  "fakt": "Gruczoły ślinowe zwilżają i smarują połykany pokarm oraz błonę śluzową jamy ustnej.",
+  "waga": 1,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E004",
+  "str": "351",
+  "fakt": "W ślinie zaczyna się trawienie węglowodanów (amylaza) i lipidów (lipaza).",
+  "waga": 1,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E005",
+  "str": "351",
+  "fakt": "Ślinianki wydzielają nieswoiste czynniki odporności, np. lizozym i laktoferynę.",
+  "waga": 1,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E006",
+  "str": "351",
+  "fakt": "Trzustka daje enzymy trawienne działające w jelicie cienkim.",
+  "waga": 2,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E007",
+  "str": "351",
+  "fakt": "Trzustka wydziela też hormony ważne w przemianie wchłoniętych składników odżywczych.",
+  "waga": 2,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E008",
+  "str": "351",
+  "fakt": "Bez składników żółci nie ma właściwego trawienia i wchłaniania tłuszczów.",
+  "waga": 2,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E009",
+  "str": "351",
+  "fakt": "Żółć powstaje w wątrobie, a gromadzi się i zagęszcza w pęcherzyku żółciowym.",
+  "waga": 2,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E010",
+  "str": "351",
+  "fakt": "Wątroba jest kluczowa w przemianie węglowodanów i białek.",
+  "waga": 2,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E011",
+  "str": "351",
+  "fakt": "Wątroba unieczynnia wiele substancji trujących i leków.",
+  "waga": 2,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E012",
+  "str": "351",
+  "fakt": "Wątroba wytwarza większość białek osocza i czynniki potrzebne do krzepnięcia krwi.",
+  "waga": 2,
+  "karta": "k-16-narzady-towarzyszace",
+  "gdzie": "wstęp do rozdziału"
+ },
+ {
+  "id": "J16-E013",
+  "str": "351",
+  "fakt": "W jamie ustnej ślinę wytwarzają gruczoły zewnątrzwydzielnicze (egzokrynne).",
+  "waga": 1,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E014",
+  "str": "351",
+  "fakt": "Ślina ma zadania trawienne, smarujące i ochronne.",
+  "waga": 1,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E015",
+  "str": "351",
+  "fakt": "Prawidłowe pH śliny mieści się w granicach 6,5–6,9.",
+  "waga": 1,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E016",
+  "str": "351",
+  "fakt": "Takie pH pozwala ślinie działać jak bufor.",
+  "waga": 1,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E017",
+  "str": "351",
+  "fakt": "U niektórych gatunków ślina pomaga chłodzić ciało przez parowanie.",
+  "waga": 3,
+  "karta": "k-16-slina-czynnosc",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E018",
+  "str": "351",
+  "fakt": "Duże gruczoły ślinowe to trzy pary: przyuszne, podżuchwowe (podszczękowe) i podjęzykowe (ryc. 16-1).",
+  "waga": 1,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E019",
+  "str": "351",
+  "fakt": "W błonie śluzowej całej jamy ustnej rozsiane są ponadto małe gruczoły ślinowe.",
+  "waga": 1,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E020",
+  "str": "351",
+  "fakt": "Małe gruczoły dostarczają ok. 10% całej objętości śliny.",
+  "waga": 1,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "gruczoły ślinowe: wstęp"
+ },
+ {
+  "id": "J16-E021",
+  "str": "351",
+  "fakt": "Niedostateczne wytwarzanie śliny powoduje suchość w ustach, czyli kserostomię.",
+  "waga": 2,
+  "karta": "k-16-suchosc-w-ustach",
+  "gdzie": "ramka kliniczna: kserostomia"
+ },
+ {
+  "id": "J16-E022",
+  "str": "351",
+  "fakt": "Jedną z przyczyn kserostomii jest zakażenie ślinianek wirusem świnki.",
+  "waga": 2,
+  "karta": "k-16-suchosc-w-ustach",
+  "gdzie": "ramka kliniczna: kserostomia"
+ },
+ {
+  "id": "J16-E023",
+  "str": "351",
+  "fakt": "Przyczyną kserostomii może być napromieniowanie ślinianek.",
+  "waga": 2,
+  "karta": "k-16-suchosc-w-ustach",
+  "gdzie": "ramka kliniczna: kserostomia"
+ },
+ {
+  "id": "J16-E024",
+  "str": "351",
+  "fakt": "Przyczyną kserostomii mogą być działania uboczne leków, np. przeciwhistaminowych.",
+  "waga": 2,
+  "karta": "k-16-suchosc-w-ustach",
+  "gdzie": "ramka kliniczna: kserostomia"
+ },
+ {
+  "id": "J16-E025",
+  "str": "351",
+  "fakt": "Każdy duży gruczoł ślinowy otacza łącznotkankowa torebka.",
+  "waga": 1,
+  "karta": "k-16-torebka-slinianek",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E026",
+  "str": "351",
+  "fakt": "Miąższ tworzą ułożone w płacikach jednostki wydzielnicze z rozgałęzionym układem przewodów.",
+  "waga": 1,
+  "karta": "k-16-torebka-slinianek",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E027",
+  "str": "351",
+  "fakt": "Płaciki rozdzielają przegrody z tkanki łącznej.",
+  "waga": 1,
+  "karta": "k-16-torebka-slinianek",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E028",
+  "str": "351",
+  "fakt": "Zależnie od zawartości mucyny (glikoproteiny) wydzielina gruczołu bywa surowicza, śluzowo-surowicza lub śluzowa.",
+  "waga": 1,
+  "karta": "k-16-slina-sklad",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E029",
+  "str": "351",
+  "fakt": "Ślina ze ślinianek przyusznych jest surowicza i wodnista.",
+  "waga": 1,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E030",
+  "str": "351",
+  "fakt": "Ślinianki podżuchwowe i podjęzykowe wytwarzają wydzielinę śluzowo-surowiczą.",
+  "waga": 1,
+  "karta": "k-16-slina-sklad",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E031",
+  "str": "351",
+  "fakt": "Małe gruczoły ślinowe wytwarzają głównie wydzielinę śluzową.",
+  "waga": 1,
+  "karta": "k-16-slina-sklad",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E032",
+  "str": "351",
+  "fakt": "Komórki przewodów zmieniają skład śliny: wciągają z powrotem mnóstwo jonów sodowych i chlorkowych.",
+  "waga": 1,
+  "karta": "k-16-slina-modyfikacja",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E033",
+  "str": "351",
+  "fakt": "Przewody dodają do śliny niektóre czynniki wzrostu i enzymy trawienne.",
+  "waga": 2,
+  "karta": "k-16-slina-modyfikacja",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E034",
+  "str": "351",
+  "fakt": "Jednostki wydzielnicze ślinianek budują trzy typy komórek nabłonkowych: surowicze, śluzowe i mioepitelialne.",
+  "waga": 1,
+  "karta": "k-16-slina-sklad",
+  "gdzie": "gruczoły ślinowe: budowa"
+ },
+ {
+  "id": "J16-E035",
+  "str": "351–353",
+  "fakt": "Komórki surowicze są spolaryzowane i wydzielają białka.",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E036",
+  "str": "351–353",
+  "fakt": "Komórka surowicza ma zwykle kształt piramidy.",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E037",
+  "str": "351–353",
+  "fakt": "Jądro komórki surowiczej jest okrągłe.",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E038",
+  "str": "351–353",
+  "fakt": "Komórki surowicze mają dobrze barwiącą się szorstką siateczkę śródplazmatyczną.",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E039",
+  "str": "351–353",
+  "fakt": "Przy szczycie komórki surowiczej leżą zapasy wydzieliny w postaci ziarnistości (ryciny 16-2, 16-3, 16-4).",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E040",
+  "str": "351–353",
+  "fakt": "Wierzchołki komórek surowiczych spinają obwódki zamykające i zwierające.",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E041",
+  "str": "351–353",
+  "fakt": "Komórki surowicze układają się w okrągły pęcherzyk (acinus) z bardzo małym światłem (ryc. 16-2).",
+  "waga": 1,
+  "karta": "k-16-kanaliki-miedzykomorkowe",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E042",
+  "str": "351–353",
+  "fakt": "Produktem komórek surowiczych są białka, w tym enzymy.",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "komórki surowicze"
+ },
+ {
+  "id": "J16-E043",
+  "str": "353",
+  "fakt": "Komórki śluzowe są nieco bardziej walcowate niż surowicze.",
+  "waga": 1,
+  "karta": "k-16-komorki-sluzowe",
+  "gdzie": "komórki śluzowe"
+ },
+ {
+  "id": "J16-E044",
+  "str": "353",
+  "fakt": "Jądra komórek śluzowych są spłaszczone i leżą przy podstawie.",
+  "waga": 1,
+  "karta": "k-16-komorki-sluzowe",
+  "gdzie": "komórki śluzowe"
+ },
+ {
+  "id": "J16-E045",
+  "str": "353",
+  "fakt": "W części wierzchołkowej komórki śluzowej leżą ziarnistości z mucynami wiążącymi wodę.",
+  "waga": 1,
+  "karta": "k-16-sluz-mucyny",
+  "gdzie": "komórki śluzowe"
+ },
+ {
+  "id": "J16-E046",
+  "str": "353",
+  "fakt": "Mucyny nadają ślinie właściwości smarujące.",
+  "waga": 1,
+  "karta": "k-16-sluz-mucyny",
+  "gdzie": "komórki śluzowe"
+ },
+ {
+  "id": "J16-E047",
+  "str": "353",
+  "fakt": "Przez hydrofilne mucyny komórki śluzowe słabo barwią się w rutynowych preparatach (ryc. 16-5).",
+  "waga": 2,
+  "karta": "k-16-sluz-mucyny",
+  "gdzie": "komórki śluzowe"
+ },
+ {
+  "id": "J16-E048",
+  "str": "353",
+  "fakt": "Komórki śluzowe zwykle tworzą cylindryczne cewki, a nie pęcherzyki.",
+  "waga": 1,
+  "karta": "k-16-sluz-mucyny",
+  "gdzie": "komórki śluzowe"
+ },
+ {
+  "id": "J16-E049",
+  "str": "353",
+  "fakt": "Mieszane ślinianki mają jednostki cewkowo-pęcherzykowe wytwarzające wydzielinę i śluzową, i surowiczą.",
+  "waga": 1,
+  "karta": "k-16-sluz-mucyny",
+  "gdzie": "komórki śluzowe"
+ },
+ {
+  "id": "J16-E050",
+  "str": "353",
+  "fakt": "Komórki mioepitelialne (opisane też w rozdz. 4) leżą po wewnętrznej stronie błony podstawnej.",
+  "waga": 1,
+  "karta": "k-16-mioepitelialne",
+  "gdzie": "komórki mioepitelialne"
+ },
+ {
+  "id": "J16-E051",
+  "str": "353",
+  "fakt": "Obejmują pęcherzyki, cewki i początkowe fragmenty przewodów.",
+  "waga": 1,
+  "karta": "k-16-mioepitelialne",
+  "gdzie": "komórki mioepitelialne"
+ },
+ {
+  "id": "J16-E052",
+  "str": "353",
+  "fakt": "Są to małe, spłaszczone komórki.",
+  "waga": 1,
+  "karta": "k-16-mioepitelialne",
+  "gdzie": "komórki mioepitelialne"
+ },
+ {
+  "id": "J16-E053",
+  "str": "353",
+  "fakt": "Kilka ich kurczliwych wypustek opasuje jednostkę wydzielniczą lub przewód.",
+  "waga": 1,
+  "karta": "k-16-mioepitelialne",
+  "gdzie": "komórki mioepitelialne"
+ },
+ {
+  "id": "J16-E054",
+  "str": "353",
+  "fakt": "Ich skurcz pomaga przesuwać wydzielinę do przewodów i w przewodach.",
+  "waga": 1,
+  "karta": "k-16-mioepitelialne",
+  "gdzie": "komórki mioepitelialne"
+ },
+ {
+  "id": "J16-E055",
+  "str": "353",
+  "fakt": "Ślinotok to nadmierne wytwarzanie śliny.",
+  "waga": 2,
+  "karta": "k-16-slinotok",
+  "gdzie": "ramka kliniczna: ślinotok"
+ },
+ {
+  "id": "J16-E056",
+  "str": "353",
+  "fakt": "Ślinotok towarzyszy nudnościom.",
+  "waga": 2,
+  "karta": "k-16-slinotok",
+  "gdzie": "ramka kliniczna: ślinotok"
+ },
+ {
+  "id": "J16-E057",
+  "str": "353",
+  "fakt": "Ślinotok towarzyszy stanom zapalnym w jamie ustnej.",
+  "waga": 2,
+  "karta": "k-16-slinotok",
+  "gdzie": "ramka kliniczna: ślinotok"
+ },
+ {
+  "id": "J16-E058",
+  "str": "353",
+  "fakt": "Ślinotok występuje przy zakażeniu wirusem wścieklizny.",
+  "waga": 2,
+  "karta": "k-16-slinotok",
+  "gdzie": "ramka kliniczna: ślinotok"
+ },
+ {
+  "id": "J16-E059",
+  "str": "353–354",
+  "fakt": "Pęcherzyki wydzielnicze i cewki śluzowe oddają wydzielinę do krótkich wstawek.",
+  "waga": 1,
+  "karta": "k-16-wstawka-slinianki",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E060",
+  "str": "353–354",
+  "fakt": "Wstawki wyściełają sześcienne komórki nabłonkowe.",
+  "waga": 1,
+  "karta": "k-16-wstawka-slinianki",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E061",
+  "str": "353–354",
+  "fakt": "Kilka wstawek łączy się w przewód prążkowany (ryc. 16-2).",
+  "waga": 1,
+  "karta": "k-16-przewody-prazkowane",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E062",
+  "str": "353–354",
+  "fakt": "Komórki przewodów prążkowanych są bardziej walcowate.",
+  "waga": 1,
+  "karta": "k-16-przewody-prazkowane",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E063",
+  "str": "353–354",
+  "fakt": "Ich błona podstawno-boczna ma wiele fałdów.",
+  "waga": 1,
+  "karta": "k-16-faldy-podstawne",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E064",
+  "str": "353–354",
+  "fakt": "Między fałdami stoją rzędami liczne mitochondria.",
+  "waga": 1,
+  "karta": "k-16-mitochondria-prazkow",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E065",
+  "str": "353–354",
+  "fakt": "Te struktury tworzą w mikroskopie świetlnym cienkie paski u dołu komórki, biegnące promieniście do jądra (ryc. 16-6).",
+  "waga": 1,
+  "karta": "k-16-mitochondria-prazkow",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E066",
+  "str": "353–354",
+  "fakt": "Przewody prążkowane wchłaniają jony Na+ ze śliny pierwotnej.",
+  "waga": 1,
+  "karta": "k-16-resorpcja-sodu",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E067",
+  "str": "353–354",
+  "fakt": "Sfałdowana błona z transporterami jonów ma dużą powierzchnię i ułatwia szybkie przenoszenie jonów przez komórkę (transcytozę).",
+  "waga": 2,
+  "karta": "k-16-resorpcja-sodu",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E068",
+  "str": "353–354",
+  "fakt": "Po tej obróbce ślina jest lekko hipotoniczna.",
+  "waga": 1,
+  "karta": "k-16-slina-hipotoniczna",
+  "gdzie": "przewody wewnątrzpłacikowe"
+ },
+ {
+  "id": "J16-E069",
+  "str": "354",
+  "fakt": "Komórki plazmatyczne w tkance łącznej wokół małych przewodów wewnątrzpłacikowych uwalniają IgA.",
+  "waga": 1,
+  "karta": "k-16-iga-slina",
+  "gdzie": "IgA w ślinie"
+ },
+ {
+  "id": "J16-E070",
+  "str": "354",
+  "fakt": "IgA łączy się z komponentą sekrecyjną w kompleks.",
+  "waga": 1,
+  "karta": "k-16-iga-slina",
+  "gdzie": "IgA w ślinie"
+ },
+ {
+  "id": "J16-E071",
+  "str": "354",
+  "fakt": "Komponentę sekrecyjną wytwarzają komórki pęcherzyków surowiczych i przewodów wewnątrzpłacikowych.",
+  "waga": 1,
+  "karta": "k-16-iga-slina",
+  "gdzie": "IgA w ślinie"
+ },
+ {
+  "id": "J16-E072",
+  "str": "354",
+  "fakt": "Kompleksy IgA przechodzą przez te komórki do śliny i bronią przed określonymi drobnoustrojami jamy ustnej.",
+  "waga": 1,
+  "karta": "k-16-iga-slina",
+  "gdzie": "IgA w ślinie"
+ },
+ {
+  "id": "J16-E073",
+  "str": "354",
+  "fakt": "Przewody z płacików zbiegają się w przewody międzypłacikowe.",
+  "waga": 1,
+  "karta": "k-16-przewody-slinianek",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E074",
+  "str": "354",
+  "fakt": "Przewody międzypłacikowe są coraz szersze i mają coraz grubszą łącznotkankową ścianę.",
+  "waga": 1,
+  "karta": "k-16-przewody-slinianek",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E075",
+  "str": "354",
+  "fakt": "Nabłonek tych przewodów jest nietypowy: występuje w nich kilka różnych rodzajów nabłonka.",
+  "waga": 1,
+  "karta": "k-16-przewody-slinianek",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E076",
+  "str": "354",
+  "fakt": "Spotyka się nabłonek jednowarstwowy sześcienny lub walcowaty, wielowarstwowy sześcienny lub walcowaty oraz wielorzędowy, rozłożone bez wyraźnego wzoru.",
+  "waga": 1,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E077",
+  "str": "354",
+  "fakt": "Ta różnorodność może odpowiadać różnym zadaniom komórek.",
+  "waga": 3,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E078",
+  "str": "354",
+  "fakt": "Część komórek przewodów aktywnie wchłania jony.",
+  "waga": 2,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E079",
+  "str": "354",
+  "fakt": "Część komórek przewodów wydziela mucyny i inne białka.",
+  "waga": 2,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E080",
+  "str": "354",
+  "fakt": "W przewodach są komórki enteroendokrynne.",
+  "waga": 2,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E081",
+  "str": "354",
+  "fakt": "W przewodach są podstawne komórki macierzyste.",
+  "waga": 2,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E082",
+  "str": "354",
+  "fakt": "Wszystkie te typy komórek występują w mocno rozgałęzionych przewodach o małej średnicy.",
+  "waga": 3,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E083",
+  "str": "354",
+  "fakt": "Ostatni odcinek głównego przewodu, tuż przed otwarciem do ust, wyściela nabłonek wielowarstwowy płaski bez rogowacenia.",
+  "waga": 1,
+  "karta": "k-16-nablonek-ujscia",
+  "gdzie": "przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-E084",
+  "str": "354",
+  "fakt": "Naczynia i nerwy wchodzą przez wnękę dużych ślinianek i rozgałęziają się w płacikach.",
+  "waga": 1,
+  "karta": "k-16-naczynia-slinianek",
+  "gdzie": "naczynia i nerwy"
+ },
+ {
+  "id": "J16-E085",
+  "str": "354",
+  "fakt": "Części wydzielnicze i przewody każdego płacika otacza gęsty splot naczyniowy i nerwowy.",
+  "waga": 1,
+  "karta": "k-16-naczynia-slinianek",
+  "gdzie": "naczynia i nerwy"
+ },
+ {
+  "id": "J16-E086",
+  "str": "354",
+  "fakt": "Naczynia włosowate wokół części wydzielniczych dostarczają płyn potrzebny do wytworzenia śliny.",
+  "waga": 1,
+  "karta": "k-16-naczynia-slinianek",
+  "gdzie": "naczynia i nerwy"
+ },
+ {
+  "id": "J16-E087",
+  "str": "354",
+  "fakt": "Wytwarzanie śliny pobudza autonomiczny układ nerwowy.",
+  "waga": 1,
+  "karta": "k-16-unerwienie-slinianek",
+  "gdzie": "naczynia i nerwy"
+ },
+ {
+  "id": "J16-E088",
+  "str": "354",
+  "fakt": "Pobudzenie przywspółczulne wywołują zwykle zapach lub smak jedzenia.",
+  "waga": 1,
+  "karta": "k-16-unerwienie-slinianek",
+  "gdzie": "naczynia i nerwy"
+ },
+ {
+  "id": "J16-E089",
+  "str": "354",
+  "fakt": "Daje ono obfitą, wodnistą ślinę z niewielką ilością składników organicznych.",
+  "waga": 1,
+  "karta": "k-16-unerwienie-slinianek",
+  "gdzie": "naczynia i nerwy"
+ },
+ {
+  "id": "J16-E090",
+  "str": "354",
+  "fakt": "Pobudzenie współczulne hamuje to wydzielanie, co w lęku i niepokoju daje suchość w ustach.",
+  "waga": 1,
+  "karta": "k-16-unerwienie-slinianek",
+  "gdzie": "naczynia i nerwy"
+ },
+ {
+  "id": "J16-E091",
+  "str": "354–355",
+  "fakt": "Ślinianki przyuszne leżą na policzkach, w pobliżu uszu.",
+  "waga": 1,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "ślinianka przyuszna"
+ },
+ {
+  "id": "J16-E092",
+  "str": "354–355",
+  "fakt": "Przyusznica jest rozgałęzionym gruczołem surowiczym: ma tylko pęcherzyki surowicze i żadnych innych części wydzielniczych (ryc. 16-3).",
+  "waga": 1,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "ślinianka przyuszna"
+ },
+ {
+  "id": "J16-E093",
+  "str": "354–355",
+  "fakt": "Komórki surowicze przyusznicy obficie wydzielają α-amylazę, która zaczyna hydrolizę węglowodanów.",
+  "waga": 1,
+  "karta": "k-16-amylaza",
+  "gdzie": "ślinianka przyuszna"
+ },
+ {
+  "id": "J16-E094",
+  "str": "354–355",
+  "fakt": "Wydzielają też bogate w prolinę białka przeciwdrobnoustrojowe.",
+  "waga": 1,
+  "karta": "k-16-amylaza",
+  "gdzie": "ślinianka przyuszna"
+ },
+ {
+  "id": "J16-E095",
+  "str": "354–355",
+  "fakt": "Wydzielają ponadto inne białka o działaniu ochronnym.",
+  "waga": 2,
+  "karta": "k-16-amylaza",
+  "gdzie": "ślinianka przyuszna"
+ },
+ {
+  "id": "J16-E096",
+  "str": "354",
+  "fakt": "Ślinianki podżuchwowe wytwarzają dwie trzecie objętości całej śliny.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "ślinianka podżuchwowa"
+ },
+ {
+  "id": "J16-E097",
+  "str": "354",
+  "fakt": "Są to rozgałęzione gruczoły cewkowo-pęcherzykowe.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "ślinianka podżuchwowa"
+ },
+ {
+  "id": "J16-E098",
+  "str": "354",
+  "fakt": "Mają przede wszystkim pęcherzyki surowicze, ale też wiele mieszanych jednostek śluzowo-surowiczych (ryc. 16-4, 16-5a).",
+  "waga": 1,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "ślinianka podżuchwowa"
+ },
+ {
+  "id": "J16-E099",
+  "str": "354",
+  "fakt": "W jednostkach mieszanych komórki surowicze leżą na dalszych końcach krótkich cewek śluzowych, często w kształcie półksiężyca (półksiężyc surowiczy).",
+  "waga": 1,
+  "karta": "k-16-polksiezyc",
+  "gdzie": "ślinianka podżuchwowa"
+ },
+ {
+  "id": "J16-E100",
+  "str": "354",
+  "fakt": "Komórki surowicze podżuchwowej wydzielają poza amylazą i białkami z proliną także lizozym.",
+  "waga": 1,
+  "karta": "k-16-lizozym-slina",
+  "gdzie": "ślinianka podżuchwowa"
+ },
+ {
+  "id": "J16-E101",
+  "str": "354",
+  "fakt": "Lizozym to enzym rozkładający (hydrolizujący) ściany bakterii.",
+  "waga": 1,
+  "karta": "k-16-lizozym-slina",
+  "gdzie": "ślinianka podżuchwowa"
+ },
+ {
+  "id": "J16-E102",
+  "str": "354–355",
+  "fakt": "Ślinianki podjęzykowe są najmniejsze z dużych; uważa się je również za rozgałęzione gruczoły cewkowo-pęcherzykowe.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podjezykowa",
+  "gdzie": "ślinianka podjęzykowa"
+ },
+ {
+  "id": "J16-E103",
+  "str": "354–355",
+  "fakt": "Przeważają w nich cewki śluzowe, a głównym produktem jest śluz (ryc. 16-5b).",
+  "waga": 1,
+  "karta": "k-16-slinianka-podjezykowa",
+  "gdzie": "ślinianka podjęzykowa"
+ },
+ {
+  "id": "J16-E104",
+  "str": "354–355",
+  "fakt": "Nieliczne w tym gruczole komórki surowicze dokładają amylazę oraz lizozym.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podjezykowa",
+  "gdzie": "ślinianka podjęzykowa"
+ },
+ {
+  "id": "J16-E105",
+  "str": "355",
+  "fakt": "Małe gruczoły ślinowe nie mają torebki.",
+  "waga": 1,
+  "karta": "k-16-male-slinianki",
+  "gdzie": "małe gruczoły ślinowe"
+ },
+ {
+  "id": "J16-E106",
+  "str": "355",
+  "fakt": "Mają krótkie przewody uchodzące do jamy ustnej.",
+  "waga": 2,
+  "karta": "k-16-male-slinianki",
+  "gdzie": "małe gruczoły ślinowe"
+ },
+ {
+  "id": "J16-E107",
+  "str": "355",
+  "fakt": "Rozsiane są w błonie śluzowej i podśluzowej całej jamy ustnej (opisane też w rozdz. 15).",
+  "waga": 1,
+  "karta": "k-16-male-slinianki",
+  "gdzie": "małe gruczoły ślinowe"
+ },
+ {
+  "id": "J16-E108",
+  "str": "355",
+  "fakt": "Są zwykle śluzowe.",
+  "waga": 1,
+  "karta": "k-16-male-slinianki",
+  "gdzie": "małe gruczoły ślinowe"
+ },
+ {
+  "id": "J16-E109",
+  "str": "355",
+  "fakt": "Wyjątkiem są małe gruczoły surowicze u podstawy brodawek okolonych.",
+  "waga": 1,
+  "karta": "k-16-male-slinianki",
+  "gdzie": "małe gruczoły ślinowe"
+ },
+ {
+  "id": "J16-E110",
+  "str": "355",
+  "fakt": "W małych gruczołach ślinowych siedzą komórki plazmatyczne uwalniające IgA.",
+  "waga": 2,
+  "karta": "k-16-male-slinianki",
+  "gdzie": "małe gruczoły ślinowe"
+ },
+ {
+  "id": "J16-E111",
+  "str": "352",
+  "fakt": "Trzy pary dużych ślinianek razem wytwarzają ok. 90% śliny.",
+  "waga": 1,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "ryc. 16-1"
+ },
+ {
+  "id": "J16-E112",
+  "str": "352",
+  "fakt": "Razem z małymi gruczołami ślinianki dają 0,75–1,50 l śliny na dobę.",
+  "waga": 1,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "ryc. 16-1"
+ },
+ {
+  "id": "J16-E113",
+  "str": "352",
+  "fakt": "Przyusznica ma jeden przewód biegnący po mięśniu żwaczu do policzka.",
+  "waga": 2,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "ryc. 16-1"
+ },
+ {
+  "id": "J16-E114",
+  "str": "352",
+  "fakt": "Przewód podżuchwowy i kilka przewodów podjęzykowych uchodzą na dnie jamy ustnej.",
+  "waga": 2,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "ryc. 16-1"
+ },
+ {
+  "id": "J16-E115",
+  "str": "352",
+  "fakt": "Rycina pokazuje położenie i względną wielkość ślinianek oraz mięsień żuchwowo-gnykowy między nimi a dnem jamy ustnej.",
+  "waga": 3,
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "gdzie": "ryc. 16-1"
+ },
+ {
+  "id": "J16-E116",
+  "str": "352",
+  "fakt": "W pęcherzyku surowiczym szorstka siateczka gromadzi się przy podstawie, a pęcherzyki wydzielnicze przy szczycie komórek.",
+  "waga": 2,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E117",
+  "str": "352",
+  "fakt": "Komórki cewek śluzowych mają spłaszczone jądra przy podstawie, o skondensowanej (zbitej) chromatynie.",
+  "waga": 2,
+  "karta": "k-16-komorki-sluzowe",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E118",
+  "str": "352",
+  "fakt": "Między komórkami surowiczymi biegną międzykomórkowe kanaliki wydzielnicze.",
+  "waga": 1,
+  "karta": "k-16-kanaliki-miedzykomorkowe",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E119",
+  "str": "352",
+  "fakt": "Krótkie wstawki wyściela niski nabłonek sześcienny.",
+  "waga": 2,
+  "karta": "k-16-wstawka-slinianki",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E120",
+  "str": "352",
+  "fakt": "Przewody prążkowane budują walcowate komórki o cechach transportujących jony: głębokie fałdy u podstawy i liczne mitochondria.",
+  "waga": 2,
+  "karta": "k-16-komorka-prazkowana",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E121",
+  "str": "352",
+  "fakt": "W śliniance podżuchwowej są mieszane jednostki cewkowo-pęcherzykowe: na końcach krótkich cewek śluzowych skupiają się komórki surowicze w półksiężyce.",
+  "waga": 2,
+  "karta": "k-16-polksiezyc",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E122",
+  "str": "352",
+  "fakt": "Na schemacie komórki mioepitelialne narysowano wokół pęcherzyka surowiczego.",
+  "waga": 3,
+  "karta": "k-16-mioepitelialne",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E123",
+  "str": "352",
+  "fakt": "Cewka śluzowa i przewód prążkowany są na schemacie otoczone błoną podstawną.",
+  "waga": 3,
+  "karta": "k-16-przewody-prazkowane",
+  "gdzie": "ryc. 16-2"
+ },
+ {
+  "id": "J16-E124",
+  "str": "353",
+  "fakt": "Cały miąższ przyusznicy to pęcherzyki surowicze; ich komórki robią amylazę oraz pozostałe białka i trzymają je w ziarnistościach do czasu wydzielenia.",
+  "waga": 1,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "ryc. 16-3"
+ },
+ {
+  "id": "J16-E125",
+  "str": "353",
+  "fakt": "W półcienkim skrawku przyusznicy widać gęsto upakowane pęcherzyki, ich ziarnistości oraz przecięte wstawkę i przewód prążkowany.",
+  "waga": 3,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "ryc. 16-3"
+ },
+ {
+  "id": "J16-E126",
+  "str": "353",
+  "fakt": "W barwieniu HE prążki przewodów widać wyraźniej, tak jak przegrody łącznotkankowe.",
+  "waga": 2,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "ryc. 16-3"
+ },
+ {
+  "id": "J16-E127",
+  "str": "353",
+  "fakt": "Tkanka łączna przyusznicy często zawiera adipocyty (komórki tłuszczowe).",
+  "waga": 2,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "ryc. 16-3"
+ },
+ {
+  "id": "J16-E128",
+  "str": "354",
+  "fakt": "W mikroskopie elektronowym mieszany pęcherzyk podżuchwowej ma komórki surowicze i śluzowe wokół małego światła.",
+  "waga": 2,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "ryc. 16-4"
+ },
+ {
+  "id": "J16-E129",
+  "str": "354",
+  "fakt": "Komórki śluzowe mają duże, hydrofilne ziarnistości, podobne do ziarnistości komórek kubkowych.",
+  "waga": 2,
+  "karta": "k-16-komorki-sluzowe",
+  "gdzie": "ryc. 16-4"
+ },
+ {
+  "id": "J16-E130",
+  "str": "354",
+  "fakt": "Komórki surowicze mają małe ziarnistości gęste dla elektronów.",
+  "waga": 2,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "ryc. 16-4"
+ },
+ {
+  "id": "J16-E131",
+  "str": "354",
+  "fakt": "Małe komórki mioepitelialne wysyłają kurczliwe wypustki wokół każdego pęcherzyka.",
+  "waga": 2,
+  "karta": "k-16-mioepitelialne",
+  "gdzie": "ryc. 16-4"
+ },
+ {
+  "id": "J16-E132",
+  "str": "355",
+  "fakt": "Ślinianka podżuchwowa to gruczoł mieszany surowiczo-śluzowy z przewagą komórek surowiczych.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "ryc. 16-5"
+ },
+ {
+  "id": "J16-E133",
+  "str": "355",
+  "fakt": "W preparacie HE dobrze barwią się pęcherzyki i półksiężyce surowicze, a komórki śluzowe w cewkach wypadają blado.",
+  "waga": 2,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "ryc. 16-5"
+ },
+ {
+  "id": "J16-E134",
+  "str": "355",
+  "fakt": "Kształt półksiężyców bywa częściowo sztuczny: w trakcie obróbki preparatu pobliskie komórki śluzowe puchną nierównomiernie i spychają surowicze na bok.",
+  "waga": 1,
+  "karta": "k-16-polksiezyc",
+  "gdzie": "ryc. 16-5"
+ },
+ {
+  "id": "J16-E135",
+  "str": "355",
+  "fakt": "Małe przewody wewnątrzpłacikowe odprowadzają wydzielinę z płacika.",
+  "waga": 2,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "ryc. 16-5"
+ },
+ {
+  "id": "J16-E136",
+  "str": "355",
+  "fakt": "Ślinianka podjęzykowa jest mieszana, ale w większości śluzowa, z cewkowo-pęcherzykowym układem słabo barwiących się komórek śluzowych.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podjezykowa",
+  "gdzie": "ryc. 16-5"
+ },
+ {
+  "id": "J16-E137",
+  "str": "355",
+  "fakt": "W tkance łącznej podjęzykowej widać małe przewody wewnątrzpłacikowe i pęczki prążkowanych włókien mięśni języka.",
+  "waga": 2,
+  "karta": "k-16-slinianka-podjezykowa",
+  "gdzie": "ryc. 16-5"
+ },
+ {
+  "id": "J16-E138",
+  "str": "356",
+  "fakt": "Prążki w podstawie komórek przewodu prążkowanego to w rzeczywistości mitochondria w fałdach błony podstawno-bocznej.",
+  "waga": 1,
+  "karta": "k-16-mitochondria-prazkow",
+  "gdzie": "ryc. 16-6"
+ },
+ {
+  "id": "J16-E139",
+  "str": "356",
+  "fakt": "Skaningowy mikroskop elektronowy: szczytowe końce komórek łączą się przy małym świetle splatającymi się fałdami błony.",
+  "waga": 2,
+  "karta": "k-16-komorka-prazkowana",
+  "gdzie": "ryc. 16-6"
+ },
+ {
+  "id": "J16-E140",
+  "str": "356",
+  "fakt": "Fałdy błony są najbardziej rozwinięte w części podstawnej komórki.",
+  "waga": 2,
+  "karta": "k-16-faldy-podstawne",
+  "gdzie": "ryc. 16-6"
+ },
+ {
+  "id": "J16-E141",
+  "str": "356",
+  "fakt": "Po usunięciu błony podstawnej widać, że fałdy sąsiednich komórek zazębiają się.",
+  "waga": 2,
+  "karta": "k-16-faldy-podstawne",
+  "gdzie": "ryc. 16-6"
+ },
+ {
+  "id": "J16-E142",
+  "str": "356",
+  "fakt": "Powiększenia i barwienia zdjęć na ryc. 16-3 do 16-6 (np. 200×, 400×, 2500×, HE, PT).",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-6",
+  "dlaczego": "dane techniczne preparatów, nie wiedza o narządzie"
+ }
+]

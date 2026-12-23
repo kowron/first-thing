@@ -145,7 +145,7 @@ export function panel(el, o) {
   roz();
 
   return {
-    G, pl, we, dot, tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600, get obrot() { return Ob.stopnie }, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
+    G, pl, we, dot, tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600, get obrot() { return Ob.stopnie }, /** 1, gdy na niskim ekranie po lewej leży otwarta karta – kamera odsuwa wtedy maskotkę w prawo */ get zKarta() { return G.classList.contains('gra-niski') && ka.classList.contains('w') && !ka.classList.contains('zw') && !okna.ile() ? 1 : 0 }, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
     get ust() { return ust }, get jakosc() { return JAKOSC[ust.jakosc] || null },
     gotowe() {
       st.classList.add('z'); setTimeout(() => st.remove(), 900); licznik(); odswiezRog();
