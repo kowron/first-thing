@@ -21,3 +21,26 @@
 - Dolny koniec śledziony z bazy zachodzi na zgięcie lewe do ok. 1 cm.
 ## Dobre sceny do plansz
 `p-jelito-grube`, `p-okreznica-cechy`, `p-slepe-wnetrze`, `p-zastawka-okreznicy`, `p-zwieracz-zastawki-okreznicy`, `p-wyrostek-polozenia`, `p-krezka-okreznicy-esowatej`, `p-odb-wnetrze`, `p-slupy-odbytnicze`, `p-zwieracz-odbytu-zewnetrzny`, `p-odb-otoczenie`, `p-splot-odbytniczy-zewnetrzny`.
+
+# POPRAWKI po kontroli (23.12, ok. 14:35 UTC) – 47 flag i 9 braków
+**Stan: 130/130 pozycji z miejscem, 74,1 tys. trójkątów, `sprawdz grube` 0 uwag.** Wyżej nieaktualne: 116 pozycji, punkt Lanza, przebieg wyrostka, stary zwieracz, dźwigacz i sploty.
+## Flagi – jak rozstrzygnięte
+- **Lanz:** słuszna; pozycja i linia usunięte, nazwa zostaje w opisie ujścia wyrostka (książka nie podaje położenia).
+- **McBurney:** słuszna; ujście przeniesione na ścianę tylno-przyśrodkową, ok. 2,5 cm poniżej zastawki (z 877 na 900 mm). Do punktu (z = 920) brakuje ok. 2 cm i karta o tym mówi: wyżej się nie da, bo jelito ślepe na modelu leży nisko, a zastawka na 924 mm.
+- **Unaczynienie:** okrężnica bez naczyń odbytniczych; wyrostek, jelito ślepe, okrężnica wstępująca, poprzeczna, jej krezka i zgięcie prawe świecą tylko własnymi gałązkami (`_TYLKO` w `nacz_opisy.py`); zwieracz zewnętrzny + t. kroczowa; zgięcie prawe ma t. i ż. okrężniczą środkową. T. i ż. wyrostka mają nowy przebieg (za końcem jelita krętego, brzegiem krezeczki, na końcu wzdłuż wyrostka).
+- **Zastawka okrężnicy:** dwie wargi wokół jednej poprzecznej szczeliny, wędzidełka na jej końcach; ujście to wnętrze szczeliny, nie pierścień.
+- **Wyrostek typowy:** 8–9 cm, zwisa nad brzegiem miednicy i krzyżuje od przodu prawą t. biodrową (widać ją w scenie). Na modelu tuż poniżej podziału t. biodrowej wspólnej, więc krzyżuje t. zewnętrzną; w opisie zostaje książkowe „naczynia biodrowe wspólne”.
+- **Zgięcie kroczowe:** ok. 63° (było 35°), książka 60°.
+- **Odbytnica otwarta:** warstwy zdjęte schodkami (błona zewnętrzna, podłużna, okrężna, podśluzowa, śluzowa), każda świeci po wyborze; fałdy poprzeczne na ok. 2/3 obwodu; zwieracz trzeci to zgrubienie warstwy okrężnej; pierścień, fałdziki i pas skórny z gładkich łatek.
+- **Zwieracz zewnętrzny:** trzy części bez przerw; środkowa z dwóch połówek od kości guzicznej do środka ścięgnistego; włókna podskórnej skrzyżowane. **Dźwigacz:** lejek z wrotami z przodu. **Karb i odbyt:** widać pośladki, a odbyt na dnie szczeliny.
+- **Sploty:** sieć na mięśniówce z odpływem do żył odbytniczych górnej, środkowych i dolnych; kłębki to rozdęcia żył splotu wewnętrznego.
+- **Podpisy w pustce:** każda scena chowa pozycje, których w niej nie widać (`porzadek` w `gr_popr.py`, lista `WOLNE` w `gr_reszta.py`); sceny męskie i żeńskie rozdzielone.
+- **Łatki zgięć, dna, wypukleń, wcięć, fałdów, taśm:** od nowa, gładkie; taśmy bez przerw, zbiegają się u nasady wyrostka. Warstwy ściany okrężnicy i wyrostka świecą po wyborze.
+- **Opisy:** moczowód prawy, sąsiedztwo okrężnicy wstępującej i części kroczowej, więzadło wątrobno-okrężnicze, martwica po podwiązaniu t. odbytniczej górnej, „położenie typowe i cztery inne”, wymiary modelu; usunięte: noworodek, 2–3% bez światła, zdanie o przyczynie bańki.
+- **Telefon, podpisy pod przyciskami:** na zrzutach panelu 390×780 (6 pozycji) nie wchodzą pod przyciski; nic nie zmieniałem.
+## Braki – dodane pozycje
+Mięśnie: marszczący skórę odbytu, odbytniczo-maciczny, odbytniczo-pochwowy. Więzadła: odbytowo-guziczne, krzyżowo-guziczne przednie, środek ścięgnisty krocza. Warstwy: błona zewnętrzna, podśluzowa i śluzowa odbytnicy, śluzowa wyrostka. Sąsiedzi (`p-odb-s-…`): pęcherz, gruczoł krokowy z pęcherzykami i nasieniowodami, cewka z opuszką, macica i pochwa, mięsień guziczny.
+## Zostaje
+- Jelito grube na modelu ma ok. 86 cm (książka 120–150) i 3,5–4,5 cm średnicy; tyle mieści się obok pętli jelita cienkiego. Karta to podaje.
+- Więzadło krzyżowo-guziczne przednie, cewka, nasieniowody i lejek dźwigacza są narysowane według opisu, nie z bazy.
+- Angielski „Uterosacral muscle” jest z Łaciny Brzuszka, w plikach FIPAT go nie ma.

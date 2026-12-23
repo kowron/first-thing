@@ -5,3 +5,4 @@
 14:19 UTC: braki i Łacina sprawdzone (Łacina kompletna). Teraz silnik.
 14:24 UTC: zrzuty pc wszystkich 181 (podglad/kontrola-usta), flagi tekstowe w scratchpad/kusta/flagi_tekst.py; oglądam arkusze 1-31.
 14:28 UTC: arkusze 0-22 obejrzane (m.in. brak podświetlenia części z bar warga/droga; dołki migdałkowe żółte wypukłe romby; poszarpane szczeliny w ścianie bocznej części nosowej).
+14:28 UTC: wszystkie 181 zrzutów pc obejrzane; teraz zbliżenia wątpliwych, telefon, unaczynienie.
