@@ -6,3 +6,4 @@
 - 22:14 UTC PROJEKT-ŚWIATA (generał): start; przeczytane GRA.md i PROJEKT.md, spis 253 kart po krainach, teraz książka i moduły mikroświatów.
 - 22:14 KARTY3-CD: przeczytane s. 334-350 (tekst i skan) i 41 kart J; większość zdań kart wychodzi poza rozdz. 15, więc piszę je od nowa na spisie faktów.
 - 22:16 UTC PRZEJŚCIA (generał): start; czytam GRA.md (wskazane działy), PROJEKT.md, potem kod styków.
+- 22:18 [PODSTAWA-PROGRAMOWA] start: zbieram podstawę programową biologii (P0-P3), granica.md najwcześniej
