@@ -15,7 +15,7 @@ export const LATKI = {
     ["function krok(dt) { S.t += dt;", "function krok(dt) { S.t += dt; if (S.dymek) { P.dymek?.(S.dymek); S.dymek = null }"],
     // sieć zatok (ru.trzymaj, ru.F = luz do ściany w planie): kolumna nie wystarcza, bo za cienką ścianą też jest korytarz
     ["if (wR.s <= .1 || wR.s >= r.L - .1) return 1; const k = r.skala(wR.s);", "if (wR.s <= .1 || wR.s >= r.L - .1) return 1; const k = r.skala(wR.s); if (r.trzymaj) return max(max(r.y(wR.s, wR.x) - wR.y, wR.y - r.y(wR.s, wR.x, true)) / k + marg, (.55 - r.F(wR.s, wR.x)) * .5 + marg * .5);"],
-    ["const k = r.skala(wR.s); let ruszone = false;\n      if (r.sala && g.s < r.sP) {", "const k = r.skala(wR.s); let ruszone = false;\n      if (r.trzymaj) { c.tk = null; if (r.trzymaj(wR)) kam.position.copy(r.xy(wR.s, wR.x, wR.y, p).sub(kO).divideScalar(g.k).applyQuaternion(g.sw.korzen.q)) }\n      else if (r.sala && g.s < r.sP) {"],
+    // (zderzenie kamery w sieci zatok: jedna linia wyżej – wScianie; dawne „ostatnie słowo ściany” zniknęło razem ze starą kamerą)
     // z dwóch wejść w zasięgu wygrywa bliższe i to, ku któremu patrzy maskotka
     ["let t = null, w = null; for (const q of g.sw.wejscia)", "let t = null, w = null, dw = 1e9; const prz_ = g.ru.v3(g.ru.T, g.s, V()).multiplyScalar(cos(g.kier)).addScaledVector(g.ru.v3(g.ru.B, g.s, V()), sin(g.kier)); for (const q of g.sw.wejscia)"], ["if (d < (q.zasieg || 2.7)) { w = q;", "const oc = d / (q.zasieg || 2.7) - .3 * p.dot(prz_) / (p.length() || 1); if (d < (q.zasieg || 2.7) && oc < dw) { dw = oc; w = q;"],
     ["const kk = sw.ru.skala(k.s), s = max(1.5 * kk, k.s - 1.3 * kk); naMiejsce(sw, s,", "const kk = sw.ru.skala(k.s), s = max(1.5 * kk, k.s - 1.3 * kk); if (sw.ru.trzymaj) naMiejsce(sw, k.s, k.x, .5); else naMiejsce(sw, s,"],

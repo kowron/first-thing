@@ -36,308 +36,405 @@ def karta(id_, zast, **pola):
 
 karta(
     'drogi-zolciowe', ['drogi-zolciowe'],
-    t='Drzewo żółci: od kanalika do grubego pnia', la='ductus biliferi', en='Biliary tree', str='368–369, 371',
-    kr='Drobne strużki żółci łączą się w coraz szersze koryta, jak gałęzie w pień. Tutaj przewód wątrobowy lewy i prawy '
-       'zlewają się we wspólny, do którego niżej dołączy przewód pęcherzykowy.',
-    wi=p('Żółć rodzi się w hepatocytach i od razu rusza w drogę. Komórki wlewają do kanalików wodę, a z nią to, z czego składa się żółć: choćby bilirubinę czy kwasy żółciowe. Kanaliki to wąskie rowki między sąsiadami, uszczelnione tak, żeby nic nie uciekało na boki.',
-         'Potem płyn wpada do szerszych kanalików Heringa, dalej do przewodów leżących tuż obok płacika i do międzypłacikowych w przestrzeniach wrotnych, a te uchodzą do przewodów coraz wyższego rzędu. Każde spotkanie dwóch strumieni daje szerszy korytarz, więc całość przypomina drzewo: liście tkwią w miąższu, a pień wystaje z wątroby.',
-         'Stoisz u nasady tego pnia. Dwa ostatnie konary, przewód wątrobowy lewy i przewód wątrobowy prawy, stapiają się w przewód wątrobowy wspólny. Kawałek dalej od boku dochodzi przewód pęcherzykowy, który biegnie od magazynu żółci. Co powstaje z ich spotkania, zobaczysz tuż za rozwidleniem.',
-         'Kierunek łatwo wyczuć. Idąc pod prąd, zbliżasz się do miejsca produkcji i mijasz coraz cieńsze rozgałęzienia. Płynąc z prądem, zmierzasz ku dwunastnicy, gdzie żółć jest potrzebna do trawienia i wchłaniania tłuszczów.'),
-    punkty=['hepatocyty → kanaliki → kanaliki Heringa → przewody',
-            'przewód wątrobowy lewy + prawy = przewód wątrobowy wspólny',
-            'do wspólnego dochodzi przewód pęcherzykowy',
-            'im bliżej wyjścia z wątroby, tym grubsza rura'],
-    tab=[['Piętro drzewa', 'Gdzie je znajdziesz'],
-         ['kanalik żółciowy', 'między hepatocytami'],
-         ['kanalik Heringa', 'na obwodzie płacika'],
-         ['przewód międzypłacikowy', 'w przestrzeni wrotnej'],
-         ['przewody lewy i prawy', 'przy wyjściu z wątroby'],
-         ['przewód wątrobowy wspólny', 'tu, gdzie stoisz']],
+    t='Drzewo żółciowe: od szpary w miąższu do pnia', la='ductus biliferi', en='Biliary tree', str='361–364, 366, 368–369',
+    kr='Żółć płynie najpierw kanalikami bez własnej ściany (szparami między hepatocytami), potem kanalikami Heringa i '
+       'przewodami międzypłacikowymi. Lewy i prawy przewód wątrobowy łączą się tutaj we wspólny.',
+    wi=p('Kanalik żółciowy to rowek w błonach dwóch sąsiednich hepatocytów (komórek wątroby), uszczelniony obwódkami '
+         'zamykającymi (połączeniami ścisłymi). Płyn biegnie nim od środka płacika ku obwodowi, czyli pod prąd krwi, która '
+         'zatokami (szerokimi włośniczkami wątroby) spływa do żyły środkowej.',
+         'Przy brzegu płacika szpary uchodzą do kanalików Heringa, pierwszego odcinka z prawdziwą ścianą z komórek. Dalej '
+         'idą przewody w tkance łącznej wokół płacika, a potem międzypłacikowe: w każdej przestrzeni wrotnej leżą jeden lub '
+         'dwa, obok gałęzi żyły wrotnej i tętnicy wątrobowej (to triada). Od strony szkiełka poznasz je po pierścieniu '
+         'sześciennych albo walcowatych komórek i wyraźnej łącznotkankowej pochewce.',
+         'Coraz większe drogi scalają się w przewód wątrobowy prawy i lewy. Ich połączenie daje przewód wątrobowy wspólny, '
+         'pień całego zbieżnego drzewa, w którym właśnie stoisz. Niżej dołącza przewód pęcherzykowy z pęcherzyka i od tego '
+         'miejsca droga nazywa się przewodem żółciowym wspólnym.'),
+    punkty=['Kanalik – bez nabłonka, uszczelniony obwódkami zamykającymi',
+            'Kanalik Heringa – pierwsze cholangiocyty, sześcienne',
+            'Triada – przewód, gałąź żyły wrotnej, gałąź tętnicy',
+            'Kierunek – od środka płacika na obwód, przeciwnie do krwi',
+            'Prawy i lewy – zlewają się w wątrobowy wspólny'],
+    tab=[['Piętro drzewa', 'Co tworzy ścianę'],
+         ['kanalik żółciowy', 'błony dwóch hepatocytów'],
+         ['kanalik Heringa', 'cholangiocyty sześcienne'],
+         ['przewód międzypłacikowy', 'nabłonek sześcienny lub walcowaty, pochewka łączna'],
+         ['przewody pozawątrobowe', 'nabłonek walcowaty, pod nim tkanka łączna i mięśnie']],
     swiat='Rozwidlenie w kształcie litery Y: dwie złociste odnogi łączą się w szerszy kanał; po dnie płyną strużki żółci, '
           'a za połączeniem nurt grubieje i przyspiesza.',
-    polacz=['k-16-przewody-lacza-sie', 'k-16-przewod-zolciowy'])
+    polacz=['k-16-przewody-lacza-sie', 'k-16-przewod-zolciowy', 'k-16-cholangiocyty'])
 
 karta(
     'przewod-zolciowy', ['przewod-zolciowy', 'przewody-warstwy'],
-    t='Przewód żółciowy wspólny i jego mięśnie', la='ductus choledochus', en='Common bile duct', str='368–369',
-    kr='Za ujściem przewodu pęcherzykowego idziesz przewodem żółciowym wspólnym prosto do dwunastnicy. Pod nabłonkiem ma skąpą tkankę łączną i cienki płaszcz mięśni gładkich, który przy jelicie wyraźnie grubieje.',
-    wi=p('Tu dwie trasy stają się jedną. Z góry płynie przewód wątrobowy wspólny, niosący żółć prosto z wątroby, a z boku wpada przewód pęcherzykowy, łączący szlak z magazynem. Po ich zespoleniu korytarz nosi nazwę przewodu żółciowego wspólnego i prowadzi w dół. Tuż przed światłem dwunastnicy spotka jeszcze główny przewód trzustkowy, więc obie wydzieliny wyjdą razem.',
-         'Zajrzyj pod wyściółkę. Najpierw leży tam blaszka właściwa błony śluzowej, głębiej błona podśluzowa, obie raczej cienkie. Całość otacza od zewnątrz niewielka warstwa mięśni gładkich. Tak samo urządzone są przewody wątrobowe i pęcherzykowy, więc ten schemat przyda ci się na całej trasie przez drogi żółciowe.',
-         'Mięśniówka nie jest jednak wszędzie jednakowa. Wysoko to ledwie delikatna obręcz, a w miarę schodzenia ku jelitu pęczki stają się coraz mocniejsze. Finał czeka w brodawce dwunastniczej, gdzie włókna tworzą zwieracz regulujący dopływ żółci. Zapamiętaj ten gradient: przy wątrobie cienko, przy jelicie grubo, bo tam trzeba decydować o przepływie.'),
-    punkty=['przewód wątrobowy wspólny + pęcherzykowy = żółciowy wspólny',
-            'blaszka właściwa i błona podśluzowa dość cienkie',
-            'z zewnątrz cienka mięśniówka gładka',
-            'mięśni przybywa w stronę dwunastnicy',
-            'na końcu zwieracz w brodawce'],
-    tab=[['Warstwa', 'Jak wygląda'],
-         ['nabłonek', 'jeden rząd cholangiocytów'],
-         ['blaszka właściwa i podśluzowa', 'dość cienkie'],
-         ['mięśnie gładkie', 'skąpe u góry, grube przy dwunastnicy']],
+    t='Przewód żółciowy wspólny: warstwy i mięśnie', la='ductus choledochus', en='Common bile duct', str='368–369',
+    kr='Powstaje z przewodu wątrobowego wspólnego i pęcherzykowego. Pod nabłonkiem walcowatym leżą cienkie blaszka '
+       'właściwa i błona podśluzowa, a skąpa mięśniówka gładka grubieje ku dwunastnicy i w brodawce tworzy zwieracz.',
+    wi=p('Tu dwa strumienie schodzą się w jeden. Z góry przewód wątrobowy wspólny niesie żółć prosto z wątroby, z boku '
+         'dochodzi przewód pęcherzykowy z magazynu. Tym samym korytarzem idzie więc do jelita i żółć świeża, i ta '
+         'zagęszczona, wyrzucana po posiłku. Na końcu droga wchodzi w bańkę wątrobowo-trzustkową przy dwunastnicy.',
+         'Licząc od światła, przekrój ściany wygląda tak: jeden rząd walcowatych cholangiocytów, blaszka właściwa '
+         '(luźna tkanka łączna tuż pod nabłonkiem), błona podśluzowa i mięśnie gładkie. Wszystko pod nabłonkiem jest '
+         'skromne. Przewody wątrobowe i pęcherzykowy zbudowane są według tego samego planu.',
+         'Zmienia się głównie mięśniówka. Wysoko włókien jest mało, ku dwunastnicy pęczki robią się coraz grubsze, a w '
+         'brodawce dwunastniczej układają się w zwieracz (pierścień zamykający ujście). To on, a nie sam długi przewód, '
+         'rozstrzyga, kiedy żółć trafi do jelita cienkiego. Gdybyś szukał w preparacie miejsca blisko jelita, poznasz je '
+         'po wyraźnie grubszym płaszczu mięśniowym.'),
+    punkty=['Początek – wątrobowy wspólny plus pęcherzykowy',
+            'Nabłonek – jednowarstwowy walcowaty z cholangiocytów',
+            'Pod nim – cienka blaszka właściwa i podśluzówka',
+            'Mięśnie – coraz grubsze ku dwunastnicy',
+            'Zwieracz w brodawce – steruje dopływem żółci'],
+    tab=[['Miejsce', 'Mięśniówka gładka'],
+         ['bliżej wątroby', 'cienka, skąpa'],
+         ['bliżej dwunastnicy', 'grubsze pęczki'],
+         ['brodawka dwunastnicza', 'zwieracz']],
     swiat='W bocznej ścianie duży otwór przewodu pęcherzykowego z drugą, ciemniejszą strużką; obie mieszają się i płyną '
           'w dół; przez ścianę prześwitują okrężne włókna mięśni, ku dołowi coraz gęstsze.',
     polacz=['k-16-przewod-pecherzykowy', 'k-16-banka', 'k-16-cholangiocyty'])
 
 karta(
     'cholangiocyty', ['cholangiocyty'],
-    t='Cholangiocyty: jeden rząd komórek w drogach żółci', la='cholangiocyti', en='Cholangiocytes', str='368–369, 371',
-    kr='Drogi żółciowe wyściela pojedyncza warstwa cholangiocytów, komórek sześciennych albo walcowatych, często niskich. Jedynym wyjątkiem są tutaj kanaliki żółciowe: to szpary między hepatocytami, pozbawione własnego nabłonka.',
-    wi=p('Przyjrzyj się brukowi pod stopami. To cholangiocyty, komórki nabłonkowe dróg żółciowych. Ustawiają się w jednym rzędzie, a ich wysokość bywa różna: od kostki po niski słupek. W przewodach wątrobowych, pęcherzykowym i żółciowym wspólnym nabłonek opisuje się jako jednowarstwowy walcowaty, a pod nim leży cienka blaszka właściwa.',
-         'Takie same komórki, w skromniejszym wydaniu, budują drobne przewodziki ukryte głęboko w wątrobie. Duża rura poza narządem i cienka rurka w jego wnętrzu mają więc bardzo podobną wyściółkę. Różnią się głównie średnicą i tym, co znajdziesz dookoła. Pod mikroskopem mały przewód żółciowy poznasz po równym wianuszku komórek z okrągłymi jądrami.',
-         'Dobry chwyt do porównań: w największych przewodach ślinianek nabłonek bywa wielowarstwowy, a drogi żółciowe trzymają się jednego rzędu aż do końca.',
-         'A kanaliki? Ich ściankę tworzą błony dwóch sąsiednich hepatocytów, spięte połączeniami zamykającymi, więc osobnej wyściółki tam nie ma. Cholangiocyty pojawiają się dopiero dalej, począwszy od kanalików Heringa. W pęcherzyku ta sama rodzina dostaje dodatkowe zajęcie: wyciąga z żółci wodę.'),
-    punkty=['nabłonek jednowarstwowy z cholangiocytów',
-            'kształt: sześcienny do walcowatego, nieraz niski',
-            'podobne do komórek małych przewodów w wątrobie',
-            'kanaliki żółciowe nie mają własnej wyściółki'],
-    tab=[['Odcinek', 'Co stanowi wyściółkę'],
-         ['kanalik żółciowy', 'błony dwóch hepatocytów'],
-         ['kanalik Heringa i przewodziki', 'sześcienne lub walcowate cholangiocyty'],
-         ['duże przewody', 'cholangiocyty, zwykle walcowate'],
-         ['pęcherzyk', 'walcowate cholangiocyty pobierające wodę']],
+    t='Cholangiocyty: komórki, które wyściełają żółć', la='cholangiocyti', en='Cholangiocytes', str='361, 364, 366, 368–369, 371',
+    kr='Cholangiocyty to komórki nabłonka dróg żółciowych, sześcienne lub walcowate, w jednej warstwie. Wyściełają '
+       'wszystko od kanalików Heringa w dół; kanalik żółciowy ich nie ma, bo tworzą go błony hepatocytów.',
+    wi=p('Kształt zależy od piętra: w kanalikach Heringa komórki są sześcienne, w przewodach międzypłacikowych sześcienne '
+         'lub walcowate, w dużych drogach poza wątrobą walcowate, nieraz niskie. Te z zewnątrz wątroby przypominają '
+         'krewniaków z drobnych przewodów w miąższu, więc w mikroskopie łączy je jeden obraz: równy rząd jąder wokół '
+         'światła.',
+         'Od hepatocytu odróżnisz je łatwo. Hepatocyt to wielka, wielościenna komórka z dużym, okrągłym jądrem pośrodku i '
+         'kwasochłonną (różową w HE) cytoplazmą pełną mitochondriów; żółć produkuje. Cholangiocyt jest mniejszy, tworzy '
+         'rurę i prowadzi płyn, a w pęcherzyku dodatkowo wyciąga z niego wodę.',
+         'Dwie rzeczy egzaminacyjne. Między cholangiocytami kanalików Heringa, przy przestrzeniach wrotnych, siedzą komórki '
+         'progenitorowe (rezerwa do odnowy), z których mogą powstać zarówno nowe hepatocyty, jak i nowe cholangiocyty. A '
+         'w klinice: większość złośliwych nowotworów wątroby wywodzi się właśnie z hepatocytów albo z cholangiocytów.'),
+    punkty=['Jedna warstwa – sześcienne lub walcowate',
+            'Zaczynają się – w kanalikach Heringa',
+            'Kanalik żółciowy – bez nich, tylko błony hepatocytów',
+            'Kanaliki Heringa – komórki progenitorowe dla obu typów',
+            'Nowotwory wątroby – z hepatocytów lub cholangiocytów'],
+    tab=[['Cecha', 'Cholangiocyt', 'Hepatocyt'],
+         ['wielkość i kształt', 'mały, sześcienny lub walcowaty', 'duży, wielościenny'],
+         ['co robi', 'ściana przewodów', 'produkcja i wydzielanie żółci'],
+         ['jądro', 'w rzędzie wokół światła', 'duże, w środku, często dwa']],
     swiat='Równy bruk z jednej warstwy niskich, wielokątnych komórek z okrągłymi jądrami; jedna lekko podświetlona, '
           'z podpisem „cholangiocyt”; bliżej pęcherzyka komórki stają się wyższe.',
-    polacz=['k-16-pecherzyk-sciana', 'k-16-hering'])
+    polacz=['k-16-pecherzyk-sciana', 'k-16-hering', 'k-16-drogi-zolciowe'])
 
 karta(
     'przewod-pecherzykowy', ['przewod-pecherzykowy'],
-    t='Przewód pęcherzykowy: bocznica ze śluzem', la='ductus cysticus', en='Cystic duct', str='368–369, 371',
-    kr='Boczna odnoga łącząca główną trasę z magazynem. Tędy żółć skręca do pęcherzyka, gdzie jakiś czas czeka i gęstnieje. W niektórych odcinkach ściany siedzą gruczoły śluzowe.',
-    wi=p('Jesteś w łączniku między przewodem wątrobowym wspólnym a pęcherzykiem żółciowym. Ruch odbywa się tu w obie strony, choć nie jednocześnie. Między posiłkami część żółci płynącej z wątroby skręca w tę odnogę i trafia do zbiornika na przechowanie. Po posiłku pęcherzyk się kurczy i zapas, już bardziej skupiony, wraca tym samym korytarzem, a potem spływa ku dwunastnicy.',
-         'Ściana przypomina pozostałe większe drogi żółciowe: nabłonek z cholangiocytów, pod nim niezbyt obfita tkanka łączna i cienka mięśniówka. Wyróżnia ją jedno. Miejscami ma gruczoły śluzowe, których ujścia wyglądają jak jasne punkciki. Nie ciągną się równo przez całą długość, tylko zajmują wybrane fragmenty, więc w jednym przekroju je zobaczysz, a w innym nie.',
-         'Żeby nie pomylić nazw: ten przewód to tylko dojazd do magazynu i obsługuje wyłącznie pęcherzyk. Droga, która prowadzi stąd aż do jelita, to już inny odcinek. Na schemacie dróg żółciowych szukaj więc krótkiej, bocznej gałązki, którą strzałki mogą biec raz w jedną, raz w drugą stronę.'),
-    punkty=['łączy pęcherzyk z przewodem wątrobowym wspólnym',
-            'droga do magazynu i z powrotem',
-            'w pęcherzyku żółć czeka i się zagęszcza',
-            'miejscami gruczoły śluzowe'],
-    tab=[['Kiedy', 'Kierunek', 'Jaka żółć'],
-         ['między posiłkami', 'do pęcherzyka', 'świeża, wodnista'],
-         ['po posiłku', 'z pęcherzyka', 'zagęszczona']],
+    t='Przewód pęcherzykowy: dwukierunkowa bocznica', la='ductus cysticus', en='Cystic duct', str='368–369, 371',
+    kr='Łączy pęcherzyk z przewodem wątrobowym wspólnym. Tędy żółć wpływa do magazynu, a po skurczu pęcherzyka wypływa '
+       'z powrotem. Wyściela go nabłonek walcowaty z cholangiocytów, a miejscami w ścianie są gruczoły śluzowe.',
+    wi=p('Wątroba wytwarza żółć bez przerwy, a jelito potrzebuje jej najbardziej, gdy dotrze tam tłusty posiłek. Ta '
+         'bocznica rozwiązuje problem: kieruje zapas do pęcherzyka, gdzie płyn czasowo czeka i gęstnieje. Gdy komórki '
+         'jelita wypuszczą cholecystokininę (CCK) i mięśnie pęcherzyka się skurczą, ta sama droga wyprowadza zawartość '
+         'do przewodu żółciowego wspólnego.',
+         'Plan ściany jest taki jak w innych dużych drogach żółciowych: jednowarstwowy nabłonek walcowaty, pod nim dość '
+         'cienkie blaszka właściwa i błona podśluzowa, a od zewnątrz niewielka warstwa mięśni gładkich.',
+         'Wyróżnikiem są gruczoły śluzowe, obecne w części odcinków. Śluz to lepki żel z mucyn (dużych glikoprotein, które '
+         'wiążą wodę). Jeśli kamień zablokuje tę bocznicę, pęcherzyk nie może normalnie przyjmować ani oddawać żółci; '
+         'niedrożność i stan zapalny to powody, dla których narząd czasem trzeba usunąć.'),
+    punkty=['Łączy – pęcherzyk z wątrobowym wspólnym',
+            'Ruch – do magazynu i po posiłku z powrotem',
+            'Nabłonek – walcowaty z cholangiocytów',
+            'Gruczoły śluzowe – w niektórych odcinkach',
+            'Mięśniówka gładka – cienka, na zewnątrz'],
+    tab=[['Cecha', 'Przewód pęcherzykowy', 'Przewód żółciowy wspólny'],
+         ['nabłonek', 'walcowaty', 'walcowaty'],
+         ['gruczoły śluzowe', 'w niektórych odcinkach', 'podręcznik ich nie wymienia'],
+         ['mięśniówka', 'cienka', 'grubieje ku dwunastnicy']],
     swiat='Wąski, kręty korytarz; w ścianie co kilka kroków małe jasne ujścia gruczołów, z których sączy się przezroczysty '
-          'śluz; żółć sunie ku jezioru, a po skurczu pęcherzyka zawraca.',
-    polacz=['k-16-pecherzyk'])
+          'śluz; żółć sunie w stronę jeziora, a po skurczu pęcherzyka zawraca.',
+    polacz=['k-16-pecherzyk', 'k-16-przewod-zolciowy'])
 
 karta(
     'pecherzyk', ['pecherzyk', 'cck'],
-    t='Magazyn na żądanie: 30–50 ml i sygnał CCK', la='vesica biliaris (fellea); cholecystokininum',
+    t='Pęcherzyk i CCK: od tłuszczu do skurczu', la='vesica biliaris (fellea); cholecystokininum',
     en='Gallbladder and cholecystokinin', str='334, 351, 369–371',
-    kr='Gruszka pod wątrobą mieści 30–50 ml zagęszczonej żółci. Kiedy do jelita cienkiego trafiają tłuszcze, hormon CCK '
-       'każe jej się skurczyć i porcja płynie do dwunastnicy.',
-    wi=p('Pęcherzyk żółciowy to wydrążony woreczek w kształcie gruszki, przyrośnięty do spodu wątroby. Hepatocyty robią '
-         'żółć na okrągło, a jelito potrzebuje jej najbardziej wtedy, gdy trawi. Zbiornik godzi te dwa rytmy: przyjmuje '
-         'zapas, zagęszcza go, przechowuje i czeka. W małej objętości mieści się dzięki temu dużo składników, bez których '
-         'trudno strawić i wchłonąć tłuszcze.',
-         'Sygnał do opróżnienia przychodzi z jelita. Tłuszcz z pokarmu pobudza komórki enteroendokrynne (tak zwane komórki '
-         'I, obecne między innymi w dwunastnicy), a one uwalniają cholecystokininę, w skrócie CCK. Hormon dociera do '
-         'mięśniówki pęcherzyka i wywołuje jej skurcz. Żółć przeciska się przez przewód pęcherzykowy, dalej wspólnym '
-         'i ląduje dokładnie tam, gdzie tłuszcz już czeka.',
-         'Ten sam hormon nakłania też trzustkę do wyrzutu enzymów, więc obie pomoce trawienne zjawiają się razem. Nazwa '
-         'mówi sama za siebie: po grecku chole to żółć, kystis to pęcherz, a kinein znaczy poruszać.'),
-    punkty=['gruszka pod wątrobą, 30–50 ml',
-            'przyjmuje, zagęszcza, przechowuje, oddaje po posiłku',
-            'tłuszcze → komórki I → CCK → skurcz mięśni',
-            'CCK pobudza też enzymy trzustki'],
-    klin='Niedrożny lub przewlekle zapalny pęcherzyk bywa usuwany. Żółć spływa wtedy z wątroby prosto do jelit, bez '
-         'magazynowania i zagęszczania, a podręcznik zalicza to do zmian o kilku poważnych skutkach dla trawienia.',
+    kr='Magazyn w kształcie gruszki, pod wątrobą, mieści 30–50 ml zagęszczonej żółci. Tłuszcz w jelicie cienkim pobudza '
+       'komórki I do wydzielenia cholecystokininy (CCK), ta kurczy mięśniówkę i żółć płynie do dwunastnicy.',
+    wi=p('Pęcherzyk to pusty w środku worek przytwierdzony do spodu wątroby. Przyjmuje, przechowuje i zagęszcza żółć, a '
+         'po posiłku ją oddaje. Dzięki temu jelito dostaje skoncentrowaną porcję akurat wtedy, gdy trzeba rozbić tłuszcz '
+         'na drobne krople (emulgacja) i go wchłonąć.',
+         'Łańcuch opróżniania: tłuszcz z pokarmu dociera do dwunastnicy, komórki I (enteroendokrynne, czyli wydzielające '
+         'hormony w nabłonku jelita) uwalniają CCK do krwi, mięśniówka gładka pęcherzyka się kurczy, a żółć rusza '
+         'przewodem pęcherzykowym i żółciowym wspólnym do jelita. Ten sam hormon każe trzustce wypuszczać enzymy i hamuje '
+         'wydzielanie kwasu w żołądku.',
+         'Nie myl CCK z sekretyną z komórek S: ta zamawia głównie wodę i wodorowęglany (HCO3⁻). Gdy pęcherzyk jest '
+         'niedrożny albo przewlekle zapalny, usuwa się go; żółć spływa wtedy z wątroby prosto do jelit, bez magazynowania '
+         'i zagęszczania. Junqueira ocenia następstwa dla trawienia jako poważne.'),
+    punkty=['Pojemność – 30–50 ml zagęszczonej żółci',
+            'Bodziec – tłuszcz pokarmowy w jelicie cienkim',
+            'CCK z komórek I – skurcz pęcherzyka i enzymy trzustki',
+            'Sekretyna z komórek S – woda i wodorowęglany',
+            'Po usunięciu – żółć płynie prosto do jelit'],
+    tab=[['Hormon i komórka', 'Pobudza', 'Hamuje'],
+         ['CCK, komórki I', 'skurcz pęcherzyka, enzymy trzustkowe', 'kwas żołądkowy'],
+         ['sekretyna, komórki S', 'woda i HCO3⁻ w trzustce i pęcherzyku', 'kwas żołądkowy i opróżnianie żołądka']],
     swiat='Baniasta komora zwężająca się ku wylotowi, na dnie jezioro ciemnozłotej żółci; ze ścianowych naczyń nadpływają '
-          'świecące kropki hormonu, po chwili cała komora się zaciska i jedna fala rusza ku przewodowi.',
+          'świecące kropki hormonu i cała komora zaciska się, a jezioro jedną falą rusza ku przewodowi.',
     polacz=['k-16-pecherzyk-sciana', 'k-16-zageszczanie', 'k-16-cck-trzustka'])
 
 karta(
     'pecherzyk-sciana', ['pecherzyk-sciana', 'pecherzyk-nablonek'],
-    t='Ściana pęcherzyka: fałdy, śluz i mięśnie na krzyż', la='tunicae vesicae felleae',
-    en='Layers and mucosa of the gallbladder', str='369–372',
-    kr='Mocno pofałdowana śluzówka z walcowatymi cholangiocytami, cienka mięśniówka o włóknach w różnych kierunkach, '
-       'a na zewnątrz przydanka lub błona surowicza. Grubej podśluzówki tu nie ma.',
-    wi=p('Od środka widać las fałdów. Sterczą najwyżej, gdy zbiornik jest pusty, a w miarę napełniania się prostują. Dają '
-         'ogromną powierzchnię styku z żółcią. Pokrywa je nabłonek jednowarstwowy walcowaty, pod którym leży dobrze '
-         'ukrwiona blaszka właściwa.',
-         'Komórki wyściółki wyspecjalizowały się w wychwytywaniu wody, ale potrafią też coś dać od siebie: wydzielają '
-         'śluz. Na egzaminie, pytany o rolę pęcherzyka, wskaż wydzielanie śluzu. Rozcieńczanie żółci odpada, wchłanianie jej w całości też, bo z zawartości znika głównie woda.',
-         'Głębiej biegnie cienka błona mięśniowa. Jej pęczki krzyżują się pod różnymi kątami, dlatego skurcz ściska worek '
-         'ze wszystkich stron naraz i opróżnianie idzie sprawnie. Zewnętrzna osłona zależy od sąsiedztwa: tam, gdzie '
-         'pęcherzyk przylega do wątroby, jest to przydanka z tkanki łącznej, a na wolnej powierzchni błona surowicza. '
-         'Na preparacie barwionym HE szukaj od góry palczastych fałdów, niżej pasm mięśni, a na dnie luźnej, jasnej '
-         'przydanki.'),
-    punkty=['fałdy najlepiej widać w pustym pęcherzyku',
-            'nabłonek jednowarstwowy walcowaty i unaczyniona blaszka właściwa',
-            'wydziela śluz; nie ma grubej podśluzówki',
-            'mięśnie w wielu kierunkach ułatwiają opróżnianie',
-            'przydanka od strony wątroby, surowicza na wolnej stronie'],
-    tab=[['Warstwa', 'Co ją wyróżnia'],
-         ['błona śluzowa', 'fałdy, komórki walcowate, naczynia w blaszce'],
-         ['błona mięśniowa', 'cienka, pęczki w różne strony'],
-         ['przydanka', 'po stronie przyrośniętej do wątroby'],
-         ['błona surowicza', 'na powierzchni odsłoniętej']],
+    t='Ściana pęcherzyka w HE: fałdy bez podśluzówki', la='tunicae vesicae felleae',
+    en='Gallbladder wall and mucosa', str='369–372',
+    kr='Od środka: pofałdowana śluzówka z nabłonkiem walcowatym i mocno unaczynioną blaszką właściwą, cienka mięśniówka '
+       'z pęczkami w wielu kierunkach, na zewnątrz przydanka lub błona surowicza. Grubej błony podśluzowej brak.',
+    wi=p('Preparat barwiony HE zaczynasz od góry. Widać liczne, wysokie fałdy, szczególnie wyraźne przy pustym pęcherzyku; '
+         'przy napełnianiu prostują się. Pokrywa je jeden rząd walcowatych cholangiocytów, wyspecjalizowanych w '
+         'pobieraniu wody. Pod nimi leży typowa blaszka właściwa z gęstą siecią naczyń. Duże pole powierzchni i bliskość '
+         'krwi to przepis na szybkie zagęszczanie.',
+         'Niżej jest cienka błona mięśniowa. Jej pęczki przecinają się w różnych kierunkach, więc skurcz ściska worek ze '
+         'wszystkich stron i łatwiej go opróżnić. Osobnej, grubej podśluzówki, znanej z jelit, tu nie znajdziesz.',
+         'Zewnętrzna okrywa zależy od sąsiada. Gdzie narząd przylega do wątroby, ma przydankę (luźną tkankę łączną), a '
+         'na wolnej powierzchni błonę surowiczą z mezotelium, więc surowicza nie obejmuje go w całości. Przy szczytach '
+         'komórek widać też rozsiane ziarnistości ze śluzem: pęcherzyk śluz wydziela, a żółci nie rozcieńcza.'),
+    punkty=['Fałdy – najwyraźniejsze w pustym pęcherzyku',
+            'Nabłonek – jednowarstwowy walcowaty, pobiera wodę',
+            'Mięśnie – pęczki w różnych kierunkach',
+            'Przydanka przy wątrobie, surowicza na wolnej stronie',
+            'Bez grubej podśluzówki; komórki wydzielają śluz'],
+    tab=[['Warstwa', 'Po czym poznać'],
+         ['śluzówka', 'fałdy, walcowaty nabłonek, naczynia w blaszce'],
+         ['mięśniówka', 'cienka, włókna w wielu kierunkach'],
+         ['przydanka', 'od strony wątroby, tkanka łączna'],
+         ['surowicza', 'od strony wolnej, z mezotelium']],
     swiat='Las wysokich, siatkowatych fałdów z drobnymi grudkami śluzu na grzbietach; pod śluzówką prześwituje '
-          'skrzyżowana plecionka włókien mięśniowych, a za jedną ścianą majaczy ciemnobrązowy zarys wątroby.',
-    polacz=['k-16-pompy-sodowe', 'k-16-pecherzyk'])
+          'skrzyżowana plecionka włókien mięśniowych, a po jednej stronie ciemnobrązowy zarys wątroby.',
+    polacz=['k-16-pompy-sodowe', 'k-16-zageszczanie', 'k-16-cholangiocyty'])
 
 karta(
     'zageszczanie', ['zageszczanie', 'kamica'],
-    t='Gęstsza żółć i skąd biorą się kamienie', la='concentratio bilis; cholelithiasis',
-    en='Bile concentration and gallstones', str='369–370',
-    kr='Pęcherzyk odciąga z żółci wodę, więc reszta robi się coraz bardziej stężona. Gdy cholesterolu lub bilirubiny '
-       'jest w niej od początku za dużo, z nadmiaru mogą wytrącić się kamienie.',
-    wi=p('Woda znika z jeziora dzięki pracy nabłonka. Komórki płacą energią za przenoszenie jonów sodu, a woda rusza za '
-         'nimi sama. Że to transport czynny, zdradza komplet cech: wyraźne mitochondria, mikrokosmki i duże odstępy między '
-         'sąsiednimi komórkami. Zysk to oszczędność miejsca w magazynie, ale ma on swoją cenę.',
-         'Im mniej rozpuszczalnika, tym więcej składników w każdym mililitrze. Zdrowa żółć znosi to dobrze. Kłopot '
-         'zaczyna się, gdy już na starcie niesie nadmiar czegoś, co i tak zawsze w niej jest. Wtedy w pęcherzyku albo '
-         'w przewodach mogą rosnąć kamienie. Najczęściej cholesterolowe, z przesycenia cholesterolem.',
-         'Druga grupa to kamienie barwnikowe, brązowe lub czarne. Sprzyja im zbyt dużo niesprzężonej bilirubiny, co '
-         'zdarza się przy długotrwałym rozpadzie erytrocytów, na przykład w anemii sierpowatej. Kamyk porwany przez nurt '
-         'może zablokować odpływ, częściej jednak kończy się zapaleniem pęcherzyka, nagłym albo ciągnącym się długo.'),
-    punkty=['sód przepompowany, woda płynie za nim',
-            'mitochondria, mikrokosmki i szpary świadczą o transporcie czynnym',
-            'nadmiar składników i ubytek wody sprzyjają kamicy',
-            'częściej zapalenie pęcherzyka niż zatkanie dróg'],
-    tab=[['Kamień', 'Skąd się bierze'],
-         ['cholesterolowy (najczęstszy)', 'żółć przesycona cholesterolem'],
-         ['barwnikowy, brązowy lub czarny', 'dużo niesprzężonej bilirubiny, np. przewlekła hemoliza']],
-    klin='Kamica żółciowa (cholelithiasis) grozi zapaleniem pęcherzyka (cholecystitis), ostrym lub przewlekłym, a rzadziej zatkaniem dróg.',
+    t='Gęsta żółć i dwa rodzaje kamieni', la='concentratio bilis; cholelithiasis',
+    en='Bile concentration and gallstones', str='364–365, 369–370',
+    kr='Usuwanie wody zagęszcza cholesterol i bilirubinę. Gdy któregoś jest za dużo, powstają kamienie: cholesterolowe, '
+       'najczęstsze, albo brązowe i czarne (barwnikowe) z niesprzężonej bilirubiny, typowe dla przewlekłej hemolizy.',
+    wi=p('Nabłonek najpierw pompuje sód na zewnątrz komórki, przez błonę od spodu i boków, a woda z żółci idzie potem '
+         'za nim sama. Mitochondria, mikrokosmki i szerokie szpary między komórkami zdradzają ten czynny transport. Po '
+         'nim zostaje mniej płynu z tymi samymi składnikami: kwasami i solami żółciowymi, fosfolipidami, cholesterolem i '
+         'bilirubiną.',
+         'Stąd ryzyko kamicy (cholelithiasis), czyli kamieni w pęcherzyku lub w drogach żółciowych. Zagrożona jest zwykle '
+         'żółć, która już wcześniej ma nadmiar któregoś ze swoich prawidłowych składników. Cholesterol sam w wodzie się '
+         'nie rozpuszcza; w roztworze trzymają go sole żółciowe i fosfolipidy. Gdy jest go zbyt dużo, wytrąca się i '
+         'rośnie kamień cholesterolowy.',
+         'Kamienie barwnikowe (pigmentowe) biorą się z bilirubiny niesprzężonej, czyli bez przyłączonego kwasu '
+         'glukuronowego, słabo rozpuszczalnej. Przy stałym rozpadzie krwinek, jak w anemii sierpowatej, hemu do '
+         'przerobienia jest bardzo dużo.',
+         'Kamień może zamknąć drogę żółci, ale częściej kończy się to zapaleniem pęcherzyka (cholecystitis), ostrym albo '
+         'przewlekłym.'),
+    punkty=['Cholesterolowe – najczęstsze, z przesycenia żółci',
+            'Barwnikowe – brązowe lub czarne, niesprzężona bilirubina',
+            'Hemoliza – np. anemia sierpowata',
+            'Powikłania – niedrożność i zapalenie pęcherzyka',
+            'Miejsce – pęcherzyk albo drogi żółciowe'],
+    tab=[['Rodzaj kamienia', 'Skąd się bierze'],
+         ['cholesterolowy', 'za dużo cholesterolu w żółci'],
+         ['barwnikowy (brązowy, czarny)', 'za dużo niesprzężonej bilirubiny']],
     swiat='Przejrzyste kropelki odrywają się od jeziora i znikają w ścianie, żółć za nimi ciemnieje; w spokojnym kącie '
-          'leżą gładkie żółtawe i ciemnobrązowe kamyki, jeden toczy się ku wylotowi i na chwilę go przytyka.',
-    polacz=['k-16-pompy-sodowe', 'k-16-bilirubina'])
+          'leżą gładkie żółtawe i ciemnobrązowe kamyki, jeden toczy się ku wylotowi i wraca.',
+    polacz=['k-16-pompy-sodowe', 'k-16-bilirubina', 'k-16-pecherzyk'])
 
 karta(
     'pompy-sodowe', ['pecherzyk-mikrokosmki', 'pompy-sodowe'],
-    t='Silnik komórki: mikrokosmki, mitochondria i pompy Na⁺', la='microvilli; antlia natrii',
-    en='Microvilli, mitochondria and sodium pumps', str='369–370',
-    kr='Woda wchodzi do komórki od szczytu, przez gęste mikrokosmki. Napęd siedzi po bokach i u podstawy: pompy wyrzucają '
-       'sód, a liczne mitochondria dostarczają im energii.',
-    wi=p('Z bliska wierzch komórki wygląda jak miękki dywan. To mikrokosmki, palczaste wypustki, które wielokrotnie '
-         'powiększają powierzchnię kontaktu z zawartością pęcherzyka i są bramą dla wody. Tuż pod nimi leżą rozsypane '
-         'ziarnistości pełne śluzu, a niżej ciemne, liczne mitochondria.',
-         'Właściwa siła działa jednak z dala od szczytu. W błonie podstawno-bocznej, czyli na bokach i spodzie komórki, '
-         'pracują pompy sodowe, które bez przerwy przesuwają Na⁺ z cytoplazmy na zewnątrz. Każdy taki ruch kosztuje, '
-         'stąd tyle mitochondriów. Sód gromadzący się po drugiej stronie pociąga za sobą wodę, która przechodzi już za '
-         'darmo, czyli biernie.',
-         'To sprytny i częsty w organizmie pomysł: zamiast pompować wodę, przestawia się jony, a ona sama idzie tam, '
-         'gdzie zrobiło się ich więcej. Skoro sód stale opuszcza wnętrze, od góry może napływać następna porcja. '
-         'Błyski po obu stronach wąwozu to właśnie pompy w akcji.'),
-    punkty=['mikrokosmki: wejście dla wody',
-            'ziarnistości przy szczycie: śluz',
-            'mitochondria: energia',
-            'pompy Na⁺ w błonie podstawno-bocznej',
-            'woda idzie za sodem biernie'],
-    tab=[['Element', 'Gdzie', 'Po co'],
-         ['mikrokosmki', 'szczyt', 'pobieranie wody'],
-         ['mitochondria', 'cytoplazma', 'paliwo dla pomp'],
-         ['pompy Na⁺', 'boki i podstawa', 'wyrzucanie sodu']],
+    t='Nabłonek pęcherzyka w TEM: pompa i szczoteczka', la='microvilli; antlia natrii',
+    en='Microvilli and sodium pumps', str='369–370',
+    kr='W mikroskopie elektronowym komórka ma na szczycie mikrokosmki, a w cytoplazmie liczne mitochondria. Pompy Na⁺ '
+       'w błonie podstawno-bocznej wyrzucają sód za cenę ATP, a woda z żółci idzie za nim biernie.',
+    wi=p('Przyłóż lupę elektronową (TEM, powiększenie około 5600×). Na szczycie sterczą mikrokosmki, palczaste '
+         'uwypuklenia błony, które bardzo zwiększają powierzchnię styku z żółcią; przez nie komórka pobiera wodę. W '
+         'cytoplazmie leżą wyraźne, liczne mitochondria, a u góry rozsiane ziarnistości śluzowe.',
+         'Silnik siedzi po bokach i od spodu, w błonie podstawno-bocznej. To pompa sodowa (Na⁺/K⁺-ATPaza): rozkłada ATP, '
+         'wyrzuca Na⁺ do szpary między komórkami i wciąga K⁺. Ubytek sodu w środku uzupełnia się z żółci przez błonę '
+         'szczytową.',
+         'Nagromadzony na zewnątrz sód podnosi tam stężenie (ciśnienie osmotyczne), więc woda przechodzi za nim sama. '
+         'Żadna pompa nie przenosi samej wody. Skoro płacisz energią za jony, potrzebujesz mitochondriów: stąd ich tak '
+         'dużo w komórkach, które wchłaniają płyn. Te błyski po bokach wąwozu to właśnie pracujące pompy.'),
+    punkty=['Mikrokosmki – większa powierzchnia pobierania wody',
+            'Pompy Na⁺ – w błonie podstawno-bocznej',
+            'Mitochondria – dostarczają ATP do pompowania',
+            'Woda – bez własnej pompy, idzie za sodem',
+            'Przy szczycie – ziarnistości ze śluzem'],
+    tab=[['Element komórki', 'Rola w zagęszczaniu'],
+         ['mikrokosmki na szczycie', 'pobieranie wody z żółci'],
+         ['pompa sodowa w bocznej błonie', 'czynne usuwanie Na⁺'],
+         ['mitochondria', 'ATP dla pompy']],
     swiat='Gęsty dywan krótkich paluszków kołysanych prądem, krople wsiąkają między nie; niżej po bokach falujące błony '
-          'z mrugającymi niebieskawymi punktami pomp i podłużne czerwonawe mitochondria, jaśniejące w rytmie pracy.',
+          'z migającymi niebieskawymi punktami pomp, a za nimi podłużne czerwonawe mitochondria.',
     polacz=['k-16-przestrzenie-miedzykomorkowe', 'k-16-zageszczanie'])
 
 karta(
     'przestrzenie-miedzykomorkowe', ['przestrzenie-miedzykomorkowe', 'naczynia-blaszki'],
-    t='Odpływ wody: szerokie szpary i włośniczki', la='spatia intercellularia; vasa capillaria',
-    en='Intercellular spaces and capillaries', str='369–371',
-    kr='Komórka oddaje wodę bokami do szerokich szpar między sąsiadkami. Stąd spływa ona w dół, gdzie włośniczki blaszki '
-       'właściwej szybko ją zabierają i robią miejsce na następną.',
-    wi=p('Stoisz w wąwozie między dwiema komórkami nabłonka. Nieprzypadkowo jest przestronny: to kanał ściekowy dla wody '
-         'wyjętej z żółci. Jego brzegi, czyli boczne domeny błony komórkowej, nie są gładkie, tylko głęboko pofałdowane. '
-         'Każda zmarszczka to dodatkowe miejsce, przez które płyn może wydostać się na zewnątrz.',
-         'Gdy na zdjęciu z mikroskopu elektronowego widzisz w nabłonku tak duże odstępy między komórkami, to znak, że trwa '
-         'tędy intensywne przenoszenie płynu. Woda nie zalega w nich długo. Niżej, za błoną podstawną, leży dobrze '
-         'ukrwiona blaszka właściwa, a w niej naczynia włosowate, które odprowadzają płyn z krwią. Dzięki szybkiemu '
-         'odbiorowi szpary się nie przepełniają i transport może trwać bez przerw.',
-         'Całą podróż kropli da się opowiedzieć jednym ciągiem: światło pęcherzyka, mikrokosmki, wnętrze komórki, boczna '
-         'szpara, włośniczka, krew. Po drugiej stronie zostaje żółć, w której wody jest coraz mniej.'),
-    punkty=['duże odstępy między komórkami to droga wody',
-            'pofałdowane boczne błony',
-            'włośniczki blaszki właściwej szybko odbierają płyn',
-            'światło → komórka → szpara → naczynie'],
+    t='Droga wody: boczne szpary i włośniczki', la='spatia intercellularia; vasa capillaria laminae propriae',
+    en='Intercellular spaces and capillaries', str='354, 370–371',
+    kr='Woda wychodzi przez pofałdowane błony boczne do szerokich przestrzeni między komórkami, a stamtąd szybko '
+       'zabierają ją włośniczki blaszki właściwej. Takie szerokie szpary to znak nabłonka, który intensywnie przenosi płyn.',
+    wi=p('Cała trasa ma pięć przystanków: żółć w świetle, mikrokosmki, cytoplazma, przestrzeń przy bocznych ściankach, '
+         'naczynie włosowate. Błony boczne i podstawne są mocno pofałdowane, więc powierzchnia oddawania wody rośnie i '
+         'transport idzie sprawnie.',
+         'Między komórkami powstaje wyraźnie szeroki korytarz. Napływa do niego płyn z obu sąsiadek, a w dole czeka '
+         'dobrze unaczyniona blaszka właściwa. Jej włośniczki odbierają wodę na bieżąco, więc szpara nie puchnie i można '
+         'wpuszczać następną porcję. Bez takiego odpływu pompowanie szybko straciłoby sens.',
+         'Podobny sprzęt, fałdy błony z mitochondriami, mają przewody prążkowane ślinianek, ale efekt jest inny. Tam z '
+         'płynu znika głównie sód i ślina wychodzi lekko hipotoniczna (mniej soli niż w osoczu). W pęcherzyku ubywa wody, '
+         'więc żółć robi się gęstsza. To częste porównanie: jeden pomysł budowy, dwa różne zadania.'),
+    punkty=['Błony boczne – pofałdowane, duża powierzchnia',
+            'Szpary – szerokie przy czynnym przenoszeniu płynu',
+            'Włośniczki blaszki właściwej – odbiór wody',
+            'Skutek – żółć gęstnieje',
+            'Przewód prążkowany – usuwa głównie sód, nie wodę'],
+    tab=[['Cecha', 'Nabłonek pęcherzyka', 'Przewód prążkowany'],
+         ['fałdy błony', 'boczne i podstawne', 'głównie przy podstawie'],
+         ['co ubywa', 'woda za sodem', 'sód i chlorki'],
+         ['efekt', 'gęstsza żółć', 'ślina hipotoniczna']],
     swiat='Szeroki, kręty wąwóz z przejrzystą wodą płynącą w dół między pofałdowanymi ścianami; na dnie, za delikatną błoną, '
-          'różowa tkanka i naczynie z krwinkami, do którego strumyk się przesącza.',
-    polacz=['k-16-zageszczanie', 'k-16-pompy-sodowe'])
+          'różowa tkanka i naczynie z krwinkami, do którego woda się przesącza.',
+    polacz=['k-16-pompy-sodowe', 'k-16-zageszczanie'])
 
 karta(
     'banka', ['banka', 'zwieracz'],
-    t='Bańka i zwieracz: brama żółci i soku trzustki',
-    la='ampulla hepatopancreatica; musculus sphincter ampullae', en='Hepatopancreatic ampulla and its sphincter',
-    str='369',
-    kr='Przewód żółciowy wspólny i główny przewód trzustkowy spotykają się w bańce. Pierścień mięśni gładkich decyduje, kiedy mieszanka obu soków wypłynie na brodawce większej do światła dwunastnicy.',
-    wi=p('Ta mała komora ma dwa dopływy. Jednym przybywa żółć z wątroby i pęcherzyka, drugim sok z głównego przewodu trzustki. Oba płyny mieszają się jeszcze w środku, zanim trafią do jelita. Wyjście leży na brodawce większej dwunastnicy, zwanej też brodawką Vatera.',
-         'Mięśnie, które wyżej tworzyły zaledwie skromną warstewkę, tutaj zebrały się w grubą obręcz. To zwieracz. Działa jak kran: zaciśnięty wstrzymuje płyn, rozluźniony przepuszcza porcję do jelita cienkiego. Żółć nie cieknie więc dalej bez kontroli. Ponieważ pierścień otacza wspólną komorę, ta sama brama dotyczy również wydzieliny trzustki. Po posiłku, gdy pęcherzyk się kurczy, świeża porcja napiera właśnie tędy.',
-         'Dobrana z nich para: żółć rozbija tłuszcz na drobne kropelki, a sok trzustkowy dostarcza enzymy, w tym lipazy, które te kropelki rozkładają.',
-         'Nie wszystko z trzustki płynie jednak tą drogą. Przewód dodatkowy ma osobne ujście na brodawce mniejszej i omija bańkę razem z jej zwieraczem. Łatwo to przeoczyć, więc zapamiętaj układ: brodawka większa dla wspólnego wyjścia, mniejsza dla przewodu dodatkowego.'),
-    punkty=['bańka: przewód żółciowy wspólny + główny trzustkowy',
-            'soki mieszają się przed dwunastnicą',
-            'zwieracz reguluje przepływ',
-            'brodawka większa = brodawka Vatera',
-            'przewód dodatkowy: brodawka mniejsza'],
-    tab=[['Ujście', 'Co przez nie wypływa'],
-         ['brodawka większa (Vatera)', 'żółć i sok z przewodu głównego trzustki'],
-         ['brodawka mniejsza', 'sok z przewodu dodatkowego']],
+    t='Bańka i zwieracz: wspólna brama na brodawce', la='ampulla hepatopancreatica; musculus sphincter ampullae hepatopancreaticae',
+    en='Hepatopancreatic ampulla and sphincter', str='357, 359, 369',
+    kr='Przewód żółciowy wspólny i główny trzustkowy łączą się w bańce, która uchodzi na brodawce większej (Vatera). '
+       'Bramą steruje zwieracz z mięśni gładkich; dodatkowy przewód trzustkowy omija ją i kończy się na brodawce mniejszej.',
+    wi=p('Skąpa wysoko mięśniówka dróg żółciowych w ścianie dwunastnicy grubieje w pierścień. Gdy się rozluźnia, płyn '
+         'przechodzi do jelita; gdy się zaciska, czeka przed bramą. Ryciny pokazują zwieracz obejmujący samą bańkę, więc '
+         'reguluje on i żółć, i sok trzustkowy.',
+         'Obie wydzieliny mieszają się jeszcze w środku, przed światłem jelita. Trzustka daje dziennie około 1,5 litra '
+         'zasadowego soku: wodorowęglany gaszą kwas z żołądka, a proteazy idą jako nieczynne zymogeny, które uruchamia '
+         'dopiero w dwunastnicy enteropeptydaza, zamieniając trypsynogen w trypsynę.',
+         'To wrażliwe skrzyżowanie. Kamień zatrzymany przy wspólnym ujściu może zamknąć obie drogi, a kamienie żółciowe '
+         'należą do przyczyn ostrego zapalenia trzustki, w którym proenzymy włączają się już w samym narządzie i trawią '
+         'jego tkankę.'),
+    punkty=['Bańka – żółciowy wspólny i główny trzustkowy',
+            'Brodawka większa (Vatera) – ujście bańki',
+            'Brodawka mniejsza – przewód dodatkowy, obok bańki',
+            'Zwieracz – zgrubiała mięśniówka gładka',
+            'Kamień w tym miejscu – groźba zapalenia trzustki'],
+    tab=[['Brodawka dwunastnicy', 'Co przez nią uchodzi'],
+         ['większa (Vatera)', 'bańka: żółć i sok z przewodu głównego'],
+         ['mniejsza', 'sok z przewodu dodatkowego']],
     swiat='Rozszerzona komora, z dwóch otworów płyną złota i jasnoniebieska struga, wirują i łączą się; przy wyjściu gruby '
-          'pierścień włókien rytmicznie się rozluźnia i zaciska, przed zamknięciem drży ostrzegawczo.',
-    polacz=['k-16-pecherzyk', 'k-16-przewod-trzustkowy'])
+          'pierścień gładkich włókien rytmicznie się rozluźnia i zaciska.',
+    polacz=['k-16-przewod-trzustkowy', 'k-16-pecherzyk', 'k-16-przewod-zolciowy'])
 
 karta(
     'przypadek-slinianka', ['przypadek-slinianka'],
-    t='Przypadek: suche usta i spuchnięte przyusznice', la='ductus striatus', en='Striated duct – clinical case',
-    str='371–372',
-    kr='Pacjentce wysycha w ustach, a przyusznice puchną. Biopsja pokazuje zniszczone pęcherzyki i przewody prążkowane. Przez utratę tych przewodów najmocniej ucierpi odzyskiwanie sodu z płynącej śliny.',
-    wi=p('Czterdziestoośmiolatka skarży się na swędzące oczy, suchość w ustach, trudności z połykaniem, zanik smaku, chrypkę i zmęczenie. Przyusznice jej nabrzmiały, stawy od dwóch lat bolą coraz mocniej, a w jamie ustnej często pojawiają się owrzodzenia.',
-         'W badaniach krwi wychodzą dodatnie przeciwciała przeciwjądrowe (ANA) i czynnik reumatoidalny 70 U/ml, choć norma kończy się przed 60 (oznaczony nefelometrycznie). W wycinku ze ślinianki widać komórki zapalne w tkance łącznej rozdzielającej płaciki oraz uszkodzenie części wydzielniczych i przewodów prążkowanych.',
-         'Teraz rozumowanie. Komórki przewodów prążkowanych mają w błonie podstawno-bocznej głębokie fałdy wypełnione mitochondriami, czyli aparat do odbierania elektrolitów z wydzieliny. To one wyciągają sód ze śliny pierwotnej, przez co gotowy płyn jest lekko hipotoniczny. Gdy ten aparat zostaje zniszczony, najbardziej zaburzone jest wchłanianie Na⁺, wyraźnie bardziej niż wody, HCO₃⁻, Cl⁻ czy Ca²⁺.',
-         'Sama suchość to osobna sprawa: płynu brakuje przede wszystkim dlatego, że chorują także pęcherzyki, które go wytwarzają.'),
-    punkty=['suchość + obrzęk przyusznic + ból stawów',
-            'ANA dodatnie, czynnik reumatoidalny podwyższony',
-            'uszkodzone pęcherzyki i przewody prążkowane',
-            'przewody prążkowane = przede wszystkim Na⁺'],
-    tab=[['Uszkodzony element', 'Czego zaczyna brakować'],
-         ['pęcherzyki', 'samej wydzieliny'],
-         ['przewody prążkowane', 'odzyskiwania Na⁺ ze śliny']],
-    klin='Pytanie o skutek zniszczenia przewodów prążkowanych to pytanie o sód.',
+    t='Przypadek: suche usta i przyusznice z naciekami', la='ductus striatus', en='Striated duct – clinical case',
+    str='351, 353–354, 372',
+    kr='48-latka ma suche oczy i usta, obrzęk przyusznic, przeciwciała ANA i RF, a w biopsji nacieki niszczące pęcherzyki '
+       'oraz przewody prążkowane. Bez tych przewodów najbardziej kuleje odzyskiwanie sodu ze śliny.',
+    wi=p('Wywiad: swędzące oczy, trudne połykanie, utrata smaku, chrypka, zmęczenie, od dwóch lat narastający ból stawów '
+         'i częste owrzodzenia w ustach. W surowicy przeciwciała przeciwjądrowe i czynnik reumatoidalny 70 U/ml (norma '
+         'poniżej 60, nefelometria). Taki zestaw wskazuje na autoagresję, typowo zespół Sjögrena, choć tej nazwy '
+         'podręcznik nie podaje.',
+         'Biopsja przyusznicy: zapalne nacieki w tkance łącznej między płacikami, zniszczone komórki pęcherzyków i '
+         'przewodów prążkowanych. Przyusznica ma tylko pęcherzyki surowicze, źródło α-amylazy i białek bogatych w prolinę '
+         '(przeciwdrobnoustrojowych), więc ich utrata zubaża ślinę.',
+         'Przewód prążkowany poznasz po walcowatych komórkach z „paskami” u podstawy. To głębokie fałdy błony z rzędami '
+         'mitochondriów; ich transportery wyciągają sód ze śliny pierwotnej, która staje się lekko hipotoniczna. Po ich '
+         'zniszczeniu najbardziej zaburzony jest właśnie wychwyt Na⁺, a nie wody, wodorowęglanów, chlorków czy wapnia.'),
+    punkty=['Biopsja – nacieki zapalne, uszkodzone pęcherzyki i przewody',
+            'Prążki – fałdy podstawne z mitochondriami',
+            'Najbardziej zaburzone – wchłanianie Na⁺',
+            'ANA i RF – trop autoimmunologiczny',
+            'Przyusznica – wyłącznie pęcherzyki surowicze'],
+    klin='Suchość w ustach (kserostomia) ma też inne przyczyny: świnkę, napromienienie ślinianek i niektóre leki, na '
+         'przykład przeciwhistaminowe.',
     swiat='Odcinek przewodu prążkowanego z przygasłymi prążkami; przy ścianie kilka jasnych komórek zapalnych; kuleczki '
-          'sodu płyną dalej, zamiast wsiąkać w ścianę; spokojnie, bez grozy.',
+          'sodu przepływają dalej zamiast wsiąkać w ścianę; spokojnie, bez grozy.',
     polacz=['k-16-resorpcja-sodu', 'k-16-przewody-prazkowane'])
 
 karta(
     'przypadek-zoltaczka', ['przypadek-zoltaczka'],
-    t='Przypadek: żółtaczka przy zwłókniałej wątrobie', la='icterus', en='Jaundice – clinical case',
-    str='367, 372',
-    kr='Kobieta pijąca codziennie piwo ma żółte białka oczu, włóknienie i rozbity układ płacików. Najpewniejsze źródło '
-       'żółtaczki: hepatocyty nie leżą i nie są zwrócone tak, jak powinny.',
-    wi=p('Pięćdziesięciolatka przyznaje lekarzowi, że co dzień wypija sześć piw, a w soboty i niedziele więcej. Ma podwyższoną aktywność aminotransferazy alaninowej (ALT), enzymu, którego wzrost we krwi mówi o uszkodzeniu hepatocytów. Do tego zażółcone twardówki i bilirubinę w surowicy 2,5 mg/dl, przy normie podanej jako 0,3–1,9. W wycinku wątroby jest włóknienie i mocno zniekształcona budowa płacikowa.',
-         'Skąd w ogóle bierze się barwnik? Komórki Kupffera rozkładają zużyte erytrocyty i uwalniają bilirubinę, a hepatocyty ją wychwytują. Zdrowa komórka ma przy tym określoną orientację. Jedną powierzchnią patrzy ku krwi i przestrzeni okołozatokowej, a inną tworzy z sąsiadem szczelnie zamknięty kanalik. Barwnik trzeba pobrać z jednej strony, połączyć z kwasem glukuronowym i wypchnąć po drugiej.',
-         'Jeśli hepatocyt straci swoje miejsce, ta linia produkcyjna nie prowadzi już tam, gdzie trzeba, i bilirubina zostaje w krwiobiegu. Kusić mogą inne odpowiedzi: żyły środkowe, przestrzenie okołozatokowe, komórki Kupffera albo połączenia zatok. Kluczowe są jednak same hepatocyty, ich położenie i kierunek.'),
-    punkty=['bilirubina 2,5 mg/dl i żółte twardówki',
-            'włóknienie z zaburzonym układem płacików',
-            'hepatocyt musi być dobrze ułożony: krew z jednej strony, kanalik z drugiej',
-            'źle zorientowane hepatocyty → żółtaczka'],
-    klin='Gdy bilirubina nie powstaje w postaci sprzężonej albo nie trafia prawidłowo do kanalików, pojawia się żółtaczka.',
+    t='Przypadek: piwo, zwłóknienie i żółte twardówki', la='icterus', en='Jaundice – clinical case', str='360–367, 372',
+    kr='50-latka pijąca codziennie: żółte twardówki, bilirubina 2,5 mg/dl (norma 0,3–1,9), zwłóknienie i rozbite płaciki. '
+       'Winne jest złe ułożenie hepatocytów, bo to biegunowe komórki przerzucają bilirubinę z krwi do żółci.',
+    wi=p('Dane: sześć piw dziennie, w weekendy więcej, podwyższona aminotransferaza alaninowa (enzym wyciekający z '
+         'uszkodzonych hepatocytów), a biopsja pokazuje włókna i mocno zniekształcony układ płacików. Pytanie brzmi: czego '
+         'położenie lub orientacja musi się popsuć, by pojawiła się żółtaczka?',
+         'Hepatocyt ma dwie różne strony. Od zatoki (strona podstawno-boczna) pobiera z przestrzeni Dissego bilirubinę '
+         'niesioną przez albuminę. W siateczce gładkiej transferaza glukuronylowa łączy ją z glukuronianem w formę '
+         'rozpuszczalną w wodzie. Od szczytowej strony wydziela ją do kanalika uszczelnionego obwódkami zamykającymi. Gdy '
+         'komórki stoją nie tam i nie tak, linia produkcyjna traci kierunek i barwnik zalega we krwi.',
+         'Odpowiedzią są więc hepatocyty, a nie żyły środkowe, przestrzenie okołozatokowe, komórki Kupffera ani '
+         'połączenia zatok. Przewlekłe picie często daje najpierw stłuszczenie, potem stłuszczeniowe zapalenie, a w końcu '
+         'marskość z włóknami poza przestrzeniami wrotnymi.'),
+    punkty=['Bilirubina 2,5 mg/dl – powyżej normy 0,3–1,9',
+            'Od zatoki – pobranie bilirubiny z albuminą',
+            'W SER – sprzęganie przez transferazę glukuronylową',
+            'Od szczytu – wydzielanie do kanalika',
+            'Przyczyna – złe położenie lub orientacja hepatocytów'],
+    tab=[['Strona hepatocytu', 'Kontakt', 'Zadanie'],
+         ['podstawno-boczna', 'zatoka i przestrzeń Dissego', 'pobiera bilirubinę, oddaje białka osocza'],
+         ['szczytowa', 'kanalik żółciowy', 'wydziela żółć']],
+    klin='Włóknienie w marskości zapełnia też przestrzeń Dissego; skutkiem bywają zaburzenia krzepnięcia i '
+         'hipoalbuminemia (mało albuminy w osoczu).',
     swiat='Od środka komórki: kanalik urywa się w pół drogi, złote krople bilirubiny zawracają ku stronie zatoki; za błoną '
-          'grube włókniste pasma rozpychają sąsiadów.',
+          'widać grube, włókniste pasma rozpychające sąsiadów.',
     polacz=['k-16-zoltaczka', 'k-16-zwloknienie', 'k-16-marskosc'])
 
 karta(
     'przypadek-gierke', ['przypadek-gierke'],
-    t='Przypadek: von Gierke i uwięziony glikogen', la='morbus von Gierke', en='Von Gierke disease', str='371–372',
-    kr='Brak glukozo-6-fosfatazy sprawia, że wątroba nie umie oddać cukru ze swoich zapasów. Dziecko słabo rośnie i ma hipoglikemię, a w hepatocytach piętrzą się ziarna glikogenu.',
-    wi=p('Zdrowy hepatocyt działa jak spiżarnia. Po jedzeniu zabiera glukozę z krwi i skleja ją w długie łańcuchy glikogenu, widoczne jako ciemne ziarenka. Między posiłkami rozbiera zapas i oddaje cukier, żeby jego stężenie we krwi nie spadło. Potrafi też budować glukozę od nowa, między innymi z aminokwasów.',
-         'W chorobie von Gierkego brakuje glukozo-6-fosfatazy. Ten enzym wykonuje ostatni krok przed wypuszczeniem cukru: odcina resztę fosforanową od glukozo-6-fosforanu. Dopóki fosforan tkwi w cząsteczce, nie może ona opuścić komórki. Obie drogi, rozbiórka zapasu i produkcja od zera, kończą się na tym samym etapie, więc obie zawodzą. Zapas można uzupełniać, ale nie da się go porządnie wydać, i z postępem choroby spiżarnia pęka w szwach.',
-         'Obraz u małego dziecka to powiększone wątroba i nerki, zaburzony rozwój, zahamowany wzrost i niski cukier we krwi. Na pytanie, co gromadzi się w hepatocytach, odpowiadasz: ziarna glikogenu, a nie chylomikrony, mitochondria, ziarna zymogenu czy rybosomy.'),
-    punkty=['niedobór glukozo-6-fosfatazy',
-            'duża wątroba i nerki, zahamowany wzrost',
-            'hipoglikemia',
-            'w hepatocytach gromadzi się glikogen'],
-    klin='Choroba von Gierkego: hipoglikemia obok przepełnionych glikogenem hepatocytów, bo zapasu nie da się zamienić '
-         'w wolną glukozę.',
+    t='Przypadek: von Gierke i glikogen bez wyjścia', la='morbus von Gierke', en='Von Gierke disease',
+    str='12, 53, 366, 372',
+    kr='Niedobór glukozo-6-fosfatazy: dziecko ma powiększone wątrobę i nerki, słabo rośnie i ma hipoglikemię. Hepatocyty '
+       'puchną od ziaren glikogenu, widocznych w reakcji PAS jako purpurowe grudki, a w TEM jako ciemne ziarna.',
+    wi=p('Zdrowy hepatocyt bierze glukozę z przestrzeni okołozatokowej, układa ją w ziarna glikogenu i w razie potrzeby '
+         'oddaje do krwi. Ostatni krok uwalniania to odcięcie fosforanu od glukozo-6-fosforanu, bo z komórki wychodzi tylko '
+         'wolna glukoza. Robi to glukozo-6-fosfataza z błony siateczki śródplazmatycznej.',
+         'Bez niej droga z magazynu urywa się na samym końcu, tak jak ostatni etap glukoneogenezy (budowania cukru od '
+         'nowa, np. z aminokwasów). We krwi brakuje glukozy, a w komórkach rośnie góra glikogenu. Stąd hipoglikemia, duża '
+         'wątroba i nerki, zaburzony rozwój i zahamowany wzrost; w miarę postępu choroby ziaren przybywa.',
+         'Jak je rozpoznać? W TEM to drobne ciemne (elektronowo gęste) ziarenka, a w reakcji PAS purpurowe grudki. Próbka '
+         'trawiona diastazą (enzymem rozkładającym glikogen) pokazuje, czy to naprawdę glikogen; tej metody używa się w '
+         'diagnostyce glikogenoz. Nie gromadzą się natomiast chylomikrony, mitochondria, ziarna zymogenu ani rybosomy.'),
+    punkty=['Brak enzymu – glukozo-6-fosfatazy',
+            'Gromadzi się – glikogen w hepatocytach',
+            'Objawy – duża wątroba i nerki, hipoglikemia',
+            'Wzrost i rozwój – zahamowane',
+            'Barwienie – PAS z kontrolą diastazą'],
     swiat='Obok zwykłych rozetek glikogenu wznosi się hałda ziaren, która rośnie i spycha inne organella; maskotka może '
           'przez nią brnąć jak przez basen z kulkami.',
     polacz=['k-16-glikogen'])
 
-# nowe fakty z książki, których dotąd nie było na liście
+# nowe fakty z książki, których dotąd nie było na liście: (strona, waga, karta, fakt, gdzie)
 NOWE_FAKTY = [
-    ('351', 2, 'pecherzyk', 'Bez składników żółci tłuszcze źle się trawią i wchłaniają; wątroba ją robi, a pęcherzyk trzyma i zagęszcza.',
+    ('351', 2, 'pecherzyk', 'Bez składników żółci tłuszcze źle się trawią; powstaje ona w wątrobie, a magazyn i zagęszczanie to sprawa pęcherzyka.',
      'wstęp rozdziału 16'),
-    ('334', 2, 'pecherzyk', 'CCK z komórek I jelita cienkiego kurczy pęcherzyk i pobudza trzustkę do wydzielania enzymów.',
-     'tabela komórek dokrewnych przewodu pokarmowego'),
-    ('367', 2, 'przypadek-zoltaczka',
-     'Żółtaczka pojawia się, gdy sprzężona bilirubina nie powstaje albo źle trafia do kanalików.',
+    ('334', 2, 'pecherzyk', 'CCK wytwarzają komórki I jelita cienkiego: kurczy pęcherzyk, zamawia enzymy trzustki i hamuje kwas żołądkowy.',
+     'tabela 15-1'),
+    ('334', 2, 'pecherzyk', 'Sekretyna z komórek S zwiększa wodę i HCO3⁻ (trzustka, pęcherzyk), a hamuje kwas i opróżnianie żołądka.',
+     'tabela 15-1'),
+    ('363', 2, 'drogi-zolciowe', 'W płaciku żółć i krew idą w przeciwne strony: żółć ku obwodowi, krew ku żyle środkowej.',
+     'tekst: wątroba'),
+    ('361, 364', 2, 'drogi-zolciowe', 'W przestrzeni wrotnej leży jeden lub dwa przewodziki żółciowe z nabłonkiem sześciennym lub walcowatym i pochewką łączną.',
+     'tekst: wątroba'),
+    ('361', 3, 'cholangiocyty', 'Hepatocyt jest duży, wielościenny, z kwasochłonną, bogatą w mitochondria cytoplazmą (kontrast z cholangiocytem).',
+     'tekst: wątroba'),
+    ('368', 2, 'cholangiocyty', 'W kanalikach Heringa są komórki progenitorowe, źródło i hepatocytów, i cholangiocytów.',
+     'tekst: regeneracja wątroby'),
+    ('368', 2, 'cholangiocyty', 'Nowotwory złośliwe wątroby w większości pochodzą z hepatocytów lub cholangiocytów.',
+     'ramka kliniczna: nowotwory wątroby'),
+    ('357', 2, 'banka', 'Sok trzustkowy (ok. 1,5 l na dobę) ma HCO3⁻ i nieczynne zymogeny; trypsynogen włącza enteropeptydaza w dwunastnicy.',
+     'tekst: trzustka'),
+    ('359', 2, 'banka', 'Kamienie żółciowe są jedną z możliwych przyczyn ostrego zapalenia trzustki (samotrawienie).',
+     'ramka kliniczna: zapalenie trzustki'),
+    ('351', 2, 'przypadek-slinianka', 'Kserostomię mogą wywołać też świnka, napromienienie i leki, np. przeciwhistaminowe.',
+     'ramka kliniczna: suchość w ustach'),
+    ('354', 2, 'przypadek-slinianka', 'Surowicze komórki przyusznicy dają α-amylazę i bogate w prolinę białka przeciwdrobnoustrojowe.',
+     'tekst: ślinianki'),
+    ('354', 2, 'przestrzenie-miedzykomorkowe', 'Przewody prążkowane zabierają sód ze śliny pierwotnej, która robi się lekko hipotoniczna.',
+     'tekst: ślinianki (porównanie)'),
+    ('362', 2, 'przypadek-zoltaczka', 'Strona zatokowa hepatocytu obsługuje krew, a szczytowa tworzy kanalik i wydziela żółć.',
+     'tekst: wątroba'),
+    ('367', 2, 'przypadek-zoltaczka', 'Żółtaczka pojawia się, gdy sprzężona bilirubina nie powstaje albo źle trafia do kanalików.',
      'tekst: wątroba, siateczka gładka hepatocytów'),
+    ('365', 2, 'przypadek-zoltaczka', 'Włóknienie wypełniające przestrzeń Dissego grozi zaburzeniami krzepnięcia i hipoalbuminemią.',
+     'ramka kliniczna: włóknienie'),
+    ('53', 2, 'przypadek-gierke', 'Ziarna glikogenu barwią się w PAS, a w TEM są elektronowo gęste; dużo ich w hepatocytach.',
+     'rozdział 2: inkluzje cytoplazmatyczne'),
+    ('12', 3, 'przypadek-gierke', 'Reakcja PAS z diastazą służy w diagnostyce glikogenoz.',
+     'rozdział 1: ramka o histochemii'),
 ]
 
 # ---------------- złożenie ----------------
