@@ -9,7 +9,7 @@ const brodawka = {
   barwa(s, th, i, k, m, w) { sciana(s, th, i, k, m, w, 1000, .9); const o = w.trz, d = o ? hypot(s - o.s, kr(th, o.th) * w.r) : 9, t = gl(o.r * 2.2, o.r, d); mieszaj(k, k, C.dno, t * .6); m[1] *= 1 - .5 * t; const z = exp(-(((s - w.zwieracz) / .9) ** 2)); mieszaj(k, k, barwa('#ff9c7e'), z * .5); const e = gl(2.2, .2, w.s1 - s); mieszaj(k, k, barwa('#ffa98f'), e * .8) },
   material: o => materialZolci(o), plyn: { barwa: '#f0b42e', poziom: (s, w) => -(w.r - .30 * w.k * gl(0, 2.5, w.s1 - s) + .3 * gl(2.5, 0, w.s1 - s)) },
   karty: w => [{ karta: 'b-banka', s: w.s0 + .3, th: .85 }, { karta: 'k-16-banka', s: w.zwieracz - 4.3, th: -.85 }, { karta: 'k-16-zwieracz', s: w.zwieracz - 2.2, th: -.8 }], wejscia: w => w.trz ? [{ id: 'przewod-trzustkowy', n: 'przewód trzustkowy', s: w.trz.s, th: w.trz.th, rura: 'trzustka', zamkniete: true, przycisk: 'Zajrzyj do przewodu trzustkowego', dymek: 'Tędy płynie sok trzustkowy. Teraz przejście jest zamknięte.', zasieg: 2.4, blask: .5 }] : [],
-  zapis: [{ u: .30, th: 0, n: 'w bańce' }], groza: [{ typ: 'zwieracz', okres: RYTM.okres, otwarty: RYTM.otwarty, pas: 1.3 }],
+  zapis: [{ u: .30, th: 0, n: 'w bańce' }], groza: [{ typ: 'zwieracz', okres: RYTM.okres, otwarty: RYTM.otwarty, pas: 1.3 }, { typ: 'start', u: .93 }, { typ: 'start', u: .99 }] /* start = za zwieraczem prąd od razu wynosi do dwunastnicy: bez kuleczek */,
 };
 export default brodawka;
 /** dwunastnica (cudza kraina, plik bez zmian) + otwór w brodawce i wejście do bańki; stan.otw ustawia watroba.js przez dwunastnicaSw.dziura(…) */

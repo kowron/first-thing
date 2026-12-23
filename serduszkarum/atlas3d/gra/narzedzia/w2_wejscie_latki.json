@@ -17,7 +17,7 @@
 ],
 [
 "r = mix(e[a + 3], e[a + 7], v), z =",
-"r = Math.max(t.w && !t.b ? 7 : 0, mix(e[a + 3], e[a + 7], v)), z ="
+"r = Math.max(t.w && !t.b ? 4.5 : 0, mix(e[a + 3], e[a + 7], v)), z ="
 ],
 [
 "z * .02 + d / r * .5 - 1e3 : poza",
@@ -46,5 +46,13 @@
 [
 "/* krótka lista przy wyborze",
 "const WNETRZE = /^(slinianki|watroba|zolc|trzustka)$/;\n/* krótka lista przy wyborze"
+],
+[
+"@graTryb({cel",
+"graTryb({tez: TEZ, cel"
+],
+[
+"/* tor: punkty osi P",
+"/* narządy, które w trybie maskotki zostają widoczne obok przewodu */ const TEZ = OSIE.some(t => t.id === 'p-watroba') ? ['slinianki', 'watroba', 'zolc', 'trzustka'] : undefined;\n/* tor: punkty osi P"
 ]
 ]

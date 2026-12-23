@@ -1,8 +1,8 @@
 #!/bin/bash
 # odświeża kopie prób z wersji 1 (calosc_*.js → w2_*.js: strona calosc2.html) i dokłada scenariusze narządów do bota
-cd "$(dirname "$0")"; for f in pokaz bot kamera karty przegrana pamiec uklad oczami czas mysz2 obrot; do sed -e 's#/calosc\.html#/calosc2.html#g' -e 's#/c/oc_#/w2/oc_#g' -e "s#R + '/c/#R + '/w2/#g" calosc_$f.js > w2_$f.js; done
+cd "$(dirname "$0")"; for f in pokaz bot kamera karty przegrana pamiec uklad oczami czas mysz2 obrot; do sed -e 's#/calosc\.html#/calosc2.html#g' -e 's#/c/oc_#/w2/oc_#g' -e "s#R + '/c/#R + '/w2/#g" -e "s#path.dirname(__dirname) + '/podglad'#(process.env.W2R || path.dirname(__dirname) + '/podglad')#" calosc_$f.js > w2_$f.js; done
 python3 -I - "$PWD/w2_bot.js" <<'P'
-import sys; p=sys.argv[1]; s=open(p).read(); a="  console.log(JSON.stringify(await p.evaluate(() => ({ ...W"; assert a in s; s=s.replace(a,"  if (CO == 'narzady') await require('./w2_narzady_sc.js')(p, ev, ARG);\n"+a,1); open(p,'w').write(s)
+import sys; p=sys.argv[1]; s=open(p).read(); s=s.replace('/tresc/rozmieszczenie_tematy.json','/tresc/rozmieszczenie_tematy2.json').replace('g.J.lista.map(w => ({ id: w.id, el: [...w.spok.map','g.J.lista.filter(w => !w.czesc).map(w => ({ id: w.id, el: [...w.spok.map').replace("DANE.karty.filter(k => k.zr == 'J' && !ma(k.id))","DANE.karty.filter(k => k.zr == 'J' && !k.odc && !ma(k.id))"); a="  console.log(JSON.stringify(await p.evaluate(() => ({ ...W"; assert a in s; s=s.replace(a,"  if (CO == 'narzady') await require('./w2_narzady_sc.js')(p, ev, ARG);\n"+a,1); open(p,'w').write(s)
 P
 python3 -I - "$PWD/w2_kamera.js" <<'P'
 import sys; p=sys.argv[1]; s=open(p).read()

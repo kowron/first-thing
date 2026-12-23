@@ -89,3 +89,18 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Układ „lvl”: najpierw przeszkoda albo przejście, potem spokojne miejsce** z kuleczkami, w tym samym narządzie i przy strukturze, o której mówią. Żadnej kuleczki w soku i w zasięgu kwasu, przy zwieraczu, na fali, w pościgu, w ciasnym przejściu ani w locie.
 - W spokojnym miejscu nic nie zagraża i nic nie popycha; gdy karta jest otwarta, zagrożenia stoją.
 - **Treść żołądka (użytkownik, 19:53):** „a wiesz, jak wyglądają wymioty? bo w wersji 1 sok żołądkowy jest przezroczysty” oraz „nie mówię, żeby było ohydnie xD, ale wiesz, nie przezroczysty” → sok w żołądku nieprzezroczysty, mętny, złotobeżowy jak mus, z pianką; ładny, bez grudek. Znosi mój wcześniejszy zapis w BRIEF_GRA.md („żadnych wymiocin”); nadal bez krwi i bez rozpoznawalnych kawałków.
+
+## MNIEJ KULECZEK, WIĘCEJ TREŚCI (użytkownik, 23.12, 21:42, po grze na tablecie)
+„Kuleczki nie mogą się powtarzać, bo trzeba znaleźć wszystkie. Ma ich być mniej, bo jest ich w pizdu i powtarzają się informacje. Zmniejsz ilość kuleczek o 30–40% przy jednoczesnym zwiększaniu ilości informacji, żeby pokrywać większą część podręcznika (Junqueira) na całym przewodzie pokarmowym. Zebrałem aż 4–5 kuleczek z tym samym.”
+- Przyczyna „tego samego”: karta pierwszej kuleczki zostawała na ekranie, a następne czekały w kolejce (karta.js, kolejkaKart). **Zebrana kuleczka od razu pokazuje SWOJĄ kartę**; poprzednie są w dzienniku.
+- 310 kart Junqueiry → ok. 195 (o 35–40% mniej): łączyć karty o tym samym lub sąsiednim temacie w tej samej krainie; każda nowa karta bogatsza, żadna informacja nie ginie, dochodzą te pominięte; żadnych powtórzeń między kartami.
+- Nowe karty mają pole `zast: [stare id]` (rozmieszczenie i przeniesienie postępu graczy).
+
+## ZGŁOSZENIA Z TABLETU (użytkownik, 23.12, od 21:40, wersja 1)
+1. Kuleczki: „zebrałem 5 z tą samą rzeczą” – naprawione w karta.js (zbierz pokazuje od razu swoją kartę); liczba kuleczek −30–40% i bogatsze karty: gra/tresc2.
+2. „W krypcie migdałka nie mogę popatrzeć w górę. Mogę patrzeć tylko w dół.” → kamera w ciasnych mikroświatach: pełny zakres patrzenia w górę i w dół.
+3. „W wielu miejscach nie mogę w górę popatrzeć” – nie tylko w krypcie migdałka.
+4. „Znalazłem szczelinkę i nie mogę przez nią przejść, mimo że jest dużo większa ode mnie; odpycha mnie od niej. Taka obok języka. Nie wiem, czy to specjalnie, czy to jakaś struktura anatomiczna.” → Co widać jako otwarte i większe od maskotki, to MA być do przejścia; czego nie da się przejść, ma wyglądać na zamknięte. Zderzenia zgodne z tym, co narysowane, wszędzie.
+5. „Struktury niech będą podpisane, z Bochenka. Nie wiem, co to wystaje i pod czym jest ta szczelinka.” → dyskretne podpisy struktur w świecie.
+6. „Super jest zamysł, ale mechanika słabo działa. Dużo poprawek trzeba wrzucić.” **GRA NIE IDZIE DZIŚ NA STRONĘ.** Najpierw mechanika, potem publikacja; żadnej publikacji gry bez wyraźnej zgody użytkownika.
+7. „Do gardła wpadłem, przenikając przez język. Dosłownie przez niego przeniknąłem.” → ten sam rodzaj błędu co 4 (obraz ≠ zderzenia): nasada języka / przejście jama ustna → gardło. Sprawdzić oba kierunki błędu w całej jamie ustnej i gardle: gdzie blokuje coś, czego nie widać, i gdzie przechodzi się przez to, co widać. Zgłoszenia 3, 4 i 7 mają najwyższy priorytet.

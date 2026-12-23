@@ -23,7 +23,7 @@ ${klaw(36, 134, 'spacja', 118)}<text x="178" y="155" font-size="13" text-anchor=
 </g></svg>`;
 
 export function oknoWstepu(okna, { dotyk, poZamknieciu }) {
-  const el = e('div', 'gra-menu gra-wstep'), pudlo = e('div', 'gra-pudlo', `<h2 id="gra-wstep-t">Jesteś w środku!</h2><p class="zdanie">Spaceruj po przewodzie pokarmowym, dokąd chcesz – po drodze same pokażą się krótkie opisy tego, co widzisz.</p><div class="obraz">${dotyk ? DOTYK : KLAWISZE}</div><div class="dwa"><span class="J">${IKONY.J}<b>Junqueira</b> budowa tkanek</span><span class="B">${IKONY.B}<b>Bochenek</b> anatomia</span></div>`);
+  const el = e('div', 'gra-menu gra-wstep'), pudlo = e('div', 'gra-pudlo', `<h2 id="gra-wstep-t">Jesteś w środku!</h2><p class="zdanie">Spaceruj, dokąd chcesz. W spokojnych, jasnych miejscach zbieraj fioletowe kuleczki z opisami – komplet z odcinka zalicza temat.</p><div class="obraz">${dotyk ? DOTYK : KLAWISZE}</div><div class="dwa"><span class="J">${IKONY.J}<b>Kuleczki: Junqueira</b> budowa tkanek</span><span class="B">${IKONY.B}<b>Tabliczki: Bochenek</b> anatomia</span></div>`);
   const b = guzik('gra-glowny', 'Ruszam'); pudlo.append(e('p', 'uwaga', 'Uważaj na kwas i żarłoczne komórki. Chcesz tylko oglądać? Włącz w ustawieniach „Spokojny spacer”.'), b); el.append(pudlo); el.setAttribute('aria-labelledby', 'gra-wstep-t');
   const o = okna.otworz({ el, nazwa: 'wstep', fokus: b, poZamknieciu }); b.addEventListener('click', () => okna.zamknij(o)); return o;
 }

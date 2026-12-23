@@ -3,13 +3,14 @@ import { e, guzik, esc, bez, IKONY } from './pomoc.js';
 import { czytaj, zapisz, odkryte, jezyk } from './magazyn.js';
 import { BAZA, KRAINY } from './dane.js';
 import { otworzKarte, strona } from './karta.js';
+import { tematy as listaTematow, stanTematu, stanKrainy } from './tematy.js';
 
 const stan = { zr: '', tylko: false, q: '', otwarte: new Set() }; // filtry zostają między otwarciami
 const tresc = k => bez([k.t, k.la, k.en, k.kr, k.wi, [].concat(k.punkty || []).join(' '), k.klin, k.tab?.flat().join(' ')].join(' '));
 
-export function dziennik(okna, { idz, krainaTeraz }) {
+export function dziennik(okna, { idz, krainaTeraz, tematy }) {
   const el = e('div', 'gra-dz'), pudlo = e('div', 'gra-pudlo'), ostatnio = czytaj('dziennik', 0); el.append(pudlo); el.setAttribute('aria-labelledby', 'gra-dz-t');
-  const x = guzik('gra-x', IKONY.x, 'Zamknij dziennik'), nagl = e('header', 'gra-nagl', `<h2 id="gra-dz-t">Dziennik miejsc</h2><span class="gra-licz" aria-live="polite"></span>`); nagl.append(x);
+  const x = guzik('gra-x', IKONY.x, 'Zamknij dziennik'), nagl = e('header', 'gra-nagl', `<h2 id="gra-dz-t">Dziennik miejsc</h2><span class="gra-licz" aria-live="polite"></span>`); if (tematy) { const T = listaTematow(), b = guzik('gra-tl gra-tl-dz', `<i></i>Tematy: ${T.filter(t => stanTematu(t).ok).length} z ${T.length}`, 'Tematy: czego brakuje i gdzie'); b.addEventListener('click', () => { okna.zamknij(win); tematy() }); nagl.insertBefore(b, nagl.lastChild) } nagl.append(x);
   const narz = e('div', 'gra-narz', `<label class="gra-szukaj">${IKONY.lupa}<input type="search" placeholder="Szukaj, np. kosmki" aria-label="Szukaj w dzienniku" autocomplete="off" spellcheck="false" enterkeyhint="search"></label><div class="gra-seg" role="group" aria-label="Źródło"><button type="button" data-zr="">Wszystkie</button><button type="button" data-zr="J">${IKONY.J}Junqueira</button><button type="button" data-zr="B">${IKONY.B}Bochenek</button></div><div class="gra-narz2"><button type="button" class="gra-ptaszek" data-tylko aria-pressed="false">Tylko odkryte</button><button type="button" class="gra-powtorka">${IKONY.graj}Powtórka odkrytych</button></div>`);
   const spisEl = e('div', 'gra-spis'); spisEl.tabIndex = -1; pudlo.append(nagl, narz, spisEl);
   const inp = narz.querySelector('input'), licz = nagl.querySelector('.gra-licz'), powt = narz.querySelector('.gra-powtorka');
@@ -32,7 +33,7 @@ export function dziennik(okna, { idz, krainaTeraz }) {
     let razem = 0;
     for (const kr of KRAINY) {
       const wszystkie = wZr.filter(k => k.kraina == kr.id), widac = wszystkie.filter(pasuje); if (!widac.length) continue; razem += widac.length;
-      const n = wszystkie.filter(k => o_[k.id]).length, otw = szuka || stan.otwarte.has(kr.id), sek = e('section', 'gra-kraina'), h = e('h3'), b = guzik('gra-krain', `<i style="background:${kr.k}"></i><span class="n">${kr.n}${kr.id == krainaTeraz() ? '<em>tu jesteś</em>' : ''}</span><span class="c">${n} / ${wszystkie.length}</span>${IKONY.dol}<span class="pas"><span style="width:${100 * n / wszystkie.length}%;background:${kr.k}"></span></span>`);
+      const n = wszystkie.filter(k => o_[k.id]).length, otw = szuka || stan.otwarte.has(kr.id), sek = e('section', 'gra-kraina'), h = e('h3'), b = guzik('gra-krain', `<i style="background:${kr.k}"></i><span class="n">${kr.n}${kr.id == krainaTeraz() ? '<em>tu jesteś</em>' : ''}${(q => q?.ok ? '<em class="zal">temat zaliczony</em>' : '')(stanKrainy(kr.id))}</span><span class="c">${n} / ${wszystkie.length}</span>${IKONY.dol}<span class="pas"><span style="width:${100 * n / wszystkie.length}%;background:${kr.k}"></span></span>`);
       b.setAttribute('aria-expanded', otw); b.dataset.kr = kr.id; h.append(b); sek.append(h);
       if (otw) { const ul = e('ul'); for (const k of widac) { const li = e('li'); li.append(pozycja(k)); ul.append(li) } sek.append(ul) }
       spisEl.append(sek);

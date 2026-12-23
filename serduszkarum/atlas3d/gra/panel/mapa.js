@@ -1,6 +1,7 @@
 // Mapa całego przewodu (ust do odbytu) z prawdziwych torów: w rogu i na pełnym ekranie. Pokazuje, gdzie jest maskotka, co odkryte, i pozwala przeskoczyć do krainy.
 import { e, guzik, IKONY } from './pomoc.js';
 import { odkryte } from './magazyn.js';
+import { stanTematu, tematy as listaTematow } from './tematy.js';
 import { BAZA, KRAINY, KR, naTorze, odcinekToru, TORY } from './dane.js';
 
 // rzut od przodu (x, −z); jama ustna biegnie w głąb ciała, więc jej przednią część odchylamy w bok, żeby było ją widać
@@ -23,7 +24,7 @@ function rysunek(kr, razy = 1, min = 0) { // ścieżki jednej krainy: obwódka i
 const SIEC = KOL.map(id => rysunek(KR[id])).join(''), SIEC_ROG = KOL.map(id => rysunek(KR[id], 1.45, 13)).join('');
 const MASKA = r => `<g class="gra-tu"><circle class="puls" r="${r * 2.2}"/><g class="glowa"><ellipse cx="${-r * .95}" cy="${r * .2}" rx="${r * .48}" ry="${r * .95}" transform="rotate(28 ${-r * .95} ${r * .2})" class="ucho"/><ellipse cx="${r * .95}" cy="${r * .2}" rx="${r * .48}" ry="${r * .95}" transform="rotate(-28 ${r * .95} ${r * .2})" class="ucho"/><circle r="${r}" class="leb"/><circle cx="${-r * .34}" cy="${r * .02}" r="${r * .17}" class="oko"/><circle cx="${r * .34}" cy="${r * .02}" r="${r * .17}" class="oko"/></g></g>`;
 
-export function mapa(okna, { skocz, krainaTeraz, dostepna }) {
+export function mapa(okna, { tematy, skocz, krainaTeraz, dostepna }) {
   const rog = `<svg ${NS.replace(/viewBox="[^"]*"/, 'viewBox="-112 -1505 224 764"')}>${SIEC_ROG}${MASKA(30)}</svg>`;
   let ost = null, teraz = null, znaczniki = [];
   const zaznacz = svg => { const o = odkryte(), ma = new Set(BAZA.karty.filter(k => o[k.id]).map(k => k.kraina)), tu = krainaTeraz(); for (const g of svg.querySelectorAll('[data-mkr]')) { g.classList.toggle('byl', ma.has(g.dataset.mkr)); g.classList.toggle('tu', g.dataset.mkr == tu) } };
@@ -39,10 +40,11 @@ export function mapa(okna, { skocz, krainaTeraz, dostepna }) {
     const el = e('div', 'gra-mapad w'), pudlo = e('div', 'gra-pudlo'), x = guzik('gra-x', IKONY.x, 'Zamknij mapę'), nagl = e('header', 'gra-nagl', '<h2 id="gra-mapa-t">Mapa przewodu</h2>'); nagl.append(x); el.setAttribute('aria-labelledby', 'gra-mapa-t');
     const o = odkryte(), tu = krainaTeraz(), cialo = e('div', 'gra-mapcialo');
     const kropki = BAZA.karty.filter(k => o[k.id]).map(k => { const p = naTorze(k.miejsce.tor, k.miejsce.s); if (!p) return ''; const [a, b] = rzut(p, k.miejsce.tor); return `<circle class="kr ${k.zr}" cx="${f(a)}" cy="${f(b)}" r="4.3"/>` }).join('');
-    cialo.innerHTML = `<div class="gra-plan"><svg ${NS}>${SIEC}${kropki}${MASKA(10)}</svg></div>`;
+    const brakuje = BAZA.karty.filter(k => k.zr == 'J' && !o[k.id]).map(k => { const p = naTorze(k.miejsce?.tor, k.miejsce?.s); if (!p) return ''; const [a, b] = rzut(p, k.miejsce.tor); return `<circle class="brak" cx="${f(a)}" cy="${f(b)}" r="3.4"/>` }).join('');
+    cialo.innerHTML = `<div class="gra-plan"><svg ${NS}>${SIEC}${brakuje}${kropki}${MASKA(10)}</svg></div>`;
     const ul = e('ul');
-    for (const kr of KRAINY) { const w = BAZA.karty.filter(k => k.kraina == kr.id), n = w.filter(k => o[k.id]).length, li = e('li'), b = guzik(dostepna(kr.id) ? '' : 'niedostepna', `<i style="background:${kr.k}"></i><span class="n">${kr.n}${kr.id == tu ? '<em>tu jesteś</em>' : dostepna(kr.id) ? '' : '<em class="nd">wkrótce</em>'}</span><span class="c">${n}/${w.length}</span>`); b.dataset.kr = kr.id; if (kr.id == tu) b.setAttribute('aria-current', 'location'); b.setAttribute('aria-label', `${kr.n}, odkryte ${n} z ${w.length}${kr.id == tu ? ', tu jesteś' : ''}. Skocz tam`); li.append(b); ul.append(li) }
-    const leg = e('p', 'gra-legenda', `Dotknij nazwy, żeby tam przeskoczyć. <span><i class="J"></i>odkryte: Junqueira</span> <span><i class="B"></i>Bochenek</span>`); const bok = e('div', 'gra-mapbok'); bok.append(ul); cialo.append(bok); pudlo.append(nagl, cialo, leg); el.append(pudlo);
+    for (const kr of KRAINY) { const w = BAZA.karty.filter(k => k.kraina == kr.id && k.zr == 'J'), n = w.filter(k => o[k.id]).length, li = e('li'), b = guzik(dostepna(kr.id) ? '' : 'niedostepna', `<i style="background:${kr.k}"></i><span class="n">${kr.n}${kr.id == tu ? '<em>tu jesteś</em>' : dostepna(kr.id) ? '' : '<em class="nd">wkrótce</em>'}</span><span class="c">${!w.length ? '' : n == w.length ? '✓' : `${n} z ${w.length}`}</span>`); b.dataset.kr = kr.id; if (kr.id == tu) b.setAttribute('aria-current', 'location'); b.setAttribute('aria-label', `${kr.n}, kuleczki ${n} z ${w.length}${kr.id == tu ? ', tu jesteś' : ''}. Skocz tam`); li.append(b); ul.append(li) }
+    const leg = e('p', 'gra-legenda', `Dotknij nazwy, żeby tam przeskoczyć. <span><i class="J"></i>odkryte: Junqueira</span> <span><i class="B"></i>Bochenek</span> <span><i class="N"></i>kuleczki do zebrania</span>`); const bok = e('div', 'gra-mapbok'); if (tematy) { const T = listaTematow(), t = guzik('gra-mapa-tem', `<span>Tematy zaliczone: ${T.filter(q => stanTematu(q).ok).length} z ${T.length}. Czego brakuje?</span>`); t.addEventListener('click', () => { okna.zamknij(win); tematy() }); bok.append(t) } bok.append(ul); cialo.append(bok); pudlo.append(nagl, cialo, leg); el.append(pudlo);
     const win = okna.otworz({ el, nazwa: 'mapa', fokus: ul.querySelector('[aria-current]') || x, poZamknieciu: () => { znaczniki = znaczniki.filter(g => g.isConnected) } });
     const svg = cialo.querySelector('svg'); zaznacz(svg); znaczniki.push(svg.querySelector('.gra-tu')); ustawZnacznik();
     x.addEventListener('click', () => okna.zamknij(win));

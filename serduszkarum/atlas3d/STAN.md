@@ -78,3 +78,11 @@
 - 19:52: nowa zasada: kuleczki obowiązkowe do zaliczenia tematu, tylko w spokojnych miejscach po „lvl” (GRA.md). Uruchomione KULECZKI (wf_gra12.js), wejdzie jako aktualizacja po wersji 1.
 - 20:0x: treść W (wyspy) gotowa po kontroli.
 - 20:22: treść rozdz. 16 kompletna (151 kart E–H, W). Uruchomione SOK-I-ODZWIERNIK (wf_gra13.js) – GRA-WYKONCZENIE1 nie odnotował tych uwag. Wersja 1 do publikacji po nim i po ODKRYWANIE.
+- 20:25: GRA-WYKONCZENIE1 gotowe; sprawdzony plik wersji 1: gra_w1/gra.out.js (sha1 1e681075 = sha256 c5e23a62) – bez mętnego soku i bez poprawki odźwiernika (robi SOK-I-ODZWIERNIK). Kolejka do plików gry: SOK → KULECZKI → SCALENIE2.
+- 20:42: SOK-I-ODZWIERNIK gotowe (sha1 089b342f) → gra_w1/gra.out.js = plik wersji 1 do publikacji.
+- 20:5x: KULECZKI GOTOWE (sha1 7c71e3f3) → gra_w1/gra.out.js = wersja 1 do publikacji. Kolej SCALENIE2.
+- 21:4x: na prośbę użytkownika prywatna strona próbna ma całą wersję 1 (fc9b0e85…, sha1 7c71e3f3) do testu na tablecie. Publikacja Ciałka: out złożony; do poprawy przed wysłaniem: maskotka na telefonie zasłania tytuł, gdy atlas otwarty przez stronę główną (stojak() liczy tylko raz; po przeliczeniu układu trzeba liczyć ponownie – ResizeObserver na C.wstep).
+- 21:48: SCALENIE2 gotowe; wersja 2 (sha1 5abef50d, z poprawką karty) złożona do publikacji razem z atlasem. Uruchamiane: PO-TABLECIE (wf_gra15.js) i zagęszczone karty (wf_gra14.js).
+- 21:50: UŻYTKOWNIK: gra NIE idzie dziś na stronę, dużo poprawek mechaniki (GRA.md, zgłoszenia 1–6). Publikować tylko atlas (bez Z_GRA).
+- **21:46: ATLAS POKARMOWY z poprawkami OPUBLIKOWANY** (Ciałko 1798058804-136a, 293 pliki, bez gry): nazwy przy przybliżaniu, spis, kropki, naczynia, kształty, plansze; oddechowy też z odkrywaniem. S/work/brz/out_przed trzeba zastąpić obecnym anatomium/out przed następną publikacją.
+- Gra: PO-TABLECIE (mechanika, wf_gra15), PODPISY-W-GRZE (wf_gra16), zagęszczone karty (wf_gra14). Publikacja gry tylko za wyraźną zgodą użytkownika.

@@ -17,5 +17,7 @@ export function calosc(o) {
   const krokCz = () => { const c = CZESCI[nr]; if (!c) return true; praca ||= c.kroki(J, o); const q = praca.next(); if (q.done) { zlacz(c, q.value); praca = null; nr++ } return nr >= CZESCI.length };
   J.krok = () => { if (!trasaJest) { k1(); return false } return krokCz() };
   J.dolacz = () => { d1(); while (!krokCz()); };
+  /** jeden świat na już (lądowanie z atlasu): buduje tylko tyle, ile trzeba; reszta dołączy się w tle */
+  J.swiat = id => { while (!J.swiaty[id] && !J.gotowe) J.krok(); return J.swiaty[id] };
   return J;
 }

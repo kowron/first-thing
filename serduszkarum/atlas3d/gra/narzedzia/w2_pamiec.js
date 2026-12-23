@@ -1,5 +1,5 @@
 // node gra/narzedzia/calosc_pamiec.js [rundy] – pamięć: skoki po całej trasie i zejścia, w kółko; po każdej rundzie geometrie, tekstury, programy na karcie graficznej i pamięć JavaScriptu po sprzątaniu
-const { chromium } = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path'); const N = +process.argv[2] || 4, R = path.dirname(__dirname) + '/podglad';
+const { chromium } = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path'); const N = +process.argv[2] || 4, R = (process.env.W2R || path.dirname(__dirname) + '/podglad');
 const srv = http.createServer((q, r) => { const f = path.join(R, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, x) => { if (e) { r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': f.endsWith('.html') ? 'text/html' : 'text/javascript' }); r.end(x) }) });
 (async () => {
   await new Promise(r => srv.listen(0, r)); const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), c = await b.newContext({ viewport: { width: 130, height: 200 }, isMobile: true, hasTouch: true }), p = await c.newPage(), er = [], s = await c.newCDPSession(p); p.on('pageerror', e => er.push(e.message));

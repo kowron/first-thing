@@ -272,7 +272,10 @@ class Atlas {
   krec(dx, dy, dt) { this.koniecWejscia(); this.okol = null; this.K.krec(dx, dy, dt); }
   pusc() { this.K.pusc(); }
   /** stoj: obraz się nie rusza, zmienia się tylko wolny obszar; baz: marginesy bez karty naczynia */
-  margines(m, stoj, baz) { this.K.margines(m, false, stoj, baz); this.napisy.trzeba = true; this.odnowR(); this.zadanie(); }
+  margines(m, stoj, baz) {
+    this.K.margines(m, false, stoj, baz); this.napisy.trzeba = true; this.odnowR(); this.zadanie();
+    clearTimeout(this.tMas); this.tMas = setTimeout(() => { const N = this.napisy; if (this.koniec || this.utr || this.sen) return; const s = N.masSk; N.tm = -1e9; N.maska(); if (N.masSk !== s) { N.trzeba = true; this.zadanie(); } }, 700);       // przyciski i karta zatrzymały się po swojej animacji: napisy jeszcze raz je omijają
+  }
   widoczne() { return this.napisy.lista.map(l => ({ ...l })); }
   zmianaListy() { this.listaZm = true; }
   kam() { const K = this.K; return { az: +(((K.az + 180) % 360 + 360) % 360 - 180).toFixed(2), el: +K.elw.toFixed(2), skala: +K.skala.toFixed(4), powiekszenie: +K.m.toFixed(3), srodek: K.cel.map(x => +x.toFixed(1)), okolica: this.okol || null, w_ruchu: K.wRuchu() }; }

@@ -49,3 +49,7 @@ export const GLSL_HEP = `vec4 hep3(sampler2D t, vec3 p, out vec3 c, out float id
 export const komN = (su, th, n) => komorka(su / OBW * n / 10, (th / TAU + .5) * n / 10).h;
 /** ciag.js buduje daleko tylko w stronę rosnącego s; tu główna droga prowadzi pod prąd, więc budujemy tak samo daleko w obie strony */
 export const dwustronny = sw => { if (sw.dwu) return sw; const d = sw.dobuduj; sw.dwu = true; sw.dobuduj = (s, ms, p = 40, t = 40, k = 1) => d(s, ms, max(p, t, 42), max(p, t, 42), k); return sw };
+/** łagodne dojście osi do otworu w ścianie (punkt pT, normalna nT od ściany do środka rury): zabiera punkty bliższe niż odl i wstawia łuk, który kończy się prostopadle do otworu – bez załamania, na którym ściana zawijałaby się w siebie */
+export function dojscie(os, pT, nT, odl, n = 7, si = .45) { while (os.length > 2 && os[os.length - 1].distanceTo(pT) < odl) os.pop(); const a = os[os.length - 1], ta = a.clone().sub(os[os.length - 2]).normalize(), l = a.distanceTo(pT), b = a.clone().addScaledVector(ta, l * si), c = pT.clone().addScaledVector(nT, l * si), o = []; for (let i = 1; i <= n; i++) { const t = i / n, u = 1 - t; o.push(a.clone().multiplyScalar(u * u * u).addScaledVector(b, 3 * u * u * t).addScaledVector(c, 3 * u * t * t).addScaledVector(pT.clone().addScaledVector(nT, .5), t * t * t)) } return o }
+/** dokąd niesie prąd: następny przystanek przed maskotką, a gdy żadnego nie ma – ostatni */
+export const dalej = (sw, G) => sw.przystanki.find(q => q > G.s + 26 * G.k && !sw.pusty?.(q)) ?? sw.przystanki[sw.przystanki.length - 1];

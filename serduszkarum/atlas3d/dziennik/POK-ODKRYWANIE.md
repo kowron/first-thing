@@ -38,3 +38,35 @@
 - 22:12 testy_pok: odkrywanie 20/20, narządy+naczynia tel 113/113; Otrzewna: przybliżanie zdejmuje zasłonę (narządy, potem sieć robią się przejrzyste) – mierzę f_naz5; oddechowy Krtań 80% (przed 39%).
 - 22:22 Otrzewna: pola i zachyłki dostają podpis także przy przejrzystych narządach (z 8 ujęć 38/77 nazw, przedtem 18); mierzę f_naz5 i kropki pc od nowa (f_kropc).
 - 22:33 bezczynność: 0 klatek po ustaniu (bez migotania); części żeńskie nie pokazują się na mężczyźnie i odwrotnie; końcowy silnik – mierzę wszystkie kropki od nowa.
+- 22:26 UTC+1/19:26 UTC: nazwy pc (z przybliżaniem): Otrzewna 96, Wątroba 96, Żołądek 100, Przełyk 100, Odbytnica 97, Gardło 93, Usta 89, Jelita 88; oddechowy: Nos 97, Płuca 90, Tchawica 88, Krtań 80. testy_pok narzady+naczynia pc 473/473, tab 113/113, tel 113/113, plansze 18/18, odkrywanie 20/20. Zostały: testy3d, odd, panel --strona, powtórka cisza/jezyk/strona.
+- 22:46 KOD ZAMROŻONY. Oddechowy: pola też się pokazują przy przybliżaniu, „tchawica” ma podpis. Końcowe składanie i komplet testów: cache/odkr/koniec1.sh, koniec2.sh → cache/odkr/t/k_*.log, k_*.log pomiarów w cache/odkr.
+- 22:44 (19:44 UTC) dopisana zasada: kropka nie na samym brzegu części; końcowe składanie zrobione, komplet testów w toku (koniec1–3.sh → t/k_*.log, k_*.log).
+- 22:57 poprawione po obejrzeniu telefonu: pasek widoków znów w jednym rzędzie na telefonie i tablecie, napisy po prawej nie wchodzą pod ikony (karta śledziony), kropka szuka miejsca w głębi części (przyBrzegu). Kropki: pc 607 i tel 459 → 0/0. Składam strony i kończę testy.
+
+## GOTOWE DO PUBLIKACJI (23.12, 23:39; 20:39 UTC) – atlas pokarmowy i układ oddechowy
+Jedna wersja: T3/silnik (silnik_o porzucony, ma plik NIEAKTUALNE.txt). Złożone: wyjscie_pok (zloz_pok.py --strona) i proba_site (zloz3d.py --strona --bez-rysowania-plansz). Publikacja obejmuje OBA miejsca: silnik, app3d.js/.css i dane3d_odd.json są w serduszkarum/atlas/3d, reszta w brzuszek/atlas.
+
+**Nazwy spotkane bez klikania, z widocznych z zewnątrz (komputer).** PRZED = opublikowane, siatka obrotów i przybliżeń. PO = siatka / razem z przybliżaniem wprost do danej części:
+| okolica | przed | po |
+|---|---|---|
+| Usta | 18% | 62 / 88% |
+| Gardło | 16% | 57 / 93% |
+| Przełyk | 7% | 80 / 100% |
+| Żołądek | 4% | 96 / 100% |
+| Jelita | 31% | 93 / 98% |
+| Wątroba | 11% | 62 / 91% |
+| Otrzewna | 9% | 65 / 91% |
+| Odbytnica | 13% | 70 / 93% |
+| razem | 77 z 540 (14%) | 461 z 502 (92%) |
+Uwaga do porównania: PO nie liczy części drugiej płci i mikroskopowych (540 → 502), a „przed” nie miało próby przybliżania wprost; samą siatką jest 337 z 502 (67%), ale siatka „po” ma inne miejsca i powiększenia niż „przed”.
+Oddechowy, przed (siatka skrócona) → po (siatka / wprost): Nos 23 → 85/97%, Krtań 39 → 56/80%, Tchawica 33 → 88/88%, Płuca 35 → 54/90%; Opłucna przed 25%, PO NIEZMIERZONA (pomiar przerwany).
+
+**Spokojnie na wejściu, więcej z bliska.** Cała postać: 10 nazw na komputerze, 6 na telefonie. Wejście w okolicę: 6 (telefon 4). Przybliżanie ×1 → ×1,3 → ×1,7 → ×2,3 → ×3: 6 → 7 → 10 → 12 → do 15; oddalenie wraca do 6.
+Samo szczypanie od całej postaci (×1…×15, naraz/łącznie): części 10/10 → 13/20 (×3,6) → 16/28 (×9) → 13/31; tętnice 16/16 → 16/33 → 16/40 → 16/44. Kształt podobny, nazw jest mniej (tyle jest części pod palcami). Przy bardzo dużym zbliżeniu (×4,5 od okolicy) liczba nazw spada, w Przełyku i Odbytnicy już od ×3.
+
+**Kropki** (okolica × 3 powiększenia × 4 kierunki): komputer 619, telefon 459 → 0 na obcym narządzie, 0 w pustce. PRZED (stan kodu z 16:56, tylko Usta, wcześniejsza wersja miary): 43 i 36 na 161. Po wybraniu 26 części: 697 kropek, 2 wątpliwe (przedsionek ust, pierścień odbytniczy od tyłu). Oddechowy ma łagodniejszą zasadę: kropka może leżeć na części widocznej przez przezroczyste gardło lub płuco (Nos 20 z 97, Krtań 21 z 99 według miary pokarmowej) – NIE jest 0/0. Miara po drodze była poprawiana (łatki na kilku odcinkach, zaokrąglenia, przekrój), a „0” sprawdza geometrię, nie oko.
+
+**Testy.** Na ostatecznej wersji: testy_pok dane+strona+quiz2+narządy tel 49/49, odkrywanie pc+tel 20/20, testy_panel --szybko --strona 223/223. Tuż przed ostatnimi drobnymi zmianami (limit nazw po oddaleniu, układanie po skoku kadru): naczynia pc 457/457, narządy pc+tab 34/34, narządy+naczynia tel 113/113, dotyk+plansze+strona 50/50, cisza 3/3 (0 klatek w bezczynności), testy3d --szybko 53/53, testy_odd 20/20. Wcześniejsze porażki: „Rycina przy krtani” i „cisza” raz nie przeszły przy obciążonej maszynie, po powtórce przeszły; test języka miał błąd w samym teście.
+
+**Panel:** 2 (Wskaż czyści znacznik; w ustach i gardle pokazuje przekrój), 3 (angielski zostaje przy Tętnice/Żyły), 6 (na całej postaci tylko 16 dużych narządów, w okolicy tylko to, co widać), 35 (rodzaj z rzeczownika; pojedyncze nazwy zaczynające się od przyimka lub przymiotnika mogą brzmieć źle). Spis na telefonie: nachodził na ikony na „Całości”, teraz dwa rzędy, 0 nałożeń przy 340 i 390 px. Łatka naczyń włączona; dalszy ciąg przewodu ma krycie 0,28.
+**Do wiedzy:** 1) plansze tętnic przerysowały się przy okazji w całości (zloz3d.py, 87 plików, 19:30 UTC); porównane z opublikowanymi: 70 obrazów, różnica 0,00. Przerysowanie żył i oddechowych przerwał limit 10 minut, ich pliki są nietknięte (z: 95, o: 75). Do składania używać --bez-rysowania-plansz. 2) Okolica Otrzewna: przy przybliżaniu narządy, a potem sieć robią się przezroczyste i odsłaniają zachyłki. 3) Nie sprawdzone na prawdziwym telefonie. Miary: cache/odkr/miara.js krzywa|nazwy|kropki|kropki-w|szczypanie.
