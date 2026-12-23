@@ -144,9 +144,10 @@ window.WejscieGry = function (u) {
   // ——— kiedy widać przycisk ———
   const mozna = () => { const s = u.stan(), a = u.a(); return !!a && s.otw && s.U === 'p' && !s.org && !s.quiz && !s.rozl && !s.plansze && !s.bez3 && a.ukl === 'p' && typeof a.graTryb === 'function'; };
   /* maskotka stoi tuż nad tytułem atlasu (telefon, tablet) albo nad podpisem źródeł (telefon poziomo, komputer) */
-  function stojak(uk) { const r = root.getBoundingClientRect(), nad = [uk === 'pc' || uk === 'poz' ? C.zr : C.wstep, C.zr].filter(e => e.offsetParent && e.offsetHeight).map(e => r.bottom - e.getBoundingClientRect().top); rog.style.bottom = Math.max(uk === 'poz' ? 12 : 60, ...nad.map(x => x + 8)) + 'px'; }
+  function stojak(uk) { const r = root.getBoundingClientRect(), nad = [uk === 'pc' || uk === 'poz' ? C.zr : C.wstep, C.zr, uk === 'tel' || uk === 'tab' ? root.querySelector('.a3-wn2.nad') : null].filter(e => e).filter(e => e.offsetParent && e.offsetHeight).map(e => r.bottom - e.getBoundingClientRect().top); rog.style.bottom = Math.max(uk === 'poz' ? 12 : 60, ...nad.map(x => x + 8)) + 'px'; }
   /* tytuł i przyciski atlasu układają się na nowo (czcionki, zawinięcie w dwa rzędy, obrót) – maskotka zawsze nad nimi */
   if (typeof ResizeObserver === 'function') { const ro = new ResizeObserver(() => { if (stan === 'nic' && !rog.hidden) stojak(u.stan().uk); }); for (const e of [root, C.wstep, C.zr]) if (e) ro.observe(e); }
+  if (typeof MutationObserver === 'function') new MutationObserver(() => { if (stan === 'nic' && !rog.hidden) stojak(u.stan().uk); }).observe(root, {childList: true});       // rząd widoków okolicy pojawia się i znika
   function zmiana() {
     if (stan !== 'nic') return; const s = u.stan(); let w = mozna(); if (w && s.sel) { w = s.uk === 'pc'; if (w) { rog.hidden = false; const b = rog.getBoundingClientRect(), k = C.lewa.hidden ? null : C.lewa.getBoundingClientRect(); if (k && k.height && k.bottom > b.top - 10) w = false; } } rog.hidden = !w; if (w) stojak(s.uk); if (w !== widac) { widac = w; if (w) zacheta(); }
   }

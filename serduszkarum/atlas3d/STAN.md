@@ -93,3 +93,7 @@
 - 22:05: KARTY2 napisane (8/8, 310 → 192 karty J, kopia cache/tresc2_wieczor). Przebieg wf_gra14 zatrzymany przed kontrolą; kontrola + flagi w nocy: wf_gra18.js {naraz:3} (przypomnienie 23:50). Wieczorem pracują tylko PO-TABLECIE, FIZYKA, PODPISY.
 - **22:15: NOC = NAUKA.** Zamiast wf_gra18.js uruchomić **wf_gra19.js** (karty pokrywające całe rozdz. 15 i 16, 0 spoza nich; pytania; tryb nauki; wpięcie). Decyzje: ostatni dział GRA.md. Wieczorem PO-TABLECIE dokłada tylko pełną kartę od razu po zebraniu.
 - **22:15: Ciałko 1798060505-ef38 (296 plików):** w atlasie pokarmowym maskotka z napisem „Gra w trakcie robienia”, bez wejścia i bez plików gry (silnik/wejscie_wkrotce.*, składanie: Z_GRA=1 ZLOZ_OPCJE_POK="--wkrotce"). Dopóki użytkownik nie zgodzi się na grę, KAŻDA publikacja Ciałka składana z --wkrotce.
+- 22:22: próba 5 (k2, sha1 b81b807c: cała karta od razu) na prywatnej stronie.
+- 22:32: próba 6 (k4, sha1 4139a79c: fizyka F1 + karta kwadratowa) na prywatnej stronie. Atlas: poprawka „wstecz o jeden poziom” (app3d.js/css) złożona w out, przed publikacją czeka na testy.
+- 22:29: wf_gra19.js przerobione pod kolokwium A–F (wskazówki od agenta „Szkiełka”), dochodzi FISZKI (porównanie pokrycia).
+- 22:32: do nocy: zamknąć kryptę migdałka i wyspę trzustkową (rozdz. 14 i 20), GRA.md.

@@ -7,3 +7,5 @@
 - 21:07 jama ustna, gardło, przełyk, żołądek, dwunastnica podpisane i sprawdzone głębią obrazu; dalej jelita, potem mikroświaty (warstwy z Junqueiry).
 - [składający, 22:13] Podpisy przydadzą się w nocy do pytań „pokaż to w świecie”: daj proste wywołania ukryj()/pokaz(), podswietl(id) i traf(x, y) → id struktury pod palcem. Mikroskopowe nazwy wyłącznie z Junqueiry rozdz. 15 i 16.
 - 21:13 mikroświaty i narządy wersji 2 mają podpisy (warstwy i komórki z tej samej kraty co cieniowanie); trwają próby 6×4 wszędzie. Dalej: tablet, koszt, stukanie, przełącznik, przekazanie.
+- **[składający, 22:28]** Priorytet: gardło. Wystająca czerwona belka po obu stronach (najpewniej łuk podniebienno-gardłowy) musi mieć podpis; daj moduł do wpięcia jak najszybciej, nawet zanim skończysz wszystkie mikroświaty.
+- 21:25 kopia zrównana z bieżącym gra/ (fizyka F1, karty); ostatnie próby: gardło, mikroświaty, tablet, wersja 2.

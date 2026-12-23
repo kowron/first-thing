@@ -52,7 +52,8 @@ if __name__ == '__main__':
     tJ = gmin(tJ, gal+.75, 1.3)
     # ——— podniebienie twarde (rzeźba z atlasu, wyraźniejsza), miękkie, łuki, migdałki
     P_ = Pl['podn']; zp = gf(P_['z'], .5); zg_ = gf(P_['z'], 4); f = RegularGridInterpolator((P_['ox']-M, P_['oy']), zg_, bounds_error=False, fill_value=None); xx, yy = np.meshgrid(gx-M, gy, indexing='ij'); ZP = f(np.stack([np.clip(xx, -35, 35), yy], -1)).astype('f4'); ZP = .5*(ZP+ZP[::-1]); dP = np.where(True, ZP[..., None]-Zg, 0)          # ujemne = powyżej sklepienia, tkanka
-    sP = probkuj(SP, X, Yg, Zg); A1 = fald(kraw(LUK1), rown(kraw(LUK1W), len(kraw(LUK1))), 1.25); A2 = fald(kraw(LUK2), rown(kraw(LUK2W), len(kraw(LUK2))), 1.3); MG = elip(MIG_C, MIG_R, MIG_O); KR_ = []; rng = np.random.default_rng(12)
+    sP = probkuj(SP, X, Yg, Zg); A1 = fald(kraw(LUK1), rown(kraw(LUK1W), len(kraw(LUK1))), 1.25); l2, l2w = [(*[q for q in Q_ if q[2] > 1442],) for Q_ in (LUK2, LUK2W)]; A2 = fald(kraw(l2), rown(kraw(l2w), len(kraw(l2))), 1.3);          # dolna część łuku podniebienno-gardłowego powstaje niżej, na ścianie gardła gry (zanika w niej, bez uciętego końca)
+    MG = elip(MIG_C, MIG_R, MIG_O); KR_ = []; rng = np.random.default_rng(12)
     for i in range(400):
         f1, f2 = rng.uniform(-.72, .72), rng.uniform(-.66, .66)
         if f1*f1+f2*f2 > .55: continue
@@ -74,11 +75,27 @@ if __name__ == '__main__':
     SAL = smax(smax(P0, -PEL, .7), Yg+106-6*sm(1466, 1456, Zg), 1.); SAL = np.where(Yg > -98, 9., SAL); tik('sala')
     # ——— gardło z atlasu: nagłośnia wyjęta, światło lekko rozwarte, krtań zamknięta fałdami, początek przełyku
     NAG = bry(*zodd('o-naglosnia'), gl=.4); L1 = np.minimum(L1, np.maximum(NAG-.45, 0*Z+Y+99)); L1 = np.where((Y < -124.2) & (Z > 1478), 9., L1); gl_ = np.array(U.ODD['k']['o-wargi-glosowe|L']['v']).reshape(-1, 3); print('fałdy głosowe z', gl_[:, 2].min(), gl_[:, 2].max(), gl_[:, 1].min(), gl_[:, 1].max(), 'nagłośnia', zodd('o-naglosnia')[0].min(0), zodd('o-naglosnia')[0].max(0)); zgl = gl_[:, 2].max()+.3
+    # fałd gardłowo-nagłośniowy w atlasie dochodzi do nagłośni; tu nagłośnia jest osobną, ruchomą bryłą, więc zostawał z niego wolny, ucięty wałek w powietrzu: wycinamy go (światło jak tuż nad i pod nim), a niżej kładziemy jako niski wał NA ścianie
+    F_ = kap(FEP, FEPR); ka, kb = [int(round((q-S.x0[2])/H)) for q in (1430., 1440.)]; t_ = np.clip((Z-1430.)/10., 0, 1); wz = L1[:, :, ka:ka+1]*(1-t_)+L1[:, :, kb:kb+1]*t_; L1 = np.where((F_ < 1.6) & (Z > 1430) & (Z < 1440), np.minimum(L1, wz), L1)
     L1 = np.maximum(L1, np.where((Y < -97.5) & (Z < 1424), zgl-Z, -9)); Lg = probkuj(L1, Xz, Yg, Zg); Lg = Lg-1.15*sm(1440, 1426, Zg)*sm(-101, -97, Yg)-.5*sm(1440, 1426, Zg); GAR = np.where(Yg < -127, 9., Lg)
     PP = [(1.6, -94., 1405), (3.4, -92.8, 1398), (5.2, -92.4, 1390), (6.0, -92.6, 1384), (6.2, -92.2, 1377)]; PR = [4.4, 4.0, 3.7, 3.8, 4.0]; Q = np.full(K, 9., 'f4')
     for a, b, ra, rb in zip(PP[:-1], PP[1:], PR[:-1], PR[1:]): a, b = np.array(a), np.array(b); d = b-a; u = np.clip(((Xz-a[0])*d[0]+(Yg-a[1])*d[1]+(Zg-a[2])*d[2])/(d@d), 0, 1); Q = gmin(Q, np.sqrt((Xz-a[0]-u*d[0])**2+(Yg-a[1]-u*d[1])**2+(Zg-a[2]-u*d[2])**2)-(ra+(rb-ra)*u), .8)
     Qo = np.full(K, 9., 'f4')
     for a, b in zip(PP[:-1], PP[1:]): a, b = np.array(a), np.array(b); d = b-a; u = np.clip(((Xz-a[0])*d[0]+(Yg-a[1])*d[1]+(Zg-a[2])*d[2])/(d@d), 0, 1); Qo = np.minimum(Qo, np.sqrt((Xz-a[0]-u*d[0])**2+(Yg-a[1]-u*d[1])**2+(Zg-a[2]-u*d[2])**2)) if a[2] < 1404.9 else np.sqrt((Xz-a[0]-u*d[0])**2+(Yg-a[1]-u*d[1])**2+(Zg-a[2]-u*d[2])**2)
     GAR = smax(GAR, np.where(Zg < 1409, Qo-3.9-15*sm(1392, 1408, Zg), -9.), 1.5); GAR = gmin(GAR, Q, 1.8);          # lejek ku zwieraczowi górnemu
-    PELt = np.minimum(np.minimum(tJ, sP), bK); GAR = smax(GAR, -np.where(Zg > 1432, PELt, 9.), .7); L = gmin(SAL, GAR, 1.2); L = np.where(Yg < -200, 9., L); L = gf(L, .75); tik('gardło')
+    # ——— struktury na ścianach gardła: zawsze wyrastają ze ściany i w niej zanikają
+    pb = lambda P: mc_(GAR, ((np.asarray(P, float)+[M, 0, 0]-G.x0)/H).T, order=1, mode='nearest')
+    def sciana_(o, d, r0, r1=30.):          # pierwszy punkt tkanki na promieniu o + t·d
+        t = np.arange(r0, r1, .1); q = pb(np.asarray(o)+t[:, None]*np.asarray(d)); i = np.argmax(q > 0); return t[i] if q[i] > 0 else r1
+    lk = kraw(LUK2); lz = lk[::-1, 2]; A2d = []; A2z = []          # łuk podniebienno-gardłowy: od 1445 mm w dół po ścianie bocznej, wystaje coraz mniej i ok. 1418 mm wtapia się w ścianę
+    for zz in np.arange(1446., 1412., -1.5):
+        e = np.array([np.interp(zz, lz, lk[::-1, k]) for k in (0, 1)]); R = sciana_([0, e[1]-2.4, zz], [1., 0, 0], 4.) if zz > 1440 else (lambda t, q: t[np.nonzero(q < 0)[0][-1]])(np.arange(4., 20., .1), pb([[q_, e[1]-2.4, zz] for q_ in np.arange(4., 20., .1)]))          # ściana boczna tuż przed łukiem (dół migdałkowy i niżej); poniżej 1440 najdalsze światło, bo bliżej osi stoją już fałdy nalewkowo-nagłośniowe
+        if zz > 1440: wy0 = max(R-e[0], 0)
+        wy = wy0*float(sm(1417, 1440, zz)); A2d.append((R-wy+1.3, e[1], zz)); A2z.append((R-wy*.3+3.4, e[1]+.4, zz))
+    print('łuk podniebienno-gardłowy: wystaje', round(wy0, 1), 'mm na 1440, 0 na 1417'); A2b = gmin(kapG(A2d, 1.3, .8), kapG(A2z, 2.6, .8), 1.4)
+    FP = []          # fałd gardłowo-nagłośniowy: niski wał od ściany bocznej do brzegu nagłośni (jej nasada prawie się nie rusza)
+    for u in np.linspace(0, 1, 9): x_f, z_f = 16.8-9.4*u, 1436.5-11.5*u**.8; yy_ = np.arange(-95., -115., -.1); q = pb(np.stack([yy_*0+x_f, yy_, yy_*0+z_f], 1)) < 0; y_p = yy_[np.nonzero(q)[0][-1]] if q.any() else -104.; FP.append((x_f, y_p+(-109.2-y_p)*float(sm(.62, 1, u))+.15, z_f))
+    print('fałd gardłowo-nagłośniowy', np.round(FP, 1).tolist()); FPb = kapG(FP, [1.2, 1.35, 1.45, 1.45, 1.4, 1.35, 1.25, 1.15, 1.0], .8)
+    PELt = np.minimum(tJ, sP)+.7*np.clip(1436-Zg, 0, 40); PELt = np.minimum(PELt, bK); GAR = smax(GAR, -PELt, .7); GAR = smax(GAR, -gmin(A2b, FPb, .5), 1.4); L = gmin(SAL, GAR, 1.2); L = np.where(Yg < -200, 9., L); L = gf(L, .75)
+    from skimage.measure import label as lab_; tk = lab_(L >= 0); ile_ = np.bincount(tk.ravel()); wys = (tk > 0) & (tk != 1+np.argmax(ile_[1:])); print('oderwane kawałki tkanki usunięte:', int((ile_[1:] > 0).sum()-1), int(wys.sum()), 'wokseli'); L = np.where(wys, -.4, L); tik('gardło')
     zeby = np.minimum(tU, tL); np.savez_compressed(T3+'/cache/su_pole.npz', L=L.astype('f2'), zeby=zeby.astype('f2'), J=tJ.astype('f2'), GL=gL.astype('f2'), GU=gU.astype('f2'), SP=sP.astype('f2'), BK=bK.astype('f2'), dP=dP.astype('f2'), D2=D2.astype('f2'), x0=G.x0, krypty=KR_, NAGl=np.zeros(1), mig=np.array([MIG_C, u_, w_, MIG_O[2]]), oko=Pl['oko'], bg=BG, oslepy=Pl['oslepy'], PJ=PJ); tik('zapis')

@@ -117,3 +117,23 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **WIĘCEJ TEKSTU W KULECZCE:** po zebraniu od razu widać PEŁNĄ kartę, a nie jedno zdanie z „Więcej”. Liczba kuleczek zostaje ok. 190.
 - **UCZENIE SIĘ, nie samo czytanie:** (a) po zebraniu kuleczki świeci się w świecie to, o czym mówi karta; (b) po 3–4 kuleczkach, w tym samym spokojnym miejscu, krótkie pytanie z tego, co się właśnie przeczytało; także „pokaż to w świecie” z ukrytymi podpisami; od razu wyjaśnienie; (c) błędna odpowiedź wraca później; (d) na końcu odcinka krótki sprawdzian i „umiesz 14 z 18, do powtórki…”; (e) widać, ile z rozdziału 15 i 16 już się umie. Dalej bez questów, misji i punktów; pytania nie zamykają drogi i można je wyłączyć.
 - **MNIEJ PUSTEGO CHODZENIA:** co najwyżej ok. 30 s drogi bez niczego do nauczenia; długie puste odcinki skrócić albo przyspieszyć.
+13. **RAMKI Z TEKSTEM (22:20):** „W grze zmniejsz wielkość tych ramek, bo są na pół ekranu. Niech będą na 1/3 ekranu, a nie na pół.” → karta kuleczki zajmuje najwyżej 1/3 szerokości ekranu (telefon i tablet w poziomie, komputer), reszta to widoczny świat; tekst przewijany, dalej czytelny (co najmniej 14–15 px).
+- Doprecyzowanie (22:22): „cieńsze, ale większe niż były na pewno; 2/7, pomiędzy 1/4 a 1/3” → szerokość karty kuleczki OK. 2/7 (28–30%) ekranu, na pełną dostępną wysokość.
+- **SPROSTOWANIE (22:25), ważniejsze od poprzedniego wpisu:** „nie cieńsze, tylko mniejsze; są strasznie długie, nie aż tak długie; bardziej kwadratowe, mniejsze i 2/7 ekranu” → karta kuleczki ma ok. 2/7 POWIERZCHNI ekranu i kształt zbliżony do kwadratu (telefon 844×390: ok. 310×305 px; tablet 1180×820: ok. 540×510 px), z boku, nie na całą wysokość; dłuższy tekst się przewija.
+14. **Film z tabletu, gardło (22:18, budowa k2, jeszcze stare zderzenia):** „Jakiś wielki wyrostek, który nie jest oznaczony, więc nie wiem, czym jest. Trzeba zmienić świat, jeżeli takie coś nie istnieje i sobie wymyśliłeś ten wyrostek. Pod tym wyrostkiem jest dziura i nie da się przez nią przejść, mimo że maskotka jest dużo mniejsza.” → czerwona belka z uciętym, kanciastym końcem wisząca w powietrzu, po obu stronach gardła (klatki: S/film2/AB.jpg, ark.jpg); najpewniej LUK2 z gra/narzedzia/usta_pole.py (łuk podniebienno-gardłowy), którego dolny koniec odstaje od rozszerzonej ściany gardła. ZASADA: żadna struktura nie kończy się w powietrzu ani nie wygląda na wymyśloną; kształt i przebieg według Bochenka; każda wystająca rzecz ma podpis.
+
+### Jak wygląda kolokwium (wskazówki od agenta strony z histologii „Szkiełko”, przekazane przez użytkownika 23.12, 22:25)
+- Test zamknięty A–F: A–D różnią się jednym szczegółem, E i F brzmią np. „A i B są poprawne” albo „wszystkie są niepoprawne”. Trzeba umieć ocenić KAŻDĄ odpowiedź osobno.
+- Źródło: Junqueira, wyd. XV (to samo, które mamy). Może paść dowolne zdanie, komórka tabeli, ramka kliniczna, szczególnie PROCENTY. NIE pytają o podpisy rycin ani o rozmiary (nm, µm, mm).
+- Nie skracać treści (drobiazg to często różnica między A i B). Nic spoza Junqueiry; gdy źródła się różnią, liczy się książka.
+- Uczyć różnic: „czym różni się X od Y”, „który jest wyjątkiem”, „czego dotyczy ta liczba”.
+- Błędne odpowiedzi prawie prawdziwe: zamieniony jeden jon, procent, komórka albo „tylko” na „głównie”.
+- Od ogółu do szczegółu (poziomy). Błędne odpowiedzi wracają w tej samej rundzie, aż się je umie. Przyjemnie: fakty, nie zdania słowo w słowo.
+- Egzamin praktyczny (rozpoznanie tkanki i narządu + dwie cechy z uzasadnieniem) – przebieg nieznany, nie projektować na sztywno.
+
+### Miejsca spoza rozdziałów 15 i 16 (użytkownik 23.12, 22:29)
+„Migdałki to jest chyba rozdział odpornościowy, więc nie rozumiem, czemu tu w ogóle są krypty i czemu tu jest jakaś ramka o migdałkach.” → Sprawdzone w książce:
+- **Krypta migdałka (rozdz. 14): zejście ZAMKNĄĆ, karty i preparat migdałka usunąć.** Migdałek zostaje w gardle tylko jako kształt z podpisem z Bochenka. Z rozdz. 15 wolno: migdałek językowy (s. 318) i jedno zdanie o zakażeniach (s. 321).
+- **Wyspa trzustkowa i naczynie wyspy (rozdz. 20; na s. 356 książka sama odsyła): zejście ZAMKNĄĆ, karty k-20-* usunąć.** Zostaje to, co mówią s. 334 i 356–357, w karcie o trzustce. Pliki światów zachować (mogą się przydać przy innych rozdziałach).
+- Grudka chłonna / kępki Peyera i komórki M ZOSTAJĄ, ale tylko z treścią s. 316, 335–336, 340, 342–343.
+- W kartach ślinianek i trzustki są strony z innych rozdziałów (83–102, 112, 198–199, 206, 260, 287–289, 301–302, 415): te zdania usunąć.
