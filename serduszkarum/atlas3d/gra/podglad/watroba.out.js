@@ -53911,8 +53911,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
     material: (o) => materialSciany({ ...o, dziury: true, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() }, tWl: { value: kafle.wlokna() } }, funkcje: GLSL_KRATA + "uniform sampler2D tKom,tWl; float swW;", tresc: `
  swW=0.; vec2 X=vUv.xy/24.; float bl=smoothstep(26.,5.,odl); alb*=.84+.32*r.r; vec4 k=krata(tKom,X*2.); float sz=smoothstep(.10,.01,k.z); alb=mix(alb,vec3(1.,.90,.80),sz*.34*bl); N=normalize(N-(T*k.x+B*k.y)*.35); Nw=N; vec4 k3=krata(tKom,X*7.); float ry=smoothstep(.30,.18,length(k3.xy))*step(.6,k3.w)*bl; alb=mix(alb,mix(vec3(.62,.40,.72),vec3(.98,.60,.40),step(.8,k3.w)),ry*.6); ao*=mix(.8,1.,smoothstep(0.,.25,k.z)); float ka=vMix.r; float pl=smoothstep(.55,.72,texture2D(tRozne,X*1.3-vec2(uCzas*.03,0.)).r); alb=mix(alb,vec3(.86,.90,.30),ka*pl*.6); swW+=ka*(.18+.4*pl);
  prze=.95; mokro=.9;`, po: "c+=alb*swW;" }),
-    karty: [{ karta: "k-16-hepatocyt-wnetrze", s: 8, th: 0.1 }, { karta: "k-16-rer", s: 15, th: -0.42 }, { karta: "k-16-glikogen", s: 17, th: 0.38 }, { karta: "k-16-jadra", s: 25, th: -0.04 }, { karta: "k-16-ser", s: 30, th: 0.42 }, { karta: "k-16-mitochondria", s: 35, th: -0.28 }, { karta: "k-16-golgi", s: 43, th: -0.24 }, { karta: "k-16-stluszczenie", s: 45.5, th: 0.34 }, { karta: "k-16-peroksysomy", s: 39.5, th: 0.1 }, { karta: "k-16-zoltaczka", s: 51, th: 0.16 }],
-    wejscia: [{ id: "do-zatoki", n: "przestrze\u0144 oko\u0142ozatokowa", s: 1.6, th: 0, rura: "zatoka2", przycisk: "Wr\xF3\u0107 do przestrzeni oko\u0142ozatokowej", zasieg: 3.4, blask: 0.8 }, { id: "do-kanalika", n: "kanalik \u017C\xF3\u0142ciowy", s: DL2 - 1.8, th: 0, rura: "kanalik", przycisk: "Wydziel si\u0119 z \u017C\xF3\u0142ci\u0105 do kanalika", zasieg: 3.8, blask: 1.1 }],
+    karty: [{ karta: "k-16-hepatocyt-wnetrze", s: 8, th: 0.1 }, { karta: "k-16-rer", s: 15, th: -0.42 }, { karta: "k-16-glikogen", s: 17, th: 0.38 }, { karta: "k-16-jadra", s: 25, th: -0.04 }, { karta: "k-16-ser", s: 30, th: 0.42 }, { karta: "k-16-mitochondria", s: 35, th: -0.28 }, { karta: "k-16-golgi", s: 43, th: -0.24 }, { karta: "k-16-stluszczenie", s: 45.5, th: 0.34 }, { karta: "k-16-peroksysomy", s: 39.5, th: 0.1 }, { karta: "k-16-zoltaczka", s: 50, th: 0.22 }],
+    wejscia: [{ id: "do-zatoki", n: "przestrze\u0144 oko\u0142ozatokowa", s: 4.2, th: 0, rura: "zatoka2", przycisk: "Wr\xF3\u0107 do przestrzeni oko\u0142ozatokowej", zasieg: 3.4, blask: 0.8 }, { id: "do-kanalika", n: "kanalik \u017C\xF3\u0142ciowy", s: DL2 - 4.6, th: 0, rura: "kanalik", przycisk: "Wydziel si\u0119 z \u017C\xF3\u0142ci\u0105 do kanalika", zasieg: 3.8, blask: 1.1 }],
     zapis: [{ s: 7, th: 0, n: "w hepatocycie" }, { s: 31, th: 0, n: "pod j\u0105drami" }],
     groza: [],
     dodatki({ ru, g, w, jakosc: jakosc2, telefon }) {
@@ -54385,7 +54385,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
         stan2.wyrzut = G2.sw == DW && !S.przej ? 0 : stan2.wyrzut - dt;
         if (G2.sw == sw && !S.jazda && !S.przej && G2.s < L2 - 9) S.jazda = { cel: L2 - 5.4, t: 0, v: 8, vm: telefon ? 19 : 22, moc: 0 };
       }
-      if (DW) {
+      if (DW && (S.przej || G2.sw == sw || G2.sw == DW && abs17(G2.s - br.s) < 60 * G2.k)) {
         const m = lerp2(0.3, 0.92, stan2.otw);
         DW.dziura(2, br.s, br.th, m, m * 1.05);
         const we = DW.wejscia.find((q) => q.id == "brodawka");
@@ -54397,7 +54397,7 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       const stoi = abs17(G2.vs) < 0.3;
       S.naFali = cos18(G2.kier) > 0.2 ? 1 : 0;
       let p = stoi || G2.vs < 0 ? 0 : 1;
-      if (stan2.otw > 0.5 && G2.s > sw.wsp.zwieracz - 5) p = max18(p, G2.s > sw.wsp.zwieracz - 0.6 ? 6 : 1.6);
+      if (stan2.otw > 0.5 && G2.s > sw.wsp.zwieracz - 5) p = max18(p, G2.vs < -0.3 ? 1.2 : G2.s > sw.wsp.zwieracz - 0.6 ? 8 : 5.5);
       return p;
     }
     const CY = { spokoj: 40, sygnal: 5, skurcz: 4.5 };
@@ -54431,6 +54431,14 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       if (S.jazda) return 0;
       const stoi = abs17(G2.vs) < 0.3;
       return G2.s > pr.L - 34 && !stoi ? 0.5 : 0;
+    }
+    if (DW && !DW.wejscia.some((w) => w.id == "brodawka")) {
+      const i = DW.K.findIndex((q) => br.s >= q.s0 && br.s < q.s1);
+      for (const j of [i - 1, i, i + 1]) if (DW.mat[j] && !DW.mat[j].defines.DZIURY) {
+        DW.mat[j].defines.DZIURY = 1;
+        DW.mat[j].needsUpdate = true;
+      }
+      DW.wejscia.push({ ...WEJ, s: br.s, th: br.th, kr: i });
     }
     if (DW) {
       const n = (d, o = 0) => pw.clone().addScaledVector(nw, d), kD = DW.ru.skala(br.s);
@@ -56345,17 +56353,25 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
       Q.spadki++;
     };
     Q.klatka = (ms) => {
-      if (ms > 90) return;
-      Q.sr += (ms - Q.sr) * 0.05;
-      if (staly || S.t < 1.5) return;
-      licz++;
-      if (Q.sr > 25 && licz > 45 && Q.poziom < ST.length - 1) {
-        if (Q.poziom < zakaz || zakaz < 0) zakaz = Q.poziom;
-        zakazDo = S.t + 90;
-        zmien(min29(ST.length - 1, Q.poziom + (Q.sr > 40 ? 2 : 1)));
-      } else if (Q.sr < 17.6) {
-        if (++dobrze > 420 && Q.poziom && !(Q.poziom - 1 <= zakaz && S.t < zakazDo)) zmien(Q.poziom - 1);
-      } else dobrze = max31(0, dobrze - 3);
+      if (ms > 500) return;
+      ms = min29(ms, 140);
+      Q.sr += (ms - Q.sr) * min29(0.3, ms / 600);
+      if (staly || S.t < 1.2) return;
+      if (Q.sr > 25) {
+        dobrze = 0;
+        licz += ms;
+        if (licz > 900 && Q.poziom < ST.length - 1) {
+          zakaz = Q.poziom;
+          zakazDo = S.t + 90;
+          zmien(min29(ST.length - 1, Q.poziom + (Q.sr > 40 ? 2 : 1)));
+        }
+      } else {
+        licz = max31(0, licz - ms * 0.5);
+        if (Q.sr < 17.6) {
+          dobrze += ms;
+          if (dobrze > 7e3 && Q.poziom && !(Q.poziom - 1 <= zakaz && S.t < zakazDo)) zmien(Q.poziom - 1);
+        } else dobrze = max31(0, dobrze - ms);
+      }
     };
     Q.ustaw();
     return Q;
@@ -59445,7 +59461,8 @@ void komorki(vec2 uv,float sKier,float sPocz,vec3 V,vec3 T,vec3 B,inout vec3 N,i
           if (r.sala && !r.trzymaj && g.s < r.sP) {
             kD.copy(cp).sub(kam.position);
             if (pierwszy) c.kor.copy(kD);
-            for (const a of ["x", "y", "z"]) dojdz(c.kor, a, kD[a], 0.07, dt);
+            const roz_ = lerp2(0.07, 0.035, gl(0.4, 1.3, V6().copy(kD).sub(c.kor).length()));
+            for (const a of ["x", "y", "z"]) dojdz(c.kor, a, kD[a], roz_, dt);
             kam.position.add(c.kor);
           } else {
             c.kor.set(0, 0, 0);

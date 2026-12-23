@@ -58,3 +58,13 @@
 - Budzik 18:42 ustawiony (wznowienie po resecie limitu; 2 agentów naraz, chyba że użytkownik zmieni).
 - WEJSCIE gotowe (32/32 prób; Z_GRA=1 wstaw_pok_do_B.sh włącza; do publikacji razem z grą wersji 1; sprawdzić wyjście z innego narządu niż start, nakładanie przycisku „Spis” na telefonie).
 - **18:0x KONIEC LIMITU (użytkownik: „zapisuj wszystko, żeby nie zjedli miliona, gdy będą aktywowani na nowo”).** Zapas: S/zapas_GGMM/stan.tgz + repozytorium. Co kto robił: `raporty/STAN-PRZED-LIMITEM.md`. **WZNAWIANIE TANIO (po 18:40):** nie budzić starych agentów z ich długą historią; uruchamiać NOWYCH tymi samymi skryptami (wf_pok5, wf_pok6, wf_gra5, wf_gra7), którzy czytają własny dziennik i raporty/STAN-PRZED-LIMITEM.md, a nie całe briefy; po 2 naraz, atlas pierwszy. Jeśli stary przebieg sam ruszy po resecie, najpierw sprawdzić stan_ag.py, żeby nie pracowało dwóch nad tym samym.
+
+## 23.12, 18:10 – WSZYSTKO ZATRZYMANE NA POLECENIE UŻYTKOWNIKA („Zakończ wszystko o 18 10”). Nikogo nie uruchamiać, dopóki użytkownik sam nie napisze. Budzik 18:42 skasowany, STOP_NOWYCH istnieje (skasować przy wznowieniu).
+**Na żywo:** Ciałko 1798041118-19dd (atlas pokarmowy sprzed poprawek). Nic z poniższego nie jest opublikowane.
+**Skończone, czeka:** gra wersja 1 scalona (SCALENIE: gra/gra.js, podglad/calosc.html, 224 karty; niesprawdzone: prawdziwy telefon, 4 karty o migdałku z książką, dojście pieszo do zastawki i wpustu), WEJSCIE (Z_GRA=1 wstaw_pok_do_B.sh).
+**Przerwane w połowie (wznawiać NOWYM agentem, który czyta tylko swój dziennik):**
+1. ODKRYWANIE – pracuje w KOPII `silnik_o/` (atlas3d_src/odkryj.js, app3d.js) + pok/odkryj.json; do przeniesienia do silnik/. Ma zlecone też kropki podpisów (uwagi 1,7,21,22,23,36,37,39,47,49). Łatka od naczyń: cache/nacz/latka_silnika.py (kopia zapas_1810/).
+2. POPRAWKI-NACZYNIA – miara 0/0, praktycznie gotowe; praca w lustrze cache/nacz/lustro, sprawdzić, czy wszystko przeniesione do pok_src.
+3. POPRAWKI-BRYLY – większość zrobiona i obejrzana, został przegląd na telefonie (podglad/bryly7) i sprawdz/sklej.
+4. SWIAT-WATROBA (wersja 2) – działa w całej grze (podglad/watroba_calosc.html), zostały obrazy i opis.
+**Potem:** panel (uwagi 2,3,6,35,24,25), plansze od nowa (`buduj_plansze --uklad p`), testy, publikacja atlasu; gra: publikacja wersji 1; SWIAT-TRZUSTKA, treść rozdz. 16.

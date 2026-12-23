@@ -12,3 +12,17 @@
 - 16:52 Wpis dla scalającego w USTALENIA.md (dział GRA wersja 2). Jądra hepatocytu na dnie hali, szczelina przy ujściu przewodu pęcherzykowego usunięta. Trwa szukanie prześwitów (tło na różowo) i końcowe sprawdziany.
 - 17:01 Kamera w zraziku bez skoków (ru.trzymaj z miękką poprawką), cieniowanie zrazika odchudzone: koszt kadru jak w dwunastnicy. Prześwity na stykach rur usunięte (próba z różowym tłem: $T3/cache/wt/q.txt).
 - **[składający, 1803] LIMIT KOŃCZY SIĘ ZA CHWILĘ: natychmiast wpisz tu 3 linie: co gotowe, co w połowie (plik i miejsce), następny krok.** Po wznowieniu czytaj tylko ten dziennik i swoje pliki, nie całe opisy od nowa.
+- **[składający] KONIEC PRACY O 18:10 (użytkownik). Do 18:09 wpisz tu, co gotowe, co w połowie i co dalej, i zostaw pliki w stanie, który się buduje.**
+- 17:06 Wątroba działa w CAŁEJ grze: swiat/calosc-watroba.js (nakładka na calosc.js, żaden cudzy plik nie zmieniony); podglad/watroba_calosc.html (node narzedzia/watroba_buduj.mjs --calosc). Pętla samymi przyciskami przechodzi: narzedzia/watroba_przyciski.js. Zostały obrazy i opis końcowy.
+
+- **[zatrzymany 18:10 – ostatnie kroki odczytane z zapisu, dla następcy]**
+  - pliki zmieniane narzędziem edycji: 
+  - Bash: T3=/tmp/claude-0/s/560123589124/scratchpad/t3d; cd $T3/gra; export NODE_PATH=$(npm root -g); python3 - <<'E' ⏎ p='/tmp/claude-0/s/560123589124/scratchpad/t3d/gra/narzedzia/watroba_przyciski.js'; s=open(p).read() ⏎ s=s.replace("if (!S.przej) P.akcja = i % 12 == 0;"
+  - Bash: T3=/tmp/claude-0/s/560123589124/scratchpad/t3d; cd $T3/gra; export NODE_PATH=$(npm root -g); python3 - <<'E' ⏎ D='/tmp/claude-0/s/560123589124/scratchpad/t3d/gra/' ⏎ def ed(f,*z): ⏎     s=open(D+f).read() ⏎     for a,b in z: ⏎         if a not in s: print('BRAK',f,a[:70
+  - Bash: T3=/tmp/claude-0/s/560123589124/scratchpad/t3d; date -u +%H:%M; cd $T3/gra; python3 - <<'E' ⏎ D='/tmp/claude-0/s/560123589124/scratchpad/t3d/gra/' ⏎ def ed(f,*z): ⏎     s=open(D+f).read() ⏎     for a,b in z: ⏎         if a not in s: print('BRAK',f,a[:70]); continue ⏎     
+  - Bash: T3=/tmp/claude-0/s/560123589124/scratchpad/t3d; cd $T3/gra; BEZ=1 bash narzedzia/ws.sh pc galB 3 760 "g.postaw('zrazik',42,1,0);krok(40)@@g.postaw('zrazik',97,-2,-.9);g.P.we.dy=-70;krok(40)@@g.postaw('zatoka',44,2,-.25);krok(30)@@g.postaw('hepatocyt',14,0,-.15
+  - Bash: T3=/tmp/claude-0/s/560123589124/scratchpad/t3d; cd $T3/gra; BEZ=1 bash narzedzia/ws.sh poz galT 3 800 "g.postaw('zolc',100,0,3.14);krok(30)@@g.J.stan.cykl=3;g.postaw('pecherzyk',46,4,3.14);krok(40)@@g.postaw('zrazik',15,0,0);krok(40)@@g.postaw('zrazik',42,1,0)
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/gra/podglad/watroba_komputer.jpg
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/gra/podglad/watroba_telefon.jpg
+  - Bash: T3=/tmp/claude-0/s/560123589124/scratchpad/t3d; date -u +%H:%M; cd $T3/gra; BEZ=1 bash narzedzia/ws.sh pc galA2 3 760 "g.postaw('wrotna',28,0,0);krok(30)@@g.postaw('zrazik',15,0,0);krok(40)" 2>&1 | grep -v '^[1-9]'; BEZ=1 bash narzedzia/ws.sh poz galU 3 800 "g
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/gra/podglad/watroba_telefon.jpg

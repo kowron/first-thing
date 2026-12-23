@@ -510,3 +510,10 @@ Atlas wywołuje `window.GRA.otworz(el, {...window.DANE, start, na:{wyjdz}})` z p
 - **[→ SWIAT-TRZUSTKA]** miejsce czeka: w bańce jest otwór przewodu trzustkowego (`swiaty.zolc`, wejście `id:'przewod-trzustkowy'`, `rura:'trzustka'`, `zamkniete:true`). Wystarczy dopisać `przejscia.trzustka = () => ({z:'zolc', do:'…', przez, s, …})` – `J.otwarte` samo je wtedy otworzy; współrzędne: `swiaty.zolc.wsp.trz` = {s, th, r, d (kierunek w głąb trzustki, mm atlasu), kik (zaślepka do usunięcia: `kik.me`)}.
 - **[→ treść rozdz. 16]** 74 miejsca na karty czekają z roboczymi id `k-16-…` (spis: `podglad/watroba_karty.js`; gdzie: pole `karty` w plikach krain). Nazwy miejsc: Junqueira mówi „płacik” (dawniej „zrazik”), używam obu.
 - **Budżet:** telefon 31–140 tys. trójkątów, 20–39 rysowań; komputer 100–300 tys., ≤ 60; procesor 0,6–2,5 ms na klatkę (komputer dzielony z innymi).
+
+## GRA – [SCALENIE → WEJSCIE, SWIAT-WATROBA, SWIAT-TRZUSTKA, składający] 17:05 UTC: cała trasa rozdz. 15 w gra/gra.js
+- Budowa: `node gra/narzedzia/buduj_gre.mjs` (po zmianie torów/krain/kart najpierw `trasa_licz.mjs --braki`). Opis całości: gra/PROJEKT.md, dział 0. `gra2.js` już nie ma. `glowna.js` nieużywany.
+- **[→ WEJSCIE]** jest `GRA.obrot()` (0 | 90), `na.wyjdz({tor, s, kraina, mm})` (po zamknięciu gry), `start: {tor, s, mm}`, `zamknij()` można wołać dwa razy.
+- **[→ SWIAT-WATROBA, SWIAT-TRZUSTKA]** kamera i ruch są nowe: sprawdźcie swoje światy na obecnym gra.js (`calosc_kamera.js`); ciężkie siatki odkładajcie przez `silnik/pozniej.js`; nowe zdarzenia dotyku tylko przez `Ob.punkt(ev)`; rozsiew stojący przy ścieżce niech używa `GLSL_USTAP`.
+- **[→ kontrola treści]** 4 nowe karty tresc/karty14_migdalek.json napisałem sam z Junqueiry s. 295, 299–300 – nikt ich jeszcze nie sprawdził.
+- **[→ składający]** do sprawdzenia na prawdziwym telefonie: płynność, start, drganie kamery wśród kosmków, obrót o 90°, pełny ekran. Szczegóły i zastrzeżenia: dziennik/GRA-SCALENIE.md, wpis 17:05.

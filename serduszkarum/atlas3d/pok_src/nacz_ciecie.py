@@ -103,6 +103,19 @@ def _zbierz(U, org, ids, f, W):
     for e in W:
         x = f.get(id(e), 0); _mx[id(e)] = max(_mx.get(id(e), 0), x)
         if 0 < x < 1 and (1-x)*dlg(e["P"])[-1] > .9: _c.setdefault((U.u, id(e)), (U, e, []))[2].append(x*dlg(e['P'])[-1])
+# każda gałąź zaczyna się na osi rodzica
+def _osie():
+    for U in (T, Z):
+        for e in sorted(U.E, key=U.gl):
+            if e['ro'] is None: continue
+            o = np.linalg.norm(U.pkt(e['ro'], e['ul'])-e['P'][0])
+            if o > .6:
+                u = U.ulam(e['ro'], e['P'][0]); d = U.pkt(e['ro'], u)-e['P'][0]
+                if np.linalg.norm(d) < min(o-.2, 3 if o < 25 else 6): e['ul'] = u; e['zm'].add('od')
+                else: d = U.pkt(e['ro'], e['ul'])-e['P'][0]
+                if .3 < np.linalg.norm(d) < 20: v = dlg(e['P'])/max(dlg(e['P'])[-1], 1e-6); U.ksztalt(e, e['P']+d*np.clip(1-v*1.6, 0, 1)[:, None])
+
+_osie()
 # gałązka dochodząca: naczynie z listy (pole nacz), które kończy się tuż obok narządu (do 14 mm), dostaje krótkie dojście do jego ściany
 _doj = {}
 def _dojscia(U, org, ids, f, W):
@@ -143,16 +156,7 @@ def _podziel_wszystko():
     return _n+_skr-n0
 for _k in range(4):
     if not _podziel_wszystko(): break
-# każda gałąź zaczyna się na osi rodzica
-for U in (T, Z):
-    for e in sorted(U.E, key=U.gl):
-        if e['ro'] is None: continue
-        o = np.linalg.norm(U.pkt(e['ro'], e['ul'])-e['P'][0])
-        if o > .6:
-            u = U.ulam(e['ro'], e['P'][0]); d = U.pkt(e['ro'], u)-e['P'][0]
-            if np.linalg.norm(d) < min(o-.2, 3 if o < 25 else 6): e['ul'] = u; e['zm'].add('od')
-            else: d = U.pkt(e['ro'], e['ul'])-e['P'][0]
-            if .3 < np.linalg.norm(d) < 20: v = dlg(e['P'])/max(dlg(e['P'])[-1], 1e-6); U.ksztalt(e, e['P']+d*np.clip(1-v*1.6, 0, 1)[:, None])
+_osie()
 print('do podziału', len(_c), 'cięć', _n, 'skrócone gałązki', _skr, round(time.time()-_t1, 1), 's'); BEZ_CIECIA.clear()
 def _spakuj(L):
     G = {}
@@ -164,7 +168,8 @@ def _wpisz(U, org, ids, f, W):
     if len(nic) == len(ids): return
     H = [e for e in W if f.get(id(e), 0) <= 0]; q = NACZ_ORG.setdefault(org, {}).setdefault(U.u, []); q[:] = [x for x in q if x[0] not in '-~']
     if H: q.append('-'+_spakuj(H))
-    B = [e for e in W if e.get('blisko') and f.get(id(e), 0) > 0 and org in ('p-jelito-cienkie', 'p-jelito-czcze', 'p-jelito-krete', 'p-krezka-jelita')]
+    # jelito cienkie: na początku pnie, łuki i pojedyncze tętniczki proste, żeby było widać jelito; reszta po przybliżeniu
+    B = [e for e in W if f.get(id(e), 0) > 0 and (org == 'p-jelito-czcze' and e.get('blisko') or org in ('p-jelito-cienkie', 'p-jelito-krete', 'p-krezka-jelita') and e.get('p') == 4 and e['i'] in ('tt-jelita-czczego-i-kretego', 'z-jelita-czczego-i-kretego', 'tt-jelitowe-krotkie') and (e.get('rzad') is None and not (e['ro'] is not None and e['ro'].get('rzad') is not None) or (e.get('rzad') or 0) % 12 != 0))]
     if B: q.append('~'+_spakuj(B))
 przebieg(_wpisz); print('bez brył', sorted(set(BEZ_CIECIA))); print('na liście, a nie dochodzą (najbliżej, mm):')
 for org, u, L in PUSTE: U = T if u == 't' else Z; print('  ', org, u, *(f"{i}:{min(odleglosc(_bryly(org), rowno(e['P'], 2.)).min() for e in U.L(i)):.0f}" for i in L if U.L(i)))

@@ -9,3 +9,16 @@
 - **[POPRAWKI-NACZYNIA → ODKRYWANIE, 17:05 UTC] zamiast prośby z 16:52: gotowa łatka na dwa miejsca** (pok.js – listy ukrytych, main.js/progi – gęste tętniczki dopiero w zbliżeniu): `python3 cache/nacz/latka_silnika.py`, potem `node silnik/buduj.mjs`. Idempotentna, sprawdzona na kopii Twoich źródeł. Bez niej naczynia.json działa jak dotąd, tylko nic się nie chowa. Proszę puścić, gdy będziesz budować silnik.
 - **[POPRAWKI-BRYLY → ODKRYWANIE, 17:00 UTC] PROŚBA do uwagi 49, 1 miejsce w atlas3d_src/pok.js (`kryciaP`):** po wejściu w okolicę sąsiednie narządy z tego samego przewodu są prawie niewidoczne (`tlo(K0[0]) * 1.3` = 0,13), więc przełyk, dwunastnica i odbytnica kończą się ucięte w pustce. Propozycja: dla narządów `e.p === 1 && !e.lt` spoza okolicy krycie ok. 0,30 (przełyk ↔ żołądek, żołądek ↔ dwunastnica, odbytnica ↔ esica), reszta bez zmian. Plików silnika nie ruszam.
 - **[składający, 1803] LIMIT KOŃCZY SIĘ ZA CHWILĘ: natychmiast wpisz tu 3 linie: co gotowe, co w połowie (plik i miejsce), następny krok.** Po wznowieniu czytaj tylko ten dziennik i swoje pliki, nie całe opisy od nowa.
+- **[składający] KONIEC PRACY O 18:10 (użytkownik). Do 18:09 wpisz tu, co gotowe, co w połowie i co dalej, i zostaw pliki w stanie, który się buduje.**
+
+- **[zatrzymany 18:10 – ostatnie kroki odczytane z zapisu, dla następcy]**
+  - pliki zmieniane narzędziem edycji: 
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/podglad/odkrB2/ark.jpg
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; python3 - <<'E' ⏎ D='/tmp/claude-0/s/560123589124/scratchpad/t3d/silnik_o/' ⏎ p=D+'atlas3d_src/odkryj.js'; s=open(p).read() ⏎ a="S.set(n, e.br && e.lt ? (NA_POW.test(e.br.bar) ?"; assert s.count(a)==1 ⏎ s=s.replace(a,"S.
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; sleep 5; python3 cache/odkr/ark.py odkrB3 a1,a2,a3,a4,a5,a6,a7,a8,a9,b1,b2,b3 3 800
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/podglad/odkrB3/ark.jpg
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; python3 - <<'E' ⏎ D='/tmp/claude-0/s/560123589124/scratchpad/t3d/silnik_o/' ⏎ p=D+'app3d.js'; s=open(p).read() ⏎ a="zoladek-sciana|Warstwy ściany zoladek-blona-miesniowa|Mięśniówka zastawka"; assert s.count(a)==1 ⏎ s=s.r
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; cat silnik/panel.html | cut -c1-900 | head -30; python3 - <<'E' ⏎ D='/tmp/claude-0/s/560123589124/scratchpad/t3d/silnik_o/' ⏎ def ed(f,L): ⏎     p=D+f; s=open(p).read() ⏎     for a,b in L: ⏎         assert s.count(a)==1,(f
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; python3 - <<'E' ⏎ p='/tmp/claude-0/s/560123589124/scratchpad/t3d/cache/skl/ile.js'; s=open(p).read() ⏎ s=s.replace("ADR=ar.includes('--b')?'/silnik_o/panel_pok.html':'/silnik/panel_pok.html',","KT=ar.includes('--b')?
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; (timeout 600 node cache/skl/ile.js pc "Nos,Krtań,Tchawica,Płuca,Opłucna" --odd --krotko --foto > cache/odkr/ile_odd_przed.log 2>&1 &); sleep 100; cat cache/odkr/ile_odd_przed.log; tail -4 cache/odkr/t/pok.log; ta
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; sleep 75; cat cache/odkr/ile_odd_przed.log; tail -5 cache/odkr/t/pok.log; tail -2 cache/odkr/t/strona.log; date; ls podglad/ile_pc_*.jpg

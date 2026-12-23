@@ -23,3 +23,4 @@ z("function krok(dt) { S.t += dt;", "function krok(dt) { S.t += dt; if (S.dymek)
 z("if (r.sala && wR.s < r.sP - 2) { const lo_ =", "if (r.trzymaj) ruszone = r.trzymaj(wR); else if (r.sala && wR.s < r.sP - 2) { const lo_ =", '6a'); z("if (r.sala && g.s < r.sP) { /* w sali krawędź", "if (r.sala && !r.trzymaj && g.s < r.sP) { /* w sali krawędź", '6b')
 # (4) skok z mapy i postaw() nie mogą zakładać długiej rury (światy mikro mają L od 60 jednostek)
 open(D+'watroba_gra.js', 'w').write(s)
+open(D+'watroba_calosc_gra.js', 'w').write(s.replace("'./watroba_przed.js'", "'../swiat/calosc-watroba.js'")) # ta sama podmiana dla całej gry
