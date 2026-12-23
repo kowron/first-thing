@@ -11,3 +11,4 @@ PLAN GEOMETRII: pok_src/gr_os.py (oś okrężnicy z bazy + własna esica z podw�
 12:00 UTC: 143/143 węzłów z miejscem; sceny, odmiany, wycinki ściany, tor_grube.json gotowe. Do zrobienia: ≤75 tys. trójkątów (jest 88,6), nowy pkt 4 briefu (bez chłonki i nerwów), obejrzeć wszystko, raport.
 12:04 UTC: zakres przycięty do pkt 4 briefu (116 węzłów, bez chłonki, nerwów, odmian, mikroskopii); galeria: bash cache/gr_gal.sh KAT pc noc id…; arkusz: python3 cache/gr_ark.py KAT wynik.jpg kol szer id…
 12:06 UTC: taśmy i przyczepki w 4 odcinkach (sceny pokazują tylko potrzebne), poprawki po pierwszej galerii (56 pozycji); leci druga połowa galerii: podglad/grg2.
+12:15 UTC: po trzech galeriach poprawione sceny, zgięcia, sąsiedzi (pęcherz, sterczu, pochwa jako tło), ≤75 tys. trójkątów. Teraz telefon/tablet/dzień, unaczynienie, raport.

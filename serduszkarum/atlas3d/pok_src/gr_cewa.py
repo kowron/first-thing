@@ -62,6 +62,9 @@ def odcinek(a, b, m=45, ds=1.5):
     s = np.linspace(a, b, max(4, int(round((b-a)/ds))+1)); G = siatka_(s, KAT(m)); return zamknij(G, True, oś(s[:1])[0][0], oś(s[-1:])[0][0])
 def lata(a, b, k0=0., k1=2*np.pi, od=.5, m=31, ds=2.2):
     s = np.linspace(a, b, max(4, int(round((b-a)/ds))+1)); k = np.linspace(k0, k1, m); G = siatka_(s, k, od); n, m = G.shape[:2]; I = np.arange(n*m).reshape(n, m); x, y, z, w = I[:-1, :-1].ravel(), I[:-1, 1:].ravel(), I[1:, 1:].ravel(), I[1:, :-1].ravel(); return na_zewn(G.reshape(-1, 3), np.concatenate([np.c_[x, y, z], np.c_[x, z, w]]), P0)
+def wklesle(p):
+    """R·krzywizna po stronie wklęsłej zgięcia dla punktów p (≥ ok. 0,8 = ściana złożona w fałd)"""
+    s = S0[cKDTree(P0).query(p)[1]]; kk = g1(np.gradient(T0, axis=0)/np.gradient(S0)[:, None], 3, axis=0); K = np.stack([np.interp(s, S0, kk[:, j]) for j in range(3)], 1); return ((p-oś(s)[0])*K).sum(1)
 def na_pow(s, kat, od=0.):
     """punkt(y) na powierzchni: s i kąt [rad] tej samej długości"""
     s = np.atleast_1d(np.asarray(s, float)); kat = np.broadcast_to(np.atleast_1d(np.asarray(kat, float)), s.shape); P, T, A, B = oś(s); R = np.array([R_zew(np.array([a]), np.array([k]))[0, 0] for a, k in zip(s, kat)]); d = np.cos(kat)[:, None]*A+np.sin(kat)[:, None]*B; return P+(R+od)[:, None]*d, d
