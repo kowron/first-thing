@@ -1,7 +1,7 @@
 // Ciąg: długa rura złożona z krain, budowana na bieżąco wokół maskotki (jelita mają prawie 3 m, więc nie mieszczą się naraz w pamięci).
 // Krainy mają ten sam zapis co w glowna.js; dodatkowo: rozsiew bierze miejsca z gotowej siatki (gęstość na jednostkę pola, także na zboczach fałdów), kraina może mieć dodatki(swiat) i przystanki fali.
 import * as THREE from 'three'; import { Rura, cl, gl, lerp, TAU, ziarno } from '../silnik/rura.js'; import { materialCieczy } from '../silnik/tkanka.js';
-const { max, min, abs, floor, hypot, atan2, PI, sqrt, exp, ceil, round } = Math, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), SZ = 2.5; export const kr = (a, b) => { const d = a - b; return d - TAU * round(d / TAU) };
+const { max, min, abs, sin, cos, floor, hypot, atan2, PI, sqrt, exp, ceil, round } = Math, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), SZ = 2.5; export const kr = (a, b) => { const d = a - b; return d - TAU * round(d / TAU) };
 const probki = (P, R, a, b) => { const L = [0]; for (let i = 1; i < P.length; i++) L.push(L[i - 1] + hypot(...P[i].map((x, k) => x - P[i - 1][k]))); const D = L[L.length - 1], n = max(2, round((b - a) * D / 2)), o = [], r = []; let j = 0; for (let i = 0; i <= n; i++) { const s = (a + (b - a) * i / n) * D; while (j < P.length - 2 && L[j + 1] < s) j++; const t = cl((s - L[j]) / (L[j + 1] - L[j])); o.push(P[j].map((x, k) => lerp(x, P[j + 1][k], t))); r.push(lerp(R[j], R[j + 1], t)) } return { o, r } };
 /** ta sama siatka co Rura.odcinek, ale liczona po kilka pierścieni na raz (yield), żeby budowa nie zatrzymywała klatki */
 function* odcinekKrokami(ru, a, b, { gest = .36, barwa, ln }) { let licz_ = 0;

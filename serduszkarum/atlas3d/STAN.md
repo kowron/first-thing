@@ -46,3 +46,4 @@
 - 16:55: SWIAT-USTA skończone. Uruchomione: SCALENIE (wf_gra5.js), PRZEGLAD atlasu (wf_pok4.js co [przeglad]: 2 Sonnety → Opus poprawia flagi). Następne wolne miejsce: WEJSCIE do gry z atlasu (ludzik), 4 karty o migdałku (Junqueira 299–300).
 - Uwaga przy publikacji: listę `remove` brać DOKŁADNIE z S/work/brz/publ.json (publ_plan.py), nie rozwijać wzorów ręcznie. 23.12 o 16:50 skasowałem tak 4 używane miniatury (mini-3-dzien, mini-8-dzien, o/mini-2-dzien, z/mini-7-dzien .webp); przywrócone po ok. 2 min. Po publikacji porównać liczbę plików: out + 124 czaszka/img.
 - 16:56: PANEL-GRY gotowe. Uruchomione WEJSCIE (wf_gra6.js, Opus pułkownik). Pracują: SWIAT-JELITA, WYZWANIA, SCALENIE, PRZEGLAD ×2, WEJSCIE.
+- 17:05: SWIAT-JELITA gotowe. Uruchomione wf_gra7.js {co:[watroba]} (wersja 2, przygotowanie równoległe). Na 17:30: wf_gra7.js {co:[trzustka]}, treść rozdz. 16 (Sonnet).
