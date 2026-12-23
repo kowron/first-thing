@@ -1,9 +1,44 @@
 [
- {"id":"p-jelito-czcze / p-jelito-krete / p-krezka-jelita","co":"liczba tętnic jelitowych","opis":"t. III s. 264: 12–20 tętnic, 3–5 arkad; t. V s. 380, 382: 10–18 tętnic, łuki w 2–5 piętrach. W nacz wpisano '12–20 (w t. V: 10–18)', arkady 3–5 zostawiono."},
- {"id":"p-trzustka / p-t-glowa","co":"ujścia żż. trzustkowo-dwunastniczych","opis":"t. III s. 346 upraszcza (ż. krezkowa górna albo wrotna); wpisano dokładniejsze z t. V s. 538, 541–542 (górna przednia → ż. żołądkowo-sieciowa prawa)."},
- {"id":"p-trzustka","co":"liczba gałęzi trzustkowych t. śledzionowej","opis":"t. III s. 346: 3–5; t. V s. 378: liczne. Zostawiono 3–5 (region watroba)."},
- {"id":"t-watrobowa-dodatkowa-dolna / -gorna (naczynia_braki)","co":"odmiany","opis":"Poza zakresem (zmienność); oznaczone polem zakres, nie rysować. Decyzja składającego, czy usunąć."},
- {"id":"naczynia_braki – wpisy 'brak osobnego id'","co":"geometria","opis":"Nie sprawdzono na obrazie, czy linia rodzica obejmuje te gałęzie (np. gałęzie t. krętniczo-okrężniczej, t. pęcherzykowej); przed dorysowaniem porównać, by nie dublować."},
- {"id":"p-przelyk-czesc-piersiowa","co":"liczba gałęzi przełykowych aorty","opis":"t. III s. 166: 4–5; t. V s. 360: 4–7. W p-przelyk podane obie, w części piersiowej 4–7 – zostawiono."},
- {"id":"głowa (usta, zeby)","co":"zakres kontroli","opis":"Pola nacz narządów jamy ustnej, gardła, zębów i ślinianek nie porównywane strona po stronie z t. V s. 287–299 i 476–485; sprawdzone tylko id i spójność."}
+ {
+  "id": "p-jelito-czcze / p-jelito-krete / p-krezka-jelita",
+  "co": "liczba tętnic jelitowych",
+  "opis": "t. III s. 264: 12–20 tętnic, 3–5 arkad; t. V s. 380, 382: 10–18 tętnic, łuki w 2–5 piętrach. W nacz wpisano '12–20 (w t. V: 10–18)', arkady 3–5 zostawiono.",
+  "rozstrzygniecie": "Zostaje zapis '12–20 (w t. V: 10–18)' i arkady 3–5 (t. V s. 381: 2–5 pięter). Na modelu 14 tętnic i 2–4 piętra łuków – mieści się w obu podaniach."
+ },
+ {
+  "id": "p-trzustka / p-t-glowa",
+  "co": "ujścia żż. trzustkowo-dwunastniczych",
+  "opis": "t. III s. 346 upraszcza (ż. krezkowa górna albo wrotna); wpisano dokładniejsze z t. V s. 538, 541–542 (górna przednia → ż. żołądkowo-sieciowa prawa).",
+  "rozstrzygniecie": "Wiążące jest t. V s. 538, 541–542 (tom o naczyniach): górna przednia → ż. żołądkowo-sieciowa prawa, górna tylna → pień ż. wrotnej, dolna → ż. krezkowa górna. Tak jest w opisie i na modelu."
+ },
+ {
+  "id": "p-trzustka",
+  "co": "liczba gałęzi trzustkowych t. śledzionowej",
+  "opis": "t. III s. 346: 3–5; t. V s. 378: liczne. Zostawiono 3–5 (region watroba).",
+  "rozstrzygniecie": "Bez zmian w opisie trzustki (3–5 za t. III s. 346); t. V s. 378 'w większej liczbie' – na modelu 13 drobnych gałązek do trzonu i ogona oraz osobno t. trzustkowa wielka z gałązką lewą i prawą."
+ },
+ {
+  "id": "t-watrobowa-dodatkowa-dolna / -gorna (naczynia_braki)",
+  "co": "odmiany",
+  "opis": "Poza zakresem (zmienność); oznaczone polem zakres, nie rysować. Decyzja składającego, czy usunąć.",
+  "rozstrzygniecie": "Nie rysować i nie opisywać (zmienność, BRIEF pkt 4). Wpisy w naczynia_braki.json oznaczone jako zamknięte."
+ },
+ {
+  "id": "naczynia_braki – wpisy 'brak osobnego id'",
+  "co": "geometria",
+  "opis": "Nie sprawdzono na obrazie, czy linia rodzica obejmuje te gałęzie (np. gałęzie t. krętniczo-okrężniczej, t. pęcherzykowej); przed dorysowaniem porównać, by nie dublować.",
+  "rozstrzygniecie": "Sprawdzone na modelu: gałęzie były narysowane jako część rodzica, więc dostały własne id bez dublowania (pole zam w pok/naczynia.json); brakujące dorysowano."
+ },
+ {
+  "id": "p-przelyk-czesc-piersiowa",
+  "co": "liczba gałęzi przełykowych aorty",
+  "opis": "t. III s. 166: 4–5; t. V s. 360: 4–7. W p-przelyk podane obie, w części piersiowej 4–7 – zostawiono.",
+  "rozstrzygniecie": "Zostają obie liczby w p-przelyk (III: 4–5, V: 4–7), w części piersiowej 4–7; na modelu 5 gałęzi – zgodne z oboma."
+ },
+ {
+  "id": "głowa (usta, zeby)",
+  "co": "zakres kontroli",
+  "opis": "Pola nacz narządów jamy ustnej, gardła, zębów i ślinianek nie porównywane strona po stronie z t. V s. 287–299 i 476–485; sprawdzone tylko id i spójność.",
+  "rozstrzygniecie": "Porównane z t. V s. 288–290, 295, 298–299, 313, 478–481: brak błędów. Uzupełnione przez dodatek: żż. zębodołowe przy dziąsłach i miazdze (V 481), gg./żż. przyusznicze przy śliniankach (V 295, 479), żż. podniebienne do splotu skrzydłowego (III 133)."
+ }
 ]

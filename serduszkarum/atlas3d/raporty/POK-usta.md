@@ -1,0 +1,207 @@
+# POK-usta – raport (23.12, 13:10 UTC)
+**Gotowe: 181 pozycji (z 4 węzłami korzenia), każda ma miejsce na modelu; 75,4 tys. trójkątów, `sprawdz usta` 0 uwag.** Łacina Brzuszka działu jamy ustnej i gardła jest w drzewie w całości: ślinianki daje region zeby, a „warstwy ściany” (błona śluzowa, surowicza itd.) region zoladek.
+## Pliki i przebudowa
+- Drzewo: `pok_dane/usta.json` ← `python3 pok_src/usta_drzewo.py`. Pole `nacz` przy 13 narządach i częściach.
+- Geometria: `python3 pok_src/us_pola.py` (60 s: światło i bryły z siatki wokseli → `cache/us_pola.pkl`, `.npz`), potem `python3 pok_src/usta.py` (30 s) → `pok/usta.json`, `pok-usta`, `pok-usta-2`. Moduły: us_jezyk, us_gardlo, us_usta. Potrzebne też `cache/us_oddg.json`, `us_oddk.json` (części gardła i krtani z układu oddechowego: `node cache/us_wez.mjs cialo/wyjscie/odd-glowa.json . cache/us_oddg.json`, tak samo odd-krtan → us_oddk) i `cache/us_skora.npz` (tworzy się sam). `kopia.sh` nie zabiera cache.
+- Tor: `pok/tor_usta.json` ← `python3 pok_src/us_tor.py`. Galeria: `bash cache/us_gal.sh <katalog> pc noc 3 0|1|2`, arkusze `python3 cache/us_gark.py`.
+- **Po ostatniej zmianie regionu zeby puścić jeszcze raz `python3 pok_src/usta.py`** (bierze stamtąd nazwy brył zębów do scen dziąseł i przedsionka oraz chowa ich linie w przekrojach całej jamy ustnej).
+## Najlepsze sceny (także do plansz)
+`p-jama-ustna`, `p-gardlo` (przekrój strzałkowy) · `p-przedsionek-ust` (czołowy przez trzonowce) · `p-ciesn-gardla` (przez otwarte usta, język przyciśnięty) · `p-okolica-podjezykowa` (język uniesiony) · `p-podniebienie`, `p-gruczoly-podniebienne`, `p-miesnie-podniebienia` · `p-brodawki-jezykowe`, `p-migdalek-jezykowy`, `p-faldy-jezykowo-naglosniowe` · `p-miesnie-zewnetrzne-jezyka`, `p-miesnie-wewnetrzne-jezyka` (płat trzonu z plecionką włókien) · `p-wejscie-do-krtani`, `p-zachylek-gruszkowaty` (gardło otwarte od tyłu) · `p-wal-trabkowy`, `p-migdalek-podniebienny` · `p-zwieracze-gardla`, `p-sciana-gardla` (warstwy) · `p-policzki` (sześć warstw schodkami) · `p-pierscien-gardlowy`.
+## Obejrzane i nieobejrzane
+- Obejrzane w silniku: wszystkie pozycje na komputerze (noc); po ostatnich poprawkach powtórzone tylko te, których dotyczyły. Telefon 8 widoków, tablet 2, dzień 6, unaczynienie 3 (język, gardło, podniebienie).
+- Nie puszczone: `testy_pok.js` i strona próbna (`zloz_pok.py --strona`) – pracuje jeszcze region zeby.
+## Różnice modelu względem Bochenka
+- Gardło ma w modelu ok. 3,3 cm szerokości (książka ok. 5 cm) i ok. 12 cm długości (13 cm): tyle miejsca zostawiają kości i mięśnie bazy. Opis podaje liczby z książki.
+- Usta są zamknięte, a między językiem i podniebieniem jest szczelina ok. 7 mm, żeby było widać jamę ustną właściwą. „Język uniesiony” i „przyciśnięty” to osobne modele tylko do swoich scen.
+- Brodawki języka mają wielkość i miejsca według książki, ale nitkowatych jest ok. 480 zamiast tysięcy; brodawek okolonych 9.
+- Mięsień poprzeczny i pionowy są pokazane w płacie trzonu grubości ok. 4 mm, nie w całym języku.
+- Zwieracze i mięsień gardłowo-podniebienny z bazy odsunięte o 1–3 mm na zewnątrz, bo zachodziły na światło gardła. Części zwieraczy rozdzielone według opisu przyczepów, w bazie są jednym mięśniem. Mięsień bródkowo-, gnykowo-, rylcowo-językowy, naprężacz, dźwigacz, językowo-podniebienny i mięsień języczka są narysowane od nowa według przyczepów z książki.
+- Gruczoły, sploty żylne i pole ślizgowe / pole tarcia: rozmieszczenie według opisu, kształty poglądowe. Wał Passavanta pokazany w spoczynku, choć powstaje tylko przy łykaniu.
+## Pominięte świadomie (zakres z 13:05)
+Rozwój (łuki i kieszonki skrzelowe), odmiany (warga podwójna, wał podniebienny, m. chrząstkowo-językowy, m. nieparzysty gardła i języczka, dodatkowe pasma zwieraczy), kubki smakowe i inna budowa mikroskopowa, węzły chłonne, nerwy, pola unerwienia języka (były w zleceniu, ale zakres użytkownika je wyklucza). Zostały z powodu nazw w Łacinie albo notatkach: migdałki, pierścień gardłowy, gruczoły, część kosmkowata, kaletka i przysadka gardłowa, fałd nerwu krtaniowego.
+## Czeka na innych
+- Składający / SILNIK-P: jedna linijka w `odd.js`, `lotDoO` (treść w USTALENIA.md, 13:00 UTC). Bez niej po wyborze język, podniebienie i gardło są w kadrze za małe.
+- Region zeby: trzeci trzonowiec dolny wystaje korzeniami za moje dziąsło dolne i gałąź żuchwy (widać w `p-przestrzen-zazebowa`, `p-brodawka-slinowa-gorna`); trzeba go przesunąć do przodu albo dać znać, żebym przedłużył dziąsło.
+- Kontrola z książką: podział zwieracza górnego na cztery części i zasięg pola ślizgowego.
+## Lista kontrolna: struktura – strona t. III – jak pokazana
+- jama-ustna – s. 30–38 – bryła/łatka
+  - szpara ustna (rima oris) – s. 30, 33 – linia
+  - przedsionek jamy ustnej (vestibulum oris) – s. 32–33 – bryła/łatka
+    - sklepienie przedsionka górne (fornix vestibuli superior) – s. 33 – bryła/łatka
+    - sklepienie przedsionka dolne (fornix vestibuli inferior) – s. 33 – bryła/łatka
+    - wędzidełko wargi górnej (frenulum labii superioris) – s. 33 – bryła/łatka
+    - wędzidełko wargi dolnej (frenulum labii inferioris) – s. 33 – bryła/łatka
+    - jama policzkowa (cavum buccale) – s. 33 – bryła/łatka
+    - brodawka ślinowa górna (papilla salivaris superior) – s. 37 – bryła/łatka + punkt
+    - fałd skrzydłowo-żuchwowy (plica pterygomandibularis) – s. 33 – bryła/łatka
+      - szew skrzydłowo-żuchwowy (raphe pterygomandibularis) – s. 33, 148 – bryła/łatka
+    - przestrzeń zazębowa (spatium retrodentale) – s. 32 – bryła/łatka
+  - jama ustna właściwa (cavum oris proprium) – s. 31–33 – bryła/łatka
+  - wargi (labia oris) – s. 33–36 – grupa: podświetla części
+    - warga górna (labium superius) – s. 34 – bryła/łatka
+    - warga dolna (labium inferius) – s. 34–35 – bryła/łatka
+    - kąty ust (anguli oris) – s. 33 – punkt
+    - bruzdy nosowo-wargowe (sulci nasolabiales) – s. 34 – linia
+    - bruzda bródkowo-wargowa (sulcus mentolabialis) – s. 34 – linia
+    - rynienka wargowa (philtrum) – s. 34 – bryła/łatka
+    - guzek wargi górnej (tuberculum labii superioris) – s. 34 – bryła/łatka
+    - część skórna wargi (pars cutanea) – s. 34 – bryła/łatka
+    - część pośrednia (czerwień wargi) (pars intermedia) – s. 34–35 – bryła/łatka
+    - część śluzowa wargi (pars mucosa) – s. 34–35 – bryła/łatka
+    - część kosmkowata (pars villosa) – s. 35 – bryła/łatka
+    - mięsień okrężny ust (m. orbicularis oris) – s. 35 – bryła/łatka
+    - mięśnie proste wargi (mm. recti) – s. 35 – bryła/łatka
+    - gruczoły wargowe (glandulae labiales) – s. 35 – bryła/łatka
+  - policzki (buccae) – s. 36–37 – grupa: podświetla części
+    - skóra policzka – s. 36 – bryła/łatka
+    - poduszeczka tłuszczowa (corpus adiposum buccae) – s. 36 – bryła/łatka
+    - powięź policzkowo-gardłowa (fascia buccopharyngea) – s. 36, 153 – bryła/łatka
+    - mięsień policzkowy (m. buccinator) – s. 36–37 – bryła/łatka
+    - gruczoły policzkowe (glandulae buccales) – s. 36 – bryła/łatka
+    - gruczoły trzonowe (glandulae molares) – s. 36 – bryła/łatka
+    - błona śluzowa policzka (tunica mucosa buccae) – s. 36–37 – bryła/łatka
+  - dziąsła (gingivae) – s. 37–38 – grupa: podświetla części
+    - dziąsło górne (gingiva superior) – s. 37 – bryła/łatka
+    - dziąsło dolne (gingiva inferior) – s. 37 – bryła/łatka
+    - powierzchnia wargowa i policzkowa dziąsła – s. 37 – bryła/łatka
+    - powierzchnia językowa dziąsła – s. 37 – bryła/łatka
+    - brodawki międzyzębowe (papillae interdentales) – s. 37 – bryła/łatka
+  - okolica podjęzykowa (regio sublingualis) – s. 119–120 – bryła/łatka
+    - przepona jamy ustnej (diaphragma oris) – s. 119 – grupa: podświetla części
+      - mięsień żuchwowo-gnykowy (m. mylohyoideus) – s. 119 – bryła/łatka
+      - mięsień bródkowo-gnykowy (m. geniohyoideus) – s. 119 – bryła/łatka
+      - brzusiec przedni mięśnia dwubrzuścowego (venter anterior m. digastrici) – s. 119 – bryła/łatka
+    - fałd podjęzykowy (plica sublingualis) – s. 120 – bryła/łatka
+    - brodawka podjęzykowa (mięsko) (papilla sublingualis) – s. 120 – bryła/łatka + punkt
+  - cieśń gardła (isthmus faucium) – s. 30–31, 125 – linia
+    - migdałek podniebienny (tonsilla palatina) – s. 125–128 – bryła/łatka
+      - fałd trójkątny (plica triangularis) – s. 125 – bryła/łatka
+      - dół nadmigdałkowy (fossa supratonsillaris) – s. 124–125 – bryła/łatka
+      - dołki migdałkowe (fossulae tonsillares) – s. 126 – bryła/łatka
+      - torebka migdałka – s. 127 – bryła/łatka
+- jezyk – s. 99–119 – bryła/łatka
+  - trzon języka (corpus linguae) – s. 102–103 – bryła/łatka
+    - wierzchołek (koniec) języka (apex linguae) – s. 102 – bryła/łatka
+    - grzbiet języka (dorsum linguae) – s. 102–105 – bryła/łatka
+    - brzegi boczne (margines laterales linguae) – s. 103 – linia
+    - powierzchnia dolna języka (facies inferior linguae) – s. 103–105 – bryła/łatka
+      - wędzidełko języka (frenulum linguae) – s. 104 – bryła/łatka
+      - fałdy strzępiaste (plicae fimbriatae) – s. 104–105 – bryła/łatka
+      - żyła głęboka języka (prześwieca) (v. profunda linguae) – s. 104; V 485 – linia
+  - nasada (korzeń) języka (basis linguae) – s. 102, 110 – bryła/łatka
+  - bruzda graniczna (sulcus terminalis) – s. 103 – linia
+  - otwór ślepy (foramen caecum linguae) – s. 103–104 – punkt
+  - bruzda pośrodkowa języka (sulcus medianus linguae) – s. 104 – linia
+  - brodawki językowe (papillae linguales) – s. 106–108 – grupa: podświetla części
+    - brodawki nitkowate (papillae filiformes) – s. 106 – bryła/łatka
+    - brodawki stożkowate (papillae conicae) – s. 106 – bryła/łatka
+    - brodawki grzybowate (papillae fungiformes) – s. 106–107 – bryła/łatka
+    - brodawki okolone (papillae vallatae) – s. 107–108 – bryła/łatka
+      - wał i rowek brodawki okolonej – s. 107–108 – bryła/łatka
+    - brodawki liściaste (papillae foliatae) – s. 108 – bryła/łatka
+  - migdałek językowy (tonsilla lingualis) – s. 110–111 – bryła/łatka
+    - mieszki językowe (folliculi linguales) – s. 110 – bryła/łatka
+  - fałdy językowo-nagłośniowe (plicae glossoepiglotticae) – s. 110 – grupa: podświetla części
+    - fałd językowo-nagłośniowy pośrodkowy (plica glossoepiglottica mediana) – s. 110 – bryła/łatka
+    - fałd językowo-nagłośniowy boczny (plica glossoepiglottica lateralis) – s. 110 – bryła/łatka
+    - dołek nagłośniowy (vallecula epiglottica) – s. 110 – bryła/łatka
+  - gruczoły języka (glandulae linguales) – s. 111 – grupa: podświetla części
+    - gruczoł językowy przedni (glandula lingualis anterior) – s. 111 – bryła/łatka
+    - gruczoły językowe tylne i boczne (glandulae linguales posteriores et laterales) – s. 111 – bryła/łatka
+  - rozcięgno języka (aponeurosis linguae) – s. 105, 112 – bryła/łatka
+  - przegroda języka (septum linguae) – s. 112 – bryła/łatka
+  - mięśnie języka (musculi linguae) – s. 111–117 – grupa: podświetla części
+    - mięśnie zewnętrzne języka – s. 111–115 – grupa: podświetla części
+      - mięsień bródkowo-językowy (m. genioglossus) – s. 112–113 – bryła/łatka
+      - mięsień gnykowo-językowy (m. hyoglossus) – s. 113–114 – bryła/łatka
+        - trójkąt Pirogowa – s. 114 – bryła/łatka
+      - mięsień rylcowo-językowy (m. styloglossus) – s. 114–115 – bryła/łatka
+    - mięśnie wewnętrzne języka – s. 115–117 – grupa: podświetla części
+      - mięsień podłużny górny (m. longitudinalis superior) – s. 115–116 – bryła/łatka
+      - mięsień podłużny dolny (m. longitudinalis inferior) – s. 116 – bryła/łatka
+      - mięsień poprzeczny języka (m. transversus linguae) – s. 116 – bryła/łatka
+      - mięsień pionowy języka (m. verticalis linguae) – s. 116 – bryła/łatka
+    - bruzda językowa boczna (sulcus lingualis lateralis) – s. 114 – linia
+- podniebienie – s. 120–133 – grupa: podświetla części
+  - podniebienie twarde (palatum durum) – s. 121–123 – bryła/łatka
+    - podłoże kostne podniebienia (palatum osseum) – s. 121 – bryła/łatka
+    - brodawka przysieczna (papilla incisiva) – s. 122 – bryła/łatka
+    - przewody przysieczne (ductus incisivi) – s. 122 – bryła/łatka
+    - szew podniebienia (raphe palati) – s. 122 – linia
+    - fałdy podniebienne poprzeczne (plicae palatinae transversae) – s. 122 – bryła/łatka
+    - pole ciśnienia i tarcia – s. 120 – bryła/łatka
+    - pole ślizgowe – s. 120 – bryła/łatka
+  - podniebienie miękkie (palatum molle) – s. 123–125 – bryła/łatka
+    - powierzchnia przednia (ustna) – s. 123–124 – bryła/łatka
+    - powierzchnia tylna (nosowa) – s. 123–124 – bryła/łatka
+    - brzeg dolny (wolny) – s. 123 – linia
+    - języczek (uvula) – s. 123 – bryła/łatka
+    - łuk językowo-podniebienny (arcus glossopalatinus) – s. 30–31, 124 – bryła/łatka
+    - łuk gardłowo-podniebienny (arcus pharyngopalatinus) – s. 31, 124 – bryła/łatka
+    - rozcięgno podniebienne (aponeurosis palatina) – s. 124 – bryła/łatka
+  - gruczoły podniebienne (glandulae palatinae) – s. 123, 125 – bryła/łatka
+  - mięśnie podniebienia miękkiego (musculi palati mollis) – s. 128–133 – grupa: podświetla części
+    - naprężacz podniebienia (m. tensor veli palatini) – s. 129–131 – bryła/łatka
+      - haczyk skrzydłowy (hamulus pterygoideus) – s. 129–130 – punkt
+      - torebka maziowa naprężacza (bursa m. tensoris veli palatini) – s. 129–130 – bryła/łatka
+    - dźwigacz podniebienia (m. levator veli palatini) – s. 131 – bryła/łatka
+    - mięsień językowo-podniebienny (m. glossopalatinus) – s. 132 – bryła/łatka
+    - mięsień gardłowo-podniebienny (m. pharyngopalatinus) – s. 132 – bryła/łatka
+    - mięsień języczka (m. uvulae) – s. 132–133 – bryła/łatka
+- gardlo – s. 134–157 – bryła/łatka
+  - jama gardła (cavum pharyngis) – s. 135 – bryła/łatka
+  - część nosowa gardła (pars nasalis pharyngis) – s. 135, 138–142 – bryła/łatka
+    - sklepienie gardła (fornix pharyngis) – s. 134 – bryła/łatka
+    - nozdrza tylne (choanae) – s. 134–135 – linia
+    - ujście gardłowe trąbki słuchowej (ostium pharyngeum tubae auditivae) – s. 138–139 – bryła/łatka + linia
+      - warga przednia (labium anterius) – s. 139 – bryła/łatka
+      - fałd trąbkowo-podniebienny (plica salpingopalatina) – s. 139 – bryła/łatka
+      - wał trąbkowy (warga tylna) (torus tubarius) – s. 139 – bryła/łatka
+      - fałd trąbkowo-gardłowy (plica salpingopharyngea) – s. 139 – bryła/łatka
+      - fałd dźwigacza (plica musculi levatoris) – s. 139 – bryła/łatka
+    - zachyłek gardłowy (recessus pharyngeus) – s. 139 – bryła/łatka
+    - migdałek gardłowy (tonsilla pharyngea) – s. 139–141 – bryła/łatka
+      - kaletka gardłowa (bursa pharyngea) – s. 141 – punkt
+      - przysadka gardłowa (hypophysis pharyngea) – s. 141–142 – bryła/łatka
+    - migdałek trąbkowy (tonsilla tubaria) – s. 142 – bryła/łatka
+  - część ustna gardła (pars oralis pharyngis) – s. 135, 142 – bryła/łatka
+  - część krtaniowa gardła (pars laryngea pharyngis) – s. 135, 142–143 – bryła/łatka
+    - wejście do krtani (aditus laryngis) – s. 142 – linia
+    - fałd nalewkowo-nagłośniowy (plica aryepiglottica) – s. 142 – bryła/łatka
+    - fałd między chrząstkami nalewkowatymi – s. 142 – linia
+    - fałd gardłowo-nagłośniowy (plica pharyngoepiglottica) – s. 142 – bryła/łatka
+    - zachyłek gruszkowaty (recessus piriformis) – s. 142–143 – bryła/łatka
+      - fałd nerwu krtaniowego (plica nervi laryngei) – s. 143 – bryła/łatka
+    - sploty żylne części krtaniowej – s. 143 – linia
+  - pierścień gardłowy limfatyczny (anulus lymphaceus pharyngis) – s. 142, 155 – linia
+  - ściana gardła – s. 137, 143–144, 153 – grupa: podświetla części
+    - błona śluzowa gardła (tunica mucosa pharyngis) – s. 137, 143 – bryła/łatka
+      - gruczoły gardłowe (glandulae pharyngeae) – s. 143 – bryła/łatka
+    - błona włóknista gardła (tunica fibrosa) – s. 143–144 – bryła/łatka
+      - błona gardłowo-podstawna (membrana pharyngobasilaris) – s. 143 – bryła/łatka
+      - linia przyczepu gardła do podstawy czaszki – s. 143–144 – linia
+      - guzek gardłowy (tuberculum pharyngeum) – s. 143, 145 – punkt
+      - powięź sprężysta (fascia elastica) – s. 144 – bryła/łatka
+    - błona mięśniowa gardła (tunica muscularis pharyngis) – s. 144–145 – bryła/łatka
+    - powięź gardłowa (błona zewnętrzna) (fascia pharyngea) – s. 153 – bryła/łatka
+  - mięśnie gardła (musculi pharyngis) – s. 144–150 – grupa: podświetla części
+    - zwieracze gardła (constrictores pharyngis) – s. 145–149 – grupa: podświetla części
+      - zwieracz gardła dolny (m. constrictor pharyngis inferior) – s. 145–146 – bryła/łatka
+        - mięsień tarczowo-gardłowy (m. thyreopharyngeus) – s. 145 – bryła/łatka
+        - mięsień pierścienno-gardłowy (m. cricopharyngeus) – s. 145 – bryła/łatka
+      - zwieracz gardła środkowy (m. constrictor pharyngis medius) – s. 146–148 – bryła/łatka
+        - mięsień chrząstkowo-gardłowy (m. chondropharyngeus) – s. 147 – bryła/łatka
+        - mięsień rożkowo-gardłowy (m. ceratopharyngeus) – s. 147 – bryła/łatka
+      - zwieracz gardła górny (m. constrictor pharyngis superior) – s. 148–149 – bryła/łatka
+        - mięsień skrzydłowo-gardłowy (m. pterygopharyngeus) – s. 148 – bryła/łatka
+        - mięsień policzkowo-gardłowy (m. buccopharyngeus) – s. 148 – bryła/łatka
+        - mięsień żuchwowo-gardłowy (m. mylopharyngeus) – s. 148 – bryła/łatka
+        - mięsień językowo-gardłowy (m. glossopharyngeus) – s. 148 – bryła/łatka
+        - wał Passavanta – s. 149 – bryła/łatka
+    - dźwigacze gardła (levatores pharyngis) – s. 149–150 – grupa: podświetla części
+      - mięsień rylcowo-gardłowy (m. stylopharyngeus) – s. 149–150 – bryła/łatka
+      - mięsień trąbkowo-gardłowy (m. salpingopharyngeus) – s. 132, 149 – bryła/łatka
+    - bukiet Riolana – s. 114; 150 – bryła/łatka
+    - szew gardła (raphe pharyngis) – s. 145 – bryła/łatka
+  - przestrzeń pozagardłowa (spatium retropharyngeale) – s. 134, 153 – bryła/łatka
+  - przestrzeń przygardłowa (spatium parapharyngeale) – s. 128, 154 – bryła/łatka

@@ -73,7 +73,7 @@ def zbuduj(rap):
             for k in ('zr2', 'do', 'jak'):
                 if isinstance(n.get(k), str) and n[k] not in byly: n.pop(k)
             [czysc(c) for c in n.get('c', [])]
-        czysc(Q); drz.append([u, Q]); zost |= byly; ile[u] = len(byly); dod[u] = [dict(e, i=e.get('i') or e.get('id')) for e in (N.get(u) or {}).get('e', [])]
+        czysc(Q); drz.append([u, Q]); zost |= byly; ile[u] = len(byly); dod[u] = [e if 'zam' in e else dict(e, i=e.get('i') or e.get('id')) for e in (N.get(u) or {}).get('e', [])]; dod[u] = pakuj(dict(v=1, e=[dict(e, os=e.get('os', []), r=e.get('r', [])) for e in dod[u]])) if dod[u] else []
         brak = sorted(ch-byly); rap += [f'UWAGA: nacz.{u} bez węzła w drzewie: {", ".join(brak[:20])}'] if brak else []
     en.update({k: v for k, v in dane2['en'].items() if k in zost}); [en.setdefault(n['id'], n['en']) for u in 'tz' for n in (N.get('drzewo') or {}).get(u, []) if n.get('en')]
     reg = [dict(id=k, n=v) for k, v in NAZWY_R.items() if k != 'pok']+[dict(id=k, n=v) for k, v in (('glowa', 'Głowa i szyja'), ('klatka', 'Klatka piersiowa'), ('brzuch', 'Brzuch'), ('miednica', 'Miednica'), ('kg', 'Kończyna górna'), ('kd', 'Kończyna dolna'))]

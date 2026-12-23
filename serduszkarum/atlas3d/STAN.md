@@ -25,3 +25,4 @@
 - 13:50: gotowy brief gry `BRIEF_GRA.md` i skrypt `wf_gra1.js` (args: naraz, co: tresc|maskotka|wzor|preparaty, czesci A–D). Start, gdy atlas ≥ 75%.
 - 13:46: SILNIK-P skończony. Dołożone kontrole Sonneta (wf_pok3.js naraz 2: zoladek, watroba, grube). Pracują: usta, zeby, otrzewna, NACZYNIA (Opus) + 2 kontrole = 6.
 - Śledziona: w posiadanych tomach nie ma jej rozdziału (tom VI zaczyna się od s. 155), zostaje opracowanie ze wzmianek. 13 pozycji poza zakresem z raportu SILNIK-P: usunąć przy poprawkach flag. Publikacja: oba działy RAZEM, usunąć pliki z `wyjscie/usun_z_serwera.json` (456), instrukcja `silnik/osadz_pok.md`.
+- 14:05: podgląd pokarmowego: `node S/work/brz/pokz.js T3/proba_brz tel|pc|tab "p-zoladek,p-zoladek@t,…" OUT` (atlas w Brzuszku = window.__atlasPok). Wysłana zapowiedź użytkownikowi. PLANSZE-P: run wf_00ea3541-2ea. Do uruchomienia przy pierwszym wolnym miejscu: wf_pok3.js {naraz:1, kontrole:["usta"]}.

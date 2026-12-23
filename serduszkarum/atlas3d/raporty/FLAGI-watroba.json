@@ -1,0 +1,348 @@
+{
+ "sprawdzone": 152,
+ "flagi": [
+  {
+   "id": "p-sledziona (cały dział p-s-*)",
+   "waga": "blad",
+   "co": "Dział śledziony zrobiony tylko ze wzmianek w t. III i V 378–379; raport regionu twierdzi, że rozdziału o śledzionie nie ma. Brak wymiarów, kierunku osi, żeber 9–11, części i więzadeł; pole s nie podaje rozdziału.",
+   "ksiazka": "JEST rozdział „Śledziona” w t. V s. 89–106 (t5.pdf, strony pliku 58–66; nie ma go w tekst/, zaczyna się od s. 160; mój OCR w cache/kontrola_wat/t5/o-0*.txt): np. długość ok. 12 cm, szerokość 7, grubość 4, waga ok. 200 g; oś wzdłuż 10. żebra; pow. przeponowa na wysokości 9.–11. żebra. Opisy i nazwy działu trzeba napisać od nowa z tego rozdziału.",
+   "strona": "V 89–106"
+  },
+  {
+   "id": "p-s-brzeg-przedni, p-s-brzeg-tylny",
+   "waga": "blad",
+   "co": "Nazwy „brzeg przedni” i „brzeg tylny”, bez łaciny.",
+   "ksiazka": "Rozdział o śledzionie: brzeg górny (margo superior, dawniej ostry, karbowany; wręby 2–7, zwykle 3–4) i brzeg dolny (margo inferior, dawniej tępy). Nazwy przedni/tylny to skrót z opisu dostępu w t. III 176–177. Wrębów na modelu nie ma.",
+   "strona": "V 91–93"
+  },
+  {
+   "id": "p-s-koniec-dolny",
+   "waga": "blad",
+   "co": "Jest tylko „koniec dolny” (bez łaciny), a zaznaczony jest długi pas wzdłuż dolnej krawędzi, nie biegun narządu. Końca tylnego brak.",
+   "ksiazka": "Są dwa końce: tylny (extremitas posterior, przyśrodkowo i ku górze) i przedni (extremitas anterior, bocznie i ku dołowi).",
+   "strona": "V 93, 96"
+  },
+  {
+   "id": "p-s-pole-zoladkowe, p-s-powierzchnia-nerkowa, p-s-powierzchnia-przeponowa, p-s-wneka",
+   "waga": "podejrzane",
+   "co": "Nazwa „pole styczne z żołądkiem”, żadna powierzchnia nie ma łaciny; opis przeponowej to głównie sposób wymacania brzegu, bez żeber.",
+   "ksiazka": "Powierzchnia żołądkowa (facies gastrica), nerkowa (facies renalis), okrężnicza (facies colica) to części powierzchni trzewnej (facies visceralis); przeponowa = facies diaphragmatica, 9.–11. żebro; wnęka = hilus lienis, leży na pow. żołądkowej przy granicy z nerkową.",
+   "strona": "V 91–99"
+  },
+  {
+   "id": "p-t-bruzda-tetnicy",
+   "waga": "blad",
+   "co": "Na modelu bruzda to krótka łatka (ok. 16 mm, x 17…33) w całości NA LEWO od guza sieciowego trzustki (x −3…17), a opis mówi, że kończy się na guzie. Nie wygląda jak rowek.",
+   "ksiazka": "„…na powierzchni tylnej aż do guza sieciowego tętnica śledzionowa żłobi rowek… Na lewo od guza sieciowego t. śledzionowa wstępuje ku górze już nie pokryta tkanką trzustki.” (Sam tekst jest tu mało jasny co do początku rowka – ale lewa strona guza jest wykluczona.)",
+   "strona": "III 337"
+  },
+  {
+   "id": "p-w-szczeliny-boczne",
+   "waga": "blad",
+   "co": "„Wcięcia, które od brzegu przedniego wchodzą w płat…”; po fałdach przestrzennych „Stąd druga nazwa: szczeliny małpie” (wynika z tego, że fałdy przestrzenne = szczeliny małpie – odwrotnie niż w książce). Cały węzeł to zmienność i filogeneza (poza zakresem).",
+   "ksiazka": "Szczeliny „wcinają się bocznie”; „szczeliny małpie” to szczeliny atawistyczne; fałdy przestrzenne to INNE szczeliny, „które nie mają odpowiedników w świecie zwierzęcym”.",
+   "strona": "III 307–309"
+  },
+  {
+   "id": "p-w-pole-watrobowe",
+   "waga": "blad",
+   "co": "Łatka na modelu to odwrócone V wzdłuż brzegu przedniego; ok. 57% jej pola leży na płacie prawym (na prawo od więzadła sierpowatego), ramię prawe jest dłuższe.",
+   "ksiazka": "Do ściany brzucha przylega powierzchnia górna „w znacznej większości swym lewym płatem”, w górnej części nadpępcza.",
+   "strona": "III 311–312"
+  },
+  {
+   "id": "p-pz-wezel",
+   "waga": "blad",
+   "co": "Węzeł chłonny pęcherzykowy ma własną pozycję i bryłę (także wzmianki w p-pz-szyjka i p-pz-wypuklenie).",
+   "ksiazka": "Chłonka poza zakresem (BRIEF pkt 4); nazwy nie ma w Łacinie ani notatkach (notatka o szyjce węzeł pomija). Usunąć.",
+   "strona": "III 327, 334"
+  },
+  {
+   "id": "p-zr-komorki-browicza",
+   "waga": "blad",
+   "co": "Komórki Browicza-Kupffera jako pozycja i model.",
+   "ksiazka": "Cytologia – poza zakresem; nazwy nie ma w notatkach ani w Łacinie. Usunąć (także z opisu p-zr-wlosniczki, razem z komórkami Rougeta i śródbłonkiem).",
+   "strona": "III 316"
+  },
+  {
+   "id": "p-pz-sluzowka, p-pz-miesniowka (też p-pz-surowicza)",
+   "waga": "blad",
+   "co": "Po wybraniu warstwy ściany pęcherzyka obraz się nie zmienia: śluzówka i mięśniówka nie podświetlają się (kadry p-pz-sciana, -sluzowka, -miesniowka praktycznie identyczne; surowicza ledwo widoczna szara obwódka).",
+   "ksiazka": "Trzy warstwy od strony dolnej, dwie od strony wątroby – student musi je rozróżnić.",
+   "strona": "III 330–331"
+  },
+  {
+   "id": "p-w-plat-czworoboczny, p-w-plat-prawy",
+   "waga": "blad",
+   "co": "Po naczyniach płata świeci też „gałąź płata ogoniastego” (dodatek z pok/naczynia.json → nacz).",
+   "ksiazka": "Płat ogoniasty ma odrębną gałązkę (od gałęzi prawej albo z kąta podziału); płat prawy i czworoboczny to osobne obszary.",
+   "strona": "III 319; V 376"
+  },
+  {
+   "id": "p-w-plat-ogoniasty",
+   "waga": "blad",
+   "co": "Przy żyłach płata ogoniastego świecą żż. wrotne dodatkowe sieciowe i przeponowe (dodatek naczyń).",
+   "ksiazka": "Sieciowe wnikają w brzegi wnęki, przeponowe przez pole przyrośnięte i więzadła; książka nie przypisuje ich płatowi ogoniastemu. Do niego idą dopływy wprost z pnia ż. wrotnej.",
+   "strona": "III 319–320; V 540, 542"
+  },
+  {
+   "id": "p-w-wneka, p-z-przewod-watrobowy",
+   "waga": "podejrzane",
+   "co": "Przy wnęce świecą żż. wrotne dodatkowe przeponowe; przy żyłach przewodu wątrobowego – ż. pęcherzykowa i żż. pęcherzykowe głębokie.",
+   "ksiazka": "Żyły przeponowe nie wchodzą przez wnękę (pow. tylna i więzadła); żż. pęcherzykowe głębokie idą z pęcherzyka do wątroby, nie odprowadzają krwi z przewodu wątrobowego.",
+   "strona": "III 320, 333–334; V 542"
+  },
+  {
+   "id": "p-zr-zrazik i 9 pozostałych p-zr-*",
+   "waga": "podejrzane",
+   "co": "Cały powiększony model zrazika (11 pozycji: żyły, tętnica, przewód, tkanka, włośniczki, beleczki, kanaliki, wstawki) – w opisach nabłonek i śródbłonek. Model wygląda topornie: beżowe słupy i sterczące kolce.",
+   "ksiazka": "BRIEF pkt 4 wprost: nie rysować „zrazika i naczyń włosowatych w powiększeniu”. Wyjątek dla nazw z notatki watroba (zrazik, żyły śród- i podzrazikowa, naczynia międzyzrazikowe, beleczki, kanaliki) – wtedy opis „tak krótko jak tam”. Decyzja składającego.",
+   "strona": "III 314–318"
+  },
+  {
+   "id": "p-t-miazsz, p-t-pecherzyki, p-t-wstawki, p-t-wysepki, p-t-komorki-srodpecherzykowe",
+   "waga": "podejrzane",
+   "co": "Powiększony model miąższu trzustki z komórkami (A, B, śródpęcherzykowe, ziarenka).",
+   "ksiazka": "Histologia/cytologia – poza zakresem; nazwy są w notatce trzustka (wyjątek), więc co najwyżej krótko; komórki i ich odsetki raczej usunąć.",
+   "strona": "III 343–346"
+  },
+  {
+   "id": "p-pz-przewody-sluzowki, p-z-gruczoly",
+   "waga": "podejrzane",
+   "co": "Twory mikroskopowe jako pozycje i bryły (zielone haczyki na brzegu cięcia wystają poza ścianę; gruczoły jako luźne żółte kostki obok przewodu).",
+   "ksiazka": "BRIEF: bez gruczołów mikroskopowych. „Głębokich przewodów” nie ma w notatkach; „gruczoły przewodów żółciowych” są w notatce (mogą zostać).",
+   "strona": "III 331"
+  },
+  {
+   "id": "p-w-wneka",
+   "waga": "podejrzane",
+   "co": "W opisie splot nerwowy i naczynia chłonne.",
+   "ksiazka": "W książce są, ale unerwienie i chłonka poza zakresem.",
+   "strona": "III 303–304"
+  },
+  {
+   "id": "p-w-platy, p-w-plat-lewy, p-t-glowa, p-t-wyrostek-haczykowaty, p-pz-surowicza, p-sledziona, p-t-przewody, p-w-wiezadlo-sierpowate, p-w-wiezadlo-zyly-glownej",
+   "waga": "podejrzane",
+   "co": "Wstawki o odmianach (wątroby dodatkowe, wątroba gorsetowata, „wielkość bardzo zmienna”, trzustka pierścieniowata i dodatkowa, vesica mobilis) i o rozwoju (zawiązki, krezka brzuszna, krezka grzbietowa, „u płodu w kanale”).",
+   "ksiazka": "BRIEF pkt 4: bez rozwoju i zmienności.",
+   "strona": "III 303, 309, 336–337, 340; V 94"
+  },
+  {
+   "id": "p-z-uchylek-vatera",
+   "waga": "podejrzane",
+   "co": "Alias „bańka wątrobowo-trzustkowa” (i ang. „ampulla”); brak łaciny.",
+   "ksiazka": "Bochenek: uchyłek Vatera, diverticulum Vateri; słowa „bańka/ampułka” w tym znaczeniu nie używa.",
+   "strona": "III 252, 325"
+  },
+  {
+   "id": "p-w-powierzchnia-tylna",
+   "waga": "podejrzane",
+   "co": "W opisie nazwa „pole nagie”.",
+   "ksiazka": "Bochenek takiej nazwy nie ma: „niepowleczona otrzewną… pole między obiema blaszkami… ok. 7–8 cm”.",
+   "strona": "III 306"
+  },
+  {
+   "id": "p-t-szyjka",
+   "waga": "podejrzane",
+   "co": "Na modelu szyjka (cieśń) nie jest zwężona (wysokość ok. 38 mm jak trzon) i ma ok. 3 cm; po wybraniu wygląda jak nabrzmiały kloc.",
+   "ksiazka": "„Niewielka część zwężona… około 2 cm długą”.",
+   "strona": "III 336"
+  },
+  {
+   "id": "p-w-zz-zoladkowo-watrobowe, p-w-zz-przeponowe, p-w-zz-pecherzykowe, p-w-zyly-wrotne-dodatkowe",
+   "waga": "podejrzane",
+   "co": "Żyły to krótkie, wiszące w powietrzu patyczki: nie dochodzą widocznie ani do krzywizny żołądka, ani do przepony, ani do wątroby czy pęcherzyka.",
+   "ksiazka": "Biegną od krzywizny mniejszej w sieci mniejszej do wątroby, z przepony przez pow. tylną i więzadła, z pęcherzyka do dołu pęcherzyka.",
+   "strona": "III 320; V 542"
+  },
+  {
+   "id": "p-w-zz-pecherzykowe",
+   "waga": "podejrzane",
+   "co": "Opis: tylko żyły górnej powierzchni trzonu.",
+   "ksiazka": "T. V: 12–15 żył; także z dolnej, wolnej powierzchni (wnikają na lewym brzegu pęcherzyka).",
+   "strona": "V 542"
+  },
+  {
+   "id": "p-t-zwieracz",
+   "waga": "podejrzane",
+   "co": "Po wybraniu (komputer i telefon) zwieracz jest w połowie zasłonięty przez głowę trzustki, reszta kadru to ściana trzustki; dwunastnicy i kontekstu brak.",
+   "ksiazka": "Pierścień na końcu przewodu trzustkowego.",
+   "strona": "III 341"
+  },
+  {
+   "id": "p-w-bruzdy-przeponowe, p-w-bruzdy-zebrowe",
+   "waga": "podejrzane",
+   "co": "Opis dodaje: przeponowe „na płacie prawym”, „głębsze niż żebrowe”; żebrowe „płytkie”, „na bocznej i przedniej części”.",
+   "ksiazka": "Tylko: przeponowe „głębokie, prawie pionowo skierowane”, żebrowe „bardziej skośnie… może pośmiertne”. Reszty nie ma.",
+   "strona": "III 302"
+  },
+  {
+   "id": "p-w-bruzdy-przeponowe, p-w-bruzdy-zebrowe",
+   "waga": "wyglad",
+   "co": "Narysowane jako trzy grube, sterczące pręty na powierzchni, nie jako rowki.",
+   "ksiazka": "Bruzdy (wgłębienia).",
+   "strona": "III 302"
+  },
+  {
+   "id": "p-w-dol-zyly-pepkowej, p-w-dol-strzalkowy-lewy",
+   "waga": "wyglad",
+   "co": "Łatka wygląda jak oderwana wstęga/pętla z dziurą, wystaje poza powierzchnię wątroby; nie widać, że dół biegnie aż do ż. wątrobowej lewej.",
+   "ksiazka": "Bruzda od wcięcia pępkowego do żyły wątrobowej lewej.",
+   "strona": "III 302"
+  },
+  {
+   "id": "p-w-litera-h",
+   "waga": "wyglad",
+   "co": "W domyślnym kadrze litery H nie widać: tylne odcinki (dół żyły głównej, przewodu żylnego) to skrawki.",
+   "ksiazka": "Dwie strzałkowe bruzdy i poprzeczna wnęka dają obraz litery H.",
+   "strona": "III 302–303"
+  },
+  {
+   "id": "p-w-wiezadlo-zyly-glownej",
+   "waga": "wyglad",
+   "co": "Płaska prostokątna płyta, sterczy nad górnym brzegiem wątroby; żyły głównej dolnej pod nią nie widać.",
+   "ksiazka": "Tkanka łączna przykrywająca żyłę w jej dole.",
+   "strona": "III 303"
+  },
+  {
+   "id": "p-w-zyla-wrotna, p-w-tetnica-watrobowa",
+   "waga": "wyglad",
+   "co": "Krótkie odcinki w powietrzu o spiczastych/urwanych końcach (żyła jak wrzeciono), bez wątroby i bez korzeni; przez półprzezroczystą żyłę tętnica wygląda, jakby biegła w środku (geometrycznie nie przecinają się).",
+   "ksiazka": "Żyła od szyjki trzustki do wnęki, 8–10 cm.",
+   "strona": "III 304; V 537"
+  },
+  {
+   "id": "p-w-brzeg-przedni",
+   "waga": "wyglad",
+   "co": "Prawy koniec linii brzegu zawija się w haczyk/pętelkę (poszarpany); w opisie brak, że brzeg dochodzi do łuku żebrowego lewego u końca 8. żebra.",
+   "ksiazka": "„…dochodzi do łuku żebrowego lewego u końca 8 żebra i kończy się w 5 międzyżebrzu”.",
+   "strona": "III 311"
+  },
+  {
+   "id": "p-s-brzeg-tylny, p-s-pole-zoladkowe",
+   "waga": "wyglad",
+   "co": "Linia brzegu ma przy dolnym końcu zygzak; łatka pola żołądkowego ma poszarpaną dziurę w kształcie strzały (wycięta wnęka).",
+   "ksiazka": "—",
+   "strona": "V 91–98"
+  },
+  {
+   "id": "p-pz-sciana, p-pz-fald-szyjki",
+   "waga": "wyglad",
+   "co": "Przekrój pęcherzyka ma przy szyjce urwaną, postrzępioną krawędź.",
+   "ksiazka": "—",
+   "strona": "III 327"
+  },
+  {
+   "id": "p-t-bruzda-zyly",
+   "waga": "wyglad",
+   "co": "Zamiast wąskiego rowka poniżej tętnicy – szeroka łata na dużej części powierzchni tylnej.",
+   "ksiazka": "Rowek równoległy do rowka tętnicy, niżej, aż do ogona.",
+   "strona": "III 337"
+  },
+  {
+   "id": "p-w-wycisk-nerkowy",
+   "waga": "wyglad",
+   "co": "„Najgłębszy z wycisków płata prawego”.",
+   "ksiazka": "„Silnie wgłębiony” – bez porównania.",
+   "strona": "III 305"
+  },
+  {
+   "id": "p-w-powierzchnia-gorna, p-w-wycisk-sercowy",
+   "waga": "wyglad",
+   "co": "Treść o 5. żebrze i wyrostku mieczykowatym, a w polu s tylko 301–302; brak nazwy „powierzchnia przeponowa” z notatki (wyszukiwarka pokaże śledzionę).",
+   "ksiazka": "Liczby te są na s. 311.",
+   "strona": "III 311"
+  },
+  {
+   "id": "p-z-przewod-pecherzykowy/p-z-zastawka, p-w-zyly-przypepkowe",
+   "waga": "wyglad",
+   "co": "Brak drugich nazw: „s. Heisteri”, „s. Sappeyi”.",
+   "ksiazka": "valvula spiralis s. Heisteri; vv. parumbilicales s. Sappeyi.",
+   "strona": "III 320, 330"
+  },
+  {
+   "id": "p-drogi-zolciowe",
+   "waga": "wyglad",
+   "co": "Kolejność tętnic w nacz: wątrobowa przed pęcherzykową.",
+   "ksiazka": "Kolejność: pęcherzykowa, wątrobowa, żołądkowo-dwunastnicza, trzustkowo-dwunastnicza górna.",
+   "strona": "III 333"
+  }
+ ],
+ "braki": [
+  {
+   "n": "Śledziona: koniec tylny i koniec przedni",
+   "strona": "V 91–93, 96",
+   "opis": "extremitas posterior / anterior"
+  },
+  {
+   "n": "Śledziona: brzeg górny z wrębami (karbami) i brzeg dolny",
+   "strona": "V 91–93",
+   "opis": "margo superior / inferior; wręby 2–7"
+  },
+  {
+   "n": "Śledziona: powierzchnia trzewna i brzeg pośredni",
+   "strona": "V 91, 98–99",
+   "opis": "facies visceralis; podłużna wyniosłość między pow. żołądkową a nerkową"
+  },
+  {
+   "n": "Śledziona: powierzchnia okrężnicza (podstawna)",
+   "strona": "V 92, 98",
+   "opis": "facies colica; styk ze zgięciem lewym okrężnicy i więzadłem przeponowo-okrężniczym"
+  },
+  {
+   "n": "Śledziona: korzeń (szypuła) śledziony",
+   "strona": "V 96, 100",
+   "opis": "radix lienis, ok. 4 cm, z naczyniami śledzionowymi"
+  },
+  {
+   "n": "Śledziona: torebka (błona włóknista) i błona surowicza",
+   "strona": "V 94–95",
+   "opis": "tunica fibrosa, tunica serosa"
+  },
+  {
+   "n": "Więzadło wieszadłowe śledziony i kieszonka śledziony",
+   "strona": "V 95",
+   "opis": "lig. suspensorium lienis (w mniej niż połowie przypadków); saccus lienalis w więzadle przeponowo-okrężniczym – nie ma w żadnym regionie"
+  },
+  {
+   "n": "Rzut śledziony na ścianę klatki piersiowej; wymiary",
+   "strona": "V 90, 96–97 (ryc. 51–52)",
+   "opis": "oś wzdłuż 10. żebra, między 9. a 11.; koniec przedni nie przekracza linii żebrowo-stawowej; 12×7×4 cm, ok. 200 g"
+  },
+  {
+   "n": "Zespolenia żyły wrotnej z żyłami głównymi: przełykowe, odbytnicze, pępkowe, zaotrzewnowe (zespół Retziusa)",
+   "strona": "V 543",
+   "opis": "są w notatce trzustka/watroba; w całym drzewie atlasu (830 węzłów) nie ma żadnej pozycji – tylko wzmianki w opisach"
+  },
+  {
+   "n": "Głowa meduzy",
+   "strona": "III 320; V 543",
+   "opis": "caput medusae – tylko wzmianka, bez pozycji i rysunku"
+  },
+  {
+   "n": "Części pnia żyły wrotnej: zatrzustkowa, zadwunastnicza, sieciowa",
+   "strona": "V 539",
+   "opis": "nazwane też w notatce trzustka; brak pozycji"
+  },
+  {
+   "n": "Powierzchnia przednia i tylna głowy trzustki",
+   "strona": "III 336",
+   "opis": "„odróżniamy na niej powierzchnię przednią i tylną”"
+  },
+  {
+   "n": "Rynienka wyrostka haczykowatego dla naczyń krezkowych górnych",
+   "strona": "III 336",
+   "opis": "jest tylko w opisie, nie ma na modelu jako pozycja"
+  },
+  {
+   "n": "Nazwy „powierzchnia przeponowa” i „powierzchnia trzewna” wątroby",
+   "strona": "III 310 (ryc. 198); V 540",
+   "opis": "w notatce watroba jako nazwy z zaliczeń; dodać jako alias"
+  },
+  {
+   "n": "Blaszka trzewna otrzewnej (Łacina, prep-watroba) – bez miejsca na modelu",
+   "strona": "III 309",
+   "opis": "jest w drzewie (region otrzewna), na modelu nie ma; tak samo więzadła wątrobno-dwunastnicze i -żołądkowe czekają na geometrię otrzewnej"
+  }
+ ]
+}

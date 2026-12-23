@@ -27,7 +27,7 @@
      "z-nieparzysta-krotka",
      "z-zoladkowa-lewa"
     ],
-    "tt": "Każde piętro ma własne źródło: szyja – t. tarczowa dolna, klatka piersiowa – gałęzie przełykowe aorty piersiowej (w t. III 4–5, w t. V 4–7) i gałązki tt. oskrzelowych, brzuch – 2–3 gałęzie przełykowe t. żołądkowej lewej i t. przeponowa dolna lewa. Gałązki sąsiednich pięter zespalają się ze sobą.",
+    "tt": "Każde piętro ma własne źródło: szyja – t. tarczowa dolna, klatka piersiowa – 4–7 gałęzi przełykowych aorty piersiowej i gałązki tt. oskrzelowych, brzuch – 2–3 gałęzie przełykowe t. żołądkowej lewej i t. przeponowa dolna lewa. Gałązki sąsiednich pięter zespalają się ze sobą.",
     "zt": "Silne sploty w tkance podśluzowej, najsilniejsze na dole. Odpływ dwojaki: do ż. tarczowej dolnej, nieparzystej i nieparzystej krótkiej (ż. główna górna) oraz do ż. żołądkowej lewej (ż. wrotna). To zespolenie przełykowe: gdy przepływ przez wątrobę jest utrudniony, żyły błony śluzowej rozszerzają się żylakowato.",
     "s": "III 166–167; V 360, 375, 507–508, 540, 543"
    },
@@ -39,7 +39,7 @@
      "en": "Cervical part of oesophagus",
      "typ": "czesc",
      "s": "157, 165",
-     "i": "Od chrząstki pierścieniowatej (C6) do wysokości wcięcia szyjnego mostka (granica Th2 i Th3). Z przodu tchawica, spod której wystaje lewy brzeg przełyku; z tyłu powięź przedkręgowa, z boków u góry płaty tarczycy. W rowkach między przełykiem a tchawicą biegną nerwy wsteczne. W spoczynku ściana przednia i tylna przylegają do siebie.",
+     "i": "Od chrząstki pierścieniowatej (C6) do wysokości wcięcia szyjnego mostka (granica Th2 i Th3). Z przodu tchawica, spod której wystaje lewy brzeg przełyku; z tyłu powięź przedkręgowa, z boków u góry płaty tarczycy. W spoczynku ściana przednia i tylna przylegają do siebie.",
      "nacz": {
       "t": [
        "t-tarczowa-dolna"
@@ -126,6 +126,10 @@
        "s": "160",
        "i": "Na wysokości rozdwojenia tchawicy, gdzie przełyk krzyżuje się z oskrzelem lewym. Aorta zstępująca obejmuje go od lewej i od tyłu, oskrzele lewe od przodu. Przez wziernik widać tu tętniący ucisk aorty (impressio aortica).",
        "nr": 2,
+       "alias": [
+        "impressio aortica",
+        "ucisk aorty na przełyku"
+       ],
        "r": "przelyk"
       },
       {
@@ -158,7 +162,7 @@
      "en": "Oesophageal hiatus",
      "typ": "otwor",
      "s": "157, 161",
-     "i": "Otwór w części lędźwiowej przepony, przez który przełyk i oba nn. błędne wchodzą do jamy brzusznej. Mięśniówka przepony działa tu jak zwieracz: przy wdechu zwęża przełyk, przy głębokim może go zamknąć.",
+     "i": "Otwór w części lędźwiowej przepony, przez który przełyk wchodzi do jamy brzusznej. Mięśniówka przepony działa tu jak zwieracz: przy wdechu zwęża przełyk, przy głębokim może go zamknąć.",
      "x": [
       "p-przelyk-zwezenie-dolne"
      ],
@@ -170,7 +174,7 @@
      "en": "~Wall of oesophagus",
      "typ": "grupa",
      "s": "161–165",
-     "i": "Od wewnątrz: błona śluzowa, gruba tkanka podśluzowa, błona mięśniowa (okrężna wewnątrz, podłużna na zewnątrz) i błona zewnętrzna z luźnej tkanki łącznej. Tkanka podśluzowa pozwala śluzówce się fałdować, podczas gdy mięśniówka pozostaje gładka.",
+     "i": "Od wewnątrz: błona śluzowa, gruba tkanka podśluzowa, błona mięśniowa (okrężna wewnątrz, podłużna na zewnątrz) i błona zewnętrzna z luźnej tkanki łącznej. Tkanka podśluzowa pozwala śluzówce się fałdować, podczas gdy mięśniówka pozostaje gładka. Na modelu przełyk zdjęty warstwami.",
      "c": [
       {
        "id": "p-przelyk-blona-sluzowa",
@@ -186,7 +190,7 @@
          "n": "fałdy podłużne",
          "en": "~Longitudinal folds of oesophagus",
          "typ": "fald",
-         "s": "159, 161",
+         "s": "159, 163",
          "i": "Błona śluzowa układa się w podłużne fałdy, dlatego na przekroju poprzecznym zamknięte światło ma kształt gwiazdki. Przy przejściu kęsa fałdy się wygładzają.",
          "r": "przelyk"
         },
@@ -196,8 +200,8 @@
          "la": "lamina muscularis mucosae",
          "en": "~Muscularis mucosae",
          "typ": "warstwa",
-         "s": "161–162",
-         "i": "Gruba warstwa podłużnych pęczków mięśni gładkich na granicy z tkanką podśluzową. Pojawia się tu po raz pierwszy w przewodzie pokarmowym i odtąd towarzyszy całej cewie. Fałduje się razem ze śluzówką i cofa się przed ostrymi przedmiotami.",
+         "s": "163",
+         "i": "Gruba warstwa podłużnych pęczków mięśni gładkich na granicy z tkanką podśluzową; fałduje się razem ze śluzówką. W przewodzie pokarmowym pojawia się tu po raz pierwszy.",
          "r": "przelyk"
         }
        ],
@@ -241,7 +245,7 @@
            "z-przeponowe-dolne",
            "z-wrotna"
           ],
-          "zt": "Zespolenie przełykowe: ż. żołądkowa lewa (ż. wrotna) ↔ żż. przełykowe → ż. nieparzysta i nieparzysta krótka (ż. główna górna); według t. V także żż. przeponowe (ż. główna dolna).",
+          "zt": "Zespolenie przełykowe: ż. żołądkowa lewa (ż. wrotna) ↔ żż. przełykowe → ż. nieparzysta i nieparzysta krótka (ż. główna górna). Łączą się tu też żż. przeponowe dolne (ż. główna dolna).",
           "s": "III 166, 242; V 543",
           "t": []
          },
@@ -310,7 +314,7 @@
        "en": "Broncho-oesophageal muscle",
        "typ": "miesien",
        "s": "164",
-       "i": "Pasmo od lewego oskrzela głównego do przedniej ściany przełyku.",
+       "i": "Pęczki mięśni gładkich i włókien sprężystych od przełyku do lewego oskrzela głównego.",
        "r": "przelyk"
       },
       {
@@ -320,7 +324,7 @@
        "en": "Pleuro-oesophageal muscle",
        "typ": "miesien",
        "s": "164",
-       "i": "Pasma od opłucnej śródpiersiowej lewej do bocznej ściany przełyku.",
+       "i": "Pęczki mięśni gładkich i włókien sprężystych od przełyku do opłucnej.",
        "r": "przelyk"
       },
       {
@@ -330,39 +334,7 @@
        "en": "~Phreno-oesophageal muscle",
        "typ": "miesien",
        "s": "164–165",
-       "i": "Pasma od brzegu rozworu przełykowego przepony do ściany przełyku.",
-       "r": "przelyk"
-      }
-     ],
-     "r": "przelyk"
-    },
-    {
-     "id": "p-przelyk-nn-bledne",
-     "n": "nerwy błędne na przełyku",
-     "la": "nervi vagi",
-     "en": "Vagus nerve",
-     "typ": "grupa",
-     "s": "166, 244",
-     "i": "Poniżej rozdwojenia tchawicy dochodzą do przełyku oba nn. błędne i razem z nim przechodzą przez rozwór przełykowy na żołądek.",
-     "c": [
-      {
-       "id": "p-n-bledny-lewy",
-       "n": "nerw błędny lewy",
-       "la": "nervus vagus sinister",
-       "en": "~Left vagus nerve",
-       "typ": "nerw",
-       "s": "166, 244",
-       "i": "Przechodzi na przednią powierzchnię przełyku, a z niej na przednią ścianę żołądka.",
-       "r": "przelyk"
-      },
-      {
-       "id": "p-n-bledny-prawy",
-       "n": "nerw błędny prawy",
-       "la": "nervus vagus dexter",
-       "en": "~Right vagus nerve",
-       "typ": "nerw",
-       "s": "166, 244",
-       "i": "Biegnie po tylnej powierzchni przełyku i przechodzi na tylną ścianę żołądka.",
+       "i": "Pęczki mięśni gładkich i włókien sprężystych od przełyku do przepony.",
        "r": "przelyk"
       }
      ],
@@ -419,10 +391,17 @@
        "en": "Thoracic duct",
        "typ": "chlonne",
        "s": "166",
-       "i": "Leży wzdłuż tylnej ściany przełyku, w rowku między nim a aortą, przed kręgosłupem. Wyżej przechodzi między przełykiem a t. podobojczykową lewą i uchodzi do lewego kąta żylnego.",
-       "x": [
-        "p-pien-jelitowy"
-       ],
+       "i": "Leży wzdłuż tylnej ściany przełyku, w rowku między nim a aortą, do przodu od kręgosłupa. Ku górze przechodzi między przełyk a t. podobojczykową lewą.",
+       "r": "przelyk"
+      },
+      {
+       "id": "p-przelyk-nn-bledne",
+       "n": "nerwy błędne przy przełyku",
+       "la": "nervi vagi",
+       "en": "Vagus nerve",
+       "typ": "nerw",
+       "s": "166",
+       "i": "Dochodzą do przełyku poniżej rozdwojenia tchawicy: lewy leży na jego przedniej, prawy na tylnej powierzchni. Razem z nim przechodzą przez rozwór przełykowy.",
        "r": "przelyk"
       },
       {
@@ -432,7 +411,17 @@
        "en": "Recurrent laryngeal nerve",
        "typ": "nerw",
        "s": "166",
-       "i": "Gałęzie nn. błędnych; biegną ku górze w rowkach między przełykiem a tchawicą, lewy nieco bardziej powierzchownie, prawy przykryty tchawicą.",
+       "i": "Leżą w rowkach między przełykiem a tchawicą: lewy nieco bardziej powierzchownie, prawy przykryty tchawicą.",
+       "r": "przelyk"
+      },
+      {
+       "id": "p-zachylek-srodpiersiowo-kregoslupowy",
+       "n": "zachyłek śródpiersiowo-kręgosłupowy",
+       "la": "recessus mediastinovertebralis s. sinus costomediastinalis posterior",
+       "en": "~Mediastinovertebral recess",
+       "typ": "zachylek",
+       "s": "165",
+       "i": "Szczelina jamy opłucnej prawej, która wciska się między przełyk a kręgosłup; ogranicza ją fałd opłucnej pokrywającej przełyk. Widać ją na zwłokach, gdy przełyk opada na kręgosłup; u żywego może się zaznaczyć w położeniu na grzbiecie, podczas wydechu.",
        "r": "przelyk"
       }
      ],
@@ -516,7 +505,26 @@
        "en": "~Free area of stomach",
        "typ": "obszar",
        "s": "229–230",
-       "i": "Niewielki trójkąt przy krzywiźnie większej, między brzegiem wątroby a lewym łukiem żebrowym. Jedyne miejsce, w którym żołądek przylega wprost do przedniej ściany brzucha – tu można go wymacać i tędy dociera do niego chirurg.",
+       "i": "Niewielki trójkąt przy krzywiźnie większej, między brzegiem wątroby a lewym łukiem żebrowym; tylko tu żołądek przylega wprost do przedniej ściany brzucha i można go wymacać (przez 2. segment m. prostego). Na ścianie brzucha ograniczają je dwie linie: pozioma między końcami 10. żeber i skośna od dolnego punktu prawego łuku żebrowego do środka lewego. Tędy chirurg dociera do żołądka.",
+       "alias": [
+        "pole żołądkowe"
+       ],
+       "r": "zoladek"
+      },
+      {
+       "id": "p-przestrzen-traubego",
+       "n": "przestrzeń półksiężycowata Traubego",
+       "en": "~Semilunar space of Traube",
+       "typ": "obszar",
+       "s": "229",
+       "i": "Pole ściany przedniej żołądka przylegające do ściany ciała, większe od pola żołądkowego, bo sięga w lewo aż do śledziony. Granice: z prawej wątroba, z lewej śledziona, z dołu okrężnica poprzeczna, z góry – przez przeponę – dolny brzeg lewego płuca. Odgłos opukowy jest tu bębenkowy.",
+       "alias": [
+        "pole styczne Traubego",
+        "przestrzeń Traubego"
+       ],
+       "x": [
+        "p-pole-wolne"
+       ],
        "r": "zoladek"
       }
      ],
@@ -557,7 +565,7 @@
        "la": "facies renalis et suprarenalis",
        "en": "~Renal and suprarenal area of stomach",
        "typ": "obszar",
-       "s": "230",
+       "s": "230–231",
        "i": "Powyżej pola trzustkowego: górna część lewej nerki i lewe nadnercze.",
        "r": "zoladek"
       },
@@ -567,8 +575,20 @@
        "la": "facies lienalis",
        "en": "~Splenic area of stomach",
        "typ": "obszar",
-       "s": "230",
+       "s": "231",
        "i": "Na lewo od poprzednich, wzdłuż krzywizny większej; powyżej niego ściana tylna styka się z przeponą.",
+       "r": "zoladek"
+      },
+      {
+       "id": "p-loze-zoladka",
+       "n": "łoże żołądka",
+       "en": "~Bed of stomach",
+       "typ": "obszar",
+       "s": "231",
+       "i": "Odbicie tylnej ściany żołądka na narządach, do których przylega: na okrężnicy poprzecznej z krezką, trzustce, lewej nerce i nadnerczu, śledzionie i przeponie. Wyraźne na zwłokach silnie utrwalonych formaliną. Na modelu żołądek jest zdjęty, a jego łoże widać od przodu.",
+       "x": [
+        "p-zoladek-sciana-tylna"
+       ],
        "r": "zoladek"
       }
      ],
@@ -603,7 +623,7 @@
        "en": "Angular incisure",
        "typ": "punkt",
        "s": "224",
-       "i": "Często głębokie wcięcie na krzywiźnie mniejszej naprzeciw kolana; wyznacza granicę między trzonem a częścią odźwiernikową.",
+       "i": "Często głębokie wcięcie na krzywiźnie mniejszej naprzeciw kolana; leży na granicy trzonu i części odźwiernikowej.",
        "r": "zoladek"
       }
      ],
@@ -640,7 +660,7 @@
      "la": "cardia",
      "en": "Cardia",
      "typ": "otwor",
-     "s": "223, 229",
+     "s": "223, 228, 234",
      "i": "Otwór początkowy żołądka: ujście przełyku u górnego końca krzywizny mniejszej, poniżej najwyższego punktu żołądka. Na grzbiecie na wysokości Th10, na stojąco Th11, na lewo od linii pośrodkowej. Nie ma osobnego zwieracza – zamyka go napięcie mięśniówki przełyku i włókien skośnych.",
      "nacz": {
       "t": [
@@ -679,8 +699,8 @@
        "n": "granica błony śluzowej przełyku i żołądka",
        "en": "~Gastro-oesophageal junction",
        "typ": "linia",
-       "s": "161, 236",
-       "i": "Ostra, zazębiona linia: powyżej biaława śluzówka przełyku z nabłonkiem wielowarstwowym płaskim, poniżej różowa śluzówka żołądka z nabłonkiem walcowatym.",
+       "s": "161, 235–236",
+       "i": "Ostra, zazębiona linia widoczna gołym okiem: powyżej biaława śluzówka przełyku, poniżej różowa śluzówka żołądka.",
        "r": "zoladek"
       }
      ],
@@ -693,7 +713,7 @@
      "en": "~Digestive part of stomach",
      "typ": "czesc",
      "s": "222–223",
-     "i": "Dłuższe ramię haka: część wpustowa, dno i trzon. Obejmuje treść stałym napięciem (perystolika) i miesza ją z sokiem żołądkowym.",
+     "i": "Dłuższe ramię haka, do kolana i wcięcia kątowego: część wpustowa, dno i trzon. Obejmuje treść stałym napięciem (perystolika) i miesza ją z sokiem żołądkowym.",
      "c": [
       {
        "id": "p-zoladek-czesc-wpustowa",
@@ -701,7 +721,7 @@
        "la": "pars cardiaca",
        "en": "Cardia",
        "typ": "czesc",
-       "s": "224",
+       "s": "223",
        "i": "Niewielki obszar przylegający do wpustu, bez wyraźnych granic z dnem i trzonem.",
        "r": "zoladek"
       },
@@ -781,7 +801,7 @@
          "n": "biegun dolny",
          "en": "~Lower pole of stomach",
          "typ": "punkt",
-         "s": "224, 229",
+         "s": "224, 228",
          "i": "Najniższy punkt kolana: na grzbiecie na wysokości L2, na stojąco L3–L4.",
          "r": "zoladek"
         }
@@ -797,8 +817,8 @@
      "la": "pars pylorica ventriculi (pars egestoria)",
      "en": "Pyloric part",
      "typ": "czesc",
-     "s": "224, 234",
-     "i": "Krótsze ramię wstępujące: od wcięcia kątowego ku górze i w prawo do odźwiernika. Służy opróżnianiu żołądka; mięśniówka i błona śluzowa są tu najgrubsze.",
+     "s": "223–224, 234",
+     "i": "Krótsze ramię wstępujące (część wstępująca): od kolana i wcięcia kątowego ku górze i w prawo do odźwiernika. Służy opróżnianiu żołądka; mięśniówka i błona śluzowa są tu najgrubsze.",
      "c": [
       {
        "id": "p-jama-odzwiernika",
@@ -893,7 +913,7 @@
        "la": "tunica muscularis",
        "en": "~Muscular layer of stomach",
        "typ": "warstwa",
-       "s": "232–234, 245",
+       "s": "234, 245",
        "i": "Trzy warstwy: podłużna na zewnątrz, okrężna w środku, włókna skośne od wewnątrz. Trzon obejmuje nimi treść (perystolika), a od połowy trzonu fale perystaltyczne przesuwają ją ku odźwiernikowi – 2–3 fale naraz, co 15–30 sekund nowa.",
        "c": [
         {
@@ -923,7 +943,7 @@
          "en": "Oblique fibers of muscular layer of stomach",
          "typ": "warstwa",
          "s": "234, 245",
-         "i": "Najgłębsze pasma; obejmują wcięcie wpustowe jak siodło i schodzą po obu ścianach trzonu. Szerokie pasmo wzdłuż krzywizny mniejszej ich nie zawiera. Pogłębiają wcięcie wpustowe i pomagają zamykać wpust.",
+         "i": "Wewnętrzna warstwa: pasma włókien skośnych. Szerokie pasmo ściany wzdłuż krzywizny mniejszej ich nie zawiera. Pogłębiają wcięcie wpustowe i pomagają zamykać wpust, który nie ma własnego zwieracza.",
          "r": "zoladek"
         }
        ],
@@ -937,7 +957,8 @@
        "typ": "warstwa",
        "s": "235",
        "i": "Wiotka tkanka łączna z większymi naczyniami; pozwala śluzówce przesuwać się i fałdować. Mięśniówka nigdy w fałdy nie wchodzi.",
-       "r": "zoladek"
+       "r": "zoladek",
+       "pow": "10"
       },
       {
        "id": "p-zoladek-blona-sluzowa",
@@ -977,7 +998,8 @@
          "typ": "obszar",
          "s": "236",
          "i": "Drobne wyniosłości śluzówki o średnicy 1–6 mm, oddzielone rowkami; leżą na fałdach i między nimi. Zależą tylko od blaszki mięśniowej błony śluzowej.",
-         "r": "zoladek"
+         "r": "zoladek",
+         "pow": "10"
         },
         {
          "id": "p-faldy-kosmkowate",
@@ -987,7 +1009,8 @@
          "typ": "fald",
          "s": "236–237",
          "i": "Najdrobniejsza rzeźba, widoczna przez lupę; pokrywa pólka. Na przekroju przypomina kosmki jelita, ale nie wpukla się do światła – dlatego żołądek wchłania znacznie mniej niż jelito.",
-         "r": "zoladek"
+         "r": "zoladek",
+         "pow": "10"
         },
         {
          "id": "p-doleczki-zoladkowe",
@@ -997,7 +1020,8 @@
          "typ": "otwor",
          "s": "237",
          "i": "Otworki średnicy ok. 0,2 mm między fałdami kosmkowatymi, gęsto na całej śluzówce, najgęściej w części odźwiernikowej. Na dnie każdego uchodzą gruczoły.",
-         "r": "zoladek"
+         "r": "zoladek",
+         "pow": "10"
         },
         {
          "id": "p-gruczoly-zoladkowe",
@@ -1005,8 +1029,8 @@
          "la": "glandulae gastricae",
          "en": "Gastric glands",
          "typ": "grupa",
-         "s": "237–238",
-         "i": "Trojakie, nazwane od okolic, w których przeważają. Wydzielają sok żołądkowy: pepsynę, kwas solny, podpuszczkę i lipazę, a nabłonek – ochronny śluz.",
+         "s": "237, 239, 241",
+         "i": "Trzy rodzaje, nazwane od okolic, w których przeważają: wpustowe, dna i odźwiernikowe. Uchodzą na dnie dołeczków żołądkowych i wydzielają sok żołądkowy.",
          "c": [
           {
            "id": "p-gruczoly-wpustowe",
@@ -1014,8 +1038,8 @@
            "la": "glandulae cardiacae",
            "en": "~Cardiac glands",
            "typ": "obszar",
-           "s": "238–239",
-           "i": "Wąski pas błony śluzowej (5–30 mm) wokół wpustu; pojedyncze rozgałęzione cewki, które wydzielają śluz.",
+           "s": "239",
+           "i": "Wąski pas błony śluzowej (5–30 mm) przy wpuście; wydzielają śluz.",
            "r": "zoladek"
           },
           {
@@ -1024,8 +1048,8 @@
            "la": "glandulae fundi s. gastricae propriae",
            "en": "~Fundic glands",
            "typ": "obszar",
-           "s": "239–241",
-           "i": "Przeważająca część błony śluzowej: dno i trzon. Słabo rozgałęzione cewki, po 3–5 uchodzą do jednego dołeczka; komórki główne wytwarzają pepsynę, okładzinowe dostarczają jonów chlorowych, z których w świetle powstaje kwas solny.",
+           "s": "239",
+           "i": "Zajmują przeważającą część błony śluzowej: nie tylko dno, ale i trzon.",
            "r": "zoladek"
           },
           {
@@ -1034,8 +1058,8 @@
            "la": "glandulae pyloricae",
            "en": "~Pyloric glands",
            "typ": "obszar",
-           "s": "237–238",
-           "i": "Od odźwiernika do wcięcia kątowego, wzdłuż krzywizny mniejszej – ok. 10% błony śluzowej.",
+           "s": "239",
+           "i": "Ok. 10% błony śluzowej: wzdłuż krzywizny mniejszej od odźwiernika do wcięcia kątowego, wzdłuż większej kończą się nieco niżej. Wydzielają śluz.",
            "r": "zoladek"
           }
          ],
@@ -1048,54 +1072,42 @@
      "r": "zoladek"
     },
     {
-     "id": "p-wezly-zoladka",
-     "n": "węzły chłonne żołądka",
-     "en": "~Lymph nodes of stomach",
-     "typ": "grupa",
+     "id": "p-wezly-zoladkowe-dolne",
+     "n": "węzły żołądkowe dolne",
+     "la": "lymphonodi gastrici inferiores",
+     "en": "~Inferior gastric nodes",
+     "typ": "wezly",
+     "s": "243",
+     "i": "Wzdłuż krzywizny większej i ku tyłowi od odźwiernika.",
+     "r": "zoladek"
+    },
+    {
+     "id": "p-wezly-trzustkowo-sledzionowe",
+     "n": "węzły trzustkowo-śledzionowe",
+     "la": "lymphonodi pancreaticolienales",
+     "en": "~Pancreaticosplenic nodes",
+     "typ": "wezly",
+     "s": "244",
+     "i": "Wzdłuż t. śledzionowej i przy wnęce śledziony.",
+     "r": "zoladek"
+    },
+    {
+     "id": "p-wezly-trzewne",
+     "n": "węzły trzewne",
+     "la": "nodi coeliaci",
+     "en": "Coeliac nodes",
+     "typ": "wezly",
      "s": "243–244",
-     "i": "Trzy obszary śluzówki oddają chłonkę do trzech grup pierwszych węzłów, a te do wspólnych węzłów trzewnych i dalej do przewodu piersiowego. Tymi drogami szerzą się przerzuty raka żołądka.",
-     "c": [
-      {
-       "id": "p-wezly-zoladkowe-gorne",
-       "n": "węzły żołądkowe górne",
-       "la": "lymphonodi gastrici superiores",
-       "en": "~Superior gastric nodes",
-       "typ": "wezly",
-       "s": "243",
-       "i": "Wzdłuż krzywizny mniejszej; zbierają chłonkę z niej i z przylegającej połowy obu ścian. Odpływ wzdłuż t. żołądkowej lewej.",
-       "r": "zoladek"
-      },
-      {
-       "id": "p-wezly-zoladkowe-dolne",
-       "n": "węzły żołądkowe dolne",
-       "la": "lymphonodi gastrici inferiores",
-       "en": "~Inferior gastric nodes",
-       "typ": "wezly",
-       "s": "243",
-       "i": "Wzdłuż krzywizny większej i ku tyłowi od odźwiernika; zbierają chłonkę z krzywizny większej (bez części górnej) i z odźwiernika. Odpływ wzdłuż t. wątrobowej.",
-       "r": "zoladek"
-      },
-      {
-       "id": "p-wezly-trzustkowo-sledzionowe",
-       "n": "węzły trzustkowo-śledzionowe",
-       "la": "lymphonodi pancreaticolienales",
-       "en": "~Pancreaticosplenic nodes",
-       "typ": "wezly",
-       "s": "244",
-       "i": "Wzdłuż t. śledzionowej i przy wnęce śledziony; zbierają chłonkę z dna i części trzonu.",
-       "r": "zoladek"
-      },
-      {
-       "id": "p-wezly-trzewne",
-       "n": "węzły trzewne",
-       "la": "nodi coeliaci",
-       "en": "Coeliac nodes",
-       "typ": "wezly",
-       "s": "243–244",
-       "i": "Wokół pnia trzewnego. Druga zapora: dochodzi do nich chłonka ze wszystkich trzech grup węzłów żołądka, a odpływa do przewodu piersiowego.",
-       "r": "zoladek"
-      }
-     ],
+     "i": "Wokół pnia trzewnego.",
+     "r": "zoladek"
+    },
+    {
+     "id": "p-komora-zoladka",
+     "n": "komora żołądka",
+     "en": "~Gastric chamber",
+     "typ": "obszar",
+     "s": "228",
+     "i": "Przestrzeń, którą zajmuje żołądek w podżebrzu lewym i nadpępczu. Zwiększa się i zmniejsza razem z jego wypełnieniem; ruchomą ścianą jest okrężnica poprzeczna. Przy oddychaniu i zmianie postawy przesuwa się w całości z żołądkiem.",
      "r": "zoladek"
     }
    ]
@@ -1138,7 +1150,7 @@
      "en": "Duodenum",
      "typ": "narzad",
      "s": "246–252",
-     "i": "Początkowy odcinek jelita cienkiego, 25–30 cm, najszerszy. Podkowa zwrócona wypukłością w prawo obejmuje głowę trzustki (L1–L3 w położeniu na grzbiecie). Uchodzą tu przewód żółciowy wspólny i przewód trzustkowy. Tylko część górna jest ruchoma i ma pełną otrzewną; reszta leży zaotrzewnowo.",
+     "i": "Początkowy odcinek jelita cienkiego, 25–30 cm, najszerszy. Podkowa zwrócona wypukłością w prawo obejmuje głowę trzustki. W położeniu na grzbiecie leży na wysokości L1 i L2, a jej najniższy punkt – zgięcie dolne – na L3. Na modelu jest krótsza: ok. 19 cm. Uchodzą tu przewód żółciowy wspólny i przewód trzustkowy. Tylko część górna jest ruchoma i ma pełną otrzewną; reszta leży zaotrzewnowo.",
      "r": "cienkie",
      "nacz": {
       "t": [
@@ -1228,7 +1240,7 @@
          "en": "Minor duodenal papilla",
          "typ": "brodawka",
          "s": "252",
-         "i": "2–3 cm powyżej i nieco do przodu od brodawki większej; uchodzi na niej przewód trzustkowy dodatkowy.",
+         "i": "Bardzo często obecna (nie stale): 2–3 cm powyżej i nieco do przodu od brodawki większej, podobna, ale mniejsza. Uchodzi na niej przewód trzustkowy dodatkowy.",
          "r": "cienkie"
         }
        ],
@@ -1304,7 +1316,7 @@
        "en": "~Interior of duodenum",
        "typ": "przekroj",
        "s": "251–252",
-       "i": "Dwunastnica otwarta od przodu: gładka opuszka, dalej gęste i wysokie fałdy okrężne, a w części zstępującej fałd podłużny z brodawką większą i 2–3 cm wyżej brodawka mniejsza.",
+       "i": "Dwunastnica otwarta od przodu: gładka opuszka, dalej gęste i wysokie fałdy okrężne, a w części zstępującej fałd podłużny z brodawką większą i zwykle 2–3 cm wyżej brodawka mniejsza.",
        "x": [
         "p-faldy-okrezne",
         "p-brodawka-dwunastnicy-wieksza"
@@ -1318,7 +1330,7 @@
        "en": "Duodenal glands",
        "typ": "gruczol",
        "s": "252, 257",
-       "i": "Jedyne gruczoły jelita cienkiego leżące w tkance podśluzowej; występują głównie w górnym odcinku, do ujścia przewodów żółciowego i trzustkowego.",
+       "i": "Leżą w tkance podśluzowej, głównie w górnym odcinku dwunastnicy, aż do ujścia przewodów żółciowego i trzustkowego. W jelicie cienkim tylko tu gruczoły sięgają tkanki podśluzowej.",
        "r": "cienkie"
       }
      ]
@@ -1330,7 +1342,13 @@
      "en": "Jejunum",
      "typ": "narzad",
      "s": "252–255",
-     "i": "Górne 2/5 jelita krezkowego, od zgięcia dwunastniczo-jelitowego; w kręte przechodzi bez ostrej granicy. Szersze, o grubszej mięśniówce i czerwieńszej śluzówce z licznymi, wysokimi fałdami okrężnymi. Pętle leżą głównie po lewej i w górnej części okolicy pępkowej.",
+     "i": "Górne 2/5 jelita krezkowego, od zgięcia dwunastniczo-jelitowego; w kręte przechodzi bez ostrej granicy. Szersze, o grubszej mięśniówce i czerwieńszej śluzówce z licznymi, wysokimi fałdami okrężnymi. Pętle leżą głównie po lewej i w górnej części okolicy pępkowej. Na modelu jelito krezkowe jest skrócone do ok. 2 m.",
+     "alias": [
+      "jelito krezkowe",
+      "intestinum mesenteriale",
+      "jelito ruchome",
+      "intestinum mobile"
+     ],
      "nacz": {
       "t": [
        "t-krezkowa-gorna",
@@ -1341,7 +1359,7 @@
        "z-krezkowa-gorna",
        "z-wrotna"
       ],
-      "tt": "12–20 tętnic (w t. V: 10–18) z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę.",
+      "tt": "Zwykle 12–20 tętnic z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę.",
       "zt": "Towarzyszą tętnicom, zespalają się jeszcze liczniej; do ż. krezkowej górnej → ż. wrotna.",
       "s": "III 264–265; V 380–384, 538"
      },
@@ -1351,8 +1369,8 @@
        "n": "wnętrze jelita czczego",
        "en": "~Interior of jejunum",
        "typ": "przekroj",
-       "s": "253, 259",
-       "i": "Otwarta pętla: fałdy okrężne gęste i wysokie (6–8 mm), ustawione jeden przy drugim, śluzówka jak aksamit od kosmków, tkanka limfatyczna tylko w postaci grudek samotnych.",
+       "s": "253–254, 259",
+       "i": "Otwarta pętla: fałdy okrężne gęste i wysokie (6–8 mm), ustawione jeden przy drugim, śluzówka jak aksamit od kosmków. Grudki limfatyczne przeważnie samotne; skupione rzadko, tylko w dolnym odcinku.",
        "x": [
         "p-krete-wnetrze",
         "p-faldy-okrezne"
@@ -1369,7 +1387,7 @@
      "en": "Ileum",
      "typ": "narzad",
      "s": "252–255",
-     "i": "Dolne 3/5 jelita krezkowego, do ujścia w jelito grube w prawym dole biodrowym. Węższe, cieńsze i bledsze, z rzadkimi, niskimi fałdami i grudkami limfatycznymi skupionymi. Pętle leżą głównie po prawej stronie kręgosłupa i w miednicy małej.",
+     "i": "Dolne 3/5 jelita krezkowego, do ujścia w jelito grube w prawym dole biodrowym. Węższe, cieńsze i bledsze, z rzadkimi, niskimi fałdami i grudkami limfatycznymi skupionymi. Pętle leżą głównie po prawej stronie kręgosłupa i w miednicy małej. Na modelu jelito krezkowe jest skrócone do ok. 2 m.",
      "nacz": {
       "t": [
        "t-krezkowa-gorna",
@@ -1381,7 +1399,7 @@
        "z-krezkowa-gorna",
        "z-wrotna"
       ],
-      "tt": "12–20 tętnic (w t. V: 10–18) z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
+      "tt": "Zwykle 12–20 tętnic z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
       "zt": "Towarzyszą tętnicom, zespalają się jeszcze liczniej; do ż. krezkowej górnej → ż. wrotna.",
       "s": "III 264–265; V 380–384, 538"
      },
@@ -1406,7 +1424,7 @@
        "en": "Ileal diverticulum",
        "typ": "odmiana",
        "s": "256–257",
-       "i": "Odmiana (ok. 2% ludzi): pozostałość przewodu pępkowo-jelitowego. Palczasty, zwykle 3–10 cm, na brzegu wolnym jelita krętego, 50–100 cm od zastawki okrężnicy; ścianę ma taką jak jelito. Czasem łączy go z pępkiem powrózek, który grozi zadzierzgnięciem pętli.",
+       "i": "Pozostałość płodowego przewodu pępkowo-jelitowego, obecna u ok. 2% ludzi. Przypomina palec rękawiczki, zwykle 3–10 cm, najczęściej na brzegu wolnym jelita krętego, 50–100 cm od zastawki okrężnicy.",
        "r": "cienkie"
       }
      ],
@@ -1419,7 +1437,7 @@
      "en": "Mesentery",
      "typ": "krezka",
      "s": "255–256",
-     "i": "Dwie blaszki otrzewnej, między którymi biegną naczynia krezkowe górne, węzły i naczynia mleczowe, nerwy i tłuszcz. Przyczep jelitowy jest 20–25 razy dłuższy od nasady, dlatego krezka układa się w fałdy; w środkowej części jest szeroka na 20–25 cm i tam pętle są najbardziej ruchome.",
+     "i": "Dwie blaszki otrzewnej, a między nimi naczynia krezkowe górne i tkanka tłuszczowa. Przyczep jelitowy jest 20–25 razy dłuższy od nasady, dlatego krezka układa się w fałdy; w środkowej części jest szeroka na 20–25 cm i tam pętle są najbardziej ruchome.",
      "nacz": {
       "t": [
        "t-krezkowa-gorna",
@@ -1431,7 +1449,7 @@
        "z-krezkowa-gorna",
        "z-wrotna"
       ],
-      "tt": "12–20 tętnic (w t. V: 10–18) z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
+      "tt": "Zwykle 12–20 tętnic z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
       "zt": "Towarzyszą tętnicom, zespalają się jeszcze liczniej; do ż. krezkowej górnej → ż. wrotna.",
       "s": "III 264–265; V 380–384, 538"
      },
@@ -1452,7 +1470,7 @@
        "la": "margo mesenterialis",
        "en": "~Mesenteric border",
        "typ": "brzeg",
-       "s": "252",
+       "s": "253",
        "i": "Brzeg jelita, wzdłuż którego przyczepia się krezka i wchodzą naczynia.",
        "r": "cienkie"
       },
@@ -1462,7 +1480,7 @@
        "la": "margo liber s. antimesenterialis",
        "en": "~Free border",
        "typ": "brzeg",
-       "s": "252–254",
+       "s": "253–254",
        "i": "Brzeg przeciwległy do przyczepu krezki. Po tej stronie leżą grudki limfatyczne skupione i zwykle odchodzi uchyłek Meckela.",
        "r": "cienkie"
       }
@@ -1475,7 +1493,7 @@
      "en": "~Wall of small intestine",
      "typ": "grupa",
      "s": "257–264",
-     "i": "Trzy warstwy: błona surowicza, błona mięśniowa (cienka podłużna na zewnątrz, grubsza okrężna wewnątrz) i błona śluzowa z tkanką podśluzową. Fałd okrężny to śluzówka z tkanką podśluzową, bez mięśniówki.",
+     "i": "Trzy warstwy: błona surowicza, błona mięśniowa (cienka podłużna na zewnątrz, grubsza okrężna wewnątrz) i błona śluzowa z tkanką podśluzową. Fałd okrężny tworzy cała błona śluzowa z tkanką podśluzową; błona mięśniowa do niego nie wchodzi.",
      "c": [
       {
        "id": "p-jelito-blona-surowicza",
@@ -1485,7 +1503,8 @@
        "typ": "warstwa",
        "s": "257",
        "i": "Otrzewna trzewna z obfitą siecią podsurowiczą naczyń.",
-       "r": "cienkie"
+       "r": "cienkie",
+       "pow": "10"
       },
       {
        "id": "p-jelito-blona-miesniowa",
@@ -1504,7 +1523,8 @@
          "typ": "warstwa",
          "s": "257",
          "i": "Cieńsza, zewnętrzna; jej skurcze skracają pętlę (ruch wahadłowy).",
-         "r": "cienkie"
+         "r": "cienkie",
+         "pow": "10"
         },
         {
          "id": "p-jelito-warstwa-okrezna",
@@ -1514,10 +1534,12 @@
          "typ": "warstwa",
          "s": "257",
          "i": "Grubsza, wewnętrzna; pierścieniowate pęczki zachodzą na siebie dachówkowato i zwężają jelito odcinkami.",
-         "r": "cienkie"
+         "r": "cienkie",
+         "pow": "10"
         }
        ],
-       "r": "cienkie"
+       "r": "cienkie",
+       "pow": "10"
       },
       {
        "id": "p-jelito-tkanka-podsluzowa",
@@ -1525,9 +1547,10 @@
        "la": "tela submucosa",
        "en": "Submucosa of small intestine",
        "typ": "warstwa",
-       "s": "257",
+       "s": "258",
        "i": "Liczne naczynia; wchodzi w fałdy okrężne. Najgrubsza w dwunastnicy, gdzie leżą w niej gruczoły.",
-       "r": "cienkie"
+       "r": "cienkie",
+       "pow": "10"
       },
       {
        "id": "p-jelito-blona-sluzowa",
@@ -1555,8 +1578,9 @@
          "en": "Intestinal villi",
          "typ": "kosmki",
          "s": "246, 259–261",
-         "i": "Wyniosłości śluzówki wysokie na 0,3–1,5 mm, po 10–40 na 1 mm²; razem ok. 5 milionów. W dwunastnicy niskie i listkowate, dalej stożkowate, w krętym rzadsze. W osi każdego biegną naczynie chłonne, tętniczki i włókna mięśniowe; skracając się, kosmek działa jak pompa.",
-         "r": "cienkie"
+         "i": "Wyniosłości śluzówki wysokie na 0,3–1,5 mm, po 10–40 na 1 mm²; razem ok. 5 milionów. W dwunastnicy niskie i listkowate, dalej stożkowate, w jelicie krętym rzadsze. Występują tylko w jelicie cienkim, aż do zastawki okrężnicy.",
+         "r": "cienkie",
+         "pow": "10"
         },
         {
          "id": "p-gruczoly-jelitowe",
@@ -1564,19 +1588,10 @@
          "la": "glandulae intestinales",
          "en": "Intestinal glands of small intestine",
          "typ": "gruczol",
-         "s": "261–262",
-         "i": "Proste, ślepo zakończone cewki między kosmkami; występują w całym jelicie cienkim i grubym.",
-         "r": "cienkie"
-        },
-        {
-         "id": "p-jelito-blaszka-miesniowa",
-         "n": "blaszka mięśniowa błony śluzowej",
-         "la": "lamina muscularis mucosae",
-         "en": "~Muscularis mucosae",
-         "typ": "warstwa",
-         "s": "258–260",
-         "i": "Cienka warstwa mięśni gładkich na granicy z tkanką podśluzową; bierze udział w tworzeniu fałdów okrężnych i oddaje włókna do kosmków.",
-         "r": "cienkie"
+         "s": "263",
+         "i": "Proste, ślepo zakończone cewki, które uchodzą między kosmkami.",
+         "r": "cienkie",
+         "pow": "10"
         },
         {
          "id": "p-grudki-samotne",
@@ -1584,9 +1599,10 @@
          "la": "noduli lymphatici solitarii",
          "en": "~Solitary lymphoid nodules",
          "typ": "grudki",
-         "s": "253–254",
-         "i": "Wielkości ziarna prosa, rozsiane w śluzówce całego jelita. Wytwarzają limfocyty i chronią przed zarazkami.",
-         "r": "cienkie"
+         "s": "254, 261–262",
+         "i": "Drobne grudki wielkości ziarna prosa, rozsiane w błonie śluzowej całego jelita.",
+         "r": "cienkie",
+         "pow": "10"
         },
         {
          "id": "p-grudki-skupione",
@@ -1594,15 +1610,17 @@
          "la": "noduli lymphatici aggregati",
          "en": "Aggregated lymphoid nodules of ileum",
          "typ": "grudki",
-         "s": "253–254",
-         "i": "Pola po 25–50 (do 400) grudek, szerokie na 1–2 cm i długie na 3–4 cm (do 10–12), ułożone wzdłuż osi jelita na brzegu wolnym, naprzeciw przyczepu krezki. Przede wszystkim w jelicie krętym.",
+         "s": "254, 261–262",
+         "i": "Gromady grudek samotnych po 25–50 (do 400). Tworzą wydłużone pola, szerokie na 1–2 cm i długie na 3–4 cm (do 10–12), na brzegu wolnym, naprzeciw przyczepu krezki. Występują przede wszystkim w jelicie krętym.",
          "r": "cienkie"
         }
        ],
-       "r": "cienkie"
+       "r": "cienkie",
+       "pow": "10"
       }
      ],
-     "r": "cienkie"
+     "r": "cienkie",
+     "pow": "10"
     },
     {
      "id": "p-naczynia-mleczowe",
@@ -1611,20 +1629,10 @@
      "en": "~Chyliferous vessels",
      "typ": "chlonne",
      "s": "265",
-     "i": "Naczynia chłonne jelita. Zaczynają się w osi kosmków i zbierają wchłonięte tłuszcze, dlatego ich chłonka – mlecz – jest biaława. Płyną przez 100–200 węzłów krezki do pnia jelitowego.",
+     "i": "Naczynia chłonne jelita; biegną w krezce do pnia jelitowego. Pobierają z kosmków tłuszcze, dlatego ich chłonka – mlecz – jest biaława.",
      "x": [
       "p-kosmki-jelitowe"
      ],
-     "r": "cienkie"
-    },
-    {
-     "id": "p-wezly-krezkowe",
-     "n": "węzły krezkowe",
-     "la": "lymphonodi mesenterici",
-     "en": "~Mesenteric nodes",
-     "typ": "wezly",
-     "s": "265",
-     "i": "100–200 węzłów między blaszkami krezki, na drodze naczyń mleczowych.",
      "r": "cienkie"
     },
     {
@@ -1634,7 +1642,7 @@
      "en": "Intestinal lymphatic trunk",
      "typ": "chlonne",
      "s": "265",
-     "i": "Zbiera mlecz z krezki i na wysokości L2 uchodzi do zbiornika mleczu – początku przewodu piersiowego, którym tłuszcze trafiają do żył, a dopiero potem do płuc i całego ciała.",
+     "i": "Zbiera mlecz z krezki i prowadzi go do zbiornika mleczu, czyli początku przewodu piersiowego.",
      "r": "cienkie"
     }
    ]
@@ -1688,7 +1696,7 @@
      "en": "~Submucosa",
      "typ": "warstwa",
      "s": "15",
-     "i": "Wiotka tkanka łączna z większymi naczyniami i splotem nerwowym; ruchome połączenie śluzówki z mięśniówką. Gruczoły leżą w niej tylko w przełyku i dwunastnicy.",
+     "i": "Wiotka tkanka łączna z większymi naczyniami; ruchome połączenie śluzówki z mięśniówką. Gruczoły leżą w niej tylko w przełyku i dwunastnicy.",
      "nr": 4,
      "r": "zoladek"
     },
@@ -1699,7 +1707,7 @@
      "en": "~Mucosa",
      "typ": "warstwa",
      "s": "13–15",
-     "i": "Nabłonek, blaszka właściwa z gruczołami i blaszka mięśniowa. Do żołądka i przy odbycie nabłonek jest wielowarstwowy płaski (ochrona), w żołądku i jelitach jednowarstwowy walcowaty (wydzielanie i wchłanianie). Tworzy fałdy, a w jelicie cienkim kosmki.",
+     "i": "Warstwa od strony światła: biaława i mocna w przełyku, różowa w żołądku i jelitach. Tworzy fałdy, a w jelicie cienkim także kosmki.",
      "nr": 5,
      "r": "zoladek"
     }

@@ -1,60 +1,13 @@
 [
  {
-  "id": "t-zoladkowa-lewa--gg-przelykowe",
-  "n": "gg. przełykowe t. żołądkowej lewej",
-  "la": "rami oesophagei",
-  "od": "t-zoladkowa-lewa",
-  "s": "V 375",
-  "opis": "2–3 gałązki z kolana t. żołądkowej lewej wstępują przez rozwór przełykowy na dolną część przełyku; zespalają się z gałęziami przełykowymi aorty."
- },
- {
-  "id": "t-zoladkowa-lewa--gg-wpustowe",
-  "n": "gg. wpustowe",
-  "la": "rami cardiaci",
-  "od": "t-zoladkowa-lewa",
-  "s": "V 375",
-  "opis": "Do części wpustowej żołądka, z przodu i z tyłu; zespalają się z gałązkami żołądkowymi t. śledzionowej."
- },
- {
-  "id": "t-zoladkowa-lewa--gg-zoladkowe",
-  "n": "gg. żołądkowe",
-  "la": "rami gastrici",
-  "od": "t-zoladkowa-lewa",
-  "s": "V 375",
-  "opis": "Z części zstępującej na obie ściany żołądka, przednią i tylną; tworzą sieci z innymi tętnicami żołądka."
- },
- {
-  "id": "t-tarczowa-dolna--gg-przelykowe",
-  "n": "gg. przełykowe t. tarczowej dolnej",
-  "la": "rami oesophagei",
-  "od": "t-tarczowa-dolna",
-  "s": "III 166; V 313–314, 360",
-  "opis": "Drobne gałązki do części szyjnej przełyku; zespalają się z górnymi gałęziami przełykowymi aorty."
- },
- {
-  "id": "tt-jelitowe-krotkie",
-  "n": "tt. krótkie (proste) jelita",
-  "la": "aa. breves s. rectae",
-  "od": "tt-jelita-czczego-i-kretego",
-  "s": "V 382; III 264",
-  "opis": "Z wypukłości ostatniej arkady prostopadle do jelita; przy brzegu krezkowym rozdwajają się i obejmują cewę; nie zespalają się ze sobą. Najlepiej pokazać na pętli otwartej jelita czczego i krętego (brzeg krezkowy w pok/zoladek.json: p-brzeg-krezkowy)."
- },
- {
-  "id": "z-przelyk-splot-podsluzowy",
-  "n": "splot żylny podśluzowy przełyku",
-  "la": null,
-  "od": "z-przelykowe",
-  "s": "III 163, 166",
-  "opis": "Rysuje region zoladek jako p-przelyk-sploty-zylne (kol z); w układzie Żyły można go dołożyć jako połączenie ż. żołądkowej lewej z żż. przełykowymi."
- },
- {
   "id": "t-watrobowa-dodatkowa-dolna",
   "n": "t. wątrobowa dodatkowa (dolna)",
   "la": null,
   "od": "t-krezkowa-gorna",
   "s": "III 319; V 377–378",
   "opis": "Od t. krezkowej górnej ku tyłowi od trzustki i dwunastnicy, wstępuje w więzadło wątrobowo-dwunastnicze i kieruje się do płata prawego; zastępuje częściowo lub całkowicie gałąź prawą t. wątrobowej właściwej, często zaopatruje pęcherzyk żółciowy. Odmiana – rysować tylko po wybraniu.",
-  "zakres": "odmiana (zmienność) – poza zakresem wg BRIEF pkt 4, NIE rysować"
+  "zakres": "odmiana (zmienność) – poza zakresem wg BRIEF pkt 4, NIE rysować",
+  "stan": "zamknięte: poza zakresem"
  },
  {
   "id": "t-watrobowa-dodatkowa-gorna",
@@ -63,7 +16,8 @@
   "od": "t-zoladkowa-lewa",
   "s": "III 319; V 377–378",
   "opis": "Od t. żołądkowej lewej, przeważnie przez więzadło wątrobowo-żołądkowe, do płata lewego wątroby; zastępuje całkowicie lub częściowo gałąź lewą t. wątrobowej właściwej. Odmiana – rysować tylko po wybraniu.",
-  "zakres": "odmiana (zmienność) – poza zakresem wg BRIEF pkt 4, NIE rysować"
+  "zakres": "odmiana (zmienność) – poza zakresem wg BRIEF pkt 4, NIE rysować",
+  "stan": "zamknięte: poza zakresem"
  },
  {
   "id": "t-twarzowa--gg-gruczolowe",
@@ -71,7 +25,8 @@
   "la": "rami glandulares",
   "od": "t-twarzowa",
   "s": "V 290",
-  "opis": "3–4 gałązki (częściowo od t. podbródkowej) do ślinianki podszczękowej."
+  "opis": "3–4 gałązki (częściowo od t. podbródkowej) do ślinianki podszczękowej.",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-zebodolowa-dolna--gg-zebowe",
@@ -79,7 +34,8 @@
   "la": "rami dentales",
   "od": "t-zebodolowa-dolna",
   "s": "III 81; V 298",
-  "opis": "Liczne krótkie gałązki wzdłuż kanału żuchwy do zębodołów, dziąseł i przez otwory szczytowe do miazgi każdego korzenia zębów dolnych."
+  "opis": "Liczne krótkie gałązki wzdłuż kanału żuchwy do zębodołów, dziąseł i przez otwory szczytowe do miazgi każdego korzenia zębów dolnych.",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-zebodolowa-gorna-tylna--gg-zebowe",
@@ -87,7 +43,8 @@
   "la": "rami dentales",
   "od": "t-zebodolowa-gorna-tylna",
   "s": "III 81; V 298",
-  "opis": "Kanalikami szczęki do korzeni górnych trzonowców i przedtrzonowców."
+  "opis": "Kanalikami szczęki do korzeni górnych trzonowców i przedtrzonowców.",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "tt-zebodolowe-gorne-przednie--gg-zebowe",
@@ -95,7 +52,8 @@
   "la": "rami dentales",
   "od": "tt-zebodolowe-gorne-przednie",
   "s": "III 81; V 299",
-  "opis": "Do korzeni górnych siekaczy i kłów; zespalają się z tylnymi."
+  "opis": "Do korzeni górnych siekaczy i kłów; zespalają się z tylnymi.",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-watrobowa-wspolna--gg-trzustkowe",
@@ -104,7 +62,8 @@
   "od": "t-watrobowa-wspolna",
   "s": "V 375–376",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Małe gałązki z pnia biegnącego wzdłuż górnego brzegu trzustki.",
-  "dochodzi": "górny brzeg trzustki"
+  "dochodzi": "górny brzeg trzustki",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-trzustkowa-wielka",
@@ -113,7 +72,8 @@
   "od": "t-sledzionowa",
   "s": "V 376, 378",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Blisko początku t. śledzionowej wnika w gruczoł i rozdwaja się: gałązka lewa do ogona, prawa do głowy.",
-  "dochodzi": "tylna powierzchnia i miąższ trzonu trzustki"
+  "dochodzi": "tylna powierzchnia i miąższ trzonu trzustki",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-watrobowa--g-plata-ogoniastego",
@@ -122,7 +82,8 @@
   "od": "t-watrobowa-wlasciwa--g-prawa",
   "s": "V 376; III 319",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Osobne naczynie z gałęzi prawej albo z kąta podziału t. wątrobowej właściwej.",
-  "dochodzi": "płat ogoniasty od strony wnęki"
+  "dochodzi": "płat ogoniasty od strony wnęki",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-pecherzykowa--g-powierzchowna",
@@ -131,7 +92,8 @@
   "od": "t-pecherzykowa",
   "s": "V 376",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Od szyjki pęcherzyka po powierzchni dolnej.",
-  "dochodzi": "wolna (dolna) powierzchnia pęcherzyka"
+  "dochodzi": "wolna (dolna) powierzchnia pęcherzyka",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-pecherzykowa--g-gleboka",
@@ -140,7 +102,8 @@
   "od": "t-pecherzykowa",
   "s": "V 376",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Od szyjki między pęcherzykiem a wątrobą.",
-  "dochodzi": "górna (przytwierdzona) powierzchnia pęcherzyka"
+  "dochodzi": "górna (przytwierdzona) powierzchnia pęcherzyka",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "tt-trzustkowo-dwunastnicze--gg-dwunastnicze",
@@ -149,7 +112,8 @@
   "od": "tt-trzustkowo-dwunastnicze-gorne",
   "s": "V 377; III 264",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Liczne równoległe gałązki z obu łuków (przedniego i tylnego), także z t. dolnej.",
-  "dochodzi": "wklęsły brzeg pętli dwunastnicy"
+  "dochodzi": "wklęsły brzeg pętli dwunastnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "tt-trzustkowo-dwunastnicze--gg-trzustkowe",
@@ -158,7 +122,8 @@
   "od": "tt-trzustkowo-dwunastnicze-gorne",
   "s": "V 377; III 346",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Gałązki z obu łuków tworzą wieniec tętniczy głowy.",
-  "dochodzi": "przednia i tylna powierzchnia głowy trzustki"
+  "dochodzi": "przednia i tylna powierzchnia głowy trzustki",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-zoladkowa-prawa--gg-zoladkowe",
@@ -167,7 +132,8 @@
   "od": "t-zoladkowa-prawa",
   "s": "V 376",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Liczne małe gałęzie z łuku krzywizny mniejszej.",
-  "dochodzi": "obie ściany żołądka przy odźwierniku"
+  "dochodzi": "obie ściany żołądka przy odźwierniku",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-zoladkowo-sieciowa-prawa--gg-zoladkowe",
@@ -176,7 +142,8 @@
   "od": "t-zoladkowo-sieciowa-prawa",
   "s": "V 377",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Gałęzie wstępujące z łuku krzywizny większej.",
-  "dochodzi": "obie ściany żołądka od krzywizny większej"
+  "dochodzi": "obie ściany żołądka od krzywizny większej",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-zoladkowo-sieciowa-prawa--gg-sieciowe",
@@ -185,7 +152,8 @@
   "od": "t-zoladkowo-sieciowa-prawa",
   "s": "V 377",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Gałęzie zstępujące z łuku krzywizny większej.",
-  "dochodzi": "sieć większa"
+  "dochodzi": "sieć większa",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-zoladkowo-sieciowa-lewa--gg-zoladkowe",
@@ -194,7 +162,8 @@
   "od": "t-zoladkowo-sieciowa-lewa",
   "s": "V 379",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Gałęzie wstępujące z łuku krzywizny większej.",
-  "dochodzi": "obie ściany żołądka od krzywizny większej"
+  "dochodzi": "obie ściany żołądka od krzywizny większej",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-zoladkowo-sieciowa-lewa--gg-sieciowe",
@@ -203,7 +172,8 @@
   "od": "t-zoladkowo-sieciowa-lewa",
   "s": "V 379",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Gałęzie zstępujące z łuku krzywizny większej.",
-  "dochodzi": "sieć większa"
+  "dochodzi": "sieć większa",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-sledzionowa--gg-sieciowe",
@@ -212,7 +182,8 @@
   "od": "t-sledzionowa",
   "s": "V 379",
   "opis": "3–5 długich cienkich gałęzi z t. śledzionowej wzdłuż trzustki, ku tyłowi od niej do tylnej ściany sieci większej; zespalają się z t. okrężniczą środkową i tt. żołądkowo-sieciowymi.",
-  "dochodzi": "sieć większa (tylna ściana), okrężnica poprzeczna"
+  "dochodzi": "sieć większa (tylna ściana), okrężnica poprzeczna",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-sledzionowa--gg-sledzionowe",
@@ -221,7 +192,8 @@
   "od": "t-sledzionowa",
   "s": "V 378–379",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). 5–8 gałęzi końcowych przed wnęką.",
-  "dochodzi": "wnęka śledziony"
+  "dochodzi": "wnęka śledziony",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-kretniczo-okreznicza--g-okreznicza",
@@ -230,7 +202,8 @@
   "od": "t-kretniczo-okreznicza",
   "s": "V 383",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Wstępuje wzdłuż okrężnicy wstępującej, łączy się z gałęzią zstępującą t. okrężniczej prawej.",
-  "dochodzi": "początek okrężnicy wstępującej (brzeg przyśrodkowy)"
+  "dochodzi": "początek okrężnicy wstępującej (brzeg przyśrodkowy)",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-kretniczo-okreznicza--g-jelita-kretego",
@@ -239,7 +212,8 @@
   "od": "t-kretniczo-okreznicza",
   "s": "V 383",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). W lewo wzdłuż brzegu krezkowego ostatniej pętli, łączy się z końcem t. krezkowej górnej.",
-  "dochodzi": "brzeg krezkowy końcowego jelita krętego"
+  "dochodzi": "brzeg krezkowy końcowego jelita krętego",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-kretniczo-okreznicza--g-katnicza-przednia",
@@ -248,7 +222,8 @@
   "od": "t-kretniczo-okreznicza",
   "s": "V 383",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Przez kąt krętniczo-okrężniczy na przód.",
-  "dochodzi": "przednia powierzchnia kątnicy"
+  "dochodzi": "przednia powierzchnia kątnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-kretniczo-okreznicza--g-katnicza-tylna",
@@ -257,7 +232,8 @@
   "od": "t-kretniczo-okreznicza",
   "s": "V 383",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Za końcem jelita krętego na tył.",
-  "dochodzi": "tylna powierzchnia kątnicy"
+  "dochodzi": "tylna powierzchnia kątnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-okreznicza-prawa--g-wstepujaca",
@@ -266,7 +242,8 @@
   "od": "t-okreznicza-prawa",
   "s": "V 383",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Rozwidlenie przy jelicie; łuk zespoleniowy z sąsiednią tętnicą.",
-  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy"
+  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-okreznicza-prawa--g-zstepujaca",
@@ -275,7 +252,8 @@
   "od": "t-okreznicza-prawa",
   "s": "V 383",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Rozwidlenie przy jelicie; łuk zespoleniowy z sąsiednią tętnicą.",
-  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy"
+  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-okreznicza-lewa--g-wstepujaca",
@@ -284,7 +262,8 @@
   "od": "t-okreznicza-lewa",
   "s": "V 388",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Rozwidlenie przy jelicie; łuk zespoleniowy z sąsiednią tętnicą.",
-  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy"
+  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-okreznicza-lewa--g-zstepujaca",
@@ -293,7 +272,8 @@
   "od": "t-okreznicza-lewa",
   "s": "V 388",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Rozwidlenie przy jelicie; łuk zespoleniowy z sąsiednią tętnicą.",
-  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy"
+  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-okreznicza-srodkowa--g-prawa",
@@ -302,7 +282,8 @@
   "od": "t-okreznicza-srodkowa",
   "s": "V 382",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Rozwidlenie przy jelicie; łuk zespoleniowy z sąsiednią tętnicą.",
-  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy"
+  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-okreznicza-srodkowa--g-lewa",
@@ -311,7 +292,8 @@
   "od": "t-okreznicza-srodkowa",
   "s": "V 382",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Rozwidlenie przy jelicie; łuk zespoleniowy z sąsiednią tętnicą.",
-  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy"
+  "dochodzi": "brzeg krezkowy odpowiedniego odcinka okrężnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-krzyzowa-posrodkowa--gg-odbytnicze",
@@ -320,7 +302,8 @@
   "od": "t-krzyzowa-posrodkowa",
   "s": "V 390; III 296",
   "opis": "Drobne gałązki trzewne od tętnicy przed kością krzyżową.",
-  "dochodzi": "tylna ściana odbytnicy"
+  "dochodzi": "tylna ściana odbytnicy",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "t-przeponowa-dolna--gg-przelykowe",
@@ -329,7 +312,8 @@
   "od": "t-przeponowa-dolna",
   "s": "III 166",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Tylko strona lewa.",
-  "dochodzi": "część brzuszna przełyku"
+  "dochodzi": "część brzuszna przełyku",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "z-pecherzykowe-glebokie",
@@ -338,7 +322,8 @@
   "od": "z-pecherzykowa",
   "s": "V 541–542",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). 12–15 drobnych żył prosto do miąższu wątroby; z górnej powierzchni wprost do dołu pęcherzyka.",
-  "dochodzi": "obie powierzchnie pęcherzyka → dół pęcherzyka żółciowego"
+  "dochodzi": "obie powierzchnie pęcherzyka → dół pęcherzyka żółciowego",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "z-wrotne-dodatkowe-sieciowe",
@@ -347,7 +332,8 @@
   "od": "z-wrotna",
   "s": "V 542; III 320",
   "opis": "Żyły wrotne dodatkowe: ze ściany żołądka w sieci mniejszej do brzegów wnęki (region watroba: p-w-zyly-wrotne-dodatkowe).",
-  "dochodzi": "brzegi wnęki wątroby"
+  "dochodzi": "brzegi wnęki wątroby",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "z-wrotne-dodatkowe-przeponowe",
@@ -356,7 +342,8 @@
   "od": "z-wrotna",
   "s": "V 542; III 320",
   "opis": "Z przepony przez pole przyrośnięte oraz więzadła sierpowate, wieńcowe i trójkątne do wątroby.",
-  "dochodzi": "powierzchnia przeponowa wątroby"
+  "dochodzi": "powierzchnia przeponowa wątroby",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "z-wrotna--g-plata-czworobocznego",
@@ -365,7 +352,8 @@
   "od": "z-wrotna--g-lewa",
   "s": "V 540; III 319",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Samodzielna odnoga gałęzi lewej, pozostałość ż. pępkowej.",
-  "dochodzi": "płat czworoboczny"
+  "dochodzi": "płat czworoboczny",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "z-zaotrzewnowe-jelit",
@@ -374,7 +362,8 @@
   "od": "z-krezkowa-gorna",
   "s": "V 543",
   "opis": "Zespolenia drobnych żył ściany dwunastnicy oraz okrężnicy wstępującej i zstępującej z żż. nerkowymi i jądrowymi/jajnikowymi.",
-  "dochodzi": "tylna ściana dwunastnicy i okrężnicy wstępującej/zstępującej"
+  "dochodzi": "tylna ściana dwunastnicy i okrężnicy wstępującej/zstępującej",
+  "stan": "jest: pok/naczynia.json"
  },
  {
   "id": "z-zoladkowo-sieciowe--gg-sieciowe",
@@ -383,6 +372,61 @@
   "od": "z-zoladkowo-sieciowa-lewa",
   "s": "V 539",
   "opis": "brak osobnego id w 3D (linia może być częścią rodzica – sprawdzić). Do brzegu wklęsłego łuku żylnego gałązki żołądkowe, do wypukłego sieciowe.",
-  "dochodzi": "sieć większa i ściany żołądka"
+  "dochodzi": "sieć większa i ściany żołądka",
+  "stan": "jest jako 4 pozycje: z-zoladkowo-sieciowa-{lewa,prawa}--gg-{zoladkowe,sieciowe}"
+ },
+ {
+  "id": "t-zoladkowa-lewa--gg-przelykowe",
+  "n": "gg. przełykowe t. żołądkowej lewej",
+  "la": "rami oesophagei",
+  "od": "t-zoladkowa-lewa",
+  "s": "V 375",
+  "opis": "2–3 gałązki z kolana t. żołądkowej lewej wstępują przez rozwór przełykowy na dolną część przełyku; zespalają się z gałęziami przełykowymi aorty.",
+  "stan": "jest: pok/naczynia.json"
+ },
+ {
+  "id": "t-zoladkowa-lewa--gg-wpustowe",
+  "n": "gg. wpustowe",
+  "la": "rami cardiaci",
+  "od": "t-zoladkowa-lewa",
+  "s": "V 375",
+  "opis": "Do części wpustowej żołądka, z przodu i z tyłu; zespalają się z gałązkami żołądkowymi t. śledzionowej.",
+  "stan": "jest: pok/naczynia.json"
+ },
+ {
+  "id": "t-zoladkowa-lewa--gg-zoladkowe",
+  "n": "gg. żołądkowe",
+  "la": "rami gastrici",
+  "od": "t-zoladkowa-lewa",
+  "s": "V 375",
+  "opis": "Z części zstępującej na obie ściany żołądka, przednią i tylną; tworzą sieci z innymi tętnicami żołądka.",
+  "stan": "jest: pok/naczynia.json"
+ },
+ {
+  "id": "t-tarczowa-dolna--gg-przelykowe",
+  "n": "gg. przełykowe t. tarczowej dolnej",
+  "la": "rami oesophagei",
+  "od": "t-tarczowa-dolna",
+  "s": "III 166; V 313–314, 360",
+  "opis": "Drobne gałązki do części szyjnej przełyku; zespalają się z górnymi gałęziami przełykowymi aorty.",
+  "stan": "jest: pok/naczynia.json"
+ },
+ {
+  "id": "tt-jelitowe-krotkie",
+  "n": "tt. krótkie (proste) jelita",
+  "la": "aa. breves s. rectae",
+  "od": "tt-jelita-czczego-i-kretego",
+  "s": "V 382; III 264",
+  "opis": "Z wypukłości ostatniej arkady prostopadle do jelita; przy brzegu krezkowym rozdwajają się i obejmują cewę; nie zespalają się ze sobą. Najlepiej pokazać na pętli otwartej jelita czczego i krętego (brzeg krezkowy w pok/zoladek.json: p-brzeg-krezkowy).",
+  "stan": "jest: pok/naczynia.json"
+ },
+ {
+  "id": "z-przelyk-splot-podsluzowy",
+  "n": "splot żylny podśluzowy przełyku",
+  "la": null,
+  "od": "z-przelykowe",
+  "s": "III 163, 166",
+  "opis": "Rysuje region zoladek jako p-przelyk-sploty-zylne (kol z); w układzie Żyły można go dołożyć jako połączenie ż. żołądkowej lewej z żż. przełykowymi.",
+  "stan": "jest: p-przelyk-sploty-zylne (region zoladek)"
  }
 ]

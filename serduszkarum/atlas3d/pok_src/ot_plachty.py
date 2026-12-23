@@ -9,10 +9,17 @@ def linie():
         for e in json.load(open(f'{T3}/pok/{r}.json'))['e']: D.setdefault(e['i'], []).append((np.array(e['os']).reshape(-1, 3)/20, np.array(e['r'])/50))
     return D
 LN = linie(); lin = lambda i, k=0: LN[i][k][0]
-def mc(F, h, x0, wyg=1.): s = Siatka3(np.array(x0, float), np.array(x0, float)+1, h); s.k = F.shape; v, t = s.pow(F); v, t = bez_okruchow(v, t, .02); return wygladz(v, t, wyg), t
-def z_wok(m, sig=1.1, wyg=1.5, poziom=.5):
+import fast_simplification as _fs
+def mc(F, h, x0, wyg=1., ile=14000):
+    from skimage.measure import marching_cubes as m_c, label as lb
+    v, t, _, _ = m_c(F.astype('f4'), 0., allow_degenerate=False); v = v*h+x0; t = t.astype('i8')
+    if len(t) > ile: v, t = _fs.simplify(v.astype('f4'), t.astype('i4'), 1-ile/len(t)); v = v.astype(float); t = t.astype('i8')
+    v, t = zgrzej(v, t, 1e-4); t = t[::1]
+    if objetosc(v-v.mean(0), t) < 0: t = t[:, ::-1]
+    v, t = bez_okruchow(v, t, .02); return wygladz(v, t, wyg), t
+def z_wok(m, sig=1.1, wyg=1.5, poziom=.5, ile=14000):
     """gładka zamknięta siatka z wokseli"""
-    F = poziom-gf(np.pad(m, 2).astype('f4'), sig); return mc(F, H, S.x0-2*H, wyg)
+    F = poziom-gf(np.pad(m, 2).astype('f4'), sig); return mc(F, H, S.x0-2*H, wyg, ile)
 def obok(v, t, n_, d): return v+normalne(v, t)*d, t
 def m2(f, x, z):
     """wartość mapy [x,z] w punktach"""

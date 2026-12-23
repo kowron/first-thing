@@ -273,6 +273,17 @@ slin = W('p-slinianki', 'gruczoły ślinowe', 'glandulae salivales', 'grupa', '8
   'Widok z boku: trzy ślinianki z przewodami i ujściami; żuchwa szklista.', 'Salivary glands', x=['p-gruczoly-wargowe', 'p-gruczoly-policzkowe', 'p-gruczoly-trzonowe', 'p-gruczoly-jezyka', 'p-gruczoly-podniebienne'],
   nacz=N(['t-skroniowa-powierzchowna', 't-twarzowa', 't-jezykowa', 't-podjezykowa'], ['z-zazuchwowa', 'z-jezykowa', 'z-twarzowa'], 'Przyusznica od t. szyjnej zewnętrznej i skroniowej powierzchownej, podszczękowa od t. twarzowej i językowej, podjęzykowa od t. podjęzykowej.', 'Z przyusznicy do ż. zażuchwowej, z dwóch pozostałych głównie do ż. językowej; ostatecznie do ż. szyjnej wewnętrznej.', 'III 88–93'), c=[przyusz, podsz, podj])
 
+# powierzchnie: wargowa i policzkowa to nazwy zewnętrznej, podniebienna i językowa – wewnętrznej, cztery dalsze – stycznych (s. 52–53) [poprawka rysownika]
+def _szukaj(q, i):
+    if q['id'] == i: return q
+    for c in q.get('c', []):
+        r = _szukaj(c, i)
+        if r: return r
+_pw = _szukaj(zeby, 'p-zb-powierzchnie')
+for _r, _d in (('zewnetrzna', ('wargowa', 'policzkowa')), ('wewnetrzna', ('podniebienna', 'jezykowa')), ('styczne', ('przysrodkowa', 'przednia', 'boczna', 'dalsza'))):
+    _q = _szukaj(_pw, 'p-zb-pow-'+_r); _dz = [_szukaj(_pw, 'p-zb-pow-'+x) for x in _d]; _q['c'] = _dz; _pw['c'] = [c for c in _pw['c'] if c not in _dz]
+_bu = _szukaj(zeby, 'p-zb-budowa-zeba'); _kt = [c for c in _bu['c'] if c['id'] in ('p-zb-korzen-policzkowy-przedni', 'p-zb-korzen-policzkowy-tylny', 'p-zb-korzen-podniebienny', 'p-zb-korzen-przedni', 'p-zb-korzen-tylny')]; _ro = _szukaj(_bu, 'p-zb-rowki-korzenia'); _bu['c'] = [c for c in _bu['c'] if c not in _kt and c is not _ro]; _szukaj(zeby, 'p-zb-trzonowe')['c'] += _kt; _pw['c'].append(_ro)
+_tr, _ma = _szukaj(zeby, 'p-zb-trzonowe'), _szukaj(zeby, 'p-zb-madrosci'); _ma['c'] = [c for c in _tr['c'] if c['id'] in ('p-zb-trzonowy-gorny-3', 'p-zb-trzonowy-dolny-3')]; _tr['c'] = [c for c in _tr['c'] if c not in _ma['c']]
 json.dump({'wezly': [zeby, slin]}, open(T3+'/pok_dane/zeby.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 # braki naczyń (dopisz, nie nadpisuj cudzych)
 B = [{'id': 't-twarzowa--gg-gruczolowe', 'n': 'gg. gruczołowe t. twarzowej', 'la': 'rami glandulares', 'od': 't-twarzowa', 's': 'V 290', 'opis': '3–4 gałązki (częściowo od t. podbródkowej) do ślinianki podszczękowej.'},

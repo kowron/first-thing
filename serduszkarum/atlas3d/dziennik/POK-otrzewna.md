@@ -6,3 +6,10 @@
 - Struktury kobiece (więzadło szerokie, krezki macicy/jajowodu/jajnika, zagłębienia, więzadło wieszadłowe) – postać jest męska, w `gdzie` propozycja modelu pomocniczego „schemat”.
 - 12:42 UTC RYSOWNIK start (brak STOP_NOWYCH). Czytam narzędzia.
 - 12:47 UTC plan: wspólna siatka wokseli jamy brzusznej (pok_src/ot_baza.py → cache/ot/baza.pkl; siatki innych regionów odkodowane z paczek: node cache/ot_dekod.mjs) → płachty (mapy wysokości), torba, przestrzenie, zachyłki, miednica, schematy; składa pok_src/otrzewna.py.
+- 12:49 UTC ot_baza.py, ot_jama.py, ot_plachty.py, ot_sieci.py działają (worek, sieci, torba – obejrzane w podglad/pz/ot1–3.png). Dalej ot_reszta.py (więzadła śledziony, zachyłki, miednica, przednia ściana, schematy), potem otrzewna.py.
+- 12:54 UTC ot_reszta.py działa (cache/ot/reszta.pkl); oglądam bryły: cache/ot/v1.py → podglad/pz/ov*.png; dalej ot_schemat.py i otrzewna.py
+- 12:59 UTC ot_schemat.py gotowe (3 przekroje narząd–otrzewna, krezki pierwotne, warstwy ściany, sieć w przekroju strzałkowym). Teraz otrzewna.py (składanie, sceny).
+- 13:00 UTC otrzewna.py składa całość (107/107 id z miejscem, 109 tys. trójkątów – do odchudzenia ≤ 75), oglądam: bash cache/ot_gal.sh KAT pc noc id-bez-p- …; arkusz cache/gr_ark.py
+- 13:04 UTC obejrzane 4 galerie (podglad/ot1–ot4.jpg), poprawiam: tło bez barwy (tlo → mat), blaszka trzewna jako otoczka w h=1, ukrywanie zbędnych podpisów, limit trójkątów.
+- 13:10 UTC 2. runda poprawek: barwy plat* zamiast przewod (przewod/jama wycina dziury w każdym przekroju!), 76 tys. trójkątów; galeria ot6
+- 13:13 UTC 74,7 tys. trójkątów, 107/107; teraz telefon/tablet/dzień, panel, raport.

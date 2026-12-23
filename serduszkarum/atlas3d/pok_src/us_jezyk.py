@@ -22,7 +22,7 @@ def dodaj(E):
     ob('p-wierzcholek-jezyka', J, lambda v: v[:, 1]+156.5, cel=240, d=.4, widok=[20, 30], sc=dict(mm=75, ukryj=E['U_GORA']+['p-zeby', 'zeby']))
     ob('p-grzbiet-jezyka', J, lambda v: s_(v)-gr_(v)+.5, lambda v: zc(v[:, 1])-v[:, 2], cel=420, d=.4, **G_)
     ob('p-powierzchnia-dolna-jezyka', J, lambda v: v[:, 1]+143, lambda v: v[:, 2]-zc(v[:, 1])+.3, cel=260, d=.35, widok=[60, -30], sc=dict(mm=70, ukryj=E['U_GORA']+E['U_DOL']))
-    brz = np.array([zJ.rzut((M+40, y, zc(y)), (-1, 0, 0))[0] for y in np.arange(-166, -113, 2.)]); R.linia('p-brzeg-boczny-jezyka', 'LP', zJ.linia(np.vstack([[[M, -169.8, 1455]], brz]), 1., .4), .6, l=LU, lt=1, p=3, widok=[60, 18], sc=dict(mm=75, ukryj=E['U_GORA']+E['U_DOL']))
+    brz = np.array([zJ.rzut((M+40, y, zc(y)), (-1, 0, 0))[0] for y in np.arange(-166, -117, 2.)]); R.linia('p-brzeg-boczny-jezyka', 'LP', zJ.linia(np.vstack([[[M, -169.8, 1455]], brz]), 1., .4), .6, l=LU, lt=1, p=3, widok=[60, 18], sc=dict(mm=75, ukryj=E['U_GORA']+E['U_DOL']))
     bg = Pl['bg']; q = np.vstack([(bg*[-1, 1, 1]+[LU, 0, 0])[:0:-1], bg]); R.linia('p-bruzda-graniczna', 'S', zJ.linia(q, .8, .3), .6, lt=1, p=3, **G_); R.linia('p-bruzda-posrodkowa-jezyka', 'S', zJ.linia(Pl['bpo'], 1., .3), .55, lt=1, p=3, **G_); os_ = Pl['oslepy']; no = zJ.naj([os_])[2][0]; R.punkt('p-otwor-slepy', 'S', os_, n=[0, .35, .94], r=2.1, p=3, lt=1, widok=[0, 66], sc=dict(mm=40, ukryj=E['U_GORA'], pokaz=['us-naglosnia']))
     # ——— brodawki i mieszki (naturalna wielkość)
     rng = np.random.default_rng(7); Fi = []; Co = []; Gz = []; Ok = []; Wk = []; Ms = []; oko = Pl['oko']; oko = np.vstack([oko, oko[1:]*[-1, 1, 1]+[LU, 0, 0]]); do = cKDTree(oko); SB = dict(widok=[0, 55], sc=dict(mm=34, ukryj=E['U_GORA'], pokaz=['us-naglosnia']))
@@ -45,14 +45,14 @@ def dodaj(E):
     Wk = [(v[:-2], t[(t < len(v)-2).all(1)]) for v, t in Wk]
     kw = dict(p=4, cel=GOT_, bl=.01)
     B('p-brodawki-nitkowate', 'S', polacz(*Fi), 'plat1', p2=1, **kw, **SB); B('p-brodawki-stozkowate', 'S', polacz(*Co), 'zebina', p2=1, **kw, **SB); B('p-brodawki-grzybowate', 'S', polacz(*Gz), 'miazga', p2=1, **kw, widok=[0, 40], sc=dict(mm=40, ukryj=E['U_GORA']+['p-zeby', 'zeby'])); B('p-brodawki-okolone', 'S', polacz(*Ok), 'warga', p2=1, **kw, widok=[0, 66], sc=dict(mm=38, ukryj=E['U_GORA'], pokaz=['us-naglosnia']))
-    B('p-wal-kolisty', 'S', polacz(*Wk), 'jezyk', p2=1, **kw, widok=[0, 58], sc=dict(mm=30, ukryj=E['U_GORA'], pokaz=['us-naglosnia', 'p-brodawki-okolone']))
+    B('p-wal-kolisty', 'S', polacz(*Wk), 'jezyk', p2=1, lt=0, **kw, widok=[0, 58], sc=dict(mm=30, ukryj=E['U_GORA'], pokaz=['us-naglosnia', 'p-brodawki-okolone']))
     lis = []
     for k in range(6): y = -128.4+k*1.55; a = zJ.rzut((M+40, y, 1457.6-k*.25), (-1, 0, 0))[0]; b = zJ.rzut((M+40, y+.35, 1449.6-k*.3), (-1, 0, 0))[0]; q = zJ.linia([a, (a+b)/2, b], .8, .25); lis.append(tasma(q, zJ.naj(q)[2], [.5, .95, .95, .5], [.5, 1.5, 1.5, .5], 6))
     B('p-brodawki-lisciaste', 'LP', polacz(*lis), 'warga', p2=1, p=3, cel=240, bl=.05, widok=[72, 14], sc=dict(mm=42, ukryj=E['U_GORA']+E['U_DOL']+E['U_BOK'], pokaz=['p-luk-jezykowo-podniebienny']))
     pn = [pr[int(k)] for k in np.linspace(np.searchsorted(Lp, LG+3), len(pr)-6, 8)]
     for i, c in enumerate(pn):
         for x in np.arange(-13.5, 13.6, 3.5):
-            x = x+(i % 2)*1.4+rng.uniform(-.5, .5); q = zJ.rzut((M+x, c[1]+22, c[2]+17), (0, -22, -17)); 
+            x = x+(i % 2)*1.7+rng.uniform(-1., 1.); jz = rng.uniform(-1., 1.); q = zJ.rzut((M+x, c[1]+22+jz*.6, c[2]+17+jz), (0, -22, -17)); 
             if not len(q): continue
             p = q[0]; nn = zJ.naj([p])[2][0]
             if float(s_(p[None])[0]) < float(gr_(p[None])[0])+3 or abs(x) > 15: continue

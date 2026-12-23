@@ -32,7 +32,7 @@ def model():
     """trzonowiec dolny I (w środku) z sąsiadami, przekrój przednio-tylny; zostaje połowa językowa, widok od policzka (ryc. 25, 59)"""
     GO = .45; t0 = time.time(); z = D['dm1']; op = z['op']; dl = -F['dm1'][0][2]-2.2; S = Siatka3([-13.2, -8.4, -dl-4.6], [12.8, .6, 9.2], .16); Q = S.punkty().reshape(-1, 3); P = swiat(z, Q); W = warstwy(S, P, ['dp2', 'dm1', 'dm2']); zm = dict(o=np.array([24., -147, 1452]), R=np.array([[0, -1., 0], [1, 0, 0], [0, 0, 1]])); f, u, nr, X = W['f'], W['u'], W['nr'], W['X']; m, b, h = Q.T; cie = b      # b < 0 zostaje
     # komora i kanały trzonowca
-    dzi = np.maximum(f+2.95, np.maximum(u-3.3, -u-2.6)); PU = gf(dzi.reshape(S.k), 1.2).ravel()+.15; x0, hh, kk, f1 = F['dm1']; O = []; ax = [x0[i]+np.arange(kk[i])*hh for i in range(3)]
+    dzi = np.maximum(f+2.95, np.maximum(u-3.3, -u-2.6)); PU = gf(dzi.reshape(S.k), 2.6).ravel()+.05; x0, hh, kk, f1 = F['dm1']; O = []; ax = [x0[i]+np.arange(kk[i])*hh for i in range(3)]
     for i in range(kk[2]):
         hz = ax[2][i]
         if hz > -3.2 or hz < -dl+.35: continue
@@ -62,7 +62,9 @@ def model():
         g = np.maximum(g, np.abs(m+.2)-12.6); v, t = siatka_(S, g.reshape(S.k), .35 if k in ('kostniwo', 'ozebna', 'szkliwo') else .5, 2); q = v[:, 1] > (-.12 if k != 'miazga' else 9); v[q, 1] = 0; R_[k] = (swiat(zm, v), t); print(k, len(t), flush=True)
     # osobno ząb środkowy: korona/szyjka/korzeń biorą się z całego zęba; włókna na przekroju
     np.savez(T3+'/cache/pok_zb_modelsdf.npz', f=f.reshape(S.k).astype('f4'), u=u.reshape(S.k).astype('f4'), nr=nr.reshape(S.k).astype('i1'), D2=D2[1].reshape(S.k).astype('f4'), x0=S.x0, h=S.h, dl=dl)
-    komora = np.maximum(PU, np.maximum(-u-2.9, cie)); v, t = siatka_(S, np.where(nr == 1, np.maximum(PU, cie), 9).reshape(S.k), .5, 2); v[v[:, 1] > -.12, 1] = 0; R_['jama'] = (swiat(zm, v), t); R_['_'] = dict(kan=[swiat(zm, K) for K in kan], rog=[(swiat(zm, A), swiat(zm, B)) for A, B in rog], z=zm, dl=dl, z0=dict(o=z['o'], R=z['R'])); print('model', round(time.time()-t0, 1), 's', S.k); return R_
+    komora = np.maximum(PU, np.maximum(-u-2.9, cie)); v, t = siatka_(S, np.where(nr == 1, np.maximum(np.maximum(PU, f-.1), cie), 9).reshape(S.k), .5, 2); v[v[:, 1] > -.12, 1] = 0; R_['jama'] = (swiat(zm, v), t)
+    for k, g in (('korona', -u+.02), ('szyjka', np.maximum(u-.05, -u-1.5)), ('korzen', u+1.45), ('wierzcholek', h+dl-2.6)): v, t = siatka_(S, np.maximum(np.maximum(np.where(nr == 1, f-.12, 9), g), cie).reshape(S.k), .4, 2); v[v[:, 1] > -.12, 1] = 0; R_[k] = (swiat(zm, v)+[.16, 0, 0], t)
+    R_['_'] = dict(kan=[swiat(zm, K) for K in kan], rog=[(swiat(zm, A), swiat(zm, B)) for A, B in rog], z=zm, dl=dl, z0=dict(o=z['o'], R=z['R'])); print('model', round(time.time()-t0, 1), 's', S.k); return R_
 def siekacze():
     """siekacze przyśrodkowe lewe rozcięte strzałkowo; zostaje część przyśrodkowa, widok od lewej (ryc. 62)"""
     W = {}

@@ -32,7 +32,7 @@ def przyuszna():
     tr = wielokat(P[:, 1:], [(-125, 1499), (-104, 1501.5), (-84, 1503), (-80, 1488), (-88, 1462), (-99, 1447), (-109, 1450), (-118, 1475)])                     # część powierzchowna: trójkąt podstawą do łuku jarzmowego
     f = gx(tr, sk+3.0, 3.5); f = gx(f, 41-X, 3)
     gl = E(P, (46, -88, 1476), (11, 9.5, 21)); gar = kapsula([(44, -88, 1477), (36, -94, 1478), (29.5, -99, 1478.5)], [7.5, 5.2, 2.6])(P); szy = kapsula([(51, -98, 1455), (48, -103, 1445), (45, -108, 1439)], [6.5, 5, 2.8])(P)
-    f = gmin(gmin(gmin(f, gl, 5), gar, 3), szy, 4); f = f+zrazy(P, .75, .62); f = nie(f, (ko, .7), (mi, .35)); f = np.maximum(f, sk+2.6); sc = Pw(*siatka('Left superior pharyngeal constrictor')) if False else None
+    f = gmin(gmin(gmin(f, gl, 5), gar, 3), szy, 4); zr = zrazy(P, .75, .62); f = f+zr; f = nie(f, (ko, .7), (mi, .35)); f = np.maximum(f, sk+2.8+.8*zr); sc = Pw(*siatka('Left superior pharyngeal constrictor')) if False else None
     v, t = iso(S, f, .9); print('przyuszna cm3', round(objetosc(v, t)/1000, 1), len(t), round(time.time()-t0, 1), 's'); B['przyuszna'] = (v, t); fp = f
     # dodatkowa: kilka zrazików nad przewodem na żwaczu
     # torebka: powierzchnia 1 mm nad gruczołem, przechodzi ku przodowi na żwacz
@@ -44,7 +44,7 @@ def przyuszna():
 def podszczekowa():
     S = Siatka3([1, -170, 1414], [50, -94, 1470], .5); P = S.punkty().reshape(-1, 3); X, Y, Z = P.T; ko = odl_od(S, 'Mandible', 'FJ3201'); my = odl_od(S, 'Left mylohyoid'); in_ = odl_od(S, 'Left hyoglossus', 're:^Left digastric$', 'Left stylohyoid', 'Left genioglossus', 'Left geniohyoid', wz=[modele.skrzydlowy_przysrodkowy('L')[:2]]); sk = _sk_dol(S); B = {}
     baz = odl_od(S, 'Left submandibular gland'); k = np.array([[1, -.18, .30], [.18, 1, .12], [-.30, -.05, 1]]); f = gmin(E(P, (27, -123.5, 1436.5), (11.5, 20, 14.5), k), baz+.5, 4); f = gmin(f, E(P, (31, -110, 1441), (7, 10, 10)), 4)
-    f = f+zrazy(P, .65, .75, 1.); f = nie(f, (ko, .45), (my, .4), (in_, .4)); f = np.maximum(f, sk+3.4)
+    zr = zrazy(P, .65, .75, 1.); f = f+zr; f = nie(f, (ko, .45), (my, .4), (in_, .4)); f = np.maximum(f, sk+3.4+.8*zr)
     mv, mt = wczytaj('Left mylohyoid'); st_ = strona(P, f, mv, mt); fm = np.where((st_ < 0) & (Y < -120.5) & (X < 30), np.maximum(f, 1.), f); v, t = iso(S, fm, .8); print('podszczękowa cm3', round(objetosc(v, t)/1000, 1), len(t)); B['glowna'] = (v, t)
     # wyrostek górny: ponad m. żuchwowo-gnykowym, wokół jego tylnego brzegu, do ślinianki podjęzykowej
     w = kapsula([(25.5, -120.5, 1447), (22.5, -122.5, 1453.5), (19.5, -128, 1455), (17.8, -134, 1453.5), (16.6, -139.5, 1451.5)], [5.2, 4.6, 3.8, 3.0, 1.9])(P)+zrazy(P, .5, .95, 2.); w = nie(w, (ko, .4), (my, .35), (in_, .3)); w = np.where((strona(P, w, mv, mt) > 0) & (Y < -124), np.maximum(w, 1.), w); v, t = iso(S, w, .7, okr=.2); B['wyrostek'] = (v, t); fc = gmin(fm, w, 1.5); fc = nie(fc, (ko, .4), (my, .35), (in_, .3)); v, t = iso(S, fc, .7); print('podszczękowa z wyrostkiem cm3', round(objetosc(v, t)/1000, 1), len(t)); B['podszczekowa'] = (v, t)

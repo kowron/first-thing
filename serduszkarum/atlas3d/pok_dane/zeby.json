@@ -514,28 +514,6 @@
          }
         },
         {
-         "id": "p-zb-trzonowy-gorny-3",
-         "n": "trzeci ząb trzonowy górny (ząb mądrości)",
-         "la": "dens molaris tertius superior",
-         "en": "~Upper third molar",
-         "typ": "zab",
-         "s": "61",
-         "i": "Ząb zwykle zredukowany, najczęściej z trzema guzkami (dwa policzkowe i jeden podniebienny) i korzeniami często zlanymi. Ma tylko jednego antagonistę. Wyrzyna się w 18.–35. roku.",
-         "gdzie": "BRAK W BAZIE – narysować: za 2. trzonowcem górnym, ok. x 19…29, y −136…−127, z 1464–1483; mniejszy od drugiego, korzeń stożkowaty.",
-         "nacz": {
-          "t": [
-           "t-zebodolowa-gorna-tylna"
-          ],
-          "z": [
-           "z-zebodolowe-gorne",
-           "z-splot-skrzydlowy"
-          ],
-          "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
-          "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
-          "s": "III 80–81; V 298"
-         }
-        },
-        {
          "id": "p-zb-trzonowy-dolny-1",
          "n": "pierwszy ząb trzonowy dolny",
          "la": "dens molaris primus inferior",
@@ -580,28 +558,6 @@
          }
         },
         {
-         "id": "p-zb-trzonowy-dolny-3",
-         "n": "trzeci ząb trzonowy dolny (ząb mądrości)",
-         "la": "dens molaris tertius inferior",
-         "en": "~Lower third molar",
-         "typ": "zab",
-         "s": "63",
-         "i": "Mniejszy od drugiego dolnego, ale większy od górnego zęba mądrości; zwykle cztery lub pięć guzków, korzenie często zlane. Mogą obejmować kanał żuchwy, co przy usuwaniu zęba grozi krwotokiem.",
-         "gdzie": "BRAK W BAZIE – narysować: za 2. trzonowcem dolnym, ok. x 23…34, y −131…−114, z 1450–1467, lekko pochylony ku przodowi; w gałęzi/trzonie żuchwy.",
-         "nacz": {
-          "t": [
-           "t-zebodolowa-dolna"
-          ],
-          "z": [
-           "z-zebodolowa-dolna",
-           "z-splot-skrzydlowy"
-          ],
-          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
-          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
-          "s": "III 81; V 298"
-         }
-        },
-        {
          "id": "p-zb-madrosci",
          "n": "zęby mądrości",
          "la": "dentes sapientiae",
@@ -609,7 +565,53 @@
          "typ": "grupa",
          "s": "59, 61, 63",
          "i": "Trzecie zęby trzonowe: ostatnie w łuku, zwykle zredukowane, wyrzynają się z dużym opóźnieniem albo wcale.",
-         "gdzie": "Grupa: oba trzecie trzonowce (górny i dolny) po obu stronach; bez własnej bryły."
+         "gdzie": "Grupa: oba trzecie trzonowce (górny i dolny) po obu stronach; bez własnej bryły.",
+         "c": [
+          {
+           "id": "p-zb-trzonowy-gorny-3",
+           "n": "trzeci ząb trzonowy górny (ząb mądrości)",
+           "la": "dens molaris tertius superior",
+           "en": "~Upper third molar",
+           "typ": "zab",
+           "s": "61",
+           "i": "Ząb zwykle zredukowany, najczęściej z trzema guzkami (dwa policzkowe i jeden podniebienny) i korzeniami często zlanymi. Ma tylko jednego antagonistę. Wyrzyna się w 18.–35. roku.",
+           "gdzie": "BRAK W BAZIE – narysować: za 2. trzonowcem górnym, ok. x 19…29, y −136…−127, z 1464–1483; mniejszy od drugiego, korzeń stożkowaty.",
+           "nacz": {
+            "t": [
+             "t-zebodolowa-gorna-tylna"
+            ],
+            "z": [
+             "z-zebodolowe-gorne",
+             "z-splot-skrzydlowy"
+            ],
+            "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+            "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+            "s": "III 80–81; V 298"
+           }
+          },
+          {
+           "id": "p-zb-trzonowy-dolny-3",
+           "n": "trzeci ząb trzonowy dolny (ząb mądrości)",
+           "la": "dens molaris tertius inferior",
+           "en": "~Lower third molar",
+           "typ": "zab",
+           "s": "63",
+           "i": "Mniejszy od drugiego dolnego, ale większy od górnego zęba mądrości; zwykle cztery lub pięć guzków, korzenie często zlane. Mogą obejmować kanał żuchwy, co przy usuwaniu zęba grozi krwotokiem.",
+           "gdzie": "BRAK W BAZIE – narysować: za 2. trzonowcem dolnym, ok. x 23…34, y −131…−114, z 1450–1467, lekko pochylony ku przodowi; w gałęzi/trzonie żuchwy.",
+           "nacz": {
+            "t": [
+             "t-zebodolowa-dolna"
+            ],
+            "z": [
+             "z-zebodolowa-dolna",
+             "z-splot-skrzydlowy"
+            ],
+            "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+            "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+            "s": "III 81; V 298"
+           }
+          }
+         ]
         },
         {
          "id": "p-zb-guzek-carabellego",
@@ -679,6 +681,51 @@
          "s": "63",
          "i": "Mały dołek przy przednim brzegu korony, na końcu podłużnego ramienia bruzdy trzonowców dolnych.",
          "gdzie": "Punkt na powierzchni żucia tuż za przednią krawędzią p-zb-trzonowy-dolny-1."
+        },
+        {
+         "id": "p-zb-korzen-policzkowy-przedni",
+         "n": "korzeń policzkowy przedni",
+         "en": "~Mesiobuccal root",
+         "typ": "czesc",
+         "s": "60–61",
+         "i": "Jeden z trzech korzeni trzonowców górnych, spłaszczony od przodu do tyłu i wyżłobiony; silniejszy od policzkowego tylnego. Jego kanał bardzo często jest rozdwojony.",
+         "gdzie": "p-zb-trzonowy-gorny-1: korzeń od strony policzka, z przodu."
+        },
+        {
+         "id": "p-zb-korzen-policzkowy-tylny",
+         "n": "korzeń policzkowy tylny",
+         "en": "~Distobuccal root",
+         "typ": "czesc",
+         "s": "60–61",
+         "i": "Słabszy z dwóch policzkowych korzeni trzonowców górnych; bywa zrośnięty z podniebiennym.",
+         "gdzie": "p-zb-trzonowy-gorny-1: od policzka, z tyłu."
+        },
+        {
+         "id": "p-zb-korzen-podniebienny",
+         "n": "korzeń podniebienny",
+         "en": "~Palatal root",
+         "typ": "czesc",
+         "s": "58, 60",
+         "i": "Najsilniejszy i najbardziej okrągły korzeń trzonowców górnych, po stronie podniebienia, z podłużnym rowkiem; ma go też rozdwojony pierwszy przedtrzonowiec górny.",
+         "gdzie": "p-zb-trzonowy-gorny-1: od strony podniebienia."
+        },
+        {
+         "id": "p-zb-korzen-przedni",
+         "n": "korzeń przedni (trzonowca dolnego)",
+         "en": "~Mesial root",
+         "typ": "czesc",
+         "s": "62–63",
+         "i": "Spłaszczony od przodu do tyłu i wyżłobiony korzeń trzonowców dolnych; u starszych w pierwszym trzonowcu ma zwykle dwa kanały.",
+         "gdzie": "p-zb-trzonowy-dolny-1: korzeń mezjalny."
+        },
+        {
+         "id": "p-zb-korzen-tylny",
+         "n": "korzeń tylny (trzonowca dolnego)",
+         "en": "~Distal root",
+         "typ": "czesc",
+         "s": "62–63",
+         "i": "Słabszy od przedniego, silniej i równomierniej pochylony ku tyłowi; ma jeden kanał.",
+         "gdzie": "p-zb-trzonowy-dolny-1: korzeń dystalny."
         }
        ]
       }
@@ -1128,60 +1175,6 @@
         "zt": "Jedna lub kilka żył wychodzi tą samą drogą i uchodzi do splotu skrzydłowego.",
         "s": "III 51, 80–81"
        }
-      },
-      {
-       "id": "p-zb-korzen-policzkowy-przedni",
-       "n": "korzeń policzkowy przedni",
-       "en": "~Mesiobuccal root",
-       "typ": "czesc",
-       "s": "60–61",
-       "i": "Jeden z trzech korzeni trzonowców górnych, spłaszczony od przodu do tyłu i wyżłobiony; silniejszy od policzkowego tylnego. Jego kanał bardzo często jest rozdwojony.",
-       "gdzie": "p-zb-trzonowy-gorny-1: korzeń od strony policzka, z przodu."
-      },
-      {
-       "id": "p-zb-korzen-policzkowy-tylny",
-       "n": "korzeń policzkowy tylny",
-       "en": "~Distobuccal root",
-       "typ": "czesc",
-       "s": "60–61",
-       "i": "Słabszy z dwóch policzkowych korzeni trzonowców górnych; bywa zrośnięty z podniebiennym.",
-       "gdzie": "p-zb-trzonowy-gorny-1: od policzka, z tyłu."
-      },
-      {
-       "id": "p-zb-korzen-podniebienny",
-       "n": "korzeń podniebienny",
-       "en": "~Palatal root",
-       "typ": "czesc",
-       "s": "58, 60",
-       "i": "Najsilniejszy i najbardziej okrągły korzeń trzonowców górnych, po stronie podniebienia, z podłużnym rowkiem; ma go też rozdwojony pierwszy przedtrzonowiec górny.",
-       "gdzie": "p-zb-trzonowy-gorny-1: od strony podniebienia."
-      },
-      {
-       "id": "p-zb-korzen-przedni",
-       "n": "korzeń przedni (trzonowca dolnego)",
-       "en": "~Mesial root",
-       "typ": "czesc",
-       "s": "62–63",
-       "i": "Spłaszczony od przodu do tyłu i wyżłobiony korzeń trzonowców dolnych; u starszych w pierwszym trzonowcu ma zwykle dwa kanały.",
-       "gdzie": "p-zb-trzonowy-dolny-1: korzeń mezjalny."
-      },
-      {
-       "id": "p-zb-korzen-tylny",
-       "n": "korzeń tylny (trzonowca dolnego)",
-       "en": "~Distal root",
-       "typ": "czesc",
-       "s": "62–63",
-       "i": "Słabszy od przedniego, silniej i równomierniej pochylony ku tyłowi; ma jeden kanał.",
-       "gdzie": "p-zb-trzonowy-dolny-1: korzeń dystalny."
-      },
-      {
-       "id": "p-zb-rowki-korzenia",
-       "n": "rowki podłużne korzenia",
-       "en": "~Longitudinal grooves of root",
-       "typ": "bruzda",
-       "s": "54, 58",
-       "i": "Płytsze lub głębsze rowki na powierzchniach stycznych korzeni; w pierwszym przedtrzonowcu górnym mogą rozszczepić korzeń na dwa.",
-       "gdzie": "Linie na powierzchniach stycznych korzeni siekaczy, kłów i przedtrzonowców."
       }
      ]
     },
@@ -1225,27 +1218,29 @@
        "gdzie": "Zewnętrzna strona całego łuku.",
        "alias": [
         "facies vestibularis"
+       ],
+       "c": [
+        {
+         "id": "p-zb-pow-wargowa",
+         "n": "powierzchnia wargowa",
+         "la": "facies labialis",
+         "en": "Labial surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Zewnętrzna powierzchnia siekaczy i kłów, zwrócona do warg.",
+         "gdzie": "Przód koron zębów 1–3."
+        },
+        {
+         "id": "p-zb-pow-policzkowa",
+         "n": "powierzchnia policzkowa",
+         "la": "facies buccalis",
+         "en": "Buccal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Zewnętrzna powierzchnia przedtrzonowców i trzonowców, zwrócona do policzka.",
+         "gdzie": "Bok koron zębów 4–8 od zewnątrz."
+        }
        ]
-      },
-      {
-       "id": "p-zb-pow-wargowa",
-       "n": "powierzchnia wargowa",
-       "la": "facies labialis",
-       "en": "Labial surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Zewnętrzna powierzchnia siekaczy i kłów, zwrócona do warg.",
-       "gdzie": "Przód koron zębów 1–3."
-      },
-      {
-       "id": "p-zb-pow-policzkowa",
-       "n": "powierzchnia policzkowa",
-       "la": "facies buccalis",
-       "en": "Buccal surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Zewnętrzna powierzchnia przedtrzonowców i trzonowców, zwrócona do policzka.",
-       "gdzie": "Bok koron zębów 4–8 od zewnątrz."
       },
       {
        "id": "p-zb-pow-wewnetrzna",
@@ -1258,27 +1253,29 @@
        "gdzie": "Wewnętrzna strona obu łuków.",
        "alias": [
         "facies oralis"
+       ],
+       "c": [
+        {
+         "id": "p-zb-pow-podniebienna",
+         "n": "powierzchnia podniebienna",
+         "la": "facies palatina",
+         "en": "Palatal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Wewnętrzna powierzchnia zębów górnych, zwrócona do podniebienia.",
+         "gdzie": "Łuk górny od środka (widok od dołu i od tyłu)."
+        },
+        {
+         "id": "p-zb-pow-jezykowa",
+         "n": "powierzchnia językowa",
+         "la": "facies lingualis",
+         "en": "Lingual surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Wewnętrzna powierzchnia zębów dolnych, zwrócona do języka.",
+         "gdzie": "Łuk dolny od środka."
+        }
        ]
-      },
-      {
-       "id": "p-zb-pow-podniebienna",
-       "n": "powierzchnia podniebienna",
-       "la": "facies palatina",
-       "en": "Palatal surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Wewnętrzna powierzchnia zębów górnych, zwrócona do podniebienia.",
-       "gdzie": "Łuk górny od środka (widok od dołu i od tyłu)."
-      },
-      {
-       "id": "p-zb-pow-jezykowa",
-       "n": "powierzchnia językowa",
-       "la": "facies lingualis",
-       "en": "Lingual surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Wewnętrzna powierzchnia zębów dolnych, zwrócona do języka.",
-       "gdzie": "Łuk dolny od środka."
       },
       {
        "id": "p-zb-pow-styczne",
@@ -1288,50 +1285,52 @@
        "typ": "powierzchnia",
        "s": "52–53",
        "i": "Dwie powierzchnie zwrócone do sąsiednich zębów; przy żuciu ścierają się w pólka tarcia.",
-       "gdzie": "Boki koron między sąsiadami; pokazać z rozsuniętym zębem."
-      },
-      {
-       "id": "p-zb-pow-przysrodkowa",
-       "n": "powierzchnia przyśrodkowa",
-       "la": "facies medialis",
-       "en": "Mesial surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Powierzchnia styczna siekaczy i kłów zwrócona ku linii pośrodkowej łuku.",
-       "gdzie": "Siekacze i kły: bok ku linii pośrodkowej."
-      },
-      {
-       "id": "p-zb-pow-przednia",
-       "n": "powierzchnia przednia",
-       "la": "facies anterior",
-       "en": "Mesial surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Powierzchnia styczna przedtrzonowców i trzonowców zwrócona ku przodowi łuku.",
-       "gdzie": "Przedtrzonowce i trzonowce: przód korony."
-      },
-      {
-       "id": "p-zb-pow-boczna",
-       "n": "powierzchnia boczna",
-       "la": "facies lateralis",
-       "en": "Distal surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Powierzchnia styczna siekaczy i kłów zwrócona ku końcowi łuku.",
-       "gdzie": "Siekacze i kły: bok od linii pośrodkowej."
-      },
-      {
-       "id": "p-zb-pow-dalsza",
-       "n": "powierzchnia dalsza",
-       "la": "facies distalis",
-       "en": "Distal surface of tooth",
-       "typ": "powierzchnia",
-       "s": "52–53",
-       "i": "Powierzchnia styczna przedtrzonowców i trzonowców zwrócona ku końcowi łuku, zwana też tylną.",
-       "gdzie": "Przedtrzonowce i trzonowce: tył korony.",
-       "alias": [
-        "powierzchnia tylna",
-        "facies posterior"
+       "gdzie": "Boki koron między sąsiadami; pokazać z rozsuniętym zębem.",
+       "c": [
+        {
+         "id": "p-zb-pow-przysrodkowa",
+         "n": "powierzchnia przyśrodkowa",
+         "la": "facies medialis",
+         "en": "Mesial surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna siekaczy i kłów zwrócona ku linii pośrodkowej łuku.",
+         "gdzie": "Siekacze i kły: bok ku linii pośrodkowej."
+        },
+        {
+         "id": "p-zb-pow-przednia",
+         "n": "powierzchnia przednia",
+         "la": "facies anterior",
+         "en": "Mesial surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna przedtrzonowców i trzonowców zwrócona ku przodowi łuku.",
+         "gdzie": "Przedtrzonowce i trzonowce: przód korony."
+        },
+        {
+         "id": "p-zb-pow-boczna",
+         "n": "powierzchnia boczna",
+         "la": "facies lateralis",
+         "en": "Distal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna siekaczy i kłów zwrócona ku końcowi łuku.",
+         "gdzie": "Siekacze i kły: bok od linii pośrodkowej."
+        },
+        {
+         "id": "p-zb-pow-dalsza",
+         "n": "powierzchnia dalsza",
+         "la": "facies distalis",
+         "en": "Distal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna przedtrzonowców i trzonowców zwrócona ku końcowi łuku, zwana też tylną.",
+         "gdzie": "Przedtrzonowce i trzonowce: tył korony.",
+         "alias": [
+          "powierzchnia tylna",
+          "facies posterior"
+         ]
+        }
        ]
       },
       {
@@ -1370,6 +1369,15 @@
        "s": "54",
        "i": "Krawędź sieczna (wierzchołek kła) przechodzi w powierzchnię styczną przyśrodkową pod kątem ostrzejszym, a w boczną łukiem.",
        "gdzie": "Dwa kąty korony siekacza górnego przyśrodkowego od strony wargowej (ryc. 41)."
+      },
+      {
+       "id": "p-zb-rowki-korzenia",
+       "n": "rowki podłużne korzenia",
+       "en": "~Longitudinal grooves of root",
+       "typ": "bruzda",
+       "s": "54, 58",
+       "i": "Płytsze lub głębsze rowki na powierzchniach stycznych korzeni; w pierwszym przedtrzonowcu górnym mogą rozszczepić korzeń na dwa.",
+       "gdzie": "Linie na powierzchniach stycznych korzeni siekaczy, kłów i przedtrzonowców."
       }
      ]
     },

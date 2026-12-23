@@ -11,6 +11,7 @@ def pole(h=1.25):
 def krzywizny(v, t):
     """linie krzywizn na siatce: (mniejsza od wpustu do odźwiernika, większa od wcięcia wpustowego przez dno do odźwiernika)"""
     n = normalne(v, t); f = gladkie(n@W, t, 10); L = sorted(izolinie(v, t, f, 60), key=lambda x: -len(x[0])); P = L[0][0]; P = rowno(np.vstack([P, P[:1]]), 1.5)[:-1]; a = int(np.argmin(np.linalg.norm(P-WPU, axis=1))); b = int(np.argmin(np.linalg.norm(P-PYL, axis=1))); P = np.roll(P, -a, 0); b = (b-a) % len(P); A, B = P[:b+1], np.vstack([P[b:], P[:1]])[::-1]; A, B = (A, B) if len(A) < len(B) else (B, A); gl = lambda Q: np.vstack([Q[:1], g1(Q, 3, axis=0, mode='nearest')[1:-1], Q[-1:]]); return rowno(gl(A), 2.), rowno(gl(B), 2.)
+KAT_ = (4., 6.5, 18.)      # wcięcie kątowe: odsunięcie środka klina, półszerokość, głębokość [mm]
 DW_ = norma(np.array([.24, -.40, -.88]))         # kierunek przełyku przy wpuście (ku żołądkowi)
 LEWO = norma(np.cross(DW_, W)) if np.cross(DW_, W)[0] > 0 else -norma(np.cross(DW_, W))      # w płaszczyźnie żołądka, w lewo od przełyku
 def zoladek(h=1.25, otw=False):
@@ -21,11 +22,11 @@ def zoladek(h=1.25, otw=False):
     # wcięcie wpustowe: po lewej stronie wpustu, między przełykiem a dnem
     kw = WPU+LEWO*14.-DW_*9.; D = smax(D, -elips(X, kw, (4.4, 26., 11.), np.stack([LEWO, W, DW_])), 6.)
     # wcięcie kątowe: na krzywiźnie mniejszej, ku odźwiernikowi; klin wzdłuż W
-    k = p(.655); nk = nn(k); D = smax(D, -elips(X, k+nk*5.5, (7.5, 21., 13.), rama(nk, np.cross(W, nk))), 7.)
+    k = p(.555); nk = norma(np.array([-.62, .25, .62])); nk = norma(nk-W*(nk@W)); D = smax(D, -elips(X, k+nk*KAT_[0], (KAT_[1], 26., KAT_[2]), rama(nk, np.cross(W, nk))), 6.)
     # rowek odźwiernika i koniec żołądka
     T_ = norma(np.array([-.68, .68, .10])); a = (X-PYL)@T_; r = np.linalg.norm(X-PYL-a[..., None]*T_, axis=-1); from nar_g import kapsula
     D = gmin(D, kapsula([(-8.5, -163.5, 1064.8), (-16., -155.5, 1066.2), PYL, PYL+np.array([-.66, .74, .02])*20], [10.5, 9.4, 8.9, 9.2], 2.)(X), 3.); D = np.where(r < 24, D+1.3*np.exp(-(a+1.)**2/7.)*np.clip((24-r)/8, 0, 1), D); ciecie = np.maximum(np.where(r < 22, a-1.2, -9.), cW); D = D if otw else np.maximum(D, ciecie);
-    return S, gf(D, .7/h), dict(kat=k-nk*3.2, nkat=nk, wciecie=WPU+LEWO*13.5+DW_*2.5, T_pyl=T_, M=M, G=G, ciecie=ciecie)
+    return S, gf(D, .7/h), dict(kat=k-nk*(KAT_[2]-KAT_[0]-1.5), nkat=nk, wciecie=WPU+LEWO*13.5+DW_*2.5, T_pyl=T_, M=M, G=G, ciecie=ciecie)
 def dopasuj(P, v, n, od=.35):
     """przenosi linię na powierzchnię (najbliższy punkt) i lekko nad nią"""
     for _ in range(2): j = cKDTree(v).query(P, k=5)[1]; P = v[j].mean(1); P = np.vstack([P[:1], g1(P, 1.6, axis=0, mode='nearest')[1:-1], P[-1:]])
@@ -37,13 +38,13 @@ def wszystko():
     B = D < -.3; X = S.punkty(); k = np.argwhere(B); k0 = tuple(k[np.argmin(np.linalg.norm(k*S.h+S.x0-PYL+I['T_pyl']*3, axis=1))]); g, _ = MCP_Geometric(np.where(B, 1., -1)).find_costs([k0]); g = np.where(np.isfinite(g), g*S.h, np.nan); ok = np.isfinite(g); from scipy.ndimage import distance_transform_edt as edt; ix = edt(~ok, return_distances=False, return_indices=True); g = gf(g[tuple(ix)], 1.2); Z['g'] = g.astype('f4'); gv = probka(S, g, v)
     dM, dG = cKDTree(I['M']).query(v)[0], cKDTree(I['G']).query(v)[0]; q = dM/(dM+dG+1e-6); f = gladkie(n@W, t, 8); Z.update(gv=gv, qv=q, fv=f)
     # ——— części
-    kat = I['kat']; j = int(np.argmin(np.linalg.norm(I['G']-kat, axis=1)+9e3*(I['G'][:, 2] > 1075))); Gk = I['G'][j]; Z['Gk'] = Gk; os_ = norma(Gk-kat); nk = norma(np.cross(W, os_)); nk = nk if nk@(PYL-kat) > 0 else -nk; F_od = (v-kat)@nk      # > 0: część odźwiernikowa
+    kat = I['kat']; j = int(.765*(len(I['G'])-1)); Gk = I['G'][j]; Z['Gk'] = Gk; os_ = norma(Gk-kat); nk = norma(np.cross(W, os_)); nk = nk if nk@(PYL-kat) > 0 else -nk; F_od = (v-kat)@nk      # > 0: część odźwiernikowa
     up = norma(np.array([0, 0, 1.])-W*W[2]); F_dno = (v-I['wciecie'])@up-1.; rw = np.linalg.norm(v-WPU-DW_*4, axis=1); F_wp = np.minimum(25-rw, -F_dno+2); F_wp = np.minimum(25-rw, 6-F_dno*.8)
     F_an = np.minimum(np.where(gv < 60, 34-gv, -1), 9)
     m = lambda *a: np.minimum.reduce(a); L = {}
     L['p-zoladek-sciana-przednia'] = (f-.02, [4, 26]); L['p-zoladek-sciana-tylna'] = (-f-.02, [184, -18])
-    F_od = np.minimum(F_od, 96-gv); L['p-zoladek-czesc-odzwiernikowa'] = (F_od, [-6, 14]); L['p-zoladek-czesc-zstepujaca'] = (-F_od, [12, 16]); L['p-dno-zoladka'] = (m(F_dno, rw-13, (v-WPU)@LEWO-8), [14, 22]); L['p-zoladek-czesc-wpustowa'] = (F_wp, [-20, 12])
-    Gc = I['G'][max(0, j-10)]; kol = 30-np.linalg.norm(np.cross(v-Gc, np.broadcast_to(W, v.shape)), axis=1); L['p-kolano-zoladka'] = (m(kol, q*100-38), [8, 10]); L['p-trzon-zoladka'] = (m(-F_od, -F_dno, rw-25), [12, 16]); L['p-jama-odzwiernika'] = (F_an, [-20, 14])
+    F_od = np.minimum(F_od, 100-gv); Z['F_od'] = F_od; L['p-zoladek-czesc-odzwiernikowa'] = (F_od, [-6, 14]); L['p-zoladek-czesc-zstepujaca'] = (-F_od, [12, 16]); L['p-dno-zoladka'] = (m(F_dno, rw-13, (v-WPU)@LEWO-8), [14, 22]); L['p-zoladek-czesc-wpustowa'] = (F_wp, [-20, 12])
+    Gc = I['G'][max(0, j-3)]; kol = 27-np.linalg.norm(np.cross(v-Gc, np.broadcast_to(W, v.shape)), axis=1); L['p-kolano-zoladka'] = (m(kol, q*100-38), [8, 10]); L['p-trzon-zoladka'] = (m(-F_od, -F_dno, rw-25), [12, 16]); L['p-jama-odzwiernika'] = (F_an, [-20, 14])
     # ——— pola styczne (sąsiedzi z bazy)
     def od(*x):
         V_ = []
@@ -60,10 +61,10 @@ def wszystko():
     up_ = (v@up); ft = -f; war = dict(t=dd['t'], n=dn+3, s=dd['s']+1+np.maximum(0, .66-q)*60+np.maximum(0, v[:, 2]-1128)*.8, o=dd['o']+2, p=dd['p']+3); 
     pola = np.stack([war[k_] for k_ in 'tnsop'], 1); naj = np.sort(pola, 1); 
     for i, k_ in (('p-pole-trzustkowe', 't'), ('p-pole-nerkowe', 'n'), ('p-pole-sledzionowe', 's'), ('p-pole-okreznicze', 'o')):
-        inne = np.min(np.stack([war[z_] for z_ in 'tnsop' if z_ != k_], 1), 1); L[i] = (gladkie(m(inne-war[k_], 24-war[k_], ft*30-3), t, 6), [184, -18] if k_ != 's' else [120, 5])
+        inne = np.min(np.stack([war[z_] for z_ in 'tnsop' if z_ != k_], 1), 1); L[i] = (gladkie(m(inne-war[k_], 24-war[k_], ft*30-3), t, 14), [184, -18] if k_ != 's' else [120, 5])
     # ściana przednia: wątroba od krzywizny mniejszej; pole wolne – trójkąt między brzegiem wątroby a lewym łukiem żebrowym
     luk = np.interp(v[:, 0], [-20, 0, 20, 45, 70, 95], [1112, 1112, 1096, 1072, 1048, 1020]); zeb = v[:, 2]-luk; wat = gladkie((0.56-q)*70+np.clip(20-dd['w'], -6, 6)+np.clip((58-gv)*1.3, 0, 45), t, 8); Fw = m(wat, f*40-1.5); Fwol = m(-wat-1., f*40-1.5, 34-zeb-.6*np.maximum(v[:, 0]-40, 0)*.9); Fp = m(-wat-1., f*40-1.5, -(34-zeb-.6*np.maximum(v[:, 0]-40, 0)*.9)-1)
-    L['p-pole-watrobowe'] = (gladkie(Fw, t, 5), [-6, 24]); L['p-pole-wolne'] = (gladkie(Fwol, t, 5), [8, 14]); L['p-pole-przeponowe'] = (gladkie(Fp, t, 5), [24, 26])
+    L['p-pole-watrobowe'] = (gladkie(Fw, t, 12), [-6, 24]); L['p-pole-wolne'] = (gladkie(Fwol, t, 12), [8, 14]); L['p-pole-przeponowe'] = (gladkie(Fp, t, 12), [24, 26]); L['p-przestrzen-traubego'] = (gladkie(m(-wat-1., f*40-1.5, (1117-v[:, 2])*.8), t, 12), [12, 14])
     # siodło dna: trójkąt na ścianie tylnej między wpustem a dnem
     rs = v-(WPU+LEWO*17-DW_*5); ls, us = rs@LEWO, rs@(-DW_); L['p-siodlo-dna'] = (gladkie(m(us+7, 13-ls-.55*us, ls+9-.35*us, ft*30-1), t, 3), [175, 5]); Z['laty'] = L
     # obszary gruczołów – na śluzówce (model otwarty); tu tylko funkcje
@@ -72,8 +73,9 @@ def wszystko():
     LN = {}; LN['p-krzywizna-mniejsza'] = (M[2:-1], .95, [-28, 34]); LN['p-krzywizna-wieksza'] = (G_[int(np.argmin(np.linalg.norm(G_[:40]-I['wciecie'], axis=1)))+1:-1], .95, [28, 8])
     gw = lambda P: (lambda Q: np.vstack([Q, Q[:1]]))(g1(rowno(P, 1.5)[:-1], 2.5, axis=0, mode='wrap'))
     pier = lambda c, T_, od_: gw(min((P for P, z_ in izolinie(v+n*od_, t, (v-c)@T_, 20) if z_ or np.linalg.norm(P[0]-P[-1]) < 4), key=lambda P: np.linalg.norm(rowno(P, 1.5).mean(0)-c)))
-    LN['p-wpust'] = (pier(WPU+DW_*1.0, DW_, .4), .8, [-12, 14]); LN['p-odzwiernik'] = (pier(PYL-I['T_pyl']*1.2, I['T_pyl'], .6), .8, [-30, 14]); q3 = [P for P, z_ in izolinie(v+n*.4, t, np.where(gv < 70, gv-35, 9.), 40)]; LN['p-bruzda-posrednia'] = (gw(max(q3, key=len)), .9, [-20, 14]); Z['linie'] = LN
-    up_t = v[np.argmax(v[:, 2])]; dn_t = v[np.argmin(v[:, 2])]; Z['punkty'] = {'p-wciecie-katowe': (dopasuj(np.array([kat]*3), v, n, .5)[1], I['nkat'], 5., [-28, 30]), 'p-wciecie-wpustowe': (dopasuj(np.array([I['wciecie']]*3), v, n, .5)[1], -DW_, 4., [-5, 40]), 'p-biegun-gorny': (up_t+[0, 0, .5], [0, 0, 1], 5., [14, 30]), 'p-biegun-dolny': (dn_t-[0, 0, .5], [0, 0, -1], 5., [8, -12])}
+    LN['p-wpust'] = (pier(WPU+DW_*1.0, DW_, .4), .8, [-12, 14]); LN['p-odzwiernik'] = (pier(PYL-I['T_pyl']*1.2, I['T_pyl'], .6), .8, [-30, 14]); sr = lambda a_: v[np.abs(gv-a_) < 1.5].mean(0); LN['p-bruzda-posrednia'] = (pier(sr(35), norma(sr(44)-sr(26)), .35), .8, [-20, 14]); Z['linie'] = LN
+    up_t = v[np.argmax(v[:, 2])]; dn_t = v[np.argmin(v[:, 2])]; siod = lambda c, sz_, od_: np.array([(lambda q: q+norma(n[cKDTree(v).query(q, k=5)[1]].mean(0))*od_)(v[cKDTree(v).query(c+W*u_-od_z*(u_/sz_)**2, k=4)[1]].mean(0)) for u_ in np.linspace(-sz_, sz_, 15) for od_z in [0.]]); wyg = lambda P: rowno(np.vstack([P[:1], g1(P, 1.2, axis=0, mode='nearest')[1:-1], P[-1:]]), 1.5)
+    LN['p-wciecie-katowe'] = (wyg(siod(kat, 13., .45)), 1., [-14, 26]); LN['p-wciecie-wpustowe'] = (wyg(siod(I['wciecie'], 11., .45)), 1., [2, 30]); Z['punkty'] = {'p-biegun-gorny': (up_t+[0, 0, .5], [0, 0, 1], 5., [14, 30]), 'p-biegun-dolny': (dn_t-[0, 0, .5], [0, 0, -1], 5., [8, -12])}
     # ——— nerwy błędne na ścianach żołądka
     P3 = __import__('baza').Pow; import trimesh; Tm = trimesh.Trimesh(v, t, process=False)
     def na(P, od_=1.2, st=1): P = rowno(krzywa(P, 3.), 4.); P = P+W*st*14*np.sin(np.pi*np.linspace(0, 1, len(P)))[:, None]*(1 if od_ < 1 else .3); a_, _, fi = Tm.nearest.on_surface(P); a_ = a_+Tm.face_normals[fi]*od_; return np.vstack([a_[:1], g1(a_, 1.2, axis=0, mode='nearest')[1:-1], a_[-1:]])
@@ -105,10 +107,10 @@ def sciany(Z, h=1.0):
     def sm_(f, skala, tr, lam=.55): A = np.full(S.k, 6., 'f4'); A[k] = np.clip(f, -6, 6); v, t = S.pow(gf(A, lam)); v, t = bez_okruchow(v, t, .02); return wygladz(v, t, skala), t
     r['miesnie'] = sm_(np.maximum(W1, otw), .7, 0); r['sluzowka'] = sm_(np.maximum(W2, otw), .55, 0)
     zw = np.maximum(W1, np.abs(a+3.5)-5.); zw = np.maximum(np.maximum(zw, ra-19), cie); r['zwieracz'] = sm_(zw, .6, 0)
-    A = np.where(D < 0, -9., 9.).astype('f4'); A[k] = np.maximum(wn, cie); b_ = np.maximum(gf(A, 1.), 1139-X[..., 2]); v, t = S.pow(b_); r['banka'] = (wygladz(*bez_okruchow(v, t), 1.5), t) if False else (lambda q_: (wygladz(*q_, 1.5), q_[1]))(bez_okruchow(v, t))
+    b_ = np.maximum(gf(np.clip(D, -12, 9)+4.6, 1.6/h), 1137-X[..., 2]); v, t = S.pow(b_); r['banka'] = (wygladz(*bez_okruchow(v, t), 1.5), t) if False else (lambda q_: (wygladz(*q_, 1.5), q_[1]))(bez_okruchow(v, t))
     # pola na śluzówce modelu otwartego
-    v, t = r['sluzowka']; dm, im = cKDTree(I['M']).query(v); dg, ig = cKDTree(I['G']).query(v); qv = dm/(dm+dg+1e-6); gv = probka(S0, Z['g'], v); av = (v-PYL)@I['T_pyl']; Dv = probka(S, D, v); wew = Dv+2.6+.8*sm(60, 25, gv)+1.5*np.exp(-((av+3.2)/3.2)**2); kat, nk = Z['F']['od']; odz = (v-kat)@nk; rw = np.linalg.norm(v-WPU, axis=1); m = np.minimum; wn_ = -wew-.15
-    r['laty'] = {'p-droga-zoladkowa': (m(m(13.5-dm, wn_), m(gv-8, rw-8)), [-10, 30]), 'p-gruczoly-wpustowe': (m(m(17-rw, wn_), rw-5.5), [0, 30]), 'p-gruczoly-dna': (m(m(rw-18, wn_), np.maximum(-odz-1, (qv-.42)*40-0*odz-np.maximum(odz, 0)*4)), [6, 26]), 'p-gruczoly-odzwiernikowe': (m(m(np.where(odz > -2, 1., -1.)*np.minimum(np.abs(odz+2), 6)+0*qv, wn_), gv-5), [-10, 24]), 'p-zastawka-odzwiernika': (m(m(5.2-np.abs(av+3.6), wn_+.2), 16-np.linalg.norm(v-PYL, axis=1)), [-20, 28]), 'p-fald-wpustowy': (m(m(9.5-np.linalg.norm(v-(I['wciecie']+DW_*5), axis=1), wn_), 9.), [-10, 34])}
+    v, t = r['sluzowka']; dm, im = cKDTree(I['M']).query(v); dg, ig = cKDTree(I['G']).query(v); qv = dm/(dm+dg+1e-6); gv = probka(S0, Z['g'], v); av = (v-PYL)@I['T_pyl']; Dv = probka(S, D, v); wew = Dv+2.6+.8*sm(60, 25, gv)+1.5*np.exp(-((av+3.2)/3.2)**2); kat, nk = Z['F']['od']; odz = (v-kat)@nk; rw = np.linalg.norm(v-WPU, axis=1); m = np.minimum; wn_ = np.clip(-Dv-(1.7+.8*sm(60, 25, gv)+1.7*np.exp(-((av+3.2)/3.2)**2))-.55, -2, 2)*2; od_ = m(odz-7*np.clip(qv-.3, 0, 1), 100-gv); gl = lambda F_: gladkie(bez_wysp(gladkie(F_, t, 3), t, 700), t, 8)
+    r['laty'] = {'p-droga-zoladkowa': (m(m(13.5-dm, wn_), m(gv-8, rw-8)), [-10, 30]), 'p-gruczoly-wpustowe': (gl(m(m(19-rw, wn_), (v-WPU)@DW_+1.5)), [0, 30]), 'p-gruczoly-dna': (gl(m(m(rw-20, wn_), -od_-1)), [6, 26]), 'p-gruczoly-odzwiernikowe': (gl(m(m(od_, wn_), gv-6)), [-10, 24]), 'p-zastawka-odzwiernika': (m(m(5.2-np.abs(av+3.6), wn_+.2), 16-np.linalg.norm(v-PYL, axis=1)), [-20, 28]), 'p-fald-wpustowy': (m(m(9.5-np.linalg.norm(v-(I['wciecie']+DW_*5), axis=1), wn_), 9.), [-10, 34])}
     r['S'] = (S.x0, S.k, S.h); return r
 import re as re_
 if __name__ == '__main__':

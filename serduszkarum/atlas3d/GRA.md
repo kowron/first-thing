@@ -59,3 +59,6 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - **Jedna maskotka, robi ją Opus (generał).** Styl ten sam: małe, okrągłe, BARDZO puchate stworzonko, wielkie błyszczące ciepłe oczy z odbiciem światła, mały nosek, delikatny uśmiech, krótkie łapki z ciemniejszymi poduszkami, miękkie studyjne światło.
 - **Nie kopiujemy tamtej postaci** (to cudzy bohater filmowy, a nasza strona jest publiczna): własna sylwetka i cechy. Nasza: futro w ciepłym odcieniu (np. miodowo-kremowe przechodzące w brzoskwiniowe na końcach uszu i ogona) zamiast białego, zamiast rogów długie, miękkie, oklapnięte uszy, które podskakują przy każdym kroku, puszysty ogon widoczny z kamery gry, bursztynowe lub zielone oczy, mała chusta albo plecaczek dla rozpoznania od tyłu. Bez rogów, bez białego futra, bez niebieskich oczu.
 - Najważniejszy jest ruch: słodki skok, sprężystość, miękkie lądowanie, drobne gesty w bezruchu.
+
+## OTOCZENIE (użytkownik, 23.12, 14:15)
+„W grze musimy być otoczeni narządem z każdej strony, żadnych przekrojów i takich tam, wiadomo.” Świat jest zawsze zamknięty dookoła. Budowę ściany pokazujemy, wchodząc maskotką DO gruczołów i w głąb warstw (też zamkniętych dookoła), nie rozcinając niczego. (Przekroje zostają tylko w atlasie z zewnątrz.)

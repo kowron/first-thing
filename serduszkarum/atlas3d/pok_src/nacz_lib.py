@@ -29,7 +29,8 @@ class Sc:
         if s.m.is_watertight and s.m.volume < 0: s.m.invert()
         s.vn = s.m.vertex_normals
     def naj(s, P):
-        P = np.atleast_2d(np.asarray(P, float)); q, d, f = trimesh.proximity.closest_point(s.m, P); t = s.m.triangles[f]; b = trimesh.triangles.points_to_barycentric(t, q); n = (s.vn[s.m.faces[f]]*np.clip(b, 0, 1)[:, :, None]).sum(1); n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]; return q, d, n
+        P = np.atleast_2d(np.asarray(P, float)); q, d, f = trimesh.proximity.closest_point(s.m, P); t = s.m.triangles[f]; b = np.nan_to_num(trimesh.triangles.points_to_barycentric(t, q), nan=1/3, posinf=1/3, neginf=1/3);      # trójkąt zerowej wielkości w siatce regionu
+        n = (s.vn[s.m.faces[f]]*np.clip(b, 0, 1)[:, :, None]).sum(1); n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]; return q, d, n
     def odl(s, P): return s.naj(P)[1]
     def wewn(s, P): q, d, n = s.naj(P); return np.einsum('ij,ij->i', np.atleast_2d(P)-q, n) < 0
 def rowno(P, k):
@@ -112,6 +113,7 @@ class Uklad:
                 if np.linalg.norm(d) > .25 and (e['z0'] is None or np.linalg.norm(d) < 25): u = dlg(e['P'])/max(dlg(e['P'])[-1], 1e-6); f = np.clip(1-u*(1. if len(u) < 6 else 1.6), 0, 1); s.ksztalt(e, e['P']+d*f[:, None])
         for e in s.E:
             if e['z0'] and not e['zm']: continue
+            if not np.isfinite(e['P']).all() or not np.isfinite(e['R']).all() or not np.isfinite(e['ul']): raise SystemExit(f"błędna oś {e['i']} {e['s']} {e['cz']}")
             x = {}
             if e['z0']: x['zam'] = e['z0']
             if not e['z0'] or 'i' in e['zm']: x['i'] = e['i']
