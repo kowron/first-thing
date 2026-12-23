@@ -58,6 +58,11 @@ shutil.rmtree(OUT + '/brzuszek/ryciny', ignore_errors=True)
 if os.path.isdir(S + '/brzuszek/site/ryciny'):
     shutil.copytree(S + '/brzuszek/site/ryciny', OUT + '/brzuszek/ryciny')
     print('brzuszek/ryciny: plików', len(os.listdir(OUT + '/brzuszek/ryciny')))
+# atlas 3D układu pokarmowego: narządy i opisy (silnik, ciało i naczynia bierze z serduszkarum/atlas/3d/)
+shutil.rmtree(OUT + '/brzuszek/atlas', ignore_errors=True)
+if os.path.isdir(S + '/brzuszek/site/atlas'):
+    shutil.copytree(S + '/brzuszek/site/atlas', OUT + '/brzuszek/atlas')
+    print('brzuszek/atlas: plików', len(os.listdir(OUT + '/brzuszek/atlas')))
 shutil.copy(H + '/index.html', OUT + '/index.html')      # strona główna Ciałka
 shutil.rmtree(OUT + '/img', ignore_errors=True); shutil.copytree(H + '/img', OUT + '/img')   # obrazki strony głównej (pejzaż i ilustracje kart; źródło: brzuszek/wystroj/HUB/src/obrazy.js)
 # dane i skrypty Czaszki i Tułowia idą wprost ze źródeł

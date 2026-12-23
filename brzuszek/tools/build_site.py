@@ -1464,6 +1464,17 @@ def main():
         gfx = load_gfx(os.path.join(a.data, 'gfx'), warn)
         ntd, nrep = load_notes(os.path.join(a.data, 'notatka'), warn, gfx)
         appd, app_css, app_js, arep = load_apps(sorted(set(ntd.pop('_apps')) | {k for k, v in NOTE_APPS.items() if os.path.exists(os.path.join(a.data, v['data']))}), a.data, warn)
+        # atlas 3D układu pokarmowego: samo osadzenie (zakładka „Atlas”, przyciski „W atlasie”); narządy i opisy są w site/atlas/, silnik i naczynia w ../serduszkarum/atlas/3d/ – pobierane po otwarciu
+        for f, kind in (('app_atlas_pok.css', 'css'), ('app_atlas_pok.js', 'js')):
+            p = os.path.join(HERE, f)
+            if os.path.exists(p):
+                txt = open(p, encoding='utf8').read()
+                if re.search(r'</(script|style)', txt, re.I):
+                    raise SrcError('%s: must not contain "</script" or "</style"' % f)
+                if kind == 'css':
+                    app_css = (app_css + '\n' + txt).strip()
+                else:
+                    app_js = (app_js + '\n' + txt).strip()
         enm = build_enm(EN, bzd, ntd, gfx) if has_en else {}
         ryc = {} if a.jeden_plik else wydziel_ryciny(ntd)
         mapa_p = os.path.join(a.data, 'dopiski_mapa.json')
