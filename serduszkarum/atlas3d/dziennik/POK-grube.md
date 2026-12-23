@@ -9,3 +9,5 @@ PLAN GEOMETRII: pok_src/gr_os.py (oś okrężnicy z bazy + własna esica z podw�
 11:51 UTC: wnętrze jelita ślepego i okrężnicy wstępującej, zastawka w całości i w przekroju (gr_wnetrza.py) – liczy się, oglądam. Dalej: gr_odbyt.py (odbytnica otwarta, warstwy, zwieracze, sploty), odmiany, wycinki ściany, węzły, sceny.
 11:56 UTC: gr_odbyt.py liczy się (odbytnica otwarta, warstwy, 3 fałdy, słupy, zatoki, zwieracze, dźwigacz, przegrody, tłuszcz, sploty, węzły). 74 tys. trójkątów – potem odchudzić (wypuklenia, śluzówka). Oglądam.
 12:00 UTC: 143/143 węzłów z miejscem; sceny, odmiany, wycinki ściany, tor_grube.json gotowe. Do zrobienia: ≤75 tys. trójkątów (jest 88,6), nowy pkt 4 briefu (bez chłonki i nerwów), obejrzeć wszystko, raport.
+12:04 UTC: zakres przycięty do pkt 4 briefu (116 węzłów, bez chłonki, nerwów, odmian, mikroskopii); galeria: bash cache/gr_gal.sh KAT pc noc id…; arkusz: python3 cache/gr_ark.py KAT wynik.jpg kol szer id…
+12:06 UTC: taśmy i przyczepki w 4 odcinkach (sceny pokazują tylko potrzebne), poprawki po pierwszej galerii (56 pozycji); leci druga połowa galerii: podglad/grg2.

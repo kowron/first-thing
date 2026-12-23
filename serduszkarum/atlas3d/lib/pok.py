@@ -304,6 +304,12 @@ def sprawdz(region=None):
     print(f'Łacina Brzuszka{" ("+region+")" if region else ""}: {len(W)} pozycji, w drzewie {len(W)-len(bw)}, z miejscem na modelu {len(W)-len(bw)-len(bm)}')
     for x in bw: print('  NIE MA W DRZEWIE:', x[0], '|', x[1], '|', x[2])
     for x in bm: print('  bez miejsca na modelu:', x[0], '|', x[1], '→', x[3])
+    # zakres z 13:05: chłonka, nerwy i budowa mikroskopowa zostają tylko wtedy, gdy nazwa jest w Łacinie albo w notatkach Brzuszka
+    import glob; NOT = _nm(' '.join(open(g, encoding='utf8').read() for g in glob.glob(BRZ+'/data/notatka/*.md'))); wL = {x[3] for x in lacina() if x[3]}
+    poza = [i for i in L if re.search(r'węz(eł|ły) |chłonn|mlecz|nerw|splot (błoniow|pod[śs]luz|żołądk|trzewn)|grudk|komórk|nabłon|włosowat|kanalik|pęcherzyki wydz|wstawk|zrazik|beleczk|kosmk|gruczoły (żołądk|jelit|przeł|dwun|przewod)', TT[i]['n'].lower())]
+    zost = [i for i in poza if i in wL or _nm(TT[i]['n']) in NOT]; poza = [i for i in poza if i not in zost]
+    if poza: print(f'poza zakresem (chłonka, nerwy, mikroskopowe; nazwy nie ma w Łacinie ani notatkach) – do usunięcia albo decyzji: {len(poza)}: '+', '.join(poza))
+    if zost: print(f'z tej samej grupy zostają, bo nazwa jest w Łacinie albo notatkach: {len(zost)}: '+', '.join(zost))
     print('uwag:', len(zle)); [print('  ', z) for z in zle[:120]]; return zle
 if __name__ == '__main__':
     a = sys.argv[1:]

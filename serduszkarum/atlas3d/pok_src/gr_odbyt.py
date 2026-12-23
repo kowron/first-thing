@@ -20,19 +20,19 @@ def dodaj(E):
     j = lambda x: int(np.argmin(abs(s-x))); jz, jk, jw0, jl = j(ODBYT-1.2), j(ODBYT-.6), j(ODBYT-20), j(ODBYT-10)
     wd = [0, 8]; UK = ['p-odbytnica', 'p-odb-pasmo-przednie', 'p-odb-pasmo-tylne', 'p-zwieracz-odbytu-zewnetrzny', 'p-zw-zewn-podskorna', 'p-zw-zewn-powierzchowna', 'p-zw-zewn-gleboka', 'p-dzwigacz-odbytu', 'p-dol-kulszowo-odbytniczy', 'p-odb-otoczenie', 'p-m-odbytniczo-pecherzowy', 'p-m-odbytniczo-cewkowy', 'p-m-odbytniczo-guziczny', 'p-okreznica-esowata', 'p-splot-odbytniczy-zewnetrzny', 'p-odb-miedniczna', 'p-odb-kroczowa', 'p-banka-odbytnicy', 'p-zgiecie-krzyzowe', 'p-zgiecie-kroczowe', 'p-wygiecia-boczne-odbytnicy', 'p-odbyt', 'p-karb-odbytu', 'p-krezka-okreznicy-esowatej', 'p-tasma-swobodna', 'p-tasma-krezkowa', 'p-tasma-sieciowa', 'p-przyczepki-sieciowe']+E['CIEN']
     SC = ['odb-otw-podluzna', 'odb-otw-okrezna', 'odb-otw-zw-wewn', 'odb-otw-sluzowka', 'odb-otw-zz-1', 'odb-otw-zz-2', 'odb-otw-zz-3']; sc = lambda mm, w=wd, **k: dict(mm=mm, widok=w, ukryj=UK, pokaz=SC, **k); E['scOd'] = sc; E['UKod'] = UK; E['SCod'] = SC
-    B2('odb-otw-podluzna', *plyta(G0[:jz], G1[:jz]), 'miesien', i='p-odb-warstwa-podluzna', cel=850, bl=.35, lt=1, p=3, widok=wd, sc=sc(118)); B2('odb-otw-okrezna', *plyta(G1b[:jw0+1], G2[:jw0+1]), 'miesien', i='p-odb-warstwa-okrezna', cel=850, bl=.35, lt=1, p=3, widok=wd, sc=sc(118)); B2('odb-otw-zw-wewn', *plyta(G1b[jw0:jk], G2[jw0:jk]), 'miesien', i='p-zwieracz-odbytu-wewnetrzny', cel=520, bl=.25, lt=1, p=3, widok=wd, sc=sc(58)); B2('odb-otw-sluzowka', *plyta(G2b, G3), 'sluzowka', i='p-odb-wnetrze', cel=5600, bl=.5, lt=1, p=3, widok=wd, sc=sc(118))
-    Go = f(np.maximum(R3-.25, .9)); O = P
+    B2('odb-otw-podluzna', *plyta(G0[:jz], G1[:jz]), 'miesien', i='p-odb-warstwa-podluzna', cel=850, bl=.35, lt=1, p=3, widok=wd, sc=sc(118)); B2('odb-otw-okrezna', *plyta(G1b[:jw0+1], G2[:jw0+1]), 'miesien', i='p-odb-warstwa-okrezna', cel=850, bl=.35, lt=1, p=3, widok=wd, sc=sc(118)); B2('odb-otw-zw-wewn', *plyta(G1b[jw0:jk], G2[jw0:jk]), 'miesien', i='p-zwieracz-odbytu-wewnetrzny', cel=520, bl=.25, lt=1, p=3, widok=wd, sc=sc(58)); B2('odb-otw-sluzowka', *plyta(G2b, G3), 'sluzowka', i='p-odb-wnetrze', cel=5000, bl=.6, lt=1, p=3, widok=wd, sc=sc(118))
+    Go = f(np.maximum(R3-.42, .9)); O = P
     def lt(i, F, cel, mm, w=wd): a, b = lata_g(Go, 0, ns, 0, m); a, b = przytnij(a, b, np.asarray(np.broadcast_to(F, K.shape), float).ravel()); n_ = normalne(a, b); k_ = O[cKDTree(O).query(a)[1]]-a; b = b if (n_*k_).sum() > 0 else b[:, ::-1]; B2(i, a, b, 'obszar', cel=cel, bl=.25, lt=1, p=3, widok=w, sc=sc(mm, w))
     for i, w in (('p-fald-poprzeczny-gorny', [-24, -4]), ('p-fald-kohlrauscha', [24, 2]), ('p-fald-poprzeczny-dolny', [-24, 4])): lt(i, FO[i]-1.6, 420, 80, w)
-    lt('p-slupy-odbytnicze', np.where(ss < ODBYT-9.6, slup-.75, -1), 900, 46); lt('p-zatoki-odbytnicze', np.where((ss > ODBYT-15.4) & (ss < ODBYT-11.), .5-slup, -1.), 500, 46); lt('p-faldziki-polksiezycowate', fd-.95, 700, 46)
-    gr_ = lambda a, b: np.minimum(ss-(ODBYT+a), (ODBYT+b)-ss); lt('p-pas-faldow-odbytniczych', gr_(-26.6, -10), 700, 52); lt('p-pas-posredni', gr_(-9.4, -.6), 420, 46); lt('p-pas-skorny', gr_(0, 7.2), 520, 52, [0, -24]); lt('p-faldy-kolodbytowe', np.where(ss > ODBYT+.6, prom-.62, -1), 700, 52, [0, -30])
+    lt('p-slupy-odbytnicze', np.where(ss < ODBYT-9.6, slup-.75, -1), 620, 46); lt('p-zatoki-odbytnicze', np.where((ss > ODBYT-15.4) & (ss < ODBYT-11.), .5-slup, -1.), 500, 46); lt('p-faldziki-polksiezycowate', fd-.95, 480, 46)
+    gr_ = lambda a, b: np.minimum(ss-(ODBYT+a), (ODBYT+b)-ss); lt('p-pas-faldow-odbytniczych', gr_(-26.6, -10), 460, 52); lt('p-pas-posredni', gr_(-9.4, -.6), 420, 46); lt('p-pas-skorny', gr_(0, 7.2), 380, 52, [0, -24]); lt('p-faldy-kolodbytowe', np.where(ss > ODBYT+.6, prom-.62, -1), 480, 52, [0, -30])
     ln = lambda js, od=0., co=2: np.array([G3[a, c]+(O[a]-G3[a, c])/np.linalg.norm(O[a]-G3[a, c])*(.3+od) for a, c in js])
     L_('p-linia-zazebiona', ln([(j(ODBYT-27+(1.1 if (c//3) % 2 else -1.1)), c) for c in range(1, m-1, 3)]), .35, p=3, widok=wd, sc=sc(56)); L_('p-pierscien-odbytniczy', ln([(j(ODBYT-5.2), c) for c in range(1, m-1, 3)]), .6, p=3, widok=wd, sc=sc(46))
     # kieszonki Morgagniego i gruczoły kołoodbytowe
     KM = []; dol = [c for c in range(6, m-6)]; mid = [c for c in dol if abs(abs(fa[j(ODBYT-11.5), c])*NS-PI) < .16*1.2]; mid = [c for n_, c in enumerate(mid) if n_ == 0 or c-mid[n_-1] > 3][:7]
     for n_, c in enumerate(mid[::2]):
         a = j(ODBYT-11.4); p = Go[a, c]; o_ = norma(G0[a, c]-O[a]); KM.append(rurka(krzywa([p, p+o_*2.2+T[a]*1.2, p+o_*(3.4+n_ % 2)+T[a]*(3.4+n_ % 2), p+o_*(3.8+n_ % 2)+T[a]*5.6], .7), [.62, .5, .55, .95][0:4] if False else np.interp(np.linspace(0, 1, len(krzywa([p, p+o_*2.2+T[a]*1.2, p+o_*(3.4+n_ % 2)+T[a]*(3.4+n_ % 2), p+o_*(3.8+n_ % 2)+T[a]*5.6], .7))), [0, .3, .7, .9, 1], [.7, .55, .7, 1., .5]), 8))
-    B2('p-kieszonki-morgagniego', *lacz(KM), 'gruczol', cel=500, bl=.15, lt=1, p=3, widok=wd, sc=dict(sc(46), pokaz=[x for x in SC if 'sluzowka' not in x and 'wewn' not in x], ukryj=UK)); GK = [elipsoida(G2b[j(ODBYT+4.5), c]-T[j(ODBYT+4)]*1.2, (1.1, 1.1, 1.5), T[-1], 0) for c in range(4, m-3, 9)]; B2('p-gruczoly-kolodbytowe', *lacz(GK), 'gruczol', cel=400, bl=.2, lt=1, p=3, widok=[0, -24], sc=dict(sc(52), pokaz=[x for x in SC if 'sluzowka' not in x]))
+    B2('p-kieszonki-morgagniego', *lacz(KM), 'gruczol', cel=500, bl=.15, lt=1, p=3, widok=wd, sc=dict(sc(46), pokaz=[x for x in SC if 'sluzowka' not in x and 'wewn' not in x], ukryj=UK)); GK = [elipsoida(G3[j(ODBYT+4.4+.9*(-1)**q_), c]+T[-1]*.35, (.95, .95, .6), T[-1], 0) for q_, c in enumerate(range(5, m-4, 7))]; B2('p-gruczoly-kolodbytowe', *lacz(GK), 'gruczol', cel=400, bl=.2, lt=1, p=3, widok=[0, -34], sc=sc(52, [0, -34]))
     # zwieracz trzeci: pasma okrężne u podstaw fałdów
     TZ = []
     for hh, kd, g in ((70, 90, 1.7), (95, -90, 1.2), (47, -90, 1.)):
@@ -52,7 +52,7 @@ def dodaj(E):
     # ————————————————— pasma podłużne, zgięcia, granice, części
     for i, k0, w in (('p-odb-pasmo-przednie', 0., [6, 10]), ('p-odb-pasmo-tylne', PI, [176, 8])):
         q = np.linspace(ESI_K-1, ESI_K+38, 12); p_, n_ = na_pow(q, k0, .2); B2(i, *tasma(p_, n_, np.interp(q, [ESI_K, ESI_K+38], [11., 5.]), np.interp(q, [ESI_K, ESI_K+38], [1.5, .5]), 6), 'wiezadlo', cel=99999, bl=.1, lt=1, p=3, widok=w, sc=dict(mm=110, ukryj=E['CIEN']))
-    def lo(i, a, b, w, mm, cel=360, **k): B2(i, *lata(a, b, od=.55, m=31, ds=2.), 'obszar', cel=cel, bl=.5, lt=1, p=3, widok=w, sc=dict(mm=mm, ukryj=E['CIEN'], **k))
+    def lo(i, a, b, w, mm, cel=360, **k): B2(i, *lata(a, b, od=1., m=31, ds=2.), 'obszar', cel=cel, bl=.5, lt=1, p=3, widok=w, sc=dict(mm=mm, ukryj=E['CIEN'], **k))
     lo('p-odb-miedniczna', ESI_K+.5, MIE_K, [66, 4], 140, 520); lo('p-odb-kroczowa', MIE_K+.3, ODBYT-.3, [66, 0], 90, 240); lo('p-banka-odbytnicy', ODBYT-60, MIE_K-3, [40, 4], 110, 360)
     def li(i, a, b, k, w, mm, r=1.): q = np.linspace(a, b, 24); p_, _ = na_pow(q, k, .9); L_(i, p_, r, p=3, widok=w, sc=dict(mm=mm, ukryj=E['CIEN']))
     li('p-zgiecie-krzyzowe', ESI_K+6, ODBYT-40, PI, [86, 0], 130); li('p-zgiecie-kroczowe', ODBYT-40, ODBYT-13, 0., [86, 0], 100); li('p-wygiecia-boczne-odbytnicy', ESI_K+18, ODBYT-30, PI/2, [0, 4], 120, .8); li('p-wygiecia-boczne-odbytnicy', ESI_K+18, ODBYT-30, -PI/2, [0, 4], 120, .8)
@@ -66,7 +66,7 @@ def dodaj(E):
 def otoczenie(E):
     R, B2, L_ = E['R'], E['B2'], E['L_']; C = E['CIEN']; bz = lambda *n: wczytaj(list(n))
     # dźwigacz odbytu (baza: trzy części, obie strony)
-    v, t = bz('Left iliococcygeus', 'Right iliococcygeus', 'Left pubococcygeus', 'Right pubococcygeus', 'Left puborectalis', 'Right puborectalis'); szm = dict(mm=110, widok=[36, 26], ukryj=C+['p-dol-kulszowo-odbytniczy']); B2('p-dzwigacz-odbytu', v, t, 'miesien', cel=2400, bl=.6, lt=1, p=3, widok=[36, 26], sc=szm)
+    v, t = bz('Left iliococcygeus', 'Right iliococcygeus', 'Left pubococcygeus', 'Right pubococcygeus', 'Left puborectalis', 'Right puborectalis'); szm = dict(mm=110, widok=[36, 26], ukryj=C+['p-dol-kulszowo-odbytniczy']); B2('p-dzwigacz-odbytu', v, t, 'miesien', cel=1700, bl=.9, lt=1, p=3, widok=[36, 26], sc=szm)
     G = lambda s_, k_, od: na_pow([s_], [k_], od)[0][0]
     # mięsień odbytniczo-guziczny, odbytniczo-pęcherzowy, odbytniczo-cewkowy
     L = []
@@ -98,7 +98,7 @@ def otoczenie(E):
     for n_ in ('Left hip bone', 'Left obturator internus', 'Left gluteus maximus', 'Sacrum'):
         try: K |= S.bryla(*wczytaj(n_))
         except KeyError: pass
-    F = np.maximum(F, 1.6-S.odl(K)); F = np.maximum(F, 756.5+.12*np.abs(X[..., 1]+30)-X[..., 2]); F = np.maximum(F, X[..., 0]*.0+np.linalg.norm((X-[27, -32, 772])/[1.05, 1.25, 1.], axis=-1)-25); v, t = S.pow(gf(F, 1.1)); v, t = bez_okruchow(v, t, .3); print('dół kulszowo-odbytniczy', v.min(0).round(), v.max(0).round()); v = np.vstack([v, v*[-1, 1, 1]]); t = np.vstack([t, t[:, ::-1]+len(v)//2]); B2('p-dol-kulszowo-odbytniczy', v, t, 'tluszcz', cel=1100, bl=.8, lt=1, p=3, widok=[14, -14], sc=dict(mm=110, ukryj=C+['p-odb-otoczenie']))
+    F = np.maximum(F, 1.6-S.odl(K)); F = np.maximum(F, 756.5+.12*np.abs(X[..., 1]+30)-X[..., 2]); F = np.maximum(F, X[..., 0]*.0+np.linalg.norm((X-[27, -32, 772])/[1.05, 1.25, 1.], axis=-1)-25); v, t = S.pow(gf(F, 1.1)); v, t = bez_okruchow(v, t, .3); print('dół kulszowo-odbytniczy', v.min(0).round(), v.max(0).round()); v = np.vstack([v, v*[-1, 1, 1]]); t = np.vstack([t, t[:, ::-1]+len(v)//2]); B2('p-dol-kulszowo-odbytniczy', v, t, 'tluszcz', cel=850, bl=1.2, lt=1, p=3, widok=[14, -14], sc=dict(mm=110, ukryj=C+['p-odb-otoczenie']))
     # sploty żylne: zewnętrzny z żył atlasu, wewnętrzny w słupach, kłębki u ich podstaw
     n_ = 0
     for c in json.load(open(T3+'/dane3d_zyly.json'))['e']:

@@ -408,7 +408,7 @@ function Atlas3App(o) {
   function znajdz(q) {
     const t = norma(q).split(' ').filter(Boolean), t0 = prosto(q).trim(), R = []; if (!t.length && !t0) return R; const chce = /(^|\s)(zyl|zz?\.|ven|vein|vv?\.)/.test(t0) ? 'z' : /(^|\s)(tetnic|tt?\.|arter|aa?\.)/.test(t0) ? 't' : null;
     for (const n of LISTA) { if (n.typ === 'serce' || (n.grupa && !(n.rp && D[n.rp].nacz))) continue; let s = 0; const ws = n.klucz.split(' '), i0 = t0 ? n.klucz0.indexOf(t0) : -1; if (i0 >= 0) s += i0 === 0 ? 60 : 30; for (const w of t) { let h = 0; for (const x of ws) { if (x === w) { h = 3; break; } if (x.startsWith(w)) h = Math.max(h, 2); else if (x.includes(w)) h = Math.max(h, 1); } if (!h) { s = -1; break; } s += h * 10; } if (s > 0) R.push({n, s: s + (n.ukl === (chce || U) ? 18 : 0) + (chce && n.ukl === chce ? 30 : 0) - n.gl * .2 - (n.grupa ? 5 : 0) + (n.w || 0) * 2}); }
-    for (const r of REGU(U)) { const i = prosto(r.n).indexOf(t0); if (t0.length > 2 && i >= 0) R.push({reg: r, s: i ? 34 : 58}); } return R.sort((x, y) => y.s - x.s).slice(0, 14);
+    for (const r of REGU(U)) { const i = prosto(r.n).indexOf(t0); if (t0.length > 2 && i >= 0) R.push({reg: r, s: i ? 34 : POK && prosto(r.n).trim() === t0 ? 106 : 58}); }       /* układ pokarmowy: okolica o dokładnie tej nazwie zaraz za narządem o tej samej nazwie, przed częściami */ return R.sort((x, y) => y.s - x.s).slice(0, 14);
   }
   function szukaj(q) {
     const R = znajdz(q); C.wyn.textContent = ''; if (!prosto(q).trim()) { C.wyn.hidden = true; C.inp.setAttribute('aria-expanded', 'false'); return; } const OD = {t: (U === 't' ? '' : 'tętnica · ') + 'od: ', z: (U === 'z' ? '' : 'żyła · ') + 'do: ', o: U === 'o' ? '' : 'układ oddechowy · ', p: ''};

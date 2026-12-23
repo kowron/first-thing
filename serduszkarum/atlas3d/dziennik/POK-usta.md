@@ -1,3 +1,5 @@
 # POK-usta – dziennik
 - 11:56 UTC start od zera. Czytam brief, narzędzia, notatki i t. III s. 21–38, 99–157.
 - 11:55 Przeczytane: notatki jama-ustna, jezyk, podniebienie, gardlo; książka s. 30–38, 102–157. Teraz: baza siatek i gotowe części gardła z odd_src, potem usta_drzewo.py.
+- 12:03 Zbadane siatki i przekroje (cache/us_prz.py → podglad/pu/s0,c,h). Plan: usta_drzewo.py (ok. 135 węzłów), potem us_pola.py (pola wokselowe: światło jamy ustnej, podniebienie miękkie, dziąsła, wargi), us_jezyk.py, us_gardlo.py, usta.py (złożenie).
+- 12:04 DRZEWO GOTOWE: pok_dane/usta.json, 172 węzły (z 4 korzeniowymi), 13 z nacz; Łacina kompletna poza śliniankami (region zeby). Źródło: pok_src/usta_drzewo.py. Teraz geometria: pok_src/us_pola.py (pola wokselowe) → us_jezyk.py, us_gardlo.py → usta.py.
