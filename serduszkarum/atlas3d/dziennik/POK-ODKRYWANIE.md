@@ -22,3 +22,4 @@
   - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; python3 - <<'E' ⏎ p='/tmp/claude-0/s/560123589124/scratchpad/t3d/cache/skl/ile.js'; s=open(p).read() ⏎ s=s.replace("ADR=ar.includes('--b')?'/silnik_o/panel_pok.html':'/silnik/panel_pok.html',","KT=ar.includes('--b')?
   - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; (timeout 600 node cache/skl/ile.js pc "Nos,Krtań,Tchawica,Płuca,Opłucna" --odd --krotko --foto > cache/odkr/ile_odd_przed.log 2>&1 &); sleep 100; cat cache/odkr/ile_odd_przed.log; tail -4 cache/odkr/t/pok.log; ta
   - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; sleep 75; cat cache/odkr/ile_odd_przed.log; tail -5 cache/odkr/t/pok.log; tail -2 cache/odkr/t/strona.log; date; ls podglad/ile_pc_*.jpg
+- 18:52 (17:52 UTC) wznowienie przez następcę; czytam różnice silnik ↔ silnik_o.

@@ -68,3 +68,6 @@
 3. POPRAWKI-BRYLY – większość zrobiona i obejrzana, został przegląd na telefonie (podglad/bryly7) i sprawdz/sklej.
 4. SWIAT-WATROBA (wersja 2) – działa w całej grze (podglad/watroba_calosc.html), zostały obrazy i opis.
 **Potem:** panel (uwagi 2,3,6,35,24,25), plansze od nowa (`buduj_plansze --uklad p`), testy, publikacja atlasu; gra: publikacja wersji 1; SWIAT-TRZUSTKA, treść rozdz. 16.
+
+- **23.12, 18:52: użytkownik „kontynuuj”.** STOP_NOWYCH skasowany; wf_pok7.js: ODKRYWANIE (dokończenie) + POPRAWKI-DOMKNIECIE, 2 naraz. Potem: składanie, publikacja atlasu; potem gra wersja 1 (kontrola 4 kart o migdałku, publikacja).
+- 18:58: użytkownik: 3–4 agentów (atlas i gra równolegle), cel: gra w końcowej wersji na tym limicie (18:40–23:40). Uruchomione wf_gra8.js (GRA-WYKONCZENIE1) i wf_gra7.js {co:[trzustka]}. Następne wolne miejsca: dokończenie SWIAT-WATROBA (obrazy, opis), treść rozdz. 16 (Sonnet), potem SCALENIE2 (wersja 2).

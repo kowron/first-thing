@@ -65,7 +65,7 @@ export function przygotuj(dane, drzewo, tylko) {
     e.b = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2, Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 + e.r[0]];
   }
   if (dane.b) { const wym = new Set(dane.wym || []), DROBNE = /^(linia|linia-or|brzeg|kat|otwor|bruzda|obszar|warstwa|powierzchnia|czesc|naczynia|tetnica|zyla|nerw|gruczoly)$/; for (const e of E) { const d = D[e.id] || {}; let g = 0; for (let i = d.od; i && D[i] && g < 9; i = D[i].od) g++; e.wag = (wym.has(e.id) ? 14 : 0) + [0, 12, 8, 3, 0][e.p] - (DROBNE.test(d.typ) ? 8 : 0) - (e.lt ? 5 : 0) - Math.max(0, g - 3) * 2; } }       // układ oddechowy: co podpisać najpierw – pozycje z wymienianki, duże bryły, potem części i brzegi
-  if (dane.odk) for (const e of E) e.odw = dane.odk.w[e.id] || 0;       // ważność części odkrywanych przy przybliżaniu (odkryj.js)
+  if (dane.odk) for (const e of E) { e.odw = dane.odk.w[e.id] || 0; e.odi = e.odw || (dane.odk.s || {})[e.id] || 0; }       // ważność części odkrywanych przy przybliżaniu (odkryj.js)
   const poId = new Map(); for (const e of E) { if (!poId.has(e.id)) poId.set(e.id, []); poId.get(e.id).push(e.nr); }
   // krążenie wrotne: ż. wrotna → jej gałęzie → wątroba → żż. wątrobowe → ż. główna dolna; odległości od serca liczone przez wątrobę
   const naj = id => (poId.get(id) || []).reduce((a, n) => (a < 0 || E[n].dl > E[a].dl ? n : a), -1), wr = (poId.get('z-wrotna') || []).find(n => !E[n].cz), wa = naj('z-watrobowe'); let wrotny = null;
