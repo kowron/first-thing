@@ -9,7 +9,7 @@ import { okna as stosOkien } from './panel/okna.js';
 import { kolejkaKart, otworzKarte, kartaHTML } from './panel/karta.js';
 import { dziennik } from './panel/dziennik.js';
 import { mapa } from './panel/mapa.js';
-import { ekranTematow, oknoTematow, dokad } from './panel/tematy.js';
+import { ekranTematow, oknoTematow, dokad, stanTematu, tematKarty } from './panel/tematy.js';
 import { menuPauzy, oknoUstawien, oknoZrodel } from './panel/ustawienia.js';
 import { oknoWstepu } from './panel/wstep.js';
 import { mysz } from './panel/mysz.js';
@@ -56,7 +56,7 @@ export function panel(el, o) {
   const gdzie = k => ({ id: k.id, kraina: k.kraina, tor: k.miejsce.tor, s: k.miejsce.s, typ: k.miejsce.typ });
   const dostepna = kr => { const d = na.dostepne?.(); if (d) return d.includes(kr); return !lista.length || !!wpis(kr) };
   const NIE_MA = 'Tej części jeszcze nie można odwiedzić w tej wersji gry';
-  const pokazTu = k => { kolejka.schowaj(); if (k.zr == 'J' && dokad(k.id)) { if (odkryte()[k.id]) kolejka.zbierz(k); else if (ust.podpowiedzi) dymek('Kuleczka jest tuż przed Tobą. Podejdź i ją zbierz.'); return } if (odkryj(k.id)) { licznik(); odswiezRog() } kolejka.ustaw(k) }; // na miejscu karta od razu się pokazuje
+  const pokazTu = k => { kolejka.schowaj(); if (k.zr == 'J' && dokad(k.id)) { if (odkryte()[k.id]) kolejka.zbierz(k, { licz: stanKarty(k) }); else if (ust.podpowiedzi) dymek('Kuleczka jest tuż przed Tobą. Podejdź i ją zbierz.'); return } if (odkryj(k.id)) { licznik(); odswiezRog() } kolejka.ustaw(k) }; // na miejscu karta od razu się pokazuje
   function przenies(k) {
     dymek('');
     if (na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); pokazTu(k); return true }
@@ -73,7 +73,8 @@ export function panel(el, o) {
 
   // ——— karty
   let kraina = null;
-  const wiecej = k => { if (k) otworzKarte(okna, k, { idz: przenies }) };
+  const wiecej = (k, spis = null) => { if (k) otworzKarte(okna, k, { idz: przenies, spis }) }; // okno zatrzymuje świat (okna → na.pauza)
+  const stanKarty = k => { const s = stanTematu(tematKarty(k)); return s ? `${s.t.n}: ${s.ile} z ${s.n}` : '' };
   const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, naRozwin: () => na.rozwin?.(), wiecej });
 
   // ——— dziennik, mapa, ustawienia, pauza
@@ -107,9 +108,10 @@ export function panel(el, o) {
     else if (v && !ev.repeat && (ev.key == 'Escape' || ev.code == 'KeyP')) pauzaMenu();
     else if (v && !ev.repeat && ev.code == 'KeyJ') otworzDziennik();
     else if (v && !ev.repeat && ev.code == 'KeyM') otworzMape();
-    else if (v && !ev.repeat && ev.code == 'KeyQ' && kolejka.obecna()) kolejka.dalej();
+    else if (v && !ev.repeat && ev.code == 'KeyQ' && kolejka.obecna()) kolejka.schowaj();
     else if (v && !ev.repeat && ev.code == 'KeyT') otworzTematy();
-    else if (v && !ev.repeat && ev.code == 'KeyF' && kolejka.obecna()?.zr == 'J') wiecej(kolejka.obecna());
+    else if (v && !ev.repeat && ev.code == 'KeyF' && kolejka.obecna()?.zr == 'J') wiecej(kolejka.obecna(), kolejka.spis());
+    else if (v && ev.code == 'KeyZ' && kolejka.spis()) ev.shiftKey ? kolejka.naprzod() : kolejka.wstecz();
     else return;
     ev.preventDefault();
   };
@@ -145,7 +147,7 @@ export function panel(el, o) {
 
   // gra-niski = poziomy telefon (szerokość warunkiem, żeby pionowy z otwartą klawiaturą ekranową nie zmieniał układu)
   const Ob = obracanie({ el, G, zmiana: () => roz() }), lok = ev => Ob.punkt(ev);
-  function roz() { G.classList.toggle('gra-szer', G.clientWidth > 700); G.classList.toggle('gra-niski', G.clientHeight < 500 && G.clientWidth > 600); if (okna.ile()) na.odrysuj?.() }
+  function roz() { G.classList.toggle('gra-szer', G.clientWidth > 700); G.style.setProperty('--gh', G.clientHeight + 'px'); G.classList.toggle('gra-niski', G.clientHeight < 500 && G.clientWidth > 600); if (okna.ile()) na.odrysuj?.() }
   roz();
 
   return {
@@ -161,8 +163,8 @@ export function panel(el, o) {
     /** karta w zasięgu (dane) albo null */
     karta(k) { if (k?.id && odkryj(k.id)) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.ustaw(k) },
     zwin() { }, // czas karty liczy sam panel
-    /** kuleczka zebrana w spokojnym miejscu: karta zostaje, aż gracz ją zamknie albo odejdzie; następne czekają w kolejce. Zwraca temat, jeśli właśnie został zaliczony */
-    zbierz(k) { const nowa = odkryj(k.id); if (nowa) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.zbierz(k); return nowa ? TEM.zebrana(k) : null },
+    /** kuleczka zebrana w spokojnym miejscu: jej karta pokazuje się od razu i zostaje, aż gracz ją zamknie, odejdzie albo zbierze następną; do poprzednich wraca strzałka. Zwraca temat, jeśli właśnie został zaliczony */
+    zbierz(k) { const nowa = odkryj(k.id); if (nowa) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.zbierz(k, { nowa, licz: stanKarty(k) }); return nowa ? TEM.zebrana(k) : null },
     /** kraina, z której się zeszło w głąb ściany (nazwa mikroświata jej nie mówi) */
     gdzie(kr) { if (KR[kr] && kr != kraina) { kraina = kr; odswiezRog() } },
     /** maskotka odeszła ze spokojnego miejsca */
