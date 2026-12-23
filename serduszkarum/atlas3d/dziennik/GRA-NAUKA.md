@@ -3,3 +3,6 @@
 - 22:13 UTC KARTY3-B (generał): start; czytam zlecenie, karty_B (43) i rozdz. 15 s. 325–335.
 - 22:14 [złoty szeregowy FISZKI] gotowe: cache/fiszki/fiszki_15_16.json (311 kart: 187 z rozdz. 15, 124 z 16; bez numerów stron, str=null)
 - 22:14 [KARTY3-A] start: rozdz. 15 s. 314–325, czytam strony (tekst i obraz), potem spis faktów
+- 22:14 UTC PROJEKT-ŚWIATA (generał): start; przeczytane GRA.md i PROJEKT.md, spis 253 kart po krainach, teraz książka i moduły mikroświatów.
+- 22:14 KARTY3-CD: przeczytane s. 334-350 (tekst i skan) i 41 kart J; większość zdań kart wychodzi poza rozdz. 15, więc piszę je od nowa na spisie faktów.
+- 22:16 UTC PRZEJŚCIA (generał): start; czytam GRA.md (wskazane działy), PROJEKT.md, potem kod styków.

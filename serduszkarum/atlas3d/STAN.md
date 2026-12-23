@@ -109,3 +109,6 @@
 - 23:12: PO-TABLECIE skończone; etap1.out.js (sha1 f824aeb2) sprawdzone i gotowe w S/proba_gry, NIE wrzucone (użytkownik testuje k5). Nikt teraz nie pracuje.
 - **23:18: START NOCY: wf_noc.js** (≤10 punktów naraz: Opus 2, Sonnet 1): PRZEJŚCIA → WYGLĄD (gra/), NAUKA (gra_n), PROJEKT-ŚWIATA → BUDOWA-1..3 (nowe pliki), KARTY3 → KONTROLA3 → FLAGI3 (5 części), FISZKI, potem WPIĘCIE-NAUKI, na końcu MERYTORYKA-15/16 + FLAGI-KONIEC. Uwagi użytkownika: GRA.md 15–18.
 - 23:19: budżet 120% (do 4:40), potem ewentualnie jeszcze 100% tylko na poprawki. Próba 8 (etap1, f824aeb2) na prywatnej stronie. Przebieg nocny: wf_5334c5ff-176, zadanie woucgkmfp.
+- 23:2x: użytkownik zatrzymał merytorykę (ma pomysł). Przebieg wf_5334c5ff-176 zatrzymany w całości (treści nie dało się zatrzymać osobno).
+- PRZEJŚCIA puszczone osobno (wf_gra20.js). Reszta nocy (treść, NAUKA, PROJEKT) czeka na pomysł użytkownika.
+- 23:2x: START: wf_noc.js po zmianie (PODSTAWA-PROGRAMOWA → granica P3–P4 dla kart i pytań); PUNKTY 8, bo PRZEJŚCIA (2) osobno.
