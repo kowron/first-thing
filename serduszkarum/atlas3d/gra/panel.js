@@ -41,7 +41,7 @@ export function panel(el, o) {
   G.addEventListener('click', ev => { if (ev.detail > 0 && !okna.ile() && ev.target.closest('button') && !ev.target.closest('.gra-karta')) pl.focus({ preventScroll: true }) });
 
   // ——— stan sterowania (czyta go gra)
-  let my = null; const we = { x: 0, y: 0, bieg: false, skok: false, nur: false, dx: 0, dy: 0, zoom: 0, akcja: false }, K = {}; let gal = null, kam = null, akc = null;
+  let my = null; const we = { x: 0, y: 0, bieg: false, skok: false, nur: false, dx: 0, dy: 0, zoom: 0, akcja: false, /** palec na obrazie albo wciśnięty klawisz ruchu: gra nie robi wtedy w tle nic, co mogłoby zatrzymać klatkę */ get palec() { return !!(gal || kam || we.x || we.y) } }, K = {}; let gal = null, kam = null, akc = null;
   const os = () => { if (gal != null) return; we.x = (K.p ? 1 : 0) - (K.l ? 1 : 0); we.y = (K.g ? 1 : 0) - (K.d ? 1 : 0); const l = Math.hypot(we.x, we.y); if (l > 1) { we.x /= l; we.y /= l } };
   const pusc = () => { gal = null; kam = null; we.x = we.y = 0; we.biegG = false; ga.firstChild.style.transform = ''; ga.classList.remove('w'); ga.style.left = ga.style.bottom = '' };
   const zer = () => { for (const k in K) K[k] = 0; we.bieg = we.skok = we.nur = we.skokN = false; we.dx = we.dy = 0; pusc(); for (const b of [sk, nu]) b.classList.remove('w') };
@@ -74,7 +74,7 @@ export function panel(el, o) {
   // ——— karty
   let kraina = null;
   const wiecej = (k, spis = null) => { if (k) otworzKarte(okna, k, { idz: przenies, spis }) }; // okno zatrzymuje świat (okna → na.pauza)
-  const stanKarty = k => { const s = stanTematu(tematKarty(k)); return s ? `${s.t.n}: ${s.ile} z ${s.n}` : '' };
+  const stanKarty = k => { const s = stanTematu(tematKarty(k)); return s ? `${s.ile} z ${s.n}, ${s.t.n}` : '' };
   const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, naRozwin: () => na.rozwin?.(), wiecej });
 
   // ——— dziennik, mapa, ustawienia, pauza

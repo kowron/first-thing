@@ -26,7 +26,8 @@ const punktMapy = k => { const g = NARZADY.find(q => q.id == GRUPY[k.kraina]), n
   const O = MAPA.obrysy[g?.ks]; if (!O) return null; if (O.length > 1) { const P = O[n % O.length]; return [0, 1].map(c => P.reduce((s, p) => s + p[c], 0) / P.length) } const P = O[0], c = [0, 1].map(c => P.reduce((s, p) => s + p[c], 0) / P.length), w = P[Math.floor(f * P.length)], r = .18 + .5 * ((n * .382) % 1); return [c[0] + (w[0] - c[0]) * r, c[1] + (w[1] - c[1]) * r] };
 // zdjęcia preparatów: w zbiorze nie ma ślinianek, trzustki ani wątroby; pasuje tylko mały gruczoł śluzowy przy migdałku
 const PREPARATY = { 'k-16-male-slinianki': ['gruczol-sluzowy-przy-migdalku'], 'k-16-komorki-sluzowe': ['gruczol-sluzowy-przy-migdalku'] };
-export const KARTY16 = [...new Map([...E, ...F, ...G, ...H, ...W].map(k => [k.id, k])).values()].map(k => ({ ...k, odc: k.kraina, kraina: GRUPY[k.kraina] || k.kraina, kol: KOLEJ.indexOf(k.id) < 0 ? 999 : KOLEJ.indexOf(k.id), naMapie: punktMapy(k), ...(PREPARATY[k.id] ? { preparat: PREPARATY[k.id] } : {}), miejsce: { ...k.miejsce } }));
+const prep = k => PREPARATY[[k.id, ...(k.zast || [])].find(i => PREPARATY[i])];
+export const KARTY16 = [...new Map([...E, ...F, ...G, ...H, ...W].map(k => [k.id, k])).values()].map(k => ({ ...k, odc: k.kraina, kraina: GRUPY[k.kraina] || k.kraina, kol: Math.min(...[k.id, ...(k.zast || [])].map(i => KOLEJ.indexOf(i)).filter(i => i >= 0), 999), naMapie: punktMapy(k), ...(prep(k) ? { preparat: prep(k) } : {}), miejsce: { ...k.miejsce } }));
 /** osie przewodów narządów (mapa, „gdzie jestem”): [x, y, z, ułamek] */
 export const TORY16 = MAPA.tory; export const OBRYSY = MAPA.obrysy;
 /** pozycja atlasu / tor → [świat gry, odcinki…] */

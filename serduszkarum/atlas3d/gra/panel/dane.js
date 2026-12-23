@@ -2,7 +2,7 @@
 // Karty są importowane tu wprost (ta sama paczka nie wchodzi drugi raz do zbudowanego pliku); gra może też podać własne przez P.dane({karty}).
 import A from '../tresc/karty15_A.json'; import B from '../tresc/karty15_B.json'; import C from '../tresc/karty15_C.json'; import D from '../tresc/karty15_D.json'; import M from '../tresc/karty14_migdalek.json';
 import TORY from './mapa-dane.json'; import PREP from './preparaty.json';
-import { bez } from './pomoc.js';
+import { bez } from './pomoc.js'; import { odkryte, zapisz } from './magazyn.js';
 
 // kolejność = droga pokarmu. tory: [tor, od, do] – do mapy i położenia „gdzie jestem”
 export const KRAINY = [
@@ -37,17 +37,21 @@ export function krainaZNazwy(n) {
 
 const kolejnosc = k => KRAINY.findIndex(q => q.id == k.kraina) * 1e4 + TORY_KOL.indexOf(k.miejsce?.tor) * 10 + (k.miejsce?.s ?? 0);
 export const BAZA = { karty: [], po: {}, preparaty: PREP, baza: '' };
+/** dawna karta → karta, która ją zastąpiła (pole zast kart zagęszczonych) */
+export const ZAST = {}; export const dzis = id => BAZA.po[id] ? id : ZAST[id] || id;
 export function ustawDane(o = {}) {
   if (o.karty?.length) {
     const po = { ...BAZA.po }; for (const k of o.karty) if (k?.id && k.miejsce && KR[k.kraina] && !k.proba) po[k.id] = k;
-    BAZA.po = po; BAZA.karty = Object.values(po).sort((a, b) => kolejnosc(a) - kolejnosc(b));
+    BAZA.po = po; BAZA.karty = Object.values(po).sort((a, b) => kolejnosc(a) - kolejnosc(b)); for (const k of BAZA.karty) for (const id of k.zast || []) if (!po[id]) ZAST[id] = k.id;
   }
   if (o.preparaty) BAZA.preparaty = Array.isArray(o.preparaty) ? o.preparaty : o.preparaty.preparaty || [];
   if (o.baza != null) BAZA.baza = o.baza;
 }
 ustawDane({ karty: [...A, ...B, ...C, ...D, ...M] });
+// postęp graczy: kto miał którąkolwiek z dawnych kart, ma nową, która ją zastąpiła
+{ const o = odkryte(); let zm = 0; for (const id in o) { const n = ZAST[id]; if (n && !o[n]) { o[n] = o[id]; zm++ } } if (zm) zapisz('odkryte', o) }
 
-export const preparatyKarty = k => { const P = BAZA.preparaty, w = [].concat(k.preparat || []); return P.filter(p => w.includes(p.id) || p.karty?.includes(k.id) || p.pasuje_do?.includes(k.id)) };
+export const preparatyKarty = k => { const P = BAZA.preparaty, w = [].concat(k.preparat || []); return P.filter(p => w.includes(p.id) || [k.id, ...(k.zast || [])].some(i => p.karty?.includes(i) || p.pasuje_do?.includes(i))) };
 
 /** punkt toru: ułamek s → [x, y, z] (mm atlasu) */
 export function naTorze(tor, s) {

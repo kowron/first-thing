@@ -91,3 +91,4 @@
 - **22:03: MERYTORYKA NOCĄ (użytkownik):** Sonneci KARTY2 kończą pisanie; gdy wszyscy ośmiu skończą, zatrzymać przebieg wf_gra14 (task woy30pzre), kontrola i flagi w nocy: wf_gra18.js {naraz:3}. Wieczorem nic nowego do merytoryki.
 - 22:03: próba 4 (nowa kamera, sha1 2ddf80c1) na prywatnej stronie.
 - 22:05: KARTY2 napisane (8/8, 310 → 192 karty J, kopia cache/tresc2_wieczor). Przebieg wf_gra14 zatrzymany przed kontrolą; kontrola + flagi w nocy: wf_gra18.js {naraz:3} (przypomnienie 23:50). Wieczorem pracują tylko PO-TABLECIE, FIZYKA, PODPISY.
+- **22:15: NOC = NAUKA.** Zamiast wf_gra18.js uruchomić **wf_gra19.js** (karty pokrywające całe rozdz. 15 i 16, 0 spoza nich; pytania; tryb nauki; wpięcie). Decyzje: ostatni dział GRA.md. Wieczorem PO-TABLECIE dokłada tylko pełną kartę od razu po zebraniu.

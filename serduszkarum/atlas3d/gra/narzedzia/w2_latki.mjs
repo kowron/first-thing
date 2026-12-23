@@ -23,8 +23,8 @@ export const LATKI = {
     ["g.sw.przystanki.find(q => q > g.s + 26 * g.k)", "g.sw.przystanki.find(q => q > g.s + 26 * g.k && !g.sw.pusty?.(q))"],
     // światy niewidoczne od 25 s oddają siatki (pamięć jak w wersji 1, choć światów jest 26)
     ["for (const x of J.lista) x.g.visible = sas.has(x) && !wM;", "for (const x of J.lista) { x.g.visible = sas.has(x) && !wM; if (x.czesc || !G0.czesc) { if (sas.has(x) || x == G0) x.wid = S.t; else if (x.czesc && S.t - (x.wid ?? -99) > 25 && x.wid != null && !S.przej) { x.wid = null; x.zwolnij?.() } } }"],
-    // narządy dołączają się bez zacięć w ruchu: krok, gdy maskotka stoi (co 0,16 s), a w ruchu najwyżej co 1,1 s; materiały na zapas tylko dla sąsiednich narządów
-    ["if (!J.gotowe) { if (S.t > .3) J.krok(); return }", "if (!J.gotowe) { if (!J.trasaGotowa) { if (S.t > .3) J.krok(); return } if (S.t - krT > (g.ziemia && hypot(g.vs, g.vx) < .4 ? .16 : 1.1)) { krT = S.t; J.krok(); return } }"],
+    // narządy dołączają się bez zacięć w ruchu: krok, gdy maskotka stoi (co 0,16 s), a gdy palec jest na ekranie – najwyżej co 5 s; materiały na zapas tylko dla sąsiednich narządów
+    ["if (!J.gotowe) { if (S.t > .3) J.krok(); return }", "if (!J.gotowe) { if (!J.trasaGotowa) { if (S.t > .3) J.krok(); return } if (S.t - krT > (g.ziemia && hypot(g.vs, g.vx) < .4 && !P.we.palec ? .16 : 5)) { krT = S.t; J.krok(); return } }"],
     ["} zapas(); } let grzT = 0;", "} zapas(); } let grzT = 0, krT = 0;"],
     ["for (const sw of [...J.lista].sort((a, b) => (b == G0) - (a == G0)))", "for (const sw of J.lista.filter(x => !x.czesc || x.czesc == G0.czesc || x.przy.includes(G0.id)).sort((a, b) => (b == G0) - (a == G0)))"],
     ["rysunek(.001); pierwszy = true } else doMikro(id, s, x, k) }, zamknij, stan:", "rysunek(.001); pierwszy = true } else doMikro(id, s, x, k) }, zamknij, tuJestem, stan:"],

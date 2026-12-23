@@ -2,7 +2,7 @@
 // Źródło widać od razu: Junqueira = fioletowa zakładka z komórką na zaokrąglonej karcie, Bochenek = zielona tabliczka z pinezką; zawsze w lewym górnym rogu, ze stroną.
 import { e, guzik, esc, IKONY } from './pomoc.js';
 import { jezyk, odkryte } from './magazyn.js';
-import { BAZA, KR, preparatyKarty } from './dane.js';
+import { BAZA, KR, dzis, preparatyKarty } from './dane.js';
 
 export const strona = k => { const m = /^([IVX]+)\s+(.*)$/.exec(k.str || ''); return m ? `t. ${m[1]}, s. ${m[2]}` : (k.tom ? k.tom + (k.str ? ', ' : '') : '') + (k.str ? 's. ' + k.str : '') };
 export const zrodlo = k => `<div class="zr">${IKONY[k.zr] || ''}${k.zr == 'J' ? 'Junqueira' : 'Bochenek'}<i>${esc(strona(k))}</i></div>`;
@@ -20,7 +20,7 @@ export function kartaHTML(k, kol = null) {
   const J = k.zr == 'J', wi = J && (k.wi || k.punkty || k.tab), c = `<button type="button" class="gra-zam" data-a="schowaj" aria-label="Schowaj kartę">${IKONY.x}</button><h3>${esc(k.t)}</h3>${nazwa(k)}${P_(k.kr)}`;
   const zn = kol ? `<div class="gra-zn${kol.nowa ? ' nowa' : ''}">${kol.nowa ? '<b>+1</b><span>nowa kuleczka</span>' : `<span>${kol.cofniete ? 'zebrana wcześniej' : 'już zebrana'}</span>`}${kol.licz ? `<i>${esc(kol.licz)}</i>` : ''}</div>` : '';
   const rz = kol ? `<div class="gra-rzad"><button type="button" class="gra-krok gra-cof" data-a="wstecz" aria-label="Poprzednio zebrana kuleczka"${kol.wstecz ? '' : ' disabled'}>${IKONY.lewo}</button>${kol.naprzod ? `<button type="button" class="gra-krok gra-cof" data-a="naprzod" aria-label="Następna zebrana kuleczka">${IKONY.prawo}</button>` : ''}${wi ? '<button type="button" class="gra-wi" data-a="wiecej">Więcej<kbd>F</kbd></button>' : ''}<button type="button" class="gra-nast" data-a="schowaj">Zamknij<kbd>Q</kbd></button></div>` : wi ? '<button type="button" class="gra-wi" data-a="wiecej">Więcej<kbd>F</kbd></button>' : '';
-  return J ? `${zrodlo(k)}${zn}<div class="cialo"><div class="tr">${c}</div>${rz}</div>` : `<div class="cialo">${zrodlo(k)}${c}${rz}</div>`;
+  return J ? `${zrodlo(k)}<div class="cialo">${zn}<div class="tr">${c}</div>${rz}</div>` : `<div class="cialo">${zrodlo(k)}${c}${rz}</div>`;
 }
 const chip = k => `<button type="button" class="gra-pasek" data-a="rozwin" aria-label="Rozwiń kartę: ${esc(k.t)}">${IKONY[k.zr] || ''}<span><b>${k.zr == 'J' ? 'Junqueira' : 'Bochenek'} · ${esc(strona(k))}</b>${esc(k.t)}</span></button>`;
 
@@ -79,7 +79,7 @@ export function pelnaHTML(k, { nieodkryta = false } = {}) {
   if (nieodkryta) return `<div class="zr nie">Nieodkryte miejsce</div><div class="cialo" tabindex="-1">${gdzie}<h2 id="gra-tyt">To miejsce czeka na odkrycie</h2><p>${k.zr == 'J' ? 'W spokojnym miejscu obok leży kuleczka z opisem. Zbierz ją, a karta się otworzy.' : 'Opis pojawi się sam, gdy maskotka tam dojdzie.'}</p></div>`;
   const tab = k.tab ? `<div class="gra-tab" tabindex="0" role="region" aria-label="Tabela"><table>${k.tab.map((w, i) => `<tr>${w.map(c => i ? `<td>${esc(c)}</td>` : `<th scope="col">${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>` : '';
   const prep = k.zr == 'J' ? preparatyKarty(k).slice(0, 2).map(figura).join('') : '';
-  const o = odkryte(), linki = lista(k.polacz).map(id => BAZA.po[id]).filter(Boolean).map(x => o[x.id] ? `<button type="button" class="gra-link ${x.zr}" data-a="karta" data-id="${esc(x.id)}">${IKONY[x.zr]}<span>${esc(x.t)}</span></button>` : `<button type="button" class="gra-link nie" data-a="karta" data-id="${esc(x.id)}"><i>?</i><span>Nieodkryte: ${esc(x.miejsce?.opis || KR[x.kraina]?.n)}</span></button>`).join('');
+  const o = odkryte(), linki = [...new Set(lista(k.polacz).map(dzis))].filter(id => id != k.id).map(id => BAZA.po[id]).filter(Boolean).map(x => o[x.id] ? `<button type="button" class="gra-link ${x.zr}" data-a="karta" data-id="${esc(x.id)}">${IKONY[x.zr]}<span>${esc(x.t)}</span></button>` : `<button type="button" class="gra-link nie" data-a="karta" data-id="${esc(x.id)}"><i>?</i><span>Nieodkryte: ${esc(x.miejsce?.opis || KR[x.kraina]?.n)}</span></button>`).join('');
   return `${zrodlo(k)}<div class="cialo" tabindex="-1">${gdzie}<h2 id="gra-tyt">${esc(k.t)}</h2>${nazwa(k)}${P_(k.kr, 'wstep')}${P_(k.wi)}${k.punkty ? `<ul>${lista(k.punkty).map(p => `<li>${punkt(p)}</li>`).join('')}</ul>` : ''}${tab}${k.klin ? `<div class="gra-klin"><b>W klinice</b>${P_(k.klin)}</div>` : ''}${prep}${linki ? `<div class="gra-linki"><h3>Zobacz też</h3>${linki}</div>` : ''}</div>`;
 }
 
