@@ -3,7 +3,7 @@ Zarys, długość i ustawienie zęba – z bazy BodyParts3D; powierzchnia żucia
 Trzecie trzonowce i zęby mleczne – z przekształcenia podobnych zębów i własnych guzków. Układ lokalny zęba: m = przyśrodkowo (ku przodowi łuku), b = na zewnątrz (warga, policzek), h = ku powierzchni żucia (0 = szyjka).
   python3 pok_src/zb_zeby.py [nazwa zęba …]"""
 import sys, os, time, pickle; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from wt_pole import *; from nar_p import tnij
+from wt_pole import *; from nar_p import tnij, kapsula, Pw, odsun, tasma, plachta, grubo
 from multiprocessing import Pool
 M = -.65; LU = 2*M; H_ = .2; PKL = T3+'/cache/pok_zb_zeby.pkl'
 NZ = ['i1', 'i2', 'c', 'p1', 'p2', 'm1', 'm2', 'm3']; ANG = dict(i1='central secondary incisor', i2='lateral secondary incisor', c='secondary canine', p1='first secondary premolar', p2='second secondary premolar', m1='first secondary molar', m2='second secondary molar')
@@ -23,7 +23,7 @@ def bazowe():
             sr = x[(x[:, 2] > 2) & (x[:, 2] < 6)]; d = np.r_[(sr.max(0)+sr.min(0))[:2]/2, 0]; x -= d; o = o+d@R_; Z[l+n] = dict(v=x, t=t, o=o, R=R_)
         # trzecie trzonowce: kształt drugiego, mniejszy, za drugim w łuku
         q = Z[l+'m2']; x = q['v'].copy(); h = x[:, 2]; sk = (.86, .95, .9) if l == 'g' else (.92, .95, .92); x = x*sk; x[:, 2] = np.where(x[:, 2] < 0, x[:, 2]*(.80 if l == 'g' else .92), x[:, 2]); g = np.clip(-x[:, 2]/9, 0, 1); x[:, 0] = x[:, 0]*(1-.42*g)-g*2.2; x[:, 1] *= 1-.35*g
-        w2 = np.ptp(q['v'][(q['v'][:, 2] > 2)], 0)[0]; w3 = np.ptp(x[x[:, 2] > 2], 0)[0]; pr = Z[l+'m1']['o']-q['o']; kier = -pr/np.linalg.norm(pr); kier = kier+np.array([-.10 if l == 'g' else .10, 0, .08 if l == 'g' else .20]); kier /= np.linalg.norm(kier); R3 = q['R'].copy()
+        w2 = np.ptp(q['v'][(q['v'][:, 2] > 2)], 0)[0]; w3 = np.ptp(x[x[:, 2] > 2], 0)[0]; pr = Z[l+'m1']['o']-q['o']; kier = -pr/np.linalg.norm(pr); kier = kier+np.array([-.10 if l == 'g' else .10, 0, -.16 if l == 'g' else .20]); kier /= np.linalg.norm(kier); R3 = q['R'].copy()
         if l == 'd': k = np.radians(9); m, b, a_ = R3; R3 = np.stack([m*np.cos(k)-a_*np.sin(k), b, a_*np.cos(k)+m*np.sin(k)])         # lekko pochylony ku przodowi
         Z[l+'m3'] = dict(v=x, t=q['t'], o=q['o']+kier*((w2+w3)/2*.97), R=R3)
     return Z
@@ -47,13 +47,13 @@ def pole_zeba(a):
     if prz in 'pm':
         hs = .52*hk; k = int(np.argmin(abs(ax[2]-hs))); p = gf(f[:, :, k], 1.5)[:, :, None]; e = np.clip(Z_-hs, 0, None)/(hk-hs); fe = np.where(Z_ > hs, p+.35*e**2, f); f = np.where(Z_ > hs-1, f+(fe-f)*np.clip((Z_-hs+1)/1.2, 0, 1), f)      # bok korony przedłużony do powierzchni żucia
         gz, ls = GUZ[l+rz]; W = np.full(q.shape[:1]+w.shape[1:2]+(1,), -9.)
-        for gm, gb, ob, na in gz: d = np.sqrt((X-cm-gm*MD)**2+(Y-cb-gb*BL)**2+.30); W = -gmin(-W, -(hk-ob-na*(d-.55)*.82), .22); op['G'].append((cm+gm*MD, cb+gb*BL, hk-ob))
+        for gm, gb, ob, na in gz: d = np.sqrt((X-cm-gm*MD)**2+(Y-cb-gb*BL)**2+.30); W = -gmin(-W, -(hk-ob-na*(d-.55)*.96), .20); op['G'].append((cm+gm*MD, cb+gb*BL, hk-ob))
         op['L'] = []
         for A, B, ob in ls: A = np.array([cm+A[0]*MD, cb+A[1]*BL]); B = np.array([cm+B[0]*MD, cb+B[1]*BL]); D = B-A; u = np.clip(((X-A[0])*D[0]+(Y-A[1])*D[1])/(D@D), 0, 1); d = np.sqrt((X-A[0]-u*D[0])**2+(Y-A[1]-u*D[1])**2+.08); W = -gmin(-W, -(hk-ob-.95*(d-.28)), .18); op['L'].append((A, B, hk-ob))
-        op['W'] = W[:, :, 0].astype('f4'); f = gx(f, (Z_-W)*.80, .75)
-        if rz in ('m1', 'd2') and l == 'g': f = gmin(f, np.sqrt(((X-cm-.42*MD)/1.7)**2+((Y-cb+1.0*BL)/.85)**2+((Z_-.60*hk)/1.55)**2)*1.0-1.0, .28); op['car'] = (cm+.42*MD, cb-1.02*BL, .60*hk)          # guzek Carabella (s. 60)
-        if l == 'd' and prz == 'm': xz = cm+(.27 if rz in ('m1', 'd2', 'm3') else .0)*MD; f = np.maximum(f, .42-np.sqrt((X-xz)**2+(np.maximum(np.abs(Y-cb-BL*1.0)-.9, 0))**2+((Z_-.60*hk)*.75)**2)+0*f); op['sl'] = (xz, .60*hk); f = np.maximum(f, .26-np.sqrt((X-xz)**2+(np.maximum(cb+BL*.2-Y, 0))**2+(np.maximum(.62*hk-Z_, 0))**2))      # otwór ślepy i bruzda policzkowa
-        if rz == 'd1': f = gmin(f, np.sqrt(((X-cm-.35*MD)/1.9)**2+((Y-cb-.92*BL)/1.1)**2+((Z_-1.3)/1.1)**2)*1.1-1.1, .5); op['gb'] = (cm+.35*MD, cb+BL, 1.3)      # guzek boczny zęba mlecznego (s. 66)
+        op['W'] = W[:, :, 0].astype('f4'); f = gx(f, (Z_-W)*.76, .62)
+        if rz in ('m1', 'd2') and l == 'g': f = gmin(f, np.sqrt(((X-cm-.42*MD)/1.7)**2+((Y-cb+1.0*BL)/.85)**2+((Z_-.60*hk)/1.55)**2)*1.0-1.0, .5); op['car'] = (cm+.42*MD, cb-1.02*BL, .60*hk)          # guzek Carabella (s. 60)
+        if l == 'd' and prz == 'm': xz = cm+(.27 if rz in ('m1', 'd2', 'm3') else .0)*MD; f = np.maximum(f, .42-np.sqrt((X-xz)**2+(np.maximum(np.abs(Y-cb-BL*1.0)-.9, 0))**2+((Z_-.60*hk)*.75)**2)+0*f); op['sl'] = (xz, .60*hk); f = gx(f, .55-np.sqrt((X-xz)**2+(np.maximum(cb+BL*1.0-Y, 0))**2*.6+(np.maximum(.70*hk-Z_, 0))**2+.02), .5)      # otwór ślepy i bruzda policzkowa
+        if rz == 'd1': f = gmin(f, np.sqrt(((X-cm-.35*MD)/1.9)**2+((Y-cb-.84*BL)/1.1)**2+((Z_-1.3)/1.1)**2)*1.1-1.1, .8); op['gb'] = (cm+.35*MD, cb+BL, 1.3)      # guzek boczny zęba mlecznego (s. 66)
     else:
         jz = s_(-(Y-cb+.05*BL)/.35); wa = 1-jz; hg = np.clip(Z_/hk, 0, 1); sr = rz == 'c'; dz = l == 'd'
         f = f+(.62 if not dz else .34)*(.6 if sr else 1)*np.exp(-(q/.50)**2-((Z_-.60*hk)/(.27*hk))**2)*jz                                   # wklęsłość powierzchni językowej
@@ -69,11 +69,15 @@ def pole_zeba(a):
     if prz in 'icp' and not ml: kk = v[(v[:, 2] < -3) & (v[:, 2] > -8)]; cr = kk.mean(0) if len(kk) else np.zeros(3); f = f+.42*np.exp(-((Y-cr[1])/.75)**2)*s_((-Z_-3.2)/1.)*s_((Z_-v[:, 2].min()-2.2)/1.)*s_((np.abs(X-cr[0]-(X*0))-.55)/.3)         # rowki podłużne korzenia
     A = dict(i=1.25, c=1.2, p=.75, m=.42)[prz]*(.75 if ml else 1); hc = A*(np.clip(q, -1.3, 1.3)**2-np.clip(w, -1.3, 1.3)**2)*np.ones_like(Z_); hc = (hc if hc.shape == f.shape else np.broadcast_to(hc, f.shape))
     op['A'] = A; print(kl, S.k, 'MD', round(2*MD, 1), 'BL', round(2*BL, 1), round(time.time()-t0, 1), 's', flush=True); return kl, S, f.astype('f4'), op
+def taubin(v, t, ile=6):
+    e = np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]); import scipy.sparse as sp; W = sp.csr_matrix((np.ones(len(e)), (e[:, 0], e[:, 1])), shape=(len(v),)*2); W = sp.diags(1/np.maximum(np.asarray(W.sum(1)).ravel(), 1))@W
+    for _ in range(ile): v = v+.5*(W@v-v); v = v-.52*(W@v-v)
+    return v
 def szyjka(op, P): q = np.clip((P[..., 0]-op['cm'])/op['MD'], -1.3, 1.3); w = np.clip((P[..., 1]-op['cb'])/op['BL'], -1.3, 1.3); return op['A']*(q**2-w**2)
 def siatki(a):
     kl, S, f, op, ml = a; X, Y, Z_ = np.meshgrid(*S.osie(), indexing='ij', sparse=True); q = np.clip((X-op['cm'])/op['MD'], -1.3, 1.3); w = np.clip((Y-op['cb'])/op['BL'], -1.3, 1.3); hc = op['A']*(q**2-w**2); f = gf(f, .55); u = Z_-hc
     fk = f-.13*np.clip(u/1.2, 0, 1)-(.42*np.exp(-((u-.9)/.75)**2) if ml else .05*np.exp(-((u-.6)/.6)**2)); K = gx(fk, -u, .16); R_ = np.maximum(f, u-.45); o = []
-    for F in (K, R_): v, t = S.pow(F); v, t = bez_okruchow(v, t, .1); o.append((wygladz(v, t, .28), t))
+    for F in (K, R_): v, t = S.pow(F); v, t = bez_okruchow(v, t, .1); o.append((taubin(v, t), t))
     return kl, o
 def swiat(z, P): return z['o']+np.asarray(P, float)@z['R']
 def lok(z, P): return (np.asarray(P, float)-z['o'])@z['R'].T
@@ -88,7 +92,7 @@ if __name__ == '__main__':
             if n[0] == 'd': x[:, 0] += np.sign(x[:, 0])*g**.8*(1-g*.25)*1.6*(1 if l == 'd' else (x[:, 1] > 0)); x[:, 1] += np.sign(x[:, 1])*g*(1.4 if l == 'g' else 0)      # korzenie szeroko rozchylone (s. 66)
             else: rr = 1-.12*g; x[:, 0] *= rr; x[:, 1] *= rr
             u = poz+md/2; poz += md*1.01; P = np.array([np.interp(u, s, os_[:, j]) for j in range(3)]); T = np.array([np.interp(u-1.5, s, os_[:, j])-np.interp(u+1.5, s, os_[:, j]) for j in range(3)]); nb = min(NZ[:7], key=lambda q: np.linalg.norm(Z[l+q]['o']+Z[l+q]['R'][2]*4-P)); a_ = Z[l+nb]['R'][2]*.45+np.array([0, 0, -1 if l == 'g' else 1])*.55; a_ /= np.linalg.norm(a_); m = T-a_*(T@a_); m /= np.linalg.norm(m); b = np.cross(a_, m); b *= np.sign(b@Z[l+nb]['R'][1])
-            zl = (1455.2 if l == 'g' else 1456.6); top = P+a_*(hk*.5); P = P+np.array([0, 0, 0]); Z['m'+l+n] = dict(v=x, t=z['t'], o=P-a_*hk*.5, R=np.stack([m, b, a_])); Zd.append((l+n+'!', n, x, z['t'], hk, 1))
+            P = P+a_*1.7; Z['m'+l+n] = dict(v=x, t=z['t'], o=P-a_*hk*.5, R=np.stack([m, b, a_])); Zd.append((l+n+'!', n, x, z['t'], hk, 1))
     with Pool(4) as p: W = p.map(pole_zeba, sorted(Zd, key=lambda a: -len(a[2])), chunksize=1)
     F = {}; print('pola', round(time.time()-t0), 's')
     for kl, S, f, op in W: F['m'+kl[:-1] if kl[-1] == '!' else kl] = (S, f, op)

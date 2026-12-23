@@ -112,6 +112,7 @@
        "gdzie": "Po dwa zęby od linii pośrodkowej w każdej ćwiartce; widok od przodu i od strony jamy ustnej.",
        "nacz": {
         "t": [
+         "t-podoczodolowa",
          "tt-zebodolowe-gorne-przednie",
          "t-zebodolowa-dolna"
         ],
@@ -1117,6 +1118,7 @@
         "t": [
          "t-zebodolowa-dolna",
          "t-zebodolowa-gorna-tylna",
+         "t-podoczodolowa",
          "tt-zebodolowe-gorne-przednie"
         ],
         "z": [
@@ -1435,6 +1437,7 @@
        "nacz": {
         "t": [
          "t-zebodolowa-gorna-tylna",
+         "t-podoczodolowa",
          "tt-zebodolowe-gorne-przednie",
          "t-zebodolowa-dolna"
         ],

@@ -1,0 +1,9 @@
+[
+ {"id":"p-jelito-czcze / p-jelito-krete / p-krezka-jelita","co":"liczba tętnic jelitowych","opis":"t. III s. 264: 12–20 tętnic, 3–5 arkad; t. V s. 380, 382: 10–18 tętnic, łuki w 2–5 piętrach. W nacz wpisano '12–20 (w t. V: 10–18)', arkady 3–5 zostawiono."},
+ {"id":"p-trzustka / p-t-glowa","co":"ujścia żż. trzustkowo-dwunastniczych","opis":"t. III s. 346 upraszcza (ż. krezkowa górna albo wrotna); wpisano dokładniejsze z t. V s. 538, 541–542 (górna przednia → ż. żołądkowo-sieciowa prawa)."},
+ {"id":"p-trzustka","co":"liczba gałęzi trzustkowych t. śledzionowej","opis":"t. III s. 346: 3–5; t. V s. 378: liczne. Zostawiono 3–5 (region watroba)."},
+ {"id":"t-watrobowa-dodatkowa-dolna / -gorna (naczynia_braki)","co":"odmiany","opis":"Poza zakresem (zmienność); oznaczone polem zakres, nie rysować. Decyzja składającego, czy usunąć."},
+ {"id":"naczynia_braki – wpisy 'brak osobnego id'","co":"geometria","opis":"Nie sprawdzono na obrazie, czy linia rodzica obejmuje te gałęzie (np. gałęzie t. krętniczo-okrężniczej, t. pęcherzykowej); przed dorysowaniem porównać, by nie dublować."},
+ {"id":"p-przelyk-czesc-piersiowa","co":"liczba gałęzi przełykowych aorty","opis":"t. III s. 166: 4–5; t. V s. 360: 4–7. W p-przelyk podane obie, w części piersiowej 4–7 – zostawiono."},
+ {"id":"głowa (usta, zeby)","co":"zakres kontroli","opis":"Pola nacz narządów jamy ustnej, gardła, zębów i ślinianek nie porównywane strona po stronie z t. V s. 287–299 i 476–485; sprawdzone tylko id i spójność."}
+]

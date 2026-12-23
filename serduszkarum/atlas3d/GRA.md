@@ -53,3 +53,9 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 
 ## ZGODA NA START (użytkownik, 23.12, 13:30): „Tak, możesz równolegle robić grę, gdy atlas będzie w 75% skończony”
 75% liczymy tak: silnik i zakładka 15, regiony (6 × 7,5) 45, naczynia 10, kontrole i poprawki 15, plansze 7, składanie, testy i publikacja 8. Próg = wszystkie sześć regionów narysowane + silnik z zakładką + naczynia (albo równowartość). Od tej chwili gra idzie równolegle, ale atlas ma pierwszeństwo w miejscach dla agentów. Kolejność w grze: lista treści z Junqueiry i teksty (Sonnet), projekt gry i wzorcowy odcinek (Opus generał), propozycje maskotki do wyboru użytkownika, dopiero potem reszta trasy.
+
+## MASKOTKA – decyzja użytkownika (23.12, 13:40)
+„Nie rób 4 maskotek, zrób taką, tylko może inny odcień? To bez sensu zużywa kredyty, Opus niech zrobi jedną porządną na wzór tej; najważniejsze, żeby miała fajną mechanikę, słodko skakała itp.” (Zrzut: puchaty biały futrzak z czarnymi rogami, wielkimi niebieskimi oczami, małym czarnym noskiem i lekkim uśmiechem – postać z filmu „Critterz”.)
+- **Jedna maskotka, robi ją Opus (generał).** Styl ten sam: małe, okrągłe, BARDZO puchate stworzonko, wielkie błyszczące ciepłe oczy z odbiciem światła, mały nosek, delikatny uśmiech, krótkie łapki z ciemniejszymi poduszkami, miękkie studyjne światło.
+- **Nie kopiujemy tamtej postaci** (to cudzy bohater filmowy, a nasza strona jest publiczna): własna sylwetka i cechy. Nasza: futro w ciepłym odcieniu (np. miodowo-kremowe przechodzące w brzoskwiniowe na końcach uszu i ogona) zamiast białego, zamiast rogów długie, miękkie, oklapnięte uszy, które podskakują przy każdym kroku, puszysty ogon widoczny z kamery gry, bursztynowe lub zielone oczy, mała chusta albo plecaczek dla rozpoznania od tyłu. Bez rogów, bez białego futra, bez niebieskich oczu.
+- Najważniejszy jest ruch: słodki skok, sprężystość, miękkie lądowanie, drobne gesty w bezruchu.

@@ -44,6 +44,8 @@ def zbuduj(rap):
         uw = [l for l in r.stdout.splitlines() if l.startswith('UWAGA')]; rap.append(r.stdout.splitlines()[0]); rap += uw[:8]
     d = json.loads(czyt(T3+'/dane3d_pok.json')); m = json.loads(czyt(T3+'/mapa_pok.json')); un = d.pop('nacz', {}); EN = slownik_en(); en = {}
     dod = {}; f = T3+'/pok/naczynia.json'; N = json.loads(czyt(f)) if os.path.exists(f) else {}
+    for i, q in (N.get('nacz') or {}).items():       # gałązki dorysowane (naczynia.json: nacz → {narząd: {t: […], z: […]}}): świecą razem z naczyniami narządu, ale nie wydłużają spisu na karcie
+        if i in un: [un[i].__setitem__(u+'d', q[u]) for u in 'tz' if q.get(u)]
     # drzewo narządów: bez pola nacz (jest osobno), angielski z węzła albo ze słownika
     def pn(n):
         q = {k: n[k] for k in ('id', 'n', 'la', 'i', 'typ', 'r', 's', 'nr', 'cz', 'x', 'alias', 'pow') if n.get(k) not in (None, '', [])}; e = n.get('en') or next((EN[norma(l)] for l in re.split(r'[;,/]| s\. ', n.get('la') or '') if norma(l) in EN), None)

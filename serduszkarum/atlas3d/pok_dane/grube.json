@@ -14,6 +14,7 @@
     "t": [
      "t-krezkowa-gorna",
      "t-kretniczo-okreznicza",
+     "t-wyrostka-robaczkowego",
      "t-okreznicza-prawa",
      "t-okreznicza-srodkowa",
      "t-krezkowa-dolna",
@@ -26,6 +27,7 @@
     "z": [
      "z-krezkowa-gorna",
      "z-kretniczo-okreznicza",
+     "z-wyrostka-robaczkowego",
      "z-okreznicza-prawa",
      "z-okreznicza-srodkowa",
      "z-krezkowa-dolna",
@@ -609,7 +611,7 @@
          "z-krezkowa-dolna",
          "z-wrotna"
         ],
-        "tt": "Prawe 2/3 zaopatruje t. okrężnicza środkowa (z krezkowej górnej), biegnąca w krezce okrężnicy poprzecznej; lewą 1/3 gałąź wstępująca t. okrężniczej lewej (z krezkowej dolnej). Obie zespalają się łukiem, ale po podwiązaniu t. środkowej to zespolenie nie wystarcza i odcinek jelita obumiera.",
+        "tt": "Prawe 2/3 zaopatruje t. okrężnicza środkowa (z krezkowej górnej), biegnąca w krezce okrężnicy poprzecznej; lewą 1/3 gałąź wstępująca t. okrężniczej lewej (z krezkowej dolnej). Obie zespalają się łukiem, ale po podwiązaniu t. środkowej to zespolenie nie wystarcza i odcinek jelita obumiera. Pomagają też gałęzie sieciowe t. śledzionowej, biegnące w tylnej ścianie sieci większej.",
         "zt": "Z prawych 2/3 do ż. krezkowej górnej, z lewej 1/3 do krezkowej dolnej → ż. wrotna.",
         "s": "III 286–287; V 382–383, 388"
        },
@@ -913,7 +915,7 @@
        "z-biodrowa-wewnetrzna"
       ],
       "tt": "Trzy tętnice, licznie zespolone: nieparzysta odbytnicza górna (koniec krezkowej dolnej) – główny dopływ, do części kroczowej; parzyste odbytnicza środkowa (z biodrowej wewnętrznej) i dolna (ze sromowej wewnętrznej) – dolny odcinek i skóra odbytu. Do tylnej ściany dochodzą drobne gałązki t. krzyżowej pośrodkowej.",
-      "zt": "Ze splotów odbytniczych w dwie strony: ż. odbytnicza górna → krezkowa dolna → ż. wrotna; żż. odbytnicze środkowe i dolne → ż. biodrowa wewnętrzna → ż. główna dolna. To jedno z czterech zespoleń obu układów.",
+      "zt": "Ze splotów odbytniczych w dwie strony: ż. odbytnicza górna → krezkowa dolna → ż. wrotna; żż. odbytnicze środkowe → ż. biodrowa wewnętrzna, dolne → ż. sromowa wewnętrzna → ż. biodrowa wewnętrzna; dalej ż. główna dolna. To jedno z czterech zespoleń obu układów.",
       "s": "III 296; V 388, 390, 407–410, 535, 543"
      },
      "r": "odbytnica",
@@ -1338,7 +1340,8 @@
          "z-biodrowa-wewnetrzna"
         ],
         "zt": "Zespolenie odbytnicze: ż. odbytnicza górna → krezkowa dolna → ż. wrotna; żż. środkowe i dolne → ż. biodrowa wewnętrzna → ż. główna dolna.",
-        "s": "III 296; V 535, 543"
+        "s": "III 296; V 535, 543",
+        "t": []
        },
        "c": [
         {

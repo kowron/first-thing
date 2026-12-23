@@ -8,11 +8,11 @@ def dodaj(E):
     def poza(v, t, d=1.7, zas=4.5):
         """odsuwa mięsień od światła gardła, gdzie na nie zachodzi"""
         g = Gp(v); p = np.clip(d-g, 0, 5); tr = cKDTree(v); L = tr.query(v, k=24, distance_upper_bound=zas); q = np.where(np.isfinite(L[0]), np.r_[p, 0][L[1]], 0).max(1); q = np.where(np.isfinite(L[0]), np.r_[q, 0][L[1]], 0).sum(1)/np.maximum(np.isfinite(L[0]).sum(1), 1); n = np.stack([map_coordinates(gx[k], idx(v), order=1, mode='nearest') for k in range(3)], 1); n[:, 2] *= .3; n /= np.maximum(np.linalg.norm(n, axis=1), 1e-6)[:, None]; return v+n*q[:, None]*(g < 8)[:, None], t
-    lew = lambda n, d=3.4: poza(*baza_(n, 1.3, .3), d); ML = {}
+    lew = lambda n, d=3.4: (lambda q: (wygladz(q[0], q[1], 1.6), q[1]))(poza(*baza_(n, 1.3, .3), d)); ML = {}
     def lus(m): return m[0]*[-1, 1, 1]+[LU, 0, 0], m[1][:, ::-1]
     ML['gorny'] = lew('Left superior pharyngeal constrictor'); ML['srodkowy'] = lew('Right middle pharyngeal constrictor'); ML['dolny'] = lew('Left inferior pharyngeal constrictor'); E['ML'] = ML
     GT = dict(widok=[165, 4], sc=dict(mm=135)); GB = dict(widok=[118, 6], sc=dict(mm=135)); MP = ['p-m-dzwigacz-podniebienia', 'p-m-naprezacz-podniebienia', 'p-m-jezykowo-podniebienny', 'p-m-gardlowo-podniebienny', 'p-m-jezyczka', 'p-m-trabkowo-gardlowy']; ZW = ['p-zwieracz-gorny', 'p-zwieracz-srodkowy', 'p-zwieracz-dolny']; WN = ['p-gardlo', 'p-podniebienie-miekkie', 'p-jezyczek', 'p-luk-jezykowo-podniebienny', 'p-luk-gardlowo-podniebienny', 'p-migdalek-podniebienny']
-    for k, i, c, w in (('gorny', 'p-zwieracz-gorny', 620, [125, 6]), ('srodkowy', 'p-zwieracz-srodkowy', 460, [120, 4]), ('dolny', 'p-zwieracz-dolny', 560, [120, 2])): B(i, 'LP', ML[k], 'miesien', p=2, cel=int(c*.8), bl=.4, widok=w, sc=dict(mm=120))
+    for k, i, c, w in (('gorny', 'p-zwieracz-gorny', 620, [125, 6]), ('srodkowy', 'p-zwieracz-srodkowy', 460, [120, 4]), ('dolny', 'p-zwieracz-dolny', 560, [120, 2])): B(i, 'LP', ML[k], 'miesien', p=2, cel=int(c*.72), bl=.45, widok=w, sc=dict(mm=120))
     # części zwieraczy: łatki na powierzchni zewnętrznej (granice według początków)
     def cz(i, k, *F, w, mm=95, uk=()): ob(i, ML[k], *F, lambda v: 3.9-Gp(v), cel=120, d=.5, st='LP', bl=.3, widok=w, sc=dict(mm=mm, **({'ukryj': list(uk)} if uk else {})))
     n1 = lambda y0, z0, y1, z1, zn=1: (lambda v: zn*((v[:, 1]-y0)*(z1-z0)-(v[:, 2]-z0)*(y1-y0))/np.hypot(y1-y0, z1-z0))      # prosta w rzucie bocznym; + po jednej stronie

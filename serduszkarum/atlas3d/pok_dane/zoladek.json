@@ -29,8 +29,6 @@
     ],
     "tt": "Każde piętro ma własne źródło: szyja – t. tarczowa dolna, klatka piersiowa – gałęzie przełykowe aorty piersiowej (w t. III 4–5, w t. V 4–7) i gałązki tt. oskrzelowych, brzuch – 2–3 gałęzie przełykowe t. żołądkowej lewej i t. przeponowa dolna lewa. Gałązki sąsiednich pięter zespalają się ze sobą.",
     "zt": "Silne sploty w tkance podśluzowej, najsilniejsze na dole. Odpływ dwojaki: do ż. tarczowej dolnej, nieparzystej i nieparzystej krótkiej (ż. główna górna) oraz do ż. żołądkowej lewej (ż. wrotna). To zespolenie przełykowe: gdy przepływ przez wątrobę jest utrudniony, żyły błony śluzowej rozszerzają się żylakowato.",
-    "lt": "węzły szyjne głębokie, węzły śródpiersia tylnego i węzły przy wpuście żołądka",
-    "nt": "nn. błędne (lewy na ścianie przedniej, prawy na tylnej; pobudzają) i pień współczulny (hamuje); po przecięciu nn. błędnych ustają ruchy robaczkowe",
     "s": "III 166–167; V 360, 375, 507–508, 540, 543"
    },
    "c": [
@@ -51,8 +49,6 @@
       ],
       "tt": "Gałązki t. tarczowej dolnej (z pnia tarczowo-szyjnego t. podobojczykowej).",
       "zt": "Do ż. tarczowej dolnej, a więc do dorzecza ż. głównej górnej.",
-      "lt": "węzły szyjne głębokie",
-      "nt": "włókna nn. błędnych i pnia współczulnego",
       "s": "III 166–167; V 313, 486–487"
      },
      "r": "przelyk"
@@ -78,8 +74,6 @@
       ],
       "tt": "4–7 gałęzi przełykowych z prawego i przedniego obwodu aorty piersiowej oraz gałązki tt. oskrzelowych; górne zespalają się z t. tarczową dolną, dolne z t. żołądkową lewą.",
       "zt": "Do ż. nieparzystej i nieparzystej krótkiej → ż. główna górna.",
-      "lt": "węzły śródpiersia tylnego",
-      "nt": "nn. błędne i pień współczulny",
       "s": "III 166–167; V 360, 507–508"
      },
      "r": "przelyk"
@@ -102,8 +96,6 @@
       ],
       "tt": "2–3 gałęzie przełykowe z kolana t. żołądkowej lewej wstępują przez rozwór przełykowy; dochodzi też gałązka t. przeponowej dolnej lewej.",
       "zt": "Do ż. żołądkowej lewej → ż. wrotna. Tu właśnie dorzecze wrotne zespala się z dorzeczem ż. głównej górnej.",
-      "lt": "węzły przy wpuście żołądka",
-      "nt": "pnie nn. błędnych: lewy z przodu, prawy z tyłu",
       "s": "III 166; V 366–368, 375, 540, 543"
      },
      "r": "przelyk"
@@ -246,10 +238,12 @@
            "z-nieparzysta",
            "z-nieparzysta-krotka",
            "z-zoladkowa-lewa",
+           "z-przeponowe-dolne",
            "z-wrotna"
           ],
           "zt": "Zespolenie przełykowe: ż. żołądkowa lewa (ż. wrotna) ↔ żż. przełykowe → ż. nieparzysta i nieparzysta krótka (ż. główna górna); według t. V także żż. przeponowe (ż. główna dolna).",
-          "s": "III 166, 242; V 543"
+          "s": "III 166, 242; V 543",
+          "t": []
          },
          "r": "przelyk"
         }
@@ -477,8 +471,6 @@
     ],
     "tt": "Wszystkie trzy gałęzie pnia trzewnego tworzą dwa wieńce: na krzywiźnie mniejszej t. żołądkowa lewa (z pnia trzewnego) zespala się z żołądkową prawą (z wątrobowej właściwej), na większej t. żołądkowo-sieciowa lewa (ze śledzionowej) z prawą (z żołądkowo-dwunastniczej). Dno zaopatrują tt. żołądkowe krótkie ze śledzionowej.",
     "zt": "Wszystko do ż. wrotnej: żż. żołądkowe lewa i prawa wprost, żołądkowo-sieciowa lewa i żołądkowe krótkie przez ż. śledzionową, żołądkowo-sieciowa prawa przez krezkową górną. Przy wpuście ż. żołądkowa lewa zespala się z żyłami przełyku.",
-    "lt": "węzły żołądkowe górne (krzywizna mniejsza), żołądkowe dolne (krzywizna większa i odźwiernik), trzustkowo-śledzionowe (dno) → węzły trzewne",
-    "nt": "n. błędny lewy głównie na ścianie przedniej, prawy na tylnej (pobudzają ruchy i wydzielanie); współczulne ze splotu trzewnego (hamują)",
     "s": "III 242–244; V 374–379, 538–540"
    },
    "x": [
@@ -601,7 +593,6 @@
       ],
       "tt": "T. żołądkowa lewa zstępuje od wpustu, prawa nadchodzi od odźwiernika; zespalają się w wieniec tętniczy tuż przy krzywiźnie, między blaszkami sieci mniejszej.",
       "zt": "Żż. żołądkowe lewa i prawa – obie wprost do ż. wrotnej.",
-      "lt": "węzły żołądkowe górne",
       "s": "III 242–243; V 374–376, 540"
      },
      "c": [
@@ -639,7 +630,6 @@
       ],
       "tt": "Tt. żołądkowo-sieciowe prawa i lewa tworzą wieniec 1–2 cm od krzywizny, bo ta krzywizna najsilniej zmienia kształt; powyżej, do dna, dochodzą tt. żołądkowe krótkie.",
       "zt": "Lewa i krótkie do ż. śledzionowej, prawa do krezkowej górnej.",
-      "lt": "węzły żołądkowe dolne; u góry trzustkowo-śledzionowe",
       "s": "III 242–243; V 377–379, 538–539"
      },
      "r": "zoladek"
@@ -661,7 +651,6 @@
       ],
       "tt": "Gałęzie wpustowe t. żołądkowej lewej; zespalają się z gałązkami t. śledzionowej.",
       "zt": "Ż. żołądkowa lewa → ż. wrotna; tu zespolenie z żyłami przełyku.",
-      "lt": "węzły żołądkowe górne",
       "s": "V 375, 540, 543"
      },
      "c": [
@@ -735,7 +724,6 @@
         ],
         "tt": "Tt. żołądkowe krótkie z końcowego odcinka t. śledzionowej biegną w więzadle przeponowo-żołądkowym.",
         "zt": "Żż. żołądkowe krótkie → ż. śledzionowa → ż. wrotna.",
-        "lt": "węzły trzustkowo-śledzionowe",
         "s": "III 242–244; V 378, 538"
        },
        "c": [
@@ -852,7 +840,6 @@
         ],
         "tt": "T. żołądkowa prawa od góry, żołądkowo-sieciowa prawa od dołu; za odźwiernikiem zstępuje t. żołądkowo-dwunastnicza.",
         "zt": "Ż. przedodźwiernikowa krzyżuje przednią powierzchnię odźwiernika i uchodzi do ż. wrotnej.",
-        "lt": "węzły żołądkowe dolne (część leży za odźwiernikiem)",
         "s": "III 224, 243; V 376–377, 540"
        },
        "c": [
@@ -1134,14 +1121,13 @@
      "z-krezkowa-gorna",
      "z-jelita-czczego-i-kretego",
      "z-tdg-przednia",
+     "z-zoladkowo-sieciowa-prawa",
      "z-tdg-tylna",
      "z-trzustkowo-dwunastnicza-dolna",
      "z-wrotna"
     ],
     "tt": "T. krezkowa górna zaopatruje całe jelito cienkie z wyjątkiem bliższej połowy dwunastnicy, do której krew dochodzi z pnia trzewnego. Łuki trzustkowo-dwunastnicze i arkady krezki łączą wszystko w jedną całość, ale ostatnie tętniczki przy jelicie są czynnościowo końcowe.",
     "zt": "Do ż. krezkowej górnej, dalej do ż. wrotnej i wątroby.",
-    "lt": "naczynia mleczowe → węzły krezki → pień jelitowy",
-    "nt": "splot trzewny i nn. błędne",
     "s": "III 264–265; V 376–384, 538"
    },
    "c": [
@@ -1163,15 +1149,14 @@
       ],
       "z": [
        "z-tdg-przednia",
+       "z-zoladkowo-sieciowa-prawa",
        "z-tdg-tylna",
        "z-trzustkowo-dwunastnicza-dolna",
        "z-krezkowa-gorna",
        "z-wrotna"
       ],
       "tt": "Dwa łuki trzustkowo-dwunastnicze, przedni i tylny: tt. górne (z żołądkowo-dwunastniczej, obszar pnia trzewnego) zespalają się z gałęziami t. dolnej (z krezkowej górnej). Bliższą połowę dwunastnicy zaopatruje więc pień trzewny, dalszą – t. krezkowa górna.",
-      "zt": "Dolna do ż. krezkowej górnej, górna tylna wprost do ż. wrotnej, górna przednia do żołądkowo-sieciowej prawej.",
-      "lt": "naczynia mleczowe → węzły krezki → pień jelitowy",
-      "nt": "splot trzewny (współczulne) i nn. błędne",
+      "zt": "Górna przednia do ż. żołądkowo-sieciowej prawej, górna tylna wprost do ż. wrotnej, dolna (gałąź przednia i tylna) do ż. krezkowej górnej. Żyły ściany zrośniętej z tyłem brzucha łączą się z żyłami zaotrzewnowymi (dorzecze ż. głównej dolnej).",
       "s": "III 264–265; V 376–377, 379, 382, 538, 541–542"
      },
      "c": [
@@ -1349,18 +1334,15 @@
      "nacz": {
       "t": [
        "t-krezkowa-gorna",
-       "tt-jelita-czczego-i-kretego",
-       "t-kretniczo-okreznicza"
+       "tt-jelita-czczego-i-kretego"
       ],
       "z": [
        "z-jelita-czczego-i-kretego",
        "z-krezkowa-gorna",
        "z-wrotna"
       ],
-      "tt": "10–20 tętnic z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
+      "tt": "12–20 tętnic (w t. V: 10–18) z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę.",
       "zt": "Towarzyszą tętnicom, zespalają się jeszcze liczniej; do ż. krezkowej górnej → ż. wrotna.",
-      "lt": "naczynia mleczowe → 100–200 węzłów krezki → pień jelitowy → zbiornik mleczu",
-      "nt": "splot trzewny (współczulne, hamują ruchy) i nn. błędne (przyspieszają)",
       "s": "III 264–265; V 380–384, 538"
      },
      "c": [
@@ -1399,10 +1381,8 @@
        "z-krezkowa-gorna",
        "z-wrotna"
       ],
-      "tt": "10–20 tętnic z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
+      "tt": "12–20 tętnic (w t. V: 10–18) z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
       "zt": "Towarzyszą tętnicom, zespalają się jeszcze liczniej; do ż. krezkowej górnej → ż. wrotna.",
-      "lt": "naczynia mleczowe → 100–200 węzłów krezki → pień jelitowy → zbiornik mleczu",
-      "nt": "splot trzewny (współczulne, hamują ruchy) i nn. błędne (przyspieszają)",
       "s": "III 264–265; V 380–384, 538"
      },
      "c": [
@@ -1451,10 +1431,8 @@
        "z-krezkowa-gorna",
        "z-wrotna"
       ],
-      "tt": "10–20 tętnic z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
+      "tt": "12–20 tętnic (w t. V: 10–18) z lewego obwodu t. krezkowej górnej tworzy w krezce 3–5 pięter arkad; z ostatniej odchodzą prostopadle do jelita krótkie tętniczki proste, które obejmują cewę. Koniec jelita krętego zaopatruje t. krętniczo-okrężnicza.",
       "zt": "Towarzyszą tętnicom, zespalają się jeszcze liczniej; do ż. krezkowej górnej → ż. wrotna.",
-      "lt": "naczynia mleczowe → 100–200 węzłów krezki → pień jelitowy → zbiornik mleczu",
-      "nt": "splot trzewny (współczulne, hamują ruchy) i nn. błędne (przyspieszają)",
       "s": "III 264–265; V 380–384, 538"
      },
      "c": [

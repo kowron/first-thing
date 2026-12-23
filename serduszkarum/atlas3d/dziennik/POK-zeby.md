@@ -9,3 +9,4 @@
 # Dziennik POK – zlecenie POK-zeby (GEOMETRIA; generał)
 - 12:30 UTC: start; brief, ustalenia przeczytane. Teraz: drzewo zeby.json (pole gdzie), narzędzia nar_p/nar_g, baza.
 - 12:32 UTC: plan geometrii: pok_src/zb_zeby.py (pola wokselowe 16 zębów stałych z bazy + guzki/bruzdy własne, M3 i mleczne z przekształceń), zb_przekroj.py (model w przekroju, siekacze), zb_kosc.py (wyrostki z zębodołami), zb_slin.py (ślinianki, przewody, powięzie), zeby.py (złożenie). Punkty ujść z pok/usta.json.
+- 12:43 UTC: DZIAŁA pok_src/zb_zeby.py (6 s) → cache/pok_zb_zeby.pkl, cache/pok_zb_pola.pkl: 16 zębów stałych (z guzkami, bruzdami, M3) + 10 mlecznych, każdy: korona i korzeń; podgląd: python3 pok_src/zb_podglad.py z1.png -l 1 -w=0,5,-1,-155,1457,75. Teraz zb_kosc.py (wyrostki z zębodołami) i zb_przekroj.py (model przekrojowy).

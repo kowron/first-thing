@@ -35,7 +35,7 @@ def dodaj(E):
             p, nn = a; s = float(s_(p[None])[0]); lim = float(gr_(p[None])[0])
             if s > lim-1.6 or abs(p[0]-M) < .8 or do.query(p)[0] < 2.7 or p[2] < zc(p[1])-1.5: continue
             u = rng.random(); wl = .55+.85*np.clip((s-10)/38, 0, 1)
-            if u < .045+.10*(s < 16)+.06*(p[2] < zc(p[1])+3.5): Gz.append(bryla_obr(p, nn, [(.34, -.1), (.6, .55), (.42, 1.)], 5))
+            if u < .035+.08*(s < 16)+.045*(p[2] < zc(p[1])+3.5): Gz.append(bryla_obr(p, nn, [(.34, -.1), (.6, .55), (.42, 1.)], 5))
             elif u < .16: Co.append(stozek(p, nn, .34, wl*1.15, 4, [0, .55, 0]))
             else: Fi.append(stozek(p, nn, .27, wl, 3, [rng.uniform(-.1, .1), .22, 0]))
     print('nitkowate', len(Fi), 'stożkowate', len(Co), 'grzybowate', len(Gz))
@@ -55,7 +55,7 @@ def dodaj(E):
             if not len(q): continue
             p = q[0]; nn = zJ.naj([p])[2][0]
             if float(s_(p[None])[0]) < float(gr_(p[None])[0])+3 or abs(x) > 15: continue
-            r = rng.uniform(.95, 1.95); Ms.append(bryla_obr(p, nn, [(r, -.25), (r*.86, r*.3), (r*.36, r*.46)], 7))
+            r = rng.uniform(.95, 1.95); Ms.append(bryla_obr(p, nn, [(r, -.25), (r*.86, r*.3), (r*.36, r*.46)], 6))
     B('p-mieszki-jezykowe', 'S', polacz(*Ms), 'dziaslo', p2=1, p=3, cel=GOT_, bl=.01, widok=[180, 34], sc=dict(mm=48, ukryj=E['U_GORA']+E['U_TYL'], pokaz=['us-naglosnia']))
     ob('p-migdalek-jezykowy', J, lambda v: gr_(v)+2.2-s_(v), lambda v: np.abs(v[:, 0]-M)-15, lambda v: 1437-v[:, 2], lambda v: -.02-(gorna(v)[:, 1]*.9+gorna(v)[:, 2]*.45), cel=300, d=.45, widok=[180, 34], sc=dict(mm=55, ukryj=E['U_GORA']+E['U_TYL'], pokaz=['us-naglosnia', 'p-mieszki-jezykowe']))
     # ——— gruczoły języka: grudki pod powierzchnią
@@ -63,10 +63,10 @@ def dodaj(E):
     gp = np.array([(M+3.4+.9*np.cos(a)*(1+i % 2), -162.5+i*.85, 1451.6-.42*i+.6*np.sin(a*2)) for i, a in enumerate(np.linspace(0, 9, 13))]); B('p-gruczol-jezykowy-przedni', 'LP', gru(gp, 1.15+.25*np.sin(np.arange(13)*2.1)), 'gruczol', p2=1, lt=1, p=3, cel=620, bl=.12, widok=[62, -28], sc=dict(mm=48, ukryj=E['U_GORA']+E['U_DOL'], szklo=['p-jezyk']))
     gt = []
     for p in np.vstack([bg[2:]+[0, -1.6, .5], [pr[k] for k in range(int(np.searchsorted(Lp, LG+5)), len(pr)-14, 8)]]): gt.append(p-zJ.naj([p])[2][0]*2.1)
-    for k in range(7): q = zJ.rzut((M+40, -127.5+k*1.7, 1450-k), (-1, 0, 0))[0]; gt.append(q-zJ.naj([q])[2][0]*2.)
-    for c in pn[1:8]:
+    for k in range(0, 7, 2): q = zJ.rzut((M+40, -127.5+k*1.7, 1450-k), (-1, 0, 0))[0]; gt.append(q-zJ.naj([q])[2][0]*2.)
+    for c in pn[1:8:2]:
         for x in (5, 9.5): q = zJ.rzut((M+x, c[1]+22, c[2]+17), (0, -22, -17))[0]; gt.append(q-zJ.naj([q])[2][0]*2.2)
-    B('p-gruczoly-jezykowe-tylne', 'LP', gru(np.array(gt), rng.uniform(1., 1.5, len(gt))), 'gruczol', p2=1, lt=1, p=3, cel=1000, bl=.15, widok=[150, 38], sc=dict(mm=62, ukryj=E['U_GORA']+E['U_TYL']+['p-mieszki-jezykowe', 'p-brodawki-nitkowate', 'p-brodawki-stozkowate'], szklo=['p-jezyk'], pokaz=['us-naglosnia']))
+    B('p-gruczoly-jezykowe-tylne', 'LP', gru(np.array(gt), rng.uniform(1.1, 1.7, len(gt))), 'gruczol', p2=1, lt=1, p=3, cel=1000, bl=.15, widok=[150, 38], sc=dict(mm=62, ukryj=E['U_GORA']+E['U_TYL']+['p-mieszki-jezykowe', 'p-brodawki-nitkowate', 'p-brodawki-stozkowate'], szklo=['p-jezyk'], pokaz=['us-naglosnia']))
     # ——— rozcięgno, przegroda
     grz = tnij(vJ, tJ, lambda v: zc(v[:, 1])+.6-v[:, 2], lambda v: 1441-v[:, 2]); gl = lambda d: (odsun(*grz, -d, nJ[trJ.query(grz[0])[1]]), grz[1]); SM = dict(mm=70, ukryj=['p-jezyk']+E['U_GORA']+E['U_DOL']+E['BROD'])
     B('p-rozciegno-jezyka', 'S', grubo(*gl(1.2), .55), 'wiezadlo', p2=1, lt=1, p=3, cel=520, bl=.35, widok=[35, 32], sc=dict(SM, pokaz=E['M_ZEW']))
@@ -91,8 +91,8 @@ def dodaj(E):
     v, t = poz(PG, .7, .7); B('p-m-podluzny-gorny', 'S', (v, t, wPG(v), 40, 62), 'miesien', p2=1, p=3, cel=850, bl=.3, widok=[40, 34], sc=dict(MZ, pokaz=['p-m-podluzny-dolny', 'p-m-brodkowo-jezykowy'], ukryj=MZ['ukryj']+['p-m-rylcowo-jezykowy', 'p-m-gnykowo-jezykowy'])); B('p-m-podluzny-dolny', 'LP', PDO, 'miesien', p2=1, p=3, cel=420, bl=.15, widok=[70, -4], sc=MZ)
     v, t = poz(np.maximum(PG, CI), .35, .3); B('us-wew-podluzny', 'S', (v, t, wPG(v), 40, 62), 'miesien', p2=1, tlo=1, cel=900, bl=.25)
     B('us-wew-blona', 'S', poz(np.maximum(np.maximum(Jp, -(Jp+.95)), CI), .3, .2), 'sluzowka', p2=1, tlo=1, cel=1500, bl=.2); B('us-wew-rozciegno', 'S', poz(np.maximum(np.maximum(np.maximum(Jp+.95, -(Jp+1.75)), zd-ZZ), CI), .25, .2), 'wiezadlo', p2=1, tlo=1, cel=800, bl=.2)
-    B('us-wew-tlo', 'S', poz(np.maximum(Jp+1.8, -142.8-YY), .5, .4), 'jezyk', p2=1, tlo=1, cel=600, bl=.35); pz = E['G']['p-przegroda-jezyka']; clo = lambda m: poz(np.maximum(bry(m[0], m[1], .35), CI), .3, .2, .15); B('us-wew-przegroda', 'S', clo(pz), 'wiezadlo', p2=1, tlo=1, cel=200, bl=.15)
-    cu = polacz(*[clo(m) for m in (GEN, HYO, STY, PDO)]); B('us-wew-miesnie', 'LP', cu, 'miesien', p2=1, tlo=1, cel=900, bl=.25)
+    B('us-wew-tlo', 'S', poz(np.maximum(Jp+1.8, -142.8-YY), .5, .4), 'jezyk', p2=1, tlo=1, cel=600, bl=.35); pz = E['G']['p-przegroda-jezyka']; clo = lambda m: poz(np.maximum(bry(m[0], m[1], .35), CI), .3, .2, .15); B('us-wew-przegroda', 'S', (lambda S9, q: S9.pow(gf(np.maximum(np.maximum(d2, np.abs(q[..., 0]-M)-.5), Y0-q[..., 1]), .4)))(S2, S2.punkty()), 'wiezadlo', p2=1, tlo=1, cel=200, bl=.15)
+    E['PRZW'] = (GEN, HYO, STY, PDO); cu = polacz(*[clo(m) for m in (GEN, HYO, STY, PDO)]); B('us-wew-miesnie', 'LP', cu, 'miesien', p2=1, tlo=1, cel=900, bl=.25)
     sekc = lambda y, X_, z: float(Jp[int(round((M+X_-S_.x0[0])/S_.h)), int(round((y-S_.x0[1])/S_.h)), int(round((z-S_.x0[2])/S_.h))])
     PO, PI_ = [], []; zs = np.arange(1436, 1468, .25)
     for w in range(2):
@@ -108,18 +108,14 @@ def dodaj(E):
     B('p-m-poprzeczny-jezyka', 'LP', polacz(*PO), 'plat1', p2=1, p=3, cel=900, bl=.1, widok=[8, 8], sc=WEW); B('p-m-pionowy-jezyka', 'LP', polacz(*PI_), 'plat2', p2=1, p=3, cel=560, bl=.1, widok=[8, 8], sc=WEW); print('włókna: poprzeczne', len(PO), 'pionowe', len(PI_))
     bj = krzywa([(M+a, b, c) for a, b, c in ((7.6, -158, 1450.8), (8.8, -148, 1450.8), (9.2, -138, 1450.4), (8.8, -127, 1450))], 1.2); R.linia('p-bruzda-jezykowa-boczna', 'LP', bj, .8, l=LU, lt=1, p=3, widok=[74, 14], sc=dict(MZ, szklo=MZ['szklo']+['p-m-gnykowo-jezykowy']))
     # ——— język uniesiony: zgięcie przodu ku górze wokół osi poprzecznej (tylko do sceny dna jamy ustnej)
-    os2 = np.array([-146.5, 1452.])
     def zgnij(v):
-        v = np.array(v, float); q = np.clip((-147.5-v[:, 1])/21., 0, 1.15); a = np.radians(78)*q*(1-.25*q); y, z = v[:, 1]-os2[0], v[:, 2]-os2[1]; w = v.copy(); d = np.clip((-147.5-v[:, 1]), 0, None)          # odcinek przed osią układa się po łuku
-        s = d; k = np.radians(74)/21.; f = k*np.minimum(s, 24.); yc = np.where(s > 0, -147.5-np.sin(f)/k, v[:, 1]); zc_ = np.where(s > 0, os2[1]+(1-np.cos(f))/k, v[:, 2]); h = v[:, 2]-os2[1]; w[:, 1] = np.where(s > 0, yc+h*np.sin(f), v[:, 1]); w[:, 2] = np.where(s > 0, zc_+h*np.cos(f), v[:, 2]); return w
-    E['zgnij'] = zgnij; vu = zgnij(vJ); B('us-jezyk-uniesiony', 'S', (vu, tJ), 'jezyk', p2=1, tlo=1, cel=1500, bl=.3); zU = Pw(vu, tJ)
-    # wędzidełko: od powierzchni dolnej uniesionego języka do dna między brodawkami
-    dol = [zJ.rzut((M, y, 1420), (0, 0, 1)) for y in np.arange(-166., -149, 1.5)]; dol = zgnij(np.array([q[0] for q in dol if len(q)])); E['spod'] = dol; wd = np.array([np.linspace(0, 1, len(dol))]).T; dn = np.array([[M, -161.5+9*k, 1442.6+.2*k] for k in np.linspace(0, 1, len(dol))]); wol = krzywa([dol[0]+[0, .3, 0], (dol[0]+dn[0])/2+[0, 2.2, -.6], dn[0]], 1.); PU = dict(mm=62, widok=[0, 24], ukryj=['p-jezyk']+E['U_GORA']+E['BROD']+E['U_WN'], pokaz=['us-jezyk-uniesiony', 'us-dno', 'p-fald-podjezykowy', 'p-brodawka-podjezykowa', 'p-wedzidelko-jezyka', 'p-faldy-strzepiaste', 'p-zyla-gleboka-jezyka'])
-    E['PU'] = PU; sr_ = (dol+dn)/2+[0, 1.2, 0]; B('p-wedzidelko-jezyka', 'S', plachta([dol+[0, .6, .3], sr_, dn], .9, 1.), 'dziaslo', p2=1, lt=1, p=3, cel=300, bl=.12, widok=[16, 22], sc=dict(PU, mm=48))
-    fs = []; zy = []
-    for x, d in ((1, 0), (2, 1)): pass
-    U = np.linspace(0, 1, 16); fs = np.array([(M+4.2+4.6*u, -163.8+13.2*u) for u in U]); fsp = zgnij(np.array([zJ.rzut((a, b, 1420), (0, 0, 1))[0] for a, b in fs])); nf = zU.naj(fsp)[2]; fr = fsp+nf*(.75+.45*np.cos(np.arange(16)*2.4))[:, None]; B('p-faldy-strzepiaste', 'LP', grubo(*pasek_(fsp-nf*.4, fr), .5), 'warga', p2=1, lt=1, p=3, cel=200, bl=.05, widok=[14, 22], sc=dict(PU, mm=44))
-    zyl = zgnij(np.array([zJ.rzut((M+2.5+2.6*u, -164.4+14*u, 1420), (0, 0, 1))[0] for u in U])); zyl = zyl+zU.naj(zyl)[2]*.15; R.naczynie('p-zyla-gleboka-jezyka', 'LP', krzywa(zyl[::3], .8), [.4, .8, .9], 'z', l=LU, lt=1, p=3, widok=[14, 22], sc=dict(PU, mm=44))
+        v = np.array(v, float); s0, z0 = -143., 1452.; k = np.radians(96)/25; s = np.clip(s0-v[:, 1], 0, None); f = k*np.minimum(s, 26.); h = v[:, 2]-z0; m = s > 0; w = v.copy(); w[:, 1] = np.where(m, s0-np.sin(f)/k+h*np.sin(f)+6.5*np.clip(s/13, 0, 1), v[:, 1]); w[:, 2] = np.where(m, z0+(1-np.cos(f))/k+h*np.cos(f), v[:, 2]); return w
+    E['zgnij'] = zgnij; vu = zgnij(vJ); B('us-jezyk-uniesiony', 'S', (vu, tJ), 'jezyk', p2=1, tlo=1, cel=1600, bl=.3); zU = Pw(vu, tJ); prz = lambda x, z: (lambda q: q[0] if len(q) else np.array([x, np.nan, z]))(zU.rzut((x, -230, z), (0, 1, 0)))
+    PU = dict(mm=58, widok=[0, 20], ukryj=['p-jezyk', 'p-m-dwubrzuscowy', 'p-m-brodkowo-gnykowy', 'p-m-zuchwowo-gnykowy']+E['U_GORA']+E['BROD']+E['U_WN'], pokaz=['us-jezyk-uniesiony', 'us-dno', 'p-fald-podjezykowy', 'p-brodawka-podjezykowa', 'p-wedzidelko-jezyka', 'p-faldy-strzepiaste']); E['PU'] = PU
+    dol = np.array([prz(M, z) for z in np.linspace(1446.5, 1461.5, 12)]); dol = dol[~np.isnan(dol[:, 1])]; print('spód uniesionego języka', dol[0].round(1), dol[-1].round(1)); nd = len(dol); dn = np.array([[M, dol[0, 1]+1-(dol[0, 1]+1+160.8)*u, 1443.+.4*(1-u)] for u in np.linspace(0, 1, nd)]); sr_ = (dol+dn)/2+np.array([0, 1.8, -.8])*np.sin(np.linspace(0, 1, nd)*np.pi/2)[:, None]
+    B('p-wedzidelko-jezyka', 'S', plachta([dol+[0, .5, 0], sr_, dn], 1.1, 1.), 'warga', p2=1, lt=1, p=3, cel=300, bl=.12, widok=[24, 14], sc=dict(PU, mm=44)); U = np.linspace(0, 1, 16)
+    fsp = np.array([prz(M+9.4-5.4*u**.8, 1449.5+14.5*u) for u in U]); fsp = fsp[~np.isnan(fsp[:, 1])]; nf = zU.naj(fsp)[2]; fr = fsp+nf*(1.15+.55*np.cos(np.arange(len(fsp))*2.4))[:, None]; B('p-faldy-strzepiaste', 'LP', grubo(*pasek_(fsp-nf*.4, fr), .7), 'warga', p2=1, lt=1, p=3, cel=200, bl=.05, widok=[12, 14], sc=dict(PU, mm=44))
+    zyl = np.array([prz(M+4.4-2.*u, 1447.5+16*u) for u in U]); zyl = zyl[~np.isnan(zyl[:, 1])]; zyl = zyl+zU.naj(zyl)[2]*.1; R.naczynie('p-zyla-gleboka-jezyka', 'LP', krzywa(zyl[::3], .8), [.95, .9, .5], 'z', l=LU, lt=1, p=3, widok=[12, 14], sc=dict(PU, mm=44))
 GOT_ = 1e7
 def pasek_(A, B_):
     n = len(A); return np.vstack([A, B_]), np.array([(i, i+1, n+i) for i in range(n-1)]+[(i+1, n+i+1, n+i) for i in range(n-1)])
