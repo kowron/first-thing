@@ -6,3 +6,5 @@
 14:24 UTC: zrzuty pc wszystkich 181 (podglad/kontrola-usta), flagi tekstowe w scratchpad/kusta/flagi_tekst.py; oglądam arkusze 1-31.
 14:28 UTC: arkusze 0-22 obejrzane (m.in. brak podświetlenia części z bar warga/droga; dołki migdałkowe żółte wypukłe romby; poszarpane szczeliny w ścianie bocznej części nosowej).
 14:28 UTC: wszystkie 181 zrzutów pc obejrzane; teraz zbliżenia wątpliwych, telefon, unaczynienie.
+14:30 UTC: telefon (20 widoków) obejrzany. Teraz unaczynienie 13 pozycji.
+14:35 UTC: KONIEC. raporty/FLAGI-usta.json zapisany; niczego nie poprawiano.

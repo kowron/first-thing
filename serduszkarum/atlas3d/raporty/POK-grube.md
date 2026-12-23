@@ -22,7 +22,7 @@
 ## Dobre sceny do plansz
 `p-jelito-grube`, `p-okreznica-cechy`, `p-slepe-wnetrze`, `p-zastawka-okreznicy`, `p-zwieracz-zastawki-okreznicy`, `p-wyrostek-polozenia`, `p-krezka-okreznicy-esowatej`, `p-odb-wnetrze`, `p-slupy-odbytnicze`, `p-zwieracz-odbytu-zewnetrzny`, `p-odb-otoczenie`, `p-splot-odbytniczy-zewnetrzny`.
 
-# POPRAWKI po kontroli (23.12, ok. 14:35 UTC) – 47 flag i 9 braków
+# POPRAWKI po kontroli (23.12, ok. 14:35 UTC) – 45 flag i 9 braków
 **Stan: 130/130 pozycji z miejscem, 74,1 tys. trójkątów, `sprawdz grube` 0 uwag.** Wyżej nieaktualne: 116 pozycji, punkt Lanza, przebieg wyrostka, stary zwieracz, dźwigacz i sploty.
 ## Flagi – jak rozstrzygnięte
 - **Lanz:** słuszna; pozycja i linia usunięte, nazwa zostaje w opisie ujścia wyrostka (książka nie podaje położenia).

@@ -18,7 +18,7 @@ const woda = new THREE.Mesh(new THREE.PlaneGeometry(60, 60).rotateX(-Math.PI / 2
 let m, jak = q.get('j') || undefined
 const nowa = j => { const p = m && [m.obj.position.clone(), m.obj.rotation.y]; if (m) m.zwolnij(); m = maskotka(THREE, { jakosc: j, oczy: q.get('oczy') || undefined }); sc.add(m.obj); if (p) { m.obj.position.copy(p[0]); m.obj.rotation.y = p[1] } jak = m.jakosc; if ($('#jak')) $('#jak').value = jak; return m }
 nowa(jak)
-const rozmiar = () => { const w = innerWidth, h = innerHeight; R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.setSize(w, h, false); kam.aspect = w / h; kam.updateProjectionMatrix() }; rozmiar(); addEventListener('resize', rozmiar)
+const rozmiar = () => { const w = innerWidth, h = innerHeight; R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.setSize(w, h, false); kam.aspect = w / h; if (!proba && h > w) kam.setViewOffset(w, h, 0, h * 0.06, w, h); else kam.clearViewOffset(); kam.updateProjectionMatrix() }; rozmiar(); addEventListener('resize', rozmiar)
 
 const we = { ruch: 0, bieg: false, skret: 0, skok: false, plyw: false, nurk: false, slizg: false, ciasno: 0, radosc: false, zdziwienie: false, spij: false, otrzep: false }
 if (proba) { ziemia.visible = !q.has('tlo'); window.P = { THREE, m: () => m, nowa, we, sc, kam, R, woda, ziemia, rysuj() { R.render(sc, kam) }, krok(n, dt = 1 / 60, f) { let z; for (let i = 0; i < n; i++) { if (f) f(i); z = m.krok(dt, we) } return z } }; document.body.classList.add('proba') }
@@ -42,7 +42,7 @@ else {
     kh += ((x || (we.ruch && !y ? 0.35 : 0)) * 2.2 - kh) * Math.min(1, dt * 6); m.obj.rotation.y -= kh * dt; const vc = we.slizg ? 3 : we.ciasno ? 0.5 : (we.ruch * (we.bieg ? m.predkosc.bieg : m.predkosc.chod) * (we.plyw ? 0.8 : 1)); vb += (vc - vb) * Math.min(1, dt * 7); we.v = we.slizg || we.plyw ? undefined : vb
     m.obj.position.x -= Math.sin(m.obj.rotation.y) * vb * dt; m.obj.position.z -= Math.cos(m.obj.rotation.y) * vb * dt; woda.visible = we.plyw; woda.position.set(m.obj.position.x, we.nurk ? 1.5 : 0.55, m.obj.position.z)
     m.krok(dt, we)
-    const p = m.obj.position, a = widok === 'gra' ? m.obj.rotation.y : az, e = widok === 'gra' ? 0.26 : el, d = widok === 'gra' ? 2.35 : od; cel.lerp(v.set(p.x, 0.62, p.z), Math.min(1, dt0 * 10)); v.set(cel.x + Math.sin(a) * Math.cos(e) * d, cel.y + Math.sin(e) * d, cel.z + Math.cos(a) * Math.cos(e) * d); poz.lerp(v, Math.min(1, dt0 * (widok === 'gra' ? 5 : 14))); kam.position.copy(poz); kam.lookAt(cel); sl.position.set(p.x + 1.6, 3.2, p.z + 2.2); sl.target.position.copy(p); sl.target.updateMatrixWorld()
+    const p = m.obj.position, a = widok === 'gra' ? m.obj.rotation.y : az, e = widok === 'gra' ? 0.26 : el, d = (widok === 'gra' ? 2.35 : od) * Math.max(1, 0.72 / kam.aspect); cel.lerp(v.set(p.x, 0.62, p.z), Math.min(1, dt0 * 10)); v.set(cel.x + Math.sin(a) * Math.cos(e) * d, cel.y + Math.sin(e) * d, cel.z + Math.cos(a) * Math.cos(e) * d); poz.lerp(v, Math.min(1, dt0 * (widok === 'gra' ? 5 : 14))); kam.position.copy(poz); kam.lookAt(cel); sl.position.set(p.x + 1.6, 3.2, p.z + 2.2); sl.target.position.copy(p); sl.target.updateMatrixWorld()
     R.render(sc, kam); klatki++; if (t - tk > 1000) { $('#inf').textContent = `${Math.round(klatki * 1000 / (t - tk))} kl./s · ${m.trojkaty().toLocaleString('pl')} trójkątów · ${R.info.render.calls} rysowań · ${m.stan.gest || ''}`; klatki = 0; tk = t }
   }, v = new THREE.Vector3(); petla()
 }
