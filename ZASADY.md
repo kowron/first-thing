@@ -23,6 +23,13 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Ryciny: wyłącznie własne rysunki; nic z Bochenka, Nettera ani bajersa. Źródłem ryciny jest tekst notatki.
 - Repozytorium jest publiczne: nie zapisywać skanów, tekstu OCR, bajersa, zdjęć preparatów ani danych osobowych. Gałąź `ccr-79d058ec-io05az`, bez PR.
 
+## Podręcznik (notatki) = cała anatomia z Bochenka (zasada użytkownika, 24.12.2026)
+- Anatomia pokryta „na 1000%”, zdanie po zdaniu, ale własnymi słowami i czytelniej niż w książce. Zgodna ma być nie tylko treść, ale i narracja: określenia kształtu, barwy, porównania i liczby takie jak u Bochenka (prowadzący o nie pyta: „nerkowaty”, a nie „owalny”).
+- Pomijamy: streszczenia, unerwienie, chłonkę, zmienności, wady, choroby, praktykę lekarską, rozwój, cytologię i histologię. Reszty nie skracać „bo zwięźlej”: po odjęciu tych rzeczy długość ma wyjść podobna. Na siłę nie wydłużać.
+- Sposób pracy: rejestr zdań książki (co potrzebne, co nie), potem scalony tekst, potem osobna kontrola każdego zdania.
+- Pokarmowy: studenci mają przypięte notatki, więc akapity zostają, a braki dochodzą obok; każda notatka ma trafić na właściwe miejsce. Moczowo-płciowy można przepisywać swobodniej.
+- Nowe ryciny tylko za zgodą użytkownika, z uzasadnieniem, dopiero po przepisaniu rozdziałów.
+
 ## Źródła i stare nazwy
 - t. III (trawienny) – wydanie 1955; t. IV – 1958; naczynia wg t. V. W skanie t. III brak s. 232–233 (błona mięśniowa żołądka).
 - Skany to stare wydania. Gdy użytkownik cytuje nowe wydanie, przyjąć jego nazwę i starą dać w nawiasie (np. fałd kieszonki krtaniowej = fałd przedsionkowy).
