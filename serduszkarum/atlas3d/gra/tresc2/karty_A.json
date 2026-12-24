@@ -168,12 +168,12 @@
   "t": "Rogowacenie nabłonka jamy ustnej",
   "la": "epithelium stratificatum squamosum",
   "en": "~Stratified squamous epithelium",
-  "kr": "Nabłonek jamy ustnej bywa rogowaciejący, częściowo rogowaciejący lub nierogowaciejący, zależnie od miejsca. Przeważa ten ostatni, a złuszczone komórki, inaczej niż w naskórku, zachowują swoje jądra.",
+  "kr": "Nabłonek jamy ustnej bywa rogowaciejący, częściowo rogowaciejący lub nierogowaciejący, zależnie od miejsca. Przeważa ten ostatni. Komórki złuszczone z nabłonka nierogowaciejącego i częściowo rogowaciejącego, inaczej niż w naskórku, zachowują jądra.",
   "wi": "## Od czego to zależy\nW całej jamie ustnej nabłonek jest wielowarstwowy płaski, lecz stopień rogowacenia zmienia się razem z miejscem. Wyróżnia się trzy odmiany: rogowaciejącą, częściowo rogowaciejącą i nierogowaciejącą. Najwięcej powierzchni pokrywa nierogowaciejąca, a rogowaciejącą znajdziesz głównie na dziąsłach i podniebieniu twardym. Zrogowaciałe warstwy dobrze znoszą ścieranie, dlatego trafiają tam, gdzie pokarm mocno trze o śluzówkę.\n\n## Jądra zdradzają nabłonek\nSpłaszczone komórki z wierzchu stale odpadają do światła, podobnie jak w skórze. Ale jest istotna różnica: komórka złuszczona z nabłonka nierogowaciejącego albo częściowo rogowaciejącego nadal ma jądro. W naskórku złuszczone komórki jąder już nie mają.\n\n## Straż w nabłonku\nNa całym obszarze jamy ustnej w nabłonku siedzą komórki prezentujące antygen. Przywędrowały tam z krwi i należą do układu odpornościowego. Ten sam nabłonek ma też bogate unerwienie czuciowe, i to na całym obszarze jamy ustnej.",
   "punkty": [
    "Trzy odmiany rogowacenia zależnie od miejsca",
    "Przeważa nabłonek nierogowaciejący",
-   "Złuszczone komórki zachowują jądra",
+   "Jądra po złuszczeniu: nierogowaciejący i częściowo rogowaciejący",
    "Komórki prezentujące antygen przybywają z krwi"
   ],
   "tab": [
@@ -376,8 +376,8 @@
    "opis": "polana między kępami brodawek nitkowatych"
   },
   "t": "Cztery typy brodawek i brodawki nitkowate",
-  "la": "papillae linguales",
-  "en": "~Filiform, fungiform and foliate papillae",
+  "la": "papillae linguales; papillae filiformes",
+  "en": "Lingual papillae; filiform papillae",
   "kr": "Brodawki to uwypuklenia śluzówki o różnych kształtach i zadaniach, jest ich cztery typy. Nitkowate są najliczniejsze, stożkowate i silnie zrogowaciałe: dają językowi szorstkość i nie mają kubków smakowych.",
   "wi": "## Cztery rodzaje\nBrodawki językowe to wyniosłości błony śluzowej różniące się formą i funkcją. Wyróżnia się nitkowate, grzybowate, liściaste i okolone. Ta karta zajmuje się pierwszymi, pozostałe mają własne. Wszystkie leżą przed bruzdą graniczną, na grzbiecie lub bokach języka, a okolone tuż przed nią.\n\n## Po czym poznać nitkowate\nSą długie i stożkowate, a na grzbiecie języka jest ich najwięcej. Ich nabłonek mocno rogowacieje, więc powierzchnia wygląda na szarą albo białawą. To z nich bierze się szorstkość języka. Na przekroju widać je jako ostro zakończone uniesienia tkanki łącznej, pokryte nabłonkiem wielowarstwowym płaskim.\n\n## Do czego służą\nSzorstka powierzchnia działa jak tarka: pomaga przesuwać pokarm podczas żucia. Nie służą do smakowania. W ich nabłonku nie ma ani jednego kubka smakowego, w odróżnieniu od pozostałych trzech typów.\n\n## Szczegóły na kolokwium\nGrzybowate też rogowacieją, ale tylko lekko. Podsumowanie rozdziału idzie dalej: z nabłonkiem rogowaciejącym wymienia same nitkowate, a pozostałe trzy typy nazywa nierogowaciejącymi.",
   "punkty": [
@@ -652,12 +652,12 @@
    "opis": "między pęczkami mięśni języka"
   },
   "t": "Zakażenia ust: opryszczka, pleśniawki, naloty",
-  "kr": "Herpes simplex 1 daje pęcherzyki i nadżerki, wirus Epsteina-Barr białe naloty po bokach języka, a drożdżak Candida albicans pleśniawki na grzbiecie. Ryzyko rośnie przy słabej odporności.",
+  "kr": "Herpes simplex 1 daje pęcherzyki i nadżerki, wirus Epsteina-Barr może wywołać białe naloty po bokach języka, a drożdżak Candida albicans daje pleśniawki na grzbiecie. Opryszczce i pleśniawkom sprzyja słaba odporność.",
   "wi": "## Trzy sprawcy\nPrzy zakażeniach w jamie ustnej warto zapamiętać trzy rzeczy: sprawcę, miejsce zmian i to, kto choruje. Układ odpornościowy jamy ustnej nie chroni przed wszystkimi zakażeniami, dlatego takie zmiany się zdarzają.\n\n## Opryszczka\nHerpes simplex 1 zabija zakażone komórki nabłonka. Powstają pęcherzyki surowicze (wypełnione wodnistym płynem) albo owrzodzenia na śluzówce ust lub skórze obok warg. Często bolą i występują w skupiskach. Zmiana w ustach nazywa się nadżerką, a na skórze wykwitem opryszczki. Wirus przebywa w miejscowych nerwach i przenosi się do nabłonka, gdy obrona słabnie: przy stresie, gorączce, chorobie lub urazie skóry.\n\n## Naloty na języku\nBiałe naloty po bokach języka, czyli leukoplakię, może wywoływać wirus Epsteina-Barr. Pleśniawki to białe plamki na grzbiecie języka przypominające zsiadłe mleko. Odpowiada za nie grzyb, drożdżak Candida albicans. Zwykle chorują noworodki i osoby z niedoborami odporności.",
   "punkty": [
    "HSV-1: pęcherzyki, nadżerki, wykwit na skórze",
    "Ujawnia się przy osłabieniu odporności, z nerwów do nabłonka",
-   "Epstein-Barr: naloty po bokach języka",
+   "Epstein-Barr: możliwy sprawca nalotów po bokach języka",
    "Candida albicans: pleśniawki na grzbiecie, noworodki i niedobory odporności"
   ],
   "tab": [

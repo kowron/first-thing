@@ -117,3 +117,5 @@
 - 23:51: START wf_noc2.js (8 punktów).
 - 1:30 (24.12): kontrola: PRZEJŚCIA, WYGLĄD, NAUKA, BUDOWA-1..3, KARTY3/KONTROLA3/FLAGI3 wszystkie skończone; pracuje WPIĘCIE-NAUKI (161 kart, 12 nowych miejsc). Zużycie od 23:50 ok. 32 jednostki (ok. 1/3 limitu). Próba 9 = w1.out.js (c2ade0f8).
 - 1:33: próba 9 (w1, sha1 c2ade0f8) na prywatnej stronie, wersja 1798072260-cbf2.
+- 1:40: kopia w repo zrobiona; obejrzane klatki startu (maskotka „zanurzona” w języku to tylko moment lądowania). Następna kontrola 3:05.
+- 2:25: przebieg nocny skończony (23 agentów, 0 błędów). Próba 10 = n2_15 (sha1 ea947ee1: 12 nowych miejsc, 161 kart J, 512 pytań, nauka, treść po końcowej kontroli) na prywatnej stronie. Bezpieczna kopia: cache/pt/n2_15.out.js. Zużycie od 23:50 ok. 40 jednostek (ok. 35–40%). Nie wyszło pół na pół (granie bota 59–78 min, czytanie 2 h 10–2 h 40): druga fala miejsc.

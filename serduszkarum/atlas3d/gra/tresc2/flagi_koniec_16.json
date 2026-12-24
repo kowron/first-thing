@@ -1,0 +1,86 @@
+[
+ {
+  "id": "p-16-zoltaczka-noworodka-3",
+  "rodzaj": "blad",
+  "co": "Ocen, zdanie C „Fotoizomer wydalają głównie drogi żółciowe” ma klucz Fałsz, a książka tego nie rozstrzyga: pisze tylko, że fotoizomer MOŻE zostać wydalony przez nerki, i nic o udziale dróg żółciowych. Wyjaśnienie („mogą go wydalić nerki”) nie obala zdania. Zamienić C na zdanie, które książka wprost rozstrzyga, np. „Fotoizomer powstaje z bilirubiny sprzężonej” (Fałsz).",
+  "ksiazka": "„niesprzężona bilirubina przekształcana jest w rozpuszczalny w wodzie fotoizomer, który może zostać wydalony przez nerki”.",
+  "strona": "367"
+ },
+ {
+  "id": "k-16-przypadek-slinianka",
+  "rodzaj": "blad",
+  "co": "wi: „Takiemu zapaleniu mogą towarzyszyć suche oczy…”. W książce są SWĘDZĄCE oczy, nie suche (suche to dopisek z wiedzy ogólnej). Poprawka: „swędzące oczy”.",
+  "ksiazka": "Pytanie 9: „z powodu swędzących oczu, suchości w jamie ustnej, trudności w przełykaniu, utraty smaku, chrypki, zmęczenia i obrzęku ślinianek przyusznych”.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-enzymy-trzustkowe-3",
+  "rodzaj": "dwuznaczne",
+  "co": "Ocen, zdanie D „Ziarna w szczycie komórki są cechą komórek wydzielających śluz” ma klucz Fałsz, ale komórki śluzowe też mają ziarnistości w części wierzchołkowej (mówi to karta k-16-komorki-sluzowe), więc student słusznie może zaznaczyć Prawdę. Poprawka np.: „Ziarna zymogenu w szczycie komórki to cecha komórek wydzielających śluz” albo „…leżą przy podstawie komórki”.",
+  "ksiazka": "„licznymi ziarnami zymogenu w swej szczytowej części, co jest cechą charakterystyczną komórek wydzielających białka” (s. 356); „W swojej wierzchołkowej części komórki śluzowe zawierają ziarnistości z hydrofilnymi mucynami” (s. 353).",
+  "strona": "353, 356"
+ },
+ {
+  "id": "k-16-banka",
+  "rodzaj": "blad",
+  "co": "wi: przewód dodatkowy to „druga, niezależna droga soku trzustkowego”. Książka nie mówi, że niezależna; na ryc. 16-19 przewód dodatkowy odchodzi od przewodu głównego, a tabliczka b-przewod-dodatkowy też mówi o ujściu do przewodu głównego. Wyrzucić „niezależna”.",
+  "ksiazka": "„przewód trzustkowy dodatkowy uchodzi do dwunastnicy w brodawce mniejszej” (podpis i rysunek ryc. 16-19, połączony z przewodem głównym).",
+  "strona": "369"
+ },
+ {
+  "id": "k-16-przewod-zolciowy",
+  "rodzaj": "dopisek",
+  "co": "wi: gruczoły śluzowe to „jedyna cecha, która odróżnia” przewód pęcherzykowy od pozostałych dużych dróg; „reszta ściany ma ten sam plan”. Książka nigdzie nie mówi, że to jedyna różnica. Wyrzucić to zdanie.",
+  "ksiazka": "„Blaszka właściwa… i błona podśluzowa są stosunkowo cienkie, z gruczołami śluzowymi w niektórych obszarach przewodu pęcherzykowego”.",
+  "strona": "368–369"
+ },
+ {
+  "id": "k-16-przewody-lacza-sie",
+  "rodzaj": "dopisek",
+  "co": "wi: rak wątrobowokomórkowy łączy się z zaburzeniami nabytymi „a nie wrodzonymi”. Przeciwstawienia w książce nie ma; student wyniesie, że choroby wrodzone nie mają związku. Wyrzucić „a nie wrodzonymi”.",
+  "ksiazka": "„Patogeneza raka wątroby (raka wątrobowokomórkowego) jest związana z różnymi nabytymi zaburzeniami, takimi jak przewlekłe wirusowe zapalenie wątroby (typu B lub C) czy marskość wątroby”.",
+  "strona": "368"
+ },
+ {
+  "id": "k-16-watroba",
+  "rodzaj": "sprzecznosc",
+  "co": "Dwie karty mówią co innego: ta (i tab „wychodzą”) wypuszcza przez wrota przewód wątrobowy WSPÓLNY, a k-16-przewody-lacza-sie: wątrobę opuszczają prawy i lewy, a wspólny „powstaje dopiero z nich” i nie należy ich mylić. Sama książka jest tu niespójna (s. 360 kontra s. 364), więc dodać jedno zdanie, że przy wrotach (s. 360) książka wymienia wspólny, a przy drogach żółciowych (s. 364) prawy i lewy.",
+  "ksiazka": "s. 360: „wychodzą stąd żyła wątrobowa, naczynia limfatyczne i żółciowy przewód wątrobowy wspólny”; s. 364: „tworzą prawy oraz lewy przewód wątrobowy, które opuszczają wątrobę”.",
+  "strona": "360, 364"
+ },
+ {
+  "id": "k-16-hepatocyt-wnetrze",
+  "rodzaj": "dopisek",
+  "co": "wi: kwasochłonność cytoplazmy „Zawdzięcza to licznym mitochondriom”. Książka podaje obie cechy obok siebie, bez przyczyny. Napisać: „jest kwasochłonna i bogata w mitochondria”.",
+  "ksiazka": "„z dużymi, okrągłymi, centralnie ulokowanymi jądrami komórkowymi i kwasochłonną, bogatą w mitochondria cytoplazmą”.",
+  "strona": "360"
+ },
+ {
+  "id": "k-16-ser",
+  "rodzaj": "nieścisle",
+  "co": "kr: „Długa terapia takimi lekami zwiększa jej ilość” (i wi: „przedłużona terapia… zwiększa”) podaje to jako pewnik; książka mówi „w niektórych warunkach może”. Dodać „może”.",
+  "ksiazka": "„W niektórych warunkach przedłużona terapia tymi lekami może prowadzić do zwiększenia ilości SER w hepatocytach”.",
+  "strona": "366"
+ },
+ {
+  "id": "k-16-przewod-trzustkowy",
+  "rodzaj": "nieścisle",
+  "co": "kr i tytuł: przez PRZEWÓD GŁÓWNY płynie 1,5 l na dobę („Dziennie płynie nim ok. 1,5 litra”). Książka przypisuje 1,5 l całej części zewnątrzwydzielniczej, a jest jeszcze przewód dodatkowy. Napisać: „Trzustka oddaje ok. 1,5 l…”.",
+  "ksiazka": "„Część zewnątrzwydzielnicza trzustki wydziela ok. 1,5 l zasadowego soku trzustkowego dziennie i dostarcza go bezpośrednio do dwunastnicy”.",
+  "strona": "357"
+ },
+ {
+  "id": "k-16-przewody-prazkowane",
+  "rodzaj": "dopisek",
+  "co": "wi („Szczegóły”): „Zmiana dotyczy przede wszystkim sodu”, choć ta sama karta i s. 351 mówią o dużych ilościach Na+ i Cl−. Zostawić tylko to, że w pytaniu o zniszczone przewody (s. 372, pyt. 9) odpowiedzią jest Na+.",
+  "ksiazka": "„resorbują z niej duże ilości jonów Na+ i Cl−”.",
+  "strona": "351, 354"
+ },
+ {
+  "id": "k-16-boch-watroba",
+  "rodzaj": "granica",
+  "co": "Drobne, do decyzji (poprzednia runda zostawiła bez zmian): zbieralna tabliczka, której cała treść to wiedza ze szkoły podstawowej („pod przeponą, po prawej stronie, ponad żołądkiem i jelitami”). Użytkownik: żadna kuleczka nie może mieć tematu z P0–P2.",
+  "ksiazka": "Tabliczka z Bochenka (III 299–300), nie z Junqueiry.",
+  "strona": "III 299–300"
+ }
+]

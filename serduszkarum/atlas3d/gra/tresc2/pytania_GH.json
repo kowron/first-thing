@@ -2288,7 +2288,7 @@
   "id": "p-16-ser-1",
   "karta": "k-16-ser",
   "typ": "kolokwium",
-  "p": "Które organellum hepatocytu rozrasta się przy długim braniu barbituranów?",
+  "p": "Które organellum hepatocytu może się rozrosnąć przy długim braniu barbituranów?",
   "odp": [
    "Siateczka szorstka.",
    "Lizosomy.",
@@ -3016,7 +3016,7 @@
   "odp": [
    "Żółtaczkę daje też nieprawidłowe wydalanie gotowego glukuronianu.",
    "Światło przyspiesza sprzęganie w siateczce gładkiej.",
-   "Fotoizomer wydalają głównie drogi żółciowe.",
+   "Fotoizomer powstaje z bilirubiny sprzężonej.",
    "Stosuje się niebieskie światło zwykłych świetlówek."
   ],
   "ok": [
@@ -3028,7 +3028,7 @@
   "dlaczego": [
    "Prawda: nie tylko brak jego wytwarzania.",
    "Fałsz: zmienia bilirubinę niesprzężoną, omijając sprzęganie.",
-   "Fałsz: mogą go wydalić nerki.",
+   "Fałsz: powstaje z niesprzężonej.",
    "Prawda: nie potrzeba specjalnego źródła."
   ],
   "str": "367",
@@ -3322,7 +3322,7 @@
   "dlaczego": [
    "Fałsz: tylko w niektórych jego obszarach.",
    "Fałsz: opisuje się je w pęcherzykowym.",
-   "Prawda: to jego wyróżnik.",
+   "Prawda: tylko w niektórych, nie na całej długości.",
    "Fałsz: opisuje się je w pęcherzykowym.",
    "Fałsz: poprawne jest tylko zdanie C.",
    "Fałsz: poprawne jest tylko zdanie C."

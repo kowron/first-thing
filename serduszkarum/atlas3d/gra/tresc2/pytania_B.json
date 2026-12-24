@@ -252,8 +252,8 @@
   "typ": "kolokwium",
   "p": "Które zdanie o refluksie jest prawdziwe?",
   "odp": [
-   "Przełyk Barretta to metaplazja nabłonka wielowarstwowego płaskiego.",
-   "Przełyk Barretta to metaplazja nabłonka jednowarstwowego walcowatego.",
+   "W przełyku Barretta przemianie ulega nabłonek wielowarstwowy płaski.",
+   "W przełyku Barretta przemianie ulega nabłonek jednowarstwowy walcowaty.",
    "Śluz przełyku słabo chroni przed kwasem z żołądka.",
    "Przewlekłą zgagę może powodować niewydolny górny zwieracz przełyku."
   ],
@@ -753,7 +753,7 @@
    "Wśród nich są komórki progenitorowe.",
    "Ziarnistości wydzielnicze mają przy szczycie.",
    "Mogą leżeć pojedynczo wśród innych komórek.",
-   "Według schematu wydzielają zasadowy płyn, a powierzchniowe kwaśny."
+   "Śluz zaczynają wytwarzać dopiero po dotarciu na powierzchnię."
   ],
   "ok": [
    true,
@@ -765,7 +765,7 @@
    "Jest ich tam wiele.",
    "Leżą w częściach szczytowych.",
    "Choć częściej tworzą skupiska.",
-   "Jest odwrotnie: szyjka daje płyn kwaśny, powierzchnia zasadowy."
+   "Wydzielają go już w drodze ku dołkom."
   ],
   "str": "329–330, 348",
   "trud": 2,
@@ -774,7 +774,7 @@
    "J15-B111",
    "J15-B112",
    "J15-B115",
-   "J15-B124"
+   "J15-B254"
   ]
  },
  {
@@ -1182,7 +1182,7 @@
    "Sprzyja to dyfuzji i pompowaniu jonów."
   ],
   "str": "331–332",
-  "trud": 2,
+  "trud": 3,
   "fakty": [
    "J15-B137",
    "J15-B138",

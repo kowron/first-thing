@@ -225,7 +225,7 @@
 ],
 "k-dokrewne-ln": [
 "cienkie",
-2100
+1730
 ],
 "k-gruczoly-odzwiernikowe": [
 "gruczol|dolek-odzwiernika|odzwiernik",
@@ -293,7 +293,7 @@
 ],
 "k-ogol-uklad-jelitowy": [
 "splot-nerwowy|nerw|",
-120
+50
 ],
 "k-ogol-hirschsprung": [
 "splot-nerwowy|nerw|",
@@ -310,6 +310,10 @@
 "k-d-tasmy": [
 "grube",
 101
+],
+"k-d-rak": [
+"grube",
+474.9
 ],
 "k-d-uchylki": [
 "grube",
@@ -330,10 +334,6 @@
 "k-d-kolonocyt": [
 "miedzy-kolonocytami|miedzy-komorki|",
 180
-],
-"k-d-rak": [
-"miedzy-kolonocytami|miedzy-komorki|",
-337
 ],
 "k-rakowiak": [
 "sciana-wyrostka|krypta-w|",

@@ -473,12 +473,12 @@
   "id": "p-jc-enterocyt-1",
   "karta": "k-jc-enterocyt",
   "typ": "kolokwium",
-  "p": "Co w nabłonku kosmka uwidacznia barwienie PAS, wykrywające węglowodany?",
+  "p": "Które zdanie o komórkach nabłonka kosmka jest prawdziwe?",
   "odp": [
-   "rąbek szczoteczkowy i limfocyty śródnabłonkowe",
-   "mitochondria enterocytów i komórki kubkowe",
-   "komórki enteroendokrynowe i rąbek szczoteczkowy",
-   "rąbek szczoteczkowy i komórki kubkowe"
+   "Powłoka z glikoprotein okrywa podstawę enterocytu.",
+   "Komórki kubkowe tworzą zwarte skupiska między enterocytami.",
+   "Owalne jądro enterocytu leży pośrodku komórki.",
+   "Rąbek szczoteczkowy i prążkowany to ta sama struktura."
   ],
   "ef": [
    "A i C są poprawne",
@@ -486,18 +486,19 @@
   ],
   "ok": 3,
   "dlaczego": [
-   "Fałsz: limfocyty rozpoznaje się po małych, kulistych jądrach.",
-   "Fałsz: mitochondria pokazuje mikroskop elektronowy.",
-   "Fałsz: komórki enteroendokrynowe trudno wyłowić w zwykłym barwieniu.",
-   "Prawda: oba zawierają glikoproteiny.",
+   "Fałsz: okrywa mikrokosmki na szczycie.",
+   "Fałsz: są między nimi rozproszone.",
+   "Fałsz: leży blisko podstawy.",
+   "Prawda: to dwie nazwy warstwy mikrokosmków.",
    "Fałsz: poprawne jest tylko zdanie D.",
    "Fałsz: zdanie D jest poprawne."
   ],
-  "str": "338",
-  "trud": 3,
+  "str": "335, 337–338",
+  "trud": 2,
   "fakty": [
-   "CD-083",
-   "CD-087"
+   "CD-041",
+   "CD-042",
+   "CD-050"
   ]
  },
  {
@@ -1558,7 +1559,7 @@
    1
   ],
   "dlaczego": [
-   "Brunnera mają dwunastnica.",
+   "Gruczoły Brunnera ma dwunastnica.",
    "Kępki Peyera wskazują kręte.",
    "Oba odcinki je mają.",
    "To głównie jelito kręte."

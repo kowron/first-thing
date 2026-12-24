@@ -32,7 +32,7 @@
 .nau-pas{display:flex;height:9px;border-radius:5px;overflow:hidden;background:rgba(91,42,145,.16)}.nau-pas span{display:block;background:#3d8a4e}.nau-pas .pr{background:#f0b84a}.gra>.gra-karta.gra-nau .nau-pas{margin:9px 0 0}
 .gra-nau .nau-lista{display:grid;gap:6px;margin-top:6px}.gra-nau .nau-lista .gra-link{margin-top:0}
 .nau-rozdz{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:10px}.nau-r{flex:1 1 150px;min-width:0;display:grid;grid-template-columns:auto 1fr;gap:4px 8px;align-items:baseline;font-size:calc(14px * var(--lit));line-height:1.2}.nau-r b{font-weight:800}.nau-r>span{opacity:.88;text-align:right;white-space:nowrap}.nau-r .nau-pas{grid-column:1/-1;background:rgba(255,235,225,.2)}.nau-r .nau-pas span{background:#8fd18a}.nau-r .nau-pas .pr{background:#ffd45e}.gra .nau-pow{flex:1 1 200px;background:#ffd45e;color:#43102e;min-height:44px}
-.nau-um{font-style:normal;font-weight:800;color:#a9e0a0}.nau-pr{font-style:normal;font-weight:800;color:#ffd45e}
+.nau-um{font-style:normal;font-weight:800;color:#a9e0a0}.nau-pr{font-style:normal;font-weight:800;color:#ffd45e}small .nau-um{color:#2f7a34}small .nau-pr{color:#a4520a}
 .gra-tl em{font-style:normal;font-weight:700;opacity:.92;padding-left:7px;border-left:1.5px solid rgba(255,255,255,.4)}.gra-tl.ok em{border-color:rgba(74,18,48,.35)}
 .gra-tem .gra-krain .c{text-align:right}.gra-tem .gra-krain .c small{display:block;font-weight:600;font-size:.86em;opacity:.85}.gra .nau-kol{margin:2px 0 8px}
 .gra-stoi>.gra-nau-strz{visibility:hidden}

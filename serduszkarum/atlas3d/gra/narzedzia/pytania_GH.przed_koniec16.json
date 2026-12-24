@@ -1,0 +1,4019 @@
+[
+ {
+  "id": "p-16-watroba-1",
+  "karta": "k-16-watroba",
+  "typ": "kolokwium",
+  "p": "Które struktury wnikają do wątroby we wrotach?",
+  "odp": [
+   "Żyła wrotna.",
+   "Przewód wątrobowy wspólny.",
+   "Tętnica wątrobowa.",
+   "Żyła wątrobowa."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: to jeden z dwóch dopływów krwi.",
+   "Fałsz: przewód wątrobowy wspólny wychodzi z żółcią.",
+   "Prawda: to drugi dopływ.",
+   "Fałsz: żyła wątrobowa z wrót wychodzi.",
+   "Prawda: poprawne są właśnie zdania A i C.",
+   "Fałsz: poprawna jest odpowiedź E."
+  ],
+  "str": "360",
+  "trud": 2,
+  "fakty": [
+   "GH-012",
+   "GH-013"
+  ]
+ },
+ {
+  "id": "p-16-watroba-2",
+  "karta": "k-16-watroba",
+  "typ": "liczba",
+  "p": "Jaki procent masy ciała dorosłego stanowi wątroba?",
+  "odp": [
+   "0,5%",
+   "1%",
+   "1,5%",
+   "2%"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Za mało: ok. 2%.",
+   "Za mało: ok. 2%.",
+   "Za mało: ok. 2%.",
+   "Tak, to ok. 1,5 kg."
+  ],
+  "str": "360",
+  "trud": 3,
+  "fakty": [
+   "GH-007"
+  ]
+ },
+ {
+  "id": "p-16-watroba-3",
+  "karta": "k-16-watroba",
+  "typ": "ocen",
+  "p": "Torebka i okrywa wątroby:",
+  "odp": [
+   "Wnęka leży na górnej powierzchni wątroby.",
+   "Torebka jest najcieńsza we wnęce wątroby.",
+   "Mezotelium pochodzi z otrzewnej ściennej.",
+   "Płaty są w większości pokryte torebką i mezotelium."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: wnęka leży na dolnej stronie.",
+   "Fałsz: we wnęce torebka grubieje.",
+   "Fałsz: to mezotelium otrzewnej trzewnej.",
+   "Prawda: okrywa obejmuje większość powierzchni."
+  ],
+  "str": "360",
+  "trud": 2,
+  "fakty": [
+   "GH-010",
+   "GH-011"
+  ]
+ },
+ {
+  "id": "p-16-przewody-lacza-sie-1",
+  "karta": "k-16-przewody-lacza-sie",
+  "typ": "kolokwium",
+  "p": "Z jakich komórek pochodzi większość złośliwych nowotworów wątroby?",
+  "odp": [
+   "Z hepatocytów lub komórek Kupffera.",
+   "Z hepatocytów lub cholangiocytów.",
+   "Z cholangiocytów lub komórek Ito.",
+   "Wyłącznie z hepatocytów."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: drugim źródłem są cholangiocyty.",
+   "Prawda: to dwa główne źródła.",
+   "Fałsz: pierwszym źródłem są hepatocyty.",
+   "Fałsz: także z cholangiocytów przewodów wątrobowych.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "364, 368–369",
+  "trud": 2,
+  "fakty": [
+   "GH-189"
+  ]
+ },
+ {
+  "id": "p-16-przewody-lacza-sie-2",
+  "karta": "k-16-przewody-lacza-sie",
+  "typ": "kolokwium",
+  "p": "Które przewody żółciowe opuszczają wątrobę?",
+  "odp": [
+   "Okołopłacikowe.",
+   "Międzypłacikowe.",
+   "Pęcherzykowy i żółciowy wspólny.",
+   "Prawy i lewy wątrobowy."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: biegną tuż wokół płacika.",
+   "Fałsz: biegną między płacikami, w głębi narządu.",
+   "Fałsz: one leżą już poza wątrobą.",
+   "Prawda: do nich zbiega się sieć mniejszych przewodów.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "364, 368–369",
+  "trud": 2,
+  "fakty": [
+   "GH-104",
+   "GH-203"
+  ]
+ },
+ {
+  "id": "p-16-przewody-lacza-sie-3",
+  "karta": "k-16-przewody-lacza-sie",
+  "typ": "ocen",
+  "p": "Przewody wątrobowe i nowotwory:",
+  "odp": [
+   "Przewody te wyściela nabłonek z cholangiocytów.",
+   "Prawy i lewy przewód wątrobowy opuszczają wątrobę.",
+   "Rak wątrobowokomórkowy wywodzi się z cholangiocytów.",
+   "Wszystkie nowotwory złośliwe wątroby pochodzą z hepatocytów."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: to jedna warstwa komórek.",
+   "Prawda: powstają z łączenia mniejszych przewodów.",
+   "Fałsz: wywodzi się z komórek miąższu, hepatocytów.",
+   "Fałsz: większość pochodzi z hepatocytów lub cholangiocytów."
+  ],
+  "str": "364, 368–369",
+  "trud": 2,
+  "fakty": [
+   "GH-189",
+   "GH-104"
+  ]
+ },
+ {
+  "id": "p-16-miedzyplacikowe-1",
+  "karta": "k-16-miedzyplacikowe",
+  "typ": "kolokwium",
+  "p": "Które zdanie o przewodzie żółciowym międzypłacikowym jest prawdziwe?",
+  "odp": [
+   "Ma cholangiocyty płaskie i wyraźną pochewkę z tkanki łącznej.",
+   "Ma cholangiocyty sześcienne lub walcowate, ale nie ma pochewki.",
+   "Ma cholangiocyty sześcienne lub walcowate i pochewkę z mięśni gładkich.",
+   "Ma cholangiocyty sześcienne lub walcowate i pochewkę z tkanki łącznej."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: są sześcienne lub walcowate.",
+   "Fałsz: pochewka jest wyraźna.",
+   "Fałsz: pochewka jest z tkanki łącznej.",
+   "Prawda: to dwie jego cechy.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "360, 364, 371",
+  "trud": 3,
+  "fakty": [
+   "GH-102",
+   "GH-103"
+  ]
+ },
+ {
+  "id": "p-16-miedzyplacikowe-2",
+  "karta": "k-16-miedzyplacikowe",
+  "typ": "roznica",
+  "p": "Do czego należy cecha?",
+  "z": [
+   "kanalik żółciowy",
+   "przewód międzypłacikowy"
+  ],
+  "odp": [
+   "Ściana to błony dwóch hepatocytów.",
+   "Ma cholangiocyty sześcienne lub walcowate.",
+   "Niesie żółć.",
+   "Ma pochewkę z tkanki łącznej."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1
+  ],
+  "dlaczego": [
+   "Kanalik nie ma własnych komórek.",
+   "Cholangiocyty wyścielają przewód.",
+   "Oba należą do dróg żółciowych.",
+   "Pochewka otacza przewód."
+  ],
+  "str": "360, 364, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-102",
+   "GH-103"
+  ]
+ },
+ {
+  "id": "p-16-miedzyplacikowe-3",
+  "karta": "k-16-miedzyplacikowe",
+  "typ": "ocen",
+  "p": "Przewody żółciowe międzypłacikowe:",
+  "odp": [
+   "W jednej przestrzeni wrotnej leży ich zwykle 3–6.",
+   "Przyjmują żółć z przewodów okołopłacikowych.",
+   "Leżą w blaszkach, między dwoma hepatocytami.",
+   "Oddają żółć do przewodów wyższego rzędu."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: jeden lub dwa; 3–6 to liczba przestrzeni wrotnych.",
+   "Prawda: a te z kanalików Heringa.",
+   "Fałsz: tam leżą kanaliki żółciowe.",
+   "Prawda: sieć zbiega się ku wyjściu."
+  ],
+  "str": "360, 364, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-045",
+   "GH-195",
+   "GH-203"
+  ]
+ },
+ {
+  "id": "p-16-komorki-macierzyste-1",
+  "karta": "k-16-komorki-macierzyste",
+  "typ": "kolokwium",
+  "p": "Gdzie leżą komórki owalne wątroby?",
+  "odp": [
+   "Między cholangiocytami kanalików Heringa.",
+   "Między śródbłonkiem sinusoidu a hepatocytami.",
+   "W wyściółce sinusoidów.",
+   "W pobliżu przestrzeni wrotnych."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "B i C są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: w pobliżu przestrzeni wrotnych.",
+   "Fałsz: tam leżą komórki Ito.",
+   "Fałsz: tam leżą komórki Kupffera.",
+   "Prawda: na obwodzie płacika.",
+   "Prawda: poprawne są właśnie zdania A i D.",
+   "Fałsz: poprawna jest odpowiedź E."
+  ],
+  "str": "367–368",
+  "trud": 1,
+  "fakty": [
+   "GH-184"
+  ]
+ },
+ {
+  "id": "p-16-komorki-macierzyste-2",
+  "karta": "k-16-komorki-macierzyste",
+  "typ": "ocen",
+  "p": "Komórki owalne:",
+  "odp": [
+   "Ich rolę w regeneracji wykazano w niektórych modelach doświadczalnych.",
+   "Dają progenitory tylko hepatocytów.",
+   "Są komórkami macierzystymi wątroby.",
+   "Są jedynym źródłem odnowy wątroby po uszkodzeniu."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: właśnie tak ograniczony jest ten dowód.",
+   "Fałsz: dają progenitory hepatocytów i cholangiocytów.",
+   "Prawda: stanowią rezerwę odnowy.",
+   "Fałsz: głównie dzielą się dojrzałe hepatocyty."
+  ],
+  "str": "367–368",
+  "trud": 2,
+  "fakty": [
+   "GH-183",
+   "GH-185"
+  ]
+ },
+ {
+  "id": "p-16-komorki-macierzyste-3",
+  "karta": "k-16-komorki-macierzyste",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do komórek owalnych?",
+  "odp": [
+   "progenitory komórek Kupffera",
+   "położenie w kanalikach Heringa",
+   "progenitory hepatocytów",
+   "progenitory cholangiocytów"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Nie pasuje: dają komórki wątroby nabłonkowe.",
+   "To pasuje.",
+   "To pasuje.",
+   "To pasuje."
+  ],
+  "str": "367–368",
+  "trud": 2,
+  "fakty": [
+   "GH-185",
+   "GH-184"
+  ]
+ },
+ {
+  "id": "p-16-hering-1",
+  "karta": "k-16-hering",
+  "typ": "kolokwium",
+  "p": "Które zdanie o kanalikach Heringa jest prawdziwe?",
+  "odp": [
+   "Ich ścianę tworzą płaskie komórki śródbłonka.",
+   "Ich ścianę tworzą walcowate hepatocyty.",
+   "Ich ścianę tworzy nabłonek wielowarstwowy płaski.",
+   "Nie mają własnych komórek w ścianie."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: śródbłonek wyściela naczynia.",
+   "Fałsz: tworzą ją sześcienne cholangiocyty.",
+   "Fałsz: tworzą ją sześcienne cholangiocyty.",
+   "Fałsz: to opis kanalika żółciowego.",
+   "Fałsz: poprawna jest odpowiedź F.",
+   "Prawda: żadne z czterech zdań nie jest prawdziwe."
+  ],
+  "str": "363–364, 366, 371",
+  "trud": 3,
+  "fakty": [
+   "GH-100"
+  ]
+ },
+ {
+  "id": "p-16-hering-2",
+  "karta": "k-16-hering",
+  "typ": "kolejnosc",
+  "p": "Ułóż odcinki w kierunku odpływu żółci.",
+  "odp": [
+   "Kanalik żółciowy.",
+   "Kanalik Heringa.",
+   "Przewód okołopłacikowy.",
+   "Przewód międzypłacikowy.",
+   "Prawy lub lewy przewód wątrobowy."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Od szczeliny między hepatocytami, przez Heringa i okolicę płacika, ku wyjściu z wątroby."
+  ],
+  "str": "363–364, 366, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-099",
+   "GH-101",
+   "GH-145",
+   "GH-195"
+  ]
+ },
+ {
+  "id": "p-16-hering-3",
+  "karta": "k-16-hering",
+  "typ": "ocen",
+  "p": "Kanaliki Heringa:",
+  "odp": [
+   "Są długie i biegną przez cały płacik.",
+   "Zbierają żółć z kanalików żółciowych.",
+   "W przestrzeniach wrotnych przechodzą w przewody żółciowe.",
+   "Są węższe niż kanaliki żółciowe."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: są krótkie, przy obwodzie płacika.",
+   "Prawda: kanaliki do nich uchodzą.",
+   "Prawda: tam przechodzą w przewody.",
+   "Fałsz: są dużo szersze."
+  ],
+  "str": "363–364, 366, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-099",
+   "GH-101",
+   "GH-144"
+  ]
+ },
+ {
+  "id": "p-16-przestrzen-wrotna-1",
+  "karta": "k-16-przestrzen-wrotna",
+  "typ": "liczba",
+  "p": "Ile przestrzeni wrotnych leży na obwodzie płacika?",
+  "odp": [
+   "3–6",
+   "7–9",
+   "10–12",
+   "13–15"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Tak, od trzech do sześciu.",
+   "Za dużo: 3–6.",
+   "Za dużo: 3–6.",
+   "Za dużo: 3–6."
+  ],
+  "str": "360, 371",
+  "trud": 3,
+  "fakty": [
+   "GH-042"
+  ]
+ },
+ {
+  "id": "p-16-przestrzen-wrotna-2",
+  "karta": "k-16-przestrzen-wrotna",
+  "typ": "kolokwium",
+  "p": "Gdzie w prawidłowej wątrobie leży większość zbitej tkanki łącznej?",
+  "odp": [
+   "Wokół każdego hepatocytu.",
+   "W przestrzeniach wrotnych.",
+   "W przestrzeniach Dissego.",
+   "Wokół żył środkowych."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: hepatocyty podpiera tylko delikatny zrąb.",
+   "Prawda: tam otacza naczynia i przewody.",
+   "Fałsz: zbita tkanka pojawia się tam dopiero w chorobie.",
+   "Fałsz: tam warstwa jest bardzo cienka.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "360, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-001"
+  ]
+ },
+ {
+  "id": "p-16-przestrzen-wrotna-3",
+  "karta": "k-16-przestrzen-wrotna",
+  "typ": "ocen",
+  "p": "Przestrzenie wrotne:",
+  "odp": [
+   "U człowieka przegrody otaczają płacik ze wszystkich stron.",
+   "U świni płaciki trudniej odróżnić niż u człowieka.",
+   "Leżą w miejscu zetknięcia trzech płacików.",
+   "Większość zawiera naczynia limfatyczne i włókna nerwowe."
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: tak jest np. u świni.",
+   "Fałsz: u świni granice widać lepiej.",
+   "Prawda: tam jest więcej tkanki łącznej.",
+   "Prawda: poza triadą."
+  ],
+  "str": "360, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-047",
+   "GH-048",
+   "GH-192"
+  ]
+ },
+ {
+  "id": "p-16-triada-1",
+  "karta": "k-16-triada",
+  "typ": "wyjatek",
+  "p": "Co leży w przestrzeni wrotnej, ale NIE należy do triady?",
+  "odp": [
+   "przewód żółciowy międzypłacikowy",
+   "naczynie limfatyczne",
+   "tętnica międzypłacikowa",
+   "żyła międzypłacikowa"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Należy do triady.",
+   "Nie należy: leży obok niej.",
+   "Należy do triady.",
+   "Należy do triady."
+  ],
+  "str": "360–361",
+  "trud": 2,
+  "fakty": [
+   "GH-043",
+   "GH-044",
+   "GH-047"
+  ]
+ },
+ {
+  "id": "p-16-triada-2",
+  "karta": "k-16-triada",
+  "typ": "kolokwium",
+  "p": "Przewody żółciowe w jednej triadzie:",
+  "odp": [
+   "Jest ich 3–6, z nabłonkiem sześciennym.",
+   "Jest ich 1–2, z nabłonkiem płaskim.",
+   "Jest ich 1–2, z nabłonkiem sześciennym.",
+   "Jest ich 3–6, z nabłonkiem płaskim."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: 3–6 to liczba przestrzeni wrotnych płacika.",
+   "Fałsz: nabłonek jest sześcienny.",
+   "Prawda: dlatego triada miewa cztery światła.",
+   "Fałsz: błędna jest i liczba, i nabłonek.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "360–361",
+  "trud": 3,
+  "fakty": [
+   "GH-045"
+  ]
+ },
+ {
+  "id": "p-16-triada-3",
+  "karta": "k-16-triada",
+  "typ": "ocen",
+  "p": "Triada i jej sąsiedztwo:",
+  "odp": [
+   "Triada może mieć więcej niż trzy światła.",
+   "Włókna nerwowe są jednym z trzech elementów triady.",
+   "Tętnica i żyła międzypłacikowa oddają krew do sinusoidów.",
+   "Przewód żółciowy triady doprowadza żółć do płacika."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: bywają w niej dwa przewody żółciowe.",
+   "Fałsz: leżą obok, w tej samej tkance łącznej.",
+   "Prawda: krótkimi odgałęzieniami.",
+   "Fałsz: odprowadza ją na zewnątrz."
+  ],
+  "str": "360–361",
+  "trud": 2,
+  "fakty": [
+   "GH-045",
+   "GH-046",
+   "GH-047",
+   "GH-051"
+  ]
+ },
+ {
+  "id": "p-16-krew-watroby-1",
+  "karta": "k-16-krew-watroby",
+  "typ": "liczba",
+  "p": "Jaka część krwi dopływającej do wątroby pochodzi z żyły wrotnej?",
+  "odp": [
+   "25%",
+   "50%",
+   "75%",
+   "90%"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "To udział tętnicy wątrobowej.",
+   "Za mało: ok. 75%.",
+   "Tak, trzy czwarte.",
+   "Za dużo: ok. 75%."
+  ],
+  "str": "360, 362",
+  "trud": 3,
+  "fakty": [
+   "GH-017"
+  ]
+ },
+ {
+  "id": "p-16-krew-watroby-2",
+  "karta": "k-16-krew-watroby",
+  "typ": "ocen",
+  "p": "Przepływ krwi przez płacik:",
+  "odp": [
+   "Tętnica wątrobowa daje ok. 25% krwi.",
+   "Kierunek przepływu w pełni tłumaczy różnice między hepatocytami.",
+   "Toksyny z jelit trafiają najpierw do hepatocytów centralnych.",
+   "Żyła wrotna zbiera krew także ze śledziony."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: i dostarcza tlen.",
+   "Fałsz: tłumaczy je tylko częściowo.",
+   "Fałsz: najpierw do obwodowych.",
+   "Prawda: oraz z żołądka i jelit."
+  ],
+  "str": "360, 362",
+  "trud": 2,
+  "fakty": [
+   "GH-019",
+   "GH-020",
+   "GH-077",
+   "GH-078",
+   "GH-079"
+  ]
+ },
+ {
+  "id": "p-16-krew-watroby-3",
+  "karta": "k-16-krew-watroby",
+  "typ": "kolokwium",
+  "p": "Które zdanie o hepatocytach płacika jest prawdziwe?",
+  "odp": [
+   "Tlen dociera najpierw do komórek obwodowych.",
+   "Substancje z jelit omijają komórki obwodowe.",
+   "Substancje z jelit docierają najpierw do komórek obwodowych.",
+   "Tlen dociera najpierw do komórek przy żyle środkowej."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: krew wpływa od obwodu.",
+   "Fałsz: spotykają je jako pierwsze.",
+   "Prawda: płyną tym samym strumieniem.",
+   "Fałsz: dociera tam na końcu.",
+   "Prawda: poprawne są właśnie zdania A i C.",
+   "Fałsz: poprawna jest odpowiedź E."
+  ],
+  "str": "360, 362",
+  "trud": 3,
+  "fakty": [
+   "GH-078",
+   "GH-079"
+  ]
+ },
+ {
+  "id": "p-16-zatoki-1",
+  "karta": "k-16-zatoki",
+  "typ": "kolokwium",
+  "p": "Czym sinusoid różni się od kanalika żółciowego?",
+  "odp": [
+   "Sinusoid leży w blaszce hepatocytów, a kanalik między blaszkami.",
+   "Sinusoid uszczelniają obwódki zamykające, a kanalik jest porowaty.",
+   "Sinusoid ma śródbłonek, a kanalik nie ma własnych komórek.",
+   "W sinusoidzie płynie się ku środkowi płacika, w kanaliku ku obwodowi."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Fałsz: jest odwrotnie.",
+   "Fałsz: obwódki ma kanalik, porowaty jest sinusoid.",
+   "Prawda: kanalik ograniczają błony hepatocytów.",
+   "Prawda: krew i żółć płyną przeciwnie.",
+   "Prawda: poprawne są właśnie zdania C i D.",
+   "Fałsz: poprawna jest odpowiedź E."
+  ],
+  "str": "360–363",
+  "trud": 3,
+  "fakty": [
+   "GH-049",
+   "GH-054",
+   "GH-077",
+   "GH-087"
+  ]
+ },
+ {
+  "id": "p-16-zatoki-2",
+  "karta": "k-16-zatoki",
+  "typ": "roznica",
+  "p": "Sinusoid czy kanalik żółciowy?",
+  "z": [
+   "sinusoid",
+   "kanalik żółciowy"
+  ],
+  "odp": [
+   "Miesza się w nim krew żylna z tętniczą.",
+   "Biegnie wewnątrz blaszki hepatocytów.",
+   "Tworzy sieć łączących się kanałów.",
+   "Do wnętrza sterczą mikrokosmki hepatocytów.",
+   "Kończy się w żyle środkowej."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Dopływają obie krótkimi odgałęzieniami.",
+   "Leży na styku dwóch komórek.",
+   "Obie drogi tworzą sieci.",
+   "Mikrokosmki od strony krwi leżą w przestrzeni Dissego.",
+   "Żółć płynie w stronę przeciwną."
+  ],
+  "str": "360–363",
+  "trud": 2,
+  "fakty": [
+   "GH-049",
+   "GH-050",
+   "GH-052",
+   "GH-053",
+   "GH-090",
+   "GH-096"
+  ]
+ },
+ {
+  "id": "p-16-zatoki-3",
+  "karta": "k-16-zatoki",
+  "typ": "wyjatek",
+  "p": "Której komórki NIE ma w ścianie sinusoidu ani w przestrzeni Dissego?",
+  "odp": [
+   "komórki gwiaździstej (Ito)",
+   "komórki śródbłonka",
+   "komórki owalnej",
+   "komórki Kupffera"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Leży w przestrzeni Dissego.",
+   "Tworzy wyściółkę.",
+   "Nie ma jej tam: leży w kanalikach Heringa.",
+   "Leży w wyściółce."
+  ],
+  "str": "361–362, 367–368",
+  "trud": 2,
+  "fakty": [
+   "GH-061",
+   "GH-184"
+  ]
+ },
+ {
+  "id": "p-16-placik-1",
+  "karta": "k-16-placik",
+  "typ": "kolokwium",
+  "p": "Co jest prawdą o modelu płacika klasycznego?",
+  "odp": [
+   "Opiera się na spływie żółci do przestrzeni wrotnej.",
+   "W jego środku leży triada wątrobowa.",
+   "Podkreśla zewnątrzwydzielniczą czynność hepatocytów.",
+   "Opiera się na gradiencie tlenu."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: to płacik czynnościowy.",
+   "Fałsz: w środku jest żyła środkowa.",
+   "Fałsz: podkreśla wewnątrzwydzielniczą.",
+   "Fałsz: to gronko wątrobowe.",
+   "Fałsz: poprawna jest odpowiedź F.",
+   "Prawda: żadne z czterech zdań nie jest prawdziwe."
+  ],
+  "str": "360, 367",
+  "trud": 2,
+  "fakty": [
+   "GH-158",
+   "GH-159"
+  ]
+ },
+ {
+  "id": "p-16-placik-2",
+  "karta": "k-16-placik",
+  "typ": "ocen",
+  "p": "Płacik klasyczny:",
+  "odp": [
+   "Podkreśla czynność wewnątrzwydzielniczą hepatocytów.",
+   "W jego środku leży przewód żółciowy.",
+   "Nazywa się też płacikiem wrotnym.",
+   "W jego środku leży żyła środkowa."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: wydzielanie do krwi.",
+   "Fałsz: przewód leży w środku płacika czynnościowego.",
+   "Fałsz: płacik wrotny to czynnościowy.",
+   "Prawda: do niej płynie krew."
+  ],
+  "str": "360, 367",
+  "trud": 2,
+  "fakty": [
+   "GH-158",
+   "GH-159"
+  ]
+ },
+ {
+  "id": "p-16-placik-3",
+  "karta": "k-16-placik",
+  "typ": "wyjatek",
+  "p": "Która nazwa NIE oznacza tej samej figury co pozostałe?",
+  "odp": [
+   "płacik wątrobowy",
+   "płacik klasyczny",
+   "płacik anatomiczny",
+   "płacik czynnościowy"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To płacik klasyczny.",
+   "To płacik klasyczny.",
+   "To płacik klasyczny.",
+   "Nie pasuje: to model od strony żółci."
+  ],
+  "str": "360, 367",
+  "trud": 2,
+  "fakty": [
+   "GH-158",
+   "GH-157"
+  ]
+ },
+ {
+  "id": "p-16-placik-wrotny-1",
+  "karta": "k-16-placik-wrotny",
+  "typ": "kolokwium",
+  "p": "Który model najlepiej opisuje wydzielanie żółci?",
+  "odp": [
+   "Triada wątrobowa.",
+   "Płacik czynnościowy.",
+   "Płacik klasyczny.",
+   "Gronko wątrobowe."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: to zespół struktur, nie model płacika.",
+   "Prawda: ma w środku przewód żółciowy.",
+   "Fałsz: ten pokazuje wydzielanie do krwi.",
+   "Fałsz: ono pokazuje gradient tlenu.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "367–368",
+  "trud": 1,
+  "fakty": [
+   "GH-160"
+  ]
+ },
+ {
+  "id": "p-16-placik-wrotny-2",
+  "karta": "k-16-placik-wrotny",
+  "typ": "roznica",
+  "p": "Który płacik?",
+  "z": [
+   "klasyczny",
+   "czynnościowy"
+  ],
+  "odp": [
+   "Ma z grubsza kształt trójkąta.",
+   "Środkiem jest przestrzeń wrotna.",
+   "Pokazuje czynność egzokrynną.",
+   "Pokazuje czynność endokrynną.",
+   "Środkiem jest żyła środkowa."
+  ],
+  "ok": [
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "dlaczego": [
+   "Ograniczają go trzy żyły środkowe.",
+   "Tam spływa żółć.",
+   "Wydzielanie żółci.",
+   "Wydzielanie do krwi.",
+   "Model od strony krwi."
+  ],
+  "str": "367–368",
+  "trud": 2,
+  "fakty": [
+   "GH-159",
+   "GH-160",
+   "GH-161",
+   "GH-162"
+  ]
+ },
+ {
+  "id": "p-16-placik-wrotny-3",
+  "karta": "k-16-placik-wrotny",
+  "typ": "liczba",
+  "p": "Ile żył środkowych ogranicza płacik czynnościowy?",
+  "odp": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Tak, trzech płacików klasycznych.",
+   "Są trzy.",
+   "Są trzy.",
+   "Sześć boków ma figura klasyczna, żył są trzy."
+  ],
+  "str": "367–368",
+  "trud": 3,
+  "fakty": [
+   "GH-162"
+  ]
+ },
+ {
+  "id": "p-16-gronko-1",
+  "karta": "k-16-gronko",
+  "typ": "kolokwium",
+  "p": "Co podkreśla koncepcja gronka wątrobowego?",
+  "odp": [
+   "Granice tkanki łącznej wokół płacika.",
+   "Wydzielanie białek wyłącznie przez komórki centralne.",
+   "Skład krwi i gradient tlenu.",
+   "Kierunek spływu żółci do przewodu."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: gronko dotyczy jakości krwi.",
+   "Fałsz: białka sprawniej wytwarza strefa I.",
+   "Prawda: to sedno tego modelu.",
+   "Fałsz: to płacik czynnościowy.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "367–368",
+  "trud": 1,
+  "fakty": [
+   "GH-163"
+  ]
+ },
+ {
+  "id": "p-16-gronko-2",
+  "karta": "k-16-gronko",
+  "typ": "liczba",
+  "p": "Od ilu triad do ilu żył środkowych rozciąga się gronko?",
+  "odp": [
+   "od 1 triady do 1 żyły",
+   "od 1 triady do 3 żył",
+   "od 3 triad do 1 żyły",
+   "od 2 triad do 2 żył"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Są po dwie.",
+   "Są po dwie.",
+   "Są po dwie.",
+   "Tak, po dwie."
+  ],
+  "str": "367–368",
+  "trud": 3,
+  "fakty": [
+   "GH-164"
+  ]
+ },
+ {
+  "id": "p-16-gronko-3",
+  "karta": "k-16-gronko",
+  "typ": "ocen",
+  "p": "Gronko wątrobowe:",
+  "odp": [
+   "Jego środkiem jest żyła środkowa.",
+   "Opisuje kierunek przepływu żółci.",
+   "Dzieli się na dwie strefy.",
+   "Ma kształt trójkąta."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: sięga od triad do żył środkowych.",
+   "Fałsz: opisuje dopływ krwi i tlen.",
+   "Fałsz: ma trzy strefy.",
+   "Fałsz: jest owalne lub romboidalne."
+  ],
+  "str": "367–368",
+  "trud": 2,
+  "fakty": [
+   "GH-163",
+   "GH-164"
+  ]
+ },
+ {
+  "id": "p-16-strefa-1-1",
+  "karta": "k-16-strefa-1",
+  "typ": "kolokwium",
+  "p": "Które zdanie o strefie I gronka jest prawdziwe?",
+  "odp": [
+   "Dostaje najwięcej tlenu, ale najmniej składników odżywczych.",
+   "Leży najbliżej tętniczki międzypłacikowej.",
+   "W patologii pierwsza gromadzi tłuszcz.",
+   "Najłatwiej pełni funkcje wymagające tlenu."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: ma najwięcej i tlenu, i składników.",
+   "Prawda: to hepatocyty okołowrotne.",
+   "Fałsz: pierwsza jest strefa III.",
+   "Prawda: na przykład syntezę białek.",
+   "Fałsz: poprawna jest odpowiedź F.",
+   "Prawda: poprawne są właśnie zdania B i D."
+  ],
+  "str": "362, 367",
+  "trud": 3,
+  "fakty": [
+   "GH-165",
+   "GH-166",
+   "GH-080"
+  ]
+ },
+ {
+  "id": "p-16-strefa-1-2",
+  "karta": "k-16-strefa-1",
+  "typ": "ocen",
+  "p": "Strefy I i II:",
+  "odp": [
+   "Strefę I tworzą hepatocyty okołowrotne.",
+   "Strefa II ma funkcje pośrednie między I a III.",
+   "Hepatocyty strefy I pracują głównie beztlenowo.",
+   "Strefa II leży tuż przy żyle środkowej."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: przy przestrzeniach wrotnych.",
+   "Prawda: leży pomiędzy.",
+   "Fałsz: mają dużo tlenu i mogą z niego korzystać.",
+   "Fałsz: przy żyle leży strefa III."
+  ],
+  "str": "362, 367",
+  "trud": 1,
+  "fakty": [
+   "GH-080",
+   "GH-165",
+   "GH-170"
+  ]
+ },
+ {
+  "id": "p-16-strefa-1-3",
+  "karta": "k-16-strefa-1",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do strefy I?",
+  "odp": [
+   "pierwsza martwica niedokrwienna",
+   "położenie okołowrotne",
+   "aktywna synteza białek",
+   "bliskość tętniczki międzypłacikowej"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Nie pasuje: to strefa III.",
+   "To pasuje.",
+   "To pasuje.",
+   "To pasuje."
+  ],
+  "str": "362, 367",
+  "trud": 2,
+  "fakty": [
+   "GH-165",
+   "GH-166"
+  ]
+ },
+ {
+  "id": "p-16-strefa-trzecia-1",
+  "karta": "k-16-strefa-trzecia",
+  "typ": "kolokwium",
+  "p": "Która strefa pierwsza gromadzi tłuszcz i ulega martwicy niedokrwiennej?",
+  "odp": [
+   "Strefa II.",
+   "Wszystkie jednocześnie.",
+   "Strefa I.",
+   "Strefa III."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: ma warunki pośrednie.",
+   "Fałsz: pierwsza jest strefa III.",
+   "Fałsz: ma najlepsze zaopatrzenie.",
+   "Prawda: ma najmniej tlenu.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "362, 367",
+  "trud": 1,
+  "fakty": [
+   "GH-169"
+  ]
+ },
+ {
+  "id": "p-16-strefa-trzecia-2",
+  "karta": "k-16-strefa-trzecia",
+  "typ": "wyjatek",
+  "p": "Co NIE jest typowe dla strefy III?",
+  "odp": [
+   "synteza lipidów",
+   "najlepsze zaopatrzenie w tlen",
+   "glikoliza",
+   "biotransformacja leków"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "To typowe dla III.",
+   "Nie: ma go najmniej.",
+   "To typowe dla III.",
+   "To typowe dla III."
+  ],
+  "str": "362, 367",
+  "trud": 1,
+  "fakty": [
+   "GH-167",
+   "GH-168"
+  ]
+ },
+ {
+  "id": "p-16-strefa-trzecia-3",
+  "karta": "k-16-strefa-trzecia",
+  "typ": "ocen",
+  "p": "Hepatocyty przy żyle środkowej:",
+  "odp": [
+   "Dostają najmniej tlenu i składników odżywczych.",
+   "Mniej niż okołowrotne zajmują się detoksykacją.",
+   "Preferencyjnie syntetyzują lipidy.",
+   "Należą do strefy periportalnej."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: leżą na końcu drogi krwi.",
+   "Fałsz: zajmują się nią bardziej.",
+   "Prawda: to cecha strefy III.",
+   "Fałsz: należą do strefy centrolobularnej."
+  ],
+  "str": "362, 367",
+  "trud": 2,
+  "fakty": [
+   "GH-081",
+   "GH-167",
+   "GH-168"
+  ]
+ },
+ {
+  "id": "p-16-zyla-srodkowa-1",
+  "karta": "k-16-zyla-srodkowa",
+  "typ": "kolokwium",
+  "p": "Które zdanie o żyle środkowej jest prawdziwe?",
+  "odp": [
+   "Jej śródbłonek podtrzymuje gruba warstwa tkanki łącznej.",
+   "Ma mniej kolagenu niż sinusoidy.",
+   "Ma więcej kolagenu niż sinusoidy.",
+   "Biegnie razem z tętniczką i przewodem żółciowym."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: warstwa jest bardzo cienka.",
+   "Fałsz: ma go więcej.",
+   "Prawda: choć jej ściana też jest cienka.",
+   "Fałsz: te leżą na obwodzie płacika.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "362–363",
+  "trud": 3,
+  "fakty": [
+   "GH-074",
+   "GH-094"
+  ]
+ },
+ {
+  "id": "p-16-zyla-srodkowa-2",
+  "karta": "k-16-zyla-srodkowa",
+  "typ": "liczba",
+  "p": "Ile co najmniej dużych żył wątrobowych powstaje z żył środkowych?",
+  "odp": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Co najmniej dwie.",
+   "Tak, co najmniej dwie.",
+   "Minimum to dwie.",
+   "Minimum to dwie."
+  ],
+  "str": "362–363",
+  "trud": 3,
+  "fakty": [
+   "GH-075"
+  ]
+ },
+ {
+  "id": "p-16-zyla-srodkowa-3",
+  "karta": "k-16-zyla-srodkowa",
+  "typ": "ocen",
+  "p": "Żyła środkowa i jej ściana:",
+  "odp": [
+   "Pod śródbłonkiem leży tylko bardzo cienka warstwa tkanki łącznej.",
+   "Otacza ją taka sama pochewka jak przewód międzypłacikowy.",
+   "Sinusoidy uchodzą do niej z jednej strony.",
+   "Z wielu żył środkowych powstają co najmniej dwie żyły wątrobowe."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: i to włóknistej.",
+   "Fałsz: wyraźną pochewkę ma przewód żółciowy.",
+   "Fałsz: uchodzą ze wszystkich kierunków.",
+   "Prawda: najpierw łączą się w coraz większe."
+  ],
+  "str": "362–363",
+  "trud": 2,
+  "fakty": [
+   "GH-074",
+   "GH-075"
+  ]
+ },
+ {
+  "id": "p-16-siateczkowe-1",
+  "karta": "k-16-siateczkowe",
+  "typ": "kolokwium",
+  "p": "Z jakiego kolagenu są włókna siateczkowe wątroby?",
+  "odp": [
+   "Typu III.",
+   "Typu IV.",
+   "Typu I.",
+   "Typu II."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: tworzy delikatny zrąb.",
+   "Fałsz: to kolagen typu III.",
+   "Fałsz: to kolagen typu III.",
+   "Fałsz: to kolagen typu III.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: poprawne jest tylko zdanie A."
+  ],
+  "str": "363",
+  "trud": 1,
+  "fakty": [
+   "GH-091"
+  ]
+ },
+ {
+  "id": "p-16-siateczkowe-2",
+  "karta": "k-16-siateczkowe",
+  "typ": "ocen",
+  "p": "Zrąb łącznotkankowy wątroby:",
+  "odp": [
+   "Większość tkanki łącznej leży wewnątrz płacików.",
+   "Podpierają także sinusoidy.",
+   "Włókna siateczkowe podtrzymują blaszki hepatocytów.",
+   "Włókna siateczkowe to błony w cytoplazmie hepatocytów."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: leży w przegrodach i przestrzeniach wrotnych.",
+   "Prawda: biegną wzdłuż blaszek.",
+   "Prawda: tworzą delikatny zrąb.",
+   "Fałsz: to włókna kolagenowe poza komórkami."
+  ],
+  "str": "360–361, 363",
+  "trud": 1,
+  "fakty": [
+   "GH-041",
+   "GH-093"
+  ]
+ },
+ {
+  "id": "p-16-siateczkowe-3",
+  "karta": "k-16-siateczkowe",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do włókien siateczkowych?",
+  "odp": [
+   "podpieranie blaszek",
+   "otaczanie śródbłonka zatok",
+   "grube przegrody w miąższu płacika",
+   "kolagen typu III"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "To pasuje.",
+   "To pasuje.",
+   "Nie pasuje: zrąb jest delikatny.",
+   "To pasuje."
+  ],
+  "str": "360–361, 363",
+  "trud": 2,
+  "fakty": [
+   "GH-041",
+   "GH-055"
+  ]
+ },
+ {
+  "id": "p-16-regeneracja-1",
+  "karta": "k-16-regeneracja",
+  "typ": "kolokwium",
+  "p": "Na czym polega rozrost kompensacyjny wątroby?",
+  "odp": [
+   "Na podziałach komórek owalnych w kanalikach Heringa.",
+   "Na mitozach pozostałych zdrowych hepatocytów.",
+   "Na przemianie komórek Ito w hepatocyty.",
+   "Na podziałach samych cholangiocytów."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: to odrębna, dodatkowa rezerwa.",
+   "Prawda: dzięki nim masa tkanki zostaje utrzymana.",
+   "Fałsz: komórki Ito stają się miofibroblastami.",
+   "Fałsz: dzielą się hepatocyty.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "367",
+  "trud": 2,
+  "fakty": [
+   "GH-179",
+   "GH-183"
+  ]
+ },
+ {
+  "id": "p-16-regeneracja-2",
+  "karta": "k-16-regeneracja",
+  "typ": "ocen",
+  "p": "Regeneracja wątroby:",
+  "odp": [
+   "Zregenerowana zwykle ma typowy układ płacików.",
+   "Wątroba normalnie odnawia komórki bardzo szybko.",
+   "Po resekcji dzielą się hepatocyty pozostałych płatów.",
+   "Regeneruje się słabiej niż ślinianki i trzustka."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: i przejmuje funkcje.",
+   "Fałsz: codzienna odnowa jest powolna.",
+   "Prawda: jak po uszkodzeniu toksyną.",
+   "Fałsz: regeneruje się silniej."
+  ],
+  "str": "367",
+  "trud": 2,
+  "fakty": [
+   "GH-178",
+   "GH-180",
+   "GH-181"
+  ]
+ },
+ {
+  "id": "p-16-regeneracja-3",
+  "karta": "k-16-regeneracja",
+  "typ": "kolokwium",
+  "p": "Kto odzyskuje pełną czynność wątroby po przeszczepie płata od żyjącego krewnego?",
+  "odp": [
+   "Tylko dawca.",
+   "Tylko biorca.",
+   "Zarówno dawca, jak i biorca.",
+   "Biorca w pełni, a dawca tylko częściowo."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: biorca także.",
+   "Fałsz: dawca także.",
+   "Prawda: wątroba silnie się regeneruje.",
+   "Fałsz: dawca także w pełni.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "367",
+  "trud": 2,
+  "fakty": [
+   "GH-182",
+   "GH-178"
+  ]
+ },
+ {
+  "id": "p-16-marskosc-1",
+  "karta": "k-16-marskosc",
+  "typ": "kolokwium",
+  "p": "Które zdanie o marskości wątroby jest prawdziwe?",
+  "odp": [
+   "Pojawia się późno, a włóknienie wychodzi poza przestrzenie wrotne.",
+   "Pojawia się późno, a włóknienie zostaje w przestrzeniach wrotnych.",
+   "Pojawia się późno, a mnożą się fibroblasty i komórki Kupffera.",
+   "Pojawia się późno, a mnożą się fibroblasty i komórki gwiaździste."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: i może zaburzyć architekturę wątroby.",
+   "Fałsz: włóknienie wychodzi poza nie.",
+   "Fałsz: mnożą się fibroblasty i komórki gwiaździste.",
+   "Prawda: dzieje się to poza przestrzeniami wrotnymi.",
+   "Prawda: poprawne są właśnie zdania A i D.",
+   "Fałsz: poprawna jest odpowiedź E."
+  ],
+  "str": "360, 362",
+  "trud": 3,
+  "fakty": [
+   "GH-003",
+   "GH-004"
+  ]
+ },
+ {
+  "id": "p-16-marskosc-2",
+  "karta": "k-16-marskosc",
+  "typ": "ocen",
+  "p": "Marskość:",
+  "odp": [
+   "Proliferują głównie cholangiocyty, a nie fibroblasty.",
+   "Zaburza architekturę i czynność wątroby.",
+   "Mnożą się fibroblasty i komórki gwiaździste.",
+   "Włóknienie pozostaje w obrębie przestrzeni wrotnych."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: mnożą się fibroblasty i komórki gwiaździste.",
+   "Prawda: nadmiar tkanki łącznej niszczy plan budowy.",
+   "Prawda: to one wytwarzają włókna.",
+   "Fałsz: wychodzi poza nie, w głąb płacików."
+  ],
+  "str": "360",
+  "trud": 1,
+  "fakty": [
+   "GH-004",
+   "GH-005"
+  ]
+ },
+ {
+  "id": "p-16-marskosc-3",
+  "karta": "k-16-marskosc",
+  "typ": "wyjatek",
+  "p": "Co NIE jest cechą marskości?",
+  "odp": [
+   "proliferacja komórek gwiaździstych",
+   "włóknienie poza przestrzeniami wrotnymi",
+   "zaburzona architektura płacików",
+   "włókna wyłącznie w przestrzeniach wrotnych"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To cecha marskości.",
+   "To cecha marskości.",
+   "To cecha marskości.",
+   "Nie: tak wygląda zdrowa wątroba."
+  ],
+  "str": "360",
+  "trud": 2,
+  "fakty": [
+   "GH-004",
+   "GH-001"
+  ]
+ },
+ {
+  "id": "p-16-kupffer-1",
+  "karta": "k-16-kupffer",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach Kupffera jest prawdziwe?",
+  "odp": [
+   "Leżą w wyściółce sinusoidów i magazynują witaminę A.",
+   "Leżą w przestrzeni Dissego i prezentują antygeny.",
+   "Leżą w przestrzeni Dissego i fagocytują erytrocyty.",
+   "Leżą w wyściółce kanalików Heringa i fagocytują erytrocyty."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: witaminę A mają komórki Ito.",
+   "Fałsz: leżą w wyściółce sinusoidów.",
+   "Fałsz: leżą w wyściółce sinusoidów.",
+   "Fałsz: w kanalikach Heringa są komórki owalne.",
+   "Fałsz: poprawna jest odpowiedź F.",
+   "Prawda: żadne z czterech zdań nie jest prawdziwe."
+  ],
+  "str": "360–362, 365, 367, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-062",
+   "GH-065"
+  ]
+ },
+ {
+  "id": "p-16-kupffer-2",
+  "karta": "k-16-kupffer",
+  "typ": "wyjatek",
+  "p": "Czego NIE robią komórki Kupffera?",
+  "odp": [
+   "magazynują witaminę A w kroplach",
+   "odzyskują żelazo z hemu",
+   "prezentują antygeny",
+   "fagocytują stare erytrocyty"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Nie: to komórki Ito.",
+   "Robią to.",
+   "Robią to.",
+   "Robią to."
+  ],
+  "str": "361–362, 367, 371",
+  "trud": 1,
+  "fakty": [
+   "GH-030",
+   "GH-064",
+   "GH-065"
+  ]
+ },
+ {
+  "id": "p-16-kupffer-3",
+  "karta": "k-16-kupffer",
+  "typ": "ocen",
+  "p": "Żelazo i komórki Kupffera:",
+  "odp": [
+   "Z erytrocytów uwalniają hem i żelazo.",
+   "Uwolnione żelazo i bilirubinę wychwytują komórki Ito.",
+   "Ferrytyna występuje wyłącznie w nich.",
+   "Ferrytyna (hemosyderyna) występuje głównie w nich."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: do ponownego użycia lub zapasu.",
+   "Fałsz: wychwytują je hepatocyty.",
+   "Fałsz: głównie, ale nie wyłącznie.",
+   "Prawda: jako drobne gęste kompleksy."
+  ],
+  "str": "361–362, 367, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-064",
+   "GH-147",
+   "GH-193"
+  ]
+ },
+ {
+  "id": "p-16-srodblonek-okienka-1",
+  "karta": "k-16-srodblonek-okienka",
+  "typ": "kolokwium",
+  "p": "Co pozwala osoczu wypełnić przestrzeń Dissego?",
+  "odp": [
+   "Porowaty, nieciągły śródbłonek sinusoidu.",
+   "Pompy Na+ w błonie hepatocytu.",
+   "Skurcz komórek Ito.",
+   "Obwódki zamykające między hepatocytami."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: osocze przechodzi przez okienka i przerwy.",
+   "Fałsz: osocze przechodzi przez porowatą ścianę.",
+   "Fałsz: decyduje budowa śródbłonka.",
+   "Fałsz: one uszczelniają kanaliki żółciowe.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: poprawne jest tylko zdanie A."
+  ],
+  "str": "361, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-054",
+   "GH-057"
+  ]
+ },
+ {
+  "id": "p-16-srodblonek-okienka-2",
+  "karta": "k-16-srodblonek-okienka",
+  "typ": "ocen",
+  "p": "Ściana sinusoidu:",
+  "odp": [
+   "Szczelnie oddziela osocze od hepatocytów.",
+   "U człowieka ściana sinusoidu nie ma błony podstawnej.",
+   "Otaczają ją włókna siateczkowe.",
+   "Śródbłonek ma okienka i jest nieciągły."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: osocze styka się z nimi bezpośrednio.",
+   "Prawda: choć ogólnie opisuje się skąpą.",
+   "Prawda: leżą na zewnątrz śródbłonka.",
+   "Prawda: przez to osocze przechodzi dalej."
+  ],
+  "str": "361, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-054",
+   "GH-055",
+   "GH-056",
+   "GH-059"
+  ]
+ },
+ {
+  "id": "p-16-srodblonek-okienka-3",
+  "karta": "k-16-srodblonek-okienka",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do przestrzeni okołozatokowej?",
+  "odp": [
+   "osocze krwi",
+   "erytrocyty płynące do żyły środkowej",
+   "komórki gwiaździste",
+   "mikrokosmki hepatocytów"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Wypełnia ją.",
+   "Nie pasuje: krwinki płyną sinusoidem.",
+   "Są w niej.",
+   "Są w niej."
+  ],
+  "str": "361, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-058",
+   "GH-060"
+  ]
+ },
+ {
+  "id": "p-16-gwiazdziste-1",
+  "karta": "k-16-gwiazdziste",
+  "typ": "kolokwium",
+  "p": "Która komórka magazynuje witaminę A?",
+  "odp": [
+   "Komórka śródbłonka.",
+   "Cholangiocyt.",
+   "Komórka gwiaździsta (Ito).",
+   "Komórka Kupffera."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: śródbłonek nie jest magazynem witamin.",
+   "Fałsz: to nabłonek dróg żółciowych.",
+   "Prawda: w kroplach lipidowych.",
+   "Fałsz: ona magazynuje głównie żelazo.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "360, 362",
+  "trud": 1,
+  "fakty": [
+   "GH-029",
+   "GH-068"
+  ]
+ },
+ {
+  "id": "p-16-gwiazdziste-2",
+  "karta": "k-16-gwiazdziste",
+  "typ": "ocen",
+  "p": "Komórki Ito:",
+  "odp": [
+   "Po uszkodzeniu stają się miofibroblastami.",
+   "Są pochodzenia nabłonkowego.",
+   "Łatwo je zobaczyć w rutynowym barwieniu.",
+   "Leżą w przestrzeni okołozatokowej."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: i biorą udział we włóknieniu.",
+   "Fałsz: są mezenchymalne.",
+   "Fałsz: trudno je dostrzec.",
+   "Prawda: po zewnętrznej stronie śródbłonka."
+  ],
+  "str": "360, 362",
+  "trud": 2,
+  "fakty": [
+   "GH-067",
+   "GH-069",
+   "GH-070",
+   "GH-072"
+  ]
+ },
+ {
+  "id": "p-16-gwiazdziste-3",
+  "karta": "k-16-gwiazdziste",
+  "typ": "wyjatek",
+  "p": "Czego NIE robią komórki gwiaździste?",
+  "odp": [
+   "wydzielają cytokiny",
+   "wytwarzają macierz pozakomórkową",
+   "fagocytują stare erytrocyty",
+   "magazynują witaminy rozpuszczalne w tłuszczach"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Robią to.",
+   "Robią to.",
+   "Nie: to komórki Kupffera.",
+   "Robią to."
+  ],
+  "str": "360, 362",
+  "trud": 2,
+  "fakty": [
+   "GH-068",
+   "GH-071",
+   "GH-073"
+  ]
+ },
+ {
+  "id": "p-16-gwiazdziste-4",
+  "karta": "k-16-gwiazdziste",
+  "typ": "kolokwium",
+  "p": "Ile macierzy wytwarzają komórki Ito w zdrowej wątrobie i po co?",
+  "odp": [
+   "Bardzo mało; wzmacnia ścianę sinusoidu.",
+   "Bardzo dużo; wzmacnia ścianę sinusoidu.",
+   "Bardzo mało; uszczelnia kanalik żółciowy.",
+   "Bardzo dużo; wypełnia przestrzeń Dissego."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: nadmiar pojawia się dopiero w chorobie.",
+   "Fałsz: jest jej bardzo mało.",
+   "Fałsz: kanalik uszczelniają obwódki zamykające.",
+   "Fałsz: tak bywa dopiero w zwłóknieniu.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: poprawne jest tylko zdanie A."
+  ],
+  "str": "360, 362, 365",
+  "trud": 3,
+  "fakty": [
+   "GH-127",
+   "GH-071"
+  ]
+ },
+ {
+  "id": "p-16-wymiana-1",
+  "karta": "k-16-wymiana",
+  "typ": "kolokwium",
+  "p": "Które zdanie o powierzchniach hepatocytu jest prawdziwe?",
+  "odp": [
+   "Mniejsza, szczytowa wydziela białka osocza.",
+   "Większa, podstawno-boczna wydziela białka osocza.",
+   "Mniejsza, sinusoidalna wydziela żółć.",
+   "Mniejsza, szczytowa tworzy kanalik żółciowy."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: szczytowa wydziela żółć.",
+   "Prawda: jest zwrócona do sinusoidu.",
+   "Fałsz: sinusoidalna jest większa i zwrócona do krwi.",
+   "Prawda: razem z powierzchnią sąsiedniego hepatocytu.",
+   "Fałsz: poprawna jest odpowiedź F.",
+   "Prawda: poprawne są właśnie zdania B i D."
+  ],
+  "str": "362, 365",
+  "trud": 3,
+  "fakty": [
+   "GH-082",
+   "GH-083",
+   "GH-084"
+  ]
+ },
+ {
+  "id": "p-16-wymiana-2",
+  "karta": "k-16-wymiana",
+  "typ": "roznica",
+  "p": "Która powierzchnia hepatocytu?",
+  "z": [
+   "sinusoidalna",
+   "szczytowa"
+  ],
+  "odp": [
+   "Nazywana też podstawno-boczną.",
+   "Jest mniejsza.",
+   "Tworzy kanalik żółciowy.",
+   "Pobiera składniki z osocza."
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "To ta sama domena.",
+   "Szczytowe powierzchnie są mniejsze.",
+   "Z sąsiednim hepatocytem.",
+   "Od strony krwi."
+  ],
+  "str": "362, 365",
+  "trud": 2,
+  "fakty": [
+   "GH-082",
+   "GH-083"
+  ]
+ },
+ {
+  "id": "p-16-wymiana-3",
+  "karta": "k-16-wymiana",
+  "typ": "ocen",
+  "p": "Zwłóknienie w marskości:",
+  "odp": [
+   "Może prowadzić do zaburzeń krzepnięcia.",
+   "Powoduje nadmiar albumin w osoczu.",
+   "Tkanka łączna może wypełniać przestrzeń Dissego.",
+   "Zakłóca wymianę między hepatocytami a sinusoidami."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: białka nie trafiają do krwi.",
+   "Fałsz: powoduje hipoalbuminemię.",
+   "Prawda: i oddziela komórki od krwi.",
+   "Prawda: to skutek bariery."
+  ],
+  "str": "362, 365",
+  "trud": 2,
+  "fakty": [
+   "GH-123",
+   "GH-124"
+  ]
+ },
+ {
+  "id": "p-16-hepatocyt-wnetrze-1",
+  "karta": "k-16-hepatocyt-wnetrze",
+  "typ": "liczba",
+  "p": "Jaka część hepatocytów jest poliploidalna?",
+  "odp": [
+   "ok. 5%",
+   "ok. 25%",
+   "ok. 50%",
+   "ok. 90%"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Dużo więcej: ok. połowa.",
+   "Za mało: ok. 50%.",
+   "Tak, mniej więcej połowa.",
+   "Za dużo: ok. 50%."
+  ],
+  "str": "360, 366–367, 371",
+  "trud": 3,
+  "fakty": [
+   "GH-037"
+  ]
+ },
+ {
+  "id": "p-16-hepatocyt-wnetrze-2",
+  "karta": "k-16-hepatocyt-wnetrze",
+  "typ": "kolokwium",
+  "p": "Jaka jest cytoplazma hepatocytu w rutynowym barwieniu?",
+  "odp": [
+   "Kwasochłonna, uboga w mitochondria.",
+   "Zasadochłonna, bogata w mitochondria.",
+   "Kwasochłonna, bogata w mitochondria.",
+   "Zasadochłonna, uboga w mitochondria."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: mitochondriów jest dużo.",
+   "Fałsz: jest kwasochłonna.",
+   "Prawda: RER dodaje miejscami zasadochłonności.",
+   "Fałsz: jest kwasochłonna i ma ich dużo.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "360, 363, 366–367, 371",
+  "trud": 3,
+  "fakty": [
+   "GH-035"
+  ]
+ },
+ {
+  "id": "p-16-hepatocyt-wnetrze-3",
+  "karta": "k-16-hepatocyt-wnetrze",
+  "typ": "ocen",
+  "p": "Jądro hepatocytu:",
+  "odp": [
+   "Poliploidalne komórki mają 2–8 razy więcej chromosomów.",
+   "Komórki prawie nigdy nie mają dwóch jąder.",
+   "Jest spłaszczone i leży u podstawy komórki.",
+   "Jest duże, okrągłe i centralne."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: tak się to określa.",
+   "Fałsz: często są dwujądrzaste.",
+   "Fałsz: jest okrągłe i centralne.",
+   "Prawda: leży pośrodku komórki."
+  ],
+  "str": "360, 366–367, 371",
+  "trud": 1,
+  "fakty": [
+   "GH-034",
+   "GH-036",
+   "GH-037"
+  ]
+ },
+ {
+  "id": "p-16-hepatocyt-wnetrze-4",
+  "karta": "k-16-hepatocyt-wnetrze",
+  "typ": "roznica",
+  "p": "Hepatocyt czy komórka Ito?",
+  "z": [
+   "hepatocyt",
+   "komórka Ito"
+  ],
+  "odp": [
+   "Duża, sześcienna lub wielościenna, nabłonkowa.",
+   "Mezenchymalna.",
+   "Buduje nieregularne, rozgałęzione blaszki.",
+   "Przechowuje lipidy w kroplach."
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "Tak wygląda hepatocyt.",
+   "Hepatocyt jest nabłonkowy.",
+   "Biegną promieniście względem żyły środkowej.",
+   "Hepatocyt triglicerydy, Ito witaminę A."
+  ],
+  "str": "360, 362–363, 365–366",
+  "trud": 2,
+  "fakty": [
+   "GH-033",
+   "GH-040",
+   "GH-068",
+   "GH-069"
+  ]
+ },
+ {
+  "id": "p-16-rer-1",
+  "karta": "k-16-rer",
+  "typ": "kolokwium",
+  "p": "Gdzie zasadochłonność cytoplazmy hepatocytów jest zwykle wyraźniejsza?",
+  "odp": [
+   "Wszędzie dokładnie tak samo.",
+   "Przy przestrzeniach wrotnych.",
+   "Przy żyle środkowej.",
+   "Tylko w komórkach dwujądrzastych."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: często jest silniejsza okołowrotnie.",
+   "Prawda: więcej tam siateczki szorstkiej.",
+   "Fałsz: częściej przy przestrzeniach wrotnych.",
+   "Fałsz: zależy od położenia w płaciku.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "360, 365, 367",
+  "trud": 2,
+  "fakty": [
+   "GH-130"
+  ]
+ },
+ {
+  "id": "p-16-rer-2",
+  "karta": "k-16-rer",
+  "typ": "wyjatek",
+  "p": "Które białko lub zadanie NIE pasuje do siateczki szorstkiej hepatocytu?",
+  "odp": [
+   "albuminy",
+   "apolipoproteiny",
+   "transferyna",
+   "sprzęganie bilirubiny z glukuronianem"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Powstają w tej linii.",
+   "Powstają w tej linii.",
+   "Powstaje w tej linii.",
+   "Nie: robi to siateczka gładka."
+  ],
+  "str": "360, 365, 367",
+  "trud": 1,
+  "fakty": [
+   "GH-023",
+   "GH-129"
+  ]
+ },
+ {
+  "id": "p-16-rer-3",
+  "karta": "k-16-rer",
+  "typ": "ocen",
+  "p": "Synteza białek w hepatocycie:",
+  "odp": [
+   "Hepatocyt ma liczne kompleksy Golgiego.",
+   "RER skupia się na syntezie białek osocza.",
+   "Białka osocza hepatocyt wydziela do kanalika żółciowego.",
+   "RER nadaje cytoplazmie zasadochłonność."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: nie jeden.",
+   "Prawda: to białka wydzielane do krwi.",
+   "Fałsz: trafiają do przestrzeni okołozatokowej.",
+   "Prawda: często silniejszą przy przestrzeniach wrotnych."
+  ],
+  "str": "360, 365, 367",
+  "trud": 1,
+  "fakty": [
+   "GH-129",
+   "GH-151",
+   "GH-130"
+  ]
+ },
+ {
+  "id": "p-16-glikogen-1",
+  "karta": "k-16-glikogen",
+  "typ": "kolokwium",
+  "p": "Które zdanie o stłuszczeniu wątroby jest prawdziwe?",
+  "odp": [
+   "Polega na gromadzeniu dużych ziaren glikogenu.",
+   "Jest stanem odwracalnym.",
+   "Polega na gromadzeniu dużych kropli triglicerydów.",
+   "Jest stanem nieodwracalnym."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Fałsz: chodzi o triglicerydy.",
+   "Prawda: komórki mogą wrócić do normy.",
+   "Prawda: to jego definicja.",
+   "Fałsz: jest odwracalne.",
+   "Prawda: poprawne są właśnie zdania B i C.",
+   "Fałsz: poprawna jest odpowiedź E."
+  ],
+  "str": "367",
+  "trud": 3,
+  "fakty": [
+   "GH-154"
+  ]
+ },
+ {
+  "id": "p-16-glikogen-2",
+  "karta": "k-16-glikogen",
+  "typ": "ocen",
+  "p": "Stłuszczenie wątroby:",
+  "odp": [
+   "Tłuszcz gromadzi się najpierw w hepatocytach strefy I.",
+   "Najczęściej występuje przy alkoholizmie lub otyłości.",
+   "Triglicerydy gromadzą się wtedy w komórkach Ito.",
+   "Oznacza duże, a nie małe kropelki lipidów."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: najpierw w strefie III.",
+   "Prawda: choć przyczyn jest wiele.",
+   "Fałsz: gromadzą się w hepatocytach.",
+   "Prawda: małe to zwykły, czasowy zapas."
+  ],
+  "str": "366–367",
+  "trud": 2,
+  "fakty": [
+   "GH-154",
+   "GH-155",
+   "GH-169"
+  ]
+ },
+ {
+  "id": "p-16-glikogen-3",
+  "karta": "k-16-glikogen",
+  "typ": "ocen",
+  "p": "Stłuszczeniowe zapalenie wątroby:",
+  "odp": [
+   "Nazywa się steatohepatitis.",
+   "Stłuszczenie ma tylko jedną przyczynę.",
+   "Ma charakter postępujący.",
+   "Może wynikać z nagromadzenia tłuszczu w hepatocytach."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: to jego nazwa.",
+   "Fałsz: ma ich wiele.",
+   "Prawda: w przeciwieństwie do prostego stłuszczenia.",
+   "Prawda: to następstwo stłuszczenia."
+  ],
+  "str": "367",
+  "trud": 1,
+  "fakty": [
+   "GH-155",
+   "GH-156"
+  ]
+ },
+ {
+  "id": "p-16-ser-1",
+  "karta": "k-16-ser",
+  "typ": "kolokwium",
+  "p": "Które organellum hepatocytu rozrasta się przy długim braniu barbituranów?",
+  "odp": [
+   "Siateczka szorstka.",
+   "Lizosomy.",
+   "Siateczka gładka.",
+   "Aparat Golgiego."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: rozrasta się gładka.",
+   "Fałsz: rozrasta się siateczka gładka.",
+   "Prawda: rośnie zdolność odtruwania.",
+   "Fałsz: rozrasta się siateczka gładka.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "365–366, 372",
+  "trud": 1,
+  "fakty": [
+   "GH-136",
+   "GH-202"
+  ]
+ },
+ {
+  "id": "p-16-ser-2",
+  "karta": "k-16-ser",
+  "typ": "wyjatek",
+  "p": "Która reakcja NIE należy do wymienianych reakcji siateczki gładkiej?",
+  "odp": [
+   "sprzęganie",
+   "synteza białek osocza",
+   "metylacja",
+   "utlenianie"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Należy.",
+   "Nie: to siateczka szorstka.",
+   "Należy.",
+   "Należy."
+  ],
+  "str": "365–366, 372",
+  "trud": 1,
+  "fakty": [
+   "GH-134"
+  ]
+ },
+ {
+  "id": "p-16-ser-3",
+  "karta": "k-16-ser",
+  "typ": "ocen",
+  "p": "Siateczka gładka hepatocytu:",
+  "odp": [
+   "Produkty jej pracy zwykle trafiają do krwi, a nie do żółci.",
+   "Przerabia leki przeciwhistaminowe i przeciwdrgawkowe.",
+   "Jest skupiona głównie tuż przy jądrze.",
+   "Przerabia sterydy i barbiturany."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: zwykle usuwa się je z żółcią.",
+   "Prawda: także one.",
+   "Fałsz: rozkłada się dość równomiernie.",
+   "Prawda: to jej substraty."
+  ],
+  "str": "365–366, 372",
+  "trud": 1,
+  "fakty": [
+   "GH-131",
+   "GH-132",
+   "GH-133",
+   "GH-135"
+  ]
+ },
+ {
+  "id": "p-16-ser-4",
+  "karta": "k-16-ser",
+  "typ": "kolokwium",
+  "p": "Co dzieje się z kwasami żółciowymi pobranymi z przestrzeni Dissego?",
+  "odp": [
+   "Przerabia je RER, potem trafiają do kanalików.",
+   "Przerabia je SER, potem wracają do krwi.",
+   "Przerabia je SER, potem trafiają do kanalików.",
+   "Przerabiają je peroksysomy, potem trafiają do kanalików."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: przerabia je siateczka gładka.",
+   "Fałsz: są wydzielane do kanalików.",
+   "Prawda: tak samo jak bilirubina i toksyny.",
+   "Fałsz: przerabia je siateczka gładka.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "366",
+  "trud": 3,
+  "fakty": [
+   "GH-140"
+  ]
+ },
+ {
+  "id": "p-16-mitochondria-1",
+  "karta": "k-16-mitochondria",
+  "typ": "kolokwium",
+  "p": "W co peroksysomy hepatocytu zamieniają nadmiar puryn?",
+  "odp": [
+   "W bilirubinę.",
+   "W kwas glukuronowy.",
+   "W mocznik.",
+   "W kwas moczowy."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: bilirubina powstaje z hemu.",
+   "Fałsz: puryny dają kwas moczowy.",
+   "Fałsz: mocznik powstaje z aminokwasów.",
+   "Prawda: to ich zadanie.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "367, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-150"
+  ]
+ },
+ {
+  "id": "p-16-mitochondria-2",
+  "karta": "k-16-mitochondria",
+  "typ": "wyjatek",
+  "p": "Co NIE jest zadaniem peroksysomów hepatocytu?",
+  "odp": [
+   "utlenianie nadmiaru kwasów tłuszczowych",
+   "rozkład nadtlenku wodoru",
+   "synteza albumin",
+   "udział w odtruwaniu"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "To ich zadanie.",
+   "To ich zadanie.",
+   "Nie: to siateczka szorstka.",
+   "To ich zadanie."
+  ],
+  "str": "367, 371",
+  "trud": 1,
+  "fakty": [
+   "GH-148",
+   "GH-149",
+   "GH-191"
+  ]
+ },
+ {
+  "id": "p-16-mitochondria-3",
+  "karta": "k-16-mitochondria",
+  "typ": "ocen",
+  "p": "Peroksysomy:",
+  "odp": [
+   "Nadtlenek wodoru rozkłada w nich transferaza glukuronylowa.",
+   "Są w hepatocytach nieliczne.",
+   "Utleniają nadmiar kwasów tłuszczowych.",
+   "Nadtlenek wodoru rozkłada w nich katalaza."
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: rozkłada go katalaza.",
+   "Fałsz: są liczne.",
+   "Prawda: to jedna z głównych funkcji.",
+   "Prawda: powstaje przy utlenianiu tłuszczów."
+  ],
+  "str": "367, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-148",
+   "GH-149"
+  ]
+ },
+ {
+  "id": "p-16-kanalik-zolciowy-1",
+  "karta": "k-16-kanalik-zolciowy",
+  "typ": "kolokwium",
+  "p": "Co zamyka światło kanalika żółciowego?",
+  "odp": [
+   "Obwódki zamykające.",
+   "Pochewka tkanki łącznej.",
+   "Własny nabłonek sześcienny.",
+   "Komórki śródbłonka."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: nie pozwalają żółci wyciec.",
+   "Fałsz: pochewkę ma przewód międzypłacikowy.",
+   "Fałsz: kanalik nie ma własnego nabłonka.",
+   "Fałsz: śródbłonek wyściela sinusoidy.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: poprawne jest tylko zdanie A."
+  ],
+  "str": "362–363",
+  "trud": 1,
+  "fakty": [
+   "GH-087"
+  ]
+ },
+ {
+  "id": "p-16-kanalik-zolciowy-2",
+  "karta": "k-16-kanalik-zolciowy",
+  "typ": "ocen",
+  "p": "Kanaliki żółciowe:",
+  "odp": [
+   "Hepatocyty przy nich łączą także desmosomy.",
+   "Powierzchnię powiększają im fałdy śródbłonka.",
+   "Ich sieć kończy się w pobliżu żyły środkowej.",
+   "To najdrobniejszy odcinek dróg żółciowych."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: obok obwódek zamykających.",
+   "Fałsz: robią to krótkie mikrokosmki hepatocytów.",
+   "Fałsz: kończy się przy przestrzeniach wrotnych.",
+   "Prawda: dalsze odcinki są coraz większe."
+  ],
+  "str": "362–363",
+  "trud": 2,
+  "fakty": [
+   "GH-085",
+   "GH-090",
+   "GH-096",
+   "GH-098"
+  ]
+ },
+ {
+  "id": "p-16-kanalik-zolciowy-3",
+  "karta": "k-16-kanalik-zolciowy",
+  "typ": "kolokwium",
+  "p": "Które zdanie o budowie kanalika żółciowego jest prawdziwe?",
+  "odp": [
+   "Ma wyściółkę z sześciennych cholangiocytów.",
+   "Do światła sterczą mikrokosmki cholangiocytów.",
+   "Tworzy go rowek w jednym hepatocycie, przykryty śródbłonkiem.",
+   "Tworzą go rowki na szczytowych powierzchniach dwóch hepatocytów."
+  ],
+  "ef": [
+   "wszystkie są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: taką ma dopiero kanalik Heringa.",
+   "Fałsz: to mikrokosmki hepatocytów.",
+   "Fałsz: rowki mają dwa hepatocyty.",
+   "Prawda: leżą naprzeciw siebie.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "362–363",
+  "trud": 3,
+  "fakty": [
+   "GH-086",
+   "GH-090"
+  ]
+ },
+ {
+  "id": "p-16-sklad-zolci-1",
+  "karta": "k-16-sklad-zolci",
+  "typ": "kolokwium",
+  "p": "Czym sole kwasów żółciowych różnią się od samych kwasów?",
+  "odp": [
+   "Zawierają hem.",
+   "Mają mniej protonów.",
+   "Są białkami osocza.",
+   "Mają więcej protonów."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: hem daje bilirubinę.",
+   "Prawda: tak opisuje się sole.",
+   "Fałsz: to pochodne kwasów organicznych.",
+   "Fałsz: mają ich mniej.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "363–365, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-107"
+  ]
+ },
+ {
+  "id": "p-16-sklad-zolci-2",
+  "karta": "k-16-sklad-zolci",
+  "typ": "wyjatek",
+  "p": "Czego NIE wymienia się wśród składników żółci?",
+  "odp": [
+   "fosfolipidów i cholesterolu",
+   "bilirubiny i elektrolitów",
+   "kwasów tłuszczowych",
+   "albumin i fibrynogenu"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Są w żółci.",
+   "Są w żółci.",
+   "Są w żółci.",
+   "Nie: te białka idą do krwi."
+  ],
+  "str": "363–365, 371",
+  "trud": 1,
+  "fakty": [
+   "GH-110",
+   "GH-111",
+   "GH-106"
+  ]
+ },
+ {
+  "id": "p-16-sklad-zolci-3",
+  "karta": "k-16-sklad-zolci",
+  "typ": "ocen",
+  "p": "Żółć w płaciku:",
+  "odp": [
+   "Płynie do żyły środkowej.",
+   "Płynie od środka płacika na obwód.",
+   "Zawiera kwas cholowy.",
+   "Płynie w tym samym kierunku co krew."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: do żyły środkowej płynie krew.",
+   "Prawda: ku przestrzeniom wrotnym.",
+   "Prawda: to przykład kwasu żółciowego.",
+   "Fałsz: płynie przeciwnie do krwi."
+  ],
+  "str": "363–365, 371",
+  "trud": 1,
+  "fakty": [
+   "GH-097",
+   "GH-106"
+  ]
+ },
+ {
+  "id": "p-16-zolc-z-ser-1",
+  "karta": "k-16-zolc-z-ser",
+  "typ": "kolokwium",
+  "p": "Skąd pochodzi większość składników żółci?",
+  "odp": [
+   "Jest wytwarzana przez cholangiocyty.",
+   "Jest wytwarzana przez komórki Kupffera.",
+   "Jest pobierana z przestrzeni okołozatokowej.",
+   "Jest syntetyzowana w siateczce gładkiej."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: hepatocyt pobiera je z przestrzeni Dissego.",
+   "Fałsz: głównie pochodzą z osocza.",
+   "Prawda: hepatocyt je przejmuje i oddaje.",
+   "Fałsz: w SER powstaje tylko część.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "364–365, 367, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-112"
+  ]
+ },
+ {
+  "id": "p-16-zolc-z-ser-2",
+  "karta": "k-16-zolc-z-ser",
+  "typ": "ocen",
+  "p": "Wydzielanie żółci przez hepatocyt:",
+  "odp": [
+   "Do kanalików hepatocyty nie wydzielają wody.",
+   "Część składników powstaje w siateczce gładkiej.",
+   "Odbywa się tylko po posiłku.",
+   "Aparaty Golgiego uczestniczą w syntezie składników żółci."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: wydzielają wodę razem ze składnikami.",
+   "Prawda: reszta pochodzi z krwi.",
+   "Fałsz: odbywa się nieustannie.",
+   "Prawda: te same obrabiają białka."
+  ],
+  "str": "364–365, 367, 371",
+  "trud": 1,
+  "fakty": [
+   "GH-105",
+   "GH-112",
+   "GH-152",
+   "GH-194"
+  ]
+ },
+ {
+  "id": "p-16-zolc-z-ser-3",
+  "karta": "k-16-zolc-z-ser",
+  "typ": "roznica",
+  "p": "Skąd hepatocyt ma składnik żółci?",
+  "z": [
+   "synteza w SER",
+   "pobranie z osocza"
+  ],
+  "odp": [
+   "Tak powstaje tylko część składników.",
+   "Tak pochodzi większość składników.",
+   "Potem składnik szybko trafia do kanalika.",
+   "Składnik wchodzi od strony mikrokosmków przestrzeni Dissego."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1
+  ],
+  "dlaczego": [
+   "Sam hepatocyt wytwarza mniejszość.",
+   "Bierze je z przestrzeni okołozatokowej.",
+   "Dotyczy to wszystkich składników.",
+   "To strona zwrócona do krwi."
+  ],
+  "str": "365–366",
+  "trud": 2,
+  "fakty": [
+   "GH-112",
+   "GH-113"
+  ]
+ },
+ {
+  "id": "p-16-bilirubina-1",
+  "karta": "k-16-bilirubina",
+  "typ": "kolokwium",
+  "p": "Kto uwalnia większość bilirubiny?",
+  "odp": [
+   "Komórki Kupffera.",
+   "Komórki Ito.",
+   "Hepatocyty strefy I.",
+   "Makrofagi śledziony."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: uwalniają też, ale mniej.",
+   "Fałsz: Ito magazynują witaminę A.",
+   "Fałsz: hepatocyty ją przerabiają.",
+   "Prawda: to główne źródło.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "365–367",
+  "trud": 2,
+  "fakty": [
+   "GH-116"
+  ]
+ },
+ {
+  "id": "p-16-bilirubina-2",
+  "karta": "k-16-bilirubina",
+  "typ": "ocen",
+  "p": "Transport i sprzęganie bilirubiny:",
+  "odp": [
+   "Sprzęgają ją transferazy glukuronylowe siateczki gładkiej.",
+   "We krwi płynie w kompleksie z albuminą.",
+   "Glukuronian bilirubiny jest toksyczny i hydrofobowy.",
+   "Sprzężona bilirubina trafia do kanalików żółciowych."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: z glukuronianem.",
+   "Prawda: bo nie rozpuszcza się w wodzie.",
+   "Fałsz: jest nietoksyczny i rozpuszczalny w wodzie.",
+   "Prawda: i wychodzi z żółcią."
+  ],
+  "str": "365–367",
+  "trud": 1,
+  "fakty": [
+   "GH-117",
+   "GH-137",
+   "GH-172",
+   "GH-173"
+  ]
+ },
+ {
+  "id": "p-16-bilirubina-3",
+  "karta": "k-16-bilirubina",
+  "typ": "roznica",
+  "p": "Która postać bilirubiny?",
+  "z": [
+   "niesprzężona",
+   "sprzężona"
+  ],
+  "odp": [
+   "Jest hydrofobowa.",
+   "Jest nietoksycznym glukuronianem.",
+   "Pochodzi z hemu.",
+   "Łatwiej wydalić ją z żółcią."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1
+  ],
+  "dlaczego": [
+   "Unika wody.",
+   "Po sprzęgnięciu.",
+   "Obie to ten sam barwnik.",
+   "Bo lepiej się rozpuszcza."
+  ],
+  "str": "365–367",
+  "trud": 2,
+  "fakty": [
+   "GH-138",
+   "GH-172"
+  ]
+ },
+ {
+  "id": "p-16-bilirubina-droga-1",
+  "karta": "k-16-bilirubina-droga",
+  "typ": "kolejnosc",
+  "p": "Ułóż etapy krążenia bilirubiny.",
+  "odp": [
+   "Wydzielenie z żółcią do dwunastnicy.",
+   "Przekształcenie przez bakterie jelitowe.",
+   "Wchłonięcie części barwników przez śluzówkę.",
+   "Przekształcenie w wątrobie i ponowne wydzielenie."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Najpierw żółć, potem bakterie, wchłanianie i powrót."
+  ],
+  "str": "365",
+  "trud": 1,
+  "fakty": [
+   "GH-118",
+   "GH-119",
+   "GH-120"
+  ]
+ },
+ {
+  "id": "p-16-bilirubina-droga-2",
+  "karta": "k-16-bilirubina-droga",
+  "typ": "kolokwium",
+  "p": "Kto przekształca bilirubinę w jelicie w inne barwniki?",
+  "odp": [
+   "Bakterie jelitowe.",
+   "Enzymy trzustkowe.",
+   "Enterocyty rąbka szczoteczkowego.",
+   "Komórki Kupffera."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: powstają nowe barwniki.",
+   "Fałsz: robią to bakterie.",
+   "Fałsz: robią to bakterie.",
+   "Fałsz: są w wątrobie, nie w świetle jelita.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: poprawne jest tylko zdanie A."
+  ],
+  "str": "365",
+  "trud": 1,
+  "fakty": [
+   "GH-118"
+  ]
+ },
+ {
+  "id": "p-16-bilirubina-droga-3",
+  "karta": "k-16-bilirubina-droga",
+  "typ": "ocen",
+  "p": "Wchłonięte pochodne bilirubiny:",
+  "odp": [
+   "Mogą być wydalone przez nerki.",
+   "Wszystkie są wydalane wyłącznie z moczem.",
+   "Mogą wrócić do żółci po przekształceniu w wątrobie.",
+   "Wchłania się zawsze całość barwników."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: z moczem.",
+   "Fałsz: część wraca z żółcią.",
+   "Prawda: to krążenie jelitowo-wątrobowe.",
+   "Fałsz: wchłania się tylko część."
+  ],
+  "str": "365",
+  "trud": 2,
+  "fakty": [
+   "GH-119",
+   "GH-120",
+   "GH-121"
+  ]
+ },
+ {
+  "id": "p-16-zoltaczka-noworodka-1",
+  "karta": "k-16-zoltaczka-noworodka",
+  "typ": "kolokwium",
+  "p": "Co zmienia niebieskie światło u noworodka z żółtaczką?",
+  "odp": [
+   "Zmienia sprzężoną bilirubinę w niesprzężoną.",
+   "Zmienia niesprzężoną bilirubinę w fotoizomer.",
+   "Rozkłada hem do żelaza.",
+   "Sprzęga bilirubinę z glukuronianem."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: działa w stronę rozpuszczalnej postaci.",
+   "Prawda: rozpuszczalny w wodzie.",
+   "Fałsz: działa na bilirubinę.",
+   "Fałsz: światło nie sprzęga barwnika.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "367",
+  "trud": 2,
+  "fakty": [
+   "GH-176",
+   "GH-177"
+  ]
+ },
+ {
+  "id": "p-16-zoltaczka-noworodka-2",
+  "karta": "k-16-zoltaczka-noworodka",
+  "typ": "ocen",
+  "p": "Żółtaczka noworodków:",
+  "odp": [
+   "Fotoizomer mogą wydalić nerki.",
+   "Fotoizomer jest nierozpuszczalny w wodzie.",
+   "Częstą przyczyną jest słabo rozwinięta siateczka szorstka.",
+   "Częstą przyczyną jest słabo rozwinięta siateczka gładka."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: bo rozpuszcza się w wodzie.",
+   "Fałsz: jest rozpuszczalny.",
+   "Fałsz: chodzi o siateczkę gładką.",
+   "Prawda: nie nadąża ze sprzęganiem."
+  ],
+  "str": "367",
+  "trud": 2,
+  "fakty": [
+   "GH-175",
+   "GH-177"
+  ]
+ },
+ {
+  "id": "p-16-zoltaczka-noworodka-3",
+  "karta": "k-16-zoltaczka-noworodka",
+  "typ": "ocen",
+  "p": "Skąd bierze się żółtaczka i jak działa naświetlanie:",
+  "odp": [
+   "Żółtaczkę daje też nieprawidłowe wydalanie gotowego glukuronianu.",
+   "Światło przyspiesza sprzęganie w siateczce gładkiej.",
+   "Fotoizomer wydalają głównie drogi żółciowe.",
+   "Stosuje się niebieskie światło zwykłych świetlówek."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: nie tylko brak jego wytwarzania.",
+   "Fałsz: zmienia bilirubinę niesprzężoną, omijając sprzęganie.",
+   "Fałsz: mogą go wydalić nerki.",
+   "Prawda: nie potrzeba specjalnego źródła."
+  ],
+  "str": "367",
+  "trud": 2,
+  "fakty": [
+   "GH-174",
+   "GH-176",
+   "GH-177"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-zoltaczka-1",
+  "karta": "k-16-przypadek-zoltaczka",
+  "typ": "kolokwium",
+  "p": "Dlaczego rozbicie budowy płacików może dać żółtaczkę?",
+  "odp": [
+   "Komórki Kupffera przestają sprzęgać bilirubinę.",
+   "Komórki Ito przestają wydzielać bilirubinę.",
+   "Hepatocyty tracą właściwe położenie i orientację.",
+   "Żyły środkowe przestają zbierać żółć."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: sprzęgają ją hepatocyty.",
+   "Fałsz: wydzielają ją hepatocyty.",
+   "Prawda: więc źle oddają bilirubinę do kanalików.",
+   "Fałsz: żyły środkowe zbierają krew.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "362, 367, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-196",
+   "GH-198"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-zoltaczka-2",
+  "karta": "k-16-przypadek-zoltaczka",
+  "typ": "roznica",
+  "p": "Która żółtaczka?",
+  "z": [
+   "noworodków",
+   "przy rozbitych płacikach"
+  ],
+  "odp": [
+   "Zawodzi słabo rozwinięta siateczka gładka.",
+   "Zawodzi ustawienie hepatocytów.",
+   "W tle jest zwłóknienie wątroby.",
+   "We krwi jest za dużo bilirubiny.",
+   "Pomaga niebieskie światło."
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   2,
+   0
+  ],
+  "dlaczego": [
+   "Brakuje sprzęgania.",
+   "Komórki tracą orientację.",
+   "Rozbija ono płaciki.",
+   "To wspólna cecha.",
+   "Powstaje rozpuszczalny fotoizomer."
+  ],
+  "str": "362, 367, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-175",
+   "GH-176",
+   "GH-196",
+   "GH-198"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-zoltaczka-3",
+  "karta": "k-16-przypadek-zoltaczka",
+  "typ": "ocen",
+  "p": "Droga bilirubiny przez hepatocyt:",
+  "odp": [
+   "Komórka pobiera ją od strony sinusoidu.",
+   "Sprzęga ją siateczka szorstka.",
+   "Gotowy glukuronian wraca do sinusoidu.",
+   "Żółtaczkę może dać samo złe wydalanie glukuronianu."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: przypływa związana z albuminą.",
+   "Fałsz: robi to siateczka gładka.",
+   "Fałsz: trafia do kanalika żółciowego.",
+   "Prawda: nawet gdy sprzęganie zachodzi."
+  ],
+  "str": "362, 367, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-198",
+   "GH-174",
+   "GH-137",
+   "GH-173"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-gierke-1",
+  "karta": "k-16-przypadek-gierke",
+  "typ": "kolokwium",
+  "p": "Do czego prowadzi niedobór glukozo-6-fosfatazy?",
+  "odp": [
+   "Przybywa glikogenu, a cukru we krwi jest za dużo.",
+   "Przybywa triglicerydów, a cukru we krwi jest za mało.",
+   "Ubywa glikogenu, a cukru we krwi jest za mało.",
+   "Przybywa glikogenu, a cukru we krwi jest za mało."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: we krwi jest go za mało.",
+   "Fałsz: gromadzi się glikogen.",
+   "Fałsz: glikogenu przybywa.",
+   "Prawda: to choroba von Gierkego.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "366, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-199",
+   "GH-200",
+   "GH-201"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-gierke-2",
+  "karta": "k-16-przypadek-gierke",
+  "typ": "ocen",
+  "p": "Choroba von Gierkego:",
+  "odp": [
+   "Powiększona jest wątroba, a nerki są prawidłowe.",
+   "Brakuje transferazy glukuronylowej.",
+   "Wzrost dziecka jest zahamowany.",
+   "Glikogenu przybywa w miarę trwania choroby."
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: powiększone są też nerki.",
+   "Fałsz: brakuje glukozo-6-fosfatazy.",
+   "Prawda: zaburzony jest też rozwój.",
+   "Prawda: gromadzi się w hepatocytach."
+  ],
+  "str": "366, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-199",
+   "GH-200",
+   "GH-201"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-gierke-3",
+  "karta": "k-16-przypadek-gierke",
+  "typ": "roznica",
+  "p": "Co gromadzi się w hepatocytach?",
+  "z": [
+   "choroba von Gierkego",
+   "stłuszczenie"
+  ],
+  "odp": [
+   "Ziarna glikogenu.",
+   "Duże krople triglicerydów.",
+   "Przyczyną jest brak jednego enzymu.",
+   "Często towarzyszy alkoholizmowi lub otyłości.",
+   "Nadmiar odkłada się w cytoplazmie hepatocytów."
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "To zapas glukozy.",
+   "To cecha stłuszczenia.",
+   "Glukozo-6-fosfatazy.",
+   "To najczęstsze tło stłuszczenia.",
+   "W obu przypadkach."
+  ],
+  "str": "366–367, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-201",
+   "GH-154",
+   "GH-155"
+  ]
+ },
+ {
+  "id": "p-16-przewod-zolciowy-1",
+  "karta": "k-16-przewod-zolciowy",
+  "typ": "kolokwium",
+  "p": "Jaki nabłonek mają przewody wątrobowe, pęcherzykowy i żółciowy wspólny?",
+  "odp": [
+   "Jednowarstwowy płaski.",
+   "Jednowarstwowy walcowaty.",
+   "Wielorzędowy z rzęskami.",
+   "Wielowarstwowy walcowaty."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: jest walcowaty.",
+   "Prawda: tworzą go cholangiocyty.",
+   "Fałsz: jest jednowarstwowy walcowaty.",
+   "Fałsz: jest jednowarstwowy.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "368–369",
+  "trud": 3,
+  "fakty": [
+   "GH-206"
+  ]
+ },
+ {
+  "id": "p-16-przewod-zolciowy-2",
+  "karta": "k-16-przewod-zolciowy",
+  "typ": "ocen",
+  "p": "Ściana dróg pozawątrobowych:",
+  "odp": [
+   "Blaszka właściwa i podśluzówka są stosunkowo cienkie.",
+   "Otacza je gruba mięśniówka prążkowana.",
+   "Nie mają błony podśluzowej.",
+   "Mięśniówka grubieje ku dwunastnicy."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: obie warstwy są skąpe.",
+   "Fałsz: to cienka mięśniówka gładka.",
+   "Fałsz: mają cienką podśluzówkę.",
+   "Prawda: na końcu tworzy zwieracz."
+  ],
+  "str": "368–369",
+  "trud": 2,
+  "fakty": [
+   "GH-207",
+   "GH-209",
+   "GH-210"
+  ]
+ },
+ {
+  "id": "p-16-przewod-zolciowy-3",
+  "karta": "k-16-przewod-zolciowy",
+  "typ": "kolokwium",
+  "p": "Gdzie w drogach poza wątrobą leżą gruczoły śluzowe?",
+  "odp": [
+   "Na całej długości przewodu pęcherzykowego.",
+   "W niektórych obszarach przewodu wątrobowego wspólnego.",
+   "W niektórych obszarach przewodu pęcherzykowego.",
+   "Na całej długości przewodu żółciowego wspólnego."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: tylko w niektórych jego obszarach.",
+   "Fałsz: opisuje się je w pęcherzykowym.",
+   "Prawda: to jego wyróżnik.",
+   "Fałsz: opisuje się je w pęcherzykowym.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: poprawne jest tylko zdanie C."
+  ],
+  "str": "368–369",
+  "trud": 3,
+  "fakty": [
+   "GH-208"
+  ]
+ },
+ {
+  "id": "p-16-cholangiocyty-1",
+  "karta": "k-16-cholangiocyty",
+  "typ": "kolokwium",
+  "p": "Które drogi żółci wyściela jedna warstwa cholangiocytów?",
+  "odp": [
+   "Kanaliki Heringa.",
+   "Sinusoidy.",
+   "Przewód żółciowy wspólny.",
+   "Kanaliki żółciowe."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: tu cholangiocyty są sześcienne.",
+   "Fałsz: to naczynia ze śródbłonkiem.",
+   "Prawda: tu są walcowate.",
+   "Fałsz: tworzą je błony hepatocytów.",
+   "Prawda: poprawne są właśnie zdania A i C.",
+   "Fałsz: poprawna jest odpowiedź E."
+  ],
+  "str": "364, 368–369, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-246"
+  ]
+ },
+ {
+  "id": "p-16-cholangiocyty-2",
+  "karta": "k-16-cholangiocyty",
+  "typ": "ocen",
+  "p": "Cholangiocyty:",
+  "odp": [
+   "W przewodach poza wątrobą tworzą kilka warstw.",
+   "W pęcherzyku wyspecjalizowane są w pobieraniu wody.",
+   "W pęcherzyku są płaskie i wielowarstwowe.",
+   "Są sześcienne lub walcowate."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: zawsze jedną.",
+   "Prawda: zagęszczają żółć.",
+   "Fałsz: są walcowate w jednej warstwie.",
+   "Prawda: zależnie od odcinka."
+  ],
+  "str": "364, 368–369, 371",
+  "trud": 1,
+  "fakty": [
+   "GH-249",
+   "GH-246"
+  ]
+ },
+ {
+  "id": "p-16-cholangiocyty-3",
+  "karta": "k-16-cholangiocyty",
+  "typ": "roznica",
+  "p": "Jaka komórka?",
+  "z": [
+   "cholangiocyt",
+   "hepatocyt"
+  ],
+  "odp": [
+   "W pęcherzyku pobiera wodę z żółci.",
+   "Ma często dwa jądra i jest duży.",
+   "Wyściela przewody żółciowe.",
+   "Jest komórką nabłonkową."
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "Walcowaty cholangiocyt.",
+   "To hepatocyt.",
+   "To nabłonek dróg.",
+   "Obie są nabłonkowe."
+  ],
+  "str": "364, 368–369, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-249",
+   "GH-033",
+   "GH-036"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-1",
+  "karta": "k-16-pecherzyk",
+  "typ": "liczba",
+  "p": "Ile zagęszczonej żółci może przechować pęcherzyk?",
+  "odp": [
+   "2–5 ml",
+   "5–10 ml",
+   "10–20 ml",
+   "30–50 ml"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Za mało: 30–50 ml.",
+   "Za mało: 30–50 ml.",
+   "Za mało: 30–50 ml.",
+   "Tak."
+  ],
+  "str": "334, 369, 371",
+  "trud": 3,
+  "fakty": [
+   "GH-213"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-2",
+  "karta": "k-16-pecherzyk",
+  "typ": "kolokwium",
+  "p": "Które komórki wydzielają cholecystokininę?",
+  "odp": [
+   "Cholangiocyty pęcherzyka.",
+   "Komórki S jelita cienkiego.",
+   "Komórki G odźwiernika.",
+   "Komórki I jelita cienkiego."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: CCK pochodzi z jelita.",
+   "Fałsz: S wydzielają sekretynę.",
+   "Fałsz: CCK wydzielają komórki I.",
+   "Prawda: kurczy ona pęcherzyk.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "334, 369, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-262",
+   "GH-224",
+   "GH-250"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-3",
+  "karta": "k-16-pecherzyk",
+  "typ": "ocen",
+  "p": "Hormony i usunięcie pęcherzyka:",
+  "odp": [
+   "Sekretyna hamuje w pęcherzyku wydzielanie wody i wodorowęglanów.",
+   "Po usunięciu pęcherzyka żółć przestaje płynąć do jelit.",
+   "CCK pobudza także enzymy trzustkowe.",
+   "Pęcherzyk usuwa się m.in. z powodu przewlekłego zapalenia."
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: sekretyna je pobudza.",
+   "Fałsz: płynie bezpośrednio z wątroby do jelit.",
+   "Prawda: to ten sam hormon.",
+   "Prawda: albo niedrożności."
+  ],
+  "str": "334, 369, 371",
+  "trud": 2,
+  "fakty": [
+   "GH-226",
+   "GH-227",
+   "GH-262",
+   "GH-263"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-sciana-1",
+  "karta": "k-16-pecherzyk-sciana",
+  "typ": "kolokwium",
+  "p": "Co okrywa pęcherzyk żółciowy z zewnątrz?",
+  "odp": [
+   "Przydanka na całej powierzchni.",
+   "Od strony wątroby surowicza, na odsłoniętej powierzchni przydanka.",
+   "Od strony wątroby podśluzówka, na odsłoniętej powierzchni surowicza.",
+   "Od strony wątroby przydanka, na odsłoniętej powierzchni surowicza."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: na odsłoniętej powierzchni jest surowicza.",
+   "Fałsz: jest odwrotnie.",
+   "Fałsz: od strony wątroby jest przydanka.",
+   "Prawda: okrywa zależy od sąsiedztwa.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "369–370",
+  "trud": 3,
+  "fakty": [
+   "GH-216",
+   "GH-234"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-sciana-2",
+  "karta": "k-16-pecherzyk-sciana",
+  "typ": "ocen",
+  "p": "Ściana pęcherzyka:",
+  "odp": [
+   "Nabłonek jest jednowarstwowy walcowaty.",
+   "Blaszka właściwa jest słabo unaczyniona.",
+   "Fałdy najlepiej widać w pustym pęcherzyku.",
+   "Mięśniówka jest gruba i ma dwie równe warstwy."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: na unaczynionej blaszce właściwej.",
+   "Fałsz: jest dobrze unaczyniona.",
+   "Prawda: przy napełnianiu się wygładzają.",
+   "Fałsz: jest cienka, pęczki w kilku kierunkach."
+  ],
+  "str": "369–371",
+  "trud": 1,
+  "fakty": [
+   "GH-214",
+   "GH-215",
+   "GH-217",
+   "GH-248"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-sciana-3",
+  "karta": "k-16-pecherzyk-sciana",
+  "typ": "wyjatek",
+  "p": "Która warstwa NIE występuje w ścianie pęcherzyka?",
+  "odp": [
+   "błona śluzowa",
+   "błona mięśniowa",
+   "przydanka lub surowicza",
+   "wyraźna błona podśluzowa"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Występuje.",
+   "Występuje.",
+   "Występuje.",
+   "Nie ma jej wśród warstw."
+  ],
+  "str": "369–371",
+  "trud": 2,
+  "fakty": [
+   "GH-214",
+   "GH-215",
+   "GH-216"
+  ]
+ },
+ {
+  "id": "p-16-zageszczanie-1",
+  "karta": "k-16-zageszczanie",
+  "typ": "kolokwium",
+  "p": "Które kamienie żółciowe są najczęstsze?",
+  "odp": [
+   "Czarne pigmentowe.",
+   "Cholesterolowe.",
+   "Glikogenowe.",
+   "Brązowe pigmentowe."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: najczęstsze są cholesterolowe.",
+   "Prawda: z żółci przesyconej cholesterolem.",
+   "Fałsz: takich tu nie ma.",
+   "Fałsz: najczęstsze są cholesterolowe.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: poprawne jest tylko zdanie B."
+  ],
+  "str": "370",
+  "trud": 1,
+  "fakty": [
+   "GH-242"
+  ]
+ },
+ {
+  "id": "p-16-zageszczanie-2",
+  "karta": "k-16-zageszczanie",
+  "typ": "ocen",
+  "p": "Kamica żółciowa:",
+  "odp": [
+   "Zwykle dotyczy żółci z nadmiarem prawidłowych składników.",
+   "Częściej powoduje niedrożność niż zapalenie pęcherzyka.",
+   "Kamienie pigmentowe powstają z bilirubiny sprzężonej.",
+   "Sprzyja im przewlekła hemoliza, np. anemia sierpowata."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: nie trzeba obcych substancji.",
+   "Fałsz: częściej zapalenie.",
+   "Fałsz: z niesprzężonej.",
+   "Prawda: przybywa niesprzężonej bilirubiny."
+  ],
+  "str": "370",
+  "trud": 2,
+  "fakty": [
+   "GH-241",
+   "GH-243",
+   "GH-244",
+   "GH-245"
+  ]
+ },
+ {
+  "id": "p-16-zageszczanie-3",
+  "karta": "k-16-zageszczanie",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do kamieni pigmentowych?",
+  "odp": [
+   "przesycenie żółci cholesterolem",
+   "barwa brązowa lub czarna",
+   "przewlekła hemoliza",
+   "nadmiar niesprzężonej bilirubiny"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Nie: to kamienie cholesterolowe.",
+   "Pasuje.",
+   "Pasuje.",
+   "Pasuje."
+  ],
+  "str": "370",
+  "trud": 1,
+  "fakty": [
+   "GH-243",
+   "GH-244"
+  ]
+ },
+ {
+  "id": "p-16-pompy-sodowe-1",
+  "karta": "k-16-pompy-sodowe",
+  "typ": "kolokwium",
+  "p": "Jak nabłonek pęcherzyka usuwa wodę z żółci?",
+  "odp": [
+   "Czynne pompy wody w błonie podstawno-bocznej.",
+   "Czynne pompy wody w błonie szczytowej.",
+   "Pompy Cl− w błonie szczytowej, sód idzie biernie.",
+   "Pompy Na+ w błonie szczytowej, woda idzie biernie."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: woda nie ma własnej pompy.",
+   "Fałsz: czynny jest transport Na+ podstawno-bocznie.",
+   "Fałsz: kluczowy jest sód.",
+   "Fałsz: pompy leżą podstawno-bocznie.",
+   "Fałsz: poprawna jest odpowiedź F.",
+   "Prawda: żadne z czterech zdań nie jest prawdziwe."
+  ],
+  "str": "369–370",
+  "trud": 3,
+  "fakty": [
+   "GH-220",
+   "GH-221"
+  ]
+ },
+ {
+  "id": "p-16-pompy-sodowe-2",
+  "karta": "k-16-pompy-sodowe",
+  "typ": "kolejnosc",
+  "p": "Ułóż kroki zagęszczania żółci.",
+  "odp": [
+   "Pompy wyrzucają Na+ przez błonę podstawno-boczną.",
+   "Woda podąża biernie do przestrzeni między komórkami.",
+   "Włośniczki blaszki właściwej zabierają wodę.",
+   "Żółć w pęcherzyku jest bardziej stężona."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Najpierw czynny sód, potem bierna woda, na końcu naczynia."
+  ],
+  "str": "369–370",
+  "trud": 2,
+  "fakty": [
+   "GH-220",
+   "GH-221",
+   "GH-236",
+   "GH-237"
+  ]
+ },
+ {
+  "id": "p-16-pompy-sodowe-3",
+  "karta": "k-16-pompy-sodowe",
+  "typ": "ocen",
+  "p": "Komórki nabłonka pęcherzyka:",
+  "odp": [
+   "U szczytu mają ziarnistości ze śluzem.",
+   "Pobierają wodę przez rzęski szczytowe.",
+   "Ich mitochondria dostarczają energii pompom.",
+   "Mają mikrokosmki i wyraźne mitochondria."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: pęcherzyk wydziela śluz.",
+   "Fałsz: przez mikrokosmki.",
+   "Prawda: sód wymaga energii.",
+   "Prawda: to znaki czynnego transportu."
+  ],
+  "str": "369–370",
+  "trud": 1,
+  "fakty": [
+   "GH-218",
+   "GH-238",
+   "GH-239"
+  ]
+ },
+ {
+  "id": "p-16-pompy-sodowe-4",
+  "karta": "k-16-pompy-sodowe",
+  "typ": "roznica",
+  "p": "Który nabłonek?",
+  "z": [
+   "pęcherzyk żółciowy",
+   "przewód prążkowany"
+  ],
+  "odp": [
+   "Skutek: lekko hipotoniczna ślina.",
+   "Skutek: gęstsza żółć.",
+   "Fałdy błony podstawno-bocznej i liczne mitochondria.",
+   "Duże przestrzenie między komórkami."
+  ],
+  "ok": [
+   1,
+   0,
+   2,
+   0
+  ],
+  "dlaczego": [
+   "Ze śliny ubywa sodu.",
+   "Z żółci ubywa wody.",
+   "Oba przenoszą jony czynnie.",
+   "Spływa nimi woda."
+  ],
+  "str": "354, 369–370",
+  "trud": 2,
+  "fakty": [
+   "GH-219",
+   "GH-258",
+   "GH-259"
+  ]
+ },
+ {
+  "id": "p-16-banka-1",
+  "karta": "k-16-banka",
+  "typ": "kolokwium",
+  "p": "Co reguluje przepływ żółci do jelita cienkiego?",
+  "odp": [
+   "Obwódki zamykające kanalików.",
+   "Gruczoły śluzowe przewodu pęcherzykowego.",
+   "Fałdy błony śluzowej pęcherzyka.",
+   "Zwieracz z mięśniówki w brodawce dwunastniczej."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: one uszczelniają kanalik.",
+   "Fałsz: reguluje zwieracz.",
+   "Fałsz: reguluje zwieracz.",
+   "Prawda: mięśnie tworzą tam pierścień.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: poprawne jest tylko zdanie D."
+  ],
+  "str": "357, 359, 369",
+  "trud": 1,
+  "fakty": [
+   "GH-211"
+  ]
+ },
+ {
+  "id": "p-16-banka-2",
+  "karta": "k-16-banka",
+  "typ": "roznica",
+  "p": "Która brodawka dwunastnicy?",
+  "z": [
+   "większa (Vatera)",
+   "mniejsza"
+  ],
+  "odp": [
+   "Uchodzi przez nią bańka wątrobowo-trzustkowa.",
+   "Wypływa przez nią sok trzustkowy.",
+   "Uchodzi przez nią przewód trzustkowy dodatkowy.",
+   "Wypływa przez nią żółć."
+  ],
+  "ok": [
+   0,
+   2,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Żółć i sok razem.",
+   "Każdą z nich trafia sok z trzustki.",
+   "Osobno.",
+   "Przez bańkę."
+  ],
+  "str": "369",
+  "trud": 2,
+  "fakty": [
+   "GH-230",
+   "GH-231",
+   "GH-232"
+  ]
+ },
+ {
+  "id": "p-16-banka-3",
+  "karta": "k-16-banka",
+  "typ": "ocen",
+  "p": "Bańka wątrobowo-trzustkowa i jej okolica:",
+  "odp": [
+   "Kamienie żółciowe mogą przyczynić się do ostrego zapalenia trzustki.",
+   "Przewód dodatkowy łączy się w bańce z żółciowym.",
+   "Żółć i sok trzustkowy mieszają się przed dwunastnicą.",
+   "Zwieracz tworzą mięśnie w brodawce dwunastniczej."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: to jedna z przyczyn.",
+   "Fałsz: uchodzi osobno.",
+   "Prawda: w bańce.",
+   "Prawda: mięśniówka grubieje już w pobliżu dwunastnicy."
+  ],
+  "str": "359, 369",
+  "trud": 2,
+  "fakty": [
+   "GH-233",
+   "GH-264",
+   "GH-232",
+   "GH-211"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-slinianka-1",
+  "karta": "k-16-przypadek-slinianka",
+  "typ": "kolokwium",
+  "p": "Przewody prążkowane przestają działać, a pęcherzyki pracują dalej. Co zmienia się w ślinie?",
+  "odp": [
+   "Zostaje w niej więcej Na+.",
+   "Zostaje w niej mniej Na+.",
+   "Znika z niej α-amylaza.",
+   "Znikają z niej białka bogate w prolinę."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: przewody go nie odzyskują.",
+   "Fałsz: nikt go nie odzyskuje, więc zostaje.",
+   "Fałsz: dają ją pęcherzyki.",
+   "Fałsz: dają je pęcherzyki.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: poprawne jest tylko zdanie A."
+  ],
+  "str": "351, 354, 372",
+  "trud": 3,
+  "fakty": [
+   "GH-254",
+   "GH-259"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-slinianka-2",
+  "karta": "k-16-przypadek-slinianka",
+  "typ": "ocen",
+  "p": "Przewód prążkowany:",
+  "odp": [
+   "Czyni ślinę wyraźnie hipertoniczną.",
+   "Jego komórki są płaskie.",
+   "Komórki przewodów resorbują Na+ i Cl−.",
+   "Prążki to fałdy podstawne z mitochondriami."
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: ślina staje się lekko hipotoniczna.",
+   "Fałsz: są walcowate.",
+   "Prawda: w dużych ilościach.",
+   "Prawda: widoczne w części przypodstawnej."
+  ],
+  "str": "351, 354, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-256",
+   "GH-258",
+   "GH-259"
+  ]
+ },
+ {
+  "id": "p-16-przypadek-slinianka-3",
+  "karta": "k-16-przypadek-slinianka",
+  "typ": "roznica",
+  "p": "Pęcherzyk przyusznicy czy przewód prążkowany?",
+  "z": [
+   "pęcherzyk",
+   "przewód prążkowany"
+  ],
+  "odp": [
+   "Wytwarza α-amylazę.",
+   "Ma fałdy błony z rzędami mitochondriów.",
+   "Odzyskuje Na+ ze śliny.",
+   "Jego utrata oznacza przede wszystkim brak płynu.",
+   "Może go zniszczyć zapalenie przyusznicy."
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "To komórki surowicze.",
+   "Widać je jako prążki.",
+   "Ślina staje się lekko hipotoniczna.",
+   "Pęcherzyki dają wodnistą ślinę.",
+   "W biopsji uszkodzone bywa jedno i drugie."
+  ],
+  "str": "351, 354, 372",
+  "trud": 2,
+  "fakty": [
+   "GH-253",
+   "GH-258",
+   "GH-259",
+   "GH-260"
+  ]
+ }
+]

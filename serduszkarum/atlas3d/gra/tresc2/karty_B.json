@@ -544,8 +544,8 @@
    "s": 0.52
   },
   "t": "Cieśń: skąd biorą się nowe komórki",
-  "la": "isthmus glandulae gastricae; mucocytus cervicalis",
-  "en": "Isthmus of gastric gland; mucous neck cell",
+  "la": "isthmus glandulae gastricae",
+  "en": "Isthmus of gastric gland",
   "kr": "Komórki macierzyste żołądka tkwią w cieśni, wąskim odcinku między dołkiem a gruczołem. Dzielą się asymetrycznie, a potomstwo wędruje w górę, gdzie żyje 4–7 dni, albo w głąb, na dużo dłużej.",
   "wi": "## Wąskie gardło\nMiędzy dołkiem żołądkowym a gruczołem jest krótki, zwężony odcinek zwany cieśnią. To tam mieszkają komórki macierzyste dla całego nabłonka tej okolicy: powierzchni, dołków i gruczołów. W podsumowaniu rozdziału to samo miejsce opisane jest jako wąska szyjka.\n\n## Jak pracują\nSą pluripotencjalne, to znaczy potrafią dać wiele różnych typów komórek. Dzielą się asymetrycznie: podział nie rozdaje po równo, a z komórek macierzystych wywodzą się komórki progenitorowe wszystkich pozostałych rodzajów nabłonka. Jedna komórka macierzysta stoi więc u początku całego nabłonka żołądka, od śluzowej powierzchni po komórki wydzielające kwas i enzymy.\n\n## Dwa kierunki\nCzęść progenitorów rusza w górę i zastępuje zużyte powierzchniowe komórki śluzowe. Te żyją krótko, zaledwie od 4 do 7 dni, więc dostawa musi być ciągła. Inne schodzą głębiej i przekształcają się w komórki wydzielnicze gruczołów, a te utrzymują się znacznie dłużej.\n\n## Szczegóły na kolokwium\nPołożenie: cieśń, czyli między dołkiem a gruczołem, a nie dno gruczołu. Podział: asymetryczny. Liczba do zapamiętania: 4–7 dni dotyczy powierzchniowych komórek śluzowych, nie okładzinowych ani głównych. Kierunek w górę oznacza odnowę powierzchni i dołków, kierunek w dół – zasilanie gruczołu. Nazwy „cieśń” i „szyjka” wskazują ten sam wąski rejon.",
   "punkty": [
@@ -679,9 +679,9 @@
     "RER i ziarnistości"
    ],
    [
-    "Gdzie przeważa",
-    "szyjka i głębiej",
-    "dolna część gruczołu"
+    "Gdzie leży",
+    "szyjka i głębsze części gruczołu",
+    "głównie dolna część gruczołu"
    ]
   ],
   "str": "330, 332–333",
@@ -1013,7 +1013,6 @@
    "s": 0.62
   },
   "t": "Rakowiak: gdy serotoniny jest za dużo",
-  "la": "carcinoidoma",
   "en": "Carcinoid tumour",
   "kr": "Rakowiaki to guzy wywodzące się z komórek EC. Objawy wynikają z nadmiernego wydzielania serotoniny: rośnie ruchliwość jelit, a przewlekły nadmiar może kurczyć naczynia śluzówki i niszczyć tkanki.",
   "wi": "## Skąd się bierze\nNowotwór wyrasta z enteroendokrynowych komórek EC, tych samych, które w zdrowym nabłonku żołądka i jelit wydzielają serotoninę. Kłopot nie polega na nowym, obcym związku, lecz na tym, że zwykłego hormonu jest o wiele za dużo. Te komórki leżą w żołądku oraz w obu jelitach i poza serotoniną dają substancję P.\n\n## Objawy z jelit\nSerotonina w normalnych warunkach zwiększa motorykę jelit. Motoryka to ruchy ściany, które przesuwają i mieszają treść. W nadmiarze to działanie się nasila, więc obraz kliniczny da się wyprowadzić wprost z funkcji hormonu.\n\n## Objawy z naczyń\nSerotonina jest jednocześnie hormonem i neuroprzekaźnikiem (przenosi sygnały nerwowe). Jeżeli jej wysoki poziom utrzymuje się przewlekle, naczynia krwionośne błony śluzowej mogą się kurczyć, a następstwem jest uszkodzenie tkanek.\n\n## Szczegóły na kolokwium\nRakowiak to guz z komórek EC, a nie z komórek G, D ani kubkowych. Winna jest serotonina w nadmiarze. Naczynia się kurczą, a nie rozszerzają, i dzieje się tak przy długo utrzymującym się wysokim poziomie. Nie myl rakowiaka z mięśniakiem: mięśniak to łagodny guz z komórek mięśni gładkich, najczęstszy w żołądku i jelicie cienkim.",
@@ -1271,8 +1270,8 @@
    "s": 0.56
   },
   "t": "Podśluzówka i fałdy żołądka",
-  "la": "tela submucosa; plexus submucosus, plexus myentericus",
-  "en": "Submucosa; ~submucosal and myenteric plexuses",
+  "la": "tela submucosa",
+  "en": "Submucosa",
   "kr": "Pod błoną śluzową leży luźna tkanka łączna z dużymi naczyniami, makrofagami i komórkami tucznymi. To ona razem ze śluzówką, bez udziału mięśniówki, tworzy podłużne fałdy pustego żołądka.",
   "wi": "## Z czego jest\nBłona podśluzowa leży między błoną śluzową a mięśniową. We wszystkich częściach żołądka to przede wszystkim tkanka łączna luźna. Przebiegają w niej duże naczynia krwionośne i limfatyczne. W małym powiększeniu widać ją jako jasne, luźne pole pod gęstą błoną śluzową.\n\n## Kto w niej mieszka\nJest tu znacząca liczba komórek obronnych: komórki limfatyczne, makrofagi (komórki pochłaniające) i komórki tuczne. Ta sama tkanka, razem z jej naczyniami i komórkami, wypełnia środek każdego fałdu.\n\n## Fałdy\nGdy żołądek jest pusty, błona śluzowa i podśluzowa wspólnie układają się w duże fałdy biegnące wzdłuż, zwane rugae. W przekroju przez fałd środek stanowi jasna tkanka podśluzowa z naczyniami, a na wierzchu leży śluzówka. Po wypełnieniu pokarmem fałdy się rozprostowują. Ich obecność to cecha pustego, nierozciągniętego narządu, dlatego na skrawku z rozciągniętego żołądka można ich nie zobaczyć.\n\n## Szczegóły na kolokwium\nFałd tworzą dwie warstwy: śluzowa i podśluzowa. Błona mięśniowa w nim nie uczestniczy. Kierunek fałdów jest podłużny, nie okrężny. W podśluzówce żołądka wymienia się duże naczynia oraz liczne komórki limfatyczne, makrofagi i komórki tuczne. Gruczołów żołądkowych tu nie szukaj: leżą wyżej, w blaszce właściwej błony śluzowej.",
   "punkty": [

@@ -430,9 +430,9 @@
   "p": "Dwie powierzchnie języka i jego włókna.",
   "odp": [
    "Włókna mięśniowe języka biegną tylko w dwóch kierunkach.",
-   "Dolna powierzchnia języka jest gładka.",
+   "Podział na dwie trzecie i jedną trzecią dotyczy powierzchni górnej.",
    "Brodawki rosną na tylnej jednej trzeciej górnej powierzchni.",
-   "Górna powierzchnia języka jest gładka jak spód."
+   "Śluzówka jest luźno połączona z mięśniami i stąd ruchliwość języka."
   ],
   "ok": [
    false,
@@ -442,14 +442,15 @@
   ],
   "dlaczego": [
    "Biegną we wszystkich kierunkach.",
-   "Pokrywa ją gładka błona śluzowa.",
+   "Dolna jest cała gładka i takiego podziału nie ma.",
    "Brodawki są na przednich dwóch trzecich.",
-   "Jest nierówna, ma setki brodawek."
+   "Przylega mocno, a ruchliwość daje układ włókien we wszystkich kierunkach."
   ],
   "str": "318",
   "trud": 2,
   "fakty": [
    "A-108",
+   "A-110",
    "A-111",
    "A-112"
   ]
@@ -458,26 +459,26 @@
   "id": "p-jezyk-grzbiet-3",
   "karta": "k-jezyk-grzbiet",
   "typ": "wyjatek",
-  "p": "Która cecha NIE opisuje języka?",
+  "p": "Co NIE zgadza się z budową języka?",
   "odp": [
-   "gładka dolna powierzchnia",
-   "blaszka właściwa wchodząca między pęczki włókien",
-   "gładka górna powierzchnia",
-   "włókna biegnące we wszystkich kierunkach"
+   "brodawki na przednich dwóch trzecich górnej powierzchni",
+   "śluzówka mocno przylegająca do mięśniowego rdzenia",
+   "nabłonek wnikający między drobne pęczki mięśni",
+   "włókna mięśniowe biegnące we wszystkich kierunkach"
   ],
   "ok": 2,
   "dlaczego": [
-   "Spód pokrywa gładka śluzówka.",
-   "To zapewnia przyleganie śluzówki.",
-   "Górna powierzchnia jest nierówna, gładki jest spód.",
+   "Rosną tam setki brodawek różnych typów.",
+   "Mocuje ją tkanka łączna blaszki właściwej.",
+   "Wnika tam blaszka właściwa, a nie nabłonek.",
    "Stąd wysoka ruchliwość."
   ],
   "str": "318",
-  "trud": 1,
+  "trud": 2,
   "fakty": [
    "A-108",
    "A-109",
-   "A-111",
+   "A-110",
    "A-112"
   ]
  },
@@ -2090,12 +2091,12 @@
   "id": "p-zab-szczelina-3",
   "karta": "k-zab-szczelina",
   "typ": "kolokwium",
-  "p": "Które zdanie o chorobach przyzębia jest prawdziwe?",
+  "p": "Które zdanie o nabłonku łączącym i chorobach przyzębia jest prawdziwe?",
   "odp": [
-   "Zapalenie przyzębia sięga głębiej niż zapalenie dziąseł.",
-   "Oba wywołują zwykle zakażenia bakteryjne przy złej higienie.",
-   "Przewlekłe zapalenie przyzębia wzmacnia więzadła ozębnej.",
-   "Zapalenie dziąseł zawsze niszczy kość zębodołu."
+   "Hemidesmosomy mocują nabłonek łączący do grubej błony podstawnej oszkliwia.",
+   "Przewlekłe zapalenie przyzębia osłabia więzadła ozębnej.",
+   "Wskaźnikiem chorób przyzębia jest grubość nabłonka łączącego.",
+   "Nabłonek łączący to część nabłonka dziąsła od strony jamy ustnej."
   ],
   "ef": [
    "A i B są poprawne",
@@ -2103,19 +2104,21 @@
   ],
   "ok": 4,
   "dlaczego": [
-   "Obejmuje też tkanki pod dziąsłem.",
-   "Tak opisuje je ramka kliniczna.",
-   "Osłabia je i może rozchwiać zęby.",
-   "Głębiej sięga zapalenie przyzębia, nie dziąseł.",
+   "Tak nabłonek trzyma się szkliwa.",
+   "Zęby mogą się wtedy rozchwiać.",
+   "Jest nim głębokość szczeliny dziąsłowej.",
+   "To wyspecjalizowana część nabłonka szczeliny.",
    "Właśnie te zdania są prawdziwe.",
-   "Zdanie C jest fałszywe."
+   "Oba te zdania są fałszywe."
   ],
-  "str": "321",
+  "str": "321, 325",
   "trud": 3,
   "fakty": [
-   "A-244",
-   "A-245",
-   "A-246"
+   "A-246",
+   "A-247",
+   "A-318",
+   "A-319",
+   "A-320"
   ]
  },
  {

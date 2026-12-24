@@ -43,7 +43,7 @@ export const BAZA = { karty: [], po: {}, preparaty: PREP, baza: '' };
 export const ZAST = {}; export const dzis = id => BAZA.po[id] ? id : ZAST[id] || id;
 export function ustawDane(o = {}) {
   if (o.karty?.length) {
-    const po = { ...BAZA.po }; for (const k of o.karty) if (WNETRZA[k?.kraina]) { k.odc = k.kraina; k.kraina = WNETRZA[k.odc] } for (const k of o.karty) if (k?.id && k.miejsce && KR[k.kraina] && !k.proba) po[k.id] = k;
+    const po = { ...BAZA.po }; for (const k of o.karty) if (WNETRZA[k?.kraina]) { k.wnetrze = k.kraina; k.kraina = WNETRZA[k.wnetrze] } for (const k of o.karty) if (k?.id && k.miejsce && KR[k.kraina] && !k.proba) po[k.id] = k;
     BAZA.po = po; BAZA.karty = Object.values(po).sort((a, b) => kolejnosc(a) - kolejnosc(b)); for (const k of BAZA.karty) for (const id of k.zast || []) if (!po[id]) ZAST[id] = k.id;
   }
   if (o.preparaty) BAZA.preparaty = Array.isArray(o.preparaty) ? o.preparaty : o.preparaty.preparaty || [];

@@ -1,21 +1,5 @@
 [
  {
-  "id": "k-16-boch-watroba",
-  "zr": "B",
-  "kraina": "przewod-watrobowy",
-  "miejsce": {
-   "typ": "wejscie",
-   "opis": "U wejścia do wątroby",
-   "swiat": "zolc",
-   "u": 0.55
-  },
-  "t": "Wątroba – gdzie jesteś",
-  "la": "hepar",
-  "en": "Liver",
-  "kr": "Wątroba leży pod przeponą, w przeważnej części po prawej stronie, ponad żołądkiem i jelitami.",
-  "str": "III 299–300"
- },
- {
   "id": "k-16-boch-watroba-wneka",
   "zr": "B",
   "kraina": "przewod-watrobowy",
@@ -29,7 +13,10 @@
   "la": "porta hepatis",
   "en": "Porta hepatis",
   "kr": "Wrota to głęboka, poprzeczna szczelina na dolnej powierzchni wątroby, między płatem czworobocznym i ogoniastym.",
-  "str": "III 303"
+  "str": "III 303",
+  "zast": [
+   "k-16-boch-watroba"
+  ]
  },
  {
   "id": "k-16-watroba",
@@ -45,7 +32,7 @@
   "la": "hepar, porta hepatis",
   "en": "Liver and porta hepatis",
   "kr": "Wątrobę okrywa cienka torebka i mezotelium, grubsza we wrotach. Tam wnikają żyła wrotna i tętnica wątrobowa, więc narząd ma dwa dopływy krwi. Waży około 1,5 kg.",
-  "wi": "## Z zewnątrz\nU dorosłego człowieka ten narząd waży przeciętnie około 1,5 kg, co odpowiada mniej więcej 2% masy ciała. Płaty powleka delikatna torebka z tkanki łącznej, a na niej leży mezotelium (jednowarstwowy nabłonek błony surowiczej) należące do otrzewnej trzewnej. Ważne jest zastrzeżenie: okrywa obejmuje większość powierzchni płatów, a nie ich całość.\n\n## Wrota i dwa dopływy\nNa dolnej stronie znajduje się wnęka, nazywana też wrotami, po łacinie porta hepatis. Do środka wchodzą tędy dwa naczynia: żyła wrotna oraz tętnica wątrobowa. Dlatego mówi się o podwójnym ukrwieniu. Krew trafia do miąższu z dwóch niezależnych źródeł, o różnym składzie. Ile krwi daje każde z nich, mówi osobna karta o dopływie krwi do wątroby.\n\n## Szczegóły na kolokwium\nW tym miejscu torebka grubieje. W przeciwną stronę opuszczają tędy narząd trzy struktury: żyła wątrobowa, naczynia limfatyczne oraz przewód wątrobowy wspólny, który niesie żółć. Nie zamień kierunków: żyła wrotna i tętnica wchodzą, a chłonka i żółć wychodzą. Wrota leżą na powierzchni dolnej, nie górnej. Cienka torebka i jej zgrubienie to dwie cechy, o które łatwo zapytać razem.",
+  "wi": "## Z zewnątrz\nU dorosłego człowieka ten narząd waży przeciętnie około 1,5 kg, co odpowiada mniej więcej 2% masy ciała. Płaty powleka delikatna torebka z tkanki łącznej, a na niej leży mezotelium (jednowarstwowy nabłonek błony surowiczej) należące do otrzewnej trzewnej. Ważne jest zastrzeżenie: okrywa obejmuje większość powierzchni płatów, a nie ich całość.\n\n## Wrota i dwa dopływy\nNa dolnej stronie znajduje się wnęka, nazywana też wrotami, po łacinie porta hepatis. Do środka wchodzą tędy dwa naczynia: żyła wrotna oraz tętnica wątrobowa. Dlatego mówi się o podwójnym ukrwieniu. Krew trafia do miąższu z dwóch niezależnych źródeł, o różnym składzie. Ile krwi daje każde z nich, mówi osobna karta o dopływie krwi do wątroby.\n\n## Szczegóły na kolokwium\nW tym miejscu torebka grubieje. W przeciwną stronę opuszczają tędy narząd trzy struktury: żyła wątrobowa, naczynia limfatyczne oraz przewód wątrobowy wspólny, który niesie żółć. Nie zamień kierunków: żyła wrotna i tętnica wchodzą, a chłonka i żółć wychodzą. Przy wrotach (s. 360) książka wymienia przewód wspólny, a przy drogach żółciowych (s. 364) pisze, że wątrobę opuszczają przewody prawy i lewy. Wrota leżą na powierzchni dolnej, nie górnej. Cienka torebka i jej zgrubienie to dwie cechy, o które łatwo zapytać razem.",
   "punkty": [
    "ok. 1,5 kg, czyli ok. 2% masy ciała",
    "cienka torebka i mezotelium otrzewnej trzewnej (większość płatów)",
@@ -66,7 +53,7 @@
     "żyła wątrobowa, naczynia limfatyczne, przewód wątrobowy wspólny"
    ]
   ],
-  "str": "360",
+  "str": "360, 364",
   "polacz": [
    "k-16-krew-watroby",
    "k-16-przestrzen-wrotna",
@@ -92,7 +79,7 @@
   "la": "ductus hepaticus, carcinoma hepatocellulare",
   "en": "Hepatic ducts and liver cancers",
   "kr": "Przewody żółciowe zbiegają się w coraz większe, aż wątrobę opuszczają dwa: prawy i lewy wątrobowy. Większość złośliwych guzów wątroby wyrasta z hepatocytów albo z cholangiocytów, czyli komórek nabłonka tych przewodów.",
-  "wi": "## Zbieżna sieć\nDrogi żółci tworzą zbieżną sieć. Małe przewody łączą się w przewody wyższego rzędu: jest ich coraz mniej, ale każdy następny jest większy od poprzednich. Wewnątrz narządu kończy się to dwoma pniami, prawym i lewym przewodem wątrobowym. Dopiero one opuszczają wątrobę. Przewód wątrobowy wspólny powstaje z ich połączenia.\n\n## Dwa źródła raka\nWiększość nowotworów złośliwych tego narządu bierze początek z jednego z dwóch rodzajów komórek: z hepatocytów albo z cholangiocytów przewodów wątrobowych. Oba źródła są nabłonkowe. Nazwa „rak wątrobowokomórkowy” wskazuje na pierwsze z nich, czyli na komórki miąższu.\n\n## Tło choroby\nRozwój raka wątrobowokomórkowego łączy się z zaburzeniami nabytymi w ciągu życia, a nie wrodzonymi. Przykłady to marskość oraz przewlekłe zapalenie wątroby wywołane wirusem typu B albo C. Są to przykłady, a nie zamknięta lista.\n\n## Szczegóły na kolokwium\nZwróć uwagę na słowo „większość”: nie każdy guz złośliwy wątroby pochodzi z tych dwóch typów komórek. Jeśli odpowiedź wskazuje jako typowe źródło komórki Kupffera, komórki Ito albo śródbłonek, jest fałszywa. Nie myl też przewodów wątrobowych prawego i lewego z przewodem wątrobowym wspólnym: pierwsze dwa wychodzą z narządu, a trzeci powstaje dopiero z nich.",
+  "wi": "## Zbieżna sieć\nDrogi żółci tworzą zbieżną sieć. Małe przewody łączą się w przewody wyższego rzędu: jest ich coraz mniej, ale każdy następny jest większy od poprzednich. Wewnątrz narządu kończy się to dwoma pniami, prawym i lewym przewodem wątrobowym. Dopiero one opuszczają wątrobę. Przewód wątrobowy wspólny powstaje z ich połączenia.\n\n## Dwa źródła raka\nWiększość nowotworów złośliwych tego narządu bierze początek z jednego z dwóch rodzajów komórek: z hepatocytów albo z cholangiocytów przewodów wątrobowych. Oba źródła są nabłonkowe. Nazwa „rak wątrobowokomórkowy” wskazuje na pierwsze z nich, czyli na komórki miąższu.\n\n## Tło choroby\nRozwój raka wątrobowokomórkowego łączy się z różnymi zaburzeniami nabytymi w ciągu życia. Przykłady to marskość oraz przewlekłe zapalenie wątroby wywołane wirusem typu B albo C. Są to przykłady, a nie zamknięta lista.\n\n## Szczegóły na kolokwium\nZwróć uwagę na słowo „większość”: nie każdy guz złośliwy wątroby pochodzi z tych dwóch typów komórek. Jeśli odpowiedź wskazuje jako typowe źródło komórki Kupffera, komórki Ito albo śródbłonek, jest fałszywa. Nie myl też przewodów wątrobowych prawego i lewego z przewodem wątrobowym wspólnym: pierwsze dwa wychodzą z narządu, a trzeci powstaje dopiero z nich.",
   "punkty": [
    "małe przewody → wyższego rzędu → prawy i lewy wątrobowy",
    "sieć zbieżna: każdy następny większy",
@@ -999,7 +986,7 @@
   "la": "hepatocytus, nucleus",
   "en": "Hepatocyte nuclei and cytoplasm",
   "kr": "Hepatocyt ma duże, okrągłe jądro pośrodku, często dwa jądra, a około połowa tych komórek jest poliploidalna, z 2–8 razy większą liczbą chromosomów. Cytoplazma jest kwasochłonna i pełna mitochondriów.",
-  "wi": "## Kształt i miejsce\nHepatocyt jest duży, sześcienny albo wielościenny. To komórka nabłonkowa, w przeciwieństwie do mezenchymalnych komórek Ito z jego sąsiedztwa. Takie komórki budują setki blaszek: nieregularnych, rozgałęzionych i ułożonych promieniście względem żyły środkowej, a nie równych, prostych rzędów.\n\n## Jądro\nJest duże, kuliste i usadowione w środku komórki. W wielu hepatocytach widać nie jedno, lecz dwa jądra, leżące w tej samej cytoplazmie.\n\n## Zwielokrotnione chromosomy\nMniej więcej połowa tych komórek to komórki poliploidalne, czyli o zwielokrotnionej liczbie chromosomów. Jest ona zwiększona od dwóch do ośmiu razy. To cecha prawidłowa dla tego narządu.\n\n## Cytoplazma\nW rutynowym barwieniu jest kwasochłonna, to znaczy przyjmuje kwaśny barwnik i wychodzi różowa. Zawdzięcza to licznym mitochondriom. Mieści się w niej także cały zestaw innych organelli: obie siateczki, wiele aparatów Golgiego, peroksysomy, ziarna glikogenu i krople lipidów. Te liczne mitochondria dostarczają energii do syntezy, wydzielania i odtruwania.\n\n## Szczegóły na kolokwium\nLiczba „połowa” dotyczy poliploidalności, a o dwóch jądrach mówi się, że zdarzają się często. To dwie różne cechy: pierwsza opisuje liczbę chromosomów, druga liczbę jąder. Jądro leży centralnie, inaczej niż w komórkach pęcherzyka trzustki, gdzie znajduje się u podstawy. Kwasochłonność nie jest tym samym co zasadochłonność od siateczki szorstkiej.",
+  "wi": "## Kształt i miejsce\nHepatocyt jest duży, sześcienny albo wielościenny. To komórka nabłonkowa, w przeciwieństwie do mezenchymalnych komórek Ito z jego sąsiedztwa. Takie komórki budują setki blaszek: nieregularnych, rozgałęzionych i ułożonych promieniście względem żyły środkowej, a nie równych, prostych rzędów.\n\n## Jądro\nJest duże, kuliste i usadowione w środku komórki. W wielu hepatocytach widać nie jedno, lecz dwa jądra, leżące w tej samej cytoplazmie.\n\n## Zwielokrotnione chromosomy\nMniej więcej połowa tych komórek to komórki poliploidalne, czyli o zwielokrotnionej liczbie chromosomów. Jest ona zwiększona od dwóch do ośmiu razy. To cecha prawidłowa dla tego narządu.\n\n## Cytoplazma\nW rutynowym barwieniu jest kwasochłonna, to znaczy przyjmuje kwaśny barwnik i wychodzi różowa. Jest też bogata w mitochondria. Mieści się w niej także cały zestaw innych organelli: obie siateczki, wiele aparatów Golgiego, peroksysomy, ziarna glikogenu i krople lipidów. Te liczne mitochondria dostarczają energii do syntezy, wydzielania i odtruwania.\n\n## Szczegóły na kolokwium\nLiczba „połowa” dotyczy poliploidalności, a o dwóch jądrach mówi się, że zdarzają się często. To dwie różne cechy: pierwsza opisuje liczbę chromosomów, druga liczbę jąder. Jądro leży centralnie, inaczej niż w komórkach pęcherzyka trzustki, gdzie znajduje się u podstawy. Kwasochłonność nie jest tym samym co zasadochłonność od siateczki szorstkiej.",
   "punkty": [
    "duży, sześcienny lub wielościenny, nabłonkowy",
    "blaszki nieregularne, rozgałęzione, promieniste",
@@ -1115,13 +1102,13 @@
   "t": "Siateczka gładka: warsztat odtruwania",
   "la": "reticulum endoplasmicum nongranulosum",
   "en": "Smooth endoplasmic reticulum",
-  "kr": "Siateczka gładka, rozłożona w cytoplazmie dość równo, utlenia, metyluje i sprzęga sterydy oraz leki, a produkty zwykle idą z żółcią. Długa terapia takimi lekami zwiększa jej ilość.",
-  "wi": "## Gdzie i co\nGładka siateczka śródplazmatyczna jest w hepatocycie obfita. To cewki i pęcherzyki rozmieszczone w całej cytoplazmie bardziej równomiernie niż siateczka szorstka. Jej błony zawierają układy enzymów biotransformacji, czyli chemicznej przeróbki związków dostarczonych przez krew. Chodzi przede wszystkim o substancje pobrane z przestrzeni okołozatokowej, w tym potencjalne toksyny.\n\n## Trzy reakcje\nEnzymy te prowadzą utlenianie, metylację (dołączanie grupy metylowej) i sprzęganie (łączenie z inną cząsteczką). Tak przerabiane są sterydy, barbiturany, leki przeciwhistaminowe, leki przeciwdrgawkowe i inne preparaty.\n\n## Dokąd trafia wynik\nUnieszkodliwione związki zwykle opuszczają komórkę razem z żółcią, a więc przez jej powierzchnię szczytową. Komórka działa więc jak przepływowa oczyszczalnia: przyjmuje związek od strony krwi, a oddaje go po stronie kanalika. Tą samą drogą idą bilirubina, która przypływa związana z albuminą, oraz kwasy żółciowe: komórka bierze je z przestrzeni Dissego, przerabia enzymami siateczki gładkiej i oddaje do kanalika.\n\n## Szczegóły na kolokwium\nW pewnych warunkach przedłużona terapia wymienionymi lekami zwiększa ilość gładkiej siateczki w hepatocytach, a przez to poprawia zdolność wątroby do odtruwania. U osoby latami przyjmującej takie środki rozbudowana będzie więc ona, a nie siateczka szorstka, lizosomy czy aparat Golgiego. Do tej grupy przemian należy też przeróbka sterydów, a nie tylko leków. Tak samo jest u kogoś, kto od wielu lat zażywa narkotyki: w wycinku jego wątroby to siateczka gładka jest rozrośnięta.",
+  "kr": "Siateczka gładka, rozłożona w cytoplazmie dość równo, utlenia, metyluje i sprzęga sterydy oraz leki, a produkty zwykle idą z żółcią. Długa terapia takimi lekami może zwiększyć jej ilość.",
+  "wi": "## Gdzie i co\nGładka siateczka śródplazmatyczna jest w hepatocycie obfita. To cewki i pęcherzyki rozmieszczone w całej cytoplazmie bardziej równomiernie niż siateczka szorstka. Jej błony zawierają układy enzymów biotransformacji, czyli chemicznej przeróbki związków dostarczonych przez krew. Chodzi przede wszystkim o substancje pobrane z przestrzeni okołozatokowej, w tym potencjalne toksyny.\n\n## Trzy reakcje\nEnzymy te prowadzą utlenianie, metylację (dołączanie grupy metylowej) i sprzęganie (łączenie z inną cząsteczką). Tak przerabiane są sterydy, barbiturany, leki przeciwhistaminowe, leki przeciwdrgawkowe i inne preparaty.\n\n## Dokąd trafia wynik\nUnieszkodliwione związki zwykle opuszczają komórkę razem z żółcią, a więc przez jej powierzchnię szczytową. Komórka działa więc jak przepływowa oczyszczalnia: przyjmuje związek od strony krwi, a oddaje go po stronie kanalika. Tą samą drogą idą bilirubina, która przypływa związana z albuminą, oraz kwasy żółciowe: komórka bierze je z przestrzeni Dissego, przerabia enzymami siateczki gładkiej i oddaje do kanalika.\n\n## Szczegóły na kolokwium\nW pewnych warunkach przedłużona terapia wymienionymi lekami może zwiększyć ilość gładkiej siateczki w hepatocytach, a przez to poprawić zdolność wątroby do odtruwania. U osoby latami przyjmującej takie środki rozbudowana może być więc ona, a nie siateczka szorstka, lizosomy czy aparat Golgiego. Do tej grupy przemian należy też przeróbka sterydów, a nie tylko leków. Tak samo jest u kogoś, kto od wielu lat zażywa narkotyki: w wycinku jego wątroby to siateczka gładka jest rozrośnięta.",
   "punkty": [
    "rozłożona dość równomiernie",
    "utlenianie, metylacja, sprzęganie",
    "sterydy, barbiturany, leki przeciwhistaminowe i przeciwdrgawkowe",
-   "długa terapia → więcej SER",
+   "długa terapia może zwiększyć ilość SER",
    "tą drogą także bilirubina i kwasy żółciowe → kanalik"
   ],
   "str": "365–366, 372",
