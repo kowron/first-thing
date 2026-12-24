@@ -6,10 +6,10 @@ const G = (() => { const r = ziarno(71), a = []; let s = 5, j = 0; while (s < 84
 const gr = (s, th, w) => { let d = 9; for (let i = I[max(0, floor(s))]; i < G.length && G[i].s < s + 2.4; i++) d = min(d, hypot(s - G[i].s, kr(th, G[i].th) * w.r) / G[i].r); return d };
 export default {
   id: 'wyrostek', n: 'Wyrostek robaczkowy', miara: u => lerp(4.2, 3.5, gl(0, .06, u)), gest: .16, ln: 120, margines: .36, grudki: gr,
-  nastroj: { uMgla: '#eb9c98', uGlow: '#ffdcc0', uGest: .062, uNieboG: '#ffdcd4', uNieboD: '#93375c', uKolKlucz: '#fff0e4', uKolLat: '#ffdcb8', uWodaK: '#e8c88a' },
+  nastroj: { uMgla: '#ac4a5a', uGlow: '#ffc89c', uGest: .048, uNieboG: '#ffd6cc', uNieboD: '#701e48', uKolKlucz: '#fff0e4', uKolLat: '#ffdcb8', uWodaK: '#e8c88a' },
   przekroj: (s, th, w) => 1 + .07 * cos(2 * th + s / 9),
   relief(s, th, w) { const d = gr(s, th, w), p = gl(1, 4, s); return p * (d < 1 ? .62 * pow(1 - d * d, .8) : -.10 * gl(1, 1.4, d)) + .05 * szum(s * 1.6, th / TAU * 14, 14) },
   barwa(s, th, i, k, m, w) { const g = cl(.45 - i.zag * 1.2), d = gr(s, th, w); mieszaj(k, g < .5 ? C.dno : C.bok, g < .5 ? C.bok : C.gora, g < .5 ? g * 2 : g * 2 - 1); const t = gl(1.02, .35, d) * gl(1, 4, s); mieszaj(k, k, C.gr, t * .55); mieszaj(k, k, C.li, gl(.6, .1, d) * .42 * gl(1, 4, s)); m[3] = 0; m[2] = cl(.5 + g * .5) },
   material: o => materialGrube(o, { tresc: 'alb*=.95;' }), rozsiew: [ujscia(6, (s, th, w) => gl(.75, 1.05, gr(s, th, w)), { typ: 'ujscie-w', min: .10, max: .15, barwa: '#9c3450' })],
-  karty: [{ karta: 'k-d-wyrostek', mm: 9, th: .5 }, { karta: 'k-d-wyrostek-rakowiak', mm: 44, th: -.5 }], wejscia: [{ id: 'z-wyrostka', n: 'powrót do jelita ślepego', mm: 2.2, th: 0, rura: 'grube', przycisk: 'Wróć do jelita ślepego', zasieg: 2.6 }], zapis: [{ mm: 6, th: 0 }], przystanki: [],
+  karty: [{ karta: 'k-d-wyrostek', mm: 9, th: .5 }, { karta: 'k-d-wyrostek-rakowiak', mm: 44, th: -.5 }], wejscia: [{ id: 'z-wyrostka', n: 'powrót do jelita ślepego', mm: 2.2, th: 0, rura: 'grube', przycisk: 'Wróć do jelita ślepego', zasieg: 2.6 }, { id: 'krypta-w', n: 'krypta wyrostka między grudkami', mm: 45.4, th: .12, cel: 'sciana-wyrostka', przycisk: 'Wejdź do krypty między grudkami', zasieg: 2.8 }], zapis: [{ mm: 6, th: 0 }], przystanki: [],
 };

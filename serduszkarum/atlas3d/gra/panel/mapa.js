@@ -1,7 +1,7 @@
 // Mapa całego przewodu (ust do odbytu) z prawdziwych torów: w rogu i na pełnym ekranie. Pokazuje, gdzie jest maskotka, co odkryte, i pozwala przeskoczyć do krainy.
 import { e, guzik, IKONY } from './pomoc.js';
 import { odkryte } from './magazyn.js';
-import { stanTematu, tematy as listaTematow } from './tematy.js';
+import { stanTematu, tematy as listaTematow } from './tematy.js'; import { jestCoPytac } from './nauka-stan.js'; import { paskiRozdzialow } from './nauka-widok.js'; // [nauka]
 import { BAZA, KRAINY, KR, naTorze, odcinekToru, TORY } from './dane.js';
 
 // rzut od przodu (x, −z); jama ustna biegnie w głąb ciała, więc jej przednią część odchylamy w bok, żeby było ją widać
@@ -44,7 +44,7 @@ export function mapa(okna, { tematy, skocz, krainaTeraz, dostepna }) {
     cialo.innerHTML = `<div class="gra-plan"><svg ${NS}>${SIEC}${brakuje}${kropki}${MASKA(10)}</svg></div>`;
     const ul = e('ul');
     for (const kr of KRAINY) { const w = BAZA.karty.filter(k => k.kraina == kr.id && k.zr == 'J'), n = w.filter(k => o[k.id]).length, li = e('li'), b = guzik(dostepna(kr.id) ? '' : 'niedostepna', `<i style="background:${kr.k}"></i><span class="n">${kr.n}${kr.id == tu ? '<em>tu jesteś</em>' : dostepna(kr.id) ? '' : '<em class="nd">wkrótce</em>'}</span><span class="c">${!w.length ? '' : n == w.length ? '✓' : `${n} z ${w.length}`}</span>`); b.dataset.kr = kr.id; if (kr.id == tu) b.setAttribute('aria-current', 'location'); b.setAttribute('aria-label', `${kr.n}, kuleczki ${n} z ${w.length}${kr.id == tu ? ', tu jesteś' : ''}. Skocz tam`); li.append(b); ul.append(li) }
-    const leg = e('p', 'gra-legenda', `Dotknij nazwy, żeby tam przeskoczyć. <span><i class="J"></i>odkryte: Junqueira</span> <span><i class="B"></i>Bochenek</span> <span><i class="N"></i>kuleczki do zebrania</span>`); const bok = e('div', 'gra-mapbok'); if (tematy) { const T = listaTematow(), t = guzik('gra-mapa-tem', `<span>Tematy zaliczone: ${T.filter(q => stanTematu(q).ok).length} z ${T.length}. Czego brakuje?</span>`); t.addEventListener('click', () => { okna.zamknij(win); tematy() }); bok.append(t) } bok.append(ul); cialo.append(bok); pudlo.append(nagl, cialo, leg); el.append(pudlo);
+    const leg = e('p', 'gra-legenda', `Dotknij nazwy, żeby tam przeskoczyć. <span><i class="J"></i>odkryte: Junqueira</span> <span><i class="B"></i>Bochenek</span> <span><i class="N"></i>kuleczki do zebrania</span>`); const bok = e('div', 'gra-mapbok'); if (tematy) { const T = listaTematow(), t = guzik('gra-mapa-tem', `<span>Tematy zaliczone: ${T.filter(q => stanTematu(q).ok).length} z ${T.length}. Czego brakuje?</span>`); t.addEventListener('click', () => { okna.zamknij(win); tematy() }); bok.append(t) } if (jestCoPytac()) bok.append(e('div', 'nau-rozdz', paskiRozdzialow())); bok.append(ul); cialo.append(bok); pudlo.append(nagl, cialo, leg); el.append(pudlo);
     const win = okna.otworz({ el, nazwa: 'mapa', fokus: ul.querySelector('[aria-current]') || x, poZamknieciu: () => { znaczniki = znaczniki.filter(g => g.isConnected) } });
     const svg = cialo.querySelector('svg'); zaznacz(svg); znaczniki.push(svg.querySelector('.gra-tu')); ustawZnacznik();
     x.addEventListener('click', () => okna.zamknij(win));

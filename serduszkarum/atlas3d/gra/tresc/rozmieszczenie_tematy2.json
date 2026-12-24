@@ -1,163 +1,123 @@
 {"v":1,"swiaty":{"gora":{"miejsca":[
-{"id":"gora#1","n":"Jama ustna","kr":"usta","s":25.5,"x":18,"r":4.2,"karty":[["k-usta-czerwien",25.5,13.5],["k-zab-uzebienie",25.5,22.5]]},
-{"id":"gora#2","n":"Jama ustna","kr":"usta","s":25.5,"x":-18,"r":4.2,"karty":[["k-usta-warga-sluzowa",25.5,-22.5],["k-usta-warga-wewnatrz",25.5,-13.5]]},
-{"id":"gora#3","n":"Jama ustna","kr":"usta","s":31.5,"x":0,"r":4.2,"karty":[["k-zab-szkliwo",31.5,-4.5],["k-jezyk-miesnie",31.5,4.5]]},
-{"id":"gora#4","n":"Jama ustna","kr":"usta","s":43.5,"x":-21,"r":4.2,"karty":[["k-usta-sluzowka-wyscielajaca",39.975,-25.5],["k-ogol-zadania",39.975,-16.5],["k-zab-wyrzynanie",47.025,-21]]},
-{"id":"gora#5","n":"Jama ustna","kr":"usta","s":43.5,"x":21,"r":4.2,"karty":[["k-zab-dziaslo",39.975,16.5],["k-zab-budowa",39.975,25.5],["k-usta-nablonek",47.025,21]]},
-{"id":"gora#6","n":"Jama ustna","kr":"usta","s":49.5,"x":0,"r":4.2,"karty":[["k-zab-szczelina",45.975,-5.7],["k-ogol-sklad",45.975,5.7],["k-jezyk-grzybowate",53.025,-5.7],["k-jezyk-nitkowate",53.025,5.7]]},
-{"id":"gora#7","n":"Jama ustna","kr":"usta","s":67.356,"x":-8.697,"r":4.2,"karty":[["k-usta-sluzowka-zujaca",63.95,-13.045],["k-d-jezyk-rogi",63.95,-4.348],["k-jezyk-grzbiet",70.762,-8.697]]},
-{"id":"gora#8","n":"Jama ustna","kr":"usta","s":73.055,"x":8.397,"r":4.2,"karty":[["k-jezyk-zakazenia",69.767,4.198],["k-jezyk-lisciaste",69.767,12.595],["k-jezyk-okolone",76.344,8.397]]},
-{"id":"gora#9","n":"Gardło","kr":"gardlo","s":90.554,"x":-4.806,"r":4.2,"karty":[["k-gardlo-zapalenie",87.73,-8.411],["k-gardlo-migdalek-jezykowy",87.73,-1.202],["k-gardlo-sluzowka",93.378,-4.806]]},
-{"id":"gora#10","n":"Przełyk","kr":"przelyk","s":178.975,"x":-1.338,"r":4.2,"karty":[["k-przelyk-wejscie",178.975,-3.344],["k-przelyk-faldy",178.975,0.669]]},
-{"id":"gora#11","n":"Przełyk","kr":"przelyk","s":206.717,"x":0,"r":4.2,"karty":[["k-przelyk-nablonek",206.717,-2.096],["k-przelyk-gruczoly",206.717,2.096]]},
-{"id":"gora#12","n":"Przełyk","kr":"przelyk","s":255.539,"x":1.376,"r":4.2,"karty":[["k-przelyk-polykanie",255.539,1.376]]},
-{"id":"gora#13","n":"Przełyk","kr":"przelyk","s":416.955,"x":1.502,"r":4.39,"karty":[["k-d-tab-przelyk",413.425,-0.751],["k-przelyk-refluks",413.425,3.755],["k-przelyk-gruczoly-wpustowe",416.955,-0.751],["k-wpust-granica",416.955,3.755],["k-wpust-strefa",420.485,1.502]]}],"zmien":{"cofka@4365":{"dl":7.5}}},"cienkie":{"miejsca":[
-{"id":"cienkie#1","n":"Dno i trzon żołądka","kr":"dno-trzon","s":13.497,"x":-2.527,"r":4.2,"karty":[["k-zoladek-witaj",13.497,-7.266],["k-zoladek-faldy",13.497,2.211]]},
-{"id":"cienkie#2","n":"Dno i trzon żołądka","kr":"dno-trzon","s":98.496,"x":2.869,"r":4.2,"karty":[["k-zoladek-czesci",94.282,-3.945],["k-zoladek-nablonek",94.282,9.683],["k-d-tab-zoladek",102.71,-3.945],["k-zoladek-warstwy",87.74,6.1]]},
-{"id":"cienkie#3","n":"Część odźwiernikowa","kr":"odzwiernik","s":153.702,"x":-1.673,"r":4.2,"karty":[["k-odzwiernik-lejek",151.245,-5.646],["k-zoladek-wrzody",151.245,2.3],["k-odzwiernik-zwieracz",156.159,-1.673]]},
-{"id":"cienkie#4","n":"Dwunastnica","kr":"dwunastnica","s":186.635,"x":0,"r":4.2,"karty":[["k-jc-meta",186.635,-3.143],["k-jc-kosmki",186.635,3.143]]},
-{"id":"cienkie#5","n":"Dwunastnica","kr":"dwunastnica","s":242.414,"x":0,"r":4.2,"karty":[["k-jc-faldy",242.414,-2.801],["k-jc-brunner-sluz",242.414,2.801]]},
-{"id":"cienkie#6","n":"Dwunastnica","kr":"dwunastnica","s":315.303,"x":0,"r":4.2,"karty":[["k-dokrewne-is",315.303,0]]},
-{"id":"cienkie#7","n":"Jelito czcze","kr":"czcze","s":412.141,"x":0,"r":4.2,"karty":[["k-jc-powierzchnia",412.141,-2.421],["k-jc-enterocyt",412.141,2.421]]},
-{"id":"cienkie#8","n":"Jelito czcze","kr":"czcze","s":483.919,"x":0,"r":4.2,"karty":[["k-jc-tluszcze",483.919,-2.855],["k-jc-cukry-bialka",483.919,2.855]]},
-{"id":"cienkie#9","n":"Jelito czcze","kr":"czcze","s":572.519,"x":0,"r":4.2,"karty":[["k-dokrewne-kmo",572.519,0]]},
-{"id":"cienkie#10","n":"Jelito czcze","kr":"czcze","s":684.723,"x":0,"r":4.2,"karty":[["k-jc-celiakia",684.723,-2.895],["k-d-antybiotyk",684.723,2.895]]},
-{"id":"cienkie#11","n":"Jelito kręte","kr":"krete","s":1223.51,"x":0,"r":4.2,"karty":[["k-jc-malt",1223.51,0]]},
-{"id":"cienkie#12","n":"Jelito kręte","kr":"krete","s":1749.962,"x":0,"r":4.2,"karty":[["k-jc-crohn",1749.962,0]]},
-{"id":"cienkie#13","n":"Jelito kręte","kr":"krete","s":2020.059,"x":0,"r":4.2,"karty":[["k-dokrewne-ln",2020.059,0]]},
-{"id":"cienkie#14","n":"Jelito kręte","kr":"krete","s":2237.718,"x":0,"r":4.2,"karty":[["k-d-tab-cienkie",2237.718,0]]}],"usun":["kwas@885","kwas@964"]},"grube":{"miejsca":[
-{"id":"grube#1","n":"Jelito ślepe","kr":"katnica","s":15.695,"x":0,"r":4.2,"karty":[["k-d-sluzowka",11.864,-4.89],["k-d-zastawka",11.864,4.89],["k-d-grube",19.525,0]]},
-{"id":"grube#2","n":"Okrężnica wstępująca","kr":"okreznica","s":113.468,"x":0,"r":4.2,"karty":[["k-d-haustry",109.792,-4.693],["k-d-tasmy",109.792,4.693],["k-d-woda",117.145,0]]},
-{"id":"grube#3","n":"Okrężnica poprzeczna","kr":"okreznica","s":320.09,"x":0,"r":4.2,"karty":[["k-d-malt",320.09,0]]},
-{"id":"grube#4","n":"Okrężnica zstępująca","kr":"okreznica","s":474.46,"x":0,"r":4.2,"karty":[["k-d-rak",474.46,0]]},
-{"id":"grube#5","n":"Okrężnica esowata","kr":"okreznica","s":578.145,"x":0,"r":4.2,"karty":[["k-d-uchylki",578.145,0]]},
-{"id":"grube#6","n":"Okrężnica esowata","kr":"okreznica","s":702.433,"x":0,"r":4.2,"karty":[["k-d-tab-grube",702.433,0]]},
-{"id":"grube#7","n":"Odbytnica","kr":"odbytnica","s":765.336,"x":0,"r":4.2,"karty":[["k-d-odbytnica",765.336,0]]},
-{"id":"grube#8","n":"Kanał odbytu","kr":"kanal","s":830.809,"x":2.635,"r":4.29,"karty":[["k-d-kanal",826.939,0.494],["k-d-slupy",826.939,4.776],["k-d-zwieracz-wew",830.809,0.494],["k-d-zylaki",830.809,4.776],["k-d-zwieracz-zew",834.68,0.494],["k-d-tab-caly",834.68,4.776]]}]},"wyrostek":{"miejsca":[
-{"id":"wyrostek#1","n":"Wyrostek robaczkowy","kr":"wyrostek","s":9.12,"x":0,"r":4.2,"karty":[["k-d-wyrostek",9.12,0]]},
-{"id":"wyrostek#2","n":"Wyrostek robaczkowy","kr":"wyrostek","s":44.135,"x":0,"r":4.2,"karty":[["k-d-wyrostek-rakowiak",44.135,0]]}]},"sl-przyuszny":{"miejsca":[
+{"id":"gora#1","n":"Jama ustna","kr":"usta","s":31.5,"x":0,"r":4.2,"karty":[["k-usta-czerwien",31.5,-4.5],["k-usta-warga-wewnatrz",31.5,4.5]]},
+{"id":"gora#2","n":"Jama ustna","kr":"usta","s":56.998,"x":-2.995,"r":4.2,"karty":[["k-zab-szczelina",53.478,-7.489],["k-usta-sluzowka-wyscielajaca",53.478,1.498],["k-usta-nablonek",60.518,-2.995]]},
+{"id":"gora#3","n":"Gardło","kr":"gardlo","s":85.606,"x":0,"r":4.2,"karty":[["k-gardlo-migdalek-jezykowy",85.606,0]]},
+{"id":"gora#4","n":"Przełyk","kr":"przelyk","s":232.808,"x":0,"r":4.2,"karty":[["k-przelyk-polykanie",232.808,0]]},
+{"id":"gora#5","n":"Przełyk","kr":"przelyk","s":419.986,"x":1.529,"r":4.2,"karty":[["k-przelyk-refluks",419.986,-0.764],["k-wpust-granica",419.986,3.821]]}],"zmien":{"cofka@4365":{"dl":7.5}}},"cienkie":{"miejsca":[
+{"id":"cienkie#1","n":"Część odźwiernikowa","kr":"odzwiernik","s":140.567,"x":0,"r":4.2,"karty":[["k-zoladek-miesniowka",140.567,0]]},
+{"id":"cienkie#2","n":"Dwunastnica","kr":"dwunastnica","s":186.635,"x":0,"r":4.2,"karty":[["k-jc-faldy",186.635,0]]},
+{"id":"cienkie#3","n":"Jelito czcze","kr":"czcze","s":416.8,"x":0,"r":4.2,"karty":[["k-jc-enterocyt",416.8,0]]},
+{"id":"cienkie#4","n":"Jelito czcze","kr":"czcze","s":572.519,"x":0,"r":4.2,"karty":[["k-dokrewne-kmo",572.519,0]]},
+{"id":"cienkie#5","n":"Jelito czcze","kr":"czcze","s":868.318,"x":0,"r":4.2,"karty":[["k-d-tab-cienkie",868.318,0]]},
+{"id":"cienkie#6","n":"Jelito kręte","kr":"krete","s":1511.454,"x":0,"r":4.2,"karty":[["k-jc-malt",1511.454,0]]},
+{"id":"cienkie#7","n":"Jelito kręte","kr":"krete","s":1945.251,"x":0,"r":4.2,"karty":[["k-jc-crohn",1945.251,0]]},
+{"id":"cienkie#8","n":"Jelito kręte","kr":"krete","s":2100.418,"x":0,"r":4.2,"karty":[["k-dokrewne-ln",2100.418,0]]}]},"grube":{"miejsca":[
+{"id":"grube#1","n":"Jelito ślepe","kr":"katnica","s":20.725,"x":0,"r":4.2,"karty":[["k-d-sluzowka",20.725,0]]},
+{"id":"grube#2","n":"Okrężnica wstępująca","kr":"okreznica","s":102.558,"x":0,"r":4.2,"karty":[["k-d-tasmy",102.558,0]]},
+{"id":"grube#3","n":"Okrężnica esowata","kr":"okreznica","s":578.145,"x":0,"r":4.2,"karty":[["k-d-uchylki",578.145,0]]},
+{"id":"grube#4","n":"Odbytnica","kr":"odbytnica","s":765.336,"x":0,"r":4.2,"karty":[["k-d-odbytnica",765.336,0]]},
+{"id":"grube#5","n":"Kanał odbytu","kr":"kanal","s":835.857,"x":0,"r":4.2,"karty":[["k-d-slupy",835.857,0]]}]},"sl-przyuszny":{"miejsca":[
 {"id":"sl-przyuszny#1","n":"Przewód ślinianki przyusznej","kr":"przewody-slinianek","s":12.065,"x":-0.351,"r":4.2,"karty":[["k-16-slina-czynnosc",12.065,-0.351]]},
-{"id":"sl-przyuszny#2","n":"Przewód ślinianki przyusznej","kr":"przewody-slinianek","s":20.823,"x":0.15,"r":4.2,"karty":[["k-16-glowne-gruczoly-slinowe",20.823,0.15]]},
-{"id":"sl-przyuszny#3","n":"Przewód ślinianki przyusznej","kr":"przewody-slinianek","s":26.789,"x":0.213,"r":4.2,"karty":[["k-16-nablonek-ujscia",26.789,0.213]]},
-{"id":"sl-przyuszny#4","n":"Przewód ślinianki przyusznej","kr":"przewody-slinianek","s":29.224,"x":0.187,"r":4.2,"karty":[["k-16-narzady-towarzyszace",29.224,0.187]]}]},"gr-przyuszny":{"miejsca":[
-{"id":"gr-przyuszny#1","n":"Pęcherzyk surowiczy ślinianki przyusznej","kr":"przyuszna","s":18.052,"x":1.736,"r":4.2,"karty":[["k-16-slinianka-przyuszna",16.777,0.108],["k-16-komorki-surowicze",16.777,3.363],["k-16-amylaza",19.327,0.108],["k-16-kanaliki-miedzykomorkowe",19.327,3.363]]},
+{"id":"sl-przyuszny#2","n":"Przewód ślinianki przyusznej","kr":"przewody-slinianek","s":20.823,"x":0.15,"r":4.2,"karty":[["k-16-glowne-gruczoly-slinowe",20.823,0.15]]}]},"gr-przyuszny":{"miejsca":[
+{"id":"gr-przyuszny#1","n":"Pęcherzyk surowiczy ślinianki przyusznej","kr":"przyuszna","s":9.248,"x":0,"r":4.2,"karty":[["k-16-slinianka-przyuszna",9.248,-1.587],["k-16-komorki-surowicze",9.248,1.587]]},
 {"id":"gr-przyuszny#2","n":"Wstawka ślinianki","kr":"przewody-slinianek","s":58.454,"x":0,"r":4.2,"karty":[["k-16-wstawka-slinianki",58.454,0]]},
-{"id":"gr-przyuszny#3","n":"Przewód prążkowany","kr":"przewody-slinianek","s":128.603,"x":-2.348,"r":4.2,"karty":[["k-16-przewody-prazkowane",128.603,-2.348]]},
-{"id":"gr-przyuszny#4","n":"Przewód prążkowany","kr":"przewody-slinianek","s":166.148,"x":-4.042,"r":4.2,"karty":[["k-16-przypadek-slinianka",166.148,-4.042]]},
-{"id":"gr-przyuszny#5","n":"Przewód prążkowany","kr":"przewody-slinianek","s":193.886,"x":-3.008,"r":4.2,"karty":[["k-16-resorpcja-sodu",193.886,-3.008]]},
-{"id":"gr-przyuszny#6","n":"Przewód międzypłacikowy ślinianki","kr":"przewody-slinianek","s":320.092,"x":8.105,"r":4.2,"karty":[["k-16-przewody-slinianek",320.092,8.105]]}]},"sl-podszczekowy":{"miejsca":[
+{"id":"gr-przyuszny#3","n":"Przewód prążkowany","kr":"przewody-slinianek","s":166.148,"x":-4.042,"r":4.2,"karty":[["k-16-przypadek-slinianka",166.148,-4.042]]}]},"sl-podszczekowy":{"miejsca":[
 {"id":"sl-podszczekowy#1","n":"Przewód ślinianki podszczękowej","kr":"przewody-slinianek","s":18.739,"x":0.232,"r":4.2,"karty":[["k-16-suchosc-w-ustach",18.739,0.232]]}]},"gr-podszczekowy":{"miejsca":[
-{"id":"gr-podszczekowy#1","n":"Mieszana jednostka wydzielnicza","kr":"podszczekowa","s":8.562,"x":0,"r":4.2,"karty":[["k-16-polksiezyc",8.562,-1.687],["k-16-lizozym-slina",8.562,1.687]]},
-{"id":"gr-podszczekowy#2","n":"Mieszana jednostka wydzielnicza","kr":"podszczekowa","s":39.53,"x":0,"r":4.2,"karty":[["k-16-komorki-sluzowe",38.374,-1.476],["k-16-slinianka-podszczekowa",38.374,1.476],["k-16-slina-sklad",40.686,0]]},
-{"id":"gr-podszczekowy#3","n":"Przewód prążkowany","kr":"przewody-slinianek","s":187.297,"x":-1.97,"r":4.2,"karty":[["k-16-slina-modyfikacja",187.297,-1.97]]},
-{"id":"gr-podszczekowy#4","n":"Przewód międzypłacikowy ślinianki","kr":"przewody-slinianek","s":365.091,"x":17.559,"r":4.2,"karty":[["k-16-torebka-slinianek",365.091,17.559]]}]},"gr-podjezykowy":{"miejsca":[
-{"id":"gr-podjezykowy#1","n":"Cewka śluzowa ślinianki podjęzykowej","kr":"podjezykowa","s":19.151,"x":0,"r":4.2,"karty":[["k-16-slinianka-podjezykowa",19.151,-1.926],["k-16-sluz-mucyny",19.151,1.926]]},
-{"id":"gr-podjezykowy#2","n":"Cewka śluzowa ślinianki podjęzykowej","kr":"podjezykowa","s":40.062,"x":0,"r":4.2,"karty":[["k-16-male-slinianki",40.062,-1.925],["k-16-slinotok",40.062,1.925]]},
-{"id":"gr-podjezykowy#3","n":"Przewód międzypłacikowy ślinianki","kr":"przewody-slinianek","s":306.704,"x":19.762,"r":4.2,"karty":[["k-16-nablonek-przewodow",306.704,19.762]]}]},"prazki":{"miejsca":[
+{"id":"gr-podszczekowy#1","n":"Mieszana jednostka wydzielnicza","kr":"podszczekowa","s":9.127,"x":0,"r":4.2,"karty":[["k-16-slinianka-podszczekowa",9.127,0]]},
+{"id":"gr-podszczekowy#2","n":"Mieszana jednostka wydzielnicza","kr":"podszczekowa","s":39.038,"x":-0.786,"r":4.2,"karty":[["k-16-komorki-sluzowe",39.038,-2.261],["k-16-slina-sklad",39.038,0.688]]},
+{"id":"gr-podszczekowy#3","n":"Przewód prążkowany","kr":"przewody-slinianek","s":187.297,"x":-1.97,"r":4.2,"karty":[["k-16-przewody-prazkowane",187.297,-1.97]]}]},"gr-podjezykowy":{"miejsca":[
+{"id":"gr-podjezykowy#1","n":"Cewka śluzowa ślinianki podjęzykowej","kr":"podjezykowa","s":26.452,"x":0,"r":4.2,"karty":[["k-16-slinianka-podjezykowa",26.452,-2.031],["k-16-male-slinianki",26.452,2.031]]},
+{"id":"gr-podjezykowy#2","n":"Przewód międzypłacikowy ślinianki","kr":"przewody-slinianek","s":306.704,"x":19.762,"r":4.2,"karty":[["k-16-przewody-slinianek",306.704,19.762]]}]},"prazki":{"miejsca":[
 {"id":"prazki#1","n":"Komórka przewodu prążkowanego","kr":"przewody-slinianek","s":10.78,"x":0,"r":4.2,"karty":[["k-16-komorka-prazkowana",10.78,0]]},
-{"id":"prazki#2","n":"Komórka przewodu prążkowanego","kr":"przewody-slinianek","s":56.765,"x":0.8,"r":4.2,"karty":[["k-16-faldy-podstawne",55.589,-0.7],["k-16-mitochondria-prazkow",55.589,2.301],["k-16-slina-hipotoniczna",57.94,0.8]]}]},"okolica":{"miejsca":[
-{"id":"okolica#1","n":"Wokół pęcherzyka: komórki mioepitelialne","kr":"przyuszna","s":31.348,"x":0,"r":4.2,"karty":[["k-16-mioepitelialne",31.348,-3.392],["k-16-iga-slina",31.348,3.392]]},
-{"id":"okolica#2","n":"Wokół pęcherzyka: komórki mioepitelialne","kr":"przyuszna","s":71.749,"x":0,"r":4.2,"karty":[["k-16-unerwienie-slinianek",71.749,-3.109],["k-16-naczynia-slinianek",71.749,3.109]]}],"usun":["iga@500"]},"zolc":{"miejsca":[
-{"id":"zolc#1","n":"Przewody żółciowe w wątrobie","kr":"drogi-zolciowe","s":7.747,"x":0,"r":4.2,"karty":[["k-16-rak-watroby",7.747,0]]},
-{"id":"zolc#2","n":"Przewody żółciowe w wątrobie","kr":"drogi-zolciowe","s":18.589,"x":0,"r":4.2,"karty":[["k-16-przewody-lacza-sie",18.589,0]]},
-{"id":"zolc#3","n":"Przewód wątrobowy wspólny","kr":"drogi-zolciowe","s":38.274,"x":-0.298,"r":4.2,"karty":[["k-16-watroba-funkcje",37.836,-1.006],["k-16-watroba-wneka",37.836,0.41],["k-16-watroba",38.712,-0.298]]},
-{"id":"zolc#4","n":"Przewód wątrobowy wspólny","kr":"drogi-zolciowe","s":40.89,"x":0.6,"r":4.2,"karty":[["k-16-drogi-zolciowe",40.89,0.6]]},
-{"id":"zolc#5","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":63.873,"x":0,"r":4.2,"karty":[["k-16-bilirubina-droga",63.873,0]]},
-{"id":"zolc#6","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":75.394,"x":0,"r":4.2,"karty":[["k-16-przewody-warstwy",75.394,0]]},
-{"id":"zolc#7","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":91.755,"x":0,"r":4.2,"karty":[["k-16-cholangiocyty",91.755,0]]},
-{"id":"zolc#8","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":107.224,"x":0,"r":4.2,"karty":[["k-16-przewod-zolciowy",107.224,0]]},
-{"id":"zolc#9","n":"Bańka wątrobowo-trzustkowa","kr":"drogi-zolciowe","s":123.106,"x":0,"r":4.2,"karty":[["k-16-banka",123.106,-0.628],["k-16-zwieracz",123.106,0.628]]}]},"pecherzyk":{"miejsca":[
-{"id":"pecherzyk#1","n":"Pęcherzyk żółciowy","kr":"pecherzyk-zolciowy","s":13.341,"x":0,"r":4.2,"karty":[["k-16-kamica",11.443,-2.423,6.81],["k-16-cck",11.443,2.423,6.53],["k-16-zageszczanie",15.239,0,6.54]]},
-{"id":"pecherzyk#2","n":"Pęcherzyk żółciowy","kr":"pecherzyk-zolciowy","s":42.347,"x":0,"r":4.2,"karty":[["k-16-pecherzyk-nablonek",40.444,-2.428,6.84],["k-16-pecherzyk-sciana",40.444,2.428,6.93],["k-16-pecherzyk",44.249,0,6.73]]},
-{"id":"pecherzyk#3","n":"Przewód pęcherzykowy: zastawka spiralna","kr":"pecherzyk-zolciowy","s":96.626,"x":0,"r":4.2,"karty":[["k-16-przewod-pecherzykowy",96.626,0]]}]},"przewodzik":{"miejsca":[
-{"id":"przewodzik#1","n":"Przewód żółciowy międzypłacikowy","kr":"drogi-zolciowe","s":95.881,"x":0,"r":4.2,"karty":[["k-16-hering",95.881,-8.272],["k-16-komorki-macierzyste",95.881,8.272]]},
-{"id":"przewodzik#2","n":"Przewód żółciowy międzypłacikowy","kr":"drogi-zolciowe","s":349.946,"x":0,"r":4.2,"karty":[["k-16-miedzyplacikowe",349.946,0]]}]},"kanalik":{"miejsca":[
-{"id":"kanalik#1","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":18.151,"x":0,"r":4.2,"karty":[["k-16-kanalik-zolciowy",18.151,0]]},
-{"id":"kanalik#2","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":48.265,"x":0,"r":4.2,"karty":[["k-16-obwodki-zamykajace",48.265,0]]},
-{"id":"kanalik#3","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":77.879,"x":0,"r":4.2,"karty":[["k-16-sklad-zolci",77.879,0]]},
-{"id":"kanalik#4","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":108.515,"x":0,"r":4.2,"karty":[["k-16-bilirubina",108.515,0]]},
-{"id":"kanalik#5","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":137.852,"x":0,"r":4.2,"karty":[["k-16-prad-zolci",137.852,0]]}]},"wrotna":{"miejsca":[
-{"id":"wrotna#1","n":"Przestrzeń wrotna: triada wątrobowa","kr":"placik","s":25,"x":0,"r":4.2,"karty":[["k-16-przestrzen-wrotna",23.825,-1.5],["k-16-triada",23.825,1.5],["k-16-zyla-miedzyplacikowa",26.175,0]]},
-{"id":"wrotna#2","n":"Przestrzeń wrotna: triada wątrobowa","kr":"placik","s":51,"x":0,"r":4.2,"karty":[["k-16-tetnica-miedzyplacikowa",49.825,-1.5],["k-16-przewod-zolciowy-mp",49.825,1.5],["k-16-chlonka",52.175,0]]}]},"zrazik":{"miejsca":[
-{"id":"zrazik#1","n":"Zrazik wątrobowy","kr":"placik","s":20.5,"x":3,"r":4.2,"karty":[["k-16-zyla-wrotna-mp",20.5,1.5],["k-16-krew-watroby",20.5,4.5]]},
-{"id":"zrazik#2","n":"Zrazik wątrobowy","kr":"placik","s":39,"x":4,"r":4.2,"karty":[["k-16-strefa-1",37.825,2.5],["k-16-zatoki",37.825,5.5],["k-16-hepatocyty",40.175,4]]},
-{"id":"zrazik#3","n":"Zrazik wątrobowy","kr":"placik","s":54,"x":-10,"r":4.2,"karty":[["k-16-gronko",52.825,-11.5],["k-16-placik",52.825,-8.5],["k-16-placik-czynnosciowy",55.175,-11.5],["k-16-regeneracja",55.175,-8.5]]},
-{"id":"zrazik#4","n":"Zrazik wątrobowy","kr":"placik","s":64,"x":-4,"r":4.2,"karty":[["k-16-kupffer",62.825,-5.5],["k-16-strefa-2",62.825,-2.5],["k-16-siateczkowe",65.175,-4]]},
-{"id":"zrazik#5","n":"Zrazik wątrobowy","kr":"placik","s":69,"x":4,"r":4.2,"karty":[["k-16-marskosc",69,2.5],["k-16-kierunek-krwi",69,5.5]]},
-{"id":"zrazik#6","n":"Zrazik wątrobowy","kr":"placik","s":81,"x":-3,"r":4.2,"karty":[["k-16-strefa-3",81,-3]]},
-{"id":"zrazik#7","n":"Zrazik wątrobowy","kr":"placik","s":94,"x":0,"r":4.2,"karty":[["k-16-zyla-srodkowa",94,0]]}]},"zatoka":{"miejsca":[
-{"id":"zatoka#1","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":22,"x":0,"r":4.2,"karty":[["k-16-srodblonek-okienka",22,-1.5],["k-16-przestrzen-dissego",22,1.5]]},
-{"id":"zatoka#2","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":57,"x":0,"r":4.2,"karty":[["k-16-gwiazdziste",57,-1.5],["k-16-witamina-a",57,1.5]]},
-{"id":"zatoka#3","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":90,"x":0.8,"r":4.2,"karty":[["k-16-wymiana",90,-0.7],["k-16-zwloknienie",90,2.3]]}]},"hepatocyt":{"miejsca":[
-{"id":"hepatocyt#1","n":"Wnętrze hepatocytu","kr":"hepatocyt-kr","s":17.5,"x":0,"r":4.39,"karty":[["k-16-hepatocyt-wnetrze",15.15,-1.5],["k-16-rer",15.15,1.5],["k-16-glikogen",17.5,-1.5],["k-16-przypadek-gierke",17.5,1.5],["k-16-jadra",19.85,0]]},
-{"id":"hepatocyt#2","n":"Wnętrze hepatocytu","kr":"hepatocyt-kr","s":36.5,"x":0,"r":4.2,"karty":[["k-16-ser",35.325,-1.5],["k-16-mitochondria",35.325,1.5],["k-16-peroksysomy",37.675,0]]},
-{"id":"hepatocyt#3","n":"Wnętrze hepatocytu","kr":"hepatocyt-kr","s":47,"x":-0.8,"r":4.2,"karty":[["k-16-golgi",45.825,-2.3],["k-16-stluszczenie",45.825,0.7],["k-16-przypadek-zoltaczka",48.175,-2.3],["k-16-zoltaczka",48.175,0.7]]}]},"nablonek":{"miejsca":[
-{"id":"nablonek#1","n":"Między komórkami nabłonka pęcherzyka","kr":"pecherzyk-zolciowy","s":16,"x":0,"r":4.2,"karty":[["k-16-pecherzyk-mikrokosmki",16,-1.5],["k-16-pompy-sodowe",16,1.5]]},
-{"id":"nablonek#2","n":"Między komórkami nabłonka pęcherzyka","kr":"pecherzyk-zolciowy","s":53,"x":0,"r":4.2,"karty":[["k-16-przestrzenie-miedzykomorkowe",53,-1.5],["k-16-naczynia-blaszki",53,1.5]]}]},"trzustkowy":{"miejsca":[
-{"id":"trzustkowy#1","n":"Przewód trzustkowy: ogon i trzon","kr":"przewody-trzustki","s":29.288,"x":0,"r":4.2,"karty":[["k-16-rak-trzustki",29.288,0]]},
-{"id":"trzustkowy#2","n":"Przewód trzustkowy: ogon i trzon","kr":"przewody-trzustki","s":44.727,"x":0,"r":4.2,"karty":[["k-16-trzustka-torebka",44.727,0]]},
-{"id":"trzustkowy#3","n":"Przewód trzustkowy: ogon i trzon","kr":"przewody-trzustki","s":60.172,"x":-0.217,"r":4.2,"karty":[["k-16-trzustka-budowa",60.172,-0.217]]},
-{"id":"trzustkowy#4","n":"Przewód trzustkowy: ogon i trzon","kr":"przewody-trzustki","s":75.528,"x":0,"r":4.2,"karty":[["k-16-trzustka",75.528,0]]},
-{"id":"trzustkowy#5","n":"Przewód trzustkowy: głowa","kr":"przewody-trzustki","s":101.861,"x":0.279,"r":4.2,"karty":[["k-16-enzymy-trzustkowe",101.861,0.279]]},
-{"id":"trzustkowy#6","n":"Przewód trzustkowy: głowa","kr":"przewody-trzustki","s":112.122,"x":0,"r":4.2,"karty":[["k-16-sok-trzustkowy",112.122,0]]},
-{"id":"trzustkowy#7","n":"Przewód trzustkowy: głowa","kr":"przewody-trzustki","s":122.562,"x":0,"r":4.2,"karty":[["k-16-przewod-trzustkowy",122.562,0]]}]},"dodatkowy":{"miejsca":[
-{"id":"dodatkowy#1","n":"Przewód trzustkowy dodatkowy","kr":"przewody-trzustki","s":10.209,"x":0.094,"r":4.2,"karty":[["k-16-trzustka-regulacja",10.209,0.094]]}]},"placik-trzustki":{"miejsca":[
-{"id":"placik-trzustki#1","n":"Pęcherzyk trzustkowy","kr":"trzustka","s":25.23,"x":1.649,"r":4.39,"karty":[["k-16-ziarna-zymogenu",22.807,0.103],["k-16-pecherzyk-trzustkowy",22.807,3.196],["k-16-komorka-pecherzykowa",25.23,0.103],["k-16-cck-trzustka",25.23,3.196],["k-16-komorki-srodpecherzykowe",27.652,1.649]]},
+{"id":"prazki#2","n":"Komórka przewodu prążkowanego","kr":"przewody-slinianek","s":55.764,"x":0,"r":4.2,"karty":[["k-16-mitochondria-prazkow",55.764,0]]}]},"okolica":{"miejsca":[
+{"id":"okolica#1","n":"Wokół pęcherzyka: komórki mioepitelialne","kr":"przyuszna","s":34.786,"x":1.857,"r":4.2,"karty":[["k-16-mioepitelialne",32.059,-1.625],["k-16-iga-slina",32.059,5.338],["k-16-unerwienie-slinianek",37.513,1.857]]}],"usun":["iga@500"]},"zolc":{"miejsca":[
+{"id":"zolc#1","n":"Przewody żółciowe w wątrobie","kr":"drogi-zolciowe","s":18.589,"x":0,"r":4.2,"karty":[["k-16-przewody-lacza-sie",18.589,0]]},
+{"id":"zolc#2","n":"Przewód wątrobowy wspólny","kr":"drogi-zolciowe","s":37.901,"x":0,"r":4.2,"karty":[["k-16-watroba",37.901,0]]},
+{"id":"zolc#3","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":98.198,"x":0.734,"r":4.2,"karty":[["k-16-cholangiocyty",98.198,0.734]]},
+{"id":"zolc#4","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":110.268,"x":0.345,"r":4.2,"karty":[["k-16-przewod-zolciowy",110.268,0.345]]},
+{"id":"zolc#5","n":"Bańka wątrobowo-trzustkowa","kr":"drogi-zolciowe","s":122.475,"x":0.338,"r":4.2,"karty":[["k-16-banka",122.475,0.338]]}]},"pecherzyk":{"miejsca":[
+{"id":"pecherzyk#1","n":"Pęcherzyk żółciowy","kr":"pecherzyk-zolciowy","s":13.341,"x":0,"r":4.2,"karty":[["k-16-zageszczanie",11.443,-2.423,6.81],["k-16-pecherzyk",11.443,2.423,6.53],["k-16-pecherzyk-sciana",15.239,0,6.54]]}]},"przewodzik":{"miejsca":[
+{"id":"przewodzik#1","n":"Przewód żółciowy międzypłacikowy","kr":"drogi-zolciowe","s":225.594,"x":0,"r":4.2,"karty":[["k-16-komorki-macierzyste",225.594,-14.015],["k-16-miedzyplacikowe",225.594,14.015]]}]},"kanalik":{"miejsca":[
+{"id":"kanalik#1","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":29.94,"x":0,"r":4.2,"karty":[["k-16-kanalik-zolciowy",29.94,0]]},
+{"id":"kanalik#2","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":108.515,"x":0,"r":4.2,"karty":[["k-16-sklad-zolci",108.515,0]]},
+{"id":"kanalik#3","n":"Kanalik żółcionośny Heringa","kr":"hepatocyt-kr","s":381.944,"x":0,"r":4.2,"karty":[["k-16-hering",381.944,0]]}]},"wrotna":{"miejsca":[
+{"id":"wrotna#1","n":"Przestrzeń wrotna: triada wątrobowa","kr":"placik","s":16,"x":0,"r":4.2,"karty":[["k-16-przestrzen-wrotna",16,-1.5],["k-16-triada",16,1.5]]}]},"zrazik":{"miejsca":[
+{"id":"zrazik#1","n":"Zrazik wątrobowy","kr":"placik","s":20,"x":3,"r":4.2,"karty":[["k-16-krew-watroby",20,1.5],["k-16-zatoki",20,4.5]]},
+{"id":"zrazik#2","n":"Zrazik wątrobowy","kr":"placik","s":36,"x":4,"r":4.2,"karty":[["k-16-strefa-1",36,4]]},
+{"id":"zrazik#3","n":"Zrazik wątrobowy","kr":"placik","s":53.5,"x":-2,"r":4.2,"karty":[["k-16-kupffer",53.5,-3.5],["k-16-siateczkowe",53.5,-0.5]]},
+{"id":"zrazik#4","n":"Zrazik wątrobowy","kr":"placik","s":75.5,"x":-2,"r":4.2,"karty":[["k-16-marskosc",75.5,-2]]}]},"zatoka":{"miejsca":[
+{"id":"zatoka#1","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":14,"x":0,"r":4.2,"karty":[["k-16-srodblonek-okienka",14,0]]},
+{"id":"zatoka#2","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":51,"x":0,"r":4.2,"karty":[["k-16-gwiazdziste",51,0]]},
+{"id":"zatoka#3","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":82,"x":0,"r":4.2,"karty":[["k-16-wymiana",82,0]]}]},"hepatocyt":{"miejsca":[
+{"id":"hepatocyt#1","n":"Wnętrze hepatocytu","kr":"hepatocyt-kr","s":16.5,"x":0,"r":4.2,"karty":[["k-16-hepatocyt-wnetrze",15.325,-1.5],["k-16-rer",15.325,1.5],["k-16-przypadek-gierke",17.675,0]]},
+{"id":"hepatocyt#2","n":"Wnętrze hepatocytu","kr":"hepatocyt-kr","s":37,"x":0,"r":4.2,"karty":[["k-16-mitochondria",37,-1.5],["k-16-glikogen",37,1.5]]}]},"zyly":{"miejsca":[
+{"id":"zyly#1","n":"Żyła środkowa","kr":"placik","s":61,"x":0,"r":4.2,"karty":[["k-16-zyla-srodkowa",61,-1.5],["k-16-strefa-trzecia",61,1.5]]},
+{"id":"zyly#2","n":"Żyła zbiorcza","kr":"placik","s":222.292,"x":0,"r":4.2,"karty":[["k-16-placik",221.117,-1.5],["k-16-placik-wrotny",221.117,1.5],["k-16-gronko",223.467,0]]},
+{"id":"zyly#3","n":"Żyła wątrobowa","kr":"placik","s":401.678,"x":0,"r":4.2,"karty":[["k-16-regeneracja",401.678,0]]}]},"siateczka":{"miejsca":[
+{"id":"siateczka#1","n":"Siateczka gładka hepatocytu","kr":"hepatocyt-kr","s":44,"x":-58,"r":4.2,"karty":[["k-16-ser",44,-58]]},
+{"id":"siateczka#2","n":"Siateczka gładka hepatocytu","kr":"hepatocyt-kr","s":93,"x":-5,"r":4.2,"karty":[["k-16-bilirubina",91.825,-6.5],["k-16-zoltaczka-noworodka",91.825,-3.5],["k-16-przypadek-zoltaczka",94.175,-5]]},
+{"id":"siateczka#3","n":"Siateczka gładka hepatocytu","kr":"hepatocyt-kr","s":177.5,"x":-1,"r":4.2,"karty":[["k-16-zolc-z-ser",177.5,-2.5],["k-16-bilirubina-droga",177.5,0.5]]}]},"nablonek":{"miejsca":[
+{"id":"nablonek#1","n":"Między komórkami nabłonka pęcherzyka","kr":"pecherzyk-zolciowy","s":26,"x":0,"r":4.2,"karty":[["k-16-pompy-sodowe",26,0]]}]},"trzustkowy":{"miejsca":[
+{"id":"trzustkowy#1","n":"Przewód trzustkowy: ogon i trzon","kr":"przewody-trzustki","s":60.172,"x":-0.217,"r":4.2,"karty":[["k-16-trzustka",60.172,-0.217]]},
+{"id":"trzustkowy#2","n":"Przewód trzustkowy: głowa","kr":"przewody-trzustki","s":112.122,"x":0,"r":4.2,"karty":[["k-16-przewod-trzustkowy",112.122,0]]}]},"dodatkowy":{"miejsca":[
+{"id":"dodatkowy#1","n":"Przewód trzustkowy dodatkowy","kr":"przewody-trzustki","s":10.209,"x":0.094,"r":4.2,"karty":[["k-16-rak-trzustki",10.209,0.094]]}]},"placik-trzustki":{"miejsca":[
+{"id":"placik-trzustki#1","n":"Pęcherzyk trzustkowy","kr":"trzustka","s":17.166,"x":0,"r":4.2,"karty":[["k-16-pecherzyk-trzustkowy",17.166,0]]},
 {"id":"placik-trzustki#2","n":"Wstawka trzustki","kr":"przewody-trzustki","s":52.927,"x":0,"r":4.2,"karty":[["k-16-wstawka-trzustki",52.927,0]]},
-{"id":"placik-trzustki#3","n":"Wstawka trzustki","kr":"przewody-trzustki","s":80.533,"x":0,"r":4.2,"karty":[["k-16-wodoroweglany",80.533,-1.692],["k-16-ochrona-samotrawienie",80.533,1.692]]},
-{"id":"placik-trzustki#4","n":"Przewód wewnątrzpłacikowy trzustki","kr":"przewody-trzustki","s":138.413,"x":0,"r":4.2,"karty":[["k-16-przewody-wewnatrzplacikowe",138.413,0]]},
-{"id":"placik-trzustki#5","n":"Przewód międzypłacikowy trzustki","kr":"przewody-trzustki","s":260.777,"x":0,"r":4.2,"karty":[["k-16-sekretyna",260.777,-11.292],["k-16-przewody-miedzyplacikowe",260.777,11.292]]}]},"wyspa":{"miejsca":[
-{"id":"wyspa#1","n":"Między pęcherzykami trzustki","kr":"trzustka","s":31.56,"x":1.814,"r":4.2,"karty":[["k-16-blona-podstawna-trzustki",28.895,-1.587],["k-16-trzustka-mieszana",28.895,5.215],["k-20-wyspy-gdzie",34.224,1.814]]},
-{"id":"wyspa#2","n":"Wyspa trzustkowa (Langerhansa): obwód","kr":"wyspy","s":92.104,"x":0,"r":4.2,"karty":[["k-20-wyspa",92.104,-3.208],["k-20-komorki-a",92.104,3.208]]},
-{"id":"wyspa#3","n":"Wyspa trzustkowa (Langerhansa): obwód","kr":"wyspy","s":128.166,"x":0,"r":4.2,"karty":[["k-20-komorki-d",128.166,-4.642],["k-20-komorki-pp",128.166,4.642]]},
-{"id":"wyspa#4","n":"Wyspa trzustkowa (Langerhansa): środek","kr":"wyspy","s":209.259,"x":3.028,"r":4.2,"karty":[["k-20-komorki-b",204.812,-1.892],["k-20-naczynia-wyspy",204.812,7.948],["k-20-hormony-wyspy",213.706,-1.892],["k-20-cukrzyca",213.706,7.948]]}]},"naczynie-wyspy":{"miejsca":[
-{"id":"naczynie-wyspy#1","n":"Naczynie włosowate wyspy","kr":"wyspy","s":26.118,"x":0,"r":4.2,"karty":[["k-20-okienka",26.118,0]]},
-{"id":"naczynie-wyspy#2","n":"Naczynie włosowate wyspy","kr":"wyspy","s":92.195,"x":0,"r":4.2,"karty":[["k-20-krew-z-wyspy",92.195,0]]}]},"wnetrze-zeba|szczelina|":{"sw":"gora","we":"szczelina","miejsca":[
-{"id":"wnetrze-zeba|szczelina|#1","n":"Wnętrze zęba","kr":"usta","s":17,"x":0,"r":4.2,"karty":[["k-zab-przyzebie",17,0]]},
-{"id":"wnetrze-zeba|szczelina|#2","n":"Wnętrze zęba","kr":"usta","s":42,"x":0,"r":4.2,"karty":[["k-zab-ozebna",42,-1.5],["k-zab-kosc",42,1.5]]},
-{"id":"wnetrze-zeba|szczelina|#3","n":"Wnętrze zęba","kr":"usta","s":62,"x":0,"r":4.2,"karty":[["k-zab-cement",60.825,-1.5],["k-zab-zawiazki",60.825,1.5],["k-zab-kanal",63.175,0]]},
-{"id":"wnetrze-zeba|szczelina|#4","n":"Wnętrze zęba","kr":"usta","s":110,"x":0,"r":4.2,"karty":[["k-zab-miazga",108.825,-1.5],["k-zab-rozwoj-dzwon",108.825,1.5],["k-zab-rozwoj-warstwy",111.175,0]]},
-{"id":"wnetrze-zeba|szczelina|#5","n":"Wnętrze zęba","kr":"usta","s":130,"x":0,"r":4.2,"karty":[["k-zab-odontoblasty",130,-1.3],["k-zab-prezebina",130,1.3]]},
-{"id":"wnetrze-zeba|szczelina|#6","n":"Wnętrze zęba","kr":"usta","s":159,"x":0,"r":4.2,"karty":[["k-zab-wypustki",157.825,-1.3],["k-zab-czucie",157.825,1.3],["k-zab-zebina",160.175,-1.3],["k-d-zeby",160.175,1.3]]},
-{"id":"wnetrze-zeba|szczelina|#7","n":"Wnętrze zęba","kr":"usta","s":187,"x":0,"r":4.2,"karty":[["k-zab-pryzmaty",187,-1.5],["k-zab-ameloblasty",187,1.5]]}]},"kubek-smakowy|rowek|":{"sw":"gora","we":"rowek","miejsca":[
-{"id":"kubek-smakowy|rowek|#1","n":"Kubek smakowy","kr":"usta","s":210,"x":0,"r":4.2,"karty":[["k-jezyk-ebner",186.5,-30],["k-jezyk-kubek",186.5,30],["k-jezyk-por",233.5,0]]},
-{"id":"kubek-smakowy|rowek|#2","n":"Kubek smakowy","kr":"usta","s":324.296,"x":0.8,"r":4.2,"karty":[["k-jezyk-komorki",324.296,-0.5],["k-jezyk-smaki",324.296,2.1]]}]},"krypta-migdalka|krypta|":{"sw":"gora","we":"krypta","miejsca":[
-{"id":"krypta-migdalka|krypta|#1","n":"Krypta migdałka","kr":"gardlo","s":18.5,"x":0,"r":4.2,"karty":[["k-migdalek-krypta",18.5,0]]},
-{"id":"krypta-migdalka|krypta|#2","n":"Krypta migdałka","kr":"gardlo","s":51,"x":0,"r":4.2,"karty":[["k-migdalek-nablonek",51,0]]},
-{"id":"krypta-migdalka|krypta|#3","n":"Krypta migdałka","kr":"gardlo","s":95,"x":0,"r":4.2,"karty":[["k-migdalek-grudka",95,-1.5],["k-migdalek-osrodek",95,1.5]]}]},"sciana-przelyku|gruczol-przelyku-gora|":{"sw":"gora","we":"gruczol-przelyku-gora","miejsca":[
-{"id":"sciana-przelyku|gruczol-przelyku-gora|#1","n":"Ściana przełyku","kr":"przelyk","s":22,"x":0,"r":4.2,"karty":[["k-ogol-warstwy",22,-1.3],["k-ogol-sluzowka",22,1.3]]},
-{"id":"sciana-przelyku|gruczol-przelyku-gora|#2","n":"Ściana przełyku","kr":"przelyk","s":66,"x":0,"r":4.2,"karty":[["k-ogol-podsluzowka",66,0]]},
-{"id":"sciana-przelyku|gruczol-przelyku-gora|#3","n":"Ściana przełyku","kr":"przelyk","s":114,"x":0,"r":4.2,"karty":[["k-ogol-miesniowka",112.825,-1.5],["k-przelyk-miesnie-gora",112.825,1.5],["k-ogol-uklad-jelitowy",115.175,0]]},
-{"id":"sciana-przelyku|gruczol-przelyku-gora|#4","n":"Ściana przełyku","kr":"przelyk","s":160,"x":0,"r":4.2,"karty":[["k-ogol-przydanka",160,0]]}]},"sciana-przelyku|gruczol-przelyku-srodek|":{"sw":"gora","we":"gruczol-przelyku-srodek","miejsca":[
-{"id":"sciana-przelyku|gruczol-przelyku-srodek|#1","n":"Ściana przełyku","kr":"przelyk","s":113,"x":0,"r":4.2,"karty":[["k-przelyk-miesnie-srodek",113,0]]}]},"sciana-przelyku|gruczol-przelyku-dol|":{"sw":"gora","we":"gruczol-przelyku-dol","miejsca":[
-{"id":"sciana-przelyku|gruczol-przelyku-dol|#1","n":"Ściana przełyku","kr":"przelyk","s":113,"x":0,"r":4.2,"karty":[["k-przelyk-miesnie-dol",113,0]]},
-{"id":"sciana-przelyku|gruczol-przelyku-dol|#2","n":"Ściana przełyku","kr":"przelyk","s":160,"x":0,"r":4.2,"karty":[["k-przelyk-oslonka",160,0]]}]},"gruczol|gruczol-wpustu|wpust":{"sw":"gora","we":"gruczol-wpustu","miejsca":[
+{"id":"placik-trzustki#3","n":"Przewód wewnątrzpłacikowy trzustki","kr":"przewody-trzustki","s":138.413,"x":0,"r":4.2,"karty":[["k-16-przewody-wewnatrzplacikowe",138.413,0]]},
+{"id":"placik-trzustki#4","n":"Przewód międzypłacikowy trzustki","kr":"przewody-trzustki","s":237.156,"x":0,"r":4.2,"karty":[["k-16-sekretyna",237.156,0]]}]},"komorka-trzustkowa":{"miejsca":[
+{"id":"komorka-trzustkowa#1","n":"Komórka pęcherzykowa trzustki","kr":"trzustka","s":92,"x":-0.8,"r":4.2,"karty":[["k-16-komorka-pecherzykowa",92,-0.8]]},
+{"id":"komorka-trzustkowa#2","n":"Komórka pęcherzykowa trzustki","kr":"trzustka","s":186,"x":0,"r":4.2,"karty":[["k-16-enzymy-trzustkowe",186,-1.5],["k-16-droga-bialka",186,1.5]]},
+{"id":"komorka-trzustkowa#3","n":"Komórka pęcherzykowa trzustki","kr":"trzustka","s":284.5,"x":0,"r":4.2,"karty":[["k-16-ochrona-samotrawienie",284.5,-1.5],["k-16-zapalenie-trzustki",284.5,1.5]]},
+{"id":"komorka-trzustkowa#4","n":"Komórka pęcherzykowa trzustki","kr":"trzustka","s":376,"x":0,"r":4.2,"karty":[["k-16-trzustka-regulacja",376,-1.5],["k-16-trzustka-mieszana",376,1.5]]}]},"las-brodawek|las|":{"sw":"gora","we":"las","miejsca":[
+{"id":"las-brodawek|las|#1","n":"Las brodawek języka","kr":"usta","s":104.5,"x":0,"r":4.2,"karty":[["k-jezyk-nitkowate",104.5,0]]},
+{"id":"las-brodawek|las|#2","n":"Las brodawek języka","kr":"usta","s":171,"x":0,"r":4.2,"karty":[["k-jezyk-kapelusze",171,0]]},
+{"id":"las-brodawek|las|#3","n":"Las brodawek języka","kr":"usta","s":336.5,"x":0,"r":4.2,"karty":[["k-jezyk-okolone",336.5,0]]},
+{"id":"las-brodawek|las|#4","n":"Las brodawek języka","kr":"usta","s":427,"x":0,"r":4.2,"karty":[["k-jezyk-grzbiet",427,-1.5],["k-jezyk-zakazenia",427,1.5]]}]},"wnetrze-zeba|szczelina|":{"sw":"gora","we":"szczelina","miejsca":[
+{"id":"wnetrze-zeba|szczelina|#1","n":"Wnętrze zęba","kr":"usta","s":28,"x":0,"r":4.2,"karty":[["k-zab-cement",28,-1.5],["k-zab-ozebna",28,1.5]]},
+{"id":"wnetrze-zeba|szczelina|#2","n":"Wnętrze zęba","kr":"usta","s":90,"x":0,"r":4.2,"karty":[["k-zab-miazga",90,0]]},
+{"id":"wnetrze-zeba|szczelina|#3","n":"Wnętrze zęba","kr":"usta","s":144,"x":0,"r":4.2,"karty":[["k-zab-zebina",144,-1.3],["k-zab-wypustki",144,1.3]]},
+{"id":"wnetrze-zeba|szczelina|#4","n":"Wnętrze zęba","kr":"usta","s":170,"x":0,"r":4.2,"karty":[["k-zab-czucie",170,0]]}]},"zawiazek-zeba|zawiazek|":{"sw":"gora","we":"szczelina","dalej":"zawiazek-zeba","miejsca":[
+{"id":"zawiazek-zeba|zawiazek|#1","n":"Zawiązek zęba","kr":"usta","s":46,"x":0,"r":4.2,"karty":[["k-zab-rozwoj-dzwon",46,0]]},
+{"id":"zawiazek-zeba|zawiazek|#2","n":"Zawiązek zęba","kr":"usta","s":178.5,"x":0,"r":4.2,"karty":[["k-zab-ameloblasty",178.5,-1.3],["k-zab-rozwoj-warstwy",178.5,1.3]]},
+{"id":"zawiazek-zeba|zawiazek|#3","n":"Zawiązek zęba","kr":"usta","s":283,"x":0,"r":4.2,"karty":[["k-zab-szkliwo",283,-1.5],["k-zab-slupki",283,1.5]]},
+{"id":"zawiazek-zeba|zawiazek|#4","n":"Zawiązek zęba","kr":"usta","s":353,"x":0,"r":4.2,"karty":[["k-zab-pochodzenie",353,-1.5],["k-zab-odontoblasty",353,1.5]]}]},"kubek-smakowy|rowek|":{"sw":"gora","we":"rowek","miejsca":[
+{"id":"kubek-smakowy|rowek|#1","n":"Kubek smakowy","kr":"usta","s":190,"x":0,"r":4.2,"karty":[["k-jezyk-kubek",190,0]]},
+{"id":"kubek-smakowy|rowek|#2","n":"Kubek smakowy","kr":"usta","s":324.296,"x":0.8,"r":4.2,"karty":[["k-jezyk-komorki",324.296,-0.5],["k-jezyk-smaki",324.296,2.1]]}]},"sciana-przelyku|gruczol-przelyku-gora|":{"sw":"gora","we":"gruczol-przelyku-gora","miejsca":[
+{"id":"sciana-przelyku|gruczol-przelyku-gora|#1","n":"Ściana przełyku","kr":"przelyk","s":50,"x":0,"r":4.2,"karty":[["k-ogol-sluzowka",50,0]]}]},"sciana-przelyku|gruczol-przelyku-srodek|":{"sw":"gora","we":"gruczol-przelyku-srodek","miejsca":[
+{"id":"sciana-przelyku|gruczol-przelyku-srodek|#1","n":"Ściana przełyku","kr":"przelyk","s":77.5,"x":0,"r":4.2,"karty":[["k-przelyk-gruczoly",77.5,0]]}]},"sciana-przelyku|gruczol-przelyku-dol|":{"sw":"gora","we":"gruczol-przelyku-dol","miejsca":[
+{"id":"sciana-przelyku|gruczol-przelyku-dol|#1","n":"Ściana przełyku","kr":"przelyk","s":160,"x":0,"r":4.2,"karty":[["k-ogol-surowicza",160,0]]}]},"gruczol|gruczol-wpustu|wpust":{"sw":"gora","we":"gruczol-wpustu","miejsca":[
 {"id":"gruczol|gruczol-wpustu|wpust#1","n":"Gruczoł żołądkowy właściwy","kr":"przelyk","s":20,"x":0.8,"r":4.2,"karty":[["k-gruczoly-wpustowe",20,0.8]]}]},"gruczol|dolek|":{"sw":"cienkie","we":"dolek","miejsca":[
-{"id":"gruczol|dolek|#1","n":"Gruczoł żołądkowy właściwy","kr":"dno-trzon","s":16,"x":0,"r":4.29,"karty":[["k-zoladek-dolki",13.65,-1.3],["k-zoladek-ciesn",13.65,1.3],["k-komorki-szyjki",16,-1.3],["k-pobudzenie",16,1.3],["k-okladzinowa",18.35,-1.3],["k-kanalik",18.35,1.3]]},
-{"id":"gruczol|dolek|#2","n":"Gruczoł żołądkowy właściwy","kr":"dno-trzon","s":45,"x":0,"r":4.39,"karty":[["k-kwas-etapy",42.65,-1.5],["k-kwas-zasadowa",42.65,1.5],["k-czynnik-wewnetrzny",45,-1.5],["k-d-b12",45,1.5],["k-glowna",47.35,0]]},
-{"id":"gruczol|dolek|#3","n":"Gruczoł żołądkowy właściwy","kr":"dno-trzon","s":56.5,"x":0,"r":4.2,"karty":[["k-pepsyna",55.325,-1.5],["k-gruczoly-dna",55.325,1.5],["k-dokrewne-dno",57.675,-1.5],["k-dokrewne-ec",57.675,1.5]]}],"usun":["kwas@450"]},"sciana|w-glab|":{"sw":"cienkie","we":"dolek","dalej":"sciana","miejsca":[
-{"id":"sciana|w-glab|#1","n":"Ściana żołądka","kr":"dno-trzon","s":13.5,"x":0,"r":4.2,"karty":[["k-zoladek-blaszka-wlasciwa",13.5,-1.3],["k-zoladek-blaszka-miesniowa",13.5,1.3]]},
-{"id":"sciana|w-glab|#2","n":"Ściana żołądka","kr":"dno-trzon","s":42,"x":0,"r":4.2,"karty":[["k-zoladek-podsluzowka",42,0]]},
-{"id":"sciana|w-glab|#3","n":"Ściana żołądka","kr":"dno-trzon","s":97.5,"x":0,"r":4.2,"karty":[["k-zoladek-miesniowka",96.325,-1.5],["k-zoladek-miesniaki",96.325,1.5],["k-zoladek-sploty",98.675,0]]},
-{"id":"sciana|w-glab|#4","n":"Ściana żołądka","kr":"dno-trzon","s":157,"x":0,"r":4.2,"karty":[["k-zoladek-surowicza",157,0]]}],"zmien":{"makrofag@520":{"dom":[47.6,71]}}},"gruczol|dolek-odzwiernika|odzwiernik":{"sw":"cienkie","we":"dolek-odzwiernika","miejsca":[
-{"id":"gruczol|dolek-odzwiernika|odzwiernik#1","n":"Gruczoł żołądkowy właściwy","kr":"odzwiernik","s":13.5,"x":0,"r":4.2,"karty":[["k-dokrewne-nazwy",13.5,-1.3],["k-gruczoly-odzwiernikowe",13.5,1.3]]},
-{"id":"gruczol|dolek-odzwiernika|odzwiernik#2","n":"Gruczoł żołądkowy właściwy","kr":"odzwiernik","s":44,"x":0,"r":4.2,"karty":[["k-dokrewne-typy",42.825,-1.5],["k-dokrewne-g",42.825,1.5],["k-dokrewne-d",45.175,0]]}],"usun":["kwas@450"]},"gruczol-brunnera|brunner|":{"sw":"cienkie","we":"brunner","miejsca":[
+{"id":"gruczol|dolek|#1","n":"Gruczoł żołądkowy właściwy","kr":"dno-trzon","s":20,"x":0.8,"r":4.2,"karty":[["k-gruczoly-dna",20,0.8]]},
+{"id":"gruczol|dolek|#2","n":"Gruczoł żołądkowy właściwy","kr":"dno-trzon","s":48.5,"x":0,"r":4.2,"karty":[["k-glowna",48.5,0]]}]},"sciana|w-glab|":{"sw":"cienkie","we":"dolek","dalej":"sciana","miejsca":[
+{"id":"sciana|w-glab|#1","n":"Ściana żołądka","kr":"dno-trzon","s":42,"x":0,"r":4.2,"karty":[["k-zoladek-podsluzowka",42,0]]}],"zmien":{"makrofag@520":{"dom":[47.6,71]}}},"komorka-okladzinowa|do-okladzinowej|":{"sw":"cienkie","we":"dolek","dalej":"komorka-okladzinowa","miejsca":[
+{"id":"komorka-okladzinowa|do-okladzinowej|#1","n":"Wnętrze komórki okładzinowej","kr":"dno-trzon","s":100,"x":0,"r":4.2,"karty":[["k-kanalik",100,0]]},
+{"id":"komorka-okladzinowa|do-okladzinowej|#2","n":"Wnętrze komórki okładzinowej","kr":"dno-trzon","s":185,"x":0,"r":4.2,"karty":[["k-spoczynek-okladzinowej",185,0]]},
+{"id":"komorka-okladzinowa|do-okladzinowej|#3","n":"Wnętrze komórki okładzinowej","kr":"dno-trzon","s":231.5,"x":0,"r":4.2,"karty":[["k-okladzinowa",231.5,0]]},
+{"id":"komorka-okladzinowa|do-okladzinowej|#4","n":"Wnętrze komórki okładzinowej","kr":"dno-trzon","s":290.5,"x":-0.8,"r":4.2,"karty":[["k-kwas-etapy",290.5,-0.8]]},
+{"id":"komorka-okladzinowa|do-okladzinowej|#5","n":"Wnętrze komórki okładzinowej","kr":"dno-trzon","s":352.5,"x":0,"r":4.2,"karty":[["k-wymiennik",351.325,-1.5],["k-pobudzenie",351.325,1.5],["k-czynnik-wewnetrzny",353.675,0]]}]},"pod-sluzem|pod-sluz|":{"sw":"cienkie","we":"pod-sluz","miejsca":[
+{"id":"pod-sluzem|pod-sluz|#1","n":"Pod warstwą śluzu żołądka","kr":"dno-trzon","s":84,"x":0,"r":4.2,"karty":[["k-zoladek-nablonek",84,0]]},
+{"id":"pod-sluzem|pod-sluz|#2","n":"Pod warstwą śluzu żołądka","kr":"dno-trzon","s":229.5,"x":0,"r":4.2,"karty":[["k-zoladek-wrzody",229.5,0]]},
+{"id":"pod-sluzem|pod-sluz|#3","n":"Pod warstwą śluzu żołądka","kr":"dno-trzon","s":269,"x":0,"r":4.2,"karty":[["k-dolki-zoladkowe",269,0]]},
+{"id":"pod-sluzem|pod-sluz|#4","n":"Pod warstwą śluzu żołądka","kr":"dno-trzon","s":297.5,"x":0,"r":4.2,"karty":[["k-szyjka-sluzowe",297.5,0]]},
+{"id":"pod-sluzem|pod-sluz|#5","n":"Pod warstwą śluzu żołądka","kr":"dno-trzon","s":352,"x":0.8,"r":4.2,"karty":[["k-zoladek-ciesn",352,0.8]]}]},"gruczol|dolek-odzwiernika|odzwiernik":{"sw":"cienkie","we":"dolek-odzwiernika","miejsca":[
+{"id":"gruczol|dolek-odzwiernika|odzwiernik#1","n":"Gruczoł żołądkowy właściwy","kr":"odzwiernik","s":20,"x":0.8,"r":4.2,"karty":[["k-gruczoly-odzwiernikowe",20,0.8]]},
+{"id":"gruczol|dolek-odzwiernika|odzwiernik#2","n":"Gruczoł żołądkowy właściwy","kr":"odzwiernik","s":48.5,"x":0,"r":4.2,"karty":[["k-dokrewne-g",48.5,0]]}]},"komorka-dokrewna|dokrewna|":{"sw":"cienkie","we":"dokrewna","miejsca":[
+{"id":"komorka-dokrewna|dokrewna|#1","n":"Komórka dokrewna","kr":"dwunastnica","s":37,"x":0,"r":4.2,"karty":[["k-dokrewne-typy",37,-1.5],["k-jc-dokrewne",37,1.5]]},
+{"id":"komorka-dokrewna|dokrewna|#2","n":"Komórka dokrewna","kr":"dwunastnica","s":171.5,"x":0,"r":4.2,"karty":[["k-dokrewne-ec",171.5,0]]},
+{"id":"komorka-dokrewna|dokrewna|#3","n":"Komórka dokrewna","kr":"dwunastnica","s":290,"x":0,"r":4.2,"karty":[["k-dokrewne-is",290,0]]}]},"gruczol-brunnera|brunner|":{"sw":"cienkie","we":"brunner","miejsca":[
 {"id":"gruczol-brunnera|brunner|#1","n":"Gruczoł dwunastniczy","kr":"dwunastnica","s":40,"x":0.8,"r":4.2,"karty":[["k-jc-brunner",40,0.8]]}]},"kosmek-wnetrze|kosmek|":{"sw":"cienkie","we":"kosmek","miejsca":[
-{"id":"kosmek-wnetrze|kosmek|#1","n":"Wnętrze kosmka","kr":"czcze","s":20,"x":0,"r":4.2,"karty":[["k-jc-odnowa",18.825,-1.5],["k-jc-rdzen",18.825,1.5],["k-jc-dokrewne-sygnal",21.175,0]]},
-{"id":"kosmek-wnetrze|kosmek|#2","n":"Wnętrze kosmka","kr":"czcze","s":45.5,"x":0,"r":4.2,"karty":[["k-jc-kosmek-naczynia",45.5,-1.5],["k-jc-tluszcze-ser",45.5,1.5]]},
-{"id":"kosmek-wnetrze|kosmek|#3","n":"Wnętrze kosmka","kr":"czcze","s":75.5,"x":0,"r":4.2,"karty":[["k-jc-chylomikrony",75.5,-1.5],["k-jc-kosmek-miesnie",75.5,1.5]]}],"zmien":{"makrofag@580":{"dom":[51.1,69.9]}}},"krypta-jelitowa|krypta|":{"sw":"cienkie","we":"krypta","miejsca":[
-{"id":"krypta-jelitowa|krypta|#1","n":"Krypta jelitowa","kr":"czcze","s":17.5,"x":0,"r":4.2,"karty":[["k-jc-krypty",16.325,-1.5],["k-jc-mikrokosmki",16.325,1.5],["k-jc-kubkowe",18.675,-1.5],["k-jc-sroodnablonkowe",18.675,1.5]]},
-{"id":"krypta-jelitowa|krypta|#2","n":"Krypta jelitowa","kr":"czcze","s":44.5,"x":0,"r":4.2,"karty":[["k-jc-dokrewne",43.325,-1.5],["k-jc-macierzyste",43.325,1.5],["k-jc-paneth",45.675,-1.5],["k-d-panetha",45.675,1.5]]}]},"sciana-jelita|w-glab|cienkie":{"sw":"cienkie","we":"krypta","dalej":"sciana-jelita","miejsca":[
-{"id":"sciana-jelita|w-glab|cienkie#1","n":"Ściana jelita","kr":"czcze","s":5,"x":0,"r":4.2,"karty":[["k-jc-blaszka",5,0]]},
-{"id":"sciana-jelita|w-glab|cienkie#2","n":"Ściana jelita","kr":"czcze","s":48,"x":0,"r":4.2,"karty":[["k-jc-podsluzowa",48,0]]},
-{"id":"sciana-jelita|w-glab|cienkie#3","n":"Ściana jelita","kr":"czcze","s":84.5,"x":0,"r":4.2,"karty":[["k-jc-miesniowa",84.5,0]]},
-{"id":"sciana-jelita|w-glab|cienkie#4","n":"Ściana jelita","kr":"czcze","s":114.5,"x":0,"r":4.2,"karty":[["k-jc-auerbach",114.5,-1.5],["k-d-sploty",114.5,1.5]]},
-{"id":"sciana-jelita|w-glab|cienkie#5","n":"Ściana jelita","kr":"czcze","s":161.5,"x":0,"r":4.2,"karty":[["k-jc-surowicza",160.325,-1.5],["k-ogol-surowicza",160.325,1.5],["k-ogol-krezka",162.675,0]]}],"zmien":{"makrofag@105":{"dom":[10.6,32.5],"s":13.6}}},"grudka-chlonna|grudka|":{"sw":"cienkie","we":"grudka","miejsca":[
-{"id":"grudka-chlonna|grudka|#1","n":"Grudka chłonna","kr":"krete","s":5,"x":0,"r":4.2,"karty":[["k-jc-komorki-m",5,0]]},
-{"id":"grudka-chlonna|grudka|#2","n":"Grudka chłonna","kr":"krete","s":34,"x":0,"r":4.2,"karty":[["k-ogol-malt",34,0]]},
-{"id":"grudka-chlonna|grudka|#3","n":"Grudka chłonna","kr":"krete","s":53,"x":0,"r":4.2,"karty":[["k-ogol-iga",53,0]]}],"zmien":{"makrofag@108":{"dom":[10.6,28.4],"s":13.6},"makrofag@620":{"dom":[58.6,84]},"makrofag@720":{"dom":[58.6,94]}}},"krypta-okreznicy|krypta-ok|":{"sw":"grube","we":"krypta-ok","miejsca":[
-{"id":"krypta-okreznicy|krypta-ok|#1","n":"Gruczoł jelitowy okrężnicy","kr":"okreznica","s":13.5,"x":0,"r":4.2,"karty":[["k-d-gruczoly",13.5,-1.5],["k-d-kolonocyt",13.5,1.5]]},
-{"id":"krypta-okreznicy|krypta-ok|#2","n":"Gruczoł jelitowy okrężnicy","kr":"okreznica","s":40.5,"x":0,"r":4.2,"karty":[["k-d-kubkowe",40.5,-1.5],["k-d-macierzyste",40.5,1.5]]}]},"sciana-jelita|w-glab|grube":{"sw":"grube","we":"krypta-ok","dalej":"sciana-jelita","miejsca":[
-{"id":"sciana-jelita|w-glab|grube#1","n":"Ściana jelita","kr":"okreznica","s":46,"x":0,"r":4.2,"karty":[["k-d-warstwy",46,0]]},
-{"id":"sciana-jelita|w-glab|grube#2","n":"Ściana jelita","kr":"okreznica","s":111,"x":0,"r":4.2,"karty":[["k-ogol-hirschsprung",111,0]]},
-{"id":"sciana-jelita|w-glab|grube#3","n":"Ściana jelita","kr":"okreznica","s":158,"x":0,"r":4.2,"karty":[["k-d-surowicza",158,0]]}]}},"kraina":{"k-jc-dokrewne-sygnal":"czcze","k-jc-dokrewne":"czcze"}}
+{"id":"kosmek-wnetrze|kosmek|#1","n":"Wnętrze kosmka","kr":"czcze","s":29.5,"x":0,"r":4.2,"karty":[["k-jc-kosmek-naczynia",29.5,0]]},
+{"id":"kosmek-wnetrze|kosmek|#2","n":"Wnętrze kosmka","kr":"czcze","s":82.5,"x":0,"r":4.2,"karty":[["k-jc-blaszka",82.5,0]]}],"zmien":{"makrofag@580":{"dom":[36,76.9]}}},"krypta-jelitowa|krypta|":{"sw":"cienkie","we":"krypta","miejsca":[
+{"id":"krypta-jelitowa|krypta|#1","n":"Krypta jelitowa","kr":"czcze","s":45.5,"x":0,"r":4.2,"karty":[["k-jc-macierzyste",45.5,-1.3],["k-jc-paneth",45.5,1.3]]}]},"splot-nerwowy|nerw|":{"sw":"cienkie","we":"krypta","dalej":"splot-nerwowy","miejsca":[
+{"id":"splot-nerwowy|nerw|#1","n":"Splot Auerbacha","kr":"czcze","s":120,"x":0,"r":4.2,"karty":[["k-ogol-uklad-jelitowy",120,0]]},
+{"id":"splot-nerwowy|nerw|#2","n":"Splot Auerbacha","kr":"czcze","s":285,"x":0,"r":4.2,"karty":[["k-ogol-hirschsprung",285,0]]}]},"enterocyt|enterocyt|":{"sw":"cienkie","we":"enterocyt","miejsca":[
+{"id":"enterocyt|enterocyt|#1","n":"Wnętrze enterocytu","kr":"czcze","s":83.5,"x":0,"r":4.2,"karty":[["k-jc-mikrokosmki",83.5,-1.5],["k-jc-cukry-bialka",83.5,1.5]]},
+{"id":"enterocyt|enterocyt|#2","n":"Wnętrze enterocytu","kr":"czcze","s":194,"x":0,"r":4.2,"karty":[["k-jc-tluszcze",194,0]]},
+{"id":"enterocyt|enterocyt|#3","n":"Wnętrze enterocytu","kr":"czcze","s":240,"x":0,"r":4.2,"karty":[["k-jc-chylomikrony",240,0]]},
+{"id":"enterocyt|enterocyt|#4","n":"Wnętrze enterocytu","kr":"czcze","s":382,"x":0,"r":4.2,"karty":[["k-jc-dwie-drogi",382,0]]}]},"grudka-chlonna|grudka|":{"sw":"cienkie","we":"grudka","miejsca":[
+{"id":"grudka-chlonna|grudka|#1","n":"Grudka chłonna","kr":"krete","s":34,"x":0,"r":4.2,"karty":[["k-ogol-malt",34,0]]}],"zmien":{"makrofag@108":{"dom":[-11.2,28.4]}}},"krypta-okreznicy|krypta-ok|":{"sw":"grube","we":"krypta-ok","miejsca":[
+{"id":"krypta-okreznicy|krypta-ok|#1","n":"Gruczoł jelitowy okrężnicy","kr":"okreznica","s":33,"x":0.8,"r":4.2,"karty":[["k-d-gruczoly",33,0.8]]}]},"miedzy-kolonocytami|miedzy-komorki|":{"sw":"grube","we":"miedzy-komorki","miejsca":[
+{"id":"miedzy-kolonocytami|miedzy-komorki|#1","n":"Między kolonocytami","kr":"okreznica","s":180,"x":0,"r":4.2,"karty":[["k-d-kolonocyt",180,0]]},
+{"id":"miedzy-kolonocytami|miedzy-komorki|#2","n":"Między kolonocytami","kr":"okreznica","s":337,"x":0,"r":4.2,"karty":[["k-d-rak",337,0]]}]},"sciana-wyrostka|krypta-w|":{"sw":"wyrostek","we":"krypta-w","miejsca":[
+{"id":"sciana-wyrostka|krypta-w|#1","n":"Wyrostek od środka","kr":"wyrostek","s":49.5,"x":0,"r":4.2,"karty":[["k-rakowiak",49.5,0]]},
+{"id":"sciana-wyrostka|krypta-w|#2","n":"Wyrostek od środka","kr":"wyrostek","s":200.5,"x":0,"r":4.2,"karty":[["k-d-malt",200.5,0]]}],"zmien":{"makrofag@1760":{"dom":[142,194.9]}}}},"kraina":{"k-dokrewne-kmo":"czcze","k-d-tab-cienkie":"czcze","k-dokrewne-ln":"krete","k-ogol-surowicza":"przelyk","k-ogol-uklad-jelitowy":"czcze","k-ogol-hirschsprung":"czcze","k-rakowiak":"wyrostek"}}

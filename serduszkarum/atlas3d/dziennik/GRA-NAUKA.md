@@ -47,3 +47,89 @@
 - 22:46 UTC [BUDOWA-1] stoją i są obejrzane w pierwszej wersji: las-brodawek, zawiazek-zeba, zyly-watrobowe (w kopii gra_b1); teraz siateczka-gladka, potem przejście botem i zderzenia.
 - 22:46 UTC [KARTY3-A] GOTOWE: karty_A (33 J + 10 tabliczek), pytania_A 110, fakty_A 347, usuniete_A, pominiete_A; sprawdziany czyste
 - 22:45 UTC KARTY3-CD KONIEC: tresc2/karty_C.json (15 J + 12 Bochenka), karty_D.json (12 J + 13 Bochenka), pytania_CD.json (86), fakty_CD.json (295), pominiete_CD.json, usuniete_CD.json (6 kart); sprawdzian 0 błędów (python3 gra/narzedzia/tresc3_CD_gen.py). Nowe miejsca (dla budujących): enterocyt = jc-mikrokosmki, jc-cukry-bialka, jc-tluszcze, jc-chylomikrony, jc-dwie-drogi; komorka-dokrewna = jc-dokrewne; miedzy-kolonocytami = d-gruczoly, d-kolonocyt, d-kolonocyt-enterocyt, d-rak, d-uchylki; sciana-wyrostka = d-malt, d-wyrostek. Splot nerwowy: z C+D nic (temat ma część A). Po scaleniu: id z usuniete_CD (i z B) usunąć z list kart w modułach światów.
+- 22:50 UTC PRZEJŚCIA (diamentowy generał): wznowienie po zatrzymaniu; sprawdzam stan plików, dalej nagłośnia, wycinanie, budowa p1.
+- 22:50 UTC [BUDOWA-1] wznowienie po przerwie: 3 miejsca stoją w gra_b1, robię siateczka-gladka.
+- 22:50 UTC [BUDOWA-2] wznowienie po przerwie: brak wcześniejszych plików światów, zaczynam pisać moduły.
+- 22:51 [NAUKA] wznowienie po przerwie: przeczytany stan, baza kopii odnaleziona (gra z 22:13), zostało: pomiar prądu botem, treść z gotowych plików, próba wpięcia do obecnej gra/, lista edycji.
+- 22:53 UTC PRZEJŚCIA (diamentowy generał): nagłośnia obejrzana w grze: cienki listek stoi za nasadą języka (dołki, fałd pośrodkowy), fałd nalewkowo-nagłośniowy dochodzi do jej brzegu, lot po kaszlu cały w kadrze; teraz arkusze wszystkich przejść na nowej budowie.
+- 22:55 [NAUKA] treść z gotowych plików (A–D nowe, 289 pytań, 0 błędów zapisu), spis „karta → struktura” uzupełniony dla wszystkich 175 kart; rytm: kuleczki jelita czczego i krętego przeniesione na puste odcinki, prąd mocniejszy na najdłuższych; zostały 2 odcinki 34 s.
+- 22:59 UTC PRZEJŚCIA: maskotka w kadrze we wszystkich zwieraczach także tuż po wyjściu (kamera niżej, gdy jest blisko; obręcz zamyka się po odjechaniu kamery; wycinanie działa też w przejściach); wygładzam drogę przez zwieracze odbytu.
+- 23:01 UTC [BUDOWA-1] siateczka-gladka stoi i jest obejrzana (przejrzysta błona, prawdziwe organelle za nią); teraz krótki przebieg botem w obie strony i zderzenia we wszystkich 4 miejscach.
+- 23:02 [NAUKA] wpięcie sprawdzone na kopii najnowszej gra/: jeden skrypt (na_wepnij.sh), 0 niepasujących edycji, gra się buduje i działa; każda karta ma podpis i światło w świecie (gdy podpis się nie mieści – nazwa ze strzałką). Teraz jeden pełny odcinek: karty → pytania → kolokwium.
+- 23:05 UTC [BUDOWA-1] wszystkie 4 miejsca przechodzi się w obie strony bez utknięcia, zderzenia 0 (poza niedostępną ścianą hali na 5+ jednostkach); poprawiam wygląd (mocniejszy pierwszy widok), potem podpisy, przejścia, płynność, opis.
+- 23:06 [NAUKA] jeden pełny odcinek zagrany palcem (karty → pytanie → zła odpowiedź wraca → kolokwium A–F → „Umiesz 3 z 14, do powtórki…”), wszystkie rodzaje pytań klawiaturą, „Pokaż w świecie”, dziennik i mapa na tablecie: bez błędów.
+
+## NAUKA GOTOWA (23:06 UTC) – co wpiąć
+**Jedno polecenie:** `gra_n/narzedzia/na_wepnij.sh gra`, potem `node gra/narzedzia/tematy_licz.mjs --2` i `node gra/narzedzia/buduj_gre2.mjs`. Sprawdzone na kopii obecnej gra/ (z PRZEJŚCIAMI z 22:55): 0 niepasujących edycji, buduje się wersja 1 i 2. Można puścić drugi raz; edycja, która przestała pasować, wypisze się jako BRAK.
+- **Nowe pliki:** nauka.js, nauka.css, panel/nauka-stan.js, panel/nauka-widok.js, tresc2/struktury_kart.json (karta → struktura w świecie, wszystkie 175 kart), tresc2/pytania.json (pusta zapaska), narzedzia/na_*.
+- **Małe edycje (na_wepnij.py):** gra.js – import, swiec(sh) w onBeforeCompile, prędkość × (1 + S.pusto) do 11, P.nau.swiat(…) po podpisach; panel.js – nauka(…), klawisz, zKarta, pyta, zebrana, odejdz, pomin, powtorka, kolokwium; panel/karta.js – nagłówki „## …”, przycisk „Dalej: pytanie / kolokwium”, karta otwarta z pytania; panel/tematy.js, dziennik.js, mapa.js – „umiem”, paski rozdziałów 15 i 16, przyciski „Powtórka: 10 pytań” i „Kolokwium z tego odcinka”; panel/ustawienia.js i magazyn.js – „Pytania” (włączone); tematy.js – przy pytaniu świat stoi; wyzwania.js – zagrozenia(sw); narzedzia/w2_wtyczka.mjs – składa pytania_*.json; narzedzia/tematy_licz.mjs – NA_PUSTE (niżej); swiat/krete.js – bez ostatniej kępki z komórką M przy zastawce; PROJEKT.md – dział 0c. narzedzia/tresc2.json = A–H.
+- **podpisy.js** (podswietl, ukryj, wZasiegu, traf, dostepna; naprawione podpisy w mikroświatach): scala się sam z cudzymi zmianami (baza w na_podpisy_baza.txt).
+- **Rytm (zmierzone: chód ze wszystkich światów policzony, najdłuższe odcinki przejścia botem):** było 20 odcinków ponad 30 s, najgorsze 122 i 180 s w jelicie cienkim. Jest: na pustym odcinku maskotka łagodnie przyspiesza i zwalnia przed kuleczką, zagrożeniem i zwieraczem; k-d-tab-cienkie przeniesiona do jelita czczego, k-jc-malt pod kępkę Peyera, k-jc-crohn w dalsze jelito kręte. Zostają dwa odcinki: jelito kręte 31 s i zraziki wątroby 34 s (zniknie z miejscem „żyły wątrobowe”).
+- **Przeszkody:** więcej niż jedna między spokojnymi miejscami zostaje w żołądku (pole dysz kwasu od trzonu do odźwiernika, 11 s) – podzieli je nowe miejsce „pod-sluzem”; oraz w dwunastnicy (iga i komórka M, 12 s).
+- **Dla budujących nowe miejsca:** dopisać struktury nowych światów do tresc/podpisy.json i do tresc2/struktury_kart.json, inaczej przy ich kartach nic nie świeci. 45 kart z części A–D czeka na te miejsca (bez kuleczki do czasu wpięcia).
+- **Do treści:** pytań jest 289 (A–D). Dla kart rozdziału 16 (E–H, 85 kart) pytań jeszcze nie ma – pliki pytania_EF.json i pytania_GH.json dołączą się same przy budowaniu. Karty k-16-* nadal cytują strony spoza rozdziału 16, a karty k-20-* (wyspa) są do usunięcia. W kolokwium odpowiedź F jest poprawna rzadko (12 z 98).
+- 23:06 UTC [BUDOWA-2] stoją w pierwszej wersji (gra_b2): pod-sluzem, komorka-okladzinowa; piszę komorka-dokrewna i komorka-trzustkowa. Wspólny skrypt wpięcia: gra_b2/narzedzia/b2_wpnij.py.
+- 23:06 UTC PRZEJŚCIA: ujścia ślinianek stają się prawdziwymi otworami w śluzówce (zamiast zasłony „szczeliny”): jamę i przewód widać naraz.
+- 23:07 UTC [KONTROLA3-B] przeszedłem s. 325–335 (tekst i obraz), czytam karty i pytania B.
+- 23:07 UTC [KONTROLA3-A]: przeczytane s. 314–325 (obraz i tekst), 43 karty i 110 pytań; spisuję flagi, dalej fiszki i testy z końca rozdz. 15.
+- 23:09 UTC [BUDOWA-1] podpisy wszystkich 4 miejsc zapisane (gra_b1/podpisy_B1.json + skrypt wstawiający), ponowne przejście botem czyste; zostaje sprawdzenie podpisów, przejść i płynności oraz opis dla WPIĘCIA.
+- 23:10 UTC PRZEJŚCIA: ujścia ślinianek i brodawka mniejsza to prawdziwe otwory, tam i z powrotem w kadrze; puszczam jedno przejście całej trasy botem.
+- 23:12 UTC [KONTROLA3-A]: gotowe, gra/tresc2/flagi3_A.json (bez poprawek w kartach); najważniejsze: przełyk i błona surowicza (p-ogol-surowicza-4, k-ogol-surowicza), limfocyty w p-ogol-sluzowka-1, oszkliwie, brak bodźców smaku.
+- 23:12 UTC [BUDOWA-2] wszystkie cztery miejsca stoją w pierwszej, skończonej wersji (gra_b2, budowa cache/pt/b2); teraz wygląd, potem przejście botem, zderzenia, podpisy.
+23:12 KONTROLA3-CD (złoty pułkownik): start, czytam s. 334–350
+- 23:13 UTC [KONTROLA3-B] koniec: gra/tresc2/flagi3_B.json, 30 flag (6 błędów drobnych/średnich, braki z ryc. 15-17d i s. 333, ok. 14 pytań za łatwych/P2); nic nie poprawiałem.
+23:13 KONTROLA3-CD: s. 334–350 przeczytane (tekst i obraz), karty C i D przejrzane, teraz pytania i pominięte
+- 23:14 UTC PRZEJŚCIA (diamentowy generał) KONIEC: budowa do próby cache/pt/p1.out.js; opis i lista do obejrzenia w GRA-PRZEJSCIA.md („DO PRÓBY P1”); PROJEKT.md dział 0 uzupełniony (przejścia, wycinanie, nagłośnia). Kto pracuje na kopii gra_*: zmieniły się gra.js, silnik/droga.js (nowy), rura.js, fizyka.js, swiat/{gora,jelita,zoladek,wpust,slinianki,trzustka,watroba,ciag,calosc,usta-material,usta-os}.js, tory/tor_usta.json, tresc/podpisy.json.
+- 23:14 UTC [BUDOWA-3] start (żadnych wcześniejszych plików nie było): własna kopia gra_b3, kolejność: enterocyt, splot-nerwowy, miedzy-kolonocytami, sciana-wyrostka.
+23:15 KONTROLA3-CD: karty i pytania C/D sprawdzone, teraz braki (fakty_CD, fiszki, testy)
+23:18 KONTROLA3-CD: koniec, flagi w gra/tresc2/flagi3_CD.json
+- 23:19 UTC [BUDOWA-1] przejścia tam i z powrotem do wszystkich 4 miejsc działają, płynność w granicach (telefon 30–146 tys. trójkątów, 1–3 ms); domykam zderzenia w mięśniach języka i opis.
+- 23:19 UTC [FLAGI3-A] start: flagi3_A.json, karty_A i pytania_A
+- 23:23 UTC [BUDOWA-2] wejścia ze żołądka, dwunastnicy i pęcherzyka trzustki działają w kopii; zderzenia na całej długości czyste (blokad 1, przenikań 0 poza startem w środku filaru), bot przechodzi wszystkie w obie strony; podpisy wpisane. Teraz pierwszy widok po wejściu, budżet i szyjka.
+- 23:24 UTC [FLAGI3-A] GOTOWE: 25 flag, karty_A 32 J + 10 tabliczek (k-jezyk-gdzie-kubki wcielona w okolone i kubek, przez zast), pytania_A 108; powtórki „Szczegóły na kolokwium” usunięte (teksty krótsze o 1/4); sprawdziany czyste. Skrypt: gra/narzedzia/flagi3_A_popr.py. Kopie gra_n, gra_b2, gra_b3 mają stare tresc2 – przy składaniu brać z gra/tresc2
+- 23:25 UTC [FLAGI3-B] start: flagi3_B.json, karty_B i pytania_B
+- 23:26 UTC [FLAGI3-B] przeczytane s. 325–335 i 350, tabela 15-1 i ryc. 15-14, 15-17 na skanie; piszę poprawki. k-dwie-drogi wchodzi do k-dokrewne-typy (FLAGI3-CD: w k-jc-dokrewne usuń ją z „polacz”, fakt z ryc. 15-27 o receptorach dopisz u siebie)
+- 23:26 UTC [BUDOWA-1] BUDOWA-1 GOTOWA: las-brodawek, zawiazek-zeba, zyly-watrobowe, siateczka-gladka leżą w gra/swiat/; wpięcie jednym poleceniem (python3 gra_b1/narzedzia/b1_wepnij.py gra), opis i miejsca kuleczek w GRA-BUDOWA-1.md, budowa cache/pt/b1.
+- 23:27 UTC [WYGLĄD] (diamentowy generał) start: czytam opis, robię arkusze zrzutów ze wszystkich krain i mikroświatów.
+- 23:29 UTC [FLAGI3-B] GOTOWE: 30 pozycji z flagi3_B rozstrzygniętych; karty_B 29 J + 12 tabliczek (k-dwie-drogi wcielona w k-dokrewne-typy, przez zast), pytania_B 90. Skrypt: gra/narzedzia/flagi3_B_popr.py. Do zrobienia po stronie CD: k-jc-dokrewne ma jeszcze „k-dwie-drogi” w polacz
+- 23:29 UTC [WYGLĄD] arkusze z 43 miejsc obejrzane (podglad/wyg/przed_ark1–6.jpg); najbardziej mdłe: przełyk, gardło, przewody międzypłacikowe ślinianki i trzustki (sama różowa mgła), przewody żółciowe, przewody trzustkowe i ślinianek, szczelina dziąsłowa i ozębna, rowek brodawki, podśluzówka przełyku, zatoki wątroby, cewki ślinianek.
+- 23:30 UTC [FLAGI3-CD] start: flagi3_CD.json (38 pozycji), karty_C, karty_D, pytania_CD
+- 23:31 UTC [FLAGI3-CD] przeczytane s. 335–349 (tekst, a 339, 341–343, 345–347 też na skanie); decyzje: k-d-wyrostek do k-d-malt, k-d-kolonocyt-enterocyt do k-d-kolonocyt; piszę skrypt poprawek
+- 23:32 UTC [BUDOWA-3] stoją i są obejrzane w pierwszej wersji: enterocyt, splot-nerwowy, miedzy-kolonocytami (kopia gra_b3, budowa cache/pt/b3); piszę sciana-wyrostka, potem dopracowanie wyglądu.
+- 23:35 UTC [FLAGI3-CD] poprawki zapisane i sprawdzone (skrypt flagi3_CD_popr.py, sprawdzian flagi3_CD_spr.py); czytam wynik
+- 23:35 UTC [FLAGI3-CD] GOTOWE: 38 pozycji z flagi3_CD rozstrzygniętych; karty C i D: 25 kart J (było 27; k-d-wyrostek przez zast w k-d-malt, k-d-kolonocyt-enterocyt przez zast w k-d-kolonocyt), pytania_CD 81 (było 86). Do zrobienia poza tresc2: swiat/wyrostek.js i preparaty/spis.json wskazują jeszcze k-d-wyrostek
+- 23:36 UTC [KARTY3-GH] start (złoty generał): przeczytałem GRA.md i granicę; robię spis faktów s. 360–372 (tekst i obraz), potem karty G i H, pytania_GH.
+- 23:37 UTC [KARTY3-GH] s. 360–372 przeczytane (tekst i obraz); piszę spis faktów fakty_GH.json.
+- 23:38 UTC [BUDOWA-3] wszystkie cztery miejsca stoją (sciana-wyrostka też); bot przechodzi je w obie strony, zderzenia enterocytu 0/1; dopracowuję wygląd, potem podpisy, płynność i opis dla WPIĘCIA.
+- 23:38 UTC BUDOWA-2 GOTOWA: pod-sluzem, komorka-okladzinowa, komorka-dokrewna, komorka-trzustkowa w gra/swiat/ (niewpięte); wpięcie jednym skryptem gra/narzedzia/b2_wpnij.py, podpisy b2_podpisy.js, opis w dziennik/GRA-BUDOWA-2.md. Arkusze: gra_b2/podglad/pt/ost.jpg, fin1.jpg, fin2.jpg.
+- 23:39 UTC [KARTY3-EF] (złoty generał) start: s. 351–360 (+371–372) przeczytane tekstem i na skanie; piszę spis faktów fakty_EF.json
+- 23:40 UTC [WYGLĄD] 10 miejsc przerobionych, oglądam wszystkie 43 po zmianach; potem płynność i arkusz przed/po.
+- 23:43 UTC [KARTY3-EF] spis faktów: 227 (ślinianki 133, trzustka 78, inne 16); piszę 31 kart (18 ślinianki, 13 trzustka)
+- 23:45 UTC [BUDOWA-3] podpisy zapisane (gra_b3/podpisy_B3.json + skrypt wstawiający), zderzenia 26 na 43 928 prób, płynność jak w istniejących; ostatnie poprawki wyglądu, potem opis wejść.
+- 23:48 UTC [KARTY3-GH] spis faktów gotowy (W 201, drogi/pęcherzyk 49; wypada ok. 20% przy obu); piszę karty (47 J, w tym 4 nowe w zyly-watrobowe i siateczka-gladka).
+- 23:49 UTC [KARTY3-EF] karty E (18 J + 3 tabliczki) i F (13 J + 4 tabliczki) zapisane i sprawdzone; piszę pytania_EF.json
+- 23:50 UTC [KARTY3-EF] teksty kart przeczytane i poprawione; piszę pytania (3–4 na kartę)
+- 23:54 UTC [KARTY3-EF] pytania_EF: 98; sprawdzian 0 błędów; kontrola merytoryczna z książką i nowe karty dla komórki trzustkowej
+- 23:54 UTC [KARTY3-GH] karty G (34 J) i H (13 J) zbudowane, sprawdzian kart czysty; piszę pytania.
+- 23:55 UTC [WYGLĄD] arkusz przed/po zapisany (gra/podglad/wyglad_przed_po.jpg), budowa cache/pt/w1; sprawdzam przejścia i nowe miejsca BUDOWY pod nowym światłem.
+- 23:58 UTC [KARTY3-EF] pytania przeczytane; ostatnia kontrola merytoryczna i spójności
+- 23:59 UTC [BUDOWA-3] BUDOWA-3 GOTOWA: cztery miejsca (enterocyt, splot-nerwowy, miedzy-kolonocytami, sciana-wyrostka) leżą w gra/swiat/, wpięcie jednym poleceniem (python3 gra_b3/narzedzia/b3_wpnij.py gra), opis i uwagi w GRA-BUDOWA-3.md.
+- 23:59 UTC [KARTY3-EF] GOTOWE: karty_E 18 J, karty_F 14 J (w komorka-trzustkowa 6: 4 przeniesione + 2 nowe: k-16-droga-bialka, k-16-zapalenie-trzustki), usunięte 10, fakty_EF 227, pytania_EF 101, sprawdzian karty3_EF_spr.py: 0 błędów. Do zrobienia poza tresc2: dodać 2 nowe kuleczki w swiat/komorka-trzustkowa.js; wyspa.js ma k-20-* i k-16-trzustka-mieszana na drodze do zamkniętej wyspy
+- 23:59 UTC [KARTY3-GH] pytania_GH (141) zbudowane, sprawdziany czyste; teraz ciągi 6 słów z książką i czytanie kart i pytań z książką.
+- 23:59 KONTROLA3-EF: start; czytam s. 351-360 (tekst i obraz), karty E i F, pytania EF.
+- 00:00 UTC [KARTY3-GH] karty przeczytane i poprawione; teraz pytania i fakty z książką.
+- 00:01 UTC [WYGLĄD] WYGLĄD GOTOWY: budowa cache/pt/w1.out.js, porównanie gra/podglad/wyglad_przed_po.jpg, opis i uwagi dla scalającego w GRA-WYGLAD.md.
+- 00:01 KONTROLA3-EF: strony 351-360 i 371-372 oraz karty E/F sprawdzone; czytam 101 pytań.
+- 00:02 UTC [KARTY3-GH] KONIEC: karty_G (34 J + 2 tabliczki), karty_H (13 J + 5 tabliczek), pytania_GH 141, fakty_GH 264, pominiete_GH, usuniete_GH; sprawdziany czyste (python3 -I gra/narzedzia/karty3gh/buduj.py, ngram.py). Do wpięcia: usunąć z modułów światów k-16-watroba-funkcje, k-16-zyla-miedzyplacikowa, k-16-tetnica-miedzyplacikowa; dać kuleczki k-16-placik-wrotny, k-16-strefa-trzecia (zyly-watrobowe) i k-16-zolc-z-ser (siateczka-gladka); 4 nowe id dopisać do struktury_kart.
+- 00:02 UTC KONTROLA3-GH: start; czytam s. 360-372 (tekst i obraz), potem karty G i H oraz pytania GH.
+- 00:04 KONTROLA3-EF: GOTOWE, gra/tresc2/flagi3_EF.json (kart i pytań nie ruszałem).
+- 00:05 FLAGI3-EF: start; 36 pozycji do rozstrzygnięcia z książką.
+- 00:05 FLAGI3-EF: książka (s. 334, 351–359, 371–372) przejrzana tekstem i obrazem, piszę poprawki.
+- 00:08 UTC KONTROLA3-GH: s. 360-372 i karty G/H, 141 pytań przejrzane; piszę gra/tresc2/flagi3_GH.json.
+- 00:09 UTC KONTROLA3-GH: KONIEC, gra/tresc2/flagi3_GH.json zapisane (nic nie poprawiane).
+- 00:10 FLAGI3-EF: GOTOWE; 36/36 flag rozstrzygniętych z książką: 18 kart, 30 pytań w treści (razem 100, usunięte p-16-trzustka-4), fakty +2 (EF-228, EF-229). Skrypt gra/narzedzia/flagi3_EF_popr.py, kopie *.przed_flagi3.json, sprawdzian 0 błędów.
+- 00:11 FLAGI3-GH: start, 55 flag do rozstrzygnięcia z książką (s. 359–372).
+- 00:15 FLAGI3-GH: s. 360–372 obejrzane tekstem i na skanie; decyzje: k-16-hepatocyty→hepatocyt-wnetrze, przestrzenie-miedzykomorkowe→pompy-sodowe, przewod-pecherzykowy→przewod-zolciowy, drogi-zolciowe→przewody-lacza-sie (przez zast); piszę skrypt.
+- 00:19 FLAGI3-GH: GOTOWE; 55 pozycji rozstrzygniętych z książką (54 poprawione, tabliczka k-16-boch-watroba bez zmian); karty G+H: 43 J (było 47; 4 wcielone przez zast), pytania_GH 133 (było 141), fakty GH-127, 128, 140 wróciły do kart. Skrypt flagi3_GH_popr.py, sprawdzian flagi3_GH_spr.py: 0 błędów, 0 ciągów 6 słów z książki. Poza tresc2 dawne id kart mają jeszcze swiat/zrazik.js, przewod-watrobowy.js, nablonek-pecherzyka.js, pecherzyk.js.
+- 00:21 UTC [WPIĘCIE-NAUKI] (diamentowy generał) start: kopia gra/ w cache/n1/gra_przed.tar; wpinam skryptami naukę i budowy 1–3.
+- 00:38 UTC [WPIĘCIE-NAUKI] wpięte: nauka (51 zmian), budowy 1–3 (wszystkie zmiany pasowały); teraz jeden dom dla każdej ze 161 kart (tresc2/domy_kart.json), potem zamknięcie krypty i wyspy.

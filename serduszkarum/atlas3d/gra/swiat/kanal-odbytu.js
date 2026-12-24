@@ -6,7 +6,7 @@ export const LINIA = 13.5, grzeb = (x, th) => x - (LINIA - 2.2 * cos(faza(th)) +
 export const FINAL = { t: 'I to by było na tyle!', kr: 'Od ust do wyjścia: cały przewód za tobą.', wi: 'Kosmki pomachały, zastawki przepuściły, zwieracze były uprzejme. Dalej jest już tylko świat zewnętrzny – i kran, bo po takim spacerze myjemy łapki.' };
 export default {
   id: 'kanal', n: 'Kanał odbytu', miara: u => lerp(4.9, 4.4, gl(0, .3, u)), gest: .17, ln: 160, margines: .40, szew: 4,
-  nastroj: { uMgla: '#f0a39c', uGlow: '#fff0d8', uGest: .040, uNieboG: '#ffdcd6', uNieboD: '#a03f66', uKolKlucz: '#fff2e6', uKolLat: '#ffe0bc', uWodaK: '#e8c88a' },
+  nastroj: { uMgla: '#b85460', uGlow: '#ffdcb0', uGest: .034, uNieboG: '#ffd6ce', uNieboD: '#7c2450', uKolKlucz: '#fff2e6', uKolLat: '#ffe0bc', uWodaK: '#e8c88a' },
   swiatlo: { uMgla: '#ffdcc4', uGlow: '#ffeccf', uGest: .024, uNieboG: '#fff4e6', uNieboD: '#e8a890', uKolKlucz: '#fff6ea', uKolLat: '#ffeed8', uWodaK: '#e8c88a' },
   relief(s, th, w) { const x = s - w.s0, y = w.dl, c = cos(faza(th)), sl = gl(-1, 5, x) * gl(LINIA + 1.5, LINIA - 2.5, x), zas = exp(-(((x - LINIA + .9 - 1.4 * c * c) / .85) ** 2)); let h = sl * 2.0 * pow(.5 + .5 * c, .8) * (.92 + .08 * sin(x * 1.3 + th * 3)); // słupy
     h = max(h, 1.35 * zas * (.55 - .45 * c)); h -= .9 * gl(5, LINIA - 2, x) * gl(LINIA - .2, LINIA - 1.8, x) * pow(.5 - .5 * c, 2); // zastawki odbytowe zamykają zatoki od dołu

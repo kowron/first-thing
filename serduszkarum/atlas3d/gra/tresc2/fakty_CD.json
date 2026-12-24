@@ -666,7 +666,7 @@
   "gdzie": "tekst",
   "waga": 1,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-jc-cukry-bialka",
   "narzad": "jelito cienkie"
  },
  {
@@ -1486,7 +1486,7 @@
   "gdzie": "ryc. 15-27",
   "waga": 3,
   "poziom": "P4",
-  "karta": "inna część",
+  "karta": "k-jc-dokrewne",
   "narzad": "jelito cienkie"
  },
  {
@@ -1496,7 +1496,7 @@
   "gdzie": "ryc. 15-27",
   "waga": 3,
   "poziom": "P4",
-  "karta": "inna część",
+  "karta": "k-jc-dokrewne",
   "narzad": "jelito cienkie"
  },
  {
@@ -1506,7 +1506,7 @@
   "gdzie": "ryc. 15-27",
   "waga": 3,
   "poziom": "P4",
-  "karta": "inna część",
+  "karta": "k-jc-dokrewne",
   "narzad": "jelito cienkie"
  },
  {
@@ -1916,7 +1916,7 @@
   "gdzie": "tekst",
   "waga": 2,
   "poziom": "P4",
-  "karta": "k-d-kolonocyt-enterocyt",
+  "karta": "k-d-kolonocyt",
   "narzad": "jelito grube"
  },
  {
@@ -2026,7 +2026,7 @@
   "gdzie": "tekst",
   "waga": 1,
   "poziom": "P4",
-  "karta": "k-d-wyrostek",
+  "karta": "k-d-malt",
   "narzad": "jelito grube"
  },
  {
@@ -2036,7 +2036,7 @@
   "gdzie": "tekst",
   "waga": 2,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-d-malt",
   "narzad": "jelito grube"
  },
  {
@@ -2596,7 +2596,7 @@
   "gdzie": "ryc. 15-33",
   "waga": 3,
   "poziom": "P4",
-  "karta": "k-d-kolonocyt-enterocyt",
+  "karta": "k-d-kolonocyt",
   "narzad": "jelito grube"
  },
  {

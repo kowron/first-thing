@@ -14,6 +14,7 @@ import { menuPauzy, oknoUstawien, oknoZrodel } from './panel/ustawienia.js';
 import { oknoWstepu } from './panel/wstep.js';
 import { mysz } from './panel/mysz.js';
 import { obracanie, dotykowe } from './panel/obrot.js';
+import { nauka } from './nauka.js'; // [nauka]
 export { kartaHTML };
 
 const JAKOSC = { telefon: { jak: .7, dpr: 1.25, maska: 'telefon' }, tablet: { jak: .85, dpr: 1.5, maska: 'tablet' }, komputer: { jak: 1, dpr: 1.75, maska: 'komputer' } };
@@ -58,13 +59,13 @@ export function panel(el, o) {
   const NIE_MA = 'Tej części jeszcze nie można odwiedzić w tej wersji gry';
   const pokazTu = k => { kolejka.schowaj(); if (k.zr == 'J' && dokad(k.id)) { if (odkryte()[k.id]) kolejka.zbierz(k, { licz: stanKarty(k) }); else if (ust.podpowiedzi) dymek('Kuleczka jest tuż przed Tobą. Podejdź i ją zbierz.'); return } if (odkryj(k.id)) { licznik(); odswiezRog() } kolejka.ustaw(k) }; // na miejscu karta od razu się pokazuje
   function przenies(k) {
-    dymek('');
+    dymek(''); nau.pomin();
     if (na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); pokazTu(k); return true }
     const w = wpis(k.kraina); if (w && na.skocz) { okna.zamknijWszystkie(); na.skocz(w.s); dymek(`Jesteś w części: ${KR[k.kraina].n}`); return true }
     dymek(NIE_MA); return false;
   }
   function doKrainy(id) {
-    dymek('');
+    dymek(''); nau.pomin();
     const w = wpis(id); if (w && na.skocz && id != 'wpust') { okna.zamknijWszystkie(); na.skocz(w.s); return }
     const k = BAZA.karty.find(k => k.kraina == id); if (k && na.idz?.(gdzie(k)) === true) { okna.zamknijWszystkie(); return }
     if (w && na.skocz) { okna.zamknijWszystkie(); na.skocz(w.s); return }
@@ -75,13 +76,14 @@ export function panel(el, o) {
   let kraina = null;
   const wiecej = (k, spis = null) => { if (k) otworzKarte(okna, k, { idz: przenies, spis }) }; // okno zatrzymuje świat (okna → na.pauza)
   const stanKarty = k => { const s = stanTematu(tematKarty(k)); return s ? `${s.ile} z ${s.n}, ${s.t.n}` : '' };
-  const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, naRozwin: () => na.rozwin?.(), wiecej, foto: id => zdjecie(okna, id) });
+  const kolejka = kolejkaKart(ka, { zamrozone: () => okna.ile() > 0, szeroki: () => G.clientWidth > 700 || !dot, bedzie: () => nau?.bedzie() || '', dalej: () => nau?.dalej(), naRozwin: () => na.rozwin?.(), wiecej, foto: id => zdjecie(okna, id) });
 
   // ——— dziennik, mapa, ustawienia, pauza
+  let nau = null; // [nauka] pytania, powtórki, kolokwium z odcinka
   const licznik = () => { const n = czytaj('nowe', 0), em = dz.querySelector('em'); em.hidden = !n; em.textContent = n > 99 ? '99+' : n; dz.setAttribute('aria-label', `Dziennik miejsc (J)${n ? ', nowe: ' + n : ''}`) };
-  const otworzDziennik = () => { if (okna.znajdz('dziennik')) return; dziennik(okna, { idz: przenies, krainaTeraz: () => kraina, tematy: otworzTematy }); licznik() };
+  const otworzDziennik = () => { if (okna.znajdz('dziennik')) return; dziennik(okna, { idz: przenies, krainaTeraz: () => kraina, tematy: otworzTematy, powtorka: () => { okna.zamknijWszystkie(); if (!nau.powtorka()) dymek('Zbierz najpierw kilka kuleczek: powtórka pyta tylko o to, co już masz.') } }); licznik() };
   const M = mapa(okna, { tematy: () => otworzTematy(), skocz: doKrainy, krainaTeraz: () => kraina, dostepna });
-  const otworzTematy = () => { if (!okna.znajdz('tematy')) oknoTematow(okna, { idz: przenies, krainaTeraz: () => kraina, dziennik: okna.znajdz('dziennik') ? null : otworzDziennik }) }, TEM = ekranTematow({ G, mi, otworz: otworzTematy });
+  const otworzTematy = () => { if (!okna.znajdz('tematy')) oknoTematow(okna, { idz: przenies, krainaTeraz: () => kraina, kolokwium: t => { okna.zamknijWszystkie(); nau.kolokwium(t) }, dziennik: okna.znajdz('dziennik') ? null : otworzDziennik }) }, TEM = ekranTematow({ G, mi, otworz: otworzTematy });
   const odswiezRog = (f => () => { f(); TEM.odswiez(kraina) })(M.wRogu(ma));
   const otworzMape = () => { if (!okna.znajdz('mapa')) M.otworz() };
   function zastosuj(u, co) {
@@ -98,6 +100,7 @@ export function panel(el, o) {
   const klawisz = v => ev => {
     if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
     if (okna.ile()) { if (v) okna.klawisz(ev); return }
+    if (nau.klawisz(ev, v)) return; // [nauka] pytanie ma pierwszeństwo
     const t = ev.target; if (t.closest?.('input,textarea,select')) return;
     if (t != pl && t.closest?.('button,a,[tabindex]') && (ev.code == 'Space' || ev.key == 'Enter')) return; // guzik z fokusem działa sam
     if (KLAW[ev.code]) { K[KLAW[ev.code]] = v; os() }
@@ -108,7 +111,7 @@ export function panel(el, o) {
     else if (v && !ev.repeat && (ev.key == 'Escape' || ev.code == 'KeyP')) pauzaMenu();
     else if (v && !ev.repeat && ev.code == 'KeyJ') otworzDziennik();
     else if (v && !ev.repeat && ev.code == 'KeyM') otworzMape();
-    else if (v && !ev.repeat && ev.code == 'KeyQ' && kolejka.obecna()) kolejka.schowaj();
+    else if (v && !ev.repeat && ev.code == 'KeyQ' && kolejka.obecna()) { const kul = kolejka.spis(); kolejka.schowaj(); if (kul) nau.dalej() }
     else if (v && !ev.repeat && ev.code == 'KeyT') otworzTematy();
     else if (v && !ev.repeat && ev.code == 'KeyF' && kolejka.obecna()?.zr == 'J') wiecej(kolejka.obecna(), kolejka.spis());
     else if (v && ev.code == 'KeyZ' && kolejka.spis()) ev.shiftKey ? kolejka.naprzod() : kolejka.wstecz();
@@ -117,13 +120,13 @@ export function panel(el, o) {
   };
   const a1 = klawisz(true), a2 = klawisz(false); addEventListener('keydown', a1); addEventListener('keyup', a2); addEventListener('blur', zer);
 
-  if (!dot) my = mysz({ pl, we, ust: () => ust, okien: () => okna.ile(), pauza: () => pauzaMenu(), akcja: () => !!akc, podpowiedz: opiszKlaw });
+  if (!dot) my = mysz({ pl, we, ust: () => ust, okien: () => okna.ile() + (nau?.otwarte ? 1 : 0), pauza: () => pauzaMenu(), akcja: () => !!akc, podpowiedz: opiszKlaw });
   // ——— mysz i palce na obrazie: lewa połowa = gałka pod kciukiem, reszta = rozglądanie
   const R = 46;
   pl.addEventListener('pointerdown', ev => {
     pl.focus({ preventScroll: true }); try { pl.setPointerCapture(ev.pointerId) } catch { }
     const q = lok(ev);
-    if (ev.pointerType != 'mouse' && gal == null && q.x < G.clientWidth * .46) { gal = { id: ev.pointerId, x: q.x, y: q.y }; ga.style.left = q.x + 'px'; ga.style.bottom = G.clientHeight - q.y + 'px'; ga.classList.add('w') }
+    if (ev.pointerType != 'mouse' && gal == null && !nau.otwarte && q.x < G.clientWidth * .46) { gal = { id: ev.pointerId, x: q.x, y: q.y }; ga.style.left = q.x + 'px'; ga.style.bottom = G.clientHeight - q.y + 'px'; ga.classList.add('w') }
     else if (kam == null) kam = { id: ev.pointerId, x: q.x, y: q.y };
   });
   pl.addEventListener('pointermove', ev => {
@@ -147,13 +150,16 @@ export function panel(el, o) {
 
   // gra-niski = poziomy telefon (szerokość warunkiem, żeby pionowy z otwartą klawiaturą ekranową nie zmieniał układu)
   const Ob = obracanie({ el, G, zmiana: () => roz() }), lok = ev => Ob.punkt(ev);
+  nau = nauka({ G, okna, kolejka, we, dot, ust: () => ust, my: () => my, zer, lok, foto: id => zdjecie(okna, id), odswiez: () => { odswiezRog(); licznik() } });
   function roz() { G.classList.toggle('gra-szer', G.clientWidth > 700); G.style.setProperty('--gh', G.clientHeight + 'px'); G.classList.toggle('gra-niski', G.clientHeight < 500 && G.clientWidth > 600); if (okna.ile()) na.odrysuj?.() }
   roz();
 
   return {
-    G, pl, we, dot, tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600, get obrot() { return Ob.stopnie }, /** o ile (w połowach szerokości) przesunąć obraz, żeby otwarta karta nie zasłaniała maskotki: panel kuleczki leży z prawej, tabliczka na niskim ekranie z lewej */ get zKarta() { const C = ka.classList; return !C.contains('w') || C.contains('zw') || okna.ile() ? 0 : C.contains('cala') ? -Math.min(.6, (ka.offsetWidth + 12) / G.clientWidth) : G.classList.contains('gra-niski') ? .17 : 0 }, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
+    G, pl, we, dot, tablet: dot && Math.min(el.clientWidth || innerWidth, el.clientHeight || innerHeight) > 600, get obrot() { return Ob.stopnie }, /** o ile (w połowach szerokości) przesunąć obraz, żeby otwarta karta nie zasłaniała maskotki: panel kuleczki leży z prawej, tabliczka na niskim ekranie z lewej */ get zKarta() { const ka = nau.otwarte ? nau.el : G.querySelector(':scope>.gra-karta:not(.gra-nau)'), C = ka.classList; return !C.contains('w') || C.contains('zw') || okna.ile() ? 0 : C.contains('cala') ? -Math.min(.6, (ka.offsetWidth + 12) / G.clientWidth) : G.classList.contains('gra-niski') ? .17 : 0 }, roz, dymek, dane(d) { ustawDane(d); odswiezRog() },
     get ust() { return ust }, get jakosc() { return JAKOSC[ust.jakosc] || null },
+    /** [nauka] otwarte pytanie: świat stoi */ get pyta() { return nau.otwarte }, nau,
     gotowe() {
+      nau.start();
       st.classList.add('z'); setTimeout(() => st.remove(), 900); licznik(); odswiezRog();
       const podpowiedz = () => { if (!dot || !ust.podpowiedzi) return; wsk.classList.add('w'); const z = () => setTimeout(() => wsk.classList.remove('w'), 1200); pl.addEventListener('pointerdown', z, { once: true }); setTimeout(z, 9000) };
       // wstęp tylko przy pierwszym wejściu; zautomatyzowane przeglądarki (testy) pomijają go, chyba że adres ma ?wstep
@@ -164,11 +170,11 @@ export function panel(el, o) {
     karta(k) { if (k?.id && odkryj(k.id)) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.ustaw(k) },
     zwin() { }, // czas karty liczy sam panel
     /** kuleczka zebrana w spokojnym miejscu: jej karta pokazuje się od razu i zostaje, aż gracz ją zamknie, odejdzie albo zbierze następną; do poprzednich wraca strzałka. Zwraca temat, jeśli właśnie został zaliczony */
-    zbierz(k) { const nowa = odkryj(k.id); if (nowa) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.zbierz(k, { nowa, licz: stanKarty(k) }); return nowa ? TEM.zebrana(k) : null },
+    zbierz(k) { const nowa = odkryj(k.id); if (nowa) { licznik(); odswiezRog(); dz.classList.remove('nowe'); void dz.offsetWidth; dz.classList.add('nowe') } kolejka.zbierz(k, { nowa, licz: stanKarty(k) }); if (nowa) nau.zebrana(k); if (nowa) kolejka.odswiez(); return nowa ? TEM.zebrana(k) : null },
     /** kraina, z której się zeszło w głąb ściany (nazwa mikroświata jej nie mówi) */
     gdzie(kr) { if (KR[kr] && kr != kraina) { kraina = kr; odswiezRog() } },
     /** maskotka odeszła ze spokojnego miejsca */
-    odejdz() { kolejka.odejdz() },
+    odejdz() { kolejka.odejdz(); nau.dalej() },
     /** id karty otwartej na ekranie (zagrożenia i fale wtedy stoją) */
     get czytana() { return ka.classList.contains('w') && !ka.classList.contains('zw') ? kolejka.obecna()?.id : null },
     otworz: wiecej, zamknij: () => okna.zamknij(),
@@ -185,6 +191,6 @@ export function panel(el, o) {
       const z = b('gra-glowny', 'Zostaję tu', () => okna.zamknij(w)); b('', 'Przejrzyj dziennik', () => { okna.zamknij(w); otworzDziennik() }); if (od) b('', 'Od początku', () => { okna.zamknij(w); od() });
       const w = okna.otworz({ el: el_, nazwa: 'koniec', fokus: z });
     },
-    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); clearTimeout(dymCzas); my?.zniszcz(); TEM.zniszcz(); Ob.zniszcz(); kolejka.zniszcz(); G.remove() }
+    zniszcz() { removeEventListener('keydown', a1); removeEventListener('keyup', a2); removeEventListener('blur', zer); clearTimeout(dymCzas); my?.zniszcz(); TEM.zniszcz(); Ob.zniszcz(); kolejka.zniszcz(); nau.zniszcz(); G.remove() }
   };
 }

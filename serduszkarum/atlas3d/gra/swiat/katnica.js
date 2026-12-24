@@ -3,7 +3,7 @@ import { szum, cl, gl, lerp, TAU } from '../silnik/rura.js'; import { barwa } fr
 const { exp, hypot, cos, abs } = Math, WY = barwa('#ffc3b4'), CI = barwa('#a23a54');
 export default {
   id: 'katnica', n: 'Jelito ślepe', miara: u => 5.6, gest: (a, b, w) => a < w.zastawka.s + 13 && b > w.zastawka.s - 13 ? .115 : .22, ln: 184, margines: .42, szew: 1.5,
-  nastroj: { uMgla: '#f5b8a4', uGlow: '#ffe4c8', uGest: .028, uNieboG: '#ffe2d6', uNieboD: '#b04e64', uKolKlucz: '#fff5e6', uKolLat: '#ffe0b8', uWodaK: '#e8c88a' },
+  nastroj: { uMgla: '#c4685e', uGlow: '#ffd2a2', uGest: .025, uNieboG: '#ffdccf', uNieboD: '#8c2c4c', uKolKlucz: '#fff5e6', uKolLat: '#ffe0b8', uWodaK: '#e8c88a' },
   relief(s, th, w) { let h = reliefGrube(s, th, w, 6.4, 3.4); const y = w.wyrostek; if (y) { const d = hypot(s - y.s, kr(th, y.th) * w.r); h = h * gl(4, 11, d) + 1.7 * exp(-(((d - 3.9) / 1.2) ** 2)) * (1 + .22 * cos(kr(th, y.th) * w.r > 0 ? 1 : -1)) - 1.2 * gl(3.0, 1.6, d) } return wargi(s, th, w, h) },
   barwa(s, th, i, k, m, w) { barwaGrube(s, th, i, k, m, w); const y = w.wyrostek; if (y) { const d = hypot(s - y.s, kr(th, y.th) * w.r); mieszaj(k, k, WY, gl(6.5, 4, d) * .6); mieszaj(k, k, CI, gl(3.4, 2.1, d) * .7); m[3] *= gl(4, 8, d) } barwaWarg(s, th, k, m, w) },
   material: o => zWargami(materialGrube(o)), rozsiew: [ujscia(13, (s, th, w) => { const y = w.wyrostek, d = y ? hypot(s - y.s, kr(th, y.th) * w.r) : 9, z = w.zastawka, e = hypot((s - z.s), kr(th, z.th) * w.r * .6); return gl(3, 5, d) * gl(4, 8, e) })],

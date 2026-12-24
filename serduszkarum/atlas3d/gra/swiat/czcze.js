@@ -29,7 +29,7 @@ const czcze = {
   barwa(s, th, i, k, m, w) { scianaJelita(s, th, i, k, m, w); const c = chora(s, th, w); if (c < 1) { const t = cl((1 - c) * 1.25); mieszaj(k, k, [.98, .60, .50], t * .7); m[3] = t * .75 } const p = 1 - polana(s, th, w); m[3] = max(m[3], p * .55) },
   material: materialJelita, rozsiew: [kosmki(null, chora), krypty((s, th, w) => 1)],
   karty: [{ karta: 'k-boch-jc-czcze', mm: 13, th: -.42 }, { karta: 'k-jc-powierzchnia', mm: 34, th: .42 }, { karta: 'k-jc-enterocyt', mm: 58, th: -.42 }, { karta: 'k-jc-tluszcze', mm: 116, th: .38 }, { karta: 'k-jc-cukry-bialka', mm: 142, th: -.42 }, { karta: 'k-dokrewne-kmo', mm: 214, th: -.42 }, { karta: 'k-jc-celiakia', u: CEL.u - .004, th: .62 }, { karta: 'k-d-antybiotyk', u: CEL.u + .035, th: -.45 }],
-  wejscia: [{ id: 'kosmek', n: 'szczyt kosmka', mm: 84, th: -.40, cel: 'kosmek-wnetrze', przycisk: 'Wejdź do środka kosmka', wys: 1.18, zasieg: 2.9 }, { id: 'krypta', n: 'krypta jelitowa', mm: 176, th: .30, cel: 'krypta-jelitowa', przycisk: 'Zejdź do krypty', zasieg: 2.9 }],
+  wejscia: [{ id: 'kosmek', n: 'szczyt kosmka', mm: 84, th: -.40, cel: 'kosmek-wnetrze', przycisk: 'Wejdź do środka kosmka', wys: 1.18, zasieg: 2.9 }, { id: 'krypta', n: 'krypta jelitowa', mm: 176, th: .30, cel: 'krypta-jelitowa', przycisk: 'Zejdź do krypty', zasieg: 2.9 }, { id: 'enterocyt', n: 'rąbek szczoteczkowy enterocytu', mm: 130, th: .36, cel: 'enterocyt', przycisk: 'Wciśnij się między mikrokosmki', zasieg: 2.9 }],
   przystanki: [.005, .06, .20, .39],
   // bezpieczne miejsca (dla wyzwania.js) i zagrożenia wynikające z budowy
   zapis: [{ mm: 10, th: 0 }, { mm: 78, th: -.2 }, { mm: 170, th: 0 }, { u: .39, th: 0 }], groza: [{ typ: 'iga', mm: 260, th: 0, r: 6 }, { typ: 'iga', mm: 560, th: .2, r: 6 }],

@@ -1,6 +1,6 @@
 // Kanalik żółciowy (1 jednostka = 0,1 µm): wąska szczelina między dwoma hepatocytami, bez własnej ściany. Na podłodze i sklepieniu biegną szwy obwódek zamykających, z boków sterczą krótkie mikrokosmki, a pompy błonowe wydzielają zielonozłotą żółć. Niżej kanalik otwiera się do kanalika Heringa: pojawiają się pierwsze cholangiocyty.
 import * as THREE from 'three'; import { V, barwa, materialSciany, GLSL_KRATA, kafle, kule, cl, gl, lerp, TAU, ziarno, szum, mieszaj, kr, niesione, materialZolci, ileKom, komN, MIARA, OBW } from './watroba-tkanka.js'; import { materialPalcow, LOD_KOSMKOW, LOD_KOSMKOW_TEL } from './jelito-tkanka.js'; import { C as CZ } from './przewod-zolciowy.js'; const { sin, cos, min, max, abs, exp, sqrt, PI, pow, hypot, floor, log2 } = Math;
-export const LK = 170, LH = 380; const C = { a: barwa('#e48a64'), b: barwa('#d97868'), cien: barwa('#8a4438'), zi: barwa('#cfd05a') }, N1 = { uMgla: '#cfb25e', uGlow: '#b8a868', uGest: .042, uNieboG: '#f4dcb8', uNieboD: '#6e3c34', uKolKlucz: '#fff2dc', uKolLat: '#ffe2b4', uWodaK: '#c8c03a' };
+export const LK = 170, LH = 380; const C = { a: barwa('#d8704e'), b: barwa('#c65a5e'), cien: barwa('#6c2834'), zi: barwa('#b0a838') }, N1 = { uMgla: '#7e6c28', uGlow: '#f0cc70', uGest: .035, uNieboG: '#f0cea6', uNieboD: '#4e2432', uKolKlucz: '#fff2dc', uKolLat: '#ffe2b4', uWodaK: '#c8c03a' };
 export const kanalik = {
   id: 'kanalik-zolciowy', n: 'Kanalik żółciowy', miara: () => MIARA, gest: .30, ln: 88, margines: .45, szew: 6, nastroj: N1,
   relief(s, th, w) { const sz = max(exp(-((kr(th) / .13) ** 2)), exp(-((kr(th, PI) / .13) ** 2))), k = w.k; return -k * .30 * sz * gl(1, 0, w.u * 0) + k * (.42 * szum(s / (k * 7), th * 4 / TAU, 4) + .16 * szum(s / (k * 2.4), th * 11 / TAU, 11)) },
@@ -12,14 +12,14 @@ export const kanalik = {
  // pompy w błonie: jasne punkty, z których wydziela się żółć
  float po=smoothstep(.24,.14,length(k.xy))*step(.45,k.w)*(1.-pas)*bl; float im=pow(.5+.5*sin(uCzas*2.1+k.w*50.),4.); alb=mix(alb,mix(vec3(.62,.36,.60),vec3(.94,.92,.36),im),po*.85); swW+=po*im*.55; ao*=1.-.2*po;
  // żółć: zielonozłota, płynie ku przestrzeni wrotnej
- float nur=texture2D(tRozne,vec2(vUv.x*.060-uCzas*.10,vUv.y*.10)).r, rz=smoothstep(.75,.35,abs(vTh)-.5*(nur-.5)); alb=mix(alb,vec3(.84,.74,.20)*(.6+.6*nur),rz*.42); swW+=rz*.05*nur; mokro=1.25; prze=.95;`, po: 'c+=alb*swW*1.6;' }),
+ float nur=texture2D(tRozne,vec2(vUv.x*.060-uCzas*.10,vUv.y*.10)).r, rz=smoothstep(.75,.35,abs(vTh)-.5*(nur-.5)); alb=mix(alb,mix(vec3(.30,.30,.03),vec3(.78,.56,.08),smoothstep(.3,.7,nur)),rz*.46); swW+=rz*.05*nur; mokro=1.25; prze=.95;`, po: 'c+=alb*swW*1.6;' }),
   rozsiew: [{ typ: 'mikrokosmek-zolciowy', gestosc: 9, lod: LOD_KOSMKOW, lodTel: LOD_KOSMKOW_TEL, filtr: (s, th, w) => { const a = abs(kr(th)); return gl(.62, .9, a) * gl(PI - .16, PI - .30, a) * gl(3, 10, s) * gl(LK + 4, LK - 10, s) }, postac: (s, th, w, rn) => ({ h: lerp(.46, .92, rn()) * lerp(.7, 1, gl(.6, 1.4, abs(kr(th)))), w: lerp(.30, .40, rn()), k: .1 }), material: o => materialPalcow({ ...o, dol: '#a4583e', gora: '#f0c07a', dol2: '#a4583e', gora2: '#ecd07c', s: [0, 160] }) }],
   karty: [{ karta: 'k-16-kanalik-zolciowy', s: 18, th: -.55 }, { karta: 'k-16-obwodki-zamykajace', s: 48, th: .5 }, { karta: 'k-16-sklad-zolci', s: 78, th: -.55 }, { karta: 'k-16-bilirubina', s: 108, th: .55 }, { karta: 'k-16-prad-zolci', s: 138, th: -.5 }], wejscia: [], zapis: [{ s: 14, th: 0, n: 'w kanaliku żółciowym' }], groza: [],
   dodatki({ ru, g, telefon }) { const m = niesione(ru, telefon ? 20 : 34, { t: ['zolc', 'zolc', 'tluszcz'], r: .30, v: 3.4, q: [.05, .72], zas: 24, kreci: .5, mat: { po: 'c+=a*.22;' } }); g.add(m); return { rysuj(e, s) { m.rusz(e.S.t, s, ru.skala(s)) } } },
 };
 /** przejście w kanalik Heringa: hepatocyty ustępują cholangiocytom, światło szybko rośnie */
 export const hering = {
-  id: 'kanalik-heringa', n: 'Kanalik żółcionośny Heringa', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 9, nastroj: { uMgla: '#dfa868', uGlow: '#d0a878', uGest: .051, uNieboG: '#ffeccc', uNieboD: '#84403e', uKolKlucz: '#fff6dc', uKolLat: '#ffe8ae', uWodaK: '#d8b83a' },
+  id: 'kanalik-heringa', n: 'Kanalik żółcionośny Heringa', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 9, nastroj: { uMgla: '#a06836', uGlow: '#ffcc80', uGest: .036, uNieboG: '#ffe0c0', uNieboD: '#642434', uKolKlucz: '#fff6dc', uKolLat: '#ffe8ae', uWodaK: '#d8b83a' },
   relief(s, th, w) { const su = w.rura.miarka(s); return (w.r * .17 * komN(su, th, 10) - w.r * .03) * gl(20, 70, w.s1 - s) }, barwa(s, th, i, k, m, w) { mieszaj(k, CZ.bok, CZ.gora, cl(.5 - i.zag)); m[0] = ileKom(w.r, .1); m[2] = .7; m[3] = .6 * gl(2.2, .2, abs(kr(th))) }, material: o => materialZolci(o),
   karty: [{ karta: 'k-16-hering', u: .45, th: .75 }], wejscia: [], zapis: [], groza: [],
 };

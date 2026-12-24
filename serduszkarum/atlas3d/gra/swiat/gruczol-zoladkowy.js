@@ -56,5 +56,5 @@ export default {
   },
   barwa(s, th, i, k, m) { const g = cl(1 - i.zag * .5, .6, 1); k[0] = k[1] = k[2] = g; m[2] = .8; m[1] = cl(m[1] * lerp(.7, 1, gl(0, 5, s)), 0, 1) },
   karty: [{ karta: 'k-proba-dolek', s: 8, th: -.8 }, { karta: 'k-proba-okladzinowe', s: 27, th: .8 }, { karta: 'k-proba-glowne', s: 47, th: -.8 }],
-  wejscia: [{ id: 'w-glab', n: 'w głąb ściany', s: 53, th: .95, cel: 'sciana', przycisk: 'Przeciśnij się w głąb ściany' }],
+  wejscia: [{ id: 'w-glab', n: 'w głąb ściany', s: 53, th: .95, cel: 'sciana', przycisk: 'Przeciśnij się w głąb ściany' }, { id: 'do-okladzinowej', n: 'kanalik komórki okładzinowej', s: 31.1, th: -1.06, cel: 'komorka-okladzinowa', przycisk: 'Wejdź do kanalika komórki okładzinowej', zasieg: 2.6 }],
 };

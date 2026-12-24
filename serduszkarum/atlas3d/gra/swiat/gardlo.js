@@ -2,7 +2,7 @@
 import { cl, gl, lerp } from '../silnik/rura.js'; import { RUCH } from './usta-material.js';
 export default {
   id: 'gardlo', n: 'Gardło', margines: .36,
-  nastroj: { uMgla: '#e58e84', uGlow: '#ffc9a0', uGest: .034, uNieboG: '#ffcdc0', uNieboD: '#96344a', uKolKlucz: '#ffeedc', uKolLat: '#ffd6a8', uWodaK: '#ffe6dc' },
+  nastroj: { uMgla: '#ad4048', uGlow: '#ffbc88', uGest: .029, uNieboG: '#ffcfc2', uNieboD: '#761c3a', uKolKlucz: '#ffeedc', uKolLat: '#ffd6a8', uWodaK: '#ffe6dc' },
   // ułamki okresu [s]: kiedy podniebienie i nagłośnia ruszają, kiedy stoi otwarty zwieracz górny
   ruch: { okres: 10, podn: [.40, .47, .74, .84], nagl: [.46, .53, .72, .81], fala: [.50, .74], zwieracz: [.56, .62, .76, .82] },
   stan(t) { const R = this.ruch, p = (t % R.okres) / R.okres, o = a => gl(a[0], a[1], p) * gl(a[3], a[2], p); return { p, podn: o(R.podn), nagl: o(R.nagl), fala: cl((p - R.fala[0]) / (R.fala[1] - R.fala[0])), otw: o(R.zwieracz) } },

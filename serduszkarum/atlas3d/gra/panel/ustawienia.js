@@ -33,6 +33,7 @@ export function oknoUstawien(okna, { zmiana, wstep, restart }) {
   przelacznik('spokoj', 'Mniej ruchu', 'spokojniejsza kamera i bez animacji okien');
   wybor('Wielkość liter', '', [[1, 'A'], [1.15, 'A+'], [1.3, 'A++']], u.litery, v => { u.litery = v; zapis('litery') });
   wybor('Nazwy', 'przy każdym opisie', [['la', 'łacińskie'], ['en', 'angielskie']], jezyk(), v => { jezyk(v); zmiana(u, 'jezyk') });
+  przelacznik('pytania', 'Pytania', 'po kilku kuleczkach krótkie pytanie, na końcu odcinka kolokwium; zawsze można pominąć');
   przelacznik('podpisy', 'Podpisy struktur', 'nazwy przy tym, co widać dookoła; stuknij nazwę, a przeczytasz zdanie');
   przelacznik('podpowiedzi', 'Podpowiedzi sterowania', 'klawisze na dole ekranu i znaki kciuków');
   const jeszcze = guzik('gra-druk gra-jeszcze', 'Pokaż wstęp jeszcze raz'); jeszcze.addEventListener('click', wstep); c.append(jeszcze);

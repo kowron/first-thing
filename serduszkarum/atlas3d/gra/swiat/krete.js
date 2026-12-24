@@ -14,6 +14,6 @@ export default {
   material: materialJelita, rozsiew: [kosmki((s, th, w) => max(bez(s, th, w), gl(9, 4, w.s1 - s))), krypty((s, th, w) => 1 - gl(.3, .6, bez(s, th, w)))],
   karty: [{ karta: 'k-boch-jc-krete', u: .018, th: -.42 }, { karta: 'k-jc-malt', u: POLA[0].u - .006, th: -.42 }, { karta: 'k-jc-crohn', u: .515, th: -.42 }, { karta: 'k-dokrewne-ln', u: .735, th: .42 }, { karta: 'k-d-tab-cienkie', u: .925, th: -.42 }, { karta: 'k-boch-jc-ujscie', u: .984, th: .42 }],
   wejscia: w => { const p = POLA[0], k = p.K[0], s = lerp(w.s0, w.s1, p.u) + k.x; return [{ id: 'grudka', n: 'komórka M nad grudką chłonną', s, th: p.th + k.y / w.rura.promien(s), cel: 'grudka-chlonna', przycisk: 'Wskocz w komórkę M', zasieg: 2.9, rozstep: .2 }] },
-  zapis: [{ u: .006, th: 0 }, { u: .062, th: -.3 }, { u: .29, th: 0 }, { u: .51, th: 0 }, { u: .725, th: 0 }, { u: .978, th: 0 }], groza: POLA.slice(1).map(p => ({ typ: 'komorka-m', u: p.u, th: p.th, r: 1.4 })).concat([{ typ: 'zwieracz', u: .998, th: 0, nazwa: 'zastawka krętniczo-kątnicza' }]),
+  zapis: [{ u: .006, th: 0 }, { u: .062, th: -.3 }, { u: .29, th: 0 }, { u: .51, th: 0 }, { u: .725, th: 0 }, { u: .978, th: 0 }], groza: POLA.slice(1, -1) /* [nauka] bez ostatniej: zaraz za nią jest zastawka */.map(p => ({ typ: 'komorka-m', u: p.u, th: p.th, r: 1.4 })).concat([{ typ: 'zwieracz', u: .998, th: 0, nazwa: 'zastawka krętniczo-kątnicza' }]),
   przystanki: [.006, .062, .29, .51, .725, .915, .978],
 };

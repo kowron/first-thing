@@ -1,0 +1,2801 @@
+[
+ {
+  "id": "p-B-przelyk-gruczoly-1",
+  "karta": "k-przelyk-gruczoly",
+  "typ": "kolokwium",
+  "p": "Które zdanie o gruczołach przełyku jest prawdziwe?",
+  "odp": [
+   "Gruczoły przełykowe leżą w błonie podśluzowej i wydzielają śluz.",
+   "Gruczoły przełykowe wpustowe leżą w błonie mięśniowej przy żołądku.",
+   "Gruczoły przełykowe wpustowe wydzielają kwas solny.",
+   "Śluz gruczołów przełykowych trawi białka w świetle przełyku."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda, to właśnie ich miejsce i produkt.",
+   "Leżą w błonie śluzowej, nie mięśniowej.",
+   "Wydzielają śluz.",
+   "Śluz zwilża i chroni błonę śluzową."
+  ],
+  "str": "325–327, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B017",
+   "J15-B018",
+   "J15-B019",
+   "J15-B020"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-gruczoly-2",
+  "karta": "k-przelyk-gruczoly",
+  "typ": "ocen",
+  "p": "Oceń zdania o zewnętrznej warstwie przełyku.",
+  "odp": [
+   "Błonę surowiczą ma tylko odcinek leżący w jamie otrzewnej.",
+   "Przeważająca część przełyku jest okryta przydanką.",
+   "Przydanka jest pokryta mezotelium.",
+   "Przydanka wtapia się w sąsiednie tkanki śródpiersia."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Tylko ten dolny kawałek ma surowiczą.",
+   "Większość otacza luźna tkanka łączna.",
+   "Mezotelium pokrywa błonę surowiczą.",
+   "Nie ma ostrej granicy z otoczeniem."
+  ],
+  "str": "325–327, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B034",
+   "J15-B036",
+   "J15-B257"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-gruczoly-3",
+  "karta": "k-przelyk-gruczoly",
+  "typ": "roznica",
+  "p": "Przypisz cechy do gruczołów przełyku.",
+  "odp": [
+   "Leżą w błonie podśluzowej.",
+   "Tworzą duże skupiska blisko żołądka.",
+   "Wydzielają śluz.",
+   "Należą do błony śluzowej."
+  ],
+  "z": [
+   "przełykowe",
+   "przełykowe wpustowe"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1
+  ],
+  "dlaczego": [
+   "To przełykowe.",
+   "To wpustowe.",
+   "Oba rodzaje dają śluz.",
+   "Wpustowe leżą w śluzówce."
+  ],
+  "str": "325–327, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B017",
+   "J15-B019",
+   "J15-B020"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-gruczoly-4",
+  "karta": "k-przelyk-gruczoly",
+  "typ": "wyjatek",
+  "p": "Które zdanie o ścianie przełyku nie jest prawdziwe?",
+  "odp": [
+   "Cały przełyk jest okryty błoną surowiczą.",
+   "Cztery główne warstwy ściany są wyraźnie wykształcone.",
+   "Większość narządu okrywa przydanka.",
+   "Błonę surowiczą pokrywa mezotelium."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Surowiczą ma tylko odcinek w jamie otrzewnej.",
+   "To prawda.",
+   "To prawda.",
+   "To prawda."
+  ],
+  "str": "325–327, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B015",
+   "J15-B036",
+   "J15-B257"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-polykanie-1",
+  "karta": "k-przelyk-polykanie",
+  "typ": "kolokwium",
+  "p": "Jak zbudowana jest błona mięśniowa przełyku?",
+  "odp": [
+   "Górna jedna trzecia ma wyłącznie mięśnie gładkie.",
+   "Środkowa część ma tylko włókna szkieletowe.",
+   "Dolna jedna trzecia ma wyłącznie włókna szkieletowe.",
+   "Górna jedna trzecia ma głównie mięśnie szkieletowe i trochę gładkich."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Na górze są wyłącznie włókna szkieletowe.",
+   "W środku są oba rodzaje.",
+   "Na dole są wyłącznie mięśnie gładkie.",
+   "Górna ma wyłącznie szkieletowe."
+  ],
+  "str": "325–327, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B030",
+   "J15-B032",
+   "J15-B033"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-polykanie-2",
+  "karta": "k-przelyk-polykanie",
+  "typ": "kolejnosc",
+  "p": "Ułóż od góry do dołu błonę mięśniową przełyku.",
+  "odp": [
+   "Wyłącznie włókna szkieletowe.",
+   "Włókna szkieletowe razem z gładkimi.",
+   "Wyłącznie mięśnie gładkie."
+  ],
+  "ok": [
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "To górna jedna trzecia.",
+   "To odcinek środkowy.",
+   "To dolna jedna trzecia."
+  ],
+  "str": "325–327, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B030",
+   "J15-B032",
+   "J15-B033"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-polykanie-3",
+  "karta": "k-przelyk-polykanie",
+  "typ": "ocen",
+  "p": "Oceń zdania o połykaniu.",
+  "odp": [
+   "Końcową fazę prowadzi perystaltyka pod kontrolą autonomiczną.",
+   "Ostatnią fazę połykania prowadzą ruchy zależne od woli.",
+   "Włókna górnego odcinka przypominają te w języku.",
+   "W części środkowej są włókna prążkowane i gładkie."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Ten etap nie zależy od woli.",
+   "Kończy je ruch niezależny od woli.",
+   "To mięśnie szkieletowe.",
+   "Oba rodzaje leżą tam razem."
+  ],
+  "str": "325–327, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B029",
+   "J15-B030",
+   "J15-B031",
+   "J15-B032"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-refluks-1",
+  "karta": "k-przelyk-refluks",
+  "typ": "kolejnosc",
+  "p": "Ułóż kolejne etapy przy niewydolnym dolnym zwieraczu.",
+  "odp": [
+   "Treść żołądkowa cofa się do przełyku.",
+   "Przewlekła zgaga i nadżerki błony śluzowej.",
+   "Metaplazja nabłonka płaskiego przy braku leczenia.",
+   "Przełyk Barretta."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Zwieracz się nie domyka.",
+   "To obraz choroby refluksowej.",
+   "Zmienia się typ nabłonka.",
+   "Tak nazywa się stan po przemianie."
+  ],
+  "str": "325",
+  "trud": 1,
+  "fakty": [
+   "J15-B023",
+   "J15-B024",
+   "J15-B026",
+   "J15-B027"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-refluks-2",
+  "karta": "k-przelyk-refluks",
+  "typ": "kolokwium",
+  "p": "Które zdanie o refluksie jest prawdziwe?",
+  "odp": [
+   "Śluz przełyku w pełni chroni przed kwasem żołądkowym.",
+   "Przełyk Barretta to przemiana mięśni gładkich przełyku.",
+   "Metaplazja powstaje tylko w leczonym GERD.",
+   "Zarzucanie kwaśnej treści może powodować refluksowe zapalenie przełyku."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Ochrona jest słaba, nie pełna.",
+   "Dotyczy nabłonka błony śluzowej.",
+   "Grozi przy braku leczenia.",
+   "Prawda, może też dawać zgagę."
+  ],
+  "str": "325",
+  "trud": 2,
+  "fakty": [
+   "J15-B021",
+   "J15-B022",
+   "J15-B026",
+   "J15-B027"
+  ]
+ },
+ {
+  "id": "p-B-przelyk-refluks-3",
+  "karta": "k-przelyk-refluks",
+  "typ": "ocen",
+  "p": "Oceń zdania o GERD.",
+  "odp": [
+   "Niewydolny dolny zwieracz może powodować przewlekłą zgagę.",
+   "Niewydolny górny zwieracz może powodować przewlekłą zgagę.",
+   "GERD to skrót choroby refluksowej przełyku.",
+   "W GERD mogą powstać nadżerki błony śluzowej."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "To typowy początek choroby.",
+   "Chodzi o zwieracz dolny.",
+   "Tak brzmi nazwa.",
+   "To ubytki od kwasu."
+  ],
+  "str": "325",
+  "trud": 2,
+  "fakty": [
+   "J15-B023",
+   "J15-B024",
+   "J15-B025"
+  ]
+ },
+ {
+  "id": "p-B-wpust-granica-1",
+  "karta": "k-wpust-granica",
+  "typ": "kolokwium",
+  "p": "Co dzieje się na granicy przełyku i żołądka?",
+  "odp": [
+   "Nabłonek walcowaty przechodzi w płaski wielowarstwowy w kierunku żołądka.",
+   "Oba nabłonki przenikają się w długiej strefie pośredniej.",
+   "Nabłonek płaski wielowarstwowy zmienia się nagle w jednowarstwowy walcowaty.",
+   "Zmienia się tylko mięśniówka, błona śluzowa pozostaje taka sama."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Kierunek jest odwrotny.",
+   "Zmiana jest nagła.",
+   "Prawda, to ostra granica.",
+   "Przebudowuje się cała śluzówka."
+  ],
+  "str": "326–328, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B101",
+   "J15-B258"
+  ]
+ },
+ {
+  "id": "p-B-wpust-granica-2",
+  "karta": "k-wpust-granica",
+  "typ": "ocen",
+  "p": "Oceń zdania o okolicy wpustu.",
+  "odp": [
+   "Wpust to wąska strefa przejściowa między przełykiem a żołądkiem.",
+   "Po stronie żołądka nabłonek tworzy rozgałęzione gruczoły cewkowe.",
+   "Cała błona śluzowa wyraźnie zmienia się na tej granicy.",
+   "Po stronie przełyku przed granicą leży nabłonek walcowaty."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "To pierwsza część żołądka.",
+   "Wpukla się w blaszkę właściwą.",
+   "Zmienia się nie tylko nabłonek.",
+   "Tam jest płaski wielowarstwowy."
+  ],
+  "str": "326–328, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B072",
+   "J15-B258",
+   "J15-B053"
+  ]
+ },
+ {
+  "id": "p-B-wpust-granica-3",
+  "karta": "k-wpust-granica",
+  "typ": "roznica",
+  "p": "Po której stronie granicy przełyk–żołądek to występuje?",
+  "odp": [
+   "Nabłonek wielowarstwowy płaski.",
+   "Nabłonek jednowarstwowy walcowaty.",
+   "Wpuklenia w liczne rozgałęzione cewki.",
+   "Blisko granicy leżą gruczoły wydzielające śluz."
+  ],
+  "z": [
+   "przełyk",
+   "żołądek"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Kończy się na granicy.",
+   "Zaczyna się za granicą.",
+   "Tworzą je komórki walcowate.",
+   "Śluzowe gruczoły są po obu stronach."
+  ],
+  "str": "326–328, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B101",
+   "J15-B258"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-wpustowe-1",
+  "karta": "k-gruczoly-wpustowe",
+  "typ": "kolokwium",
+  "p": "Które zdanie o gruczołach wpustowych i odźwiernikowych jest prawdziwe?",
+  "odp": [
+   "Zawierają liczne komórki okładzinowe.",
+   "Zawierają liczne komórki główne.",
+   "Mają krótki dołek i nierozgałęzioną część wydzielniczą.",
+   "Składają się głównie z komórek okładzinowych."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Nie mają komórek okładzinowych.",
+   "Nie mają komórek głównych.",
+   "Dołek jest długi, cewka rozgałęziona.",
+   "Prawie same komórki śluzowe."
+  ],
+  "str": "326, 334, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B226",
+   "J15-B227",
+   "J15-B228",
+   "J15-B256"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-wpustowe-2",
+  "karta": "k-gruczoly-wpustowe",
+  "typ": "wyjatek",
+  "p": "Która cecha nie pasuje do gruczołów wpustowych?",
+  "odp": [
+   "Obfite wydzielanie śluzu.",
+   "Podobieństwo do gruczołów odźwiernikowych.",
+   "Spiralnie zwinięta część wydzielnicza.",
+   "Komórki główne w cewkach."
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To ich główny produkt.",
+   "Mają zbliżoną histologię.",
+   "Cewki są skręcone.",
+   "Komórek głównych tu nie ma."
+  ],
+  "str": "326, 334, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B056",
+   "J15-B057",
+   "J15-B227",
+   "J15-B228"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-wpustowe-3",
+  "karta": "k-gruczoly-wpustowe",
+  "typ": "roznica",
+  "p": "Przypisz cechy do gruczołów żołądka.",
+  "odp": [
+   "Produkują przede wszystkim śluz.",
+   "Uwalniają kwaśny sok.",
+   "Nie mają komórek okładzinowych.",
+   "Są gruczołami cewkowymi."
+  ],
+  "z": [
+   "wpustowe i odźwiernikowe",
+   "dna i trzonu"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "To końce żołądka.",
+   "To dno i trzon.",
+   "Brak okładzinowych i głównych.",
+   "Cewki występują w obu grupach."
+  ],
+  "str": "326, 334, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B056",
+   "J15-B227"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-nablonek-1",
+  "karta": "k-zoladek-nablonek",
+  "typ": "kolokwium",
+  "p": "Które zdanie o śluzie powierzchni żołądka jest prawdziwe?",
+  "odp": [
+   "Jest gruby, lepki i przylega do nabłonka.",
+   "Jest bogaty w jony chlorkowe.",
+   "Wydzielają go komórki okładzinowe.",
+   "Zawiera dużo jonów wodorowęglanowych."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda, to trzy cechy tej warstwy.",
+   "Bogaty jest w wodorowęglany.",
+   "Wydzielają go powierzchniowe komórki śluzowe.",
+   "Prawda, ten jon wzbogaca śluz."
+  ],
+  "str": "327, 329–330, 332, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B076",
+   "J15-B077",
+   "J15-B078"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-nablonek-2",
+  "karta": "k-zoladek-nablonek",
+  "typ": "ocen",
+  "p": "Oceń zdania o powierzchniowych komórkach śluzowych.",
+  "odp": [
+   "Leżą tylko na powierzchni, nie w dołkach.",
+   "Wychwytują część HCO3- od komórek okładzinowych.",
+   "Wydzielany śluz chroni przed żrącym sokiem.",
+   "Ich śluz jest mniej zasadowy niż śluz szyjki."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Wyściełają także dołki.",
+   "Podnoszą nimi pH śluzu.",
+   "To bariera ochronna.",
+   "Jest bardziej zasadowy."
+  ],
+  "str": "327, 329–330, 332, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B076",
+   "J15-B078",
+   "J15-B157"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-nablonek-3",
+  "karta": "k-zoladek-nablonek",
+  "typ": "wyjatek",
+  "p": "Która cecha nie opisuje śluzu przylegającego?",
+  "odp": [
+   "Gruba warstwa.",
+   "Przyleganie do nabłonka.",
+   "Wodnista, rzadka konsystencja.",
+   "Wodorowęglany w składzie."
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Śluz jest gruby.",
+   "Trzyma się komórek.",
+   "Jest bardzo lepki.",
+   "Są w nim obecne."
+  ],
+  "str": "327, 329–330, 332, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B077",
+   "J15-B078"
+  ]
+ },
+ {
+  "id": "p-B-dolki-zoladkowe-1",
+  "karta": "k-dolki-zoladkowe",
+  "typ": "kolejnosc",
+  "p": "Ułóż od światła w głąb błony śluzowej żołądka.",
+  "odp": [
+   "Ujście dołka w świetle żołądka.",
+   "Dołek żołądkowy.",
+   "Cieśń lub szyjka z rozgałęzieniami.",
+   "Długie cewki gruczołów w blaszce właściwej."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Dołek otwiera się do światła.",
+   "To wpuklenie nabłonka.",
+   "Tu cewki się rozwidlają.",
+   "Zajmują jej całą grubość."
+  ],
+  "str": "327, 329",
+  "trud": 1,
+  "fakty": [
+   "J15-B074",
+   "J15-B075",
+   "J15-B081",
+   "J15-B095"
+  ]
+ },
+ {
+  "id": "p-B-dolki-zoladkowe-2",
+  "karta": "k-dolki-zoladkowe",
+  "typ": "kolokwium",
+  "p": "Które zdanie o dołkach jest prawdziwe?",
+  "odp": [
+   "Jest ich kilkaset i nie otwierają się do światła.",
+   "Są ich miliony, a pod nimi leżą rozgałęzione gruczoły cewkowe.",
+   "Prowadzą do krótkich pęcherzyków w błonie podśluzowej.",
+   "Gruczoły rozgałęziają się dopiero w błonie mięśniowej."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Są ich miliony i mają ujścia.",
+   "Prawda, dołki prowadzą do długich cewek.",
+   "Prowadzą do cewek w blaszce właściwej.",
+   "Rozgałęzienia są przy cieśni lub szyjce."
+  ],
+  "str": "327, 329",
+  "trud": 2,
+  "fakty": [
+   "J15-B074",
+   "J15-B081",
+   "J15-B095"
+  ]
+ },
+ {
+  "id": "p-B-dolki-zoladkowe-3",
+  "karta": "k-dolki-zoladkowe",
+  "typ": "liczba",
+  "p": "Ile dołków żołądkowych ma błona śluzowa?",
+  "odp": [
+   "Miliony.",
+   "Kilkadziesiąt.",
+   "Około tysiąca.",
+   "Tylko cztery, po jednym na część."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Podręcznik mówi o milionach.",
+   "To o wiele za mało.",
+   "Dołków jest dużo więcej.",
+   "Cztery to liczba części żołądka."
+  ],
+  "str": "327, 329",
+  "trud": 1,
+  "fakty": [
+   "J15-B074"
+  ]
+ },
+ {
+  "id": "p-B-szyjka-sluzowe-1",
+  "karta": "k-szyjka-sluzowe",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach śluzowych szyjki jest prawdziwe?",
+  "odp": [
+   "Są prekursorami komórek okładzinowych i dają silniej zasadowy śluz.",
+   "Występują głównie w skupiskach i dają śluz mniej zasadowy.",
+   "Występują wyłącznie pojedynczo u podstawy gruczołu.",
+   "Są wyższe od powierzchniowych i mają spłaszczone jądra."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Są prekursorami powierzchniowych, śluz mniej zasadowy.",
+   "Prawda, tym różnią się od powierzchniowych.",
+   "Głównie w skupiskach, w szyjce.",
+   "Są niższe, jądra mają okrągłe."
+  ],
+  "str": "329–330, 348",
+  "trud": 3,
+  "fakty": [
+   "J15-B110",
+   "J15-B116",
+   "J15-B254"
+  ]
+ },
+ {
+  "id": "p-B-szyjka-sluzowe-2",
+  "karta": "k-szyjka-sluzowe",
+  "typ": "roznica",
+  "p": "Przypisz cechy do dwóch rodzajów komórek śluzowych.",
+  "odp": [
+   "Są niedojrzałymi prekursorami.",
+   "Ich śluz jest bardziej zasadowy.",
+   "Wydzielają śluz.",
+   "Wyściełają dołki i światło.",
+   "Mają okrągłe jądra i są nieco niższe."
+  ],
+  "z": [
+   "śluzowe szyjki",
+   "śluzowe powierzchniowe"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Dojrzewają w drodze ku dołkom.",
+   "To powierzchniowe.",
+   "Oba rodzaje są śluzowe.",
+   "To powierzchniowe.",
+   "To cechy komórek szyjki."
+  ],
+  "str": "329–330, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B116",
+   "J15-B254"
+  ]
+ },
+ {
+  "id": "p-B-szyjka-sluzowe-3",
+  "karta": "k-szyjka-sluzowe",
+  "typ": "ocen",
+  "p": "Oceń zdania o komórkach śluzowych szyjki.",
+  "odp": [
+   "Wśród nich są komórki progenitorowe.",
+   "Ziarnistości wydzielnicze mają przy szczycie.",
+   "Mogą leżeć pojedynczo wśród innych komórek.",
+   "Są nieco niższe od komórek wyściełających dołki."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Jest ich tam wiele.",
+   "Leżą w częściach szczytowych.",
+   "Choć częściej tworzą skupiska.",
+   "Są walcowate, lecz niższe."
+  ],
+  "str": "329–330, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B110",
+   "J15-B111",
+   "J15-B112",
+   "J15-B113",
+   "J15-B115"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-ciesn-1",
+  "karta": "k-zoladek-ciesn",
+  "typ": "liczba",
+  "p": "Ile żyją powierzchniowe komórki śluzowe żołądka?",
+  "odp": [
+   "4–7 godzin.",
+   "4–7 tygodni.",
+   "Tak długo jak komórki gruczołów.",
+   "4–7 dni."
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Liczymy w dniach, nie godzinach.",
+   "Odnowa jest dużo szybsza.",
+   "Komórki gruczołów żyją znacznie dłużej.",
+   "Tyle podaje rozdział."
+  ],
+  "str": "327, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B088"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-ciesn-2",
+  "karta": "k-zoladek-ciesn",
+  "typ": "kolokwium",
+  "p": "Które zdanie o odnowie nabłonka żołądka jest prawdziwe?",
+  "odp": [
+   "Komórki macierzyste leżą na dnie gruczołu.",
+   "Progenitory idące w górę dają komórki okładzinowe.",
+   "Komórki gruczołów żyją znacznie dłużej niż powierzchniowe.",
+   "Progenitory wędrujące w głąb dają komórki wydzielnicze gruczołów."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Leżą w cieśni.",
+   "W górę idą powierzchniowe śluzowe.",
+   "Prawda, powierzchniowe żyją tylko 4–7 dni.",
+   "Prawda, to kierunek w głąb."
+  ],
+  "str": "327, 348",
+  "trud": 3,
+  "fakty": [
+   "J15-B082",
+   "J15-B087",
+   "J15-B089",
+   "J15-B090"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-ciesn-3",
+  "karta": "k-zoladek-ciesn",
+  "typ": "ocen",
+  "p": "Oceń zdania o komórkach macierzystych żołądka.",
+  "odp": [
+   "Leżą w cieśni między dołkiem a gruczołem.",
+   "Dzielą się asymetrycznie.",
+   "Są pluripotencjalne.",
+   "Dają progenitory wszystkich rodzajów komórek nabłonka."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "To wąski odcinek.",
+   "Podział nie jest równy.",
+   "Dają różne typy komórek.",
+   "Stąd odnowa całego nabłonka."
+  ],
+  "str": "327, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B082",
+   "J15-B083",
+   "J15-B084",
+   "J15-B085",
+   "J15-B086"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-dna-1",
+  "karta": "k-gruczoly-dna",
+  "typ": "kolokwium",
+  "p": "Które zdanie o dnie i trzonie żołądka jest prawdziwe?",
+  "odp": [
+   "Dno różni się od trzonu budową mikroskopową.",
+   "Dno i trzon są mikroskopowo identyczne.",
+   "Dają przede wszystkim śluz, jak wpust.",
+   "Ich gruczoły uwalniają kwaśny sok żołądkowy."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Są identyczne.",
+   "Prawda, na wycinku wyglądają tak samo.",
+   "Dają kwaśny sok.",
+   "Prawda, śluz to domena wpustu i odźwiernika."
+  ],
+  "str": "326–327, 329–333, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B058",
+   "J15-B059",
+   "J15-B097"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-dna-2",
+  "karta": "k-gruczoly-dna",
+  "typ": "liczba",
+  "p": "Ile głównych typów komórek mają gruczoły dna i trzonu?",
+  "odp": [
+   "Trzy.",
+   "Sześć.",
+   "Cztery.",
+   "Dwa."
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Jest o jeden więcej.",
+   "Rozdział wymienia cztery.",
+   "Śluzowe szyjki, okładzinowe, główne, enteroendokrynowe.",
+   "Byłoby to za mało."
+  ],
+  "str": "326–327, 329–333, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B097"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-dna-3",
+  "karta": "k-gruczoly-dna",
+  "typ": "wyjatek",
+  "p": "Która komórka nie należy do czterech głównych typów gruczołów dna?",
+  "odp": [
+   "Komórka okładzinowa.",
+   "Powierzchniowa komórka śluzowa.",
+   "Komórka główna.",
+   "Komórka enteroendokrynowa."
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Należy do głównych typów.",
+   "Ona wyściela światło i dołki.",
+   "Należy do głównych typów.",
+   "Należy do głównych typów."
+  ],
+  "str": "326–327, 329–333, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B096",
+   "J15-B097"
+  ]
+ },
+ {
+  "id": "p-B-okladzinowa-1",
+  "karta": "k-okladzinowa",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórce okładzinowej jest prawdziwe?",
+  "odp": [
+   "Jest kwasochłonna z powodu licznych mitochondriów.",
+   "Ma zasadochłonną cytoplazmę z powodu bogatej RER.",
+   "Leży wyłącznie w dołkach żołądkowych.",
+   "Ma spłaszczone jądro przy podstawie."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda, mitochondriów jest w niej bardzo dużo.",
+   "Jest kwasochłonna z powodu mitochondriów.",
+   "Leży w szyjce i głębiej w gruczole.",
+   "Jądro jest okrągłe i centralne."
+  ],
+  "str": "330, 332–333",
+  "trud": 2,
+  "fakty": [
+   "J15-B127",
+   "J15-B130"
+  ]
+ },
+ {
+  "id": "p-B-okladzinowa-2",
+  "karta": "k-okladzinowa",
+  "typ": "ocen",
+  "p": "Oceń zdania o wyglądzie komórki okładzinowej.",
+  "odp": [
+   "Jest duża, owalna lub piramidalna.",
+   "Ma jedno centralne jądro, niekiedy dwa.",
+   "Występuje między komórkami śluzowymi szyjki.",
+   "Jej cytoplazma barwi się słabo i zasadochłonnie."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Taki ma zarys.",
+   "Jądro jest okrągłe.",
+   "Także w głębszych częściach.",
+   "Barwi się intensywnie kwasochłonnie."
+  ],
+  "str": "330, 332–333",
+  "trud": 2,
+  "fakty": [
+   "J15-B127",
+   "J15-B128",
+   "J15-B129",
+   "J15-B130"
+  ]
+ },
+ {
+  "id": "p-B-okladzinowa-3",
+  "karta": "k-okladzinowa",
+  "typ": "roznica",
+  "p": "Przypisz cechy do komórek gruczołu.",
+  "odp": [
+   "Kwasochłonna cytoplazma.",
+   "Zasadochłonna cytoplazma.",
+   "Jądro pośrodku komórki.",
+   "Przeważa w dolnej połowie gruczołu.",
+   "Należy do czterech głównych typów komórek."
+  ],
+  "z": [
+   "okładzinowa",
+   "główna"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Zawdzięcza ją mitochondriom.",
+   "Zawdzięcza ją RER.",
+   "To okładzinowa.",
+   "Tam dominują główne.",
+   "Obie należą do tej grupy."
+  ],
+  "str": "330, 332–333",
+  "trud": 2,
+  "fakty": [
+   "J15-B127",
+   "J15-B130"
+  ]
+ },
+ {
+  "id": "p-B-kanalik-1",
+  "karta": "k-kanalik",
+  "typ": "kolokwium",
+  "p": "Czym jest kanalik wewnątrzkomórkowy komórki okładzinowej?",
+  "odp": [
+   "Zamkniętym pęcherzykiem obok jądra.",
+   "Wpukleniem błony podstawnej przy naczyniu.",
+   "Wypustką na bocznej ścianie komórki.",
+   "Głębokim, okrągłym wpukleniem błony szczytowej z mikrokosmkami."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To wpuklenie otwarte do światła.",
+   "To wpuklenie błony szczytowej.",
+   "Kanalik zagłębia się od szczytu.",
+   "Prawda, tak wygląda w aktywnej komórce."
+  ],
+  "str": "330–332, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B131"
+  ]
+ },
+ {
+  "id": "p-B-kanalik-2",
+  "karta": "k-kanalik",
+  "typ": "ocen",
+  "p": "Oceń zdania o kanaliku.",
+  "odp": [
+   "To wgłobienie błony od strony szczytowej.",
+   "Ma tysiące mikrokosmków.",
+   "Cechuje aktywną komórkę okładzinową.",
+   "Cechuje przede wszystkim komórkę główną."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Jest głębokie i okrągłe.",
+   "Dają ogromną powierzchnię.",
+   "To jej cecha ultrastrukturalna.",
+   "To cecha komórki okładzinowej."
+  ],
+  "str": "330–332, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B131",
+   "J15-B132"
+  ]
+ },
+ {
+  "id": "p-B-kanalik-3",
+  "karta": "k-kanalik",
+  "typ": "wyjatek",
+  "p": "Która cecha nie dotyczy kanalika aktywnej komórki?",
+  "odp": [
+   "Głębokie wpuklenie błony szczytowej.",
+   "Wpuklenie błony podstawnej.",
+   "Tysiące mikrokosmków.",
+   "Duże pole powierzchni."
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Tak właśnie wygląda.",
+   "Kanalik powstaje od szczytu.",
+   "Wypełniają go.",
+   "To jego sens."
+  ],
+  "str": "330–332, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B131",
+   "J15-B132"
+  ]
+ },
+ {
+  "id": "p-B-spoczynek-okladzinowej-1",
+  "karta": "k-spoczynek-okladzinowej",
+  "typ": "kolokwium",
+  "p": "Które zdanie o pracującej komórce okładzinowej jest prawdziwe?",
+  "odp": [
+   "Jej mitochondria służą przede wszystkim syntezie białek na eksport.",
+   "Ma zapas zymogenu przy szczycie.",
+   "Ma głęboki kanalik z tysiącami mikrokosmków.",
+   "Jej kanalik zamyka się przed światłem."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Dają energię pompom jonowym.",
+   "To cecha komórki głównej.",
+   "Prawda, to cecha komórki wydzielającej kwas.",
+   "To wgłobienie powierzchni szczytowej."
+  ],
+  "str": "331–332",
+  "trud": 2,
+  "fakty": [
+   "J15-B131",
+   "J15-B132",
+   "J15-B144"
+  ]
+ },
+ {
+  "id": "p-B-spoczynek-okladzinowej-2",
+  "karta": "k-spoczynek-okladzinowej",
+  "typ": "wyjatek",
+  "p": "Co nie charakteryzuje komórki okładzinowej przy pracy?",
+  "odp": [
+   "Ziarnistości z pepsynogenem.",
+   "Kanalik wewnątrzkomórkowy.",
+   "Liczne mitochondria.",
+   "Kwasochłonna cytoplazma."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Mają je komórki główne.",
+   "To jej znak.",
+   "Zasilają pompy.",
+   "Od mitochondriów."
+  ],
+  "str": "331–332",
+  "trud": 2,
+  "fakty": [
+   "J15-B130",
+   "J15-B131",
+   "J15-B144"
+  ]
+ },
+ {
+  "id": "p-B-spoczynek-okladzinowej-3",
+  "karta": "k-spoczynek-okladzinowej",
+  "typ": "ocen",
+  "p": "Oceń zdania o mitochondriach komórki okładzinowej.",
+  "odp": [
+   "Jest ich bardzo dużo.",
+   "Dają energię przede wszystkim pompom jonowym.",
+   "Odpowiadają za zasadochłonność cytoplazmy.",
+   "Pompy jonowe nie potrzebują od nich energii."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Dlatego cytoplazma jest kwasochłonna.",
+   "To główny odbiorca.",
+   "Za kwasochłonność.",
+   "Właśnie jej potrzebują."
+  ],
+  "str": "331–332",
+  "trud": 2,
+  "fakty": [
+   "J15-B130",
+   "J15-B144"
+  ]
+ },
+ {
+  "id": "p-B-kwas-etapy-1",
+  "karta": "k-kwas-etapy",
+  "typ": "kolokwium",
+  "p": "Które zdanie o wytwarzaniu kwasu jest prawdziwe?",
+  "odp": [
+   "Kwas solny powstaje wewnątrz komórki i jest magazynowany.",
+   "Pompa H+/Na+ wyrzuca protony w zamian za sód.",
+   "Anhydraza węglanowa daje z wody i CO2 jony HCO3- i H+.",
+   "Protony opuszczają komórkę przez błonę podstawną."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "HCl powstaje w świetle.",
+   "To pompa H+/K+.",
+   "Prawda, to pierwszy etap syntezy kwasu.",
+   "Wypływają częścią szczytową."
+  ],
+  "str": "330, 332",
+  "trud": 3,
+  "fakty": [
+   "J15-B133",
+   "J15-B135",
+   "J15-B142"
+  ]
+ },
+ {
+  "id": "p-B-kwas-etapy-2",
+  "karta": "k-kwas-etapy",
+  "typ": "kolejnosc",
+  "p": "Ułóż etapy powstawania kwasu solnego.",
+  "odp": [
+   "Woda i CO2 dzięki anhydrazie węglanowej dają H+ i HCO3-.",
+   "H+ jest wypompowywany szczytem komórki razem z Cl-.",
+   "W świetle gruczołu H+ i Cl- tworzą HCl."
+  ],
+  "ok": [
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Pierwszy krok w komórce.",
+   "Jony opuszczają cytoplazmę.",
+   "Kwas powstaje poza komórką."
+  ],
+  "str": "330, 332",
+  "trud": 2,
+  "fakty": [
+   "J15-B133",
+   "J15-B135",
+   "J15-B142"
+  ]
+ },
+ {
+  "id": "p-B-kwas-etapy-3",
+  "karta": "k-kwas-etapy",
+  "typ": "ocen",
+  "p": "Oceń zdania o komórce okładzinowej.",
+  "odp": [
+   "Anhydraza węglanowa rozkłada gotowy kwas solny.",
+   "Jony HCO3- wypływają z komórki szczytem.",
+   "HCl powstaje w cytoplazmie i czeka w ziarnach.",
+   "Jony Cl- opuszczają komórkę przez część podstawną razem z H+."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Przekształca wodę i CO2 w HCO3- i H+.",
+   "Są transportowane z części podstawnej.",
+   "Powstaje w świetle gruczołu.",
+   "Wychodzą częścią szczytową."
+  ],
+  "str": "330, 332",
+  "trud": 3,
+  "fakty": [
+   "J15-B133",
+   "J15-B135",
+   "J15-B142"
+  ]
+ },
+ {
+  "id": "p-B-wymiennik-1",
+  "karta": "k-wymiennik",
+  "typ": "kolokwium",
+  "p": "Które zdanie o wodorowęglanach komórki okładzinowej jest prawdziwe?",
+  "odp": [
+   "Są wydzielane do światła gruczołu razem z protonami.",
+   "Są transportowane z podstawnej części komórki.",
+   "Zakwaszają błaszkę właściwą.",
+   "Powstają z cząsteczek HCl w świetle."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Idą w stronę tkanki.",
+   "Prawda, w przeciwną stronę niż protony.",
+   "Utrzymują jej pH bliższe obojętnemu.",
+   "Powstają z wody i CO2 w komórce."
+  ],
+  "str": "330, 332",
+  "trud": 3,
+  "fakty": [
+   "J15-B134",
+   "J15-B143"
+  ]
+ },
+ {
+  "id": "p-B-wymiennik-2",
+  "karta": "k-wymiennik",
+  "typ": "ocen",
+  "p": "Oceń zdania o wodorowęglanach.",
+  "odp": [
+   "Uwolnione HCO3- trafiają do płynu śródmiąższowego i naczyń.",
+   "Dzięki nim błona śluzowa ma odczyn bliższy obojętnemu.",
+   "HCO3- są transportowane z części szczytowej komórki.",
+   "Część HCO3- wychwytują powierzchniowe komórki śluzowe."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Idą w stronę tkanki.",
+   "Chronią tkankę przed zakwaszeniem.",
+   "Z części podstawnej.",
+   "Podnoszą pH śluzu."
+  ],
+  "str": "330, 332",
+  "trud": 2,
+  "fakty": [
+   "J15-B134",
+   "J15-B143",
+   "J15-B156"
+  ]
+ },
+ {
+  "id": "p-B-wymiennik-3",
+  "karta": "k-wymiennik",
+  "typ": "roznica",
+  "p": "Przypisz do strony komórki okładzinowej.",
+  "odp": [
+   "Wypompowywanie H+.",
+   "Transport HCO3- na zewnątrz komórki.",
+   "Wydostawanie się Cl- razem z H+.",
+   "Dostawa wodorowęglanów do blaszki właściwej."
+  ],
+  "z": [
+   "strona szczytowa",
+   "strona podstawna"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "dlaczego": [
+   "Protony idą do światła.",
+   "Idzie w stronę tkanki.",
+   "Jony idą do światła.",
+   "Tam neutralizują otoczenie."
+  ],
+  "str": "330, 332",
+  "trud": 3,
+  "fakty": [
+   "J15-B134",
+   "J15-B135",
+   "J15-B143"
+  ]
+ },
+ {
+  "id": "p-B-pobudzenie-1",
+  "karta": "k-pobudzenie",
+  "typ": "wyjatek",
+  "p": "Który sygnał nie pobudza komórek okładzinowych do wydzielania kwasu?",
+  "odp": [
+   "Unerwienie przywspółczulne.",
+   "Histamina.",
+   "Gastryna.",
+   "Somatostatyna."
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To włącznik nerwowy.",
+   "Działa parakrynnie i pobudza.",
+   "Działa parakrynnie i pobudza.",
+   "Wycisza sąsiednie komórki."
+  ],
+  "str": "332, 334",
+  "trud": 2,
+  "fakty": [
+   "J15-B148",
+   "J15-B149",
+   "J15-B150"
+  ]
+ },
+ {
+  "id": "p-B-pobudzenie-2",
+  "karta": "k-pobudzenie",
+  "typ": "kolokwium",
+  "p": "Które zdanie o pobudzaniu wydzielania kwasu jest prawdziwe?",
+  "odp": [
+   "Gastryna i histamina działają parakrynnie, obok włókien przywspółczulnych.",
+   "Histamina hamuje komórki okładzinowe.",
+   "Pobudza je tylko układ nerwowy.",
+   "Gastryna pochodzi z komórek okładzinowych."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda, to trzy sygnały pobudzające.",
+   "Histamina je pobudza.",
+   "Także histamina i gastryna.",
+   "Pochodzi z komórek enteroendokrynowych."
+  ],
+  "str": "332, 334",
+  "trud": 2,
+  "fakty": [
+   "J15-B148",
+   "J15-B149",
+   "J15-B150"
+  ]
+ },
+ {
+  "id": "p-B-pobudzenie-3",
+  "karta": "k-pobudzenie",
+  "typ": "ocen",
+  "p": "Oceń zdania o hamulcach kwasu.",
+  "odp": [
+   "GIP obniża wydzielanie kwasu solnego.",
+   "Motylina obniża wydzielanie kwasu solnego.",
+   "Neurotensyna obniża wydzielanie kwasu solnego.",
+   "Unerwienie przywspółczulne hamuje komórki okładzinowe."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Jest hamulcem.",
+   "Motylina nasila ruchy jelit.",
+   "To jej wymienione działanie.",
+   "Pobudza je."
+  ],
+  "str": "332, 334",
+  "trud": 2,
+  "fakty": [
+   "J15-B148",
+   "J15-B199",
+   "J15-B202",
+   "J15-B206",
+   "J15-B216",
+   "J15-B218"
+  ]
+ },
+ {
+  "id": "p-B-czynnik-wewnetrzny-1",
+  "karta": "k-czynnik-wewnetrzny",
+  "typ": "kolejnosc",
+  "p": "Ułóż łańcuch prowadzący do niedokrwistości.",
+  "odp": [
+   "Uszkodzenie komórek okładzinowych, np. autoimmunizacyjne.",
+   "Zbyt mało czynnika wewnętrznego.",
+   "Słabe wchłanianie witaminy B12.",
+   "Wolniejsze namnażanie erytroblastów i niedokrwistość megaloblastyczna."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "To początek łańcucha.",
+   "Brak glikoproteiny.",
+   "Organizm dostaje jej mniej.",
+   "Zawodzi synteza DNA."
+  ],
+  "str": "326, 332",
+  "trud": 2,
+  "fakty": [
+   "J15-B046",
+   "J15-B047",
+   "J15-B048",
+   "J15-B051"
+  ]
+ },
+ {
+  "id": "p-B-czynnik-wewnetrzny-2",
+  "karta": "k-czynnik-wewnetrzny",
+  "typ": "kolokwium",
+  "p": "Które zdanie o czynniku wewnętrznym jest prawdziwe?",
+  "odp": [
+   "Jest enzymem komórek głównych.",
+   "Jest witaminą wchłanianą w żołądku.",
+   "Jego brak zwiększa wchłanianie B12.",
+   "Jest glikoproteiną wytwarzaną przez komórki okładzinowe."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Wytwarzają go komórki okładzinowe.",
+   "Pomaga wchłonąć B12 w jelicie.",
+   "Brak je utrudnia.",
+   "Prawda, to białko z cukrami."
+  ],
+  "str": "326, 332",
+  "trud": 2,
+  "fakty": [
+   "J15-B146",
+   "J15-B046",
+   "J15-B047",
+   "J15-B048"
+  ]
+ },
+ {
+  "id": "p-B-czynnik-wewnetrzny-3",
+  "karta": "k-czynnik-wewnetrzny",
+  "typ": "ocen",
+  "p": "Oceń zdania o witaminie B12.",
+  "odp": [
+   "B12 jest kofaktorem potrzebnym do syntezy DNA.",
+   "Niski poziom B12 przyspiesza namnażanie erytroblastów.",
+   "Niedobór B12 daje niedokrwistość megaloblastyczną.",
+   "Niedobór B12 daje niedokrwistość z braku żelaza."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Bez niej synteza kuleje.",
+   "Spowalnia je.",
+   "To skutek dla krwi.",
+   "Chodzi o niedokrwistość megaloblastyczną."
+  ],
+  "str": "326, 332",
+  "trud": 2,
+  "fakty": [
+   "J15-B049",
+   "J15-B050",
+   "J15-B051"
+  ]
+ },
+ {
+  "id": "p-B-glowna-1",
+  "karta": "k-glowna",
+  "typ": "liczba",
+  "p": "W jakim pH pepsyny działają najsprawniej?",
+  "odp": [
+   "3,5–5,8.",
+   "1,8–3,5.",
+   "6,0–7,0.",
+   "7,5–8,5."
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "To mniej kwaśny zakres, nie optimum.",
+   "Tyle wynosi optimum.",
+   "Pepsyna lubi silny kwas.",
+   "To środowisko zasadowe."
+  ],
+  "str": "330, 332–333, 348",
+  "trud": 3,
+  "fakty": [
+   "J15-B165"
+  ]
+ },
+ {
+  "id": "p-B-glowna-2",
+  "karta": "k-glowna",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach głównych jest prawdziwe?",
+  "odp": [
+   "Przeważają w szyjce i mają kwasochłonną cytoplazmę.",
+   "Są ubogie w RER, lecz bogate w mitochondria.",
+   "Wytwarzają pepsynogen, ale nie lipazę.",
+   "Mają bogatą RER i wydzielają pepsynogen oraz lipazę."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Przeważają w dole i są zasadochłonne.",
+   "Są bogate w RER.",
+   "Dają też lipazę żołądkową.",
+   "Prawda, to komórki produkujące białka."
+  ],
+  "str": "330, 332–333, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B158",
+   "J15-B160",
+   "J15-B164",
+   "J15-B167"
+  ]
+ },
+ {
+  "id": "p-B-glowna-3",
+  "karta": "k-glowna",
+  "typ": "ocen",
+  "p": "Oceń zdania o pepsynach i lipazie.",
+  "odp": [
+   "Pepsyna to endoproteaza działająca na wiele różnych białek.",
+   "Pepsyny odcinają tylko jeden rodzaj aminokwasów.",
+   "Lipaza żołądkowa trawi wiele lipidów.",
+   "Komórki główne przeważają w górnej połowie gruczołu."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Ma szeroką specyficzność.",
+   "Mają szeroką specyficzność.",
+   "Pochodzi z komórek głównych.",
+   "W dolnej połowie."
+  ],
+  "str": "330, 332–333, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B158",
+   "J15-B164",
+   "J15-B165",
+   "J15-B167",
+   "J15-B168"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-ec-1",
+  "karta": "k-dokrewne-ec",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach EC jest prawdziwe?",
+  "odp": [
+   "Występują wyłącznie w odźwierniku.",
+   "Występują w żołądku, jelicie cienkim i grubym.",
+   "Wydzielają gastrynę i somatostatynę.",
+   "Wydzielają serotoninę i substancję P."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Są w żołądku i obu jelitach.",
+   "Prawda, tabela wymienia wszystkie trzy miejsca.",
+   "Wydzielają serotoninę i substancję P.",
+   "Prawda, to oba produkty tych komórek."
+  ],
+  "str": "333–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B194",
+   "J15-B195"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-ec-2",
+  "karta": "k-dokrewne-ec",
+  "typ": "ocen",
+  "p": "Oceń zdania o komórkach EC.",
+  "odp": [
+   "Komórki EC wydzielają serotoninę.",
+   "Komórki EC wydzielają substancję P.",
+   "Oba te hormony hamują ruchy jelit.",
+   "W dnie żołądka komórki serotoninowe leżą u podstawy gruczołów."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "To ich główny produkt.",
+   "Drugi produkt.",
+   "Zwiększają motorykę.",
+   "Siedzą w częściach podstawnych."
+  ],
+  "str": "333–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B195",
+   "J15-B196",
+   "J15-B170",
+   "J15-B171"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-ec-3",
+  "karta": "k-dokrewne-ec",
+  "typ": "wyjatek",
+  "p": "Gdzie tabela nie umieszcza komórek EC?",
+  "odp": [
+   "W żołądku.",
+   "W jelicie cienkim.",
+   "W wyspach trzustkowych.",
+   "W jelicie grubym."
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Tam występują.",
+   "Tam występują.",
+   "Tam są np. komórki D.",
+   "Tam występują."
+  ],
+  "str": "333–334",
+  "trud": 1,
+  "fakty": [
+   "J15-B194"
+  ]
+ },
+ {
+  "id": "p-B-rakowiak-1",
+  "karta": "k-rakowiak",
+  "typ": "kolokwium",
+  "p": "Które zdanie o rakowiaku jest prawdziwe?",
+  "odp": [
+   "Wywodzi się z komórek G i daje nadmiar gastryny.",
+   "Wywodzi się z komórek kubkowych i daje nadmiar śluzu.",
+   "Wywodzi się z komórek EC, objawy daje serotonina.",
+   "Wywodzi się z mięśni gładkich."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Wywodzi się z komórek EC.",
+   "To guz komórek dokrewnych EC.",
+   "Prawda, to guz komórek dokrewnych.",
+   "To mięśniaki, nie rakowiaki."
+  ],
+  "str": "333, 335",
+  "trud": 2,
+  "fakty": [
+   "J15-B182",
+   "J15-B183"
+  ]
+ },
+ {
+  "id": "p-B-rakowiak-2",
+  "karta": "k-rakowiak",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogę od guza do uszkodzenia tkanek.",
+  "odp": [
+   "Guz z komórek EC.",
+   "Przewlekle wysoki poziom serotoniny.",
+   "Skurcz naczyń błony śluzowej.",
+   "Uszkodzenie tkanek."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Początek choroby.",
+   "Nadmierne wydzielanie.",
+   "Skutek długiego nadmiaru.",
+   "Następstwo skurczu."
+  ],
+  "str": "333, 335",
+  "trud": 2,
+  "fakty": [
+   "J15-B183",
+   "J15-B185"
+  ]
+ },
+ {
+  "id": "p-B-rakowiak-3",
+  "karta": "k-rakowiak",
+  "typ": "ocen",
+  "p": "Oceń zdania o skutkach nadmiaru serotoniny.",
+  "odp": [
+   "Serotonina zwiększa motorykę jelit.",
+   "Serotonina zmniejsza motorykę jelit.",
+   "Długi nadmiar może kurczyć naczynia śluzówki.",
+   "Objawy rakowiaka wynikają z niedoboru serotoniny."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Stąd szybsza praca jelit.",
+   "Zwiększa ją.",
+   "Skutkiem bywa uszkodzenie tkanek.",
+   "Z jej nadmiaru."
+  ],
+  "str": "333, 335",
+  "trud": 2,
+  "fakty": [
+   "J15-B183",
+   "J15-B184",
+   "J15-B185"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-odzwiernikowe-1",
+  "karta": "k-gruczoly-odzwiernikowe",
+  "typ": "kolokwium",
+  "p": "Które zdanie o odźwierniku jest prawdziwe?",
+  "odp": [
+   "Ma kształt lejka i uchodzi do jelita cienkiego.",
+   "Występują w nim komórki G.",
+   "Jego zwieracz tworzy warstwa skośna mięśniówki.",
+   "Jego gruczoły pełne są komórek okładzinowych."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda, tam kończy się żołądek.",
+   "Prawda, leżą w gruczołach odźwiernika.",
+   "Tworzy go warstwa środkowa okrężna.",
+   "Nie ma w nich komórek okładzinowych."
+  ],
+  "str": "326, 334–335",
+  "trud": 2,
+  "fakty": [
+   "J15-B055",
+   "J15-B172",
+   "J15-B173",
+   "J15-B234"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-odzwiernikowe-2",
+  "karta": "k-gruczoly-odzwiernikowe",
+  "typ": "ocen",
+  "p": "Oceń zdania o części odźwiernikowej.",
+  "odp": [
+   "Otwiera się do jelita cienkiego.",
+   "Jej gruczoły są podobne do wpustowych.",
+   "Na jej poziomie środkowa warstwa mięśni grubieje w zwieracz.",
+   "W jej gruczołach dominują komórki główne."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Lejek kończy żołądek.",
+   "Mają zbliżoną histologię.",
+   "To zwieracz odźwiernika.",
+   "Komórek głównych tam brak."
+  ],
+  "str": "326, 334–335",
+  "trud": 2,
+  "fakty": [
+   "J15-B055",
+   "J15-B057",
+   "J15-B227",
+   "J15-B234"
+  ]
+ },
+ {
+  "id": "p-B-gruczoly-odzwiernikowe-3",
+  "karta": "k-gruczoly-odzwiernikowe",
+  "typ": "wyjatek",
+  "p": "Co nie dotyczy odźwiernika?",
+  "odp": [
+   "Kształt lejka.",
+   "Komórki G w gruczołach.",
+   "Liczne komórki okładzinowe.",
+   "Ujście do jelita cienkiego."
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "To jego opis.",
+   "Są tam obecne.",
+   "Tych komórek tam brak.",
+   "Tak się kończy."
+  ],
+  "str": "326, 334–335",
+  "trud": 1,
+  "fakty": [
+   "J15-B055",
+   "J15-B172",
+   "J15-B227"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-typy-1",
+  "karta": "k-dokrewne-typy",
+  "typ": "roznica",
+  "p": "Przypisz cechy do typów komórek dokrewnych.",
+  "odp": [
+   "Biegun szczytowy styka się ze światłem.",
+   "Wierzchołek zakrywają sąsiednie komórki.",
+   "Chemoreceptory śledzą zawartość światła.",
+   "Należy do nabłonka przewodu pokarmowego."
+  ],
+  "z": [
+   "otwarty",
+   "zamknięty"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "To typ otwarty.",
+   "To typ zamknięty.",
+   "Są na szczycie typu otwartego.",
+   "Oba typy tkwią w nabłonku."
+  ],
+  "str": "333–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B220",
+   "J15-B221",
+   "J15-B222",
+   "J15-B223"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-typy-2",
+  "karta": "k-dokrewne-typy",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach enteroendokrynowych jest prawdziwe?",
+  "odp": [
+   "Są rozproszone i działają endokrynnie lub parakrynnie.",
+   "Tworzą zwarty gruczoł z przewodem wyprowadzającym.",
+   "Chemoreceptory typu otwartego leżą na biegunie szczytowym.",
+   "W typie zamkniętym szczyt sięga światła."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda, hormon idzie krwią lub działa obok.",
+   "Są rozproszone w nabłonku.",
+   "Prawda, tam stykają się ze światłem.",
+   "Jest zakryty przez sąsiadki."
+  ],
+  "str": "333–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B169",
+   "J15-B222",
+   "J15-B223"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-typy-3",
+  "karta": "k-dokrewne-typy",
+  "typ": "wyjatek",
+  "p": "Co nie dotyczy komórki typu otwartego?",
+  "odp": [
+   "Zwężony biegun szczytowy.",
+   "Zakrycie szczytu przez sąsiadki.",
+   "Chemoreceptory.",
+   "Kontakt ze światłem."
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Sięga światła.",
+   "To cecha typu zamkniętego.",
+   "Badają zawartość światła.",
+   "Jest typowy."
+  ],
+  "str": "333–334",
+  "trud": 1,
+  "fakty": [
+   "J15-B222",
+   "J15-B223"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-typy-4",
+  "karta": "k-dokrewne-typy",
+  "typ": "wyjatek",
+  "p": "Które zdanie o nazwach komórek dokrewnych jest błędne?",
+  "odp": [
+   "DNES to jeden zwarty gruczoł w dwunastnicy.",
+   "APUD to pobieranie prekursora aminy i jego dekarboksylacja.",
+   "DNES to rozproszony układ neuroendokrynny.",
+   "Większość tych komórek przetwarza aminy."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Komórki są rozsiane po nabłonkach.",
+   "To prawda.",
+   "To prawda.",
+   "To prawda."
+  ],
+  "str": "333–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B179",
+   "J15-B180",
+   "J15-B181"
+  ]
+ },
+ {
+  "id": "p-B-dwie-drogi-1",
+  "karta": "k-dwie-drogi",
+  "typ": "kolokwium",
+  "p": "Jak komórka układu rozproszonego przekazuje hormon?",
+  "odp": [
+   "Wyłącznie przewodem do światła.",
+   "Miejscowo parakrynnie lub przez krew endokrynnie.",
+   "Wyłącznie przez krew.",
+   "Tylko przez zakończenia nerwów."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Działa endokrynnie albo parakrynnie.",
+   "Prawda, obie drogi są możliwe.",
+   "Może też działać miejscowo.",
+   "Drogi są parakrynna i endokrynna."
+  ],
+  "str": "333–334, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B219"
+  ]
+ },
+ {
+  "id": "p-B-dwie-drogi-2",
+  "karta": "k-dwie-drogi",
+  "typ": "roznica",
+  "p": "Przypisz do drogi wydzielania.",
+  "odp": [
+   "Działa miejscowo, na sąsiedztwo.",
+   "Hormon trafia do krwi.",
+   "Dociera do odległych narządów.",
+   "Zaczyna się od pobudzenia komórki."
+  ],
+  "z": [
+   "parakrynna",
+   "endokrynna"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "To parakrynna.",
+   "To endokrynna.",
+   "Krew niesie go daleko.",
+   "Obie drogi tak startują."
+  ],
+  "str": "333–334, 348",
+  "trud": 2,
+  "fakty": [
+   "J15-B219"
+  ]
+ },
+ {
+  "id": "p-B-dwie-drogi-3",
+  "karta": "k-dwie-drogi",
+  "typ": "wyjatek",
+  "p": "Czego nie regulują hormony komórek dokrewnych przewodu?",
+  "odp": [
+   "Perystaltyki i motoryki.",
+   "Wydzielania enzymów, wody i elektrolitów.",
+   "Uczucia sytości.",
+   "Syntezy DNA w erytroblastach."
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To regulują.",
+   "To regulują.",
+   "To także ich skutek.",
+   "Ona zależy od witaminy B12."
+  ],
+  "str": "333–334, 348",
+  "trud": 1,
+  "fakty": [
+   "J15-B224",
+   "J15-B225",
+   "J15-B255"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-g-1",
+  "karta": "k-dokrewne-g",
+  "typ": "roznica",
+  "p": "Przypisz cechy do komórek G i D.",
+  "odp": [
+   "Wydzielają gastrynę.",
+   "Wydzielają somatostatynę.",
+   "Występują głównie w odźwierniku.",
+   "Spotkasz je też w wyspach trzustkowych.",
+   "Hamują wydzielanie pobliskich komórek DNES."
+  ],
+  "z": [
+   "komórki G",
+   "komórki D"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1,
+   1
+  ],
+  "dlaczego": [
+   "To komórki G.",
+   "To komórki D.",
+   "Oba typy są w odźwierniku.",
+   "Tam występują komórki D.",
+   "Robi to somatostatyna."
+  ],
+  "str": "332–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B172",
+   "J15-B173",
+   "J15-B189",
+   "J15-B190",
+   "J15-B191",
+   "J15-B192"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-g-2",
+  "karta": "k-dokrewne-g",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach odźwiernika jest prawdziwe?",
+  "odp": [
+   "Komórki G nie mają kontaktu ze światłem gruczołu.",
+   "Komórki G produkują somatostatynę.",
+   "Komórki D pobudzają sąsiednie komórki dokrewne.",
+   "Komórki G leżą głównie w jelicie krętym."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Mają z nim kontakt.",
+   "Produkują gastrynę.",
+   "Hamują je.",
+   "Głównie w odźwierniku."
+  ],
+  "str": "332–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B172",
+   "J15-B173",
+   "J15-B192"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-g-3",
+  "karta": "k-dokrewne-g",
+  "typ": "wyjatek",
+  "p": "Gdzie głównie nie występują komórki D?",
+  "odp": [
+   "W odźwierniku.",
+   "W dwunastnicy.",
+   "W wyspach trzustkowych.",
+   "W jelicie grubym."
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Tam są.",
+   "Tam są.",
+   "Tam są.",
+   "Tabela ich tam nie wymienia."
+  ],
+  "str": "332–334",
+  "trud": 2,
+  "fakty": [
+   "J15-B189"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-wrzody-1",
+  "karta": "k-zoladek-wrzody",
+  "typ": "wyjatek",
+  "p": "Co nie jest wymienione jako przyczyna wrzodów?",
+  "odp": [
+   "Niesterydowe leki przeciwzapalne.",
+   "Nadprodukcja pepsyny.",
+   "Nadmiar śluzu i wodorowęglanów.",
+   "Zakażenie Helicobacter pylori."
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Są przyczyną.",
+   "Jest przyczyną.",
+   "Przyczyną jest ich niedobór.",
+   "Jest przyczyną."
+  ],
+  "str": "327",
+  "trud": 2,
+  "fakty": [
+   "J15-B069",
+   "J15-B070",
+   "J15-B071"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-wrzody-2",
+  "karta": "k-zoladek-wrzody",
+  "typ": "kolokwium",
+  "p": "Które zdanie o wrzodach jest prawdziwe?",
+  "odp": [
+   "Mogą powstać od dolnego przełyku po jelito kręte.",
+   "Powstają wyłącznie w żołądku.",
+   "Zawsze przebijają całą ścianę.",
+   "Sprzyja im nadmiar wydzielanych wodorowęglanów."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda, to cały możliwy zasięg.",
+   "Także od przełyku po jelito kręte.",
+   "Mogą sięgać głębiej, ale nie muszą.",
+   "Sprzyja im ich niedobór."
+  ],
+  "str": "327",
+  "trud": 2,
+  "fakty": [
+   "J15-B067",
+   "J15-B071"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-wrzody-3",
+  "karta": "k-zoladek-wrzody",
+  "typ": "ocen",
+  "p": "Oceń zdania o wrzodach żołądka i dwunastnicy.",
+  "odp": [
+   "To bolesne ubytki błony śluzowej.",
+   "Ubytek może wchodzić głębiej niż sama śluzówka.",
+   "Nadprodukcja HCl sprzyja ich powstawaniu.",
+   "Zmniejszone wydzielanie śluzu przed nimi chroni."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Tak je opisano.",
+   "Potrafi się pogłębiać.",
+   "To przewaga ataku.",
+   "Zwiększa ryzyko."
+  ],
+  "str": "327",
+  "trud": 2,
+  "fakty": [
+   "J15-B066",
+   "J15-B070",
+   "J15-B071"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-podsluzowka-1",
+  "karta": "k-zoladek-podsluzowka",
+  "typ": "kolokwium",
+  "p": "Które zdanie o podśluzówce i fałdach jest prawdziwe?",
+  "odp": [
+   "Fałdy tworzy sama błona mięśniowa.",
+   "Fałdy są okrężne.",
+   "Podśluzówka to gruba warstwa mięśni gładkich.",
+   "Fałdy widać tylko w wypełnionym żołądku."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Tworzą je śluzówka i podśluzówka.",
+   "Są podłużne.",
+   "To tkanka łączna.",
+   "Widać je w pustym."
+  ],
+  "str": "326, 329, 334",
+  "trud": 2,
+  "fakty": [
+   "J15-B060",
+   "J15-B229",
+   "J15-B230"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-podsluzowka-2",
+  "karta": "k-zoladek-podsluzowka",
+  "typ": "ocen",
+  "p": "Oceń zdania o błonie podśluzowej żołądka.",
+  "odp": [
+   "Ma duże naczynia krwionośne i limfatyczne.",
+   "Zawiera wiele makrofagów i komórek tucznych.",
+   "Jest obecna we wszystkich częściach żołądka.",
+   "Jej podłożem jest tkanka łączna."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Przebiegają w tkance łącznej.",
+   "Także komórek limfatycznych.",
+   "Plan ściany jest wspólny.",
+   "Nie mięśnie ani nabłonek."
+  ],
+  "str": "326, 329, 334",
+  "trud": 2,
+  "fakty": [
+   "J15-B229",
+   "J15-B230"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-podsluzowka-3",
+  "karta": "k-zoladek-podsluzowka",
+  "typ": "wyjatek",
+  "p": "Jakich komórek rozdział nie wymienia w podśluzówce żołądka?",
+  "odp": [
+   "Komórek limfatycznych.",
+   "Komórek okładzinowych.",
+   "Makrofagów.",
+   "Komórek tucznych."
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Są wymienione.",
+   "One leżą w gruczołach błony śluzowej.",
+   "Są wymienione.",
+   "Są wymienione."
+  ],
+  "str": "326, 329, 334",
+  "trud": 1,
+  "fakty": [
+   "J15-B230"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-miesniowka-1",
+  "karta": "k-zoladek-miesniowka",
+  "typ": "kolejnosc",
+  "p": "Ułóż od zewnątrz do środka ściany żołądka.",
+  "odp": [
+   "Błona surowicza.",
+   "Warstwa podłużna mięśni.",
+   "Warstwa okrężna.",
+   "Warstwa skośna."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Okrywa żołądek z zewnątrz.",
+   "Zewnętrzna mięśniówka.",
+   "Środkowa.",
+   "Wewnętrzna."
+  ],
+  "str": "334–335",
+  "trud": 2,
+  "fakty": [
+   "J15-B232",
+   "J15-B235"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-miesniowka-2",
+  "karta": "k-zoladek-miesniowka",
+  "typ": "kolokwium",
+  "p": "Z której warstwy powstaje zwieracz odźwiernika?",
+  "odp": [
+   "Z pogrubiałej warstwy środkowej okrężnej.",
+   "Z pogrubiałej warstwy wewnętrznej skośnej.",
+   "Z pogrubiałej warstwy zewnętrznej podłużnej.",
+   "Z blaszki mięśniowej błony śluzowej."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda, grubieje na poziomie odźwiernika.",
+   "Skośna go nie tworzy.",
+   "Podłużna go nie tworzy.",
+   "To warstwa błony mięśniowej."
+  ],
+  "str": "334–335",
+  "trud": 3,
+  "fakty": [
+   "J15-B232",
+   "J15-B234"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-miesniowka-3",
+  "karta": "k-zoladek-miesniowka",
+  "typ": "liczba",
+  "p": "U jakiej części osób po 50. roku życia mięśniówka żołądka może zawierać mięśniaki?",
+  "odp": [
+   "Najwyżej u 5%.",
+   "Nawet u 50%.",
+   "U około 10%.",
+   "U ponad 90%."
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Jest to częstsze.",
+   "Autopsje sugerują nawet połowę.",
+   "To zaniżona liczba.",
+   "To zawyżona liczba."
+  ],
+  "str": "334–335",
+  "trud": 3,
+  "fakty": [
+   "J15-B246"
+  ]
+ },
+ {
+  "id": "p-B-zoladek-miesniowka-4",
+  "karta": "k-zoladek-miesniowka",
+  "typ": "ocen",
+  "p": "Oceń zdania o mięśniakach i ścianie żołądka.",
+  "odp": [
+   "Mięśniaki to łagodne guzy z komórek mięśni gładkich.",
+   "To najczęstszy rodzaj guzów żołądka i jelita cienkiego.",
+   "Mięśniaki zawsze pozostają bardzo małe.",
+   "Żołądek z zewnątrz okrywa przydanka."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Tak je opisano.",
+   "Są bardzo częste.",
+   "Mogą osiągać duże rozmiary.",
+   "Okrywa go cienka surowicza."
+  ],
+  "str": "334–335",
+  "trud": 2,
+  "fakty": [
+   "J15-B243",
+   "J15-B244",
+   "J15-B245",
+   "J15-B235"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-is-1",
+  "karta": "k-dokrewne-is",
+  "typ": "roznica",
+  "p": "Przypisz cechy do komórek I i S.",
+  "odp": [
+   "Wydzielają cholecystokininę.",
+   "Wydzielają sekretynę.",
+   "Hamują wydzielanie kwasu solnego.",
+   "Ich hormon zwalnia opróżnianie żołądka.",
+   "Leżą głównie w jelicie cienkim."
+  ],
+  "z": [
+   "komórki I",
+   "komórki S"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "To komórki I.",
+   "To komórki S.",
+   "Oba hormony to robią.",
+   "To sekretyna.",
+   "Obie komórki są tam."
+  ],
+  "str": "334",
+  "trud": 2,
+  "fakty": [
+   "J15-B197",
+   "J15-B199",
+   "J15-B200",
+   "J15-B201",
+   "J15-B202"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-is-2",
+  "karta": "k-dokrewne-is",
+  "typ": "kolokwium",
+  "p": "Które zdanie o sekretynie jest prawdziwe?",
+  "odp": [
+   "Pobudza enzymy trzustki i skurcz pęcherzyka.",
+   "Nasila opróżnianie żołądka.",
+   "Wydzielają ją komórki I.",
+   "Pobudza wydzielanie wody i HCO3- w trzustce i pęcherzyku."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To działanie CCK.",
+   "Hamuje je.",
+   "Wydzielają ją komórki S.",
+   "Prawda, tak opisuje ją tabela."
+  ],
+  "str": "334",
+  "trud": 3,
+  "fakty": [
+   "J15-B201",
+   "J15-B202",
+   "J15-B197"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-is-3",
+  "karta": "k-dokrewne-is",
+  "typ": "wyjatek",
+  "p": "Które działanie nie jest przypisane CCK ani sekretynie?",
+  "odp": [
+   "Pobudzanie wydzielania kwasu solnego.",
+   "Hamowanie kwasu solnego.",
+   "Skurcz pęcherzyka żółciowego.",
+   "Spowalnianie opróżniania żołądka."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Oba hormony go hamują.",
+   "Obie to robią.",
+   "To CCK.",
+   "To sekretyna."
+  ],
+  "str": "334",
+  "trud": 1,
+  "fakty": [
+   "J15-B199",
+   "J15-B202"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-kmo-1",
+  "karta": "k-dokrewne-kmo",
+  "typ": "roznica",
+  "p": "Przypisz cechy do komórek K i Mo.",
+  "odp": [
+   "Wydzielają GIP.",
+   "Wydzielają motylinę.",
+   "Głównie w dwunastnicy i jelicie czczym.",
+   "Ich hormon nasila motorykę jelit.",
+   "Występują w jelicie cienkim."
+  ],
+  "z": [
+   "komórki K",
+   "komórki Mo"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "To komórki K.",
+   "To komórki Mo.",
+   "To komórki K.",
+   "To motylina.",
+   "Obie w nim leżą."
+  ],
+  "str": "334",
+  "trud": 2,
+  "fakty": [
+   "J15-B203",
+   "J15-B204",
+   "J15-B205",
+   "J15-B206",
+   "J15-B208",
+   "J15-B209"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-kmo-2",
+  "karta": "k-dokrewne-kmo",
+  "typ": "kolokwium",
+  "p": "Które zdanie o GIP jest prawdziwe?",
+  "odp": [
+   "Pobudza kwas i hamuje insulinę.",
+   "Pochodzi z komórek Mo jelita krętego.",
+   "Pobudza insulinę i hamuje kwas solny.",
+   "Hamuje insulinę i kwas solny."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Jest odwrotnie.",
+   "Pochodzi z komórek K.",
+   "Prawda, to oba działania GIP.",
+   "Insulinę pobudza."
+  ],
+  "str": "334",
+  "trud": 2,
+  "fakty": [
+   "J15-B204",
+   "J15-B205",
+   "J15-B206"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-kmo-3",
+  "karta": "k-dokrewne-kmo",
+  "typ": "ocen",
+  "p": "Oceń zdania o hormonach komórek K i Mo.",
+  "odp": [
+   "GIP to dziś glukozozależny polipeptyd insulinotropowy.",
+   "Głównym działaniem GIP jest pobudzanie komórek beta.",
+   "Motylina zwalnia ruchy jelit.",
+   "Komórki Mo leżą głównie w jelicie grubym."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Ten sam skrót, nowa nazwa.",
+   "Wzmaga wydzielanie insuliny.",
+   "Motylina je nasila.",
+   "Głównie w jelicie cienkim."
+  ],
+  "str": "334",
+  "trud": 2,
+  "fakty": [
+   "J15-B207",
+   "J15-B208",
+   "J15-B209"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-ln-1",
+  "karta": "k-dokrewne-ln",
+  "typ": "roznica",
+  "p": "Przypisz działanie do hormonu.",
+  "odp": [
+   "Pobudza wydzielanie insuliny.",
+   "Tłumi poczucie głodu.",
+   "Zwiększa wchłanianie wody w okrężnicy.",
+   "Hamuje wydzielanie kwasu solnego.",
+   "Wydzielają go komórki L."
+  ],
+  "z": [
+   "GLP-1",
+   "peptyd YY"
+  ],
+  "ok": [
+   0,
+   0,
+   1,
+   2,
+   2
+  ],
+  "dlaczego": [
+   "To GLP-1.",
+   "To GLP-1.",
+   "To peptyd YY.",
+   "Oba to robią.",
+   "Oba pochodzą z komórek L."
+  ],
+  "str": "334",
+  "trud": 3,
+  "fakty": [
+   "J15-B211",
+   "J15-B212",
+   "J15-B213",
+   "J15-B214",
+   "J15-B215",
+   "J15-B216",
+   "J15-B217",
+   "J15-B218"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-ln-2",
+  "karta": "k-dokrewne-ln",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach L i N jest prawdziwe?",
+  "odp": [
+   "Komórki N leżą głównie w dwunastnicy.",
+   "Komórki L występują w jelicie krętym i grubym.",
+   "Komórki N wydzielają motylinę.",
+   "Neurotensyna pobudza wydzielanie kwasu."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Głównie w jelicie krętym.",
+   "Prawda, to ich główne miejsce.",
+   "Wydzielają neurotensynę.",
+   "Hamuje je."
+  ],
+  "str": "334",
+  "trud": 2,
+  "fakty": [
+   "J15-B210",
+   "J15-B217",
+   "J15-B218"
+  ]
+ },
+ {
+  "id": "p-B-dokrewne-ln-3",
+  "karta": "k-dokrewne-ln",
+  "typ": "wyjatek",
+  "p": "Który hormon nie hamuje wydzielania kwasu solnego?",
+  "odp": [
+   "Gastryna.",
+   "GLP-1.",
+   "Peptyd YY.",
+   "Neurotensyna."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Pobudza wydzielanie kwasu.",
+   "Hamuje.",
+   "Hamuje.",
+   "Hamuje."
+  ],
+  "str": "334",
+  "trud": 2,
+  "fakty": [
+   "J15-B213",
+   "J15-B216",
+   "J15-B218"
+  ]
+ }
+]

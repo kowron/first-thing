@@ -911,7 +911,7 @@
  {
   "id": "J15-B102",
   "str": "328",
-  "fakt": "Przy połączeniu widać gruczoły śluzowe wpustu pod blaszką właściwą i blaszką mięśniową.",
+  "fakt": "Podpis ryc. 15-14b umieszcza gruczoły przełykowe wpustowe (ECG) pod blaszką właściwą i blaszką mięśniową, czyli głębiej niż tekst s. 325.",
   "gdzie": "podpis ryc. 15-14b",
   "waga": 3,
   "poziom": "P4",
@@ -1050,7 +1050,7 @@
   "gdzie": "podpis ryc. 15-17a",
   "waga": 3,
   "poziom": "P4",
-  "karta": "pominięte"
+  "karta": "k-gruczoly-dna"
  },
  {
   "id": "J15-B118",
@@ -1113,7 +1113,7 @@
   "gdzie": "podpis ryc. 15-17d",
   "waga": 3,
   "poziom": "P4",
-  "karta": "pominięte"
+  "karta": "k-szyjka-sluzowe"
  },
  {
   "id": "J15-B125",
@@ -1121,8 +1121,8 @@
   "fakt": "Schemat: komórka G wydziela gastrynę do krwi.",
   "gdzie": "podpis ryc. 15-17d",
   "waga": 3,
-  "poziom": "P2",
-  "karta": "pominięte"
+  "poziom": "P3",
+  "karta": "k-dokrewne-g"
  },
  {
   "id": "J15-B126",
@@ -1563,7 +1563,7 @@
   "gdzie": "tekst: komórki enteroendokrynowe",
   "waga": 2,
   "poziom": "P4",
-  "karta": "k-dwie-drogi"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B175",
@@ -1572,7 +1572,7 @@
   "gdzie": "tekst: komórki enteroendokrynowe",
   "waga": 2,
   "poziom": "P4",
-  "karta": "pominięte"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B176",
@@ -1581,7 +1581,7 @@
   "gdzie": "tekst: komórki enteroendokrynowe",
   "waga": 1,
   "poziom": "P4",
-  "karta": "pominięte"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B177",
@@ -1590,7 +1590,7 @@
   "gdzie": "tekst: komórki enteroendokrynowe",
   "waga": 1,
   "poziom": "P4",
-  "karta": "pominięte"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B178",
@@ -1599,7 +1599,7 @@
   "gdzie": "tekst: komórki enteroendokrynowe",
   "waga": 1,
   "poziom": "P4",
-  "karta": "pominięte"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B179",
@@ -1968,7 +1968,7 @@
   "gdzie": "tekst: DNES, typy komórek",
   "waga": 1,
   "poziom": "P3",
-  "karta": "k-dwie-drogi"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B220",
@@ -2013,7 +2013,7 @@
   "gdzie": "tekst: DNES, typy komórek",
   "waga": 2,
   "poziom": "P3",
-  "karta": "k-dwie-drogi"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B225",
@@ -2022,7 +2022,7 @@
   "gdzie": "tekst: DNES, typy komórek",
   "waga": 2,
   "poziom": "P3",
-  "karta": "k-dwie-drogi"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B226",
@@ -2292,7 +2292,7 @@
   "gdzie": "podsumowanie s. 348",
   "waga": 2,
   "poziom": "P4",
-  "karta": "k-dwie-drogi"
+  "karta": "k-dokrewne-typy"
  },
  {
   "id": "J15-B256",
@@ -2320,5 +2320,14 @@
   "waga": 2,
   "poziom": "P4",
   "karta": "k-wpust-granica"
+ },
+ {
+  "id": "J15-B259",
+  "str": "330",
+  "fakt": "Pepsyna to główna proteaza; jej zymogenowym prekursorem jest pepsynogen z komórek głównych.",
+  "gdzie": "podpis ryc. 15-17c",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-glowna"
  }
 ]

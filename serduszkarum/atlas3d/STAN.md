@@ -114,3 +114,6 @@
 - 23:2x: START: wf_noc.js po zmianie (PODSTAWA-PROGRAMOWA → granica P3–P4 dla kart i pytań); PUNKTY 8, bo PRZEJŚCIA (2) osobno.
 - 23:41: RESET LIMITU JEST O 23:50 (nie 23:40), następny 4:50. PRZEJŚCIA zatrzymane na życzenie użytkownika (95%), kopia gra/ w cache/przejscia_2340/gra.tar; wznowić po 23:50 w ramach 8 punktów. Przed 23:50 nikogo nie uruchamiać.
 - 23:48: cały przebieg zatrzymany do resetu 23:50 (karty A, B, CD skończone). O 23:50:30 uruchomić wf_noc2.js (8 punktów razem z PRZEJŚCIAMI, 2 zawsze dla treści; na sucho koniec po ok. 260 min).
+- 23:51: START wf_noc2.js (8 punktów).
+- 1:30 (24.12): kontrola: PRZEJŚCIA, WYGLĄD, NAUKA, BUDOWA-1..3, KARTY3/KONTROLA3/FLAGI3 wszystkie skończone; pracuje WPIĘCIE-NAUKI (161 kart, 12 nowych miejsc). Zużycie od 23:50 ok. 32 jednostki (ok. 1/3 limitu). Próba 9 = w1.out.js (c2ade0f8).
+- 1:33: próba 9 (w1, sha1 c2ade0f8) na prywatnej stronie, wersja 1798072260-cbf2.

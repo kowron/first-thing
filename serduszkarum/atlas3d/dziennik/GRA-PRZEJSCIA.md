@@ -9,3 +9,13 @@
 
 Pliki zmieniane narzędziem Edit/Write: 
 Kopia gra/ z chwili zatrzymania: cache/przejscia_2340/gra.tar
+
+## Dokończenie po wznowieniu (22:50–23:14 UTC)
+- Zwieracze: maskotka w kadrze także zaraz po wyjściu; kamera jedzie osią rury i patrzy przez obręcz; przed odbytem łagodniejsze wejście i wyjście; obręcz zamyka się dopiero za kamerą.
+- Wycinanie działa też w przejściach, a podłoże pod łapami zostaje całe.
+- Ujścia trzech ślinianek i brodawka mniejsza dwunastnicy: prawdziwe otwory zamiast zasłony; oba odcinki widać naraz, tam i z powrotem.
+- Nagłośnia: cienki listek za nasadą języka, dołki i fałdy językowo-nagłośniowe, fałd nalewkowo-nagłośniowy dochodzi do jej brzegu; lot po kaszlu cały w kadrze. podpisy_licz.mjs puszczone.
+- Sprawdzone: 14 arkuszy klatek co 0,2 s (348 klatek, środek maskotki w każdej w kadrze), jeden przejazd botem usta → odbyt bez utknięć i błędów.
+- Zostaje: „szczelina” jako zasłona przy przechodzeniu między komórkami (wątroba, trzustka, okolica ślinianki); tematy_licz.mjs --2 trzeba puścić przy scalaniu nowych kart, bo dno gardła zmieniło się przy nagłośni.
+
+DO PRÓBY P1: cache/pt/p1.out.js (sha1 6ec43bca1bb5, z katalogiem cache/pt/p1/). Co zobaczyć: przejść od ust do odbytu bez zatrzymania – zwieracz górny, wpust, odźwiernik, zastawka, zwieracze odbytu (kulka, przeciskanie, rozwinięcie); gardło – nagłośnia za językiem i kaszel w krtani; wejścia i powroty: przewód ślinianki, brodawka dwunastnicy, wyrostek, gruczoł żołądkowy, kosmek, ząb. Karty są jeszcze stare (nowe wejdą przy scalaniu).

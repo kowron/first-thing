@@ -17,5 +17,5 @@ export default {
   plyn: { barwa: '#fbdda6', gesty: 1, poziom: (s, w) => -w.rm * 1.075 + w.km * 2.15 },
   material: o => materialSciany({ ...o, kafel: 'pola', kafel3: 'dolki', skala: .2, sila: .42, rowek: '#c04450', plyn: true, dziury: true }),
   karty: [{ karta: 'k-proba-dno', u: .17, th: .45 }, { karta: 'k-proba-faldy', u: .31, th: .30 }, { karta: 'k-proba-sok', u: .58, th: -.15 }, { karta: 'k-proba-sluz', u: .87, th: .35 }],
-  wejscia: [{ id: 'dolek', n: 'dołeczek żołądkowy', u: .195, th: -.34, cel: 'gruczol', przycisk: 'Wskocz do dołeczka' }],
+  wejscia: [{ id: 'dolek', n: 'dołeczek żołądkowy', u: .195, th: -.34, cel: 'gruczol', przycisk: 'Wskocz do dołeczka' }, { id: 'pod-sluz', n: 'warstwa śluzu', u: .85, th: .65, cel: 'pod-sluzem', przycisk: 'Zanurkuj pod śluz' }],
 };

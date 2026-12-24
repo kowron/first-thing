@@ -1,7 +1,7 @@
 // Materiały sali jamy ustnej i gardła: śluzówka (trójpłaszczyznowo, bez uv), szkliwo, brodawki języka, nagłośnia, strużki śliny. Światło, mgła i barwienie – wspólne z całą grą (silnik/tkanka.js).
 import * as THREE from 'three'; import { W, GLSL_SW, GLSL_ODK, barwa, GLSL_USTAP, GLSL_OKNO } from '../silnik/tkanka.js'; import { kafle, GLSL_KRATA } from '../silnik/kafle.js';
 const v3 = (...a) => new THREE.Vector3(...a), kol = h => v3(...barwa(h));
-export const RUCH = { uPodn: { value: 0 }, uNagl: { value: 0 }, uFala: { value: 0 } }; export const MM = { value: 3 }; // mm na wysokość maskotki – przy zmniejszaniu na ścianach wychodzą komórki nabłonka // podniebienie miękkie uniesione, nagłośnia zamknięta (0–1), oddech
+export const RUCH = { uPodn: { value: 0 }, uNagl: { value: 0 }, uFala: { value: 0 } }; export const UJSCIA = { value: [0, 1, 2].map(() => new THREE.Vector4(0, 0, 0, 0)) }; /* prawdziwe otwory w śluzówce: ujścia przewodów ślinianek (środek i promień w mm) */ export const MM = { value: 3 }; // mm na wysokość maskotki – przy zmniejszaniu na ścianach wychodzą komórki nabłonka // podniebienie miękkie uniesione, nagłośnia zamknięta (0–1), oddech
 /** gięcia: podniebienie obraca się wokół tylnego brzegu podniebienia twardego, nagłośnia wygina się łukiem nad wejście do krtani */
 export const GLSL_GIECIA = `uniform float uPodn,uNagl; uniform vec3 uSrod;
 void podniebienie(inout vec3 p, inout vec3 n, float w){ float a=uPodn*w*.66; if(a<=0.0001) return; vec2 h=vec2(-128.,1476.)-uSrod.yz, d=p.yz-h; float c=cos(a),s=sin(a); p.yz=h+vec2(c*d.x-s*d.y, s*d.x+c*d.y); n.yz=vec2(c*n.y-s*n.z, s*n.y+c*n.z); }
@@ -19,7 +19,7 @@ vec4 tri(sampler2D t, vec3 p, float k, out vec3 dn){ vec4 a=plat(t,p,o1,k); dn=o
 `;
 /** Śluzówka sali. aKol = barwa (pierwiastek) + zacienienie; aMix = brodawki nitkowate, śluzówka żująca, ruch podniebienia, tkanka chłonna; aSs = s na osi (fale i zwieracz działają jak na cewie) */
 export function materialSali(o = {}) {
-  return new THREE.ShaderMaterial({ side: THREE.FrontSide, defines: o.nagl ? { NAGL: 1 } : {}, uniforms: { ...W, ...RUCH, uFale: { value: o.fale }, uSrod: { value: o.srodek || v3() }, uKoniec: { value: o.koniec ?? 1e6 }, tPola: { value: kafle.pola() }, tKos: { value: kafle.kosmki() }, tDol: { value: kafle.dolki() }, tKom: { value: kafle.komorki() }, tFald: { value: mapaFaldow() }, uMm: MM },
+  return new THREE.ShaderMaterial({ side: THREE.FrontSide, defines: o.nagl ? { NAGL: 1 } : {}, uniforms: { ...W, ...RUCH, uFale: { value: o.fale }, uSrod: { value: o.srodek || v3() }, uKoniec: { value: o.koniec ?? 1e6 }, tPola: { value: kafle.pola() }, tKos: { value: kafle.kosmki() }, tDol: { value: kafle.dolki() }, tKom: { value: kafle.komorki() }, tFald: { value: mapaFaldow() }, uMm: MM, uUj: UJSCIA },
     vertexShader: GLSL_ODK + GLSL_GIECIA + `attribute vec4 aKol,aMix,aOs; attribute float aSs; varying vec3 vP,vN,vM,vNm,vBar; varying vec4 vMix; varying float vAo,vS;
 void main(){ vec3 p=position,N=normal; vM=position+uSrod; vNm=normal; vBar=aKol.rgb*aKol.rgb; vAo=aKol.a; vMix=aMix; vS=aSs;
  #ifdef NAGL
@@ -28,15 +28,15 @@ void main(){ vec3 p=position,N=normal; vM=position+uSrod; vNm=normal; vBar=aKol.
  podniebienie(p,N,aMix.z); float pch, f=zwez(aSs,aOs.w,pch); p=p+aOs.xyz*(1.-f); vAo*=mix(.55,1.,f);
  #endif
  vec4 w=modelMatrix*vec4(p,1.); vP=w.xyz; vN=normalize(mat3(modelMatrix)*N); gl_Position=projectionMatrix*viewMatrix*w; }`,
-    fragmentShader: GLSL_SW + GLSL_OKNO + GLSL_TRI + GLSL_KRATA + `uniform sampler2D tPola,tKos,tDol,tKom,tFald; uniform float uKoniec,uMm; varying vec3 vP,vN,vM,vNm,vBar; varying vec4 vMix; varying float vAo,vS;
-void main(){ okno(vP); if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if((vS-uKoniec)*.4>d) discard; }
+    fragmentShader: GLSL_SW + GLSL_OKNO + GLSL_TRI + GLSL_KRATA + `uniform sampler2D tPola,tKos,tDol,tKom,tFald; uniform float uKoniec,uMm; uniform vec4 uUj[3]; varying vec3 vP,vN,vM,vNm,vBar; varying vec4 vMix; varying float vAo,vS;
+void main(){ for(int i=0;i<3;i++) if(distance(vM,uUj[i].xyz)<uUj[i].w) discard; if(vS>uKoniec){ float d=fract(52.98*fract(dot(floor(gl_FragCoord.xy),vec2(.0671,.00584)))); if((vS-uKoniec)*.4>d) discard; }
  vec3 V=normalize(cameraPosition-vP),N=normalize(vN),d1,d2; wagi3(vNm); { vec3 qx=dFdx(vM),qy=dFdy(vM); float a=dot(qx,qx),b=dot(qy,qy); lod0=9.-.25+.5*log2(sqrt(a*b)+1e-12); } float odl=length(cameraPosition-vP), nit=vMix.x, zuj=vMix.y, chl=vMix.w; vec3 alb=vBar; float ao=vAo;
  vec4 r=tri(tRozne,vM,.021,d1); float blisko=smoothstep(24.,6.,odl); float mokro=.85, prze=.75, gl=(1.-nit)*(1.-zuj)*(1.-chl);
  // śluzówka wyściełająca: gładka, wilgotna, przeświecające naczynia; żująca: jaśniejsza, matowa, drobno groszkowana; chłonna: guzkowata z ujściami krypt
- alb*=.86+.30*r.r; alb=mix(alb,alb*vec3(1.12,1.22,1.18),smoothstep(.55,.85,r.g)*.35*(gl+chl)); mokro=mix(mokro,.55,zuj);
- if(nit<.9){ if(gl>.05){ vec4 n=tri(tRozne,vM+3.,.052,d2); alb=mix(alb,alb*vec3(.80,.34,.40),n.b*.55*gl*smoothstep(.42,.72,r.r)); }
-  vec4 a=tri(tPola,vM,.062,d1); N=normalize(N+d1*(.17*gl+.20*zuj+.30*chl)); alb=mix(alb,alb*vec3(1.06,1.03,1.),zuj*(1.-smoothstep(.2,.6,a.b)));
-  if(blisko>.02){ vec4 fi=tri(tPola,vM+7.,.17,d1); N=normalize(N+d1*(.10*gl+.05*zuj+.26*chl)*blisko); alb*=1.+(.16*(fi.b-.45)*gl+.34*(fi.b-.45)*chl)*blisko; if(gl+chl>.05){ vec4 dz=tri(tDol,vM,.048,d2); N=normalize(N+d2*(.11*gl+.40*chl)*blisko); alb*=1.-(.13*gl+.40*chl)*smoothstep(.5,1.,dz.a)*blisko; } } }
+ alb*=.80+.40*r.r; alb=mix(alb,alb*vec3(.86,.60,.74),smoothstep(.56,.30,r.r)*.55*gl); alb=mix(alb,alb*vec3(1.12,1.22,1.18),smoothstep(.55,.85,r.g)*.35*(gl+chl)); mokro=mix(mokro,.55,zuj);
+ if(nit<.9){ if(gl>.05){ vec4 n=tri(tRozne,vM+3.,.052,d2); alb=mix(alb,alb*vec3(.70,.24,.34),n.b*.85*gl*smoothstep(.34,.62,r.r)); N=normalize(N+d2*.16*gl); }
+  vec4 a=tri(tPola,vM,.062,d1); N=normalize(N+d1*(.30*gl+.22*zuj+.34*chl)); alb*=mix(1.,.84+.26*smoothstep(.15,.6,a.b),gl); alb=mix(alb,alb*vec3(1.06,1.03,1.),zuj*(1.-smoothstep(.2,.6,a.b)));
+  if(blisko>.02){ vec4 fi=tri(tPola,vM+7.,.17,d1); N=normalize(N+d1*(.20*gl+.05*zuj+.26*chl)*blisko); alb*=1.+(.16*(fi.b-.45)*gl+.34*(fi.b-.45)*chl)*blisko; if(gl+chl>.05){ vec4 dz=tri(tDol,vM,.048,d2); N=normalize(N+d2*(.11*gl+.40*chl)*blisko); alb*=1.-(.13*gl+.40*chl)*smoothstep(.5,1.,dz.a)*blisko; } } }
  #ifndef NAGL
  float pn=zuj*smoothstep(-.35,-.62,vNm.z)*step(1459.,vM.z); if(pn>.01){ vec4 fd=texture2D(tFald,vec2((vM.x+17.65)/34.,(vM.y+177.)/42.)); float f0=fd.b*1.7, wn=pn*step(abs(vM.x+.65),16.9)*step(-176.9,vM.y)*step(vM.y,-135.1); vec2 g=(fd.rg-.5)*6.37; N=normalize(N-vec3(g,0.)*.62*wn); alb*=mix(1.,.80+.42*smoothstep(.0,.55,f0),wn*smoothstep(-128.,-150.,vM.y)); ao*=1.-.30*wn*smoothstep(.0,.12,f0)*smoothstep(.42,.14,f0); }
  #endif

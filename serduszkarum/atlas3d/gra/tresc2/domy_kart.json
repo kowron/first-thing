@@ -1,0 +1,548 @@
+{
+"k-usta-czerwien": [
+"gora",
+4
+],
+"k-usta-warga-wewnatrz": [
+"gora",
+9
+],
+"k-zab-szczelina": [
+"gora",
+34
+],
+"k-usta-sluzowka-wyscielajaca": [
+"gora",
+44
+],
+"k-usta-nablonek": [
+"gora",
+59
+],
+"k-gardlo-migdalek-jezykowy": [
+"gora",
+85
+],
+"k-przelyk-polykanie": [
+"gora",
+236
+],
+"k-przelyk-refluks": [
+"gora",
+421
+],
+"k-wpust-granica": [
+"gora",
+434
+],
+"k-jezyk-nitkowate": [
+"las-brodawek|las|",
+105.1
+],
+"k-jezyk-kapelusze": [
+"las-brodawek|las|",
+170.9
+],
+"k-jezyk-okolone": [
+"las-brodawek|las|",
+336.6
+],
+"k-jezyk-grzbiet": [
+"las-brodawek|las|",
+423.8
+],
+"k-jezyk-zakazenia": [
+"las-brodawek|las|",
+427
+],
+"k-zab-cement": [
+"wnetrze-zeba|szczelina|",
+17
+],
+"k-zab-ozebna": [
+"wnetrze-zeba|szczelina|",
+39
+],
+"k-zab-miazga": [
+"wnetrze-zeba|szczelina|",
+90
+],
+"k-zab-zebina": [
+"wnetrze-zeba|szczelina|",
+141
+],
+"k-zab-wypustki": [
+"wnetrze-zeba|szczelina|",
+148.5
+],
+"k-zab-czucie": [
+"wnetrze-zeba|szczelina|",
+170
+],
+"k-zab-rozwoj-dzwon": [
+"zawiazek-zeba|zawiazek|",
+46.1
+],
+"k-zab-ameloblasty": [
+"zawiazek-zeba|zawiazek|",
+177.3
+],
+"k-zab-rozwoj-warstwy": [
+"zawiazek-zeba|zawiazek|",
+179
+],
+"k-zab-szkliwo": [
+"zawiazek-zeba|zawiazek|",
+279.9
+],
+"k-zab-slupki": [
+"zawiazek-zeba|zawiazek|",
+283.1
+],
+"k-zab-pochodzenie": [
+"zawiazek-zeba|zawiazek|",
+352.4
+],
+"k-zab-odontoblasty": [
+"zawiazek-zeba|zawiazek|",
+355
+],
+"k-jezyk-kubek": [
+"kubek-smakowy|rowek|",
+193.5
+],
+"k-jezyk-komorki": [
+"kubek-smakowy|rowek|",
+319.5
+],
+"k-jezyk-smaki": [
+"kubek-smakowy|rowek|",
+332
+],
+"k-ogol-sluzowka": [
+"sciana-przelyku|gruczol-przelyku-gora|",
+50
+],
+"k-przelyk-gruczoly": [
+"sciana-przelyku|gruczol-przelyku-srodek|",
+78
+],
+"k-ogol-surowicza": [
+"sciana-przelyku|gruczol-przelyku-dol|",
+160
+],
+"k-gruczoly-wpustowe": [
+"gruczol|gruczol-wpustu|wpust",
+24
+],
+"k-gruczoly-dna": [
+"gruczol|dolek|",
+22
+],
+"k-glowna": [
+"gruczol|dolek|",
+48
+],
+"k-zoladek-podsluzowka": [
+"sciana|w-glab|",
+42
+],
+"k-zoladek-nablonek": [
+"pod-sluzem|pod-sluz|",
+84
+],
+"k-zoladek-wrzody": [
+"pod-sluzem|pod-sluz|",
+230
+],
+"k-dolki-zoladkowe": [
+"pod-sluzem|pod-sluz|",
+268
+],
+"k-szyjka-sluzowe": [
+"pod-sluzem|pod-sluz|",
+296
+],
+"k-zoladek-ciesn": [
+"pod-sluzem|pod-sluz|",
+352
+],
+"k-kanalik": [
+"komorka-okladzinowa|do-okladzinowej|",
+100
+],
+"k-spoczynek-okladzinowej": [
+"komorka-okladzinowa|do-okladzinowej|",
+184
+],
+"k-okladzinowa": [
+"komorka-okladzinowa|do-okladzinowej|",
+232
+],
+"k-kwas-etapy": [
+"komorka-okladzinowa|do-okladzinowej|",
+290
+],
+"k-wymiennik": [
+"komorka-okladzinowa|do-okladzinowej|",
+338
+],
+"k-pobudzenie": [
+"komorka-okladzinowa|do-okladzinowej|",
+352
+],
+"k-czynnik-wewnetrzny": [
+"komorka-okladzinowa|do-okladzinowej|",
+365
+],
+"k-zoladek-miesniowka": [
+"cienkie",
+150
+],
+"k-jc-faldy": [
+"cienkie",
+200
+],
+"k-jc-enterocyt": [
+"cienkie",
+417
+],
+"k-dokrewne-kmo": [
+"cienkie",
+573
+],
+"k-d-tab-cienkie": [
+"cienkie",
+870
+],
+"k-jc-malt": [
+"cienkie",
+1512
+],
+"k-jc-crohn": [
+"cienkie",
+1945
+],
+"k-dokrewne-ln": [
+"cienkie",
+2100
+],
+"k-gruczoly-odzwiernikowe": [
+"gruczol|dolek-odzwiernika|odzwiernik",
+22
+],
+"k-dokrewne-g": [
+"gruczol|dolek-odzwiernika|odzwiernik",
+46
+],
+"k-dokrewne-typy": [
+"komorka-dokrewna|dokrewna|",
+26
+],
+"k-jc-dokrewne": [
+"komorka-dokrewna|dokrewna|",
+50
+],
+"k-dokrewne-ec": [
+"komorka-dokrewna|dokrewna|",
+172
+],
+"k-dokrewne-is": [
+"komorka-dokrewna|dokrewna|",
+288
+],
+"k-jc-brunner": [
+"gruczol-brunnera|brunner|",
+40
+],
+"k-jc-mikrokosmki": [
+"enterocyt|enterocyt|",
+80
+],
+"k-jc-cukry-bialka": [
+"enterocyt|enterocyt|",
+86
+],
+"k-jc-tluszcze": [
+"enterocyt|enterocyt|",
+194
+],
+"k-jc-chylomikrony": [
+"enterocyt|enterocyt|",
+240
+],
+"k-jc-dwie-drogi": [
+"enterocyt|enterocyt|",
+382
+],
+"k-jc-kosmek-naczynia": [
+"kosmek-wnetrze|kosmek|",
+30
+],
+"k-jc-blaszka": [
+"kosmek-wnetrze|kosmek|",
+83
+],
+"k-jc-macierzyste": [
+"krypta-jelitowa|krypta|",
+40
+],
+"k-jc-paneth": [
+"krypta-jelitowa|krypta|",
+55
+],
+"k-ogol-uklad-jelitowy": [
+"splot-nerwowy|nerw|",
+120
+],
+"k-ogol-hirschsprung": [
+"splot-nerwowy|nerw|",
+286
+],
+"k-ogol-malt": [
+"grudka-chlonna|grudka|",
+34
+],
+"k-d-sluzowka": [
+"grube",
+20.4
+],
+"k-d-tasmy": [
+"grube",
+101
+],
+"k-d-uchylki": [
+"grube",
+581.5
+],
+"k-d-odbytnica": [
+"grube",
+765.2
+],
+"k-d-slupy": [
+"grube",
+843
+],
+"k-d-gruczoly": [
+"krypta-okreznicy|krypta-ok|",
+32
+],
+"k-d-kolonocyt": [
+"miedzy-kolonocytami|miedzy-komorki|",
+180
+],
+"k-d-rak": [
+"miedzy-kolonocytami|miedzy-komorki|",
+337
+],
+"k-rakowiak": [
+"sciana-wyrostka|krypta-w|",
+50
+],
+"k-d-malt": [
+"sciana-wyrostka|krypta-w|",
+200
+],
+"k-16-komorka-pecherzykowa": [
+"komorka-trzustkowa",
+92
+],
+"k-16-enzymy-trzustkowe": [
+"komorka-trzustkowa",
+184
+],
+"k-16-droga-bialka": [
+"komorka-trzustkowa",
+186
+],
+"k-16-ochrona-samotrawienie": [
+"komorka-trzustkowa",
+284
+],
+"k-16-zapalenie-trzustki": [
+"komorka-trzustkowa",
+286
+],
+"k-16-trzustka-regulacja": [
+"komorka-trzustkowa",
+371
+],
+"k-16-trzustka-mieszana": [
+"komorka-trzustkowa",
+378
+],
+"k-16-zyla-srodkowa": [
+"zyly",
+60,
+1
+],
+"k-16-strefa-trzecia": [
+"zyly",
+62,
+1
+],
+"k-16-placik": [
+"zyly",
+221,
+5
+],
+"k-16-placik-wrotny": [
+"zyly",
+222,
+5
+],
+"k-16-gronko": [
+"zyly",
+223,
+5
+],
+"k-16-regeneracja": [
+"zyly",
+402,
+0
+],
+"k-16-rak-trzustki": [
+"dodatkowy",
+10.2
+],
+"k-16-kanalik-zolciowy": [
+"kanalik",
+30
+],
+"k-16-sklad-zolci": [
+"kanalik",
+108
+],
+"k-16-hering": [
+"kanalik",
+380.8
+],
+"k-16-hepatocyt-wnetrze": [
+"hepatocyt",
+8
+],
+"k-16-rer": [
+"hepatocyt",
+15
+],
+"k-16-glikogen": [
+"hepatocyt",
+45.5
+],
+"k-16-przypadek-gierke": [
+"hepatocyt",
+21
+],
+"k-16-mitochondria": [
+"hepatocyt",
+37
+],
+"k-16-slinianka-przyuszna": [
+"gr-przyuszny",
+9
+],
+"k-16-komorki-surowicze": [
+"gr-przyuszny",
+18
+],
+"k-16-wstawka-slinianki": [
+"gr-przyuszny",
+57.9
+],
+"k-16-przypadek-slinianka": [
+"gr-przyuszny",
+161.8
+],
+"k-16-slinianka-podszczekowa": [
+"gr-podszczekowy",
+9
+],
+"k-16-komorki-sluzowe": [
+"gr-podszczekowy",
+28
+],
+"k-16-slina-sklad": [
+"gr-podszczekowy",
+50
+],
+"k-16-przewody-prazkowane": [
+"gr-podszczekowy",
+186.5
+],
+"k-16-slinianka-podjezykowa": [
+"gr-podjezykowy",
+12
+],
+"k-16-male-slinianki": [
+"gr-podjezykowy",
+40
+],
+"k-16-przewody-slinianek": [
+"gr-podjezykowy",
+341.8
+],
+"k-16-krew-watroby": [
+"zrazik",
+20,
+3
+],
+"k-16-zatoki": [
+"zrazik",
+21,
+3
+],
+"k-16-strefa-1": [
+"zrazik",
+36,
+4
+],
+"k-16-kupffer": [
+"zrazik",
+56,
+0
+],
+"k-16-siateczkowe": [
+"zrazik",
+58,
+0
+],
+"k-16-marskosc": [
+"zrazik",
+76,
+0
+],
+"k-16-przewod-zolciowy": [
+"zolc",
+107.9
+],
+"k-16-ser": [
+"siateczka",
+44,
+-58
+],
+"k-16-bilirubina": [
+"siateczka",
+91,
+-5
+],
+"k-16-zoltaczka-noworodka": [
+"siateczka",
+92,
+-5
+],
+"k-16-przypadek-zoltaczka": [
+"siateczka",
+93.2,
+-6
+],
+"k-16-zolc-z-ser": [
+"siateczka",
+177,
+-1
+],
+"k-16-bilirubina-droga": [
+"siateczka",
+178,
+-1
+]
+}

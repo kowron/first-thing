@@ -492,7 +492,7 @@
  {
   "id": "A-050",
   "str": 315,
-  "fakt": "Przełyk nie ma surowiczej, bo nie wisi swobodnie, tylko zrasta się z sąsiadami.",
+  "fakt": "Przełyk na większości długości nie ma surowiczej, bo nie wisi swobodnie, tylko zrasta się z sąsiadami; wyjątkiem jest dolny koniec (tab. 15-2, s. 347).",
   "gdzie": "tekst: przydanka",
   "waga": 1,
   "poziom": "P3",
@@ -906,7 +906,7 @@
   "gdzie": "tekst: wargi",
   "waga": 1,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-usta-warga-wewnatrz",
   "narzad": "jama ustna i wargi"
  },
  {
@@ -1176,7 +1176,7 @@
   "gdzie": "tekst s. 319 i ryc. 15-4",
   "waga": 1,
   "poziom": "P4",
-  "karta": "k-jezyk-gdzie-kubki",
+  "karta": "k-jezyk-okolone",
   "narzad": "język"
  },
  {
@@ -1426,7 +1426,7 @@
   "gdzie": "tekst: kubki",
   "waga": 1,
   "poziom": "P4",
-  "karta": "k-jezyk-gdzie-kubki",
+  "karta": "k-jezyk-okolone",
   "narzad": "język"
  },
  {
@@ -1436,7 +1436,7 @@
   "gdzie": "tekst: kubki",
   "waga": 1,
   "poziom": "P4",
-  "karta": "k-jezyk-gdzie-kubki",
+  "karta": "k-jezyk-kubek",
   "narzad": "język"
  },
  {
@@ -1446,7 +1446,7 @@
   "gdzie": "tekst: kubki",
   "waga": 1,
   "poziom": "P4",
-  "karta": "k-jezyk-gdzie-kubki",
+  "karta": "k-jezyk-kubek",
   "narzad": "język"
  },
  {
@@ -1456,7 +1456,7 @@
   "gdzie": "tekst: kubki",
   "waga": 2,
   "poziom": "P4",
-  "karta": "k-jezyk-gdzie-kubki",
+  "karta": "k-jezyk-kubek",
   "narzad": "język"
  },
  {
@@ -1586,7 +1586,7 @@
   "gdzie": "tekst: smaki",
   "waga": 1,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-jezyk-smaki",
   "narzad": "język"
  },
  {
@@ -1606,7 +1606,7 @@
   "gdzie": "tekst: smaki",
   "waga": 2,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-jezyk-smaki",
   "narzad": "język"
  },
  {
@@ -1616,7 +1616,7 @@
   "gdzie": "tekst: smaki",
   "waga": 2,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-jezyk-smaki",
   "narzad": "język"
  },
  {
@@ -1626,7 +1626,7 @@
   "gdzie": "tekst: smaki",
   "waga": 2,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-jezyk-smaki",
   "narzad": "język"
  },
  {
@@ -1776,7 +1776,7 @@
   "gdzie": "tekst: zęby",
   "waga": 1,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-zab-zebina",
   "narzad": "zęby i przyzębie"
  },
  {
@@ -2076,7 +2076,7 @@
   "gdzie": "tekst: zębina",
   "waga": 1,
   "poziom": "P2",
-  "karta": "pominięte",
+  "karta": "k-zab-czucie",
   "narzad": "zęby i przyzębie"
  },
  {
@@ -3376,7 +3376,7 @@
   "gdzie": "podsumowanie",
   "waga": 1,
   "poziom": "P4",
-  "karta": "k-jezyk-gdzie-kubki",
+  "karta": "k-jezyk-kubek",
   "narzad": "język"
  },
  {

@@ -4,14 +4,15 @@ import { czytaj, zapisz, odkryte, jezyk } from './magazyn.js';
 import { BAZA, KRAINY } from './dane.js';
 import { otworzKarte, strona } from './karta.js';
 import { tematy as listaTematow, stanTematu, stanKrainy } from './tematy.js';
+import { stanKarty as umie, jestCoPytac } from './nauka-stan.js'; import { paskiRozdzialow } from './nauka-widok.js'; // [nauka]
 
 const stan = { zr: '', tylko: false, q: '', otwarte: new Set() }; // filtry zostają między otwarciami
 const tresc = k => bez([k.t, k.la, k.en, k.kr, k.wi, [].concat(k.punkty || []).join(' '), k.klin, k.tab?.flat().join(' ')].join(' '));
 
-export function dziennik(okna, { idz, krainaTeraz, tematy }) {
+export function dziennik(okna, { idz, krainaTeraz, tematy, powtorka }) {
   const el = e('div', 'gra-dz'), pudlo = e('div', 'gra-pudlo'), ostatnio = czytaj('dziennik', 0); el.append(pudlo); el.setAttribute('aria-labelledby', 'gra-dz-t');
   const x = guzik('gra-x', IKONY.x, 'Zamknij dziennik'), nagl = e('header', 'gra-nagl', `<h2 id="gra-dz-t">Dziennik miejsc</h2><span class="gra-licz" aria-live="polite"></span>`); if (tematy) { const T = listaTematow(), b = guzik('gra-tl gra-tl-dz', `<i></i>Tematy: ${T.filter(t => stanTematu(t).ok).length} z ${T.length}`, 'Tematy: czego brakuje i gdzie'); b.addEventListener('click', () => { okna.zamknij(win); tematy() }); nagl.insertBefore(b, nagl.lastChild) } nagl.append(x);
-  const narz = e('div', 'gra-narz', `<label class="gra-szukaj">${IKONY.lupa}<input type="search" placeholder="Szukaj, np. kosmki" aria-label="Szukaj w dzienniku" autocomplete="off" spellcheck="false" enterkeyhint="search"></label><div class="gra-seg" role="group" aria-label="Źródło"><button type="button" data-zr="">Wszystkie</button><button type="button" data-zr="J">${IKONY.J}Junqueira</button><button type="button" data-zr="B">${IKONY.B}Bochenek</button></div><div class="gra-narz2"><button type="button" class="gra-ptaszek" data-tylko aria-pressed="false">Tylko odkryte</button><button type="button" class="gra-powtorka">${IKONY.graj}Powtórka odkrytych</button></div>`);
+  const narz = e('div', 'gra-narz', `<label class="gra-szukaj">${IKONY.lupa}<input type="search" placeholder="Szukaj, np. kosmki" aria-label="Szukaj w dzienniku" autocomplete="off" spellcheck="false" enterkeyhint="search"></label><div class="gra-seg" role="group" aria-label="Źródło"><button type="button" data-zr="">Wszystkie</button><button type="button" data-zr="J">${IKONY.J}Junqueira</button><button type="button" data-zr="B">${IKONY.B}Bochenek</button></div><div class="gra-narz2"><button type="button" class="gra-ptaszek" data-tylko aria-pressed="false">Tylko odkryte</button><button type="button" class="gra-powtorka">${IKONY.dziennik}Przeglądaj karty</button></div>`); if (powtorka && jestCoPytac()) { const p = guzik('gra-glowny nau-pow', `${IKONY.graj}<span>Powtórka: 10 pytań</span>`); p.addEventListener('click', powtorka); const r = e('div', 'nau-rozdz', paskiRozdzialow()); r.append(p); narz.prepend(r) }
   const spisEl = e('div', 'gra-spis'); spisEl.tabIndex = -1; pudlo.append(nagl, narz, spisEl);
   const inp = narz.querySelector('input'), licz = nagl.querySelector('.gra-licz'), powt = narz.querySelector('.gra-powtorka');
   inp.value = stan.q;
@@ -23,7 +24,7 @@ export function dziennik(okna, { idz, krainaTeraz, tematy }) {
   function pozycja(k) {
     const jest = o_[k.id], b = guzik('gra-poz ' + (jest ? k.zr : 'nie'));
     b.dataset.id = k.id;
-    if (jest) { const nowe = jest > ostatnio && ostatnio; b.innerHTML = `<span class="zn">${IKONY[k.zr]}</span><span class="tx"><b>${esc(k.t)}${nowe ? '<em>nowe</em>' : ''}</b><span>${esc(k.kr)}</span><small>${k.zr == 'J' ? 'Junqueira' : 'Bochenek'} · ${esc(strona(k))}</small></span>` }
+    if (jest) { const nowe = jest > ostatnio && ostatnio; b.innerHTML = `<span class="zn">${IKONY[k.zr]}</span><span class="tx"><b>${esc(k.t)}${nowe ? '<em>nowe</em>' : ''}</b><span>${esc(k.kr)}</span><small>${k.zr == 'J' ? 'Junqueira' : 'Bochenek'} · ${esc(strona(k))}${(s => s == 2 ? ' · <i class="nau-um">umiem</i>' : s == 1 ? ' · <i class="nau-pr">do powtórki</i>' : '')(k.zr == 'J' ? umie(k.id) : 0)}</small></span>` }
     else b.innerHTML = `<span class="zn">?</span><span class="tx"><span>${esc(k.miejsce?.opis || 'gdzieś na drodze')}</span><small>nieodkryte</small></span>`;
     return b;
   }

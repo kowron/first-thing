@@ -40,7 +40,6 @@
   "fakty": [
    "CD-065",
    "CD-066",
-   "CD-067",
    "CD-069",
    "CD-071",
    "CD-072",
@@ -107,11 +106,10 @@
  },
  {
   "narzad": "jelito grube",
-  "temat": "Śluz, wyrostek jako narząd limfatyczny, błonnik, cztery warstwy",
+  "temat": "Śluz, błonnik, wyrostek jako przedłużenie kątnicy, cztery warstwy",
   "powod": "Wiedza licealna (P2).",
   "fakty": [
    "CD-194",
-   "CD-204",
    "CD-212",
    "CD-219",
    "CD-232"
