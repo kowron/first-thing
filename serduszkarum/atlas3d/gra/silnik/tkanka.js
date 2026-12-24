@@ -124,7 +124,7 @@ export function materialCieczy(o = {}) {
    c+=uKolKlucz*(pow(h2,22.)*.24+pow(h2,150.)*.34)+uNieboG*smoothstep(.1,.95,dot(reflect(-V,M),G))*.05+uNieboG*pow(1.-nv,4.)*.16;
    float pia=smoothstep(.70,.05,vG+(a.r-.5)*.7); vec2 bb=bable(vU*3.2,brz*.85), b2=bable(vU*6.5+9.,brz); float bx=max(bb.x,b2.x*.8); c=mix(c,vec3(1.22,1.06,.80),pia*.75); c=mix(c,uK*vec3(1.12,1.10,1.06)*1.12,bx*.55)+vec3(1.,.97,.88)*max(bb.y,b2.y*.7)*.45;
    if(st<0.) c=uK*1.15+uGlow*(.22+.30*pow(nv,3.)+.12*(sf.x+sf.y)); // od spodu: jasny sufit prowadzi do powierzchni
-   al=mix(smoothstep(0.,.55,vG)*.80,1.,uGe)*smoothstep(0.,.05,vG)*smoothstep(0.,.03,abs(dot(G,V))); if(st<0.) al*=.90; else { vec3 L0=normalize(uGora*.45-cameraPosition); float od2=length(cross(V,L0))*length(cameraPosition); al*=1.-.62*smoothstep(1.05,.45,od2)*smoothstep(.72,1.05,dot(vP,G)); } /* zanurzoną maskotkę widać przez cieńszą warstwę */ c=zamgl(wyjscie(c),vP); gl_FragColor=vec4(c,al); }
+   al=mix(smoothstep(0.,.55,vG)*.80,1.,uGe)*smoothstep(0.,.05,vG)*smoothstep(0.,.03,abs(dot(G,V))); if(st<0.) al*=.90; else { vec3 L0=normalize(uGora*.45-cameraPosition); float od2=length(cross(V,L0))*length(cameraPosition); al*=1.-.62*smoothstep(1.05,.45,od2)*smoothstep(.72,1.05,dot(vP,G)); al*=1.-.46*smoothstep(.40,.92,dot(G,V))*smoothstep(16.,6.,od); } /* zanurzoną maskotkę widać przez cieńszą warstwę */ /* patrząc stromo z góry widać przez sok dno, a nie samą taflę na całym ekranie */ c=zamgl(wyjscie(c),vP); gl_FragColor=vec4(c,al); }
  #else
  al=mix(.08,.46,g); al=max(al,fr*.85)*smoothstep(0.,.06,vG); al=max(al,pian*.35); al*=smoothstep(0.,.16,dot(G,V)); if(strona<0.) al=.35+.4*fr; c=zamgl(wyjscie(c),vP); gl_FragColor=vec4(c,min(1.,al+min(.5,sp*.5+sl*.4)));
  #endif

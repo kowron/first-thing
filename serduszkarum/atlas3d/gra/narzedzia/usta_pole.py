@@ -20,6 +20,26 @@ def kapG(P, r, k=0.):
         R = max(ra, rb)+5; lo = np.minimum(a, b)-R; hi = np.maximum(a, b)+R; ox = [i for i in range(K[0]) if lo[0] <= X[i, 0, 0] <= hi[0]]; o = (slice(min(ox), max(ox)+1), slice(max(0, int((lo[1]-G.x0[1])/H)), int((hi[1]-G.x0[1])/H)+2), slice(max(0, int((lo[2]-G.x0[2])/H)), int((hi[2]-G.x0[2])/H)+2))
         x, y, z = X[o[0]], Yg[:, o[1]], Zg[..., o[2]]; d = b-a; u = np.clip(((x-a[0])*d[0]+(y-a[1])*d[1]+(z-a[2])*d[2])/max(d@d, 1e-9), 0, 1); q = np.sqrt((x-a[0]-u*d[0])**2+(y-a[1]-u*d[1])**2+(z-a[2]-u*d[2])**2)-(ra+(rb-ra)*u); Q[o] = np.minimum(Q[o], q) if not k else gmin(Q[o], q, k)
     return Q
+YB = lambda x: np.interp(x, [0, 7, 12, 16, 20], [-116.0, -115.2, -110.8, -107.8, -106.5])          # poziom brzegu dołków (przednia ściana gardła)
+GLD = lambda x: np.interp(x, [0, 1.5, 3.6, 4.8, 14.2], [3.8, 4.2, 4.5, 4.4, 0.])          # głębokość dołków [mm]; ku bokom łagodna pochylnia (ok. 44°), którą się wychodzi
+PZD = lambda z: sm(1439.4, 1434.4, z)*sm(1416.2, 1421.5, z)          # przód: stroma nasada języka; tył: grzbiet, z którego wyrasta liść nagłośni
+def dolki(L):
+    """Dołki nagłośniowe, celowo szersze i głębsze niż w atlasie (24.12, trzecie zgłoszenie użytkownika: „nagłośni nie ma w języku”): nasada języka urywa się stromo, za nią dwa dołki rozdzielone fałdem językowo-nagłośniowym pośrodkowym, dopiero za nimi, nisko, liść nagłośni (usta_siatka.py). Bochenek III 110, 142."""
+    # nasada języka opada stromiej niż w atlasie (do 5,4 mm głębiej, guzki migdałka zostają), więc już z grzbietu języka widać rów i stojącą za nim nagłośnię
+    ile = 5.4*sm(1459.5, 1446.5, Zg)*sm(1432., 1438., Zg)*sm(-102., -112., Yg)*sm(13., 7.5, X); ii, _, kk = np.meshgrid(*[np.arange(n, dtype='f4') for n in K], indexing='ij'); L = mc_(L, [ii, np.arange(K[1], dtype='f4')[None, :, None]+ile/H, kk], order=1, mode='nearest').astype('f4'); del ii, kk
+    x2, z2 = np.meshgrid(np.abs(gx-M), gz, indexing='ij'); yF = YB(x2)-GLD(x2)*PZD(z2); yF = yF+.30*np.sin(1.05*x2+.7*z2)*np.sin(.95*z2-.45*x2+1.)*PZD(z2)*sm(13.5, 9, x2); g1, g2 = np.gradient(yF, H); nm = np.sqrt(1+np.clip(g1**2+g2**2, 0, 9))[:, None]
+    TR = (yF[:, None]-Yg)/nm; TR = smax(smax(TR, Yg+107., 1.), Zg-1440.6, 1.); TR = smax(TR, (1416.6+(Yg+119.3)*.56-Zg)*.87, 1.2); TR = smax(TR, X-15.4, 1.2); L = gmin(L, TR, .9)
+    yV = np.interp(gz, [1404, 1408, 1417.5, 1420.5], [-111., -112., -116.2, -117.4])[None, None]; VE = smax(smax(smax((yV-Yg)*.9, Yg+109., .8), X-4.5, 1.2), np.abs(Zg-1413.2)-7.6, 1.); L = gmin(L, VE, .9)          # przednia ściana przedsionka krtani przechodzi gładko w tylną powierzchnię nagłośni
+    pb = lambda P: mc_(L, ((np.asarray(P, float)+[M, 0, 0]-G.x0)/H).T, order=1, mode='nearest')
+    def nad(x, z, h):          # punkt na podłodze (przednia ściana) pod osią, h mm nad nią
+        yy_ = np.arange(-98., -124., -.1) if x > 10 else np.arange(-106., -124., -.1); q = pb(np.stack([yy_*0+x, yy_, yy_*0+z], 1)) < 0; i = np.argmax(q); k = np.argmax(~q[i:]); return (x, yy_[i+k]+h, z)
+    # fałd językowo-nagłośniowy pośrodkowy: cienki grzebień na samym dnie; boczne: niskie wały na pochylni
+    L = smax(L, -kapG([(0, -118.2, 1436.4), (0, -118.0, 1433.6), (0, -118.3, 1429.), (0, -118.4, 1425.), (0, -118.0, 1421.8), (0, -116.8, 1419.2)], [.5, .85, 1.0, 1.1, 1.2, 1.0], .6), .9)
+    L = smax(L, -kapG([nad(10.4-.16*i, zz, -.45) for i, zz in enumerate(np.arange(1435.5, 1419.5, -2.))], [.6, .9, 1.05, 1.1, 1.1, 1.1, 1.0, .8], .6), 1.0)
+    # fałd gardłowo-nagłośniowy: od ściany bocznej do brzegu nagłośni, oddziela dołek od zachyłka gruszkowatego
+    L = smax(L, -kapG([nad(16.4-8.2*u, 1433.-12.2*u**.9, -.45) for u in np.linspace(0, 1, 8)], [1.3, 1.35, 1.4, 1.35, 1.3, 1.2, 1.1, .9], .7), 1.2)
+    # fałd nalewkowo-nagłośniowy: od wierzchołka chrząstki nalewkowatej do brzegu bocznego nagłośni (Bochenek III 142), coraz niższy
+    return smax(L, -kapG([(6.6, -102.6, 1422.8), (7.1, -105.4, 1422.6), (7.6, -108.4, 1422.), (7.8, -111.2, 1421.), (7.6, -113.8, 1419.2), (7.0, -116., 1416.8)], [2.3, 2.0, 1.65, 1.35, 1.15, 1.0], .8), 1.4)
 if __name__ == '__main__':
     N = np.load(T3+'/cache/us_pola.npz'); Pl = pickle.load(open(T3+'/cache/us_pola.pkl', 'rb'))['Pl']; w = WS(Yg); yq, zq = odwroc(Yg, Zg, w); tik('start', K)
     # ——— zęby (korony i korzenie z guzkami) i dziąsła
@@ -94,13 +114,6 @@ if __name__ == '__main__':
         wy = wy0*float(sm(1417, 1440, zz)); A2d.append((R-wy+1.3, e[1], zz)); A2z.append((R-wy*.3+3.4, e[1]+.4, zz))
     print('łuk podniebienno-gardłowy: wystaje', round(wy0, 1), 'mm na 1440, 0 na 1417'); A2b = gmin(kapG(A2d, 1.3, .8), kapG(A2z, 2.6, .8), 1.4)
     zc = 1421.2+7.*sm(-109.8, -103.6, Yg); GAR = gmin(GAR, smax(smax((zc-Zg)*.8, np.abs(X-7.4)-2.8, .9), np.abs(Yg+107.2)-3.4, .9), .9)          # przedni koniec fałdu nalewkowo-nagłośniowego opada łagodnie do nasady nagłośni (jest osobną bryłą), zamiast kończyć się uciętym guzem
-    FP = []          # fałd gardłowo-nagłośniowy: niski wał od ściany bocznej do brzegu nagłośni (jej nasada prawie się nie rusza)
-    for u in np.linspace(0, 1, 9): x_f, z_f = 16.8-9.6*u, 1436.5-14.5*u**.85; yy_ = np.arange(-95., -115., -.1); q = pb(np.stack([yy_*0+x_f, yy_, yy_*0+z_f], 1)) < 0; y_p = yy_[np.nonzero(q)[0][-1]] if q.any() else -104.; FP.append((x_f, y_p+(-109.2-y_p)*float(sm(.62, 1, u))+.15, z_f))
-    print('fałd gardłowo-nagłośniowy', np.round(FP, 1).tolist()); FPb = kapG(FP, [1.2, 1.35, 1.45, 1.45, 1.4, 1.35, 1.25, 1.15, 1.0], .8)
-    # fałd nalewkowo-nagłośniowy dochodzi do brzegu bocznego nagłośni coraz niższym wałem (Bochenek III 142: „od brzegu bocznego nagłośni do wierzchołka chrząstki nalewkowatej”), bez tępego końca
-    GAR = smax(GAR, -kapG([(6.6, -102.6, 1422.8), (7.1, -105.4, 1422.6), (7.5, -108.0, 1421.8), (7.7, -110.2, 1420.4), (7.6, -112., 1418.4)], [2.3, 2.0, 1.6, 1.25, 1.0], .8), 1.6)
-    # fałdy językowo-nagłośniowe: pośrodkowy i boczne (Bochenek III 110); między nimi dołki nagłośniowe
-    GAR = smax(GAR, -kapG([(0, -114.6, 1432.), (0, -115.0, 1427.), (0, -114.6, 1422.5), (0, -113.6, 1418.)], [.8, 1.25, 1.35, 1.2], .8), 1.2); GAR = smax(GAR, -kapG([(9.6, -112.4, 1433.), (9.2, -112.0, 1428.), (8.6, -111.8, 1423.), (7.8, -112., 1418.4)], [.8, 1.15, 1.2, 1.1], .8), 1.2)
-    PELt = np.minimum(tJ, sP)+.7*np.clip(1436-Zg, 0, 40); PELt = np.minimum(PELt, bK); GAR = smax(GAR, -PELt, .7); GAR = smax(GAR, -gmin(A2b, FPb, .5), 1.4); L = gmin(SAL, GAR, 1.2); L = np.where(Yg < -200, 9., L); L = gf(L, .75)
+    PELt = np.minimum(tJ, sP)+.7*np.clip(1436-Zg, 0, 40); PELt = np.minimum(PELt, bK); GAR = smax(GAR, -PELt, .7); GAR = smax(GAR, -A2b, 1.4); L = gmin(SAL, GAR, 1.2); L = np.where(Yg < -200, 9., L); L = dolki(L); L = gf(L, .75)
     from skimage.measure import label as lab_; tk = lab_(L >= 0); ile_ = np.bincount(tk.ravel()); wys = (tk > 0) & (tk != 1+np.argmax(ile_[1:])); print('oderwane kawałki tkanki usunięte:', int((ile_[1:] > 0).sum()-1), int(wys.sum()), 'wokseli'); L = np.where(wys, -.4, L); tik('gardło')
     zeby = np.minimum(tU, tL); np.savez_compressed(T3+'/cache/su_pole.npz', L=L.astype('f2'), zeby=zeby.astype('f2'), J=tJ.astype('f2'), GL=gL.astype('f2'), GU=gU.astype('f2'), SP=sP.astype('f2'), BK=bK.astype('f2'), dP=dP.astype('f2'), D2=D2.astype('f2'), x0=G.x0, krypty=KR_, NAGl=np.zeros(1), mig=np.array([MIG_C, u_, w_, MIG_O[2]]), oko=Pl['oko'], bg=BG, oslepy=Pl['oslepy'], PJ=PJ); tik('zapis')

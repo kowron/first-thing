@@ -3,7 +3,7 @@ import * as THREE from 'three'; import { bryla } from '../silnik/fizyka.js'; imp
 export const DL = 58, RH = 21; const C = { dno: barwa('#84284a'), g: barwa('#e4826e'), bl: barwa('#ffb08c'), zo: barwa('#c8d070') }, r0 = u => RH * sqrt(max(.02, 1 - (2 * u - 1) ** 4)) * (1 - .06 * sin(u * 9));
 export const JADRA = [{ s: 23, x: -7.5, y: 1.6, r: 7.0 }, { s: 36.5, x: 7.6, y: 3.6, r: 6.1 }], RER = { s: 12.5, x: -11 }, SER = { s: 27, x: 11.5 }, GOL = { s: 45, x: -5.5 }, GLI = { s: 13, x: 9.5 }, TL = { s: 46, x: 8.5 };
 export const hala = {
-  id: 'hepatocyt', n: 'Wnętrze hepatocytu', miara: r0, gest: .60, ln: 120, margines: .6, szew: 1, nastroj: { uMgla: '#a85466', uGlow: '#ffc49c', uGest: .0170, uNieboG: '#ffdccc', uNieboD: '#5c1e52', uKolKlucz: '#fff4e4', uKolLat: '#ffe2ba' },
+  id: 'hepatocyt', n: 'Wątroba · wnętrze hepatocytu', miara: r0, gest: .60, ln: 120, margines: .6, szew: 1, nastroj: { uMgla: '#a85466', uGlow: '#ffc49c', uGest: .0170, uNieboG: '#ffdccc', uNieboD: '#5c1e52', uKolKlucz: '#fff4e4', uKolLat: '#ffe2ba' },
   relief(s, th, w) { const c = max(0, cos(th)), x = w.r * sin(th); return w.r * .16 * c ** 3 + .75 * szum(s / 9, th * 9 / TAU, 9) + .28 * szum(s / 3.4, th * 24 / TAU, 24) + .9 * exp(-(((s - RER.s) / 5) ** 2 + ((x - RER.x) / 5) ** 2)) },
   barwa(s, th, i, k, m, w) { const g = cl(.6 - i.zag * .6); mieszaj(k, C.dno, C.g, .3 + .7 * g); mieszaj(k, k, C.bl, .3 * (.5 + .5 * szum(s / 8 + 3, th * 6 / TAU, 6))); const z = gl(6, 1.5, DL - s); mieszaj(k, k, C.zo, z * .55); m[0] = z; m[2] = .8; m[3] = 0 },
   // ściana: błona komórkowa od wewnątrz z siecią cienkich włókien pod spodem; na końcu świeci kanalik żółciowy

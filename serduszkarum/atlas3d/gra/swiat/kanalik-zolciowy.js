@@ -2,7 +2,7 @@
 import * as THREE from 'three'; import { V, barwa, materialSciany, GLSL_KRATA, kafle, kule, cl, gl, lerp, TAU, ziarno, szum, mieszaj, kr, niesione, materialZolci, ileKom, komN, MIARA, OBW, materialMikrokosmkow, LOD_MIKRO, LOD_MIKRO_TEL } from './watroba-tkanka.js'; import { C as CZ } from './przewod-zolciowy.js'; const { sin, cos, min, max, abs, exp, sqrt, PI, pow, hypot, floor, log2 } = Math;
 export const LK = 170, LH = 380; const C = { a: barwa('#d8704e'), b: barwa('#c65a5e'), cien: barwa('#8a3f3a'), zi: barwa('#b0a838') }, N1 = { uMgla: '#7e6c28', uGlow: '#f0cc70', uGest: .035, uNieboG: '#f0cea6', uNieboD: '#4e2432', uKolKlucz: '#fff2dc', uKolLat: '#ffe2b4', uWodaK: '#c8c03a' };
 export const kanalik = {
-  id: 'kanalik-zolciowy', n: 'Kanalik żółciowy', miara: () => MIARA, gest: .30, ln: 88, margines: .45, szew: 6, nastroj: N1,
+  id: 'kanalik-zolciowy', n: 'Wątroba · kanalik żółciowy', miara: () => MIARA, gest: .30, ln: 88, margines: .45, szew: 6, nastroj: N1,
   relief(s, th, w) { const sz = max(exp(-((kr(th) / .13) ** 2)), exp(-((kr(th, PI) / .13) ** 2))), k = w.k; return -k * .30 * sz * gl(1, 0, w.u * 0) + k * (.42 * szum(s / (k * 7), th * 4 / TAU, 4) + .16 * szum(s / (k * 2.4), th * 11 / TAU, 11)) },
   barwa(s, th, i, k, m, w) { const g = cl(.55 - i.zag * .8), lewa = gl(-.05, .05, sin(th)); mieszaj(k, C.a, C.b, lewa); mieszaj(k, C.cien, k, .3 + .7 * g); mieszaj(k, k, C.zi, .16 * gl(2.4, .3, abs(kr(th)))); { const a = abs(kr(th)), c = gl(.55, .85, a) * gl(PI - .14, PI - .34, a) * gl(3, 10, s) * gl(LK + 4, LK - 10, s); mieszaj(k, k, C.cien, c * .8); m[1] *= 1 - .55 * c } m[0] = lewa; m[2] = .85; m[3] = max(gl(.20, .10, abs(kr(th))), gl(.20, .10, abs(kr(th, PI)))) },
   material: o => materialSciany({ ...o, dziury: true, def: { BEZKAFLA: 1 }, zmienne: { tKom: { value: kafle.komorki() } }, funkcje: GLSL_KRATA + 'uniform sampler2D tKom; float swW;', tresc: `
@@ -19,7 +19,7 @@ export const kanalik = {
 };
 /** przejście w kanalik Heringa: hepatocyty ustępują cholangiocytom, światło szybko rośnie */
 export const hering = {
-  id: 'kanalik-heringa', n: 'Kanalik żółcionośny Heringa', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 9, nastroj: { uMgla: '#a06836', uGlow: '#ffcc80', uGest: .036, uNieboG: '#ffe0c0', uNieboD: '#642434', uKolKlucz: '#fff6dc', uKolLat: '#ffe8ae', uWodaK: '#d8b83a' },
+  id: 'kanalik-heringa', n: 'Wątroba · kanalik Heringa', miara: () => MIARA, gest: .30, ln: 84, margines: .42, szew: 9, nastroj: { uMgla: '#a06836', uGlow: '#ffcc80', uGest: .036, uNieboG: '#ffe0c0', uNieboD: '#642434', uKolKlucz: '#fff6dc', uKolLat: '#ffe8ae', uWodaK: '#d8b83a' },
   relief(s, th, w) { const su = w.rura.miarka(s); return (w.r * .17 * komN(su, th, 10) - w.r * .03) * gl(20, 70, w.s1 - s) }, barwa(s, th, i, k, m, w) { mieszaj(k, CZ.bok, CZ.gora, cl(.5 - i.zag)); m[0] = ileKom(w.r, .1); m[2] = .7; m[3] = .6 * gl(2.2, .2, abs(kr(th))) }, material: o => materialZolci(o),
   karty: [{ karta: 'k-16-hering', u: .45, th: .75 }], wejscia: [], zapis: [], groza: [],
 };

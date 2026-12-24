@@ -70,6 +70,13 @@ Cała trasa rozdziału 15 w jednej grze, w obie strony, bez ekranów ładowania:
 - **Czwarta fala (budowa n5, próba 13):** jelita, wątroba z drogami żółciowymi, trzustka i ślinianki obejrzane oczami gracza; dzienniki GRA-OCZAMI-JELITA, -WATROBA, -TRZUSTKA (tam też lista tego, co zostało).
 - Po zmianie brył w miejscach grupy 5: `W2R=<budowa> node gra/narzedzia/b5_podpisy.js gra`, potem budowa jeszcze raz.
 
+## 0g. Dzień 24.12 (po próbie 13; dzienniki GRA-KAMERA, -USTA-GARDLO, -UJSCIA, -PYTANIA-PO-SWIECIE, -PYTANIA-S2, -KONTROLA-S2)
+- **Kamera** (silnik/kamera.js, nowy; zastępuje opis z działu 0): kulka z zapasem 0,42 wysokości maskotki, ślizga się po ścianach; kierunek ustawia tylko palec. Bryły bliżej niż ok. 1–1,4 rozpływają się. Zmiana rozmiaru okna rysuje klatkę od razu (dawniej zostawało puste płótno). Sprawdzian: narzedzia/kam_ucieka.js, kam_wsz.sh.
+- **Nagłośnia** stoi osobno za językiem: rów z dołkami nagłośniowymi, fałd pośrodkowy, dopiero dalej liść.
+- **Fizyka:** na stromym boku maskotka bez gałki stoi, na krawędzi zatrzymuje się na 0,4 s.
+- **Boczne ujścia** (swiat/ujscie.js): lejek zrośnięty ze ścianą, zwężony; żadnych nowych tuneli (decyzja użytkownika). Miejsca w wątrobie nazywają się „Wątroba · …”.
+- **Pytania:** żadnych w trakcie chodzenia; po każdym świecie (13) 5 pytań, zaliczenie od 4 + komplet kuleczek. Trudne pytania na koniec świata: tresc2/pytania_S2.json (źródłem jest ten plik, nie cache/pyt2).
+
 ## 1. Pomysł techniczny (dlaczego można zmniejszyć się 500 razy bez cięcia)
 - **Rysujemy zawsze w jednostkach maskotki**: stoi w punkcie (0,0,0) i ma wysokość 1, a cały świat jest dzielony przez jej skalę `k` [mm]. Pozycje liczy JavaScript w liczbach podwójnej dokładności, karta graficzna dostaje już małe liczby. Dlatego przejście z 4 mm do 8 µm jest zwykłym ruchem.
 - **`silnik/rura.js`**: świat to rury zamknięte dookoła. Punkt = (s wzdłuż osi, kąt `th`: 0 = podłoga, + w prawo, wysokość). Rama (T przód, B prawo, U góra) jest przenoszona równolegle, więc „dół” zawsze jest dolną ścianą. `R(s,th)` = promień − `relief` z falami; ta sama funkcja daje siatkę, kolizje i kamerę. `fale[4]` = zwężenia ruchome (perystaltyka, zwieracze), liczone też w cieniowaniu.

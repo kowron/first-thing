@@ -7,5 +7,5 @@ export default {
   ruch: { okres: 10, podn: [.40, .47, .74, .84], nagl: [.46, .53, .72, .81], fala: [.50, .74], zwieracz: [.56, .62, .76, .82] },
   stan(t) { const R = this.ruch, p = (t % R.okres) / R.okres, o = a => gl(a[0], a[1], p) * gl(a[3], a[2], p); return { p, podn: o(R.podn), nagl: o(R.nagl), fala: cl((p - R.fala[0]) / (R.fala[1] - R.fala[0])), otw: o(R.zwieracz) } },
   zastosuj(st, dt) { const u = RUCH.uPodn, v = RUCH.uNagl; u.value = lerp(u.value, st.podn, Math.min(1, dt * 14)); v.value = lerp(v.value, st.nagl, Math.min(1, dt * 14)) },
-  karty: [{ karta: 'k-gardlo-tab-ciesn', s: 80, x: 3 }, { karta: 'k-gardlo-migdalek-jezykowy', s: 85, x: -5 }, { karta: 'k-gardlo-zapalenie', s: 84, x: 8 }, { karta: 'k-gardlo-tab', s: 97, x: 0 }, { karta: 'k-gardlo-sluzowka', s: 99, x: -9 }],
+  karty: [{ karta: 'k-gardlo-tab-ciesn', s: 80, x: 3 }, { karta: 'k-gardlo-migdalek-jezykowy', s: 85, x: -5 }, { karta: 'k-gardlo-zapalenie', s: 84, x: 8 }, { karta: 'k-gardlo-tab', s: 93, x: 0 }, { karta: 'k-gardlo-sluzowka', s: 95, x: -11 }],
 };

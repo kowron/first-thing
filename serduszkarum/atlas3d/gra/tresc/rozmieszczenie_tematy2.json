@@ -28,32 +28,32 @@
 {"id":"prazki#1","n":"Komórka przewodu prążkowanego","kr":"przewody-slinianek","s":10.78,"x":0,"r":4.2,"karty":[["k-16-komorka-prazkowana",10.78,0]]},
 {"id":"prazki#2","n":"Komórka przewodu prążkowanego","kr":"przewody-slinianek","s":55.764,"x":0,"r":4.2,"karty":[["k-16-mitochondria-prazkow",55.764,0]]}]},"okolica":{"miejsca":[
 {"id":"okolica#1","n":"Wokół pęcherzyka: komórki mioepitelialne","kr":"przyuszna","s":34.786,"x":1.857,"r":4.2,"karty":[["k-16-mioepitelialne",32.059,-1.625],["k-16-iga-slina",32.059,5.338],["k-16-unerwienie-slinianek",37.513,1.857]]}],"usun":["iga@500"]},"zolc":{"miejsca":[
-{"id":"zolc#1","n":"Przewody żółciowe w wątrobie","kr":"drogi-zolciowe","s":18.589,"x":0,"r":4.2,"karty":[["k-16-przewody-lacza-sie",18.589,0]]},
+{"id":"zolc#1","n":"Wątroba · przewody żółciowe","kr":"drogi-zolciowe","s":18.589,"x":0,"r":4.2,"karty":[["k-16-przewody-lacza-sie",18.589,0]]},
 {"id":"zolc#2","n":"Przewód wątrobowy wspólny","kr":"drogi-zolciowe","s":37.901,"x":0,"r":4.2,"karty":[["k-16-watroba",37.901,0]]},
 {"id":"zolc#3","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":98.198,"x":0.734,"r":4.2,"karty":[["k-16-cholangiocyty",98.198,0.734]]},
 {"id":"zolc#4","n":"Przewód żółciowy wspólny","kr":"drogi-zolciowe","s":110.268,"x":0.345,"r":4.2,"karty":[["k-16-przewod-zolciowy",110.268,0.345]]},
 {"id":"zolc#5","n":"Bańka wątrobowo-trzustkowa","kr":"drogi-zolciowe","s":122.475,"x":0.338,"r":4.2,"karty":[["k-16-banka",122.475,0.338]]}]},"pecherzyk":{"miejsca":[
 {"id":"pecherzyk#1","n":"Pęcherzyk żółciowy","kr":"pecherzyk-zolciowy","s":11.751,"x":0,"r":4.2,"karty":[["k-16-pecherzyk",11.751,0,6.6]]}]},"przewodzik":{"miejsca":[
-{"id":"przewodzik#1","n":"Przewód żółciowy międzypłacikowy","kr":"drogi-zolciowe","s":225.594,"x":0,"r":4.2,"karty":[["k-16-komorki-macierzyste",225.594,-14.015],["k-16-miedzyplacikowe",225.594,14.015]]}]},"kanalik":{"miejsca":[
-{"id":"kanalik#1","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":29.94,"x":0,"r":4.2,"karty":[["k-16-kanalik-zolciowy",29.94,0]]},
-{"id":"kanalik#2","n":"Kanalik żółciowy","kr":"hepatocyt-kr","s":108.515,"x":0,"r":4.2,"karty":[["k-16-sklad-zolci",108.515,0]]},
-{"id":"kanalik#3","n":"Kanalik żółcionośny Heringa","kr":"hepatocyt-kr","s":381.944,"x":0,"r":4.2,"karty":[["k-16-hering",381.944,0]]}]},"wrotna":{"miejsca":[
-{"id":"wrotna#1","n":"Przestrzeń wrotna: triada wątrobowa","kr":"placik","s":13,"x":0,"r":4.2,"karty":[["k-16-przestrzen-wrotna",13,0]]}]},"zrazik":{"miejsca":[
-{"id":"zrazik#1","n":"Zrazik wątrobowy","kr":"placik","s":21,"x":3,"r":4.2,"karty":[["k-16-zatoki",21,3]]},
-{"id":"zrazik#2","n":"Zrazik wątrobowy","kr":"placik","s":36,"x":4,"r":4.2,"karty":[["k-16-strefa-1",36,4]]},
-{"id":"zrazik#3","n":"Zrazik wątrobowy","kr":"placik","s":53.5,"x":-2,"r":4.2,"karty":[["k-16-kupffer",53.5,-3.5],["k-16-siateczkowe",53.5,-0.5]]},
-{"id":"zrazik#4","n":"Zrazik wątrobowy","kr":"placik","s":76.5,"x":-2,"r":4.2,"karty":[["k-16-marskosc",76.5,-2]]}]},"zatoka":{"miejsca":[
-{"id":"zatoka#1","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":14,"x":0,"r":4.2,"karty":[["k-16-srodblonek-okienka",14,0]]},
-{"id":"zatoka#2","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":51,"x":0,"r":4.2,"karty":[["k-16-gwiazdziste",51,0]]},
-{"id":"zatoka#3","n":"Przestrzeń okołozatokowa (Dissego)","kr":"hepatocyt-kr","s":82,"x":0,"r":4.2,"karty":[["k-16-wymiana",82,0]]}]},"hepatocyt":{"miejsca":[
-{"id":"hepatocyt#1","n":"Wnętrze hepatocytu","kr":"hepatocyt-kr","s":16.5,"x":0,"r":4.2,"karty":[["k-16-hepatocyt-wnetrze",15.325,-1.5],["k-16-rer",15.325,1.5],["k-16-przypadek-gierke",17.675,0]]},
-{"id":"hepatocyt#2","n":"Wnętrze hepatocytu","kr":"hepatocyt-kr","s":37,"x":0,"r":4.2,"karty":[["k-16-mitochondria",37,-1.5],["k-16-glikogen",37,1.5]]}]},"zyly":{"miejsca":[
-{"id":"zyly#1","n":"Żyła środkowa","kr":"placik","s":61,"x":0,"r":4.2,"karty":[["k-16-zyla-srodkowa",61,-1.5],["k-16-strefa-trzecia",61,1.5]]},
-{"id":"zyly#2","n":"Żyła zbiorcza","kr":"placik","s":222.292,"x":0,"r":4.2,"karty":[["k-16-placik",221.117,-1.5],["k-16-placik-wrotny",221.117,1.5],["k-16-gronko",223.467,0]]},
-{"id":"zyly#3","n":"Żyła wątrobowa","kr":"placik","s":401.678,"x":0,"r":4.2,"karty":[["k-16-regeneracja",401.678,0]]}]},"siateczka":{"miejsca":[
-{"id":"siateczka#1","n":"Siateczka gładka hepatocytu","kr":"hepatocyt-kr","s":44,"x":-58,"r":4.2,"karty":[["k-16-ser",44,-58]]},
-{"id":"siateczka#2","n":"Siateczka gładka hepatocytu","kr":"hepatocyt-kr","s":93,"x":-5,"r":4.2,"karty":[["k-16-bilirubina",91.825,-6.5],["k-16-zoltaczka-noworodka",91.825,-3.5],["k-16-przypadek-zoltaczka",94.175,-5]]},
-{"id":"siateczka#3","n":"Siateczka gładka hepatocytu","kr":"hepatocyt-kr","s":177.5,"x":-1,"r":4.2,"karty":[["k-16-zolc-z-ser",177.5,-2.5],["k-16-bilirubina-droga",177.5,0.5]]}]},"nablonek":{"miejsca":[
+{"id":"przewodzik#1","n":"Wątroba · przewód międzypłacikowy","kr":"drogi-zolciowe","s":225.594,"x":0,"r":4.2,"karty":[["k-16-komorki-macierzyste",225.594,-14.015],["k-16-miedzyplacikowe",225.594,14.015]]}]},"kanalik":{"miejsca":[
+{"id":"kanalik#1","n":"Wątroba · kanalik żółciowy","kr":"hepatocyt-kr","s":29.94,"x":0,"r":4.2,"karty":[["k-16-kanalik-zolciowy",29.94,0]]},
+{"id":"kanalik#2","n":"Wątroba · kanalik żółciowy","kr":"hepatocyt-kr","s":108.515,"x":0,"r":4.2,"karty":[["k-16-sklad-zolci",108.515,0]]},
+{"id":"kanalik#3","n":"Wątroba · kanalik Heringa","kr":"hepatocyt-kr","s":381.944,"x":0,"r":4.2,"karty":[["k-16-hering",381.944,0]]}]},"wrotna":{"miejsca":[
+{"id":"wrotna#1","n":"Wątroba · przestrzeń wrotna","kr":"placik","s":13,"x":0,"r":4.2,"karty":[["k-16-przestrzen-wrotna",13,0]]}]},"zrazik":{"miejsca":[
+{"id":"zrazik#1","n":"Wątroba · zrazik","kr":"placik","s":21,"x":3,"r":4.2,"karty":[["k-16-zatoki",21,3]]},
+{"id":"zrazik#2","n":"Wątroba · zrazik","kr":"placik","s":36,"x":4,"r":4.2,"karty":[["k-16-strefa-1",36,4]]},
+{"id":"zrazik#3","n":"Wątroba · zrazik","kr":"placik","s":53.5,"x":-2,"r":4.2,"karty":[["k-16-kupffer",53.5,-3.5],["k-16-siateczkowe",53.5,-0.5]]},
+{"id":"zrazik#4","n":"Wątroba · zrazik","kr":"placik","s":76.5,"x":-2,"r":4.2,"karty":[["k-16-marskosc",76.5,-2]]}]},"zatoka":{"miejsca":[
+{"id":"zatoka#1","n":"Wątroba · przestrzeń okołozatokowa","kr":"hepatocyt-kr","s":14,"x":0,"r":4.2,"karty":[["k-16-srodblonek-okienka",14,0]]},
+{"id":"zatoka#2","n":"Wątroba · przestrzeń okołozatokowa","kr":"hepatocyt-kr","s":51,"x":0,"r":4.2,"karty":[["k-16-gwiazdziste",51,0]]},
+{"id":"zatoka#3","n":"Wątroba · przestrzeń okołozatokowa","kr":"hepatocyt-kr","s":82,"x":0,"r":4.2,"karty":[["k-16-wymiana",82,0]]}]},"hepatocyt":{"miejsca":[
+{"id":"hepatocyt#1","n":"Wątroba · wnętrze hepatocytu","kr":"hepatocyt-kr","s":16.5,"x":0,"r":4.2,"karty":[["k-16-hepatocyt-wnetrze",15.325,-1.5],["k-16-rer",15.325,1.5],["k-16-przypadek-gierke",17.675,0]]},
+{"id":"hepatocyt#2","n":"Wątroba · wnętrze hepatocytu","kr":"hepatocyt-kr","s":37,"x":0,"r":4.2,"karty":[["k-16-mitochondria",37,-1.5],["k-16-glikogen",37,1.5]]}]},"zyly":{"miejsca":[
+{"id":"zyly#1","n":"Wątroba · żyła środkowa","kr":"placik","s":61,"x":0,"r":4.2,"karty":[["k-16-zyla-srodkowa",61,-1.5],["k-16-strefa-trzecia",61,1.5]]},
+{"id":"zyly#2","n":"Wątroba · żyła zbiorcza","kr":"placik","s":222.292,"x":0,"r":4.2,"karty":[["k-16-placik",221.117,-1.5],["k-16-placik-wrotny",221.117,1.5],["k-16-gronko",223.467,0]]},
+{"id":"zyly#3","n":"Wątroba · żyła wątrobowa","kr":"placik","s":401.678,"x":0,"r":4.2,"karty":[["k-16-regeneracja",401.678,0]]}]},"siateczka":{"miejsca":[
+{"id":"siateczka#1","n":"Wątroba · siateczka gładka","kr":"hepatocyt-kr","s":44,"x":-58,"r":4.2,"karty":[["k-16-ser",44,-58]]},
+{"id":"siateczka#2","n":"Wątroba · siateczka gładka","kr":"hepatocyt-kr","s":93,"x":-5,"r":4.2,"karty":[["k-16-bilirubina",91.825,-6.5],["k-16-zoltaczka-noworodka",91.825,-3.5],["k-16-przypadek-zoltaczka",94.175,-5]]},
+{"id":"siateczka#3","n":"Wątroba · siateczka gładka","kr":"hepatocyt-kr","s":177.5,"x":-1,"r":4.2,"karty":[["k-16-zolc-z-ser",177.5,-2.5],["k-16-bilirubina-droga",177.5,0.5]]}]},"nablonek":{"miejsca":[
 {"id":"nablonek#1","n":"Między komórkami nabłonka pęcherzyka","kr":"pecherzyk-zolciowy","s":26,"x":0,"r":4.2,"karty":[["k-16-pompy-sodowe",26,0]]}]},"kamienie-zolciowe":{"miejsca":[
 {"id":"kamienie-zolciowe#1","n":"Pęcherzyk z kamieniami","kr":"pecherzyk-zolciowy","s":219,"x":0,"r":4.2,"karty":[["k-16-pecherzyk-sciana",219,0]]},
 {"id":"kamienie-zolciowe#2","n":"Pęcherzyk z kamieniami","kr":"pecherzyk-zolciowy","s":345,"x":0,"r":4.2,"karty":[["k-16-zageszczanie",345,0]]}]},"zyla-wrotna":{"miejsca":[

@@ -43,8 +43,10 @@ na(np.clip((-168-y)/6, 0, 1)*.6, 'c94f58'); na(jez, 'd8646a'); na(przed, 'e07d7c
 zd = pr(ZE, v+n*.2); na(dz*np.exp(-(np.clip(zd-.2, 0, 9)/1.0)**2)*.35, 'ffc4b8'); kol *= (.93+.14*RD.random((40, 40, 40)).astype('f4')[(v[:, 0]*.2).astype(int) % 40, (v[:, 1]*.2).astype(int) % 40, (v[:, 2]*.2).astype(int) % 40])[:, None]*0+1
 wk = np.clip(pr(gf(LZ, .8)-gf(LZ, 3.2), v)/.55, -1, 1)*(z < 1486)          # wklęsłość (+) i grzbiety (−)
 na(np.clip(wk, 0, 1)*(.42-.36*pod)*(1-mg*.4), 'a5333f'); na(np.clip(-wk, 0, 1)*.38*(1-pod), 'ffcdbd')
+# dołki nagłośniowe: ciemniejsza, głęboka śluzówka bez guzków migdałka (granica z nasadą języka widoczna z grzbietu)
+wdo = np.maximum(np.clip((YB(ax_)-y-.5)/2.2, 0, 1)*np.clip((1438.6-z)/2.5, 0, 1), .85*np.clip((1446.5-z)/6.5, 0, 1)*np.clip((-112.2-y)/2., 0, 1)*np.clip((11.5-ax_)/2.5, 0, 1))*np.clip((z-1416.5)/2, 0, 1); fal = np.clip((1.9-ax_)/.7, 0, 1)*np.clip((y+119.5)/.7, 0, 1)*wdo; na(wdo*(1-fal)*(.90-.5*np.clip(-wk, 0, 1)), '7c1c38'); na(fal, 'e4857a'); ao = ao*(1-.46*wdo*(1-fal)); na(np.clip((1418.5-z)/3, 0, 1)*np.clip((5.6-ax_)/1.5, 0, 1)*np.clip((-104-y)/3, 0, 1)*.7, '7c1f3c')          # i wejście do krtani
 # ruch podniebienia miękkiego: 0 przy kości, 1 na brzegu wolnym; języczek
-sm_ = lambda a, b, q: (lambda t: t*t*(3-2*t))(np.clip((q-a)/(b-a), 0, 1)); bl = np.minimum(F['SP'], F['BK']); rp = np.clip((y+129)/20, 0, 1)*(1-sm_(.9, 3.4, bl))*np.maximum(sm_(1452, 1468, z), 1-sm_(3.2, 5.5, ax_))*(1-sm_(9.0, 17.5, ax_))*(z < 1486)*(1-sm_(-103.6, -101.2, y))*sm_(1.12, 1.75, np.sqrt((q@u0/9.6)**2+(q@w0/4.9)**2+(q@o0/5.2)**2)); mix = np.stack([przed, np.clip(dz+pod, 0, 1), rp, np.clip(tyl+mg, 0, 1)], 1)
+sm_ = lambda a, b, q: (lambda t: t*t*(3-2*t))(np.clip((q-a)/(b-a), 0, 1)); bl = np.minimum(F['SP'], F['BK']); rp = np.clip((y+129)/20, 0, 1)*(1-sm_(.9, 3.4, bl))*np.maximum(sm_(1452, 1468, z), 1-sm_(3.2, 5.5, ax_))*(1-sm_(9.0, 17.5, ax_))*(z < 1486)*(1-sm_(-103.6, -101.2, y))*sm_(1.12, 1.75, np.sqrt((q@u0/9.6)**2+(q@w0/4.9)**2+(q@o0/5.2)**2)); mix = np.stack([przed, np.clip(dz+pod, 0, 1), rp, np.clip(tyl*(1-wdo)+mg, 0, 1)], 1)
 def koduj(a): a = np.ascontiguousarray(a); return base64.b64encode(a.tobytes()).decode()
 def morton(P): q = ((P-P.min(0))/np.ptp(P, axis=0).max()*1023).astype('i8'); r = np.zeros(len(P), 'i8'); [r.__ior__(((q[:, k] >> b_) & 1) << (3*b_+k)) for b_ in range(10) for k in range(3)]; return r
 def kolejnosc(t):
@@ -89,7 +91,7 @@ for k_, d in Zb.items():
     a_ = ao_(V, nv); O['zeby'].append(dict(id=k_, **pakuj(V, T, nv, k=np.c_[np.clip(h, 0, 1), a_])))
 tik('zęby', sum(z['nt'] for z in O['zeby'])*2)
 # nagłośnia: cienki, sprężysty listek (Bochenek III 110, 142): obrys i zagięcie zmierzone na siatce atlasu (o-naglosnia; narzedzia/nagl_pomiar.mjs), grubość ok. 1,5 mm, brzeg wolny ku górze i lekko ku językowi; w spoczynku odchylona od nasady języka, więc między nimi są dołki nagłośniowe
-def nagl_zegnij(P, K, b=(-113.6, 1416.), A=(.262, .965), Lu=23.2):          # to samo gięcie co w usta-material.js i fizyka.js
+def nagl_zegnij(P, K, b=(-117.4, 1417.5), A=(.656, .755), Lu=20.):          # to samo gięcie co w usta-material.js i fizyka.js
     d = P[:, 1:]-np.array(b); u = d@np.array(A); w = d[:, 0]*A[1]-d[:, 1]*A[0]; f = K*u/Lu; l = Lu/K; U = np.where(u > 0, l*np.sin(f)-w*np.sin(f), u); W = np.where(u > 0, l*(1-np.cos(f))+w*np.cos(f), w); return np.c_[P[:, 0], b[0]+U*A[0]+W*A[1], b[1]+U*A[1]-W*A[0]]
 uu = np.array([-5., -3, -1.5, 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 21.5, 22.8, 23.7, 24.2, 24.4]); XX = np.array([1.6, 2.8, 4.2, 5.5, 6.9, 7.5, 8.0, 8.15, 8.25, 8.35, 8.2, 7.95, 7.45, 6.55, 5.4, 3.95, 2.5, 1.3, .05])
 from scipy.interpolate import PchipInterpolator as Pch
@@ -101,7 +103,7 @@ for strona in (-1, 1):
         for a in al: x_ = a*float(fX(u)); h_ = .5*float(fg(u))*max(1-abs(a)**2.6, 0)**.5*min(1, ((24.4-u)/1.6+.02))**.5; P_.append((x_, float(fc(u))+float(fb(u))*(x_/8.)**2+strona*h_, u))
     for i in range(nu_):
         for k in range(na_): a, b, c, d = b0+i*(na_+1)+k, b0+i*(na_+1)+k+1, b0+(i+1)*(na_+1)+k, b0+(i+1)*(na_+1)+k+1; T_ += [(a, c, b), (b, c, d)] if strona > 0 else [(a, b, c), (b, d, c)]
-P_ = np.array(P_); A_ = np.array([.262, .965]); V = np.c_[P_[:, 0]+M, -113.6+P_[:, 2]*A_[0]+P_[:, 1]*A_[1], 1416.+P_[:, 2]*A_[1]-P_[:, 1]*A_[0]]; V = nagl_zegnij(V, .5); from trimesh import Trimesh
+P_ = np.array(P_)*[.95, .95, .86]; A_ = np.array([.656, .755]); V = np.c_[P_[:, 0]+M, -117.4+P_[:, 2]*A_[0]+P_[:, 1]*A_[1], 1417.5+P_[:, 2]*A_[1]-P_[:, 1]*A_[0]]; V = nagl_zegnij(V, .40); from trimesh import Trimesh
 _, j1, j2 = np.unique(np.round(V, 3), axis=0, return_index=True, return_inverse=True); V = V[j1]; T = j2.ravel()[np.array(T_)]; T = T[(T[:, 0] != T[:, 1]) & (T[:, 1] != T[:, 2]) & (T[:, 0] != T[:, 2])]
 if objetosc(V, T) < 0: T = T[:, ::-1]
 tm = Trimesh(V, T, process=False); nn_ = np.asarray(tm.vertex_normals); O['naglosnia'] = pakuj(np.asarray(V), np.asarray(T), nn_, k=np.c_[np.ones(len(V)), np.ones(len(V))]); print('nagłośnia', len(V), 'wierzchołków', len(T), 'trójkątów', V.min(0).round(1), V.max(0).round(1))

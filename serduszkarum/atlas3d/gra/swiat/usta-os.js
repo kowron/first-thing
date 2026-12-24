@@ -1,5 +1,7 @@
 // Oś i skala górnej drogi: wargi → jama ustna → gardło → przełyk → wpust (mm świata atlasu). Tej samej rury używa gra i narzędzie liczące mapy podłogi (narzedzia/usta_mapy.mjs).
 import { Rura, cl, gl, lerp } from '../silnik/rura.js';
+/** nagłośnia: nasada [y, z], kierunek listka [y, z], długość czynna, kąt domknięcia przy połykaniu – wspólne dla cieniowania, zderzeń i map (te same liczby w narzedzia/usta_siatka.py) */
+export const NAG = { b: [-117.4, 1417.5], a: [.656, .755], L: 20, kat: .85 };
 export const M = -.65; // płaszczyzna pośrodkowa głowy
 const SALA = [[-187.8, 1449], [-182, 1449.6], [-174, 1452.4], [-166, 1457], [-157, 1462.6], [-147, 1465.8], [-136, 1467.2], [-126, 1466.6], [-118, 1463.6], [-112, 1458.8], [-107.6, 1452.6], [-104.4, 1445.6], [-102, 1437.8], [-99.8, 1429.6], [-97.6, 1421], [-95.8, 1412.6]].map(p => [M, ...p]).concat([[.2, -94.4, 1405], [2, -93.2, 1397.6], [4.2, -92.5, 1390.6]]);
 // wielkość maskotki [mm] wzdłuż osi: [z albo y punktu osi → k]

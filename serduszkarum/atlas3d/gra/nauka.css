@@ -77,3 +77,10 @@
 .gra-stoi>.gra-karta .gra-nizej.w,.gra-stoi>.gra-karta .gra-nizej.w *{visibility:hidden}
 .gra-niski .gra-menu .gra-przyciski{grid-template-columns:1fr 1fr;gap:7px}.gra-niski .gra-menu .gra-przyciski>.gra-glowny{grid-column:1/-1}.gra-niski .gra-menu .gra-przyciski button{padding:7px 12px;min-height:46px;font-size:calc(15px * var(--lit))}
 .gra:has(>.gra-karta.cala.w:not(.zw))>.gra-wsk{display:none}
+/* PYTANIA PO ŚWIECIE (24.12): propozycja, wynik z pięciu, guziki na liście światów i mapie */
+.gra>.gra-karta.gra-nau .tr p.nau-duze{font-weight:800;font-size:calc(19px * var(--lit));line-height:1.2;color:#3b1466;margin:4px 0 6px;text-wrap:balance}
+.nau-wyn5{display:flex;align-items:center;gap:5px;margin:6px 0 0!important}.nau-wyn5 i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#d2573b;color:#fff}.nau-wyn5 i.ok{background:#3d8a4e}.nau-wyn5 svg{width:16px;height:16px}.nau-wyn5 b{margin-left:5px;font-weight:800;color:#3b1466;white-space:nowrap}
+.gra-nau .nau-lista .gra-link span{min-width:0;text-align:left}.gra-nau .nau-lista .gra-link small{font-weight:500}
+.gra .nau-zolty,.gra .gra-tem .nau-zolty{background:#ffd45e;color:#43102e}.gra .gra-mapa-tem.nau-zolty{padding:0 14px;border-radius:14px;text-decoration:none;margin-bottom:8px}.gra-mapa-tem.nau-zolty svg{width:20px;height:20px}
+.gra-tl.pyt i{background:#ffd45e;color:#43102e;width:15px;height:15px;font-weight:900;font-size:11px}
+.gra-stoi>.gra-tban{opacity:0;visibility:hidden}
