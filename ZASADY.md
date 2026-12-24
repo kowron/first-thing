@@ -26,6 +26,7 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 ## Podręcznik (notatki) = cała anatomia z Bochenka (zasada użytkownika, 24.12.2026)
 - Anatomia pokryta „na 1000%”, zdanie po zdaniu, ale własnymi słowami i czytelniej niż w książce. Zgodna ma być nie tylko treść, ale i narracja: określenia kształtu, barwy, porównania i liczby takie jak u Bochenka (prowadzący o nie pyta: „nerkowaty”, a nie „owalny”).
 - Pomijamy: streszczenia, unerwienie, chłonkę, zmienności, wady, choroby, praktykę lekarską, rozwój, cytologię i histologię. Reszty nie skracać „bo zwięźlej”: po odjęciu tych rzeczy długość ma wyjść podobna. Na siłę nie wydłużać.
+- **Wyjątek:** jeśli o temat pyta baza pytań, opisujemy go w pełni i szerzej niż odpowiedź w bazie, nawet gdy to rozwój, komórki, czynność, choroba, nerwy albo praktyka (np. zstępowanie jąder, nefron, cewnikowanie, uchyłek Meckela, łykanie).
 - Sposób pracy: rejestr zdań książki (co potrzebne, co nie), potem scalony tekst, potem osobna kontrola każdego zdania.
 - Pokarmowy: studenci mają przypięte notatki, więc akapity zostają, a braki dochodzą obok; każda notatka ma trafić na właściwe miejsce. Moczowo-płciowy można przepisywać swobodniej.
 - Nowe ryciny tylko za zgodą użytkownika, z uzasadnieniem, dopiero po przepisaniu rozdziałów.
