@@ -23,7 +23,7 @@ export const KRAINY = [
 ];
 export const KR = Object.fromEntries(KRAINY.map(k => [k.id, k]));
 /** karty rozdz. 15 przypisane do nowego miejsca (wnętrza) → kraina, z której się tam schodzi */
-export const WNETRZA = { 'las-brodawek': 'usta', 'zawiazek-zeba': 'usta', 'pod-sluzem': 'dno-trzon', 'komorka-okladzinowa': 'dno-trzon', 'komorka-dokrewna': 'dwunastnica', enterocyt: 'czcze', 'splot-nerwowy': 'czcze', 'miedzy-kolonocytami': 'okreznica', 'sciana-wyrostka': 'wyrostek' };
+export const WNETRZA = { 'las-brodawek': 'usta', 'zawiazek-zeba': 'usta', 'pryzmaty-szkliwa': 'usta', 'kanalik-zebiny': 'usta', 'przelyk-barretta': 'przelyk', 'pod-sluzem': 'dno-trzon', 'komorka-okladzinowa': 'dno-trzon', 'komorka-glowna-wnetrze': 'dno-trzon', 'komorka-dokrewna': 'dwunastnica', enterocyt: 'czcze', 'splot-nerwowy': 'czcze', 'miedzy-kolonocytami': 'okreznica', 'naczynie-mleczowe': 'czcze', 'polip-i-uchylek': 'okreznica', 'sploty-odbytu': 'kanal', 'sciana-wyrostka': 'wyrostek' };
 const TORY_KOL = ['p-jama-ustna', 'p-gardlo-czesc-nosowa', 'p-gardlo', 'p-przelyk', 'p-zoladek', 'p-dwunastnica', 'p-jelito-czcze', 'p-jelito-krete', 'p-jelito-slepe', 'p-wyrostek-robaczkowy', 'p-okreznica-wstepujaca', 'p-okreznica-poprzeczna', 'p-okreznica-zstepujaca', 'p-okreznica-esowata', 'p-odbytnica'];
 
 /** nazwa miejsca podawana przez grę → kraina (nazwy odcinków z trasy i z krain) */

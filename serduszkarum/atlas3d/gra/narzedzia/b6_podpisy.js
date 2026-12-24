@@ -1,0 +1,30 @@
+// node narzedzia/b6_podpisy.js – bierze miejsca podpisów z żywych światów (podpisyM, podpisyZ) budowy cache/pt/b6 i zapisuje podpisy_B6.json; „wstaw plik” dopisuje je do pliku w układzie tresc/podpisy.json (można powtarzać)
+const fs = require('fs'), path = require('path'), K = path.dirname(__dirname);
+const ST = {
+  'b6-sciana': ['ściana naczynia mleczowego (lakteala)', '', 'Lacteal', 'J', '335–336, 341', 'Szerokie włosowate naczynie limfatyczne w osi kosmka.'],
+  'b6-szczelina': ['wejście do naczynia mleczowego', '', '', 'J', '335, 338–339', 'Tędy chylomikrony wnikają do chłonki włosowatych naczyń limfatycznych.'],
+  'b6-chylo': ['chylomikrony', '', 'Chylomicrons', 'J', '338–339', 'Tłuszcz w cienkiej warstwie białek, średnica 0,2–1 µm.'],
+  'b6-miocyty': ['komórki mięśniowe gładkie kosmka', '', 'Smooth muscle cells', 'J', '340–341, 348', 'Biegną od blaszki mięśniowej, rytmicznie poruszają kosmkiem i pomagają płynąć chłonce.'],
+  'b6-wlosniczki': ['porowate naczynia włosowate kosmka', '', '', 'J', '335–336', 'Prześwitują przez ścianę lakteala; biorą cukry proste i aminokwasy.'],
+  'b6-blaszka-mm': ['blaszka mięśniowa błony śluzowej', 'lamina muscularis mucosae', 'Muscularis mucosae', 'J', '314, 340', 'Jej skurcze pomagają chłonce przejść do naczyń błony podśluzowej.'],
+  'b6-chlonne-podsl': ['naczynie chłonne błony podśluzowej', '', 'Lymphatic vessel', 'J', '314, 340', 'Zbiera chłonkę z lakteali; dalej płynie ona do krezki.'],
+  'b6-ujscia': ['ujścia gruczołów jelitowych', '', '', 'J', '342, 345', 'Błona śluzowa okrężnicy nie ma kosmków, tylko cewkowe gruczoły.'],
+  'b6-faldy': ['wypuklenia okrężnicy', 'haustra coli', 'Haustra', 'J', '344', 'Kształtują je taśmy; tu widać próg między dwoma sąsiednimi wypukleniami.'],
+  'b6-tasma': ['taśma okrężnicy', 'tenia coli', 'Tenia coli', 'J', '343–345', 'Jedno z trzech pasm warstwy podłużnej, prześwituje przez ścianę.'],
+  'b6-polip-maly': ['mały polip gruczolakowaty', '', 'Adenomatous polyp', 'J', '343', 'Łagodna zmiana w obrębie nabłonka błony śluzowej.'],
+  'b6-polip': ['polip gruczolakowaty', '', 'Adenomatous polyp', 'J', '343', 'Łagodny; z takich polipów początkowo rozwija się gruczolakorak.'],
+  'b6-szyja': ['szyja uchyłka', '', '', 'J', '345', 'Błona śluzowa wciska się tu między taśmami okrężnicy.'],
+  'b6-uchylek': ['uchyłek: uwypuklona ściana', 'diverticulum', 'Diverticulum', 'J', '345', 'Uwypuklenie lub przepuklina błony jelita grubego między taśmami.'],
+  'b6-kal': ['kał unieruchomiony w uchyłku', '', '', 'J', '345', 'Może wywołać miejscowy odczyn zapalny, czyli zapalenie uchyłków.'],
+  'b6-zyly': ['zatoki splotu żylnego odbytu', '', 'Hemorrhoidal plexus', 'J', '344–345', 'Leżą w blaszce właściwej i błonie podśluzowej; nadmiernie wypełnione dają żylaki odbytu.'],
+  'b6-zw-wewn': ['zwieracz wewnętrzny odbytu', '', 'Internal anal sphincter', 'J', '344–345, 349', 'Mięśnie gładkie, przedłużenie warstwy okrężnej błony mięśniowej.'],
+  'b6-zw-zewn': ['zwieracz zewnętrzny odbytu', '', 'External anal sphincter', 'J', '344–345, 349', 'Mięśnie poprzecznie prążkowane, zależne od woli.'],
+  'b6-gruczoly-odb': ['dna gruczołów jelitowych odbytnicy', '', '', 'J', '346', 'Cewkowe gruczoły nabłonka jednowarstwowego walcowatego, widziane od spodu.'],
+  'b6-granica': ['połączenie odbytniczo-odbytowe', '', 'Rectoanal junction', 'J', '345–346', 'Nabłonek jednowarstwowy walcowaty nagle zmienia się w wielowarstwowy płaski.'],
+  'b6-plaski': ['nabłonek wielowarstwowy płaski', '', '', 'J', '345–346', 'Wyściela kanał odbytu; tu oglądany od spodu.'],
+  'b6-laczna': ['tkanka łączna błony podśluzowej', '', '', 'J', '344–345', 'Mocno unaczyniona, zawiera zatoki żylne.'],
+};
+if (process.argv[2] == 'wstaw') { const p = process.argv[3], d = JSON.parse(fs.readFileSync(p)), q = JSON.parse(fs.readFileSync(K + '/tresc/podpisy_B6.json')); Object.assign(d.st, q.st); const ID = Object.keys(d.st), nr = r => { const i = ID.indexOf(r[0]); if (i < 0) throw Error('brak ' + r[0]); return [i, ...r.slice(1)] }; for (const t of ['m', 'z']) for (const s in q[t]) (d[t] ||= {})[s] = q[t][s].map(nr); fs.writeFileSync(p, JSON.stringify(d)); console.log('wstawione', Object.keys(q.m).join(' ')); process.exit() }
+const { chromium } = require('playwright'), http = require('http'), R = process.env.W2R || path.resolve(K, '../cache/pt/b6'); const srv = http.createServer((q, r) => { const f = path.join(R, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, x) => { if (e) { r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': f.endsWith('.html') ? 'text/html' : 'text/javascript' }); r.end(x) }) });
+(async () => { await new Promise(r => srv.listen(0, r)); const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage(); await p.goto('http://127.0.0.1:' + srv.address().port + '/calosc2.html?reczny=1'); await p.waitForFunction(() => /gotowe|błąd/.test(document.title), null, { timeout: 60000 });
+  const o = await p.evaluate(() => { g.ren.render = () => { }; const O = {}; for (const id of ['naczynie-mleczowe', 'polip-i-uchylek', 'sploty-odbytu']) { g.postaw(id, 14, 0, 0); const sw = g.g.sw; O[id] = { id: sw.id, m: sw.podpisyM || [], z: sw.podpisyZ || [] } } return O }); await b.close(); srv.close(); const w = { opis: 'Podpisy nowych miejsc grupy 6 w układzie tresc/podpisy.json, tylko pierwsza liczba w wierszu jest nazwą struktury (wstaw: python3 narzedzia/b6_wpnij.py)', st: ST, m: {}, z: {} }, uz = new Set(); for (const id in o) { if (o[id].id != id) throw Error('zły świat ' + id); const f = L => L.map(r => { if (!ST[r[0]]) throw Error('bez nazwy: ' + r[0]); uz.add(r[0]); return r }); w.m[id] = f(o[id].m); if (o[id].z.length) w.z[id] = f(o[id].z) } fs.writeFileSync(K + '/tresc/podpisy_B6.json', JSON.stringify(w)); for (const k in w.m) console.log(k, 'punktów', w.m[k].length, 'odcinków', (w.z[k] || []).length); console.log('nieużyte', Object.keys(ST).filter(k => !uz.has(k)).join(' ')) })();

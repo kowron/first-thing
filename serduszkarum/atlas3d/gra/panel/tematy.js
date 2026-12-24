@@ -31,7 +31,7 @@ const zaliczonych = () => tematy().filter(t => stanTematu(t).ok).length;
 /** to, co panel trzyma na ekranie: licznik przy nazwie krainy i napis po komplecie */
 export function ekranTematow({ G, mi, otworz }) {
   const li = guzik('gra-tl', '', 'Tematy: czego brakuje'); li.hidden = true; mi.append(li); li.addEventListener('click', ev => { ev.stopPropagation(); otworz() }); const ba = e('div', 'gra-tban'); ba.setAttribute('role', 'status'); G.append(ba); let kr = null, czas = 0;
-  const odswiez = k => { if (k) kr = k; const s = kr && stanKrainy(kr); li.hidden = !s; if (!s) return; li.classList.toggle('ok', s.ok); li.innerHTML = s.ok ? '<i>✓</i>temat zaliczony' : `<i></i>${s.ile} z ${s.n}`; { const u = NS.jestCoPytac() ? NS.umiemTemat(s.t).umiem : 0; if (u) li.innerHTML += `<em>umiem ${u}</em>` } li.setAttribute('aria-label', `${s.t.n}: zebrane kuleczki ${s.ile} z ${s.n}${s.ok ? ', temat zaliczony' : ''}. Pokaż tematy`) };
+  const odswiez = k => { if (k) kr = k; const s = kr && stanKrainy(kr); li.hidden = !s; if (!s) return; li.classList.toggle('ok', s.ok); li.innerHTML = s.ok ? '<i>✓</i>temat zaliczony' : `<i></i>${s.ile} z ${s.n}`; { const u = NS.jestCoPytac() ? NS.umiemTemat(s.t).umiem : 0; if (u) li.innerHTML += `<em>umiem ${u}${s.ok ? ' z ' + s.n : ''}</em>` } li.setAttribute('aria-label', `${s.t.n}: zebrane kuleczki ${s.ile} z ${s.n}${s.ok ? ', temat zaliczony' : ''}. Pokaż tematy`) };
   return {
     odswiez,
     /** po zebraniu karty k: gdy to była ostatnia w temacie – napis (raz na temat) i zwrot tematu */

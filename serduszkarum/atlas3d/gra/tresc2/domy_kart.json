@@ -27,10 +27,6 @@
 "gora",
 236
 ],
-"k-przelyk-refluks": [
-"gora",
-421
-],
 "k-wpust-granica": [
 "gora",
 434
@@ -71,14 +67,6 @@
 "wnetrze-zeba|szczelina|",
 141
 ],
-"k-zab-wypustki": [
-"wnetrze-zeba|szczelina|",
-148.5
-],
-"k-zab-czucie": [
-"wnetrze-zeba|szczelina|",
-170
-],
 "k-zab-rozwoj-dzwon": [
 "zawiazek-zeba|zawiazek|",
 46.1
@@ -91,14 +79,6 @@
 "zawiazek-zeba|zawiazek|",
 179
 ],
-"k-zab-szkliwo": [
-"zawiazek-zeba|zawiazek|",
-279.9
-],
-"k-zab-slupki": [
-"zawiazek-zeba|zawiazek|",
-283.1
-],
 "k-zab-pochodzenie": [
 "zawiazek-zeba|zawiazek|",
 352.4
@@ -106,6 +86,26 @@
 "k-zab-odontoblasty": [
 "zawiazek-zeba|zawiazek|",
 355
+],
+"k-zab-slupki": [
+"pryzmaty-szkliwa|szkliwo-w|",
+163.3
+],
+"k-zab-szkliwo": [
+"pryzmaty-szkliwa|szkliwo-w|",
+401.5
+],
+"k-zab-wypustki": [
+"kanalik-zebiny|kanalik-w|",
+174
+],
+"k-zab-czucie": [
+"kanalik-zebiny|kanalik-w|",
+303
+],
+"k-przelyk-refluks": [
+"przelyk-barretta|refluks|",
+170
 ],
 "k-jezyk-kubek": [
 "kubek-smakowy|rowek|",
@@ -136,12 +136,32 @@
 24
 ],
 "k-gruczoly-dna": [
-"gruczol|dolek|",
-22
+"komorka-glowna-wnetrze|do-glownej|",
+105
 ],
 "k-glowna": [
-"gruczol|dolek|",
-48
+"komorka-glowna-wnetrze|do-glownej|",
+246
+],
+"k-16-pecherzyk-sciana": [
+"kamienie-zolciowe",
+219,
+0
+],
+"k-16-zageszczanie": [
+"kamienie-zolciowe",
+345,
+0
+],
+"k-16-triada": [
+"zyla-wrotna",
+272,
+0
+],
+"k-16-krew-watroby": [
+"zyla-wrotna",
+367,
+0
 ],
 "k-zoladek-podsluzowka": [
 "sciana|w-glab|",
@@ -276,12 +296,28 @@
 382
 ],
 "k-jc-kosmek-naczynia": [
-"kosmek-wnetrze|kosmek|",
-30
+"naczynie-mleczowe|lakteal|",
+64
 ],
 "k-jc-blaszka": [
-"kosmek-wnetrze|kosmek|",
-83
+"naczynie-mleczowe|lakteal|",
+253
+],
+"k-d-rak": [
+"polip-i-uchylek|chora|",
+177
+],
+"k-d-uchylki": [
+"polip-i-uchylek|chora|",
+334
+],
+"k-d-slupy": [
+"sploty-odbytu|pod-slup|",
+117
+],
+"k-d-odbytnica": [
+"sploty-odbytu|pod-slup|",
+182
 ],
 "k-jc-macierzyste": [
 "krypta-jelitowa|krypta|",
@@ -310,22 +346,6 @@
 "k-d-tasmy": [
 "grube",
 101
-],
-"k-d-rak": [
-"grube",
-474.9
-],
-"k-d-uchylki": [
-"grube",
-581.5
-],
-"k-d-odbytnica": [
-"grube",
-765.2
-],
-"k-d-slupy": [
-"grube",
-843
 ],
 "k-d-gruczoly": [
 "krypta-okreznicy|krypta-ok|",
@@ -480,11 +500,6 @@
 "k-16-przewody-slinianek": [
 "gr-podjezykowy",
 341.8
-],
-"k-16-krew-watroby": [
-"zrazik",
-20,
-3
 ],
 "k-16-zatoki": [
 "zrazik",

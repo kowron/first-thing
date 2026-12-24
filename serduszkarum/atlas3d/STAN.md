@@ -119,3 +119,5 @@
 - 1:33: próba 9 (w1, sha1 c2ade0f8) na prywatnej stronie, wersja 1798072260-cbf2.
 - 1:40: kopia w repo zrobiona; obejrzane klatki startu (maskotka „zanurzona” w języku to tylko moment lądowania). Następna kontrola 3:05.
 - 2:25: przebieg nocny skończony (23 agentów, 0 błędów). Próba 10 = n2_15 (sha1 ea947ee1: 12 nowych miejsc, 161 kart J, 512 pytań, nauka, treść po końcowej kontroli) na prywatnej stronie. Bezpieczna kopia: cache/pt/n2_15.out.js. Zużycie od 23:50 ok. 40 jednostek (ok. 35–40%). Nie wyszło pół na pół (granie bota 59–78 min, czytanie 2 h 10–2 h 40): druga fala miejsc.
+- 2:35: START wf_noc3.js (druga fala: BUDOWA-4..6, POPRAWKI, PRÓBA-NAUKI, SCALENIE3; 8 punktów). Cel: n3.out.js przed 4:20. Bezpieczna wersja: n2_15.
+- 3:36: druga fala skończona (6 agentów, 0 błędów). Próba 11 = n3 (sha1 436b3446: 21 nowych miejsc nocy, +110% drogi, poprawki usterek i okienek) na prywatnej stronie. Zużycie od 23:50 ok. 60 jednostek (ok. połowa).

@@ -11,8 +11,8 @@ const NARZADY = [
   { id: 'przewody-trzustki', po: 'dwunastnica', n: 'Przewody trzustki', k: '#f4b9a0', tory: [['p-t-przewod-trzustkowy', 0, 1], ['p-t-przewod-dodatkowy', 0, 1]], odc: ['trzustka-glowa', 'trzustka-ogon', 'przewod-dodatkowy', 'przewod-miedzyplacikowy', 'przewod-wewnatrzplacikowy', 'wstawka-trzustki'] },
   { id: 'trzustka', po: 'dwunastnica', n: 'Pęcherzyki trzustki', k: '#e8788e', ks: 'trzustka', odc: ['pecherzyk-trzustkowy', 'miedzy-pecherzykami', 'komorka-trzustkowa'] },
   { id: 'drogi-zolciowe', po: 'dwunastnica', n: 'Drogi żółciowe', k: '#e9b73c', tory: [['p-z-przewod-zolciowy', 0, 1], ['p-z-przewod-watrobowy', 0, 1], ['p-z-wewnatrzwatrobowe', 0, 1]], odc: ['przewod-zolciowy', 'brodawka', 'przewod-watrobowy', 'przewody-wewnatrz', 'przewodzik'] },
-  { id: 'pecherzyk-zolciowy', po: 'dwunastnica', n: 'Pęcherzyk żółciowy', k: '#a9b04a', ks: 'pecherzyk', tory: [['p-z-przewod-pecherzykowy', 0, 1]], odc: ['pecherzyk', 'przewod-pecherzykowy', 'nablonek-pecherzyka'] },
-  { id: 'placik', po: 'dwunastnica', n: 'Płacik wątroby (zrazik)', k: '#b5614c', ks: 'watroba', odc: ['zrazik', 'przestrzen-wrotna', 'zyla-srodkowa', 'zyla-zbiorcza', 'zyla-watrobowa', 'zyly-watrobowe'] },
+  { id: 'pecherzyk-zolciowy', po: 'dwunastnica', n: 'Pęcherzyk żółciowy', k: '#a9b04a', ks: 'pecherzyk', tory: [['p-z-przewod-pecherzykowy', 0, 1]], odc: ['pecherzyk', 'przewod-pecherzykowy', 'nablonek-pecherzyka', 'kamienie-zolciowe'] },
+  { id: 'placik', po: 'dwunastnica', n: 'Płacik wątroby (zrazik)', k: '#b5614c', ks: 'watroba', odc: ['zrazik', 'przestrzen-wrotna', 'zyla-wrotna', 'zyla-srodkowa', 'zyla-zbiorcza', 'zyla-watrobowa', 'zyly-watrobowe'] },
   { id: 'hepatocyt-kr', po: 'dwunastnica', n: 'Hepatocyt i kanalik żółciowy', k: '#d98a5a', ks: 'hepatocyt', odc: ['hepatocyt', 'siateczka-gladka', 'przestrzen-okolozatokowa', 'kanalik-zolciowy', 'kanalik-heringa'] },
 ];
 /** kolejność odcinków w świecie = kolejność kart w dzienniku */

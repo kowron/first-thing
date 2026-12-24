@@ -42,3 +42,29 @@
 .gra-niski:has(>.gra-karta.cala.w:not(.zw))>.gra-tban{right:auto;left:calc(84px + var(--sl));max-width:calc(100% - min(320px,37%) - 108px);top:calc(56px + var(--st))}.gra:not(.gra-niski):has(>.gra-karta.cala.w:not(.zw))>.gra-tban{left:calc((100% - min(560px,46%) - 12px)/2);max-width:calc(100% - min(560px,46%) - 40px)}
 .gra-dz .gra-narz>.nau-rozdz{grid-column:1/-1;margin-bottom:2px}
 .gra-nau small:empty{display:none}
+/* PRÓBA-NAUKI (24.12) */
+/* strzałka „jest coś jeszcze niżej” */
+.gra-nizej{flex:none;width:100%;height:0;position:relative;z-index:2;visibility:hidden;opacity:0;transition:opacity .2s}.gra-nizej.w{visibility:visible;opacity:1}
+.gra .gra-nizej button{position:absolute;right:14px;bottom:5px;display:flex;align-items:center;gap:3px;height:28px;padding:0 5px;border-radius:14px;background:#5b2a91;color:#fff;font-weight:800;font-size:calc(12.5px * var(--lit));line-height:1;box-shadow:0 2px 8px rgba(60,20,90,.35)}.gra .gra-nizej button::after{content:"";position:absolute;inset:-8px}.gra-nizej span:not(:empty){padding-left:6px}.gra-nizej svg{width:18px;height:18px}
+/* pytanie: obok „Sprawdź”, żeby nie zasłaniać odpowiedzi */
+.gra-nau .gra-rzad>.gra-nizej{display:none;width:auto;height:auto;position:static}.gra-nau .gra-rzad>.gra-nizej.w{display:block}.gra .gra-nau .gra-rzad>.gra-nizej button{position:relative;right:auto;bottom:auto;height:44px;padding:0 9px 0 6px;border-radius:14px;background:#ffd45e;color:#43102e;font-size:calc(13.5px * var(--lit));box-shadow:none;white-space:nowrap}.gra-niski .gra-nau .gra-rzad>.gra-nizej button{height:40px}
+/* znak przy odpowiedzi; litera zostaje */
+.nau-zn{flex:none;align-self:center;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;color:#fff;background:#3d8a4e}.nau-zn.zle{background:#d2573b}.nau-zn svg{width:15px;height:15px}.nau-wyn.zle span{font-weight:800}.nau-wroci{font-weight:600;color:#6b4a86}
+.nau-xy{display:flex}.gra .nau-xy button{flex:1 1 auto}.gra .nau-xy button:last-child{flex:0 0 auto}
+/* telefon poziomo: ciaśniejsze odpowiedzi, żeby naraz było ich widać więcej */
+.gra.gra-niski>.gra-karta.gra-nau:not(.czyta):not(.pokaz) p.nau-p{font-size:calc(15px * var(--lit));line-height:1.26}.gra.gra-niski>.gra-karta.gra-nau .nau-gora{padding-bottom:5px}.gra.gra-niski .nau-o{gap:8px;min-height:40px;margin-top:5px;padding:7px 9px;font-size:calc(14px * var(--lit));line-height:1.3}.gra.gra-niski .nau-o>i{width:23px;height:23px;margin-top:-2px}.gra.gra-niski .nau-o:not(:has(small))>i{align-self:center;margin:0}.gra.gra-niski .nau-o:not(:has(small))>span{align-self:center}.gra.gra-niski .nau-w{margin-top:5px;padding:6px 7px 6px 10px;font-size:calc(14px * var(--lit));line-height:1.3}.gra.gra-niski .gra-nau small{font-size:calc(13.5px * var(--lit));line-height:1.3;margin-top:2px}.gra.gra-niski .nau-xy{margin-top:5px}.gra.gra-niski .nau-xy button{min-height:40px;padding:4px 8px;font-size:calc(13.5px * var(--lit))}
+.gra.gra-niski>.gra-karta.gra-nau>.cialo>.gra-rzad .gra-druk{min-height:40px;height:40px}
+.gra>.gra-karta.gra-nau .nau-gora h2{margin:0;padding:0}
+/* przycisk wejścia: nie na maskotce; przy otwartej karcie go nie ma (świat i tak stoi) */
+.gra:has(>.gra-karta.cala.w:not(.zw))>.gra-akcja{opacity:0;visibility:hidden;pointer-events:none}
+.gra:not(.gra-niski)>.gra-akcja{bottom:calc(72px + var(--sb))}
+.gra-niski>.gra-akcja{left:auto;right:calc(122px + var(--sr));bottom:calc(24px + var(--sb));transform:translate(0,20px);max-width:calc(50% - 184px - var(--sr));padding:9px 16px;font-size:calc(15px * var(--lit));line-height:1.2}.gra.gra-niski>.gra-akcja.w{transform:none}.gra-niski:has(>.gra-nur[style*="block"])>.gra-akcja{bottom:calc(98px + var(--sb))}
+.gra:not(.gra-niski):has(>.gra-karta.cala.w:not(.zw))>.gra-akcja{left:50%;max-width:calc(100% - 24px)}.gra-niski:has(>.gra-karta.cala.w:not(.zw))>.gra-akcja{left:auto;max-width:calc(50% - 184px - var(--sr))}
+/* jedno okienko naraz: napis o zaliczonym temacie ustępuje pytaniu; w rogu dziennika kropka zamiast trzeciego licznika */
+.gra-pyta>.gra-tban{opacity:0;visibility:hidden}
+.gra .gra-dzb em{min-width:13px;width:13px;height:13px;top:-1px;right:-1px;padding:0;font-size:0;line-height:0;overflow:hidden}
+.gra-dz .gra-krain .c{text-align:right;white-space:nowrap}.gra-dz .gra-krain .c small{display:block;font-weight:600;font-size:.86em;opacity:.8}
+/* komputer: te same ok. 2/7 ekranu */
+.gra.gra-pc:not(.gra-niski)>.gra-karta.cala.w:not(.zw):not(.pokaz){width:min(640px,43%);max-height:min(640px,66.7%)}.gra-pc:not(.gra-niski):has(>.gra-karta.cala.w:not(.zw))>.gra-tban{left:calc((100% - min(640px,43%) - 12px)/2);max-width:calc(100% - min(640px,43%) - 40px)}
+/* PRÓBA-NAUKI, 2: przy dużych literach słowo w przycisku nie łamie się w środku */
+.gra .nau-xy button{min-width:min-content;overflow-wrap:normal}.gra.gra-niski .nau-xy button:nth-child(n){padding:4px 5px}

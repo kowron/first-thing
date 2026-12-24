@@ -167,3 +167,6 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 - Z usuwanych 20–30% materiału mniej więcej połowa to właśnie wiedza z liceum, a druga połowa to najmniej ważne tematy.
 - Źródło treści bez zmian: wyłącznie Junqueira rozdz. 15 i 16. Podstawa programowa służy tylko do odsiewania.
 - **NOC: 8 PUNKTÓW (użytkownik, 23:26):** „W nocy pracuj jednak, posiadając 8, a nie 10 punktów do dyspozycji.” (Opus 2, Sonnet 1; razem z PRZEJŚCIAMI)
+
+## DRUGA FALA NOCY (koordynator, 24.12, 2:30)
+Pierwsza fala skończona o 2:20 (próba 10 = cache/pt/n2_15). Świat urósł o 64% drogi, ale granie bota to 59–78 min, a samo czytanie 2 h 10–2 h 40. Użytkownik chce pół na pół i świata większego o 40–150%, dlatego jeszcze 9 miejsc, w których się GŁÓWNIE GRA (grupy 4–6). Zero nowych kart i pytań: nowe miejsca biorą karty z najgęstszych starych miejsc, najwyżej 2 na miejsce. Treści kart i pytań nikt już nie zmienia.
