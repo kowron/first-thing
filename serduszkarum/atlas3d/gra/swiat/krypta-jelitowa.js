@@ -15,7 +15,7 @@ export default {
   zbuduj(jak, w) {
     const g = new THREE.Group(), os = []; for (let i = 0; i <= 26; i++) { const t = i / 26 * 66; os.push([1.6 * sin(t / 12) * gl(6, 24, t), -t - 2.55, 2.4 * sin(t / 16 + .5) * gl(8, 26, t)]) }
     const ru = ruraMikro({ id: 'krypta-jelitowa', os, kafel: KAF, r: [[0, 4.42], [2.5, 4.1], [8, 3.7], [18, 3.15], [40, 2.95], [50, 3.2], [58, 3.9], [66, 3.7]], kopula: 4, relief: (s, th) => { const id = komId(s, th, KAF), pan = s > 50; return wyp(s, th, KAF, pan ? .72 : id > .80 ? .62 : .44) * gl(0, 3, s) - .12 } });
-    const mat = materialKom({ typy: TYPY, kafel: KAF, obwod: KAF, koncowka: ru.koncowka }), me = siatki(ru, mat, 5, .24, 100, null, jak); me.forEach(m => g.add(m));
+    const mat = materialKom({ typy: TYPY, kafel: KAF, obwod: KAF, koncowka: ru.koncowka }), me = siatki(ru, mat, 5, .18, 132, null, jak); me.forEach(m => g.add(m));
     const r = ziarno(3), D = [[0, 0, 4.7]], K = [[-34, 24, 15.5, 116], [27, 34, 16.5, 128], [44, -15, 15, 108], [2, -47, 16, 122], [-46, -20, 14.5, 104], [-8, 62, 15, 112], [66, 26, 15, 118], [-72, 26, 15, 110], [44, -60, 15, 116], [-38, -62, 15, 120]]; for (let i = 0; i < 900 && D.length < 22; i++) { const a = r() * TAU, q = sqrt(r()) * 74, x = cos(a) * q, z = sin(a) * q; if (D.every(d => Math.hypot(d[0] - x, d[1] - z) > 15) && K.every(k => Math.hypot(k[0] - x, k[1] - z) > k[2] + 6.5)) D.push([x, z, 3.7 + r() * 1.1]) }
     const la = lata({ D, kol: K, R: 104, jak, typy: TYPY, sTyp: 4, brzeg: brzeg(w), zanik: [66, 96] }); g.add(la);
     const kub = srodki(ru, KAF, (s, id) => id > .80 && s > 3 && s < 48), kr = krople(ru, kub.slice(0, 26), { r: .46, T: 7.5, odplyw: 11 }); g.add(kr);

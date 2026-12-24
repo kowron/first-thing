@@ -66,6 +66,8 @@ Cała trasa rozdziału 15 w jednej grze, w obie strony, bez ekranów ładowania:
 - **Plama światła pod kuleczkami** (tematy.js, `swiatlo`) gaśnie tam, gdzie podłoga się załamuje (dawniej łamała się w szklane tafle).
 - **Mikrokosmki** (nowe-2-klocki.js, nowe-3-klocki.js): podstawa wtapia się w błonę, a te tuż przy kamerze znikają.
 - Drobiny (wrogowie/wspolne.js) tuż przy kamerze znikają; strumień kwasu ma miękkie końce.
+- **Materiał z `transparent: true`**, który może zasłonić maskotkę albo ma świecić przy karcie, musi mieć `mat.userData.wytnij = mat.userData.swiec = true` (inaczej koło z gra.js go nie wycina, a światło z nauka.js na nim nie działa).
+- **Czwarta fala (budowa n5, próba 13):** jelita, wątroba z drogami żółciowymi, trzustka i ślinianki obejrzane oczami gracza; dzienniki GRA-OCZAMI-JELITA, -WATROBA, -TRZUSTKA (tam też lista tego, co zostało).
 - Po zmianie brył w miejscach grupy 5: `W2R=<budowa> node gra/narzedzia/b5_podpisy.js gra`, potem budowa jeszcze raz.
 
 ## 1. Pomysł techniczny (dlaczego można zmniejszyć się 500 razy bez cięcia)
