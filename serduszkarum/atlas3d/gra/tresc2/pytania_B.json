@@ -19,7 +19,9 @@
    "Ich miejsce to błona podśluzowa.",
    "Prawda, ich śluz zwilża i chroni wyściółkę.",
    "Prawda, tworzą duże skupiska blisko żołądka.",
-   "Tekst umieszcza je w śluzowej, głębiej pokazuje je tylko rycina 15-14."
+   "Fałsz: tekst rozdziału umieszcza je w błonie śluzowej.",
+   "Prawda: poprawne są właśnie zdania B i C.",
+   "Fałsz: poprawna jest odpowiedź E."
   ],
   "str": "325–327, 348",
   "trud": 2,
@@ -142,7 +144,9 @@
    "Na górze są wyłącznie włókna szkieletowe.",
    "W środku są oba rodzaje.",
    "Na dole są wyłącznie mięśnie gładkie.",
-   "Górna ma wyłącznie szkieletowe."
+   "Górna ma wyłącznie szkieletowe.",
+   "Fałsz: żadne z tych zdań nie jest poprawne.",
+   "Prawda: w każdym zdaniu jest błąd."
   ],
   "str": "325–327, 348",
   "trud": 2,
@@ -266,7 +270,9 @@
    "Prawda, przemianie ulega prawidłowa wyściółka przełyku.",
    "Przemianie ulega nabłonek płaski, bo to on wyściela przełyk.",
    "Prawda, ta osłona jest niewielka.",
-   "Chodzi o zwieracz dolny."
+   "Chodzi o zwieracz dolny.",
+   "Prawda: poprawne są właśnie zdania A i C.",
+   "Fałsz: poprawna jest odpowiedź E."
   ],
   "str": "325",
   "trud": 2,
@@ -329,7 +335,9 @@
    "Kierunek jest odwrotny.",
    "Zmiana jest nagła.",
    "Prawda, to ostra granica.",
-   "Przebudowuje się cała śluzówka."
+   "Przebudowuje się cała śluzówka.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
   ],
   "str": "325–328, 348",
   "trud": 2,
@@ -423,7 +431,9 @@
    "Nie mają komórek okładzinowych.",
    "Nie mają komórek głównych.",
    "Dołek jest długi, cewka rozgałęziona.",
-   "Prawie same komórki śluzowe."
+   "Prawie same komórki śluzowe.",
+   "Fałsz: żadne z tych zdań nie jest poprawne.",
+   "Prawda: w każdym zdaniu jest błąd."
   ],
   "str": "326, 330, 334–335, 348",
   "trud": 2,
@@ -516,7 +526,9 @@
    "Prawda, to trzy cechy tej warstwy.",
    "Bogaty jest w wodorowęglany.",
    "Wydzielają go powierzchniowe komórki śluzowe.",
-   "Prawda, ten jon wzbogaca śluz."
+   "Prawda, ten jon wzbogaca śluz.",
+   "Prawda: poprawne są właśnie zdania A i D.",
+   "Fałsz: poprawna jest odpowiedź E."
   ],
   "str": "327, 329–330, 332, 348",
   "trud": 2,
@@ -636,7 +648,9 @@
    "Są ich miliony i mają ujścia.",
    "Prawda, dołki prowadzą do długich cewek.",
    "Prowadzą do cewek w blaszce właściwej.",
-   "Rozgałęzienia są przy cieśni lub szyjce."
+   "Rozgałęzienia są przy cieśni lub szyjce.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
   ],
   "str": "327, 329",
   "trud": 2,
@@ -697,7 +711,9 @@
    "Są prekursorami powierzchniowych, śluz mniej zasadowy.",
    "Prawda, tym różnią się od powierzchniowych.",
    "Głównie w skupiskach, w szyjce.",
-   "Są niższe, jądra mają okrągłe."
+   "Są niższe, jądra mają okrągłe.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
   ],
   "str": "329–330, 348",
   "trud": 3,
@@ -821,7 +837,9 @@
    "Leżą w cieśni.",
    "W górę idą powierzchniowe śluzowe.",
    "Prawda, powierzchniowe żyją tylko 4–7 dni.",
-   "Prawda, to kierunek w głąb."
+   "Prawda, to kierunek w głąb.",
+   "Prawda: poprawne są właśnie zdania C i D.",
+   "Fałsz: poprawne są tylko zdania C i D."
   ],
   "str": "327, 348",
   "trud": 3,
@@ -885,7 +903,9 @@
    "Są identyczne.",
    "Prawda, na wycinku wyglądają tak samo.",
    "Dają kwaśny sok.",
-   "Prawda, śluz to domena wpustu i odźwiernika."
+   "Prawda, śluz to domena wpustu i odźwiernika.",
+   "Prawda: poprawne są właśnie zdania B i D.",
+   "Fałsz: poprawna jest odpowiedź E."
   ],
   "str": "326–327, 329–333, 348",
   "trud": 2,
@@ -964,7 +984,9 @@
    "Prawda, mitochondriów jest w niej bardzo dużo.",
    "Jest kwasochłonna z powodu mitochondriów.",
    "Leży w szyjce i głębiej w gruczole.",
-   "Jądro jest okrągłe i centralne."
+   "Jądro jest okrągłe i centralne.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
   ],
   "str": "330, 332–333",
   "trud": 2,
@@ -1062,7 +1084,9 @@
    "To wpuklenie otwarte do światła.",
    "To wpuklenie błony szczytowej.",
    "Kanalik zagłębia się od szczytu.",
-   "Prawda, tak wygląda w aktywnej komórce."
+   "Prawda, tak wygląda w aktywnej komórce.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
   ],
   "str": "330–332, 348",
   "trud": 2,
@@ -1145,7 +1169,9 @@
    "Kierunek jest odwrotny: zlewają się z nią.",
    "Prawda, stąd bierze się dodatkowa błona.",
    "Mikrokosmków przybywa, a kanaliki rosną.",
-   "Zlewają się wydłużone pęcherzyki, to osobna struktura."
+   "Zlewają się wydłużone pęcherzyki, to osobna struktura.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
   ],
   "str": "331–332",
   "trud": 3,
@@ -1245,7 +1271,9 @@
    "HCl powstaje w świetle.",
    "To pompa H+/K+.",
    "Prawda, to pierwszy etap syntezy kwasu.",
-   "Wypływają częścią szczytową."
+   "Wypływają częścią szczytową.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
   ],
   "str": "330, 332",
   "trud": 3,
@@ -1334,7 +1362,9 @@
    "Idą w stronę tkanki.",
    "Prawda, w przeciwną stronę niż protony.",
    "Utrzymują jej pH bliższe obojętnemu.",
-   "Powstają z wody i CO2 w komórce."
+   "Powstają z wody i CO2 w komórce.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
   ],
   "str": "330, 332",
   "trud": 3,
@@ -1455,7 +1485,9 @@
    "Prawda, to trzy sygnały pobudzające.",
    "Histamina je pobudza.",
    "Także histamina i gastryna.",
-   "Pochodzi z komórek enteroendokrynowych."
+   "Pochodzi z komórek enteroendokrynowych.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
   ],
   "str": "330, 332, 334",
   "trud": 2,
@@ -1551,7 +1583,9 @@
    "Jest glikoproteiną, ale z komórek okładzinowych.",
    "Obniża ją, bo brakuje witaminy B12.",
    "Prawda, bo B12 to kofaktor tej syntezy.",
-   "Prowadzi do niej uszkodzenie komórek okładzinowych."
+   "Prowadzi do niej uszkodzenie komórek okładzinowych.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
   ],
   "str": "326, 332",
   "trud": 3,
@@ -1640,7 +1674,9 @@
    "Przeważają w dole i są zasadochłonne.",
    "Są bogate w RER.",
    "Dają też lipazę żołądkową.",
-   "Prawda, to komórki produkujące białka."
+   "Prawda, to komórki produkujące białka.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
   ],
   "str": "330, 332–333, 348",
   "trud": 2,
@@ -1704,7 +1740,9 @@
    "Są w żołądku i obu jelitach.",
    "Prawda, tabela wymienia wszystkie trzy miejsca.",
    "Wydzielają serotoninę i substancję P.",
-   "Prawda, to oba produkty tych komórek."
+   "Prawda, to oba produkty tych komórek.",
+   "Prawda: poprawne są właśnie zdania B i D.",
+   "Fałsz: poprawna jest odpowiedź E."
   ],
   "str": "333–334",
   "trud": 2,
@@ -1789,7 +1827,9 @@
    "Wywodzi się z komórek EC.",
    "To guz komórek dokrewnych EC.",
    "Prawda, to guz komórek dokrewnych.",
-   "To mięśniaki, nie rakowiaki."
+   "To mięśniaki, nie rakowiaki.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
   ],
   "str": "333, 335",
   "trud": 2,
@@ -1879,7 +1919,9 @@
    "Prawda, tam kończy się żołądek.",
    "Prawda, leżą w gruczołach odźwiernika.",
    "Tworzy go warstwa środkowa okrężna.",
-   "Nie ma w nich komórek okładzinowych."
+   "Nie ma w nich komórek okładzinowych.",
+   "Prawda: poprawne są właśnie zdania A i B.",
+   "Fałsz: poprawna jest odpowiedź E."
   ],
   "str": "326, 334–335",
   "trud": 2,
@@ -2006,7 +2048,9 @@
    "Prawda, hormon idzie krwią lub działa obok.",
    "Są rozproszone w nabłonku.",
    "Prawda, tam stykają się ze światłem.",
-   "Jest zakryty przez sąsiadki."
+   "Jest zakryty przez sąsiadki.",
+   "Prawda: poprawne są właśnie zdania A i C.",
+   "Fałsz: poprawna jest odpowiedź E."
   ],
   "str": "333–334, 348",
   "trud": 2,
@@ -2033,7 +2077,9 @@
    "Zwykle są to peptydy.",
    "Mogą działać także endokrynnie, przez krew.",
    "Prawda, a także wydzielanie enzymów i wody.",
-   "Wywołują uczucie sytości."
+   "Wywołują uczucie sytości.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
   ],
   "str": "333–334, 348",
   "trud": 2,
@@ -2144,7 +2190,9 @@
    "Mają z nim kontakt.",
    "Produkują gastrynę.",
    "Hamują je.",
-   "Głównie w odźwierniku."
+   "Głównie w odźwierniku.",
+   "Fałsz: żadne z tych zdań nie jest poprawne.",
+   "Prawda: w każdym zdaniu jest błąd."
   ],
   "str": "330, 332–334",
   "trud": 2,
@@ -2256,7 +2304,9 @@
    "Prawda, to cały możliwy zasięg.",
    "Także od przełyku po jelito kręte.",
    "Mogą sięgać głębiej, ale nie muszą.",
-   "Sprzyja im ich niedobór."
+   "Sprzyja im ich niedobór.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
   ],
   "str": "327",
   "trud": 2,
@@ -2316,7 +2366,9 @@
    "Tworzą je śluzówka i podśluzówka.",
    "Są podłużne.",
    "To tkanka łączna.",
-   "Widać je w pustym."
+   "Widać je w pustym.",
+   "Fałsz: żadne z tych zdań nie jest poprawne.",
+   "Prawda: w każdym zdaniu jest błąd."
   ],
   "str": "326, 329, 334",
   "trud": 2,
@@ -2403,7 +2455,9 @@
    "Prawda, grubieje na poziomie odźwiernika.",
    "Skośna go nie tworzy.",
    "Podłużna go nie tworzy.",
-   "Zwieracz powstaje z błony mięśniowej, nie z blaszki mięśniowej śluzówki."
+   "Zwieracz powstaje z błony mięśniowej, nie z blaszki mięśniowej śluzówki.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
   ],
   "str": "334–335",
   "trud": 3,
@@ -2532,7 +2586,9 @@
    "Cholecystokinina je hamuje.",
    "Jest odwrotnie.",
    "Sekretyna je hamuje.",
-   "Prawda, to oba hamujące działania sekretyny."
+   "Prawda, to oba hamujące działania sekretyny.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
   ],
   "str": "334",
   "trud": 3,
@@ -2629,7 +2685,9 @@
    "Jest odwrotnie.",
    "Pochodzi z komórek K.",
    "Prawda, to oba działania GIP.",
-   "Insulinę pobudza."
+   "Insulinę pobudza.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
   ],
   "str": "334",
   "trud": 2,
@@ -2733,7 +2791,9 @@
    "Głównie w jelicie krętym.",
    "Prawda, to ich główne miejsce.",
    "Wydzielają neurotensynę.",
-   "Hamuje je."
+   "Hamuje je.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
   ],
   "str": "334",
   "trud": 2,

@@ -61,6 +61,13 @@ Cała trasa rozdziału 15 w jednej grze, w obie strony, bez ekranów ładowania:
 - **Mgła zależna od miejsca** w dużym świecie: kraina może mieć `nastroje: [[s, nastrój]…]` (przykład: przewód międzypłacikowy przy ujściu, trzustka.js).
 - Próby: `r1_bot.js poz js "kod@@kod"` albo `js @plik` (bot z funkcjami kl, idz, idzDo, akcja i własnym kodem).
 
+## 0f. Trzecia fala nocy (24.12, budowa n4; dzienniki GRA-SZLIF-A, GRA-SZLIF-B, GRA-SILNIK-N4, GRA-PIERWSZA-GODZINA)
+- **Strażnik płynności** (silnik/jakosc.js) schodzi poniżej ok. 46 kl./s i pamięta stopień do następnej gry; w pauzie na dole linijka „Płynność: … kl./s, najmniej … · grafika … z 6”.
+- **Plama światła pod kuleczkami** (tematy.js, `swiatlo`) gaśnie tam, gdzie podłoga się załamuje (dawniej łamała się w szklane tafle).
+- **Mikrokosmki** (nowe-2-klocki.js, nowe-3-klocki.js): podstawa wtapia się w błonę, a te tuż przy kamerze znikają.
+- Drobiny (wrogowie/wspolne.js) tuż przy kamerze znikają; strumień kwasu ma miękkie końce.
+- Po zmianie brył w miejscach grupy 5: `W2R=<budowa> node gra/narzedzia/b5_podpisy.js gra`, potem budowa jeszcze raz.
+
 ## 1. Pomysł techniczny (dlaczego można zmniejszyć się 500 razy bez cięcia)
 - **Rysujemy zawsze w jednostkach maskotki**: stoi w punkcie (0,0,0) i ma wysokość 1, a cały świat jest dzielony przez jej skalę `k` [mm]. Pozycje liczy JavaScript w liczbach podwójnej dokładności, karta graficzna dostaje już małe liczby. Dlatego przejście z 4 mm do 8 µm jest zwykłym ruchem.
 - **`silnik/rura.js`**: świat to rury zamknięte dookoła. Punkt = (s wzdłuż osi, kąt `th`: 0 = podłoga, + w prawo, wysokość). Rama (T przód, B prawo, U góra) jest przenoszona równolegle, więc „dół” zawsze jest dolną ścianą. `R(s,th)` = promień − `relief` z falami; ta sama funkcja daje siatkę, kolizje i kamerę. `fale[4]` = zwężenia ruchome (perystaltyka, zwieracze), liczone też w cieniowaniu.

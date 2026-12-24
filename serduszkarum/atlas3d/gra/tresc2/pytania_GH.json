@@ -210,7 +210,7 @@
   "id": "p-16-miedzyplacikowe-2",
   "karta": "k-16-miedzyplacikowe",
   "typ": "roznica",
-  "p": "Do czego należy cecha?",
+  "p": "Której struktury dotyczy zdanie?",
   "z": [
    "kanalik żółciowy",
    "przewód międzypłacikowy"
@@ -928,7 +928,7 @@
   "id": "p-16-placik-wrotny-2",
   "karta": "k-16-placik-wrotny",
   "typ": "roznica",
-  "p": "Który płacik?",
+  "p": "Którego płacika dotyczy zdanie?",
   "z": [
    "klasyczny",
    "czynnościowy"
@@ -2828,7 +2828,7 @@
   "id": "p-16-bilirubina-3",
   "karta": "k-16-bilirubina",
   "typ": "roznica",
-  "p": "Która postać bilirubiny?",
+  "p": "Której postaci bilirubiny dotyczy zdanie?",
   "z": [
    "niesprzężona",
    "sprzężona"
@@ -3074,7 +3074,7 @@
   "id": "p-16-przypadek-zoltaczka-2",
   "karta": "k-16-przypadek-zoltaczka",
   "typ": "roznica",
-  "p": "Która żółtaczka?",
+  "p": "Której żółtaczki dotyczy zdanie?",
   "z": [
    "noworodków",
    "przy rozbitych płacikach"
@@ -3397,7 +3397,7 @@
   "id": "p-16-cholangiocyty-3",
   "karta": "k-16-cholangiocyty",
   "typ": "roznica",
-  "p": "Jaka komórka?",
+  "p": "Której komórki dotyczy zdanie?",
   "z": [
    "cholangiocyt",
    "hepatocyt"
@@ -3787,7 +3787,7 @@
   "id": "p-16-pompy-sodowe-4",
   "karta": "k-16-pompy-sodowe",
   "typ": "roznica",
-  "p": "Który nabłonek?",
+  "p": "Którego nabłonka dotyczy zdanie?",
   "z": [
    "pęcherzyk żółciowy",
    "przewód prążkowany"

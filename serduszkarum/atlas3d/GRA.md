@@ -170,3 +170,6 @@ Tory sąsiednich narządów stykają się końcami (gardło–przełyk, wpust, o
 
 ## DRUGA FALA NOCY (koordynator, 24.12, 2:30)
 Pierwsza fala skończona o 2:20 (próba 10 = cache/pt/n2_15). Świat urósł o 64% drogi, ale granie bota to 59–78 min, a samo czytanie 2 h 10–2 h 40. Użytkownik chce pół na pół i świata większego o 40–150%, dlatego jeszcze 9 miejsc, w których się GŁÓWNIE GRA (grupy 4–6). Zero nowych kart i pytań: nowe miejsca biorą karty z najgęstszych starych miejsc, najwyżej 2 na miejsce. Treści kart i pytań nikt już nie zmienia.
+
+## TRZECIA FALA NOCY (koordynator, 24.12, 3:35)
+Próba 11 (n3) jest na prywatnej stronie. Do 4:17 czterech Opusów szlifuje: SZLIF-A (splot żylny odbytu, polip, uchyłek), SZLIF-B (naczynie mleczowe, komórka główna, żyła wrotna, siateczka gładka), SILNIK (płynność i drobiazgi okienek), PIERWSZA-GODZINA (początek gry: od warg do żołądka oczami gracza). Każdy pracuje na własnej kopii i na końcu wgrywa do gra/ tylko swoje pliki. Scala koordynator. Bez nowych miejsc, bez zmian kart i pytań.

@@ -93,7 +93,7 @@ export function panel(el, o) {
   zastosuj(ust);
   const wstep = () => oknoWstepu(okna, { dotyk: dot, poZamknieciu: () => { zapisz('wstep', 1); Ob.pelny() } });
   const otworzUstawienia = () => oknoUstawien(okna, { zmiana: zastosuj, wstep, restart: na.odnow && (() => { okna.zamknijWszystkie(); na.odnow() }) });
-  const pauzaMenu = () => { if (okna.ile()) return; menuPauzy(okna, { dziennik: otworzDziennik, mapa: otworzMape, ust: otworzUstawienia, zrodla: () => oknoZrodel(okna), wyjdz: () => { okna.zamknijWszystkie(); na.wyjdz?.() } }) };
+  const pauzaMenu = () => { if (okna.ile()) return; menuPauzy(okna, { dziennik: otworzDziennik, mapa: otworzMape, ust: otworzUstawienia, zrodla: () => oknoZrodel(okna), wyjdz: () => { okna.zamknijWszystkie(); na.wyjdz?.() }, plyn: () => na.plyn?.() }) };
   ma.addEventListener('click', otworzMape); dz.addEventListener('click', otworzDziennik); pa.addEventListener('click', pauzaMenu);
 
   // ——— klawiatura
@@ -178,6 +178,7 @@ export function panel(el, o) {
     /** id karty otwartej na ekranie (zagrożenia i fale wtedy stoją) */
     get czytana() { return ka.classList.contains('w') && !ka.classList.contains('zw') ? kolejka.obecna()?.id : null },
     otworz: wiecej, zamknij: () => okna.zamknij(),
+    /** przeniesienie w inne miejsce: wiadomość i tabliczka z poprzedniego znikają */ skok() { dymek(''); if (kolejka.obecna()?.zr == 'B') kolejka.schowaj() },
     miejsce(a, b) { mi.children[0].textContent = a; mi.children[1].textContent = b || ''; const kr = krainaZNazwy(a); if (kr && kr != kraina) { kraina = kr; odswiezRog() } },
     akcja(t) { if (t == akc) return; akc = t; ak.classList.toggle('w', !!t); ak.tabIndex = t ? 0 : -1; if (t) ak.innerHTML = esc(t) + '<kbd>E</kbd>' },
     plywa(v) { nu.style.display = v ? 'block' : '' },

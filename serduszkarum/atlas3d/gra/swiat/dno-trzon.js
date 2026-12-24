@@ -1,5 +1,8 @@
 // Dno i trzon żołądka: wielka jama z podłużnymi, wężykowatymi fałdami, pola żołądkowe z dołeczkami, jeziorko soku na krzywiźnie większej.
 import { szum, cl, gl, lerp, TAU } from '../silnik/rura.js'; import { barwa, materialSciany } from '../silnik/tkanka.js';
+/** wygląd zwykły (jak w tkanka.js) + szczegół z bliska: drobna siatka nabłonka, cienkie naczynia i ostrzejszy, mokry połysk; bez tego podłoże tuż przy kamerze było rozmyte */
+export const TRESC_ZOL = `float gz=smoothstep(.12,.62,t.b); alb=mix(alb*mix(vec3(1.),uFar*1.9,.24),alb*1.04,gz); alb*=.80+.42*r.r; alb=mix(alb,alb*vec3(.92,.50,.56),r2.b*.42*smoothstep(.35,.7,r.r)); ao*=mix(.92,1.02,gz); prze*=.6+.8*r.r;
+ float bn=smoothstep(8.,1.6,odl); if(bn>.02){ vec4 q1=texture2D(tA,vUv.xy*vec2(.71,.77)+.13), q2=texture2D(tA,vUv.xy*vec2(2.1,2.3)+.57), q3=texture2D(tRozne,vUv.xy*vec2(.23,.31)+.2); vec2 d1=(q1.xy-.5)*.62+(q2.xy-.5)*.46; N=normalize(N+(T*d1.x+B*d1.y)*bn); Nw=normalize(Nw+(T*d1.x+B*d1.y)*bn*.55); alb*=mix(1.,.68+.34*q1.b+.26*q2.b,bn); alb=mix(alb,alb*vec3(.84,.38,.46),smoothstep(.42,.78,q3.b)*.55*bn); mokro=mix(mokro,1.15,bn*.7); }`;
 const { cos, sin, abs, pow, exp, min, max, hypot, PI } = Math, C = { dno: barwa('#bd4453'), bok: barwa('#ec8f80'), gora: barwa('#ffc3ae'), wpust: barwa('#f3b7ae') }, mieszaj = (o, a, b, t) => { for (let i = 0; i < 3; i++) o[i] = lerp(a[i], b[i], t) };
 /** fałdy podłużne: n grzbietów na obwodzie, wędrują na boki, łączą się i gubią (Bochenek III 236; Junqueira: rugae) */
 export function faldy(s, th, n, faza = 0) {
@@ -15,7 +18,7 @@ export default {
   barwa(s, th, i, k, m, w) { const g = cl(.42 - i.zag * 1.5); mieszaj(k, g < .5 ? C.dno : C.bok, g < .5 ? C.bok : C.gora, g < .5 ? g * 2 : g * 2 - 1); const n = .93 + .12 * szum(s / 9, th * 20 / TAU, 20); for (let t = 0; t < 3; t++) k[t] *= n; const q = w.wpust; if (q && !q.otwor) { const d = this._dw(s, th, q), z = gl(q.r * 1.25, q.r * .8, d); mieszaj(k, k, C.wpust, z * .8); m[1] *= 1 - .75 * gl(q.r * .34, 0, d) } m[2] = cl(.35 + g * .5) },
   // sok żołądkowy: najgłębiej w środku trzonu, ku części odźwiernikowej brzeg
   plyn: { barwa: '#fbdda6', gesty: 1, poziom: (s, w) => -w.rm * 1.075 + w.km * 2.15 },
-  material: o => materialSciany({ ...o, kafel: 'pola', kafel3: 'dolki', skala: .2, sila: .42, rowek: '#c04450', plyn: true, dziury: true }),
+  material: o => materialSciany({ ...o, kafel: 'pola', kafel3: 'dolki', skala: .2, sila: .42, rowek: '#c04450', plyn: true, dziury: true, tresc: TRESC_ZOL }),
   karty: [{ karta: 'k-proba-dno', u: .17, th: .45 }, { karta: 'k-proba-faldy', u: .31, th: .30 }, { karta: 'k-proba-sok', u: .58, th: -.15 }, { karta: 'k-proba-sluz', u: .87, th: .35 }],
   wejscia: [{ id: 'dolek', n: 'dołeczek żołądkowy', u: .195, th: -.34, cel: 'gruczol', przycisk: 'Wskocz do dołeczka' }, { id: 'pod-sluz', n: 'warstwa śluzu', u: .85, th: .65, cel: 'pod-sluzem', przycisk: 'Zanurkuj pod śluz' }],
 };

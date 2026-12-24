@@ -7,11 +7,13 @@ const okienko = (okna, nazwa, tytul, klasa, tresc) => { // wąskie okno z nagł�
   pudlo.append(nagl, tresc); el.append(pudlo); const o = okna.otworz({ el, nazwa, fokus: x }); x.addEventListener('click', () => okna.zamknij(o)); return o;
 };
 
-export function menuPauzy(okna, { dziennik, mapa, ust, zrodla, wyjdz }) {
+export function menuPauzy(okna, { dziennik, mapa, ust, zrodla, wyjdz, plyn }) {
   const c = e('div', 'gra-przyciski');
   const b = (kl, ik, t, f) => { const g = guzik(kl, `${ik}<span>${t}</span>`); g.addEventListener('click', f); c.append(g); return g };
   const wroc = b('gra-glowny', IKONY.graj, 'Wracam do spaceru', () => okna.zamknij(o));
   b('', IKONY.dziennik, 'Dziennik miejsc', dziennik); b('', IKONY.mapa, 'Mapa przewodu', mapa); b('', IKONY.ust, 'Ustawienia', ust); b('', IKONY.info, 'Skąd są opisy', zrodla); b('gra-wyjdz', IKONY.wyjdz, 'Wyjdź z wnętrza', wyjdz);
+  // płynność z ostatnich ok. 20 s grania (silnik/jakosc.js), żeby dało się ją komuś podać
+  { const q = plyn?.(); if (q?.kl) c.append(e('small', 'gra-plyn', `Płynność: ${q.kl} kl./s${q.min ? `, najmniej ${Math.min(q.min, q.kl)}` : ''} · grafika ${q.st} z ${q.z}`)) }
   const o = okienko(okna, 'pauza', 'Pauza', 'waskie', c); wroc.focus({ preventScroll: true }); return o;
 }
 

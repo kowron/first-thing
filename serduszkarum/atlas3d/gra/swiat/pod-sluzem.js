@@ -51,6 +51,6 @@ export default {
       karty: [{ karta: 'k-zoladek-nablonek', s: 84, th: 0 }, { karta: 'k-zoladek-wrzody', s: 230, th: .3 }, { karta: 'k-dolki-zoladkowe', s: 268, th: 0 }, { karta: 'k-szyjka-sluzowe', s: 296, th: -.2 }, { karta: 'k-zoladek-ciesn', s: 352, th: 0 }],
       // w śluzie opada się wolniej, skok jest długi i miękki
       rytm(S, G, dt) { if (G.ru !== ru || S.przej) return; const u = ub(G.s) > .5; if (!G.ziemia && !u) { if (G.vy < -2.6) G.vy = -2.6; else if (G.vy < 5) G.vy += dt * 5.5 } },
-      rysuj(G, S, e) { const wM = G.ru === ru; la.visible = G.sw.glowny || !!S.przej || G.s < 14; la.dal?.(e.kw / .008); const s = wM ? G.s : 0; pokaz(O, s, wM ? 105 : 40, 45); FM[0].visible = s < 178; FM[1].visible = s > 120 && s < 262; sn.visible = s < 240 } };
+      rysuj(G, S, e) { const wM = G.ru === ru; if (wM) for (const m of G.sw.spok || []) if (m.sw_ && m.s > 246) m.sw_.scale.setScalar(1e-5); /* na wypukłych komórkach płaska plama światła łamała się w szklane odłamki */ la.visible = G.sw.glowny || !!S.przej || G.s < 14; la.dal?.(e.kw / .008); const s = wM ? G.s : 0; pokaz(O, s, wM ? 105 : 40, 45); FM[0].visible = s < 178; FM[1].visible = s > 120 && s < 262; sn.visible = s < 240 } };
   },
 };
