@@ -135,6 +135,4 @@ Z kieszonek zewnętrznych zachowuje się tylko boczny odcinek **pierwszej** – 
 
 - ~ Słowa „szczelina” Bochenek używa częściej dla wad rozwojowych twarzy (s. 26–27). Pierwszą na jego liście jest **szczelina wargowa boczna** (*cheiloschisis*), czyli warga zajęcza: wyrostek nosowy przyśrodkowy nie zrasta się z wyrostkiem szczękowym; najczęściej po stronie lewej.
 
-### Szczeliny twarzy (s. 21–27)
-
 >> Jama ustna: od szpary ustnej do cieśni gardła. Ściany: wargi, policzki, podniebienie, język z okolicą podjęzykową (dno). Cieśń gardła: z góry brzeg podniebienia miękkiego, z boków łuki językowo-podniebienny i gardłowo-podniebienny, z dołu nasada języka. Zęby z wyrostkami zębodołowymi dzielą jamę na przedsionek i jamę ustną właściwą; łączy je przestrzeń zazębowa. Przedsionek: sklepienie górne i dolne, wędzidełka warg, ujście przewodu przyusznicy (na wysokości 2. górnego trzonowca). Warga: część skórna, pośrednia (czerwień) i śluzowa na mięśniu okrężnym ust; krew z tętnic wargowych (od tętnicy twarzowej). Policzek ma 6 warstw. Dziąsła: zrośnięte z okostną, bez gruczołów.

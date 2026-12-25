@@ -100,6 +100,8 @@ Zaczyna się przy szyjce pęcherzyka, kieruje się skośnie w lewo, ku dołowi i
 
 Powierzchnia wewnętrzna przewodu nie jest gładka. Błona śluzowa wpukla się do światła szeregiem 5–12 półksiężycowatych fałdzików, z których każdy zajmuje 1/3 do 2/3 obwodu. Fałdziki są ustawione nieco skośnie, a sąsiednie odchodzą od przeciwległych ścian, tak że razem z fałdem szyjki pęcherzyka wytyczają jedną drogę spiralną. Obejmuje się je wspólną nazwą **zastawki wężownicowatej** (*valvula spiralis*).
 
+- ~ Od nazwiska nazywa się ją też zastawką Heistera.
+
 Liczba i wielkość fałdzików są bardzo zmienne. Zazwyczaj nie łączą się one ze sobą, a ściana przewodu między nimi często lekko się wypukla.
 
 Przy małym ciśnieniu zastawka jest drożna w obu kierunkach. Przypuszczalnie stanowi mechanizm zaporowy: przy nagłym wzroście ciśnienia w górnej części brzucha, np. podczas działania tłoczni brzusznej, hamuje odpływ żółci z pęcherzyka. Przepływ zwalnia też silny skurcz mięśniówki przewodu.

@@ -110,6 +110,8 @@ Wątroba ma dwa płaty główne, prawy i lewy, oraz dwa mniejsze, czworoboczny i
 
 Płat ogoniasty dzieli się ku przodowi na dwa wyrostki: po stronie prawej **wyrostek ogoniasty** (*processus caudatus*), który jest pomostem do płata prawego, po stronie lewej **wyrostek brodawkowy** (*processus papillaris*). Od płata lewego oddziela go wyraźnie dół przewodu żylnego. Płat ogoniasty wpukla się w zachyłek górny torby sieciowej.
 
+- ~ Nazwy od nazwisk: płat ogoniasty to płat Spigeliusza, przewód żylny – przewód Arancjusza, a żyły przypępkowe – żyły Sappeya.
+
 Lewy, górny koniec płata lewego ma zwykle postać płytki łącznotkankowej, zwanej **przyczepkiem włóknistym** (*appendix fibrosa*).
 
 - ~ Podziału na segmenty Bochenek (wyd. 1955) nie podaje. Opisuje natomiast podział pierwotny: u małp stałe szczeliny boczne dzielą wątrobę z każdej strony na płat boczny i przyśrodkowy. U człowieka części te się zlały, a ich granice widać zwykle tylko w rozgałęzieniach naczyń (s. 307).

@@ -134,7 +134,7 @@ Powierzchnia przyśrodkowa jest **wolna** i zwraca się nieco ku tyłowi, w stro
 - **Koniec maciczny** jest miejscem przyczepu więzadła właściwego. U kobiety, która nie rodziła, przeważnie wisi nad dnem miednicy. U wieloródki i u kobiety z macicą pochyloną do tyłu jajnik zstępuje na dno miednicy, a nawet do zagłębienia odbytniczo-macicznego; może się wtedy stykać z odbytnicą i pochwą.
 
 ## Budowa jajnika (s. 309, 319, 322–323, 330)
-Od zewnątrz jajnik otacza cienka **błona biaława** (*tunica albuginea*). Jest znacznie słabsza niż w jądrze, ale to ona nadaje jajnikowi spoistość. W głębi łączy się z tkanką łączną kory, czyli z **podścieliskiem jajnika** (*stroma ovarii*). Pod nią leżą dwie części: obwodowa, zbita **kora** (*cortex*) i środkowy, luźniejszy **rdzeń** (*medulla*).
+Z zewnątrz jajnik pokrywa **nabłonek płciowy**: przekształcony nabłonek otrzewnej, który nie jest płaski, lecz kostkowy. Dlatego powierzchnia jajnika nie lśni. Pod nim leży cienka **błona biaława** (*tunica albuginea*). Jest znacznie słabsza niż w jądrze, ale to ona nadaje jajnikowi spoistość. W głębi łączy się z tkanką łączną kory, czyli z **podścieliskiem jajnika** (*stroma ovarii*). Pod nią leżą dwie części: obwodowa, zbita **kora** (*cortex*) i środkowy, luźniejszy **rdzeń** (*medulla*).
 @fig jajnik-przekroj | Jajnik wzdłuż, z boku: pęcherzyk pierwotny, wtórny i dojrzewający (*folliculus ovaricus vesiculosus*), jego pęknięcie, ciałko żółte (*corpus luteum*) i białawe (*corpus albicans*).
 
 ### Kora

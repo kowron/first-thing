@@ -285,15 +285,17 @@ Miąższ nerki składa się z **kanalików nerkowych** (*tubuli renales*) długo
 
 | Odcinek, w kolejności przepływu moczu | Gdzie leży | Przebieg |
 | **ciałko nerkowe** (*corpusculum renis s. Malpighi*) | kora | kłębek naczyń (*glomerulus*) wpuklony w dwuścienną torebkę kłębka (*capsula glomeruli*) |
-| **część główna** (*pars principalis*) | kora | kręty |
+| **część główna** (*pars principalis*) | odcinek kręty w korze, odcinek prosty już jako początek pętli Henlego | najpierw kręty, potem prosty |
 | **pętla Henlego** (*ansa Henlei*) | rdzeń | prosto w głąb i z powrotem do kory, kształt **szpilki do włosów** |
 | **wstawka** | kora | kilka skrętów |
 | **cewka zbiorcza** (*tubulus rectus*) | promień rdzeniowy i piramida | prosty; cewki łączą się po drodze parami |
 | **przewód brodawkowy** (*ductus papillaris*) | brodawka | krótki; uchodzi otworem brodawkowym do kielicha |
 
+Odcinek kręty części głównej nazywano dawniej **kanalikiem krętym I rzędu**, a wstawkę – **kanalikiem krętym II rzędu**.
+
 W korze kanaliki biegną kręto, w rdzeniu prosto. Stąd bierze się różnica między korą a rdzeniem, widoczna gołym okiem.
 
-**Ciałko nerkowe** jest kulką o średnicy 100–300 µm, na granicy widoczności. Ciałka skupiają się dokoła tętnic międzyzrazikowych. Każde ma dwa bieguny, położone naprzeciw siebie:
+**Ciałko nerkowe** jest kulką o średnicy 100–300 µm, na granicy widoczności. Ciałka skupiają się dokoła tętnic międzyzrazikowych. Kłębek tworzy około **50 naczyń włosowatych** ułożonych w kręte pętle, a torebka kłębka ma dwie blaszki: wewnętrzną, czyli **trzewną**, i zewnętrzną, czyli **ścienną**. Każde ciałko ma dwa bieguny, położone naprzeciw siebie:
 
 - **biegun naczyniowy** – wchodzi tu naczynie doprowadzające, a obok wychodzi nieco cieńsze naczynie odprowadzające;
 - **biegun kanalikowy**, czyli moczowy – szczelina między dwiema blaszkami torebki przechodzi tu w światło części głównej.
