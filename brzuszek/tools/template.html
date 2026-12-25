@@ -1645,6 +1645,11 @@ html.bz1 .bzsw{display:flex}
 .ntbk .nts h3.ntu-lab{margin-top:1.7em}
 .ntbk .ntu0 .ntu-t{font-size:inherit;letter-spacing:0;text-transform:none}
 .ntbk .ntu-t{flex:0 1 auto}
+.ntbk .nts h2:has(.ntkr),.ntbk .nts h3:has(.ntkr){position:relative}
+.ntbk .nts .ntkr{position:absolute;left:-21px;top:.5em;width:24px;height:24px;margin:-10px 0 0;padding:0;border:0;background:none;cursor:pointer}
+.ntkr::before{content:'';position:absolute;left:8px;top:8px;width:9px;height:9px;border-radius:50%;background:#c42a6c}
+.ntbk .nts h2 .ntkr{top:.62em}
+.ntdz{margin:14px 0 0;font:500 12.5px/1.45 var(--sans);color:var(--ink3)}
 .ntbk .ntu-b{min-width:0}
 
 .ntbk .ntb{gap:0;margin:0 0 .5em;min-width:0}
@@ -3567,7 +3572,10 @@ function ntSec(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),st=ntSt(c,s),one=U.length==
      +'<div class="ntu-b">'+ntBody(u.b)+'</div></div>'});
   return '<section class="nts pc-m'+(st.all?' rd':'')+'" id="nt-'+s.id+'">'
    +'<h2><span class="nts-t">'+trI(ntHs(s.t,s.s)[0])+'</span>'+(ntHs(s.t,s.s)[1]?'<span class="pgt">'+esc(ntHs(s.t,s.s)[1])+'</span>':'')+ntAtl(k)+ntCk(k,st.all,'powtórzone','sm','ntc-'+s.id)+'</h2>'
-   +'<div class="ntsb">'+h+anOrphans(c,s)+'</div></section>'}
+   +'<div class="ntsb">'+h+anOrphans(c,s)+'</div>'+ntDocz(k)+'</section>'}
+/* kropka przy nagłówku = o ten temat było pytanie w bazie (data/baza_kropki.json); mały dopisek pod działem = pytanie było, ale notatka tego nie opisuje */
+var ntAtl0=ntAtl;ntAtl=function(k){var q=(NTD.kr||{})[k];return (q?'<button type="button" class="ntkr" data-act="ntkr" data-v="'+esc(q.join(' · '))+'" title="Było w bazie: '+esc(q.join(' · '))+'" aria-label="Było pytanie w bazie: '+esc(q.join(', '))+'"></button>':'')+ntAtl0(k)};
+function ntDocz(k){var q=(NTD.dz||{})[k];return q?'<p class="ntdz">W bazie było takie pytanie, możesz to doczytać: '+esc(q.join(' · '))+'</p>':''}
 function ntLead(t,em,p){return '<section class="lead ntl"><span class="eyebrow">'+I.spark+'Notatki · Bochenek</span><h1>'+esc(t)+(em?'<em>'+esc(em)+'</em>':'')+'</h1>'+p+'</section>'}
 /* Trasy: #notatki = lista rozdziałów (albo ostatnio otwarty rozdział, gdy wejście jest z zakładki lub z przeładowania),
    #notatki/<rozdział> oraz #notatki/<rozdział>/<podrozdział> (kotwica uzupełniana przy przewijaniu przez history.replaceState, bez wpisu w historii).
@@ -3842,6 +3850,7 @@ document.addEventListener('click',function(e){var pn=e.target.closest('.pl-art .
   case 'whome':location.hash='#wym';wym();moveInd();break;
   case 'nttoc':ntTocOpen(!el.closest('.nttoc').classList.contains('open'));break;
   case 'ntjump':ntJump(v);break;
+  case 'ntkr':toast('Było w bazie: '+v);break;
   case 'ntpeekall':if(!v)break;(function(){var q=v.split('/'),c=NTC[q[0]],s=null;if(!c)return;c.secs.forEach(function(x){if(x.id===q[1])s=x});if(!s)return;
       var L=ntColl(c,s),open=L.length&&L.every(function(x){return NTPK[x]});L.forEach(function(x){if(open)delete NTPK[x];else NTPK[x]=1});
       var el=document.getElementById('nt-'+s.id),y0=el?el.getBoundingClientRect().top:0;ntPaint(s.id);var el2=document.getElementById('nt-'+s.id);if(el2){var d=el2.getBoundingClientRect().top-y0;if(Math.abs(d)>1)window.scrollBy(0,d)}})();break;

@@ -3,128 +3,98 @@
 @order 20
 
 ## Narządy moczowe – wstęp (s. 165)
-Narządy moczowe i płciowe opisuje się razem, jako jeden **układ moczowo-płciowy**, bo jedne i drugie rozwijają się ze wspólnego zawiązka. U człowieka po ukończonym rozwoju narządy wytwarzające mocz i narządy wytwarzające komórki płciowe są już całkowicie rozdzielone. Częściowo wspólne pozostają tylko zewnętrzne części płciowe.
+Narządy moczowe i płciowe tworzą razem **układ moczowo-płciowy**. Nerki i gruczoły płciowe są u człowieka całkowicie rozdzielone, a częściowo wspólne pozostają tylko zewnętrzne części płciowe.
 
-Do **narządów moczowych**, czyli moczowo-twórczych (*organa urinalia s. uropoetica*), należą:
+Do **narządów moczowych** (*organa urinalia s. uropoetica*) należą:
 
-- **dwie nerki** – mają budowę złożonych gruczołów cewkowych; w nich wytwarza się mocz;
-- **kielichy nerkowe i dwie miedniczki** – leżą wewnątrz nerki, w zatoce nerkowej; do nich mocz ścieka;
-- **dwa moczowody**, prawy i lewy – odprowadzają mocz z miedniczek;
-- **pęcherz moczowy**, nieparzysty – zbiornik, w którym mocz przez pewien czas się zatrzymuje;
-- **cewka moczowa** – odprowadza mocz z pęcherza; pozostaje w ścisłym związku z narządami płciowymi.
+- **dwie nerki** – w nich powstaje mocz;
+- **kielichy nerkowe i dwie miedniczki** – leżą w zatoce nerkowej, mocz do nich ścieka;
+- **dwa moczowody** – prowadzą mocz z miedniczek do pęcherza;
+- **pęcherz moczowy**, nieparzysty – zbiornik moczu;
+- **cewka moczowa** – odprowadza mocz z pęcherza na zewnątrz; jest ściśle związana z narządami płciowymi.
 
-Mocz powstaje więc tylko w nerkach. Wszystko, co leży dalej – kielichy z miedniczkami, moczowody, pęcherz i cewka – to **drogi wyprowadzające mocz** (rozdział „Drogi moczowe”).
-
-Zadaniem nerek jest utrzymywać na stałym poziomie skład chemiczny i właściwości fizykochemiczne wewnętrznego środowiska ustroju. Robią to, regulując skład osocza krwi: z moczem wydalają te jego drobnocząsteczkowe składniki, które są zbędne albo szkodliwe.
+Mocz powstaje tylko w nerkach. Cała reszta to **drogi wyprowadzające mocz** (rozdział „Drogi moczowe”).
 
 ## Kształt, wymiary, położenie (s. 173–176, 183–185)
-Nerka leży na tylnej ścianie brzucha, obok kręgosłupa, za otrzewną. Wklęsły brzeg z wnęką zwraca ku kręgosłupowi, brzeg wypukły ku bokowi.
-
-W całym rozdziale powraca kilka słów z budowy wewnętrznej. Zewnętrzna warstwa miąższu nerki to **kora**, wewnętrzna to **rdzeń**. Rdzeń ma postać stożków, czyli **piramid nerkowych**. Wierzchołek piramidy, **brodawka nerkowa**, sterczy do wnętrza nerki i z niego mocz ścieka do kielicha. Kora wnikająca między piramidy tworzy **słupy nerkowe**.
+W opisie wraca kilka słów z budowy wewnętrznej. Zewnętrzna warstwa miąższu nerki to **kora**, wewnętrzna to **rdzeń**. Rdzeń tworzy stożki, czyli **piramidy**. Wierzchołek piramidy to **brodawka**; z niego mocz ścieka do kielicha. Kora wnika między piramidy jako **słupy nerkowe**.
 
 ### Kształt (s. 173–174)
-**Nerka** (*ren*, *nephros*) ma charakterystyczny kształt, który przypomina **ziarno fasoli**. Odróżniamy na niej dwie powierzchnie, dwa brzegi i dwa zaokrąglone końce:
+**Nerka** (*ren*, *nephros*) ma kształt **ziarna fasoli**. Leży na tylnej ścianie brzucha, za otrzewną. Brzeg wklęsły zwraca ku kręgosłupowi, brzeg wypukły ku bokowi. Ma dwie powierzchnie, dwa brzegi i dwa końce, zwane też **biegunami**:
 
-- **powierzchnia przednia** (*facies anterior*) – na ogół silniej wypukła;
-- **powierzchnia tylna** (*facies posterior*) – bardziej spłaszczona;
-- **brzeg boczny** (*margo lateralis*) – wypukły i regularny;
-- **brzeg przyśrodkowy** (*margo medialis*) – w części środkowej wklęsły i przerwany tam wnęką nerkową;
-- **koniec górny** (*extremitas superior*) – szerszy i cieńszy;
-- **koniec dolny** (*extremitas inferior*) – węższy i grubszy.
-
-Końce nazywa się nieraz **biegunami** nerki, górnym i dolnym. Kształt prawidłowej nerki jest zresztą bardzo zmienny: bywa ona bardzo płaska, silnie wypuklona albo silnie wydłużona.
+| Część | Cechy |
+| powierzchnia przednia (*facies anterior*) | silniej wypukła |
+| powierzchnia tylna (*facies posterior*) | bardziej spłaszczona |
+| brzeg boczny (*margo lateralis*) | wypukły, regularny |
+| brzeg przyśrodkowy (*margo medialis*) | w środku wklęsły i przerwany wnęką nerkową |
+| koniec górny (*extremitas superior*) | szerszy i cieńszy |
+| koniec dolny (*extremitas inferior*) | węższy i grubszy |
 
 ### Wymiary i wygląd (s. 174)
-Nerka ma przeciętnie **10–12 cm długości, 5–6 cm szerokości i 3–4 cm grubości**, a waży **120–200 g**. Lewa jest zwykle nieco dłuższa, grubsza i cięższa od prawej. Ciężar właściwy nerki wynosi około 1,052. Różnica płciowa może się zaznaczać już w życiu płodowym.
+Nerka ma przeciętnie **10–12 cm długości, 5–6 cm szerokości i 3–4 cm grubości**, a waży **120–200 g**. Lewa jest zwykle nieco dłuższa, grubsza i cięższa od prawej.
 
-Wielkość nerki zmienia się z wiekiem. U dziecka jej objętość jest w stosunku do wagi ciała większa niż u dorosłego. Największy rozwój nerka osiąga między 25. a 30. rokiem życia. W wieku starszym ulega pewnemu zanikowi i silnie się przy tym zaokrągla.
+Wielkość zmienia się z wiekiem. U dziecka nerka jest w stosunku do wagi ciała większa niż u dorosłego. Największa jest między 25. a 30. rokiem życia. W starszym wieku nieco zanika i silnie się zaokrągla.
 
-Powierzchnia nerki jest **czerwonawobrązowa**, bo narząd zawiera dużo krwi: przez obie nerki przepływa 30% krwi z jednego skurczu komór serca.
+Powierzchnia nerki jest **czerwonawobrązowa**, bo narząd zawiera dużo krwi. Miąższ jest **zbity**, dlatego nerkę można wymacać przez ścianę brzucha, a wyjęta ze zwłok zachowuje kształt. Jest też odporniejsza na urazy niż wątroba czy śledziona. Mimo to jest dość **plastyczna**: jej powierzchnie dostosowują się do sąsiednich narządów.
 
-Miąższ jest **zbity**. Dlatego nerkę można wymacać przez ścianę brzucha, a wyjęta ze zwłok zachowuje swój kształt. Na urazy jest odporniejsza niż wątroba czy śledziona. Mimo zbitej budowy jest dość **plastyczna**: jej powierzchnie dostosowują się do narządów sąsiednich.
+### Nerka gładka i płatowata (s. 170, 174)
+Nerka dorosłego jest gładka, a nerka noworodka i małego dziecka **guzkowata**. Każda wypukłość to jeden **płat nerkowy** (*lobus renalis*): kora wypukla się tam, gdzie pod nią leży podstawa piramidy. Płaty oddzielają wcięcia, a w głębi pod każdym wcięciem leży słup nerkowy.
 
-### Wnęka nerkowa (s. 173)
-**Wnęka nerkowa** (*hilus renalis*) przerywa brzeg przyśrodkowy w jego środkowej części. Jest to podłużne, głęboko wcięte wgłębienie ograniczone dwiema wypukłymi wargami. Warga przednia jest krótsza i silniej wypukla się u dołu, tylna jest dłuższa i silniej wypukla się u góry.
+Po urodzeniu kora silnie grubieje i wyrównuje te nierówności. Mniej więcej od 4. roku życia po wcięciach zostają najwyżej ślady.
 
-Przez wnękę **wchodzi** do nerki tętnica nerkowa i nerwy, a **wychodzi** żyła nerkowa, moczowód i naczynia chłonne. Wszystkie te twory, a głównie tętnica i żyła, tworzą razem **korzeń nerki** (*radix renis*), któremu poświęcony jest osobny dział.
+### Wnęka i zatoka nerkowa (s. 173–174)
+**Wnęka nerkowa** (*hilus renalis*) to podłużne, głębokie wcięcie w środku brzegu przyśrodkowego. Ograniczają ją dwie wypukłe wargi: przednia jest krótsza i silniej wypukla się u dołu, tylna jest dłuższa i silniej wypukla się u góry. Przez wnękę **wchodzą** tętnica nerkowa i nerwy, a **wychodzą** żyła nerkowa, moczowód i naczynia chłonne.
 
-### Zatoka nerkowa (s. 173–174)
-Wnęka prowadzi w głąb narządu, do **zatoki nerkowej** (*sinus renalis*) – głębokiej szczeliny, która przebiega wewnątrz nerki podłużnie. Wypełnia ją tkanka tłuszczowa, łącząca się z torebką tłuszczową nerki. W tym tłuszczu leżą liczne gałęzie naczyń nerkowych i nerwów oraz początek dróg wyprowadzających mocz: kielichy i miedniczka nerkowa.
+Wnęka prowadzi do **zatoki nerkowej** (*sinus renalis*), głębokiej podłużnej szczeliny wewnątrz nerki. Zatoka jest silnie spłaszczona od przodu do tyłu, ma więc ścianę przednią i tylną, a miąższ obejmuje ją nieckowato. W zatoce, w tkance tłuszczowej, leżą kielichy, miedniczka oraz gałęzie naczyń i nerwów.
 
-Po usunięciu całej zawartości zostaje przestrzeń silnie spłaszczona od przodu do tyłu, którą miąższ nerki obejmuje nieckowato. Ma ona ścianę przednią i tylną oraz takie wymiary:
-
-| Wymiar zatoki nerkowej | Wielkość |
+| Wymiar zatoki | Wielkość |
 | przednio-tylny | około 10–12 mm |
-| poprzeczny (z boku na bok) | 30–35 mm, czyli mniej więcej połowa szerokości całej nerki |
+| poprzeczny | 30–35 mm, czyli mniej więcej połowa szerokości nerki |
 | podłużny | około 7 cm |
 
-Obie ściany są gładkie tylko przy wnęce. Nieco dalej ku bokowi stają się nieregularne: wystają z nich liczne wyniosłości dwojakiego rodzaju, ułożone na przemian:
+Ściany zatoki są gładkie tylko przy wnęce. Dalej wystają z nich na przemian stożkowate **brodawki nerkowe** (wierzchołki piramid, a więc rdzeń) i zaokrąglone końce **słupów nerkowych** (kora).
 
-- **brodawki nerkowe** – mają kształt stożka; są wierzchołkami piramid i jak całe piramidy zbudowane są z rdzenia;
-- **końce słupów nerkowych** – są zaokrąglone i zbudowane z kory, która wpukla się między piramidy.
+### Położenie (s. 176, 183–184)
+Nerki leżą po obu stronach kręgosłupa, w okolicy lędźwiowej, w górnej części przestrzeni zaotrzewnowej, i są jej największymi narządami. Otacza je tkanka łączna. Zajmują wysokość **dwóch dolnych kręgów piersiowych i trzech górnych lędźwiowych**. Do końców górnych przylegają **nadnercza**.
 
-### Płatowatość nerki (s. 170, 174)
-Nerka dorosłego jest gładka, natomiast nerka płodu, noworodka i małego dziecka ma powierzchnię **guzkowatą**. Kora wypukla się tam, gdzie pod nią, w rdzeniu, leży wypukła podstawa piramidy. Każda taka wypukłość zaznacza jeden **płat nerkowy** (*lobus renalis*).
-
-Płat ma postać stożka: zaokrągloną podstawę zwraca na zewnątrz, wierzchołek ku kielichowi mniejszemu. Płatów jest 10–20. Oddzielają je wcięcia, a pod każdym wcięciem leży w głębi słup nerkowy.
-
-Powierzchnia wygładza się dopiero w pierwszych latach życia. Nefrony, czyli wydzielnicze części kanalików nerkowych, tworzą się bowiem w obwodowej części kory aż do końca okresu płodowego, a rosną i różnicują się jeszcze po urodzeniu. Kora silnie przy tym grubieje i wyrównuje nierówności. Mniej więcej od 4. roku po wcięciach zostają najwyżej ślady i nerka zwykle traci budowę płatowatą. Czasem jednak wcięcia międzypłatowe utrzymują się i u dorosłego; mówi się wtedy o **nerce płatowatej** (*ren lobatus*).
-
-- ~ U niektórych ssaków, na przykład u wieloryba i niedźwiedzia, jest odwrotnie: z wiekiem wcięcia stają się coraz wyraźniejsze. Nerka może się tam składać z wielu małych płatów (*renculi*), a każdy z nich jest małą, odrębną nerką.
-
-### Położenie (s. 176)
-Nerki leżą na tylnej ścianie brzucha po obu stronach kręgosłupa, w okolicy lędźwiowej, na wysokości **dwóch dolnych kręgów piersiowych i trzech górnych lędźwiowych**. Są największymi narządami przestrzeni zaotrzewnowej. Zajmują jej górną część, otoczone tkanką łączną. Do ich końców górnych przylegają **nadnercza**.
-
-**Nerka lewa leży zwykle wyżej niż prawa** – mniej więcej o połowę do całej wysokości trzonu kręgu.
-
->? [Dlaczego nerka prawa leży niżej] Patrząc na dorosłego, można by sądzić, że spycha ją wątroba. Według Bochenka przyczyna jest jednak inna: nerka lewa rośnie zwykle nieco silniej i dlatego sięga wyżej. Wątroba może co najwyżej później hamować wzrastanie nerki prawej ku górze.
-
-### Kierunek i ustawienie (s. 174, 183)
-Nerki nie stoją pionowo ani równolegle do siebie. Każda jest ustawiona nieco skośnie, i to w trzech kierunkach naraz:
-
-- **Osie długie zbiegają się ku górze.** Końce górne dzieli około 7–8 cm, dolne około 11–12 cm. Koniec górny leży więc blisko bocznej ściany kręgosłupa, a koniec dolny jest od niej znacznie bardziej oddalony.
-- **Koniec dolny odstaje od tylnej ściany brzucha bardziej niż górny.** Nerka spoczywa częściowo na mięśniu lędźwiowo-udowym, a ten ku dołowi grubieje.
-- **Także w poprzek nerka leży ukośnie do płaszczyzny czołowej.** Mięsień lędźwiowo-udowy tworzy wypuklenie, a obok niego tylna ściana brzucha jest wyżłobiona; nerka układa się na jednym i drugim.
-
-Z tego ostatniego ustawienia wynika, dokąd nerka jest zwrócona: powierzchnia tylna ku tyłowi i przyśrodkowo, przednia do przodu i nieco bocznie, a wnęka przyśrodkowo i do przodu. Powierzchnie tylne obu nerek tworzą ze sobą kąt mniej więcej **prosty**, otwarty w stronę kręgosłupa.
-
-### Stosunek do szkieletu (s. 183–184)
-Tabela podaje zwykłe poziomy u człowieka leżącego; w postawie stojącej nerki leżą niżej. Nerka „spoczywa” na żebrach, ale ich nie dotyka; co leży między nimi, mówi podrozdział „Nerka, żebra i opłucna”.
+**Nerka lewa leży zwykle wyżej niż prawa**, o połowę do całej wysokości trzonu kręgu. Tabela podaje zwykłe poziomy u człowieka leżącego; w postawie stojącej nerki leżą niżej.
 
 | Miejsce | Nerka lewa | Nerka prawa |
-| koniec górny | wyrostek kolczysty 10. kręgu piersiowego, czyli 10. przestrzeń międzyżebrowa i trzon 11. kręgu piersiowego | wyrostek kolczysty 11. kręgu piersiowego, czyli 11. przestrzeń międzyżebrowa i trzon 12. kręgu piersiowego |
-| żebra, na których spoczywa zwykle górna 1/3 nerki | 11. i 12. | 12.; na 11. zachodzi tylko nieznacznie |
-| wnęka (mniej więcej) | 1. kręg lędźwiowy | 2. kręg lędźwiowy |
+| koniec górny | trzon 11. kręgu piersiowego (wyrostek kolczysty 10.), 10. przestrzeń międzyżebrowa | trzon 12. kręgu piersiowego (wyrostek kolczysty 11.), 11. przestrzeń międzyżebrowa |
+| żebra na wysokości górnej 1/3 nerki | 11. i 12. | 12.; na 11. zachodzi tylko nieznacznie |
+| wnęka | 1. kręg lędźwiowy | 2. kręg lędźwiowy |
 | koniec dolny | chrząstka między 2. a 3. kręgiem lędźwiowym | połowa wysokości 3. kręgu lędźwiowego |
-| przeciętna odległość końca dolnego od grzebienia biodrowego (u kobiety nieco mniejsza) | około 4–5 cm | około 3 cm |
+| odległość końca dolnego od grzebienia biodrowego (u kobiety nieco mniejsza) | około 4–5 cm | około 3 cm |
 
-### Zmienność położenia i wiek (s. 184)
-Położenie nerek względem kośćca jest osobniczo bardzo zmienne. W skrajnych przypadkach, jeszcze prawidłowych, biegun górny może sięgać aż trzonu 10. kręgu piersiowego, a dolny może zejść poniżej poziomu grzebienia biodrowego. Położenie niskie zdarza się częściej niż wysokie, a u kobiet częściej niż u mężczyzn: nerka prawa dochodzi do grzebienia biodrowego u 11% mężczyzn i aż u 40% kobiet.
+>? [Dlaczego nerka prawa leży niżej] Nie dlatego, że spycha ją wątroba. Według Bochenka nerka lewa rośnie zwykle nieco silniej i dlatego sięga wyżej. Wątroba może co najwyżej później hamować wzrastanie nerki prawej ku górze.
 
-W postawie stojącej koniec dolny nerki przesuwa się niżej. Pokazują to badania rentgenologiczne młodych kobiet (według Hasselwandera):
+### Położenie a wiek i płeć (s. 184)
+- **Noworodek:** nerki leżą nisko, bo są stosunkowo duże, a kręgosłup lędźwiowy jest krótki.
+- **Dziecko:** nawet w wieku kilku lat nerki dochodzą do grzebienia biodrowego; wyżej przesuwają się dopiero w miarę wzrastania.
+- **Starość:** nerki mogą się znowu przesunąć ku dołowi.
+- **Kobieta:** niskie położenie nerek zdarza się częściej niż u mężczyzny.
 
-| Dokąd sięga koniec dolny nerki prawej (odsetek kobiet) | Ciało poziomo | Ciało pionowo |
-| 4. kręg lędźwiowy | 45,5% | 43,6% |
-| 5. kręg lędźwiowy | 3,4% | 31,6% |
-| 1. kręg krzyżowy | nie sięga | 10,2% |
+### Ustawienie (s. 174, 183)
+Każda nerka jest ustawiona nieco skośnie, w trzech kierunkach naraz:
 
-U **noworodka** nerki leżą jeszcze nisko; są przy tym stosunkowo duże, a kręgosłup lędźwiowy jest krótki. Nawet u kilkuletnich dzieci dochodzą do grzebienia biodrowego i dopiero w miarę wzrastania zajmują wyższe położenie. W starości mogą się znowu przesunąć ku dołowi.
+- **osie długie zbiegają się ku górze** – końce górne dzieli około 7–8 cm, dolne około 11–12 cm; koniec górny leży więc blisko bocznej ściany kręgosłupa, a dolny znacznie dalej od niej;
+- **koniec dolny odstaje od tylnej ściany brzucha bardziej niż górny** – nerka leży częściowo na mięśniu lędźwiowo-udowym, a ten ku dołowi grubieje;
+- **w poprzek nerka leży ukośnie do płaszczyzny czołowej** – układa się częściowo na wypukłym mięśniu lędźwiowo-udowym, a częściowo w zagłębieniu tylnej ściany brzucha obok niego.
 
-- ~ W rozwoju osobniczym nerki „wstępują”. Zawiązek leży najpierw na wysokości kręgów krzyżowych. Po pierwszym miesiącu życia zarodkowego nerka odpowiada położeniem trzem dolnym kręgom lędźwiowym, a jej koniec dolny leży w dole biodrowym. Potem przesuwa się jeszcze wyżej. Wędrówka ta jest jednak pozorna: to tylna ściana brzucha rośnie i wydłuża się ku dołowi, a koniec dolny nerki w rzeczywistości się nie porusza.
+Dlatego powierzchnia przednia patrzy do przodu i nieco bocznie, tylna ku tyłowi i przyśrodkowo, a wnęka przyśrodkowo i do przodu. Powierzchnie tylne obu nerek tworzą kąt mniej więcej **prosty**, otwarty w stronę kręgosłupa.
 
 ### Nerka, żebra i opłucna (s. 184–185)
-Górna część nerki leży na wysokości 11. i 12. żebra, ale żeber nie dotyka. Idąc od nerki ku tyłowi, napotykamy najpierw początkową część **przepony**, potem **zachyłek żebrowo-przeponowy** jamy opłucnej i dopiero za nim żebra.
+Górna część nerki leży na wysokości 11. i 12. żebra, ale ich nie dotyka. Od nerki ku tyłowi leżą kolejno: **przepona**, **zachyłek żebrowo-przeponowy** opłucnej i dopiero **żebra**.
 
-Przepona nie wszędzie jest tu mięśniowa. Nad 12. żebrem, między jej częścią żebrową a lędźwiową, leży małe trójkątne pole bez włókien mięśniowych, czyli **trójkąt lędźwiowo-żebrowy** (*trigonum lumbocostale*). Nerka przykrywa je swoją powierzchnią tylną. Nerka i opłucna sąsiadują więc ze sobą blisko, choć rozdziela je przepona. Świadczy o tym częste przechodzenie chorób z jednej na drugą, zwykle drogą naczyń chłonnych.
+Nad 12. żebrem, między częścią żebrową a lędźwiową przepony, jest małe pole bez włókien mięśniowych: **trójkąt lędźwiowo-żebrowy** (*trigonum lumbocostale*). Nerka przykrywa je swoją powierzchnią tylną. Nerka i opłucna leżą tu więc blisko siebie, choć rozdziela je przepona.
 
-Przy głębokim wdechu do zachyłka wsuwa się dolny brzeg płuca. Zwykle go nie wypełnia, może jednak dojść do wysokości bieguna górnego nerki, zwłaszcza lewej. Gdy patrzymy od tyłu podczas najgłębszego wdechu, nerka ma więc trzy odcinki:
+Przy głębokim wdechu do zachyłka wsuwa się dolny brzeg płuca. Zwykle go nie wypełnia, ale może dojść do wysokości bieguna górnego nerki, zwłaszcza lewej. Nerka oglądana od tyłu przy najgłębszym wdechu ma trzy odcinki:
 
 - **górny**, mały – przykryty płucem i opłucną;
-- **środkowy** – przykryty już tylko zachyłkiem żebrowo-przeponowym;
+- **środkowy** – przykryty tylko zachyłkiem;
 - **dolny** – przylega wprost do mięśni tylnej ściany brzucha.
 
 ## Osłonki nerki (s. 176–180)
-Nerka tkwi w trzech osłonkach, jedna w drugiej. Wprost na miąższu leży **torebka włóknista**, dokoła niej **torebka tłuszczowa**, a całość obejmuje błoniasty worek – **powięź nerkowa**.
+Nerkę otaczają trzy osłonki, jedna w drugiej:
 @fig nerka-oslonki | Osłonki lewej nerki na przekroju poprzecznym, od dołu: torebka włóknista, torebka tłuszczowa i powięź nerkowa (*fascia renalis*); w ramce ściana przednia.
 
 | Osłonka, od nerki na zewnątrz | Nazwa łacińska | Co obejmuje |
@@ -133,476 +103,267 @@ Nerka tkwi w trzech osłonkach, jedna w drugiej. Wprost na miąższu leży **tor
 | powięź nerkowa | *fascia renalis* | torebkę tłuszczową; z przodu przylega do niej otrzewna |
 
 ### Torebka włóknista (s. 176–178)
-**Torebka włóknista** (*capsula fibrosa*) jest właściwą osłonką nerki. Składa się z dwóch warstw:
+**Torebka włóknista** (*capsula fibrosa*) jest właściwą osłonką nerki. Ma dwie warstwy:
 
-- wewnętrznej – **błony mięśniowej**, czyli **podwłóknistej** (*tunica muscularis s. subfibrosa*);
-- zewnętrznej – **błony włóknistej** (*tunica fibrosa*).
+- **błona mięśniowa**, czyli podwłóknista (*tunica muscularis s. subfibrosa*) – wewnętrzna, cienka; jest zrośnięta z nerką i nie da się jej oddzielić bez uszkodzenia miąższu;
+- **błona włóknista** (*tunica fibrosa*) – zewnętrzna, zbita; z błoną mięśniową łączy się luźno, dlatego łatwo ją zdjąć z nerki; ściślej trzyma się tylko dokoła wnęki.
 
-Warstwy te różnią się związkiem z nerką: błona mięśniowa jest z nią zrośnięta, a błonę włóknistą można z niej zdjąć.
+Błona mięśniowa ma w sobie sieć mięśniówki gładkiej, stąd jej nazwa. Nie może ona zmniejszyć nerki, ale stawia pewien opór, gdy powierzchnia nerki się rozciąga.
 
-| Cecha | Błona mięśniowa | Błona włóknista |
-| związek z podłożem | otacza nerkę ściśle i zrasta się z jej powierzchnią; nie można jej oddzielić bez uszkodzenia miąższu | z błoną mięśniową złączona luźno; prawidłowo łatwo ją zdjąć z nerki (obłuszczenie, *decapsulatio*); ściślej trzyma się tylko dokoła wnęki |
-| budowa | cienka warstwa tkanki łącznej: gęsta sieć włókienek klejodajnych, liczne komórki, a także sieć gładkich komórek mięśniowych | zbita tkanka łączna, głównie włókna klejodajne i sprężyste; komórek mniej |
-| przy wnęce | wnika do zatoki i współtworzy tam pierścienie mięśniowe dokoła brodawek, czyli wierzchołków piramid | dzieli się na dwie blaszki, które wnikają w głąb: wewnętrzna wyściela ściany zatoki, zewnętrzna otacza jej zawartość, to jest miedniczkę nerkową i naczynia |
-
-Błona mięśniowa zawdzięcza nazwę sieci gładkich komórek mięśniowych. Mięśniówka ta nie może zmniejszyć objętości nerki, ale stawia pewien opór rozciąganiu jej powierzchni. Włókienka klejodajne łączą błonę mięśniową w obie strony: na zewnątrz przechodzą we włókna klejodajne błony włóknistej, w głąb – we włókienka kratkowe miąższu nerki.
-
-- ~ Zrośnięcie błony włóknistej z powierzchnią nerki świadczy o zmianach chorobowych. W niektórych chorobach obłuszczenie wykonuje się celowo: zwiększa ono ukrwienie nerki, zmniejsza napięcie, gdy nerka jest obrzmiała, i tak poprawia jej upośledzoną czynność. Największe napięcie powstaje w obrzmiałej nerce przy wnęce, tam gdzie błona włóknista trzyma się podłoża najmocniej.
+Obie warstwy wchodzą przez wnękę do zatoki. Błona mięśniowa współtworzy tam pierścienie mięśniowe dokoła brodawek. Błona włóknista dzieli się na dwie blaszki: wewnętrzna wyściela ściany zatoki, zewnętrzna otacza miedniczkę i naczynia.
 
 ### Torebka tłuszczowa (s. 176, 178)
-**Torebka tłuszczowa** (*capsula adiposa*) obejmuje całkowicie nerkę razem z nadnerczem i jest dla niej miękkim podłożem. Tworzy ją luźna, bogata w tłuszcz tkanka łączna przestrzeni zaotrzewnowej. Łączy się z tłuszczem, który wypełnia zatokę nerkową.
+**Torebka tłuszczowa** (*capsula adiposa*) obejmuje nerkę razem z nadnerczem i jest dla niej miękkim podłożem. Tworzy ją luźna, bogata w tłuszcz tkanka łączna przestrzeni zaotrzewnowej. Łączy się z tłuszczem zatoki nerkowej. Najgrubsza jest **z tyłu, gdzie miewa 2–3 cm**. Z przodu miejscami jej brak; otrzewna przylega tam przez powięź nerkową wprost do błony włóknistej.
 
-Tłuszczu nie wszędzie jest tyle samo. U dorosłego bywa go dużo, zwłaszcza **po stronie tylnej, gdzie jego warstwa miewa 2–3 cm grubości**. Po stronie przedniej miejscami go brak i tam otrzewna przez powięź nerkową przylega wprost do błony włóknistej. U noworodka torebka jest jeszcze słabo rozwinięta. Jej tkanka tłuszczowa może zanikać, ale tylko u osób silnie wychudzonych.
+U noworodka torebka jest jeszcze słabo rozwinięta. Jej tłuszcz może zanikać, ale tylko u osób silnie wychudzonych.
 
-- ~ Gdy torebka zawiera dużo tłuszczu, nerka wyraźnie zaznacza się na obrazie rentgenowskim. Jeszcze wyraźniejszy cień daje po wprowadzeniu powietrza do przestrzeni zaotrzewnowej (odma zaotrzewnowa).
-
-### Powięź nerkowa (s. 178)
-**Powięź nerkowa** (*fascia renalis*) jest błoniastą osłonką z tkanki łącznej. Tworzy dokoła torebki tłuszczowej **worek powięziowy nerki**. Worek ten jest zamknięty niecałkowicie: u góry i z boku jego ściany się łączą, **u dołu pozostaje otwarty**.
+### Powięź nerkowa (s. 176, 178–179)
+**Powięź nerkowa** (*fascia renalis*) tworzy dokoła torebki tłuszczowej **worek powięziowy nerki**. Worek jest zamknięty u góry i z boku, a **u dołu otwarty**.
 @fig nerka-worek | Worek powięziowy prawej nerki w przekroju strzałkowym: blaszki powięzi (*fascia renalis*) łączą się nad nadnerczem, a u dołu pozostają otwarte.
 
-Ścianami worka są dwie blaszki powięzi:
+Worek tworzą dwie blaszki:
 
-- **Blaszka przednia** (*lamina anterior*), czyli **powięź przednerkowa** (*fascia prerenalis*). Leży na niej otrzewna albo te narządy zaotrzewnowe, które przylegają do nerki; blaszka jest ich łącznotkankowym podłożem.
-- **Blaszka tylna** (*lamina posterior*), czyli **powięź zanerkowa** (*fascia retrorenalis*). Leży przed mięśniami tylnej ściany brzucha. Od ich powięzi oddziela ją cienka warstwa tkanki łącznej przestrzeni zaotrzewnowej, która często zawiera tłuszcz. Warstwa ta wiąże blaszkę u góry z powięzią przepony, a niżej z powięzią lędźwiową, która pokrywa mięsień czworoboczny lędźwi i mięsień lędźwiowo-udowy.
-
-Na brzegach worka blaszki zachowują się tak:
+- **blaszka przednia**, czyli **powięź przednerkowa** (*lamina anterior*, *fascia prerenalis*) – leży na niej otrzewna albo narządy zaotrzewnowe przylegające do nerki; blaszka jest ich podłożem;
+- **blaszka tylna**, czyli **powięź zanerkowa** (*lamina posterior*, *fascia retrorenalis*) – leży przed mięśniami tylnej ściany brzucha; od ich powięzi oddziela ją cienka warstwa tkanki łącznej, często z tłuszczem. Warstwa ta wiąże blaszkę u góry z powięzią przepony, a niżej z powięzią lędźwiową, która pokrywa mięsień czworoboczny lędźwi i mięsień lędźwiowo-udowy.
 
 | Kierunek | Co dzieje się z blaszkami |
 | ku górze, powyżej nadnercza | łączą się i przechodzą w powięź przepony |
 | ku bokowi | łączą się |
-| **ku dołowi** | **nie łączą się**; torebka tłuszczowa może się przedłużać w łącznotkankowe podłoże dołu biodrowego |
-| po stronie przyśrodkowej, na poziomie wnęki | przebijają je naczynia nerkowe i moczowód; powięź przechodzi w ich łącznotkankową osłonkę |
+| **ku dołowi** | **nie łączą się**; torebka tłuszczowa może się przedłużać do dołu biodrowego |
+| przyśrodkowo, przy wnęce | przebijają je naczynia nerkowe i moczowód; powięź przechodzi w ich osłonkę |
 
 ### Pasma łącznotkankowe (s. 176, 179)
-Od powięzi nerkowej odchodzą w obie strony pasma tkanki łącznej, które umocowują nerkę:
+Od powięzi nerkowej odchodzą w obie strony pasma, które umocowują nerkę:
 
-- **na zewnątrz** – pasma łączące powięź nerkową z otoczeniem, **zwłaszcza z przeponą**; mają dla umocowania nerki szczególne znaczenie;
-- **do wewnątrz** – pasma krótkie; przebijają torebkę tłuszczową, dochodzą do błony włóknistej i pomagają utrzymać nerkę w jej położeniu.
+- **zewnętrzne** łączą powięź z otoczeniem, **zwłaszcza z przeponą**; są dla umocowania nerki szczególnie ważne;
+- **wewnętrzne** są krótkie; przebijają torebkę tłuszczową i dochodzą do błony włóknistej.
 
-Gdy torebka tłuszczowa zanika albo się rozluźnia, powięź nerkowa staje się luźnym workiem, w którym nerka łatwo obsuwa się ku dołowi.
-
-### Ropnie przynerkowe (s. 179–180)
-Ropnie w torebce tłuszczowej albo w warstwie tłuszczu dokoła nerki nazywa się **przynerkowymi**. Mogą pochodzić z samej nerki lub z narządów sąsiednich. Mogą się szerzyć w przestrzeni zaotrzewnowej, zwłaszcza pod przeponą (ropnie podprzeponowe). Bywa też odwrotnie: ropa wnika do torebki tłuszczowej z otoczenia.
-
-Powięź nerkowa ściśle sąsiaduje z mięśniem lędźwiowo-udowym i jego powięzią. Dlatego przy ropniu przynerkowym wyprostowanie nogi, które napina powięź tego mięśnia, wywołuje ból w stawie biodrowym. Chory zgina więc nogę w biodrze po stronie chorej i w ten sposób rozluźnia mięsień razem z powięzią.
+Gdy tłuszczu w torebce ubywa, powięź staje się luźnym workiem i nerka łatwo obsuwa się w nim ku dołowi.
 
 ## Umocowanie i ruchomość nerki (s. 179–182)
-### Co umocowuje nerkę (s. 179–180)
-Nerkę utrzymuje w jej miejscu wiele czynników naraz:
+Nerkę utrzymuje na miejscu kilka czynników naraz:
 
-- **powięź nerkowa** z pasmami łącznotkankowymi – czynnik szczególnie ważny;
-- **torebka tłuszczowa**;
-- **jędrność warstw łącznotkankowych** dokoła nerki;
-- **otrzewna**, która pokrywa część powierzchni przedniej;
-- **przylegające trzewa**;
-- **pnie naczyń nerkowych**;
-- **napięcie powłok brzusznych**.
+- **powięź nerkowa** z pasmami łącznotkankowymi – szczególnie ważna;
+- torebka tłuszczowa i tkanka łączna dokoła nerki;
+- otrzewna na części powierzchni przedniej;
+- przylegające trzewa;
+- pnie naczyń nerkowych;
+- napięcie powłok brzusznych.
 
-Umocowanie to nie jest jednak bezwzględne. Nerka **lewa** jest umocowana silniej niż prawa.
+Nerka **lewa** jest umocowana silniej niż prawa. Prawą dodatkowo obciąża z góry wątroba.
 
-### Ruchomość prawidłowa (s. 180)
-Każda nerka trochę się porusza i jest to prawidłowe. Podczas wdechu obniża się, a podczas wydechu wraca ku górze. Zmienia też położenie razem z ciałem: w postawie stojącej opada, w leżącej leży wyżej. Przesunięcie wynosi zwykle **od połowy do całej wysokości kręgu (1–3 cm)**, a w skrajnych przypadkach dochodzi do dwóch wysokości kręgów.
+Umocowanie nie jest bezwzględne. Nerka obniża się przy wdechu i w postawie stojącej, a wraca ku górze przy wydechu i w leżeniu. Przesuwa się zwykle **o połowę do całej wysokości kręgu (1–3 cm)**, w skrajnych przypadkach o dwie wysokości.
 
-### Opadnięcie nerki (s. 180)
-Czasem nerka przesuwa się ku dołowi silniej niż w warunkach prawidłowych. Jest to już nabyta zmiana położenia, czyli **opadnięcie nerki** (*ptosis renis*). Nerkę opadniętą nazywa się też **wędrującą** albo **ruchomą** (*ren mobilis*); Bochenek zaznacza, że nazwy te nie są zupełnie ścisłe. Nerka wędrująca może zejść aż do dołu biodrowego, a nawet do miednicy małej.
-
-**Główną przyczyną jest zmniejszenie ciśnienia wewnątrzbrzusznego.** Sprzyjają opadaniu:
-
-- przede wszystkim szybki i silny zanik torebki tłuszczowej;
-- osłabione powłoki brzuszne;
-- konstytucyjne osłabienie tkanki łącznej, czyli asteniczna budowa ciała;
-- liczne przebyte ciąże, które rozluźniają tkankę łączną przestrzeni zaotrzewnowej.
-
-Przy zmniejszonym ciśnieniu mogą opadać także inne narządy brzucha, zewnątrz- i wewnątrzotrzewnowe. Spośród zewnątrzotrzewnowych opada głównie nerka. **Nadnercze** prawie nigdy nie idzie za nią, bo oddziela je od nerki warstwa tkanki łącznej i jest mocniej umocowane.
-
-Nerka **prawa** opuszcza się znacznie częściej i silniej niż lewa: jest słabiej umocowana, a z góry obciąża ją wątroba. U **kobiet** opadnięcie zdarza się częściej niż u mężczyzn.
-
-Opadająca nerka jednocześnie się obraca. W pionowej postawie ciała nerki ustawiają się najpierw równolegle do kręgosłupa, a potem ich końce dolne zbliżają się do siebie. Jest to obrót dokoła osi strzałkowej. Zmieniają się też twory korzenia:
-
-- **tętnica nerkowa** napina się i hamuje dalszy ruch ku dołowi;
-- **naczynia nerkowe** wydłużają się i odpowiednio zwężają – o około 2 cm lub więcej, gdy nerka opadnie o wysokość jednego kręgu;
-- **moczowód** odchodzi od nerki pod coraz mniej korzystnym kątem.
-
-- ~ U niektórych dzieci, a czasem u młodych, słabo umięśnionych kobiet, nerki wydzielają białko podczas stania i chodzenia. Jest to białkomocz ortostatyczny, czyli lordotyczny. Zależy on przypuszczalnie od krzywizny lędźwiowej kręgosłupa: w leżeniu lordoza maleje i białkomocz ustępuje, w staniu lordoza rośnie i białkomocz się nasila. Czy ma tu znaczenie układ krwionośny, nie jest pewne.
-
-### Nerka opadnięta a wrodzona zmiana położenia (s. 181–182)
-Nisko położona nerka nie zawsze jest nerką opadniętą. Bywa też **wrodzona zmiana położenia**, czyli właściwe **zboczenie położenia** (*ectopia renis*): nerka zatrzymuje się w rozwoju podczas wstępowania i zostaje nisko. Może wtedy leżeć w różnych miejscach:
-
-- przed kręgosłupem, nieco poniżej zwykłego poziomu;
-- w okolicy wzgórka kości krzyżowej;
-- w dole biodrowym;
-- w miednicy małej, przed odbytnicą lub za nią.
-
-Zmiana może dotyczyć jednej nerki albo obu. Nerka zwykle zostaje po swojej stronie; rzadko trafia na stronę przeciwną, pod nerkę prawidłową, i może się z nią w różnym stopniu zrastać.
-
-Zmianę nabytą i wrodzoną zawsze da się odróżnić:
-
-| Cecha | Nerka opadnięta (zmiana nabyta) | Wrodzona zmiana położenia |
-| ruchomość | mniej lub więcej ruchoma | położenie stałe |
-| kształt | prawidłowy | przeważnie zmieniony |
-| tętnica nerkowa | wydłużona, ale odchodzi od aorty w zwykłym miejscu | odchodzi od najbliższego pnia: z dolnego końca aorty, z tętnicy biodrowej wspólnej albo z tętnicy krzyżowej pośrodkowej (środkowej) |
-| żyła nerkowa | wydłużona, uchodzi w zwykłym miejscu, do środkowego odcinka żyły głównej dolnej | uchodzi do początkowej części żyły głównej dolnej albo jeszcze niżej, do żyły biodrowej wspólnej |
-| moczowód | zawsze ma zwykłą długość | stosunkowo krótki, tym krótszy, im niżej leży nerka |
+**Nadnercze** prawie nigdy nie przesuwa się ku dołowi razem z nerką. Oddziela je od niej warstwa tkanki łącznej, a poza tym jest mocniej umocowane.
 
 ## Stosunek do otrzewnej i narządów sąsiednich (s. 185–189)
-Z tyłu sąsiedzi obu nerek są tacy sami: przepona i mięśnie tylnej ściany brzucha. Z przodu nerka prawa i lewa mają różnych sąsiadów, a otrzewna pokrywa je tylko częściowo.
+Z tyłu obie nerki mają tych samych sąsiadów: przeponę i mięśnie. Z przodu sąsiedzi są po prawej i po lewej inni, a otrzewna pokrywa nerkę tylko częściowo.
 
-### Powierzchnia tylna i tylna ściana brzucha (s. 184–185, 188)
-**Powierzchnia tylna** leży u góry na przeponie, a niżej na mięśniach.
+### Powierzchnia tylna (s. 184–185, 188)
+Mniej więcej górna trzecia część leży na **przeponie** (*area diaphragmatica*), a przez nią sąsiaduje z zachyłkiem żebrowo-przeponowym opłucnej. Poniżej nerka przylega do mięśni trzema podłużnymi pasami, od strony przyśrodkowej ku bokowi:
 
-Do przepony przylega mniej więcej górna trzecia część (*area diaphragmatica*). Przez przeponę nerka sąsiaduje tu z zachyłkiem żebrowo-przeponowym opłucnej i przykrywa trójkąt lędźwiowo-żebrowy nad 12. żebrem.
+- mięsień lędźwiowo-udowy (*m. psoas major*) – pas wąski (*area pro m. psoas majore*);
+- mięsień czworoboczny lędźwi (*m. quadratus lumborum*) – pas środkowy, **najszerszy** (*area pro m. quadrato lumborum*);
+- rozcięgno początkowe mięśnia poprzecznego brzucha (*m. transversus abdominis*), czyli powięź grzbietowo-lędźwiowa – pas boczny (*area pro tendine m. transversi abdominis*).
 
-Poniżej przepony powierzchnia tylna przylega do mięśni tylnej ściany brzucha trzema podłużnymi pasami. Od strony przyśrodkowej ku bokowi są to:
+Powierzchnię tylną krzyżują, biegnąc skośnie w bok i ku dołowi:
 
-- wąski pas mięśnia lędźwiowo-udowego (*m. psoas major*) – *area pro m. psoas majore*;
-- środkowy, **najszerszy** pas mięśnia czworobocznego lędźwi (*m. quadratus lumborum*) – *area pro m. quadrato lumborum*;
-- boczny pas rozcięgna początkowego mięśnia poprzecznego brzucha (*m. transversus abdominis*), czyli powięzi grzbietowo-lędźwiowej (lędźwiowo-grzbietowej) – *area pro tendine m. transversi abdominis*.
-
-Powierzchnię tylną krzyżują naczynia i nerwy, które biegną skośnie w bok i ku dołowi:
-
-- naczynia podżebrowe (międzyżebrowe dwunaste);
-- naczynia lędźwiowe pierwsze i drugie;
-- nerwy: podżebrowy (międzyżebrowy dwunasty), biodrowo-podbrzuszny i biodrowo-pachwinowy.
-
-- ~ Nerwy te kończą się w skórze okolicy pachwinowej i zewnętrznych części płciowych. Obrzmiała, zapalna nerka może je mimo torebki tłuszczowej uciskać i wtedy ból promieniuje do tych okolic.
-- ~ Podczas nagłego, silnego skurczu mięśnia lędźwiowo-udowego (mocne zgięcie w stawie biodrowym z równoczesnym napięciem mięśni brzucha) nerka przesuwa się do przodu i zostaje silnie uciśnięta.
-- ~ Nerka leży za otrzewną, dlatego chirurg może dojść do niej od tyłu, bez otwierania jamy otrzewnej: tnie poniżej 12. żebra i równolegle do niego (droga lędźwiowa). Musi przy tym uważać, by nie otworzyć jamy opłucnej.
+- naczynia podżebrowe (międzyżebrowe dwunaste) oraz naczynia lędźwiowe pierwsze i drugie;
+- nerwy: podżebrowy, biodrowo-podbrzuszny i biodrowo-pachwinowy.
 
 ### Powierzchnia przednia – zasada (s. 185–186)
-Nerka jest narządem **zewnątrzotrzewnowym**: otrzewna pokrywa tylko część jej powierzchni przedniej. O tym, gdzie otrzewna jest, a gdzie jej nie ma, decyduje rodzaj sąsiada:
+Nerka jest narządem **zewnątrzotrzewnowym**. O tym, czy dane pole powierzchni przedniej ma otrzewną, decyduje sąsiad:
 
-- **pola surowicze** (*areae serosae*) – przylega tu narząd **wewnątrzotrzewnowy**: wątroba, żołądek, śledziona, jelito cienkie; pole jest pokryte otrzewną; pola te stanowią znaczną większość powierzchni przedniej;
-- **pola włókniste** (*areae fibrosae*) – styka się tu z nerką narząd **zewnątrzotrzewnowy**: nadnercze, dwunastnica, okrężnica, trzustka; otrzewnej nie ma, a narząd jest zlepiony tkanką łączną z powięzią nerkową.
+- **pola surowicze** (*areae serosae*) – przylega narząd wewnątrzotrzewnowy: wątroba, żołądek, śledziona, jelito cienkie; otrzewna jest; pola te zajmują znaczną większość powierzchni przedniej;
+- **pola włókniste** (*areae fibrosae*) – przylega narząd zewnątrzotrzewnowy: nadnercze, dwunastnica, okrężnica, trzustka; jest zlepiony z powięzią nerkową tkanką łączną, a otrzewnej nie ma.
 
-Z przodu stosunki są bardziej złożone niż z tyłu z dwóch powodów. Po pierwsze, narządy wewnątrzotrzewnowe są niesymetryczne w kształcie i położeniu, więc po prawej i po lewej stronie jest inaczej. Po drugie, część tych narządów przyrasta w rozwoju do przestrzeni zaotrzewnowej i styka się wprost z powięzią nerkową; pokrycie surowicze zachowuje się tylko tam, gdzie nic nie przyrosło.
-
-| Nerka | Pola surowicze | Pola włókniste |
-| prawa | wątrobne, jelitowe | nadnerczowe, dwunastnicze, okrężnicze |
-| lewa | żołądkowe, śledzionowe, jelitowe | nadnerczowe, trzustkowe, okrężnicze |
+Z przodu jest inaczej po prawej i po lewej, bo narządy wewnątrzotrzewnowe są niesymetryczne. Część narządów przyrosła ponadto do tylnej ściany brzucha i styka się wprost z powięzią nerkową. Otrzewna została tylko tam, gdzie nic nie przyrosło.
 
 ### Powierzchnia przednia nerki prawej (s. 185–188)
-Większą część powierzchni przedniej nerki prawej, około 2/3, zajmuje **wątroba**. Nad nią, przy samym końcu górnym, leży nadnercze, pod nią zgięcie okrężnicy i przeważnie też jelito czcze, a wzdłuż brzegu przyśrodkowego – dwunastnica.
+Najwięcej miejsca zajmuje wątroba. Nad nią leży nadnercze, pod nią okrężnica i przeważnie też jelito czcze, a wzdłuż brzegu przyśrodkowego dwunastnica.
 
-| Pole nerki prawej | Nazwa łacińska | Gdzie leży | Otrzewna |
-| nadnerczowe | *area suprarenalis* | wąskie pasmo przy końcu górnym | brak |
-| **wątrobne** | *area hepatica* | szerokie, poniżej nadnerczowego; około 2/3 powierzchni przedniej | jest |
-| dwunastnicze (część zstępująca dwunastnicy) | *area duodenalis* | wąskie pasmo wzdłuż brzegu przyśrodkowego | brak |
-| okrężnicze (zgięcie prawe okrężnicy) | *area colica* | dolna część powierzchni przedniej | brak |
-| jelitowe (jelito czcze) | *area jejunalis* | mała przestrzeń u końca dolnego; przeważnie występuje | jest |
+| Pole nerki prawej | Sąsiad | Gdzie leży | Otrzewna |
+| nadnerczowe (*area suprarenalis*) | nadnercze prawe | wąskie pasmo przy końcu górnym | brak |
+| **wątrobne** (*area hepatica*) | płat prawy wątroby | poniżej nadnerczowego; około 2/3 powierzchni przedniej | jest |
+| dwunastnicze (*area duodenalis*) | część zstępująca dwunastnicy | wąskie pasmo wzdłuż brzegu przyśrodkowego | brak |
+| okrężnicze (*area colica*) | zgięcie prawe okrężnicy | dolna część powierzchni przedniej | brak |
+| jelitowe (*area jejunalis*) | jelito czcze | mała przestrzeń u końca dolnego; przeważnie występuje | jest |
 
-**Nadnercze** oddziela od nerki niewielka warstwa tkanki łącznej, która zlepia oba narządy ze sobą.
+**Nadnercze** zlepia z nerką niewielka warstwa tkanki łącznej.
 
-**Wątroba** przylega do nerki powierzchnią trzewną, czyli dolną, swojego płata prawego; nerka zostawia na niej **wycisk nerkowy**. Oba narządy są w tym miejscu pokryte otrzewną i dzieli je włosowata przestrzeń surowicza jamy otrzewnej (*spatium peritoneale hepatorenale*). Dlatego wątroba i nerka przylegają do siebie, ale prawidłowo się nie zrastają.
+**Wątroba** przylega do nerki powierzchnią trzewną, czyli dolną, a nerka zostawia na niej **wycisk nerkowy**. Oba narządy są tu pokryte otrzewną i dzieli je włosowata szczelina jamy otrzewnej (*spatium peritoneale hepatorenale*), dlatego przylegają do siebie, ale się nie zrastają.
 
-Otrzewna pola wątrobnego przechodzi na sąsiednie twory w dwóch kierunkach:
+Otrzewna pola wątrobnego przechodzi dalej w dwóch kierunkach:
 
-- **ku górze** zachodzi tylko odrobinę na przednią powierzchnię nadnercza prawego; reszta tej powierzchni zrasta się z nagą, pozbawioną otrzewnej częścią wątroby, na której tworzy wycisk nadnerczowy;
-- **przyśrodkowo, u góry** przechodzi na przednią powierzchnię żyły głównej dolnej i ogranicza tam otwór sieciowy.
-
-- ~ Nerka prawa i nadnercze leżą blisko żyły głównej dolnej. Guzy tych narządów mogą ją uciskać i wywoływać zastój krwi.
+- **ku górze** na niewielki skrawek nadnercza prawego; reszta jego przedniej powierzchni zrasta się z nagą, pozbawioną otrzewnej częścią wątroby i tworzy na niej wycisk nadnerczowy;
+- **przyśrodkowo, u góry** na żyłę główną dolną, gdzie ogranicza otwór sieciowy.
 
 ### Powierzchnia przednia nerki lewej (s. 186–188)
-Zamiast jednego dużego pola wątrobnego nerka lewa ma pole żołądkowe i śledzionowe, a zamiast dwunastniczego – trzustkowe. U góry leżą kolejno, coraz bardziej bocznie, nadnercze, żołądek i śledziona. Na poziomie wnęki leży trzustka, a poniżej niej bocznie okrężnica i przyśrodkowo jelito czcze.
+Zamiast jednego dużego pola wątrobnego są tu dwa pola, żołądkowe i śledzionowe, a zamiast dwunastniczego jest trzustkowe.
 
-| Pole nerki lewej | Nazwa łacińska | Gdzie leży | Otrzewna |
-| nadnerczowe | *area suprarenalis* | wąskie pasmo przy końcu górnym | brak |
-| żołądkowe | *area ventricularis* | poniżej nadnerczowego i bocznie od niego | jest |
-| śledzionowe | *area lienalis* | bocznie od żołądkowego | jest |
-| trzustkowe | *area pancreatica* | na poziomie wnęki | brak |
-| okrężnicze (zgięcie lewe i początek okrężnicy zstępującej) | *area colica* | poniżej trzustkowego i śledzionowego, bocznie, w dolnej 1/3 nerki | brak |
-| jelitowe (pierwsze pętle jelita czczego) | *area jejunalis* | poniżej trzustkowego, przyśrodkowo od okrężniczego | jest |
+| Pole nerki lewej | Sąsiad | Gdzie leży | Otrzewna |
+| nadnerczowe (*area suprarenalis*) | nadnercze lewe | wąskie pasmo przy końcu górnym | brak |
+| żołądkowe (*area ventricularis*) | żołądek | poniżej nadnerczowego i bocznie od niego | jest |
+| śledzionowe (*area lienalis*) | śledziona | bocznie od żołądkowego | jest |
+| trzustkowe (*area pancreatica*) | trzustka | na poziomie wnęki | brak |
+| okrężnicze (*area colica*) | zgięcie lewe i początek okrężnicy zstępującej | w dolnej 1/3 nerki, bocznie, poniżej trzustkowego i śledzionowego | brak |
+| jelitowe (*area jejunalis*) | pierwsze pętle jelita czczego | poniżej trzustkowego, przyśrodkowo od okrężniczego | jest |
 
-Kilka szczegółów dotyczy samych sąsiadów:
-
-- **Żołądek i śledziona.** Ich pola rozdziela nasada więzadła przeponowo-śledzionowego. U dołu nasada ta dochodzi do włóknistego pola okrężniczego i łączy się z nasadą krezki okrężnicy poprzecznej.
-- **Trzustka** jest zlepiona z nerką tkanką łączną. Jej ogon razem z naczyniami śledzionowymi wsuwa się między dwie blaszki więzadła przeponowo-śledzionowego i dochodzi do wnęki śledziony. Wzdłuż przedniego brzegu trzustki przyczepia się krezka okrężnicy poprzecznej.
-- **Nadnercze lewe** ma otrzewną na całej powierzchni przedniej, inaczej niż prawe.
-- **Okrężnica zstępująca** przylega do nerki swoją tylną ścianą.
-
-### Zmienność pól (s. 186, 188)
-Pola obu nerek są osobniczo bardzo zmienne, bo zmienne są położenie i przebieg sąsiednich narządów. Przykładem jest pole okrężnicze. Po stronie prawej znika ono, gdy zgięcie prawe okrężnicy nie zachodzi na dolny koniec nerki. Po stronie lewej znika, gdy okrężnica zstępująca leży bardziej bocznie; dolny odcinek nerki pokrywają wtedy same pętle jelita cienkiego.
-
-- ~ Z dwunastnicy i okrężnicy, przyrośniętych do nerki, stany zapalne łatwo przechodzą na powięź nerkową.
+- Pole żołądkowe i śledzionowe rozdziela nasada więzadła przeponowo-śledzionowego. U dołu dochodzi ona do pola okrężniczego i łączy się z nasadą krezki okrężnicy poprzecznej.
+- Trzustka jest zlepiona z nerką tkanką łączną. Jej ogon z naczyniami śledzionowymi wsuwa się między blaszki więzadła przeponowo-śledzionowego i dochodzi do wnęki śledziony.
+- Wzdłuż przedniego brzegu trzustki przyczepia się krezka okrężnicy poprzecznej.
+- Nadnercze lewe ma otrzewną na całej powierzchni przedniej, inaczej niż prawe.
+- Okrężnica zstępująca przylega do nerki swoją tylną ścianą.
 
 ## Korzeń nerki (s. 188–190)
 ### Skład i położenie (s. 188, 190)
-**Korzeń nerki** (*radix renis*), nazywany też trzonem, ma postać **płaskiej płyty ustawionej mniej więcej czołowo**. Leży w tkance łącznej i tłuszczowej przestrzeni zaotrzewnowej i przez wnękę wnika do zatoki nerkowej. Jego głównymi składnikami są **tętnica i żyła nerkowa**. Oprócz nich należą do niego:
+**Korzeń nerki** (*radix renis*) to wszystkie twory, które wchodzą do wnęki i z niej wychodzą. Ma postać **płaskiej płyty ustawionej mniej więcej czołowo**. Leży w tkance łącznej i tłuszczowej przestrzeni zaotrzewnowej i przez wnękę wchodzi do zatoki nerkowej. Głównymi składnikami są **tętnica i żyła nerkowa**. Oprócz nich należą do niego:
 
-- **początkowy odcinek moczowodu**;
-- **nerwy autonomiczne** – jako splot nerkowy towarzyszą przede wszystkim tętnicom i dochodzą do wnęki;
-- **naczynia chłonne** nerki i nadnercza oraz drobne węzły nerkowe, które przylegają do żył;
-- **naczynia nadnerczowe** środkowe i dolne;
-- górne odcinki **naczyń jądrowych** albo **jajnikowych**.
+- początkowy odcinek moczowodu;
+- nerwy (splot nerkowy) i naczynia chłonne z drobnymi węzłami nerkowymi;
+- naczynia nadnerczowe środkowe i dolne;
+- górne odcinki naczyń jądrowych albo jajnikowych.
 
-Od przodu korzeń i wnękę zakrywają inne narządy: po stronie prawej **dwunastnica**, po lewej **trzon trzustki**. Gdyby nie przyrosły one do korzenia w czasie rozwoju, pokrywałaby go z przodu otrzewna ścienna. Żeby zobaczyć naczynia nerkowe od przodu, trzeba więc najpierw oddzielić od ściany brzucha jeden z tych narządów. Od tyłu, po wyjęciu nerki z jej łoża, korzeń jest łatwo dostępny.
+Od przodu korzeń i wnękę zakrywa po stronie prawej **dwunastnica**, po lewej **trzon trzustki**. Naczynia nerkowe widać więc od przodu dopiero po odsunięciu tych narządów. Od tyłu, po wyjęciu nerki z łoża, korzeń jest łatwo dostępny.
 
 ### Kolejność tworów (s. 190)
-We wnęce twory korzenia układają się od przodu ku tyłowi w kolejności: **żyła nerkowa, tętnica nerkowa, miedniczka nerkowa z moczowodem**. Żyła leży do przodu i nieco poniżej tętnicy, tętnica do przodu od miedniczki. Moczowód wychodzi z miedniczki lejkowato i tak jak ona leży za naczyniami. Kieruje się jednak ku dołowi, dlatego gdy patrzymy od przodu, widać go poniżej nich.
+>! We wnęce leżą od przodu ku tyłowi: **żyła nerkowa, tętnica nerkowa, miedniczka nerkowa z moczowodem**.
 
-Bywają odstępstwa. Naczynia dzielą się częściowo już przed wnęką i niektóre ich gałęzie mogą wchodzić do niej za miedniczką. Dość często pojedyncza gałąź żylna lub tętnicza w ogóle omija wnękę i wnika do miąższu przez powierzchnię przednią, rzadziej przez tylną.
+Żyła leży do przodu i nieco poniżej tętnicy, a tętnica do przodu od miedniczki. Moczowód wychodzi z miedniczki lejkowato i tak jak ona leży za naczyniami. Kieruje się jednak ku dołowi, dlatego od przodu widać go poniżej nich.
 
-### Dlaczego korzenie są niesymetryczne (s. 190)
-Przy wielkich naczyniach, czyli u swego początku, oba korzenie są symetryczne. Tętnice nerkowe odchodzą od aorty na tej samej albo prawie tej samej wysokości, na poziomie **chrząstki między 1. a 2. kręgiem lędźwiowym**. Żyły nerkowe też uchodzą przeważnie na równej wysokości, tylko nieco niżej od tętnic, i wpadają do żyły głównej dolnej pod kątem prostym.
+### Różnice między stronami (s. 190)
+Początki obu korzeni są symetryczne. Tętnice odchodzą od aorty na poziomie **chrząstki między 1. a 2. kręgiem lędźwiowym**, żyły uchodzą nieco niżej do żyły głównej dolnej, pod kątem prostym. Dalej korzenie się różnią z dwóch powodów:
 
-Różnica między stronami zaznacza się dopiero dalej, zwłaszcza przy wejściu do wnęki. Ma dwie przyczyny:
+- **wnęka lewa leży wyżej niż prawa** (przy 1., a prawa przy 2. kręgu lędźwiowym) – naczynia lewe biegną bardziej poprzecznie, prawe schodzą nieco ku dołowi;
+- **żyła główna dolna leży po prawej, aorta prawie pośrodkowo, nieco z lewej** – dlatego żyła lewa i tętnica prawa muszą minąć wielki pień.
 
-- **wnęki leżą na różnej wysokości** – prawa przy 2., lewa przy 1. kręgu lędźwiowym; w korzeniu lewym naczynia biegną więc przeważnie bardziej poprzecznie, w prawym schodzą nieco ku dołowi;
-- **wielkie pnie tułowia leżą niesymetrycznie** – żyła główna dolna przylega do kręgosłupa z prawej strony, aorta leży prawie pośrodkowo, nieco z lewej.
+**Żyła nerkowa lewa** krzyżuje aortę od przodu, tuż pod początkiem tętnicy krezkowej górnej. **Tętnica nerkowa prawa** biegnie za żyłą główną dolną.
 
-Żyła lewa i tętnica prawa muszą więc minąć wielki pień położony po ich drodze. **Żyła nerkowa lewa** krzyżuje aortę od przodu, tuż pod początkiem tętnicy krezkowej górnej. **Tętnica nerkowa prawa** biegnie ku tyłowi od żyły głównej dolnej.
-
->! Żyły nerkowe z żyłą główną dolną tworzą jeden krzyż, tętnice nerkowe z aortą – drugi. Krzyże nieznacznie zachodzą na siebie. Krzyż żylny leży do przodu od tętniczego i po jego prawej stronie; tak samo żyła nerkowa leży przed tętnicą.
+>! Żyły nerkowe z żyłą główną dolną tworzą jeden krzyż, tętnice nerkowe z aortą drugi. Krzyże nieznacznie zachodzą na siebie. Krzyż żylny leży **do przodu** od tętniczego i **po jego prawej stronie**.
 
 ## Budowa ogólna nerki (s. 191–194)
-Pod prosto ukształtowaną powierzchnią nerka, podobnie jak wątroba, kryje zawiłą budowę. Widać ją wyraźnie na przekroju podłużnym, równoległym do obu powierzchni. Gołym okiem łatwo odróżnia się w miąższu **korę** i **rdzeń**.
+Na przekroju nerki widać gołym okiem dwie części miąższu: na obwodzie **korę**, głębiej **rdzeń**. Rdzeń ma postać stożków, czyli piramid. Między nie wnika kora.
 @fig nerka-przekroj | Nerka prawa w przekroju czołowym od przodu: kora ze słupami, piramidy z brodawkami, kielichy, miedniczka i naczynia; w ramce powiększenie kory.
 
 ### Kora (s. 191)
-**Kora nerki** (*cortex renis*), inaczej istota korowa (*substantia corticalis*), jest warstwą obwodową miąższu, grubości **5–7 mm**. Leży tuż pod błoną mięśniową torebki włóknistej. Na świeżym narządzie jest **żółtawoczerwona**, a rdzeń **niebieskawoczerwony**. Na zwłokach utrwalonych odcienie są zmienione, ale różnica między korą a rdzeniem pozostaje widoczna.
+**Kora nerki** (*cortex renis*, *substantia corticalis*) ma **5–7 mm** grubości i leży na obwodzie, tuż pod torebką włóknistą. Na świeżym narządzie jest **żółtawoczerwona**. Widać w niej drobne czerwone punkciki, czyli **ciałka nerkowe** (*corpuscula renis*).
 
-Najistotniejszą cechą kory są **ciałka nerkowe** (*corpuscula renis*). Widać je jako liczne punkciki, na samej granicy widoczności. Na świeżych zwłokach są czerwone, bo zawierają krew.
-
-Kora nie jest tylko warstwą obwodową. Wnika także w głąb rdzenia, między piramidy, i końcem wpukla się do zatoki nerkowej. Na przekroju podłużnym wypustki te wyglądają jak przegrody między piramidami i noszą nazwę **słupów nerkowych** (*columnae renales*), czyli kolumn nerkowych. Taki wygląd mają jednak tylko na przekroju. Naprawdę są to **wydrążone cylindry kory, a w każdym z nich tkwi piramida**. Kora obejmuje więc piramidę prawie całą. Wystaje z niej tylko wierzchołek piramidy, czyli brodawka nerkowa, która wnika do zatoki.
+Kora wnika między piramidy jako **słupy nerkowe** (*columnae renales*) i sięga aż do zatoki. Na przekroju wyglądają one jak przegrody. Naprawdę są to **wydrążone cylindry kory, a w każdym z nich tkwi piramida**. Kora obejmuje więc piramidę prawie całą; wystaje z niej do zatoki tylko wierzchołek, czyli brodawka.
 
 ### Rdzeń i piramidy (s. 191–192)
-**Rdzeń nerki** (*medulla renis*), inaczej istota rdzeniowa (*substantia medullaris*), otacza zatokę nerkową i leży między słupami nerkowymi. Występuje w postaci stożków – **piramid nerkowych** (*pyramides renales*). Na każdej piramidzie odróżniamy dwie części:
+**Rdzeń nerki** (*medulla renis*, *substantia medullaris*) jest **niebieskawoczerwony**. Otacza zatokę nerkową i leży między słupami. Tworzą go **piramidy nerkowe** (*pyramides renales*):
 
-- **podstawa piramidy** (*basis pyramidis*) – zwraca się ku obwodowi i jest na zewnątrz wypukła;
-- **brodawka nerkowa** (*papilla renalis*) – wierzchołek, wpuklony do zatoki nerkowej.
+- jest ich **od 10 do 20**, na przekroju widać mniej więcej 8–10; w środku nerki są smuklejsze niż na jej końcach;
+- **podstawa** (*basis pyramidis*) jest wypukła i zwraca się ku obwodowi;
+- wierzchołek, czyli **brodawka nerkowa** (*papilla renalis*), wpukla się do zatoki;
+- wysokość wynosi według Bochenka około 5–7 mm;
+- są wyraźnie **prążkowane**, a prążki zbiegają się od obwodu ku brodawce; wynika to stąd, że kanaliki nerkowe biegną w nich prosto.
 
-Piramid jest **od 10 do 20**, odpowiednio do liczby pierwotnych płatów nerki; na przekroju widać ich mniej więcej 8–10. W środkowej części nerki są bardziej wysmukłe niż na obu jej końcach. Wysokość piramidy wynosi według Bochenka około 5–7 mm.
-
-Piramidy są wyraźnie **prążkowane**: delikatne prążki biegną zbieżnie od obwodu ku wnętrzu. Wywołuje je prostolinijny przebieg kanalików nerkowych, które są zasadniczym składnikiem miąższu nerki.
-
-Barwa piramidy nie jest jednolita. Jej część obwodowa, **pas zewnętrzny**, jest ciemniejsza od kory. Na brodawce leży **pas wewnętrzny**, jaśniejszy i od kory, i od pasa zewnętrznego.
+Część obwodowa piramidy, **pas zewnętrzny**, jest ciemniejsza od kory. Na brodawce leży **pas wewnętrzny**, jaśniejszy i od kory, i od pasa zewnętrznego.
 
 ### Brodawka nerkowa (s. 191–192)
-Mocz ścieka do kielicha nerkowego wyłącznie z brodawki. Kielich obejmuje brodawkę, a jego podstawa przyrasta dokoła niej. W tym miejscu brodawka jest nieco zwężona; to **szyjka brodawki** (*collum papillae*).
+Mocz ścieka do kielicha tylko z brodawki. Kielich ją obejmuje i przyrasta dokoła niej podstawą. Miejsce przyczepu kielicha jest nieco zwężone; to **szyjka brodawki** (*collum papillae*).
 
-W kilkakrotnym powiększeniu widać na szczycie brodawki 10–25 drobnych otworków. Są to **otwory brodawkowe** (*foramina papillaria*) – ujścia kanalików nerkowych. Pole nimi usiane nosi nazwę **pola sitowego** (*area cribrosa*).
+Na szczycie brodawki leży 10–25 drobnych **otworów brodawkowych** (*foramina papillaria*). Pole nimi usiane to **pole sitowe** (*area cribrosa*). W jedną brodawkę łączą się zwykle dwie piramidy, czasem trzy. Na górnym i dolnym końcu nerki bywa ich więcej, nawet sześć; otworów jest wtedy do 30 i więcej.
 
-Liczba otworków jest bardzo zmienna, bo zależy od tego, ile piramid łączy się w jedną brodawkę. Zwykle są to dwie piramidy, czasem trzy. Bywa ich też więcej, na przykład sześć, zwykle na górnym i dolnym końcu nerki; otworków jest wtedy do 30 i więcej.
+### Promienie rdzeniowe, płat i zrazik (s. 192–194)
+Rdzeń także wnika w korę. Z podstaw piramid wchodzą w nią promieniście delikatne, jaśniejsze prążki, **promienie rdzeniowe** (*processus medullares*), które kończą się przed obwodem kory. Dzielą one korę na dwie części:
 
-### Promienie rdzeniowe i podział kory (s. 192–194)
-Tak jak kora wnika między piramidy, tak rdzeń wnika w korę. Z podstaw piramid wstępują w nią, w pewnych odstępach i promieniście, delikatne, jaśniejsze prążki – **promienie rdzeniowe** (*processus medullares*). Są przedłużeniem rdzenia i kończą się, zanim dojdą do obwodu kory. Widać je dopiero przy dokładniejszym oglądaniu.
+- **część promienista** (*pars radiata*) – same promienie rdzeniowe, z prostymi odcinkami kanalików;
+- **część skłębiona** (*pars convoluta*), czyli **labirynt kory** – leży między promieniami; zawiera ciałka nerkowe i kręte odcinki kanalików.
 
-Promienie dzielą korę na dwie części:
+Nerkę dzieli się na płaty, a korę na zraziki:
 
-- **część promienista** (*pars radiata*) – same promienie rdzeniowe; tak jak piramidy zawiera proste odcinki kanalików nerkowych, czyli pętle Henlego i cewki zbiorcze (opisane w następnym dziale);
-- **część skłębiona** (*pars convoluta*), czyli **labirynt kory** – kora położona między promieniami; zawiera ciałka nerkowe i kręte odcinki kanalików.
+- **płat nerkowy** (*lobus renalis*) – piramida z należącą do niej korą; ma kształt stożka, podstawę zwraca na zewnątrz, a wierzchołek ku kielichowi mniejszemu; płatów jest 10–20, a na gładkiej nerce dorosłego ich granic zwykle nie widać;
+- **zrazik korowy** (*lobulus corticalis*) – mały wycinek kory z promieniem rdzeniowym w środku; jego granice wyznaczają **naczynia międzyzrazikowe** (*vasa interlobularia*).
 
-### Płat i zrazik (s. 194)
-Nerkę dzieli się na duże płaty, a jej korę na małe zraziki:
-
-- **Płat nerkowy** (*lobus renalis*) to piramida wraz z należącą do niej korą.
-- **Zrazik korowy** (*lobulus corticalis*), nazywany też zrazikiem nerkowym (*lobulus renalis*), to niewielki wycinek kory. W jego środku leży promień rdzeniowy, a na granicach **naczynia międzyzrazikowe** (*vasa interlobularia*).
-
-O podziale kory na zraziki decyduje więc przebieg naczyń krwionośnych. Naczynia międzyzrazikowe zaczynają się tam, gdzie podstawa piramidy styka się z korą, i wstępują prostopadle do powierzchni nerki. Tkanki łącznej jest w nerce niewiele i nie dzieli ona narządu ani na płaty, ani na zraziki.
+Naczynia międzyzrazikowe zaczynają się tam, gdzie podstawa piramidy styka się z korą, i biegną prostopadle do powierzchni nerki. To one, a nie tkanka łączna, wyznaczają zraziki; tkanki łącznej jest w nerce niewiele.
 
 ## Nefron i cewka zbiorcza (s. 194–200)
-### Kanalik nerkowy – przegląd (s. 194–195)
-Nerka jest zbudowana podobnie jak złożony gruczoł cewkowy. Tworzą ją **kanaliki nerkowe**, czyli cewki (*tubuli renales*) – delikatne przewody długości około 5 cm, wysłane jednowarstwowym nabłonkiem. W każdym kanaliku odróżnia się dwie części, które mają różne pochodzenie:
-
-- **nefron** – część wydzielnicza, a zarazem wchłaniająca;
-- **cewka zbiorcza** – część wyprowadzająca; przewodem brodawkowym uchodzi na brodawce do kielicha nerkowego.
-
-W jednej nerce jest **1–1,5 miliona nefronów**.
+Miąższ nerki składa się z **kanalików nerkowych** (*tubuli renales*) długości około 5 cm. Każdy kanalik to **nefron**, w którym powstaje mocz, i **cewka zbiorcza**, która go odprowadza. W jednej nerce jest **1–1,5 miliona nefronów**.
 @fig nefron | Schemat nefronu i cewki zbiorczej w klinie kory i rdzenia; blado drugi nefron z krótką pętlą Henlego (*ansa Henlei*).
 
-Mocz płynie przez kanalik następującą drogą:
+| Odcinek, w kolejności przepływu moczu | Gdzie leży | Przebieg |
+| **ciałko nerkowe** (*corpusculum renis s. Malpighi*) | kora | kłębek naczyń (*glomerulus*) wpuklony w dwuścienną torebkę kłębka (*capsula glomeruli*) |
+| **część główna** (*pars principalis*) | kora | kręty |
+| **pętla Henlego** (*ansa Henlei*) | rdzeń | prosto w głąb i z powrotem do kory, kształt **szpilki do włosów** |
+| **wstawka** | kora | kilka skrętów |
+| **cewka zbiorcza** (*tubulus rectus*) | promień rdzeniowy i piramida | prosty; cewki łączą się po drodze parami |
+| **przewód brodawkowy** (*ductus papillaris*) | brodawka | krótki; uchodzi otworem brodawkowym do kielicha |
 
-- **ciałko nerkowe** – leży w korze; tu nefron się zaczyna;
-- **część główna** (*pars principalis*) – biegnie kręto przez korę;
-- **pętla Henlego** – schodzi prosto do rdzenia i wraca do kory, w pobliże swojego ciałka;
-- **wstawka** – robi w korze jeszcze kilka skrętów i łączy się z cewką zbiorczą;
-- **cewka zbiorcza** – prowadzi prosto przez rdzeń do brodawki.
+W korze kanaliki biegną kręto, w rdzeniu prosto. Stąd bierze się różnica między korą a rdzeniem, widoczna gołym okiem.
 
-Światło, budowa i czynność kanalika zmieniają się bardzo w kolejnych odcinkach. Części kanalików położone w korze mają drogę krętą, położone w rdzeniu – prostą. Stąd przede wszystkim bierze się różnica między korą a rdzeniem, widoczna gołym okiem.
+**Ciałko nerkowe** jest kulką o średnicy 100–300 µm, na granicy widoczności. Ciałka skupiają się dokoła tętnic międzyzrazikowych. Każde ma dwa bieguny, położone naprzeciw siebie:
 
-### Ciałko nerkowe (s. 194–195)
-**Ciałko nerkowe** (*corpusculum renis s. Malpighi*) jest tworem kulistym o średnicy około **100–300 µm**, a więc dostrzegalnym gołym okiem. Składa się z dwóch części:
+- **biegun naczyniowy** – wchodzi tu naczynie doprowadzające, a obok wychodzi nieco cieńsze naczynie odprowadzające;
+- **biegun kanalikowy**, czyli moczowy – szczelina między dwiema blaszkami torebki przechodzi tu w światło części głównej.
 
-- **kłębek** (*glomerulus*) – utworzony z naczyń włosowatych;
-- **torebka kłębka** (*capsula glomeruli*) – dwuścienny worek, w który kłębek jest wpuklony.
+**Pętla Henlego** ma ramię zstępujące i wstępujące; biegną one obok siebie, najpierw w promieniu rdzeniowym, potem w piramidzie. Każda pętla ma część cienką i grubą. Pętle krótkie, które schodzą płycej, są co najmniej siedem razy liczniejsze niż długie. Ramię wstępujące wraca w pobliże swojego ciałka nerkowego.
 
-Ciałka leżą w części skłębionej kory i skupiają się dokoła tętnic międzyzrazikowych; na 1 mm³ kory przypada ich 5–6. Każde otacza „labirynt” kręto biegnących odcinków kanalika.
-
-Ciałko nerkowe ma dwa bieguny, położone po przeciwnych stronach:
-
-- **biegun naczyniowy** – wchodzi tu gałązka tętnicy międzyzrazikowej (*a. interlobularis*), czyli **naczynie doprowadzające** (*vas afferens*), a obok wychodzi nieco cieńsze **naczynie odprowadzające** (*vas efferens*);
-- **biegun kanalikowy**, czyli **moczowy** – torebka kłębka przechodzi tu w następny odcinek nefronu.
-
-### Kłębek (s. 195–196, 205)
-Kłębek tworzy około **50 naczyń włosowatych** ułożonych w kręte pętle, które po drodze zespalają się ze sobą. Jest to tętnicza **siatka dziwna** (*rete mirabile*), ponieważ z połączenia tych naczyń powstaje znowu naczynie tętnicze – odprowadzające.
-
-Ściana naczyń włosowatych kłębka jest **bardzo cienka i porowata**. Składa się z trzech warstw:
-
-- komórek śródbłonka, zespolonych bez widocznych granic (syncytium);
-- błonki podstawowej;
-- komórek nabłonkowych, które pochodzą z wewnętrznej blaszki torebki kłębka.
-
-Dopływ krwi do kłębka może się zamykać. Służy do tego **poduszeczka biegunowa**, położona w ścianie naczynia doprowadzającego tuż przed kłębkiem. Błona środkowa naczynia jest w tym miejscu zgrubiała: oprócz zwykłych komórek mięśniowych gładkich leży w niej warstwa komórek mięśniowo-nabłonkowych, podobnych do tych, które występują w zespoleniach tętniczo-żylnych. Komórki te, pęczniejąc, mogą zupełnie zamknąć światło naczynia i na pewien czas wyłączyć cały kłębek.
-
-Na biegunie naczyniowym, między naczyniem doprowadzającym a odprowadzającym, leżą ponadto skupienia **komórek Goormantigha**, bogato zaopatrzone w nerwy. Razem z poduszeczkami biegunowymi mają one regulować działalność ciałek nerkowych.
-
->? [Ile ciałek nerkowych pracuje naraz] Bochenek nie podaje odsetka. Pisze tylko, że poszczególne kłębki mogą być na pewien czas wyłączone, a więc nie wszystkie muszą pracować jednocześnie. Gdy kłębek jest wyłączony, sieć włosowata kory dostaje krew z pominięciem kłębka, przez tętniczki Ludwiga.
-
-### Torebka kłębka (s. 196)
-Torebka kłębka (*capsula glomeruli*) ma dwie blaszki, a między nimi szczelinę:
-
-- **blaszka wewnętrzna**, czyli **„trzewna”** – przylega do ściany naczyń kłębka;
-- **blaszka zewnętrzna**, czyli **„ścienna”** – obejmuje cały kłębek z zewnątrz; tworzy ją jednowarstwowy nabłonek płaski, leżący na błonie podstawowej, którą oplata sieć włókienek kratkowych;
-- **komora ciałka nerkowego** – szczelinowate światło między blaszkami.
-
-Na biegunie naczyniowym blaszka trzewna przechodzi w ścienną. Na biegunie kanalikowym blaszka ścienna przechodzi w ścianę części głównej nefronu, a jej nabłonek płaski w nabłonek kostkowy; tak samo komora ciałka przechodzi w światło części głównej.
-
-- ~ Obie blaszki widać wyraźnie w okresie zarodkowym. Później komórki blaszki trzewnej upodobniają się do komórek tkanki łącznej i trudno je od nich odróżnić.
-
-### Odcinki kanalika nefronu (s. 194–198)
-Po ciałku nerkowym nefron ma jeszcze cztery odcinki: część główną, część cienką i część grubą pętli Henlego oraz wstawkę.
-
-| Odcinek | Długość | Średnica | Nabłonek |
-| **część główna** | około 14 mm | 40–60 µm (grubość) | charakterystyczne komórki kostkowe, od strony światła wysłane **rąbkiem szczoteczkowym** |
-| **część cienka** pętli Henlego | w pętli krótkiej najwyżej parę milimetrów, w długiej do 8 mm | zaledwie około 15 µm | komórki płaskie, podobne do śródbłonka |
-| **część gruba** pętli Henlego | około 9 mm | 30–40 µm | komórki kostkowe podobne do komórek części głównej, z licznymi mitochondriami ustawionymi jak palisada, ale bez rąbka szczoteczkowego |
-| **wstawka** | około 4,5 mm | około 50 µm | podobny jak w części grubej |
-
-**Część główna** zaczyna się odcinkiem krętym. Leży on w korze, w sąsiedztwie własnego ciałka; dawniej nazywano go kanalikiem krętym I rzędu (*tubulus contortus I ordinis*). Dalej przechodzi w odcinek prosty (*pars recta*), który jest już początkiem pętli Henlego. Część główna jest czynnościowo blisko związana z kłębkiem: wielkość jej powierzchni i powierzchni kłębka ściśle od siebie zależą.
-
-**Pętla Henlego** (*ansa Henlei*) łączy oba kręte odcinki nefronu i ma kształt **szpilki do włosów**. Składa się z ramienia zstępującego i wstępującego, które biegną równolegle obok siebie: najpierw w promieniu rdzeniowym, potem w piramidzie. Pętle schodzą ku brodawce na różną głębokość, dlatego odróżnia się pętle długie i krótkie; krótkich jest co najmniej siedem razy więcej. Różnią się one położeniem części cienkiej:
-
-- **w pętli krótkiej** część cienka zajmuje tylko krótki odcinek ramienia zstępującego, a samo zagięcie tworzy już część gruba;
-- **w pętli długiej** część cienka zajmuje znaczny odcinek obu ramion.
-
-Część gruba wstępuje w obu rodzajach pętli z powrotem do kory, w pobliże ciałka nerkowego, i przechodzi tam we wstawkę.
-
-**Wstawka** robi kilka skrętów w labiryncie kory; dawniej nazywano ją kanalikiem krętym II rzędu (*tubulus contortus II ordinis*). Stopniowo przybiera budowę cewki zbiorczej i w nią przechodzi.
-
-- ~ Mikroskop elektronowy pokazał (badania Sjöstranda), że cytoplazma komórki części głównej ma bardzo złożoną budowę. Nad jądrem leży najczęściej wewnętrzny aparat siateczkowy (ciałka Golgiego i błonki plazmatyczne). W dolnej części komórki stoją palisadowato liczne, długie mitochondria. Od podstawy wnikają między nie podwójne błonki plazmatyczne, które tworzą dla nich osobne pomieszczenia. Rąbek szczoteczkowy to bardzo cienkie rureczki, zamknięte na obu końcach; w głąb cytoplazmy odchodzą od nich nitkowate korzonki.
-
-### Cewka zbiorcza (s. 199–200)
-**Cewka zbiorcza**, czyli **prosta** (*tubulus rectus*), jest dalszym ciągiem wstawki: na każdą wstawkę przypada jedna, a zaczyna się na granicy promienia rdzeniowego. Cewki zbiorcze są przewodami wyprowadzającymi nerki, takimi jak przewody innych gruczołów. Biegną prosto, najpierw w promieniu rdzeniowym, potem w piramidzie. Po drodze łączą się parami, mniej więcej **siedem razy** z rzędu, i stają się coraz grubsze.
-
-Na szczycie brodawki kilka wielkich cewek zbiorczych łączy się w krótki **przewód brodawkowy** (*ductus papillaris*) o średnicy 200–300 µm. Wszystkie nefrony jednej nerki zbiegają się mniej więcej w **400 przewodów brodawkowych**. Na jednym polu sitowym otwiera się ich 10–25; uchodzą otworami brodawkowymi do kielicha nerkowego.
-
-Początkowe odcinki cewek wyścielają jasne komórki kostkowe o wyraźnych granicach, większe cewki – komórki wysokie, wałeczkowate.
-
-### Tkanka łączna nerki (s. 200)
-Miąższ nerki, a zwłaszcza kora, ma niewiele tkanki łącznej. Tworzą ją głównie **włókienka kratkowe**, które śrubowato oplatają kanaliki i drobne naczynia. Włókna klejodajne występują tylko przy większych naczyniach, a sprężyste tylko w ich ścianach.
-
-Włókna kratkowe biegną od torebki włóknistej przez cały miąższ i tworzą jeden, spójny układ, który sprężyście reaguje na każdą zmianę kształtu nerki. Najsilniej rozwinięty jest on na brodawce. Gdy nerka silnie wypełnia się krwią, cała brodawka skraca się, poszerza i cofa z miedniczki, a miedniczka też się poszerza. **Dzięki temu nabrzmiała nerka nie zwęża swojej zatoki ani miedniczki.**
-
-### Czynność (s. 195, 198–202)
-Przez obie nerki przepływa na dobę około 500–600 litrów krwi. Właściwym narządem wydzielniczym jest **kłębek**. Woda i inne drobnocząsteczkowe składniki osocza przechodzą przez cieniutką ścianę jego naczyń jak przez ultrafiltr do komory ciałka nerkowego. Przesącz ten nie zawiera białka i nazywa się **moczem pierwotnym**. Obie nerki wytwarzają go **około 20 litrów na dobę**.
-
-**Dalsze odcinki nefronu** przerabiają mocz pierwotny na **mocz ostateczny**. Jest go wielokrotnie mniej – przeciętnie **około 1,5 litra na dobę**. Odcinki te:
-
-- **wchłaniają z powrotem wodę** w dużej ilości, więc mocz bardzo się zagęszcza;
-- **zwracają krwi składniki**, które ustrój musi zatrzymać: cukier oraz większą część jonów sodu, potasu i chloru;
-- **wydalają do moczu** także substancje, których w moczu pierwotnym jeszcze nie było, na przykład amoniak.
-
-Ilość moczu waha się u zdrowego dorosłego od 0,5 do 4 litrów na dobę i zależy od gospodarki wodnej: z jednej strony od wody przyjętej z jedzeniem i piciem, z drugiej od wody traconej z potem i z wydychanym powietrzem. Nerki wydalają mocz bez przerwy, ale nierównomiernie: najmniej nocą, podczas snu, między godziną 2 a 5, najwięcej w pierwszych godzinach po przebudzeniu.
-
-- ~ Mocz jest klarowny i żółty; jak silnie, zależy od ilości i stężenia jego barwników. Ciężar właściwy moczu wynosi najczęściej 1,015–1,020, a skrajne wartości to 1,002–1,040. Nerka działa już w życiu płodowym, choć w niewielkim stopniu: wytwarza mocz i dlatego pęcherz noworodka jest wypełniony.
+**Cewki zbiorcze** łączą się parami mniej więcej siedem razy z rzędu i stają się coraz grubsze. Wszystkie nefrony jednej nerki zbiegają się w końcu mniej więcej w 400 przewodów brodawkowych.
 
 ## Naczynia nerki (s. 203–205; t. V, s. 369–371, 529–530)
 ### Tętnica nerkowa (s. 203; t. V, s. 369–370)
-Nerka należy do krwiobiegu wielkiego. Krew dopływa do niej bezpośrednio z aorty brzusznej **tętnicą nerkową** (*a. renalis*). Jest to naczynie krótkie, ale bardzo silne: ma **6–8 mm średnicy**, dużo w stosunku do wielkości narządu. Naczynia są zresztą w nerce, tak jak w wątrobie i w kościach, strukturalnym składnikiem narządu.
+**Tętnica nerkowa** (*a. renalis*) jest krótka, ale bardzo silna: ma **6–8 mm średnicy**, dużo w stosunku do wielkości narządu. Odchodzi prawie pod kątem prostym z bocznego obwodu aorty brzusznej, na wysokości chrząstki między 1. a 2. kręgiem lędźwiowym, 1–2 cm poniżej tętnicy krezkowej górnej; ma więc do nerki możliwie najkrótszą drogę. Biegnie najpierw na odnodze przepony, potem na mięśniu lędźwiowo-udowym.
 
-**Początek.** Tętnica odchodzi z bocznego obwodu aorty na wysokości chrząstki między 1. a 2. kręgiem lędźwiowym, 1–2 cm poniżej tętnicy krezkowej górnej. Odchodzi prawie pod kątem prostym i ma do nerki możliwie najkrótszą drogę.
+| Cecha | Tętnica prawa | Tętnica lewa |
+| długość | dłuższa o około 1 cm | krótsza |
+| co ją zakrywa od przodu | żyła główna dolna, żyła nerkowa prawa, głowa trzustki, część zstępująca dwunastnicy | żyła nerkowa lewa, trzon trzustki |
 
-**Przebieg.** Tętnica biegnie najpierw na odnodze przepony, potem na mięśniu lędźwiowo-udowym. Od przodu zakrywają ją inne narządy:
+Prawa jest dłuższa, bo aorta leży nieco po lewej stronie kręgosłupa. U noworodka tętnice nerkowe zaczynają się wyżej, w połowie wysokości 1. kręgu lędźwiowego, i silniej schodzą w dół. Poziomo biegną dopiero wtedy, gdy po urodzeniu aorta się obniży.
 
-- tętnicę **prawą** – żyła główna dolna, żyła nerkowa prawa, głowa trzustki i część zstępująca dwunastnicy;
-- tętnicę **lewą** – żyła nerkowa lewa i trzon trzustki.
+Przed wejściem do nerki tętnica oddaje gałęzie boczne:
 
-**Długość** naczyń po obu stronach jest różna, bo aorta leży nieco po lewej, a żyła główna dolna po prawej stronie kręgosłupa:
-
-| Naczynie | Które jest dłuższe | O ile |
-| tętnica nerkowa | prawa | około 1 cm |
-| żyła nerkowa | lewa | około 3 cm |
-
-- ~ U noworodka tętnice nerkowe zaczynają się wyżej, w połowie wysokości 1. kręgu lędźwiowego, i silniej schodzą w dół. Poziomy przebieg zyskują dopiero po urodzeniu, gdy aorta się obniża.
-
-Zanim tętnica nerkowa wejdzie do nerki, oddaje mniejsze **gałęzie boczne**:
-
-- **tętnica nadnerczowa dolna** (*a. suprarenalis inferior*) – wstępuje stromo wzdłuż odnogi przepony do nadnercza i zespala się tam z pozostałymi tętnicami nadnerczowymi;
-- **gałęzie moczowodowe** (*rami ureterici*):
-  - gałązka wstępująca zaopatruje przednią powierzchnię miedniczki nerkowej;
-  - gałązka zstępująca zaopatruje górny odcinek moczowodu, mniej więcej do skrzyżowania z tętnicą jądrową albo jajnikową; zespala się z gałązkami moczowodowymi tej tętnicy i tętnicy biodrowej wewnętrznej (lub wspólnej);
-- **gałęzie torebki tłuszczowej** – biorą udział w wytworzeniu łuku tętniczego okołonerkowego;
-- drobne gałązki do tkanki łącznej i węzłów chłonnych.
+- **tętnicę nadnerczową dolną** (*a. suprarenalis inferior*) – biegnie stromo w górę wzdłuż odnogi przepony do nadnercza i zespala się tam z pozostałymi tętnicami nadnerczowymi;
+- **gałęzie moczowodowe** (*rami ureterici*) – wstępująca zaopatruje przednią powierzchnię miedniczki, zstępująca górny odcinek moczowodu, mniej więcej do skrzyżowania z tętnicą jądrową albo jajnikową; zespala się z gałązkami moczowodowymi tej tętnicy i tętnicy biodrowej wewnętrznej (lub wspólnej);
+- gałęzie do torebki tłuszczowej.
 
 ### Rozgałęzienie tętnicy w nerce (s. 203)
-Przy wnęce tętnica nerkowa dzieli się na jedną lub parę gałęzi przednich, biegnących przed miedniczką, i jedną lub parę tylnych, biegnących za nią. W miejscu podziału „siedzi okrakiem na miedniczce”. Gałęziom tym towarzyszą żyły.
+Przy wnęce tętnica nerkowa dzieli się na gałęzie przednie i tylne, które biegną przed miedniczką i za nią. „Siedzi okrakiem na miedniczce”. Gałęziom tym towarzyszą żyły.
 @fig nerka-tetnice | Tętnice nerki: od tętnicy nerkowej (*a. renalis*) do kłębka i rdzenia; A – tętniczki Ludwiga, B i C – tętniczki proste właściwe i rzekome.
 
 Dalej krew płynie z zatoki ku powierzchni nerki kolejno przez:
 
-- **tętnice międzypłatowe** (*aa. interlobares*) – powstają w zatoce, zazwyczaj z podziału gałęzi przednich i tylnych; po 4–5 z każdej strony wstępuje w słupy nerkowe, między piramidy;
-- **tętnice łukowate** (*aa. arciformes*) – krótkie przedłużenia międzypłatowych, które na wysokości podstawy piramidy zakręcają i biegną na niej tylko nieco łukowato; są to **tętnice końcowe** i nie łączą się z sąsiednimi;
-- **tętnice międzyzrazikowe** (*aa. interlobulares*) – odchodzą od łukowatych i biegną promieniście przez korę ku powierzchni nerki; nazwę mają stąd, że wyznaczają granice zrazików;
-- **naczynia doprowadzające** (*vasa afferentia*) – od tętnic międzyzrazikowych do kłębków;
-- **naczynia odprowadzające** (*vasa efferentia*) – wychodzą z kłębków i dopiero one rozpadają się na naczynia włosowate, które odżywiają korę i promienie rdzeniowe.
+- **tętnice międzypłatowe** (*aa. interlobares*) – w słupach nerkowych, między piramidami; po 4–5 z przodu i z tyłu;
+- **tętnice łukowate** (*aa. arciformes*) – przedłużenia międzypłatowych; zakręcają i biegną na podstawie piramidy, tylko nieco łukowato; są to **tętnice końcowe**, nie łączą się z sąsiednimi;
+- **tętnice międzyzrazikowe** (*aa. interlobulares*) – promieniście przez korę ku powierzchni nerki, na granicach zrazików; na powierzchnię dochodzą od nich **gałęzie torebkowe** (*rami capsulares*), które tworzą sieć w torebce włóknistej;
+- **naczynia doprowadzające** (*vasa afferentia*) – do kłębków;
+- **kłębki** – tętnicza **siatka dziwna** (*rete mirabile*), bo z jej naczyń znowu powstaje naczynie tętnicze;
+- **naczynia odprowadzające** (*vasa efferentia*) – dopiero one rozpadają się na naczynia włosowate, które odżywiają korę i promienie rdzeniowe.
 
-Od tętnic międzyzrazikowych dochodzą ponadto do powierzchni nerki **gałęzie torebkowe** (*rami capsulares*), które tworzą sieć w torebce włóknistej; dopływa do niej także krew z torebki tłuszczowej.
+Korę zaopatrują także **tętniczki Ludwiga**. Odchodzą od naczyń doprowadzających albo od tętnic międzyzrazikowych i dochodzą do tej samej sieci włosowatej, ale omijają kłębek. Dzięki nim kora dostaje krew także wtedy, gdy część kłębków jest wyłączona.
 
-- ~ Podział na gałęzie przednie i tylne ma znaczenie praktyczne: miedniczkę można otworzyć cięciem od brzegu bocznego nerki ku wnęce, między przednim a tylnym polem naczyniowym; nie przecina się wtedy większych pni.
-- ~ Bochenek wspomina też o próbach wydzielenia w nerce segmentów naczyniowych. Taki podział miałby znaczenie przy częściowym wycięciu nerki (nefrektomii).
+Rdzeń zaopatrują **tętniczki proste**:
 
-### Tętniczki Ludwiga i tętniczki proste (s. 203)
-**Kora i promienie rdzeniowe** dostają krew dwiema drogami. Pierwsza prowadzi przez kłębek i naczynie odprowadzające, które rozpada się na sieć włosowatą. Drugą są **tętniczki Ludwiga**: dochodzą do tej samej sieci, ale kłębek omijają. Odchodzą one:
-
-- od naczyń doprowadzających, przed ich wejściem do ciałka nerkowego;
-- albo bezpośrednio od tętnic międzyzrazikowych.
-
-Druga droga nabiera znaczenia, gdy naczynia doprowadzające się zamkną i niektóre kłębki są wyłączone. Naczynia odprowadzające tych kłębków nie dają wtedy krwi i sieć włosowatą kory zaopatrują tętniczki Ludwiga.
-
-**Rdzeń piramid** zaopatrują **tętniczki proste**. Są dwojakiego rodzaju:
-
-- **tętniczki proste właściwe** (*arteriolae rectae verae*) – odchodzą od tętnic łukowatych i międzyzrazikowych; jest ich znacznie mniej, a ich krew nie przeszła przez kłębek;
-- **tętniczki proste rzekome** (*arteriolae rectae spuriae*) – odchodzą od naczyń odprowadzających; są znacznie liczniejsze, a ich krew przeszła już przez kłębek.
-
-Jedne i drugie przechodzą w naczynia włosowate rdzenia, z których krew zbierają żyłki proste.
+- **właściwe** (*arteriolae rectae verae*) – od tętnic łukowatych i międzyzrazikowych; jest ich mniej, a ich krew nie przeszła przez kłębek;
+- **rzekome** (*arteriolae rectae spuriae*) – od naczyń odprowadzających; są znacznie liczniejsze, a ich krew przeszła już przez kłębek.
 
 ### Zespolenia tętnicy nerkowej (s. 203; t. V, s. 371)
-Krwiobieg nerki nie jest zamknięty: gałązki boczne tętnicy nerkowej zespalają się z tętnicami nadnerczowymi, lędźwiowymi, jądrowymi albo jajnikowymi. **Mimo to żadna inna tętnica nie może zastąpić tętnicy nerkowej.**
-
-Najważniejszym zespoleniem jest **łuk tętniczy okołonerkowy**. Obejmuje on brzeg boczny nerki i zaopatruje torebkę tłuszczową. Tworzą go:
-
-- gałęzie torebkowe tętnic międzyzrazikowych;
-- gałązki tętnic nadnerczowych, jądrowej (jajnikowej), okrężniczych i lędźwiowych;
-- czasem także gałązki wprost z aorty.
+Gałązki tętnicy nerkowej zespalają się z tętnicami nadnerczowymi, lędźwiowymi, okrężniczymi i jądrowymi albo jajnikowymi. Razem z gałęziami torebkowymi, a czasem także z gałązkami wprost z aorty, tworzą **łuk tętniczy okołonerkowy**, który obejmuje brzeg boczny nerki i zaopatruje torebkę tłuszczową. **Mimo to żadna inna tętnica nie może zastąpić tętnicy nerkowej.**
 
 ### Żyły (s. 203–204; t. V, s. 529–530)
-Żyły na ogół towarzyszą tętnicom i noszą te same nazwy. Krew z nerki odpływa kolejno przez:
+Żyły na ogół towarzyszą tętnicom i noszą te same nazwy. Krew odpływa kolejno przez:
 
-- **żyły międzyzrazikowe** (*vv. interlobulares*) – z naczyń włosowatych kory – i **żyłki proste** (*venulae rectae*) – z naczyń włosowatych rdzenia;
-- **żyły łukowate** (*vv. arciformes*) – przyjmują obie poprzednie;
-- **żyły międzypłatowe** (*vv. interlobares*) – biegną w słupach nerkowych, między piramidami, do zatoki; tam opuszczają miąższ i łączą się w większe pnie;
-- **żyłę nerkową** (*v. renalis*) – powstaje z tych pni i uchodzi do żyły głównej dolnej.
+- **żyły międzyzrazikowe** (*vv. interlobulares*) z kory i **żyłki proste** (*venulae rectae*) z rdzenia;
+- **żyły łukowate** (*vv. arciformes*) – inaczej niż tętnice łączą się ze sobą i tworzą na podstawie piramid **prawdziwe arkady** między sąsiednimi żyłami międzypłatowymi, podobne do arkad naczyniowych jelit;
+- **żyły międzypłatowe** (*vv. interlobares*) – biegną w słupach nerkowych do zatoki i łączą się tam w większe pnie;
+- **żyłę nerkową** (*v. renalis*).
 
-Żyły łukowate, inaczej niż tętnice, w pełni zasługują na swoją nazwę: tworzą na podstawie piramid **prawdziwe arkady**, które łączą sąsiednie żyły międzypłatowe. Przypominają w tym arkady naczyniowe jelit.
+Krew z torebki włóknistej i z powierzchni kory zbierają **żyłki gwiazdowate** (*venulae stellatae*), nazwane tak od swojego układu, które uchodzą do żył międzyzrazikowych.
 
-Z sieci naczyniowej torebki włóknistej i z powierzchownej części kory zbierają krew **żyłki gwiazdowate** (*venulae stellatae*, *venae stellatae*), nazwane tak od gwiazdowatego układu. Ich pnie mają wiele gładkich komórek mięśniowych. Uchodzą do żył międzyzrazikowych.
+**Żyła nerkowa** powstaje we wnęce z około 5–6 gałęzi i ma **8–10 mm średnicy**, zwykle więcej niż tętnica. Biegnie poprzecznie, w stronę przyśrodkową, i uchodzi do bocznego obwodu żyły głównej dolnej, mniej więcej przy chrząstce między 1. a 2. kręgiem lędźwiowym. Lewa jest dłuższa od prawej o około 3 cm (żyła główna dolna leży po prawej stronie kręgosłupa) i nieco grubsza. Zastawek żyła nerkowa nie ma; rzadko zdarzają się w samym ujściu.
 
-**Żyła nerkowa** jest po każdej stronie przeważnie jednym pniem. Powstaje we wnęce z około 5–6 gałęzi. Ma **8–10 mm średnicy**, zwykle więcej niż tętnica. Biegnie poprzecznie, w stronę przyśrodkową, i uchodzi do żyły głównej dolnej na jej bocznym obwodzie, mniej więcej przy chrząstce między 1. a 2. kręgiem lędźwiowym. Lewa jest nie tylko dłuższa, lecz także nieco grubsza od prawej. Zastawek żyła nerkowa nie ma; rzadko zdarzają się one w samym ujściu.
+Obie żyły nerkowe przyjmują żyły z torebki tłuszczowej i z moczowodu.
 
-Obie żyły nerkowe przyjmują żyły z torebki tłuszczowej i z moczowodu. Do **lewej** uchodzi ponadto zwykle **żyła nadnerczowa lewa oraz żyła jądrowa albo jajnikowa lewa**. Po stronie prawej te same żyły wpadają wprost do żyły głównej dolnej.
+>! Do żyły nerkowej **lewej** uchodzą zwykle **żyła nadnerczowa lewa** i **żyła jądrowa albo jajnikowa lewa**. Po stronie prawej te same żyły wpadają wprost do żyły głównej dolnej.
 
-- ~ Żyły nerki mają też ważne drogi poboczne, które łączą je z sąsiednimi żyłami. Część żył wychodzi wprost z miąższu i różnymi drogami dochodzi do żyły głównej dolnej. Żyła nerkowa prawa łączy się przeważnie z żyłą nieparzystą, lewa z żyłą nieparzystą krótką. Wreszcie brzeg boczny nerki obejmuje **łuk żylny**, podobny do tętniczego: u góry kończy się w żyle nadnerczowej, u dołu w jądrowej albo jajnikowej. Zbiera on krew z torebki tłuszczowej i z żył, które wychodzą z miąższu na powierzchnię.
+### Zespolenia żył (s. 204; t. V, s. 529–530)
+Żyły nerki mają też drogi poboczne:
 
-### Zespolenia tętniczo-żylne (s. 204)
-W nerce są też **zespolenia tętniczo-żylne** – krótkie połączenia, którymi krew przechodzi z tętnicy od razu do żyły. Odciążają one częściowo sieć tętniczą ciałek nerkowych. Występują w trzech miejscach:
+- część żył wychodzi wprost z miąższu i różnymi drogami dochodzi do żyły głównej dolnej;
+- żyła nerkowa prawa łączy się przeważnie z **żyłą nieparzystą**, lewa z **żyłą nieparzystą krótką**;
+- brzeg boczny nerki obejmuje **łuk żylny**, podobny do tętniczego; u góry kończy się w żyle nadnerczowej, u dołu w jądrowej albo jajnikowej, a zbiera krew z torebki tłuszczowej i z powierzchni nerki.
 
-- w ścianie kielichów nerkowych;
-- między tętnicą a żyłą międzyzrazikową;
-- na powierzchni nerki, w torebce włóknistej.
+W nerce są też **zespolenia tętniczo-żylne**, którymi krew przechodzi z tętnicy od razu do żyły. Leżą w ścianie kielichów, między tętnicą a żyłą międzyzrazikową i w torebce włóknistej na powierzchni nerki.
 
-### Krążenie czynnościowe i odżywcze (s. 204)
-Tak jak w wątrobie i w płucach, próbowano podzielić unaczynienie nerki na dwa obiegi: **czynnościowy** (*vasa publica*), do którego zaliczano kłębki, i **odżywczy** (*vasa privata*), czyli naczynia włosowate kanalików. Ściśle rozdzielić się ich jednak nie da. Mocz powstaje nie tylko w kłębkach: wielki udział mają w tym także dalsze odcinki nefronu. Naczynia włosowate kory nie służą więc wyłącznie odżywianiu kanalików.
-
-### Odpływ chłonki (s. 190, 205)
-Główny odpływ chłonki idzie przez zatokę i wnękę do drobnych **węzłów nerkowych**, które leżą w korzeniu nerki przy żyłach. Dalszą stacją są **węzły lędźwiowe**, położone z przodu i po bokach aorty i żyły głównej dolnej.
-
->> Kształt: ziarno fasoli; 10–12 × 5–6 × 3–4 cm; we wnęce od przodu żyła, tętnica, miedniczka z moczowodem. Położenie: zaotrzewnowo, od 11. kręgu piersiowego do 3. lędźwiowego, lewa o 1/2–1 kręgu wyżej. Osłonki: torebka włóknista (błona mięśniowa i włóknista), torebka tłuszczowa, powięź nerkowa (blaszki nie łączą się ku dołowi). Sąsiedzi z przodu: po prawej nadnercze, wątroba, dwunastnica, okrężnica, jelito czcze; po lewej nadnercze, żołądek, śledziona, trzustka, okrężnica, jelito czcze. Z tyłu: przepona, a niżej mięsień lędźwiowo-udowy, czworoboczny lędźwi i rozcięgno poprzecznego brzucha. Miąższ: kora z ciałkami nerkowymi i słupami nerkowymi, rdzeń z piramidami, brodawkami i polem sitowym. Nefron: ciałko nerkowe, część główna, pętla Henlego (część cienka i gruba), wstawka; dalej cewka zbiorcza i przewód brodawkowy. Tętnice: nerkowa, międzypłatowe, łukowate, międzyzrazikowe, naczynie doprowadzające, kłębek, naczynie odprowadzające; rdzeń zaopatrują tętniczki proste właściwe i rzekome.
+>> Kształt: ziarno fasoli; 10–12 × 5–6 × 3–4 cm, 120–200 g. Położenie: zaotrzewnowo, od 11. kręgu piersiowego do 3. lędźwiowego, lewa o 1/2–1 kręgu wyżej. We wnęce od przodu: żyła, tętnica, miedniczka z moczowodem. Osłonki: torebka włóknista (błona mięśniowa i włóknista), torebka tłuszczowa, powięź nerkowa (otwarta u dołu). Sąsiedzi z przodu: po prawej nadnercze, wątroba, dwunastnica, okrężnica, jelito czcze; po lewej nadnercze, żołądek, śledziona, trzustka, okrężnica, jelito czcze. Z tyłu: przepona, a niżej mięsień lędźwiowo-udowy, czworoboczny lędźwi i rozcięgno poprzecznego brzucha. Miąższ: kora ze słupami nerkowymi, rdzeń z piramidami, brodawkami i polem sitowym. Nefron: ciałko nerkowe, część główna, pętla Henlego, wstawka; dalej cewka zbiorcza i przewód brodawkowy. Tętnice: nerkowa, międzypłatowe, łukowate, międzyzrazikowe, naczynie doprowadzające, kłębek, naczynie odprowadzające; rdzeń zaopatrują tętniczki proste właściwe i rzekome.

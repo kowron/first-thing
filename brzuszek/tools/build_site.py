@@ -1477,6 +1477,25 @@ def main():
                     app_js = (app_js + '\n' + txt).strip()
         enm = build_enm(EN, bzd, ntd, gfx) if has_en else {}
         ryc = {} if a.jeden_plik else wydziel_ryciny(ntd)
+        kr_p = os.path.join(a.data, 'baza_kropki.json')         # kropki „było w bazie”: {"k": {"rozdział/dział[/część]": [id pytania…]}, "d": {"rozdział/dział": [id…]}}
+        if os.path.exists(kr_p):
+            KR = load_json(kr_p, 'baza_kropki.json'); tyt = {q['id']: plain(q['t']) for q in bzd['q']}
+            def nsl(x):
+                x = unicodedata.normalize('NFD', plain(x).lower()); x = re.sub('[\u0300-\u036f]', '', x).replace('ł', 'l')
+                return re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', x))[:48] or 'x'
+            zywe = set()
+            for c in ntd['ch']:
+                for s in c['secs']:
+                    zywe.add(c['id'] + '/' + s['id']); wid = {}
+                    for x in s['b']:
+                        if isinstance(x, dict) and 'h' in x and 'p' not in x and 'tb' not in x:
+                            i = nsl(x['h']); wid[i] = wid.get(i, 0) + 1; zywe.add('%s/%s/%s' % (c['id'], s['id'], i if wid[i] == 1 else '%s-%d' % (i, wid[i])))
+            for w, na in (('k', 'kr'), ('d', 'dz')):
+                for k, L in KR.get(w, {}).items():
+                    if k not in zywe: warn.append('baza_kropki.json: nie ma miejsca "%s"' % k)
+                    for q in L:
+                        if q not in tyt: warn.append('baza_kropki.json: nie ma pytania "%s"' % q)
+                ntd[na] = {k: [tyt[q] for q in L if q in tyt] for k, L in KR.get(w, {}).items()}
         mapa_p = os.path.join(a.data, 'dopiski_mapa.json')
         anm = load_json(mapa_p, 'dopiski_mapa.json') if os.path.exists(mapa_p) else {'a': {}, 't': {}}
         cfg = {'name': NAME, 'sub': SUB, 'hasEn': has_en, 'enSrc': str(lac.get('en_source') or EN_SOURCE)}

@@ -23,15 +23,13 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Ryciny: wyłącznie własne rysunki; nic z Bochenka, Nettera ani bajersa. Źródłem ryciny jest tekst notatki.
 - Repozytorium jest publiczne: nie zapisywać skanów, tekstu OCR, bajersa, zdjęć preparatów ani danych osobowych. Gałąź `ccr-79d058ec-io05az`, bez PR.
 
-## Podręcznik (notatki) = cała anatomia z Bochenka (zasada użytkownika, 24.12.2026)
-- Anatomia pokryta „na 1000%”, zdanie po zdaniu, ale własnymi słowami i czytelniej niż w książce. Zgodna ma być nie tylko treść, ale i narracja: określenia kształtu, barwy, porównania i liczby takie jak u Bochenka (prowadzący o nie pyta: „nerkowaty”, a nie „owalny”).
-- Pomijamy: streszczenia, unerwienie, chłonkę, zmienności, wady, choroby, praktykę lekarską, rozwój, cytologię i histologię. Reszty nie skracać „bo zwięźlej”: po odjęciu tych rzeczy długość ma wyjść podobna. Na siłę nie wydłużać.
-- **Wyjątek:** jeśli o temat pyta baza pytań, opisujemy go w pełni i szerzej niż odpowiedź w bazie, nawet gdy to rozwój, komórki, czynność, choroba, nerwy albo praktyka (np. zstępowanie jąder, nefron, cewnikowanie, uchyłek Meckela, łykanie).
-- Sposób pracy: rejestr zdań książki (co potrzebne, co nie), potem scalony tekst, potem osobna kontrola każdego zdania.
-- Stan 25.12.2026: pokryte jest każde zdanie anatomiczne z t. III (s. 10–347 bez 232–233) i t. IV (s. 163–427). Rejestr zdań jest poza repozytorium.
-- Kontrola, która naprawdę wyłapuje błędy: werdykt przy KAŻDYM zdaniu z numerem zdania książki, w obie strony (nasz tekst → książka i książka → nasz tekst), przez kogoś, kto nie pisał. Zwykłe „przeczytaj i sprawdź” przepuszcza dopisane „tylko”, fałszywe „bo” i zgubione „przeważnie”.
-- Pokarmowy: studenci mają przypięte notatki, więc akapity zostają, a braki dochodzą obok; każda notatka ma trafić na właściwe miejsce. Moczowo-płciowy można przepisywać swobodniej.
-- Nowe ryciny tylko za zgodą użytkownika, z uzasadnieniem, dopiero po przepisaniu rozdziałów.
+## Podręcznik (notatki) (zasady użytkownika, stan 25.12.2026)
+- Ma być napisany **lepiej niż Bochenek**, a nie zdanie w zdanie: prosto, po kolei, jedna rzecz raz. Cała ważna anatomia zostaje; określenia kształtu, barwy, porównania i liczby takie jak w książce (prowadzący o nie pyta: „nerkowaty”, a nie „owalny”).
+- Pomijamy: streszczenia, unerwienie, chłonkę, zmienności, wady, choroby, praktykę lekarską, rozwój, cytologię i histologię. **Baza pytań tego nie zmienia:** przy pisaniu na nią nie patrzymy.
+- Temat, o który było pytanie w bazie, ma przy nagłówku **kropkę**. Jeśli takiego tematu w notatce nie ma, zostaje mały dopisek poza notatką: „W bazie było takie pytanie, możesz to doczytać”.
+- **Pokarmowy:** stare akapity (sprzed 24.12) zostają słowo w słowo, bo studenci mają do nich przypięte notatki; do tego dopisana brakująca anatomia, umiarkowanie.
+- Nie liczyć „procentu po wycięciu”. Jeśli już liczba, to ile mamy z całego Bochenka.
+- Do takich prac najwyżej **pułkownicy i chorążowie**, mało agentów, bez wielokrotnych kontroli: użytkownik liczy kredyty. Bez nowych rycin, dopóki sam nie poprosi.
 
 ## Źródła i stare nazwy
 - t. III (trawienny) – wydanie 1955; t. IV – 1958; naczynia wg t. V. W skanie t. III brak s. 232–233 (błona mięśniowa żołądka).
