@@ -2227,16 +2227,16 @@
             "c": [
              {
               "id": "t-przeponowa-dolna",
-              "n": "t. przeponowa dolna",
-              "la": "a. phrenica inferior",
-              "i": "Para tętnic, z aorty na wysokości Th12, tuż poniżej rozworu aortowego i powyżej pnia trzewnego. Po dolnej stronie części lędźwiowej przepony ku górze, do przodu i w bok: prawa za ż. główną dolną, lewa często za przełykiem. Gałąź boczna idzie do części żebrowej, przyśrodkowa do środka ścięgnistego. Oddaje t. nadnerczową górną.",
+              "n": "t. przeponowa (dolna)",
+              "la": "a. phrenica",
+              "i": "U Bochenka t. przeponowa, dawniej przeponowa dolna. Para tętnic, z aorty na wysokości Th12, tuż poniżej rozworu aortowego i powyżej pnia trzewnego. Po dolnej stronie części lędźwiowej przepony ku górze, do przodu i w bok: prawa za ż. główną dolną, lewa często za przełykiem. Gałąź boczna idzie do części żebrowej, przyśrodkowa do środka ścięgnistego. Oddaje t. nadnerczową górną.",
               "c": [
                {
                 "id": "t-nadnerczowa-gorna",
                 "n": "t. nadnerczowa górna",
                 "la": "a. suprarenalis superior",
                 "s": "368",
-                "i": "Od początkowej części t. przeponowej dolnej do górnego brzegu nadnercza; często kilka tętniczek zamiast jednej.",
+                "i": "Od początkowej części t. przeponowej (dolnej) do górnego brzegu nadnercza; często kilka tętniczek zamiast jednej.",
                 "zesp": [
                  "t-nadnerczowa-srodkowa",
                  "t-nadnerczowa-dolna"
