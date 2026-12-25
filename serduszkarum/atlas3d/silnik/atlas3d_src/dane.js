@@ -68,6 +68,8 @@ export function przygotuj(dane, drzewo, tylko) {
     for (let i = 0; i < e.P.length; i++) { const k = i % 3; if (e.P[i] < lo[k]) lo[k] = e.P[i]; if (e.P[i] > hi[k]) hi[k] = e.P[i]; }
     e.b = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2, Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 + e.r[0]];
   }
+  // układ „tętnice + żyły”: barwy żył zamienione na wspólną paletę (niebieska krew = kolor drugi), a wszystkie gałęzie ruszają dopiero przy o 1/4 większym zbliżeniu, bo naczyń jest dwa razy więcej
+  if (dane.razem) for (const e of E) { if (e.id[0] === 'z') { e.zyl = 1; e.kol = e.kol === 0 ? 1 : e.kol === 1 ? 0 : e.kol; } if (e.m0 > 0) { e.m0 *= dane.razem; e.m1 *= dane.razem; e.l0 = Math.log(e.m0); } }
   if (dane.b) { const wym = new Set(dane.wym || []), DROBNE = /^(linia|linia-or|brzeg|kat|otwor|bruzda|obszar|warstwa|powierzchnia|czesc|naczynia|tetnica|zyla|nerw|gruczoly)$/; for (const e of E) { const d = D[e.id] || {}; let g = 0; for (let i = d.od; i && D[i] && g < 9; i = D[i].od) g++; e.wag = (wym.has(e.id) ? 14 : 0) + [0, 12, 8, 3, 0][e.p] - (DROBNE.test(d.typ) ? 8 : 0) - (e.lt ? 5 : 0) - Math.max(0, g - 3) * 2; } }       // układ oddechowy: co podpisać najpierw – pozycje z wymienianki, duże bryły, potem części i brzegi
   if (dane.odk) for (const e of E) { e.odw = dane.odk.w[e.id] || 0; e.odi = e.odw || (dane.odk.s || {})[e.id] || 0; }       // ważność części odkrywanych przy przybliżaniu (odkryj.js)
   const poId = new Map(); for (const e of E) { if (!poId.has(e.id)) poId.set(e.id, []); poId.get(e.id).push(e.nr); }

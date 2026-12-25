@@ -4,6 +4,7 @@ import * as T from 'three';
 import { punkt, drugie } from './dane.js';
 import { ramka } from './rury.js';
 import { twarde } from './podpisy.js';
+const X_z = r => r.X.id[0] === 'z';
 const ogr = (x, a, b) => Math.min(b, Math.max(a, x)), sm = (a, b, x) => { x = ogr((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); }, BOK = 16, CZAS = 1250;
 export class Rozklad {
   constructor(S, wyb, opc) {
@@ -53,7 +54,7 @@ export class Rozklad {
   traf(x, y, tol) { if (this.t < .9) return null; const [cx, cy] = this.srodek(); let nb = null; this.czesci.forEach((c, k) => { const L = c.L || (c.L = krzywaL(c.K, 24)); for (const p of L) { const d = Math.hypot(cx + p[0] - x, cy - p[1] - y) - c.r; if (d < tol && (!nb || d < nb.d)) nb = { d, k, n: c.n }; } }); return nb; }
   najedz(k) { if (k === this.naj) return; if (this.naj >= 0) this.st[8 * this.naj + 3] = 0; this.naj = k; if (k >= 0) this.st[8 * k + 3] = 1; this.tex.needsUpdate = true; this.S.brud = true; this.S.zadanie(); }
   krok(dt) {
-    const S = this.S, bez = S.bez; let r = false; const c = this.cel; if (this.t !== c) { this.t = bez ? c : ogr(this.t + (c ? 1 : -1) * dt / CZAS, 0, 1); r = true; if (this.t === 1) this.ti = 0; } if (this.ti != null && this.t === 1 && !bez) { this.ti += dt; const f = this.ti / 1500, n = Math.floor(f); if (n < 2) { this.u.uImp.value = S.ukl === 'z' ? this.dalej + 30 - (f - n) * (this.dalej + 400) : -30 + (f - n) * (this.dalej + 260); this.u.uImpM.value = sm(0, .05, f - n); r = true; } else { this.ti = null; this.u.uImpM.value = 0; r = true; } } if (c === 0) this.u.uImpM.value = 0;
+    const S = this.S, bez = S.bez; let r = false; const c = this.cel; if (this.t !== c) { this.t = bez ? c : ogr(this.t + (c ? 1 : -1) * dt / CZAS, 0, 1); r = true; if (this.t === 1) this.ti = 0; } if (this.ti != null && this.t === 1 && !bez) { this.ti += dt; const f = this.ti / 1500, n = Math.floor(f); if (n < 2) { this.u.uImp.value = S.ukl === 'z' || (S.ukl === 'r' && X_z(this)) ? this.dalej + 30 - (f - n) * (this.dalej + 400) : -30 + (f - n) * (this.dalej + 260); this.u.uImpM.value = sm(0, .05, f - n); r = true; } else { this.ti = null; this.u.uImpM.value = 0; r = true; } } if (c === 0) this.u.uImpM.value = 0;
     if (this.t === 0 && c === 0) { S.rozkladKoniec(); return true; } return r;
   }
   rysuj(R) {
