@@ -14,7 +14,7 @@ Podstawą dna jamy ustnej są oba **mięśnie żuchwowo-gnykowe**, które razem 
 - **od dołu** (od strony szyi) – przednie brzuśce prawego i lewego mięśnia dwubrzuścowego;
 - **od góry** (od strony jamy ustnej) – oba mięśnie bródkowo-gnykowe i spoczywająca na nich mięśniówka języka.
 
-Jama ustna sięga dalej ku tyłowi niż jej przepona. Dlatego za tylnym brzegiem przepony jest miejsce zamknięte tylko błoną śluzową, bez mięśni. Tędy ślinianka podszczękowa często zagina się ku tyłowi dokoła tylnego brzegu mięśnia żuchwowo-gnykowego i wysyła przedłużenie na jego górną powierzchnię.
+Jama ustna sięga dalej ku tyłowi niż jej przepona. Dlatego za tylnym brzegiem przepony jest miejsce zamknięte tylko błoną śluzową, bez mięśni. Tędy ślinianka podszczękowa często zagina się ku tyłowi dokoła tylnego brzegu mięśnia żuchwowo-gnykowego i wysyła przedłużenie na jego górną powierzchnię. W tym samym miejscu przebiega też **nerw językowy**.
 
 Boczne części przepony przykrywają dwie duże ślinianki: od dołu **ślinianka podszczękowa**, od góry **ślinianka podjęzykowa**, która leży tuż pod błoną śluzową dna jamy ustnej.
 
@@ -32,7 +32,7 @@ Przedni koniec każdego fałdu leży za przyśrodkowym siekaczem dolnym, bocznie
 | podniebienie twarde (*palatum durum*) – przedni | ma podstawę kostną | jamę ustną od jamy nosowej |
 | podniebienie miękkie (*palatum molle*) – tylny | fałd z błony śluzowej i mięśni | niecałkowicie jamę ustną od gardła |
 
-O podniebienie twarde opiera się język, co ma znaczenie przy wytwarzaniu zgłosek. O jego część przednią wierzchołek języka rozciera pokarm – jest tu „pole ciśnienia i tarcia”, któremu sprzyjają poprzeczne listewki błony śluzowej. W tylnej części podniebienia twardego błona śluzowa leży na grubej warstwie gruczołów, dlatego jest mniej twarda i podatniejsza; zaczyna się tu „pole ślizgowe” dla kęsów, przedłużające się na podniebienie miękkie. Podniebienie miękkie jest ruchome i czynnie pracuje przy łykaniu.
+O podniebienie twarde opiera się język; jest ono podstawą przy wytwarzaniu zgłosek. O jego część przednią wierzchołek języka rozciera pokarm – jest tu „pole ciśnienia i tarcia”, któremu sprzyjają poprzeczne, łukowate listewki błony śluzowej. W tylnej części podniebienia twardego błona śluzowa leży na grubej warstwie gruczołów, dlatego jest mniej twarda i podatniejsza; zaczyna się tu „pole ślizgowe”, po którym kęsy przesuwają się dalej, na podniebienie miękkie. To ostatnie jest ruchome i czynnie pracuje przy łykaniu.
 
 ## Podniebienie twarde (s. 121–123)
 ### Podłoże kostne
@@ -42,16 +42,18 @@ Kostną podstawę podniebienia twardego tworzą **wyrostki podniebienne szczęk*
 Kostne podłoże pokrywa błona śluzowa, która ku przodowi i bocznie przechodzi w dziąsła, a ku tyłowi w błonę śluzową podniebienia miękkiego. Jest bladoróżowa, twarda, oporna i gruba (w części przedniej do 1 cm i więcej, w części przyśrodkowej cienka). Jest **ściśle i nieprzesuwalnie złączona z okostną**, dzięki czemu tworzy pokrywę odporną na ucisk języka i kęsów. Wytwarza trzy twory:
 @fig podniebienie-od-dolu | Podniebienie od dołu: po lewej kość, otwory i tętnice po zdjęciu błony śluzowej, po prawej jej rzeźba i okienko na gruczoły; niżej warstwy.
 
-**Brodawka przysieczna** (*papilla incisiva*) to małe wzniesienie w linii pośrodkowej, ku tyłowi od siekaczy przyśrodkowych, położone na otworze przysiecznym podniebienia kostnego. Na niej albo obok niej uchodzą dwa delikatne, często niedrożne przewody przysieczne (*ductus incisivi*), które biegną przez kanał przysieczny ku górze, do jamy nosowej.
+**Brodawka przysieczna** (*papilla incisiva*) to małe, silnie unerwione wzniesienie w linii pośrodkowej, ku tyłowi od siekaczy przyśrodkowych, położone na otworze przysiecznym podniebienia kostnego. Na niej albo obok niej uchodzą dwa delikatne, często niedrożne przewody przysieczne (*ductus incisivi*), które biegną przez kanał przysieczny ku górze, do jamy nosowej.
 
 **Szew podniebienia** (*raphe palati*) to wąskie, białawe pasmo błony śluzowej, które od brodawki przysiecznej ciągnie się w linii pośrodkowej ku tyłowi. Z przodu jest wyniosłe, dalej ku tyłowi rynienkowate. U młodych osób jest wyraźniejsze, z wiekiem zanika.
 
 **Fałdy podniebienne poprzeczne** (*plicae palatinae transversae*) to 3–4 pary poprzecznych, nieco ku przodowi wypukłych listewek błony śluzowej po obu stronach linii pośrodkowej, w przedniej części podniebienia. U płodu są bardzo wyraźne, w późniejszym wieku prawie całkiem zanikają.
 
 - ~ Przez przewód przysieczny ropne zapalenia zębodołów siekaczy przyśrodkowych mogą przechodzić na przegrodę nosową.
+- ~ Przewody przysieczne są ostatnim śladem dawnej łączności jamy ustnej z nosową, która u zarodka jest jeszcze otwarta.
+- ~ Przyśrodkowa część błony śluzowej podniebienia jest szczególnie cienka wtedy, gdy na kości występuje **wał podniebienny** (*torus palatinus*).
 
 ### Gruczoły podniebienne
-Między błoną śluzową a okostną leżą liczne, małe, **czysto śluzowe gruczoły podniebienne** (*glandulae palatinae*). Bocznie tworzą grubą warstwę, zwłaszcza w głębokiej bruździe między podniebieniem twardym a wyrostkiem zębodołowym, gdzie leżą w kilku pokładach o grubości do 0,5 cm. Ku środkowi i ku przodowi warstwa się przerzedza i sięga do kłów; w przednim polu, ograniczonym siekaczami, gruczołów nie ma wcale. W tylnej części podniebienia twardego ich ujścia są często widoczne na powierzchni błony śluzowej jako maleńkie dołki. Pakieciki gruczołów rozdzielają blaszki łącznotkankowe, przyczepione do tych listewek kostnych podniebienia, które rozgraniczają drogi naczyń i nerwów.
+Między błoną śluzową a okostną leżą liczne, małe, **czysto śluzowe gruczoły podniebienne** (*glandulae palatinae*). Bocznie tworzą grubą warstwę, zwłaszcza w głębokiej bruździe, która oddziela podniebienie twarde od wyrostka zębodołowego: leżą tam w kilku pokładach, o grubości do 0,5 cm. Ku środkowi i ku przodowi warstwa się przerzedza i sięga do kłów; w przednim polu, ograniczonym siekaczami, gruczołów nie ma wcale. W tylnej części podniebienia twardego ich ujścia są często widoczne na powierzchni błony śluzowej jako maleńkie dołki. Pakieciki gruczołów rozdzielają blaszki łącznotkankowe, przyczepione do tych listewek kostnych podniebienia, które rozgraniczają drogi naczyń i nerwów.
 
 Górną powierzchnię podniebienia twardego – dno jamy nosowej – pokrywa błona śluzowa o charakterze śluzówki jamy nosowej.
 
@@ -66,7 +68,7 @@ Górną powierzchnię podniebienia twardego – dno jamy nosowej – pokrywa bł
 ### Kształt i ustawienie
 **Podniebienie miękkie** (*palatum molle s. velum palatinum*; *velum* = żagiel) przedłuża podniebienie twarde i zwisa żaglowato z jego tylnego brzegu. Ma kształt nieregularnego czworoboku. Jego **powierzchnia przednia** (ustna) zwraca się do jamy ustnej, **powierzchnia tylna** (nosowa albo gardłowa) – do górnej, nosowej części gardła.
 
-**Brzeg przedni** łączy się ściśle z tylnym brzegiem podniebienia twardego. **Brzegi boczne** przechodzą bez wyraźnej granicy w części sąsiednie: z przodu w dziąsła zębów górnych, z tyłu w boczną ścianę gardła. **Brzeg dolny** jest wolny i wklęsły. W płaszczyźnie pośrodkowej ma małe, stożkowate przedłużenie – **języczek** (*uvula*), średnio długości 10–15 mm. Po obu stronach języczka odchodzą po dwa rozbieżne, łukowate fałdy: przedni do języka, tylny do gardła.
+**Brzeg przedni** jest ściśle połączony z tylnym brzegiem podniebienia twardego. **Brzegi boczne** przechodzą bez wyraźnej granicy w części sąsiednie: z przodu w dziąsła zębów górnych, z tyłu w boczną ścianę gardła. **Brzeg dolny** jest wolny i wklęsły. W płaszczyźnie pośrodkowej ma małe, stożkowate przedłużenie – **języczek** (*uvula*), średnio długości 10–15 mm. Po obu stronach języczka odchodzą po dwa rozbieżne, łukowate fałdy: przedni do języka, tylny do gardła.
 
 Ustawienie podniebienia miękkiego jest zmienne. Przy spokojnym oddychaniu **zwisa prawie pionowo** i oddziela jamę ustną od gardła. Przy łykaniu **unosi się i ustawia poziomo**, stykając się z tylną ścianą gardła: oddziela wtedy nosową część gardła od części ustnej, a jama ustna szerzej łączy się z gardłem.
 
@@ -78,7 +80,7 @@ Podniebienie miękkie składa się z czterech składników:
 3. **gruczołów**,
 4. **błony śluzowej**, pokrywającej obie powierzchnie.
 
-**Rozcięgno podniebienne** (*aponeurosis palatina*) to bardzo odporna płyta ścięgnista, przedłużenie okostnej podniebienia twardego; tworzy rodzaj „kośćca” podniebienia miękkiego. Zajmuje mniej więcej przednią 1/3 podniebienia miękkiego; ta część jest mniej ruchoma. Przednim brzegiem przyczepia się do **tylnego brzegu podniebienia twardego**, a bocznie do **haczyka skrzydłowego** kości klinowej. Do rozcięgna przyczepiają się poprzecznie prążkowane mięśnie podniebienia, które przedłużają je ku tyłowi i ku dołowi w postaci gęstej płyty mięśniowej. Całą tę płytę włóknisto-mięśniową pokrywa z obu stron błona śluzowa.
+**Rozcięgno podniebienne** (*aponeurosis palatina*) to bardzo odporna płyta ścięgnista, przedłużenie okostnej podniebienia twardego; tworzy rodzaj „kośćca” podniebienia miękkiego. Zajmuje mniej więcej przednią 1/3 podniebienia miękkiego; ta część jest mniej ruchoma. Przednim brzegiem przyczepia się do **tylnego brzegu podniebienia twardego**, a bocznie do **haczyka skrzydłowego** kości klinowej. Do rozcięgna przyczepiają się poprzecznie prążkowane mięśnie podniebienia. Obejmują one miejsce, w którym jama nosowa i jama ustna przechodzą w gardło, i przedłużają rozcięgno ku tyłowi i ku dołowi w postaci gęstej płyty mięśniowej. Całą tę płytę włóknisto-mięśniową pokrywa z obu stron błona śluzowa.
 
 **Błona śluzowa** obu powierzchni zachowuje charakter tej, z której pochodzi; obie stykają się wzdłuż wolnego brzegu, z wyraźną granicą. Na powierzchni przedniej jest przedłużeniem śluzówki jamy ustnej – różowawa i gruba. Na powierzchni tylnej pochodzi z błony śluzowej jamy nosowej – czerwona i cienka. Tkanka podśluzowa jest po stronie ustnej zbitsza, po stronie nosowej luźniejsza, a szczególnie luźna w języczku.
 
@@ -87,7 +89,7 @@ Podniebienie miękkie składa się z czterech składników:
 - ~ Luźna tkanka podśluzowa języczka sprzyja powstawaniu obrzęków.
 
 ### Łuki podniebienne
-Z dolnego brzegu podniebienia miękkiego, po obu stronach języczka, błona śluzowa tworzy po **dwa łukowate fałdy**, wypukłe ku górze i ku bokom, które rozchodzą się ku dołowi. Każdy zawiera pasmo mięśnia poprzecznie prążkowanego.
+Po obu stronach języczka od dolnego brzegu podniebienia miękkiego odchodzą po **dwa łukowate fałdy** błony śluzowej, wypukłe ku górze i ku bokom, które rozchodzą się ku dołowi. Każdy zawiera pasmo mięśnia poprzecznie prążkowanego.
 
 | Łuk | Nazwa łacińska | Dokąd biegnie | Mięsień w łuku |
 | przedni – językowo-podniebienny | *arcus glossopalatinus* | do brzegu bocznego języka, ku tyłowi od brodawek liściastych | m. językowo-podniebienny |
@@ -109,6 +111,8 @@ Granicę między jamą ustną a gardłem różni autorzy wyznaczają różnie: j
 
 Dzięki mięśniom zawartym w łukach podniebiennych cieśń jest ruchoma. Może się **zwężać, a nawet całkiem zamykać**, albo **szeroko otwierać**, gdy przechodzi przez nią kęs. Podczas mówienia ustawienie łuków wpływa na brzmienie dźwięków. Podczas picia łuki zwężają tylne ujście jamy ustnej, a język jak tłok pompy ssącej przesuwa płyn ku tyłowi.
 
+- ~ Cieśń gardła mają tylko ssaki. Powstała dzięki zębom trzonowym, które bardzo dokładnie rozdrabniają pokarm; zwierzęta, które łykają pożywienie w całych kawałach, cieśni nie mają. Dlatego ptak, żeby się napić, musi unieść głowę, a ssak pije, wykonując tylko wewnętrzny, znacznie oszczędniejszy ruch łykania.
+
 ## Migdałek podniebienny (s. 124–128; t. V, s. 288–292, 299)
 ### Położenie i kształt
 **Migdałek podniebienny** (*tonsilla palatina*) leży w obrębie cieśni gardła, we wgłębieniu między obu łukami podniebiennymi, w jego tylnej i dolnej części. Jest to ciało elipsoidalne, długą osią skierowane ku tyłowi i ku dołowi, o długości około 2 cm i szerokości około 1 cm. Zależnie od wielkości wypełnia prawie całe wgłębienie albo zostawia nad sobą pustą szczelinę – **dół nadmigdałkowy** (*fossa supratonsillaris*). Na dół ten mogą przechodzić sprawy chorobowe migdałka.
@@ -117,8 +121,10 @@ Od przodu migdałek ogranicza cienki, trójkątny fałd błony śluzowej – **f
 
 Migdałek jest największy w dzieciństwie, do 5.–6. roku życia; później, jak wszystkie narządy limfatyczne, częściowo się uwstecznia.
 
+Migdałek powstaje w miejscu **drugiej wewnętrznej kieszonki skrzelowej**. To zagłębienie nazywa się u zarodka zatoką migdałkową, a sam migdałek jest wytworem bujającej w nim mezenchymy. Dalszy rozwój, budowę drobną i czynność wszystkich migdałków opisuje rozdział o gardle.
+
 ### Powierzchnie
-**Powierzchnia przyśrodkowa** zwraca się do jamy ustnej i jest pokryta jej błoną śluzową. Jest guzkowata, płaska albo słabo wypukła. Widać na niej 10–20 małych, zwykle szczelinowatych otworków, które prowadzą do pojedynczych albo rozgałęzionych **dołków migdałkowych** (*fossulae tonsillares*), zwanych też zatokami migdałkowymi (*sinus tonsillares*). Każdy dołek otacza gruba warstwa tkanki limfatycznej; z tych skupień, rozdzielonych blaszkami tkanki łącznej, zbudowany jest migdałek.
+**Powierzchnia przyśrodkowa** zwraca się do jamy ustnej i jest pokryta jej błoną śluzową. Jest guzkowata, zwykle płaska albo słabo wypukła. Widać na niej 10–20 małych, zwykle szczelinowatych otworków, które prowadzą do pojedynczych albo rozgałęzionych **dołków migdałkowych** (*fossulae tonsillares*), zwanych też zatokami migdałkowymi (*sinus tonsillares*). Każdy dołek wyściela nabłonek wielowarstwowy płaski, taki jak w całej jamie ustnej, i otacza go gruba warstwa (płaszcz) tkanki limfatycznej; z tych skupień, rozdzielonych blaszkami tkanki łącznej, zbudowany jest migdałek podniebienny, podobnie jak językowy.
 
 Przy szeroko otwartych ustach prawidłowego migdałka u dorosłego nie widać; uwypukla go dopiero mięśniówka gardła, gdy przyciśnie się język ku dołowi.
 
@@ -126,11 +132,11 @@ Przy szeroko otwartych ustach prawidłowego migdałka u dorosłego nie widać; u
 
 Ściana boczna gardła oddziela migdałek od **przestrzeni przygardłowej**, w której biegną tętnica szyjna wewnętrzna, żyła szyjna wewnętrzna i cztery ostatnie nerwy mózgowe (językowo-gardłowy, błędny, dodatkowy i podjęzykowy). Żaden z tych tworów nie przylega jednak do ściany gardła; tętnica szyjna wewnętrzna jest od migdałka oddalona o 1–2 cm.
 
-- ~ Przy nacinaniu ropnia migdałka ryzyko uszkodzenia wielkich naczyń jest więc minimalne. Groźna może być tylko tętnica twarzowa (w t. III: szczękowa zewnętrzna), która czasem, silnie esowato zagięta, zbliża się do zewnętrznej strony migdałka i przy jego usuwaniu krwawi.
+- ~ Przy nacinaniu ropnia migdałka ryzyko uszkodzenia wielkich naczyń jest więc minimalne. Groźna może być tylko tętnica twarzowa (w t. III: szczękowa zewnętrzna), która czasem, silnie esowato zagięta, zbliża się do zewnętrznej strony migdałka i przy jego usuwaniu może wywołać silny krwotok.
 - ~ W czasie anginy z otworków dołków migdałkowych mogą wystawać czopy ropne. W stanach zapalnych migdałki silnie się powiększają, mogą stykać się ze sobą i utrudniać łykanie i oddychanie.
 
 ### Tętnice migdałka
-Naczynia dochodzą do migdałka od strony bocznej. Migdałek jest silnie unaczyniony i przy zabiegach obficie krwawi. Główne źródła krwi to trzy pierwsze z wymienionych tętnic; czwarta zaopatruje go nie zawsze. Krew otrzymuje z:
+Naczynia dochodzą do migdałka od strony bocznej. Migdałek jest silnie unaczyniony i przy zabiegach nieraz silnie krwawi. Główne źródła krwi to trzy pierwsze z tętnic wymienionych niżej; czwarta zaopatruje go nie zawsze. Migdałek otrzymuje krew z:
 
 - **tętnicy twarzowej** (*a. facialis*; w t. III: szczękowej zewnętrznej) – gałąź migdałkowa (*ramus tonsillaris*);
 - **tętnicy językowej** (*a. lingualis*) – gałęzie grzbietowe języka (*rami dorsales linguae*);
@@ -138,6 +144,10 @@ Naczynia dochodzą do migdałka od strony bocznej. Migdałek jest silnie unaczyn
 - niekiedy także z **tętnicy podniebiennej zstępującej** (*a. palatina descendens*, od tętnicy szczękowej; w t. III: szczękowej wewnętrznej) – przez tętnice podniebienne mniejsze (*aa. palatinae minores*).
 
 T. V (s. 288–290) dodaje do tego drobne gałązki **tętnicy podniebiennej wstępującej** (*a. palatina ascendens*), która sama jest gałęzią tętnicy twarzowej. Gałęzie grzbietowe języka współtworzą dokoła migdałka **okołomigdałkowy łańcuch tętniczy**.
+
+#### Naczynia chłonne i nerwy migdałka
+- ~ Naczynia chłonne migdałka prowadzą do węzłów szyjnych głębokich górnych, które leżą wzdłuż żyły szyjnej wewnętrznej. Gdy migdałek jest w stanie zapalnym, węzły te się powiększają.
+- ~ Nerwy migdałka, czuciowe i wydzielnicze, dochodzą razem z naczyniami od strony bocznej i pochodzą z nerwu językowo-gardłowego. Nerw ten ma związek z ośrodkiem oddechowym; dlatego przy podrażnieniu migdałka zdarzają się napady kaszlu.
 
 ## Mięśnie podniebienia miękkiego (s. 128–133)
 ### Układ
@@ -148,18 +158,26 @@ Podniebienie miękkie ma **pięć mięśni z każdej strony**. Razem z mięśnia
 - **Dwa przychodzą z dołu**, w łukach podniebiennych: mięsień **językowo-podniebienny** i **gardłowo-podniebienny**.
 - **Jeden leży pośrodku**: mięsień **języczka**.
 
+Oba mięśnie przychodzące z góry przylegają z boku do górnego odcinka gardła. Ich położenie oddają też dodatkowe nazwy:
+
+| Mięsień | Względem trąbki słuchowej | Względem mięśniówki gardła |
+| naprężacz | przed trąbką (*m. praetubalis*) | na zewnątrz od niej (*m. extrapharyngeus*) |
+| dźwigacz | za trąbką (*m. retrotubalis*) | wpuklony w nią (*m. intrapharyngeus*) |
+
 ### Naprężacz podniebienia
 **Naprężacz podniebienia** (*m. tensor veli palatini*), zwany też mięśniem klinowo-trąbkowo-podniebiennym (*m. sphenosalpingostaphylinus*), jest trójkątny, płaski i cienki. Biegnie ku dołowi, do przodu i przyśrodkowo.
 
-**Przyczepy.** Zaczyna się w dole łódkowatym kości klinowej (na tylnej stronie nasady blaszki przyśrodkowej wyrostka skrzydłowatego), wzdłuż tylnego brzegu skrzydła wielkiego aż do kolca kątowego, a ponadto na przednio-bocznej ścianie trąbki słuchowej – na blaszce bocznej chrząstki i na blaszce błoniastej. Włókna biegną pionowo ku dołowi i nieco do przodu, wzdłuż blaszki przyśrodkowej wyrostka skrzydłowatego, i przechodzą w małe ścięgno. Ścięgno **owija się dokoła haczyka skrzydłowego** (leży tu torebka maziowa, *bursa m. tensoris veli palatini*), skręca przyśrodkowo, biegnie poziomo, rozszerza się wachlarzowato i kończy w **rozcięgnie podniebiennym**, a za jego pośrednictwem na tylnym brzegu podniebienia twardego.
+- ~ Długa nazwa łacińska wylicza po prostu przyczepy mięśnia: kość klinowa, trąbka (po grecku „salpings”) i języczek (po grecku „stafyle”, czyli dosłownie „grono”).
+
+**Przyczepy.** Zaczyna się w dole łódkowatym kości klinowej (na tylnej stronie nasady blaszki przyśrodkowej wyrostka skrzydłowatego), wzdłuż tylnego brzegu skrzydła wielkiego aż do kolca kątowego (czasem jeszcze dalej, na sąsiedniej części piramidy kości skroniowej), a ponadto na przednio-bocznej ścianie trąbki słuchowej – na blaszce bocznej chrząstki i na blaszce błoniastej. Włókna biegną wzdłuż blaszki przyśrodkowej wyrostka skrzydłowatego, pionowo ku dołowi i nieco do przodu, i przechodzą w małe ścięgno. Ścięgno **owija się dokoła haczyka skrzydłowego** (leży tu torebka maziowa, *bursa m. tensoris veli palatini*), skręca przyśrodkowo, biegnie poziomo, rozszerza się wachlarzowato i kończy w **rozcięgnie podniebiennym**, a za jego pośrednictwem na tylnym brzegu podniebienia twardego.
 
 **Położenie.** Część pionowa, mięśniowa, graniczy bocznie z mięśniem skrzydłowym wewnętrznym, przyśrodkowo z dźwigaczem podniebienia. Część poziomą, ścięgnistą, przykrywają od góry inne mięśnie podniebienia, a od dołu przeważnie błona śluzowa.
 
 **Czynność.**
 
 1. Dźwiga opuszczone podniebienie do poziomu haczyków skrzydłowych – w tym współpracuje z dźwigaczem.
-2. Napina podniebienie między oboma haczykami, które działają jak bloczki. Napięte podniebienie staje się sztywne, co wpływa na brzmienie głosu w mowie i śpiewie.
-3. Jest **najważniejszym rozwieraczem trąbki słuchowej**: odciąga jej ścianę błoniastą na zewnątrz i ku dołowi oraz odgina na zewnątrz haczykowato zagiętą blaszkę boczną chrząstki. Dzięki temu przy łykaniu trąbka się przewietrza i powietrze dochodzi do jamy bębenkowej.
+2. Napina podniebienie między oboma haczykami, które działają jak bloczki. Napięte podniebienie staje się sztywne (można to sprawdzić na sobie), co zmienia powierzchnię rezonansową i wpływa na brzmienie głosu w mowie i śpiewie.
+3. Jest **najważniejszym rozwieraczem trąbki słuchowej** (*m. dilatator tubae*): odciąga jej ścianę błoniastą na zewnątrz i ku dołowi oraz odgina na zewnątrz haczykowato zagiętą blaszkę boczną chrząstki. Dzięki temu przy łykaniu trąbka się przewietrza i powietrze dochodzi do jamy bębenkowej.
 
 ### Dźwigacz podniebienia
 **Dźwigacz podniebienia** (*m. levator veli palatini s. m. petrosalpingostaphylinus*) jest okrągławy, wąski u góry, szerszy u dołu.
@@ -172,8 +190,8 @@ Podniebienie miękkie ma **pięć mięśni z każdej strony**. Razem z mięśnia
 
 1. Napina i **podnosi podniebienie miękkie**; jest najsilniejszym, choć nie jedynym jego dźwigaczem (podnosi je także naprężacz).
 2. Unosi podniebienie aż do zetknięcia z tylną ścianą gardła, oddziela część nosową gardła i chroni ją przed pokarmem.
-3. Wpuklając błonę śluzową u dolnego obwodu ujścia gardłowego trąbki, może to ujście nieco zwężać.
-4. Utrwala chrząstkę trąbki, a nawet pociąga ją przyśrodkowo, i w ten sposób wzmaga rozwierające działanie naprężacza. Gdy oba mięśnie się rozkurczą, sprężysta chrząstka wraca do położenia spoczynkowego i światło trąbki się zwęża.
+3. Wpuklając błonę śluzową u dolnego obwodu ujścia gardłowego trąbki, może to ujście nieco zwężać (*compressor ostii tubae*).
+4. Utrwala chrząstkę trąbki, a nawet pociąga ją nieco przyśrodkowo, i w ten sposób wzmaga rozwierające działanie naprężacza. Gdy oba mięśnie się rozkurczą, sprężysta chrząstka wraca do położenia spoczynkowego i światło trąbki się zwęża.
 
 ### Mięsień językowo-podniebienny
 **Mięsień językowo-podniebienny** (*m. glossopalatinus*) jest wąski i długi; leży w łuku językowo-podniebiennym.
@@ -185,12 +203,12 @@ Podniebienie miękkie ma **pięć mięśni z każdej strony**. Razem z mięśnia
 ### Mięsień gardłowo-podniebienny
 **Mięsień gardłowo-podniebienny** (*m. pharyngopalatinus*) jest długi i cienki; leży głównie w łuku gardłowo-podniebiennym. Oba jego końce rozchodzą się wachlarzowato – górny w podniebieniu miękkim, dolny w ścianie gardła.
 
-**Przyczepy.** Zaczyna się szeroko na **tylnej ścianie części krtaniowej gardła**, aż do linii pośrodkowej, oraz na **tylnym brzegu chrząstki tarczowatej**. Włókna biegną zbieżnie ku górze, leżąc do przodu od zwieracza gardła środkowego, dalej w łuku gardłowo-podniebiennym, a potem znów się rozchodzą. Kończą się w **podniebieniu miękkim** (łącząc się z mięśniem strony przeciwnej) i w **rozcięgnie podniebiennym**; niektóre włókna dochodzą do haczyka skrzydłowego. Część włókien biegnie w fałdzie trąbkowo-gardłowym do dolnego końca blaszki przyśrodkowej chrząstki trąbki słuchowej – jest to **mięsień trąbkowo-gardłowy** (*m. salpingopharyngeus*).
+**Przyczepy.** Zaczyna się szeroko na **tylnej ścianie części krtaniowej gardła**, aż do linii pośrodkowej (*pars pharyngopalatina*), oraz na **tylnym brzegu chrząstki tarczowatej** (*pars thyreopalatina*). Włókna biegną zbieżnie ku górze, leżąc do przodu od zwieracza gardła środkowego, dalej w łuku gardłowo-podniebiennym, a potem znów się rozchodzą. Kończą się w **podniebieniu miękkim** (łącząc się z mięśniem strony przeciwnej) i w **rozcięgnie podniebiennym**; niektóre włókna dochodzą do haczyka skrzydłowego. Część włókien biegnie w fałdzie trąbkowo-gardłowym do dolnego końca blaszki przyśrodkowej chrząstki trąbki słuchowej – jest to **mięsień trąbkowo-gardłowy** (*m. salpingopharyngeus*).
 
 **Czynność.** Działa jak zwieracz: **zwęża cieśń gardła**, zbliżając do siebie tylne łuki. **Opuszcza podniebienie i unosi krtań**, a więc zbliża je do siebie i **skraca gardło**. Czynnościowo jest to więc mięsień podniebienno-gardłowo-krtaniowy i jeden z dźwigaczy gardła.
 
 ### Mięsień języczka
-**Mięsień języczka** (*m. uvulae*) to małe, wąskie, walcowate pasmo mięśniowe, **parzyste**, położone po obu stronach linii pośrodkowej na tylnej powierzchni podniebienia miękkiego, pod błoną śluzową i na końcowej części dźwigacza. Mięśnie obu stron przylegają do siebie i często zlewają się w pozornie jeden, nieparzysty mięsień.
+**Mięsień języczka** (*m. uvulae*) to małe, podłużne, wąskie i walcowate (cylindryczne) pasmo mięśniowe. Jest **parzyste**: leży po obu stronach linii pośrodkowej, na tylnej powierzchni podniebienia miękkiego, pod błoną śluzową i na końcowej części dźwigacza. Mięśnie obu stron przylegają do siebie i często zlewają się w pozornie jeden, nieparzysty mięsień (*m. azygos uvulae*).
 
 **Przyczepy.** Zaczyna się na przedniej części tylnej powierzchni **rozcięgna podniebiennego** i na **kolcu nosowym tylnym**; kończy się w tkance łącznej **wierzchołka języczka**.
 
@@ -218,5 +236,8 @@ Tętnice podniebienia pochodzą z trzech źródeł:
 Żyły biegną z tętnicami i uchodzą do **splotu skrzydłowego** (*plexus pterygoideus*) w dole podskroniowym, a ten przez żyły twarzowe do **żyły szyjnej wewnętrznej**.
 
 T. V (s. 478, 485) dodaje dwie drogi odpływu z podniebienia miękkiego: **żyłę podniebienną zewnętrzną** (*v. palatina externa*), która kieruje się do migdałka podniebiennego i uchodzi do żyły twarzowej (albo innej żyły tej okolicy), oraz gałęzie do **splotu gardłowego** (*plexus pharyngeus*) na zewnętrznej powierzchni gardła.
+
+### Naczynia chłonne
+Chłonka z podniebienia odpływa do **węzłów podżuchwowych** i do **węzłów szyjnych głębokich górnych**. Naczynia chłonne podniebienia mają liczne zespolenia z naczyniami chłonnymi dziąseł.
 
 >> Dno jamy ustnej: przepona jamy ustnej z dwóch mięśni żuchwowo-gnykowych, wzmocniona od dołu przednimi brzuścami mięśni dwubrzuścowych, od góry mięśniami bródkowo-gnykowymi i językiem; na niej fałdy podjęzykowe i brodawki podjęzykowe. Podniebienie twarde: wyrostki podniebienne szczęk i części poziome kości podniebiennych, okostna zrośnięta z błoną śluzową, gruczoły śluzowe; brodawka przysieczna, szew, fałdy poprzeczne. Podniebienie miękkie: rozcięgno, mięśnie, gruczoły, błona śluzowa; języczek i dwa łuki. Cieśń gardła (gardzieli): od góry podniebienie miękkie, z boków łuki podniebienne, od dołu nasada języka. Migdałek podniebienny między łukami, z dołem nadmigdałkowym nad nim. Mięśnie: naprężacz i dźwigacz (z góry – podnoszą, otwierają trąbkę), językowo- i gardłowo-podniebienny (z dołu – opuszczają, zwężają cieśń), mięsień języczka. Tętnice: podniebienna zstępująca (większa i mniejsze), podniebienna wstępująca, gardłowa wstępująca; żyły do splotu skrzydłowego.

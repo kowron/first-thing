@@ -231,7 +231,7 @@ read: 287–289, 485 | Tętnica i żyła językowa – t. V
 1. **Grzbiet** – błona śluzowa mocna, ściśle złączona z podłożem przez rozcięgno języka (*aponeurosis linguae*); pokryta brodawkami
 2. **Brodawki językowe** (*papillae linguales*) – 4 rodzaje
    - nitkowate – najliczniejsze i najmniejsze; jedyne bez funkcji smakowej
-   - grzybowate – pojedyncze, czerwone; głównie na końcu i brzegach
+   - grzybowate – pojedyncze, czerwonawe; głównie na końcu i brzegach
    - okolone – 7–12, największe; szereg przed bruzdą graniczną; główny narząd smaku
    - liściaste – na brzegach, w tylnej części trzonu
 3. **Nasada** – bez brodawek, guzkowata; mieszki językowe tworzą migdałek językowy (*tonsilla lingualis*)
@@ -268,10 +268,10 @@ read: 105–108 | Brodawki językowe
 ## Brodawki nitkowate | s. 106
 1. **Brodawki nitkowate** (*papillae filiformes*) – najliczniejsze i najmniejsze (0,7–3 mm); białawe, z częściowo zrogowaciałymi włóknami na szczycie
 2. **Rozmieszczenie** – koniec, brzegi i cały grzbiet; najgęstsze i najdłuższe w pobliżu brodawek okolonych
-3. **Czynność** – dotyk i niewielka praca mechaniczna
+3. **Czynność** – dotyk i bardzo nieznaczna praca mechaniczna
 4. **Odmiana** – brodawki stożkowate (*papillae conicae*), rozsiane między nitkowatymi; zrogowaciały stożek zagięty ku tyłowi
 ## Brodawki grzybowate | s. 106–107
-1. **Brodawki grzybowate** (*papillae fungiformes*) – większe, mniej liczne; kształt grzybka, barwa żywoczerwona, bo są słabiej zrogowaciałe
+1. **Brodawki grzybowate** (*papillae fungiformes*) – większe, mniej liczne; kształt grzybka, barwa żywa, czerwonawa (nitkowate są białawe), bo są słabiej zrogowaciałe
 2. **Rozmieszczenie** – zawsze pojedynczo między nitkowatymi; głównie koniec i brzegi, rzadziej grzbiet; u dziecka liczniejsze niż u dorosłego
 3. **Kubki smakowe** – na górnej powierzchni, więc pokarm pobudza je tylko przelotnie
 ## Brodawki okolone | s. 103, 107–108
@@ -2955,7 +2955,7 @@ read: 209–210 | Położenie, budowa ściany, streszczenie
 1. **Kształt** – gładki, lejkowaty worek, spłaszczony od przodu ku tyłowi
 2. **Granice** – kielichy większe przechodzą w nią bez widocznej granicy; wierzchołek lejka przechodzi w moczowód
 ## Położenie | s. 208–209
-1. **W zatoce nerkowej** – razem z kielichami; tylko wierzchołek wystaje z wnęki ku dołowi
+1. **W zatoce nerkowej** – razem z kielichami; przeważnie tylko wierzchołek wystaje z wnęki, ku dołowi
 2. **Najbardziej z tyłu** ze wszystkich tworów zatoki nerkowej; naczynia nerkowe biegną do przodu od niej
    - dlatego chirurg otwiera ją od tyłu, nie uszkadzając jamy otrzewnej ani nerki
 3. **Wysokość** – wyrostek kolczysty 1. kręgu lędźwiowego, czyli przestrzeń między wyrostkami żebrowymi 1. i 2. kręgu lędźwiowego; lewa nieco wyżej niż prawa
@@ -3016,7 +3016,7 @@ read: 210–212 | Moczowód – kształt i światło
 1. **Cieśń górna** – przejście odcinka przynerkowego w podnerkowy, na wysokości dolnego bieguna nerki; występuje czasem
 2. **Cieśń środkowa** – przejście części brzusznej w miedniczną, w obrębie zgięcia brzeżnego; występuje czasem
 3. **Cieśń dolna** – część śródścienna (*pars intramuralis*); jedyna stała, najwęższa
-   - światło nie przekracza 2–3 mm; moczowód jest tu najmniej rozciągliwy
+   - światło nie przekracza 2–3 mm; moczowód jest tu mniej rozciągliwy
    - tu najczęściej więzną kamienie nerkowe
 4. **Czego nie ma** – „szyjka moczowodu” przy przejściu miedniczki w moczowód w rzeczywistości nie występuje; światło jest tam równomierne
 ## Trzy zgięcia | s. 210
@@ -3580,7 +3580,7 @@ read: 297, 301–302 | Wzgórek nasienny, gruczoł krokowy
 3. **Nie jest zbiornikiem nasienia** – choć plemniki mogą się do niego przedostawać
 ## Kształt i budowa | s. 264
 1. **Z zewnątrz** – gruszkowaty, podługowaty, spłaszczony od przodu ku tyłowi, guzkowaty; 4–5 cm długości, 1,5–2,5 cm szerokości, do 1,5 cm grubości
-2. **Końce** – górny szerszy i tępy; dolny węższy, zwrócony ku podstawie gruczołu krokowego
+2. **Końce** – górny szerszy i przytępiony; dolny węższy, zwrócony ku podstawie gruczołu krokowego
 3. **Długa oś** – skośna: od góry, boku i tyłu ku dołowi, przyśrodkowo i do przodu
 4. **W istocie** – jedna zygzakowato zwinięta cewa z bocznymi uchyłkami, objęta łącznotkankową torebką; rozwinięta ma ok. 15 cm; jeden jej koniec jest ślepy
 5. **Przewód wydalający** (*ductus excretorius*) – drugi, zwężony koniec cewy; uchodzi do początku przewodu wytryskowego
@@ -4470,7 +4470,7 @@ read: 394 | Streszczenie
 3. **Szpara sromu** (*rima pudendi*) – między wargami większymi; ok. 8 cm
 4. **Spoidło przednie i tylne warg** (*commissura labiorum anterior et posterior*) – łączą wargi większe: przednie nad łechtaczką, tylne ok. 2,5 cm przed odbytem
 ## Wargi mniejsze | s. 388
-1. **Wygląd** – dwa cienkie, różowoczerwone fałdy skórne, bez włosów i bez tłuszczu; obejmują przedsionek pochwy
+1. **Wygląd** – dwa cienkie, różowoczerwonawe fałdy skórne, bez włosów i bez tłuszczu; obejmują przedsionek pochwy
 2. **Z tyłu** – łączy je wędzidełko warg sromowych (*frenulum labiorum pudendi*)
 3. **Z przodu** – każda dzieli się na dwa ramiona
    - boczne – nad łechtaczką tworzą jej napletek (*preputium clitoridis*)
@@ -4668,7 +4668,7 @@ read: 426 | Dno miednicy – streszczenie
 ## Mięsień guziczny | s. 402
 1. **Położenie** – za dźwigaczem, na przedniej powierzchni więzadła krzyżowo-kolcowego
 2. **Przyczepy** – od kolca kulszowego do brzegu bocznego dolnych kręgów krzyżowych i górnych guzicznych
-3. **Budowa** – parzysty, trójkątny, uwsteczniony; jego rolę w dużej mierze przejęło więzadło krzyżowo-kolcowe
+3. **Budowa** – parzysty, trójkątny, uwsteczniony; jego rolę częściowo przejęło więzadło krzyżowo-kolcowe
 ## Czynność | s. 372, 402, 410–411
 1. **Dźwiga trzewa miednicy** – odbytnicę, a pośrednio pochwę i macicę; zapobiega ich wypadaniu; wolnymi brzegami może też zwężać pochwę
 2. **Unosi odbyt** – lejek się skraca, a mięsień łonowo-guziczny przyciska tylną ścianę odbytnicy do przedniej

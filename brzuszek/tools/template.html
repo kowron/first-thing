@@ -3494,6 +3494,7 @@ function ntMerge(Rn,res){var ch=false;if(!Rn||typeof Rn!=='object')Rn={};
    Każdą część można oznaczyć jako powtórzoną – zwija się wtedy do nagłówka. Klucz części: rozdział/podrozdział/część.
    Bez własnego wpisu część dziedziczy stan podrozdziału (dawne zaznaczenia całych podrozdziałów obejmują wszystkie ich części).
    Postęp w procentach: waga części = liczba jej punktów (z podpunktami). */
+function ntHs(t,s){var m=s?null:/^(.*\S)\s*\(((?:t|s)\.[^()]*\d)\)$/.exec(String(t||''));return m?[m[1],m[2]]:[t,s?'s. '+s:'']} /* strony z dwóch tomów „(s. 154; t. V, s. 286)” idą pod tytuł, a nie w tytuł; klucze dopisków bez zmian */
 function ntSlug(t){t=String(t||'').replace(/<[^>]+>/g,'').toLowerCase();try{t=t.normalize('NFD').replace(/[\u0300-\u036f]/g,'')}catch(e){}return t.replace(/ł/g,'l').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,48)||'x'}
 function ntW(x){if(typeof x==='string')return 1;if(Array.isArray(x))return 1+(x[1]||[]).reduce(function(a,y){return a+ntW(y)},0);if(x&&(x.p!=null||x.tb))return 1;return 0}
 function ntUnits(s){if(s._u)return s._u;var A=[],cur={id:'_',h:null,b:[],lv:3},seen={},par=null;A.push(cur);
@@ -3560,12 +3561,12 @@ function ntAtl(k){var a=NAPP['mapa-tetnic'],i=a&&a.dlaNotatki?a.dlaNotatki(k):nu
 function ntSec(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),st=ntSt(c,s),one=U.length===1&&s._a.length===1,h='';NTAC={c:c,s:s,seen:{}};
   /* układ podręcznikowy: podrozdział to nagłówek ze stronami i znaczkiem „powtórzone”, potem tekst; części (###, ####) to zwykłe śródtytuły, wszystko rozwinięte */
   if(one)h=ntBody(U[0].b);
-  else s._a.forEach(function(u){if(u.lab){h+='<h3 class="ntu-lab"><span class="ntu-t">'+trI(u.h)+'</span>'+(u.s?'<span class="pgt">s. '+esc(u.s)+'</span>':'')+ntAtl(k+'/'+u.id)+'</h3>';return}
+  else s._a.forEach(function(u){if(u.lab){h+='<h3 class="ntu-lab"><span class="ntu-t">'+trI(ntHs(u.h,u.s)[0])+'</span>'+(ntHs(u.h,u.s)[1]?'<span class="pgt">'+esc(ntHs(u.h,u.s)[1])+'</span>':'')+ntAtl(k+'/'+u.id)+'</h3>';return}
     h+='<div class="ntu'+(u.h==null?' ntu0':'')+(u.lv===4?' ntu4':'')+'" id="nu-'+esc(s.id+'-'+u.id)+'">'
-     +(u.h==null?'':'<h3 class="ntu-h"><span class="ntu-t">'+trI(u.h)+'</span>'+(u.s?'<span class="pgt">s. '+esc(u.s)+'</span>':'')+ntAtl(k+'/'+u.id)+'</h3>')
+     +(u.h==null?'':'<h3 class="ntu-h"><span class="ntu-t">'+trI(ntHs(u.h,u.s)[0])+'</span>'+(ntHs(u.h,u.s)[1]?'<span class="pgt">'+esc(ntHs(u.h,u.s)[1])+'</span>':'')+ntAtl(k+'/'+u.id)+'</h3>')
      +'<div class="ntu-b">'+ntBody(u.b)+'</div></div>'});
   return '<section class="nts pc-m'+(st.all?' rd':'')+'" id="nt-'+s.id+'">'
-   +'<h2><span class="nts-t">'+trI(s.t)+'</span>'+(s.s?'<span class="pgt">s. '+esc(s.s)+'</span>':'')+ntAtl(k)+ntCk(k,st.all,'powtórzone','sm','ntc-'+s.id)+'</h2>'
+   +'<h2><span class="nts-t">'+trI(ntHs(s.t,s.s)[0])+'</span>'+(ntHs(s.t,s.s)[1]?'<span class="pgt">'+esc(ntHs(s.t,s.s)[1])+'</span>':'')+ntAtl(k)+ntCk(k,st.all,'powtórzone','sm','ntc-'+s.id)+'</h2>'
    +'<div class="ntsb">'+h+anOrphans(c,s)+'</div></section>'}
 function ntLead(t,em,p){return '<section class="lead ntl"><span class="eyebrow">'+I.spark+'Notatki · Bochenek</span><h1>'+esc(t)+(em?'<em>'+esc(em)+'</em>':'')+'</h1>'+p+'</section>'}
 /* Trasy: #notatki = lista rozdziałów (albo ostatnio otwarty rozdział, gdy wejście jest z zakładki lub z przeładowania),
@@ -3599,7 +3600,7 @@ function notes(id,sec,useLast){if(ANED)anClose();anHide();view='notes';tab='nota
   var side='<nav class="nttoc" id="nttoc" aria-label="Spis treści"><div class="ntt-bar"><button class="ntt-tg" data-act="nttoc" aria-expanded="false" aria-controls="nttp">'+smIc(I.list)+'<b>Spis treści</b><span id="nttcur">'+ntPodr(n)+'</span>'+CHEV+'</button>'
    +'<button class="ntt-up" data-act="nttop" aria-label="Do góry" title="Do góry">'+I.back+'</button></div>'
    +'<div class="ntt-pan" id="nttp">'+(multi?'<button class="ntt-ch" data-act="nthome">'+smIc(I.back)+'Wszystkie rozdziały<small>'+NTD.ch.length+'</small></button>':'')+'<p class="ntt-n" id="nttn">'+ntCnt(c)+'</p><ol class="ntt-list">'
-   +c.secs.map(function(s){return '<li><button data-act="ntjump" data-v="'+s.id+'"'+(function(){var t=ntSt(c,s);return t.all?' class="dn"':t.some?' class="pt"':''})()+'><span class="d"></span><span class="t">'+trI(s.t)+'</span>'+(s.s?'<small>'+esc(s.s)+'</small>':'<small></small>')+'</button></li>'}).join('')+'</ol>'+pn+'</div></nav>';
+   +c.secs.map(function(s){return '<li><button data-act="ntjump" data-v="'+s.id+'"'+(function(){var t=ntSt(c,s);return t.all?' class="dn"':t.some?' class="pt"':''})()+'><span class="d"></span><span class="t">'+trI(ntHs(s.t,s.s)[0])+'</span><small>'+esc(ntHs(s.t,s.s)[1].split(';')[0].replace(/^s\. /,''))+'</small>'+'</button></li>'}).join('')+'</ol>'+pn+'</div></nav>';
   var body=c.secs.map(function(s){return ntSec(c,s)}).join('');
   page2(head,side,(ownLeg(body)?'<div class="ntleg">'+ownLeg(body)+'</div>':'')+body+nKon(c)+'<nav class="ntpn2" aria-label="Sąsiednie rozdziały">'+pn+'</nav><div class="ntfoot">'+(multi?'<button class="btn ghost sm" data-act="nthome"><span>Spis rozdziałów</span></button>':'')+syncChip()+'</div>'+colo(),false,false,'ntside na','ntbk ntbk-ch');
   app.firstChild.setAttribute('data-ch',c.id);ntSpy();ntApps();rycLoad(c.id);if(nx)setTimeout(function(){rycLoad(nx.id)},3500);
