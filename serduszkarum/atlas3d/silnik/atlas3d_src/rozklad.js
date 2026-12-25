@@ -1,13 +1,13 @@
 // „Rozłóż na schemat”: wybrane naczynie z gałęziami (żyła z dopływami) odkleja się od ciała i prostuje w płaski schemat (pień pionowo,
 // gałęzie w prawdziwej kolejności i po właściwych stronach). Schemat stoi zawsze przodem do patrzącego; powrót tą samą drogą.
 import * as T from 'three';
-import { punkt } from './dane.js';
+import { punkt, drugie } from './dane.js';
 import { ramka } from './rury.js';
 import { twarde } from './podpisy.js';
 const ogr = (x, a, b) => Math.min(b, Math.max(a, x)), sm = (a, b, x) => { x = ogr((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); }, BOK = 16, CZAS = 1250;
 export class Rozklad {
   constructor(S, wyb, opc) {
-    this.S = S; this.opc = opc || {}; this.t = 0; this.cel = 1; this.wyb = wyb; this.naj = -1; const E = S.A.E, X = this.X = E[wyb.gl], K = S.K; this.uklad(X, E, K);
+    this.S = S; this.opc = opc || {}; this.t = 0; this.cel = 1; this.wyb = wyb; this.naj = -1; const E = S.A.E, X = this.X = E[wyb.gl], K = S.K; this.dwa = { 't-podstawna': 'tt. kręgowe, prawa i lewa', 't-rdzeniowa-przednia': 'tt. kręgowe, prawa i lewa', 't-laczaca-przednia': 'tt. przednie mózgu, prawa i lewa' }[X.id] || ''; this.uklad(X, E, K);
     const N = this.czesci, M = N.map(c => ogr(Math.ceil((c.b - c.a) / 3), 14, 90)); let nv = 0, ni = 0; M.forEach(m => { nv += (BOK + 1) * m; ni += 6 * BOK * (m - 1); });
     const f = n => new Float32Array(n * nv), A = { aS: f(3), aS2: f(3), aR: f(4), aR2: f(3), aK: f(3), aK2: f(3), aT: f(3), aT2: f(3), aO1: f(3), aO2: f(3) }, I = new Uint32Array(ni); let v = 0, t = 0; const q = [0, 0, 0, 0], { R, U, F } = K, wk = (x, y, z) => [x * R[0] + y * R[1] + z * R[2], x * U[0] + y * U[1] + z * U[2], x * F[0] + y * F[1] + z * F[2]];
     N.forEach((c, k) => {
@@ -46,7 +46,7 @@ export class Rozklad {
     // podpis pnia: w najdłuższej przerwie między gałęziami
     const wol = []; for (const s of [1, -1]) { const P = [0, ...B.map((b, i) => b.s === s ? poz[i] : null).filter(x => x != null), h]; for (let i = 1; i < P.length; i++) wol.push({ s, d: P[i] - P[i - 1] + (s > 0 ? 3 : 0), y: (P[i] + P[i - 1]) / 2 }); } wol.sort((a, b) => b.d - a.d); if (wol[0]) { nap[0].s = wol[0].s; nap[0].x = wol[0].s * (rX + 12); nap[0].y = y0 + kier * wol[0].y; nap[0].ciasno = wol[0].d < 30; }
   }
-  podpisz() { const S = this.S; this.el.textContent = ''; for (const n of this.nap) { const e = document.createElement('div'), zak = S.napisy.zak && S.napisy.zak(n.id, n.str), num = S.napisy.tryb === 'numerki'; e.className = 'a3d-n w' + (n.akt ? ' akt' : '') + (n.rodz ? ' rodz' : '') + (n.s < 0 ? ' pr' : '') + (zak ? ' zak' : num ? ' num' : ''); e.dataset.id = n.id; e.dataset.str = n.str; e.textContent = zak ? '?' : num ? S.numer(n.id, n.str) : twarde(S.nazwa(n.id, n.str)); e.style.opacity = 0; this.el.append(e); n.e = e; n.w = 0; } S.napisy.mierz(this.nap); }
+  podpisz() { const S = this.S; this.el.textContent = ''; for (const n of this.nap) { const e = document.createElement('div'), zak = S.napisy.zak && S.napisy.zak(n.id, n.str), num = S.napisy.tryb === 'numerki'; e.className = 'a3d-n w' + (n.akt ? ' akt' : '') + (n.rodz ? ' rodz' : '') + (n.s < 0 ? ' pr' : '') + (zak ? ' zak' : num ? ' num' : ''); e.dataset.id = n.id; e.dataset.str = n.str; e.textContent = zak ? '?' : num ? S.numer(n.id, n.str) : twarde(n.rodz && this.dwa ? this.dwa : S.nazwa(n.id, n.str)); e.style.opacity = 0; this.el.append(e); n.e = e; n.w = 0; } S.napisy.mierz(this.nap); }
   ukryte(n) { return this.zbior.has(n); }
   srodek() { const K = this.S.K; return [K.cx, K.cy]; }
   /** trafienie w schemat: {id,str} | null */

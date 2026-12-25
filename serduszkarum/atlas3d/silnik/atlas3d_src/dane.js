@@ -20,6 +20,8 @@ const WROTNA = /^z-wrotna/, W_GLAB = /^z-wrotna--g-/, SPLOT = /^(splot|sploty|si
 const DRUGIE = /^(z-(watrobowe|jadrowa|krezkowa-dolna|twarzowa|zazuchwowa|gleboka-uda|piszczelowe|strzalkowe|posrodkowa|nieparzysta|biodrowa-wewnetrzna|posladkowe|zatoka|splyw|luk-|promieniowe|lokciowe)|t-(jadrowa|nasieniowodu|zaslonowa|sromowa|posladkowa|skroniowa-powierzchowna|twarzowa|gleboka-ramienia|krezkowa-dolna|strzalkowa)|pien-trzewny$)/;
 const POZIOM = [[0, 0], [0, 0], [1.3, 2.4], [2.2, 5], [4.2, 11]];     // dopuszczalne progi dla ważności 1–4
 const ogr = (x, a, b) => Math.min(b, Math.max(a, x));
+/** krótki pień, który istnieje po to, żeby się podzielić */
+export const PIEN = e => !e.br && e.dl < 40 && e.dz.length > 0;
 
 /* układ oddechowy: numery barw rur (8 + …) – naczynia i nerwy, linie, pierścienie otworów */
 export const KOL_O = { t: 8, z: 9, l: 10, n: 11, linia: 12, otwor: 13 }, PROG_O = [0, 0, 1.22, 2.1, 3.7];
@@ -58,6 +60,8 @@ export function przygotuj(dane, drzewo, tylko) {
     if (e.br || e.lin || e.pier || (e.kol > 7 && e.kol < 12)) { m = PROG_O[Math.min(4, e.p || 2)]; if (!e.p) e.p = 2; }
     if (e.p === 1 && R && R.m0 > 0) { m = R.m0; e.p = Math.max(2, R.p); }
     if (R && m > 0) { m *= 1 + .12 * e.ul; m = Math.max(m, R.m0 > 0 ? R.m0 * Math.pow(R.m1 / R.m0, .35 + .55 * e.ul) : 0); }   // gałąź rusza dopiero, gdy rodzic dorósł do miejsca jej odejścia; fala od początku ku końcowi
+    // bez kikutów: krótki pień (tarczowo-szyjny, trzewny, podłopatkowy…) rośnie razem z gałęziami, na które się dzieli, a długie naczynie nie urywa się przed swoim przedłużeniem
+    if (R && m > 0 && e.id !== R.id && !e.br && !e.lin && !e.pier && !(e.kol > 7 && e.kol < 12)) { if (PIEN(R) && e.ul > .4) m = Math.min(m, Math.max(1.35, R.m0 * 1.12)); else if (e.ul > .9 && e.rs >= .6) m = Math.min(m, Math.max(1.35, R.m1 * 1.1)); }
     e.d0 = R ? R.d0 + e.ul * R.dl : 0;
     e.m0 = m; e.m1 = m * 1.42; e.l0 = m > 0 ? Math.log(m) : -99; e.lk = 1 / Math.log(1.42);
     const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
@@ -85,6 +89,8 @@ export function osadzBryle(e, ob, poz, nor) {
 export const KOLA = { 'kolo-tetnicze-mozgu': { nry: ['t-laczaca-przednia', 't-laczaca-tylna', 't-przednia-mozgu', 't-tylna-mozgu'], gal: ['t-podstawna', 't-szyjna-wewnetrzna', 't-srodkowa-mozgu'], widok: [0, -66], cel: [0, -100, 1493], mm: [104, 92] } };
 /** sploty i zatoki leżące w linii pośrodkowej: zawsze w całości, bez podziału na stronę (ta sama lista w app3d.js) */
 export const SRODKOWE = /^z-(sploty-kregowe|splot-(podstawny|odbytniczy|pecherzowy|sterczowy|maciczny|pochwowy|krzyzowy|tarczowy)|zatoki-miedzyjamiste|trzonow-kregow)/;
+/** naczynie w linii środkowej, które powstaje z dwóch bocznych (t. podstawna z obu tt. kręgowych): numer drugiego, lustrzanego źródła albo -1; wyjątki naprawdę uchodzą tylko na lewo */
+export function drugie(A, nr) { const e = A.E[nr], R = e && e.rod >= 0 ? A.E[e.rod] : null; if (!R || A.odd || e.str !== 'S' || R.str === 'S' || R.id === e.id || /^z-(krzyzowa-posrodkowa|tarczowe-najnizsze)$/.test(e.id)) return -1; let nb = -1; for (const n of A.poId.get(R.id) || []) { const x = A.E[n]; if (x.str !== R.str && x.str !== 'S' && (nb < 0 || Math.abs(x.dl - R.dl) < Math.abs(A.E[nb].dl - R.dl))) nb = n; } return nb; }
 /** egzemplarze pary (id, strona); gdy strony brak – pośrodkowe, potem druga strona */
 export function para(A, id, str, plec) {
   if (A.odd && !A.poId.has(id)) { let L = potomkowie(A, id); if (id === 'p-uklad-pokarmowy') L = L.filter(n => A.E[n].br && !A.E[n].lt && A.E[n].p < 2);       /* cały układ: same narządy, bez linii, łatek i modeli */ const S = q => L.filter(n => A.E[n].str === q); if (!L.length) return { str: str || 'S', nry: [] }; const q = S('L').length && S('P').length ? 'S' : S('S').length ? 'S' : S('L').length ? 'L' : 'P'; return { str: q, nry: L, grupa: true }; }       // pozycja zbiorcza: wszystkie części naraz
