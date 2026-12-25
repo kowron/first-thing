@@ -27,7 +27,7 @@ Na całej długości przełyk odpowiada kręgosłupowi, ale nie przylega do nieg
 
 **W płaszczyźnie czołowej** (patrząc od przodu) część szyjna i górny odcinek części piersiowej leżą bardziej po lewej stronie linii pośrodkowej i dlatego **lewy brzeg przełyku wystaje spoza tchawicy**. Na wysokości **4. kręgu piersiowego**, gdzie od lewej strony przylega łuk aorty, przełyk leży pośrodkowo. Od **6. kręgu piersiowego** znów zbacza skośnie w lewo, a część brzuszna biegnie prawie poprzecznie w lewo.
 
-**W płaszczyźnie strzałkowej** część szyjna, podobnie jak gardło, przylega do kręgosłupa i łączy się z nim luźną, przesuwalną tkanką łączną. Od wysokości 1. lub 2. kręgu piersiowego przełyk stopniowo odsuwa się od kręgosłupa do przodu; nad przeponą dzieli go od kręgosłupa kilka centymetrów. Część piersiowa tworzy więc płaski łuk wklęsły ku przodowi. Na zwłokach jest inaczej: po śmierci napięcie mięśni ustaje i przełyk, przygnieciony sąsiednimi narządami, opada na kręgosłup.
+**W płaszczyźnie strzałkowej** część szyjna, podobnie jak gardło, przylega do kręgosłupa i łączy się z nim luźną, przesuwalną tkanką łączną. Od wysokości 1. lub 2. kręgu piersiowego przełyk stopniowo odsuwa się od kręgosłupa do przodu, co widać na bocznym zdjęciu rentgenowskim; nad przeponą dzieli go od kręgosłupa kilka centymetrów. Część piersiowa tworzy więc płaski łuk wklęsły ku przodowi. Na zwłokach jest inaczej: po śmierci napięcie mięśni ustaje i przełyk, przygnieciony sąsiednimi narządami, opada na kręgosłup.
 
 ### Umocowanie
 Przełyk utrzymują w położeniu:
@@ -36,7 +36,7 @@ Przełyk utrzymują w położeniu:
 2. **u dołu** – połączenie z żołądkiem i fałdy otrzewnej dochodzące do przełyku;
 3. **na całej długości** – pęczki tkanki łącznej i pasma mięśniowe łączące go z narządami sąsiednimi.
 
-Mimo to przełyk może zmieniać położenie: przy oddychaniu przesuwa się nieznacznie, ale przy silnych zmianach ciśnienia w jednej z jam opłucnych (np. w odmie) może wykonywać znaczne ruchy oddechowe na boki.
+Mimo to przełyk może zmieniać położenie: przy oddychaniu w warunkach prawidłowych przesuwa się nieznacznie, ale przy silnych zmianach ciśnienia w jednej z jam opłucnych (np. w odmie) może wykonywać znaczne ruchy oddechowe na boki.
 
 ## Światło i zwężenia (s. 159–161)
 ### Światło w spoczynku
@@ -64,7 +64,7 @@ Mięśniówka przepony tworzy dokoła rozworu przełykowego rodzaj zwieracza. Pr
 
 **Wpust żołądka nie ma osobnego zwieracza.** W spoczynku jest luźno zamknięty napięciem mięśniówki przełyku i włókien skośnych mięśniówki żołądka. Otwiera się pod wpływem słabych bodźców, a silne podrażnienie (np. zimna woda, płyny żrące) go zamyka.
 
-- ~ Gdy ten mechanizm jest zaburzony, może wystąpić chorobowy skurcz przełyku (*cardiospasmus*); łykanie jest wtedy bardzo utrudnione albo niemożliwe.
+- ~ Gdy takie podrażnienie zaburzy prawidłowy przebieg odruchów w tym miejscu, może wystąpić chorobowy skurcz przełyku (*cardiospasmus*); łykanie jest wtedy bardzo utrudnione albo niemożliwe.
 
 ## Budowa ściany (s. 161–165)
 Ściana przełyku ma **trzy warstwy**. Licząc od wewnątrz są to: **błona śluzowa**, **błona mięśniowa** i **błona zewnętrzna**. Między błoną śluzową a mięśniową leży gruba tkanka podśluzowa.
@@ -89,7 +89,7 @@ Trzecią, zewnętrzną warstwą błony śluzowej są podłużne pęczki mięśni
 ### Tkanka podśluzowa i gruczoły
 **Tkanka podśluzowa** (*tela submucosa*) jest stosunkowo gruba, luźna i bogata we włókna sprężyste. Dzięki niej błona śluzowa może się fałdować, podczas gdy błona mięśniowa pozostaje gładka zarówno w skurczu, jak i w rozkurczu. W części piersiowej, powyżej przepony, leżą w niej **obfite sploty żylne**.
 
-W tkance podśluzowej, głównie w początkowej i końcowej części przełyku, leżą **gruczoły przełykowe** (*glandulae oesophageae*) – cewkowo-pęcherzykowe gruczoły śluzowe, których ujścia leżą w głębi między fałdami. Śluz wygładza wewnętrzną powierzchnię przełyku. Liczba gruczołów bywa bardzo różna; nawet niewielka nie szkodzi, bo połykana ślina też zwilża i wygładza ściany.
+W tkance podśluzowej, głównie w początkowej i końcowej części przełyku, leżą **gruczoły przełykowe** (*glandulae oesophageae*) – cewkowo-pęcherzykowe gruczoły śluzowe, których ujścia leżą w głębi między fałdami. Śluz wygładza wewnętrzną powierzchnię przełyku. Liczba gruczołów bywa bardzo różna; nawet bardzo mała nie szkodzi czynności przełyku, bo gruczoły może zastąpić połykana ślina, która też zwilża i wygładza ściany.
 
 ### Błona mięśniowa
 **Błona mięśniowa** (*tunica muscularis*) nadaje przełykowi napięcie i wykonuje jego ruchy. Ma dwie warstwy:
@@ -107,7 +107,7 @@ Rodzaj mięśniówki zmienia się z wysokością:
 
 | Odcinek przełyku | Mięśniówka |
 | górna ćwierć | wyłącznie poprzecznie prążkowana (jak w gardle) |
-| druga ćwierć – powyżej rozdwojenia tchawicy | prążkowana stopniowo zastępowana gładką; mięśniówka okrężna zmienia się wcześniej niż podłużna |
+| druga ćwierć – powyżej rozdwojenia tchawicy | prążkowana stopniowo zastępowana gładką; mięśniówka okrężna zmienia się zawsze wcześniej niż podłużna |
 | dolna połowa – od rozdwojenia tchawicy w dół | wyłącznie gładka |
 
 Dlatego w górnej części przełyku skurcze są szybkie, w dolnej powolne.
@@ -119,10 +119,10 @@ Od przełyku do większości narządów sąsiednich odchodzą delikatne pęczki 
 - ~ Najsłabsze miejsce mięśniówki leży w tylnej ścianie, tuż poniżej gardła; tutaj najczęściej powstają uchyłki przełyku (*diverticula oesophagi*).
 
 ### Czynność – trzecia faza łykania
-Mięśniówka przełyku wykonuje **trzecią, przełykową fazę łykania**. Dwie pierwsze fazy (akt policzkowo-gardłowy) przeprowadzają kęs, w każdym położeniu ciała, do drugiej ćwierci przełyku – do okolicy, gdzie zmienia się rodzaj mięśniówki. Dalszy transport zależy od postawy i od konsystencji pokarmu. W postawie pionowej płyny i miękkie kęsy spadają pod wpływem ciężaru od razu do dolnego zwężenia albo nawet do wpustu, bez udziału mięśni. Im bardziej ciało odchyla się od pionu (np. w pozycji na plecach), tym silniej pracują ruchy robaczkowe, które wzmagają się ku dołowi; kęsy twarde nawet w pozycji stojącej wymagają perystaltyki.
+Mięśniówka przełyku wykonuje **trzecią, przełykową fazę łykania**. Dwie pierwsze fazy (akt policzkowo-gardłowy) przeprowadzają kęsy i płyny, w każdym położeniu ciała, do drugiej ćwierci przełyku – do okolicy, gdzie zmienia się rodzaj mięśniówki. Dalszy transport zależy od postawy i od konsystencji pokarmu. W postawie pionowej płyny i miękkie kęsy spadają pod wpływem ciężaru od razu do dolnego zwężenia albo nawet do wpustu, bez udziału mięśni. Im bardziej ciało odchyla się od pionu (np. w pozycji na plecach), tym silniej pracują ruchy robaczkowe, które wzmagają się ku dołowi; kęsy twarde nawet w pozycji stojącej wymagają perystaltyki.
 
 ### Błona zewnętrzna
-**Błona zewnętrzna** (*tunica externa s. adventitia*) to luźna tkanka łączna otaczająca błonę mięśniową, która bez wyraźnej granicy łączy się z tkanką łączną sąsiednich narządów. W niektórych miejscach części piersiowej przełyk jest pokryty z prawej i lewej strony gładką, lśniącą blaszką **opłucnej**. Część brzuszna jest w większości pokryta **otrzewną**.
+**Błona zewnętrzna** (*tunica externa s. adventitia*) to luźna tkanka łączna otaczająca błonę mięśniową, która bez wyraźnej granicy łączy się z tkanką łączną sąsiednich narządów. W niektórych miejscach części piersiowej przełyk jest pokryty z prawej i lewej strony gładką, lśniącą blaszką surowiczą **opłucnej**. Część brzuszna jest w większości pokryta **otrzewną**.
 
 ## Sąsiedztwo (s. 165–166)
 | Część | Z przodu | Z tyłu i z boków |

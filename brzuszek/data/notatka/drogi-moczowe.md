@@ -307,7 +307,7 @@ Wolna, czyli pokryta otrzewną, jest tylko powierzchnia tylna (w pęcherzu pusty
 
 Każdą powierzchnię boczną krzyżuje więzadło pępkowe przyśrodkowe, a ponadto u mężczyzny nasieniowód, u kobiety więzadło obłe macicy.
 
-- ~ To sąsiedztwo tłumaczy, że pętle jelita cienkiego, odbytnica albo macica zrastają się czasem z tylną ścianą pęcherza, a jelito ślepe i okrężnica esowata mogą się z nim łączyć przetokami.
+- ~ Sąsiedztwo powierzchni tylnej tłumaczy, że pętle jelita cienkiego, u mężczyzny odbytnica, a u kobiety macica zrastają się czasem z tylną ścianą pęcherza, a jelito ślepe i okrężnica esowata mogą się z nim łączyć przetokami.
 
 ### Sąsiedztwo dna (s. 223–224)
 Dno pęcherza ograniczają z tyłu i z boków ujścia moczowodów, a z przodu, w zwężającej się szyjce, ujście wewnętrzne cewki moczowej; jest to zwykle najniższy punkt dna. U mężczyzny zalicza się do dna także pole między bańkami nasieniowodów, które stanowi przejście w ścianę tylną. Dokoła dna leży żylny splot pęcherzowy.
@@ -316,7 +316,7 @@ To, na czym dno spoczywa, jest u mężczyzny i u kobiety inne:
 
 | Część dna | U mężczyzny | U kobiety |
 | przednia, czyli szyjka pęcherza | podstawa **gruczołu krokowego**; łączą ją z nim cewka moczowa, która wstępuje w gruczoł, pasma mięśniowe pęcherza i tkanka łączna | **przepona moczowo-płciowa**, czyli mniejsza, przednia z dwóch mięśniowych płyt dna miednicy |
-| tylna | **pęcherzyki nasienne** i **bańki nasieniowodów**, a między bańkami, poniżej zagłębienia odbytniczo-pęcherzowego – **odbytnica** | przednia ściana **pochwy**; z nią i z szyjką macicy łączy ją luźna tkanka łączna, dlatego pęcherz daje się od pochwy oddzielić |
+| tylna | **pęcherzyki nasienne** i **bańki nasieniowodów**, a między bańkami, poniżej zagłębienia odbytniczo-pęcherzowego – przednia ściana **odbytnicy** | przednia ściana **pochwy**; z nią i z szyjką macicy łączy ją luźna tkanka łączna, dlatego pęcherz daje się od pochwy oddzielić |
 
 U mężczyzny między dnem pęcherza a odbytnicą leży łącznotkankowa **przestrzeń odbytniczo-pęcherzowa**. Zaczyna się pod otrzewną zagłębienia odbytniczo-pęcherzowego i ciągnie się ku tyłowi od gruczołu krokowego aż do okolicy krocza, można więc do niej wniknąć zarówno od góry, jak i od krocza. Szczególnie silnie rozwinięta tu tkanka łączna tworzy **przegrodę odbytniczo-pęcherzową** (*septum rectovesicale*; t. III, s. 290).
 
@@ -334,7 +334,7 @@ Aparat umocowujący utrzymuje **dno** pęcherza. Pęcherz może się bardzo siln
 **Więzadła.** Aparat umocowujący dno uzupełniają pasma łącznotkankowe, które dochodzą do pęcherza z przodu i z tyłu. Każde z nich jest wzmocnione mięśniówką gładką, noszącą osobną nazwę mięśnia:
 
 - do przodu u mężczyzny – **więzadła łonowo-sterczowe** (*ligamenta puboprostatica*), które biegną po obu stronach od tylnej ściany spojenia łonowego do pęcherza i gruczołu krokowego; wzmacnia je mięsień łonowo-sterczowy (*m. puboprostaticus*);
-- do przodu u kobiety – **więzadła łonowo-pęcherzowe** (*ligamenta pubovesicalia*), biegnące od spojenia do pęcherza i cewki moczowej; wzmacnia je mięsień łonowo-pęcherzowy (*m. pubovesicalis*);
+- do przodu u kobiety – **więzadła łonowo-pęcherzowe** (*ligamenta pubovesicalia*), biegnące tak samo z obu stron od tylnej ściany spojenia, ale do pęcherza i cewki moczowej; wzmacnia je mięsień łonowo-pęcherzowy (*m. pubovesicalis*);
 - ku tyłowi u mężczyzny – parzyste, nie zawsze bardzo silne **więzadło odbytniczo-pęcherzowe** (*ligamentum rectovesicale*), które leży na dnie zagłębienia odbytniczo-pęcherzowego; od dna pęcherza obejmuje łukiem odbytnicę z obu stron i dochodzi do kości krzyżowej; wzmacnia je mięsień odbytniczo-pęcherzowy (*m. rectovesicalis*);
 - ku tyłowi u kobiety – **więzadło pęcherzowo-maciczne** (*ligamentum vesicouterinum*), biegnące z obu stron od dna pęcherza do szyjki macicy; wzmacnia je mięsień pęcherzowo-maciczny (*m. vesicouterinus*).
 
@@ -349,7 +349,7 @@ Jak w innych narządach wydrążonych, ściana ma trzy zasadnicze warstwy. Od ze
 **Błona surowicza** (*tunica serosa*), czyli otrzewna, za pośrednictwem tkanki podsurowiczej powleka w pustym pęcherzu tylko powierzchnię górną, w wypełnionym – szczyt i ścianę tylną. Poza nią mięśniówkę otacza **błona zewnętrzna** (*tunica adventitia*), która ma postać łącznotkankowej powięzi. Brak jej w obrębie dna, gdzie pęcherz ściślej łączy się z podłożem.
 
 ### Błona mięśniowa (s. 225–226)
-Przebieg mięśniówki gładkiej (*tunica muscularis*) nie jest na ogół równomierny: układa się ona przeważnie w pęczki, które łączą się ze sobą siatkowato. Towarzyszą jej sieci włókien sprężystych, zwłaszcza na szczycie i w trójkącie pęcherzowym. Można w niej jednak odróżnić trzy warstwy, a w każdej przeważa jeden kierunek włókien. Od zewnątrz są to:
+Przebieg mięśniówki gładkiej (*tunica muscularis*) nie jest na ogół równomierny: układa się ona przeważnie w pęczki, które łączą się ze sobą siatkowato. Towarzyszą jej sieci włókien sprężystych, zwłaszcza na szczycie i w trójkącie pęcherzowym. Według dawnego podziału odróżnia się w niej jednak, podobnie jak w moczowodzie, trzy warstwy, a w każdej przeważa jeden kierunek włókien. Od zewnątrz są to:
 @fig pecherz-miesniowka | Mięśniówka pęcherza od przodu: trzy warstwy wypieracza, mięsień trójkąta (*m. trigonalis*) i dwa zwieracze; niżej zatrzymanie i oddanie moczu.
 
 - **zewnętrzna podłużna** – najwyraźniejsza na powierzchni przedniej i tylnej. Zaczyna się na szczycie, gdzie jej pęczki przedłużają się w więzadło pępkowe pośrodkowe. Zstępując ku dołowi, poszczególne pasma wnikają głębiej w ścianę i łączą się z okrężnymi; zanim to nastąpi, pasma powierzchowne przebiegają najdłuższą drogę, a najgłębsze najkrótszą;
@@ -392,17 +392,17 @@ Zwieracz gładki jest antagonistą wypieracza. Ma własne silne napięcie, któr
 
 **Przy oddawaniu moczu** mięśniówka kształtuje narząd: początkowo silniej zmniejsza się szerokość niż wysokość. W czynnym opróżnianiu dużą rolę odgrywa **tłocznia brzuszna**; wypieracz wspomagają więc mięśnie brzucha, tak jak zwieracz pęcherza wspomaga prążkowany zwieracz cewki. Gdy mięśnie brzucha nie działają, mocz nawet z pełnego pęcherza odpływa powoli. Po rozluźnieniu się zwieraczy do odpływu wystarcza zwykle ciężar moczu.
 
-- ~ **Napięcie i parcie.** Podczas snu napięcie ściany pęcherza opada, po przebudzeniu wzrasta; wpływają na nie czynniki psychiczne i przypuszczalnie hormony płciowe. W starości napięcie jest słabsze, chociaż oddawanie moczu nie sprawia trudności. Od czynników psychicznych zależy też samo uczucie parcia: podniecenie i bodźce dźwiękowe je nasilają, a odwrócenie uwagi usuwa.
+- ~ **Napięcie i parcie.** Podczas snu napięcie ściany pęcherza opada, po przebudzeniu wzrasta; wpływają na nie czynniki psychiczne i przypuszczalnie także hormony płciowe, bo w starości jest ono słabsze, chociaż oddawanie moczu nie sprawia trudności. Od czynników psychicznych zależy też samo uczucie parcia: podniecenie i bodźce dźwiękowe je nasilają, a odwrócenie uwagi usuwa.
 - ~ **Nerwy autonomiczne** sterują mięśniówką pęcherza i tworzą po obu jego stronach splot pęcherzowy. Włókna współczulne wychodzą z górnego odcinka rdzenia lędźwiowego (Th11–L3) i biegną przez splot podbrzuszny dolny; hamują wypieracz i pobudzają zwieracz gładki, a więc zatrzymują mocz. Przywspółczulne wychodzą z 2.–5. segmentu krzyżowego i biegną nerwami trzewnymi miednicznymi; działają przeciwnie: pobudzają wypieracz i rozluźniają zwieracz, czyli opróżniają pęcherz. Włókna czuciowe przewodzą ból i uczucie parcia.
 - ~ **Wola i ośrodki.** Zwieracz prążkowany zaopatruje nerw sromowy. Pracę mięśni prążkowanych reguluje kora mózgowa, dlatego oddawanie moczu (*mictio*) jest odruchem, ale zależy także od naszej woli. Ośrodki w rdzeniu kręgowym działają przeciwstawnie: krzyżowy pobudza opróżnianie pęcherza, a ten z górnej części rdzenia lędźwiowego je hamuje; po uszkodzeniu tej okolicy mocz odchodzi mimowolnie (*incontinentia urinae*). Hamująco działa też mózgowie: jego bodźce wzmagają napięcie zwieracza, a zmniejszają napięcie wypieracza.
-- ~ **Osłabienie mięśniówki.** Gdy słabnie ona miejscami, w ścianie mogą powstawać uchyłki, w których zalega mocz. Czasem pasma warstwy wewnętrznej nieprawidłowo przerastają i odznaczają się pod błoną śluzową jako beleczki, a powierzchnia wewnętrzna ma nieregularną rzeźbę; to **pęcherz beleczkowaty**. Raz znaleziono go już u 14-dniowego dziecka, u którego zagięta cewka powodowała zastój moczu. W porażeniu mięśniówki pęcherz może się wypełnić ogromnie, a tam, gdzie mięśniówki brakuje, uwypuklają się przepuklinowate uchyłki.
+- ~ **Osłabienie mięśniówki.** Gdy słabnie ona miejscami, w ścianie mogą powstawać uchyłki, w których zalega mocz. Czasem pasma warstwy wewnętrznej nieprawidłowo przerastają i silnie odznaczają się pod błoną śluzową jako beleczki, a powierzchnia wewnętrzna ma nieregularną rzeźbę; to **pęcherz beleczkowaty**. Raz znaleziono go już u 14-dniowego dziecka, u którego zagięta część sterczowa cewki powodowała zastój moczu. W porażeniu mięśniówki pęcherz może się wypełnić ogromnie, a tam, gdzie mięśniówki brakuje, uwypuklają się przepuklinowate uchyłki.
 
 ### Błona śluzowa (s. 228)
 Błonę śluzową (*tunica mucosa*) łączy z mięśniową luźno utkana **tkanka podśluzowa** (*tela submucosa*). Dzięki niej błona śluzowa łatwo się przesuwa i w pęcherzu skurczonym układa się w liczne, większe i mniejsze fałdy, przebiegające siatkowato, które w stanie rozkurczu się wygładzają.
 
 Inaczej jest tylko w trójkącie pęcherzowym. Tkanki podśluzowej tu brak, a błona śluzowa nie fałduje się i pozostaje gładka bez względu na stan skurczu. Jest też silnie złączona z mięśniową i z tego powodu dno pęcherza rozciąga się tak nieznacznie.
 
-Sama błona śluzowa jest dosyć gruba (około 0,1 mm), miękka i czerwonawa. Barwę tę nadaje jej silne unaczynienie: blaszka właściwa zawiera liczne delikatne naczynia i włośniczki, ściśle przylegające do nabłonka. W trójkącie błona śluzowa jest jaśniejsza. Pokrywa ją nabłonek przejściowy. Leżą w niej rozproszone grudki chłonne, natomiast gruczoły – drobne, cewkowe, śluzowe (*glandulae trigonales*) – występują tylko w trójkącie. Blaszki mięśniowej błona śluzowa nie ma.
+Sama błona śluzowa jest dosyć gruba (około 0,1 mm), miękka i czerwonawa. Barwę tę nadaje jej bardzo silne unaczynienie: luźna blaszka właściwa zawiera liczne delikatne naczynia i włośniczki, ściśle przylegające do nabłonka. W trójkącie błona śluzowa jest jaśniejsza. Pokrywa ją nabłonek przejściowy. Leżą w niej rozproszone grudki chłonne, natomiast gruczoły – drobne, cewkowe, śluzowe (*glandulae trigonales*) – występują tylko w trójkącie. Blaszki mięśniowej błona śluzowa nie ma.
 
 ### Trójkąt pęcherzowy (s. 225, 230)
 Na dnie pęcherza leży **trójkąt pęcherzowy** (*trigonum vesicae*) – gładkie, nieco wyniosłe i niefałdujące się pole między ujściami obu moczowodów a ujściem wewnętrznym cewki. Jest równoramienny, często równoboczny; **podstawa** zwraca się ku tyłowi, **wierzchołek** do przodu. W trzech ujściach błona śluzowa pęcherza przechodzi bezpośrednio w błonę śluzową moczowodów i cewki.
@@ -478,7 +478,7 @@ Cewkę dzieli się jeszcze na dwa inne sposoby, za każdym razem na dwie częśc
 - **według położenia wobec miednicy** (podział topograficzny). Granicą jest przepona moczowo-płciowa, którą cewka przebija. Część śródmiedniczna, wewnętrzna (*pars intrapelvina s. interna*), ma około 4 cm. Część zewnątrzmiedniczna, zewnętrzna (*pars extrapelvina s. externa*), ma około 14 cm i leży w kroczu i w zewnętrznych częściach płciowych;
 - **według ruchomości**. Granicą jest wierzchołek krzywizny przedłonowej. Część ustalona (*pars fixa*) jest bardzo mało ruchoma; należą do niej część sterczowa, błoniasta i początek gąbczastej. Część ruchoma (*pars mobilis*) leży dalej, w wiszącej części prącia, i porusza się razem z nim.
 
-Podział według ruchomości odpowiada podziałowi klinicystów na część tylną i przednią.
+Podział według ruchomości odpowiada podziałowi na część tylną i przednią, którego ze względów praktycznych używają klinicyści.
 
 ### Długość (s. 296)
 Długość męskiej cewki jest bardzo zmienna. U dorosłego wynosi około **15–20 cm** i zależy od stanu prącia, przez które cewka przebiega. U noworodka cewka mierzy 5–6 cm, a w okresie pokwitania szybko osiąga 12–14 cm.
@@ -489,7 +489,7 @@ Długość męskiej cewki jest bardzo zmienna. U dorosłego wynosi około **15�
 @fig cewka-meska | Cewka męska rozprostowana i rozcięta od przodu: trzy części, trzy zwężenia (1–3) i trzy rozszerzenia (a–c); najwęższa jest cieśń (*isthmus urethrae*).
 
 | Zwężenie | Co zwęża |
-| **ujście zewnętrzne** cewki; średnica 5 mm | pierścień włóknisto-sprężysty |
+| **ujście zewnętrzne** cewki; średnica 5 mm | pierścień włóknisto-sprężysty, który nie pozwala światłu silniej się poszerzyć |
 | **cieśń cewki** (*isthmus urethrae*) – odcinek przebijający przeponę moczowo-płciową | prążkowany zwieracz zewnętrzny |
 | **ujście wewnętrzne** cewki – wyjście z pęcherza | gładki zwieracz wewnętrzny |
 
@@ -538,7 +538,7 @@ Wzgórek, a właściwie ujścia przewodów wytryskowych, dzielą część stercz
 
 Mocz może odpłynąć tylko wtedy, gdy oba zwieracze, gładki i prążkowany, są rozluźnione. W czasie wytrysku natomiast zwieracz gładki musi być napięty, żeby nasienie nie mogło cofnąć się do pęcherza.
 
-- ~ Gruczoł krokowy wraz ze swą mięśniówką całkowicie obejmuje część sterczową cewki, więc już silny skurcz tej mięśniówki zwęża jej światło, a tym bardziej przerost gruczołu.
+- ~ Gruczoł krokowy, razem ze swą mięśniówką, otacza część sterczową cewki prawie całkowicie, więc już silny skurcz tej mięśniówki zwęża światło cewki, a tym bardziej przerost gruczołu.
 
 ### Część błoniasta (s. 298)
 Część błoniasta (*pars membranacea*) jest najkrótsza (około 2–3 cm) i składa się z dwóch odcinków: jeden leży w przeponie moczowo-płciowej, drugi pod nią.
@@ -570,7 +570,7 @@ Błona śluzowa układa się w podłużne **fałdy**; ich grubość i wysokość
 
 Między fałdami leżą dość liczne, drobne zagłębienia – **zatoki cewki moczowej** (*lacunae urethrales*). Wnikają one skośnie w błonę śluzową, a otwierają się w kierunku ujścia zewnętrznego cewki; większe widać gołym okiem jako drobne punkciki.
 
-Śluzowe **gruczoły cewki moczowej** (*glandulae urethrales*), liczne i niewielkie, leżą w części gąbczastej. Drobne mieszczą się w samym nabłonku, większe pod nim; część uchodzi do zatok cewki. Szczególnie duże gruczoły leżą w pobliżu ujścia zewnętrznego; czasem uchodzą one do ślepo zakończonych **przewodzików przycewkowych** (*ductuli paraurethrales*). Nieco inne gruczoły uchodzą do zatok między fałdami części błoniastej. Wydzielina gruczołów cewki chroni jej błonę śluzową przed macerującym działaniem moczu.
+Śluzowe **gruczoły cewki moczowej** (*glandulae urethrales*), liczne i niewielkie, leżą w części gąbczastej. Drobne mieszczą się w samym nabłonku, większe pod nim; część uchodzi do zatok cewki. Szczególnie duże gruczoły leżą w pobliżu ujścia zewnętrznego; czasem uchodzą one do ślepo zakończonych **przewodzików przycewkowych** (*ductuli paraurethrales*). Nieco inne gruczoły, także położone w nabłonku i pod nim, uchodzą do zatok między fałdami części błoniastej. Wydzielina gruczołów cewki chroni jej błonę śluzową przed macerującym działaniem moczu.
 
 Blaszka właściwa błony śluzowej zawiera dużo włókien sprężystych i na całej długości cewki otacza ją cewkowaty **splot żylny**. Jego wypełnienie nie zależy od wypełnienia ciała gąbczastego: splot jest stale pełen krwi i opróżnia się tylko wtedy, gdy przez cewkę przepływa mocz, żeby dać mu wolną drogę. Tkanki podśluzowej w cewce męskiej nie ma, bo nigdzie nie występuje tu blaszka mięśniowa błony śluzowej.
 
@@ -616,13 +616,13 @@ Każda część ma inne sąsiedztwo:
 **Ujście zewnętrzne cewki moczowej** (*ostium urethrae externum*) leży w przedsionku pochwy na niewielkiej **brodawce cewkowej** (*papilla urethralis*), około **2,5 cm ku tyłowi od łechtaczki** i do przodu od ujścia pochwy. Jest to nieregularna, okrągława lub podłużna szczelina, ograniczona z boków ścianami brodawki.
 
 ### Ściana i zwieracze (s. 380–381)
-Ściana składa się tylko z dwóch warstw: błony mięśniowej i śluzowej. Włóknista błona zewnętrzna jako osobna warstwa tu nie występuje; ku tyłowi tkanka łączna przechodzi bez widocznej granicy w przegrodę cewkowo-pochwową, która spaja cewkę z pochwą.
+Ściana składa się tylko z dwóch warstw: błony mięśniowej i śluzowej. Włóknista błona zewnętrzna jako osobna warstwa tu nie występuje; ku tyłowi tkanka łączna przechodzi bez widocznej granicy w przegrodę cewkowo-pochwową, która spaja cewkę z przednią ścianą pochwy.
 
 **Błona mięśniowa** ma warstwę wewnętrzną podłużną i zewnętrzną okrężną. Warstwa okrężna grubieje w kierunku pęcherza i w obrębie pierścienia cewki moczowej tworzy gładki **zwieracz pęcherza** (*m. sphincter vesicae*). Jego pasma mają, jak u mężczyzny, kształt pętli i łączą się z mięśniem trójkąta pęcherzowego.
 
 Z zewnątrz gładką mięśniówkę okrężną obejmują, prawie aż do pęcherza, pasma prążkowanego **zwieracza cewki moczowej** (*m. sphincter urethrae*). Bliżej pęcherza otaczają one samą cewkę. Ku przeponie moczowo-płciowej i w jej obrębie obejmują wspólnie cewkę i pochwę; tę część mięśnia nazywa się **zwieraczem moczowo-płciowym** (*m. sphincter urogenitalis*), a w opisie dna miednicy – zwieraczem cewkowo-pochwowym (*m. sphincter urethrovaginalis*).
 
-Trzech cieśni, takich jak w cewce męskiej, Bochenek u kobiety nie wylicza. Podaje tylko, że skurcz mięśniówki okrężnej może zamknąć światło cewki na całej jej długości, a zamknięcie jest szczególnie mocne w dwóch miejscach: **przy ujściu wewnętrznym** i **przy ujściu zewnętrznym**. Przy oddawaniu moczu oba zwieracze, gładki i prążkowany, odruchowo się rozluźniają.
+Trzech cieśni, takich jak w cewce męskiej, Bochenek u kobiety nie wylicza. Podaje tylko, że skurcz mięśniówki okrężnej może całkowicie zamknąć światło cewki na całej jej długości, a zamknięcie jest szczególnie mocne w dwóch miejscach: **przy ujściu wewnętrznym** i **przy ujściu zewnętrznym**. Przy oddawaniu moczu oba zwieracze, gładki i prążkowany, odruchowo się rozluźniają.
 
 ### Błona śluzowa i gruczoły (s. 381)
 Gruba **błona śluzowa**, barwy bladoróżowej, przylega do błony mięśniowej za pośrednictwem tkanki podśluzowej. Układa się w podłużne fałdy, mniej liczne i mniej rozgałęzione niż u mężczyzny. Na tylnej ścianie wyróżnia się wśród nich szczególnie silny **grzebień cewki moczowej** (*crista urethralis*), który wpukla się do światła. Biegnie w przedłużeniu języczka albo – gdy języczka brak – trójkąta pęcherzowego i ciągnie się aż do ujścia zewnętrznego.
@@ -632,7 +632,7 @@ Blaszka właściwa i tkanka podśluzowa zawierają obfite sieci sprężyste i **
 Gruczoły są dwojakie:
 
 - drobne, śluzowe **gruczoły cewki moczowej** (*glandulae urethrales*) występują tak jak u mężczyzny i uchodzą do zatok (*lacunae urethrales*);
-- małe, śluzowe **gruczoły przycewkowe** (*glandulae paraurethrales*) odpowiadają gruczołom sterczu u mężczyzny. Ich przewody wyprowadzające, **przewody przycewkowe** (*ductus paraurethrales*), biegną w zmiennej liczbie w części podprzeponowej cewki; mają 1–2 cm długości i mogą sięgać aż do dna miednicy. Uchodzą do przedsionka pochwy na brodawce cewkowej lub w jej otoczeniu, a ich ujścia widać czasem jako drobne punkty.
+- małe, śluzowe **gruczoły przycewkowe** (*glandulae paraurethrales*) odpowiadają gruczołom sterczu u mężczyzny. Ich przewody wyprowadzające, **przewody przycewkowe** (*ductus paraurethrales*), biegną w zmiennej liczbie w części podprzeponowej cewki; są różnej długości (1–2 cm) i mogą sięgać aż do dna miednicy. Uchodzą do przedsionka pochwy na brodawce cewkowej lub w jej otoczeniu, a ich ujścia widać czasem jako drobne punkty.
 
 - ~ U starszych kobiet w gruczołach przycewkowych mogą powstawać twory podobne do ciałek sterczowych. Przewody przycewkowe są też kryjówką drobnoustrojów w stanach zapalnych narządów płciowych.
 

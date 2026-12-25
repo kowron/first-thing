@@ -28,6 +28,8 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 - Pomijamy: streszczenia, unerwienie, chłonkę, zmienności, wady, choroby, praktykę lekarską, rozwój, cytologię i histologię. Reszty nie skracać „bo zwięźlej”: po odjęciu tych rzeczy długość ma wyjść podobna. Na siłę nie wydłużać.
 - **Wyjątek:** jeśli o temat pyta baza pytań, opisujemy go w pełni i szerzej niż odpowiedź w bazie, nawet gdy to rozwój, komórki, czynność, choroba, nerwy albo praktyka (np. zstępowanie jąder, nefron, cewnikowanie, uchyłek Meckela, łykanie).
 - Sposób pracy: rejestr zdań książki (co potrzebne, co nie), potem scalony tekst, potem osobna kontrola każdego zdania.
+- Stan 25.12.2026: pokryte jest każde zdanie anatomiczne z t. III (s. 10–347 bez 232–233) i t. IV (s. 163–427). Rejestr zdań jest poza repozytorium.
+- Kontrola, która naprawdę wyłapuje błędy: werdykt przy KAŻDYM zdaniu z numerem zdania książki, w obie strony (nasz tekst → książka i książka → nasz tekst), przez kogoś, kto nie pisał. Zwykłe „przeczytaj i sprawdź” przepuszcza dopisane „tylko”, fałszywe „bo” i zgubione „przeważnie”.
 - Pokarmowy: studenci mają przypięte notatki, więc akapity zostają, a braki dochodzą obok; każda notatka ma trafić na właściwe miejsce. Moczowo-płciowy można przepisywać swobodniej.
 - Nowe ryciny tylko za zgodą użytkownika, z uzasadnieniem, dopiero po przepisaniu rozdziałów.
 
@@ -105,7 +107,7 @@ Z działów korzystają już inni, więc nowy wygląd ma się pojawić dopiero r
 - **Wybór użytkownika (22.12.2026): wystrój B „Wycinanka ludowa”.** Dokańczanie i łączenie: `wystroj/BF` (teraz `brzuszek/wystroj/BF`; dodatki N, L, W, M).
 - Prywatny podgląd czterech wersji wystroju (A, B, C, D) i strony świątecznej: https://claude.ai/artifact/NdqUw9qFsfGtDiwNEBEamo (osobna strona, tylko dla użytkownika; nie udostępniać).
 - Podglądy nowego wyglądu pokazywać tylko użytkownikowi, prywatnie; do publicznego Ciałka nie trafiają przed serią 2.
-- `brzuszek/data` w repozytorium = ostatnia opublikowana wersja. Przy każdej publikacji zrobić mapę przeniesienia dopisków: `tools/dopiski_mapa.py brzuszek/data/notatka NOWE_NOTATKI nowa_mapa.json brzuszek/data/dopiski_mapa.json`.
+- `brzuszek/data` w repozytorium = ostatnia opublikowana wersja. Przy każdej publikacji zrobić mapę przeniesienia dopisków: `tools/dopiski_mapa.py brzuszek/data/notatka NOWE_NOTATKI nowa_mapa.json brzuszek/data/dopiski_mapa.json`. Zaraz potem `tools/dopiski_uzup.py nowa_mapa.json STARE NOWE` (żaden stary akapit nie zostaje bez miejsca).
 
 ## Saszetki łacińskie (zasada użytkownika, 21.12.2026)
 

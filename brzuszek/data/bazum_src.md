@@ -3579,7 +3579,7 @@ read: 297, 301–302 | Wzgórek nasienny, gruczoł krokowy
 2. **Wydzielina** – płynna, żółtawa; stale wypełnia pęcherzyk; rozcieńcza nasienie, pobudza ruchy plemników i zawiera fruktozę, którą one zużywają
 3. **Nie jest zbiornikiem nasienia** – choć plemniki mogą się do niego przedostawać
 ## Kształt i budowa | s. 264
-1. **Z zewnątrz** – gruszkowaty, podługowaty, spłaszczony od przodu ku tyłowi, guzkowaty; 4–5 cm długości, 1,5–2,5 cm szerokości, do 1,5 cm grubości
+1. **Z zewnątrz** – gruszkowato-podługowaty, spłaszczony od przodu ku tyłowi, guzkowaty; 4–5 cm długości, 1,5–2,5 cm szerokości, do 1,5 cm grubości
 2. **Końce** – górny szerszy i przytępiony; dolny węższy, zwrócony ku podstawie gruczołu krokowego
 3. **Długa oś** – skośna: od góry, boku i tyłu ku dołowi, przyśrodkowo i do przodu
 4. **W istocie** – jedna zygzakowato zwinięta cewa z bocznymi uchyłkami, objęta łącznotkankową torebką; rozwinięta ma ok. 15 cm; jeden jej koniec jest ślepy

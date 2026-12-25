@@ -15,7 +15,7 @@ U mężczyzny otrzewna jest workiem szczelnie zamkniętym. U kobiety jama otrzew
 
 Jama brzuszna i jama otrzewnej nie są tym samym. Jelita, wątroba i śledziona, powleczone otrzewną trzewną, leżą wewnątrz przestrzeni objętej otrzewną ścienną. Nerki czy aorta leżą w jamie brzusznej, ale poza tą przestrzenią – zaotrzewnowo.
 
-Narządy przewodu pokarmowego zawiązują się w jamie brzusznej symetrycznie, w płaszczyźnie pośrodkowej; symetrię tracą dopiero w rozwoju, jak wątroba, żołądek i jelita. Dzieje się tak, bo narządy i ich części rosną w różnym tempie i przemieszczają się względem siebie. Człowiek ma więc swoiste położenie trzew brzusznych, a także narządów klatki piersiowej; ukształtowało się ono i w rozwoju gatunku, i w rozwoju osobniczym. U poszczególnych osób jest jednak bardzo zmienne; odchylenia od normy nie są rzadkie (jak do niego dochodzi – niżej, w części o rozwoju krezek).
+Narządy przewodu pokarmowego zawiązują się w jamie brzusznej symetrycznie, w płaszczyźnie pośrodkowej; symetrię tracą dopiero w rozwoju, jak wątroba, żołądek i jelita. Dzieje się tak, bo narządy i ich części rosną w różnym tempie i przemieszczają się względem siebie. Człowiek ma więc swoiste położenie trzew brzusznych, a także narządów klatki piersiowej; ukształtowało się ono i w rozwoju gatunku, i w rozwoju osobniczym. U poszczególnych osób jest jednak bardzo zmienne; odchylenia od normy nie są rzadkie (skąd ta zmienność – niżej, w części o rozwoju krezek).
 
 
 ## Krezki i więzadła (s. 169–170)
@@ -152,7 +152,7 @@ Początkowo jelito jest prostą cewą, która biegnie w płaszczyźnie pośrodko
 
 W 6. tygodniu cewa nadal biegnie pośrodkowo, ale można już rozpoznać jej odcinki:
 
-- **żołądek** – wrzecionowate rozszerzenie poniżej przepony, tuż za częścią brzuszną przełyku; dno i odźwiernik są już zaznaczone, ale krzywizna mniejsza zwrócona jest jeszcze do przodu, a większa ku tyłowi;
+- **żołądek** – wrzecionowate rozszerzenie poniżej przepony, tuż po części brzusznej przełyku; dno i odźwiernik są już zaznaczone, ale krzywizna mniejsza zwrócona jest jeszcze do przodu, a większa ku tyłowi;
 - **pętla dwunastnicy** – mała, ustawiona strzałkowo, wypukłością zwrócona do przodu; uchodzą do niej przewód żółciowy wspólny (od przodu) i przewód trzustkowy; kończy się ostrym zgięciem dwunastniczo-jelitowym;
 - **pętla pępkowa** – wielka, również pośrodkowa, zwrócona wypukłością ku pępkowi i zawieszona na długiej krezce grzbietowej; z jej wierzchołka biegnie przez pępek do pęcherzyka żółtkowego cienki **przewód pępkowo-jelitowy** (*ductus omphaloentericus*);
 - **odcinek końcowy** – zaczyna się za „pierwotnym” lewym zgięciem okrężnicy, w którym kończy się pętla pępkowa.
@@ -163,7 +163,7 @@ Pętla pępkowa ma dwa ramiona, prawie równoległe. **Ramię górne**, czyli zs
 | żołądek i pętla dwunastnicy | żołądek i dwunastnica | pień trzewny (w t. III: tętnica trzewna) |
 | pętla pępkowa: od zgięcia dwunastniczo-jelitowego do zawiązka jelita ślepego | jelito czcze i kręte | krezkowa górna, w osi krezki |
 | pętla pępkowa: reszta ramienia dolnego | jelito ślepe, okrężnica wstępująca i 2/3 okrężnicy poprzecznej | krezkowa górna |
-| odcinek końcowy | końcowa 1/3 okrężnicy poprzecznej, okrężnica zstępująca i esowata, odbytnica (z najniższej, mniejszej części odcinka, czyli ze steku) | krezkowa dolna |
+| odcinek końcowy | końcowa 1/3 okrężnicy poprzecznej, okrężnica zstępująca i esowata, odbytnica (z tylnej części steku, który powstaje z mniejszej, dolnej części odcinka) | krezkowa dolna |
 
 Z licznych początkowo tętnic cewy jelitowej zostają tylko te trzy, nieparzyste. Odchodzą od aorty, biegną w krezce grzbietowej i są tak położone, że nie przeszkadzają w obrotach jelit. Końcowy odcinek okrężnicy poprzecznej ma wspólne unaczynienie i unerwienie z okrężnicą zstępującą, bo oba pochodzą z odcinka końcowego jelita, a nie z pętli pępkowej.
 
@@ -242,7 +242,7 @@ W sieci mniejszej odróżnia się dwa więzadła. Podział według budowy tkanko
 @fig otrzewna-strzalkowy | Otrzewna na przekroju strzałkowym ciała kobiety, widok od lewej: ścienna, trzewna, sieci, krezki i torba sieciowa (*bursa omentalis*) za żołądkiem.
 
 ### Jak powstaje torba sieciowa
-Pierwszy zawiązek torby pojawia się, zanim żołądek zmieni położenie i zanim powstanie przepona, u zarodka długości 3 mm; jama opłucnej i jama otrzewnej są wtedy jeszcze jedną wspólną jamą. Po obu stronach krezki grzbietowej żołądka, na tylnej ścianie tułowia, wyrasta strzałkowo ustawiony fałd. Lewy zanika bardzo wcześnie, bo żołądek się przemieszcza. Prawy zostaje; nazywa się krezką boczną albo **krezką żyły głównej dolnej**, bo żyła ta biegnie wzdłuż jego brzegu grzbietowego. Między tym fałdem a przełykiem i żołądkiem leży podłużna bruzda, którą rozwijająca się przepona dzieli na część górną i dolną. Część górna, torebka podsercowa (*bursa infracardiaca*), u człowieka zwykle zanika (u zwierząt, które mają podsercowy płat płuca, pozostaje na całe życie jako „trzecia jama opłucnowa”). Część dolna ma kształt rynienki zamkniętej od góry przeponą; jest to **zachyłek wątrobno-jelitowy** (*recessus hepatoentericus*), z którego powstanie zachyłek sieciowy górny.
+Pierwszy zawiązek torby pojawia się, zanim żołądek zmieni położenie i zanim powstanie przepona, u zarodka długości 3 mm; jama opłucnej i jama otrzewnej są wtedy jeszcze jedną wspólną jamą. Po obu stronach krezki grzbietowej żołądka, na tylnej ścianie tułowia, wyrasta strzałkowo ustawiony fałd. Lewy zanika bardzo wcześnie, bo żołądek się przemieszcza. Prawy zostaje; nazywa się krezką boczną albo **krezką żyły głównej dolnej**, bo żyła ta biegnie wzdłuż jego brzegu grzbietowego. Między tym fałdem a przełykiem i żołądkiem leży podłużna bruzda, którą rozwijająca się przepona dzieli na część górną i dolną. Część górna, torebka podsercowa (*bursa infracardiaca*), u człowieka zwykle zanika. Część dolna ma kształt rynienki zamkniętej od góry przeponą; jest to **zachyłek wątrobno-jelitowy** (*recessus hepatoentericus*), z którego powstanie zachyłek sieciowy górny.
 
 Dalej torba rozwija się już razem z przemieszczaniem się żołądka i powiększa się o kolejne części:
 
@@ -288,7 +288,7 @@ Ku dołowi, poniżej krzywizny większej, torba przechodzi w **zachyłek sieciow
 
 Wzdłuż krzywizny większej żołądka sieć większa sięga na lewo aż do przyczepu więzadła żołądkowo-śledzionowego. Ku dołowi może zstępować nawet do miednicy małej; często stanowi też zawartość przepukliny pachwinowej. Nie zawsze jednak pokrywa jelita. Czasami na znacznej przestrzeni zostawia pętle odsłonięte; szczególnie często zbiega się w okolicy śledziony. Gdy okrężnica poprzeczna uwypukla się ku dołowi, sieć czasami nie schodzi poniżej niej. Jej fałdy bywają zrośnięte ze sobą. Jeżeli pozostały wolne, u ludzi młodych sieć daje się rozciągnąć aż do spojenia łonowego; u starszych jest mniej rozciągliwa.
 
-Pierwotnie sieć większa składa się z czterech blaszek surowiczych: dwie przednie tworzą jej ścianę przednią, dwie tylne – ścianę tylną. Jest ich cztery, bo sieć jest wypukleniem krezki, a krezka sama ma dwie blaszki. Blaszki przednie przechodzą wzdłuż krzywizny większej w błonę surowiczą przedniej i tylnej ściany żołądka. Blaszki tylne wracają ku górze i przylegają do okrężnicy poprzecznej na jej powierzchni przedniej i górnym obwodzie (do taśmy sieciowej) i do górnej blaszki jej krezki, z którymi się zlepiają. Dlatego nasada tylnej ściany sieci odpowiada u dorosłego nasadzie krezki okrężnicy poprzecznej, a górny obwód okrężnicy poprzecznej i górna powierzchnia jej krezki tworzą dolną część tylnej ściany torby sieciowej.
+Pierwotnie sieć większa składa się z czterech blaszek surowiczych: dwie przednie tworzą jej ścianę przednią, dwie tylne – ścianę tylną. Jest ich cztery, bo sieć jest wypukleniem krezki, a krezka sama ma dwie blaszki. Blaszki przednie przechodzą wzdłuż krzywizny większej w błonę surowiczą przedniej i tylnej ściany żołądka. Blaszki tylne wracają ku górze i przylegają do okrężnicy poprzecznej, do jej powierzchni przedniej i do górnego obwodu z taśmą sieciową, a wyżej do górnej blaszki jej krezki, i zlepiają się z nimi. Dlatego nasada tylnej ściany sieci odpowiada u dorosłego nasadzie krezki okrężnicy poprzecznej, a górny obwód okrężnicy poprzecznej i górna powierzchnia jej krezki tworzą dolną część tylnej ściany torby sieciowej.
 
 Zachyłek sieciowy dolny sięga początkowo do samego dna sieci większej. Po urodzeniu zwykle zarasta od dołu aż do okrężnicy poprzecznej, bo zrastają się ze sobą obie wewnętrzne blaszki sieci – z czterech blaszek powstaje jedna płyta, ustawiona poprzecznie. Ściana przednia sieci zrasta się więc z tylną, a tylna z okrężnicą poprzeczną. W ten sposób górna część sieci większej szeroko i mocno łączy krzywiznę większą żołądka z okrężnicą poprzeczną jako **więzadło żołądkowo-okrężnicze** (*lig. gastrocolicum*).
 
@@ -382,7 +382,7 @@ Pod otrzewną leży **tkanka podsurowicza** (*tela subserosa*), często bogata w
 
 Tkanka podsurowicza nie wszędzie wygląda tak samo: w jednych miejscach jest zbita, w innych wiotka, a pod otrzewną wielu trzew bardzo słabo rozwinięta. Warstwa tkanki łącznej leży także między blaszkami krezki; w niej biegną naczynia i nerwy.
 
-**Otrzewna ścienna** ma grubość około 100–130 µm. Otrzewna trzewna ma na ogół podobną budowę, ale jest mniej więcej o połowę cieńsza, a jej tkanka podsurowicza na ogół znacznie słabiej rozwinięta. Otrzewną ścienną zaopatrują gałęzie tętnic ścian brzucha i miednicy, trzewną – tętnice narządu, który pokrywa.
+**Otrzewna ścienna** ma grubość około 100–130 µm. Otrzewna trzewna ma na ogół podobną budowę, ale jest mniej więcej o połowę cieńsza, a jej tkanka podsurowicza jest zwykle znacznie słabiej rozwinięta. Otrzewną ścienną zaopatrują gałęzie tętnic ścian brzucha i miednicy, trzewną – tętnice narządu, który pokrywa.
 
 **Naczynia.** Tętnice tworzą w tkance podsurowiczej **sieć podsurowiczą**, widoczną gołym okiem. Odchodzą od niej drobne naczynka do błony surowiczej, gdzie powstaje druga, drobna, właściwa sieć tętnicza. Żyły zstępują z błony surowiczej do tkanki podsurowiczej, łączą się i uchodzą do większych pni żylnych tej warstwy. Naczynia chłonne są w obu warstwach.
 
@@ -397,7 +397,7 @@ Otrzewna ścienna jest wrażliwa: bodźce mechaniczne, np. dotyk, wywołują w n
 Samo przecinanie wątroby, żołądka czy jelit bólu więc nie wywołuje. Odczuwa się natomiast pewne zmiany w ścianie jelita, np. wrzody albo zmiany w zatruciu ołowiem.
 
 - ~ Nabłonek chroni przed zrostami. Jeżeli zostanie uszkodzony na dwóch stykających się powierzchniach, mogą się one ze sobą zrosnąć; ruchy jelit napinają wtedy zrosty i wywołują silny ból. Dlatego po operacjach brzusznych starannie zeszywa się otrzewną. Zrosty mogą jednak też ograniczać ognisko zapalenia.
-- ~ Jak ważna jest szczelina jamy otrzewnej, widać wyraźnie dopiero wtedy, gdy zrosty częściowo ją zniosą: bóle bywają tak silne, że zrosty trzeba usunąć operacyjnie. Zrosty powstają nie tylko po urazie (uderzeniu, rozcięciu, przebiciu), ale i po uszkodzeniu chemicznym, np. przez jad bakteryjny. Zrosty usunięte operacyjnie tworzą się na nowo, jeżeli rany nie uda się przykryć otrzewną.
+- ~ Jak ważna jest szczelina jamy otrzewnej, widać najwyraźniej, gdy zrosty częściowo ją zniosą: bóle bywają tak silne, że zrosty trzeba usunąć operacyjnie. Zrosty powstają nie tylko po urazie (uderzeniu, rozcięciu, przebiciu), ale i po uszkodzeniu chemicznym, np. przez jad bakteryjny. Zrosty usunięte operacyjnie tworzą się na nowo, jeżeli rany nie uda się przykryć otrzewną.
 - ~ Zapalenie otrzewnej (*peritonitis*) jest groźne: w wielkiej jamie szerzy się znacznie łatwiej niż gdzie indziej, a rozległa, wchłaniająca powierzchnia sprzyja zatruciu ustroju.
 - ~ Zarazki dostają się do jamy otrzewnej trzema drogami: z zewnątrz przez rany, od wewnątrz z chorych narządów jamy brzusznej i naczyniami limfatycznymi.
 - ~ Otrzewna broni się dwustopniowo. Najpierw nabłonek, szczególnie nabłonek sieci większej z jej plamami mlecznymi, bardzo szybko wchłania ciała obce. Gdy zostanie uszkodzony, powierzchnie otrzewnej zlepiają się i odgraniczają ognisko.

@@ -63,7 +63,7 @@ W budowie dna miednicy bierze udział **osiem mięśni**: pięć mięśni obu pr
 
 W kroczu jest też mięśniówka gładka. Pochodzi ze ścian odbytnicy i cewki moczowej i często ściśle przeplata się z włóknami prążkowanymi.
 
-- ~ Mięśnie dna miednicy wywodzą się w rozwoju rodowym z dwóch źródeł. Oba mięśnie przepony miednicznej powstały z mięśnia, który obniżał ogon (*m. depressor caudae*). Mięsień guziczny zachował jego dawne położenie. Dźwigacz odbytu po zaniku ogona zyskał nowy przyczep, do kanału odbytowego, a o dawnym świadczą włókna idące do kości guzicznej.
+- ~ Mięśnie dna miednicy wywodzą się w rozwoju rodowym z dwóch źródeł. Oba mięśnie przepony miednicznej powstały z mięśnia, który obniżał ogon (*m. depressor caudae*). Mięsień guziczny zachował jego dawne położenie. Dźwigacz odbytu zaczyna się tak jak mięsień pierwotny, na kości łonowej i kulszowej, i tak jak on biegł do ogona; po zaniku ogona zyskał jednak nowy przyczep, do kanału odbytowego. O dawnym przyczepie świadczą jeszcze włókna idące do kości guzicznej.
 - ~ Wszystkie inne mięśnie krocza dał prążkowany zwieracz steku (*m. sphincter cloacae*). Rozszczepił się on razem ze stekiem i otoczył każde ujście osobno: jako zwieracz zewnętrzny odbytu oraz jako zwieracz zatoki moczowo-płciowej (*m. sphincter sinus urogenitalis*). Ten drugi dał początek obu mięśniom poprzecznym krocza, zwieraczowi cewki moczowej oraz mięśniom opuszkowo-gąbczastemu i kulszowo-jamistemu.
 
 ## Przepona miedniczna (s. 372, 396–403)
@@ -113,7 +113,7 @@ Dźwigacz odbytu dzieli się na dwie wyraźne części: przednią, czyli mięsie
 - **mięsień łonowo-odbytniczy** (*m. puborectalis*) – przedni, przyśrodkowy. Biegnie ku tyłowi i do dołu, w kierunku odbytu. Tworzy ramiona dźwigacza, które ograniczają wrota, a dalej ku tyłowi lejkowato obejmuje kanał odbytowy; od niego pochodzą opisane wyżej włókna za-, przed- i przyodbytnicze;
 - **mięsień łonowo-guziczny właściwy** (*m. pubococcygeus proprius*) – pozostały, bardziej boczny. Biegnie ku tyłowi i przyśrodkowo powyżej mięśnia biodrowo-guzicznego. Kończy się na więzadle odbytowo-guzicznym, gdzie styka się z włóknami mięśnia drugiej strony, i na kości guzicznej, razem z gładkim mięśniem odbytniczo-guzicznym.
 
-**Mięsień biodrowo-guziczny** (*m. iliococcygeus*) jest częścią tylną. Zaczyna się na tylnym odcinku łuku ścięgnistego, od kanału zasłonowego ku tyłowi. Jego włókna biegną zbieżnie przyśrodkowo i kończą się na brzegu kości guzicznej i na więzadle odbytowo-guzicznym. Zwykle jest cienką warstwą o słabo rozwiniętych włóknach, często poprzedzielanych pasmami tkanki łącznej. Od góry, od strony jamy miednicy, częściowo przykrywa go tylny odcinek mięśnia łonowo-guzicznego.
+**Mięsień biodrowo-guziczny** (*m. iliococcygeus*) jest częścią tylną. Zaczyna się w przedłużeniu mięśnia łonowo-guzicznego, na pozostałej, tylnej części przyczepu, a więc na tylnym odcinku łuku ścięgnistego, od kanału zasłonowego ku tyłowi. Jego włókna biegną zbieżnie przyśrodkowo i kończą się na brzegu kości guzicznej i na więzadle odbytowo-guzicznym. Zwykle jest cienką warstwą o słabo rozwiniętych włóknach, często poprzedzielanych pasmami tkanki łącznej. Od góry, od strony jamy miednicy, częściowo przykrywa go tylny odcinek mięśnia łonowo-guzicznego.
 
 - ~ Niektórzy autorzy (Cunningham, Grey) wyróżniają jeszcze trzeci odcinek mięśnia łonowo-guzicznego: **dźwigacz sterczu** (*m. levator prostatae*), a u kobiety **dźwigacz pochwy** (*m. levator vaginae*), uwzględniony w mianownictwie paryskim. Mają go tworzyć włókna położone najbardziej z przodu i przyśrodkowo, które od przodu ku tyłowi okrążają wierzchołek sterczu albo pochwę i dochodzą do środka ścięgnistego krocza. Większość autorów nie traktuje go jako odrębnego odcinka.
 
@@ -242,7 +242,7 @@ Z obu stron włókna biegną łukowato do przodu i ku górze. Układają się w 
 
 Opuszka prącia swoim tylnym, tępym końcem łączy się z dolną powierzchnią przepony moczowo-płciowej. Umocowanie to jest bardzo ścisłe, bo oprócz tkanki łącznej tworzą je włókna tylnej części mięśnia, które wstępują do powięzi przepony.
 
-Jest to **mięsień wzwodu i wytrysku**. Jego warstwa głęboka, kurcząc się, wydala nasienie z cewki (*m. ejaculator seminis*); według niektórych autorów dzieje się tak dopiero pod koniec wytrysku i mięsień usuwa tylko ostatnie krople treści. W czasie wzwodu cały mięsień zwiera tylne części prącia, przez co krew szybko i silnie wypełnia zwłaszcza przedni odcinek prącia i żołądź; części te sztywnieją i powiększają się.
+Jest to **mięsień wzwodu i wytrysku**. Jego warstwa głęboka, kurcząc się w czasie rozkoszy płciowej, wydala nasienie z cewki (*m. ejaculator seminis*); według niektórych autorów dzieje się tak dopiero pod koniec wytrysku i mięsień usuwa tylko ostatnie krople treści. W czasie wzwodu cały mięsień zwiera tylne części prącia, przez co krew szybko i silnie wypełnia zwłaszcza przedni odcinek prącia i żołądź; części te sztywnieją i powiększają się.
 
 #### Mięsień opuszkowo-gąbczasty u kobiety
 U kobiety mięsień jest płaski i podzielony na dwie symetryczne połowy, prawą i lewą, które obejmują przedsionek pochwy. Łączą się one łącznotkankowym szwem tylko w dwóch miejscach: z przodu, za łechtaczką, i z tyłu, za szparą sromu, w środku ścięgnistym krocza. Poza tym są od siebie zupełnie oddzielone. Od zewnątrz mięsień przylega do opuszki przedsionka i do gruczołu przedsionkowego większego.
@@ -273,13 +273,13 @@ Mięśnie dna miednicy tworzą dolne zamknięcie jamy brzusznej, którą wypełn
 | gdy zmniejsza się napięcie powłok brzusznych, bo trzewa opadają | przy silnym napięciu powłok brzusznych |
 | przy wąskiej klatce piersiowej i luźnych powłokach brzusznych – to warunki najbardziej niekorzystne | przy wdechowym położeniu klatki piersiowej i obszernej górnej części jamy brzusznej |
 
-Ciśnienie w miednicy zmienia położenie jej dna: gdy rośnie, dno się opuszcza, gdy maleje – unosi się. Dno miednicy jest przy tym mniej obciążone niż ściana brzucha. Już z tego powodu przepukliny kroczowe nie osiągają takich rozmiarów jak przepukliny ściany brzucha.
+Ciśnienie w miednicy zmienia położenie jej dna: gdy rośnie, dno się opuszcza, gdy maleje – unosi się. Dno miednicy jest przy tym mniej obciążone niż ściana brzucha. Już z tego powodu przepukliny kroczowe, gdy rośnie ciśnienie w brzuchu i w miednicy, nie osiągają takich rozmiarów jak przepukliny ściany brzucha.
 
 Mięsień poprzeczny głęboki krocza i mięsień guziczny nie odgrywają większej roli dynamicznej. Są rozpięte między sztywnymi częściami dolnego otworu miednicy, więc tylko uzupełniają jego zamknięcie i aparat podporowy dna miednicy.
 
 - ~ Narządy miednicy trzymają się na dwa sposoby: są zawieszone na swoich więzadłach i podparte mięśniami dna miednicy. Jeżeli aparat wieszadłowy narządów płciowych kobiety się rozluźni, np. z powodu gorszej budowy konstytucyjnej, albo mięśnie osłabną, np. po kolejnych porodach, narządy te mogą zstępować (*descensus*), a w końcu wypaść na zewnątrz (*prolapsus*) przez rozwór odbytowy lub moczowo-płciowy.
 - ~ Gdy ciśnienie w miednicy maleje i dno się unosi, do pochwy może wejść powietrze; przy ponownym wzroście ciśnienia uchodzi ono ze szmerem (szelestliwość sromu, *garrulitas vulvae*).
-- ~ Podczas porodu mięśnie i powięzie dna miednicy nie tylko rozciągają się na boki, ale też wydłużają się cewkowato na zewnątrz i przedłużają kanał rodny. Płyty mięśniowe tak się przy tym przemieszczają, że nacisk działa na całą ich powierzchnię, a nie na brzegi, czyli w kierunku, w którym są najodporniejsze. Zbyt szybkie i silne rozciąganie grozi pęknięciem krocza.
+- ~ Szczególnie obciążone jest dno miednicy podczas porodu. Gdy przechodzi przez nie głowa dziecka, mięśnie i powięzie dna nie tylko rozciągają się na boki, ale też wydłużają się cewkowato na zewnątrz i przedłużają kanał rodny. Płyty mięśniowe tak się przy tym przemieszczają, że nacisk działa na całą ich powierzchnię, a nie na brzegi, czyli w kierunku, w którym są najodporniejsze. Zbyt szybkie i silne rozciąganie grozi pęknięciem krocza.
 
 ### Dynamika (s. 402, 410)
 Przepona miedniczna, a zwłaszcza dźwigacz odbytu, współpracuje z mięśniami ściany brzucha. Kurcząc się, dźwigacz zmniejsza jamę miednicy i jamę brzuszną, bierze więc udział w **tłoczni brzusznej**. Tłocznia działa z pełną siłą tylko wtedy, gdy równocześnie dno miednicy jest usztywnione. Wyjątkiem jest oddawanie stolca: dźwigacz w zasadzie się wtedy rozluźnia i poddaje uciskowi mięśni brzucha, aby odbytnica mogła się opróżnić.
@@ -310,7 +310,7 @@ Jamę miednicy łączy z sąsiednimi okolicami kilka otworów bardzo różnej wi
 - **Rozwór odbytowy** jest zabezpieczony: zwieracz zewnętrzny odbytu obejmuje dokoła ujście kanału odbytowego, a włókna dźwigacza odbytu promieniście wnikają w ścianę kanału. Jeśli jednak zwieracze są silnie rozciągnięte, odbytnica może wypaść na zewnątrz (*prolapsus recti*).
 - **Rozwór moczowo-płciowy** u kobiety obejmuje zwieracz moczowo-płciowy, ale przepona moczowo-płciowa nie jest u niej tak mocna jak u mężczyzny, a po kilku porodach bywa silnie rozluźniona i zwiotczała. Może wtedy wypaść pochwa (*prolapsus vaginae*), a nieraz także pęcherz moczowy (*prolapsus vesicae*) i macica (*prolapsus uteri*).
 
-- ~ Przepukliny miedniczne (*herniae pelvinae*) mogą też wychodzić przez kanał zasłonowy (*herniae obturatoriae*), przez otwór nadgruszkowaty (*herniae ischiadicae*) i na samym dnie miednicy (*herniae perineales*): między dźwigaczem odbytu a mięśniem guzicznym, jeżeli nie łączą się one ściśle ze sobą, albo przez szczelinę w dźwigaczu. Taka szczelina powstaje, gdy część mięśnia zanika, i jest zamknięta tylko błoną łącznotkankową.
+- ~ Przepukliny miedniczne (*herniae pelvinae*) wychodzą przede wszystkim przez kanał zasłonowy (*herniae obturatoriae*) i przez otwór nadgruszkowaty (*herniae ischiadicae*), a także na samym dnie miednicy (*herniae perineales*): między dźwigaczem odbytu a mięśniem guzicznym, jeżeli nie łączą się one ściśle ze sobą, albo przez większą szczelinę w dźwigaczu. Taka szczelina powstaje, gdy część mięśnia zanika, i jest zamknięta tylko błoną łącznotkankową.
 
 ## Dół kulszowo-odbytniczy i kanał sromowy (s. 411–412)
 **Dół kulszowo-odbytniczy** (*fossa ischiorectalis*) jest przestrzenią parzystą. Leży po obu stronach lejka dźwigacza odbytu, między nim a ścianą boczną miednicy małej. Na przekroju czołowym ma kształt **trójkąta**, zwróconego wierzchołkiem ku górze, a podstawą ku dołowi.
@@ -426,7 +426,7 @@ W trójkącie moczowo-płciowym opisane wyżej powięzie, mięśnie i przestrzen
 ## Tkanka łączna miednicy małej (s. 420–423, 427)
 Tkanka łączna jest w miednicy małej obfita i ma kilka zadań:
 
-- **pozwala narządom zmieniać kształt i wielkość**; szczególnie silnie zmieniają je pęcherz moczowy, odbytnica i macica. Dzięki tkance łącznej naczynia i nerwy, które dochodzą do nich od sztywnej ściany miednicy, nie są przy tym rozciągane ani uciskane;
+- **pozwala narządom zmieniać kształt, wielkość i położenie**; szczególnie silnie zmienia się kształt i wielkość pęcherza moczowego, odbytnicy i macicy. Dzięki tkance łącznej naczynia i nerwy, które dochodzą do nich od sztywnej ściany miednicy, nie są przy tym rozciągane ani uciskane;
 - **prowadzi te naczynia i nerwy**; służy do tego osobne urządzenie zbudowane z tej tkanki, płyta naczyniowo-nerwowa;
 - **umocowuje narządy** albo, jak macicę, utrzymuje je w prawidłowym położeniu na sprężystym zawieszeniu;
 - razem z powięziami **dzieli miednicę małą na komory**, od których zależy, dokąd szerzą się zapalenia.
@@ -455,7 +455,7 @@ Pasma umocowujące macicę, a zwłaszcza jej szyjkę, układają się w kształc
 
 Rozwojowo wszystkie te pasma są zupełnie różnego pochodzenia. U dorosłego mają jednak to samo zadanie, głównie, choć nie wyłącznie, mechaniczne: umocowują narządy w ich sprężystym zawieszeniu.
 
-**Więzadło szerokie macicy** (*lig. latum uteri*) spełnia takie zadanie w znacznie mniejszym stopniu. Ta podwójna blaszka otrzewnej między brzegiem macicy a boczną ścianą miednicy małej prowadzi naczynia i nerwy. Do każdego narządu dochodzą one przez jego krezkę, która jest częścią więzadła: krezkę jajnika (*mesovarium*), krezkę jajowodu (*mesosalpinx*) i krezkę macicy (*mesometrium*).
+**Więzadło szerokie macicy** (*lig. latum uteri*; także *plica lata uteri*) spełnia takie zadanie w znacznie mniejszym stopniu. Ta podwójna blaszka otrzewnej między brzegiem macicy a boczną ścianą miednicy małej prowadzi naczynia i nerwy. Do każdego narządu dochodzą one przez jego krezkę, która jest częścią więzadła: krezkę jajnika (*mesovarium*), krezkę jajowodu (*mesosalpinx*) i krezkę macicy (*mesometrium*).
 
 ### Płyta naczyniowo-nerwowa (s. 421–422)
 **Łącznotkankowa płyta naczyniowo-nerwowa** łączy ścianę jamy miednicy z trzewami. Tylko przez nią dochodzą do narządów naczynia i nerwy; bez wątpienia pomaga też umocować narządy. Można ją sobie wyobrazić jako przegrodę, która jednym końcem, nasadą, trzyma się bocznej ściany miednicy, a ku środkowi dzieli się na wypustki do poszczególnych narządów.
@@ -471,7 +471,7 @@ To jedyna, ściśle ograniczona część miednicy małej, w której wiotka tkank
 
 Wypustkę maciczno-pochwową, zwłaszcza u podstawy więzadła szerokiego, wzmacniają liczne naczynia i nerwy macicy, włókna klejodajne i pasma mięśniówki gładkiej. Właśnie tę część ginekolodzy nazywają **więzadłem podstawowym** macicy. Od obu pozostałych wypustek oddziela się ją bez trudu, co ułatwia podwiązanie naczyń przy usuwaniu macicy.
 
-Główna część płyty stoi **skośnie** do bocznej ściany miednicy. Tylko w miednicy kobiecej ustawia się **czołowo**, zwłaszcza w części przyśrodkowej, która dochodzi do macicy. Otrzewna pokrywa ją tam z przodu i z tyłu, płyta jest więc podłożem czołowego fałdu otrzewnej – więzadła szerokiego macicy.
+W warunkach prawidłowych główna część płyty stoi **skośnie** do bocznej ściany miednicy. Tylko w miednicy kobiecej ustawia się **czołowo**, zwłaszcza w części przyśrodkowej, która dochodzi do macicy. Otrzewna pokrywa ją tam z przodu i z tyłu, płyta jest więc podłożem czołowego fałdu otrzewnej – więzadła szerokiego macicy.
 
 Płytę i jej wypustki powlekają z przodu i z tyłu cienkie, łącznotkankowe **blaszki graniczne**. Blaszka tylna ku tyłowi stopniowo zanika. Blaszka przednia ma u podstawy silne wzmocnienie. Biegnie ono po dnie miednicy, na powięzi górnej przepony miednicznej, i odpowiada łukowi ścięgnistemu powięzi miednicznej; jego przedni odcinek stanowi więzadło łonowo-sterczowe u mężczyzny i łonowo-pęcherzowe u kobiety.
 
@@ -495,7 +495,7 @@ Obie przestrzenie boczne są parzyste. Jedna leży z przodu, przy pęcherzu, dru
 | położenie | z przodu i bocznie | z tyłu i bocznie |
 | ściana boczna | powięź miedniczna ścienna na ścianie miednicy | powięź miedniczna ścienna na ścianie miednicy |
 | ściana przyśrodkowa | pęcherz moczowy z jego powięzią trzewną | odbytnica z jej powięzią trzewną |
-| połączenie prawej z lewą | przez **przestrzeń załonową** (*spatium retropubicum*), dawniej zwaną przedpęcherzową (*spatium praevesicale*), między przednią ścianą pęcherza a ścianą miednicy | przez **przestrzeń zaodbytniczą** (*spatium retrorectale*), położoną pośrodkowo |
+| połączenie prawej z lewą | przez **przestrzeń załonową** (*spatium retropubicum*), dawniej zwaną przedpęcherzową (*spatium praevesicale*), położoną pośrodkowo między przednią ścianą pęcherza a ścianą miednicy | przez **przestrzeń zaodbytniczą** (*spatium retrorectale*), położoną pośrodkowo |
 | ku górze przechodzi w | przestrzeń przedotrzewnową przedniej ściany brzucha | przestrzeń zaotrzewnową tylnej ściany brzucha |
 | u dołu sięga do | więzadeł łonowo-pęcherzowych, które tworzą dno tej przestrzeni i przestrzeni załonowej | dna miednicy |
 

@@ -110,7 +110,7 @@ Barwa warg zależy od nabłonka i od tego, co leży pod nim. Nabłonek jest wiel
 Wnętrze wargi wypełnia luźna tkanka łączna, bogata we włókna sprężyste, ale – inaczej niż w wargach większych – **bez tłuszczu**. W samym środku leży jądro ze zbitej tkanki łącznej. Wargi mniejsze mają też liczne sploty żylne i obfite sploty nerwowe, których zakończenia tworzą w nabłonku ciałka dotykowe.
 
 ### Wargi mniejsze w różnym wieku
-Wargi mniejsze i łechtaczka zmieniają z wiekiem swoją wielkość. U płodu wystają spomiędzy warg większych. U dziecka są jeszcze małe, a wargi mniejsze ściśle do siebie przylegają. Silniej rosnąć zaczynają dopiero w okresie pokwitania. W starości wargi mniejsze marszczą się i skracają, a więc do pewnego stopnia zanikają.
+Wargi mniejsze i łechtaczka zmieniają z wiekiem swoją wielkość. U płodu wystają spomiędzy warg większych. U dziecka są jeszcze małe, a wargi mniejsze ściśle do siebie przylegają. Zarówno wargi, jak i łechtaczka zaczynają silniej rosnąć dopiero w okresie pokwitania. W starości wargi mniejsze marszczą się i skracają, a więc do pewnego stopnia zanikają.
 
 - ~ U dziecka wargi mniejsze mogą się w stanie zapalnym sromu ze sobą zrosnąć, choć zdarza się to rzadko. Czynniki mechaniczne, na przykład liczne porody, mogą z kolei tak powiększyć wargi mniejsze, że fartuszkowato wystają spomiędzy większych.
 
@@ -127,7 +127,7 @@ Na dnie przedsionka, w linii pośrodkowej, ciągnie się od łechtaczki do ujśc
 ### Ujście cewki moczowej i ujście pochwy (s. 389)
 **Ujście zewnętrzne cewki moczowej** (*ostium urethrae externum*) leży w przedniej części przedsionka: do przodu od ujścia pochwy, a około **2,5 cm** ku tyłowi od łechtaczki. Otwiera się na niewielkiej **brodawce cewkowej** (*papilla urethralis*). Ma postać nieregularnej szczeliny, okrągławej lub podłużnej, którą z boków ograniczają ściany brodawki. Na brodawce lub obok niej widać niekiedy, jako drobne punkty, ujścia przewodów przycewkowych; ich gruczoły odpowiadają gruczołom sterczu u mężczyzny (rozdział „Drogi moczowe”).
 
-**Ujście pochwy** (*ostium vaginae*) to drugi, większy otwór na dnie przedsionka; leży ku tyłowi od brodawki cewkowej. Jego kształt i wielkość zależą od tego, czy srom jest rozwarty i czy zachowała się błona dziewicza. Wpływają na nie także porody i stosunki płciowe: ujście bywa po nich silnie powiększone i może wtedy zająć całe dno przedsionka, które pozostaje poniżej ujścia cewki.
+**Ujście pochwy** (*ostium vaginae*) to drugi, większy otwór na dnie przedsionka; leży ku tyłowi od brodawki cewkowej. Jego kształt i wielkość zależą od tego, czy srom jest rozwarty i czy zachowała się błona dziewicza. Na wielkość wpływają także porody i stosunki płciowe: u wieloródek i po stosunkach ujście bywa silnie powiększone i może wtedy zająć całe dno przedsionka, które pozostaje poniżej ujścia cewki.
 
 Światło pochwy nie jest obszerne, dlatego po rozwarciu warg większych i mniejszych widać w głębi ujścia jej ściany, zwłaszcza przednią z jej słupem zmarszczek.
 
@@ -143,7 +143,7 @@ Od tego, gdzie leży otwór i jak jest duży, zależy kształt błony:
 - **z otworem podłużnie owalnym** (*hymen labiiformis*) – silnie rozwinięte są tylko boczne części błony;
 - **z brzegiem pokarbowanym, strzępiastym lub płatowatym** (*hymen denticulatus, fimbriatus, lobatus*) – postać rzadka. Wolny brzeg jest taki od samego początku; obramowanie ujścia jest wtedy nieregularne i wygląda, jakby błona została gwałtownie rozerwana.
 
-Przy pierwszym stosunku płciowym błona zazwyczaj się naddziera (*defloratio*), chyba że jej otwór był większy niż zwykle; towarzyszy temu na ogół niewielkie krwawienie. Naddarcie powstaje przeważnie w części tylnej, po stronie prawej i lewej.
+Jeżeli otwór błony dziewiczej nie był większy niż zwykle, przy pierwszym stosunku płciowym błona zazwyczaj się naddziera, czyli dochodzi do pozbawienia dziewictwa (*defloratio*); towarzyszy temu na ogół niewielkie krwawienie. Naddarcie powstaje przeważnie w części tylnej, po stronie prawej i lewej.
 
 Z naddartej błony zostaje jeden lub kilka płatów (*lobi hymenales*), które z czasem się kurczą. Po kilku porodach na granicy przedsionka i pochwy pozostają z niej tylko małe, brodawkowate **strzępki błony dziewiczej** (*carunculae hymenales*).
 
@@ -163,7 +163,7 @@ Obfita wydzielina gruczołów większych zwilża i wygładza przedsionek pochwy,
 ### Łechtaczka (s. 391)
 **Łechtaczka** (*clitoris*) leży w górnej i przedniej części sromu. Jest narządem nieparzystym i symetrycznym. Jej podłoże, tak jak w prąciu, stanowią parzyste **ciała jamiste łechtaczki** (*corpora cavernosa clitoridis*). Odróżnia się na niej odnogi, trzon i żołądź. Najłatwiej prześledzić je od tyłu: dwie odnogi zaczynają się na kościach miednicy i schodzą się w jeden trzon, a trzon najpierw wznosi się, potem nagle zagina się ku dołowi i kończy się żołędzią.
 
-**Odnogi łechtaczki** (*crura clitoridis*), symetryczne, prawa i lewa, są początkiem ciał jamistych i zarazem ich najdłuższą częścią (około **4 cm**). Podobnie jak odnogi prącia są stożkowato zakończone i przyczepiają się do gałęzi dolnych kości łonowych i gałęzi kości kulszowych; nieraz dochodzą aż do guza kulszowego. Pokrywa je mięsień kulszowo-jamisty (*m. ischiocavernosus*). Obie odnogi biegną ku górze i przyśrodkowo, a nieco poniżej i do przodu od spojenia łonowego łączą się w trzon.
+**Odnogi łechtaczki** (*crura clitoridis*), prawa i lewa, leżą bocznie i symetrycznie. Są początkiem ciał jamistych i zarazem ich najdłuższą częścią (około **4 cm**). Podobnie jak odnogi prącia są stożkowato zakończone i przyczepiają się do gałęzi dolnych kości łonowych i gałęzi kości kulszowych; nieraz dochodzą aż do guza kulszowego. Pokrywa je mięsień kulszowo-jamisty (*m. ischiocavernosus*). Obie odnogi biegną ku górze i przyśrodkowo, a nieco poniżej i do przodu od spojenia łonowego łączą się w trzon.
 
 **Trzon łechtaczki** (*corpus clitoridis*) jest krótkim (około **2 cm**), nieparzystym, cylindrycznym pniem. Pośrodku biegnie w nim **przegroda łechtaczki** (*septum clitoridis*), która niecałkowicie dzieli go na dwa ciała jamiste.
 

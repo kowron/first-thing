@@ -7,7 +7,7 @@
 
 Czynnościowo gardło jest **przewodem mieszanym**: na przemian, ale nigdy równocześnie, przepuszcza pokarm i powietrze. Pokarm schodzi z jamy ustnej do przełyku, a powietrze przy wdechu idzie z jamy nosowej do krtani, przy wydechu – z powrotem. Obie drogi **krzyżują się** w gardle, bo przełyk leży ku tyłowi od krtani i tchawicy, a jama nosowa – nad jamą ustną.
 
-- ~ W rozwoju pierwotna jama ustna dzieli się na dwa piętra: jamę nosową i właściwą jamę ustną. Gardło takiego podziału nie przechodzi i pozostaje jedną, wspólną cewą.
+- ~ W rozwoju pierwotna jama ustna dzieli się na jamę nosową, czyli piętro górne, i właściwą jamę ustną, czyli piętro dolne. Gardło takiego podziału nie przechodzi i pozostaje jedną, wspólną cewą.
 
 ## Granice, ściany i części (s. 134–135)
 ### Granice
@@ -38,19 +38,19 @@ Odpowiednio do trzech otworów ściany przedniej gardło dzieli się schematyczn
 Część nosową od ustnej oddziela **podniebienie miękkie**: gdy się napnie, opiera się tylnym brzegiem o tylną ścianę gardła i całkowicie rozdziela te dwie części. Część ustna i krtaniowa nie są od siebie oddzielone ani w spoczynku, ani w ruchu; umowną granicą jest płaszczyzna pozioma biegnąca **nieco powyżej trzonu kości gnykowej**. Część nosowa nazywa się też **jamą nosowo-gardłową** (*cavum pharyngonasale*).
 
 ### Wielkość i kształt
-Przestrzeń objęta ścianami gardła to **jama gardła** (*cavum pharyngis*). W przekroju czołowym jest większa niż w strzałkowym, a u samego dołu silnie się zwęża; gardło porównuje się do **maczugi** węższym końcem zwróconej ku dołowi. Najszersza jest część ustna (około 5 cm), która zwęża się nieco ku górze i silniej ku dołowi. Wymiar strzałkowy jest największy u góry (około 4 cm) i zmniejsza się ku dołowi; w części krtaniowej ściana przednia i tylna przylegają do siebie.
+Przestrzeń objęta ścianami gardła to **jama gardła** (*cavum pharyngis*). W przekroju czołowym jest większa niż w strzałkowym, a u samego dołu silnie się zwęża; gardło porównuje się do **maczugi** węższym końcem zwróconej ku dołowi. Najszersza jest część ustna (około 5 cm), która zwęża się nieco ku górze i silniej ku dołowi. Wymiar strzałkowy jest największy u góry (około 4 cm), a ku dołowi stopniowo się zmniejsza; w części krtaniowej ściana przednia i tylna przylegają do siebie.
 
 W spoczynku gardło ma około **13 cm długości**. Przy łykaniu, mowie i śpiewie skraca się od dołu ku górze o około 3 cm, a jego dolny koniec może wtedy sięgać 5. kręgu szyjnego. W porównaniu z jamą ustną gardło jest mniej więcej dwa razy dłuższe, i to już u dziecka 7-letniego; u noworodka oba odcinki mają jeszcze tę samą długość.
 
 ## Skrzyżowanie dróg i jego zabezpieczenie (s. 135–137)
 Płuca i dolne drogi oddechowe leżą po stronie przedniej, więc powietrze idące z jamy nosowej musi w gardle przejść ze strony tylnej na przednią i przeciąć drogę pokarmu. U zwierząt czworonożnych **nagłośnia** – nieparzysta chrząstka krtani, pokryta błoną śluzową i ograniczająca od przodu wejście z gardła do krtani – sięga aż do podniebienia. Droga pokarmowa się wtedy **rozdwaja**: pokarm spływa do przełyku po obu stronach nagłośni, a środkiem biegnie wolna droga powietrza. Tak samo jest jeszcze u noworodka, który może równocześnie oddychać i ssać. Jest to zabezpieczenie **anatomiczne**: wystarcza samo położenie nagłośni.
 
->? [Dlaczego u dorosłego jest inaczej] U czworonożnych jama ustna i nosowa biegną prawie w tym samym kierunku co dalsze odcinki drogi pokarmowej i oddechowej: długie osie tworzą kąt bliski 180°. U noworodka kąt ten ma około 120–130°, a u dorosłego, w związku z pionową postawą ciała, jest prosty. Gardło, przełyk i drogi oddechowe ustawiają się więc prostopadle do jamy ustnej i nosowej, nagłośnia schodzi niżej i przestaje sięgać podniebienia. Człowiek zyskał dzięki temu mowę artykułowaną, ale potrzebuje innego zabezpieczenia drogi oddechowej.
+>? [Dlaczego u dorosłego jest inaczej] U czworonożnych jama ustna i nosowa biegną prawie w tym samym kierunku co dalsze odcinki drogi pokarmowej i oddechowej: długie osie tworzą kąt bliski 180°. U noworodka kąt ten ma około 120–130°, a u dorosłego, w związku z pionową postawą ciała, jest prosty. Gardło, przełyk i drogi oddechowe ustawiają się więc prostopadle do jamy ustnej i nosowej. Nagłośnia schodzi przy tym niżej: wychodzi z jamy nosowo-gardłowej i nie sięga już podniebienia. Człowiek zyskał dzięki temu mowę artykułowaną, ale potrzebuje innego zabezpieczenia drogi oddechowej.
 
 U dorosłego człowieka zabezpieczenie jest **czynnościowe**. Przy łykaniu **krtań przesuwa się ku górze i do przodu pod język**, czyli usuwa się z drogi pokarmu, a **podniebienie miękkie ustawia się poziomo** i dotyka tylnej ściany gardła. Jama nosowo-gardłowa jest wtedy odcięta i pokarm do niej nie wnika, a otwarta pozostaje tylko droga z jamy ustnej do przełyku, przez część ustną i krtaniową gardła. Pomaga też **nagłośnia**, która przechyla się ku tyłowi i zamyka wejście do krtani. Droga oddechowa jest więc chroniona podwójnie, ale **głównym zabezpieczeniem jest schowanie krtani pod język**. Właśnie ten ruch, widoczny z zewnątrz, nazywamy łykaniem: krtań najpierw się podnosi, a potem znowu opuszcza.
 
 - ~ Mechanizm czynnościowy jest bardziej złożony niż zabezpieczenie anatomiczne u zwierząt i czasem zawodzi, najczęściej u dzieci, chorych i starców.
-- ~ Jeśli mimo to cząstki pokarmu dostaną się do krtani, wywołują odruchową samoobronę, przede wszystkim kaszel. Gdy nagłośnia jest zniszczona (np. przez owrzodzenia), łykanie nie jest szczególnie utrudnione.
+- ~ Jeśli mimo to cząstki pokarmu dostaną się do krtani, wywołują odruchową, energiczną samoobronę, przede wszystkim kaszel, który ma je stamtąd usunąć. Gdy nagłośnia jest zniszczona (np. przez owrzodzenia), łykanie nie jest szczególnie utrudnione.
 - ~ U dorosłego płyn tylko wyjątkowo omija wejście do krtani bokami, tak jak u noworodka: niektóre osoby umieją wpuścić go do przełyku bez łykania, czyli bez ruchu krtani. U ciężko chorych, którzy nie łykają, w ten sam sposób spływa do żołądka ślina: po prawej albo po lewej stronie wejścia do krtani.
 - ~ Zdarza się też połykanie powietrza (*aerophagia*), które bywa przyczyną przykrych dolegliwości.
 
@@ -76,7 +76,7 @@ Ujście od przodu, od góry i od tyłu obejmuje podkowiasta wyniosłość błony
 
 | Strona | Twór | Co go tworzy | Przedłużenie ku dołowi |
 | od przodu | warga przednia (*labium anterius*) | haczykowato zagięta blaszka boczna chrząstki trąbki | fałd trąbkowo-podniebienny (*plica salpingopalatina*) – słaby, krótki, w stronę podniebienia miękkiego |
-| od góry i od tyłu | warga tylna (*labium posterius*), czyli wał trąbkowy (*torus tubarius*) – wyższa i grubsza | blaszka przyśrodkowa chrząstki trąbki | fałd trąbkowo-gardłowy (*plica salpingopharyngea*) – jego podłożem jest mięsień trąbkowo-gardłowy |
+| od góry i od tyłu | warga tylna (*labium posterius*) – wyższa i grubsza od przedniej, dlatego zwana wałem trąbkowym (*torus tubarius*) | blaszka przyśrodkowa chrząstki trąbki | fałd trąbkowo-gardłowy (*plica salpingopharyngea*) – jego podłożem jest mięsień trąbkowo-gardłowy |
 | od dołu | fałd dźwigacza (*plica m. levatoris*) – zwęża dolną część ujścia, opada skośnie ku podniebieniu | włókna dźwigacza podniebienia | – |
 
 Wał trąbkowy oddziela ujście trąbki, leżące do przodu od niego, od zachyłka gardłowego, leżącego do tyłu. **Zachyłek gardłowy** (*recessus pharyngeus s. Rosenmülleri*) to boczne uwypuklenie ściany gardła między wałem trąbkowym a tylną ścianą gardła; ku górze sięga do sklepienia.
@@ -125,7 +125,7 @@ Migdałki podniebienne, językowy, gardłowy i trąbkowe układają się w **nie
 | gardłowy | bez zatok, powierzchnia silnie pofałdowana | wielorzędowy migawkowy, miejscami wysepki wielowarstwowego płaskiego |
 | trąbkowy | bez zatok, powierzchnia z reguły gładka | wielorzędowy migawkowy |
 
-Nabłonek migawkowy jest typowy dla dróg oddechowych, a migdałki gardłowy i trąbkowy leżą właśnie przy drodze powietrza.
+Nabłonek migawkowy jest typowy dla dróg oddechowych i wyściela też całą część nosową gardła, a migdałki gardłowy i trąbkowy leżą właśnie przy drodze powietrza.
 
 Każdą zatokę otacza **płaszcz tkanki limfatycznej** złożony z grudek limfatycznych. Płaszcze sąsiednich zatok rozdziela luźna tkanka łączna, w której biegną naczynia i nerwy i leżą drobne gruczoły śluzowe. W jakiś czas po urodzeniu wewnątrz grudek pojawiają się **ośrodki rozmnażania**, widoczne na przekroju jako jaśniejsze, okrągłe pola; limfocyty często żywo się w nich mnożą. Ośrodki nie są stałe: okresowo znikają i pojawiają się znowu.
 
@@ -182,7 +182,7 @@ Przyczepia się do podstawy czaszki na trzech kościach: **potylicznej, skroniow
 5. biegnie do przodu i przyśrodkowo wzdłuż tego chrząstkozrostu, tuż przy chrząstce trąbki słuchowej, do **podstawy blaszki przyśrodkowej wyrostka skrzydłowatego** kości klinowej.
 
 ### Powięź sprężysta
-Niżej błona włóknista zawiera dużo włókien sprężystych, które przekształcają jej dolną część w **powięź sprężystą** (*fascia elastica*). To dzięki niej ściana gardła jest bardzo rozciągliwa, zwłaszcza w części ustnej i krtaniowej.
+Niżej zbita tkanka łączna błony włóknistej ustępuje miejsca włóknom sprężystym, które przekształcają jej dolną część w **powięź sprężystą** (*fascia elastica*). To dzięki niej ściana gardła jest bardzo rozciągliwa, zwłaszcza w części ustnej i krtaniowej.
 
 ## Błona mięśniowa (s. 144–153)
 ### Zasada budowy
@@ -253,11 +253,11 @@ Podłużne mięśnie gardła są **znacznie słabsze od zwieraczy**. Skracają g
 Dolna część mięśnia, w ścianie gardła, przylega od wewnątrz do błony włóknistej, a z zewnątrz przykrywają ją zwieracze. Górna część leży między tętnicą szyjną zewnętrzną a wewnętrzną oraz między zwieraczem górnym a mięśniem rylcowo-gnykowym. Razem z mięśniem rylcowo-gnykowym i rylcowo-językowym, położonymi przed nim, tworzy „bukiet Riolana” – trzy mięśnie odchodzące od wyrostka rylcowatego. Mięsień rylcowo-gardłowy jest objęty przez **nerw językowo-gardłowy**, który biegnie najpierw po jego stronie tylnej, a potem po bocznej.
 
 ### Czynność mięśni gardła
-**Zwieracze** kurcząc się, **zwężają gardło**. Mają jednak także włókna biegnące skośnie ku górze i ku dołowi (zwłaszcza środkowy i dolny). Na szwie włókna prawe i lewe spotykają się pod kątem ostrym i, zgodnie z równoległobokiem sił, działają również wzdłuż gardła – **skracają je**. Zwieracze są więc zarazem dźwigaczami.
+**Zwieracze**, których włókna biegną przeważnie poprzecznie, kurcząc się, **zwężają gardło**. Mają jednak także włókna biegnące skośnie ku górze i ku dołowi (zwłaszcza środkowy i dolny). Na szwie włókna prawe i lewe spotykają się pod kątem ostrym i, zgodnie z równoległobokiem sił, działają również wzdłuż gardła – **skracają je**. Zwieracze są więc zarazem dźwigaczami.
 
 **Dźwigacze**, słabsze i biegnące wyłącznie podłużnie, **skracają gardło**, a mając punkt stały na czaszce, **unoszą je**.
 
-Z przodu w układ zwieraczy są włączone ruchome części szkieletu szyi: kość gnykowa, chrząstka tarczowata i pierścieniowata. Trzewia szyi ciągnie ku dołowi ich ciężar i napięcie tchawicy; przeciwdziałają temu mięśnie gardła i mięśnie nadgnykowe. Kość gnykowa wisi jak huśtawka na taśmach mięśniowych: tylne tworzą zwieracz środkowy i mięsień rylcowo-gnykowy, przednie – mięśnie dna jamy ustnej (bródkowo-gnykowy, żuchwowo-gnykowy, dwubrzuścowy).
+Z przodu w układ zwieraczy są włączone ruchome części szkieletu szyi: kość gnykowa, chrząstka tarczowata i pierścieniowata. Trzewia szyi ciągnie ku dołowi ich ciężar i napięcie tchawicy; przeciwdziałają temu mięśnie gardła i mięśnie nadgnykowe. Oglądana z boku kość gnykowa wisi jak huśtawka na taśmach mięśniowych: tylne tworzą zwieracz środkowy i mięsień rylcowo-gnykowy, przednie – mięśnie dna jamy ustnej (bródkowo-gnykowy, żuchwowo-gnykowy, dwubrzuścowy).
 
 Mięśnie przednich taśm dźwigają i poruszają także krtań. Z wiekiem taśmy się wydłużają, więc trzewia szyi stopniowo się obniżają, a mięśnie muszą przy łykaniu wykonać większą pracę.
 
@@ -278,16 +278,16 @@ Praca mięśni zmienia też **kształt jamy gardła**, i to ma szczególne znacz
 5. cieśń otwiera się, przepuszcza kęs i znów się zamyka (mięśnie językowo- i gardłowo-podniebienne), odcinając drogę powrotu;
 6. w tym samym czasie podniebienie miękkie unosi się (dźwigacz i naprężacz), ustawia poziomo i dotyka tylnej ściany gardła (wału Passavanta), zamykając drogę do jamy nosowo-gardłowej.
 
-Ruch krtani w tej fazie widać z zewnątrz, zwłaszcza u mężczyzn („jabłko Adama” unosi się).
+Cały przebieg tej fazy widać z zewnątrz, zwłaszcza u mężczyzn, bo krtań („jabłko Adama”) się unosi.
 
-**Faza druga** trwa chwilę. Nadciśnienie w jamie ustnej, wytworzone przez skurcz mięśni dna jamy ustnej, „wystrzeliwuje” kęs do gardła w chwili otwarcia cieśni; kęs ześlizguje się szybko wzdłuż podniebienia miękkiego i tylnej ściany gardła. Płyny i miękkie kęsy w postawie pionowej dzięki ciężarowi dochodzą od razu, bez pracy mięśni gardła, aż do wpustu żołądka; w pozycji leżącej – tylko do górnej części przełyku. Łykanie na leżąco jest też mniej wygodne: nie pomaga ciężar kęsa, więc mięśnie muszą pracować silniej. Kęsy twarde wymagają pracy dźwigaczy (gardło się skraca) i zwieraczy.
+**Faza druga** trwa chwilę. Nadciśnienie w jamie ustnej, wytworzone przez skurcz mięśni dna jamy ustnej, „wystrzeliwuje” kęs do gardła w chwili otwarcia cieśni; kęs ześlizguje się szybko wzdłuż podniebienia miękkiego i tylnej ściany gardła. Płyny i miękkie kęsy w postawie pionowej dzięki ciężarowi dochodzą od razu, bez pracy mięśni gardła, aż do wpustu żołądka; w innej pozycji, np. leżącej – tylko do górnej części przełyku. Łykanie na leżąco jest też mniej wygodne: nie pomaga ciężar kęsa, więc mięśnie muszą pracować silniej. Kęsy twarde wymagają pracy dźwigaczy (gardło się skraca) i zwieraczy.
 
 Obie pierwsze fazy nazywa się razem **aktem policzkowo-gardłowym**. **Faza trzecia – przełykowa** – przeprowadza kęs do żołądka (zob. przełyk). Od chwili, gdy kęs dotknie cieśni gardła, łykanie przestaje zależeć od woli i przebiega odruchowo. **Odruch łykania** jest bardzo silny: zachowuje się nawet w omdleniu i w agonii, gdy serce przestaje bić.
 
 - ~ Ośrodek łykania leży w rdzeniu przedłużonym, powyżej ośrodka oddechowego. Drogi dośrodkowe odruchu znane są ze zwierząt: prowadzą przypuszczalnie przez drugą gałąź nerwu trójdzielnego i przez nerwy krtaniowe, które są gałęziami nerwu błędnego. Nerw językowo-gardłowy ma podobno łykanie hamować. U człowieka nie wszystko tu wyjaśniono.
 - ~ Drogami odśrodkowymi są nerwy ruchowe mięśni, które biorą udział w łykaniu.
 
-W czasie łykania **nagłośnia przechyla się ku tyłowi** i zamyka wejście do krtani, ale ważniejsze jest wsunięcie krtani pod język. Kęs omija wejście do krtani z prawej albo z lewej strony: przechodzi bocznie od języczka i schodzi przez zachyłek gruszkowaty. Kto przez wiele lat żuje tylko po jednej stronie, może też łykać jednostronnie; języczek ustawia się wtedy skośnie.
+W czasie łykania **nagłośnia przechyla się ku tyłowi** i zamyka wejście do krtani, ale ważniejsze jest wsunięcie krtani pod język. Zgodnie z kształtem gardła kęs omija wejście do krtani z prawej albo z lewej strony: przechodzi bocznie od języczka i schodzi przez zachyłek gruszkowaty. Kto przez wiele lat żuje tylko po jednej stronie, może też łykać jednostronnie; języczek ustawia się wtedy skośnie.
 
 - ~ Przy porażeniu zwieracza górnego łykanie twardych kęsów jest bardzo utrudnione albo niemożliwe.
 
@@ -315,13 +315,13 @@ Przestrzeń pozagardłowa leży między gardłem a **powięzią przedkręgową s
 - ~ Z tego samego powodu bardzo szybko szerzą się tu ropnie pozagardłowe, np. po przebiciu tylnej ściany gardła ością. Ropa łatwo spływa do klatki piersiowej, do śródpiersia tylnego, nawet do przepony.
 
 ## Sąsiedztwo ścian bocznych (s. 153–154)
-Najważniejsze jest sąsiedztwo ścian bocznych z wielkimi naczyniami i nerwami szyi. Ogólnie: im wyżej na ścianie bocznej, tym więcej tworów się tu skupia, ale tym dalej leżą one od gardła.
+Najważniejsze jest sąsiedztwo ścian bocznych z wielkimi naczyniami i nerwami, które biegną na szyi ku czaszce albo od niej w dół. Ogólnie: im wyżej na ścianie bocznej, tym więcej tworów się tu skupia, ale tym dalej leżą one od gardła.
 
 Wszystkie trzy części gardła graniczą bocznie z **przestrzenią przygardłową**. Jest ona wypełniona tkanką łączną i to w niej biegną wielkie naczynia i nerwy.
 
 | Część gardła | Sąsiedztwo ściany bocznej |
 | krtaniowa | tętnica szyjna wspólna zbliża się do samej ściany i oddziela ją od żyły szyjnej wewnętrznej; nerw błędny leży ku tyłowi od obu tych naczyń; do gardła przylega też tylny obwód obu płatów gruczołu tarczowego |
-| ustna | tętnica szyjna wewnętrzna u początku zagina się nieco przyśrodkowo i zbliża do ściany gardła, leży jednak ku tyłowi od migdałka, 1–2 cm od niego; bocznie od niej żyła szyjna wewnętrzna, a między nimi nerw błędny; tętnica językowa przylega do zwieracza środkowego |
+| ustna | tętnica szyjna wewnętrzna u początku zagina się nieco przyśrodkowo i zbliża do ściany gardła, leży jednak ku tyłowi od migdałka, 1–2 cm od niego; od strony bocznej przylega do niej żyła szyjna wewnętrzna, a między nimi biegnie nerw błędny; tętnica językowa przylega do zwieracza środkowego |
 | nosowa | w przestrzeni przygardłowej: tętnica szyjna wewnętrzna (nie przylega do ściany) nieco do przodu i przyśrodkowo od żyły szyjnej wewnętrznej; dokoła tętnicy układają się cztery ostatnie nerwy mózgowe (językowo-gardłowy, błędny, dodatkowy, podjęzykowy), a ku tyłowi od niej biegnie pień współczulny, objęty powięzią przedkręgową szyi |
 
 Cztery ostatnie nerwy mózgowe otaczają tętnicę szyjną wewnętrzną tylko tuż po wyjściu z czaszki. Ku dołowi układ ten szybko się zmienia: przy tętnicy pozostają nerw błędny i pień współczulny, a nerwy językowo-gardłowy, dodatkowy i podjęzykowy odsuwają się od niej już wysoko w przestrzeni przygardłowej. Wzdłuż żyły szyjnej wewnętrznej ciągnie się łańcuch węzłów chłonnych szyjnych głębokich.

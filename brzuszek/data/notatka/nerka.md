@@ -68,14 +68,14 @@ Nerka dorosłego jest gładka, natomiast nerka płodu, noworodka i małego dziec
 
 Płat ma postać stożka: zaokrągloną podstawę zwraca na zewnątrz, wierzchołek ku kielichowi mniejszemu. Płatów jest 10–20. Oddzielają je wcięcia, a pod każdym wcięciem leży w głębi słup nerkowy.
 
-Powierzchnia wygładza się dopiero w pierwszych latach życia, ponieważ nefrony, czyli wydzielnicze części kanalików nerkowych, rosną i różnicują się jeszcze po urodzeniu. Kora silnie przy tym grubieje i wyrównuje nierówności. Mniej więcej od 4. roku po wcięciach zostają najwyżej ślady i nerka zwykle traci budowę płatowatą. Czasem jednak wcięcia międzypłatowe utrzymują się i u dorosłego; mówi się wtedy o **nerce płatowatej** (*ren lobatus*).
+Powierzchnia wygładza się dopiero w pierwszych latach życia. Nefrony, czyli wydzielnicze części kanalików nerkowych, tworzą się bowiem w obwodowej części kory aż do końca okresu płodowego, a rosną i różnicują się jeszcze po urodzeniu. Kora silnie przy tym grubieje i wyrównuje nierówności. Mniej więcej od 4. roku po wcięciach zostają najwyżej ślady i nerka zwykle traci budowę płatowatą. Czasem jednak wcięcia międzypłatowe utrzymują się i u dorosłego; mówi się wtedy o **nerce płatowatej** (*ren lobatus*).
 
 - ~ U niektórych ssaków, na przykład u wieloryba i niedźwiedzia, jest odwrotnie: z wiekiem wcięcia stają się coraz wyraźniejsze. Nerka może się tam składać z wielu małych płatów (*renculi*), a każdy z nich jest małą, odrębną nerką.
 
 ### Położenie (s. 176)
 Nerki leżą na tylnej ścianie brzucha po obu stronach kręgosłupa, w okolicy lędźwiowej, na wysokości **dwóch dolnych kręgów piersiowych i trzech górnych lędźwiowych**. Są największymi narządami przestrzeni zaotrzewnowej. Zajmują jej górną część, otoczone tkanką łączną. Do ich końców górnych przylegają **nadnercza**.
 
-**Nerka lewa leży zwykle wyżej niż prawa** – o połowę do całej wysokości trzonu kręgu.
+**Nerka lewa leży zwykle wyżej niż prawa** – mniej więcej o połowę do całej wysokości trzonu kręgu.
 
 >? [Dlaczego nerka prawa leży niżej] Patrząc na dorosłego, można by sądzić, że spycha ją wątroba. Według Bochenka przyczyna jest jednak inna: nerka lewa rośnie zwykle nieco silniej i dlatego sięga wyżej. Wątroba może co najwyżej później hamować wzrastanie nerki prawej ku górze.
 
@@ -96,7 +96,7 @@ Tabela podaje zwykłe poziomy u człowieka leżącego; w postawie stojącej nerk
 | żebra, na których spoczywa zwykle górna 1/3 nerki | 11. i 12. | 12.; na 11. zachodzi tylko nieznacznie |
 | wnęka (mniej więcej) | 1. kręg lędźwiowy | 2. kręg lędźwiowy |
 | koniec dolny | chrząstka między 2. a 3. kręgiem lędźwiowym | połowa wysokości 3. kręgu lędźwiowego |
-| odległość końca dolnego od grzebienia biodrowego (u kobiety nieco mniejsza) | około 4–5 cm | około 3 cm |
+| przeciętna odległość końca dolnego od grzebienia biodrowego (u kobiety nieco mniejsza) | około 4–5 cm | około 3 cm |
 
 ### Zmienność położenia i wiek (s. 184)
 Położenie nerek względem kośćca jest osobniczo bardzo zmienne. W skrajnych przypadkach, jeszcze prawidłowych, biegun górny może sięgać aż trzonu 10. kręgu piersiowego, a dolny może zejść poniżej poziomu grzebienia biodrowego. Położenie niskie zdarza się częściej niż wysokie, a u kobiet częściej niż u mężczyzn: nerka prawa dochodzi do grzebienia biodrowego u 11% mężczyzn i aż u 40% kobiet.
@@ -204,7 +204,7 @@ Umocowanie to nie jest jednak bezwzględne. Nerka **lewa** jest umocowana silnie
 Każda nerka trochę się porusza i jest to prawidłowe. Podczas wdechu obniża się, a podczas wydechu wraca ku górze. Zmienia też położenie razem z ciałem: w postawie stojącej opada, w leżącej leży wyżej. Przesunięcie wynosi zwykle **od połowy do całej wysokości kręgu (1–3 cm)**, a w skrajnych przypadkach dochodzi do dwóch wysokości kręgów.
 
 ### Opadnięcie nerki (s. 180)
-Silniejsze przesunięcie ku dołowi to nabyta zmiana położenia, czyli **opadnięcie nerki** (*ptosis renis*). Nerkę opadniętą nazywa się też **wędrującą** albo **ruchomą** (*ren mobilis*); Bochenek zaznacza, że nazwy te nie są zupełnie ścisłe. Nerka wędrująca może zejść aż do dołu biodrowego, a nawet do miednicy małej.
+Czasem nerka przesuwa się ku dołowi silniej niż w warunkach prawidłowych. Jest to już nabyta zmiana położenia, czyli **opadnięcie nerki** (*ptosis renis*). Nerkę opadniętą nazywa się też **wędrującą** albo **ruchomą** (*ren mobilis*); Bochenek zaznacza, że nazwy te nie są zupełnie ścisłe. Nerka wędrująca może zejść aż do dołu biodrowego, a nawet do miednicy małej.
 
 **Główną przyczyną jest zmniejszenie ciśnienia wewnątrzbrzusznego.** Sprzyjają opadaniu:
 
@@ -242,7 +242,7 @@ Zmianę nabytą i wrodzoną zawsze da się odróżnić:
 | kształt | prawidłowy | przeważnie zmieniony |
 | tętnica nerkowa | wydłużona, ale odchodzi od aorty w zwykłym miejscu | odchodzi od najbliższego pnia: z dolnego końca aorty, z tętnicy biodrowej wspólnej albo z tętnicy krzyżowej pośrodkowej (środkowej) |
 | żyła nerkowa | wydłużona, uchodzi w zwykłym miejscu, do środkowego odcinka żyły głównej dolnej | uchodzi do początkowej części żyły głównej dolnej albo jeszcze niżej, do żyły biodrowej wspólnej |
-| moczowód | ma zwykłą długość | stosunkowo krótki, tym krótszy, im niżej leży nerka |
+| moczowód | zawsze ma zwykłą długość | stosunkowo krótki, tym krótszy, im niżej leży nerka |
 
 ## Stosunek do otrzewnej i narządów sąsiednich (s. 185–189)
 Z tyłu sąsiedzi obu nerek są tacy sami: przepona i mięśnie tylnej ściany brzucha. Z przodu nerka prawa i lewa mają różnych sąsiadów, a otrzewna pokrywa je tylko częściowo.
@@ -256,7 +256,7 @@ Poniżej przepony powierzchnia tylna przylega do mięśni tylnej ściany brzucha
 
 - wąski pas mięśnia lędźwiowo-udowego (*m. psoas major*) – *area pro m. psoas majore*;
 - środkowy, **najszerszy** pas mięśnia czworobocznego lędźwi (*m. quadratus lumborum*) – *area pro m. quadrato lumborum*;
-- boczny pas rozcięgna początkowego mięśnia poprzecznego brzucha (*m. transversus abdominis*), czyli powięzi grzbietowo-lędźwiowej – *area pro tendine m. transversi abdominis*.
+- boczny pas rozcięgna początkowego mięśnia poprzecznego brzucha (*m. transversus abdominis*), czyli powięzi grzbietowo-lędźwiowej (lędźwiowo-grzbietowej) – *area pro tendine m. transversi abdominis*.
 
 Powierzchnię tylną krzyżują naczynia i nerwy, które biegną skośnie w bok i ku dołowi:
 
@@ -412,12 +412,12 @@ W jednej nerce jest **1–1,5 miliona nefronów**.
 Mocz płynie przez kanalik następującą drogą:
 
 - **ciałko nerkowe** – leży w korze; tu nefron się zaczyna;
-- **część główna** – biegnie kręto przez korę;
+- **część główna** (*pars principalis*) – biegnie kręto przez korę;
 - **pętla Henlego** – schodzi prosto do rdzenia i wraca do kory, w pobliże swojego ciałka;
 - **wstawka** – robi w korze jeszcze kilka skrętów i łączy się z cewką zbiorczą;
 - **cewka zbiorcza** – prowadzi prosto przez rdzeń do brodawki.
 
-Światło i budowa kanalika zmieniają się bardzo w kolejnych odcinkach. Części kanalików położone w korze mają drogę krętą, położone w rdzeniu – prostą. Stąd przede wszystkim bierze się różnica między korą a rdzeniem, widoczna gołym okiem.
+Światło, budowa i czynność kanalika zmieniają się bardzo w kolejnych odcinkach. Części kanalików położone w korze mają drogę krętą, położone w rdzeniu – prostą. Stąd przede wszystkim bierze się różnica między korą a rdzeniem, widoczna gołym okiem.
 
 ### Ciałko nerkowe (s. 194–195)
 **Ciałko nerkowe** (*corpusculum renis s. Malpighi*) jest tworem kulistym o średnicy około **100–300 µm**, a więc dostrzegalnym gołym okiem. Składa się z dwóch części:
@@ -478,7 +478,7 @@ Część gruba wstępuje w obu rodzajach pętli z powrotem do kory, w pobliże c
 
 **Wstawka** robi kilka skrętów w labiryncie kory; dawniej nazywano ją kanalikiem krętym II rzędu (*tubulus contortus II ordinis*). Stopniowo przybiera budowę cewki zbiorczej i w nią przechodzi.
 
-- ~ Mikroskop elektronowy pokazał (badania Sjöstranda), że komórka części głównej jest bardzo złożona. Nad jądrem leży najczęściej wewnętrzny aparat siateczkowy (ciałka Golgiego i błonki plazmatyczne). W dolnej części komórki stoją palisadowato liczne, długie mitochondria. Od podstawy wnikają między nie podwójne błonki plazmatyczne, które tworzą dla nich osobne pomieszczenia. Rąbek szczoteczkowy to bardzo cienkie rureczki, zamknięte na obu końcach; w głąb cytoplazmy odchodzą od nich nitkowate korzonki.
+- ~ Mikroskop elektronowy pokazał (badania Sjöstranda), że cytoplazma komórki części głównej ma bardzo złożoną budowę. Nad jądrem leży najczęściej wewnętrzny aparat siateczkowy (ciałka Golgiego i błonki plazmatyczne). W dolnej części komórki stoją palisadowato liczne, długie mitochondria. Od podstawy wnikają między nie podwójne błonki plazmatyczne, które tworzą dla nich osobne pomieszczenia. Rąbek szczoteczkowy to bardzo cienkie rureczki, zamknięte na obu końcach; w głąb cytoplazmy odchodzą od nich nitkowate korzonki.
 
 ### Cewka zbiorcza (s. 199–200)
 **Cewka zbiorcza**, czyli **prosta** (*tubulus rectus*), jest dalszym ciągiem wstawki: na każdą wstawkę przypada jedna, a zaczyna się na granicy promienia rdzeniowego. Cewki zbiorcze są przewodami wyprowadzającymi nerki, takimi jak przewody innych gruczołów. Biegną prosto, najpierw w promieniu rdzeniowym, potem w piramidzie. Po drodze łączą się parami, mniej więcej **siedem razy** z rzędu, i stają się coraz grubsze.
@@ -501,9 +501,9 @@ Przez obie nerki przepływa na dobę około 500–600 litrów krwi. Właściwym 
 - **zwracają krwi składniki**, które ustrój musi zatrzymać: cukier oraz większą część jonów sodu, potasu i chloru;
 - **wydalają do moczu** także substancje, których w moczu pierwotnym jeszcze nie było, na przykład amoniak.
 
-Ilość moczu waha się u dorosłego od 0,5 do 4 litrów na dobę i zależy od gospodarki wodnej: z jednej strony od wody przyjętej z jedzeniem i piciem, z drugiej od wody traconej z potem i z wydychanym powietrzem. Nerki wydalają mocz bez przerwy, ale nierównomiernie: najmniej nocą, podczas snu, między godziną 2 a 5, najwięcej w pierwszych godzinach po przebudzeniu.
+Ilość moczu waha się u zdrowego dorosłego od 0,5 do 4 litrów na dobę i zależy od gospodarki wodnej: z jednej strony od wody przyjętej z jedzeniem i piciem, z drugiej od wody traconej z potem i z wydychanym powietrzem. Nerki wydalają mocz bez przerwy, ale nierównomiernie: najmniej nocą, podczas snu, między godziną 2 a 5, najwięcej w pierwszych godzinach po przebudzeniu.
 
-- ~ Mocz jest klarowny i żółty; jak silnie, zależy od ilości i stężenia jego barwników. Ciężar właściwy moczu wynosi najczęściej 1,015–1,020, a skrajne wartości to 1,002–1,040. Nerka wytwarza mocz już w życiu płodowym, dlatego pęcherz noworodka jest wypełniony.
+- ~ Mocz jest klarowny i żółty; jak silnie, zależy od ilości i stężenia jego barwników. Ciężar właściwy moczu wynosi najczęściej 1,015–1,020, a skrajne wartości to 1,002–1,040. Nerka działa już w życiu płodowym, choć w niewielkim stopniu: wytwarza mocz i dlatego pęcherz noworodka jest wypełniony.
 
 ## Naczynia nerki (s. 203–205; t. V, s. 369–371, 529–530)
 ### Tętnica nerkowa (s. 203; t. V, s. 369–370)
@@ -539,7 +539,7 @@ Przy wnęce tętnica nerkowa dzieli się na jedną lub parę gałęzi przednich,
 
 Dalej krew płynie z zatoki ku powierzchni nerki kolejno przez:
 
-- **tętnice międzypłatowe** (*aa. interlobares*) – powstają w zatoce z podziału gałęzi przednich i tylnych; po 4–5 z każdej strony wstępuje w słupy nerkowe, między piramidy;
+- **tętnice międzypłatowe** (*aa. interlobares*) – powstają w zatoce, zazwyczaj z podziału gałęzi przednich i tylnych; po 4–5 z każdej strony wstępuje w słupy nerkowe, między piramidy;
 - **tętnice łukowate** (*aa. arciformes*) – krótkie przedłużenia międzypłatowych, które na wysokości podstawy piramidy zakręcają i biegną na niej tylko nieco łukowato; są to **tętnice końcowe** i nie łączą się z sąsiednimi;
 - **tętnice międzyzrazikowe** (*aa. interlobulares*) – odchodzą od łukowatych i biegną promieniście przez korę ku powierzchni nerki; nazwę mają stąd, że wyznaczają granice zrazików;
 - **naczynia doprowadzające** (*vasa afferentia*) – od tętnic międzyzrazikowych do kłębków;
@@ -584,7 +584,7 @@ Najważniejszym zespoleniem jest **łuk tętniczy okołonerkowy**. Obejmuje on b
 
 Żyły łukowate, inaczej niż tętnice, w pełni zasługują na swoją nazwę: tworzą na podstawie piramid **prawdziwe arkady**, które łączą sąsiednie żyły międzypłatowe. Przypominają w tym arkady naczyniowe jelit.
 
-Z sieci naczyniowej torebki włóknistej i z powierzchownej części kory zbierają krew **żyłki gwiazdowate** (*venulae stellatae*), nazwane tak od gwiazdowatego układu. Ich pnie mają wiele gładkich komórek mięśniowych. Uchodzą do żył międzyzrazikowych.
+Z sieci naczyniowej torebki włóknistej i z powierzchownej części kory zbierają krew **żyłki gwiazdowate** (*venulae stellatae*, *venae stellatae*), nazwane tak od gwiazdowatego układu. Ich pnie mają wiele gładkich komórek mięśniowych. Uchodzą do żył międzyzrazikowych.
 
 **Żyła nerkowa** jest po każdej stronie przeważnie jednym pniem. Powstaje we wnęce z około 5–6 gałęzi. Ma **8–10 mm średnicy**, zwykle więcej niż tętnica. Biegnie poprzecznie, w stronę przyśrodkową, i uchodzi do żyły głównej dolnej na jej bocznym obwodzie, mniej więcej przy chrząstce między 1. a 2. kręgiem lędźwiowym. Lewa jest nie tylko dłuższa, lecz także nieco grubsza od prawej. Zastawek żyła nerkowa nie ma; rzadko zdarzają się one w samym ujściu.
 
@@ -600,7 +600,7 @@ W nerce są też **zespolenia tętniczo-żylne** – krótkie połączenia, któ
 - na powierzchni nerki, w torebce włóknistej.
 
 ### Krążenie czynnościowe i odżywcze (s. 204)
-Tak jak w wątrobie i w płucach, próbowano podzielić unaczynienie nerki na dwa obiegi: **czynnościowy** (*vasa publica*), do którego zaliczano kłębki, i **odżywczy** (*vasa privata*), czyli naczynia włosowate kanalików. Ściśle rozdzielić się ich jednak nie da. Mocz powstaje nie tylko w kłębkach, lecz także w dalszych odcinkach nefronu, więc naczynia włosowate kory nie służą wyłącznie odżywianiu kanalików.
+Tak jak w wątrobie i w płucach, próbowano podzielić unaczynienie nerki na dwa obiegi: **czynnościowy** (*vasa publica*), do którego zaliczano kłębki, i **odżywczy** (*vasa privata*), czyli naczynia włosowate kanalików. Ściśle rozdzielić się ich jednak nie da. Mocz powstaje nie tylko w kłębkach: wielki udział mają w tym także dalsze odcinki nefronu. Naczynia włosowate kory nie służą więc wyłącznie odżywianiu kanalików.
 
 ### Odpływ chłonki (s. 190, 205)
 Główny odpływ chłonki idzie przez zatokę i wnękę do drobnych **węzłów nerkowych**, które leżą w korzeniu nerki przy żyłach. Dalszą stacją są **węzły lędźwiowe**, położone z przodu i po bokach aorty i żyły głównej dolnej.

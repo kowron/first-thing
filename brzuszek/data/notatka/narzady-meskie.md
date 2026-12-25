@@ -50,13 +50,13 @@ W jednym wytrysku jest około **3–3,5 ml** nasienia, a w nim **200–300 milio
 - ~ Tuż po wydostaniu się do pochwy plazma nasienia ścina się w galaretowatą masę i unieruchamia plemniki. Po kilkunastu minutach staje się znowu płynna, a plemniki odzyskują ruch. Ścinanie i upłynnianie to dzieło enzymów zawartych w nasieniu.
 
 ### Plemniki i ich ruch (s. 246, 248–249)
-**Plemniki** (*spermia s. spermatozoa*; „zoon” znaczy istota żywa) są drobnymi komórkami przystosowanymi do poruszania się, bo mają odszukać komórkę jajową i doprowadzić do niej to, co istotne dla dziedziczności. Plemnik ma około **60 µm** długości (60 tysięcznych milimetra) i trzy części:
+**Plemniki** (*spermia s. spermatozoa*; „zoon” znaczy istota żywa, zwierzę) są drobnymi komórkami przystosowanymi do poruszania się, bo mają odszukać komórkę jajową i doprowadzić do niej to, co istotne dla dziedziczności. Plemnik ma około **60 µm** długości (60 tysięcznych milimetra) i trzy części:
 
 - **główka** – długości około 4,5 µm, eliptyczna, a widziana z boku gruszkowata; na małej przestrzeni mieści bardzo zagęszczoną chromatynę;
 - **szyjka** – krótka; leżą w niej oba centrosomy;
-- **witka** – część najdłuższa. Zaczyna się wstawką, która zawiera mitochondria, dalej jest część główna, objęta osłonką z cytoplazmy, a na końcu część naga, bez osłonki. Biczujące i wężowate ruchy witki poruszają cały plemnik.
+- **witka** – część najdłuższa, zbudowana z włókna osiowego. Zaczyna się wstawką, która zawiera mitochondria, dalej jest część główna, w której włókno obejmuje osłonka z cytoplazmy, a na końcu część naga, bez osłonki. Biczujące i wężowate ruchy witki poruszają cały plemnik.
 
-W jądrze i w najądrzu plemniki nie potrafią się jeszcze poruszać. Ze światła cewki krętej przechodzą do cewki prostej, siatki jądra i wreszcie do najądrza; w nim zatrzymują się na dłużej i dojrzewają. Resztę drogi przebywają dopiero w czasie wytrysku, a **ruchliwe stają się po zetknięciu z plazmą nasienia**. W ciągu sekundy przebywają wtedy około 60 µm, a więc mniej więcej tyle, ile same mierzą.
+W jądrze i w najądrzu plemniki nie potrafią się jeszcze poruszać. Ze światła cewki krętej przechodzą do cewki prostej, siatki jądra i wreszcie do najądrza; w nim zatrzymują się na dłużej i dojrzewają. Resztę drogi przebywają dopiero w czasie wytrysku, czyli pod koniec stosunku płciowego, a **ruchliwe stają się po zetknięciu z plazmą nasienia**. W ciągu sekundy przebywają wtedy około 60 µm, a więc mniej więcej tyle, ile same mierzą.
 
 W drogach płciowych kobiety plemniki dzięki własnym ruchom przechodzą z pochwy przez macicę do jajowodu; w jego dalszej części, w bańce, mogą spotkać komórkę jajową i ją zapłodnić. Od ujścia macicy do bańki jajowodu mają do przebycia około 15 cm. Ich ruchliwość zależy tam od środowiska:
 
@@ -267,9 +267,9 @@ Gwiazdowaty kształt światła przewodzików bierze się stąd, że między pola
 - ~ Od nabłonka siatki jądra nabłonek przewodzików odcina się wyraźnie, a w nabłonek przewodu najądrza przechodzi stopniowo.
 
 ### Czynność (s. 256–257)
-Najądrze jest zarówno **zbiornikiem plemników**, jak i **narządem wydzielniczym**. Przejście do niego ułatwia plemnikom ciśnienie panujące w jądrze. Wypełniają one przewód najądrza i pozostają w nim w spoczynku, dzięki czemu nie zużywają się przedwcześnie. Działa na nie wydzielina nabłonka przewodu i dopiero tutaj uzyskują pełną dojrzałość. Za główny magazyn uważa się ogon najądrza.
+Najądrze jest zarówno **zbiornikiem plemników**, jak i **narządem wydzielniczym**. Przejście do niego ułatwia plemnikom ciśnienie panujące w jądrze. Wypełniają one przewód najądrza i pozostają w nim w spoczynku, dzięki czemu nie zużywają się przedwcześnie. Działa na nie swoista wydzielina nabłonka przewodu i dopiero tutaj uzyskują pełną dojrzałość. Za główny magazyn uważa się ogon najądrza.
 
-Podczas wytrysku perystaltyczny skurcz mięśniówki przewodu przesuwa plemniki do nasieniowodu. Ze stanu spoczynku wychodzą one dopiero wtedy, gdy zetkną się z zasadową wydzieliną gruczołu krokowego: uzyskują wtedy pełną zdolność ruchu, potrzebną do przebycia dróg płciowych kobiety. Podobnie działa przypuszczalnie wydzielina pęcherzyków nasiennych.
+Podczas wytrysku perystaltyczny skurcz mięśniówki przewodu przesuwa plemniki do nasieniowodu. Ze stanu spoczynku wychodzą one dopiero wtedy, gdy zetkną się z zasadową wydzieliną gruczołu krokowego: uzyskują wtedy pełną zdolność ruchu, potrzebną do przebycia dróg płciowych kobiety aż do miejsca zapłodnienia. Podobnie działa przypuszczalnie wydzielina pęcherzyków nasiennych.
 
 - ~ Zapas plemników się wyczerpuje: jeżeli w ciągu 12 godzin dochodzi do trzech wytrysków, w trzecim plemników już nie ma. Najądrze wypełnia się na nowo przez około 2 dni.
 - ~ Długa, cienka cewa jest lepszym zbiornikiem niż worek: wszystkie plemniki leżą blisko ściany, są więc jednakowo odżywiane i jednakowo działa na nie wydzielina, a skurcz mięśni łatwiej opróżnia cewę niż worek.
@@ -283,7 +283,7 @@ Najądrze zaopatrują te same tętnice i żyły co jądro: tętnica jądrowa, kt
 
 Wyprostowany nasieniowód ma **50–60 cm**, ale jego początkowy odcinek jest kręty, więc droga, którą przebywa, wynosi mniej więcej 2/3 tej długości. Prawie wszędzie jest **walcowaty**, grubości około **3 mm**, o świetle szerokości tylko **0,5 mm**. Wyjątkiem jest krótki odcinek przed gruczołem krokowym, bańka: jego światło jest znacznie szersze, a ściana miejscami się wypukla, miejscami zwęża.
 
-Ściana nasieniowodu jest bardzo gruba w stosunku do światła, a sam przewód jest **twardy**, znacznie twardszy od innych tworów, z którymi biegnie. Dzięki temu łatwo go odróżnić dotykiem: chwytając powrózek nasienny kciukiem i palcem wskazującym u wyjścia z kanału pachwinowego, wyraźnie wyczuwa się twardy nasieniowód. Chirurg z łatwością ustala w ten sposób jego położenie i stosunek do sąsiednich tworów.
+Ściana nasieniowodu jest bardzo gruba w stosunku do światła, a sam przewód jest **twardy**, znacznie twardszy od innych tworów, z którymi biegnie. Dzięki temu także u żywego człowieka można go odróżnić dotykiem: chwytając powrózek nasienny kciukiem i palcem wskazującym u wyjścia z kanału pachwinowego, wyraźnie wyczuwa się w nim nasieniowód. Chirurg z łatwością ustala w ten sposób jego położenie i stosunek do sąsiednich tworów.
 
 ### Części i zgięcia (s. 259)
 @fig nasieniowod-przebieg | Przebieg nasieniowodu (*ductus deferens*) w prawej połowie miednicy, widok od strony przyśrodkowej: cztery części i trzy zgięcia.
@@ -345,7 +345,7 @@ Obie bańki leżą na dnie pęcherza, **między nim a odbytnicą**, przyśrodkow
 U dolnego końca bańki dochodzi do niej przewód wydalający pęcherzyka nasiennego. Od tego miejsca droga nasienia nazywa się **przewodem wytryskowym** (*ductus ejaculatorius*). Przewód wytryskowy ma **2 cm** długości. Wchodzi w gruczoł krokowy przez poprzeczną rynienkę w tylnej części jego podstawy i przenika przez jego **tylno-górną część**, kierując się ku dołowi i do przodu. Jego światło jest w porównaniu z bańką wąskie: na początku ma **1 mm**, a ku ujściu zwęża się do **0,2 mm**. Klinowaty kawałek gruczołu między przewodami wytryskowymi a cewką to **cieśń gruczołu krokowego** (*isthmus prostatae*), czyli płat środkowy.
 @fig nasieniowod-banka | Bańki nasieniowodów i pęcherzyki nasienne od tyłu; niżej wzgórek nasienny (*colliculus seminalis*) z ujściami przewodów wytryskowych.
 
-Prawy i lewy przewód wytryskowy leżą tuż obok siebie i uchodzą, każdy drobną szczelinką, na **wzgórku nasiennym** (*colliculus seminalis*). Wzgórek jest wyniosłością błony śluzowej na tylnej ścianie części sterczowej cewki moczowej, w połowie długości tej części. U swego końca oba przewody obejmują nieparzyste, podłużne, szczelinowate wpuklenie głębokości do 1 cm – **łagiewkę sterczową** (*utriculus prostaticus*). Na wzgórku łagiewka otwiera się więc pośrodku, a ujścia przewodów, prawe i lewe, leżą po jej bokach. Oba ujścia oplatają sploty żylne i włókna sprężyste.
+Prawy i lewy przewód wytryskowy leżą tuż obok siebie i uchodzą, każdy drobną szczelinką, na **wzgórku nasiennym** (*colliculus seminalis*). Wzgórek jest małą wyniosłością błony śluzowej na tylnej ścianie części sterczowej cewki moczowej, w połowie długości tej części. U swego końca oba przewody obejmują nieparzyste, podłużne, szczelinowate wpuklenie głębokości do 1 cm – **łagiewkę sterczową** (*utriculus prostaticus*). Na wzgórku łagiewka otwiera się więc pośrodku, a ujścia przewodów, prawe i lewe, leżą po jej bokach. Oba ujścia oplatają sploty żylne i włókna sprężyste.
 
 W ścianie przewodu wytryskowego odróżnia się:
 
@@ -370,7 +370,7 @@ Bańki i pęcherzyki nasienne otrzymują ponadto gałązki tętnicy odbytniczej 
 **Pęcherzyki nasienne** (*vesiculae seminales*), prawy i lewy, są **gruczołami**, zawsze wypełnionymi własną wydzieliną, która rozcieńcza nasienie i pobudza ruchy plemników. Po każdej stronie pęcherzyk łączy się z bańką nasieniowodu i uchodzi do przewodu wytryskowego. Plemniki mogą się do niego przedostawać, ale pęcherzyki **nie są zbiornikami nasienia** (*receptacula seminis*), jak dawniej sądzono. Rozwijają się jako boczne wypustki nasieniowodów, a ściślej przewodów pranercza, z których nasieniowody powstały.
 
 ### Kształt i wymiary (s. 264)
-Pęcherzyk nasienny ma kształt **gruszkowaty, podługowaty**, spłaszczony od przodu ku tyłowi, o powierzchni **guzkowatej**. Koniec górny jest szerszy i przytępiony, dolny – węższy, zaostrzony i zwrócony ku podstawie gruczołu krokowego. Długa oś biegnie zwykle skośnie: od góry, boku i tyłu ku dołowi, przyśrodkowo i do przodu.
+Pęcherzyk nasienny ma kształt **gruszkowato-podługowaty**, spłaszczony od przodu ku tyłowi, o powierzchni **guzkowatej**. Koniec górny jest szerszy i przytępiony, dolny – węższy, zaostrzony i zwrócony ku podstawie gruczołu krokowego. Długa oś biegnie zwykle skośnie: od góry, boku i tyłu ku dołowi, przyśrodkowo i do przodu.
 
 Prawdziwy kształt narządu widać dopiero po zdjęciu łącznotkankowej torebki. Okazuje się wtedy, że jest to **jedna długa, zygzakowato zwinięta cewa** z licznymi bocznymi uchyłkami, u górnego końca zwykle zagięta; dlatego na jednym przekroju poprzecznym widać kilka jej uchyłków. Jeden koniec cewy jest ślepy, drugi mocno się zwęża i staje się **przewodem wydalającym** (*ductus excretorius*), którym pęcherzyk uchodzi do początku przewodu wytryskowego.
 
@@ -388,7 +388,7 @@ Pęcherzyki nasienne leżą **nad tylną częścią gruczołu krokowego, między
 
 - **Powierzchnia przednia** przylega do dna pęcherza moczowego i łączy się z nim tkanką łączną.
 - **Powierzchnia tylna** przylega w znacznej części do odbytnicy, od której dzieli ją tylko warstwa tkanki łącznej.
-- **Brzeg przyśrodkowy** sąsiaduje z bańką nasieniowodu.
+- **Brzeg przyśrodkowy** przylega do biegnącej wzdłuż niego bańki nasieniowodu.
 - **Brzeg boczny** zbliża się do ściany miednicy małej, którą tworzy tu boczna część dźwigacza odbytu.
 - **Koniec górny** styka się od strony bocznej z końcowym odcinkiem moczowodu.
 - **Koniec dolny** zwęża się w przewód wydalający.
@@ -402,7 +402,7 @@ Dzięki sąsiedztwu z odbytnicą pęcherzyki, tak samo jak bańki nasieniowodów
 ### Ściana i wydzielina (s. 264–265)
 Ściana pęcherzyka jest zbudowana podobnie jak ściana bańki nasieniowodu, ale jest **cieńsza**. Ma łącznotkankową osłonkę zewnętrzną, błonę mięśniową ułożoną w trzy pokłady i bladą błonę śluzową o **brązowoszarawym** zabarwieniu. Błona śluzowa wyściela zarówno główny, pokręcony przewód, jak i boczne uchyłki. Przegrody między uchyłkami są przeważnie sprężyste; włókien klejodajnych i gładkich komórek mięśniowych mają niewiele.
 
-Wydzielina jest płynna, **żółtawa** i bogata w różne enzymy; zawiera cukier – fruktozę, którą zużywają plemniki – a także kwas cytrynowy, witaminę C i inne związki. Niski, wałeczkowaty nabłonek pęcherzyka wypełniają żółte ziarenka barwnika, które wchodzą w skład tej wydzieliny.
+Wydzielina jest płynna, **żółtawa** i bogata w różne enzymy; zawiera cukier – fruktozę, którą zużywają plemniki – a także kwas cytrynowy, witaminę C oraz inne związki, zarówno organiczne, jak i nieorganiczne. Niski, wałeczkowaty nabłonek pęcherzyka wypełniają żółte ziarenka barwnika, które wchodzą w skład tej wydzieliny.
 
 - ~ Usunięcie pęcherzyków nasiennych w znacznej większości przypadków prowadzi do bezpłodności.
 
@@ -441,7 +441,7 @@ Drogi nasienia powstają z pranercza: z jego **kanalików** i z jego **przewodu*
 Błona śluzowa bańki, pęcherzyka nasiennego i przewodu wytryskowego silnie się fałduje, a pęcherzyk ponadto znacznie się wydłuża i skręca. Stąd bierze się późniejsza, zwinięta cewa.
 
 ### Losy przewodu przypranerczowego (s. 236)
-**Przewód przypranerczowy** (*ductus paramesonephricus s. Mülleri*) powstaje u obu płci, ale u mężczyzny prawie w całości zanika. Pojawia się w 6. tygodniu życia zarodka jako lejkowate wpuklenie nabłonka otrzewnej na górnej bocznej powierzchni fałdu pranercza. Najpierw biegnie równolegle do przewodu pranercza, bocznie od niego, niżej krzyżuje go od strony brzusznej. Dalej wchodzi w poprzeczny fałd otrzewnej – przegrodę moczowo-płciową (*septum urogenitale*). W linii pośrodkowej oba przewody, prawy i lewy, zrastają się w jeden, który uchodzi do zatoki moczowo-płciowej między ujściami przewodów pranercza. U zarodka żeńskiego jest to kanał maciczno-pochwowy.
+**Przewód przypranerczowy** (*ductus paramesonephricus s. Mülleri*) powstaje u obu płci, ale u mężczyzny prawie w całości zanika. Pojawia się w 6. tygodniu życia zarodka jako lejkowate wpuklenie nabłonka otrzewnej na górnej bocznej powierzchni fałdu pranercza, a potem wydłuża się w przewód. Najpierw biegnie równolegle do przewodu pranercza, bocznie od niego, niżej krzyżuje go od strony brzusznej. Dalej wchodzi w poprzeczny fałd otrzewnej – przegrodę moczowo-płciową (*septum urogenitale*). W linii pośrodkowej oba przewody, prawy i lewy, zrastają się w jeden, który uchodzi do zatoki moczowo-płciowej między ujściami przewodów pranercza. U zarodka żeńskiego jest to kanał maciczno-pochwowy.
 
 U płci męskiej przewody przypranerczowe zanikają jeszcze w życiu płodowym. Zostają po nich tylko **przyczepek jądra** i **łagiewka sterczowa**. U płci żeńskiej jest odwrotnie: zanikają przewody pranercza, a przypranerczowe silnie się rozrastają i różnicują.
 
@@ -450,12 +450,12 @@ W sąsiedztwie jądra i najądrza oraz w gruczole krokowym leży kilka **tworów
 
 | Twór szczątkowy | Z czego pozostał | Odpowiednik u kobiety |
 | przyczepek jądra | z przewodu przypranerczowego (Müllera) | koniec boczny jajowodu |
-| przyczepek najądrza | przypuszczalnie z krótkiego, początkowego odcinka przewodu pranercza (Wolffa) | przyczepek pęcherzykowaty (s. 377) |
+| przyczepek najądrza | przypuszczalnie z bardzo krótkiego, początkowego odcinka przewodu pranercza (Wolffa) | przyczepek pęcherzykowaty (s. 377) |
 | przyjądrze | z dolnej grupy kanalików pranercza | przyjajnik |
 | przewodziki zbaczające | z kanalików pranercza | – |
 | łagiewka sterczowa | z dolnych, złączonych części przewodów przypranerczowych | pochwa |
 
-**Przyczepek jądra** (*appendix testis*) to niewielki, spłaszczony pęcherzyk **bez szypułki** na końcu górnym jądra, tuż poniżej głowy najądrza. Występuje bardzo często. Jego wielkość, jak wszystkich tworów szczątkowych, jest bardzo zmienna: zwykle 2–8 mm, ale zdarzają się przyczepki nawet 18-milimetrowe. U noworodka jama pęcherzyka jest wysłana nabłonkiem wałeczkowatym, u dorosłego płaskim i wypełnia ją galaretowata tkanka łączna.
+**Przyczepek jądra** (*appendix testis*) to niewielki, spłaszczony pęcherzyk **bez szypułki** na końcu górnym jądra, tuż poniżej głowy najądrza. Występuje bardzo często; do czego służy, nie wiadomo. Jego wielkość, jak wszystkich tworów szczątkowych, jest bardzo zmienna: zwykle 2–8 mm, ale zdarzają się przyczepki nawet 18-milimetrowe. U noworodka jama pęcherzyka jest wysłana nabłonkiem wałeczkowatym, u dorosłego płaskim i wypełnia ją galaretowata tkanka łączna.
 
 **Przyczepek najądrza** (*appendix epididymidis*) ma kształt gruszkowaty i jest zawieszony u głowy najądrza **na szypułce**; jej długość bywa bardzo różna. Zwykle leży na głowie, ale gdy szypułka jest dłuższa, może opuścić się na jądro. Występuje rzadziej niż przyczepek jądra (nieraz zalicza się go do odmian) i jest przeważnie nieco mniejszy; czasem są 2, 3, a nawet 4 takie twory. U noworodków i dzieci, a rzadziej także u dorosłych, przebiega w nim przewód z nabłonkiem wałeczkowatym, wypełniony wodnistym płynem; szypułka światła nie ma.
 
@@ -506,7 +506,7 @@ We wszystkich tych przypadkach brakuje jądra w mosznie. Mówimy wtedy o **wnęt
 - **jednostronne** (*monokryptorchismus*) albo **obustronne** (*bikryptorchismus*); to drugie jest u dorosłych ogromnie rzadkie (raz na 10 800 zbadanych);
 - **częściowe**, gdy przemieszczone jest samo jądro, a najądrze i nasieniowód leżą jak zwykle w mosznie, albo **całkowite**, gdy przemieszczone są wszystkie trzy.
 
-Zatrzymane jądro **nie wytwarza plemników**, podobnie jak u ssaków, których jądra poza okresem rui cofają się do jamy brzusznej. Komórki śródmiąższowe rozwijają się w nim jednak normalnie. Osobnik z obustronnym wnętrostwem jest więc niepłodny.
+Zatrzymane jądro **nie wytwarza plemników**, podobnie jak u ssaków, których jądra poza okresem rui cofają się do jamy brzusznej. Komórki śródmiąższowe rozwijają się w nim jednak normalnie. Jądro przemieszczone w inny sposób też na ogół nie wytwarza plemników, dlatego osobnik z obustronnym wnętrostwem jest niepłodny.
 
 U chłopców przed okresem dojrzewania zatrzymanie jądra jest dość częste, ale przeważnie samo ustępuje w czasie pokwitania. Zstąpienie można czasem wywołać męskimi hormonami płciowymi.
 

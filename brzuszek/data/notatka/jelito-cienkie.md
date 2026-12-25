@@ -5,15 +5,15 @@
 ## Stosunki ogólne (s. 245–246)
 **Jelito cienkie** (*intestinum tenue*) jest najdłuższą częścią przewodu pokarmowego. Ciągnie się od żołądka do jelita grubego, a jego początek i koniec zamykają zastawki. U góry jest to **zastawka odźwiernika**, która nie pozwala miazdze pokarmowej cofać się do żołądka; u dołu – **zastawka okrężnicy**, która nie przepuszcza treści z okrężnicy z powrotem do jelita cienkiego.
 
-Jelito cienkie wykonuje trzy zadania: poddaje miazgę pokarmową działaniu fermentów (**trawienie**), przeprowadza strawione pokarmy przez nabłonek (**wchłanianie**) i przesuwa pozostałą treść dalej. Część chemiczną tej pracy wykonuje błona śluzowa, część mechaniczną – mieszanie i przesuwanie treści – błona mięśniowa.
+Jelito cienkie wykonuje trzy zadania: poddaje miazgę pokarmową działaniu znajdujących się w nim fermentów (**trawienie**), przeprowadza strawione pokarmy przez nabłonek (**wchłanianie**) i przesuwa pozostałą treść dalej. Część chemiczną tej pracy wykonuje błona śluzowa, część mechaniczną – mieszanie i przesuwanie treści – błona mięśniowa.
 
 ### Jak jelito powiększa swoją powierzchnię
-Do trawienia i wchłaniania potrzebna jest jak największa powierzchnia, a najdogodniejszy jest do tego kształt cewy. Im dłuższa cewa, tym większa jej powierzchnia wchłaniająca i tym więcej gruczołów może wytwarzać soki trawienne. Gdyby jelito było szersze, traciłoby na powierzchni w stosunku do objętości. Prócz długości jelito ma jeszcze dwa sposoby powiększenia powierzchni na małej przestrzeni: błona śluzowa tworzy **fałdy okrężne** (*plicae circulares*), wysokie na około 5 mm, i małe, gęsto obok siebie ustawione wypustki – **kosmki jelitowe** (*villi intestinales*), wysokie na około 0,7 mm. Jedne i drugie wpuklają się do światła.
+Do trawienia i wchłaniania potrzebna jest jak największa powierzchnia, a najdogodniejszy jest do tego kształt cewy. Im dłuższa cewa, tym większa jej powierzchnia wchłaniająca i tym więcej gruczołów może wytwarzać soki trawienne. Gdyby jelito było szersze, traciłoby na powierzchni w stosunku do objętości. Prócz długości jelito ma jeszcze dwa sposoby powiększenia powierzchni na małej przestrzeni: błona śluzowa tworzy **fałdy okrężne** (*plicae circulares*), wysokie na około 5 mm, i małe, gęsto obok siebie ustawione wypustki – **kosmki jelitowe** (*villi intestinales*), wysokie na około 0,7 mm. Jedne i drugie wpuklają się do światła i wielokrotnie powiększają powierzchnię jelita.
 
 - ~ Te dwie liczby pochodzą z opisu ogólnego (s. 246). W opisie szczegółowym Bochenek podaje 6–8 mm dla fałdów (s. 259) i 0,3–1,5 mm dla kosmków (s. 259–260).
 
 ### Długość i światło
-Długość jelita cienkiego zależy od wieku i od skurczu mięśniówki, stąd bardzo różne liczby w piśmiennictwie. U żywego przyjmuje się **4–5 m**. Na zwłokach jelito jest dłuższe (**6–8 m**), bo zanika napięcie mięśniówki. W razie potrzeby można bez niebezpieczeństwa dla życia usunąć 3 m jelita czczego lub krętego.
+Długość jelita cienkiego jest osobniczo różna: zależy od wieku i od skurczu mięśniówki, stąd bardzo różne liczby w piśmiennictwie. U żywego przyjmuje się **4–5 m**. Na zwłokach jelito jest dłuższe (**6–8 m**), bo zanika napięcie mięśniówki. W razie potrzeby można bez niebezpieczeństwa dla życia usunąć 3 m jelita czczego lub krętego.
 
 - ~ W piśmiennictwie podaje się długość jelita cienkiego od 2,5 do 11 m (na s. 246 wydrukowano omyłkowo „mm”).
 - ~ U noworodka i dziecka jelito jest stosunkowo dłuższe niż u dorosłego. Bochenek przypuszcza, że wiąże się to z większą pojemnością jamy brzusznej. Pożywienie ciężkostrawne wymaga długiej cewy: zwierzęta roślinożerne mają jelito wielokrotnie dłuższe niż mięsożerne. Człowiek zajmuje miejsce pośrednie, co odpowiada pokarmom mieszanym.
@@ -55,7 +55,7 @@ Na wysokości 2. kręgu lędźwiowego, po jego lewej stronie, dwunastnica przech
 Górnego brzegu tego zgięcia sięgają wiązki mięśni gładkich, szczególnie silne u dzieci. Tworzą one mały, trójkątny, płaski mięsień, który zaczyna się na lewej odnodze przepony, w pobliżu początku pnia trzewnego (w t. III: tętnica trzewna) i tętnicy krezkowej górnej. Jego wiązki biegną stąd do tyłu od trzustki, rozchodząc się, a na zgięciu przechodzą w mięśniówkę podłużną i okrężną dwunastnicy. Jest to **mięsień wieszadłowy dwunastnicy** (*m. suspensorius duodeni s. Treitzi*); przyczynia się on do umocowania zgięcia dwunastniczo-jelitowego.
 
 ### Położenie
-Położenie dwunastnicy jest równie zmienne jak jej kształt. Przy zmianie pozycji z leżącej na stojącą cała dwunastnica opuszcza się o 1–2 kręgi.
+Położenie dwunastnicy jest równie zmienne jak jej kształt. Przy zmianie pozycji z leżącej na stojącą cała dwunastnica opuszcza się o 1–2 kręgi. Tabela podaje położenie dwunastnicy podkowiastej.
 
 | Odcinek | Na grzbiecie | W postawie stojącej |
 | część górna | zaczyna się zwykle nieco na prawo od trzonu 1. kręgu lędźwiowego | 2. kręg lędźwiowy albo połowa 3. |
@@ -75,7 +75,7 @@ Pozostałe części, leżące poniżej więzadła wątrobno-dwunastniczego, leż
 
 - ~ Stosunek części wstępującej do otrzewnej jest zmienny: jeżeli zmiany rozwojowe nie dokonały się w całości, może ona w różnym stopniu zachować pierwotne położenie wewnątrzotrzewnowe. Dlatego przy zgięciu dwunastniczo-jelitowym jest tyle różnych zachyłków otrzewnej (s. 213–214; zob. rozdział „Otrzewna”).
 
-Takie umocowanie pozwala dwunastnicy (poza częścią górną) tylko na przesuwanie się w płaszczyźnie.
+Takie umocowanie, a przede wszystkim położenie zaotrzewnowe, pozwala dwunastnicy (poza częścią górną) tylko na przesuwanie się w płaszczyźnie.
 
 >? [Dlaczego dwunastnica jest unieruchomiona] Do dwunastnicy uchodzą przewody wyprowadzające wątroby i trzustki. Gdyby poruszała się swobodnie, tak jak jelito czcze i kręte, pociągałaby te przewody i załamywała je.
 
@@ -100,7 +100,7 @@ Błonę śluzową jelita cienkiego znamionują **fałdy okrężne** (*plicae cir
 
 Tam, gdzie ściana tylna części zstępującej graniczy z przyśrodkową, biegnie z góry ku dołowi przewód żółciowy wspólny. Wpukla on błonę śluzową i tworzy **fałd podłużny dwunastnicy** (*plica longitudinalis duodeni*). W większości przypadków fałd kończy się **10–12 cm od odźwiernika** stożkowatą **brodawką dwunastnicy większą** (*papilla duodeni major s. Vateri*), długą na 5–10 mm i szeroką na 5–6 mm. Na niej, małym otworem, uchodzą przewód żółciowy wspólny i przewód trzustkowy; przewód żółciowy wspólny uchodzi stale powyżej trzustkowego.
 
-- ~ Ujście obu przewodów jest bardzo zmienne. Bardzo często (50%) uchodzą obok siebie na dnie małego uchyłka wydrążonego w brodawce (uchyłek Vatera), a ten otwiera się do dwunastnicy otworem o średnicy około 2 mm. Uchyłek obejmują okrężnie włókna mięśniowe (zwieracz Oddiego), które mogą zamykać ujście.
+- ~ Ujście obu przewodów jest bardzo zmienne. Bardzo często (50%) uchodzą obok siebie na dnie małego uchyłka wydrążonego w brodawce (uchyłek Vatera, *diverticulum Vateri*), a ten otwiera się do dwunastnicy otworem o średnicy około 2 mm. Uchyłek obejmują okrężnie włókna mięśniowe (zwieracz Oddiego), które mogą zamykać ujście.
 - ~ Czasami przewody uchodzą osobno, na jednej brodawce albo w ogóle bez brodawki. Rzadko każdy z nich ma własną brodawkę, a obie leżą obok siebie. Rzadko też przewód trzustkowy wpada pod kątem prostym do przewodu żółciowego wspólnego już w pewnej odległości od ujścia.
 
 Bardzo często 2–3 cm powyżej i nieco do przodu od brodawki większej leży podobna **brodawka dwunastnicy mniejsza** (*papilla duodeni minor s. Santorini*); uchodzi na niej przewód trzustkowy dodatkowy.
@@ -129,7 +129,7 @@ Od dwunastnicy oba odcinki różnią się m.in. stosunkiem do otrzewnej. Leżą 
 | fałdy okrężne | liczne i wysokie | rzadsze i niższe; w dolnej połowie zwykle zupełnie zanikają |
 | kosmki | szerokie, bardzo liczne, wysokie do 1 mm | wysmukłe, mniej liczne |
 | tkanka limfatyczna | głównie grudki limfatyczne samotne (*noduli lymphatici solitarii*) wielkości ziarna prosa | prócz grudek samotnych grudki limfatyczne skupione (*noduli lymphatici aggregati*), ułożone wzdłuż brzegu wolnego |
-| na zwłokach | przeważnie bez treści | częściej wypełnione treścią |
+| na zwłokach | przeważnie bez treści; całkowite wypełnienie na ogół się nie zdarza | częściej całkowicie wypełnione treścią |
 | tętnice w krezce (t. V, s. 382) | zwykle dłuższe, mniej liczne | zwykle krótsze, liczniejsze |
 | położenie pętli (na ogół) | po lewej stronie i w górnej części okolicy pępkowej | po prawej stronie kręgosłupa i w miednicy małej |
 
@@ -139,7 +139,7 @@ Z zewnątrz jelita czczego nie da się odróżnić od krętego. Przy wymacywaniu
 
 **Grudki limfatyczne samotne**, wielkości ziarna prosa, są kuliste albo gruszkowate. Leżą w samej błonie śluzowej właściwej albo częściowo także w tkance podśluzowej; sięgają aż pod nabłonek i tworzą nieznaczne wyniosłości na powierzchni błony śluzowej (s. 261). Ich naczynia opisuje rozdział „Przewód pokarmowy”.
 
-**Grudki limfatyczne skupione**, czyli kępy Peyera (*noduli lymphatici aggregati s. agmina Peyeri*), to gromady gęsto ułożonych grudek samotnych, po **25–50**, nieraz znacznie więcej (**do 400**); każda z nich jest zbudowana tak samo jak grudka leżąca osobno. Występują przede wszystkim w jelicie krętym, rzadko w dolnym odcinku jelita czczego. Tworzą w błonie śluzowej wydłużone pola, szerokie na 1–2 cm i długie na 3–4 cm (czasem 10–12 cm), ułożone wzdłuż osi jelita, po stronie przeciwległej przyczepowi krezki. Grudki samotne występują w całym jelicie. Jedne i drugie wytwarzają limfocyty i chronią przed zarazkami. Wytworzone limfocyty przechodzą do naczyń chłonnych dokoła grudki, a także przez nabłonek do światła jelita (s. 261–262).
+**Grudki limfatyczne skupione**, czyli kępy Peyera (*noduli lymphatici aggregati s. agmina Peyeri*), to gromady gęsto ułożonych grudek samotnych, po **25–50**, nieraz znacznie więcej (**do 400**). Każda z nich jest zbudowana tak samo jak grudka leżąca osobno i ma podobny stosunek do naczyń krwionośnych i chłonnych. Występują przede wszystkim w jelicie krętym, rzadko w dolnym odcinku jelita czczego. Tworzą w błonie śluzowej wyraźne, wydłużone pola, szerokie na 1–2 cm i długie na 3–4 cm (czasem 10–12 cm), ułożone wzdłuż osi jelita, po stronie przeciwległej przyczepowi krezki. Grudki samotne występują w całym jelicie. Jedne i drugie wytwarzają limfocyty i chronią przed zarazkami. Wytworzone limfocyty przechodzą do naczyń chłonnych dokoła grudki, a także przez nabłonek do światła jelita (s. 261–262).
 
 ### Położenie pętli
 Pętle jelita cienkiego wypełniają przestrzeń, którą od góry ogranicza okrężnica poprzeczna z krezką, a z boków okrężnica wstępująca i zstępująca; zależnie od wypełnienia narządów miednicy leżą także w miednicy małej. Zwykle przykrywają też jelito ślepe, okrężnicę wstępującą i zstępującą, rzadziej okrężnicę poprzeczną. Same pętle są w różnym stopniu przykryte siecią większą, od przodu i z boków.
@@ -148,12 +148,12 @@ W miednicy małej pętle leżą u mężczyzny między pęcherzem a odbytnicą, u
 
 U płodu miednica mała jest słabo rozwinięta i nie mieści jeszcze pętli jelitowych. Wchodzą do niej dopiero wkrótce po urodzeniu; są to pętle jelita krętego o długiej krezce, a więc bardzo ruchome.
 
-Układ pętli jest osobniczo różny i zmienia się z położeniem ciała, oddechem i stanem sąsiednich narządów. Pętle leżące przy okrężnicy poprzecznej biegną zwykle poziomo i poprzecznie, a pętle po obu stronach kręgosłupa – bardziej podłużnie; najbardziej zmienny jest przebieg pętli w okolicy pępkowej.
+Układ i położenie pętli są u różnych ludzi bardzo różne i zmieniają się z ułożeniem ciała, oddechem oraz wielkością i położeniem sąsiednich narządów. Pętle leżące przy okrężnicy poprzecznej biegną zwykle poziomo i poprzecznie, a pętle po obu stronach kręgosłupa – bardziej podłużnie; najbardziej zmienny jest przebieg pętli w okolicy pępkowej.
 
 Jelito krezkowe jest przytwierdzone bezpośrednio do tylnej ściany brzucha tylko w dwóch miejscach: przy przejściu dwunastnicy w jelito czcze (zgięcie dwunastniczo-jelitowe na lewym obwodzie 2. kręgu lędźwiowego) i przy przejściu jelita krętego w jelito grube w prawym dole biodrowym.
 
 ## Krezka i ruchomość (s. 255–256)
-Jelito czcze i kręte są zawieszone na **krezce** (*mesenterium*). Jej **nasada**, czyli korzeń (*radix mesenterii*), przyczepia się do tylnej ściany brzucha i biegnie skośnie z góry i od strony lewej – ku dołowi i w prawo. Zaczyna się przy zgięciu dwunastniczo-jelitowym na lewym obwodzie 2. kręgu lędźwiowego, a kończy na wysokości prawego stawu krzyżowo-biodrowego albo w prawym dole biodrowym, przy przejściu jelita krętego w jelito grube.
+Jelito czcze i kręte są zawieszone na **krezce** (*mesenterium*). Jej **nasada**, czyli korzeń (*radix mesenterii*), po zakończeniu rozwoju przyczepia się do tylnej ściany brzucha i biegnie skośnie z góry i od strony lewej – ku dołowi i w prawo. Zaczyna się przy zgięciu dwunastniczo-jelitowym na lewym obwodzie 2. kręgu lędźwiowego, a kończy na wysokości prawego stawu krzyżowo-biodrowego albo w prawym dole biodrowym, przy przejściu jelita krętego w jelito grube.
 
 Skośna linia nasady krzyżuje kolejno:
 
@@ -197,9 +197,9 @@ Ruchy jelita są trojakie:
 | Ruch | Na czym polega | Która warstwa | Po co |
 | wahadłowy | odcinek pętli na przemian skraca się i wydłuża; ściana „waha się” w kierunku podłużnym, a treść przesuwa się to w jedną, to w drugą stronę | podłużna (skraca); wydłużanie jest bierne | mieszanie |
 | odcinkowy (segmentalny) | jednocześnie powstaje kilka pierścieniowatych zwężeń, które dzielą jelito na odcinki, znikają i pojawiają się między nimi nowe | okrężna | mieszanie |
-| robaczkowy (perystaltyczny) | pierścieniowate zwężenie poprzedzone rozszerzeniem cewy wędruje w stronę odbytu jako fala perystaltyczna | obie warstwy | przesuwanie treści |
+| robaczkowy (perystaltyczny) | pierścieniowate zwężenie poprzedzone rozszerzeniem cewy wędruje w stronę odbytu jako fala perystaltyczna | obie warstwy równocześnie | przesuwanie treści |
 
-Ruchy odcinkowe są znacznie intensywniejsze od wahadłowych. Ruchy mieszające są częstsze w górnej części jelita (co 3–4 sekundy) niż w dolnej (co 4–12 sekund); porcja miazgi zostaje wymieszana około 500 razy. W ruchu robaczkowym rozszerzony odcinek jest gotów przyjąć treść z odcinka zwężonego; obok jednego zwężenia powstaje następne, poprzedzone dalszym rozszerzeniem, a fala przesuwa treść o mniej więcej 12 cm. Ruchy jelit pobudzają przypuszczalnie substancje chemiczne, powstające po części w samym jelicie, i wzrost ciśnienia w wypełnionym jelicie, a reguluje je układ nerwowy.
+Ruchy odcinkowe są znacznie intensywniejsze od wahadłowych. Rytmiczne ruchy mieszające są częstsze w górnej części jelita (co 3–4 sekundy) niż w dolnej (co 4–12 sekund); porcja miazgi zostaje wymieszana około 500 razy. W ruchu robaczkowym rozszerzony odcinek jest gotów przyjąć treść z odcinka zwężonego; obok jednego zwężenia powstaje następne, poprzedzone dalszym rozszerzeniem, a fala przesuwa treść o mniej więcej 12 cm. Ruchy jelit pobudzają przypuszczalnie substancje chemiczne, powstające po części w samym jelicie, i wzrost ciśnienia w wypełnionym jelicie, a reguluje je układ nerwowy.
 
 - ~ W chorobie ruchy robaczkowe mogą się wzmagać, zwalniać albo ustawać zupełnie (porażenie jelit), a nawet odwracać kierunek – od dolnej części jelita ku górze (antyperystaltyka).
 - ~ Między warstwą podłużną a okrężną leży **splot błony mięśniowej** (*plexus myentericus s. Auerbachi*): sieć włókien nerwowych o szerokich oczkach, z drobnymi zwojami w punktach węzłowych. Jest to ośrodek ruchów jelita. Nawet wycięty odcinek jelita wykonuje jeszcze ruchy robaczkowe (s. 266).
@@ -224,7 +224,7 @@ Fałdy zaczynają się w dwunastnicy **2–5 cm od odźwiernika**, szybko osiąg
 ### Kosmki jelitowe
 **Kosmki jelitowe** (*villi intestinales*) to wyniosłości błony śluzowej wysokie na **0,3–1,5 mm**. Stoją na ogół gęsto, po 10–40 na 1 mm², i nadają błonie śluzowej wygląd aksamitu; jest ich około 5 milionów. Powiększają powierzchnię wewnętrzną mniej więcej o 600%, tak że cała powierzchnia jelita wynosi 4–7 m² i jest kilkakrotnie większa niż powierzchnia ciała. Bez kosmków jelito musiałoby mieć 30–40 m długości, aby zachować tę samą powierzchnię.
 
-U zarodka kosmki występują w całym jelicie; po zakończeniu rozwoju zachowują się **tylko w jelicie cienkim**, aż do zastawki okrężnicy. W górnej części jelita stoją gęściej, w jelicie krętym rzadziej. W dwunastnicy są niskie, listkowate lub grzebieniaste i ustawione poprzecznie, dalej mają kształt małych stożków lub wałeczków. Między kosmkami uchodzą drobnymi otworkami **gruczoły jelitowe** (*glandulae intestinales s. Lieberkühni*): proste, ślepo zakończone cewki, obecne w całym jelicie cienkim, a także w grubym.
+U zarodka kosmki występują w całym jelicie; po zakończeniu rozwoju zachowują się **tylko w jelicie cienkim**, aż do zastawki okrężnicy. W górnej części jelita stoją gęściej, w jelicie krętym rzadziej. W dwunastnicy są niskie, listkowate lub grzebieniaste i ustawione poprzecznie, dalej mają kształt małych stożków lub wałeczków. Między kosmkami uchodzą drobnymi otworkami **gruczoły jelitowe** (*glandulae intestinales s. Lieberkühni*): proste, pojedyncze, ślepo zakończone cewki, obecne w całym jelicie cienkim, a także w grubym.
 
 Każdy kosmek jest małym narządem, odrębną jednostką morfologiczną i czynnościową. Ma własne włókna mięśniowe, odgałęzienia blaszki mięśniowej błony śluzowej, które biegną w jego osi ku wierzchołkowi. Kosmki mogą się rytmicznie kurczyć i skracać, działając na krew i limfę kosmka jak pompa tłocząca. Kosmki wydzielają śluz i są narządami wchłaniającymi.
 
@@ -239,7 +239,7 @@ W osi kosmka biegnie też **naczynie chłonne**, czyli mleczowe. Zaczyna się bl
 ### Nabłonek, gruczoły i blaszki błony śluzowej (s. 260–264)
 Błonę śluzową jelita cienkiego razem z kosmkami pokrywa **nabłonek wałeczkowaty**, który leży na jednolitej błonie podstawnej. Tworzą go głównie dwa rodzaje komórek:
 
-- **komórki wałeczkowate** – większość; to one są właściwym nabłonkiem jelitowym i mają na wolnej powierzchni brzeżek prążkowany, którym wchłaniają pokarmy;
+- **komórki wałeczkowate** – większość; to one są właściwym nabłonkiem jelitowym i mają na wolnej powierzchni charakterystyczny brzeżek prążkowany, którym wchłaniają pokarmy;
 - **komórki kubkowe** – rozproszone między wałeczkowatymi w bardzo zmiennej liczbie; wydzielają śluz. W głodzie i w niektórych chorobach jest ich więcej i więcej jest też śluzu.
 
 **Gruczoły** błony śluzowej są dwojakie: opisane wyżej gruczoły jelitowe Lieberkühna oraz gruczoły dwunastnicze Brunnera, obecne tylko w dwunastnicy. Cewki Lieberkühna wpuklają się między kosmkami w blaszkę właściwą i dochodzą do blaszki mięśniowej. Nabłonek kosmków przechodzi wprost w ich nabłonek, co jeszcze bardziej powiększa powierzchnię nabłonkową jelita. U podstawy tych gruczołów leży gęsta sieć tętnicza, z której naczynia wstępują do kosmków (s. 264).
@@ -255,7 +255,7 @@ Pod nabłonkiem leżą dwie blaszki. **Blaszka właściwa** błony śluzowej jes
 
 - ~ Erypsyna działa na peptydy: rozkłada je na kwasy aminowe (s. 264).
 
-**Wchłanianie** produktów trawienia odbywa się głównie w jelicie cienkim i do tego jest przystosowana jego błona śluzowa: fałdy okrężne i kosmki ogromnie powiększają powierzchnię wchłaniającą, a ruchy blaszki mięśniowej błony śluzowej i kosmków ułatwiają pracę. Wchłonięte substancje idą dwiema drogami. Woda, białka rozłożone na aminokwasy, węglowodany w postaci cukrów prostych i sole dostają się do gęstej sieci naczyń włosowatych krwionośnych pod nabłonkiem, a dalej układem żyły wrotnej do wątroby. Tłuszcze przechodzą w postaci subtelnej emulsji do naczyń chłonnych kosmków, a dalej przez przewód piersiowy do układu żylnego.
+**Wchłanianie** końcowych produktów trawienia odbywa się głównie w jelicie cienkim i do tego jest przystosowana jego błona śluzowa: fałdy okrężne i kosmki ogromnie powiększają powierzchnię wchłaniającą, a ruchy blaszki mięśniowej błony śluzowej i kosmków ułatwiają pracę. Wchłonięte substancje idą dwiema drogami. Woda i rozpuszczone w niej substancje – białka rozłożone na aminokwasy, węglowodany w postaci cukrów prostych, sole – dostają się do gęstej sieci naczyń włosowatych krwionośnych pod nabłonkiem, a dalej układem żyły wrotnej do wątroby. Tłuszcze przechodzą w postaci subtelnej emulsji do naczyń chłonnych kosmków, a dalej przez przewód piersiowy do układu żylnego.
 
 Nabłonek jelita bierze we wchłanianiu czynny udział. Świadczy o tym budowa jego komórek: mają brzeżek prążkowany, dobrze rozwinięte mitochondria z enzymami i aparat siateczkowy Golgiego. Tłuszcze są w nabłonku składane na nowo z gliceryny i kwasów tłuszczowych, zanim przejdą do naczyń chłonnych. Samo wchłanianie zachodzi w skali zbyt małej, by dostrzec je pod mikroskopem (s. 261, 264).
 

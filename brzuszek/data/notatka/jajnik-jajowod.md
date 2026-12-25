@@ -105,7 +105,7 @@ Więzadło to nie tyle dźwiga jajnik jak powrózek, ile przede wszystkim regulu
 **Strzępek jajnikowy** (*fimbria ovarica*) jest jednym ze strzępków jajowodu. Łączy lejek, czyli lejkowaty początek jajowodu, z końcem jajowodowym jajnika. Nie umocowuje jajnika; ma raczej zapewniać jego **styczność z lejkiem**. Biegnie wzdłuż wolnego brzegu krezki jajowodu, czyli górnej części więzadła szerokiego, na której wisi jajowód. Brzeg ten nazywa się **więzadłem lejkowo-jajnikowym** (*lig. infundibulo-ovaricum*) i jest przedłużeniem więzadła wieszadłowego.
 
 ### Kaletka jajnikowa (s. 317, 333, 337)
-**Kaletka jajnikowa** (*bursa ovarica*) to przestrzeń między jajnikiem a jajowodem z jego krezką. Jajowód i krezka przykrywają jajnik od przodu, od góry i od tyłu, a częściowo także od strony przyśrodkowej, obejmują go więc **jak workiem**. U człowieka kaletka nie jest całkowicie zamknięta, a przy unoszeniu jajowodu się otwiera.
+**Kaletka jajnikowa** (*bursa ovarica*) to przestrzeń między jajnikiem a jajowodem z jego krezką. Jajowód i krezka bezpośrednio przykrywają jajnik od przodu, od góry i od tyłu, a częściowo także od strony przyśrodkowej, obejmują go więc **jak workiem**. U człowieka kaletka nie jest całkowicie zamknięta, a przy unoszeniu jajowodu się otwiera.
 
 Dostatecznie długa krezka razem z jajowodem bardzo często całkowicie zakrywa jajnik od tyłu. Takie ustawienie uważa się za fizjologiczne, czyli za najkorzystniejsze dla przeprowadzania jaja. Krezka chroni wtedy powierzchnię jajnika przed zetknięciem z pętlami jelita cienkiego, a przez powstałą kaletkę komórka jajowa trafia wprost do lejka jajowodu.
 
@@ -192,29 +192,29 @@ Rdzeń składa się z wiotkiej tkanki łącznej i **bardzo licznych naczyń krwi
 
 U noworodka w rdzeniu są jeszcze bardzo liczne pęcherzyki jajnikowe: jedne wzrastają, inne już giną. Później pęcherzyki z rdzenia zanikają.
 
-- ~ Sieć jajnika zakłada się u płodu w pobliżu wnęki: sznury płciowe są tu cieńsze i łączą się ze sobą.
+- ~ Sieć jajnika zakłada się u płodu w pobliżu wnęki: gdzie indziej sznury płciowe do 5. miesiąca znacznie grubieją, a tu są cieńsze i łączą się ze sobą.
 
 ## Dojrzewanie pęcherzyków i cykl jajnikowy (s. 309–310, 323–328, 330–331)
 Losy pęcherzyka można opisać w jednym ciągu: z pierwotnego powstaje wtórny, z wtórnego dojrzewający, ten pęka i zamienia się w ciałko żółte, a po ciałku żółtym zostaje białawe. Do końca tej drogi dochodzi tylko niewiele pęcherzyków; liczne giną wcześniej.
 
 ### Pęcherzyk pierwotny (s. 309–310, 323)
-**Pęcherzyk jajnikowy pierwotny** to komórka jajowa otoczona jedną warstwą płaskich komórek, zwaną **nabłonkiem pęcherzykowym**. Pęcherzyki takie powstają u płodu. Komórki jajowe leżą początkowo w większych skupieniach, wśród komórek nabłonkowych tzw. sznurów płciowych. W 5. miesiącu przez wnękę wnika do jajnika dużo tkanki mezenchymatycznej, która dzieli sznury na coraz mniejsze grupy. Komórki jajowe, zwane w tym okresie **oogoniami** (od słowa „goneis”, czyli rodzice), rozpraszają się przez to w tkance łącznej podścieliska, a każda, rzadziej kilka razem, otacza się nabłonkiem pęcherzykowym.
+**Pęcherzyk jajnikowy pierwotny** to komórka jajowa otoczona jedną warstwą płaskich komórek, zwaną **nabłonkiem pęcherzykowym**. Pęcherzyki takie powstają u płodu. Komórki jajowe leżą początkowo w większych skupieniach, wśród komórek nabłonkowych tzw. sznurów płciowych. W 5. miesiącu od strony pranercza wnika przez wnękę do jajnika dużo tkanki mezenchymatycznej, która dzieli sznury na coraz mniejsze grupy. Komórki jajowe, zwane w tym okresie **oogoniami** (od słowa „goneis”, czyli rodzice), rozpraszają się przez to w tkance łącznej podścieliska, a każda, rzadziej kilka razem, otacza się nabłonkiem pęcherzykowym.
 
 Kora jajnika noworodka zawiera bardzo dużo pęcherzyków pierwotnych: w każdym jajniku jest ich **około 200 000**. W dzieciństwie nieznaczna ich część zanika, większość zachowuje swoją budowę, a część zaczyna wzrastać. Do okresu dojrzałości liczba ta niewiele się zmienia.
 
-- ~ Pęcherzyki powstają powoli, od środka ku obwodowi. Najwcześniej, od 5. miesiąca życia płodowego, tworzą się w rdzeniu, a w korze dopiero w ostatnim miesiącu ciąży, czasem nawet po urodzeniu. Większość pęcherzyków rdzenia ginie. Reszta zaczyna wzrastać, ale i z niej większość zanika jeszcze przed urodzeniem. Dlatego u noworodka pęcherzyki wzrastające i zanikające leżą w rdzeniu, a pierwotne w korze.
+- ~ Pęcherzyki powstają powoli, od środka ku obwodowi. Najwcześniej, od 5. miesiąca życia płodowego, tworzą się w miąższu położonym głębiej, blisko wnęki i krezki, czyli w przyszłym rdzeniu. Kora jest wtedy jeszcze głównie zwartą masą nabłonka sznurów płciowych, w której rozsiane są komórki płciowe; pęcherzyki powstają w niej dopiero w ostatnim miesiącu ciąży, czasem nawet po urodzeniu. Większość pęcherzyków rdzenia ginie. Reszta zaczyna wzrastać, ale i z niej większość zanika jeszcze przed urodzeniem. Dlatego u noworodka pęcherzyki wzrastające i zanikające leżą w rdzeniu, a pierwotne w korze.
 
 ### Pęcherzyk wzrastający (s. 323–324)
 **Pęcherzyk wzrastający**, czyli **wtórny**, powstaje z pierwotnego. Płaskie komórki pęcherzykowe rozmnażają się, przybierają kształt wałeczkowaty i układają się w wielu warstwach, a cały pęcherzyk znacznie się powiększa.
 
-Rośnie w nim także komórka jajowa. Oogonie przestają się dzielić i stają się **oocytami I rzędu**. Z komórki o średnicy około 30 µm (0,03 mm) wyrasta ostatecznie komórka jajowa, która ma **0,2 mm**. Jest to największa komórka ustroju; jej objętość jest około 250 000 razy większa niż objętość plemnika.
+Rośnie w nim także komórka jajowa. Oogonie nie dzielą się już kariokinetycznie i stają się **oocytami I rzędu**. Z komórki o średnicy około 30 µm (0,03 mm) wyrasta ostatecznie komórka jajowa, która ma **0,2 mm**. Jest to największa komórka ustroju; jej objętość jest około 250 000 razy większa niż objętość plemnika.
 
 W cytoplazmie oocytu powstają nieliczne, drobne ziarenka tłuszczowe **żółtka**. Komórka jajowa człowieka, tak jak innych ssaków wyższych, zawiera go bardzo mało. Płód rozwija się bowiem w macicy, więc żółtko straciło w rozwoju rodowym pierwotne znaczenie w odżywianiu zarodka.
 
 W dzieciństwie pęcherzyki nie rozwijają się dalej: zanikają po osiągnięciu tego okresu albo nawet wcześniej. U kobiety płciowo dojrzałej zanika tylko część z nich, a część przekształca się w pęcherzyki dojrzewające.
 
 ### Pęcherzyk dojrzewający (s. 323–324, 330–331)
-**Pęcherzyk dojrzewający** ma w środku jamę wypełnioną cieczą. Z dużej liczby pęcherzyków wtórnych powstaje takich stosunkowo niewiele, ale to one nadają charakterystyczny wygląd jajnikowi kobiety płciowo dojrzałej.
+**Pęcherzyk dojrzewający** ma w środku jamę wypełnioną cieczą. Z dużej liczby pęcherzyków wtórnych powstaje takich stosunkowo niewiele, ale to właśnie w nich dojrzewa komórka jajowa i to one nadają charakterystyczny wygląd jajnikowi kobiety płciowo dojrzałej.
 
 **Ciecz pęcherzykową** (*liquor folliculi*) wytwarzają komórki pęcherzykowe. Zbiera się ona między nimi kropelkami, które zlewają się w jedną, coraz większą kroplę. Kropla ta wypełnia **jamę pęcherzyka**, czyli jego **komorę** (*antrum folliculi*). Im większy pęcherzyk, tym większa jest komora.
 
@@ -353,7 +353,7 @@ Z podstawy lejka zwisają **strzępki jajowodu** (*fimbriae tubae*) – wypustki
 
 Jeden z nich, zwykle najdłuższy (**20–30 mm**), to **strzępek jajnikowy** (*fimbria ovarica*). Jego powierzchnia zewnętrzna przylega do więzadła lejkowo-jajnikowego, czyli do wolnego, bocznego brzegu krezki jajowodu. Powierzchnia przeciwna jest całkowicie wolna. Pośrodku, przez całą długość, żłobi ją podłużny rowek.
 
-Strzępki mają obejmować na powierzchni jajnika pęcherzyk gotowy do pęknięcia, a gdy ten pęka, wprowadzać uwolnioną komórkę jajową do ujścia brzusznego. Strzępek jajnikowy przylega przypuszczalnie do miejsca pęknięcia i po swojej drodze migawkowej przeprowadza jajo do jajowodu. Dokładny mechanizm nie jest znany. Nie wiadomo na przykład, jak strzępek odnajduje miejsce jajeczkowania, skoro pęcherzyki nie pękają zawsze w tym samym punkcie jajnika.
+Jajo przejmują przede wszystkim strzępki. Mają one obejmować na powierzchni jajnika pęcherzyk gotowy do pęknięcia, a gdy ten pęka, wprowadzać uwolnioną komórkę jajową do ujścia brzusznego. Strzępek jajnikowy przylega przypuszczalnie do miejsca pęknięcia i po swojej drodze migawkowej przeprowadza jajo do jajowodu. Dokładny mechanizm nie jest znany. Nie wiadomo na przykład, jak strzępek odnajduje miejsce jajeczkowania, skoro pęcherzyki nie pękają zawsze w tym samym punkcie jajnika.
 
 ### Bańka i cieśń (s. 332)
 **Bańka** (*ampulla tubae uterinae*) jest dalszym ciągiem lejka i najdłuższą częścią jajowodu. Biegnie nieco wężowato, a czasem jest nawet skręcona **jak skorupa ślimaka**. Ku przyśrodkowi powoli się zwęża i przechodzi w cieśń.

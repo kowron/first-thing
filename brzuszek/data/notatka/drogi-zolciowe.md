@@ -19,7 +19,7 @@
 ## Drogi żółciowe wewnątrzwątrobowe (s. 317–318, 323–324)
 Drogi żółciowe wewnątrzwątrobowe zaczynają się włosowatymi **kanalikami żółciowymi**, zwanymi też międzykomórkowymi albo śródbeleczkowymi. Biegną one wewnątrz beleczek wątrobowych, między komórkami wątrobowymi. Kanalik ma 1–2 µm średnicy i nie ma własnej ściany: jego światło tworzą dwa rowki wyżłobione na powierzchniach dwóch przylegających do siebie komórek. Licznymi drobnymi odgałęzieniami kanaliki wciskają się między poszczególne komórki beleczki i w obrębie zrazika łączą się we własną sieć.
 
-Tam, gdzie beleczka jest grubsza niż dwie komórki, może w niej biec więcej kanalików. W wątrobie płodu światło kanalika otaczają nie dwie, lecz liczniejsze komórki.
+Tam, gdzie beleczka jest grubsza niż dwie komórki, może w niej biec więcej kanalików. W wątrobie płodu, zanim jej zraziki ostatecznie się przebudują, światło kanalika otaczają nie dwie, lecz liczniejsze komórki.
 
 Na obwodzie zrazika sieć kanalików uchodzi do **przewodów żółciowych międzyzrazikowych** (*ductus biliferi*). Zaczynają się one na krawędziach zrazików krótkimi przewodami początkowymi (wstawkami) i mają już własną ścianę, wysłaną nabłonkiem. Przewody łączą się stopniowo w coraz większe i kierują się ku wnęce, w której pobliżu tworzą **gałąź prawą i lewą przewodu wątrobowego**. Obie gałęzie łączą się we wnęce w jeden przewód wątrobowy.
 
@@ -36,7 +36,7 @@ Gałąź prawa i lewa przewodu wątrobowego stanowią początek dróg żółciow
 
 Przewód wątrobowy i przewód żółciowy wspólny stanowią **główną drogę** odpływu żółci. Pęcherzyk żółciowy i przewód pęcherzykowy, jako odgałęzienie drogi głównej, tworzą **drogę dodatkową**: przewód pęcherzykowy odchodzi w stronę prawą jako kilkucentymetrowy przewód wsteczny, a jego koniec uwypukla się w pojemny zbiornik, czyli pęcherzyk.
 
-Przewód wątrobowy leży w prawej części wnęki, do przodu i nieco na prawo od żyły wrotnej. Gałąź prawa, krótsza, leży przed prawą gałęzią żyły wrotnej i odprowadza żółć z płata prawego i czworobocznego; gałąź lewa, dłuższa – z płata lewego i ogoniastego. Obie leżą w przednim planie wnęki i łączą się pod kątem rozwartym.
+Przewód wątrobowy leży w prawej części wnęki, do przodu i nieco na prawo od żyły wrotnej. Gałąź prawa, krótsza, wychodzi z wątroby przed prawą gałęzią żyły wrotnej i odprowadza żółć z płata prawego i czworobocznego; gałąź lewa, dłuższa – z płata lewego i ogoniastego. Obie leżą w przednim planie wnęki i łączą się pod kątem rozwartym.
 
 Średnica przewodu wątrobowego wynosi około 4 mm, długość 2–6 cm – zależnie od tego, jak wysoko łączą się obie jego gałęzie i jak wysoko dochodzi przewód pęcherzykowy. Na całej długości przebiega on w więzadle wątrobno-dwunastniczym. We wnęce przechodzi przeważnie do przodu od gałęzi prawej tętnicy wątrobowej właściwej i od tętnicy pęcherzykowej, krzyżując je. Po wyjściu z wnęki leży po przednio-bocznej stronie żyły wrotnej. W odcinku końcowym przylega do niego z prawej strony przewód pęcherzykowy; oba przewody biegną tu równolegle.
 
@@ -76,18 +76,18 @@ Pęcherzyk pusty wygląda inaczej: skurczony nie jest już tak wyraźnie gruszko
 ### Części
 Pęcherzyk ma trzy części: dolną, czyli dno, środkową, czyli trzon, i górną, czyli szyjkę.
 
-**Dno** (*fundus*) zwraca się do przodu, ku dołowi i nieco na prawo. Wypada przy brzegu przednim wątroby, który ma tu płytkie wcięcie pęcherzyka żółciowego. Dno wypełnionego pęcherzyka wystaje zazwyczaj spod brzegu wątroby o 1–2 cm, wsuwa się między wątrobę a okrężnicę poprzeczną i dotyka przedniej ściany brzucha. Pusty pęcherzyk nie dosięga u żywego brzegu wątroby. Dno jest jedyną częścią pęcherzyka całkowicie pokrytą otrzewną.
+**Dno** (*fundus*) zwraca się do przodu, ku dołowi i nieco na prawo. Wypada przy brzegu przednim wątroby, który ma tu płytkie wcięcie pęcherzyka żółciowego. Dno wypełnionego pęcherzyka, przynajmniej u dorosłego, wystaje zazwyczaj spod brzegu wątroby o 1–2 cm, wsuwa się między wątrobę a okrężnicę poprzeczną, przylega do tej ostatniej i dotyka przedniej ściany brzucha. Pusty pęcherzyk nie dosięga u żywego brzegu wątroby. Dno jest jedyną częścią pęcherzyka całkowicie pokrytą otrzewną.
 @fig pecherzyk-budowa | Pęcherzyk żółciowy otwarty wzdłuż: części, siatka fałdów i zastawka wężownicowata; niżej przekrój trzonu: 3 warstwy od strony wolnej, 2 od wątroby.
 
 Otrzewna przechodzi w poprzek pęcherzyka z prawego brzegu jego dołu na lewy, a w kierunku przednio-tylnym pokrywa go od szyjki aż do dna, które obejmuje dokoła. Dno nie dotyka więc miąższu wątroby: oddziela je od niego podwójna blaszka otrzewnej (kąt wątrobno-pęcherzykowy).
 
 **Trzon** (*corpus*). Jego powierzchnia górna nie ma otrzewnej i przylega do dołu pęcherzyka żółciowego wątroby, z którym łączy ją tkanka łączna wiotka i naczynia, zwłaszcza **żyły pęcherzykowe głębokie**; biegną one stąd wprost do wątroby i należą do żył wrotnych dodatkowych. Powierzchnia dolna jest w całości pokryta otrzewną: wypukła, gdy pęcherzyk jest wypełniony, a wklęsła, gdy jest pusty. Spoczywa najczęściej na okrężnicy poprzecznej, a jej odcinek tylny sąsiaduje po stronie lewej z częścią odźwiernikową żołądka.
 
-**Szyjka** (*collum*) jest odcinkiem zwężonym, skierowanym ku wnęce wątroby. Wygina się w kształt litery S – najpierw z prawa na lewo, potem z przodu ku tyłowi – zwęża się lejkowato i przechodzi w przewód pęcherzykowy. Po stronie prawej ma zazwyczaj wypuklenie, któremu po lewej odpowiada wcięcie, a we wcięciu leży węzeł chłonny (pęcherzykowy); w tym miejscu do jej światła wpukla się sierpowaty fałd błony śluzowej. Szyjkę krzyżuje część górna dwunastnicy, która bezpośrednio do niej przylega. Szyjka unosi się z łoża pęcherzyka, dlatego jest prawie dokoła objęta otrzewną; często wsuwa się w nasadę więzadła wątrobno-dwunastniczego.
+**Szyjka** (*collum*) jest odcinkiem zwężonym, biegnącym łukowato ku wnęce wątroby. Wygina się w kształt litery S – najpierw z prawa na lewo, potem z przodu ku tyłowi – zwęża się lejkowato i przechodzi w przewód pęcherzykowy. Po stronie prawej ma zazwyczaj wypuklenie, któremu po lewej odpowiada wcięcie, a we wcięciu leży węzeł chłonny (pęcherzykowy); w tym miejscu do jej światła wpukla się sierpowaty fałd błony śluzowej. Szyjkę krzyżuje część górna dwunastnicy, która bezpośrednio do niej przylega. Szyjka unosi się z łoża pęcherzyka, dlatego jest prawie dokoła objęta otrzewną; często wsuwa się w nasadę więzadła wątrobno-dwunastniczego.
 
-- ~ Rzut dna pęcherzyka na przednią ścianę brzucha leży najczęściej w miejscu połączenia 9. i 10. chrząstki żebrowej prawej, tam gdzie brzeg boczny mięśnia prostego brzucha krzyżuje łuk żebrowy, 4–5 cm od linii pośrodkowej. W chorobach pęcherzyka punkt ten jest wrażliwy na ucisk.
+- ~ Rzut dna pęcherzyka na przednią ścianę brzucha leży najczęściej w miejscu połączenia 9. i 10. chrząstki żebrowej prawej, tam gdzie brzeg przedni wątroby opuszcza łuk żebrowy, a krzyżuje go brzeg boczny mięśnia prostego brzucha, 4–5 cm od linii pośrodkowej. W chorobach pęcherzyka punkt ten jest wrażliwy na ucisk.
 - ~ Miejsce to nosi nazwę **punktu pęcherzyka żółciowego** (dołek podżebrowy). Szyjka rzutuje się nieco wyżej i bardziej przyśrodkowo, na prawą górną okolicę lędźwiową. W pozycji leżącej cień pęcherzyka na zdjęciu rentgenowskim wypada zwykle na poziomie 2. lub 3. kręgu lędźwiowego, choć może się znaleźć na każdej wysokości od 11. żebra do grzebienia kości biodrowej.
-- ~ Trzon pęcherzyka sąsiaduje z okrężnicą poprzeczną i częścią odźwiernikową żołądka, szyjka – z dwunastnicą. Po stanach zapalnych pęcherzyk może się z nimi zrosnąć.
+- ~ Z sąsiednimi narządami styka się tylko wolna, dolna powierzchnia pęcherzyka, pokryta otrzewną: trzon sąsiaduje z okrężnicą poprzeczną i częścią odźwiernikową żołądka, szyjka – z dwunastnicą. Po stanach zapalnych pęcherzyk może się z nimi zrosnąć.
 - ~ Niekiedy pęcherzyk łączy z okrężnicą poprzeczną i dwunastnicą fałd otrzewnej – więzadło wątrobno-okrężnicze (*lig. hepatocolicum*). Nie jest to wolne pasmo, które można objąć: przylega ono do przedniej powierzchni więzadła wątrobno-dwunastniczego.
 
 ### Położenie strome i poprzeczne (s. 328–329)
@@ -120,15 +120,15 @@ Układ połączonych ze sobą cew tworzą: pęcherzyk, przewód pęcherzykowy i 
 
 **Błona śluzowa** wytwarza liczne fałdy, których wysokość zmienia się zależnie od wypełnienia pęcherzyka. Układają się one **siatkowato** i ograniczają dołki, na których dnie widać niższe fałdziki. Fałdy znacznie powiększają powierzchnię błony śluzowej. Nabłonek jest wysoki, jednowarstwowy, wałeczkowaty, z brzeżkiem prążkowanym. Tak samo jak nabłonek jelita grubego wchłania on wodę, a ponadto sole, dzięki czemu żółć w pęcherzyku zostaje **2–4-krotnie zagęszczona**, a wydziela śluz, który chroni go przed macerującym działaniem żółci. Prawdziwe gruczoły śluzowe występują tylko w szyjce, gdzie sięgają w obręb blaszki właściwej (*lamina propria*); w trzonie i dnie ich nie ma.
 
-Śluz powstaje przypuszczalnie z licznych ziarenek zasadochłonnych i kwasochłonnych, które zawierają komórki nabłonka. Oprócz fałdów i dołków błona śluzowa ma często głębokie przewody, wysłane takim samym nabłonkiem jak jej powierzchnia; nieraz dochodzą one aż do błony mięśniowej.
+Śluz powstaje przypuszczalnie z licznych ziarenek zasadochłonnych i kwasochłonnych, które zawierają komórki nabłonka. Oprócz fałdów i dołków błona śluzowa ma często głębokie przewody, wysłane takim samym nabłonkiem jak jej powierzchnia; nieraz wnikają one aż w obręb błony mięśniowej.
 
 - ~ Na zwłokach w nabłonku znajduje się barwniki żółciowe, bo zaraz po śmierci jego komórki zaczynają przepuszczać żółć.
 
-**Błona mięśniowa**, z komórek mięśniowych gładkich, jest u człowieka słabo rozwinięta, słabiej niż u zwierząt, i luźna, bo przenikają ją liczne pęczki tkanki łącznej. Włókna układają się w spirale biegnące w prawo i w lewo.
+**Błona mięśniowa**, z komórek mięśniowych gładkich, jest u człowieka słabo rozwinięta, słabiej niż u zwierząt, i luźna, bo przenikają ją liczne pęczki włóknistej tkanki łącznej. Włókna układają się w spirale biegnące w prawo i w lewo.
 
 Włókna zewnętrzne tworzą sieć o układzie poprzecznym, z wiązek krzyżujących się śrubowato. Wewnętrzne wstępują spiralnie od dna ku górze i przechodzą w zewnętrzne. Poszczególne wiązki wnikają w błonę śluzową aż pod nabłonek, kończą się tam sprężystymi ścięgienkami i współtworzą jej fałdy. Pełnej warstwy mięśniówka pęcherzyka nie tworzy: w wielu miejscach zupełnie jej brak (s. 332).
 
-**Błona surowicza** jest warstwą zewnętrzną, ale tylko na powierzchni wolnej. Powierzchnia zwrócona do wątroby jest jej pozbawiona i łączy się z wątrobą tkanką łączną torebki Glissona. Pod błoną surowiczą leży wiotka tkanka podsurowicza, dzięki której otrzewna dostosowuje się do stanu wypełnienia pęcherzyka.
+**Błona surowicza** jest warstwą zewnętrzną, ale tylko na powierzchni wolnej. Powierzchnia zwrócona do wątroby jest jej pozbawiona i łączy się z wątrobą tkanką łączną torebki Glissona. Błonę surowiczą łączy z mięśniową wiotka tkanka podsurowicza, dzięki której otrzewna dostosowuje się do stanu wypełnienia pęcherzyka.
 
 ### Przewody
 Ściana przewodu wątrobowego, pęcherzykowego i żółciowego wspólnego jest zbudowana podobnie, ale składa się z dwóch warstw.

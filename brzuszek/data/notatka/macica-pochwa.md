@@ -56,7 +56,7 @@ Macica jest ustawiona skośnie do pochwy. Dlatego obie wargi dotykają **tylnej 
 Macica kobiety, która nie rodziła, ma przeciętnie **7,5 cm** długości (w zaokrągleniu 7–8 cm) i waży **50–60 g**. Po porodach wszystkie wymiary są większe.
 
 | Wymiar | Kobieta, która nie rodziła | Po porodach |
-| długość macicy | przeciętnie 7,5 cm | o 1–1,5 cm więcej |
+| największa długość macicy | przeciętnie 7,5 cm | o 1–1,5 cm więcej |
 | największa szerokość w trzonie | 4 cm | o 1–1,5 cm więcej |
 | największa szerokość w szyjce | 2 cm | o 1–1,5 cm więcej |
 | największa grubość (od przodu ku tyłowi) | 2,5–3 cm | o 1–1,5 cm więcej |
@@ -101,7 +101,7 @@ Jest to położenie fizjologiczne i najkorzystniejsze, bo nie sprawia trudności
 ### Przesunięcie, pochylenie, zgięcie, skręcenie
 Te cztery nazwy łatwo pomylić. Trzeba wiedzieć, co się porusza i względem czego:
 
-- **przesunięcie** – cała macica zmienia miejsce względem ścian i osi miednicy;
+- **przesunięcie** – cała macica zmienia miejsce względem ścian i osi miednicy; gdy przesuwa się w bok, leży asymetrycznie;
 - **pochylenie** (*versio*) – cała macica ustawia się pod innym kątem **do pochwy**; mierzy się kąt między pochwą a długą osią macicy, czyli linią od dna do ujścia;
 - **zgięcie** (*flexio*) – trzon załamuje się **względem szyjki**; mierzy się kąt między osią trzonu a osią szyjki;
 - **skręcenie** (*torsio uteri*) – macica obraca się dokoła swej długiej osi.
@@ -139,7 +139,7 @@ Na położenie macicy działają te same czynniki, które decydują o położeni
 
 - **umocowanie** – więzadła, pasma mięśniowe i krezka macicy (dolna część więzadła szerokiego), a także dno miednicy, zwłaszcza napięcie jego mięśni prążkowanych;
 - **napięcie mięśniówki macicy** – usztywnia narząd, a zarazem zmienia jego kształt i ustawienie; skurczona macica może się wyprostować, jeżeli pozwala na to otoczenie;
-- **ciśnienie wewnątrzbrzuszne** – wytwarzają je ściana brzucha i wypełniające się narządy wydrążone. Działa ono na macicę, bo jama otrzewnej brzucha i miednicy jest jedną wspólną przestrzenią. Duże znaczenie ma tu zwłaszcza to, jak wypełnione są pęcherz i odbytnica;
+- **ciśnienie wewnątrzbrzuszne** – wytwarzają je ściana brzucha i wypełniające się narządy wydrążone i cewkowe. Działa ono na macicę, bo jama otrzewnej brzucha i miednicy jest jedną wspólną przestrzenią. Duże znaczenie ma tu zwłaszcza to, jak wypełnione są pęcherz i odbytnica;
 - **ciężar narządów brzucha i miednicy** – ich położenie zależy w dużym stopniu od postawy ciała. Najsilniej obciążają macicę w postawie pionowej.
 
 >? [Co utrzymuje macicę w położeniu prawidłowym] Przede wszystkim równowaga ciśnień: z góry na macicę działa ciśnienie brzuszne, od dołu przeciwstawia mu się napięte dno miednicy, dochodzi też ciśnienie wypełniających się pęcherza i odbytnicy. Pasma łącznotkankowe i mięśniowe grają tu rolę drugorzędną: łączą macicę z otoczeniem i opierają się silniejszym przesunięciom, ale nie one decydują o jej położeniu.
@@ -262,7 +262,7 @@ Tworzą go więzadła, czyli wzmocnione pasma i powrózki łącznotkankowe miedn
 
 W punkcie środkowym trzech pierwszych par leży szyjka macicy. Dlatego jest **najsilniej umocowaną częścią narządu**, a trzon pozostaje ruchomy.
 
-**Więzadło podstawowe** jest tkanką łączną przymacicza, wzmocnioną pasmami mięśniowymi oraz licznymi naczyniami i nerwami. Stanowi środkową część płyty naczyniowo-nerwowej, która biegnie od ściany miednicy do narządów. Szyjka znajduje się między prawym a lewym więzadłem: utrzymują ją one w sprężystym zawieszeniu i hamują silniejsze przesunięcia macicy na boki.
+**Więzadłem podstawowym** nazywa się w ginekologii tkankę łączną przymacicza, wzmocnioną pasmami mięśniowymi oraz licznymi naczyniami i nerwami. Stanowi środkową część płyty naczyniowo-nerwowej, która biegnie od ściany miednicy do narządów. Szyjka znajduje się między prawym a lewym więzadłem: utrzymują ją one w sprężystym zawieszeniu i hamują silniejsze przesunięcia macicy na boki.
 
 W **więzadle pęcherzowo-macicznym** i **odbytniczo-macicznym** wiązki mięśniówki gładkiej mają własne nazwy: mięsień pęcherzowo-maciczny (*m. vesicouterinus*) i odbytniczo-maciczny (*m. rectouterinus*). Więzadło odbytniczo-maciczne wypukla fałd odbytniczo-maciczny otrzewnej. Działa jak wciągacz (*retractor*) i ma pomagać w utrzymaniu przodopochylenia we właściwych granicach.
 
@@ -294,7 +294,7 @@ Więzadło obłe **nie ma większego znaczenia mechanicznego**. W prawidłowym p
 ### Aparat podporowy
 Samo zawieszenie nie wystarcza. Od dołu macicę razem z pochwą podpiera **dno miednicy**, chociaż macica go bezpośrednio nie dotyka. Jej szyjka wchodzi do pochwy, a pochwa częściowo spoczywa na dnie miednicy; za jej pośrednictwem dno miednicy dźwiga znaczną część ciężaru macicy. Obciążony jest zwłaszcza dźwigacz odbytu – głównie jego przednio-przyśrodkowe brzegi, ramiona dźwigacza – oraz odcinek między odbytnicą a pochwą.
 
-- ~ Gdy mięśniówka dna miednicy jest osłabiona, rozciągnięta albo rozerwana, a do tego maleje napięcie mięśniówki macicy i rozluźniają się jej więzadła, macica zstępuje coraz głębiej do miednicy, a potem do pochwy (*descensus uteri*). Dzieje się tak zwłaszcza wtedy, gdy ściana pochwy jest rozciągnięta, a macica w tyłopochyleniu ustawia się w osi pochwy.
+- ~ Dno miednicy może się rozciągnąć albo rozerwać, a gdy słabnie jego mięśniówka – obniżyć. Jeżeli do tego maleje napięcie mięśniówki macicy i rozluźniają się jej więzadła, macica zstępuje coraz głębiej do miednicy, a potem do pochwy (*descensus uteri*). Dzieje się tak zwłaszcza wtedy, gdy ściana pochwy jest rozciągnięta, a macica w tyłopochyleniu ustawia się w osi pochwy.
 - ~ Może wtedy dojść do wynicowania ściany pochwy (*inversio vaginae*). Ubytki w dźwigaczu odbytu ułatwiają wypadnięcie macicy przez ujście pochwy (*prolapsus uteri*) albo powstanie przepukliny, do której macica się zagłębia.
 
 ## Sąsiedztwo macicy (s. 353)
@@ -390,10 +390,10 @@ Układ mięśniówki chroni też matkę przed skrwawieniem. Już po urodzeniu dz
 #### Błona śluzowa trzonu i cieśni
 U dziewicy, przed osiągnięciem dojrzałości płciowej, ma 0,3–0,5 mm grubości. Składa się z nabłonka i blaszki właściwej:
 
-- **nabłonek** jest jednowarstwowy, wałeczkowaty. Miejsca z migawkami leżą w nim na przemian z miejscami bez migawek; migawki poruszają się w kierunku pochwy;
+- **nabłonek** jest jednowarstwowy, wałeczkowaty. Liczba i rozmieszczenie komórek z migawkami są w nim zmienne, tak że miejsca, które je mają, leżą na przemian z miejscami bez nich; migawki poruszają się w kierunku pochwy;
 - **blaszka właściwa** (*lamina propria*) jest luźną tkanką łączną, bogatą we wrzecionowate fibroblasty. Leżą w niej **proste, cewkowe gruczoły maciczne** (*glandulae uterinae*). Wyściela je taki sam nabłonek jak powierzchnię, a sięgają w głąb aż do granicy mięśniówki.
 
-Ze względu na czynność odróżnia się w tej błonie śluzowej dwie warstwy: cieńszą **warstwę podstawową**, przy mięśniówce, i grubszą **warstwę czynnościową**, od strony światła. Tylko ta druga zmienia się w cyklu miesięcznym: rozrasta się, a jej gruczoły się wydłużają, tak że cała błona śluzowa osiąga 2–3 mm grubości; w czasie miesiączki warstwa ta się złuszcza.
+Ze względu na czynność odróżnia się w tej błonie śluzowej dwie warstwy: cieńszą **warstwę podstawową**, przy mięśniówce, i grubszą **warstwę czynnościową**, od strony światła. Tylko ta druga zmienia się w cyklu miesięcznym. Pod wpływem estronu, hormonu pęcherzyka jajnikowego, mnożą się komórki nabłonka i tkanki łącznej: warstwa się rozrasta, jej gruczoły się wydłużają, a cała błona śluzowa osiąga 2–3 mm grubości. W czasie miesiączki warstwa ta się złuszcza.
 
 Krew doprowadzają do błony śluzowej dwa rodzaje tętniczek, które przenikają do niej z mięśniówki:
 
@@ -510,7 +510,7 @@ Pochwa leży między drogami moczowymi, które ma przed sobą, a odbytnicą, kt�
 
 - **otrzewna** – na przestrzeni 1–2 cm pokrywa tylne sklepienie pochwy, skąd przechodzi na odbytnicę; to dno zagłębienia odbytniczo-macicznego;
 - **przegroda odbytniczo-pochwowa** (*septum rectovaginale*) – blaszka wiotkiej tkanki łącznej, która wypełnia przestrzeń odbytniczo-pochwową; ku dołowi jest coraz grubsza i bardziej zbita;
-- **klin tkanki łącznej krocza** – poniżej dźwigacza odbytu. Pochwa kieruje się tu ku przodowi, a część kroczowa odbytnicy, kanał odbytowy, ku tyłowi, więc przestrzeń między nimi rozszerza się ku dołowi i ma kształt klina. Podstawą zwraca się on ku skórze krocza, a ostrzem wchodzi między pochwę i odbytnicę. W tkance łącznej klina biegną pasma prążkowanych mięśni krocza.
+- **klin tkanki łącznej krocza** – poniżej dźwigacza odbytu, w przedłużeniu przestrzeni odbytniczo-pochwowej. Pochwa kieruje się tu ku przodowi, a część kroczowa odbytnicy, kanał odbytowy, ku tyłowi, więc przestrzeń między nimi rozszerza się ku dołowi i ma kształt klina. Podstawą zwraca się on ku skórze krocza, a ostrzem wchodzi między pochwę i odbytnicę. W tkance łącznej klina biegną pasma prążkowanych mięśni krocza.
 
 **Z boków**, powyżej dźwigacza odbytu, leżą w otaczającej pochwę tkance łącznej silne żyły splotu pochwowego. Oba wolne brzegi **dźwigacza odbytu** obejmują pochwę i kurcząc się, mogą ją zwężać, choć się do niej nie przyczepiają, a tylko o nią ocierają. Dźwigacz podtrzymuje ponadto odbytnicę, a przez nią pośrednio pochwę, która na odbytnicy częściowo spoczywa, i macicę; przeciwdziała więc wypadaniu macicy.
 
@@ -519,7 +519,7 @@ Pochwa leży między drogami moczowymi, które ma przed sobą, a odbytnicą, kt�
 Bliskie sąsiedztwo widać też wtedy, gdy narządy się wypełniają: pełny pęcherz wpukla przednią ścianę pochwy, a pełna odbytnica – tylną.
 
 - ~ Przestrzeni odbytniczo-pochwowej odpowiada u mężczyzny przestrzeń odbytniczo-sterczowa. U obu płci oddziela ona drogę płciową od jelitowej, a wniknąć w nią można od strony krocza, do tyłu od przepony moczowo-płciowej.
-- ~ Bliskie sąsiedztwo cewki, pochwy i odbytnicy pozwala badać przez pochwę odbytnicę, cewkę i pęcherz; tłumaczy też powstawanie przetok między tymi narządami.
+- ~ Bliskie sąsiedztwo cewki, pochwy i odbytnicy pozwala wymacać przez pochwę odbytnicę, cewkę i pęcherz; tłumaczy też powstawanie przetok między tymi narządami.
 
 ### Ściana
 Ściana pochwy ma około **3 mm** grubości, mniej więcej tyle co **ściana jelita krętego**; grubość ta bardzo się waha, zależnie od rozluźnienia. Dzięki licznym włóknom sprężystym i mięśniówce gładkiej ściana jest bardzo rozciągliwa i kurczliwa. U ciężarnej silnie się rozluźnia i rozciąga jeszcze łatwiej. Składa się z trzech warstw; licząc od zewnątrz, są to błona zewnętrzna, mięśniowa i śluzowa.

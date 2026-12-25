@@ -20,7 +20,7 @@ Długość trzustki waha się w granicach 12–20 cm, wysokość wynosi średnio
 Wymiary trzustki są bardzo zmienne: prawidłowa trzustka może ważyć tylko 35 g, ale także 150 g. Bardzo szybko rośnie ona w dzieciństwie i we wczesnej młodości. Jej ciężar gatunkowy wynosi 1,040–1,050, mniej więcej tyle co gruczołów ślinowych. Spoistością różni się od **grasicy**, która wygląda podobnie, ale ma miąższ bardzo miękki.
 
 ## Budowa zewnętrzna (s. 336–337)
-Trzustka jest narządem wydłużonym poprzecznie, nieco zakrzywionym w kształt litery S i spłaszczonym od przodu ku tyłowi. Odróżnia się w niej trzy części: koniec prawy – **głowę** (*caput*), część środkową – **trzon** (*corpus*), i koniec lewy – **ogon** (*cauda*). Trzon przechodzi w ogon bez wyraźnej granicy; między głową a trzonem leży natomiast zwężenie – **szyjka** albo **cieśń** (*collum s. isthmus pancreatis*).
+Trzustka jest narządem wydłużonym poprzecznie, nieco zakrzywionym w kształt litery S i spłaszczonym od przodu ku tyłowi. Odróżnia się w niej trzy części: koniec prawy – **głowę** (*caput*), część środkową – **trzon** (*corpus*), i koniec lewy – **ogon** (*cauda*). Trzon przechodzi w ogon bez wyraźnej granicy; między głową a trzonem leży natomiast niewielkie zwężenie – **szyjka** albo **cieśń** (*collum s. isthmus pancreatis*).
 @fig trzustka | Trzustka (*pancreas*) od przodu: głowa w pętli dwunastnicy, szyjka, trzon, ogon przy śledzionie i dwa przewody w rozchylonym miąższu.
 
 Kształt trzustki jest nieregularny; porównuje się go do **haczyka** albo do **młotka**. Trzustka wyjęta z jamy brzusznej przed utrwaleniem traci właściwy kształt: wyciąga się i staje się językowato wysmukła. Szerszy koniec odpowiada wtedy głowie, węższy ogonowi.
@@ -55,7 +55,7 @@ Na powierzchni tylnej, nieco poniżej brzegu górnego, **tętnica śledzionowa**
 ## Otrzewna i umocowanie (s. 337–338)
 Trzustka należy do narządów jamy brzusznej stosunkowo najsilniej ustalonych w swoim położeniu. Przesuwa się wyraźniej tylko wtedy, gdy położenie zmieniają narządy sąsiednie, np. dwunastnica albo odźwiernik.
 
-W okresie zarodkowym leży wewnątrzotrzewnowo, objęta blaszkami krezki grzbietowej żołądka. W dalszym rozwoju odcinek krezki, w którym się znajduje, zbliża się do tylnej ściany brzucha i przylega do niej; jego blaszka tylna zlepia się i zrasta z otrzewną ścienną. Trzustka traci w ten sposób położenie wewnątrzotrzewnowe i **wtórnie uzyskuje położenie zewnątrzotrzewnowe**. Warstwa łącznotkankowa powstała ze zlepionych blaszek otrzewnej – blaszka Treitza – spaja jej powierzchnię tylną z tworami tylnej ściany brzucha. Połączenie to jest mocniejsze w obrębie głowy, słabsze w obrębie trzonu, na lewo od kręgosłupa; taka budowa pozwala operacyjnie odkleić trzustkę od podłoża.
+W okresie zarodkowym leży wewnątrzotrzewnowo, objęta blaszkami krezki grzbietowej żołądka. W dalszym rozwoju odcinek krezki, w którym się znajduje, zbliża się do tylnej ściany brzucha i przylega do niej; jego blaszka tylna zlepia się i zrasta z otrzewną ścienną. Trzustka traci w ten sposób położenie wewnątrzotrzewnowe i **wtórnie uzyskuje położenie zewnątrzotrzewnowe**. Warstwa łącznotkankowa powstała ze zlepionych blaszek otrzewnej – blaszka Treitza – spaja jej powierzchnię tylną z tworami tylnej ściany brzucha i utrwala położenie narządu. Połączenie to jest mocniejsze w obrębie głowy, słabsze w obrębie trzonu, na lewo od kręgosłupa; taka budowa pozwala operacyjnie odkleić trzustkę od podłoża.
 
 Po ukończeniu rozwoju trzustka leży więc zaotrzewnowo. Otrzewna pokrywa tylko jej **powierzchnię przednią i dolną**; powierzchnia tylna jest jej pozbawiona. Bez otrzewnej pozostaje też ta część głowy, z którą zlepia się początkowy odcinek okrężnicy poprzecznej. Wzdłuż brzegu przedniego, od ogona do odźwiernika, biegnie nasada krezki okrężnicy poprzecznej.
 
@@ -70,7 +70,7 @@ Głowa łączy się z dwunastnicą tak ściśle – zwłaszcza z jej częścią 
 Przeważna część trzustki leży w nadpępczu, mniejsza w podżebrzu lewym. Głowa z szyjką znajdują się na prawo od linii pośrodkowej, a na lewo od niej trzon i ogon. W stosunku do szkieletu głowa leży po prawej stronie trzonów 1. i 2. kręgu lędźwiowego, trzon krzyżuje kręgosłup na poziomie 1. kręgu, a ogon kończy się na wysokości 11. lub 12. żebra lewego.
 
 | Część | Od przodu | Od tyłu | Od dołu |
-| głowa | u góry i po prawej początek okrężnicy poprzecznej (połączenie tkanką łączną, bez otrzewnej); niżej otrzewna i pętle jelita cienkiego | żyła główna dolna i naczynia nerkowe prawe; w rowku przy dwunastnicy przewód żółciowy wspólny | część dolna dwunastnicy |
+| głowa | u góry i po prawej początek okrężnicy poprzecznej, tu bez krezki (połączenie tkanką łączną, bez otrzewnej); niżej otrzewna i pętle jelita cienkiego | żyła główna dolna i naczynia nerkowe prawe; w rowku przy dwunastnicy przewód żółciowy wspólny | część dolna dwunastnicy |
 | szyjka | otrzewna i odźwiernik | początek żyły wrotnej | wcięcie trzustki z naczyniami krezkowymi górnymi |
 | trzon | tylna ściana żołądka, oddzielona tylko szczeliną torby sieciowej | od prawej ku lewej: aorta i początek tętnicy krezkowej górnej; część lędźwiowa przepony i naczynia nerkowe lewe; dolny koniec lewego nadnercza i lewa nerka | zgięcie dwunastniczo-jelitowe i pętle jelita czczego |
 | ogon | – (wnika między blaszki więzadła przeponowo-śledzionowego) | dolna część śledziony, poniżej wnęki | zgięcie okrężnicy śledzionowe (lewe) |
@@ -93,7 +93,7 @@ Ogon spoczywa swoją wąską powierzchnią dolną na zgięciu okrężnicy śledz
 Trzustka ma dwa przewody: główny przewód trzustkowy i przewód trzustkowy dodatkowy. Oba odprowadzają sok trzustkowy do części zstępującej dwunastnicy.
 
 ### Przewód trzustkowy
-**Przewód trzustkowy** (*ductus pancreaticus s. Wirsungi*) zaczyna się w ogonie z połączenia mniejszych przewodzików. Biegnie zygzakowato, w tkance łącznej między zrazikami, w stronę prawą wzdłuż długiej osi narządu, nieco bliżej powierzchni tylnej, i po drodze przyjmuje liczne drobniejsze przewody. Na poziomie szyjki kieruje się ku dołowi, do tyłu i na prawo. W głowie zbliża się do przewodu żółciowego wspólnego i przebija ścianę dwunastnicy. Jego grubość wzrasta od około 2 mm na początku do około 4 mm u końca; w samym przejściu przez ścianę dwunastnicy przewód bardzo się zwęża.
+**Przewód trzustkowy** (*ductus pancreaticus s. Wirsungi*) zaczyna się w ogonie z połączenia mniejszych przewodzików. Biegnie licznymi zygzakowatymi skrętami w tkance łącznej między zrazikami, w stronę prawą wzdłuż długiej osi narządu, nieco bliżej powierzchni tylnej, i po drodze przyjmuje liczne drobniejsze, rozgałęzione przewody. Na poziomie szyjki kieruje się ku dołowi, do tyłu i na prawo. W głowie zbliża się do przewodu żółciowego wspólnego i przebija ścianę dwunastnicy. Jego grubość wzrasta od około 2 mm na początku do około 4 mm u końca; w samym przejściu przez ścianę dwunastnicy przewód bardzo się zwęża.
 
 Większe dopływy przewodu biegną pionowo: część schodzi do niego z góry, część wstępuje od dołu. Przewód łatwo odnaleźć w miąższu, bo jest śnieżnobiały, a trzustka ciemniejsza; najlepiej wypreparować go od tyłu.
 
@@ -102,7 +102,7 @@ Ujście leży na **brodawce dwunastnicy większej**: samodzielnie, u dolnego ko�
 - ~ W połowie przypadków oba przewody uchodzą obok siebie na dnie uchyłka Vatera; przewód żółciowy wspólny uchodzi zawsze nad przewodem trzustkowym (s. 252).
 - ~ W rzucie na przednią ścianę brzucha ujście leży na linii łączącej pępek ze szczytem prawego dołu pachowego, 5–7 cm od pępka (Desjardins). W tej samej odległości rzutuje się na tę linię ujście przewodu żółciowego wspólnego.
 
-U swego końca przewód ma silniejsze pasmo okrężnych włókien mięśniowych gładkich – **zwieracz przewodu trzustkowego**. Przerywa on odpływ soku trzustkowego i przypuszczalnie zapobiega przedostawaniu się treści jelita do trzustki.
+U swego końca przewód trzustkowy, podobnie jak żółciowy wspólny, ma silniejsze pasmo okrężnych włókien mięśniowych gładkich – **zwieracz przewodu trzustkowego**. Przerywa on odpływ soku trzustkowego i przypuszczalnie zapobiega przedostawaniu się treści jelita do trzustki.
 
 ### Przewód trzustkowy dodatkowy
 **Przewód trzustkowy dodatkowy** (*ductus pancreaticus accessorius s. Santorini*) ma około 5 cm długości i biegnie w głowie trzustki. Zbiera przewodziki z przedniej i górnej części głowy oraz z wyrostka haczykowatego. Najczęściej ma dwa ujścia: jedno do przewodu głównego, drugie do dwunastnicy, na **brodawce dwunastnicy mniejszej**. Brodawka ta leży 2–3 cm wyżej niż większa i nieco bardziej z przodu. W końcowym odcinku przewód dodatkowy krzyżuje od przodu przewód żółciowy wspólny. Najłatwiej wypreparować go od przodu.
@@ -115,7 +115,7 @@ Przewód dodatkowy działa w zasadzie jak boczna gałąź przewodu głównego. P
 
 - ~ Trzustka zawiązuje się w pierwszym miesiącu rozwoju, prawie równocześnie z wątrobą i tak jak ona z entodermalnego nabłonka dwunastnicy. Powstaje z trzech zawiązków: jednego grzbietowego i dwóch brzusznych, prawego i lewego. Zawiązki brzuszne leżą w krezce brzusznej, grzbietowy w grzbietowej; prawy zawiązek brzuszny zbliża się do grzbietowego wskutek zwrotów dwunastnicy. Równocześnie zawiązki wydłużają się w dwa przewody.
 - ~ Dwa przewody są śladem rozwoju trzustki ze zrośnięcia dwóch zawiązków: grzbietowego i prawego brzusznego (lewy brzuszny wcześnie zanika). Po ich zrośnięciu przewód zawiązka grzbietowego uchodzi do przewodu zawiązka brzusznego i razem tworzą przewód główny; odcinek przewodu grzbietowego między tym połączeniem a jego pierwotnym ujściem do dwunastnicy pozostaje jako przewód dodatkowy (s. 342).
-- ~ Przewód grzbietowy często traci swoje pierwotne ujście do dwunastnicy. Z obu przewodów wyrastają dalsze odgałęzienia, których końce stają się pęcherzykami wydzielniczymi. W 3. miesiącu z mniejszych przewodów wyrastają lite pasma nabłonkowe, które przekształcają się w wysepki Langerhansa. Pod wpływem ich insuliny komórki wątroby płodu zaczynają magazynować glikogen (s. 342–343).
+- ~ Przewód grzbietowy często traci swoje pierwotne ujście do dwunastnicy. Z obu przewodów wyrastają dalsze odgałęzienia, których końce, jak w śliniankach surowiczych, stają się pęcherzykami wydzielniczymi. W 3. miesiącu z mniejszych przewodów wyrastają lite pasma nabłonkowe, które przekształcają się w wysepki Langerhansa. Pod wpływem ich insuliny komórki wątroby płodu zaczynają magazynować glikogen (s. 342–343).
 
 ### Zmienność przewodów (s. 342)
 Przewody trzustki układają się różnie:
@@ -129,7 +129,7 @@ Przewody trzustki układają się różnie:
 - ~ W czterech przypadkach opisano trzecią brodawkę dwunastnicy.
 
 ## Budowa i czynność (s. 343–346)
-Trzustka składa się z dwóch gruczołów, ściśle połączonych w jeden narząd.
+Trzustka składa się z dwóch gruczołów, ściśle połączonych w jeden narząd nieparzysty.
 
 | Cecha | Gruczoł o wydzielaniu zewnętrznym | Gruczoł dokrewny |
 | udział | znaczna większość miąższu | znacznie mniejsza część |
@@ -137,7 +137,7 @@ Trzustka składa się z dwóch gruczołów, ściśle połączonych w jeden narz�
 | wydzielina | fermenty trawienne | insulina |
 | droga | przewodami do dwunastnicy | wprost do krwi |
 
-W części zewnątrzwydzielniczej od obu przewodów trzustkowych odchodzą liczne przewody mniejsze, które przechodzą w długie, rozgałęzione **wstawki** zakończone **pęcherzykami wydzielniczymi**. Często kilka pęcherzyków zrasta się w jeden złożony, a płaskie komórki końca wstawki wnikają w jego głąb – są to **komórki śródpęcherzykowe** (śródgronowe). Właściwe komórki wydzielnicze są najczęściej stożkowate i mają nad jądrem ziarenka z jeszcze nieczynnymi fermentami (zymogen).
+W części zewnątrzwydzielniczej od obu przewodów trzustkowych odchodzą liczne przewody mniejsze, które przechodzą w długie, rozgałęzione **wstawki** zakończone **pęcherzykami wydzielniczymi**. Często kilka pęcherzyków zrasta się w jeden złożony, a płaskie komórki końca wstawki wnikają w jego głąb – są to **komórki śródpęcherzykowe** (śródgronowe). Właściwe komórki wydzielnicze są najczęściej stożkowate i mają nad jądrem liczne ziarenka z jeszcze nieczynnymi fermentami (zymogen).
 
 Kuliste jądro komórki wydzielniczej leży u jej podstawy, w zasadochłonnej cytoplazmie zawierającej kwas rybonukleinowy. Otaczają je liczne nitkowate mitochondria, a nad nim leży aparat siateczkowy Golgiego. Gdy komórka wydala wydzielinę, ziarenek wyraźnie ubywa, a potem tworzą się one na nowo. Wydzielina przechodzi wprost do światła pęcherzyka albo najpierw do cienkich kanalików międzykomórkowych. Cały pęcherzyk otacza cienka łącznotkankowa błona podstawna.
 
@@ -145,9 +145,9 @@ Nabłonek dróg wyprowadzających jest tym wyższy, im większy jest przewód: n
 
 Fermenty trzustki to przede wszystkim **trypsyna**, trawiąca białka, **amylaza**, rozszczepiająca cukry złożone, i **lipaza**, rozkładająca tłuszcze na kwasy tłuszczowe i glicerynę. Komórki pęcherzyków wydzielają je w postaci nieczynnej, jako profermenty, które uczynniają się dopiero w dwunastnicy.
 
-**Wysepki Langerhansa** są rozproszone wśród części zewnątrzwydzielniczej i nie łączą się z jej przewodami wyprowadzającymi. Większość ich komórek (około 80%) to komórki B, wytwarzające **insulinę**; pozostałe to komórki A. Insulina reguluje poziom cukru we krwi. Jej brak wywołuje jedną z ciężkich postaci cukrzycy: cukier, niedostatecznie zużywany w tkankach, gromadzi się we krwi i przez nerki przechodzi do moczu.
+**Wysepki Langerhansa** są rozproszone wśród części zewnątrzwydzielniczej i nie łączą się z jej przewodami wyprowadzającymi. Większość ich komórek (około 80%) to komórki B, wytwarzające **insulinę**; pozostałe to komórki A. Insulina reguluje poziom cukru we krwi. Jej brak wywołuje jedną z ciężkich postaci cukrzycy: cukier (glukoza), niedostatecznie zużywany w tkankach, gromadzi się w nadmiarze we krwi i przez nerki przechodzi do moczu.
 
-Wysepkę budują pasma i gniazda wielościennych komórek nabłonkowych. Komórki B (β) zawierają ziarenka insuliny, które rozpuszczają się w alkoholu. Komórki A (α), około 20%, leżą także poza wysepkami: w drobnych skupieniach między pęcherzykami, w pasemkach wyrastających z dużych przewodów i pojedynczo w nabłonku tych przewodów.
+Wysepkę budują pasma i gniazda wielościennych komórek nabłonkowych. Komórki B (β) zawierają ziarenka insuliny, które rozpuszczają się w alkoholu. Komórki A (α), około 20%, leżą także poza wysepkami: w nielicznych drobnych skupieniach między pęcherzykami, w pasemkach wyrastających z dużych przewodów i pojedynczo w nabłonku tych przewodów.
 
 Naczynia włosowate oplatają pęcherzyki wydzielnicze luźną siecią. W wysepkach, między pasmami komórek, tworzą natomiast sieci szerokich **naczyń zatokowych** (s. 345).
 

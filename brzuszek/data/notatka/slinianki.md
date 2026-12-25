@@ -25,7 +25,7 @@ Trzy duże ślinianki różnią się wielkością, położeniem, miejscem ujści
 | podjęzykowa | 3–5 g | na dnie jamy ustnej, na mięśniu żuchwowo-gnykowym, pod błoną śluzową | na brodawce podjęzykowej i wzdłuż fałdu podjęzykowego | mieszana, głównie śluzowa |
 
 ## Ślinianka przyuszna (s. 84–88)
-**Ślinianka przyuszna**, czyli **przyusznica** (*glandula parotis*), jest największą ślinianką (20–30 g). Łacińska nazwa mówi o jej położeniu przy uchu: *para* znaczy „przy”, *otos* – „ucho”. Przyusznica ma barwę szarożółtą, niewiele różniącą się od otaczającej tkanki tłuszczowej. Jest miękka i prawidłowo nie daje się wyczuć, nawet w części leżącej powierzchownie na twarzy. Jest jedynym dużym gruczołem ślinowym o wydzielinie wyłącznie surowiczej.
+**Ślinianka przyuszna**, czyli **przyusznica** (*glandula parotis*), jest największą ślinianką (20–30 g). Łacińska nazwa mówi o jej położeniu przy uchu: *para* znaczy „przy”, *otos* – „ucho”. Przyusznica ma barwę szarożółtą, niewiele różniącą się od otaczającej tkanki tłuszczowej. Jest miękka i prawidłowo nie daje się wyczuć, nawet w części leżącej powierzchownie na bocznej powierzchni twarzy. Jest jedynym dużym gruczołem ślinowym o wydzielinie wyłącznie surowiczej.
 
 - ~ W niektórych chorobach, np. w śwince (zapaleniu przyusznicy), gruczoł obrzmiewa i nadaje twarzy charakterystyczny wygląd.
 
@@ -94,19 +94,19 @@ Węzły chłonne przyusznicy leżą częściowo powierzchownie, ale jeszcze wewn
 Ślinianka wypełnia tylną część **trójkąta podżuchwowego** (*trigonum submandibulare*) – wgłębienia między żuchwą a oboma brzuścami mięśnia dwubrzuścowego. Leży pod przeponą jamy ustnej, czyli pod mięśniem żuchwowo-gnykowym. Z zewnątrz pokrywają ją powięź szyi powierzchowna (blaszka zewnętrzna), mięsień szeroki szyi i skóra. Na przekroju czołowym jest mniej więcej trójkątna: podstawa zwraca się ku żuchwie, wierzchołek ku kości gnykowej.
 
 | Powierzchnia | Z czym graniczy |
-| górno-boczna | wewnętrzna powierzchnia trzonu żuchwy poniżej kresy żuchwowo-gnykowej; wyciska na niej słaby **dołek podszczękowy** (*fovea submaxillaris*); z tej strony gruczoł nie ma mocniejszej osłonki łącznotkankowej |
+| górno-boczna | wewnętrzna powierzchnia trzonu żuchwy poniżej kresy żuchwowo-gnykowej (przyczepu mięśnia żuchwowo-gnykowego); gruczoł przylega wprost do kości i wyciska na niej słaby **dołek podszczękowy** (*fovea submaxillaris*); z tej strony nie ma on mocniejszej osłonki łącznotkankowej |
 | dolno-boczna | blaszka zewnętrzna powięzi szyi powierzchownej |
 | przyśrodkowa | mięsień żuchwowo-gnykowy i mięsień gnykowo-językowy; pokryta cienką blaszką wewnętrzną powięzi szyi powierzchownej |
 
 Powyżej kości gnykowej powięź szyi powierzchowna rozdwaja się na te dwie blaszki, zewnętrzną i wewnętrzną. Ślinianka leży więc w **komorze kostno-włóknistej**: od góry i z boku ogranicza ją kość trzonu żuchwy, od dołu i przyśrodkowo – obie blaszki powięzi szyi powierzchownej, które ją obejmują i tworzą jej torebkę. Duży gruczoł może przekraczać granice trójkąta: przykrywa wtedy część tylnego brzuśca mięśnia dwubrzuścowego i róg większy kości gnykowej i sięga do wyrostka szyjnego przyusznicy.
 
 ### Wyrostek górny i połączenie ze ślinianką podjęzykową
-Przyśrodkowa ściana komory, utworzona przez blaszkę wewnętrzną powięzi szyi powierzchownej, ma szczelinowaty otwór przy tylnym brzegu mięśnia żuchwowo-gnykowego, między tym mięśniem a mięśniem gnykowo-językowym. Otwór ten łączy komorę ślinianki z okolicą podjęzykową. Przez tę szczelinę wnika wypustka ślinianki – **wyrostek górny** – razem z przewodem gruczołu. Okrąża ona tylny brzeg mięśnia żuchwowo-gnykowego, dochodzi do okolicy podjęzykowej i przylega do tylnego końca ślinianki podjęzykowej.
+Przyśrodkowa ściana komory, utworzona przez blaszkę wewnętrzną powięzi szyi powierzchownej, ma szczelinowaty otwór przy tylnym brzegu mięśnia żuchwowo-gnykowego, między tym mięśniem a mięśniem gnykowo-językowym. Otwór ten łączy komorę ślinianki z okolicą podjęzykową. Tędy ślinianka też może wyjść poza trójkąt podżuchwowy: jej wypustka – **wyrostek górny** – wnika w tę szczelinę razem z przewodem gruczołu. Okrąża ona tylny brzeg mięśnia żuchwowo-gnykowego, dochodzi do okolicy podjęzykowej i przylega do tylnego końca ślinianki podjęzykowej.
 
 Ślinianka podszczękowa i podjęzykowa tworzą więc jedną masę gruczołową, zagiętą haczykowato, w kształcie leżącej litery U, wokół tylnego brzegu mięśnia żuchwowo-gnykowego. Powyżej mięśnia leży ślinianka podjęzykowa z wyrostkiem górnym ślinianki podszczękowej, poniżej – główna część ślinianki podszczękowej.
 
 ### Przewód ślinianki podszczękowej
-**Przewód ślinianki podszczękowej** (*ductus submaxillaris s. Whartoni*), nazywany też przewodem Whartona, wychodzi z powierzchni przyśrodkowej tylnej połowy gruczołu i zagina się wokół tylnego brzegu mięśnia żuchwowo-gnykowego. Dalej biegnie nad tym mięśniem, bocznie od mięśnia gnykowo-językowego i bródkowo-językowego, a potem do przodu wzdłuż przyśrodkowej strony ślinianki podjęzykowej. Uchodzi czasem samodzielnie, zwykle jednak wspólnie z przewodem podjęzykowym większym, na **brodawce**, czyli **mięsku podjęzykowym** (*papilla s. caruncula sublingualis*). Brodawka leży na dnie jamy ustnej, ku tyłowi od dolnego siekacza przyśrodkowego i bocznie od wędzidełka języka (s. 120).
+**Przewód ślinianki podszczękowej** (*ductus submaxillaris s. Whartoni*), nazywany też przewodem Whartona, wychodzi z powierzchni przyśrodkowej tylnej połowy gruczołu i zagina się wokół tylnego brzegu mięśnia żuchwowo-gnykowego. Dalej biegnie nad tym mięśniem, bocznie od mięśnia gnykowo-językowego i bródkowo-językowego, a potem do przodu wzdłuż przyśrodkowej strony ślinianki podjęzykowej. Uchodzi nieraz samodzielnie, przeważnie jednak wspólnie z przewodem podjęzykowym większym, na **brodawce**, czyli **mięsku podjęzykowym** (*papilla s. caruncula sublingualis*). Brodawka leży na dnie jamy ustnej, ku tyłowi od dolnego siekacza przyśrodkowego i bocznie od wędzidełka języka (s. 120).
 
 Przewód ma 5–6 cm długości; ta długa droga odzwierciedla drogę rozwojową gruczołu. Jego ściany są znacznie cieńsze niż ściany przewodu przyuszniczego. Na mięśniu gnykowo-językowym przewód biegnie między dwoma nerwami: pod nim leży nerw podjęzykowy, nad nim językowy. Dalej ku przodowi, przy przednim brzegu tego mięśnia, nerw językowy obejmuje przewód od strony bocznej i od dołu.
 
@@ -120,7 +120,7 @@ Przewód ma 5–6 cm długości; ta długa droga odzwierciedla drogę rozwojową
 - ~ W chorobach twarzy (warg, nosa, policzków) i jamy ustnej (zębów, języka) węzły te powiększają się i łatwo je wyczuć; trzeba je odróżnić od obrzęku samej ślinianki. Część węzłów tkwi w gruczole, dlatego przy raku języka chirurg często musi usunąć całą śliniankę podżuchwową, bo tylko tak pozbywa się węzłów głębokich razem z przerzutami.
 
 ## Ślinianka podjęzykowa (s. 92–93)
-**Ślinianka podjęzykowa** (*glandula sublingualis*) jest najmniejszą z trzech dużych ślinianek (3–5 g). Leży na dnie jamy ustnej, na mięśniu żuchwowo-gnykowym, przykryta od góry błoną śluzową, i przylega bezpośrednio do trzonu żuchwy po obu stronach spojenia. Jest wydłużona od przodu do tyłu, nieco spłaszczona z boków; jej długa oś biegnie równolegle do trzonu żuchwy. Jest gruczołem mieszanym, ale – odwrotnie niż podszczękowa – wydziela głównie śluz.
+**Ślinianka podjęzykowa** (*glandula sublingualis*) jest najmniejszą z trzech dużych ślinianek (3–5 g). Leży na dnie jamy ustnej, na mięśniu żuchwowo-gnykowym, przykryta od góry błoną śluzową, i przylega bezpośrednio do trzonu żuchwy po obu stronach spojenia. Jest wydłużona od przodu do tyłu, nieco spłaszczona z boków; jej długa oś biegnie równolegle do trzonu żuchwy. Budowę ma zbliżoną do ślinianki podszczękowej i tak jak ona jest gruczołem mieszanym, ale – odwrotnie niż podszczękowa – wydziela głównie śluz, a śliny surowiczej mniej.
 
 ### Części
 Ślinianka podjęzykowa jest zespołem gruczołów:
@@ -134,7 +134,7 @@ Inaczej niż dwie poprzednie ślinianka podjęzykowa nie ma grubszej torebki ł�
 | powierzchnia zewnętrzna | trzon żuchwy; wyciska na nim nieznaczny **dołek podjęzykowy** (*fovea sublingualis*) |
 | powierzchnia wewnętrzna | mięsień bródkowo-językowy i podłużny dolny języka; oddzielają ją od nich przewód ślinianki podszczękowej i nerw językowy, które krzyżują ją mniej lub bardziej skośnie |
 | brzeg dolny | spoczywa na mięśniu żuchwowo-gnykowym |
-| brzeg górny | pod błoną śluzową; wywołuje **fałd podjęzykowy** (*plica sublingualis*) |
+| brzeg górny | pod błoną śluzową; wywołuje na dnie jamy ustnej podłużny **fałd podjęzykowy** (*plica sublingualis*) |
 | koniec tylny | może łączyć się z wyrostkiem górnym ślinianki podszczękowej |
 | koniec przedni | sięga do kolca bródkowego żuchwy; tu, ku tyłowi od spojenia żuchwy, ślinianka prawa i lewa mogą się stykać |
 
@@ -143,7 +143,7 @@ Inaczej niż dwie poprzednie ślinianka podjęzykowa nie ma grubszej torebki ł�
 - **Przewody podjęzykowe mniejsze** (*ductus sublinguales minores s. Rivini*) – krótkie; uchodzą z gruczołów mniejszych wzdłuż wolnego brzegu fałdu podjęzykowego.
 - **Przewód podjęzykowy większy** (*ductus sublingualis major s. Bartholini*), czyli przewód Bartholina – jeden, z gruczołu głównego; uchodzi wspólnie z przewodem ślinianki podszczękowej albo tuż obok niego na brodawce podjęzykowej.
 
-Podział gruczołu na wiele jednostek z osobnymi przewodami znacznie skraca drogę wydzieliny od miejsca wytwarzania do ujścia. Ma to znaczenie dla jej odpływu, bo ślinianka podjęzykowa ma najbardziej kleistą wydzielinę ze wszystkich ślinianek.
+Podział gruczołu na wiele jednostek z osobnymi przewodami znacznie skraca drogę wydzieliny od miejsca wytwarzania do ujścia – odwrotnie niż w śliniance podszczękowej z jej długim przewodem. Ma to znaczenie dla odpływu wydzieliny, bo ślinianka podjęzykowa ma najbardziej kleistą wydzielinę ze wszystkich ślinianek.
 
 ### Naczynia ślinianki podjęzykowej
 Tętnice pochodzą z **tętnicy podjęzykowej**, gałęzi tętnicy językowej; biegnie ona pod ślinianką, mniej więcej równolegle do przewodu ślinianki podszczękowej (t. V, s. 288). Żyły uchodzą do **żyły językowej**. T. V (s. 478) dodaje drugą drogę: z tej ślinianki, a często też z podszczękowej, krew odpływa żyłą podbródkową do żyły twarzowej.
@@ -166,10 +166,10 @@ Włókna przywspółczulne pobudzają wydzielanie i rozszerzają naczynia. Po po
 - ~ W przyusznicy i w śliniance podszczękowej leżą także wielobiegunowe komórki zwojowe. Pobudzenie włókien przywspółczulnych przyusznicy zwiększa w jej komórkach liczbę ziarenek wydzielniczych (s. 88). Zniszczenie splotu bębenkowego ma prowadzić do zaniku przyusznicy.
 
 ### Budowa drobna ślinianek (s. 94–96)
-Każda ślinianka jest gruczołem o wydzielaniu zewnętrznym. **Odcinki wydzielnicze** wytwarzają w niej ślinę, a **przewody wyprowadzające** odprowadzają ją do jamy ustnej. Tkanka łączna otacza cały gruczoł i wnika w jego głąb: większe gruczoły dzieli na zraziki, a wewnątrz zrazików obejmuje odcinki wydzielnicze i przewody. Prowadzi też naczynia krwionośne i chłonne oraz nerwy. Włośniczki oplatają odcinki wydzielnicze gęstą siecią, odżywiają je i dostarczają surowców do wytwarzania śliny, a zakończenia nerwów dochodzą wprost do komórek.
+Każda ślinianka jest gruczołem o wydzielaniu zewnętrznym. **Odcinki wydzielnicze** wytwarzają w niej ślinę, a **przewody wyprowadzające** odprowadzają ją do jamy ustnej. Tkanka łączna otacza cały gruczoł i wnika w jego głąb: większe gruczoły dzieli na zraziki, a wewnątrz zrazików obejmuje odcinki wydzielnicze i przewody. Prowadzi też naczynia krwionośne i chłonne oraz nerwy. Włośniczki oplatają odcinki wydzielnicze gęstą siecią, odżywiają je i dostarczają surowców do wytwarzania śliny, a zakończenia nerwów współczulnych i przywspółczulnych dochodzą wprost do komórek.
 
 Od ujścia w głąb gruczołu idą kolejno:
-- **przewód główny** – blisko jamy ustnej wysłany nabłonkiem wieloszeregowym i wielowarstwowym płaskim;
+- **przewód główny** – blisko jamy ustnej wysłany nabłonkiem wieloszeregowym i wielowarstwowym płaskim, dalej wałeczkowatym;
 - **przewody międzyzrazikowe i śródzrazikowe** – wysłane nabłonkiem wałeczkowatym, przeważnie dwuszeregowym;
 - **cewki ślinowe** – wrzecionowato rozszerzone, o jednowarstwowym nabłonku wałeczkowatym, którego komórki są u podstawy wyraźnie prążkowane i mają tam liczne nitkowate mitochondria;
 - **wstawki** – cienkie, wysłane nabłonkiem kostkowym;
@@ -187,7 +187,7 @@ Przewody otacza cienka błonka podstawna i osłonka z tkanki łącznej. Odcinki 
 Odcinek śluzowy często kończy się grupą komórek surowiczych, która nakrywa go jak czapeczka. Na przekroju widać ją jako **półksiężyc Gianuzziego**.
 
 - ~ Stożkowate komórki surowicze ściśle do siebie przylegają i tylko drobna część ich powierzchni zwraca się ku światłu odcinka. Tę powierzchnię zwiększają właśnie kanaliki międzykomórkowe.
-- ~ W pracującym gruczole surowiczym ziarenek ubywa, a w spoczynku zbierają się na nowo. W komórkach obu rodzajów są mitochondria i aparat siateczkowy Golgiego (w surowiczych leży on nad jądrem, a u podstawy komórki skupia się zasadochłonna protoplazma z kwasami nukleinowymi). Między błonką podstawną a komórkami odcinka surowiczego rozpina się siateczka gwiazdkowatych, kurczliwych komórek nabłonkowo-mięśniowych.
+- ~ W pracującym gruczole surowiczym ziarenek ubywa, a w spoczynku zbierają się na nowo. W komórkach obu rodzajów są mitochondria i aparat siateczkowy Golgiego. W surowiczych mitochondria są liczne i nitkowate, aparat leży nad jądrem, a u podstawy komórki skupia się zasadochłonna protoplazma z kwasami nukleinowymi. Między błonką podstawną a komórkami odcinka surowiczego rozpina się siateczka gwiazdkowatych, kurczliwych komórek nabłonkowo-mięśniowych.
 
 Poszczególne ślinianki różnią się rodzajem odcinków wydzielniczych, a po części także przewodami.
 
@@ -203,14 +203,14 @@ Poszczególne ślinianki różnią się rodzajem odcinków wydzielniczych, a po 
 Ślinianki powstają z nabłonka jamy ustnej, który wrasta w mezenchymę w postaci sznurów. Z jednego sznura powstaje jeden gruczoł: koniec sznura się rozgałęzia, potem pojawia się w nim światło, a jego części stają się odcinkami wydzielniczymi i przewodami. Zawiązki przyusznicy i ślinianki podszczękowej pojawiają się w 6. tygodniu życia zarodkowego, podjęzykowej nieco później, a drobnych gruczołów, które rozwijają się podobnie, w 3. i 4. miesiącu.
 
 Miejsce zawiązku tłumaczy położenie przewodu:
-- **przyusznica** zawiązuje się tuż za kątem szpary ustnej; jej sznur rośnie w stronę przewodu słuchowego zewnętrznego i tam szybko się rozgałęzia. Pierwotne pasmo staje się przewodem głównym. Gdy boczne odcinki warg się zrosną, szpara ustna się zwęzi i powstaną policzki, ujście przewodu znajdzie się pośrodku wewnętrznej powierzchni policzka;
-- **ślinianka podszczękowa** wyrasta z rowka między językiem a częścią zębodołową żuchwy, po obu stronach linii pośrodkowej; koniec sznura wrasta w okolicę podżuchwową i dopiero tam się rozgałęzia;
+- **przyusznica** zawiązuje się tuż za kątem szpary ustnej; jej sznur rośnie w stronę przewodu słuchowego zewnętrznego i tam szybko i obficie się rozgałęzia. Pierwotny sznur staje się przewodem głównym, a jego rozgałęzienia – przewodami międzyzrazikowymi, śródzrazikowymi i dalszymi. Gdy boczne odcinki warg się zrosną, szpara ustna się zwęzi i powstaną policzki, ujście przewodu znajdzie się pośrodku wewnętrznej powierzchni policzka;
+- **ślinianka podszczękowa** wyrasta z rowka między językiem a częścią zębodołową żuchwy, po obu stronach linii pośrodkowej; koniec sznura wrasta w okolicę podżuchwową i dopiero tam rozgałęzia się na zawiązki dalszych przewodów;
 - **ślinianka podjęzykowa** ma kilka do kilkunastu zawiązków, położonych bocznie od poprzedniego; najbardziej przyśrodkowy jest jeden duży. Tkanka łączna dopiero później wiąże je w jeden gruczoł.
 
-- ~ Duże ślinianki zaczynają wydzielać w 3. miesiącu życia płodowego; w niektórych zaznacza się wtedy wytwarzanie śluzu. Typowych komórek śluzowych jest więcej dopiero w 6. miesiącu. Komórki surowicze różnicują się nieco później, a wydzielać zaczynają po urodzeniu.
+- ~ W dużych śliniankach odcinki wydzielnicze różnicują się i zaczynają wydzielać w 3. miesiącu życia płodowego; w niektórych zaznacza się wtedy wytwarzanie śluzu. Typowych komórek śluzowych jest więcej dopiero w 6. miesiącu. Komórki surowicze różnicują się nieco później, a wydzielać zaczynają po urodzeniu.
 
 ## Ślina (s. 98–99)
-Ślinianki człowieka są stale, choć w niewielkim stopniu, czynne. Ilość ich wydzieliny wzrasta pod wpływem bodźców z ośrodkowego układu nerwowego, biegnących nerwami współczulnymi i przywspółczulnymi. Ośrodki pobudzają jedne albo drugie gruczoły, a w nich taki albo inny rodzaj komórek, i tak regulują ilość i rodzaj śliny. Zdrowy człowiek wydziela przeciętnie 1–1,5 litra śliny na dobę. Ilość ta zależy od rodzaju pokarmu; np. substancje kwaśne wywołują obfite wydzielanie.
+Ślinianki człowieka są stale, choć w niewielkim stopniu, czynne. Ilość ich wydzieliny wzrasta pod wpływem bodźców z ośrodkowego układu nerwowego, biegnących nerwami współczulnymi i przywspółczulnymi. Ośrodki pobudzają jedne albo drugie gruczoły, a w nich taki albo inny rodzaj komórek, i tak regulują ilość i rodzaj śliny. Zdrowy człowiek wydziela przeciętnie 1–1,5 litra śliny na dobę. Podczas żucia ilości są bardzo różne, zależnie od rodzaju pokarmu; np. substancje kwaśne wywołują obfite wydzielanie.
 
 - ~ Dobową ilość śliny można tylko oszacować. Jest bardzo zmienna, a dokładnie zmierzyć się jej nie da, bo prawidłowo ślina spływa do żołądka. Ustala się ją dopiero przy niedrożności przełyku, gdy ślina wypływa przez usta (pozorne wymiotowanie).
 - ~ W wytwarzaniu śliny biorą udział także cewki ślinowe; mają wydzielać wodę i jony wapniowe. Gruczołom ślinowym przypisuje się też działanie wewnątrzwydzielnicze.

@@ -28,8 +28,8 @@ Najłatwiej wyobrazić to sobie jako kieszonkę. Ściana brzucha uwypukla się w
 | skóra (*cutis*) | skóra moszny (*cutis*) |
 | tkanka podskórna (*tela subcutanea*) | błona kurczliwa (*tunica dartos*) |
 | powięź podskórna (*fascia subcutanea*) | powięź nasienna zewnętrzna (*fascia spermatica externa*) |
-| powięź powierzchowna brzucha i rozcięgno mięśnia skośnego zewnętrznego brzucha | powięź dźwigacza jądra (*fascia cremasterica*) |
-| mięsień skośny wewnętrzny i mięsień poprzeczny brzucha | dźwigacz jądra (*m. cremaster*) |
+| powięź powierzchowna brzucha (*fascia superficialis abdominis*) i rozcięgno mięśnia skośnego zewnętrznego brzucha (*aponeurosis m. obliqui externi abdominis*) | powięź dźwigacza jądra (*fascia cremasterica*) |
+| mięsień skośny wewnętrzny (*m. obliquus internus abdominis*) i mięsień poprzeczny brzucha (*m. transversus abdominis*) | dźwigacz jądra (*m. cremaster*) |
 | powięź poprzeczna (*fascia transversalis*) | powięź nasienna wewnętrzna (*fascia spermatica interna*) |
 | otrzewna (*peritoneum*) | osłonka pochwowa jądra (*tunica vaginalis testis*): blaszka ścienna (*lamina parietalis*) i blaszka trzewna (*lamina visceralis*) |
 
@@ -56,7 +56,7 @@ Między blaszkami leży włosowata szczelina z niewielką ilością płynu surow
 ### Osłona mięśniowo-powięziowa
 Osłona mięśniowo-powięziowa ma trzy warstwy. Od wewnątrz są to: powięź nasienna wewnętrzna, dźwigacz jądra i powięź dźwigacza jądra.
 
-**Powięź nasienna wewnętrzna** (*fascia spermatica interna*), inaczej osłonka pochwowa wspólna (*tunica vaginalis communis*), jest mocną blaszką łącznotkankową, w której także biegną pasma mięśniówki gładkiej. Obejmuje osłonkę pochwową jądra z zewnątrz, ale przede wszystkim ma od niej większy zasięg: okrywa całą zawartość worka mosznowego, jądro z najądrzem i powrózek nasienny, podczas gdy osłonka pochwowa zachodzi na powrózek tylko bardzo nieznacznie. Z blaszką ścienną łączy ją warstwa wiotkiej tkanki łącznej i można ją od niej oddzielić – z wyjątkiem miejsca przy więzadle mosznowym. Jest pochodną powięzi poprzecznej brzucha i zaczyna się w pierścieniu pachwinowym głębokim jako wyrostek pochwowy tej powięzi (*processus vaginalis fasciae transversalis*).
+**Powięź nasienna wewnętrzna** (*fascia spermatica interna*), inaczej osłonka pochwowa wspólna (*tunica vaginalis communis*), jest mocną blaszką łącznotkankową, w której także biegną pasma mięśniówki gładkiej. Obejmuje osłonkę pochwową jądra z zewnątrz, ale przede wszystkim ma od niej większy zasięg: okrywa całą zawartość worka mosznowego, jądro z najądrzem i powrózek nasienny, podczas gdy osłonka pochwowa zachodzi na powrózek tylko bardzo nieznacznie. Z blaszką ścienną łączy ją warstwa wiotkiej tkanki łącznej i można ją od niej oddzielić – z wyjątkiem miejsca przy więzadle mosznowym. Jest pochodną powięzi poprzecznej brzucha, a w rozwoju zaczyna się w pierścieniu pachwinowym głębokim jako jej przedłużenie – wyrostek pochwowy tej powięzi (*processus vaginalis fasciae transversalis*).
 
 **Dźwigacz jądra** (*m. cremaster*) leży na powięzi nasiennej wewnętrznej. Tworzą go prążkowane włókna mięśniowe pochodzące z mięśnia skośnego wewnętrznego i poprzecznego brzucha. Wychodzą one z pierścienia pachwinowego powierzchownego i obejmują powięź nasienną wewnętrzną „procowato”, czyli pętlą, tak jak rzemień procy. U góry, poniżej pierścienia, mięsień tworzy warstwę bardziej zbitą; u dołu, na mosznie, rozchodzi się w luźniejsze pasma, które układają się w sieć o większych i mniejszych oczkach.
 
@@ -170,7 +170,7 @@ Poza tym w powrózku biegną:
 - **gałąź płciowa nerwu płciowo-udowego**, czyli nerw nasienny zewnętrzny – do osłonek i dźwigacza jądra;
 - włókna autonomiczne, współczulne i przywspółczulne, ze splotu podbrzusznego dolnego – do mięśniówki gładkiej powrózka i osłonek, a przypuszczalnie także do błony kurczliwej.
 
-- ~ Żyły splotu wiciowatego nie mają zastawek, łatwo więc powstaje w nich zastój. Żylaki powrózka nasiennego (*varicocele*) zdarzają się częściej po stronie lewej. Bochenek przypuszcza, że przyczyną jest gorszy odpływ: lewa żyła jądrowa uchodzi pod kątem prostym do żyły nerkowej lewej, a nie wprost do żyły głównej dolnej.
+- ~ Żyły splotu wiciowatego nie mają zastawek, łatwo więc powstaje w nich zastój, zwłaszcza w lewym powrózku. Także żylaki powrózka nasiennego (*varicocele*) zdarzają się częściej po stronie lewej. Bochenek przypuszcza, że przyczyną jest gorszy odpływ: lewa żyła jądrowa uchodzi pod kątem prostym do żyły nerkowej lewej, a nie wprost do żyły głównej dolnej.
 - ~ Według opisu powrózka tętnice jądra, najądrza i nasieniowodu nie zespalają się z tętnicami osłonek, a w żyłach i naczyniach chłonnych takie połączenia zdarzają się rzadko (s. 278–279). Inaczej pisze Bochenek przy naczyniach jądra; o tej niezgodności jest uwaga w poprzednim rozdziale.
 
 ## Prącie (s. 279–282)
@@ -248,9 +248,9 @@ Grubość błony zależy od stanu prącia. W prąciu wiotkim ma ona około **2 m
 
 W obrębie trzonu obie błony białawe zlewają się tam, gdzie się stykają, i tworzą **przegrodę prącia**. Zewnętrzne włókna podłużne do niej nie wchodzą. Przegroda nie rozdziela ciał jamistych całkowicie: zawiera, zwłaszcza w części przedniej, liczne pionowe szczelinki, podobne do przestrzeni między zębami grzebienia (stąd nazwa *septum pectiniforme penis*).
 
-**Tkankę jamistą** tworzy układ beleczek i bardzo licznych jamek. **Beleczki** (*trabeculae corporum cavernosorum*) odchodzą jako wypustki od wewnętrznej powierzchni błony białawej i dzielą walcowate wnętrze ciała na drobne, połączone ze sobą **jamki** (*cavernae corporum cavernosorum*). Składają się z biegnących w różnych kierunkach pasemek mięśniówki gładkiej, a tkanki łącznej, głównie cienkich włókienek sprężystych, jest w nich niewiele. Dzięki temu są rozciągliwe.
+**Tkankę jamistą** tworzy układ beleczek i bardzo licznych jamek. **Beleczki** (*trabeculae corporum cavernosorum*) odchodzą jako liczne wypustki od wewnętrznej powierzchni błony białawej i dzielą walcowate wnętrze ciała na drobne, połączone ze sobą **jamki** (*cavernae corporum cavernosorum*). Składają się z biegnących w różnych kierunkach pasemek mięśniówki gładkiej, a tkanki łącznej, głównie cienkich włókienek sprężystych, jest w nich niewiele. Dzięki temu są rozciągliwe.
 
-Jamki są wysłane śródbłonkiem – są to po prostu obszerne sieci naczyń z krwią tętniczą. Dlatego we wzwodzie, gdy jamki się nią wypełnią, prącie jest cieplejsze niż w stanie wiotkim. W środku ciała jamistego jamki są większe, na obwodzie drobniejsze. Przez szczelinki przegrody jamki obu ciał jamistych łączą się ze sobą, od jamek ciała gąbczastego są natomiast oddzielone.
+Jamki są wysłane śródbłonkiem, leżącym wprost na beleczkach, i są po prostu obszernymi sieciami naczyń z krwią tętniczą. Dlatego we wzwodzie, gdy jamki się nią wypełnią, prącie jest cieplejsze niż w stanie wiotkim. W środku ciała jamistego jamki są większe, na obwodzie drobniejsze. Przez szczelinki przegrody jamki obu ciał jamistych łączą się ze sobą, od jamek ciała gąbczastego są natomiast oddzielone.
 
 ### Ciało gąbczaste
 **Ciało gąbczaste prącia** (*corpus spongiosum penis*), dawniej zwane ciałem jamistym cewki moczowej (*corpus cavernosum urethrae*), jest nieparzyste i leży pośrodku dolnej strony prącia. Jest dłuższe i cieńsze od ciał jamistych i mocno złączone z nimi tkanką łączną. Cewka moczowa przebiega w nim prawie na całej długości. Od tyłu do przodu ma trzy części:
@@ -286,22 +286,22 @@ Błona biaława żołędzi jest bardzo cienka i delikatna, tak że tkanka gąbcz
 
 Do jamek krew dopływa głównie z **tętnicy głębokiej prącia** (*a. profunda penis*), prawej i lewej, biegnącej podłużnie w ciele jamistym. W mniejszym stopniu pochodzi z **tętnicy grzbietowej prącia**, która ciągnie się po obu stronach wzdłuż grzbietu. Obie odchodzą od tętnicy sromowej wewnętrznej.
 
-Dopóki prącie jest wiotkie, jamki są prawie zupełnie puste, a ich ściany zapadnięte. Liczne gałązki, które doprowadzają do nich krew, są wtedy wężowato poskręcane, aby we wzwodzie mogły się wydłużyć razem z narządem; noszą nazwę **tętnic krętych** (*aa. helicinae*). Ich ściany mają silną mięśniówkę. W odchodzących od nich drobnych gałązkach błona wewnętrzna tworzy poduszeczkowate zgrubienia, które wpuklają się do światła i ułatwiają jego zamknięcie albo silne zwężenie. Takie zgrubienia spotyka się wszędzie tam, gdzie przekrój naczynia musi się bardzo zmieniać.
+Dopóki prącie jest wiotkie, jamki są prawie zupełnie puste, a ich ściany zapadnięte. Liczne gałązki obu tętnic, które doprowadzają do nich krew, są wtedy wężowato poskręcane, aby we wzwodzie mogły się wydłużyć razem z narządem; noszą nazwę **tętnic krętych** (*aa. helicinae*). Ich ściany mają silną mięśniówkę. W odchodzących od nich drobnych gałązkach błona wewnętrzna tworzy poduszeczkowate zgrubienia, które wpuklają się do światła i ułatwiają jego zamknięcie albo silne zwężenie. Takie zgrubienia spotyka się wszędzie tam, gdzie przekrój naczynia musi się bardzo zmieniać.
 
 Wzwód rozpoczyna się pod wpływem bodźca nerwowego: krew tętnicza zaczyna wtedy napływać do jamek. Aby jamki się wypełniły, a prącie usztywniło, muszą współdziałać **trzy czynniki**:
 
 - poszerzenie tętnic;
 - rozluźnienie mięśniówki beleczek – traci ona napięcie, a tkankę jamistą zalewa krew tętnicza;
-- zamknięcie albo zwężenie żył odprowadzających.
+- zamknięcie albo zwężenie (przyduszenie) żył odprowadzających.
 
-Krew odpływa z jamek przez żyły głębokie prącia i żyłę grzbietową prącia; żyły te mają przeważnie zastawki. Jak dochodzi do ich zamknięcia, nie jest pewne. Przypuszczalnie zaciska je sama napięta błona biaława, przez którą przechodzą, choć odpływ nie ustaje całkowicie. Są też żyły ze wstawkami w kształcie lejka: przez maleńki otwór lejka sączy się tylko cieniutki strumień krwi. Gdy dopływ krwi tętniczej ustaje, krew powoli odpływa z jamek, ich ściany stopniowo się kurczą i prącie wiotczeje.
+Krew odpływa z jamek przez żyły głębokie prącia i żyłę grzbietową prącia; żyły te mają przeważnie zastawki. Na to, jak dochodzi do ich zamknięcia, poglądy są różne. Przypuszczalnie zaciska je sama napięta błona biaława, przez którą przechodzą, choć odpływ nie ustaje całkowicie. Są też żyły ze wstawkami w kształcie lejka: przez maleńki otwór lejka sączy się tylko cieniutki strumień krwi. Gdy dopływ krwi tętniczej ustaje, krew powoli odpływa z jamek, ich ściany stopniowo się kurczą i prącie wiotczeje.
 
 >? [Dlaczego cewka moczowa pozostaje drożna we wzwodzie?] Ciało gąbczaste także silnie wypełnia się we wzwodzie krwią, ale odpływ z niego nie jest hamowany. Odbywa się kilkoma drogami, a główną jest żyła grzbietowa prącia, biegnąca w rowku między ciałami jamistymi. Dlatego nawet w najsilniejszym wzwodzie ciało gąbczaste, choć dostosowuje się grubością i długością do ciał jamistych, pozostaje miękkie i poddaje się uciskowi, a cewka moczowa jest drożna dla wytryskującego nasienia.
 
 ### Krwiobieg czynnościowy i odżywczy
 W prąciu krew krąży dwiema drogami, a każda służy czemu innemu.
 
-- **Krwiobieg czynnościowy** (*vasa publica*) służy wzwodowi. Jamki są włączone między tętnice a żyły bez pośrednictwa sieci włosowatej. Wypełniająca je krew prawie nie służy przemianie materii ani wymianie gazów – jej zadanie jest głównie hydrostatyczne.
+- **Krwiobieg czynnościowy** (*vasa publica*) służy wzwodowi. Jamki są włączone między tętnice a żyły bez pośrednictwa sieci włosowatej. Wypełniająca je krew, inaczej niż krew naczyń włosowatych, prawie nie służy przemianie materii ani wymianie gazów – jej zadanie jest głównie hydrostatyczne.
 - **Krwiobieg odżywczy** (*vasa privata*) odżywia tkanki. Tworzą go nieliczne naczynia włosowate w większych beleczkach oraz ich sieć na obwodzie, pod błoną białawą. Krew żylna spływa z nich do jamek.
 
 ## Osłonki i naczynia prącia (s. 286–291)
@@ -321,7 +321,7 @@ W budowie **napletka** biorą udział tylko trzy osłonki powierzchowne, bo powi
 
 - ~ W wiotkiej powięzi powierzchownej, między blaszkami napletka, łatwo powstaje znaczny obrzęk.
 
-Skóra blaszki wewnętrznej napletka i skóra żołędzi mają zmienioną budowę i przybierają charakter błony śluzowej. Naskórek jest tu bardzo cienki, przeświecają przez niego naczynia krwionośne, a gruczołów potowych i włosów nie ma. Że jest to jednak skóra, dowodzą gruczoły łojowe. Leżą one, nieliczne, w blaszce wewnętrznej napletka i noszą nazwę **gruczołów napletkowych** (*glandulae preputiales*). Skóra żołędzi ich nie ma; przylega wprost do bardzo cienkiej błony białawej żołędzi.
+Skóra blaszki wewnętrznej napletka i skóra żołędzi mają zmienioną budowę i przybierają charakter błony śluzowej. Naskórek jest tu bardzo cienki, przeświecają przez niego naczynia krwionośne, a gruczołów potowych i włosów nie ma. Że jest to jednak skóra, dowodzą gruczoły łojowe. Leżą one, nieliczne, w blaszce wewnętrznej napletka i noszą nazwę **gruczołów napletkowych** (*glandulae preputiales*). Cienka skóra żołędzi ich nie ma; przylega wprost do bardzo cienkiej błony białawej żołędzi.
 
 ### Co widać na przekroju poprzecznym
 Przekrój poprzeczny trzonu pokazuje naraz wszystkie osłonki, ciała i naczynia prącia. Od zewnątrz ku środkowi widać kolejno:
@@ -364,7 +364,7 @@ Krew żylna odpływa z prącia trzema drogami: żyłą grzbietową prącia, ży�
 ### Położenie i kształt
 **Gruczoł krokowy**, czyli **stercz** (*prostata*), jest nieparzystym narządem mięśniowo-gruczołowym, który obejmuje początkową, sterczową część cewki moczowej. Leży głęboko w miednicy małej: poniżej pęcherza, powyżej przepony moczowo-płciowej, ku tyłowi od dolnej części spojenia łonowego i do przodu od bańki odbytnicy. Otaczająca go powięź łączy go ze ścianami i trzewami miednicy małej.
 
-Kształt gruczołu porównuje się do **kasztana jadalnego**: jest to krótki stożek spłaszczony od przodu ku tyłowi. Stożek ten jest odwrócony: podstawą zwraca się ku górze, do pęcherza, a wierzchołkiem ku dołowi, do przepony moczowo-płciowej. Oprócz podstawy i wierzchołka ma powierzchnię przednią, tylną i dwie boczne.
+Kształt gruczołu porównuje się do **kasztana jadalnego**: gruczoł przypomina krótki stożek spłaszczony od przodu ku tyłowi. Stożek ten jest odwrócony: podstawą zwraca się ku górze, do pęcherza, a wierzchołkiem ku dołowi, do przepony moczowo-płciowej. Oprócz podstawy i wierzchołka ma powierzchnię przednią, tylną i dwie boczne.
 
 Ze względu na położenie i choroby gruczoł krokowy wydaje się częścią układu moczowego, ale czynnościowo należy do układu płciowego. Do cewki moczowej uchodzą dwa rodzaje gruczołów. Drobne gruczoły śluzowe zwilżają i chronią jej błonę śluzową (rozdział „Drogi moczowe”). Gruczoły swoiste, czyli stercz i parzyste gruczoły opuszkowo-cewkowe, opróżniają się tylko okresowo, podczas wytrysku, a ich wydzielina jest istotnym składnikiem nasienia. Swoistymi gruczołami płciowymi są także pęcherzyki nasienne i bańki nasieniowodów.
 
@@ -408,7 +408,7 @@ Wewnętrzna warstwa tej tkanki, przeplatana mięśniówką gładką, przylega be
 ### Budowa
 Miąższ gruczołu jest w większej części gruczołowy (*substantia glandularis*), w mniejszej mięśniowy (*substantia muscularis*). Istoty gruczołowej jest zawsze więcej, ale stosunek obu bardzo się waha; mówi się nawet o gruczołowym i mięśniowym typie budowy sterczu.
 
-**Istota gruczołowa** składa się z **30–50** małych, nieregularnych jednostek. Są to silnie rozgałęzione gruczoły cewkowo-pęcherzykowe, ułożone promieniście dokoła wzgórka nasiennego; sięgają aż do powierzchni gruczołu, do samej jego torebki. Przewody sąsiednich gruczołów przeważnie łączą się ze sobą, tak że ostatecznie do cewki uchodzi mniej, bo **20–30 przewodzików sterczowych** (*ductuli prostatici*); różni autorzy podają różne liczby. Uchodzą one na wzgórku nasiennym, w rynience po obu jego stronach i na przeciwległej, przedniej ścianie cewki.
+**Istota gruczołowa** składa się z **30–50** małych, nieregularnych jednostek. Są to silnie rozgałęzione gruczoły cewkowo-pęcherzykowe, ułożone promieniście dokoła wzgórka nasiennego; sięgają aż do powierzchni gruczołu, do samej jego torebki. Przewody sąsiednich gruczołów przeważnie łączą się ze sobą, tak że ostatecznie do cewki uchodzi mniej, bo około **20–30 przewodzików sterczowych** (*ductuli prostatici*); różni autorzy podają różne liczby. Uchodzą one na wzgórku nasiennym, w rynience po obu jego stronach i na przeciwległej, przedniej ścianie cewki.
 
 **Istota mięśniowa** to pasma mięśniówki gładkiej. Razem z tkanką łączną, bogatą we włókna sprężyste, tworzą one tkankę śródmiąższową. Przedzielają istotę gruczołową nieregularnie: nie skupiają się w jednolite ciało mięśniowe ani nie dzielą gruczołu na regularne zraziki. W późniejszym wieku składnika śródmiąższowego, czyli mięśniowego, przybywa.
 
