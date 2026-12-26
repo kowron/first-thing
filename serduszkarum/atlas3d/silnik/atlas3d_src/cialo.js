@@ -59,8 +59,8 @@ const SCENY_Z = [
   [/^z-(jadrowa|splot-wicio)/, [['U', ['kg']], [REKA, 0], [TRZEWIA, .04]]],
   [/^z-(glowna-dolna|ledzwiowe|nerkowa|nadnerczowa|przeponowe)/, [['U', ['kg']], [REKA, 0], [TRZEWIA, .04]]],
   // żyły skórne: pod nimi mięśnie, dookoła szklista skóra
-  [/^z-(odpromieniowa|posrodkowa|odlokciowa|luk-grzbietowy-srodrecza|siec-grzbietowa-reki|grzbietowe-(srodrecza|palcow-reki)|miedzyglowowe-reki)/, [['W', [[M_KG, 1]]], ['T', .4], [NARZ, 0]]],
-  [/^z-(odpiszczelowa|odzywcze-piszczeli|odstrzalkowa|udowo-podkol|brzezna|siec-piet|luk-grzbietowy-stopy|grzbietowe-(srodstopia|palcow-stopy)|miedzyglowowe-stopy)/, [['W', [[M_KD, 1]]], ['T', .4], ['U', ['kg']], [REKA, 0], [NARZ, 0]]],
+  [/^z-(odpromieniowa|zespolenie-szyjno|posrodkowa|odlokciowa|luk-grzbietowy-srodrecza|siec-grzbietowa-reki|grzbietowe-(srodrecza|palcow-reki)|miedzyglowowe-reki)/, [['W', [[M_KG, 1]]], ['T', .4], [NARZ, 0]]],
+  [/^z-(odpiszczelowa|odzywcze-piszczeli|odstrzalkowa|udowo-podkol|brzezna|siec-piet|luk-grzbietowy-stopy|siec-grzbietowa-stopy|luk-podeszwowy-skorny|podeszwowe-palcow|siec-podeszwowa|grzbietowe-(srodstopia|palcow-stopy)|miedzyglowowe-stopy)/, [['W', [[M_KD, 1]]], ['T', .4], ['U', ['kg']], [REKA, 0], [NARZ, 0]]],
   [/^z-(nabrzuszna-powierz|okalajaca-biodro-pow|sromowe-zewn|grzbietowe-powierz)/, [['W', [[M_TULOWIA, 1], [M_KD, 1]]], ['T', .5], ['U', ['kg']], [REKA, 0]]],
   [/^z-(piersiowo-nabrz|zebrowo-pach|splot-otoczki|piersiowa-boczna)/, [['W', [[M_TULOWIA, 1], [M_KG, .5]]], ['T', .4]]],
   [/^z-(szyjna-(zewn|przed)|luk-zylny-szyi|uszna-tylna|potyliczna|nadlopatkowa|poprzeczne-szyi)/, [['W', [[M_SZYI, 1]]], ['T', .4]]],

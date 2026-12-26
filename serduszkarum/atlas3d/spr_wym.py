@@ -34,9 +34,17 @@ INNE={
  ('z-nerkowe','żyła jądrowa albo jajnikowa lewa'):[('z-jadrowa-lewa',None)], ('z-nerkowe','żyła przeponowa dolna lewa'):[('z-przeponowe-dolne',None)],
  ('z-bwsp','żyła lędźwiowa wstępująca'):[('z-ledzwiowa-wstepujaca-lewa',None),('z-ledzwiowa-wstepujaca-prawa',None)], ('z-bz','żyła zasłonowa'):[('z-zaslonowe',None)],
  ('z-kg','łuki żylne grzbietowe palców'):[('z-grzbietowe-srodrecza',(26,27,28,29))], ('z-kg','łuki żylne dłoniowe palców'):[('z-miedzyglowowe-reki',None)], ('z-kg','sieć żylna skórna dłoni'):[('z-posrodkowa-przedramienia',(32,33,40,41,42,43))],
- ('z-sm','żyły powierzchowne stopy'):[('z-luk-grzbietowy-stopy',(21,22,23))], ('z-sm','żyły powierzchowne przednio-przyśrodkowej strony goleni'):[('z-odpiszczelowa',(2,21,3))], ('z-sm','żyły powierzchowne przedniej strony uda'):[('z-odpiszczelowa',(1,11,12))],
+ ('z-sm','żyły powierzchowne stopy'):[('z-siec-grzbietowa-stopy',(12,13,14))], ('z-sm','żyły powierzchowne przednio-przyśrodkowej strony goleni'):[('z-odpiszczelowa',(2,21,3))], ('z-sm','żyły powierzchowne przedniej strony uda'):[('z-odpiszczelowa',(1,11,12))],
  ('z-az','gałązka od żyły głównej dolnej albo nerkowej'):[('z-nerkowa-prawa',(30,))],
- ('z-sp','żyły powierzchowne tylno-bocznej strony goleni'):[('z-odstrzalkowa',(1,2))], ('z-sledz','żyły wnęki śledziony'):[('z-sledzionowa',(2,3,4,5,6,7))]}
+ ('z-sp','żyły powierzchowne tylno-bocznej strony goleni'):[('z-odstrzalkowa',(1,2))], ('z-sledz','żyły wnęki śledziony'):[('z-sledzionowa',(2,3,4,5,6,7))],
+ # karty z 26.12 (wieczór). „Łuk żylny podeszwowy” (głęboki) i „łuk żylny podeszwowy skórny” mają w książce tę samą łacinę, „żyły przeszywające” – tę samą nazwę w czterech miejscach: dlatego wprost
+ ('t-gleb-ram','gałązki do mięśnia trójgłowego'):[('t-gleboka-ramienia',(11,12,13))], ('t-gleb-ram','gałąź naramienna'):[('t-gleboka-ramienia--g-naramienna',None)],
+ ('t-gleb-uda','tętnica przeszywająca pierwsza'):[('tt-przeszywajace',(1,))], ('t-gleb-uda','tętnica przeszywająca druga'):[('tt-przeszywajace',(2,))], ('t-gleb-uda','tętnica przeszywająca trzecia'):[('tt-przeszywajace',(3,))],
+ ('z-kd-pow','łuk żylny podeszwowy skórny'):[('z-luk-podeszwowy-skorny',None)], ('z-kd-gl','łuk żylny podeszwowy'):[('z-luk-podeszwowy',None)], ('z-kd-pow','żyły międzygłowowe'):[('z-miedzyglowowe-stopy',None)], ('z-kd-pow','żyły grzbietowe palców'):[('z-grzbietowe-palcow-stopy',None)],
+ ('z-kd-gl','żyły przeszywające (stopa)'):[('z-przeszywajace-stopy',None)], ('z-kd-gl','żyły przeszywające (udo)'):[('z-przeszywajace-uda',(1,2,3))], ('z-kg-gl','żyły przeszywające'):[('z-przeszywajace-reki',None)],
+ ('z-kg-gl','żyły towarzyszące tętnicom grzbietu ręki'):[('z-promieniowe',(40,41,42))], ('z-kg-gl','żyły wsteczne promieniowe i łokciowe'):[('z-wsteczne-promieniowe',None),('z-wsteczne-lokciowe',None)], ('z-kg-gl','żyły mięśniowe'):[('z-ramienne',(31,32,33,34,35,36))],
+ ('z-odprom','żyły powierzchowne przedramienia, ramienia i barku'):[('z-odpromieniowa',(2,3,4,5))], ('z-odprom','zespolenie z żyłą szyjną zewnętrzną'):[('z-zespolenie-szyjno-odpromieniowe',None)], ('z-odlok','żyły powierzchowne przedramienia'):[('z-odlokciowa',(2,3))],
+ ('z-zesp-gd','żyła lędźwiowa wstępująca'):[('z-ledzwiowa-wstepujaca-lewa',None),('z-ledzwiowa-wstepujaca-prawa',None)], ('z-zesp-gd','sploty żylne kręgowe'):[('z-sploty-kregowe-wewnetrzne',None),('z-sploty-kregowe-zewnetrzne',None)]}
 # pozycje, które tylko brzmią jak naczynie
 NIE_NACZYNIE={('s-twp','pień i odnoga prawa pęczka'),('s-osierdzie','zatoka poprzeczna osierdzia'),('s-osierdzie','zatoka skośna osierdzia')}
 N={}; L={}
@@ -47,7 +55,7 @@ for s in W['secs']:
     for c in d['cards']:
       if c.get('fk'): continue
       for it in c['items']:
-        if not re.match(r'(żył|zatok|splot|sieć|łuk|spływ|gałąz)' if Z else r'(tętnic|gałę|gałąź|gałąz|pień|łuk|aorta|krąg|koło)',it[0].lower()): continue
+        if not re.match(r'(żył|zatok|splot|sieć|łuk|spływ|gałąz|zespol)' if Z else r'(tętnic|gałę|gałąź|gałąz|pień|łuk|aorta|krąg|koło)',it[0].lower()): continue
         if s['id'] not in(('zyly','serce') if Z else ('tetnice','serce')): continue
         if (c['id'],it[0]) in NIE_NACZYNIE or Z and c['id'].startswith('s-tw'): continue      # s-tw…: tętnice wieńcowe
         x=INNE.get((c['id'],it[0]))

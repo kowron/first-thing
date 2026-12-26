@@ -271,16 +271,28 @@
             ]
            },
            {
-            "id": "z-zatoka-potyliczna",
-            "n": "zatoka potyliczna",
-            "la": "sinus occipitalis",
-            "zesp": [
-             "z-splyw-zatok",
-             "z-sploty-kregowe-wewnetrzne",
-             "z-splot-podstawny"
-            ],
+            "id": "z-zatoki-brzezne",
+            "n": "zatoki brzeżne",
+            "la": "sinus marginales",
             "s": "470",
-            "i": "Mała, nieparzysta lub parzysta; w umocowanym brzegu sierpa móżdżku wzdłuż grzebienia potylicznego wewnętrznego, od spływu zatok ku otworowi wielkiemu. Przed nim dzieli się na dwie zatoki brzeżne, które obejmują otwór i uchodzą do opuszki górnej ż. szyjnej wewnętrznej wprost albo przez zatokę esowatą."
+            "i": "Dwie odnogi, na które dzieli się zatoka potyliczna przed otworem wielkim. Obejmują otwór i po obu stronach uchodzą do opuszki górnej ż. szyjnej wewnętrznej wprost albo przez zatokę esowatą.",
+            "zesp": [
+             "z-zatoka-esowata"
+            ],
+            "c": [
+             {
+              "id": "z-zatoka-potyliczna",
+              "n": "zatoka potyliczna",
+              "la": "sinus occipitalis",
+              "zesp": [
+               "z-splyw-zatok",
+               "z-sploty-kregowe-wewnetrzne",
+               "z-splot-podstawny"
+              ],
+              "s": "470",
+              "i": "Mała, nieparzysta lub parzysta; w umocowanym brzegu sierpa móżdżku wzdłuż grzebienia potylicznego wewnętrznego, od spływu zatok ku otworowi wielkiemu. Przed nim dzieli się na dwie zatoki brzeżne, które obejmują otwór i uchodzą do opuszki górnej ż. szyjnej wewnętrznej wprost albo przez zatokę esowatą."
+             }
+            ]
            },
            {
             "id": "z-zatoka-skalista-dolna",
@@ -950,6 +962,16 @@
               "i": "Wpada do łuku ż. odpromieniowej przy jej ujściu."
              },
              {
+              "id": "z-zespolenie-szyjno-odpromieniowe",
+              "n": "zespolenie z żyłą szyjną zewnętrzną",
+              "la": "anastomosis jugulocephalica",
+              "s": "497",
+              "i": "Łączy ż. odpromieniową z ż. szyjną zewnętrzną; wymieniane wśród dopływów ż. odpromieniowej.",
+              "zesp": [
+               "z-szyjna-zewnetrzna"
+              ]
+             },
+             {
               "id": "z-posrodkowa-odpromieniowa",
               "n": "ż. pośrodkowa odpromieniowa",
               "la": "v. mediana cephalica",
@@ -1056,7 +1078,7 @@
             "u": "dalej",
             "w": 1,
             "s": "490–491",
-            "i": "Żyły towarzyszące t. ramiennej, po jej stronie bocznej i przyśrodkowej; łączą się w ż. pachową na dolnym brzegu m. piersiowego większego albo już w połowie ramienia (ż. ramienna wspólna).",
+            "i": "Żyły towarzyszące t. ramiennej, po jej stronie bocznej i przyśrodkowej; łączą się w ż. pachową na dolnym brzegu m. piersiowego większego albo już w połowie ramienia (ż. ramienna wspólna). Na modelu po lewej łączą się pod pachą, po prawej w połowie ramienia.",
             "c": [
              {
               "id": "z-odlokciowa",
@@ -1174,6 +1196,12 @@
                 "zesp": [
                  "z-lokciowe"
                 ]
+               },
+               {
+                "id": "z-wsteczne-promieniowe",
+                "n": "żż. wsteczne promieniowe",
+                "s": "490",
+                "i": "Z t. wsteczną promieniową; uchodzą do spływu żż. promieniowych i łokciowych w zgięciu łokciowym."
                }
               ]
              },
@@ -1210,9 +1238,26 @@
                 "n": "żż. międzykostne",
                 "s": "490",
                 "i": "Uchodzą do spływu żż. łokciowych i promieniowych w zgięciu łokciowym."
+               },
+               {
+                "id": "z-wsteczne-lokciowe",
+                "n": "żż. wsteczne łokciowe",
+                "s": "490",
+                "i": "Z t. wsteczną łokciową; uchodzą do spływu żż. promieniowych i łokciowych w zgięciu łokciowym."
                }
               ]
              }
+            ]
+           },
+           {
+            "id": "z-ramienna-wspolna",
+            "n": "ż. ramienna wspólna",
+            "la": "v. brachialis communis",
+            "s": "490–491, 498",
+            "i": "Niestała. Powstaje, gdy żż. ramienne łączą się już w połowie długości ramienia; gruby pień po przyśrodkowej stronie tętnicy. Do niej uchodzi wtedy ż. odłokciowa, a ona sama przedłuża się w ż. pachową. Na modelu tylko po prawej stronie.",
+            "zesp": [
+             "z-ramienne",
+             "z-odlokciowa"
             ]
            }
           ]
@@ -2539,6 +2584,50 @@
                     "la": "vv. intercapitales",
                     "s": "514, 519",
                     "i": "Ze strony podeszwowej palców na grzbiet."
+                   }
+                  ]
+                 },
+                 {
+                  "id": "z-siec-grzbietowa-stopy",
+                  "n": "sieć żylna grzbietowa stopy",
+                  "la": "rete venosum dorsale pedis",
+                  "s": "514, 519, 522",
+                  "i": "Duże oczka żył skórnych na grzbiecie stopy, najsilniej rozwinięte na śródstopiu. Zbiera prawie wszystkie żyły powierzchowne stopy; kończy się łukiem żylnym grzbietowym i żż. brzeżnymi.",
+                  "zesp": [
+                   "z-brzezna-przysrodkowa",
+                   "z-brzezna-boczna",
+                   "z-przeszywajace-stopy"
+                  ],
+                  "c": [
+                   {
+                    "id": "z-luk-podeszwowy-skorny",
+                    "n": "łuk żylny podeszwowy skórny",
+                    "la": "arcus venosus plantaris",
+                    "s": "519, 522",
+                    "i": "W skórze podeszwy, poprzecznie u nasady palców; obejmuje oba brzegi stopy i wpada do sieci żylnej grzbietowej. To inne naczynie niż głęboki łuk żylny podeszwowy, choć łacina jest ta sama.",
+                    "c": [
+                     {
+                      "id": "z-podeszwowe-palcow",
+                      "n": "żż. podeszwowe palców",
+                      "la": "vv. digitales plantares",
+                      "s": "519",
+                      "i": "Z delikatnej sieci opuszek palców, splotowato do tyłu, do skórnego łuku podeszwowego. Od nich lub od łuku odchodzą na grzbiet żż. międzygłowowe.",
+                      "zesp": [
+                       "z-miedzyglowowe-stopy"
+                      ]
+                     },
+                     {
+                      "id": "z-siec-podeszwowa",
+                      "n": "sieć żylna podeszwowa",
+                      "la": "rete venosum plantare",
+                      "s": "519, 522",
+                      "i": "Drobne oczka żyłek w skórze podeszwy. Odpływ: do skórnego łuku podeszwowego oraz wprost do sieci grzbietowej i żż. brzeżnych.",
+                      "zesp": [
+                       "z-brzezna-przysrodkowa",
+                       "z-brzezna-boczna"
+                      ]
+                     }
+                    ]
                    }
                   ]
                  }

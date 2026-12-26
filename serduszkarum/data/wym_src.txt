@@ -226,6 +226,24 @@ tętnica tarczowa dolna | a. thyroidea inferior | z pnia tarczowo-szyjnego; gł�
 pień żebrowo-szyjny | truncus costocervicalis | część wstępująca; pień dwóch tętnic
 tętnica szyjna głęboka | a. cervicalis profunda | z pnia żebrowo-szyjnego
 tętnica międzyżebrowa najwyższa | a. intercostalis suprema | z pnia żebrowo-szyjnego
+> t-piers-wewn | Tętnica piersiowa wewnętrzna | gałęzie | s. 310–312 |
+gałęzie śródpiersiowe | rr. mediastinales | do trzew klatki piersiowej; drobne
+gałęzie grasicze | rr. thymici | do trzew klatki piersiowej
+tętnica osierdziowo-przeponowa | a. pericardiacophrenica | do trzew klatki piersiowej; z nerwem przeponowym aż do przepony
+gałęzie mostkowe | rr. sternales | do ściany; tylna powierzchnia mostka
+gałęzie przeszywające | rr. perforantes | do ściany; 6–7, na przednią powierzchnię klatki piersiowej
+gałęzie międzyżebrowe przednie | rr. intercostales anteriores | do ściany; po dwie w 6 górnych przestrzeniach
+tętnica mięśniowo-przeponowa | a. musculophrenica | do ściany; końcowa, boczna
+tętnica nabrzuszna górna | a. epigastrica superior | do ściany; końcowa, zstępująca; łączy się z nabrzuszną dolną
+~ gałęzie oskrzelowe | rr. bronchiales | do trzew klatki piersiowej; niestałe, często ich brak
+> t-kregowa | Tętnica kręgowa | gałęzie części szyjnej i wewnątrzczaszkowej | s. 306–307 |
+gałęzie mięśniowe | rr. musculares | część szyjna; do głębokich mięśni szyi i mięśni karku
+gałęzie rdzeniowe | rr. spinales | część szyjna; przez otwory międzykręgowe
+gałąź oponowa | r. meningeus | część szyjna; między kręgiem szczytowym a kością potyliczną
+tętnica rdzeniowa tylna | a. spinalis posterior | część wewnątrzczaszkowa
+tętnica rdzeniowa przednia | a. spinalis anterior | część wewnątrzczaszkowa; łączy się z drugostronną
+tętnica dolna tylna móżdżku | a. cerebelli inferior posterior | część wewnątrzczaszkowa; najsilniejsza gałąź
+tętnica podstawna | a. basilaris | zakończenie; z połączenia obu tętnic kręgowych
 > t-f-podstawna | Tętnica podstawna | z połączenia czego powstaje | s. 307 | fakt
 tętnica kręgowa prawa | a. vertebralis dextra | gałąź t. podobojczykowej prawej
 tętnica kręgowa lewa | a. vertebralis sinistra | gałąź t. podobojczykowej lewej
@@ -244,6 +262,12 @@ tętnica poboczna łokciowa górna | a. collateralis ulnaris superior | boczna
 tętnica poboczna łokciowa dolna | a. collateralis ulnaris inferior | boczna
 tętnica promieniowa | a. radialis | końcowa
 tętnica łokciowa | a. ulnaris | końcowa
+> t-gleb-ram | Tętnica głęboka ramienia | gałęzie | s. 336 | kolej
+gałązki do mięśnia trójgłowego | | liczne, do trzech głów; bez osobnej nazwy
+gałąź naramienna | r. deltoideus | blisko początku; bywa też z t. ramiennej albo pobocznej łokciowej górnej
+tętnica odżywcza kości ramiennej | a. nutricia humeri | na wysokości górnej połowy trzonu; często są dwie
+tętnica poboczna środkowa | a. collateralis media | w połowie kości ramiennej; do sieci stawowej łokcia
+tętnica poboczna promieniowa | a. collateralis radialis | odcinek końcowy; do sieci stawowej łokcia
 > t-prom | Tętnica promieniowa | gałęzie | s. 341–345 | baza, kolej
 tętnica wsteczna promieniowa | a. recurrens radialis |
 gałąź dłoniowa nadgarstka | r. carpeus palmaris | do sieci dłoniowej nadgarstka
@@ -333,6 +357,12 @@ tętnica powierzchowna okalająca biodro | a. circumflexa ilium superficialis | 
 tętnice sromowe zewnętrzne | aa. pudendae externae | skórne; 2–3
 tętnica głęboka uda | a. profunda femoris | główna gałąź; → okalające udo, przeszywające
 tętnica zstępująca kolana | a. genus descendens | w kanale przywodzicieli
+> t-gleb-uda | Tętnica głęboka uda | gałęzie | s. 423–424, 426–428 |
+tętnica boczna okalająca udo | a. circumflexa femoris lateralis | silniejsza; → gałąź wstępująca, poprzeczna przednia i zstępująca
+tętnica przyśrodkowa okalająca udo | a. circumflexa femoris medialis | → gałąź powierzchowna i głęboka
+tętnica przeszywająca pierwsza | a. perforans prima | najsilniejsza z przeszywających
+tętnica przeszywająca druga | a. perforans secunda | przeważnie oddaje główną t. odżywczą kości udowej
+tętnica przeszywająca trzecia | a. perforans tertia | końcowa, gdy są trzy; przeszywających bywa od 2 do 5
 > t-podkol | Tętnica podkolanowa | gałęzie | s. 432–436 | baza, kolej
 tętnica górna przyśrodkowa kolana | a. genus superior medialis | tętnica kolana (stawowa)
 tętnica górna boczna kolana | a. genus superior lateralis | tętnica kolana (stawowa)
@@ -449,6 +479,30 @@ zatoka skalista dolna | sinus petrosus inferior | tuż poniżej opuszki górnej
 ~ żyła tarczowa środkowa | v. thyroidea media | niestała
 ~ żyła tarczowa dolna | v. thyroidea inferior | tu albo → ramienno-głowowa
 ~ żyła szyjna zewnętrzna | v. jugularis externa | często tutaj; też → podobojczykowa
+> z-zatoki | Zatoki opony twardej | wymienić, w dwóch grupach | s. 468–473, 487 |
+zatoka strzałkowa górna | sinus sagittalis superior | grupa górna; nieparzysta → spływ zatok
+zatoka prosta | sinus rectus | grupa górna; z żyły wielkiej mózgu i strzałkowej dolnej → spływ zatok
+zatoka poprzeczna | sinus transversus | grupa górna; parzysta; ze spływu zatok → esowata
+zatoka esowata | sinus sigmoideus | grupa górna; parzysta → żyła szyjna wewnętrzna
+zatoka potyliczna | sinus occipitalis | grupa górna; ze spływu zatok → szyjna wewnętrzna albo esowata
+zatoki brzeżne | sinus marginales | grupa górna; dwie odnogi potylicznej wokół otworu wielkiego
+spływ zatok | confluens sinuum | punkt zbiorczy grupy górnej
+zatoka jamista | sinus cavernosus | punkt zbiorczy grupy dolnej; parzysta
+zatoka klinowo-ciemieniowa | sinus sphenoparietalis | grupa dolna; parzysta → jamista
+zatoka skalista górna | sinus petrosus superior | grupa dolna; z jamistej → esowata
+zatoka skalista dolna | sinus petrosus inferior | grupa dolna; z jamistej → żyła szyjna wewnętrzna
+splot podstawny | plexus basilaris | grupa dolna; nieparzysty, na stoku
+~ zatoka strzałkowa dolna | sinus sagittalis inferior | grupa górna; nieparzysta → zatoka prosta; niestała, jej brak nie należy do rzadkości
+~ zatoki międzyjamiste | sinus intercavernosi | grupa dolna; przednia i tylna, łączą obie jamiste; niestałe
+> z-zazuchwowa | Żyła zażuchwowa | z czego powstaje i dopływy | s. 478–479 |
+żyły skroniowe powierzchowne | vv. temporales superficiales | korzeń; łączą się w jeden pień
+żyła skroniowa środkowa | v. temporalis media | korzeń
+żyła poprzeczna twarzy | v. transversa faciei | często podwójna
+żyły stawowe żuchwy | vv. articulares mandibulae | ze splotu stawu skroniowo-żuchwowego
+żyła rylcowo-sutkowa | v. stylomastoidea |
+żyły przeduszne | vv. preauriculares | z małżowiny usznej
+żyły przyusznicze | vv. parotideae | z przyusznicy
+żyły szczękowe | vv. maxillares | ze splotu skrzydłowego
 > z-je | Żyła szyjna zewnętrzna | z czego powstaje i dopływy | s. 479–480 | baza, kolej
 żyła uszna tylna | v. auricularis posterior | korzeń tylny
 żyła potyliczna | v. occipitalis | korzeń tylny; częściowo, reszta → szyjna wewnętrzna
@@ -540,6 +594,55 @@ sieć żylna skórna dłoni | | ręka
 ~ żyła odłokciowa tylna przedramienia | v. basilica antebrachii posterior | przedramię → odłokciowa; niestała
 ~ żyła pośrodkowa odpromieniowa | v. mediana cephalica | zgięcie łokciowe → odpromieniowa; niestała
 ~ żyła pośrodkowa odłokciowa | v. mediana basilica | zgięcie łokciowe → odłokciowa; niestała
+> z-kg-gl | Żyły głębokie kończyny górnej | wymienić, po kolei od dłoni | s. 490–491 |
+żyły towarzyszące tętnicom grzbietu ręki | | ręka; drobne → żyły promieniowe i sieć żylna grzbietowa ręki
+łuk żylny dłoniowy głęboki | arcus venosus palmaris profundus | ręka; podwójny
+żyły dłoniowe śródręcza | vv. metacarpeae palmares | ręka → łuk głęboki
+łuk żylny dłoniowy powierzchowny | arcus venosus palmaris superficialis | ręka; podwójny
+żyły dłoniowe palców | vv. digitales palmares | ręka → łuk powierzchowny
+żyły przeszywające | vv. perforantes | ręka; łączą dłoń z żyłami grzbietu
+żyły promieniowe | vv. comitantes a. radialis | przedramię; podwójne → żyły ramienne
+żyły łokciowe | vv. comitantes a. ulnaris | przedramię; podwójne → żyły ramienne
+żyły międzykostne | | przedramię → spływ w zgięciu łokciowym
+żyły wsteczne promieniowe i łokciowe | | przedramię → spływ w zgięciu łokciowym
+żyły ramienne | vv. comitantes a. brachialis | ramię; podwójne → żyła pachowa
+żyły mięśniowe | | ramię → żyły ramienne
+żyły poboczne łokciowe | vv. collaterales ulnares | ramię → żyły ramienne
+żyła głęboka ramienia | v. profunda brachii | ramię → żyły ramienne
+żyła pachowa | v. axillaris | jama pachowa; pojedyncza → podobojczykowa
+~ żyła ramienna wspólna | v. brachialis communis | ramię; niestała, gdy żyły ramienne łączą się już w połowie ramienia
+> z-odprom | Żyła odpromieniowa | z czego powstaje i dopływy | s. 495–499 |
+łuk żylny grzbietowy śródręcza | arcus venosus metacarpi dorsalis | korzeń; koniec promieniowy
+żyła odpromieniowa kciuka | v. cephalica pollicis | korzeń
+żyły powierzchowne przedramienia, ramienia i barku | | drobne
+żyła piersiowo-barkowa | v. thoracoacromialis | tuż przed ujściem
+zespolenie z żyłą szyjną zewnętrzną | anastomosis jugulocephalica |
+~ żyła odpromieniowa dodatkowa | v. cephalica accessoria | w okolicy łokcia; niestała
+~ żyła pośrodkowa odpromieniowa | v. mediana cephalica | w zgięciu łokciowym; niestała
+> z-odlok | Żyła odłokciowa | z czego powstaje i dopływy | s. 495–500 |
+łuk żylny grzbietowy śródręcza | arcus venosus metacarpi dorsalis | korzeń; koniec łokciowy
+żyła odłokciowa palca małego | v. salvatella | korzeń
+żyły powierzchowne przedramienia | | z grzbietu i z części przedniej powierzchni
+żyła pośrodkowa łokcia | v. mediana cubiti | w zgięciu łokciowym; od odpromieniowej
+~ żyła odłokciowa tylna przedramienia | v. basilica antebrachii posterior | w zgięciu łokciowym; niestała
+~ żyła pośrodkowa odłokciowa | v. mediana basilica | w zgięciu łokciowym; niestała; w układzie M i Y tak nazywa się pośrodkowa łokcia
+~ żyła pośrodkowa przedramienia | v. mediana antebrachii | rzadziej tutaj wprost; zwykle rozdwaja się albo → pośrodkowa łokcia
+> z-kd-pow | Żyły powierzchowne kończyny dolnej | wymienić | s. 514, 519–525 |
+żyły grzbietowe palców | vv. digitales dorsales | palce → grzbietowe śródstopia
+żyły podeszwowe palców | vv. digitales plantares | palce → łuk podeszwowy skórny
+żyły międzygłowowe | vv. intercapitales | palce; z podeszwy na grzbiet
+żyły grzbietowe śródstopia | vv. metatarseae dorsales | stopa → łuk grzbietowy
+łuk żylny grzbietowy stopy | arcus venosus dorsalis pedis | stopa; łączy obie żyły brzeżne
+łuk żylny podeszwowy skórny | arcus venosus plantaris | stopa; u nasady palców → sieć grzbietowa
+sieć żylna podeszwowa | rete venosum plantare | stopa → łuk podeszwowy skórny, sieć grzbietowa i żyły brzeżne
+sieć żylna grzbietowa stopy | rete venosum dorsale pedis | stopa; zbiera prawie wszystkie żyły powierzchowne stopy
+żyła brzeżna przyśrodkowa | v. marginalis medialis | stopa → odpiszczelowa
+żyła brzeżna boczna | v. marginalis lateralis | stopa → odstrzałkowa
+sieć żylna piętowa | rete venosum calcaneum | stopa, strona boczna → odstrzałkowa
+żyła odpiszczelowa | v. saphena magna | goleń i udo, strona przyśrodkowa → udowa
+żyła odpiszczelowa dodatkowa | v. saphena accessoria | udo → odpiszczelowa
+żyła odstrzałkowa | v. saphena parva | goleń, strona tylna; najczęściej → podkolanowa
+żyła udowo-podkolanowa | v. femoropoplitea | udo, strona tylna; zwykle → odstrzałkowa
 > z-sm | Żyła odpiszczelowa | z czego powstaje i dopływy | s. 504, 514, 522–524 | baza, kolej
 żyła brzeżna przyśrodkowa | v. marginalis medialis | początek
 żyły powierzchowne stopy | | na stopie; z sieci grzbietowej i podeszwowej oraz przyśrodkowej okolicy piętowej
@@ -562,6 +665,26 @@ gałęzie głębokie od żył podeszwowych bocznych | | na stopie
 żyły piszczelowe przednie | vv. tibiales anteriores | → żyła podkolanowa
 żyły piszczelowe tylne | vv. tibiales posteriores | → żyła podkolanowa
 żyły strzałkowe | vv. peroneae | → jedna z żył piszczelowych tylnych
+> z-kd-gl | Żyły głębokie kończyny dolnej | wymienić, po kolei od stopy | s. 513–519 |
+żyły grzbietowe stopy | vv. dorsales pedis | stopa → piszczelowe przednie
+żyły podeszwowe boczne | vv. plantares laterales | stopa → piszczelowe tylne
+łuk żylny podeszwowy | arcus venosus plantaris | stopa; podwójny
+żyły podeszwowe przyśrodkowe | vv. plantares mediales | stopa → piszczelowe tylne
+żyły podeszwowe śródstopia | vv. metatarseae plantares | stopa → łuk podeszwowy
+żyły przeszywające (stopa) | vv. perforantes | stopa; przednie i tylne, łączą podeszwę z grzbietem
+żyły piszczelowe przednie | vv. tibiales anteriores | goleń → podkolanowa
+żyły piszczelowe tylne | vv. tibiales posteriores | goleń → podkolanowa
+żyły strzałkowe | vv. peroneae | goleń → jedna z piszczelowych tylnych
+żyła podkolanowa | v. poplitea | dół podkolanowy → udowa
+żyły łydkowe | vv. surales | dół podkolanowy → podkolanowa
+żyły kolana | vv. genus | dół podkolanowy → podkolanowa
+żyła udowa | v. femoralis | udo → biodrowa zewnętrzna
+żyła głęboka uda | v. profunda femoris | udo → udowa
+żyły przeszywające (udo) | vv. perforantes | udo → głęboka uda
+żyły przyśrodkowe okalające udo | vv. circumflexae femoris mediales | udo → głęboka uda, dosyć często udowa
+żyły boczne okalające udo | vv. circumflexae femoris laterales | udo → głęboka uda, dosyć często udowa
+żyły pośladkowe górne | vv. gluteae superiores | pośladek → biodrowa wewnętrzna
+żyły pośladkowe dolne | vv. gluteae inferiores | pośladek → biodrowa wewnętrzna
 @ z-krazenia | Krążenie wrotne, płodowe, chłonka | 
 > z-wrotna | Żyła wrotna | korzenie i dopływy | s. 537–542 | baza
 żyła krezkowa górna | v. mesenterica superior | korzeń; największy
@@ -599,6 +722,12 @@ przełyk | | żyła żołądkowa lewa ↔ dolne żyły przełykowe → żyły ni
 odbytnica | | żyła odbytnicza górna ↔ żyły odbytnicze środkowe i dolne → biodrowa wewnętrzna
 okolica pępka | | żyły przypępkowe ↔ żyły skórne, piersiowo-nabrzuszne i nabrzuszne (powierzchowna, górna, dolna)
 przestrzeń zaotrzewnowa | | żyły okrężnicy wstępującej i zstępującej oraz dwunastnicy ↔ żyły zaotrzewnowe → nerkowe, jądrowe albo jajnikowe
+> z-zesp-gd | Zespolenia między żyłą główną górną a dolną | jakimi drogami | s. 543–544 |
+żyła lędźwiowa wstępująca | v. lumbalis ascendens | główna; biodrowa wspólna ↔ żyły nieparzyste → główna górna
+żyła nabrzuszna dolna | v. epigastrica inferior | główna, pod powięzią; biodrowa zewnętrzna ↔ nabrzuszna górna → piersiowa wewnętrzna
+żyła nabrzuszna powierzchowna | v. epigastrica superficialis | główna, pod skórą; udowa ↔ piersiowo-nabrzuszna → piersiowa boczna → pachowa
+sploty żylne kręgowe | plexus venosi vertebrales | mniejsza; wzdłuż całego kręgosłupa
+żyły osierdziowo-przeponowe | vv. pericardiacophrenicae | mniejsza; w przeponie: ramienno-głowowa ↔ żyły przeponowe dolne → główna dolna
 > z-plod | Krążenie płodowe | połączenia po kolei | s. 458–459 | baza
 żyła pępkowa | v. umbilicalis | łożysko → lewa gałąź żyły wrotnej
 przewód żylny | ductus venosus | mniejszy strumień, wprost → żyła główna dolna

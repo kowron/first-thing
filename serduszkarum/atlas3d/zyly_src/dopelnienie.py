@@ -42,4 +42,21 @@ for c, (zu, Q) in enumerate(((226, [(42, -87, 226), (52, -92.5, 222), (62, -93, 
 # ═════════ Ż. PĘPKOWA (s. 458, 540, 542): przebieg płodowy – od pępka dolnym brzegiem więzadła sierpowatego i szczeliną więzadła obłego do lewej gałęzi ż. wrotnej; tuż obok żż. przypępkowych
 OBLE = [(-1.6, -189, 1098), (-6.2, -194.8, 1084), (-7.4, -199.4, 1060), (-6.4, -198.6, 1025), (-4.6, -194.6, 992), (-3.7, -190, 974), (-1.8, -186, 962.5)]
 zyla('z-pepkowa', droga(ujscie('z-wrotna--g-lewa', 'S', (13.8, -170, 1128), 1), (8, -171.6, 1120.6), (2.6, -179, 1111.4), OBLE), (2.3, 2.2, 2.1, 2., 1.9), 'z-wrotna--g-lewa', strona='S', cz=0, p=2, widok=[30, 0])
+
+# ═════════ ŻŻ. MIĘŚNIOWE RAMIENIA (s. 491; dopływy żż. ramiennych bez osobnej nazwy): przy gg. mięśniowych t. ramiennej
+def z_brzegu(id, st, p, czs=(0, 1)):
+    """najbliższy wierzchołek osi spośród kilku części"""
+    C = [ujscie(id, st, p, c) for c in czs]; return min(C, key=lambda q: np.linalg.norm(q-np.array(p, float)))
+for c in range(1, 7):
+    V = przy_tet('t-ramienna--gg-miesniowe', 'L', c, .75, (0, -.2, 1), 3); s = z_brzegu('z-ramienne', 'L', V[0]); k = dict(odP='z-ramienna-wspolna') if s[2] > 1141 else {}
+    zyla('z-ramienne', droga(s, V[1:]), (.85, .75, .45), 'z-ramienne', cz=30+c, p=4, **k)
+# ═════════ ŻŻ. WSTECZNE promieniowe i łokciowe (s. 490): do spływu w zgięciu łokciowym
+for id, t, od, cz2, kier in (('z-wsteczne-promieniowe', 't-wsteczna-promieniowa', 'z-promieniowe', 1, (.6, -.5, .2)), ('z-wsteczne-lokciowe', 't-wsteczna-lokciowa', 'z-lokciowe', 1, (-.3, .4, -.8))):
+    V = przy_tet(t, 'L', 0, .95, kier, 4); s = z_brzegu(od, 'L', V[0]); W0 = zyla(id, droga(s, V[1:]), (1.2, 1.05, .85, .5), od, cz=0, p=3, widok=[40, 0] if 'prom' in id else [-60, 5])
+    V = przy_tet(t, 'L', cz2, .7, kier, 3); zyla(id, droga(W0[np.linalg.norm(W0-V[0], axis=1).argmin()], V[1:]), (.8, .7, .45), id, cz=1, p=4)
+# ═════════ drobne żyły towarzyszące tętnicom głębokim grzbietu ręki (s. 490, bez nazwy): częściowo do żż. promieniowych
+V = przy_tet('t-promieniowa--g-grzbietowa-nadgarstka', 'L', 0, .6, (0, -.3, 1), 3); G0 = zyla('z-promieniowe', droga(z_brzegu('z-promieniowe', 'L', V[0]), V[1:]), (.75, .65, .5), 'z-promieniowe', cz=40, p=4)
+for c in (1, 2, 3):
+    V = przy_tet('tt-grzbietowe-srodrecza', 'L', c, .5, (1, 0, .1), 2)
+    if c < 3: zyla('z-promieniowe', droga(G0[np.linalg.norm(G0-V[0], axis=1).argmin()], V[1:]), (.55, .5, .36), 'z-promieniowe', cz=40+c, p=4)
 R.zapisz()
