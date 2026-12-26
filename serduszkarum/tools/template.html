@@ -660,6 +660,17 @@ canvas.fx{position:fixed;inset:0;width:100%;height:100%;z-index:80;pointer-event
 .wl b{font:700 16.5px/1.3 var(--sans)}
 .wl i{font:italic 500 16.5px/1.3 var(--serif);color:var(--latin)}
 .wl small{font:500 13.5px/1.4 var(--sans);color:var(--ink2)}
+/* pozycje zmienne (niestałe albo o różnym ujściu): osobna, mniejsza grupa pod stałymi */
+.wq .wn span small{display:block;margin-top:5px;font:650 12.5px/1 var(--sans);color:var(--ink2)}
+.wzm{margin:4px 0 0;padding:11px 13px 5px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line)}
+.wzm h2{font:700 12px/1.3 var(--sans);letter-spacing:.01em;color:var(--ink3)}
+.wzm .wl{margin-top:5px}
+.wzm .wl li{grid-template-columns:19px minmax(0,1fr);gap:9px;padding:6px 0}
+.wzm .wl li:before{width:19px;height:19px;border-radius:6px;font-size:11px;background:none;box-shadow:inset 0 0 0 1px var(--pgln)}
+.wzm .wl li>span{gap:1px}
+.wzm .wl b{font-size:13.5px;font-weight:650}
+.wzm .wl i{font-size:13.5px}
+.wzm .wl small{font-size:12px;line-height:1.35}
 .wq .wnote{padding:11px 13px;border-radius:14px;background:var(--pgbg);font:500 14px/1.45 var(--sans);color:var(--ink2)}
 .wq .wpg{font:800 13.5px/1.2 var(--sans);color:var(--pg)}
 /* znacznik „w bazie” (karta jest pytaniem z bazy), lista kart w talii, części tętnicy w uwadze */
@@ -1507,6 +1518,9 @@ function wOwn(h){return h.split(' \u27e6tw\u27e7').join(' <span class="own">tłu
 function wCnt(cards){var c={k:0,m:0,n:0,t:cards.length};cards.forEach(function(x){c[wSt(x.id)]++});c.left=c.t-c.k;return c}
 function wSecCards(s){var a=[];s.decks.forEach(function(d){a=a.concat(d.cards)});return a}
 function wZ(){return WALL.filter(function(c){return W.z[c.id]})}
+/* c.n = pozycje stałe, c.nz = zmienne (niestałe albo o różnym ujściu; w danych czwarte pole pozycji = 1) – stoją za stałymi */
+function wZm(n){return n+' '+pl(n,'zmienna','zmienne','zmiennych')}
+function wN(c){return c.n+(c.nz?' + '+wZm(c.nz):'')}
 function wKart(n){return pl(n,'karta','karty','kart')}
 function wBar(c,sm){var t=c.t||1;return '<div class="wbar'+(sm?' sm':'')+'">'+(c.k?'<b class="k" style="width:'+(c.k/t*100).toFixed(1)+'%"></b>':'')+(c.m?'<b class="m" style="width:'+(c.m/t*100).toFixed(1)+'%"></b>':'')+'</div>'}
 function wCrumb(c){var d=c.deck;return esc(d.name)+(c.g&&c.g!==d.name?' · '+esc(c.g):'')}
@@ -1534,9 +1548,9 @@ function wym(){view='wym';tab='wym';showBar('main');setWorld('m');WR=null;
         var dl=isF()?(WYE.WDE[d.id]||d.la):d.la,dow=dl&&dl.charAt(0)==='~';if(dow)dl=dl.slice(1);
         return '<button class="wdk" data-act="wstart" data-v="deck:'+d.id+'"><span class="t"><b>'+esc(d.name)+'</b><small>'+(dl?'<em'+(isF()&&WYE.WDE[d.id]?' class="en"':'')+'>'+esc(dl)+(dow?OWNM:'')+'</em> · ':'')+(d.pg?'s. '+esc(d.pg)+' · ':'')+y.t+' '+wKart(y.t)+(!W.bz&&nd&&nd<y.t?' · <span class="wbzn">'+nd+' z bazy</span>':'')+'</small>'+wBar(y,true)+'</span>'
          +(y.left?'<span class="lf"><b>'+y.left+'</b><span>zostało</span></span>':'<span class="lf ok"><b>✓</b><span>umiem</span></span>')+I.arrow+'</button>'
-         +'<details class="wdl"><summary>Karty w talii ('+dc.length+')</summary><ul>'+dc.map(function(k){return '<li><button class="wcl" data-act="wstart" data-v="card:'+k.id+'"><i class="'+wSt(k.id)+'"></i><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+k.n+')</em>'+wBz(k)+'</span></button></li>'}).join('')+'</ul></details>'}).join('')
+         +'<details class="wdl"><summary>Karty w talii ('+dc.length+')</summary><ul>'+dc.map(function(k){return '<li><button class="wcl" data-act="wstart" data-v="card:'+k.id+'"><i class="'+wSt(k.id)+'"></i><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+wN(k)+')</em>'+wBz(k)+'</span></button></li>'}).join('')+'</ul></details>'}).join('')
      +'</div><button class="mini wsec-b" data-act="wstart" data-v="sec:'+s.id+'">Ćwicz cały dział ('+(x.left||x.t)+')</button></section>'});
-  h+='<section class="foot"><ul><li>'+I.book+'<span>Wszystko według Bochenka; przy każdej karcie są strony. Liczba na karcie to liczba pozycji na liście.</span></li>'
+  h+='<section class="foot"><ul><li>'+I.book+'<span>Wszystko według Bochenka; przy każdej karcie są strony. Liczba na karcie to pozycje stałe; niestałe i te o zmiennym ujściu są policzone osobno i stoją na końcu listy, mniejszym pismem.</span></li>'
    +'<li>'+smIc(I.list)+'<span>Znaczek <span class="pc-t"><span class="fq wbz">w bazie</span></span> mają karty, które są pytaniami z bazy. Pozostałe to pełny podział z Bochenka; <span class="pc-t"><span class="fq wfk">fakt</span></span> to kilka kart teoretycznych (np. z czego powstaje tętnica podstawna). Przełącznik „Karty: tylko z bazy” zostawia na tablicy i w ćwiczeniu same karty z bazy.</span></li>'
    +'<li>'+smIc(I.list)+'<span>Karta, której nie wymienisz w całości, wraca po kilku następnych. Druga pomyłka w tej samej sesji przenosi ją do „Nie umiem”.</span></li></ul>'
    +'<div class="row"><span class="chip">'+I.phone+'Postęp w tej przeglądarce</span><button class="linkb" data-act="wreset">Wyzeruj postęp wymienianki</button></div></section>'+colo();
@@ -1558,9 +1572,10 @@ function wSes(keep){var X=W.ses;if(!X||!X.q.length){wResult();return}view='wses'
   var c=WC[X.q[0]],s=c.deck.sec;setWorld(s.pc);
   $('#rnd').textContent=X.drawer?'Nie umiem':'Wymienianka';$('#pb').style.width=(X.total?X.done/X.total*100:0).toFixed(1)+'%';$('#pc').textContent=Math.min(X.done+1,X.total)+' / '+X.total;
   var h='<article class="wq pc-'+s.pc+'"><div class="cr">'+wCrumb(c)+wBz(c)+'</div>'+(X.fails[c.id]?'<span class="fq f3">wraca · poprzednio nie wszystko</span>':'')
-   +'<h1>'+esc(c.t)+'</h1><p class="ww">'+(c.fk?'Pytanie':'Wymień')+': <b>'+esc(c.w)+'</b>'+(c.ko?'<small class="wko">kolejność od początku</small>':'')+'</p><div class="wn"><b>'+c.n+'</b><span>'+pl(c.n,'pozycja','pozycje','pozycji')+'</span></div>';
+   +'<h1>'+esc(c.t)+'</h1><p class="ww">'+(c.fk?'Pytanie':'Wymień')+': <b>'+esc(c.w)+'</b>'+(c.ko?'<small class="wko">kolejność od początku</small>':'')+'</p><div class="wn"><b>'+c.n+'</b><span>'+pl(c.n,'pozycja','pozycje','pozycji')+(c.nz?'<small>+ '+wZm(c.nz)+'</small>':'')+'</span></div>';
   if(X.open){var en=isF(),wn=en?(WYE.WN[c.id]||{}):{},note=en&&wn.n?wn.n:c.note;
-    var wl='<ol class="wl">'+c.items.map(function(it,i){var la=en?((WYE.WE[c.id]||[])[i]||''):it[1],nt=en&&wn.i&&wn.i[i]!=null?wn.i[i]:it[2],ow=la.charAt(0)==='~',isen=en&&la!==it[1];if(ow)la=la.slice(1);return '<li style="--i:'+i+'"><span><b>'+esc(it[0])+'</b>'+(la?'<i'+(isen?' class="en"':'')+'>'+esc(la)+(ow?OWNM:'')+'</i>':'')+(nt?'<small>'+wPart(wOwn(esc(nt)))+'</small>':'')+'</span></li>'}).join('')+'</ol>';h+=wl+ownLeg(wl)
+    var li=c.items.map(function(it,i){var la=en?((WYE.WE[c.id]||[])[i]||''):it[1],nt=en&&wn.i&&wn.i[i]!=null?wn.i[i]:it[2],ow=la.charAt(0)==='~',isen=en&&la!==it[1];if(ow)la=la.slice(1);return '<li style="--i:'+i+'"><span><b>'+esc(it[0])+'</b>'+(la?'<i'+(isen?' class="en"':'')+'>'+esc(la)+(ow?OWNM:'')+'</i>':'')+(nt?'<small>'+wPart(wOwn(esc(nt)))+'</small>':'')+'</span></li>'}),wl='<ol class="wl">'+li.slice(0,c.n).join('')+'</ol>'
+      +(c.nz?'<section class="wzm" aria-labelledby="wzm-h"><h2 id="wzm-h">'+(s.id==='zyly'?'Niestałe i o zmiennym ujściu':'Niestałe')+'</h2><ol class="wl">'+li.slice(c.n).join('')+'</ol></section>':'');h+=wl+ownLeg(wl)
      +(note?'<p class="wnote">'+wOwn(esc(note))+'</p>':'')+(c.pg?'<span class="wpg">Bochenek, s. '+esc(c.pg)+'</span>':'')}
   else h+='<p class="wtip">Powiedz wszystko na głos. Potem odsłoń listę i sprawdź.</p>';
   h+='</article><div class="wpad"></div><div class="dock"><div class="wrap"><div class="row">'
@@ -1575,7 +1590,7 @@ function wGrade(ok){var X=W.ses;if(!X||!X.open||view!=='wses')return;var id=X.q.
     else{if(X.miss.indexOf(id)<0)X.miss.push(id);X.q.splice(Math.min(X.q.length,4),0,id);toast('Wróci za chwilę')}}
   wSave();if(X.q.length)wSes();else wResult()}
 function wExit(){var X=W.ses;if(X){X.open=0;wSave()}location.hash='#wym';wym();moveInd();if(X&&(X.done||Object.keys(X.att).length))toast('Sesja zapisana – wrócisz do niej z tablicy')}
-function wRow(id){var k=typeof id==='string'?WC[id]:id;return k?'<li class="pc-'+k.deck.sec.pc+'"><small>'+wCrumb(k)+'</small><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+k.n+')</em>'+wBz(k)+'</span></li>':''}
+function wRow(id){var k=typeof id==='string'?WC[id]:id;return k?'<li class="pc-'+k.deck.sec.pc+'"><small>'+wCrumb(k)+'</small><span>'+esc(k.t)+' <em>· '+esc(k.w)+' ('+wN(k)+')</em>'+wBz(k)+'</span></li>':''}
 function wResult(){var X=W.ses||WR;if(!X){wym();return}W.ses=null;wSave();WR=X;view='wres';tab='wym';showBar('main');moveInd();setWorld('m');
   var second=X.miss.filter(function(id){return X.toZ.indexOf(id)<0&&!(X.drawer&&X.fails[id]>=2)}),z=wZ().length,c=wCnt(wVis(WALL));
   var stay=X.drawer?Object.keys(X.fails).filter(function(id){return W.z[id]}):[];

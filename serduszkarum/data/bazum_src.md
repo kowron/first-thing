@@ -892,7 +892,7 @@ read: 502–503 | Żyły ramienno-głowowe
 4. Obie łączą się w żyłę główną górną
 5. **Dopływy z szyi** – żyły tarczowe dolne (ze splotu tarczowego nieparzystego; w starym wydaniu: tarczowa dolna i tarczowe najniższe), żyła kręgowa, żyła szyjna głęboka
 6. **Dopływy z klatki piersiowej** – żyła piersiowa wewnętrzna, żyła międzyżebrowa górna, żyły osierdziowo-przeponowe; drobne: żyły grasicze, osierdziowe, śródpiersiowe, oskrzelowe, tchawicze, przełykowe
-7. **Dopływy o zmiennym ujściu** – często żyła szyjna zewnętrzna, czasem żyła nadłopatkowa
+7. **Dopływy o zmiennym ujściu** – często żyła szyjna zewnętrzna; żyła nadłopatkowa: do szyjnej zewnętrznej, podobojczykowej albo tutaj
 ## Kąt żylny (*angulus venosus*) | s. 502
 1. Miejsce połączenia żyły szyjnej wewnętrznej z podobojczykową
 2. **Lewy** – uchodzi przewód piersiowy (*ductus thoracicus*)

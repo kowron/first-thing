@@ -8,7 +8,7 @@ Reads   : tools/template.html, tools/fonts.css,
                               section flag: "## Heading | s. 51–54 {drzewko}" draws that section's nested list as a tree
                               diagram (node = "name – caption"; **bold** name = group node); see parse_src
           DATA/lacina.json    {worlds:[{id,name,sections:[{id,name,src,items:[{pl,la,en?}]}]}]}
-          DATA/wym.json       {secs:[{id,name,lead,pc,decks:[{id,name,la,pg,cards:[{id,t,w,pg,bz,fk,items:[[pl,la,note]]}]}]}]}  (bz: 1 = karta z bazy pytań; fk: 1 = karta teoretyczna)
+          DATA/wym.json       {secs:[{id,name,lead,pc,decks:[{id,name,la,pg,cards:[{id,t,w,pg,bz,fk,items:[[pl,la,note] or [pl,la,note,1]]}]}]}]}  (4th = 1: zmienna, i.e. inconstant structure or variable mouth, always after the constant ones; bz: 1 = karta z bazy pytań; fk: 1 = karta teoretyczna)
           DATA/gfx/*.svg      optional: hero-bazum, hero-lacina, hero-wym, logo
           DATA/notatka/*.md   optional: study notes, one file = one chapter (tab "Notatki"; format: see parse_note)
           DATA/notatka/fig/<id>.svg   optional: figures for "@fig <id> | caption" lines in the notes (contract: see check_fig_svg / data_fig_contract.md)
@@ -577,14 +577,19 @@ def check_wym(wy, warn, EN, has_en):
                 items = c.get('items')
                 if not isinstance(items, list) or not items:
                     raise SrcError('%s: "items" must be a non-empty list of [pl, la, note]' % ch)
-                norm = []
+                norm, nz = [], 0
                 for ii, it in enumerate(items):
                     if isinstance(it, dict):
                         it = [it.get('pl'), it.get('la', ''), it.get('note', '')]
+                    zm = isinstance(it, list) and len(it) == 4 and it[3] == 1
+                    if zm:
+                        it, nz = it[:3], nz + 1
+                    elif nz:
+                        raise SrcError('%s: item #%d is constant but stands after a variable one' % (ch, ii + 1))
                     if not isinstance(it, list) or not 1 <= len(it) <= 3 or not isinstance(it[0], str) or not it[0].strip():
                         raise SrcError('%s: item #%d must be [pl, la, note?] with a non-empty pl' % (ch, ii + 1))
                     it = [str(x or '').strip() for x in it] + [''] * (3 - len(it))
-                    norm.append(it)
+                    norm.append(it + [1] if zm else it)
                 co = {'id': c['id'], 't': c['t'], 'w': c['w']}
                 if c.get('pg'):
                     co['pg'] = str(c['pg']).strip()
@@ -599,7 +604,9 @@ def check_wym(wy, warn, EN, has_en):
                 co['items'] = norm
                 if c.get('note'):
                     co['note'] = str(c['note'])
-                co['n'] = len(norm)
+                co['n'] = len(norm) - nz   # constant items; the variable ones are counted apart
+                if nz:
+                    co['nz'] = nz
                 do['cards'].append(co)
                 if has_en:
                     # '' = no Latin on this line; a missing English name keeps the Latin. A key "<latin> @<card id>" in

@@ -3,6 +3,7 @@ import json,re,sys
 #        "> id | tytuł | co wymienić | strony | znacznik" – strony -> pg (bez początkowego „s.”, strona dopisuje „s.” sama);
 #        znacznik: „baza” -> bz: 1 (pytanie z bazy), „fakt” -> fk: 1 (karta teoretyczna, spoza bazy), puste -> wyliczenie spoza bazy;
 #        dodatkowo „kolej” (samo albo po przecinku: „baza, kolej”) -> ko: 1 (dopisek „kolejność od początku”)
+# pozycja: "pl | la | uwaga" -> [pl, la, uwaga]; ze znakiem „~” na początku = pozycja zmienna (niestała albo o różnym ujściu) -> [pl, la, uwaga, 1]; zmienne zawsze po stałych
 src,out=sys.argv[1],sys.argv[2]
 secs=[];deck=card=None
 for ln,l in enumerate(open(src,encoding='utf-8'),1):
@@ -33,8 +34,11 @@ for ln,l in enumerate(open(src,encoding='utf-8'),1):
         card['items']=[]
         deck['cards'].append(card)
     else:
-        assert len(p)==3,(ln,l)
-        card['items'].append(p)
+        zm=l[0]=='~'
+        if zm: p[0]=p[0][1:].strip()
+        assert len(p)==3 and p[0],(ln,l)
+        assert zm or not (card['items'] and len(card['items'][-1])==4),(ln,'pozycja stała stoi za zmienną („~”)',card['id'],l)
+        card['items'].append(p+[1] if zm else p)
 cards=[c for s in secs for d in s['decks'] for c in d['cards']]
 json.dump({'secs':secs},open(out,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
-print(len(cards),'cards',sum(len(c['items']) for c in cards),'items',sum(1 for c in cards if c.get('bz')),'z bazy',sum(1 for c in cards if c.get('fk')),'fakt')
+print(len(cards),'cards',sum(len(c['items']) for c in cards),'items',sum(len(i)==4 for c in cards for i in c['items']),'zmiennych na',sum(any(len(i)==4 for i in c['items']) for c in cards),'kartach',sum(1 for c in cards if c.get('bz')),'z bazy',sum(1 for c in cards if c.get('fk')),'fakt')
