@@ -1,0 +1,11 @@
+# KO1 – dziennik
+- 18:40 start; plany, kontrakty, dzienniki O1/O2 przeczytane
+- 18:41 przeczytane s. 4-25 i dane nosa/jamy/zatok, zrzuty PC tych 3 tablic obejrzane: zgodne; do sprawdzenia: zatoki-nosa (połączenie wyr. haczykowatego z małżowiną dolną między ciemiączkami, podpisy w rzucie zatok po prawej nachodzą)
+- 18:41 przeczytane s. 26-66 (krtań); teraz dane krtani i obrazy 4 tablic
+- 18:42 wszystkie 7 tablic obejrzane na PC, opisy porównane z książką: treść zgodna; głównie złe NUMERY STRON w danych (krtań: s. 35–43 podawane o 1–2 za wysoko) – robię pełną listę stron do raporty/KO1_dane.json; dalej: nakładka obszarów dotyku, telefon
+- 18:43 nakładka obszarów: python3 robocze/KO1/nak.py <t> (obejrzane wszystkie 7). DO POPRAWY: jama-nosowa-sciany – „część ustna gardła” ma też kawałek jamy ustnej przed podniebieniem miękkim (usunąć); zatoki-nosa – połączenie wyr. haczykowatego z małżowiną dolną między ciemiączkami + podpisy rzutu po prawej; krtan-chrzastki – schodkowany obszar wyniosłości z boku; krtan-jama – śmieciowe okruchy obszarów (część międzychrząstkowa, zachyłek w przekroju), prostokąty zaokrąglić; krtan-miesnie – szpary w obszarze m. pierśc.-nalewk. bocznego, podpis woreczka krtaniowego; krtan-wiezadla – podpis więz. gnykowo-nagł. nachodzi na kość gnykową
+- 18:45 poprawki wpisane do src (kopie w robocze/KO1/kopia): krtań 4 tablice przeliczone --naczynia, 0 błędów; teraz jama-nosowa-sciany i zatoki-nosa
+- 18:46 jama-nosowa-sciany, zatoki-nosa przemalowane i 0 błędów; krtan-jama: przesuwam napis ujęcia; potem dane KO1_dane.json
+- 18:47 krtan-jama 0 błędów, napis ujęcia widoczny; teraz raporty/KO1_dane.json (skrypt robocze/KO1/dane.py)
+- 18:48 KO1_dane.json zapisany (222 wpisy: strony + 4 opisy), O1_dane.json oceniony; przemalowuję jama-nosowa-sciany (ostry brzeg kl. klinowej), potem telefon i koniec
+- 18:49 KONIEC KO1: 7 tablic po 0 błędów; raporty/KO1_dane.json (222), O1_dane.json z ok, O2 pusty

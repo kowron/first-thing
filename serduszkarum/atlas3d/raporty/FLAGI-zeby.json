@@ -1,0 +1,391 @@
+{
+ "sprawdzone": 137,
+ "flagi": [
+  {
+   "id": "p-zb-uzebienie-mleczne (wszystkie p-zb-ml-*, 6 zębów i 4 trzonowce)",
+   "waga": "blad",
+   "co": "Po wybraniu zęba mlecznego (siekacze, kły, trzonowce) nic się nie zmienia: wszystkie 20 zębów ma tę samą barwę i pełne krycie, wybrany ma tylko podpis. Zęby stałe po wyborze są wyróżnione.",
+   "ksiazka": "Zęby mleczne opisane osobno, każdy rodzaj ma własne cechy (kształt, korzenie).",
+   "strona": "III 63–66"
+  },
+  {
+   "id": "p-zb-szkliwo",
+   "waga": "blad",
+   "co": "Scena przekroju: po wybraniu „szkliwo” żadna warstwa nie jest wyróżniona (obraz jak bez wyboru), student nie wie, co to jest.",
+   "ksiazka": "Warstwy: szkliwo na koronie, zębina jako główna masa, kostniwo na szyjce i korzeniu, ozębna między korzeniem a kością (0,1–0,3 mm).",
+   "strona": "III 40–41, 67"
+  },
+  {
+   "id": "p-zb-zebina",
+   "waga": "blad",
+   "co": "Scena przekroju: po wybraniu „zębina” żadna warstwa nie jest wyróżniona (obraz jak bez wyboru), student nie wie, co to jest. Kotwica podpisu „zębina” leży na białym szkliwie czubka korony.",
+   "ksiazka": "Warstwy: szkliwo na koronie, zębina jako główna masa, kostniwo na szyjce i korzeniu, ozębna między korzeniem a kością (0,1–0,3 mm).",
+   "strona": "III 40–41, 67"
+  },
+  {
+   "id": "p-zb-kostniwo",
+   "waga": "blad",
+   "co": "Scena przekroju: po wybraniu „kostniwo” żadna warstwa nie jest wyróżniona (obraz jak bez wyboru), student nie wie, co to jest. Kotwica podpisu stoi w szczelinie między zębami.",
+   "ksiazka": "Warstwy: szkliwo na koronie, zębina jako główna masa, kostniwo na szyjce i korzeniu, ozębna między korzeniem a kością (0,1–0,3 mm).",
+   "strona": "III 40–41, 67"
+  },
+  {
+   "id": "p-zb-ozebna",
+   "waga": "blad",
+   "co": "Scena przekroju: po wybraniu „ozębna” żadna warstwa nie jest wyróżniona (obraz jak bez wyboru), student nie wie, co to jest.",
+   "ksiazka": "Warstwy: szkliwo na koronie, zębina jako główna masa, kostniwo na szyjce i korzeniu, ozębna między korzeniem a kością (0,1–0,3 mm).",
+   "strona": "III 40–41, 67"
+  },
+  {
+   "id": "p-zb-trzonowy-gorny-1",
+   "waga": "blad",
+   "co": "Korzenie trzonowca górnego prawie się nie rozchodzą: cały układ korzeni 9,8 × 10,9 mm, korona 11,3 × 12,2 mm (pomiar siatki cache/pok_zb_zeby.pkl; to samo M2). W silniku korzenie wyglądają na prawie równoległe.",
+   "ksiazka": "„Wszystkie trzy korzenie w kierunku wierzchołka biegną silnie rozbieżnie; przestrzeń ograniczona wierzchołkami korzeni jest większa od obwodu korony.”",
+   "strona": "III 60"
+  },
+  {
+   "id": "p-zb-trzonowy-dolny-1",
+   "waga": "blad",
+   "co": "Korzenie trzonowców dolnych rozchodzą się szeroko w V i w modelu wyraźnie bardziej niż górne (rozstaw przód–tył 11,4 mm przy górnych 9,8 mm).",
+   "ksiazka": "„Oba korzenie biegną znacznie mniej rozbieżnie niż w górnych zębach trzonowych.”",
+   "strona": "III 63"
+  },
+  {
+   "id": "p-zb-siekacz-gorny-boczny",
+   "waga": "blad",
+   "co": "W modelu siekacz górny boczny jest dłuższy od przyśrodkowego (30,0 mm wobec 27,9 mm; widać na zrzucie).",
+   "ksiazka": "„Siekacz górny boczny jest mniejszy i węższy od przyśrodkowego”; przyśrodkowy „jest największy ze wszystkich siekaczy”.",
+   "strona": "III 55"
+  },
+  {
+   "id": "p-zb-siekacz-dolny-przysrodkowy",
+   "waga": "podejrzane",
+   "co": "Siekacze dolne w modelu są dłuższe od górnych (dolny przyśrodkowy 30,3 mm, dolny boczny 29,3 mm, górny przyśrodkowy 27,9 mm); dolny przyśrodkowy dłuższy od dolnego bocznego.",
+   "ksiazka": "„Zęby sieczne dolne są w ogóle mniejsze od górnych, a dolny boczny ząb sieczny jest większy od przyśrodkowego.”",
+   "strona": "III 55"
+  },
+  {
+   "id": "p-zb-przedtrzonowy-gorny-2",
+   "waga": "podejrzane",
+   "co": "Korzeń drugiego przedtrzonowca górnego jest na modelu rozdwojony na dwa wierzchołki, tak jak w pierwszym.",
+   "ksiazka": "P2 górny w ok. 85% ma korzeń pojedynczy, silnie wyżłobiony; rozdwojenie typowe dla P1 (opis w atlasie też mówi „zwykle pojedynczy”).",
+   "strona": "III 58"
+  },
+  {
+   "id": "p-zb-przedtrzonowy-dolny-2",
+   "waga": "podejrzane",
+   "co": "Korona P2 dolnego w modelu nie jest większa od P1 (8,0 × 8,7 mm wobec 8,4 × 8,8 mm).",
+   "ksiazka": "„Ząb przedtrzonowy dolny drugi jest większy od pierwszego.”",
+   "strona": "III 58"
+  },
+  {
+   "id": "p-zb-kiel-dolny",
+   "waga": "wyglad",
+   "co": "Korona kła dolnego ma w modelu tę samą wysokość co górnego (11,9 mm).",
+   "ksiazka": "„Korona kłów dolnych jest węższa i dłuższa niż górnych.”",
+   "strona": "III 57"
+  },
+  {
+   "id": "p-zb-kiel-gorny",
+   "waga": "wyglad",
+   "co": "Korona widziana od wargi jest zaokrąglona, wierzchołek żucia słabo widoczny. Długość modelu 31,5 mm.",
+   "ksiazka": "Kieł ma wierzchołek żucia z krótszym ramieniem przyśrodkowym i dłuższym bocznym; długość ok. 27 mm.",
+   "strona": "III 56"
+  },
+  {
+   "id": "p-zb-zwarcie-obcegowate",
+   "waga": "blad",
+   "co": "W przekroju siekaczy górny i dolny brzeg się nie stykają, widać między nimi przerwę.",
+   "ksiazka": "„Siekacze stykają się z sobą jak brzegi sieczne obcęgów.”",
+   "strona": "III 74"
+  },
+  {
+   "id": "p-zb-zwarcie-nozycowate",
+   "waga": "blad",
+   "co": "Siekacz górny prawie nie zachodzi na dolny (krawędzie tylko się mijają czubkami); obraz niemal nie do odróżnienia od zwarcia obcęgowatego.",
+   "ksiazka": "Siekacze dolne przykryte przez górne na przestrzeni 1–3 mm.",
+   "strona": "III 73"
+  },
+  {
+   "id": "p-zb-bruzda-h, p-zb-bruzda-krzyzowa, p-zb-guzek-piaty, p-zb-dolek-przedni, p-zb-listewka-skosna",
+   "waga": "blad",
+   "co": "Na zrzutach podpisy ukrytych pozycji („korzeń przedni”, „korzeń tylny”, „korzeń policzkowy przedni/tylny”, „korzeń podniebienny”) wskazują puste miejsce, tło albo język.",
+   "ksiazka": "Podpis ma wskazywać nazwaną część.",
+   "strona": "III 59–63"
+  },
+  {
+   "id": "p-zb-cecha-krzywizny, p-zb-cecha-korzenia",
+   "waga": "blad",
+   "co": "Podpisy „guzek zębowy” i „powierzchnia żucia” wskazują pustkę (zęby z tymi łatkami są w tej scenie ukryte).",
+   "ksiazka": "Podpis ma wskazywać nazwaną część.",
+   "strona": "III 53–54"
+  },
+  {
+   "id": "p-zb-wyrostek-zebodolowy, p-zb-wiezadlo-zebodolowo-zebowe (i inne sceny przekroju)",
+   "waga": "blad",
+   "co": "Podpisy „zębodół”, „ozębna”, „więzadło”, „włókna okrężne”, „część zębodołowa żuchwy” wskazują puste tło poza modelem; w przekroju „część zębodołowa żuchwy” wskazuje koronę.",
+   "ksiazka": "Podpis ma wskazywać nazwaną część.",
+   "strona": "III 66–67"
+  },
+  {
+   "id": "p-zb-wklinowanie",
+   "waga": "blad",
+   "co": "Wybranie daje złoty pierścień na zębinie sąsiedniego zęba, a nie w szczelinie ozębnej.",
+   "ksiazka": "Wklinowanie to więzozrost korzenia ze ścianą zębodołu przez ozębną.",
+   "strona": "III 67"
+  },
+  {
+   "id": "p-zb-wiezadlo-zebodolowo-zebowe",
+   "waga": "podejrzane",
+   "co": "Włókna to krótkie kreski prawie prostopadłe do korzenia na całej długości; trzech kierunków (zwłaszcza skośnie w dół przy wierzchołku) nie da się odróżnić.",
+   "ksiazka": "Trzy kierunki: skośnie ku górze przy szyjce, poziomo, skośnie ku dołowi tym bardziej, im bliżej wierzchołka.",
+   "strona": "III 67"
+  },
+  {
+   "id": "p-zb-zebodol",
+   "waga": "podejrzane",
+   "co": "Zębodoły to sześciokątne graniaste jamki, po jednej na ząb, także pod trzonowcami; nie mają kształtu korzeni ani przegród.",
+   "ksiazka": "Zębodoły mają kształt odpowiadający korzeniom i są od nich nieco większe (trzonowce mają 2–3 korzenie).",
+   "strona": "III 66"
+  },
+  {
+   "id": "p-zb-plaszczyzna-zucia",
+   "waga": "podejrzane",
+   "co": "Płaszczyzna żucia to turkusowa wstęga po zewnętrznej stronie łuku; pochylenia ku językowi nie widać.",
+   "ksiazka": "„Płaszczyzna żucia wszystkich zębów szeregu górnego i dolnego opada w kierunku języka.”",
+   "strona": "III 73"
+  },
+  {
+   "id": "p-zb-bruzda-krzyzowa",
+   "waga": "wyglad",
+   "co": "Krzyż ma długie ramię poprzeczne i bardzo krótkie podłużne.",
+   "ksiazka": "Ramię podłużne biegnie wzdłuż powierzchni żucia prawie do przedniego brzegu (kończy się dołkiem przednim).",
+   "strona": "III 62–63"
+  },
+  {
+   "id": "p-zb-szczeliny-miedzyzebowe",
+   "waga": "wyglad",
+   "co": "Szczeliny to żółte pręciki leżące na koronach, wyglądają jak naklejone, nie jak szpary.",
+   "ksiazka": "Wąska, drobna szczelina międzyzębowa nad brodawką dziąsła.",
+   "strona": "III 71"
+  },
+  {
+   "id": "p-zb-zabki-sieczne",
+   "waga": "wyglad",
+   "co": "Pomarańczowy prostokąt z trzema pręcikami na wardze; trzech ząbków na krawędzi siecznej nie widać.",
+   "ksiazka": "Trzy niskie listewki i trzy stępione ząbki na krawędzi siecznej.",
+   "strona": "III 54"
+  },
+  {
+   "id": "p-zb-otwor-slepy-siekacza, p-zb-otwor-slepy-trzonowca, p-zb-otwor-szczytowy, p-sl-szczelina-komory",
+   "waga": "wyglad",
+   "co": "Otwory i szczelina narysowane jako sterczące złote pierścienie (obwarzanki), szczelina komory wcale nie wygląda na szczelinę.",
+   "ksiazka": "Dołek (foramen caecum), mały otwór na wierzchołku, „szczelinowaty otwór” w blaszce wewnętrznej.",
+   "strona": "III 41, 55, 62, 90"
+  },
+  {
+   "id": "p-zb-guzek-policzkowy, p-zb-guzek-jezykowy",
+   "waga": "wyglad",
+   "co": "Guzki pokazane jako pomarańczowe kulki, tylko na przedtrzonowcach górnych lewych; kulka zasłania guzek, na telefonie nie wiadomo, która strona jest policzkowa.",
+   "ksiazka": "Guzki policzkowy i językowy mają zęby przedtrzonowe górne i dolne; policzkowy wyższy.",
+   "strona": "III 57–59"
+  },
+  {
+   "id": "p-zb-luk-gorny, p-zb-luk-dolny, p-zb-wzor",
+   "waga": "wyglad",
+   "co": "Po wybraniu łuku i wzoru na jednym z zębów pojawia się obcy podpis „budowa zęba”.",
+   "ksiazka": "—",
+   "strona": "III 42, 71"
+  },
+  {
+   "id": "p-zb-trzonowy-dolny-3",
+   "waga": "wyglad",
+   "co": "Dolny ząb mądrości mocno pochylony ku przodowi, wygląda jak ząb zatrzymany.",
+   "ksiazka": "Opis nie mówi o pochyleniu; zatrzymanie to odmiana (poza zakresem).",
+   "strona": "III 63, 80"
+  },
+  {
+   "id": "p-zb-osadzenie, p-zb-wyrostek-zebodolowy, p-zb-czesc-zebodolowa",
+   "waga": "wyglad",
+   "co": "Kości to poucinane bloki z poszarpanymi końcami; w widoku wyrostka tylko lewa połowa szczęki; nie ma dziąsła.",
+   "ksiazka": "Zębodoły w wyrostkach obu szczęk i w części zębodołowej żuchwy; szyjka objęta dziąsłem.",
+   "strona": "III 38, 40–41"
+  },
+  {
+   "id": "p-zb-pow-przysrodkowa, p-zb-pow-boczna",
+   "waga": "wyglad",
+   "co": "Łatki ledwo widoczne, przed zębami leżą półprzezroczyste płaty tkanek.",
+   "ksiazka": "Powierzchnie styczne siekaczy i kłów.",
+   "strona": "III 53"
+  },
+  {
+   "id": "p-sl-dol-zazuchwowy",
+   "waga": "podejrzane",
+   "co": "Dół zażuchwowy to dwie pomarańczowe soczewki (tarcze) zawieszone przed uchem i na gałęzi żuchwy, a nie zagłębienie za gałęzią.",
+   "ksiazka": "Dół ograniczony z przodu gałęzią żuchwy i m. skrzydłowym przyśrodkowym, z tyłu wyrostkiem sutkowatym i m. mostkowo-obojczykowo-sutkowym.",
+   "strona": "III 85"
+  },
+  {
+   "id": "p-sl-przyuszna, p-sl-przy-gleboka, p-slinianki",
+   "waga": "wyglad",
+   "co": "W widokach skośnych przyusznica wygląda na rozerwaną na dwa poszarpane płaty z dziurą (żuchwa niewidoczna); część głęboka to postrzępione pasy.",
+   "ksiazka": "Jeden gruczoł obejmujący gałąź żuchwy, część głęboka w dole zażuchwowym.",
+   "strona": "III 84–86"
+  },
+  {
+   "id": "p-sl-komora",
+   "waga": "wyglad",
+   "co": "W przekroju poziomym obok głowy widać duży fioletowy narząd z dołu ciała (tło), który rozprasza, także na telefonie.",
+   "ksiazka": "Komora przyusznicy w przekroju poziomym.",
+   "strona": "III 87"
+  },
+  {
+   "id": "p-slinianki (nacz.t)",
+   "waga": "blad",
+   "co": "Lista tętnic: t. skroniowa powierzchowna, twarzowa, językowa, podjęzykowa. Brak t. szyjnej zewnętrznej i gg. przyuszniczych, choć zdanie tt je wymienia.",
+   "ksiazka": "„Tętnice przyusznicy są gałązkami t. szyjnej zewnętrznej i … t. skroniowej powierzchownej.”",
+   "strona": "III 88"
+  },
+  {
+   "id": "p-sl-przyuszna (nacz.t)",
+   "waga": "podejrzane",
+   "co": "Brak t. usznej tylnej (id t-uszna-tylna jest w mapie tętnic).",
+   "ksiazka": "T. uszna tylna oddaje gałęzie „gruczołowe (do przyusznicy)”.",
+   "strona": "V 294"
+  },
+  {
+   "id": "p-sl-przyuszna (nacz.t)",
+   "waga": "wyglad",
+   "co": "Na liście t. poprzeczna twarzy; sprawdzone miejsca książki nie mówią, że zaopatruje przyusznicę.",
+   "ksiazka": "T. poprzeczna twarzy leży na żwaczu nad przewodem, „w odcinku tylnym przykrywa ją przyusznica”; w gruczole odchodzi od t. szyjnej zewnętrznej.",
+   "strona": "III 87; V 295"
+  },
+  {
+   "id": "p-zb-miazga (nacz.t)",
+   "waga": "wyglad",
+   "co": "Kolejność tętnic: zębodołowa dolna przed górnymi.",
+   "ksiazka": "Najpierw uzębienie górne, potem dolne.",
+   "strona": "III 80–81"
+  },
+  {
+   "id": "p-zeby (tętnice na modelu)",
+   "waga": "podejrzane",
+   "co": "W widoku tętnic t. zębodołowa dolna biegnie pod korzeniami bez widocznych gałązek do zębów dolnych (żuchwa nie jest pokazana).",
+   "ksiazka": "T. zębodołowa dolna w kanale żuchwy oddaje liczne gałęzie zębowe.",
+   "strona": "V 298"
+  },
+  {
+   "id": "p-sl-przewod-przyuszniczy",
+   "waga": "podejrzane",
+   "co": "Opis: „uchodzi w przedsionku na brodawce przyuszniczej”. Węzeł ujścia w atlasie nazywa się „brodawka ślinowa górna”.",
+   "ksiazka": "„brodawką ślinową górną (papilla salivaris superior), na wysokości 2 zęba trzonowego górnego”.",
+   "strona": "III 88"
+  },
+  {
+   "id": "p-zb-trzonowy-dolny-3",
+   "waga": "podejrzane",
+   "co": "Opis: „Mogą obejmować kanał żuchwy” bez zastrzeżenia, że rzadko.",
+   "ksiazka": "„W rzadkich przypadkach korzenie dolnego zęba mądrości mogą obrastać kanał żuchwy.”",
+   "strona": "III 63"
+  },
+  {
+   "id": "p-zb-trzonowy-gorny-3",
+   "waga": "wyglad",
+   "co": "Opis: „korzeniami często zlanymi”.",
+   "ksiazka": "„czasami wszystkie korzenie zlewają się w większym lub mniejszym stopniu w jeden”.",
+   "strona": "III 61"
+  },
+  {
+   "id": "p-zb-otwor-slepy-siekacza",
+   "waga": "wyglad",
+   "co": "Opis podaje otwór ślepy jako stałą cechę siekacza bocznego górnego.",
+   "ksiazka": "„czasem posiada wielki guzek zębowy… może występować głęboki dołek”.",
+   "strona": "III 55"
+  },
+  {
+   "id": "p-zb-ml-kiel-dolny",
+   "waga": "podejrzane",
+   "co": "Opis: „Mniejszy od górnego”; tego zdania w opisie kłów mlecznych nie ma.",
+   "ksiazka": "„Kły uzębienia mlecznego podobne są do kłów trwałych… korzenie są okrągłe i pochylone”.",
+   "strona": "III 66"
+  },
+  {
+   "id": "p-zb-guzek-boczny",
+   "waga": "wyglad",
+   "co": "Opis i model: guzek boczny tylko na pierwszych trzonowcach mlecznych.",
+   "ksiazka": "Na M2 mlecznym dolnym „zaznacza się bardzo słaby guzek boczny”.",
+   "strona": "III 66"
+  },
+  {
+   "id": "p-zb-guzek-zebowy",
+   "waga": "wyglad",
+   "co": "Opis: „duże na zębach mlecznych” (wszystkich).",
+   "ksiazka": "Duży, niezróżnicowany guzek zębowy mają siekacze mleczne.",
+   "strona": "III 65"
+  },
+  {
+   "id": "p-zb-wierzcholek-kla",
+   "waga": "podejrzane",
+   "co": "Łacina „cuspis dentis”; w sprawdzonym tekście jej nie ma. Na modelu łatka wierzchołka jest mała, ciemna i ściśnięta między zębami.",
+   "ksiazka": "„wierzchołek żucia (dens cuspidatus)”.",
+   "strona": "III 56, 82"
+  },
+  {
+   "id": "p-zb-guzek-policzkowy, p-zb-guzek-jezykowy (la)",
+   "waga": "wyglad",
+   "co": "Łacina „tuberculum buccale” i „tuberculum linguale” nie występuje przy zębach (tuberculum linguale w książce dotyczy rozwoju języka).",
+   "ksiazka": "Po polsku „guzek policzkowy/językowy”; po łacinie tylko tuberculum dentale.",
+   "strona": "III 57"
+  },
+  {
+   "id": "p-zb-luk-gorny, p-zb-luk-dolny, p-zb-zebodol, p-zb-krawedz-sieczna (la)",
+   "waga": "wyglad",
+   "co": "Łaciny „arcus dentalis”, „alveolus dentalis”, „margo incisivus” nie znalazłem w s. 38–99 (mogą być z innego tomu; tekst to OCR).",
+   "ksiazka": "Książka nazywa je tylko po polsku.",
+   "strona": "III 38–99"
+  },
+  {
+   "id": "p-sl-przy-powierzchowna",
+   "waga": "podejrzane",
+   "co": "Opis kończy się „Rozwojowo najstarsza” – rozwój jest poza zakresem.",
+   "ksiazka": "Zdanie o rozwoju (użytkownik: bez rozwoju).",
+   "strona": "III 85"
+  },
+  {
+   "id": "p-zb-siekacz-gorny-boczny (opis)",
+   "waga": "wyglad",
+   "co": "„Należy do zębów z oznakami redukcji” – to zmienność, poza zakresem.",
+   "ksiazka": "Fragment o zmienności.",
+   "strona": "III 55"
+  },
+  {
+   "id": "p-zb-szkliwo (opis)",
+   "waga": "wyglad",
+   "co": "„ok. 96% soli nieorganicznych, twardość topazu” – skład chemiczny i twardość, pogranicze zakresu.",
+   "ksiazka": "96,5% soli; twardość odpowiada topazowi.",
+   "strona": "III 43–44"
+  }
+ ],
+ "braki": [
+  {
+   "n": "zwarcie dachówkowate (stegodontia)",
+   "strona": "III 74",
+   "opis": "Nazwana postać zwarcia; jest tylko wzmianka po polsku w opisie zwarcia, bez węzła, łaciny i rysunku."
+  },
+  {
+   "n": "zgryz (articulatio dentis)",
+   "strona": "III 72",
+   "opis": "Pojęcie odróżniane od zwarcia; jest tylko słowo w opisie, brak łaciny i aliasu."
+  },
+  {
+   "n": "antagonista główny i wtórny",
+   "strona": "III 73",
+   "opis": "Tylko w opisie zwarcia, bez wskazania na modelu (grupa trzech współpracujących zębów)."
+  },
+  {
+   "n": "zęby dwuguzkowe (d. bicuspidati), wieloguzkowe (d. multicuspidati), zęby trzonowe małe",
+   "strona": "III 41, 57, 59",
+   "opis": "Brak aliasów przy przedtrzonowcach i trzonowcach, wyszukiwarka ich nie znajdzie."
+  }
+ ]
+}

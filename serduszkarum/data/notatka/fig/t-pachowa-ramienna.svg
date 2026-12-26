@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 510" role="img" aria-label="Tętnica pachowa i ramienna – granice i gałęzie">
+<title>Tętnica pachowa i ramienna – granice i gałęzie</title>
+<path d="M10 46L370 46" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 250L370 250" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 436L370 436" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M200 12L200 436" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 84C191.2 92.8 191.2 100 184 100L174 100" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 96C208.8 104.8 208.8 112 216 112L226 112" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 110C191.2 118.8 191.2 128 184 128L174 128" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 124C193 131 184 148 180 156" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 140C208.8 148.8 208.8 164 216 164L226 164" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 152C208.8 160.8 208.8 206 216 206L226 206" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 284C207 291 216 298 220 306" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 304C191.2 312.8 191.2 330 184 330L174 330" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 350C191.2 358.8 191.2 376 184 376L174 376" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 436C200 454 230 448 230 470L230 492" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M200 436C200 454 170 448 170 470L170 492" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M180 156C178 174.2 172 182 164 182" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M180 156C178 192.4 172 208 164 208" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M220 306C222 327 228 336 236 336" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M220 306C222 353.6 228 374 236 374" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M367 80L371 80L371 222L367 222" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M367 284L371 284L371 390L367 390" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 500L225.1 491L234.9 491Z"  style="fill:var(--fig-art,#b5443a)"/>
+<path d="M170 500L165.1 491L174.9 491Z"  style="fill:var(--fig-art,#b5443a)"/>
+<text x="190" y="30" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. podobojczykowa</text>
+<text x="370" y="40" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">zewnętrzny brzeg I żebra</text>
+<text x="190" y="70" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. pachowa</text>
+<text x="372" y="70" font-size="11" font-weight="700" fill="currentColor" text-anchor="end" fill-opacity=".8">6 gałęzi</text>
+<text x="168" y="104.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. piersiowa najwyższa</text>
+<text x="232" y="116.4" font-size="12.5" font-weight="500" fill="currentColor">t. piersiowo-barkowa</text>
+<text x="168" y="132.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. piersiowa boczna</text>
+<text x="158" y="186.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. piersiowo-grzbietowa</text>
+<text x="158" y="212.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. okalająca łopatkę</text>
+<text x="158" y="160.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. podłopatkowa</text>
+<text x="232" y="161.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="232">t. okalająca ramię</tspan><tspan x="232" dy="14">przednia</tspan></text>
+<text x="232" y="203.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="232">t. okalająca ramię</tspan><tspan x="232" dy="14">tylna</tspan></text>
+<text x="190" y="231" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="190">dolny brzeg m.</tspan><tspan x="190" dy="14">piersiowego większego</tspan></text>
+<text x="190" y="274" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. ramienna</text>
+<text x="372" y="274" font-size="11" font-weight="700" fill="currentColor" text-anchor="end" fill-opacity=".8">3 gałęzie</text>
+<text x="242" y="333.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="242">t. poboczna</tspan><tspan x="242" dy="14">środkowa</tspan></text>
+<text x="242" y="371.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="242">t. poboczna</tspan><tspan x="242" dy="14">promieniowa</tspan></text>
+<text x="242" y="310.4" font-size="12.5" font-weight="500" fill="currentColor">t. głęboka ramienia</text>
+<text x="168" y="327.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="168">t. poboczna łokciowa</tspan><tspan x="168" dy="14">górna</tspan></text>
+<text x="168" y="373.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="168">t. poboczna łokciowa</tspan><tspan x="168" dy="14">dolna</tspan></text>
+<text x="190" y="417" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="190">dół łokciowy –</tspan><tspan x="190" dy="14">pod rozcięgnem m. dwugłowego</tspan></text>
+<text x="239" y="486" font-size="12.5" font-weight="500" fill="currentColor">t. promieniowa</text>
+<text x="161" y="486" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. łokciowa</text>
+</svg>

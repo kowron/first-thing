@@ -1,0 +1,10 @@
+- 20:01 start; czytam PLAN, BRIEF, biblioteki
+- 20:03 przeczytana książka (171–176, 310–318, 360–364), spis siatek bazy
+- 20:03 osie bazy wyciągnięte (tetnice_src/klatka_osie.py, klatka_serce_osie.py → podglad/klatka_*.json)
+- 20:06 przekroje wszystkich siatek: tetnice_src/klatka_przekroj.py; pomoce klatka_nar.py (krawędzie żeber zebro(n)); punkty szyi i ściany ustalone, piszę klatka.py
+- 20:12 klatka.py: aorta, szyjne wspólne, serce (część 1)
+- 20:14 klatka.py v1: 41/41 id, 299 naczyń, 39 uwag sprawdz (głównie drobne wnikanie w kość); oglądanie i poprawki
+- 20:18 poprawki po kontroli (klatka_kontrola.py); 17 uwag, z tego większość to m. czworoboczny liczony jako kość; oglądam
+- 20:21 szyja, łopatka obejrzane – dobrze; wygładzam t. nadłopatkową, prawe międzyżebrowe odsunięte od trzonów (KOSCI_P)
+- 20:23 serce, żebra, przednia ściana, szyja obejrzane – świetne; ostatnie drobiazgi (przeszywające 5–6), potem raport
+- 20:33 GOTOWE: 41/41 id, 298 naczyń, raport raporty/klatka.md, styki w USTALENIA.md

@@ -1,0 +1,10 @@
+/* Podpisy struktur w świecie gry: kropka, cienka linia, mała nazwa bez ramki. B = Bochenek (zielonkawy), J = Junqueira (fioletowy odcień). */
+.gra-podpisy{position:absolute;inset:0;pointer-events:none;overflow:hidden;contain:strict;user-select:none;-webkit-user-select:none}
+.pod{position:absolute;left:0;top:0;width:0;height:0;opacity:0;visibility:hidden;transition:opacity .26s ease,visibility 0s .28s;will-change:transform,opacity;color:#fff;--c:#dff7d2;--o:rgba(8,44,32,.92)}
+.pod.J{--c:#eadbff;--o:rgba(46,14,82,.92)}
+.pod.w{opacity:1;visibility:visible;transition:opacity .3s ease}
+.pod>i{position:absolute;left:-3px;top:-3px;width:6px;height:6px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px var(--o)}
+.pod>u{position:absolute;left:0;top:-.5px;height:1px;transform-origin:0 50%;background:var(--c);box-shadow:0 0 2px var(--o),0 0 1px var(--o)}
+.pod>span{position:absolute;display:block;width:max-content;max-width:230px;transform:translateY(-50%);line-height:1.2;text-align:left;color:var(--c);text-shadow:0 0 3px var(--o),0 0 3px var(--o),0 1px 2px var(--o),0 0 8px var(--o)}
+.pod.l>span{transform:translate(-100%,-50%);text-align:right}
+.pod b{display:block;font-weight:700}.pod small{display:block;font-style:italic;font-weight:500;font-size:.82em;line-height:1.24;opacity:.92}.pod small:empty{display:none}

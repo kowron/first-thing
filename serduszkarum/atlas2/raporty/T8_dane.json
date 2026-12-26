@@ -1,0 +1,186 @@
+[
+ {
+  "id": "t-piersiowa-wewnetrzna",
+  "pole": "i",
+  "jest": "Odchodzi samodzielnie ku dołowi; biegnie 1–2 cm od bocznego brzegu mostka.",
+  "ma_byc": "Z dolnego obwodu części wstępującej t. podobojczykowej, w pobliżu brzegu przyśrodkowego m. pochyłego przedniego. Biegnie nad osklepkiem opłucnej, za ż. podobojczykową i stawem mostkowo-obojczykowym, potem pionowo w dół tuż za chrząstkami żeber prawdziwych, 1–2 cm od brzegu mostka. U góry od tyłu przylega do opłucnej ściennej, niżej oddziela ją m. poprzeczny klatki piersiowej. W okolicy 6. przestrzeni międzyżebrowej dzieli się na t. mięśniowo-przeponową i t. nabrzuszną górną.",
+  "strona": "310",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowa-wewnetrzna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "310–312, 320",
+  "strona": "310",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowa-wewn--gg-srodpiersiowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Drobne, zmienne; ku tyłowi do tworów śródpiersia przedniego.",
+  "strona": "310",
+  "ok": true
+ },
+ {
+  "id": "gg-grasicze",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Ku tyłowi do grasicy; częściowo odchodzą od sąsiednich naczyń.",
+  "strona": "310",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowa-wewn--gg-oskrzelowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do dolnej części tchawicy i oskrzeli; zespalają się z gałęziami oskrzelowymi aorty. Często ich brak.",
+  "strona": "310",
+  "ok": true
+ },
+ {
+  "id": "t-osierdziowo-przeponowa",
+  "pole": "i",
+  "jest": "Biegnie z n. przeponowym.",
+  "ma_byc": "Długa, cienka, z górnej części klatki piersiowej. Biegnie z n. przeponowym po bocznej powierzchni osierdzia, przed korzeniem płuca, aż do przepony. Po drodze gałęzie do grasicy, węzłów chłonnych, osierdzia, opłucnej śródpiersiowej i oskrzeli.",
+  "strona": "310",
+  "ok": true
+ },
+ {
+  "id": "gg-mostkowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przyśrodkowo na tylną powierzchnię mostka; z drugostronnymi tworzą sieć tętniczą tylną mostka. Często wspólny początek z gg. przeszywającymi.",
+  "strona": "310",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowa-wewn--gg-przeszywajace",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "6–7 małych tętniczek na przednią powierzchnię klatki piersiowej: górna między głowami m. mostkowo-obojczykowo-sutkowego lub między obojczykiem a 1. żebrem, następne przez 6 górnych przestrzeni międzyżebrowych. Do okostnej mostka, mięśni, skóry i gruczołu sutkowego.",
+  "strona": "310–312",
+  "ok": true
+ },
+ {
+  "id": "gg-miedzyzebrowe-przednie",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Po dwie w każdej z 6 górnych przestrzeni (wzdłuż górnego i dolnego brzegu; silniejsza górna). Zespalają się z tt. międzyżebrowymi tylnymi. Do przestrzeni 7.–10. (11.) odchodzą od t. mięśniowo-przeponowej.",
+  "strona": "312",
+  "ok": true
+ },
+ {
+  "id": "t-miesniowo-przeponowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Boczna gałąź końcowa; od 6. przestrzeni międzyżebrowej bocznie i ku tyłowi, za chrząstkami 7.–10. (11.) żebra, tuż na przyczepach części żebrowej przepony. Oddaje gg. międzyżebrowe przednie do przestrzeni 7.–10. (11.), gałęzie do przepony i mięśni bocznych brzucha.",
+  "strona": "312",
+  "ok": true
+ },
+ {
+  "id": "t-biodrowa-zewnetrzna",
+  "pole": "s",
+  "jest": "414–415",
+  "ma_byc": "414–418",
+  "strona": "414",
+  "ok": true
+ },
+ {
+  "id": "t-nabrzuszna-dolna",
+  "pole": "i",
+  "jest": "Ku górze po tylnej powierzchni m. prostego brzucha; zespala się z t. nabrzuszną górną.",
+  "ma_byc": "Z przyśrodkowego obwodu t. biodrowej zewnętrznej, zwykle tuż powyżej więzadła pachwinowego. Biegnie przyśrodkowo od pierścienia pachwinowego głębokiego (z góry krzyżuje ją nasieniowód, u kobiety więzadło obłe macicy), potem stromo ku górze po tylnej powierzchni m. prostego brzucha, unosząc otrzewną w fałd nabrzuszny. Wnika w mięsień, sięga ok. 5–6 cm powyżej pępka i zespala się z t. nabrzuszną górną.",
+  "strona": "416",
+  "ok": true
+ },
+ {
+  "id": "t-nabrzuszna-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "416–417",
+  "strona": "416",
+  "ok": true
+ },
+ {
+  "id": "t-nabrzuszna-dolna--g-lonowa",
+  "pole": "i",
+  "jest": "Od samego początku t. nabrzusznej dolnej; przyśrodkowo nad górną gałęzią kości łonowej na tylną powierzchnię spojenia łonowego.",
+  "ma_byc": "Od samego początku t. nabrzusznej dolnej, za więzadłem rozstępowym (łonowo-pachwinowym); przyśrodkowo nad górną gałęzią kości łonowej na tylną powierzchnię spojenia łonowego. Oddaje w dół gałąź zasłonową, która zespala się z gałęzią łonową t. zasłonowej.",
+  "strona": "416",
+  "ok": true
+ },
+ {
+  "id": "t-dzwigacza-jadra",
+  "pole": "i",
+  "jest": "Od początku t. nabrzusznej dolnej, w pobliżu pierścienia pachwinowego głębokiego; u mężczyzny do powrózka nasiennego, u kobiety z więzadłem obłym macicy.",
+  "ma_byc": "Od początku t. nabrzusznej dolnej, w pobliżu pierścienia pachwinowego głębokiego; u mężczyzny do powrózka nasiennego, u kobiety z więzadłem obłym macicy. Zespala się z t. jądrową, t. nasieniowodu i tt. mosznowymi (u kobiety z odnogami gałęzi jajnikowej t. macicznej).",
+  "strona": "416–417",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-biodro-gleboka",
+  "pole": "i",
+  "jest": "Ku kolcowi biodrowemu przedniemu górnemu.",
+  "ma_byc": "Z bocznego obwodu końcowego odcinka t. biodrowej zewnętrznej; za więzadłem pachwinowym ku górze i bocznie do kolca biodrowego przedniego górnego. Gałąź wstępująca biegnie między m. poprzecznym a skośnym wewnętrznym brzucha, poprzeczna wzdłuż grzebienia biodrowego (zespala się z t. biodrowo-lędźwiową).",
+  "strona": "417",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-biodro-gleboka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "417–418",
+  "strona": "417",
+  "ok": true
+ },
+ {
+  "id": "t-nabrzuszna-powierzchowna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z przedniego obwodu t. udowej tuż poniżej więzadła pachwinowego; przebija brzeg sierpowaty lub powięź sitowatą, podskórnie krzyżuje więzadło pachwinowe i biegnie ku górze do okolicy pępka. Zespala się z t. powierzchowną okalającą biodro i t. nabrzuszną dolną.",
+  "strona": "422",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-biodro-powierzchowna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieco niżej niż t. nabrzuszna powierzchowna (często wspólny pień); podskórnie, bocznie i ku górze, równolegle do więzadła pachwinowego, do kolca biodrowego przedniego górnego. Gałązki do skóry, węzłów chłonnych pachwinowych i m. krawieckiego.",
+  "strona": "422",
+  "ok": true
+ },
+ {
+  "id": "tt-sromowe-zewnetrzne",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle 2 (górna i dolna) lub 3; z przednio-przyśrodkowego obwodu t. udowej w obrębie rozworu odpiszczelowego, przyśrodkowo, przed ż. udową. Do skóry okolicy łonowej, prącia i moszny (gg. mosznowe przednie), u kobiety do warg sromowych większych (gg. wargowe przednie).",
+  "strona": "422–423",
+  "ok": true
+ },
+ {
+  "id": "t-nabrzuszna-powierzchowna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "420, 422",
+  "strona": "420",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-biodro-powierzchowna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "420, 422",
+  "strona": "420",
+  "ok": true
+ },
+ {
+  "id": "tt-sromowe-zewnetrzne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "420, 422–423",
+  "strona": "420",
+  "ok": true
+ }
+]

@@ -1,0 +1,2272 @@
+[
+ {
+  "id": "EF-001",
+  "str": "351",
+  "fakt": "Główne zadanie ślinianek: zwilżanie i smarowanie pokarmu oraz śluzówki jamy ustnej.",
+  "gdzie": "wstęp",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-002",
+  "str": "351",
+  "fakt": "Amylaza śliny rozpoczyna trawienie węglowodanów.",
+  "gdzie": "wstęp",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-003",
+  "str": "351",
+  "fakt": "Lipaza śliny rozpoczyna trawienie lipidów.",
+  "gdzie": "wstęp",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-czynnosc",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-004",
+  "str": "351",
+  "fakt": "Ślinianki wydzielają lizozym jako nieswoisty czynnik odporności.",
+  "gdzie": "wstęp",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-005",
+  "str": "351",
+  "fakt": "Nieswoistym składnikiem odpornościowym śliny jest też laktoferyna.",
+  "gdzie": "wstęp",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-czynnosc",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-006",
+  "str": "351",
+  "fakt": "Ślina pochodzi z gruczołów egzokrynnych i pełni funkcje trawienne, smarujące i ochronne.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-007",
+  "str": "351",
+  "fakt": "Prawidłowe pH śliny wynosi 6,5–6,9.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-czynnosc",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-008",
+  "str": "351",
+  "fakt": "Takie pH pozwala ślinie pełnić rolę buforu.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-slina-czynnosc",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-009",
+  "str": "351",
+  "fakt": "U niektórych gatunków ślina chłodzi ciało przez parowanie (termoregulacja).",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-010",
+  "str": "351",
+  "fakt": "Są trzy pary dużych ślinianek: przyuszne, podżuchwowe i podjęzykowe.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-011",
+  "str": "351",
+  "fakt": "Poza dużymi są liczne drobne gruczoły ślinowe w błonie śluzowej całej jamy ustnej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-male-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-012",
+  "str": "351",
+  "fakt": "Drobne gruczoły dają ok. 10% całej objętości śliny.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-013",
+  "str": "351",
+  "fakt": "Za mała produkcja śliny daje suchość w ustach, czyli kserostomię.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-suchosc-w-ustach",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-014",
+  "str": "351",
+  "fakt": "Kserostomię może spowodować zakażenie wirusem świnki.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-suchosc-w-ustach",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-015",
+  "str": "351",
+  "fakt": "Kserostomię może spowodować napromieniowanie ślinianek.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-suchosc-w-ustach",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-016",
+  "str": "351",
+  "fakt": "Kserostomia bywa działaniem ubocznym leków, np. przeciwhistaminowych.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-suchosc-w-ustach",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-017",
+  "str": "351",
+  "fakt": "Każdą dużą śliniankę otacza torebka z tkanki łącznej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-018",
+  "str": "351",
+  "fakt": "Miąższ to jednostki wydzielnicze w płacikach i rozgałęziony system przewodów.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-019",
+  "str": "351",
+  "fakt": "Płaciki oddzielają przegrody z tkanki łącznej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-020",
+  "str": "351",
+  "fakt": "To, czy wydzielina jest surowicza, mieszana czy śluzowa, zależy od zawartości mucyny (glikoproteiny).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-sklad",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-021",
+  "str": "351",
+  "fakt": "Przyusznica daje ślinę surowiczą i wodnistą.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-przyuszna",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-022",
+  "str": "351",
+  "fakt": "Ślinianki podżuchwowe i podjęzykowe dają wydzielinę śluzowo-surowiczą.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-sklad",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-023",
+  "str": "351",
+  "fakt": "Mniejsze gruczoły ślinowe dają wydzielinę głównie śluzową.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-sklad",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-024",
+  "str": "351",
+  "fakt": "Komórki przewodów wyprowadzających modyfikują ślinę.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-przewody-prazkowane",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-025",
+  "str": "351",
+  "fakt": "Komórki przewodów resorbują ze śliny duże ilości jonów Na+.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-przewody-prazkowane",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-026",
+  "str": "351",
+  "fakt": "Komórki przewodów resorbują ze śliny duże ilości jonów Cl−.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-prazkowane",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-027",
+  "str": "351",
+  "fakt": "Do śliny dodawane są niektóre czynniki wzrostu.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-prazkowane",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-028",
+  "str": "351",
+  "fakt": "Do śliny dodawane są też enzymy trawienne.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewody-prazkowane",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-029",
+  "str": "351",
+  "fakt": "Ślinowe jednostki wydzielnicze tworzą trzy typy komórek nabłonka: surowicze, śluzowe i mioepitelialne.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-sklad",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-030",
+  "str": "351",
+  "fakt": "Komórki surowicze to spolaryzowane komórki wydzielające białka.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-031",
+  "str": "351",
+  "fakt": "Komórka surowicza ma zwykle kształt piramidalny.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-032",
+  "str": "351",
+  "fakt": "Komórka surowicza ma okrągłe jądro.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-033",
+  "str": "351",
+  "fakt": "Komórka surowicza ma dobrze barwiącą się siateczkę śródplazmatyczną szorstką.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-034",
+  "str": "351",
+  "fakt": "Komórka surowicza ma ziarnistości wydzielnicze w części wierzchołkowej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-035",
+  "str": "351",
+  "fakt": "Wierzchołki komórek surowiczych spinają obwódki zamykające i zwierające.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-036",
+  "str": "351–353",
+  "fakt": "Komórki surowicze tworzą kulisty pęcherzyk (acinus) o bardzo małym świetle.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-037",
+  "str": "352",
+  "fakt": "Trzy pary dużych ślinianek razem dają ok. 90% śliny.",
+  "gdzie": "ryc. 16-1",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-038",
+  "str": "352",
+  "fakt": "Wszystkie ślinianki razem wytwarzają 0,75–1,50 l śliny na dobę.",
+  "gdzie": "ryc. 16-1",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-039",
+  "str": "352",
+  "fakt": "Przewód przyusznicy przechodzi przez mięsień żwacz.",
+  "gdzie": "ryc. 16-1",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-040",
+  "str": "352",
+  "fakt": "Ślinianka podjęzykowa ma kilka przewodów.",
+  "gdzie": "ryc. 16-1",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-041",
+  "str": "352",
+  "fakt": "Na rycinie obok dużych ślinianek podpisano mięsień żuchwowo-gnykowy.",
+  "gdzie": "ryc. 16-1",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-042",
+  "str": "352",
+  "fakt": "Jądra komórek cewek śluzowych mają skondensowaną chromatynę.",
+  "gdzie": "ryc. 16-2",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-043",
+  "str": "352",
+  "fakt": "Między komórkami pęcherzyka surowiczego biegną międzykomórkowe kanaliki wydzielnicze.",
+  "gdzie": "ryc. 16-2",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-przyuszna",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-044",
+  "str": "352",
+  "fakt": "Krótkie wstawki wyściela niski nabłonek sześcienny.",
+  "gdzie": "ryc. 16-2",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-wstawka-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-045",
+  "str": "352",
+  "fakt": "Przewody prążkowane zbudowane są z walcowatych komórek transportujących jony.",
+  "gdzie": "ryc. 16-2",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-046",
+  "str": "352",
+  "fakt": "Komórki mioepitelialne otaczają pęcherzyk surowiczy.",
+  "gdzie": "ryc. 16-2",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-16-mioepitelialne",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-047",
+  "str": "353",
+  "fakt": "Przyusznica składa się całkowicie z pęcherzyków surowiczych.",
+  "gdzie": "ryc. 16-3",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-przyuszna",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-048",
+  "str": "353",
+  "fakt": "Komórki przyusznicy trzymają amylazę i inne białka w ziarnistościach.",
+  "gdzie": "ryc. 16-3",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-przyuszna",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-049",
+  "str": "353",
+  "fakt": "Tkanka łączna przyusznicy często zawiera komórki tłuszczowe.",
+  "gdzie": "ryc. 16-3",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-050",
+  "str": "353",
+  "fakt": "Na mikrofotografiach przyusznicy widać wstawkę i przewód prążkowany, lepiej prążkowany w HE.",
+  "gdzie": "ryc. 16-3",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-051",
+  "str": "353",
+  "fakt": "Komórki surowicze wydzielają enzymy i inne białka.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-052",
+  "str": "353",
+  "fakt": "Komórki śluzowe są nieco bardziej walcowate od surowiczych.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-komorki-sluzowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-053",
+  "str": "353",
+  "fakt": "Jądro komórki śluzowej jest bardziej spłaszczone i leży przy podstawie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-komorki-sluzowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-054",
+  "str": "353",
+  "fakt": "Wierzchołkowe ziarnistości komórek śluzowych zawierają hydrofilne mucyny.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-komorki-sluzowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-055",
+  "str": "353",
+  "fakt": "Mucyny dają ślinie właściwości smarujące.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-056",
+  "str": "353",
+  "fakt": "Przez mucyny komórki śluzowe słabo barwią się w rutynowych preparatach.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-komorki-sluzowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-057",
+  "str": "353",
+  "fakt": "Komórki śluzowe tworzą najczęściej walcowate cewki, a nie pęcherzyki.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-komorki-sluzowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-058",
+  "str": "353",
+  "fakt": "Gruczoły mieszane mają jednostki cewkowo-pęcherzykowe dające śluz i wydzielinę surowiczą.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-sklad",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-059",
+  "str": "353",
+  "fakt": "Komórki mioepitelialne leżą wewnątrz błony podstawnej pęcherzyków, cewek i bliższych odcinków przewodów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-mioepitelialne",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-060",
+  "str": "353",
+  "fakt": "Mioepitelialne to małe, spłaszczone komórki z kilkoma kurczliwymi wypustkami wokół jednostek lub przewodów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-mioepitelialne",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-061",
+  "str": "353",
+  "fakt": "Skurcz mioepitelium jest ważny dla transportu wydzieliny do przewodów i w ich obrębie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-mioepitelialne",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-062",
+  "str": "353",
+  "fakt": "Ślinotok (nadmiar śliny) towarzyszy nudnościom.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-suchosc-w-ustach",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-063",
+  "str": "353",
+  "fakt": "Ślinotok towarzyszy stanom zapalnym jamy ustnej.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-suchosc-w-ustach",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-064",
+  "str": "353",
+  "fakt": "Ślinotok towarzyszy zakażeniu wirusem wścieklizny.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-suchosc-w-ustach",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-065",
+  "str": "353",
+  "fakt": "Pęcherzyki i cewki śluzowe oddają wydzielinę do krótkich wstawek.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-wstawka-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-066",
+  "str": "354",
+  "fakt": "Kilka wstawek łączy się w przewód prążkowany.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-wstawka-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-067",
+  "str": "354",
+  "fakt": "Komórki przewodów prążkowanych są bardziej walcowate niż komórki wstawek.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-068",
+  "str": "354",
+  "fakt": "Komórki prążkowane mają wiele fałdów błony podstawno-bocznej.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-069",
+  "str": "354",
+  "fakt": "W fałdach leżą liczne, ustawione w szeregi mitochondria.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-mitochondria-prazkow",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-070",
+  "str": "354",
+  "fakt": "W mikroskopie świetlnym widać delikatne prążki u podstawy, biegnące promieniście ku jądrom.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-mitochondria-prazkow",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-071",
+  "str": "354",
+  "fakt": "Przewody prążkowane resorbują Na+ z pierwotnej wydzieliny (śliny pierwotnej).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-przewody-prazkowane",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-072",
+  "str": "354",
+  "fakt": "Sfałdowane błony z transporterami jonów mają dużą powierzchnię, co przyspiesza transcytozę jonów.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-073",
+  "str": "354",
+  "fakt": "Ślina po przejściu przez przewody prążkowane jest lekko hipotoniczna.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-mitochondria-prazkow",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-074",
+  "str": "354",
+  "fakt": "Plazmocyty wokół małych przewodów wewnątrzpłacikowych uwalniają IgA.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-iga-slina",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-075",
+  "str": "354",
+  "fakt": "IgA tworzy kompleks z komponentą sekrecyjną.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-iga-slina",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-076",
+  "str": "354",
+  "fakt": "Komponentę sekrecyjną tworzą komórki pęcherzyków surowiczych i przewodów wewnątrzpłacikowych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-iga-slina",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-077",
+  "str": "354",
+  "fakt": "Komórki te przenoszą kompleks do śliny, gdzie broni przed określonymi patogenami jamy ustnej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-iga-slina",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-078",
+  "str": "354",
+  "fakt": "Przewody z płacików uchodzą do międzypłacikowych o coraz większych rozmiarach.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-079",
+  "str": "354",
+  "fakt": "Ściana przewodów międzypłacikowych ma coraz grubszą warstwę tkanki łącznej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-080",
+  "str": "354",
+  "fakt": "Nabłonek międzypłacikowych jest różny: jednowarstwowy lub wielowarstwowy sześcienny albo walcowaty oraz wielorzędowy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-081",
+  "str": "354",
+  "fakt": "Te typy nabłonka są rozmieszczone bez wyraźnego wzoru.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-082",
+  "str": "354",
+  "fakt": "Ta różnorodność może wynikać z różnych funkcji komórek.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-083",
+  "str": "354",
+  "fakt": "W ścianie są komórki czynnie resorbujące jony.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-084",
+  "str": "354",
+  "fakt": "W ścianie są komórki wydzielające mucyny i inne białka.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-085",
+  "str": "354",
+  "fakt": "W ścianie przewodów są komórki enteroendokrynne.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-086",
+  "str": "354",
+  "fakt": "W ścianie przewodów są podstawne komórki macierzyste.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-087",
+  "str": "354",
+  "fakt": "Wszystkie te typy komórek spotyka się w silnie rozgałęzionych przewodach o małej średnicy.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-088",
+  "str": "354",
+  "fakt": "Tuż przed ujściem główny przewód każdego gruczołu ma nabłonek wielowarstwowy płaski nierogowaciejący.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-089",
+  "str": "354",
+  "fakt": "Naczynia i nerwy wchodzą przez wnękę dużej ślinianki i rozgałęziają się w płacikach.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-090",
+  "str": "354",
+  "fakt": "Części wydzielnicze i przewody płacika otacza bogaty splot naczyniowy i nerwowy.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-091",
+  "str": "354",
+  "fakt": "Włośniczki wokół jednostek wydzielniczych dostarczają płyn potrzebny do tworzenia śliny.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-unerwienie-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-092",
+  "str": "354",
+  "fakt": "Wydzielanie śliny pobudza autonomiczny układ nerwowy.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-093",
+  "str": "354",
+  "fakt": "Pobudzenie przywspółczulne wywołuje zwykle zapach lub smak jedzenia.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-094",
+  "str": "354",
+  "fakt": "Przywspółczulne pobudzenie daje ślinę obfitą i wodnistą, o małej zawartości składników organicznych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-unerwienie-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-095",
+  "str": "354",
+  "fakt": "Pobudzenie współczulne hamuje takie wydzielanie.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-096",
+  "str": "354",
+  "fakt": "Hamowanie współczulne daje suchość w ustach w lęku.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-097",
+  "str": "354",
+  "fakt": "Przyusznice leżą na policzku w pobliżu ucha.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-098",
+  "str": "354",
+  "fakt": "Przyusznica to rozgałęziony gruczoł surowiczy z samych pęcherzyków surowiczych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-przyuszna",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-099",
+  "str": "354",
+  "fakt": "Komórki surowicze przyusznicy obficie wydzielają α-amylazę, która zaczyna hydrolizę węglowodanów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-przyuszna",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-100",
+  "str": "354",
+  "fakt": "Przyusznica wydziela białka bogate w prolinę o działaniu przeciwdrobnoustrojowym.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-przyuszna",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-101",
+  "str": "354",
+  "fakt": "Przyusznica wydziela też inne białka ochronne.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-102",
+  "str": "354",
+  "fakt": "Ślinianki podżuchwowe wytwarzają dwie trzecie objętości śliny.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-103",
+  "str": "354",
+  "fakt": "Podżuchwowa to rozgałęziony gruczoł cewkowo-pęcherzykowy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-104",
+  "str": "354",
+  "fakt": "W podżuchwowej przeważają pęcherzyki surowicze, ale jest wiele jednostek mieszanych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-105",
+  "str": "354",
+  "fakt": "W jednostkach mieszanych komórki surowicze leżą na dalszym końcu krótkiej cewki śluzowej.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-106",
+  "str": "354",
+  "fakt": "Skupienie surowicze na końcu cewki ma często kształt półksiężyca (półksiężyc surowiczy).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-107",
+  "str": "354",
+  "fakt": "Komórki surowicze podżuchwowej wydzielają też α-amylazę i białka bogate w prolinę.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-108",
+  "str": "354",
+  "fakt": "Komórki surowicze podżuchwowej wydzielają lizozym, który hydrolizuje ściany bakterii.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-109",
+  "str": "354",
+  "fakt": "Ślinianka podjęzykowa jest najmniejsza z dużych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-podjezykowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-110",
+  "str": "354",
+  "fakt": "Podjęzykowa to rozgałęziony gruczoł cewkowo-pęcherzykowy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-podjezykowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-111",
+  "str": "354–355",
+  "fakt": "W podjęzykowej dominują cewki śluzowe, a głównym produktem jest śluz.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-podjezykowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-112",
+  "str": "355",
+  "fakt": "Nieliczne komórki surowicze podjęzykowej dodają amylazę i lizozym.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-podjezykowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-113",
+  "str": "355",
+  "fakt": "Podżuchwowa jest mieszana, surowiczo-śluzowa, z przewagą komórek surowiczych.",
+  "gdzie": "ryc. 16-5",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-114",
+  "str": "355",
+  "fakt": "Półksiężyce surowicze są częściowo artefaktem: komórki śluzowe nierówno pęcznieją przy obróbce skrawka.",
+  "gdzie": "ryc. 16-5",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-podszczekowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-115",
+  "str": "355",
+  "fakt": "W HE pęcherzyki surowicze barwią się dobrze, a komórki śluzowe blado.",
+  "gdzie": "ryc. 16-5",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-116",
+  "str": "355",
+  "fakt": "Małe przewody wewnątrzpłacikowe odprowadzają wydzielinę z płacika.",
+  "gdzie": "ryc. 16-5",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-117",
+  "str": "355",
+  "fakt": "W preparacie podjęzykowej widać małe przewody wewnątrzpłacikowe i włókna poprzecznie prążkowane języka.",
+  "gdzie": "ryc. 16-5",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-118",
+  "str": "355",
+  "fakt": "Drobne gruczoły ślinowe nie mają torebki.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-male-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-119",
+  "str": "355",
+  "fakt": "Mają krótkie przewody uchodzące do jamy ustnej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-male-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-120",
+  "str": "355",
+  "fakt": "Leżą w błonie śluzowej i podśluzowej całej jamy ustnej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-male-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-121",
+  "str": "355",
+  "fakt": "Drobne gruczoły są zwykle śluzowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-male-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-122",
+  "str": "355",
+  "fakt": "Wyjątkiem są małe gruczoły surowicze u podstawy brodawek okolonych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-male-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-123",
+  "str": "355",
+  "fakt": "W drobnych gruczołach są plazmocyty uwalniające IgA.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-male-slinianki",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-124",
+  "str": "371",
+  "fakt": "Komórki surowicze układają się w okrągłe lub owalne pęcherzyki, śluzowe w wydłużone cewki.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-slina-sklad",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-125",
+  "str": "371",
+  "fakt": "W podjęzykowej niektóre cewki śluzowe mają półksiężyce surowicze.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-slinianka-podjezykowa",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-126",
+  "str": "371",
+  "fakt": "Kolejność dróg: wstawki, prążkowane, międzypłacikowe, wewnątrzpłatowe, międzypłatowe, końcowe przewody wydzielnicze.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-slinianek",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-127",
+  "str": "371",
+  "fakt": "Przewody prążkowane mają nabłonek jednowarstwowy walcowaty.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-przewody-prazkowane",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-128",
+  "str": "371",
+  "fakt": "Komórki prążkowane są wyspecjalizowane w reabsorpcji elektrolitów z wydzieliny.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-129",
+  "str": "354",
+  "fakt": "W EM ziarnistości śluzowe są duże i hydrofilne, podobne do ziaren komórek kubkowych.",
+  "gdzie": "ryc. 16-4",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-komorki-sluzowe",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-130",
+  "str": "354",
+  "fakt": "W EM ziarnistości surowicze są małe i elektronowo gęste.",
+  "gdzie": "ryc. 16-4",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-komorki-surowicze",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-131",
+  "str": "356",
+  "fakt": "Szczytowe końce komórek prążkowanych łączą się przy małym świetle splatającymi się fałdami błon.",
+  "gdzie": "ryc. 16-6",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-132",
+  "str": "356",
+  "fakt": "Fałdy błony są najlepiej rozwinięte w części podstawnej komórki.",
+  "gdzie": "ryc. 16-6",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-133",
+  "str": "356",
+  "fakt": "Fałdy błon sąsiednich komórek prążkowanych zazębiają się ze sobą (SEM podstaw).",
+  "gdzie": "ryc. 16-6",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-komorka-prazkowana",
+  "narzad": "ślinianki"
+ },
+ {
+  "id": "EF-134",
+  "str": "355",
+  "fakt": "Trzustka jest gruczołem mieszanym: daje enzymy trawienne i hormony.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-135",
+  "str": "355",
+  "fakt": "Trzustka jest narządem wydłużonym.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-136",
+  "str": "355",
+  "fakt": "Trzustka leży pozaotrzewnowo.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-137",
+  "str": "355",
+  "fakt": "Duża głowa leży przy dwunastnicy, a na lewo od niej węższy trzon i ogon.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-138",
+  "str": "355",
+  "fakt": "Trzustka ma cienką torebkę z tkanki łącznej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-139",
+  "str": "355",
+  "fakt": "Przegrody od torebki otaczają większe naczynia i przewody oraz dzielą miąższ na płaciki.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-140",
+  "str": "355",
+  "fakt": "Pęcherzyki wydzielnicze są otoczone błoną podstawną.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-trzustka-mieszana",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-141",
+  "str": "356",
+  "fakt": "Błonę podstawną podtrzymuje tylko delikatna osłonka z włókien siateczkowych i gęsta sieć włośniczek.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-trzustka-mieszana",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-142",
+  "str": "356",
+  "fakt": "Czynność wewnątrzwydzielniczą pełnią głównie mniejsze komórki zebrane w wyspy trzustkowe (Langerhansa).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-143",
+  "str": "356",
+  "fakt": "Komórki wysp są podobne do komórek enteroendokrynnych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-144",
+  "str": "356",
+  "fakt": "Wyspy mają różną wielkość.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-145",
+  "str": "356",
+  "fakt": "Rak trzustki to zwykle nowotwór z komórek przewodów.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-rak-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-146",
+  "str": "356",
+  "fakt": "Może powstać w każdej części gruczołu, najczęściej w głowie, przy dwunastnicy.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-rak-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-147",
+  "str": "356",
+  "fakt": "Zwykle nie daje objawów, dopóki guz i przerzuty nie są bardzo zaawansowane.",
+  "gdzie": "ramka kliniczna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-rak-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-148",
+  "str": "356",
+  "fakt": "Wczesne wykrycie jest rzadkie, a śmiertelność wysoka.",
+  "gdzie": "ramka kliniczna",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-rak-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-149",
+  "str": "356",
+  "fakt": "Przerzutom może sprzyjać skąpa tkanka łączna wokół przewodów i naczyń.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-rak-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-150",
+  "str": "356",
+  "fakt": "Enzymy trawienne wytwarzają komórki części zewnątrzwydzielniczej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-151",
+  "str": "356",
+  "fakt": "Część zewnątrzwydzielnicza jest większa od wewnątrzwydzielniczej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-152",
+  "str": "356",
+  "fakt": "Histologicznie część zewnątrzwydzielnicza przypomina śliniankę przyuszną.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka-mieszana",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-153",
+  "str": "356",
+  "fakt": "W trzustce nie ma przewodów prążkowanych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-trzustka-mieszana",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-154",
+  "str": "356",
+  "fakt": "W przyusznicy nie ma wysp dokrewnych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-trzustka-mieszana",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-155",
+  "str": "356",
+  "fakt": "Pęcherzyk trzustki tworzy kilka lub kilkanaście komórek surowiczych wokół bardzo małego światła.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-156",
+  "str": "356",
+  "fakt": "Pęcherzyki trzustki nie mają komórek mioepitelialnych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-157",
+  "str": "356",
+  "fakt": "Komórki pęcherzyka są spolaryzowane, z okrągłymi jądrami przy podstawie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-komorka-pecherzykowa",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-158",
+  "str": "356",
+  "fakt": "W części szczytowej mają liczne ziarna zymogenu, co jest cechą komórek wydzielających białka.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-enzymy-trzustkowe",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-159",
+  "str": "356",
+  "fakt": "Każdy pęcherzyk opróżnia krótki przewód, czyli wstawka.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-wstawka-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-160",
+  "str": "356",
+  "fakt": "Wstawkę wyściela nabłonek jednowarstwowy płaski lub niski sześcienny.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-wstawka-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-161",
+  "str": "356",
+  "fakt": "Początkowe komórki wstawki wnikają do światła pęcherzyka jako małe, blade komórki śródpęcherzykowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-162",
+  "str": "356",
+  "fakt": "Komórki śródpęcherzykowe występują tylko w trzustce.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-163",
+  "str": "356",
+  "fakt": "Komórki wstawki wydzielają dużo płynu bogatego w HCO3−.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-wstawka-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-164",
+  "str": "356",
+  "fakt": "Ten płyn alkalizuje i przenosi enzymy hydrolityczne z pęcherzyków.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-wstawka-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-165",
+  "str": "356",
+  "fakt": "Wstawki łączą się w przewody wewnątrzpłacikowe i większe międzypłacikowe.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-wstawka-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-166",
+  "str": "356–357",
+  "fakt": "Walcowate komórki przewodów międzypłacikowych stopniowo rosną ku przewodowi głównemu.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-przewod-trzustkowy",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-167",
+  "str": "357",
+  "fakt": "Główny przewód trzustkowy biegnie przez całą długość gruczołu.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-przewod-trzustkowy",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-168",
+  "str": "357",
+  "fakt": "Na rycinie są dwa przewody trzustkowe: główny i dodatkowy.",
+  "gdzie": "ryc. 16-7",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-169",
+  "str": "357",
+  "fakt": "Na rycinie przewód trzustkowy i żółciowy wspólny schodzą się w bańce przy brodawce większej.",
+  "gdzie": "ryc. 16-7",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-170",
+  "str": "357",
+  "fakt": "Na rycinie widać zgięcie dwunastniczo-czcze pod trzustką.",
+  "gdzie": "ryc. 16-7",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-171",
+  "str": "357",
+  "fakt": "Część zewnątrzwydzielnicza daje ok. 1,5 l zasadowego soku na dobę.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-przewod-trzustkowy",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-172",
+  "str": "357",
+  "fakt": "Sok trzustkowy trafia bezpośrednio do dwunastnicy.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-173",
+  "str": "357",
+  "fakt": "HCO3− zobojętnia kwaśną treść z żołądka i tworzy zasadowe pH dla enzymów.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-174",
+  "str": "357",
+  "fakt": "Enzymy trzustki to proteazy, α-amylaza, lipazy i nukleazy (DNA-aza, RNA-aza).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-175",
+  "str": "357",
+  "fakt": "Proteazy wypływają jako nieczynne zymogeny: trypsynogen, chymotrypsynogen, prokarboksypeptydazy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-176",
+  "str": "357",
+  "fakt": "Zymogenami trzustki są też proelastaza i kalikreinogen.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-enzymy-trzustkowe",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-177",
+  "str": "357",
+  "fakt": "Enteropeptydaza w dwunastnicy przecina trypsynogen i powstaje trypsyna.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-178",
+  "str": "357",
+  "fakt": "Trypsyna uruchamia kaskadowo pozostałe proteazy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-179",
+  "str": "357",
+  "fakt": "Pierwsza ochrona przed samotrawieniem: proteazy są aktywowane dopiero w dwunastnicy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-ochrona-samotrawienie",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-180",
+  "str": "357",
+  "fakt": "Druga ochrona: inhibitor trypsyny trafia do tych samych ziaren co trypsynogen.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-enzymy-trzustkowe",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-181",
+  "str": "357",
+  "fakt": "Trzecia ochrona: HCO3− z komórek śródpęcherzykowych i wstawek podnosi pH i utrzymuje enzymy nieczynne.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-ochrona-samotrawienie",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-182",
+  "str": "358",
+  "fakt": "Większe przewody wewnątrzpłacikowe wyściela nabłonek jednowarstwowy walcowaty.",
+  "gdzie": "ryc. 16-8",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-przewody-wewnatrzplacikowe",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-183",
+  "str": "358",
+  "fakt": "Przewody i naczynia leżą w tkance łącznej, która tworzy też torebkę i przegrody.",
+  "gdzie": "ryc. 16-8",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-184",
+  "str": "358",
+  "fakt": "Wyspy są otoczone licznymi pęcherzykami surowiczymi.",
+  "gdzie": "ryc. 16-8",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-185",
+  "str": "358",
+  "fakt": "Między pęcherzykami jest mało tkanki łącznej, z fibroblastami.",
+  "gdzie": "ryc. 16-9",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-186",
+  "str": "358",
+  "fakt": "Płyn bogaty w HCO3− nawadnia, przepłukuje i alkalizuje wydzielinę pęcherzyków.",
+  "gdzie": "ryc. 16-9",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-sekretyna",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-187",
+  "str": "358",
+  "fakt": "Na sekretynę obficie wydzielają płyn komórki śródpęcherzykowe i komórki wstawek.",
+  "gdzie": "ryc. 16-9",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-sekretyna",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-188",
+  "str": "359",
+  "fakt": "Komórka pęcherzykowa ma piramidalny kształt.",
+  "gdzie": "ryc. 16-10",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-komorka-pecherzykowa",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-189",
+  "str": "359",
+  "fakt": "Jądro otacza cytoplazma pełna cystern szorstkiej siateczki.",
+  "gdzie": "ryc. 16-10",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-komorka-pecherzykowa",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-190",
+  "str": "359",
+  "fakt": "Aparat Golgiego leży po szczytowej stronie jądra.",
+  "gdzie": "ryc. 16-10",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-droga-bialka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-191",
+  "str": "359",
+  "fakt": "Przy Golgim są wakuole zagęszczające wydzielinę i liczne ziarna z zymogenem.",
+  "gdzie": "ryc. 16-10",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-droga-bialka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-192",
+  "str": "359",
+  "fakt": "Małe światło pęcherzyka zawiera białka świeżo uwolnione przez egzocytozę.",
+  "gdzie": "ryc. 16-10",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-16-droga-bialka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-193",
+  "str": "359",
+  "fakt": "CCK uwalniają komórki enteroendokrynne dwunastnicy, gdy dociera tam pokarm z żołądka.",
+  "gdzie": "ryc. 16-10",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka-regulacja",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-194",
+  "str": "359",
+  "fakt": "W ostrym zapaleniu proenzymy aktywują się w samej trzustce i mogą ją trawić.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-zapalenie-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-195",
+  "str": "359",
+  "fakt": "Ostre zapalenie może prowadzić do bardzo poważnych powikłań.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-zapalenie-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-196",
+  "str": "359",
+  "fakt": "Przyczyny ostrego zapalenia: zakażenie, kamienie żółciowe, alkoholizm, narkotyki, uraz.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-zapalenie-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-197",
+  "str": "359",
+  "fakt": "Przewlekłe zapalenie może dawać postępujące włóknienie i utratę czynności.",
+  "gdzie": "ramka kliniczna",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-zapalenie-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-198",
+  "str": "359",
+  "fakt": "Wydzielanie zewnętrzne regulują głównie dwa hormony polipeptydowe z komórek enteroendokrynnych jelita cienkiego.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-trzustka-regulacja",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-199",
+  "str": "359",
+  "fakt": "CCK pobudza komórki pęcherzykowe do wydzielania enzymów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-trzustka-regulacja",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-200",
+  "str": "359",
+  "fakt": "Sekretyna pobudza komórki przewodów do wydzielania wody i HCO3−.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-sekretyna",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-201",
+  "str": "359",
+  "fakt": "Włókna przywspółczulne pobudzają zarówno komórki pęcherzyków, jak i przewodów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-trzustka-regulacja",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-202",
+  "str": "371",
+  "fakt": "Wyspy są rozproszone w części zewnątrzwydzielniczej, która stanowi znaczną większość masy narządu.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-203",
+  "str": "371",
+  "fakt": "Komórka pęcherzykowa ma liczne kompleksy Golgiego i obfitą siateczkę szorstką.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-droga-bialka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-204",
+  "str": "371",
+  "fakt": "Komórka pęcherzykowa ma duże jądro u podstawy.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-komorka-pecherzykowa",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-205",
+  "str": "371",
+  "fakt": "Ziarna zymogenu leżą w wąskim, szczytowym końcu komórki.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-enzymy-trzustkowe",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-206",
+  "str": "371",
+  "fakt": "Wstawki to najmniejsze przewody trzustki, zaczynające się komórkami śródpęcherzykowymi.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-16-wstawka-trzustki",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-207",
+  "str": "334",
+  "fakt": "Komórki D, obecne także w wyspach, wydzielają somatostatynę.",
+  "gdzie": "tab. 15-1",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-208",
+  "str": "334",
+  "fakt": "Somatostatyna komórek D hamuje wydzielanie pobliskich komórek układu rozproszonego (DNES).",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-16-trzustka",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-209",
+  "str": "334",
+  "fakt": "CCK z komórek I jelita cienkiego: enzymy trzustki i skurcz pęcherzyka; hamuje wydzielanie HCl.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-trzustka-regulacja",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-210",
+  "str": "334",
+  "fakt": "Sekretyna z komórek S jelita cienkiego: woda i HCO3− w trzustce i pęcherzyku.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-sekretyna",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-211",
+  "str": "334",
+  "fakt": "Sekretyna hamuje też wydzielanie HCl i opróżnianie żołądka.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-16-sekretyna",
+  "narzad": "trzustka"
+ },
+ {
+  "id": "EF-212",
+  "str": "351",
+  "fakt": "Narządami towarzyszącymi przewodowi pokarmowemu są duże ślinianki, trzustka, wątroba i pęcherzyk żółciowy.",
+  "gdzie": "wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-213",
+  "str": "351",
+  "fakt": "Wytwory tych narządów pomagają przesuwać i trawić pokarm.",
+  "gdzie": "wstęp",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-214",
+  "str": "351",
+  "fakt": "Trzustka wydziela enzymy trawienne działające w jelicie cienkim oraz hormony przemiany materii.",
+  "gdzie": "wstęp",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-215",
+  "str": "351",
+  "fakt": "Żółć powstaje w wątrobie, a jest przechowywana i zagęszczana w pęcherzyku.",
+  "gdzie": "wstęp",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-216",
+  "str": "351",
+  "fakt": "Wątroba uczestniczy w przemianie cukrów i białek, unieczynnia toksyny i leki, tworzy większość białek osocza.",
+  "gdzie": "wstęp",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-217",
+  "str": "360",
+  "fakt": "W zdrowej wątrobie zbita tkanka łączna jest głównie w przestrzeniach wrotnych.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-218",
+  "str": "360",
+  "fakt": "W marskości włóknienie i mnożenie fibroblastów i komórek gwiaździstych wychodzi poza przestrzenie wrotne.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-219",
+  "str": "360",
+  "fakt": "Wątroba to największy narząd wewnętrzny: ok. 1,5 kg, 2% masy ciała.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-220",
+  "str": "360",
+  "fakt": "Wątroba ma dwa duże i dwa mniejsze płaty, pokryte torebką i mezotelium.",
+  "gdzie": "tekst i ramka",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-221",
+  "str": "360",
+  "fakt": "Do wnęki wchodzą żyła wrotna i tętnica wątrobowa; wychodzą żyła wątrobowa, chłonne i przewód wątrobowy.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-222",
+  "str": "360",
+  "fakt": "ok. 75% krwi daje żyła wrotna, 25% tętnica wątrobowa.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-223",
+  "str": "360",
+  "fakt": "Hepatocyty wydzielają białka osocza, robią glukoneogenezę, detoksykują i deaminują aminokwasy.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-224",
+  "str": "360",
+  "fakt": "Wątroba magazynuje glukozę, triglicerydy, witaminę A (komórki gwiaździste) i żelazo (ferrytyna).",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-225",
+  "str": "360",
+  "fakt": "Komórki Kupffera usuwają zużyte erytrocyty.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-226",
+  "str": "360",
+  "fakt": "Hepatocyty są duże, często dwujądrzaste, ok. połowa poliploidalna.",
+  "gdzie": "tekst i ramka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "EF-227",
+  "str": "360",
+  "fakt": "Płaciki mają ok. 0,7 × 2 mm i od trzech do sześciu przestrzeni wrotnych z triadą.",
+  "gdzie": "tekst i ramka",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ }
+]

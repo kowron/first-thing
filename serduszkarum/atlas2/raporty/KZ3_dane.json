@@ -1,0 +1,449 @@
+[
+ {
+  "id": "gg-podlopatkowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Drobne i zmienne tętniczki ze środkowego odcinka t. pachowej (za m. piersiowym mniejszym); do m. podłopatkowego oraz tkanki łącznej, tłuszczowej i węzłów chłonnych jamy pachowej.",
+  "strona": "324",
+  "zrodlo": "Z6",
+  "ok": true
+ },
+ {
+  "id": "t-gleboka-ramienia--g-naramienna",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi w pobliżu początku t. głębokiej ramienia (albo z t. ramiennej lub t. pobocznej łokciowej górnej). Pod m. kruczo-ramiennym i dwugłowym biegnie poprzecznie w bok, krzyżując od przodu kość ramienną; do m. naramiennego i ramiennego.",
+  "strona": "336",
+  "zrodlo": "Z6",
+  "ok": true
+ },
+ {
+  "id": "t-odzywcza-kosci-ramiennej",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Cienka; z t. głębokiej ramienia na wysokości górnej połowy trzonu (czasem z t. ramiennej lub gałązki mięśniowej). Wnika do kanału odżywczego: trzon kości i szpik. Często są dwie.",
+  "strona": "336",
+  "zrodlo": "Z6",
+  "ok": true
+ },
+ {
+  "id": "t-powierzchowna-faldu-lokciowego",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Z końcowego odcinka t. ramiennej ku dołowi na zginacze przedramienia. Według niektórych pozostałość silnej t. powierzchownej przedniej przedramienia niższych ssaków.",
+  "strona": "338",
+  "zrodlo": "Z6",
+  "ok": true
+ },
+ {
+  "id": "t-posrodkowa",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Cienka, różnej długości; z t. międzykostnej przedniej, czasem z międzykostnej wspólnej lub t. łokciowej. Towarzyszy n. pośrodkowemu: najpierw po jego łokciowej stronie, potem do przodu od niego. Często tylko gałąź mięśniowa dla zginacza powierzchownego palców; czasem (10–15%) sięga dłoni i łączy się z łukiem dłoniowym powierzchownym.",
+  "strona": "349",
+  "zrodlo": "Z6",
+  "ok": true
+ },
+ {
+  "id": "z-pachowa",
+  "pole": "s",
+  "jest": "491",
+  "ma_byc": "323, 331, 491",
+  "strona": "323, 331, 491",
+  "uwaga": "położenie względem tętnicy (przyśrodkowo i nieco do przodu) jest na s. 323 i 331; opis bez zmian",
+  "zrodlo": "Z6",
+  "ok": true
+ },
+ {
+  "id": "z-posrodkowa-lokcia",
+  "pole": "i",
+  "jest": "Najobszerniejsza żyła zgięcia łokciowego; skośnie łączy ż. odpromieniową z odłokciową; przed t. ramienną, oddzielona rozcięgnem m. dwugłowego. Wybierana do pobierania krwi.",
+  "ma_byc": "Najobszerniejsza żyła zgięcia łokciowego; skośnie łączy ż. odpromieniową z odłokciową; przed t. ramienną, oddzielona rozcięgnem m. dwugłowego. Wybierana do pobierania krwi. Pod tą nazwą w typie N (8%); w typach M (60%) i Y (30%) jej miejsce zajmuje ż. pośrodkowa odłokciowa.",
+  "strona": "499–500",
+  "zrodlo": "Z6",
+  "ok": true
+ },
+ {
+  "id": "z-przeszywajace-uda",
+  "pole": "zesp",
+  "jest": [
+   "z-posladkowe-dolne"
+  ],
+  "ma_byc": [
+   "z-posladkowe-dolne",
+   "z-okalajace-udo-przysrodkowe",
+   "z-podkolanowa"
+  ],
+  "strona": "517",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-okalajace-udo-przysrodkowe",
+  "pole": "zesp",
+  "jest": [
+   "z-zaslonowe"
+  ],
+  "ma_byc": [
+   "z-posladkowe-dolne",
+   "z-przeszywajace-uda",
+   "z-okalajace-udo-boczne",
+   "z-zaslonowe"
+  ],
+  "strona": "517",
+  "zrodlo": "Z7",
+  "ok": true,
+  "uwaga": "KZ3 dodał żż. boczne okalające udo (s. 517, pkt 3: „zespalają się z poprzednimi”)"
+ },
+ {
+  "id": "z-okalajace-udo-boczne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-okalajace-udo-przysrodkowe",
+   "z-posladkowe-dolne"
+  ],
+  "strona": "517",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-okalajace-udo-boczne",
+  "pole": "i",
+  "jest": "Z tętnicą.",
+  "ma_byc": "Biegną z tętnicą; zespalają się z żż. przyśrodkowymi okalającymi udo i pośladkowymi dolnymi. Żyły okalające dość często uchodzą wprost do ż. udowej.",
+  "strona": "517",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-udowo-podkolanowa",
+  "pole": "zesp",
+  "jest": [
+   "z-odpiszczelowa"
+  ],
+  "ma_byc": [
+   "z-odpiszczelowa",
+   "z-przeszywajace-uda",
+   "z-posladkowe-dolne"
+  ],
+  "strona": "525–526",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-odpiszczelowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-odstrzalkowa"
+  ],
+  "strona": "525–526",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-odpiszczelowa",
+  "pole": "s",
+  "jest": "522–524",
+  "ma_byc": "522–526",
+  "strona": "522–526 (zespolenia: 525–526)",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-odstrzalkowa",
+  "pole": "s",
+  "jest": "524–525",
+  "ma_byc": "524–526",
+  "strona": "524–526 (zespolenia: 525–526)",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-przeszywajace-goleni",
+  "pole": "i",
+  "jest": "Na goleni od ż. odpiszczelowej i odstrzałkowej w głąb między mięśnie; łączą układ powierzchowny z głębokim.",
+  "ma_byc": "Na goleni od ż. odpiszczelowej i odstrzałkowej w głąb między mięśnie: do żż. piszczelowych przednich i tylnych (od odpiszczelowej) oraz strzałkowych (od odstrzałkowej); łączą układ powierzchowny z głębokim.",
+  "strona": "526",
+  "zrodlo": "Z7",
+  "ok": true
+ },
+ {
+  "id": "z-odpromieniowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-szyjna-zewnetrzna"
+  ],
+  "strona": "497",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-odpromieniowa-dodatkowa",
+  "pole": "i",
+  "jest": "Po stronie promieniowej przedramienia; w okolicy łokcia do ż. odpromieniowej.",
+  "ma_byc": "Po stronie promieniowej ż. odpromieniowej przedramienia, dość często, nieraz tej samej grubości; w okolicy łokcia do ż. odpromieniowej. W typie Y występuje prawie stale.",
+  "strona": "496, 499",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-odpromieniowa-dodatkowa",
+  "pole": "s",
+  "jest": "496",
+  "ma_byc": "496, 499",
+  "strona": "496, 499",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-posrodkowa-odpromieniowa",
+  "pole": "i",
+  "jest": "Boczne, słabsze ramię ż. pośrodkowej przedramienia (typ M).",
+  "ma_byc": "Boczne, słabsze ramię ż. pośrodkowej przedramienia (typ M) albo ż. odpromieniowej przedramienia (typ Y); łączy się z ż. odpromieniową ramienia. W typie N nie występuje.",
+  "strona": "498–500",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-posrodkowa-odpromieniowa",
+  "pole": "s",
+  "jest": "498, 499",
+  "ma_byc": "498–500",
+  "strona": "498–500",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-posrodkowa-odlokciowa",
+  "pole": "i",
+  "jest": "Przyśrodkowe ramię ż. pośrodkowej przedramienia (typ M); uchodzi do ż. odłokciowej. Przeważnie to ona przez otwór w powięzi łączy się z żyłami głębokimi (ż. pośrodkowa głęboka łokcia).",
+  "ma_byc": "Przyśrodkowe, silniejsze ramię ż. pośrodkowej przedramienia (typ M) albo ż. odpromieniowej przedramienia (typ Y); uchodzi do ż. odłokciowej. Przeważnie to ona przez otwór w powięzi łączy się z żyłami głębokimi (ż. pośrodkowa głęboka łokcia).",
+  "strona": "498–500",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-posrodkowa-odlokciowa",
+  "pole": "s",
+  "jest": "498, 499",
+  "ma_byc": "498–500",
+  "strona": "498–500",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-miedzyglowowe-reki",
+  "pole": "i",
+  "jest": "Z sieci dłoniowej palców na grzbiet.",
+  "ma_byc": "Z sieci dłoniowej palców na grzbiet: do łuków grzbietowych palców albo żż. grzbietowych śródręcza.",
+  "strona": "494",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-odlokciowa-tylna-przedramienia",
+  "pole": "i",
+  "jest": "Na tylnej stronie przedramienia wzdłuż brzegu łokciowego.",
+  "ma_byc": "Dodatkowa żyła na tylnej stronie przedramienia, wzdłuż brzegu łokciowego; w okolicy zgięcia łokciowego uchodzi do ż. odłokciowej.",
+  "strona": "498",
+  "zrodlo": "KZ3",
+  "ok": true,
+  "uwaga": "w książce wydrukowano „do ż. łokciowej” – z kontekstu (żyła dodatkowa, zdwojenie ż. odłokciowej) chodzi o ż. odłokciową"
+ },
+ {
+  "id": "z-posrodkowa-przedramienia",
+  "pole": "s",
+  "jest": "498",
+  "ma_byc": "496, 498, 499",
+  "strona": "496, 498, 499",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-lokciowe",
+  "pole": "i",
+  "jest": "Podwójne, z t. łokciową; przyjmują żż. międzykostne.",
+  "ma_byc": "Podwójne, z t. łokciową, z poprzecznymi zespoleniami; w zgięciu łokciowym z żż. promieniowymi tworzą żż. ramienne. Do tego spływu (a nie do samych żż. łokciowych) uchodzą żż. międzykostne i wsteczne.",
+  "strona": "490",
+  "zrodlo": "KZ3",
+  "ok": true,
+  "uwaga": "dziś opis mówi „przyjmują żż. międzykostne”, a książka – że uchodzą do wspólnego spływu"
+ },
+ {
+  "id": "z-luk-dloniowy-gleboki",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-lokciowe"
+  ],
+  "strona": "490",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-luk-dloniowy-powierzchowny",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-promieniowe"
+  ],
+  "strona": "490",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-przeszywajace-reki",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-grzbietowe-srodrecza",
+   "z-luk-grzbietowy-srodrecza"
+  ],
+  "strona": "490, 500",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-przeszywajace-reki",
+  "pole": "s",
+  "jest": "490",
+  "ma_byc": "490, 500",
+  "strona": "490, 500",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowe-palcow-stopy",
+  "pole": "i",
+  "jest": "Ze splotu podpaznokciowego.",
+  "ma_byc": "Z drobnej sieci podpaznokciowej; splotowato biegną ku tyłowi do żż. grzbietowych śródstopia.",
+  "strona": "519",
+  "zrodlo": "KZ3",
+  "ok": true,
+  "uwaga": "w książce „sieć”, nie „splot” podpaznokciowy (splot jest na ręce, s. 494)"
+ },
+ {
+  "id": "z-odstrzalkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-odpiszczelowa",
+   "z-strzalkowe"
+  ],
+  "strona": "525–526",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-przeszywajace-goleni",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-odpiszczelowa",
+   "z-odstrzalkowa",
+   "z-piszczelowe-przednie",
+   "z-strzalkowe"
+  ],
+  "strona": "526",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-przeszywajace-stopy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-grzbietowe-srodstopia",
+   "z-grzbietowe-stopy"
+  ],
+  "strona": "515",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-brzezna-boczna",
+  "pole": "s",
+  "jest": "522",
+  "ma_byc": "522, 524",
+  "strona": "522, 524",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "t-posrodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "luk-dloniowy-powierzchowny"
+  ],
+  "strona": "349",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-luk-grzbietowy-srodrecza",
+  "pole": "brak_struktury",
+  "jest": null,
+  "ma_byc": "sieć żylna grzbietowa ręki (rete venosum dorsale manus) – nazwane w książce, nie ma własnego id; do decyzji składającego (wystarczy dopisek w opisie)",
+  "strona": "494",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowe-srodrecza",
+  "pole": "brak_struktury",
+  "jest": null,
+  "ma_byc": "łuki żylne grzbietowe palców (arcus venosi digitales dorsales) – nazwane w książce, nie ma własnego id; do decyzji składającego (wystarczy dopisek w opisie)",
+  "strona": "494",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-miedzyglowowe-reki",
+  "pole": "brak_struktury",
+  "jest": null,
+  "ma_byc": "łuki żylne dłoniowe palców i żż. międzypalcowe (arcus venosi digitales palmares, vv. interdigitales) – nazwane w książce, nie ma własnego id; do decyzji składającego (wystarczy dopisek w opisie)",
+  "strona": "494",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-ramienne",
+  "pole": "brak_struktury",
+  "jest": null,
+  "ma_byc": "ż. ramienna wspólna (v. brachialis communis) – nazwane w książce, nie ma własnego id; do decyzji składającego (wystarczy dopisek w opisie)",
+  "strona": "491",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-luk-grzbietowy-stopy",
+  "pole": "brak_struktury",
+  "jest": null,
+  "ma_byc": "sieć żylna grzbietowa stopy (rete venosum dorsale pedis) – nazwane w książce, nie ma własnego id; do decyzji składającego (wystarczy dopisek w opisie)",
+  "strona": "514, 522",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-luk-grzbietowy-stopy",
+  "pole": "brak_struktury",
+  "jest": null,
+  "ma_byc": "sieć żylna podeszwowa (rete venosum plantare) – nazwane w książce, nie ma własnego id; do decyzji składającego (wystarczy dopisek w opisie)",
+  "strona": "519, 522",
+  "zrodlo": "KZ3",
+  "ok": true
+ },
+ {
+  "id": "z-miedzyglowowe-stopy",
+  "pole": "brak_struktury",
+  "jest": null,
+  "ma_byc": "łuk żylny podeszwowy skórny i żż. podeszwowe palców (arcus venosus plantaris, vv. digitales plantares) – nazwane w książce, nie ma własnego id; do decyzji składającego (wystarczy dopisek w opisie)",
+  "strona": "519, 522",
+  "zrodlo": "KZ3",
+  "ok": true
+ }
+]

@@ -1,0 +1,2 @@
+.zorza{display:var(--zor);position:absolute;left:0;right:0;bottom:calc(200*var(--u) + 90*var(--um));height:max(58vw,560px);pointer-events:none;background:url(img/zorza.webp) 50% 100%/cover no-repeat}
+@media(max-width:699.98px){.zorza{height:420px}}

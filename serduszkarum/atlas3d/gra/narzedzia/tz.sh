@@ -1,0 +1,3 @@
+#!/bin/bash
+# tz.sh tel|poz|tab|pc nazwa kolumny szer "js@@js" – buduje stronę próbną trzustki i ślinianek, robi zrzuty i arkusz podglad/tz/<nazwa>.jpg (BEZ=1: bez budowania)
+cd "$(dirname "$0")/.." && mkdir -p podglad/tz && export NODE_PATH=$(npm root -g); [ -z "$BEZ" ] && { node narzedzia/tz_karty.mjs >/dev/null; python3 narzedzia/tz_silnik.py; node narzedzia/tz_buduj.mjs --czytelny >/dev/null || exit 1; }; rm -f podglad/tz/$2_*.png; STRONA=${STRONA:-trzustka} timeout ${CZAS:-55} node narzedzia/watroba_pokaz.js "$1" "podglad/tz/$2" "$5" "$6" 2>&1 | cut -c1-${SZ:-420}; python3 narzedzia/jark.py podglad/tz/$2.jpg $4 $3 $(ls podglad/tz/$2_*.png | sort -V)

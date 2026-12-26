@@ -1,0 +1,2840 @@
+{
+ "v": 1,
+ "tytul": "Mapa żył",
+ "zrodlo": "Bochenek, Anatomia człowieka, t. V",
+ "regiony": [
+  {
+   "id": "glowa",
+   "n": "Głowa i szyja"
+  },
+  {
+   "id": "kg",
+   "n": "Kończyna górna"
+  },
+  {
+   "id": "klatka",
+   "n": "Klatka piersiowa"
+  },
+  {
+   "id": "brzuch",
+   "n": "Brzuch"
+  },
+  {
+   "id": "miednica",
+   "n": "Miednica"
+  },
+  {
+   "id": "kd",
+   "n": "Kończyna dolna"
+  }
+ ],
+ "drzewo": {
+  "id": "z-przedsionek-prawy",
+  "n": "przedsionek prawy serca",
+  "typ": "serce",
+  "r": "klatka",
+  "w": 2,
+  "s": "177, 460, 462",
+  "i": "Ujście krążenia wielkiego: ż. główna górna, ż. główna dolna i zatoka wieńcowa; wprost także drobne żyły ściany serca.",
+  "c": [
+   {
+    "id": "z-glowna-gorna",
+    "n": "ż. główna górna",
+    "la": "v. cava superior",
+    "d": "3 dopływy",
+    "w": 2,
+    "s": "501–502",
+    "i": "Powstaje z połączenia obu żż. ramienno-głowowych za I chrząstką żebrową prawą. Zstępuje wzdłuż prawego brzegu mostka, po prawej stronie aorty wstępującej; dolna połowa w worku osierdziowym. Uchodzi do przedsionka prawego na wysokości górnego brzegu 3. chrząstki żebrowej. Bez zastawek. Długość 6–8 cm, średnica 20–22 mm.",
+    "c": [
+     {
+      "id": "z-ramienno-glowowa-prawa",
+      "n": "ż. ramienno-głowowa prawa",
+      "la": "v. brachiocephalica dextra",
+      "d": "krótka, dalej jak lewa",
+      "jak": "z-ramienno-glowowa-lewa",
+      "w": 1,
+      "s": "502–503",
+      "i": "Krótka (ok. 2 cm), stromo ku dołowi; do przodu i nieco w prawo od pnia ramienno-głowowego. Bez zastawek.",
+      "c": [
+       {
+        "id": "z-szyjna-wewnetrzna-prawa",
+        "n": "ż. szyjna wewnętrzna prawa",
+        "la": "v. jugularis interna dextra",
+        "d": "dalej jak lewa",
+        "r": "glowa",
+        "jak": "z-szyjna-wewnetrzna",
+        "s": "483",
+        "i": "Przeważnie grubsza niż lewa – jak zatoka poprzeczna i esowata prawa."
+       },
+       {
+        "id": "z-podobojczykowa-prawa",
+        "n": "ż. podobojczykowa prawa",
+        "la": "v. subclavia dextra",
+        "d": "dalej jak lewa",
+        "r": "kg",
+        "jak": "z-podobojczykowa",
+        "s": "492",
+        "i": "Obie żż. podobojczykowe przebiegają symetrycznie; przesunięcie ż. głównej górnej w prawo wyrównuje różna długość żż. ramienno-głowowych."
+       }
+      ]
+     },
+     {
+      "id": "z-ramienno-glowowa-lewa",
+      "n": "ż. ramienno-głowowa lewa",
+      "la": "v. brachiocephalica sinistra",
+      "d": "długa, skośna",
+      "w": 2,
+      "s": "502–505",
+      "i": "Za stawem mostkowo-obojczykowym z połączenia ż. szyjnej wewnętrznej i podobojczykowej (kąt żylny; do lewego uchodzi przewód piersiowy). Długa (ok. 6 cm), silnie skośna; krzyżuje od przodu gałęzie łuku aorty, dolnym brzegiem leży na łuku. Bez zastawek.",
+      "c": [
+       {
+        "id": "z-szyjna-wewnetrzna",
+        "n": "ż. szyjna wewnętrzna",
+        "la": "v. jugularis interna",
+        "u": "gora",
+        "r": "glowa",
+        "w": 1,
+        "s": "482–487",
+        "i": "Przedłużenie zatoki esowatej w otworze szyjnym (opuszka górna). Wpierw tylno-bocznie od t. szyjnej wewnętrznej, niżej bocznie od t. szyjnej wspólnej, pod m. mostkowo-obojczykowo-sutkowym; w pochewce naczyń szyjnych z n. błędnym. Za stawem mostkowo-obojczykowym łączy się z ż. podobojczykową. Opuszka dolna z zastawką. Średnica 8–12 mm.",
+        "c": [
+         {
+          "id": "z-zatoki",
+          "n": "zatoki opony twardej",
+          "la": "sinus durae matris",
+          "typ": "grupa",
+          "d": "3 do opuszki",
+          "s": "465–473",
+          "i": "Przewody z włóknistej opony twardej, bez mięśniówki i zastawek; ściany sztywne. Główny odpływ przez otwór szyjny do ż. szyjnej wewnętrznej.",
+          "c": [
+           {
+            "id": "z-zatoka-esowata",
+            "n": "zatoka esowata",
+            "la": "sinus sigmoideus",
+            "u": "dalej",
+            "w": 1,
+            "s": "470",
+            "i": "Parzysta; przedłużenie zatoki poprzecznej w bruździe zatoki esowatej kości skroniowej; uchodzi do opuszki górnej ż. szyjnej wewnętrznej. Sąsiaduje z jamą sutkową. Prawa zwykle silniejsza. Z żyłami zewnętrznymi łączy ją u początku ż. wypustowa sutkowa, u końca kłykciowa.",
+            "c": [
+             {
+              "id": "z-zatoka-poprzeczna",
+              "n": "zatoka poprzeczna",
+              "la": "sinus transversus",
+              "u": "dalej",
+              "w": 1,
+              "s": "469",
+              "i": "Parzysta, najobszerniejsza. Od spływu zatok łukowato w umocowanym brzegu namiotu móżdżku do kąta sutkowego kości ciemieniowej. Przyjmuje żyły móżdżku i kości czaszki.",
+              "c": [
+               {
+                "id": "z-splyw-zatok",
+                "n": "spływ zatok",
+                "la": "confluens sinuum",
+                "u": "dalej",
+                "s": "470",
+                "i": "Na guzowatości potylicznej wewnętrznej: łączą się zatoka strzałkowa górna, obie zatoki poprzeczne i zatoka prosta, zwykle też potyliczna. W pełni rozwinięty rzadko (10%).",
+                "c": [
+                 {
+                  "id": "z-zatoka-strzalkowa-gorna",
+                  "n": "zatoka strzałkowa górna",
+                  "la": "sinus sagittalis superior",
+                  "w": 1,
+                  "s": "468",
+                  "i": "Nieparzysta; w przyczepie sierpa mózgu od otworu ślepego do guzowatości potylicznej wewnętrznej. Rozstępy boczne, ziarnistości pajęczynówki. Średnica do 1 cm.",
+                  "c": [
+                   {
+                    "id": "z-gorne-zyly-mozgu",
+                    "n": "górne żyły mózgu",
+                    "s": "463, 468",
+                    "i": "Główne dopływy zatoki strzałkowej górnej; przed ujściem przylegają od wewnątrz do opony twardej."
+                   },
+                   {
+                    "id": "z-wypustowa-ciemieniowa",
+                    "n": "ż. wypustowa ciemieniowa",
+                    "la": "v. emissaria parietalis",
+                    "zesp": [
+                     "z-skroniowe-powierzchowne"
+                    ],
+                    "s": "464",
+                    "i": "W otworze ciemieniowym; łączy zatokę strzałkową górną z ż. skroniową powierzchowną."
+                   },
+                   {
+                    "id": "z-czolowa-srodkoscia",
+                    "n": "ż. czołowa śródkościa",
+                    "la": "v. diploica frontalis",
+                    "zesp": [
+                     "z-nadoczodolowa"
+                    ],
+                    "s": "464",
+                    "i": "W przedniej części czaszki; uchodzi do zatoki strzałkowej górnej i do ż. nadoczodołowej."
+                   }
+                  ]
+                 },
+                 {
+                  "id": "z-zatoka-prosta",
+                  "n": "zatoka prosta",
+                  "la": "sinus rectus",
+                  "s": "469",
+                  "i": "Przedłużenie zatoki strzałkowej dolnej po przyjęciu ż. wielkiej mózgu; w połączeniu sierpa mózgu z namiotem móżdżku stromo ku tyłowi i w dół do spływu zatok.",
+                  "c": [
+                   {
+                    "id": "z-wielka-mozgu",
+                    "n": "ż. wielka mózgu",
+                    "la": "v. cerebri magna",
+                    "s": "463, 469",
+                    "i": "Nieparzysta; zbiera żyły głębokie mózgu. Żyły mózgowia nie towarzyszą tętnicom, nie mają zastawek. Z zatoką strzałkową dolną daje początek zatoce prostej."
+                   },
+                   {
+                    "id": "z-zatoka-strzalkowa-dolna",
+                    "n": "zatoka strzałkowa dolna",
+                    "la": "sinus sagittalis inferior",
+                    "s": "468–469",
+                    "i": "Nieparzysta, znacznie mniejsza; w dolnym wolnym brzegu sierpa mózgu; z żył sierpa i ciała modzelowatego. Brak nierzadki."
+                   },
+                   {
+                    "id": "z-gorne-mozdzku",
+                    "n": "żż. górne móżdżku",
+                    "s": "469",
+                    "i": "Uchodzą do zatoki prostej."
+                   }
+                  ]
+                 },
+                 {
+                  "id": "z-wypustowa-potyliczna",
+                  "n": "ż. wypustowa potyliczna",
+                  "la": "v. emissaria occipitalis",
+                  "zesp": [
+                   "z-potyliczna",
+                   "z-potyliczna-srodkoscia"
+                  ],
+                  "s": "464",
+                  "i": "Przez otwór przy guzowatości potylicznej zewnętrznej; łączy zatokę poprzeczną lub spływ zatok z ż. potyliczną."
+                 }
+                ],
+                "zesp": [
+                 "z-zatoka-potyliczna"
+                ]
+               },
+               {
+                "id": "z-potyliczna-srodkoscia",
+                "n": "ż. potyliczna śródkościa",
+                "la": "v. diploica occipitalis",
+                "s": "464",
+                "i": "W tylnej części czaszki; przez ż. wypustową potyliczną do ż. potylicznej oraz do zatoki poprzecznej.",
+                "zesp": [
+                 "z-wypustowa-potyliczna"
+                ]
+               },
+               {
+                "id": "z-skroniowa-tylna-srodkoscia",
+                "n": "ż. skroniowa tylna śródkościa",
+                "la": "v. diploica temporalis posterior",
+                "s": "464",
+                "i": "W kości ciemieniowej i łusce skroniowej; przez ż. wypustową sutkową i do zatoki poprzecznej.",
+                "zesp": [
+                 "z-wypustowa-sutkowa"
+                ]
+               }
+              ]
+             },
+             {
+              "id": "z-zatoka-skalista-gorna",
+              "n": "zatoka skalista górna",
+              "la": "sinus petrosus superior",
+              "zesp": [
+               "z-zatoka-jamista"
+              ],
+              "s": "472",
+              "i": "Tylny górny odpływ zatoki jamistej; wzdłuż górnej krawędzi części skalistej w przyczepie namiotu móżdżku; do początku zatoki esowatej, czasem do poprzecznej. Łączy grupę dolną zatok z górną."
+             },
+             {
+              "id": "z-wypustowa-sutkowa",
+              "n": "ż. wypustowa sutkowa",
+              "la": "v. emissaria mastoidea",
+              "zesp": [
+               "z-uszna-tylna",
+               "z-potyliczna",
+               "z-skroniowa-tylna-srodkoscia"
+              ],
+              "s": "464, 470",
+              "i": "Z zatoki esowatej przez otwór sutkowy do ż. potylicznej lub usznej tylnej."
+             },
+             {
+              "id": "z-wypustowa-klykciowa",
+              "n": "ż. wypustowa kłykciowa",
+              "la": "v. emissaria condyloidea",
+              "zesp": [
+               "z-sploty-kregowe-zewnetrzne",
+               "z-kregowa"
+              ],
+              "s": "464, 470",
+              "i": "W kanale kłykciowym; łączy zatokę esowatą ze splotem żylnym kręgowym zewnętrznym, czasem z ż. kręgową."
+             }
+            ]
+           },
+           {
+            "id": "z-zatoka-potyliczna",
+            "n": "zatoka potyliczna",
+            "la": "sinus occipitalis",
+            "zesp": [
+             "z-splyw-zatok",
+             "z-sploty-kregowe-wewnetrzne",
+             "z-splot-podstawny"
+            ],
+            "s": "470",
+            "i": "Mała, nieparzysta lub parzysta; w umocowanym brzegu sierpa móżdżku wzdłuż grzebienia potylicznego wewnętrznego, od spływu zatok ku otworowi wielkiemu. Przed nim dzieli się na dwie zatoki brzeżne, które obejmują otwór i uchodzą do opuszki górnej ż. szyjnej wewnętrznej wprost albo przez zatokę esowatą."
+           },
+           {
+            "id": "z-zatoka-skalista-dolna",
+            "n": "zatoka skalista dolna",
+            "la": "sinus petrosus inferior",
+            "w": 1,
+            "s": "473, 485",
+            "i": "Większa od górnej; dolny odpływ zatoki jamistej; w bruździe zatoki skalistej dolnej do otworu szyjnego; uchodzi tuż poniżej opuszki górnej.",
+            "c": [
+             {
+              "id": "z-zatoka-jamista",
+              "n": "zatoka jamista",
+              "la": "sinus cavernosus",
+              "w": 1,
+              "s": "471–473",
+              "i": "Parzysta; po bokach siodła tureckiego od szczeliny oczodołowej górnej do szczytu części skalistej; gąbczasta. W świetle t. szyjna wewnętrzna i n. odwodzący, w ścianie bocznej nn. okoruchowy, bloczkowy, oczny. Punkt zbiorczy grupy dolnej.",
+              "c": [
+               {
+                "id": "z-zatoki-miedzyjamiste",
+                "n": "zatoki międzyjamiste",
+                "la": "sinus intercavernosi",
+                "s": "472",
+                "i": "Przednia i tylna; łączą obie zatoki jamiste – pierścień żylny wokół przysadki. Przednia przeważnie obszerniejsza; jednej z nich może brakować."
+               },
+               {
+                "id": "z-zatoka-klinowo-ciemieniowa",
+                "n": "zatoka klinowo-ciemieniowa",
+                "la": "sinus sphenoparietalis",
+                "s": "472",
+                "i": "Parzysta; od kąta klinowego kości ciemieniowej wzdłuż brzegu skrzydła mniejszego; do zatoki jamistej pod wyrostkiem pochyłym przednim.",
+                "c": [
+                 {
+                  "id": "z-srodkowa-powierzchowna-mozgu",
+                  "n": "ż. środkowa powierzchowna mózgu",
+                  "s": "472",
+                  "i": "Często uchodzi do zatoki klinowo-ciemieniowej."
+                 },
+                 {
+                  "id": "z-skroniowa-przednia-srodkoscia",
+                  "n": "ż. skroniowa przednia śródkościa",
+                  "la": "v. diploica temporalis anterior",
+                  "s": "464",
+                  "i": "W łusce czołowej i kości ciemieniowej; do ż. skroniowej głębokiej i zatoki klinowo-ciemieniowej.",
+                  "zesp": [
+                   "z-skroniowe-glebokie"
+                  ]
+                 }
+                ]
+               },
+               {
+                "id": "z-oczna-gorna",
+                "n": "ż. oczna górna",
+                "la": "v. ophthalmica superior",
+                "s": "473–474",
+                "i": "Silniejszy pień oczodołu, w przybliżeniu odpowiada t. ocznej. Od przyśrodkowego kąta oczodołu (ż. nosowo-czołowa) ku tyłowi na granicy ściany przyśrodkowej i górnej; od góry krzyżuje n. wzrokowy, między nim a m. prostym górnym; przez szczelinę oczodołową górną, bocznie od pierścienia ścięgnistego wspólnego i nad nim, do zatoki jamistej. Bez zastawek.",
+                "c": [
+                 {
+                  "id": "z-nosowo-czolowa",
+                  "n": "ż. nosowo-czołowa",
+                  "la": "v. nasofrontalis",
+                  "zesp": [
+                   "z-katowa"
+                  ],
+                  "s": "473",
+                  "i": "Początek ż. ocznej górnej nad więzadłem powiekowym górnym; przez otwór lub wcięcie czołowe; zespala się z ż. kątową."
+                 },
+                 {
+                  "id": "z-sitowe",
+                  "n": "żż. sitowe",
+                  "la": "vv. ethmoidales",
+                  "s": "473",
+                  "i": "Przednia i tylna; odpowiadają tętnicom tejże nazwy."
+                 },
+                 {
+                  "id": "z-lzowa",
+                  "n": "ż. łzowa",
+                  "la": "v. lacrimalis",
+                  "s": "473",
+                  "i": "Odpowiada t. łzowej."
+                 },
+                 {
+                  "id": "z-oczna--gg-miesniowe",
+                  "n": "gg. mięśniowe",
+                  "la": "rr. musculares",
+                  "s": "473, 474",
+                  "i": "Odpowiadają tętnicom."
+                 }
+                ],
+                "zesp": [
+                 "z-oczna-dolna",
+                 "z-srodkowa-siatkowki"
+                ]
+               },
+               {
+                "id": "z-oczna-dolna",
+                "n": "ż. oczna dolna",
+                "la": "v. ophthalmica inferior",
+                "zesp": [
+                 "z-splot-skrzydlowy",
+                 "z-oczna-gorna",
+                 "z-srodkowa-siatkowki"
+                ],
+                "s": "473, 474",
+                "i": "Słabsza; z sieci żylnej w przedniej części dna i ściany bocznej oczodołu, biegnie w jego dolnej części. Gałąź górna przez szczelinę oczodołową górną do zatoki jamistej (samodzielnie albo z ż. oczną górną), dolna przez szczelinę oczodołową dolną do splotu skrzydłowego. Przyjmuje żż. mięśniowe i żyły gałki ocznej."
+               },
+               {
+                "id": "z-srodkowa-siatkowki",
+                "n": "ż. środkowa siatkówki",
+                "la": "v. centralis retinae",
+                "s": "474",
+                "i": "Wychodzi z n. wzrokowego zwykle nieco do przodu od t. środkowej siatkówki; przeważnie samodzielnie do zatoki jamistej. Liczne zespolenia z obiema żż. ocznymi.",
+                "zesp": [
+                 "z-oczna-gorna",
+                 "z-oczna-dolna"
+                ]
+               },
+               {
+                "id": "z-splot-otworu-owalnego",
+                "n": "splot żylny otworu owalnego",
+                "la": "plexus venosus foraminis ovalis",
+                "zesp": [
+                 "z-splot-skrzydlowy"
+                ],
+                "s": "464",
+                "i": "Łączy zatokę jamistą ze splotem skrzydłowym."
+               },
+               {
+                "id": "z-splot-t-szyjnej",
+                "n": "splot żylny t. szyjnej wewnętrznej",
+                "la": "plexus venosus caroticus internus",
+                "zesp": [
+                 "z-splot-skrzydlowy"
+                ],
+                "s": "464",
+                "i": "Oplata t. szyjną wewnętrzną w kanale tętnicy szyjnej; łączy zatokę jamistą ze splotem skrzydłowym. Przyjmuje też żyły jamy bębenkowej."
+               }
+              ],
+              "zesp": [
+               "z-zatoka-skalista-gorna",
+               "z-splot-podstawny"
+              ]
+             },
+             {
+              "id": "z-splot-podstawny",
+              "n": "splot podstawny",
+              "la": "plexus basilaris",
+              "zesp": [
+               "z-sploty-kregowe-wewnetrzne",
+               "z-zatoka-jamista",
+               "z-zatoka-potyliczna"
+              ],
+              "s": "473",
+              "i": "Nieparzysty, na stoku; łączy zatoki jamiste i skaliste dolne ze splotami kręgowymi wewnętrznymi przy otworze wielkim."
+             },
+             {
+              "id": "z-blednika",
+              "n": "żż. błędnika",
+              "la": "vv. labyrinthi",
+              "s": "473",
+              "i": "2–3; z ucha wewnętrznego przez przewód słuchowy wewnętrzny; przeważnie do zatoki skalistej dolnej."
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "z-splot-kanalu-podjezykowego",
+          "n": "splot żylny kanału n. podjęzykowego",
+          "la": "plexus venosus canalis hypoglossi",
+          "s": "464, 485",
+          "i": "W kanale n. podjęzykowego; łączy zatokę potyliczną i splot kręgowy wewnętrzny z opuszką górną.",
+          "zesp": [
+           "z-sploty-kregowe-wewnetrzne"
+          ]
+         },
+         {
+          "id": "z-kanalika-slimaka",
+          "n": "ż. kanalika ślimaka",
+          "la": "v. canaliculi cochleae",
+          "s": "485",
+          "i": "Ze ślimaka przez kanalik ślimaka do opuszki górnej."
+         },
+         {
+          "id": "z-twarzowa",
+          "n": "ż. twarzowa",
+          "la": "v. facialis",
+          "w": 1,
+          "s": "476–479",
+          "i": "Zaczyna się jako ż. kątowa w przyśrodkowym kącie oka; prostolinijniej niż tętnica i ku tyłowi od niej. Przy kącie żuchwy przyjmuje ż. zażuchwową; na wysokości kości gnykowej do ż. szyjnej wewnętrznej, często wspólnym pniem z ż. językową i tarczową górną.",
+          "c": [
+           {
+            "id": "z-katowa",
+            "n": "ż. kątowa",
+            "la": "v. angularis",
+            "u": "dalej",
+            "zesp": [
+             "z-nosowo-czolowa"
+            ],
+            "s": "476, 477",
+            "i": "Początkowy odcinek ż. twarzowej, z połączenia ż. nadbloczkowej i nadoczodołowej; zespala się z ż. nosowo-czołową (droga zakażeń z twarzy do zatoki jamistej).",
+            "c": [
+             {
+              "id": "z-nadbloczkowa",
+              "n": "ż. nadbloczkowa",
+              "la": "v. supratrochlearis",
+              "s": "477",
+              "i": "Z sieci przedniej części sklepienia czaszki; często pojedyncza."
+             },
+             {
+              "id": "z-nadoczodolowa",
+              "n": "ż. nadoczodołowa",
+              "la": "v. supraorbitalis",
+              "s": "477, 478",
+              "i": "Pod m. okrężnym oka nad brzegiem nadoczodołowym; zespala się z ż. skroniową powierzchowną.",
+              "zesp": [
+               "z-skroniowe-powierzchowne",
+               "z-czolowa-srodkoscia"
+              ]
+             }
+            ]
+           },
+           {
+            "id": "z-powiekowe",
+            "n": "żż. powiekowe",
+            "la": "vv. palpebrales",
+            "s": "478",
+            "i": "Górne i dolne; górna do ż. kątowej, dolna do ż. twarzowej."
+           },
+           {
+            "id": "z-nosowe-zewnetrzne",
+            "n": "żż. nosowe zewnętrzne",
+            "la": "vv. nasales externae",
+            "s": "478",
+            "i": "3–4 z bocznej powierzchni nosa."
+           },
+           {
+            "id": "z-wargowe",
+            "n": "żż. wargowe",
+            "la": "vv. labiales",
+            "s": "478",
+            "i": "Górna i dolna, ze splotu żylnego wargi."
+           },
+           {
+            "id": "z-gleboka-twarzy",
+            "n": "ż. głęboka twarzy",
+            "la": "v. faciei profunda",
+            "zesp": [
+             "z-splot-skrzydlowy",
+             "z-zazuchwowa"
+            ],
+            "s": "476, 478",
+            "i": "Silna, na m. policzkowym; łączy ż. twarzową z ż. zażuchwową i splotem skrzydłowym."
+           },
+           {
+            "id": "z-twarzowa--gg-przyusznicze",
+            "n": "gg. przyusznicze",
+            "la": "rr. parotidei",
+            "s": "478",
+            "i": "Do pnia ż. twarzowej poniżej kąta ust."
+           },
+           {
+            "id": "z-podbrodkowa",
+            "n": "ż. podbródkowa",
+            "la": "v. submentalis",
+            "s": "478",
+            "i": "Dopływy ze ślinianki podjęzykowej, często też podżuchwowej; na dolnym brzegu żuchwy uchodzi do ż. twarzowej. Przez m. żuchwowo-gnykowy zespala się z ż. towarzyszącą nerwowi podjęzykowemu.",
+            "zesp": [
+             "z-towarzyszaca-n-podjezykowemu"
+            ]
+           },
+           {
+            "id": "z-podniebienna-zewnetrzna",
+            "n": "ż. podniebienna zewnętrzna",
+            "la": "v. palatina externa",
+            "s": "478",
+            "i": "Zaczyna się w podniebieniu miękkim, kieruje się do migdałka podniebiennego; uchodzi do ż. twarzowej lub innej żyły tej okolicy."
+           },
+           {
+            "id": "z-zazuchwowa",
+            "n": "ż. zażuchwowa",
+            "la": "v. retromandibularis",
+            "w": 1,
+            "zesp": [
+             "z-szyjna-zewnetrzna",
+             "z-gleboka-twarzy"
+            ],
+            "s": "476, 478–479",
+            "i": "Z ż. skroniowej powierzchownej i środkowej przed małżowiną; w przyusznicy za gałęzią żuchwy, bocznie od t. szyjnej zewnętrznej; pod kątem żuchwy do ż. twarzowej. Oddaje korzeń przedni ż. szyjnej zewnętrznej.",
+            "c": [
+             {
+              "id": "z-skroniowe-powierzchowne",
+              "n": "żż. skroniowe powierzchowne",
+              "la": "vv. temporales superficiales",
+              "s": "478",
+              "i": "Z sieci sklepienia; na powięzi skroniowej przed małżowiną; jeden pień od tyłu towarzyszy t. skroniowej powierzchownej.",
+              "zesp": [
+               "z-wypustowa-ciemieniowa",
+               "z-nadoczodolowa"
+              ]
+             },
+             {
+              "id": "z-skroniowa-srodkowa",
+              "n": "ż. skroniowa środkowa",
+              "la": "v. temporalis media",
+              "s": "478",
+              "i": "Poprzecznie w m. skroniowym, nie towarzyszy tętnicy; przebija powięź nad nasadą łuku jarzmowego. Z przodu zespala się z powierzchownymi odgałęzieniami ż. twarzowej, w samym mięśniu z ż. skroniową głęboką. Zastawki.",
+              "zesp": [
+               "z-skroniowe-glebokie"
+              ]
+             },
+             {
+              "id": "z-poprzeczna-twarzy",
+              "n": "ż. poprzeczna twarzy",
+              "la": "v. transversa faciei",
+              "s": "478",
+              "i": "Odpowiada tętnicy; często podwójna."
+             },
+             {
+              "id": "z-stawowe-zuchwy",
+              "n": "żż. stawowe żuchwy",
+              "la": "vv. articulares mandibulae",
+              "s": "478",
+              "i": "Ze splotu żylnego oplatającego staw skroniowo-żuchwowy; splot przyjmuje też żż. bębenkowe (przez szczelinę skalisto-bębenkową) oraz żyły przewodu słuchowego zewnętrznego i bębenka; łączy się ze splotem skrzydłowym.",
+              "zesp": [
+               "z-splot-skrzydlowy"
+              ]
+             },
+             {
+              "id": "z-rylcowo-sutkowa",
+              "n": "ż. rylcowo-sutkowa",
+              "la": "v. stylomastoidea",
+              "s": "478",
+              "i": "Z otworu rylcowo-sutkowego; odpowiada tętnicy. Zespala się z żż. oponowymi środkowymi.",
+              "zesp": [
+               "z-oponowe-srodkowe"
+              ]
+             },
+             {
+              "id": "z-przeduszne",
+              "n": "żż. przeduszne",
+              "la": "vv. preauriculares",
+              "s": "478",
+              "i": "Z przedniej powierzchni małżowiny."
+             },
+             {
+              "id": "z-przyusznicze",
+              "n": "żż. przyusznicze",
+              "la": "vv. parotideae",
+              "s": "479",
+              "i": "Z miąższu przyusznicy."
+             },
+             {
+              "id": "z-szczekowe",
+              "n": "żż. szczękowe",
+              "la": "vv. maxillares",
+              "s": "479, 481",
+              "i": "Z t. szczękową na stronie przyśrodkowej wyrostka kłykciowego; odpływ splotu skrzydłowego.",
+              "c": [
+               {
+                "id": "z-splot-skrzydlowy",
+                "n": "splot skrzydłowy",
+                "la": "plexus pterygoideus",
+                "s": "481",
+                "i": "Od dołu skrzydłowo-podniebiennego do szyjki żuchwy, między m. skroniowym a skrzydłowym bocznym, częściowo między obu mm. skrzydłowymi; przylega do trąbki słuchowej. Ruchy żuchwy działają jak pompa. Odpływ: żż. szczękowe i ż. głęboka twarzy. Łączy się z ż. oczną dolną i (przez sploty żylne otworu owalnego i t. szyjnej wewnętrznej) z zatoką jamistą.",
+                "c": [
+                 {
+                  "id": "z-klinowo-podniebienna",
+                  "n": "ż. klinowo-podniebienna",
+                  "la": "v. sphenopalatina",
+                  "s": "481",
+                  "i": "Z tylnej i dolnej części jamy nosowej (ściana boczna ze splotami jamistymi małżowin, przegroda) przez otwór klinowo-podniebienny do splotu skrzydłowego; z części przedniej i górnej krew płynie żż. sitowymi do ż. ocznej górnej."
+                 },
+                 {
+                  "id": "z-oponowe-srodkowe",
+                  "n": "żż. oponowe środkowe",
+                  "la": "vv. meningeae mediae",
+                  "s": "465, 481",
+                  "i": "Podwójne, z t. oponową środkową; przez otwór kolcowy do splotu skrzydłowego.",
+                  "zesp": [
+                   "z-rylcowo-sutkowa"
+                  ]
+                 },
+                 {
+                  "id": "z-skroniowe-glebokie",
+                  "n": "żż. skroniowe głębokie",
+                  "la": "vv. temporales profundae",
+                  "zesp": [
+                   "z-skroniowa-srodkowa",
+                   "z-skroniowa-przednia-srodkoscia"
+                  ],
+                  "s": "481",
+                  "i": "Zespalają się z ż. skroniową środkową."
+                 },
+                 {
+                  "id": "z-zebodolowe-gorne",
+                  "n": "żż. zębodołowe górne",
+                  "la": "vv. alveolares superiores",
+                  "s": "481",
+                  "i": "Odpowiadają tętnicom."
+                 },
+                 {
+                  "id": "z-zwaczowe",
+                  "n": "żż. żwaczowe",
+                  "la": "vv. massetericae",
+                  "s": "481",
+                  "i": "Odpowiadają tętnicy."
+                 },
+                 {
+                  "id": "z-zebodolowa-dolna",
+                  "n": "ż. zębodołowa dolna",
+                  "la": "v. alveolaris inferior",
+                  "s": "481",
+                  "i": "Odpowiada tętnicy."
+                 }
+                ],
+                "zesp": [
+                 "z-oczna-dolna",
+                 "z-splot-otworu-owalnego",
+                 "z-splot-t-szyjnej",
+                 "z-gleboka-twarzy",
+                 "z-stawowe-zuchwy",
+                 "z-gardlowe"
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "zesp": [
+           "z-szyjna-przednia"
+          ]
+         },
+         {
+          "id": "z-gardlowe",
+          "n": "żż. gardłowe",
+          "la": "vv. pharyngeae",
+          "s": "485",
+          "i": "Ze splotu gardłowego na tylnej i bocznych ścianach gardła; na wysokości kości gnykowej do ż. szyjnej wewnętrznej. Bez zastawek. Splot przyjmuje też gałęzie z trąbki słuchowej i podniebienia miękkiego; łączy się ze splotem skrzydłowym i splotami kręgowymi.",
+          "c": [
+           {
+            "id": "z-kanalu-skrzydlowego",
+            "n": "ż. kanału skrzydłowego",
+            "la": "v. canalis pterygoidei",
+            "s": "485",
+            "i": "Do splotu gardłowego."
+           },
+           {
+            "id": "z-gardlowe--oponowe",
+            "n": "żż. oponowe",
+            "la": "vv. meningeae",
+            "s": "485",
+            "i": "Odpowiadają t. oponowej tylnej; do splotu gardłowego."
+           }
+          ],
+          "zesp": [
+           "z-splot-skrzydlowy",
+           "z-jezykowa"
+          ]
+         },
+         {
+          "id": "z-jezykowa",
+          "n": "ż. językowa",
+          "la": "v. lingualis",
+          "s": "485, 486",
+          "i": "Krótki pień krzyżuje od przodu t. szyjną zewnętrzną; przeważnie wspólnym pniem z ż. twarzową lub tarczową górną na wysokości rogu większego kości gnykowej. Zastawki. Zespala się z żż. gardłowymi i ż. krtaniową górną.",
+          "c": [
+           {
+            "id": "z-gleboka-jezyka",
+            "n": "ż. głęboka języka",
+            "la": "v. profunda linguae",
+            "s": "485",
+            "i": "Podwójnie towarzyszy t. językowej i t. głębokiej języka, na przyśrodkowej powierzchni m. gnykowo-językowego."
+           },
+           {
+            "id": "z-grzbietowe-jezyka",
+            "n": "żż. grzbietowe języka",
+            "la": "vv. dorsales linguae",
+            "s": "485",
+            "i": "Z sieci podśluzowej nasady języka. Łączą się z żyłami krtani."
+           },
+           {
+            "id": "z-towarzyszaca-n-podjezykowemu",
+            "n": "ż. towarzysząca nerwowi podjęzykowemu",
+            "la": "v. comitans n. hypoglossi",
+            "s": "485",
+            "i": "Najsilniejszy dopływ; bocznie od m. gnykowo-językowego wzdłuż dolnego brzegu n. podjęzykowego.",
+            "c": [
+             {
+              "id": "z-podjezykowa",
+              "n": "ż. podjęzykowa",
+              "la": "v. sublingualis",
+              "u": "dalej",
+              "s": "485",
+              "i": "Zaczyna się na wierzchołku języka; prześwieca obok wędzidełka."
+             }
+            ],
+            "zesp": [
+             "z-podbrodkowa"
+            ]
+           }
+          ],
+          "zesp": [
+           "z-gardlowe",
+           "z-krtaniowa-gorna"
+          ]
+         },
+         {
+          "id": "z-tarczowe-gorne",
+          "n": "żż. tarczowe górne",
+          "la": "vv. thyroideae superiores",
+          "s": "486",
+          "i": "Z górnego bieguna płata bocznego tarczycy prawie poprzecznie do ż. szyjnej wewnętrznej; dwie żyły towarzyszące t. tarczowej górnej. Uchodzą samodzielnie albo wspólnym pniem z ż. językową.",
+          "c": [
+           {
+            "id": "z-krtaniowa-gorna",
+            "n": "ż. krtaniowa górna",
+            "la": "v. laryngea superior",
+            "s": "486",
+            "i": "Z krtani przez błonę tarczowo-gnykową. Uchodzi przeważnie do górnej z obu żż. tarczowych górnych, czasem samodzielnie do ż. szyjnej wewnętrznej.",
+            "zesp": [
+             "z-jezykowa"
+            ]
+           },
+           {
+            "id": "z-mostkowo-obojczykowo-sutkowe",
+            "n": "żż. mostkowo-obojczykowo-sutkowe",
+            "s": "486",
+            "i": "Towarzyszą gałęzi tętniczej tejże nazwy. Uchodzą do górnej z obu żż. tarczowych górnych."
+           }
+          ],
+          "zesp": [
+           "z-splot-tarczowy"
+          ]
+         },
+         {
+          "id": "z-tarczowa-srodkowa",
+          "n": "ż. tarczowa środkowa",
+          "la": "v. thyroidea media",
+          "s": "486",
+          "i": "Dolna z żż. tarczowych górnych; samodzielnie nieco niżej do ż. szyjnej wewnętrznej."
+         }
+        ],
+        "zesp": [
+         "z-szyjna-przednia"
+        ]
+       },
+       {
+        "id": "z-podobojczykowa",
+        "n": "ż. podobojczykowa",
+        "la": "v. subclavia",
+        "u": "bok",
+        "r": "kg",
+        "w": 2,
+        "s": "491–493",
+        "i": "Przedłużenie ż. pachowej od zewnętrznego brzegu I żebra do kąta żylnego. Przed m. pochyłym przednim (tętnica za nim), bardziej do przodu, przyśrodkowo i nieco niżej od tętnicy; łuk płaski, nie przekracza górnego brzegu obojczyka. Stale zieje; zastawka w ujściu.",
+        "c": [
+         {
+          "id": "z-szyjna-zewnetrzna",
+          "n": "ż. szyjna zewnętrzna",
+          "la": "v. jugularis externa",
+          "r": "glowa",
+          "w": 1,
+          "s": "479–480",
+          "i": "Korzeń przedni od ż. zażuchwowej, tylny z ż. potylicznej i usznej tylnej. Linia kąt żuchwy – połowa obojczyka; pod m. szerokim szyi krzyżuje od przodu m. mostkowo-obojczykowo-sutkowy; nad obojczykiem przebija powięź i bocznie lub do przodu od m. pochyłego przedniego uchodzi do ż. podobojczykowej, często do ż. szyjnej wewnętrznej lub ramienno-głowowej. 2 pary zastawek.",
+          "c": [
+           {
+            "id": "z-uszna-tylna",
+            "n": "ż. uszna tylna",
+            "la": "v. auricularis posterior",
+            "s": "480",
+            "i": "Ze splotu sklepienia; za małżowiną z tętnicą; z ż. potyliczną tworzy korzeń tylny ż. szyjnej zewnętrznej.",
+            "zesp": [
+             "z-wypustowa-sutkowa"
+            ]
+           },
+           {
+            "id": "z-potyliczna",
+            "n": "ż. potyliczna",
+            "la": "v. occipitalis",
+            "zesp": [
+             "z-kregowa",
+             "z-sploty-kregowe-zewnetrzne",
+             "z-wypustowa-potyliczna",
+             "z-wypustowa-sutkowa"
+            ],
+            "s": "480, 484",
+            "i": "Ze splotu sklepienia na łusce potylicznej; podwójnie z t. potyliczną; częściowo do ż. szyjnej zewnętrznej, częściowo do wewnętrznej. Zespala się z ż. kręgową i splotem kręgowym zewnętrznym tylnym."
+           },
+           {
+            "id": "z-nadlopatkowa",
+            "n": "ż. nadłopatkowa",
+            "la": "v. suprascapularis",
+            "s": "480",
+            "i": "Przeważnie podwójna z tętnicą; przy wcięciu łopatki jeden pień; do końca ż. szyjnej zewnętrznej, ż. podobojczykowej lub ramienno-głowowej."
+           },
+           {
+            "id": "z-poprzeczne-szyi",
+            "n": "żż. poprzeczne szyi",
+            "la": "vv. transversae colli",
+            "s": "480",
+            "i": "Towarzyszą tętnicy; czasem wspólnym pniem z ż. nadłopatkową."
+           },
+           {
+            "id": "z-szyjna-przednia",
+            "n": "ż. szyjna przednia",
+            "la": "v. jugularis anterior",
+            "s": "480",
+            "i": "Z żył skórnych okolicy podbródkowej; wzdłuż przedniego brzegu m. mostkowo-obojczykowo-sutkowego; odcinek końcowy skręca bocznie pod ten mięsień; do ż. szyjnej zewnętrznej lub podobojczykowej.",
+            "c": [
+             {
+              "id": "z-luk-zylny-szyi",
+              "n": "łuk żylny szyi",
+              "la": "arcus venosus juguli",
+              "typ": "luk",
+              "s": "480",
+              "i": "Silne poprzeczne zespolenie obu żż. szyjnych przednich 1–3 cm nad mostkiem, w przestrzeni nadmostkowej. Brzegiem górnym (wklęsłym) przyjmuje gałązki tarczowe."
+             }
+            ],
+            "zesp": [
+             "z-szyjna-wewnetrzna",
+             "z-twarzowa"
+            ]
+           }
+          ],
+          "zesp": [
+           "z-zazuchwowa"
+          ]
+         },
+         {
+          "id": "z-pachowa",
+          "n": "ż. pachowa",
+          "la": "v. axillaris",
+          "u": "dalej",
+          "w": 1,
+          "s": "323, 331, 491",
+          "i": "Od dolnego brzegu ścięgna m. piersiowego większego do I żebra; zwykle pojedyncza, średnica ok. 1 cm (większa niż tętnicy); przyśrodkowo i do przodu od tętnicy. Stale zieje.",
+          "c": [
+           {
+            "id": "z-odpromieniowa",
+            "n": "ż. odpromieniowa",
+            "la": "v. cephalica",
+            "w": 1,
+            "s": "496–497",
+            "i": "Z łuku żylnego grzbietowego śródręcza i ż. odpromieniowej kciuka; przez tabakierkę anatomiczną na przednią stronę przedramienia. Na ramieniu w bruździe bocznej m. dwugłowego, wyżej w bruździe naramienno-piersiowej; przez powięź obojczykowo-piersiową do ż. pachowej 2,5–3 cm poniżej obojczyka.",
+            "c": [
+             {
+              "id": "z-odpromieniowa-dodatkowa",
+              "n": "ż. odpromieniowa dodatkowa",
+              "la": "v. cephalica accessoria",
+              "s": "496, 499",
+              "i": "Po stronie promieniowej ż. odpromieniowej przedramienia, dość często, nieraz tej samej grubości; w okolicy łokcia do ż. odpromieniowej. W typie Y występuje prawie stale."
+             },
+             {
+              "id": "z-piersiowo-barkowa",
+              "n": "ż. piersiowo-barkowa",
+              "la": "v. thoracoacromialis",
+              "s": "491, 497",
+              "i": "Wpada do łuku ż. odpromieniowej przy jej ujściu."
+             },
+             {
+              "id": "z-posrodkowa-odpromieniowa",
+              "n": "ż. pośrodkowa odpromieniowa",
+              "la": "v. mediana cephalica",
+              "zesp": [
+               "z-posrodkowa-przedramienia"
+              ],
+              "s": "498–500",
+              "i": "Boczne, słabsze ramię ż. pośrodkowej przedramienia (typ M) albo ż. odpromieniowej przedramienia (typ Y); łączy się z ż. odpromieniową ramienia. W typie N nie występuje."
+             },
+             {
+              "id": "z-odpromieniowa-kciuka",
+              "n": "ż. odpromieniowa kciuka",
+              "la": "v. cephalica pollicis",
+              "u": "dalej",
+              "s": "495",
+              "i": "Wzdłuż brzegu promieniowego kciuka; z łukiem żylnym grzbietowym śródręcza daje początek ż. odpromieniowej."
+             },
+             {
+              "id": "z-luk-grzbietowy-srodrecza",
+              "n": "łuk żylny grzbietowy śródręcza",
+              "la": "arcus venosus metacarpi dorsalis",
+              "typ": "luk",
+              "zesp": [
+               "z-odlokciowa-palca-malego"
+              ],
+              "s": "494, 495",
+              "i": "Wypukły ku palcom, na poziomie górnej połowy kości śródręcza; łączy żyły brzeżne ręki. Należy do sieci żylnej grzbietowej ręki.",
+              "c": [
+               {
+                "id": "z-grzbietowe-srodrecza",
+                "n": "żż. grzbietowe śródręcza",
+                "la": "vv. metacarpeae dorsales",
+                "s": "494",
+                "i": "Zwykle 4, z połączenia łuków grzbietowych palców; przyjmują żż. międzygłowowe.",
+                "c": [
+                 {
+                  "id": "z-miedzyglowowe-reki",
+                  "n": "żż. międzygłowowe",
+                  "la": "vv. intercapitales",
+                  "s": "494",
+                  "i": "Z sieci dłoniowej palców na grzbiet: do łuków grzbietowych palców albo żż. grzbietowych śródręcza. Sieć dłoniowa tworzy łuki żylne dłoniowe palców; odpływ także przez żż. międzypalcowe."
+                 }
+                ]
+               },
+               {
+                "id": "z-siec-grzbietowa-reki",
+                "n": "sieć żylna grzbietowa ręki",
+                "la": "rete venosum dorsale manus",
+                "s": "494",
+                "i": "Siatka żył skórnych na grzbiecie ręki, do której należy łuk żylny grzbietowy; stąd zaczynają się ż. odpromieniowa i ż. odłokciowa."
+               }
+              ]
+             }
+            ],
+            "zesp": [
+             "z-szyjna-zewnetrzna"
+            ]
+           },
+           {
+            "id": "z-piersiowa-boczna",
+            "n": "ż. piersiowa boczna",
+            "la": "v. thoracica lateralis",
+            "s": "491",
+            "i": "Przyjmuje krew ze splotu żylnego otoczki brodawki sutkowej, a przez żż. piersiowo-nabrzuszne ze skóry brzucha.",
+            "c": [
+             {
+              "id": "z-splot-otoczki",
+              "n": "splot żylny otoczki brodawki sutkowej",
+              "la": "plexus venosus areolaris",
+              "s": "491, 504",
+              "i": "Wieniec żylny dokoła brodawki sutkowej.",
+              "zesp": [
+               "z-piersiowe-wewnetrzne"
+              ]
+             },
+             {
+              "id": "z-piersiowo-nabrzuszne",
+              "n": "żż. piersiowo-nabrzuszne",
+              "la": "vv. thoracoepigastricae",
+              "zesp": [
+               "z-nabrzuszna-powierzchowna"
+              ],
+              "s": "504, 544",
+              "i": "Powierzchownie wzdłuż przednio-bocznej ściany tułowia od pachy do rozworu odpiszczelowego; zespolenie żył głównych.",
+              "c": [
+               {
+                "id": "z-zebrowo-pachowe",
+                "n": "żż. żebrowo-pachowe",
+                "la": "vv. costoaxillares",
+                "zesp": [
+                 "z-miedzyzebrowe-tylne"
+                ],
+                "s": "491, 504, 507",
+                "i": "W górnych 6–7 przestrzeniach; łączą żż. międzyżebrowe tylne z dopływami ż. pachowej."
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": "z-ramienne",
+            "n": "żż. ramienne",
+            "la": "vv. comitantes a. brachialis",
+            "u": "dalej",
+            "w": 1,
+            "s": "490–491",
+            "i": "Żyły towarzyszące t. ramiennej, po jej stronie bocznej i przyśrodkowej; łączą się w ż. pachową na dolnym brzegu m. piersiowego większego albo już w połowie ramienia (ż. ramienna wspólna).",
+            "c": [
+             {
+              "id": "z-odlokciowa",
+              "n": "ż. odłokciowa",
+              "la": "v. basilica",
+              "w": 1,
+              "s": "497–498",
+              "i": "Grubsza (5–6 mm); z łuku grzbietowego śródręcza i ż. odłokciowej palca małego. Na przedramieniu wzdłuż zginacza łokciowego nadgarstka, na ramieniu w bruździe przyśrodkowej m. dwugłowego; w połowie ramienia przebija powięź i uchodzi do jednej z żż. ramiennych.",
+              "c": [
+               {
+                "id": "z-posrodkowa-lokcia",
+                "n": "ż. pośrodkowa łokcia",
+                "la": "v. mediana cubiti",
+                "zesp": [
+                 "z-odpromieniowa"
+                ],
+                "s": "496, 500",
+                "i": "Najobszerniejsza żyła zgięcia łokciowego; skośnie łączy ż. odpromieniową z odłokciową; przed t. ramienną, oddzielona rozcięgnem m. dwugłowego. Wybierana do pobierania krwi. Pod tą nazwą w typie N (8%); w typach M (60%) i Y (30%) jej miejsce zajmuje ż. pośrodkowa odłokciowa.",
+                "c": [
+                 {
+                  "id": "z-posrodkowa-przedramienia",
+                  "n": "ż. pośrodkowa przedramienia",
+                  "la": "v. mediana antebrachii",
+                  "s": "496, 498, 499",
+                  "i": "Z sieci dłoni; pośrodku przedniej powierzchni przedramienia wzdłuż m. dłoniowego długiego; w łokciu dzieli się na ż. pośrodkową odłokciową i odpromieniową."
+                 },
+                 {
+                  "id": "z-posrodkowa-gleboka-lokcia",
+                  "n": "ż. pośrodkowa głęboka łokcia",
+                  "la": "v. mediana cubiti profunda",
+                  "zesp": [
+                   "z-ramienne"
+                  ],
+                  "s": "499",
+                  "i": "Przez otwór w powięzi łączy żyły pośrodkowe z żyłami głębokimi; bez zastawek."
+                 }
+                ]
+               },
+               {
+                "id": "z-posrodkowa-odlokciowa",
+                "n": "ż. pośrodkowa odłokciowa",
+                "la": "v. mediana basilica",
+                "zesp": [
+                 "z-posrodkowa-przedramienia"
+                ],
+                "s": "498–500",
+                "i": "Przyśrodkowe, silniejsze ramię ż. pośrodkowej przedramienia (typ M) albo ż. odpromieniowej przedramienia (typ Y); uchodzi do ż. odłokciowej. Przeważnie to ona przez otwór w powięzi łączy się z żyłami głębokimi (ż. pośrodkowa głęboka łokcia)."
+               },
+               {
+                "id": "z-odlokciowa-tylna-przedramienia",
+                "n": "ż. odłokciowa tylna przedramienia",
+                "la": "v. basilica antebrachii posterior",
+                "s": "498",
+                "i": "Dodatkowa żyła na tylnej stronie przedramienia, wzdłuż brzegu łokciowego; w okolicy zgięcia łokciowego uchodzi do ż. odłokciowej."
+               },
+               {
+                "id": "z-odlokciowa-palca-malego",
+                "n": "ż. odłokciowa palca małego",
+                "la": "v. salvatella",
+                "u": "dalej",
+                "s": "495",
+                "i": "Z łuku grzbietowego palca V wzdłuż brzegu łokciowego ręki; z łukiem grzbietowym śródręcza daje początek ż. odłokciowej."
+               }
+              ]
+             },
+             {
+              "id": "z-gleboka-ramienia",
+              "n": "ż. głęboka ramienia",
+              "la": "v. profunda brachii",
+              "s": "491",
+              "i": "Dopływ żż. ramiennych."
+             },
+             {
+              "id": "z-poboczne-lokciowe",
+              "n": "żż. poboczne łokciowe",
+              "la": "vv. collaterales ulnares",
+              "s": "491",
+              "i": "Dopływ żż. ramiennych."
+             },
+             {
+              "id": "z-promieniowe",
+              "n": "żż. promieniowe",
+              "la": "vv. comitantes a. radialis",
+              "s": "490",
+              "i": "Podwójne, z poprzecznymi zespoleniami; położenie jak tętnicy; w zgięciu łokciowym z żż. łokciowymi tworzą żż. ramienne.",
+              "c": [
+               {
+                "id": "z-luk-dloniowy-gleboki",
+                "n": "łuk żylny dłoniowy głęboki",
+                "la": "arcus venosus palmaris profundus",
+                "typ": "luk",
+                "u": "dalej",
+                "s": "490",
+                "i": "Podwójny, towarzyszy łukowi tętniczemu; łączy żż. promieniowe z łokciowymi.",
+                "c": [
+                 {
+                  "id": "z-dloniowe-srodrecza",
+                  "n": "żż. dłoniowe śródręcza",
+                  "la": "vv. metacarpeae palmares",
+                  "s": "490",
+                  "i": "Z zespoleń międzypalcowych u nasady palców."
+                 },
+                 {
+                  "id": "z-przeszywajace-reki",
+                  "n": "żż. przeszywające",
+                  "la": "vv. perforantes",
+                  "s": "490, 500",
+                  "i": "Łączą żyły głębokie dłoni z głębokimi i powierzchownymi żyłami grzbietu ręki.",
+                  "zesp": [
+                   "z-grzbietowe-srodrecza",
+                   "z-luk-grzbietowy-srodrecza"
+                  ]
+                 }
+                ],
+                "zesp": [
+                 "z-lokciowe"
+                ]
+               }
+              ]
+             },
+             {
+              "id": "z-lokciowe",
+              "n": "żż. łokciowe",
+              "la": "vv. comitantes a. ulnaris",
+              "s": "490",
+              "i": "Podwójne, z t. łokciową, z poprzecznymi zespoleniami; w zgięciu łokciowym z żż. promieniowymi tworzą żż. ramienne. Do tego spływu (a nie do samych żż. łokciowych) uchodzą żż. międzykostne i wsteczne.",
+              "c": [
+               {
+                "id": "z-luk-dloniowy-powierzchowny",
+                "n": "łuk żylny dłoniowy powierzchowny",
+                "la": "arcus venosus palmaris superficialis",
+                "typ": "luk",
+                "u": "dalej",
+                "s": "490",
+                "i": "Podwójny, z łukiem tętniczym; łączy żż. łokciowe z promieniowymi.",
+                "c": [
+                 {
+                  "id": "z-dloniowe-palcow",
+                  "n": "żż. dłoniowe palców",
+                  "la": "vv. digitales palmares",
+                  "s": "490",
+                  "i": "Z bliższych członków palców."
+                 }
+                ],
+                "zesp": [
+                 "z-promieniowe"
+                ]
+               },
+               {
+                "id": "z-miedzykostne",
+                "n": "żż. międzykostne",
+                "s": "490",
+                "i": "Uchodzą do spływu żż. łokciowych i promieniowych w zgięciu łokciowym."
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "z-rg--szyjne",
+        "n": "dopływy szyjne",
+        "typ": "grupa",
+        "d": "4",
+        "r": "glowa",
+        "s": "481, 503",
+        "i": "Dopływy szyjne ż. ramienno-głowowej.",
+        "c": [
+         {
+          "id": "z-kregowa",
+          "n": "ż. kręgowa",
+          "la": "v. vertebralis",
+          "s": "481–482",
+          "i": "Ze splotu żylnego podpotylicznego; podwójnie z t. kręgową, poniżej C6 jeden pień; samotnie przez otwór wyrostka poprzecznego C7; często z ż. szyjną głęboką do ż. ramienno-głowowej lub podobojczykowej; ujście bywa samodzielne. Zastawki tylko w ujściu.",
+          "c": [
+           {
+            "id": "z-splot-podpotyliczny",
+            "n": "splot żylny podpotyliczny",
+            "la": "plexus venosus suboccipitalis",
+            "u": "dalej",
+            "s": "481, 482",
+            "i": "W trójkącie podpotylicznym; początek ż. kręgowej i szyjnej głębokiej."
+           },
+           {
+            "id": "z-kregowa--gg-rdzeniowe",
+            "n": "gg. rdzeniowe",
+            "la": "rr. spinales",
+            "s": "482",
+            "i": "Przez otwory międzykręgowe ze splotów żylnych wewnętrznych."
+           },
+           {
+            "id": "z-kregowa--gg-miesniowe",
+            "n": "gg. mięśniowe",
+            "la": "rr. musculares",
+            "s": "482",
+            "i": "Z mięśni karku; zespalają się ze splotem kręgowym zewnętrznym tylnym."
+           },
+           {
+            "id": "z-kregowa-przednia",
+            "n": "ż. kręgowa przednia",
+            "la": "v. vertebralis anterior",
+            "s": "482",
+            "i": "Ze splotu wokół wyrostków poprzecznych górnych kręgów szyjnych; z t. szyjną wstępującą do dolnej części ż. kręgowej."
+           }
+          ],
+          "zesp": [
+           "z-szyjna-gleboka",
+           "z-wypustowa-klykciowa",
+           "z-potyliczna",
+           "z-sploty-kregowe-wewnetrzne",
+           "z-sploty-kregowe-zewnetrzne"
+          ]
+         },
+         {
+          "id": "z-szyjna-gleboka",
+          "n": "ż. szyjna głęboka",
+          "la": "v. cervicalis profunda",
+          "s": "482",
+          "i": "Ze splotu podpotylicznego; między mm. półkolcowymi z tętnicą; pod wyrostkiem poprzecznym C7 łączy się z ż. kręgową. Para zastawek w ujściu. Grubsza od ż. kręgowej; uchodzi z nią wspólnym pniem do ż. ramienno-głowowej, rzadziej do podobojczykowej, często samodzielnie.",
+          "zesp": [
+           "z-kregowa",
+           "z-sploty-kregowe-zewnetrzne"
+          ]
+         },
+         {
+          "id": "z-tarczowa-dolna",
+          "n": "ż. tarczowa dolna",
+          "la": "v. thyroidea inferior",
+          "s": "486, 487",
+          "i": "Pojedyncza, nie towarzyszy tętnicy; ze splotu tarczowego nieparzystego; lewa do ż. ramienno-głowowej lewej, prawa do kąta połączenia żż. ramienno-głowowych. Może też uchodzić do ż. szyjnej wewnętrznej.",
+          "c": [
+           {
+            "id": "z-splot-tarczowy",
+            "n": "splot tarczowy nieparzysty",
+            "la": "plexus thyroideus impar",
+            "u": "dalej",
+            "s": "486, 487",
+            "i": "Na tarczycy i przedniej powierzchni tchawicy; przyjmuje żż. tchawicze i przełykowe. Łączy się z żż. tarczowymi górnymi.",
+            "zesp": [
+             "z-tarczowe-gorne"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "z-tarczowe-najnizsze",
+          "n": "żż. tarczowe najniższe",
+          "la": "vv. thyroideae imae",
+          "s": "487",
+          "i": "2–3, ze splotu tarczowego nieparzystego do ż. ramienno-głowowej lewej."
+         }
+        ]
+       },
+       {
+        "id": "z-rg--piersiowe",
+        "n": "dopływy z klatki piersiowej",
+        "typ": "grupa",
+        "d": "3 + drobne",
+        "r": "klatka",
+        "s": "503",
+        "i": "Dopływy ż. ramienno-głowowej z klatki piersiowej.",
+        "c": [
+         {
+          "id": "z-piersiowe-wewnetrzne",
+          "n": "żż. piersiowe wewnętrzne",
+          "la": "vv. thoracicae internae",
+          "s": "503–504",
+          "i": "Z połączenia żż. mięśniowo-przeponowych i nabrzusznych górnych; w obrębie m. poprzecznego klatki podwójne, wyżej jeden pień przyśrodkowo od tętnicy. Łączą krążenie żylne brzucha z klatką piersiową.",
+          "c": [
+           {
+            "id": "z-nabrzuszne-gorne",
+            "n": "żż. nabrzuszne górne",
+            "la": "vv. epigastricae superiores",
+            "zesp": [
+             "z-nabrzuszna-dolna",
+             "z-przypepkowe"
+            ],
+            "s": "503, 504, 532, 544",
+            "i": "W pochewce m. prostego brzucha; łączą się z ż. nabrzuszną dolną."
+           },
+           {
+            "id": "z-miesniowo-przeponowe",
+            "n": "żż. mięśniowo-przeponowe",
+            "la": "vv. musculophrenicae",
+            "s": "503, 504",
+            "i": "Przyjmują część żż. międzyżebrowych przednich."
+           },
+           {
+            "id": "z-miedzyzebrowe-przednie",
+            "n": "żż. międzyżebrowe przednie",
+            "la": "vv. intercostales anteriores",
+            "zesp": [
+             "z-miedzyzebrowe-tylne",
+             "z-miedzyzebrowe-tylne-lewe"
+            ],
+            "s": "504",
+            "i": "9 (10), z tętnicami; zastawki ujściowe."
+           },
+           {
+            "id": "z-piersiowe-wewn--gg-przeszywajace",
+            "n": "gg. przeszywające",
+            "la": "rami perforantes",
+            "s": "504",
+            "i": "Z sieci żylnych na powierzchni mostka i skóry."
+           },
+           {
+            "id": "z-piersiowe-wewn--gg-mostkowe",
+            "n": "gg. mostkowe",
+            "la": "rami sternales",
+            "s": "504",
+            "i": "Z sieci żylnych obu powierzchni mostka."
+           }
+          ],
+          "zesp": [
+           "z-splot-otoczki"
+          ]
+         },
+         {
+          "id": "z-osierdziowo-przeponowe",
+          "n": "żż. osierdziowo-przeponowe",
+          "la": "vv. pericardiacophrenicae",
+          "zesp": [
+           "z-przeponowe-dolne"
+          ],
+          "s": "503, 544",
+          "i": "Podwójnie z tętnicą; z górnej powierzchni przepony i osierdzia; zastawki."
+         },
+         {
+          "id": "z-miedzyzebrowa-gorna-lewa",
+          "n": "ż. międzyżebrowa górna lewa",
+          "la": "v. intercostalis superior sinistra",
+          "zesp": [
+           "z-nieparzysta-krotka-dodatkowa"
+          ],
+          "s": "504, 508",
+          "i": "Z 3 (4) górnych przestrzeni; krzyżuje od przodu łuk aorty, początek t. podobojczykowej i szyjnej wspólnej lewej; do ż. ramienno-głowowej lewej."
+         },
+         {
+          "id": "z-grasicze",
+          "n": "żż. grasicze",
+          "la": "vv. thymicae",
+          "s": "503",
+          "i": "Drobne gałęzie z narządów śródpiersia."
+         },
+         {
+          "id": "z-rg--osierdziowe",
+          "n": "żż. osierdziowe",
+          "la": "vv. pericardiacae",
+          "s": "503",
+          "i": "Drobne gałęzie z narządów śródpiersia."
+         },
+         {
+          "id": "z-rg--srodpiersiowe",
+          "n": "żż. śródpiersiowe",
+          "la": "vv. mediastinales",
+          "s": "503",
+          "i": "Drobne gałęzie z narządów śródpiersia."
+         },
+         {
+          "id": "z-rg--oskrzelowe",
+          "n": "żż. oskrzelowe",
+          "la": "vv. bronchiales",
+          "s": "503",
+          "i": "Drobne gałęzie z narządów śródpiersia."
+         },
+         {
+          "id": "z-tchawicze",
+          "n": "żż. tchawicze",
+          "la": "vv. tracheales",
+          "s": "503",
+          "i": "Drobne gałęzie z narządów śródpiersia."
+         },
+         {
+          "id": "z-rg--przelykowe",
+          "n": "żż. przełykowe",
+          "la": "vv. oesophageae",
+          "s": "503",
+          "i": "Drobne gałęzie z narządów śródpiersia."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "z-nieparzysta",
+      "n": "ż. nieparzysta",
+      "la": "v. azygos",
+      "w": 1,
+      "s": "222, 506–509, 513",
+      "i": "Po prawej stronie trzonów kręgów piersiowych, bez tętnicy towarzyszącej. Korzeń zewnętrzny – ż. lędźwiowa wstępująca prawa; przez odnogę prawą przepony. Na wysokości Th4–Th5 łukiem nad korzeniem płuca prawego do tylnego obwodu ż. głównej górnej tuż powyżej osierdzia. Długość 20–25 cm. Dopływa do niej także ż. przeponowa górna, która towarzyszy t. przeponowej górnej (bez własnego rysunku).",
+      "c": [
+       {
+        "id": "z-ledzwiowa-wstepujaca-prawa",
+        "n": "ż. lędźwiowa wstępująca prawa",
+        "la": "v. lumbalis ascendens dextra",
+        "u": "dalej",
+        "zesp": [
+         "z-ledzwiowe",
+         "z-biodrowo-ledzwiowa"
+        ],
+        "s": "506, 529, 544",
+        "i": "Podłużne zespolenie żż. lędźwiowych przed wyrostkami żebrowymi, za m. lędźwiowo-udowym; u dołu z ż. biodrowo-lędźwiową lub biodrową wspólną. Łańcuch zespoleniowy ż. głównej dolnej z górną."
+       },
+       {
+        "id": "z-miedzyzebrowe-tylne",
+        "n": "żż. międzyżebrowe tylne prawe",
+        "la": "vv. intercostales posteriores",
+        "s": "507",
+        "i": "Zwykle 8 (IV–XI); w bruździe żebra najwyżej żyła, niżej tętnica, najniżej nerw. Zastawki ujściowe.",
+        "c": [
+         {
+          "id": "z-miedzyzebrowe-tylne--gg-grzbietowe",
+          "n": "gg. grzbietowe",
+          "la": "rami dorsales",
+          "s": "507",
+          "i": "Silne; z mięśni i skóry grzbietu, przy trzonach kręgów.",
+          "c": [
+           {
+            "id": "z-gg-rdzeniowe",
+            "n": "gg. rdzeniowe",
+            "la": "rami spinales",
+            "u": "dalej",
+            "s": "507, 512",
+            "i": "Segmentalne; przedłużenie żż. międzykręgowych.",
+            "c": [
+             {
+              "id": "z-miedzykregowe",
+              "n": "żż. międzykręgowe",
+              "la": "vv. intervertebrales",
+              "u": "dalej",
+              "s": "512",
+              "i": "W otworach międzykręgowych, przeważnie jako sploty po przedniej stronie nerwów rdzeniowych. Przyjmują żż. rdzeniowe i sploty wewnętrzne; z zastawkami. Jako gałęzie rdzeniowe uchodzą na szyi do żż. kręgowych, na tułowiu do żż. międzyżebrowych tylnych, lędźwiowych lub krzyżowych bocznych.",
+              "c": [
+               {
+                "id": "z-sploty-kregowe-wewnetrzne",
+                "n": "sploty żylne kręgowe wewnętrzne",
+                "la": "plexus venosi vertebrales interni",
+                "zesp": [
+                 "z-splot-podstawny",
+                 "z-zatoka-potyliczna",
+                 "z-splot-kanalu-podjezykowego",
+                 "z-kregowa",
+                 "z-sploty-kregowe-zewnetrzne"
+                ],
+                "s": "509, 510, 511",
+                "i": "W kanale kręgowym między oponą twardą a okostną; od otworu wielkiego prawie do wierzchołka kości krzyżowej. Przedni (obfitszy) na tylnej powierzchni trzonów, tylny na przedniej powierzchni łuków i więzadeł żółtych; każdy tworzy dwa podłużne pasma połączone poprzecznie w pierścienie żylne. Bez zastawek; odpowiadają położeniem zatokom opony twardej.",
+                "c": [
+                 {
+                  "id": "z-trzonow-kregow",
+                  "n": "żż. trzonów kręgów",
+                  "la": "vv. basivertebrales",
+                  "s": "511, 512",
+                  "i": "W kanałach istoty gąbczastej trzonów (jak żż. śródkościa); promienisto z obwodu trzonu do środka jego tylnej powierzchni, do poprzecznych połączeń splotu wewnętrznego przedniego. Do przodu zespalają się ze splotem zewnętrznym przednim.",
+                  "zesp": [
+                   "z-sploty-kregowe-zewnetrzne"
+                  ]
+                 },
+                 {
+                  "id": "z-rdzeniowe",
+                  "n": "żż. rdzeniowe",
+                  "la": "vv. spinales",
+                  "s": "512",
+                  "i": "Wewnętrzne i zewnętrzne (przednia nieparzysta, tylne parzyste); do żż. międzykręgowych."
+                 }
+                ]
+               },
+               {
+                "id": "z-sploty-kregowe-zewnetrzne",
+                "n": "sploty żylne kręgowe zewnętrzne",
+                "la": "plexus venosi vertebrales externi",
+                "s": "509, 510",
+                "i": "Na powierzchni zewnętrznej kręgosłupa. Przedni (słabszy) obejmuje przednią powierzchnię trzonów, silniejszy tylko na szyi; tylny (silniejszy) leży na łukach, wyrostkach i więzadłach kręgów oraz między krótkimi mięśniami grzbietu. Łączą się ze splotami wewnętrznymi przez żż. trzonów i otwory w więzadłach żółtych. Bez zastawek.",
+                "zesp": [
+                 "z-sploty-kregowe-wewnetrzne",
+                 "z-kregowa",
+                 "z-szyjna-gleboka",
+                 "z-potyliczna",
+                 "z-wypustowa-klykciowa",
+                 "z-miedzykregowe",
+                 "z-trzonow-kregow"
+                ]
+               }
+              ],
+              "zesp": [
+               "z-sploty-kregowe-zewnetrzne"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        "zesp": [
+         "z-miedzyzebrowe-przednie",
+         "z-zebrowo-pachowe"
+        ]
+       },
+       {
+        "id": "z-podzebrowa",
+        "n": "ż. podżebrowa",
+        "la": "v. subcostalis",
+        "s": "507",
+        "i": "Pod XII żebrem, jak żż. międzyżebrowe tylne."
+       },
+       {
+        "id": "z-miedzyzebrowa-gorna-prawa",
+        "n": "ż. międzyżebrowa górna prawa",
+        "la": "v. intercostalis superior dextra",
+        "s": "504, 507",
+        "i": "Pieniek z 3 (4) górnych przestrzeni; do ż. nieparzystej lub ramienno-głowowej prawej."
+       },
+       {
+        "id": "z-nieparzysta-krotka",
+        "n": "ż. nieparzysta krótka",
+        "la": "v. hemiazygos",
+        "w": 1,
+        "s": "507–508",
+        "i": "Po lewej stronie trzonów, równolegle do ż. nieparzystej, oddzielona aortą. Korzeń: ż. lędźwiowa wstępująca lewa, często gałąź ż. nerkowej lewej. Na wysokości Th7–Th10 skręca w prawo za aortą, przełykiem i przewodem piersiowym do ż. nieparzystej.",
+        "c": [
+         {
+          "id": "z-ledzwiowa-wstepujaca-lewa",
+          "n": "ż. lędźwiowa wstępująca lewa",
+          "la": "v. lumbalis ascendens sinistra",
+          "u": "dalej",
+          "zesp": [
+           "z-biodrowo-ledzwiowa",
+           "z-ledzwiowe"
+          ],
+          "s": "507, 529, 544",
+          "i": "Jak prawa; przez przeponę przedłuża się w ż. nieparzystą krótką."
+         },
+         {
+          "id": "z-miedzyzebrowe-tylne-lewe",
+          "n": "żż. międzyżebrowe tylne lewe",
+          "la": "vv. intercostales posteriores sinistrae",
+          "s": "508",
+          "i": "Kilka dolnych; górne do ż. nieparzystej krótkiej dodatkowej.",
+          "zesp": [
+           "z-miedzyzebrowe-przednie"
+          ]
+         },
+         {
+          "id": "z-podzebrowa-lewa",
+          "n": "ż. podżebrowa lewa",
+          "la": "v. subcostalis sinistra",
+          "s": "508",
+          "i": "Do ż. nieparzystej krótkiej."
+         },
+         {
+          "id": "z-nieparzysta-krotka-dodatkowa",
+          "n": "ż. nieparzysta krótka dodatkowa",
+          "la": "v. hemiazygos accessoria",
+          "s": "507–509",
+          "i": "Z góry na dół po lewej stronie górnych kręgów piersiowych; przyjmuje kilka górnych żż. międzyżebrowych tylnych lewych oraz żż. oskrzelowe i śródpiersiowe; do ż. nieparzystej krótkiej albo na wysokości Th7 wprost do nieparzystej. Górnym końcem może się łączyć z ż. ramienno-głowową lewą.",
+          "zesp": [
+           "z-miedzyzebrowa-gorna-lewa"
+          ]
+         },
+         {
+          "id": "z-nk--przelykowe",
+          "n": "żż. przełykowe",
+          "la": "vv. oesophageae",
+          "s": "508",
+          "i": "Dopływy trzewne ż. nieparzystej krótkiej."
+         },
+         {
+          "id": "z-nk--srodpiersiowe",
+          "n": "żż. śródpiersiowe",
+          "la": "vv. mediastinales",
+          "s": "508",
+          "i": "Dopływy trzewne ż. nieparzystej krótkiej."
+         }
+        ],
+        "zesp": [
+         "z-nerkowa-lewa"
+        ]
+       },
+       {
+        "id": "z-przelykowe",
+        "n": "żż. przełykowe",
+        "la": "vv. oesophageae",
+        "zesp": [
+         "z-zoladkowa-lewa"
+        ],
+        "s": "507, 543",
+        "i": "Dopływy trzewne ż. nieparzystej. U dolnego końca przełyku zespalają się z ż. żołądkową lewą (zespolenie przełykowe; żylaki przełyku)."
+       },
+       {
+        "id": "z-oskrzelowe",
+        "n": "żż. oskrzelowe",
+        "la": "vv. bronchiales",
+        "s": "507",
+        "i": "Dopływy trzewne ż. nieparzystej."
+       },
+       {
+        "id": "z-osierdziowe",
+        "n": "żż. osierdziowe",
+        "la": "vv. pericardiacae",
+        "s": "507",
+        "i": "Dopływy trzewne ż. nieparzystej."
+       },
+       {
+        "id": "z-srodpiersiowe",
+        "n": "żż. śródpiersiowe",
+        "la": "vv. mediastinales",
+        "s": "507",
+        "i": "Dopływy trzewne ż. nieparzystej."
+       }
+      ],
+      "zesp": [
+       "z-nerkowa-prawa"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "z-glowna-dolna",
+    "n": "ż. główna dolna",
+    "la": "v. cava inferior",
+    "r": "brzuch",
+    "w": 2,
+    "s": "526–528",
+    "i": "Z połączenia obu żż. biodrowych wspólnych przed chrząstką L4/L5, 1–2 cm poniżej podziału aorty. Po prawej stronie aorty brzusznej, w bruździe ż. głównej wątroby, przez otwór ż. głównej w środku ścięgnistym przepony; ok. 2,5 cm w klatce; do tylno-dolnej części przedsionka prawego. Długość 22–25 cm. Średnica od 20–22 mm u początku do 30–32 mm u ujścia.",
+    "c": [
+     {
+      "id": "z-gd--scienne",
+      "n": "gałęzie ścienne",
+      "typ": "grupa",
+      "d": "2",
+      "s": "528",
+      "i": "Dopływy ścienne ż. głównej dolnej.",
+      "c": [
+       {
+        "id": "z-przeponowe-dolne",
+        "n": "żż. przeponowe dolne",
+        "la": "vv. phrenicae inferiores",
+        "s": "528",
+        "i": "Po 2 przy tętnicy, z dolnej powierzchni przepony; do przedniego obwodu ż. głównej dolnej tuż przy przeponie. Lewa często do ż. nerkowej lewej lub nadnerczowej lewej.",
+        "zesp": [
+         "z-zoladkowa-lewa",
+         "z-osierdziowo-przeponowe"
+        ]
+       },
+       {
+        "id": "z-ledzwiowe",
+        "n": "żż. lędźwiowe",
+        "la": "vv. lumbales",
+        "s": "528–529",
+        "i": "Zwykle 4 z każdej strony, pojedynczo nad tętnicami; lewe dłuższe, od tyłu krzyżują aortę. Podłużne zespolenia tworzą ż. lędźwiową wstępującą.",
+        "zesp": [
+         "z-ledzwiowa-wstepujaca-prawa",
+         "z-ledzwiowa-wstepujaca-lewa"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "z-gd--trzewne",
+      "n": "gałęzie trzewne",
+      "typ": "grupa",
+      "d": "4",
+      "s": "528",
+      "i": "Dopływy trzewne ż. głównej dolnej; po lewej nadnerczowa i jądrowa (jajnikowa) uchodzą do ż. nerkowej lewej.",
+      "c": [
+       {
+        "id": "z-watrobowe",
+        "n": "żż. wątrobowe",
+        "la": "vv. hepaticae",
+        "w": 1,
+        "s": "529",
+        "i": "2–3 krótkie, grube pnie (ok. 1 cm) w miąższu wątroby; skośnie do ż. głównej dolnej tuż pod przeponą. Prawa z płata prawego, 1–2 lewe z płata lewego i czworobocznego; drobne żyły płata ogoniastego niżej.",
+        "c": [
+         {
+          "id": "z-uklad-wrotny",
+          "n": "układ żyły wrotnej",
+          "typ": "grupa",
+          "d": "krążenie wrotne",
+          "s": "536–543",
+          "i": "Krew nieparzystych narządów jamy brzusznej przez ż. wrotną, sieć włosowatą wątroby i żż. wątrobowe do ż. głównej dolnej. Zespolenia z żyłami głównymi: przełykowe, odbytnicze, pępkowe i zaotrzewnowe (zespół Retziusa). Żż. wrotne dodatkowe (sieciowe, pęcherzykowe głębokie, przeponowe, przypępkowe) wchodzą wprost do miąższu wątroby.",
+          "c": [
+           {
+            "id": "z-wrotna",
+            "n": "ż. wrotna",
+            "la": "v. portae",
+            "w": 1,
+            "s": "536–540",
+            "i": "Za szyjką trzustki z połączenia ż. krezkowej górnej ze śledzionową; za częścią górną dwunastnicy; w więzadle wątrobowo-dwunastniczym ku tyłowi od przewodu żółciowego wspólnego i t. wątrobowej; we wnęce wątroby dzieli się na gałąź prawą i lewą. Długość 8–10 cm, średnica 15–20 mm. Bez zastawek.",
+            "c": [
+             {
+              "id": "z-wrotna--poczatkowe",
+              "n": "dopływy początkowe",
+              "typ": "grupa",
+              "d": "3 korzenie",
+              "s": "537–539",
+              "i": "Trzy korzenie ż. wrotnej.",
+              "c": [
+               {
+                "id": "z-krezkowa-gorna",
+                "n": "ż. krezkowa górna",
+                "la": "v. mesenterica superior",
+                "w": 1,
+                "s": "538",
+                "i": "Największy korzeń. W krezce wzdłuż prawego obwodu t. krezkowej górnej i nieco do przodu; krzyżuje od przodu część dolną dwunastnicy; pod szyjką trzustki łączy się z ż. śledzionową.",
+                "c": [
+                 {
+                  "id": "z-jelita-czczego-i-kretego",
+                  "n": "żż. jelita czczego i krętego",
+                  "la": "vv. jejunales et ilei",
+                  "s": "538",
+                  "i": "Towarzyszą tętnicom tejże nazwy."
+                 },
+                 {
+                  "id": "z-kretniczo-okreznicza",
+                  "n": "ż. krętniczo-okrężnicza",
+                  "la": "v. ileocolica",
+                  "s": "538",
+                  "i": "Towarzyszy tętnicy.",
+                  "c": [
+                   {
+                    "id": "z-wyrostka-robaczkowego",
+                    "n": "ż. wyrostka robaczkowego",
+                    "la": "v. appendicis vermiformis",
+                    "s": "538",
+                    "i": "Gałąź ż. krętniczo-okrężniczej."
+                   }
+                  ]
+                 },
+                 {
+                  "id": "z-okreznicza-prawa",
+                  "n": "ż. okrężnicza prawa",
+                  "la": "v. colica dextra",
+                  "s": "538",
+                  "i": "Towarzyszy tętnicy."
+                 },
+                 {
+                  "id": "z-okreznicza-srodkowa",
+                  "n": "ż. okrężnicza środkowa",
+                  "la": "v. colica media",
+                  "s": "538",
+                  "i": "Towarzyszy tętnicy; czasem wspólnym pniem z ż. żołądkowo-sieciową prawą."
+                 },
+                 {
+                  "id": "z-zoladkowo-sieciowa-prawa",
+                  "n": "ż. żołądkowo-sieciowa prawa",
+                  "la": "v. gastroepiploica dextra",
+                  "zesp": [
+                   "z-zoladkowo-sieciowa-lewa"
+                  ],
+                  "s": "538",
+                  "i": "Z ż. żołądkowo-sieciową lewą tworzy łuk żylny krzywizny większej.",
+                  "c": [
+                   {
+                    "id": "z-tdg-przednia",
+                    "n": "ż. trzustkowo-dwunastnicza górna przednia",
+                    "la": "v. pancreaticoduodenalis superior anterior",
+                    "zesp": [
+                     "z-trzustkowo-dwunastnicza-dolna"
+                    ],
+                    "s": "538, 542",
+                    "i": "Przed głową trzustki, między nią a dwunastnicą; do ż. żołądkowo-sieciowej prawej."
+                   }
+                  ]
+                 },
+                 {
+                  "id": "z-trzustkowo-dwunastnicza-dolna",
+                  "n": "ż. trzustkowo-dwunastnicza dolna",
+                  "la": "v. pancreaticoduodenalis inferior",
+                  "zesp": [
+                   "z-tdg-przednia",
+                   "z-tdg-tylna"
+                  ],
+                  "s": "538",
+                  "i": "Z gałęzi przedniej i tylnej; zespolenia jak tętnicze."
+                 },
+                 {
+                  "id": "z-km-g--trzustkowe",
+                  "n": "żż. trzustkowe",
+                  "la": "vv. pancreaticae",
+                  "s": "538",
+                  "i": "Drobne dopływy ż. krezkowej górnej."
+                 }
+                ]
+               },
+               {
+                "id": "z-sledzionowa",
+                "n": "ż. śledzionowa",
+                "la": "v. lienalis",
+                "w": 1,
+                "s": "538–539",
+                "i": "Z 5–6 żył wnęki śledziony; prawie poziomo, prostolinijniej niż tętnica, za trzustką i poniżej tętnicy; krzyżuje aortę między pniem trzewnym a t. krezkową górną.",
+                "c": [
+                 {
+                  "id": "z-sl--trzustkowe",
+                  "n": "żż. trzustkowe",
+                  "la": "vv. pancreaticae",
+                  "s": "538",
+                  "i": "Towarzyszą tętnicom."
+                 },
+                 {
+                  "id": "z-zoladkowe-krotkie",
+                  "n": "żż. żołądkowe krótkie",
+                  "la": "vv. gastricae breves",
+                  "s": "538",
+                  "i": "Towarzyszą tętnicom."
+                 },
+                 {
+                  "id": "z-zoladkowo-sieciowa-lewa",
+                  "n": "ż. żołądkowo-sieciowa lewa",
+                  "la": "v. gastroepiploica sinistra",
+                  "zesp": [
+                   "z-zoladkowo-sieciowa-prawa"
+                  ],
+                  "s": "538–539",
+                  "i": "Zespala się z ż. żołądkowo-sieciową prawą."
+                 },
+                 {
+                  "id": "z-krezkowa-dolna",
+                  "n": "ż. krezkowa dolna",
+                  "la": "v. mesenterica inferior",
+                  "w": 1,
+                  "s": "539",
+                  "i": "Najsłabszy korzeń; przedłużenie ż. odbytniczej górnej. Wzdłuż lewego obwodu t. krezkowej dolnej, krzyżuje od przodu ż. biodrową wspólną lewą; zaotrzewnowo prawie pionowo ku górze przy zgięciu dwunastniczo-czczym; za trzustką zwykle do ż. śledzionowej, rzadziej do ż. krezkowej górnej albo do kąta ich połączenia.",
+                  "c": [
+                   {
+                    "id": "z-esicze",
+                    "n": "żż. okrężnicy esowatej",
+                    "la": "vv. sigmoideae",
+                    "s": "539",
+                    "i": "Towarzyszą tętnicom."
+                   },
+                   {
+                    "id": "z-okreznicza-lewa",
+                    "n": "ż. okrężnicza lewa",
+                    "la": "v. colica sinistra",
+                    "s": "539",
+                    "i": "Towarzyszy tętnicy."
+                   },
+                   {
+                    "id": "z-odbytnicza-gorna",
+                    "n": "ż. odbytnicza górna",
+                    "la": "v. rectalis superior",
+                    "u": "dalej",
+                    "zesp": [
+                     "z-odbytnicze-srodkowe",
+                     "z-odbytnicze-dolne"
+                    ],
+                    "s": "535, 539, 543",
+                    "i": "Z górnej części splotu odbytniczego; bez zastawek; zespolenie odbytnicze układu wrotnego z żż. głównymi (guzy krwawnicze)."
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "id": "z-wrotna--boczne",
+              "n": "gałęzie boczne",
+              "typ": "grupa",
+              "d": "5",
+              "s": "540–542",
+              "i": "Dopływy boczne pnia ż. wrotnej.",
+              "c": [
+               {
+                "id": "z-zoladkowa-lewa",
+                "n": "ż. żołądkowa lewa",
+                "la": "v. gastrica sinistra",
+                "zesp": [
+                 "z-przelykowe",
+                 "z-zoladkowa-prawa",
+                 "z-przeponowe-dolne"
+                ],
+                "s": "540, 543",
+                "i": "Wzdłuż krzywizny mniejszej z t. żołądkową lewą; przy wpuście zawraca przez fałd żołądkowo-trzustkowy do pnia ż. wrotnej. Przy wpuście zespala się z żż. przełykowymi."
+               },
+               {
+                "id": "z-zoladkowa-prawa",
+                "n": "ż. żołądkowa prawa",
+                "la": "v. gastrica dextra",
+                "zesp": [
+                 "z-zoladkowa-lewa"
+                ],
+                "s": "540",
+                "i": "Cieńsza; wzdłuż krzywizny mniejszej z lewa na prawo; do pnia przy odźwierniku."
+               },
+               {
+                "id": "z-przedodzwiernikowa",
+                "n": "ż. przedodźwiernikowa",
+                "la": "v. prepylorica",
+                "s": "540",
+                "i": "Krzyżuje przednią powierzchnię odźwiernika; punkt orientacyjny w chirurgii."
+               },
+               {
+                "id": "z-tdg-tylna",
+                "n": "ż. trzustkowo-dwunastnicza górna tylna",
+                "la": "v. pancreaticoduodenalis superior posterior",
+                "zesp": [
+                 "z-trzustkowo-dwunastnicza-dolna"
+                ],
+                "s": "538, 541",
+                "i": "W głowie trzustki lub za nią; samodzielnie do ż. wrotnej."
+               },
+               {
+                "id": "z-pecherzykowa",
+                "n": "ż. pęcherzykowa",
+                "la": "v. cystica",
+                "s": "542",
+                "i": "Często podwójna; do ż. wrotnej tylko w ok. 10%, zwykle wprost do wątroby (ż. wrotna dodatkowa)."
+               }
+              ]
+             },
+             {
+              "id": "z-wrotna--koncowe",
+              "n": "gałęzie końcowe",
+              "typ": "grupa",
+              "d": "2",
+              "s": "540",
+              "i": "We wnęce wątroby, za tętnicą i przewodami wątrobowymi.",
+              "c": [
+               {
+                "id": "z-wrotna--g-prawa",
+                "n": "g. prawa",
+                "s": "540",
+                "i": "Obszerniejsza, krótsza; płat prawy."
+               },
+               {
+                "id": "z-wrotna--g-lewa",
+                "n": "g. lewa",
+                "s": "540",
+                "i": "Większa część płata lewego; odnoga do płata czworobocznego jest pozostałością ż. pępkowej.",
+                "c": [
+                 {
+                  "id": "z-przypepkowe",
+                  "n": "żż. przypępkowe",
+                  "la": "vv. paraumbilicales",
+                  "zesp": [
+                   "z-nabrzuszna-powierzchowna",
+                   "z-nabrzuszne-gorne",
+                   "z-nabrzuszna-dolna"
+                  ],
+                  "s": "542–543",
+                  "i": "Z żył skórnych wokół pępka do więzadła sierpowatego; jeden pień przez przewód w więzadle obłym do lewej gałęzi ż. wrotnej. Zespolenie pępkowe – głowa meduzy."
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "z-nerkowa-prawa",
+        "n": "ż. nerkowa prawa",
+        "la": "v. renalis dextra",
+        "s": "529–530",
+        "i": "Pojedynczy pień (8–10 mm) z 5–6 gałęzi wnęki; poprzecznie do bocznego obwodu ż. głównej dolnej na wysokości L1/L2; do przodu i nieco niżej od tętnicy. Łączy się z ż. nieparzystą.",
+        "zesp": [
+         "z-nieparzysta"
+        ]
+       },
+       {
+        "id": "z-nerkowa-lewa",
+        "n": "ż. nerkowa lewa",
+        "la": "v. renalis sinistra",
+        "w": 1,
+        "s": "529–530",
+        "i": "Grubsza i dłuższa; krzyżuje aortę od przodu tuż poniżej początku t. krezkowej górnej. Przyjmuje ż. nadnerczową lewą i ż. jądrową (jajnikową) lewą; łączy się z ż. nieparzystą krótką.",
+        "c": [
+         {
+          "id": "z-nadnerczowa-lewa",
+          "n": "ż. nadnerczowa lewa",
+          "la": "v. suprarenalis sinistra",
+          "s": "530",
+          "i": "Po lewej przeważnie do ż. nerkowej; bez zastawek."
+         },
+         {
+          "id": "z-jadrowa-lewa",
+          "n": "ż. jądrowa / ż. jajnikowa lewa",
+          "la": "v. testicularis / v. ovarica sinistra",
+          "s": "530",
+          "i": "Pod kątem prostym do dolnego obwodu ż. nerkowej lewej."
+         }
+        ],
+        "zesp": [
+         "z-nieparzysta-krotka"
+        ]
+       },
+       {
+        "id": "z-nadnerczowa-prawa",
+        "n": "ż. nadnerczowa prawa",
+        "la": "v. suprarenalis dextra",
+        "s": "530",
+        "i": "Jako ż. środkowa przez wnękę nadnercza; wprost do ż. głównej dolnej. Bez zastawek."
+       },
+       {
+        "id": "z-jadrowa-prawa",
+        "n": "ż. jądrowa / ż. jajnikowa prawa",
+        "la": "v. testicularis / v. ovarica dextra",
+        "s": "530",
+        "i": "Zaotrzewnowo 2 żyły z tętnicą, przed ujściem jeden pień; skośnie do przedniego obwodu ż. głównej dolnej. Często zastawka ujściowa.",
+        "c": [
+         {
+          "id": "z-splot-wiciowaty",
+          "n": "splot wiciowaty",
+          "la": "plexus pampiniformis",
+          "u": "dalej",
+          "zesp": [
+           "z-dzwigacza-jadra",
+           "z-splot-maciczny"
+          ],
+          "s": "530",
+          "i": "W powrózku nasiennym dokoła t. jądrowej; u kobiety odpowiada mu splot jajnikowy."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "z-biodrowa-wspolna-prawa",
+      "n": "ż. biodrowa wspólna prawa",
+      "la": "v. iliaca communis dextra",
+      "d": "dalej jak lewa",
+      "r": "miednica",
+      "jak": "z-biodrowa-wspolna",
+      "w": 1,
+      "s": "530–531",
+      "i": "Krótsza, bardziej pionowa; z początku ściśle za tętnicą, przy końcu powyżej i bocznie od niej."
+     },
+     {
+      "id": "z-biodrowa-wspolna",
+      "n": "ż. biodrowa wspólna lewa",
+      "la": "v. iliaca communis sinistra",
+      "r": "miednica",
+      "w": 1,
+      "s": "530–531",
+      "i": "Z połączenia ż. biodrowej zewnętrznej i wewnętrznej przed stawem krzyżowo-biodrowym, za tętnicą. Lewa dłuższa i bardziej skośna, poniżej i przyśrodkowo od tętnicy; u końca krzyżuje ją od przodu t. biodrowa wspólna prawa. Przyjmuje ż. krzyżową pośrodkową.",
+      "c": [
+       {
+        "id": "z-krzyzowa-posrodkowa",
+        "n": "ż. krzyżowa pośrodkowa",
+        "la": "v. sacralis mediana",
+        "s": "531",
+        "i": "Nieparzysta, wzdłuż t. krzyżowej pośrodkowej na kości krzyżowej; stały dopływ ż. biodrowej wspólnej lewej.",
+        "c": [
+         {
+          "id": "z-splot-krzyzowy",
+          "n": "żylny splot krzyżowy",
+          "la": "plexus venosus sacralis",
+          "s": "531, 534",
+          "i": "Z żż. krzyżowymi bocznymi na powierzchni miednicznej kości krzyżowej; zespala się ze splotem odbytniczym i pęcherzowym.",
+          "zesp": [
+           "z-splot-odbytniczy",
+           "z-splot-pecherzowy"
+          ]
+         }
+        ]
+       },
+       {
+        "id": "z-biodrowa-wewnetrzna",
+        "n": "ż. biodrowa wewnętrzna",
+        "la": "v. iliaca interna",
+        "w": 1,
+        "s": "532–536",
+        "i": "Gruby, krótki pień od górnej części wcięcia kulszowego większego wzdłuż kości krzyżowej do stawu krzyżowo-biodrowego; ku tyłowi i nieco przyśrodkowo od tętnicy. Często podwójna.",
+        "c": [
+         {
+          "id": "z-bw--scienne",
+          "n": "gałęzie ścienne",
+          "typ": "grupa",
+          "d": "5",
+          "s": "533",
+          "i": "Odpowiadają tętnicom; poza miednicą z zastawkami.",
+          "c": [
+           {
+            "id": "z-biodrowo-ledzwiowa",
+            "n": "ż. biodrowo-lędźwiowa",
+            "la": "v. iliolumbalis",
+            "zesp": [
+             "z-ledzwiowa-wstepujaca-lewa",
+             "z-okalajaca-biodro-gleboka",
+             "z-krzyzowe-boczne",
+             "z-ledzwiowa-wstepujaca-prawa"
+            ],
+            "s": "531, 533–534",
+            "i": "Częściowo podwójna; bardzo często do ż. biodrowej wspólnej. Z okolicy lędźwiowej i dołu biodrowego."
+           },
+           {
+            "id": "z-krzyzowe-boczne",
+            "n": "żż. krzyżowe boczne",
+            "la": "vv. sacrales laterales",
+            "s": "534",
+            "i": "Zwykle po 2; z ż. krzyżową pośrodkową tworzą żylny splot krzyżowy.",
+            "zesp": [
+             "z-biodrowo-ledzwiowa"
+            ]
+           },
+           {
+            "id": "z-posladkowe-gorne",
+            "n": "żż. pośladkowe górne",
+            "la": "vv. gluteae superiores",
+            "s": "517, 518, 534",
+            "i": "Z tętnicą, częściowo podwójnie; nad m. gruszkowatym przez wcięcie kulszowe większe; zbierają większość krwi pośladka.",
+            "zesp": [
+             "z-posladkowe-dolne"
+            ]
+           },
+           {
+            "id": "z-posladkowe-dolne",
+            "n": "żż. pośladkowe dolne",
+            "la": "vv. gluteae inferiores",
+            "zesp": [
+             "z-przeszywajace-uda",
+             "z-posladkowe-gorne",
+             "z-okalajace-udo-przysrodkowe"
+            ],
+            "s": "519, 534",
+            "i": "Częściowo podwójne; z żż. przeszywającymi tworzą główną drogę żylną komory tylnej uda."
+           },
+           {
+            "id": "z-zaslonowe",
+            "n": "żż. zasłonowe",
+            "la": "vv. obturatoriae",
+            "zesp": [
+             "z-nabrzuszna-dolna",
+             "z-okalajace-udo-przysrodkowe"
+            ],
+            "s": "532, 534",
+            "i": "Z mm. przywodzących przez kanał zasłonowy; zespolenie z ż. biodrową zewnętrzną (żylny wieniec śmierci)."
+           }
+          ]
+         },
+         {
+          "id": "z-bw--trzewne",
+          "n": "gałęzie trzewne",
+          "typ": "grupa",
+          "d": "sploty",
+          "s": "533, 534",
+          "i": "Tworzą sploty żylne wokół narządów miednicy; wyjątek – ż. sromowa wewnętrzna.",
+          "c": [
+           {
+            "id": "z-sromowa-wewnetrzna",
+            "n": "ż. sromowa wewnętrzna",
+            "la": "v. pudenda interna",
+            "s": "534",
+            "i": "Jedyna trzewna bez splotu; częściowo podwójnie z tętnicą; zaczyna się pod spojeniem zespoleniem z ż. grzbietową prącia (łechtaczki).",
+            "c": [
+             {
+              "id": "z-glebokie-pracia",
+              "n": "żż. głębokie prącia lub łechtaczki",
+              "la": "vv. profundae penis vel clitoridis",
+              "s": "534",
+              "i": "Odpowiadają tętnicom."
+             },
+             {
+              "id": "z-opuszki-pracia",
+              "n": "żż. opuszki prącia lub przedsionka pochwy",
+              "la": "vv. bulbi penis vel vv. bulbi vestibuli vaginae",
+              "s": "534",
+              "i": "Odpowiadają tętnicom."
+             },
+             {
+              "id": "z-mosznowe-tylne",
+              "n": "żż. mosznowe tylne lub wargowe tylne",
+              "la": "vv. scrotales posteriores vel labiales posteriores",
+              "s": "534",
+              "i": "Odpowiadają tętnicom."
+             },
+             {
+              "id": "z-odbytnicze-dolne",
+              "n": "żż. odbytnicze dolne",
+              "la": "vv. rectales inferiores",
+              "zesp": [
+               "z-odbytnicza-gorna"
+              ],
+              "s": "534, 535",
+              "i": "Z dolnej części splotu odbytniczego."
+             },
+             {
+              "id": "z-grzbietowa-pracia",
+              "n": "ż. grzbietowa prącia",
+              "la": "v. dorsalis penis",
+              "zesp": [
+               "z-splot-sterczowy",
+               "z-grzbietowe-powierzchowne-pracia",
+               "z-sromowa-wewnetrzna"
+              ],
+              "s": "534, 535",
+              "i": "Nieparzysta, pośrodkowo pod powięzią głęboką między tt. grzbietowymi prącia; pod spojeniem do miednicy; do splotu sterczowego i do żż. sromowych wewnętrznych. Zbiera krew z żołędzi i z żż. okalających prącie (8–10). Ż. grzbietowa łechtaczki: do ż. sromowej wewnętrznej i do splotu pęcherzowego."
+             }
+            ],
+            "zesp": [
+             "z-grzbietowa-pracia",
+             "z-splot-sterczowy"
+            ]
+           },
+           {
+            "id": "z-odbytnicze-srodkowe",
+            "n": "żż. odbytnicze środkowe",
+            "la": "vv. rectales mediae",
+            "zesp": [
+             "z-odbytnicza-gorna"
+            ],
+            "s": "535",
+            "i": "Ze środkowej części splotu odbytniczego do ż. biodrowej wewnętrznej.",
+            "c": [
+             {
+              "id": "z-splot-odbytniczy",
+              "n": "splot odbytniczy",
+              "la": "plexus rectalis",
+              "u": "dalej",
+              "s": "535",
+              "i": "Otacza dolną część odbytnicy; warstwa wewnętrzna (kłębki żylne) i zewnętrzna. Odpływ: żż. odbytnicze dolne, środkowe i ż. odbytnicza górna.",
+              "zesp": [
+               "z-splot-krzyzowy",
+               "z-splot-pecherzowy",
+               "z-splot-sterczowy",
+               "z-splot-maciczny",
+               "z-splot-pochwowy"
+              ]
+             }
+            ]
+           },
+           {
+            "id": "z-pecherzowe",
+            "n": "żż. pęcherzowe",
+            "la": "vv. vesicales",
+            "s": "535",
+            "i": "Odpływ splotu pęcherzowego do ż. biodrowej wewnętrznej.",
+            "c": [
+             {
+              "id": "z-splot-pecherzowy",
+              "n": "splot pęcherzowy",
+              "la": "plexus vesicalis",
+              "u": "dalej",
+              "s": "535",
+              "i": "Obejmuje dolną część pęcherza; u mężczyzny najsilniejszy splot miednicy; liczne zastawki.",
+              "zesp": [
+               "z-splot-krzyzowy",
+               "z-splot-sterczowy",
+               "z-splot-maciczny",
+               "z-splot-pochwowy",
+               "z-splot-odbytniczy"
+              ]
+             },
+             {
+              "id": "z-splot-sterczowy",
+              "n": "splot sterczowy",
+              "la": "plexus prostaticus",
+              "s": "535, 536",
+              "i": "Za spojeniem łonowym dokoła gruczołu krokowego; przyjmuje ż. grzbietową prącia; do żż. pęcherzowych i wprost do ż. biodrowej wewnętrznej.",
+              "zesp": [
+               "z-sromowa-wewnetrzna",
+               "z-grzbietowa-pracia",
+               "z-splot-odbytniczy",
+               "z-splot-pecherzowy"
+              ]
+             }
+            ]
+           },
+           {
+            "id": "z-maciczne",
+            "n": "żż. maciczne",
+            "la": "vv. uterinae",
+            "s": "536",
+            "i": "Otaczają t. maciczną; do ż. biodrowej wewnętrznej; nieliczne szczątkowe zastawki.",
+            "c": [
+             {
+              "id": "z-splot-maciczny",
+              "n": "splot maciczny",
+              "la": "plexus uterinus",
+              "u": "dalej",
+              "s": "536",
+              "i": "Najsilniejszy splot miednicy kobiecej, na brzegach macicy w przymaciczu; łączy się ze splotem żylnym jajnika.",
+              "c": [
+               {
+                "id": "z-splot-pochwowy",
+                "n": "splot pochwowy",
+                "la": "plexus vaginalis",
+                "u": "dalej",
+                "s": "536",
+                "i": "Przedłużenie splotu macicznego na bokach pochwy; odpływ przez żż. pochwowe.",
+                "zesp": [
+                 "z-splot-odbytniczy",
+                 "z-splot-pecherzowy",
+                 "z-splot-maciczny"
+                ]
+               }
+              ],
+              "zesp": [
+               "z-splot-wiciowaty",
+               "z-splot-pochwowy",
+               "z-splot-odbytniczy",
+               "z-splot-pecherzowy"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "z-biodrowa-zewnetrzna",
+        "n": "ż. biodrowa zewnętrzna",
+        "la": "v. iliaca externa",
+        "u": "dalej",
+        "w": 1,
+        "s": "531–532",
+        "i": "Przedłużenie ż. udowej od więzadła pachwinowego; wzdłuż kresy granicznej przy przyśrodkowym brzegu m. lędźwiowo-udowego; tętnica bocznie i do przodu od niej. Zwykle bez zastawek.",
+        "c": [
+         {
+          "id": "z-okalajaca-biodro-gleboka",
+          "n": "ż. głęboka okalająca biodro",
+          "la": "v. circumflexa ilium profunda",
+          "zesp": [
+           "z-biodrowo-ledzwiowa"
+          ],
+          "s": "532",
+          "i": "Z początku podwójna, splotowato wokół tętnicy; krzyżuje t. biodrową zewnętrzną; zespala się z ż. biodrowo-lędźwiową."
+         },
+         {
+          "id": "z-nabrzuszna-dolna",
+          "n": "ż. nabrzuszna dolna",
+          "la": "v. epigastrica inferior",
+          "zesp": [
+           "z-nabrzuszne-gorne",
+           "z-przypepkowe",
+           "z-zaslonowe"
+          ],
+          "s": "532, 544",
+          "i": "Z tętnicą, z początku podwójna; od okolicy powyżej pępka w m. prostym brzucha do początku ż. biodrowej zewnętrznej. Zespala się z żż. nabrzusznymi górnymi, przypępkowymi i zasłonową.",
+          "c": [
+           {
+            "id": "z-dzwigacza-jadra",
+            "n": "ż. dźwigacza jądra",
+            "la": "v. cremasterica",
+            "zesp": [
+             "z-splot-wiciowaty"
+            ],
+            "s": "532",
+            "i": "Z jądra i najądrza; zespala się ze splotem wiciowatym."
+           }
+          ]
+         },
+         {
+          "id": "z-udowa",
+          "n": "ż. udowa",
+          "la": "v. femoralis",
+          "u": "dalej",
+          "r": "kd",
+          "w": 1,
+          "s": "516–517",
+          "i": "Przedłużenie ż. podkolanowej od rozworu ścięgnistego przywodzicieli do więzadła pachwinowego. W kanale przywodzicieli ku tyłowi i nieco bocznie od tętnicy, ku górze coraz bardziej przyśrodkowo; w rozstępie naczyń przyśrodkowo od tętnicy. Pojedyncza; ok. 9–10 mm.",
+          "c": [
+           {
+            "id": "z-nabrzuszna-powierzchowna",
+            "n": "ż. nabrzuszna powierzchowna",
+            "la": "v. epigastrica superficialis",
+            "zesp": [
+             "z-piersiowo-nabrzuszne",
+             "z-przypepkowe"
+            ],
+            "s": "517, 544",
+            "i": "W tkance podskórnej z dolnej połowy skóry brzucha; w rozworze odpiszczelowym do ż. udowej lub odpiszczelowej."
+           },
+           {
+            "id": "z-okalajaca-biodro-powierzchowna",
+            "n": "ż. powierzchowna okalająca biodro",
+            "la": "v. circumflexa ilium superficialis",
+            "s": "517",
+            "i": "Częściowo podwójna, z tętnicą w tkance podskórnej."
+           },
+           {
+            "id": "z-sromowe-zewnetrzne",
+            "n": "żż. sromowe zewnętrzne",
+            "la": "vv. pudendae externae",
+            "s": "517",
+            "i": "Z tętnicami; często do ż. odpiszczelowej. Przyjmują żż. mosznowe (wargowe) przednie.",
+            "c": [
+             {
+              "id": "z-grzbietowe-powierzchowne-pracia",
+              "n": "żż. grzbietowe powierzchowne prącia",
+              "la": "vv. dorsales penis superficiales",
+              "s": "517, 535",
+              "i": "Podskórnie w powięzi powierzchownej prącia; u kobiety żż. grzbietowe powierzchowne łechtaczki.",
+              "zesp": [
+               "z-grzbietowa-pracia"
+              ]
+             }
+            ]
+           },
+           {
+            "id": "z-odpiszczelowa",
+            "n": "ż. odpiszczelowa",
+            "la": "v. saphena magna",
+            "w": 1,
+            "s": "522–526",
+            "i": "Przedłużenie ż. brzeżnej przyśrodkowej. Przed kostką przyśrodkową, wzdłuż przyśrodkowej powierzchni goleni, za kłykciami przyśrodkowymi, na udzie wzdłuż przyśrodkowego brzegu m. krawieckiego; łukiem przez rozwór odpiszczelowy do ż. udowej 3–4 cm poniżej bruzdy pachwinowej. Ok. 12 par zastawek.",
+            "c": [
+             {
+              "id": "z-odpiszczelowa-dodatkowa",
+              "n": "ż. odpiszczelowa dodatkowa",
+              "la": "v. saphena accessoria",
+              "s": "514, 524",
+              "i": "Na udzie po stronie przyśrodkowej, z żył skórnych tylnej powierzchni."
+             },
+             {
+              "id": "z-brzezna-przysrodkowa",
+              "n": "ż. brzeżna przyśrodkowa",
+              "la": "v. marginalis medialis",
+              "u": "dalej",
+              "s": "522",
+              "i": "Na przyśrodkowym brzegu stopy; z sieci żylnej grzbietowej.",
+              "c": [
+               {
+                "id": "z-luk-grzbietowy-stopy",
+                "n": "łuk żylny grzbietowy stopy",
+                "la": "arcus venosus dorsalis pedis",
+                "typ": "luk",
+                "zesp": [
+                 "z-brzezna-boczna"
+                ],
+                "s": "514, 522",
+                "i": "Na dalszym końcu śródstopia; łączy obie żyły brzeżne. Należy do sieci żylnej grzbietowej stopy.",
+                "c": [
+                 {
+                  "id": "z-grzbietowe-srodstopia",
+                  "n": "żż. grzbietowe śródstopia",
+                  "la": "vv. metatarseae dorsales",
+                  "s": "519",
+                  "i": "Z żż. grzbietowych palców i międzygłowowych.",
+                  "c": [
+                   {
+                    "id": "z-grzbietowe-palcow-stopy",
+                    "n": "żż. grzbietowe palców",
+                    "la": "vv. digitales dorsales pedis",
+                    "s": "519",
+                    "i": "Z drobnej sieci podpaznokciowej; splotowato biegną ku tyłowi do żż. grzbietowych śródstopia."
+                   },
+                   {
+                    "id": "z-miedzyglowowe-stopy",
+                    "n": "żż. międzygłowowe",
+                    "la": "vv. intercapitales",
+                    "s": "514, 519",
+                    "i": "Ze strony podeszwowej palców na grzbiet."
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ],
+            "zesp": [
+             "z-odstrzalkowa"
+            ]
+           },
+           {
+            "id": "z-gleboka-uda",
+            "n": "ż. głęboka uda",
+            "la": "v. profunda femoris",
+            "s": "517",
+            "i": "Gruby, krótki pień ku tyłowi od t. głębokiej uda; z żż. okalających i przeszywających.",
+            "c": [
+             {
+              "id": "z-przeszywajace-uda",
+              "n": "żż. przeszywające",
+              "la": "vv. perforantes",
+              "zesp": [
+               "z-posladkowe-dolne",
+               "z-okalajace-udo-przysrodkowe",
+               "z-podkolanowa"
+              ],
+              "s": "517, 519",
+              "i": "Zwykle 3 (I–III); łączą się podłużnie z sobą, z żż. pośladkowymi dolnymi i z ż. podkolanową."
+             },
+             {
+              "id": "z-okalajace-udo-przysrodkowe",
+              "n": "żż. przyśrodkowe okalające udo",
+              "la": "vv. circumflexae femoris mediales",
+              "zesp": [
+               "z-posladkowe-dolne",
+               "z-przeszywajace-uda",
+               "z-okalajace-udo-boczne",
+               "z-zaslonowe"
+              ],
+              "s": "517",
+              "i": "Zespalają się z żż. pośladkowymi dolnymi i ż. zasłonową."
+             },
+             {
+              "id": "z-okalajace-udo-boczne",
+              "n": "żż. boczne okalające udo",
+              "la": "vv. circumflexae femoris laterales",
+              "s": "517",
+              "i": "Biegną z tętnicą; zespalają się z żż. przyśrodkowymi okalającymi udo i pośladkowymi dolnymi. Żyły okalające dość często uchodzą wprost do ż. udowej.",
+              "zesp": [
+               "z-okalajace-udo-przysrodkowe",
+               "z-posladkowe-dolne"
+              ]
+             }
+            ]
+           },
+           {
+            "id": "z-podkolanowa",
+            "n": "ż. podkolanowa",
+            "la": "v. poplitea",
+            "u": "dalej",
+            "w": 1,
+            "s": "515–516",
+            "i": "Ze zlania żż. piszczelowych w dolnym kącie dołu podkolanowego; ku tyłowi od tętnicy – na dole nieco przyśrodkowo, u góry bocznie (spiralnie). Za nią n. piszczelowy. Średnica ok. 8 mm.",
+            "c": [
+             {
+              "id": "z-kolana",
+              "n": "żż. kolana",
+              "la": "vv. genus",
+              "s": "516",
+              "i": "Górne, środkowa i dolne – z tętnicami."
+             },
+             {
+              "id": "z-lydkowe",
+              "n": "żż. łydkowe",
+              "la": "vv. surales",
+              "s": "516",
+              "i": "Z tętnicami."
+             },
+             {
+              "id": "z-odstrzalkowa",
+              "n": "ż. odstrzałkowa",
+              "la": "v. saphena parva",
+              "w": 1,
+              "s": "524–526",
+              "i": "Przedłużenie ż. brzeżnej bocznej; za kostką boczną, wzdłuż ścięgna piętowego, między głowami m. brzuchatego łydki; łukiem przez powięź goleni do tylnego obwodu ż. podkolanowej. 8–10 par zastawek.",
+              "c": [
+               {
+                "id": "z-udowo-podkolanowa",
+                "n": "ż. udowo-podkolanowa",
+                "la": "v. femoropoplitea",
+                "zesp": [
+                 "z-odpiszczelowa",
+                 "z-przeszywajace-uda",
+                 "z-posladkowe-dolne"
+                ],
+                "s": "525, 526",
+                "i": "Tylna żyła skórna uda; łączy żż. przeszywające i pośladkowe z ż. odstrzałkową; często zespala się z ż. odpiszczelową."
+               },
+               {
+                "id": "z-brzezna-boczna",
+                "n": "ż. brzeżna boczna",
+                "la": "v. marginalis lateralis",
+                "u": "dalej",
+                "s": "522, 524",
+                "i": "Na bocznym brzegu stopy."
+               },
+               {
+                "id": "z-siec-pietowa",
+                "n": "sieć żylna piętowa",
+                "la": "rete venosum calcaneum",
+                "s": "525",
+                "i": "Z bocznej strony okolicy piętowej."
+               }
+              ],
+              "zesp": [
+               "z-odpiszczelowa",
+               "z-strzalkowe"
+              ]
+             },
+             {
+              "id": "z-piszczelowe-przednie",
+              "n": "żż. piszczelowe przednie",
+              "la": "vv. tibiales anteriores",
+              "s": "515",
+              "i": "Przedłużenie żż. grzbietowych stopy; drogą t. piszczelowej przedniej; w górnej części do komory zginaczy; krótkim pniem z ż. piszczelową tylną tworzą ż. podkolanową.",
+              "c": [
+               {
+                "id": "z-grzbietowe-stopy",
+                "n": "żż. grzbietowe stopy",
+                "la": "vv. dorsales pedis",
+                "u": "dalej",
+                "s": "514, 515",
+                "i": "Dwie przy t. grzbietowej stopy."
+               }
+              ]
+             },
+             {
+              "id": "z-piszczelowe-tylne",
+              "n": "żż. piszczelowe tylne",
+              "la": "vv. tibiales posteriores",
+              "s": "515",
+              "i": "Z połączenia żż. podeszwowych przyśrodkowych i bocznych przy kości piętowej; z tętnicą i n. piszczelowym; przyjmują żż. strzałkowe.",
+              "c": [
+               {
+                "id": "z-strzalkowe",
+                "n": "żż. strzałkowe",
+                "la": "vv. peroneae",
+                "s": "515",
+                "i": "Z t. strzałkową; krótkim pniem do jednej z żż. piszczelowych tylnych."
+               },
+               {
+                "id": "z-przeszywajace-goleni",
+                "n": "żż. przeszywające",
+                "la": "vv. perforantes",
+                "s": "526",
+                "i": "Na goleni od ż. odpiszczelowej i odstrzałkowej w głąb między mięśnie: do żż. piszczelowych przednich i tylnych (od odpiszczelowej) oraz strzałkowych (od odstrzałkowej); łączą układ powierzchowny z głębokim.",
+                "zesp": [
+                 "z-odpiszczelowa",
+                 "z-odstrzalkowa",
+                 "z-piszczelowe-przednie",
+                 "z-strzalkowe"
+                ]
+               },
+               {
+                "id": "z-podeszwowe-przysrodkowe",
+                "n": "żż. podeszwowe przyśrodkowe",
+                "la": "vv. plantares mediales",
+                "s": "514, 515",
+                "i": "Dwie przy tętnicy."
+               },
+               {
+                "id": "z-podeszwowe-boczne",
+                "n": "żż. podeszwowe boczne",
+                "la": "vv. plantares laterales",
+                "u": "dalej",
+                "s": "514",
+                "i": "Dwie przy tętnicy; łączy je podwójny łuk żylny podeszwowy.",
+                "c": [
+                 {
+                  "id": "z-luk-podeszwowy",
+                  "n": "łuk żylny podeszwowy",
+                  "la": "arcus venosus plantaris",
+                  "typ": "luk",
+                  "u": "dalej",
+                  "s": "514",
+                  "i": "Podwójny, z łukiem tętniczym podeszwowym.",
+                  "c": [
+                   {
+                    "id": "z-podeszwowe-srodstopia",
+                    "n": "żż. podeszwowe śródstopia",
+                    "la": "vv. metatarseae plantares",
+                    "s": "515",
+                    "i": "Krew kierują do łuku i na grzbiet stopy."
+                   },
+                   {
+                    "id": "z-przeszywajace-stopy",
+                    "n": "żż. przeszywające",
+                    "la": "vv. perforantes",
+                    "s": "515",
+                    "i": "Przednie i tylne; łączą żż. podeszwowe śródstopia z żyłami grzbietu stopy.",
+                    "zesp": [
+                     "z-grzbietowe-srodstopia",
+                     "z-grzbietowe-stopy"
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "z-zatoka-wiencowa",
+    "n": "zatoka wieńcowa",
+    "la": "sinus coronarius",
+    "w": 1,
+    "s": "177–179",
+    "i": "Na powierzchni przeponowej serca w bruździe wieńcowej między komorą lewą a przedsionkiem lewym; dł. 3–5 cm. Zastawka zatoki wieńcowej. Przyjmuje ok. 60% krwi ściany serca.",
+    "c": [
+     {
+      "id": "z-wielka-serca",
+      "n": "ż. wielka serca",
+      "la": "v. cordis magna",
+      "u": "dalej",
+      "s": "178",
+      "i": "Od wcięcia koniuszka w bruździe międzykomorowej przedniej (z g. międzykomorową przednią), dalej w bruździe wieńcowej wokół powierzchni płucnej.",
+      "c": [
+       {
+        "id": "z-brzezna-lewa",
+        "n": "ż. brzeżna lewa",
+        "la": "v. marginalis sinistra",
+        "s": "178, 179",
+        "i": "Wzdłuż lewego brzegu serca; występuje mniej więcej w 20–25% przypadków."
+       }
+      ],
+      "zesp": [
+       "z-srodkowa-serca"
+      ]
+     },
+     {
+      "id": "z-mala-serca",
+      "n": "ż. mała serca",
+      "la": "v. cordis parva",
+      "s": "178",
+      "i": "W prawej części bruzdy wieńcowej na powierzchni przeponowej; do prawego końca zatoki."
+     },
+     {
+      "id": "z-srodkowa-serca",
+      "n": "ż. średnia serca",
+      "la": "v. cordis media",
+      "s": "178",
+      "i": "W bruździe międzykomorowej tylnej od koniuszka do podstawy; zespala się z ż. wielką. Uchodzi do zatoki z prawej strony, przyśrodkowo od ż. małej.",
+      "zesp": [
+       "z-wielka-serca"
+      ]
+     },
+     {
+      "id": "z-tylna-komory-lewej",
+      "n": "ż. tylna komory lewej",
+      "la": "v. posterior ventriculi sinistri",
+      "s": "178",
+      "i": "Na powierzchni tylnej komory lewej; do lewego końca zatoki. Gdy zatoka jest krótka (ok. 20%) – do ż. wielkiej."
+     },
+     {
+      "id": "z-skosna-przedsionka",
+      "n": "ż. skośna przedsionka lewego",
+      "la": "v. obliqua atrii sinistri",
+      "s": "178–179",
+      "i": "Zaczyna się do przodu od ż. płucnej dolnej lewej na bocznej powierzchni przedsionka lewego, zbiega skośnie w dół i w prawo do lewego końca zatoki; pozostałość lewego rogu zatoki żylnej; bez zastawki ujściowej."
+     }
+    ]
+   },
+   {
+    "id": "z-przednie-serca",
+    "n": "żż. przednie serca",
+    "la": "vv. cordis anteriores",
+    "s": "179",
+    "i": "3–4 (nieraz mniej) na przedniej ścianie komory prawej; biegną ku górze prawie równolegle, przekraczają bruzdę wieńcową i uchodzą wprost do przedsionka prawego (nieraz do ż. małej serca). Najsilniejsza, wzdłuż brzegu prawego serca, bywa wyodrębniana jako ż. brzeżna prawa (20–25%)."
+   },
+   {
+    "id": "z-najmniejsze-serca",
+    "n": "żż. najmniejsze serca",
+    "la": "vv. cordis minimae",
+    "s": "177, 179",
+    "i": "Drobne; ujścia w ścianach przedsionków i komór (otwory żył najmniejszych)."
+   },
+   {
+    "id": "z-przedsionek-lewy",
+    "n": "przedsionek lewy serca",
+    "typ": "serce",
+    "s": "459–460",
+    "i": "Krążenie małe (poza drogą do przedsionka prawego): żyły płucne doprowadzają krew utlenowaną do przedsionka lewego.",
+    "c": [
+     {
+      "id": "z-plucna-gorna-prawa",
+      "n": "ż. płucna górna prawa",
+      "la": "v. pulmonalis superior dextra",
+      "s": "459, 460",
+      "i": "Z płata górnego i środkowego; ku tyłowi od ż. głównej górnej, przedsionka prawego i aorty wstępującej. Ok. 18 mm."
+     },
+     {
+      "id": "z-plucna-dolna-prawa",
+      "n": "ż. płucna dolna prawa",
+      "la": "v. pulmonalis inferior dextra",
+      "s": "459, 460",
+      "i": "Z płata dolnego; poniżej tętnicy płucnej i oskrzela. Ok. 14 mm."
+     },
+     {
+      "id": "z-plucna-gorna-lewa",
+      "n": "ż. płucna górna lewa",
+      "la": "v. pulmonalis superior sinistra",
+      "s": "459, 460",
+      "i": "Z płata górnego; krótsza od prawej, do przodu od aorty piersiowej. Ok. 15 mm."
+     },
+     {
+      "id": "z-plucna-dolna-lewa",
+      "n": "ż. płucna dolna lewa",
+      "la": "v. pulmonalis inferior sinistra",
+      "s": "459, 460",
+      "i": "Z płata dolnego. Ok. 13 mm."
+     }
+    ]
+   }
+  ]
+ }
+}

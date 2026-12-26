@@ -1,0 +1,16 @@
+p='karty_tresc.py'; s=open(p,encoding='utf-8').read()
+def r(a,b):
+    global s
+    assert s.count(a)==1,(a,s.count(a)); s=s.replace(a,b)
+r("Są one właściwymi gruczołami ściany, w odróżnieniu od dużych skupisk leżących przy samym żołądku.","Nie należy ich mylić z dużymi skupiskami leżącymi przy samym żołądku.")
+r("Podział dotyczy błony mięśniowej, a nie mięśniówki blaszki błony śluzowej, która w przełyku jest gładka.","Na samym dole perystaltyka pracuje więc wyłącznie mięśniami gładkimi.")
+r("Po tej przebudowie komórka wygląda jak czynny narząd wydzielniczy z mnóstwem wypustek.","Komórka ma wtedy mnóstwo wypustek skierowanych do wnętrza kanalików.")
+r("Sam kwas też wtedy powstaje słabiej, bo produkuje go ta sama komórka.","Ta sama komórka wytwarza też kwas solny, ale w opisie niedokrwistości rozstrzyga brak czynnika wewnętrznego.")
+r(" Substancja P jest drugim produktem tych komórek, często pomijanym w zadaniach."," Substancja P jest drugim produktem tych komórek i łatwo o niej zapomnieć.")
+r("Ruch treści w jelicie jest wtedy szybszy niż zwykle.","Przy rakowiaku nasilają się więc przede wszystkim ruchy jelit.")
+r(" Wszystkie te przyczyny albo dodają agresji, albo osłabiają osłonę.","")
+r("Są to fałdy błony śluzowej i podśluzowej, widoczne gołym okiem w pustym narządzie.","Ich obecność to cecha pustego, nierozciągniętego narządu.")
+r(" Ich rytmiczne skurcze mieszają treść, lecz o tym wiesz już ze szkoły."," Granice między nimi są słabo zaznaczone, więc na przekroju łatwo je przeoczyć.")
+r("Obie substancje dopasowują więc wydzielanie soków do tego, co trafiło do jelita.","Tabela 15-1 zestawia to w rubrykach: co dany hormon pobudza i co hamuje.")
+r("Znamy go także jako sygnał z jelita, który przygotowuje trzustkę na wchłanianie pokarmu.","Te komórki działają więc z jelita i na trzustkę, i na żołądek.")
+open(p,'w',encoding='utf-8').write(s)

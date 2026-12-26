@@ -1,0 +1,86 @@
+[
+ {
+  "id": "k-16-torebka-slinianek",
+  "zast": [
+   "k-16-torebka-slinianek"
+  ],
+  "powod": "temat mało ważny na kolokwium (ogólny zrąb gruczołu)",
+  "temat_zyje_w": "k-16-przewody-slinianek"
+ },
+ {
+  "id": "k-16-sluz-mucyny",
+  "zast": [
+   "k-16-sluz-mucyny",
+   "k-16-slinotok"
+  ],
+  "powod": "powtórka: mucyny są w karcie o komórce śluzowej, ślinotok w karcie o suchości",
+  "temat_zyje_w": "k-16-komorki-sluzowe"
+ },
+ {
+  "id": "k-20-wyspy-gdzie",
+  "zast": [
+   "k-20-wyspy-gdzie"
+  ],
+  "powod": "rozdz. 20, poza zakresem gry",
+  "temat_zyje_w": "k-16-trzustka"
+ },
+ {
+  "id": "k-20-wyspa",
+  "zast": [
+   "k-20-wyspa"
+  ],
+  "powod": "rozdz. 20, poza zakresem gry; o wyspach z rozdz. 16 mówi karta trzustki",
+  "temat_zyje_w": "k-16-trzustka"
+ },
+ {
+  "id": "k-20-komorki-a",
+  "zast": [
+   "k-20-komorki-a"
+  ],
+  "powod": "rozdz. 20, poza zakresem gry",
+  "temat_zyje_w": "k-16-trzustka"
+ },
+ {
+  "id": "k-20-komorki-d",
+  "zast": [
+   "k-20-komorki-d",
+   "k-20-komorki-pp"
+  ],
+  "powod": "rozdz. 20; zostaje somatostatyna z tab. 15-1 w karcie trzustki",
+  "temat_zyje_w": "k-16-trzustka"
+ },
+ {
+  "id": "k-20-komorki-b",
+  "zast": [
+   "k-20-komorki-b",
+   "k-20-cukrzyca"
+  ],
+  "powod": "rozdz. 20, poza zakresem gry",
+  "temat_zyje_w": "k-16-trzustka"
+ },
+ {
+  "id": "k-20-naczynia-wyspy",
+  "zast": [
+   "k-20-naczynia-wyspy"
+  ],
+  "powod": "rozdz. 20, poza zakresem gry",
+  "temat_zyje_w": "k-16-trzustka"
+ },
+ {
+  "id": "k-20-hormony-wyspy",
+  "zast": [
+   "k-20-hormony-wyspy"
+  ],
+  "powod": "rozdz. 20, poza zakresem gry",
+  "temat_zyje_w": "k-16-trzustka"
+ },
+ {
+  "id": "k-20-krew-z-wyspy",
+  "zast": [
+   "k-20-okienka",
+   "k-20-krew-z-wyspy"
+  ],
+  "powod": "rozdz. 20, poza zakresem gry",
+  "temat_zyje_w": "k-16-trzustka"
+ }
+]

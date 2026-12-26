@@ -1,0 +1,6488 @@
+{
+ "worlds": [
+  {
+   "id": "ustna",
+   "name": "Jama ustna i gardło",
+   "icon": "tooth",
+   "color": "m",
+   "h": "zęby, język, podniebienie, gardło",
+   "lead": "Ściana przewodu pokarmowego, jama ustna, zęby, ślinianki, język, podniebienie i gardło.",
+   "sections": [
+    {
+     "id": "ustna-sciana",
+     "name": "Ściana przewodu pokarmowego, jama ustna, wargi, policzki, dziąsła",
+     "src": "Bochenek, t. III, s. 13–15, 18–20, 30–37",
+     "items": [
+      {
+       "pl": "błona śluzowa",
+       "la": "tunica mucosa",
+       "en": "~Mucosa"
+      },
+      {
+       "pl": "tkanka podśluzowa",
+       "la": "tela submucosa",
+       "en": "~Submucosa"
+      },
+      {
+       "pl": "grudki limfatyczne samotne",
+       "la": "noduli lymphatici solitarii",
+       "en": "~Solitary lymphoid nodules"
+      },
+      {
+       "pl": "grudki limfatyczne skupione",
+       "la": "noduli lymphatici aggregati",
+       "en": "~Aggregated lymphoid nodules"
+      },
+      {
+       "pl": "błona mięśniowa",
+       "la": "tunica muscularis",
+       "en": "~Muscular layer"
+      },
+      {
+       "pl": "warstwa okrężna",
+       "la": "stratum circulare",
+       "en": "~Circular layer"
+      },
+      {
+       "pl": "warstwa podłużna",
+       "la": "stratum longitudinale",
+       "en": "~Longitudinal layer"
+      },
+      {
+       "pl": "błona surowicza",
+       "la": "tunica serosa",
+       "en": "~Serosa"
+      },
+      {
+       "pl": "błona zewnętrzna",
+       "la": "tunica externa",
+       "sla": [
+        "tunica adventitia"
+       ],
+       "en": "~Adventitia"
+      },
+      {
+       "pl": "jama ustna",
+       "la": "cavum oris",
+       "en": "Oral cavity"
+      },
+      {
+       "pl": "szpara ustna",
+       "la": "rima oris",
+       "en": "Oral opening",
+       "sen": [
+        "Oral fissure"
+       ]
+      },
+      {
+       "pl": "cieśń gardła",
+       "la": "isthmus faucium",
+       "en": "Isthmus of fauces",
+       "sen": [
+        "Oropharyngeal isthmus"
+       ]
+      },
+      {
+       "pl": "jama ustna właściwa",
+       "la": "cavum oris proprium",
+       "en": "Oral cavity proper"
+      },
+      {
+       "pl": "przedsionek jamy ustnej",
+       "la": "vestibulum oris",
+       "en": "Oral vestibule"
+      },
+      {
+       "pl": "przestrzeń zazębowa",
+       "la": "spatium retrodentale",
+       "en": "~Retrodental space"
+      },
+      {
+       "pl": "sklepienie przedsionka górne",
+       "la": "fornix vestibuli superior",
+       "en": "~Superior fornix of oral vestibule"
+      },
+      {
+       "pl": "sklepienie przedsionka dolne",
+       "la": "fornix vestibuli inferior",
+       "en": "~Inferior fornix of oral vestibule"
+      },
+      {
+       "pl": "wędzidełko wargi górnej",
+       "la": "frenulum labii superioris",
+       "en": "Frenulum of upper lip",
+       "sen": [
+        "Frenulum of superior lip"
+       ]
+      },
+      {
+       "pl": "wędzidełko wargi dolnej",
+       "la": "frenulum labii inferioris",
+       "en": "Frenulum of lower lip",
+       "sen": [
+        "Frenulum of inferior lip"
+       ]
+      },
+      {
+       "pl": "jama policzkowa",
+       "la": "cavum buccale",
+       "en": "~Buccal cavity"
+      },
+      {
+       "pl": "wargi",
+       "la": "labia oris",
+       "en": "Lips"
+      },
+      {
+       "pl": "kąty ust",
+       "la": "anguli oris",
+       "en": "Angle of mouth"
+      },
+      {
+       "pl": "bruzdy nosowo-wargowe",
+       "la": "sulci nasolabiales",
+       "en": "Nasolabial sulcus"
+      },
+      {
+       "pl": "bruzda bródkowo-wargowa",
+       "la": "sulcus mentolabialis",
+       "en": "Mentolabial sulcus"
+      },
+      {
+       "pl": "rynienka wargowa",
+       "la": "philtrum",
+       "en": "Philtrum"
+      },
+      {
+       "pl": "część pośrednia",
+       "la": "pars intermedia",
+       "spl": [
+        "czerwień wargi"
+       ],
+       "en": "~Vermilion of lip"
+      },
+      {
+       "pl": "guzek wargi górnej",
+       "la": "tuberculum labii superioris",
+       "en": "Tubercle of upper lip",
+       "sen": [
+        "Tubercle of superior lip"
+       ]
+      },
+      {
+       "pl": "gruczoły wargowe",
+       "la": "glandulae labiales",
+       "en": "Labial glands"
+      },
+      {
+       "pl": "część kosmkowata",
+       "la": "pars villosa",
+       "en": "~Villous part of lip"
+      },
+      {
+       "pl": "policzki",
+       "la": "buccae",
+       "en": "Cheek"
+      },
+      {
+       "pl": "poduszeczka tłuszczowa",
+       "la": "corpus adiposum buccae",
+       "en": "Buccal fat pad"
+      },
+      {
+       "pl": "powięź policzkowo-gardłowa",
+       "la": "fascia buccopharyngea",
+       "en": "Buccopharyngeal fascia"
+      },
+      {
+       "pl": "gruczoły policzkowe",
+       "la": "glandulae buccales",
+       "en": "Buccal glands"
+      },
+      {
+       "pl": "gruczoły trzonowe",
+       "la": "glandulae molares",
+       "en": "Molar glands"
+      },
+      {
+       "pl": "brodawka ślinowa górna",
+       "la": "papilla salivaris superior",
+       "en": "Papilla of parotid duct"
+      },
+      {
+       "pl": "dziąsła",
+       "la": "gingivae",
+       "en": "Gingiva",
+       "sen": [
+        "Gum"
+       ]
+      },
+      {
+       "pl": "brodawki międzyzębowe",
+       "la": "papillae interdentales",
+       "en": "Gingival papilla",
+       "sen": [
+        "Interdental papilla"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ustna-zeby",
+     "name": "Zęby",
+     "src": "Bochenek, t. III, s. 38–41, 52–54, 67, 72–73, 82",
+     "items": [
+      {
+       "pl": "zęby",
+       "la": "dentes",
+       "en": "Teeth"
+      },
+      {
+       "pl": "zęby mleczne",
+       "la": "dentes lactei",
+       "spl": [
+        "zęby doczesne",
+        "zęby nietrwałe"
+       ],
+       "sla": [
+        "dentes decidui",
+        "dentes caduci"
+       ],
+       "en": "Deciduous teeth"
+      },
+      {
+       "pl": "zęby stałe",
+       "la": "dentes permanentes",
+       "spl": [
+        "zęby trwałe"
+       ],
+       "en": "Permanent teeth"
+      },
+      {
+       "pl": "korona zęba",
+       "la": "corona dentis",
+       "en": "Crown of tooth"
+      },
+      {
+       "pl": "szkliwo",
+       "la": "substantia adamantina",
+       "en": "Enamel"
+      },
+      {
+       "pl": "korzeń zęba",
+       "la": "radix dentis",
+       "en": "Root of tooth"
+      },
+      {
+       "pl": "wierzchołek korzenia",
+       "la": "apex radicis dentis",
+       "spl": [
+        "szczyt korzenia"
+       ],
+       "en": "Root apex"
+      },
+      {
+       "pl": "szyjka zęba",
+       "la": "collum dentis",
+       "en": "Neck of tooth",
+       "sen": [
+        "Cervical margin of tooth"
+       ]
+      },
+      {
+       "pl": "kostniwo",
+       "la": "substantia ossea",
+       "spl": [
+        "cement"
+       ],
+       "sla": [
+        "cementum"
+       ],
+       "en": "Cement",
+       "sen": [
+        "Cementum"
+       ]
+      },
+      {
+       "pl": "zębina",
+       "la": "substantia eburnea",
+       "en": "Dentine"
+      },
+      {
+       "pl": "komora zęba",
+       "la": "cavum dentis",
+       "spl": [
+        "komora miazgi"
+       ],
+       "sla": [
+        "cavum pulpae"
+       ],
+       "en": "Pulp cavity"
+      },
+      {
+       "pl": "kanał korzenia",
+       "la": "canalis radicis dentis",
+       "spl": [
+        "przewód korzeniowy"
+       ],
+       "en": "Root canal",
+       "sen": [
+        "Pulp canal"
+       ]
+      },
+      {
+       "pl": "otwór szczytowy",
+       "la": "foramen apicis dentis",
+       "en": "Apical foramen"
+      },
+      {
+       "pl": "miazga zęba",
+       "la": "pulpa dentis",
+       "en": "Dental pulp"
+      },
+      {
+       "pl": "ozębna",
+       "la": "periodontium",
+       "spl": [
+        "okostna zębodołowa"
+       ],
+       "sla": [
+        "periosteum alveolare"
+       ],
+       "en": "Periodontium"
+      },
+      {
+       "pl": "wklinowanie",
+       "la": "gomphosis",
+       "en": "Gomphosis",
+       "sen": [
+        "Socket joint"
+       ]
+      },
+      {
+       "pl": "więzadło zębodołowo-zębowe",
+       "la": "ligamentum alveolodentale",
+       "en": "~Alveolodental ligament"
+      },
+      {
+       "pl": "zęby sieczne",
+       "la": "dentes incisivi",
+       "spl": [
+        "siekacze"
+       ],
+       "en": "Incisor tooth"
+      },
+      {
+       "pl": "kły",
+       "la": "dentes canini",
+       "en": "Canine tooth"
+      },
+      {
+       "pl": "zęby przedtrzonowe",
+       "la": "dentes praemolares",
+       "spl": [
+        "przedtrzonowce"
+       ],
+       "en": "Premolar tooth"
+      },
+      {
+       "pl": "zęby trzonowe",
+       "la": "dentes molares",
+       "en": "Molar tooth"
+      },
+      {
+       "pl": "zęby mądrości",
+       "la": "dentes sapientiae",
+       "en": "Third molar tooth",
+       "sen": [
+        "Wisdom tooth"
+       ]
+      },
+      {
+       "pl": "powierzchnia żucia",
+       "la": "facies masticatoria",
+       "en": "Occlusial surface of tooth"
+      },
+      {
+       "pl": "powierzchnia zewnętrzna",
+       "la": "facies externa",
+       "sla": [
+        "facies vestibularis"
+       ],
+       "en": "Vestibular surface of tooth"
+      },
+      {
+       "pl": "powierzchnia wargowa",
+       "la": "facies labialis",
+       "en": "Labial surface of tooth"
+      },
+      {
+       "pl": "powierzchnia policzkowa",
+       "la": "facies buccalis",
+       "en": "Buccal surface of tooth"
+      },
+      {
+       "pl": "powierzchnia wewnętrzna",
+       "la": "facies interna",
+       "sla": [
+        "facies oralis"
+       ],
+       "en": "~Internal surface of tooth"
+      },
+      {
+       "pl": "powierzchnia podniebienna",
+       "la": "facies palatina",
+       "en": "Palatal surface of tooth"
+      },
+      {
+       "pl": "powierzchnia językowa",
+       "la": "facies lingualis",
+       "en": "Lingual surface of tooth"
+      },
+      {
+       "pl": "powierzchnie styczne",
+       "la": "facies contactus",
+       "en": "Approximal surface of tooth",
+       "sen": [
+        "Interproximal surface of tooth"
+       ]
+      },
+      {
+       "pl": "powierzchnia przyśrodkowa",
+       "la": "facies medialis",
+       "en": "Mesial surface of tooth"
+      },
+      {
+       "pl": "powierzchnia przednia",
+       "la": "facies anterior",
+       "en": "Mesial surface of tooth"
+      },
+      {
+       "pl": "powierzchnia boczna",
+       "la": "facies lateralis",
+       "en": "Distal surface of tooth"
+      },
+      {
+       "pl": "powierzchnia dalsza",
+       "la": "facies distalis",
+       "spl": [
+        "powierzchnia tylna"
+       ],
+       "sla": [
+        "facies posterior"
+       ],
+       "en": "Distal surface of tooth"
+      },
+      {
+       "pl": "guzek zębowy",
+       "la": "tuberculum dentale",
+       "en": "~Dental tubercle"
+      },
+      {
+       "pl": "zwarcie zębów",
+       "la": "occlusio dentis",
+       "en": "~Dental occlusion"
+      }
+     ]
+    },
+    {
+     "id": "ustna-sliniaki",
+     "name": "Gruczoły ślinowe i język",
+     "src": "Bochenek, t. III, s. 84–93, 99, 102–116",
+     "items": [
+      {
+       "pl": "ślinianka przyuszna",
+       "la": "glandula parotis",
+       "spl": [
+        "przyusznica"
+       ],
+       "en": "Parotid gland"
+      },
+      {
+       "pl": "przewód ślinianki przyusznej",
+       "la": "ductus parotideus",
+       "spl": [
+        "przewód przyuszniczy"
+       ],
+       "en": "Parotid duct"
+      },
+      {
+       "pl": "ślinianka przyuszna dodatkowa",
+       "la": "glandula parotis accessoria",
+       "en": "Accessory parotid gland"
+      },
+      {
+       "pl": "ślinianka podszczękowa",
+       "la": "glandula submaxillaris",
+       "spl": [
+        "ślinianka podżuchwowa"
+       ],
+       "sla": [
+        "glandula submandibularis"
+       ],
+       "en": "Submandibular gland",
+       "sen": [
+        "Submaxillary gland"
+       ]
+      },
+      {
+       "pl": "przewód ślinianki podszczękowej",
+       "la": "ductus submaxillaris",
+       "en": "Submandibular duct",
+       "sen": [
+        "Submaxillary duct"
+       ]
+      },
+      {
+       "pl": "brodawka podjęzykowa",
+       "la": "papilla sublingualis",
+       "spl": [
+        "mięsko podjęzykowe"
+       ],
+       "sla": [
+        "caruncula sublingualis"
+       ],
+       "en": "Sublingual caruncle"
+      },
+      {
+       "pl": "ślinianka podjęzykowa",
+       "la": "glandula sublingualis",
+       "en": "Sublingual gland"
+      },
+      {
+       "pl": "fałd podjęzykowy",
+       "la": "plica sublingualis",
+       "en": "Sublingual fold"
+      },
+      {
+       "pl": "ślinianka podjęzykowa większa",
+       "la": "glandula sublingualis major",
+       "en": "~Major sublingual gland"
+      },
+      {
+       "pl": "ślinianki podjęzykowe mniejsze",
+       "la": "glandulae sublinguales minores",
+       "en": "~Minor sublingual glands"
+      },
+      {
+       "pl": "przewody podjęzykowe mniejsze",
+       "la": "ductus sublinguales minores",
+       "en": "Minor sublingual ducts"
+      },
+      {
+       "pl": "przewód podjęzykowy większy",
+       "la": "ductus sublingualis major",
+       "en": "Major sublingual duct"
+      },
+      {
+       "pl": "język",
+       "la": "lingua",
+       "sla": [
+        "glossa"
+       ],
+       "en": "Tongue"
+      },
+      {
+       "pl": "trzon języka",
+       "la": "corpus linguae",
+       "en": "Body of tongue"
+      },
+      {
+       "pl": "wierzchołek języka",
+       "la": "apex linguae",
+       "spl": [
+        "koniec języka"
+       ],
+       "en": "Apex of tongue",
+       "sen": [
+        "Tip of tongue"
+       ]
+      },
+      {
+       "pl": "nasada języka",
+       "la": "basis linguae",
+       "spl": [
+        "korzeń języka"
+       ],
+       "sla": [
+        "radix linguae"
+       ],
+       "en": "Root of tongue"
+      },
+      {
+       "pl": "grzbiet języka",
+       "la": "dorsum linguae",
+       "en": "Dorsum of tongue"
+      },
+      {
+       "pl": "brzegi boczne",
+       "la": "margines laterales linguae",
+       "en": "Margin of tongue"
+      },
+      {
+       "pl": "bruzda graniczna",
+       "la": "sulcus terminalis",
+       "en": "Terminal sulcus of tongue"
+      },
+      {
+       "pl": "otwór ślepy",
+       "la": "foramen caecum linguae",
+       "en": "Foramen caecum of tongue",
+       "sen": [
+        "Foramen cecum of tongue"
+       ]
+      },
+      {
+       "pl": "bruzda pośrodkowa języka",
+       "la": "sulcus medianus linguae",
+       "en": "Median sulcus of tongue",
+       "sen": [
+        "Midline groove of tongue"
+       ]
+      },
+      {
+       "pl": "wędzidełko języka",
+       "la": "frenulum linguae",
+       "en": "Lingual frenulum",
+       "sen": [
+        "Frenulum of tongue",
+        "Frenum of tongue"
+       ]
+      },
+      {
+       "pl": "fałdy strzępiaste",
+       "la": "plicae fimbriatae",
+       "en": "Fimbriated fold"
+      },
+      {
+       "pl": "rozcięgno języka",
+       "la": "aponeurosis linguae",
+       "en": "Lingual aponeurosis"
+      },
+      {
+       "pl": "przegroda języka",
+       "la": "septum linguae",
+       "en": "Lingual septum"
+      },
+      {
+       "pl": "brodawki językowe",
+       "la": "papillae linguales",
+       "en": "Lingual papillae",
+       "sen": [
+        "Papillae of tongue"
+       ]
+      },
+      {
+       "pl": "brodawki nitkowate",
+       "la": "papillae filiformes",
+       "en": "Filiform papillae"
+      },
+      {
+       "pl": "brodawki stożkowate",
+       "la": "papillae conicae",
+       "en": "~Conical papillae"
+      },
+      {
+       "pl": "brodawki grzybowate",
+       "la": "papillae fungiformes",
+       "en": "Fungiform papillae"
+      },
+      {
+       "pl": "brodawki okolone",
+       "la": "papillae vallatae",
+       "sla": [
+        "papillae circumvallatae"
+       ],
+       "en": "Vallate papillae"
+      },
+      {
+       "pl": "brodawki liściaste",
+       "la": "papillae foliatae",
+       "en": "Foliate papillae"
+      },
+      {
+       "pl": "fałd językowo-nagłośniowy pośrodkowy",
+       "la": "plica glossoepiglottica mediana",
+       "en": "Median glosso-epiglottic fold",
+       "sen": [
+        "Median glossoepiglottic fold"
+       ]
+      },
+      {
+       "pl": "fałd językowo-nagłośniowy boczny",
+       "la": "plica glossoepiglottica lateralis",
+       "en": "Lateral glosso-epiglottic fold",
+       "sen": [
+        "Lateral glossoepiglottic fold"
+       ]
+      },
+      {
+       "pl": "dołek nagłośniowy",
+       "la": "vallecula epiglottica",
+       "en": "Epiglottic vallecula"
+      },
+      {
+       "pl": "migdałek językowy",
+       "la": "tonsilla lingualis",
+       "en": "Lingual tonsil"
+      },
+      {
+       "pl": "mieszki językowe",
+       "la": "folliculi linguales",
+       "en": "~Lingual follicles"
+      },
+      {
+       "pl": "gruczoły języka",
+       "la": "glandulae linguales",
+       "en": "Lingual glands"
+      },
+      {
+       "pl": "gruczoł językowy przedni",
+       "la": "glandula lingualis anterior",
+       "en": "~Anterior lingual gland"
+      },
+      {
+       "pl": "mięsień bródkowo-językowy",
+       "la": "musculus genioglossus",
+       "en": "Genioglossus muscle"
+      },
+      {
+       "pl": "mięsień gnykowo-językowy",
+       "la": "musculus hyoglossus",
+       "en": "Hyoglossus muscle"
+      },
+      {
+       "pl": "mięsień rylcowo-językowy",
+       "la": "musculus styloglossus",
+       "en": "Styloglossus muscle"
+      },
+      {
+       "pl": "mięsień podłużny górny",
+       "la": "musculus longitudinalis superior",
+       "en": "Superior longitudinal lingual muscle",
+       "sen": [
+        "Superior longitudinal muscle of tongue"
+       ]
+      },
+      {
+       "pl": "mięsień podłużny dolny",
+       "la": "musculus longitudinalis inferior",
+       "en": "Inferior longitudinal lingual muscle",
+       "sen": [
+        "Inferior longitudinal muscle of tongue"
+       ]
+      },
+      {
+       "pl": "mięsień poprzeczny języka",
+       "la": "musculus transversus linguae",
+       "en": "Transversus linguae muscle",
+       "sen": [
+        "Transverse muscle of tongue"
+       ]
+      },
+      {
+       "pl": "mięsień pionowy języka",
+       "la": "musculus verticalis linguae",
+       "en": "Verticalis linguae muscle",
+       "sen": [
+        "Vertical muscle of tongue"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ustna-podniebienie",
+     "name": "Okolica podjęzykowa, podniebienie, migdałek podniebienny",
+     "src": "Bochenek, t. III, s. 119–126, 129–132",
+     "items": [
+      {
+       "pl": "okolica podjęzykowa",
+       "la": "regio sublingualis",
+       "spl": [
+        "okolica zębodołowo-językowa"
+       ],
+       "sla": [
+        "regio alveololingualis"
+       ],
+       "en": "~Sublingual region"
+      },
+      {
+       "pl": "przepona jamy ustnej",
+       "la": "diaphragma oris",
+       "en": "~Oral diaphragm"
+      },
+      {
+       "pl": "podniebienie",
+       "la": "palatum",
+       "en": "Palate"
+      },
+      {
+       "pl": "podniebienie twarde",
+       "la": "palatum durum",
+       "en": "Hard palate"
+      },
+      {
+       "pl": "podniebienie miękkie",
+       "la": "palatum molle",
+       "sla": [
+        "velum palatinum"
+       ],
+       "en": "Soft palate"
+      },
+      {
+       "pl": "brodawka przysieczna",
+       "la": "papilla incisiva",
+       "en": "Incisive papilla"
+      },
+      {
+       "pl": "szew podniebienia",
+       "la": "raphe palati",
+       "en": "Palatine raphe"
+      },
+      {
+       "pl": "fałdy podniebienne poprzeczne",
+       "la": "plicae palatinae transversae",
+       "en": "Transverse palatine folds",
+       "sen": [
+        "Palatine rugae"
+       ]
+      },
+      {
+       "pl": "gruczoły podniebienne",
+       "la": "glandulae palatinae",
+       "en": "Palatine glands"
+      },
+      {
+       "pl": "języczek",
+       "la": "uvula",
+       "en": "Uvula of palate"
+      },
+      {
+       "pl": "łuk językowo-podniebienny",
+       "la": "arcus glossopalatinus",
+       "en": "Palatoglossal arch",
+       "sen": [
+        "Palatoglossal fold",
+        "Anterior pillar of fauces"
+       ]
+      },
+      {
+       "pl": "łuk gardłowo-podniebienny",
+       "la": "arcus pharyngopalatinus",
+       "en": "Palatopharyngeal arch",
+       "sen": [
+        "Palatopharyngeal fold",
+        "Posterior pillar of fauces"
+       ]
+      },
+      {
+       "pl": "rozcięgno podniebienne",
+       "la": "aponeurosis palatina",
+       "en": "Palatine aponeurosis"
+      },
+      {
+       "pl": "migdałek podniebienny",
+       "la": "tonsilla palatina",
+       "en": "Palatine tonsil"
+      },
+      {
+       "pl": "dół nadmigdałkowy",
+       "la": "fossa supratonsillaris",
+       "en": "Supratonsillar fossa"
+      },
+      {
+       "pl": "fałd trójkątny",
+       "la": "plica triangularis",
+       "en": "Triangular fold"
+      },
+      {
+       "pl": "dołki migdałkowe",
+       "la": "fossulae tonsillares",
+       "en": "Pits of palatine tonsil",
+       "sen": [
+        "Tonsillar pits of palatine tonsil"
+       ]
+      },
+      {
+       "pl": "naprężacz podniebienia",
+       "la": "musculus tensor veli palatini",
+       "en": "Tensor veli palatini",
+       "sen": [
+        "Tensor veli palatini muscle"
+       ]
+      },
+      {
+       "pl": "dźwigacz podniebienia",
+       "la": "musculus levator veli palatini",
+       "en": "Levator veli palatini",
+       "sen": [
+        "Levator veli palatini muscle"
+       ]
+      },
+      {
+       "pl": "mięsień językowo-podniebienny",
+       "la": "musculus glossopalatinus",
+       "en": "Palatoglossus muscle"
+      },
+      {
+       "pl": "mięsień gardłowo-podniebienny",
+       "la": "musculus pharyngopalatinus",
+       "en": "Palatopharyngeus muscle"
+      },
+      {
+       "pl": "mięsień języczka",
+       "la": "musculus uvulae",
+       "en": "Musculus uvulae"
+      }
+     ]
+    },
+    {
+     "id": "ustna-gardlo",
+     "name": "Gardło",
+     "src": "Bochenek, t. III, s. 134–135, 138–149, 153",
+     "items": [
+      {
+       "pl": "gardło",
+       "la": "pharynx",
+       "en": "Pharynx"
+      },
+      {
+       "pl": "sklepienie gardła",
+       "la": "fornix pharyngis",
+       "en": "Vault of pharynx"
+      },
+      {
+       "pl": "część nosowa gardła",
+       "la": "pars nasalis pharyngis",
+       "sla": [
+        "cavum pharyngonasale",
+        "epipharynx"
+       ],
+       "en": "Nasopharynx"
+      },
+      {
+       "pl": "część ustna gardła",
+       "la": "pars oralis pharyngis",
+       "sla": [
+        "cavum pharyngoorale",
+        "mesopharynx"
+       ],
+       "en": "Oropharynx"
+      },
+      {
+       "pl": "część krtaniowa gardła",
+       "la": "pars laryngea pharyngis",
+       "sla": [
+        "cavum pharyngolaryngeum",
+        "hypopharynx"
+       ],
+       "en": "Laryngopharynx",
+       "sen": [
+        "Hypopharynx"
+       ]
+      },
+      {
+       "pl": "jama gardła",
+       "la": "cavum pharyngis",
+       "en": "Cavity of pharynx"
+      },
+      {
+       "pl": "ujście gardłowe trąbki słuchowej",
+       "la": "ostium pharyngeum tubae auditivae",
+       "en": "Pharyngeal opening of auditory tube"
+      },
+      {
+       "pl": "warga przednia",
+       "la": "labium anterius",
+       "en": "~Anterior lip of pharyngeal opening of auditory tube"
+      },
+      {
+       "pl": "fałd trąbkowo-podniebienny",
+       "la": "plica salpingopalatina",
+       "en": "Salpingopalatine fold"
+      },
+      {
+       "pl": "warga tylna",
+       "la": "labium posterius",
+       "en": "~Posterior lip of pharyngeal opening of auditory tube"
+      },
+      {
+       "pl": "wał trąbkowy",
+       "la": "torus tubarius",
+       "en": "Torus tubarius"
+      },
+      {
+       "pl": "fałd trąbkowo-gardłowy",
+       "la": "plica salpingopharyngea",
+       "en": "Salpingopharyngeal fold"
+      },
+      {
+       "pl": "fałd dźwigacza",
+       "la": "plica musculi levatoris",
+       "en": "Torus levatorius"
+      },
+      {
+       "pl": "zachyłek gardłowy",
+       "la": "recessus pharyngeus",
+       "en": "Pharyngeal recess"
+      },
+      {
+       "pl": "migdałek gardłowy",
+       "la": "tonsilla pharyngea",
+       "spl": [
+        "migdałek trzeci"
+       ],
+       "sla": [
+        "tonsilla tertia"
+       ],
+       "en": "Pharyngeal tonsil"
+      },
+      {
+       "pl": "kaletka gardłowa",
+       "la": "bursa pharyngea",
+       "en": "~Pharyngeal bursa"
+      },
+      {
+       "pl": "przysadka gardłowa",
+       "la": "hypophysis pharyngea",
+       "en": "Pharyngeal hypophysis"
+      },
+      {
+       "pl": "migdałek trąbkowy",
+       "la": "tonsilla tubaria",
+       "en": "Tubal tonsil"
+      },
+      {
+       "pl": "fałd gardłowo-nagłośniowy",
+       "la": "plica pharyngoepiglottica",
+       "en": "~Pharyngo-epiglottic fold"
+      },
+      {
+       "pl": "zachyłek gruszkowaty",
+       "la": "recessus piriformis",
+       "en": "Piriform recess",
+       "sen": [
+        "Piriform fossa",
+        "Piriform sinus"
+       ]
+      },
+      {
+       "pl": "fałd nerwu krtaniowego",
+       "la": "plica nervi laryngei",
+       "en": "Fold of superior laryngeal nerve"
+      },
+      {
+       "pl": "gruczoły gardłowe",
+       "la": "glandulae pharyngeae",
+       "en": "Pharyngeal glands"
+      },
+      {
+       "pl": "błona włóknista",
+       "la": "tunica fibrosa",
+       "en": "Submucosa of pharynx",
+       "sen": [
+        "Submucosal layer of pharynx"
+       ]
+      },
+      {
+       "pl": "błona gardłowo-podstawna",
+       "la": "membrana pharyngobasilaris",
+       "spl": [
+        "powięź gardłowo-podstawna"
+       ],
+       "sla": [
+        "fascia pharyngobasilaris"
+       ],
+       "en": "Pharyngobasilar fascia"
+      },
+      {
+       "pl": "powięź sprężysta",
+       "la": "fascia elastica",
+       "en": "~Elastic fascia"
+      },
+      {
+       "pl": "zwieracze gardła",
+       "la": "constrictores pharyngis",
+       "en": "~Pharyngeal constrictors"
+      },
+      {
+       "pl": "dźwigacze gardła",
+       "la": "levatores pharyngis",
+       "en": "~Pharyngeal elevators"
+      },
+      {
+       "pl": "szew gardła",
+       "la": "raphe pharyngis",
+       "en": "Pharyngeal raphe"
+      },
+      {
+       "pl": "zwieracz gardła dolny",
+       "la": "musculus constrictor pharyngis inferior",
+       "sla": [
+        "musculus laryngopharyngeus"
+       ],
+       "en": "Inferior pharyngeal constrictor",
+       "sen": [
+        "Inferior constrictor muscle of pharynx"
+       ]
+      },
+      {
+       "pl": "zwieracz gardła środkowy",
+       "la": "musculus constrictor pharyngis medius",
+       "sla": [
+        "musculus hyopharyngeus"
+       ],
+       "en": "Middle pharyngeal constrictor",
+       "sen": [
+        "Middle constrictor muscle of pharynx"
+       ]
+      },
+      {
+       "pl": "zwieracz gardła górny",
+       "la": "musculus constrictor pharyngis superior",
+       "sla": [
+        "musculus cephalopharyngeus"
+       ],
+       "en": "Superior pharyngeal constrictor",
+       "sen": [
+        "Superior constrictor muscle of pharynx"
+       ]
+      },
+      {
+       "pl": "mięsień trąbkowo-gardłowy",
+       "la": "musculus salpingopharyngeus",
+       "en": "Salpingopharyngeus muscle"
+      },
+      {
+       "pl": "mięsień rylcowo-gardłowy",
+       "la": "musculus stylopharyngeus",
+       "en": "Stylopharyngeus muscle"
+      },
+      {
+       "pl": "powięź gardłowa",
+       "la": "fascia pharyngea",
+       "en": "~Pharyngeal fascia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "przewod",
+   "name": "Przełyk, żołądek, jelita",
+   "icon": "stomach",
+   "color": "t",
+   "h": "od przełyku po odbytnicę",
+   "lead": "Przełyk, żołądek, jelito cienkie i jelito grube.",
+   "sections": [
+    {
+     "id": "przewod-zoladek",
+     "name": "Przełyk i żołądek",
+     "src": "Bochenek, t. III, s. 157, 163, 222–225, 230–231, 236, 242–244",
+     "items": [
+      {
+       "pl": "przełyk",
+       "la": "oesophagus",
+       "en": "Oesophagus",
+       "sen": [
+        "Esophagus"
+       ]
+      },
+      {
+       "pl": "gruczoły przełykowe",
+       "la": "glandulae oesophageae",
+       "en": "Oesophageal glands",
+       "sen": [
+        "Esophageal glands"
+       ]
+      },
+      {
+       "pl": "żołądek",
+       "la": "ventriculus",
+       "sla": [
+        "gaster"
+       ],
+       "en": "Stomach"
+      },
+      {
+       "pl": "ściana przednia",
+       "la": "paries anterior",
+       "en": "Anterior wall of stomach"
+      },
+      {
+       "pl": "ściana tylna",
+       "la": "paries posterior",
+       "en": "Posterior wall of stomach"
+      },
+      {
+       "pl": "krzywizna żołądka większa",
+       "la": "curvatura ventriculi major",
+       "en": "Greater curvature of stomach"
+      },
+      {
+       "pl": "krzywizna żołądka mniejsza",
+       "la": "curvatura ventriculi minor",
+       "en": "Lesser curvature of stomach"
+      },
+      {
+       "pl": "wpust",
+       "la": "cardia",
+       "en": "Cardia",
+       "sen": [
+        "Cardiac part",
+        "Cardial part"
+       ]
+      },
+      {
+       "pl": "wcięcie wpustowe",
+       "la": "incisura cardiaca",
+       "en": "Cardiac notch",
+       "sen": [
+        "Cardial notch"
+       ]
+      },
+      {
+       "pl": "dno żołądka",
+       "la": "fundus ventriculi",
+       "spl": [
+        "sklepienie żołądka"
+       ],
+       "sla": [
+        "fornix ventriculi"
+       ],
+       "en": "Fundus of stomach"
+      },
+      {
+       "pl": "część wpustowa",
+       "la": "pars cardiaca",
+       "en": "Cardia",
+       "sen": [
+        "Cardiac part",
+        "Cardial part"
+       ]
+      },
+      {
+       "pl": "trzon żołądka",
+       "la": "corpus ventriculi",
+       "spl": [
+        "ciało żołądka"
+       ],
+       "en": "Body of stomach"
+      },
+      {
+       "pl": "część zstępująca",
+       "la": "pars digestoria",
+       "en": "~Digestive part of stomach"
+      },
+      {
+       "pl": "część odźwiernikowa",
+       "la": "pars pylorica ventriculi",
+       "sla": [
+        "pars egestoria"
+       ],
+       "en": "Pyloric part"
+      },
+      {
+       "pl": "kolano żołądka",
+       "la": "genu ventriculi",
+       "en": "~Knee of stomach"
+      },
+      {
+       "pl": "wcięcie kątowe",
+       "la": "incisura angularis",
+       "en": "Angular incisure",
+       "sen": [
+        "Angular notch"
+       ]
+      },
+      {
+       "pl": "odźwiernik",
+       "la": "pylorus",
+       "en": "Pylorus"
+      },
+      {
+       "pl": "zastawka odźwiernika",
+       "la": "valvula pylori",
+       "en": "~Pyloric valve"
+      },
+      {
+       "pl": "zwieracz odźwiernika",
+       "la": "musculus sphincter pylori",
+       "en": "Pyloric sphincter"
+      },
+      {
+       "pl": "więzadło wątrobno-żołądkowe",
+       "la": "ligamentum hepatogastricum",
+       "en": "Hepatogastric ligament"
+      },
+      {
+       "pl": "więzadło przeponowo-żołądkowe",
+       "la": "ligamentum phrenicogastricum",
+       "en": "Gastrophrenic ligament"
+      },
+      {
+       "pl": "więzadło żołądkowo-śledzionowe",
+       "la": "ligamentum gastrolienale",
+       "en": "Gastrosplenic ligament"
+      },
+      {
+       "pl": "więzadło żołądkowo-okrężnicze",
+       "la": "ligamentum gastrocolicum",
+       "en": "Gastrocolic ligament"
+      },
+      {
+       "pl": "pólka żołądkowe",
+       "la": "areae gastricae",
+       "en": "Gastric areas"
+      },
+      {
+       "pl": "fałdy kosmkowate",
+       "la": "plicae villosae",
+       "en": "Villous folds"
+      },
+      {
+       "pl": "dołeczki żołądkowe",
+       "la": "foveolae gastricae",
+       "en": "Gastric pits"
+      },
+      {
+       "pl": "węzły trzewne",
+       "la": "nodi coeliaci",
+       "en": "Coeliac nodes",
+       "sen": [
+        "Celiac nodes"
+       ]
+      },
+      {
+       "pl": "węzły żołądkowe dolne",
+       "la": "lymphonodi gastrici inferiores",
+       "en": "~Inferior gastric nodes"
+      },
+      {
+       "pl": "węzły trzustkowo-śledzionowe",
+       "la": "lymphonodi pancreaticolienales",
+       "en": "~Pancreaticosplenic nodes"
+      }
+     ]
+    },
+    {
+     "id": "przewod-cienkie",
+     "name": "Jelito cienkie – dwunastnica, jelito czcze i kręte",
+     "src": "Bochenek, t. III, s. 245–247, 251–253, 259, 265",
+     "items": [
+      {
+       "pl": "jelito cienkie",
+       "la": "intestinum tenue",
+       "en": "Small intestine",
+       "sen": [
+        "Small bowel"
+       ]
+      },
+      {
+       "pl": "fałdy okrężne",
+       "la": "plicae circulares",
+       "en": "Circular folds"
+      },
+      {
+       "pl": "kosmki jelitowe",
+       "la": "villi intestinales",
+       "en": "Intestinal villi"
+      },
+      {
+       "pl": "dwunastnica",
+       "la": "duodenum",
+       "en": "Duodenum"
+      },
+      {
+       "pl": "część górna",
+       "la": "pars superior",
+       "en": "Superior part of duodenum"
+      },
+      {
+       "pl": "opuszka",
+       "la": "bulbus duodeni",
+       "en": "Duodenal bulb",
+       "sen": [
+        "Ampulla of duodenum",
+        "First part of duodenum",
+        "Duodenal cap"
+       ]
+      },
+      {
+       "pl": "część zstępująca",
+       "la": "pars descendens",
+       "en": "Descending part of duodenum",
+       "sen": [
+        "Second part of duodenum"
+       ]
+      },
+      {
+       "pl": "zgięcie dwunastnicy górne",
+       "la": "flexura duodeni superior",
+       "en": "Superior duodenal flexure"
+      },
+      {
+       "pl": "zgięcie dwunastnicy dolne",
+       "la": "flexura duodeni inferior",
+       "en": "Inferior duodenal flexure"
+      },
+      {
+       "pl": "część dolna",
+       "la": "pars inferior",
+       "en": "~Inferior part of duodenum"
+      },
+      {
+       "pl": "część pozioma",
+       "la": "pars horizontalis",
+       "en": "Horizontal part of duodenum",
+       "sen": [
+        "Inferior part of duodenum",
+        "Transverse part of duodenum",
+        "Third part of duodenum"
+       ]
+      },
+      {
+       "pl": "część wstępująca",
+       "la": "pars ascendens",
+       "en": "Ascending part of duodenum",
+       "sen": [
+        "Fourth part of duodenum"
+       ]
+      },
+      {
+       "pl": "zgięcie dwunastniczo-jelitowe",
+       "la": "flexura duodenojejunalis",
+       "en": "Duodenojejunal flexure",
+       "sen": [
+        "Duodenojejunal junction"
+       ]
+      },
+      {
+       "pl": "mięsień wieszadłowy dwunastnicy",
+       "la": "musculus suspensorius duodeni",
+       "en": "Suspensory muscle of duodenum",
+       "sen": [
+        "Suspensory ligament of duodenum"
+       ]
+      },
+      {
+       "pl": "fałd podłużny dwunastnicy",
+       "la": "plica longitudinalis duodeni",
+       "en": "Longitudinal fold of duodenum"
+      },
+      {
+       "pl": "brodawka dwunastnicy większa",
+       "la": "papilla duodeni major",
+       "en": "Major duodenal papilla",
+       "sen": [
+        "Greater duodenal papilla"
+       ]
+      },
+      {
+       "pl": "brodawka dwunastnicy mniejsza",
+       "la": "papilla duodeni minor",
+       "en": "Minor duodenal papilla",
+       "sen": [
+        "Lesser duodenal papilla"
+       ]
+      },
+      {
+       "pl": "jelito czcze",
+       "la": "intestinum jejunum",
+       "en": "Jejunum"
+      },
+      {
+       "pl": "jelito kręte",
+       "la": "intestinum ileum",
+       "spl": [
+        "krętnica"
+       ],
+       "en": "Ileum"
+      },
+      {
+       "pl": "brzeg krezkowy",
+       "la": "margo mesenterialis",
+       "en": "~Mesenteric border"
+      },
+      {
+       "pl": "brzeg wolny",
+       "la": "margo liber",
+       "sla": [
+        "margo antimesenterialis"
+       ],
+       "en": "~Free border"
+      },
+      {
+       "pl": "naczynia mleczowe",
+       "la": "vasa chylifera",
+       "en": "~Chyliferous vessels"
+      },
+      {
+       "pl": "pień jelitowy",
+       "la": "truncus intestinalis",
+       "en": "Intestinal lymphatic trunk",
+       "sen": [
+        "Intestinal trunk",
+        "Intestinal lymph trunk"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "przewod-slepe",
+     "name": "Jelito ślepe, wyrostek robaczkowy, okrężnica",
+     "src": "Bochenek, t. III, s. 268–269, 273–279, 282–286, 298",
+     "items": [
+      {
+       "pl": "jelito grube",
+       "la": "intestinum crassum",
+       "en": "Large intestine",
+       "sen": [
+        "Large bowel"
+       ]
+      },
+      {
+       "pl": "jelito ślepe",
+       "la": "intestinum caecum",
+       "spl": [
+        "kiszka ślepa",
+        "kątnica"
+       ],
+       "sla": [
+        "caecum"
+       ],
+       "en": "Caecum",
+       "sen": [
+        "Cecum"
+       ]
+      },
+      {
+       "pl": "zastawka okrężnicy",
+       "la": "valvula coli",
+       "sla": [
+        "valvula ileocaecalis"
+       ],
+       "en": "Ileal orifice",
+       "sen": [
+        "Orifice of ileal papilla"
+       ]
+      },
+      {
+       "pl": "warga górna",
+       "la": "labium superius",
+       "en": "~Upper lip of ileocaecal valve"
+      },
+      {
+       "pl": "warga dolna",
+       "la": "labium inferius",
+       "en": "~Lower lip of ileocaecal valve"
+      },
+      {
+       "pl": "wyrostek robaczkowy",
+       "la": "processus vermiformis",
+       "en": "Vermiform appendix",
+       "sen": [
+        "Appendix"
+       ]
+      },
+      {
+       "pl": "zastawka wyrostka robaczkowego",
+       "la": "valvula processus vermiformis",
+       "en": "Appendicular fold",
+       "sen": [
+        "Valve of vermiform appendix"
+       ]
+      },
+      {
+       "pl": "krezeczka wyrostka robaczkowego",
+       "la": "mesenteriolum processus vermiformis",
+       "en": "Meso-appendix",
+       "sen": [
+        "Mesoappendix"
+       ]
+      },
+      {
+       "pl": "migdałek jelitowy",
+       "la": "tonsilla intestinalis",
+       "en": "~Intestinal tonsil"
+      },
+      {
+       "pl": "tętnica wyrostka robaczkowego",
+       "la": "arteria appendicularis",
+       "en": "Appendicular artery"
+      },
+      {
+       "pl": "okrężnica",
+       "la": "colon",
+       "en": "Colon"
+      },
+      {
+       "pl": "taśmy okrężnicy",
+       "la": "taeniae coli",
+       "en": "Taeniae coli",
+       "sen": [
+        "Teniae coli"
+       ]
+      },
+      {
+       "pl": "taśma swobodna",
+       "la": "taenia libera",
+       "en": "Free taenia",
+       "sen": [
+        "Free tenia"
+       ]
+      },
+      {
+       "pl": "taśma krezkowa",
+       "la": "taenia mesocolica",
+       "en": "Mesocolic taenia",
+       "sen": [
+        "Mesocolic tenia"
+       ]
+      },
+      {
+       "pl": "taśma sieciowa",
+       "la": "taenia omentalis",
+       "en": "Omental taenia",
+       "sen": [
+        "Omental tenia"
+       ]
+      },
+      {
+       "pl": "wypuklenia okrężnicy",
+       "la": "haustra coli",
+       "en": "Haustra of colon",
+       "sen": [
+        "Sacculations of colon"
+       ]
+      },
+      {
+       "pl": "fałdy półksiężycowate",
+       "la": "plicae semilunares",
+       "en": "Semilunar folds of colon"
+      },
+      {
+       "pl": "przyczepki sieciowe",
+       "la": "appendices epiploicae",
+       "en": "Omental appendices",
+       "sen": [
+        "Epiploic appendices",
+        "Fatty appendices of colon"
+       ]
+      },
+      {
+       "pl": "okrężnica wstępująca",
+       "la": "colon ascendens",
+       "en": "Ascending colon"
+      },
+      {
+       "pl": "zgięcie okrężnicy wątrobne",
+       "la": "flexura coli hepatica",
+       "spl": [
+        "zgięcie okrężnicy prawe"
+       ],
+       "sla": [
+        "flexura coli dextra"
+       ],
+       "en": "Right colic flexure",
+       "sen": [
+        "Hepatic flexure"
+       ]
+      },
+      {
+       "pl": "okrężnica poprzeczna",
+       "la": "colon transversum",
+       "en": "Transverse colon"
+      },
+      {
+       "pl": "krezka okrężnicy poprzecznej",
+       "la": "mesocolon transversum",
+       "en": "Transverse mesocolon"
+      },
+      {
+       "pl": "zgięcie okrężnicy śledzionowe",
+       "la": "flexura coli lienalis",
+       "spl": [
+        "zgięcie okrężnicy lewe"
+       ],
+       "sla": [
+        "flexura coli sinistra"
+       ],
+       "en": "Left colic flexure",
+       "sen": [
+        "Splenic flexure",
+        "Lienal flexure"
+       ]
+      },
+      {
+       "pl": "więzadło przeponowo-okrężnicze",
+       "la": "ligamentum phrenicocolicum",
+       "en": "Phrenicocolic ligament"
+      },
+      {
+       "pl": "okrężnica zstępująca",
+       "la": "colon descendens",
+       "en": "Descending colon"
+      },
+      {
+       "pl": "okrężnica esowata",
+       "la": "colon sigmoideum",
+       "spl": [
+        "esica"
+       ],
+       "sla": [
+        "colon s-romanum"
+       ],
+       "en": "Sigmoid colon"
+      },
+      {
+       "pl": "krezka okrężnicy esowatej",
+       "la": "mesocolon sigmoideum",
+       "en": "Sigmoid mesocolon"
+      }
+     ]
+    },
+    {
+     "id": "przewod-odbytnica",
+     "name": "Odbytnica i odbyt",
+     "src": "Bochenek, t. III, s. 286–289, 292–296",
+     "items": [
+      {
+       "pl": "odbytnica",
+       "la": "rectum",
+       "sla": [
+        "intestinum rectum"
+       ],
+       "en": "Rectum"
+      },
+      {
+       "pl": "odbyt",
+       "la": "anus",
+       "en": "Anus"
+      },
+      {
+       "pl": "część miedniczna",
+       "la": "pars pelvina recti",
+       "en": "~Pelvic part of rectum"
+      },
+      {
+       "pl": "część kroczowa",
+       "la": "pars perinealis recti",
+       "sla": [
+        "pars analis recti"
+       ],
+       "en": "Anal canal"
+      },
+      {
+       "pl": "bańka odbytnicy",
+       "la": "ampulla recti",
+       "en": "Rectal ampulla"
+      },
+      {
+       "pl": "zagłębienie odbytniczo-pęcherzowe",
+       "la": "excavatio rectovesicalis",
+       "en": "Recto-vesical pouch",
+       "sen": [
+        "Rectovesical pouch"
+       ]
+      },
+      {
+       "pl": "zagłębienie odbytniczo-maciczne",
+       "la": "excavatio rectouterina",
+       "en": "Recto-uterine pouch",
+       "sen": [
+        "Rectouterine pouch"
+       ]
+      },
+      {
+       "pl": "zachyłki przyodbytnicze",
+       "la": "fossae pararectales",
+       "sla": [
+        "recessus pararectales"
+       ],
+       "en": "Pararectal fossa"
+      },
+      {
+       "pl": "mięsień odbytniczo-guziczny",
+       "la": "musculus rectococcygeus",
+       "en": "Rectococcygeus muscle"
+      },
+      {
+       "pl": "zwieracz odbytu wewnętrzny",
+       "la": "musculus sphincter ani internus",
+       "en": "Internal anal sphincter",
+       "sen": [
+        "Internal anal sphincter muscle"
+       ]
+      },
+      {
+       "pl": "zwieracz odbytu zewnętrzny",
+       "la": "musculus sphincter ani externus",
+       "en": "External anal sphincter",
+       "sen": [
+        "External anal sphincter muscle"
+       ]
+      },
+      {
+       "pl": "fałdy poprzeczne",
+       "la": "plicae transversales recti",
+       "en": "Transverse rectal folds",
+       "sen": [
+        "Transverse folds of rectum"
+       ]
+      },
+      {
+       "pl": "fałdy odbytnicze",
+       "la": "columnae rectales",
+       "spl": [
+        "słupy odbytnicze"
+       ],
+       "en": "Anal columns",
+       "sen": [
+        "Rectal columns"
+       ]
+      },
+      {
+       "pl": "zatoki odbytnicze",
+       "la": "sinus rectales",
+       "en": "Anal sinuses",
+       "sen": [
+        "Rectal sinuses",
+        "Anal crypts"
+       ]
+      },
+      {
+       "pl": "pas fałdów odbytniczych",
+       "la": "zona columnaris",
+       "en": "~Columnar zone"
+      },
+      {
+       "pl": "pas pośredni",
+       "la": "zona intermedia",
+       "en": "~Intermediate zone"
+      },
+      {
+       "pl": "pierścień odbytniczy",
+       "la": "anulus haemorrhoidalis",
+       "en": "~Haemorrhoidal ring"
+      },
+      {
+       "pl": "pas skórny",
+       "la": "zona cutanea",
+       "en": "~Cutaneous zone"
+      },
+      {
+       "pl": "gruczoły kołoodbytowe",
+       "la": "glandulae circumanales",
+       "en": "~Circumanal glands"
+      },
+      {
+       "pl": "fałdy kołoodbytowe",
+       "la": "plicae circumanales",
+       "en": "~Circumanal folds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gruczoly",
+   "name": "Wątroba, trzustka, otrzewna",
+   "icon": "liver",
+   "color": "k",
+   "h": "wielkie gruczoły i otrzewna",
+   "lead": "Wątroba z drogami żółciowymi, trzustka i otrzewna.",
+   "sections": [
+    {
+     "id": "watroba-powierzchnie",
+     "name": "Wątroba – powierzchnie, brzegi, płaty, więzadła",
+     "src": "Bochenek, t. III, s. 172–173, 208–209, 298–309",
+     "items": [
+      {
+       "pl": "wątroba",
+       "la": "hepar",
+       "en": "Liver"
+      },
+      {
+       "pl": "powierzchnia górna",
+       "la": "facies superior",
+       "en": "Superior surface of liver",
+       "sen": [
+        "Superior part of diaphragmatic surface of liver"
+       ]
+      },
+      {
+       "pl": "wycisk sercowy",
+       "la": "impressio cardiaca",
+       "en": "Cardiac impression of liver"
+      },
+      {
+       "pl": "brzeg przedni",
+       "la": "margo anterior",
+       "en": "Inferior border of liver"
+      },
+      {
+       "pl": "wcięcie pępkowe",
+       "la": "incisura umbilicalis",
+       "en": "Notch for ligamentum teres"
+      },
+      {
+       "pl": "wcięcie pęcherzyka żółciowego",
+       "la": "incisura vesicae felleae",
+       "en": "~Notch for gallbladder"
+      },
+      {
+       "pl": "powierzchnia dolna",
+       "la": "facies inferior",
+       "en": "Visceral surface of liver"
+      },
+      {
+       "pl": "dół strzałkowy lewy",
+       "la": "fossa sagittalis sinistra",
+       "en": "~Left sagittal fossa of liver"
+      },
+      {
+       "pl": "dół żyły pępkowej",
+       "la": "fossa venae umbilicalis",
+       "en": "Fissure for ligamentum teres",
+       "sen": [
+        "Fissure for round ligament"
+       ]
+      },
+      {
+       "pl": "dół przewodu żylnego",
+       "la": "fossa ductus venosi",
+       "en": "Fissure for ligamentum venosum"
+      },
+      {
+       "pl": "doły strzałkowe prawe",
+       "la": "fossae sagittales dextrae",
+       "en": "~Right sagittal fossae of liver"
+      },
+      {
+       "pl": "dół pęcherzyka żółciowego",
+       "la": "fossa vesicae felleae",
+       "en": "Fossa for gallbladder"
+      },
+      {
+       "pl": "dół żyły głównej",
+       "la": "fossa venae cavae",
+       "en": "Groove for inferior vena cava"
+      },
+      {
+       "pl": "wrota wątroby",
+       "la": "porta hepatis",
+       "spl": [
+        "wnęka wątroby"
+       ],
+       "sla": [
+        "hilus hepatis"
+       ],
+       "en": "Porta hepatis"
+      },
+      {
+       "pl": "powierzchnia tylna",
+       "la": "facies posterior",
+       "en": "Posterior surface of liver",
+       "sen": [
+        "Posterior part of diaphragmatic surface of liver"
+       ]
+      },
+      {
+       "pl": "brzeg tylny",
+       "la": "margo posterior",
+       "en": "~Posterior border of liver"
+      },
+      {
+       "pl": "guz sieciowy",
+       "la": "tuber omentale",
+       "en": "Omental tuberosity of liver"
+      },
+      {
+       "pl": "wycisk przełykowy",
+       "la": "impressio oesophagea",
+       "en": "Oesophageal impression of liver",
+       "sen": [
+        "Esophageal impression of liver"
+       ]
+      },
+      {
+       "pl": "wycisk żołądkowy",
+       "la": "impressio gastrica",
+       "en": "Gastric impression of liver"
+      },
+      {
+       "pl": "wycisk odźwiernikowy",
+       "la": "impressio pylorica",
+       "en": "~Pyloric impression of liver"
+      },
+      {
+       "pl": "wycisk dwunastniczy",
+       "la": "impressio duodenalis",
+       "en": "Duodenal impression of liver"
+      },
+      {
+       "pl": "wycisk okrężniczy",
+       "la": "impressio colica",
+       "en": "Colic impression of liver"
+      },
+      {
+       "pl": "wycisk nerkowy",
+       "la": "impressio renalis",
+       "en": "Renal impression of liver"
+      },
+      {
+       "pl": "wycisk nadnerczowy",
+       "la": "impressio suprarenalis",
+       "en": "Suprarenal impression of liver"
+      },
+      {
+       "pl": "płat prawy",
+       "la": "lobus dexter",
+       "sla": [
+        "lobus hepatis dexter"
+       ],
+       "en": "Right lobe of liver"
+      },
+      {
+       "pl": "płat lewy",
+       "la": "lobus sinister",
+       "sla": [
+        "lobus hepatis sinister"
+       ],
+       "en": "Left lobe of liver"
+      },
+      {
+       "pl": "płat czworoboczny",
+       "la": "lobus quadratus",
+       "en": "Quadrate lobe"
+      },
+      {
+       "pl": "płat ogoniasty",
+       "la": "lobus caudatus",
+       "en": "Caudate lobe"
+      },
+      {
+       "pl": "wyrostek ogoniasty",
+       "la": "processus caudatus",
+       "en": "Caudate process"
+      },
+      {
+       "pl": "wyrostek brodawkowy",
+       "la": "processus papillaris",
+       "en": "Papillary process"
+      },
+      {
+       "pl": "przyczepek włóknisty",
+       "la": "appendix fibrosa",
+       "en": "Fibrous appendix of liver"
+      },
+      {
+       "pl": "więzadło sierpowate wątroby",
+       "la": "ligamentum falciforme hepatis",
+       "en": "Falciform ligament"
+      },
+      {
+       "pl": "więzadło obłe wątroby",
+       "la": "ligamentum teres hepatis",
+       "en": "Round ligament of liver"
+      },
+      {
+       "pl": "więzadło przewodu żylnego",
+       "la": "ligamentum venosum",
+       "en": "Ligamentum venosum"
+      },
+      {
+       "pl": "więzadło wieńcowe wątroby",
+       "la": "ligamentum coronarium hepatis",
+       "en": "Coronary ligament"
+      },
+      {
+       "pl": "więzadło trójkątne lewe",
+       "la": "ligamentum triangulare sinistrum",
+       "en": "Left triangular ligament"
+      },
+      {
+       "pl": "więzadło trójkątne prawe",
+       "la": "ligamentum triangulare dextrum",
+       "en": "Right triangular ligament"
+      },
+      {
+       "pl": "więzadło wątrobno-przeponowe",
+       "la": "ligamentum hepatophrenicum",
+       "en": "Hepatophrenic ligament"
+      },
+      {
+       "pl": "więzadło wątrobno-nerkowe",
+       "la": "ligamentum hepatorenale",
+       "en": "Hepatorenal ligament"
+      }
+     ]
+    },
+    {
+     "id": "watroba-naczynia",
+     "name": "Naczynia wątroby, drogi żółciowe, trzustka",
+     "src": "Bochenek, t. III, s. 303–305, 320–321, 324–337, 340",
+     "items": [
+      {
+       "pl": "żyła wrotna",
+       "la": "vena portae",
+       "en": "Hepatic portal vein"
+      },
+      {
+       "pl": "tętnica wątrobna właściwa",
+       "la": "arteria hepatica propria",
+       "en": "Proper hepatic artery",
+       "sen": [
+        "Hepatic artery proper"
+       ]
+      },
+      {
+       "pl": "żyły przypępkowe",
+       "la": "venae parumbilicales",
+       "en": "Para-umbilical veins",
+       "sen": [
+        "Paraumbilical veins"
+       ]
+      },
+      {
+       "pl": "żyły wątrobne",
+       "la": "venae hepaticae",
+       "en": "Hepatic veins"
+      },
+      {
+       "pl": "przewód wątrobny",
+       "la": "ductus hepaticus",
+       "en": "Common hepatic duct"
+      },
+      {
+       "pl": "przewód żółciowy wspólny",
+       "la": "ductus choledochus",
+       "en": "Bile duct",
+       "sen": [
+        "Common bile duct"
+       ]
+      },
+      {
+       "pl": "pęcherzyk żółciowy",
+       "la": "vesica fellea",
+       "en": "Gallbladder"
+      },
+      {
+       "pl": "dno",
+       "la": "fundus",
+       "en": "Fundus of gallbladder"
+      },
+      {
+       "pl": "trzon",
+       "la": "corpus",
+       "en": "Corpus of gallbladder"
+      },
+      {
+       "pl": "szyjka",
+       "la": "collum",
+       "en": "Collum of gallbladder"
+      },
+      {
+       "pl": "przewód pęcherzykowy",
+       "la": "ductus cysticus",
+       "en": "Cystic duct"
+      },
+      {
+       "pl": "zastawka wężownicowata",
+       "la": "valvula spiralis",
+       "en": "Spiral fold"
+      },
+      {
+       "pl": "tętnica pęcherzykowa",
+       "la": "arteria cystica",
+       "en": "Cystic artery"
+      },
+      {
+       "pl": "trzustka",
+       "la": "pancreas",
+       "en": "Pancreas"
+      },
+      {
+       "pl": "głowa trzustki",
+       "la": "caput pancreatis",
+       "en": "Head of pancreas"
+      },
+      {
+       "pl": "wcięcie trzustki",
+       "la": "incisura pancreatis",
+       "en": "Pancreatic notch"
+      },
+      {
+       "pl": "wyrostek haczykowaty",
+       "la": "processus uncinatus",
+       "en": "Uncinate process of pancreas"
+      },
+      {
+       "pl": "szyjka",
+       "la": "collum pancreatis",
+       "spl": [
+        "cieśń"
+       ],
+       "sla": [
+        "isthmus pancreatis"
+       ],
+       "en": "Neck of pancreas"
+      },
+      {
+       "pl": "ogon",
+       "la": "cauda",
+       "en": "Tail of pancreas"
+      },
+      {
+       "pl": "przewód trzustkowy",
+       "la": "ductus pancreaticus",
+       "en": "Pancreatic duct"
+      },
+      {
+       "pl": "przewód trzustkowy dodatkowy",
+       "la": "ductus pancreaticus accessorius",
+       "en": "Accessory pancreatic duct"
+      }
+     ]
+    },
+    {
+     "id": "otrzewna-ogolne",
+     "name": "Otrzewna – budowa ogólna, sieci, torba sieciowa",
+     "src": "Bochenek, t. III, s. 167–171, 174–177, 186, 208–213",
+     "items": [
+      {
+       "pl": "jama brzuszna",
+       "la": "cavum abdominis",
+       "en": "Abdominal cavity"
+      },
+      {
+       "pl": "otrzewna",
+       "la": "peritoneum",
+       "en": "Peritoneum"
+      },
+      {
+       "pl": "blaszka ścienna otrzewnej",
+       "la": "peritoneum parietale",
+       "spl": [
+        "otrzewna ścienna"
+       ],
+       "sla": [
+        "lamina parietalis"
+       ],
+       "en": "Parietal peritoneum"
+      },
+      {
+       "pl": "blaszka trzewna otrzewnej",
+       "la": "peritoneum viscerale",
+       "spl": [
+        "otrzewna trzewna"
+       ],
+       "sla": [
+        "lamina visceralis peritonei"
+       ],
+       "en": "Visceral peritoneum"
+      },
+      {
+       "pl": "jama otrzewnej",
+       "la": "cavum peritonei",
+       "en": "Peritoneal cavity"
+      },
+      {
+       "pl": "krezka",
+       "la": "mesenterium",
+       "en": "Mesentery"
+      },
+      {
+       "pl": "nasada krezki",
+       "la": "radix mesenterii",
+       "spl": [
+        "korzeń krezki"
+       ],
+       "en": "Root of mesentery"
+      },
+      {
+       "pl": "tkanka podsurowicza",
+       "la": "tela subserosa",
+       "en": "~Subserosa"
+      },
+      {
+       "pl": "położenie wewnątrzotrzewnowe",
+       "la": "situs intraperitonealis",
+       "en": "~Intraperitoneal position"
+      },
+      {
+       "pl": "położenie zewnątrzotrzewnowe",
+       "la": "situs extraperitonealis",
+       "spl": [
+        "położenie zaotrzewnowe"
+       ],
+       "sla": [
+        "situs retroperitonealis"
+       ],
+       "en": "~Extraperitoneal position"
+      },
+      {
+       "pl": "sieć mniejsza",
+       "la": "omentum minus",
+       "en": "Lesser omentum"
+      },
+      {
+       "pl": "więzadło wątrobno-dwunastnicze",
+       "la": "ligamentum hepatoduodenale",
+       "en": "Hepatoduodenal ligament"
+      },
+      {
+       "pl": "więzadło wątrobno-przełykowe",
+       "la": "ligamentum hepatooesophageum",
+       "en": "Hepato-oesophageal ligament",
+       "sen": [
+        "Hepatoesophageal ligament"
+       ]
+      },
+      {
+       "pl": "więzadło wątrobno-okrężnicze",
+       "la": "ligamentum hepatocolicum",
+       "en": "~Hepatocolic ligament"
+      },
+      {
+       "pl": "więzadło dwunastniczo-nerkowe",
+       "la": "ligamentum duodenorenale",
+       "en": "~Duodenorenal ligament"
+      },
+      {
+       "pl": "sieć większa",
+       "la": "omentum majus",
+       "en": "Greater omentum"
+      },
+      {
+       "pl": "więzadło przeponowo-śledzionowe",
+       "la": "ligamentum phrenicolienale",
+       "en": "Phrenicosplenic ligament"
+      },
+      {
+       "pl": "przestrzeń zaotrzewnowa",
+       "la": "spatium retroperitoneale",
+       "en": "Retroperitoneal space"
+      },
+      {
+       "pl": "torba sieciowa",
+       "la": "bursa omentalis",
+       "sla": [
+        "cavum peritonei minus"
+       ],
+       "en": "Omental bursa",
+       "sen": [
+        "Epiploic bursa",
+        "Lesser sac"
+       ]
+      },
+      {
+       "pl": "otwór sieciowy",
+       "la": "foramen epiploicum",
+       "en": "Omental foramen",
+       "sen": [
+        "Epiploic foramen"
+       ]
+      },
+      {
+       "pl": "fałd żołądkowo-trzustkowy",
+       "la": "plica gastropancreatica",
+       "en": "Gastropancreatic fold"
+      },
+      {
+       "pl": "przedsionek torby sieciowej",
+       "la": "vestibulum bursae omentalis",
+       "en": "Vestibule of omental bursa"
+      },
+      {
+       "pl": "zachyłek sieciowy górny",
+       "la": "recessus superior omentalis",
+       "en": "Superior recess of omental bursa"
+      },
+      {
+       "pl": "zachyłek śledzionowy torby sieciowej",
+       "la": "recessus lienalis bursae omentalis",
+       "en": "Splenic recess of omental bursa"
+      },
+      {
+       "pl": "jama otrzewnej właściwa",
+       "la": "cavum peritonei proprium",
+       "sla": [
+        "cavum peritonei majus"
+       ],
+       "en": "~Peritoneal cavity proper"
+      },
+      {
+       "pl": "cieśń torby sieciowej",
+       "la": "isthmus bursae omentalis",
+       "en": "~Isthmus of omental bursa"
+      },
+      {
+       "pl": "zachyłek sieciowy dolny",
+       "la": "recessus inferior omentalis",
+       "en": "Inferior recess of omental bursa"
+      },
+      {
+       "pl": "torba wątrobna",
+       "la": "bursa hepatica",
+       "en": "~Hepatic bursa"
+      },
+      {
+       "pl": "torba przedżołądkowa",
+       "la": "bursa praegastrica",
+       "en": "~Pregastric bursa"
+      }
+     ]
+    },
+    {
+     "id": "otrzewna-zachylki",
+     "name": "Otrzewna – zachyłki i fałdy",
+     "src": "Bochenek, t. III, s. 182–184, 212–217",
+     "items": [
+      {
+       "pl": "zachyłki otrzewnej",
+       "la": "recessus peritonei",
+       "en": "~Peritoneal recesses"
+      },
+      {
+       "pl": "zachyłek dwunastniczo-jelitowy górny",
+       "la": "recessus duodenojejunalis superior",
+       "sla": [
+        "recessus duodenomesocolicus superior"
+       ],
+       "en": "Superior duodenal fossa"
+      },
+      {
+       "pl": "fałd dwunastniczo-jelitowy górny",
+       "la": "plica duodenojejunalis superior",
+       "en": "Duodenojejunal fold",
+       "sen": [
+        "Superior duodenal fold"
+       ]
+      },
+      {
+       "pl": "zachyłek dwunastniczo-jelitowy dolny",
+       "la": "recessus duodenojejunalis inferior",
+       "sla": [
+        "recessus duodenomesocolicus inferior"
+       ],
+       "en": "Inferior duodenal fossa"
+      },
+      {
+       "pl": "fałd dwunastniczo-jelitowy dolny",
+       "la": "plica duodenojejunalis inferior",
+       "sla": [
+        "plica duodenomesocolica inferior"
+       ],
+       "en": "Duodenomesocolic fold",
+       "sen": [
+        "Inferior duodenal fold"
+       ]
+      },
+      {
+       "pl": "zachyłek przydwunastniczy",
+       "la": "recessus paraduodenalis",
+       "en": "Paraduodenal recess"
+      },
+      {
+       "pl": "zachyłek naddwunastniczy",
+       "la": "recessus supraduodenalis",
+       "en": "~Supraduodenal recess"
+      },
+      {
+       "pl": "zachyłek zadwunastniczy",
+       "la": "recessus retroduodenalis",
+       "en": "Retroduodenal recess",
+       "sen": [
+        "Retroduodenal fossa"
+       ]
+      },
+      {
+       "pl": "zachyłek krętniczo-kątniczy górny",
+       "la": "recessus ileocaecalis superior",
+       "en": "Superior ileocaecal recess"
+      },
+      {
+       "pl": "fałd krętniczo-kątniczy górny",
+       "la": "plica ileocaecalis superior",
+       "en": "Vascular fold of caecum",
+       "sen": [
+        "Vascular caecal fold",
+        "Vascular cecal fold",
+        "Posterior cecal fold",
+        "Superior ileocecal fold"
+       ]
+      },
+      {
+       "pl": "zachyłek krętniczo-kątniczy dolny",
+       "la": "recessus ileocaecalis inferior",
+       "en": "Inferior ileocaecal recess"
+      },
+      {
+       "pl": "fałd krętniczo-kątniczy dolny",
+       "la": "plica ileocaecalis inferior",
+       "en": "Ileocaecal fold",
+       "sen": [
+        "Ileocecal fold",
+        "Inferior ileocecal fold"
+       ]
+      },
+      {
+       "pl": "dół kątniczy",
+       "la": "fossa caecalis",
+       "spl": [
+        "dół zakątniczy"
+       ],
+       "sla": [
+        "fossa retrocaecalis"
+       ],
+       "en": "~Caecal fossa"
+      },
+      {
+       "pl": "zachyłki zakątnicze",
+       "la": "recessus retrocaecales",
+       "en": "Retrocaecal recess"
+      },
+      {
+       "pl": "zachyłki przyokrężnicze",
+       "la": "recessus paracolici",
+       "en": "Paracolic gutters",
+       "sen": [
+        "Paracolic recesses"
+       ]
+      },
+      {
+       "pl": "zachyłek międzyesowaty",
+       "la": "recessus intersigmoideus",
+       "en": "Intersigmoid recess"
+      },
+      {
+       "pl": "zachyłek biodrowo-podpowięziowy",
+       "la": "recessus iliacosubfascialis",
+       "en": "~Iliacosubfascial recess"
+      },
+      {
+       "pl": "zachyłek przeponowo-wątrobny",
+       "la": "recessus phrenicohepaticus",
+       "en": "~Phrenicohepatic recess"
+      },
+      {
+       "pl": "fałd pęcherzowy poprzeczny",
+       "la": "plica vesicalis transversa",
+       "en": "Transverse vesical fold"
+      },
+      {
+       "pl": "zagłębienie pęcherzowo-maciczne",
+       "la": "excavatio vesicouterina",
+       "en": "Vesico-uterine pouch",
+       "sen": [
+        "Vesicouterine pouch"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moczowy",
+   "name": "Układ moczowy",
+   "icon": "kidney",
+   "color": "s",
+   "h": "nerka i drogi moczowe",
+   "lead": "Nerka, jej osłonki i naczynia, moczowód, pęcherz moczowy i cewka moczowa.",
+   "sections": [
+    {
+     "id": "nerka-zewn",
+     "name": "Nerka – budowa zewnętrzna i wewnętrzna",
+     "src": "Bochenek, t. IV, s. 173–178, 191–194",
+     "items": [
+      {
+       "pl": "nerka",
+       "la": "ren",
+       "sla": [
+        "nephros"
+       ],
+       "en": "Kidney"
+      },
+      {
+       "pl": "powierzchnia przednia nerki",
+       "la": "facies anterior renis",
+       "en": "Anterior surface of kidney"
+      },
+      {
+       "pl": "powierzchnia tylna nerki",
+       "la": "facies posterior renis",
+       "en": "Posterior surface of kidney"
+      },
+      {
+       "pl": "brzeg boczny nerki",
+       "la": "margo lateralis renis",
+       "en": "Lateral border of kidney"
+      },
+      {
+       "pl": "brzeg przyśrodkowy nerki",
+       "la": "margo medialis renis",
+       "en": "Medial border of kidney"
+      },
+      {
+       "pl": "koniec górny nerki",
+       "la": "extremitas superior renis",
+       "en": "Superior pole of kidney",
+       "sen": [
+        "Superior extremity of kidney"
+       ]
+      },
+      {
+       "pl": "koniec dolny nerki",
+       "la": "extremitas inferior renis",
+       "en": "Inferior pole of kidney",
+       "sen": [
+        "Inferior extremity of kidney"
+       ]
+      },
+      {
+       "pl": "wnęka nerkowa",
+       "la": "hilum renale",
+       "sla": [
+        "hilus renalis"
+       ],
+       "en": "Hilum of kidney"
+      },
+      {
+       "pl": "zatoka nerkowa",
+       "la": "sinus renalis",
+       "en": "Renal sinus"
+      },
+      {
+       "pl": "korzeń nerki",
+       "la": "radix renis",
+       "en": "~Root of kidney"
+      },
+      {
+       "pl": "torebka tłuszczowa",
+       "la": "capsula adiposa",
+       "en": "Perirenal fat capsule",
+       "sen": [
+        "Perinephric fat"
+       ]
+      },
+      {
+       "pl": "torebka włóknista",
+       "la": "capsula fibrosa",
+       "en": "Fibrous capsule of kidney"
+      },
+      {
+       "pl": "błona włóknista",
+       "la": "tunica fibrosa",
+       "en": "~Fibrous layer of renal capsule"
+      },
+      {
+       "pl": "błona podwłóknista",
+       "la": "tunica subfibrosa",
+       "spl": [
+        "błona mięśniowa"
+       ],
+       "sla": [
+        "tunica muscularis"
+       ],
+       "en": "~Subfibrous layer of renal capsule"
+      },
+      {
+       "pl": "powięź nerkowa",
+       "la": "fascia renalis",
+       "en": "Renal fascia",
+       "sen": [
+        "Perirenal fascia"
+       ]
+      },
+      {
+       "pl": "powięź przednerkowa",
+       "la": "fascia prerenalis",
+       "spl": [
+        "blaszka przednia powięzi nerkowej"
+       ],
+       "sla": [
+        "lamina anterior"
+       ],
+       "en": "Anterior layer of renal fascia",
+       "sen": [
+        "Anterior perirenal fascia"
+       ]
+      },
+      {
+       "pl": "powięź zanerkowa",
+       "la": "fascia retrorenalis",
+       "spl": [
+        "blaszka tylna powięzi nerkowej"
+       ],
+       "sla": [
+        "lamina posterior"
+       ],
+       "en": "Posterior layer of renal fascia",
+       "sen": [
+        "Posterior perirenal fascia"
+       ]
+      },
+      {
+       "pl": "kora nerki",
+       "la": "cortex renis",
+       "en": "Renal cortex"
+      },
+      {
+       "pl": "rdzeń nerki",
+       "la": "medulla renis",
+       "en": "Renal medulla"
+      },
+      {
+       "pl": "słupy nerkowe",
+       "la": "columnae renales",
+       "en": "Renal columns",
+       "sen": [
+        "Cortical columns"
+       ]
+      },
+      {
+       "pl": "piramidy nerkowe",
+       "la": "pyramides renales",
+       "en": "Renal pyramid"
+      },
+      {
+       "pl": "podstawa piramidy",
+       "la": "basis pyramidis",
+       "en": "Base of renal pyramid"
+      },
+      {
+       "pl": "brodawka nerkowa",
+       "la": "papilla renalis",
+       "en": "Renal papilla"
+      },
+      {
+       "pl": "szyjka brodawki",
+       "la": "collum papillae",
+       "en": "~Neck of renal papilla"
+      },
+      {
+       "pl": "otwory brodawkowe",
+       "la": "foramina papillaria",
+       "en": "Openings of papillary ducts"
+      },
+      {
+       "pl": "pole sitowe",
+       "la": "area cribrosa",
+       "en": "Cribriform area"
+      },
+      {
+       "pl": "promienie rdzeniowe",
+       "la": "processus medullares",
+       "en": "Medullary rays"
+      },
+      {
+       "pl": "część promienista kory",
+       "la": "pars radiata",
+       "en": "~Radiate part of renal cortex"
+      },
+      {
+       "pl": "część skłębiona kory",
+       "la": "pars convoluta",
+       "en": "~Convoluted part of renal cortex"
+      },
+      {
+       "pl": "płat nerkowy",
+       "la": "lobus renalis",
+       "en": "Kidney lobe"
+      },
+      {
+       "pl": "zraziki korowe",
+       "la": "lobuli corticales",
+       "spl": [
+        "zraziki nerkowe"
+       ],
+       "sla": [
+        "lobuli renales"
+       ],
+       "en": "~Cortical lobules of kidney"
+      }
+     ]
+    },
+    {
+     "id": "nefron",
+     "name": "Nefron i naczynia nerki",
+     "src": "Bochenek, t. IV, s. 170, 194–206",
+     "items": [
+      {
+       "pl": "kanaliki nerkowe",
+       "la": "tubuli renales",
+       "en": "~Renal tubules"
+      },
+      {
+       "pl": "ciałko nerkowe",
+       "la": "corpusculum renis",
+       "en": "~Renal corpuscle"
+      },
+      {
+       "pl": "kłębek",
+       "la": "glomerulus",
+       "en": "~Glomerulus"
+      },
+      {
+       "pl": "torebka kłębka",
+       "la": "capsula glomeruli",
+       "en": "~Glomerular capsule"
+      },
+      {
+       "pl": "naczynie doprowadzające",
+       "la": "vas afferens",
+       "en": "~Afferent arteriole"
+      },
+      {
+       "pl": "naczynie odprowadzające",
+       "la": "vas efferens",
+       "en": "~Efferent arteriole"
+      },
+      {
+       "pl": "część główna nefronu",
+       "la": "pars principalis",
+       "en": "~Principal part of nephron"
+      },
+      {
+       "pl": "kanalik kręty I rzędu",
+       "la": "tubulus contortus I ordinis",
+       "en": "~First-order convoluted tubule"
+      },
+      {
+       "pl": "odcinek prosty części głównej",
+       "la": "pars recta",
+       "en": "~Straight part of principal part"
+      },
+      {
+       "pl": "kanalik kręty II rzędu",
+       "la": "tubulus contortus II ordinis",
+       "en": "~Second-order convoluted tubule"
+      },
+      {
+       "pl": "cewka zbiorcza",
+       "la": "tubulus rectus",
+       "spl": [
+        "cewka prosta"
+       ],
+       "en": "~Collecting (straight) tubule"
+      },
+      {
+       "pl": "przewód brodawkowy",
+       "la": "ductus papillaris",
+       "en": "~Papillary duct"
+      },
+      {
+       "pl": "tętnica nerkowa",
+       "la": "arteria renalis",
+       "en": "Renal artery"
+      },
+      {
+       "pl": "tętnice międzypłatowe",
+       "la": "arteriae interlobares",
+       "en": "Interlobar artery of kidney"
+      },
+      {
+       "pl": "tętnica łukowata",
+       "la": "arteria arciformis",
+       "en": "Arcuate artery of kidney"
+      },
+      {
+       "pl": "tętnice międzyzrazikowe",
+       "la": "arteriae interlobulares",
+       "en": "Interlobular artery of kidney",
+       "sen": [
+        "Cortical radiate artery"
+       ]
+      },
+      {
+       "pl": "tętniczki proste właściwe",
+       "la": "arteriolae rectae verae",
+       "en": "~True straight arterioles"
+      },
+      {
+       "pl": "tętniczki proste rzekome",
+       "la": "arteriolae rectae spuriae",
+       "en": "~False straight arterioles"
+      },
+      {
+       "pl": "żyła nerkowa",
+       "la": "vena renalis",
+       "en": "~Renal vein"
+      },
+      {
+       "pl": "żyły międzypłatowe",
+       "la": "venae interlobares",
+       "en": "~Interlobar veins of kidney"
+      },
+      {
+       "pl": "żyły łukowate",
+       "la": "venae arciformes",
+       "en": "~Arcuate veins of kidney"
+      },
+      {
+       "pl": "żyły międzyzrazikowe",
+       "la": "venae interlobulares",
+       "en": "~Interlobular veins of kidney"
+      },
+      {
+       "pl": "żyłki proste",
+       "la": "venulae rectae",
+       "en": "~Straight venules"
+      },
+      {
+       "pl": "żyłki gwiazdowate",
+       "la": "venulae stellatae",
+       "sla": [
+        "venae stellatae"
+       ],
+       "en": "~Stellate venules"
+      }
+     ]
+    },
+    {
+     "id": "drogi-moczowe",
+     "name": "Kielichy, miedniczka i moczowód",
+     "src": "Bochenek, t. IV, s. 207–213",
+     "items": [
+      {
+       "pl": "kielichy nerkowe mniejsze",
+       "la": "calices renales minores",
+       "sla": [
+        "calyces renales minores"
+       ],
+       "en": "Minor calices"
+      },
+      {
+       "pl": "kielichy nerkowe większe",
+       "la": "calices renales majores",
+       "sla": [
+        "calyces renales majores"
+       ],
+       "en": "Major calices"
+      },
+      {
+       "pl": "miedniczka nerkowa",
+       "la": "pelvis renalis",
+       "en": "Renal pelvis"
+      },
+      {
+       "pl": "sklepienie kielicha",
+       "la": "fornix calicis",
+       "sla": [
+        "fornix calycis"
+       ],
+       "en": "~Fornix of calyx"
+      },
+      {
+       "pl": "błona zewnętrzna",
+       "la": "tunica adventitia",
+       "en": "Adventitia of renal pelvis",
+       "sen": [
+        "Adventitial coat of renal pelvis"
+       ]
+      },
+      {
+       "pl": "błona mięśniowa",
+       "la": "tunica muscularis",
+       "en": "Muscular layer of renal pelvis",
+       "sen": [
+        "Muscular coat of renal pelvis"
+       ]
+      },
+      {
+       "pl": "błona śluzowa",
+       "la": "tunica mucosa",
+       "en": "Mucosa of renal pelvis",
+       "sen": [
+        "Mucous membrane of renal pelvis"
+       ]
+      },
+      {
+       "pl": "moczowód",
+       "la": "ureter",
+       "en": "Ureter"
+      },
+      {
+       "pl": "część brzuszna moczowodu",
+       "la": "pars abdominalis ureteris",
+       "en": "Abdominal part of ureter"
+      },
+      {
+       "pl": "część miedniczna moczowodu",
+       "la": "pars pelvina ureteris",
+       "en": "Pelvic part of ureter"
+      },
+      {
+       "pl": "odcinek przynerkowy",
+       "la": "portio adrenalis",
+       "en": "~Juxtarenal portion of ureter"
+      },
+      {
+       "pl": "odcinek podnerkowy",
+       "la": "portio infrarenalis",
+       "en": "~Infrarenal portion of ureter"
+      },
+      {
+       "pl": "krzywizna miedniczna",
+       "la": "curvatura pelvina",
+       "en": "~Pelvic curvature of ureter"
+      },
+      {
+       "pl": "zgięcie nerkowe",
+       "la": "flexura renalis",
+       "spl": [
+        "zgięcie pierwsze"
+       ],
+       "sla": [
+        "flexura prima"
+       ],
+       "en": "~Renal flexure of ureter"
+      },
+      {
+       "pl": "zgięcie brzeżne",
+       "la": "flexura marginalis",
+       "spl": [
+        "zgięcie drugie"
+       ],
+       "sla": [
+        "flexura secunda"
+       ],
+       "en": "~Marginal flexure of ureter"
+      },
+      {
+       "pl": "zgięcie trzecie",
+       "la": "flexura tertia",
+       "en": "~Third flexure of ureter"
+      },
+      {
+       "pl": "część śródścienna moczowodu",
+       "la": "pars intramuralis ureteris",
+       "en": "Intramural part of ureter"
+      },
+      {
+       "pl": "ujście moczowodu",
+       "la": "ostium ureteris",
+       "en": "Ureteric orifice"
+      },
+      {
+       "pl": "odcinek ścienny",
+       "la": "pars parietalis",
+       "en": "~Parietal portion of pelvic ureter"
+      },
+      {
+       "pl": "odcinek trzewny",
+       "la": "pars visceralis",
+       "en": "~Visceral portion of pelvic ureter"
+      }
+     ]
+    },
+    {
+     "id": "pecherz",
+     "name": "Pęcherz moczowy",
+     "src": "Bochenek, t. IV, s. 173, 216–230",
+     "items": [
+      {
+       "pl": "pęcherz moczowy",
+       "la": "vesica urinaria",
+       "en": "Urinary bladder"
+      },
+      {
+       "pl": "szczyt pęcherza",
+       "la": "apex vesicae",
+       "sla": [
+        "vertex vesicae"
+       ],
+       "en": "Apex of bladder"
+      },
+      {
+       "pl": "trzon pęcherza",
+       "la": "corpus vesicae",
+       "spl": [
+        "ciało pęcherza"
+       ],
+       "en": "Body of bladder"
+      },
+      {
+       "pl": "dno pęcherza",
+       "la": "fundus vesicae",
+       "en": "Fundus of bladder"
+      },
+      {
+       "pl": "szyjka pęcherza",
+       "la": "collum vesicae",
+       "en": "Neck of bladder"
+      },
+      {
+       "pl": "więzadło pępkowe pośrodkowe",
+       "la": "ligamentum umbilicale medianum",
+       "en": "~Median umbilical ligament"
+      },
+      {
+       "pl": "zagłębienie odbytniczo-pęcherzowe",
+       "la": "excavatio rectovesicalis",
+       "en": "Recto-vesical pouch",
+       "sen": [
+        "Rectovesical pouch"
+       ]
+      },
+      {
+       "pl": "zagłębienie pęcherzowo-maciczne",
+       "la": "excavatio vesicouterina",
+       "sla": [
+        "excavatio vesico-uterina"
+       ],
+       "en": "Vesico-uterine pouch",
+       "sen": [
+        "Vesicouterine pouch"
+       ]
+      },
+      {
+       "pl": "przestrzeń załonowa",
+       "la": "spatium retropubicum",
+       "spl": [
+        "przestrzeń przedpęcherzowa"
+       ],
+       "sla": [
+        "spatium praevesicale"
+       ],
+       "en": "Retropubic space"
+      },
+      {
+       "pl": "więzadła łonowo-sterczowe",
+       "la": "ligamenta puboprostatica",
+       "en": "Puboprostatic ligament",
+       "sen": [
+        "Lateral puboprostatic ligament",
+        "Medial puboprostatic ligament"
+       ]
+      },
+      {
+       "pl": "więzadła łonowo-pęcherzowe",
+       "la": "ligamenta pubovesicalia",
+       "en": "Pubovesical ligament",
+       "sen": [
+        "Medial puboprostatic ligament",
+        "Medial pubovesical ligament",
+        "Lateral pubovesical ligament"
+       ]
+      },
+      {
+       "pl": "mięsień łonowo-sterczowy",
+       "la": "musculus puboprostaticus",
+       "en": "~Puboprostatic smooth muscle"
+      },
+      {
+       "pl": "mięsień łonowo-pęcherzowy",
+       "la": "musculus pubovesicalis",
+       "en": "Pubovesicalis muscle"
+      },
+      {
+       "pl": "więzadło odbytniczo-pęcherzowe",
+       "la": "ligamentum rectovesicale",
+       "en": "~Rectovesical ligament"
+      },
+      {
+       "pl": "mięsień odbytniczo-pęcherzowy",
+       "la": "musculus rectovesicalis",
+       "en": "Rectovesicalis muscle"
+      },
+      {
+       "pl": "więzadło pęcherzowo-maciczne",
+       "la": "ligamentum vesicouterinum",
+       "sla": [
+        "ligamentum vesico-uterinum"
+       ],
+       "en": "~Vesico-uterine ligament"
+      },
+      {
+       "pl": "mięsień pęcherzowo-maciczny",
+       "la": "musculus vesicouterinus",
+       "sla": [
+        "musculus vesico-uterinus"
+       ],
+       "en": "~Vesico-uterine muscle"
+      },
+      {
+       "pl": "błona surowicza",
+       "la": "tunica serosa",
+       "en": "Serosa of bladder",
+       "sen": [
+        "Serous coat of bladder"
+       ]
+      },
+      {
+       "pl": "tkanka podśluzowa",
+       "la": "tela submucosa",
+       "en": "Submucosa of bladder",
+       "sen": [
+        "Submucosal layer of bladder"
+       ]
+      },
+      {
+       "pl": "wypieracz moczu",
+       "la": "musculus detrusor urinae",
+       "spl": [
+        "wypieracz pęcherza"
+       ],
+       "sla": [
+        "musculus detrusor vesicae"
+       ],
+       "en": "Detrusor vesicae",
+       "sen": [
+        "Detrusor muscle"
+       ]
+      },
+      {
+       "pl": "zwieracz pęcherza",
+       "la": "musculus sphincter vesicae",
+       "spl": [
+        "zwieracz wewnętrzny cewki moczowej"
+       ],
+       "sla": [
+        "musculus sphincter urethrae internus"
+       ],
+       "en": "Male internal urethral sphincter",
+       "sen": [
+        "Internal sphincter of male urethra",
+        "Supracollicular sphincter muscle",
+        "Preprostaticsphincter muscle",
+        "Lissosphincter muscle",
+        "Female internal urethral sphincter"
+       ]
+      },
+      {
+       "pl": "mięsień trójkąta pęcherzowego",
+       "la": "musculus trigonalis",
+       "sla": [
+        "musculus trigoni vesicae"
+       ],
+       "en": "Trigonal muscles"
+      },
+      {
+       "pl": "trójkąt pęcherzowy",
+       "la": "trigonum vesicae",
+       "en": "Trigon of bladder"
+      },
+      {
+       "pl": "fałd moczowodowy",
+       "la": "plica ureterica",
+       "en": "~Ureteric fold"
+      },
+      {
+       "pl": "fałd międzymoczowodowy",
+       "la": "plica interureterica",
+       "en": "Interureteric crest",
+       "sen": [
+        "Interureteric fold"
+       ]
+      },
+      {
+       "pl": "dół zamoczowodowy",
+       "la": "fossa retroureterica",
+       "en": "~Retroureteric fossa"
+      },
+      {
+       "pl": "ujście wewnętrzne cewki moczowej",
+       "la": "ostium urethrae internum",
+       "en": "Internal urethral orifice",
+       "sen": [
+        "Internal urethral meatus"
+       ]
+      },
+      {
+       "pl": "języczek pęcherza",
+       "la": "uvula vesicae",
+       "en": "Uvula of bladder"
+      },
+      {
+       "pl": "pierścień cewki moczowej",
+       "la": "anulus urethralis",
+       "en": "~Urethral ring"
+      }
+     ]
+    },
+    {
+     "id": "cewka-moczowa",
+     "name": "Cewka moczowa męska i żeńska",
+     "src": "Bochenek, t. IV, s. 279, 294–300, 379–381",
+     "items": [
+      {
+       "pl": "cewka moczowa",
+       "la": "urethra",
+       "en": "Urethra"
+      },
+      {
+       "pl": "cewka moczowa męska",
+       "la": "urethra masculina",
+       "en": "Male urethra"
+      },
+      {
+       "pl": "krzywizna podłonowa",
+       "la": "curvatura subpubica",
+       "en": "~Subpubic curvature of urethra"
+      },
+      {
+       "pl": "krzywizna przedłonowa",
+       "la": "curvatura prepubica",
+       "en": "~Prepubic curvature of urethra"
+      },
+      {
+       "pl": "część sterczowa cewki moczowej",
+       "la": "pars prostatica urethrae",
+       "en": "Prostatic urethra",
+       "sen": [
+        "Posterior urethra"
+       ]
+      },
+      {
+       "pl": "część błoniasta cewki moczowej",
+       "la": "pars membranacea urethrae",
+       "en": "Membranous part of male urethra",
+       "sen": [
+        "Intermediate part of male urethra",
+        "Membranous urethra of male urethra"
+       ]
+      },
+      {
+       "pl": "część gąbczasta cewki moczowej",
+       "la": "pars spongiosa urethrae",
+       "spl": [
+        "część jamista cewki moczowej"
+       ],
+       "sla": [
+        "pars cavernosa urethrae"
+       ],
+       "en": "Spongy urethra",
+       "sen": [
+        "Penile urethra",
+        "Anterior urethra"
+       ]
+      },
+      {
+       "pl": "odcinek przeponowy cewki moczowej",
+       "la": "portio diaphragmatica",
+       "en": "~Diaphragmatic portion of urethra"
+      },
+      {
+       "pl": "odcinek podprzeponowy cewki moczowej",
+       "la": "portio subdiaphragmatica",
+       "en": "~Subdiaphragmatic portion of urethra"
+      },
+      {
+       "pl": "cieśń cewki moczowej",
+       "la": "isthmus urethrae",
+       "en": "~Isthmus of urethra"
+      },
+      {
+       "pl": "grzebień cewki moczowej",
+       "la": "crista urethralis",
+       "en": "Crest of male urethra",
+       "sen": [
+        "Urethral crest of male urethra",
+        "Crest of female urethra"
+       ]
+      },
+      {
+       "pl": "dół opuszki",
+       "la": "fossa bulbi",
+       "spl": [
+        "bańka cewki moczowej"
+       ],
+       "sla": [
+        "ampulla urethrae"
+       ],
+       "en": "~Fossa of bulb of urethra"
+      },
+      {
+       "pl": "dół łódkowaty cewki moczowej",
+       "la": "fossa navicularis urethrae",
+       "en": "Navicular fossa"
+      },
+      {
+       "pl": "zastawka dołu łódkowatego",
+       "la": "valvula fossae navicularis",
+       "en": "Valve of navicular fossa"
+      },
+      {
+       "pl": "zatoki cewki moczowej",
+       "la": "lacunae urethrales",
+       "en": "Urethral lacunae of male urethra",
+       "sen": [
+        "Urethral lacunae of female urethra"
+       ]
+      },
+      {
+       "pl": "gruczoły cewki moczowej",
+       "la": "glandulae urethrales",
+       "en": "Urethral glands of male urethra",
+       "sen": [
+        "Urethral glands of female urethra"
+       ]
+      },
+      {
+       "pl": "zwieracz cewki moczowej",
+       "la": "musculus sphincter urethrae",
+       "spl": [
+        "zwieracz zewnętrzny cewki moczowej"
+       ],
+       "sla": [
+        "musculus sphincter urethrae externus"
+       ],
+       "en": "Male external urethral sphincter",
+       "sen": [
+        "Male external urethral sphincter muscle",
+        "External sphincter of male urethra",
+        "Female external urethral sphincter"
+       ]
+      },
+      {
+       "pl": "cewka moczowa kobieca",
+       "la": "urethra feminina",
+       "en": "Female urethra"
+      },
+      {
+       "pl": "brodawka cewki moczowej",
+       "la": "papilla urethralis",
+       "en": "~Urethral papilla"
+      },
+      {
+       "pl": "przewody przycewkowe",
+       "la": "ductus paraurethrales",
+       "en": "Para-urethral ducts of female urethra",
+       "sen": [
+        "Paraurethral ducts of female urethra"
+       ]
+      },
+      {
+       "pl": "gruczoły przycewkowe",
+       "la": "glandulae paraurethrales",
+       "en": "Para-urethral glands of female urethra",
+       "sen": [
+        "Paraurethral glands of female urethra"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plciowy",
+   "name": "Narządy płciowe",
+   "icon": "sexes",
+   "color": "w",
+   "h": "męskie i żeńskie",
+   "lead": "Narządy płciowe męskie i żeńskie, krocze i dno miednicy.",
+   "sections": [
+    {
+     "id": "jadro-zewn",
+     "name": "Jądro",
+     "src": "Bochenek, t. IV, s. 237–241, 252–254",
+     "items": [
+      {
+       "pl": "jądro",
+       "la": "testis",
+       "sla": [
+        "orchis"
+       ],
+       "en": "Testis"
+      },
+      {
+       "pl": "powierzchnia boczna jądra",
+       "la": "facies lateralis testis",
+       "en": "Lateral surface of testis"
+      },
+      {
+       "pl": "powierzchnia przyśrodkowa jądra",
+       "la": "facies medialis testis",
+       "en": "Medial surface of testis"
+      },
+      {
+       "pl": "brzeg przedni jądra",
+       "la": "margo anterior testis",
+       "en": "Anterior border of testis"
+      },
+      {
+       "pl": "brzeg tylny jądra",
+       "la": "margo posterior testis",
+       "en": "Posterior border of testis"
+      },
+      {
+       "pl": "koniec górny jądra",
+       "la": "extremitas superior testis",
+       "en": "Superior pole of testis",
+       "sen": [
+        "Upper pole"
+       ]
+      },
+      {
+       "pl": "koniec dolny jądra",
+       "la": "extremitas inferior testis",
+       "en": "Inferior pole of testis",
+       "sen": [
+        "Lower pole"
+       ]
+      },
+      {
+       "pl": "krezka jądra",
+       "la": "mesorchium",
+       "en": "~Mesorchium"
+      },
+      {
+       "pl": "osłonka pochwowa jądra",
+       "la": "tunica vaginalis testis",
+       "spl": [
+        "osłonka pochwowa właściwa jądra"
+       ],
+       "sla": [
+        "tunica vaginalis propria testis"
+       ],
+       "en": "Tunica vaginalis testis"
+      },
+      {
+       "pl": "blaszka trzewna osłonki pochwowej jądra",
+       "la": "lamina visceralis",
+       "en": "Visceral layer of tunica vaginalis testis"
+      },
+      {
+       "pl": "blaszka ścienna osłonki pochwowej jądra",
+       "la": "lamina parietalis",
+       "en": "Parietal layer of tunica vaginalis testis"
+      },
+      {
+       "pl": "jama surowicza moszny",
+       "la": "cavum serosum scroti",
+       "en": "Cavity of tunica vaginalis testis"
+      },
+      {
+       "pl": "zatoka najądrza",
+       "la": "sinus epididymidis",
+       "en": "Sinus of epididymis"
+      },
+      {
+       "pl": "więzadło najądrza górne",
+       "la": "ligamentum epididymidis superius",
+       "en": "Superior ligament of epididymis"
+      },
+      {
+       "pl": "więzadło najądrza dolne",
+       "la": "ligamentum epididymidis inferius",
+       "en": "Inferior ligament of epididymis"
+      },
+      {
+       "pl": "błona biaława",
+       "la": "tunica albuginea",
+       "en": "Tunica albuginea of testis"
+      },
+      {
+       "pl": "warstwa naczyniowa",
+       "la": "stratum vasculosum",
+       "en": "Vascular layer of testis",
+       "sen": [
+        "Vascular coat of testis"
+       ]
+      },
+      {
+       "pl": "miąższ jądra",
+       "la": "parenchyma testis",
+       "en": "Parenchyma of testis"
+      },
+      {
+       "pl": "śródjądrze",
+       "la": "mediastinum testis",
+       "en": "Mediastinum of testis"
+      },
+      {
+       "pl": "przegródki jądra",
+       "la": "septula testis",
+       "en": "Septa testis"
+      },
+      {
+       "pl": "zraziki jądra",
+       "la": "lobuli testis",
+       "en": "Lobules of testis"
+      },
+      {
+       "pl": "cewki nasienne kręte",
+       "la": "tubuli seminiferi contorti",
+       "en": "Convoluted seminiferous tubules",
+       "sen": [
+        "Seminiferous tubules"
+       ]
+      },
+      {
+       "pl": "cewki nasienne proste",
+       "la": "tubuli seminiferi recti",
+       "en": "Straight tubules"
+      },
+      {
+       "pl": "siatka jądra",
+       "la": "rete testis",
+       "en": "Rete testis"
+      },
+      {
+       "pl": "przewodziki odprowadzające jądra",
+       "la": "ductuli efferentes testis",
+       "en": "Efferent ductules"
+      },
+      {
+       "pl": "splot wiciowaty",
+       "la": "plexus pampiniformis",
+       "en": "~Pampiniform plexus"
+      }
+     ]
+    },
+    {
+     "id": "najadrze",
+     "name": "Najądrze, nasieniowód, moszna i powrózek nasienny",
+     "src": "Bochenek, t. IV, s. 237, 253–264, 266, 274–277",
+     "items": [
+      {
+       "pl": "najądrze",
+       "la": "epididymis",
+       "en": "Epididymis"
+      },
+      {
+       "pl": "głowa najądrza",
+       "la": "caput epididymidis",
+       "en": "Head of epididymis"
+      },
+      {
+       "pl": "trzon najądrza",
+       "la": "corpus epididymidis",
+       "spl": [
+        "ciało najądrza"
+       ],
+       "en": "Body of epididymis"
+      },
+      {
+       "pl": "ogon najądrza",
+       "la": "cauda epididymidis",
+       "en": "Tail of epididymis"
+      },
+      {
+       "pl": "zraziki najądrza",
+       "la": "lobuli epididymidis",
+       "spl": [
+        "stożki najądrza"
+       ],
+       "sla": [
+        "coni epididymidis"
+       ],
+       "en": "Lobules of epididymis",
+       "sen": [
+        "Conical lobules of epididymis"
+       ]
+      },
+      {
+       "pl": "przewód najądrza",
+       "la": "ductus epididymidis",
+       "en": "Duct of epididymis"
+      },
+      {
+       "pl": "przyczepek jądra",
+       "la": "appendix testis",
+       "en": "Appendix of testis"
+      },
+      {
+       "pl": "przyczepek najądrza",
+       "la": "appendix epididymidis",
+       "en": "Appendix of epididymis"
+      },
+      {
+       "pl": "przyjądrze",
+       "la": "paradidymis",
+       "en": "Paradidymis"
+      },
+      {
+       "pl": "przewodziki zbaczające",
+       "la": "ductuli aberrantes",
+       "en": "Aberrant ductules"
+      },
+      {
+       "pl": "nasieniowód",
+       "la": "ductus deferens",
+       "en": "Ductus deferens",
+       "sen": [
+        "Vas deferens"
+       ]
+      },
+      {
+       "pl": "część jądrowa nasieniowodu",
+       "la": "pars testicularis",
+       "en": "~Testicular part of ductus deferens"
+      },
+      {
+       "pl": "część powrózkowa nasieniowodu",
+       "la": "pars funicularis",
+       "en": "Funicular part of ductus deferens"
+      },
+      {
+       "pl": "odcinek zewnątrzbrzuszny nasieniowodu",
+       "la": "pars extraabdominalis",
+       "sla": [
+        "pars extra-abdominalis"
+       ],
+       "en": "~Extra-abdominal part of ductus deferens"
+      },
+      {
+       "pl": "część pachwinowa nasieniowodu",
+       "la": "pars inguinalis",
+       "en": "Inguinal part of ductus deferens"
+      },
+      {
+       "pl": "część miedniczna nasieniowodu",
+       "la": "pars pelvina",
+       "spl": [
+        "część wewnątrzbrzuszna nasieniowodu"
+       ],
+       "sla": [
+        "pars intraabdominalis"
+       ],
+       "en": "Pelvic part of ductus deferens"
+      },
+      {
+       "pl": "bańka nasieniowodu",
+       "la": "ampulla ductus deferentis",
+       "en": "Ampulla of ductus deferens",
+       "sen": [
+        "Ampulla of vas deferens"
+       ]
+      },
+      {
+       "pl": "uchyłki bańki",
+       "la": "diverticula ampullae",
+       "en": "Diverticula of ampulla of ductus deferens"
+      },
+      {
+       "pl": "pęcherzyk nasienny",
+       "la": "vesicula seminalis",
+       "en": "Seminal gland",
+       "sen": [
+        "Seminal vesicle"
+       ]
+      },
+      {
+       "pl": "przewód wydalający pęcherzyka nasiennego",
+       "la": "ductus excretorius",
+       "en": "Excretory duct of seminal gland"
+      },
+      {
+       "pl": "przewód wytryskowy",
+       "la": "ductus ejaculatorius",
+       "en": "Ejaculatory duct"
+      },
+      {
+       "pl": "wzgórek nasienny",
+       "la": "colliculus seminalis",
+       "en": "Seminal colliculus",
+       "sen": [
+        "Verumontanum"
+       ]
+      },
+      {
+       "pl": "łagiewka sterczowa",
+       "la": "utriculus prostaticus",
+       "spl": [
+        "pochwa męska"
+       ],
+       "sla": [
+        "vagina masculina"
+       ],
+       "en": "Prostatic utricle",
+       "sen": [
+        "Uterus masculinus",
+        "Vagina masculina"
+       ]
+      },
+      {
+       "pl": "moszna",
+       "la": "scrotum",
+       "en": "Scrotum"
+      },
+      {
+       "pl": "szew moszny",
+       "la": "raphe scroti",
+       "en": "Raphe of scrotum"
+      },
+      {
+       "pl": "przegroda moszny",
+       "la": "septum scroti",
+       "en": "Septum of scrotum"
+      },
+      {
+       "pl": "błona kurczliwa",
+       "la": "tunica dartos",
+       "en": "Dartos fascia of scrotum",
+       "sen": [
+        "Superficial fascia of scrotum"
+       ]
+      },
+      {
+       "pl": "powięź nasienna zewnętrzna",
+       "la": "fascia spermatica externa",
+       "en": "External spermatic fascia"
+      },
+      {
+       "pl": "powięź dźwigacza jądra",
+       "la": "fascia cremasterica",
+       "en": "Cremasteric fascia"
+      },
+      {
+       "pl": "dźwigacz jądra",
+       "la": "musculus cremaster",
+       "en": "Cremaster",
+       "sen": [
+        "Cremaster muscle"
+       ]
+      },
+      {
+       "pl": "dźwigacz wewnętrzny jądra",
+       "la": "musculus cremaster internus",
+       "en": "~Internal cremaster"
+      },
+      {
+       "pl": "powięź nasienna wewnętrzna",
+       "la": "fascia spermatica interna",
+       "en": "Internal spermatic fascia"
+      },
+      {
+       "pl": "więzadło mosznowe",
+       "la": "ligamentum scrotale",
+       "en": "Scrotal ligament"
+      },
+      {
+       "pl": "powrózek nasienny",
+       "la": "funiculus spermaticus",
+       "en": "Spermatic cord"
+      }
+     ]
+    },
+    {
+     "id": "pracie-zewn",
+     "name": "Prącie, gruczoł krokowy, gruczoły opuszkowo-cewkowe",
+     "src": "Bochenek, t. IV, s. 279–291, 300–306",
+     "items": [
+      {
+       "pl": "prącie",
+       "la": "penis",
+       "en": "Penis"
+      },
+      {
+       "pl": "korzeń prącia",
+       "la": "radix penis",
+       "en": "Root of penis"
+      },
+      {
+       "pl": "trzon prącia",
+       "la": "corpus penis",
+       "en": "Body of penis"
+      },
+      {
+       "pl": "grzbiet prącia",
+       "la": "dorsum penis",
+       "en": "Dorsum of penis"
+      },
+      {
+       "pl": "powierzchnia cewkowa prącia",
+       "la": "facies urethralis",
+       "en": "Urethral surface"
+      },
+      {
+       "pl": "żołądź prącia",
+       "la": "glans penis",
+       "en": "Glans penis"
+      },
+      {
+       "pl": "korona żołędzi",
+       "la": "corona glandis",
+       "en": "Corona of glans penis"
+      },
+      {
+       "pl": "szyjka żołędzi",
+       "la": "collum glandis",
+       "en": "Neck of glans penis"
+      },
+      {
+       "pl": "ujście zewnętrzne cewki moczowej",
+       "la": "ostium urethrae externum",
+       "en": "External orifice of male urethra",
+       "sen": [
+        "Male external urethral orifice",
+        "Male external urethral meatus",
+        "External orifice of female urethra"
+       ]
+      },
+      {
+       "pl": "napletek",
+       "la": "preputium",
+       "en": "Prepuce of penis",
+       "sen": [
+        "Foreskin"
+       ]
+      },
+      {
+       "pl": "wędzidełko napletka",
+       "la": "frenulum preputii",
+       "en": "Frenulum of penis",
+       "sen": [
+        "Frenum of penis"
+       ]
+      },
+      {
+       "pl": "ujście napletka",
+       "la": "ostium preputii",
+       "spl": [
+        "pierścień napletka"
+       ],
+       "sla": [
+        "anulus preputii"
+       ],
+       "en": "~Preputial orifice"
+      },
+      {
+       "pl": "więzadło wieszadłowe prącia",
+       "la": "ligamentum suspensorium penis",
+       "en": "Suspensory ligament of penis"
+      },
+      {
+       "pl": "więzadło procowate prącia",
+       "la": "ligamentum fundiforme penis",
+       "en": "Fundiform ligament of penis"
+      },
+      {
+       "pl": "szew prącia",
+       "la": "raphe penis",
+       "en": "Raphe of penis"
+      },
+      {
+       "pl": "gruczoły napletkowe",
+       "la": "glandulae preputiales",
+       "en": "Preputial glands"
+      },
+      {
+       "pl": "mastka napletka",
+       "la": "smegma preputii",
+       "en": "~Smegma of prepuce"
+      },
+      {
+       "pl": "ciała jamiste prącia",
+       "la": "corpora cavernosa penis",
+       "en": "Corpus cavernosum of penis"
+      },
+      {
+       "pl": "odnogi prącia",
+       "la": "crura penis",
+       "en": "Crus of penis"
+      },
+      {
+       "pl": "przegroda prącia",
+       "la": "septum penis",
+       "en": "Septum penis"
+      },
+      {
+       "pl": "beleczki ciał jamistych",
+       "la": "trabeculae corporum cavernosorum",
+       "en": "Trabeculae of corpus cavernosum of penis"
+      },
+      {
+       "pl": "jamki ciał jamistych",
+       "la": "cavernae corporum cavernosorum",
+       "en": "Cavernous spaces of corpus cavernosum of penis"
+      },
+      {
+       "pl": "ciało gąbczaste prącia",
+       "la": "corpus spongiosum penis",
+       "spl": [
+        "ciało jamiste cewki moczowej"
+       ],
+       "sla": [
+        "corpus cavernosum urethrae"
+       ],
+       "en": "Corpus spongiosum of penis",
+       "sen": [
+        "Corpus cavernosum urethrae"
+       ]
+      },
+      {
+       "pl": "opuszka prącia",
+       "la": "bulbus penis",
+       "spl": [
+        "opuszka cewki moczowej"
+       ],
+       "sla": [
+        "bulbus urethrae"
+       ],
+       "en": "Bulb of penis"
+      },
+      {
+       "pl": "przegroda żołędzi",
+       "la": "septum glandis",
+       "en": "Septum of glans penis"
+      },
+      {
+       "pl": "błona kurczliwa prącia",
+       "la": "tunica dartos penis",
+       "spl": [
+        "osłonka mięśniowa prącia"
+       ],
+       "sla": [
+        "tunica muscularis"
+       ],
+       "en": "~Dartos of penis"
+      },
+      {
+       "pl": "powięź powierzchowna prącia",
+       "la": "fascia penis superficialis",
+       "en": "Subcutaneous tissue of penis",
+       "sen": [
+        "Superficial penile fascia",
+        "Superficial fascia of penis"
+       ]
+      },
+      {
+       "pl": "powięź głęboka prącia",
+       "la": "fascia penis profunda",
+       "en": "Fascia of penis",
+       "sen": [
+        "Deep fascia of penis",
+        "Deep penile fascia"
+       ]
+      },
+      {
+       "pl": "tętnice kręte",
+       "la": "arteriae helicinae",
+       "en": "Helicine branches of deep artery of penis",
+       "sen": [
+        "Helicine arteries"
+       ]
+      },
+      {
+       "pl": "żyła grzbietowa prącia",
+       "la": "vena dorsalis penis",
+       "en": "Deep dorsal vein of penis"
+      },
+      {
+       "pl": "gruczoł krokowy",
+       "la": "prostata",
+       "spl": [
+        "stercz"
+       ],
+       "en": "Prostate",
+       "sen": [
+        "Prostate gland"
+       ]
+      },
+      {
+       "pl": "wierzchołek gruczołu krokowego",
+       "la": "apex prostatae",
+       "en": "Apex of prostate",
+       "sen": [
+        "Apex of prostate gland"
+       ]
+      },
+      {
+       "pl": "podstawa gruczołu krokowego",
+       "la": "basis prostatae",
+       "spl": [
+        "powierzchnia górna gruczołu krokowego"
+       ],
+       "sla": [
+        "facies superior"
+       ],
+       "en": "Base of prostate",
+       "sen": [
+        "Base of prostate gland"
+       ]
+      },
+      {
+       "pl": "powierzchnia przednia gruczołu krokowego",
+       "la": "facies anterior prostatae",
+       "en": "Anterior surface of prostate"
+      },
+      {
+       "pl": "powierzchnia tylna gruczołu krokowego",
+       "la": "facies posterior prostatae",
+       "en": "Posterior surface of prostate"
+      },
+      {
+       "pl": "powierzchnie dolno-boczne gruczołu krokowego",
+       "la": "facies inferolaterales prostatae",
+       "spl": [
+        "powierzchnie boczne gruczołu krokowego"
+       ],
+       "en": "Posterolateral surface of prostate",
+       "sen": [
+        "Inferolateral surface of prostate"
+       ]
+      },
+      {
+       "pl": "płat prawy gruczołu krokowego",
+       "la": "lobus dexter prostatae",
+       "en": "Lateral part of prostate",
+       "sen": [
+        "Lateral lobe"
+       ]
+      },
+      {
+       "pl": "płat lewy gruczołu krokowego",
+       "la": "lobus sinister prostatae",
+       "en": "Lateral part of prostate",
+       "sen": [
+        "Lateral lobe"
+       ]
+      },
+      {
+       "pl": "cieśń gruczołu krokowego",
+       "la": "isthmus prostatae",
+       "spl": [
+        "węzina gruczołu krokowego",
+        "płat środkowy gruczołu krokowego"
+       ],
+       "sla": [
+        "lobus medius prostatae"
+       ],
+       "en": "Middle lobe of prostate"
+      },
+      {
+       "pl": "powięź sterczu",
+       "la": "fascia prostatae",
+       "en": "Fascia of prostate"
+      },
+      {
+       "pl": "przewodziki sterczowe",
+       "la": "ductuli prostatici",
+       "en": "Prostatic ducts"
+      },
+      {
+       "pl": "gruczoły opuszkowo-cewkowe",
+       "la": "glandulae bulbourethrales",
+       "sla": [
+        "glandulae bulbo-urethrales"
+       ],
+       "en": "Bulbo-urethral gland",
+       "sen": [
+        "Bulbourethral gland"
+       ]
+      },
+      {
+       "pl": "przewód gruczołu opuszkowo-cewkowego",
+       "la": "ductus glandulae bulbourethralis",
+       "en": "Duct of bulbo-urethral gland",
+       "sen": [
+        "Duct of bulbourethral gland"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "jajnik",
+     "name": "Jajnik i jajowód",
+     "src": "Bochenek, t. IV, s. 314–323, 331–337, 377",
+     "items": [
+      {
+       "pl": "jajnik",
+       "la": "ovarium",
+       "en": "Ovary"
+      },
+      {
+       "pl": "powierzchnia przyśrodkowa jajnika",
+       "la": "facies medialis ovarii",
+       "en": "Medial surface of ovary"
+      },
+      {
+       "pl": "powierzchnia boczna jajnika",
+       "la": "facies lateralis ovarii",
+       "en": "Lateral surface of ovary"
+      },
+      {
+       "pl": "koniec jajowodowy jajnika",
+       "la": "extremitas tubaria",
+       "en": "Tubal extremity of ovary"
+      },
+      {
+       "pl": "koniec maciczny jajnika",
+       "la": "extremitas uterina",
+       "en": "Uterine extremity of ovary"
+      },
+      {
+       "pl": "brzeg wolny jajnika",
+       "la": "margo liber",
+       "en": "Free border of ovary",
+       "sen": [
+        "Posterior border of ovary"
+       ]
+      },
+      {
+       "pl": "brzeg krezkowy jajnika",
+       "la": "margo mesovaricus",
+       "en": "Mesovarian border of ovary",
+       "sen": [
+        "Anterior border of ovary"
+       ]
+      },
+      {
+       "pl": "wnęka jajnika",
+       "la": "hilum ovarii",
+       "sla": [
+        "hilus ovarii"
+       ],
+       "en": "Hilum of ovary"
+      },
+      {
+       "pl": "kora jajnika",
+       "la": "cortex ovarii",
+       "en": "Ovarian cortex"
+      },
+      {
+       "pl": "rdzeń jajnika",
+       "la": "medulla ovarii",
+       "en": "Ovarian medulla"
+      },
+      {
+       "pl": "podścielisko jajnika",
+       "la": "stroma ovarii",
+       "en": "Ovarian stroma"
+      },
+      {
+       "pl": "pęcherzyki jajnikowe dojrzewające",
+       "la": "folliculi ovarici vesiculosi",
+       "en": "Vesicular ovarian follicles"
+      },
+      {
+       "pl": "ciałka żółte",
+       "la": "corpora lutea",
+       "sla": [
+        "corpus luteum"
+       ],
+       "en": "Corpus luteum"
+      },
+      {
+       "pl": "sieć jajnika",
+       "la": "rete ovarii",
+       "en": "~Rete ovarii"
+      },
+      {
+       "pl": "więzadło właściwe jajnika",
+       "la": "ligamentum ovarii proprium",
+       "en": "Proper ovarian ligament",
+       "sen": [
+        "Ligament of ovary",
+        "Round ligament of the ovary"
+       ]
+      },
+      {
+       "pl": "krezka jajnika",
+       "la": "mesovarium",
+       "en": "Mesovarium"
+      },
+      {
+       "pl": "więzadło wieszadłowe jajnika",
+       "la": "ligamentum suspensorium ovarii",
+       "en": "Suspensory ligament of ovary",
+       "sen": [
+        "Infundibulopelvic ligament"
+       ]
+      },
+      {
+       "pl": "kaletka jajnikowa",
+       "la": "bursa ovarica",
+       "en": "~Ovarian bursa"
+      },
+      {
+       "pl": "dołek jajnikowy",
+       "la": "fossa ovarica",
+       "en": "Ovarian fossa"
+      },
+      {
+       "pl": "jajowód",
+       "la": "tuba uterina",
+       "spl": [
+        "trąbka maciczna"
+       ],
+       "en": "Uterine tube"
+      },
+      {
+       "pl": "lejek jajowodu",
+       "la": "infundibulum tubae uterinae",
+       "en": "Infundibulum of uterine tube"
+      },
+      {
+       "pl": "strzępki jajowodu",
+       "la": "fimbriae tubae",
+       "en": "Fimbriae of uterine tube"
+      },
+      {
+       "pl": "strzępek jajnikowy",
+       "la": "fimbria ovarica",
+       "en": "Ovarian fimbria"
+      },
+      {
+       "pl": "więzadło lejkowo-jajnikowe",
+       "la": "ligamentum infundibuloovaricum",
+       "sla": [
+        "ligamentum infundibulo-ovaricum"
+       ],
+       "en": "~Infundibulo-ovarian ligament"
+      },
+      {
+       "pl": "bańka jajowodu",
+       "la": "ampulla tubae uterinae",
+       "en": "Ampulla of uterine tube"
+      },
+      {
+       "pl": "cieśń jajowodu",
+       "la": "isthmus tubae uterinae",
+       "en": "Isthmus of uterine tube"
+      },
+      {
+       "pl": "część maciczna jajowodu",
+       "la": "pars uterina",
+       "spl": [
+        "część śródścienna jajowodu"
+       ],
+       "sla": [
+        "pars intramuralis"
+       ],
+       "en": "Intramural part of uterine tube",
+       "sen": [
+        "Uterine part of uterine tube"
+       ]
+      },
+      {
+       "pl": "część wolna jajowodu",
+       "la": "pars libera",
+       "en": "~Free part of uterine tube"
+      },
+      {
+       "pl": "ujście brzuszne jajowodu",
+       "la": "ostium abdominale tubae uterinae",
+       "en": "Abdominal ostium of uterine tube"
+      },
+      {
+       "pl": "ujście maciczne jajowodu",
+       "la": "ostium uterinum tubae",
+       "en": "Uterine ostium of uterine tube"
+      },
+      {
+       "pl": "krezka jajowodu",
+       "la": "mesosalpinx",
+       "en": "Mesosalpinx"
+      },
+      {
+       "pl": "fałdy jajowodowe",
+       "la": "plicae tubariae",
+       "en": "Folds of uterine tube"
+      },
+      {
+       "pl": "nadjajnik",
+       "la": "epoophoron",
+       "sla": [
+        "epoöphoron"
+       ],
+       "en": "Epoophoron"
+      },
+      {
+       "pl": "przewód podłużny nadjajnika",
+       "la": "ductus epoophori longitudinalis",
+       "en": "Longitudinal duct of epoophoron"
+      },
+      {
+       "pl": "przyjajnik",
+       "la": "paroophoron",
+       "en": "Paroophoron"
+      },
+      {
+       "pl": "przyczepek pęcherzykowaty",
+       "la": "appendix vesiculosa",
+       "en": "Vesicular appendices"
+      }
+     ]
+    },
+    {
+     "id": "macica",
+     "name": "Macica",
+     "src": "Bochenek, t. IV, s. 317, 340–359",
+     "items": [
+      {
+       "pl": "macica",
+       "la": "uterus",
+       "en": "Uterus"
+      },
+      {
+       "pl": "powierzchnia pęcherzowa macicy",
+       "la": "facies vesicalis uteri",
+       "en": "Anterior surface of uterus",
+       "sen": [
+        "Vesical surface of uterus"
+       ]
+      },
+      {
+       "pl": "powierzchnia jelitowa macicy",
+       "la": "facies intestinalis uteri",
+       "en": "Posterior surface of uterus",
+       "sen": [
+        "Intestinal surface of uterus"
+       ]
+      },
+      {
+       "pl": "trzon macicy",
+       "la": "corpus uteri",
+       "en": "Body of uterus"
+      },
+      {
+       "pl": "dno macicy",
+       "la": "fundus uteri",
+       "en": "Fundus of uterus"
+      },
+      {
+       "pl": "cieśń macicy",
+       "la": "isthmus uteri",
+       "en": "Isthmus of uterus"
+      },
+      {
+       "pl": "szyjka macicy",
+       "la": "collum uteri",
+       "sla": [
+        "cervix uteri"
+       ],
+       "en": "Cervix of uterus"
+      },
+      {
+       "pl": "odcinek nadpochwowy szyjki macicy",
+       "la": "portio supravaginalis",
+       "en": "Supravaginal part of cervix"
+      },
+      {
+       "pl": "odcinek pochwowy szyjki macicy",
+       "la": "portio vaginalis",
+       "sla": [
+        "portio vaginalis cervicis uteri"
+       ],
+       "en": "Vaginal part of cervix"
+      },
+      {
+       "pl": "ujście macicy",
+       "la": "ostium uteri",
+       "en": "External os of uterus"
+      },
+      {
+       "pl": "warga przednia ujścia macicy",
+       "la": "labium anterius",
+       "en": "Anterior lip of external os of uterus"
+      },
+      {
+       "pl": "warga tylna ujścia macicy",
+       "la": "labium posterius",
+       "en": "Posterior lip of external os of uterus"
+      },
+      {
+       "pl": "jama macicy",
+       "la": "cavum uteri",
+       "en": "Uterine cavity"
+      },
+      {
+       "pl": "kanał szyjki macicy",
+       "la": "canalis cervicis uteri",
+       "en": "Cervical canal"
+      },
+      {
+       "pl": "fałdy pierzaste",
+       "la": "plicae palmatae",
+       "en": "Palmate folds"
+      },
+      {
+       "pl": "omacicze",
+       "la": "perimetrium",
+       "en": "Perimetrium",
+       "sen": [
+        "Serosa of uterus",
+        "Serous coat of uterus"
+       ]
+      },
+      {
+       "pl": "mięsień maciczny",
+       "la": "myometrium",
+       "en": "Myometrium",
+       "sen": [
+        "Muscular coat of uterus"
+       ]
+      },
+      {
+       "pl": "błona śluzowa macicy",
+       "la": "endometrium",
+       "en": "Endometrium",
+       "sen": [
+        "Mucous membrane of uterus"
+       ]
+      },
+      {
+       "pl": "gruczoły maciczne",
+       "la": "glandulae uterinae",
+       "en": "Uterine glands"
+      },
+      {
+       "pl": "gruczoły szyjki macicy",
+       "la": "glandulae cervicales",
+       "en": "Cervical glands"
+      },
+      {
+       "pl": "pochylenie macicy ku przodowi",
+       "la": "anteversio uteri",
+       "spl": [
+        "przodopochylenie"
+       ],
+       "en": "~Anteversion of uterus"
+      },
+      {
+       "pl": "zgięcie macicy do przodu",
+       "la": "anteflexio",
+       "spl": [
+        "przodozgięcie"
+       ],
+       "en": "~Anteflexion of uterus"
+      },
+      {
+       "pl": "więzadło szerokie macicy",
+       "la": "ligamentum latum uteri",
+       "en": "Broad ligament of uterus"
+      },
+      {
+       "pl": "krezka macicy",
+       "la": "mesometrium",
+       "en": "Mesometrium"
+      },
+      {
+       "pl": "przymacicze",
+       "la": "parametrium",
+       "en": "Parametrium"
+      },
+      {
+       "pl": "więzadło podstawowe macicy",
+       "la": "ligamentum cardinale uteri",
+       "spl": [
+        "troczek macicy"
+       ],
+       "sla": [
+        "retinaculum uteri"
+       ],
+       "en": "Cardinal ligament",
+       "sen": [
+        "Transverse cervical ligament",
+        "Lateral cervical ligament"
+       ]
+      },
+      {
+       "pl": "więzadło odbytniczo-maciczne",
+       "la": "ligamentum rectouterinum",
+       "sla": [
+        "ligamentum recto-uterinum"
+       ],
+       "en": "Uterosacral ligament",
+       "sen": [
+        "Rectouterine ligament",
+        "Recto-uterine ligament"
+       ]
+      },
+      {
+       "pl": "mięsień odbytniczo-maciczny",
+       "la": "musculus rectouterinus",
+       "sla": [
+        "musculus recto-uterinus"
+       ],
+       "en": "Uterosacral muscle",
+       "sen": [
+        "Rectouterine muscle",
+        "Recto-uterine muscle",
+        "Rectouterinus muscle"
+       ]
+      },
+      {
+       "pl": "fałd odbytniczo-maciczny",
+       "la": "plica rectouterina",
+       "sla": [
+        "plica recto-uterina"
+       ],
+       "en": "Recto-uterine fold",
+       "sen": [
+        "Rectouterine fold"
+       ]
+      },
+      {
+       "pl": "zagłębienie odbytniczo-maciczne",
+       "la": "excavatio rectouterina",
+       "sla": [
+        "excavatio recto-uterina"
+       ],
+       "en": "Recto-uterine pouch",
+       "sen": [
+        "Rectouterine pouch"
+       ]
+      },
+      {
+       "pl": "więzadło obłe macicy",
+       "la": "ligamentum teres uteri",
+       "en": "Round ligament of uterus"
+      }
+     ]
+    },
+    {
+     "id": "pochwa",
+     "name": "Pochwa, srom i łechtaczka",
+     "src": "Bochenek, t. IV, s. 369–375, 378–392",
+     "items": [
+      {
+       "pl": "pochwa",
+       "la": "vagina",
+       "en": "Vagina"
+      },
+      {
+       "pl": "ściana przednia pochwy",
+       "la": "paries anterior vaginae",
+       "en": "Anterior wall of vagina"
+      },
+      {
+       "pl": "ściana tylna pochwy",
+       "la": "paries posterior vaginae",
+       "en": "Posterior wall of vagina"
+      },
+      {
+       "pl": "sklepienie pochwy",
+       "la": "fornix vaginae",
+       "en": "Vaginal fornix",
+       "sen": [
+        "Vault of vagina",
+        "Vaginal vault"
+       ]
+      },
+      {
+       "pl": "ujście pochwy",
+       "la": "ostium vaginae",
+       "en": "Vaginal orifice"
+      },
+      {
+       "pl": "błona dziewicza",
+       "la": "hymen",
+       "en": "Hymen"
+      },
+      {
+       "pl": "strzępki błony dziewiczej",
+       "la": "carunculae hymenales",
+       "en": "Hymenal caruncles"
+      },
+      {
+       "pl": "zmarszczki pochwowe",
+       "la": "rugae vaginales",
+       "en": "Vaginal rugae"
+      },
+      {
+       "pl": "słup zmarszczek przedni",
+       "la": "columna rugarum anterior",
+       "en": "Anterior vaginal column"
+      },
+      {
+       "pl": "słup zmarszczek tylny",
+       "la": "columna rugarum posterior",
+       "en": "Posterior vaginal column"
+      },
+      {
+       "pl": "wałek cewkowy pochwy",
+       "la": "carina urethralis vaginae",
+       "en": "Urethral carina of vagina"
+      },
+      {
+       "pl": "przegroda cewkowo-pochwowa",
+       "la": "septum urethrovaginale",
+       "en": "~Urethrovaginal septum"
+      },
+      {
+       "pl": "przegroda odbytniczo-pochwowa",
+       "la": "septum rectovaginale",
+       "en": "Rectovaginal fascia",
+       "sen": [
+        "Rectovaginal septum"
+       ]
+      },
+      {
+       "pl": "srom niewieści",
+       "la": "pudendum femininum",
+       "en": "Vulva"
+      },
+      {
+       "pl": "wzgórek łonowy",
+       "la": "mons pubis",
+       "sla": [
+        "mons Veneris"
+       ],
+       "en": "Mons pubis"
+      },
+      {
+       "pl": "wargi sromowe większe",
+       "la": "labia majora pudendi",
+       "en": "Labium majus of vulva"
+      },
+      {
+       "pl": "spoidło przednie warg",
+       "la": "commissura labiorum anterior",
+       "en": "Anterior commissure of labia"
+      },
+      {
+       "pl": "spoidło tylne warg",
+       "la": "commissura labiorum posterior",
+       "en": "Posterior commissure of labia"
+      },
+      {
+       "pl": "szpara sromu",
+       "la": "rima pudendi",
+       "en": "Cleft of vulva"
+      },
+      {
+       "pl": "bruzda płciowo-udowa",
+       "la": "sulcus genitofemoralis",
+       "en": "~Genitofemoral sulcus"
+      },
+      {
+       "pl": "wargi sromowe mniejsze",
+       "la": "labia minora pudendi",
+       "en": "Labium minus of vulva"
+      },
+      {
+       "pl": "wędzidełko warg sromowych",
+       "la": "frenulum labiorum pudendi",
+       "en": "Frenulum of labia minora",
+       "sen": [
+        "Fourchette"
+       ]
+      },
+      {
+       "pl": "przedsionek pochwy",
+       "la": "vestibulum vaginae",
+       "en": "Vestibule of vagina",
+       "sen": [
+        "Vaginal vestibule"
+       ]
+      },
+      {
+       "pl": "dół przedsionka pochwy",
+       "la": "fossa vestibuli vaginae",
+       "spl": [
+        "dół łódkowaty"
+       ],
+       "sla": [
+        "fossa navicularis"
+       ],
+       "en": "Vestibular fossa"
+      },
+      {
+       "pl": "gruczoły przedsionkowe większe",
+       "la": "glandulae vestibulares majores",
+       "en": "Greater vestibular gland"
+      },
+      {
+       "pl": "gruczoły przedsionkowe mniejsze",
+       "la": "glandulae vestibulares minores",
+       "en": "Lesser vestibular glands"
+      },
+      {
+       "pl": "opuszki przedsionka",
+       "la": "bulbi vestibuli",
+       "en": "Bulb of vestibule"
+      },
+      {
+       "pl": "łechtaczka",
+       "la": "clitoris",
+       "en": "Clitoris"
+      },
+      {
+       "pl": "ciała jamiste łechtaczki",
+       "la": "corpora cavernosa clitoridis",
+       "en": "Corpus cavernosum of clitoris"
+      },
+      {
+       "pl": "odnogi łechtaczki",
+       "la": "crura clitoridis",
+       "en": "Crus of clitoris"
+      },
+      {
+       "pl": "trzon łechtaczki",
+       "la": "corpus clitoridis",
+       "en": "Body of clitoris"
+      },
+      {
+       "pl": "żołądź łechtaczki",
+       "la": "glans clitoridis",
+       "en": "Glans of clitoris"
+      },
+      {
+       "pl": "napletek łechtaczki",
+       "la": "preputium clitoridis",
+       "en": "Prepuce of clitoris"
+      },
+      {
+       "pl": "wędzidełko łechtaczki",
+       "la": "frenulum clitoridis",
+       "en": "Frenulum of clitoris"
+      }
+     ]
+    },
+    {
+     "id": "krocze",
+     "name": "Krocze i dno miednicy",
+     "src": "Bochenek, t. IV, s. 395–408, 416",
+     "items": [
+      {
+       "pl": "krocze",
+       "la": "perineum",
+       "en": "Perineum"
+      },
+      {
+       "pl": "szew krocza",
+       "la": "raphe perinei",
+       "en": "Perineal raphe"
+      },
+      {
+       "pl": "okolica kroczowa",
+       "la": "regio perinealis",
+       "en": "Regions of perineum",
+       "sen": [
+        "Perineal region"
+       ]
+      },
+      {
+       "pl": "okolica moczowo-płciowa",
+       "la": "regio urogenitalis",
+       "en": "Urogenital region",
+       "sen": [
+        "Urogenital triangle"
+       ]
+      },
+      {
+       "pl": "okolica odbytowa",
+       "la": "regio analis",
+       "en": "Anal region"
+      },
+      {
+       "pl": "przepona miedniczna",
+       "la": "diaphragma pelvis",
+       "en": "Pelvic diaphragm",
+       "sen": [
+        "Pelvic floor"
+       ]
+      },
+      {
+       "pl": "przepona moczowo-płciowa",
+       "la": "diaphragma urogenitale",
+       "en": "~Urogenital diaphragm"
+      },
+      {
+       "pl": "dół kulszowo-odbytniczy",
+       "la": "fossa ischiorectalis",
+       "en": "Ischio-anal fossa",
+       "sen": [
+        "Ischioanal fossa",
+        "Ischirectal fossa"
+       ]
+      },
+      {
+       "pl": "środek ścięgnisty krocza",
+       "la": "centrum tendineum perinei",
+       "en": "Perineal body",
+       "sen": [
+        "Perineal center",
+        "Perineal centre",
+        "Central tendinous point"
+       ]
+      },
+      {
+       "pl": "więzadło odbytowo-guziczne",
+       "la": "ligamentum anococcygeum",
+       "en": "Anococcygeal ligament"
+      },
+      {
+       "pl": "więzadło poprzeczne krocza",
+       "la": "ligamentum transversum perinei",
+       "en": "Transverse perineal ligament"
+      },
+      {
+       "pl": "łuk ścięgnisty dźwigacza odbytu",
+       "la": "arcus tendineus musculi levatoris ani",
+       "en": "Tendinous arch of levator ani",
+       "sen": [
+        "Tendinous arch of levator ani muscle"
+       ]
+      },
+      {
+       "pl": "dźwigacz odbytu",
+       "la": "musculus levator ani",
+       "en": "Levator ani",
+       "sen": [
+        "Levator ani muscle"
+       ]
+      },
+      {
+       "pl": "mięsień łonowo-guziczny",
+       "la": "musculus pubococcygeus",
+       "en": "Pubococcygeus muscle"
+      },
+      {
+       "pl": "mięsień łonowo-odbytniczy",
+       "la": "musculus puborectalis",
+       "en": "Pubo-analis muscle",
+       "sen": [
+        "Puboanalis muscle",
+        "Puborectalis muscle"
+       ]
+      },
+      {
+       "pl": "mięsień biodrowo-guziczny",
+       "la": "musculus iliococcygeus",
+       "en": "Iliococcygeus muscle"
+      },
+      {
+       "pl": "mięsień guziczny",
+       "la": "musculus coccygeus",
+       "en": "Coccygeus muscle",
+       "sen": [
+        "Ischiococcygeus muscle"
+       ]
+      },
+      {
+       "pl": "zwieracz zewnętrzny odbytu",
+       "la": "musculus sphincter ani externus",
+       "en": "External anal sphincter",
+       "sen": [
+        "External anal sphincter muscle"
+       ]
+      },
+      {
+       "pl": "mięsień poprzeczny głęboki krocza",
+       "la": "musculus transversus perinei profundus",
+       "en": "Deep transverse perineal muscle"
+      },
+      {
+       "pl": "mięsień poprzeczny powierzchowny krocza",
+       "la": "musculus transversus perinei superficialis",
+       "en": "Superficial transverse perineal muscle"
+      },
+      {
+       "pl": "zwieracz cewkowo-pochwowy",
+       "la": "musculus sphincter urethrovaginalis",
+       "en": "Sphincter urethrovaginalis",
+       "sen": [
+        "Sphincter urethrovaginalis muscle"
+       ]
+      },
+      {
+       "pl": "mięsień opuszkowo-gąbczasty",
+       "la": "musculus bulbospongiosus",
+       "en": "Bulbospongiosus muscle"
+      },
+      {
+       "pl": "mięsień kulszowo-jamisty",
+       "la": "musculus ischiocavernosus",
+       "en": "Ischiocavernosus muscle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preparaty",
+   "name": "Na preparatach (źródło: bajers)",
+   "icon": "photo",
+   "color": "p",
+   "h": "to, co widać na preparatach",
+   "lead": "Struktury układu pokarmowego i moczowo-płciowego podpisane na zdjęciach preparatów w bajersie, z nazwami polskimi i łacińskimi z Bochenka (nie z bajersa).",
+   "sections": [
+    {
+     "id": "prep-jama-ustna",
+     "name": "Jama ustna, język, ślinianki, gardło i przełyk",
+     "src": "bajers, s. 97, 166–172, 174–175, 178, 182, 185, 187–189, 192, 197–198, 200–201, 217, 224, 236, 238, 243–247, 252–254, 260, 263, 270–271, 360, 366–367",
+     "items": [
+      {
+       "pl": "język",
+       "la": "lingua",
+       "sla": [
+        "glossa"
+       ],
+       "en": "Tongue"
+      },
+      {
+       "pl": "bruzda graniczna",
+       "la": "sulcus terminalis",
+       "en": "Terminal sulcus of tongue"
+      },
+      {
+       "pl": "otwór ślepy",
+       "la": "foramen caecum linguae",
+       "en": "Foramen caecum of tongue",
+       "sen": [
+        "Foramen cecum of tongue"
+       ]
+      },
+      {
+       "pl": "brodawki okolone",
+       "la": "papillae vallatae",
+       "sla": [
+        "papillae circumvallatae"
+       ],
+       "en": "Vallate papillae"
+      },
+      {
+       "pl": "rozcięgno języka",
+       "la": "aponeurosis linguae",
+       "en": "Lingual aponeurosis"
+      },
+      {
+       "pl": "mięsień poprzeczny języka",
+       "la": "musculus transversus linguae",
+       "en": "Transversus linguae muscle",
+       "sen": [
+        "Transverse muscle of tongue"
+       ]
+      },
+      {
+       "pl": "migdałek językowy",
+       "la": "tonsilla lingualis",
+       "en": "Lingual tonsil"
+      },
+      {
+       "pl": "dołek nagłośniowy",
+       "la": "vallecula epiglottica",
+       "en": "Epiglottic vallecula"
+      },
+      {
+       "pl": "fałd językowo-nagłośniowy pośrodkowy",
+       "la": "plica glossoepiglottica mediana",
+       "en": "Median glosso-epiglottic fold",
+       "sen": [
+        "Median glossoepiglottic fold"
+       ]
+      },
+      {
+       "pl": "fałd językowo-nagłośniowy boczny",
+       "la": "plica glossoepiglottica lateralis",
+       "en": "Lateral glosso-epiglottic fold",
+       "sen": [
+        "Lateral glossoepiglottic fold"
+       ]
+      },
+      {
+       "pl": "sklepienie przedsionka górne",
+       "la": "fornix vestibuli superior",
+       "en": "~Superior fornix of oral vestibule"
+      },
+      {
+       "pl": "podniebienie twarde",
+       "la": "palatum durum",
+       "en": "Hard palate"
+      },
+      {
+       "pl": "podniebienie miękkie",
+       "la": "palatum molle",
+       "sla": [
+        "velum palatinum"
+       ],
+       "en": "Soft palate"
+      },
+      {
+       "pl": "języczek",
+       "la": "uvula",
+       "en": "Uvula of palate"
+      },
+      {
+       "pl": "ślinianka przyuszna",
+       "la": "glandula parotis",
+       "spl": [
+        "przyusznica"
+       ],
+       "en": "Parotid gland"
+      },
+      {
+       "pl": "przewód ślinianki przyusznej",
+       "la": "ductus parotideus",
+       "spl": [
+        "przewód przyuszniczy"
+       ],
+       "en": "Parotid duct"
+      },
+      {
+       "pl": "brodawka ślinowa górna",
+       "la": "papilla salivaris superior",
+       "en": "Papilla of parotid duct"
+      },
+      {
+       "pl": "ślinianka podszczękowa",
+       "la": "glandula submaxillaris",
+       "spl": [
+        "ślinianka podżuchwowa"
+       ],
+       "sla": [
+        "glandula submandibularis"
+       ],
+       "en": "Submandibular gland",
+       "sen": [
+        "Submaxillary gland"
+       ]
+      },
+      {
+       "pl": "ślinianka podjęzykowa",
+       "la": "glandula sublingualis",
+       "en": "Sublingual gland"
+      },
+      {
+       "pl": "ujście gardłowe trąbki słuchowej",
+       "la": "ostium pharyngeum tubae auditivae",
+       "en": "Pharyngeal opening of auditory tube"
+      },
+      {
+       "pl": "wał trąbkowy",
+       "la": "torus tubarius",
+       "en": "Torus tubarius"
+      },
+      {
+       "pl": "fałd trąbkowo-gardłowy",
+       "la": "plica salpingopharyngea",
+       "en": "Salpingopharyngeal fold"
+      },
+      {
+       "pl": "fałd trąbkowo-podniebienny",
+       "la": "plica salpingopalatina",
+       "en": "Salpingopalatine fold"
+      },
+      {
+       "pl": "fałd dźwigacza",
+       "la": "plica musculi levatoris",
+       "en": "Torus levatorius"
+      },
+      {
+       "pl": "migdałek gardłowy",
+       "la": "tonsilla pharyngea",
+       "spl": [
+        "migdałek trzeci"
+       ],
+       "sla": [
+        "tonsilla tertia"
+       ],
+       "en": "Pharyngeal tonsil"
+      },
+      {
+       "pl": "zachyłek gruszkowaty",
+       "la": "recessus piriformis",
+       "en": "Piriform recess",
+       "sen": [
+        "Piriform fossa",
+        "Piriform sinus"
+       ]
+      },
+      {
+       "pl": "przestrzeń pozagardłowa",
+       "la": "spatium retropharyngeale",
+       "en": "Retropharyngeal space"
+      },
+      {
+       "pl": "zwieracz gardła dolny",
+       "la": "musculus constrictor pharyngis inferior",
+       "sla": [
+        "musculus laryngopharyngeus"
+       ],
+       "en": "Inferior pharyngeal constrictor",
+       "sen": [
+        "Inferior constrictor muscle of pharynx"
+       ]
+      },
+      {
+       "pl": "przełyk",
+       "la": "oesophagus",
+       "en": "Oesophagus",
+       "sen": [
+        "Esophagus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prep-zoladek",
+     "name": "Żołądek, dwunastnica i jelito cienkie",
+     "src": "bajers, s. 75, 77–79, 81–82, 92–100, 359–360",
+     "items": [
+      {
+       "pl": "wpust",
+       "la": "cardia",
+       "en": "Cardia",
+       "sen": [
+        "Cardiac part",
+        "Cardial part"
+       ]
+      },
+      {
+       "pl": "wcięcie wpustowe",
+       "la": "incisura cardiaca",
+       "en": "Cardiac notch",
+       "sen": [
+        "Cardial notch"
+       ]
+      },
+      {
+       "pl": "dno żołądka",
+       "la": "fundus ventriculi",
+       "spl": [
+        "sklepienie żołądka"
+       ],
+       "sla": [
+        "fornix ventriculi"
+       ],
+       "en": "Fundus of stomach"
+      },
+      {
+       "pl": "część wpustowa",
+       "la": "pars cardiaca",
+       "en": "Cardia",
+       "sen": [
+        "Cardiac part",
+        "Cardial part"
+       ]
+      },
+      {
+       "pl": "trzon żołądka",
+       "la": "corpus ventriculi",
+       "spl": [
+        "ciało żołądka"
+       ],
+       "en": "Body of stomach"
+      },
+      {
+       "pl": "krzywizna żołądka większa",
+       "la": "curvatura ventriculi major",
+       "en": "Greater curvature of stomach"
+      },
+      {
+       "pl": "krzywizna żołądka mniejsza",
+       "la": "curvatura ventriculi minor",
+       "en": "Lesser curvature of stomach"
+      },
+      {
+       "pl": "wcięcie kątowe",
+       "la": "incisura angularis",
+       "en": "Angular incisure",
+       "sen": [
+        "Angular notch"
+       ]
+      },
+      {
+       "pl": "część odźwiernikowa",
+       "la": "pars pylorica ventriculi",
+       "sla": [
+        "pars egestoria"
+       ],
+       "en": "Pyloric part"
+      },
+      {
+       "pl": "kolano żołądka",
+       "la": "genu ventriculi",
+       "en": "~Knee of stomach"
+      },
+      {
+       "pl": "odźwiernik",
+       "la": "pylorus",
+       "en": "Pylorus"
+      },
+      {
+       "pl": "zastawka odźwiernika",
+       "la": "valvula pylori",
+       "en": "~Pyloric valve"
+      },
+      {
+       "pl": "zwieracz odźwiernika",
+       "la": "musculus sphincter pylori",
+       "en": "Pyloric sphincter"
+      },
+      {
+       "pl": "więzadło żołądkowo-śledzionowe",
+       "la": "ligamentum gastrolienale",
+       "en": "Gastrosplenic ligament"
+      },
+      {
+       "pl": "jelito cienkie",
+       "la": "intestinum tenue",
+       "en": "Small intestine",
+       "sen": [
+        "Small bowel"
+       ]
+      },
+      {
+       "pl": "krezka",
+       "la": "mesenterium",
+       "en": "Mesentery"
+      },
+      {
+       "pl": "fałdy okrężne",
+       "la": "plicae circulares",
+       "en": "Circular folds"
+      },
+      {
+       "pl": "dwunastnica",
+       "la": "duodenum",
+       "en": "Duodenum"
+      },
+      {
+       "pl": "opuszka",
+       "la": "bulbus duodeni",
+       "en": "Duodenal bulb",
+       "sen": [
+        "Ampulla of duodenum",
+        "First part of duodenum",
+        "Duodenal cap"
+       ]
+      },
+      {
+       "pl": "część zstępująca",
+       "la": "pars descendens",
+       "en": "Descending part of duodenum",
+       "sen": [
+        "Second part of duodenum"
+       ]
+      },
+      {
+       "pl": "część pozioma",
+       "la": "pars horizontalis",
+       "en": "Horizontal part of duodenum",
+       "sen": [
+        "Inferior part of duodenum",
+        "Transverse part of duodenum",
+        "Third part of duodenum"
+       ]
+      },
+      {
+       "pl": "brodawka dwunastnicy większa",
+       "la": "papilla duodeni major",
+       "en": "Major duodenal papilla",
+       "sen": [
+        "Greater duodenal papilla"
+       ]
+      },
+      {
+       "pl": "brodawka dwunastnicy mniejsza",
+       "la": "papilla duodeni minor",
+       "en": "Minor duodenal papilla",
+       "sen": [
+        "Lesser duodenal papilla"
+       ]
+      },
+      {
+       "pl": "jelito kręte",
+       "la": "intestinum ileum",
+       "spl": [
+        "krętnica"
+       ],
+       "en": "Ileum"
+      }
+     ]
+    },
+    {
+     "id": "prep-jelito-grube",
+     "name": "Jelito grube",
+     "src": "bajers, s. 93–94, 98, 107, 109–110, 112, 360, 362",
+     "items": [
+      {
+       "pl": "jelito ślepe",
+       "la": "intestinum caecum",
+       "spl": [
+        "kiszka ślepa",
+        "kątnica"
+       ],
+       "sla": [
+        "caecum"
+       ],
+       "en": "Caecum",
+       "sen": [
+        "Cecum"
+       ]
+      },
+      {
+       "pl": "wyrostek robaczkowy",
+       "la": "processus vermiformis",
+       "en": "Vermiform appendix",
+       "sen": [
+        "Appendix"
+       ]
+      },
+      {
+       "pl": "krezeczka wyrostka robaczkowego",
+       "la": "mesenteriolum processus vermiformis",
+       "en": "Meso-appendix",
+       "sen": [
+        "Mesoappendix"
+       ]
+      },
+      {
+       "pl": "zastawka okrężnicy",
+       "la": "valvula coli",
+       "sla": [
+        "valvula ileocaecalis"
+       ],
+       "en": "Ileal orifice",
+       "sen": [
+        "Orifice of ileal papilla"
+       ]
+      },
+      {
+       "pl": "warga górna",
+       "la": "labium superius",
+       "en": "~Upper lip of ileocaecal valve"
+      },
+      {
+       "pl": "warga dolna",
+       "la": "labium inferius",
+       "en": "~Lower lip of ileocaecal valve"
+      },
+      {
+       "pl": "taśma swobodna",
+       "la": "taenia libera",
+       "en": "Free taenia",
+       "sen": [
+        "Free tenia"
+       ]
+      },
+      {
+       "pl": "wypuklenia okrężnicy",
+       "la": "haustra coli",
+       "en": "Haustra of colon",
+       "sen": [
+        "Sacculations of colon"
+       ]
+      },
+      {
+       "pl": "fałdy półksiężycowate",
+       "la": "plicae semilunares",
+       "en": "Semilunar folds of colon"
+      },
+      {
+       "pl": "przyczepki sieciowe",
+       "la": "appendices epiploicae",
+       "en": "Omental appendices",
+       "sen": [
+        "Epiploic appendices",
+        "Fatty appendices of colon"
+       ]
+      },
+      {
+       "pl": "okrężnica wstępująca",
+       "la": "colon ascendens",
+       "en": "Ascending colon"
+      },
+      {
+       "pl": "okrężnica poprzeczna",
+       "la": "colon transversum",
+       "en": "Transverse colon"
+      },
+      {
+       "pl": "okrężnica zstępująca",
+       "la": "colon descendens",
+       "en": "Descending colon"
+      },
+      {
+       "pl": "okrężnica esowata",
+       "la": "colon sigmoideum",
+       "spl": [
+        "esica"
+       ],
+       "sla": [
+        "colon s-romanum"
+       ],
+       "en": "Sigmoid colon"
+      },
+      {
+       "pl": "odbytnica",
+       "la": "rectum",
+       "sla": [
+        "intestinum rectum"
+       ],
+       "en": "Rectum"
+      },
+      {
+       "pl": "bańka odbytnicy",
+       "la": "ampulla recti",
+       "en": "Rectal ampulla"
+      },
+      {
+       "pl": "odbyt",
+       "la": "anus",
+       "en": "Anus"
+      },
+      {
+       "pl": "część kroczowa",
+       "la": "pars perinealis recti",
+       "sla": [
+        "pars analis recti"
+       ],
+       "en": "Anal canal"
+      },
+      {
+       "pl": "fałdy odbytnicze",
+       "la": "columnae rectales",
+       "spl": [
+        "słupy odbytnicze"
+       ],
+       "en": "Anal columns",
+       "sen": [
+        "Rectal columns"
+       ]
+      },
+      {
+       "pl": "zwieracz odbytu zewnętrzny",
+       "la": "musculus sphincter ani externus",
+       "en": "External anal sphincter",
+       "sen": [
+        "External anal sphincter muscle"
+       ]
+      },
+      {
+       "pl": "zagłębienie odbytniczo-pęcherzowe",
+       "la": "excavatio rectovesicalis",
+       "en": "Recto-vesical pouch",
+       "sen": [
+        "Rectovesical pouch"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prep-watroba",
+     "name": "Wątroba, drogi żółciowe, trzustka i otrzewna",
+     "src": "bajers, s. 64–79, 81–83, 92, 95, 100, 360–361",
+     "items": [
+      {
+       "pl": "płat prawy",
+       "la": "lobus dexter",
+       "sla": [
+        "lobus hepatis dexter"
+       ],
+       "en": "Right lobe of liver"
+      },
+      {
+       "pl": "płat lewy",
+       "la": "lobus sinister",
+       "sla": [
+        "lobus hepatis sinister"
+       ],
+       "en": "Left lobe of liver"
+      },
+      {
+       "pl": "płat czworoboczny",
+       "la": "lobus quadratus",
+       "en": "Quadrate lobe"
+      },
+      {
+       "pl": "płat ogoniasty",
+       "la": "lobus caudatus",
+       "en": "Caudate lobe"
+      },
+      {
+       "pl": "wyrostek ogoniasty",
+       "la": "processus caudatus",
+       "en": "Caudate process"
+      },
+      {
+       "pl": "wyrostek brodawkowy",
+       "la": "processus papillaris",
+       "en": "Papillary process"
+      },
+      {
+       "pl": "więzadło sierpowate wątroby",
+       "la": "ligamentum falciforme hepatis",
+       "en": "Falciform ligament"
+      },
+      {
+       "pl": "więzadło obłe wątroby",
+       "la": "ligamentum teres hepatis",
+       "en": "Round ligament of liver"
+      },
+      {
+       "pl": "więzadło przewodu żylnego",
+       "la": "ligamentum venosum",
+       "en": "Ligamentum venosum"
+      },
+      {
+       "pl": "więzadło wieńcowe wątroby",
+       "la": "ligamentum coronarium hepatis",
+       "en": "Coronary ligament"
+      },
+      {
+       "pl": "więzadło wątrobno-nerkowe",
+       "la": "ligamentum hepatorenale",
+       "en": "Hepatorenal ligament"
+      },
+      {
+       "pl": "więzadło wątrobno-przeponowe",
+       "la": "ligamentum hepatophrenicum",
+       "en": "Hepatophrenic ligament"
+      },
+      {
+       "pl": "dół żyły pępkowej",
+       "la": "fossa venae umbilicalis",
+       "en": "Fissure for ligamentum teres",
+       "sen": [
+        "Fissure for round ligament"
+       ]
+      },
+      {
+       "pl": "dół przewodu żylnego",
+       "la": "fossa ductus venosi",
+       "en": "Fissure for ligamentum venosum"
+      },
+      {
+       "pl": "wcięcie pępkowe",
+       "la": "incisura umbilicalis",
+       "en": "Notch for ligamentum teres"
+      },
+      {
+       "pl": "dół pęcherzyka żółciowego",
+       "la": "fossa vesicae felleae",
+       "en": "Fossa for gallbladder"
+      },
+      {
+       "pl": "brzeg przedni",
+       "la": "margo anterior",
+       "en": "Inferior border of liver"
+      },
+      {
+       "pl": "torebka Glissona",
+       "la": "capsula Glissoni",
+       "en": "~Glisson's capsule"
+      },
+      {
+       "pl": "pęcherzyk żółciowy",
+       "la": "vesica fellea",
+       "en": "Gallbladder"
+      },
+      {
+       "pl": "dno",
+       "la": "fundus",
+       "en": "Fundus of gallbladder"
+      },
+      {
+       "pl": "trzon",
+       "la": "corpus",
+       "en": "Corpus of gallbladder"
+      },
+      {
+       "pl": "szyjka",
+       "la": "collum",
+       "en": "Collum of gallbladder"
+      },
+      {
+       "pl": "przewód pęcherzykowy",
+       "la": "ductus cysticus",
+       "en": "Cystic duct"
+      },
+      {
+       "pl": "przewód wątrobny",
+       "la": "ductus hepaticus",
+       "en": "Common hepatic duct"
+      },
+      {
+       "pl": "przewód żółciowy wspólny",
+       "la": "ductus choledochus",
+       "en": "Bile duct",
+       "sen": [
+        "Common bile duct"
+       ]
+      },
+      {
+       "pl": "żyła wrotna",
+       "la": "vena portae",
+       "en": "Hepatic portal vein"
+      },
+      {
+       "pl": "tętnica wątrobna właściwa",
+       "la": "arteria hepatica propria",
+       "en": "Proper hepatic artery",
+       "sen": [
+        "Hepatic artery proper"
+       ]
+      },
+      {
+       "pl": "żyły wątrobne",
+       "la": "venae hepaticae",
+       "en": "Hepatic veins"
+      },
+      {
+       "pl": "tętnica pęcherzykowa",
+       "la": "arteria cystica",
+       "en": "Cystic artery"
+      },
+      {
+       "pl": "głowa trzustki",
+       "la": "caput pancreatis",
+       "en": "Head of pancreas"
+      },
+      {
+       "pl": "szyjka",
+       "la": "collum pancreatis",
+       "spl": [
+        "cieśń"
+       ],
+       "sla": [
+        "isthmus pancreatis"
+       ],
+       "en": "Neck of pancreas"
+      },
+      {
+       "pl": "wcięcie trzustki",
+       "la": "incisura pancreatis",
+       "en": "Pancreatic notch"
+      },
+      {
+       "pl": "wyrostek haczykowaty",
+       "la": "processus uncinatus",
+       "en": "Uncinate process of pancreas"
+      },
+      {
+       "pl": "trzon trzustki",
+       "la": "corpus pancreatis",
+       "en": "Body of pancreas"
+      },
+      {
+       "pl": "ogon",
+       "la": "cauda",
+       "en": "Tail of pancreas"
+      },
+      {
+       "pl": "blaszka trzewna otrzewnej",
+       "la": "peritoneum viscerale",
+       "spl": [
+        "otrzewna trzewna"
+       ],
+       "sla": [
+        "lamina visceralis peritonei"
+       ],
+       "en": "Visceral peritoneum"
+      }
+     ]
+    },
+    {
+     "id": "prep-nerka",
+     "name": "Nerka i drogi moczowe",
+     "src": "bajers, s. 64–67, 75–76, 78, 80–81, 85–90, 107–113, 360–361, 365",
+     "items": [
+      {
+       "pl": "koniec górny nerki",
+       "la": "extremitas superior renis",
+       "en": "Superior pole of kidney",
+       "sen": [
+        "Superior extremity of kidney"
+       ]
+      },
+      {
+       "pl": "koniec dolny nerki",
+       "la": "extremitas inferior renis",
+       "en": "Inferior pole of kidney",
+       "sen": [
+        "Inferior extremity of kidney"
+       ]
+      },
+      {
+       "pl": "brzeg boczny nerki",
+       "la": "margo lateralis renis",
+       "en": "Lateral border of kidney"
+      },
+      {
+       "pl": "brzeg przyśrodkowy nerki",
+       "la": "margo medialis renis",
+       "en": "Medial border of kidney"
+      },
+      {
+       "pl": "wnęka nerkowa",
+       "la": "hilum renale",
+       "sla": [
+        "hilus renalis"
+       ],
+       "en": "Hilum of kidney"
+      },
+      {
+       "pl": "zatoka nerkowa",
+       "la": "sinus renalis",
+       "en": "Renal sinus"
+      },
+      {
+       "pl": "torebka włóknista",
+       "la": "capsula fibrosa",
+       "en": "Fibrous capsule of kidney"
+      },
+      {
+       "pl": "błona podwłóknista",
+       "la": "tunica subfibrosa",
+       "spl": [
+        "błona mięśniowa"
+       ],
+       "sla": [
+        "tunica muscularis"
+       ],
+       "en": "~Subfibrous layer of renal capsule"
+      },
+      {
+       "pl": "powięź nerkowa",
+       "la": "fascia renalis",
+       "en": "Renal fascia",
+       "sen": [
+        "Perirenal fascia"
+       ]
+      },
+      {
+       "pl": "kora nerki",
+       "la": "cortex renis",
+       "en": "Renal cortex"
+      },
+      {
+       "pl": "rdzeń nerki",
+       "la": "medulla renis",
+       "en": "Renal medulla"
+      },
+      {
+       "pl": "słupy nerkowe",
+       "la": "columnae renales",
+       "en": "Renal columns",
+       "sen": [
+        "Cortical columns"
+       ]
+      },
+      {
+       "pl": "piramidy nerkowe",
+       "la": "pyramides renales",
+       "en": "Renal pyramid"
+      },
+      {
+       "pl": "podstawa piramidy",
+       "la": "basis pyramidis",
+       "en": "Base of renal pyramid"
+      },
+      {
+       "pl": "brodawka nerkowa",
+       "la": "papilla renalis",
+       "en": "Renal papilla"
+      },
+      {
+       "pl": "szyjka brodawki",
+       "la": "collum papillae",
+       "en": "~Neck of renal papilla"
+      },
+      {
+       "pl": "promienie rdzeniowe",
+       "la": "processus medullares",
+       "en": "Medullary rays"
+      },
+      {
+       "pl": "tętnica nerkowa",
+       "la": "arteria renalis",
+       "en": "Renal artery"
+      },
+      {
+       "pl": "żyła nerkowa",
+       "la": "vena renalis",
+       "en": "~Renal vein"
+      },
+      {
+       "pl": "kielichy nerkowe mniejsze",
+       "la": "calices renales minores",
+       "sla": [
+        "calyces renales minores"
+       ],
+       "en": "Minor calices"
+      },
+      {
+       "pl": "kielichy nerkowe większe",
+       "la": "calices renales majores",
+       "sla": [
+        "calyces renales majores"
+       ],
+       "en": "Major calices"
+      },
+      {
+       "pl": "miedniczka nerkowa",
+       "la": "pelvis renalis",
+       "en": "Renal pelvis"
+      },
+      {
+       "pl": "moczowód",
+       "la": "ureter",
+       "en": "Ureter"
+      },
+      {
+       "pl": "pęcherz moczowy",
+       "la": "vesica urinaria",
+       "en": "Urinary bladder"
+      },
+      {
+       "pl": "ujście moczowodu",
+       "la": "ostium ureteris",
+       "en": "Ureteric orifice"
+      },
+      {
+       "pl": "fałd międzymoczowodowy",
+       "la": "plica interureterica",
+       "en": "Interureteric crest",
+       "sen": [
+        "Interureteric fold"
+       ]
+      },
+      {
+       "pl": "języczek pęcherza",
+       "la": "uvula vesicae",
+       "en": "Uvula of bladder"
+      },
+      {
+       "pl": "ujście wewnętrzne cewki moczowej",
+       "la": "ostium urethrae internum",
+       "en": "Internal urethral orifice",
+       "sen": [
+        "Internal urethral meatus"
+       ]
+      },
+      {
+       "pl": "przestrzeń załonowa",
+       "la": "spatium retropubicum",
+       "spl": [
+        "przestrzeń przedpęcherzowa"
+       ],
+       "sla": [
+        "spatium praevesicale"
+       ],
+       "en": "Retropubic space"
+      },
+      {
+       "pl": "część sterczowa cewki moczowej",
+       "la": "pars prostatica urethrae",
+       "en": "Prostatic urethra",
+       "sen": [
+        "Posterior urethra"
+       ]
+      },
+      {
+       "pl": "część błoniasta cewki moczowej",
+       "la": "pars membranacea urethrae",
+       "en": "Membranous part of male urethra",
+       "sen": [
+        "Intermediate part of male urethra",
+        "Membranous urethra of male urethra"
+       ]
+      },
+      {
+       "pl": "część gąbczasta cewki moczowej",
+       "la": "pars spongiosa urethrae",
+       "spl": [
+        "część jamista cewki moczowej"
+       ],
+       "sla": [
+        "pars cavernosa urethrae"
+       ],
+       "en": "Spongy urethra",
+       "sen": [
+        "Penile urethra",
+        "Anterior urethra"
+       ]
+      },
+      {
+       "pl": "dół opuszki",
+       "la": "fossa bulbi",
+       "spl": [
+        "bańka cewki moczowej"
+       ],
+       "sla": [
+        "ampulla urethrae"
+       ],
+       "en": "~Fossa of bulb of urethra"
+      },
+      {
+       "pl": "dół łódkowaty cewki moczowej",
+       "la": "fossa navicularis urethrae",
+       "en": "Navicular fossa"
+      },
+      {
+       "pl": "ujście zewnętrzne cewki moczowej",
+       "la": "ostium urethrae externum",
+       "en": "External orifice of male urethra",
+       "sen": [
+        "Male external urethral orifice",
+        "Male external urethral meatus",
+        "External orifice of female urethra"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prep-jadro",
+     "name": "Męskie narządy płciowe i mięśnie krocza",
+     "src": "bajers, s. 107–109, 112–113, 360, 365",
+     "items": [
+      {
+       "pl": "błona biaława",
+       "la": "tunica albuginea",
+       "en": "Tunica albuginea of testis"
+      },
+      {
+       "pl": "miąższ jądra",
+       "la": "parenchyma testis",
+       "en": "Parenchyma of testis"
+      },
+      {
+       "pl": "śródjądrze",
+       "la": "mediastinum testis",
+       "en": "Mediastinum of testis"
+      },
+      {
+       "pl": "przegródki jądra",
+       "la": "septula testis",
+       "en": "Septa testis"
+      },
+      {
+       "pl": "blaszka trzewna osłonki pochwowej jądra",
+       "la": "lamina visceralis",
+       "en": "Visceral layer of tunica vaginalis testis"
+      },
+      {
+       "pl": "głowa najądrza",
+       "la": "caput epididymidis",
+       "en": "Head of epididymis"
+      },
+      {
+       "pl": "trzon najądrza",
+       "la": "corpus epididymidis",
+       "spl": [
+        "ciało najądrza"
+       ],
+       "en": "Body of epididymis"
+      },
+      {
+       "pl": "zatoka najądrza",
+       "la": "sinus epididymidis",
+       "en": "Sinus of epididymis"
+      },
+      {
+       "pl": "przyczepek jądra",
+       "la": "appendix testis",
+       "en": "Appendix of testis"
+      },
+      {
+       "pl": "więzadło najądrza dolne",
+       "la": "ligamentum epididymidis inferius",
+       "en": "Inferior ligament of epididymis"
+      },
+      {
+       "pl": "moszna",
+       "la": "scrotum",
+       "en": "Scrotum"
+      },
+      {
+       "pl": "błona kurczliwa",
+       "la": "tunica dartos",
+       "en": "Dartos fascia of scrotum",
+       "sen": [
+        "Superficial fascia of scrotum"
+       ]
+      },
+      {
+       "pl": "powrózek nasienny",
+       "la": "funiculus spermaticus",
+       "en": "Spermatic cord"
+      },
+      {
+       "pl": "nasieniowód",
+       "la": "ductus deferens",
+       "en": "Ductus deferens",
+       "sen": [
+        "Vas deferens"
+       ]
+      },
+      {
+       "pl": "gruczoł krokowy",
+       "la": "prostata",
+       "spl": [
+        "stercz"
+       ],
+       "en": "Prostate",
+       "sen": [
+        "Prostate gland"
+       ]
+      },
+      {
+       "pl": "wzgórek nasienny",
+       "la": "colliculus seminalis",
+       "en": "Seminal colliculus",
+       "sen": [
+        "Verumontanum"
+       ]
+      },
+      {
+       "pl": "przewód wytryskowy",
+       "la": "ductus ejaculatorius",
+       "en": "Ejaculatory duct"
+      },
+      {
+       "pl": "łagiewka sterczowa",
+       "la": "utriculus prostaticus",
+       "spl": [
+        "pochwa męska"
+       ],
+       "sla": [
+        "vagina masculina"
+       ],
+       "en": "Prostatic utricle",
+       "sen": [
+        "Uterus masculinus",
+        "Vagina masculina"
+       ]
+      },
+      {
+       "pl": "ciała jamiste prącia",
+       "la": "corpora cavernosa penis",
+       "en": "Corpus cavernosum of penis"
+      },
+      {
+       "pl": "ciało gąbczaste prącia",
+       "la": "corpus spongiosum penis",
+       "spl": [
+        "ciało jamiste cewki moczowej"
+       ],
+       "sla": [
+        "corpus cavernosum urethrae"
+       ],
+       "en": "Corpus spongiosum of penis",
+       "sen": [
+        "Corpus cavernosum urethrae"
+       ]
+      },
+      {
+       "pl": "opuszka prącia",
+       "la": "bulbus penis",
+       "spl": [
+        "opuszka cewki moczowej"
+       ],
+       "sla": [
+        "bulbus urethrae"
+       ],
+       "en": "Bulb of penis"
+      },
+      {
+       "pl": "przegroda prącia",
+       "la": "septum penis",
+       "en": "Septum penis"
+      },
+      {
+       "pl": "beleczki ciał jamistych",
+       "la": "trabeculae corporum cavernosorum",
+       "en": "Trabeculae of corpus cavernosum of penis"
+      },
+      {
+       "pl": "żołądź prącia",
+       "la": "glans penis",
+       "en": "Glans penis"
+      },
+      {
+       "pl": "korona żołędzi",
+       "la": "corona glandis",
+       "en": "Corona of glans penis"
+      },
+      {
+       "pl": "szyjka żołędzi",
+       "la": "collum glandis",
+       "en": "Neck of glans penis"
+      },
+      {
+       "pl": "napletek",
+       "la": "preputium",
+       "en": "Prepuce of penis",
+       "sen": [
+        "Foreskin"
+       ]
+      },
+      {
+       "pl": "wędzidełko napletka",
+       "la": "frenulum preputii",
+       "en": "Frenulum of penis",
+       "sen": [
+        "Frenum of penis"
+       ]
+      },
+      {
+       "pl": "więzadło wieszadłowe prącia",
+       "la": "ligamentum suspensorium penis",
+       "en": "Suspensory ligament of penis"
+      },
+      {
+       "pl": "błona kurczliwa prącia",
+       "la": "tunica dartos penis",
+       "spl": [
+        "osłonka mięśniowa prącia"
+       ],
+       "sla": [
+        "tunica muscularis"
+       ],
+       "en": "~Dartos of penis"
+      },
+      {
+       "pl": "mięsień kulszowo-jamisty",
+       "la": "musculus ischiocavernosus",
+       "en": "Ischiocavernosus muscle"
+      },
+      {
+       "pl": "mięsień opuszkowo-gąbczasty",
+       "la": "musculus bulbospongiosus",
+       "en": "Bulbospongiosus muscle"
+      },
+      {
+       "pl": "dźwigacz odbytu",
+       "la": "musculus levator ani",
+       "en": "Levator ani",
+       "sen": [
+        "Levator ani muscle"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prep-macica",
+     "name": "Żeńskie narządy płciowe",
+     "src": "bajers, s. 102–105",
+     "items": [
+      {
+       "pl": "dno macicy",
+       "la": "fundus uteri",
+       "en": "Fundus of uterus"
+      },
+      {
+       "pl": "trzon macicy",
+       "la": "corpus uteri",
+       "en": "Body of uterus"
+      },
+      {
+       "pl": "cieśń macicy",
+       "la": "isthmus uteri",
+       "en": "Isthmus of uterus"
+      },
+      {
+       "pl": "szyjka macicy",
+       "la": "collum uteri",
+       "sla": [
+        "cervix uteri"
+       ],
+       "en": "Cervix of uterus"
+      },
+      {
+       "pl": "odcinek nadpochwowy szyjki macicy",
+       "la": "portio supravaginalis",
+       "en": "Supravaginal part of cervix"
+      },
+      {
+       "pl": "odcinek pochwowy szyjki macicy",
+       "la": "portio vaginalis",
+       "sla": [
+        "portio vaginalis cervicis uteri"
+       ],
+       "en": "Vaginal part of cervix"
+      },
+      {
+       "pl": "ujście macicy",
+       "la": "ostium uteri",
+       "en": "External os of uterus"
+      },
+      {
+       "pl": "warga przednia ujścia macicy",
+       "la": "labium anterius",
+       "en": "Anterior lip of external os of uterus"
+      },
+      {
+       "pl": "warga tylna ujścia macicy",
+       "la": "labium posterius",
+       "en": "Posterior lip of external os of uterus"
+      },
+      {
+       "pl": "jama macicy",
+       "la": "cavum uteri",
+       "en": "Uterine cavity"
+      },
+      {
+       "pl": "kanał szyjki macicy",
+       "la": "canalis cervicis uteri",
+       "en": "Cervical canal"
+      },
+      {
+       "pl": "omacicze",
+       "la": "perimetrium",
+       "en": "Perimetrium",
+       "sen": [
+        "Serosa of uterus",
+        "Serous coat of uterus"
+       ]
+      },
+      {
+       "pl": "mięsień maciczny",
+       "la": "myometrium",
+       "en": "Myometrium",
+       "sen": [
+        "Muscular coat of uterus"
+       ]
+      },
+      {
+       "pl": "błona śluzowa macicy",
+       "la": "endometrium",
+       "en": "Endometrium",
+       "sen": [
+        "Mucous membrane of uterus"
+       ]
+      },
+      {
+       "pl": "sklepienie pochwy",
+       "la": "fornix vaginae",
+       "en": "Vaginal fornix",
+       "sen": [
+        "Vault of vagina",
+        "Vaginal vault"
+       ]
+      },
+      {
+       "pl": "jajowód",
+       "la": "tuba uterina",
+       "spl": [
+        "trąbka maciczna"
+       ],
+       "en": "Uterine tube"
+      },
+      {
+       "pl": "lejek jajowodu",
+       "la": "infundibulum tubae uterinae",
+       "en": "Infundibulum of uterine tube"
+      },
+      {
+       "pl": "strzępki jajowodu",
+       "la": "fimbriae tubae",
+       "en": "Fimbriae of uterine tube"
+      },
+      {
+       "pl": "bańka jajowodu",
+       "la": "ampulla tubae uterinae",
+       "en": "Ampulla of uterine tube"
+      },
+      {
+       "pl": "cieśń jajowodu",
+       "la": "isthmus tubae uterinae",
+       "en": "Isthmus of uterine tube"
+      },
+      {
+       "pl": "jajnik",
+       "la": "ovarium",
+       "en": "Ovary"
+      },
+      {
+       "pl": "powierzchnia przyśrodkowa jajnika",
+       "la": "facies medialis ovarii",
+       "en": "Medial surface of ovary"
+      },
+      {
+       "pl": "koniec jajowodowy jajnika",
+       "la": "extremitas tubaria",
+       "en": "Tubal extremity of ovary"
+      },
+      {
+       "pl": "koniec maciczny jajnika",
+       "la": "extremitas uterina",
+       "en": "Uterine extremity of ovary"
+      },
+      {
+       "pl": "brzeg wolny jajnika",
+       "la": "margo liber",
+       "en": "Free border of ovary",
+       "sen": [
+        "Posterior border of ovary"
+       ]
+      },
+      {
+       "pl": "brzeg krezkowy jajnika",
+       "la": "margo mesovaricus",
+       "en": "Mesovarian border of ovary",
+       "sen": [
+        "Anterior border of ovary"
+       ]
+      },
+      {
+       "pl": "krezka jajnika",
+       "la": "mesovarium",
+       "en": "Mesovarium"
+      },
+      {
+       "pl": "krezka jajowodu",
+       "la": "mesosalpinx",
+       "en": "Mesosalpinx"
+      },
+      {
+       "pl": "więzadło właściwe jajnika",
+       "la": "ligamentum ovarii proprium",
+       "en": "Proper ovarian ligament",
+       "sen": [
+        "Ligament of ovary",
+        "Round ligament of the ovary"
+       ]
+      },
+      {
+       "pl": "więzadło wieszadłowe jajnika",
+       "la": "ligamentum suspensorium ovarii",
+       "en": "Suspensory ligament of ovary",
+       "sen": [
+        "Infundibulopelvic ligament"
+       ]
+      },
+      {
+       "pl": "więzadło szerokie macicy",
+       "la": "ligamentum latum uteri",
+       "en": "Broad ligament of uterus"
+      },
+      {
+       "pl": "więzadło obłe macicy",
+       "la": "ligamentum teres uteri",
+       "en": "Round ligament of uterus"
+      },
+      {
+       "pl": "więzadło podstawowe macicy",
+       "la": "ligamentum cardinale uteri",
+       "spl": [
+        "troczek macicy"
+       ],
+       "sla": [
+        "retinaculum uteri"
+       ],
+       "en": "Cardinal ligament",
+       "sen": [
+        "Transverse cervical ligament",
+        "Lateral cervical ligament"
+       ]
+      },
+      {
+       "pl": "więzadło odbytniczo-maciczne",
+       "la": "ligamentum rectouterinum",
+       "sla": [
+        "ligamentum recto-uterinum"
+       ],
+       "en": "Uterosacral ligament",
+       "sen": [
+        "Rectouterine ligament",
+        "Recto-uterine ligament"
+       ]
+      },
+      {
+       "pl": "fałd odbytniczo-maciczny",
+       "la": "plica rectouterina",
+       "sla": [
+        "plica recto-uterina"
+       ],
+       "en": "Recto-uterine fold",
+       "sen": [
+        "Rectouterine fold"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

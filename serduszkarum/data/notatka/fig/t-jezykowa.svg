@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 550" role="img" aria-label="Tętnica językowa – przebieg względem kości gnykowej i mięśnia gnykowo-językowego oraz gałęzie">
+<title>Tętnica językowa – przebieg względem kości gnykowej i mięśnia gnykowo-językowego oraz gałęzie</title>
+<path d="M24 230C22 192 60 152 110 136C160 120 230 112 256 130C270 142 270 192 266 250L140 260C90 258 40 252 24 230Z" stroke="currentColor" stroke-width="1" stroke-opacity=".35" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M146 184L246 178L258 330L140 334Z" stroke="currentColor" stroke-width="1" stroke-opacity=".45" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M128 334Q128 326 138 326L250 324L318 310Q326 310 326 316Q326 321 318 323L252 338L138 344Q128 344 128 334Z" stroke="currentColor" stroke-width="1" stroke-opacity=".55" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M350 520L350 192" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M350 318C330 318 316 304 296 302L258 302" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M258 302L140 302" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M14 426L44 426" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M350 478C335.7 492.3 328 504 310 504L300 504" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".55" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M350 222C332.5 204.5 318 196.7 318 176L318 168" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".55" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M300 296C296 310 288 316 268 319L200 320" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M236 362L236 342" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5" stroke-dasharray="2 2"/>
+<path d="M246 302L244.6 182" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M244.6 182C244 166 248 152 246 134" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M234 302L228.4 182" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M228.4 182C226 166 230 152 228 134" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M236 124L236 52" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5" stroke-dasharray="2 2"/>
+<path d="M140 302C120 302 110 316 84 318L46 318" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M140 302C132 282 140 274 128 264C112 252 124 234 108 228C92 222 98 206 80 202C64 198 64 220 46 214L36 210" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M60 70L60 194" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5" stroke-dasharray="2 2"/>
+<path d="M14 444L44 444" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-oth,#6f7f4f)"/>
+<path d="M374 334C344 332 322 322 310 308C300 296 290 291 272 291L150 291C128 291 116 282 104 268" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-oth,#6f7f4f)"/>
+<path d="M350 180L354.9 189L345.1 189Z"  style="fill:var(--fig-art,#b5443a)"/>
+<circle cx="236" cy="370" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="236" cy="42" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="33.5" cy="318" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="60" cy="60" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<text x="12" y="18" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">← przód</text>
+<text x="368" y="18" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">tył →</text>
+<text x="104" y="166" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".8">język</text>
+<text x="190" y="200" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".8"><tspan x="190">m. gnykowo-</tspan><tspan x="190" dy="14">-językowy</tspan></text>
+<text x="150" y="360" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".8">k. gnykowa</text>
+<text x="338" y="354" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">róg większy</text>
+<text x="372" y="540" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. szyjna zewnętrzna</text>
+<text x="294" y="508" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" fill-opacity=".8">t. tarczowa górna</text>
+<text x="318" y="158" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" fill-opacity=".8">t. twarzowa</text>
+<text x="340" y="280" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. językowa</text>
+<text x="144" y="282" font-size="11" font-weight="700" fill="currentColor" fill-opacity=".9">n. podjęzykowy</text>
+<text x="236" y="373.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">1</text>
+<text x="248" y="374" font-size="12.5" font-weight="500" fill="currentColor">g. nadgnykowa</text>
+<text x="338" y="390" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".8"><tspan x="338">wzdłuż górnego brzegu</tspan><tspan x="338" dy="14">k. gnykowej</tspan></text>
+<text x="236" y="45.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+<text x="248" y="46" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="248">gg. grzbietowe</tspan><tspan x="248" dy="14">języka (2–3)</tspan></text>
+<text x="372" y="84" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".8"><tspan x="372">do nasady języka,</tspan><tspan x="372" dy="14">cieśni gardzieli,</tspan><tspan x="372" dy="14">nagłośni i migdałka</tspan><tspan x="372" dy="14">podniebiennego</tspan></text>
+<text x="33.5" y="321.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">3</text>
+<text x="14" y="342" font-size="12.5" font-weight="500" fill="currentColor">t. podjęzykowa</text>
+<text x="14" y="358" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".8"><tspan x="14">dno jamy ustnej,</tspan><tspan x="14" dy="14">gruczoł podjęzykowy,</tspan><tspan x="14" dy="14">dziąsła dolnych zębów</tspan></text>
+<text x="60" y="63.9" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">4</text>
+<text x="72" y="64" font-size="12.5" font-weight="500" fill="currentColor">t. głęboka języka</text>
+<text x="72" y="84" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".8"><tspan x="72">odcinek końcowy, kręty;</tspan><tspan x="72" dy="14">do wierzchołka języka</tspan></text>
+<text x="52" y="430" font-size="11" font-weight="500" fill="currentColor" fill-opacity=".85">odcinek przyśrodkowo od m. gnykowo-językowego</text>
+<text x="52" y="448" font-size="11" font-weight="500" fill="currentColor" fill-opacity=".85">n. podjęzykowy – po zewnętrznej stronie mięśnia</text>
+</svg>

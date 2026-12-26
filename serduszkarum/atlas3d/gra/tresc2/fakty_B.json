@@ -1,0 +1,2333 @@
+[
+ {
+  "id": "J15-B001",
+  "str": "325",
+  "fakt": "Ozębna zęba to cement, więzadło ozębinowe, kość wyrostka zębodołowego i dziąsło.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B002",
+  "str": "325",
+  "fakt": "Wolny brzeg dziąsła leży naprzeciw zębiny i ma niewielką bruzdę.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B003",
+  "str": "325",
+  "fakt": "Tkanka łączna dziąsła przechodzi w okostną pokrywającą kość wyrostka.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B004",
+  "str": "325",
+  "fakt": "Więzadło ozębinowe z naczyniami wnika w kość zębodołu i pełni rolę okostnej.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B005",
+  "str": "325",
+  "fakt": "Cement to cienka warstwa tkanki podobnej do kości, wydzielana przez cementoblasty.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B006",
+  "str": "325",
+  "fakt": "Włókna kolagenowe więzadła ozębinowego ciągną się nieprzerwanie z kości do cementu.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B007",
+  "str": "325",
+  "fakt": "Grubość więzadła ozębinowego 150-350 um, maleje z wiekiem.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B008",
+  "str": "325",
+  "fakt": "Kość wyrostka nie jest typową dojrzałą kością blaszkowatą; osteoblasty i osteocyty stale ją przebudowują.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B009",
+  "str": "325",
+  "fakt": "Nabłonek dziąsła od strony jamy ustnej rogowacieje, od strony szczeliny nie.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B010",
+  "str": "325",
+  "fakt": "Między szkliwem a nabłonkiem dziąsła jest szczelina dziąsłowa do 3 mm wokół szyjki zęba.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B011",
+  "str": "325",
+  "fakt": "Nabłonek łączący szczeliny dziąsłowej trzyma się szkliwa przez oszkliwie i hemidesmosomy.",
+  "gdzie": "tekst/ryc. 15-11: ozębna",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B012",
+  "str": "325",
+  "fakt": "Przełyk to mięśniowa cewa.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B013",
+  "str": "325",
+  "fakt": "U dorosłego przełyk ma ok. 25 cm długości.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B014",
+  "str": "325",
+  "fakt": "Przełyk transportuje połknięty pokarm z gardła do żołądka.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B015",
+  "str": "325",
+  "fakt": "W przełyku wyraźnie widać wszystkie cztery główne warstwy przewodu pokarmowego.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B016",
+  "str": "325",
+  "fakt": "Błonę śluzową przełyku pokrywa nabłonek wielowarstwowy płaski nierogowaciejący.",
+  "gdzie": "tekst: Przełyk + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B017",
+  "str": "325",
+  "fakt": "Błona podśluzowa przełyku zawiera małe gruczoły śluzowe: gruczoły przełykowe.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B018",
+  "str": "325",
+  "fakt": "Śluz gruczołów przełykowych zwilża i chroni błonę śluzową.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B019",
+  "str": "325",
+  "fakt": "Blisko połączenia z żołądkiem błona śluzowa przełyku ma duże skupiska gruczołów: przełykowe wpustowe.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B020",
+  "str": "325",
+  "fakt": "Gruczoły przełykowe wpustowe także wydzielają śluz.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B021",
+  "str": "325",
+  "fakt": "Śluz wytwarzany w przełyku daje tylko słabą ochronę przed kwasem z żołądka.",
+  "gdzie": "ramka kliniczna s. 325",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-przelyk-refluks"
+ },
+ {
+  "id": "J15-B022",
+  "str": "325",
+  "fakt": "Zarzucanie kwaśnej treści może powodować zgagę lub refluksowe zapalenie przełyku.",
+  "gdzie": "ramka kliniczna s. 325",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-przelyk-refluks"
+ },
+ {
+  "id": "J15-B023",
+  "str": "325",
+  "fakt": "Niewydolność dolnego zwieracza przełyku może powodować przewlekłą zgagę.",
+  "gdzie": "ramka kliniczna s. 325",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-przelyk-refluks"
+ },
+ {
+  "id": "J15-B024",
+  "str": "325",
+  "fakt": "Przewlekła zgaga prowadzi do nadżerek (ubytków) błony śluzowej przełyku.",
+  "gdzie": "ramka kliniczna s. 325",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-przelyk-refluks"
+ },
+ {
+  "id": "J15-B025",
+  "str": "325",
+  "fakt": "Stan ten nazywa się chorobą refluksową przełyku (GERD).",
+  "gdzie": "ramka kliniczna s. 325",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-przelyk-refluks"
+ },
+ {
+  "id": "J15-B026",
+  "str": "325",
+  "fakt": "Nieleczony GERD może powodować metaplazję nabłonka wielowarstwowego płaskiego przełyku.",
+  "gdzie": "ramka kliniczna s. 325",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-refluks"
+ },
+ {
+  "id": "J15-B027",
+  "str": "325",
+  "fakt": "Taka metaplazja to przełyk Barretta.",
+  "gdzie": "ramka kliniczna s. 325",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-refluks"
+ },
+ {
+  "id": "J15-B028",
+  "str": "325",
+  "fakt": "Połykanie zaczyna się pracą mięśni zależnych od woli.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B029",
+  "str": "325",
+  "fakt": "Połykanie kończy niezależna od woli perystaltyka kontrolowana przez układ autonomiczny.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-przelyk-polykanie"
+ },
+ {
+  "id": "J15-B030",
+  "str": "326",
+  "fakt": "Błonę mięśniową górnej ok. 1/3 przełyku tworzą wyłącznie mięśnie szkieletowe.",
+  "gdzie": "tekst: Przełyk + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-polykanie"
+ },
+ {
+  "id": "J15-B031",
+  "str": "326",
+  "fakt": "Górna część przełyku jest pod tym względem podobna do języka (mięśnie szkieletowe).",
+  "gdzie": "tekst: Przełyk",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-przelyk-polykanie"
+ },
+ {
+  "id": "J15-B032",
+  "str": "326",
+  "fakt": "Środkowa część przełyku ma i włókna szkieletowe, i gładkie.",
+  "gdzie": "tekst: Przełyk + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-polykanie"
+ },
+ {
+  "id": "J15-B033",
+  "str": "326",
+  "fakt": "W dolnej 1/3 błonę mięśniową budują wyłącznie mięśnie gładkie.",
+  "gdzie": "tekst: Przełyk + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-polykanie"
+ },
+ {
+  "id": "J15-B034",
+  "str": "326",
+  "fakt": "Tylko dystalna część przełyku leżąca w jamie otrzewnej ma błonę surowiczą.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B035",
+  "str": "326",
+  "fakt": "Odcinek z błoną surowiczą ma 1-2 cm.",
+  "gdzie": "tekst: Przełyk",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B036",
+  "str": "326",
+  "fakt": "Reszta przełyku ma przydankę: luźną tkankę łączną wtapiającą się w otaczające tkanki śródpiersia.",
+  "gdzie": "tekst: Przełyk + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B037",
+  "str": "326",
+  "fakt": "Na przekroju poprzecznym błona śluzowa przełyku jest pofałdowana podłużnie.",
+  "gdzie": "podpis ryc. 15-12",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B038",
+  "str": "326",
+  "fakt": "Światło przełyku jest w znacznym stopniu zamknięte.",
+  "gdzie": "podpis ryc. 15-12",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B039",
+  "str": "326",
+  "fakt": "Blaszka właściwa przełyku zawiera rozproszone limfocyty.",
+  "gdzie": "podpis ryc. 15-12",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B040",
+  "str": "326",
+  "fakt": "Blaszka mięśniowa błony śluzowej przełyku ma pasma mięśni gładkich.",
+  "gdzie": "podpis ryc. 15-12",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B041",
+  "str": "326",
+  "fakt": "Żołądek to bardzo poszerzona część przewodu pokarmowego.",
+  "gdzie": "tekst: Żołądek (wstęp)",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B042",
+  "str": "326",
+  "fakt": "W żołądku trwa trawienie węglowodanów zaczęte przez amylazę ślinową.",
+  "gdzie": "tekst: Żołądek (wstęp)",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B043",
+  "str": "326",
+  "fakt": "Kwaśny sok i praca mięśni robią z pokarmu lepką treść pokarmową.",
+  "gdzie": "tekst: Żołądek (wstęp)",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B044",
+  "str": "326",
+  "fakt": "W żołądku rozpoczyna się trawienie trójglicerydów przez lipazy.",
+  "gdzie": "tekst: Żołądek (wstęp)",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B045",
+  "str": "326",
+  "fakt": "W żołądku enzym pepsyna zapoczątkowuje trawienie białek.",
+  "gdzie": "tekst: Żołądek (wstęp)",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B046",
+  "str": "326",
+  "fakt": "Komórki okładzinowe mogą zostać uszkodzone, m.in. w procesie autoimmunizacyjnym.",
+  "gdzie": "ramka kliniczna s. 326",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-czynnik-wewnetrzny"
+ },
+ {
+  "id": "J15-B047",
+  "str": "326",
+  "fakt": "Wtedy czynnika wewnętrznego jest za mało.",
+  "gdzie": "ramka kliniczna s. 326",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-czynnik-wewnetrzny"
+ },
+ {
+  "id": "J15-B048",
+  "str": "326",
+  "fakt": "Przy braku czynnika wewnętrznego witamina B12 nie wchłania się w potrzebnej ilości.",
+  "gdzie": "ramka kliniczna s. 326",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-czynnik-wewnetrzny"
+ },
+ {
+  "id": "J15-B049",
+  "str": "326",
+  "fakt": "Witamina B12 to kofaktor potrzebny do syntezy DNA.",
+  "gdzie": "ramka kliniczna s. 326",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-czynnik-wewnetrzny"
+ },
+ {
+  "id": "J15-B050",
+  "str": "326",
+  "fakt": "Niski poziom B12 obniża proliferację (namnażanie) erytroblastów.",
+  "gdzie": "ramka kliniczna s. 326",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-czynnik-wewnetrzny"
+ },
+ {
+  "id": "J15-B051",
+  "str": "326",
+  "fakt": "Skutkiem niedoboru B12 jest niedokrwistość megaloblastyczna.",
+  "gdzie": "ramka kliniczna s. 326",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-czynnik-wewnetrzny"
+ },
+ {
+  "id": "J15-B052",
+  "str": "326",
+  "fakt": "Żołądek ma cztery główne części: wpust, dno, trzon i część odźwiernikową.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B053",
+  "str": "326",
+  "fakt": "Wpust to wąska strefa przejściowa między przełykiem a żołądkiem.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-wpust-granica"
+ },
+ {
+  "id": "J15-B054",
+  "str": "326",
+  "fakt": "Wpust ma 1,5-3 cm szerokości.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-wpust-granica"
+ },
+ {
+  "id": "J15-B055",
+  "str": "326",
+  "fakt": "Odźwiernik to obszar w kształcie lejka uchodzący do jelita cienkiego.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-gruczoly-odzwiernikowe"
+ },
+ {
+  "id": "J15-B056",
+  "str": "326",
+  "fakt": "Wpust i odźwiernik są przede wszystkim związane z produkcją śluzu.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-wpustowe"
+ },
+ {
+  "id": "J15-B057",
+  "str": "326",
+  "fakt": "Wpust i odźwiernik mają podobną budowę histologiczną.",
+  "gdzie": "tekst: Żołądek, części + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-wpustowe"
+ },
+ {
+  "id": "J15-B058",
+  "str": "326",
+  "fakt": "Dno i trzon są znacznie większe i mikroskopowo identyczne.",
+  "gdzie": "tekst: Żołądek, części + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-dna"
+ },
+ {
+  "id": "J15-B059",
+  "str": "326",
+  "fakt": "To dno i trzon uwalniają kwaśny sok żołądkowy przez gruczoły żołądkowe.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-gruczoly-dna"
+ },
+ {
+  "id": "J15-B060",
+  "str": "326",
+  "fakt": "W pustym żołądku błona śluzowa i podśluzowa układają się w duże podłużne fałdy (rugae).",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-zoladek-podsluzowka"
+ },
+ {
+  "id": "J15-B061",
+  "str": "326",
+  "fakt": "Fałdy spłaszczają się, gdy żołądek wypełnia się pokarmem.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B062",
+  "str": "326",
+  "fakt": "Ściana żołądka we wszystkich częściach ma cztery główne warstwy.",
+  "gdzie": "tekst: Żołądek, części",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B063",
+  "str": "327",
+  "fakt": "Gruczoły śluzowe podśluzówki opróżniają się przewodami wyprowadzającymi do światła przełyku.",
+  "gdzie": "podpis ryc. 15-13a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B064",
+  "str": "327",
+  "fakt": "W środkowej części przełyku w warstwie zewnętrznej widać obok siebie włókna prążkowane i gładkie.",
+  "gdzie": "podpis ryc. 15-13b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-przelyk-polykanie"
+ },
+ {
+  "id": "J15-B065",
+  "str": "327",
+  "fakt": "Stopniowe przejście od mięśni zależnych od woli do autonomicznych jest ważne w mechanizmie połykania.",
+  "gdzie": "podpis ryc. 15-13b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-przelyk-polykanie"
+ },
+ {
+  "id": "J15-B066",
+  "str": "327",
+  "fakt": "Wrzody żołądka i dwunastnicy to bolesne ubytki błony śluzowej, mogące sięgać głębszych warstw.",
+  "gdzie": "ramka kliniczna s. 327 (wrzody)",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-zoladek-wrzody"
+ },
+ {
+  "id": "J15-B067",
+  "str": "327",
+  "fakt": "Takie owrzodzenia mogą powstać od dolnej części przełyku aż do jelita krętego.",
+  "gdzie": "ramka kliniczna s. 327 (wrzody)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-wrzody"
+ },
+ {
+  "id": "J15-B068",
+  "str": "327",
+  "fakt": "Jedną z przyczyn wrzodów jest zakażenie bakterią Helicobacter pylori.",
+  "gdzie": "ramka kliniczna s. 327 (wrzody)",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B069",
+  "str": "327",
+  "fakt": "Przyczyną wrzodów mogą być niesterydowe leki przeciwzapalne.",
+  "gdzie": "ramka kliniczna s. 327 (wrzody)",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zoladek-wrzody"
+ },
+ {
+  "id": "J15-B070",
+  "str": "327",
+  "fakt": "Przyczyną może być nadprodukcja HCl albo pepsyny.",
+  "gdzie": "ramka kliniczna s. 327 (wrzody)",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zoladek-wrzody"
+ },
+ {
+  "id": "J15-B071",
+  "str": "327",
+  "fakt": "Przyczyną może być zmniejszone wytwarzanie lub wydzielanie śluzu i jonów wodorowęglanowych.",
+  "gdzie": "ramka kliniczna s. 327 (wrzody)",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zoladek-wrzody"
+ },
+ {
+  "id": "J15-B072",
+  "str": "327",
+  "fakt": "W połączeniu przełykowo-żołądkowym błona śluzowa wyraźnie się zmienia.",
+  "gdzie": "tekst: Błona śluzowa żołądka",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-wpust-granica"
+ },
+ {
+  "id": "J15-B073",
+  "str": "327",
+  "fakt": "Powierzchnię błony śluzowej żołądka pokrywa nabłonek jednowarstwowy walcowaty.",
+  "gdzie": "tekst: Błona śluzowa żołądka + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B074",
+  "str": "327",
+  "fakt": "Nabłonek wpukla się głęboko w blaszkę właściwą, tworząc miliony dołków żołądkowych.",
+  "gdzie": "tekst: Błona śluzowa żołądka",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-dolki-zoladkowe"
+ },
+ {
+  "id": "J15-B075",
+  "str": "327",
+  "fakt": "Każdy dołek otwiera się do światła żołądka.",
+  "gdzie": "tekst: Błona śluzowa żołądka",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-dolki-zoladkowe"
+ },
+ {
+  "id": "J15-B076",
+  "str": "327",
+  "fakt": "Powierzchniowe komórki śluzowe wyściełają zarówno światło, jak i dołki.",
+  "gdzie": "tekst: Błona śluzowa żołądka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-nablonek"
+ },
+ {
+  "id": "J15-B077",
+  "str": "327",
+  "fakt": "Wydzielają grubą, przylegającą do nabłonka i bardzo lepką warstwę śluzu.",
+  "gdzie": "tekst: Błona śluzowa żołądka + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zoladek-nablonek"
+ },
+ {
+  "id": "J15-B078",
+  "str": "327",
+  "fakt": "Śluz powierzchniowy jest bogaty w jony wodorowęglanowe.",
+  "gdzie": "tekst: Błona śluzowa żołądka + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zoladek-nablonek"
+ },
+ {
+  "id": "J15-B079",
+  "str": "327",
+  "fakt": "Śluz chroni przed tarciem pokarmu.",
+  "gdzie": "tekst: Błona śluzowa żołądka",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B080",
+  "str": "327",
+  "fakt": "Śluz chroni przed żrącym działaniem kwasu żołądkowego.",
+  "gdzie": "tekst: Błona śluzowa żołądka",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B081",
+  "str": "327",
+  "fakt": "Dołki prowadzą do długich, rozgałęzionych gruczołów cewkowych przez całą grubość blaszki właściwej.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-dolki-zoladkowe"
+ },
+ {
+  "id": "J15-B082",
+  "str": "327",
+  "fakt": "Komórki macierzyste nabłonka gruczołów, dołków i światła leżą w wąskim odcinku: cieśni.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B083",
+  "str": "327",
+  "fakt": "Cieśń leży między dołkiem żołądkowym a gruczołem żołądkowym.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B084",
+  "str": "327",
+  "fakt": "Komórki macierzyste żołądka są pluripotencjalne.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa + podsumowanie s. 348",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B085",
+  "str": "327",
+  "fakt": "Komórki macierzyste dzielą się asymetrycznie.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B086",
+  "str": "327",
+  "fakt": "Dają komórki progenitorowe wszystkich innych rodzajów komórek nabłonka.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B087",
+  "str": "327",
+  "fakt": "Część progenitorów wędruje w górę i zastępuje powierzchniowe komórki śluzowe.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B088",
+  "str": "327",
+  "fakt": "Powierzchniowe komórki śluzowe żyją 4-7 dni.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B089",
+  "str": "327",
+  "fakt": "Inne progenitory migrują głębiej i różnicują się w komórki wydzielnicze gruczołów.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B090",
+  "str": "327",
+  "fakt": "Komórki wydzielnicze gruczołów żyją znacznie dłużej niż powierzchniowe śluzowe.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-ciesn"
+ },
+ {
+  "id": "J15-B091",
+  "str": "327",
+  "fakt": "Blaszka właściwa żołądka jest unaczyniona; otacza i podpiera dołki i gruczoły.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B092",
+  "str": "327",
+  "fakt": "Blaszka właściwa żołądka ma włókna mięśni gładkich, komórki limfatyczne, naczynia włosowate i limfatyczne.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B093",
+  "str": "327",
+  "fakt": "Blaszka mięśniowa (mięśnie gładkie) oddziela błonę śluzową od podśluzowej.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B094",
+  "str": "327",
+  "fakt": "W dnie i trzonie gruczoły żołądkowe wypełniają większość błony śluzowej.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-gruczoly-dna"
+ },
+ {
+  "id": "J15-B095",
+  "str": "327",
+  "fakt": "Gruczoły powstają z rozgałęzień na wysokości cieśni lub szyjki każdego dołka.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-dolki-zoladkowe"
+ },
+ {
+  "id": "J15-B096",
+  "str": "327",
+  "fakt": "Komórki wydzielnicze gruczołów są rozmieszczone nierównomiernie.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-gruczoly-dna"
+ },
+ {
+  "id": "J15-B097",
+  "str": "327",
+  "fakt": "Komórki gruczołów żołądkowych należą do czterech głównych typów.",
+  "gdzie": "tekst: dołki, komórki macierzyste, blaszka właściwa + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-dna"
+ },
+ {
+  "id": "J15-B098",
+  "str": "328",
+  "fakt": "Błona mięśniowa żołądka ma trzy warstwy (rycina).",
+  "gdzie": "podpis ryc. 15-14a",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B099",
+  "str": "328",
+  "fakt": "Żołądek rozdrabnia pokarm mechanicznie i trawi chemicznie.",
+  "gdzie": "podpis ryc. 15-14",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B100",
+  "str": "328",
+  "fakt": "Fałdy żołądkowe mają wszystkie części żołądka.",
+  "gdzie": "podpis ryc. 15-14a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B101",
+  "str": "328",
+  "fakt": "W połączeniu przełykowo-żołądkowym nabłonek wielowarstwowy płaski przechodzi ostro w jednowarstwowy walcowaty.",
+  "gdzie": "podpis ryc. 15-14b + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-wpust-granica"
+ },
+ {
+  "id": "J15-B102",
+  "str": "328",
+  "fakt": "Podpis ryc. 15-14b umieszcza gruczoły przełykowe wpustowe (ECG) pod blaszką właściwą i blaszką mięśniową, czyli głębiej niż tekst s. 325.",
+  "gdzie": "podpis ryc. 15-14b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-wpust-granica"
+ },
+ {
+  "id": "J15-B103",
+  "str": "328",
+  "fakt": "Nabłonek dołków i gruczołów to nabłonek jednowarstwowy walcowaty z pięcioma czynnościowo różnymi typami komórek.",
+  "gdzie": "podpis ryc. 15-14c",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B104",
+  "str": "329",
+  "fakt": "Ściana dna: błona śluzowa, podśluzowa, mięśniowa i surowicza, różnej grubości.",
+  "gdzie": "podpis ryc. 15-15",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B105",
+  "str": "329",
+  "fakt": "Blaszka mięśniowa leży bezpośrednio pod podstawnymi końcami gruczołów.",
+  "gdzie": "podpis ryc. 15-15",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B106",
+  "str": "329",
+  "fakt": "Podśluzówka to w dużej mierze tkanka łączna luźna z naczyniami krwionośnymi i limfatycznymi.",
+  "gdzie": "podpis ryc. 15-15",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zoladek-podsluzowka"
+ },
+ {
+  "id": "J15-B107",
+  "str": "329",
+  "fakt": "Fałd żołądka obejmuje błonę śluzową i podśluzową.",
+  "gdzie": "podpis ryc. 15-15",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zoladek-podsluzowka"
+ },
+ {
+  "id": "J15-B108",
+  "str": "329",
+  "fakt": "Na obrazie SEM dołki otaczają wielokątne wierzchołki powierzchniowych komórek śluzowych.",
+  "gdzie": "podpis ryc. 15-16a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B109",
+  "str": "329",
+  "fakt": "Dołek rozgałęzia się na kilka spiralnie skręconych gruczołów, które wypełniają większość śluzówki.",
+  "gdzie": "podpis ryc. 15-16b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B110",
+  "str": "329",
+  "fakt": "Komórki śluzowe szyjki występują głównie w skupiskach.",
+  "gdzie": "tekst: komórki śluzowe szyjki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B111",
+  "str": "329",
+  "fakt": "Mogą też leżeć pojedynczo między innymi komórkami w szyjkach gruczołów.",
+  "gdzie": "tekst: komórki śluzowe szyjki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B112",
+  "str": "329",
+  "fakt": "Jest wśród nich wiele progenitorów i niedojrzałych powierzchniowych komórek śluzowych.",
+  "gdzie": "tekst: komórki śluzowe szyjki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B113",
+  "str": "329",
+  "fakt": "Komórki śluzowe szyjki są walcowate, nieco niższe od powierzchniowych.",
+  "gdzie": "tekst: komórki śluzowe szyjki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B114",
+  "str": "329",
+  "fakt": "Często są przesłonięte przez sąsiednie komórki.",
+  "gdzie": "tekst: komórki śluzowe szyjki",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B115",
+  "str": "330",
+  "fakt": "Mają okrągłe jądra i ziarnistości wydzielnicze w częściach szczytowych.",
+  "gdzie": "tekst: komórki śluzowe szyjki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B116",
+  "str": "330",
+  "fakt": "Ich śluz jest mniej zasadowy niż śluz powierzchniowych komórek.",
+  "gdzie": "tekst: komórki śluzowe szyjki + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B117",
+  "str": "330",
+  "fakt": "Gruczoły żołądkowe dna i trzonu są długie, spiralnie skręcone, sięgają od dołka do blaszki mięśniowej.",
+  "gdzie": "podpis ryc. 15-17a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-gruczoly-dna"
+ },
+ {
+  "id": "J15-B118",
+  "str": "330",
+  "fakt": "W szyjce małe komórki śluzowe leżą między komórkami okładzinowymi i macierzystymi.",
+  "gdzie": "podpis ryc. 15-17b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B119",
+  "str": "330",
+  "fakt": "Komórki okładzinowe są liczne, duże i dobrze widoczne, często wpuklone przez kanaliki.",
+  "gdzie": "podpis ryc. 15-17b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-okladzinowa"
+ },
+ {
+  "id": "J15-B120",
+  "str": "330",
+  "fakt": "Komórki główne zaczynają się pojawiać w okolicy szyjki gruczołu.",
+  "gdzie": "podpis ryc. 15-17b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B121",
+  "str": "330",
+  "fakt": "U podstaw gruczołów komórek okładzinowych jest mniej, a głównych dużo więcej.",
+  "gdzie": "podpis ryc. 15-17c",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B122",
+  "str": "330",
+  "fakt": "Komórki główne leżą w skupieniach, mają jądra przy podstawie i zasadochłonną cytoplazmę.",
+  "gdzie": "podpis ryc. 15-17c",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B123",
+  "str": "330",
+  "fakt": "Ziarnistości zymogenu w rutynowych preparatach często znikają lub barwią się słabo.",
+  "gdzie": "podpis ryc. 15-17c",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B124",
+  "str": "330",
+  "fakt": "Schemat: komórka powierzchniowa daje zasadowy, a śluzowa szyjki kwaśny płyn ze śluzem.",
+  "gdzie": "podpis ryc. 15-17d",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B125",
+  "str": "330",
+  "fakt": "Schemat: komórka G wydziela gastrynę do krwi.",
+  "gdzie": "podpis ryc. 15-17d",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-dokrewne-g"
+ },
+ {
+  "id": "J15-B126",
+  "str": "330",
+  "fakt": "Komórki okładzinowe wytwarzają kwas solny (HCl).",
+  "gdzie": "tekst: komórki okładzinowe + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B127",
+  "str": "330",
+  "fakt": "Leżą między komórkami śluzowymi szyjki i w głębszych częściach gruczołu.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-okladzinowa"
+ },
+ {
+  "id": "J15-B128",
+  "str": "330",
+  "fakt": "Są duże, zwykle owalne albo w kształcie piramidy.",
+  "gdzie": "tekst: komórki okładzinowe + podsumowanie s. 348",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-okladzinowa"
+ },
+ {
+  "id": "J15-B129",
+  "str": "330",
+  "fakt": "Mają jedno centralne okrągłe jądro, niekiedy dwa.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-okladzinowa"
+ },
+ {
+  "id": "J15-B130",
+  "str": "330",
+  "fakt": "Cytoplazma jest intensywnie kwasochłonna z powodu dużej liczby mitochondriów.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-okladzinowa"
+ },
+ {
+  "id": "J15-B131",
+  "str": "330",
+  "fakt": "Aktywna komórka ma głębokie wgłobienie błony szczytowej: kanalik wewnątrzkomórkowy.",
+  "gdzie": "tekst: komórki okładzinowe + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-kanalik"
+ },
+ {
+  "id": "J15-B132",
+  "str": "330",
+  "fakt": "Kanalik ma dużą powierzchnię dzięki tysiącom mikrokosmków.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-kanalik"
+ },
+ {
+  "id": "J15-B133",
+  "str": "330",
+  "fakt": "Anhydraza węglanowa przekształca wodę i CO2 w jony HCO3- i H+.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-kwas-etapy"
+ },
+ {
+  "id": "J15-B134",
+  "str": "330",
+  "fakt": "HCO3- jest transportowany z podstawnej części komórki.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-wymiennik"
+ },
+ {
+  "id": "J15-B135",
+  "str": "330",
+  "fakt": "H+ jest wypompowywany ze szczytowej części komórki razem z Cl-.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-kwas-etapy"
+ },
+ {
+  "id": "J15-B136",
+  "str": "331",
+  "fakt": "Aktywna komórka okładzinowa ma bardzo dużo mikrokosmków w kanaliku łączącym się ze światłem.",
+  "gdzie": "podpis ryc. 15-18a",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-kanalik"
+ },
+ {
+  "id": "J15-B137",
+  "str": "331",
+  "fakt": "W komórce spoczynkowej pod błoną szczytową są wydłużone pęcherzyki i mało mikrokosmków.",
+  "gdzie": "podpis ryc. 15-18b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-spoczynek-okladzinowej"
+ },
+ {
+  "id": "J15-B138",
+  "str": "331",
+  "fakt": "W spoczynku krótkie kanaliki leżą wśród mitochondriów i pęcherzyków aparatu Golgiego.",
+  "gdzie": "podpis ryc. 15-18b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-spoczynek-okladzinowej"
+ },
+ {
+  "id": "J15-B139",
+  "str": "331",
+  "fakt": "Po stymulacji pęcherzyki wtapiają się w błonę, tworząc duże kanaliki i mikrokosmki.",
+  "gdzie": "podpis ryc. 15-18b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-spoczynek-okladzinowej"
+ },
+ {
+  "id": "J15-B140",
+  "str": "331",
+  "fakt": "Większa powierzchnia błony sprzyja dyfuzji i pompowaniu jonów.",
+  "gdzie": "podpis ryc. 15-18b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-kanalik"
+ },
+ {
+  "id": "J15-B141",
+  "str": "331",
+  "fakt": "Długa aktywność może zwiększać wytwarzanie mitochondriów.",
+  "gdzie": "podpis ryc. 15-18b",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-spoczynek-okladzinowej"
+ },
+ {
+  "id": "J15-B142",
+  "str": "332",
+  "fakt": "W świetle gruczołu H+ i Cl- tworzą HCl.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-kwas-etapy"
+ },
+ {
+  "id": "J15-B143",
+  "str": "332",
+  "fakt": "Komórki okładzinowe oddają wodorowęglany do blaszki właściwej; śluzówka ma dzięki temu pH bliższe obojętnemu.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-wymiennik"
+ },
+ {
+  "id": "J15-B144",
+  "str": "332",
+  "fakt": "Liczne mitochondria dają przede wszystkim energię pompom jonowym.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-spoczynek-okladzinowej"
+ },
+ {
+  "id": "J15-B145",
+  "str": "332",
+  "fakt": "Komórki okładzinowe wydzielają też czynnik wewnętrzny.",
+  "gdzie": "tekst: komórki okładzinowe + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B146",
+  "str": "332",
+  "fakt": "Czynnik wewnętrzny jest glikoproteiną.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-czynnik-wewnetrzny"
+ },
+ {
+  "id": "J15-B147",
+  "str": "332",
+  "fakt": "Czynnik wewnętrzny jest niezbędny do wchłaniania witaminy B12 w jelicie cienkim.",
+  "gdzie": "tekst: komórki okładzinowe + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B148",
+  "str": "332",
+  "fakt": "Komórki okładzinowe pobudza unerwienie przywspółczulne.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-pobudzenie"
+ },
+ {
+  "id": "J15-B149",
+  "str": "332",
+  "fakt": "Pobudza je też parakrynnie histamina.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-pobudzenie"
+ },
+ {
+  "id": "J15-B150",
+  "str": "332",
+  "fakt": "Pobudza je parakrynnie polipeptyd gastryna z komórek enteroendokrynowych.",
+  "gdzie": "tekst: komórki okładzinowe",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-pobudzenie"
+ },
+ {
+  "id": "J15-B151",
+  "str": "332",
+  "fakt": "Woda w komórce okładzinowej rozpada się na H+ i OH-.",
+  "gdzie": "ryc. 15-19 (schemat i podpis)",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-kwas-etapy"
+ },
+ {
+  "id": "J15-B152",
+  "str": "332",
+  "fakt": "Pompa H+/K+ aktywnie wyrzuca H+ do kanalików w zamian za K+.",
+  "gdzie": "ryc. 15-19 (schemat i podpis)",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-kwas-etapy"
+ },
+ {
+  "id": "J15-B153",
+  "str": "332",
+  "fakt": "OH- łączy się z CO2, tworząc HCO3-.",
+  "gdzie": "ryc. 15-19 (schemat i podpis)",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-kwas-etapy"
+ },
+ {
+  "id": "J15-B154",
+  "str": "332",
+  "fakt": "HCO3- wychodzi z komórki w wymianie na Cl- przez antyport w błonie podstawnej.",
+  "gdzie": "ryc. 15-19 (schemat i podpis)",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-wymiennik"
+ },
+ {
+  "id": "J15-B155",
+  "str": "332",
+  "fakt": "Cl- dyfunduje z komórki do światła kanalików i łączy się z protonami.",
+  "gdzie": "ryc. 15-19 (schemat i podpis)",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-kwas-etapy"
+ },
+ {
+  "id": "J15-B156",
+  "str": "332",
+  "fakt": "HCO3- z podstawy komórki trafia do płynu śródmiąższowego i mikrokrążenia.",
+  "gdzie": "ryc. 15-19 (schemat i podpis)",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-wymiennik"
+ },
+ {
+  "id": "J15-B157",
+  "str": "332",
+  "fakt": "Część HCO3- wychwytują powierzchniowe komórki śluzowe i podnoszą pH śluzu.",
+  "gdzie": "ryc. 15-19 (schemat i podpis)",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-zoladek-nablonek"
+ },
+ {
+  "id": "J15-B158",
+  "str": "332",
+  "fakt": "Komórki główne (zymogenne) przeważają w dolnej części (połowie) gruczołów żołądkowych.",
+  "gdzie": "tekst: komórki główne + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B159",
+  "str": "332",
+  "fakt": "Komórki główne mają wszystkie cechy komórek aktywnie wydzielających białka.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B160",
+  "str": "332",
+  "fakt": "Są bogate w siateczkę śródplazmatyczną szorstką (RER).",
+  "gdzie": "tekst: komórki główne",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B161",
+  "str": "332",
+  "fakt": "Ich ziarnistości wydzielnicze zbierają się w części szczytowej.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B162",
+  "str": "333",
+  "fakt": "Ziarnistości zawierają nieaktywne pepsynogeny.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B163",
+  "str": "333",
+  "fakt": "Pepsynogeny w kwaśnym środowisku żołądka zmieniają się w aktywne pepsyny.",
+  "gdzie": "tekst: komórki główne + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B164",
+  "str": "333",
+  "fakt": "Pepsyny to endoproteazy o szerokiej specyficzności.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B165",
+  "str": "333",
+  "fakt": "Pepsyny mają największą aktywność przy pH 1,8-3,5.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B166",
+  "str": "333",
+  "fakt": "Pepsyny rozpoczynają w żołądku hydrolizę białek.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B167",
+  "str": "333",
+  "fakt": "Komórki główne wytwarzają też lipazę żołądkową.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B168",
+  "str": "333",
+  "fakt": "Lipaza żołądkowa trawi wiele lipidów.",
+  "gdzie": "tekst: komórki główne",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-glowna"
+ },
+ {
+  "id": "J15-B169",
+  "str": "333",
+  "fakt": "Komórki enteroendokrynowe to rozproszone komórki nabłonka o funkcji endokrynnej lub parakrynnej.",
+  "gdzie": "tekst: komórki enteroendokrynowe + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B170",
+  "str": "333",
+  "fakt": "W dnie żołądka małe komórki enteroendokrynowe wydzielają serotoninę (5-hydroksytryptaminę).",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ec"
+ },
+ {
+  "id": "J15-B171",
+  "str": "333",
+  "fakt": "Komórki te leżą w podstawnej części gruczołów żołądkowych.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ec"
+ },
+ {
+  "id": "J15-B172",
+  "str": "333",
+  "fakt": "W odźwierniku inne komórki enteroendokrynowe kontaktują się ze światłem gruczołu.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-g"
+ },
+ {
+  "id": "J15-B173",
+  "str": "333",
+  "fakt": "Należą do nich komórki G produkujące gastrynę.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-dokrewne-g"
+ },
+ {
+  "id": "J15-B174",
+  "str": "333",
+  "fakt": "Komórki enteroendokrynowe są też w śluzówce jelit i mają duże znaczenie; wydzielają zwykle peptydy.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B175",
+  "str": "333",
+  "fakt": "Rzadko je widać w standardowej mikroskopii świetlnej.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B176",
+  "str": "333",
+  "fakt": "Można je uwidocznić w TEM po potraktowaniu solami chromu lub srebra.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B177",
+  "str": "333",
+  "fakt": "Stąd nazwy: chromatofilne (EC) albo argentofilne (srebrochłonne).",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B178",
+  "str": "333",
+  "fakt": "Wykrywa się je immunohistochemicznie; nazwy pochodzą od pierwszej litery głównego hormonu.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B179",
+  "str": "333",
+  "fakt": "Większość przetwarza aminy, dlatego nazywa się je komórkami APUD.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B180",
+  "str": "333",
+  "fakt": "APUD oznacza pobieranie prekursora aminy i jego dekarboksylację.",
+  "gdzie": "tekst: komórki enteroendokrynowe",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B181",
+  "str": "333",
+  "fakt": "Są częścią rozproszonego układu neuroendokrynnego (DNES).",
+  "gdzie": "tekst: komórki enteroendokrynowe + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B182",
+  "str": "333",
+  "fakt": "Rakowiaki to guzy z enteroendokrynowych komórek EC.",
+  "gdzie": "ramka kliniczna s. 333 (rakowiaki)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-rakowiak"
+ },
+ {
+  "id": "J15-B183",
+  "str": "333",
+  "fakt": "Objawy rakowiaka wynikają z nadmiaru serotoniny.",
+  "gdzie": "ramka kliniczna s. 333 (rakowiaki)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-rakowiak"
+ },
+ {
+  "id": "J15-B184",
+  "str": "333",
+  "fakt": "Serotonina zwiększa motorykę jelit.",
+  "gdzie": "ramka kliniczna s. 333 (rakowiaki)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-rakowiak"
+ },
+ {
+  "id": "J15-B185",
+  "str": "333",
+  "fakt": "Przewlekle wysoka serotonina może kurczyć naczynia błony śluzowej i uszkadzać tkanki.",
+  "gdzie": "ramka kliniczna s. 333 (rakowiaki)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-rakowiak"
+ },
+ {
+  "id": "J15-B186",
+  "str": "333",
+  "fakt": "Na obrazie TEM komórka okładzinowa ma mnóstwo mitochondriów i kanalików wewnątrzkomórkowych.",
+  "gdzie": "podpis ryc. 15-20",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B187",
+  "str": "333",
+  "fakt": "Na obrazie TEM komórka główna ma bogatą RER i liczne ziarnistości przy świetle.",
+  "gdzie": "podpis ryc. 15-20",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B188",
+  "str": "333",
+  "fakt": "Komórka typu zamkniętego (z gęstymi ziarnami) nie dotyka światła i wydziela endo- lub parakrynnie.",
+  "gdzie": "podpis ryc. 15-20",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B189",
+  "str": "334",
+  "fakt": "Komórki D: głównie w odźwierniku, dwunastnicy i wyspach trzustkowych.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-g"
+ },
+ {
+  "id": "J15-B190",
+  "str": "334",
+  "fakt": "Komórki D wydzielają somatostatynę.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-g"
+ },
+ {
+  "id": "J15-B191",
+  "str": "334",
+  "fakt": "Somatostatyna hamuje wydzielanie pobliskich innych komórek DNES.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-g"
+ },
+ {
+  "id": "J15-B192",
+  "str": "334",
+  "fakt": "Komórki G: głównie w odźwierniku.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-g"
+ },
+ {
+  "id": "J15-B193",
+  "str": "334",
+  "fakt": "Gastryna pobudza wydzielanie kwasu solnego.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B194",
+  "str": "334",
+  "fakt": "Komórki EC: głównie w żołądku, jelicie cienkim i grubym.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ec"
+ },
+ {
+  "id": "J15-B195",
+  "str": "334",
+  "fakt": "Komórki EC wydzielają serotoninę i substancję P.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ec"
+ },
+ {
+  "id": "J15-B196",
+  "str": "334",
+  "fakt": "Hormony komórek EC zwiększają motorykę jelit.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ec"
+ },
+ {
+  "id": "J15-B197",
+  "str": "334",
+  "fakt": "Komórki I: głównie w jelicie cienkim; wydzielają cholecystokininę (CCK).",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-is"
+ },
+ {
+  "id": "J15-B198",
+  "str": "334",
+  "fakt": "CCK pobudza wydzielanie enzymów trzustkowych i skurcz pęcherzyka żółciowego.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B199",
+  "str": "334",
+  "fakt": "CCK hamuje wydzielanie kwasu solnego.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-is"
+ },
+ {
+  "id": "J15-B200",
+  "str": "334",
+  "fakt": "Komórki S: głównie w jelicie cienkim; wydzielają sekretynę.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-is"
+ },
+ {
+  "id": "J15-B201",
+  "str": "334",
+  "fakt": "Sekretyna pobudza wydzielanie wody i HCO3- w trzustce i pęcherzyku żółciowym.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-dokrewne-is"
+ },
+ {
+  "id": "J15-B202",
+  "str": "334",
+  "fakt": "Sekretyna hamuje wydzielanie kwasu solnego i opróżnianie żołądka.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-is"
+ },
+ {
+  "id": "J15-B203",
+  "str": "334",
+  "fakt": "Komórki K: głównie w dwunastnicy i jelicie czczym.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-kmo"
+ },
+ {
+  "id": "J15-B204",
+  "str": "334",
+  "fakt": "Komórki K wydzielają żołądkowy polipeptyd hamujący (GIP).",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-kmo"
+ },
+ {
+  "id": "J15-B205",
+  "str": "334",
+  "fakt": "GIP pobudza wydzielanie insuliny.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-kmo"
+ },
+ {
+  "id": "J15-B206",
+  "str": "334",
+  "fakt": "GIP hamuje wydzielanie kwasu solnego.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-kmo"
+ },
+ {
+  "id": "J15-B207",
+  "str": "334",
+  "fakt": "GIP nazywa się dziś glukozozależnym polipeptydem insulinotropowym; głównie pobudza komórki beta wysp.",
+  "gdzie": "tabela 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-dokrewne-kmo"
+ },
+ {
+  "id": "J15-B208",
+  "str": "334",
+  "fakt": "Komórki Mo: głównie w jelicie cienkim; wydzielają motylinę.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-kmo"
+ },
+ {
+  "id": "J15-B209",
+  "str": "334",
+  "fakt": "Motylina nasila motorykę jelit.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-kmo"
+ },
+ {
+  "id": "J15-B210",
+  "str": "334",
+  "fakt": "Komórki L: głównie w jelicie krętym i grubym.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B211",
+  "str": "334",
+  "fakt": "Komórki L wydzielają glukagonopodobny peptyd 1 (GLP-1).",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B212",
+  "str": "334",
+  "fakt": "GLP-1 pobudza wydzielanie insuliny.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B213",
+  "str": "334",
+  "fakt": "GLP-1 hamuje wydzielanie HCl i poczucie głodu.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B214",
+  "str": "334",
+  "fakt": "Komórki L wydzielają też peptyd YY.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B215",
+  "str": "334",
+  "fakt": "Peptyd YY pobudza wchłanianie wody i elektrolitów w jelicie grubym.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B216",
+  "str": "334",
+  "fakt": "Peptyd YY hamuje wydzielanie kwasu solnego.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B217",
+  "str": "334",
+  "fakt": "Komórki N: głównie w jelicie krętym; wydzielają neurotensynę.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B218",
+  "str": "334",
+  "fakt": "Neurotensyna hamuje wydzielanie kwasu solnego.",
+  "gdzie": "tabela 15-1",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-ln"
+ },
+ {
+  "id": "J15-B219",
+  "str": "334",
+  "fakt": "Po pobudzeniu uwalniają hormony parakrynnie (miejscowo) albo endokrynnie (przez krew).",
+  "gdzie": "tekst: DNES, typy komórek",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B220",
+  "str": "334",
+  "fakt": "Komórki DNES przewodu pokarmowego dzielą się na dwa rodzaje: zamknięte i otwarte.",
+  "gdzie": "tekst: DNES, typy komórek",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B221",
+  "str": "334",
+  "fakt": "W typie zamkniętym wierzchołek komórki zakrywają sąsiednie komórki nabłonka.",
+  "gdzie": "tekst: DNES, typy komórek",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B222",
+  "str": "334",
+  "fakt": "W typie otwartym zwężony biegun szczytowy styka się ze światłem.",
+  "gdzie": "tekst: DNES, typy komórek",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B223",
+  "str": "334",
+  "fakt": "Biegun komórki otwartej ma chemoreceptory śledzące zawartość światła gruczołu lub jelita.",
+  "gdzie": "tekst: DNES, typy komórek",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B224",
+  "str": "334",
+  "fakt": "Hormony te regulują perystaltykę i motorykę przewodu.",
+  "gdzie": "tekst: DNES, typy komórek",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B225",
+  "str": "334",
+  "fakt": "Regulują wydzielanie enzymów trawiennych, wody i elektrolitów oraz wywołują sytość.",
+  "gdzie": "tekst: DNES, typy komórek",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B226",
+  "str": "334",
+  "fakt": "We wpuście i odźwierniku gruczoły mają długi dołek i rozgałęzioną, spiralnie zwiniętą część wydzielniczą.",
+  "gdzie": "tekst: gruczoły wpustowe i odźwiernikowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-wpustowe"
+ },
+ {
+  "id": "J15-B227",
+  "str": "334",
+  "fakt": "W gruczołach wpustowych i odźwiernikowych nie ma komórek okładzinowych ani głównych.",
+  "gdzie": "tekst: gruczoły wpustowe i odźwiernikowe + podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-wpustowe"
+ },
+ {
+  "id": "J15-B228",
+  "str": "334",
+  "fakt": "Gruczoły te wydzielają obfite ilości śluzu.",
+  "gdzie": "tekst: gruczoły wpustowe i odźwiernikowe",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-wpustowe"
+ },
+ {
+  "id": "J15-B229",
+  "str": "334",
+  "fakt": "Podśluzówka żołądka to tkanka łączna z dużymi naczyniami krwionośnymi i limfatycznymi.",
+  "gdzie": "tekst: pozostałe warstwy żołądka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-podsluzowka"
+ },
+ {
+  "id": "J15-B230",
+  "str": "334",
+  "fakt": "Zawiera znaczną liczbę komórek limfatycznych, makrofagów i komórek tucznych.",
+  "gdzie": "tekst: pozostałe warstwy żołądka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-podsluzowka"
+ },
+ {
+  "id": "J15-B231",
+  "str": "334",
+  "fakt": "Mięśniówka żołądka ma trzy słabo rozdzielone warstwy mięśni gładkich.",
+  "gdzie": "tekst: pozostałe warstwy żołądka",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B232",
+  "str": "334",
+  "fakt": "Warstwa zewnętrzna jest podłużna, środkowa okrężna, wewnętrzna skośna.",
+  "gdzie": "tekst: pozostałe warstwy żołądka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zoladek-miesniowka"
+ },
+ {
+  "id": "J15-B233",
+  "str": "334",
+  "fakt": "Rytmiczne skurcze mieszają pokarm ze śluzem, HCl i enzymami.",
+  "gdzie": "tekst: pozostałe warstwy żołądka",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte"
+ },
+ {
+  "id": "J15-B234",
+  "str": "334",
+  "fakt": "Na poziomie odźwiernika środkowa warstwa mocno grubieje i tworzy zwieracz odźwiernika.",
+  "gdzie": "tekst: pozostałe warstwy żołądka",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-miesniowka"
+ },
+ {
+  "id": "J15-B235",
+  "str": "334",
+  "fakt": "Żołądek pokrywa cienka błona surowicza.",
+  "gdzie": "tekst: pozostałe warstwy żołądka",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-zoladek-miesniowka"
+ },
+ {
+  "id": "J15-B236",
+  "str": "334",
+  "fakt": "W jelicie cienkim kończy się trawienie i wchłaniane są składniki odżywcze.",
+  "gdzie": "tekst: Jelito cienkie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B237",
+  "str": "335",
+  "fakt": "W odźwierniku głębokie dołki prowadzą do krótkich, spiralnie zwiniętych gruczołów w blaszce właściwej.",
+  "gdzie": "podpis ryc. 15-21",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-gruczoly-odzwiernikowe"
+ },
+ {
+  "id": "J15-B238",
+  "str": "335",
+  "fakt": "Gruczoły wpustowe są do odźwiernikowych podobne także czynnościowo.",
+  "gdzie": "podpis ryc. 15-21",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-gruczoly-odzwiernikowe"
+ },
+ {
+  "id": "J15-B239",
+  "str": "335",
+  "fakt": "Komórki gruczołów odźwiernikowych wydzielają głównie śluz i lizozym.",
+  "gdzie": "podpis ryc. 15-21",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-gruczoly-odzwiernikowe"
+ },
+ {
+  "id": "J15-B240",
+  "str": "335",
+  "fakt": "Wśród nich rozproszone są enteroendokrynowe komórki G.",
+  "gdzie": "podpis ryc. 15-21",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-gruczoly-odzwiernikowe"
+ },
+ {
+  "id": "J15-B241",
+  "str": "335",
+  "fakt": "Gruczoły i dołki otacza tkanka łączna z naczyniami włosowatymi, limfatycznymi i tkanką MALT.",
+  "gdzie": "podpis ryc. 15-21",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-gruczoly-odzwiernikowe"
+ },
+ {
+  "id": "J15-B242",
+  "str": "335",
+  "fakt": "Tuż pod gruczołami biegnie blaszka mięśniowa błony śluzowej.",
+  "gdzie": "podpis ryc. 15-21",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-gruczoly-odzwiernikowe"
+ },
+ {
+  "id": "J15-B243",
+  "str": "335",
+  "fakt": "Mięśniaki gładkokomórkowe to łagodne guzy z komórek mięśni gładkich.",
+  "gdzie": "ramka kliniczna s. 335 (mięśniaki)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-miesniowka"
+ },
+ {
+  "id": "J15-B244",
+  "str": "335",
+  "fakt": "To najczęstszy rodzaj guzów nowotworowych żołądka i jelita cienkiego.",
+  "gdzie": "ramka kliniczna s. 335 (mięśniaki)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-miesniowka"
+ },
+ {
+  "id": "J15-B245",
+  "str": "335",
+  "fakt": "Mogą osiągać duże rozmiary.",
+  "gdzie": "ramka kliniczna s. 335 (mięśniaki)",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-zoladek-miesniowka"
+ },
+ {
+  "id": "J15-B246",
+  "str": "335",
+  "fakt": "Autopsje sugerują mięśniaki mięśniówki żołądka nawet u połowy osób po 50. roku życia.",
+  "gdzie": "ramka kliniczna s. 335 (mięśniaki)",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-zoladek-miesniowka"
+ },
+ {
+  "id": "J15-B247",
+  "str": "335",
+  "fakt": "Jelito cienkie ma ok. 5 m: dwunastnica, czcze, kręte; histologicznie w większości podobne.",
+  "gdzie": "tekst: Jelito cienkie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B248",
+  "str": "335",
+  "fakt": "Fałdy okrężne z błony śluzowej i podśluzowej są najlepiej wykształcone w jelicie czczym.",
+  "gdzie": "tekst: błona śluzowa jelita",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B249",
+  "str": "335",
+  "fakt": "Kosmki (0,5-1,5 mm) pokrywa nabłonek jednowarstwowy walcowaty: enterocyty i komórki kubkowe.",
+  "gdzie": "tekst: błona śluzowa jelita",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B250",
+  "str": "335",
+  "fakt": "Rdzeń kosmka: tkanka łączna z fibroblastami, mięśniami gładkimi, limfocytami, plazmocytami i naczyniami, w tym lacteal.",
+  "gdzie": "tekst: błona śluzowa jelita",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B251",
+  "str": "335",
+  "fakt": "Celiakia to uszkodzenie lub zniszczenie kosmków przez reakcję na gluten; daje zespół złego wchłaniania.",
+  "gdzie": "ramka: celiakia",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B252",
+  "str": "335",
+  "fakt": "Między kosmkami uchodzą krótkie gruczoły jelitowe (krypty Lieberkühna) z komórkami macierzystymi.",
+  "gdzie": "tekst: krypty",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B253",
+  "str": "335",
+  "fakt": "Enterocyty to wysokie komórki walcowate z owalnym jądrem blisko podstawy.",
+  "gdzie": "tekst: enterocyty",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część"
+ },
+ {
+  "id": "J15-B254",
+  "str": "348",
+  "fakt": "Komórki śluzowe szyjki to niedojrzałe prekursory powierzchniowych; mniej zasadowy śluz wytwarzają w czasie migracji.",
+  "gdzie": "podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-szyjka-sluzowe"
+ },
+ {
+  "id": "J15-B255",
+  "str": "348",
+  "fakt": "Komórki DNES uwalniają hormony peptydowe regulujące pracę sąsiednich tkanek i narządów w czasie trawienia.",
+  "gdzie": "podsumowanie s. 348",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-dokrewne-typy"
+ },
+ {
+  "id": "J15-B256",
+  "str": "348",
+  "fakt": "Gruczoły wpustowe i odźwiernikowe składają się prawie w całości z walcowatych komórek śluzowych.",
+  "gdzie": "podsumowanie s. 348",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-gruczoly-wpustowe"
+ },
+ {
+  "id": "J15-B257",
+  "str": "348",
+  "fakt": "Błona surowicza jest pokryta mezotelium (nabłonkiem surowiczym).",
+  "gdzie": "podsumowanie s. 348: warstwy przewodu",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-przelyk-gruczoly"
+ },
+ {
+  "id": "J15-B258",
+  "str": "348",
+  "fakt": "Za połączeniem nabłonek walcowaty wpukla się w blaszkę właściwą w liczne rozgałęzione gruczoły cewkowe.",
+  "gdzie": "podsumowanie s. 348: przełyk",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-wpust-granica"
+ },
+ {
+  "id": "J15-B259",
+  "str": "330",
+  "fakt": "Pepsyna to główna proteaza; jej zymogenowym prekursorem jest pepsynogen z komórek głównych.",
+  "gdzie": "podpis ryc. 15-17c",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-glowna"
+ }
+]

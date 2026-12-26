@@ -1,0 +1,20 @@
+--- a/serduszkarum/tools/build_site.py
++++ b/serduszkarum/tools/build_site.py
+@@ -13,7 +13,7 @@
+           DATA/notatka/*.md   optional: study notes, one file = one chapter (tab "Notatki"; format: see parse_note)
+           DATA/notatka/fig/<id>.svg   optional: figures for "@fig <id> | caption" lines in the notes (contract: see check_fig_svg / data_fig_contract.md)
+           DATA/mapa_tetnic.json       data of the interactive app embedded with "@app mapa-tetnic | caption" (see NOTE_APPS / check_mapa);
+-                                      app code: tools/app_mapa_tetnic.js + .css, injected at /*@@APPJS@@*/ and /*@@APPCSS@@*/
++                                      app code: tools/app_atlas2.js + .css (z zloz_atlas.py), injected at /*@@APPJS@@*/ and /*@@APPCSS@@*/
+           DATA/en_terms.json  optional: {"<latin, lower-cased, spaces collapsed>": "English" | "~English" (own translation)} for every Latin
+                               string in bazum_src.md, wym.json, notatka/*.md and the plate legends/titles. Lookup outside the Łacina tab:
+                               question's own `en:` line -> en_terms.json -> match against lacina.json items (`en`) -> Latin stays.
+@@ -788,7 +788,7 @@
+ FIG_ID_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_-]*$')
+ FIG_CSS_VARS = ('--fig-art', '--fig-ven', '--fig-mix', '--fig-oth', '--fig-soft')
+ # interactive apps embedded in the notes with "@app <id> | caption": data file (in DATA), code (next to this script), validator name
+-NOTE_APPS = {'mapa-tetnic': {'data': 'mapa_tetnic.json', 'js': ['app_mapa_tetnic.js', 'app_atlas2.js'], 'css': ['app_mapa_tetnic.css', 'app_atlas2.css'], 'check': 'check_mapa'}}   # Atlas 2 (tętnice) stoi za starym atlasem, który zostaje dla żył i układu oddechowego
++NOTE_APPS = {'mapa-tetnic': {'data': 'mapa_tetnic.json', 'js': 'app_atlas2.js', 'css': 'app_atlas2.css', 'check': 'check_mapa'}}
+ 
+ 
+ def slug(s):

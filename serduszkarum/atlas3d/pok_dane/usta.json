@@ -1,0 +1,2345 @@
+{
+"v": 1,
+"region": "usta",
+"wezly": [
+{
+"id": "p-jama-ustna",
+"en": "Oral cavity",
+"s": "30–38",
+"x": [
+"p-gardlo"
+],
+"i": "Wstępny odcinek przewodu pokarmowego, od szpary ustnej do cieśni gardła. Pokarm zostaje tu rozdrobniony, zmieszany ze śliną i uformowany w kęs. Ściany tworzą: z przodu wargi, z boków policzki, z góry podniebienie, z dołu język i okolica podjęzykowa. Zęby z wyrostkami zębodołowymi dzielą ją na przedsionek i jamę ustną właściwą.",
+"nacz": {
+"t": [
+"t-twarzowa",
+"t-wargowa-gorna",
+"t-wargowa-dolna",
+"t-jezykowa",
+"t-gleboka-jezyka",
+"t-podjezykowa",
+"t-szczekowa",
+"t-policzkowa",
+"t-podniebienna-zstepujaca",
+"t-podniebienna-wieksza",
+"t-podniebienna-wstepujaca"
+],
+"z": [
+"z-twarzowa",
+"z-wargowe",
+"z-jezykowa",
+"z-podjezykowa",
+"z-splot-skrzydlowy",
+"z-szyjna-wewnetrzna"
+],
+"tt": "Trzy gałęzie tętnicy szyjnej zewnętrznej: twarzowa (wargi, policzki, podniebienie miękkie, migdałek), językowa (język, dno jamy ustnej) i szczękowa (podniebienie, dziąsła, policzki).",
+"zt": "Z przodu żyła twarzowa, z języka i dna żyła językowa, z podniebienia i tylnych dziąseł splot skrzydłowy; ostatecznie do żyły szyjnej wewnętrznej.",
+"s": "III 35–38, 117–133; V 287–299, 476–485"
+},
+"c": [
+{
+"id": "p-szpara-ustna",
+"n": "szpara ustna",
+"la": "rima oris",
+"typ": "otwor",
+"s": "30, 33",
+"i": "Przednie wejście do jamy ustnej, między wargą górną a dolną. Sięga mniej więcej od lewych kłów do prawych.",
+"nr": 1,
+"en": "Oral opening"
+},
+{
+"id": "p-przedsionek-ust",
+"n": "przedsionek jamy ustnej",
+"la": "vestibulum oris",
+"en": "Oral vestibule",
+"typ": "jama",
+"s": "32–33",
+"i": "Podkowiasta, pionowo ustawiona, szczelinowata przestrzeń na zewnątrz od zębów i wyrostków zębodołowych. Od zewnątrz ograniczają ją wargi i policzki, od wewnątrz dziąsła i zęby. Uchodzi do niej przewód ślinianki przyusznej i drobne gruczoły warg i policzków. Z przedsionka można wymacać łęki zębodołowe, gałąź żuchwy, mięsień żwacz i mięsień skrzydłowy wewnętrzny.",
+"c": [
+{
+"id": "p-sklepienie-przedsionka-gorne",
+"n": "sklepienie przedsionka górne",
+"la": "fornix vestibuli superior",
+"typ": "obszar",
+"s": "33",
+"i": "Rynienkowate zagięcie, w którym błona śluzowa wargi górnej i policzków przechodzi w błonę śluzową dziąsła górnego. W płaszczyźnie pośrodkowej dzieli je niecałkowicie wędzidełko wargi górnej. Tędy dochodzi się do korzeni zębów górnych i zatoki szczękowej.",
+"nr": 1,
+"en": "~Superior fornix of oral vestibule"
+},
+{
+"id": "p-sklepienie-przedsionka-dolne",
+"n": "sklepienie przedsionka dolne",
+"la": "fornix vestibuli inferior",
+"typ": "obszar",
+"s": "33",
+"i": "Takie samo zagięcie u dołu: błona śluzowa wargi dolnej i policzków przechodzi w dziąsło dolne. Pośrodku leży wędzidełko wargi dolnej.",
+"nr": 2,
+"en": "~Inferior fornix of oral vestibule"
+},
+{
+"id": "p-wedzidelko-wargi-gornej",
+"n": "wędzidełko wargi górnej",
+"la": "frenulum labii superioris",
+"typ": "fald",
+"s": "33",
+"i": "Pośrodkowy, strzałkowo ustawiony fałd błony śluzowej między wargą górną a dziąsłem. Dzieli niecałkowicie sklepienie górne na połowę prawą i lewą. Szczególnie łatwo je wyczuć końcem języka. Jest bardzo rozciągliwe i przesuwalne.",
+"nr": 3,
+"en": "Frenulum of upper lip"
+},
+{
+"id": "p-wedzidelko-wargi-dolnej",
+"n": "wędzidełko wargi dolnej",
+"la": "frenulum labii inferioris",
+"typ": "fald",
+"s": "33",
+"i": "Pośrodkowy, strzałkowo ustawiony fałd błony śluzowej między wargą dolną a dziąsłem. Dzieli niecałkowicie sklepienie dolne na połowę prawą i lewą. Jest bardzo rozciągliwe i przesuwalne.",
+"nr": 4,
+"en": "Frenulum of lower lip"
+},
+{
+"id": "p-jama-policzkowa",
+"n": "jama policzkowa",
+"la": "cavum buccale",
+"typ": "jama",
+"s": "33",
+"i": "Boczna część przedsionka, między policzkiem a zębami trzonowymi i przedtrzonowymi. Otwiera się tu przewód ślinianki przyusznej.",
+"nr": 5,
+"en": "~Buccal cavity"
+},
+{
+"id": "p-brodawka-slinowa-gorna",
+"n": "brodawka ślinowa górna",
+"la": "papilla salivaris superior",
+"typ": "punkt",
+"s": "37",
+"i": "Bardzo drobna wyniosłość błony śluzowej policzka na wysokości drugiego górnego zęba trzonowego. Uchodzi na niej przewód ślinianki przyusznej, który przebił tu mięsień policzkowy.",
+"nr": 6,
+"en": "Papilla of parotid duct"
+},
+{
+"id": "p-fald-skrzydlowo-zuchwowy",
+"n": "fałd skrzydłowo-żuchwowy",
+"la": "plica pterygomandibularis",
+"en": "~Pterygomandibular fold",
+"typ": "fald",
+"s": "33",
+"i": "Fałd błony śluzowej na wewnętrznej powierzchni gałęzi żuchwy, widoczny przy otwartych ustach. Jego podłożem jest szew skrzydłowo-żuchwowy. Łatwo go wyczuć od strony przedsionka.",
+"nr": 7,
+"c": [
+{
+"id": "p-szew-skrzydlowo-zuchwowy",
+"n": "szew skrzydłowo-żuchwowy",
+"la": "raphe pterygomandibularis",
+"en": "Pterygomandibular raphe",
+"typ": "wiezadlo",
+"s": "33, 148",
+"i": "Pasmo łącznotkankowe od haczyka skrzydłowego kości klinowej do początku grzebienia policzkowego żuchwy. Do przodu odchodzi od niego mięsień policzkowy, ku tyłowi policzkowo-gardłowa część zwieracza gardła górnego.",
+"x": [
+"p-m-policzkowy",
+"p-m-policzkowo-gardlowy"
+]
+}
+]
+},
+{
+"id": "p-przestrzen-zazebowa",
+"n": "przestrzeń zazębowa",
+"la": "spatium retrodentale",
+"typ": "obszar",
+"s": "32",
+"i": "Połączenie przedsionka z jamą ustną właściwą przy zwartych szczękach, między ostatnim dolnym zębem trzonowym a gałęzią żuchwy. Ma bardzo różną wielkość. W szczękościsku można tędy podawać płynny pokarm.",
+"nr": 8,
+"en": "~Retrodental space"
+}
+],
+"nr": 2
+},
+{
+"id": "p-jama-ustna-wlasciwa",
+"n": "jama ustna właściwa",
+"la": "cavum oris proprium",
+"typ": "jama",
+"s": "31–33",
+"i": "Przestrzeń do wewnątrz od zębów i wyrostków zębodołowych, prawie całą wypełnia ją język. Z przodu i z boków ograniczają ją zęby z dziąsłami, z góry podniebienie, z dołu język i okolica podjęzykowa, z tyłu otwiera się cieśnią gardła. Przy zwartych szczękach łączy się z przedsionkiem przestrzenią zazębową.",
+"nr": 3,
+"en": "Oral cavity proper"
+},
+{
+"id": "p-wargi",
+"n": "wargi",
+"la": "labia oris",
+"typ": "narzad",
+"s": "33–36",
+"i": "Dwa poziome fałdy, które tworzą przednią ścianę jamy ustnej i zamykają szparę ustną. Podłożem jest mięsień okrężny ust. Od zewnątrz leżą kolejno: skóra, mięsień okrężny, tkanka podśluzowa z gruczołami wargowymi i błona śluzowa.",
+"nacz": {
+"t": [
+"t-twarzowa",
+"t-wargowa-gorna",
+"t-wargowa-dolna"
+],
+"z": [
+"z-wargowe",
+"z-twarzowa"
+],
+"tt": "Tętnice wargowe górna i dolna, gałęzie tętnicy twarzowej, odchodzą w pobliżu kąta ust. Prawe i lewe zespalają się w koło tętnicze dokoła szpary ustnej. Biegną po wewnętrznej stronie mięśnia okrężnego, blisko błony śluzowej: ich tętno łatwo wyczuć od strony przedsionka.",
+"zt": "Żyły wargowe uchodzą do żyły twarzowej, częściowo przez żyły podbródkowe do szyjnej przedniej. Żyła twarzowa łączy się przez żyłę kątową i oczną z zatoką jamistą.",
+"s": "III 35; V 290, 478"
+},
+"c": [
+{
+"id": "p-warga-gorna",
+"n": "warga górna",
+"la": "labium superius",
+"en": "Upper lip",
+"typ": "czesc",
+"s": "34",
+"i": "Sięga ku górze do podstawy nosa, a z boków do bruzd nosowo-wargowych. Pośrodku ma rynienkę wargową, a na brzegu dolnym guzek.",
+"nr": 1,
+"nacz": {
+"t": [
+"t-twarzowa",
+"t-wargowa-gorna"
+],
+"z": [
+"z-wargowe",
+"z-twarzowa"
+],
+"tt": "Tętnica wargowa górna, gałąź tętnicy twarzowej, odchodzi w pobliżu kąta ust i biegnie poprzecznie w mięśniu okrężnym ust, blisko błony śluzowej. Zespala się z tętnicą strony przeciwnej, współtworząc koło tętnicze szpary ust.",
+"zt": "Żyły wargowe górne uchodzą do żyły twarzowej.",
+"s": "III 35; V 290, 478"
+}
+},
+{
+"id": "p-warga-dolna",
+"n": "warga dolna",
+"la": "labium inferius",
+"en": "Lower lip",
+"typ": "czesc",
+"s": "34–35",
+"i": "Od dołu ogranicza ją bruzda bródkowo-wargowa. Pośrodku ma nieznaczne wgłębienie, odpowiadające guzkowi wargi górnej.",
+"nr": 2,
+"nacz": {
+"t": [
+"t-twarzowa",
+"t-wargowa-dolna"
+],
+"z": [
+"z-wargowe",
+"z-twarzowa"
+],
+"tt": "Tętnica wargowa dolna, gałąź tętnicy twarzowej, odchodzi w pobliżu kąta ust, nieraz wspólnym pniem z wargową górną, i biegnie poprzecznie w mięśniu okrężnym ust, blisko błony śluzowej. Zespala się z tętnicą strony przeciwnej, współtworząc koło tętnicze szpary ust.",
+"zt": "Żyły wargowe dolne uchodzą do żyły twarzowej, a częściowo przez żyły podbródkowe do szyjnej przedniej.",
+"s": "III 35; V 290, 478"
+}
+},
+{
+"id": "p-katy-ust",
+"n": "kąty ust",
+"la": "anguli oris",
+"typ": "punkt",
+"s": "33",
+"i": "Miejsca, w których warga górna łączy się z dolną, prawe i lewe. Zamykają szparę ustną z boków, mniej więcej na wysokości kłów.",
+"nr": 3,
+"en": "Angle of mouth"
+},
+{
+"id": "p-bruzda-nosowo-wargowa",
+"n": "bruzdy nosowo-wargowe",
+"la": "sulci nasolabiales",
+"typ": "bruzda",
+"s": "34",
+"i": "Biegną skośnie od skrzydeł nosa ku dołowi i bocznie. Są boczną granicą wargi górnej.",
+"nr": 4,
+"en": "Nasolabial sulcus"
+},
+{
+"id": "p-bruzda-brodkowo-wargowa",
+"n": "bruzda bródkowo-wargowa",
+"la": "sulcus mentolabialis",
+"typ": "bruzda",
+"s": "34",
+"i": "Poprzeczna bruzda między wargą dolną a bródką, dolna granica wargi.",
+"nr": 5,
+"en": "Mentolabial sulcus"
+},
+{
+"id": "p-rynienka-wargowa",
+"n": "rynienka wargowa",
+"la": "philtrum",
+"typ": "bruzda",
+"s": "34",
+"i": "Pionowy rowek na wardze górnej, od podstawy przegrody nosa do czerwieni, ograniczony dwoma wzniesieniami.",
+"nr": 6,
+"en": "Philtrum"
+},
+{
+"id": "p-guzek-wargi-gornej",
+"n": "guzek wargi górnej",
+"la": "tuberculum labii superioris",
+"typ": "obszar",
+"s": "34",
+"i": "Mniej lub bardziej wyraźna wypukłość na dolnym brzegu wargi górnej, w płaszczyźnie pośrodkowej, na końcu rynienki.",
+"nr": 7,
+"en": "Tubercle of upper lip"
+},
+{
+"id": "p-warga-czesc-skorna",
+"n": "część skórna wargi",
+"la": "pars cutanea",
+"en": "~Cutaneous part of lip",
+"typ": "obszar",
+"s": "34",
+"i": "Zewnętrzna część wargi, pokryta zwykłą skórą. Od części pośredniej oddziela ją brzeg czerwieni, uwypuklony haczykowatym końcem mięśnia okrężnego ust.",
+"nr": 8
+},
+{
+"id": "p-warga-czesc-posrednia",
+"n": "część pośrednia (czerwień wargi)",
+"la": "pars intermedia",
+"typ": "czesc",
+"s": "34–35",
+"i": "Leży między częścią skórną a śluzową. Jest żywoczerwona i sucha, bez włosów i gruczołów potowych. Skóra przechodzi tu w błonę śluzową, przez którą prześwieca krew, stąd jej barwa.",
+"nr": 9,
+"alias": [
+"czerwień wargi"
+],
+"en": "~Vermilion of lip"
+},
+{
+"id": "p-warga-czesc-sluzowa",
+"n": "część śluzowa wargi",
+"la": "pars mucosa",
+"en": "~Mucosal part of lip",
+"typ": "obszar",
+"s": "34–35",
+"i": "Wewnętrzna część wargi, zwrócona do przedsionka. Pod błoną śluzową leżą gruczoły wargowe i tętnice wargowe.",
+"nr": 10
+},
+{
+"id": "p-warga-czesc-kosmkowata",
+"n": "część kosmkowata",
+"la": "pars villosa",
+"typ": "obszar",
+"s": "35",
+"i": "Wewnętrzne pasmo czerwieni wargi noworodka, usiane kosmkowatymi brodawkami, które ułatwiają przytrzymywanie brodawki sutkowej. Zewnętrzne pasmo jest gładkie.",
+"nr": 11,
+"en": "~Villous part of lip"
+},
+{
+"id": "p-m-okrezny-ust",
+"n": "mięsień okrężny ust",
+"la": "m. orbicularis oris",
+"en": "Orbicularis oris muscle",
+"typ": "miesien",
+"s": "35",
+"i": "Podłoże obu warg, okrąża szparę ustną. Na granicy części pośredniej i skórnej uwypukla się haczykowato. Przebijają go promieniste włókna mięśni prostych wargi. Zaciska wargi i zamyka szparę ustną na początku łykania.",
+"nr": 12
+},
+{
+"id": "p-mm-proste-wargi",
+"n": "mięśnie proste wargi",
+"la": "mm. recti",
+"en": "~Rectus fibres of lip",
+"typ": "miesien",
+"s": "35",
+"i": "Nieliczne drobne włókna ułożone promieniście. Biegną od skóry przez mięsień okrężny ust do tkanki podśluzowej blisko czerwieni. Ich napięcie wypukla czerwień warg.",
+"nr": 13,
+"x": [
+"p-m-okrezny-ust"
+]
+},
+{
+"id": "p-gruczoly-wargowe",
+"n": "gruczoły wargowe",
+"la": "glandulae labiales",
+"typ": "gruczol",
+"s": "35",
+"i": "Małe, mieszane gruczoły ślinowe po stronie śluzowej wargi, często wpuklone w mięsień okrężny. Wyczuwa się je jako drobne grudki, gdy ujmie się wargę palcami.",
+"nr": 14,
+"en": "Labial glands"
+},
+{
+"id": "p-kolo-tetnicze-ust",
+"n": "koło tętnicze szpary ust",
+"la": "circulus arteriosus rimae oris",
+"en": "~Arterial circle of oral fissure",
+"typ": "naczynie",
+"s": "V 290",
+"i": "Pierścień tętniczy dokoła szpary ustnej. Tworzą go tętnice wargowe górne i dolne: prawa i lewa każdej wargi zespalają się w płaszczyźnie pośrodkowej. Leży w mięśniu okrężnym ust, blisko błony śluzowej, więc jego tętno łatwo wyczuć od strony przedsionka.",
+"nr": 15,
+"x": [
+"p-m-okrezny-ust"
+]
+}
+],
+"en": "Lips",
+"nr": 4
+},
+{
+"id": "p-policzki",
+"n": "policzki",
+"la": "buccae",
+"typ": "narzad",
+"s": "36–37",
+"i": "Boczna ściana przedsionka, od kąta ust do ucha i od łuku jarzmowego do brzegu żuchwy. Ma sześć warstw, od zewnątrz: skóra, tkanka tłuszczowa, powięź policzkowo-gardłowa, mięsień policzkowy, warstwa gruczołów i błona śluzowa.",
+"nacz": {
+"t": [
+"t-twarzowa",
+"t-poprzeczna-twarzy",
+"t-policzkowa"
+],
+"z": [
+"z-twarzowa",
+"z-gleboka-twarzy",
+"z-splot-skrzydlowy"
+],
+"tt": "Trzy źródła: tętnica twarzowa, poprzeczna twarzy (od skroniowej powierzchownej) i policzkowa (od szczękowej). Tętnica policzkowa zespala się z gałązkami dwóch pozostałych.",
+"zt": "Krew spływa do żyły twarzowej i do żyły poprzecznej twarzy, która odpowiada tętnicy tej nazwy i jest dopływem żyły zażuchwowej. Żyła głęboka twarzy biegnie na mięśniu policzkowym i łączy splot skrzydłowy z żyłą twarzową: tędy krew ze splotu odpływa do żyły twarzowej.",
+"s": "III 37; V 295, 298, 478, 481"
+},
+"c": [
+{
+"id": "p-policzek-skora",
+"n": "skóra policzka",
+"en": "~Skin of cheek",
+"typ": "warstwa",
+"s": "36",
+"i": "Pierwsza, zewnętrzna warstwa policzka. Jej naczynia są pobudliwe, stąd rumieniec i blednięcie policzków.",
+"nr": 1
+},
+{
+"id": "p-poduszeczka-tluszczowa",
+"n": "poduszeczka tłuszczowa",
+"la": "corpus adiposum buccae",
+"typ": "warstwa",
+"s": "36",
+"i": "Druga warstwa policzka: tkanka tłuszczowa, zwana poduszeczką Bichata. Leży na powięzi pokrywającej mięsień policzkowy.",
+"nr": 2,
+"en": "Buccal fat pad"
+},
+{
+"id": "p-powiez-policzkowo-gardlowa",
+"n": "powięź policzkowo-gardłowa",
+"la": "fascia buccopharyngea",
+"typ": "blona",
+"s": "36, 153",
+"i": "Trzecia warstwa policzka: okrywa z zewnątrz mięsień policzkowy. Ku tyłowi przechodzi w powięź gardłową.",
+"nr": 3,
+"x": [
+"p-powiez-gardlowa"
+],
+"en": "Buccopharyngeal fascia"
+},
+{
+"id": "p-m-policzkowy",
+"n": "mięsień policzkowy",
+"la": "m. buccinator",
+"en": "Buccinator muscle",
+"typ": "miesien",
+"s": "36–37",
+"i": "Czwarta warstwa i mięśniowe podłoże policzka. Jego napięcie dociska błonę śluzową do zębów i nie pozwala jej fałdom dostać się między oba szeregi zębów. Na wysokości drugiego górnego trzonowca przebija go przewód ślinianki przyusznej.",
+"nr": 4,
+"x": [
+"p-szew-skrzydlowo-zuchwowy"
+]
+},
+{
+"id": "p-gruczoly-policzkowe",
+"n": "gruczoły policzkowe",
+"la": "glandulae buccales",
+"typ": "gruczol",
+"s": "36",
+"i": "Małe mieszane gruczoły ślinowe w przedłużeniu warstwy gruczołów wargowych. Mogą wpuklać się w mięsień policzkowy albo leżeć nawet na zewnątrz od niego.",
+"nr": 5,
+"en": "Buccal glands"
+},
+{
+"id": "p-gruczoly-trzonowe",
+"n": "gruczoły trzonowe",
+"la": "glandulae molares",
+"typ": "gruczol",
+"s": "36",
+"i": "Cztery lub pięć mieszanych gruczołów policzka na poziomie zębów trzonowych. Razem z policzkowymi tworzą piątą warstwę policzka.",
+"nr": 6,
+"en": "Molar glands"
+},
+{
+"id": "p-policzek-blona-sluzowa",
+"n": "błona śluzowa policzka",
+"la": "tunica mucosa buccae",
+"en": "~Mucosa of cheek",
+"typ": "warstwa",
+"s": "36–37",
+"i": "Szósta, wewnętrzna warstwa. Luźna i ruchoma, przy zamkniętych ustach układa się w drobne fałdki, które wygładzają się przy otwartych. Przylega do zębów. Z powodu tej luźności łatwo powstaje tu obrzęk.",
+"nr": 7
+}
+],
+"en": "Cheek",
+"nr": 5
+},
+{
+"id": "p-dziasla",
+"n": "dziąsła",
+"la": "gingivae",
+"typ": "narzad",
+"s": "37–38",
+"i": "Część błony śluzowej jamy ustnej ściśle zrośnięta z okostną wyrostków zębodołowych szczęk i części zębodołowej żuchwy. Są grube, bez tkanki podśluzowej i bez gruczołów. Mają intensywną, różowoczerwoną barwę, bo są silnie unaczynione. Otaczają szyjki zębów.",
+"nacz": {
+"t": [
+"t-policzkowa",
+"t-zebodolowa-gorna-tylna",
+"tt-zebodolowe-gorne-przednie",
+"t-podniebienna-wieksza",
+"t-podjezykowa",
+"t-podbrodkowa",
+"t-zebodolowa-dolna"
+],
+"z": [
+"z-splot-skrzydlowy",
+"z-twarzowa"
+],
+"tt": "Dziąsło górne: gałęzie tętnicy szczękowej (policzkowa, zębodołowe górne, podniebienna większa). Dolne: podjęzykowa, podbródkowa i zębodołowa dolna.",
+"zt": "Żyły tylne uchodzą do splotu skrzydłowego, przednie częściowo do żyły językowej, częściowo do twarzowej.",
+"s": "III 38; V 288–299"
+},
+"c": [
+{
+"id": "p-dziaslo-gorne",
+"n": "dziąsło górne",
+"la": "gingiva superior",
+"en": "~Upper gingiva",
+"typ": "czesc",
+"s": "37",
+"i": "Pokrywa wyrostki zębodołowe szczęk. Ku środkowi przechodzi w błonę śluzową podniebienia twardego, a na zewnątrz w sklepieniu górnym w błonę śluzową warg i policzków.",
+"nr": 1,
+"nacz": {
+"t": [
+"t-policzkowa",
+"t-zebodolowa-gorna-tylna",
+"tt-zebodolowe-gorne-przednie",
+"t-podniebienna-wieksza"
+],
+"z": [
+"z-splot-skrzydlowy",
+"z-zebodolowe-gorne",
+"z-twarzowa"
+],
+"tt": "Gałęzie tętnicy szczękowej: policzkowa, zębodołowe górne i podniebienna większa.",
+"zt": "Żyły dziąseł Bochenek opisuje łącznie dla obu łuków: tylne uchodzą do splotu skrzydłowego, przednie częściowo do żyły językowej, częściowo do twarzowej.",
+"s": "III 38; V 298–299"
+}
+},
+{
+"id": "p-dziaslo-dolne",
+"n": "dziąsło dolne",
+"la": "gingiva inferior",
+"en": "~Lower gingiva",
+"typ": "czesc",
+"s": "37",
+"i": "Pokrywa część zębodołową żuchwy. Od strony języka przechodzi w błonę śluzową dna jamy ustnej.",
+"nr": 2,
+"nacz": {
+"t": [
+"t-podjezykowa",
+"t-podbrodkowa",
+"t-zebodolowa-dolna"
+],
+"z": [
+"z-splot-skrzydlowy",
+"z-zebodolowa-dolna",
+"z-twarzowa"
+],
+"tt": "Tętnica podjęzykowa (od językowej), podbródkowa (od twarzowej) i zębodołowa dolna (od szczękowej).",
+"zt": "Żyły tylne uchodzą do splotu skrzydłowego, przednie częściowo do żyły językowej, częściowo do twarzowej.",
+"s": "III 38; V 288, 290, 298"
+}
+},
+{
+"id": "p-dziaslo-powierzchnia-wargowa",
+"n": "powierzchnia wargowa i policzkowa dziąsła",
+"en": "~Labial and buccal surface of gingiva",
+"typ": "powierzchnia",
+"s": "37",
+"i": "Powierzchnia dziąsła zwrócona do przedsionka: z przodu do warg, z boków do policzków.",
+"nr": 3
+},
+{
+"id": "p-dziaslo-powierzchnia-jezykowa",
+"n": "powierzchnia językowa dziąsła",
+"en": "~Lingual surface of gingiva",
+"typ": "powierzchnia",
+"s": "37",
+"i": "Powierzchnia dziąsła zwrócona do języka. Po utracie zębów łączy się z powierzchnią wargową ciągłą warstwą nad zanikłymi zębodołami.",
+"nr": 4
+},
+{
+"id": "p-brodawki-miedzyzebowe",
+"n": "brodawki międzyzębowe",
+"la": "papillae interdentales",
+"typ": "grupa-linii",
+"s": "37",
+"i": "Trójkątne wypustki dziąsła zachodzące na przegrody międzyzębodołowe. Wypełniają szersze, zwrócone ku korzeniom części szczelin między zębami.",
+"nr": 5,
+"en": "Gingival papilla"
+}
+],
+"en": "Gingiva",
+"nr": 6
+},
+{
+"id": "p-okolica-podjezykowa",
+"n": "okolica podjęzykowa",
+"la": "regio sublingualis",
+"typ": "obszar",
+"s": "119–120",
+"i": "Dno jamy ustnej, między dolną powierzchnią języka a żuchwą. Zwykle przykrywa je język; widać je dopiero po jego uniesieniu. Podstawą jest przepona jamy ustnej, wyściełana cienką błoną śluzową. Po bokach leżą na niej ślinianki podjęzykowe, a pod nią ślinianki podszczękowe.",
+"nacz": {
+"t": [
+"t-jezykowa",
+"t-podjezykowa",
+"t-podbrodkowa"
+],
+"z": [
+"z-podjezykowa",
+"z-jezykowa",
+"z-podbrodkowa"
+],
+"tt": "Tętnica podjęzykowa odchodzi od językowej przy przednim brzegu mięśnia gnykowo-językowego i biegnie do przodu na dnie jamy ustnej, pod ślinianką podjęzykową. Zespala się z tętnicą strony przeciwnej i z podbródkową.",
+"zt": "Żyła podjęzykowa uchodzi do żyły językowej.",
+"s": "III 117–120; V 288, 485"
+},
+"c": [
+{
+"id": "p-przepona-jamy-ustnej",
+"n": "przepona jamy ustnej",
+"la": "diaphragma oris",
+"typ": "grupa",
+"s": "119",
+"i": "Oba mięśnie żuchwowo-gnykowe razem. Sięga ku tyłowi do zębów mądrości i przedniego brzegu mięśnia skrzydłowego wewnętrznego. Środek wzmacniają od dołu przednie brzuśce mięśni dwubrzuścowych, od góry mięśnie bródkowo-gnykowe i język. Za jej tylnym brzegiem dno zamyka sama błona śluzowa.",
+"c": [
+{
+"id": "p-m-zuchwowo-gnykowy",
+"n": "mięsień żuchwowo-gnykowy",
+"la": "m. mylohyoideus",
+"en": "Mylohyoid muscle",
+"typ": "miesien",
+"s": "119",
+"i": "Parzysta płyta mięśniowa od kresy żuchwowo-gnykowej żuchwy ku środkowi i ku trzonowi kości gnykowej. Prawy i lewy tworzą przeponę jamy ustnej. Dokoła jego tylnego brzegu często zagina się ślinianka podszczękowa.",
+"nr": 1
+},
+{
+"id": "p-m-brodkowo-gnykowy",
+"n": "mięsień bródkowo-gnykowy",
+"la": "m. geniohyoideus",
+"en": "Geniohyoid muscle",
+"typ": "miesien",
+"s": "119",
+"i": "Leży na górnej stronie przepony, tuż przy płaszczyźnie pośrodkowej, od kolca bródkowego żuchwy do kości gnykowej. Spoczywa na nim mięśniówka języka. Przy łykaniu pociąga kość gnykową ku górze i do przodu.",
+"nr": 2
+},
+{
+"id": "p-m-dwubrzuscowy",
+"n": "brzusiec przedni mięśnia dwubrzuścowego",
+"la": "venter anterior m. digastrici",
+"en": "Anterior belly of digastric muscle",
+"typ": "miesien",
+"s": "119",
+"i": "Wzmacnia przeponę jamy ustnej od dołu, od strony szyi. Prawy i lewy leżą po obu stronach linii pośrodkowej.",
+"nr": 3
+}
+],
+"en": "~Oral diaphragm",
+"nr": 1
+},
+{
+"id": "p-fald-podjezykowy",
+"n": "fałd podjęzykowy",
+"la": "plica sublingualis",
+"typ": "fald",
+"s": "120",
+"i": "Guzkowaty fałd błony śluzowej na dnie jamy ustnej, po jednym z każdej strony; oba zbiegają się ku przodowi. Unosi go ślinianka podjęzykowa. Na fałdzie uchodzą ślinianki podjęzykowe mniejsze.",
+"nr": 2,
+"en": "Sublingual fold"
+},
+{
+"id": "p-brodawka-podjezykowa",
+"n": "brodawka podjęzykowa (mięsko)",
+"la": "papilla sublingualis",
+"typ": "punkt",
+"s": "120",
+"i": "Mały guzek na przednim końcu fałdu podjęzykowego, za przyśrodkowym siekaczem dolnym, tuż bocznie od wędzidełka języka. Uchodzą na niej ślinianka podszczękowa i ślinianka podjęzykowa większa, częściej wspólnym otworkiem.",
+"nr": 3,
+"alias": [
+"caruncula sublingualis",
+"mięsko podjęzykowe"
+],
+"en": "Sublingual caruncle"
+}
+],
+"en": "~Sublingual region",
+"nr": 7
+},
+{
+"id": "p-ciesn-gardla",
+"n": "cieśń gardła",
+"la": "isthmus faucium",
+"typ": "otwor",
+"s": "30–31, 125",
+"i": "Tylny otwór jamy ustnej, prowadzi do gardła. Ogranicza ją z góry wolny brzeg podniebienia miękkiego z języczkiem, z boków po dwa łuki podniebienne, z dołu nasada języka. Dzięki mięśniom w łukach może się zwężać, zamykać i szeroko otwierać przed kęsem. W t. V nazywa się cieśnią gardzieli.",
+"r": "podniebienie",
+"alias": [
+"cieśń gardzieli"
+],
+"x": [
+"p-jezyczek",
+"p-luk-jezykowo-podniebienny",
+"p-luk-gardlowo-podniebienny",
+"p-nasada-jezyka"
+],
+"c": [
+{
+"id": "p-migdalek-podniebienny",
+"n": "migdałek podniebienny",
+"la": "tonsilla palatina",
+"typ": "narzad",
+"s": "125–128",
+"i": "Elipsoidalne ciało między łukami podniebiennymi, w tylnej i dolnej części wgłębienia. Ma ok. 2 cm długości i 1 cm szerokości, a jego długa oś biegnie ku tyłowi i dołowi. Powierzchnia przyśrodkowa jest guzkowata, z 10–20 otworkami; zewnętrzna wypukła, przylega do zwieracza gardła górnego. W rzucie bocznym odpowiada kątowi żuchwy.",
+"r": "podniebienie",
+"x": [
+"p-luk-jezykowo-podniebienny",
+"p-luk-gardlowo-podniebienny",
+"p-pierscien-gardlowy"
+],
+"nacz": {
+"t": [
+"t-twarzowa",
+"g-migdalkowa",
+"t-jezykowa",
+"gg-grzbietowe-jezyka",
+"t-gardlowa-wstepujaca",
+"gg-gardlowe",
+"tt-podniebienne-mniejsze",
+"t-podniebienna-wstepujaca"
+],
+"z": [
+"z-podniebienna-zewnetrzna",
+"z-twarzowa"
+],
+"tt": "Naczynia wchodzą od strony bocznej: gałąź migdałkowa tętnicy twarzowej, gałęzie grzbietowe tętnicy językowej i gałęzie gardłowe tętnicy gardłowej wstępującej, niekiedy także tętnice podniebienne mniejsze. Drobne gałązki daje podniebienna wstępująca. Migdałek obficie krwawi. Groźna przy zabiegu bywa sama tętnica twarzowa, gdy jest silnie esowato zagięta; szyjna wewnętrzna leży 1–2 cm dalej.",
+"zt": "Żyła podniebienna zewnętrzna zaczyna się w podniebieniu miękkim, kieruje się do migdałka i uchodzi do żyły twarzowej lub innej żyły tej okolicy.",
+"s": "III 128; V 288–292, 478"
+},
+"c": [
+{
+"id": "p-fald-trojkatny",
+"n": "fałd trójkątny",
+"la": "plica triangularis",
+"typ": "fald",
+"s": "125",
+"i": "Cienki trójkątny fałd błony śluzowej, który ogranicza migdałek od przodu. Zaczyna się na tylnej stronie łuku językowo-podniebiennego; u góry wąski, u dołu przyczepia się szeroko do brzegu bocznego języka.",
+"nr": 1,
+"en": "Triangular fold"
+},
+{
+"id": "p-dol-nadmigdalkowy",
+"n": "dół nadmigdałkowy",
+"la": "fossa supratonsillaris",
+"typ": "obszar",
+"s": "124–125",
+"i": "Szczelinowate zagłębienie nad migdałkiem, w górnej części wgłębienia między łukami. Mogą na nie przechodzić sprawy chorobowe migdałka.",
+"nr": 2,
+"en": "Supratonsillar fossa"
+},
+{
+"id": "p-dolki-migdalkowe",
+"n": "dołki migdałkowe",
+"la": "fossulae tonsillares",
+"typ": "grupa-linii",
+"s": "126",
+"i": "Wpuklenia błony śluzowej migdałka, pojedyncze albo rozgałęzione, zwane też zatokami. Na powierzchni otwierają się 10–20 zwykle szczelinowatymi otworkami. W anginie mogą z nich wystawać czopy ropne.",
+"nr": 3,
+"en": "Pits of palatine tonsil"
+},
+{
+"id": "p-torebka-migdalka",
+"n": "torebka migdałka",
+"en": "~Tonsillar capsule",
+"typ": "blona",
+"s": "127",
+"i": "Cienka łącznotkankowa torebka na powierzchni zewnętrznej, utworzona przez powięź zwieracza gardła górnego. Z niej wyłuszcza się migdałek podczas zabiegu.",
+"nr": 4
+},
+{
+"id": "p-lancuch-okolomigdalkowy",
+"n": "okołomigdałkowy łańcuch tętniczy",
+"en": "~Peritonsillar arterial chain",
+"typ": "naczynie",
+"s": "III 128; V 288",
+"i": "Zespolenia drobnych tętnic dokoła migdałka podniebiennego, po jego bocznej stronie. Współtworzą go gałęzie grzbietowe tętnicy językowej, gałąź migdałkowa tętnicy twarzowej i gałęzie gardłowe tętnicy gardłowej wstępującej. Dlatego migdałek obficie krwawi przy zabiegu.",
+"nr": 5
+}
+],
+"en": "Palatine tonsil"
+}
+],
+"en": "Isthmus of fauces",
+"nr": 8
+}
+]
+},
+{
+"id": "p-jezyk",
+"en": "Tongue",
+"s": "99–119",
+"alias": [
+"glossa"
+],
+"i": "Gruby fałd mięśniowy pokryty błoną śluzową, wypełnia jamę ustną. Dzieli się na trzon (ok. 2/3 długości, poziomy) i nasadę (ok. 1/3, pionowa, zwrócona do gardła); granicą jest bruzda graniczna. Służy do żucia, łykania, ssania, mowy, oczyszczania jamy ustnej i smaku.",
+"nacz": {
+"t": [
+"t-jezykowa",
+"t-gleboka-jezyka",
+"gg-grzbietowe-jezyka",
+"t-podjezykowa",
+"t-twarzowa",
+"t-gardlowa-wstepujaca"
+],
+"z": [
+"z-jezykowa",
+"z-gleboka-jezyka",
+"z-grzbietowe-jezyka",
+"z-podjezykowa",
+"z-szyjna-wewnetrzna"
+],
+"tt": "Tętnica językowa, gałąź szyjnej zewnętrznej, biegnie nad kością gnykową, przyśrodkowo od mięśnia gnykowo-językowego. Trzon i wierzchołek zaopatruje jej odcinek końcowy, tętnica głęboka języka, nasadę gałęzie grzbietowe (2–3), dno jamy ustnej tętnica podjęzykowa. Obie tętnice głębokie łączy tylko małe zespolenie nad wędzidełkiem. Drobne gałązki dają też twarzowa i gardłowa wstępująca.",
+"zt": "Żyła językowa biegnie po wewnętrznej albo zewnętrznej stronie mięśnia gnykowo-językowego i uchodzi do żyły szyjnej wewnętrznej albo twarzowej. Dopływy: głęboka języka, grzbietowe i podjęzykowa.",
+"s": "III 117–118; V 287–289, 485"
+},
+"c": [
+{
+"id": "p-trzon-jezyka",
+"n": "trzon języka",
+"la": "corpus linguae",
+"typ": "czesc",
+"s": "102–103",
+"i": "Przednie 2/3 języka, ułożone mniej więcej poziomo. Ma długi grzbiet, krótszą powierzchnię dolną i tępe brzegi boczne. Ku przodowi zwęża się i bez wyraźnej granicy przechodzi w wierzchołek.",
+"nacz": {
+"t": [
+"t-jezykowa",
+"t-gleboka-jezyka"
+],
+"z": [
+"z-gleboka-jezyka",
+"z-podjezykowa",
+"z-jezykowa"
+],
+"tt": "Tętnica głęboka języka, odcinek końcowy tętnicy językowej, biegnie ku wierzchołkowi w bruździe między mięśniem bródkowo-językowym a gnykowo-językowym. Prawa i lewa łączą się tylko małym zespoleniem nad wędzidełkiem.",
+"zt": "Żyła głęboka języka, zwykle podwójna, towarzyszy tętnicy i uchodzi do żyły językowej.",
+"s": "III 114, 117–118; V 288–289, 485"
+},
+"nr": 1,
+"c": [
+{
+"id": "p-wierzcholek-jezyka",
+"n": "wierzchołek (koniec) języka",
+"la": "apex linguae",
+"typ": "czesc",
+"s": "102",
+"i": "Zwężony przód trzonu, bez wyraźnej granicy. Bardzo ruchomy, dociera do każdego miejsca jamy ustnej. Od dołu leżą w nim gruczoły językowe przednie.",
+"nr": 1,
+"en": "Apex of tongue"
+},
+{
+"id": "p-grzbiet-jezyka",
+"n": "grzbiet języka",
+"la": "dorsum linguae",
+"typ": "powierzchnia",
+"s": "102–105",
+"i": "Górna powierzchnia trzonu. Szorstki i białawy, pokryty brodawkami. Błona śluzowa jest tu bardzo mocna i ściśle zrośnięta z rozcięgnem, bo język rozciera pokarm o podniebienie.",
+"nr": 2,
+"en": "Dorsum of tongue"
+},
+{
+"id": "p-brzeg-boczny-jezyka",
+"n": "brzegi boczne",
+"la": "margines laterales linguae",
+"typ": "brzeg",
+"s": "103",
+"i": "Tępe krawędzie, wzdłuż których grzbiet przechodzi w powierzchnię dolną. W tylnej części leżą na nich brodawki liściaste.",
+"nr": 3,
+"en": "Margin of tongue"
+},
+{
+"id": "p-powierzchnia-dolna-jezyka",
+"n": "powierzchnia dolna języka",
+"la": "facies inferior linguae",
+"en": "Inferior surface of tongue",
+"typ": "powierzchnia",
+"s": "103–105",
+"i": "Krótsza od grzbietu, widoczna po uniesieniu języka. Błona śluzowa jest cienka, gładka i różowawa. Pośrodku leży wędzidełko, obok prześwieca żyła głęboka języka, a bocznie biegną fałdy strzępiaste.",
+"nr": 4,
+"c": [
+{
+"id": "p-wedzidelko-jezyka",
+"n": "wędzidełko języka",
+"la": "frenulum linguae",
+"typ": "fald",
+"s": "104",
+"i": "Pośrodkowy fałd błony śluzowej od powierzchni dolnej języka do dna jamy ustnej, gdzie przyczepia się między obiema brodawkami podjęzykowymi. Ogranicza cofanie się końca języka.",
+"nr": 1,
+"en": "Lingual frenulum"
+},
+{
+"id": "p-faldy-strzepiaste",
+"n": "fałdy strzępiaste",
+"la": "plicae fimbriatae",
+"typ": "fald",
+"s": "104–105",
+"i": "Dwa wąskie i niskie fałdy bocznie od wędzidełka, o drobno ząbkowanych brzegach. Zbiegają się ku przodowi.",
+"nr": 2,
+"en": "Fimbriated fold"
+},
+{
+"id": "p-zyla-gleboka-jezyka",
+"n": "żyła głęboka języka (prześwieca)",
+"la": "v. profunda linguae",
+"en": "Deep lingual vein",
+"typ": "naczynie",
+"s": "104; V 485",
+"i": "Niebieskawe pasmo widoczne przez cienką błonę śluzową po obu stronach linii pośrodkowej. Według t. V prześwieca tu żyła podjęzykowa.",
+"nr": 3,
+"x": [
+"p-wedzidelko-jezyka"
+]
+}
+]
+}
+],
+"en": "Body of tongue"
+},
+{
+"id": "p-nasada-jezyka",
+"n": "nasada (korzeń) języka",
+"la": "basis linguae",
+"typ": "czesc",
+"s": "102, 110",
+"i": "Tylna 1/3 języka, przytwierdzona do dna jamy ustnej. Jest ustawiona pionowo i skierowana do gardła, podczas gdy trzon leży mniej więcej poziomo. Nie ma brodawek; powierzchnię czynią guzkowatą mieszki językowe. Bocznie przechodzi w łuki podniebienne i migdałki. Nie widać jej na wysuniętym języku, ogląda się ją lusterkiem.",
+"nr": 2,
+"nacz": {
+"t": [
+"t-jezykowa",
+"gg-grzbietowe-jezyka"
+],
+"z": [
+"z-grzbietowe-jezyka",
+"z-jezykowa"
+],
+"tt": "Gałęzie grzbietowe języka, 2–3 od tętnicy językowej, odchodzą na poziomie rogów mniejszych kości gnykowej, przyśrodkowo od mięśnia gnykowo-językowego, i wstępują do nasady, cieśni gardła i migdałków. Na nasadzie łączą się z gałęziami strony przeciwnej.",
+"zt": "Żyły grzbietowe języka zaczynają się w sieci żylnej nasady i uchodzą do żyły językowej. Łączą się z żyłami krtani.",
+"s": "III 117–118; V 288, 485"
+},
+"alias": [
+"radix linguae",
+"korzeń języka"
+],
+"en": "Root of tongue"
+},
+{
+"id": "p-bruzda-graniczna",
+"n": "bruzda graniczna",
+"la": "sulcus terminalis",
+"typ": "bruzda",
+"s": "103",
+"i": "Granica trzonu i nasady na grzbiecie języka, w kształcie litery V, szczytem ku tyłowi. U dorosłego zwykle słabo zaznaczona. Tuż przed nią stoją brodawki okolone.",
+"nr": 3,
+"en": "Terminal sulcus of tongue"
+},
+{
+"id": "p-otwor-slepy",
+"n": "otwór ślepy",
+"la": "foramen caecum linguae",
+"typ": "otwor",
+"s": "103–104",
+"i": "Ślepo zakończone zagłębienie w szczycie bruzdy granicznej, za pośrodkową brodawką okoloną.",
+"nr": 4,
+"en": "Foramen caecum of tongue"
+},
+{
+"id": "p-bruzda-posrodkowa-jezyka",
+"n": "bruzda pośrodkowa języka",
+"la": "sulcus medianus linguae",
+"typ": "bruzda",
+"s": "104",
+"i": "Podłużny rowek, który dzieli grzbiet na dwie symetryczne połowy. Spływa nim ślina do gardła.",
+"nr": 5,
+"en": "Median sulcus of tongue"
+},
+{
+"id": "p-brodawki-jezykowe",
+"n": "brodawki językowe",
+"la": "papillae linguales",
+"typ": "grupa",
+"s": "106–108",
+"i": "Wyniosłości błony śluzowej grzbietu języka, widoczne gołym okiem. Cztery zasadnicze rodzaje: nitkowate, grzybowate, okolone i liściaste. Wszystkie poza nitkowatymi (i podobnymi do nich stożkowatymi) odbierają smak.",
+"c": [
+{
+"id": "p-brodawki-nitkowate",
+"n": "brodawki nitkowate",
+"la": "papillae filiformes",
+"typ": "brodawka",
+"s": "106",
+"i": "Najliczniejsze i najmniejsze, długości 0,7–3 mm. Leżą na końcu, brzegach i grzbiecie języka; najgęstsze i najdłuższe są blisko brodawek okolonych. Mają postać pieńka zakończonego wieńcem delikatnych włókien. Przewodzą dotyk, smaku nie odbierają. Nadają grzbietowi szaroczerwonawą barwę.",
+"nr": 1,
+"en": "Filiform papillae"
+},
+{
+"id": "p-brodawki-stozkowate",
+"n": "brodawki stożkowate",
+"la": "papillae conicae",
+"typ": "brodawka",
+"s": "106",
+"i": "Odmiana nitkowatych, rozsiana między nimi w różnej liczbie. Zamiast wieńca włókien mają jeden stożek, haczykowato zagięty ku tyłowi. Smaku nie odbierają.",
+"nr": 2,
+"en": "~Conical papillae"
+},
+{
+"id": "p-brodawki-grzybowate",
+"n": "brodawki grzybowate",
+"la": "papillae fungiformes",
+"typ": "brodawka",
+"s": "106–107",
+"i": "Większe od nitkowatych i mniej liczne, zawsze pojedyncze. Leżą głównie na końcu i brzegach języka, rzadziej na grzbiecie. Mają kształt grzybka i żywoczerwoną barwę. Odbierają smak górną powierzchnią.",
+"nr": 3,
+"en": "Fungiform papillae"
+},
+{
+"id": "p-brodawki-okolone",
+"n": "brodawki okolone",
+"la": "papillae vallatae",
+"typ": "brodawka",
+"s": "107–108",
+"i": "Największe i najmniej liczne: 7–12, ok. 3 mm szerokości i 1 mm wysokości. Stoją w jednym szeregu tuż przed bruzdą graniczną, równolegle do jej ramion. Są głównym narządem smaku, a odbierają go w ścianach otaczającego je rowka.",
+"nr": 4,
+"x": [
+"p-bruzda-graniczna"
+],
+"c": [
+{
+"id": "p-wal-kolisty",
+"n": "wał i rowek brodawki okolonej",
+"en": "~Wall and trench of vallate papilla",
+"typ": "fald",
+"s": "107–108",
+"i": "Kolisty wał błony śluzowej wokół każdej brodawki okolonej, oddzielony od niej rowkiem. Do rowka wnikają płyny i soki z żutego pokarmu. Na jego dnie uchodzą gruczoły surowicze (Ebnera), które go wypłukują."
+}
+],
+"en": "Vallate papillae"
+},
+{
+"id": "p-brodawki-lisciaste",
+"n": "brodawki liściaste",
+"la": "papillae foliatae",
+"typ": "brodawka",
+"s": "108",
+"i": "Prawie pionowe fałdy błony śluzowej ułożone jak stronice książki, z wąskimi szczelinkami między nimi. Leżą na brzegu języka, w tylnej części trzonu, do przodu od podstawy łuku językowo-podniebiennego. Odbierają smak w ścianach rowków. U dorosłego często niewyraźne.",
+"nr": 5,
+"x": [
+"p-luk-jezykowo-podniebienny"
+],
+"en": "Foliate papillae"
+}
+],
+"en": "Lingual papillae",
+"nr": 6
+},
+{
+"id": "p-migdalek-jezykowy",
+"n": "migdałek językowy",
+"la": "tonsilla lingualis",
+"typ": "obszar",
+"s": "110–111",
+"i": "Zespół mieszków językowych na nasadzie. Sięga ku tyłowi prawie do nagłośni, a bocznie do migdałków podniebiennych. Należy do dolnego półkola pierścienia gardłowego.",
+"nr": 7,
+"x": [
+"p-pierscien-gardlowy"
+],
+"c": [
+{
+"id": "p-mieszki-jezykowe",
+"n": "mieszki językowe",
+"la": "folliculi linguales",
+"typ": "grupa-linii",
+"s": "110",
+"i": "Płaskie, okrągławe wyniosłości o średnicy 1–4 mm. W każdym mały otworek prowadzi do krótkiej, ślepej zatoki.",
+"en": "~Lingual follicles"
+}
+],
+"en": "Lingual tonsil"
+},
+{
+"id": "p-faldy-jezykowo-naglosniowe",
+"n": "fałdy językowo-nagłośniowe",
+"la": "plicae glossoepiglotticae",
+"en": "~Glosso-epiglottic folds",
+"typ": "grupa",
+"s": "110",
+"i": "Trzy rozciągliwe fałdy błony śluzowej między nasadą języka a nagłośnią: pośrodkowy i dwa boczne. Leżą między nimi dołki nagłośniowe.",
+"c": [
+{
+"id": "p-fald-jezykowo-naglosniowy-posrodkowy",
+"n": "fałd językowo-nagłośniowy pośrodkowy",
+"la": "plica glossoepiglottica mediana",
+"typ": "fald",
+"s": "110",
+"i": "Nieparzysty, w płaszczyźnie pośrodkowej. Oddziela prawy dołek nagłośniowy od lewego.",
+"nr": 1,
+"en": "Median glosso-epiglottic fold"
+},
+{
+"id": "p-fald-jezykowo-naglosniowy-boczny",
+"n": "fałd językowo-nagłośniowy boczny",
+"la": "plica glossoepiglottica lateralis",
+"typ": "fald",
+"s": "110",
+"i": "Parzysty, ogranicza dołek nagłośniowy od strony bocznej.",
+"nr": 2,
+"en": "Lateral glosso-epiglottic fold"
+},
+{
+"id": "p-dolek-naglosniowy",
+"n": "dołek nagłośniowy",
+"la": "vallecula epiglottica",
+"typ": "zachylek",
+"s": "110",
+"i": "Zagłębienie po każdej stronie fałdu pośrodkowego, między nasadą języka a nagłośnią. Jego głębokość zmienia się z położeniem języka i nagłośni.",
+"nr": 3,
+"en": "Epiglottic vallecula"
+}
+],
+"nr": 8
+},
+{
+"id": "p-gruczoly-jezyka",
+"n": "gruczoły języka",
+"la": "glandulae linguales",
+"typ": "grupa",
+"s": "111",
+"i": "Leżą na końcu języka, na nasadzie i na tylnym odcinku brzegów. Trzon, poza wąskim pasmem z tyłu, gruczołów nie ma.",
+"c": [
+{
+"id": "p-gruczol-jezykowy-przedni",
+"n": "gruczoł językowy przedni",
+"la": "glandula lingualis anterior",
+"typ": "gruczol",
+"s": "111",
+"i": "Parzysty, mieszany, największe skupienie gruczołów języka; zwany gruczołem Blandin-Nuhna. Leży na dolnej powierzchni końca języka. Kilka przewodów uchodzi obok wędzidełka.",
+"nr": 1,
+"en": "~Anterior lingual gland"
+},
+{
+"id": "p-gruczoly-jezykowe-tylne",
+"n": "gruczoły językowe tylne i boczne",
+"la": "glandulae linguales posteriores et laterales",
+"en": "~Posterior and lateral lingual glands",
+"typ": "gruczol",
+"s": "111",
+"i": "Śluzowe. Leżą na nasadzie, na tylnym odcinku brzegów i w paśmie tuż przed brodawkami okolonymi. Dają kleistą ślinę, która ułatwia łykanie. Do tej samej grupy należą gruczoły surowicze (Ebnera), uchodzące do rowków brodawek okolonych i liściastych.",
+"nr": 2
+}
+],
+"en": "Lingual glands",
+"nr": 9
+},
+{
+"id": "p-rozciegno-jezyka",
+"n": "rozcięgno języka",
+"la": "aponeurosis linguae",
+"typ": "blona",
+"s": "105, 112",
+"i": "Gęsta, mocna warstwa łącznotkankowa pod błoną śluzową grzbietu i końca języka. Ściśle łączy ją z mięśniówką, a znaczna część mięśni języka właśnie do niego się przyczepia.",
+"nr": 10,
+"en": "Lingual aponeurosis"
+},
+{
+"id": "p-przegroda-jezyka",
+"n": "przegroda języka",
+"la": "septum linguae",
+"typ": "blona",
+"s": "112",
+"i": "Mała, wąska blaszka łącznotkankowa w płaszczyźnie pośrodkowej, prostopadła do rozcięgna. Dzieli mięśniówkę trzonu na połowę prawą i lewą, ale jest niecałkowita: nie sięga ani do powierzchni, ani do końca języka. Przyczepia się do niej mięsień poprzeczny.",
+"nr": 11,
+"en": "Lingual septum"
+},
+{
+"id": "p-miesnie-jezyka",
+"n": "mięśnie języka",
+"la": "musculi linguae",
+"en": "Muscles of tongue",
+"typ": "grupa",
+"s": "111–117",
+"i": "Trzy mięśnie zewnętrzne zmieniają położenie języka, cztery wewnętrzne jego kształt. Zewnętrzne po wejściu do języka włączają się w układy włókien wewnętrznych.",
+"nr": 12,
+"c": [
+{
+"id": "p-miesnie-zewnetrzne-jezyka",
+"n": "mięśnie zewnętrzne języka",
+"en": "~Extrinsic muscles of tongue",
+"typ": "grupa",
+"s": "111–115",
+"i": "Zaczynają się poza językiem: na żuchwie, kości gnykowej i wyrostku rylcowatym. Zmieniają położenie całego języka: wysuwają go, cofają, unoszą i opuszczają.",
+"c": [
+{
+"id": "p-m-brodkowo-jezykowy",
+"n": "mięsień bródkowo-językowy",
+"la": "m. genioglossus",
+"typ": "miesien",
+"s": "112–113",
+"i": "Gruby, ustawiony pionowo, najgłębszy, tuż przy płaszczyźnie pośrodkowej. Od górnego guzka kolca bródkowego żuchwy rozchodzi się wachlarzem do grzbietu języka na całej jego długości, a dolne włókna do trzonu kości gnykowej i nagłośni. Wysuwa język i przyciska go do dna jamy ustnej. Jego napięcie utrzymuje język na miejscu; gdy zanika, np. w głębokiej narkozie, język opada ku tyłowi.",
+"nr": 1,
+"x": [
+"p-przegroda-jezyka"
+],
+"en": "Genioglossus muscle"
+},
+{
+"id": "p-m-gnykowo-jezykowy",
+"n": "mięsień gnykowo-językowy",
+"la": "m. hyoglossus",
+"typ": "miesien",
+"s": "113–114",
+"i": "Płaski, cienki, czworokątny. Od górnego brzegu trzonu i rogów większych kości gnykowej biegnie ku górze i nieco do przodu do bocznych części rozcięgna języka. Pociąga grzbiet ku dołowi i cofa wysunięty język. Po jego stronie zewnętrznej przechodzi przewód ślinianki podszczękowej, po wewnętrznej tętnica językowa.",
+"nr": 2,
+"c": [
+{
+"id": "p-trojkat-pirogowa",
+"n": "trójkąt Pirogowa",
+"en": "~Pirogoff triangle",
+"typ": "obszar",
+"s": "114",
+"i": "Tylno-dolny odcinek zewnętrznej powierzchni mięśnia gnykowo-językowego, jedyny nieprzykryty mięśniami. Przylega do niego ślinianka podszczękowa. Tu można dotrzeć do tętnicy językowej, która leży pod mięśniem."
+}
+],
+"en": "Hyoglossus muscle"
+},
+{
+"id": "p-m-rylcowo-jezykowy",
+"n": "mięsień rylcowo-językowy",
+"la": "m. styloglossus",
+"typ": "miesien",
+"s": "114–115",
+"i": "Długi, wąski i delikatny. Od wyrostka rylcowatego biegnie ku dołowi, do przodu i przyśrodkowo. Silniejszy pęczek boczny idzie wzdłuż brzegu języka aż do wierzchołka, słabszy przyśrodkowy przebija mięsień gnykowo-językowy i kończy się wewnątrz trzonu. Oba mięśnie obejmują język jak cugle i pociągają go ku tyłowi i ku górze.",
+"nr": 3,
+"en": "Styloglossus muscle"
+}
+]
+},
+{
+"id": "p-miesnie-wewnetrzne-jezyka",
+"n": "mięśnie wewnętrzne języka",
+"en": "~Intrinsic muscles of tongue",
+"typ": "grupa",
+"s": "115–117",
+"i": "Zaczynają się i kończą w samym języku: na rozcięgnie, przegrodzie i błonie śluzowej. Włókna biegną w trzech kierunkach: podłużnie, poprzecznie i pionowo. Zmieniają kształt języka. Podłużne go skracają, pionowy razem z poprzecznym wydłużają.",
+"c": [
+{
+"id": "p-m-podluzny-gorny",
+"n": "mięsień podłużny górny",
+"la": "m. longitudinalis superior",
+"typ": "miesien",
+"s": "115–116",
+"i": "Nieparzysta warstwa pod całą górną powierzchnią języka, od wierzchołka do nasady i po brzegi. Najgrubszy z przodu, najcieńszy z tyłu. Zaczyna się i kończy na rozcięgnie. Skraca język.",
+"nr": 1,
+"en": "Superior longitudinal lingual muscle"
+},
+{
+"id": "p-m-podluzny-dolny",
+"n": "mięsień podłużny dolny",
+"la": "m. longitudinalis inferior",
+"typ": "miesien",
+"s": "116",
+"i": "Jedyny parzysty mięsień wewnętrzny. Spłaszczone pasmo w głębi języka, od wierzchołka do nasady: z przodu między mięśniem bródkowo-językowym a rylcowo-językowym, z tyłu między bródkowo-językowym a gnykowo-językowym. Skraca język.",
+"nr": 2,
+"en": "Inferior longitudinal lingual muscle"
+},
+{
+"id": "p-m-poprzeczny-jezyka",
+"n": "mięsień poprzeczny języka",
+"la": "m. transversus linguae",
+"typ": "miesien",
+"s": "116",
+"i": "Nieparzysty, tworzy główną masę mięśni wewnętrznych. Biegnie od przegrody do grzbietu, brzegów bocznych i powierzchni dolnej; przykrywa go podłużny górny. Na wierzchołku włókna przechodzą wprost ze strony na stronę. Zaostrza wierzchołek, pogrubia i zwęża język.",
+"nr": 3,
+"en": "Transversus linguae muscle"
+},
+{
+"id": "p-m-pionowy-jezyka",
+"n": "mięsień pionowy języka",
+"la": "m. verticalis linguae",
+"typ": "miesien",
+"s": "116",
+"i": "Nieparzysty, najsilniejszy na wierzchołku i brzegach. Włókna biegną pionowo od grzbietu do powierzchni dolnej. Spłaszcza język, poszerza go i nieco wydłuża.",
+"nr": 4,
+"en": "Verticalis linguae muscle"
+}
+]
+},
+{
+"id": "p-bruzda-jezykowa-boczna",
+"n": "bruzda językowa boczna",
+"la": "sulcus lingualis lateralis",
+"en": "~Lateral lingual groove",
+"typ": "bruzda",
+"s": "114",
+"i": "Rowek w głębi języka między mięśniem gnykowo-językowym a bródkowo-językowym; jego dno tworzy mięsień podłużny dolny. Biegnie w nim tętnica głęboka języka.",
+"x": [
+"p-m-podluzny-dolny"
+]
+}
+]
+}
+],
+"r": "jezyk"
+},
+{
+"id": "p-podniebienie",
+"en": "Palate",
+"s": "120–133",
+"i": "Górna ściana jamy ustnej, wysklepiona poprzecznie i strzałkowo. Przednia część, podniebienie twarde, ma podstawę kostną i oddziela jamę ustną od nosowej. Tylna, podniebienie miękkie, jest ruchomym fałdem mięśniowym między jamą ustną a gardłem.",
+"nacz": {
+"t": [
+"t-szczekowa",
+"t-podniebienna-zstepujaca",
+"t-podniebienna-wieksza",
+"tt-podniebienne-mniejsze",
+"t-twarzowa",
+"t-podniebienna-wstepujaca",
+"t-gardlowa-wstepujaca"
+],
+"z": [
+"z-splot-skrzydlowy",
+"z-podniebienna-zewnetrzna",
+"z-gardlowe",
+"z-szyjna-wewnetrzna"
+],
+"tt": "Trzy źródła: podniebienna zstępująca od szczękowej (większa do podniebienia twardego, mniejsze do miękkiego), podniebienna wstępująca od twarzowej i gardłowa wstępująca od szyjnej zewnętrznej.",
+"zt": "Żyły uchodzą do splotu skrzydłowego i dalej do żyły szyjnej wewnętrznej; z podniebienia miękkiego także żyłą podniebienną zewnętrzną do twarzowej i do splotu gardłowego.",
+"s": "III 133; V 290–292, 299, 478, 481, 485"
+},
+"c": [
+{
+"id": "p-podniebienie-twarde",
+"n": "podniebienie twarde",
+"la": "palatum durum",
+"typ": "czesc",
+"s": "121–123",
+"i": "Przednia część podniebienia, z podstawą kostną. Oddziela jamę ustną od nosowej. Błona śluzowa jest bladoróżowa, twarda i gruba, nieprzesuwalnie zrośnięta z okostną; ku przodowi i na boki przechodzi w dziąsła. Język rozciera o nią pokarm.",
+"nr": 1,
+"nacz": {
+"t": [
+"t-szczekowa",
+"t-podniebienna-zstepujaca",
+"t-podniebienna-wieksza"
+],
+"z": [
+"z-splot-skrzydlowy",
+"z-szyjna-wewnetrzna"
+],
+"tt": "Tętnica podniebienna większa, gałąź podniebiennej zstępującej (od szczękowej), wychodzi przez otwór podniebienny większy i biegnie ku przodowi w rowkach podniebiennych, przylegając do okostnej. Jedna z gałązek przez kanał przysieczny zespala się z tętnicą nosową tylną przegrody.",
+"zt": "Żyły biegną z tętnicami do splotu skrzydłowego.",
+"s": "III 133; V 299"
+},
+"c": [
+{
+"id": "p-podniebienie-kostne",
+"n": "podłoże kostne podniebienia",
+"la": "palatum osseum",
+"en": "Bony palate",
+"typ": "kosc",
+"s": "121",
+"i": "Tworzą je wyrostki podniebienne szczęk (z przodu) i części poziome kości podniebiennych (z tyłu). Od ich kształtu zależy, czy podniebienie jest szerokie i płaskie, czy wysoko wysklepione. Wzdłuż brzegów bocznych biegną ku przodowi naczynia z otworu podniebiennego większego.",
+"nr": 1,
+"c": [
+{
+"id": "p-otwor-podniebienny-wiekszy",
+"n": "otwór podniebienny większy",
+"la": "foramen palatinum majus",
+"en": "Greater palatine foramen",
+"typ": "punkt",
+"s": "133; V 299",
+"i": "Otwór w tylno-bocznym rogu podniebienia kostnego. Wychodzi przez niego tętnica podniebienna większa, która dalej biegnie ku przodowi w rowkach podniebiennych.",
+"nr": 1
+},
+{
+"id": "p-otwory-podniebienne-mniejsze",
+"n": "otwory podniebienne mniejsze",
+"la": "foramina palatina minora",
+"en": "Lesser palatine foramina",
+"typ": "punkt",
+"s": "133; V 299",
+"i": "Leżą tuż za otworem podniebiennym większym. Prowadzą tętnice podniebienne mniejsze do podniebienia miękkiego i migdałka.",
+"nr": 2
+},
+{
+"id": "p-kanal-przysieczny",
+"n": "kanał i dół przysieczny",
+"la": "canalis incisivus",
+"en": "~Incisive canal and fossa",
+"typ": "punkt",
+"s": "122; V 299",
+"i": "Leżą w linii pośrodkowej za siekaczami, pod brodawką przysieczną. Kanał prowadzi ku górze do jamy nosowej. Biegną w nim przewody przysieczne i gałązka tętnicy podniebiennej większej, która zespala się z tętnicą nosową tylną przegrody.",
+"nr": 3
+}
+]
+},
+{
+"id": "p-brodawka-przysieczna",
+"n": "brodawka przysieczna",
+"la": "papilla incisiva",
+"typ": "obszar",
+"s": "122",
+"i": "Małe wzniesienie w linii pośrodkowej, tuż za siekaczami przyśrodkowymi, na otworze przysiecznym. Na niej albo obok uchodzą przewody przysieczne.",
+"nr": 2,
+"en": "Incisive papilla"
+},
+{
+"id": "p-przewody-przysieczne",
+"n": "przewody przysieczne",
+"la": "ductus incisivi",
+"en": "Incisive duct",
+"typ": "przewod",
+"s": "122",
+"i": "Dwa delikatne, często niedrożne przewody błony śluzowej w kanale przysiecznym. Prowadzą z okolicy brodawki przysiecznej ku górze do jamy nosowej. Tą drogą zapalenie zębodołów siekaczy może przejść na przegrodę nosa.",
+"nr": 3
+},
+{
+"id": "p-szew-podniebienia",
+"n": "szew podniebienia",
+"la": "raphe palati",
+"typ": "linia",
+"s": "122",
+"i": "Wąskie, białawe pasmo błony śluzowej w linii pośrodkowej, od brodawki przysiecznej ku tyłowi. Z przodu wyniosłe, dalej rynienkowate. Z wiekiem zanika.",
+"nr": 4,
+"en": "Palatine raphe"
+},
+{
+"id": "p-faldy-podniebienne",
+"n": "fałdy podniebienne poprzeczne",
+"la": "plicae palatinae transversae",
+"typ": "fald",
+"s": "122",
+"i": "3–4 pary poprzecznych, nieco ku przodowi wypukłych listewek błony śluzowej w przedniej części podniebienia, po obu stronach szwu. Pomagają rozcierać pokarm. W późniejszym wieku prawie zanikają.",
+"nr": 5,
+"en": "Transverse palatine folds"
+},
+{
+"id": "p-pole-tarcia",
+"n": "pole ciśnienia i tarcia",
+"en": "~Pressure and friction field of palate",
+"typ": "obszar",
+"s": "120",
+"i": "Przednia część podniebienia twardego, o którą wierzchołek języka rozciera pokarm. Sprzyjają temu poprzeczne listewki błony śluzowej.",
+"nr": 6
+},
+{
+"id": "p-pole-slizgowe",
+"n": "pole ślizgowe",
+"en": "~Gliding field of palate",
+"typ": "obszar",
+"s": "120",
+"i": "Zaczyna się w tylnej części podniebienia twardego i przedłuża na miękkie. Błona śluzowa leży tu na grubej warstwie gruczołów, jest podatniejsza i śliska, więc kęs łatwo zsuwa się ku gardłu.",
+"nr": 7
+}
+],
+"en": "Hard palate"
+},
+{
+"id": "p-podniebienie-miekkie",
+"n": "podniebienie miękkie",
+"la": "palatum molle",
+"typ": "czesc",
+"s": "123–125",
+"i": "Ruchomy fałd z mięśni i błony śluzowej, zwisa żaglowato z tylnego brzegu podniebienia twardego. Składa się z rozcięgna, mięśni, gruczołów i błony śluzowej na obu powierzchniach. Przy spokojnym oddychaniu zwisa prawie pionowo i oddziela jamę ustną od gardła; przy łykaniu ustawia się poziomo, dotyka tylnej ściany gardła i odcina jego część nosową.",
+"nr": 2,
+"nacz": {
+"t": [
+"t-podniebienna-zstepujaca",
+"tt-podniebienne-mniejsze",
+"t-podniebienna-wstepujaca",
+"t-gardlowa-wstepujaca"
+],
+"z": [
+"z-splot-skrzydlowy",
+"z-podniebienna-zewnetrzna",
+"z-gardlowe"
+],
+"tt": "Tętnice podniebienne mniejsze (od podniebiennej zstępującej) przez otwory podniebienne mniejsze i podniebienna wstępująca (od twarzowej), które zespalają się ze sobą. Parę gałązek do łuku gardłowo-podniebiennego daje gardłowa wstępująca.",
+"zt": "Do splotu skrzydłowego; ponadto żyłą podniebienną zewnętrzną do żyły twarzowej i do splotu gardłowego.",
+"s": "III 133; V 290–292, 299, 478, 485"
+},
+"c": [
+{
+"id": "p-podniebienie-powierzchnia-przednia",
+"n": "powierzchnia przednia (ustna)",
+"en": "~Anterior surface of soft palate",
+"typ": "powierzchnia",
+"s": "123–124",
+"i": "Zwrócona do jamy ustnej. Różowawa i gruba, przedłuża śluzówkę podniebienia twardego. Gruczoły tworzą pod nią warstwę do 5 mm.",
+"nr": 1
+},
+{
+"id": "p-podniebienie-powierzchnia-tylna",
+"n": "powierzchnia tylna (nosowa)",
+"en": "~Posterior surface of soft palate",
+"typ": "powierzchnia",
+"s": "123–124",
+"i": "Zwrócona do nosowej części gardła. Czerwona i cienka, przedłuża śluzówkę jamy nosowej. Leży pod nią mięsień języczka.",
+"nr": 2
+},
+{
+"id": "p-podniebienie-brzeg-dolny",
+"n": "brzeg dolny (wolny)",
+"en": "~Free border of soft palate",
+"typ": "brzeg",
+"s": "123",
+"i": "Wolny i wklęsły, pośrodku przedłuża się w języczek. Po obu stronach języczka odchodzą od niego po dwa łuki podniebienne. Jest górnym ograniczeniem cieśni gardła.",
+"nr": 3
+},
+{
+"id": "p-jezyczek",
+"n": "języczek",
+"la": "uvula",
+"typ": "czesc",
+"s": "123",
+"i": "Małe, stożkowate przedłużenie brzegu dolnego w płaszczyźnie pośrodkowej, średnio długości 10–15 mm. Ma szczególnie luźną tkankę podśluzową, dlatego łatwo obrzęka.",
+"nr": 4,
+"en": "Uvula of palate"
+},
+{
+"id": "p-luk-jezykowo-podniebienny",
+"n": "łuk językowo-podniebienny",
+"la": "arcus glossopalatinus",
+"typ": "fald",
+"s": "30–31, 124",
+"i": "Przedni z dwóch łuków. Od brzegu dolnego podniebienia miękkiego biegnie do brzegu bocznego języka, za brodawki liściaste. Zawiera mięsień językowo-podniebienny.",
+"nr": 5,
+"x": [
+"p-m-jezykowo-podniebienny"
+],
+"en": "Palatoglossal arch"
+},
+{
+"id": "p-luk-gardlowo-podniebienny",
+"n": "łuk gardłowo-podniebienny",
+"la": "arcus pharyngopalatinus",
+"typ": "fald",
+"s": "31, 124",
+"i": "Tylny z dwóch łuków, położony bardziej przyśrodkowo niż przedni. Dochodzi do bocznej ściany gardła na wysokości jego części krtaniowej. Zawiera mięsień gardłowo-podniebienny. Między łukami leży migdałek podniebienny.",
+"nr": 6,
+"x": [
+"p-m-gardlowo-podniebienny",
+"p-migdalek-podniebienny"
+],
+"en": "Palatopharyngeal arch"
+},
+{
+"id": "p-rozciegno-podniebienne",
+"n": "rozcięgno podniebienne",
+"la": "aponeurosis palatina",
+"typ": "blona",
+"s": "124",
+"i": "Bardzo odporna płyta ścięgnista, „kościec” podniebienia miękkiego; zajmuje jego przednią 1/3. Przedłuża okostną: przyczepia się do tylnego brzegu podniebienia twardego i bocznie do haczyka skrzydłowego. Kończą się na nim mięśnie podniebienia.",
+"nr": 7,
+"en": "Palatine aponeurosis"
+}
+],
+"en": "Soft palate"
+},
+{
+"id": "p-gruczoly-podniebienne",
+"n": "gruczoły podniebienne",
+"la": "glandulae palatinae",
+"typ": "gruczol",
+"s": "123, 125",
+"i": "Liczne, małe, czysto śluzowe, między błoną śluzową a okostną. Najgrubsze (do 0,5 cm) w bruździe między podniebieniem a wyrostkiem zębodołowym; ku przodowi sięgają do kłów, za siekaczami ich nie ma. Na podniebieniu miękkim tworzą po stronie ustnej jednolitą warstwę. Wygładzają drogę kęsa.",
+"nr": 3,
+"en": "Palatine glands"
+},
+{
+"id": "p-miesnie-podniebienia",
+"n": "mięśnie podniebienia miękkiego",
+"la": "musculi palati mollis",
+"en": "~Muscles of soft palate and fauces",
+"typ": "grupa",
+"s": "128–133",
+"i": "Pięć z każdej strony. Dwa przychodzą z góry, od podstawy czaszki (naprężacz i dźwigacz): podnoszą i napinają podniebienie oraz otwierają trąbkę słuchową. Dwa z dołu, w łukach (językowo- i gardłowo-podniebienny): opuszczają je i zwężają cieśń gardła. Piąty, mięsień języczka, leży pośrodku.",
+"nr": 4,
+"c": [
+{
+"id": "p-m-naprezacz-podniebienia",
+"n": "naprężacz podniebienia",
+"la": "m. tensor veli palatini",
+"typ": "miesien",
+"s": "129–131",
+"i": "Trójkątny, płaski i cienki. Od dołu łódkowatego i tylnego brzegu skrzydła wielkiego kości klinowej oraz przednio-bocznej ściany trąbki słuchowej biegnie w dół. Jego ścięgno owija się dokoła haczyka skrzydłowego jak na bloczku, skręca przyśrodkowo i przechodzi w rozcięgno podniebienne. Dźwiga i napina podniebienie; jest najważniejszym rozwieraczem trąbki.",
+"nr": 1,
+"c": [
+{
+"id": "p-haczyk-skrzydlowy",
+"n": "haczyk skrzydłowy",
+"la": "hamulus pterygoideus",
+"en": "Pterygoid hamulus",
+"typ": "punkt",
+"s": "129–130",
+"i": "Haczykowaty koniec blaszki przyśrodkowej wyrostka skrzydłowatego kości klinowej. Działa jak bloczek: ścięgno naprężacza podniebienia owija się dokoła niego i skręca przyśrodkowo. Przyczepiają się do niego także rozcięgno podniebienne, szew skrzydłowo-żuchwowy i zwieracz gardła górny."
+},
+{
+"id": "p-torebka-naprezacza",
+"n": "torebka maziowa naprężacza",
+"la": "bursa m. tensoris veli palatini",
+"en": "~Bursa of tensor veli palatini",
+"typ": "obszar",
+"s": "129–130",
+"i": "Mała torebka maziowa między ścięgnem naprężacza a haczykiem skrzydłowym, w miejscu, gdzie ścięgno się na nim zagina."
+}
+],
+"en": "Tensor veli palatini"
+},
+{
+"id": "p-m-dzwigacz-podniebienia",
+"n": "dźwigacz podniebienia",
+"la": "m. levator veli palatini",
+"typ": "miesien",
+"s": "131",
+"i": "Okrągławy, wąski u góry, szerszy u dołu. Od dolnej powierzchni piramidy kości skroniowej (przed kanałem tętnicy szyjnej) i blaszki przyśrodkowej chrząstki trąbki biegnie w dół, przyśrodkowo i do przodu, do podniebienia. Uwypukla fałd dźwigacza. Najsilniej podnosi podniebienie, aż do zetknięcia z tylną ścianą gardła.",
+"nr": 2,
+"x": [
+"p-fald-dzwigacza"
+],
+"en": "Levator veli palatini"
+},
+{
+"id": "p-m-jezykowo-podniebienny",
+"n": "mięsień językowo-podniebienny",
+"la": "m. glossopalatinus",
+"typ": "miesien",
+"s": "132",
+"i": "Wąski i długi, leży w łuku przednim. Zaczyna się na brzegu bocznym języka w przedłużeniu mięśnia poprzecznego, kończy w rozcięgnie podniebiennym. Zwiera cieśń gardła i zatrzymuje kęs w jamie ustnej; przy ustalonym języku opuszcza podniebienie.",
+"nr": 3,
+"en": "Palatoglossus muscle"
+},
+{
+"id": "p-m-gardlowo-podniebienny",
+"n": "mięsień gardłowo-podniebienny",
+"la": "m. pharyngopalatinus",
+"typ": "miesien",
+"s": "132",
+"i": "Długi i cienki, leży w łuku tylnym; oba końce rozchodzą się wachlarzowato. Od tylnej ściany części krtaniowej gardła i tylnego brzegu chrząstki tarczowatej biegnie ku górze do podniebienia miękkiego i rozcięgna. Zwęża cieśń, opuszcza podniebienie, unosi krtań i skraca gardło. Należy też do dźwigaczy gardła.",
+"nr": 4,
+"x": [
+"p-dzwigacze-gardla"
+],
+"c": [
+{
+"id": "p-m-gp-czesc-gardlowa",
+"n": "część gardłowo-podniebienna mięśnia",
+"la": "pars pharyngopalatina",
+"en": "~Pharyngopalatine part",
+"typ": "czesc",
+"s": "132",
+"i": "Szeroki początek mięśnia gardłowo-podniebiennego na tylnej ścianie części krtaniowej gardła, aż do linii pośrodkowej. Włókna zbiegają się stąd ku górze i przodowi do łuku gardłowo-podniebiennego.",
+"nr": 1
+},
+{
+"id": "p-m-gp-czesc-tarczowa",
+"n": "część tarczowo-podniebienna mięśnia",
+"la": "pars thyreopalatina",
+"en": "~Thyropalatine part",
+"typ": "czesc",
+"s": "132",
+"i": "Włókna mięśnia gardłowo-podniebiennego, które zaczynają się na tylnym brzegu chrząstki tarczowatej. Dzięki nim mięsień unosi krtań.",
+"nr": 2
+}
+],
+"en": "Palatopharyngeus muscle"
+},
+{
+"id": "p-m-jezyczka",
+"n": "mięsień języczka",
+"la": "m. uvulae",
+"typ": "miesien",
+"s": "132–133",
+"i": "Małe, parzyste, walcowate pasmo na tylnej powierzchni podniebienia, tuż przy linii pośrodkowej; oba często zlewają się w jeden. Od rozcięgna i kolca nosowego tylnego do wierzchołka języczka. Unosi i skraca języczek, działając jednostronnie pociąga go w bok.",
+"nr": 5,
+"en": "Musculus uvulae"
+}
+]
+}
+],
+"r": "podniebienie"
+},
+{
+"id": "p-gardlo",
+"en": "Pharynx",
+"s": "134–156",
+"i": "Nieparzysta cewa mięśniowo-błoniasta od podstawy czaszki do dolnego brzegu chrząstki pierścieniowatej (C6), ok. 13 cm długości; przy łykaniu skraca się o ok. 3 cm. Kształtem przypomina maczugę zwężoną ku dołowi. Ściana tylna jest zamknięta, a w przedniej są trzy otwory: nozdrza tylne, cieśń gardła i wejście do krtani, stąd podział na część nosową, ustną i krtaniową. Krzyżuje się tu droga pokarmu z drogą powietrza.",
+"nacz": {
+"t": [
+"t-gardlowa-wstepujaca",
+"gg-gardlowe",
+"t-podniebienna-wstepujaca",
+"t-podniebienna-zstepujaca",
+"t-tarczowa-dolna",
+"t-tarczowa-gorna"
+],
+"z": [
+"z-gardlowe",
+"z-splot-skrzydlowy",
+"z-szyjna-wewnetrzna"
+],
+"tt": "Główna jest tętnica gardłowa wstępująca (od szyjnej zewnętrznej): wstępuje wzdłuż bocznej ściany gardła do podstawy czaszki i oddaje 3–4 gałęzie gardłowe. Do górnej części dochodzą gałązki podniebiennej wstępującej i zstępującej, do dolnej tarczowej dolnej (od podobojczykowej). Drobne naczynia daje też tarczowa górna.",
+"zt": "Żyły tworzą splot gardłowy na zewnętrznej powierzchni gardła, z tyłu i z obu boków. Odpływa z niego krew żyłami gardłowymi, które mniej więcej na wysokości kości gnykowej uchodzą, często samodzielnie, do szyjnej wewnętrznej. Splot łączy się ze splotem skrzydłowym.",
+"s": "III 154; V 286, 290–292, 299, 313–314, 485"
+},
+"c": [
+{
+"id": "p-jama-gardla",
+"n": "jama gardła",
+"la": "cavum pharyngis",
+"typ": "jama",
+"s": "135",
+"i": "Przestrzeń objęta ścianami gardła. Najszersza w części ustnej (ok. 5 cm), w wymiarze strzałkowym największa u góry (ok. 4 cm). Ku dołowi silnie się zwęża.",
+"nr": 1,
+"en": "Cavity of pharynx"
+},
+{
+"id": "p-gardlo-czesc-nosowa",
+"n": "część nosowa gardła",
+"la": "pars nasalis pharyngis",
+"typ": "czesc",
+"s": "135, 138–142",
+"i": "Górne piętro gardła, od sklepienia do podniebienia miękkiego. Z przodu łączy się przez nozdrza tylne z jamą nosową. W ścianach bocznych leżą ujścia trąbek słuchowych, a za nimi zachyłki gardłowe. Przy łykaniu odcina ją podniebienie miękkie.",
+"nr": 2,
+"c": [
+{
+"id": "p-sklepienie-gardla",
+"n": "sklepienie gardła",
+"la": "fornix pharyngis",
+"typ": "obszar",
+"s": "134",
+"i": "Górny koniec gardła, przyczepiony do podstawy czaszki i zwrócony ku nozdrzom tylnym. W jego przejściu w ścianę tylną leży migdałek gardłowy.",
+"nr": 1,
+"en": "Vault of pharynx"
+},
+{
+"id": "p-nozdrza-tylne",
+"n": "nozdrza tylne",
+"la": "choanae",
+"en": "Choanae",
+"typ": "otwor",
+"s": "134–135",
+"i": "Górny z trzech otworów w przedniej ścianie gardła. Tylny brzeg lemiesza dzieli go na prawy i lewy. Prowadzą do jamy nosowej.",
+"nr": 2
+},
+{
+"id": "p-ujscie-trabki",
+"n": "ujście gardłowe trąbki słuchowej",
+"la": "ostium pharyngeum tubae auditivae",
+"typ": "otwor",
+"s": "138–139",
+"i": "Otwór w bocznej ścianie części nosowej, kształtu wydłużonego trójkąta, ok. 6 mm. Leży na wysokości tylnego końca małżowiny nosowej dolnej, u dorosłego ok. 1 cm powyżej podniebienia. Prowadzi do trąbki słuchowej i jamy bębenkowej. Od przodu, góry i tyłu obejmuje je podkowiasta wyniosłość błony śluzowej.",
+"nr": 3,
+"c": [
+{
+"id": "p-warga-przednia-trabki",
+"n": "warga przednia",
+"la": "labium anterius",
+"typ": "fald",
+"s": "139",
+"i": "Przednia część wyniosłości przy ujściu trąbki. Tworzy ją haczykowato zagięta blaszka boczna chrząstki trąbki.",
+"nr": 1,
+"en": "~Anterior lip of pharyngeal opening of auditory tube"
+},
+{
+"id": "p-fald-trabkowo-podniebienny",
+"n": "fałd trąbkowo-podniebienny",
+"la": "plica salpingopalatina",
+"typ": "fald",
+"s": "139",
+"i": "Słaby, krótki fałd błony śluzowej: przedłużenie wargi przedniej ku dołowi, w stronę podniebienia miękkiego.",
+"nr": 2,
+"en": "Salpingopalatine fold"
+},
+{
+"id": "p-wal-trabkowy",
+"n": "wał trąbkowy (warga tylna)",
+"la": "torus tubarius",
+"typ": "fald",
+"s": "139",
+"i": "Górna i tylna część wyniosłości, wyższa i grubsza od wargi przedniej. Uwypukla go blaszka przyśrodkowa chrząstki trąbki. Oddziela ujście trąbki (z przodu) od zachyłka gardłowego (z tyłu).",
+"nr": 3,
+"alias": [
+"labium posterius",
+"warga tylna"
+],
+"en": "Torus tubarius"
+},
+{
+"id": "p-fald-trabkowo-gardlowy",
+"n": "fałd trąbkowo-gardłowy",
+"la": "plica salpingopharyngea",
+"typ": "fald",
+"s": "139",
+"i": "Przedłużenie wału trąbkowego ku dołowi na bocznej ścianie gardła. Jego podłożem jest mięsień trąbkowo-gardłowy.",
+"nr": 4,
+"x": [
+"p-m-trabkowo-gardlowy"
+],
+"en": "Salpingopharyngeal fold"
+},
+{
+"id": "p-fald-dzwigacza",
+"n": "fałd dźwigacza",
+"la": "plica musculi levatoris",
+"typ": "fald",
+"s": "139",
+"i": "Wyniosłość zwężająca dolną część ujścia trąbki. Od ujścia opada skośnie ku podniebieniu; tworzą ją włókna dźwigacza podniebienia.",
+"nr": 5,
+"x": [
+"p-m-dzwigacz-podniebienia"
+],
+"en": "Torus levatorius"
+}
+],
+"en": "Pharyngeal opening of auditory tube"
+},
+{
+"id": "p-zachylek-gardlowy",
+"n": "zachyłek gardłowy",
+"la": "recessus pharyngeus",
+"typ": "zachylek",
+"s": "139",
+"i": "Boczne uwypuklenie ściany gardła między wałem trąbkowym a ścianą tylną, zwane zachyłkiem Rosenmüllera. Ku górze sięga do sklepienia.",
+"nr": 4,
+"en": "Pharyngeal recess"
+},
+{
+"id": "p-migdalek-gardlowy",
+"n": "migdałek gardłowy",
+"la": "tonsilla pharyngea",
+"typ": "obszar",
+"s": "139–141",
+"i": "Zwany migdałkiem trzecim. Leży pośrodkowo w przejściu sklepienia w ścianę tylną. Czworokątny, 20–25 mm. Zamiast zatok ma fałdy jak listewki, przedzielone bruzdkami. Przerośnięty zamyka drogę oddechową przez nos.",
+"nr": 5,
+"x": [
+"p-pierscien-gardlowy"
+],
+"c": [
+{
+"id": "p-kaletka-gardlowa",
+"n": "kaletka gardłowa",
+"la": "bursa pharyngea",
+"typ": "punkt",
+"s": "141",
+"i": "Małe nieparzyste zagłębienie błony śluzowej w linii pośrodkowej, w tylnej części migdałka gardłowego. Stałe u noworodków i małych dzieci, u dorosłych występuje tylko jako odmiana.",
+"nr": 1,
+"en": "~Pharyngeal bursa"
+},
+{
+"id": "p-przysadka-gardlowa",
+"n": "przysadka gardłowa",
+"la": "hypophysis pharyngea",
+"typ": "obszar",
+"s": "141–142",
+"i": "U dziecka: nieparzyste pasmo komórkowe, krótsze lub dłuższe (ok. 5 mm), w błonie śluzowej sklepienia, do przodu od migdałka gardłowego i ku tyłowi od lemiesza. Ma takie składniki jak część gruczołowa przysadki mózgowej.",
+"nr": 2,
+"en": "Pharyngeal hypophysis"
+}
+],
+"en": "Pharyngeal tonsil"
+},
+{
+"id": "p-migdalek-trabkowy",
+"n": "migdałek trąbkowy",
+"la": "tonsilla tubaria",
+"typ": "obszar",
+"s": "142",
+"i": "Leży na wale trąbkowym, jest bocznym przedłużeniem migdałka gardłowego. Ma gładką powierzchnię, bez zatok. Przerośnięty utrudnia przewietrzanie ucha środkowego i może osłabić słuch.",
+"nr": 6,
+"x": [
+"p-wal-trabkowy",
+"p-pierscien-gardlowy"
+],
+"en": "Tubal tonsil"
+}
+],
+"en": "Nasopharynx"
+},
+{
+"id": "p-gardlo-czesc-ustna",
+"n": "część ustna gardła",
+"la": "pars oralis pharyngis",
+"typ": "czesc",
+"s": "135, 142",
+"i": "Środkowe piętro gardła, od podniebienia miękkiego do płaszczyzny nieco powyżej trzonu kości gnykowej. Najszersza część, ok. 5 cm. Z przodu otwiera się do niej cieśń gardła. Ściany boczna i tylna są gładkie. Tu krzyżuje się droga powietrza z drogą pokarmu.",
+"nr": 3,
+"x": [
+"p-ciesn-gardla"
+],
+"en": "Oropharynx"
+},
+{
+"id": "p-gardlo-czesc-krtaniowa",
+"n": "część krtaniowa gardła",
+"la": "pars laryngea pharyngis",
+"typ": "czesc",
+"s": "135, 142–143",
+"i": "Dolne piętro gardła, za krtanią, do poziomu chrząstki pierścieniowatej (C6), gdzie przechodzi w przełyk. W przedniej ścianie leży wejście do krtani, a po jego bokach zachyłki gruszkowate. U dołu ściana przednia i tylna przylegają do siebie.",
+"nr": 4,
+"c": [
+{
+"id": "p-wejscie-do-krtani",
+"n": "wejście do krtani",
+"la": "aditus laryngis",
+"en": "Laryngeal inlet",
+"typ": "otwor",
+"s": "142",
+"i": "Dolny z trzech otworów w przedniej ścianie gardła. Od przodu i góry ogranicza je brzeg górny nagłośni, z boków fałdy nalewkowo-nagłośniowe, z tyłu fałd między chrząstkami nalewkowatymi. Przy łykaniu nagłośnia przechyla się nad nim ku tyłowi, a krtań chowa się pod język.",
+"nr": 1
+},
+{
+"id": "p-fald-nalewkowo-naglosniowy",
+"n": "fałd nalewkowo-nagłośniowy",
+"la": "plica aryepiglottica",
+"en": "Ary-epiglottic fold",
+"typ": "fald",
+"s": "142",
+"i": "Boczne ograniczenie wejścia do krtani, od brzegu bocznego nagłośni do wierzchołka chrząstki nalewkowatej. Oddziela wejście do krtani od zachyłka gruszkowatego.",
+"nr": 2
+},
+{
+"id": "p-fald-miedzynalewkowy",
+"n": "fałd między chrząstkami nalewkowatymi",
+"en": "~Interarytenoid fold",
+"typ": "fald",
+"s": "142",
+"i": "Fałd błony śluzowej rozpięty między obiema chrząstkami nalewkowatymi; zamyka wejście do krtani od tyłu. W t. IV to samo miejsce nazywa się wcięciem międzynalewkowym.",
+"nr": 3
+},
+{
+"id": "p-fald-gardlowo-naglosniowy",
+"n": "fałd gardłowo-nagłośniowy",
+"la": "plica pharyngoepiglottica",
+"typ": "fald",
+"s": "142",
+"i": "Niski fałd biegnący poprzecznie od brzegu bocznego nagłośni do bocznej ściany gardła. Zawiera włókna mięśnia rylcowo-gardłowego. Pod nim zaczyna się zachyłek gruszkowaty.",
+"nr": 4,
+"en": "~Pharyngo-epiglottic fold"
+},
+{
+"id": "p-zachylek-gruszkowaty",
+"n": "zachyłek gruszkowaty",
+"la": "recessus piriformis",
+"typ": "zachylek",
+"s": "142–143",
+"i": "Głębokie, zwężające się ku dołowi zagłębienie po obu stronach wejścia do krtani, między fałdem nalewkowo-nagłośniowym a płytką chrząstki tarczowatej. Uprzywilejowana droga pokarmu: kęs omija krtań z prawej albo z lewej. Tu zwykle zatrzymują się połknięte ości i igły.",
+"nr": 5,
+"c": [
+{
+"id": "p-fald-nerwu-krtaniowego",
+"n": "fałd nerwu krtaniowego",
+"la": "plica nervi laryngei",
+"typ": "fald",
+"s": "143",
+"i": "Niewielki fałd błony śluzowej w przedniej ścianie zachyłka gruszkowatego, biegnie skośnie ku dołowi i przyśrodkowo.",
+"en": "Fold of superior laryngeal nerve"
+}
+],
+"en": "Piriform recess"
+},
+{
+"id": "p-sploty-zylne-gardla",
+"n": "sploty żylne części krtaniowej",
+"en": "~Venous plexuses of laryngopharynx",
+"typ": "naczynie",
+"s": "143",
+"i": "Leżą pod błoną śluzową przedniej i tylnej ściany części krtaniowej i mogą ją uwypuklać. Przy sondowaniu łatwo je uszkodzić, co powoduje krwawienie.",
+"nr": 6
+}
+],
+"en": "Laryngopharynx"
+},
+{
+"id": "p-pierscien-gardlowy",
+"n": "pierścień gardłowy limfatyczny",
+"la": "anulus lymphaceus pharyngis",
+"en": "Pharyngeal lymphoid ring",
+"typ": "grupa",
+"s": "142, 155",
+"i": "Niedomknięty pierścień migdałków u wejścia do gardła, zwany pierścieniem Waldeyera. Półkole dolne, dokoła drogi pokarmu, tworzą migdałki podniebienne i językowy; półkole górne, dokoła drogi oddechowej, migdałek gardłowy i trąbkowe.",
+"nr": 5,
+"x": [
+"p-migdalek-podniebienny",
+"p-migdalek-jezykowy",
+"p-migdalek-gardlowy",
+"p-migdalek-trabkowy"
+]
+},
+{
+"id": "p-sciana-gardla",
+"n": "ściana gardła",
+"en": "~Wall of pharynx",
+"typ": "grupa",
+"s": "137, 143–144, 153",
+"i": "Cztery warstwy, od wewnątrz: błona śluzowa, włóknista, mięśniowa i zewnętrzna. Inaczej niż dalej w przewodzie pokarmowym, zamiast luźnej tkanki podśluzowej jest mocna błona włóknista, a włókna okrężne leżą na zewnątrz od podłużnych.",
+"nr": 6,
+"c": [
+{
+"id": "p-gardlo-blona-sluzowa",
+"n": "błona śluzowa gardła",
+"la": "tunica mucosa pharyngis",
+"en": "~Mucosa of pharynx",
+"typ": "warstwa",
+"s": "137, 143",
+"i": "Przedłużenie błony śluzowej jamy nosowej i ustnej, różowa. Ma bogatą rzeźbę, bo wpuklają się w nią mięśnie i sąsiednie narządy.",
+"nr": 1,
+"c": [
+{
+"id": "p-gruczoly-gardlowe",
+"n": "gruczoły gardłowe",
+"la": "glandulae pharyngeae",
+"typ": "gruczol",
+"s": "143",
+"i": "Wielkości od ziarna prosa do ziarna soczewicy. Najliczniejsze w ścianie tylnej i w zachyłku gardłowym. W części nosowej mieszane, niżej śluzowe.",
+"en": "Pharyngeal glands"
+}
+]
+},
+{
+"id": "p-gardlo-blona-wloknista",
+"n": "błona włóknista gardła",
+"la": "tunica fibrosa",
+"typ": "blona",
+"s": "143–144",
+"i": "Tkanka podśluzowa gardła, cienka i mocna, włókniste podłoże całej ściany. Ściśle łączy błonę śluzową z mięśniówką.",
+"nr": 2,
+"c": [
+{
+"id": "p-blona-gardlowo-podstawna",
+"n": "błona gardłowo-podstawna",
+"la": "membrana pharyngobasilaris",
+"typ": "blona",
+"s": "143",
+"i": "Najwyższa, szczególnie gruba część błony włóknistej, tuż pod podstawą czaszki. Na wysokości 1–2 cm tylko ona tworzy ścianę gardła, bo mięśni tu nie ma. Zawiesza gardło na kości potylicznej, skroniowej i klinowej.",
+"nr": 1,
+"alias": [
+"fascia pharyngobasilaris",
+"powięź gardłowo-podstawna"
+],
+"en": "Pharyngobasilar fascia"
+},
+{
+"id": "p-linia-przyczepu-gardla",
+"n": "linia przyczepu gardła do podstawy czaszki",
+"en": "~Line of attachment of pharynx to cranial base",
+"typ": "linia",
+"s": "143–144",
+"i": "Od guzka gardłowego kości potylicznej łukiem wypukłym ku przodowi po jej części podstawnej, przez dolną powierzchnię piramidy kości skroniowej prawie do kanału tętnicy szyjnej, stąd do przodu wzdłuż trąbki słuchowej do nasady blaszki przyśrodkowej wyrostka skrzydłowatego.",
+"nr": 2
+},
+{
+"id": "p-guzek-gardlowy",
+"n": "guzek gardłowy",
+"la": "tuberculum pharyngeum",
+"en": "Pharyngeal tubercle",
+"typ": "punkt",
+"s": "143, 145",
+"i": "Mała wyniosłość na części podstawnej kości potylicznej. Zaczyna się na nim linia przyczepu gardła i przyczepia się do niego szew gardła.",
+"nr": 3
+},
+{
+"id": "p-powiez-sprezysta",
+"n": "powięź sprężysta",
+"la": "fascia elastica",
+"typ": "blona",
+"s": "144",
+"i": "Dolna część błony włóknistej, bogata we włókna sprężyste. Dzięki niej ściana gardła jest bardzo rozciągliwa, zwłaszcza w części ustnej i krtaniowej.",
+"nr": 4,
+"en": "~Elastic fascia"
+}
+],
+"en": "Submucosa of pharynx"
+},
+{
+"id": "p-gardlo-blona-miesniowa",
+"n": "błona mięśniowa gardła",
+"la": "tunica muscularis pharyngis",
+"en": "~Muscular layer of pharynx",
+"typ": "warstwa",
+"s": "144–145",
+"i": "Mięśnie poprzecznie prążkowane w dwóch warstwach: na zewnątrz okrężne zwieracze, od wewnątrz podłużne dźwigacze.",
+"nr": 3,
+"x": [
+"p-zwieracze-gardla",
+"p-dzwigacze-gardla"
+]
+},
+{
+"id": "p-powiez-gardlowa",
+"n": "powięź gardłowa (błona zewnętrzna)",
+"la": "fascia pharyngea",
+"typ": "blona",
+"s": "153",
+"i": "Cienka łącznotkankowa błona zewnętrzna, okrywa mięśniówkę. Ku górze i przodowi przechodzi w powięź policzkowo-gardłową, z tyłu w luźną tkankę przestrzeni pozagardłowej.",
+"nr": 4,
+"alias": [
+"tunica adventitia"
+],
+"x": [
+"p-powiez-policzkowo-gardlowa"
+],
+"en": "~Pharyngeal fascia"
+}
+]
+},
+{
+"id": "p-miesnie-gardla",
+"n": "mięśnie gardła",
+"la": "musculi pharyngis",
+"en": "~Muscles of pharynx",
+"typ": "grupa",
+"s": "144–150",
+"i": "Zewnętrzną warstwę tworzą zwieracze, wewnętrzną dźwigacze. Zwieracze zwężają gardło, dźwigacze skracają je i unoszą. Pracują razem przy łykaniu.",
+"nr": 7,
+"c": [
+{
+"id": "p-zwieracze-gardla",
+"n": "zwieracze gardła",
+"la": "constrictores pharyngis",
+"typ": "grupa",
+"s": "145–149",
+"i": "Trzy pary: górny, środkowy i dolny, ułożone jak dachówki: dolny przykrywa częściowo środkowy, środkowy górny. Z przodu przyczepiają się do kości i chrząstek, z tyłu schodzą się na szwie gardła. Zwężają gardło, a skośnymi włóknami także je skracają.",
+"c": [
+{
+"id": "p-zwieracz-dolny",
+"n": "zwieracz gardła dolny",
+"la": "m. constrictor pharyngis inferior",
+"typ": "miesien",
+"s": "145–146",
+"i": "Trapezowaty, położony najniżej i najbardziej powierzchownie. Zaczyna się na krtani dwiema częściami i sięga ku górze nieco powyżej kątów żuchwy. Najniższe włókna przechodzą w mięśniówkę przełyku. Bocznie sąsiaduje z tętnicą szyjną wspólną i gruczołem tarczowym.",
+"nr": 1,
+"c": [
+{
+"id": "p-m-tarczowo-gardlowy",
+"n": "mięsień tarczowo-gardłowy",
+"la": "m. thyreopharyngeus",
+"en": "~Thyropharyngeal part of inferior constrictor",
+"typ": "czesc",
+"s": "145",
+"i": "Górna, większa część zwieracza dolnego. Od kresy skośnej chrząstki tarczowatej, owija się dokoła jej tylnego brzegu i zachodzi na zwieracz środkowy.",
+"nr": 1
+},
+{
+"id": "p-m-pierscienno-gardlowy",
+"n": "mięsień pierścienno-gardłowy",
+"la": "m. cricopharyngeus",
+"en": "~Cricopharyngeal part of inferior constrictor",
+"typ": "czesc",
+"s": "145",
+"i": "Dolna, mniejsza część zwieracza dolnego. Od bocznej powierzchni chrząstki pierścieniowatej i łuku ścięgnistego łączącego ją z tarczowatą; obejmuje początek przełyku.",
+"nr": 2
+}
+],
+"en": "Inferior pharyngeal constrictor"
+},
+{
+"id": "p-zwieracz-srodkowy",
+"n": "zwieracz gardła środkowy",
+"la": "m. constrictor pharyngis medius",
+"typ": "miesien",
+"s": "146–148",
+"i": "Szeroki trójkąt: ściętym wierzchołkiem przy kości gnykowej, podstawą na środkowych 2/3 szwu gardła. Dolną połowę przykrywa zwieracz dolny. Między jego górnym brzegiem a zwieraczem górnym wchodzi do ściany gardła mięsień rylcowo-gardłowy.",
+"nr": 2,
+"c": [
+{
+"id": "p-m-chrzastkowo-gardlowy",
+"n": "mięsień chrząstkowo-gardłowy",
+"la": "m. chondropharyngeus",
+"en": "~Chondropharyngeal part of middle constrictor",
+"typ": "czesc",
+"s": "147",
+"i": "Górna część zwieracza środkowego, od rogu mniejszego kości gnykowej i przyległego więzadła rylcowo-gnykowego.",
+"nr": 1
+},
+{
+"id": "p-m-rozkowo-gardlowy",
+"n": "mięsień rożkowo-gardłowy",
+"la": "m. ceratopharyngeus",
+"en": "~Ceratopharyngeal part of middle constrictor",
+"typ": "czesc",
+"s": "147",
+"i": "Dolna część zwieracza środkowego, od rogu większego kości gnykowej.",
+"nr": 2
+}
+],
+"en": "Middle pharyngeal constrictor"
+},
+{
+"id": "p-zwieracz-gorny",
+"n": "zwieracz gardła górny",
+"la": "m. constrictor pharyngis superior",
+"typ": "miesien",
+"s": "148–149",
+"i": "Czworoboczny, położony najwyżej i najgłębiej; zajmuje górną 1/3 ściany. Zaczyna się czterema częściami, od wyrostka skrzydłowatego po język, kończy na szwie, prawie przy guzku gardłowym. Dolny brzeg sięga kątów żuchwy. Przylega do niego migdałek podniebienny.",
+"nr": 3,
+"c": [
+{
+"id": "p-m-skrzydlowo-gardlowy",
+"n": "mięsień skrzydłowo-gardłowy",
+"la": "m. pterygopharyngeus",
+"en": "~Pterygopharyngeal part of superior constrictor",
+"typ": "czesc",
+"s": "148",
+"i": "Najwyższa część zwieracza górnego: od tylnego brzegu blaszki przyśrodkowej wyrostka skrzydłowatego i haczyka skrzydłowego.",
+"nr": 1
+},
+{
+"id": "p-m-policzkowo-gardlowy",
+"n": "mięsień policzkowo-gardłowy",
+"la": "m. buccopharyngeus",
+"en": "~Buccopharyngeal part of superior constrictor",
+"typ": "czesc",
+"s": "148",
+"i": "Druga część, od szwu skrzydłowo-żuchwowego, naprzeciw mięśnia policzkowego. Od środka leży na niej migdałek podniebienny.",
+"nr": 2
+},
+{
+"id": "p-m-zuchwowo-gardlowy",
+"n": "mięsień żuchwowo-gardłowy",
+"la": "m. mylopharyngeus",
+"en": "~Mylopharyngeal part of superior constrictor",
+"typ": "czesc",
+"s": "148",
+"i": "Trzecia część, od tylnego końca kresy żuchwowo-gnykowej żuchwy.",
+"nr": 3
+},
+{
+"id": "p-m-jezykowo-gardlowy",
+"n": "mięsień językowo-gardłowy",
+"la": "m. glossopharyngeus",
+"en": "~Glossopharyngeal part of superior constrictor",
+"typ": "czesc",
+"s": "148",
+"i": "Najniższa część, od brzegu bocznego nasady języka, w przedłużeniu mięśnia poprzecznego języka.",
+"nr": 4
+},
+{
+"id": "p-wal-passavanta",
+"n": "wał Passavanta",
+"en": "~Passavant ridge",
+"typ": "fald",
+"s": "149",
+"i": "Poziome, półkoliste uwypuklenie tylnej ściany gardła, które zwieracz górny wytwarza podczas łykania. Opiera się o nie tylny brzeg podniebienia miękkiego i część nosowa zostaje odcięta od ustnej.",
+"nr": 5
+}
+],
+"en": "Superior pharyngeal constrictor"
+}
+],
+"en": "~Pharyngeal constrictors"
+},
+{
+"id": "p-dzwigacze-gardla",
+"n": "dźwigacze gardła",
+"la": "levatores pharyngis",
+"typ": "grupa",
+"s": "149–150",
+"i": "Mięśnie podłużne, najgłębsza warstwa mięśniówki, znacznie słabsze od zwieraczy. Mają punkt stały na czaszce, dlatego skracają gardło i je unoszą. Należą do nich: rylcowo-gardłowy oraz gardłowo-podniebienny razem z trąbkowo-gardłowym.",
+"x": [
+"p-m-gardlowo-podniebienny"
+],
+"c": [
+{
+"id": "p-m-rylcowo-gardlowy",
+"n": "mięsień rylcowo-gardłowy",
+"la": "m. stylopharyngeus",
+"typ": "miesien",
+"s": "149–150",
+"i": "U góry długi i okrągławy, u dołu szeroki i cienki. Od podstawy wyrostka rylcowatego biegnie ku dołowi i przyśrodkowo i między zwieraczem górnym a środkowym wchodzi w ścianę gardła. Kończy się w błonie włóknistej, w torebce migdałka, na chrząstce tarczowatej i pierścieniowatej oraz na nagłośni.",
+"nr": 1,
+"en": "Stylopharyngeus muscle"
+},
+{
+"id": "p-m-trabkowo-gardlowy",
+"n": "mięsień trąbkowo-gardłowy",
+"la": "m. salpingopharyngeus",
+"typ": "miesien",
+"s": "132, 149",
+"i": "Cienka część mięśnia gardłowo-podniebiennego, biegnie w fałdzie trąbkowo-gardłowym do dolnego końca blaszki przyśrodkowej chrząstki trąbki słuchowej.",
+"nr": 2,
+"x": [
+"p-m-gardlowo-podniebienny",
+"p-fald-trabkowo-gardlowy"
+],
+"en": "Salpingopharyngeus muscle"
+}
+],
+"en": "~Pharyngeal elevators"
+},
+{
+"id": "p-bukiet-riolana",
+"n": "bukiet Riolana",
+"en": "~Riolan bouquet",
+"typ": "miesien",
+"s": "114; 150",
+"i": "Trzy mięśnie rozchodzące się od wyrostka rylcowatego: rylcowo-językowy (najbardziej z przodu), rylcowo-gnykowy i rylcowo-gardłowy (najbardziej z tyłu). Biegną ku dołowi, do przodu i przyśrodkowo. Rylcowo-językowy i górna część rylcowo-gardłowego przechodzą między tętnicą szyjną zewnętrzną a wewnętrzną.",
+"x": [
+"p-m-rylcowo-jezykowy",
+"p-m-rylcowo-gardlowy"
+]
+},
+{
+"id": "p-szew-gardla",
+"n": "szew gardła",
+"la": "raphe pharyngis",
+"typ": "wiezadlo",
+"s": "145",
+"i": "Pośrodkowe pasmo łącznotkankowe tylnej ściany gardła, na którym schodzą się zwieracze obu stron. U góry przyczepia się do guzka gardłowego kości potylicznej.",
+"en": "Pharyngeal raphe"
+}
+]
+},
+{
+"id": "p-splot-gardlowy",
+"n": "splot gardłowy żylny",
+"la": "plexus pharyngeus",
+"en": "Pharyngeal plexus",
+"typ": "naczynie",
+"s": "154; V 485",
+"i": "Splot żył na zewnętrznej powierzchni gardła, z tyłu i z obu boków. Zbiera krew ze ściany gardła, z trąbki słuchowej i z podniebienia miękkiego z jego mięśniami. Odpływa żyłami gardłowymi do szyjnej wewnętrznej, a łączy się ze splotem skrzydłowym i splotami kręgowymi.",
+"nr": 8
+},
+{
+"id": "p-przestrzen-pozagardlowa",
+"n": "przestrzeń pozagardłowa",
+"la": "spatium retropharyngeale",
+"typ": "obszar",
+"s": "134, 153",
+"i": "Leży między gardłem a powięzią przedkręgową szyi. Wypełnia ją luźna tkanka łączna, dzięki której gardło może się przesuwać wzdłuż kręgosłupa. Ropa z ropnia pozagardłowego łatwo spływa tędy do śródpiersia tylnego.",
+"nr": 9,
+"en": "Retropharyngeal space"
+},
+{
+"id": "p-przestrzen-przygardlowa",
+"n": "przestrzeń przygardłowa",
+"la": "spatium parapharyngeale",
+"en": "~Parapharyngeal space",
+"typ": "obszar",
+"s": "128, 154",
+"i": "Łącznotkankowa przestrzeń bocznie od górnej części gardła. Biegną w niej tętnica szyjna wewnętrzna i, nieco bocznie i ku tyłowi, żyła szyjna wewnętrzna. Żadne z nich nie przylega bezpośrednio do ściany gardła.",
+"nr": 10
+}
+],
+"r": "gardlo"
+}
+]
+}

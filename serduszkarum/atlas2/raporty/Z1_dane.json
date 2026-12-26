@@ -1,0 +1,188 @@
+[
+ {
+  "id": "z-wypustowa-sutkowa",
+  "pole": "zesp",
+  "jest": [
+   "z-uszna-tylna"
+  ],
+  "ma_byc": [
+   "z-uszna-tylna",
+   "z-potyliczna"
+  ],
+  "strona": "464"
+ },
+ {
+  "id": "z-wypustowa-klykciowa",
+  "pole": "zesp",
+  "jest": [
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "ma_byc": [
+   "z-sploty-kregowe-zewnetrzne",
+   "z-kregowa"
+  ],
+  "strona": "464, 482"
+ },
+ {
+  "id": "z-skroniowa-przednia-srodkoscia",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "z-skroniowe-glebokie"
+  ],
+  "strona": "464"
+ },
+ {
+  "id": "z-zatoka-potyliczna",
+  "pole": "zesp",
+  "jest": [
+   "z-splyw-zatok",
+   "z-sploty-kregowe-wewnetrzne"
+  ],
+  "ma_byc": [
+   "z-splyw-zatok",
+   "z-sploty-kregowe-wewnetrzne",
+   "z-splot-podstawny"
+  ],
+  "strona": "470"
+ },
+ {
+  "id": "z-trzonow-kregow",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "strona": "512"
+ },
+ {
+  "id": "z-miedzykregowe",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "strona": "512"
+ },
+ {
+  "id": "z-sploty-kregowe-wewnetrzne",
+  "pole": "zesp",
+  "jest": [
+   "z-splot-podstawny",
+   "z-zatoka-potyliczna"
+  ],
+  "ma_byc": [
+   "z-splot-podstawny",
+   "z-zatoka-potyliczna",
+   "z-splot-kanalu-podjezykowego",
+   "z-kregowa"
+  ],
+  "strona": "511"
+ },
+ {
+  "id": "z-sploty-kregowe-zewnetrzne",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "z-sploty-kregowe-wewnetrzne",
+   "z-kregowa",
+   "z-szyjna-gleboka",
+   "z-potyliczna"
+  ],
+  "strona": "510"
+ },
+ {
+  "id": "z-oczna-dolna",
+  "pole": "zesp",
+  "jest": [
+   "z-splot-skrzydlowy"
+  ],
+  "ma_byc": [
+   "z-splot-skrzydlowy",
+   "z-oczna-gorna"
+  ],
+  "strona": "474"
+ },
+ {
+  "id": "z-srodkowa-siatkowki",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "z-oczna-gorna",
+   "z-oczna-dolna"
+  ],
+  "strona": "474"
+ },
+ {
+  "id": "z-splot-kanalu-podjezykowego",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "z-sploty-kregowe-wewnetrzne"
+  ],
+  "strona": "464"
+ },
+ {
+  "id": "z-oczna-gorna",
+  "pole": "i",
+  "jest": "Silniejszy pień oczodołu, w przybliżeniu odpowiada t. ocznej. Od przyśrodkowego kąta oczodołu ku tyłowi; od góry krzyżuje n. wzrokowy; przez szczelinę oczodołową górną do zatoki jamistej. Bez zastawek.",
+  "ma_byc": "Silniejszy pień oczodołu, w przybliżeniu odpowiada t. ocznej. Od przyśrodkowego kąta oczodołu (ż. nosowo-czołowa) ku tyłowi na granicy ściany przyśrodkowej i górnej; od góry krzyżuje n. wzrokowy, między nim a m. prostym górnym; przez szczelinę oczodołową górną, bocznie od pierścienia ścięgnistego wspólnego i nad nim, do zatoki jamistej. Bez zastawek.",
+  "strona": "473"
+ },
+ {
+  "id": "z-oczna-dolna",
+  "pole": "i",
+  "jest": "Słabsza; z sieci przedniej części dna oczodołu. Gałąź górna przez szczelinę oczodołową górną do zatoki jamistej, dolna przez szczelinę oczodołową dolną do splotu skrzydłowego.",
+  "ma_byc": "Słabsza; z sieci żylnej w przedniej części dna i ściany bocznej oczodołu, biegnie w jego dolnej części. Gałąź górna przez szczelinę oczodołową górną do zatoki jamistej (samodzielnie albo z ż. oczną górną), dolna przez szczelinę oczodołową dolną do splotu skrzydłowego. Przyjmuje żż. mięśniowe i żyły gałki ocznej.",
+  "strona": "473, 474"
+ },
+ {
+  "id": "z-srodkowa-siatkowki",
+  "pole": "i",
+  "jest": "Wychodzi z n. wzrokowego; przeważnie samodzielnie do zatoki jamistej.",
+  "ma_byc": "Wychodzi z n. wzrokowego zwykle nieco do przodu od t. środkowej siatkówki; przeważnie samodzielnie do zatoki jamistej. Liczne zespolenia z obiema żż. ocznymi.",
+  "strona": "474"
+ },
+ {
+  "id": "z-sploty-kregowe-zewnetrzne",
+  "pole": "i",
+  "jest": "Na powierzchni kręgosłupa; przedni słabszy, tylny silniejszy (zwłaszcza na szyi). Bez zastawek.",
+  "ma_byc": "Na powierzchni zewnętrznej kręgosłupa. Przedni (słabszy) obejmuje przednią powierzchnię trzonów, silniejszy tylko na szyi; tylny (silniejszy) leży na łukach, wyrostkach i więzadłach kręgów oraz między krótkimi mięśniami grzbietu. Łączą się ze splotami wewnętrznymi przez żż. trzonów i otwory w więzadłach żółtych. Bez zastawek.",
+  "strona": "509, 510"
+ },
+ {
+  "id": "z-sploty-kregowe-wewnetrzne",
+  "pole": "i",
+  "jest": "W kanale kręgowym między oponą twardą a okostną; przedni i tylny, po 2 pasma; od otworu wielkiego do kości krzyżowej; pierścienie żylne. Bez zastawek.",
+  "ma_byc": "W kanale kręgowym między oponą twardą a okostną; od otworu wielkiego prawie do wierzchołka kości krzyżowej. Przedni (obfitszy) na tylnej powierzchni trzonów, tylny na przedniej powierzchni łuków i więzadeł żółtych; każdy tworzy dwa podłużne pasma połączone poprzecznie w pierścienie żylne. Bez zastawek; odpowiadają położeniem zatokom opony twardej.",
+  "strona": "510–512"
+ },
+ {
+  "id": "z-trzonow-kregow",
+  "pole": "i",
+  "jest": "W kanałach istoty gąbczastej trzonów; do splotu wewnętrznego przedniego.",
+  "ma_byc": "W kanałach istoty gąbczastej trzonów (jak żż. śródkościa); promienisto z obwodu trzonu do środka jego tylnej powierzchni, do poprzecznych połączeń splotu wewnętrznego przedniego. Do przodu zespalają się ze splotem zewnętrznym przednim.",
+  "strona": "511, 512"
+ },
+ {
+  "id": "z-miedzykregowe",
+  "pole": "i",
+  "jest": "W otworach międzykręgowych przy nerwach rdzeniowych; zastawki.",
+  "ma_byc": "W otworach międzykręgowych, przeważnie jako sploty po przedniej stronie nerwów rdzeniowych. Przyjmują żż. rdzeniowe i sploty wewnętrzne; z zastawkami. Jako gałęzie rdzeniowe uchodzą na szyi do żż. kręgowych, na tułowiu do żż. międzyżebrowych tylnych, lędźwiowych lub krzyżowych bocznych.",
+  "strona": "512"
+ },
+ {
+  "id": "z-zatoka-skalista-gorna",
+  "pole": "i",
+  "jest": "Tylny górny odpływ zatoki jamistej; wzdłuż górnej krawędzi części skalistej w przyczepie namiotu; do początku zatoki esowatej. Łączy grupę dolną zatok z górną.",
+  "ma_byc": "Tylny górny odpływ zatoki jamistej; wzdłuż górnej krawędzi części skalistej w przyczepie namiotu móżdżku; do początku zatoki esowatej, czasem do poprzecznej. Łączy grupę dolną zatok z górną.",
+  "strona": "472"
+ },
+ {
+  "id": "z-zatoka-potyliczna",
+  "pole": "i",
+  "jest": "Mała; w umocowanym brzegu sierpa móżdżku od spływu zatok ku otworowi wielkiemu; zatoki brzeżne obejmują otwór wielki i uchodzą do opuszki górnej. Łączy się ze splotem podstawnym i splotami kręgowymi.",
+  "ma_byc": "Mała, nieparzysta lub parzysta; w umocowanym brzegu sierpa móżdżku wzdłuż grzebienia potylicznego wewnętrznego, od spływu zatok ku otworowi wielkiemu. Przed nim dzieli się na dwie zatoki brzeżne, które obejmują otwór i uchodzą do opuszki górnej ż. szyjnej wewnętrznej wprost albo przez zatokę esowatą.",
+  "strona": "470"
+ }
+]

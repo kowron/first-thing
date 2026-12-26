@@ -1,0 +1,937 @@
+[
+ {
+  "z": "T9",
+  "id": "t-udowa",
+  "pole": "s",
+  "jest": "418–419, 430–431",
+  "ma_byc": "418–431",
+  "strona": "418–431",
+  "uwaga": "zakres niepełny: przebieg i gałęzie są na s. 420–430",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-podkolanowa",
+  "pole": "s",
+  "jest": "431–432, 435–436",
+  "ma_byc": "431–436",
+  "strona": "431–436",
+  "uwaga": "zakres niepełny: tętnice kolana i sieć stawowa na s. 432–434",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-gleboka-uda",
+  "pole": "i",
+  "jest": "Główne naczynie odżywcze uda.",
+  "ma_byc": "Główne naczynie odżywcze uda. Odchodzi 3–6 cm poniżej więzadła pachwinowego z tylno-bocznego obwodu t. udowej; biegnie za m. przywodzicielem długim, przed krótkim. Kończy się jako t. przeszywająca trzecia.",
+  "strona": "423",
+  "uwaga": "uzupełnienie przebiegu",
+  "ok": false
+ },
+ {
+  "z": "K5",
+  "id": "t-gleboka-uda",
+  "pole": "i",
+  "jest": "Główne naczynie odżywcze uda.",
+  "ma_byc": "Główne naczynie odżywcze uda. Odchodzi 3–6 cm poniżej więzadła pachwinowego z tylno-bocznego obwodu t. udowej; biegnie za m. przywodzicielem długim, przed krótkim. Kończy się przeważnie jako t. przeszywająca trzecia.",
+  "strona": "423, 428",
+  "uwaga": "zamiast wpisu T9: książka: „przeważnie” – przy innej liczbie tt. przeszywających koniec jest inny",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-okalajaca-udo-boczna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Silniejsza od przyśrodkowej. Biegnie w bok pod m. krawieckim i m. prostym uda; dzieli się na gałąź wstępującą, poprzeczną przednią i zstępującą. Zaopatruje głównie m. czworogłowy, a także staw biodrowy; gałąź zstępująca dochodzi do sieci stawowej kolana.",
+  "strona": "424, 434",
+  "uwaga": "brak opisu",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-okalajaca-udo-przysrodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Biegnie za t. i ż. udową, na górnym brzegu m. łonowego dzieli się na gałąź powierzchowną i silniejszą głęboką. Zaopatruje przywodziciele i zginacze uda oraz większą część głowy i szyjki kości udowej.",
+  "strona": "424, 426–428",
+  "uwaga": "brak opisu",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "tt-przeszywajace",
+  "pole": "i",
+  "jest": "Trzy; trzecia jest gałęzią końcową.",
+  "ma_byc": "Najczęściej trzy (2–5); trzecia jest gałęzią końcową t. głębokiej uda. Przechodzą na tył uda pod łukami ścięgnistymi przywodzicieli przy kresie chropawej. Pierwsza jest najsilniejsza. Zespalają się ze sobą w łańcuch od okolicy pośladkowej do dołu podkolanowego.",
+  "strona": "428, 430",
+  "uwaga": "liczba jest zmienna; dodany przebieg",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-zstepujaca-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi w kanale przywodzicieli i przebija jego przednią ścianę razem z n. udowo-goleniowym. Dzieli się na gałąź udowo-goleniową i gałęzie stawowe (głęboką i powierzchowną) do sieci stawowej kolana.",
+  "strona": "430",
+  "uwaga": "brak opisu",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-gorna-przysrodkowa-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Biegnie przy kości nad kłykciem przyśrodkowym, przykryta mm. półścięgnistym i półbłoniastym; do sieci stawowej kolana i sieci rzepki. Zespala się z t. zstępującą kolana.",
+  "strona": "432–433",
+  "uwaga": "brak opisu",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-gorna-boczna-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Większa od górnej przyśrodkowej, odchodzi nieco niżej. Biegnie przy kości nad kłykciem bocznym, pod m. dwugłowym uda; do sieci stawowej kolana.",
+  "strona": "433",
+  "uwaga": "brak opisu",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-dolna-przysrodkowa-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Biegnie wzdłuż górnego brzegu m. podkolanowego, przykryta głową przyśrodkową m. brzuchatego, potem między piszczelą a więzadłem pobocznym piszczelowym; do sieci stawowej kolana.",
+  "strona": "433",
+  "uwaga": "brak opisu",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-dolna-boczna-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieco słabsza od dolnej przyśrodkowej. Biegnie na m. podkolanowym pod głową boczną m. brzuchatego, powyżej głowy strzałki zawraca do przodu pod więzadłem pobocznym strzałkowym; do sieci stawowej kolana.",
+  "strona": "433–434",
+  "uwaga": "brak opisu",
+  "ok": false
+ },
+ {
+  "z": "K5",
+  "id": "t-dolna-boczna-kolana",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Nieco słabsza od dolnej przyśrodkowej. Biegnie na m. podkolanowym, przykryta m. podeszwowym i głową boczną m. brzuchatego; powyżej głowy strzałki zawraca do przodu pod więzadłem pobocznym strzałkowym; do sieci stawowej kolana.",
+  "strona": "433–434",
+  "uwaga": "zamiast wpisu T9: dopisany m. podeszwowy",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-wsteczna-piszczelowa-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Niewielka, często nie występuje. Odchodzi przed przejściem t. piszczelowej przedniej przez błonę międzykostną; biegnie w górę na strzałce do stawu piszczelowo-strzałkowego i sieci stawowej kolana.",
+  "strona": "438",
+  "uwaga": "brak opisu",
+  "ok": false
+ },
+ {
+  "z": "K5",
+  "id": "t-wsteczna-piszczelowa-tylna",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Niewielka, bardzo często nie występuje. Odchodzi przed przejściem t. piszczelowej przedniej przez błonę międzykostną; biegnie w górę na strzałce do stawu piszczelowo-strzałkowego i sieci stawowej kolana.",
+  "strona": "438",
+  "uwaga": "zamiast wpisu T9: książka: „bardzo często”",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "t-wsteczna-piszczelowa-przednia",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi zaraz po przejściu t. piszczelowej przedniej przez błonę międzykostną; biegnie w górę na kłykciu bocznym piszczeli, między włóknami m. piszczelowego przedniego, do sieci stawowej kolana.",
+  "strona": "438",
+  "uwaga": "brak opisu",
+  "ok": true
+ },
+ {
+  "z": "T9",
+  "id": "g-okalajaca-strzalke",
+  "pole": "i",
+  "jest": "Do sieci stawowej kolana.",
+  "ma_byc": "Biegnie w bok ku głowie strzałki; oddaje gałęzie do mm. płaszczkowatego i strzałkowego długiego; zespala się z t. dolną boczną kolana. Do sieci stawowej kolana.",
+  "strona": "440",
+  "uwaga": "uzupełnienie",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-piszczelowa-przednia",
+  "pole": "s",
+  "jest": "436, 439",
+  "ma_byc": "436, 438–439, 443",
+  "strona": "436, 438, 443",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-piszczelowa-przednia",
+  "pole": "i",
+  "jest": "Przednia gałąź końcowa t. podkolanowej; przez górny otwór błony międzykostnej goleni do przodu. Biegnie po przedniej powierzchni błony międzykostnej, wzdłuż bocznego brzegu m. piszczelowego przedniego. Zaopatruje prostowniki goleni i mm. strzałkowe. Na wysokości troczka dolnego prostowników (szczelina stawu skokowego górnego) przechodzi w t. grzbietową stopy.",
+  "ma_byc": "Przednia gałąź końcowa t. podkolanowej; przez górny otwór błony międzykostnej goleni do przodu. Biegnie po przedniej powierzchni błony międzykostnej, wzdłuż bocznego brzegu m. piszczelowego przedniego: u góry bliżej strzałki, ku dołowi zbliża się do piszczeli i u dołu leży na jej końcu dalszym. Zaopatruje prostowniki goleni i mm. strzałkowe. Na wysokości troczka dolnego prostowników (szczelina stawu skokowego górnego) przechodzi w t. grzbietową stopy.",
+  "strona": "436, 438, 443",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-piszczelowa-przednia--gg-miesniowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Liczne; do prostowników goleni i mm. strzałkowych. Niektóre przechodzą przez błonę międzykostną i zespalają się z gałęziami t. piszczelowej tylnej i strzałkowej.",
+  "strona": "438",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-kostkowa-przednia-przysrodkowa",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi nieco powyżej stawu skokowego górnego lub na jego poziomie; pod ścięgnem m. piszczelowego przedniego na kostkę przyśrodkową – do sieci kostki przyśrodkowej.",
+  "strona": "438",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-kostkowa-przednia-boczna",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi zwykle nieco wyżej niż przyśrodkowa; pod ścięgnem prostownika długiego palców na kostkę boczną. Łączy się z gałęzią przeszywającą t. strzałkowej – sieć kostki bocznej.",
+  "strona": "438–439",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-piszczelowa-tylna",
+  "pole": "s",
+  "jest": "439, 443",
+  "ma_byc": "439–440, 442–444",
+  "strona": "439–440, 442–444",
+  "ok": false
+ },
+ {
+  "z": "K5",
+  "id": "t-piszczelowa-tylna",
+  "pole": "s",
+  "jest": "439, 443",
+  "ma_byc": "439–444",
+  "strona": "439–444",
+  "uwaga": "zamiast wpisu T10: na s. 441 są jej gg. piętowe, więc zakres ciągły",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-piszczelowa-tylna",
+  "pole": "i",
+  "jest": "Silniejsza gałąź końcowa i właściwe przedłużenie t. podkolanowej. Biegnie na głębokich zginaczach goleni. Zaopatruje zginacze goleni, mm. strzałkowe, obie kości goleni. Za kostką przyśrodkową, w przejściu na podeszwę, dzieli się na t. podeszwową przyśrodkową i boczną.",
+  "ma_byc": "Zwykle silniejsza gałąź końcowa i właściwe przedłużenie t. podkolanowej. Biegnie na głębokich zginaczach goleni, w rynience między zginaczem długim palców (przyśrodkowo) a zginaczem długim palucha (bocznie). Zaopatruje zginacze goleni, mm. strzałkowe, obie kości goleni. Za kostką przyśrodkową, na przyśrodkowej powierzchni kości piętowej, dzieli się na t. podeszwową przyśrodkową i boczną.",
+  "strona": "439–440, 442–444",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-strzalkowa",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440, 442",
+  "strona": "440, 442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-strzalkowa",
+  "pole": "i",
+  "jest": "Główna i silna gałąź t. piszczelowej tylnej; ku dołowi wzdłuż strzałki.",
+  "ma_byc": "Główna i silna gałąź t. piszczelowej tylnej; odchodzi około 5 cm poniżej rozdwojenia t. podkolanowej. Biegnie skośnie na m. piszczelowym tylnym, potem ku dołowi wzdłuż przyśrodkowej powierzchni strzałki, przykryta zginaczem długim palucha; nad kostką boczną leży powierzchownie, bocznie od ścięgna Achillesa.",
+  "strona": "440, 442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-odzywcza-strzalki",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Z części środkowej goleni; ku dołowi do kanału odżywczego strzałki.",
+  "strona": "440, 442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "g-przeszywajaca",
+  "pole": "i",
+  "jest": "Przez błonę międzykostną na stronę przednią goleni.",
+  "ma_byc": "Przez błonę międzykostną, powyżej więzozrostu piszczelowo-strzałkowego, na stronę przednią goleni; zespala się z t. kostkową przednią boczną.",
+  "strona": "440, 442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "g-laczaca",
+  "pole": "i",
+  "jest": "Zespala się z t. piszczelową tylną.",
+  "ma_byc": "Z końcowego odcinka t. strzałkowej, poprzecznie pod ścięgnem zginacza długiego palucha; zespala się z t. piszczelową tylną.",
+  "strona": "440, 442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "g-kostki-bocznej",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Niewielka, często z gałęzi łączącej; do sieci kostki bocznej.",
+  "strona": "442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-strzalkowa--gg-pietowe",
+  "pole": "i",
+  "jest": "Gałęzie końcowe.",
+  "ma_byc": "Gałęzie końcowe; na bocznej powierzchni kości piętowej, wspólnie z gg. piętowymi t. piszczelowej tylnej tworzą sieć piętową.",
+  "strona": "442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-odzywcza-piszczeli",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Ku dołowi i przyśrodkowo; wnika do kanału odżywczego nieco poniżej kresy m. płaszczkowatego.",
+  "strona": "440",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "g-kostki-przysrodkowej",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Obejmuje od tyłu kostkę przyśrodkową, biegnąc pod ścięgnami m. piszczelowego tylnego i zginacza długiego palców; z t. kostkową przednią przyśrodkową tworzy sieć kostki przyśrodkowej.",
+  "strona": "440",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-piszczelowa-tylna--gg-pietowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzą u samego podziału końcowego; do skóry i tkanki tłuszczowej przyśrodkowej powierzchni kości piętowej, tworzą sieć piętową.",
+  "strona": "441",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-piszczelowa-tylna--gg-miesniowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Do m. płaszczkowatego i głębokich zginaczy goleni.",
+  "strona": "442",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-grzbietowa-stopy",
+  "pole": "s",
+  "jest": "444, 446–448",
+  "ma_byc": "444, 446–448, 453–454",
+  "strona": "444",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-grzbietowa-stopy",
+  "pole": "i",
+  "jest": "Przedłużenie t. piszczelowej przedniej; od troczka dolnego prostowników do bliższego końca I przestrzeni międzykostnej śródstopia. Leży bocznie od ścięgna prostownika długiego palucha; tętno dobrze wyczuwalne.",
+  "ma_byc": "Przedłużenie t. piszczelowej przedniej; od troczka dolnego prostowników do bliższego końca I przestrzeni międzykostnej śródstopia. Leży na kościach i więzadłach grzbietu stopy, bocznie od ścięgna prostownika długiego palucha; pod koniec krzyżuje ją prostownik krótki palucha. Tętno dobrze wyczuwalne.",
+  "strona": "444",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "tt-przysrodkowe-stepu",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "2–3 małe naczynia do brzegu przyśrodkowego stopy; łączą się z siecią kostki przyśrodkowej.",
+  "strona": "446",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-boczna-stepu",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi nieco poniżej troczka dolnego prostowników; przykryta prostownikiem krótkim palców biegnie do podstawy V kości śródstopia i łączy się z końcem t. łukowatej. Współtworzy sieć grzbietową stopy.",
+  "strona": "446",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-lukowata",
+  "pole": "i",
+  "jest": "Największa gałąź.",
+  "ma_byc": "Największa gałąź. Około 1 cm do przodu od stawów stępowo-śródstopnych biegnie w bok na podstawach kości śródstopia, pod prostownikiem krótkim palców, i łączy się z t. boczną stępu.",
+  "strona": "446",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "tt-grzbietowe-srodstopia",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Zwykle trzy: w 2., 3. i 4. przestrzeni międzykostnej, na mm. międzykostnych grzbietowych. Oddają gg. przeszywające do tt. podeszwowych śródstopia.",
+  "strona": "446",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-grzbietowa-i-srodstopia",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Gałąź końcowa, największa z tt. grzbietowych śródstopia; w I przestrzeni międzykostnej. Jedna gałąź pod ścięgnem prostownika długiego palucha do przyśrodkowego brzegu palucha, druga do przyległych brzegów palucha i II palca.",
+  "strona": "446–447",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "g-zatoki-stepu",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Przez zatokę stępu, między kością skokową a piętową; łączy się z t. piszczelową tylną lub podeszwową przyśrodkową. Często odchodzi z t. kostkowej przedniej bocznej lub bocznej stępu.",
+  "strona": "448",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-podeszwowa-przysrodkowa",
+  "pole": "s",
+  "jest": "444, 448",
+  "ma_byc": "448–449",
+  "strona": "448–449",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-podeszwowa-przysrodkowa--g-powierzchowna",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Wzdłuż przyśrodkowego brzegu odwodziciela palucha do podstawy palucha.",
+  "strona": "448",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-podeszwowa-przysrodkowa--g-gleboka",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Silniejsza; głębiej i bardziej bocznie. U podstawy palucha zwykle rozdwaja się na tętnicę przyśrodkowego brzegu palucha i gałąź łączącą się z t. podeszwową I śródstopia.",
+  "strona": "449",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "t-podeszwowa-boczna",
+  "pole": "i",
+  "jest": "Silniejsza gałąź końcowa, właściwe przedłużenie t. piszczelowej tylnej; łukiem ku bokowi, przy podstawie V kości śródstopia zawraca przyśrodkowo w łuk podeszwowy.",
+  "ma_byc": "Silniejsza gałąź końcowa, właściwe przedłużenie t. piszczelowej tylnej; łukiem ku bokowi, między zginaczem krótkim palców a m. czworobocznym podeszwy. Nieco poniżej podstawy V kości śródstopia zawraca przyśrodkowo i w głąb, przechodząc w łuk podeszwowy.",
+  "strona": "449",
+  "ok": false
+ },
+ {
+  "z": "K5",
+  "id": "t-podeszwowa-boczna",
+  "pole": "i",
+  "jest": "Silniejsza gałąź końcowa, właściwe przedłużenie t. piszczelowej tylnej; łukiem ku bokowi, przy podstawie V kości śródstopia zawraca przyśrodkowo w łuk podeszwowy.",
+  "ma_byc": "Zwykle silniejsza gałąź końcowa, właściwe przedłużenie t. piszczelowej tylnej; łukiem ku bokowi, między zginaczem krótkim palców a m. czworobocznym podeszwy. Nieco poniżej podstawy V kości śródstopia zawraca przyśrodkowo i w głąb, przechodząc w łuk podeszwowy.",
+  "strona": "449",
+  "uwaga": "zamiast wpisu T10: książka: „przeważnie silniejsza” (w 20% silniejsza jest przyśrodkowa, s. 448)",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "luk-podeszwowy",
+  "pole": "s",
+  "jest": "449, 453",
+  "ma_byc": "449, 452–453",
+  "strona": "449, 452",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "luk-podeszwowy",
+  "pole": "i",
+  "jest": "T. podeszwowa boczna + gałąź podeszwowa głęboka t. grzbietowej stopy. Odpowiada łukowi dłoniowemu głębokiemu; leży głęboko, na podstawach kości śródstopia i mm. międzykostnych.",
+  "ma_byc": "T. podeszwowa boczna + gałąź podeszwowa głęboka t. grzbietowej stopy. Odpowiada łukowi dłoniowemu głębokiemu; leży głęboko, między częściami bliższymi II–IV kości śródstopia i mm. międzykostnymi a głową skośną przywodziciela palucha.",
+  "strona": "449, 452",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "tt-podeszwowe-srodstopia",
+  "pole": "i",
+  "jest": "I–IV.",
+  "ma_byc": "I–IV; między kośćmi śródstopia, po stronie grzbietowej głowy poprzecznej przywodziciela palucha.",
+  "strona": "452",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "tt-podeszwowe-palcow",
+  "pole": "i",
+  "jest": "U podstaw członków bliższych palców każda t. podeszwowa śródstopia rozdwaja się na dwie tt. podeszwowe palców; przebieg jak na palcach ręki.",
+  "ma_byc": "U podstaw członków bliższych każda t. podeszwowa śródstopia rozdwaja się na dwie tt. podeszwowe palców; przebieg jak na palcach ręki. Brzeg przyśrodkowy palucha: z g. głębokiej t. podeszwowej przyśrodkowej; brzeg boczny V palca: z końca t. podeszwowej bocznej.",
+  "strona": "452",
+  "ok": true
+ },
+ {
+  "z": "T10",
+  "id": "luk-podeszwowy--gg-przeszywajace",
+  "pole": "i",
+  "jest": "Łączą tt. śródstopia grzbietowe z podeszwowymi.",
+  "ma_byc": "Łączą tt. śródstopia grzbietowe z podeszwowymi: tylne w częściach bliższych przestrzeni międzykostnych (pierwszą jest g. podeszwowa głęboka), przednie – słabsze – w częściach dalszych.",
+  "strona": "453",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-grzbietowe-palcow-stopy",
+  "pole": "i",
+  "jest": "Na poziomie dalszego końca przestrzeni międzykostnej śródstopia każda t. grzbietowa śródstopia rozdwaja się na dwie tt. grzbietowe palców.",
+  "ma_byc": "Na poziomie dalszego końca przestrzeni międzykostnej śródstopia każda t. grzbietowa śródstopia rozdwaja się na dwie tt. grzbietowe palców. Są słabe i nie zaopatrują całego palca: środkowe i dalsze członki zaopatrują tt. podeszwowe palców.",
+  "strona": "446, 453",
+  "uwaga": "uzupełnienie",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-podeszwowa-przysrodkowa",
+  "pole": "i",
+  "jest": "Słabsza gałąź końcowa; wzdłuż przyśrodkowego brzegu podeszwy, ku paluchowi.",
+  "ma_byc": "Zwykle słabsza gałąź końcowa; wzdłuż przyśrodkowego brzegu podeszwy, ku paluchowi. Dzieli się na gałąź powierzchowną i głęboką.",
+  "strona": "448",
+  "uwaga": "książka: „przeważnie” słabsza (w 20% silniejsza)",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-lydkowe",
+  "pole": "i",
+  "jest": "Dwie dolne gałęzie mięśniowe; do m. brzuchatego łydki.",
+  "ma_byc": "Zwykle dwie dolne gałęzie mięśniowe; między głowami m. brzuchatego łydki, do obu tych głów.",
+  "strona": "432, 434",
+  "uwaga": "książka: „zwykle dwie”",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-srodkowa-kolana",
+  "pole": "i",
+  "jest": "Do torebki stawu kolanowego (więzadła krzyżowe, ciało tłuszczowe); jedyna z tętnic kolana nie bierze udziału w sieci stawowej.",
+  "ma_byc": "Do torebki stawu kolanowego (więzadła krzyżowe, ciało tłuszczowe), od tyłu, nad więzadłem podkolanowym skośnym; jedyna z tętnic kolana nie bierze udziału w sieci stawowej.",
+  "strona": "432–433",
+  "uwaga": "uzupełnienie: miejsce wejścia do stawu",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-gleboka-uda",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "420, 422–424",
+  "strona": "420, 422–424",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-okalajaca-udo-boczna",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "424",
+  "strona": "424",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-okalajaca-udo-przysrodkowa",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "424, 426–428",
+  "strona": "424, 426–428",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-przeszywajace",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "428, 430",
+  "strona": "428, 430",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-zstepujaca-kolana",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "430",
+  "strona": "430",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-gorna-przysrodkowa-kolana",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "432–433",
+  "strona": "432–433",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-gorna-boczna-kolana",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "433",
+  "strona": "433",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-srodkowa-kolana",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "433",
+  "strona": "433",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-dolna-przysrodkowa-kolana",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "433",
+  "strona": "433",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-dolna-boczna-kolana",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "433–434",
+  "strona": "433–434",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-lydkowe",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "432, 434",
+  "strona": "432, 434",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-wsteczna-piszczelowa-tylna",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "438",
+  "strona": "438",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-wsteczna-piszczelowa-przednia",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "438",
+  "strona": "438",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-piszczelowa-przednia--gg-miesniowe",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "438",
+  "strona": "438",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-kostkowa-przednia-przysrodkowa",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "438",
+  "strona": "438",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-kostkowa-przednia-boczna",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "438–439",
+  "strona": "438–439",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-przysrodkowe-stepu",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446",
+  "strona": "446",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-boczna-stepu",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446",
+  "strona": "446",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-lukowata",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446",
+  "strona": "446",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-grzbietowe-srodstopia",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446",
+  "strona": "446",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-grzbietowe-palcow-stopy",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446, 453",
+  "strona": "446, 453",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-grzbietowa-i-srodstopia",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446–447",
+  "strona": "446–447",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "g-podeszwowa-gleboka",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446–447",
+  "strona": "446–447",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "g-zatoki-stepu",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "448",
+  "strona": "448",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-odzywcza-strzalki",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440, 442",
+  "strona": "440, 442",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "g-przeszywajaca",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440, 442",
+  "strona": "440, 442",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "g-laczaca",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440, 442",
+  "strona": "440, 442",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "g-kostki-bocznej",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440, 442",
+  "strona": "440, 442",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-strzalkowa--gg-pietowe",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440, 442",
+  "strona": "440, 442",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "g-okalajaca-strzalke",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440",
+  "strona": "440",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-odzywcza-piszczeli",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440",
+  "strona": "440",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "g-kostki-przysrodkowej",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440",
+  "strona": "440",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-piszczelowa-tylna--gg-pietowe",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "441",
+  "strona": "441",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-piszczelowa-tylna--gg-miesniowe",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "442",
+  "strona": "442",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-podeszwowa-przysrodkowa--g-powierzchowna",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "448",
+  "strona": "448",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "t-podeszwowa-przysrodkowa--g-gleboka",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "449",
+  "strona": "449",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-podeszwowe-srodstopia",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "452",
+  "strona": "452",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "tt-podeszwowe-palcow",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "452–453",
+  "strona": "452–453",
+  "uwaga": "brak stron",
+  "ok": true
+ },
+ {
+  "z": "K5",
+  "id": "luk-podeszwowy--gg-przeszywajace",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "446, 453",
+  "strona": "446, 453",
+  "uwaga": "brak stron",
+  "ok": true
+ }
+]

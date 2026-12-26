@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 758" role="img" aria-label="Żyła wrotna – korzenie i zespolenia z żyłami głównymi">
+<title>Żyła wrotna – korzenie i zespolenia z żyłami głównymi</title>
+<path d="M40 70C80 60 170 62 214 72C228 78 230 110 226 136C222 160 196 172 160 172C110 174 60 168 36 150C24 136 26 84 40 70Z" stroke="currentColor" stroke-opacity=".35" stroke-width="1" stroke-linejoin="round" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M232 4L232 104Q232 112 242 112Q252 112 252 104L252 4" stroke="currentColor" stroke-opacity=".35" stroke-width="1" stroke-linejoin="round" style="fill:var(--fig-soft,#f3e7df)"/>
+<rect x="306" y="280" width="68" height="25" rx="9" stroke="currentColor" stroke-opacity=".35" stroke-width="1" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M188 700L188 630Q188 620 197 620L215 620Q224 620 224 630L224 700" stroke="currentColor" stroke-opacity=".35" stroke-width="1" stroke-linejoin="round" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M12 724L12 14" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M72 78C56 70 36 66 14 62" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M104 74C80 60 44 52 14 46" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"><path d="M176 292L166 170L166 152" stroke-width="8"/><path d="M166 154C152 138 130 128 96 128" stroke-width="5"/><path d="M166 154C180 138 192 128 208 128" stroke-width="5"/><path d="M176 352L176 292" stroke-width="6.5"/><path d="M302 292L176 292" stroke-width="5"/><path d="M206 640L206 292" stroke-width="3.4"/><path d="M169.8 216C161.8 218 156.8 222 151.8 226" stroke-width="2.2"/><path d="M172.7 252C164.7 254 159.7 258 154.7 262" stroke-width="2.2"/><path d="M254 424L254 300A8 8 0 0 0 254 284L254 236C254 212 230 206 219 186C213 174 213 150 208 130" stroke-width="2.2"/><path d="M167.6 190L214.5 190A7 7 0 0 1 228.5 190L228 190C236 190 240 186 240 178L240 132" stroke-width="2.4"/><path d="M176 352C176 372 150 380 116 380L72 380" stroke-width="2.4"/></g><g style="fill:var(--fig-ven,#3f6c9c)"><path d="M170.6 226L178.4 238.1L164.9 239.3Z"/><path d="M110 128.4L119.3 124.2L118.6 133.8Z"/><path d="M196 129.6L187.8 135.6L186.4 126.1Z"/><path d="M176 318L182 329.2L170 329.2Z"/><path d="M226 292L235.8 286.8L235.8 297.2Z"/><path d="M206 330L210 337.5L202 337.5Z"/><path d="M206 590L210 597.5L202 597.5Z"/><path d="M173.6 190L180.5 186.3L180.5 193.7Z"/><path d="M254 330L257.5 336.6L250.5 336.6Z"/><path d="M150 377.5L144 382.5L142.5 375.3Z"/></g>
+<g opacity=".45"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"><path d="M176 292L166 170L166 152" stroke-width="8"/><path d="M166 154C152 138 130 128 96 128" stroke-width="5"/><path d="M166 154C180 138 192 128 208 128" stroke-width="5"/><path d="M176 352L176 292" stroke-width="6.5"/><path d="M302 292L176 292" stroke-width="5"/><path d="M206 640L206 292" stroke-width="3.4"/><path d="M169.8 216C161.8 218 156.8 222 151.8 226" stroke-width="2.2"/><path d="M172.7 252C164.7 254 159.7 258 154.7 262" stroke-width="2.2"/><path d="M254 424L254 300A8 8 0 0 0 254 284L254 236C254 212 230 206 219 186C213 174 213 150 208 130" stroke-width="2.2"/><path d="M167.6 190L214.5 190A7 7 0 0 1 228.5 190L228 190C236 190 240 186 240 178L240 132" stroke-width="2.4"/><path d="M176 352C176 372 150 380 116 380L72 380" stroke-width="2.4"/></g><g fill="currentColor"><path d="M170.6 226L178.4 238.1L164.9 239.3Z"/><path d="M110 128.4L119.3 124.2L118.6 133.8Z"/><path d="M196 129.6L187.8 135.6L186.4 126.1Z"/><path d="M176 318L182 329.2L170 329.2Z"/><path d="M226 292L235.8 286.8L235.8 297.2Z"/><path d="M206 330L210 337.5L202 337.5Z"/><path d="M206 590L210 597.5L202 597.5Z"/><path d="M173.6 190L180.5 186.3L180.5 193.7Z"/><path d="M254 330L257.5 336.6L250.5 336.6Z"/><path d="M150 377.5L144 382.5L142.5 375.3Z"/></g></g>
+<path d="M240 132L240 126C240 116 268 118 268 104L268 16" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M254 424L254 446" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M254 446L246 458M254 446L262 458" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M72 380L56 380C46 380 40 386 40 396L40 500C40 512 30 518 14 522" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M206 640L206 664C206 678 196 684 180 684L44 684C30 684 20 676 14 664" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M12 6L18.8 18.8L5.2 18.8Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M12 610L18.8 622.8L5.2 622.8Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M12 250L18.8 262.8L5.2 262.8Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="176" cy="292" r="3.4" fill="currentColor"/>
+<path d="M240 122L243 127.7L237 127.7Z" fill="currentColor"/>
+<path d="M240 142L237 136.3L243 136.3Z" fill="currentColor"/>
+<path d="M268 78L271.7 84.9L264.3 84.9Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M268 42L271.7 48.9L264.3 48.9Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M268 8L271.7 14.9L264.3 14.9Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="268" cy="133.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<path d="M254 434L251 428.3L257 428.3Z" fill="currentColor"/>
+<path d="M254 414L257 419.7L251 419.7Z" fill="currentColor"/>
+<circle cx="254" cy="424" r="2.6" fill="currentColor"/>
+<circle cx="267" cy="383.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<path d="M54 380L59.7 377L59.7 383Z" fill="currentColor"/>
+<path d="M74 380L68.3 383L68.3 377Z" fill="currentColor"/>
+<path d="M40 452L36.3 445.1L43.7 445.1Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M40 508L36.3 501.1L43.7 501.1Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="31" cy="345.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<path d="M206 654L203 648.3L209 648.3Z" fill="currentColor"/>
+<path d="M206 634L209 639.7L203 639.7Z" fill="currentColor"/>
+<path d="M120 684L126.9 680.3L126.9 687.7Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M34 682.5L41.4 680.1L40.2 687.3Z" style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="245" cy="635.5" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<path d="M186 273L186 268L246 268L246 273" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="none" stroke-linecap="round" stroke-width="5"><path d="M26 12L46 12" style="stroke:var(--fig-ven,#3f6c9c)"/><path d="M26 12L46 12" stroke="currentColor" opacity=".45"/><path d="M26 28L46 28" style="stroke:var(--fig-ven,#3f6c9c)"/></g>
+<text x="44" y="92" font-size="13.5" font-weight="700" fill="currentColor">wątroba</text>
+<text x="246.5" y="54" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle" transform="rotate(-90 246.5 54)">przełyk</text>
+<text x="340" y="297.4" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle">śledziona</text>
+<text x="232" y="694" font-size="13.5" font-weight="700" fill="currentColor">odbytnica</text>
+<text x="86" y="51" font-size="12.5" font-weight="500" fill="currentColor">żż. wątrobowe</text>
+<text x="22" y="566" font-size="13.5" font-weight="700" fill="currentColor"><tspan x="22">ż. główna</tspan><tspan x="22" dy="15">dolna</tspan></text>
+<text x="276" y="100" font-size="12.5" font-weight="500" fill="currentColor">żż. przełykowe</text>
+<text x="276" y="64" font-size="12.5" font-weight="500" fill="currentColor">żż. nieparzyste</text>
+<text x="276" y="28" font-size="12.5" font-weight="500" fill="currentColor">ż. główna górna</text>
+<text x="268" y="137.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">1</text>
+<text x="282" y="138" font-size="13.5" font-weight="700" fill="currentColor">przełykowe</text>
+<text x="282" y="151" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">żylaki przełyku</text>
+<text x="250" y="176" font-size="12.5" font-weight="500" fill="currentColor">ż. żołądkowa lewa</text>
+<text x="266" y="334" font-size="12.5" font-weight="500" fill="currentColor">żż. przypępkowe</text>
+<text x="266" y="347" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">w więzadle obłym</text>
+<text x="267" y="387.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">3</text>
+<text x="280" y="388" font-size="13.5" font-weight="700" fill="currentColor">pępkowe</text>
+<text x="280" y="401" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">głowa meduzy</text>
+<text x="266" y="428.4" font-size="12.5" font-weight="500" fill="currentColor">pępek</text>
+<text x="266" y="472" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="266">żyły skórne</tspan><tspan x="266" dy="14">okolicy pępka,</tspan><tspan x="266" dy="14">żż. nabrzuszne</tspan></text>
+<text x="31" y="349.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">4</text>
+<text x="44" y="350" font-size="13.5" font-weight="700" fill="currentColor"><tspan x="44">zaotrzewnowe</tspan><tspan x="44" dy="15">(ścienne)</tspan></text>
+<text x="84" y="399" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="84">żyły okrężnicy</tspan><tspan x="84" dy="14">wstępującej</tspan><tspan x="84" dy="14">i zstępującej,</tspan><tspan x="84" dy="14">dwunastnicy</tspan></text>
+<text x="50" y="466" font-size="12.5" font-weight="500" fill="currentColor">żyły zaotrzewnowe</text>
+<text x="50" y="488" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="50">żż. nerkowe,</tspan><tspan x="50" dy="14">jądrowe / jajnikowe</tspan></text>
+<text x="245" y="639.7" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+<text x="258" y="640" font-size="13.5" font-weight="700" fill="currentColor">odbytnicze</text>
+<text x="258" y="653" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">guzy krwawnicze</text>
+<text x="216" y="606" font-size="12.5" font-weight="500" fill="currentColor">ż. odbytnicza górna</text>
+<text x="178" y="658" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="178">żż. odbytnicze</tspan><tspan x="178" dy="14">środkowe i dolne</tspan></text>
+<text x="26" y="703" font-size="12.5" font-weight="500" fill="currentColor">ż. biodrowa wewnętrzna</text>
+<text x="100" y="116" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">gałąź prawa</text>
+<text x="190" y="116" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">gałąź lewa</text>
+<text x="156" y="184" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">wnęka wątroby</text>
+<text x="158" y="207" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">ż. wrotna</text>
+<text x="162" y="241" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. żołądkowa prawa</text>
+<text x="164" y="277" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. przedodźwiernikowa</text>
+<text x="164" y="299" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">za szyjką trzustki</text>
+<text x="166" y="327" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. krezkowa górna</text>
+<text x="216" y="530" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="216">ż. krezkowa</tspan><tspan x="216" dy="14">dolna</tspan></text>
+<text x="262" y="274" font-size="12.5" font-weight="500" fill="currentColor">ż. śledzionowa</text>
+<text x="216" y="262" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle" fill-opacity=".8">3 korzenie</text>
+<text x="53" y="16.4" font-size="12.5" font-weight="500" fill="currentColor">układ wrotny</text>
+<text x="53" y="32.4" font-size="12.5" font-weight="500" fill="currentColor">układ żył głównych</text>
+<text x="190" y="732" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="190">Przy zastoju w żyle wrotnej krew omija</tspan><tspan x="190" dy="14">wątrobę tymi drogami.</tspan></text>
+</svg>

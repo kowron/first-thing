@@ -1,0 +1,116 @@
+[
+ {
+  "narzad": "ślinianki",
+  "temat": "Ogólne zadania śliny i ślinianek: smarowanie, amylaza, lizozym, egzokrynność, trzy pary, enzymy surowiczych, mucyny smarują",
+  "powod": "Wiedza ze szkoły (P1–P2); w kartach najwyżej pół zdania.",
+  "fakty": [
+   "EF-001",
+   "EF-002",
+   "EF-004",
+   "EF-006",
+   "EF-010",
+   "EF-051",
+   "EF-055"
+  ]
+ },
+ {
+  "narzad": "ślinianki",
+  "temat": "Sterowanie ślinieniem na poziomie matury i położenie przyusznicy przy uchu",
+  "powod": "Wiedza licealna (P2); zostały tylko szczegóły o objętości i składzie śliny.",
+  "fakty": [
+   "EF-092",
+   "EF-093",
+   "EF-095",
+   "EF-096",
+   "EF-097"
+  ]
+ },
+ {
+  "narzad": "ślinianki",
+  "temat": "Zrąb dużych ślinianek: torebka, miąższ w płacikach, przegrody",
+  "powod": "Wstęp o ogólnym planie gruczołu; najmniej różnicuje odpowiedzi.",
+  "fakty": [
+   "EF-017",
+   "EF-018",
+   "EF-019"
+  ]
+ },
+ {
+  "narzad": "ślinianki",
+  "temat": "Naczynia i nerwy gruczołu: wnęka i splot wokół płacików",
+  "powod": "Temat poboczny; zostały włośniczki dostarczające płyn.",
+  "fakty": [
+   "EF-089",
+   "EF-090"
+  ]
+ },
+ {
+  "narzad": "ślinianki",
+  "temat": "Przebieg przewodów i mięśnie okolicy z ryciny 16-1",
+  "powod": "Same opisy ryciny; na kolokwium o nie nie pytają.",
+  "fakty": [
+   "EF-039",
+   "EF-040",
+   "EF-041"
+  ]
+ },
+ {
+  "narzad": "ślinianki",
+  "temat": "Wygląd preparatów z mikrofotografii: komórki tłuszczowe, barwienie HE, drobne przewody, mięśnie języka, chromatyna",
+  "powod": "Same podpisy rycin; na kolokwium o nie nie pytają.",
+  "fakty": [
+   "EF-042",
+   "EF-049",
+   "EF-050",
+   "EF-115",
+   "EF-116",
+   "EF-117"
+  ]
+ },
+ {
+  "narzad": "ślinianki",
+  "temat": "Termoregulacja u zwierząt i ogólnik o „innych białkach ochronnych”",
+  "powod": "Ciekawostka i ogólnik bez treści do sprawdzenia.",
+  "fakty": [
+   "EF-009",
+   "EF-101"
+  ]
+ },
+ {
+  "narzad": "trzustka",
+  "temat": "Podstawy z liceum: gruczoł mieszany, enzymy i zobojętnianie kwasu, zymogeny z liceum, enteropeptydaza i trypsyna, sok do dwunastnicy, kształt",
+  "powod": "Wiedza ze szkoły (P0–P2); w kartach najwyżej pół zdania.",
+  "fakty": [
+   "EF-134",
+   "EF-135",
+   "EF-150",
+   "EF-172",
+   "EF-173",
+   "EF-174",
+   "EF-175",
+   "EF-177",
+   "EF-178"
+  ]
+ },
+ {
+  "narzad": "trzustka",
+  "temat": "Przewody i ujścia z ryciny 16-7: dwa przewody, bańka przy brodawce większej, zgięcie dwunastniczo-czcze",
+  "powod": "Opisy ryciny (anatomia), poboczne wobec histologii.",
+  "fakty": [
+   "EF-168",
+   "EF-169",
+   "EF-170"
+  ]
+ },
+ {
+  "narzad": "trzustka",
+  "temat": "Drobiazgi o wyspach i tkance łącznej z rycin i powtórki: wielkość wysp, otoczenie wysp, fibroblasty, tkanka łączna z przewodami",
+  "powod": "Powtórki i podpisy rycin; wyspy to temat innego rozdziału.",
+  "fakty": [
+   "EF-144",
+   "EF-184",
+   "EF-185",
+   "EF-183"
+  ]
+ }
+]

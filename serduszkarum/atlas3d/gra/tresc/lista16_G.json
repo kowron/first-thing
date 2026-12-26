@@ -1,0 +1,1592 @@
+[
+ {
+  "id": "J16-G001",
+  "str": "360",
+  "fakt": "Zdrowa wątroba ma zbitą tkankę łączną głównie w przestrzeniach wrotnych (bramno-żółciowych), gdzie otacza ona naczynia i przewody międzypłacikowe.",
+  "waga": 2,
+  "karta": "k-16-marskosc",
+  "gdzie": "ramka kliniczna: marskość"
+ },
+ {
+  "id": "J16-G002",
+  "str": "360",
+  "fakt": "Marskość to późne stadium przewlekłego schorzenia wątroby.",
+  "waga": 2,
+  "karta": "k-16-marskosc",
+  "gdzie": "ramka kliniczna: marskość"
+ },
+ {
+  "id": "J16-G003",
+  "str": "360",
+  "fakt": "W marskości włóknienie oraz namnażanie fibroblastów i komórek gwiaździstych wychodzą poza przestrzenie wrotne.",
+  "waga": 2,
+  "karta": "k-16-marskosc",
+  "gdzie": "ramka kliniczna: marskość"
+ },
+ {
+  "id": "J16-G004",
+  "str": "360",
+  "fakt": "Zbyt duża ilość tkanki łącznej potrafi rozbić właściwy układ budowy i upośledzić pracę narządu.",
+  "waga": 2,
+  "karta": "k-16-marskosc",
+  "gdzie": "ramka kliniczna: marskość"
+ },
+ {
+  "id": "J16-G005",
+  "str": "360",
+  "fakt": "Wątroba to największy narząd wewnętrzny.",
+  "waga": 1,
+  "karta": "k-16-watroba",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G006",
+  "str": "360",
+  "fakt": "U dorosłego waży średnio ok. 1,5 kg, czyli ok. 2% masy ciała.",
+  "waga": 1,
+  "karta": "k-16-watroba",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G007",
+  "str": "360",
+  "fakt": "Leży w prawym górnym kwadrancie brzucha, tuż pod przeponą.",
+  "waga": 1,
+  "karta": "k-16-watroba",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G008",
+  "str": "360",
+  "fakt": "Składa się z dwóch głównych płatów (prawego i lewego) oraz dwóch mniejszych płatów dolnych.",
+  "waga": 2,
+  "karta": "k-16-watroba",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G009",
+  "str": "360",
+  "fakt": "W większości pokrywa ją cienka torebka i nabłonek surowiczy (mezotelium) otrzewnej trzewnej.",
+  "waga": 2,
+  "karta": "k-16-watroba",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G010",
+  "str": "360",
+  "fakt": "Torebka grubieje we wnęce wątroby (wrotach, porta hepatis) na dolnej stronie narządu.",
+  "waga": 2,
+  "karta": "k-16-watroba-wneka",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G011",
+  "str": "360",
+  "fakt": "Przez wnękę wchodzą żyła wrotna i tętnica wątrobowa: to podwójne ukrwienie wątroby.",
+  "waga": 1,
+  "karta": "k-16-watroba-wneka",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G012",
+  "str": "360",
+  "fakt": "Z wnęki wychodzą naczynia limfatyczne i przewód wątrobowy wspólny (przewód żółciowy).",
+  "waga": 2,
+  "karta": "k-16-watroba-wneka",
+  "gdzie": "tekst: Wątroba (akapit 1)"
+ },
+ {
+  "id": "J16-G013",
+  "str": "360",
+  "fakt": "Książka wymienia wśród wychodzących przez wnękę także żyłę wątrobową.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "tekst: Wątroba (akapit 1)",
+  "dlaczego": "sprzeczne z anatomią: żyły wątrobowe uchodzą do żyły głównej dolnej z tylnej powierzchni wątroby (sama książka na s. 362: duże żyły wątrobowe → żyła główna dolna); w karcie pominięte, zgłoszone w watpliwosci"
+ },
+ {
+  "id": "J16-G014",
+  "str": "360",
+  "fakt": "Główną funkcją trawienną wątroby jest wytwarzanie żółci.",
+  "waga": 1,
+  "karta": "k-16-watroba",
+  "gdzie": "tekst: Wątroba (akapit 2)"
+ },
+ {
+  "id": "J16-G015",
+  "str": "360",
+  "fakt": "Żółć jest niezbędna do emulgowania, hydrolizy i wchłaniania tłuszczów w dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-watroba",
+  "gdzie": "tekst: Wątroba (akapit 2)"
+ },
+ {
+  "id": "J16-G016",
+  "str": "360",
+  "fakt": "Wątroba jest głównym łącznikiem między układem trawiennym a krwią.",
+  "waga": 1,
+  "karta": "k-16-krew-watroby",
+  "gdzie": "tekst: Wątroba (akapit 2)"
+ },
+ {
+  "id": "J16-G017",
+  "str": "360",
+  "fakt": "Substancje odżywcze wchłonięte w jelicie cienkim są w wątrobie przerabiane, zanim krew rozprowadzi je po organizmie.",
+  "waga": 1,
+  "karta": "k-16-krew-watroby",
+  "gdzie": "tekst: Wątroba (akapit 2)"
+ },
+ {
+  "id": "J16-G018",
+  "str": "360",
+  "fakt": "Około 75% krwi dopływającej do wątroby to krew z żyły wrotnej: bogata w składniki odżywcze, uboga w tlen.",
+  "waga": 1,
+  "karta": "k-16-krew-watroby",
+  "gdzie": "tekst: Wątroba (akapit 2)"
+ },
+ {
+  "id": "J16-G019",
+  "str": "360",
+  "fakt": "Żyłę wrotną tworzą zlewające się naczynia z żołądka, jelit i śledziony.",
+  "waga": 1,
+  "karta": "k-16-krew-watroby",
+  "gdzie": "tekst: Wątroba (akapit 2)"
+ },
+ {
+  "id": "J16-G020",
+  "str": "360",
+  "fakt": "Pozostałe 25% krwi przynosi tętnica wątrobowa i to ona dostarcza tlen.",
+  "waga": 1,
+  "karta": "k-16-krew-watroby",
+  "gdzie": "tekst: Wątroba (akapit 2)"
+ },
+ {
+  "id": "J16-G021",
+  "str": "360",
+  "fakt": "Hepatocyty (gr. hepar – wątroba) to podstawowe komórki wątroby, jedne z najbardziej wszechstronnych w organizmie.",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G022",
+  "str": "360",
+  "fakt": "Oprócz wydzielania zewnętrznego (składniki żółci) hepatocyty z innymi komórkami narządu obrabiają to, co niesie krew.",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G023",
+  "str": "360",
+  "fakt": "Hepatocyty wytwarzają i oddają do krwi główne białka osocza (albuminy, fibrynogen, apolipoproteiny, transferynę i inne).",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G024",
+  "str": "360",
+  "fakt": "Przekształcanie aminokwasów w glukozę (glukoneogeneza).",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G025",
+  "str": "360",
+  "fakt": "Rozkład (detoksykacja) i sprzęganie wchłoniętych toksyn, w tym wielu leków.",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G026",
+  "str": "360",
+  "fakt": "Deaminacja aminokwasów prowadząca do powstania mocznika, który nerki usuwają z krwi.",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G027",
+  "str": "360",
+  "fakt": "Magazynowanie glukozy w ziarnach glikogenu i triglicerydów w małych kropelkach lipidów.",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G028",
+  "str": "360",
+  "fakt": "Przechowują witaminę A (także jako estry) w komórkach gwiaździstych, a również inne witaminy rozpuszczalne w tłuszczach.",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G029",
+  "str": "360",
+  "fakt": "Usuwanie niesprawnych erytrocytów przez wyspecjalizowane makrofagi (komórki Kupffera, Browicza-Kupffera).",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G030",
+  "str": "360",
+  "fakt": "Magazynowanie żelaza w kompleksach z białkiem ferrytyną (według s. 367 głównie w komórkach Kupffera).",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "tekst: hepatocyty i ich funkcje"
+ },
+ {
+  "id": "J16-G031",
+  "str": "360",
+  "fakt": "Dzięki swoistej budowie i mikrokrążeniu hepatocyty mogą jednocześnie wydzielać na zewnątrz (egzokrynnie) i do krwi (endokrynnie) oraz prowadzić różne przemiany.",
+  "waga": 2,
+  "karta": "k-16-hepatocyt-wnetrze",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G032",
+  "str": "360",
+  "fakt": "Hepatocyty to duże komórki nabłonkowe, sześcienne lub wielościenne.",
+  "waga": 1,
+  "karta": "k-16-hepatocyty",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G033",
+  "str": "360",
+  "fakt": "Mają duże, okrągłe jądra położone pośrodku komórki.",
+  "waga": 1,
+  "karta": "k-16-jadra",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G034",
+  "str": "360",
+  "fakt": "Cytoplazma jest kwasochłonna i bogata w mitochondria.",
+  "waga": 1,
+  "karta": "k-16-hepatocyty",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G035",
+  "str": "360",
+  "fakt": "Hepatocyty często są dwujądrzaste.",
+  "waga": 1,
+  "karta": "k-16-jadra",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G036",
+  "str": "360",
+  "fakt": "Mniej więcej połowa hepatocytów jest poliploidalna: ma 2–8 razy więcej chromosomów.",
+  "waga": 1,
+  "karta": "k-16-jadra",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G037",
+  "str": "360",
+  "fakt": "Miąższ wątroby składa się z bardzo wielu (według ryc. 16-11 tysięcy) małych płacików, ok. 0,7 × 2 mm, dawniej po polsku nazywanych zrazikami.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G038",
+  "str": "360",
+  "fakt": "W płaciku hepatocyty tworzą setki nieregularnych blaszek ułożonych promieniście wokół małej żyły środkowej.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G039",
+  "str": "360",
+  "fakt": "Blaszki hepatocytów podtrzymuje delikatny zrąb z włókien siateczkowych.",
+  "waga": 1,
+  "karta": "k-16-siateczkowe",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G040",
+  "str": "360",
+  "fakt": "Płacik ma na brzegu 3–6 przestrzeni wrotnych (bramno-żółciowych), gdzie włóknistej tkanki łącznej jest więcej.",
+  "waga": 1,
+  "karta": "k-16-przestrzen-wrotna",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G041",
+  "str": "360",
+  "fakt": "Każda przestrzeń wrotna zawiera trzy struktury międzypłacikowe tworzące triadę wątrobową.",
+  "waga": 1,
+  "karta": "k-16-triada",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G042",
+  "str": "360",
+  "fakt": "Międzypłacikowa żyłka to gałąź żyły wrotnej; jej krew ma dużo substancji z pokarmu, a mało tlenu.",
+  "waga": 1,
+  "karta": "k-16-zyla-miedzyplacikowa",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G043",
+  "str": "360",
+  "fakt": "Międzypłacikowa tętnica (odgałęzienie tętnicy wątrobowej) dostarcza tlen.",
+  "waga": 1,
+  "karta": "k-16-tetnica-miedzyplacikowa",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G044",
+  "str": "360",
+  "fakt": "W przestrzeni wrotnej leżą 1–2 małe międzypłacikowe przewody żółciowe z nabłonkiem sześciennym.",
+  "waga": 1,
+  "karta": "k-16-przewod-zolciowy-mp",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G045",
+  "str": "360",
+  "fakt": "Przewody te są odgałęzieniami układu odprowadzającego żółć.",
+  "waga": 1,
+  "karta": "k-16-przewod-zolciowy-mp",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G046",
+  "str": "360",
+  "fakt": "Większość przestrzeni wrotnych zawiera też naczynia limfatyczne i włókna nerwowe.",
+  "waga": 2,
+  "karta": "k-16-chlonka",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G047",
+  "str": "360",
+  "fakt": "U niektórych gatunków (np. świni) płaciki są całkiem otoczone cienkimi warstwami włóknistej tkanki łącznej, więc łatwiej je odróżnić niż u człowieka.",
+  "waga": 2,
+  "karta": "k-16-przestrzen-wrotna",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G048",
+  "str": "360",
+  "fakt": "Między łączącymi się blaszkami hepatocytów leżą sinusoidy (zatokowe naczynia włosowate wątroby).",
+  "waga": 1,
+  "karta": "k-16-zatoki",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G049",
+  "str": "360",
+  "fakt": "Sinusoidy zaczynają się z brzeżnych gałązek żyłki wrotnej i tętnicy między płacikami.",
+  "waga": 1,
+  "karta": "k-16-zyla-wrotna-mp",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G050",
+  "str": "360",
+  "fakt": "Zatoki wpadają do żyły środkowej pośrodku płacika.",
+  "waga": 1,
+  "karta": "k-16-zatoki",
+  "gdzie": "tekst: Hepatocyty i płaciki wątrobowe"
+ },
+ {
+  "id": "J16-G051",
+  "str": "361",
+  "fakt": "Wątroba leży w prawym górnym kwadrancie, bezpośrednio pod przeponą, i składa się z tysięcy wielościennych płacików.",
+  "waga": 1,
+  "karta": "k-16-watroba",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G052",
+  "str": "361",
+  "fakt": "Płaciki wątrobowe to podstawowe jednostki czynnościowe wątroby.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G053",
+  "str": "361",
+  "fakt": "W środku płacika jest mała żyła środkowa, do której uchodzi kilka sinusoidów zaczynających się na obwodzie.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G054",
+  "str": "361",
+  "fakt": "Naczynia obwodowe są zgrupowane w tkance łącznej przestrzeni wrotnych; razem z przewodem żółciowym nazywa się je triadą wątrobową.",
+  "waga": 1,
+  "karta": "k-16-triada",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G055",
+  "str": "361",
+  "fakt": "Krótkie odgałęzienia międzypłacikowej żyły wrotnej i tętnicy wątrobowej oddają krew do sinusoidów biegnących między blaszkami do żyły środkowej.",
+  "waga": 1,
+  "karta": "k-16-zyla-wrotna-mp",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G056",
+  "str": "361",
+  "fakt": "Zdjęcie 16-11c: obok żyły środkowej i blaszek widać w przestrzeni wrotnej małe naczynie limfatyczne oraz żyłę, tętnicę i przewód żółciowy triady.",
+  "waga": 2,
+  "karta": "k-16-przestrzen-wrotna",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G057",
+  "str": "361",
+  "fakt": "Na schemacie 16-11b komórka Kupffera siedzi w świetle naczynia zatokowego.",
+  "waga": 2,
+  "karta": "k-16-kupffer",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G058",
+  "str": "361",
+  "fakt": "Schemat 16-11b: między blaszkami hepatocytów biegną naczynia zatokowe i osobno kanaliki żółciowe.",
+  "waga": 2,
+  "karta": "k-16-zatoki",
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)"
+ },
+ {
+  "id": "J16-G059",
+  "str": "361",
+  "fakt": "Preparat 16-11c: powiększenie 220×, barwienie HE.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-11 (schematy a, b; podpis)",
+  "dlaczego": "dane techniczne preparatu, nie wiedza o miejscu"
+ },
+ {
+  "id": "J16-G060",
+  "str": "361",
+  "fakt": "W nieregularnych zatokach wątroby krew żylna miesza się z tętniczą.",
+  "waga": 1,
+  "karta": "k-16-zatoki",
+  "gdzie": "tekst: sinusoidy i przestrzeń Dissego"
+ },
+ {
+  "id": "J16-G061",
+  "str": "361",
+  "fakt": "Sinusoidy mają cienką, nieciągłą wyściółkę z okienkowatych komórek śródbłonka.",
+  "waga": 1,
+  "karta": "k-16-srodblonek-okienka",
+  "gdzie": "tekst: sinusoidy i przestrzeń Dissego"
+ },
+ {
+  "id": "J16-G062",
+  "str": "361",
+  "fakt": "Na zewnątrz wyściółki leży nikła błona podstawna i włókna siateczkowe (przypis tłumacza: u ludzi zatoki wątroby błony podstawnej nie mają).",
+  "waga": 2,
+  "karta": "k-16-srodblonek-okienka",
+  "gdzie": "tekst: sinusoidy i przestrzeń Dissego"
+ },
+ {
+  "id": "J16-G063",
+  "str": "361",
+  "fakt": "Nieciągłość i porowatość ściany sprawiają, że osocze wypełnia wąską przestrzeń okołozatokową (Dissego).",
+  "waga": 1,
+  "karta": "k-16-przestrzen-dissego",
+  "gdzie": "tekst: sinusoidy i przestrzeń Dissego"
+ },
+ {
+  "id": "J16-G064",
+  "str": "361",
+  "fakt": "Liczne nieregularne mikrokosmki hepatocytów skierowane do tej przestrzeni są obmywane przez osocze.",
+  "waga": 1,
+  "karta": "k-16-przestrzen-dissego",
+  "gdzie": "tekst: sinusoidy i przestrzeń Dissego"
+ },
+ {
+  "id": "J16-G065",
+  "str": "361",
+  "fakt": "Ponieważ osocze dotyka hepatocytów, komórki łatwo pobierają i oddają substancje: pokarm, białka, a także możliwe trucizny.",
+  "waga": 1,
+  "karta": "k-16-wymiana",
+  "gdzie": "tekst: sinusoidy i przestrzeń Dissego"
+ },
+ {
+  "id": "J16-G066",
+  "str": "361",
+  "fakt": "W sinusoidach są liczne wyspecjalizowane makrofagi – komórki Kupffera (Browicza-Kupffera), leżące w wyściółce zatoki.",
+  "waga": 1,
+  "karta": "k-16-kupffer",
+  "gdzie": "tekst: sinusoidy i przestrzeń Dissego"
+ },
+ {
+  "id": "J16-G067",
+  "str": "362",
+  "fakt": "W przekroju poprzecznym płaciki są wielobocznymi jednostkami z blaszek hepatocytów biegnących promieniście ku żyle środkowej.",
+  "waga": 2,
+  "karta": "k-16-placik",
+  "gdzie": "ryc. 16-12 (płacik wątrobowy)"
+ },
+ {
+  "id": "J16-G068",
+  "str": "362",
+  "fakt": "(a) U części ssaków, np. u świni, tkanka łączna obrzeża płacik dookoła.",
+  "waga": 2,
+  "karta": "k-16-przestrzen-wrotna",
+  "gdzie": "ryc. 16-12 (płacik wątrobowy)"
+ },
+ {
+  "id": "J16-G069",
+  "str": "362",
+  "fakt": "(b) U ludzi płaciki mają znacznie mniej tkanki łącznej i ich granice trudniej odróżnić.",
+  "waga": 2,
+  "karta": "k-16-przestrzen-wrotna",
+  "gdzie": "ryc. 16-12 (płacik wątrobowy)"
+ },
+ {
+  "id": "J16-G070",
+  "str": "362",
+  "fakt": "(b) Obwodowa tkanka łączna przestrzeni wrotnych u obu zawiera triadę: żyłę, tętnicę i przewód żółciowy międzypłacikowy.",
+  "waga": 2,
+  "karta": "k-16-triada",
+  "gdzie": "ryc. 16-12 (płacik wątrobowy)"
+ },
+ {
+  "id": "J16-G071",
+  "str": "362",
+  "fakt": "Preparaty ryc. 16-12: powiększenie 150×, barwienie HE.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-12 (płacik wątrobowy)",
+  "dlaczego": "dane techniczne preparatu"
+ },
+ {
+  "id": "J16-G072",
+  "str": "362",
+  "fakt": "Komórki Kupffera rozpoznają i pochłaniają stare erytrocyty.",
+  "waga": 1,
+  "karta": "k-16-kupffer",
+  "gdzie": "tekst: komórki Kupffera"
+ },
+ {
+  "id": "J16-G073",
+  "str": "362",
+  "fakt": "Uwalniają z nich hem i żelazo do ponownego użycia lub magazynowania w ferrytynie.",
+  "waga": 1,
+  "karta": "k-16-kupffer",
+  "gdzie": "tekst: komórki Kupffera"
+ },
+ {
+  "id": "J16-G074",
+  "str": "362",
+  "fakt": "Należą do komórek prezentujących antygeny.",
+  "waga": 2,
+  "karta": "k-16-kupffer",
+  "gdzie": "tekst: komórki Kupffera"
+ },
+ {
+  "id": "J16-G075",
+  "str": "362",
+  "fakt": "Usuwają z krwi wrotnej bakterie i resztki komórek.",
+  "waga": 1,
+  "karta": "k-16-kupffer",
+  "gdzie": "tekst: komórki Kupffera"
+ },
+ {
+  "id": "J16-G076",
+  "str": "362",
+  "fakt": "W szczelinie przy zatoce leżą komórki gwiaździste wątroby (Ito), które mają drobne kropelki tłuszczowe.",
+  "waga": 1,
+  "karta": "k-16-gwiazdziste",
+  "gdzie": "tekst: komórki gwiaździste (Ito)"
+ },
+ {
+  "id": "J16-G077",
+  "str": "362",
+  "fakt": "Dzięki kroplom lipidów komórki Ito magazynują witaminę A i inne witaminy rozpuszczalne w tłuszczach.",
+  "waga": 1,
+  "karta": "k-16-witamina-a",
+  "gdzie": "tekst: komórki gwiaździste (Ito)"
+ },
+ {
+  "id": "J16-G078",
+  "str": "362",
+  "fakt": "To komórki mezenchymalne, trudne do zobaczenia w rutynowych barwieniach.",
+  "waga": 2,
+  "karta": "k-16-gwiazdziste",
+  "gdzie": "tekst: komórki gwiaździste (Ito)"
+ },
+ {
+  "id": "J16-G079",
+  "str": "362",
+  "fakt": "Wytwarzają składniki macierzy zewnątrzkomórkowej.",
+  "waga": 2,
+  "karta": "k-16-gwiazdziste",
+  "gdzie": "tekst: komórki gwiaździste (Ito)"
+ },
+ {
+  "id": "J16-G080",
+  "str": "362",
+  "fakt": "Po uszkodzeniu wątroby przekształcają się w miofibroblasty.",
+  "waga": 2,
+  "karta": "k-16-gwiazdziste",
+  "gdzie": "tekst: komórki gwiaździste (Ito)"
+ },
+ {
+  "id": "J16-G081",
+  "str": "362",
+  "fakt": "Cytokinami wpływają na pracę makrofagów Kupffera oraz hepatocytów.",
+  "waga": 2,
+  "karta": "k-16-gwiazdziste",
+  "gdzie": "tekst: komórki gwiaździste (Ito)"
+ },
+ {
+  "id": "J16-G082",
+  "str": "362",
+  "fakt": "Śródbłonek żyły środkowej, leżącej pośrodku płacika, podtrzymuje bardzo cienka warstwa włóknistej tkanki łącznej.",
+  "waga": 1,
+  "karta": "k-16-zyla-srodkowa",
+  "gdzie": "tekst: żyła środkowa i żyły wątrobowe"
+ },
+ {
+  "id": "J16-G083",
+  "str": "362",
+  "fakt": "Żyły środkowe łączą się w coraz grubsze, a z nich powstają minimum dwie duże żyły wątrobowe, które wpadają do żyły głównej dolnej.",
+  "waga": 1,
+  "karta": "k-16-zyla-srodkowa",
+  "gdzie": "tekst: żyła środkowa i żyły wątrobowe"
+ },
+ {
+  "id": "J16-G084",
+  "str": "362",
+  "fakt": "Kierunek krwi w płaciku jest stały: z brzegu ku środkowi.",
+  "waga": 1,
+  "karta": "k-16-kierunek-krwi",
+  "gdzie": "tekst: kierunek przepływu krwi"
+ },
+ {
+  "id": "J16-G085",
+  "str": "362",
+  "fakt": "Tlen i metabolity, a oprócz nich wszystkie substancje wchłonięte w jelitach (toksyczne i nie) najpierw docierają do komórek na obwodzie, potem do środkowych.",
+  "waga": 1,
+  "karta": "k-16-kierunek-krwi",
+  "gdzie": "tekst: kierunek przepływu krwi"
+ },
+ {
+  "id": "J16-G086",
+  "str": "362",
+  "fakt": "Kierunek przepływu częściowo tłumaczy różnice między hepatocytami okołowrotnymi (periportalnymi) a centrolobularnymi.",
+  "waga": 1,
+  "karta": "k-16-kierunek-krwi",
+  "gdzie": "tekst: kierunek przepływu krwi"
+ },
+ {
+  "id": "J16-G087",
+  "str": "362",
+  "fakt": "Komórki przy przestrzeniach wrotnych mają dość tlenu do przemiany tlenowej i często mocniej niż środkowe wytwarzają białka.",
+  "waga": 1,
+  "karta": "k-16-strefa-1",
+  "gdzie": "tekst: kierunek przepływu krwi"
+ },
+ {
+  "id": "J16-G088",
+  "str": "362",
+  "fakt": "Hepatocyty środkowe działają przy niższym stężeniu składników i tlenu; bardziej zajmują się detoksykacją i metabolizmem glikogenu.",
+  "waga": 1,
+  "karta": "k-16-strefa-3",
+  "gdzie": "tekst: kierunek przepływu krwi"
+ },
+ {
+  "id": "J16-G089",
+  "str": "362",
+  "fakt": "Powierzchnia komórki od strony zatoki (domena sinusoidalna, podstawno-boczna) obrabia pokarm i inne substancje z krwi i wypuszcza do niej białka osocza.",
+  "waga": 1,
+  "karta": "k-16-wymiana",
+  "gdzie": "tekst: domeny hepatocytu"
+ },
+ {
+  "id": "J16-G090",
+  "str": "362",
+  "fakt": "Druga, mniejsza powierzchnia (szczytowa) buduje kanaliki i służy produkcji oraz wydzielaniu żółci.",
+  "waga": 1,
+  "karta": "k-16-kanalik-zolciowy",
+  "gdzie": "tekst: domeny hepatocytu"
+ },
+ {
+  "id": "J16-G091",
+  "str": "362",
+  "fakt": "W blaszkach hepatocyty ściśle przylegają dzięki desmosomom i innym połączeniom.",
+  "waga": 1,
+  "karta": "k-16-obwodki-zamykajace",
+  "gdzie": "tekst: domeny hepatocytu"
+ },
+ {
+  "id": "J16-G092",
+  "str": "362",
+  "fakt": "Szczytowe powierzchnie dwóch sąsiednich hepatocytów są wpuklone jak rowki i leżą naprzeciw siebie.",
+  "waga": 1,
+  "karta": "k-16-kanalik-zolciowy",
+  "gdzie": "tekst: domeny hepatocytu"
+ },
+ {
+  "id": "J16-G093",
+  "str": "363",
+  "fakt": "(a) Hepatocyty to wielościenne komórki nabłonkowe tworzące rozgałęzione, nieregularne blaszki oddzielone sinusoidami.",
+  "waga": 1,
+  "karta": "k-16-hepatocyty",
+  "gdzie": "ryc. 16-13 (mikrounaczynienie płacika)"
+ },
+ {
+  "id": "J16-G094",
+  "str": "363",
+  "fakt": "(b) Włókna siateczkowe (kolagen typu III) biegną wzdłuż blaszek i wspierają je oraz sinusoidy między nimi.",
+  "waga": 1,
+  "karta": "k-16-siateczkowe",
+  "gdzie": "ryc. 16-13 (mikrounaczynienie płacika)"
+ },
+ {
+  "id": "J16-G095",
+  "str": "363",
+  "fakt": "(b) Większość tkanki łącznej wątroby leży w przegrodach i przestrzeniach wrotnych.",
+  "waga": 2,
+  "karta": "k-16-siateczkowe",
+  "gdzie": "ryc. 16-13 (mikrounaczynienie płacika)"
+ },
+ {
+  "id": "J16-G096",
+  "str": "363",
+  "fakt": "(c) Blaszki hepatocytów wyglądają, jakby rozchodziły się promieniście od żyły środkowej, do której ze wszystkich stron uchodzą sinusoidy.",
+  "waga": 2,
+  "karta": "k-16-zyla-srodkowa",
+  "gdzie": "ryc. 16-13 (mikrounaczynienie płacika)"
+ },
+ {
+  "id": "J16-G097",
+  "str": "363",
+  "fakt": "(c) W ścianie żyły środkowej jest więcej kolagenu niż w ścianie dopływających zatok.",
+  "waga": 2,
+  "karta": "k-16-zyla-srodkowa",
+  "gdzie": "ryc. 16-13 (mikrounaczynienie płacika)"
+ },
+ {
+  "id": "J16-G098",
+  "str": "363",
+  "fakt": "(d) Przestrzenie wrotne na obwodzie mają więcej tkanki łącznej i zawierają triadę: żyłę, tętnicę (gałąź wątrobowej) oraz jeden lub dwa przewody żółciowe.",
+  "waga": 2,
+  "karta": "k-16-triada",
+  "gdzie": "ryc. 16-13 (mikrounaczynienie płacika)"
+ },
+ {
+  "id": "J16-G099",
+  "str": "363",
+  "fakt": "Preparaty ryc. 16-13: powiększenia 200–400×, barwienia HE, sole srebra, trójbarwne Mallory’ego.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-13 (mikrounaczynienie płacika)",
+  "dlaczego": "dane techniczne preparatów"
+ },
+ {
+  "id": "J16-G100",
+  "str": "363",
+  "fakt": "Zestawione rowki tworzą kanaliki uszczelnione obwódkami zamykającymi; tam trafia żółć.",
+  "waga": 1,
+  "karta": "k-16-obwodki-zamykajace",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G101",
+  "str": "363",
+  "fakt": "Kanaliki to wydłużone przestrzenie o łącznej długości ponad 1 km.",
+  "waga": 1,
+  "karta": "k-16-kanalik-zolciowy",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G102",
+  "str": "363",
+  "fakt": "Światło kanalika ma zaledwie 0,5–1 µm średnicy.",
+  "waga": 1,
+  "karta": "k-16-kanalik-zolciowy",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G103",
+  "str": "363",
+  "fakt": "Mają dużą powierzchnię dzięki wielu krótkim mikrokosmkom hepatocytów.",
+  "waga": 1,
+  "karta": "k-16-kanalik-zolciowy",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G104",
+  "str": "363",
+  "fakt": "Kanaliki tworzą złożoną sieć kanałów przez blaszki, kończącą się w pobliżu przestrzeni wrotnych.",
+  "waga": 1,
+  "karta": "k-16-kanalik-zolciowy",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G105",
+  "str": "363",
+  "fakt": "Żółć płynie przeciwnie niż krew: od środka płacika do obwodu.",
+  "waga": 1,
+  "karta": "k-16-prad-zolci",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G106",
+  "str": "363",
+  "fakt": "Kanaliki żółciowe to najmniejsze gałęzie dróg żółciowych.",
+  "waga": 1,
+  "karta": "k-16-kanalik-zolciowy",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G107",
+  "str": "363",
+  "fakt": "Kanaliki żółciowe uchodzą do kanalików żółcionośnych Heringa.",
+  "waga": 1,
+  "karta": "k-16-hering",
+  "gdzie": "tekst: kanaliki żółciowe"
+ },
+ {
+  "id": "J16-G108",
+  "str": "364",
+  "fakt": "Kanaliki Heringa zbudowane są z sześciennych komórek nabłonkowych – cholangiocytów.",
+  "waga": 1,
+  "karta": "k-16-hering",
+  "gdzie": "tekst: kanaliki Heringa i przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-G109",
+  "str": "364",
+  "fakt": "Te krótkie kanaliki szybko łączą się w przestrzeniach wrotnych z międzypłacikowymi przewodami żółciowymi.",
+  "waga": 1,
+  "karta": "k-16-hering",
+  "gdzie": "tekst: kanaliki Heringa i przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-G110",
+  "str": "364",
+  "fakt": "Przewody międzypłacikowe wyścielają sześcienne lub walcowate cholangiocyty.",
+  "waga": 1,
+  "karta": "k-16-miedzyplacikowe",
+  "gdzie": "tekst: kanaliki Heringa i przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-G111",
+  "str": "364",
+  "fakt": "Przewody te mają wyraźną pochewkę z tkanki łącznej.",
+  "waga": 1,
+  "karta": "k-16-miedzyplacikowe",
+  "gdzie": "tekst: kanaliki Heringa i przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-G112",
+  "str": "364",
+  "fakt": "Przewody po drodze zlewają się i grubieją, aż dają prawy i lewy przewód wątrobowy, którymi żółć wychodzi z narządu.",
+  "waga": 1,
+  "karta": "k-16-przewody-lacza-sie",
+  "gdzie": "tekst: kanaliki Heringa i przewody międzypłacikowe"
+ },
+ {
+  "id": "J16-G113",
+  "str": "364",
+  "fakt": "(a) Na zdjęciu TEM mały kanalik żółciowy leży między obwódkami zamykającymi dwóch komórek.",
+  "waga": 1,
+  "karta": "k-16-obwodki-zamykajace",
+  "gdzie": "ryc. 16-14 (ultrastruktura)"
+ },
+ {
+  "id": "J16-G114",
+  "str": "364",
+  "fakt": "(a) Jądro hepatocytu otaczają cewkowate pęcherzyki SER, rozbudowana RER, liczne mitochondria, ziarna glikogenu i aparaty Golgiego.",
+  "waga": 2,
+  "karta": "k-16-hepatocyt-wnetrze",
+  "gdzie": "ryc. 16-14 (ultrastruktura)"
+ },
+ {
+  "id": "J16-G115",
+  "str": "364",
+  "fakt": "(a) Między hepatocytami a okienkowatą komórką śródbłonka jest bardzo mała przestrzeń okołozatokowa, niemal całkiem wypełniona mikrokosmkami.",
+  "waga": 1,
+  "karta": "k-16-przestrzen-dissego",
+  "gdzie": "ryc. 16-14 (ultrastruktura)"
+ },
+ {
+  "id": "J16-G116",
+  "str": "364",
+  "fakt": "(b) SEM: od strony światła w cytoplazmie śródbłonka widać skupiska porów (okienek).",
+  "waga": 2,
+  "karta": "k-16-srodblonek-okienka",
+  "gdzie": "ryc. 16-14 (ultrastruktura)"
+ },
+ {
+  "id": "J16-G117",
+  "str": "364",
+  "fakt": "(b) Widać odcięte krawędzie śródbłonka i wąską przestrzeń okołozatokową, do której wnikają mikrokosmki hepatocytów.",
+  "waga": 2,
+  "karta": "k-16-przestrzen-dissego",
+  "gdzie": "ryc. 16-14 (ultrastruktura)"
+ },
+ {
+  "id": "J16-G118",
+  "str": "364",
+  "fakt": "(c) SEM rozdzielonych hepatocytów pokazuje kanalik biegnący wzdłuż powierzchni komórki; kanaliki niosą żółć ku przestrzeniom wrotnym.",
+  "waga": 2,
+  "karta": "k-16-prad-zolci",
+  "gdzie": "ryc. 16-14 (ultrastruktura)"
+ },
+ {
+  "id": "J16-G119",
+  "str": "364",
+  "fakt": "(c) W przestrzeniach wrotnych kanaliki łączą się z przewodami wyścielonymi nabłonkiem sześciennym.",
+  "waga": 2,
+  "karta": "k-16-hering",
+  "gdzie": "ryc. 16-14 (ultrastruktura)"
+ },
+ {
+  "id": "J16-G120",
+  "str": "364",
+  "fakt": "Zdjęcia ryc. 16-14: powiększenia 9500×, 6500×, 8000×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-14 (ultrastruktura)",
+  "dlaczego": "dane techniczne zdjęć"
+ },
+ {
+  "id": "J16-G121",
+  "str": "364–365",
+  "fakt": "Hepatocyty stale wydzielają żółć do kanalików.",
+  "waga": 1,
+  "karta": "k-16-sklad-zolci",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G122",
+  "str": "364–365",
+  "fakt": "Żółć zawiera kwasy żółciowe (organiczne, np. cholowy), ich sole z mniejszą liczbą protonów, do tego sole nieorganiczne, fosfolipidy, kwasy tłuszczowe, cholesterol oraz bilirubinę.",
+  "waga": 1,
+  "karta": "k-16-sklad-zolci",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G123",
+  "str": "364–365",
+  "fakt": "Część składników żółci powstaje w SER hepatocytów, ale większość jest pobierana z przestrzeni okołozatokowej.",
+  "waga": 2,
+  "karta": "k-16-sklad-zolci",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G124",
+  "str": "364–365",
+  "fakt": "Wszystkie składniki są szybko wydzielane do kanalików.",
+  "waga": 2,
+  "karta": "k-16-sklad-zolci",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G125",
+  "str": "364–365",
+  "fakt": "W dwunastnicy kwasy i sole żółciowe rozbijają tłuszcze na kropelki, co pomaga je strawić i wchłonąć.",
+  "waga": 1,
+  "karta": "k-16-sklad-zolci",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G126",
+  "str": "364–365",
+  "fakt": "Bilirubina to barwnik powstający z rozpadu hemu.",
+  "waga": 1,
+  "karta": "k-16-bilirubina",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G127",
+  "str": "364–365",
+  "fakt": "Uwalniają ją głównie makrofagi śledziony, także komórki Kupffera.",
+  "waga": 1,
+  "karta": "k-16-bilirubina",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G128",
+  "str": "364–365",
+  "fakt": "Do hepatocytów płynie w kompleksie z albuminą.",
+  "waga": 1,
+  "karta": "k-16-bilirubina",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G129",
+  "str": "364–365",
+  "fakt": "Po wydzieleniu z żółcią do dwunastnicy bakterie jelitowe przekształcają bilirubinę w inne barwniki.",
+  "waga": 1,
+  "karta": "k-16-bilirubina-droga",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G130",
+  "str": "364–365",
+  "fakt": "Niektóre z nich wchłania błona śluzowa jelit: wracają do wątroby, tam są ponownie przekształcane i znów wydzielane z żółcią (krążenie jelitowo-wątrobowe) lub nerki wydalają je z moczem.",
+  "waga": 2,
+  "karta": "k-16-bilirubina-droga",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G131",
+  "str": "364–365",
+  "fakt": "Pochodne bilirubiny w stolcu i moczu nadają im charakterystyczne zabarwienie.",
+  "waga": 1,
+  "karta": "k-16-bilirubina-droga",
+  "gdzie": "tekst: żółć"
+ },
+ {
+  "id": "J16-G132",
+  "str": "365",
+  "fakt": "(a) Komórki Kupffera widać jako czarne komórki w płaciku szczura, któremu wstrzyknięto tusz indyjski.",
+  "waga": 2,
+  "karta": "k-16-kupffer",
+  "gdzie": "ryc. 16-15 (sinusoidy)"
+ },
+ {
+  "id": "J16-G133",
+  "str": "365",
+  "fakt": "(b) Komórki Kupffera w zatoce są większe niż spłaszczone komórki śródbłonka.",
+  "waga": 2,
+  "karta": "k-16-kupffer",
+  "gdzie": "ryc. 16-15 (sinusoidy)"
+ },
+ {
+  "id": "J16-G134",
+  "str": "365",
+  "fakt": "(b) Między śródbłonkiem a hepatocytami jest bardzo wąska przestrzeń okołozatokowa (Dissego) z małymi komórkami gwiaździstymi.",
+  "waga": 1,
+  "karta": "k-16-przestrzen-dissego",
+  "gdzie": "ryc. 16-15 (sinusoidy)"
+ },
+ {
+  "id": "J16-G135",
+  "str": "365",
+  "fakt": "Komórki Ito wydzielają bardzo mało macierzy, która wzmacnia ścianę sinusoidu.",
+  "waga": 2,
+  "karta": "k-16-gwiazdziste",
+  "gdzie": "ryc. 16-15 (sinusoidy)"
+ },
+ {
+  "id": "J16-G136",
+  "str": "365",
+  "fakt": "Komórki Ito magazynują witaminę A w małych kroplach lipidów; mimo że jest ich dużo, trudno je dostrzec w zwykłych preparatach.",
+  "waga": 2,
+  "karta": "k-16-witamina-a",
+  "gdzie": "ryc. 16-15 (sinusoidy)"
+ },
+ {
+  "id": "J16-G137",
+  "str": "365",
+  "fakt": "Preparaty ryc. 16-15: powiększenia 200× (HE) i 750× (barwienie PT).",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-15 (sinusoidy)",
+  "dlaczego": "dane techniczne preparatów"
+ },
+ {
+  "id": "J16-G138",
+  "str": "365",
+  "fakt": "Zwłóknienie (cecha marskości) to nadprodukcja tkanki łącznej; gdy zajmie szczelinę Dissego, hamuje wymianę komórek z zatokami.",
+  "waga": 2,
+  "karta": "k-16-zwloknienie",
+  "gdzie": "ramka kliniczna: zwłóknienie"
+ },
+ {
+  "id": "J16-G139",
+  "str": "365",
+  "fakt": "Gdy hepatocyty nie mogą oddawać produktów do krwi, możliwe są kłopoty z krzepnięciem, niedobór albumin i inne choroby.",
+  "waga": 2,
+  "karta": "k-16-zwloknienie",
+  "gdzie": "ramka kliniczna: zwłóknienie"
+ },
+ {
+  "id": "J16-G140",
+  "str": "365",
+  "fakt": "Wszechstronność hepatocytów widać w ich budowie.",
+  "waga": 2,
+  "karta": "k-16-hepatocyt-wnetrze",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G141",
+  "str": "365",
+  "fakt": "Obfita siateczka szorstka (RER) zajmuje się syntezą białek osocza i nadaje cytoplazmie zasadochłonność.",
+  "waga": 1,
+  "karta": "k-16-rer",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G142",
+  "str": "365",
+  "fakt": "Zasadochłonność bywa wyraźniejsza w hepatocytach przy przestrzeniach wrotnych.",
+  "waga": 2,
+  "karta": "k-16-rer",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G143",
+  "str": "365",
+  "fakt": "Obfita siateczka gładka (SER), rozłożona bardziej równomiernie, ma enzymy biotransformacji i detoksykacji substancji z krwi, wydalanych zwykle z żółcią.",
+  "waga": 1,
+  "karta": "k-16-ser",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G144",
+  "str": "365",
+  "fakt": "Enzymy te utleniają, metylują i sprzęgają sterydy, barbiturany, leki przeciwhistaminowe, przeciwdrgawkowe i inne.",
+  "waga": 1,
+  "karta": "k-16-ser",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G145",
+  "str": "365",
+  "fakt": "Długie leczenie takimi lekami może zwiększać ilość SER i poprawiać zdolność odtruwania.",
+  "waga": 2,
+  "karta": "k-16-ser",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G146",
+  "str": "365",
+  "fakt": "Transferazy glukuronylowe w SER łączą bilirubinę z glukuronianem, dzięki czemu lepiej się rozpuszcza i łatwiej wydala z żółcią.",
+  "waga": 1,
+  "karta": "k-16-ser",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G147",
+  "str": "365",
+  "fakt": "Ziarna glikogenu i kropelki lipidów czasowo magazynują glukozę i triglicerydy.",
+  "waga": 1,
+  "karta": "k-16-glikogen",
+  "gdzie": "tekst: Budowa i funkcje wątroby"
+ },
+ {
+  "id": "J16-G148",
+  "str": "366",
+  "fakt": "(1) Białka osocza z RER są uwalniane do przestrzeni okołozatokowej.",
+  "waga": 1,
+  "karta": "k-16-rer",
+  "gdzie": "ryc. 16-16 (ultrastruktura i funkcje hepatocytu)"
+ },
+ {
+  "id": "J16-G149",
+  "str": "366",
+  "fakt": "(2) Z przestrzeni Dissego komórka bierze potencjalne trucizny, bilirubinę na albuminie i kwasy żółciowe, obrabia je enzymami rurkowatej SER i wyrzuca do kanalików.",
+  "waga": 1,
+  "karta": "k-16-ser",
+  "gdzie": "ryc. 16-16 (ultrastruktura i funkcje hepatocytu)"
+ },
+ {
+  "id": "J16-G150",
+  "str": "366",
+  "fakt": "(3) Glukoza z przestrzeni okołozatokowej trafia do ziaren glikogenu, a gdy jest potrzebna, proces się odwraca.",
+  "waga": 1,
+  "karta": "k-16-glikogen",
+  "gdzie": "ryc. 16-16 (ultrastruktura i funkcje hepatocytu)"
+ },
+ {
+  "id": "J16-G151",
+  "str": "366",
+  "fakt": "Na schemacie widać też lizosomy.",
+  "waga": 2,
+  "karta": "k-16-hepatocyt-wnetrze",
+  "gdzie": "ryc. 16-16 (ultrastruktura i funkcje hepatocytu)"
+ },
+ {
+  "id": "J16-G152",
+  "str": "366",
+  "fakt": "Na schemacie przy kanaliku żółciowym są obwódki zamykające i desmosom.",
+  "waga": 2,
+  "karta": "k-16-obwodki-zamykajace",
+  "gdzie": "ryc. 16-16 (ultrastruktura i funkcje hepatocytu)"
+ },
+ {
+  "id": "J16-G153",
+  "str": "366",
+  "fakt": "Blisko brzegu płacika liczne kanaliki wpadają do dużo szerszych kanalików Heringa, które wyściełają sześcienne cholangiocyty.",
+  "waga": 1,
+  "karta": "k-16-hering",
+  "gdzie": "ryc. 16-17 (kanaliki Heringa i przewody)"
+ },
+ {
+  "id": "J16-G154",
+  "str": "366",
+  "fakt": "Kanaliki Heringa przechodzą dalej w przewody żółciowe w tkance łącznej wokół płacika, te w przewody międzypłacikowe, a żółć płynie dalej drogami wyższego rzędu.",
+  "waga": 1,
+  "karta": "k-16-miedzyplacikowe",
+  "gdzie": "ryc. 16-17 (kanaliki Heringa i przewody)"
+ },
+ {
+  "id": "J16-G155",
+  "str": "366",
+  "fakt": "Tłumacz dodaje: przewód dostaje cienką warstwę tkanki łącznej dopiero poza płacikiem (inaczej niż na rysunku).",
+  "waga": 2,
+  "karta": "k-16-miedzyplacikowe",
+  "gdzie": "ryc. 16-17 (kanaliki Heringa i przewody)"
+ },
+ {
+  "id": "J16-G156",
+  "str": "367",
+  "fakt": "Bardzo małe, elektronowo gęste kompleksy ferrytyny (hemosyderyny), głównie w komórkach Kupffera, uczestniczą w magazynowaniu żelaza.",
+  "waga": 2,
+  "karta": "k-16-kupffer",
+  "gdzie": "tekst: ferrytyna, peroksysomy, Golgi, mitochondria"
+ },
+ {
+  "id": "J16-G157",
+  "str": "367",
+  "fakt": "Liczne peroksysomy hepatocytów utleniają nadmiar kwasów tłuszczowych.",
+  "waga": 1,
+  "karta": "k-16-peroksysomy",
+  "gdzie": "tekst: ferrytyna, peroksysomy, Golgi, mitochondria"
+ },
+ {
+  "id": "J16-G158",
+  "str": "367",
+  "fakt": "Katalaza peroksysomów rozkłada nadtlenek wodoru powstający przy tym utlenianiu.",
+  "waga": 1,
+  "karta": "k-16-peroksysomy",
+  "gdzie": "tekst: ferrytyna, peroksysomy, Golgi, mitochondria"
+ },
+ {
+  "id": "J16-G159",
+  "str": "367",
+  "fakt": "Peroksysomy przekształcają nadmiar puryn w kwas moczowy.",
+  "waga": 1,
+  "karta": "k-16-peroksysomy",
+  "gdzie": "tekst: ferrytyna, peroksysomy, Golgi, mitochondria"
+ },
+ {
+  "id": "J16-G160",
+  "str": "367",
+  "fakt": "Liczne aparaty Golgiego uczestniczą w syntezie białek osocza i składników żółci.",
+  "waga": 1,
+  "karta": "k-16-golgi",
+  "gdzie": "tekst: ferrytyna, peroksysomy, Golgi, mitochondria"
+ },
+ {
+  "id": "J16-G161",
+  "str": "367",
+  "fakt": "Liczne mitochondria dostarczają energii wszystkim tym procesom.",
+  "waga": 1,
+  "karta": "k-16-mitochondria",
+  "gdzie": "tekst: ferrytyna, peroksysomy, Golgi, mitochondria"
+ },
+ {
+  "id": "J16-G162",
+  "str": "367",
+  "fakt": "Stłuszczenie to odwracalny stan: duże krople lipidów z triglicerydami nieprawidłowo gromadzą się w hepatocytach (steatosis).",
+  "waga": 2,
+  "karta": "k-16-stluszczenie",
+  "gdzie": "ramka kliniczna: stłuszczenie"
+ },
+ {
+  "id": "J16-G163",
+  "str": "367",
+  "fakt": "Ma wiele przyczyn, najczęściej alkoholizm lub otyłość.",
+  "waga": 2,
+  "karta": "k-16-stluszczenie",
+  "gdzie": "ramka kliniczna: stłuszczenie"
+ },
+ {
+  "id": "J16-G164",
+  "str": "367",
+  "fakt": "Tłuszcz może wywołać postępujące zapalenie – stłuszczeniowe zapalenie wątroby (steatohepatitis).",
+  "waga": 2,
+  "karta": "k-16-stluszczenie",
+  "gdzie": "ramka kliniczna: stłuszczenie"
+ },
+ {
+  "id": "J16-G165",
+  "str": "367",
+  "fakt": "Wydzielanie białek, wydzielanie żółci i usuwanie związków z krwi doprowadziły do trzech sposobów rozpatrywania budowy płacików.",
+  "waga": 1,
+  "karta": "k-16-gronko",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G166",
+  "str": "367",
+  "fakt": "Klasyczny (anatomiczny) płacik opiera się na przepływie krwi z przestrzeni wrotnych do żyły środkowej.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G167",
+  "str": "367",
+  "fakt": "Płacik klasyczny podkreśla wewnątrzwydzielniczą funkcję hepatocytów: czynniki idą do osocza i z krwią po organizmie.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G168",
+  "str": "367",
+  "fakt": "Płacik czynnościowy (wrotny) lepiej pokazuje wydzielanie zewnętrzne, czyli żółci.",
+  "waga": 1,
+  "karta": "k-16-placik-czynnosciowy",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G169",
+  "str": "367",
+  "fakt": "Jego środkiem jest przestrzeń wrotna z przewodem żółciowym, do którego żółć spływa ze wszystkich pobliskich hepatocytów, przeciwnie do krwi.",
+  "waga": 1,
+  "karta": "k-16-placik-czynnosciowy",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G170",
+  "str": "367",
+  "fakt": "Obszar odprowadzający żółć do jednej przestrzeni wrotnej ma z grubsza kształt trójkąta ograniczonego żyłami środkowymi trzech płacików klasycznych.",
+  "waga": 1,
+  "karta": "k-16-placik-czynnosciowy",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G171",
+  "str": "367",
+  "fakt": "Gronko wątrobowe podkreśla skład krwi dopływającej do hepatocytów i gradient tlenu między gałęzią tętnicy a żyłą środkową.",
+  "waga": 1,
+  "karta": "k-16-gronko",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G172",
+  "str": "367",
+  "fakt": "Gronko to nieregularny, owalny lub romboidalny obszar od dwóch triad do dwóch najbliższych żył środkowych.",
+  "waga": 1,
+  "karta": "k-16-gronko",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G173",
+  "str": "367",
+  "fakt": "Hepatocyty strefy I (okołowrotne, najbliżej tętniczki międzypłacikowej) dostają najwięcej tlenu i składników i najłatwiej robią rzeczy wymagające tlenu, np. syntezę białek.",
+  "waga": 1,
+  "karta": "k-16-strefa-1",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G174",
+  "str": "367",
+  "fakt": "Strefa III przy żyle środkowej dostaje najmniej tlenu i składników odżywczych.",
+  "waga": 1,
+  "karta": "k-16-strefa-3",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G175",
+  "str": "367",
+  "fakt": "Komórki strefy III wolą glikolizę, syntetyzują lipidy i biotransformują leki.",
+  "waga": 1,
+  "karta": "k-16-strefa-3",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G176",
+  "str": "367",
+  "fakt": "W chorobie strefa III pierwsza gromadzi tłuszcz i ulega martwicy niedokrwiennej.",
+  "waga": 1,
+  "karta": "k-16-strefa-3",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G177",
+  "str": "367",
+  "fakt": "Strefa II jest pośrednia: funkcje metaboliczne między I a III.",
+  "waga": 1,
+  "karta": "k-16-strefa-2",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G178",
+  "str": "367",
+  "fakt": "O głównych zadaniach hepatocytu decyduje przystosowanie do mikrośrodowiska – czyli do krwi, z którą się styka.",
+  "waga": 2,
+  "karta": "k-16-strefa-2",
+  "gdzie": "tekst: trzy modele płacika"
+ },
+ {
+  "id": "J16-G179",
+  "str": "367",
+  "fakt": "SER sprzęga nierozpuszczalną w wodzie żółtą bilirubinę (transferazy glukuronylowe) w rozpuszczalny, nietoksyczny glukuronian bilirubiny wydalany do kanalików.",
+  "waga": 2,
+  "karta": "k-16-zoltaczka",
+  "gdzie": "ramka kliniczna: żółtaczka"
+ },
+ {
+  "id": "J16-G180",
+  "str": "367",
+  "fakt": "Gdy glukuronian nie powstaje lub jest źle wydalany, mogą wystąpić choroby z żółtaczką.",
+  "waga": 2,
+  "karta": "k-16-zoltaczka",
+  "gdzie": "ramka kliniczna: żółtaczka"
+ },
+ {
+  "id": "J16-G181",
+  "str": "367",
+  "fakt": "Częsta przyczyna żółtaczki noworodków to słabo rozwinięta SER (hiperbilirubinemia noworodków).",
+  "waga": 2,
+  "karta": "k-16-zoltaczka",
+  "gdzie": "ramka kliniczna: żółtaczka"
+ },
+ {
+  "id": "J16-G182",
+  "str": "367",
+  "fakt": "Leczenie: naświetlanie niebieskim światłem świetlówek, które zmienia bilirubinę niesprzężoną w rozpuszczalny fotoizomer wydalany przez nerki.",
+  "waga": 2,
+  "karta": "k-16-zoltaczka",
+  "gdzie": "ramka kliniczna: żółtaczka"
+ },
+ {
+  "id": "J16-G183",
+  "str": "367",
+  "fakt": "W odróżnieniu od ślinianek i trzustki wątroba mocno się regeneruje, choć komórki odnawiają się na co dzień powoli.",
+  "waga": 1,
+  "karta": "k-16-regeneracja",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G184",
+  "str": "367",
+  "fakt": "Utrata hepatocytów przez toksyny pobudza mitozy zdrowych komórek (rozrost kompensacyjny), który utrzymuje masę tkanki.",
+  "waga": 1,
+  "karta": "k-16-regeneracja",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G185",
+  "str": "367",
+  "fakt": "Po chirurgicznym usunięciu części wątroby tak samo reagują hepatocyty pozostałych płatów.",
+  "waga": 1,
+  "karta": "k-16-regeneracja",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G186",
+  "str": "367",
+  "fakt": "Odbudowany narząd zazwyczaj ma prawidłowy układ płacików i przejmuje pracę utraconej części.",
+  "waga": 2,
+  "karta": "k-16-regeneracja",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G187",
+  "str": "367",
+  "fakt": "Jeden główny płat można czasem przekazać od żyjącego krewnego – pełna funkcja wraca u dawcy i biorcy.",
+  "waga": 2,
+  "karta": "k-16-regeneracja",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G188",
+  "str": "367",
+  "fakt": "W niektórych modelach doświadczalnych w regeneracji biorą udział też komórki macierzyste wątroby (komórki owalne).",
+  "waga": 1,
+  "karta": "k-16-komorki-macierzyste",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G189",
+  "str": "367",
+  "fakt": "Komórki owalne leżą wśród cholangiocytów przy przestrzeniach wrotnych (kanaliki Heringa).",
+  "waga": 1,
+  "karta": "k-16-komorki-macierzyste",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G190",
+  "str": "367",
+  "fakt": "Dają komórki progenitorowe zarówno hepatocytów, jak i cholangiocytów.",
+  "waga": 1,
+  "karta": "k-16-komorki-macierzyste",
+  "gdzie": "tekst: regeneracja"
+ },
+ {
+  "id": "J16-G191",
+  "str": "368",
+  "fakt": "Większość nowotworów złośliwych wątroby pochodzi z hepatocytów lub cholangiocytów przewodów.",
+  "waga": 2,
+  "karta": "k-16-rak-watroby",
+  "gdzie": "ramka kliniczna: nowotwory"
+ },
+ {
+  "id": "J16-G192",
+  "str": "368",
+  "fakt": "Rak wątrobowokomórkowy wiąże się z nabytymi zaburzeniami, np. przewlekłym wirusowym zapaleniem wątroby typu B lub C albo marskością.",
+  "waga": 2,
+  "karta": "k-16-rak-watroby",
+  "gdzie": "ramka kliniczna: nowotwory"
+ },
+ {
+  "id": "J16-G193",
+  "str": "368",
+  "fakt": "Są trzy pokrewne sposoby widzenia organizacji wątroby; każdy podkreśla inny aspekt pracy hepatocytów.",
+  "waga": 1,
+  "karta": "k-16-gronko",
+  "gdzie": "ryc. 16-18 (trzy koncepcje)"
+ },
+ {
+  "id": "J16-G194",
+  "str": "368",
+  "fakt": "(a) W płaciku anatomicznym krew obu naczyń dopływowych idzie do środka płacika, a komórki oddają do mijającej je krwi różne substancje.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "ryc. 16-18 (trzy koncepcje)"
+ },
+ {
+  "id": "J16-G195",
+  "str": "368",
+  "fakt": "(b) Płacik czynnościowy (wrotny): żółć z trzech płacików klasycznych spływa do przewodu żółciowego w triadzie pośrodku; obszar ma kształt trójkąta.",
+  "waga": 1,
+  "karta": "k-16-placik-czynnosciowy",
+  "gdzie": "ryc. 16-18 (trzy koncepcje)"
+ },
+ {
+  "id": "J16-G196",
+  "str": "368",
+  "fakt": "(c) Gronko: różna zawartość tlenu i składników wzdłuż sinusoidów; krew z jednej przestrzeni wrotnej zaopatruje hepatocyty co najmniej dwóch płacików klasycznych.",
+  "waga": 1,
+  "karta": "k-16-gronko",
+  "gdzie": "ryc. 16-18 (trzy koncepcje)"
+ },
+ {
+  "id": "J16-G197",
+  "str": "368",
+  "fakt": "(c) Strefa I jest najbardziej natlenowana, strefa III najmniej; strefa I różni się zasadniczo aktywnością metaboliczną od strefy III.",
+  "waga": 1,
+  "karta": "k-16-strefa-1",
+  "gdzie": "ryc. 16-18 (trzy koncepcje)"
+ },
+ {
+  "id": "J16-G198",
+  "str": "368",
+  "fakt": "(c) Wiele zmian patologicznych w wątrobie najlepiej zrozumieć dzięki koncepcji gronka.",
+  "waga": 2,
+  "karta": "k-16-gronko",
+  "gdzie": "ryc. 16-18 (trzy koncepcje)"
+ }
+]

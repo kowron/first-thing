@@ -1,0 +1,266 @@
+[
+ {
+  "id": "o-tchawica",
+  "pole": "s",
+  "jest": "66, 69",
+  "ma_byc": "67–70, 81",
+  "strona": "67–70, 81",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-chrzastki-tchawicze",
+  "pole": "s",
+  "jest": "70, 73",
+  "ma_byc": "71–72",
+  "strona": "71–72",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wiezadla-obraczkowe",
+  "pole": "s",
+  "jest": "73, 81",
+  "ma_byc": "72, 81",
+  "strona": "72, 81",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-miesien-tchawiczy",
+  "pole": "s",
+  "jest": "73",
+  "ma_byc": "72–73",
+  "strona": "72–73",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-blona-sluzowa-tchawicy",
+  "pole": "s",
+  "jest": "70, 73",
+  "ma_byc": "71, 73",
+  "strona": "71, 73",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-gruczoly-tchawicze",
+  "pole": "s",
+  "jest": "73, 75",
+  "ma_byc": "73–74",
+  "strona": "73–74",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-blona-wloknista-tchawicy",
+  "pole": "s",
+  "jest": "70, 73",
+  "ma_byc": "71–72",
+  "strona": "71–72",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-blona-zewnetrzna-tchawicy",
+  "pole": "s",
+  "jest": "70, 81",
+  "ma_byc": "71, 81",
+  "strona": "71, 81",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-rozdwojenie-tchawicy",
+  "pole": "s",
+  "jest": "69–70",
+  "ma_byc": "68–70, 79",
+  "strona": "68–70, 79",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-kat-rozdwojenia",
+  "pole": "s",
+  "jest": "75",
+  "ma_byc": "74–75",
+  "strona": "74–75",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-ostroga-tchawicy",
+  "pole": "s",
+  "jest": "73, 75",
+  "ma_byc": "72, 75",
+  "strona": "72, 75",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-naczynia-tchawicy",
+  "pole": "s",
+  "jest": "81",
+  "ma_byc": "80–81",
+  "strona": "80–81",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-czesc-piersiowa",
+  "pole": "s",
+  "jest": "78, 81",
+  "ma_byc": "78–79",
+  "strona": "78–79",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oskrzela-glowne",
+  "pole": "s",
+  "jest": "75, 77–78",
+  "ma_byc": "74–77",
+  "strona": "74–77",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oskrzele-glowne-prawe",
+  "pole": "s",
+  "jest": "77–78",
+  "ma_byc": "76–77, 80",
+  "strona": "76–77, 80",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oskrzele-glowne-lewe",
+  "pole": "s",
+  "jest": "77–78",
+  "ma_byc": "76–77, 80",
+  "strona": "76–77, 80",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-drzewo-oskrzelowe",
+  "pole": "s",
+  "jest": "75, 83",
+  "ma_byc": "74, 82, 99–105",
+  "strona": "74, 82, 99–105",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 74, 82, 96, 98–105, 135"
+ },
+ {
+  "id": "o-oskrzela-platowe",
+  "pole": "s",
+  "jest": "77–78, 90",
+  "ma_byc": "77, 101",
+  "strona": "77, 101",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-op-gorne-prawe",
+  "pole": "s",
+  "jest": "77–78, 100–101",
+  "ma_byc": "77, 101, 103",
+  "strona": "77, 101, 103",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-op-srodkowe",
+  "pole": "s",
+  "jest": "77–78, 100–101",
+  "ma_byc": "77, 101, 105",
+  "strona": "77, 101, 105",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-op-dolne-prawe",
+  "pole": "s",
+  "jest": "100–101, 104–105",
+  "ma_byc": "101, 105",
+  "strona": "101, 105",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-op-gorne-lewe",
+  "pole": "s",
+  "jest": "100–103",
+  "ma_byc": "101–103",
+  "strona": "101–103",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-galaz-gorna-l",
+  "pole": "s",
+  "jest": "102–105",
+  "ma_byc": "102–103",
+  "strona": "102–103",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-galaz-dolna-l",
+  "pole": "s",
+  "jest": "104–105",
+  "ma_byc": "103",
+  "strona": "103",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-op-dolne-lewe",
+  "pole": "s",
+  "jest": "100–101, 104–105",
+  "ma_byc": "101, 105",
+  "strona": "101, 105",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-grona",
+  "pole": "s",
+  "jest": "83, 100–101",
+  "ma_byc": "82, 100, 115–116",
+  "strona": "82, 100, 115–116",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 82, 90, 100, 115–116"
+ },
+ {
+  "id": "o-pecherzyki-plucne",
+  "pole": "s",
+  "jest": "83, 100–101",
+  "ma_byc": "82, 100, 118",
+  "strona": "82, 100, 118",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 82, 100, 118–119"
+ },
+ {
+  "id": "o-przegroda-miedzypecherzykowa",
+  "pole": "s",
+  "jest": "100–101",
+  "ma_byc": "100, 118",
+  "strona": "100, 118",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-przegrody-miedzyzrazikowe",
+  "pole": "s",
+  "jest": "89–90",
+  "ma_byc": "89–90, 116",
+  "strona": "89–90, 116",
+  "sprawdzil": "KO2",
+  "ok": true
+ }
+]

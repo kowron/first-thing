@@ -1,0 +1,9 @@
+- 19:50 SILNIK: przeczytany plan, ustalenia dla CIAŁA/PANELU zapisane w USTALENIA.md; architektura: rury z osi (atrybuty + tekstura stanu), soczewka = stożkowy wykrój z tekstury głębokości osi (MAX), przebieg nieprzezroczysty + szklany, mapa głębi do trafiania/podpisów
+- 20:00 SILNIK: pierwsza wersja rysuje (silnik/proba/atlas3d.js, strona próbna silnik/proba/strona.html, zrzuty: node silnik/zrzut.js out.png "js…"); budowanie: node silnik/buduj.mjs [--proba]
+- 20:07 SILNIK: pierwsza wersja z prawdziwym ciałem w silnik/wyjscie/atlas3d.js, ogłoszona w USTALENIA. Dalej: skóra-duch, szklane narządy, soczewka tylko na tętnicę, testy, rozklad
+- 20:20 SILNIK: rozklad() działa (schemat z ciała), testy: node silnik/testy3d.js [--szybko]; kierunki patrzenia: python3 silnik/widoki.py dane3d.json (dopisuje pole widok)
+- 20:30 SILNIK: przezroczyste niezwiązane naczynia, LOD rur (569 tys. trójkątów, w całości ~20 tys.), naprawiony kanał alfa, telefon i schemat obejrzane. Dalej: pomiar CPU, impuls/najazd, dopieszczanie podpisów
+- 20:55 SILNIK: klasy krycia szkła, wersja kobieca (narządy + skóra bez męskich cech), narząd wybranej tętnicy wyraźnieje, płynna zmiana motywu, wejście, kompilacja shaderów w tle, pakiet 650 KB. Zostało: pełne testy z prawdziwym ciałem, dopieszczenie, raport
+- 21:02 SILNIK: przegląd kodu (zegar na wolnym sprzęcie, wykrój przy zoomie, prawa strona, podświetlenie), testy szybkie 21/21; pełne z ciałem w toku
+- 21:10 SILNIK: wersja pełna wydana (649 KB, gzip 182), ustalenia dopisane; ostatni przebieg testów
+- 21:15 SILNIK: KONIEC. Finalny pakiet: testy szybkie 45/45, z prawdziwym ciałem (trafianie, bezczynność, motywy) patrz raport

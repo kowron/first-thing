@@ -1,0 +1,387 @@
+[
+ {
+  "id": "k-16-wymiana",
+  "rodzaj": "blad",
+  "co": "Zdanie z kr: „Włókna w przestrzeni Dissego blokują wymianę: cierpi krzepnięcie i spada poziom albumin” brzmi jak stan prawidłowy (przy zatokach normalnie są włókna siateczkowe). Brakuje warunku. Poprawka: „W marskości nadmiar tkanki łącznej wypełnia przestrzeń Dissego i zakłóca wymianę…”.",
+  "ksiazka": "„W zwłóknieniu wątroby, które jest charakterystyczne w przebiegu marskości… tkanka łączna może wypełniać przestrzeń okołozatokową i zakłócać wymianę”.",
+  "strona": "365"
+ },
+ {
+  "id": "k-16-mitochondria",
+  "rodzaj": "blad",
+  "co": "Karta o peroksysomach, a pole swiat (to, co ma się świecić) opisuje mitochondria: „podłużne, ciepłoczerwone owale z pofałdowanym wnętrzem… iskierki energii”. Gracz weźmie mitochondria za peroksysomy. Opisać peroksysomy (w miejscu karty są już „ciemne peroksysomy”).",
+  "ksiazka": "Peroksysomy i mitochondria to w tekście dwa osobne organella; energię dostarczają mitochondria.",
+  "strona": "367"
+ },
+ {
+  "id": "k-16-strefa-1",
+  "rodzaj": "blad",
+  "co": "Niepełne strony: zdanie o zasadochłonności i szorstkiej siateczce pochodzi ze s. 365, której brak w str (362, 367). Podobnie k-16-marskosc (str 360, a miofibroblasty są na s. 362 i wypełnianie przestrzeni Dissego na s. 365) i k-16-kupffer (bilirubina ze śledziony: s. 365).",
+  "ksiazka": "RER i zasadochłonność przy przestrzeniach wrotnych: s. 365.",
+  "strona": "362, 365"
+ },
+ {
+  "id": "k-16-boch-watroba",
+  "rodzaj": "blad",
+  "co": "POZIOM P0: „Wątroba leży pod przeponą, po prawej stronie, ponad żołądkiem i jelitami”. To tabliczka z Bochenka (dozwolona jako podpis), ale jeśli liczy się jako kuleczka do zebrania, to jest dokładnie ten przypadek, którego użytkownik zakazał.",
+  "ksiazka": "Położenie wątroby to wiedza szkolna (granica.md).",
+  "strona": "360"
+ },
+ {
+  "id": "k-16-drogi-zolciowe",
+  "rodzaj": "blad",
+  "co": "POZIOM P2 i niemal same powtórki: zlewanie się dróg, „wątrobowy wspólny + pęcherzykowy = żółciowy wspólny” to szkoła, a reszta jest w k-16-hering, k-16-miedzyplacikowe, k-16-przewody-lacza-sie, k-16-cholangiocyty i k-16-przewod-zolciowy. Usunąć kartę (ewentualną tabelę dołączyć do k-16-cholangiocyty).",
+  "ksiazka": "Przebieg dróg żółciowych: s. 368 i ryc. 16-19.",
+  "strona": "368, 369"
+ },
+ {
+  "id": "k-16-przewod-pecherzykowy",
+  "rodzaj": "blad",
+  "co": "POZIOM P1–P2: tematem jest to, że przewód łączy pęcherzyk z wątrobowym wspólnym; ściana powtarza k-16-przewod-zolciowy. Nowe są tylko gruczoły śluzowe w niektórych obszarach. Scalić z k-16-przewod-zolciowy.",
+  "ksiazka": "„z gruczołami śluzowymi w niektórych obszarach przewodu pęcherzykowego”.",
+  "strona": "368, 369"
+ },
+ {
+  "id": "k-16-triada",
+  "rodzaj": "blad",
+  "co": "POZIOM P2 w rdzeniu: skład triady, gałąź wrotnej ze składnikami, tętnica z tlenem uczeń po rozszerzeniu zna (granica.md, podstawa.json). Skrócić to do pół zdania; zostawić 1–2 przewodziki, nabłonek sześcienny, naczynia chłonne i nerwy poza triadą (albo scalić z k-16-przestrzen-wrotna).",
+  "ksiazka": "Triada: s. 360; 1–2 przewody z nabłonkiem sześciennym.",
+  "strona": "360, 361"
+ },
+ {
+  "id": "k-16-zatoki",
+  "rodzaj": "blad",
+  "co": "POZIOM P2 w rdzeniu i powtórki: „naczynia zatokowe mieszają krew i uchodzą do żyły środkowej” to szkoła; nieciągłość ściany, Kupffer i Ito mają osobne karty. Skrócić lub scalić z k-16-srodblonek-okienka.",
+  "ksiazka": "Sinusoidy: s. 360–361.",
+  "strona": "360, 361"
+ },
+ {
+  "id": "k-16-hepatocyty",
+  "rodzaj": "blad",
+  "co": "POZIOM P2: temat karty to kształt hepatocytu, blaszki promieniście ku żyle środkowej i zatoki między nimi. Scalić z k-16-hepatocyt-wnetrze (tam są rzeczy ponad liceum).",
+  "ksiazka": "Hepatocyty i płaciki: s. 360.",
+  "strona": "360"
+ },
+ {
+  "id": "k-16-sklad-zolci",
+  "rodzaj": "blad",
+  "co": "POZIOM P2 w dużej części: sole kwasów żółciowych, cholesterol, bilirubina i emulgowanie to szkoła (sekcja „Zadanie w jelicie” to więcej niż pół zdania). Zostawić kwas cholowy, sole z mniejszą liczbą protonów, fosfolipidy, kwasy tłuszczowe, kierunek.",
+  "ksiazka": "Skład żółci: s. 364–365.",
+  "strona": "364, 365"
+ },
+ {
+  "id": "k-16-rer",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "„transferyna przenosząca żelazo”: książka tylko wymienia transferynę, nie mówi, co robi. „obsadzona rybosomami” (i w dlaczego p-16-rer-3 „przez liczne rybosomy”) też nie pochodzi z rozdz. 15–16. Usunąć funkcję transferyny i rybosomy albo wziąć rybosomy w krótki nawias jako objaśnienie nazwy.",
+  "ksiazka": "„białek osocza, w tym albumin, fibrynogenu, apolipoprotein, transferyny”; „RER koncentruje się na syntezie białek osocza i powoduje zasadochłonność”.",
+  "strona": "360, 365"
+ },
+ {
+  "id": "k-16-mitochondria",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "Dwa dodatki spoza rozdziału: „Puryny to jeden z rodzajów zasad budujących kwasy nukleinowe” i „nadtlenek wodoru, znany jako woda utleniona”. Usunąć.",
+  "ksiazka": "„utlenianiu nadmiaru kwasów tłuszczowych… rozkładzie nadtlenku wodoru… konwersji nadmiaru puryn do kwasu moczowego”.",
+  "strona": "367"
+ },
+ {
+  "id": "k-16-przypadek-zoltaczka",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "Mechanizm dopisany: „Barwnik zalega wtedy we krwi i odkłada się między innymi w twardówkach” (i dlaczego w p-16-przypadek-zoltaczka-3). Książka mówi tylko, że twardówki wydają się zażółcone, i wskazuje hepatocyty. Usunąć zdanie o odkładaniu.",
+  "ksiazka": "Pytanie 8: „twardówki wydają się zażółcone”; odpowiedź d (hepatocyty).",
+  "strona": "372"
+ },
+ {
+  "id": "k-16-przewod-zolciowy",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "„Skąpa budowa odpowiada temu, że te rury głównie przewodzą płyn” (to samo w dlaczego p-16-przewod-zolciowy-2): wniosek, którego nie ma w książce. Usunąć.",
+  "ksiazka": "„Blaszka właściwa… i błona podśluzowa są stosunkowo cienkie” bez uzasadnienia.",
+  "strona": "368, 369"
+ },
+ {
+  "id": "k-16-cholangiocyty",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "„To odróżnia je od komórek zwykłych przewodów, które przede wszystkim tworzą ścianę drogi”: książka nie mówi nic takiego. Usunąć.",
+  "ksiazka": "Tylko: cholangiocyty pęcherzyka wyspecjalizowane w pobieraniu wody.",
+  "strona": "369, 371"
+ },
+ {
+  "id": "k-16-komorki-macierzyste",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "Definicje szkolne dopisane całymi zdaniami („Komórka macierzysta potrafi się dzielić…”, „Progenitor to szczebel pomiędzy…”). Skrócić do krótkiego nawiasu przy słowie „progenitorowe”.",
+  "ksiazka": "Komórki owalne: „wytwarzają komórki progenitorowe zarówno hepatocytów, jak i cholangiocytów”.",
+  "strona": "367, 368"
+ },
+ {
+  "id": "k-16-ser",
+  "rodzaj": "brak-faktu",
+  "co": "Brakuje: KWASY ŻÓŁCIOWE (obok bilirubiny i związków toksycznych) są pobierane z przestrzeni Dissego, przerabiane w SER i wydzielane do kanalików (GH-140, wyrzucone jako „uwaga przy schemacie”). To czynność komórki, nie drobiazg rysunkowy.",
+  "ksiazka": "Ryc. 16-16, punkt (2): „bilirubina (związana z albuminą) i kwasy żółciowe są pobierane z przestrzeni okołozatokowej, przetwarzane przez enzymy… SER i wydzielane do kanalików”.",
+  "strona": "366"
+ },
+ {
+  "id": "k-16-gwiazdziste",
+  "rodzaj": "brak-faktu",
+  "co": "Brakuje: komórki Ito wytwarzają bardzo MAŁO macierzy i wzmacnia ona ścianę sinusoidu (GH-127); jest to w fiszkach „Szkiełko” (416037).",
+  "ksiazka": "Ryc. 16-15: „wydzielają bardzo małą ilość składników macierzy pozakomórkowej wzmacniających ścianę sinusoidu”.",
+  "strona": "365"
+ },
+ {
+  "id": "k-16-przestrzenie-miedzykomorkowe",
+  "rodzaj": "powtorzenie",
+  "co": "Cała karta powtarza k-16-pompy-sodowe (mikrokosmki, błony podstawno-boczne, duże przestrzenie, woda biernie), a fałdy i włośniczki są też w k-16-pecherzyk-sciana. Scalić z k-16-pompy-sodowe, dopisując tylko włośniczki blaszki właściwej.",
+  "ksiazka": "Jeden akapit i podpis ryc. 16-20b.",
+  "strona": "369, 370"
+ },
+ {
+  "id": "k-16-hepatocyty",
+  "rodzaj": "powtorzenie",
+  "co": "Sekcja „Dwie strony” (krew/żółć, większa i mniejsza powierzchnia) to treść k-16-wymiana.",
+  "ksiazka": "Domeny sinusoidalne i szczytowe: s. 362.",
+  "strona": "362"
+ },
+ {
+  "id": "k-16-wymiana",
+  "rodzaj": "powtorzenie",
+  "co": "Sekcja „Gdy włókna zajmą miejsce” powtarza k-16-marskosc („Skutek”) i k-16-gwiazdziste. Trzymać włóknienie i skutki (krzepnięcie, hipoalbuminemia) w jednej karcie.",
+  "ksiazka": "Ramka o zwłóknieniu: s. 365.",
+  "strona": "365"
+ },
+ {
+  "id": "k-16-watroba",
+  "rodzaj": "powtorzenie",
+  "co": "75% / 25% i „podwójne ukrwienie” są rozpisane tu i w k-16-krew-watroby. Tu zostawić pół zdania.",
+  "ksiazka": "s. 360.",
+  "strona": "360"
+ },
+ {
+  "id": "k-16-strefa-1",
+  "rodzaj": "powtorzenie",
+  "co": "Zdanie o zasadochłonności przy przestrzeniach wrotnych powtarza k-16-rer.",
+  "ksiazka": "s. 365.",
+  "strona": "365"
+ },
+ {
+  "id": "k-16-hering",
+  "rodzaj": "powtorzenie",
+  "co": "Droga kanalik → Hering → okołopłacikowy → międzypłacikowy jest opisana trzy razy (k-16-hering, k-16-miedzyplacikowe, k-16-drogi-zolciowe), a „jedna warstwa cholangiocytów poza kanalikami” także w k-16-przewody-lacza-sie i k-16-cholangiocyty.",
+  "ksiazka": "s. 363–364 i ryc. 16-17.",
+  "strona": "363, 364, 366"
+ },
+ {
+  "id": "p-16-drogi-zolciowe-1",
+  "rodzaj": "powtorzenie",
+  "co": "Trzecie to samo układanie drogi żółci co p-16-hering-2 i p-16-miedzyplacikowe-3 (i banalne p-16-przewody-lacza-sie-2). Zostawić jedno.",
+  "ksiazka": "s. 364.",
+  "strona": "364"
+ },
+ {
+  "id": "k-16-banka",
+  "rodzaj": "powtorzenie",
+  "co": "Zapalenie trzustki (kamienie, samotrawienie) ma już osobną kartę k-16-zapalenie-trzustki w części E/F. Zostawić tu pół zdania.",
+  "ksiazka": "Ramka s. 359.",
+  "strona": "359"
+ },
+ {
+  "id": "p-16-pecherzyk-sciana-1",
+  "rodzaj": "przepisane",
+  "co": "To pytanie 6 z książki prawie słowo w słowo (te same odpowiedzi: wydziela śluz, gruba podśluzówka, cały pokryty surowiczą, rozcieńcza żółć). Użytkownik: pytań z książki nie przepisujemy. Ułożyć nowe, np. o mięśniówce, przydance i fałdach.",
+  "ksiazka": "Pytanie 6, s. 372.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-kanalik-zolciowy-2",
+  "rodzaj": "przepisane",
+  "co": "Trzy z czterech zdań to opcje pytania 5 z książki (graniczą ze śródbłonkiem, część triady, kontakt z osoczem). Ułożyć nowe o rowkach, desmosomach, mikrokosmkach i kierunku.",
+  "ksiazka": "Pytanie 5, s. 372.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-przypadek-slinianka-1",
+  "rodzaj": "przepisane",
+  "co": "Pytanie 9 z książki z tymi samymi opcjami (Na+, HCO3−, H2O, Ca2+), a karta k-16-przypadek-slinianka przepisuje całą listę objawów. Zmienić przypadek i pytanie, zostawić wiedzę o przewodzie prążkowanym.",
+  "ksiazka": "Pytanie 9, s. 372.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-przypadek-zoltaczka-1",
+  "rodzaj": "przepisane",
+  "co": "Pytanie 8 z książki (ten sam przypadek i odpowiedź); karta k-16-przypadek-zoltaczka przepisuje dane pacjentki (6 piw, 2,5 mg/dl, norma). Przerobić na pytanie o mechanizm bez kopiowania przypadku.",
+  "ksiazka": "Pytanie 8, s. 372.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-przypadek-gierke-3",
+  "rodzaj": "przepisane",
+  "co": "Pytanie 10 z książki z jego opcjami (ziarna zymogenu, rybosomy, glikogen); karta k-16-przypadek-gierke i p-16-przypadek-gierke-1 powtarzają ten sam opis. Zostawić fakt, pytanie ułożyć inaczej.",
+  "ksiazka": "Pytanie 10, s. 372.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-przestrzenie-miedzykomorkowe-3",
+  "rodzaj": "pytanie",
+  "co": "B „Odzyskuje przede wszystkim Na+” (klucz: tylko przewód prążkowany) da się obronić jako „oba”: nabłonek pęcherzyka też czynnie przenosi Na+ pompami. Zmienić na „Skutek: ślina traci Na+” albo usunąć B.",
+  "ksiazka": "Pęcherzyk: „aktywność pomp Na+ w błonie podstawno-bocznej, a następnie bierny transport wody”.",
+  "strona": "354, 369"
+ },
+ {
+  "id": "p-16-zatoki-3",
+  "rodzaj": "pytanie",
+  "co": "„Sąsiad krwi w sinusoidzie” jest nieostre: komórka Ito leży za śródbłonkiem, w przestrzeni Dissego. Zapytać: „Której komórki NIE ma w ścianie sinusoidu ani w przestrzeni Dissego?”.",
+  "ksiazka": "Komórki Kupffera w wyściółce, Ito w przestrzeni okołozatokowej.",
+  "strona": "362"
+ },
+ {
+  "id": "p-16-drogi-zolciowe-3",
+  "rodzaj": "pytanie",
+  "co": "A „Z połączenia z pęcherzykowym powstaje przewód żółciowy wspólny”: brak podmiotu (co z pęcherzykowym?). Dopisać „przewodu wątrobowego wspólnego”. Poza tym poziom P2.",
+  "ksiazka": "s. 368.",
+  "strona": "368"
+ },
+ {
+  "id": "p-16-glikogen-2",
+  "rodzaj": "pytanie",
+  "co": "Niezrozumiałe: „niedobór albumin jako definicja”, „alkoholizm jako częsta przyczyna”. Odpowiedź widać po samej formie. Ułożyć zdania o stłuszczeniu różniące się jednym słowem (triglicerydy/glikogen, odwracalne, strefa III).",
+  "ksiazka": "Ramka o stłuszczeniu.",
+  "strona": "367"
+ },
+ {
+  "id": "p-16-przypadek-zoltaczka-2",
+  "rodzaj": "pytanie",
+  "co": "Pyta o normę podaną w treści zadania testowego, nie o wiedzę z rozdziału; dystraktory 1,9–2,5, 2,5–3,5 widać bez nauki. Usunąć (tak samo p-16-przypadek-zoltaczka-3).",
+  "ksiazka": "Norma 0,3–1,9 mg/dl pada tylko w pytaniu 8.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-watroba-1 (i 7 innych z E/F)",
+  "rodzaj": "pytanie",
+  "co": "Przeciek wzorca: gdy E i F to obie pary („A i C”/„B i D”), zawsze jedna z nich jest dobra (watroba-1, przewody-lacza-sie-1, komorki-macierzyste-1, placik-1, strefa-1-1, zyla-srodkowa-1, glikogen-1, srodblonek-okienka-1; podobnie regeneracja-3 i kanalik-zolciowy-3, gdzie przy parze „wszystkie poprawne / niepoprawne” dobre są zawsze wszystkie poprawne). Dać czasem poprawne A–D albo „wszystkie niepoprawne” przy parach.",
+  "ksiazka": "Format kolokwium A–F.",
+  "strona": "-"
+ },
+ {
+  "id": "p-16-wymiana-1",
+  "rodzaj": "pytanie",
+  "co": "Zbyt łatwe: B i C znaczą to samo (strona kanalika), więc obie odpadają; A („żadna, białka wydzielają komórki Kupffera”) jest absurdalna. Zostaje D.",
+  "ksiazka": "Białka osocza: domena sinusoidalna.",
+  "strona": "362"
+ },
+ {
+  "id": "p-16-marskosc-1",
+  "rodzaj": "pytanie",
+  "co": "A–D absurdalne (po resekcji, przed włóknieniem), klucz F widać bez wiedzy. Dać zdania różniące się jednym słowem: późno/wcześnie, poza/w obrębie przestrzeni, fibroblasty i Ito/Kupffera.",
+  "ksiazka": "Ramka o marskości.",
+  "strona": "360"
+ },
+ {
+  "id": "p-16-hepatocyt-wnetrze-2",
+  "rodzaj": "pytanie",
+  "co": "Dystraktory „pusta, wypełniona śluzem” i „zasadochłonna, bo nie ma mitochondriów” widać bez wiedzy.",
+  "ksiazka": "„kwasochłonną, bogatą w mitochondria cytoplazmą”.",
+  "strona": "360"
+ },
+ {
+  "id": "p-16-miedzyplacikowe-1",
+  "rodzaj": "pytanie",
+  "co": "Zbyt łatwe: B, C, D opisują zupełnie inne struktury. Różnicować jednym szczegółem (sześcienny lub walcowaty/płaski, pochewka jest/nie ma, przestrzeń wrotna/blaszka).",
+  "ksiazka": "s. 364.",
+  "strona": "364"
+ },
+ {
+  "id": "p-16-przewod-pecherzykowy-1",
+  "rodzaj": "pytanie",
+  "co": "Zbyt łatwe: „dokrewne wysp” i „łojowe” nie mają sensu w przewodzie.",
+  "ksiazka": "„z gruczołami śluzowymi w niektórych obszarach”.",
+  "strona": "368, 369"
+ },
+ {
+  "id": "p-16-przewod-zolciowy-3",
+  "rodzaj": "pytanie",
+  "co": "C „przydanka jedyną warstwą pod nabłonkiem” jest sztuczne i od razu widoczne; poprawnie brzmiące A, B, D to powtórka p-16-przewod-zolciowy-2.",
+  "ksiazka": "s. 368.",
+  "strona": "368"
+ },
+ {
+  "id": "p-16-zoltaczka-noworodka-3",
+  "rodzaj": "pytanie",
+  "co": "Banalne: „co NIE prowadzi do żółtaczki?” z odpowiedzią „wydalenie fotoizomeru”, czyli leczenie, obok trzech oczywistych przyczyn.",
+  "ksiazka": "Ramka o żółtaczce.",
+  "strona": "367"
+ },
+ {
+  "id": "p-16-przypadek-gierke-2",
+  "rodzaj": "pytanie",
+  "co": "Banalne: „żółte twardówki po alkoholu” to widocznie inny przypadek. Usunąć (tak samo p-16-przypadek-slinianka-3: „ślinotok” przy suchości ust).",
+  "ksiazka": "Pytanie 10, s. 372.",
+  "strona": "372"
+ },
+ {
+  "id": "p-16-zolc-z-ser-3",
+  "rodzaj": "pytanie",
+  "co": "Banalne układanie: osocze, powierzchnia od krwi, wnętrze, powierzchnia szczytowa, kanalik; kolejność wynika z nazw. Usunąć.",
+  "ksiazka": "s. 364–365.",
+  "strona": "364"
+ },
+ {
+  "id": "p-16-przewody-lacza-sie-2",
+  "rodzaj": "pytanie",
+  "co": "Banalne: małe, coraz większe, prawy i lewy. Usunąć.",
+  "ksiazka": "s. 364.",
+  "strona": "364"
+ },
+ {
+  "id": "p-16-przewod-pecherzykowy-3",
+  "rodzaj": "pytanie",
+  "co": "POZIOM P0–P2: pęcherzyk → przewód pęcherzykowy → żółciowy wspólny → dwunastnica. Usunąć.",
+  "ksiazka": "s. 368.",
+  "strona": "368"
+ },
+ {
+  "id": "p-16-triada-1",
+  "rodzaj": "pytanie",
+  "co": "POZIOM P2: co należy do triady (tak samo p-16-triada-2: tętnica niesie tlen, żyła wrotna mało tlenu; p-16-triada-3). Zamienić na 1–2 przewodziki, nabłonek, naczynia chłonne i nerwy.",
+  "ksiazka": "s. 360.",
+  "strona": "360"
+ },
+ {
+  "id": "p-16-zyla-srodkowa-3",
+  "rodzaj": "pytanie",
+  "co": "POZIOM P2: sinusoidy → żyła środkowa → żyły wątrobowe → żyła główna dolna. Usunąć albo zastąpić pytaniem o ścianę żyły środkowej.",
+  "ksiazka": "s. 362.",
+  "strona": "362"
+ },
+ {
+  "id": "p-16-zatoki-1",
+  "rodzaj": "pytanie",
+  "co": "POZIOM P2: sinusoidy mieszają krew żylną z tętniczą. Podobnie p-16-hepatocyty-1 (nabłonkowe), p-16-hepatocyty-2 (C), p-16-krew-watroby-2 (B), p-16-kupffer-1 (Kupffer w zatokach).",
+  "ksiazka": "s. 360–361.",
+  "strona": "361"
+ },
+ {
+  "id": "p-16-regeneracja-1",
+  "rodzaj": "pytanie",
+  "co": "Zbyt łatwe i bliskie P2: „wcale”, „komórki Kupffera w hepatocyty”. Pytać o rozrost kompensacyjny kontra komórki owalne.",
+  "ksiazka": "s. 367.",
+  "strona": "367"
+ },
+ {
+  "id": "k-16-rer (i 10 innych)",
+  "rodzaj": "niejasne",
+  "co": "Wtręty „co pamiętasz ze szkoły”, „znasz ze szkoły”, „o którym wiesz ze szkoły” w 11 kartach (przewody-lacza-sie, hepatocyty, zyla-srodkowa, kupffer, rer, glikogen, mitochondria, sklad-zolci, bilirubina-droga, drogi-zolciowe, przewod-pecherzykowy) brzmią jak notatka autora i niczego nie uczą. Usunąć.",
+  "ksiazka": "Nie z książki.",
+  "strona": "-"
+ },
+ {
+  "id": "k-16-placik",
+  "rodzaj": "niejasne",
+  "co": "„cały płacik uznaje się za podstawową jednostkę czynnościową”, a obok karta „płacik czynnościowy” to inna figura: student je pomyli. Dopisać „(nie mylić z płacikiem czynnościowym)” albo usunąć zdanie.",
+  "ksiazka": "Podpis ryc. 16-11 kontra s. 367.",
+  "strona": "361, 367"
+ },
+ {
+  "id": "k-16-regeneracja",
+  "rodzaj": "niejasne",
+  "co": "kr: „dzięki któremu można przeszczepić jeden płat od żywego krewnego” gubi „niekiedy”.",
+  "ksiazka": "„jeden główny płat wątroby może być niekiedy przekazany przez żyjącego krewnego”.",
+  "strona": "367"
+ }
+]

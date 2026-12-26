@@ -1,0 +1,3389 @@
+[
+ {
+  "id": "p-usta-czerwien-1",
+  "karta": "k-usta-czerwien",
+  "typ": "kolokwium",
+  "p": "Które zdanie o czerwieni wargowej jest prawdziwe?",
+  "odp": [
+   "Jest przejściem między śluzówką jamy ustnej a skórą.",
+   "Pokrywa ją bardzo cienki nabłonek wielowarstwowy płaski nierogowaciejący.",
+   "Nawilżają ją małe gruczoły ślinowe leżące pod jej nabłonkiem.",
+   "Ma gruczoły potowe, ale nie ma ślinowych."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Czerwień to strefa graniczna między nimi.",
+   "Nabłonek czerwieni rogowacieje, choć jest bardzo cienki.",
+   "Czerwień nie ma gruczołów, zwilża ją ślina z języka.",
+   "Nie ma ani ślinowych, ani potowych.",
+   "Zdanie B jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "317",
+  "trud": 3,
+  "fakty": [
+   "A-094",
+   "A-095",
+   "A-096",
+   "A-097"
+  ]
+ },
+ {
+  "id": "p-usta-czerwien-2",
+  "karta": "k-usta-czerwien",
+  "typ": "ocen",
+  "p": "Czerwień wargowa i jej podłoże.",
+  "odp": [
+   "Tkanka łączna pod nabłonkiem jest słabo unerwiona czuciowo.",
+   "Czerwień ma gruczoły potowe, ale nie ma ślinowych.",
+   "Czerwień nawilżają jej własne gruczoły ślinowe.",
+   "Czerwień pokrywa gruby nabłonek nierogowaciejący."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Jest bogato unerwiona czuciowo.",
+   "Nie ma ani potowych, ani ślinowych.",
+   "Nawilża ją ślina z języka.",
+   "Pokrywa ją bardzo cienki rogowaciejący."
+  ],
+  "str": "317",
+  "trud": 2,
+  "fakty": [
+   "A-094",
+   "A-096",
+   "A-097",
+   "A-098"
+  ]
+ },
+ {
+  "id": "p-usta-czerwien-3",
+  "karta": "k-usta-czerwien",
+  "typ": "wyjatek",
+  "p": "Czego z czterech NIE znajdziesz w czerwieni wargowej?",
+  "odp": [
+   "małych gruczołów ślinowych",
+   "przejścia między śluzówką a skórą",
+   "unerwienia czuciowego",
+   "nabłonka wielowarstwowego płaskiego"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Czerwień nie ma ślinowych ani potowych gruczołów.",
+   "To właśnie jej rola w budowie wargi.",
+   "Tkanka pod spodem jest bogato unerwiona.",
+   "Czerwień pokrywa właśnie taki nabłonek, cienki i rogowaciejący."
+  ],
+  "str": "317",
+  "trud": 1,
+  "fakty": [
+   "A-094",
+   "A-095",
+   "A-096",
+   "A-098"
+  ]
+ },
+ {
+  "id": "p-usta-warga-wewnatrz-1",
+  "karta": "k-usta-warga-wewnatrz",
+  "typ": "roznica",
+  "p": "Czerwień wargowa czy wewnętrzna strona wargi?",
+  "z": [
+   "czerwień wargowa",
+   "wewnątrz wargi"
+  ],
+  "odp": [
+   "nabłonek rogowaciejący, choć bardzo cienki",
+   "nabłonek gruby i nierogowaciejący",
+   "małe gruczoły ślinowe",
+   "zwilżanie śliną pochodzącą z języka",
+   "nabłonek wielowarstwowy płaski"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "Czerwień rogowacieje mimo cienkiego nabłonka.",
+   "Tak wygląda śluzowa strona wargi.",
+   "W czerwieni ich nie ma.",
+   "Czerwień nie ma własnych gruczołów ślinowych.",
+   "Różnią się grubością i rogowaceniem, nie typem."
+  ],
+  "str": "317",
+  "trud": 2,
+  "fakty": [
+   "A-093",
+   "A-094",
+   "A-096",
+   "A-097"
+  ]
+ },
+ {
+  "id": "p-usta-warga-wewnatrz-2",
+  "karta": "k-usta-warga-wewnatrz",
+  "typ": "kolokwium",
+  "p": "Które zdanie o trzech powierzchniach wargi jest prawdziwe?",
+  "odp": [
+   "Warga ma trzy powierzchnie pokryte takim samym nabłonkiem.",
+   "Od zewnątrz warga ma cienką skórę z gruczołami potowymi i włosami.",
+   "Od wewnątrz warga ma cienką skórę z mieszkami włosowymi.",
+   "Od wewnątrz nabłonek jest cienki i rogowaciejący."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Każda z trzech powierzchni ma inny nabłonek.",
+   "Tak jest po stronie zewnętrznej.",
+   "Od wewnątrz jest śluzówka z grubym nabłonkiem.",
+   "Od wewnątrz jest gruby i nierogowaciejący.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "317–318",
+  "trud": 1,
+  "fakty": [
+   "A-092",
+   "A-093",
+   "A-104",
+   "A-105"
+  ]
+ },
+ {
+  "id": "p-usta-warga-wewnatrz-3",
+  "karta": "k-usta-warga-wewnatrz",
+  "typ": "ocen",
+  "p": "Budowa wargi na przekroju.",
+  "odp": [
+   "Od wewnątrz jest gruby nabłonek nierogowaciejący.",
+   "Czerwień pokrywa bardzo cienki nabłonek nierogowaciejący.",
+   "Małe gruczoły ślinowe są od wewnątrz i w czerwieni.",
+   "W środku wargi są mięśnie poprzecznie prążkowane."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Tak wygląda strona śluzowa.",
+   "Jest bardzo cienki, ale rogowaciejący.",
+   "W czerwieni gruczołów ślinowych brak.",
+   "Dają wardze dużą ruchomość."
+  ],
+  "str": "317",
+  "trud": 2,
+  "fakty": [
+   "A-091",
+   "A-093",
+   "A-094",
+   "A-096"
+  ]
+ },
+ {
+  "id": "p-usta-nablonek-1",
+  "karta": "k-usta-nablonek",
+  "typ": "kolokwium",
+  "p": "Który opis nabłonka jamy ustnej jest prawdziwy?",
+  "odp": [
+   "Zawsze jest rogowaciejący, bo musi znosić żucie.",
+   "Ma tylko dwie odmiany: rogowaciejącą i nierogowaciejącą.",
+   "Przeważa nierogowaciejący, rogowaciejący pokrywa dziąsła i podniebienie twarde.",
+   "Rogowaciejący przeważa w policzkach i dnie jamy ustnej."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Stopień rogowacenia zależy od miejsca.",
+   "Są trzy, jeszcze częściowo rogowaciejąca.",
+   "Tak opisuje to podsumowanie rozdziału.",
+   "Tam przeważa nierogowaciejący.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie D jest fałszywe."
+  ],
+  "str": "317",
+  "trud": 3,
+  "fakty": [
+   "A-072",
+   "A-336"
+  ]
+ },
+ {
+  "id": "p-usta-nablonek-2",
+  "karta": "k-usta-nablonek",
+  "typ": "ocen",
+  "p": "Złuszczanie i komórki odporności w jamie ustnej.",
+  "odp": [
+   "Komórki złuszczone z nabłonka nierogowaciejącego tracą jądra.",
+   "Komórki częściowo rogowaciejącego nabłonka po złuszczeniu mają jądra.",
+   "Komórki prezentujące antygen przywędrowują do nabłonka z krwi.",
+   "Komórki prezentujące antygen występują tylko w języku."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Komórki te zachowują jądra, inaczej niż w naskórku.",
+   "Jądra zostają w obu niepełnych odmianach.",
+   "To migrujące komórki układu odpornościowego.",
+   "Są w nabłonku całej jamy ustnej."
+  ],
+  "str": "317",
+  "trud": 2,
+  "fakty": [
+   "A-075",
+   "A-089"
+  ]
+ },
+ {
+  "id": "p-usta-nablonek-3",
+  "karta": "k-usta-nablonek",
+  "typ": "wyjatek",
+  "p": "Który z tych opisów nie dotyczy nabłonka jamy ustnej?",
+  "odp": [
+   "przeważnie nie rogowacieje",
+   "jego złuszczone komórki zawsze są bez jąder",
+   "bywa częściowo rogowaciejący",
+   "zawiera przybyłe z krwi komórki prezentujące antygen"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Nierogowaciejący przeważa w jamie ustnej.",
+   "W odmianach nierogowaciejących i częściowych jądra zostają.",
+   "To jedna z trzech odmian.",
+   "Migrują do nabłonka na całym obszarze."
+  ],
+  "str": "317",
+  "trud": 2,
+  "fakty": [
+   "A-072",
+   "A-075",
+   "A-089",
+   "A-336"
+  ]
+ },
+ {
+  "id": "p-usta-sluzowka-wyscielajaca-1",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "typ": "roznica",
+  "p": "Do której śluzówki należy każda cecha?",
+  "z": [
+   "śluzówka żucia",
+   "śluzówka wyściełająca"
+  ],
+  "odp": [
+   "pokrywa podniebienie twarde",
+   "pokrywa podniebienie miękkie",
+   "blaszka właściwa leży wprost na okostnej",
+   "ma grubą podśluzówkę z małymi gruczołami ślinowymi",
+   "pokrywa policzki i dno jamy ustnej",
+   "pokrywa dziąsła"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Podniebienie twarde to śluzówka żucia.",
+   "Miękkie podniebienie jest wyściełane.",
+   "Tak jest w dziąśle i podniebieniu twardym.",
+   "To cecha śluzówki wyściełającej.",
+   "Policzki i dno są wyściełane.",
+   "Dziąsło znosi ścieranie podczas żucia."
+  ],
+  "str": "317",
+  "trud": 2,
+  "fakty": [
+   "A-083",
+   "A-084",
+   "A-085",
+   "A-087"
+  ]
+ },
+ {
+  "id": "p-usta-sluzowka-wyscielajaca-2",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "typ": "kolokwium",
+  "p": "Które zdanie o śluzówce wyściełającej jest prawdziwe?",
+  "odp": [
+   "Obejmuje podniebienie twarde i dziąsła.",
+   "Jej blaszka właściwa spoczywa bezpośrednio na okostnej.",
+   "Ma cienką podśluzówkę bez gruczołów ślinowych.",
+   "Przeważa w niej nabłonek nierogowaciejący, także w gardle."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To śluzówka żucia, nie wyściełająca.",
+   "Na okostnej leży śluzówka żucia.",
+   "Ma grubą podśluzówkę z wieloma małymi gruczołami.",
+   "Nierogowaciejący przeważa w całej tej odmianie.",
+   "Zdanie A jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "317",
+  "trud": 3,
+  "fakty": [
+   "A-083",
+   "A-084",
+   "A-085",
+   "A-086",
+   "A-087"
+  ]
+ },
+ {
+  "id": "p-usta-sluzowka-wyscielajaca-3",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "typ": "ocen",
+  "p": "Zwilżanie i tkanka chłonna śluzówki wyściełającej.",
+  "odp": [
+   "Wydzielina gruczołów stale zwilża śluzówkę i tkankę chłonną.",
+   "Gruczoły ślinowe leżą w grubej podśluzówce.",
+   "Blaszka właściwa śluzówki wyściełającej leży wprost na okostnej.",
+   "Śluzówka policzka to śluzówka wyściełająca."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Tak działa wydzielina małych gruczołów.",
+   "Tam znajduje się ich wiele.",
+   "Tak jest w śluzówce żucia; tu pod spodem jest gruba podśluzówka.",
+   "Policzki są wyściełane."
+  ],
+  "str": "317",
+  "trud": 1,
+  "fakty": [
+   "A-084",
+   "A-085",
+   "A-087",
+   "A-088"
+  ]
+ },
+ {
+  "id": "p-jezyk-grzbiet-1",
+  "karta": "k-jezyk-grzbiet",
+  "typ": "kolokwium",
+  "p": "Dlaczego śluzówka mocno trzyma się mięśni języka?",
+  "odp": [
+   "Bo blaszka właściwa wnika między drobne pęczki mięśni.",
+   "Bo włókna mięśni biegną tylko w jednym kierunku.",
+   "Bo mięśnie języka są gładkie i splecione z nabłonkiem.",
+   "Bo nabłonek zrasta się z kością pod językiem."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Wnikanie tkanki łącznej daje silne przyleganie.",
+   "Biegną we wszystkich kierunkach, a przylega blaszka właściwa.",
+   "Mięśnie języka są prążkowane, przylega blaszka właściwa.",
+   "Przyleganie daje blaszka właściwa wchodząca między mięśnie.",
+   "Zdanie B jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "318",
+  "trud": 2,
+  "fakty": [
+   "A-108",
+   "A-109",
+   "A-110"
+  ]
+ },
+ {
+  "id": "p-jezyk-grzbiet-2",
+  "karta": "k-jezyk-grzbiet",
+  "typ": "ocen",
+  "p": "Dwie powierzchnie języka i jego włókna.",
+  "odp": [
+   "Włókna mięśniowe języka biegną tylko w dwóch kierunkach.",
+   "Dolna powierzchnia języka jest gładka.",
+   "Brodawki rosną na tylnej jednej trzeciej górnej powierzchni.",
+   "Górna powierzchnia języka jest gładka jak spód."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Biegną we wszystkich kierunkach.",
+   "Pokrywa ją gładka błona śluzowa.",
+   "Brodawki są na przednich dwóch trzecich.",
+   "Jest nierówna, ma setki brodawek."
+  ],
+  "str": "318",
+  "trud": 2,
+  "fakty": [
+   "A-108",
+   "A-111",
+   "A-112"
+  ]
+ },
+ {
+  "id": "p-jezyk-grzbiet-3",
+  "karta": "k-jezyk-grzbiet",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE opisuje języka?",
+  "odp": [
+   "gładka dolna powierzchnia",
+   "blaszka właściwa wchodząca między pęczki włókien",
+   "gładka górna powierzchnia",
+   "włókna biegnące we wszystkich kierunkach"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Spód pokrywa gładka śluzówka.",
+   "To zapewnia przyleganie śluzówki.",
+   "Górna powierzchnia jest nierówna, gładki jest spód.",
+   "Stąd wysoka ruchliwość."
+  ],
+  "str": "318",
+  "trud": 1,
+  "fakty": [
+   "A-108",
+   "A-109",
+   "A-111",
+   "A-112"
+  ]
+ },
+ {
+  "id": "p-jezyk-nitkowate-1",
+  "karta": "k-jezyk-nitkowate",
+  "typ": "kolokwium",
+  "p": "Które zdanie o brodawkach nitkowatych jest prawdziwe?",
+  "odp": [
+   "Są nieliczne, lekko zrogowaciałe i mają kształt grzyba.",
+   "Są stożkowate, bardzo liczne i silnie zrogowaciałe.",
+   "Ich powierzchnia jest czerwona, bo nie rogowacieją.",
+   "Ich kubki smakowe leżą na powierzchniach bocznych."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Tak wyglądają grzybowate, nie nitkowate.",
+   "To najliczniejsze, zrogowaciałe brodawki.",
+   "Są szare lub białawe wskutek rogowacenia.",
+   "Nitkowate nie mają kubków smakowych.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "319",
+  "trud": 3,
+  "fakty": [
+   "A-125",
+   "A-126",
+   "A-128",
+   "A-129",
+   "A-144",
+   "A-338"
+  ]
+ },
+ {
+  "id": "p-jezyk-nitkowate-2",
+  "karta": "k-jezyk-nitkowate",
+  "typ": "ocen",
+  "p": "Zadania i rozmieszczenie brodawek.",
+  "odp": [
+   "Szorstkość od nitkowatych ułatwia przesuwanie pokarmu przy żuciu.",
+   "Brodawki to uwypuklenia błony śluzowej o różnych kształtach.",
+   "Na języku są tylko trzy typy brodawek.",
+   "Nitkowate mają nabłonek rogowaciejący, a okolone nierogowaciejący."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Działają jak tarka.",
+   "Wyróżnia się cztery typy.",
+   "Są cztery: nitkowate, grzybowate, liściaste i okolone.",
+   "Okolone, tak jak liściaste, nie rogowacieją."
+  ],
+  "str": "319",
+  "trud": 1,
+  "fakty": [
+   "A-124",
+   "A-127",
+   "A-337"
+  ]
+ },
+ {
+  "id": "p-jezyk-nitkowate-3",
+  "karta": "k-jezyk-nitkowate",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE pasuje do brodawek nitkowatych?",
+  "odp": [
+   "stożkowaty, wydłużony kształt",
+   "silne rogowacenie nabłonka",
+   "szarobiały wygląd powierzchni",
+   "rozpoznawanie smaku"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Tak wyglądają nitkowate.",
+   "Są silnie zrogowaciałe.",
+   "To skutek rogowacenia.",
+   "Nie mają kubków, nie odbierają smaku."
+  ],
+  "str": "319",
+  "trud": 2,
+  "fakty": [
+   "A-125",
+   "A-126",
+   "A-144"
+  ]
+ },
+ {
+  "id": "p-jezyk-nitkowate-4",
+  "karta": "k-jezyk-nitkowate",
+  "typ": "roznica",
+  "p": "Dopasuj cechę do typu brodawek.",
+  "z": [
+   "brodawki nitkowate",
+   "brodawki grzybowate"
+  ],
+  "odp": [
+   "silnie zrogowaciałe",
+   "lekko zrogowaciałe",
+   "rozsiane pomiędzy innymi, znacznie mniej liczne",
+   "uwypuklenia błony śluzowej",
+   "brak kubków smakowych"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   2,
+   0
+  ],
+  "dlaczego": [
+   "Nitkowate rogowacieją mocno.",
+   "Tekst opisuje grzybowate jako lekko zrogowaciałe.",
+   "Grzybowate są rzadsze.",
+   "Wszystkie brodawki są uwypukleniami śluzówki.",
+   "Kubków brakuje na nitkowatych."
+  ],
+  "str": "319",
+  "trud": 3,
+  "fakty": [
+   "A-124",
+   "A-126",
+   "A-128",
+   "A-129",
+   "A-144"
+  ]
+ },
+ {
+  "id": "p-jezyk-kapelusze-1",
+  "karta": "k-jezyk-kapelusze",
+  "typ": "kolokwium",
+  "p": "Które zdanie o brodawkach grzybowatych jest prawdziwe?",
+  "odp": [
+   "Mają kształt grzyba i rdzeń unaczyniony oraz unerwiony.",
+   "Są znacznie mniej liczne niż brodawki nitkowate.",
+   "Ich rdzeń zbudowany jest z mięśni prążkowanych.",
+   "Tworzą równoległe grzbiety po bokach języka."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Rdzeń to blaszka właściwa z naczyniami i nerwami.",
+   "Jest ich o wiele mniej.",
+   "Rdzeń to blaszka właściwa.",
+   "Tak wyglądają liściaste.",
+   "Właśnie te zdania są prawdziwe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "319",
+  "trud": 1,
+  "fakty": [
+   "A-128",
+   "A-130",
+   "A-131"
+  ]
+ },
+ {
+  "id": "p-jezyk-kapelusze-2",
+  "karta": "k-jezyk-kapelusze",
+  "typ": "ocen",
+  "p": "Brodawki liściaste u człowieka.",
+  "odp": [
+   "Tworzą kilka równoległych grzbietów po bokach języka.",
+   "Leżą przed bruzdą graniczną, ku przodowi.",
+   "U starszych ludzi są najlepiej rozwinięte.",
+   "Nie mają kubków smakowych."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "To typowy układ liściastych.",
+   "Tak opisuje ich położenie tekst.",
+   "U starszych są szczątkowe.",
+   "Kubki są na liściastych i grzybowatych."
+  ],
+  "str": "319",
+  "trud": 2,
+  "fakty": [
+   "A-131",
+   "A-132",
+   "A-144"
+  ]
+ },
+ {
+  "id": "p-jezyk-kapelusze-3",
+  "karta": "k-jezyk-kapelusze",
+  "typ": "wyjatek",
+  "p": "Która z cech nie dotyczy brodawek grzybowatych?",
+  "odp": [
+   "zupełny brak kubków smakowych",
+   "kształt przypominający grzyb",
+   "rdzeń z blaszki właściwej",
+   "rozsianie wśród brodawek nitkowatych"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Grzybowate mają kubki smakowe.",
+   "Od tego mają nazwę.",
+   "Zawiera naczynia i nerwy.",
+   "Są rozproszone po grzbiecie."
+  ],
+  "str": "319",
+  "trud": 2,
+  "fakty": [
+   "A-128",
+   "A-130",
+   "A-144"
+  ]
+ },
+ {
+  "id": "p-jezyk-okolone-1",
+  "karta": "k-jezyk-okolone",
+  "typ": "kolokwium",
+  "p": "Które zdanie o gruczołach von Ebnera jest prawdziwe?",
+  "odp": [
+   "Są surowicze i uchodzą do rowka wokół brodawki okolonej.",
+   "Są śluzowe i uchodzą na szczycie brodawki okolonej.",
+   "Uchodzą do rowka wokół brodawek nitkowatych.",
+   "Dzięki ich wydzielinie płyn stale opływa kubki."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Ich przewody kończą się w głębokim rowku.",
+   "Są surowicze i uchodzą do rowka.",
+   "Rowek i gruczoły należą do brodawek okolonych.",
+   "Surowicza wydzielina stale płucze rowek.",
+   "Właśnie te zdania są prawdziwe.",
+   "Nie wszystkie cztery zdania są prawdziwe."
+  ],
+  "str": "319",
+  "trud": 2,
+  "fakty": [
+   "A-135",
+   "A-136"
+  ]
+ },
+ {
+  "id": "p-jezyk-okolone-2",
+  "karta": "k-jezyk-okolone",
+  "typ": "ocen",
+  "p": "Rola wydzieliny gruczołów przy brodawkach okolonych.",
+  "odp": [
+   "Spłukiwanie resztek pozwala odbierać nowe bodźce smakowe.",
+   "Wydzielina zawiera lipazę.",
+   "Lipaza zapobiega tłustemu, hydrofobowemu nalotowi na brodawkach.",
+   "Lipazę zawierają wyłącznie gruczoły von Ebnera."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Kubki mogą reagować na kolejne porcje.",
+   "Lipazę mają te i inne drobne gruczoły ślinowe.",
+   "Nalot utrudniałby czucie smaku.",
+   "Zawierają ją też inne drobne gruczoły ślinowe."
+  ],
+  "str": "319",
+  "trud": 2,
+  "fakty": [
+   "A-138",
+   "A-139",
+   "A-140"
+  ]
+ },
+ {
+  "id": "p-jezyk-okolone-3",
+  "karta": "k-jezyk-okolone",
+  "typ": "wyjatek",
+  "p": "Która cecha brodawek okolonych jest fałszywa?",
+  "odp": [
+   "są największymi brodawkami języka",
+   "są najliczniejszym typem brodawek",
+   "leżą w linii przed bruzdą graniczną",
+   "na ich bokach jest wiele kubków"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Mają największe rozmiary.",
+   "Najliczniejsze są nitkowate, okolonych jest 8–12.",
+   "Ustawione są przed bruzdą.",
+   "Boki są usiane kubkami."
+  ],
+  "str": "319",
+  "trud": 1,
+  "fakty": [
+   "A-125",
+   "A-133",
+   "A-134",
+   "A-137"
+  ]
+ },
+ {
+  "id": "p-jezyk-okolone-4",
+  "karta": "k-jezyk-okolone",
+  "typ": "liczba",
+  "p": "Ile brodawek okolonych ma zwykle język?",
+  "odp": [
+   "2–4",
+   "8–12",
+   "50–100",
+   "około 250"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "To za mało, brodawek jest więcej.",
+   "Zwykle jest ich 8–12.",
+   "To liczba komórek w kubku.",
+   "To kubki na jednej brodawce okolonej."
+  ],
+  "str": "319",
+  "trud": 1,
+  "fakty": [
+   "A-134"
+  ]
+ },
+ {
+  "id": "p-jezyk-gdzie-kubki-1",
+  "karta": "k-jezyk-okolone",
+  "typ": "liczba",
+  "p": "Ile kubków smakowych jest na bocznej powierzchni jednej brodawki okolonej?",
+  "odp": [
+   "około 25",
+   "około 100",
+   "około 250",
+   "około 500"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Za mało o rząd wielkości.",
+   "To górna liczba komórek w jednym kubku.",
+   "Tekst podaje ok. 250.",
+   "To dwa razy za dużo."
+  ],
+  "str": "319",
+  "trud": 3,
+  "fakty": [
+   "A-143"
+  ]
+ },
+ {
+  "id": "p-jezyk-gdzie-kubki-2",
+  "karta": "k-jezyk-kubek",
+  "typ": "kolokwium",
+  "p": "Gdzie leżą kubki smakowe? Wskaż zdanie prawdziwe.",
+  "odp": [
+   "Są na brodawkach grzybowatych i liściastych.",
+   "Są też poza brodawkami, na grzbiecie i bokach języka.",
+   "Na brodawkach nitkowatych jest ich najwięcej.",
+   "Na grzybowatych jest ich najwięcej."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Oba typy mają kubki, choć najwięcej jest ich na okolonych.",
+   "Tam również obmywa je wydzielina gruczołów.",
+   "Nitkowate kubków nie mają.",
+   "Najwięcej jest ich na okolonych.",
+   "Właśnie te zdania są prawdziwe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "318–319",
+  "trud": 3,
+  "fakty": [
+   "A-118",
+   "A-144",
+   "A-145",
+   "A-146"
+  ]
+ },
+ {
+  "id": "p-jezyk-kubek-1",
+  "karta": "k-jezyk-kubek",
+  "typ": "kolokwium",
+  "p": "Które zdanie o kubku smakowym jest prawdziwe?",
+  "odp": [
+   "Owalna struktura w nabłonku wielowarstwowym płaskim języka.",
+   "Owalna struktura leżąca w całości w blaszce właściwej.",
+   "Jego szczyt spoczywa na błonie podstawnej.",
+   "Mikrokosmki komórek zmysłowych sterczą w stronę poru."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Tak opisuje go tekst.",
+   "Kubek leży w nabłonku, nie pod nim.",
+   "Na błonie podstawnej leży podstawa.",
+   "Szczyty komórek zwrócone są ku porowi.",
+   "Właśnie te zdania są prawdziwe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "319–320",
+  "trud": 3,
+  "fakty": [
+   "A-141",
+   "A-152",
+   "A-154"
+  ]
+ },
+ {
+  "id": "p-jezyk-kubek-2",
+  "karta": "k-jezyk-kubek",
+  "typ": "kolokwium",
+  "p": "Które zdanie o drodze bodźca i sygnału w kubku jest prawdziwe?",
+  "odp": [
+   "Cząsteczki rozpuszczone w ślinie stykają się z mikrokosmkami w porze.",
+   "Włókna czuciowe wchodzą do kubka przez por smakowy.",
+   "Receptory smaku leżą na komórkach macierzystych u podstawy.",
+   "Cząsteczki docierają do receptorów przez błonę podstawną."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Tam trafiają na receptory komórek zmysłowych.",
+   "Wchodzą od dołu, przez błonę podstawną.",
+   "Leżą na komórkach zmysłowych.",
+   "Docierają od góry, przez por.",
+   "Zdanie B jest fałszywe.",
+   "Oba zdania są fałszywe."
+  ],
+  "str": "320",
+  "trud": 2,
+  "fakty": [
+   "A-153",
+   "A-156",
+   "A-157"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ]
+ },
+ {
+  "id": "p-jezyk-kubek-3",
+  "karta": "k-jezyk-kubek",
+  "typ": "ocen",
+  "p": "Bieguny kubka smakowego.",
+  "odp": [
+   "Podstawa kubka leży na błonie podstawnej.",
+   "Por smakowy znajduje się u podstawy kubka.",
+   "Receptory smaku leżą na komórkach podporowych.",
+   "Mikrokosmki należą do komórek podporowych."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Tak kubek opiera się od dołu.",
+   "Por jest na szczycie, przy powierzchni.",
+   "Leżą na komórkach zmysłowych.",
+   "Należą do komórek zmysłowych."
+  ],
+  "str": "320",
+  "trud": 2,
+  "fakty": [
+   "A-152",
+   "A-154",
+   "A-157"
+  ]
+ },
+ {
+  "id": "p-jezyk-komorki-1",
+  "karta": "k-jezyk-komorki",
+  "typ": "liczba",
+  "p": "Ile komórek liczy jeden kubek smakowy?",
+  "odp": [
+   "5–10",
+   "50–100",
+   "200–300",
+   "500–600"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Za mało.",
+   "Kubek ma 50–100 komórek.",
+   "Bliżej liczby kubków na brodawce okolonej.",
+   "Zdecydowanie za dużo."
+  ],
+  "str": "319",
+  "trud": 1,
+  "fakty": [
+   "A-147"
+  ]
+ },
+ {
+  "id": "p-jezyk-komorki-2",
+  "karta": "k-jezyk-komorki",
+  "typ": "kolokwium",
+  "p": "Które zdanie o komórkach kubka jest prawdziwe?",
+  "odp": [
+   "Komórki zmysłowe stanowią ok. jedną czwartą komórek kubka.",
+   "Komórki zmysłowe żyją od 7 do 10 tygodni.",
+   "Komórki macierzyste dzielą się szybko i dają tylko zmysłowe.",
+   "Większość komórek kubka stanowią komórki zmysłowe."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Stanowią ok. połowę.",
+   "Żyją od 7 do 10 dni.",
+   "Dzielą się wolno i dają każdy typ.",
+   "To ok. połowa, nie większość.",
+   "Zdanie A jest fałszywe.",
+   "Żadne zdanie A–D nie jest prawdziwe."
+  ],
+  "str": "319",
+  "trud": 3,
+  "fakty": [
+   "A-148",
+   "A-149",
+   "A-151"
+  ]
+ },
+ {
+  "id": "p-jezyk-komorki-3",
+  "karta": "k-jezyk-komorki",
+  "typ": "ocen",
+  "p": "Nerwy, podpora i macierzyste w kubku.",
+  "odp": [
+   "Aksony czuciowe wchodzą do kubka przez por smakowy.",
+   "Aksony tworzą synapsy głównie z komórkami podporowymi.",
+   "Komórki macierzyste leżą na szczycie kubka, przy porze.",
+   "Kubek nie zawiera komórek niedojrzałych."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Wchodzą od dołu, przez błonę podstawną.",
+   "Synapsy powstają z komórkami zmysłowymi.",
+   "Leżą przy podstawie kubka.",
+   "Zawiera też komórki różnicujące się."
+  ],
+  "str": "319–320",
+  "trud": 3,
+  "fakty": [
+   "A-150",
+   "A-151",
+   "A-153"
+  ]
+ },
+ {
+  "id": "p-jezyk-komorki-4",
+  "karta": "k-jezyk-komorki",
+  "typ": "wyjatek",
+  "p": "Która cecha nie należy do komórek podstawnych kubka?",
+  "odp": [
+   "dzielą się wolno",
+   "mogą dać każdy typ komórki kubka",
+   "leżą przy podstawie kubka",
+   "mają mikrokosmki w porze smakowym"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Macierzyste dzielą się powoli.",
+   "Mają zdolność różnicowania w każdy typ.",
+   "Stąd nazwa podstawne.",
+   "Mikrokosmki należą do komórek zmysłowych."
+  ],
+  "str": "319–320",
+  "trud": 2,
+  "fakty": [
+   "A-151",
+   "A-154"
+  ]
+ },
+ {
+  "id": "p-jezyk-smaki-1",
+  "karta": "k-jezyk-smaki",
+  "typ": "roznica",
+  "p": "Jak kubek rozpoznaje dany smak?",
+  "z": [
+   "przez kanały jonowe",
+   "przez receptory sprzężone z białkiem G"
+  ],
+  "odp": [
+   "słony",
+   "kwaśny",
+   "słodki",
+   "gorzki",
+   "umami"
+  ],
+  "ok": [
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "dlaczego": [
+   "Jony sodu płyną przez kanały.",
+   "Jony wodorowe płyną przez kanały.",
+   "Receptor z białkiem G.",
+   "Receptor z białkiem G.",
+   "Aminokwasy działają na receptory z białkiem G."
+  ],
+  "str": "320",
+  "trud": 1,
+  "fakty": [
+   "A-160",
+   "A-164",
+   "A-165"
+  ]
+ },
+ {
+  "id": "p-jezyk-smaki-2",
+  "karta": "k-jezyk-smaki",
+  "typ": "kolokwium",
+  "p": "Które zdanie o smaku jest prawdziwe?",
+  "odp": [
+   "Umami działa przez przepływ jonów przez kanały.",
+   "Związanie substancji z receptorem hiperpolaryzuje komórkę zmysłową.",
+   "Kwaśny smak wywołują jony wodorowe z kwasów.",
+   "Słony smak działa przez receptory sprzężone z białkiem G."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Umami działa przez receptor z białkiem G.",
+   "Prowadzi do depolaryzacji.",
+   "Kwaśny to działanie jonów H+.",
+   "Słony płynie przez kanały jonowe.",
+   "Zdanie A jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "320",
+  "trud": 2,
+  "fakty": [
+   "A-160",
+   "A-164",
+   "A-165",
+   "A-166"
+  ]
+ },
+ {
+  "id": "p-jezyk-smaki-3",
+  "karta": "k-jezyk-smaki",
+  "typ": "kolokwium",
+  "p": "Co wywołuje dany smak? Wskaż zdanie prawdziwe.",
+  "odp": [
+   "Gorzki wywołują alkaloidy i niektóre toksyny.",
+   "Słony wywołują jony wodorowe.",
+   "Umami wywołują aminokwasy, np. kwas asparaginowy.",
+   "Słodki wywołują cukry, przez kanały jonowe."
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "To bodźce smaku gorzkiego.",
+   "Słony to jony sodu, wodorowe dają kwaśny.",
+   "Drugi przykład to kwas glutaminowy.",
+   "Cukry tak, ale przez receptory z białkiem G.",
+   "Właśnie te zdania są prawdziwe.",
+   "Oba zdania są fałszywe."
+  ],
+  "str": "320",
+  "trud": 3,
+  "fakty": [
+   "A-159",
+   "A-160",
+   "A-161",
+   "A-162",
+   "A-163",
+   "A-165"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ]
+ },
+ {
+  "id": "p-jezyk-zakazenia-1",
+  "karta": "k-jezyk-zakazenia",
+  "typ": "kolokwium",
+  "p": "Które zdanie o zakażeniu Herpes simplex 1 jest prawdziwe?",
+  "odp": [
+   "Zmiana na skórze to nadżerka, a w ustach wykwit opryszczki.",
+   "Wirus zabija zakażone komórki nabłonka.",
+   "Zmiany pojawiają się przy osłabionej odporności.",
+   "Wirus utrzymuje się w gruczołach ślinowych."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "B i C są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Na odwrót: nadżerka w ustach, wykwit na skórze.",
+   "Śmierć komórek daje pęcherzyki i owrzodzenia.",
+   "Stres, gorączka, choroba lub uraz skóry.",
+   "Czeka w miejscowych nerwach.",
+   "Zdanie A jest fałszywe.",
+   "Właśnie te zdania są prawdziwe."
+  ],
+  "str": "317",
+  "trud": 3,
+  "fakty": [
+   "A-076",
+   "A-078",
+   "A-080",
+   "A-081"
+  ]
+ },
+ {
+  "id": "p-jezyk-zakazenia-2",
+  "karta": "k-jezyk-zakazenia",
+  "typ": "ocen",
+  "p": "Leukoplakia i pleśniawki.",
+  "odp": [
+   "Białe naloty po bokach języka może powodować wirus Epsteina-Barr.",
+   "Pleśniawki wywołuje Candida albicans.",
+   "Pleśniawki to białe plamki na grzbiecie języka.",
+   "Pleśniawki zwykle występują u zdrowych dorosłych."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Tak opisuje to ramka kliniczna.",
+   "To drożdżak.",
+   "Przypominają ścięte mleko.",
+   "Zwykle u noworodków lub przy niedoborach odporności."
+  ],
+  "str": "321",
+  "trud": 1,
+  "fakty": [
+   "A-213",
+   "A-214",
+   "A-215",
+   "A-216"
+  ]
+ },
+ {
+  "id": "p-jezyk-zakazenia-3",
+  "karta": "k-jezyk-zakazenia",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do zakażenia Herpes simplex 1?",
+  "odp": [
+   "wykwit na skórze w pobliżu ust",
+   "przejście wirusa z nerwów do nabłonka",
+   "białe naloty po bokach języka",
+   "pęcherzyki lub owrzodzenia śluzówki"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Tak nazywa się zmiana na skórze.",
+   "Dzieje się to przy osłabionej obronie.",
+   "Leukoplakię może wywoływać wirus Epsteina-Barr.",
+   "Taka zmiana w ustach to nadżerka."
+  ],
+  "str": "317–321",
+  "trud": 2,
+  "fakty": [
+   "A-076",
+   "A-077",
+   "A-081",
+   "A-213"
+  ]
+ },
+ {
+  "id": "p-jezyk-zakazenia-4",
+  "karta": "k-jezyk-zakazenia",
+  "typ": "roznica",
+  "p": "Przypisz cechę do zakażenia.",
+  "z": [
+   "pleśniawki (Candida)",
+   "opryszczka (HSV-1)"
+  ],
+  "odp": [
+   "grzyb, drożdżak",
+   "zabija komórki nabłonka",
+   "białe plamki na grzbiecie języka",
+   "pęcherzyki skupione, często bolesne",
+   "częściej u osób ze słabą odpornością"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Candida to drożdżak.",
+   "Wirus niszczy zakażone komórki.",
+   "Jak ścięte mleko.",
+   "Tak wyglądają zmiany HSV.",
+   "Obie dotykają przy osłabionej odporności."
+  ],
+  "str": "317–321",
+  "trud": 2,
+  "fakty": [
+   "A-076",
+   "A-077",
+   "A-079",
+   "A-080",
+   "A-214",
+   "A-215",
+   "A-216"
+  ]
+ },
+ {
+  "id": "p-gardlo-migdalek-jezykowy-1",
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "typ": "kolokwium",
+  "p": "Gdzie leżą duże migdałki językowe?",
+  "odp": [
+   "W rowkach wokół brodawek okolonych.",
+   "Na przednich dwóch trzecich, między brodawkami.",
+   "Po bokach języka, przed bruzdą graniczną.",
+   "Na gładkiej dolnej powierzchni języka."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Rowki mają kubki i ujścia gruczołów.",
+   "Tam są brodawki, migdałki są z tyłu.",
+   "Tam leżą brodawki liściaste.",
+   "Spód jest gładki, migdałki są na korzeniu.",
+   "Zdanie A jest fałszywe.",
+   "Żadne zdanie A–D nie jest prawdziwe."
+  ],
+  "str": "318–319",
+  "trud": 1,
+  "fakty": [
+   "A-111",
+   "A-112",
+   "A-113",
+   "A-131",
+   "A-135",
+   "A-137"
+  ]
+ },
+ {
+  "id": "p-gardlo-migdalek-jezykowy-2",
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "typ": "ocen",
+  "p": "Bruzda graniczna i angina.",
+  "odp": [
+   "Bruzda graniczna ma kształt litery V.",
+   "Bruzda graniczna oddziela grzbiet od spodu języka.",
+   "Zapalenie migdałków często powoduje Streptococcus pyogenes.",
+   "Zapalenie gardła często powoduje Candida albicans."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Oddziela brodawki od migdałków.",
+   "Oddziela część brodawkową od migdałków.",
+   "Jest to paciorkowiec.",
+   "Częstym sprawcą jest Streptococcus pyogenes."
+  ],
+  "str": "318–321",
+  "trud": 2,
+  "fakty": [
+   "A-114",
+   "A-212"
+  ]
+ },
+ {
+  "id": "p-gardlo-migdalek-jezykowy-3",
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "typ": "wyjatek",
+  "p": "Które zdanie o korzeniu języka jest fałszywe?",
+  "odp": [
+   "to tylna jedna trzecia języka",
+   "leżą na nim duże migdałki językowe",
+   "brodawki okolone stoją na nim, za bruzdą graniczną",
+   "od części z brodawkami dzieli go bruzda graniczna"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Przednie dwie trzecie zajmują brodawki.",
+   "To ich miejsce.",
+   "Okolone stoją przed bruzdą graniczną.",
+   "Bruzda ma kształt litery V."
+  ],
+  "str": "318–319",
+  "trud": 2,
+  "fakty": [
+   "A-112",
+   "A-113",
+   "A-114",
+   "A-134"
+  ]
+ },
+ {
+  "id": "p-zab-szkliwo-1",
+  "karta": "k-zab-szkliwo",
+  "typ": "liczba",
+  "p": "Jaki procent masy szkliwa stanowi hydroksyapatyt wapnia?",
+  "odp": [
+   "70%",
+   "80%",
+   "85%",
+   "96%"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Tyle jest w zębinie.",
+   "Zbyt mało.",
+   "Nadal za mało.",
+   "Szkliwo to w 96% hydroksyapatyt."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-218"
+  ]
+ },
+ {
+  "id": "p-zab-szkliwo-2",
+  "karta": "k-zab-szkliwo",
+  "typ": "kolokwium",
+  "p": "Które zdanie o szkliwie jest prawdziwe?",
+  "odp": [
+   "Ma 2–3% związków organicznych, a wśród nich dużo kolagenu.",
+   "Zawiera fibroblasty, które stale dokładają nowe szkliwo.",
+   "Jony fluorkowe mogą się tylko osadzać na kryształach, bez wbudowania.",
+   "Ma 96% hydroksyapatytu i ani jednego włókna kolagenowego."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Kolagenu nie ma w ogóle.",
+   "Szkliwo jest bezkomórkowe.",
+   "Kryształy mogą je wbudować albo zaadsorbować.",
+   "Tak opisuje je tekst.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "320–321",
+  "trud": 3,
+  "fakty": [
+   "A-175",
+   "A-218",
+   "A-219",
+   "A-220",
+   "A-221",
+   "A-222"
+  ]
+ },
+ {
+  "id": "p-zab-szkliwo-3",
+  "karta": "k-zab-szkliwo",
+  "typ": "ocen",
+  "p": "Skład szkliwa i fluor.",
+  "odp": [
+   "Kryształy hydroksyapatytu mogą wbudować fluorki.",
+   "Szkliwo zawiera niewielką ilość włókien kolagenowych.",
+   "Szkliwo ma 96% hydroksyapatytu i 2–3% składników organicznych.",
+   "Szkliwo zawiera niewielką ilość białek."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Mogą je wbudować lub zaadsorbować.",
+   "Kolagenu nie ma w nim wcale.",
+   "To jego skład.",
+   "Białek jest bardzo mało, ale są."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-218",
+   "A-219",
+   "A-220",
+   "A-221",
+   "A-222"
+  ]
+ },
+ {
+  "id": "p-zab-szkliwo-4",
+  "karta": "k-zab-szkliwo",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE opisuje dojrzałego szkliwa?",
+  "odp": [
+   "bezkomórkowe",
+   "2–3% składników organicznych",
+   "bogate w kolagen typu I",
+   "96% hydroksyapatytu"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Nie ma w nim komórek.",
+   "To jego skład.",
+   "Kolagen typu I ma zębina.",
+   "Tyle minerału zawiera."
+  ],
+  "str": "320–321",
+  "trud": 1,
+  "fakty": [
+   "A-175",
+   "A-196",
+   "A-218",
+   "A-219",
+   "A-220"
+  ]
+ },
+ {
+  "id": "p-zab-slupki-1",
+  "karta": "k-zab-slupki",
+  "typ": "kolokwium",
+  "p": "Które zdanie o pryzmatach szkliwa jest prawdziwe?",
+  "odp": [
+   "Każdy pryzmat otacza cieńsza warstwa szkliwa bez pryzmatów.",
+   "Pryzmat biegnie przez całą grubość szkliwa.",
+   "Macierz pryzmatów wydzielają odontoblasty.",
+   "Pryzmaty są ułożone przypadkowo, w różnych kierunkach."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "To szkliwo bezpostaciowe.",
+   "Ciągnie się przez całą warstwę.",
+   "Wydzielają ją ameloblasty.",
+   "Leżą równolegle.",
+   "Właśnie te zdania są prawdziwe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-226",
+   "A-227",
+   "A-229",
+   "A-230"
+  ]
+ },
+ {
+  "id": "p-zab-slupki-2",
+  "karta": "k-zab-slupki",
+  "typ": "ocen",
+  "p": "Układ i budowa pryzmatów.",
+  "odp": [
+   "Pryzmaty są wzajemnie zazębionymi kolumnami.",
+   "Równoległy układ daje twardość i odporność na nacisk przy żuciu.",
+   "Pryzmat sięga tylko do połowy grubości szkliwa.",
+   "Pryzmaty otacza szkliwo bez budowy pryzmatycznej."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Tak opisuje je tekst.",
+   "Ma to zasadnicze znaczenie.",
+   "Biegnie przez całą grubość.",
+   "Cienka otoczka bezpostaciowa."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-224",
+   "A-226",
+   "A-227",
+   "A-229"
+  ]
+ },
+ {
+  "id": "p-zab-slupki-3",
+  "karta": "k-zab-slupki",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE opisuje pryzmatów?",
+  "odp": [
+   "zazębiające się kolumny",
+   "otoczka szkliwa bezpostaciowego",
+   "przebieg przez całą grubość szkliwa",
+   "wydzielanie przez odontoblasty"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Tak są ułożone.",
+   "Cienka warstwa wokół.",
+   "Każdy biegnie przez całość.",
+   "Pryzmaty robią ameloblasty."
+  ],
+  "str": "321",
+  "trud": 1,
+  "fakty": [
+   "A-224",
+   "A-226",
+   "A-227",
+   "A-230"
+  ]
+ },
+ {
+  "id": "p-zab-ameloblasty-1",
+  "karta": "k-zab-ameloblasty",
+  "typ": "kolokwium",
+  "p": "Które zdanie o ameloblastach jest prawdziwe?",
+  "odp": [
+   "Wydzielają macierz zębiny w zawiązku zęba.",
+   "Są spłaszczonymi komórkami pochodzącymi z grzebienia nerwowego.",
+   "Ich wypustka Tomesa nie ma żadnych ziarnistości.",
+   "Amelogenina hamuje wzrost kryształów hydroksyapatytu."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Wydzielają macierz szkliwa.",
+   "Są wysokie, z ektodermy.",
+   "Ma liczne ziarnistości z białkami.",
+   "Amelogenina kieruje ich wzrostem.",
+   "Zdanie A jest fałszywe.",
+   "Żadne zdanie A–D nie jest prawdziwe."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-230",
+   "A-231",
+   "A-233",
+   "A-235",
+   "A-237"
+  ]
+ },
+ {
+  "id": "p-zab-ameloblasty-2",
+  "karta": "k-zab-ameloblasty",
+  "typ": "ocen",
+  "p": "Amelogenina i wypustka Tomesa.",
+  "odp": [
+   "Wypustka ameloblastu ma ziarnistości z białkami macierzy szkliwa.",
+   "Amelogenina kieruje wzrostem kryształów hydroksyapatytu.",
+   "Amelogenina to główne białko strukturalne tworzącej się zębiny.",
+   "Ameloblasty są wysokie i spolaryzowane."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "To wypustka Tomesa.",
+   "Wydłuża pryzmaty.",
+   "Rozwijającego się szkliwa; w zębinie jest kolagen typu I.",
+   "Tak są opisane."
+  ],
+  "str": "321",
+  "trud": 1,
+  "fakty": [
+   "A-231",
+   "A-233",
+   "A-235",
+   "A-236"
+  ]
+ },
+ {
+  "id": "p-zab-ameloblasty-3",
+  "karta": "k-zab-ameloblasty",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE pasuje do ameloblastów?",
+  "odp": [
+   "pozostają w zębie przez całe życie",
+   "są spolaryzowane i wysokie",
+   "należą do nabłonka narządu szkliwotwórczego",
+   "wydzielają macierz pryzmatów"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Giną przy wyrzynaniu zęba.",
+   "Tak są zbudowane.",
+   "To wyspecjalizowany nabłonek.",
+   "To ich zadanie."
+  ],
+  "str": "321–323",
+  "trud": 1,
+  "fakty": [
+   "A-230",
+   "A-231",
+   "A-271"
+  ]
+ },
+ {
+  "id": "p-zab-rozwoj-dzwon-1",
+  "karta": "k-zab-rozwoj-dzwon",
+  "typ": "liczba",
+  "p": "Ile zawiązków zębów powstaje w rozwijającej się jamie ustnej?",
+  "odp": [
+   "20",
+   "32",
+   "40",
+   "52"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To tylko zawiązki zębów mlecznych.",
+   "To zawiązki zębów stałych.",
+   "Nie, powstaje ich więcej.",
+   "Razem 20 mlecznych i 32 stałych."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-240"
+  ]
+ },
+ {
+  "id": "p-zab-rozwoj-dzwon-2",
+  "karta": "k-zab-rozwoj-dzwon",
+  "typ": "kolokwium",
+  "p": "Które zdanie o zębach mlecznych i stałych jest prawdziwe?",
+  "odp": [
+   "12 stałych zębów trzonowych nie ma mlecznych poprzedników.",
+   "Wszystkie 32 zęby stałe zastępują zęby mleczne.",
+   "Zęby mleczne zaczynają się wyrzynać ok. 6. roku życia.",
+   "Zawiązki stałych zatrzymują się w stadium dzwonu do ok. 6. miesiąca."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Trzonowce wyrastają bez poprzedników.",
+   "Tylko 20 stałych ma mlecznych poprzedników.",
+   "Ok. 6. miesiąca życia.",
+   "Do ok. 6. roku życia.",
+   "Zdanie B jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "320–321",
+  "trud": 3,
+  "fakty": [
+   "A-171",
+   "A-172",
+   "A-241",
+   "A-242",
+   "A-243"
+  ]
+ },
+ {
+  "id": "p-zab-rozwoj-dzwon-3",
+  "karta": "k-zab-rozwoj-dzwon",
+  "typ": "ocen",
+  "p": "Kalendarz i zatrzymanie rozwoju.",
+  "odp": [
+   "Zęby mleczne kończą rozwój i wyrzynają się od ok. 6. miesiąca.",
+   "Rozwój zawiązków zębów stałych zatrzymuje się w stadium dzwonu.",
+   "Zęby stałe zaczynają się wyrzynać ok. 6. miesiąca życia.",
+   "Narząd szkliwotwórczy powstaje z mezenchymy szczęk."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Tak zaczyna się wyrzynanie mlecznych.",
+   "Czekają jako narząd w kształcie dzwonu.",
+   "Ok. 6. roku życia.",
+   "Powstaje z nabłonka, który wrasta w mezenchymę."
+  ],
+  "str": "320–321",
+  "trud": 2,
+  "fakty": [
+   "A-276",
+   "A-240",
+   "A-241",
+   "A-242",
+   "A-243"
+  ]
+ },
+ {
+  "id": "p-zab-rozwoj-warstwy-1",
+  "karta": "k-zab-rozwoj-warstwy",
+  "typ": "kolokwium",
+  "p": "Które zdanie o zawiązku zęba jest prawdziwe?",
+  "odp": [
+   "Szczyty ameloblastów zwrócone są ku zewnętrznemu nabłonkowi.",
+   "Szczyty ameloblastów zwrócone są ku odontoblastom robiącym prezębinę.",
+   "Wydzielona macierz szkliwa mineralizuje się bardzo powoli.",
+   "Macierz szkliwa wydzielają odontoblasty."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Szczyty kierują się ku odontoblastom.",
+   "Obie warstwy patrzą na siebie.",
+   "Mineralizuje się bardzo szybko.",
+   "Wydzielają ją ameloblasty.",
+   "Zdanie A jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-230",
+   "A-232",
+   "A-234"
+  ]
+ },
+ {
+  "id": "p-zab-rozwoj-warstwy-2",
+  "karta": "k-zab-rozwoj-warstwy",
+  "typ": "ocen",
+  "p": "Macierz i mineralizacja w zawiązku.",
+  "odp": [
+   "Macierz szkliwa mineralizuje się bardzo szybko.",
+   "Substancja międzypryzmatyczna wapnieje wolniej niż pryzmaty.",
+   "Ameloblasty kierują szczyty ku odontoblastom.",
+   "Ameloblasty wydzielają macierz prezębiny."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Twardnieje zaraz po wydzieleniu.",
+   "Znacznie wolniej, ale w końcu je scala.",
+   "Stoją naprzeciw siebie.",
+   "Prezębinę robią odontoblasty."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-197",
+   "A-289",
+   "A-230",
+   "A-232",
+   "A-234"
+  ]
+ },
+ {
+  "id": "p-zab-rozwoj-warstwy-3",
+  "karta": "k-zab-rozwoj-warstwy",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do ameloblastu w zawiązku?",
+  "odp": [
+   "szczyt zwrócony ku odontoblastom",
+   "dokładanie prezębiny po wyrznięciu",
+   "szybka mineralizacja wydzielonej macierzy",
+   "wytwarzanie macierzy pryzmatów"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Tam patrzy wydzielająca strona.",
+   "To robią odontoblasty.",
+   "Macierz szkliwa szybko twardnieje.",
+   "To jego praca."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-206",
+   "A-230",
+   "A-232",
+   "A-234"
+  ]
+ },
+ {
+  "id": "p-zab-pochodzenie-1",
+  "karta": "k-zab-pochodzenie",
+  "typ": "ocen",
+  "p": "Skąd pochodzą tkanki zęba i przyzębia?",
+  "odp": [
+   "Ameloblasty pochodzą z ektodermy wyściełającej usta zarodka.",
+   "Odontoblasty pochodzą z mezodermy, tak jak większość miazgi.",
+   "Komórki cementu pochodzą z mezenchymy wokół narządu szkliwotwórczego.",
+   "Brodawka zęba przekształca się w cement."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "To komórki nabłonkowe.",
+   "Z mezodermy jest większość miazgi, odontoblasty z grzebienia nerwowego.",
+   "Tak samo inne tkanki przyzębia.",
+   "Przekształca się w miazgę."
+  ],
+  "str": "321, 324",
+  "trud": 2,
+  "fakty": [
+   "A-237",
+   "A-238",
+   "A-239",
+   "A-290",
+   "A-294"
+  ]
+ },
+ {
+  "id": "p-zab-pochodzenie-2",
+  "karta": "k-zab-pochodzenie",
+  "typ": "kolokwium",
+  "p": "Które zdanie o pochodzeniu tkanek zęba jest prawdziwe?",
+  "odp": [
+   "Większość tkanek miazgi pochodzi z mezodermy.",
+   "Odontoblasty pochodzą z grzebienia nerwowego.",
+   "Ameloblasty pochodzą z grzebienia nerwowego.",
+   "Większość tkanek miazgi pochodzi z ektodermy."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Mezoderma daje większość miazgi.",
+   "Migrują w to miejsce.",
+   "Są z ektodermy.",
+   "Pochodzi z mezodermy.",
+   "Właśnie te zdania są prawdziwe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-237",
+   "A-238",
+   "A-239"
+  ]
+ },
+ {
+  "id": "p-zab-pochodzenie-3",
+  "karta": "k-zab-pochodzenie",
+  "typ": "ocen",
+  "p": "Zawiązek i to, co z niego powstaje.",
+  "odp": [
+   "Brodawka zęba przekształca się w miazgę.",
+   "Ameloblasty są nabłonkiem z ektodermy zarodka.",
+   "Tkanki przyzębia pochodzą z mezenchymy wokół zawiązka.",
+   "Miazga w większości pochodzi z grzebienia nerwowego."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "To mezenchyma we wnętrzu dzwonu.",
+   "Powstają z wyściółki jamy ustnej.",
+   "Z niej są m.in. komórki cementu.",
+   "W większości z mezodermy."
+  ],
+  "str": "321–324",
+  "trud": 3,
+  "fakty": [
+   "A-237",
+   "A-239",
+   "A-290",
+   "A-294"
+  ]
+ },
+ {
+  "id": "p-zab-pochodzenie-4",
+  "karta": "k-zab-pochodzenie",
+  "typ": "wyjatek",
+  "p": "Które zdanie o pochodzeniu komórek zęba jest fałszywe?",
+  "odp": [
+   "ameloblasty powstają z ektodermy",
+   "odontoblasty powstają z grzebienia nerwowego",
+   "odontoblasty powstają z ektodermy jamy ustnej",
+   "większość miazgi pochodzi z mezodermy"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Tak, z wyściółki jamy ustnej.",
+   "Z jego czaszkowej części.",
+   "Powstają z grzebienia nerwowego.",
+   "Tak podaje tekst."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-199",
+   "A-237",
+   "A-238",
+   "A-239"
+  ]
+ },
+ {
+  "id": "p-zab-szczelina-1",
+  "karta": "k-zab-szczelina",
+  "typ": "kolokwium",
+  "p": "Które zdanie o nabłonku łączącym jest prawdziwe?",
+  "odp": [
+   "Łączy się ze szkliwem przez warstwę cementu i włókna Sharpeya.",
+   "Przytwierdza się licznymi desmosomami do cementocytów.",
+   "To wyspecjalizowana część nabłonka szczeliny dziąsłowej.",
+   "Jest to nabłonek jednowarstwowy walcowaty."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Przez zredukowany nabłonek szkliwa lub oszkliwie.",
+   "Hemidesmosomami do błony podstawnej.",
+   "Tak nazywa się ten odcinek.",
+   "Nabłonek dziąsła jest wielowarstwowy płaski.",
+   "Zdanie A jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "325",
+  "trud": 3,
+  "fakty": [
+   "A-315",
+   "A-318",
+   "A-319",
+   "A-320"
+  ]
+ },
+ {
+  "id": "p-zab-szczelina-2",
+  "karta": "k-zab-szczelina",
+  "typ": "ocen",
+  "p": "Rogowacenie dziąsła.",
+  "odp": [
+   "Nabłonek dziąsła silnie trzyma się okostnej kości obu szczęk.",
+   "Dziąsło rogowacieje od strony jamy ustnej.",
+   "Dziąsło rogowacieje od strony szczeliny dziąsłowej.",
+   "Głębokość szczeliny jest wskaźnikiem chorób przyzębia."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Przytwierdzenie do okostnej jest silne.",
+   "Od tej strony ulega rogowaceniu.",
+   "Od strony szczeliny nie rogowacieje.",
+   "Mierzy się ją przy badaniu."
+  ],
+  "str": "321–325",
+  "trud": 2,
+  "fakty": [
+   "A-247",
+   "A-315",
+   "A-316"
+  ]
+ },
+ {
+  "id": "p-zab-szczelina-3",
+  "karta": "k-zab-szczelina",
+  "typ": "kolokwium",
+  "p": "Które zdanie o chorobach przyzębia jest prawdziwe?",
+  "odp": [
+   "Zapalenie przyzębia sięga głębiej niż zapalenie dziąseł.",
+   "Oba wywołują zwykle zakażenia bakteryjne przy złej higienie.",
+   "Przewlekłe zapalenie przyzębia wzmacnia więzadła ozębnej.",
+   "Zapalenie dziąseł zawsze niszczy kość zębodołu."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Obejmuje też tkanki pod dziąsłem.",
+   "Tak opisuje je ramka kliniczna.",
+   "Osłabia je i może rozchwiać zęby.",
+   "Głębiej sięga zapalenie przyzębia, nie dziąseł.",
+   "Właśnie te zdania są prawdziwe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-244",
+   "A-245",
+   "A-246"
+  ]
+ },
+ {
+  "id": "p-zab-cement-1",
+  "karta": "k-zab-cement",
+  "typ": "wyjatek",
+  "p": "Które z czterech NIE należy do przyzębia?",
+  "odp": [
+   "cement",
+   "więzadło ozębnej",
+   "kość wyrostka zębodołowego",
+   "zębina korzenia"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Pokrywa korzeń i należy do przyzębia.",
+   "Mocuje ząb w zębodole.",
+   "To część przyzębia.",
+   "Cement ją pokrywa, ale do przyzębia ona nie należy."
+  ],
+  "str": "320–324",
+  "trud": 1,
+  "fakty": [
+   "A-175",
+   "A-296"
+  ]
+ },
+ {
+  "id": "p-zab-cement-2",
+  "karta": "k-zab-cement",
+  "typ": "kolokwium",
+  "p": "Które zdanie o cemencie jest prawdziwe?",
+  "odp": [
+   "Pokrywa zębinę korony zęba.",
+   "Przypomina kość, ale ma liczne naczynia.",
+   "Jest mniej stabilny niż kość.",
+   "Jest najgrubszy przy wierzchołku korzenia."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Pokrywa zębinę korzenia.",
+   "Naczyń nie ma.",
+   "Jest stabilniejszy od kości.",
+   "Tam ma największą grubość.",
+   "Zdanie C jest fałszywe.",
+   "Nie wszystkie cztery zdania są prawdziwe."
+  ],
+  "str": "324",
+  "trud": 3,
+  "fakty": [
+   "A-297",
+   "A-298",
+   "A-299",
+   "A-301"
+  ]
+ },
+ {
+  "id": "p-zab-cement-3",
+  "karta": "k-zab-cement",
+  "typ": "ocen",
+  "p": "Cementocyty i przebudowa.",
+  "odp": [
+   "Cementocyty leżą w jamkach, a ich wypustki idą kanalikami.",
+   "Cement nie reaguje na naprężenia i nie jest przebudowywany.",
+   "Szkliwo i cement łączą się przy wierzchołku korzenia.",
+   "Cement jest mniej stabilny niż kość."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Jak komórki kości.",
+   "Cementocyty reagują i powoli przebudowują.",
+   "Łączą się przy szyjce.",
+   "Jest od niej stabilniejszy."
+  ],
+  "str": "320–324",
+  "trud": 2,
+  "fakty": [
+   "A-177",
+   "A-300",
+   "A-301",
+   "A-302"
+  ]
+ },
+ {
+  "id": "p-zab-cement-4",
+  "karta": "k-zab-cement",
+  "typ": "liczba",
+  "p": "Gdzie cement jest najgrubszy?",
+  "odp": [
+   "przy szyjce",
+   "przy wierzchołku korzenia",
+   "na koronie",
+   "przy szczelinie dziąsłowej"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Tu cement jest cieńszy.",
+   "Przy wierzchołku korzenia jest najgrubszy.",
+   "Koronę pokrywa szkliwo.",
+   "Tam styka się z dziąsłem, nie jest najgrubszy."
+  ],
+  "str": "320–324",
+  "trud": 1,
+  "fakty": [
+   "A-176",
+   "A-299"
+  ]
+ },
+ {
+  "id": "p-zab-ozebna-1",
+  "karta": "k-zab-ozebna",
+  "typ": "kolokwium",
+  "p": "Które zdanie o więzadle ozębnej jest prawdziwe?",
+  "odp": [
+   "Jest bogate w komórki, naczynia i nerwy, inaczej niż typowe więzadło.",
+   "Włókna Sharpeya łączą szkliwo z kością zębodołu.",
+   "Uniemożliwia jakikolwiek ruch zęba w zębodole.",
+   "Jest ubogie w naczynia jak typowe ścięgna."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Dzięki temu odżywia i czuje.",
+   "Łączą cement z kością.",
+   "Pozwala na niewielki ruch.",
+   "Jest bogato unaczynione.",
+   "Zdanie B jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "324",
+  "trud": 1,
+  "fakty": [
+   "A-304",
+   "A-305",
+   "A-307"
+  ]
+ },
+ {
+  "id": "p-zab-ozebna-2",
+  "karta": "k-zab-ozebna",
+  "typ": "ocen",
+  "p": "Funkcje więzadła ozębnej.",
+  "odp": [
+   "Mocuje ząb, odżywia go i pełni funkcje czuciowe.",
+   "Chroni wyrostki zębodołowe przed powtarzanym naciskiem żucia.",
+   "Składa się z włóknistej tkanki łącznej z pęczkami kolagenu.",
+   "Jego pęczki wnikają w kość i łączą ją ze szkliwem."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Ma trzy role.",
+   "Amortyzuje nacisk.",
+   "Włókna Sharpeya to kolagen.",
+   "Łączą kość z cementem."
+  ],
+  "str": "324–325",
+  "trud": 1,
+  "fakty": [
+   "A-303",
+   "A-306",
+   "A-308",
+   "A-314"
+  ]
+ },
+ {
+  "id": "p-zab-ozebna-3",
+  "karta": "k-zab-ozebna",
+  "typ": "roznica",
+  "p": "Przypisz cechę do struktury.",
+  "z": [
+   "więzadło ozębnej",
+   "kość wyrostka zębodołowego"
+  ],
+  "odp": [
+   "włókna Sharpeya",
+   "osteoblasty i osteocyty",
+   "brak budowy typowej dojrzałej kości blaszkowatej",
+   "działa jak okostna dla kości",
+   "pozwala zębowi nieznacznie się poruszać"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "dlaczego": [
+   "Pęczki kolagenu więzadła.",
+   "Stale przebudowują macierz kostną.",
+   "Nie jest typowo blaszkowata.",
+   "Więzadło otacza kość i pełni tę rolę.",
+   "Daje niewielki luz."
+  ],
+  "str": "324–325",
+  "trud": 2,
+  "fakty": [
+   "A-303",
+   "A-307",
+   "A-311",
+   "A-312",
+   "A-313"
+  ]
+ },
+ {
+  "id": "p-zab-miazga-1",
+  "karta": "k-zab-miazga",
+  "typ": "kolokwium",
+  "p": "Które zdanie o miazdze jest prawdziwe?",
+  "odp": [
+   "Ma mało istoty podstawowej i grube włókna kolagenowe.",
+   "To głównie mezenchymalna tkanka łączna luźna.",
+   "Jej komórki macierzyste są nabłonkowe.",
+   "To głównie mezenchymalna tkanka łączna zbita."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Istoty podstawowej dużo, kolagen cienki.",
+   "Tak opisuje ją tekst.",
+   "Są mezenchymalne.",
+   "To tkanka łączna luźna.",
+   "Zdanie A jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "320",
+  "trud": 1,
+  "fakty": [
+   "A-180",
+   "A-181"
+  ]
+ },
+ {
+  "id": "p-zab-miazga-2",
+  "karta": "k-zab-miazga",
+  "typ": "kolokwium",
+  "p": "Które zdanie o kanale korzenia i jego otworze jest prawdziwe?",
+  "odp": [
+   "Przez otwór wierzchołkowy nie przechodzą naczynia limfatyczne.",
+   "Kanał korzenia to zwężenie komory zęba.",
+   "Otwór wierzchołkowy leży na wysokości szyjki.",
+   "Przez otwór wierzchołkowy przechodzą naczynia i włókna nerwowe."
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Przechodzą krwionośne i limfatyczne.",
+   "Zwęża się tak w każdym korzeniu.",
+   "Leży na końcu korzenia.",
+   "Wchodzą do komory i z niej wychodzą.",
+   "Oba zdania są fałszywe.",
+   "Właśnie te zdania są prawdziwe."
+  ],
+  "str": "320–321",
+  "trud": 2,
+  "fakty": [
+   "A-182",
+   "A-183"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ]
+ },
+ {
+  "id": "p-zab-miazga-3",
+  "karta": "k-zab-miazga",
+  "typ": "ocen",
+  "p": "Otwór wierzchołkowy i komórki miazgi.",
+  "odp": [
+   "Przez otwór wierzchołkowy przechodzą tylko naczynia krwionośne.",
+   "Komora zęba w każdym korzeniu rozszerza się w kanał.",
+   "Miazga ma grube włókna kolagenowe i mało istoty podstawowej.",
+   "Miazga nie zawiera komórek macierzystych."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Także limfatyczne i włókna nerwowe.",
+   "Zwęża się w kanał.",
+   "Włókna są cienkie, istoty dużo.",
+   "Ma mezenchymalne komórki macierzyste."
+  ],
+  "str": "320–321",
+  "trud": 2,
+  "fakty": [
+   "A-181",
+   "A-182",
+   "A-183"
+  ]
+ },
+ {
+  "id": "p-zab-odontoblasty-1",
+  "karta": "k-zab-odontoblasty",
+  "typ": "kolokwium",
+  "p": "Które zdanie o odontoblastach jest prawdziwe?",
+  "odp": [
+   "Giną po wyrznięciu zęba, jak ameloblasty.",
+   "U dorosłego nie wytwarzają już prezębiny.",
+   "Wysokie, spolaryzowane komórki wyściełające komorę zęba.",
+   "Uszkodzenie zęba hamuje je, więc zębina się nie odbudowuje."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Trwają przez całe życie.",
+   "Wytwarzają ją nadal.",
+   "Tak są opisane.",
+   "Uszkodzenie pobudza je do naprawy.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie D jest fałszywe."
+  ],
+  "str": "321–324",
+  "trud": 1,
+  "fakty": [
+   "A-198",
+   "A-206",
+   "A-207",
+   "A-293"
+  ]
+ },
+ {
+  "id": "p-zab-odontoblasty-2",
+  "karta": "k-zab-odontoblasty",
+  "typ": "ocen",
+  "p": "Wytwarzanie prezębiny przez odontoblasty.",
+  "odp": [
+   "Wytwarzają prezębinę przez całe życie i komora się zmniejsza.",
+   "Uszkodzony ząb pobudza je do naprawy zębiny.",
+   "Są komórkami niskimi i niespolaryzowanymi.",
+   "Pochodzą z ektodermy wyściełającej usta zarodka."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Komora powoli maleje.",
+   "To reakcja naprawcza.",
+   "Są wysokie i spolaryzowane.",
+   "Z grzebienia nerwowego."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-198",
+   "A-199",
+   "A-206",
+   "A-207"
+  ]
+ },
+ {
+  "id": "p-zab-odontoblasty-3",
+  "karta": "k-zab-odontoblasty",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE pasuje do odontoblastów?",
+  "odp": [
+   "zanikanie po ukształtowaniu zęba",
+   "wyściełanie komory zęba",
+   "dokładanie prezębiny u dorosłego",
+   "pochodzenie z grzebienia nerwowego"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Zostają w miazdze na całe życie.",
+   "Leżą na obwodzie komory.",
+   "Robią to przez całe życie.",
+   "Z jego czaszkowej części."
+  ],
+  "str": "321–324",
+  "trud": 2,
+  "fakty": [
+   "A-198",
+   "A-199",
+   "A-206",
+   "A-293"
+  ]
+ },
+ {
+  "id": "p-zab-zebina-1",
+  "karta": "k-zab-zebina",
+  "typ": "liczba",
+  "p": "Jaki procent zębiny stanowi hydroksyapatyt?",
+  "odp": [
+   "40%",
+   "70%",
+   "85%",
+   "96%"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Za mało.",
+   "Zębina to w 70% hydroksyapatyt.",
+   "Za dużo dla zębiny.",
+   "Tyle ma szkliwo."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-195"
+  ]
+ },
+ {
+  "id": "p-zab-zebina-2",
+  "karta": "k-zab-zebina",
+  "typ": "kolokwium",
+  "p": "Które zdanie o zębinie jest prawdziwe?",
+  "odp": [
+   "Jest miększa od kości.",
+   "Macierz tworzą głównie ameloblasty.",
+   "Prezębina mineralizuje się bez pęcherzyków macierzy.",
+   "Macierz organiczna to kolagen typu I i proteoglikany."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Jest twardsza od kości.",
+   "Tworzą ją odontoblasty.",
+   "Pęcherzyki biorą udział, jak w kości.",
+   "Tak składa się część organiczna.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-194",
+   "A-196",
+   "A-197",
+   "A-200"
+  ]
+ },
+ {
+  "id": "p-zab-zebina-3",
+  "karta": "k-zab-zebina",
+  "typ": "ocen",
+  "p": "Prezębina, zębina i ich skład.",
+  "odp": [
+   "Prezębinę wydzielają ameloblasty.",
+   "Pęcherzyki macierzy nie biorą udziału w mineralizacji prezębiny.",
+   "Odontoblasty nie wydzielają proteoglikanów.",
+   "Hydroksyapatyt stanowi 96% zębiny."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Wydzielają ją odontoblasty.",
+   "Biorą udział, jak w kości.",
+   "Wydzielają kolagen typu I i proteoglikany.",
+   "Stanowi 70%."
+  ],
+  "str": "321",
+  "trud": 3,
+  "fakty": [
+   "A-195",
+   "A-196",
+   "A-197",
+   "A-200"
+  ]
+ },
+ {
+  "id": "p-zab-zebina-4",
+  "karta": "k-zab-zebina",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE dotyczy zębiny?",
+  "odp": [
+   "proteoglikany w macierzy",
+   "macierz z kolagenem typu II",
+   "największy udział w masie zęba",
+   "twardość większa niż kości"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Są w części organicznej macierzy.",
+   "W zębinie jest kolagen typu I.",
+   "To z niej jest większość zęba.",
+   "Zębina jest twardsza od kości."
+  ],
+  "str": "320–321",
+  "trud": 2,
+  "fakty": [
+   "A-178",
+   "A-194",
+   "A-196"
+  ]
+ },
+ {
+  "id": "p-zab-wypustki-1",
+  "karta": "k-zab-wypustki",
+  "typ": "kolokwium",
+  "p": "Które zdanie o włóknach Tomesa jest prawdziwe?",
+  "odp": [
+   "To szczytowe wypustki odontoblastów w kanalikach zębiny.",
+   "Kanaliki przechodzą tylko przez wewnętrzną połowę zębiny.",
+   "Wypustki skracają się, gdy zębina grubieje.",
+   "Wypustki nie mają żadnych odgałęzień."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Biegną od komórek w twardą tkankę.",
+   "Przez całą grubość zębiny.",
+   "Wydłużają się razem z zębiną.",
+   "Mają delikatne boczne gałązki.",
+   "Zdanie B jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "321",
+  "trud": 1,
+  "fakty": [
+   "A-201",
+   "A-202",
+   "A-203",
+   "A-204"
+  ]
+ },
+ {
+  "id": "p-zab-wypustki-2",
+  "karta": "k-zab-wypustki",
+  "typ": "ocen",
+  "p": "Rozwój i zadania wypustek.",
+  "odp": [
+   "Wypustki pomagają utrzymać macierz zębiny.",
+   "Wypustka wydłuża się, gdy zębina staje się grubsza.",
+   "Boczne gałązki wnikają w boczne rozgałęzienia kanalika.",
+   "Kanalik zębinowy przechodzi przez zębinę i ciągnie się w szkliwie."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "To ich ważna rola.",
+   "Rośnie razem z tkanką.",
+   "Sięgają w drobne kanaliki.",
+   "Biegnie przez całą grubość zębiny, ale w szkliwie wypustek już nie ma."
+  ],
+  "str": "321",
+  "trud": 1,
+  "fakty": [
+   "A-202",
+   "A-203",
+   "A-204",
+   "A-205"
+  ]
+ },
+ {
+  "id": "p-zab-wypustki-3",
+  "karta": "k-zab-wypustki",
+  "typ": "wyjatek",
+  "p": "Co NIE należy do wyposażenia kanalika zębinowego?",
+  "odp": [
+   "wypustka odontoblastu",
+   "płyn wewnątrzkanalikowy",
+   "ciało komórki odontoblastu",
+   "boczne odgałęzienia wypustki"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Ona leży w kanaliku.",
+   "Na niego działają bodźce.",
+   "Ciało leży przy ścianie komory.",
+   "Wnikają w boczne gałęzie."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-198",
+   "A-201",
+   "A-204",
+   "A-210"
+  ]
+ },
+ {
+  "id": "p-zab-czucie-1",
+  "karta": "k-zab-czucie",
+  "typ": "kolokwium",
+  "p": "Które zdanie o bólu zęba jest prawdziwe?",
+  "odp": [
+   "Włókna w kanalikach są grubo zmielinizowane.",
+   "Bodziec działa na płyn w kanalikach, który pobudza włókna.",
+   "Włókna wnikają w kanaliki z dala od wypustek odontoblastów.",
+   "Włókna wnikają w kanaliki od strony szkliwa."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Są niemielinowe.",
+   "To droga od bodźca do nerwu.",
+   "Biegną wzdłuż wypustek.",
+   "Wnikają od strony miazgi, w pobliżu komory.",
+   "Zdanie A jest fałszywe.",
+   "Przynajmniej jedno zdanie jest prawdziwe."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-209",
+   "A-210"
+  ]
+ },
+ {
+  "id": "p-zab-czucie-2",
+  "karta": "k-zab-czucie",
+  "typ": "ocen",
+  "p": "Bodźce i włókna.",
+  "odp": [
+   "Bodźce działające na płyn mogą pobudzać włókna nerwowe.",
+   "Włókna z miazgi wnikają w kanaliki w pobliżu komory.",
+   "Włókna nerwowe leżące w kanalikach są bezmielinowe.",
+   "Bodźce omijają płyn kanalikowy i działają wprost na szkliwo."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Płyn kanalikowy jest pośrednikiem.",
+   "Wzdłuż wypustek odontoblastów.",
+   "Brak osłonki mielinowej.",
+   "Działają na płyn w kanalikach."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-209",
+   "A-210"
+  ]
+ },
+ {
+  "id": "p-zab-czucie-3",
+  "karta": "k-zab-czucie",
+  "typ": "kolokwium",
+  "p": "Które zdanie o odczuwaniu bodźców przez ząb jest prawdziwe?",
+  "odp": [
+   "Zimno, ciepło i kwaśne pH mogą być odczuwane jako ból.",
+   "Ciepło ząb odczuwa jako ból, a zimna nie odczuwa.",
+   "Włókna w kanalikach pobudza bodziec działający na płyn.",
+   "Włókna w kanalikach pobudza zasadowe, a nie kwaśne pH."
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Różne bodźce, jedno wrażenie.",
+   "Zęby są wrażliwe i na zimno, i na ciepło.",
+   "Pośrednikiem jest płyn wewnątrz kanalika.",
+   "Wśród bodźców jest kwaśne pH.",
+   "Właśnie te zdania są prawdziwe.",
+   "Oba zdania są fałszywe."
+  ],
+  "str": "321",
+  "trud": 2,
+  "fakty": [
+   "A-208",
+   "A-209",
+   "A-210"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ]
+ },
+ {
+  "id": "p-ogol-sluzowka-1",
+  "karta": "k-ogol-sluzowka",
+  "typ": "roznica",
+  "p": "Do której warstwy należy każda cecha?",
+  "z": [
+   "blaszka właściwa",
+   "błona podśluzowa"
+  ],
+  "odp": [
+   "tkanka łączna luźna",
+   "gęstsze utkanie włókien",
+   "splot nerwowy Meissnera",
+   "naczynia krwionośne i limfatyczne",
+   "większe naczynia",
+   "gładkie komórki mięśniowe (miocyty)"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   2,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Blaszka właściwa jest luźna.",
+   "Podśluzówka jest gęstsza.",
+   "Leży w podśluzówce.",
+   "Obie warstwy mają naczynia.",
+   "Podśluzówka ma większe naczynia.",
+   "Leżą w blaszce właściwej."
+  ],
+  "str": "314",
+  "trud": 2,
+  "fakty": [
+   "A-020",
+   "A-021",
+   "A-026",
+   "A-027",
+   "A-028"
+  ]
+ },
+ {
+  "id": "p-ogol-sluzowka-2",
+  "karta": "k-ogol-sluzowka",
+  "typ": "kolokwium",
+  "p": "Które zdanie o blaszce mięśniowej błony śluzowej jest prawdziwe?",
+  "odp": [
+   "To cienka warstwa mięśni gładkich w błonie śluzowej.",
+   "Oddziela śluzówkę od błony mięśniowej.",
+   "Umożliwia lokalne ruchy błony śluzowej.",
+   "Zbudowana jest z mięśni poprzecznie prążkowanych."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Należy do śluzówki.",
+   "Oddziela śluzówkę od podśluzówki.",
+   "To jej zadanie.",
+   "To mięśnie gładkie.",
+   "Właśnie te zdania są prawdziwe.",
+   "Zdanie B jest fałszywe."
+  ],
+  "str": "314",
+  "trud": 3,
+  "fakty": [
+   "A-023",
+   "A-024",
+   "A-025"
+  ]
+ },
+ {
+  "id": "p-ogol-sluzowka-3",
+  "karta": "k-ogol-sluzowka",
+  "typ": "ocen",
+  "p": "Splot Meissnera i zawartość warstw.",
+  "odp": [
+   "W podśluzówce są gruczoły i dużo tkanki chłonnej.",
+   "Splot Meissnera leży w blaszce właściwej.",
+   "Splot Meissnera leży między warstwami błony mięśniowej.",
+   "Blaszka właściwa nigdy nie zawiera gruczołów."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Tak opisuje ją tekst.",
+   "Leży w podśluzówce.",
+   "Tam leży splot Auerbacha.",
+   "Śluzówka często je zawiera."
+  ],
+  "str": "314–315",
+  "trud": 2,
+  "fakty": [
+   "A-022",
+   "A-028",
+   "A-029",
+   "A-030",
+   "A-035"
+  ]
+ },
+ {
+  "id": "p-ogol-uklad-jelitowy-1",
+  "karta": "k-ogol-uklad-jelitowy",
+  "typ": "kolokwium",
+  "p": "Które zdanie o splocie Auerbacha jest prawdziwe?",
+  "odp": [
+   "Leży w błonie podśluzowej.",
+   "Łączą się z nim tylko włókna przedzwojowe.",
+   "Leży między warstwami błony mięśniowej.",
+   "Sam stanowi cały jelitowy układ nerwowy."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "W podśluzówce leży splot Meissnera.",
+   "Dochodzą do niego włókna przed- i zazwojowe.",
+   "Jest splotem błony mięśniowej.",
+   "Razem z Meissnerem.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie D jest fałszywe."
+  ],
+  "str": "314–315",
+  "trud": 1,
+  "fakty": [
+   "A-028",
+   "A-035",
+   "A-036",
+   "A-038"
+  ]
+ },
+ {
+  "id": "p-ogol-uklad-jelitowy-2",
+  "karta": "k-ogol-uklad-jelitowy",
+  "typ": "ocen",
+  "p": "Włókna i skurcze w splotach.",
+  "odp": [
+   "Do neuronów splotu dochodzą włókna przedzwojowe i zazwojowe.",
+   "Skurcze mieszające i przesuwające treść wytwarza splot Meissnera.",
+   "Sploty Auerbacha i Meissnera tworzą jelitowy układ nerwowy.",
+   "Splot Auerbacha to skupiska wielu neuronów autonomicznych."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Oba rodzaje włókien.",
+   "Robią to sploty błony mięśniowej, czyli Auerbacha.",
+   "Razem stanowią ten układ.",
+   "Tak opisuje go tekst."
+  ],
+  "str": "315",
+  "trud": 1,
+  "fakty": [
+   "A-036",
+   "A-037",
+   "A-038",
+   "A-039"
+  ]
+ },
+ {
+  "id": "p-ogol-uklad-jelitowy-3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "typ": "roznica",
+  "p": "Przypisz cechę do splotu.",
+  "z": [
+   "splot Auerbacha",
+   "splot Meissnera"
+  ],
+  "odp": [
+   "leży w błonie mięśniowej",
+   "leży w błonie podśluzowej",
+   "należy do jelitowego układu nerwowego",
+   "generuje i koordynuje skurcze przesuwające treść"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   0
+  ],
+  "dlaczego": [
+   "Między warstwami mięśni.",
+   "Jest splotem podśluzowym.",
+   "Oba tworzą ten układ.",
+   "To rola splotów błony mięśniowej."
+  ],
+  "str": "314–315",
+  "trud": 2,
+  "fakty": [
+   "A-028",
+   "A-035",
+   "A-038",
+   "A-039"
+  ]
+ },
+ {
+  "id": "p-ogol-uklad-jelitowy-4",
+  "karta": "k-ogol-uklad-jelitowy",
+  "typ": "wyjatek",
+  "p": "Która cecha nie dotyczy splotu Auerbacha?",
+  "odp": [
+   "skupiska neuronów autonomicznych",
+   "położenie w błonie mięśniowej",
+   "połączenia z włóknami przed- i zazwojowymi",
+   "położenie w podśluzówce z dużymi naczyniami"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Tak jest zbudowany.",
+   "Między warstwami mięśni.",
+   "Łączą się z nim oba rodzaje.",
+   "Tam leży splot Meissnera."
+  ],
+  "str": "314–315",
+  "trud": 2,
+  "fakty": [
+   "A-028",
+   "A-035",
+   "A-036",
+   "A-037"
+  ]
+ },
+ {
+  "id": "p-ogol-surowicza-1",
+  "karta": "k-ogol-surowicza",
+  "typ": "kolokwium",
+  "p": "Które zdanie o błonie surowiczej jest prawdziwe?",
+  "odp": [
+   "Pokrywa ją wielowarstwowy płaski nabłonek pochodzenia ektodermalnego.",
+   "Jest tkanką łączną zbitą, bez naczyń i tłuszczu.",
+   "Jest najbardziej wewnętrzną warstwą przewodu w brzuchu.",
+   "Pokrywa ją jednowarstwowy płaski nabłonek pochodzenia mezodermalnego."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Jednowarstwowy płaski, z mezodermy.",
+   "Jest luźna, z naczyniami i tłuszczem.",
+   "Jest warstwą najbardziej zewnętrzną.",
+   "To mezotelium.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "315",
+  "trud": 3,
+  "fakty": [
+   "A-043",
+   "A-044",
+   "A-045"
+  ]
+ },
+ {
+  "id": "p-ogol-surowicza-2",
+  "karta": "k-ogol-surowicza",
+  "typ": "ocen",
+  "p": "Krezka i otrzewna.",
+  "odp": [
+   "Krezka to fałd tkanki tłuszczowej pokryty nabłonkiem surowiczym z obu stron.",
+   "Krezka zawiesza jelita i mocuje je do przedniej ściany brzucha.",
+   "Krezka przechodzi w otrzewną ścienną.",
+   "Surowicza jelit przechodzi w sposób ciągły w części krezki."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Tak jest zbudowana.",
+   "Mocuje je do tylnej ściany.",
+   "To surowicza ścian jamy brzusznej.",
+   "Dotyczy jelita cienkiego i grubego."
+  ],
+  "str": "315",
+  "trud": 1,
+  "fakty": [
+   "A-046",
+   "A-047",
+   "A-048",
+   "A-049"
+  ]
+ },
+ {
+  "id": "p-ogol-surowicza-3",
+  "karta": "k-ogol-surowicza",
+  "typ": "roznica",
+  "p": "Surowicza czy przydanka?",
+  "z": [
+   "błona surowicza",
+   "przydanka"
+  ],
+  "odp": [
+   "ma na wierzchu mezotelium",
+   "płynnie przechodzi w otaczające tkanki",
+   "jest warstwą tkanki łącznej",
+   "typowa dla przełyku",
+   "jest najbardziej zewnętrzna w jamie brzusznej"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Surowiczą pokrywa mezotelium.",
+   "Tak łączy przełyk z sąsiadami.",
+   "Obie zawierają tkankę łączną.",
+   "Przełyk ma grubą przydankę.",
+   "W brzuchu to surowicza."
+  ],
+  "str": "315–316",
+  "trud": 2,
+  "fakty": [
+   "A-043",
+   "A-045",
+   "A-051",
+   "A-341"
+  ]
+ },
+ {
+  "id": "p-ogol-surowicza-4",
+  "karta": "k-ogol-surowicza",
+  "typ": "wyjatek",
+  "p": "Które zdanie o przełyku jest fałszywe?",
+  "odp": [
+   "jest swobodnie zawieszony na krezce",
+   "na większości długości pokrywa go przydanka",
+   "łączy się bezpośrednio z sąsiednimi strukturami",
+   "jego dolny koniec pokrywa błona surowicza"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Krezka zawiesza jelita.",
+   "To gruba warstwa tkanki łącznej.",
+   "Dlatego nie wisi luźno w klatce piersiowej.",
+   "To wyjątek: reszta przełyku ma przydankę."
+  ],
+  "str": "315–316, 347–348",
+  "trud": 2,
+  "fakty": [
+   "A-048",
+   "A-050",
+   "A-051"
+  ]
+ },
+ {
+  "id": "p-ogol-malt-1",
+  "karta": "k-ogol-malt",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogę IgA z limfocytu do światła jelita.",
+  "odp": [
+   "limfocyt blaszki właściwej wytwarza IgA",
+   "IgA wiąże białko zrobione w komórce nabłonka",
+   "kompleks przechodzi przez nabłonek transcytozą",
+   "kompleks trafia do światła jelita"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Przeciwciało powstaje w blaszce.",
+   "Potem łączy się z białkiem.",
+   "Przez komórkę idzie transcytoza.",
+   "Na końcu zostaje wydzielone."
+  ],
+  "str": "316",
+  "trud": 2,
+  "fakty": [
+   "A-061",
+   "A-062",
+   "A-063"
+  ]
+ },
+ {
+  "id": "p-ogol-malt-2",
+  "karta": "k-ogol-malt",
+  "typ": "kolokwium",
+  "p": "Które zdanie o wydzielniczym IgA jest prawdziwe?",
+  "odp": [
+   "Kompleks IgA z białkiem jest odporny na enzymy trawienne.",
+   "Składnik wydzielniczy wytwarza limfocyt blaszki właściwej.",
+   "IgA przechodzi do światła między komórkami, bez transcytozy.",
+   "Przeciwciała IgA rozkładają się od razu w świetle jelita."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Dlatego działa w świetle.",
+   "Wytwarza go komórka nabłonka.",
+   "Przechodzi przez nabłonek transcytozą.",
+   "Kompleks jest odporny na proteolizę.",
+   "Zdanie B jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "316",
+  "trud": 3,
+  "fakty": [
+   "A-062",
+   "A-063",
+   "A-064"
+  ]
+ },
+ {
+  "id": "p-ogol-malt-3",
+  "karta": "k-ogol-malt",
+  "typ": "ocen",
+  "p": "Budowa i sens MALT.",
+  "odp": [
+   "MALT tworzą komórki odpornościowe i grudki chłonne błony mięśniowej.",
+   "Blaszka właściwa tuż pod nabłonkiem ma makrofagi i limfocyty.",
+   "Układ odpornościowy śluzówki wzmacnia cienką barierę nabłonkową.",
+   "Kompleks IgA chroni przed określonymi wirusami i bakteriami."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Leżą w śluzówce i podśluzówce.",
+   "Jest ich tam wiele.",
+   "Nabłonek sam jest cienki.",
+   "To swoista ochrona."
+  ],
+  "str": "316",
+  "trud": 1,
+  "fakty": [
+   "A-056",
+   "A-059",
+   "A-060",
+   "A-065"
+  ]
+ },
+ {
+  "id": "p-ogol-hirschsprung-1",
+  "karta": "k-ogol-hirschsprung",
+  "typ": "roznica",
+  "p": "Przypisz cechę do choroby.",
+  "z": [
+   "choroba Hirschsprunga",
+   "choroba Chagasa"
+  ],
+  "odp": [
+   "wrodzona i uwarunkowana genetycznie",
+   "zakażenie pasożytem Trypanosoma cruzi",
+   "brak lub uszkodzenie splotów jelitowych",
+   "rozdęcie okrężnicy przy wadzie unerwienia jelita grubego",
+   "poszerzenie odcinka powyżej uszkodzenia"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "Hirschsprung jest wrodzony.",
+   "Chagas to trypanosomoza.",
+   "Dotyczy obu chorób.",
+   "Tak opisuje ją ramka.",
+   "Obie zaburzają motorykę."
+  ],
+  "str": "317",
+  "trud": 2,
+  "fakty": [
+   "A-066",
+   "A-067",
+   "A-068",
+   "A-069"
+  ]
+ },
+ {
+  "id": "p-ogol-hirschsprung-2",
+  "karta": "k-ogol-hirschsprung",
+  "typ": "kolokwium",
+  "p": "Które zdanie o chorobach splotów jest prawdziwe?",
+  "odp": [
+   "Poszerzają się odcinki położone poniżej miejsca uszkodzenia.",
+   "W obu chorobach splotów brak lub są ciężko uszkodzone.",
+   "Choroba Chagasa jest wadą wrodzoną i genetyczną.",
+   "Hirschsprung dotyczy unerwienia przełyku."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Poszerzają się odcinki powyżej.",
+   "To wspólny mechanizm.",
+   "To zakażenie pasożytem.",
+   "Dotyczy jelita grubego.",
+   "Zdanie A jest fałszywe.",
+   "Zdanie C jest fałszywe."
+  ],
+  "str": "317",
+  "trud": 3,
+  "fakty": [
+   "A-066",
+   "A-067",
+   "A-068",
+   "A-069"
+  ]
+ },
+ {
+  "id": "p-ogol-hirschsprung-3",
+  "karta": "k-ogol-hirschsprung",
+  "typ": "ocen",
+  "p": "Skutki braku splotów.",
+  "odp": [
+   "Brak splotów zaburza prawidłową motorykę przewodu.",
+   "Choroba Chagasa to trypanosomoza.",
+   "Choroba Hirschsprunga to wada unerwienia jelita cienkiego.",
+   "Bogate unerwienie autonomiczne tłumaczy dolegliwości przy stresie."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Skurcze sterują sploty.",
+   "Wywołuje ją Trypanosoma cruzi.",
+   "Dotyczy jelita grubego i poszerza okrężnicę.",
+   "Napięcie emocjonalne daje objawy."
+  ],
+  "str": "317",
+  "trud": 1,
+  "fakty": [
+   "A-066",
+   "A-067",
+   "A-069",
+   "A-070"
+  ]
+ }
+]

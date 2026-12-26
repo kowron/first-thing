@@ -1,0 +1,10 @@
+def popraw(plik, a, b):
+    s = open(plik, encoding='utf-8').read(); assert s.count(a) >= 1, a; open(plik, 'w', encoding='utf-8').write(s.replace(a, b))
+popraw('cards.py', 'gradient tlenu między odgałęzieniem tętnicy wątrobowej a żyłą środkową.', 'gradient tlenu, rozciągnięty od gałązki tętniczej aż do środka płacika.')
+popraw('cards.py', 'które pomagają regulować aktywność komórek Kupffera i hepatocytów.', 'którymi sterują pracą makrofagów zatokowych i samych hepatocytów.')
+popraw('cards.py', 'Szybko zabierają ją naczynia włosowate blaszki właściwej błony śluzowej, leżącej bezpośrednio pod nabłonkiem.', 'Sprawnie odbierają ją włośniczki leżące w blaszce właściwej, tuż pod nabłonkiem.')
+popraw('cards.py', "'norma bilirubiny: 0,3–1,9 mg/dl'", "'bilirubina prawidłowo do 1,9 mg/dl'")
+popraw('pyt.py', 'Łączą się z przewodami żółciowymi w przestrzeniach wrotnych.', 'W przestrzeniach wrotnych przechodzą w przewody żółciowe.')
+popraw('pyt.py', "'Tak, 0,3–1,9 mg/dl.'", "'Tak, taki jest zakres prawidłowy.'")
+popraw('pyt.py', "('Przewód wątrobowy wspólny łączy się z pęcherzykowym.', T, 'powstaje żółciowy wspólny.')", "('Z połączenia z pęcherzykowym powstaje przewód żółciowy wspólny.', T, 'tak łączą się obie drogi.')")
+popraw('pyt.py', "('Bilirubina 2,5 mg/dl mieści się w normie.', F, 'górna granica to 1,9 mg/dl.')", "('Bilirubina 2,5 mg/dl mieści się w normie.', F, 'norma kończy się na 1,9.')")

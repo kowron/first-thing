@@ -1,0 +1,1529 @@
+[
+ {
+  "id": "J15-C001",
+  "str": "334–335",
+  "fakt": "W jelicie cienkim kończy się trawienie.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Jelito cienkie (wstęp)"
+ },
+ {
+  "id": "J15-C002",
+  "str": "334–335",
+  "fakt": "Produkty trawienia (składniki odżywcze) wchłania nabłonek wyściełający światło jelita.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Jelito cienkie (wstęp)"
+ },
+ {
+  "id": "J15-C003",
+  "str": "335",
+  "fakt": "Jelito cienkie ma ok. 5 m długości.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Jelito cienkie (wstęp)"
+ },
+ {
+  "id": "J15-C004",
+  "str": "335",
+  "fakt": "Dzieli się na dwunastnicę, jelito czcze i jelito kręte.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Jelito cienkie (wstęp)"
+ },
+ {
+  "id": "J15-C005",
+  "str": "335",
+  "fakt": "Trzy części mają w większości wspólne cechy histologiczne, dlatego omawia się je razem.",
+  "waga": 2,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Jelito cienkie (wstęp)"
+ },
+ {
+  "id": "J15-C006",
+  "str": "335",
+  "fakt": "Wyściółka jelita cienkiego tworzy szereg stałych fałdów okrężnych, kolistych lub półkolistych (widocznych gołym okiem).",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C007",
+  "str": "335",
+  "fakt": "Fałdy okrężne zbudowane są z błony śluzowej i podśluzowej.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C008",
+  "str": "335",
+  "fakt": "Najbardziej okazałe fałdy okrężne ma jelito czcze.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C009",
+  "str": "335",
+  "fakt": "Śluzówkę jelita cienkiego wszędzie gęsto porastają kosmki sterczące do światła, długie na 0,5–1,5 mm.",
+  "waga": 1,
+  "karta": "k-jc-kosmki",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C010",
+  "str": "335",
+  "fakt": "Kosmki są palczaste albo liściaste.",
+  "waga": 2,
+  "karta": "k-jc-kosmki",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C011",
+  "str": "335",
+  "fakt": "Kosmki pokrywa nabłonek jednowarstwowy walcowaty.",
+  "waga": 1,
+  "karta": "k-jc-kosmki",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C012",
+  "str": "335",
+  "fakt": "Nabłonek kosmków tworzą komórki wchłaniające – enterocyty.",
+  "waga": 1,
+  "karta": "k-jc-kosmki",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C013",
+  "str": "335",
+  "fakt": "Między enterocytami jest wiele rozproszonych komórek kubkowych.",
+  "waga": 1,
+  "karta": "k-jc-kosmki",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C014",
+  "str": "335",
+  "fakt": "Rdzeń kosmka to tkanka łączna luźna, przedłużenie blaszki właściwej błony śluzowej.",
+  "waga": 1,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C015",
+  "str": "335",
+  "fakt": "W rdzeniu kosmka są fibroblasty.",
+  "waga": 2,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C016",
+  "str": "335",
+  "fakt": "W rdzeniu kosmka są włókna mięśni gładkich.",
+  "waga": 2,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C017",
+  "str": "335",
+  "fakt": "W rdzeniu kosmka są limfocyty i komórki plazmatyczne.",
+  "waga": 2,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C018",
+  "str": "335",
+  "fakt": "W rdzeniu kosmka są porowate (okienkowe) naczynia włosowate.",
+  "waga": 1,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C019",
+  "str": "335",
+  "fakt": "Środkiem rdzenia biegnie włosowate naczynie limfatyczne (lacteal).",
+  "waga": 1,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "tekst: Błona śluzowa"
+ },
+ {
+  "id": "J15-C020",
+  "str": "335",
+  "fakt": "Celiakia to przewlekła choroba błony śluzowej jelita cienkiego z uszkodzeniem lub zniszczeniem kosmków.",
+  "waga": 2,
+  "karta": "k-jc-celiakia",
+  "gdzie": "ramka kliniczna: celiakia"
+ },
+ {
+  "id": "J15-C021",
+  "str": "335",
+  "fakt": "Uszkodzenie kosmków prowadzi do zespołu złego wchłaniania.",
+  "waga": 2,
+  "karta": "k-jc-celiakia",
+  "gdzie": "ramka kliniczna: celiakia"
+ },
+ {
+  "id": "J15-C022",
+  "str": "335",
+  "fakt": "Przyczyną celiakii jest reakcja immunologiczna przeciw glutenowi lub innym białkom pszenicy i innych zbóż.",
+  "waga": 2,
+  "karta": "k-jc-celiakia",
+  "gdzie": "ramka kliniczna: celiakia"
+ },
+ {
+  "id": "J15-C023",
+  "str": "335",
+  "fakt": "Stan zapalny uszkadza enterocyty i zmniejsza wchłanianie składników odżywczych.",
+  "waga": 2,
+  "karta": "k-jc-celiakia",
+  "gdzie": "ramka kliniczna: celiakia"
+ },
+ {
+  "id": "J15-C024",
+  "str": "335",
+  "fakt": "Między kosmkami uchodzą krótkie gruczoły cewkowe: gruczoły jelitowe, czyli krypty Lieberkühna.",
+  "waga": 1,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "tekst: gruczoły jelitowe"
+ },
+ {
+  "id": "J15-C025",
+  "str": "335",
+  "fakt": "Nabłonek każdego kosmka jest ciągły z nabłonkiem sąsiednich gruczołów jelitowych.",
+  "waga": 1,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "tekst: gruczoły jelitowe"
+ },
+ {
+  "id": "J15-C026",
+  "str": "335",
+  "fakt": "W gruczołach jelitowych są komórki już zróżnicowane i macierzyste (pluripotentne), z których może powstać każdy typ komórki nabłonka jelita cienkiego.",
+  "waga": 1,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "tekst: gruczoły jelitowe"
+ },
+ {
+  "id": "J15-C027",
+  "str": "335–337",
+  "fakt": "Enterocyty to wysokie komórki walcowate (komórki wchłaniające).",
+  "waga": 1,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C028",
+  "str": "335–337",
+  "fakt": "Enterocyt ma owalne jądro blisko podstawy.",
+  "waga": 1,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C029",
+  "str": "335–337",
+  "fakt": "Na szczycie enterocytu leży uporządkowana, dobrze widoczna struktura: rąbek prążkowany (szczoteczkowy).",
+  "waga": 1,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C030",
+  "str": "335–337",
+  "fakt": "W mikroskopie elektronowym rąbek to warstwa gęsto upakowanych mikrokosmków.",
+  "waga": 1,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C031",
+  "str": "335–337",
+  "fakt": "Mikrokosmki pokrywa glikokaliks.",
+  "waga": 1,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C032",
+  "str": "335–337",
+  "fakt": "Przez glikokaliks komórki pobierają składniki odżywcze.",
+  "waga": 1,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C033",
+  "str": "335–337",
+  "fakt": "Mikrokosmek to walcowata wypustka błony komórkowej i szczytowej cytoplazmy.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C034",
+  "str": "335–337",
+  "fakt": "Mikrokosmek ma ok. 1 µm wysokości i 0,1 µm średnicy.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C035",
+  "str": "335–337",
+  "fakt": "Mikrokosmek zawiera filamenty aktynowe.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C036",
+  "str": "335–337",
+  "fakt": "Enterocyt ma średnio ok. 3000 mikrokosmków.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C037",
+  "str": "335–337",
+  "fakt": "Na 1 mm² błony śluzowej przypada ok. 200 mln mikrokosmków.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: enterocyty"
+ },
+ {
+  "id": "J15-C038",
+  "str": "337",
+  "fakt": "Mikrokosmki, kosmki i fałdy okrężne ogromnie zwiększają powierzchnię styku z treścią – to kluczowa cecha narządu wchłaniającego.",
+  "waga": 1,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: powierzchnia wchłaniania"
+ },
+ {
+  "id": "J15-C039",
+  "str": "337",
+  "fakt": "Dzięki fałdom okrężnym powierzchnia rośnie trzykrotnie.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: powierzchnia wchłaniania"
+ },
+ {
+  "id": "J15-C040",
+  "str": "337",
+  "fakt": "Kosmki zwiększają powierzchnię 10-krotnie.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: powierzchnia wchłaniania"
+ },
+ {
+  "id": "J15-C041",
+  "str": "337",
+  "fakt": "Mikrokosmki zwiększają powierzchnię 20-krotnie.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: powierzchnia wchłaniania"
+ },
+ {
+  "id": "J15-C042",
+  "str": "337",
+  "fakt": "Razem powierzchnia wchłaniająca jelita cienkiego przekracza 200 m².",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "tekst: powierzchnia wchłaniania"
+ },
+ {
+  "id": "J15-C043",
+  "str": "337",
+  "fakt": "Sposób wchłaniania zależy od rodzaju cząsteczek powstałych w trawieniu.",
+  "waga": 1,
+  "karta": "k-jc-cukry-bialka",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C044",
+  "str": "337",
+  "fakt": "W glikokaliksie disacharydazy i peptydazy tną dwucukry i dipeptydy na monosacharydy i aminokwasy.",
+  "waga": 1,
+  "karta": "k-jc-cukry-bialka",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C045",
+  "str": "337",
+  "fakt": "Cukry proste i aminokwasy są wchłaniane transportem aktywnym.",
+  "waga": 1,
+  "karta": "k-jc-cukry-bialka",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C046",
+  "str": "337",
+  "fakt": "Z enterocytu wychodzą od razu przez powierzchnię podstawną i trafiają do naczyń włosowatych.",
+  "waga": 1,
+  "karta": "k-jc-cukry-bialka",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C047",
+  "str": "337",
+  "fakt": "Lipazy żołądkowe i trzustkowe rozkładają lipidy na glicerol, monoglicerydy i kwasy tłuszczowe.",
+  "waga": 1,
+  "karta": "k-jc-tluszcze",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C048",
+  "str": "337",
+  "fakt": "Sole żółciowe emulgują cząstki tłuszczu w micele ok. 2 nm.",
+  "waga": 1,
+  "karta": "k-jc-tluszcze",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C049",
+  "str": "337",
+  "fakt": "Micele oddają lipidy enterocytom: biernie przez błonę oraz za pomocą transportu błonowego.",
+  "waga": 1,
+  "karta": "k-jc-tluszcze",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C050",
+  "str": "338",
+  "fakt": "W siateczce śródplazmatycznej gładkiej enterocytu lipidy są ponownie estryfikowane do triglicerydów.",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C051",
+  "str": "338",
+  "fakt": "Triglicerydy tworzą w aparacie Golgiego kompleksy z apoproteinami – chylomikrony.",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C052",
+  "str": "338",
+  "fakt": "Enterocyt wypuszcza chylomikrony bokiem i od strony podstawy.",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C053",
+  "str": "338",
+  "fakt": "Chylomikrony pobiera włosowate naczynie limfatyczne (lacteal) w rdzeniu kosmka.",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "tekst: mechanizm wchłaniania"
+ },
+ {
+  "id": "J15-C054",
+  "str": "339",
+  "fakt": "W TEM enterocyty wchłaniające tłuszcz mają w pęcherzykach SER mnóstwo małych kropelek lipidów.",
+  "waga": 2,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25a (TEM enterocytu)"
+ },
+ {
+  "id": "J15-C055",
+  "str": "339",
+  "fakt": "Pęcherzyki z kropelkami zlewają się w pobliżu jądra w większe kuliste twory.",
+  "waga": 2,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25a (TEM enterocytu)"
+ },
+ {
+  "id": "J15-C056",
+  "str": "339",
+  "fakt": "Większe twory lipidowe wędrują do boku komórki i przez błonę do przestrzeni zewnątrzkomórkowej.",
+  "waga": 2,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25a (TEM enterocytu)"
+ },
+ {
+  "id": "J15-C057",
+  "str": "339",
+  "fakt": "Lipidy spoza komórki zbierają na końcu naczynia chłonne włosowate blaszki właściwej.",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25a (TEM enterocytu)"
+ },
+ {
+  "id": "J15-C058",
+  "str": "339",
+  "fakt": "Preparat ryc. 15-25a: TEM, powiększenie 3000×, zgoda R. R. Cardella.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-25a (TEM enterocytu)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację)"
+ },
+ {
+  "id": "J15-C059",
+  "str": "339",
+  "fakt": "Kwasy żółciowe emulgują strawione tłuszcze w zawiesinę kropelek lipidowych.",
+  "waga": 2,
+  "karta": "k-jc-tluszcze",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C060",
+  "str": "339",
+  "fakt": "Lipazy tną lipidy kropelek na glicerol, kwasy tłuszczowe i monoglicerydy (krok 1).",
+  "waga": 2,
+  "karta": "k-jc-tluszcze",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C061",
+  "str": "339",
+  "fakt": "Strawione składniki tłuszczu dyfundują biernie przez błonę mikrokosmków.",
+  "waga": 2,
+  "karta": "k-jc-tluszcze",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C062",
+  "str": "339",
+  "fakt": "W zbiornikach SER produkty są gromadzone i resyntetyzowane do triglicerydów (krok 2).",
+  "waga": 2,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C063",
+  "str": "339",
+  "fakt": "Białka powstają w siateczce szorstkiej, a w aparacie Golgiego syntetyzowane są lipoproteiny i glikoproteiny.",
+  "waga": 2,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C064",
+  "str": "339",
+  "fakt": "Od SER odrywają się pęcherzyki transportujące (oznaczenie na schemacie).",
+  "waga": 3,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C065",
+  "str": "339",
+  "fakt": "Po RER i aparacie Golgiego triglicerydy dostają cienką otoczkę białkową i są pakowane w pęcherzyki z chylomikronami (0,2–1 µm) (krok 3).",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C066",
+  "str": "339",
+  "fakt": "Chylomikrony wędrują do bocznej błony i są wydzielane egzocytozą do przestrzeni zewnątrzkomórkowej.",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C067",
+  "str": "339",
+  "fakt": "Migrują ku blaszce właściwej i w większości wnikają do chłonki w laktealach (krok 4).",
+  "waga": 2,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C068",
+  "str": "339",
+  "fakt": "Glicerol oraz kwasy tłuszczowe o krótkich i średnich łańcuchach idą wprost do włosowatych naczyń krwionośnych.",
+  "waga": 1,
+  "karta": "k-jc-chylomikrony",
+  "gdzie": "ryc. 15-25b (schemat wchłaniania lipidów)"
+ },
+ {
+  "id": "J15-C069",
+  "str": "338",
+  "fakt": "Komórki kubkowe są rozproszone między enterocytami.",
+  "waga": 1,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "tekst: komórki kubkowe"
+ },
+ {
+  "id": "J15-C070",
+  "str": "338",
+  "fakt": "Wydzielają glikoproteinowe mucyny.",
+  "waga": 1,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "tekst: komórki kubkowe"
+ },
+ {
+  "id": "J15-C071",
+  "str": "338",
+  "fakt": "W świetle jelita mucyny uwadniają się i tworzą śluz.",
+  "waga": 1,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "tekst: komórki kubkowe"
+ },
+ {
+  "id": "J15-C072",
+  "str": "338",
+  "fakt": "Główna funkcja śluzu: ochrona i zwilżanie powierzchni nabłonka.",
+  "waga": 1,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "tekst: komórki kubkowe"
+ },
+ {
+  "id": "J15-C073",
+  "str": "338",
+  "fakt": "Komórki Panetha leżą w podstawnej części krypt, poniżej komórek macierzystych.",
+  "waga": 1,
+  "karta": "k-jc-paneth",
+  "gdzie": "tekst: komórki Panetha"
+ },
+ {
+  "id": "J15-C074",
+  "str": "338",
+  "fakt": "Są wydzielnicze (egzokrynne); przy szczycie gromadzą duże ziarna barwiące się kwasochłonnie.",
+  "waga": 1,
+  "karta": "k-jc-paneth",
+  "gdzie": "tekst: komórki Panetha"
+ },
+ {
+  "id": "J15-C075",
+  "str": "338",
+  "fakt": "Ziarna zawierają lizozym, fosfolipazę A2 i hydrofobowe defensyny (w tekście: „peptydazy”).",
+  "waga": 1,
+  "karta": "k-jc-paneth",
+  "gdzie": "tekst: komórki Panetha"
+ },
+ {
+  "id": "J15-C076",
+  "str": "338",
+  "fakt": "Te enzymy i peptydy czepiają się błony mikrobów oraz ściany bakterii i niszczą je.",
+  "waga": 1,
+  "karta": "k-jc-paneth",
+  "gdzie": "tekst: komórki Panetha"
+ },
+ {
+  "id": "J15-C077",
+  "str": "338",
+  "fakt": "Komórki Panetha odgrywają rolę w odporności wrodzonej i regulują mikrośrodowisko krypt.",
+  "waga": 1,
+  "karta": "k-jc-paneth",
+  "gdzie": "tekst: komórki Panetha"
+ },
+ {
+  "id": "J15-C078",
+  "str": "338",
+  "fakt": "Na całej długości jelita cienkiego są komórki enteroendokrynowe, raz gęściej, raz rzadziej.",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "tekst: komórki enteroendokrynowe"
+ },
+ {
+  "id": "J15-C079",
+  "str": "338",
+  "fakt": "Wydzielają hormony peptydowe (tab. 15-1).",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "tekst: komórki enteroendokrynowe"
+ },
+ {
+  "id": "J15-C080",
+  "str": "338",
+  "fakt": "Dużo z nich należy do typu otwartego, z wąskim szczytem sięgającym światła.",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "tekst: komórki enteroendokrynowe"
+ },
+ {
+  "id": "J15-C081",
+  "str": "338",
+  "fakt": "W szczycie mają chemoreceptory podobne do tych z kubków smakowych.",
+  "waga": 2,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "tekst: komórki enteroendokrynowe"
+ },
+ {
+  "id": "J15-C082",
+  "str": "338",
+  "fakt": "Monitorują stężenie składników odżywczych (np. cukrów), by sterować uwalnianiem hormonu z części podstawnej.",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "tekst: komórki enteroendokrynowe"
+ },
+ {
+  "id": "J15-C083",
+  "str": "340",
+  "fakt": "Komórki M przenoszą mikroby i patogeny na drugą stronę nabłonka; to ich szczególna specjalność.",
+  "waga": 1,
+  "karta": "k-jc-malt",
+  "gdzie": "tekst: komórki M"
+ },
+ {
+  "id": "J15-C084",
+  "str": "340",
+  "fakt": "Najwięcej komórek M jest w krętym, nad grudkami limfatycznymi i kępkami Peyera.",
+  "waga": 1,
+  "karta": "k-jc-malt",
+  "gdzie": "tekst: komórki M"
+ },
+ {
+  "id": "J15-C085",
+  "str": "340",
+  "fakt": "W części podstawno-bocznej mają kieszonkę z wpuklonej błony, w której są limfocyty i makrofagi.",
+  "waga": 1,
+  "karta": "k-jc-malt",
+  "gdzie": "tekst: komórki M"
+ },
+ {
+  "id": "J15-C086",
+  "str": "340",
+  "fakt": "Stałe próbkowanie mikrobów przez komórki M oraz komórki odporności pod nimi jest ważne dla obrony śluzówki.",
+  "waga": 1,
+  "karta": "k-jc-malt",
+  "gdzie": "tekst: komórki M"
+ },
+ {
+  "id": "J15-C087",
+  "str": "340",
+  "fakt": "Luźna tkanka łączna blaszki właściwej jest w całym jelicie cienkim bogato ukrwiona i ma liczne naczynia chłonne.",
+  "waga": 1,
+  "karta": "k-jc-blaszka",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C088",
+  "str": "340",
+  "fakt": "W blaszce właściwej są włókna nerwowe, komórki mięśni gładkich i rozproszona tkanka limfatyczna.",
+  "waga": 1,
+  "karta": "k-jc-blaszka",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C089",
+  "str": "340",
+  "fakt": "Blaszka właściwa sięga w głąb każdego kosmka i niesie ze sobą naczynia oraz nerwy.",
+  "waga": 1,
+  "karta": "k-jc-blaszka",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C090",
+  "str": "340",
+  "fakt": "Gładkie miocyty odchodzące od muscularis mucosae rytmicznie poruszają kosmkami i przez to poprawiają wchłanianie.",
+  "waga": 1,
+  "karta": "k-jc-blaszka",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C091",
+  "str": "340",
+  "fakt": "Te same mięśnie poruszają miejscowo także fałdami okrężnymi.",
+  "waga": 1,
+  "karta": "k-jc-blaszka",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C092",
+  "str": "340",
+  "fakt": "Ruch ten popycha chłonkę z naczyń włosowatych ku większym naczyniom w podśluzówce i krezce.",
+  "waga": 1,
+  "karta": "k-jc-blaszka",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C093",
+  "str": "340",
+  "fakt": "Grubsze naczynia krwi i chłonki biegną w podśluzówce.",
+  "waga": 1,
+  "karta": "k-jc-podsluzowa",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C094",
+  "str": "340",
+  "fakt": "W błonie podśluzowej połączone neurony tworzą splot podśluzowy (Meissnera).",
+  "waga": 1,
+  "karta": "k-jc-podsluzowa",
+  "gdzie": "tekst: Pozostałe warstwy"
+ },
+ {
+  "id": "J15-C095",
+  "str": "340",
+  "fakt": "Początek dwunastnicy ma w śluzówce i podśluzówce wielkie grona rozgałęzionych cewek śluzowych: gruczoły Brunnera.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "tekst: gruczoły Brunnera"
+ },
+ {
+  "id": "J15-C096",
+  "str": "342",
+  "fakt": "Małe przewody gruczołów Brunnera uchodzą do krypt jelitowych.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "tekst: gruczoły Brunnera"
+ },
+ {
+  "id": "J15-C097",
+  "str": "342",
+  "fakt": "Gruczoły Brunnera dają śluz o pH 8,1–9,3, czyli mocno zasadowy.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "tekst: gruczoły Brunnera"
+ },
+ {
+  "id": "J15-C098",
+  "str": "342",
+  "fakt": "Zobojętnia treść pokarmową napływającą z odźwiernika do dwunastnicy.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "tekst: gruczoły Brunnera"
+ },
+ {
+  "id": "J15-C099",
+  "str": "342",
+  "fakt": "Chroni w ten sposób błonę śluzową.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "tekst: gruczoły Brunnera"
+ },
+ {
+  "id": "J15-C100",
+  "str": "342",
+  "fakt": "Zapewnia pH optymalne dla enzymów trzustkowych.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "tekst: gruczoły Brunnera"
+ },
+ {
+  "id": "J15-C101",
+  "str": "342",
+  "fakt": "W jelicie krętym blaszka właściwa i błona podśluzowa mają dobrze rozwiniętą tkankę limfatyczną błon śluzowych (MALT).",
+  "waga": 1,
+  "karta": "k-jc-malt",
+  "gdzie": "tekst: jelito kręte – MALT"
+ },
+ {
+  "id": "J15-C102",
+  "str": "342",
+  "fakt": "Tworzą ją duże skupiska grudek chłonnych: kępki Peyera.",
+  "waga": 1,
+  "karta": "k-jc-malt",
+  "gdzie": "tekst: jelito kręte – MALT"
+ },
+ {
+  "id": "J15-C103",
+  "str": "342",
+  "fakt": "Kępki Peyera leżą pod komórkami M nabłonka.",
+  "waga": 1,
+  "karta": "k-jc-malt",
+  "gdzie": "tekst: jelito kręte – MALT"
+ },
+ {
+  "id": "J15-C104",
+  "str": "342",
+  "fakt": "Błona mięśniowa jelita cienkiego jest dobrze rozwinięta.",
+  "waga": 1,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C105",
+  "str": "342",
+  "fakt": "Ma wewnętrzną warstwę okrężną i zewnętrzną podłużną.",
+  "waga": 1,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C106",
+  "str": "342",
+  "fakt": "Między warstwami mięśni leżą neurony splotów błony mięśniowej (Auerbacha).",
+  "waga": 1,
+  "karta": "k-jc-auerbach",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C107",
+  "str": "342",
+  "fakt": "Splot Auerbacha odpowiada za perystaltykę.",
+  "waga": 1,
+  "karta": "k-jc-auerbach",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C108",
+  "str": "342",
+  "fakt": "Neurony splotów podśluzowego i mięśniowego należą głównie do autonomicznego układu nerwowego.",
+  "waga": 1,
+  "karta": "k-jc-auerbach",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C109",
+  "str": "342",
+  "fakt": "Razem tworzą rozbudowany jelitowy układ nerwowy.",
+  "waga": 1,
+  "karta": "k-jc-auerbach",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C110",
+  "str": "342",
+  "fakt": "Jelito cienkie pokrywa cienka błona surowicza z nabłonkiem pochodzenia mezodermalnego.",
+  "waga": 1,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C111",
+  "str": "342",
+  "fakt": "Nabłonek ten jest przedłużeniem mezotelium krezki.",
+  "waga": 2,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "tekst: błona mięśniowa i surowicza"
+ },
+ {
+  "id": "J15-C112",
+  "str": "342",
+  "fakt": "Choroba Crohna to przewlekła zapalna choroba jelit.",
+  "waga": 2,
+  "karta": "k-jc-crohn",
+  "gdzie": "ramka kliniczna: choroba Leśniowskiego-Crohna"
+ },
+ {
+  "id": "J15-C113",
+  "str": "342",
+  "fakt": "Najczęściej zajmuje jelito kręte lub okrężnicę.",
+  "waga": 2,
+  "karta": "k-jc-crohn",
+  "gdzie": "ramka kliniczna: choroba Leśniowskiego-Crohna"
+ },
+ {
+  "id": "J15-C114",
+  "str": "342",
+  "fakt": "Może wystąpić w każdym odcinku przewodu pokarmowego (przypis tłumaczy).",
+  "waga": 3,
+  "karta": "k-jc-crohn",
+  "gdzie": "ramka kliniczna: choroba Leśniowskiego-Crohna"
+ },
+ {
+  "id": "J15-C115",
+  "str": "342",
+  "fakt": "Wynika ze słabo poznanego współdziałania czynników genetycznych, środowiskowych i immunologicznych.",
+  "waga": 2,
+  "karta": "k-jc-crohn",
+  "gdzie": "ramka kliniczna: choroba Leśniowskiego-Crohna"
+ },
+ {
+  "id": "J15-C116",
+  "str": "342",
+  "fakt": "Nadmierna aktywność limfocytów i zapalenie mogą obejmować jedną lub wszystkie warstwy ściany.",
+  "waga": 2,
+  "karta": "k-jc-crohn",
+  "gdzie": "ramka kliniczna: choroba Leśniowskiego-Crohna"
+ },
+ {
+  "id": "J15-C117",
+  "str": "342",
+  "fakt": "Daje ból, biegunkę, miejscowe krwawienia i gorsze wchłanianie.",
+  "waga": 2,
+  "karta": "k-jc-crohn",
+  "gdzie": "ramka kliniczna: choroba Leśniowskiego-Crohna"
+ },
+ {
+  "id": "J15-C118",
+  "str": "336",
+  "fakt": "Błona śluzowa i podśluzowa to dwie wewnętrzne z czterech warstw ściany jelita.",
+  "waga": 2,
+  "karta": "k-jc-faldy",
+  "gdzie": "ryc. 15-22a (warstwy ściany)"
+ },
+ {
+  "id": "J15-C119",
+  "str": "336",
+  "fakt": "Kolejność warstw: błona śluzowa, podśluzowa, mięśniowa (wewnętrzna okrężna, zewnętrzna podłużna) i surowicza.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "ryc. 15-22a (warstwy ściany)"
+ },
+ {
+  "id": "J15-C120",
+  "str": "336",
+  "fakt": "Fałdy okrężne dodają powierzchni do wchłaniania.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "ryc. 15-22b (przekrój ściany)"
+ },
+ {
+  "id": "J15-C121",
+  "str": "336",
+  "fakt": "Fałdy są gęsto wyścielone palczastymi kosmkami.",
+  "waga": 1,
+  "karta": "k-jc-kosmki",
+  "gdzie": "ryc. 15-22c (kosmek, schemat z opisami)"
+ },
+ {
+  "id": "J15-C122",
+  "str": "336",
+  "fakt": "W każdym kosmku jest blaszka właściwa, drobne naczynia krwionośne i szerokie włosowate naczynia limfatyczne (lakteale).",
+  "waga": 1,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "ryc. 15-22c (kosmek, schemat z opisami)"
+ },
+ {
+  "id": "J15-C123",
+  "str": "336",
+  "fakt": "Na schemacie komórkę Panetha opisano jako element odporności nieswoistej.",
+  "waga": 2,
+  "karta": "k-jc-paneth",
+  "gdzie": "ryc. 15-22c (kosmek, schemat z opisami)"
+ },
+ {
+  "id": "J15-C124",
+  "str": "336",
+  "fakt": "Na schemacie enterocyt opisano jako komórkę wchłaniającą składniki odżywcze.",
+  "waga": 3,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "ryc. 15-22c (kosmek, schemat z opisami)"
+ },
+ {
+  "id": "J15-C125",
+  "str": "336",
+  "fakt": "W blaszce właściwej, przy kryptach, leży grudka chłonna.",
+  "waga": 2,
+  "karta": "k-jc-malt",
+  "gdzie": "ryc. 15-22c (kosmek, schemat z opisami)"
+ },
+ {
+  "id": "J15-C126",
+  "str": "336",
+  "fakt": "Naczynia kosmka (sieć kapilar, centralne naczynie chłonne) łączą się z tętniczką, żyłką i naczyniem limfatycznym pod blaszką mięśniową.",
+  "waga": 2,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "ryc. 15-22c (kosmek, schemat z opisami)"
+ },
+ {
+  "id": "J15-C127",
+  "str": "336",
+  "fakt": "Nabłonek kosmków to enterocyty i komórki kubkowe; w świetle preparatu widać kosmki i blaszkę właściwą.",
+  "waga": 2,
+  "karta": "k-jc-kosmki",
+  "gdzie": "ryc. 15-22d (preparat kosmków)"
+ },
+ {
+  "id": "J15-C128",
+  "str": "336",
+  "fakt": "Każdy enterocyt ma w błonie szczytowej gęste mikrokosmki zwiększające powierzchnię wchłaniania komórki.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "ryc. 15-22e (TEM mikrokosmków)"
+ },
+ {
+  "id": "J15-C129",
+  "str": "336",
+  "fakt": "Preparaty ryc. 15-22d/e: 70× HE i TEM 18 000×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-22e (TEM mikrokosmków)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację)"
+ },
+ {
+  "id": "J15-C130",
+  "str": "337",
+  "fakt": "Fałdy biegną pierścieniowato albo spiralnie po wewnętrznym obwodzie; najokazalsze są w czczym.",
+  "waga": 1,
+  "karta": "k-jc-faldy",
+  "gdzie": "ryc. 15-23 (fałdy jelita czczego)"
+ },
+ {
+  "id": "J15-C131",
+  "str": "337",
+  "fakt": "Na każdym fałdzie błona śluzowa jest gęsto pokryta kosmkami.",
+  "waga": 2,
+  "karta": "k-jc-kosmki",
+  "gdzie": "ryc. 15-23 (fałdy jelita czczego)"
+ },
+ {
+  "id": "J15-C132",
+  "str": "337",
+  "fakt": "Na przekroju podłużnym widać wyraźnie dwie warstwy błony mięśniowej.",
+  "waga": 2,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "ryc. 15-23 (fałdy jelita czczego)"
+ },
+ {
+  "id": "J15-C133",
+  "str": "337",
+  "fakt": "W wewnętrznej warstwie miocyty biegną okrężnie i otaczają błonę podśluzową.",
+  "waga": 2,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "ryc. 15-23 (fałdy jelita czczego)"
+ },
+ {
+  "id": "J15-C134",
+  "str": "337",
+  "fakt": "Warstwa zewnętrzna ma miocyty wzdłuż jelita i przylega do surowicówki.",
+  "waga": 2,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "ryc. 15-23 (fałdy jelita czczego)"
+ },
+ {
+  "id": "J15-C135",
+  "str": "337",
+  "fakt": "Takie ułożenie mięśni daje silne ruchy perystaltyczne przesuwające treść w świetle.",
+  "waga": 1,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "ryc. 15-23 (fałdy jelita czczego)"
+ },
+ {
+  "id": "J15-C136",
+  "str": "337",
+  "fakt": "Preparat ryc. 15-23: 12×, barwienie trójbarwne Massona.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-23 (fałdy jelita czczego)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację)"
+ },
+ {
+  "id": "J15-C137",
+  "str": "338",
+  "fakt": "Nabłonek kosmków składa się głównie z enterocytów.",
+  "waga": 1,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "ryc. 15-24a (nabłonek kosmka)"
+ },
+ {
+  "id": "J15-C138",
+  "str": "338",
+  "fakt": "Szczytowe części enterocytów są ze sobą połączone.",
+  "waga": 2,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "ryc. 15-24a (nabłonek kosmka)"
+ },
+ {
+  "id": "J15-C139",
+  "str": "338",
+  "fakt": "Rąbek szczoteczkowy pokrywa powłoka glikoproteinowa.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "ryc. 15-24a (nabłonek kosmka)"
+ },
+ {
+  "id": "J15-C140",
+  "str": "338",
+  "fakt": "Komórki kubkowe uwidacznia barwienie wykrywające węglowodany.",
+  "waga": 2,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "ryc. 15-24a (nabłonek kosmka)"
+ },
+ {
+  "id": "J15-C141",
+  "str": "338",
+  "fakt": "W nabłonku są też rozproszone komórki enteroendokrynowe, trudne do rozpoznania w zwykłym barwieniu.",
+  "waga": 2,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "ryc. 15-24a (nabłonek kosmka)"
+ },
+ {
+  "id": "J15-C142",
+  "str": "338",
+  "fakt": "W nabłonku są komórki odpornościowe, np. limfocyty śródnabłonkowe.",
+  "waga": 1,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "ryc. 15-24a (nabłonek kosmka)"
+ },
+ {
+  "id": "J15-C143",
+  "str": "338",
+  "fakt": "Jądra limfocytów między enterocytami są małe i kuliste.",
+  "waga": 2,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "ryc. 15-24a (nabłonek kosmka)"
+ },
+ {
+  "id": "J15-C144",
+  "str": "338",
+  "fakt": "Przy większym powiększeniu widać mikrokosmki i prążkowanie rąbka.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "ryc. 15-24b (rąbek)"
+ },
+ {
+  "id": "J15-C145",
+  "str": "338",
+  "fakt": "W TEM enterocyty są gęsto wypełnione mitochondriami.",
+  "waga": 2,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "ryc. 15-24c (TEM)"
+ },
+ {
+  "id": "J15-C146",
+  "str": "338",
+  "fakt": "Komórki enteroendokrynowe leżą przy błonie podstawnej i mają ziarna wydzielnicze przy podstawie.",
+  "waga": 2,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "ryc. 15-24c (TEM)"
+ },
+ {
+  "id": "J15-C147",
+  "str": "338",
+  "fakt": "Preparaty ryc. 15-24: 250× PAS-hematoksylina, 500×, TEM 2500×.",
+  "waga": 3,
+  "karta": "k-jc-kubkowe",
+  "gdzie": "ryc. 15-24c (TEM)"
+ },
+ {
+  "id": "J15-C148",
+  "str": "340",
+  "fakt": "W całym jelicie cienkim nabłonek między kosmkami wpukla się w blaszkę właściwą w krótkie gruczoły cewkowe.",
+  "waga": 1,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "ryc. 15-26a (krypty)"
+ },
+ {
+  "id": "J15-C149",
+  "str": "340",
+  "fakt": "Według podpisu ryciny komórki macierzyste wszystkich komórek nabłonka leżą w pobliżu ujścia krypt (tekst s. 338 umieszcza je nad komórkami Panetha).",
+  "waga": 2,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "ryc. 15-26a (krypty)"
+ },
+ {
+  "id": "J15-C150",
+  "str": "340",
+  "fakt": "Komórki potomne powoli wędrują poza krypty i różnicują się w kubkowe, enterocyty i enteroendokrynowe.",
+  "waga": 1,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "ryc. 15-26a (krypty)"
+ },
+ {
+  "id": "J15-C151",
+  "str": "340",
+  "fakt": "Potem suną po kosmku i najdalej po tygodniu odpadają z jego czubka.",
+  "waga": 1,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "ryc. 15-26a (krypty)"
+ },
+ {
+  "id": "J15-C152",
+  "str": "340",
+  "fakt": "Każdego dnia w całym jelicie cienkim odrywają się miliardy komórek nabłonka.",
+  "waga": 1,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "ryc. 15-26a (krypty)"
+ },
+ {
+  "id": "J15-C153",
+  "str": "340",
+  "fakt": "U podstawy krypt jest wiele komórek Panetha o funkcjach immunologicznych.",
+  "waga": 1,
+  "karta": "k-jc-paneth",
+  "gdzie": "ryc. 15-26a (krypty)"
+ },
+ {
+  "id": "J15-C154",
+  "str": "340",
+  "fakt": "W błonie podśluzowej jest wiele drenujących naczyń limfatycznych.",
+  "waga": 2,
+  "karta": "k-jc-podsluzowa",
+  "gdzie": "ryc. 15-26a (krypty)"
+ },
+ {
+  "id": "J15-C155",
+  "str": "340",
+  "fakt": "Przy dnie krypty widać komórki Panetha z kwasochłonnymi ziarnami, komórkę enteroendokrynową typu otwartego i kubkową.",
+  "waga": 2,
+  "karta": "k-jc-paneth",
+  "gdzie": "ryc. 15-26b (dno krypty)"
+ },
+ {
+  "id": "J15-C156",
+  "str": "340",
+  "fakt": "Preparaty ryc. 15-26: 200× i 400×, HE.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-26b (dno krypty)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację)"
+ },
+ {
+  "id": "J15-C157",
+  "str": "341",
+  "fakt": "W nabłonku dwunastnicy komórka enteroendokrynowa typu otwartego ma na szczycie mikrokosmki w świetle jelita.",
+  "waga": 2,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "ryc. 15-27 (TEM komórki enteroendokrynowej)"
+ },
+ {
+  "id": "J15-C158",
+  "str": "341",
+  "fakt": "Mikrokosmki mają receptory wykrywające składniki odżywcze i przetwarzające sygnał, podobne jak w kubkach smakowych.",
+  "waga": 2,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "ryc. 15-27 (TEM komórki enteroendokrynowej)"
+ },
+ {
+  "id": "J15-C159",
+  "str": "341",
+  "fakt": "Pobudzenie uwalnia z błony podstawno-bocznej peptydy, także te dające uczucie sytości.",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "ryc. 15-27 (TEM komórki enteroendokrynowej)"
+ },
+ {
+  "id": "J15-C160",
+  "str": "341",
+  "fakt": "Czynniki dyfundują w płynie zewnątrzkomórkowym do naczyń włosowatych (droga dokrewna).",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "ryc. 15-27 (TEM komórki enteroendokrynowej)"
+ },
+ {
+  "id": "J15-C161",
+  "str": "341",
+  "fakt": "Lub działają parakrynnie na receptory zakończeń nerwowych, mięśni gładkich i innych komórek.",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "ryc. 15-27 (TEM komórki enteroendokrynowej)"
+ },
+ {
+  "id": "J15-C162",
+  "str": "341",
+  "fakt": "Hormony różnych komórek współdziałają: sterują motoryką jelit i wydzielaniem enzymów, HCl, żółci i innych składników oraz budzą sytość.",
+  "waga": 1,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "ryc. 15-27 (TEM komórki enteroendokrynowej)"
+ },
+ {
+  "id": "J15-C163",
+  "str": "341",
+  "fakt": "Preparat ryc. 15-27: TEM 4500×, zgoda A. G. E. Pearse.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-27 (TEM komórki enteroendokrynowej)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację)"
+ },
+ {
+  "id": "J15-C164",
+  "str": "341",
+  "fakt": "W kosmku są naczynia mikrokrążenia.",
+  "waga": 1,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "ryc. 15-28 (mikrokrążenie, chłonka i mięśnie kosmka)"
+ },
+ {
+  "id": "J15-C165",
+  "str": "341",
+  "fakt": "W kosmku jest włosowate naczynie limfatyczne – lakteal.",
+  "waga": 1,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "ryc. 15-28 (mikrokrążenie, chłonka i mięśnie kosmka)"
+ },
+ {
+  "id": "J15-C166",
+  "str": "341",
+  "fakt": "W kosmku są włókna nerwowe i włókna mięśni gładkich.",
+  "waga": 1,
+  "karta": "k-jc-blaszka",
+  "gdzie": "ryc. 15-28 (mikrokrążenie, chłonka i mięśnie kosmka)"
+ },
+ {
+  "id": "J15-C167",
+  "str": "341",
+  "fakt": "Tętniczka i żyłka łączą się w kosmku przez sieć kapilar; lakteal łączy się z siecią chłonną w głębi ściany, przy grudce chłonnej.",
+  "waga": 2,
+  "karta": "k-jc-kosmek-naczynia",
+  "gdzie": "ryc. 15-28 (mikrokrążenie, chłonka i mięśnie kosmka)"
+ },
+ {
+  "id": "J15-C168",
+  "str": "341",
+  "fakt": "Splot podśluzówkowy leży pod blaszką mięśniową, a splot mięśniówkowy między warstwami błony mięśniowej.",
+  "waga": 2,
+  "karta": "k-jc-auerbach",
+  "gdzie": "ryc. 15-28 (mikrokrążenie, chłonka i mięśnie kosmka)"
+ },
+ {
+  "id": "J15-C169",
+  "str": "342",
+  "fakt": "W górnym odcinku dwunastnicy gruczoły mają wiele płacików zajmujących znaczną część błony podśluzowej.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "ryc. 15-29 (gruczoły Brunnera)"
+ },
+ {
+  "id": "J15-C170",
+  "str": "342",
+  "fakt": "Płaciki mogą sięgać ponad blaszkę mięśniową aż do błony śluzowej.",
+  "waga": 2,
+  "karta": "k-jc-brunner",
+  "gdzie": "ryc. 15-29 (gruczoły Brunnera)"
+ },
+ {
+  "id": "J15-C171",
+  "str": "342",
+  "fakt": "Drobne przewody przecinają blaszkę właściwą i otwierają się do światła pomiędzy kryptami.",
+  "waga": 2,
+  "karta": "k-jc-brunner",
+  "gdzie": "ryc. 15-29 (gruczoły Brunnera)"
+ },
+ {
+  "id": "J15-C172",
+  "str": "342",
+  "fakt": "Zasadowy śluz uzupełnia zwilżanie i ochronę zapewniane przez komórki kubkowe.",
+  "waga": 1,
+  "karta": "k-jc-brunner",
+  "gdzie": "ryc. 15-29 (gruczoły Brunnera)"
+ },
+ {
+  "id": "J15-C173",
+  "str": "342",
+  "fakt": "Preparat ryc. 15-29: 100×, HE.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-29 (gruczoły Brunnera)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację)"
+ },
+ {
+  "id": "J15-C174",
+  "str": "343",
+  "fakt": "Obie warstwy błony mięśniowej to mięśnie gładkie: włókna wewnętrznej przeważnie okrężne, zewnętrznej podłużne.",
+  "waga": 1,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "ryc. 15-30a (błona mięśniowa i surowicza)"
+ },
+ {
+  "id": "J15-C175",
+  "str": "343",
+  "fakt": "Błona surowicza to cienka warstwa tkanki łącznej pokryta sześciennymi lub płaskimi komórkami mezotelium.",
+  "waga": 1,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "ryc. 15-30a (błona mięśniowa i surowicza)"
+ },
+ {
+  "id": "J15-C176",
+  "str": "343",
+  "fakt": "Sploty między warstwami mięśni tworzą blado barwiące się neurony i inne komórki.",
+  "waga": 2,
+  "karta": "k-jc-auerbach",
+  "gdzie": "ryc. 15-30b (splot Auerbacha)"
+ },
+ {
+  "id": "J15-C177",
+  "str": "343",
+  "fakt": "Preparaty ryc. 15-30: 200× (PT) i 100× (HE).",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 15-30b (splot Auerbacha)",
+  "dlaczego": "dane techniczne preparatu (powiększenie, barwienie, zgoda na publikację)"
+ },
+ {
+  "id": "J15-C178",
+  "str": "334",
+  "fakt": "Somatostatyna komórek D hamuje sąsiednie komórki DNES; serotonina i substancja P komórek EC nasilają motorykę.",
+  "waga": 2,
+  "karta": "k-jc-dokrewne",
+  "gdzie": "tab. 15-1 (komórki enteroendokrynowe; reszta tabeli w części B)"
+ },
+ {
+  "id": "J15-C179",
+  "str": "334",
+  "fakt": "Mięśniaki gładkokomórkowe to łagodne guzy z miocytów, najczęstszy nowotwór żołądka i jelita cienkiego.",
+  "waga": 3,
+  "karta": "k-jc-miesniowa",
+  "gdzie": "ramka kliniczna: mięśniaki"
+ },
+ {
+  "id": "J15-C180",
+  "str": "82–84",
+  "fakt": "Kompleks łączący przy szczycie: obwódka zamykająca, pod nią obwódka zwierająca; desmosomy to połączenia punktowe.",
+  "waga": 2,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "rozdz. 4: połączenia międzykomórkowe"
+ },
+ {
+  "id": "J15-C181",
+  "str": "84",
+  "fakt": "Enterotoksyna Clostridium perfringens atakuje białka połączeń ścisłych.",
+  "waga": 3,
+  "karta": "k-jc-enterocyt",
+  "gdzie": "rozdz. 4: ramka kliniczna"
+ },
+ {
+  "id": "J15-C182",
+  "str": "87",
+  "fakt": "Rdzeń mikrokosmka: aktyna usieciowana wiliną i fimbryną, łączona z błoną miozyną I, zakotwiczona w siateczce granicznej; glikokaliks zawiera enzymy.",
+  "waga": 2,
+  "karta": "k-jc-mikrokosmki",
+  "gdzie": "rozdz. 4: mikrokosmki"
+ },
+ {
+  "id": "J15-C183",
+  "str": "357",
+  "fakt": "Enteropeptydaza w dwunastnicy aktywuje trypsynogen do trypsyny, a ta kolejne proteazy.",
+  "waga": 2,
+  "karta": "k-jc-brunner",
+  "gdzie": "rozdz. 16: trzustka"
+ },
+ {
+  "id": "J15-C184",
+  "str": "301–302",
+  "fakt": "Jedna kępka Peyera zawiera dziesiątki grudek chłonnych bez łącznotkankowej torebki.",
+  "waga": 2,
+  "karta": "k-jc-malt",
+  "gdzie": "rozdz. 14: kępki Peyera"
+ },
+ {
+  "id": "J15-C185",
+  "str": "301–302",
+  "fakt": "Komórki M mają na powierzchni mikrofałdy zamiast rąbka szczoteczkowego.",
+  "waga": 2,
+  "karta": "k-jc-malt",
+  "gdzie": "rozdz. 14 i ryc. 14-13"
+ },
+ {
+  "id": "J15-C186",
+  "str": "301–302",
+  "fakt": "Kieszonki komórek M zawierają też komórki dendrytyczne; błona podstawna pod nimi jest porowata jak sito.",
+  "waga": 2,
+  "karta": "k-jc-malt",
+  "gdzie": "rozdz. 14 i ryc. 14-13"
+ },
+ {
+  "id": "J15-C187",
+  "str": "302",
+  "fakt": "Po transcytozie antygen prezentują komórki dendrytyczne limfocytom Th; limfocyty B stają się plazmocytami IgA, którą enterocyty przenoszą do światła.",
+  "waga": 2,
+  "karta": "k-jc-malt",
+  "gdzie": "ryc. 14-13d"
+ },
+ {
+  "id": "J15-C188",
+  "str": "348",
+  "fakt": "Ruch kosmków i przepływ chłonki kontroluje splot podśluzowy (Meissnera).",
+  "waga": 2,
+  "karta": "k-jc-podsluzowa",
+  "gdzie": "podsumowanie rozdziału"
+ },
+ {
+  "id": "J15-C189",
+  "str": "349",
+  "fakt": "Mniej komórek Panetha oznacza, że w jelicie może przybyć bakterii (wniosek z funkcji; pytanie sprawdzające 4).",
+  "waga": 3,
+  "karta": "k-jc-paneth",
+  "gdzie": "pytania sprawdzające"
+ },
+ {
+  "id": "J15-C190",
+  "str": "349",
+  "fakt": "Lek spowalniający wymianę komórek może powodować ubytki nabłonka jednowarstwowego walcowatego (pytanie sprawdzające 2).",
+  "waga": 3,
+  "karta": "k-jc-macierzyste",
+  "gdzie": "pytania sprawdzające"
+ }
+]

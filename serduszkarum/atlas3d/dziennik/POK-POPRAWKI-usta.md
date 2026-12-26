@@ -1,0 +1,12 @@
+# POK-POPRAWKI-usta – dziennik
+- 14:36 UTC start; STOP_NOWYCH nie ma. Czytam brief, USTALENIA, źródła.
+- 14:37 Przeczytane źródła, arkusze zrzutów kontroli (podglad/pu/k1–k4.jpg, narzędzie cache/us_ar2.py). Kopia źródeł sprzed zmian: cache/us_kopia_przed. Plan: (1) silnik: pole bryły sw:1 = wybrana część w barwie wyróżnienia, org:1 = widoczna pod naczyniami, kadr bez ukrytych części; (2) teksty usta_drzewo.py + braki; (3) kształty us_pola/us_gardlo/us_usta/us_jezyk.
+- 14:38 Silnik: pole bryły sw:1 (barwa wyróżnienia po wyborze) i org:1 (widoczna pod naczyniami), kadr pomija części z ukryj (odd.js lotDoO); zbudowany. Kopia: cache/us_kopia_przed/silnik.
+- 14:41 Teksty i nowe węzły gotowe (cache/us_teksty.py zastosowany – nie puszczać drugi raz; 189 węzłów, 8 nowych: p-kolo-tetnicze-ust, p-lancuch-okolomigdalkowy, p-splot-gardlowy, p-m-gp-czesc-gardlowa/-tarczowa, p-otwor-podniebienny-wiekszy, p-otwory-podniebienne-mniejsze, p-kanal-przysieczny). Teraz geometria.
+- 14:45 us_pola.py przerobione i przeliczone: prawdziwy brzeg wejścia do krtani (RYM), fałd gardłowo-nagłośniowy (FEP), wał Passavanta (PAS), listewki migdałka gardłowego, wypukłości ujścia trąbki bez szpar, zaokrąglone boki podniebienia miękkiego, dołki migdałka, połowy dziąseł dz-zew/dz-wew. Teraz moduły us_jezyk/us_gardlo/us_usta/usta (skrypty podmian cache/us_ed*.py).
+- 14:50 Moduły przerobione, całość się buduje (85 tys. tr. – ściąć do 75). Oglądam w silniku: podglad/up1…
+- 14:58 Runda 1 obejrzana (up1): większość flag modelowych załatwiona. Runda 2: kość podniebienna w scenach otworów, nozdrza (cięcie dalej z przodu), przestrzeń pozagardłowa przed kręgami, jedna strona policzka (sc.jedna w silniku), dołki nagłośniowe z dnem, migdałek gardłowy bez prześwitów, limit 75 tys.
+- 15:06 Runda 2 obejrzana i dobra; 76,7 tys. tr. → schodzę do 75. Potem: naczynia --siatki, zloz_pok, unaczynienie w panelu, galeria wszystkich 189, telefon/tablet/dzień, raport USTALENIA.
+- 15:14 74,7 tys. tr.; galeria 189 obejrzana (ug2) i poprawiona; naczynia --siatki puszczone. Zostało: telefon/tablet/dzień, zloz_pok, testy_pok, raport, USTALENIA.
+- 15:21 Poprawione też: mięśnie i ściana gardła nie przebijają światła (poza() drugi raz, GG z zachyłkiem gruszkowatym). Teraz ostatnie sklejenie, naczynia, testy, raport.
+- 15:25 KONIEC. 189/189, 74,7 tys. tr., 0 uwag; testy_odd 20/20; testy_pok: tylko znane 9 podpisów w tętnicach jamy ustnej na telefonie. Wpis w USTALENIA.md. Do zrobienia przez składającego: plansze.

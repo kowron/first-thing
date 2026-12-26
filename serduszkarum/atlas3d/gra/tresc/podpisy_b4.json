@@ -1,0 +1,50 @@
+{
+"st": {
+"b4-granica": ["zębina na granicy ze szkliwem","","","J","321–323","Stąd pryzmaty biegną aż do powierzchni szkliwa."],
+"b4-pryzmat": ["pryzmat szkliwa (słupek szkliwny)","prisma enameli","Enamel rod","J","321, 323","Ma ok. 5 µm średnicy i średnio 2 mm długości. Jest dziełem jednego ameloblastu."],
+"b4-miedzy": ["substancja międzypryzmatyczna","","","J","321, 324","Wapnieje znacznie wolniej niż pryzmaty i scala je w bardzo mocną, litą masę."],
+"b4-linie": ["przyrostowe linie wzrostu","","","J","323","Krzyżują szkliwo ukośnie. Ślad po cyklicznym wytwarzaniu macierzy przez ameloblasty."],
+"b4-hydroksyapatyt": ["kryształy hydroksyapatytu","","","J","321","To 96% szkliwa. Mogą wbudować jony fluorkowe, a wtedy trudniej rozpuszczają się w kwasie."],
+"b4-szkliwo-kor": ["szkliwo korony","enamelum","Enamel","J","321, 348","Najtwardszy składnik ciała. Nie ma w nim włókien kolagenowych."],
+"b4-kanalik": ["kanalik zębinowy","canaliculus dentalis","Dentinal tubule","J","321–323","Biegnie bez przerwy przez całą grubość zębiny."],
+"b4-zebina": ["zębina","dentinum","Dentine","J","321","Twardsza od kości: w 70% hydroksyapatyt."],
+"b4-plyn": ["przestrzeń wypełniona płynem","","","J","321, 323","Bodźce działają na płyn, a on pobudza włókna nerwowe."],
+"b4-wypustka": ["wypustka odontoblastu (włókno Tomesa)","","Odontoblast process","J","321–323","W środku ma mikrotubule i kilka pęcherzyków wydzielniczych."],
+"b4-galazki": ["boczne odgałęzienie wypustki","","","J","321–322","Wnika do małego, bocznego rozgałęzienia kanalika."],
+"b4-zakonczenie": ["zakończenie włókna nerwowego","","","J","321, 323","Włókna z miazgi wnikają do kanalików tylko w pobliżu komory zęba."],
+"b4-wlokno": ["bezmielinowe włókno nerwowe","","","J","321, 323","Dociera tu z miazgi i leży tuż przy wypustce."],
+"b4-prezebina": ["prezębina","praedentinum","Predentin","J","322–323","Bogata w kolagen, jeszcze niezwapniała."],
+"b4-odontoblast": ["szczyt odontoblastu","odontoblastus","Odontoblast","J","321–322","Z tego końca komórki wychodzi wypustka i tu wydzielana jest prezębina."],
+"b4-plaski": ["nabłonek wielowarstwowy płaski nierogowaciejący","","","J","325, 348","Zwykła wyściółka przełyku. Śluz słabo chroni ją przed kwasem."],
+"b4-fald": ["fałd podłużny błony śluzowej","","","J","326",""],
+"b4-kwas": ["kwaśna treść z żołądka","","","J","325","Zarzucana do przełyku może wywołać zgagę lub refluksowe zapalenie przełyku."],
+"b4-nadzerka": ["nadżerka błony śluzowej","","","J","325","Skutek przewlekłej zgagi w chorobie refluksowej przełyku (GERD)."],
+"b4-barrett": ["przełyk Barretta: nabłonek zmieniony metaplastycznie","","Barrett esophagus","J","325","Może powstać z nabłonka płaskiego, gdy GERD nie jest leczony."],
+"b4-zwieracz": ["niewydolny dolny zwieracz przełyku","","","J","325","Nie domyka się i wpuszcza kwaśną treść z powrotem."],
+"b4-walcowaty": ["nabłonek jednowarstwowy walcowaty z dołkami","","","J","327, 348","Za połączeniem przełykowo-żołądkowym tak jest zawsze, także w zdrowiu."]
+},
+"m": {
+"pryzmaty-szkliwa": [["b4-pryzmat",22,3.14,0,5.92],["b4-pryzmat",36,3.14,0,4.16],["b4-pryzmat",47,3.14,0,7.82],["b4-pryzmat",59,3.14,0,4.14],["b4-pryzmat",71,3.14,0,5.73],["b4-pryzmat",200.3,0,0,4.43],["b4-pryzmat",205.8,0,0,5.73],["b4-pryzmat",212.8,0,0,4.8],["b4-pryzmat",207.3,3.14,0,4.15],["b4-pryzmat",219.3,3.14,0,2.75],["b4-pryzmat",289.3,3.14,0,5.28],["b4-pryzmat",300.3,3.14,0,2.23],["b4-pryzmat",396.2,3.14,0,4.77],["b4-pryzmat",408.2,3.14,0,3.7]],
+"kanalik-zebiny": [["b4-wypustka",20,1.56,0,1.61],["b4-wypustka",31,-1.61,0,1.45],["b4-wypustka",42,3.13,0,1.27],["b4-wypustka",53,1.56,0,1.54],["b4-wypustka",64,-1.61,0,1.49],["b4-wypustka",75,3.13,0,1.55],["b4-wypustka",86,1.56,0,1.5],["b4-wypustka",97,-1.61,0,1.56],["b4-wypustka",108,3.13,0,1.7],["b4-wypustka",119,1.56,0,1.67],["b4-wypustka",130,-1.61,0,1.4],["b4-wypustka",141,3.13,0,1.31],["b4-wypustka",152,1.56,0,1.64],["b4-wypustka",163,-1.61,0,1.49],["b4-wypustka",174,3.13,0,1.63],["b4-wypustka",185,1.56,0,1.45],["b4-wypustka",196,-1.61,0,1.44],["b4-wypustka",207,3.13,0,1.63],["b4-wypustka",218,1.56,0,1.55],["b4-wypustka",229,-1.61,0,1.49],["b4-wypustka",240,3.13,0,1.47],["b4-wypustka",251,1.56,0,1.5],["b4-wypustka",262,-1.61,0,1.48],["b4-wypustka",273,3.13,0,1.51],["b4-wypustka",284,1.56,0,1.61],["b4-wypustka",295,-1.61,0,1.85],["b4-wypustka",306,3.13,0,2.12],["b4-galazki",24.4,1.24,0,2.98],["b4-galazki",43.2,1.49,0,1.22],["b4-galazki",53.9,-1.77,0,4.49],["b4-galazki",70.1,2.83,0,3.47],["b4-galazki",83.9,-0.28,0,0],["b4-galazki",99.5,0.65,0,3.5],["b4-galazki",112.5,2.89,0,4.26],["b4-galazki",129.5,0.75,0,3.34],["b4-galazki",144.8,-2.25,0,1.93],["b4-galazki",160.3,3.04,0,3.55],["b4-galazki",174.3,-1.71,0,2.63],["b4-galazki",190.7,2.88,0,3.56],["b4-galazki",201.8,-1.73,0,1.1],["b4-galazki",218.6,1.61,0,1.12],["b4-galazki",233,-1.55,0,0.27],["b4-galazki",250.6,1.32,0,0.53],["b4-zakonczenie",199.8,-2.67,0,2.02],["b4-wlokno",211.8,2.44,0,2.19],["b4-wlokno",223.8,-0.96,0,1.86],["b4-wlokno",235.8,3.1,0,1.81],["b4-wlokno",247.8,1.88,0,1.42],["b4-wlokno",259.8,-1.3,0,1.91],["b4-wlokno",271.8,2.92,0,1.64],["b4-wlokno",283.8,1.36,0,1.86],["b4-wlokno",295.8,-2.12,0,2.5],["b4-wlokno",307.8,2.69,0,2.2],["b4-wlokno",319.8,-0.1,0,0.78],["b4-odontoblast",321.5,3.14,0,5.62]],
+"przelyk-barretta": [["b4-nadzerka",54,0.3,0,1.65],["b4-nadzerka",68,-0.32,0,1.82],["b4-nadzerka",117,-0.09,0,1.8],["b4-nadzerka",135,0.36,0,1.55],["b4-nadzerka",157,-0.31,0,1.87],["b4-nadzerka",184,0.34,0,1.83],["b4-nadzerka",213,-0.3,0,1.46],["b4-fald",51,-1.05,0,0.82],["b4-fald",70,1.04,0,0.83],["b4-fald",105,1.28,0,0.9],["b4-fald",133,-1.08,0,0.89],["b4-fald",154,1.08,0,1.04],["b4-fald",186.5,-1.08,0,0.82],["b4-fald",213,0.99,0,0.94],["b4-fald",236,-0.99,0,0.8],["b4-kwas",60,0,0,0.51],["b4-kwas",122,0,0,0.37],["b4-kwas",170,0,0,0.44],["b4-kwas",226,0,0,0.45],["b4-kwas",315.3,0,0,0.62]]
+},
+"z": {
+"pryzmaty-szkliwa": [["b4-granica",3,16,1.5,0.4],["b4-pryzmat",22,59,1.6,0.5],["b4-linie",26,73,-1.7,0.4],["b4-miedzy",111.05,140.05,1.5,0.2],["b4-pryzmat",154.28,185.32,-1.5,0.3],["b4-hydroksyapatyt",189.32,225.32,1.6,0.4],["b4-miedzy",248.02,268.02,-1.5,0.2],["b4-linie",283.27,307.27,1.7,0.4],["b4-pryzmat",345.14,380.18,1.5,0.3],["b4-szkliwo-kor",392.18,423.51,1.7,0.4]],
+"kanalik-zebiny": [["b4-kanalik",4,30,1.6,0.3],["b4-zebina",36,90,-1.7,0.3],["b4-plyn",18,60,0.9,1.4],["b4-zebina",120,200,1.7,0.3],["b4-plyn",150,200,-0.8,1.4],["b4-prezebina",272.97,307.97,1.7,0.3],["b4-prezebina",272.97,307.97,-1.7,0.3]],
+"przelyk-barretta": [["b4-plaski",24,66,1.7,0.4],["b4-plaski",118,190,-1.8,0.4],["b4-barrett",204,277.35,1.7,0.4],["b4-barrett",204,277.35,-1.7,0.4],["b4-zwieracz",290.35,300.35,2.2,0.2],["b4-walcowaty",307.35,337.35,1.7,0.4]]
+},
+"karty": {
+"k-zab-slupki": ["b4-pryzmat","b4-miedzy"],
+"k-zab-szkliwo": ["b4-szkliwo-kor","b4-hydroksyapatyt"],
+"k-zab-wypustki": ["b4-wypustka","b4-galazki"],
+"k-zab-czucie": ["b4-wlokno","b4-zakonczenie","b4-plyn"],
+"k-przelyk-refluks": ["b4-nadzerka","b4-barrett"]
+},
+"domy": {
+"k-zab-slupki": 163.3,
+"k-zab-szkliwo": 401.5,
+"k-zab-wypustki": 174,
+"k-zab-czucie": 303,
+"k-przelyk-refluks": 170
+}
+}

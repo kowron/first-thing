@@ -1,0 +1,12 @@
+- 13:53 UTC start (brak STOP_NOWYCH). Czytam narzędzia i źródła.
+- 13:55 obejrzane flagi (podglad/op0,op1), czytam książkę
+- 13:58 plan: opisy i nacz w otrzewna_drzewo.py; geometria: nowe brzegi/kształty w ot_reszta.py i ot_sieci.py, sceny w otrzewna.py; reguła: w scenie podpisane tylko to, co widać (rodzeństwo spoza pokaz trafia do ukryj); schematy trzech położeń pod mapę narządów, krezki prawdziwe w p-krezki-ogolnie; nowy węzeł p-wiezadlo-pepkowe-boczne.
+- 13:59 drzewo poprawione (108 węzłów, cache/ot_popr_drzewo.py – już zastosowane, nie puszczać drugi raz); woksele przeliczone po zmianach żołądka; teraz ot_sieci.py (kopia sprzed zmian: cache/ot/kopia/)
+- 14:00 ot_sieci.py poprawione i przeliczone (obejrzane podglad/pz/otx.jpg). Teraz nowy moduł pok_src/ot_popr.py → cache/ot/popr.pkl (nadpisuje/dokłada bryły), potem sceny w otrzewna.py
+- 14:04 ot_popr.py liczy wszystkie części (cache/ot/popr.pkl). Teraz sceny i podmiany w otrzewna.py (cache/ot_popr_sceny.py)
+- 14:05 otrzewna.py składa (83 tys. trójkątów – zejść do 75); oglądam galerie op2
+- 14:10 obejrzane op2.jpg, op2b, op2c: większość flag dobra. Do zrobienia: dziury w ot-tylna na okrężnicę i dwunastnicę, schematy na z=772, krezki = linie nasad + prawdziwe krezki, zagłębienia żeńskie w przekroju pośrodkowym, zadwunastniczy za dwunastnicę, podpisy w podziale jamy, limit 75 tys.
+- 14:11 druga runda złożona (81 tys. tr.), oglądam op4
+- 14:14 75 tys. tr., sprawdz 0 uwag; oglądam pc op5 i telefon op5
+- 14:18 UTC KONIEC. 108/108, 74 990 tr., 0 uwag; wpis w USTALENIA.md. Źródłem scen jest wprost pok_src/otrzewna.py (skrypty podmian w cache/ot/skrypty_popr/ są już zastosowane – nie puszczać; kopia źródeł sprzed zmian: cache/ot/kopia/). Obejrzane: podglad/op2, op4, op5, op6 (pc, telefon noc i dzień; na tablecie tylko zrobione zrzuty 6 pozycji, nieoglądane).
+- 14:20 UTC przebudowane po zmianie grube (14:14), obejrzane na tablecie (op7); skończone.

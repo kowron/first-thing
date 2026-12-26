@@ -1,0 +1,1505 @@
+{
+ "v": 1,
+ "opis": "Projekt dobudowy świata pod materiał rozdz. 15 i 16 Junqueiry. Długości w wysokościach maskotki (chód 3,1/s); jedn_mm = ile mm ma 1 jednostka.",
+ "miara": {
+  "droga_teraz": 7100,
+  "droga_nowa": 4570,
+  "przyrost_proc": 64,
+  "miejsc_nowych": 12,
+  "czas_nowych_min": 119,
+  "tematow_kart": 59,
+  "zalozenia": "granie = marsz × 2,2; karta z pytaniem ok. 1,1 min (szacunek, nie pomiar)",
+  "uwaga": "droga_teraz = zmierzona suma otwartych krain i mikroświatów (bez krypty migdałka i wyspy), ok. 40 min samego marszu"
+ },
+ "zasady_wspolne": [
+  "Bez nowych mechanik: chodzenie, skok, przeciskanie, prąd (pchnij), rytm, istniejące zagrożenia, przejście „p” z bramą „blona”. Żadnych nowych przycisków poza wejściem i wyjściem.",
+  "Zawsze zamknięta rura albo hala z tkanką dookoła; żadnych przekrojów, okien, struktur kończących się w powietrzu ani wymyślonych. Każda rzecz większa od maskotki ma podpis ze „struktury” (nazwy z Junqueiry).",
+  "Zderzenia z tym, co narysowane (silnik/fizyka.js, bryla): do czego da się zajrzeć, tam da się wejść.",
+  "Kuleczki tylko w miejscach „spokojne”: najwyżej 2 obok siebie, a między spokojnymi miejscami zawsze coś do zrobienia (60–150 wysokości drogi). W każdym odcinku 2–3 zwykłe rzeczy do pokonania (skok, wspinaczka, przecisk, przeczekanie fali), żeby przejście trwało ok. 2 razy dłużej niż sam marsz; pustego korytarza najwyżej 10 s.",
+  "Długości we wnętrzach komórek są umyślnie wydłużone 2–4 razy (kręta droga), tak jak w istniejących miejscach; proporcje struktur względem siebie zostają prawdziwe. jedn_mm jest propozycją.",
+  "Karty: tylko poziom P3–P4 (cache/podstawa/granica.md), tylko rozdz. 15 i 16; numery stron w „str” to prawdziwe numery z książki. „przejmuje” = stare id kart (gra/tresc2/karty_A–H), których temat przechodzi do nowego miejsca; nie zostawiać go też w starym.",
+  "Wygląd: trzy wyraźnie różne barwy główne na miejsce, jasna głębia za mgłą, świecące tylko to, co pracuje; żadnych szarobrązowych jednolitych ścian. Punktem odniesienia są najładniejsze miejsca gry (gruczoł żołądkowy, hepatocyt).",
+  "Budżet: telefon do 200 tys. trójkątów i 60 rysowań; ciężkie siatki przez siatkaPozniej.",
+  "Mikroświaty mają tylko dwa stopnie (gra.js: mk0, mk1). Miejsca 2. stopnia nie mogą mieć dalszego zejścia.",
+  "Drugie wejście w mikroświecie 1. stopnia: co najmniej 20 jednostek od pierwszego; podgląd w tle w gra.js bierze pierwsze wejście w promieniu 16, więc przy bliskich wejściach powinien brać najbliższe (jedna zmiana, robi ją scalający).",
+  "Każda grupa ma WŁASNY rejestr: gra/swiat/nowe-1.js, nowe-2.js, nowe-3.js (export default { id: moduł }); do mikro.js wpisuje je tylko scalający, jedną linią. Miejsca rozdz. 16 (zyly-watrobowe, siateczka-gladka: grupa 1; komorka-trzustkowa: grupa 2) dopisuje się w watroba.js i trzustka.js tak jak dotychczasowe.",
+  "Kolejność budowy w grupie: jak w pliku; gdy zabraknie czasu, ostatnie miejsce grupy odpada bez szkody dla reszty (karty wracają wtedy na stare miejsce z „przejmuje”)."
+ ],
+ "pliki_grup": {
+  "1": [
+   "nowe-1.js",
+   "las-brodawek.js",
+   "zawiazek-zeba.js",
+   "zyly-watrobowe.js",
+   "siateczka-gladka.js",
+   "jedno wejście w: gora.js, wnetrze-zeba.js, watroba.js, komora-hepatocytu.js"
+  ],
+  "2": [
+   "nowe-2.js",
+   "pod-sluzem.js",
+   "komorka-okladzinowa.js",
+   "komorka-dokrewna.js",
+   "komorka-trzustkowa.js",
+   "jedno wejście w: dno-trzon.js, gruczol-zoladkowy.js, dwunastnica.js, trzustka.js"
+  ],
+  "3": [
+   "nowe-3.js",
+   "enterocyt.js",
+   "splot-nerwowy.js",
+   "miedzy-kolonocytami.js",
+   "sciana-wyrostka.js",
+   "jedno wejście w: czcze.js, krypta-jelitowa.js, okreznica.js, wyrostek.js"
+  ]
+ },
+ "uwagi": [
+  "Po przeniesieniu tematów przewod-dodatkowy (222 wysokości) nie ma żadnej karty: przenieść tam temat „dwa przewody i dwie brodawki” (s. 357, 369) albo raka trzustki (s. 356).",
+  "Jelito czcze i kręte mają razem ok. 1090 wysokości drogi i po zmianach ok. 14 kart: rozłożyć je równo albo przyspieszyć długie proste odcinki.",
+  "Grzybowate: s. 319 „lekko zrogowaciałe”, s. 348 „nierogowaciejące” – sprzeczność w książce, nie robić z tego pytania.",
+  "zawiazek-zeba to jedyne miejsce pokazujące inny czas, a nie inne położenie (ten sam ząb przed wyrznięciem); mówi o tym podpis przy wejściu."
+ ],
+ "gestosc_kart": {
+  "usta": {
+   "teraz": 28,
+   "po": 17
+  },
+  "gardlo": {
+   "teraz": 2,
+   "po": 2
+  },
+  "przelyk": {
+   "teraz": 15,
+   "po": 13
+  },
+  "czcze": {
+   "teraz": 19,
+   "po": 10
+  },
+  "krete": {
+   "teraz": 6,
+   "po": 4
+  },
+  "okreznica": {
+   "teraz": 14,
+   "po": 8
+  },
+  "wpust": {
+   "teraz": 3,
+   "po": 3
+  },
+  "dno-trzon": {
+   "teraz": 20,
+   "po": 10
+  },
+  "odzwiernik": {
+   "teraz": 7,
+   "po": 5
+  },
+  "dwunastnica": {
+   "teraz": 14,
+   "po": 12
+  },
+  "katnica": {
+   "teraz": 4,
+   "po": 4
+  },
+  "wyrostek": {
+   "teraz": 2,
+   "po": 1
+  },
+  "odbytnica": {
+   "teraz": 3,
+   "po": 3
+  },
+  "kanal": {
+   "teraz": 5,
+   "po": 5
+  },
+  "przewod-przyuszny": {
+   "teraz": 2,
+   "po": 2
+  },
+  "przewod-slinowy-miedzyplacikowy": {
+   "teraz": 2,
+   "po": 2
+  },
+  "przewod-prazkowany": {
+   "teraz": 2,
+   "po": 2
+  },
+  "wstawka-slinianki": {
+   "teraz": 1,
+   "po": 1
+  },
+  "pecherzyk-surowiczy": {
+   "teraz": 2,
+   "po": 2
+  },
+  "okolica-pecherzyka": {
+   "teraz": 3,
+   "po": 3
+  },
+  "komorka-prazkowana": {
+   "teraz": 2,
+   "po": 2
+  },
+  "przewod-podszczekowy": {
+   "teraz": 1,
+   "po": 1
+  },
+  "cewka-mieszana": {
+   "teraz": 3,
+   "po": 3
+  },
+  "cewka-sluzowa": {
+   "teraz": 3,
+   "po": 3
+  },
+  "trzustka-glowa": {
+   "teraz": 2,
+   "po": 1
+  },
+  "trzustka-ogon": {
+   "teraz": 2,
+   "po": 2
+  },
+  "przewod-dodatkowy": {
+   "teraz": 1,
+   "po": 0
+  },
+  "przewod-miedzyplacikowy": {
+   "teraz": 1,
+   "po": 1
+  },
+  "przewod-wewnatrzplacikowy": {
+   "teraz": 1,
+   "po": 1
+  },
+  "wstawka-trzustki": {
+   "teraz": 2,
+   "po": 1
+  },
+  "pecherzyk-trzustkowy": {
+   "teraz": 2,
+   "po": 1
+  },
+  "miedzy-pecherzykami": {
+   "teraz": 1,
+   "po": 1
+  },
+  "przewod-watrobowy": {
+   "teraz": 5,
+   "po": 5
+  },
+  "przewody-wewnatrz": {
+   "teraz": 1,
+   "po": 1
+  },
+  "przewodzik": {
+   "teraz": 2,
+   "po": 2
+  },
+  "kanalik-heringa": {
+   "teraz": 1,
+   "po": 1
+  },
+  "przestrzen-wrotna": {
+   "teraz": 3,
+   "po": 3
+  },
+  "zrazik": {
+   "teraz": 11,
+   "po": 7
+  },
+  "przestrzen-okolozatokowa": {
+   "teraz": 3,
+   "po": 3
+  },
+  "hepatocyt": {
+   "teraz": 7,
+   "po": 5
+  },
+  "kanalik-zolciowy": {
+   "teraz": 3,
+   "po": 2
+  },
+  "przewod-zolciowy": {
+   "teraz": 3,
+   "po": 2
+  },
+  "przewod-pecherzykowy": {
+   "teraz": 1,
+   "po": 1
+  },
+  "pecherzyk": {
+   "teraz": 3,
+   "po": 3
+  },
+  "nablonek-pecherzyka": {
+   "teraz": 2,
+   "po": 2
+  },
+  "brodawka": {
+   "teraz": 1,
+   "po": 1
+  }
+ },
+ "miejsca": [
+  {
+   "id": "las-brodawek",
+   "nazwa": "Las brodawek języka",
+   "grupa": 1,
+   "plik": "gra/swiat/las-brodawek.js",
+   "poziom": "mikroświat 1. stopnia (z dużego świata „gora”)",
+   "jedn_mm": 0.1,
+   "dlugosc": 390,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "usta",
+    "gdzie": "grzbiet języka, przednie dwie trzecie, w linii środkowej przed bruzdą graniczną",
+    "przycisk": "Zejdź między brodawki",
+    "plik": "gra/swiat/gora.js (jeden wpis w wejscia)"
+   },
+   "wyjscie": "ta sama droga z powrotem; na drugim końcu (dno rowka brodawki okolonej) zwykłe „wyplyn” na grzbiet języka obok istniejącego rowka z kubkiem smakowym",
+   "modul": "mikro-wspolne.js (odcinki, przewody rodzaj 4 = włókna prążkowane, kule); kształt brodawki okolonej z brodawka.js / jama-ustna.js; krata komórek z kubek-smakowy.js",
+   "odcinki": [
+    {
+     "n": "brodawki nitkowate",
+     "dl": 140
+    },
+    {
+     "n": "brodawki grzybowate i boczne grzbiety liściaste",
+     "dl": 90
+    },
+    {
+     "n": "rowek brodawki okolonej",
+     "dl": 100
+    },
+    {
+     "n": "mięśnie języka pod błoną śluzową",
+     "dl": 60
+    }
+   ],
+   "przejmuje": [
+    "jezyk-grzbiet",
+    "jezyk-nitkowate",
+    "jezyk-okolone",
+    "jezyk-zakazenia",
+    "d-jezyk-rogi"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "polana między kępami nitkowatych",
+     "karty": [
+      "Cztery brodawki"
+     ]
+    },
+    {
+     "gdzie": "pod kapeluszem brodawki grzybowatej",
+     "karty": [
+      "Kto ma kubki, a kto nie"
+     ]
+    },
+    {
+     "gdzie": "zatoczka na dnie rowka, z dala od ujść gruczołów",
+     "karty": [
+      "Gruczoły von Ebnera"
+     ]
+    },
+    {
+     "gdzie": "między pęczkami mięśni",
+     "karty": [
+      "Rdzeń mięśniowy",
+      "Naloty na języku"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Cztery brodawki: które rogowacieją silnie, które lekko, gdzie leżą i ile ich jest (nitkowate, grzybowate, liściaste szczątkowe u starszych, 8–12 okolonych przed bruzdą graniczną); uwaga: s. 319 mówi o grzybowatych „lekko zrogowaciałe”, a s. 348 „nierogowaciejące” – nie pytać o to",
+     "str": "318–319, 348"
+    },
+    {
+     "t": "Kto ma kubki smakowe, a kto nie: ok. 250 na bocznej powierzchni każdej okolonej, są też na grzybowatych, liściastych i poza brodawkami; nitkowate ich nie mają",
+     "str": "318–319, 348"
+    },
+    {
+     "t": "Gruczoły von Ebnera: surowicze, uchodzą do rowka, stały przepływ zmywa resztki, lipaza nie dopuszcza do hydrofobowego osadu na kubkach",
+     "str": "319"
+    },
+    {
+     "t": "Rdzeń języka: mięśnie prążkowane we wszystkich kierunkach, blaszka właściwa wnika między pęczki i mocuje śluzówkę",
+     "str": "318"
+    },
+    {
+     "t": "Naloty na języku: Epstein-Barr na bokach, Candida na grzbiecie (kto choruje), Streptococcus pyogenes w gardle",
+     "str": "321"
+    }
+   ],
+   "struktury": [
+    "brodawki nitkowate",
+    "brodawki grzybowate",
+    "brodawki liściaste",
+    "brodawka okolona",
+    "rowek brodawki okolonej",
+    "gruczoły surowicze von Ebnera (ujścia)",
+    "kubki smakowe",
+    "bruzda graniczna",
+    "blaszka właściwa błony śluzowej",
+    "mięśnie języka"
+   ],
+   "zlecenie": "Maskotka ma ok. 0,1 mm wysokości i schodzi z grzbietu języka między brodawki. Pierwszy odcinek to gęsty las brodawek nitkowatych: ostre, stożkowate, silnie zrogowaciałe wieże, szarobiałe na czubkach i różowe u podstawy, wyższe od maskotki 3–8 razy. Dno i boki to ta sama tkanka: nabłonek wielowarstwowy płaski z widocznymi granicami komórek; w górze, między czubkami, prześwituje ciepłe światło jamy ustnej przez warstwę śliny, tak że zawsze jest się otoczonym. Między wieżami są przejścia szerokości 2–3 maskotek, a ułamane i złuszczające się płytki rogowe na ich bokach są zwykłymi stopniami do skakania. Drugi odcinek jest niższy i jaśniejszy: pojedyncze brodawki grzybowate jak czerwone, świecące od środka kopuły, bo mają dobrze unaczyniony rdzeń, a z boku ciągną się równoległe grzbiety brodawek liściastych. Trzeci odcinek to zejście do głębokiego rowka wokół brodawki okolonej: okrągły kanion, którego wewnętrzna ściana jest usiana kubkami smakowymi jak jasnymi pąkami z ciemnym otworem. Na dnie rowka są ujścia małych gruczołów surowiczych von Ebnera i to z nich, przez cały czas, płynie czysta wodnista wydzielina. Ten stały prąd jest jedyną przeszkodą: znosi łagodnie w jedną stronę, więc idzie się od występu do występu; nic tu nie szkodzi. Ostatni odcinek to przeciśnięcie się pod nabłonek, w blaszkę właściwą, która wchodzi między pęczki mięśni prążkowanych biegnących w trzech kierunkach naraz; pęczki lekko drgają i skracają się na przemian. Brodawki, grzbiety i pęczki mają wyrastać z podłoża, żadna nie kończy się w powietrzu. Widok do zapamiętania: wejście na skraj rowka i kanion z setkami kubków w złotym świetle. Barwy mocne i różne na każdym odcinku: perłowe czubki na malinowym tle, potem czerwienie z poświatą naczyń, potem chłodna, przezroczysta ślina na morelowej ścianie. Spokojne miejsca: polana między kępami, cień pod kapeluszem brodawki grzybowatej, sucha zatoczka w rowku i kieszeń między mięśniami; w każdym 1–2 kuleczki. Nie powtarzać wnętrza kubka smakowego: ono zostaje w istniejącym miejscu „kubek-smakowy”, do którego prowadzi sąsiedni rowek. Ponownie użyć krat komórkowych i włókien prążkowanych z mikro-wspolne.js. Powrót tą samą drogą albo z rowka prosto na grzbiet języka.",
+   "czas_grania_min": 4.6,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 17
+  },
+  {
+   "id": "zawiazek-zeba",
+   "nazwa": "Zawiązek zęba: gdzie powstaje szkliwo",
+   "grupa": 1,
+   "plik": "gra/swiat/zawiazek-zeba.js",
+   "poziom": "mikroświat 2. stopnia (z „wnetrze-zeba”)",
+   "jedn_mm": 0.01,
+   "dlugosc": 380,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "wnetrze-zeba",
+    "gdzie": "granica odontoblastów i prezębiny (s ok. 139)",
+    "przycisk": "Zobacz ten ząb w zawiązku",
+    "plik": "gra/swiat/wnetrze-zeba.js (wejscia jest dziś puste)"
+   },
+   "wyjscie": "z drugiego końca (gotowe szkliwo) powrót do wnętrza zęba w to samo miejsce; w obie strony",
+   "modul": "wnetrze-zeba.js: materiał odontoblastów, kanalików i pryzmatów (wzór do skopiowania, bez zmieniania pliku); mikro-wspolne.js: kule (komórki mezenchymy), przewody (naczynia, włókna)",
+   "odcinki": [
+    {
+     "n": "narząd szkliwotwórczy: luźne wnętrze",
+     "dl": 120
+    },
+    {
+     "n": "szpaler ameloblastów",
+     "dl": 80
+    },
+    {
+     "n": "szczelina między dwoma frontami",
+     "dl": 100
+    },
+    {
+     "n": "brodawka zęba",
+     "dl": 80
+    }
+   ],
+   "przejmuje": [
+    "zab-rozwoj-dzwon",
+    "zab-rozwoj-warstwy",
+    "zab-ameloblasty",
+    "zab-szkliwo",
+    "zab-odontoblasty",
+    "d-zeby"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "wśród rozproszonych komórek narządu szkliwotwórczego",
+     "karty": [
+      "Zawiązki"
+     ]
+    },
+    {
+     "gdzie": "nisza przy szczytach ameloblastów",
+     "karty": [
+      "Ameloblast"
+     ]
+    },
+    {
+     "gdzie": "próg gotowego szkliwa",
+     "karty": [
+      "Szkliwo w liczbach",
+      "Porównanie"
+     ]
+    },
+    {
+     "gdzie": "brodawka zęba, przy naczyniu",
+     "karty": [
+      "Kto od kogo pochodzi"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Zawiązki: listewka zębowa, narząd szkliwotwórczy w kształcie dzwonu, 52 zawiązki (20 + 32), rozwój zębów stałych zatrzymany na etapie dzwonu do ok. 6. roku życia",
+     "str": "321, 324"
+    },
+    {
+     "t": "Ameloblast: jeden ameloblast = jeden pryzmat, amelogenina (ok. 20 kD) kieruje wzrostem kryształów, macierz bez kolagenu, substancja międzypryzmatyczna wapnieje wolniej, warstwa ameloblastów ginie przy wyrzynaniu",
+     "str": "321, 323–324"
+    },
+    {
+     "t": "Szkliwo w liczbach: 96% hydroksyapatytu, 2–3% składników organicznych, zero kolagenu; fluoroapatyt; linie wzrostu; co znika w preparacie odwapnionym",
+     "str": "321, 323"
+    },
+    {
+     "t": "Odontoblast i prezębina: kolagen typu I i proteoglikany, wydzielanie tylko szczytem, mineralizacja po ok. 1 dniu przez pęcherzyki macierzy, brak błony podstawnej",
+     "str": "321–322, 324"
+    },
+    {
+     "t": "Kto od kogo pochodzi: ameloblasty z ektodermy, odontoblasty z grzebienia nerwowego, większość miazgi z mezodermy; kto żyje dalej po wyrznięciu, a kto nie",
+     "str": "321, 324, 348"
+    }
+   ],
+   "struktury": [
+    "listewka zębowa",
+    "narząd szkliwotwórczy zęba",
+    "nabłonek zewnętrzny narządu szkliwotwórczego",
+    "ameloblasty",
+    "szkliwo (pryzmaty)",
+    "zębina",
+    "prezębina",
+    "odontoblasty",
+    "brodawka zęba",
+    "powstająca kość"
+   ],
+   "zlecenie": "To jest ten sam ząb, zanim się wyrżnął; mówi o tym jedno zdanie w podpisie przy wejściu, bez żadnej maszyny czasu ani dodatkowych efektów. Maskotka ma wielkość komórki (ok. 10 µm) i wchodzi do narządu szkliwotwórczego, czyli wnętrza dzwonu. Pierwszy odcinek to jasna, galaretowata przestrzeń bogata w glikozaminoglikany z nielicznymi, luźno rozrzuconymi komórkami, przez którą się skacze jak po miękkich kępach; ściany dookoła to nabłonek zewnętrzny, a za nim prześwituje mezenchyma z pierwszymi beleczkami powstającej kości. Dalej podłoga i ściany stają się ścisłym szpalerem ameloblastów: bardzo wysokich, równych komórek stojących bok w bok jak organy, z jądrami po jednej stronie i świecącymi ziarnistościami przy szczycie. Między nimi trzeba się przecisnąć na drugą stronę. Trzeci odcinek jest sercem miejsca: długa, wygięta jak kopuła szczelina między dwoma frontami, które się od siebie odsuwają. Z jednej strony szczyty ameloblastów odkładają szkliwo w postaci równych, opalizujących pryzmatów, z drugiej odontoblasty odkładają różową prezębinę, która głębiej zmienia się w jaśniejszą, twardą zębinę. Ruch wynika wprost z książki: ameloblasty rytmicznie wydzielają porcje macierzy i każda porcja lekko wypycha maskotkę ku środkowi szczeliny, a kryształy na końcach pryzmatów rosną i zapalają się jeden po drugim. To jedyna przeszkoda i nic nie szkodzi: czeka się chwilę między porcjami. Świeża macierz jest miękka i sprężysta (odbija jak zwykły skok), szkliwo i zębina twarde. Ostatni odcinek prowadzi między odontoblastami, z których każdy ciągnie za sobą rosnącą wypustkę, do brodawki zęba: gęstej mezenchymy z naczyniami, z której powstanie miazga. Widok do zapamiętania: kopuła z dwóch frontów, z jednej strony kryształowe, tęczowo połyskujące kolumny, z drugiej ciepły różowy szpaler. Szkliwo ma błyszczeć jak mokry kryształ, a nie jak szary plastik. Spokojne miejsca: wśród komórek galaretowatego wnętrza, nisza przy ameloblastach, próg gotowego szkliwa i przy naczyniu w brodawce. Kształty i materiały wziąć z wnetrze-zeba.js, żeby oba miejsca wyglądały jak ten sam ząb. W „wnetrze-zeba” zostają karty o zębinie, kanalikach, czuciu, cemencie, ozębnej, dziąśle i miazdze.",
+   "czas_grania_min": 4.5,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 17
+  },
+  {
+   "id": "zyly-watrobowe",
+   "nazwa": "Żyła środkowa i żyły wątrobowe",
+   "grupa": 1,
+   "plik": "gra/swiat/zyly-watrobowe.js",
+   "poziom": "świat rozdziału 16 (jak przestrzen-wrotna, dopisany w watroba.js)",
+   "jedn_mm": 0.01,
+   "dlugosc": 420,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "zrazik",
+    "gdzie": "środek płacika: koniec drogi krwi, punkt zapisu „w żyle środkowej”",
+    "przycisk": "Popłyń dalej żyłą środkową",
+    "plik": "gra/swiat/watroba.js (nowy świat i przejścia), wejście dopisane obok istniejących okien zrazika"
+   },
+   "wyjscie": "z powrotem pod prąd do zrazika; na drugim końcu (żyła wątrobowa tuż przed żyłą główną dolną) spokojna kopuła i powrót z prądem bocznym do przestrzeni wrotnej przyciskiem",
+   "modul": "przestrzen-wrotna.js (żyłka międzypłacikowa: ściana naczynia, krwinki), zrazik.js (barwy strefy III i materiał hepatocytów), watroba-tkanka.js (Rurki, kule, prąd „niesione”)",
+   "odcinki": [
+    {
+     "n": "żyła środkowa z ujściami zatok",
+     "dl": 150
+    },
+    {
+     "n": "żyła zbiorcza: łączą się żyły środkowe sąsiednich płacików",
+     "dl": 130
+    },
+    {
+     "n": "żyła wątrobowa",
+     "dl": 140
+    }
+   ],
+   "przejmuje": [
+    "16-zyla-srodkowa",
+    "16-placik",
+    "16-gronko",
+    "16-regeneracja"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "zatoczka między dwoma ujściami zatok",
+     "karty": [
+      "Żyła środkowa",
+      "Strefa III"
+     ]
+    },
+    {
+     "gdzie": "ostroga rozwidlenia dwóch żył",
+     "karty": [
+      "Trzy sposoby patrzenia"
+     ]
+    },
+    {
+     "gdzie": "kopuła na końcu żyły wątrobowej",
+     "karty": [
+      "Regeneracja",
+      "Stłuszczenie i rak"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Żyła środkowa: śródbłonek na bardzo cienkiej warstwie tkanki łącznej, więcej kolagenu niż zatoki; żyły środkowe → większe żyły → co najmniej dwie żyły wątrobowe → żyła główna dolna",
+     "str": "362–363"
+    },
+    {
+     "t": "Strefa III: najmniej tlenu; glikoliza, synteza lipidów, biotransformacja leków; pierwsza ulega stłuszczeniu i martwicy niedokrwiennej; porównanie ze strefą I i II",
+     "str": "362, 367–368"
+    },
+    {
+     "t": "Trzy sposoby patrzenia: płacik klasyczny (krew, wydzielanie do krwi), płacik czynnościowy/wrotny (żółć, trójkąt między trzema żyłami środkowymi), gronko (gradient tlenu, romb)",
+     "str": "367–368"
+    },
+    {
+     "t": "Regeneracja: rozrost kompensacyjny przez mitozy hepatocytów, komórki macierzyste (owalne) z kanalików Heringa; różnica wobec ślinianek i trzustki; przeszczep płata",
+     "str": "367–368"
+    },
+    {
+     "t": "Stłuszczenie i rak: odwracalne stłuszczenie (nadużywanie alkoholu, otyłość), stłuszczeniowe zapalenie; rak z hepatocytów lub cholangiocytów, tło: WZW B i C, marskość",
+     "str": "367–368"
+    }
+   ],
+   "struktury": [
+    "żyła środkowa",
+    "ujścia sinusoidów (zatokowych naczyń włosowatych)",
+    "śródbłonek",
+    "cienka warstwa tkanki łącznej",
+    "hepatocyty strefy III",
+    "żyła wątrobowa",
+    "krwinki czerwone",
+    "ujście do żyły głównej dolnej"
+   ],
+   "zlecenie": "Dalszy ciąg drogi krwi: istniejący zrazik kończy się w żyle środkowej, a tu płynie się dalej, aż pod żyłę główną dolną. Maskotka ma ok. 10 µm, czyli wielkość krwinki, i widzi żyłę środkową jak wysoki, okrągły szyb z setkami okien. Każde okno to ujście zatoki: z niego wpada łagodna, świetlista struga krwi, a w głębi widać korytarz między beleczkami hepatocytów. Ściana jest bardzo cienka: spłaszczone komórki śródbłonka z ciemnymi, soczewkowatymi jądrami i delikatna siatka włókien, przez którą prześwitują duże hepatocyty strefy III w chłodnych, śliwkowych barwach. Podłoga, boki i strop to ta sama ściana naczynia, bez żadnych przekrojów; na końcu odcinka widać tylko dalszy bieg żyły we mgle. Rusza się krew: krwinki sypią się z okien i skręcają z głównym prądem. Ten prąd jest jedyną przeszkodą: z prądem niesie szybko i przyjemnie jak zjeżdżalnia, a boczne strugi z ujść trochę spychają, więc skacze się między progami ściany; pod prąd idzie się wolniej przy ścianie. Drugi odcinek jest szerszy: z boków dochodzą żyły środkowe sąsiednich płacików jak dopływy rzeki, ściana grubieje i ma więcej kolagenu. Trzeci odcinek to żyła wątrobowa: szeroka, gładka sala o perłowej ścianie, w której krew płynie spokojnie i szeroko. Kończy się jaśniejszym ujściem do żyły głównej dolnej; tam maskotka nie wchodzi, prąd miękko zawraca ją do kopuły z kuleczkami. Widok do zapamiętania: spojrzenie w górę szybu, dziesiątki świecących okien i spirala krwinek. Barwy: granat i śliwka strefy III, bursztynowe światło w oknach, perłowy róż dalej. W oknach strefy III kilka hepatocytów ma drobne krople tłuszczu, bo ta strefa pierwsza ulega stłuszczeniu. Spokojne miejsca: zatoczka między ujściami, ostroga między dwiema łączącymi się żyłami i kopuła na końcu; prąd tam zanika. Pytanie „pokaż strefę III” pasuje do pierwszej zatoczki. Użyć ściany żyłki i krwinek z przestrzeni wrotnej oraz materiału hepatocytów ze zrazika. W zraziku zostają karty o podwójnym ukrwieniu, zatokach, komórkach Kupffera, strefie I, włóknach siateczkowych i marskości.",
+   "czas_grania_min": 5.0,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 18
+  },
+  {
+   "id": "siateczka-gladka",
+   "nazwa": "Siateczka gładka hepatocytu",
+   "grupa": 1,
+   "plik": "gra/swiat/siateczka-gladka.js",
+   "poziom": "świat rozdziału 16 (dopisany w watroba.js, jak hepatocyt)",
+   "jedn_mm": 0.0001,
+   "dlugosc": 360,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "hepatocyt",
+    "gdzie": "pajęczyna rurek siateczki gładkiej w hali hepatocytu, po stronie zatoki",
+    "przycisk": "Wejdź do rurki siateczki gładkiej",
+    "plik": "gra/swiat/watroba.js i gra/swiat/komora-hepatocytu.js (jedno wejście)"
+   },
+   "wyjscie": "drugi koniec otwiera się w tej samej hali po stronie kanalika żółciowego; w obie strony",
+   "modul": "zrazik-siec.js (sieć korytarzy z rozwidleniami: siec, ruraSieci), komora-hepatocytu.js (glikogen, mitochondria, peroksysomy widziane przez błonę), watroba-tkanka.js",
+   "odcinki": [
+    {
+     "n": "wlot i rozwidlenie rurek",
+     "dl": 100
+    },
+    {
+     "n": "komora odtruwania",
+     "dl": 90
+    },
+    {
+     "n": "komora sprzęgania bilirubiny",
+     "dl": 100
+    },
+    {
+     "n": "wylot przy kanaliku żółciowym",
+     "dl": 70
+    }
+   ],
+   "przejmuje": [
+    "16-ser",
+    "16-przypadek-zoltaczka",
+    "16-bilirubina",
+    "16-bilirubina-droga"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "rozdroże trzech rurek, tuż przed komorą odtruwania",
+     "karty": [
+      "Enzymy siateczki gładkiej"
+     ]
+    },
+    {
+     "gdzie": "komora sprzęgania, przy ścianie",
+     "karty": [
+      "Bilirubina przed i po",
+      "Żółtaczka"
+     ]
+    },
+    {
+     "gdzie": "wylot, z widokiem na kanalik",
+     "karty": [
+      "Droga bilirubiny dalej",
+      "Sąsiedzi za błoną"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Enzymy siateczki gładkiej: utlenianie, metylacja i sprzęganie sterydów, barbituranów, leków przeciwhistaminowych i przeciwdrgawkowych; dlaczego długie leczenie zwiększa jej ilość",
+     "str": "365–366"
+    },
+    {
+     "t": "Bilirubina przed i po: z hemu w makrofagach śledziony i komórkach Kupffera, z albuminą do hepatocytu, transferazy glukuronylowe, glukuronian rozpuszczalny w wodzie i nietoksyczny",
+     "str": "365–367"
+    },
+    {
+     "t": "Żółtaczka: niedojrzała siateczka gładka noworodka, światło niebieskie i rozpuszczalny fotoizomer wydalany przez nerki; co jeszcze zaburza sprzęganie lub wydalanie",
+     "str": "367"
+    },
+    {
+     "t": "Droga bilirubiny dalej: kanalik, dwunastnica, bakterie jelitowe, wchłanianie zwrotne, mocz i stolec",
+     "str": "365"
+    },
+    {
+     "t": "Sąsiedzi za błoną: peroksysomy (kwasy tłuszczowe, katalaza, puryny → kwas moczowy), ziarna glikogenu, siateczka szorstka obfitsza przy przestrzeniach wrotnych",
+     "str": "366–367"
+    }
+   ],
+   "struktury": [
+    "siateczka śródplazmatyczna gładka",
+    "cysterny siateczki szorstkiej (rybosomy)",
+    "transferazy glukuronylowe",
+    "bilirubina związana z albuminą",
+    "glukuronian bilirubiny",
+    "ziarna glikogenu",
+    "peroksysomy",
+    "mitochondria",
+    "kanalik żółciowy"
+   ],
+   "zlecenie": "Maskotka zmniejsza się jeszcze raz i z wielkiej hali hepatocytu wchodzi do środka jednej z rurek siateczki gładkiej. Rurki tworzą prawdziwą sieć: łączą się, rozdwajają i znów schodzą, jak korytarze szklanego mrowiska. Ściana to błona, cienka i półprzezroczysta, więc dookoła zawsze widać wnętrze komórki: obłe mitochondria z grzebieniami, rozetki glikogenu jak śnieżne kule, ciemne peroksysomy i dalekie, okrągłe jądro we mgle. Nie jest to przekrój ani okno: patrzy się przez całą, zamkniętą błonę i nigdzie nie ma dziury. W błonie tkwią enzymy: krągłe, ładne bryły świecące przy pracy, zawsze zanurzone w błonie, nigdy nie zawieszone w powietrzu. W pierwszej komorze (odtruwanie) cząsteczki leków wpadają matowe, a po przejściu obok enzymów wychodzą jaśniejsze; ściany komory powoli wypuszczają nowe boczne pączki, bo przy długim leczeniu siateczki przybywa. W drugiej komorze widać najważniejszą zmianę: ciężkie, żółte, zbijające się ziarna bilirubiny nierozpuszczalnej w wodzie dostają kwas glukuronowy i rozpływają się w przejrzysty, złoty strumień. Przeszkodą są same rurki: ciasne przewężenia, w których maskotka się przeciska, oraz przeskakiwanie po zlepionych ziarnach bilirubiny; nic tu nie zagraża. Droga główna jest jedna i oznaczona złotym strumieniem, boczne odnogi są krótkie i wracają do niej, więc nie da się zgubić. Z ostatniej komory widać kanalik żółciowy między dwoma hepatocytami, uszczelniony obwódkami zamykającymi, do którego płynie gotowy glukuronian. Tam rurka się kończy i wychodzi się z powrotem do hali, po stronie kanalika, skąd prowadzi już istniejąca droga do żółci. Widok do zapamiętania: komora sprzęgania, w której żółty deszcz zamienia się w świecącą złotą rzekę. Barwy: seledynowo-perłowa błona, bursztyn i złoto bilirubiny, w tle ciepły fiolet i róż cytoplazmy. Spokojne miejsca: rozdroże przed komorą odtruwania, komora sprzęgania i wylot. Sieć korytarzy budować klockiem z zrazik-siec.js, a tło komórki wziąć z komora-hepatocytu.js. W hepatocycie zostają karty o jądrach, siateczce szorstkiej i białkach osocza, glikogenie i mitochondriach.",
+   "czas_grania_min": 4.3,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 16
+  },
+  {
+   "id": "pod-sluzem",
+   "nazwa": "Pod warstwą śluzu żołądka",
+   "grupa": 2,
+   "plik": "gra/swiat/pod-sluzem.js",
+   "poziom": "mikroświat 1. stopnia (z dużego świata „cienkie”, żołądek)",
+   "jedn_mm": 0.008,
+   "dlugosc": 380,
+   "czas_min": 9,
+   "wejscie": {
+    "z": "dno-trzon",
+    "gdzie": "szczyt pola żołądkowego w trzonie, co najmniej 25 wysokości od istniejącego dołeczka",
+    "przycisk": "Zanurkuj pod śluz",
+    "plik": "gra/swiat/dno-trzon.js (drugi wpis w wejscia)"
+   },
+   "wyjscie": "ta sama droga z powrotem; drugi koniec (cieśń dołka) ma „wyplyn” na powierzchnię żołądka",
+   "modul": "gruczol-zoladkowy.js (komórki śluzowe powierzchniowe, dołek, cieśń), szczelina.js i mikro-wspolne.js; dysza kwasu z istniejących zagrożeń",
+   "odcinki": [
+    {
+     "n": "płaskowyż wielokątnych komórek pod żelem",
+     "dl": 140
+    },
+    {
+     "n": "między dołkami, przy ubytku śluzu",
+     "dl": 100
+    },
+    {
+     "n": "zejście ścianą dołka",
+     "dl": 80
+    },
+    {
+     "n": "cieśń z komórkami macierzystymi",
+     "dl": 60
+    }
+   ],
+   "przejmuje": [
+    "zoladek-nablonek",
+    "zoladek-ciesn",
+    "zoladek-wrzody"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "pod grubym śluzem, na środku płaskowyżu",
+     "karty": [
+      "Śluz przylegający"
+     ]
+    },
+    {
+     "gdzie": "za ubytkiem, znów pod grubym śluzem",
+     "karty": [
+      "Wrzód"
+     ]
+    },
+    {
+     "gdzie": "półka w połowie dołka",
+     "karty": [
+      "Dwa rodzaje śluzu"
+     ]
+    },
+    {
+     "gdzie": "cieśń",
+     "karty": [
+      "Komórki macierzyste"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Śluz przylegający: gruba, lepka warstwa z wodorowęglanem z powierzchniowych komórek śluzowych; chroni przed tarciem i kwasem; część HCO3⁻ pochodzi z komórek okładzinowych, wychwycona z blaszki właściwej",
+     "str": "327, 332, 348"
+    },
+    {
+     "t": "Dwa rodzaje śluzu: powierzchniowe komórki śluzowe a komórki śluzowe szyjki (niższe, okrągłe jądro, śluz mniej zasadowy, wiele komórek progenitorowych)",
+     "str": "329–330, 348"
+    },
+    {
+     "t": "Komórki macierzyste cieśni: podział asymetryczny, w górę wymiana co 4–7 dni, w dół komórki gruczołu żyjące znacznie dłużej",
+     "str": "327, 348"
+    },
+    {
+     "t": "Wrzód: ubytek sięgający głębszych warstw, od dolnego przełyku do jelita krętego; H. pylori, niesterydowe leki przeciwzapalne, nadmiar HCl lub pepsyny, mniej śluzu i HCO3⁻",
+     "str": "327"
+    }
+   ],
+   "struktury": [
+    "warstwa śluzu",
+    "powierzchniowe komórki śluzowe",
+    "dołek żołądkowy",
+    "cieśń gruczołu",
+    "komórki macierzyste nabłonka",
+    "komórki śluzowe szyjki",
+    "blaszka właściwa błony śluzowej",
+    "światło żołądka (sok)"
+   ],
+   "zlecenie": "Maskotka, wielka jak komórka, wsuwa się pod warstwę śluzu, która przylega do żołądka. Pod stopami ma płaskowyż z wielokątnych, wypukłych szczytów powierzchniowych komórek śluzowych, ułożonych jak bruk z miękkich poduszek, dokładnie tak, jak pokazuje je mikroskop skaningowy na s. 329. Co kilkanaście kroków otwiera się okrągła studnia: dołek żołądkowy. Nad głową, na wysokości 4–6 maskotek, jest strop z gęstego, lekko mlecznego śluzu, przez który prześwituje złotobeżowy sok; ściany boczne tworzą wypukłości pola żołądkowego, więc jest się otoczonym ze wszystkich stron. Z komórek powoli wychodzą nowe porcje śluzu: perłowe krople, które pęcznieją i wtapiają się w strop. Śluz jest lepki, więc w powietrzu opada się tu wolniej, a skoki są długie i miękkie. Jedyne zagrożenie to miejsce, w którym warstwa śluzu jest przerwana: strop znika, a z góry kapie kwaśny sok; trzeba przebiec między kroplami albo obejść je pod śluzem. Działa tu zwykła osłonka śluzowa z gry: w kwasie ubywa, przy komórkach wydzielających śluz odnawia się. Przy tym miejscu nabłonek jest cieńszy, a jego brzeg zaczerwieniony, bez krwi i bez niczego strasznego. Dalej schodzi się po ścianie dołka: komórki stoją tu bokiem, wysokie, z jasnym śluzem nad jądrem, i tworzą naturalne półki. Na dnie dołek zwęża się w cieśń, gdzie siedzą nieduże, błękitnawe komórki macierzyste; co chwilę jedna się dzieli i jedna potomna przesuwa się w górę, a druga w dół. Widok do zapamiętania: rozległa równina perłowych poduszek ze studniami pod złotym, falującym sufitem śluzu. Barwy: perła i brzoskwinia komórek, miodowe światło z góry, turkusowe refleksy wodorowęglanu tuż przy powierzchni komórek. Spokojne miejsca są zawsze pod grubym śluzem: środek płaskowyżu, za ubytkiem, półka w dołku i cieśń. Gruczoł z komórkami okładzinowymi i głównymi zostaje w istniejącym miejscu „gruczol” i nie powtarza się go tutaj. Komórki, dołek i cieśń wziąć z gruczol-zoladkowy.js, a dyszę kwasu z istniejących zagrożeń.",
+   "czas_grania_min": 4.5,
+   "czas_czytania_min": 4.4,
+   "zlecenie_zdan": 17
+  },
+  {
+   "id": "komorka-okladzinowa",
+   "nazwa": "Wnętrze komórki okładzinowej",
+   "grupa": 2,
+   "plik": "gra/swiat/komorka-okladzinowa.js",
+   "poziom": "mikroświat 2. stopnia (z „gruczol”)",
+   "jedn_mm": 0.0005,
+   "dlugosc": 390,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "gruczol",
+    "gdzie": "wybrana komórka okładzinowa w górnej połowie gruczołu, po przeciwnej stronie niż zejście w głąb ściany",
+    "przycisk": "Wejdź do kanalika komórki okładzinowej",
+    "plik": "gra/swiat/gruczol-zoladkowy.js (drugi wpis w wejscia)"
+   },
+   "wyjscie": "ta sama droga z powrotem; drugi koniec (podstawa komórki przy naczyniu) ma „wróć do gruczołu”",
+   "modul": "komora-hepatocytu.js (mitochondria, jądro, hala), kanalik-zolciowy.js (tunel wysłany mikrokosmkami), dysza kwasu i osłonka z gruczołu",
+   "odcinki": [
+    {
+     "n": "kanalik wewnątrzkomórkowy",
+     "dl": 140
+    },
+    {
+     "n": "przez błonę do cytoplazmy: pas pęcherzyków",
+     "dl": 70
+    },
+    {
+     "n": "las mitochondriów i jądro",
+     "dl": 100
+    },
+    {
+     "n": "podstawa komórki przy naczyniu włosowatym",
+     "dl": 80
+    }
+   ],
+   "przejmuje": [
+    "okladzinowa",
+    "kanalik",
+    "kwas-etapy",
+    "pobudzenie",
+    "czynnik-wewnetrzny",
+    "d-b12"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "nisza za zakrętem kanalika, poza światłem pomp",
+     "karty": [
+      "Kanalik w spoczynku i w pracy"
+     ]
+    },
+    {
+     "gdzie": "przy jądrze, między mitochondriami",
+     "karty": [
+      "Kwas krok po kroku",
+      "Dlaczego kwasochłonna"
+     ]
+    },
+    {
+     "gdzie": "podstawa komórki, przy wymienniku",
+     "karty": [
+      "Trzy sygnały",
+      "Czynnik wewnętrzny"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Kanalik w spoczynku i w pracy: wydłużone pęcherzyki pod błoną, po pobudzeniu zlewają się z nią, tworzą duże kanaliki i mikrokosmki; przedłużona praca zwiększa liczbę mitochondriów",
+     "str": "330–331"
+    },
+    {
+     "t": "Kwas krok po kroku: anhydraza węglowa, pompa H⁺/K⁺ na szczycie, wymiana HCO3⁻ na Cl⁻ u podstawy, dyfuzja Cl⁻ do kanalika, HCl dopiero w świetle; dokąd idzie HCO3⁻: blaszka właściwa (obojętne pH błony śluzowej), krew, komórki śluzowe powierzchniowe",
+     "str": "330–332"
+    },
+    {
+     "t": "Trzy sygnały: przywspółczulne zakończenia oraz parakrynnie histamina i gastryna z komórek enteroendokrynowych",
+     "str": "332, 334"
+    },
+    {
+     "t": "Czynnik wewnętrzny i B12: glikoproteina, uszkodzenie autoimmunizacyjne komórek okładzinowych, niedokrwistość megaloblastyczna, dlaczego cierpią erytroblasty",
+     "str": "326, 332, 350"
+    },
+    {
+     "t": "Jak ją rozpoznać: duża, owalna lub piramidowa, centralne okrągłe jądro (czasem dwa), kwasochłonna z powodu mitochondriów; czym różni się od komórki głównej (zasadochłonna, jądro u podstawy)",
+     "str": "330, 333, 348"
+    }
+   ],
+   "struktury": [
+    "kanalik wewnątrzkomórkowy",
+    "mikrokosmki",
+    "pompa H⁺/K⁺",
+    "wydłużone pęcherzyki (układ cewkowo-pęcherzykowy)",
+    "mitochondria",
+    "jądro komórkowe",
+    "aparat Golgiego",
+    "anhydraza węglowa",
+    "wymiennik HCO3⁻/Cl⁻",
+    "blaszka podstawna i naczynie włosowate"
+   ],
+   "zlecenie": "Maskotka zmniejsza się do ok. pół mikrometra i z gruczołu wchodzi w głębokie wgłobienie szczytu komórki okładzinowej: kanalik wewnątrzkomórkowy. To kręty tunel, którego wszystkie ściany są gęsto porośnięte mikrokosmkami, sięgającymi maskotce do pasa i uginającymi się przed nią. W błonie między mikrokosmkami tkwią pompy, które pracują falami: zapalają się, wyrzucają jony wodorowe do kanalika i gasną. Komórka ma dwa stany, tak jak na ryc. 15-18: w spoczynku kanalik jest wąski, a po pobudzeniu wydłużone pęcherzyki z cytoplazmy zlewają się z jego błoną i kanalik wyraźnie się rozszerza, a mikrokosmków przybywa. Zmianę widać i słychać 2 sekundy wcześniej. Jedyne zagrożenie to kwas, który powstaje w świetle kanalika podczas fali: ubywa osłonki, więc falę przeczekuje się w niszy za zakrętem. Dalej maskotka przeciska się przez błonę do cytoplazmy i od tej chwili nic nie grozi. Cytoplazma to wielka, ciepła, różowa hala zapchana mitochondriami, bo to one dają energię pompom i nadają komórce barwę: leżą jak wielkie obłe głazy, po których się wspina i skacze. Pośrodku jest duże, okrągłe jądro z porami, a obok niewielki aparat Golgiego; pod błoną kanalika wiszą pęcherzyki, które przy każdym pobudzeniu płyną i zlewają się z nią. Ostatni odcinek schodzi ku podstawie komórki: błona ma tu wymienniki, które wypuszczają wodorowęglan i wpuszczają chlorek, a za nią przez cienką blaszkę prześwituje naczynie włosowate z krwinkami. Drogę jonów pokazują tylko trzy kolory drobin, zawsze te same: wodorowe czerwone, chlorkowe zielone, wodorowęglan błękitny. Widok do zapamiętania: chwila pobudzenia, gdy cały kanalik się otwiera, a tysiące mikrokosmków zapala się od wejścia w głąb. Barwy: karmin i koral cytoplazmy, chłodny seledyn kanalika, żółte iskry pomp. Spokojne miejsca: nisza kanalika, plac przy jądrze i podstawa komórki. Mitochondria, jądro i hala z komora-hepatocytu.js, mikrokosmki z kanalik-zolciowy.js; wejście postawić co najmniej 20 jednostek od „w głąb ściany”. W gruczole zostają karty o układzie komórek, komórce głównej, lipazie i blaszce właściwej.",
+   "czas_grania_min": 4.6,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 18
+  },
+  {
+   "id": "komorka-dokrewna",
+   "nazwa": "Komórka dokrewna: szpieg w nabłonku",
+   "grupa": 2,
+   "plik": "gra/swiat/komorka-dokrewna.js",
+   "poziom": "mikroświat 1. stopnia (z dużego świata „cienkie”, dwunastnica)",
+   "jedn_mm": 0.0003,
+   "dlugosc": 370,
+   "czas_min": 11,
+   "wejscie": {
+    "z": "dwunastnica",
+    "gdzie": "nabłonek między kosmkami, część zstępująca, za brodawką większą, przy ścianie",
+    "przycisk": "Wejdź do komórki dokrewnej",
+    "plik": "gra/swiat/dwunastnica.js (wejscia jest dziś puste)"
+   },
+   "wyjscie": "ta sama droga z powrotem; z naczynia włosowatego „wyplyn” do dwunastnicy",
+   "modul": "naczynie-wyspy z wyspa.js (naczynie włosowate z okienkami: gotowy, dziś zamknięty kształt), pecherzyk-trzustkowy.js (ziarna i egzocytoza), komora-hepatocytu.js (jądro)",
+   "odcinki": [
+    {
+     "n": "szczyt komórki z mikrokosmkami i receptorami",
+     "dl": 70
+    },
+    {
+     "n": "wąska szyjka między enterocytami",
+     "dl": 80
+    },
+    {
+     "n": "szeroka podstawa pełna ziarnistości",
+     "dl": 100
+    },
+    {
+     "n": "płyn tkankowy i naczynie włosowate",
+     "dl": 120
+    }
+   ],
+   "przejmuje": [
+    "dokrewne-ec",
+    "dokrewne-nazwy",
+    "dokrewne-typy",
+    "dokrewne-is",
+    "jc-dokrewne",
+    "dokrewne-kmo",
+    "dokrewne-ln"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "pod szczytem, przy receptorach",
+     "karty": [
+      "Typ otwarty i zamknięty"
+     ]
+    },
+    {
+     "gdzie": "obok jądra, nad ziarnistościami",
+     "karty": [
+      "Nazwy: EC, APUD, DNES",
+      "Serotonina i rakowiak"
+     ]
+    },
+    {
+     "gdzie": "kieszeń w tkance łącznej przy naczyniu",
+     "karty": [
+      "Dwie drogi hormonu",
+      "Hormony 1"
+     ]
+    },
+    {
+     "gdzie": "zatoczka na końcu naczynia włosowatego, bez prądu",
+     "karty": [
+      "Hormony 2"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Typ otwarty i zamknięty: szczyt z chemoreceptorami w świetle (jak w kubkach smakowych) albo zakryty przez sąsiadki; co wykrywa i co uwalnia podstawą",
+     "str": "334, 338, 341"
+    },
+    {
+     "t": "Nazwy: enteroendokrynowe, EC, srebrochłonne, APUD, DNES; dlaczego nie widać ich w HE i czym się je wykrywa",
+     "str": "333"
+    },
+    {
+     "t": "Serotonina i rakowiak: komórki EC, motoryka jelit, skurcz naczyń błony śluzowej i uszkodzenie tkanek",
+     "str": "333–334"
+    },
+    {
+     "t": "Hormony 1 (tab. 15-1): gastryna (G), sekretyna (S), cholecystokinina (I), somatostatyna (D): gdzie i co pobudzają lub hamują",
+     "str": "334, 359"
+    },
+    {
+     "t": "Hormony 2 (tab. 15-1): GIP (K), GLP-1 i peptyd YY (L), motylina (Mo), neurotensyna (N): gdzie i co pobudzają lub hamują",
+     "str": "334"
+    },
+    {
+     "t": "Dwie drogi hormonu: endokrynna przez naczynia włosowate i parakrynna do zakończeń nerwowych, mięśni i sąsiednich komórek; skutek: sytość",
+     "str": "334, 341"
+    }
+   ],
+   "struktury": [
+    "mikrokosmki z chemoreceptorami",
+    "zwężony szczyt komórki dokrewnej",
+    "enterocyty (sąsiednie)",
+    "jądro komórki dokrewnej",
+    "ziarnistości wydzielnicze u podstawy",
+    "błona podstawna",
+    "zakończenie nerwowe",
+    "naczynie włosowate z okienkami"
+   ],
+   "zlecenie": "Maskotka zmniejsza się i wchodzi do jednej złocistej komórki, ukrytej między zwykłymi enterocytami dwunastnicy. Zaczyna na jej szczycie: to mała, wysunięta do światła kępka mikrokosmków z receptorami, które wyczuwają składniki treści. Gdy przepływa kropla pokarmu, receptory zapalają się i świetlny sygnał biegnie w dół komórki; to on rządzi ruchem w całym miejscu. Potem komórka się zwęża i trzeba przecisnąć się przez jej szyjkę: ciasny, złoty tunel wciśnięty między dwa olbrzymie enterocyty, które prześwitują po obu stronach. Niżej tunel otwiera się w szeroką podstawę: ciepłą komorę z dużym jądrem i setkami ciemnych, okrągłych ziarnistości wydzielniczych zgromadzonych przy dnie, tak jak na ryc. 15-27. Po każdym sygnale ziarnistości przesuwają się ku błonie i otwierają na zewnątrz, w dół, a nigdy do światła jelita. To jedyna przeszkoda: przesuwające się ziarnistości są jak wolno toczące się głazy, między którymi się lawiruje i po których można wskoczyć wyżej; nic nie szkodzi. Z ostatnią porcją maskotka wychodzi przez podstawę do tkanki łącznej. Tam widać obie drogi hormonu naraz: jedne świecące cząsteczki rozchodzą się na bok, do cienkiego zakończenia nerwowego i włókna mięśniowego, a inne wpadają przez okienka do naczynia włosowatego. Końcówka to spokojny spływ tym naczyniem z krwinkami, w gotowym, dziś zamkniętym kształcie naczynia wyspy, przemalowanym na barwy jelita. Wszędzie jest się otoczonym: błoną komórki, sąsiednimi komórkami, włóknami albo ścianą naczynia. Widok do zapamiętania: podstawa komórki w chwili uwolnienia, gdy dziesiątki ziarnistości rozbłyskują i sypią się w dół jak iskry. Barwy: złoto i bursztyn komórki, wiśniowe ziarnistości, chłodny róż enterocytów, granat naczynia. Spokojne miejsca: pod receptorami, przy jądrze, kieszeń przy naczyniu i zatoczka na końcu naczynia; dwie karty z tabelą hormonów są rozdzielone spływem między tymi dwoma ostatnimi. Komórka zamknięta stoi obok otwartej i można ją zobaczyć przez błonę, bez wchodzenia. Karta o komórkach G zostaje w odźwierniku. W dwunastnicy zostają karty o gruczołach Brunnera, kosmkach i fałdach.",
+   "czas_grania_min": 4.4,
+   "czas_czytania_min": 6.6,
+   "zlecenie_zdan": 18
+  },
+  {
+   "id": "komorka-trzustkowa",
+   "nazwa": "Komórka pęcherzykowa trzustki: droga enzymu",
+   "grupa": 2,
+   "plik": "gra/swiat/komorka-trzustkowa.js",
+   "poziom": "świat rozdziału 16 (dopisany w trzustka.js, wejście jak do wyspy)",
+   "jedn_mm": 0.0002,
+   "dlugosc": 390,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "pecherzyk-trzustkowy",
+    "gdzie": "szczelina między komórkami pęcherzyka, ta sama ściana, przez którą schodziło się dawniej do wyspy (wyspa jest zamknięta)",
+    "przycisk": "Wejdź do komórki pęcherzykowej",
+    "plik": "gra/swiat/trzustka.js"
+   },
+   "wyjscie": "z drugiego końca wypada się razem z ziarnem do światła pęcherzyka; w obie strony",
+   "modul": "komora-hepatocytu.js (stosy siateczki szorstkiej z rybosomami, aparat Golgiego, jądro, bryły do chodzenia), pecherzyk-trzustkowy.js (egzocytoza, ziarna zymogenu)",
+   "odcinki": [
+    {
+     "n": "miasto siateczki szorstkiej przy podstawie",
+     "dl": 140
+    },
+    {
+     "n": "aparat Golgiego i wakuole zagęszczające",
+     "dl": 100
+    },
+    {
+     "n": "magazyn ziaren zymogenu",
+     "dl": 90
+    },
+    {
+     "n": "szczyt komórki i światło pęcherzyka",
+     "dl": 60
+    }
+   ],
+   "przejmuje": [
+    "16-komorka-pecherzykowa",
+    "16-enzymy-trzustkowe",
+    "16-ochrona-samotrawienie",
+    "16-trzustka-regulacja"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "taras przy jądrze",
+     "karty": [
+      "Komórka od podstawy do szczytu"
+     ]
+    },
+    {
+     "gdzie": "nad aparatem Golgiego",
+     "karty": [
+      "Zymogeny"
+     ]
+    },
+    {
+     "gdzie": "wnęka w magazynie ziaren",
+     "karty": [
+      "Trzy zabezpieczenia"
+     ]
+    },
+    {
+     "gdzie": "przy szczycie, obok komórki śródpęcherzykowej",
+     "karty": [
+      "CCK a sekretyna",
+      "Trzustka a ślinianka"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Komórka od podstawy do szczytu: okrągłe jądro przy podstawie, siateczka szorstka, aparat Golgiego nad jądrem, wakuole zagęszczające, ziarna zymogenu, małe światło",
+     "str": "356, 359, 371"
+    },
+    {
+     "t": "Enzymy: proteazy jako zymogeny (trypsynogen, chymotrypsynogen, proelastaza, kalikreinogen, prokarboksypeptydazy) oraz α-amylaza, lipazy, DNA-aza i RNA-aza; enteropeptydaza → trypsyna → kaskada; 1,5 l soku dziennie",
+     "str": "357"
+    },
+    {
+     "t": "Trzy zabezpieczenia przed samotrawieniem: aktywacja dopiero w dwunastnicy, inhibitor trypsyny w tych samych ziarnach, wyższe pH dzięki HCO3⁻; ostre i przewlekłe zapalenie trzustki",
+     "str": "357, 359"
+    },
+    {
+     "t": "CCK a sekretyna: która komórka odpowiada czym (enzymy albo woda i HCO3⁻), nerwy przywspółczulne działają na obie",
+     "str": "358–359"
+    },
+    {
+     "t": "Trzustka a ślinianka przyuszna: brak przewodów prążkowanych i komórek mioepitelialnych, są komórki śródpęcherzykowe i wyspy",
+     "str": "356–358, 371"
+    }
+   ],
+   "struktury": [
+    "jądro komórki pęcherzykowej",
+    "siateczka śródplazmatyczna szorstka",
+    "rybosomy",
+    "aparat Golgiego",
+    "wakuole zagęszczające",
+    "ziarna zymogenu",
+    "obwódki zamykające",
+    "światło pęcherzyka",
+    "komórka śródpęcherzykowa"
+   ],
+   "zlecenie": "Maskotka idzie tą samą drogą co enzym: od rybosomu do światła pęcherzyka. Wchodzi przy podstawie komórki, gdzie siateczka szorstka tworzy miasto z setek równoległych, zagiętych tarasów, a na każdym siedzą rzędy rybosomów jak lampki. Tarasy są naprawdę do chodzenia: skacze się z cysterny na cysternę, przechodzi szparami między nimi i wspina w górę, wokół wielkiego, okrągłego jądra z porami. Podłoga, boki i strop to kolejne cysterny i błona komórki, za którą prześwitują sąsiednie, tak samo zbudowane komórki pęcherzyka; nigdzie nie ma pustki. Z brzegów siateczki odrywają się małe pęcherzyki i płyną do aparatu Golgiego: stosu gładkich, wygiętych, złotych mis nad jądrem. Po drugiej stronie mis pączkują wakuole zagęszczające, z początku duże i blade, które kurczą się i ciemnieją, aż stają się ziarnami zymogenu. Trzeci odcinek to magazyn: gęsto upakowane, świecące od środka, malinowe kule wielkości maskotki i większe, po których się skacze. Co kilkanaście sekund przychodzi pobudzenie cholecystokininą: ziarna przy szczycie ruszają ku błonie, zlewają się z nią i otwierają. To jedyna przeszkoda: ruszające ziarna trochę pchają ku szczytowi, więc przechodzi się między falami albo daje im się ponieść. Nic nie szkodzi, bo enzymy są tu nieczynne, i to jest główna rzecz do zapamiętania z tego miejsca. Szczyt komórki jest wąski, spięty z sąsiadkami obwódkami zamykającymi; ostatnie ziarno wypycha maskotkę do małego światła, prosto do istniejącego pęcherzyka. Tuż przy wyjściu widać bladą komórkę śródpęcherzykową, z której płynie jasny, wodnisty płyn z wodorowęglanem. Widok do zapamiętania: spojrzenie z tarasu na całe miasto siateczki z rzędami świecących rybosomów, a w głębi malinowa łuna magazynu. Barwy: fiolet i indygo podstawy, złoto Golgiego, maliny i korale ziaren, tak jak w barwieniu HE (podstawa zasadochłonna, szczyt kwasochłonny). Spokojne miejsca: taras przy jądrze, nad Golgim, wnęka w magazynie i przy szczycie. Cysterny, Golgi i jądro z komora-hepatocytu.js, ziarna i egzocytoza z pecherzyk-trzustkowy.js. Zwolnione wejście do wyspy trzustkowej prowadzi teraz tutaj, a pliki wyspy zostają nietknięte.",
+   "czas_grania_min": 4.6,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 17
+  },
+  {
+   "id": "enterocyt",
+   "nazwa": "Wnętrze enterocytu: droga tłuszczu",
+   "grupa": 3,
+   "plik": "gra/swiat/enterocyt.js",
+   "poziom": "mikroświat 1. stopnia (z dużego świata „cienkie”, jelito czcze)",
+   "jedn_mm": 0.0003,
+   "dlugosc": 410,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "czcze",
+    "gdzie": "bok kosmka przy podłodze, w pierwszej trzeciej jelita czczego, między istniejącym wejściem do kosmka a wejściem do krypty",
+    "przycisk": "Wciśnij się między mikrokosmki",
+    "plik": "gra/swiat/czcze.js (trzeci wpis w wejscia)"
+   },
+   "wyjscie": "ta sama droga z powrotem; na końcu (brzeg naczynia mleczowego) „wyplyn” na powierzchnię jelita",
+   "modul": "komora-hepatocytu.js (siateczki, Golgi, mitochondria, jądro), nablonek-pecherzyka.js (boczna szczelina między komórkami), kosmek-wnetrze.js (naczynie mleczowe, włośniczki), kanalik-zolciowy.js (mikrokosmki)",
+   "odcinki": [
+    {
+     "n": "rąbek szczoteczkowy z glikokaliksem",
+     "dl": 100
+    },
+    {
+     "n": "siateczka gładka: krople rosną",
+     "dl": 100
+    },
+    {
+     "n": "aparat Golgiego: chylomikrony",
+     "dl": 80
+    },
+    {
+     "n": "boczna szczelina i blaszka właściwa",
+     "dl": 130
+    }
+   ],
+   "przejmuje": [
+    "jc-enterocyt",
+    "jc-mikrokosmki",
+    "jc-cukry-bialka",
+    "jc-tluszcze",
+    "jc-chylomikrony"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "prześwit w rąbku, przy podstawie mikrokosmków",
+     "karty": [
+      "Trzy piętra powierzchni",
+      "Glikokaliks"
+     ]
+    },
+    {
+     "gdzie": "zatoka między zbiornikami siateczki gładkiej",
+     "karty": [
+      "Tłuszcz: wejście i odbudowa"
+     ]
+    },
+    {
+     "gdzie": "pod aparatem Golgiego",
+     "karty": [
+      "Chylomikron"
+     ]
+    },
+    {
+     "gdzie": "blaszka właściwa, między włośniczką a naczyniem mleczowym",
+     "karty": [
+      "Dwie drogi z komórki"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Trzy piętra powierzchni: fałdy ×3, kosmki ×10, mikrokosmki ×20, razem ponad 200 m²; ok. 3000 mikrokosmków na komórkę, filamenty aktynowe w środku",
+     "str": "335, 337"
+    },
+    {
+     "t": "Glikokaliks: disacharydazy i peptydazy rąbka, cukry proste i aminokwasy transportem aktywnym, uwolnienie podstawą do włośniczek",
+     "str": "337, 348"
+    },
+    {
+     "t": "Tłuszcz, wejście i odbudowa: micele z solami żółciowymi, dyfuzja bierna i transport błonowy, ponowna estryfikacja do triglicerydów w siateczce GŁADKIEJ",
+     "str": "337–339"
+    },
+    {
+     "t": "Chylomikron: siateczka szorstka i Golgi, apoproteiny, egzocytoza przez błonę podstawno-BOCZNĄ, przestrzeń międzykomórkowa, naczynie mleczowe",
+     "str": "338–339, 348"
+    },
+    {
+     "t": "Dwie drogi z komórki: co trafia do włośniczek, a co do naczynia mleczowego; mięśnie gładkie kosmka i przepływ chłonki; co traci chory na celiakię",
+     "str": "335, 338–340, 348"
+    }
+   ],
+   "struktury": [
+    "mikrokosmki (rąbek prążkowany, szczoteczkowy)",
+    "glikokaliks",
+    "filamenty aktynowe",
+    "siateczka śródplazmatyczna gładka z kroplami lipidów",
+    "aparat Golgiego",
+    "chylomikrony",
+    "jądro enterocytu",
+    "przestrzeń międzykomórkowa",
+    "naczynie włosowate",
+    "naczynie mleczowe (lakteal)"
+   ],
+   "zlecenie": "Maskotka zmniejsza się do ułamka mikrometra i razem z kropelkami tłuszczu wchodzi w rąbek szczoteczkowy. Mikrokosmki stoją jak równy, gęsty las smukłych kolumn 3 razy wyższych od niej; odstępy są świadomie poszerzone, a kolumny uginają się i przepuszczają ją tak samo jak kosmki w jelicie. Z ich powierzchni zwiesza się glikokaliks: delikatna, iskrząca firanka z drobnych nitek, w której siedzą enzymy rąbka. Między kolumnami płyną dwa rodzaje drobin: małe cukry i aminokwasy, które enzymy rozcinają na pojedyncze, oraz micele, miękkie złote kuleczki, które rozpadają się przy błonie i przenikają przez nią. Maskotka przeciska się u podstawy kolumn przez błonę, do środka komórki. Wnętrze enterocytu to wysoka, ciepła sala: u góry sklepienie z korzeni mikrokosmków, dookoła mitochondria, w dole wielkie, owalne jądro. Drugi odcinek prowadzi między rurkami i zbiornikami siateczki gładkiej: w ich świetle małe krople lipidów łączą się w coraz większe, bo tu z kwasów tłuszczowych i monoglicerydów znowu powstają triglicerydy. Trzeci odcinek to aparat Golgiego, gdzie krople dostają cienką otoczkę białkową i stają się chylomikronami: świecącymi, złotymi kulami w koralowej łupince. Nie idą na dół, tylko w bok, i to jest najważniejsze do zauważenia: wychodzą przez boczną błonę do szczeliny między dwiema komórkami. Jedyna przeszkoda to właśnie egzocytoza: co kilka sekund kula przebija się do szczeliny i popycha maskotkę w dół; można się jej dać ponieść, nic nie szkodzi. Ostatni odcinek to szczelina o pofałdowanych ścianach, błona podstawna i luźna blaszka właściwa, w której po jednej stronie biegnie naczynie włosowate z krwinkami, a po drugiej szerokie, prawie przezroczyste naczynie mleczowe, do którego wsiąkają chylomikrony. Widok do zapamiętania: las świecących mikrokosmków oglądany od dołu, z deszczem złotych miceli. Barwy: turkus i perła rąbka, morela cytoplazmy, złoto tłuszczu, chłodny, mleczny błękit chłonki. Wszędzie jest się otoczonym błoną, sąsiednimi komórkami albo tkanką łączną. Spokojne miejsca: prześwit w rąbku, zatoka siateczki, pod Golgim i brzeg naczynia mleczowego. Klocki: komora-hepatocytu.js, nablonek-pecherzyka.js i kosmek-wnetrze.js. W kosmku zostają karty o jego naczyniach, blaszce właściwej, komórkach kubkowych i celiakii.",
+   "czas_grania_min": 4.8,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 17
+  },
+  {
+   "id": "splot-nerwowy",
+   "nazwa": "Splot Auerbacha: mózg w ścianie jelita",
+   "grupa": 3,
+   "plik": "gra/swiat/splot-nerwowy.js",
+   "poziom": "mikroświat 2. stopnia (z „krypta-jelitowa”)",
+   "jedn_mm": 0.008,
+   "dlugosc": 430,
+   "czas_min": 11,
+   "wejscie": {
+    "z": "krypta-jelitowa",
+    "gdzie": "dolna część krypty, po stronie przeciwnej do istniejącego zejścia „w głąb ściany”",
+    "przycisk": "Idź wzdłuż nerwu do mięśniówki",
+    "plik": "gra/swiat/krypta-jelitowa.js (drugi wpis w wejscia)"
+   },
+   "wyjscie": "z powrotem do krypty; drugi koniec (pod błoną surowiczą) ma przycisk powrotu do krypty",
+   "modul": "sciana-jelita.js (mięśniówka, zwoje, włókna: te same materiały), mikro-wspolne.js (przewody rodzaj 2 = nerw z impulsem i rodzaj 3 = mięśniówka; kule typ 2 = zwój nerwowy)",
+   "odcinki": [
+    {
+     "n": "wzdłuż nerwu: od splotu Meissnera przez tkankę podśluzową",
+     "dl": 100
+    },
+    {
+     "n": "mięśniówka okrężna",
+     "dl": 100
+    },
+    {
+     "n": "splot między warstwami",
+     "dl": 150
+    },
+    {
+     "n": "mięśniówka podłużna",
+     "dl": 80
+    }
+   ],
+   "przejmuje": [
+    "ogol-uklad-jelitowy",
+    "ogol-hirschsprung",
+    "ogol-miesniowka",
+    "jc-auerbach",
+    "jc-miesniowa",
+    "d-sploty"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "przy zwoju podśluzowym",
+     "karty": [
+      "Meissner a Auerbach"
+     ]
+    },
+    {
+     "gdzie": "za pęczkiem mięśniówki okrężnej",
+     "karty": [
+      "Dwie warstwy"
+     ]
+    },
+    {
+     "gdzie": "wewnątrz dużego zwoju, wśród neuronów",
+     "karty": [
+      "Kto rządzi perystaltyką",
+      "Gdy splotu brakuje"
+     ]
+    },
+    {
+     "gdzie": "pod błoną surowiczą",
+     "karty": [
+      "Wzdłuż przewodu"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Meissner a Auerbach: gdzie leżą, czym rządzą (blaszka mięśniowa, kosmki i przepływ chłonki kontra perystaltyka); razem jelitowy układ nerwowy",
+     "str": "314–315, 340, 342, 348"
+    },
+    {
+     "t": "Kto rządzi perystaltyką: skupiska neuronów autonomicznych z włóknami przed- i zazwojowymi; skurcze powstają i są zgrywane w splotach; jak wyglądają w HE (blade neurony między warstwami)",
+     "str": "315, 342–343"
+    },
+    {
+     "t": "Dwie warstwy: wewnętrzna okrężna i zewnętrzna podłużna, gdzie co jest inaczej (żołądek: dodatkowa ukośna, okrężnica: trzy taśmy)",
+     "str": "334, 337, 342–343"
+    },
+    {
+     "t": "Gdy splotu brakuje: choroba Hirschsprunga (wrodzona, uwarunkowana genetycznie) i Chagasa (Trypanosoma cruzi); poszerzenie POWYŻEJ uszkodzenia",
+     "str": "317"
+    },
+    {
+     "t": "Wzdłuż przewodu: mięśnie prążkowane, mieszane i gładkie w trzech częściach przełyku; mięśniaki gładkokomórkowe żołądka i jelita cienkiego",
+     "str": "326, 335, 348"
+    }
+   ],
+   "struktury": [
+    "splot nerwowy błony podśluzowej (Meissnera)",
+    "splot nerwowy błony mięśniowej (Auerbacha)",
+    "neurony splotu",
+    "włókna nerwowe przedzwojowe i zazwojowe",
+    "warstwa okrężna błony mięśniowej",
+    "warstwa podłużna błony mięśniowej",
+    "naczynia krwionośne tkanki podśluzowej",
+    "błona surowicza"
+   ],
+   "zlecenie": "Maskotka ma wielkość komórki i idzie wzdłuż jednego nerwu w głąb ściany jelita. Zaczyna przy małym zwoju podśluzowym: kilka bladych, dużych neuronów z jasnym jądrem i wyraźnym jąderkiem, owiniętych cienkimi włóknami, w luźnej, przewiewnej tkance z falistymi włóknami kolagenu i dużymi naczyniami. Nerw jest przewodnikiem: impulsy biegną nim jak światełka i zawsze pokazują drogę naprzód. Drugi odcinek to mięśniówka okrężna: korytarz między ogromnymi, wrzecionowatymi komórkami mięśniowymi ułożonymi w poprzek drogi, więc przechodzi się przez nie jak po szczeblach i kłodach. Trzeci odcinek to najpiękniejsze miejsce: płaska, szeroka szczelina między dwiema warstwami mięśni, a w niej splot Auerbacha: skupiska dziesiątek neuronów połączone grubymi mostami włókien w sieć, która ciągnie się we mgłę w każdą stronę. Neurony są większe od maskotki, kuliste, z długimi wypustkami; chodzi się po ich ciałach i po pęczkach włókien jak po wiszących ścieżkach, a wszystkie pęczki dokądś prowadzą i nic nie wisi luzem. Co kilkanaście sekund przez sieć przebiega fala błysków i dopiero po niej kurczą się mięśnie, bo skurcze powstają i są zgrywane właśnie tutaj. To jedyna przeszkoda: po błysku mięśniówka okrężna zacieśnia korytarz, więc przechodzi się między falami albo przeczekuje w kieszeni; skurcz miękko przesuwa, nie szkodzi. Zaraz potem warstwa podłużna skraca ostatni odcinek, i widać różnicę między obiema warstwami. Czwarty odcinek biegnie wzdłuż włókien, więc jest gładki i szybki, i kończy się pod cienką błoną surowiczą, przez którą przebija światło. Podłoga, boki i strop to zawsze włókna mięśniowe albo tkanka łączna. Widok do zapamiętania: ciemna sala i galaktyka bursztynowych neuronów, przez którą przebiega fala światła. Barwy: malina i cynober mięśni, bursztyn i złoto neuronów, fioletowy półmrok w tle, żeby impulsy były najjaśniejsze. Spokojne miejsca: zwój podśluzowy, kieszeń za pęczkiem mięśni, wnętrze dużego zwoju (fala tylko świeci) i miejsce pod błoną surowiczą. Materiały mięśni i zwojów wziąć ze sciana-jelita.js, żeby ściana wyglądała tak samo. W „sciana-jelita” zostają karty o blaszce mięśniowej, tkance podśluzowej i błonie surowiczej.",
+   "czas_grania_min": 5.1,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 16
+  },
+  {
+   "id": "miedzy-kolonocytami",
+   "nazwa": "Między kolonocytami: droga wody",
+   "grupa": 3,
+   "plik": "gra/swiat/miedzy-kolonocytami.js",
+   "poziom": "mikroświat 1. stopnia (z dużego świata „grube”, okrężnica zstępująca)",
+   "jedn_mm": 0.0004,
+   "dlugosc": 350,
+   "czas_min": 10,
+   "wejscie": {
+    "z": "okreznica",
+    "gdzie": "okrężnica zstępująca, przy ujściu gruczołu jelitowego (dziś nie ma tu żadnego zejścia)",
+    "przycisk": "Wciśnij się z wodą między komórki",
+    "plik": "gra/swiat/okreznica.js (wejscia zależą od w.q.id: dopisać gałąź dla okreznica-zstepujaca)"
+   },
+   "wyjscie": "ta sama droga z powrotem pod prąd; na końcu, przy naczyniu włosowatym, „wyplyn” do okrężnicy",
+   "modul": "nablonek-pecherzyka.js (gotowa szczelina, w której woda płynie za sodem: przemalować, wydłużyć i dodać komórki kubkowe), krypta-okreznicy.js (komórki kubkowe i kolonocyty)",
+   "odcinki": [
+    {
+     "n": "przy szczytach: krótkie mikrokosmki i śluz",
+     "dl": 80
+    },
+    {
+     "n": "szczelina z pompami sodowymi",
+     "dl": 140
+    },
+    {
+     "n": "przy komórce kubkowej",
+     "dl": 60
+    },
+    {
+     "n": "podstawa, blaszka właściwa i włośniczka",
+     "dl": 70
+    }
+   ],
+   "przejmuje": [
+    "d-kolonocyt",
+    "d-gruczoly",
+    "d-rak",
+    "d-uchylki"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "zatoczka tuż pod połączeniami między komórkami",
+     "karty": [
+      "Kolonocyt a enterocyt"
+     ]
+    },
+    {
+     "gdzie": "poszerzenie szczeliny między wypustkami",
+     "karty": [
+      "Sód pierwszy, woda druga"
+     ]
+    },
+    {
+     "gdzie": "pod brzuchem komórki kubkowej",
+     "karty": [
+      "Gruczoł jelita grubego"
+     ]
+    },
+    {
+     "gdzie": "blaszka właściwa",
+     "karty": [
+      "Polipy i rak",
+      "Uchyłki"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Kolonocyt a enterocyt: krótkie, nieregularne mikrokosmki, poszerzone przestrzenie międzykomórkowe, palczaste wypustki błon bocznych; co z tego wynika",
+     "str": "337–338, 342, 346"
+    },
+    {
+     "t": "Sód pierwszy, woda druga: aktywny transport Na⁺ przez błonę podstawno-boczną, woda wchłania się BIERNIE i wtórnie; to samo w nabłonku pęcherzyka żółciowego",
+     "str": "346, 369–370"
+    },
+    {
+     "t": "Gruczoł jelita grubego: brak kosmków i komórek Panetha, komórek kubkowych przybywa ku odbytnicy, macierzyste w dolnej jednej trzeciej",
+     "str": "342–343, 346, 348–349"
+    },
+    {
+     "t": "Polipy i rak: gruczolakorak z łagodnych polipów gruczolakowatych, najczęstsze miejsca, mało błonnika = dłuższy kontakt z toksynami",
+     "str": "343"
+    },
+    {
+     "t": "Uchyłki: przepuklina błony między taśmami okrężnicy, ciśnienie i zaparcia, zapalenie uchyłków",
+     "str": "343, 345"
+    }
+   ],
+   "struktury": [
+    "kolonocyty (komórki absorpcyjne)",
+    "krótkie mikrokosmki",
+    "komórka kubkowa",
+    "przestrzeń międzykomórkowa",
+    "palczaste wypustki błon bocznych",
+    "mitochondria",
+    "błona podstawna",
+    "limfocyty blaszki właściwej",
+    "naczynie włosowate"
+   ],
+   "zlecenie": "Maskotka idzie drogą wody: ze światła okrężnicy, między dwiema komórkami, do naczynia. Zaczyna przy szczytach kolonocytów, na których stoją krótkie, nierówne mikrokosmki, zupełnie inne niż wysoki, równy las w enterocycie; nad głową leży gruby, szklisty śluz. Przez ciasne miejsce przy połączeniach komórek trzeba się przecisnąć i od razu robi się szeroko: przestrzenie między kolonocytami są poszerzone, bo pełne wędrującej wody. Szczelina ma dwie ściany, podłogę i strop z tych samych pofałdowanych błon: długie, palczaste wypustki obu komórek zazębiają się jak palce dwóch dłoni i są naturalnymi półkami do skakania. Za błoną prześwitują podłużne mitochondria i jądra. W błonie bocznej pracują pompy: zapalają się i wyrzucają do szczeliny jony sodu, a chwilę później napływa za nimi woda; ta kolejność musi być dobrze widoczna, bo to najważniejszy fakt tego miejsca. Woda płynie w dół, ku podstawie, i jest jedyną przeszkodą: po każdej fali pomp prąd na moment mocniej znosi, więc skacze się z wypustki na wypustkę między falami; nic nie szkodzi. W trzecim odcinku jedną ze ścian staje się ogromna komórka kubkowa: beczka pełna jasnych, ściśniętych kul śluzu, przez których błonę przechodzi miękkie światło. Na końcu szczelina otwiera się nad błoną podstawną, a dalej w blaszkę właściwą z licznymi swobodnymi limfocytami i naczyniem włosowatym, do którego wsiąka woda. Widok do zapamiętania: wysoki wąwóz z zazębionych błon, rozświetlany falami pomp, i błękitna woda ruszająca za iskrami sodu. Barwy: szafir i akwamaryna wody, brzoskwinia błon, pomarańczowe iskry sodu, perłowy śluz. Spokojne miejsca: zatoczka pod połączeniami, poszerzenie szczeliny, pod brzuchem komórki kubkowej i blaszka właściwa; prąd tam nie sięga. O polipach i uchyłkach mówią tylko karty: nie rysować guza, bo książka nie opisuje go od środka. To przeróbka gotowej szczeliny z nablonek-pecherzyka.js, więc praca jest mniejsza; w zamian ma być wydłużona i piękniejsza. W „krypta-okreznicy” zostają karty o warstwach, taśmach i tkance limfatycznej, a w odbytnicy karta o fałdach.",
+   "czas_grania_min": 4.1,
+   "czas_czytania_min": 5.5,
+   "zlecenie_zdan": 15
+  },
+  {
+   "id": "sciana-wyrostka",
+   "nazwa": "Wyrostek od środka: straż pod nabłonkiem",
+   "grupa": 3,
+   "plik": "gra/swiat/sciana-wyrostka.js",
+   "poziom": "mikroświat 1. stopnia (z dużego świata „wyrostek”)",
+   "jedn_mm": 0.01,
+   "dlugosc": 300,
+   "czas_min": 8,
+   "wejscie": {
+    "z": "wyrostek",
+    "gdzie": "środek wyrostka, krótka krypta między dwiema grudkami chłonnymi",
+    "przycisk": "Wejdź do krypty między grudkami",
+    "plik": "gra/swiat/wyrostek.js (drugi wpis w wejscia)"
+   },
+   "wyjscie": "ta sama droga z powrotem; na końcu „wyplyn” do wyrostka",
+   "modul": "krypta-migdalka.js (zamknięta krypta migdałka: jej przebieg krypta → nabłonek z limfocytami → gęsty płaszcz → jasny środek pasuje bez zmian kształtu; skopiować do nowego pliku i zamienić nabłonek płaski na walcowaty z komórkami kubkowymi), wrogowie: istniejący makrofag",
+   "odcinki": [
+    {
+     "n": "krótka krypta",
+     "dl": 70
+    },
+    {
+     "n": "nabłonek z wędrującymi limfocytami",
+     "dl": 50
+    },
+    {
+     "n": "blaszka właściwa z komórkami plazmatycznymi",
+     "dl": 90
+    },
+    {
+     "n": "grudka chłonna sięgająca tkanki podśluzowej",
+     "dl": 90
+    }
+   ],
+   "przejmuje": [
+    "ogol-malt",
+    "d-wyrostek",
+    "d-malt"
+   ],
+   "spokojne": [
+    {
+     "gdzie": "dno krypty",
+     "karty": [
+      "Rakowiak"
+     ]
+    },
+    {
+     "gdzie": "między komórkami nabłonka, przy barku kompleksów IgA",
+     "karty": [
+      "Droga IgA"
+     ]
+    },
+    {
+     "gdzie": "blaszka właściwa, za pęczkiem włókien",
+     "karty": [
+      "Skąd tyle limfocytów"
+     ]
+    },
+    {
+     "gdzie": "jasny środek grudki",
+     "karty": [
+      "Porównanie"
+     ]
+    }
+   ],
+   "tematy": [
+    {
+     "t": "Droga IgA: komórki plazmatyczne blaszki właściwej, komponenta sekrecyjna wytwarzana przez komórkę nabłonka, transcytoza do światła, odporność kompleksu na enzymy; ta sama droga w śliniankach",
+     "str": "316, 354"
+    },
+    {
+     "t": "Skąd tyle limfocytów: grudki jelita grubego rozciągają się aż do błony podśluzowej, związek z liczbą bakterii; limfocyty także w samym nabłonku",
+     "str": "316, 343, 346"
+    },
+    {
+     "t": "Rakowiak: z komórek enteroendokrynowych EC, nadmiar serotoniny i jego skutki; czym te komórki różnią się od kubkowych",
+     "str": "333, 349"
+    },
+    {
+     "t": "Porównanie: wyrostek, kępki Peyera i komórki M, grudki okrężnicy; gdzie jest wchłanianie, a gdzie prawie go nie ma",
+     "str": "340, 342–343"
+    }
+   ],
+   "struktury": [
+    "krypta wyrostka",
+    "komórki kubkowe",
+    "limfocyty śródnabłonkowe",
+    "komórki plazmatyczne",
+    "przeciwciała IgA z komponentą sekrecyjną",
+    "makrofag",
+    "grudka chłonna",
+    "blaszka mięśniowa błony śluzowej",
+    "tkanka podśluzowa"
+   ],
+   "zlecenie": "Zamknięta krypta migdałka dostaje drugie życie w miejscu, o którym mówi rozdział 15: w wyrostku robaczkowym. Maskotka ma wielkość komórki i schodzi do krótkiej, prostej krypty wysłanej nabłonkiem walcowatym z jasnymi komórkami kubkowymi. Ze ścian, podłogi i stropu patrzą na nią komórki nabłonka, a między nimi przeciskają się małe, fioletowe limfocyty. Dalej trzeba samemu przejść między dwiema komórkami, tak jak robią to limfocyty. Tu widać najważniejszy ruch tego miejsca: od strony tkanki do komórek nabłonka podpływają przeciwciała IgA, łączą się z komponentą sekrecyjną na błonie, przejeżdżają przez komórkę w pęcherzykach i wychodzą po stronie światła; kompleks to para złączonych, srebrzystych literek Y z małą złotą klamrą. Trzeci odcinek to blaszka właściwa: luźna, ciepła przestrzeń z siateczką włókien, naczyniami i setkami komórek, wśród których wyróżniają się większe, owalne komórki plazmatyczne wypuszczające przeciwciała. Jedyne zagrożenie to istniejący już w grze makrofag, który spokojnie patroluje ten odcinek; ostrzega wcześniej, zawsze da się go obejść albo przeczekać za pęczkiem włókien. Czwarty odcinek to grudka chłonna: najpierw gęsty, granatowofioletowy płaszcz z ciasno upakowanych limfocytów, przez który się przeciska, a potem jasna, obszerna kopuła w środku, gdzie nic nie zagraża. Grudka jest tak duża, że przebija blaszkę mięśniową błony śluzowej i sięga tkanki podśluzowej; widać rozsunięte pasma mięśni po bokach. Wszędzie wokół jest tkanka, a przestrzeń między komórkami jest świadomie poszerzona. Widok do zapamiętania: wejście z ciemnego płaszcza do jasnej kopuły pełnej unoszących się, perłowych komórek. Barwy: śliwka i granat limfocytów, morela nabłonka, srebro przeciwciał, kremowe światło środka grudki. Spokojne miejsca: dno krypty, przestrzeń między komórkami nabłonka przy „przystanku” IgA, kryjówka w blaszce właściwej i środek grudki. Karty mówią tylko to, co jest w rozdziale 15 i na s. 354 rozdziału 16; budowy ośrodka rozmnażania i podtypów limfocytów (rozdział 14) nie opisywać i nie podpisywać. Nie powtarzać karty o komórkach M i kępkach Peyera, która zostaje w grudce chłonnej jelita krętego. Kształt przebiegu wziąć z krypta-migdalka.js bez zmieniania tego pliku.",
+   "czas_grania_min": 3.5,
+   "czas_czytania_min": 4.4,
+   "zlecenie_zdan": 17
+  }
+ ]
+}

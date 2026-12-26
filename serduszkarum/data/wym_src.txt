@@ -1,0 +1,763 @@
+# sec: "§ id | nazwa | pc | lead"; talia: "@ id | nazwa | łacina"; karta: "> id | tytuł | co wymienić" (stara karta = z bazy) albo "> id | tytuł | co wymienić | strony | znacznik" (znacznik: „baza” = pytanie z bazy, „fakt” = karta teoretyczna spoza bazy, puste = wyliczenie spoza bazy; po przecinku albo samo „kolej” = sprawdzone z Bochenkiem, że pozycje idą od początku naczynia, a w kartach z grupami – od początku w obrębie grupy); pozycja: "pl | la | uwaga"
+§ serce | Serce | m | Jamy, zastawki, ściana, naczynia i osierdzie.
+@ s-jamy | Jamy i zastawki | cor
+> s-pp | Prawy przedsionek | co do niego uchodzi
+żyła główna górna | v. cava superior | ściana górna, bez zastawki
+żyła główna dolna | v. cava inferior | ściana tylna, z zastawką
+zatoka wieńcowa | sinus coronarius | ściana tylna, z zastawką
+żyły przednie serca | vv. cordis anteriores | ściana boczna
+żyły najmniejsze serca | vv. cordis minimae | ściana boczna, drobne otworki
+żyła brzeżna prawa | v. marginalis dextra | niestała; najsilniejsza z żył przednich serca
+> s-lp | Lewy przedsionek | co do niego uchodzi
+żyła płucna prawa górna | v. pulmonalis dextra superior |
+żyła płucna prawa dolna | v. pulmonalis dextra inferior |
+żyła płucna lewa górna | v. pulmonalis sinistra superior |
+żyła płucna lewa dolna | v. pulmonalis sinistra inferior |
+żyły najmniejsze serca | vv. cordis minimae | drobne otworki w ścianie
+> s-ztr | Zastawka trójdzielna | płatki
+płatek przedni | cuspis anterior | największy
+płatek tylny | cuspis posterior |
+płatek przegrodowy | cuspis septalis | najmniejszy
+płatki pośrednie | cuspides intermediae | niestałe; małe, w kątach między głównymi
+> s-zdw | Zastawka dwudzielna | płatki
+płatek przedni | cuspis anterior | większy
+płatek tylny | cuspis posterior | mniejszy
+płatki pośrednie | cuspides intermediae | niestałe; zwykle jeden przedni i jeden tylny
+> s-zao | Zastawka aorty | płatki półksiężycowate
+płatek półksiężycowaty tylny | valvula semilunaris posterior |
+płatek półksiężycowaty prawy | valvula semilunaris dextra | nad nim odchodzi t. wieńcowa prawa
+płatek półksiężycowaty lewy | valvula semilunaris sinistra | nad nim odchodzi t. wieńcowa lewa
+> s-zpp | Zastawka pnia płucnego | płatki półksiężycowate
+płatek półksiężycowaty przedni | valvula semilunaris anterior |
+płatek półksiężycowaty prawy | valvula semilunaris dextra |
+płatek półksiężycowaty lewy | valvula semilunaris sinistra |
+@ s-sciana | Ściana i układ przewodzący | myocardium
+> s-warstwy | Ściana serca | warstwy od wewnątrz
+wsierdzie | endocardium |
+śródsierdzie | myocardium | szkielet serca, mięsień sercowy, układ przewodzący
+nasierdzie | epicardium | blaszka trzewna osierdzia surowiczego
+> s-szkielet | Szkielet serca | składniki
+pierścień włóknisty pnia płucnego | anulus fibrosus trunci pulmonalis | najbardziej z przodu
+pierścień włóknisty aorty | anulus fibrosus aortae | za poprzednim, nieco w prawo
+pierścienie włókniste przedsionkowo-komorowe | anuli fibrosi atrioventriculares | prawy i lewy; najbardziej z tyłu
+ścięgno stożka | | łączy pierścienie pnia płucnego i aorty
+trójkąt włóknisty prawy | trigonum fibrosum dextrum | przechodzi przez niego pęczek przedsionkowo-komorowy
+trójkąt włóknisty lewy | trigonum fibrosum sinistrum |
+nić wieńcowa | filum coronarium | pasemka łączące pierścienie przedsionkowo-komorowe z trójkątami
+część błoniasta przegrody międzykomorowej | pars membranacea septi interventricularis |
+> s-przew | Układ przewodzący serca | części po kolei
+węzeł zatokowo-przedsionkowy | nodus sinuatrialis | przedni brzeg ujścia żyły głównej górnej
+węzeł przedsionkowo-komorowy | nodus atrioventricularis | dno prawego przedsionka, nad trójkątem włóknistym prawym
+pęczek przedsionkowo-komorowy – pień | truncus fasciculi atrioventricularis | przez trójkąt włóknisty prawy
+odnoga prawa | crus dextrum | do beleczki przegrodowo-brzeżnej
+odnoga lewa | crus sinistrum | dzieli się na odgałęzienia
+odgałęzienie przednie odnogi lewej | ramus anterior | do m. brodawkowatego przedniego
+odgałęzienie tylne odnogi lewej | ramus posterior | do m. brodawkowatego tylnego
+włókna Purkinjego | | rozgałęzienia końcowe; przez beleczki mięśniowe ku podstawie komór
+odgałęzienie środkowe odnogi lewej | | niestałe; ku koniuszkowi serca
+@ s-nacz | Naczynia serca i osierdzie | vasa cordis, pericardium
+> s-twl | Tętnica wieńcowa lewa | gałęzie
+gałązka do ściany aorty | | od pnia
+gałązka do uszka lewego | | od pnia
+gałąź międzykomorowa przednia | r. interventricularis anterior | końcowa; do wcięcia koniuszka
+gałązki prawe | | od międzykomorowej przedniej, do komory prawej
+gałązka stożka tętniczego | | jedna z prawych; zespala się z gałązką t. wieńcowej prawej
+gałązki lewe | | od międzykomorowej przedniej, do komory lewej; 4–6
+gałęzie przegrodowe przednie | | od międzykomorowej przedniej; ok. 10, przednie 2/3 przegrody
+gałąź okalająca | r. circumflexus | końcowa; w bruździe wieńcowej w lewo
+gałązki wstępujące (przedsionkowe) | | od okalającej, do przedsionka lewego
+gałązki zstępujące (komorowe) | | od okalającej, do komory lewej
+> s-twlu | Tętnica wieńcowa lewa | co unaczynia | 166, 170, 173, 176–177 | baza
+największa część lewej połowy serca | |
+przednie 2/3 przegrody międzykomorowej | |
+wąskie pasmo przedniej powierzchni komory prawej | | przy przegrodzie
+mięśnie brodawkowate komory lewej | mm. papillares | tylny także od t. wieńcowej prawej
+mięsień brodawkowaty przedni komory prawej | m. papillaris anterior | razem z t. wieńcową prawą; przez beleczkę przegrodowo-brzeżną
+odgałęzienie przednie i środkowe odnogi lewej pęczka | | przez gałęzie przegrodowe przednie
+węzeł zatokowo-przedsionkowy | nodus sinuatrialis | niestałe; od niej tylko w ok. 32%
+odnoga prawa pęczka | crus dextrum | niestałe; według niektórych autorów
+> s-twp | Tętnica wieńcowa prawa | gałąź końcowa i co unaczynia
+gałąź międzykomorowa tylna | r. interventricularis posterior | do wcięcia koniuszka
+gałąź będąca przedłużeniem pnia | | dalej w bruździe wieńcowej; podobnej grubości
+największa część prawej połowy serca | |
+tylna 1/3 przegrody międzykomorowej | |
+prawa część powierzchni przeponowej komory lewej | | gdy gałąź międzykomorowa tylna jest silna
+mięśnie brodawkowate komory prawej | mm. papillares | przedni także od t. wieńcowej lewej
+mięsień brodawkowaty tylny komory lewej | m. papillaris posterior | razem z t. wieńcową lewą
+węzeł zatokowo-przedsionkowy | nodus sinuatrialis | najczęściej od niej (ok. 68%)
+węzeł przedsionkowo-komorowy | nodus atrioventricularis |
+pień i odnoga prawa pęczka | |
+odgałęzienie tylne odnogi lewej pęczka | |
+> s-twpg | Tętnica wieńcowa prawa | gałęzie | 166, 173–174 | baza
+gałązki wstępujące (przedsionkowe) | | 3–4, do przedsionka prawego
+gałązka do węzła zatokowo-przedsionkowego | | jedna z przedsionkowych; w bruździe granicznej
+gałązki zstępujące (komorowe) | | ściana przednia, brzeg prawy i ściana tylna komory prawej
+gałązka stożka tętniczego prawego | | jedna z komorowych; zespala się z gałązką t. wieńcowej lewej
+gałąź międzykomorowa tylna | r. interventricularis posterior | w bruździe międzykomorowej tylnej
+gałązki boczne, prawe i lewe | | od międzykomorowej tylnej, do obu komór
+gałęzie przegrodowe tylne | | od międzykomorowej tylnej; 7–12, tylna 1/3 przegrody
+gałąź będąca przedłużeniem pnia | | dalej w bruździe wieńcowej
+> s-zatw | Zatoka wieńcowa | dopływy | | baza, kolej
+żyła wielka serca | v. cordis magna | bruzda międzykomorowa przednia
+żyła skośna przedsionka lewego | v. obliqua atrii sinistri |
+żyła tylna komory lewej | v. posterior ventriculi sinistri |
+żyła średnia serca | v. cordis media | bruzda międzykomorowa tylna
+żyła mała serca | v. cordis parva | prawa część bruzdy wieńcowej
+> s-osierdzie | Osierdzie | warstwy i zatoki
+osierdzie włókniste | pericardium fibrosum |
+osierdzie surowicze – blaszka ścienna | lamina parietalis |
+osierdzie surowicze – blaszka trzewna | lamina visceralis | nasierdzie
+jama osierdzia | cavum pericardii |
+zatoka poprzeczna osierdzia | sinus transversus pericardii | za aortą i pniem płucnym, przed przedsionkami
+zachyłek pnia płucnego | | między rozdwojeniem pnia płucnego a aortą
+zachyłek aorty | | najwyższe miejsce osierdzia, przy pniu ramienno-głowowym
+zachyłek żyły głównej górnej | | między nią a ż. płucną prawą górną
+zatoka skośna osierdzia | sinus obliquus pericardii | za lewym przedsionkiem; największy zachyłek
+§ tetnice | Tętnice | t | Pień główny i to, co od niego odchodzi – po kolei.
+@ t-aorta | Pień płucny, aorta i jej łuk | truncus pulmonalis, aorta
+> t-pien-pluc | Pień płucny | gałęzie końcowe | s. 238–239 |
+tętnica płucna prawa | a. pulmonalis dextra |
+tętnica płucna lewa | a. pulmonalis sinistra |
+> t-ao-wst | Aorta wstępująca | gałęzie | s. 245, 254 |
+tętnica wieńcowa prawa | a. coronaria dextra |
+tętnica wieńcowa lewa | a. coronaria sinistra |
+> t-luk | Łuk aorty | gałęzie | s. 249, 254, 264 | baza, kolej
+pień ramienno-głowowy | truncus brachiocephalicus | → t. szyjna wspólna prawa i podobojczykowa prawa
+tętnica szyjna wspólna lewa | a. carotis communis sinistra |
+tętnica podobojczykowa lewa | a. subclavia sinistra |
+> t-pien-rg | Pień ramienno-głowowy | gałęzie końcowe | s. 254–255, 264 |
+tętnica szyjna wspólna prawa | a. carotis communis dextra | wstępująca
+tętnica podobojczykowa prawa | a. subclavia dextra | poprzeczna
+@ t-glowa | Głowa i szyja | caput et collum
+> t-sz-wsp | Tętnica szyjna wspólna | gałęzie końcowe | s. 255–260, 264 |
+tętnica szyjna zewnętrzna | a. carotis externa | podział na poziomie górnego brzegu chrząstki tarczowatej
+tętnica szyjna wewnętrzna | a. carotis interna |
+> t-sz-wewn | Tętnica szyjna wewnętrzna | gałęzie | s. 269–276, 280 | kolej
+gałąź szyjno-bębenkowa | r. caroticotympanicus | część głowowa; w kanale t. szyjnej
+gałęzie zatoki jamistej | rr. sinus cavernosi | część głowowa; w zatoce jamistej
+tętnica oczna | a. ophthalmica | część głowowa; odcinek końcowy
+tętnica łącząca tylna | a. communicans posterior | część głowowa; gałąź mózgowa
+tętnica naczyniówkowa | a. chorioidea | część głowowa; gałąź mózgowa
+tętnica przednia mózgu | a. cerebri anterior | część głowowa; gałąź mózgowa, końcowa
+tętnica środkowa mózgu | a. cerebri media | część głowowa; gałąź mózgowa, końcowa
+gałąź kanału skrzydłowego | r. canalis pterygoidei | niestała; część głowowa, w kanale t. szyjnej
+> t-kolo | Koło tętnicze mózgu | naczynia, które je tworzą | s. 276, 280 | fakt
+tętnice przednie mózgu | aa. cerebri anteriores | z przodu; z t. szyjnej wewnętrznej
+tętnica łącząca przednia | a. communicans anterior | z przodu; łączy obie tt. przednie mózgu
+tętnice tylne mózgu | aa. cerebri posteriores | z tyłu; z t. podstawnej
+tętnica szyjna wewnętrzna | a. carotis interna |
+tętnica łącząca tylna | a. communicans posterior | łączy t. szyjną wewnętrzną z t. tylną mózgu
+> t-sz-zewn | Tętnica szyjna zewnętrzna | gałęzie | s. 284–285, 300 | baza, kolej
+tętnica tarczowa górna | a. thyroidea superior | przednia
+tętnica językowa | a. lingualis | przednia
+tętnica twarzowa | a. facialis | przednia
+tętnica gardłowa wstępująca | a. pharyngea ascendens | przyśrodkowa
+tętnica potyliczna | a. occipitalis | tylna
+tętnica uszna tylna | a. auricularis posterior | tylna
+tętnica skroniowa powierzchowna | a. temporalis superficialis | końcowa
+tętnica szczękowa | a. maxillaris | końcowa
+> t-tarcz-g | Tętnica tarczowa górna | gałęzie | s. 286–287, 300 | kolej
+gałąź podgnykowa | r. infrahyoideus |
+gałąź mostkowo-obojczykowo-sutkowa | r. sternocleidomastoideus |
+tętnica krtaniowa górna | a. laryngea superior |
+gałąź pierścienno-tarczowa | r. cricothyroideus |
+gałęzie gruczołowe | | do tarczycy: przednia, tylna i boczna
+> t-jezykowa | Tętnica językowa | gałęzie | s. 288, 300 | kolej
+gałąź nadgnykowa | r. suprahyoideus |
+gałęzie grzbietowe języka | rr. dorsales linguae |
+tętnica podjęzykowa | a. sublingualis |
+tętnica głęboka języka | a. profunda linguae | końcowy odcinek t. językowej
+> t-twarz | Tętnica twarzowa | gałęzie | s. 289–292, 300 | baza, kolej
+tętnica podniebienna wstępująca | a. palatina ascendens | część szyjna
+gałąź migdałkowa | r. tonsillaris | część szyjna
+gałęzie gruczołowe | rr. glandulares | część szyjna
+tętnica podbródkowa | a. submentalis | część szyjna
+tętnica wargowa dolna | a. labialis inferior | część twarzowa
+tętnica wargowa górna | a. labialis superior | część twarzowa
+tętnica kątowa | a. angularis | część twarzowa; gałąź końcowa
+> t-gardl-wst | Tętnica gardłowa wstępująca | gałęzie | s. 292, 300 |
+gałęzie gardłowe | rr. pharyngei |
+tętnica oponowa tylna | a. meningea posterior |
+tętnica bębenkowa dolna | a. tympanica inferior |
+> t-potyl | Tętnica potyliczna | gałęzie | s. 292–293, 300 | kolej
+gałęzie mostkowo-obojczykowo-sutkowe | rr. sternocleidomastoidei |
+gałąź sutkowa | r. mastoideus |
+gałąź uszna | r. auricularis |
+gałąź zstępująca | r. descendens | największa
+gałęzie potyliczne | rr. occipitales | końcowe
+> t-uszna-t | Tętnica uszna tylna | gałęzie | s. 294, 300 | kolej
+tętnica rylcowo-sutkowa | a. stylomastoidea |
+gałąź uszna | r. auricularis | końcowa
+gałąź potyliczna | r. occipitalis | końcowa
+> t-skron-pow | Tętnica skroniowa powierzchowna | gałęzie | s. 294–295, 300 | kolej
+gałęzie przyusznicze | rr. parotidei |
+tętnica poprzeczna twarzy | a. transversa faciei |
+gałęzie uszne przednie | rr. auriculares anteriores |
+tętnica jarzmowo-oczodołowa | a. zygomatico-orbitalis |
+tętnica skroniowa środkowa | a. temporalis media |
+gałąź czołowa | r. frontalis | końcowa, przednia
+gałąź ciemieniowa | r. parietalis | końcowa, tylna
+> t-szczek | Tętnica szczękowa | gałęzie w trzech częściach | s. 295–299 | baza, kolej
+tętnica uszna głęboka | a. auricularis profunda | część żuchwowa
+tętnica bębenkowa przednia | a. tympanica anterior | część żuchwowa
+tętnica oponowa środkowa | a. meningea media | część żuchwowa
+tętnica zębodołowa dolna | a. alveolaris inferior | część żuchwowa
+tętnica żwaczowa | a. masseterica | część skrzydłowa
+tętnice skroniowe głębokie | aa. temporales profundae | część skrzydłowa; przednia i tylna
+gałązki skrzydłowe | rr. pterygoidei | część skrzydłowa
+tętnica policzkowa | a. buccalis | część skrzydłowa
+tętnica zębodołowa górna tylna | a. alveolaris superior posterior | część skrzydłowo-podniebienna
+tętnica podoczodołowa | a. infraorbitalis | część skrzydłowo-podniebienna
+tętnica podniebienna zstępująca | a. palatina descendens | część skrzydłowo-podniebienna
+tętnica kanału skrzydłowego | a. canalis pterygoidei | część skrzydłowo-podniebienna
+tętnica klinowo-podniebienna | a. sphenopalatina | część skrzydłowo-podniebienna
+@ t-gorna | Tętnica podobojczykowa i kończyna górna | a. subclavia, membrum superius
+> t-f-odc-gorna | Pień tętniczy kończyny górnej | kolejne odcinki i ich granice | s. 302 | fakt
+tętnica podobojczykowa | a. subclavia | do zewnętrznego brzegu I żebra
+tętnica pachowa | a. axillaris | od zewnętrznego brzegu I żebra do dolnego brzegu m. piersiowego większego
+tętnica ramienna | a. brachialis | od dolnego brzegu m. piersiowego większego do łokcia; tam dzieli się na t. promieniową i łokciową
+> t-podob | Tętnica podobojczykowa | gałęzie wraz z gałęziami pni | s. 305, 313, 318–319 | baza, kolej
+tętnica kręgowa | a. vertebralis | część wstępująca; samodzielnie, ku górze
+tętnica piersiowa wewnętrzna | a. thoracica interna | część wstępująca; samodzielnie, ku dołowi
+pień tarczowo-szyjny | truncus thyrocervicalis | część wstępująca; pień trzech tętnic
+tętnica nadłopatkowa | a. suprascapularis | z pnia tarczowo-szyjnego
+tętnica poprzeczna szyi | a. transversa colli | z pnia tarczowo-szyjnego
+tętnica tarczowa dolna | a. thyroidea inferior | z pnia tarczowo-szyjnego; główna gałąź
+pień żebrowo-szyjny | truncus costocervicalis | część wstępująca; pień dwóch tętnic
+tętnica szyjna głęboka | a. cervicalis profunda | z pnia żebrowo-szyjnego
+tętnica międzyżebrowa najwyższa | a. intercostalis suprema | z pnia żebrowo-szyjnego
+> t-f-podstawna | Tętnica podstawna | z połączenia czego powstaje | s. 307 | fakt
+tętnica kręgowa prawa | a. vertebralis dextra | gałąź t. podobojczykowej prawej
+tętnica kręgowa lewa | a. vertebralis sinistra | gałąź t. podobojczykowej lewej
+> t-pach | Tętnica pachowa | gałęzie | s. 324–330 | baza, kolej
+tętnica piersiowa najwyższa | a. thoracica suprema | odcinek bliższy
+tętnica piersiowo-barkowa | a. thoracoacromialis | odcinek bliższy
+gałęzie podłopatkowe | rr. subscapulares | odcinek środkowy; drobne, poza sześcioma tętnicami
+tętnica piersiowa boczna | a. thoracica lateralis | odcinek dalszy
+tętnica podłopatkowa | a. subscapularis | odcinek dalszy; → piersiowo-grzbietowa, okalająca łopatkę
+tętnica przednia okalająca ramię | a. circumflexa humeri anterior | odcinek dalszy
+tętnica tylna okalająca ramię | a. circumflexa humeri posterior | odcinek dalszy
+> t-ram | Tętnica ramienna | gałęzie | s. 332–339 | baza, kolej
+gałęzie mięśniowe | rr. musculares | boczne; bez osobnych nazw
+tętnica głęboka ramienia | a. profunda brachii | boczna; z nerwem promieniowym
+tętnica poboczna łokciowa górna | a. collateralis ulnaris superior | boczna
+tętnica poboczna łokciowa dolna | a. collateralis ulnaris inferior | boczna
+tętnica promieniowa | a. radialis | końcowa
+tętnica łokciowa | a. ulnaris | końcowa
+> t-prom | Tętnica promieniowa | gałęzie | s. 341–345 | baza, kolej
+tętnica wsteczna promieniowa | a. recurrens radialis |
+gałąź dłoniowa nadgarstka | r. carpeus palmaris | do sieci dłoniowej nadgarstka
+gałąź dłoniowa powierzchowna | r. palmaris superficialis | do łuku dłoniowego powierzchownego
+gałąź grzbietowa nadgarstka | r. carpeus dorsalis | do sieci grzbietowej nadgarstka
+tętnica grzbietowa I śródręcza | a. metacarpea dorsalis I |
+tętnica główna kciuka | a. princeps pollicis |
+łuk dłoniowy głęboki | arcus palmaris profundus | zakończenie
+> t-lok | Tętnica łokciowa | gałęzie | s. 348–349 | baza, kolej
+tętnica wsteczna łokciowa | a. recurrens ulnaris |
+tętnica międzykostna wspólna | a. interossea communis | → przednia i tylna
+gałąź dłoniowa nadgarstka | r. carpeus palmaris | do sieci dłoniowej nadgarstka
+gałąź grzbietowa nadgarstka | r. carpeus dorsalis | do sieci grzbietowej nadgarstka
+gałąź dłoniowa głęboka | r. palmaris profundus | do łuku dłoniowego głębokiego
+łuk dłoniowy powierzchowny | arcus palmaris superficialis | zakończenie
+> t-luki | Łuki dłoniowe | gałęzie | s. 353–355, 359–360 | baza
+tętnice dłoniowe wspólne palców | aa. digitales palmares communes | od łuku powierzchownego, trzy
+tętnice dłoniowe właściwe palców | aa. digitales palmares propriae | po dwie od każdej wspólnej
+tętnice dłoniowe śródręcza | aa. metacarpeae palmares | od łuku głębokiego, trzy
+gałęzie przeszywające | rr. perforantes | od tętnic dłoniowych śródręcza, do tętnic grzbietowych śródręcza
+@ t-tulow | Aorta piersiowa i brzuszna | aorta thoracica, aorta abdominalis
+> t-aop | Aorta piersiowa | gałęzie trzewne i ścienne | s. 360–365 | baza, kolej
+gałęzie oskrzelowe | rr. bronchiales | trzewne
+gałęzie przełykowe | rr. esophagei | trzewne
+gałęzie śródpiersiowe | rr. mediastinales | trzewne
+gałęzie osierdziowe | rr. pericardiaci | trzewne
+tętnice międzyżebrowe tylne | aa. intercostales posteriores | ścienne, III–XI
+tętnice przeponowe górne | aa. phrenicae superiores | ścienne
+tętnica podżebrowa | a. subcostalis | ścienna
+> t-aob | Aorta brzuszna | gałęzie w grupach | s. 365–366, 390–391 | baza, kolej
+tętnica przeponowa | a. phrenica | ścienna parzysta; dawniej przeponowa dolna; → t. nadnerczowa górna
+tętnice lędźwiowe | aa. lumbales | ścienne parzyste, I–IV
+tętnica nadnerczowa środkowa | a. suprarenalis media | trzewna parzysta
+tętnica nerkowa | a. renalis | trzewna parzysta
+tętnica jądrowa albo jajnikowa | a. testicularis / a. ovarica | trzewna parzysta
+pień trzewny | truncus coeliacus | trzewna nieparzysta
+tętnica krezkowa górna | a. mesenterica superior | trzewna nieparzysta
+tętnica krezkowa dolna | a. mesenterica inferior | trzewna nieparzysta
+tętnica krzyżowa pośrodkowa | a. sacralis mediana | końcowa, nieparzysta
+tętnice biodrowe wspólne | aa. iliacae communes | końcowe; podział aorty na wysokości IV kręgu lędźwiowego
+> t-nerkowa | Tętnica nerkowa | gałęzie boczne | s. 369–370 |
+tętnica nadnerczowa dolna | a. suprarenalis inferior |
+gałęzie moczowodowe | rr. ureterici |
+gałęzie torebki tłuszczowej | | do łuku tętniczego okołonerkowego
+> t-trz | Pień trzewny | gałęzie | s. 374, 391 | baza, kolej
+tętnica żołądkowa lewa | a. gastrica sinistra |
+tętnica wątrobowa wspólna | a. hepatica communis |
+tętnica śledzionowa | a. lienalis |
+> t-krezk-g | Tętnica krezkowa górna | gałęzie | s. 380–384, 391 | kolej
+tętnica trzustkowo-dwunastnicza dolna | a. pancreaticoduodenalis inferior | z prawego obwodu
+tętnice jelita czczego i krętego | aa. jejunales et ilei | z lewego obwodu
+tętnica okrężnicza środkowa | a. colica media | z prawego obwodu
+tętnica okrężnicza prawa | a. colica dextra | z prawego obwodu
+tętnica krętniczo-okrężnicza | a. ileocolica | z prawego obwodu; najniższa
+> t-krezk-d | Tętnica krezkowa dolna | gałęzie | s. 387–388, 391 | kolej
+tętnica okrężnicza lewa | a. colica sinistra |
+tętnice okrężnicy esowatej | aa. sigmoideae |
+tętnica odbytnicza górna | a. rectalis superior | końcowa
+> t-krzyz-posr | Tętnica krzyżowa pośrodkowa | gałęzie ścienne | s. 390 | kolej
+tętnica lędźwiowa najniższa | a. lumbalis ima |
+gałęzie krzyżowe | rr. sacrales |
+@ t-dolna | Miednica i kończyna dolna | pelvis, membrum inferius
+> t-biodr-wsp | Tętnica biodrowa wspólna | gałęzie końcowe | s. 392–393 |
+tętnica biodrowa zewnętrzna | a. iliaca externa | dla kończyny dolnej
+tętnica biodrowa wewnętrzna | a. iliaca interna | dla miednicy
+> t-bw | Tętnica biodrowa wewnętrzna | gałęzie ścienne i trzewne | s. 393–397, 414 | baza, kolej
+tętnica biodrowo-lędźwiowa | a. iliolumbalis | ścienna; pień tylny
+tętnice krzyżowe boczne | aa. sacrales laterales | ścienne; pień tylny; górna i dolna
+tętnica pośladkowa górna | a. glutea superior | ścienna; gałąź końcowa pnia tylnego
+tętnica zasłonowa | a. obturatoria | ścienna; pień przedni
+tętnica pośladkowa dolna | a. glutea inferior | ścienna; gałąź końcowa pnia przedniego
+tętnica pępkowa | a. umbilicalis | trzewna; → tt. pęcherzowe górne
+tętnica nasieniowodu albo maciczna | a. ductus deferentis / a. uterina | trzewna
+tętnica pęcherzowa dolna | a. vesicalis inferior | trzewna
+tętnica odbytnicza środkowa | a. rectalis media | trzewna
+tętnica sromowa wewnętrzna | a. pudenda interna | trzewna; gałąź końcowa pnia przedniego
+> t-f-odc-dolna | Pień tętniczy kończyny dolnej | kolejne odcinki i ich granice | s. 414, 418, 432 | fakt
+tętnica biodrowa zewnętrzna | a. iliaca externa | od podziału t. biodrowej wspólnej do więzadła pachwinowego
+tętnica udowa | a. femoralis | od więzadła pachwinowego do rozworu ścięgnistego przywodzicieli
+tętnica podkolanowa | a. poplitea | od rozworu ścięgnistego przywodzicieli do łuku ścięgnistego m. płaszczkowatego; tam dzieli się na t. piszczelową przednią i tylną
+> t-bz | Tętnica biodrowa zewnętrzna | gałęzie | s. 415–418 | baza, kolej
+tętnica nabrzuszna dolna | a. epigastrica inferior |
+tętnica głęboka okalająca biodro | a. circumflexa ilium profunda |
+> t-udowa | Tętnica udowa | gałęzie | s. 420–430 | baza, kolej
+tętnica nabrzuszna powierzchowna | a. epigastrica superficialis | skórna
+tętnica powierzchowna okalająca biodro | a. circumflexa ilium superficialis | skórna
+tętnice sromowe zewnętrzne | aa. pudendae externae | skórne; 2–3
+tętnica głęboka uda | a. profunda femoris | główna gałąź; → okalające udo, przeszywające
+tętnica zstępująca kolana | a. genus descendens | w kanale przywodzicieli
+> t-podkol | Tętnica podkolanowa | gałęzie | s. 432–436 | baza, kolej
+tętnica górna przyśrodkowa kolana | a. genus superior medialis | tętnica kolana (stawowa)
+tętnica górna boczna kolana | a. genus superior lateralis | tętnica kolana (stawowa)
+tętnica środkowa kolana | a. genus media | tętnica kolana (stawowa); nieparzysta
+tętnica dolna przyśrodkowa kolana | a. genus inferior medialis | tętnica kolana (stawowa)
+tętnica dolna boczna kolana | a. genus inferior lateralis | tętnica kolana (stawowa)
+gałęzie mięśniowe górne | rr. musculares superiores | mięśniowe
+tętnice łydkowe | aa. surales | mięśniowe
+tętnica piszczelowa przednia | a. tibialis anterior | końcowa; → tętnica grzbietowa stopy
+tętnica piszczelowa tylna | a. tibialis posterior | końcowa; → tętnice podeszwowe
+> t-pp | Tętnica piszczelowa przednia | gałęzie | s. 438–439, 443 | kolej
+tętnica wsteczna piszczelowa tylna | a. recurrens tibialis posterior | do sieci stawowej kolana
+tętnica wsteczna piszczelowa przednia | a. recurrens tibialis anterior | do sieci stawowej kolana
+gałęzie mięśniowe | rr. musculares |
+tętnica kostkowa przednia boczna | a. malleolaris anterior lateralis |
+tętnica kostkowa przednia przyśrodkowa | a. malleolaris anterior medialis |
+tętnica grzbietowa stopy | a. dorsalis pedis | końcowa
+> t-pt | Tętnica piszczelowa tylna | gałęzie | s. 439–442 | baza, kolej
+gałąź okalająca strzałkę | r. circumflexus fibulae | z górnego odcinka
+tętnica strzałkowa | a. peronea | główna gałąź
+tętnica odżywcza piszczeli | a. nutricia tibiae | z górnego odcinka
+gałęzie mięśniowe | rr. musculares |
+gałąź kostki przyśrodkowej | r. malleolaris medialis | z dolnego odcinka
+gałęzie piętowe | rr. calcanei | z dolnego odcinka
+tętnica podeszwowa przyśrodkowa | a. plantaris medialis | końcowa
+tętnica podeszwowa boczna | a. plantaris lateralis | końcowa; tworzy łuk podeszwowy
+> t-grzb-stopy | Tętnica grzbietowa stopy | gałęzie | s. 444–447 | kolej
+tętnice przyśrodkowe stępu | aa. tarseae mediales | boczne
+tętnica boczna stępu | a. tarsea lateralis | boczna
+tętnica łukowata | a. arcuata | boczna; → tt. grzbietowe śródstopia
+tętnica grzbietowa I śródstopia | a. metatarsea dorsalis I | końcowa
+gałąź podeszwowa głęboka | r. plantaris profundus | końcowa; do łuku podeszwowego
+> t-luk-podeszw | Łuk podeszwowy | gałęzie | s. 449–453 |
+gałęzie tylne | | do kości, stawów i mięśni stępu
+tętnice podeszwowe śródstopia | aa. metatarseae plantares | gałęzie przednie; cztery
+tętnice podeszwowe palców | aa. digitales plantares | z rozdwojenia tętnic podeszwowych śródstopia
+§ zyly | Żyły i krążenia | w | Żyła główna i jej dopływy; krążenie wrotne i płodowe; chłonka.
+@ z-glowne | Żyły główne i żyły klatki piersiowej | venae cavae, venae thoracis
+> z-vcs | Żyła główna górna | z czego powstaje i dopływy | s. 460, 501–502 | baza
+żyła ramienno-głowowa prawa | v. brachiocephalica dextra | korzeń
+żyła ramienno-głowowa lewa | v. brachiocephalica sinistra | korzeń
+żyła nieparzysta | v. azygos | jedyny większy dopływ; tuż powyżej osierdzia
+żyły osierdziowe | vv. pericardiacae | drobne
+żyły śródpiersiowe przednie | vv. mediastinales | drobne
+żyły grasicze | vv. thymicae | drobne
+żyła tarczowa najniższa prawa | v. thyroidea ima | czasem tutaj
+jedna z żył międzyżebrowych | | czasem tutaj
+żyła piersiowa wewnętrzna prawa | v. thoracica interna | czasem tutaj, rzadko; zwykle → ramienno-głowowa prawa
+> z-brc | Żyła ramienno-głowowa | z czego powstaje i dopływy | s. 486–487, 502–504 | baza
+żyła szyjna wewnętrzna | v. jugularis interna | korzeń
+żyła podobojczykowa | v. subclavia | korzeń
+żyła tarczowa dolna | v. thyroidea inferior | z szyi; lewa → ramienno-głowowa lewa, prawa → kąt połączenia obu ramienno-głowowych
+żyły tarczowe najniższe | vv. thyroideae imae | z szyi; 2–3, do lewej
+żyła kręgowa | v. vertebralis | z szyi; często wspólnie z szyjną głęboką
+żyła szyjna głęboka | v. cervicalis profunda | z szyi
+żyły osierdziowo-przeponowe | vv. pericardiacophrenicae | z klatki piersiowej; po dwie przy tętnicy
+żyły grasicze | vv. thymicae | z klatki piersiowej; drobne
+żyły osierdziowe | vv. pericardiacae | z klatki piersiowej; drobne
+żyły śródpiersiowe | vv. mediastinales | z klatki piersiowej; drobne
+żyły oskrzelowe | vv. bronchiales | z klatki piersiowej; drobne
+żyły tchawicze | vv. tracheales | z klatki piersiowej; drobne
+żyły przełykowe | vv. esophageae | z klatki piersiowej; drobne
+żyła piersiowa wewnętrzna | v. thoracica interna | z klatki piersiowej
+żyła międzyżebrowa górna | v. intercostalis superior | z klatki piersiowej; lewa → ramienno-głowowa lewa; prawa → ramienno-głowowa prawa albo nieparzysta
+żyła szyjna zewnętrzna | v. jugularis externa | czasem tutaj; zwykle → podobojczykowa
+żyła nadłopatkowa | v. suprascapularis | czasem tutaj; zwykle → szyjna zewnętrzna
+> z-piers-w | Żyła piersiowa wewnętrzna | z czego powstaje i dopływy | s. 503–504 |
+żyły nabrzuszne górne | vv. epigastricae superiores | korzeń
+żyły mięśniowo-przeponowe | vv. musculophrenicae | korzeń
+żyły międzyżebrowe przednie | vv. intercostales anteriores | 9–10; część przez żyły mięśniowo-przeponowe
+gałęzie przeszywające | rr. perforantes |
+gałęzie mostkowe | rr. sternales |
+> z-az | Żyła nieparzysta | z czego powstaje i dopływy | s. 506–509 | baza
+żyła lędźwiowa wstępująca prawa | v. lumbalis ascendens | korzeń zewnętrzny, stały
+żyła przeponowa | v. phrenica | ścienna; towarzyszy tętnicy przeponowej górnej
+żyły międzyżebrowe tylne prawe | vv. intercostales posteriores dextrae | ścienne; IV–XI
+żyła podżebrowa prawa | v. subcostalis dextra | ścienna
+żyła międzyżebrowa górna prawa | v. intercostalis superior dextra | ścienna; z 3 (4) górnych przestrzeni; tu albo → ramienno-głowowa prawa
+żyły przełykowe | vv. esophageae | trzewne
+żyły oskrzelowe | vv. bronchiales | trzewne
+żyły osierdziowe | vv. pericardiacae | trzewne
+żyły śródpiersiowe | vv. mediastinales | trzewne
+żyła nieparzysta krótka | v. hemiazygos | z lewej strony; największy dopływ
+żyła nieparzysta krótka dodatkowa | v. hemiazygos accessoria | z lewej strony; tu albo → nieparzysta krótka
+gałązka od żyły głównej dolnej albo nerkowej | | korzeń wewnętrzny, niestały
+żyły międzyżebrowe tylne lewe | vv. intercostales posteriores sinistrae | czasem tutaj, wprost; zwykle → nieparzysta krótka i krótka dodatkowa
+> z-hemi | Żyła nieparzysta krótka | z czego powstaje i dopływy | s. 507–508 | baza
+żyła lędźwiowa wstępująca lewa | v. lumbalis ascendens | korzeń stały
+żyły międzyżebrowe tylne lewe | vv. intercostales posteriores sinistrae | ścienne; kilka dolnych
+żyła podżebrowa lewa | v. subcostalis sinistra | ścienna
+żyły przełykowe | vv. esophageae | trzewne
+żyły oskrzelowe | vv. bronchiales | trzewne
+żyły osierdziowe | vv. pericardiacae | trzewne
+żyły śródpiersiowe | vv. mediastinales | trzewne
+żyła nieparzysta krótka dodatkowa | v. hemiazygos accessoria | tu albo wprost → nieparzysta
+gałąź od żyły nerkowej lewej | | drugi korzeń; częsty, ale niestały
+> z-hemi-acc | Żyła nieparzysta krótka dodatkowa | dopływy | s. 504, 508 | baza
+żyły międzyżebrowe tylne lewe | vv. intercostales posteriores sinistrae | ścienne; kilka górnych
+żyła międzyżebrowa górna lewa | v. intercostalis superior sinistra | ścienna; połączenie, główne ujście → ramienno-głowowa lewa
+żyły oskrzelowe | vv. bronchiales | trzewne
+żyły śródpiersiowe | vv. mediastinales | trzewne
+@ z-glowa | Głowa i szyja | caput et collum
+> z-ji | Żyła szyjna wewnętrzna | z czego powstaje i dopływy | s. 482, 485–487, 493 | baza, kolej
+zatoka esowata | sinus sigmoideus | początek; opuszka górna
+zatoka potyliczna | sinus occipitalis | do opuszki górnej; częściowo
+splot żylny kanału nerwu podjęzykowego | plexus venosus canalis hypoglossi | do opuszki górnej
+żyła kanalika ślimaka | v. canaliculi cochleae | do opuszki górnej
+zatoka skalista dolna | sinus petrosus inferior | tuż poniżej opuszki górnej
+żyła potyliczna | v. occipitalis | na szyi; częściowo, reszta → szyjna zewnętrzna
+żyły gardłowe | vv. pharyngeae | na szyi
+żyła językowa | v. lingualis | na szyi
+żyła twarzowa | v. facialis | na szyi
+żyły tarczowe górne | vv. thyroideae superiores | na szyi; górna przyjmuje żyłę krtaniową górną
+żyła tarczowa środkowa | v. thyroidea media | niestała
+żyła tarczowa dolna | v. thyroidea inferior | czasem tutaj; też → ramienno-głowowa
+żyła szyjna zewnętrzna | v. jugularis externa | czasem tutaj; zwykle → podobojczykowa
+> z-je | Żyła szyjna zewnętrzna | z czego powstaje i dopływy | s. 479–480 | baza, kolej
+żyła uszna tylna | v. auricularis posterior | korzeń tylny
+żyła potyliczna | v. occipitalis | korzeń tylny; częściowo, reszta → szyjna wewnętrzna
+gałąź od żyły zażuchwowej | | korzeń przedni
+żyły poprzeczne szyi | vv. transversae colli |
+żyła nadłopatkowa | v. suprascapularis | do końcowego odcinka
+żyła szyjna przednia | v. jugularis anterior | w pobliżu końca; tu albo → podobojczykowa
+> z-podob | Żyła podobojczykowa | z czego powstaje i dopływy | s. 479–482, 491–493 |
+żyła pachowa | v. axillaris | początek; granica: zewnętrzny brzeg I żebra
+żyła szyjna zewnętrzna | v. jugularis externa | przeważnie tutaj
+żyła szyjna przednia | v. jugularis anterior | tu albo → szyjna zewnętrzna
+żyły poprzeczne szyi | vv. transversae colli | czasem tutaj; też → szyjna zewnętrzna
+żyła nadłopatkowa | v. suprascapularis | czasem tutaj; zwykle → szyjna zewnętrzna
+żyła międzyżebrowa najwyższa | | czasem tutaj
+żyła kręgowa | v. vertebralis | czasem tutaj; zwykle → ramienno-głowowa
+żyła szyjna głęboka | v. cervicalis profunda | czasem tutaj; zwykle → ramienno-głowowa
+żyła piersiowa wewnętrzna | v. thoracica interna | czasem tutaj; zwykle → ramienno-głowowa
+żyła piersiowo-barkowa | v. thoracoacromialis | czasem tutaj (odmiana); zwykle → odpromieniowa
+> z-kregowa | Żyła kręgowa | z czego powstaje i dopływy | s. 481–482 |
+splot żylny podpotyliczny | plexus venosus suboccipitalis | początek
+gałęzie rdzeniowe | rr. spinales | ze splotów kręgowych wewnętrznych
+gałęzie mięśniowe | rr. musculares | z głębokich mięśni karku
+żyła kręgowa przednia | v. vertebralis anterior | do dolnej części
+> z-szyjna-gl | Żyła szyjna głęboka | z czego powstaje i dopływy | s. 482 |
+splot żylny podpotyliczny | plexus venosus suboccipitalis | początek
+splot żylny kręgowy zewnętrzny | plexus venosi vertebrales externi | liczne gałązki
+żyły głębokich mięśni karku | |
+@ z-brzuch | Brzuch i miednica | abdomen et pelvis
+> z-vci | Żyła główna dolna | z czego powstaje i dopływy | s. 526, 528–530 | baza, kolej
+żyły biodrowe wspólne | vv. iliacae communes | korzenie
+żyły lędźwiowe | vv. lumbales | ścienne; zwykle po 4 z każdej strony
+żyły przeponowe dolne | vv. phrenicae inferiores | ścienne; lewa często → nerkowa lewa albo nadnerczowa lewa
+żyła jądrowa albo jajnikowa prawa | v. testicularis / ovarica dextra | trzewna; lewa → nerkowa lewa
+żyły nerkowe | vv. renales | trzewne
+żyła nadnerczowa prawa | v. suprarenalis dextra | trzewna; lewa → nerkowa lewa
+żyły wątrobowe | vv. hepaticae | trzewne; tuż pod przeponą, małe żyły płata ogoniastego nieco niżej
+> z-watrobowe | Żyły wątrobowe | ile ich jest i skąd zbierają krew | s. 529 | baza
+żyła wątrobowa prawa | | z płata prawego
+żyła wątrobowa lewa | | jedna albo dwie; z płata lewego i czworobocznego
+żyły płata ogoniastego | | kilka małych; zwykle osobno do żyły głównej dolnej
+> z-nerkowe | Żyła nerkowa | z czego powstaje i dopływy, także tylko lewej | s. 528–530 |
+gałęzie z miąższu nerki | | 5–6; łączą się we wnęce nerki
+gałęzie z torebki tłuszczowej nerki | | prawa i lewa
+gałęzie z moczowodu | | prawa i lewa
+żyła nadnerczowa lewa | v. suprarenalis sinistra | tylko lewa; prawa → główna dolna
+żyła jądrowa albo jajnikowa lewa | v. testicularis / ovarica sinistra | tylko lewa; prawa → główna dolna
+żyła przeponowa dolna lewa | v. phrenica inferior sinistra | czasem tutaj, tylko lewa; zwykle → główna dolna
+> z-bwsp | Żyła biodrowa wspólna | z czego powstaje i dopływy | s. 530–531, 533–534 |
+żyła biodrowa zewnętrzna | v. iliaca externa | korzeń
+żyła biodrowa wewnętrzna | v. iliaca interna | korzeń
+żyła krzyżowa pośrodkowa | v. sacralis mediana | nieparzysta; tylko do lewej, stała
+żyła biodrowo-lędźwiowa | v. iliolumbalis | równie często tu, jak → biodrowa wewnętrzna
+żyły krzyżowe boczne | vv. sacrales laterales | czasem tutaj; zwykle → biodrowa wewnętrzna
+żyła lędźwiowa wstępująca | v. lumbalis ascendens | czasem tutaj; połączenie
+> z-bz | Żyła biodrowa zewnętrzna | z czego powstaje i dopływy | s. 531–532, 534 |
+żyła udowa | v. femoralis | początek; granica: więzadło pachwinowe
+żyła głęboka okalająca biodro | v. circumflexa ilium profunda | w pobliżu początku
+żyła nabrzuszna dolna | v. epigastrica inferior | w pobliżu początku; przyjmuje żyłę dźwigacza jądra
+żyła zasłonowa | v. obturatoria | czasem tutaj (żylny wieniec śmierci); zwykle → biodrowa wewnętrzna
+> z-bw | Żyła biodrowa wewnętrzna | dopływy ścienne i trzewne | s. 533–536 |
+żyła biodrowo-lędźwiowa | v. iliolumbalis | ścienna; równie często → biodrowa wspólna
+żyły krzyżowe boczne | vv. sacrales laterales | ścienne; zwykle 2
+żyły pośladkowe górne | vv. gluteae superiores | ścienne
+żyły pośladkowe dolne | vv. gluteae inferiores | ścienne
+żyły zasłonowe | vv. obturatoriae | ścienne
+żyła sromowa wewnętrzna | v. pudenda interna | trzewna; jedyna bez splotu
+żyły odbytnicze środkowe | vv. rectales mediae | trzewne; ze splotu odbytniczego
+żyły pęcherzowe | vv. vesicales | trzewne; ze splotu pęcherzowego
+gałęzie splotu sterczowego | plexus prostaticus | trzewne, u mężczyzny; tu wprost albo przez żyły pęcherzowe
+żyły maciczne | vv. uterinae | trzewne, u kobiety; ze splotu macicznego
+żyły pochwowe | | trzewne, u kobiety; ze splotu pochwowego; tu wprost albo przez żyły maciczne
+@ z-konczyny | Kończyny | membra
+> z-kg | Żyły powierzchowne kończyny górnej | wymienić | s. 494–500 | baza
+łuki żylne grzbietowe palców | arcus venosi digitales dorsales | palce
+łuki żylne dłoniowe palców | arcus venosi digitales palmares | palce; sąsiednie łączy żyła międzypalcowa
+żyły międzygłowowe | vv. intercapitales | palce; z dłoni na grzbiet
+sieć żylna grzbietowa ręki | rete venosum dorsale manus | ręka; początek głównych żył
+żyły grzbietowe śródręcza | vv. metacarpeae dorsales | ręka; zwykle 4
+łuk żylny grzbietowy śródręcza | arcus venosus metacarpi dorsalis | ręka
+żyła odpromieniowa kciuka | v. cephalica pollicis | ręka; brzeżna → odpromieniowa
+żyła odłokciowa palca małego | v. salvatella | ręka; brzeżna → odłokciowa
+sieć żylna skórna dłoni | | ręka
+żyła odpromieniowa | v. cephalica | przedramię i ramię → żyła pachowa; tuż przed ujściem przyjmuje piersiowo-barkową
+żyła odłokciowa | v. basilica | przedramię i ramię → jedna z żył ramiennych
+żyła pośrodkowa przedramienia | v. mediana antebrachii | przedramię
+żyła pośrodkowa łokcia | v. mediana cubiti | zgięcie łokciowe; z odpromieniowej → odłokciowa
+żyła pośrodkowa głęboka łokcia | v. mediana cubiti profunda | zgięcie łokciowe; łączy z żyłami głębokimi
+żyła odpromieniowa dodatkowa | v. cephalica accessoria | przedramię → odpromieniowa; niestała
+żyła odłokciowa tylna przedramienia | v. basilica antebrachii posterior | przedramię → odłokciowa; niestała
+żyła pośrodkowa odpromieniowa | v. mediana cephalica | zgięcie łokciowe → odpromieniowa; niestała
+żyła pośrodkowa odłokciowa | v. mediana basilica | zgięcie łokciowe → odłokciowa; niestała
+> z-sm | Żyła odpiszczelowa | z czego powstaje i dopływy | s. 504, 514, 522–524 | baza, kolej
+żyła brzeżna przyśrodkowa | v. marginalis medialis | początek
+żyły powierzchowne stopy | | na stopie; z sieci grzbietowej i podeszwowej oraz przyśrodkowej okolicy piętowej
+gałęzie głębokie od żył podeszwowych przyśrodkowych | | na stopie
+żyły powierzchowne przednio-przyśrodkowej strony goleni | | na goleni
+żyły odżywcze piszczeli | | na goleni
+żyły przeszywające mięśniowe | vv. perforantes | na goleni
+żyły powierzchowne przedniej strony uda | | na udzie
+żyła odpiszczelowa dodatkowa | v. saphena accessoria | na udzie; jedna albo kilka
+żyła nabrzuszna powierzchowna | v. epigastrica superficialis | przy ujściu; tu albo → udowa
+żyła okalająca biodro powierzchowna | v. circumflexa ilium superficialis | przy ujściu; tu albo → udowa
+żyły sromowe zewnętrzne | vv. pudendae externae | przy ujściu; tu albo → udowa
+żyły piersiowo-nabrzuszne | vv. thoracoepigastricae | czasem tutaj; też → nabrzuszna powierzchowna
+> z-sp | Żyła odstrzałkowa | z czego powstaje i dopływy | s. 524–525 | baza, kolej
+żyła brzeżna boczna | v. marginalis lateralis | początek
+żyły powierzchowne bocznego brzegu stopy i sieć żylna piętowa | rete venosum calcaneum | na stopie
+gałęzie głębokie od żył podeszwowych bocznych | | na stopie
+żyły powierzchowne tylno-bocznej strony goleni | | na goleni
+żyła udowo-podkolanowa | v. femoropoplitea | w dole podkolanowym
+> z-gol | Żyły głębokie goleni | wymienić | s. 515 | baza
+żyły piszczelowe przednie | vv. tibiales anteriores | → żyła podkolanowa
+żyły piszczelowe tylne | vv. tibiales posteriores | → żyła podkolanowa
+żyły strzałkowe | vv. peroneae | → jedna z żył piszczelowych tylnych
+@ z-krazenia | Krążenie wrotne, płodowe, chłonka | 
+> z-wrotna | Żyła wrotna | korzenie i dopływy | s. 537–542 | baza
+żyła krezkowa górna | v. mesenterica superior | korzeń; największy
+żyła śledzionowa | v. lienalis | korzeń
+żyła krezkowa dolna | v. mesenterica inferior | korzeń; zwykle przez żyłę śledzionową
+żyła żołądkowa lewa | v. gastrica sinistra | do pnia
+żyła żołądkowa prawa | v. gastrica dextra | do pnia
+żyła przedodźwiernikowa | v. prepylorica | do pnia; bywa, że → żołądkowo-sieciowa prawa
+żyła trzustkowo-dwunastnicza górna tylna | v. pancreaticoduodenalis superior posterior | do pnia
+żyła pępkowa | v. umbilicalis | do lewej gałęzi; tylko u płodu
+żyły przypępkowe | vv. paraumbilicales | do lewej gałęzi, część wprost do wątroby
+żyła pęcherzykowa | v. cystica | czasem tutaj (ok. 10%); zwykle wprost do wątroby
+> z-krezk-g | Żyła krezkowa górna | dopływy | s. 538–539 |
+żyły jelita czczego i krętego | vv. jejunales et ilei |
+żyła krętniczo-okrężnicza | v. ileocolica | z żyłą wyrostka robaczkowego
+żyła okrężnicza prawa | v. colica dextra |
+żyła okrężnicza środkowa | v. colica media | nieraz wspólnym pniem z żołądkowo-sieciową prawą
+żyły trzustkowe | vv. pancreaticae | drobne
+żyła żołądkowo-sieciowa prawa | v. gastroepiploica dextra | przyjmuje trzustkowo-dwunastniczą górną przednią
+żyła trzustkowo-dwunastnicza dolna | v. pancreaticoduodenalis inferior |
+żyła krezkowa dolna | v. mesenterica inferior | czasem tutaj; zwykle → śledzionowa
+> z-sledz | Żyła śledzionowa | z czego powstaje i dopływy | s. 538–540 |
+żyły wnęki śledziony | | początek; 5–6
+żyły trzustkowe | vv. pancreaticae |
+żyły żołądkowe krótkie | vv. gastricae breves |
+żyła żołądkowo-sieciowa lewa | v. gastroepiploica sinistra |
+żyła krezkowa dolna | v. mesenterica inferior | przeważnie tutaj, blisko żyły wrotnej
+żyła żołądkowa lewa | v. gastrica sinistra | czasem tutaj; zwykle → wrotna
+> z-krezk-d | Żyła krezkowa dolna | z czego powstaje i dopływy | s. 539 | kolej
+żyła odbytnicza górna | v. rectalis superior | początek
+żyły okrężnicy esowatej | vv. sigmoideae |
+żyła okrężnicza lewa | v. colica sinistra |
+> z-zesp | Zespolenia żyły wrotnej z żyłami głównymi | gdzie i między czym | s. 543 | baza
+przełyk | | żyła żołądkowa lewa ↔ dolne żyły przełykowe → żyły nieparzyste; także ↔ żyły przeponowe → główna dolna
+odbytnica | | żyła odbytnicza górna ↔ żyły odbytnicze środkowe i dolne → biodrowa wewnętrzna
+okolica pępka | | żyły przypępkowe ↔ żyły skórne, piersiowo-nabrzuszne i nabrzuszne (powierzchowna, górna, dolna)
+przestrzeń zaotrzewnowa | | żyły okrężnicy wstępującej i zstępującej oraz dwunastnicy ↔ żyły zaotrzewnowe → nerkowe, jądrowe albo jajnikowe
+> z-plod | Krążenie płodowe | połączenia po kolei | s. 458–459 | baza
+żyła pępkowa | v. umbilicalis | łożysko → lewa gałąź żyły wrotnej
+przewód żylny | ductus venosus | mniejszy strumień, wprost → żyła główna dolna
+otwór owalny | foramen ovale | prawy → lewy przedsionek
+przewód tętniczy | ductus arteriosus | pień płucny → aorta
+tętnice pępkowe | aa. umbilicales | od tętnic biodrowych wewnętrznych → łożysko
+> z-pozost | Pozostałości krążenia płodowego | co po czym zostaje | s. 458–459, 540, 542 | baza
+więzadło obłe wątroby | lig. teres hepatis | po żyle pępkowej; końcowy odcinek zwykle drożny
+więzadło żylne | lig. venosum | po przewodzie żylnym
+dół owalny | fossa ovalis | po otworze owalnym
+więzadło tętnicze | lig. arteriosum | po przewodzie tętniczym
+więzadła pępkowe przyśrodkowe | ligg. umbilicalia medialia | po tętnicach pępkowych; u Bochenka: „boczne”
+> z-ductus | Przewód piersiowy | korzenie i dopływy | s. 554–563, 586–587 | baza
+pień lędźwiowy prawy | truncus lumbalis dexter | korzeń
+pień lędźwiowy lewy | truncus lumbalis sinister | korzeń
+pnie jelitowe | trunci intestinales | 2–3; do początku przewodu albo do pnia lędźwiowego
+naczynia z węzłów międzyżebrowych tylnych | | prawych i lewych
+pień oskrzelowo-śródpiersiowy tylny lewy | truncus bronchomediastinalis posterior | znacznie poniżej kąta żylnego
+pień szyjny lewy | truncus jugularis sinister | przy ujściu
+pień podobojczykowy lewy | truncus subclavius sinister | przy ujściu
+pień oskrzelowo-śródpiersiowy przedni lewy | truncus bronchomediastinalis anterior | przy ujściu
+> z-kat | Kąt żylny | jakie żyły go tworzą i co do niego uchodzi | s. 502, 554–555, 563–564 | baza
+żyła szyjna wewnętrzna | v. jugularis interna | tworzy kąt
+żyła podobojczykowa | v. subclavia | tworzy kąt
+przewód piersiowy | ductus thoracicus | do lewego
+pień szyjny prawy | truncus jugularis dexter | do prawego
+pień podobojczykowy prawy | truncus subclavius dexter | do prawego
+pień oskrzelowo-śródpiersiowy przedni prawy | truncus bronchomediastinalis anterior | do prawego
+pień oskrzelowo-śródpiersiowy tylny prawy | truncus bronchomediastinalis posterior | do prawego
+przewód chłonny prawy | ductus lymphaticus dexter | do prawego; niestały (ok. 1/5 osób), zbiera wtedy pnie prawej strony
+§ oddech | Układ oddechowy | s | Nos, krtań, płuca i opłucna.
+@ o-nos | Jama nosowa | cavum nasi
+> o-sciana | Ściana boczna jamy nosowej | twory
+małżowina nosowa dolna | concha nasalis inferior |
+małżowina nosowa środkowa | concha nasalis media |
+małżowina nosowa górna | concha nasalis superior |
+przewód nosowy dolny | meatus nasi inferior |
+przewód nosowy środkowy | meatus nasi medius |
+przewód nosowy górny | meatus nasi superior |
+zachyłek klinowo-sitowy | recessus sphenoethmoidalis |
+przewód nosowy wspólny | meatus nasi communis | między małżowinami a przegrodą
+przewód nosowo-gardłowy | meatus nasopharyngeus | z tyłu, do nozdrzy tylnych
+rowek nosowo-gardłowy | sulcus nasalis posterior | boczna granica tego przewodu
+otwór klinowo-podniebienny | foramen sphenopalatinum | przed górnym końcem rowka
+grobla nosa | agger nasi | przed nasadą małżowiny środkowej
+przedsionek przewodu środkowego | atrium meatus medii | poniżej grobli nosa
+rowek węchowy | sulcus olfactorius | przed groblą nosa, ku sklepieniu
+fałd łzowy | plica lacrimalis | przewód dolny, przy ujściu przewodu nosowo-łzowego
+zachyłek przedni przewodu środkowego | recessus anterior | przewód środkowy
+puszka sitowa | bulla ethmoidalis | przewód środkowy
+wyrostek haczykowaty | processus uncinatus | przewód środkowy
+rozwór półksiężycowaty | hiatus semilunaris | między puszką a wyrostkiem
+lejek sitowy | infundibulum ethmoidale | w głębi rozworu półksiężycowatego
+ciemiączko nosowe przednie | fonticulus nasalis anterior | przewód środkowy; mniejsze
+ciemiączko nosowe tylne | fonticulus nasalis posterior | przewód środkowy; większe
+małżowina nosowa najwyższa | concha nasalis suprema | niestała (ok. 60%)
+przewód nosowy najwyższy | meatus nasi supremus | niestały; pod małżowiną najwyższą
+otwór dodatkowy zatoki szczękowej | foramen accessorium | niestały; częściej w ciemiączku tylnym
+> o-ujscia | Zatoki przynosowe | dokąd uchodzą
+zatoka szczękowa | sinus maxillaris | → lejek sitowy → rozwór półksiężycowaty, przewód nosowy środkowy
+zatoka czołowa | sinus frontalis | → przewód nosowy środkowy: przez lejek sitowy albo do zachyłka przedniego
+komórki sitowe przednie | cellulae ethmoidales anteriores | → przewód nosowy środkowy: zachyłek przedni, lejek sitowy, okolica puszki sitowej
+komórki sitowe tylne | cellulae ethmoidales posteriores | → przewód nosowy górny, często też najwyższy
+zatoka klinowa | sinus sphenoidalis | → zachyłek klinowo-sitowy
+przewód nosowo-łzowy | ductus nasolacrimalis | → przewód nosowy dolny
+> o-tnos | Jama nosowa | tętnice
+tętnica sitowa przednia | a. ethmoidalis anterior | od t. ocznej
+tętnica sitowa tylna | a. ethmoidalis posterior | od t. ocznej
+tętnica klinowo-podniebienna | a. sphenopalatina | od t. szczękowej
+tętnice nosowe tylne boczne | aa. nasales posteriores laterales | od t. klinowo-podniebiennej
+tętnice nosowe tylne przegrody | | od t. klinowo-podniebiennej; zespolenie z t. podniebienną większą
+@ o-krtan | Krtań | larynx
+> o-chrz | Chrząstki krtani | nieparzyste i parzyste
+chrząstka tarczowata | cartilago thyroidea | nieparzysta
+chrząstka pierścieniowata | cartilago cricoidea | nieparzysta
+chrząstka nagłośniowa | cartilago epiglottica | nieparzysta
+chrząstka nalewkowata | cartilago arytenoidea | parzysta
+chrząstka rożkowata | cartilago corniculata | parzysta
+chrząstka klinowata | cartilago cuneiformis | parzysta; niestała
+chrząstki trzeszczkowate obok nalewkowatych | cartilagines sesamoideae | parzyste; niestałe; bocznie od podstawy
+chrząstka trzeszczkowata między nalewkowatymi | cartilago procricoidea | nieparzysta; niestała
+chrząstka trzeszczkowata więzadła głosowego | cartilago sesamoidea | parzysta; niestała
+chrząstki ziarnowate | cartilagines triticeae | parzyste; niestałe, ale obecne prawie zawsze; w więzadłach tarczowo-gnykowych bocznych
+> o-mm | Mięśnie krtani | według czynności
+mięsień pierścienno-nalewkowy tylny | m. cricoarytenoideus posterior | jedyny rozwieracz szpary głośni
+mięsień pierścienno-nalewkowy boczny | m. cricoarytenoideus lateralis | zwieracz
+mięsień tarczowo-nalewkowy | m. thyroarytenoideus | zwieracz; trzy części: zewnętrzna, głosowa i przedsionkowa
+mięsień głosowy | m. vocalis | część tarczowo-nalewkowego; zwiera szparę i napina wargi głosowe
+mięsień przedsionkowy (kieszonki krtaniowej) | m. ventricularis | część tarczowo-nalewkowego; przytłumia dźwięki
+mięsień nalewkowy poprzeczny | m. arytenoideus transversus | zwieracz; jedyny nieparzysty
+mięsień nalewkowy skośny | m. arytenoideus obliquus | zwieracz
+mięsień pierścienno-tarczowy | m. cricothyroideus | napina wargi głosowe; część prosta i skośna
+mięsień tarczowo-nagłośniowy | m. thyroepiglotticus | wejście do krtani
+mięsień nalewkowo-nagłośniowy | m. aryepiglotticus | wejście do krtani
+mięśnie nadgnykowe | | zewnętrzne; unoszą krtań
+mięśnie podgnykowe | | zewnętrzne; obniżają krtań
+zwieracz dolny gardła | m. constrictor pharyngis inferior | zewnętrzny; przesuwa krtań nieco ku tyłowi
+mięsień pierścienno-nagłośniowy | m. cricoepiglotticus | niestały; wejście do krtani
+mięsień tarczowo-nalewkowo-nagłośniowy | m. thyroaryepiglotticus | niestały; wejście do krtani
+mięsień rogowo-pierścienny | m. ceratocricoideus | niestały; odszczepiony od pierścienno-nalewkowego tylnego
+pasmo od rogu dolnego do wyrostka mięśniowego | m. ceratoarytenoideus | niestałe; przy pierścienno-nalewkowym tylnym
+mięsień tarczowy poprzeczny | m. thyroideus transversus | niestały; pozostałość zwieracza zewnętrznego
+> o-pietra | Jama krtani | piętra
+przedsionek krtani | vestibulum laryngis | do fałdów przedsionkowych
+jama pośrednia krtani | | między fałdami; kieszonka krtaniowa
+jama podgłośniowa | cavum infraglotticum | do pierwszej chrząstki tchawiczej
+> o-tkrt | Krtań | tętnice
+tętnica krtaniowa górna | a. laryngea superior | od t. tarczowej górnej
+gałąź pierścienno-tarczowa | r. cricothyroideus | od t. tarczowej górnej
+tętnica krtaniowa dolna | a. laryngea inferior | od t. tarczowej dolnej
+@ o-pluca | Płuca i opłucna | pulmones, pleura
+> o-segp | Płuco prawe | segmenty 1–10
+szczytowy | segmentum apicale | płat górny
+tylny | segmentum posterius | płat górny
+przedni | segmentum anterius | płat górny
+boczny | segmentum laterale | płat środkowy
+przyśrodkowy | segmentum mediale | płat środkowy
+górny | segmentum superius | płat dolny
+podstawny przyśrodkowy | segmentum basale mediale | płat dolny
+podstawny przedni | segmentum basale anterius | płat dolny
+podstawny boczny | segmentum basale laterale | płat dolny
+podstawny tylny | segmentum basale posterius | płat dolny
+podgórny | segmentum subsuperius | niestały; płat dolny, bez numeru
+> o-segl | Płuco lewe | segmenty płata górnego
+szczytowy | segmentum apicale | 1
+tylny | segmentum posterius | 2
+przedni | segmentum anterius | 3
+języczkowy górny | segmentum lingulare superius | 4
+języczkowy dolny | segmentum lingulare inferius | 5
+> o-segld | Płuco lewe | segmenty płata dolnego | 113–114 | baza
+górny | segmentum superius | 6
+podstawny przedni | segmentum basale anterius | 8
+podstawny boczny | segmentum basale laterale | 9
+podstawny tylny | segmentum basale posterius | 10
+podstawny przyśrodkowy | segmentum basale mediale | 7; niestały – mniejszy niż po prawej, wg części autorów go brak
+podgórny | segmentum subsuperius | niestały; bez numeru
+> o-korzen | Korzeń płuca | składniki
+oskrzele główne | bronchus principalis | najbardziej z tyłu
+tętnica płucna | a. pulmonalis | pośrodku
+żyły płucne | vv. pulmonales | dwie; górna najbardziej z przodu, dolna najniżej
+gałęzie i żyły oskrzelowe | rr. et vv. bronchiales |
+naczynia i węzły chłonne | |
+splot płucny | plexus pulmonalis |
+tkanka łączna | | otacza pozostałe składniki
+> o-unacz | Unaczynienie płuc | czynnościowe i odżywcze
+pień płucny | truncus pulmonalis | czynnościowe
+tętnica płucna prawa | a. pulmonalis dextra | czynnościowe
+tętnica płucna lewa | a. pulmonalis sinistra | czynnościowe
+żyły płucne | vv. pulmonales | czynnościowe, cztery: górna i dolna z każdej strony
+gałęzie oskrzelowe | rr. bronchiales | odżywcze; tylne od aorty piersiowej, przednie od t. piersiowej wewnętrznej
+żyły oskrzelowe | vv. bronchiales | odżywcze; tylne do ż. nieparzystej i nieparzystej krótkiej, przednie do żż. ramienno-głowowych, dalsze od wnęki do żż. płucnych
+> o-opl | Opłucna ścienna | części
+opłucna żebrowa | pleura costalis |
+opłucna przeponowa | pleura diaphragmatica |
+opłucna śródpiersiowa | pleura mediastinalis |
+osklepek opłucnej | cupula pleurae |
+> o-zach | Opłucna | zachyłki
+zachyłek żebrowo-przeponowy | recessus costodiaphragmaticus | głębokość do 8–9 cm
+zachyłek przeponowo-śródpiersiowy | recessus phrenicomediastinalis |
+zachyłek żebrowo-śródpiersiowy przedni | recessus costomediastinalis anterior | za mostkiem
+zachyłek żebrowo-śródpiersiowy tylny | recessus costomediastinalis posterior | przed kręgosłupem; po prawej wyraźny (śródpiersiowo-kręgowy), po lewej zwykle bez szczeliny

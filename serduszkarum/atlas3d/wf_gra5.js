@@ -1,0 +1,19 @@
+export const meta = {
+  name: 'gra-scalenie',
+  description: 'Gra: scalenie całej trasy od ust do odbytu w jeden silnik (jeden Opus)',
+  phases: [{ title: 'Scalenie trasy (Opus, jeden agent)' }],
+}
+const T3 = '/tmp/claude-0/s/560123589124/scratchpad/t3d', S = '/tmp/claude-0/s/560123589124/scratchpad'
+const WSP = `Pisz po polsku. T3 = ${T3}, S = ${S}. PIERWSZA CZYNNOŚĆ: jeśli istnieje plik T3/STOP_NOWYCH, nie zaczynaj i zakończ z uwagą „nie zaczęte – STOP_NOWYCH”. Potem przeczytaj w całości T3/GRA.md (słowa użytkownika) i T3/BRIEF_GRA.md (kontrakt); jeśli istnieje T3/dziennik/GRA-<TWOJE ZLECENIE>.md, przejmij od miejsca przerwania. Zapisujesz tylko w T3/gra i dziennik; nic nie publikujesz.`
+const RAP = { type: 'object', additionalProperties: false, required: ['gotowe', 'niegotowe', 'watpliwosci', 'uwagi'], properties: { gotowe: { type: 'array', items: { type: 'string' } }, niegotowe: { type: 'array', items: { type: 'string' } }, watpliwosci: { type: 'array', items: { type: 'string' } }, uwagi: { type: 'string' } } }
+
+return await agent(`Jesteś „diamentowy generał”. TWOJE ZLECENIE: SCALENIE.\n${WSP}
+
+Scalasz całą grę w jedną: od ust do odbytu, bez jednego widocznego szwu, cięcia ani ekranu ładowania. To najważniejsza robota jednoosobowa: od teraz TY jesteś właścicielem gra/gra.js, gra/silnik/*, gra/trasa.json, gra/swiat/glowna.js, gra/narzedzia/buduj_gre.mjs i krain żołądka (WZOR skończył). Krainy ust oddał SWIAT-USTA (skończone; opis dla scalającego: USTALENIA.md, dział GRA, wpis [SWIAT-USTA] 15:46; lista podmian w silniku: gra/narzedzia/usta_silnik.py). Jelita kończy SWIAT-JELITA (dziennik/GRA-SWIAT-JELITA.md), zagrożenia robi WYZWANIA (dziennik/GRA-WYZWANIA.md, w gra.js linie z // [wyzwania] zachowaj), panel PANEL-GRY (prośby do silnika w USTALENIA.md). Dopóki pracują, ich plików nie zmieniasz; zaglądaj co 15–20 minut do dzienników i dokładaj to, co skończone.
+Kolejność: (1) przenieś podmiany z ust do właściwego silnika jako porządne, ogólne haki (sala niebędąca rurą, gora.js, wpust), a nie łatanie tekstu; (2) droga usta → gardło → przełyk → wpust → żołądek → odźwiernik → dwunastnica w jednej grze, z powrotem też; (3) dołącz jelita, zastawkę, wyrostek, okrężnicę, odbytnicę, finał; (4) dołącz panel z dziennikiem, mapą i skokami oraz wyzwania z punktami zapisu na całej trasie (pola groza i zapis w krainach); (5) wszystkie karty z gra/tresc/karty15_{A,B,C,D}.json na trasie: spis braków, dopięcie zdjęć preparatów z gra/preparaty/spis.json (pole karty; ryc. 5c to rogówka – tylko z wyraźnym ostrzeżeniem).
+PŁYNNOŚĆ NA TELEFONIE jest równie ważna jak wygląd: krainy ładowane i zwalniane odcinkami, mikroświaty budowane wcześniej po kawałku, gdy maskotka się zbliża (bez zacięcia), jakość dobierana sama do zmierzonych klatek (spadek poniżej 40 kl./s → mniej warstw futra, kosmków, rozdzielczości), bez drogiego filtrowania tekstur tam, gdzie go nie widać (wskazówka SWIAT-USTA: kafle.js, anisotropy). Start gry na telefonie do 3 sekund. Pamięć nie może rosnąć przy chodzeniu tam i z powrotem (sprawdź).
+Wielkość: gra jako osobne pliki doczytywane dopiero po wejściu, razem najwyżej 40 plików i ok. 6 MB (bez .bin/.glb/.wasm).
+Sprawdziany: bot przechodzi całą trasę w obie strony na trzech ekranach (0 błędów, kamera nigdy poza ścianą, nie da się utknąć), wszystkie zejścia i powroty, przegrana i powrót do punktu zapisu w każdej krainie. Zrzuty z każdej krainy obejrzyj sam. Gotowa strona próbna: gra/podglad/calosc.html (jeden plik html + jeden js), gdy tylko działa pierwszy odcinek usta → dwunastnica, potem aktualizowana; w dzienniku pisz wyraźnie „DO POKAZANIA”, gdy nadaje się dla użytkownika.
+Dziennik: T3/dziennik/GRA-SCALENIE.md, wpis co 20 minut. CZAS: ok. 2 godzin.
+
+Na końcu krótki raport.`, { label: 'SCALENIE', phase: 'Scalenie trasy (Opus, jeden agent)', model: 'opus', effort: 'xhigh', schema: RAP })

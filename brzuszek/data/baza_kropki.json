@@ -1,0 +1,418 @@
+{
+ "k": {
+  "dno-miednicy/przepona-miedniczna": [
+   "przepona-miednicy"
+  ],
+  "dno-miednicy/przepona-moczowo-plciowa": [
+   "przepona-moczowo-plciowa"
+  ],
+  "drogi-moczowe/moczowod/czesci": [
+   "moczowod-czesci"
+  ],
+  "drogi-moczowe/moczowod/zgiecia-i-ciesnie": [
+   "moczowod-zwezenia"
+  ],
+  "drogi-moczowe/polozenie-i-sciana-moczowodu/naczynia": [
+   "moczowod-czesci"
+  ],
+  "drogi-moczowe/sciana-pecherza/blona-miesniowa": [
+   "pecherz-miesniowka"
+  ],
+  "drogi-moczowe/cewka-moczowa-meska/krzywizny": [
+   "cewka-m-zgiecia"
+  ],
+  "drogi-moczowe/cewka-moczowa-meska/czesci": [
+   "cewka-m-calosc"
+  ],
+  "drogi-moczowe/cewka-moczowa-meska/zwezenia-i-rozszerzenia": [
+   "cewka-m-zwezenia",
+   "cewka-m-rozszerzenia"
+  ],
+  "drogi-moczowe/cewka-moczowa-zenska/przebieg-i-czesci": [
+   "cewka-zenska"
+  ],
+  "drogi-moczowe/cewka-moczowa-zenska/ujscie-zewnetrzne": [
+   "cewka-zenska"
+  ],
+  "drogi-zolciowe/drogi-zolciowe-wewnatrzwatrobowe": [
+   "drogi-zolciowe-wewnatrz"
+  ],
+  "drogi-zolciowe/przewod-watrobowy": [
+   "drogi-zolciowe-zewnatrz"
+  ],
+  "drogi-zolciowe/przewod-zolciowy-wspolny": [
+   "drogi-zolciowe-zewnatrz"
+  ],
+  "drogi-zolciowe/pecherzyk-zolciowy": [
+   "pecherzyk-zolciowy"
+  ],
+  "drogi-zolciowe/budowa-sciany/pecherzyk-zolciowy": [
+   "pecherzyk-zolciowy"
+  ],
+  "drogi-zolciowe/budowa-sciany/zwieracz-oddiego": [
+   "zwieracz-oddiego"
+  ],
+  "gardlo/granice-sciany-i-czesci": [
+   "gardlo-sciany"
+  ],
+  "gardlo/blona-sluzowa-i-rzezba-scian/czesc-nosowa-ujscie-gardlowe-trabki-sluchowej": [
+   "ujscie-trabki"
+  ],
+  "gardlo/blona-sluzowa-i-rzezba-scian/czesc-krtaniowa": [
+   "gardlo-sciany"
+  ],
+  "gardlo/blona-wloknista-i-blona-gardlowo-podstawna/blona-powiez-gardlowo-podstawna": [
+   "powiez-gardlowo-podstawna"
+  ],
+  "gardlo/blona-miesniowa": [
+   "miesnie-gardla"
+  ],
+  "gardlo/naczynia-gardla-s-154-t-v-s-286-290-292-299-313-314-485": [
+   "unaczynienie-gardla"
+  ],
+  "jajnik-jajowod/umocowanie-jajnika": [
+   "wiezadla-jajnika"
+  ],
+  "jajnik-jajowod/budowa-jajnika": [
+   "budowa-jadra",
+   "budowa-jajnika"
+  ],
+  "jajnik-jajowod/naczynia-jajnika-s-329-t-v-s-371-373-407-530": [
+   "unaczynienie-jajnika"
+  ],
+  "jajnik-jajowod/jajowod/czesci": [
+   "czesci-jajowodu"
+  ],
+  "jajnik-jajowod/sciana-i-naczynia-jajowodu-s-334-337-339-t-v-s-372-373-407/naczynia-jajowodu-s-339-366-t-v-s-372-373-407-53": [
+   "unaczynienie-jajowodu"
+  ],
+  "jama-ustna/przedsionek-jamy-ustnej": [
+   "przedsionek-jamy-ustnej"
+  ],
+  "jama-ustna/rozwoj-luki-i-kieszonki-skrzelowe": [
+   "szczelina-pierwsza"
+  ],
+  "jelito-cienkie/stosunki-ogolne/podzial": [
+   "przejscia-jelito-cienkie"
+  ],
+  "jelito-cienkie/dwunastnica": [
+   "dwunastnica"
+  ],
+  "jelito-cienkie/dwunastnica/zgiecie-dwunastniczo-jelitowe": [
+   "przejscia-jelito-cienkie"
+  ],
+  "jelito-cienkie/dwunastnica-otrzewna-i-sasiedztwo/stosunek-do-otrzewnej-i-umocowanie": [
+   "dwunastnica"
+  ],
+  "jelito-cienkie/jelito-czcze-i-jelito-krete/roznice-miedzy-jelitem-czczym-a-kretym": [
+   "czcze-a-krete"
+  ],
+  "jelito-cienkie/krezka-i-ruchomosc/uchylek-kretniczy-meckela": [
+   "uchylek-meckela",
+   "eponimy"
+  ],
+  "jelito-cienkie/naczynia-jelita-cienkiego-s-264-265-t-v-s-376-382": [
+   "unaczynienie-jelita-cienkiego"
+  ],
+  "jelito-cienkie/naczynia-jelita-cienkiego-s-264-265-t-v-s-376-382/dwunastnica": [
+   "unaczynienie-dwunastnicy"
+  ],
+  "jelito-grube/cechy-charakterystyczne-jelita-grubego": [
+   "jelito-grube-a-cienkie"
+  ],
+  "jelito-grube/cechy-charakterystyczne-jelita-grubego/jelito-grube-a-jelito-cienkie": [
+   "jelito-grube-a-cienkie"
+  ],
+  "jelito-grube/jelito-slepe-i-zastawka-okreznicy/zastawka-okreznicy": [
+   "eponimy"
+  ],
+  "jelito-grube/jelito-slepe-i-zastawka-okreznicy/stosunek-do-otrzewnej": [
+   "katnica-otrzewna"
+  ],
+  "jelito-grube/okreznica": [
+   "okreznica-polozenie"
+  ],
+  "jelito-grube/okreznica/okreznica-poprzeczna": [
+   "okreznica-polozenie"
+  ],
+  "jelito-grube/naczynia-jelita-slepego-i-okreznicy": [
+   "unaczynienie-jelita-grubego"
+  ],
+  "jelito-grube/naczynia-jelita-slepego-i-okreznicy/galezie-tetnicy-krezkowej-gornej": [
+   "odgalezienia-krezkowej"
+  ],
+  "jelito-grube/naczynia-jelita-slepego-i-okreznicy/galezie-tetnicy-krezkowej-dolnej": [
+   "galezie-esicze",
+   "odgalezienia-krezkowej"
+  ],
+  "jelito-grube/naczynia-jelita-slepego-i-okreznicy/granica-obszarow-i-zespolenia": [
+   "granica-krezkowych"
+  ],
+  "jelito-grube/naczynia-jelita-slepego-i-okreznicy/zespolenia-tetnicze-wzdluz-calego-przewodu-pokar": [
+   "zespolenia-tetnicze"
+  ],
+  "jelito-grube/odbytnica-budowa-sciany": [
+   "odbytnica-budowa"
+  ],
+  "jelito-grube/odbytnica-budowa-sciany/zwieracze-odbytu": [
+   "zwieracze-odbytu"
+  ],
+  "jelito-grube/naczynia-odbytnicy": [
+   "unaczynienie-odbytnicy"
+  ],
+  "jelito-grube/naczynia-odbytnicy/zyly": [
+   "zespolenie-odbytnicze"
+  ],
+  "jezyk/budowa-ogolna": [
+   "jezyk-budowa"
+  ],
+  "jezyk/miesnie-jezyka": [
+   "miesnie-jezyka"
+  ],
+  "jezyk/naczynia-jezyka-s-117-118-t-v-s-287-289-485": [
+   "jezyk-budowa"
+  ],
+  "macica-pochwa/macica-ksztalt-i-czesci": [
+   "budowa-narzadow-plciowych"
+  ],
+  "macica-pochwa/polozenie-macicy/polozenie-prawidlowe": [
+   "polozenie-macicy"
+  ],
+  "macica-pochwa/otrzewna-macicy-s-348-351-372-t-iii-s-184-289-290/omacicze": [
+   "macica-warstwy"
+  ],
+  "macica-pochwa/otrzewna-macicy-s-348-351-372-t-iii-s-184-289-290/zaglebienie-odbytniczo-maciczne": [
+   "douglas"
+  ],
+  "macica-pochwa/wiezadlo-szerokie-i-przymacicze/wiezadlo-szerokie-macicy": [
+   "wiezadlo-szerokie"
+  ],
+  "macica-pochwa/wiezadlo-szerokie-i-przymacicze/przymacicze": [
+   "przymacicze"
+  ],
+  "macica-pochwa/umocowanie-macicy": [
+   "macica-calosc",
+   "umocowanie-macicy"
+  ],
+  "macica-pochwa/umocowanie-macicy/aparat-wieszadlowy": [
+   "wiezadla-macicy"
+  ],
+  "macica-pochwa/umocowanie-macicy/wiezadlo-oble-macicy": [
+   "wiezadla-macicy"
+  ],
+  "macica-pochwa/sciana-macicy": [
+   "macica-calosc",
+   "macica-warstwy"
+  ],
+  "macica-pochwa/naczynia-macicy-s-354-365-366-t-v-s-406-407-536": [
+   "unaczynienie-plciowych"
+  ],
+  "macica-pochwa/naczynia-macicy-s-354-365-366-t-v-s-406-407-536/tetnica-maciczna": [
+   "unaczynienie-macicy"
+  ],
+  "macica-pochwa/pochwa": [
+   "pochwa-budowa"
+  ],
+  "macica-pochwa/sasiedztwo-i-sciana-pochwy-s-369-376-t-v-s-405-407-536/sciana": [
+   "pochwa-budowa"
+  ],
+  "meskie-zewnetrzne/oslonki-jadra-i-powrozka-nasiennego/siedem-warstw": [
+   "oslonki-jadra",
+   "analogie-oslonek"
+  ],
+  "meskie-zewnetrzne/moszna/sciana-moszny": [
+   "sciana-moszny"
+  ],
+  "meskie-zewnetrzne/powrozek-nasienny/sklad": [
+   "powrozek-sklad"
+  ],
+  "meskie-zewnetrzne/oslonki-i-naczynia-pracia/oslonki": [
+   "powiezie-pracia"
+  ],
+  "meskie-zewnetrzne/oslonki-i-naczynia-pracia/przekroj-poprzeczny": [
+   "przekroj-pracia"
+  ],
+  "meskie-zewnetrzne/gruczol-krokowy": [
+   "gruczol-krokowy"
+  ],
+  "narzady-meskie/droga-nasienia": [
+   "droga-plemnika"
+  ],
+  "narzady-meskie/budowa-jadra": [
+   "budowa-jadra",
+   "budowa-narzadow-plciowych"
+  ],
+  "narzady-meskie/naczynia-jadra-s-251-252-t-v-s-371-372-406-416-417-530": [
+   "unaczynienie-plciowych"
+  ],
+  "narzady-meskie/naczynia-jadra-s-251-252-t-v-s-371-372-406-416-417-530/tetnice": [
+   "unaczynienie-nasieniowodu"
+  ],
+  "narzady-meskie/najadrze": [
+   "budowa-najadrza"
+  ],
+  "narzady-meskie/nasieniowod/wymiary-i-sciana": [
+   "budowa-nasieniowodu"
+  ],
+  "narzady-meskie/nasieniowod/czesci-i-zgiecia": [
+   "nasieniowod-odcinki"
+  ],
+  "narzady-meskie/banka-nasieniowodu-i-przewod-wytryskowy-s-260-263-297-301-303-t-v-s-406/przewod-wytryskowy": [
+   "nasieniowod-odcinki"
+  ],
+  "narzady-meskie/banka-nasieniowodu-i-przewod-wytryskowy-s-260-263-297-301-303-t-v-s-406/naczynia-nasieniowodu": [
+   "unaczynienie-nasieniowodu"
+  ],
+  "narzady-meskie/zstepowanie-jadra": [
+   "zstepowanie-jadra"
+  ],
+  "nerka/oslonki-nerki": [
+   "oslonki-nerki"
+  ],
+  "nerka/oslonki-nerki/powiez-nerkowa": [
+   "oslonki-nerki"
+  ],
+  "nerka/umocowanie-i-ruchomosc-nerki": [
+   "ruchomosc-nerki"
+  ],
+  "nerka/nefron-i-cewka-zbiorcza": [
+   "nefron",
+   "cialko-nerkowe"
+  ],
+  "nerka/naczynia-nerki-s-203-205-t-v-s-369-371-529-530": [
+   "unaczynienie-nerki"
+  ],
+  "nerka/naczynia-nerki-s-203-205-t-v-s-369-371-529-530/rozgalezienie-tetnicy-w-nerce": [
+   "tetniczki-ludwiga",
+   "tetniczki-proste"
+  ],
+  "otrzewna/pojecia-ogolne": [
+   "otrzewna-budowa",
+   "otrzewna"
+  ],
+  "otrzewna/narzady-wewnatrz-i-zewnatrzotrzewnowe": [
+   "wewnatrzotrzewnowe",
+   "otrzewnowe-roznice"
+  ],
+  "otrzewna/narzady-wewnatrz-i-zewnatrzotrzewnowe/polozenie-wtornie-zewnatrzotrzewnowe": [
+   "wtornie-zewnatrzotrzewnowe"
+  ],
+  "otrzewna/otrzewna-a-narzady-jamy-brzusznej/krezki-po-ukonczeniu-rozwoju": [
+   "krezki-lacina"
+  ],
+  "otrzewna/siec-mniejsza": [
+   "siec-mniejsza"
+  ],
+  "otrzewna/otrzewna-w-miednicy-i-przestrzen-zaotrzewnowa/otrzewna-w-miednicy": [
+   "otrzewna"
+  ],
+  "otrzewna/otrzewna-w-miednicy-i-przestrzen-zaotrzewnowa/przestrzen-zaotrzewnowa": [
+   "przestrzen-zaotrzewnowa"
+  ],
+  "otrzewna/budowa-i-znaczenie-otrzewnej": [
+   "otrzewna-budowa"
+  ],
+  "podniebienie/dno-jamy-ustnej-okolica-podjezykowa": [
+   "jama-ustna-sciany"
+  ],
+  "podniebienie/podniebienie-budowa-ogolna": [
+   "jama-ustna-sciany"
+  ],
+  "podniebienie/podniebienie-miekkie/budowa-warstwowa": [
+   "podniebienie-miesnie"
+  ],
+  "podniebienie/ciesn-gardla": [
+   "ciesn-gardzieli"
+  ],
+  "podniebienie/miesnie-podniebienia-miekkiego": [
+   "podniebienie-miesnie"
+  ],
+  "podniebienie/naczynia-podniebienia-s-133-t-v-s-290-292-299-478-485": [
+   "unaczynienie-podniebienia"
+  ],
+  "przelyk/polozenie-i-czesci/trzy-czesci": [
+   "czesci-przelyku"
+  ],
+  "przelyk/swiatlo-i-zwezenia/trzy-zwezenia": [
+   "zwezenia-przelyku"
+  ],
+  "przelyk/budowa-sciany": [
+   "przelyk-budowa",
+   "odbytnica-budowa"
+  ],
+  "przelyk/naczynia-przelyku": [
+   "przelyk-budowa"
+  ],
+  "przelyk/naczynia-przelyku/zespolenie-przelykowe": [
+   "zespolenie-przelykowe"
+  ],
+  "przewod-ogolnie/podzial-ukladu-trawiennego/droga-pokarmu-po-kolei": [
+   "droga-pokarmowa-po-lacinie"
+  ],
+  "slinianki/gruczoly-slinowe-przeglad": [
+   "slinianki"
+  ],
+  "srom/skladniki-sromu": [
+   "srom-skladniki"
+  ],
+  "trzustka/przewody-trzustki": [
+   "trzustka"
+  ],
+  "trzustka/budowa-i-czynnosc": [
+   "trzustka"
+  ],
+  "trzustka/naczynia-trzustki-s-346-t-v-s-375-379-382-538-542": [
+   "unaczynienie-trzustki"
+  ],
+  "trzustka/zyla-wrotna-t-v-s-536-542": [
+   "krazenie-wrotne"
+  ],
+  "trzustka/zespolenia-zyly-wrotnej-z-zylami-glownymi-t-v-s-543": [
+   "zespolenia-wrotno-systemowe"
+  ],
+  "trzustka/zespolenia-zyly-wrotnej-z-zylami-glownymi-t-v-s-543/zespolenie-pepkowe-dokladniej": [
+   "zespolenie-pepkowe"
+  ],
+  "watroba/powierzchnia-gorna-i-brzeg-przedni": [
+   "watroba-przeponowa"
+  ],
+  "watroba/powierzchnia-dolna": [
+   "watroba-trzewna"
+  ],
+  "watroba/wneka-watroby": [
+   "wneka-watroby"
+  ],
+  "watroba/otrzewna-i-wiezadla-watroby": [
+   "watroba-przeponowa"
+  ],
+  "watroba/zrazik-i-czynnosc": [
+   "wytwarzanie-zolci"
+  ],
+  "zeby/rodzaje-zebow-i-wzor-uzebienia": [
+   "wzor-uzebienia"
+  ],
+  "zoladek/budowa-sciany": [
+   "unaczynienie-zoladka"
+  ],
+  "zoladek/naczynia-zoladka": [
+   "unaczynienie-zoladka"
+  ]
+ },
+ "d": {
+  "drogi-moczowe/cewka-moczowa-meska": [
+   "cewnikowanie"
+  ],
+  "jelito-cienkie/budowa-sciany": [
+   "mikrokosmki"
+  ],
+  "narzady-meskie/budowa-jadra": [
+   "blona-bialawa"
+  ],
+  "nerka/nefron-i-cewka-zbiorcza": [
+   "procent-cialek"
+  ],
+  "watroba/torebka-i-platy": [
+   "segmenty-watroby"
+  ]
+ }
+}

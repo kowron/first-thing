@@ -1,0 +1,2046 @@
+[
+ {
+  "id": "t-szyjna-wspolna",
+  "pole": "s",
+  "jest": "255–257, 264",
+  "ma_byc": "256–262, 264",
+  "strona": "256–262, 264",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-tarczowa-gorna",
+  "pole": "i",
+  "jest": "Pierwsza gałąź; ku dołowi do górnego końca płata gruczołu tarczowego.",
+  "ma_byc": "Pierwsza gałąź, tuż nad rozwidleniem t. szyjnej wspólnej, poniżej rogu większego kości gnykowej. Zatacza ostry łuk wypukły ku górze i zstępuje między t. szyjną wspólną a krtanią do górnego bieguna płata tarczycy.",
+  "strona": "286",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-podgnykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Cienka; wzdłuż dolnego brzegu kości gnykowej. Zespala się z drugostronną i z g. nadgnykową (z t. językowej).",
+  "strona": "286",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-podgnykowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-nadgnykowa"
+  ],
+  "strona": "286, 288",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-mostkowo-obojczykowo-sutkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Bocznie i ku dołowi do dolnej części mięśnia; krzyżuje od przodu t. szyjną wspólną.",
+  "strona": "286",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-krtaniowa-gorna",
+  "pole": "i",
+  "jest": "Z n. krtaniowym górnym przebija błonę tarczowo-gnykową.",
+  "ma_byc": "Główne naczynie krtani. Przykryta m. tarczowo-gnykowym, z gałęzią wewnętrzną n. krtaniowego górnego przebija błonę tarczowo-gnykową. Zespala się z t. krtaniową dolną i g. pierścienno-tarczową.",
+  "strona": "287",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-pierscienno-tarczowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na m. pierścienno-tarczowym ku linii pośrodkowej; na więzadle pierścienno-tarczowym łączy się z drugostronną, a 1–2 gałązki wnikają do krtani.",
+  "strona": "287",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-tarczowa-dolna",
+  "pole": "i",
+  "jest": "Na wysokości C6 skręca przyśrodkowo; do tarczycy od tyłu.",
+  "ma_byc": "Główna gałąź pnia. Wstępuje na m. długim szyi; na wysokości guzka t. szyjnej (C6) skręca przyśrodkowo – przed t. kręgową, za powrózkiem naczyniowo-nerwowym – na tylną powierzchnię płata tarczycy.",
+  "strona": "313–314",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-tarczowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "313–314",
+  "strona": "313–314",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-krtaniowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z końcowego odcinka t. tarczowej dolnej; z n. krtaniowym dolnym na tylną stronę krtani. Zespala się z t. krtaniową górną.",
+  "strona": "314",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-szyjna-wstepujaca",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z początkowej, wstępującej części t. tarczowej dolnej; na m. pochyłym przednim, potem w rowku między nim a m. długim głowy, często aż do podstawy czaszki. Zespala się z t. kręgową.",
+  "strona": "313",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-nadlopatkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "314–316",
+  "strona": "314–316",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-nadlopatkowa",
+  "pole": "i",
+  "jest": "Nad więzadłem poprzecznym łopatki do dołu nadgrzebieniowego i podgrzebieniowego.",
+  "ma_byc": "Ku dołowi i bocznie przed m. pochyłym przednim, za obojczykiem do górnego brzegu łopatki; nad więzadłem poprzecznym (górnym) łopatki do dołu nadgrzebieniowego, dalej do podgrzebieniowego – sieć łopatkowa.",
+  "strona": "314–315",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-poprzeczna-szyi",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "316–318",
+  "strona": "316–318",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-poprzeczna-szyi",
+  "pole": "i",
+  "jest": "Do m. czworobocznego.",
+  "ma_byc": "Bocznie, przed m. pochyłym przednim i splotem ramiennym, przez trójkąt boczny szyi; przy przednim brzegu m. czworobocznego dzieli się na gałąź powierzchowną i głęboką.",
+  "strona": "316",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-powierzchowna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Wchodzi w przedni brzeg m. czworobocznego; zespala się z g. zstępującą t. potylicznej.",
+  "strona": "316",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-powierzchowna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-zstepujaca"
+  ],
+  "strona": "293, 316",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-gleboka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Pod dźwigaczem łopatki do jej górnego kąta, potem wzdłuż brzegu przyśrodkowego łopatki, do przodu od mm. równoległobocznych, do kąta dolnego.",
+  "strona": "316",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "pien-zebrowo-szyjny",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "318",
+  "strona": "318",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "pien-tarczowo-szyjny",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "313",
+  "strona": "313",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-szyjna-gleboka",
+  "pole": "i",
+  "jest": "Do głębokich mięśni karku.",
+  "ma_byc": "Między wyrostkiem poprzecznym C7 a I żebrem ku tyłowi; na karku między m. półkolcowym głowy i szyi aż do C2. Zespala się z g. zstępującą t. potylicznej (sieć karkowa).",
+  "strona": "318",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-szyjna-gleboka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-zstepujaca"
+  ],
+  "strona": "293, 318",
+  "zrodlo": "T2",
+  "ok": false,
+  "uwaga": "zastąpiony pełniejszym wpisem K2 niżej"
+ },
+ {
+  "id": "t-kregowa--gg-miesniowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "306",
+  "strona": "306",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-jezykowa",
+  "pole": "i",
+  "jest": "Odchodzi na wysokości rogu większego kości gnykowej; wchodzi pod m. gnykowo-językowy.",
+  "ma_byc": "Odchodzi na wysokości rogu większego kości gnykowej, między t. tarczową górną a twarzową; powyżej kości gnykowej biegnie przyśrodkowo od m. gnykowo-językowego.",
+  "strona": "287–288",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-nadgnykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Cienka; wzdłuż górnego brzegu kości gnykowej. Zespala się z drugostronną i z g. podgnykową.",
+  "strona": "288",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "gg-grzbietowe-jezyka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "2–3 gałęzie odchodzące przyśrodkowo od m. gnykowo-językowego; do nasady języka, cieśni gardzieli i migdałka podniebiennego.",
+  "strona": "288",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-podjezykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi przy przednim brzegu m. gnykowo-językowego; między m. żuchwowo-gnykowym a bródkowo-gnykowym do ślinianki podjęzykowej, dna jamy ustnej i dziąseł. Zespala się z t. podbródkową.",
+  "strona": "288",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-podjezykowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podbrodkowa"
+  ],
+  "strona": "288, 290",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-gleboka-jezyka",
+  "pole": "i",
+  "jest": "Przedłużenie t. językowej; do końca języka.",
+  "ma_byc": "Końcowy odcinek t. językowej od przedniego brzegu m. gnykowo-językowego; silnie poskręcana, między m. bródkowo-językowym a podłużnym dolnym do końca języka.",
+  "strona": "288–289",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-podniebienna-wstepujaca",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Mała; między m. rylcowo-gardłowym a rylcowo-językowym, potem po zwieraczu górnym gardła na przyśrodkową stronę napinacza podniebienia. Zespala się z t. podniebienną zstępującą i gardłową wstępującą.",
+  "strona": "290",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-migdalkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Po zwieraczu górnym gardła, równolegle do t. podniebiennej wstępującej, do migdałka podniebiennego, podniebienia miękkiego i nasady języka. Ważna przy wyłuszczaniu migdałka.",
+  "strona": "290",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-podbrodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Największa gałąź szyjna t. twarzowej; odchodzi u podstawy żuchwy i między m. żuchwowo-gnykowym a ślinianką podżuchwową biegnie do bródki. Zespala się z t. podjęzykową.",
+  "strona": "290",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-podbrodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podjezykowa"
+  ],
+  "strona": "288, 290",
+  "zrodlo": "T2",
+  "ok": false,
+  "uwaga": "zastąpiony pełniejszym wpisem K2 niżej"
+ },
+ {
+  "id": "gg-gruczolowe",
+  "pole": "i",
+  "jest": "Do gruczołu podżuchwowego.",
+  "ma_byc": "3–4 gałęzie do ślinianki podżuchwowej, węzłów chłonnych i skóry; część może odchodzić od t. podbródkowej.",
+  "strona": "290",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-wargowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "W pobliżu kąta ust; w wardze dolnej w m. okrężnym ust, blisko błony śluzowej. Łączy się z drugostronną; z tt. górnymi tworzy koło tętnicze szpary ust.",
+  "strona": "290",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-wargowa-gorna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieco większa i bardziej kręta niż dolna; łączy się z drugostronną, oddaje gałązki do przegrody nosa.",
+  "strona": "290",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-gardlowa-wstepujaca",
+  "pole": "i",
+  "jest": "Cienka; odchodzi na poziomie t. językowej; ku górze po bocznej ścianie gardła.",
+  "ma_byc": "Długa i cienka; odchodzi na poziomie t. językowej. Najpierw między t. szyjną zewnętrzną a wewnętrzną, potem między t. szyjną wewnętrzną a boczną ścianą gardła do podstawy czaszki.",
+  "strona": "292",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "gg-gardlowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "3–4 gałązki wstępujące i zstępujące do gardła, podniebienia miękkiego i migdałka podniebiennego.",
+  "strona": "292",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-oponowa-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do opony twardej: przez otwór żyły szyjnej, otwór poszarpany albo kanał n. podjęzykowego.",
+  "strona": "292",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-potyliczna",
+  "pole": "i",
+  "jest": "Odchodzi na wysokości t. twarzowej; pod tylnym brzuścem m. dwubrzuścowego na potylicę.",
+  "ma_byc": "Odchodzi z tylnego obwodu na wysokości t. twarzowej, przykryta tylnym brzuścem m. dwubrzuścowego. Dalej w bruździe t. potylicznej, a między przyczepami m. mostkowo-obojczykowo-sutkowego i czworobocznego wychodzi pod skórę potylicy.",
+  "strona": "293",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-potyliczna--g-mostkowo-obojczykowo-sutkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Kilka gałązek ku dołowi do mięśnia; jedna z nich z n. dodatkowym.",
+  "strona": "293",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-sutkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwór sutkowy lub otwór żyły szyjnej do opony twardej tylnego dołu czaszki. Zespala się z t. oponową środkową.",
+  "strona": "293",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-potyliczna--g-uszna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na przyśrodkową powierzchnię małżowiny usznej.",
+  "strona": "293",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-zstepujaca",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Największa gałąź t. potylicznej; zstępuje na mięśniach karku. Zespala się z g. powierzchowną t. poprzecznej szyi, t. szyjną głęboką i t. kręgową (sieć karkowa).",
+  "strona": "293",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-zstepujaca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-kregowa",
+   "t-poprzeczna-szyi--g-powierzchowna",
+   "t-szyjna-gleboka"
+  ],
+  "strona": "293",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "gg-potyliczne",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Gałęzie końcowe, silnie kręte, na m. naczasznym; zespalają się z drugostronnymi i z t. skroniową powierzchowną.",
+  "strona": "293",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-uszna-tylna",
+  "pole": "i",
+  "jest": "Odchodzi wyżej, już w dole zażuchwowym; za małżowinę uszną.",
+  "ma_byc": "Odchodzi wyżej niż potyliczna (o szerokość m. dwubrzuścowego), już w dole zażuchwowym; na górnym brzegu tylnego brzuśca m. dwubrzuścowego, potem za małżowinę uszną. Dzieli się na gałąź uszną i potyliczną.",
+  "strona": "294",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-uszna-tylna--g-uszna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na przyśrodkową stronę małżowiny; gałązki przeszywające dochodzą na stronę boczną.",
+  "strona": "294",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "g-potyliczna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle przedłużenie pnia; ku górze i tyłowi od małżowiny. Zespala się z t. potyliczną i skroniową powierzchowną.",
+  "strona": "294",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "gg-przyusznicze",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do ślinianki przyusznej; część może odchodzić wprost od t. szyjnej zewnętrznej.",
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-poprzeczna-twarzy",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Poziomo do przodu na m. żwaczu, nieco poniżej łuku jarzmowego i nad przewodem ślinianki przyusznej.",
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "gg-uszne-przednie",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "3–4 naczyńka na boczną powierzchnię małżowiny usznej, do przewodu słuchowego zewnętrznego i stawu skroniowo-żuchwowego.",
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-jarzmowo-oczodolowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nad łukiem jarzmowym do bocznego kąta oka; do m. okrężnego oka.",
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-skroniowa-srodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Tuż nad nasadą łuku jarzmowego przebija powięź skroniową, biegnie w rowku kości skroniowej i kończy się w m. skroniowym.",
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-czolowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Przednia gałąź końcowa; kręta, na powięzi skroniowej, potem na m. naczasznym. Zespala się z t. nadoczodołową i nadbloczkową.",
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-czolowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadbloczkowa",
+   "t-nadoczodolowa"
+  ],
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-ciemieniowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Tylna gałąź końcowa; kręta, ku górze i tyłowi do sklepienia czaszki. Zespala się z drugostronną, t. uszną tylną i potyliczną.",
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-ciemieniowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-potyliczna",
+   "t-uszna-tylna"
+  ],
+  "strona": "295",
+  "zrodlo": "T2",
+  "ok": true
+ },
+ {
+  "id": "t-szczekowa",
+  "pole": "s",
+  "jest": "294–299",
+  "ma_byc": "295–300",
+  "strona": "295–300",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-szczekowa",
+  "pole": "i",
+  "jest": "Silniejsza gałąź końcowa; odchodzi pod kątem prostym, do przodu. 3 części: żuchwowa (za szyjką żuchwy), skrzydłowa (w dole podskroniowym), skrzydłowo-podniebienna (w dole skrzydłowo-podniebiennym).",
+  "ma_byc": "Silniejsza gałąź końcowa; rozpoczyna się za szyjką żuchwy, w śliniance przyusznej, i odchodzi prawie pod kątem prostym do przodu. Biegnie między szyjką żuchwy a więzadłem klinowo-żuchwowym, potem zwykle na bocznej powierzchni m. skrzydłowego bocznego (między nim a m. skroniowym), a przy guzie szczęki wchodzi do dołu skrzydłowo-podniebiennego. 3 części: żuchwowa, skrzydłowa, skrzydłowo-podniebienna.",
+  "strona": "295–300",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "czesc-zuchwowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "296–298",
+  "strona": "296–298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "czesc-zuchwowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Za szyjką żuchwy; gałęzie biegną prawie wyłącznie w kanałach kostnych: do żuchwy, ucha środkowego i jamy czaszki.",
+  "strona": "296–298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "czesc-skrzydlowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "296, 298",
+  "strona": "296, 298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "czesc-skrzydlowo-podniebienna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "296, 298–299",
+  "strona": "296, 298–299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "czesc-skrzydlowo-podniebienna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "W dole skrzydłowo-podniebiennym; gałęzie wchodzą do kanałów kostnych i zaopatrują jamę nosową oraz jamę ustną.",
+  "strona": "296, 298–299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-uszna-gleboka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "296–297",
+  "strona": "296–297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-uszna-gleboka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Mała; ku tyłowi do tylnej ściany stawu skroniowo-żuchwowego, przewodu słuchowego zewnętrznego (przebija jego ścianę) i bocznej powierzchni błony bębenkowej.",
+  "strona": "296–297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-przednia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "297",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-przednia",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Za stawem skroniowo-żuchwowym ku górze; przez szczelinę skalisto-bębenkową do jamy bębenkowej.",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-przednia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-bebenkowa-tylna",
+   "t-bebenkowa-dolna",
+   "t-bebenkowa-gorna"
+  ],
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": false,
+  "uwaga": "zastąpiony pełniejszym wpisem K2 niżej"
+ },
+ {
+  "id": "t-oponowa-srodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "297–298, 300",
+  "strona": "297–298, 300",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-oponowa-srodkowa",
+  "pole": "i",
+  "jest": "Przez otwór kolcowy do środkowego dołu czaszki.",
+  "ma_byc": "Zwykle najsilniejsza gałąź t. szczękowej i najsilniejsza tętnica opony twardej. U początku obejmują ją korzenie n. uszno-skroniowego; pionowo ku górze przez otwór kolcowy do środkowego dołu czaszki, dalej między oponą twardą a kością. Dzieli się na gałąź czołową i ciemieniową. Uszkodzona przy złamaniu czaszki daje krwiak nadoponowy.",
+  "strona": "297–298, 300",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-oponowa-dodatkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "297",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-oponowa-dodatkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi jeszcze na zewnątrz czaszki (często wprost z t. szczękowej). Do mm. skrzydłowych, trąbki słuchowej, dźwigacza i napinacza podniebienia, a przez otwór owalny do zwoju półksiężycowatego.",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-skalista",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "297",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-skalista",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Tuż nad otworem kolcowym; bocznie i ku tyłowi do rozworu kanału n. twarzowego, zaopatruje ten nerw.",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-skalista",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-rylcowo-sutkowa"
+  ],
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "297",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-gorna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Tuż nad otworem kolcowym; przez górny otwór kanalika bębenkowego do jamy bębenkowej i na wzgórek.",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-oponowa-srodkowa--g-czolowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "297",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-oponowa-srodkowa--g-czolowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Silniejsza gałąź końcowa; ku kątowi klinowemu kości ciemieniowej i do przedniego dołu czaszki. Zespala się z gałęzią oponową t. łzowej.",
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-oponowa-srodkowa--g-czolowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-lzowa"
+  ],
+  "strona": "297",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-oponowa-srodkowa--g-ciemieniowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-oponowa-srodkowa--g-ciemieniowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Tylna gałąź końcowa; na kości ciemieniowej, łusce skroniowej i górnej części potylicznej. Tylna część środkowego oraz tylny dół czaszki.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-zebodolowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-zebodolowa-dolna",
+  "pole": "i",
+  "jest": "Do kanału żuchwy.",
+  "ma_byc": "Silna; po stronie przeciwnej niż t. oponowa środkowa. Między gałęzią żuchwy a m. skrzydłowym przyśrodkowym do otworu żuchwy, dalej w kanale żuchwy z n. zębodołowym dolnym.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-zuchwowo-gnykowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-zuchwowo-gnykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Długa i cienka; odchodzi u wejścia do kanału żuchwy, z nerwem wzdłuż kresy żuchwowo-gnykowej na dolną powierzchnię m. żuchwowo-gnykowego.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-brodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-brodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Silna gałąź boczna; przez otwór bródkowy na bródkę i wargę dolną.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-brodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-wargowa-dolna",
+   "t-podbrodkowa"
+  ],
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "gg-zebowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "gg-zebowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Liczne, na całej długości kanału żuchwy: do kości, zębodołów, zębów i dziąseł.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-zwaczowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-zwaczowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Bocznie przez wcięcie żuchwy do żwacza; często wspólnym pniem z tylną t. skroniową głęboką.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-skroniowe-glebokie",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-skroniowe-glebokie",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle dwie: tylna między łuską kości skroniowej a m. skroniowym, przednia między skrzydłem większym kości klinowej a tym mięśniem.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "gg-skrzydlowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "gg-skrzydlowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zmienna liczba; do obu mm. skrzydłowych.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-policzkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-policzkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Ku dołowi i do przodu na bocznej powierzchni m. policzkowego: mięśnie twarzy, dziąsła szczęki, błona śluzowa jamy ustnej.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-policzkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-twarzowa",
+   "t-poprzeczna-twarzy"
+  ],
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-zebodolowa-gorna-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-zebodolowa-gorna-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na guzie szczęki, często wspólnie z t. podoczodołową; przez otwory zębodołowe do zatoki szczękowej oraz zębów trzonowych i przedtrzonowych.",
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-zebodolowa-gorna-tylna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-zebodolowe-gorne-przednie"
+  ],
+  "strona": "298",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-podoczodolowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "298–299",
+  "strona": "298–299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-podoczodolowa",
+  "pole": "i",
+  "jest": "Przez otwór podoczodołowy na twarz.",
+  "ma_byc": "Silna; przez szczelinę oczodołową dolną, bruzdę i kanał podoczodołowy, a przez otwór podoczodołowy na twarz.",
+  "strona": "298–299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "gg-oczodolowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "gg-oczodolowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do dolnych mięśni gałki ocznej, okostnej oczodołu i gruczołu łzowego.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-zebodolowe-gorne-przednie",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-zebodolowe-gorne-przednie",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "W drobnych kanalikach od kanału podoczodołowego ku dołowi: zęby przednie, zębodoły, dziąsła.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-podniebienna-zstepujaca",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-podniebienna-zstepujaca",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Ku dołowi; w kanale skrzydłowo-podniebiennym dzieli się na tt. podniebienne mniejsze i t. podniebienną większą.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-podniebienne-mniejsze",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-podniebienne-mniejsze",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwory podniebienne mniejsze ku tyłowi: podniebienie miękkie i migdałki podniebienne.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-podniebienne-mniejsze",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podniebienna-wstepujaca"
+  ],
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-podniebienna-wieksza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-podniebienna-wieksza",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwór podniebienny większy, do przodu w rowkach kostnych podniebienia twardego. Przez kanał przysieczny zespala się z t. nosową tylną przegrody.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-podniebienna-wieksza",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-nosowe-tylne-przegrody"
+  ],
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-kanalu-skrzydlowego",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-kanalu-skrzydlowego",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieznaczna, często z t. podniebiennej zstępującej; przez kanał skrzydłowy ku tyłowi: górna część gardła, trąbka słuchowa, jama bębenkowa.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-kanalu-skrzydlowego",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-gardlowa-wstepujaca",
+   "t-rylcowo-sutkowa"
+  ],
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": false,
+  "uwaga": "zastąpiony pełniejszym wpisem K2 niżej"
+ },
+ {
+  "id": "t-klinowo-podniebienna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-klinowo-podniebienna",
+  "pole": "i",
+  "jest": "Do jamy nosowej.",
+  "ma_byc": "Przez otwór klinowo-podniebienny na sklepienie tylnej części jamy nosowej; tu dzieli się na tt. nosowe tylne. Jedna gałąź biegnie na podstawie czaszki ku tyłowi do górnej części gardła.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-klinowo-podniebienna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-gardlowa-wstepujaca"
+  ],
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-nosowe-tylne-boczne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-nosowe-tylne-boczne",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na ścianie bocznej jamy nosowej do przodu: obie powierzchnie małżowin i przewody nosowe.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-nosowe-tylne-przegrody",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "299",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-nosowe-tylne-przegrody",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Po sklepieniu jamy nosowej na przegrodę, aż do dna. Jedna z nich biegnie z n. nosowo-podniebiennym i przez kanał przysieczny łączy się z t. podniebienną większą.",
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "tt-nosowe-tylne-przegrody",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podniebienna-wieksza",
+   "t-wargowa-gorna"
+  ],
+  "strona": "299",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "292",
+  "strona": "292",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z nerwem przez kanalik bębenkowy do jamy bębenkowej; na wzgórku tworzy delikatną sieć z pozostałymi tętnicami jamy.",
+  "strona": "292",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-rylcowo-sutkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "294",
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-rylcowo-sutkowa",
+  "pole": "i",
+  "jest": "Przez otwór rylcowo-sutkowy do kanału n. twarzowego.",
+  "ma_byc": "Przez otwór rylcowo-sutkowy do kanału n. twarzowego i wzdłuż niego; oddaje też gg. sutkowe do komórek sutkowych.",
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-rylcowo-sutkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-skalista"
+  ],
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": false,
+  "uwaga": "zastąpiony pełniejszym wpisem K2 niżej"
+ },
+ {
+  "id": "g-strzemiaczkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "294",
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-strzemiaczkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do m. strzemiączkowego.",
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "294",
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Ze struną bębenkową przez jej kanalik do jamy bębenkowej (błona śluzowa).",
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-bebenkowa-tylna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-bebenkowa-przednia"
+  ],
+  "strona": "294",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-blednika",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "307",
+  "strona": "307",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "t-blednika",
+  "pole": "i",
+  "jest": "Parzysta, cienka; z n. statyczno-słuchowym do przewodu słuchowego wewnętrznego – ucho wewnętrzne.",
+  "ma_byc": "Parzysta, cienka; zmiennie ze środkowej części t. podstawnej albo z t. dolnej przedniej móżdżku. Z n. statyczno-słuchowym do przewodu słuchowego wewnętrznego; jak nerw dzieli się na gałęzie do ucha wewnętrznego.",
+  "strona": "307",
+  "zrodlo": "T3",
+  "ok": true
+ },
+ {
+  "id": "g-podgnykowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "286",
+  "strona": "286",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-mostkowo-obojczykowo-sutkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "286",
+  "strona": "286",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-krtaniowa-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "287",
+  "strona": "287",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-pierscienno-tarczowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "287",
+  "strona": "287",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-krtaniowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "314",
+  "strona": "314",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-szyjna-wstepujaca",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "313",
+  "strona": "313",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-powierzchowna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "316–318",
+  "strona": "316–318",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-gleboka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "316–318",
+  "strona": "316–318",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-szyjna-gleboka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "318",
+  "strona": "318",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-miedzyzebrowa-najwyzsza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "318",
+  "strona": "318",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-nadgnykowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "288",
+  "strona": "288",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "gg-grzbietowe-jezyka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "288–289",
+  "strona": "288–289",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-podjezykowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "288–289",
+  "strona": "288–289",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-gleboka-jezyka",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "288–289",
+  "strona": "288–289",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-podniebienna-wstepujaca",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "290",
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-migdalkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "290",
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-podbrodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "290",
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "gg-gruczolowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "290",
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-wargowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "290",
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-wargowa-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "290",
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-katowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "292",
+  "strona": "292",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "gg-gardlowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "292",
+  "strona": "292",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-oponowa-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "292",
+  "strona": "292",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-potyliczna--g-mostkowo-obojczykowo-sutkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "293",
+  "strona": "293",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-sutkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "293",
+  "strona": "293",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-potyliczna--g-uszna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "293",
+  "strona": "293",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-zstepujaca",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "293",
+  "strona": "293",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "gg-potyliczne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "293",
+  "strona": "293",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-uszna-tylna--g-uszna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "294",
+  "strona": "294",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-potyliczna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "294",
+  "strona": "294",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "gg-przyusznicze",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "295",
+  "strona": "295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-poprzeczna-twarzy",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "295",
+  "strona": "295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "gg-uszne-przednie",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "295",
+  "strona": "295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-jarzmowo-oczodolowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "295",
+  "strona": "295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-skroniowa-srodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "295",
+  "strona": "295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-czolowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "295",
+  "strona": "295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-skroniowa-powierzchowna--g-ciemieniowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "295",
+  "strona": "295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-potyliczna",
+  "pole": "s",
+  "jest": "293",
+  "ma_byc": "293–294",
+  "strona": "293–294",
+  "zrodlo": "K2",
+  "uwaga": "odmiany kończą się na s. 294"
+ },
+ {
+  "id": "t-szyjna-zewnetrzna",
+  "pole": "s",
+  "jest": "280–301",
+  "ma_byc": "280–302",
+  "strona": "280–302",
+  "zrodlo": "K2",
+  "uwaga": "streszczenie gałęzi t. szczękowej sięga s. 302"
+ },
+ {
+  "id": "t-podobojczykowa",
+  "pole": "s",
+  "jest": "302–304, 319–321",
+  "ma_byc": "302–305, 319–320",
+  "strona": "302–305, 319–320",
+  "zrodlo": "K2",
+  "uwaga": "rozkład gałęzi na s. 305; s. 321 to już t. pachowa"
+ },
+ {
+  "id": "pien-tarczowo-szyjny",
+  "pole": "i",
+  "jest": "Odchodzi ku górze; 3 gałęzie.",
+  "ma_byc": "Gruby, zmiennej długości; z przednio-górnego obwodu części wstępującej t. podobojczykowej, przy przyśrodkowym brzegu m. pochyłego przedniego. Zwykle 3 gałęzie: t. tarczowa dolna, nadłopatkowa i poprzeczna szyi.",
+  "strona": "313",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-miedzyzebrowa-najwyzsza",
+  "pole": "i",
+  "jest": "Do 1. i 2. (rzadziej tylko 1.) przestrzeni międzyżebrowej.",
+  "ma_byc": "Do przodu od szyjki I (często też II) żebra; do 1. i 2. (rzadziej tylko 1.) przestrzeni międzyżebrowej, w niej do przodu jak tt. międzyżebrowe tylne.",
+  "strona": "318",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-kregowa",
+  "pole": "i",
+  "jest": "Pierwsza i najsilniejsza gałąź t. podobojczykowej; odchodzi samodzielnie ku górze. Biegnie przez otwory wyrostków poprzecznych 6 górnych kręgów szyjnych i przez otwór wielki do jamy czaszki. Na dolnym brzegu mostu łączy się z drugostronną w t. podstawną.",
+  "ma_byc": "Pierwsza i najsilniejsza gałąź t. podobojczykowej; odchodzi samodzielnie ku górze. Między m. pochyłym przednim a pniem współczulnym wchodzi do otworu wyrostka poprzecznego C6 i biegnie przez otwory 6 górnych kręgów szyjnych; nad kręgiem szczytowym leży w jego bruździe t. kręgowej. Przez błonę szczytowo-potyliczną tylną, oponę twardą i otwór wielki wchodzi do jamy czaszki. Na dolnym brzegu mostu łączy się z drugostronną w t. podstawną.",
+  "strona": "305–306",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-kregowa--gg-miesniowe",
+  "pole": "i",
+  "jest": "Z części szyjnej; do głębokich mięśni szyi i mięśni karku.",
+  "ma_byc": "Z części szyjnej, w każdym segmencie; do głębokich mięśni szyi i mięśni karku. Zespalają się z t. szyjną wstępującą, gałęzią powierzchowną t. poprzecznej szyi i t. potyliczną.",
+  "strona": "306",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-twarzowa",
+  "pole": "i",
+  "jest": "Odchodzi tuż powyżej t. językowej. Pod tylnym brzuścem m. dwubrzuścowego i m. rylcowo-gnykowym, przy gruczole podżuchwowym; obejmuje podstawę żuchwy u przedniego brzegu m. żwacza (tętno); dalej ku przyśrodkowemu kątowi oka.",
+  "ma_byc": "Odchodzi z przedniego obwodu, tuż powyżej t. językowej. Pod tylnym brzuścem m. dwubrzuścowego i m. rylcowo-gnykowym, przy śliniance podżuchwowej (wpukla się w nią), potem między nią a trzonem żuchwy; obejmuje podstawę żuchwy u przedniego brzegu m. żwacza (tętno). Na twarzy kręta, na m. policzkowym i dźwigaczu kąta ust, przykryta mięśniami wyrazowymi, do przyśrodkowego kąta oka.",
+  "strona": "289",
+  "zrodlo": "K2",
+  "uwaga": "uzupełnienie: położenie na twarzy"
+ },
+ {
+  "id": "t-katowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa; zespala się z t. oczną (z jej t. grzbietową nosa).",
+  "ma_byc": "Przedłużenie i gałąź końcowa t. twarzowej; ku górze wzdłuż bocznego brzegu nosa do przyśrodkowego kąta oka, gdzie zespala się z t. grzbietową nosa (z t. ocznej).",
+  "strona": "292",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-skroniowa-powierzchowna",
+  "pole": "i",
+  "jest": "W przedłużeniu pnia; przed małżowiną uszną do okolicy skroniowej. Dzieli się na gałąź czołową i ciemieniową.",
+  "ma_byc": "W przedłużeniu pnia; zaczyna się za szyjką żuchwy w śliniance przyusznej. Między małżowiną uszną a twarzą, na nasadzie wyrostka jarzmowego, potem na powięzi skroniowej (tuż pod skórą). Zwykle powyżej łuku jarzmowego dzieli się na gałąź czołową i ciemieniową.",
+  "strona": "294–295",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-szyjno-bebenkowa",
+  "pole": "i",
+  "jest": "Drobna; w kanale t. szyjnej, do dna jamy bębenkowej.",
+  "ma_byc": "Drobna; w kanale t. szyjnej, przez własny kanalik do dna jamy bębenkowej; zespala się z pozostałymi tętnicami jamy.",
+  "strona": "269",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-krtaniowa-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-krtaniowa-dolna",
+   "g-pierscienno-tarczowa"
+  ],
+  "strona": "287",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-krtaniowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-krtaniowa-gorna"
+  ],
+  "strona": "287, 314",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-pierscienno-tarczowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-krtaniowa-gorna"
+  ],
+  "strona": "287",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-nadgnykowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-podgnykowa"
+  ],
+  "strona": "286, 288",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-tarczowa-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-tarczowa-dolna"
+  ],
+  "strona": "314",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-tarczowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-tarczowa-gorna"
+  ],
+  "strona": "314",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-szyjna-wstepujaca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-kregowa"
+  ],
+  "strona": "306, 313",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-szyjna-gleboka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-zstepujaca",
+   "t-kregowa",
+   "t-poprzeczna-szyi--g-powierzchowna"
+  ],
+  "strona": "293, 318",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-kregowa--gg-miesniowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-szyjna-wstepujaca",
+   "t-poprzeczna-szyi--g-powierzchowna",
+   "t-potyliczna"
+  ],
+  "strona": "306",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-poprzeczna-szyi--g-gleboka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadlopatkowa",
+   "t-podlopatkowa"
+  ],
+  "strona": "316",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-podniebienna-wstepujaca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podniebienna-zstepujaca",
+   "t-gardlowa-wstepujaca"
+  ],
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-gardlowa-wstepujaca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podniebienna-wstepujaca",
+   "t-klinowo-podniebienna",
+   "t-kanalu-skrzydlowego"
+  ],
+  "strona": "292, 299",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-podbrodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podjezykowa",
+   "g-zuchwowo-gnykowa",
+   "t-wargowa-dolna",
+   "t-brodkowa"
+  ],
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-wargowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podbrodkowa",
+   "t-brodkowa"
+  ],
+  "strona": "290, 298",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-wargowa-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podoczodolowa",
+   "t-poprzeczna-twarzy",
+   "t-policzkowa",
+   "tt-nosowe-tylne-przegrody"
+  ],
+  "strona": "290, 299",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-sutkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-oponowa-srodkowa"
+  ],
+  "strona": "293",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "gg-potyliczne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-skroniowa-powierzchowna",
+   "t-uszna-tylna"
+  ],
+  "strona": "293",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-potyliczna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-potyliczna",
+   "t-skroniowa-powierzchowna"
+  ],
+  "strona": "294",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-poprzeczna-twarzy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-wargowa-gorna",
+   "t-policzkowa"
+  ],
+  "strona": "290, 298",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-podoczodolowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-wargowa-gorna"
+  ],
+  "strona": "290, 299",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "tt-zebodolowe-gorne-przednie",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-zebodolowa-gorna-tylna"
+  ],
+  "strona": "299",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-podniebienna-zstepujaca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podniebienna-wstepujaca"
+  ],
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-zuchwowo-gnykowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-podbrodkowa"
+  ],
+  "strona": "290",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-kanalu-skrzydlowego",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-gardlowa-wstepujaca",
+   "t-rylcowo-sutkowa",
+   "t-szyjna-wewn--g-kanalu-skrzydlowego"
+  ],
+  "strona": "269, 299",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-szyjna-wewn--g-kanalu-skrzydlowego",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-kanalu-skrzydlowego"
+  ],
+  "strona": "269",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-rylcowo-sutkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "g-skalista",
+   "t-kanalu-skrzydlowego"
+  ],
+  "strona": "294, 299",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-bebenkowa-przednia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-bebenkowa-tylna",
+   "t-bebenkowa-dolna",
+   "t-bebenkowa-gorna",
+   "g-szyjno-bebenkowa"
+  ],
+  "strona": "269, 297",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "g-szyjno-bebenkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-bebenkowa-przednia",
+   "t-bebenkowa-tylna",
+   "t-bebenkowa-dolna",
+   "t-bebenkowa-gorna"
+  ],
+  "strona": "269",
+  "zrodlo": "K2"
+ },
+ {
+  "id": "t-bebenkowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-bebenkowa-przednia",
+   "t-bebenkowa-tylna",
+   "t-bebenkowa-gorna",
+   "g-szyjno-bebenkowa"
+  ],
+  "strona": "292",
+  "zrodlo": "K2"
+ }
+]

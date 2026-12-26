@@ -1,0 +1,450 @@
+[
+ {
+  "id": "t-okalajaca-udo-boczna",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-okalajaca-udo-przysrodkowa",
+   "t-posladkowa-gorna",
+   "t-posladkowa-dolna",
+   "t-okalajaca-biodro-gleboka",
+   "tt-przeszywajace"
+  ],
+  "strona": "424",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-udo-przysrodkowa",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-okalajaca-udo-boczna",
+   "t-zaslonowa",
+   "t-posladkowa-dolna",
+   "tt-przeszywajace"
+  ],
+  "strona": "424, 427–428",
+  "ok": true
+ },
+ {
+  "id": "tt-przeszywajace",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-posladkowa-dolna",
+   "t-okalajaca-udo-boczna",
+   "t-okalajaca-udo-przysrodkowa",
+   "t-gorna-boczna-kolana",
+   "t-podkolanowa--gg-miesniowe-gorne"
+  ],
+  "strona": "428, 430, 434",
+  "ok": true
+ },
+ {
+  "id": "t-zstepujaca-kolana",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-gorna-przysrodkowa-kolana",
+   "t-dolna-przysrodkowa-kolana"
+  ],
+  "strona": "430, 433",
+  "ok": true
+ },
+ {
+  "id": "t-podkolanowa--gg-miesniowe-gorne",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "tt-przeszywajace"
+  ],
+  "strona": "434",
+  "ok": true
+ },
+ {
+  "id": "t-gorna-przysrodkowa-kolana",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-zstepujaca-kolana"
+  ],
+  "strona": "433",
+  "ok": true
+ },
+ {
+  "id": "t-gorna-boczna-kolana",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "tt-przeszywajace",
+   "t-dolna-boczna-kolana"
+  ],
+  "strona": "430, 434",
+  "ok": true
+ },
+ {
+  "id": "t-dolna-przysrodkowa-kolana",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-zstepujaca-kolana",
+   "t-wsteczna-piszczelowa-przednia",
+   "t-wsteczna-piszczelowa-tylna"
+  ],
+  "strona": "430, 438",
+  "ok": true
+ },
+ {
+  "id": "t-dolna-boczna-kolana",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-gorna-boczna-kolana",
+   "t-gorna-przysrodkowa-kolana",
+   "t-wsteczna-piszczelowa-przednia",
+   "t-wsteczna-piszczelowa-tylna",
+   "g-okalajaca-strzalke"
+  ],
+  "strona": "434, 440",
+  "ok": true
+ },
+ {
+  "id": "t-wsteczna-piszczelowa-tylna",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-dolna-boczna-kolana",
+   "t-dolna-przysrodkowa-kolana"
+  ],
+  "strona": "438",
+  "ok": true
+ },
+ {
+  "id": "t-wsteczna-piszczelowa-przednia",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-dolna-boczna-kolana",
+   "t-dolna-przysrodkowa-kolana"
+  ],
+  "strona": "438",
+  "ok": true
+ },
+ {
+  "id": "g-okalajaca-strzalke",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-dolna-boczna-kolana"
+  ],
+  "strona": "440",
+  "ok": true
+ },
+ {
+  "id": "t-piszczelowa-przednia--gg-miesniowe",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-piszczelowa-tylna",
+   "t-strzalkowa"
+  ],
+  "strona": "438",
+  "ok": true
+ },
+ {
+  "id": "t-kostkowa-przednia-boczna",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "g-przeszywajaca",
+   "g-kostki-bocznej",
+   "t-boczna-stepu"
+  ],
+  "strona": "440, 442, 446",
+  "ok": true
+ },
+ {
+  "id": "t-kostkowa-przednia-przysrodkowa",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "g-kostki-przysrodkowej",
+   "tt-przysrodkowe-stepu"
+  ],
+  "strona": "440, 446",
+  "ok": true
+ },
+ {
+  "id": "g-kostki-przysrodkowej",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-kostkowa-przednia-przysrodkowa"
+  ],
+  "strona": "440",
+  "ok": true
+ },
+ {
+  "id": "g-kostki-bocznej",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-kostkowa-przednia-boczna"
+  ],
+  "strona": "442",
+  "ok": true
+ },
+ {
+  "id": "g-przeszywajaca",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-kostkowa-przednia-boczna"
+  ],
+  "strona": "440, 442",
+  "ok": true
+ },
+ {
+  "id": "g-laczaca",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-piszczelowa-tylna"
+  ],
+  "strona": "440, 442",
+  "ok": true
+ },
+ {
+  "id": "t-strzalkowa--gg-pietowe",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-piszczelowa-tylna--gg-pietowe"
+  ],
+  "strona": "441, 442",
+  "ok": true
+ },
+ {
+  "id": "t-piszczelowa-tylna--gg-pietowe",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-strzalkowa--gg-pietowe"
+  ],
+  "strona": "441, 442",
+  "ok": true
+ },
+ {
+  "id": "tt-przysrodkowe-stepu",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-kostkowa-przednia-przysrodkowa"
+  ],
+  "strona": "446",
+  "ok": true
+ },
+ {
+  "id": "t-boczna-stepu",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-lukowata",
+   "t-kostkowa-przednia-boczna",
+   "t-podeszwowa-boczna"
+  ],
+  "strona": "446",
+  "ok": true
+ },
+ {
+  "id": "t-lukowata",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-boczna-stepu"
+  ],
+  "strona": "446",
+  "ok": true
+ },
+ {
+  "id": "tt-grzbietowe-srodstopia",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "tt-podeszwowe-srodstopia"
+  ],
+  "strona": "446, 453",
+  "ok": true
+ },
+ {
+  "id": "g-podeszwowa-gleboka",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "luk-podeszwowy"
+  ],
+  "strona": "447, 453",
+  "ok": true
+ },
+ {
+  "id": "g-zatoki-stepu",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-piszczelowa-tylna",
+   "t-podeszwowa-przysrodkowa"
+  ],
+  "strona": "448",
+  "ok": true
+ },
+ {
+  "id": "t-podeszwowa-przysrodkowa--g-gleboka",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "tt-podeszwowe-srodstopia"
+  ],
+  "strona": "449",
+  "ok": true
+ },
+ {
+  "id": "luk-podeszwowy",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "g-podeszwowa-gleboka"
+  ],
+  "strona": "449, 453",
+  "ok": true
+ },
+ {
+  "id": "tt-podeszwowe-srodstopia",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "tt-grzbietowe-srodstopia",
+   "t-podeszwowa-przysrodkowa--g-gleboka"
+  ],
+  "strona": "449, 453",
+  "ok": true
+ },
+ {
+  "id": "luk-podeszwowy--gg-przeszywajace",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "tt-grzbietowe-srodstopia"
+  ],
+  "strona": "446, 453",
+  "ok": true
+ },
+ {
+  "id": "tt-sromowe-zewnetrzne",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-sromowa-wewnetrzna"
+  ],
+  "strona": "398",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-biodro-gleboka",
+  "pole": "zesp",
+  "jest": [
+   "t-biodrowo-ledzwiowa"
+  ],
+  "ma_byc": [
+   "t-biodrowo-ledzwiowa",
+   "t-okalajaca-udo-boczna",
+   "t-podzebrowa",
+   "tt-ledzwiowe"
+  ],
+  "strona": "417",
+  "ok": true
+ },
+ {
+  "id": "tt-ledzwiowe",
+  "pole": "zesp",
+  "jest": [
+   "tt-miedzyzebrowe-tylne",
+   "t-biodrowo-ledzwiowa",
+   "t-okalajaca-biodro-gleboka"
+  ],
+  "ma_byc": [
+   "tt-miedzyzebrowe-tylne",
+   "t-nabrzuszna-dolna",
+   "t-biodrowo-ledzwiowa",
+   "t-okalajaca-biodro-gleboka"
+  ],
+  "strona": "368",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowa-lewa",
+  "pole": "zesp",
+  "jest": [
+   "t-zoladkowa-prawa"
+  ],
+  "ma_byc": [
+   "t-zoladkowa-prawa",
+   "tt-zoladkowe-krotkie"
+  ],
+  "strona": "374–375",
+  "ok": true
+ },
+ {
+  "id": "t-nerkowa--gg-moczowodowe",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-jadrowa-t-jajnikowa"
+  ],
+  "strona": "370",
+  "ok": true
+ },
+ {
+  "id": "t-nerkowa--gg-torebki-tluszczowej",
+  "pole": "zesp",
+  "jest": [],
+  "ma_byc": [
+   "t-nadnerczowa-srodkowa",
+   "t-jadrowa-t-jajnikowa",
+   "tt-ledzwiowe"
+  ],
+  "strona": "371",
+  "ok": true
+ },
+ {
+  "id": "t-opuszki-pracia",
+  "pole": "n (podpis zależny od płci, w interfejsie)",
+  "jest": "t. opuszki prącia",
+  "ma_byc": "u kobiety: t. opuszki przedsionka pochwy (a. bulbi vestibuli vaginae)",
+  "strona": "411–412",
+  "ok": true
+ },
+ {
+  "id": "t-gleboka-pracia",
+  "pole": "n (podpis zależny od płci, w interfejsie)",
+  "jest": "t. głęboka prącia",
+  "ma_byc": "u kobiety: t. głęboka łechtaczki (a. profunda clitoridis)",
+  "strona": "412",
+  "ok": true
+ },
+ {
+  "id": "t-grzbietowa-pracia",
+  "pole": "n (podpis zależny od płci, w interfejsie)",
+  "jest": "t. grzbietowa prącia",
+  "ma_byc": "u kobiety: t. grzbietowa łechtaczki (a. dorsalis clitoridis)",
+  "strona": "412",
+  "ok": true
+ },
+ {
+  "id": "t-nasieniowodu-t-maciczna",
+  "pole": "n (podpis zależny od płci, w interfejsie)",
+  "jest": "t. nasieniowodu / t. maciczna",
+  "ma_byc": "zależnie od płci: t. nasieniowodu (a. ductus deferentis) albo t. maciczna (a. uterina)",
+  "strona": "406–407",
+  "ok": true
+ }
+]

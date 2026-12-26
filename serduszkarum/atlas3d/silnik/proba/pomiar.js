@@ -1,0 +1,4 @@
+(async()=>{const cz=(n,f,k=20)=>{f();const t=performance.now();for(let i=0;i<k;i++)f(i);return n+' '+((performance.now()-t)/k).toFixed(2)};const W=[];a.R.render=()=>{};a.R.clear=()=>{};
+for(const m of [1,3,6]){a.ustaw({kamera:{az:20,el:0,srodek:[0,-92,1100],powiekszenie:m}});for(let i=0;i<30;i++){a.progi();a.krokStanu(300)}a.K.licz();
+W.push('# m='+m+' wyr '+a.wz.reduce((s,x)=>s+(x>.5),0)+' | '+[cz('progi',()=>a.progi()),cz('krokStanu',()=>a.krokStanu(16)),cz('kandydaci',()=>a.napisy.kandydaci()),cz('siatka',()=>a.napisy.siatka()),cz('uloz',()=>a.napisy.uloz()),cz('napisy.klatka',i=>{a.napisy.t=0;a.napisy.klatka(16,true)}),cz('odsiej',()=>{a.socz.lista=[];a.C.odsiej(a.K,a.fr)}),cz('rury.odsiej',()=>a.rury.odsiej(a.fr,a.wz,a.wyrJest,a.przyg,a.K.skala)),cz('traf',i=>a.traf(300+i*20,200+i*20,22)),cz('soczewka',()=>a.krokSoczewki(16)),cz('rysuj(bez GPU)',()=>a.rysuj())].join(' | '));}
+console.log(W.join('\n'))})()

@@ -1,0 +1,10 @@
+- 18:55 KZ3 start; plan, brief, kontrakty, Z6, Z7 przeczytane
+- 19:00 ZYLY-KG sprawdzona: zgodna (tylko drobna kolizja napisu m. naramienny do przesunięcia). Kopie skryptów: robocze/kz3_kopie. Dalej pacha
+- PACHA: poprawiony przebieg ż. podobojczykowej (za obojczykiem, s. 492); żyły i gg. podłopatkowe zgodne. Teraz RAMIE
+- RAMIE: żyły i 3 nowe tętnice zgodne, bez zmian. Teraz PRZEDRAMIE
+- PRZEDRAMIE: żyły i t. pośrodkowa zgodne, bez zmian. Teraz REKA
+- REKA: zamienione miejscami 2 podpisy (linie się krzyżowały); treść zgodna. zyly-kg: przesunięty napis. Teraz ZYLY-KD
+- ZYLY-KD: zgodna, bez zmian (ujęcie od tyłu ma większą skalę – ok). Teraz UDO, KOLANO
+- UDO: usunięta drzazga żyły w szparze kanału przywodzicieli, reszta zgodna; KOLANO zgodne. Teraz PODUDZIE, STOPA
+- PODUDZIE: poprawione ujścia (żż. strzałkowe, przeszywające, węzeł przy pięcie), STOPA i UDO zgodne (udo: ukryte mostki pod mięśniem). Teraz raporty/KZ3_dane.json (robocze/kz3_rap.py), potem kontrola całości i tryb Wszystko
+- 19:05 KONIEC KZ3: 10 tablic żył + 5 tętnic sprawdzone, wszystkie sprawdz.py = 0 błędów; raporty/KZ3_dane.json = 44 wpisy (16 z Z6/Z7 potwierdzone, reszta KZ3; 7 to 'brak_struktury'); skrypt robocze/kz3_rap.py

@@ -1,0 +1,887 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 640">
+<title>Łykanie w czterech kadrach przekroju pośrodkowego: oddychanie, faza przygotowawcza, faza druga i faza przełykowa</title>
+<defs><marker id="gardlo-lykanie-gt" viewBox="0 0 14.77 13.12" refX="8.12" refY="6.56" markerWidth="14.77" markerHeight="13.12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0l14.8 6.6-14.8 6.5 3.2-6.5z" style="fill:var(--fig-teal,#1f8a86);stroke:none"/></marker><marker id="gardlo-lykanie-gg" viewBox="0 0 14.06 12.5" refX="7.73" refY="6.25" markerWidth="14.06" markerHeight="12.5" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0l14.1 6.2-14.1 6.3 3.1-6.2z" style="fill:var(--fig-yel,#a87f0c);stroke:none"/></marker><marker id="gardlo-lykanie-gr" viewBox="0 0 13.36 11.88" refX="7.35" refY="5.94" markerWidth="13.36" markerHeight="11.88" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0l13.4 5.9-13.4 6 2.9-6z" style="fill:var(--fig-art,#b5443a);stroke:none"/></marker><linearGradient id="gardlo-lykanie-atl" x1="256" y1="0" x2="284" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--fig-soft3,#f6e3b4);stop-opacity:.62"/><stop offset="1" style="stop-color:var(--fig-soft3,#f6e3b4);stop-opacity:0"/></linearGradient><linearGradient id="gardlo-lykanie-atlb" x1="256" y1="0" x2="284" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:.07"/><stop offset="1" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:0"/></linearGradient><linearGradient id="gardlo-lykanie-amczg" x1="0" y1="17" x2="0" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:currentColor;stop-opacity:0"/><stop offset="1" style="stop-color:currentColor;stop-opacity:1"/></linearGradient><mask id="gardlo-lykanie-amcz" maskUnits="userSpaceOnUse" x="30" y="2" width="240" height="130" style="mask-type:alpha"><rect x="30" y="2" width="240" height="130" style="fill:url(#gardlo-lykanie-amczg)"/></mask><clipPath id="gardlo-lykanie-aczaszkak"><use href="#gardlo-lykanie-u0"/></clipPath><clipPath id="gardlo-lykanie-azcw"><use href="#gardlo-lykanie-u1"/></clipPath><clipPath id="gardlo-lykanie-azkw"><use href="#gardlo-lykanie-u2"/></clipPath><clipPath id="gardlo-lykanie-achnh"><use href="#gardlo-lykanie-u3"/></clipPath><clipPath id="gardlo-lykanie-akrC1k"><use href="#gardlo-lykanie-u4"/></clipPath><clipPath id="gardlo-lykanie-akrC2k"><use href="#gardlo-lykanie-u5"/></clipPath><clipPath id="gardlo-lykanie-akrC3k"><use href="#gardlo-lykanie-u6"/></clipPath><clipPath id="gardlo-lykanie-akrC4k"><use href="#gardlo-lykanie-u7"/></clipPath><clipPath id="gardlo-lykanie-akrC5k"><use href="#gardlo-lykanie-u8"/></clipPath><clipPath id="gardlo-lykanie-akrC6k"><use href="#gardlo-lykanie-u9"/></clipPath><clipPath id="gardlo-lykanie-akrC7k"><use href="#gardlo-lykanie-u10"/></clipPath><clipPath id="gardlo-lykanie-akrTh1k"><use href="#gardlo-lykanie-u11"/></clipPath><clipPath id="gardlo-lykanie-anosw"><use href="#gardlo-lykanie-u12"/></clipPath><linearGradient id="gardlo-lykanie-anosg" x1="0" y1="55" x2="0" y2="146" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:currentColor;stop-opacity:.16"/><stop offset="0.3" style="stop-color:currentColor;stop-opacity:.03"/><stop offset="0.7" style="stop-color:currentColor;stop-opacity:.04"/><stop offset="1" style="stop-color:currentColor;stop-opacity:.13"/></linearGradient><clipPath id="gardlo-lykanie-akmb"><use href="#gardlo-lykanie-u13"/></clipPath><clipPath id="gardlo-lykanie-akib"><use href="#gardlo-lykanie-u14"/></clipPath><g id="gardlo-lykanie-tyl" style="fill:none">
+<use href="#gardlo-lykanie-u15" style="fill:url(#gardlo-lykanie-atl)"/>
+<use href="#gardlo-lykanie-u15" style="fill:url(#gardlo-lykanie-atlb)"/>
+<g mask="url(#gardlo-lykanie-amcz)">
+<use href="#gardlo-lykanie-u0" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u0" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-aczaszkak)">
+<use href="#gardlo-lykanie-u0" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u0" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M241.1 100.1l1.1 .1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.25;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u0" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u0" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u1" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u1" style="fill:var(--fig-musc,#c9705f);fill-opacity:.34"/>
+<g clip-path="url(#gardlo-lykanie-azcw)">
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u1" stroke-width="13.2" stroke-opacity=".035"/><use href="#gardlo-lykanie-u1" stroke-width="9" stroke-opacity=".045"/><use href="#gardlo-lykanie-u1" stroke-width="5.4" stroke-opacity=".055"/><use href="#gardlo-lykanie-u1" stroke-width="2.7" stroke-opacity=".07"/></g>
+<use href="#gardlo-lykanie-u1" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<use href="#gardlo-lykanie-u1" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u2" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u2" style="fill:var(--fig-musc,#c9705f);fill-opacity:.34"/>
+<g clip-path="url(#gardlo-lykanie-azkw)">
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u2" stroke-width="13.2" stroke-opacity=".035"/><use href="#gardlo-lykanie-u2" stroke-width="9" stroke-opacity=".045"/><use href="#gardlo-lykanie-u2" stroke-width="5.4" stroke-opacity=".055"/><use href="#gardlo-lykanie-u2" stroke-width="2.7" stroke-opacity=".07"/></g>
+<use href="#gardlo-lykanie-u2" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<use href="#gardlo-lykanie-u2" style="stroke:currentColor;stroke-width:1.49"/>
+</g>
+<use href="#gardlo-lykanie-u3" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u3" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-achnh)">
+<use href="#gardlo-lykanie-u3" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u3" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u3" style="stroke:currentColor;stroke-width:1.35"/>
+<use href="#gardlo-lykanie-u16" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u16" style="fill:var(--fig-soft4,#e3dcef)"/>
+<use href="#gardlo-lykanie-u16" style="stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u17" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u17" style="fill:var(--fig-soft4,#e3dcef)"/>
+<use href="#gardlo-lykanie-u17" style="stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u18" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u18" style="fill:var(--fig-soft4,#e3dcef)"/>
+<use href="#gardlo-lykanie-u18" style="stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u19" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u19" style="fill:var(--fig-soft4,#e3dcef)"/>
+<use href="#gardlo-lykanie-u19" style="stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u20" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u20" style="fill:var(--fig-soft4,#e3dcef)"/>
+<use href="#gardlo-lykanie-u20" style="stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u21" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u21" style="fill:var(--fig-soft4,#e3dcef)"/>
+<use href="#gardlo-lykanie-u21" style="stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u4" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u4" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrC1k)">
+<use href="#gardlo-lykanie-u4" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u4" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<use href="#gardlo-lykanie-u4" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u4" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u5" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u5" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrC2k)">
+<use href="#gardlo-lykanie-u5" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u5" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M272.6 159.5l-.8 1.2M270.6 163.8l.3 0M273.9 166.8l-.4 1.3M274.2 169.5l-.1 .2M277.3 176.8l.1 1.3M276.1 181l-1.2 0M273.2 184.4l.2 1.5M277.4 185.1l-.1 1.7M276.6 187.5l-.6 2M270.5 194.6l0 1.1M274.3 196.5l.3 2.1M268.5 201l1 .6M278.3 201.2l.5 1.5M266.1 204.1l.3 .4M264.8 207.7l-1.5 1.2M264.6 214.2l.5 1.1M281.8 211.3l-.2 .1M263.3 215.7l-.9 .2M267.3 215.7l.2 0M271.8 217.7l-.4 2.1M283.8 216.8l-.1 .8M267.1 221.8l-.5 0M272.3 221.6l-.1 .2M284.8 222.5l-.6 1.4M267.7 230.1l.9 .1M279.1 230.2l.6 .4M263.5 233.4l1.4 1.6M283.2 232.7l.5 1.9M286.3 232.5l.3 .4M262.2 238.1l0 .8M272.3 238l.2 .5M279.3 238.3l1.6 1.1M268.7 243.3l.8 1.9M277.2 241.8l-1.4 1M261.8 247.4l1.8 .7M266.5 245.1l-1.3 .1M263.4 249.9l-.3 1.3M267.9 251.7l1.2 1.8M274.7 249.6l-.3 1.8M284.6 252.1l.4 .6" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.33;stroke-opacity:.3"/>
+<path d="M270 187.7l1.4 .3M271.9 203.3l0 1.1M275 205.9l-.3 1M270.1 208.8l1.9 .3M274.9 210l-1.5 1.3M279.2 207.7l-.2 .1M281.5 209.7l.5 .3M274.5 221l.5 .9M264.1 224.2l-.3 2.2M281.5 225.8l-2.1 .8M277.3 230.2l.9 .6M267.7 233.9l-.8 .9M272.9 233.1l2.1 .2M267.5 236.8l1.5 1.3M272.8 240.7l-.4 .6M283.9 242.7l-1.4 .6M274.2 245.2l.2 1.1M284.4 247.8l-.9 .2M287.5 251.8l.1 .2" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.26;stroke-opacity:.3"/>
+<path d="M274.4 164.3l-.4 .1M271 172.1l0 .2M273.2 174.3l.8 .9M269.5 193.3l-1.3 .4M274.3 192.7l.6 .4M278.5 190.7l-.2 1.7M266.8 195.5l1.4 .9M273.2 201.3l1.8 .3M279.4 203.7l1.6 .2M285.1 204.9l.7 .8M270.8 213l-.9 1.7M276.2 212.8l-.4 .9M285.3 214l-1.3 1.8M278.4 217.3l-1.2 .9M280 220.8l-2.1 1M267.7 225.1l1.7 .6M272.3 225.6l-.4 1.3M277.6 225l-2.1 .6M272 229.7l-.5 .2M285.8 229.9l.2 2.2M277.8 235.3l-.5 .1M276.6 238.1l-.6 .4M285.1 236.4l0 .9M265.1 242l-1.8 1.4M271.1 247.6l1 2.1M281.4 247.4l-.5 .5M279.4 249.1l-1.5 .2" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.47;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u5" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u5" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u6" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u6" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrC3k)">
+<use href="#gardlo-lykanie-u6" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u6" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M264.2 268.5l.5 .4M261.8 273.2l-2 0M267.6 275.6l-.3 1M276.8 275.5l-.5 1.1M265 281.1l.7 1.6M272.1 280.6l.9 .8M279.3 278.9l-1.1 .8M284.1 279.7l-.6 1.8M260.3 285.2l-.6 1.2M265.2 282.9l.4 .6M277.1 283.2l-.8 .6" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.33;stroke-opacity:.3"/>
+<path d="M280.8 272.1l.7 1.3M264.1 275.6l.5 .3M273.4 275.9l-.4 2M261.6 278.8l.5 2M275.8 280.2l.7 1.6M269.8 284.2l-.2 .1M283.6 283.3l-1.1 1.7" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.26;stroke-opacity:.3"/>
+<path d="M267.2 272.6l-1.6 1.1M272.2 272.5l1.4 1.4M276.9 271.7l-1.6 .1M283.5 277.2l.5 .1M272.6 284.1l-1.3 .1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.47;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u6" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u6" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u7" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u7" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrC4k)">
+<use href="#gardlo-lykanie-u7" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u7" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M265 300.4l.5 .5M282.8 300.3l.3 .6M261.4 301.6l1.4 .3M275.5 301.8l-1.2 .5M284.8 304.2l.7 .2M265.1 307.6l.5 2.2M269.4 307.2l.1 1.1M277.5 306.2l-.8 1.1M267.3 311.4l.7 .7M278.1 310.3l-1.8 .3M285.5 312.4l.6 1.3" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.33;stroke-opacity:.3"/>
+<path d="M273 301.8l-.9 1.9M280.6 303.6l0 .8M284.8 307l-.2 0M270.7 310l1.3 0M280.5 312.8l.5 .5M264.1 315.3l-1.3 .2" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.26;stroke-opacity:.3"/>
+<path d="M265.6 302.2l-1 .1M273.3 307l.2 1.5M287.3 314.3l-.6 .1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.47;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u7" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u7" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u8" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u8" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrC5k)">
+<use href="#gardlo-lykanie-u8" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u8" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M272.9 334.4l-.6 .9M277.9 336.4l.5 0M286.4 336.1l-1 .3M286.5 339.9l.2 .2M263.5 343.3l-.2 0M285.9 343.9l.5 .9M270.7 345.9l.3 .6M286.7 348.2l.6 2" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.33;stroke-opacity:.3"/>
+<path d="M281.5 332.4l.6 .6M267.4 334.8l.1 .3M266.1 338.8l0 .5M276.8 338.6l.1 .3M280.2 337.9l0 1M273.7 342.5l.2 0M278.7 344.4l.1 .3M267.5 347l-1.6 .4" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.26;stroke-opacity:.3"/>
+<path d="M264.7 335.9l1.7 1.4M283.1 335.9l-.2 .1M269.3 338.5l1.3 .7M268.2 342l-.7 .1M283 342.7l-1.6 1M289.4 346.9l.2 1.5" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.47;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u8" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u8" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u9" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u9" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrC6k)">
+<use href="#gardlo-lykanie-u9" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u9" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M267.3 368.1l1.5 1.5M275.5 366.3l1.2 .3M282.2 365.9l2.2 .3M270.1 370.7l-.9 .7M283.1 371.3l-1.4 .9M287.1 369.4l.4 .1M270 375.4l.4 .4M268.6 377.9l.1 .4" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.33;stroke-opacity:.3"/>
+<path d="M271.1 366.9l-1.4 1.8M279.7 369.2l1.6 .2M275.1 374.1l1.4 .6M284.8 373.5l-.7 .9M282.2 378.9l.8 .1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.26;stroke-opacity:.3"/>
+<path d="M285.7 365.7l.7 .4M290.2 365.5l.1 2M273.6 369.2l.6 .3M267.5 375.7l2 .3M280.4 373.4l.2 1.7M291.8 374.9l.6 .2M274.8 378.9l.4 .4M293.6 380l-.5 .5" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.47;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u9" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u9" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u10" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u10" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrC7k)">
+<use href="#gardlo-lykanie-u10" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u10" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M271.7 399.6l.7 2.2M274.2 399.1l1.7 1.2M283.6 399.6l.2 2.3M276.4 401.6l-1.4 1.4M281.8 401.7l.2 .5M290.6 403.2l0 .3M296.4 401l-2.1 .1M274.4 408.2l-1.6 .2M290.9 407l.1 .3M294.8 408.1l1.7 1.4M273 410.5l-1.8 .2M297.8 410.1l.6 1.3" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.33;stroke-opacity:.3"/>
+<path d="M273.2 403.8l-.1 .9M288.7 402.6l.1 .1M278.7 408.1l1.2 1.7M286 405.1l-.3 .1M288.9 409.6l-.7 .1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.26;stroke-opacity:.3"/>
+<path d="M279.6 396.9l-.2 .2M290.4 397.9l0 .9M294.2 396.7l-.7 .7M271 406.6l1.1 .5M269.4 411l-.5 .3M277.7 411.8l-1.4 .1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.47;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u10" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u10" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u11" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u11" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-akrTh1k)">
+<use href="#gardlo-lykanie-u11" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u11" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M276.9 431.1l-2 .9M285 429.5l2.3 0M300.6 430.2l0 1.9M279.7 433.1l-.1 1.4M287 433.2l.3 .1M293.3 433.4l-1.5 .4" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.33;stroke-opacity:.3"/>
+<path d="M291.6 429.9l.7 1.2" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.26;stroke-opacity:.3"/>
+<path d="M280.1 429.2l.5 1.1M296.6 430.5l.2 .3M283.8 434.5l.9 1.7M299.5 433.1l-1.2 1.7" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.47;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u11" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u11" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u12" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u12" style="fill:var(--fig-musc,#c9705f);fill-opacity:.42"/>
+<g clip-path="url(#gardlo-lykanie-anosw)">
+<use href="#gardlo-lykanie-u12" style="fill:url(#gardlo-lykanie-anosg)"/>
+<path d="M46 88c-.6 2.7-3.2 10.8-3.4 16-.2 5.2 .7 10.5 2.4 15 1.7 4.5 6 7.7 8 12 2 4.3 3.3 11.7 4 14" style="stroke:currentColor;stroke-width:5;stroke-opacity:.07"/>
+<path d="M45 88c-.6 2.7-3.4 10.7-3.6 16-.2 5.3 .6 11.3 2.4 16 1.8 4.7 6.2 7.8 8.2 12 2 4.2 3 10.8 3.6 13" style="stroke:currentColor;stroke-width:1;stroke-opacity:.4"/>
+<path d="M26.1 128.5q1 3-.9 6M30.9 130.4q1 3-1.8 6M23.2 135.3q1 3-1.2 6M26.1 138.9q.9 3-.6 6M33.9 127q1 3-.1 6M25 130.6q1 3 .6 6M29.8 133.1q1 3 0 6M23.8 133.4q1 3-.2 6M26.9 116.7q1 3 .6 6M29.1 132.5q1 3 .7 6M32.3 137.2q1 3-.8 6M33.4 126.2q1 3 .8 6" style="stroke:currentColor;stroke-width:.7;stroke-opacity:.35"/>
+<use href="#gardlo-lykanie-u13" transform="translate(.8 5)" style="fill:currentColor;fill-opacity:.042;stroke:currentColor;stroke-width:6;stroke-opacity:.07"/>
+<use href="#gardlo-lykanie-u13" transform="translate(.8 3.4)" style="fill:currentColor;fill-opacity:.06;stroke:currentColor;stroke-width:3.5;stroke-opacity:.1"/>
+<use href="#gardlo-lykanie-u13" transform="translate(.8 2)" style="fill:currentColor;fill-opacity:.084;stroke:currentColor;stroke-width:1.5;stroke-opacity:.14"/>
+<use href="#gardlo-lykanie-u13" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u13" style="fill:var(--fig-musc,#c9705f);fill-opacity:.36"/>
+<g clip-path="url(#gardlo-lykanie-akmb)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u13" stroke-width="18" stroke-opacity=".124"/><use href="#gardlo-lykanie-u13" stroke-width="11" stroke-opacity=".161"/><use href="#gardlo-lykanie-u13" stroke-width="5.5" stroke-opacity=".198"/></g>
+<use href="#gardlo-lykanie-u13" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.112"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u13" stroke-width="7" stroke-opacity=".256"/><use href="#gardlo-lykanie-u13" stroke-width="3" stroke-opacity=".48"/></g>
+</g>
+<use href="#gardlo-lykanie-u13" style="stroke:currentColor;stroke-width:1.55"/>
+<path d="M95.8 89.7c2.9-.5 10.9-3 17.2-3.3 6.3-.2 13.9 .8 20.5 1.8 6.6 .9 13.8 2.7 19 4 5.2 1.4 10 3.4 12 4.1" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-opacity:.42"/>
+<use href="#gardlo-lykanie-u14" transform="translate(.8 5)" style="fill:currentColor;fill-opacity:.042;stroke:currentColor;stroke-width:6;stroke-opacity:.07"/>
+<use href="#gardlo-lykanie-u14" transform="translate(.8 3.4)" style="fill:currentColor;fill-opacity:.06;stroke:currentColor;stroke-width:3.5;stroke-opacity:.1"/>
+<use href="#gardlo-lykanie-u14" transform="translate(.8 2)" style="fill:currentColor;fill-opacity:.084;stroke:currentColor;stroke-width:1.5;stroke-opacity:.14"/>
+<use href="#gardlo-lykanie-u14" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u14" style="fill:var(--fig-musc,#c9705f);fill-opacity:.36"/>
+<g clip-path="url(#gardlo-lykanie-akib)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u14" stroke-width="18" stroke-opacity=".124"/><use href="#gardlo-lykanie-u14" stroke-width="11" stroke-opacity=".161"/><use href="#gardlo-lykanie-u14" stroke-width="5.5" stroke-opacity=".198"/></g>
+<use href="#gardlo-lykanie-u14" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.112"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u14" stroke-width="7" stroke-opacity=".256"/><use href="#gardlo-lykanie-u14" stroke-width="3" stroke-opacity=".48"/></g>
+</g>
+<use href="#gardlo-lykanie-u14" style="stroke:currentColor;stroke-width:1.55"/>
+<path d="M76.5 121.8c3.3-.1 12.2-.6 20-.6 7.8 0 17.8 .3 26.5 .7 8.8 .4 18.2 1.1 26 1.6 7.8 .5 17.1 1.2 20.5 1.4" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-opacity:.42"/>
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u12" stroke-width="19.8" stroke-opacity=".025"/><use href="#gardlo-lykanie-u12" stroke-width="13.5" stroke-opacity=".032"/><use href="#gardlo-lykanie-u12" stroke-width="8.1" stroke-opacity=".038"/><use href="#gardlo-lykanie-u12" stroke-width="4.05" stroke-opacity=".049"/></g>
+<use href="#gardlo-lykanie-u12" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<path d="M18.6 139.6c-.2-1.4-2.1-5.2-1.2-8.6 .9-3.4 4-7.2 6.6-12 2.6-4.8 5.8-11.2 9-17 3.2-5.8 6.7-12.3 10-18 3.3-5.7 6.5-11.9 10-16 3.5-4.1 5.8-6.6 11-8.5 5.2-1.9 12.3-2.5 20-3.1 7.7-.6 17.7-.8 26-.8 8.3 0 17.3 0 24 .6 6.7 .6 12.2 1.4 16 3.2 3.8 1.8 5.2 4.7 7 7.6 1.8 2.9 1.8 6.7 4 10 2.2 3.3 5.2 7.3 9 10 3.8 2.7 11.7 5 14 6" style="stroke:currentColor;stroke-width:2.03"/>
+<path d="M183 143.6c-5.5-.2-20.8-1-33-1.2-12.2-.2-27.3 0-40 .2-12.7 .2-26.7 .8-36 1.2-9.3 .4-14.5 .8-20 1.2-5.5 .4-9.5 1.2-13 1.4-3.5 .2-5.5 .1-8-.4-2.5-.5-4.6-1.5-7-2.6-2.4-1.1-6.2-3.2-7.4-3.8" style="stroke:currentColor;stroke-width:2.03"/>
+</g><clipPath id="gardlo-lykanie-aszczk"><use href="#gardlo-lykanie-u22"/></clipPath><clipPath id="gardlo-lykanie-azuchk"><use href="#gardlo-lykanie-u23"/></clipPath><clipPath id="gardlo-lykanie-az1"><use href="#gardlo-lykanie-u24"/></clipPath><clipPath id="gardlo-lykanie-az2"><use href="#gardlo-lykanie-u25"/></clipPath><g id="gardlo-lykanie-przod" style="fill:none">
+<use href="#gardlo-lykanie-u26" style="fill:var(--fig-musc,#c9705f);stroke:currentColor;stroke-width:1.62"/>
+<use href="#gardlo-lykanie-u26" style="fill:currentColor;fill-opacity:.28"/>
+<use href="#gardlo-lykanie-u27" style="fill:var(--fig-musc,#c9705f);fill-opacity:.72"/>
+<path d="M45.6 160.1q-1.6 8.5-2.9 17.1M44.2 156.4q-2.2 12-4.4 24.1M42.6 154.4q-2.7 13-5 26.1M40.7 153.4q-.4 3.3-1.2 6.5M38.4 166.6q-1.3 9-2.9 18" style="stroke:currentColor;stroke-width:.7;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u27" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u28" style="fill:var(--fig-musc,#c9705f);fill-opacity:.72"/>
+<path d="M39.1 197.3q3.7 6.5 7.5 13M36 197.3q5.6 10.9 11.3 21.9M37 204.4q4.7 9.3 9.9 18.4" style="stroke:currentColor;stroke-width:.7;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u28" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u29" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u29" style="fill:var(--fig-musc,#c9705f);fill-opacity:.5"/>
+<path d="M70.4 175.6c.2-.4 .2-1.1 1.1-2.6 .9-1.5 2.4-4.6 4.5-6.6 2.1-2 4-3.9 8-5.4 4-1.5 9-2.6 16-3.6 7-1 17.3-2 26-2.4 8.7-.4 17-.2 26 .2 9 .4 23.3 1.8 28 2.2" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u22" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u22" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-aszczk)">
+<use href="#gardlo-lykanie-u22" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u22" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M94.4 149.7l-.1 1.6M170.9 149.6l-.3 0M180.2 149.4l-.2 .1M66 153.6l.4 .5M69.6 151.1l-.1 .2M84.3 152l-1.3 .6M87.9 153.7l0 1M94.8 152.1l0 .2M64.1 157.3l.1 .6M66.6 157.5l1 1.5M71 158.5l.4 .1M62.2 162.7l-.2 .1M67 166.9l1.1 1.3M69.2 167.1l.9 1.4" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.1;stroke-opacity:.3"/>
+<path d="M97.4 150l1.7 .2M106.7 149.5l.3 1.9M75.9 151.8l1 1.1M93.2 152.2l.5 .5M73.4 155.7l-.3 .2M62.7 159.9l-.2 .9M65.1 160.3l0 .2M68.2 164.2l.7 1.6M73.3 162.6l-1.3 .7M62.8 166.9l-.6 .8" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.94;stroke-opacity:.3"/>
+<path d="M102.6 149.2l-1.4 .6M78.3 153.7l-.8 .3M76.9 155.9l-.1 1.8M80.6 155.9l.2 .9M84.3 154.7l-1.8 .3M73.2 159.9l1.5 .2" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.33;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u22" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u22" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u23" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u23" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-azuchk)">
+<use href="#gardlo-lykanie-u23" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u23" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M61.8 218.1l1.2 .1M66.6 218.1l1.2 .4M63.9 220.9l2.2 1M60.6 227.1l.6 .7M71.1 224.9l.1 1.8M64.7 229.8l-1 1.3M62.4 234.6l.5 .7M57.8 237.9l-1.5 .1M64 239.9l1.1 .4M67.1 238.6l2.1 1M78.1 238.8l-.4 .1M60 249.4l-.1 1.4M62.5 247.3l-.7 .4M73 248l-.7 .3M77.8 248.1l-.2 .5M54.3 251l.3 .5M61.1 252l.8 1.5M58.3 255.5l.5 1.2M65.1 257.1l1 2M74.2 258.1l.4 1.1M78.8 256.6l-.6 .8M66.2 260.4l-1.9 .4M76.7 261.1l-.7 1.4M54.1 264l.8 1.5M56.8 264.8l.3 2.3M69.9 266.8l.1 1.7M75.1 265.5l-.6 .6M55.2 268.9l-.5 2M61.8 269.3l.3 .1M69.6 271.3l1.3 1.1M77 268.8l1.4 1.8M72.5 275l0 2.3M61.8 277.8l-1 1.3M70.3 280.3l.1 .9" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.47;stroke-opacity:.3"/>
+<path d="M67.6 220.1l-2.2 .1M66.4 226.3l1 .2M67.3 229.1l-1 .7M75.1 229.1l.2 1.5M55 244.3l-.9 .4M61.6 243.9l-.7 .7M67.2 242.5l-1.8 .1M71.7 243.6l1.4 .1M75.7 242.6l.8 1M72.7 253.5l-1.6 .7M77.9 252.4l.5 .7M52.8 255.4l.4 1.4M68.2 256.1l-1.4 .4M52.4 261.2l.2 .9M79.7 259.9l1.1 1.4M79.5 265.4l1.2 1.5M68.6 276l.1 .3" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.46;stroke-opacity:.3"/>
+<path d="M67.1 234.9l-.6 .7M70 232.9l-1.4 .1M74.7 235.3l.4 .7M75.4 238.8l.1 1.8M54.1 249l1 1.9M69.4 248.6l1.7 1M66.4 251.4l-.2 .1M55.8 260.4l0 .4M60.1 259.6l1 .4M71.1 262.4l-.5 .6M61.8 266.6l.3 1.5M65.5 269.8l1.1 .2M54.3 273l1.1 .9M59.2 273.7l-.1 .4M64.8 273.2l.2 .9M66.3 277.4l-1.2 .6" style="stroke:var(--fig-yel,#a87f0c);stroke-width:1.57;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u23" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u23" style="stroke:currentColor;stroke-width:2.03"/>
+<path d="M58 172c-.9-2.1 2.5-8.4 4.4-12 1.9-3.6 5.1-7.7 7-9.6 1.9-1.9 3.4-2.2 4.2-1.8 .8 .4 .8 2 .4 4.4-.4 2.4-1.8 6.7-2.8 10-1 3.3-1.2 8.1-3.4 9.6-2.2 1.5-8.9 1.5-9.8-.6z" style="fill:var(--fig-soft3,#f6e3b4);stroke:currentColor;stroke-width:1;stroke-opacity:.75"/>
+<path d="M61 213c-1.3 2.2 .5 8.7 1.6 13 1.1 4.3 3.4 10.2 4.8 13 1.4 2.8 2.7 4.2 3.6 4 .9-.2 1.7-1.8 2-5 .3-3.2 0-9.8-.4-14-.4-4.2-.3-9.6-2.2-11.4-1.9-1.8-8.1-1.8-9.4 .4z" style="fill:var(--fig-soft3,#f6e3b4);stroke:currentColor;stroke-width:1;stroke-opacity:.75"/>
+<use href="#gardlo-lykanie-u24" style="fill:var(--fig-bg,#fdfbf2)"/>
+<g clip-path="url(#gardlo-lykanie-az1)">
+<use href="#gardlo-lykanie-u24" transform="translate(-1.2 -.8)" style="stroke:var(--fig-ven,#3f6c9c);stroke-width:4;stroke-opacity:.18"/>
+</g>
+<use href="#gardlo-lykanie-u24" style="stroke:currentColor;stroke-width:1.76"/>
+<use href="#gardlo-lykanie-u25" style="fill:var(--fig-bg,#fdfbf2)"/>
+<g clip-path="url(#gardlo-lykanie-az2)">
+<use href="#gardlo-lykanie-u25" transform="translate(-1.2 -.8)" style="stroke:var(--fig-ven,#3f6c9c);stroke-width:4;stroke-opacity:.18"/>
+</g>
+<use href="#gardlo-lykanie-u25" style="stroke:currentColor;stroke-width:1.76"/>
+</g><clipPath id="gardlo-lykanie-sgarw"><use href="#gardlo-lykanie-u30"/></clipPath><linearGradient id="gardlo-lykanie-swal" x1="0" y1="120" x2="0" y2="208" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:.5"/><stop offset="0.5" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:.42"/><stop offset="1" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:0"/></linearGradient><linearGradient id="gardlo-lykanie-swalb" x1="0" y1="120" x2="0" y2="208" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--fig-bg,#fdfbf2);stop-opacity:.9"/><stop offset="0.5" style="stop-color:var(--fig-bg,#fdfbf2);stop-opacity:.6"/><stop offset="1" style="stop-color:var(--fig-bg,#fdfbf2);stop-opacity:0"/></linearGradient><linearGradient id="gardlo-lykanie-swalk" x1="0" y1="120" x2="0" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:currentColor;stop-opacity:.8"/><stop offset="0.35" style="stop-color:currentColor;stop-opacity:.5"/><stop offset="1" style="stop-color:currentColor;stop-opacity:0"/></linearGradient><clipPath id="gardlo-lykanie-smgdb"><use href="#gardlo-lykanie-u31"/></clipPath><clipPath id="gardlo-lykanie-sustw"><use href="#gardlo-lykanie-u32"/></clipPath><clipPath id="gardlo-lykanie-smpb"><use href="#gardlo-lykanie-u33"/></clipPath><clipPath id="gardlo-lykanie-skrw"><use href="#gardlo-lykanie-u34"/></clipPath><clipPath id="gardlo-lykanie-starh"><use href="#gardlo-lykanie-u35"/></clipPath><clipPath id="gardlo-lykanie-spph"><use href="#gardlo-lykanie-u36"/></clipPath><clipPath id="gardlo-lykanie-stch0h"><use href="#gardlo-lykanie-u37"/></clipPath><clipPath id="gardlo-lykanie-stch1h"><use href="#gardlo-lykanie-u38"/></clipPath><clipPath id="gardlo-lykanie-stch2h"><use href="#gardlo-lykanie-u39"/></clipPath><clipPath id="gardlo-lykanie-stch3h"><use href="#gardlo-lykanie-u40"/></clipPath><clipPath id="gardlo-lykanie-stch4h"><use href="#gardlo-lykanie-u41"/></clipPath><clipPath id="gardlo-lykanie-szk"><use href="#gardlo-lykanie-u42"/></clipPath><clipPath id="gardlo-lykanie-snalb"><use href="#gardlo-lykanie-u43"/></clipPath><clipPath id="gardlo-lykanie-spth"><use href="#gardlo-lykanie-u44"/></clipPath><clipPath id="gardlo-lykanie-sbg"><use href="#gardlo-lykanie-u45"/></clipPath><clipPath id="gardlo-lykanie-sjezb"><use href="#gardlo-lykanie-u46"/></clipPath><clipPath id="gardlo-lykanie-sgnk"><use href="#gardlo-lykanie-u47"/></clipPath><clipPath id="gardlo-lykanie-spodnb"><use href="#gardlo-lykanie-u48"/></clipPath><g id="gardlo-lykanie-s" style="fill:none">
+<use href="#gardlo-lykanie-tyl"/>
+<use href="#gardlo-lykanie-u49" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u49" style="fill:var(--fig-soft3,#f6e3b4);fill-opacity:.55"/>
+<use href="#gardlo-lykanie-u49" style="fill:var(--fig-musc,#c9705f);fill-opacity:.1"/>
+<use href="#gardlo-lykanie-u50" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u50" style="fill:var(--fig-musc,#c9705f);fill-opacity:.8"/>
+<path d="M245.7 133c.6 2.8 2.9 11.5 3.5 17 .6 5.5-.1 10.7 .1 16 .1 5.3 .4 10.3 .8 16 .5 5.7 1.3 11.3 1.8 18 .5 6.7 .9 14.3 1.1 22 .2 7.7 0 16-.1 24-.1 8-.5 15.7-.6 24-.2 8.3-.3 17.3-.3 26 .1 8.7 .1 17.3 .3 26 .2 8.7 .5 17.7 .9 26 .5 8.3 1 16 1.7 24 .7 8 1.5 15.3 2.5 24 1.1 8.7 2.1 15 3.6 28 1.5 13 4.6 41.7 5.6 50" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<path d="M247 150c0 2.7-.3 10.7-.2 16 .1 5.3 .2 10.3 .6 16 .4 5.7 1.2 11.3 1.6 18 .4 6.7 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 .8 17.7 1.4 26 .6 8.3 1.2 16 2 24 .8 8 1.7 15.3 2.8 24 1.1 8.7 2.2 15 3.6 28 1.4 13 4.2 41.7 5 50" style="stroke:currentColor;stroke-width:.7;stroke-opacity:.25"/>
+<path d="M249.4 356c-.3 3-1 12-2 18-1 6-3.1 12-3.8 18-.7 6-.9 10-.4 18 .5 8 2 19.3 3.2 30 1.2 10.7 3.3 28.3 4 34l6.2 0c-.7-5.7-2.9-23.3-4-34-1.1-10.7-2-22-2.4-30-.4-8-.2-11.7-.2-18 0-6.3 .5-13.7 .4-20-.1-6.3-.7-15-.8-18z" style="fill:var(--fig-musc,#c9705f);fill-opacity:.75"/>
+<path d="M250 392c-.1 3-.8 10-.4 18 .4 8 1.8 19.3 3 30 1.2 10.7 3.3 28.3 4 34" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u30" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u30" style="fill:var(--fig-musc,#c9705f);fill-opacity:.3"/>
+<g clip-path="url(#gardlo-lykanie-sgarw)">
+<path d="M214 103c1.7 1.7 7.3 5.8 10 10 2.7 4.2 4.7 9.2 6 15 1.3 5.8 1.5 13 2 20 .5 7 .8 18.3 1 22" style="stroke:currentColor;stroke-width:11;stroke-opacity:.07"/>
+<path d="M217 107c1.3 1.7 5.9 6 8 10 2.1 4 3.5 8.5 4.6 14 1.1 5.5 1.5 15.8 1.8 19" style="stroke:currentColor;stroke-width:6;stroke-opacity:.1"/>
+<path d="M219 110c1.1 1.6 4.8 5.9 6.4 9.6 1.6 3.7 2.4 8 3.2 12.4 .8 4.4 1.2 11.7 1.4 14" style="stroke:currentColor;stroke-width:2.4;stroke-opacity:.14"/>
+<use href="#gardlo-lykanie-u51" transform="translate(2.4 1)" style="stroke:currentColor;stroke-width:5;stroke-opacity:.08"/>
+<use href="#gardlo-lykanie-u52" style="fill:url(#gardlo-lykanie-swalb)"/>
+<use href="#gardlo-lykanie-u52" style="fill:url(#gardlo-lykanie-swal)"/>
+<use href="#gardlo-lykanie-u53" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.4;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u54" style="stroke:url(#gardlo-lykanie-swalk);stroke-width:1.1"/>
+<path d="M203.6 134c.5 1.5 2.5 5.7 3 9 .5 3.3-.2 9.2-.2 11" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:9;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u55" style="fill:var(--fig-musc,#c9705f)"/>
+<use href="#gardlo-lykanie-u55" style="fill:currentColor;fill-opacity:.42;stroke:currentColor;stroke-width:1.35"/>
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u30" stroke-width="18.7" stroke-opacity=".021"/><use href="#gardlo-lykanie-u30" stroke-width="12.75" stroke-opacity=".027"/><use href="#gardlo-lykanie-u30" stroke-width="7.65" stroke-opacity=".033"/><use href="#gardlo-lykanie-u30" stroke-width="3.82" stroke-opacity=".042"/></g>
+<use href="#gardlo-lykanie-u30" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<path d="M184 93c2.3-.4 9.3-2.8 14-2.4 4.7 .4 9.5 2.4 14 5 4.5 2.6 9.2 6.5 13 10.4 3.8 3.9 7.3 8.5 10 13 2.7 4.5 4.8 8.8 6.4 14 1.6 5.2 2.7 14.2 3.2 17 .5 2.8 0-2.7 0 0 0 2.7-.3 10.7-.2 16 .1 5.3 .2 10.3 .6 16 .4 5.7 1.2 11.3 1.6 18 .4 6.7 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 1.2 20.3 1.4 26 .2 5.7 .2 3.7-.2 8-.4 4.3-1 12-2 18-1 6-3.1 12-3.8 18-.7 6-.9 10-.4 18 .5 8 2 19.3 3.2 30 1.2 10.7 3.3 28.3 4 34" style="stroke:currentColor;stroke-width:2.16"/>
+<path d="M219 326c.7 3 2.7 12 4 18 1.3 6 2.6 12 4 18 1.4 6 3.3 12.3 4.6 18 1.3 5.7 2.2 10.7 3.4 16 1.2 5.3 2.5 8.7 3.8 16 1.3 7.3 2.5 17.7 3.8 28 1.3 10.3 3.2 28.3 3.8 34" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u31" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.0168;stroke:currentColor;stroke-width:6;stroke-opacity:.024"/>
+<use href="#gardlo-lykanie-u31" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.027999999999999997;stroke:currentColor;stroke-width:2.5;stroke-opacity:.04"/>
+<use href="#gardlo-lykanie-u31" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u31" style="fill:var(--fig-musc,#c9705f);fill-opacity:.72"/>
+<g clip-path="url(#gardlo-lykanie-smgdb)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u31" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u31" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u31" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u31" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u31" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u31" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<use href="#gardlo-lykanie-u31" style="stroke:currentColor;stroke-width:1.62"/>
+<path d="M229.6 118q2.4-1 4.4 .6M232.8 127q3-1 5.2 0M236 136.6q2.6-1.2 5-.6" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u32" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u32" style="fill:var(--fig-musc,#c9705f);fill-opacity:.38"/>
+<g clip-path="url(#gardlo-lykanie-sustw)">
+<path d="M100 168c5-.8 20-4.3 30-5 10-.7 20.7-.3 30 1 9.3 1.3 21.7 5.8 26 7" style="stroke:currentColor;stroke-width:9;stroke-opacity:.05"/>
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u32" stroke-width="15.4" stroke-opacity=".035"/><use href="#gardlo-lykanie-u32" stroke-width="10.5" stroke-opacity=".045"/><use href="#gardlo-lykanie-u32" stroke-width="6.3" stroke-opacity=".055"/><use href="#gardlo-lykanie-u32" stroke-width="3.15" stroke-opacity=".07"/></g>
+<use href="#gardlo-lykanie-u32" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<use href="#gardlo-lykanie-u56" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u56" style="fill:var(--fig-musc,#c9705f);fill-opacity:.5"/>
+<path d="M204 190c1.2 2.7 5 10.3 7 16 2 5.7 3.6 11.7 5 18 1.4 6.3 2.5 13.3 3.6 20 1.1 6.7 2.5 16.7 3 20" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.8"/>
+<path d="M205 197c.8 2.3 3.5 8.8 5 14 1.5 5.2 2.8 11.2 4 17 1.2 5.8 2.8 15 3.4 18" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:1.8;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u33" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.020999999999999998;stroke:currentColor;stroke-width:6;stroke-opacity:.03"/>
+<use href="#gardlo-lykanie-u33" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.034999999999999996;stroke:currentColor;stroke-width:2.5;stroke-opacity:.05"/>
+<use href="#gardlo-lykanie-u33" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u33" style="fill:var(--fig-musc,#c9705f);fill-opacity:.78"/>
+<g clip-path="url(#gardlo-lykanie-smpb)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u33" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u33" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u33" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u33" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u33" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u33" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<use href="#gardlo-lykanie-u33" style="stroke:currentColor;stroke-width:1.49"/>
+<path d="M203 220l0 0M206.4 225l0 0M202.6 229l0 0M206 234l0 0M202.6 237l0 0" style="stroke:currentColor;stroke-width:1.7;stroke-opacity:.45"/>
+<use href="#gardlo-lykanie-u57" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u57" style="fill:var(--fig-musc,#c9705f);fill-opacity:.46"/>
+<path d="M192 170c1.3 2.7 6.2 11 8 16 1.8 5 2.9 9.3 3 14 .1 4.7-1.2 9.7-2.4 14-1.2 4.3-3.8 10-4.6 12" style="stroke:currentColor;stroke-width:1;stroke-opacity:.75"/>
+<use href="#gardlo-lykanie-u58" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u58" style="fill:var(--fig-soft3,#f6e3b4)"/>
+<path d="M167.1 315.4c.6-.9 2.5-1.8 3.6-1.6 1.1 .2 2.8 1.6 3 2.6 .1 1.1-.9 3.2-2 3.7-1 .5-3.7-.1-4.4-.9-.8-.8-.8-2.9-.2-3.8zM179.7 292.7c.6-.1 1.7 .1 2.1 .5 .3 .4 .5 1.3 .3 1.9-.2 .5-.9 1.1-1.4 1.2-.6 .1-1.8 0-2.2-.4-.4-.4-.4-1.4-.2-2 .2-.5 .8-1.1 1.4-1.2zM173.8 306.4c-.5 .9-2.6 1.9-3.7 1.7-1.1-.2-2.8-1.7-2.9-2.8-.2-1.1 .8-3.1 1.9-3.6 1-.4 3.4 .2 4.2 1 .8 .8 1 2.8 .5 3.7zM182.7 299.5c.5 .4 .8 1.4 .7 2-.1 .6-.7 1.4-1.3 1.6-.5 .2-1.7 0-2.2-.4-.5-.4-.8-1.3-.7-1.8 .1-.6 .8-1.3 1.3-1.5 .6-.2 1.7-.2 2.2 .1zM171.8 298.2c-.1-.6 .4-1.7 .9-2 .6-.4 1.7-.4 2.2-.2 .6 .2 1.3 .9 1.4 1.4 .1 .6-.2 1.4-.7 1.8-.5 .4-1.4 .8-2 .6-.7-.1-1.7-1-1.8-1.6zM177.9 310.4c.2 1-.6 2.5-1.5 2.9-.9 .4-3.4 .4-4.1-.3-.8-.6-.9-2.6-.4-3.5 .6-.9 2.7-2.1 3.8-1.9 1 .2 2.1 1.9 2.2 2.8zM171.6 323c.6 .2 1.1 1.2 1 1.8-.1 .6-.8 1.6-1.4 1.7-.6 .1-1.9-.4-2.3-.9-.3-.6-.2-2 .2-2.4 .5-.4 1.9-.5 2.5-.2zM184.2 288.7c.7-.6 2.8-.8 3.7-.4 .9 .5 1.8 2.2 1.6 3.1-.2 .8-1.9 2.2-2.9 2.3-1 .1-2.7-1.1-3.1-1.9-.4-.8 0-2.5 .7-3.1z" style="fill:var(--fig-yel,#a87f0c);fill-opacity:.05;stroke:var(--fig-yel,#a87f0c);stroke-width:.8;stroke-opacity:.36"/>
+<use href="#gardlo-lykanie-u58" style="stroke:currentColor;stroke-width:1;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u34" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u34" style="fill:var(--fig-musc,#c9705f);fill-opacity:.34"/>
+<g clip-path="url(#gardlo-lykanie-skrw)">
+<path d="M172 347c2-.1 7.7-.4 12-.6 4.3-.2 10.2-.5 14-.6 3.8-.1 7.5 .2 9 .2" style="stroke:currentColor;stroke-width:5.6;stroke-opacity:.34"/>
+<path d="M172 347c2-.1 7.7-.4 12-.6 4.3-.2 10.2-.5 14-.6 3.8-.1 7.5 .2 9 .2" style="stroke:currentColor;stroke-width:2.6;stroke-opacity:.35"/>
+<path d="M170 342c2.3-.3 9.3-1.8 14-2 4.7-.2 9.8-.1 14 .6 4.2 .7 9.2 2.8 11 3.4" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.7"/>
+<path d="M171 352.4c2.5 .2 10.5 1.5 15 1.4 4.5-.1 8-1.2 12-2 4-.8 10-2.5 12-3" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-opacity:.85"/>
+<path d="M171 355.2c2.5 .2 10.5 1.5 15 1.4 4.5-.1 8-1.2 12-2 4-.8 10-2.5 12-3" style="stroke:currentColor;stroke-width:1;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u59" style="stroke:var(--fig-soft4,#e3dcef);stroke-width:7;stroke-opacity:.75"/>
+<use href="#gardlo-lykanie-u59" transform="translate(0 4)" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.22"/>
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u34" stroke-width="17.6" stroke-opacity=".035"/><use href="#gardlo-lykanie-u34" stroke-width="12" stroke-opacity=".045"/><use href="#gardlo-lykanie-u34" stroke-width="7.2" stroke-opacity=".055"/><use href="#gardlo-lykanie-u34" stroke-width="3.6" stroke-opacity=".07"/></g>
+<use href="#gardlo-lykanie-u34" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<path d="M169.1 328.2c.5 2.3 2.7 9.8 3.5 13.8 .8 4 1.1 6.7 1.4 10 .3 3.3 .1 6.7 .6 10 .5 3.3 1.7 6.3 2.4 10 .7 3.7 1.5 8 1.8 12 .3 4-.3 7.3-.2 12 .1 4.7 .3 8.7 .8 16 .5 7.3 1.4 17.7 2.2 28 .8 10.3 2 28.3 2.4 34" style="stroke:currentColor;stroke-width:1.89"/>
+<path d="M211.6 318.4c-.6 1.1-2.7 3.7-3.6 6.6-.9 2.9-1.8 7.3-2 11-.2 3.7 .3 7.7 1 11 .7 3.3 2.4 4.8 3 9 .6 4.2 .1 10.3 .4 16 .3 5.7 1 12.7 1.4 18 .4 5.3 .3 7.3 .8 14 .5 6.7 1 14.3 2 26 1 11.7 3.3 36.7 4 44" style="stroke:currentColor;stroke-width:1.89"/>
+<path d="M163 313c.1 1.2 .4 5 .6 7 .2 2 .7 4.2 .8 5" style="stroke:currentColor;stroke-width:2.4;stroke-opacity:.5"/>
+<path d="M168.6 358.6c.3 1.2 1.3 5.2 1.8 7.4 .5 2.2 1 5 1.2 6" style="stroke:currentColor;stroke-width:3;stroke-opacity:.5"/>
+<use href="#gardlo-lykanie-u35" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u35" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-starh)">
+<use href="#gardlo-lykanie-u35" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u35" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u35" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u36" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u36" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-spph)">
+<use href="#gardlo-lykanie-u36" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u36" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u36" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u37" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u37" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-stch0h)">
+<use href="#gardlo-lykanie-u37" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u37" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u37" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u38" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u38" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-stch1h)">
+<use href="#gardlo-lykanie-u38" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u38" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u38" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u39" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u39" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-stch2h)">
+<use href="#gardlo-lykanie-u39" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u39" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u39" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u40" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u40" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-stch3h)">
+<use href="#gardlo-lykanie-u40" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u40" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u40" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u41" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u41" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-stch4h)">
+<use href="#gardlo-lykanie-u41" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u41" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u41" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u42" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u42" style="fill:var(--fig-musc,#c9705f);fill-opacity:.55"/>
+<g clip-path="url(#gardlo-lykanie-szk)">
+<path d="M221.1 340c.7 4 2.5 14.7 4.1 24 1.7 9.3 4.2 23.7 5.8 32 1.6 8.3 2.7 10.7 4 18 1.3 7.3 2.7 16 4 26 1.3 10 3.3 28.3 4 34M220.1 340c.5 4 1.8 14.7 3 24 1.2 9.3 3 23.7 4.4 32 1.4 8.3 2.7 10.7 4 18 1.3 7.3 2.7 16 4 26 1.3 10 3.3 28.3 4 34M219 340c.3 4 1.2 14.7 2 24 .8 9.3 1.8 23.7 3 32 1.2 8.3 2.7 10.7 4 18 1.3 7.3 2.7 16 4 26 1.3 10 3.3 28.3 4 34" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.25"/>
+<use href="#gardlo-lykanie-u60" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.4"/>
+</g>
+<use href="#gardlo-lykanie-u60" style="stroke:currentColor;stroke-width:1.89"/>
+<path d="M215.6 393c.1 1.8 0 4.8 .4 11 .4 6.2 1 14.3 2 26 1 11.7 3.3 36.7 4 44" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u43" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u43" style="fill:var(--fig-musc,#c9705f);fill-opacity:.85"/>
+<g clip-path="url(#gardlo-lykanie-snalb)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u43" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u43" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u43" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u43" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u43" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u43" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<use href="#gardlo-lykanie-u43" style="stroke:currentColor;stroke-width:1.62"/>
+<path d="M210.6 321.2a.7 .7 0 1 0 1.3 .1 .7 .7 0 1 0-1.3-.1M212.1 342.3a.9 .9 0 1 0 1.7 0 .9 .9 0 1 0-1.7 0M216 324.3a.7 .7 0 1 0 1.5 0 .7 .7 0 1 0-1.5 0M211.1 323.1a.5 .5 0 1 0 1.1-.1 .5 .5 0 1 0-1.1 .1M216.5 339.4a.9 .9 0 1 0 1.8 .1 .9 .9 0 1 0-1.8-.1M210 326.6a.8 .8 0 1 0 1.6 0 .8 .8 0 1 0-1.6 0M215.5 340.7a.9 .9 0 1 0 1.8 0 .9 .9 0 1 0-1.8 0M208.9 334.2a.8 .8 0 1 0 1.6 .1 .8 .8 0 1 0-1.6-.1M213.3 323.2a.7 .7 0 1 0 1.4 0 .7 .7 0 1 0-1.4 0M217.2 332.8a.6 .6 0 1 0 1.2-.1 .6 .6 0 1 0-1.2 .1M217.3 333.4a.9 .9 0 1 0 1.8 0 .9 .9 0 1 0-1.8 0M216.9 331.7a.7 .7 0 1 0 1.4 0 .7 .7 0 1 0-1.4 0" style="fill:currentColor;fill-opacity:.35"/>
+<use href="#gardlo-lykanie-u44" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u44" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-spth)">
+<use href="#gardlo-lykanie-u44" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u44" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u44" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u61" transform="translate(2 2.4)" style="fill:currentColor;fill-opacity:.05;stroke:currentColor;stroke-width:5;stroke-opacity:.05"/>
+<use href="#gardlo-lykanie-u61" transform="translate(2 2.4)" style="fill:currentColor;fill-opacity:.05;stroke:currentColor;stroke-width:2;stroke-opacity:.07"/>
+<use href="#gardlo-lykanie-u61" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u61" style="fill:var(--fig-musc,#c9705f);fill-opacity:.5"/>
+<use href="#gardlo-lykanie-u61" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u62" style="fill:var(--fig-bg,#fdfbf2);stroke:currentColor;stroke-width:1.22"/>
+<use href="#gardlo-lykanie-u62" style="fill:var(--fig-mix,#8a5a8c);fill-opacity:.24"/>
+<use href="#gardlo-lykanie-przod"/>
+<use href="#gardlo-lykanie-u45" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u45" style="fill:var(--fig-musc,#c9705f);fill-opacity:.62"/>
+<g clip-path="url(#gardlo-lykanie-sbg)">
+<path d="M84 268c4 1.8 16.1 7 24.3 10.6 8.2 3.7 16.8 7.6 25 11.4 8.3 3.8 20.3 9.6 24.3 11.5M83 270c4.1 1.9 16.2 7.4 24.5 11.2 8.3 3.8 17 7.8 25.3 11.6 8.3 3.8 20.4 9.3 24.5 11.2M82 272c4.1 2 16.4 7.9 24.7 11.8 8.4 3.9 17.1 8 25.5 11.8 8.4 3.7 20.6 9.1 24.8 10.9" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.28"/>
+</g>
+<use href="#gardlo-lykanie-u45" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.8"/>
+<path d="M79 277.4c4.2 2 16.8 8.4 25.4 12.3 8.6 3.9 17.6 7.7 26.2 11.2 8.6 3.4 21.2 7.9 25.4 9.5l0 3.4c-4.2-1.6-16.8-6.1-25.4-9.5-8.6-3.5-17.6-7.3-26.2-11.2-8.6-4-21.2-10.3-25.4-12.3z" style="fill:var(--fig-musc,#c9705f);fill-opacity:.8;stroke:currentColor;stroke-width:1.22"/>
+<use href="#gardlo-lykanie-u46" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.025199999999999997;stroke:currentColor;stroke-width:6;stroke-opacity:.036"/>
+<use href="#gardlo-lykanie-u46" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.041999999999999996;stroke:currentColor;stroke-width:2.5;stroke-opacity:.06"/>
+<use href="#gardlo-lykanie-u46" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u46" style="fill:var(--fig-musc,#c9705f);fill-opacity:.8"/>
+<g clip-path="url(#gardlo-lykanie-sjezb)">
+<path d="M91.2 246.2q-1.9-15.9-8.1-30.8M90.8 241.8q-2.5-20.9-9.9-40.7M93.7 236.9q.9-22.2-2.4-44.4M96.2 242.3q6.3-25.8 8.1-52.3M96.3 248.5q13-29.7 21.4-60.9M104.5 237.7q14.4-24.9 26.5-51M106.5 240.2q19.8-25.7 37.8-52.5M104 246.7q27.5-27.6 53.9-56.3M107.1 247q34.1-27.1 68.1-54.1M107.1 249.9q38-23.4 76.8-45.3M120.2 246.4q30.7-13.7 62.1-25.6M106.9 254.7q36.9-11.9 74.8-19.8M104.4 257.4q41.2-8 83.3-9.4M119.6 258.6q32.8-.9 65.5 3.4M117.3 262.3q31.6 3.3 62.1 12.4M115.3 264.9q30.7 6.9 59.2 20.9M106.8 265.4q28.6 9.8 53.3 27.2" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-opacity:.33"/>
+<path d="M90.2 243q-3.2-18-10.9-34.8M92.2 249q.1-26-6.3-51.2M95.6 236.8q2.9-21.8 2.3-43.8M98 241.1q8.8-27 13.4-55M99.2 244.7q15.7-30.7 27.1-63.3M106.6 237.3q16.5-24.6 31.1-50.3M100.4 249.2q28.4-32 54.9-65.7M116.4 237q26.4-23.8 52.3-47.9M112.1 245q32.7-22.9 65.8-45.1M116.2 246.3q34.8-18.4 70.7-35M110.8 252.1q35.1-13.6 71.3-24.1M109.9 255.1q38-9.6 77.1-14.2M110.7 257.6q36.5-4.2 73.3-2.6M110.2 260.3q37.4 .6 74 8.7M121 264.6q27.4 5.2 53.5 15.3M102.6 263.1q34.3 8 64.8 25.9" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.24"/>
+<path d="M87.1 204.3c.6-1.1 1.1-4.3 3.5-6.5 2.5-2.2 6.9-4.8 11.2-6.6 4.3-1.7 9.6-2.9 14.6-3.9 5.1-1 10.5-1.8 15.7-2.1 5.1-.3 10.4-.3 15.3 .2 4.9 .5 9.8 1.5 14.1 3.1 4.4 1.7 8.5 3.9 11.8 6.8 3.3 2.8 6 6.3 8 10.3 2 4 3.2 8.7 4.1 13.6 1 4.8 1.3 10.2 1.5 15.5 .3 5.2 0 13.5 0 16.2" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.22"/>
+<path d="M83.6 205.2c.8-1.7 1.7-7.1 4.5-9.9 2.8-2.9 7.8-5.5 12.4-7.4 4.6-1.9 10-3.1 15.3-4.1 5.2-1 10.7-1.8 16-2.2 5.3-.3 10.8-.4 15.9 .2 5.2 .6 10.4 1.5 15.1 3.3 4.6 1.8 9.2 4.3 12.8 7.4 3.6 3.2 6.7 7.1 9 11.5 2.2 4.3 3.4 9.4 4.4 14.5 1 5.1 1.3 10.6 1.5 16 .3 5.4 0 13.8 0 16.5" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.26"/>
+<path d="M88 217c-1.2-.9-5.3-3.5-7-5.6-1.7-2.1-2.9-4.2-3-6.8-.1-2.6 .9-5.8 2.6-8.6 1.7-2.8 4.2-5.6 7.8-8 3.6-2.4 8.3-4.7 13.6-6.4 5.3-1.7 12-3.1 18-4 6-.9 12-1.6 18-1.6 6 0 12.3 .4 18 1.6 5.7 1.2 11.2 3.1 16 5.8 4.8 2.7 9.3 6.5 12.6 10.6 3.3 4.1 5.6 8.7 7.4 14 1.8 5.3 2.7 11.7 3.4 18 .7 6.3 .7 13.7 .6 20-.1 6.3-.4 12.5-1 18-.6 5.5-2 12.5-2.4 15" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7;stroke-opacity:.38"/>
+<path d="M83.7 210c-.1-2.1-2.3-8.9-.4-12.6 1.8-3.7 7-7.1 11.5-9.6 4.4-2.5 9.9-3.9 15.2-5.2 5.2-1.4 10.8-2.2 16.2-2.8 5.4-.6 11-1 16.3-.7 5.4 .2 10.9 .8 16 2.2 5.1 1.4 10.2 3.4 14.5 6.2 4.2 2.9 8.2 6.7 11.1 10.9 2.9 4.2 4.8 9.4 6.2 14.5 1.4 5.1 1.9 10.6 2.3 16.1 .5 5.4 .5 11 .4 16.5-.1 5.6-.3 11.1-.8 16.6-.6 5.5-2.1 13.6-2.5 16.4" style="stroke:var(--fig-musc,#c9705f);stroke-width:.9;stroke-opacity:.8"/>
+<path d="M80.5 214l0 0M190.1 213.6l0 0M191.1 218.6l0 0M191.7 223.6l0 0M192.2 228.6l0 0M192.5 233.7l0 0M192.6 238.7l0 0M192.6 243.8l0 0M192.6 248.8l0 0M192.4 253.9l0 0M192.1 259l0 0M191.6 264l0 0M190.9 269l0 0" style="stroke:var(--fig-musc,#c9705f);stroke-width:3.4;stroke-opacity:.4"/>
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u46" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u46" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u46" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u46" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u46" stroke-width="7" stroke-opacity=".128"/><use href="#gardlo-lykanie-u46" stroke-width="3" stroke-opacity=".24"/></g>
+</g>
+<use href="#gardlo-lykanie-u46" style="stroke:currentColor;stroke-width:2.43"/>
+<use href="#gardlo-lykanie-u47" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u47" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-sgnk)">
+<use href="#gardlo-lykanie-u47" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u47" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M162.1 300.8l1.1 0M160.5 304.8l-.9 1.3M166 303.4l-.3 .3M164.3 308.7l1.5 .3M162.2 310.2l1.3 1.1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.1;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u47" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u47" style="stroke:currentColor;stroke-width:2.16"/>
+<use href="#gardlo-lykanie-u48" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.027299999999999998;stroke:currentColor;stroke-width:6;stroke-opacity:.039"/>
+<use href="#gardlo-lykanie-u48" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.0455;stroke:currentColor;stroke-width:2.5;stroke-opacity:.065"/>
+<use href="#gardlo-lykanie-u48" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u48" style="fill:var(--fig-musc,#c9705f);fill-opacity:.52"/>
+<g clip-path="url(#gardlo-lykanie-spodnb)">
+<path d="M179.1 148.5c1.8 .4 7.4 1.2 10.7 2.8 3.3 1.5 6.5 3.9 9.1 6.6 2.7 2.6 4.8 6 6.6 9.3 1.8 3.2 3.2 6.9 4.4 10.4 1.2 3.6 2 7.3 2.7 11.1 .7 3.7 1.2 7.5 1.5 11.2 .3 3.8 .2 9.5 .3 11.3" style="stroke:var(--fig-musc,#c9705f);stroke-width:5.5;stroke-opacity:.75"/>
+<path d="M188.9 153c1.5 1.1 6.2 4 8.8 6.6 2.5 2.6 4.6 5.8 6.4 9 1.9 3.2 3.3 6.7 4.5 10.2 1.2 3.4 2.1 7.1 2.8 10.7 .7 3.6 1.3 7.2 1.6 10.9 .4 3.7 .5 9.2 .6 11.1M189.8 151.3c1.6 1.1 6.5 3.9 9.1 6.6 2.7 2.6 4.8 6 6.6 9.3 1.8 3.2 3.2 6.9 4.4 10.4 1.2 3.6 2 7.3 2.7 11.1 .7 3.7 1.2 7.5 1.5 11.2 .3 3.8 .2 9.5 .3 11.3M190.8 149.5c1.5 1.2 6.7 4 9.4 6.7 2.7 2.7 4.9 6.1 6.7 9.5 1.8 3.4 3.2 7.1 4.3 10.8 1.2 3.7 1.9 7.5 2.6 11.3 .6 3.9 1.1 7.8 1.3 11.6 .2 3.9 .1 9.7 .1 11.6" style="stroke:currentColor;stroke-width:.7;stroke-opacity:.35"/>
+<path d="M182.4 156l0 0M187.4 159l0 0M191.9 162.7l0 0M195.8 167.1l0 0M199.2 171.8l0 0M202.2 176.9l0 0M204.6 182.2l0 0M206.6 187.7l0 0M208.2 193.3l0 0M209.5 199l0 0M210.3 204.8l.1 0" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3;stroke-opacity:.35"/>
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u48" stroke-width="18" stroke-opacity=".09"/><use href="#gardlo-lykanie-u48" stroke-width="11" stroke-opacity=".117"/><use href="#gardlo-lykanie-u48" stroke-width="5.5" stroke-opacity=".144"/></g>
+<use href="#gardlo-lykanie-u48" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.081"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u48" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u48" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<path d="M181 143.4c1.5 .1 5.8-.4 9 .4 3.2 .8 6.9 1.9 10 4.2 3.1 2.3 6.3 5.9 8.6 9.6 2.3 3.7 4 7.8 5.4 12.4 1.4 4.6 2.3 10.2 3 15 .7 4.8 .9 9.7 1 14 .1 4.3-.1 8.7-.6 12-.5 3.3-1.4 6.3-2.2 8-.8 1.7-2.2 2-2.6 2.4-.4-.6-1.6-1.3-2.2-3.4-.6-2.1-.9-5.3-1.6-9-.7-3.7-1.4-8.5-2.8-13-1.4-4.5-3.3-9.6-5.6-14-2.3-4.4-5.7-9-8.4-12.4-2.7-3.4-5.3-5.7-8-7.8-2.7-2.1-6.7-4.2-8-5" style="stroke:currentColor;stroke-width:2.16"/>
+<use href="#gardlo-lykanie-u63" style="stroke:currentColor;stroke-width:2.7"/>
+<path d="M29.6 146c.7 .9 3.5 3.1 4.2 5.4 .7 2.3 .4 5.7-.2 8.6-.6 2.9-2.2 6.2-3.2 9-1 2.8-2.4 5.7-3 8-.6 2.3-1 4.2-.6 6 .4 1.8 1.4 3.8 3.2 5 1.8 1.2 6.3 2 7.6 2.4-1.1 .5-5 1.4-6.6 2.8-1.6 1.4-2.9 3.7-3 5.8-.1 2.1 .8 4.7 2.2 7 1.4 2.3 4.6 4.5 6.2 7 1.6 2.5 2.7 5.3 3.2 8 .5 2.7 .3 5-.2 8-.5 3-2.2 6.3-3 10-.8 3.7-1.8 7.7-2 12-.2 4.3 0 9.5 1 14 1 4.5 2.7 9 5.2 13 2.5 4 5.7 7.9 9.8 11 4.1 3.1 8.3 5.3 14.6 7.4 6.3 2.1 15.2 3.8 23 5.2 7.8 1.4 16.7 2.2 24 3.4 7.3 1.2 14.6 2.2 20 4 5.4 1.8 9.5 4.3 12.4 7 2.9 2.7 4.2 5.8 5 9 .8 3.2 0 6.7-.2 10-.2 3.3-1.3 6.5-1.2 10 .1 3.5 .9 7.2 1.8 11 .9 3.8 2.6 7.3 3.6 12 1 4.7 1.6 9.8 2.2 16 .6 6.2 .9 13.3 1.4 21 .5 7.7 1.1 13.5 1.6 25 .5 11.5 1.2 36.7 1.4 44" style="stroke:currentColor;stroke-width:2.7"/>
+<path d="M15 140.8c1 .1 3.6-.1 6 .8 2.4 .9 7.2 3.7 8.6 4.4" style="stroke:currentColor;stroke-width:1;stroke-opacity:.5"/>
+</g><clipPath id="gardlo-lykanie-ggarw"><use href="#gardlo-lykanie-u64"/></clipPath><linearGradient id="gardlo-lykanie-gwal" x1="0" y1="120" x2="0" y2="208" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:.5"/><stop offset="0.5" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:.42"/><stop offset="1" style="stop-color:var(--fig-musc,#c9705f);stop-opacity:0"/></linearGradient><linearGradient id="gardlo-lykanie-gwalb" x1="0" y1="120" x2="0" y2="208" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--fig-bg,#fdfbf2);stop-opacity:.9"/><stop offset="0.5" style="stop-color:var(--fig-bg,#fdfbf2);stop-opacity:.6"/><stop offset="1" style="stop-color:var(--fig-bg,#fdfbf2);stop-opacity:0"/></linearGradient><linearGradient id="gardlo-lykanie-gwalk" x1="0" y1="120" x2="0" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:currentColor;stop-opacity:.8"/><stop offset="0.35" style="stop-color:currentColor;stop-opacity:.5"/><stop offset="1" style="stop-color:currentColor;stop-opacity:0"/></linearGradient><clipPath id="gardlo-lykanie-gmgdb"><use href="#gardlo-lykanie-u65"/></clipPath><clipPath id="gardlo-lykanie-gustw"><use href="#gardlo-lykanie-u66"/></clipPath><clipPath id="gardlo-lykanie-gmpb"><use href="#gardlo-lykanie-u67"/></clipPath><g id="gardlo-lykanie-g1" style="fill:none">
+<use href="#gardlo-lykanie-tyl"/>
+<use href="#gardlo-lykanie-u68" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u68" style="fill:var(--fig-soft3,#f6e3b4);fill-opacity:.55"/>
+<use href="#gardlo-lykanie-u68" style="fill:var(--fig-musc,#c9705f);fill-opacity:.1"/>
+<use href="#gardlo-lykanie-u69" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u69" style="fill:var(--fig-musc,#c9705f);fill-opacity:.8"/>
+<path d="M245.7 133c.2 1 .9 4.1 1.3 6 .4 1.9 .7 3.8 1.1 5.6 .3 1.8 .8 3.3 1 5 .2 1.7 .1 3.5 .1 5.4 .1 1.9 0 3.9 .1 6 0 2.1 0 4.1 0 6.4 .1 2.3 .2 4.5 .5 7.6 .2 3.1 .4 6.8 .8 11 .3 4.2 .9 8 1.3 14 .4 6 .9 14.3 1.1 22 .2 7.7 0 16-.1 24-.1 8-.5 15.7-.6 24-.2 8.3-.3 17.3-.3 26 .1 8.7 .1 17.3 .3 26 .2 8.7 .5 17.7 .9 26 .5 8.3 1 16 1.7 24 .7 8 1.5 15.3 2.5 24 1.1 8.7 2.1 15 3.6 28 1.5 13 4.6 41.7 5.6 50" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<path d="M245 139c-.5 .9-1.9 3.8-3.2 5.6-1.3 1.8-3.7 3.3-4.8 5-1.1 1.7-1.9 3.5-2 5.4-.1 1.9 .5 3.9 1.6 6 1.1 2.1 3.2 4.1 4.8 6.4 1.6 2.3 3.5 4.5 4.6 7.6 1.1 3.1 1.3 6.8 1.8 11 .5 4.2 .8 8 1.2 14 .4 6 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 .8 17.7 1.4 26 .6 8.3 1.2 16 2 24 .8 8 1.7 15.3 2.8 24 1.1 8.7 2.2 15 3.6 28 1.4 13 4.2 41.7 5 50" style="stroke:currentColor;stroke-width:.7;stroke-opacity:.25"/>
+<path d="M247 328c-.3 3-1 12-2 18-1 6-3.1 11.5-3.8 18-.7 6.5-.9 9.7-.4 20.9 .5 11.2 2 31.5 3.2 46.4 1.2 14.8 3.3 35.6 4 42.7l8.6 0c-.7-5.7-2.9-23.3-4-34-1.1-10.7-2-22-2.4-30-.4-8-.2-11.7-.2-18 0-6.3 .5-13.7 .4-20-.1-6.3-.7-15-.8-18z" style="fill:var(--fig-musc,#c9705f);fill-opacity:.75"/>
+<path d="M247.6 364c-.1 3.5-1.2 8.2-.4 20.9 .8 12.7 3.8 40.2 5.4 55.1 1.6 14.9 3.3 28.3 4 34" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u64" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u64" style="fill:var(--fig-musc,#c9705f);fill-opacity:.3"/>
+<g clip-path="url(#gardlo-lykanie-ggarw)">
+<path d="M214 103c1.7 1.7 7.3 5.8 10 10 2.7 4.2 4.7 9.2 6 15 1.3 5.8 1.5 13 2 20 .5 7 .8 18.3 1 22" style="stroke:currentColor;stroke-width:11;stroke-opacity:.07"/>
+<path d="M217 107c1.3 1.7 5.9 6 8 10 2.1 4 3.5 8.5 4.6 14 1.1 5.5 1.5 15.8 1.8 19" style="stroke:currentColor;stroke-width:6;stroke-opacity:.1"/>
+<path d="M219 110c1.1 1.6 4.8 5.9 6.4 9.6 1.6 3.7 2.4 8 3.2 12.4 .8 4.4 1.2 11.7 1.4 14" style="stroke:currentColor;stroke-width:2.4;stroke-opacity:.14"/>
+<use href="#gardlo-lykanie-u51" transform="translate(2.4 1)" style="stroke:currentColor;stroke-width:5;stroke-opacity:.08"/>
+<use href="#gardlo-lykanie-u52" style="fill:url(#gardlo-lykanie-gwalb)"/>
+<use href="#gardlo-lykanie-u52" style="fill:url(#gardlo-lykanie-gwal)"/>
+<use href="#gardlo-lykanie-u53" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.4;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u54" style="stroke:url(#gardlo-lykanie-gwalk);stroke-width:1.1"/>
+<path d="M203.6 134c.5 1.5 2.5 5.7 3 9 .5 3.3-.2 9.2-.2 11" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:9;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u55" style="fill:var(--fig-musc,#c9705f)"/>
+<use href="#gardlo-lykanie-u55" style="fill:currentColor;fill-opacity:.42;stroke:currentColor;stroke-width:1.35"/>
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u64" stroke-width="18.7" stroke-opacity=".021"/><use href="#gardlo-lykanie-u64" stroke-width="12.75" stroke-opacity=".027"/><use href="#gardlo-lykanie-u64" stroke-width="7.65" stroke-opacity=".033"/><use href="#gardlo-lykanie-u64" stroke-width="3.82" stroke-opacity=".042"/></g>
+<use href="#gardlo-lykanie-u64" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<path d="M184 93c2.3-.4 9.3-2.8 14-2.4 4.7 .4 9.5 2.4 14 5 4.5 2.6 9.2 6.5 13 10.4 3.8 3.9 7.3 8.5 10 13 2.7 4.5 5.1 10.7 6.4 14 1.3 3.3 1.5 4.1 1.2 6-.3 1.9-1.9 3.8-3.2 5.6-1.3 1.8-3.7 3.3-4.8 5-1.1 1.7-1.9 3.5-2 5.4-.1 1.9 .5 3.9 1.6 6 1.1 2.1 3.2 4.1 4.8 6.4 1.6 2.3 3.5 4.5 4.6 7.6 1.1 3.1 1.3 6.8 1.8 11 .5 4.2 .8 8 1.2 14 .4 6 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 .2 16.3 .2 26 0 9.7 0 23.7-.4 32-.4 8.3-1 12-2 18-1 6-3.1 11.5-3.8 18-.7 6.5-.9 9.7-.4 20.9 .5 11.2 2 31.5 3.2 46.4 1.2 14.8 3.3 35.6 4 42.7" style="stroke:currentColor;stroke-width:2.16"/>
+<path d="M207 298c.7 3 2.7 12 4 18 1.3 6 2.6 12 4 18 1.4 6 3.3 12.3 4.6 18 1.3 5.7 1.9 10.1 3.4 16 1.5 5.9 2.8 9.2 5.4 19.7 2.6 10.6 7.5 29.2 10.5 43.6 3 14.4 6.2 35.6 7.5 42.7" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u65" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.0168;stroke:currentColor;stroke-width:6;stroke-opacity:.024"/>
+<use href="#gardlo-lykanie-u65" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.027999999999999997;stroke:currentColor;stroke-width:2.5;stroke-opacity:.04"/>
+<use href="#gardlo-lykanie-u65" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u65" style="fill:var(--fig-musc,#c9705f);fill-opacity:.72"/>
+<g clip-path="url(#gardlo-lykanie-gmgdb)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u65" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u65" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u65" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u65" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u65" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u65" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<use href="#gardlo-lykanie-u65" style="stroke:currentColor;stroke-width:1.62"/>
+<path d="M229.6 118q2.4-1 4.4 .6M232.8 127q3-1 5.2 0M236 136.6q2.6-1.2 5-.6" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u66" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u66" style="fill:var(--fig-musc,#c9705f);fill-opacity:.38"/>
+<g clip-path="url(#gardlo-lykanie-gustw)">
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u66" stroke-width="15.4" stroke-opacity=".035"/><use href="#gardlo-lykanie-u66" stroke-width="10.5" stroke-opacity=".045"/><use href="#gardlo-lykanie-u66" stroke-width="6.3" stroke-opacity=".055"/><use href="#gardlo-lykanie-u66" stroke-width="3.15" stroke-opacity=".07"/></g>
+<use href="#gardlo-lykanie-u66" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<use href="#gardlo-lykanie-u70" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u70" style="fill:var(--fig-musc,#c9705f);fill-opacity:.5"/>
+<path d="M222 168c-.1 3.7-.4 14.3-.4 22 0 7.7-.1 15.7 .4 24 .5 8.3 2 21.7 2.4 26" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.8"/>
+<use href="#gardlo-lykanie-u67" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.020999999999999998;stroke:currentColor;stroke-width:6;stroke-opacity:.03"/>
+<use href="#gardlo-lykanie-u67" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.034999999999999996;stroke:currentColor;stroke-width:2.5;stroke-opacity:.05"/>
+<use href="#gardlo-lykanie-u67" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u67" style="fill:var(--fig-musc,#c9705f);fill-opacity:.78"/>
+<g clip-path="url(#gardlo-lykanie-gmpb)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u67" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u67" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u67" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u67" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u67" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u67" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<use href="#gardlo-lykanie-u67" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u71" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u71" style="fill:var(--fig-musc,#c9705f);fill-opacity:.46"/>
+<path d="M206 158c.2 3.3 1.1 14 1 20-.1 6-.4 10.3-1.6 16-1.2 5.7-4.5 15-5.4 18" style="stroke:currentColor;stroke-width:1;stroke-opacity:.75"/>
+</g><clipPath id="gardlo-lykanie-gbg"><use href="#gardlo-lykanie-u72"/></clipPath><g id="gardlo-lykanie-g2" style="fill:none">
+<use href="#gardlo-lykanie-przod"/>
+<use href="#gardlo-lykanie-u72" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u72" style="fill:var(--fig-musc,#c9705f);fill-opacity:.62"/>
+<g clip-path="url(#gardlo-lykanie-gbg)">
+<path d="M84 268c3.4 .2 13.5 .8 20.3 1.4 6.9 .5 14.1 1.2 21 1.9 6.9 .6 17 1.8 20.4 2.2M83 270c3.4 .3 13.6 1.3 20.6 2 6.9 .6 14.2 1.4 21.1 2 7 .7 17.2 1.7 20.6 2M82 272c3.5 .4 13.7 1.8 20.8 2.6 7 .8 14.4 1.5 21.4 2.2 7 .6 17.3 1.4 20.7 1.7" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.28"/>
+</g>
+<use href="#gardlo-lykanie-u72" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.8"/>
+<path d="M79 277.4c3.6 .5 14.2 2.2 21.5 3 7.2 .8 14.8 1.4 22 1.7 7.3 .4 17.9 .2 21.5 .3l0 3.4c-3.6-.1-14.2 .1-21.5-.3-7.2-.3-14.8-.9-22-1.7-7.3-.8-17.9-2.5-21.5-3z" style="fill:var(--fig-musc,#c9705f);fill-opacity:.8;stroke:currentColor;stroke-width:1.22"/>
+</g><clipPath id="gardlo-lykanie-ggnk"><use href="#gardlo-lykanie-u73"/></clipPath><clipPath id="gardlo-lykanie-gpodnb"><use href="#gardlo-lykanie-u74"/></clipPath><g id="gardlo-lykanie-g3" style="fill:none">
+<use href="#gardlo-lykanie-u73" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u73" style="fill:var(--fig-bone,#e9dfc8)"/>
+<g clip-path="url(#gardlo-lykanie-ggnk)">
+<use href="#gardlo-lykanie-u73" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:11;stroke-opacity:.09"/>
+<use href="#gardlo-lykanie-u73" transform="translate(-1.2 -1.5)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:5;stroke-opacity:.12"/>
+<path d="M150.1 272.8l1.1 0M148.5 276.8l-.9 1.3M154 275.4l-.3 .3M152.3 280.7l1.5 .3M150.2 282.2l1.3 1.1" style="stroke:var(--fig-yel,#a87f0c);stroke-width:2.1;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u73" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u73" style="stroke:currentColor;stroke-width:2.16"/>
+<use href="#gardlo-lykanie-u74" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.027299999999999998;stroke:currentColor;stroke-width:6;stroke-opacity:.039"/>
+<use href="#gardlo-lykanie-u74" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.0455;stroke:currentColor;stroke-width:2.5;stroke-opacity:.065"/>
+<use href="#gardlo-lykanie-u74" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u74" style="fill:var(--fig-musc,#c9705f);fill-opacity:.52"/>
+<g clip-path="url(#gardlo-lykanie-gpodnb)">
+<path d="M179.1 148.5c1.6-.1 6.2-.3 9.3-.7 3.1-.4 6.1-1.2 9.2-1.7 3.1-.6 6.3-1.4 9.4-1.6 3.2-.1 6.5-.1 9.4 .8 2.9 .9 5.9 2.5 7.8 4.5 2 2.1 3.4 4.9 4.1 7.8 .6 2.7-.2 7.5-.3 9" style="stroke:var(--fig-musc,#c9705f);stroke-width:5.5;stroke-opacity:.75"/>
+<path d="M187.6 149.5c1.5-.2 5.9-.8 8.9-1.3 3-.4 6.1-1.3 9.1-1.4 3-.2 6.3-.2 9.1 .5 2.8 .8 5.7 2.1 7.8 3.9 2 1.9 3.6 4.4 4.4 7 .8 2.7 .2 7.3 .3 8.7M188.4 147.8c1.5-.3 6.1-1.2 9.2-1.7 3.1-.6 6.3-1.4 9.4-1.6 3.2-.1 6.5-.1 9.4 .8 2.9 .9 5.9 2.5 7.8 4.5 2 2.1 3.4 4.9 4.1 7.8 .6 2.7-.2 7.5-.3 9M189.2 146c1.6-.3 6.3-1.5 9.5-2.1 3.2-.6 6.5-1.5 9.7-1.6 3.3-.1 6.8 0 9.7 1 2.9 1 6 2.9 7.9 5.2 1.9 2.2 3.1 5.4 3.6 8.3 .5 3-.6 7.9-.7 9.5" style="stroke:currentColor;stroke-width:.7;stroke-opacity:.35"/>
+<path d="M181.7 154.4l0 0M186.3 154.9l0 0M190.9 155l0 0M195.5 154.4l0 0M200.2 153.7l0 0M204.9 153.2l0 0M209.5 153.3l0 0M214 154.2l0 0M218.1 155.9l0 0M221.5 158.6l0 0M224 162.2l0 0" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3;stroke-opacity:.35"/>
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u74" stroke-width="18" stroke-opacity=".09"/><use href="#gardlo-lykanie-u74" stroke-width="11" stroke-opacity=".117"/><use href="#gardlo-lykanie-u74" stroke-width="5.5" stroke-opacity=".144"/></g>
+<use href="#gardlo-lykanie-u74" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.081"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u74" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u74" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<path d="M181 143.4c1.8-.4 7-1.3 11-2.4 4-1.1 8.8-3.2 13-4 4.2-.8 8.5-1.4 12-1 3.5 .4 6.5 1.7 9 3.4 2.5 1.7 4.6 4.3 5.8 6.6 1.2 2.3 1.5 4.5 1.6 7 .1 2.5-.4 5.2-1 8-.6 2.8-1.8 6.7-2.8 9-1 2.3-2.7 4.2-3.2 5-.5-.7-2.2-2.1-3-4-.8-1.9-.4-5.5-2-7.6-1.6-2.1-4.5-3.9-7.4-4.8-2.9-.9-6.7-.9-10-.8-3.3 .1-7.2 1.1-10 1.4-2.8 .3-4 .6-7 .2-3-.4-9.2-2.2-11-2.6" style="stroke:currentColor;stroke-width:2.16"/>
+<use href="#gardlo-lykanie-u63" style="stroke:currentColor;stroke-width:2.7"/>
+<path d="M29.6 146c.7 .9 3.5 3.1 4.2 5.4 .7 2.3 .4 5.7-.2 8.6-.6 2.9-2.2 6.2-3.2 9-1 2.8-2.4 5.7-3 8-.6 2.3-1 4.2-.6 6 .4 1.8 1.4 3.8 3.2 5 1.8 1.2 6.3 2 7.6 2.4-1.1 .5-5 1.4-6.6 2.8-1.6 1.4-2.9 3.7-3 5.8-.1 2.1 .8 4.7 2.2 7 1.4 2.3 4.6 4.5 6.2 7 1.6 2.5 2.7 5.3 3.2 8 .5 2.7 .3 5-.2 8-.5 3-2.2 6.3-3 10-.8 3.7-1.8 7.7-2 12-.2 4.3 0 9.5 1 14 1 4.5 2.7 9 5.2 13 2.5 4 5.7 7.9 9.8 11 4.1 3.1 8.3 5.3 14.6 7.4 6.2 2.1 15.1 3.8 22.9 5.2 7.8 1.4 16.6 2.2 23.9 3.4 7.2 1.2 14.5 2.2 19.6 4 5.1 1.8 8.6 4.3 11.1 7 2.4 2.7 2.6 5.8 3.5 9 .9 3.2 1.2 6.7 1.7 10 .5 3.3 .6 6.5 1.2 10 .6 3.5 1.5 7.2 2.3 11 .8 3.8 1.7 7.3 2.5 12 .7 4.7 1.4 9.8 1.9 16 .6 6.2 .9 13.3 1.4 21 .5 7.7 1.1 13.5 1.6 25 .5 11.5 1.2 36.7 1.4 44" style="stroke:currentColor;stroke-width:2.7"/>
+<path d="M15 140.8c1 .1 3.6-.1 6 .8 2.4 .9 7.2 3.7 8.6 4.4" style="stroke:currentColor;stroke-width:1;stroke-opacity:.5"/>
+</g><clipPath id="gardlo-lykanie-gzk"><use href="#gardlo-lykanie-u75"/></clipPath><clipPath id="gardlo-lykanie-gnalb"><use href="#gardlo-lykanie-u76"/></clipPath><clipPath id="gardlo-lykanie-gpth"><use href="#gardlo-lykanie-u77"/></clipPath><g id="gardlo-lykanie-g4" style="fill:none">
+<use href="#gardlo-lykanie-u75" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u75" style="fill:var(--fig-musc,#c9705f);fill-opacity:.55"/>
+<g clip-path="url(#gardlo-lykanie-gzk)">
+<path d="M209.1 312c.7 4 2.5 14.7 4.1 24 1.7 9.3 3.8 22.9 5.8 32 2 9.1 3.3 12.1 6 22.6 2.7 10.5 7.3 26.8 10.3 40.7 3 13.9 6.4 35.6 7.7 42.7M208.1 312c.5 4 1.8 14.7 3 24 1.2 9.3 2.7 22.9 4.4 32 1.7 9.1 3.3 12.1 6 22.6 2.7 10.5 7.3 26.8 10.3 40.7 3 13.9 6.4 35.6 7.7 42.7M207 312c.3 4 1.2 14.7 2 24 .8 9.3 1.5 22.9 3 32 1.5 9.1 3.3 12.1 6 22.6 2.7 10.5 7.3 26.8 10.3 40.7 3 13.9 6.4 35.6 7.7 42.7" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.25"/>
+<use href="#gardlo-lykanie-u78" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.4"/>
+</g>
+<use href="#gardlo-lykanie-u78" style="stroke:currentColor;stroke-width:1.89"/>
+<path d="M203.6 365c.1 2-.5 3.6 .8 12 1.4 8.4 4.4 22.2 7.3 38.4 3 16.2 8.6 48.8 10.3 58.6" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u76" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u76" style="fill:var(--fig-musc,#c9705f);fill-opacity:.85"/>
+<g clip-path="url(#gardlo-lykanie-gnalb)">
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u76" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u76" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u76" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u76" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u76" stroke-width="7" stroke-opacity=".176"/><use href="#gardlo-lykanie-u76" stroke-width="3" stroke-opacity=".33"/></g>
+</g>
+<use href="#gardlo-lykanie-u76" style="stroke:currentColor;stroke-width:1.62"/>
+<path d="M198.6 293.2a.7 .7 0 1 0 1.3 .1 .7 .7 0 1 0-1.3-.1M200.1 314.3a.9 .9 0 1 0 1.7 0 .9 .9 0 1 0-1.7 0M204 296.3a.7 .7 0 1 0 1.5 0 .7 .7 0 1 0-1.5 0M199.1 295.1a.5 .5 0 1 0 1.1-.1 .5 .5 0 1 0-1.1 .1M204.5 311.4a.9 .9 0 1 0 1.8 .1 .9 .9 0 1 0-1.8-.1M198 298.6a.8 .8 0 1 0 1.6 0 .8 .8 0 1 0-1.6 0M203.5 312.7a.9 .9 0 1 0 1.8 0 .9 .9 0 1 0-1.8 0M196.9 306.2a.8 .8 0 1 0 1.6 .1 .8 .8 0 1 0-1.6-.1M201.3 295.2a.7 .7 0 1 0 1.4 0 .7 .7 0 1 0-1.4 0M205.2 304.8a.6 .6 0 1 0 1.2-.1 .6 .6 0 1 0-1.2 .1M205.3 305.4a.9 .9 0 1 0 1.8 0 .9 .9 0 1 0-1.8 0M204.9 303.7a.7 .7 0 1 0 1.4 0 .7 .7 0 1 0-1.4 0" style="fill:currentColor;fill-opacity:.35"/>
+<use href="#gardlo-lykanie-u77" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u77" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-gpth)">
+<use href="#gardlo-lykanie-u77" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u77" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u77" style="stroke:currentColor;stroke-width:1.89"/>
+</g><clipPath id="gardlo-lykanie-k0ok"><rect x="5" y="20" width="180" height="217" rx="9"/></clipPath><clipPath id="gardlo-lykanie-k1ok"><rect x="195" y="20" width="180" height="217" rx="9"/></clipPath><clipPath id="gardlo-lykanie-k1krw"><use href="#gardlo-lykanie-u79"/></clipPath><clipPath id="gardlo-lykanie-k1tarh"><use href="#gardlo-lykanie-u80"/></clipPath><clipPath id="gardlo-lykanie-k1pph"><use href="#gardlo-lykanie-u81"/></clipPath><clipPath id="gardlo-lykanie-k1tch0h"><use href="#gardlo-lykanie-u82"/></clipPath><clipPath id="gardlo-lykanie-k1tch1h"><use href="#gardlo-lykanie-u83"/></clipPath><clipPath id="gardlo-lykanie-k1tch2h"><use href="#gardlo-lykanie-u84"/></clipPath><clipPath id="gardlo-lykanie-k1tch3h"><use href="#gardlo-lykanie-u85"/></clipPath><clipPath id="gardlo-lykanie-k1tch4h"><use href="#gardlo-lykanie-u86"/></clipPath><clipPath id="gardlo-lykanie-k1kes"><use href="#gardlo-lykanie-u87"/></clipPath><clipPath id="gardlo-lykanie-k1jezb"><use href="#gardlo-lykanie-u88"/></clipPath><clipPath id="gardlo-lykanie-k2ok"><rect x="5" y="311" width="180" height="217" rx="9"/></clipPath><clipPath id="gardlo-lykanie-k2krw"><use href="#gardlo-lykanie-u89"/></clipPath><clipPath id="gardlo-lykanie-k2tarh"><use href="#gardlo-lykanie-u80"/></clipPath><clipPath id="gardlo-lykanie-k2pph"><use href="#gardlo-lykanie-u81"/></clipPath><clipPath id="gardlo-lykanie-k2tch0h"><use href="#gardlo-lykanie-u82"/></clipPath><clipPath id="gardlo-lykanie-k2tch1h"><use href="#gardlo-lykanie-u83"/></clipPath><clipPath id="gardlo-lykanie-k2tch2h"><use href="#gardlo-lykanie-u84"/></clipPath><clipPath id="gardlo-lykanie-k2tch3h"><use href="#gardlo-lykanie-u85"/></clipPath><clipPath id="gardlo-lykanie-k2tch4h"><use href="#gardlo-lykanie-u86"/></clipPath><clipPath id="gardlo-lykanie-k2kes"><use href="#gardlo-lykanie-u90"/></clipPath><clipPath id="gardlo-lykanie-k2jezb"><use href="#gardlo-lykanie-u91"/></clipPath><clipPath id="gardlo-lykanie-k3ok"><rect x="195" y="311" width="180" height="217" rx="9"/></clipPath><clipPath id="gardlo-lykanie-pr"><use href="#gardlo-lykanie-u92"/></clipPath><clipPath id="gardlo-lykanie-k3kes"><use href="#gardlo-lykanie-u93"/></clipPath><path id="gardlo-lykanie-u0" d="M80 20c-.8 1.7-3.9 6.5-5 10-1.1 3.5-1.9 7.9-1.4 11 .5 3.1 1 5.8 4.4 7.4 3.4 1.6 9.7 1.6 16 2 6.3 .4 14.7 .3 22 .2 7.3-.1 15.7 0 22-.6 6.3-.6 11-2.1 16-3 5-.9 10-2.4 14-2.6 4-.2 7.6 0 10 1.6 2.4 1.6 2.6 5.7 4.4 8 1.8 2.3 4.1 5 6.6 5.6 2.5 .6 6.5-.2 8.6-2.2 2.1-2 2.4-7.5 4-10 1.6-2.5 4-5 5.8-4.8 1.8 .2 3.3 2.9 5.2 5.8 1.9 2.9 3.7 7.1 6.4 11.6 2.7 4.5 6.7 10.6 10 15.6 3.3 5 6.8 10.2 9.6 14.4 2.8 4.2 5.7 7.9 7.4 10.6 1.7 2.7 2.2 4.5 2.6 5.4-.4 .6-1.3 3.3-2.6 3.6-1.3 .3-3.2-.5-5-2-1.8-1.5-3.6-4.4-6-7-2.4-2.6-5.2-6-8.4-8.6-3.2-2.6-7.2-5.3-11-7-3.8-1.7-7.7-2.6-12-3-4.3-.4-9.5 .2-13.6 .6-4.1 .4-7.8 2.1-11 2-3.2-.1-5.9-.7-8.4-2.6-2.5-1.9-4.5-5.7-6.6-9-2.1-3.3-3.7-7.7-6-10.6-2.3-2.9-4-5.4-8-7-4-1.6-9.3-2.1-16-2.6-6.7-.5-15.7-.5-24-.4-8.3 .1-19 .2-26 .8-7 .6-11.5 .8-16 2.8-4.5 2-7.6 5-11 9-3.4 4-7.3 11.2-9.6 15-2.3 3.8-3.7 6.7-4.4 8-.2-.5-1.7-.3-1-3 .7-2.7 3.6-8.8 5.4-13 1.8-4.2 4.3-8.3 5.2-12 .9-3.7 .6-6.7 .4-10-.2-3.3-2-6.3-1.6-10 .4-3.7 2.2-8.2 4-12 1.8-3.8 5.5-9.2 6.6-11z"/><path id="gardlo-lykanie-u1" d="M64 26c1.5-1 2.9 .8 3.6 3 .7 2.2 1.2 6.8 .8 10-.4 3.2-1.7 6.8-3 9-1.3 2.2-3.7 4.3-5 4-1.3-.3-2.5-3.2-2.8-6-.3-2.8 .1-7.7 1.2-11 1.1-3.3 3.7-8 5.2-9z"/><path id="gardlo-lykanie-u2" d="M163.6 57c.9-2.7 6.8-4.6 9.4-4.4 2.6 .2 3.7 3.3 6 5.4 2.3 2.1 4.7 6.1 8 7.4 3.3 1.3 8.5 0 12 .6 3.5 .6 7.7 1.3 9 3 1.3 1.7 1 5.7-1 7-2 1.3-7.2 .7-11 1-3.8 .3-8.3 .8-12 1-3.7 .2-7.2 1.9-10 .4-2.8-1.5-4.9-5.8-6.6-9.4-1.7-3.6-4.7-9.3-3.8-12z"/><path id="gardlo-lykanie-u3" d="M40.3 90.4c-.8 .7-2 3.5-3 5.2-1 1.7-2 3.5-3 5.2-1 1.7-2 3.4-3.1 5.1-1 1.7-2 3.4-3 5.1-1 1.8-2 3.5-3 5.2-1.1 1.7-2.1 3.4-3.2 5-1.1 1.6-2.5 2.9-3.7 4.5-1.2 1.7-2.9 4-3.5 5.5-.5 1.5-.1 3 .2 3.5 .4 .6 1.6 .5 1.9-.2 .4-.7-.2-2.7 .5-4 .7-1.4 2.5-2.7 3.8-4.2 1.3-1.5 2.7-3.1 3.9-4.7 1.3-1.6 2.4-3.3 3.5-5 1.1-1.7 2.3-3.3 3.3-5.1 1.1-1.7 2.1-3.4 3.1-5.2 .9-1.8 1.8-3.5 2.7-5.3 1-1.8 2-3.8 2.8-5.4 .8-1.6 2-3.1 2-4 0-.9-1.3-1.9-2.2-1.2z"/><path id="gardlo-lykanie-u4" d="M254.4 167c1-1.2 2.8-1.7 4-1.4 1.2 .3 2.5 1.7 3.2 3.4 .7 1.7 .9 4.7 .8 7-.1 2.3-.6 5.4-1.6 7-1 1.6-3.1 2.7-4.4 2.4-1.3-.3-2.9-2.3-3.6-4.4-.7-2.1-.9-6.1-.6-8.4 .3-2.3 1.2-4.4 2.2-5.6z"/><path id="gardlo-lykanie-u5" d="M266.6 164c.4-1.9 1.2-4.9 2.4-6.4 1.2-1.5 3-2.5 4.6-2.6 1.6-.1 3.6 .7 4.8 2 1.2 1.3 2 3.7 2.6 6 .6 2.3 .7 5.2 .8 8 .1 2.8-.6 5.8-.4 9 .2 3.2 .8 7 1.8 10 1 3 3.1 4.3 4.2 8 1.1 3.7 1.7 8.3 2.2 14 .5 5.7 .5 12.9 .8 20 .3 7.1 1.5 18.2 1.2 22.4-.3 4.2-.1 2.6-3 2.8-2.9 .2-9.6-2-14.6-1.8-5 .2-12.3 2.9-15.4 3-3.1 .1-2.9 .2-3.2-2.2-.3-2.4 1-7.5 1.6-12.2 .6-4.7 1.7-10.3 2.2-16 .5-5.7 .4-13 .8-18 .4-5 .4-8.5 1.4-12 1-3.5 3.4-6 4.4-9 1-3 1.5-5.7 1.6-9 .1-3.3-.7-8.3-.8-11-.1-2.7-.4-3.1 0-5z"/><path id="gardlo-lykanie-u6" d="M258 263.8c2.9-.1 9.8 1.9 14.6 2 4.8 .1 11.6-1.4 14.4-1.2 2.8 .2 2.1 .2 2.4 2.2 .3 2-.9 6.4-.6 9.9 .2 3.5 1.9 8.7 1.9 10.9 0 2.2 .9 2.2-2 2.2-2.9 0-10.3-2.2-15.4-2-5.2 .2-12.3 3.2-15.4 3.4-3 .2-2.8 0-2.9-2.4 0-2.4 2.5-8.4 2.5-12.1 .1-3.7-2.2-8.1-2.1-10.3 .1-2.1-.3-2.5 2.6-2.6z"/><path id="gardlo-lykanie-u7" d="M258.8 295.4c2.9-.1 9.9 1.9 14.8 2 5 .1 11.9-1.4 14.7-1.2 2.8 .2 2.1 .2 2.4 2.2 .3 2-.7 6.4-.4 9.9 .3 3.5 2.2 8.7 2.2 10.9 .1 2.2 1 2.2-1.9 2.2-3 0-10.7-2.2-16-2-5.2 .2-12.6 3.2-15.7 3.4-3.1 .2-2.8 0-2.9-2.4-.1-2.4 2.4-8.4 2.4-12.1 .1-3.7-2.3-8.2-2.2-10.3 .1-2.1-.3-2.5 2.6-2.6z"/><path id="gardlo-lykanie-u8" d="M260 327.2c2.9-.1 10.1 1.9 15.1 2 5 .1 12-1.4 14.9-1.2 2.9 .2 2 .2 2.4 2.2 .4 2-.5 6.4-.1 9.9 .4 3.5 2.4 8.7 2.5 10.9 .1 2.2 1.1 2.2-2 2.2-3.1 0-11-2.2-16.4-2-5.4 .2-13 3.2-16.1 3.4-3.2 .2-2.9 0-2.9-2.4-.1-2.4 2.3-8.4 2.3-12.1 .1-3.7-2.3-8.2-2.3-10.3 0-2.2-.3-2.5 2.6-2.6z"/><path id="gardlo-lykanie-u9" d="M262.8 358.8c3-.1 10.3 1.9 15.3 2 5.1 .1 12.3-1.4 15.2-1.2 2.9 .2 2 .2 2.4 2.2 .4 2-.3 6.4 .2 9.9 .5 3.5 2.6 8.7 2.8 10.9 .1 2.2 1.1 2.2-2.1 2.2-3.1 0-11.2-2.2-16.8-2-5.6 .2-13.3 3.2-16.6 3.4-3.2 .2-2.8 0-2.9-2.4-.1-2.4 2.4-8.4 2.3-12.1 0-3.7-2.4-8.1-2.4-10.3 0-2.1-.4-2.5 2.6-2.6z"/><path id="gardlo-lykanie-u10" d="M267 390.4c3-.1 10.4 1.9 15.6 2 5.2 .1 12.4-1.4 15.4-1.2 3 .2 1.9 .2 2.4 2.2 .5 2-.1 6.4 .5 9.9 .5 3.5 2.8 8.7 3 10.9 .2 2.2 1.2 2.2-2 2.2-3.2 0-11.6-2.2-17.3-2-5.7 .2-13.7 3.2-17 3.4-3.3 .2-2.8 0-2.9-2.4-.1-2.4 2.3-8.4 2.3-12.1-.1-3.7-2.6-8.2-2.6-10.3 0-2.1-.4-2.5 2.6-2.6z"/><path id="gardlo-lykanie-u11" d="M272.8 422.4c3.1-.1 10.6 1.9 15.8 2 5.3 .1 12.7-1.4 15.7-1.2 3 .2 1.9-.1 2.4 2.2 .5 2.3 .1 7.4 .7 11.4 .7 4 3.1 10 3.4 12.4 .2 2.4 1.2 2.2-2.1 2.2-3.2 0-11.9-2.2-17.7-2-5.9 .2-14.1 3.2-17.4 3.4-3.4 .2-2.8 .3-3-2.4-.1-2.7 2.3-9.4 2.3-13.6-.1-4.2-2.7-9.4-2.7-11.8 0-2.4-.5-2.5 2.6-2.6z"/><path id="gardlo-lykanie-u12" d="M18.6 139.6c-.2-1.4-2.1-5.2-1.2-8.6 .9-3.4 4-7.2 6.6-12 2.6-4.8 5.8-11.2 9-17 3.2-5.8 6.7-12.3 10-18 3.3-5.7 6.5-11.9 10-16 3.5-4.1 5.8-6.6 11-8.5 5.2-1.9 12.3-2.5 20-3.1 7.7-.6 17.7-.8 26-.8 8.3 0 17.3 0 24 .6 6.7 .6 12.2 1.4 16 3.2 3.8 1.8 5.2 4.7 7 7.6 1.8 2.9 1.8 6.7 4 10 2.2 3.3 5.2 7.3 9 10 3.8 2.7 11.7 5 14 6l1.4-.2c.3 2.2 1.7 8.3 2 13.2 .3 4.9 .3 11.3 0 16-.3 4.7-1.3 8.4-2 12-.7 3.6-2 8-2.4 9.6-5.5-.2-20.8-1-33-1.2-12.2-.2-27.3 0-40 .2-12.7 .2-26.7 .8-36 1.2-9.3 .4-14.5 .8-20 1.2-5.5 .4-9.5 1.2-13 1.4-3.5 .2-5.5 .1-8-.4-2.5-.5-4.6-1.5-7-2.6-2.4-1.1-6.2-3.2-7.4-3.8z"/><path id="gardlo-lykanie-u13" d="M82 91c-.7-3.3 .9-7.4 3.6-10 2.7-2.6 7.2-4.9 12.4-5.6 5.2-.7 12.3 .4 19 1.6 6.7 1.2 14.5 3.3 21 5.6 6.5 2.3 12.8 5.6 18 8.4 5.2 2.8 10.2 6.1 13 8.4 2.8 2.3 4.3 4.2 4 5.6-.3 1.4-2.2 2.8-6 3-3.8 .2-10.5-1-17-1.6-6.5-.6-14.7-1.6-22-2-7.3-.4-15.7 .2-22-.4-6.3-.6-12-.8-16-3-4-2.2-7.3-6.7-8-10z"/><path id="gardlo-lykanie-u14" d="M63 123c.5-2.5 3.7-6.7 8-8.6 4.3-1.9 10.5-2.5 18-2.8 7.5-.3 18.2 .1 27 .8 8.8 .7 18 2 26 3.2 8 1.2 16.3 2.6 22 4 5.7 1.4 9.3 2.8 12 4.4 2.7 1.6 4.2 3.4 4 5-.2 1.6-1 3.4-5 4.6-4 1.2-11.5 2.2-19 2.8-7.5 .6-17.3 .9-26 1-8.7 .1-18 0-26-.6-8-.6-16-1.8-22-3-6-1.2-10.8-2.6-14-4.4-3.2-1.8-5.5-3.9-5-6.4z"/><path id="gardlo-lykanie-u15" d="M64 2c-1.5 1.8-6.5 7.3-9 11-2.5 3.7-4.5 7.5-6 11-1.5 3.5-2.8 6.8-3 10-.2 3.2 1.4 5.8 1.6 9 .2 3.2 .7 6-.2 10-.9 4-2.8 8.3-5.4 14-2.6 5.7-6.5 13.3-10 20-3.5 6.7-7.7 14.3-11 20-3.3 5.7-6.5 10.3-8.6 14-2.1 3.7-3.3 5.5-3.8 8-.5 2.5-.3 5 .8 7 1.1 2 3.4 3.5 5.6 4.8 2.2 1.3 5.1 1.9 7.5 2.8 2.4 .9 5.2 1.1 7.1 2.4 1.9 1.3 3.5 3.1 4.2 5.4 .7 2.3 .4 5.7-.2 8.6-.6 2.9-2.2 6.2-3.2 9-1 2.8-2.4 5.7-3 8-.6 2.3-1 4.2-.6 6 .4 1.8 1.4 3.8 3.2 5 1.8 1.2 6.3 2 7.6 2.4-1.1 .5-5 1.4-6.6 2.8-1.6 1.4-2.9 3.7-3 5.8-.1 2.1 .8 4.7 2.2 7 1.4 2.3 4.6 4.5 6.2 7 1.6 2.5 2.7 5.3 3.2 8 .5 2.7 .3 5-.2 8-.5 3-2.2 6.3-3 10-.8 3.7-1.8 7.7-2 12-.2 4.3 0 9.5 1 14 1 4.5 2.7 9 5.2 13 2.5 4 5.7 7.9 9.8 11 4.1 3.1 8.3 5.3 14.6 7.4 6.3 2.1 15.2 3.8 23 5.2 7.8 1.4 16.7 2.2 24 3.4 7.3 1.2 14.6 2.2 20 4 5.4 1.8 9.5 4.3 12.4 7 2.9 2.7 4.2 5.8 5 9 .8 3.2 0 6.7-.2 10-.2 3.3-1.3 6.5-1.2 10 .1 3.5 .9 7.2 1.8 11 .9 3.8 2.6 7.3 3.6 12 1 4.7 1.6 9.8 2.2 16 .6 6.2 .9 13.3 1.4 21 .5 7.7 1.1 13.5 1.6 25 .5 11.5 1.2 36.7 1.4 44l150 0c0-52.3 0-261.7 0-314l-48-42c-2.2-2-11.2-10-13.4-12-.4-.9-.9-2.7-2.6-5.4-1.7-2.7-4.6-6.4-7.4-10.6-2.8-4.2-6.3-9.4-9.6-14.4-3.3-5-7.3-11.1-10-15.6-2.7-4.5-4.5-8.7-6.4-11.6-1.9-2.9-3.4-5.6-5.2-5.8-1.8-.2-4.2 2.3-5.8 4.8-1.6 2.5-1.9 8-4 10-2.1 2-6.1 2.8-8.6 2.2-2.5-.6-4.8-3.3-6.6-5.6-1.8-2.3-2-6.4-4.4-8-2.4-1.6-6-1.8-10-1.6-4 .2-9 1.7-14 2.6-5 .9-9.7 2.4-16 3-6.3 .6-14.7 .5-22 .6-7.3 .1-15.7 .2-22-.2-6.3-.4-12.6-.4-16-2-3.4-1.6-3.9-4.3-4.4-7.4-.5-3.1 .3-7.5 1.4-11 1.1-3.5 4.2-8.3 5-10l-18-3c.3-2.5 1.7-12.5 2-15z"/><path id="gardlo-lykanie-u16" d="M256 256.2c3.2-1 11.6-1.1 17.4-1.1 5.7-.1 14.1-.3 17.2 .8 3.2 1 2 3.5 1.8 5.2-.1 1.7 .7 3.9-2.6 4.9-3.2 1-11.1 1.2-16.8 1.2-5.6 0-14-.2-17.2-1.2-3.1-1-1.8-3.2-1.8-4.9 .1-1.6-1.3-3.8 2-4.9z"/><path id="gardlo-lykanie-u17" d="M255.6 289.1c3.2-1 11.7-1.2 17.4-1.2 5.7-.1 13.4-.2 16.8 .8 3.4 .9 3.4 3.1 3.7 4.6 .3 1.5 1.5 3.4-1.8 4.3-3.2 .9-11.9 1.2-17.7 1.2-5.8 0-13.9-.3-17.2-1.2-3.3-.9-2.6-2.9-2.8-4.3-.2-1.4-1.5-3.3 1.6-4.2z"/><path id="gardlo-lykanie-u18" d="M256.6 320.6c3.2-.9 11.5-1.1 17.4-1.2 5.9 0 14.1-.1 17.7 .9 3.7 .9 3.7 3.2 4.1 4.7 .4 1.6 1.6 3.5-1.8 4.4-3.4 .9-12.7 1.2-18.6 1.2-6 0-13.8-.3-17.2-1.2-3.4-.9-2.9-2.9-3.2-4.4-.3-1.4-1.6-3.4 1.6-4.4z"/><path id="gardlo-lykanie-u19" d="M258 352.4c3.1-.9 11.4-1.1 17.4-1.1 6-.1 14.6-.2 18.6 .8 4.1 .9 5.1 3.1 5.7 4.6 .7 1.5 1.8 3.4-1.8 4.3-3.6 .9-13.5 1.2-19.7 1.2-6.2 0-13.6-.3-17.2-1.2-3.6-.9-4.1-2.9-4.6-4.3-.5-1.4-1.6-3.3 1.6-4.2z"/><path id="gardlo-lykanie-u20" d="M260.8 384.1c3.2-1 11.2-1.2 17.4-1.2 6.2-.1 15.2-.2 19.7 .8 4.5 .9 6.2 3.1 7.1 4.6 .9 1.5 2 3.4-1.8 4.3-3.8 .9-14.5 1.2-20.8 1.2-6.3 0-13.3-.3-17.2-1.2-3.9-.9-5.3-2.9-6-4.3-.7-1.4-1.6-3.3 1.6-4.2z"/><path id="gardlo-lykanie-u21" d="M265 415.6c3.1-.9 11-1.1 17.4-1.2 6.4 0 15.9-.1 20.8 .9 4.9 .9 7.5 3.3 8.7 4.8 1.1 1.6 2.1 3.5-1.8 4.5-4 .9-15.4 1.2-21.9 1.2-6.6 0-13.1-.2-17.2-1.2-4.2-1-6.6-3-7.6-4.5-1-1.5-1.6-3.5 1.6-4.5z"/><path id="gardlo-lykanie-u22" d="M56.8 172.4c-2.3-1.9 .4-7.9 .6-11.4 .2-3.5 1-7.1 .4-9.6-.6-2.5-4.9-4.6-4.2-5.4 .7-.8 3.3 .4 8.4 .4 5.1 0 12.3 0 22-.2 9.7-.2 24-.6 36-.8 12-.2 25.8-.2 36-.2 10.2 0 20.3-.3 25 .4 4.7 .7 3.4 2.2 3.4 3.6 0 1.4 .5 4.3-3.6 4.8-4.1 .5-12.3-1.2-20.8-1.6-8.5-.4-20.7-.9-30-.6-9.3 .3-18.8 1.2-26 2.2-7.2 1-12.6 2.2-17 4-4.4 1.8-7 4.2-9.6 6.6-2.6 2.4-2.6 6.7-6 8-3.4 1.3-12.3 1.7-14.6-.2z"/><path id="gardlo-lykanie-u23" d="M57.8 215.4c-1.1 2.4-.7 8.2-1.8 12.6-1.1 4.4-3.2 9.3-4.6 14-1.4 4.7-3.5 9.3-4 14-.5 4.7-.4 9.7 1 14 1.4 4.3 4.3 9.1 7.6 11.6 3.3 2.5 8.3 3.7 12 3.4 3.7-.3 7.6-3.1 10-5.4 2.4-2.3 3.2-6.2 4.4-8.6 1.2-2.4 1.7-4.3 3-6 1.3-1.7 4.5-2.8 4.6-4.2 .1-1.4-3-2.4-3.8-4.2-.8-1.8-.2-3.7-.8-6.6-.6-2.9-1.9-7.2-3-11-1.1-3.8-2.3-8.3-3.6-12-1.3-3.7-2.7-8.1-4.2-10.4-1.5-2.3-2.6-2.7-4.6-3.2-2-.5-5.4-.3-7.4 0-2 .3-3.7-.4-4.8 2z"/><path id="gardlo-lykanie-u24" d="M57.6 172.6c-1.4 1.9-2.3 5.3-3.2 8.4-.9 3.1-2 7.8-2.2 10.4-.2 2.6 .1 4.7 .8 5.2 .7 .5 2 .1 3.4-2 1.4-2.1 3.2-7 5.2-10.6 2-3.6 6.4-8.4 6.6-10.8 .2-2.4-3.4-3.3-5.2-3.4-1.8-.1-4 .9-5.4 2.8z"/><path id="gardlo-lykanie-u25" d="M60.6 213.6c-1.1-1.9-.6-6.6-1-9.6-.4-3-1.6-6.4-1.6-8.4 0-2 .6-3.7 1.4-3.8 .8-.1 2.1 1.2 3.4 3.2 1.3 2 3.2 6 4.6 9 1.4 3 3.8 6.9 3.6 8.8-.2 1.9-3.3 2.7-5 2.8-1.7 .1-4.3-.1-5.4-2z"/><path id="gardlo-lykanie-u26" d="M37.6 190.4c0-.8 5.5-.2 7.4-1.8 1.9-1.6 2.9-4.3 4-7.6 1.1-3.3 1.5-8 2.4-12 .9-4 2.1-10 3.2-12 1.1-2 2.2-2.5 3.4 0 1.2 2.5 3.3 7 4 15 .7 8 .3 23.8 0 33-.3 9.2-1.1 18.3-2 22-.9 3.7-2.7 2-3.6 0-.9-2-.9-8-1.8-12-.9-4-2-8.4-3.6-12-1.6-3.6-3.8-7.5-6-9.6-2.2-2.1-7.4-2.2-7.4-3z"/><path id="gardlo-lykanie-u27" d="M40 153c1-1.7 3.9-1.2 5 1 1.1 2.2 1.6 8.2 1.4 12-.2 3.8-1.4 7.8-2.8 11-1.4 3.2-3.9 6.7-5.6 8-1.7 1.3-4.1 1.3-4.6-.4-.5-1.7 .7-6.2 1.6-9.6 .9-3.4 3.2-7.3 4-11 .8-3.7 0-9.3 1-11z"/><path id="gardlo-lykanie-u28" d="M34.4 196.6c.5-1.5 4.7-.5 6.6 1.4 1.9 1.9 3.7 6.3 5 10 1.3 3.7 2.5 9.2 2.6 12 .1 2.8-1.2 5.5-2.2 5-1-.5-2.4-5-3.8-8-1.4-3-3.2-6.6-4.6-10-1.4-3.4-4.1-8.9-3.6-10.4z"/><path id="gardlo-lykanie-u29" d="M71.5 174c.8-1.3 2.4-5.4 4.5-7.6 2.1-2.2 4-3.9 8-5.4 4-1.5 9-2.6 16-3.6 7-1 17.3-2 26-2.4 8.7-.4 16-.4 26 .2 10 .6 28.3 2.7 34 3.2l0-12.4c-21-.3-105-1.7-126-2z"/><path id="gardlo-lykanie-u30" d="M184 93c2.3-.4 9.3-2.8 14-2.4 4.7 .4 9.5 2.4 14 5 4.5 2.6 9.2 6.5 13 10.4 3.8 3.9 7.3 8.5 10 13 2.7 4.5 4.8 8.8 6.4 14 1.6 5.2 2.7 14.2 3.2 17 .5 2.8 0-2.7 0 0 0 2.7-.3 10.7-.2 16 .1 5.3 .2 10.3 .6 16 .4 5.7 1.2 11.3 1.6 18 .4 6.7 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 1.2 20.3 1.4 26 .2 5.7 .2 3.7-.2 8-.4 4.3-1 12-2 18-1 6-3.1 12-3.8 18-.7 6-.9 10-.4 18 .5 8 2 19.3 3.2 30 1.2 10.7 3.3 28.3 4 34l-4 0c-.6-5.7-2.5-23.7-3.8-34-1.3-10.3-2.5-20.7-3.8-28-1.3-7.3-2.6-10.7-3.8-16-1.2-5.3-2.1-10.3-3.4-16-1.3-5.7-3.2-12-4.6-18-1.4-6-2.7-12-4-18-1.3-6-3.3-15-4-18l-13 4c-2-5-8-20.7-12-30-4-9.3-10.3-14.7-12-26-1.7-11.3-.7-28 2-42 2.7-14 13-30 14-42 1-12-5.5-22.7-8-30-2.5-7.3-6.5-7.3-7-14-.5-6.7 3.8-17.2 4-26 .2-8.8-2.5-22.5-3-27z"/><path id="gardlo-lykanie-u31" d="M224 105.2c.2 .8 .1 3.6 1 4.8 .9 1.2 3.6 1.1 4.4 2.4 .8 1.3-.5 4.1 .2 5.6 .7 1.5 3.3 1.9 3.8 3.4 .5 1.5-1.1 4-.6 5.6 .5 1.6 3.1 2.4 3.6 4 .5 1.6-.9 4.1-.4 5.6 .5 1.5 2.8 1.8 3.6 3.4 .8 1.6 .2 4.3 1 6 .8 1.7 3.2 3.3 3.8 4l.2 0c-.5-2.8-1.6-11.8-3.2-17-1.6-5.2-3.5-9.4-6.4-14-2.9-4.6-9.2-11.5-11-13.8z"/><path id="gardlo-lykanie-u32" d="M62 196c-.7-7.7 6.4-12.3 8-16 1.6-3.7 .5-3.7 1.5-6 1-2.3 2.4-5.4 4.5-7.6 2.1-2.2 4-3.9 8-5.4 4-1.5 9-2.6 16-3.6 7-1 17.3-2 26-2.4 8.7-.4 17-.3 26 .2 9 .5 20.3-.2 28 2.6 7.7 2.8 13 7.8 18 14.2 5 6.4 9.2 17 12 24 2.8 7 4.7 11.3 5 18 .3 6.7-1.5 15.7-3 22-1.5 6.3-2.3 12.7-6 16-3.7 3.3-6.7 9.3-16 4-9.3-5.3-25-32-40-36-15-4-38.3 8.7-50 12-11.7 3.3-15.7 9-20 8-4.3-1-3-6.7-6-14-3-7.3-11.3-22.3-12-30z"/><path id="gardlo-lykanie-u33" d="M203.6 211c1.3-.3 2.7 .6 3.8 2.4 1.1 1.8 2.4 5.3 3 8.6 .6 3.3 .9 7.7 .6 11-.3 3.3-1.2 6.8-2.4 8.6-1.2 1.8-3.4 2.6-5 2-1.6-.6-3.6-2.7-4.6-5.6-1-2.9-1.5-8.2-1.4-12 .1-3.8 .8-8.5 1.8-11 1-2.5 2.9-3.7 4.2-4z"/><path id="gardlo-lykanie-u34" d="M199 252.5c0 1.2 .2 4.7-.2 7.4-.4 2.6-1.1 5.2-2.3 8.4-1.2 3.2-2.9 6.9-4.7 10.6-1.8 3.6-4 7.3-6.1 11.2-2.1 3.9-4.5 7.9-6.6 12.1-2.1 4.1-4.3 8.6-6 13-1.6 4.3-4 8.5-4 13-.1 4.5 2.7 9.8 3.5 13.8 .8 4 1.1 6.7 1.4 10 .3 3.3 .1 6.7 .6 10 .5 3.3 1.7 6.3 2.4 10 .7 3.7 1.5 8 1.8 12 .3 4-.3 7.3-.2 12 .1 4.7 .3 8.7 .8 16 .5 7.3 1.4 17.7 2.2 28 .8 10.3 2 28.3 2.4 34l34.6 0c-.7-7.3-3-32.3-4-44-1-11.7-1.5-19.3-2-26-.5-6.7-.4-8.7-.8-14-.4-5.3-1.1-12.3-1.4-18-.3-5.7 .2-11.8-.4-16-.6-4.2-2.3-5.7-3-9-.7-3.3-1.2-7.3-1-11 .2-3.7 1.1-8.1 2-11 .9-2.9 3-5.5 3.6-6.6z"/><path id="gardlo-lykanie-u35" d="M161.6 325.4c.8-1.2 2.6-2.2 3.6-1.6 1 .6 1.8 2.5 2.6 5.2 .8 2.7 1.6 7.2 2.2 11 .6 3.8 1.3 8.9 1.4 12 .1 3.1-.3 5.4-1 6.6-.7 1.2-2.3 1.9-3.4 .8-1.1-1.1-2.1-4.2-3-7.4-.9-3.2-1.8-8.5-2.4-12-.6-3.5-1.4-6.6-1.4-9 0-2.4 .6-4.4 1.4-5.6z"/><path id="gardlo-lykanie-u36" d="M168.6 372.6c.8-1.5 2.3-1.9 3.4-1.6 1.1 .3 2.3 1.8 3 3.6 .7 1.8 1 4.9 1 7.4 0 2.5-.3 5.9-1 7.6-.7 1.7-2.3 2.6-3.4 2.4-1.1-.2-2.3-1.4-3-3.4-.7-2-1.2-5.9-1.2-8.6 0-2.7 .4-5.9 1.2-7.4z"/><path id="gardlo-lykanie-u37" d="M170 400c.8-.9 2.7-1.3 3.8-1 1.1 .3 2.4 1.3 3 2.6 .5 1.3 .6 4.1 .2 5.4-.4 1.3-1.5 2.3-2.6 2.6-1.1 .3-3.1-.1-4-1-1-.9-1.6-2.8-1.6-4.2-.1-1.4 .3-3.5 1.2-4.4z"/><path id="gardlo-lykanie-u38" d="M170.8 415c.8-.9 2.7-1.3 3.8-1 1.1 .3 2.5 1.3 3 2.6 .5 1.3 .6 4.1 .2 5.4-.4 1.3-1.5 2.3-2.6 2.6-1.1 .3-3.1-.1-4-1-.9-.9-1.5-2.8-1.6-4.2-.1-1.4 .4-3.5 1.2-4.4z"/><path id="gardlo-lykanie-u39" d="M171.6 430c.9-.9 2.7-1.3 3.8-1 1.2 .3 2.5 1.3 3 2.6 .6 1.3 .6 4.1 .2 5.4-.4 1.3-1.5 2.3-2.6 2.6-1.1 .3-3-.1-4-1-.9-.9-1.5-2.8-1.6-4.2 0-1.4 .4-3.5 1.2-4.4z"/><path id="gardlo-lykanie-u40" d="M172.4 445c.9-.9 2.7-1.3 3.8-1 1.2 .3 2.5 1.3 3.1 2.6 .5 1.3 .5 4.1 .1 5.4-.3 1.3-1.5 2.3-2.6 2.6-1.1 .3-3-.1-4-1-.9-.9-1.5-2.8-1.6-4.2 0-1.4 .4-3.5 1.2-4.4z"/><path id="gardlo-lykanie-u41" d="M173.3 460c.8-.9 2.6-1.3 3.8-1 1.1 .3 2.5 1.3 3 2.6 .5 1.3 .6 4.1 .2 5.4-.4 1.3-1.5 2.3-2.6 2.6-1.1 .3-3.1-.1-4-1-.9-.9-1.5-2.8-1.6-4.2-.1-1.4 .3-3.5 1.2-4.4z"/><path id="gardlo-lykanie-u42" d="M213 317c.8 .5 3.4 .3 5 3 1.6 2.7 3.3 8.2 4.6 13 1.3 4.8 2 10.8 3 16 1 5.2 1.8 9.8 2.8 15 1 5.2 2.1 10.7 3.2 16 1.1 5.3 2.2 10.7 3.4 16 1.2 5.3 2.5 8.7 3.8 16 1.3 7.3 2.5 17.7 3.8 28 1.3 10.3 3.2 28.3 3.8 34l-27.8 0c-.7-7.3-3-32.3-4-44-1-11.7-1.6-19-2-26-.4-7-.2-10.3-.6-16-.4-5.7-1.2-12.3-1.6-18-.4-5.7-.4-11-.8-16-.4-5-1.3-9.3-1.6-14-.3-4.7-.3-11.7-.4-14z"/><path id="gardlo-lykanie-u43" d="M209.8 319.6c1.1-1.3 2.8-2.8 4.2-2.6 1.4 .2 3.3 1.5 4.4 4 1.1 2.5 1.9 7.3 2.2 11 .3 3.7 .3 8.7-.6 11-.9 2.3-3.3 2.8-5 3-1.7 .2-3.7 0-5-2-1.3-2-2.2-6.8-2.6-10-.4-3.2-.2-6.6 .2-9 .4-2.4 1.1-4.1 2.2-5.4z"/><path id="gardlo-lykanie-u44" d="M212.4 349.4c1.1-2.4 3.6-2.2 5-1.8 1.4 .4 2.7 1.7 3.6 4.4 .9 2.7 1.6 7.7 2 12 .4 4.3 .8 9.9 .6 14-.2 4.1-.6 8.2-1.6 10.6-1 2.4-3 3.9-4.4 4-1.4 .1-3-1-4-3.6-1-2.6-1.4-7.5-1.8-12-.4-4.5-.9-10.4-.8-15 .1-4.6 .3-10.2 1.4-12.6z"/><path id="gardlo-lykanie-u45" d="M85 266c4 1.7 15.9 6.5 24.1 10 8.1 3.6 16.7 7.4 24.8 11.2 8.2 3.9 20.1 9.8 24.1 11.8l-1.4 10c-4.2-1.8-16.5-6.9-24.9-10.7-8.5-3.8-17.3-7.8-25.7-11.9-8.5-4-20.8-10.3-25-12.4z"/><path id="gardlo-lykanie-u46" d="M88 217c-1.2-.9-5.3-3.5-7-5.6-1.7-2.1-2.9-4.2-3-6.8-.1-2.6 .9-5.8 2.6-8.6 1.7-2.8 4.2-5.6 7.8-8 3.6-2.4 8.3-4.7 13.6-6.4 5.3-1.7 12-3.1 18-4 6-.9 12-1.6 18-1.6 6 0 12.3 .4 18 1.6 5.7 1.2 11.2 3.1 16 5.8 4.8 2.7 9.3 6.5 12.6 10.6 3.3 4.1 5.6 8.7 7.4 14 1.8 5.3 2.7 11.7 3.4 18 .7 6.3 .7 13.7 .6 20-.1 6.3-.4 12.5-1 18-.6 5.5-2 12.5-2.4 15-1.1 1.2-3.8 5.2-6.6 7-2.8 1.8-6.7 2.2-10 4-3.3 1.8-8.3 5.8-10 7-2.7-1-9.3-2.9-16-6-6.7-3.1-16.3-8.2-24-12.4-7.7-4.2-16-9.6-22-12.6-6-3-11.7-4.3-14-5.2-.6-.7-3-2.4-3.8-4.2-.8-1.8-.3-4.2-.8-6.6-.5-2.4-1.2-5-2-8-.8-3-2.3-8.3-2.8-10 .9 1 3.2 4.6 5.4 6 2.2 1.4 5.4 2.5 8 2.6 2.6 .1 5.9-.7 7.4-2.2 1.5-1.5 2.1-4.6 1.6-7-.5-2.4-2.7-5.4-4.4-7.4-1.7-2-3.8-3.4-5.6-4.6-1.8-1.2-4.2-2-5-2.4z"/><path id="gardlo-lykanie-u47" d="M157.4 300.6c1.1-1.6 2.9-3.8 4.6-4.2 1.7-.4 4.1 .3 5.4 1.6 1.3 1.3 2.2 3.8 2.2 6 0 2.2-.9 5.6-2.2 7.4-1.3 1.8-3.9 3.6-5.6 3.6-1.7 0-3.5-1.9-4.6-3.4-1.1-1.5-1.8-3.8-1.8-5.6 0-1.8 .9-3.8 2-5.4z"/><path id="gardlo-lykanie-u48" d="M181 143.4c1.5 .1 5.8-.4 9 .4 3.2 .8 6.9 1.9 10 4.2 3.1 2.3 6.3 5.9 8.6 9.6 2.3 3.7 4 7.8 5.4 12.4 1.4 4.6 2.3 10.2 3 15 .7 4.8 .9 9.7 1 14 .1 4.3-.1 8.7-.6 12-.5 3.3-1.4 6.3-2.2 8-.8 1.7-2.2 2-2.6 2.4-.4-.6-1.6-1.3-2.2-3.4-.6-2.1-.9-5.3-1.6-9-.7-3.7-1.4-8.5-2.8-13-1.4-4.5-3.3-9.6-5.6-14-2.3-4.4-5.7-9-8.4-12.4-2.7-3.4-5.3-5.7-8-7.8-2.7-2.1-6.7-4.2-8-5z"/><path id="gardlo-lykanie-u49" d="M241.4 133c.5 2.8 2.7 11.5 3.2 17 .5 5.5-.3 10.7-.2 16 .1 5.3 .2 10.3 .6 16 .4 5.7 1.2 11.3 1.6 18 .4 6.7 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 .8 17.7 1.4 26 .6 8.3 1.2 16 2 24 .8 8 1.7 15.3 2.8 24 1.1 8.7 2.2 15 3.6 28 1.4 13 4.2 41.7 5 50l13 0c-1.4-8.3-6-36.3-8.4-50-2.4-13.7-4.3-21.7-6-32-1.7-10.3-2.9-19.7-4-30-1.1-10.3-1.9-21-2.6-32-.7-11-1.1-22.7-1.4-34-.3-11.3-.1-25.7-.2-34-.1-8.3-.8-10-.4-16 .4-6 1.8-13.3 2.6-20 .8-6.7 2-14.3 2.4-20 .4-5.7 1-9.7 0-14-1-4.3-4.9-7.3-6-12-1.1-4.7-.5-9.7-.4-16 .1-6.3 .7-15.3 .8-22 .1-6.7 0-12.5-.4-18-.4-5.5-1.7-12.5-2-15z"/><path id="gardlo-lykanie-u50" d="M241.4 133c.5 2.8 2.7 11.5 3.2 17 .5 5.5-.3 10.7-.2 16 .1 5.3 .2 10.3 .6 16 .4 5.7 1.2 11.3 1.6 18 .4 6.7 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 .8 17.7 1.4 26 .6 8.3 1.2 16 2 24 .8 8 1.7 15.3 2.8 24 1.1 8.7 2.2 15 3.6 28 1.4 13 4.2 41.7 5 50l3.6 0c-1-8.3-4.1-37-5.6-50-1.5-13-2.5-19.3-3.6-28-1-8.7-1.8-16-2.5-24-.7-8-1.2-15.7-1.7-24-.4-8.3-.7-17.3-.9-26-.2-8.7-.2-17.3-.3-26 0-8.7 .1-17.7 .3-26 .1-8.3 .5-16 .6-24 .1-8 .3-16.3 .1-24-.2-7.7-.6-15.3-1.1-22-.5-6.7-1.3-12.3-1.8-18-.4-5.7-.7-10.7-.8-16-.2-5.3 .5-10.5-.1-16-.6-5.5-2.9-14.2-3.5-17z"/><path id="gardlo-lykanie-u51" d="M218 114c.6 1.8 2.7 6.3 3.6 10.6 .9 4.3 1.2 9.2 1.8 15.4 .6 6.2 1.1 14.7 1.6 22 .5 7.3 1.1 13.7 1.6 22 .5 8.3 1.2 23.3 1.4 28"/><path id="gardlo-lykanie-u52" d="M197 124c-.4-1.3-.6-7.3 .4-10 1-2.7 3.3-5.3 5.6-6.4 2.3-1.1 5.9-1.1 8.4 0 2.5 1.1 4.9 3.6 6.6 6.4 1.7 2.8 2.7 6.3 3.6 10.6 .9 4.3 1.2 9.2 1.8 15.4 .6 6.2 1.1 14.7 1.6 22 .5 7.3 1.1 13.7 1.6 22 .5 8.3 1.6 23.3 1.4 28-.2 4.7-1.3 4.7-2.4 0-1.1-4.7-2.7-19.3-4-28-1.3-8.7-2.5-17-3.6-24-1.1-7-2.1-13.2-3.2-18-1.1-4.8-1.9-7.7-3.2-11-1.3-3.3-3.2-6.9-4.6-9-1.4-2.1-2.8-3.4-4-3.4-1.2 0-2 2.5-3 3.4-1 .9-2.6 3.3-3 2z"/><path id="gardlo-lykanie-u53" d="M199.8 117c.7-.9 2.4-4.7 4.2-5.6 1.8-.9 4.8-1 6.8 0 2 1 3.8 3.2 5.2 6 1.4 2.8 2.2 6.5 3 10.6 .8 4.1 1.5 11.7 1.8 14"/><path id="gardlo-lykanie-u54" d="M197 124c.1-1.7-.6-7.3 .4-10 1-2.7 3.3-5.3 5.6-6.4 2.3-1.1 5.9-1.1 8.4 0 2.5 1.1 4.9 3.6 6.6 6.4 1.7 2.8 2.7 6.3 3.6 10.6 .9 4.3 1.2 9.2 1.8 15.4 .6 6.2 1.1 14.7 1.6 22 .5 7.3 1.1 13.7 1.6 22 .5 8.3 1.2 23.3 1.4 28"/><path id="gardlo-lykanie-u55" d="M203 117.6c1.2-.4 2.2 1.8 3.6 4 1.4 2.2 4.3 7.2 4.8 9.4 .5 2.2-.8 3.4-2 3.6-1.2 .2-3.6-2.1-5.4-2.6-1.8-.5-4.5 .7-5.2-.6-.7-1.3 .1-5.1 .8-7.4 .7-2.3 2.2-6 3.4-6.4z"/><path id="gardlo-lykanie-u56" d="M204 190c1.2 2.7 5 10.3 7 16 2 5.7 3.6 11.7 5 18 1.4 6.3 2.5 13.3 3.6 20 1.1 6.7 2.5 16.7 3 20-1.1-2-4.6-7-6.6-12-2-5-3.9-11.7-5.6-18-1.7-6.3-2.7-13.7-4.4-20-1.7-6.3-5-15-6-18z"/><path id="gardlo-lykanie-u57" d="M192 170c1.3 2.7 6.2 11 8 16 1.8 5 2.9 9.3 3 14 .1 4.7-1.2 9.7-2.4 14-1.2 4.3-3.8 10-4.6 12l-6 0c.7-2.3 3.1-9.5 4-14 .9-4.5 1.7-8.3 1.4-13-.3-4.7-1.5-9.5-3.4-15-1.9-5.5-6.7-15-8-18z"/><path id="gardlo-lykanie-u58" d="M168 299c2.4-3.8 6.3-5.7 10-8 3.7-2.3 9.5-5.3 12-6 2.5-.7 2.5 1.9 3 2 .5 .1 1.8-4.2-.1-1.1-1.8 3.1-7.7 13.1-10.8 19.6-3.2 6.5-5.9 14.4-7.9 19.5-2 5.1-2.8 11-4.2 11-1.4 0-2.9-7.3-4-11-1.1-3.7-2.7-6.7-2.4-11 .3-4.3 2-11.2 4.4-15z"/><path id="gardlo-lykanie-u59" d="M180 404q16.5 4 30 1.5M180.9 419q16.5 4 30 1.5M181.8 434q16.5 4 30 1.5M182.7 449q16.5 4 30 1.5M183.6 464q16.5 4 30 1.5"/><path id="gardlo-lykanie-u60" d="M213 317c.8 .5 3.4 .3 5 3 1.6 2.7 3.3 8.2 4.6 13 1.3 4.8 2 10.8 3 16 1 5.2 1.8 9.8 2.8 15 1 5.2 2.1 10.7 3.2 16 1.1 5.3 2.2 10.7 3.4 16 1.2 5.3 2.5 8.7 3.8 16 1.3 7.3 2.5 17.7 3.8 28 1.3 10.3 3.2 28.3 3.8 34"/><path id="gardlo-lykanie-u61" d="M173.9 337.4c.9-.6 .7-3.1 1.1-4.6 .4-1.6 .8-3.1 1.2-4.5 .5-1.5 1-2.9 1.5-4.4 .6-1.4 1.2-2.9 1.8-4.3 .6-1.5 1.2-2.9 1.9-4.3 .7-1.4 1.3-2.8 2-4.2 .8-1.3 1.5-2.7 2.3-4 .8-1.4 1.6-2.7 2.5-4.1 .8-1.3 1.6-2.7 2.5-4 .8-1.4 1.6-2.7 2.5-4 .8-1.4 1.8-2.7 2.6-4.1 .8-1.4 1.6-2.9 2.4-4.3 .8-1.5 1.5-2.9 2.2-4.4 .8-1.5 1.5-2.9 2.2-4.5 .7-1.5 1.3-3.1 2-4.7 .6-1.6 1.2-3.2 1.7-4.8 .5-1.7 1-3.4 1.3-5.2 .3-1.8 1.1-3.8 .4-5.6-.7-1.7-4.6-4.4-4.8-4.8-.2-.4 3.4 2.1 3.8 2.3 .5 .2-.4-.8-1-1.2-.7-.4-1.9-1.1-2.8-1.1-.9 0-2.2 .7-2.8 1.1-.6 .4-.7 .6-1 1.2-.4 .5-.8 1.2-1 2.2-.3 1.1-.4 2.7-.6 4-.3 1.4-.7 2.8-1.1 4.1-.4 1.4-.9 2.8-1.5 4.2-.5 1.4-1.1 2.8-1.7 4.2-.7 1.4-1.3 2.8-2 4.2-.7 1.3-1.4 2.8-2.2 4.1-.7 1.4-1.4 2.7-2.1 4.1-.8 1.4-1.5 2.8-2.2 4.3-.7 1.4-1.5 2.9-2.2 4.4-.7 1.4-1.4 2.9-2.1 4.3-.7 1.5-1.4 2.9-2.1 4.4-.7 1.5-1.3 3.1-1.9 4.6-.7 1.5-1.3 3.1-1.8 4.6-.6 1.6-1.1 3.1-1.6 4.7-.5 1.6-.9 3.1-1.4 4.8-.4 1.6-.8 3.2-1.1 4.8-.3 1.7-.6 3.3-.8 4.9-.2 1.6-.6 4-.7 4.8-.1 .8-.7-.2 0 0 .8 .1 3.6 1.5 4.6 .8z"/><path id="gardlo-lykanie-u62" d="M172.7 336.5c.6-.9 .8-3.9 1.3-5.9 .4-1.9 .9-3.8 1.5-5.7 .6-1.8 1.3-3.7 2-5.5 .8-1.9 1.5-3.7 2.3-5.5 .8-1.8 1.7-3.6 2.6-5.3 .8-1.8 1.8-3.5 2.8-5.3 1-1.7 2-3.4 3-5.2 1-1.7 2-3.4 3-5.1 1-1.7 2.1-3.4 3.1-5.2 .9-1.8 1.9-3.6 2.8-5.4 .9-1.8 1.8-3.6 2.6-5.4 .9-1.9 1.7-3.8 2.4-5.7 .7-1.9 1.5-3.9 1.9-5.9 .5-2 .8-4.8 .8-6.3 0-1.5-.3-1.9-.6-2.5-.2-.6-.6-1.2-1-1.2-.3 0-.7 .4-1 1.1-.4 .8-.7 1.9-1.1 3.4-.4 1.5-.9 3.7-1.4 5.5-.6 1.9-1.2 3.7-1.9 5.5-.7 1.8-1.6 3.6-2.4 5.4-.8 1.8-1.7 3.5-2.6 5.3-.9 1.8-1.9 3.5-2.8 5.2-.9 1.8-1.9 3.5-2.9 5.2-.9 1.8-1.9 3.6-2.8 5.4-1 1.8-1.9 3.6-2.8 5.4-.9 1.8-1.8 3.6-2.6 5.4-.8 1.9-1.6 3.8-2.3 5.7-.8 1.9-1.4 3.8-2 5.7-.7 1.9-1.3 3.8-1.8 5.8-.5 2-.9 4.2-1.2 6-.4 1.8-1 3.9-.8 4.7 .2 .9 1.4 1.3 1.9 .4z"/><path id="gardlo-lykanie-u63" d="M64 2c-1.5 1.8-6.5 7.3-9 11-2.5 3.7-4.5 7.5-6 11-1.5 3.5-2.8 6.8-3 10-.2 3.2 1.4 5.8 1.6 9 .2 3.2 .7 6-.2 10-.9 4-2.8 8.3-5.4 14-2.6 5.7-6.5 13.3-10 20-3.5 6.7-7.7 14.3-11 20-3.3 5.7-6.5 10.3-8.6 14-2.1 3.7-3.3 5.5-3.8 8-.5 2.5-.3 5 .8 7 1.1 2 4.7 4 5.6 4.8"/><path id="gardlo-lykanie-u64" d="M184 93c2.3-.4 9.3-2.8 14-2.4 4.7 .4 9.5 2.4 14 5 4.5 2.6 9.2 6.5 13 10.4 3.8 3.9 7.3 8.5 10 13 2.7 4.5 5.1 10.7 6.4 14 1.3 3.3 1.5 4.1 1.2 6-.3 1.9-1.9 3.8-3.2 5.6-1.3 1.8-3.7 3.3-4.8 5-1.1 1.7-1.9 3.5-2 5.4-.1 1.9 .5 3.9 1.6 6 1.1 2.1 3.2 4.1 4.8 6.4 1.6 2.3 3.5 4.5 4.6 7.6 1.1 3.1 1.3 6.8 1.8 11 .5 4.2 .8 8 1.2 14 .4 6 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 .2 16.3 .2 26 0 9.7 0 23.7-.4 32-.4 8.3-1 12-2 18-1 6-3.1 11.5-3.8 18-.7 6.5-.9 9.7-.4 20.9 .5 11.2 2 31.5 3.2 46.4 1.2 14.8 3.3 35.6 4 42.7l-1.6 0c-1.3-7.1-4.5-28.3-7.5-42.7-3-14.4-7.9-33-10.5-43.6-2.7-10.5-3.9-13.8-5.4-19.7-1.5-5.9-2.1-10.3-3.4-16-1.3-5.7-3.2-12-4.6-18-1.4-6-2.7-12-4-18-1.3-6-3.3-15-4-18l-13 4c-2-5-8-20.7-12-30-4-9.3-12.3-19.3-12-26 .3-6.7 9.3-4.7 14-14 4.7-9.3 13-30 14-42 1-12-5.5-22.7-8-30-2.5-7.3-6.5-7.3-7-14-.5-6.7 3.8-17.2 4-26 .2-8.8-2.5-22.5-3-27z"/><path id="gardlo-lykanie-u65" d="M224 105.2c.2 .8 .1 3.6 1 4.8 .9 1.2 3.6 1.1 4.4 2.4 .8 1.3-.5 4.1 .2 5.6 .7 1.5 3.3 1.9 3.8 3.4 .5 1.5-1.1 4-.6 5.6 .5 1.6 2.3 3 3.6 4 1.3 1 3.5 1.7 4.2 2-.9-2.3-2.8-9.4-5.6-14-2.8-4.6-9.2-11.5-11-13.8z"/><path id="gardlo-lykanie-u66" d="M62 196c-.7-7.7 6.4-12.3 8-16 1.6-3.7 .5-3.7 1.5-6 1-2.3 2.4-5.4 4.5-7.6 2.1-2.2 4-3.9 8-5.4 4-1.5 9-2.6 16-3.6 7-1 17.3-2 26-2.4 8.7-.4 17-.3 26 .2 9 .5 20.3 2.1 28 2.6 7.7 .5 12.3-.2 18 .2 5.7 .4 12-1 16 2 4 3 7.7 8.7 8 16 .3 7.3-3.7 18.7-6 28-2.3 9.3-3.7 20.3-8 28-4.3 7.7-8.3 20-18 18-9.7-2-25-27-40-30-15-3-38.3 8.7-50 12-11.7 3.3-15.7 9-20 8-4.3-1-3-6.7-6-14-3-7.3-11.3-22.3-12-30z"/><path id="gardlo-lykanie-u67" d="M206 196c1.4-.3 3.4 .2 4.6 2 1.2 1.8 2.3 5.7 2.8 9 .5 3.3 .6 7.8 .2 11-.4 3.2-1.3 6.3-2.6 8-1.3 1.7-3.5 2.7-5 2-1.5-.7-3.1-3-4-6-.9-3-1.5-8.3-1.4-12 .1-3.7 .9-7.7 1.8-10 .9-2.3 2.2-3.7 3.6-4z"/><path id="gardlo-lykanie-u68" d="M241.4 133c.2 1 1.5 4.1 1.2 6-.3 1.9-1.9 3.8-3.2 5.6-1.3 1.8-3.7 3.3-4.8 5-1.1 1.7-1.9 3.5-2 5.4-.1 1.9 .5 3.9 1.6 6 1.1 2.1 3.2 4.1 4.8 6.4 1.6 2.3 3.5 4.5 4.6 7.6 1.1 3.1 1.3 6.8 1.8 11 .5 4.2 .8 8 1.2 14 .4 6 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 .8 17.7 1.4 26 .6 8.3 1.2 16 2 24 .8 8 1.7 15.3 2.8 24 1.1 8.7 2.2 15 3.6 28 1.4 13 4.2 41.7 5 50l13 0c-1.4-8.3-6-36.3-8.4-50-2.4-13.7-4.3-21.7-6-32-1.7-10.3-2.9-19.7-4-30-1.1-10.3-1.9-21-2.6-32-.7-11-1.1-22.7-1.4-34-.3-11.3-.1-25.7-.2-34-.1-8.3-.8-10-.4-16 .4-6 1.8-13.3 2.6-20 .8-6.7 2-14.3 2.4-20 .4-5.7 1-9.7 0-14-1-4.3-4.9-7.3-6-12-1.1-4.7-.5-9.7-.4-16 .1-6.3 .7-15.3 .8-22 .1-6.7 0-12.5-.4-18-.4-5.5-1.7-12.5-2-15z"/><path id="gardlo-lykanie-u69" d="M241.4 133c.2 1 1.5 4.1 1.2 6-.3 1.9-1.9 3.8-3.2 5.6-1.3 1.8-3.7 3.3-4.8 5-1.1 1.7-1.9 3.5-2 5.4-.1 1.9 .5 3.9 1.6 6 1.1 2.1 3.2 4.1 4.8 6.4 1.6 2.3 3.5 4.5 4.6 7.6 1.1 3.1 1.3 6.8 1.8 11 .5 4.2 .8 8 1.2 14 .4 6 .8 14.3 1 22 .2 7.7 .1 16 0 24-.1 8-.4 15.7-.4 24 0 8.3 0 17.3 .2 26 .2 8.7 .4 17.3 .8 26 .4 8.7 .8 17.7 1.4 26 .6 8.3 1.2 16 2 24 .8 8 1.7 15.3 2.8 24 1.1 8.7 2.2 15 3.6 28 1.4 13 4.2 41.7 5 50l3.6 0c-1-8.3-4.1-37-5.6-50-1.5-13-2.5-19.3-3.6-28-1-8.7-1.8-16-2.5-24-.7-8-1.2-15.7-1.7-24-.4-8.3-.7-17.3-.9-26-.2-8.7-.2-17.3-.3-26 0-8.7 .1-17.7 .3-26 .1-8.3 .5-16 .6-24 .1-8 .3-16.3 .1-24-.2-7.7-.7-16-1.1-22-.4-6-1-9.8-1.3-14-.4-4.2-.6-7.9-.8-11-.2-3.1-.4-5.3-.5-7.6 0-2.3 0-4.3 0-6.4-.1-2.1-.1-4.1-.1-6 0-1.9 .1-3.7-.1-5.4-.2-1.7-.7-3.2-1-5-.4-1.8-.7-3.7-1.1-5.6-.4-1.9-1.1-5-1.3-6z"/><path id="gardlo-lykanie-u70" d="M222 168c-.1 3.7-.4 14.3-.4 22 0 7.7-.1 15.7 .4 24 .5 8.3 2 21.7 2.4 26-1.2-2.7-5.5-9.3-7.4-16-1.9-6.7-3.2-13.3-4-24-.8-10.7-.8-33.3-1-40z"/><path id="gardlo-lykanie-u71" d="M206 158c.2 3.3 1.1 14 1 20-.1 6-.4 10.3-1.6 16-1.2 5.7-4.5 15-5.4 18l-4 0c.7-3 3.3-12 4-18 .7-6 .7-12 0-18-.7-6-3.3-15-4-18z"/><path id="gardlo-lykanie-u72" d="M85 266c3.4 .1 13.3 .4 20.1 .8 6.8 .4 14 1 20.8 1.7 6.8 .7 16.8 2.1 20.1 2.5l-1.4 10c-3.5-.2-13.9-.8-21-1.4-7.1-.7-14.5-1.5-21.6-2.4-7.1-.9-17.5-2.7-21-3.2z"/><path id="gardlo-lykanie-u73" d="M145.4 272.6c1.1-1.6 2.9-3.8 4.6-4.2 1.7-.4 4.1 .3 5.4 1.6 1.3 1.3 2.2 3.8 2.2 6 0 2.2-.9 5.6-2.2 7.4-1.3 1.8-3.9 3.6-5.6 3.6-1.7 0-3.5-1.9-4.6-3.4-1.1-1.5-1.8-3.8-1.8-5.6 0-1.8 .9-3.8 2-5.4z"/><path id="gardlo-lykanie-u74" d="M181 143.4c1.8-.4 7-1.3 11-2.4 4-1.1 8.8-3.2 13-4 4.2-.8 8.5-1.4 12-1 3.5 .4 6.5 1.7 9 3.4 2.5 1.7 4.6 4.3 5.8 6.6 1.2 2.3 1.5 4.5 1.6 7 .1 2.5-.4 5.2-1 8-.6 2.8-1.8 6.7-2.8 9-1 2.3-2.7 4.2-3.2 5-.5-.7-2.2-2.1-3-4-.8-1.9-.4-5.5-2-7.6-1.6-2.1-4.5-3.9-7.4-4.8-2.9-.9-6.7-.9-10-.8-3.3 .1-7.2 1.1-10 1.4-2.8 .3-4 .6-7 .2-3-.4-9.2-2.2-11-2.6z"/><path id="gardlo-lykanie-u75" d="M201 289c.8 .5 3.4 .3 5 3 1.6 2.7 3.3 8.2 4.6 13 1.3 4.8 2 10.8 3 16 1 5.2 1.8 9.8 2.8 15 1 5.2 2.1 10.7 3.2 16 1.1 5.3 1.9 10.1 3.4 16 1.5 5.9 2.8 9.2 5.4 19.7 2.6 10.6 7.5 29.2 10.5 43.6 3 14.4 6.2 35.6 7.5 42.7l-27.8 0c-1.7-9.8-7.3-42.4-10.3-58.6-2.9-16.2-5.9-29.1-7.3-38.4-1.4-9.2-.6-11.2-1-17-.4-5.8-1.2-12.3-1.6-18-.4-5.7-.4-11-.8-16-.4-5-1.3-9.3-1.6-14-.3-4.7-.3-11.7-.4-14z"/><path id="gardlo-lykanie-u76" d="M197.8 291.6c1.1-1.3 2.8-2.8 4.2-2.6 1.4 .2 3.3 1.5 4.4 4 1.1 2.5 1.9 7.3 2.2 11 .3 3.7 .3 8.7-.6 11-.9 2.3-3.3 2.8-5 3-1.7 .2-3.7 0-5-2-1.3-2-2.2-6.8-2.6-10-.4-3.2-.2-6.6 .2-9 .4-2.4 1.1-4.1 2.2-5.4z"/><path id="gardlo-lykanie-u77" d="M200.4 321.4c1.1-2.4 3.6-2.2 5-1.8 1.4 .4 2.7 1.7 3.6 4.4 .9 2.7 1.6 7.7 2 12 .4 4.3 .8 9.9 .6 14-.2 4.1-.6 8.2-1.6 10.6-1 2.4-3 3.9-4.4 4-1.4 .1-3-1-4-3.6-1-2.6-1.4-7.5-1.8-12-.4-4.5-.9-10.4-.8-15 .1-4.6 .3-10.2 1.4-12.6z"/><path id="gardlo-lykanie-u78" d="M201 289c.8 .5 3.4 .3 5 3 1.6 2.7 3.3 8.2 4.6 13 1.3 4.8 2 10.8 3 16 1 5.2 1.8 9.8 2.8 15 1 5.2 2.1 10.7 3.2 16 1.1 5.3 1.9 10.1 3.4 16 1.5 5.9 2.8 9.2 5.4 19.7 2.6 10.6 7.5 29.2 10.5 43.6 3 14.4 6.2 35.6 7.5 42.7"/><path id="gardlo-lykanie-u79" d="M199.7 252.4c-1.2 .4-4.3 1.1-6.8 2.4-2.4 1.3-5.4 3.3-8.2 5.5-2.8 2.1-5.6 4.7-8.4 7.5-2.8 2.9-5.7 6.1-8.2 9.6-2.5 3.4-4.9 7.2-6.7 11.2-1.9 4-4.3 8.4-4.4 12.6-.2 4.2 2.8 9 3.6 12.8 .8 3.8 1.1 6.7 1.4 10 .3 3.3 .1 6.7 .6 10 .5 3.3 1.7 6.3 2.4 10 .7 3.7 1.5 8 1.8 12 .3 4-.6 6.7-.2 12 .4 5.3 .5 9.2 2.4 19.7 1.9 10.6 6.4 29.2 8.9 43.6 2.5 14.4 5.1 35.6 6.1 42.7l34.6 0c-1.7-9.8-7.3-42.4-10.3-58.6-2.9-16.2-5.8-29.5-7.3-38.4-1.4-8.9-.8-9.5-1.2-15-.4-5.5-1.1-12.3-1.4-18-.3-5.7 .2-11.8-.4-16-.6-4.2-2.3-5.7-3-9-.7-3.3-1.2-7.3-1-11 .2-3.7 1.1-8.1 2-11 .9-2.9 3-5.5 3.6-6.6z"/><path id="gardlo-lykanie-u80" d="M149.6 297.4c.8-1.2 2.6-2.2 3.6-1.6 1 .6 1.8 2.5 2.6 5.2 .8 2.7 1.6 7.2 2.2 11 .6 3.8 1.3 8.9 1.4 12 .1 3.1-.3 5.4-1 6.6-.7 1.2-2.3 1.9-3.4 .8-1.1-1.1-2.1-4.2-3-7.4-.9-3.2-1.8-8.5-2.4-12-.6-3.5-1.4-6.6-1.4-9 0-2.4 .6-4.4 1.4-5.6z"/><path id="gardlo-lykanie-u81" d="M156.6 344.6c.8-1.5 2.3-1.9 3.4-1.6 1.1 .3 2.3 1.8 3 3.6 .7 1.8 1 4.9 1 7.4 0 2.5-.3 5.9-1 7.6-.7 1.7-2.3 2.6-3.4 2.4-1.1-.2-2.3-1.4-3-3.4-.7-2-1.2-5.9-1.2-8.6 0-2.7 .4-5.9 1.2-7.4z"/><path id="gardlo-lykanie-u82" d="M158.1 372.3c.8-1.1 2.6-1.5 3.7-1.2 1.2 .4 2.5 1.4 3.2 3 .7 1.6 1 5 .8 6.8-.3 1.7-1.2 3.1-2.2 3.5-1.1 .3-3.1-.3-4.2-1.4-1-1.1-1.9-3.7-2.1-5.5-.3-1.8 0-4.2 .8-5.2z"/><path id="gardlo-lykanie-u83" d="M161 392.1c.6-1.4 2.4-1.9 3.6-1.5 1.2 .4 2.7 1.8 3.5 3.8 .8 2.1 1.5 6.3 1.4 8.3-.1 2.1-.9 3.7-1.9 4.1-1.1 .4-3.1-.2-4.3-1.6-1.1-1.3-2.2-4.3-2.6-6.5-.4-2.2-.4-5.3 .3-6.6z"/><path id="gardlo-lykanie-u84" d="M165.4 415.4c.6-1.4 2.3-2 3.5-1.6 1.2 .4 2.8 2 3.7 4.2 .9 2.1 1.6 6.4 1.6 8.6-.1 2.1-1 3.6-2 4.1-1 .4-3.1-.2-4.2-1.6-1.2-1.4-2.3-4.4-2.7-6.7-.4-2.2-.5-5.6 .1-7z"/><path id="gardlo-lykanie-u85" d="M169.9 438.9c.6-1.3 2.3-1.9 3.5-1.5 1.2 .4 2.8 2 3.6 3.9 .8 2 1.4 5.9 1.2 7.8-.2 1.9-1.1 3.1-2.2 3.5-1.1 .4-3.1-.1-4.1-1.3-1.1-1.2-2-3.8-2.3-5.9-.4-2-.4-5.1 .3-6.4z"/><path id="gardlo-lykanie-u86" d="M173 459.4c.8-1 2.6-1.5 3.7-1.2 1.2 .3 2.7 1.6 3.2 3.1 .6 1.4 .8 4.3 .4 5.7-.4 1.4-1.5 2.3-2.6 2.6-1.1 .3-3.1-.1-4-1-1-.9-1.5-2.7-1.6-4.2-.2-1.6 .2-4 .9-5z"/><path id="gardlo-lykanie-u87" d="M178.4 169.9c.1-1.6-.3-3.3-1.8-4.8-1.5-1.5-4.3-3-7-4.1-2.6-1-5.8-2.1-8.9-2.3-3.1-.2-7 .5-9.8 1.2-2.8 .7-5.5 1.7-7 2.9-1.6 1.2-2.2 2.9-2.2 4.5-.1 1.6 .7 3.6 2 5.1 1.4 1.5 3.3 3.2 5.9 4.1 2.6 .9 6.5 1.2 9.7 1.4 3.2 .2 6.6 .3 9.4-.2 2.9-.5 6.1-1.6 7.8-2.9 1.6-1.4 1.9-3.3 1.9-4.9z"/><path id="gardlo-lykanie-u88" d="M86 214c-1.3-1.2-5.9-4.2-8-7-2.1-2.8-3.6-6.5-4.4-10-.8-3.5-.9-7.5-.2-11 .7-3.5 2.2-7.1 4.6-10 2.4-2.9 5.8-5.3 10-7.4 4.2-2.1 9.7-3.9 15-5 5.3-1.1 12-1.9 17-1.8 5 .1 9.2 .6 13 2.2 3.8 1.6 6.3 5.2 10 7.6 3.7 2.4 7.7 5.6 12 7 4.3 1.4 9.8 2.2 14 1.4 4.2-.8 7.8-4.5 11-6.4 3.2-1.9 5.3-5 8-5 2.7 0 6.2 .6 8 5 1.8 4.4 3 15 3 21.4 0 6.4-1.5 11.2-3 17-1.5 5.8-3.4 11.5-6 18-2.6 6.5-7.8 17.5-9.4 21-1.1 1.2-3.8 5.2-6.6 7-2.8 1.8-6.7 2.2-10 4-3.3 1.8-8.3 5.8-10 7-3 .1-12.1 .9-17.9 .8-5.9-.1-11.8-.5-17.3-1.4-5.5-.8-11.2-2.3-16-3.6-4.8-1.3-10.7-3.3-12.8-4-.6-.7-3-2.4-3.8-4.2-.8-1.8-.3-4.2-.8-6.6-.5-2.4-1.2-5-2-8-.8-3-2.3-8.3-2.8-10 .9 1 3.2 4.6 5.4 6 2.2 1.4 5.4 2.5 8 2.6 2.6 .1 5.9-.7 7.4-2.2 1.5-1.5 2.1-4.6 1.6-7-.5-2.4-2.7-5.4-4.4-7.4-1.7-2-3.8-3.4-5.6-4.6-1.8-1.2-4.2-2-5-2.4z"/><path id="gardlo-lykanie-u89" d="M211.4 284.9c-1.2-1.1-4.2-4.6-7.2-6.4-2.9-1.8-6.6-3.5-10.2-4.3-3.6-.7-7.6-.9-11.4-.2-3.8 .8-8 2.3-11.4 4.7-3.5 2.4-6.8 6-9.1 9.7-2.4 3.8-5 8.5-5.2 12.7-.3 4.3 2.8 9.1 3.7 12.9 .8 3.8 1.1 6.7 1.4 10 .3 3.3 .1 6.7 .6 10 .5 3.3 1.7 6.3 2.4 10 .7 3.7 1.5 8 1.8 12 .3 4-.6 6.7-.2 12 .4 5.3 .5 9.2 2.4 19.7 1.9 10.6 6.4 29.2 8.9 43.6 2.5 14.4 5.1 35.6 6.1 42.7l34.6 0c-1.7-9.8-7.3-42.4-10.3-58.6-2.9-16.2-5.8-29.5-7.3-38.4-1.4-8.9-.8-9.5-1.2-15-.4-5.5-1.1-12.3-1.4-18-.3-5.7 .2-11.8-.4-16-.6-4.2-2.3-5.7-3-9-.7-3.3-1.2-7.3-1-11 .2-3.7 1.1-8.1 2-11 .9-2.9 3-5.5 3.6-6.6z"/><path id="gardlo-lykanie-u90" d="M235.6 216.4c-.6-3.4-1.4-6.9-2.8-9.8-1.4-2.8-3.4-5.6-5.3-7.2-1.9-1.7-4.2-3.1-6.1-2.8-2 .3-4.1 2.6-5.5 4.7-1.4 2.1-2.5 4.9-3 7.9-.4 3.1-.2 6.8 .4 10.4 .5 3.5 1.6 7.7 2.9 10.7 1.2 3 3 5.8 4.9 7.1 1.9 1.3 4.4 1.1 6.3 .8 1.9-.4 3.7-1 5.1-2.8 1.5-1.8 3.1-4.9 3.6-8.1 .5-3.1 0-7.4-.5-10.9z"/><path id="gardlo-lykanie-u91" d="M86 214c-1.3-1.2-5.9-4.2-8-7-2.1-2.8-3.6-6.5-4.4-10-.8-3.5-.9-7.5-.2-11 .7-3.5 2.2-7.1 4.6-10 2.4-2.9 5.8-5.2 10-7.4 4.2-2.2 9.3-4.2 15-5.6 5.7-1.4 12.5-2.4 19-3 6.5-.6 13.3-.7 20-.4 6.7 .3 13.7 .9 20 2.4 6.3 1.5 12.7 3.6 18 6.6 5.3 3 10.5 7.2 14 11.4 3.5 4.2 5.5 9 7 14 1.5 5 2.2 10.3 2 16-.2 5.7-1.2 12.7-3 18-1.8 5.3-4.4 10.2-7.6 14-3.2 3.8-9.8 7.5-11.8 9-1.1 1.2-3.8 5.2-6.6 7-2.8 1.8-6.7 2.2-10 4-3.3 1.8-8.3 5.8-10 7-3 .1-12.1 .9-17.9 .8-5.9-.1-11.8-.5-17.3-1.4-5.5-.8-11.2-2.3-16-3.6-4.8-1.3-10.7-3.3-12.8-4-.6-.7-3-2.4-3.8-4.2-.8-1.8-.3-4.2-.8-6.6-.5-2.4-1.2-5-2-8-.8-3-2.3-8.3-2.8-10 .9 1 3.2 4.6 5.4 6 2.2 1.4 5.4 2.5 8 2.6 2.6 .1 5.9-.7 7.4-2.2 1.5-1.5 2.1-4.6 1.6-7-.5-2.4-2.7-5.4-4.4-7.4-1.7-2-3.8-3.4-5.6-4.6-1.8-1.2-4.2-2-5-2.4z"/><path id="gardlo-lykanie-u92" d="M231.6 380c-.1 1.3-.1 5.3-.6 8-.5 2.7-1.9 5.2-2.4 8-.5 2.8-.9 5.5-.6 9 .3 3.5 1.1 8 2.4 12 1.3 4 3.9 8.2 5.6 12 1.7 3.8 3.8 9.2 4.6 11l5.2 0c.2-1.8 .4-7.3 1.2-11 .8-3.7 2.9-7 3.8-11 .9-4 1.8-9 1.8-13 0-4-.7-7.8-1.6-11-.9-3.2-2.9-5.5-3.6-8-.7-2.5-.7-5.8-.8-7z"/><path id="gardlo-lykanie-u93" d="M250.3 399c-.3-2.5-.9-5.1-2-7.1-1.1-2.1-2.8-4-4.5-5.2-1.6-1.2-3.5-2.3-5.2-2.1-1.8 .2-3.8 1.9-5.1 3.4-1.4 1.5-2.5 3.4-3.1 5.6-.5 2.2-.5 4.9-.2 7.4 .3 2.6 1.1 5.6 2.1 7.8 1 2.1 2.4 4.1 4 5.1 1.5 .9 3.8 .8 5.5 .6 1.7-.3 3.4-.7 4.8-2 1.4-1.2 3-3.5 3.6-5.8 .6-2.2 .4-5.3 .1-7.7z"/><path id="gardlo-lykanie-u94" d="M24 150c2-3.7 5.7-15.2 12-22 6.3-6.8 15.3-15.6 26-19 10.7-3.4 23.3-1.7 38-1.4 14.7 .3 35.7 1.1 50 3 14.3 1.9 25.7 2.5 36 8.4 10.3 5.9 18.8 16.5 26 27 7.2 10.5 13.5 24.7 17 36 3.5 11.3 4.3 21.3 4 32-.3 10.7-2.7 21.7-6 32-3.3 10.3-9.3 19.7-14 30-4.7 10.3-10.8 20.3-14 32-3.2 11.7-4.3 26.3-5 38-.7 11.7 .3 22.3 .6 32 .3 9.7 .8 21.7 1 26"/><path id="gardlo-lykanie-u95" d="M156 271c2.4-3.7 6.8-5.7 10-7 3.2-1.3 6.5-1.3 9-1 2.5 .3 5.3 1.7 6 3 .7 1.3 .2 1.9-1.7 4.8-2 2.8-7.3 7.9-10.2 12.4-2.8 4.6-5.1 10.6-6.9 14.7-1.9 4.1-2.8 10.2-4.2 10.1-1.4-.1-2.9-7.3-4-11-1.1-3.7-2.7-6.7-2.4-11 .3-4.3 2-11.3 4.4-15z"/><path id="gardlo-lykanie-u96" d="M168.4 377q16.6 4 30.2 1.9M171.9 398.1q16.7 4 30.4 2.3M176.6 421.8q16.7 4 30.3 2.4M180.9 444.9q16.7 4 30.3 2.1M183.6 463.9q16.5 4 30 1.6"/><path id="gardlo-lykanie-u97" d="M199.6 290.4c-.6 1.1-2.7 3.7-3.6 6.6-.9 2.9-1.8 7.3-2 11-.2 3.7 .3 7.7 1 11 .7 3.3 2.4 4.8 3 9 .6 4.2 .1 10.3 .4 16 .3 5.7 1 12.5 1.4 18 .4 5.5-.2 6.1 1.2 15 1.5 8.9 4.4 22.2 7.3 38.4 3 16.2 8.6 48.8 10.3 58.6"/><path id="gardlo-lykanie-u98" d="M161.8 309.5c1-.6 .9-3.1 1.3-4.6 .5-1.6 .9-3.1 1.4-4.5 .5-1.4 1.1-2.8 1.7-4.2 .6-1.3 1.3-2.7 2.1-4 .7-1.4 1.5-2.7 2.3-3.9 .8-1.3 1.7-2.5 2.6-3.7 .9-1.2 1.9-2.3 2.9-3.4 1-1.1 2.1-2.3 3.2-3.3 1-1.1 2.1-2.2 3.1-3.2 1.1-1.1 2.2-2.1 3.3-3.1 1.1-1.1 2.3-2.1 3.4-3 1.2-1 2.4-2 3.6-2.8 1.1-.8 2.3-1.6 3.5-2.3 1.1-.7 2.7-1.4 3.4-1.9 .8-.5 .6-.6 .9-1 .2-.5 .6-1.1 .7-1.8 0-.7 0-1.7-.2-2.4-.2-.7-.7-1.5-1.2-2-.5-.6-.9-.9-1.6-1.1-.8-.2-1.5-.6-2.9-.3-1.3 .4-3.6 1.6-5.2 2.5-1.5 .9-2.9 1.9-4.3 3-1.4 1-2.7 2.1-4 3.2-1.3 1.1-2.5 2.2-3.8 3.3-1.2 1.2-2.5 2.3-3.6 3.6-1.1 1.3-2.2 2.6-3.2 4-1 1.3-1.9 2.7-2.9 4.1-.9 1.4-1.8 2.9-2.7 4.4-.8 1.5-1.6 3-2.3 4.5-.7 1.6-1.3 3.1-1.9 4.7-.6 1.6-1.2 3.2-1.6 4.8-.5 1.7-.9 3.4-1.2 5-.3 1.6-.5 3.4-.8 4.9-.2 1.4-1.1 2.8-.5 3.5 .7 .8 3.6 1.6 4.5 1z"/><path id="gardlo-lykanie-u99" d="M160.8 308.5c.5-.9 .8-3.9 1.3-5.9 .6-1.9 1.1-3.7 1.8-5.6 .6-1.8 1.5-3.6 2.3-5.3 .9-1.8 1.8-3.5 2.9-5.1 1-1.7 2.1-3.3 3.3-4.8 1.1-1.6 2.4-3.1 3.7-4.6 1.3-1.4 2.6-2.9 4-4.2 1.3-1.4 2.7-2.8 4.2-4.1 1.4-1.3 2.9-2.6 4.5-3.8 1.5-1.2 3.1-2.2 4.7-3.3 1.5-1.1 3.9-2.8 4.6-3.3 .8-.6-.1 .2 0 0 .2-.2 .8-1.1 .7-1.4-.2-.4-.6-.7-1.4-.8-.9 0-2.3 0-3.9 .7-1.5 .7-3.7 2.1-5.3 3.3-1.8 1.2-3.3 2.5-4.9 3.9-1.5 1.3-3 2.7-4.5 4.1-1.5 1.4-2.9 2.9-4.2 4.5-1.4 1.5-2.6 3.1-3.8 4.8-1.2 1.7-2.4 3.4-3.4 5.1-1.1 1.8-2 3.6-2.9 5.5-.9 1.8-1.7 3.7-2.3 5.7-.7 1.9-1.3 3.9-1.8 5.8-.5 2-.9 4.6-1.2 6-.3 1.4-.7 1.9-.4 2.4 .2 .4 1.4 1.3 1.9 .4z"/><path id="gardlo-lykanie-u100" d="M156 271c2.4-3 6.8-3.2 10-3 3.2 .2 6.2 2.7 9 4 2.8 1.3 6.6 3 8 4 1.4 1 2.4 .7 .3 2.2-2.1 1.4-9.3 3.1-12.8 6.3-3.5 3.3-6.3 9.4-8.4 13.4-2.1 3.9-2.8 10.2-4.1 10.1-1.3-.1-2.9-7.3-4-11-1.1-3.7-2.7-6.7-2.4-11 .3-4.3 2-12 4.4-15z"/><path id="gardlo-lykanie-u101" d="M161.9 309.4c.9-.6 .8-3.1 1.2-4.6 .4-1.5 .8-3 1.3-4.4 .5-1.4 1.1-2.6 1.8-3.9 .7-1.3 1.5-2.6 2.3-3.8 .9-1.2 1.8-2.3 2.7-3.3 1-1 2-1.8 3.1-2.6 1.1-.7 2.3-1.4 3.5-1.9 1.2-.6 2.5-1 3.8-1.3 1.2-.4 2.4-.6 3.7-.7 1.2-.1 2.6-.1 3.9 0 1.3 .1 2.5 .2 3.8 .6 1.2 .3 2.5 .8 3.7 1.3 1.1 .5 2.1 1.1 3.1 1.9 1.1 .7 2.6 2 3.4 2.5 .8 .5 .8 .3 1.4 .3 .5 0 1.2 .1 1.8-.2 .7-.2 1.6-.7 2.2-1.3 .6-.6 1-1.5 1.2-2.2 .3-.7 .3-1.1 .2-1.9-.2-.7-.2-1.4-1-2.4-.9-1.1-2.7-2.6-4.3-3.7-1.6-1-3.4-1.9-5.2-2.7-1.7-.7-3.6-1.3-5.4-1.7-1.9-.3-3.8-.5-5.7-.6-1.9 0-3.8 0-5.7 .4-1.9 .4-3.8 1-5.5 1.8-1.8 .8-3.3 1.7-4.9 2.8-1.5 1-3 2.2-4.3 3.5-1.3 1.3-2.5 2.8-3.5 4.3-1.1 1.5-1.9 3-2.6 4.6-.8 1.6-1.5 3.2-2.1 4.8-.5 1.6-.9 3.4-1.3 5.1-.3 1.6-.5 3.5-.7 4.9-.2 1.4-1.1 2.8-.5 3.6 .7 .7 3.6 1.5 4.6 .8z"/><path id="gardlo-lykanie-u102" d="M160.7 308.4c.6-.9 .8-3.9 1.4-5.8 .5-1.9 1-3.7 1.7-5.5 .8-1.8 1.8-3.5 2.8-5.1 1-1.6 2.1-3.2 3.4-4.5 1.3-1.4 2.7-2.6 4.3-3.6 1.5-1 3.2-1.8 5-2.5 1.7-.6 3.4-1.1 5.2-1.3 1.8-.2 3.8-.3 5.6-.1 1.8 .2 3.6 .6 5.3 1.2 1.8 .6 3.3 1.5 5 2.3 1.7 .8 4.5 2 5.4 2.4 .9 .4-.1 0 0 0 .1 0 .3-.1 .4-.2 .1-.1 .5 .2 .2-.4-.2-.7-.6-2.4-1.8-3.6-1.2-1.2-3.5-2.6-5.4-3.6-1.9-.9-4.1-1.5-6.2-1.9-2.1-.4-4.3-.6-6.4-.5-2.2 .1-4.4 .4-6.4 1.1-2.1 .6-4.1 1.6-5.9 2.7-1.8 1.1-3.6 2.4-5.1 3.9-1.5 1.4-2.8 3.2-4 4.9-1.1 1.8-2.1 3.6-2.9 5.5-.8 1.9-1.5 3.9-2 5.9-.6 2-.9 4.6-1.2 6-.2 1.4-.6 1.9-.3 2.4 .2 .4 1.4 1.2 1.9 .3z"/><path id="gardlo-lykanie-u103" d="M24 150c2-3.7 5.7-15.2 12-22 6.3-6.8 15.3-15.6 26-19 10.7-3.4 23.3-1.5 38-1.4 14.7 .1 35.7 .8 50 2 14.3 1.2 27 3 36 5.4 9 2.4 15 7.5 18 9"/><path id="gardlo-lykanie-u104" d="M225 388c-.4 1.3-1.9 5.2-2.4 8-.5 2.8-.9 5.5-.6 9 .3 3.5 1.1 8 2.4 12 1.3 4 3.9 8.2 5.6 12 1.7 3.8 3.8 9.2 4.6 11l17.8 0c.2-1.8 .4-7.3 1.2-11 .8-3.7 2.9-7 3.8-11 .9-4 1.8-9 1.8-13 0-4-.7-7.8-1.6-11-.9-3.2-3-6.7-3.6-8z"/><path id="gardlo-lykanie-u105" d="M231.6 380c-.1 1.3-.1 5.3-.6 8-.5 2.7-1.9 5.2-2.4 8-.5 2.8-.9 5.5-.6 9 .3 3.5 1.1 8 2.4 12 1.3 4 3.9 8.2 5.6 12 1.7 3.8 3.8 9.2 4.6 11M246.6 379c.1 1.2 .1 4.5 .8 7 .7 2.5 2.7 4.8 3.6 8 .9 3.2 1.6 7 1.6 11 0 4-.9 9-1.8 13-.9 4-3 7.3-3.8 11-.8 3.7-1 9.2-1.2 11"/><path id="gardlo-lykanie-u106" d="M24 150c2-3.7 5.7-15.2 12-22 6.3-6.8 15.3-15.6 26-19 10.7-3.4 23.3-1.7 38-1.4 14.7 .3 35.7 1.1 50 3 14.3 1.9 25.7 2.5 36 8.4 10.3 5.9 18.8 16.5 26 27 7.2 10.5 13.5 24.7 17 36 3.5 11.3 4.3 21.3 4 32-.3 10.7-2.7 21.7-6 32-3.3 10.3-9.3 19.7-14 30-4.7 10.3-10.8 20.3-14 32-3.2 11.7-4.3 26.3-5 38-.7 11.7 .5 26.7 .6 32"/></defs><g style="fill:none;stroke-linecap:round;stroke-linejoin:round">
+<g clip-path="url(#gardlo-lykanie-k0ok)"><g transform="translate(5 20) scale(0.64) translate(-18.6 -97)">
+<use href="#gardlo-lykanie-s"/>
+<use href="#gardlo-lykanie-u94" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7.34;stroke-opacity:.85"/>
+<use href="#gardlo-lykanie-u94" style="stroke:var(--fig-teal,#1f8a86);stroke-width:3.59;marker-end:url(#gardlo-lykanie-gt)"/>
+</g></g>
+<rect x="5" y="20" width="180" height="217" rx="9" style="fill:none;stroke:currentColor;stroke-width:1.2;stroke-opacity:.45"/>
+<text x="6" y="14" style="font-size:13px;font-weight:700;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">Oddychanie</tspan></text>
+<text x="184" y="14" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:end;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="184">przed łykaniem</tspan></text>
+<text x="6" y="251" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">Podniebienie zwisa, krtań nisko:</tspan></text>
+<text x="6" y="265" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">powietrze idzie z nosa</tspan></text>
+<text x="6" y="279" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">do krtani.</tspan></text>
+<g clip-path="url(#gardlo-lykanie-k1ok)"><g transform="translate(195 20) scale(0.64) translate(-18.6 -97)">
+<use href="#gardlo-lykanie-g1"/>
+<use href="#gardlo-lykanie-u95" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u95" style="fill:var(--fig-soft3,#f6e3b4)"/>
+<path d="M155.3 289.6c.5-.9 2.4-1.8 3.5-1.6 1.1 .2 2.8 1.6 3 2.7 .2 1-.8 3.2-1.9 3.6-1.1 .5-3.7-.1-4.5-.9-.8-.8-.7-2.8-.1-3.8zM168.1 269.5c.6-.1 1.7 .1 2 .5 .4 .4 .6 1.3 .4 1.9-.2 .5-.9 1.1-1.4 1.2-.6 .2-1.8 0-2.2-.4-.4-.4-.4-1.4-.2-1.9 .2-.6 .8-1.2 1.4-1.3zM162 282c-.5 .9-2.6 1.9-3.7 1.7-1.1-.2-2.8-1.7-3-2.8-.2-1.1 .9-3.1 1.9-3.6 1-.4 3.5 .2 4.3 1 .8 .8 1 2.8 .5 3.7zM171.1 275.6c.5 .3 .8 1.4 .7 2-.1 .5-.7 1.4-1.2 1.6-.6 .2-1.8-.1-2.3-.5-.5-.3-.8-1.3-.7-1.8 .1-.5 .8-1.2 1.3-1.4 .6-.3 1.7-.3 2.2 .1zM159.4 272.8c-.1-.8 .4-2.1 1.1-2.5 .8-.4 2.5-.4 3.3 .1 .8 .4 1.5 1.7 1.5 2.5-.1 .8-1 2-1.7 2.3-.8 .4-2.1 .2-2.8-.2-.7-.4-1.4-1.4-1.4-2.2zM178.2 265.1c.5 .7 .2 2.2-.2 3-.5 .8-1.6 1.7-2.5 1.7-.9 0-2.7-.8-3.2-1.6-.4-.8-.2-2.3 .3-3 .5-.8 1.7-1.3 2.6-1.3 .9 0 2.5 .5 3 1.2zM160.6 299.9c-.4 .8-2.2 1.7-3.2 1.6-1-.1-2.6-1.2-2.8-2.1-.2-.9 .7-2.8 1.6-3.2 .8-.5 2.7-.1 3.4 .5 .8 .6 1.3 2.4 1 3.2zM161.8 284.1c.7-.6 3-.7 3.8-.2 .8 .6 1.2 2.4 .9 3.3-.3 .9-1.7 2.1-2.6 2.1-.9 0-2.3-1.2-2.7-2-.3-.9-.1-2.7 .6-3.2zM174.5 270.8c.2 .5 .2 1.8-.3 2.2-.4 .5-1.7 .7-2.3 .4-.6-.3-1.3-1.5-1.2-2.1 .2-.6 1.3-1.2 2-1.3 .6-.1 1.5 .3 1.8 .8zM165.6 280.4c-.6 .3-1.9 0-2.3-.4-.5-.5-.5-1.7-.2-2.2 .3-.6 1.4-1.2 2-1.1 .7 .1 1.9 1.1 2 1.7 0 .6-.9 1.8-1.5 2zM158.1 273.8c.4 .4 .7 1.3 .5 1.8-.3 .5-1.2 1.1-1.8 1.2-.7 0-1.7-.5-2.1-.9-.3-.5-.1-1.4 .2-1.8 .3-.5 1-1 1.5-1.1 .6 0 1.4 .4 1.7 .8zM154.1 283.3c.6 .1 1.4 .9 1.5 1.4 .1 .6-.5 1.5-1 1.8-.5 .2-1.8 .2-2.3-.2-.4-.5-.7-1.8-.4-2.3 .3-.5 1.6-.9 2.2-.7z" style="fill:var(--fig-yel,#a87f0c);fill-opacity:.05;stroke:var(--fig-yel,#a87f0c);stroke-width:.8;stroke-opacity:.36"/>
+<use href="#gardlo-lykanie-u95" style="stroke:currentColor;stroke-width:1;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u79" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u79" style="fill:var(--fig-musc,#c9705f);fill-opacity:.34"/>
+<g clip-path="url(#gardlo-lykanie-k1krw)">
+<path d="M160 319c2-.1 7.7-.4 12-.6 4.3-.2 10.2-.5 14-.6 3.8-.1 7.5 .2 9 .2" style="stroke:currentColor;stroke-width:5.6;stroke-opacity:.34"/>
+<path d="M160 319c2-.1 7.7-.4 12-.6 4.3-.2 10.2-.5 14-.6 3.8-.1 7.5 .2 9 .2" style="stroke:currentColor;stroke-width:2.6;stroke-opacity:.35"/>
+<path d="M158 314c2.3-.3 9.3-1.8 14-2 4.7-.2 9.8-.1 14 .6 4.2 .7 9.2 2.8 11 3.4" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.7"/>
+<path d="M159 324.4c2.5 .2 10.5 1.5 15 1.4 4.5-.1 8-1.2 12-2 4-.8 10-2.5 12-3" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-opacity:.85"/>
+<path d="M159 327.2c2.5 .2 10.5 1.5 15 1.4 4.5-.1 8-1.2 12-2 4-.8 10-2.5 12-3" style="stroke:currentColor;stroke-width:1;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u96" style="stroke:var(--fig-soft4,#e3dcef);stroke-width:7;stroke-opacity:.75"/>
+<use href="#gardlo-lykanie-u96" transform="translate(0 4)" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.22"/>
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u79" stroke-width="17.6" stroke-opacity=".035"/><use href="#gardlo-lykanie-u79" stroke-width="12" stroke-opacity=".045"/><use href="#gardlo-lykanie-u79" stroke-width="7.2" stroke-opacity=".055"/><use href="#gardlo-lykanie-u79" stroke-width="3.6" stroke-opacity=".07"/></g>
+<use href="#gardlo-lykanie-u79" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<path d="M157 301.2c.6 2.1 2.8 9 3.6 12.8 .8 3.8 1.1 6.7 1.4 10 .3 3.3 .1 6.7 .6 10 .5 3.3 1.7 6.3 2.4 10 .7 3.7 1.5 8 1.8 12 .3 4-.6 6.7-.2 12 .4 5.3 .5 9.2 2.4 19.7 1.9 10.6 6.4 29.2 8.9 43.6 2.5 14.4 5.1 35.6 6.1 42.7" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u97" style="stroke:currentColor;stroke-width:1.89"/>
+<path d="M151 285c.1 1.2 .4 5 .6 7 .2 2 .7 4.2 .8 5" style="stroke:currentColor;stroke-width:2.4;stroke-opacity:.5"/>
+<path d="M156.6 330.6c.3 1.2 1.3 5.2 1.8 7.4 .5 2.2 1 5 1.2 6" style="stroke:currentColor;stroke-width:3;stroke-opacity:.5"/>
+<use href="#gardlo-lykanie-u80" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u80" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k1tarh)">
+<use href="#gardlo-lykanie-u80" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u80" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u80" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u81" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u81" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k1pph)">
+<use href="#gardlo-lykanie-u81" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u81" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u81" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u82" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u82" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k1tch0h)">
+<use href="#gardlo-lykanie-u82" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u82" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u82" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u83" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u83" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k1tch1h)">
+<use href="#gardlo-lykanie-u83" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u83" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u83" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u84" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u84" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k1tch2h)">
+<use href="#gardlo-lykanie-u84" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u84" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u84" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u85" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u85" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k1tch3h)">
+<use href="#gardlo-lykanie-u85" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u85" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u85" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u86" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u86" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k1tch4h)">
+<use href="#gardlo-lykanie-u86" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u86" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u86" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-g4"/>
+<use href="#gardlo-lykanie-u98" transform="translate(2 2.4)" style="fill:currentColor;fill-opacity:.05;stroke:currentColor;stroke-width:5;stroke-opacity:.05"/>
+<use href="#gardlo-lykanie-u98" transform="translate(2 2.4)" style="fill:currentColor;fill-opacity:.05;stroke:currentColor;stroke-width:2;stroke-opacity:.07"/>
+<use href="#gardlo-lykanie-u98" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u98" style="fill:var(--fig-musc,#c9705f);fill-opacity:.5"/>
+<use href="#gardlo-lykanie-u98" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u99" style="fill:var(--fig-bg,#fdfbf2);stroke:currentColor;stroke-width:1.22"/>
+<use href="#gardlo-lykanie-u99" style="fill:var(--fig-mix,#8a5a8c);fill-opacity:.24"/>
+<use href="#gardlo-lykanie-g2"/>
+<use href="#gardlo-lykanie-u87" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4.4;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u87" style="fill:var(--fig-hi,#f4d35e)"/>
+<g clip-path="url(#gardlo-lykanie-k1kes)">
+<use href="#gardlo-lykanie-u87" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:9;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u87" transform="translate(-1.4 -1.6)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:4;stroke-opacity:.28"/>
+<use href="#gardlo-lykanie-u87" transform="translate(1.7 2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3.4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u87" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u88" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.025199999999999997;stroke:currentColor;stroke-width:6;stroke-opacity:.036"/>
+<use href="#gardlo-lykanie-u88" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.041999999999999996;stroke:currentColor;stroke-width:2.5;stroke-opacity:.06"/>
+<use href="#gardlo-lykanie-u88" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u88" style="fill:var(--fig-musc,#c9705f);fill-opacity:.8"/>
+<g clip-path="url(#gardlo-lykanie-k1jezb)">
+<path d="M90.8 245.2q-2.7-17.3-10-33.4M89.3 240.1q-4.6-23-14.6-44.4M90.5 233.4q-2.6-26-10.2-51.2M94.1 239.1q2.7-30.9 .1-61.9M95.3 246.5q9.7-35.7 13.9-72.4M102.7 234.1q12.1-29.1 21.6-59.3M104.5 238.9q17.1-27.4 32.4-55.9M102.8 246.5q24.5-28.2 48-57.2M106.3 244.9q32.4-31.9 64.6-63.7M107.2 244.7q38.1-36.2 77.7-71M121.1 237.1q31.6-23.8 64.7-45.5M107 250.2q37.2-23.1 76.7-42.1M103.9 253.9q39.6-19.8 81.9-33M117 251.1q30.1-9.8 61.4-14.8M113.6 255.7q27.2-5 54.9-5M111.3 258.1q25.8-2.3 51.7 1.6M103.8 260.6q22.8 .1 44.9 6.7" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-opacity:.33"/>
+<path d="M89.5 241.7q-4.2-19.8-13.3-38M91.1 247.8q-3.5-29.6-14.2-57.4M92.5 232.8q-.5-25.9-5.1-51.4M95.9 237.6q5.4-32.4 5.8-65.3M97.8 242.1q12.7-36.6 20.3-74.6M104.8 234.5q14.2-27.7 26.4-56.5M99.3 249q24.9-33 47.6-67.4M114.6 235.7q24.3-25.1 48.2-50.6M111.5 239.9q31.7-31 63.9-61.4M116.9 238q36.2-30.4 73.8-58.9M111.2 246.2q35.9-24.7 73.9-46.2M109.6 249.8q37.6-20.7 77.7-36.4M109.4 252.4q34.2-14.3 70.4-23.1M108 255.4q32.9-9.3 67.2-11.9M116.5 256.8q23.4-2.6 47.1-.8M100.5 259.9q27.9-2.6 55.4 3.2" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.24"/>
+<path d="M83.5 198c-.1-2.1-2-8.7-.8-12.2 1.3-3.5 4.4-6.3 8.3-8.6 3.9-2.3 10-4 15.3-5.1 5.2-1 11.6-1.9 16.4-1.2 4.7 .7 6.7 2.8 11.9 5.6 5.2 2.8 11.8 9.7 19.2 11.1 7.4 1.5 19.5-.7 25.3-2.4 5.8-1.7 7.7-7.7 9.4-7.6 1.8 .2 .8 4.3 .9 8.4 .1 4 .6 10.6-.2 16.1-.8 5.5-3.9 14.1-4.7 17" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.22"/>
+<path d="M80.2 199.3c-.2-2.4-2.4-10.4-.9-14.7 1.6-4.2 5.6-7.9 10-10.6 4.3-2.7 10.7-4.3 16.3-5.4 5.6-1.1 12.2-2.1 17.4-1.3 5.2 .9 8.6 3.6 13.9 6.4 5.3 2.8 11.2 9.1 18 10.5 6.7 1.4 16.6-.4 22.4-2.1 5.7-1.7 9.5-8.5 12.1-8 2.6 .6 3 6.7 3.6 11.5 .5 4.7 .6 11.4-.2 17.1-.9 5.8-4.1 14.6-4.9 17.5" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.26"/>
+<path d="M86 214c-1.3-1.2-5.9-4.2-8-7-2.1-2.8-3.6-6.5-4.4-10-.8-3.5-.9-7.5-.2-11 .7-3.5 2.2-7.1 4.6-10 2.4-2.9 5.8-5.3 10-7.4 4.2-2.1 9.7-3.9 15-5 5.3-1.1 12-1.9 17-1.8 5 .1 9.2 .6 13 2.2 3.8 1.6 6.3 5.2 10 7.6 3.7 2.4 7.7 5.6 12 7 4.3 1.4 9.8 2.2 14 1.4 4.2-.8 7.8-4.5 11-6.4 3.2-1.9 5.3-5 8-5 2.7 0 6.2 .6 8 5 1.8 4.4 3 15 3 21.4 0 6.4-1.5 11.2-3 17-1.5 5.8-3.4 11.5-6 18-2.6 6.5-7.8 17.5-9.4 21" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7;stroke-opacity:.38"/>
+<path d="M80.7 205.7c-.8-2.8-5.2-11.3-4.7-16.4 .4-5.1 3.4-10.7 7.3-14.3 3.9-3.6 10.3-5.7 15.9-7.4 5.7-1.7 12.2-2.8 18-2.8 5.8 .1 11.3 .7 16.6 3.1 5.4 2.4 9.4 8.8 15.4 11.3 6 2.6 14.2 4.8 20.4 3.7 6.1-1.1 12.2-9.6 16.4-10.2 4.1-.6 6.8 2.5 8.5 6.6 1.6 4.1 1.8 12 1.4 18-.4 6-2.2 11.9-3.9 17.8-1.7 5.9-4 11.7-6.3 17.5-2.4 5.8-6.5 14.3-7.8 17.1" style="stroke:var(--fig-musc,#c9705f);stroke-width:.9;stroke-opacity:.8"/>
+<path d="M192.1 214l0 0M190.4 219.4l0 0M188.6 224.8l0 0M186.5 230.2l0 0M184.3 235.4l0 0M182 240.6l0 0" style="stroke:var(--fig-musc,#c9705f);stroke-width:3.4;stroke-opacity:.4"/>
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u88" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u88" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u88" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u88" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u88" stroke-width="7" stroke-opacity=".128"/><use href="#gardlo-lykanie-u88" stroke-width="3" stroke-opacity=".24"/></g>
+</g>
+<use href="#gardlo-lykanie-u88" style="stroke:currentColor;stroke-width:2.43"/>
+<use href="#gardlo-lykanie-g3"/>
+<use href="#gardlo-lykanie-u47" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u47" style="stroke:currentColor;stroke-width:1.7;stroke-opacity:.75;stroke-dasharray:4 3.4"/>
+<use href="#gardlo-lykanie-u35" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.7"/>
+<use href="#gardlo-lykanie-u35" style="stroke:currentColor;stroke-width:1.7;stroke-opacity:.75;stroke-dasharray:4 3.4"/>
+<path d="M112 216c1.2-2 3.7-8.7 7-12 3.3-3.3 8-6.3 13-8 5-1.7 14.2-1.7 17-2" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7.34;stroke-opacity:.85"/>
+<path d="M112 216c1.2-2 3.7-8.7 7-12 3.3-3.3 8-6.3 13-8 5-1.7 14.2-1.7 17-2" style="stroke:var(--fig-art,#b5443a);stroke-width:3.59;marker-end:url(#gardlo-lykanie-gr)"/>
+<path d="M212 192c.1-2 .5-8 .4-12-.1-4-.7-10-.8-12" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7.34;stroke-opacity:.85"/>
+<path d="M212 192c.1-2 .5-8 .4-12-.1-4-.7-10-.8-12" style="stroke:var(--fig-art,#b5443a);stroke-width:3.59;marker-end:url(#gardlo-lykanie-gr)"/>
+<path d="M137 378c-.3-4-.2-15.8-2-24-1.8-8.2-7.5-20.8-9-25" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7.34;stroke-opacity:.85"/>
+<path d="M137 378c-.3-4-.2-15.8-2-24-1.8-8.2-7.5-20.8-9-25" style="stroke:var(--fig-art,#b5443a);stroke-width:3.59;marker-end:url(#gardlo-lykanie-gr)"/>
+</g></g>
+<rect x="195" y="20" width="180" height="217" rx="9" style="fill:none;stroke:currentColor;stroke-width:1.2;stroke-opacity:.45"/>
+<text x="196" y="14" style="font-size:13px;font-weight:700;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">Faza 1</tspan></text>
+<text x="374" y="14" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:end;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="374">przygotowawcza</tspan></text>
+<text x="196" y="251" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">Wargi zwarte, język pcha kęs</tspan></text>
+<text x="196" y="265" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">ku cieśni, podniebienie odcina</tspan></text>
+<text x="196" y="279" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">nos, krtań chowa się pod język.</tspan></text>
+<g clip-path="url(#gardlo-lykanie-k2ok)"><g transform="translate(5 311) scale(0.64) translate(-18.6 -97)">
+<use href="#gardlo-lykanie-g1"/>
+<use href="#gardlo-lykanie-u100" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u100" style="fill:var(--fig-soft3,#f6e3b4)"/>
+<path d="M164.8 275.3c-.5 .8-1.5 1.4-2.3 1.5-.9 0-2.2-.5-2.6-1.2-.5-.7-.7-2.1-.3-2.9 .3-.8 1.5-1.6 2.4-1.7 1 0 2.7 .6 3.2 1.3 .4 .7 0 2.3-.4 3zM153.1 283.6c.3-.7 1.7-1.6 2.6-1.7 .9-.1 2.2 .6 2.6 1.3 .4 .6 .4 1.9 0 2.6-.3 .8-1.4 1.7-2.1 1.8-.8 .1-2.1-.7-2.6-1.4-.6-.6-.9-1.8-.5-2.6zM156.8 277.1c-.8 0-2-.6-2.3-1.3-.3-.6-.1-2 .4-2.4 .6-.5 2.1-.5 2.8-.1 .6 .3 1.5 1.6 1.4 2.2-.2 .6-1.5 1.5-2.3 1.6zM169.5 283.8c0 .6-.7 1.7-1.3 1.9-.6 .3-1.9 0-2.3-.4-.5-.5-.7-1.7-.4-2.3 .4-.5 1.8-1.3 2.4-1.1 .7 .1 1.5 1.2 1.6 1.9zM175.8 280.6c-.7 .4-2.4 .1-3-.5-.7-.5-1.2-2.1-.9-2.8 .3-.7 2-1.6 2.9-1.5 .9 .1 2.3 1.3 2.4 2.1 .2 .8-.7 2.4-1.4 2.8zM158.2 297.4c.8 .2 1.9 1 2 1.7 .2 .6-.6 1.6-1.2 2.1-.6 .5-1.6 1-2.3 .8-.7-.2-1.8-1.3-2-2-.1-.7 .3-1.9 .9-2.4 .6-.4 1.8-.5 2.6-.2zM157.6 292.6c-.4-.6-.6-2.2-.1-2.7 .5-.6 2.3-.8 3.1-.5 .7 .3 1.6 1.7 1.5 2.3-.1 .7-1.4 1.6-2.2 1.8-.7 .1-1.9-.3-2.3-.9zM170.6 275.8c.6 .6 .5 2.5 .1 3.3-.5 .8-2 1.5-2.9 1.4-.8-.1-2.1-1.4-2.3-2.2-.1-.8 .6-2.3 1.5-2.7 .8-.4 3-.4 3.6 .2zM160 283.4c-.7-.4-1.5-2-1.3-2.7 .2-.7 1.8-1.5 2.6-1.5 .8 0 1.9 .9 2.1 1.5 .3 .7-.1 1.9-.6 2.4-.6 .4-2.1 .6-2.8 .2zM171.1 272.7c-.2 .8-1.2 1.8-1.9 1.9-.7 .1-2-.5-2.5-1.1-.5-.6-.8-1.8-.5-2.4 .2-.7 1-1.3 1.7-1.5 .8-.2 2.3 0 2.8 .5 .5 .5 .7 1.9 .4 2.6zM161.6 289.9c-.2-.5 0-1.3 .3-1.8 .4-.4 1.3-.8 1.9-.8 .5 .1 1.1 .6 1.4 1.1 .3 .4 .5 1.4 .2 1.8-.3 .5-1.4 1-2.1 1-.6-.1-1.5-.7-1.7-1.2z" style="fill:var(--fig-yel,#a87f0c);fill-opacity:.05;stroke:var(--fig-yel,#a87f0c);stroke-width:.8;stroke-opacity:.36"/>
+<use href="#gardlo-lykanie-u100" style="stroke:currentColor;stroke-width:1;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u89" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u89" style="fill:var(--fig-musc,#c9705f);fill-opacity:.34"/>
+<g clip-path="url(#gardlo-lykanie-k2krw)">
+<path d="M160 319c2-.1 7.7-.4 12-.6 4.3-.2 10.2-.5 14-.6 3.8-.1 7.5 .2 9 .2" style="stroke:currentColor;stroke-width:5.6;stroke-opacity:.34"/>
+<path d="M160 319c2-.1 7.7-.4 12-.6 4.3-.2 10.2-.5 14-.6 3.8-.1 7.5 .2 9 .2" style="stroke:currentColor;stroke-width:2.6;stroke-opacity:.35"/>
+<path d="M158 314c2.3-.3 9.3-1.8 14-2 4.7-.2 9.8-.1 14 .6 4.2 .7 9.2 2.8 11 3.4" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.7"/>
+<path d="M159 324.4c2.5 .2 10.5 1.5 15 1.4 4.5-.1 8-1.2 12-2 4-.8 10-2.5 12-3" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-opacity:.85"/>
+<path d="M159 327.2c2.5 .2 10.5 1.5 15 1.4 4.5-.1 8-1.2 12-2 4-.8 10-2.5 12-3" style="stroke:currentColor;stroke-width:1;stroke-opacity:.3"/>
+<use href="#gardlo-lykanie-u96" style="stroke:var(--fig-soft4,#e3dcef);stroke-width:7;stroke-opacity:.75"/>
+<use href="#gardlo-lykanie-u96" transform="translate(0 4)" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.22"/>
+<g transform="translate(1.6 2.2)" style="stroke:currentColor"><use href="#gardlo-lykanie-u89" stroke-width="17.6" stroke-opacity=".035"/><use href="#gardlo-lykanie-u89" stroke-width="12" stroke-opacity=".045"/><use href="#gardlo-lykanie-u89" stroke-width="7.2" stroke-opacity=".055"/><use href="#gardlo-lykanie-u89" stroke-width="3.6" stroke-opacity=".07"/></g>
+<use href="#gardlo-lykanie-u89" transform="translate(-1.6 -2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4;stroke-opacity:.3"/>
+</g>
+<path d="M156.9 301.1c.6 2.2 2.8 9.1 3.7 12.9 .8 3.8 1.1 6.7 1.4 10 .3 3.3 .1 6.7 .6 10 .5 3.3 1.7 6.3 2.4 10 .7 3.7 1.5 8 1.8 12 .3 4-.6 6.7-.2 12 .4 5.3 .5 9.2 2.4 19.7 1.9 10.6 6.4 29.2 8.9 43.6 2.5 14.4 5.1 35.6 6.1 42.7" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u97" style="stroke:currentColor;stroke-width:1.89"/>
+<path d="M151 285c.1 1.2 .4 5 .6 7 .2 2 .7 4.2 .8 5" style="stroke:currentColor;stroke-width:2.4;stroke-opacity:.5"/>
+<path d="M156.6 330.6c.3 1.2 1.3 5.2 1.8 7.4 .5 2.2 1 5 1.2 6" style="stroke:currentColor;stroke-width:3;stroke-opacity:.5"/>
+<use href="#gardlo-lykanie-u80" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u80" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k2tarh)">
+<use href="#gardlo-lykanie-u80" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u80" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u80" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u81" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u81" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k2pph)">
+<use href="#gardlo-lykanie-u81" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u81" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u81" style="stroke:currentColor;stroke-width:1.89"/>
+<use href="#gardlo-lykanie-u82" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u82" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k2tch0h)">
+<use href="#gardlo-lykanie-u82" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u82" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u82" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u83" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u83" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k2tch1h)">
+<use href="#gardlo-lykanie-u83" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u83" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u83" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u84" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u84" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k2tch2h)">
+<use href="#gardlo-lykanie-u84" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u84" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u84" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u85" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u85" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k2tch3h)">
+<use href="#gardlo-lykanie-u85" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u85" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u85" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-u86" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u86" style="fill:var(--fig-soft4,#e3dcef)"/>
+<g clip-path="url(#gardlo-lykanie-k2tch4h)">
+<use href="#gardlo-lykanie-u86" transform="translate(-1.2 -1.4)" style="stroke:var(--fig-mix,#8a5a8c);stroke-width:5;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u86" transform="translate(1.1 1.2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:2.6;stroke-opacity:.85"/>
+</g>
+<use href="#gardlo-lykanie-u86" style="stroke:currentColor;stroke-width:1.49"/>
+<use href="#gardlo-lykanie-g4"/>
+<use href="#gardlo-lykanie-u90" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4.4;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u90" style="fill:var(--fig-hi,#f4d35e)"/>
+<g clip-path="url(#gardlo-lykanie-k2kes)">
+<use href="#gardlo-lykanie-u90" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:9;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u90" transform="translate(-1.4 -1.6)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:4;stroke-opacity:.28"/>
+<use href="#gardlo-lykanie-u90" transform="translate(1.7 2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3.4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u90" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u101" transform="translate(2 2.4)" style="fill:currentColor;fill-opacity:.05;stroke:currentColor;stroke-width:5;stroke-opacity:.05"/>
+<use href="#gardlo-lykanie-u101" transform="translate(2 2.4)" style="fill:currentColor;fill-opacity:.05;stroke:currentColor;stroke-width:2;stroke-opacity:.07"/>
+<use href="#gardlo-lykanie-u101" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u101" style="fill:var(--fig-musc,#c9705f);fill-opacity:.5"/>
+<use href="#gardlo-lykanie-u101" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u102" style="fill:var(--fig-bg,#fdfbf2);stroke:currentColor;stroke-width:1.22"/>
+<use href="#gardlo-lykanie-u102" style="fill:var(--fig-mix,#8a5a8c);fill-opacity:.24"/>
+<use href="#gardlo-lykanie-g2"/>
+<use href="#gardlo-lykanie-u91" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.025199999999999997;stroke:currentColor;stroke-width:6;stroke-opacity:.036"/>
+<use href="#gardlo-lykanie-u91" transform="translate(1.8 2.6)" style="fill:currentColor;fill-opacity:.041999999999999996;stroke:currentColor;stroke-width:2.5;stroke-opacity:.06"/>
+<use href="#gardlo-lykanie-u91" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u91" style="fill:var(--fig-musc,#c9705f);fill-opacity:.8"/>
+<g clip-path="url(#gardlo-lykanie-k2jezb)">
+<path d="M90.8 245.3q-2.6-17.3-9.9-33.4M89.3 240.3q-4.6-22.8-14.6-44M90.3 233.6q-2.9-25.7-10.6-50.6M93.8 239.2q2.2-30.8-.9-61.6M95 246.4q8.9-35.9 12.2-72.8M102 233.3q11.4-30 19.9-60.9M104.6 236.1q17-31.2 32-63.5M103 243.6q25-34.6 48.8-70.2M106.5 243.1q32.6-35.7 65.2-71.5M107.2 245.9q38.2-33.4 77.7-65.2M121.6 239q32.2-21.6 65.7-41.2M107.7 251.1q39-21 80-37.6M104.8 254.6q42.5-17.5 87.3-28.1M118.7 252.4q32.1-8.3 65.1-11.4M113.6 255.7q27.2-5 54.9-5M111.3 258.1q25.8-2.3 51.7 1.6M103.8 260.6q22.8 .1 44.9 6.7" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-opacity:.33"/>
+<path d="M89.5 241.8q-4.1-19.6-13.1-37.7M91 247.9q-3.6-29.3-14.3-56.7M92.2 232.9q-.8-25.6-5.8-50.9M95.5 237.6q4.8-32.5 4.4-65.3M97.4 241.8q11.7-37.1 18.3-75.5M104.2 232.8q13.7-29.7 25.1-60.5M99.5 247q25.4-39.5 48.2-80.6M114.8 230.8q24.6-30.4 48.7-61.2M111.7 239.8q32.1-31.3 64.7-62M116.9 239.9q36-27.6 73.5-53.2M111.8 247.3q37.2-22.4 76.2-41.6M110.7 250.8q40-18.5 82.1-31.8M110.7 253.4q36.9-12.4 75.3-18.8M108.7 255.9q34.3-8.2 69.6-9.5M116.5 256.8q23.4-2.6 47.1-.8M100.5 259.9q27.9-2.6 55.4 3.2" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.24"/>
+<path d="M83.6 198.1c-.2-2-2.1-8.5-1-11.9 1.2-3.4 4-6.2 7.7-8.6 3.7-2.4 9.5-4.4 14.7-5.8 5.3-1.5 11.1-2.2 16.8-2.7 5.7-.6 11.6-.8 17.3-.6 5.7 .2 11.6 .5 17.1 1.5 5.4 1 10.8 2.4 15.5 4.6 4.7 2.1 9.4 5 12.7 8.3 3.4 3.4 5.8 7.4 7.4 11.9 1.6 4.5 2.3 9.9 2.2 15-.1 5.1-2.2 12.9-2.6 15.5" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.22"/>
+<path d="M80.2 199.4c-.1-2.3-2.4-10.1-1-14.3 1.4-4.1 5.1-7.8 9.3-10.6 4.1-2.8 10.1-4.7 15.6-6.2 5.5-1.5 11.5-2.3 17.3-2.8 5.9-.6 11.9-.8 17.8-.6 5.9 .2 11.9 .5 17.6 1.6 5.6 1 11.4 2.4 16.4 4.8 5 2.3 10 5.3 13.7 9 3.7 3.8 6.5 8.4 8.3 13.3 1.8 5 2.5 10.8 2.4 16.3-.1 5.5-2.3 13.8-2.8 16.5" style="stroke:currentColor;stroke-width:.8;stroke-opacity:.26"/>
+<path d="M86 214c-1.3-1.2-5.9-4.2-8-7-2.1-2.8-3.6-6.5-4.4-10-.8-3.5-.9-7.5-.2-11 .7-3.5 2.2-7.1 4.6-10 2.4-2.9 5.8-5.2 10-7.4 4.2-2.2 9.3-4.2 15-5.6 5.7-1.4 12.5-2.4 19-3 6.5-.6 13.3-.7 20-.4 6.7 .3 13.7 .9 20 2.4 6.3 1.5 12.7 3.6 18 6.6 5.3 3 10.5 7.2 14 11.4 3.5 4.2 5.5 9 7 14 1.5 5 2.2 10.3 2 16-.2 5.7-1.2 12.7-3 18-1.8 5.3-4.4 10.2-7.6 14-3.2 3.8-9.8 7.5-11.8 9" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7;stroke-opacity:.38"/>
+<path d="M80.7 205.7c-.8-2.7-5.1-11-4.7-16 .3-5 3-10.4 6.6-14.1 3.7-3.7 9.8-6 15.3-7.9 5.4-2 11.4-3.1 17.3-3.9 5.9-.9 12-1.3 18-1.4 6.1 0 12.2 .1 18.1 .9 5.9 .8 11.9 1.8 17.4 3.7 5.5 1.9 11 4.5 15.5 7.9 4.4 3.4 8.5 7.8 11.1 12.7 2.6 4.9 4 10.9 4.5 16.6 .6 5.6 .1 11.9-1.2 17.4-1.3 5.6-3.2 11.4-6.5 15.8-3.3 4.5-11 9.3-13.2 11.1" style="stroke:var(--fig-musc,#c9705f);stroke-width:.9;stroke-opacity:.8"/>
+<path d="M199.3 214.7l0 0M198.5 220.2l0 0M197.3 225.6l0 0M195.5 230.9l0 0M193.2 235.9l0 0M190.1 240.6l0 0M186.3 244.6l0 0" style="stroke:var(--fig-musc,#c9705f);stroke-width:3.4;stroke-opacity:.4"/>
+<g transform="translate(-2 -2.6)" style="stroke:var(--fig-musc,#c9705f)"><use href="#gardlo-lykanie-u91" stroke-width="18" stroke-opacity=".1"/><use href="#gardlo-lykanie-u91" stroke-width="11" stroke-opacity=".13"/><use href="#gardlo-lykanie-u91" stroke-width="5.5" stroke-opacity=".16"/></g>
+<use href="#gardlo-lykanie-u91" transform="translate(-1 -1.4)" style="stroke:currentColor;stroke-width:3.6;stroke-opacity:.09"/>
+<g transform="translate(1.7 2.1)" style="stroke:var(--fig-bg,#fdfbf2)"><use href="#gardlo-lykanie-u91" stroke-width="7" stroke-opacity=".128"/><use href="#gardlo-lykanie-u91" stroke-width="3" stroke-opacity=".24"/></g>
+</g>
+<use href="#gardlo-lykanie-u91" style="stroke:currentColor;stroke-width:2.43"/>
+<use href="#gardlo-lykanie-g3"/>
+<use href="#gardlo-lykanie-u103" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:6.88;stroke-opacity:.85"/>
+<use href="#gardlo-lykanie-u103" style="stroke:var(--fig-teal,#1f8a86);stroke-width:3.12;stroke-dasharray:7 5.5"/>
+<path d="M198.6 131.4c2.1-2.2 10.3-10.8 12.4-13" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:8.44;stroke-opacity:.85"/>
+<path d="M198.6 131.4c2.1-2.2 10.3-10.8 12.4-13" style="stroke:var(--fig-teal,#1f8a86);stroke-width:4.69"/>
+<path d="M227.4 244c.8 3.3 3.7 12.3 5 20 1.3 7.7 1.9 17 2.6 26 .7 9 1.2 23.3 1.4 28" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7.34;stroke-opacity:.85"/>
+<path d="M227.4 244c.8 3.3 3.7 12.3 5 20 1.3 7.7 1.9 17 2.6 26 .7 9 1.2 23.3 1.4 28" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.59;marker-end:url(#gardlo-lykanie-gg)"/>
+<path d="M170 262.6c2.3-.9 9.3-4.9 14-5.2 4.7-.3 10.3 1.5 14 3.6 3.7 2.1 6.7 7.5 8 9" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7.34;stroke-opacity:.85"/>
+<path d="M170 262.6c2.3-.9 9.3-4.9 14-5.2 4.7-.3 10.3 1.5 14 3.6 3.7 2.1 6.7 7.5 8 9" style="stroke:var(--fig-art,#b5443a);stroke-width:3.59;marker-end:url(#gardlo-lykanie-gr)"/>
+</g></g>
+<rect x="5" y="311" width="180" height="217" rx="9" style="fill:none;stroke:currentColor;stroke-width:1.2;stroke-opacity:.45"/>
+<text x="6" y="305" style="font-size:13px;font-weight:700;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">Faza 2</tspan></text>
+<text x="184" y="305" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:end;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="184">chwilowa</tspan></text>
+<text x="6" y="542" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">Kęs ześlizguje się po podniebieniu</tspan></text>
+<text x="6" y="556" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">i tylnej ścianie gardła; nagłośnia</tspan></text>
+<text x="6" y="570" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="6">zakrywa wejście do krtani.</tspan></text>
+<g clip-path="url(#gardlo-lykanie-k3ok)"><g transform="translate(195 311) scale(0.64) translate(-18.6 -97)">
+<use href="#gardlo-lykanie-s"/>
+<use href="#gardlo-lykanie-u104" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u104" style="fill:var(--fig-musc,#c9705f);fill-opacity:.75"/>
+<use href="#gardlo-lykanie-u92" style="fill:var(--fig-bg,#fdfbf2)"/>
+<use href="#gardlo-lykanie-u92" style="fill:var(--fig-musc,#c9705f);fill-opacity:.34"/>
+<g clip-path="url(#gardlo-lykanie-pr)">
+<g style="stroke:currentColor"><use href="#gardlo-lykanie-u105" stroke-width="9" stroke-opacity=".06"/><use href="#gardlo-lykanie-u105" stroke-width="4" stroke-opacity=".09"/></g>
+</g>
+<path d="M231.6 380c-.1 1.3-.1 5.3-.6 8-.5 2.7-1.9 5.2-2.4 8-.5 2.8-.9 5.5-.6 9 .3 3.5 1.1 8 2.4 12 1.3 4 3.9 8.2 5.6 12 1.7 3.8 3.8 9.2 4.6 11" style="stroke:currentColor;stroke-width:2.03"/>
+<path d="M246.6 379c.1 1.2 .1 4.5 .8 7 .7 2.5 2.7 4.8 3.6 8 .9 3.2 1.6 7 1.6 11 0 4-.9 9-1.8 13-.9 4-3 7.3-3.8 11-.8 3.7-1 9.2-1.2 11" style="stroke:currentColor;stroke-width:2.03"/>
+<path d="M254 386c.6 1.3 2.7 4.8 3.6 8 .9 3.2 1.6 7 1.6 11 0 4-.9 9-1.8 13-.9 4-3 7.3-3.8 11-.8 3.7-1 9.2-1.2 11" style="stroke:currentColor;stroke-width:.9;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u93" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:4.4;stroke-opacity:.6"/>
+<use href="#gardlo-lykanie-u93" style="fill:var(--fig-hi,#f4d35e)"/>
+<g clip-path="url(#gardlo-lykanie-k3kes)">
+<use href="#gardlo-lykanie-u93" transform="translate(-2 -2.4)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:9;stroke-opacity:.22"/>
+<use href="#gardlo-lykanie-u93" transform="translate(-1.4 -1.6)" style="stroke:var(--fig-yel,#a87f0c);stroke-width:4;stroke-opacity:.28"/>
+<use href="#gardlo-lykanie-u93" transform="translate(1.7 2)" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:3.4;stroke-opacity:.6"/>
+</g>
+<use href="#gardlo-lykanie-u93" style="stroke:currentColor;stroke-width:2.03"/>
+<use href="#gardlo-lykanie-u106" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:7.34;stroke-opacity:.85"/>
+<use href="#gardlo-lykanie-u106" style="stroke:var(--fig-teal,#1f8a86);stroke-width:3.59;marker-end:url(#gardlo-lykanie-gt)"/>
+<path d="M243 418c.3 2 1.3 10 1.6 12" style="stroke:var(--fig-bg,#fdfbf2);stroke-width:6.88;stroke-opacity:.85"/>
+<path d="M243 418c.3 2 1.3 10 1.6 12" style="stroke:var(--fig-yel,#a87f0c);stroke-width:3.12;marker-end:url(#gardlo-lykanie-gg)"/>
+</g></g>
+<rect x="195" y="311" width="180" height="217" rx="9" style="fill:none;stroke:currentColor;stroke-width:1.2;stroke-opacity:.45"/>
+<text x="196" y="305" style="font-size:13px;font-weight:700;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">Faza 3</tspan></text>
+<text x="374" y="305" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:end;opacity:.8;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="374">przełykowa</tspan></text>
+<text x="196" y="542" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">Kęs jest w przełyku. Podniebienie</tspan></text>
+<text x="196" y="556" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">i krtań wróciły, droga powietrza</tspan></text>
+<text x="196" y="570" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="196">znów otwarta.</tspan></text>
+<text x="44.94" y="92.32" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="44.94">podniebienie</tspan><tspan x="44.94" dy="15">miękkie</tspan></text>
+<path d="M113.4 83.4l12.2-12.8" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.85"/>
+<circle cx="125.58" cy="70.56" r="2" style="fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-linejoin:round"/>
+<text x="75.02" y="124.32" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="75.02">język</tspan></text>
+<text x="9" y="170" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="9">kość</tspan><tspan x="9" dy="15">gnykowa</tspan></text>
+<path d="M37 165.6l57.2-11.2" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.85"/>
+<circle cx="94.22" cy="154.4" r="2" style="fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-linejoin:round"/>
+<text x="9" y="202" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="9">nagłośnia</tspan></text>
+<path d="M62 197.6l42.8-34.2" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.85"/>
+<circle cx="104.84" cy="163.36" r="2" style="fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-linejoin:round"/>
+<text x="9" y="220" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="9">krtań</tspan></text>
+<path d="M39 215.6l31-3.6 40.9-19.8" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.85"/>
+<circle cx="110.86" cy="192.16" r="2" style="fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-linejoin:round"/>
+<text x="213.18" y="39.6" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="213.18">wał Passavanta</tspan></text>
+<path d="M306.6 35.7l13.5 0 16.2 16.3" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.85"/>
+<circle cx="336.31" cy="52" r="2" style="fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-linejoin:round"/>
+<text x="199.1" y="184" style="font-size:12px;font-weight:650;fill:var(--fig-art,#b5443a);paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="199.1">krtań</tspan><tspan x="199.1" dy="14.4">ku górze</tspan><tspan x="199.1" dy="14.4">i do przodu</tspan></text>
+<path d="M199.7 224.6l13 0" style="stroke:currentColor;stroke-width:1.3;stroke-dasharray:3 2.4"/>
+<text x="215.1" y="228.6" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.85;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="215.1">przedtem</tspan></text>
+<text x="8.46" y="476.76" style="font-size:12.5px;font-weight:650;fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="8.46">nagłośnia</tspan></text>
+<path d="M62.2 472.3l12.8-8.3 23.7-28.2" style="stroke:currentColor;stroke-width:1.1;stroke-opacity:.85"/>
+<circle cx="98.7" cy="435.8" r="2" style="fill:currentColor;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:1.5;stroke-linejoin:round"/>
+<text x="152" y="587" style="font-size:11.5px;font-weight:500;fill:currentColor;text-anchor:end;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="152">zależy od woli</tspan></text>
+<text x="160" y="587" style="font-size:11.5px;font-weight:500;fill:currentColor;opacity:.88;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="160">od dotknięcia cieśni – odruchowo</tspan></text>
+<rect x="8" y="592" width="76" height="16" rx="3" style="fill:var(--fig-teal,#1f8a86);fill-opacity:.28;stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<text x="46" y="604.2" style="font-size:11.5px;font-weight:650;fill:currentColor;text-anchor:middle"><tspan x="46">oddychanie</tspan></text>
+<rect x="86" y="592" width="90" height="16" rx="3" style="fill:var(--fig-hi,#f4d35e);fill-opacity:.55;stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<text x="131" y="604.2" style="font-size:11.5px;font-weight:650;fill:currentColor;text-anchor:middle"><tspan x="131">faza 1</tspan></text>
+<rect x="178" y="592" width="48" height="16" rx="3" style="fill:var(--fig-hi,#f4d35e);fill-opacity:.95;stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<text x="202" y="604.2" style="font-size:11.5px;font-weight:650;fill:currentColor;text-anchor:middle"><tspan x="202">faza 2</tspan></text>
+<rect x="228" y="592" width="144" height="16" rx="3" style="fill:var(--fig-hi,#f4d35e);fill-opacity:.55;stroke:currentColor;stroke-width:1;stroke-opacity:.7"/>
+<text x="300" y="604.2" style="font-size:11.5px;font-weight:650;fill:currentColor;text-anchor:middle"><tspan x="300">faza 3</tspan></text>
+<path d="M156 578l0 32" style="stroke:var(--fig-art,#b5443a);stroke-width:2"/>
+<path d="M86 611q0 6 6 6l33 0q6 0 6 5 0-5 6-5l83 0q6 0 6-6" style="stroke:currentColor;stroke-width:1.3"/>
+<text x="131" y="634" style="font-size:12.5px;font-weight:650;fill:currentColor;text-anchor:middle;paint-order:stroke;stroke:var(--fig-bg,#fdfbf2);stroke-width:3;stroke-linejoin:round"><tspan x="131">akt policzkowo-gardłowy</tspan></text>
+</g></svg>

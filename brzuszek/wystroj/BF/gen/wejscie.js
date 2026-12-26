@@ -1,0 +1,6 @@
+// klatki wejścia plakatów: node gen/wejscie.js KAT
+const {chromium}=require('playwright');const path=require('path');const fs=require('fs');
+(async()=>{const out=process.argv[2];fs.mkdirSync(out,{recursive:true});const b=await chromium.launch();for(const [k,z] of [['tel',[390,844,2,true]],['kom',[1280,860,1,false]]]){const ctx=await b.newContext({viewport:{width:z[0],height:z[1]},deviceScaleFactor:z[2],isMobile:z[3],hasTouch:z[3]}),p=await ctx.newPage();p.on('pageerror',e=>console.log('BŁĄD',e.message));
+await p.addInitScript(()=>{['naczyniarum','brzuszek'].forEach(x=>localStorage.setItem(x+':lang','la'))});await p.goto('file://'+path.resolve(__dirname,'../out/'+(process.env.WER||'B')+'/site/index.html')+'#lacina');await p.waitForTimeout(500);
+for(const h of ['bazum-pok','bazum-mp']){await p.evaluate(()=>{location.hash='lacina'});await p.waitForTimeout(400);await p.evaluate(h=>{location.hash=h},h);await p.waitForTimeout(40);let i=0;for(const t of [160,420,700,1000]){await p.evaluate(t=>{document.getAnimations().forEach(a=>{const e=a.effect&&a.effect.target;if(e&&e.closest&&e.closest('.wyc')&&/^wq-/.test(a.animationName)){a.pause();a.currentTime=t}else if(a.animationName==='rise')try{a.finish()}catch(e){}})},t);await p.waitForTimeout(40);await p.screenshot({path:path.join(out,k+'_'+h+'_'+(i++)+'.png')})}}
+await ctx.close()}await b.close()})();

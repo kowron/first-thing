@@ -1,0 +1,14 @@
+// node zrzut.js out.png [--w 1440 --h 900 --dpr 1 --q "m=dzien&…" --kol 3] "js kadru 1" "js kadru 2" … – jeden arkusz; w kadrze można używać a (atlas), czekaj(ms); "-" = bez zmian
+const { chromium } = require('/opt/node22/lib/node_modules/playwright'), http = require('http'), fs = require('fs'), path = require('path');
+const ar = process.argv.slice(2), out = ar.shift(), O = { w: 1440, h: 900, dpr: 1, q: '', kol: 0, max: 9000, dotyk: 0, bez: 1 }, K = []; while (ar.length) { const x = ar.shift(); if (x.startsWith('--')) O[x.slice(2)] = ar.shift(); else K.push(x); }
+const TY = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css' }, S = http.createServer((q, r) => fs.readFile(path.join(__dirname, decodeURIComponent(q.url.split('?')[0]).replace(/^\/\.\.\//, '')), (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': TY[path.extname(q.url.split('?')[0])] || 'application/octet-stream' }); r.end(b); }));
+(async () => {
+  const t0 = Date.now(); await new Promise(r => S.listen(0, r)); const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width: +O.w, height: +O.h }, deviceScaleFactor: +O.dpr, hasTouch: !!+O.dotyk });
+  p.on('console', m => (m.type() === 'error' || m.text().startsWith('#')) && !/favicon|404/.test(m.text()) && console.log(m.text().slice(0, 1500))); p.on('pageerror', e => console.log('PE', (e.stack || e.message).slice(0, 900)));
+  await p.goto(`http://localhost:${S.address().port}/proba/strona.html?${O.q}`.replace('/proba/strona.html', '/proba/strona.html')); await p.addScriptTag({ content: 'window.czekaj=ms=>new Promise(r=>setTimeout(r,ms));window.cisza=async(m=9000)=>{const t=performance.now();let s=0;while(performance.now()-t<m){await czekaj(60);if(!a.diag().praca){if(++s>3)return}else s=0}}' });
+  await p.waitForFunction(() => window.ok, null, { timeout: 90000 }); console.log('gotowe', Date.now() - t0, 'ms', JSON.stringify(await p.evaluate(() => window.a && a.diag())));
+  if (+O.bez) await p.evaluate(() => { a.bez = a.K.bezRuchu = true; });
+  const Z = []; for (const k of K.length ? K : ['-']) { if (k !== '-') await p.evaluate(`(async()=>{${k}})()`); await p.evaluate(m => cisza(m), +O.max); Z.push(await p.screenshot()); }
+  if (Z.length === 1) fs.writeFileSync(out, Z[0]); else { const n = +O.kol || Math.min(Z.length, 3), w = Math.round(+O.w * (O.skala || 1)), g = await b.newPage({ viewport: { width: n * (w + 6), height: 100 } }); await g.setContent(`<body style="margin:0;background:#888;display:flex;flex-wrap:wrap;gap:6px">${Z.map(z => `<img width=${w} src="data:image/png;base64,${z.toString('base64')}">`).join('')}`); await g.waitForTimeout(150); await g.screenshot({ path: out, fullPage: true }); }
+  console.log(out, Date.now() - t0, 'ms'); await b.close(); S.close();
+})().catch(e => { console.error(e); process.exit(1); });

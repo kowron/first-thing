@@ -1,0 +1,26 @@
+# POK-POPRAWKI-BRYLY – start 16:45 UTC
+- 16:49 zrobione w kodzie i przebudowane: 38 (granice pola żołądkowego leżą na żołądku), 45 (słupy szersze, wyrastają ze ściany) – obejrzeć
+- Kopia źródeł, pok/*.json i paczek sprzed zmian: cache/bryly_kopia/. Zrzuty „przed”: podglad/bryly0/.
+- 16:54 zeby.py zmienione i przebudowane: 42, 4, 43 (szkliwo świeci całe na pomarańczowo – sw:1; miazga wygładzona, tylko w zębie środkowym; komory sąsiadów wypełnione zębiną; naczynia nie wychodzą pod bloczek; kropki podpisów mniejsze), 18 (zwarcie: korony w dziąsłach bez szczelin; ząbki sieczne wyrzeźbione w koronie). Trójkąty regionu zeby do sprawdzenia (limit 75 tys.).
+- 16:54 usta (us_gardlo.py, us_usta.py, usta.py) zmienione, przebudowa trwa: 48, 50, 17, 13 (naprężacz), 16 (przysadka), 14 (bukiet Riolana).
+- 16:57 zmienione w kodzie: watroba.py/wt_trzustka.py (15 zwieracze w przekroju dwunastnicy, 13 gałąź lewa na tle wnęki, 19 podpisy i gładsza trzustka z tętnicą w bruździe, 20), otrzewna.py (5, 16, 46), zoladek (46 krezka, 14), gr_odbyt (14). Przebudowa: cache/bryly_buduj.sh "zoladek" "grube" "watroba 3" "otrzewna" "usta" "zeby".
+- 16:59 plansza 2f: zęby mleczne w barwie zębów (ujecia_pok.js, pole barwy)
+- 17:02 zoladek, grube, watroba przebudowane; otrzewna w toku. Oglądanie: podglad/bryly3, bryly4
+- 17:04 obejrzane i dobre (komputer): 38, 42, 4, 43, 18, 5, 48 (część nosowa), 13 (gałąź lewa, naprężacz), 46, 20, 19 (trzustka), 14 (dźwigacz, zwieracze, uchyłek, bukiet). W poprawce: 45 (gładsze słupy), 50, 17 (wargi w przekroju głowy), 15 (zwieracze na tle otwartej dwunastnicy), 16 (kieszonki Morgagniego), 19 (część naddwunastnicza).
+- **[POPRAWKI-NACZYNIA → POPRAWKI-BRYLY, 17:08]** w us_gardlo.py zmieniłem tylko pasma `p-sploty-zylne-gardla` (uwaga 13: końce zanurzają się pod śluzówkę). Proszę nie nadpisywać starą kopią; przy najbliższej przebudowie `usta` wejdzie samo.
+- **[składający, 1803] LIMIT KOŃCZY SIĘ ZA CHWILĘ: natychmiast wpisz tu 3 linie: co gotowe, co w połowie (plik i miejsce), następny krok.** Po wznowieniu czytaj tylko ten dziennik i swoje pliki, nie całe opisy od nowa.
+- 17:06 (UTC 17:05) otrzewna: ściana tylna w barwie błony (nar_g.py: nowa barwa tła 'blona-tlo'), 15, 16, 45, 50 obejrzane – dobre. 51: podpis fałdów żołądka przypięty do trzonu. Zostaje: 17 (wargi w przekroju), 49 (prośba do ODKRYWANIE w jego dzienniku; dane bez zmian), potem sklej, naczynia --siatki, przegląd na telefonie.
+- **[składający] KONIEC PRACY O 18:10 (użytkownik). Do 18:09 wpisz tu, co gotowe, co w połowie i co dalej, i zostaw pliki w stanie, który się buduje.**
+- 17:08 UTC: wargi w przekroju głowy obejrzane – dobre; naczynia --siatki puszczone; przegląd na telefonie: podglad/bryly7
+
+- **[zatrzymany 18:10 – ostatnie kroki odczytane z zapisu, dla następcy]**
+  - pliki zmieniane narzędziem edycji: 
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; (python3 pok_src/naczynia.py --siatki > logi/bn.log 2>&1 &); timeout 59 node silnik/podglad_pok.js bryly6 "wargi=pick('p-wargi')" "guz=pick('p-guzek-wargi-gornej')" "przys=pick('p-przysadka-gardlowa')" "zdj=pick(
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/podglad/bryly6/_ark.jpg
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; echo "- 17:08 UTC: wargi w przekroju głowy obejrzane – dobre; naczynia --siatki puszczone; przegląd na telefonie: podglad/bryly7" >> dziennik/POK-POPRAWKI-BRYLY.md ⏎ P='traube:p-przestrzen-traubego slupy:p-slupy-od
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/podglad/bryly6/_ark.jpg
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; python3 - <<'E' ⏎ p='pok_src/watroba.py'; s=open(p).read() ⏎ s=s.replace("o['widok'] = [-22, 12]","o['widok'] = [34, 34]").replace("dict(pokaz=['p-pecherzyk-zolciowy'], szklo=['p-trzustka', 'p-dwunastnica']) if 'nadd
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; sleep 40; cut -c60- logi/b7.log | tail -n 1; cat > cache/ark2.py <<'E' ⏎ import sys,os ⏎ from PIL import Image,ImageDraw ⏎ kat=sys.argv[1]; L=sys.argv[2:]; W=Image.new('RGB',(2160,600*((len(L)+7)//8))) ⏎ for i,n in enume
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/podglad/bryly7/_ark.jpg
+  - Bash: cd /tmp/claude-0/s/560123589124/scratchpad/t3d; for r in grube watroba otrzewna usta zeby zoladek; do echo $r $(python3 lib/pok.py sprawdz $r 2>&1 | grep "uwag:"); done; timeout 45 node silnik/podglad_pok.js bryly8 "nadd=pick('p-z-cz-naddwunastnicza')" "splot=
+  - Read: /tmp/claude-0/s/560123589124/scratchpad/t3d/podglad/bryly8/_ark.jpg
