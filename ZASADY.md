@@ -138,6 +138,10 @@ W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o pro
 - Fiszki z bazy mają znacznik „w bazie". Całość (tętnice i żyły) ma być do przerobienia w ok. 4 dni.
 - Podział i kod: Opus 5.6.
 - **Kolejność (22.12.2026):** gałęzie tętnic i dopływy żył stoją w kolejności odchodzenia od początku większego naczynia (w obrębie grup, jeśli Bochenek dzieli na grupy). Takie karty mają znacznik „kolej” w `wym_src.txt` i na stronie bardzo mały dopisek „kolejność od początku”; gdy książka nie rozstrzyga – bez dopisku.
+- **Pełne listy (26.12.2026):** lista na karcie jest zawsze pełna – wszystko, co wymienia Bochenek, bez pomijania drobnych. Odpowiedź w bazie ma te same naczynia co karta.
+- **Dobór kart (26.12.2026):** naczynia z bazy i analogiczne do nich, „wszystko albo nic” na danym poziomie i w danej okolicy (jest pytanie o gałęzie albo dopływy pierwszego rzędu – karty dostają wszystkie naczynia pierwszego rzędu; tak samo drugi rząd). Małe naczynie z własnymi drobnymi dopływami karty nie dostaje, ale stoi jako pozycja na karcie naczynia nadrzędnego.
+- **Niestałe (26.12.2026):** pozycje niestałe stoją zawsze na samym końcu karty, z dopiskiem „niestała” (przy żyłach także „czasem tutaj”), nawet gdy karta ma znacznik „kolej”.
+- „Zmienności pomijać zawsze” dotyczy odmian przebiegu, a nie niestałych naczyń z wyliczeń Bochenka.
 
 ## Płynność stron (zgłoszenie użytkownika, 22.12.2026)
 Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkanaście stałych animacji, nic pełnoekranowego w ciągłym ruchu, ciężkie tła jako obrazki WebP. Przed publikacją zmierzyć pracę przy bezczynności (`brzuszek/wystroj/HUB/src/plynT.js`, działy: `spokoj.js`). W działach ozdoby zastygają po 6 s, tło po 2 s (wstawka `CISZA` w `anatomium/build_hub.py`).

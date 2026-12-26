@@ -39,7 +39,12 @@
         [
          "żyły najmniejsze serca",
          "vv. cordis minimae",
-         ""
+         "ściana boczna, drobne otworki"
+        ],
+        [
+         "żyła brzeżna prawa",
+         "v. marginalis dextra",
+         "niestała; najsilniejsza z żył przednich serca"
         ]
        ]
       },
@@ -68,6 +73,11 @@
          "żyła płucna lewa dolna",
          "v. pulmonalis sinistra inferior",
          ""
+        ],
+        [
+         "żyły najmniejsze serca",
+         "vv. cordis minimae",
+         "drobne otworki w ścianie"
         ]
        ]
       },
@@ -80,7 +90,7 @@
         [
          "płatek przedni",
          "cuspis anterior",
-         ""
+         "największy"
         ],
         [
          "płatek tylny",
@@ -90,7 +100,12 @@
         [
          "płatek przegrodowy",
          "cuspis septalis",
-         ""
+         "najmniejszy"
+        ],
+        [
+         "płatki pośrednie",
+         "cuspides intermediae",
+         "niestałe; małe, w kątach między głównymi"
         ]
        ]
       },
@@ -103,12 +118,17 @@
         [
          "płatek przedni",
          "cuspis anterior",
-         ""
+         "większy"
         ],
         [
          "płatek tylny",
          "cuspis posterior",
-         ""
+         "mniejszy"
+        ],
+        [
+         "płatki pośrednie",
+         "cuspides intermediae",
+         "niestałe; zwykle jeden przedni i jeden tylny"
         ]
        ]
       },
@@ -195,9 +215,24 @@
        "bz": 1,
        "items": [
         [
-         "pierścienie włókniste",
-         "anuli fibrosi",
-         "cztery – dokoła ujść"
+         "pierścień włóknisty pnia płucnego",
+         "anulus fibrosus trunci pulmonalis",
+         "najbardziej z przodu"
+        ],
+        [
+         "pierścień włóknisty aorty",
+         "anulus fibrosus aortae",
+         "za poprzednim, nieco w prawo"
+        ],
+        [
+         "pierścienie włókniste przedsionkowo-komorowe",
+         "anuli fibrosi atrioventriculares",
+         "prawy i lewy; najbardziej z tyłu"
+        ],
+        [
+         "ścięgno stożka",
+         "",
+         "łączy pierścienie pnia płucnego i aorty"
         ],
         [
          "trójkąt włóknisty prawy",
@@ -208,6 +243,11 @@
          "trójkąt włóknisty lewy",
          "trigonum fibrosum sinistrum",
          ""
+        ],
+        [
+         "nić wieńcowa",
+         "filum coronarium",
+         "pasemka łączące pierścienie przedsionkowo-komorowe z trójkątami"
         ],
         [
          "część błoniasta przegrody międzykomorowej",
@@ -245,12 +285,27 @@
         [
          "odnoga lewa",
          "crus sinistrum",
-         "odgałęzienie przednie i tylne"
+         "dzieli się na odgałęzienia"
+        ],
+        [
+         "odgałęzienie przednie odnogi lewej",
+         "ramus anterior",
+         "do m. brodawkowatego przedniego"
+        ],
+        [
+         "odgałęzienie tylne odnogi lewej",
+         "ramus posterior",
+         "do m. brodawkowatego tylnego"
         ],
         [
          "włókna Purkinjego",
          "",
          "rozgałęzienia końcowe; przez beleczki mięśniowe ku podstawie komór"
+        ],
+        [
+         "odgałęzienie środkowe odnogi lewej",
+         "",
+         "niestałe; ku koniuszkowi serca"
         ]
        ]
       }
@@ -268,14 +323,103 @@
        "bz": 1,
        "items": [
         [
+         "gałązka do ściany aorty",
+         "",
+         "od pnia"
+        ],
+        [
+         "gałązka do uszka lewego",
+         "",
+         "od pnia"
+        ],
+        [
          "gałąź międzykomorowa przednia",
          "r. interventricularis anterior",
-         "do koniuszka"
+         "końcowa; do wcięcia koniuszka"
+        ],
+        [
+         "gałązki prawe",
+         "",
+         "od międzykomorowej przedniej, do komory prawej"
+        ],
+        [
+         "gałązka stożka tętniczego",
+         "",
+         "jedna z prawych; zespala się z gałązką t. wieńcowej prawej"
+        ],
+        [
+         "gałązki lewe",
+         "",
+         "od międzykomorowej przedniej, do komory lewej; 4–6"
+        ],
+        [
+         "gałęzie przegrodowe przednie",
+         "",
+         "od międzykomorowej przedniej; ok. 10, przednie 2/3 przegrody"
         ],
         [
          "gałąź okalająca",
          "r. circumflexus",
-         "w bruździe wieńcowej w lewo"
+         "końcowa; w bruździe wieńcowej w lewo"
+        ],
+        [
+         "gałązki wstępujące (przedsionkowe)",
+         "",
+         "od okalającej, do przedsionka lewego"
+        ],
+        [
+         "gałązki zstępujące (komorowe)",
+         "",
+         "od okalającej, do komory lewej"
+        ]
+       ]
+      },
+      {
+       "id": "s-twlu",
+       "t": "Tętnica wieńcowa lewa",
+       "w": "co unaczynia",
+       "pg": "166, 170, 173, 176–177",
+       "bz": 1,
+       "items": [
+        [
+         "największa część lewej połowy serca",
+         "",
+         ""
+        ],
+        [
+         "przednie 2/3 przegrody międzykomorowej",
+         "",
+         ""
+        ],
+        [
+         "wąskie pasmo przedniej powierzchni komory prawej",
+         "",
+         "przy przegrodzie"
+        ],
+        [
+         "mięśnie brodawkowate komory lewej",
+         "mm. papillares",
+         "tylny także od t. wieńcowej prawej"
+        ],
+        [
+         "mięsień brodawkowaty przedni komory prawej",
+         "m. papillaris anterior",
+         "razem z t. wieńcową prawą; przez beleczkę przegrodowo-brzeżną"
+        ],
+        [
+         "odgałęzienie przednie i środkowe odnogi lewej pęczka",
+         "",
+         "przez gałęzie przegrodowe przednie"
+        ],
+        [
+         "węzeł zatokowo-przedsionkowy",
+         "nodus sinuatrialis",
+         "niestałe; od niej tylko w ok. 32%"
+        ],
+        [
+         "odnoga prawa pęczka",
+         "crus dextrum",
+         "niestałe; według niektórych autorów"
         ]
        ]
       },
@@ -288,17 +432,106 @@
         [
          "gałąź międzykomorowa tylna",
          "r. interventricularis posterior",
-         ""
+         "do wcięcia koniuszka"
         ],
         [
-         "prawa połowa serca i tylna 1/3 przegrody",
+         "gałąź będąca przedłużeniem pnia",
+         "",
+         "dalej w bruździe wieńcowej; podobnej grubości"
+        ],
+        [
+         "największa część prawej połowy serca",
          "",
          ""
         ],
         [
-         "węzeł zatokowo-przedsionkowy i większość układu przewodzącego",
+         "tylna 1/3 przegrody międzykomorowej",
          "",
          ""
+        ],
+        [
+         "prawa część powierzchni przeponowej komory lewej",
+         "",
+         "gdy gałąź międzykomorowa tylna jest silna"
+        ],
+        [
+         "mięśnie brodawkowate komory prawej",
+         "mm. papillares",
+         "przedni także od t. wieńcowej lewej"
+        ],
+        [
+         "mięsień brodawkowaty tylny komory lewej",
+         "m. papillaris posterior",
+         "razem z t. wieńcową lewą"
+        ],
+        [
+         "węzeł zatokowo-przedsionkowy",
+         "nodus sinuatrialis",
+         "najczęściej od niej (ok. 68%)"
+        ],
+        [
+         "węzeł przedsionkowo-komorowy",
+         "nodus atrioventricularis",
+         ""
+        ],
+        [
+         "pień i odnoga prawa pęczka",
+         "",
+         ""
+        ],
+        [
+         "odgałęzienie tylne odnogi lewej pęczka",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "s-twpg",
+       "t": "Tętnica wieńcowa prawa",
+       "w": "gałęzie",
+       "pg": "166, 173–174",
+       "bz": 1,
+       "items": [
+        [
+         "gałązki wstępujące (przedsionkowe)",
+         "",
+         "3–4, do przedsionka prawego"
+        ],
+        [
+         "gałązka do węzła zatokowo-przedsionkowego",
+         "",
+         "jedna z przedsionkowych; w bruździe granicznej"
+        ],
+        [
+         "gałązki zstępujące (komorowe)",
+         "",
+         "ściana przednia, brzeg prawy i ściana tylna komory prawej"
+        ],
+        [
+         "gałązka stożka tętniczego prawego",
+         "",
+         "jedna z komorowych; zespala się z gałązką t. wieńcowej lewej"
+        ],
+        [
+         "gałąź międzykomorowa tylna",
+         "r. interventricularis posterior",
+         "w bruździe międzykomorowej tylnej"
+        ],
+        [
+         "gałązki boczne, prawe i lewe",
+         "",
+         "od międzykomorowej tylnej, do obu komór"
+        ],
+        [
+         "gałęzie przegrodowe tylne",
+         "",
+         "od międzykomorowej tylnej; 7–12, tylna 1/3 przegrody"
+        ],
+        [
+         "gałąź będąca przedłużeniem pnia",
+         "",
+         "dalej w bruździe wieńcowej"
         ]
        ]
       },
@@ -368,9 +601,24 @@
          "za aortą i pniem płucnym, przed przedsionkami"
         ],
         [
+         "zachyłek pnia płucnego",
+         "",
+         "między rozdwojeniem pnia płucnego a aortą"
+        ],
+        [
+         "zachyłek aorty",
+         "",
+         "najwyższe miejsce osierdzia, przy pniu ramienno-głowowym"
+        ],
+        [
+         "zachyłek żyły głównej górnej",
+         "",
+         "między nią a ż. płucną prawą górną"
+        ],
+        [
          "zatoka skośna osierdzia",
          "sinus obliquus pericardii",
-         "za lewym przedsionkiem"
+         "za lewym przedsionkiem; największy zachyłek"
         ]
        ]
       }
@@ -506,11 +754,6 @@
          "część głowowa; w kanale t. szyjnej"
         ],
         [
-         "gałąź kanału skrzydłowego",
-         "r. canalis pterygoidei",
-         "część głowowa; w kanale t. szyjnej; niestała"
-        ],
-        [
          "gałęzie zatoki jamistej",
          "rr. sinus cavernosi",
          "część głowowa; w zatoce jamistej"
@@ -539,6 +782,11 @@
          "tętnica środkowa mózgu",
          "a. cerebri media",
          "część głowowa; gałąź mózgowa, końcowa"
+        ],
+        [
+         "gałąź kanału skrzydłowego",
+         "r. canalis pterygoidei",
+         "niestała; część głowowa, w kanale t. szyjnej"
         ]
        ]
       },
@@ -1853,14 +2101,14 @@
    "decks": [
     {
      "id": "z-glowne",
-     "name": "Żyły główne",
+     "name": "Żyły główne i żyły klatki piersiowej",
      "cards": [
       {
        "id": "z-vcs",
        "t": "Żyła główna górna",
-       "w": "z czego powstaje i dopływ",
+       "w": "z czego powstaje i dopływy",
+       "pg": "460, 501–502",
        "bz": 1,
-       "ko": 1,
        "items": [
         [
          "żyła ramienno-głowowa prawa",
@@ -1875,7 +2123,37 @@
         [
          "żyła nieparzysta",
          "v. azygos",
-         "dopływ"
+         "jedyny większy dopływ; tuż powyżej osierdzia"
+        ],
+        [
+         "żyły osierdziowe",
+         "vv. pericardiacae",
+         "drobne"
+        ],
+        [
+         "żyły śródpiersiowe przednie",
+         "vv. mediastinales",
+         "drobne"
+        ],
+        [
+         "żyły grasicze",
+         "vv. thymicae",
+         "drobne"
+        ],
+        [
+         "żyła tarczowa najniższa prawa",
+         "v. thyroidea ima",
+         "czasem tutaj"
+        ],
+        [
+         "jedna z żył międzyżebrowych",
+         "",
+         "czasem tutaj"
+        ],
+        [
+         "żyła piersiowa wewnętrzna prawa",
+         "v. thoracica interna",
+         "czasem tutaj, rzadko; zwykle → ramienno-głowowa prawa"
         ]
        ]
       },
@@ -1883,6 +2161,7 @@
        "id": "z-brc",
        "t": "Żyła ramienno-głowowa",
        "w": "z czego powstaje i dopływy",
+       "pg": "486–487, 502–504",
        "bz": 1,
        "items": [
         [
@@ -1896,23 +2175,111 @@
          "korzeń"
         ],
         [
+         "żyła tarczowa dolna",
+         "v. thyroidea inferior",
+         "z szyi; lewa → ramienno-głowowa lewa, prawa → kąt połączenia obu ramienno-głowowych"
+        ],
+        [
+         "żyły tarczowe najniższe",
+         "vv. thyroideae imae",
+         "z szyi; 2–3, do lewej"
+        ],
+        [
          "żyła kręgowa",
          "v. vertebralis",
-         ""
+         "z szyi; często wspólnie z szyjną głęboką"
         ],
         [
          "żyła szyjna głęboka",
          "v. cervicalis profunda",
-         ""
+         "z szyi"
         ],
         [
-         "żyły tarczowe dolne",
-         "vv. thyroideae inferiores",
-         ""
+         "żyły osierdziowo-przeponowe",
+         "vv. pericardiacophrenicae",
+         "z klatki piersiowej; po dwie przy tętnicy"
+        ],
+        [
+         "żyły grasicze",
+         "vv. thymicae",
+         "z klatki piersiowej; drobne"
+        ],
+        [
+         "żyły osierdziowe",
+         "vv. pericardiacae",
+         "z klatki piersiowej; drobne"
+        ],
+        [
+         "żyły śródpiersiowe",
+         "vv. mediastinales",
+         "z klatki piersiowej; drobne"
+        ],
+        [
+         "żyły oskrzelowe",
+         "vv. bronchiales",
+         "z klatki piersiowej; drobne"
+        ],
+        [
+         "żyły tchawicze",
+         "vv. tracheales",
+         "z klatki piersiowej; drobne"
+        ],
+        [
+         "żyły przełykowe",
+         "vv. esophageae",
+         "z klatki piersiowej; drobne"
         ],
         [
          "żyła piersiowa wewnętrzna",
          "v. thoracica interna",
+         "z klatki piersiowej"
+        ],
+        [
+         "żyła międzyżebrowa górna",
+         "v. intercostalis superior",
+         "z klatki piersiowej; lewa → ramienno-głowowa lewa; prawa → ramienno-głowowa prawa albo nieparzysta"
+        ],
+        [
+         "żyła szyjna zewnętrzna",
+         "v. jugularis externa",
+         "czasem tutaj; zwykle → podobojczykowa"
+        ],
+        [
+         "żyła nadłopatkowa",
+         "v. suprascapularis",
+         "czasem tutaj; zwykle → szyjna zewnętrzna"
+        ]
+       ]
+      },
+      {
+       "id": "z-piers-w",
+       "t": "Żyła piersiowa wewnętrzna",
+       "w": "z czego powstaje i dopływy",
+       "pg": "503–504",
+       "items": [
+        [
+         "żyły nabrzuszne górne",
+         "vv. epigastricae superiores",
+         "korzeń"
+        ],
+        [
+         "żyły mięśniowo-przeponowe",
+         "vv. musculophrenicae",
+         "korzeń"
+        ],
+        [
+         "żyły międzyżebrowe przednie",
+         "vv. intercostales anteriores",
+         "9–10; część przez żyły mięśniowo-przeponowe"
+        ],
+        [
+         "gałęzie przeszywające",
+         "rr. perforantes",
+         ""
+        ],
+        [
+         "gałęzie mostkowe",
+         "rr. sternales",
          ""
         ]
        ]
@@ -1921,152 +2288,238 @@
        "id": "z-az",
        "t": "Żyła nieparzysta",
        "w": "z czego powstaje i dopływy",
+       "pg": "506–509",
        "bz": 1,
        "items": [
         [
          "żyła lędźwiowa wstępująca prawa",
          "v. lumbalis ascendens",
-         "początek – korzeń stały"
+         "korzeń zewnętrzny, stały"
         ],
         [
-         "żyła podżebrowa prawa",
-         "v. subcostalis dextra",
-         ""
+         "żyła przeponowa",
+         "v. phrenica",
+         "ścienna; towarzyszy tętnicy przeponowej górnej"
         ],
         [
          "żyły międzyżebrowe tylne prawe",
          "vv. intercostales posteriores dextrae",
-         "IV–XI"
+         "ścienne; IV–XI"
+        ],
+        [
+         "żyła podżebrowa prawa",
+         "v. subcostalis dextra",
+         "ścienna"
         ],
         [
          "żyła międzyżebrowa górna prawa",
          "v. intercostalis superior dextra",
-         "z trzech górnych przestrzeni"
-        ],
-        [
-         "żyła nieparzysta krótka",
-         "v. hemiazygos",
-         ""
-        ],
-        [
-         "żyła nieparzysta krótka dodatkowa",
-         "v. hemiazygos accessoria",
-         ""
+         "ścienna; z 3 (4) górnych przestrzeni; tu albo → ramienno-głowowa prawa"
         ],
         [
          "żyły przełykowe",
          "vv. esophageae",
-         ""
+         "trzewne"
         ],
         [
          "żyły oskrzelowe",
          "vv. bronchiales",
-         ""
+         "trzewne"
         ],
         [
          "żyły osierdziowe",
          "vv. pericardiacae",
-         ""
+         "trzewne"
         ],
         [
          "żyły śródpiersiowe",
          "vv. mediastinales",
-         ""
+         "trzewne"
+        ],
+        [
+         "żyła nieparzysta krótka",
+         "v. hemiazygos",
+         "z lewej strony; największy dopływ"
+        ],
+        [
+         "żyła nieparzysta krótka dodatkowa",
+         "v. hemiazygos accessoria",
+         "z lewej strony; tu albo → nieparzysta krótka"
+        ],
+        [
+         "gałązka od żyły głównej dolnej albo nerkowej",
+         "",
+         "korzeń wewnętrzny, niestały"
+        ],
+        [
+         "żyły międzyżebrowe tylne lewe",
+         "vv. intercostales posteriores sinistrae",
+         "czasem tutaj, wprost; zwykle → nieparzysta krótka i krótka dodatkowa"
         ]
        ]
       },
       {
-       "id": "z-vci",
-       "t": "Żyła główna dolna",
+       "id": "z-hemi",
+       "t": "Żyła nieparzysta krótka",
        "w": "z czego powstaje i dopływy",
+       "pg": "507–508",
        "bz": 1,
-       "ko": 1,
        "items": [
         [
-         "żyły biodrowe wspólne",
-         "vv. iliacae communes",
-         "korzenie"
+         "żyła lędźwiowa wstępująca lewa",
+         "v. lumbalis ascendens",
+         "korzeń stały"
         ],
         [
-         "żyły lędźwiowe",
-         "vv. lumbales",
-         "ścienne"
+         "żyły międzyżebrowe tylne lewe",
+         "vv. intercostales posteriores sinistrae",
+         "ścienne; kilka dolnych"
         ],
         [
-         "żyły przeponowe dolne",
-         "vv. phrenicae inferiores",
-         "ścienne"
+         "żyła podżebrowa lewa",
+         "v. subcostalis sinistra",
+         "ścienna"
         ],
         [
-         "żyła jądrowa albo jajnikowa prawa",
-         "v. testicularis / ovarica dextra",
-         "trzewna; lewa → żyła nerkowa lewa"
-        ],
-        [
-         "żyły nerkowe",
-         "vv. renales",
+         "żyły przełykowe",
+         "vv. esophageae",
          "trzewne"
         ],
         [
-         "żyła nadnerczowa prawa",
-         "v. suprarenalis dextra",
-         "trzewna; lewa → żyła nerkowa lewa"
+         "żyły oskrzelowe",
+         "vv. bronchiales",
+         "trzewne"
         ],
         [
-         "żyły wątrobowe",
-         "vv. hepaticae",
+         "żyły osierdziowe",
+         "vv. pericardiacae",
+         "trzewne"
+        ],
+        [
+         "żyły śródpiersiowe",
+         "vv. mediastinales",
+         "trzewne"
+        ],
+        [
+         "żyła nieparzysta krótka dodatkowa",
+         "v. hemiazygos accessoria",
+         "tu albo wprost → nieparzysta"
+        ],
+        [
+         "gałąź od żyły nerkowej lewej",
+         "",
+         "drugi korzeń; częsty, ale niestały"
+        ]
+       ]
+      },
+      {
+       "id": "z-hemi-acc",
+       "t": "Żyła nieparzysta krótka dodatkowa",
+       "w": "dopływy",
+       "pg": "504, 508",
+       "bz": 1,
+       "items": [
+        [
+         "żyły międzyżebrowe tylne lewe",
+         "vv. intercostales posteriores sinistrae",
+         "ścienne; kilka górnych"
+        ],
+        [
+         "żyła międzyżebrowa górna lewa",
+         "v. intercostalis superior sinistra",
+         "ścienna; połączenie, główne ujście → ramienno-głowowa lewa"
+        ],
+        [
+         "żyły oskrzelowe",
+         "vv. bronchiales",
+         "trzewne"
+        ],
+        [
+         "żyły śródpiersiowe",
+         "vv. mediastinales",
          "trzewne"
         ]
        ]
       }
      ],
-     "la": "venae cavae"
+     "la": "venae cavae, venae thoracis"
     },
     {
      "id": "z-glowa",
-     "name": "Głowa, szyja, kończyny",
+     "name": "Głowa i szyja",
      "cards": [
       {
        "id": "z-ji",
        "t": "Żyła szyjna wewnętrzna",
-       "w": "dopływy",
+       "w": "z czego powstaje i dopływy",
+       "pg": "482, 485–487, 493",
        "bz": 1,
        "ko": 1,
        "items": [
         [
+         "zatoka esowata",
+         "sinus sigmoideus",
+         "początek; opuszka górna"
+        ],
+        [
+         "zatoka potyliczna",
+         "sinus occipitalis",
+         "do opuszki górnej; częściowo"
+        ],
+        [
+         "splot żylny kanału nerwu podjęzykowego",
+         "plexus venosus canalis hypoglossi",
+         "do opuszki górnej"
+        ],
+        [
+         "żyła kanalika ślimaka",
+         "v. canaliculi cochleae",
+         "do opuszki górnej"
+        ],
+        [
          "zatoka skalista dolna",
          "sinus petrosus inferior",
-         ""
+         "tuż poniżej opuszki górnej"
         ],
         [
          "żyła potyliczna",
          "v. occipitalis",
-         "częściowo"
+         "na szyi; częściowo, reszta → szyjna zewnętrzna"
         ],
         [
          "żyły gardłowe",
          "vv. pharyngeae",
-         ""
+         "na szyi"
         ],
         [
          "żyła językowa",
          "v. lingualis",
-         ""
+         "na szyi"
         ],
         [
          "żyła twarzowa",
          "v. facialis",
-         ""
+         "na szyi"
         ],
         [
          "żyły tarczowe górne",
          "vv. thyroideae superiores",
-         ""
+         "na szyi; górna przyjmuje żyłę krtaniową górną"
         ],
         [
          "żyła tarczowa środkowa",
          "v. thyroidea media",
          "niestała"
+        ],
+        [
+         "żyła tarczowa dolna",
+         "v. thyroidea inferior",
+         "czasem tutaj; też → ramienno-głowowa"
+        ],
+        [
+         "żyła szyjna zewnętrzna",
+         "v. jugularis externa",
+         "czasem tutaj; zwykle → podobojczykowa"
         ]
        ]
       },
@@ -2074,6 +2527,7 @@
        "id": "z-je",
        "t": "Żyła szyjna zewnętrzna",
        "w": "z czego powstaje i dopływy",
+       "pg": "479–480",
        "bz": 1,
        "ko": 1,
        "items": [
@@ -2085,7 +2539,7 @@
         [
          "żyła potyliczna",
          "v. occipitalis",
-         "korzeń tylny"
+         "korzeń tylny; częściowo, reszta → szyjna wewnętrzna"
         ],
         [
          "gałąź od żyły zażuchwowej",
@@ -2100,78 +2554,604 @@
         [
          "żyła nadłopatkowa",
          "v. suprascapularis",
-         ""
+         "do końcowego odcinka"
         ],
         [
          "żyła szyjna przednia",
          "v. jugularis anterior",
-         ""
+         "w pobliżu końca; tu albo → podobojczykowa"
         ]
        ]
       },
       {
-       "id": "z-kg",
-       "t": "Żyły powierzchowne kończyny górnej",
-       "w": "wymienić",
+       "id": "z-podob",
+       "t": "Żyła podobojczykowa",
+       "w": "z czego powstaje i dopływy",
+       "pg": "479–482, 491–493",
+       "items": [
+        [
+         "żyła pachowa",
+         "v. axillaris",
+         "początek; granica: zewnętrzny brzeg I żebra"
+        ],
+        [
+         "żyła szyjna zewnętrzna",
+         "v. jugularis externa",
+         "przeważnie tutaj"
+        ],
+        [
+         "żyła szyjna przednia",
+         "v. jugularis anterior",
+         "tu albo → szyjna zewnętrzna"
+        ],
+        [
+         "żyły poprzeczne szyi",
+         "vv. transversae colli",
+         "czasem tutaj; też → szyjna zewnętrzna"
+        ],
+        [
+         "żyła nadłopatkowa",
+         "v. suprascapularis",
+         "czasem tutaj; zwykle → szyjna zewnętrzna"
+        ],
+        [
+         "żyła międzyżebrowa najwyższa",
+         "",
+         "czasem tutaj"
+        ],
+        [
+         "żyła kręgowa",
+         "v. vertebralis",
+         "czasem tutaj; zwykle → ramienno-głowowa"
+        ],
+        [
+         "żyła szyjna głęboka",
+         "v. cervicalis profunda",
+         "czasem tutaj; zwykle → ramienno-głowowa"
+        ],
+        [
+         "żyła piersiowa wewnętrzna",
+         "v. thoracica interna",
+         "czasem tutaj; zwykle → ramienno-głowowa"
+        ],
+        [
+         "żyła piersiowo-barkowa",
+         "v. thoracoacromialis",
+         "czasem tutaj (odmiana); zwykle → odpromieniowa"
+        ]
+       ]
+      },
+      {
+       "id": "z-kregowa",
+       "t": "Żyła kręgowa",
+       "w": "z czego powstaje i dopływy",
+       "pg": "481–482",
+       "items": [
+        [
+         "splot żylny podpotyliczny",
+         "plexus venosus suboccipitalis",
+         "początek"
+        ],
+        [
+         "gałęzie rdzeniowe",
+         "rr. spinales",
+         "ze splotów kręgowych wewnętrznych"
+        ],
+        [
+         "gałęzie mięśniowe",
+         "rr. musculares",
+         "z głębokich mięśni karku"
+        ],
+        [
+         "żyła kręgowa przednia",
+         "v. vertebralis anterior",
+         "do dolnej części"
+        ]
+       ]
+      },
+      {
+       "id": "z-szyjna-gl",
+       "t": "Żyła szyjna głęboka",
+       "w": "z czego powstaje i dopływy",
+       "pg": "482",
+       "items": [
+        [
+         "splot żylny podpotyliczny",
+         "plexus venosus suboccipitalis",
+         "początek"
+        ],
+        [
+         "splot żylny kręgowy zewnętrzny",
+         "plexus venosi vertebrales externi",
+         "liczne gałązki"
+        ],
+        [
+         "żyły głębokich mięśni karku",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "la": "caput et collum"
+    },
+    {
+     "id": "z-brzuch",
+     "name": "Brzuch i miednica",
+     "cards": [
+      {
+       "id": "z-vci",
+       "t": "Żyła główna dolna",
+       "w": "z czego powstaje i dopływy",
+       "pg": "526, 528–530",
+       "bz": 1,
+       "ko": 1,
+       "items": [
+        [
+         "żyły biodrowe wspólne",
+         "vv. iliacae communes",
+         "korzenie"
+        ],
+        [
+         "żyły lędźwiowe",
+         "vv. lumbales",
+         "ścienne; zwykle po 4 z każdej strony"
+        ],
+        [
+         "żyły przeponowe dolne",
+         "vv. phrenicae inferiores",
+         "ścienne; lewa często → nerkowa lewa albo nadnerczowa lewa"
+        ],
+        [
+         "żyła jądrowa albo jajnikowa prawa",
+         "v. testicularis / ovarica dextra",
+         "trzewna; lewa → nerkowa lewa"
+        ],
+        [
+         "żyły nerkowe",
+         "vv. renales",
+         "trzewne"
+        ],
+        [
+         "żyła nadnerczowa prawa",
+         "v. suprarenalis dextra",
+         "trzewna; lewa → nerkowa lewa"
+        ],
+        [
+         "żyły wątrobowe",
+         "vv. hepaticae",
+         "trzewne; tuż pod przeponą, małe żyły płata ogoniastego nieco niżej"
+        ]
+       ]
+      },
+      {
+       "id": "z-watrobowe",
+       "t": "Żyły wątrobowe",
+       "w": "ile ich jest i skąd zbierają krew",
+       "pg": "529",
        "bz": 1,
        "items": [
         [
+         "żyła wątrobowa prawa",
+         "",
+         "z płata prawego"
+        ],
+        [
+         "żyła wątrobowa lewa",
+         "",
+         "jedna albo dwie; z płata lewego i czworobocznego"
+        ],
+        [
+         "żyły płata ogoniastego",
+         "",
+         "kilka małych; zwykle osobno do żyły głównej dolnej"
+        ]
+       ]
+      },
+      {
+       "id": "z-nerkowe",
+       "t": "Żyła nerkowa",
+       "w": "z czego powstaje i dopływy, także tylko lewej",
+       "pg": "528–530",
+       "items": [
+        [
+         "gałęzie z miąższu nerki",
+         "",
+         "5–6; łączą się we wnęce nerki"
+        ],
+        [
+         "gałęzie z torebki tłuszczowej nerki",
+         "",
+         "prawa i lewa"
+        ],
+        [
+         "gałęzie z moczowodu",
+         "",
+         "prawa i lewa"
+        ],
+        [
+         "żyła nadnerczowa lewa",
+         "v. suprarenalis sinistra",
+         "tylko lewa; prawa → główna dolna"
+        ],
+        [
+         "żyła jądrowa albo jajnikowa lewa",
+         "v. testicularis / ovarica sinistra",
+         "tylko lewa; prawa → główna dolna"
+        ],
+        [
+         "żyła przeponowa dolna lewa",
+         "v. phrenica inferior sinistra",
+         "czasem tutaj, tylko lewa; zwykle → główna dolna"
+        ]
+       ]
+      },
+      {
+       "id": "z-bwsp",
+       "t": "Żyła biodrowa wspólna",
+       "w": "z czego powstaje i dopływy",
+       "pg": "530–531, 533–534",
+       "items": [
+        [
+         "żyła biodrowa zewnętrzna",
+         "v. iliaca externa",
+         "korzeń"
+        ],
+        [
+         "żyła biodrowa wewnętrzna",
+         "v. iliaca interna",
+         "korzeń"
+        ],
+        [
+         "żyła krzyżowa pośrodkowa",
+         "v. sacralis mediana",
+         "nieparzysta; tylko do lewej, stała"
+        ],
+        [
+         "żyła biodrowo-lędźwiowa",
+         "v. iliolumbalis",
+         "równie często tu, jak → biodrowa wewnętrzna"
+        ],
+        [
+         "żyły krzyżowe boczne",
+         "vv. sacrales laterales",
+         "czasem tutaj; zwykle → biodrowa wewnętrzna"
+        ],
+        [
+         "żyła lędźwiowa wstępująca",
+         "v. lumbalis ascendens",
+         "czasem tutaj; połączenie"
+        ]
+       ]
+      },
+      {
+       "id": "z-bz",
+       "t": "Żyła biodrowa zewnętrzna",
+       "w": "z czego powstaje i dopływy",
+       "pg": "531–532, 534",
+       "items": [
+        [
+         "żyła udowa",
+         "v. femoralis",
+         "początek; granica: więzadło pachwinowe"
+        ],
+        [
+         "żyła głęboka okalająca biodro",
+         "v. circumflexa ilium profunda",
+         "w pobliżu początku"
+        ],
+        [
+         "żyła nabrzuszna dolna",
+         "v. epigastrica inferior",
+         "w pobliżu początku; przyjmuje żyłę dźwigacza jądra"
+        ],
+        [
+         "żyła zasłonowa",
+         "v. obturatoria",
+         "czasem tutaj (żylny wieniec śmierci); zwykle → biodrowa wewnętrzna"
+        ]
+       ]
+      },
+      {
+       "id": "z-bw",
+       "t": "Żyła biodrowa wewnętrzna",
+       "w": "dopływy ścienne i trzewne",
+       "pg": "533–536",
+       "items": [
+        [
+         "żyła biodrowo-lędźwiowa",
+         "v. iliolumbalis",
+         "ścienna; równie często → biodrowa wspólna"
+        ],
+        [
+         "żyły krzyżowe boczne",
+         "vv. sacrales laterales",
+         "ścienne; zwykle 2"
+        ],
+        [
+         "żyły pośladkowe górne",
+         "vv. gluteae superiores",
+         "ścienne"
+        ],
+        [
+         "żyły pośladkowe dolne",
+         "vv. gluteae inferiores",
+         "ścienne"
+        ],
+        [
+         "żyły zasłonowe",
+         "vv. obturatoriae",
+         "ścienne"
+        ],
+        [
+         "żyła sromowa wewnętrzna",
+         "v. pudenda interna",
+         "trzewna; jedyna bez splotu"
+        ],
+        [
+         "żyły odbytnicze środkowe",
+         "vv. rectales mediae",
+         "trzewne; ze splotu odbytniczego"
+        ],
+        [
+         "żyły pęcherzowe",
+         "vv. vesicales",
+         "trzewne; ze splotu pęcherzowego"
+        ],
+        [
+         "gałęzie splotu sterczowego",
+         "plexus prostaticus",
+         "trzewne, u mężczyzny; tu wprost albo przez żyły pęcherzowe"
+        ],
+        [
+         "żyły maciczne",
+         "vv. uterinae",
+         "trzewne, u kobiety; ze splotu macicznego"
+        ],
+        [
+         "żyły pochwowe",
+         "",
+         "trzewne, u kobiety; ze splotu pochwowego; tu wprost albo przez żyły maciczne"
+        ]
+       ]
+      }
+     ],
+     "la": "abdomen et pelvis"
+    },
+    {
+     "id": "z-konczyny",
+     "name": "Kończyny",
+     "cards": [
+      {
+       "id": "z-kg",
+       "t": "Żyły powierzchowne kończyny górnej",
+       "w": "wymienić",
+       "pg": "494–500",
+       "bz": 1,
+       "items": [
+        [
+         "łuki żylne grzbietowe palców",
+         "arcus venosi digitales dorsales",
+         "palce"
+        ],
+        [
+         "łuki żylne dłoniowe palców",
+         "arcus venosi digitales palmares",
+         "palce; sąsiednie łączy żyła międzypalcowa"
+        ],
+        [
+         "żyły międzygłowowe",
+         "vv. intercapitales",
+         "palce; z dłoni na grzbiet"
+        ],
+        [
          "sieć żylna grzbietowa ręki",
          "rete venosum dorsale manus",
-         "początek"
+         "ręka; początek głównych żył"
+        ],
+        [
+         "żyły grzbietowe śródręcza",
+         "vv. metacarpeae dorsales",
+         "ręka; zwykle 4"
+        ],
+        [
+         "łuk żylny grzbietowy śródręcza",
+         "arcus venosus metacarpi dorsalis",
+         "ręka"
+        ],
+        [
+         "żyła odpromieniowa kciuka",
+         "v. cephalica pollicis",
+         "ręka; brzeżna → odpromieniowa"
+        ],
+        [
+         "żyła odłokciowa palca małego",
+         "v. salvatella",
+         "ręka; brzeżna → odłokciowa"
+        ],
+        [
+         "sieć żylna skórna dłoni",
+         "",
+         "ręka"
         ],
         [
          "żyła odpromieniowa",
          "v. cephalica",
-         "→ żyła pachowa"
+         "przedramię i ramię → żyła pachowa; tuż przed ujściem przyjmuje piersiowo-barkową"
         ],
         [
          "żyła odłokciowa",
          "v. basilica",
-         "→ jedna z żył ramiennych"
-        ],
-        [
-         "żyła pośrodkowa łokcia",
-         "v. mediana cubiti",
-         ""
+         "przedramię i ramię → jedna z żył ramiennych"
         ],
         [
          "żyła pośrodkowa przedramienia",
          "v. mediana antebrachii",
-         ""
+         "przedramię"
+        ],
+        [
+         "żyła pośrodkowa łokcia",
+         "v. mediana cubiti",
+         "zgięcie łokciowe; z odpromieniowej → odłokciowa"
+        ],
+        [
+         "żyła pośrodkowa głęboka łokcia",
+         "v. mediana cubiti profunda",
+         "zgięcie łokciowe; łączy z żyłami głębokimi"
+        ],
+        [
+         "żyła odpromieniowa dodatkowa",
+         "v. cephalica accessoria",
+         "przedramię → odpromieniowa; niestała"
+        ],
+        [
+         "żyła odłokciowa tylna przedramienia",
+         "v. basilica antebrachii posterior",
+         "przedramię → odłokciowa; niestała"
+        ],
+        [
+         "żyła pośrodkowa odpromieniowa",
+         "v. mediana cephalica",
+         "zgięcie łokciowe → odpromieniowa; niestała"
+        ],
+        [
+         "żyła pośrodkowa odłokciowa",
+         "v. mediana basilica",
+         "zgięcie łokciowe → odłokciowa; niestała"
         ]
        ]
       },
       {
        "id": "z-sm",
        "t": "Żyła odpiszczelowa",
-       "w": "dopływy",
+       "w": "z czego powstaje i dopływy",
+       "pg": "504, 514, 522–524",
        "bz": 1,
        "ko": 1,
        "items": [
         [
+         "żyła brzeżna przyśrodkowa",
+         "v. marginalis medialis",
+         "początek"
+        ],
+        [
+         "żyły powierzchowne stopy",
+         "",
+         "na stopie; z sieci grzbietowej i podeszwowej oraz przyśrodkowej okolicy piętowej"
+        ],
+        [
+         "gałęzie głębokie od żył podeszwowych przyśrodkowych",
+         "",
+         "na stopie"
+        ],
+        [
+         "żyły powierzchowne przednio-przyśrodkowej strony goleni",
+         "",
+         "na goleni"
+        ],
+        [
+         "żyły odżywcze piszczeli",
+         "",
+         "na goleni"
+        ],
+        [
+         "żyły przeszywające mięśniowe",
+         "vv. perforantes",
+         "na goleni"
+        ],
+        [
+         "żyły powierzchowne przedniej strony uda",
+         "",
+         "na udzie"
+        ],
+        [
          "żyła odpiszczelowa dodatkowa",
          "v. saphena accessoria",
-         "na udzie"
+         "na udzie; jedna albo kilka"
         ],
         [
          "żyła nabrzuszna powierzchowna",
          "v. epigastrica superficialis",
-         "przy ujściu"
+         "przy ujściu; tu albo → udowa"
         ],
         [
          "żyła okalająca biodro powierzchowna",
          "v. circumflexa ilium superficialis",
-         "przy ujściu"
+         "przy ujściu; tu albo → udowa"
         ],
         [
          "żyły sromowe zewnętrzne",
          "vv. pudendae externae",
-         "przy ujściu"
+         "przy ujściu; tu albo → udowa"
+        ],
+        [
+         "żyły piersiowo-nabrzuszne",
+         "vv. thoracoepigastricae",
+         "czasem tutaj; też → nabrzuszna powierzchowna"
+        ]
+       ]
+      },
+      {
+       "id": "z-sp",
+       "t": "Żyła odstrzałkowa",
+       "w": "z czego powstaje i dopływy",
+       "pg": "524–525",
+       "bz": 1,
+       "ko": 1,
+       "items": [
+        [
+         "żyła brzeżna boczna",
+         "v. marginalis lateralis",
+         "początek"
+        ],
+        [
+         "żyły powierzchowne bocznego brzegu stopy i sieć żylna piętowa",
+         "rete venosum calcaneum",
+         "na stopie"
+        ],
+        [
+         "gałęzie głębokie od żył podeszwowych bocznych",
+         "",
+         "na stopie"
+        ],
+        [
+         "żyły powierzchowne tylno-bocznej strony goleni",
+         "",
+         "na goleni"
+        ],
+        [
+         "żyła udowo-podkolanowa",
+         "v. femoropoplitea",
+         "w dole podkolanowym"
+        ]
+       ]
+      },
+      {
+       "id": "z-gol",
+       "t": "Żyły głębokie goleni",
+       "w": "wymienić",
+       "pg": "515",
+       "bz": 1,
+       "items": [
+        [
+         "żyły piszczelowe przednie",
+         "vv. tibiales anteriores",
+         "→ żyła podkolanowa"
+        ],
+        [
+         "żyły piszczelowe tylne",
+         "vv. tibiales posteriores",
+         "→ żyła podkolanowa"
+        ],
+        [
+         "żyły strzałkowe",
+         "vv. peroneae",
+         "→ jedna z żył piszczelowych tylnych"
         ]
        ]
       }
-     ]
+     ],
+     "la": "membra"
     },
     {
      "id": "z-krazenia",
@@ -2181,13 +3161,13 @@
        "id": "z-wrotna",
        "t": "Żyła wrotna",
        "w": "korzenie i dopływy",
+       "pg": "537–542",
        "bz": 1,
-       "ko": 1,
        "items": [
         [
          "żyła krezkowa górna",
          "v. mesenterica superior",
-         "korzeń"
+         "korzeń; największy"
         ],
         [
          "żyła śledzionowa",
@@ -2197,26 +3177,151 @@
         [
          "żyła krezkowa dolna",
          "v. mesenterica inferior",
-         "zwykle do żyły śledzionowej"
+         "korzeń; zwykle przez żyłę śledzionową"
         ],
         [
          "żyła żołądkowa lewa",
          "v. gastrica sinistra",
-         ""
+         "do pnia"
         ],
         [
          "żyła żołądkowa prawa",
          "v. gastrica dextra",
-         ""
+         "do pnia"
         ],
         [
-         "żyła pęcherzykowa",
-         "v. cystica",
-         ""
+         "żyła przedodźwiernikowa",
+         "v. prepylorica",
+         "do pnia; bywa, że → żołądkowo-sieciowa prawa"
+        ],
+        [
+         "żyła trzustkowo-dwunastnicza górna tylna",
+         "v. pancreaticoduodenalis superior posterior",
+         "do pnia"
+        ],
+        [
+         "żyła pępkowa",
+         "v. umbilicalis",
+         "do lewej gałęzi; tylko u płodu"
         ],
         [
          "żyły przypępkowe",
          "vv. paraumbilicales",
+         "do lewej gałęzi, część wprost do wątroby"
+        ],
+        [
+         "żyła pęcherzykowa",
+         "v. cystica",
+         "czasem tutaj (ok. 10%); zwykle wprost do wątroby"
+        ]
+       ]
+      },
+      {
+       "id": "z-krezk-g",
+       "t": "Żyła krezkowa górna",
+       "w": "dopływy",
+       "pg": "538–539",
+       "items": [
+        [
+         "żyły jelita czczego i krętego",
+         "vv. jejunales et ilei",
+         ""
+        ],
+        [
+         "żyła krętniczo-okrężnicza",
+         "v. ileocolica",
+         "z żyłą wyrostka robaczkowego"
+        ],
+        [
+         "żyła okrężnicza prawa",
+         "v. colica dextra",
+         ""
+        ],
+        [
+         "żyła okrężnicza środkowa",
+         "v. colica media",
+         "nieraz wspólnym pniem z żołądkowo-sieciową prawą"
+        ],
+        [
+         "żyły trzustkowe",
+         "vv. pancreaticae",
+         "drobne"
+        ],
+        [
+         "żyła żołądkowo-sieciowa prawa",
+         "v. gastroepiploica dextra",
+         "przyjmuje trzustkowo-dwunastniczą górną przednią"
+        ],
+        [
+         "żyła trzustkowo-dwunastnicza dolna",
+         "v. pancreaticoduodenalis inferior",
+         ""
+        ],
+        [
+         "żyła krezkowa dolna",
+         "v. mesenterica inferior",
+         "czasem tutaj; zwykle → śledzionowa"
+        ]
+       ]
+      },
+      {
+       "id": "z-sledz",
+       "t": "Żyła śledzionowa",
+       "w": "z czego powstaje i dopływy",
+       "pg": "538–540",
+       "items": [
+        [
+         "żyły wnęki śledziony",
+         "",
+         "początek; 5–6"
+        ],
+        [
+         "żyły trzustkowe",
+         "vv. pancreaticae",
+         ""
+        ],
+        [
+         "żyły żołądkowe krótkie",
+         "vv. gastricae breves",
+         ""
+        ],
+        [
+         "żyła żołądkowo-sieciowa lewa",
+         "v. gastroepiploica sinistra",
+         ""
+        ],
+        [
+         "żyła krezkowa dolna",
+         "v. mesenterica inferior",
+         "przeważnie tutaj, blisko żyły wrotnej"
+        ],
+        [
+         "żyła żołądkowa lewa",
+         "v. gastrica sinistra",
+         "czasem tutaj; zwykle → wrotna"
+        ]
+       ]
+      },
+      {
+       "id": "z-krezk-d",
+       "t": "Żyła krezkowa dolna",
+       "w": "z czego powstaje i dopływy",
+       "pg": "539",
+       "ko": 1,
+       "items": [
+        [
+         "żyła odbytnicza górna",
+         "v. rectalis superior",
+         "początek"
+        ],
+        [
+         "żyły okrężnicy esowatej",
+         "vv. sigmoideae",
+         ""
+        ],
+        [
+         "żyła okrężnicza lewa",
+         "v. colica sinistra",
          ""
         ]
        ]
@@ -2224,28 +3329,29 @@
       {
        "id": "z-zesp",
        "t": "Zespolenia żyły wrotnej z żyłami głównymi",
-       "w": "gdzie",
+       "w": "gdzie i między czym",
+       "pg": "543",
        "bz": 1,
        "items": [
         [
          "przełyk",
          "",
-         "żyła żołądkowa lewa ↔ żyły przełykowe → żyła nieparzysta"
+         "żyła żołądkowa lewa ↔ dolne żyły przełykowe → żyły nieparzyste; także ↔ żyły przeponowe → główna dolna"
         ],
         [
          "odbytnica",
          "",
-         "żyła odbytnicza górna ↔ żyły odbytnicze środkowe i dolne"
+         "żyła odbytnicza górna ↔ żyły odbytnicze środkowe i dolne → biodrowa wewnętrzna"
         ],
         [
          "okolica pępka",
          "",
-         "żyły przypępkowe ↔ żyły nabrzuszne"
+         "żyły przypępkowe ↔ żyły skórne, piersiowo-nabrzuszne i nabrzuszne (powierzchowna, górna, dolna)"
         ],
         [
          "przestrzeń zaotrzewnowa",
          "",
-         "żyły okrężnicy ↔ żyły ścienne"
+         "żyły okrężnicy wstępującej i zstępującej oraz dwunastnicy ↔ żyły zaotrzewnowe → nerkowe, jądrowe albo jajnikowe"
         ]
        ]
       },
@@ -2253,6 +3359,7 @@
        "id": "z-plod",
        "t": "Krążenie płodowe",
        "w": "połączenia po kolei",
+       "pg": "458–459",
        "bz": 1,
        "items": [
         [
@@ -2286,12 +3393,13 @@
        "id": "z-pozost",
        "t": "Pozostałości krążenia płodowego",
        "w": "co po czym zostaje",
+       "pg": "458–459, 540, 542",
        "bz": 1,
        "items": [
         [
          "więzadło obłe wątroby",
          "lig. teres hepatis",
-         "po żyle pępkowej"
+         "po żyle pępkowej; końcowy odcinek zwykle drożny"
         ],
         [
          "więzadło żylne",
@@ -2311,14 +3419,15 @@
         [
          "więzadła pępkowe przyśrodkowe",
          "ligg. umbilicalia medialia",
-         "po tętnicach pępkowych"
+         "po tętnicach pępkowych; u Bochenka: „boczne”"
         ]
        ]
       },
       {
        "id": "z-ductus",
        "t": "Przewód piersiowy",
-       "w": "korzenie i pnie przy ujściu",
+       "w": "korzenie i dopływy",
+       "pg": "554–563, 586–587",
        "bz": 1,
        "items": [
         [
@@ -2332,9 +3441,19 @@
          "korzeń"
         ],
         [
-         "pień jelitowy",
-         "truncus intestinalis",
-         "korzeń"
+         "pnie jelitowe",
+         "trunci intestinales",
+         "2–3; do początku przewodu albo do pnia lędźwiowego"
+        ],
+        [
+         "naczynia z węzłów międzyżebrowych tylnych",
+         "",
+         "prawych i lewych"
+        ],
+        [
+         "pień oskrzelowo-śródpiersiowy tylny lewy",
+         "truncus bronchomediastinalis posterior",
+         "znacznie poniżej kąta żylnego"
         ],
         [
          "pień szyjny lewy",
@@ -2349,7 +3468,56 @@
         [
          "pień oskrzelowo-śródpiersiowy przedni lewy",
          "truncus bronchomediastinalis anterior",
-         "przy ujściu; tylny uchodzi poniżej kąta żylnego"
+         "przy ujściu"
+        ]
+       ]
+      },
+      {
+       "id": "z-kat",
+       "t": "Kąt żylny",
+       "w": "jakie żyły go tworzą i co do niego uchodzi",
+       "pg": "502, 554–555, 563–564",
+       "bz": 1,
+       "items": [
+        [
+         "żyła szyjna wewnętrzna",
+         "v. jugularis interna",
+         "tworzy kąt"
+        ],
+        [
+         "żyła podobojczykowa",
+         "v. subclavia",
+         "tworzy kąt"
+        ],
+        [
+         "przewód piersiowy",
+         "ductus thoracicus",
+         "do lewego"
+        ],
+        [
+         "pień szyjny prawy",
+         "truncus jugularis dexter",
+         "do prawego"
+        ],
+        [
+         "pień podobojczykowy prawy",
+         "truncus subclavius dexter",
+         "do prawego"
+        ],
+        [
+         "pień oskrzelowo-śródpiersiowy przedni prawy",
+         "truncus bronchomediastinalis anterior",
+         "do prawego"
+        ],
+        [
+         "pień oskrzelowo-śródpiersiowy tylny prawy",
+         "truncus bronchomediastinalis posterior",
+         "do prawego"
+        ],
+        [
+         "przewód chłonny prawy",
+         "ductus lymphaticus dexter",
+         "do prawego; niestały (ok. 1/5 osób), zbiera wtedy pnie prawej strony"
         ]
        ]
       }
@@ -2374,8 +3542,8 @@
        "bz": 1,
        "items": [
         [
-         "małżowina nosowa górna",
-         "concha nasalis superior",
+         "małżowina nosowa dolna",
+         "concha nasalis inferior",
          ""
         ],
         [
@@ -2384,18 +3552,8 @@
          ""
         ],
         [
-         "małżowina nosowa dolna",
-         "concha nasalis inferior",
-         ""
-        ],
-        [
-         "przewód nosowy górny",
-         "meatus nasi superior",
-         ""
-        ],
-        [
-         "przewód nosowy środkowy",
-         "meatus nasi medius",
+         "małżowina nosowa górna",
+         "concha nasalis superior",
          ""
         ],
         [
@@ -2404,9 +3562,64 @@
          ""
         ],
         [
+         "przewód nosowy środkowy",
+         "meatus nasi medius",
+         ""
+        ],
+        [
+         "przewód nosowy górny",
+         "meatus nasi superior",
+         ""
+        ],
+        [
          "zachyłek klinowo-sitowy",
          "recessus sphenoethmoidalis",
          ""
+        ],
+        [
+         "przewód nosowy wspólny",
+         "meatus nasi communis",
+         "między małżowinami a przegrodą"
+        ],
+        [
+         "przewód nosowo-gardłowy",
+         "meatus nasopharyngeus",
+         "z tyłu, do nozdrzy tylnych"
+        ],
+        [
+         "rowek nosowo-gardłowy",
+         "sulcus nasalis posterior",
+         "boczna granica tego przewodu"
+        ],
+        [
+         "otwór klinowo-podniebienny",
+         "foramen sphenopalatinum",
+         "przed górnym końcem rowka"
+        ],
+        [
+         "grobla nosa",
+         "agger nasi",
+         "przed nasadą małżowiny środkowej"
+        ],
+        [
+         "przedsionek przewodu środkowego",
+         "atrium meatus medii",
+         "poniżej grobli nosa"
+        ],
+        [
+         "rowek węchowy",
+         "sulcus olfactorius",
+         "przed groblą nosa, ku sklepieniu"
+        ],
+        [
+         "fałd łzowy",
+         "plica lacrimalis",
+         "przewód dolny, przy ujściu przewodu nosowo-łzowego"
+        ],
+        [
+         "zachyłek przedni przewodu środkowego",
+         "recessus anterior",
+         "przewód środkowy"
         ],
         [
          "puszka sitowa",
@@ -2422,6 +3635,36 @@
          "rozwór półksiężycowaty",
          "hiatus semilunaris",
          "między puszką a wyrostkiem"
+        ],
+        [
+         "lejek sitowy",
+         "infundibulum ethmoidale",
+         "w głębi rozworu półksiężycowatego"
+        ],
+        [
+         "ciemiączko nosowe przednie",
+         "fonticulus nasalis anterior",
+         "przewód środkowy; mniejsze"
+        ],
+        [
+         "ciemiączko nosowe tylne",
+         "fonticulus nasalis posterior",
+         "przewód środkowy; większe"
+        ],
+        [
+         "małżowina nosowa najwyższa",
+         "concha nasalis suprema",
+         "niestała (ok. 60%)"
+        ],
+        [
+         "przewód nosowy najwyższy",
+         "meatus nasi supremus",
+         "niestały; pod małżowiną najwyższą"
+        ],
+        [
+         "otwór dodatkowy zatoki szczękowej",
+         "foramen accessorium",
+         "niestały; częściej w ciemiączku tylnym"
         ]
        ]
       },
@@ -2434,22 +3677,22 @@
         [
          "zatoka szczękowa",
          "sinus maxillaris",
-         "→ przewód nosowy środkowy"
+         "→ lejek sitowy → rozwór półksiężycowaty, przewód nosowy środkowy"
         ],
         [
          "zatoka czołowa",
          "sinus frontalis",
-         "→ przewód nosowy środkowy"
+         "→ przewód nosowy środkowy: przez lejek sitowy albo do zachyłka przedniego"
         ],
         [
          "komórki sitowe przednie",
          "cellulae ethmoidales anteriores",
-         "→ przewód nosowy środkowy"
+         "→ przewód nosowy środkowy: zachyłek przedni, lejek sitowy, okolica puszki sitowej"
         ],
         [
          "komórki sitowe tylne",
          "cellulae ethmoidales posteriores",
-         "→ przewód nosowy górny"
+         "→ przewód nosowy górny, często też najwyższy"
         ],
         [
          "zatoka klinowa",
@@ -2537,7 +3780,27 @@
         [
          "chrząstka klinowata",
          "cartilago cuneiformis",
-         "parzysta"
+         "parzysta; niestała"
+        ],
+        [
+         "chrząstki trzeszczkowate obok nalewkowatych",
+         "cartilagines sesamoideae",
+         "parzyste; niestałe; bocznie od podstawy"
+        ],
+        [
+         "chrząstka trzeszczkowata między nalewkowatymi",
+         "cartilago procricoidea",
+         "nieparzysta; niestała"
+        ],
+        [
+         "chrząstka trzeszczkowata więzadła głosowego",
+         "cartilago sesamoidea",
+         "parzysta; niestała"
+        ],
+        [
+         "chrząstki ziarnowate",
+         "cartilagines triticeae",
+         "parzyste; niestałe, ale obecne prawie zawsze; w więzadłach tarczowo-gnykowych bocznych"
         ]
        ]
       },
@@ -2560,7 +3823,17 @@
         [
          "mięsień tarczowo-nalewkowy",
          "m. thyroarytenoideus",
-         "zwieracz; część wewnętrzna to m. głosowy"
+         "zwieracz; trzy części: zewnętrzna, głosowa i przedsionkowa"
+        ],
+        [
+         "mięsień głosowy",
+         "m. vocalis",
+         "część tarczowo-nalewkowego; zwiera szparę i napina wargi głosowe"
+        ],
+        [
+         "mięsień przedsionkowy (kieszonki krtaniowej)",
+         "m. ventricularis",
+         "część tarczowo-nalewkowego; przytłumia dźwięki"
         ],
         [
          "mięsień nalewkowy poprzeczny",
@@ -2575,12 +3848,12 @@
         [
          "mięsień pierścienno-tarczowy",
          "m. cricothyroideus",
-         "napina wargi głosowe"
+         "napina wargi głosowe; część prosta i skośna"
         ],
         [
-         "mięsień głosowy",
-         "m. vocalis",
-         "napina wargi głosowe"
+         "mięsień tarczowo-nagłośniowy",
+         "m. thyroepiglotticus",
+         "wejście do krtani"
         ],
         [
          "mięsień nalewkowo-nagłośniowy",
@@ -2588,9 +3861,44 @@
          "wejście do krtani"
         ],
         [
-         "mięsień tarczowo-nagłośniowy",
-         "m. thyroepiglotticus",
-         "wejście do krtani"
+         "mięśnie nadgnykowe",
+         "",
+         "zewnętrzne; unoszą krtań"
+        ],
+        [
+         "mięśnie podgnykowe",
+         "",
+         "zewnętrzne; obniżają krtań"
+        ],
+        [
+         "zwieracz dolny gardła",
+         "m. constrictor pharyngis inferior",
+         "zewnętrzny; przesuwa krtań nieco ku tyłowi"
+        ],
+        [
+         "mięsień pierścienno-nagłośniowy",
+         "m. cricoepiglotticus",
+         "niestały; wejście do krtani"
+        ],
+        [
+         "mięsień tarczowo-nalewkowo-nagłośniowy",
+         "m. thyroaryepiglotticus",
+         "niestały; wejście do krtani"
+        ],
+        [
+         "mięsień rogowo-pierścienny",
+         "m. ceratocricoideus",
+         "niestały; odszczepiony od pierścienno-nalewkowego tylnego"
+        ],
+        [
+         "pasmo od rogu dolnego do wyrostka mięśniowego",
+         "m. ceratoarytenoideus",
+         "niestałe; przy pierścienno-nalewkowym tylnym"
+        ],
+        [
+         "mięsień tarczowy poprzeczny",
+         "m. thyroideus transversus",
+         "niestały; pozostałość zwieracza zewnętrznego"
         ]
        ]
       },
@@ -2702,6 +4010,11 @@
          "podstawny tylny",
          "segmentum basale posterius",
          "płat dolny"
+        ],
+        [
+         "podgórny",
+         "segmentum subsuperius",
+         "niestały; płat dolny, bez numeru"
         ]
        ]
       },
@@ -2735,6 +4048,45 @@
          "języczkowy dolny",
          "segmentum lingulare inferius",
          "5"
+        ]
+       ]
+      },
+      {
+       "id": "o-segld",
+       "t": "Płuco lewe",
+       "w": "segmenty płata dolnego",
+       "pg": "113–114",
+       "bz": 1,
+       "items": [
+        [
+         "górny",
+         "segmentum superius",
+         "6"
+        ],
+        [
+         "podstawny przedni",
+         "segmentum basale anterius",
+         "8"
+        ],
+        [
+         "podstawny boczny",
+         "segmentum basale laterale",
+         "9"
+        ],
+        [
+         "podstawny tylny",
+         "segmentum basale posterius",
+         "10"
+        ],
+        [
+         "podstawny przyśrodkowy",
+         "segmentum basale mediale",
+         "7; niestały – mniejszy niż po prawej, wg części autorów go brak"
+        ],
+        [
+         "podgórny",
+         "segmentum subsuperius",
+         "niestały; bez numeru"
         ]
        ]
       },
@@ -2773,6 +4125,11 @@
          "splot płucny",
          "plexus pulmonalis",
          ""
+        ],
+        [
+         "tkanka łączna",
+         "",
+         "otacza pozostałe składniki"
         ]
        ]
       },
@@ -2800,7 +4157,7 @@
         [
          "żyły płucne",
          "vv. pulmonales",
-         "czynnościowe, cztery"
+         "czynnościowe, cztery: górna i dolna z każdej strony"
         ],
         [
          "gałęzie oskrzelowe",
@@ -2810,7 +4167,7 @@
         [
          "żyły oskrzelowe",
          "vv. bronchiales",
-         "odżywcze, do żyły nieparzystej i nieparzystej krótkiej"
+         "odżywcze; tylne do ż. nieparzystej i nieparzystej krótkiej, przednie do żż. ramienno-głowowych, dalsze od wnęki do żż. płucnych"
         ]
        ]
       },
@@ -2854,14 +4211,19 @@
          "głębokość do 8–9 cm"
         ],
         [
-         "zachyłek żebrowo-śródpiersiowy",
-         "recessus costomediastinalis",
-         "przedni i tylny"
-        ],
-        [
          "zachyłek przeponowo-śródpiersiowy",
          "recessus phrenicomediastinalis",
          ""
+        ],
+        [
+         "zachyłek żebrowo-śródpiersiowy przedni",
+         "recessus costomediastinalis anterior",
+         "za mostkiem"
+        ],
+        [
+         "zachyłek żebrowo-śródpiersiowy tylny",
+         "recessus costomediastinalis posterior",
+         "przed kręgosłupem; po prawej wyraźny (śródpiersiowo-kręgowy), po lewej zwykle bez szczeliny"
         ]
        ]
       }

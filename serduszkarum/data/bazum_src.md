@@ -650,9 +650,13 @@ read: 482–486 | Żyła szyjna wewnętrzna
 2. **Początek** – opuszka górna żyły szyjnej (*bulbus superior venae jugularis*)
 3. **Przebieg** – w powrózku naczyniowo-nerwowym szyi, bocznie od tętnicy szyjnej wewnętrznej i wspólnej
 4. **Koniec** – za stawem mostkowo-obojczykowym łączy się z żyłą podobojczykową w żyłę ramienno-głowową
-5. **Dopływy** – zatoka skalista dolna, żyła potyliczna (częściowo), żyła twarzowa, żyły gardłowe, żyła językowa, żyły tarczowe górne
-   - żyła tarczowa środkowa (*v. thyroidea media*) – niestała: jedna z żył tarczowych górnych, gdy uchodzi samodzielnie i niżej
+5. **Dopływy**
+   - do opuszki górnej: zatoka potyliczna (częściowo), splot żylny kanału nerwu podjęzykowego, żyła kanalika ślimaka
+   - tuż poniżej opuszki górnej: zatoka skalista dolna
+   - na szyi: żyła potyliczna (częściowo), żyły gardłowe, żyła językowa, żyła twarzowa, żyły tarczowe górne
    - żyła językowa, tarczowe górne i twarzowa często uchodzą wspólnym pniem
+   - żyła tarczowa środkowa (*v. thyroidea media*) – niestała: jedna z żył tarczowych górnych, gdy uchodzi samodzielnie i niżej
+   - niestałe, czasem tutaj: żyła tarczowa dolna, żyła szyjna zewnętrzna
 
 === splot-zabi
 t: Splot żabi – mały splot na języku
@@ -831,14 +835,16 @@ read: 519–526 | Żyły powierzchowne kończyny dolnej
    - po przednio-przyśrodkowej stronie uda
 3. **Ujście** – łukiem przez rozwór odpiszczelowy (*hiatus saphenus*) do żyły udowej, 3–4 cm poniżej bruzdy pachwinowej
 4. **Dopływy**
-   - żyły powierzchowne stopy, goleni i uda
-   - żyła odpiszczelowa dodatkowa (*v. saphena accessoria*) – na udzie
+   - na stopie: żyły powierzchowne stopy, gałęzie głębokie od żył podeszwowych przyśrodkowych
+   - na goleni: żyły powierzchowne przednio-przyśrodkowej strony goleni, żyły odżywcze piszczeli, żyły przeszywające mięśniowe
+   - na udzie: żyły powierzchowne przedniej strony uda, żyła odpiszczelowa dodatkowa (*v. saphena accessoria*)
    - przy ujściu, do łuku: żyła nabrzuszna powierzchowna (*v. epigastrica superficialis*), żyła okalająca biodro powierzchowna (*v. circumflexa ilium superficialis*), żyły sromowe zewnętrzne (*vv. pudendae externae*)
+   - niestałe, czasem tutaj: żyły piersiowo-nabrzuszne
 ## Żyła odstrzałkowa (*v. saphena parva*) | s. 524–525
 1. **Powstaje** – z sieci żylnej grzbietowej stopy, jako przedłużenie żyły brzeżnej bocznej (*v. marginalis lateralis*)
 2. **Przebieg** – za kostką boczną, po tylnej stronie goleni, między głowami mięśnia brzuchatego łydki
 3. **Ujście** – w dole podkolanowym przebija powięź i uchodzi do żyły podkolanowej
-4. **Dopływy** – żyły powierzchowne bocznego brzegu stopy i tylnej strony goleni; żyła udowo-podkolanowa (*v. femoropoplitea*)
+4. **Dopływy** – żyły powierzchowne bocznego brzegu stopy i sieć żylna piętowa; gałęzie głębokie od żył podeszwowych bocznych; żyły powierzchowne tylno-bocznej strony goleni; żyła udowo-podkolanowa (*v. femoropoplitea*)
 ## Dodatkowo | s. 519–522, 525–526
 1. Obie żyły brzeżne łączy łuk żylny grzbietowy stopy (*arcus venosus dorsalis pedis*)
 2. Obie żyły łączą się ze sobą i z żyłami głębokimi; mają liczne zastawki
@@ -859,7 +865,10 @@ read: 526–527 | Żyła główna dolna
 4. **Uchodzi** – do prawego przedsionka, od góry; na poziomie górnego brzegu 3. chrząstki żebrowej; bez zastawki
 5. Dolną połowę obejmuje worek osierdziowy
 6. **Wymiary** – długość 6–8 cm, średnica 20–22 mm
-7. **Dopływ** – żyła nieparzysta
+7. **Dopływy**
+   - żyła nieparzysta – jedyny większy
+   - drobne: żyły osierdziowe, żyły śródpiersiowe przednie, żyły grasicze
+   - niestałe, czasem tutaj: żyła tarczowa najniższa prawa, jedna z żył międzyżebrowych, żyła piersiowa wewnętrzna prawa
 ## Żyła główna dolna (*v. cava inferior*) | s. 526–527
 1. **Zbiera** krew z podprzeponowej połowy ciała: kończyn dolnych, miednicy i brzucha
 2. **Powstaje** – z połączenia obu żył biodrowych wspólnych, przed chrząstką między L4 a L5; 1–2 cm poniżej rozdwojenia aorty
@@ -883,7 +892,8 @@ read: 502–503 | Żyły ramienno-głowowe
 3. **Lewa** jest dłuższa, biegnie skośnie nad łukiem aorty; **prawa** krótka, prawie pionowa
 4. Obie łączą się w żyłę główną górną
 5. **Dopływy z szyi** – żyły tarczowe dolne (ze splotu tarczowego nieparzystego; w starym wydaniu: tarczowa dolna i tarczowe najniższe), żyła kręgowa, żyła szyjna głęboka
-6. **Dopływy z klatki piersiowej** – żyła piersiowa wewnętrzna, drobne żyły grasicy, śródpiersia i oskrzeli
+6. **Dopływy z klatki piersiowej** – żyła piersiowa wewnętrzna, żyła międzyżebrowa górna, żyły osierdziowo-przeponowe; drobne: żyły grasicze, osierdziowe, śródpiersiowe, oskrzelowe, tchawicze, przełykowe
+7. **Dopływy niestałe**, czasem tutaj – żyła szyjna zewnętrzna, żyła nadłopatkowa
 ## Kąt żylny (*angulus venosus*) | s. 502
 1. Miejsce połączenia żyły szyjnej wewnętrznej z podobojczykową
 2. **Lewy** – uchodzi przewód piersiowy (*ductus thoracicus*)
@@ -910,7 +920,7 @@ read: 506–508 | Układ żył nieparzystych
 ## Żyła nieparzysta krótka (*v. hemiazygos*) | s. 507–508
 1. **Powstaje** – z żyły lędźwiowej wstępującej lewej; często też z gałązki żyły nerkowej lewej
 2. **Przebieg** – po lewej stronie trzonów kręgów, na lewo od aorty piersiowej
-3. **Dopływy** – dolne żyły międzyżebrowe tylne lewe, żyła podżebrowa lewa, żyły przełykowe i śródpiersiowe
+3. **Dopływy** – dolne żyły międzyżebrowe tylne lewe, żyła podżebrowa lewa, żyły przełykowe, oskrzelowe, osierdziowe i śródpiersiowe; żyła nieparzysta krótka dodatkowa (tu albo wprost do nieparzystej); niestała: gałąź od żyły nerkowej lewej
 4. **Uchodzi** – na wysokości Th7–Th10 krzyżuje kręgosłup za aortą, przełykiem i przewodem piersiowym i wpada do żyły nieparzystej
 ## Żyła nieparzysta krótka dodatkowa (*v. hemiazygos accessoria*) | s. 508
 1. Biegnie z góry na dół po lewej stronie górnych kręgów piersiowych
@@ -1128,9 +1138,10 @@ read: 557–563 | Przewód piersiowy
    - w połowie kręgosłupa piersiowego przesuwa się w lewo, za aortę; wstępuje do C7
    - trzy części: brzuszna, piersiowa, szyjna
 5. **Ujście** – łukiem nad tętnicą podobojczykową lewą do lewego kąta żylnego; w ujściu jedna, rzadziej dwie zastawki – chronią przed cofaniem się krwi żylnej
-6. **Przy ujściu przyjmuje** pień szyjny lewy, pień podobojczykowy lewy i pień śródpiersiowy (oskrzelowo-śródpiersiowy) przedni lewy; pień śródpiersiowy tylny lewy uchodzi do przewodu przeważnie poniżej kąta żylnego
-7. **Zbiera chłonkę** z obu kończyn dolnych, narządów jamy brzusznej i miednicy, ściany brzucha oraz z lewej połowy klatki piersiowej, lewej kończyny górnej, lewej połowy szyi i głowy – czyli z dolnej połowy ciała i z lewej górnej ćwiartki
-8. Zastawki ma także wzdłuż przebiegu
+6. **Po drodze przyjmuje** naczynia z węzłów międzyżebrowych tylnych, prawych i lewych
+7. **Przy ujściu przyjmuje** pień szyjny lewy, pień podobojczykowy lewy i pień śródpiersiowy (oskrzelowo-śródpiersiowy) przedni lewy; pień śródpiersiowy tylny lewy uchodzi do przewodu przeważnie poniżej kąta żylnego
+8. **Zbiera chłonkę** z obu kończyn dolnych, narządów jamy brzusznej i miednicy, ściany brzucha oraz z lewej połowy klatki piersiowej, lewej kończyny górnej, lewej połowy szyi i głowy – czyli z dolnej połowy ciała i z lewej górnej ćwiartki
+9. Zastawki ma także wzdłuż przebiegu
 
 # ---- nos ----
 
