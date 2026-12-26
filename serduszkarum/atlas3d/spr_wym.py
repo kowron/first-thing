@@ -1,5 +1,10 @@
-"""Zasada użytkownika: każda tętnica wymieniona w wymieniance musi być narysowana. Porównuje karty z drzewem danych i z narysowanymi naczyniami."""
-import sys,json,re,os; sys.path.insert(0,'lib')
+"""Zasada użytkownika: każde naczynie wymienione w wymieniance – tętnica i żyła – musi być narysowane. Porównuje karty z drzewem danych i z narysowanymi naczyniami.
+python3 spr_wym.py – tętnice i żyły; python3 spr_wym.py tetnice | zyly – jeden układ. Każdy brak = kod wyjścia 1, tak samo dla tętnic i żył."""
+import sys,json,re,os,subprocess; sys.path.insert(0,'lib')
+if not {'tetnice','zyly'}&set(sys.argv):
+  w=0
+  for u in ('tetnice','zyly'): print('── '+{'tetnice':'TĘTNICE','zyly':'ŻYŁY'}[u],flush=True); w|=subprocess.run([sys.executable,__file__,u]).returncode
+  sys.exit(w)
 Z='zyly' in sys.argv
 if Z: os.environ['UKLAD']='z'
 from tetnice import TT
@@ -69,3 +74,4 @@ for x in nn:
   if True: print('  ',x)
 print('NIE ZNALEZIONE po nazwie',len(brak)); 
 for x in brak: print('  ',x)
+sys.exit(1 if nn or brak else 0)

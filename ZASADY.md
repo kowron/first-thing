@@ -157,7 +157,7 @@ Strona wstępna „BARDZO lagowała”. Każdy nowy wystrój: najwyżej kilkana�
 - Do 1:00 (22/23.12) praca **tylko nad tętnicami**. Agenci: 2–5 naraz, wszyscy diamentowi, marszałkowie i generałowie. Używać tego, co już zrobione.
 - **Wyjątek od zasady „wyłącznie własne rysunki”** (tylko ten atlas): ciało 3D i część tętnic z bazy BodyParts3D (CC BY 4.0, na stronie musi być podpis źródła). „Tylko tam, gdzie tętnic nie ma, a są w Bochenku, to twoje zadanie jest je interaktywnie dorysować.” Przebiegi, nazwy i opisy dalej według Bochenka.
 - **Plansze też mają być, ale zamiast 28 ok. 8** (22:20): głowa i szyja, mózgowie i oko, serce i klatka, brzuch, miednica, kończyna górna, kończyna dolna, ręka i stopa – z tego samego modelu 3D.
-- **Każda tętnica wymieniona w wymieniance musi być narysowana w atlasie** (22:26). Sprawdzian: `serduszkarum/atlas3d/spr_wym.py` – przed publikacją zero braków.
+- **Każda tętnica wymieniona w wymieniance musi być narysowana w atlasie** (22:26). Sprawdzian: `serduszkarum/atlas3d/spr_wym.py` – przed publikacją zero braków. Ta sama zasada dotyczy żył (26.12.2026): każda żyła z wymienianki musi być narysowana w atlasie.
 - **Noc 22/23.12 (polecenie z 22:43):** praca bez przerwy do 3:40, potem stop (3:40–8:40 należy do innego czatu; użytkownik sam wznowi o 8:40). Kolejność: tętnice → publikacja → żyły → publikacja → układ oddechowy → publikacja. Przy tętnicach 3–5 agentów naraz, przy żyłach i oddechowym 2–3.
 - **Układy na człowieku włącza się osobno, nigdy wszystkie naraz** (bez „Wszystko”).
 - **Tętnice 3D opublikowane 23.12.2026 o 0:09.** Stan i dalsze kroki: `serduszkarum/atlas3d/STAN.md`. Hosting: najwyżej 512 plików w jednej wersji strony.

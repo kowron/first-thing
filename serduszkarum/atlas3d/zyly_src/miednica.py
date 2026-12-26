@@ -166,6 +166,7 @@ for i, z in enumerate((809, 799, 788, 777, 765, 754)):
 KRS = [((i, j), (i+1, j+d)) for i in (0, 2, 4) for j in range(3) for d in (0, 1)]+[((i, j), (i+1, j-1+d)) for i in (1, 3) for j in range(4) for d in (0, 1) if 0 <= j-1+d < 3]
 zr = sorted((q for q in WMA if q[0] in (0, 1)), key=lambda q: np.linalg.norm(np.array(WMA[q])-WE[0, 1]))[:2]
 for a, q in enumerate(zr): WE['u', a] = np.array(WMA[q]); WE['w', a] = np.array(WMA[q])*.5+np.array(WE[0, 1-a if a else 1])*.5+np.array([3.5, 0, 0]); KRS += [(('u', a), ('w', a)), (('w', a), (0, 1 if a == 0 else 2))]
-splot('z-splot-pochwowy', WE, KRS, ('u', 0), (1.15, 1.05, .95, .85), M=None, od='z-splot-maciczny', st='L', plec='k', cz=20, p=3, dl_max=4, ziarno=15, wyg=.14, widok=[-70, 10])
+json.dump([[round(float(x), 2) for x in WE[k]] for k in ((1, 2), (0, 1))], open(T3+'/zyly_src/_pochwowe.json', 'w'))          # ujścia splotu dla żż. pochwowych (dopelnienie.py)
+splot('z-splot-pochwowy', WE, KRS, (1, 2), (1.15, 1.05, .95, .85), M=None, od='z-pochwowe', st='L', plec='k', cz=20, p=3, dl_max=4, ziarno=15, wyg=.14, widok=[-70, 10])
 import _kz1_zespolenia as Z1; Z1.zespolenia(R, 'miednica')                                   # KONTROLA-Z1: brakujące zespolenia z książki
 R.zapisz()

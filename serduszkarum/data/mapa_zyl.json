@@ -911,6 +911,14 @@
           ]
          },
          {
+          "id": "z-miedzyzebrowa-najwyzsza",
+          "n": "ż. międzyżebrowa najwyższa",
+          "la": "v. intercostalis suprema",
+          "r": "klatka",
+          "s": "493",
+          "i": "Odpowiada t. międzyżebrowej najwyższej. Ujście zmienne: do ż. podobojczykowej albo do jednej z sąsiednich wielkich żył. Przy ujściu odsuwa się od tętnicy. Na modelu: z 1. przestrzeni międzyżebrowej do ż. podobojczykowej."
+         },
+         {
           "id": "z-pachowa",
           "n": "ż. pachowa",
           "la": "v. axillaris",
@@ -1441,7 +1449,7 @@
       "la": "v. azygos",
       "w": 1,
       "s": "222, 506–509, 513",
-      "i": "Po prawej stronie trzonów kręgów piersiowych, bez tętnicy towarzyszącej. Korzeń zewnętrzny – ż. lędźwiowa wstępująca prawa; przez odnogę prawą przepony. Na wysokości Th4–Th5 łukiem nad korzeniem płuca prawego do tylnego obwodu ż. głównej górnej tuż powyżej osierdzia. Długość 20–25 cm. Dopływa do niej także ż. przeponowa górna, która towarzyszy t. przeponowej górnej (bez własnego rysunku).",
+      "i": "Po prawej stronie trzonów kręgów piersiowych, bez tętnicy towarzyszącej. Korzeń zewnętrzny – ż. lędźwiowa wstępująca prawa; przez odnogę prawą przepony. Na wysokości Th4–Th5 łukiem nad korzeniem płuca prawego do tylnego obwodu ż. głównej górnej tuż powyżej osierdzia. Długość 20–25 cm.",
       "c": [
        {
         "id": "z-ledzwiowa-wstepujaca-prawa",
@@ -1548,6 +1556,13 @@
          "z-miedzyzebrowe-przednie",
          "z-zebrowo-pachowe"
         ]
+       },
+       {
+        "id": "z-przeponowa",
+        "n": "ż. przeponowa",
+        "la": "v. phrenica",
+        "s": "507",
+        "i": "Drobny dopływ ścienny ż. nieparzystej. Biegnie z t. przeponową górną po górnej powierzchni przepony, w jej części lędźwiowej."
        },
        {
         "id": "z-podzebrowa",
@@ -1984,6 +1999,16 @@
                 "i": "Większa część płata lewego; odnoga do płata czworobocznego jest pozostałością ż. pępkowej.",
                 "c": [
                  {
+                  "id": "z-pepkowa",
+                  "n": "ż. pępkowa",
+                  "la": "v. umbilicalis",
+                  "s": "458, 540, 542",
+                  "i": "Naczynie płodowe: niesie utlenowaną krew z łożyska przez pępek do wątroby, w szczelinę między płatem lewym a czworobocznym, i łączy się z lewą gałęzią ż. wrotnej. Część krwi płynie dalej przewodem żylnym do ż. głównej dolnej. Po urodzeniu zarasta w więzadło obłe wątroby; w jego końcowych 6–10 cm zwykle zostaje wąski przewód. Na modelu cały przebieg płodowy.",
+                  "zesp": [
+                   "z-przypepkowe"
+                  ]
+                 },
+                 {
                   "id": "z-przypepkowe",
                   "n": "żż. przypępkowe",
                   "la": "vv. paraumbilicales",
@@ -2328,26 +2353,33 @@
               "u": "dalej",
               "s": "536",
               "i": "Najsilniejszy splot miednicy kobiecej, na brzegach macicy w przymaciczu; łączy się ze splotem żylnym jajnika.",
-              "c": [
-               {
-                "id": "z-splot-pochwowy",
-                "n": "splot pochwowy",
-                "la": "plexus vaginalis",
-                "u": "dalej",
-                "s": "536",
-                "i": "Przedłużenie splotu macicznego na bokach pochwy; odpływ przez żż. pochwowe.",
-                "zesp": [
-                 "z-splot-odbytniczy",
-                 "z-splot-pecherzowy",
-                 "z-splot-maciczny"
-                ]
-               }
-              ],
               "zesp": [
                "z-splot-wiciowaty",
                "z-splot-pochwowy",
                "z-splot-odbytniczy",
                "z-splot-pecherzowy"
+              ]
+             }
+            ]
+           },
+           {
+            "id": "z-pochwowe",
+            "n": "żż. pochwowe",
+            "la": "vv. vaginales",
+            "s": "536",
+            "i": "Odprowadzają krew ze splotu pochwowego: wprost do ż. biodrowej wewnętrznej albo do żż. macicznych.",
+            "c": [
+             {
+              "id": "z-splot-pochwowy",
+              "n": "splot pochwowy",
+              "la": "plexus vaginalis",
+              "u": "dalej",
+              "s": "536",
+              "i": "Przedłużenie splotu macicznego na bokach pochwy; odpływ przez żż. pochwowe.",
+              "zesp": [
+               "z-splot-odbytniczy",
+               "z-splot-pecherzowy",
+               "z-splot-maciczny"
               ]
              }
             ]
@@ -2460,6 +2492,13 @@
               "la": "v. saphena accessoria",
               "s": "514, 524",
               "i": "Na udzie po stronie przyśrodkowej, z żył skórnych tylnej powierzchni."
+             },
+             {
+              "id": "z-odzywcze-piszczeli",
+              "n": "żż. odżywcze piszczeli",
+              "la": "vv. nutriciae tibiae",
+              "s": "524",
+              "i": "Wychodzą z piszczeli i na goleni uchodzą do ż. odpiszczelowej, razem z żyłami powierzchownymi przednio-przyśrodkowej strony goleni i przeszywającymi żyłami mięśni."
              },
              {
               "id": "z-brzezna-przysrodkowa",
