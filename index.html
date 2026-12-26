@@ -270,6 +270,10 @@ kbd{font:inherit;font-weight:800;border:1px solid rgba(214,226,242,.3);border-ra
 .gt.sel .tm button:hover{background:#fff;border-color:#a8202a;color:#a8202a}
 .gt.sel .open:hover b{text-decoration-color:#a8202a}
 .gt.all{grid-column:1/-1}
+.gt.rev::after{background:linear-gradient(160deg,#4a2a1c,#2b1a1d)}
+.gt.rev button:disabled{cursor:default}
+.gt.rev .tm button:disabled{opacity:.5}
+.gt.rev .open:disabled:hover b{text-decoration:none}
 .gt.all.sel::after{background:radial-gradient(90% 120% at 20% 0%,rgba(255,170,160,.22),transparent 60%),radial-gradient(130% 110% at 60% 20%,#c62b36 0%,#9e1a25 60%,#740f1a 100%)}
 .gt.all.sel::before{background:var(--gold2)}
 .gt.all.sel{color:#fff7ea}
@@ -839,7 +843,7 @@ dialog.dlg[open]>.paper{animation:pop .22s ease-out}
      <div class="intro">
       <h1 id="hTitle">Wesołych fiszek!</h1>
       <svg class="swash" viewBox="0 0 240 18" aria-hidden="true"><path d="M2 12C40 2 80 4 120 10S200 16 238 4" stroke="#f2c14e" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M120 10l4-5 4 5-4 5z" fill="#f2c14e"/></svg>
-      <p>Angielski medyczny, działy 1–4: 11 zestawów i ponad tysiąc terminów. Ucz się fiszkami i adaptacyjnymi rundami pytań: najpierw wybór z listy, potem samodzielne pisanie – tak jak na kolokwium.</p>
+      <p>Angielski medyczny, działy 1–4: 11 zestawów i ponad 900 terminów. Ucz się fiszkami i adaptacyjnymi rundami pytań: najpierw wybór z listy, potem samodzielne pisanie – tak jak na kolokwium.</p>
      </div>
      <div class="cta">
       <button class="btn ok big" id="learnAll"><svg class="ic" aria-hidden="true"><use href="#i-learn"/></svg>Ucz się wszystkiego</button>
@@ -1084,7 +1088,19 @@ const lv=id=>LV[canon(id)]||0;
 let scope=Object.assign({sets:SETS.map(s=>s.id),unit:0,starred:false},store.get('fm-scope',{}));
 scope.sets=(Array.isArray(scope.sets)?scope.sets:[]).filter(id=>SETBY[id]);
 if(![0,1,2,3,4].includes(scope.unit))scope.unit=0;
-let custom=null;
+/* "Do powtórki": cards missed at the first try in Learn, or twice in flashcards. FM counts flashcard misses. */
+let REV=store.get('fm-rev',{})||{},FM=store.get('fm-fmiss',{})||{};
+const saveREV=()=>{store.set('fm-rev',REV);store.set('fm-fmiss',FM)};
+const revIds=()=>ALLU.filter(c=>REV[c.id]).map(c=>c.id);
+/* a review session works on a fixed list, survives a reload and ends on the home page */
+let custom=store.get('fm-custom',null);
+if(!custom||!Array.isArray(custom.ids)||!custom.ids.some(id=>CARDS[id]))custom=null;
+const saveCustom=()=>store.set('fm-custom',custom);
+function setCustom(v){custom=v;saveCustom()}
+function startReview(h){
+ const ids=revIds();if(!ids.length)return;
+ setCustom({ids,label:'Do powtórki',rev:true,k:Date.now(),miss:{},prepL:true,prepF:true});go(h);
+}
 const saveScope=()=>store.set('fm-scope',{sets:scope.sets,unit:scope.unit,starred:scope.starred});
 
 function poolOf(o){
@@ -1096,7 +1112,7 @@ function pool(){
  if(custom)return custom.ids.map(id=>CARDS[canon(id)]).filter(Boolean);
  return poolOf(scope);
 }
-function scopeKey(){return custom?'c:'+custom.ids.join(','):scope.sets.slice().sort().join(',')+'|'+scope.unit+'|'+(scope.starred?1:0)}
+function scopeKey(){return custom?'c:'+(custom.k||'')+':'+custom.ids.join(','):scope.sets.slice().sort().join(',')+'|'+scope.unit+'|'+(scope.starred?1:0)}
 function scopeTitle(){
  if(custom)return custom.label;
  const n=scope.sets.length;
@@ -1111,7 +1127,7 @@ function scopeLine(){
  bits.push('<b>'+plTerm(p)+'</b>');
  return bits.join(' · ');
 }
-function setScope(o){custom=null;Object.assign(scope,o);saveScope()}
+function setScope(o){setCustom(null);Object.assign(scope,o);saveScope()}
 
 /* sides: 'en' = answer in English (prompt shows the Polish side) */
 function sides(c,mode){
@@ -1283,7 +1299,7 @@ function syncBanner(id){const b=$(id);b.hidden=!custom;b.soft=bannerHTML()}
 document.addEventListener('click',e=>{
  const a=e.target.closest('[data-act]');if(!a)return;
  if(a.dataset.act==='unstar'){scope.starred=false;saveScope();rerender()}
- else if(a.dataset.act==='uncustom'){custom=null;rerender()}
+ else if(a.dataset.act==='uncustom'){setCustom(null);rerender()}
 });
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(!g)return;go(g.dataset.go)});
 document.querySelectorAll('dialog [data-close]').forEach(b=>b.addEventListener('click',()=>softClose(b.closest('dialog'))));
@@ -1581,11 +1597,18 @@ function tagHTML(id,name,sub,cards,sel,color,all,ex){
  <div class="tm">${MODES.map(([h,i,l])=>`<button data-mode="${h}" data-set="${id}" id="m-${id}-${h}">${ic(i)}${l}</button>`).join('')}</div>
 </article>`;
 }
+function revTile(){
+ const n=revIds().length,d=n?'':' disabled';
+ return `<article class="gt all rev" id="revTile"><i class="hole" aria-hidden="true"></i>${orn('#e0703a')}
+ <button class="open" data-rev="zestaw" id="rev-open"${d}><b>Do powtórki</b><small>${n?'Karty, z którymi był kłopot. Znikają stąd, gdy je zaliczysz w powtórce.':'Pusto. Trafią tu karty niezaliczone za pierwszym razem w „Ucz się” albo dwa razy w fiszkach.'}</small></button>
+ <div class="meta"><span class="cnt">${plTerm(n)}</span></div>
+ <div class="tm">${MODES.map(([h,i,l])=>`<button data-rev="${h}" id="rev-${h}"${d}>${ic(i)}${l}</button>`).join('')}</div></article>`;
+}
 function renderHome(){
- custom=null;
+ if(custom)setCustom(null);
  const allSel=scope.sets.length===SETS.length;
  const ss=new Set(scope.sets);
- $('tags').soft=tagHTML('all','Wszystkie zestawy','Cała talia: działy 1–4 i wszystkie listy dodatkowe',ALLU,allSel,'#f2c14e',true)+
+ $('tags').soft=tagHTML('all','Wszystkie zestawy','Cała talia: działy 1–4 i wszystkie listy dodatkowe',ALLU,allSel,'#f2c14e',true)+revTile()+
   SETS.map(s=>tagHTML(s.id,s.name,s.ex?EXINFO[s.id].short:s.sub,poolOf({sets:[s.id],unit:0}),ss.has(s.id),s.orn,false,s.ex)).join('');
  const ct=counts(ALLU);
  $('postTitle').textContent=`${ct.n2} z ${ct.n} opanowanych`;
@@ -1602,6 +1625,7 @@ function renderHome(){
 }
 ENTER.home=renderHome;
 $('tags').addEventListener('click',e=>{
+ const r=e.target.closest('[data-rev]');if(r){startReview(r.dataset.rev);return}
  const s=e.target.closest('[data-sel]'),o=e.target.closest('[data-open]'),m=e.target.closest('[data-mode]');
  if(s){const id=s.dataset.sel;
   if(id==='all')scope.sets=scope.sets.length===SETS.length?[]:SETS.map(x=>x.id);
@@ -1683,6 +1707,7 @@ let F=null,AP=null,fBusy=false,fPend=null;
 /* input during the short fly-out never gets lost: the animation is finished at once and the input applied */
 function fcFinish(){if(!fPend)return;const p=fPend;fPend=null;p.a.onfinish=null;try{p.a.cancel()}catch(_){}fcClear();fBusy=false;p.cb()}
 function fcInit(ids){
+ if(custom&&custom.prepF){custom.prepF=false;custom.ids.forEach(id=>delete FCS[id]);saveFCS();saveCustom()}
  const p=ids||pool().map(c=>c.id);
  F={key:scopeKey(),base:p.slice(),order:FOPT.shuffle?mix(p):p.slice(),idx:0,flipped:false,know:[],learn:[],hist:[],done:false,round:1};
  /* saved marks survive reloads and set switches: counters come from them, position = first unmarked card */
@@ -1794,7 +1819,10 @@ let SW=null,swJust=false;
 function fcMark(k,fromX){
  fcFinish();const c=fcCur();if(!c)return;if(!fromX)SWV=0;
  const was=F.know.includes(c.id)?'k':F.learn.includes(c.id)?'l':null;
- F.hist.push({idx:F.idx,id:c.id,prev:FCS[c.id]??null,k,was});
+ F.hist.push({idx:F.idx,id:c.id,prev:FCS[c.id]??null,k,was,fm:FM[c.id]||0,rev:REV[c.id]||0});
+ /* the second miss sends the card to "Do powtórki"; "Umiem" during a review takes it out */
+ if(k){delete FM[c.id];if(custom&&custom.rev)delete REV[c.id]}else{FM[c.id]=(FM[c.id]||0)+1;if(FM[c.id]>=2)REV[c.id]=1}
+ saveREV();
  F.know=F.know.filter(x=>x!==c.id);F.learn=F.learn.filter(x=>x!==c.id);
  FCS[c.id]=k?'k':'l';saveFCS();(k?F.know:F.learn).push(c.id);
  fcAnim(k?1:-1,()=>{F.idx++;if(F.idx>=F.order.length)F.done=true;fcRender(true)},fromX);
@@ -1803,6 +1831,7 @@ function fcUndo(){
  fcFinish();if(!F||!F.hist.length)return;
  const h=F.hist.pop();
  if(h.prev==null)delete FCS[h.id];else FCS[h.id]=h.prev;saveFCS();
+ if(h.fm)FM[h.id]=h.fm;else delete FM[h.id];if(h.rev)REV[h.id]=1;else delete REV[h.id];saveREV();
  const arr=h.k?F.know:F.learn;const i=arr.lastIndexOf(h.id);if(i>=0)arr.splice(i,1);
  if(h.was)(h.was==='k'?F.know:F.learn).push(h.id);
  F.idx=h.idx;F.done=false;fcRender(true);
@@ -1818,7 +1847,7 @@ function fcSummary(){
  const learnIds=[...new Set(F.learn)];
  $('fcSum').innerHTML=`<div class="paper sumw" id="fcSumCard">
  <div class="top2">${donut([{v:k,c:'#1f7a4d'},{v:l,c:'#e0702a'},{v:skip,c:'rgba(90,60,20,.18)'}],Math.round(k/(F.order.length||1)*100)+'%','umiem')}
-  <div><span class="ptag">Runda ${F.round} zakończona</span><h2 style="margin-top:8px">${!l&&!skip?'Wszystko umiesz!':k>=(F.order.length||1)/2?'Dobrze ci idzie':'Runda za tobą'}</h2><p class="pmute" style="margin-top:6px">${l?'Powtórz karty, których jeszcze się uczysz – aż wszystkie trafią do „Umiem”.':skip?'Część kart pominięto – nie mają jeszcze oceny „Umiem” ani „Jeszcze się uczę”.':'Każda karta z tej rundy trafiła do „Umiem”. Sprawdź się teraz w trybie nauki.'}</p></div></div>
+  <div><span class="ptag">Runda ${F.round} zakończona</span><h2 style="margin-top:8px">${!l&&!skip?'Wszystko umiesz!':k>=(F.order.length||1)/2?'Dobrze ci idzie':'Runda za tobą'}</h2><p class="pmute" style="margin-top:6px">${l?'Powtórz karty, których jeszcze się uczysz – aż wszystkie trafią do „Umiem”. Karta nieznana po raz drugi trafia do „Do powtórki”.':skip?'Część kart pominięto – nie mają jeszcze oceny „Umiem” ani „Jeszcze się uczę”.':'Każda karta z tej rundy trafiła do „Umiem”. Sprawdź się teraz w trybie nauki.'}</p></div></div>
  <div class="stl"><div class="k"><span>Umiem</span><b>${k}</b></div><div class="l"><span>Jeszcze się uczę</span><b>${l}</b></div>${skip?`<div><span>Pominięte</span><b>${skip}</b></div>`:''}</div>
  <div class="btns">${learnIds.length?`<button class="btn ok" id="fcAgain">${ic('restart')}Powtórz ${plCard(learnIds.length)}, których się uczysz</button>`:`<button class="btn ok" data-go="ucz-sie" id="fcToLearn">${ic('learn')}Przejdź do trybu nauki</button>`}
   <button class="btn line" id="fcRestart">Zacznij od nowa</button>
@@ -1898,7 +1927,10 @@ const saveLOPT=()=>store.set('fm-lopt',LOPT);
 const PRAISE=['Świetnie!','Brawo!','Tak trzymaj!','Doskonale!','Znakomicie!'];
 const TYPE_LABEL={mc:'Wielokrotny wybór',tf:'Prawda czy fałsz',written:'Pisemne',flash:'Fiszka'};
 let L=null,lTimer=0,lQK=0,lSwapA=null;
-function lInit(){const p=pool().map(c=>c.id);L={key:scopeKey(),pool:LOPT.shuffle?mix(p):p,round:0,queue:[],rc:[],res:{},cur:null,phase:'q'};lNewRound()}
+function lInit(){
+ /* review: everything has to be proved again in writing, so "opanowane" steps back to "znane" once at the start */
+ if(custom&&custom.prepL){custom.prepL=false;custom.ids.forEach(id=>{if(lv(id)>1)LV[id]=1});saveLV();saveCustom()}
+ const p=pool().map(c=>c.id);L={key:scopeKey(),pool:LOPT.shuffle?mix(p):p,round:0,queue:[],rc:[],res:{},cur:null,phase:'q'};lNewRound()}
 function lNewRound(){
  const todo=L.pool.filter(id=>lv(id)<2);
  if(!todo.length){L.phase='done';L.cur=null;return}
@@ -2053,6 +2085,9 @@ function lAnswer(ok,extra){
  else{LV[id]=q.type==='written'?q.prev:Math.max(0,q.prev-1);
   /* never asked again straight away: with an empty queue it waits for the next round */
   if(L.queue.length){L.queue.splice(Math.min(L.queue.length,2+rnd(2)),0,id);q.requeued=true}}
+
+ q.revWas=REV[id];q.missWas=custom&&custom.rev?custom.miss[id]:0;
+ if(!ok){REV[id]=1;if(custom&&custom.rev){custom.miss[id]=1;saveCustom()}saveREV()}else lRevPass(id);
  saveLV();beep(ok);lRender();
  if(ok&&!q.why&&!q.over)lTimer=setTimeout(()=>{if(L.cur===q&&view==='learn')lContinue()},reduced()?900:450);
 }
@@ -2066,9 +2101,13 @@ function lContinue(){
  if(q&&q.done&&!q.ok&&performance.now()-q.doneAt<400)return;
  lNext();lRender();
 }
+/* a card leaves "Do powtórki" when it gets through a review without a miss */
+function lRevPass(id){if(custom&&custom.rev&&lv(id)>=2&&!custom.miss[id]&&REV[id]){delete REV[id];saveREV()}}
 function lOverride(){
  const q=L.cur;if(!q||q.ok)return;const id=q.c.id;
  LV[id]=Math.min(2,q.prev+1);saveLV();
+ if(!q.revWas)delete REV[id];saveREV();
+ if(custom&&custom.rev){if(!q.missWas)delete custom.miss[id];saveCustom();lRevPass(id)}
  if(q.requeued){const i=L.queue.indexOf(id);if(i>=0)L.queue.splice(i,1)}
  if(q.first)L.res[id]=true;
  q.ok=true;q.over=true;q.retyped=true;lRender();
@@ -2089,7 +2128,7 @@ function lSumHTML(){
  const good=L.rc.filter(id=>L.res[id]).length;const all=L.pool.every(id=>lv(id)>=2);
  return `<div class="paper qc" id="lSum"><div class="qh"><span class="ptag gold" style="background:linear-gradient(#f7d77a,#e0ad3c)">Runda ${L.round} ukończona</span><svg class="stampu" style="width:96px;height:52px;margin:-8px -6px 0 0" aria-hidden="true"><use href="#stamp"/></svg></div>
  <h2>${good===L.rc.length?'Bezbłędna runda!':good>=L.rc.length/2?'Dobra robota!':'Każda runda się liczy'}</h2>
- <p class="pmute">Za pierwszym podejściem: ${good} z ${L.rc.length}. Terminy z błędami wrócą w kolejnych rundach.</p>
+ <p class="pmute">Za pierwszym podejściem: ${good} z ${L.rc.length}. ${good<L.rc.length?'Terminy z błędami wrócą w kolejnych rundach i są zapisane w „Do powtórki”.':''}</p>
  <div class="rlist">${rows}</div>
  <div class="btns" style="justify-content:flex-end"><button class="btn ok" id="lNextRound">${all?'Zakończ':'Dalej – runda '+(L.round+1)}</button></div></div>`;
 }
