@@ -140,7 +140,7 @@ W `.claude/skills/frontend-design/` leży oficjalna „ściąga" Anthropic o pro
 - **Kolejność (22.12.2026):** gałęzie tętnic i dopływy żył stoją w kolejności odchodzenia od początku większego naczynia (w obrębie grup, jeśli Bochenek dzieli na grupy). Takie karty mają znacznik „kolej” w `wym_src.txt` i na stronie bardzo mały dopisek „kolejność od początku”; gdy książka nie rozstrzyga – bez dopisku.
 - **Pełne listy (26.12.2026):** lista na karcie jest zawsze pełna – wszystko, co wymienia Bochenek, bez pomijania drobnych. Odpowiedź w bazie ma te same naczynia co karta.
 - **Dobór kart (26.12.2026):** naczynia z bazy i analogiczne do nich, „wszystko albo nic” na danym poziomie i w danej okolicy (jest pytanie o gałęzie albo dopływy pierwszego rzędu – karty dostają wszystkie naczynia pierwszego rzędu; tak samo drugi rząd). Małe naczynie z własnymi drobnymi dopływami karty nie dostaje, ale stoi jako pozycja na karcie naczynia nadrzędnego.
-- **Niestałe (26.12.2026):** pozycje niestałe stoją zawsze na samym końcu karty, z dopiskiem „niestała” (przy żyłach także „czasem tutaj”), nawet gdy karta ma znacznik „kolej”.
+- **Niestałe (26.12.2026):** pozycje niestałe stoją zawsze na samym końcu karty, z dopiskiem „niestała” (gdy zmienne jest tylko ujście żyły: „często / czasem / rzadko tutaj”, słowem z Bochenka), nawet gdy karta ma znacznik „kolej”.
 - „Zmienności pomijać zawsze” dotyczy odmian przebiegu, a nie niestałych naczyń z wyliczeń Bochenka.
 
 ## Płynność stron (zgłoszenie użytkownika, 22.12.2026)

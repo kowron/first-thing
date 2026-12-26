@@ -656,7 +656,7 @@ read: 482–486 | Żyła szyjna wewnętrzna
    - na szyi: żyła potyliczna (częściowo), żyły gardłowe, żyła językowa, żyła twarzowa, żyły tarczowe górne
    - żyła językowa, tarczowe górne i twarzowa często uchodzą wspólnym pniem
    - żyła tarczowa środkowa (*v. thyroidea media*) – niestała: jedna z żył tarczowych górnych, gdy uchodzi samodzielnie i niżej
-   - niestałe, czasem tutaj: żyła tarczowa dolna, żyła szyjna zewnętrzna
+   - ujście zmienne: żyła tarczowa dolna (tu albo do ramienno-głowowej), żyła szyjna zewnętrzna (często tutaj)
 
 === splot-zabi
 t: Splot żabi – mały splot na języku
@@ -838,8 +838,7 @@ read: 519–526 | Żyły powierzchowne kończyny dolnej
    - na stopie: żyły powierzchowne stopy, gałęzie głębokie od żył podeszwowych przyśrodkowych
    - na goleni: żyły powierzchowne przednio-przyśrodkowej strony goleni, żyły odżywcze piszczeli, żyły przeszywające mięśniowe
    - na udzie: żyły powierzchowne przedniej strony uda, żyła odpiszczelowa dodatkowa (*v. saphena accessoria*)
-   - przy ujściu, do łuku: żyła nabrzuszna powierzchowna (*v. epigastrica superficialis*), żyła okalająca biodro powierzchowna (*v. circumflexa ilium superficialis*), żyły sromowe zewnętrzne (*vv. pudendae externae*)
-   - niestałe, czasem tutaj: żyły piersiowo-nabrzuszne
+   - przy ujściu, do łuku, bardzo często (albo do żyły udowej): żyła nabrzuszna powierzchowna (*v. epigastrica superficialis*), żyła okalająca biodro powierzchowna (*v. circumflexa ilium superficialis*), żyły sromowe zewnętrzne (*vv. pudendae externae*)
 ## Żyła odstrzałkowa (*v. saphena parva*) | s. 524–525
 1. **Powstaje** – z sieci żylnej grzbietowej stopy, jako przedłużenie żyły brzeżnej bocznej (*v. marginalis lateralis*)
 2. **Przebieg** – za kostką boczną, po tylnej stronie goleni, między głowami mięśnia brzuchatego łydki
@@ -868,7 +867,7 @@ read: 526–527 | Żyła główna dolna
 7. **Dopływy**
    - żyła nieparzysta – jedyny większy
    - drobne: żyły osierdziowe, żyły śródpiersiowe przednie, żyły grasicze
-   - niestałe, czasem tutaj: żyła tarczowa najniższa prawa, jedna z żył międzyżebrowych, żyła piersiowa wewnętrzna prawa
+   - niestałe: czasem żyła tarczowa najniższa prawa albo jedna z żył międzyżebrowych, rzadko żyła piersiowa wewnętrzna prawa
 ## Żyła główna dolna (*v. cava inferior*) | s. 526–527
 1. **Zbiera** krew z podprzeponowej połowy ciała: kończyn dolnych, miednicy i brzucha
 2. **Powstaje** – z połączenia obu żył biodrowych wspólnych, przed chrząstką między L4 a L5; 1–2 cm poniżej rozdwojenia aorty
@@ -893,11 +892,11 @@ read: 502–503 | Żyły ramienno-głowowe
 4. Obie łączą się w żyłę główną górną
 5. **Dopływy z szyi** – żyły tarczowe dolne (ze splotu tarczowego nieparzystego; w starym wydaniu: tarczowa dolna i tarczowe najniższe), żyła kręgowa, żyła szyjna głęboka
 6. **Dopływy z klatki piersiowej** – żyła piersiowa wewnętrzna, żyła międzyżebrowa górna, żyły osierdziowo-przeponowe; drobne: żyły grasicze, osierdziowe, śródpiersiowe, oskrzelowe, tchawicze, przełykowe
-7. **Dopływy niestałe**, czasem tutaj – żyła szyjna zewnętrzna, żyła nadłopatkowa
+7. **Dopływy o zmiennym ujściu** – często żyła szyjna zewnętrzna, czasem żyła nadłopatkowa
 ## Kąt żylny (*angulus venosus*) | s. 502
 1. Miejsce połączenia żyły szyjnej wewnętrznej z podobojczykową
 2. **Lewy** – uchodzi przewód piersiowy (*ductus thoracicus*)
-3. **Prawy** – uchodzi przewód chłonny prawy (*ductus lymphaticus dexter*)
+3. **Prawy** – uchodzi przewód chłonny prawy (*ductus lymphaticus dexter*) – niestały, występuje tylko u ok. 1/5 ludzi; zwykle prawe pnie chłonne (szyjny, podobojczykowy, śródpiersiowe przedni i tylny) uchodzą osobno
 
 === nieparzyste
 t: Układ żył nieparzystych – z czego powstaje żyła nieparzysta, dopływy
@@ -920,7 +919,7 @@ read: 506–508 | Układ żył nieparzystych
 ## Żyła nieparzysta krótka (*v. hemiazygos*) | s. 507–508
 1. **Powstaje** – z żyły lędźwiowej wstępującej lewej; często też z gałązki żyły nerkowej lewej
 2. **Przebieg** – po lewej stronie trzonów kręgów, na lewo od aorty piersiowej
-3. **Dopływy** – dolne żyły międzyżebrowe tylne lewe, żyła podżebrowa lewa, żyły przełykowe, oskrzelowe, osierdziowe i śródpiersiowe; żyła nieparzysta krótka dodatkowa (tu albo wprost do nieparzystej); niestała: gałąź od żyły nerkowej lewej
+3. **Dopływy** – dolne żyły międzyżebrowe tylne lewe, żyła podżebrowa lewa, żyły przełykowe, oskrzelowe, osierdziowe i śródpiersiowe; żyła nieparzysta krótka dodatkowa (bardzo często tutaj, albo wprost do nieparzystej); niestała: gałąź od żyły nerkowej lewej
 4. **Uchodzi** – na wysokości Th7–Th10 krzyżuje kręgosłup za aortą, przełykiem i przewodem piersiowym i wpada do żyły nieparzystej
 ## Żyła nieparzysta krótka dodatkowa (*v. hemiazygos accessoria*) | s. 508
 1. Biegnie z góry na dół po lewej stronie górnych kręgów piersiowych

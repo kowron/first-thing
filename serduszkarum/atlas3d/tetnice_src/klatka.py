@@ -94,19 +94,21 @@ w([(-25, -146, 1217), (-31, -136, 1226), (-36, -126, 1236)], (.55, .35), 19, p0=
 w([(-1, -112, 1199), (-7, -104, 1207), (-14, -99, 1218)], (.5, .35), 20, p0=(3, -117, 1192.5), kom='RA')                    # przedsionkowe
 g = lambda *a, **k: wien('g-miedzykomorowa-tylna', *a, **k)
 g('FJ2693', (.8, .4), 1); g('FJ2695', (.5, .35), 2); g('FJ2696', (.6, .35), 3); g('FJ2694', (.5, .35), 4); g('FJ2697', (.5, .35), 5); g('FJ2698', (.45, .35), 6); g('FJ2700', (.45, .35), 7)
-def przegrodowa(id, p0, kier, dl, cz, r=.6):
+def przegrodowa(rod, p0, kier, dl, cz, r=.6):
     """gałąź przegrodowa: w płaszczyźnie przegrody, w głąb mięśnia"""
-    s = wz(id, p0, None, 3., 0); k = np.array(kier, float); k /= np.linalg.norm(k); b = np.cross(k, [.3, .2, 1]); b /= np.linalg.norm(b); u = np.linspace(0, 1, 6)[:, None]; P = s+k*dl*u+b*np.sin(u*np.pi*1.5)*dl*.06-np.array([0, 0, 1])*u**2*dl*.12; R.dodaj(id, P, (r, .35), od=id, cz=cz, strona='S', krok=1.5)
-for n, (p, d) in enumerate([((9, -121, 1186), 17), ((14, -125, 1183), 18), ((20, -129, 1180), 18), ((26, -132, 1179), 16), ((32, -136, 1178), 14), ((39, -140, 1178), 12), ((46, -145, 1177), 10), ((53, -148, 1178), 8)]): przegrodowa('g-miedzykomorowa-tylna', p, (.12+.03*n, .08-.09*n, 1), d, 8+n, .55)
+    id = rod+'--gg-przegrodowe'; s = wz(rod, p0, None, 3., 0); k = np.array(kier, float); k /= np.linalg.norm(k); b = np.cross(k, [.3, .2, 1]); b /= np.linalg.norm(b); u = np.linspace(0, 1, 6)[:, None]; P = s+k*dl*u+b*np.sin(u*np.pi*1.5)*dl*.06-np.array([0, 0, 1])*u**2*dl*.12; R.dodaj(id, P, (r, .35), od=rod, cz=cz, strona='S', krok=1.5, p=3, widok=[60, 10] if 'przednia' in rod else [180, -40])
+for n, (p, d) in enumerate([((9, -121, 1186), 17), ((14, -125, 1183), 18), ((20, -129, 1180), 18), ((26, -132, 1179), 16), ((32, -136, 1178), 14), ((39, -140, 1178), 12), ((46, -145, 1177), 10), ((53, -148, 1178), 8)]): przegrodowa('g-miedzykomorowa-tylna', p, (.12+.03*n, .08-.09*n, 1), d, n, .55)
 # lewa
 nac('t-wiencowa-lewa', [(23, -118.6, 1259.3), (28.5, -119.3, 1258.2), (34.2, -121.6, 1255.4)], (2.05, 2, 1.95), p0=(12, -121.6, 1255.8), strona='S', zr='baza', p=2, widok=[60, 15], krok=1.5)
+AOR = Pow(['Ascending aorta']); s = wz('t-wiencowa-lewa', (18.9, -119.5, 1258)); q, _, nn = AOR.najblizej(np.array([[19.5, -113.5, 1262], [20.5, -110, 1266.5], [20, -107.5, 1271]])); R.dodaj('t-wiencowa-lewa', np.vstack([s, q+nn*.7]), (.5, .35), od='t-wiencowa-lewa', cz=1, strona='S', krok=1.2)   # drobna gałązka do ściany aorty (s. 173)
+wien('t-wiencowa-lewa', [(35.5, -118.7, 1259.5), (39.5, -118.5, 1262.5), (42.5, -120.5, 1267)], (.55, .35), 2, p0=(31.7, -120.5, 1256.7), snap='LA')                                    # drobna gałązka do uszka lewego (s. 173)
 Q = sb('FJ2631')[::-1]; Q = np.vstack([wz('t-wiencowa-lewa', (34.2, -121.6, 1255.4)), Q[np.linalg.norm(Q-[34, -121.5, 1255.5], axis=1) > 4], [(66.5, -151, 1180)]]); Q = rowno(krzywa(gladz(Q, None, .6), 1.), 1.8); Q[1:] = po_powierzchni(Q[1:], SERCE, 1.1)
 R.dodaj('g-miedzykomorowa-przednia', Q, (1.65, 1.55, 1.4, 1.2, .95, .7, .45), strona='S', zr='baza', p=2, widok=[25, 5], krok=2.)
 w = lambda *a, **k: wien('g-miedzykomorowa-przednia', *a, **k)
 w('FJ2643', (.75, .4), 1); w('FJ2644', (.5, .35), 2); w('FJ2645', (.75, .4), 3); w('FJ2632', (.5, .35), 4); w('FJ2646', (.75, .4), 5); w('FJ2641', (.65, .4), 6); w('FJ2647', (.45, .35), 7)   # prawe (pierwsza = stożka tętniczego)
 w('FJ2642', (1.05, .8, .45), 8); w('FJ2633', (.75, .4), 9); w('FJ2634', (.5, .35), 10); w('FJ2648', (.5, .35), 11); w('FJ2635', (.85, .65, .4), 12); w('FJ2636', (.5, .35), 13); w('FJ2638', (.5, .35), 14); w('FJ2637', (.45, .35), 15); w('FJ2640', (.45, .35), 16)   # lewe
 w([(59, -155.5, 1233), (67, -154, 1226), (72.5, -153.5, 1215), (75.5, -153, 1204)], (.75, .4), 17, p0=(52, -156, 1234), kom='K'); w([(58.5, -163.5, 1191), (62.5, -162.5, 1186)], (.5, .35), 18, p0=(55.5, -165.5, 1194), kom='K')
-for n, (p, d) in enumerate([((49, -139, 1247), 22), ((51, -148, 1241), 27), ((52, -154, 1236), 26), ((53, -160, 1229), 25), ((54, -164, 1222), 23), ((54, -166, 1214), 21), ((54, -167, 1206), 18), ((55, -166, 1198), 15), ((56, -163, 1190), 12), ((59, -158, 1184), 8)]): przegrodowa('g-miedzykomorowa-przednia', p, (-.62, .74, -.02-.035*n), d, 19+n, .62-.02*n)
+for n, (p, d) in enumerate([((49, -139, 1247), 22), ((51, -148, 1241), 27), ((52, -154, 1236), 26), ((53, -160, 1229), 25), ((54, -164, 1222), 23), ((54, -166, 1214), 21), ((54, -167, 1206), 18), ((55, -166, 1198), 15), ((56, -163, 1190), 12), ((59, -158, 1184), 8)]): przegrodowa('g-miedzykomorowa-przednia', p, (-.62, .74, -.02-.035*n), d, n, .62-.02*n)
 cx = sb('FJ2649'); cx = cx if np.linalg.norm(cx[0]-[34, -122, 1255]) < 8 else cx[::-1]
 Q = np.vstack([wz('t-wiencowa-lewa', (34.2, -121.6, 1255.4)), cx[3:], [(49.5, -86.5, 1215), (46, -85, 1208.5), (43.5, -86.5, 1202), (45, -91, 1194.5), (48.5, -96.5, 1189), (51, -102, 1185)]]); Q = rowno(krzywa(gladz(Q, None, .6), 1.), 1.8); Q[1:] = po_powierzchni(Q[1:], SERCE, 1.1)
 R.dodaj('g-okalajaca', Q, (1.6, 1.5, 1.4, 1.2, .95, .5), strona='S', zr='baza', p=2, widok=[125, 0], krok=2.)

@@ -380,7 +380,7 @@ tętnice podeszwowe palców | aa. digitales plantares | z rozdwojenia tętnic po
 żyły grasicze | vv. thymicae | drobne
 żyła tarczowa najniższa prawa | v. thyroidea ima | czasem tutaj
 jedna z żył międzyżebrowych | | czasem tutaj
-żyła piersiowa wewnętrzna prawa | v. thoracica interna | czasem tutaj, rzadko; zwykle → ramienno-głowowa prawa
+żyła piersiowa wewnętrzna prawa | v. thoracica interna | rzadko tutaj; zwykle → ramienno-głowowa prawa
 > z-brc | Żyła ramienno-głowowa | z czego powstaje i dopływy | s. 486–487, 502–504 | baza
 żyła szyjna wewnętrzna | v. jugularis interna | korzeń
 żyła podobojczykowa | v. subclavia | korzeń
@@ -397,7 +397,7 @@ jedna z żył międzyżebrowych | | czasem tutaj
 żyły przełykowe | vv. esophageae | z klatki piersiowej; drobne
 żyła piersiowa wewnętrzna | v. thoracica interna | z klatki piersiowej
 żyła międzyżebrowa górna | v. intercostalis superior | z klatki piersiowej; lewa → ramienno-głowowa lewa; prawa → ramienno-głowowa prawa albo nieparzysta
-żyła szyjna zewnętrzna | v. jugularis externa | czasem tutaj; zwykle → podobojczykowa
+żyła szyjna zewnętrzna | v. jugularis externa | często tutaj; też → podobojczykowa
 żyła nadłopatkowa | v. suprascapularis | czasem tutaj; zwykle → szyjna zewnętrzna
 > z-piers-w | Żyła piersiowa wewnętrzna | z czego powstaje i dopływy | s. 503–504 |
 żyły nabrzuszne górne | vv. epigastricae superiores | korzeń
@@ -427,7 +427,7 @@ gałązka od żyły głównej dolnej albo nerkowej | | korzeń wewnętrzny, nies
 żyły oskrzelowe | vv. bronchiales | trzewne
 żyły osierdziowe | vv. pericardiacae | trzewne
 żyły śródpiersiowe | vv. mediastinales | trzewne
-żyła nieparzysta krótka dodatkowa | v. hemiazygos accessoria | tu albo wprost → nieparzysta
+żyła nieparzysta krótka dodatkowa | v. hemiazygos accessoria | bardzo często tutaj; albo wprost → nieparzysta
 gałąź od żyły nerkowej lewej | | drugi korzeń; częsty, ale niestały
 > z-hemi-acc | Żyła nieparzysta krótka dodatkowa | dopływy | s. 504, 508 | baza
 żyły międzyżebrowe tylne lewe | vv. intercostales posteriores sinistrae | ścienne; kilka górnych
@@ -447,8 +447,8 @@ zatoka skalista dolna | sinus petrosus inferior | tuż poniżej opuszki górnej
 żyła twarzowa | v. facialis | na szyi
 żyły tarczowe górne | vv. thyroideae superiores | na szyi; górna przyjmuje żyłę krtaniową górną
 żyła tarczowa środkowa | v. thyroidea media | niestała
-żyła tarczowa dolna | v. thyroidea inferior | czasem tutaj; też → ramienno-głowowa
-żyła szyjna zewnętrzna | v. jugularis externa | czasem tutaj; zwykle → podobojczykowa
+żyła tarczowa dolna | v. thyroidea inferior | tu albo → ramienno-głowowa
+żyła szyjna zewnętrzna | v. jugularis externa | często tutaj; też → podobojczykowa
 > z-je | Żyła szyjna zewnętrzna | z czego powstaje i dopływy | s. 479–480 | baza, kolej
 żyła uszna tylna | v. auricularis posterior | korzeń tylny
 żyła potyliczna | v. occipitalis | korzeń tylny; częściowo, reszta → szyjna wewnętrzna
@@ -460,13 +460,13 @@ gałąź od żyły zażuchwowej | | korzeń przedni
 żyła pachowa | v. axillaris | początek; granica: zewnętrzny brzeg I żebra
 żyła szyjna zewnętrzna | v. jugularis externa | przeważnie tutaj
 żyła szyjna przednia | v. jugularis anterior | tu albo → szyjna zewnętrzna
-żyły poprzeczne szyi | vv. transversae colli | czasem tutaj; też → szyjna zewnętrzna
-żyła nadłopatkowa | v. suprascapularis | czasem tutaj; zwykle → szyjna zewnętrzna
-żyła międzyżebrowa najwyższa | | czasem tutaj
-żyła kręgowa | v. vertebralis | czasem tutaj; zwykle → ramienno-głowowa
-żyła szyjna głęboka | v. cervicalis profunda | czasem tutaj; zwykle → ramienno-głowowa
+żyły poprzeczne szyi | vv. transversae colli | tu albo → szyjna zewnętrzna
+żyła nadłopatkowa | v. suprascapularis | tu albo → szyjna zewnętrzna
+żyła międzyżebrowa najwyższa |  | tu albo → jedna z sąsiednich wielkich żył
+żyła kręgowa | v. vertebralis | często tutaj; też → ramienno-głowowa
+żyła szyjna głęboka | v. cervicalis profunda | rzadziej tutaj; zwykle → ramienno-głowowa
 żyła piersiowa wewnętrzna | v. thoracica interna | czasem tutaj; zwykle → ramienno-głowowa
-żyła piersiowo-barkowa | v. thoracoacromialis | czasem tutaj (odmiana); zwykle → odpromieniowa
+żyła piersiowo-barkowa | v. thoracoacromialis | tutaj tylko jako odmiana; zazwyczaj → odpromieniowa
 > z-kregowa | Żyła kręgowa | z czego powstaje i dopływy | s. 481–482 |
 splot żylny podpotyliczny | plexus venosus suboccipitalis | początek
 gałęzie rdzeniowe | rr. spinales | ze splotów kręgowych wewnętrznych
@@ -495,14 +495,14 @@ gałęzie z torebki tłuszczowej nerki | | prawa i lewa
 gałęzie z moczowodu | | prawa i lewa
 żyła nadnerczowa lewa | v. suprarenalis sinistra | tylko lewa; prawa → główna dolna
 żyła jądrowa albo jajnikowa lewa | v. testicularis / ovarica sinistra | tylko lewa; prawa → główna dolna
-żyła przeponowa dolna lewa | v. phrenica inferior sinistra | czasem tutaj, tylko lewa; zwykle → główna dolna
+żyła przeponowa dolna lewa | v. phrenica inferior sinistra | często tutaj, tylko lewa; też → główna dolna
 > z-bwsp | Żyła biodrowa wspólna | z czego powstaje i dopływy | s. 530–531, 533–534 |
 żyła biodrowa zewnętrzna | v. iliaca externa | korzeń
 żyła biodrowa wewnętrzna | v. iliaca interna | korzeń
 żyła krzyżowa pośrodkowa | v. sacralis mediana | nieparzysta; tylko do lewej, stała
 żyła biodrowo-lędźwiowa | v. iliolumbalis | równie często tu, jak → biodrowa wewnętrzna
 żyły krzyżowe boczne | vv. sacrales laterales | czasem tutaj; zwykle → biodrowa wewnętrzna
-żyła lędźwiowa wstępująca | v. lumbalis ascendens | czasem tutaj; połączenie
+żyła lędźwiowa wstępująca | v. lumbalis ascendens | często tutaj; połączenie
 > z-bz | Żyła biodrowa zewnętrzna | z czego powstaje i dopływy | s. 531–532, 534 |
 żyła udowa | v. femoralis | początek; granica: więzadło pachwinowe
 żyła głęboka okalająca biodro | v. circumflexa ilium profunda | w pobliżu początku
@@ -549,10 +549,9 @@ gałęzie głębokie od żył podeszwowych przyśrodkowych | | na stopie
 żyły przeszywające mięśniowe | vv. perforantes | na goleni
 żyły powierzchowne przedniej strony uda | | na udzie
 żyła odpiszczelowa dodatkowa | v. saphena accessoria | na udzie; jedna albo kilka
-żyła nabrzuszna powierzchowna | v. epigastrica superficialis | przy ujściu; tu albo → udowa
-żyła okalająca biodro powierzchowna | v. circumflexa ilium superficialis | przy ujściu; tu albo → udowa
-żyły sromowe zewnętrzne | vv. pudendae externae | przy ujściu; tu albo → udowa
-żyły piersiowo-nabrzuszne | vv. thoracoepigastricae | czasem tutaj; też → nabrzuszna powierzchowna
+żyła nabrzuszna powierzchowna | v. epigastrica superficialis | przy ujściu; bardzo często tutaj, też → udowa
+żyła okalająca biodro powierzchowna | v. circumflexa ilium superficialis | przy ujściu; bardzo często tutaj, też → udowa
+żyły sromowe zewnętrzne | vv. pudendae externae | przy ujściu; bardzo często tutaj, też → udowa
 > z-sp | Żyła odstrzałkowa | z czego powstaje i dopływy | s. 524–525 | baza, kolej
 żyła brzeżna boczna | v. marginalis lateralis | początek
 żyły powierzchowne bocznego brzegu stopy i sieć żylna piętowa | rete venosum calcaneum | na stopie
@@ -574,7 +573,7 @@ gałęzie głębokie od żył podeszwowych bocznych | | na stopie
 żyła trzustkowo-dwunastnicza górna tylna | v. pancreaticoduodenalis superior posterior | do pnia
 żyła pępkowa | v. umbilicalis | do lewej gałęzi; tylko u płodu
 żyły przypępkowe | vv. paraumbilicales | do lewej gałęzi, część wprost do wątroby
-żyła pęcherzykowa | v. cystica | czasem tutaj (ok. 10%); zwykle wprost do wątroby
+żyła pęcherzykowa | v. cystica | rzadko tutaj (ok. 10%); zwykle wprost do wątroby
 > z-krezk-g | Żyła krezkowa górna | dopływy | s. 538–539 |
 żyły jelita czczego i krętego | vv. jejunales et ilei |
 żyła krętniczo-okrężnicza | v. ileocolica | z żyłą wyrostka robaczkowego
@@ -583,7 +582,7 @@ gałęzie głębokie od żył podeszwowych bocznych | | na stopie
 żyły trzustkowe | vv. pancreaticae | drobne
 żyła żołądkowo-sieciowa prawa | v. gastroepiploica dextra | przyjmuje trzustkowo-dwunastniczą górną przednią
 żyła trzustkowo-dwunastnicza dolna | v. pancreaticoduodenalis inferior |
-żyła krezkowa dolna | v. mesenterica inferior | czasem tutaj; zwykle → śledzionowa
+żyła krezkowa dolna | v. mesenterica inferior | nieraz tutaj; najczęściej → śledzionowa
 > z-sledz | Żyła śledzionowa | z czego powstaje i dopływy | s. 538–540 |
 żyły wnęki śledziony | | początek; 5–6
 żyły trzustkowe | vv. pancreaticae |
