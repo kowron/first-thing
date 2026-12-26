@@ -2,8 +2,7 @@
   z-siec-grzbietowa-stopy          ← z-luk-grzbietowy-stopy, części 10+ (kd.json; Bochenek V, s. 514, 522)
   z-zespolenie-szyjno-odpromieniowe ← z-odpromieniowa, część 1 (kg.json; s. 497)
   z-zatoki-brzezne                 ← dolny odcinek zatoki potylicznej, od otworu wielkiego do opuszki (zatoki.json; s. 470); potyliczna zostaje na grzebieniu
-  z-ramienna-wspolna               ← tylko po prawej: żż. ramienne łączą się już w połowie ramienia (kg.json; s. 490–491, 498); po lewej dwie żyły do dołu pachowego
-Pole „odP” = rodzic po prawej stronie, gdy jest inny niż po lewej (czyta je sklej w lib/tetnice.py)."""
+  z-ramienna-wspolna               ← po obu stronach tak samo: żż. ramienne łączą się nieco powyżej połowy ramienia w jeden pień po przyśrodkowej stronie tętnicy, przedłużający się w ż. pachową (kg.json; s. 490–491, 498). Wszystkie dopływy z kart (odłokciowa, poboczne łokciowe, głęboka ramienia, mięśniowe) uchodzą poniżej, do żż. ramiennych"""
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))+'/../lib'); from zyly import *
 def wcz(f): return json.load(open(f'{T3}/zyly/{f}.json'))
 def zap(f, d): json.dump(d, open(f'{T3}/zyly/{f}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
@@ -23,21 +22,18 @@ d = wcz('kg'); N = d['nacz']; ZE, RW, RA = 'z-zespolenie-szyjno-odpromieniowe', 
 if not any(c['id'] == ZE for c in N):
     c = next(c for c in N if c['id'] == 'z-odpromieniowa' and c['cz'] == 1); c['id'] = ZE; c['cz'] = 0
 if not any(c['id'] == RW for c in N):
-    A, B = (next(c for c in N if c['id'] == RA and c['cz'] == k) for k in (0, 1)); PA, PB = os_(A), os_(B); rA, rB = np.array(A['r']), np.array(B['r']); lus = [-1, 1, 1]
-    ia = int(abs(PA[:, 2]-1141).argmin()); ib = int(abs(PB[:, 2]-1128).argmin()); nowe = []
-    kop = lambda c, P, r, **k: ustaw({**{a: b for a, b in c.items() if a not in ('os', 'r')}, 'str': 'P', **k}, P, r)
-    rW = np.interp(np.linspace(0, 1, ia+1), [0, .3, 1], [3.7, 3.45, 3.]); nowe.append(kop(A, PA[:ia+1]*lus, rW, id=RW, od='z-pachowa', widok=[30, 0])); s = PA[ia]
-    nowe.append(kop(A, PA[ia:]*lus, rA[ia:], od=RW))
-    X, _ = tetnica('t-ramienna'); t = X[np.linalg.norm(X-(s+PB[ib])/2-[0, 0, -2], axis=1).argmin()]                      # boczna przechodzi za tętnicą
-    Q = krzywa([s, s*.6+t*.4+[0, 6.4, -1], t+[0, 6.6, -1], t*.35+PB[ib-3]*.65+[0, 2.6, 0], PB[ib], PB[ib+4]], .8); Q = rowno(gladz(rowno(Q, 1.), None, 1.6), 2.4); Q[0] = s
-    nowe.append(kop(B, np.vstack([Q, PB[ib+5:]])*lus, np.r_[np.linspace(2., rB[ib], len(Q)), rB[ib+5:]], od=RW))
-    for c in N:
-        if c['id'] == RA:
-            c['lustro'] = False
-            if c['cz'] >= 20 and os_(c)[:, 2].max() < 1115: nowe.append(kop(c, os_(c)*lus, c['r'], od=RA))
-        elif c['od'] == RA and c['str'] == 'L' and os_(c)[0, 2] > 1141: c['odP'] = RW; print('  po prawej do', RW, c['id'], c['cz'])
-    for c in nowe: c.pop('lustro', None)
-    N += nowe
+    w = lambda id, cz=0: next(c for c in N if c['id'] == id and c['cz'] == cz); naj = lambda P, z: int(abs(P[:, 2]-z).argmin())
+    A, B = w(RA), w(RA, 1); PA, PB = os_(A), os_(B); rA, rB = np.array(A['r']), np.array(B['r']); ia, ib = naj(PA, 1214), naj(PB, 1203); s = PA[ia]
+    wsp = ustaw({**{a: b for a, b in A.items() if a not in ('os', 'r')}, 'id': RW, 'widok': [-20, 0]}, PA[:ia+1], np.interp(np.linspace(0, 1, ia+1), [0, .3, 1], [3.75, 3.55, 3.4])); N.insert(N.index(A), wsp)
+    def zaczep(P, r, i, *q, r0=None):
+        """nowy początek osi: przez punkty q do wierzchołka i, dalej bez zmian"""
+        Q = krzywa([*q, P[i], P[i+3]], .8); Q = rowno(gladz(rowno(Q, .8), None, 1.2), 2.); Q[0] = q[0]; return np.vstack([Q, P[i+4:]]), np.r_[np.linspace(r0 or r[i], r[i], len(Q)), r[i+4:]]
+    X, _ = tetnica('t-ramienna'); t = X[naj(X, 1212)]; ustaw(B, *zaczep(PB, rB, ib, s, t+[-2.2, -5.6, 1.2], t+[2.4, -5, -2], r0=1.9)); B['od'] = RW                       # boczna przechodzi przed tętnicą
+    PA, rA = PA[ia:], rA[ia:]; ustaw(A, PA, np.where(PA[:, 2] > 1186, np.maximum(rA, 2.45), rA)); A['od'] = RW                                                              # przyśrodkowa grubsza powyżej ujścia ż. odłokciowej
+    N.remove(w(RA, 20))                                                                                                                                                    # mostek leżał powyżej połączenia
+    O = w('z-odlokciowa'); P = os_(O); ustaw(O, *zaczep(P, np.array(O['r']), naj(P, 1158), PA[naj(PA, 1187)], (167.6, -75.2, 1179.5), (168, -72.6, 1170)))
+    O = w('z-poboczne-lokciowe'); P = os_(O); ustaw(O, *zaczep(P, np.array(O['r']), naj(P, 1190), PA[naj(PA, 1198)], (166.3, -73.2, 1195.5)))
+    O = w('z-gleboka-ramienia'); P = os_(O); ustaw(O, *zaczep(P, np.array(O['r']), naj(P, 1200), PA[naj(PA, 1206)], (160.3, -74.6, 1206.6), (160.2, -70.4, 1207), (163, -67.2, 1206)))
 zap('kg', d)
 # ── czaszka
 d = wcz('zatoki'); N = d['nacz']; PO, BR = 'z-zatoka-potyliczna', 'z-zatoki-brzezne'

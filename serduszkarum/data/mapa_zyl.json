@@ -1078,7 +1078,7 @@
             "u": "dalej",
             "w": 1,
             "s": "490–491",
-            "i": "Żyły towarzyszące t. ramiennej, po jej stronie bocznej i przyśrodkowej; łączą się w ż. pachową na dolnym brzegu m. piersiowego większego albo już w połowie ramienia (ż. ramienna wspólna). Na modelu po lewej łączą się pod pachą, po prawej w połowie ramienia.",
+            "i": "Żyły towarzyszące t. ramiennej, po jej stronie bocznej i przyśrodkowej. Kończą się różnie: łączą się w ż. pachową na dolnym brzegu m. piersiowego większego albo już w połowie ramienia w niestałą ż. ramienną wspólną, która przedłuża się w pachową. Na modelu, po obu stronach, jest ten drugi układ.",
             "c": [
              {
               "id": "z-odlokciowa",
@@ -1086,7 +1086,7 @@
               "la": "v. basilica",
               "w": 1,
               "s": "497–498",
-              "i": "Grubsza (5–6 mm); z łuku grzbietowego śródręcza i ż. odłokciowej palca małego. Na przedramieniu wzdłuż zginacza łokciowego nadgarstka, na ramieniu w bruździe przyśrodkowej m. dwugłowego; w połowie ramienia przebija powięź i uchodzi do jednej z żż. ramiennych.",
+              "i": "Grubsza (5–6 mm); z łuku grzbietowego śródręcza i ż. odłokciowej palca małego. Na przedramieniu wzdłuż zginacza łokciowego nadgarstka, na ramieniu w bruździe przyśrodkowej m. dwugłowego; w połowie ramienia przebija powięź i uchodzi do jednej z żż. ramiennych, rzadziej wyżej: do ż. ramiennej wspólnej albo pachowej.",
               "c": [
                {
                 "id": "z-posrodkowa-lokcia",
@@ -1254,11 +1254,7 @@
             "n": "ż. ramienna wspólna",
             "la": "v. brachialis communis",
             "s": "490–491, 498",
-            "i": "Niestała. Powstaje, gdy żż. ramienne łączą się już w połowie długości ramienia; gruby pień po przyśrodkowej stronie tętnicy. Do niej uchodzi wtedy ż. odłokciowa, a ona sama przedłuża się w ż. pachową. Na modelu tylko po prawej stronie.",
-            "zesp": [
-             "z-ramienne",
-             "z-odlokciowa"
-            ]
+            "i": "Niestała. Powstaje, gdy żż. ramienne łączą się już w połowie długości ramienia; jeden gruby pień po przyśrodkowej stronie tętnicy, który przedłuża się w ż. pachową. Ż. odłokciowa uchodzi zwykle niżej, do jednej z żż. ramiennych, rzadziej do niej. Gdy jej nie ma, żż. ramienne uchodzą wprost do ż. pachowej."
            }
           ]
          }

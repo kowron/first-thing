@@ -115,7 +115,7 @@ def sklej(regiony=None, wyjscie=None, druk=True):
         c = W[n]; rod = c['rod']; c['od'] = None
         while rod and TT[rod]['gr']: rod = TT[rod]['od']
         if not rod or TT[rod]['typ'] in('serce',): continue
-        if c['s'] == 'P': rod = c['k'].get('odP') or PRAWE.get(rod, rod)                          # odP: po prawej uchodzi gdzie indziej niż po lewej
+        if c['s'] == 'P': rod = PRAWE.get(rod, rod)
         K = ix.get((rod, c['s'])) or ix.get((rod, 'S')) or ix.get((rod, 'L')) or []
         if not K: uw.append(f"{c['i']} {c['s']}: brak rodzica {rod} w danych"); continue
         nb = None
@@ -141,7 +141,6 @@ def sklej(regiony=None, wyjscie=None, druk=True):
         if nb[0] > lim and not c.get('lus'): uw.append(f"{c['i']} {c['s']}{c['cz'] or ''}: początek {nb[0]:.1f} mm od osi rodzica {rod}")
         if nb[0] > .05:                                                           # dociągnięcie z wygaszaniem na odcinku ~4×odległość
             d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(c['P'], axis=0), axis=1))]; z = max(6., nb[0]*4); f = np.clip(1-d/z, 0, 1)**2; c['P'] = c['P']+(nb[3]-c['P'][0])*f[:, None]
-    for c in W: c['k'].pop('odP', None)
     for c in W: c['dl'] = float(np.linalg.norm(np.diff(c['P'], axis=0), axis=1).sum())
     if druk:
         for u in uw: print('UWAGA', u)

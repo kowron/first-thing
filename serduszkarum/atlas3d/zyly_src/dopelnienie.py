@@ -48,8 +48,8 @@ def z_brzegu(id, st, p, czs=(0, 1)):
     """najbliższy wierzchołek osi spośród kilku części"""
     C = [ujscie(id, st, p, c) for c in czs]; return min(C, key=lambda q: np.linalg.norm(q-np.array(p, float)))
 for c in range(1, 7):
-    V = przy_tet('t-ramienna--gg-miesniowe', 'L', c, .75, (0, -.2, 1), 3); s = z_brzegu('z-ramienne', 'L', V[0]); k = dict(odP='z-ramienna-wspolna') if s[2] > 1141 else {}
-    zyla('z-ramienne', droga(s, V[1:]), (.85, .75, .45), 'z-ramienne', cz=30+c, p=4, **k)
+    V = przy_tet('t-ramienna--gg-miesniowe', 'L', c, .75, (0, -.2, 1), 3); s = z_brzegu('z-ramienne', 'L', V[0])
+    zyla('z-ramienne', droga(s, V[1:]), (.85, .75, .45), 'z-ramienne', cz=30+c, p=4)
 # ═════════ ŻŻ. WSTECZNE promieniowe i łokciowe (s. 490): do spływu w zgięciu łokciowym
 for id, t, od, cz2, kier in (('z-wsteczne-promieniowe', 't-wsteczna-promieniowa', 'z-promieniowe', 1, (.6, -.5, .2)), ('z-wsteczne-lokciowe', 't-wsteczna-lokciowa', 'z-lokciowe', 1, (-.3, .4, -.8))):
     V = przy_tet(t, 'L', 0, .95, kier, 4); s = z_brzegu(od, 'L', V[0]); W0 = zyla(id, droga(s, V[1:]), (1.2, 1.05, .85, .5), od, cz=0, p=3, widok=[40, 0] if 'prom' in id else [-60, 5])
