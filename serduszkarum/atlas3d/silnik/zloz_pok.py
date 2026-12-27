@@ -117,7 +117,7 @@ def mniej(t, jak):
 def osadzenie(X, rap):
     """kod wstawiany w stronę działu: mały (ok. 10 KB), reszta pobiera się po otwarciu atlasu"""
     j = czyt(TU+'/osadzenie_pok.js')
-    for a, b in (('/*NOTATKI*/{}', js(X['notatki'])), ('/*OPCJE*/', czyt(TU+'/osadzenie_pok_opcje.js')), ('/*GRA*/0', '1' if '--gra' in sys.argv else '0')):
+    for a, b in (('/*NOTATKI*/{}', js(X['notatki'])), ('/*OPCJE*/', czyt(TU+'/osadzenie_pok_opcje.js')), ('/*GLADZIK*/', czyt(TU+'/gladzik.js')), ('/*GRA*/0', '1' if '--gra' in sys.argv else '0')):
         if j.count(a) != 1: raise SystemExit('BŁĄD: brak znacznika '+a)
         j = j.replace(a, b)
     zapisz(W+'/app_atlas_pok.js', '/* ===== Atlas 3D układu pokarmowego – osadzenie (T3/silnik/osadzenie_pok.js, składa zloz_pok.py) ===== */\n'+mniej(j, 'js')); zapisz(W+'/app_atlas_pok.css', '/* atlas 3D układu pokarmowego (zloz_pok.py) */\n'+mniej(czyt(TU+'/osadzenie_pok.css'), 'css'))

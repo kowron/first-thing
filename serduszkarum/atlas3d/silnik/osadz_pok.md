@@ -23,6 +23,14 @@
 - **Komponowanie:** `bash cache/pp/snap.sh; bash cache/pp/ciemnia.sh`, potem `curl "localhost:8794/?u=3a,3b&m=noc&s=.6&o=/plik.png"`; po zmianie `kamera_odd.js` uruchomić ciemnię jeszcze raz; `bash cache/pp/ciemnia.sh stop`.
 - **Testy:** `node silnik/plansze_src/testy_plansz.js --uklad p` (z `--pak`: obrazy z paczek w `wyjscie_pok`).
 
+## Gładzik (laptop bez myszki) – `silnik/gladzik.js`, tylko Brzuszek
+- **Po co:** silnik (`atlas3d_src/kamera.js`, `kolko`) traktuje każde zdarzenie kółka jak ząbek myszy, a gesty Safari (`gesturestart/change/end`) tylko zatrzymuje. Na gładziku dwa palce więc przybliżały zamiast przesuwać, a w Safari rozsuwanie nie robiło nic.
+- **Jak:** `osadzenie_pok.js` owija panel: `GladzikAtlasu(Atlas3App({…}))` (znacznik `/*GLADZIK*/` w `zloz_pok.py`; próba: `panel_pok.html`, z `?bezg=1` bez tej obsługi). Nasłuchy na korzeniu atlasu w fazie przechwytywania; silnik i panel wspólne z Serduszkarum są bez zmian. Zwykła mysz i dotyk na ekranie przechodzą nietknięte. Rozpoznawanie myszy i gładzika opisane w pliku nad funkcją `pewny`.
+- **Zachowanie:** rozsunięcie palców przybliża w miejscu kursora, dwa palce przesuwają, przeciąganie obraca (z Shift albo prawym przyciskiem przesuwa), dwuklik przybliża; to samo na powiększonej planszy. „+” i „−” nad dolnym paskiem tylko przy `(hover:hover) and (pointer:fine)`. Podpowiedź raz na przeglądarkę: klucz `brzuszek:atlas:gladzik`.
+- **Serduszkarum** ma ten sam kłopot i nie ma tej poprawki; wystarczy tak samo owinąć panel w `osadzenie3d.js` i dołożyć style z końca `osadzenie_pok.css`.
+- **Zmiana samego gladzik.js** nie wymaga sklejania geometrii ani plansz: na stronie zmienia się tylko `brzuszek/index.html`.
+- **Testy:** `node silnik/testy_gladzik.js [--tylko safari,chrome,przesuwanie,mysz,obok,przyciski,mac,plansza,dotyk,strona]`, na złożonej stronie `--tylko strona --adres http://…/brzuszek/index.html`. Zdarzenia Safari są w nich odtworzone; prawdziwego Safari nie sprawdzano.
+
 ## Wejście do gry (ludzik „Połącz anatomię z histologią”) – osobny krok, DOMYŚLNIE WYŁĄCZONY
 - **Włączyć:** `Z_GRA=1 bash T3/silnik/wstaw_pok_do_B.sh` (`Z_GRA=buduj` = najpierw zbuduj grę). Bez tego atlas jest taki jak dotąd: bez maskotki, bez przycisku „Wejdź do środka” i bez katalogu `gra/`. **Wyłączyć po publikacji:** ten sam skrypt bez `Z_GRA` i usunąć z serwera `brzuszek/gra/**`.
 - **Kolejność:** `wstaw3d_do_R.sh` (nowy app3d.js i atlas3d.js mają krótkie uchwyty `// [gra]`) → `Z_GRA=1 … wstaw_pok_do_B.sh` → `build_hub.py` (łatka kopiuje `brzuszek/site/gra`, gdy istnieje) → publikacja.
