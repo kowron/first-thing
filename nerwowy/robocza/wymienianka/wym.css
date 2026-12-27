@@ -1,0 +1,502 @@
+/* Wymienianka. Wspólne klocki ze styl.css: .gora .pasek .czesci .suwak .postep .rurka .koralik .przejdz .dalej .ostatnie .komplet .brak
+   .stad .szklo .tafla; reszta to klasy wym-. Miód znaczy to samo co w Bazie (pytanie padło), ametyst – to, co umiesz i co klikasz.
+
+   Spis: 1. zmienne  2. drobne klocki  3. lista talii  4. przegląd kart  5. sesja: pasek, karta, lista  6. wynik i dymek
+         7. tablet pionowo  8. karta obok listy (tablet poziomo, komputer, telefon poziomo)  9. telefon poziomo */
+
+/* ==== 1. zmienne ==================================================================================== */
+:root {
+  --wym-biel: #fff;
+  /* odcienie policzone ze zmiennych strony; wartości wpisane niżej są tylko dla starszych przeglądarek */
+  --wym-wglebienie: rgba(106,75,163,.10); --wym-wglebienie-2: rgba(106,75,163,.17); --wym-obrys: rgba(106,75,163,.32); --wym-obrys-2: rgba(106,75,163,.62);
+  --wym-cien-1: rgba(42,26,71,.16); --wym-cien-2: rgba(42,26,71,.46); --wym-blask: rgba(255,255,255,.9); --wym-mleko: rgba(255,255,255,.62);
+  --wym-plyta: rgba(243,238,250,.95); --wym-jasny-ametyst: #C9B7E8; --wym-odblask: rgba(196,166,245,.75);
+}
+@supports (color: color-mix(in srgb, red, blue)) {
+  :root {
+    --wym-wglebienie: color-mix(in srgb, var(--ametyst) 10%, transparent); --wym-wglebienie-2: color-mix(in srgb, var(--ametyst) 17%, transparent);
+    --wym-obrys: color-mix(in srgb, var(--ametyst) 32%, transparent); --wym-obrys-2: color-mix(in srgb, var(--ametyst) 62%, transparent);
+    --wym-cien-1: color-mix(in srgb, var(--sliwka) 16%, transparent); --wym-cien-2: color-mix(in srgb, var(--sliwka) 46%, transparent);
+    --wym-blask: color-mix(in srgb, var(--wym-biel) 90%, transparent); --wym-mleko: color-mix(in srgb, var(--wym-biel) 62%, transparent);
+    --wym-plyta: color-mix(in srgb, var(--mgla) 95%, transparent); --wym-jasny-ametyst: color-mix(in srgb, var(--ametyst) 34%, var(--wym-biel));
+    --wym-odblask: color-mix(in srgb, var(--ametyst) 42%, var(--wym-biel));
+  }
+}
+:root {
+  /* trzy powierzchnie: wgłębienie w szkle, wypukły jasny przycisk, wypukły przycisk z ametystu */
+  --wym-w-glab: inset 0 2px 5px var(--wym-cien-1), inset 0 0 0 1px var(--wym-wglebienie), inset 0 -1.5px 0 var(--wym-blask);
+  --wym-jasne: linear-gradient(180deg, var(--wym-biel), var(--wym-mleko));
+  --wym-jasne-cien: inset 0 0 0 1.4px var(--wym-obrys), inset 0 -8px 12px -10px var(--wym-obrys), 0 8px 12px -9px var(--wym-cien-2);
+  --wym-ametyst-cien: inset 0 1.5px .5px var(--wym-mleko), inset 0 -9px 14px -8px var(--wym-odblask), 0 14px 18px -11px var(--wym-cien-2);
+}
+
+/* ==== 2. drobne klocki ============================================================================== */
+#p-wymienianka h2, #p-wymienianka h3 { font-family: var(--tytuly); line-height: 1.12; }
+#p-wymienianka button:disabled { opacity: .5; cursor: default; }
+#p-wymienianka i[lang=la] { font: italic 540 1.09em/1.15 var(--tytuly); color: var(--ametyst-ciemny); }
+#p-wymienianka [tabindex="-1"]:focus { outline: none; }
+/* rozmyta warstwa paska kończy się równo z ekranem – inaczej na telefonie strona ma o 20 px za dużą szerokość */
+#p-wymienianka .pasek::after { inset: -36px calc(-1*var(--bok)); -webkit-clip-path: inset(36px var(--bok) round var(--r)); clip-path: inset(36px var(--bok) round var(--r)); }
+
+.wym-liczba { flex: none; white-space: nowrap; font-family: var(--tytuly); font-feature-settings: 'lnum', 'tnum'; color: var(--ametyst-ciemny); }
+.wym-liczba b { font-size: 25px; font-weight: 560; line-height: 1; }
+.wym-liczba small { margin-left: 2px; font-size: 16px; font-weight: 600; color: var(--wrzos); }
+
+/* „w bazie”: kropla tego samego miodu, który w Bazie pokazuje, ile razy pytanie padło */
+.wym-baza, .wym-fakt { display: inline-block; padding: 2px 10px 3px; border-radius: 11px; font-size: 14px; font-weight: 500; line-height: 1.25; white-space: nowrap; vertical-align: .08em; }
+.wym-baza { color: var(--miod-tekst); background: var(--miod-jasny); box-shadow: inset 0 0 0 1px var(--miod), inset 0 1.5px .5px var(--wym-blask); }
+.wym-baza b { font: 620 1.14em/1 var(--tytuly); font-feature-settings: 'lnum'; }
+.wym-fakt { color: var(--ametyst-ciemny); background: var(--wym-wglebienie); }
+@supports (color: color-mix(in oklab, red, blue)) {
+  .wym-baza { background: linear-gradient(170deg, color-mix(in oklab, var(--miod) calc(22% + 70%*var(--sila)), var(--miod-jasny)), color-mix(in oklab, var(--miod) calc(8% + 60%*var(--sila)), var(--miod-jasny)));
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--miod-tekst) 22%, transparent), inset 0 2px 1px -.5px var(--wym-blask); }
+}
+
+/* Komora: ta sama wnęka co na miód w Bazie, tylko napełnia się ametystem. --u: umiem, --m: umiem i do powtórki (0–1).
+   Na telefonie leży nad talią i postęp pokazuje w niej rurka; od tabletu stoi z lewej i napełnia się od dołu. */
+.wym-komora { --rm: calc(var(--r, 24px) - 7px); position: relative; display: flex; align-items: center; gap: 14px; margin: 7px 7px 0; padding: 0 14px; border-radius: var(--rm) var(--rm) 9px 9px; overflow: hidden; background: var(--wym-wglebienie-2); color: var(--ametyst-ciemny); }
+.wym-komora::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: inset 0 0 0 1px var(--wym-obrys), inset 0 4px 7px -2px var(--wym-cien-1), inset 0 -2px 1px -1px var(--wym-blask); }
+.wym-komora > i { display: none; }
+.wym-komora .rurka { flex: 1; }
+.wym-komora p { position: relative; display: flex; align-items: baseline; gap: 7px; padding: 7px 0 8px; font: 500 15px/1 var(--tekst); white-space: nowrap; }
+.wym-komora b { font: 560 24px/1 var(--tytuly); font-feature-settings: 'lnum'; }
+.wym-komora.wym-pelna { color: var(--wym-biel); background: var(--ametyst-szklo); }
+.wym-komora .wym-komplet { align-self: center; height: 24px; margin-left: -4px; }
+.wym-komora .wym-komplet svg { width: 26px; height: 26px; stroke-width: 2.4; }
+
+.wym-przelacznik { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 50px; }
+.wym-przelacznik i { position: relative; flex: none; width: 50px; height: 30px; border-radius: 15px; background: var(--wym-wglebienie-2); box-shadow: var(--wym-w-glab); }
+.wym-przelacznik i::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: var(--ametyst-szklo); opacity: 0; transition: opacity .2s; }
+.wym-przelacznik i::after { content: ''; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(180deg, var(--wym-biel), var(--mgla)); box-shadow: 0 2px 5px var(--wym-cien-2); transition: transform .26s var(--ruch); }
+.wym-przelacznik[aria-pressed=true] i::before { opacity: 1; }
+.wym-przelacznik[aria-pressed=true] i::after { transform: translateX(20px); }
+
+/* ==== 3. lista talii ================================================================================ */
+.wym-do-planu { flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 46px; padding: 0 14px; border-radius: 20px; white-space: nowrap; background: var(--wym-jasne); box-shadow: var(--wym-jasne-cien); }
+.wym-do-planu:active { transform: translateY(1px); }
+.wym-kratki { width: 19px; height: 19px; color: var(--ametyst); }
+
+.wym-tresc { position: relative; z-index: 1; }
+.wym-przerwana { margin-bottom: 12px; }
+.wym-przyklad { margin: 0 6px 14px; font-size: .88em; color: var(--wrzos); text-wrap: pretty; }
+.wym-przyklad b { font-weight: 640; color: var(--sliwka); }
+
+.wym-uklad { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); grid-template-areas: 'akcje' 'talie' 'reszta'; }
+.wym-akcje { grid-area: akcje; display: grid; gap: 10px; align-content: start; }
+.wym-talie { grid-area: talie; display: grid; gap: 12px; align-content: start; }
+.wym-reszta { grid-area: reszta; display: grid; gap: 12px; align-content: start; }
+
+.wym-start { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 66px; padding: 10px 20px 11px 24px; border-radius: 26px; }
+.wym-start.tafla { --r: 26px; }
+.wym-start > span { flex: 1; }
+.wym-start b { display: block; font: 560 23px/1.15 var(--tytuly); }
+.wym-start small { display: block; margin-top: 2px; font-size: 15.5px; line-height: 1.25; color: var(--wrzos); }
+.wym-start .dalej { width: 10px; height: 17px; }
+.wym-start:active { transform: translateY(1px); }
+.wym-glowny { color: var(--wym-biel); background: var(--ametyst-szklo); box-shadow: var(--wym-ametyst-cien); }
+.wym-glowny small, .wym-glowny .dalej { color: inherit; opacity: .92; }
+
+.wym-talia header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 10px 14px 9px 18px; }
+.wym-talia h2 { font-size: 24px; font-weight: 560; }
+.wym-talia header i { grid-row: 2; }
+.wym-talia .przejdz { grid-row: 1 / 3; grid-column: 2; margin: 0; padding: 0 18px; white-space: nowrap; }
+.wym-talia ul { padding: 0 6px 6px; }
+.wym-wiersz { position: relative; border-radius: 18px; }
+.wym-wiersz::before { content: ''; position: absolute; top: -1px; left: 47px; right: 8px; height: 2px; background: var(--rowek); }
+.wym-wiersz button { display: flex; align-items: center; gap: 9px; width: 100%; min-height: 58px; padding: 9px 8px 10px 7px; border-radius: 16px; font-size: 16.5px; }
+.wym-opis { flex: 1; min-width: 0; text-wrap: pretty; }
+.wym-opis b { font-weight: 640; }
+.wym-wiersz[data-stan=umiem] .wym-opis { color: var(--wrzos); }
+.wym-wiersz[data-stan=umiem] .wym-opis b { font-weight: 560; }
+.wym-wiersz:has(button:active) { background: var(--wym-mleko); }
+@media (hover: hover) { .wym-wiersz:hover { background: color-mix(in srgb, var(--wym-biel) 42%, transparent); } .wym-wiersz:hover .dalej { opacity: 1; } }
+
+.wym-ramka.tafla { padding: 16px 20px 18px; }
+.wym-ramka h2 { display: flex; align-items: baseline; justify-content: space-between; font-size: 22px; font-weight: 560; }
+.wym-ramka h2 span { font-feature-settings: 'lnum'; color: var(--ametyst-ciemny); }
+.wym-ramka p { margin-top: 5px; font-size: 16px; color: var(--wrzos); text-wrap: pretty; }
+.wym-ramka[aria-label] { padding-block: 8px; }
+.wym-krotka { margin-top: 8px; font-size: 16px; line-height: 1.3; }
+.wym-krotka li { position: relative; padding: 8px 0 9px; }
+.wym-krotka li + li::before { content: ''; position: absolute; top: -1px; left: 0; right: 0; height: 2px; background: var(--rowek); }
+.wym-krotka b { font-weight: 640; }
+.wym-ramka .przejdz { width: 100%; margin: 10px 0 0; text-align: center; }
+
+.wym-zasady.tafla { margin-top: 14px; padding: 18px 20px 14px; }
+.wym-zasady h2 { font-size: 24px; font-weight: 560; }
+.wym-zasady ul { display: grid; gap: 14px 28px; margin-top: 12px; }
+.wym-zasady li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 14px; align-items: start; }
+.wym-zasady .wym-sam { display: block; }
+.wym-sam .wym-baza { margin-right: 6px; }
+.wym-zasady li > .wym-liczba { margin-top: -3px; }
+.wym-zasady p { font-size: 16px; color: var(--wrzos); text-wrap: pretty; }
+.wym-zasady p b { font-weight: 640; color: var(--sliwka); }
+.wym-stopka { margin-top: 12px; }
+.wym-zeruj { min-height: 44px; font-size: 16px; text-decoration: underline; text-underline-offset: 3px; color: var(--wrzos); }
+.wym-zeruj.wym-pewny { color: var(--ametyst-ciemny); font-weight: 650; }
+
+/* ==== pasek w przeglądzie i w sesji: wyjście, nazwa, postęp ==== */
+.pasek.wym-belka { flex-wrap: nowrap; align-items: center; }
+.wym-powrot { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 12px 0 14px; border-radius: 20px; font-weight: 600; }
+.wym-powrot svg { width: 9px; height: 15px; color: var(--ametyst); }
+.wym-belka .wym-belka-nazwa { flex: 1; min-width: 0; font: 560 19px/1.15 var(--tytuly); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ==== 4. przegląd kart ============================================================================== */
+.wym-plan { min-height: 100vh; min-height: 100svh; }
+.wym-plan-uklad { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.wym-plansze { display: grid; gap: 12px; }
+.wym-plansza.tafla { padding: 14px 18px 16px; }
+.wym-plansza header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.wym-plansza h2 { font-size: 25px; font-weight: 400; }
+.wym-plansza header p { font-size: 15.5px; color: var(--wrzos); }
+.wym-plansza header b, .wym-bilans b { font: 650 1.12em/1 var(--tytuly); font-feature-settings: 'lnum', 'tnum'; color: var(--sliwka); }
+.wym-rzad { position: relative; padding: 11px 0; }
+.wym-rzad::before { content: ''; position: absolute; top: -1px; left: 0; right: 0; height: 2px; background: var(--rowek); }
+.wym-rzad:last-child { padding-bottom: 0; }
+#p-wymienianka .wym-rzad h3 { font: 400 16.5px/1.25 var(--tekst); }
+.wym-rzad > div { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 8px; }
+
+/* kratka: większy koralik z liczbą pozycji; pusta – nowa, do połowy – do powtórki, pełna – umiem */
+.wym-kratka { position: relative; width: 46px; height: 48px; border-radius: 16px; text-align: center; background: linear-gradient(180deg, var(--wym-wglebienie-2), var(--wym-mleko)); }
+.wym-kratka::before, .wym-kratka::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.wym-kratka::before { background: linear-gradient(180deg, var(--wym-jasny-ametyst), var(--wym-odblask)); clip-path: inset(100% 0 0 0); }
+.wym-kratka::after { box-shadow: inset 0 0 0 1.4px var(--wym-obrys-2), inset 0 3px 5px -1px var(--wym-cien-1), inset 0 -2.5px 2px -1px var(--wym-blask); }
+.wym-kratka span { position: relative; z-index: 1; font: 560 21px/1 var(--tytuly); font-feature-settings: 'lnum'; }
+.wym-kratka[data-stan=powtorka]::before { clip-path: inset(46% 0 0 0); }
+.wym-kratka[data-stan=umiem] { color: var(--wym-biel); }
+.wym-kratka[data-stan=umiem]::before { background: var(--ametyst-szklo); clip-path: none; }
+.wym-kratka[data-stan=umiem]::after { box-shadow: inset 0 0 0 1px var(--ametyst-ciemny), inset 0 2.5px 2px -1px var(--wym-mleko), inset 0 -7px 9px -5px var(--wym-odblask); }
+.wym-kratka[data-nieumiem]::after, .wym-obwodka { box-shadow: inset 0 0 0 3.5px var(--ametyst-ciemny); }
+.wym-kratka[aria-pressed=true] { outline: 3px solid var(--sliwka); outline-offset: 3px; }
+.wym-kratka:active { transform: scale(.95); }
+.wym-obwodka { width: 30px; height: 30px; border-radius: 10px; background: var(--wym-wglebienie); }
+
+.wym-bok { display: grid; gap: 12px; }
+.wym-bilans { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin: 12px 0 6px; }
+.wym-bilans li { display: flex; align-items: center; gap: 9px; font-size: 16px; line-height: 1.15; }
+.wym-bilans b { font-size: 22px; }
+.wym-wskazana.tafla { padding: 18px 20px 20px; }
+.wym-wskazana h2 { font-size: 27px; font-weight: 400; text-wrap: balance; }
+.wym-wskazana p { margin-top: 6px; color: var(--wrzos); text-wrap: pretty; }
+.wym-wskazana .wym-stan { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-top: 12px; color: var(--sliwka); }
+.wym-stan .koralik { --w: 24px; }
+.wym-wskazana .przejdz { width: 100%; margin: 16px 0 0; text-align: center; }
+.wym-wskazana.wym-pusta p { margin: 0; font-size: 16px; }
+@media (max-width: 999px) {      /* opis wskazanej kratki wyjeżdża na dole, nad palcem */
+  .wym-wskazana.wym-pusta { display: none; }
+  .wym-wskazana.tafla:not(.wym-pusta) { --r: 28px; position: fixed; z-index: 3; left: max(12px, calc(50% - 368px)); right: max(12px, calc(50% - 368px)); bottom: max(12px, env(safe-area-inset-bottom)); background: var(--mgla); animation: wym-wjazd .28s var(--ruch); }
+  .wym-plan-uklad { padding-bottom: 200px; }
+}
+@keyframes wym-wjazd { from { transform: translateY(40px); opacity: 0; } }
+
+/* ==== 5. sesja ====================================================================================== */
+body.wym-sesja .naglowek, body.wym-sesja .scena { display: none; }
+body.wym-sesja .strona { padding-top: 6px; padding-bottom: 104px; }
+.wym-belka .postep { flex: none; }
+
+.wym-karta { --wym-numer: 34px; display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+
+/* przód: co wymienić i ile tego jest */
+.wym-przod { display: grid; grid-template-areas: 'ilosc' 'pytanie' 'pod'; }
+.wym-pytanie { grid-area: pytanie; padding: 14px 22px 0; }
+.wym-skad { font-size: 15.5px; line-height: 1.3; color: var(--wrzos); }
+.wym-przod h2 { margin-top: 5px; font-size: 37px; font-weight: 330; letter-spacing: -.008em; text-wrap: balance; }
+.wym-przod h2.wym-dlugi { font-size: 31px; }
+.wym-co { margin-top: 9px; font-size: 19px; line-height: 1.3; color: var(--wrzos); text-wrap: balance; }
+.wym-co b { font-weight: 640; color: var(--sliwka); }
+.wym-znaczki { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 10px; font-size: 15px; color: var(--wrzos); }
+.wym-znaczki:empty { display: none; }
+.wym-wrocila { display: flex; align-items: center; gap: 7px; color: var(--ametyst-ciemny); }
+.wym-wrocila .koralik { --w: 20px; }
+.wym-ilosc { grid-area: ilosc; display: flex; gap: 3px; margin: 7px 7px 0; }
+.wym-ilosc > span { --rm: calc(var(--r) - 7px); flex: 1 1 auto; display: flex; align-items: baseline; gap: 8px; padding: 9px 16px 11px; font-size: 16px; line-height: 1; white-space: nowrap; color: var(--ametyst-ciemny);
+  border-radius: 9px; background: linear-gradient(168deg, var(--wym-wglebienie-2), var(--wym-wglebienie) 60%, var(--wym-mleko)); box-shadow: inset 0 0 0 1px var(--wym-obrys), inset 0 3px 7px -2px var(--wym-cien-1), inset 0 -2px 1px -1px var(--wym-blask); }
+.wym-ilosc > span:first-child { border-top-left-radius: var(--rm); }
+.wym-ilosc > span:last-child { border-top-right-radius: var(--rm); }
+.wym-ilosc > span + span { flex: 0 0 auto; color: var(--wrzos); }
+.wym-ilosc b { font: 400 40px/30px var(--tytuly); font-feature-settings: 'lnum'; }
+.wym-ilosc > span + span b { font-size: 28px; }
+.wym-pod { grid-area: pod; padding: 12px 22px 18px; font-size: 15px; line-height: 1.35; color: var(--wrzos); text-wrap: pretty; }
+.wym-pod p + p { margin-top: 6px; }
+
+/* tył: tyle szybek, ile pozycji. Mleczna szybka zasłania nazwę, a po odsłonięciu topnieje. */
+.wym-tyl.tafla { padding: 14px 13px; }
+.wym-poz { display: grid; gap: 8px 14px; list-style: none; }
+.wym-poz li { position: relative; min-width: 0; }
+.wym-nr { flex: none; width: var(--wym-numer); text-align: center; font: 560 23px/1 var(--tytuly); font-feature-settings: 'lnum', 'tnum'; color: var(--ametyst); }
+.wym-szybka, .wym-odkryta::before { border-radius: 16px; background: linear-gradient(100deg, var(--wym-mleko), var(--wym-wglebienie) 34%, var(--wym-wglebienie) 62%, var(--wym-mleko)); box-shadow: var(--wym-w-glab), inset 0 0 0 1px var(--wym-wglebienie-2); }
+.wym-szybka { display: flex; align-items: center; width: 100%; height: 100%; min-height: 52px; padding: 0 8px; }
+.wym-szybka:active { background: var(--wym-mleko); }
+@media (hover: hover) { .wym-szybka:hover { background: var(--wym-mleko); } }
+.wym-odkryta { display: flex; align-items: baseline; padding: 5px 8px 7px; }
+.wym-odkryta::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; animation: wym-topnieje .42s calc(var(--i)*26ms) ease-out backwards; }
+@keyframes wym-topnieje { from { opacity: 1; } }
+.wym-odkryta + .wym-odkryta::after { content: ''; position: absolute; top: -5px; left: calc(var(--wym-numer) + 16px); right: 4px; height: 2px; background: var(--rowek); }
+.wym-nazwa { flex: 1; min-width: 0; padding-left: 8px; line-height: 1.25; animation: wym-widac .34s calc(80ms + var(--i)*26ms) ease-out backwards; }
+@keyframes wym-widac { from { opacity: 0; } }
+.wym-nazwa b { display: block; font-size: 18.5px; font-weight: 640; text-wrap: pretty; }
+.wym-nazwa i { display: block; }
+.wym-nazwa small { display: block; margin-top: 2px; font-size: 15.5px; line-height: 1.3; color: var(--wrzos); text-wrap: pretty; }
+.wym-nazwa em { font-style: normal; font-weight: 600; }
+
+/* niestałe: osobna wnęka na samym dole, mniejszym pismem, z własnym liczeniem */
+.wym-zm { --wym-numer: 28px; margin-top: 14px; padding: 11px 9px 9px; border-radius: 18px; background: var(--wym-wglebienie); box-shadow: var(--wym-w-glab); }
+.wym-zm h3 { padding: 0 9px 7px; font-size: 18px; font-weight: 560; color: var(--wrzos); }
+.wym-zm .wym-poz { gap: 6px 12px; }
+.wym-zm .wym-nr { font-size: 18px; color: var(--wrzos); }
+.wym-zm .wym-szybka { min-height: 46px; border-radius: 13px; }
+.wym-zm .wym-odkryta { padding-block: 2px 4px; }
+.wym-zm .wym-odkryta + .wym-odkryta::after { top: -4px; }
+.wym-zm .wym-nazwa b { font-size: 15.5px; }
+.wym-zm .wym-nazwa i { font-size: 16px; }
+.wym-zm .wym-nazwa small { font-size: 14px; margin-top: 0; }
+
+/* przyciski: na telefonie i tablecie pionowo pod kciukami, na dole ekranu; w poziomie w karcie */
+.wym-dok { position: fixed; z-index: 3; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); display: flex; gap: 8px; padding: 7px; border-radius: 34px; background: var(--wym-plyta);
+  box-shadow: inset 0 1.5px 0 var(--wym-biel), 0 0 0 1px var(--wym-wglebienie-2), 0 18px 30px -12px var(--wym-cien-2); }
+.wym-dok button { flex: 1 1 0; text-align: center; display: flex; align-items: center; justify-content: center; gap: 11px; min-height: 60px; padding: 4px 12px; border-radius: 27px; font-size: 18px; font-weight: 640; line-height: 1.15; }
+.wym-dok button:active { transform: translateY(1px); }
+.wym-dok .koralik { --w: 28px; }
+.wym-nie { background: var(--wym-jasne); box-shadow: var(--wym-jasne-cien); }
+.wym-tak { color: var(--wym-biel); background: var(--ametyst-szklo); box-shadow: var(--wym-ametyst-cien); }
+.wym-tak .koralik { box-shadow: 0 0 0 1.5px var(--wym-mleko); }
+
+/* na telefonie odsłonięta karta zwija przód, żeby lista zaczynała się od razu */
+@media (max-width: 599px) {
+  .wym-belka .wym-belka-nazwa { display: none; }
+  .wym-belka .postep { flex: 1; }
+  .wym-otwarta .wym-ilosc, .wym-otwarta .wym-skad, .wym-otwarta .wym-znaczki { display: none; }
+  .wym-otwarta .wym-przod h2, .wym-otwarta .wym-przod h2.wym-dlugi { margin-top: 0; font-size: 28px; }
+  .wym-otwarta .wym-co { margin-top: 4px; font-size: 17px; }
+  .wym-otwarta .wym-pod { padding-block: 6px 14px; }
+}
+
+/* ==== 6. wynik i dymek ============================================================================== */
+.wym-wynik { display: grid; gap: 14px; padding-top: 10px; }
+.wym-wynik .wym-dok button { flex-basis: auto; }
+.wym-bilans-sesji > div:last-child { padding: 16px 22px 24px; }
+.wym-bilans-sesji h2 { margin-top: 4px; font-size: 38px; font-weight: 330; }
+.wym-od-razu { margin-top: 8px; font-size: 19px; }
+.wym-od-razu b { font: 650 1.12em/1 var(--tytuly); font-feature-settings: 'lnum'; }
+.wym-bilans-sesji section { margin-top: 20px; }
+.wym-bilans-sesji h3 { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 560; }
+.wym-bilans-sesji h3 .koralik { --w: 24px; }
+.wym-bilans-sesji h3 b { margin-left: auto; font-feature-settings: 'lnum'; color: var(--ametyst-ciemny); }
+.wym-bilans-sesji .wym-krotka { margin: 4px 0 0 34px; }
+/* nagroda: tafla ametystu jak w Bazie; światło raz przechodzi przez szkło */
+.wym-nagroda { position: relative; overflow: hidden; }
+.wym-nagroda p b { font-feature-settings: 'lnum'; }
+.wym-nagroda .przejdz { padding-block: 6px; line-height: 1.2; }
+.wym-nagroda::after { content: ''; position: absolute; inset: -40% -30%; pointer-events: none; opacity: 0; background: linear-gradient(105deg, transparent 42%, var(--wym-mleko) 49%, transparent 58%); animation: wym-swiatlo 1.2s .25s ease-in-out; }
+@keyframes wym-swiatlo { 0% { transform: translateX(-60%); opacity: .8; } 100% { transform: translateX(60%); opacity: .8; } }
+
+.wym-dymek { position: fixed; z-index: 4; left: 50%; bottom: calc(102px + env(safe-area-inset-bottom)); width: max-content; max-width: calc(100% - 32px); padding: 10px 20px 11px; border-radius: 22px; text-align: center; font-size: 16px; line-height: 1.3;
+  color: var(--mgla); background: var(--sliwka); box-shadow: 0 14px 22px -12px var(--wym-cien-2); pointer-events: none; opacity: 0; visibility: hidden; transform: translate(-50%, 8px); transition: opacity .2s, transform .2s var(--ruch), visibility .2s; }
+.wym-dymek.wym-widac { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+
+/* ==== 7. tablet pionowo ============================================================================= */
+@media (min-width: 700px) {
+  .wym-liczba b { font-size: 29px; }
+  .wym-liczba small { font-size: 18px; }
+  .wym-baza, .wym-fakt { font-size: 15px; }
+  .wym-komora { --napis: 82px; display: block; margin: 7px 0 7px 7px; padding: 0; border-radius: var(--rm) 12px 12px var(--rm); }
+  .wym-komora .rurka { display: none; }
+  .wym-komora:not(.wym-pelna) > i { display: block; position: absolute; left: 0; right: 0; bottom: 0; box-shadow: inset 0 2px 1px -.5px var(--wym-mleko); }
+  .wym-komora > .wym-m { height: calc((100% - var(--napis))*var(--m)); background: linear-gradient(180deg, var(--wym-jasny-ametyst), var(--wym-odblask)); }
+  .wym-komora > .wym-u { height: calc((100% - var(--napis))*var(--u)); background: var(--ametyst-szklo); }
+  .wym-komora p { display: block; padding: 16px 0 15px; font-size: 14px; text-align: center; }
+  .wym-komora b { display: block; font-size: 44px; font-weight: 480; line-height: .86; }
+  .wym-komora span { display: block; margin-top: 6px; }
+  .wym-komora .wym-komplet { height: 38px; margin: 0; }
+  .wym-komora .wym-komplet svg { width: 46px; height: 38px; }
+
+  .wym-do-planu { min-height: 50px; border-radius: 24px; font-size: 17px; }
+  .wym-przerwana, .wym-uklad, .wym-talie, .wym-reszta { gap: 14px; }
+  .wym-przerwana { margin-bottom: 14px; }
+  .wym-akcje, .wym-reszta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wym-start { min-height: 78px; padding: 12px 24px 13px 28px; border-radius: 30px; }
+  .wym-start.tafla { --r: 30px; }
+  .wym-start b { font-size: 26px; }
+  .wym-start small { font-size: 16.5px; }
+  .wym-talia.tafla { display: grid; grid-template-columns: 104px minmax(0, 1fr); }
+  .wym-talia header { padding: 14px 14px 12px 20px; }
+  .wym-talia h2 { font-size: 30px; font-weight: 450; }
+  .wym-talia ul { padding: 0 10px 7px 6px; }
+  .wym-wiersz::before { left: 66px; right: 10px; }
+  .wym-wiersz button { gap: 16px; min-height: 64px; padding: 11px 14px 12px; font-size: 1em; }
+  .wym-ramka.tafla { padding: 20px 26px 22px; }
+  .wym-ramka[aria-label] { padding-block: 13px; }
+  .wym-ramka h2 { font-size: 25px; }
+  .wym-ramka p, .wym-krotka { font-size: 17px; }
+  .wym-zasady.tafla { margin-top: 16px; padding: 24px 28px 18px; }
+  .wym-zasady h2 { font-size: 30px; font-weight: 450; }
+  .wym-zasady li { grid-template-columns: 46px minmax(0, 1fr); gap: 12px; }
+  .wym-zasady ul { grid-template-columns: 1fr 1fr; gap: 18px 34px; margin-top: 16px; }
+  .wym-zasady p, .wym-zeruj { font-size: 17px; }
+
+  .wym-powrot { min-height: 50px; padding: 0 22px 0 16px; border-radius: 24px; }
+  .wym-belka .wym-belka-nazwa { font-size: 23px; }
+
+  .wym-plansza.tafla { padding: 18px 26px 20px; }
+  .wym-plansza h2 { font-size: 32px; font-weight: 330; }
+  .wym-plansza header p { font-size: 17px; }
+  .wym-rzad { display: grid; grid-template-columns: 210px minmax(0, 1fr); align-items: center; gap: 18px; padding: 12px 0; }
+  #p-wymienianka .wym-rzad h3 { font-size: 1em; }
+  .wym-rzad > div { margin: 0; gap: 10px; }
+  .wym-kratka { width: 56px; height: 56px; border-radius: 18px; }
+  .wym-kratka span { font-size: 25px; }
+  .wym-wskazana:not(.wym-pusta) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px; }
+  .wym-wskazana .przejdz { width: auto; min-height: 60px; margin: 0; padding: 0 30px; border-radius: 30px; }
+  .wym-bilans { grid-template-columns: repeat(4, auto); justify-content: space-between; margin-top: 14px; }
+  .wym-bilans li { font-size: 17px; }
+
+  body.wym-sesja .strona { padding-top: 10px; padding-bottom: 122px; }
+  .wym-karta { --wym-numer: 40px; gap: 14px; }
+  .wym-przod { grid-template-columns: 190px minmax(0, 1fr); grid-template-areas: 'ilosc pytanie' 'ilosc pod'; }
+  .wym-ilosc { flex-direction: column; margin: 7px 0 7px 7px; }
+  .wym-ilosc > span { flex-direction: column; align-items: center; justify-content: center; gap: 13px; padding: 20px 8px; font-size: 18px; }
+  .wym-ilosc > span:first-child { flex: 1; border-radius: var(--rm) 12px 12px 12px; }
+  .wym-ilosc > span:last-child { border-radius: 12px 12px 12px var(--rm); }
+  .wym-ilosc > span:only-child { border-radius: var(--rm) 12px 12px var(--rm); }
+  .wym-ilosc b { font-size: 104px; font-weight: 300; line-height: .72; letter-spacing: -.02em; }
+  .wym-ilosc > span + span { flex-direction: row; align-items: baseline; gap: 7px; padding: 13px 8px 14px; }
+  .wym-ilosc > span + span b { font-size: 28px; font-weight: 450; line-height: 1; }
+  .wym-pytanie { padding: 24px 32px 0 28px; }
+  .wym-skad, .wym-znaczki { font-size: 17px; }
+  .wym-przod h2 { font-size: 52px; line-height: 1.02; margin-top: 6px; }
+  .wym-przod h2.wym-dlugi { font-size: 42px; }
+  .wym-co { margin-top: 12px; font-size: 24px; }
+  .wym-pod { padding: 14px 32px 24px 28px; font-size: 16.5px; }
+  .wym-tyl.tafla { padding: 18px 17px; }
+  .wym-dwie .wym-poz:not(.wym-zm .wym-poz) { grid-auto-flow: column; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(var(--rz), auto); }
+  .wym-dwie .wym-od-gory::after { display: none; }
+  .wym-szybka { min-height: 78px; border-radius: 18px; }
+  .wym-odkryta::before { border-radius: 18px; }
+  .wym-nr { font-size: 28px; }
+  .wym-nazwa b { font-size: 21px; }
+  .wym-nazwa i { font-size: 21px !important; }
+  .wym-nazwa small { font-size: 17px; }
+  .wym-dwie .wym-nazwa { line-height: 1.2; }
+  .wym-dwie .wym-poz:not(.wym-zm .wym-poz) :is(b, i) { font-size: 20px !important; }
+  .wym-dwie .wym-poz:not(.wym-zm .wym-poz) small { margin-top: 1px; font-size: 16px; line-height: 1.24; }
+  .wym-dwie .wym-poz:not(.wym-zm .wym-poz) .wym-odkryta { padding-block: 3px 4px; }
+  .wym-dwie .wym-poz .wym-nr { font-size: 26px; }
+  /* w jednej kolumnie jest miejsce: większe pismo, łacina obok nazwy */
+  .wym-karta:not(.wym-dwie) .wym-poz:not(.wym-zm .wym-poz) .wym-nazwa :is(b, i) { display: inline; margin-right: 10px; }
+  .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-nazwa b { font-size: 26px; }
+  .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-nazwa i { font-size: 26px !important; }
+  .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-nazwa small { font-size: 19px; margin-top: 4px; }
+  .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-nr { font-size: 36px; }
+  .wym-malo { --wym-numer: 48px; }
+  .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-szybka { min-height: 88px; }
+  .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-odkryta { min-height: 88px; padding-top: 12px; }
+  .wym-zm { padding: 13px 12px 12px; }
+  .wym-zm h3 { font-size: 20px; }
+  .wym-zm .wym-poz { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+  .wym-zm .wym-odkryta + .wym-odkryta::after { display: none; }
+  .wym-zm .wym-szybka { min-height: 58px; }
+  .wym-zm .wym-nr { font-size: 21px; }
+  .wym-zm .wym-nazwa b { font-size: 17px; }
+  .wym-zm .wym-nazwa i { font-size: 17.5px !important; }
+  .wym-zm .wym-nazwa small { font-size: 15.5px; }
+  .wym-dok { left: max(20px, calc(50% - 400px)); right: max(20px, calc(50% - 400px)); bottom: max(18px, env(safe-area-inset-bottom)); border-radius: 40px; }
+  .wym-dok button { min-height: 72px; border-radius: 33px; font-size: 22px; }
+  .wym-dok .koralik { --w: 32px; }
+
+  .wym-wynik { padding-top: 14px; }
+  .wym-bilans-sesji.tafla { display: grid; grid-template-columns: 170px minmax(0, 1fr); min-height: 290px; }
+  .wym-duza b { font-size: 84px; font-weight: 330; }
+  .wym-duza { --napis: 146px; }
+  .wym-duza p { padding-top: 36px; font-size: 17px; }
+  .wym-duza span { margin-top: 12px; }
+  .wym-bilans-sesji > div:last-child { padding: 28px 40px 34px 36px; }
+  .wym-bilans-sesji h2 { font-size: 54px; line-height: 1.02; }
+  .wym-od-razu { font-size: 22px; }
+  .wym-bilans-sesji h3 { font-size: 24px; }
+  .wym-dymek { bottom: calc(126px + env(safe-area-inset-bottom)); font-size: 18px; }
+}
+
+/* ---- tablet poziomo i komputer: lista i przegląd w dwóch kolumnach ---- */
+@media (min-width: 1000px) {
+  .wym-lista .czesci { margin-right: auto; }
+  .wym-do-planu { flex: none; padding: 0 24px 0 20px; }
+  .wym-uklad { grid-template-columns: 340px minmax(0, 1fr); grid-template-rows: auto 1fr; grid-template-areas: 'akcje talie' 'reszta talie'; column-gap: 16px; }
+  .wym-akcje, .wym-reszta { grid-template-columns: minmax(0, 1fr); }
+  .wym-zasady ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .wym-plan-uklad { grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; }
+  .wym-plansze { gap: 14px; }
+  .wym-bok { position: sticky; top: var(--pod-paskiem); gap: 14px; }
+  .wym-wskazana.tafla { display: block; padding: 20px 26px 24px; }
+  .wym-wskazana .przejdz { width: 100%; min-height: 54px; margin-top: 18px; }
+  .wym-bilans { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+}
+
+/* ==== 8. karta obok listy =========================================================================== */
+/* Przód zajmuje całą wysokość ekranu i ma przyciski na dole, więc lista dostaje resztę ekranu i nic jej nie zasłania. */
+@media (min-width: 1000px), (min-width: 600px) and (max-height: 480px) {
+  .wym-ses { --wym-gora: 92px; --wym-dol: 18px; }
+  body.wym-sesja .strona { padding-top: 0; padding-bottom: 18px; }
+  .wym-karta { grid-template-columns: clamp(330px, 31.3vw, 400px) minmax(0, 1fr); gap: 16px; }
+  .wym-przod { position: sticky; top: var(--wym-gora); min-height: calc(100vh - var(--wym-gora) - var(--wym-dol)); min-height: calc(100svh - var(--wym-gora) - var(--wym-dol));
+    display: flex; flex-direction: column; padding: 0 7px 7px; }
+  .wym-pytanie { padding: 24px 21px 0; }
+  .wym-przod h2 { font-size: 50px; }
+  .wym-ilosc { flex-direction: row; margin: auto 0 0; }
+  .wym-ilosc > span:first-child { padding-block: 30px 26px; border-radius: 16px; }
+  .wym-ilosc > span:last-child { border-radius: 16px; }
+  .wym-ilosc > span + span { flex: 0 0 112px; flex-direction: column; align-items: center; justify-content: center; gap: 11px; }
+  .wym-ilosc > span + span b { font-size: 46px; font-weight: 330; line-height: .8; }
+  .wym-ilosc b { font-size: 120px; }
+  .wym-pod { min-height: 102px; padding: 14px 21px 14px; }      /* stała wysokość: liczba nie skacze po odsłonięciu listy */
+  .wym-dok { position: static; gap: 7px; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+  .wym-dok button { min-height: 76px; padding: 4px 8px; border-radius: 23px; font-size: 20px; }
+  .wym-tyl { min-height: 100%; }
+  .wym-dymek { left: calc(50% + 208px); bottom: 28px; }      /* nad listą, obok przycisków */
+  .wym-wynik { max-width: 960px; min-height: calc(100vh - 40px); min-height: calc(100svh - 40px); align-content: center; margin: 0 auto; padding: 18px 0; }
+  .wym-wynik .wym-dok { justify-content: flex-end; }
+  .wym-wynik .wym-dok button { flex: 0 1 auto; min-height: 64px; padding: 4px 30px; border-radius: 32px; }
+}
+@media (min-width: 1000px) and (max-width: 1150px) {
+  .wym-dok button { gap: 8px; font-size: 18px; }
+  .wym-dok .koralik { --w: 27px; }
+}
+@media (min-width: 1000px) and (max-height: 700px) {     /* mniejszy tablet w przeglądarce z paskami */
+  .wym-ilosc b { font-size: 88px; }
+  .wym-ilosc > span:first-child { padding-block: 22px 18px; }
+  .wym-przod h2 { font-size: 42px; }
+  .wym-rada { display: none; }
+}
+
+/* ==== 9. telefon poziomo ============================================================================ */
+@media (max-height: 480px) {
+  .wym-bok { position: static; }
+}
+@media (min-width: 600px) and (max-height: 480px) {
+  .wym-ses { --wym-gora: 62px; --wym-dol: 8px; }
+  .wym-ses .gora { position: sticky; padding-top: 6px; }
+  .wym-ses .pasek { --r: 24px; padding: 3px 6px; margin-bottom: 8px; }
+  .wym-ses .wym-powrot { min-height: 44px; }
+  body.wym-sesja .strona { padding-bottom: 8px; }
+  .wym-karta { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 10px; }
+  .wym-pytanie { padding: 12px 14px 0; }
+  .wym-skad, .wym-pod { display: none; }
+  .wym-przod h2, .wym-przod h2.wym-dlugi { margin: 0; font-size: 27px; }
+  .wym-co { margin-top: 5px; font-size: 17px; }
+  .wym-znaczki { margin-top: 6px; font-size: 14px; }
+  .wym-ilosc { margin-bottom: 7px; }
+  .wym-ilosc > span:first-child, .wym-ilosc > span + span { flex-direction: row; align-items: baseline; justify-content: center; gap: 8px; padding: 10px 8px 12px; font-size: 15px; }
+  .wym-ilosc > span + span { flex: 0 0 auto; padding-inline: 14px; }
+  .wym-ilosc b { font-size: 38px; }
+  .wym-ilosc > span + span b { font-size: 24px; }
+  .wym-ilosc b, .wym-ilosc > span + span b { line-height: 28px; }
+  .wym-dok button { min-height: 52px; font-size: 17px; gap: 8px; }
+  .wym-dok .koralik { --w: 24px; }
+  .wym-dwie .wym-poz:not(.wym-zm .wym-poz) { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .wym-dwie .wym-od-gory::after { display: block; }
+  .wym-karta .wym-poz .wym-szybka, .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-szybka { min-height: 50px; }
+  .wym-malo .wym-poz:not(.wym-zm .wym-poz) .wym-odkryta { min-height: 0; }
+  .wym-tyl.tafla { padding: 12px 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) { .wym-nagroda::after { display: none; } }
