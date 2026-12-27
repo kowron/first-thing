@@ -267,6 +267,8 @@ Gruczoł ma **płat prawy i lewy** (*lobus dexter et sinister*). Z tyłu często
 
 Klinowaty odcinek między cewką a przewodami wytryskowymi to **cieśń**, czyli **węzina gruczołu krokowego** (*isthmus prostatae*), albo **płat środkowy** (*lobus medius*). Łączy on oba płaty z tyłu.
 
+@fig gruczol-krokowy | Gruczoł krokowy (*prostata*) w przekroju pośrodkowym (A) i poprzecznym (B): cewka moczowa, przewody wytryskowe i płat środkowy (*lobus medius*) między nimi.
+
 ### Umocowanie i powięź
 Gruczoł jest silnie umocowany i prawie się nie przesuwa, nawet gdy pęcherz lub odbytnica są mocno wypełnione. Trzymają go:
 

@@ -209,6 +209,8 @@ Noworodek nie ma żadnego zęba ponad dziąsłem, ale w jego szczęce i żuchwie
 
 Zęby wyrzynają się w stałej kolejności, choć czas wyrzynania się każdej pary jest u różnych osób różny. Zęby żuchwy wyrzynają się wcześniej niż odpowiednie zęby szczęki, a u dziewcząt wcześniej niż u chłopców (w uzębieniu stałym średnio o około 4,5 miesiąca). Wymiana zębów trwa na ogół od 7. do 13. roku życia; tylko ząb mądrości wyrzyna się znacznie później.
 
+@fig zeby-mleczne | Uzębienie mleczne od strony powierzchni żucia: kolejność i czas wyrzynania oraz zęby stałe, które zajmą te miejsca.
+
 | Zęby mleczne | Miesiąc życia |
 | siekacze przyśrodkowe | 6–9 |
 | siekacze boczne | 8–11 |

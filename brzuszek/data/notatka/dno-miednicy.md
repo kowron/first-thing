@@ -196,6 +196,8 @@ Przewód moczowo-płciowy przechodzi przez **rozwór moczowo-płciowy** (*hiatus
 ## Mięśnie części płciowych zewnętrznych (s. 405–408, 426)
 Dwa mięśnie krocza, opuszkowo-gąbczasty i kulszowo-jamisty, są związane z zewnętrznymi częściami płciowymi. Dlatego one, a zwłaszcza opuszkowo-gąbczasty, wykazują największe **różnice płciowe** spośród mięśni krocza.
 
+@fig krocze-miesnie | Krocze od dołu: mięśnie powierzchowne u mężczyzny (A) i u kobiety (B) oraz odsłonięta przepona moczowo-płciowa (*diaphragma urogenitale*) u mężczyzny (C).
+
 ### Mięsień opuszkowo-gąbczasty (s. 405–408, 426)
 | Cecha | U mężczyzny | U kobiety |
 | **budowa** | nieparzysty | płaski, z dwóch symetrycznych połów; łączą się one szwem tylko z przodu, za łechtaczką, i z tyłu, w środku ścięgnistym krocza |

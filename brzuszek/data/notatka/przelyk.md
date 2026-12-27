@@ -69,6 +69,8 @@ Mięśniówka przepony tworzy dokoła rozworu przełykowego rodzaj zwieracza. Pr
 ## Budowa ściany (s. 161–165)
 Ściana przełyku ma **trzy warstwy**. Licząc od wewnątrz są to: **błona śluzowa**, **błona mięśniowa** i **błona zewnętrzna**. Między błoną śluzową a mięśniową leży gruba tkanka podśluzowa.
 
+@fig przelyk-sciana | Ściana przełyku na przekroju i jego mięśniówka od tyłu: u góry prążkowana, od rozdwojenia tchawicy w dół tylko gładka.
+
 | Warstwa (od wewnątrz) | Nazwa łacińska | Co trzeba wiedzieć |
 | błona śluzowa | *tunica mucosa* | biaława, gładka, mocna; fałdy podłużne; gruba blaszka mięśniowa błony śluzowej |
 | tkanka podśluzowa | *tela submucosa* | gruba, luźna; gruczoły przełykowe i sploty żylne |
@@ -119,6 +121,8 @@ Mięśniówka przełyku wykonuje **trzecią, przełykową fazę łykania**. Dwie
 **Błona zewnętrzna** (*tunica externa s. adventitia*) to luźna tkanka łączna otaczająca błonę mięśniową, która bez wyraźnej granicy łączy się z tkanką łączną sąsiednich narządów. W niektórych miejscach części piersiowej przełyk jest pokryty z prawej i lewej strony gładką, lśniącą blaszką **opłucnej**. Część brzuszna jest w większości pokryta **otrzewną**.
 
 ## Sąsiedztwo (s. 165–166)
+@fig przelyk-sasiedztwo | Sąsiedztwo przełyku (*oesophagus*) na czterech przekrojach poprzecznych, widok od dołu: część szyjna, piersiowa na dwóch poziomach i brzuszna.
+
 | Część | Z przodu | Z tyłu i z boków |
 | szyjna (od 6. kręgu szyjnego do 2. piersiowego) | tchawica; lewy brzeg przełyku wysuwa się spod niej | z tyłu powięź przedkręgowa, z którą łączy go luźna tkanka łączna; z boków u góry płaty boczne gruczołu tarczowego; tętnice szyjne wspólne – im wyżej, tym dalej od przełyku |
 | piersiowa | do 4. kręgu piersiowego tchawica i początek oskrzela lewego; poniżej rozdwojenia tchawicy – osierdzie | aorta piersiowa – najpierw wzdłuż lewego brzegu, niżej wciska się między przełyk a kręgosłup; na wysokości 4. kręgu z lewej łuk aorty; z tyłu po prawej żyła nieparzysta; z boków częściowo opłucna śródpiersiowa |

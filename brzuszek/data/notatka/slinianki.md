@@ -45,6 +45,8 @@ W głębi dołu przyusznica graniczy z wyrostkiem rylcowatym kości skroniowej i
 ### Torebka i komora przyusznicy
 Przyusznicę obejmuje dość mocna powięź – **torebka**, która ku przodowi przedłuża się na mięsień żwacz (*fascia parotideomasseterica*). Od torebki wnikają w głąb liczne przegrody, dzielące gruczoł na zraziki. Torebka ogranicza **komorę przyusznicy** i łączy się z powięziami sąsiednich mięśni. Na przekroju poziomym komora jest nieregularnie czworokątna.
 
+@fig przyusznica-komora | Komora przyusznicy prawej (*glandula parotis*) w przekroju poziomym, od dołu: część powierzchowna i głęboka, ściany oraz naczynia i nerw w gruczole.
+
 | Ściana komory | Z czym graniczy |
 | przednia | boczna powierzchnia mięśnia żwacza, gałąź żuchwy za nim, tylny brzeg mięśnia skrzydłowego wewnętrznego |
 | tylna | mięsień mostkowo-obojczykowo-sutkowy i tylny brzusiec mięśnia dwubrzuścowego; sięga do wyrostka sutkowatego |

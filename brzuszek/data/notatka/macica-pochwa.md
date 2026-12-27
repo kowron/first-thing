@@ -257,6 +257,8 @@ Granicę między pierwszą a drugą przestrzenią ma stanowić silniejsze pasmo 
 ## Ściana macicy (s. 353–359)
 Ściana macicy ma trzy warstwy. **Tkanki podśluzowej nie ma**, dlatego błona śluzowa przylega bezpośrednio do mięśniówki.
 
+@fig macica-sciana | Ściana macicy: spirale mięśnia macicznego od przodu (w szyjce prawie okrężne) oraz przekroje trzonu i szyjki z trzema warstwami.
+
 | Warstwa (od zewnątrz) | Nazwa łacińska |
 | błona surowicza – omacicze | *tunica serosa* – *perimetrium* |
 | błona mięśniowa – mięsień maciczny | *tunica muscularis* – *myometrium* |

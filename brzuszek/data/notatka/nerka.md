@@ -159,6 +159,8 @@ Umocowanie nie jest bezwzględne. Nerka obniża się przy wdechu i w postawie st
 ## Stosunek do otrzewnej i narządów sąsiednich (s. 185–189)
 Z tyłu obie nerki mają tych samych sąsiadów: przeponę i mięśnie. Z przodu sąsiedzi są po prawej i po lewej inni, a otrzewna pokrywa nerkę tylko częściowo.
 
+@fig nerka-sasiedztwo | Przednie powierzchnie obu nerek od przodu: pola przylegania, z otrzewną (surowicze) i bez otrzewnej (włókniste).
+
 ### Powierzchnia tylna (s. 184–185, 188)
 Mniej więcej górna trzecia część leży na **przeponie** (*area diaphragmatica*), a przez nią sąsiaduje z zachyłkiem żebrowo-przeponowym opłucnej. Poniżej nerka przylega do mięśni trzema podłużnymi pasami, od strony przyśrodkowej ku bokowi:
 

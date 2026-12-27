@@ -80,6 +80,8 @@ Powierzchnia dolna trzonu, pokryta otrzewną, przylega do zgięcia dwunastniczo-
 ## Przewody trzustki (s. 340–342)
 Trzustka ma dwa przewody, które odprowadzają sok trzustkowy do części zstępującej dwunastnicy: główny przewód trzustkowy i przewód trzustkowy dodatkowy.
 
+@fig trzustka-przewody | Przewody trzustki od przodu; niżej dwa sposoby ujścia na brodawce dwunastnicy większej w przekroju podłużnym przez ścianę jelita.
+
 ### Przewód trzustkowy
 **Przewód trzustkowy** (*ductus pancreaticus s. Wirsungi*) zaczyna się w ogonie z połączenia mniejszych przewodzików. Biegnie zygzakowato w stronę prawą wzdłuż długiej osi narządu, nieco bliżej powierzchni tylnej, i po drodze przyjmuje liczne drobniejsze przewody. Na poziomie szyjki kieruje się ku dołowi, do tyłu i na prawo. W głowie zbliża się do przewodu żółciowego wspólnego i przebija ścianę dwunastnicy. Jego grubość wzrasta od około 2 mm na początku do około 4 mm u końca; w samym przejściu przez ścianę dwunastnicy przewód bardzo się zwęża.
 
@@ -119,6 +121,8 @@ Fermenty trzustki to przede wszystkim **trypsyna**, trawiąca białka, **amylaza
 >! [Hormony trzustki u Bochenka] Bochenek (wyd. 1955) podaje tylko jeden hormon trzustki – insulinę. O komórkach A pisze, że ich czynność nie jest dostatecznie wyjaśniona; przypuszcza, że wydzielają hormon o działaniu odmiennym od insuliny, być może przeciwnym. Innych hormonów trzustki nie wymienia (s. 345–346).
 
 ## Naczynia trzustki (s. 346; t. V, s. 375–379, 382, 538–542)
+@fig trzustka-naczynia | Naczynia trzustki: od przodu tętnice z pnia trzewnego i z krezkowej górnej, od tyłu żyły, które oddają krew do żyły wrotnej (*v. portae*).
+
 ### Tętnice
 **Głowę trzustki** zaopatrują dwie tętnice:
 

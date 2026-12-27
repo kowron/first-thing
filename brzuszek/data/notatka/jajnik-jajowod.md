@@ -64,6 +64,8 @@ Osie obu jajników zbiegają się ku dołowi, do przodu i przyśrodkowo. Tak jes
 ## Umocowanie jajnika (s. 316–318)
 Jajnik wisi na trzech pasmach, a wszystkie wiążą się z **więzadłem szerokim macicy** (*lig. latum uteri*). Jest to fałd otrzewnej, który rozpina się czołowo od brzegu macicy do ściany miednicy małej i ma dwie blaszki, przednią i tylną.
 
+@fig jajnik-umocowanie | Prawy jajnik na ścianie miednicy, od środka: u góry więzadła i krezka (*mesovarium*), u dołu dołek jajnikowy (*fossa ovarica*) i jego sąsiedzi.
+
 | Pasmo | Łączy jajnik z | Stosunek do więzadła szerokiego |
 | więzadło właściwe | macicą | biegnie między jego blaszkami |
 | krezka jajnika | więzadłem szerokim | jest wypukleniem jego blaszki tylnej |

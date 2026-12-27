@@ -140,6 +140,8 @@ Jelito krezkowe jest przytwierdzone bezpośrednio do tylnej ściany brzucha tylk
 ## Krezka i ruchomość (s. 255–256)
 Jelito czcze i kręte są zawieszone na **krezce** (*mesenterium*). Jej **nasada**, czyli korzeń (*radix mesenterii*), przyczepia się do tylnej ściany brzucha i biegnie skośnie z góry i od strony lewej – ku dołowi i w prawo. Zaczyna się przy zgięciu dwunastniczo-jelitowym na lewym obwodzie 2. kręgu lędźwiowego, a kończy na wysokości prawego stawu krzyżowo-biodrowego albo w prawym dole biodrowym, przy przejściu jelita krętego w jelito grube.
 
+@fig krezka-uchylek | Krezka jelita cienkiego od przodu: nasada i to, co krzyżuje, wachlarz pętli oraz uchyłek krętniczy Meckela na brzegu wolnym jelita.
+
 Skośna linia nasady krzyżuje kolejno:
 
 - część wstępującą dwunastnicy (w większości przypadków),

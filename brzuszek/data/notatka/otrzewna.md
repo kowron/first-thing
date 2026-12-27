@@ -132,6 +132,8 @@ Po ukończeniu rozwoju krezkę zachowują: żołądek, jelito czcze i kręte, ok
 
 W sieci mniejszej odróżnia się dwa więzadła. Podział według budowy tkankowej daje trzy części: górną – zbitą, środkową – wiotką (obie należą do więzadła wątrobno-żołądkowego) i dolną – grubą (więzadło wątrobno-dwunastnicze).
 
+@fig siec-mniejsza | Sieć mniejsza (*omentum minus*) od przodu przy uniesionej wątrobie: dwa więzadła i wejście do torby sieciowej; niżej otwór sieciowy widziany od prawej.
+
 **Więzadło wątrobno-żołądkowe** (*lig. hepatogastricum*) jest częścią górną i większą. Jego odcinek górny, bardziej zbity (*pars densa*), dochodzi do części brzusznej przełyku i górnej części krzywizny mniejszej; część dochodzącą do przełyku nazywa się więzadłem wątrobno-przełykowym (*lig. hepatooesophageum*). Odcinek dolny, sąsiadujący z więzadłem wątrobno-dwunastniczym, dochodzi do dalszej części krzywizny mniejszej i jest szczególnie wiotki (*pars flaccida*); prześwieca przez niego płat ogoniasty wątroby i guz sieciowy trzustki.
 
 **Więzadło wątrobno-dwunastnicze** (*lig. hepatoduodenale*) jest częścią dolną, mniejszą; biegnie od wnęki wątroby do części górnej dwunastnicy. Jest grube i kończy się po stronie prawej i od dołu wolnym, wklęsłym brzegiem, który ogranicza od przodu otwór sieciowy. Biegną w nim, otoczone tkanką łączną, wszystkie twory, które wchodzą do wnęki wątroby i z niej wychodzą: **przewód żółciowy wspólny po stronie prawej, tętnica wątrobowa właściwa (w t. III: tętnica wątrobna) po stronie lewej, a żyła wrotna między nimi i nieco ku tyłowi**. Tętnicy towarzyszą nerwy i naczynia chłonne.

@@ -145,6 +145,8 @@ Więzadła żołądka to fałdy otrzewnej, które łączą go z sąsiednimi narz
 ## Budowa ściany (s. 231–239)
 Ściana żołądka ma grubość około **2–3 mm**: jest cieńsza niż ściana przełyku, a grubsza niż ściana jelita. Składa się z trzech błon, licząc od wewnątrz: **błony śluzowej**, **błony mięśniowej** i **błony surowiczej**.
 
+@fig zoladek-sciana | Żołądek od przodu: trzy warstwy mięśniówki odsłonięte kolejno oraz błona śluzowa z fałdami, drogą żołądkową i odźwiernikiem.
+
 ### Błona surowicza
 **Błona surowicza** (*tunica serosa*) pokrywa żołądek od zewnątrz. Jest gładka i lśniąca i odpowiada otrzewnej trzewnej. Na ogół jest ściśle zrośnięta z błoną mięśniową; luźniej łączy się z nią tylko wzdłuż krzywizn, gdzie przechodzi w krezki.
 
