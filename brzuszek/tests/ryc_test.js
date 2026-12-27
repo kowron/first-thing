@@ -1,7 +1,7 @@
-// Powiększanie rycin w Notatkach: node tests/ryc_test.js [KATALOG_STRONY] [tab-poziomo,tab-pionowo,telefon,komputer,ramka]
-// Dotyk (jeden i dwa palce) idzie przez CDP, jak z prawdziwego ekranu. „ramka” = dział w ramce z innego adresu (tak działa Ciałko), z powiększoną całą stroną.
+// Ryciny w Notatkach (dotyk: zwykły obrazek, dwa palce powiększają całą stronę; mysz: przeglądarka rycin): node tests/ryc_test.js [KATALOG_STRONY] [tab-poziomo,tab-pionowo,telefon,komputer,hybryda,ramka]
+// Dotyk (jeden i dwa palce) idzie przez CDP, jak z prawdziwego ekranu. „ramka” = dział w ramce z innego adresu (tak działa Ciałko).
 const {chromium} = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
-const site = path.resolve(process.argv[2] || 'site'), co = (process.argv[3] || 'tab-poziomo,tab-pionowo,telefon,komputer,ramka').split(',');
+const site = path.resolve(process.argv[2] || 'site'), co = (process.argv[3] || 'tab-poziomo,tab-pionowo,telefon,komputer,hybryda,ramka').split(',');
 let zle = 0; const ok = (c, m) => { console.log((c ? '  ok  ' : '  ZLE ') + m); if (!c) zle++; };
 const TYP = {'.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml'};
 const serwer = f => new Promise(r => { const s = http.createServer((q, o) => { const u = decodeURIComponent(q.url.split(/[?#]/)[0]), t = f && f(u); if (t) { o.setHeader('content-type', 'text/html'); return o.end(t); }
@@ -18,70 +18,79 @@ const spokoj = async f => { let a = '', n = 0, s; for (let i = 0; i < 80 && n < 
 const palce = cdp => async (typ, L) => cdp.send('Input.dispatchTouchEvent', {type: typ, touchPoints: L.map((q, i) => ({x: q[0], y: q[1], id: i + 1}))});
 const czekaj = async (f, w, ms = 1500) => { const t = Date.now(); while (Date.now() - t < ms) { if ((await stan(f)).open === w) return true; await new Promise(r => setTimeout(r, 40)); } return false; };
 
-async function dotyk(b, adres, W, H) {
+const FIG = '#nf-gardlo-lykanie .ntfig-b';
+// co widać na rycinach: touch-action, plakietka „powiększ”, kursor, rola przycisku
+const wyglad = f => f.evaluate(() => [...document.querySelectorAll('.ntfig:not(.ph) .ntfig-b')].map(b => { const z = b.querySelector('.ntfig-z'), ta = []; for (let e = b.querySelector('svg') || b; e; e = e.parentElement) ta.push(getComputedStyle(e).touchAction);
+  return {ta: ta.every(x => x === 'auto'), plak: !!z && z.getClientRects().length > 0, kur: getComputedStyle(b).cursor, rola: b.hasAttribute('role') || b.hasAttribute('tabindex') || b.hasAttribute('title')}; }));
+// gest dwóch palców (zdarzenia dotyku przez CDP; gest rozpoznaje i stronę powiększa sama przeglądarka): strona ma się powiększyć i wrócić, rycina ma zostać w tekście. p = cała strona, f = dział (strona albo ramka)
+// Input.synthesizePinchGesture się tu nie nadaje: z dotykiem nie powiększa w Chromium bez okna nawet zwykłego tekstu, a jako gładzik pomija touch-action.
+async function gest(p, f, ruch, x, y, co) {
+  const sk = () => p.evaluate(() => visualViewport.scale), d = 180; /* od razu szeroko: gest liczy się w Chromium dopiero od ok. 170 px między palcami */ await ruch([[x - 95, y], [x + 95, y]], [[x - d, y], [x + d, y]]); const z = await sk(), o1 = (await stan(f)).open;
+  let w = z; for (let i = 0; i < 4 && w > 1.001; i++) { await ruch([[x - 130, y], [x + 130, y]], [[x - 20, y], [x + 20, y]]); w = await sk(); }
+  ok(z > 1.3 && Math.abs(w - 1) < .01 && !o1 && !(await stan(f)).open, co + ': dwa palce powiększają stronę (' + z.toFixed(2) + '×) i oddalają z powrotem (' + w.toFixed(2) + '×), nic się nie otwiera'); return z; }
+
+async function dotyk(b, adres, W, H, ram) { // ram = adres strony z ramką
   const c = await b.newContext({viewport: {width: W, height: H}, hasTouch: true, isMobile: true, deviceScaleFactor: 2}); await c.addInitScript(JEZ);
-  const p = await c.newPage(), er = []; p.on('pageerror', e => er.push(e.message)); await p.goto(adres); await p.waitForTimeout(500);
-  const T = palce(await c.newCDPSession(p)), cx = W / 2, cy = H / 2, stuk = async (x, y) => { await T('touchStart', [[x, y]]); await T('touchEnd', []); };
-  const ruch = async (a, z, n = 14) => { await T('touchStart', a.slice(0, 1)); if (a[1]) await T('touchStart', a); for (let i = 1; i <= n; i++) { await T('touchMove', a.map((q, j) => [q[0] + (z[j][0] - q[0]) * i / n, q[1] + (z[j][1] - q[1]) * i / n])); await p.waitForTimeout(12); } };
-  for (const [ch, fig] of [['gardlo', 'gardlo-lykanie'], ['slinianki', 'slinianki-polozenie'], ['zoladek', 'zoladek-wiezadla'], ['przewod-ogolnie', null]]) {
-    let id = fig; if (!id) { await p.evaluate(h => { location.hash = h; }, '#notatki/' + ch); await p.waitForSelector('.ntfig .ntfig-b>svg'); id = await p.evaluate(() => { const L = [...document.querySelectorAll('.ntfig:not(.ph)')]; return L[L.length - 1].id.slice(3); }); }
-    console.log(' ' + ch + ' / ' + id); await otworzRozdz(p, p, ch, id); const s0 = await stan(p);
-    const bb = await p.locator('#nf-' + id + ' .ntfig-b').boundingBox(), sx = bb.x + bb.width / 2, sy = Math.max(100, Math.min(H - 100, bb.y + bb.height / 2)), otw = async () => { await stuk(sx, sy); return czekaj(p, true); };
-    ok(await otw(), 'stuknięcie otwiera (scrollY ' + Math.round(s0.y) + ')'); let s = await stan(p);
-    ok(s.gora && s.x.w >= 44 && s.x.h >= 44 && s.x.x >= 0 && s.x.x + s.x.w <= W && s.x.y >= 0, '✕ na wierzchu, ' + s.x.w + ' px');
-    // rozsunięcie palców przybliża w miejscu palców, układ się nie przelicza (stały rozmiar bazowy)
-    const px = cx - 30, py = cy + 40; await ruch([[px - 40, py], [px + 40, py]], [[px - 130, py], [px + 130, py]]); const w1 = await spokoj(p); await T('touchEnd', []);
-    const u0 = (px - s.r.x) / s.r.w, v0 = (py - s.r.y) / s.r.h, u1 = (px - w1.r.x) / w1.r.w, v1 = (py - w1.r.y) / w1.r.h, bl = Math.hypot((u1 - u0) * w1.r.w, (v1 - v0) * w1.r.h);
-    ok(w1.r.w / s.r.w > 2.9 && w1.r.w / s.r.w < 3.6, 'rozsunięcie palców przybliża (' + (w1.r.w / s.r.w).toFixed(2) + '×)'); ok(bl < 12, 'przybliża w miejscu palców (odchyłka ' + bl.toFixed(1) + ' px)');
-    ok(w1.baza === s.baza, 'przybliżanie samym transform'); ok((await p.evaluate(() => visualViewport.scale)) === 1, 'strona się przy tym nie powiększa');
-    s = await spokoj(p); await ruch([[cx, cy]], [[cx - 70, cy - 90]]); const w2 = await spokoj(p); await T('touchEnd', []);
-    ok(Math.abs(w2.r.x - s.r.x + 70) < 3 && Math.abs(w2.r.y - s.r.y + 90) < 3, 'jeden palec przesuwa za palcem (' + Math.round(w2.r.x - s.r.x) + ', ' + Math.round(w2.r.y - s.r.y) + ')');
-    await ruch([[cx - 160, cy], [cx + 160, cy]], [[cx - 15, cy], [cx + 15, cy]]); await T('touchEnd', []); s = await spokoj(p);
-    ok(s.open && s.r.w <= W + 1 && s.r.h <= H + 1, 'zsunięcie palców oddala do całej ryciny');
-    ok(Math.abs(s.y - s0.y) < 1, 'strona pod spodem stoi');
-    await p.touchscreen.tap(W - s.x.w / 2 - 12, s.x.y + s.x.h / 2); ok(await czekaj(p, false), '✕ zamyka'); s = await spokoj(p); ok(Math.abs(s.y - s0.y) < 1 && s.hash === s0.hash && !/ryc/.test(s.st), 'to samo miejsce notatek i ten sam adres po ✕');
-    // dwukrotne stuknięcie
-    await otw(); await p.waitForTimeout(450); s = await spokoj(p); const d2 = async () => { await stuk(cx, cy); await p.waitForTimeout(40); await stuk(cx, cy); await p.waitForTimeout(600); }; const f0 = Math.min(W / s.r.w, H / s.r.h) * s.r.w;
-    await d2(); const a1 = await spokoj(p); ok(a1.r.w > s.r.w * 2.2, 'dwa stuknięcia przybliżają (' + (a1.r.w / s.r.w).toFixed(2) + '×)'); await d2(); s = await spokoj(p); ok(s.open && Math.abs(s.r.w - f0) < 2, 'drugie dwa wracają do całości');
-    // poza ryciną
-    s = await stan(p); const wol = [[s.r.x / 2, cy, s.r.x], [cx, s.r.y / 2, s.r.y]].sort((a, z) => z[2] - a[2])[0];
-    if (wol[2] > 6) { await stuk(wol[0], wol[1]); ok(await czekaj(p, false), 'stuknięcie poza ryciną zamyka'); s = await spokoj(p); ok(Math.abs(s.y - s0.y) < 1 && !s.open, 'to samo miejsce notatek'); } else { ok(false, 'brak miejsca obok ryciny'); }
-    await otw(); await p.keyboard.press('Escape'); ok(await czekaj(p, false), 'Escape zamyka'); await p.waitForTimeout(250); ok(Math.abs((await stan(p)).y - s0.y) < 1, 'to samo miejsce notatek po Escape');
-    await otw(); await p.goBack({waitUntil: 'commit'}).catch(() => 0); ok(await czekaj(p, false), '„wstecz” zamyka rycinę'); s = await stan(p); ok(Math.abs(s.y - s0.y) < 1 && s.hash === s0.hash, '„wstecz” zostaje w tym samym miejscu notatek');
-    // szybkie zamknięcie i ponowne otwarcie; rozsunięcie palców wprost na rycinie w notatce
-    await otw(); await p.evaluate(q => { document.querySelector('.fzv-x').click(); document.querySelector('#nf-' + q + ' .ntfig-b').click(); }, id); ok(await czekaj(p, true), 'od razu po zamknięciu otwiera się znowu'); await p.waitForTimeout(500); ok((await stan(p)).open, '…i zostaje otwarta');
-    await p.keyboard.press('Escape'); await p.waitForTimeout(350); await ruch([[sx - 25, sy], [sx + 25, sy]], [[sx - 90, sy], [sx + 90, sy]]); await T('touchEnd', []); await p.waitForTimeout(350); s = await stan(p);
-    ok(s.open && (await p.evaluate(() => visualViewport.scale)) === 1, 'rozsunięcie palców na rycinie w notatce otwiera ją zamiast powiększać stronę'); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
-    const y1 = (await stan(p)).y; await ruch([[sx, sy + 60]], [[sx, sy - 140]]); await T('touchEnd', []); await p.waitForTimeout(500); ok((await stan(p)).y > y1 + 60 && !(await stan(p)).open, 'przewijanie notatek palcem po rycinie działa'); }
+  const p = await c.newPage(), er = []; p.on('pageerror', e => er.push(e.message)); await p.goto(ram || adres); await p.waitForTimeout(ram ? 1200 : 500);
+  const f = ram ? p.frames().find(x => /index\.html/.test(x.url())) : p, dy = ram ? 50 : 0, cdp = await c.newCDPSession(p), T = palce(cdp), h0 = await p.evaluate(() => history.length);
+  // miejsca palców na szkle: CDP mnoży podane punkty przez powiększenie strony, więc trzeba je przez nie podzielić
+  const ruch = async (a, z, n = 14) => { const S = async (t, L) => { const q = await p.evaluate(() => visualViewport.scale); await T(t, L.map(v => [v[0] / q, v[1] / q])); };
+    await S('touchStart', a.slice(0, 1)); if (a[1]) await S('touchStart', a); for (let i = 1; i <= n; i++) { await S('touchMove', a.map((q, j) => [q[0] + (z[j][0] - q[0]) * i / n, q[1] + (z[j][1] - q[1]) * i / n])); await p.waitForTimeout(30); } await T('touchEnd', []); await p.waitForTimeout(400); };
+  for (const [ch, id] of ram ? [['gardlo', 'gardlo-lykanie']] : [['gardlo', 'gardlo-lykanie'], ['slinianki', 'slinianki-polozenie'], ['zoladek', 'zoladek-wiezadla']]) {
+    console.log(' ' + ch + ' / ' + id); await otworzRozdz(p, f, ch, id); const s0 = await stan(f), u0 = p.url();
+    const bb = await f.evaluate(q => { const r = document.querySelector('#nf-' + q + ' .ntfig-b').getBoundingClientRect(); return {x: r.x + r.width / 2, y: r.y + r.height / 2}; }, id), sx = bb.x, sy = Math.max(120, Math.min(H - 120, bb.y + dy));
+    const wyg = await wyglad(f); ok(wyg.length && wyg.every(w => w.ta), 'touch-action „auto” na ' + wyg.length + ' rycinach i wszystkim nad nimi'); ok(wyg.every(w => !w.plak && !w.rola && w.kur !== 'zoom-in'), 'bez plakietki „powiększ”, roli przycisku, podpowiedzi i lupy');
+    const zr = await gest(p, f, ruch, sx, sy, 'rycina'); const sg = await stan(f); ok(p.url() === u0 && sg.hash === s0.hash, 'adres po geście bez zmian');
+    // ten sam gest na tekście: ma dać to samo powiększenie
+    await f.evaluate(q => { const t = [...document.querySelectorAll('.nts .ntb')].find(e => e.getBoundingClientRect().height > 40 && !e.querySelector('.ntfig')); t.scrollIntoView({block: 'center', behavior: 'instant'}); }, id); await p.waitForTimeout(300); const zt = await gest(p, f, ruch, sx, H / 2, 'tekst');
+    ok(zr < 4.5 && zt < 4.5 && Math.abs(zr - zt) < zt * .2, 'rycina i tekst powiększają się tak samo'); await f.evaluate(y => scrollTo({top: y, behavior: 'instant'}), s0.y); await p.waitForTimeout(300);
+    // dowód, że palec trafia w rycinę, a nie obok
+    await f.evaluate(() => { window.__traf = 0; if (!window.__sl) { window.__sl = 1; document.addEventListener('click', e => { if (e.target.closest('.ntfig-b')) window.__traf++; }, true); } });
+    const stuk = async () => { await T('touchStart', [[sx, sy]]); await T('touchEnd', []); };
+    await stuk(); await p.waitForTimeout(450); ok(await f.evaluate(() => window.__traf) === 1 && !(await stan(f)).open, 'stuknięcie w rycinę nic nie otwiera');
+    await stuk(); await p.waitForTimeout(60); await stuk(); await p.waitForTimeout(600); ok(!(await stan(f)).open, 'dwa szybkie stuknięcia też nie');
+    const s1 = await stan(f); ok(p.url() === u0 && s1.hash === s0.hash && !/ryc/.test(s1.st) && await p.evaluate(() => history.length) <= h0 + (ram ? 1 : 3), 'adres i historia bez zmian');
+    await ruch([[sx, sy + 60]], [[sx, sy - 140]]); const s2 = await stan(f); ok(s2.y > s1.y + 60 && !s2.open, 'jeden palec na rycinie przewija notatki'); }
+  // próba kontrolna: ze starym touch-action ten sam gest strony nie powiększa, więc test naprawdę sprawdza, komu przeglądarka oddaje palce
+  if (!ram) { await otworzRozdz(p, f, 'gardlo', 'gardlo-lykanie'); await p.addStyleTag({content: '.ntfig-b{touch-action:pan-x pan-y!important}'}); await p.waitForTimeout(300); await ruch([[W / 2 - 25, H / 2], [W / 2 + 25, H / 2]], [[W / 2 - 70, H / 2], [W / 2 + 70, H / 2]]); ok(await p.evaluate(() => visualViewport.scale) === 1, 'próba kontrolna: blokada gestu jest w teście widoczna'); }
   ok(!er.length, 'bez błędów JS ' + er.slice(0, 2)); await c.close(); }
+
+// laptop z ekranem dotykowym: mysz otwiera, palec i rysik nie
+async function hybryda(b, adres) { // bez hasTouch: Playwright udaje wtedy tablet; palce z CDP działają i tak
+  const c = await b.newContext({viewport: {width: 1280, height: 800}}); await c.addInitScript(JEZ); const p = await c.newPage(); await p.goto(adres); await otworzRozdz(p, p, 'gardlo', 'gardlo-lykanie');
+  const bb = await p.locator(FIG).boundingBox(), x = bb.x + bb.width / 2, cdp = await c.newCDPSession(p), T = palce(cdp), pl = async () => (await wyglad(p)).every(w => w.plak && w.rola);
+  ok(await p.evaluate(() => matchMedia('(hover:hover) and (pointer:fine)').matches) && await pl(), 'mysz jako główny wskaźnik, plakietka jest');
+  await T('touchStart', [[x, 400]]); await T('touchEnd', []); await p.waitForTimeout(500); ok(!(await stan(p)).open && !(await pl()), 'palec nie otwiera, plakietka znika');
+  await p.mouse.click(x, 400); ok(await czekaj(p, true), 'mysz zaraz po palcu otwiera'); let s = await spokoj(p); await T('touchStart', [[600, 400], [680, 400]]); for (let i = 1; i <= 10; i++) { await T('touchMove', [[600 - 8 * i, 400], [680 + 8 * i, 400]]); await p.waitForTimeout(15); } await T('touchEnd', []);
+  const t = await spokoj(p); ok(t.r.w > s.r.w * 2, 'w otwartej rycinie palce nadal przybliżają'); await p.mouse.click(s.x.x + 20, s.x.y + 20); ok(await czekaj(p, false), '✕ zamyka'); await p.waitForTimeout(400);
+  const M = (type, o) => cdp.send('Input.dispatchMouseEvent', {type, x, y: 400, pointerType: 'pen', button: 'left', clickCount: 1, ...o}); await M('mousePressed', {buttons: 1}); await M('mouseReleased', {}); await p.waitForTimeout(500); ok(!(await stan(p)).open, 'rysik nie otwiera');
+  await p.mouse.move(x, 380); ok(await pl(), 'ruch myszy przywraca plakietkę'); await c.close(); }
 
 async function komputer(b, adres) {
   const p = await b.newPage({viewport: {width: 1280, height: 900}}), er = []; await p.addInitScript(JEZ); p.on('pageerror', e => er.push(e.message)); await p.goto(adres);
   await otworzRozdz(p, p, 'gardlo', 'gardlo-lykanie'); const s0 = await stan(p), bb = await p.locator('#nf-gardlo-lykanie .ntfig-b').boundingBox(), otw = async () => { await p.mouse.click(bb.x + bb.width / 2, 450); return czekaj(p, true); };
+  ok((await wyglad(p)).every(w => w.plak && w.rola && w.kur === 'zoom-in'), 'plakietka, lupa i rola przycisku są');
   const sz = () => p.evaluate(() => document.querySelector('.ntfig').getBoundingClientRect().width), w0 = await sz(); ok(await otw(), 'kliknięcie otwiera'); await spokoj(p); ok(Math.abs(await sz() - w0) < 1, 'tekst pod spodem się nie przełamuje'); let s = await stan(p); ok(s.gora, '✕ na wierzchu');
   await p.mouse.move(700, 300); await p.mouse.wheel(0, -900); let t = await spokoj(p); ok(t.r.w > s.r.w * 1.7 && Math.abs((700 - t.r.x) / t.r.w - (700 - s.r.x) / s.r.w) < .02, 'kółko przybliża w miejscu kursora');
   await p.mouse.down(); await p.mouse.move(640, 260, {steps: 6}); await spokoj(p); await p.mouse.up(); s = await spokoj(p); ok(Math.abs(s.r.x - t.r.x + 60) < 3 && Math.abs(s.r.y - t.r.y + 40) < 3 && s.open, 'przeciąganie przesuwa');
   await p.click('.fzv-bar [data-z="+"]'); t = await spokoj(p); ok(Math.abs(t.r.w / s.r.w - 1.5) < .02, '„+” przybliża'); await p.click('.fzv-bar [data-z="0"]'); s = await spokoj(p); ok(s.r.h <= 901, '„dopasuj” pokazuje całość');
   await p.setViewportSize({width: 900, height: 700}); s = await spokoj(p); ok(s.r.h <= 701 && Math.abs(s.r.x + s.r.w / 2 - 450) < 12, 'zmiana rozmiaru okna: rycina znów na środku'); await p.setViewportSize({width: 1280, height: 900}); await p.waitForTimeout(300);
   await p.mouse.click(60, 450); ok(await czekaj(p, false), 'kliknięcie poza ryciną zamyka'); await p.waitForTimeout(200); ok(Math.abs((await stan(p)).y - s0.y) < 1, 'to samo miejsce notatek');
-  await p.focus('#nf-gardlo-lykanie .ntfig-b'); await p.keyboard.press('Enter'); ok(await czekaj(p, true), 'Enter otwiera'); await p.keyboard.press('Escape'); ok(await czekaj(p, false), 'Escape zamyka'); ok(!er.length, 'bez błędów JS ' + er.slice(0, 2)); await p.close(); }
+  await p.focus('#nf-gardlo-lykanie .ntfig-b'); await p.keyboard.press('Enter'); ok(await czekaj(p, true), 'Enter otwiera'); await p.keyboard.press('Escape'); ok(await czekaj(p, false), 'Escape zamyka'); await p.waitForTimeout(500);
+  await p.focus(FIG); await p.keyboard.press(' '); ok(await czekaj(p, true), 'spacja otwiera'); await p.click('.fzv-x'); ok(await czekaj(p, false), '✕ zamyka'); await p.waitForTimeout(500); ok((await stan(p)).hash === s0.hash, 'ten sam adres');
+  await otw(); await p.goBack({waitUntil: 'commit'}).catch(() => 0); ok(await czekaj(p, false) && (await stan(p)).hash === s0.hash, '„wstecz” zamyka rycinę i zostaje w notatkach'); ok(!er.length, 'bez błędów JS ' + er.slice(0, 2)); await p.close(); }
 
-async function ramka(port, W, H) { // osobna przeglądarka: ramka z innego adresu w osobnym procesie, jak na prawdziwej stronie
-  const b = await chromium.launch({args: ['--site-per-process']}), s2 = await serwer(u => u === '/r' && '<!DOCTYPE html><meta name=viewport content="width=device-width,initial-scale=1"><style>html,body{margin:0;height:100%;overflow:hidden}iframe{border:0;display:block;margin-top:50px;width:100%;height:calc(100% - 50px)}</style><iframe src="http://localhost:' + port + '/index.html"></iframe>');
-  const c = await b.newContext({viewport: {width: W, height: H}, hasTouch: true, isMobile: true, deviceScaleFactor: 2}); await c.addInitScript(JEZ); const p = await c.newPage(); await p.goto('http://127.0.0.1:' + s2.address().port + '/r'); await p.waitForTimeout(1200);
-  const f = p.frames().find(x => /index\.html/.test(x.url())), T = palce(await c.newCDPSession(p)), skala = () => p.evaluate(() => visualViewport.scale); await otworzRozdz(p, f, 'gardlo', 'gardlo-lykanie');
-  const ruch = async (a, z) => { await T('touchStart', a.slice(0, 1)); if (a[1]) await T('touchStart', a); for (let i = 1; i <= 14; i++) { await T('touchMove', a.map((q, j) => [q[0] + (z[j][0] - q[0]) * i / 14, q[1] + (z[j][1] - q[1]) * i / 14])); await p.waitForTimeout(16); } await T('touchEnd', []); await p.waitForTimeout(500); }, szer = (d0, d1, y = H / 2) => ruch([[W / 2 - d0, y], [W / 2 + d0, y]], [[W / 2 - d1, y], [W / 2 + d1, y]]);
-  await ruch([[W / 2, H / 2]], [[W / 2, H / 2 + 60]]);       // zwykłe przewinięcie, jak przy czytaniu
-  await szer(40, 110); ok((await stan(f)).open && await skala() === 1, 'ramka: rozsunięcie na rycinie otwiera ją, strona się nie powiększa'); await f.evaluate(() => document.querySelector('.fzv-x').click()); await p.waitForTimeout(400);
-  // powiększona cała strona: dwa palce na tekście, potem stuknięcie w rycinę
-  const yT = await f.evaluate(() => { scrollTo(0, scrollY - (innerHeight * .75 - document.querySelector('#nf-gardlo-lykanie').getBoundingClientRect().top)); return innerHeight * .3 + 50; }); await p.waitForTimeout(500); await szer(40, 100, yT); const z = await skala(); ok(z > 1.5, 'ramka: dwa palce na tekście powiększają stronę (' + z.toFixed(1) + '×)');
-  await f.evaluate(() => document.querySelector('#nf-gardlo-lykanie .ntfig-b').click()); await p.waitForTimeout(500); ok((await stan(f)).open, 'ramka: rycina otwarta na powiększonej stronie');
-  for (let i = 0; i < 3 && await skala() > 1.05; i++) await szer(150, 20); ok(await skala() < 1.05, 'ramka: zsunięcie palców oddala stronę (' + (await skala()).toFixed(2) + '×), nie ma pułapki');
-  let s = await stan(f); await szer(40, 120); let t = await stan(f); ok(t.r.w > s.r.w * 2.4 && await skala() < 1.05, 'ramka: potem palce znów przybliżają rycinę'); await p.touchscreen.tap(s.x.x + 23, s.x.y + 73); ok(await czekaj(f, false), 'ramka: ✕ zamyka');
-  await f.evaluate(() => document.querySelector('#nf-gardlo-lykanie .ntfig-b').click()); await czekaj(f, true); await p.goBack({waitUntil: 'commit'}).catch(() => 0); ok(await czekaj(f, false) && /\/r$/.test(p.url()), 'ramka: „wstecz” zamyka rycinę i zostaje na stronie'); await b.close(); s2.close(); }
+// osobna przeglądarka: ramka z innego adresu w osobnym procesie, jak na prawdziwej stronie
+async function ramka(port, W, H) {
+  const b = await chromium.launch({args: ['--site-per-process']}), s2 = await serwer(u => u === '/r' && '<!DOCTYPE html><meta name=viewport content="width=device-width,initial-scale=1"><style>html,body{margin:0;height:100%;overflow:hidden}iframe{border:0;display:block;margin-top:50px;width:100%;height:calc(100% - 50px)}</style><iframe src="http://localhost:' + port + '/index.html"></iframe>'), ad = 'http://127.0.0.1:' + s2.address().port + '/r';
+  await dotyk(b, null, W, H, ad);
+  if (W > 1000) { const p = await b.newPage({viewport: {width: W, height: H}}); await p.addInitScript(JEZ); await p.goto(ad); await p.waitForTimeout(1200); const f = p.frames().find(x => /index\.html/.test(x.url())); await otworzRozdz(p, f, 'gardlo', 'gardlo-lykanie');
+    await f.click(FIG); ok(await czekaj(f, true), 'mysz w ramce otwiera rycinę'); await p.keyboard.press('Escape'); ok(await czekaj(f, false), 'Escape w ramce zamyka'); }
+  await b.close(); s2.close(); }
 
 (async () => { const s = await serwer(), port = s.address().port, adres = 'http://127.0.0.1:' + port + '/index.html', b = await chromium.launch();
   for (const [n, W, H] of [['tab-poziomo', 1280, 800], ['tab-pionowo', 800, 1280], ['telefon', 390, 844]]) if (co.includes(n)) { console.log('== ' + n + ' ' + W + '×' + H); await dotyk(b, adres, W, H); }
   if (co.includes('komputer')) { console.log('== komputer'); await komputer(b, adres); }
-  if (co.includes('ramka')) for (const [W, H] of [[1280, 800], [390, 844]]) { console.log('== ramka ' + W + '×' + H); await ramka(port, W, H); }
+  if (co.includes('hybryda')) { console.log('== laptop z ekranem dotykowym'); await hybryda(b, adres); }
+  if (co.includes('ramka')) for (const [W, H] of [[1280, 800], [800, 1280], [390, 844]]) { console.log('== ramka ' + W + '×' + H); await ramka(port, W, H); }
   await b.close(); s.close(); console.log(zle ? 'NIEZALICZONE: ' + zle : 'WSZYSTKO OK'); process.exit(zle ? 1 : 0); })();

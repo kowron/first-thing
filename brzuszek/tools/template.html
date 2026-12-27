@@ -1543,9 +1543,10 @@ html.bz1 .bzsw{display:flex}
 .ntfig figcaption{padding:0 4px;font:550 13.5px/1.42 var(--sans);color:var(--ink2);text-wrap:pretty;overflow-wrap:break-word}
 .ntfig figcaption>b:first-child{margin-right:4px;font-weight:750;color:var(--tis-deep)}
 .ntfig.ph .ntfig-b{display:grid;place-items:center;min-height:140px;background:transparent;box-shadow:none;border:1.5px dashed var(--line2);font:600 13px/1.3 var(--sans);color:var(--ink3);text-align:center}
-.ntfig-b{position:relative;cursor:zoom-in}
-.ntfig:not(.ph) .ntfig-b{touch-action:pan-x pan-y}.str-pow .ntfig:not(.ph) .ntfig-b{touch-action:auto}
-.ntfig.ph .ntfig-b{cursor:default}
+/* .ryc-lupa (na html) = pracuje mysz albo gładzik: tylko wtedy rycinę można otworzyć na całym ekranie. Palcem i rysikiem rycina jest zwykłym obrazkiem i powiększa się razem ze stroną */
+.ntfig-b{position:relative;touch-action:auto}
+.ryc-lupa .ntfig:not(.ph) .ntfig-b{cursor:zoom-in}
+html:not(.ryc-lupa) .ntfig-z{display:none}
 .ntfig-z{position:absolute;right:8px;bottom:8px;padding:4px 9px;border-radius:99px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line2);font:650 11.5px/1.2 var(--sans);color:var(--ink2);opacity:.9;pointer-events:none}
 .fzv{position:fixed;inset:0;z-index:90;background:var(--paper);display:flex;flex-direction:column;color:var(--ink)}
 .fzv,.fzv *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
@@ -1905,6 +1906,18 @@ var DATA=DATASETS[MODE];
 var HASWYM=WYD.secs.length>0; /* bez data/wym.json zakładka Wymienianka jest ukryta */
 var SZPILKI=false; /* zakładka Szpilki wyłączona; ustaw true i dołóż szpilki.html obok index.html, żeby ją przywrócić */
 var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Przeglądarka rycin (✕, + i −) jest tylko dla myszy i gładzika: główny wskaźnik urządzenia to mysz, a ostatnie naciśnięcie nie było palcem ani rysikiem.
+   Zapamiętywane przy pointerdown, bo click nie wszędzie mówi, czym kliknięto; część tabletów podaje się też za urządzenie z myszą. */
+var LUPA=false;
+(function(){var M=window.matchMedia?matchMedia('(hover:hover) and (pointer:fine)'):{matches:false},dotyk=false;
+  function ust(){var z=!!M.matches&&!dotyk;if(z===LUPA)return;LUPA=z;document.documentElement.classList.toggle('ryc-lupa',z);
+    document.querySelectorAll('.ntfig:not(.ph) .ntfig-b').forEach(function(b){[['role','button'],['tabindex','0'],['title','Powiększ rycinę']].forEach(function(a){if(z)b.setAttribute(a[0],a[1]);else b.removeAttribute(a[0])})})}
+  function czym(e){dotyk=e.pointerType==='touch'||e.pointerType==='pen';ust()}
+  window.addEventListener('pointerdown',czym,{capture:true,passive:true});
+  window.addEventListener('pointermove',function(e){if(dotyk&&e.pointerType==='mouse')czym(e)},{capture:true,passive:true});
+  window.addEventListener('keydown',function(e){if(dotyk&&e.key==='Tab'){dotyk=false;ust()}},true);
+  if(M.addEventListener)M.addEventListener('change',ust);else if(M.addListener)M.addListener(ust);
+  ust()})();
 
 /* ---------- ikony ---------- */
 var I = {
@@ -3584,7 +3597,7 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
 function ntFig(x){if(!x.svg&&x.vh)x={f:x.f,c:x.c,n:x.n,vh:x.vh,svg:RYC[x.f]||'<svg data-czeka="1"></svg>'};var cap=trI(x.c),pl=cap.replace(/<[^>]+>/g,''),
     c='<figcaption><b>Ryc. '+x.n+'.</b> '+cap+'</figcaption>';
   if(!x.svg)return '<figure class="ntfig ph" id="nf-'+esc(x.f)+'"><div class="ntfig-b"><span>rycina w przygotowaniu</span></div>'+c+'</figure>';
-  return '<figure class="ntfig" id="nf-'+esc(x.f)+'"><div class="ntfig-b" role="button" tabindex="0" title="Powiększ rycinę">'+x.svg.replace(/^<svg/,'<svg aria-label="'+pl.replace(/"/g,'&quot;')+'"')+'<span class="ntfig-z" aria-hidden="true">powiększ</span></div>'+c+'</figure>'}
+  return '<figure class="ntfig" id="nf-'+esc(x.f)+'"><div class="ntfig-b"'+(LUPA?' role="button" tabindex="0" title="Powiększ rycinę"':'')+'>'+x.svg.replace(/^<svg/,'<svg aria-label="'+pl.replace(/"/g,'&quot;')+'"')+'<span class="ntfig-z" aria-hidden="true">powiększ</span></div>'+c+'</figure>'}
 /* Aplikacje osadzane w notatce dyrektywą "@app id | podpis" (build_site.py: NOTE_APPS; kod tools/app_<id>.js wstawiany niżej, dane w APPD).
    Aplikacja rejestruje się w NAPP[id] = {title, sub, cta, teaser(el) – rysuje podgląd w karcie, open() – otwiera się na całym ekranie}. */
 function ntAppCard(x){var a=NAPP[x.app];
@@ -3981,30 +3994,29 @@ requestAnimationFrame(moveInd);try{if('scrollRestoration' in history)history.scr
 initSync();
 if(HAS_EN&&!LANG)langBox(true);
 })();
-/* przeglądarka rycin: otwarcie stuknięciem albo rozsunięciem palców na rycinie; dwa palce przybliżają w miejscu palców, jeden przesuwa, dwa stuknięcia przybliżają i wracają; mysz: kółko i przeciąganie.
-   Zamyka ✕, stuknięcie poza ryciną, Escape i „wstecz” w Androidzie. Rycina rusza się samym transform (bez przeliczania układu), a ostro rysuje się po zatrzymaniu.
-   Powiększona cała strona (dwa palce na tekście notatek): przeglądarka nie mówi o tym ramce, w której działa dział. Dawniej ✕ zostawał wtedy poza ekranem, a rycina nie pozwalała oddalić strony. SP poznaje
-   to po drodze palca (na powiększonej stronie droga na ekranie jest dłuższa niż na stronie) i wtedy rycina oddaje gesty przeglądarce, żeby dało się stronę oddalić. */
+/* przeglądarka rycin, tylko mysz i gładzik (html.ryc-lupa; ustawia to główny skrypt): otwarcie kliknięciem albo Enterem, kółko przybliża w miejscu kursora, przeciąganie przesuwa.
+   Palec ani rysik jej nie otwiera. Gdy na laptopie z ekranem dotykowym otworzy ją mysz, w środku działają też palce: dwa przybliżają, jeden przesuwa, dwa stuknięcia przybliżają i wracają.
+   Zamyka ✕, kliknięcie poza ryciną, Escape i „wstecz”. Rycina rusza się samym transform (bez przeliczania układu), a ostro rysuje się po zatrzymaniu.
+   Powiększona cała strona (na takim laptopie): przeglądarka nie mówi o tym ramce, w której działa dział. SP poznaje to po drodze palca (na powiększonej stronie droga na ekranie jest dłuższa niż
+   na stronie) i wtedy otwarta rycina oddaje gesty przeglądarce, żeby dało się stronę oddalić i ✕ nie został poza ekranem. */
 (function(){var V=null,WR=0,PO=null,TK=0;
 var SP={z:false,po:false,b:0,dpr:0};
-function spUst(z){SP.z=z;if(!z)SP.po=false;document.documentElement.classList.toggle('str-pow',SP.po);if(V)V.el.classList.toggle('nat',z)}
+function spUst(z){SP.z=z;if(!z)SP.po=false;if(V)V.el.classList.toggle('nat',z)}
 function spSkala(){var w=window,s=1;try{for(;;){if(w.visualViewport)s=Math.max(s,w.visualViewport.scale||1);if(w.parent===w)break;w=w.parent}}catch(e){}return s}
 function spMiara(a,b){var c=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),q=c<16?0:Math.hypot(a.screenX-b.screenX,a.screenY-b.screenY)/c;if(!(q>.2))return;
   if(SP.dpr!==window.devicePixelRatio){SP.dpr=window.devicePixelRatio;SP.b=0}
   if(!SP.b&&!SP.po||SP.b&&q<SP.b*.93)SP.b=q;       /* zwykła miara tego urządzenia (nie zawsze 1, np. przy powiększeniu 120% w ustawieniach) */
   spUst(SP.po&&q>(SP.b||1)*1.12)}
-function spMoze(){SP.po=true;document.documentElement.classList.add('str-pow')}
+function spMoze(){SP.po=true}
 var pal={};
-window.addEventListener('pointerdown',function(e){if(e.pointerType!=='touch')return;if(e.isPrimary)pal={};pal[e.pointerId]={a:e,o:e};var k=Object.keys(pal);if(k.length===2){spMiara(pal[k[0]].o,e);
-    var f=!V&&!SP.po&&rycina(e.target);if(f&&f===rycina(pal[k[0]].a.target))pal[k[0]].f=f}},{capture:true,passive:true});
-window.addEventListener('pointermove',function(e){var p=pal[e.pointerId];if(!p)return;p.o=e;var k=Object.keys(pal);if(k.length===1){if(!p.m&&Math.hypot(e.clientX-p.a.clientX,e.clientY-p.a.clientY)>=16){p.m=1;spMiara(p.a,e)}return}
-  var A=pal[k[0]],B=pal[k[1]];if(A.f&&!V&&od(A.o,B.o)-od(A.a,B.a)>14){var s=A.f.querySelector('svg');A.f=null;if(s)open(s,[A.o,B.o])}},{capture:true,passive:true});
+window.addEventListener('pointerdown',function(e){if(e.pointerType!=='touch')return;if(e.isPrimary)pal={};pal[e.pointerId]={a:e,o:e};var k=Object.keys(pal);if(k.length===2)spMiara(pal[k[0]].o,e)},{capture:true,passive:true});
+window.addEventListener('pointermove',function(e){var p=pal[e.pointerId];if(!p)return;p.o=e;if(Object.keys(pal).length===1&&!p.m&&Math.hypot(e.clientX-p.a.clientX,e.clientY-p.a.clientY)>=16){p.m=1;spMiara(p.a,e)}},{capture:true,passive:true});
 window.addEventListener('pointerup',function(e){delete pal[e.pointerId]},{capture:true,passive:true});
 window.addEventListener('pointercancel',function(e){if(Object.keys(pal).length>1&&pal[e.pointerId])spMoze();delete pal[e.pointerId]},{capture:true,passive:true});
 window.addEventListener('wheel',function(e){if(e.ctrlKey&&!V)spMoze()},{passive:true});
 function od(a,b){return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
-function rycina(t){var b=t&&t.closest&&t.closest('.ntfig:not(.ph) .ntfig-b');return b&&!b.querySelector('.ryc-w')?b:null}
-function open(src,palce){if(V)return;if(WR){PO=src;return}
+function rycina(t){if(!document.documentElement.classList.contains('ryc-lupa'))return null;var b=t&&t.closest&&t.closest('.ntfig:not(.ph) .ntfig-b');return b&&!b.querySelector('.ryc-w')?b:null}
+function open(src){if(V)return;if(WR){PO=src;return}
   var vb=(src.getAttribute('viewBox')||'0 0 380 400').split(/[ ,]+/).map(Number),W=vb[2],H=vb[3],y0=window.scrollY,x0=window.scrollX,t0=performance.now();
   var o=document.createElement('div');o.className='fzv';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Powiększona rycina');
   o.innerHTML='<div class="fzv-s"><div class="fzv-p"></div></div><button type="button" class="fzv-x" aria-label="Zamknij">✕</button><div class="fzv-bar"><button type="button" data-z="-" aria-label="Pomniejsz">−</button><button type="button" data-z="0" aria-label="Dopasuj">⤢</button><button type="button" data-z="+" aria-label="Powiększ">+</button></div>';
@@ -4030,10 +4042,10 @@ function open(src,palce){if(V)return;if(WR){PO=src;return}
   function plynnie(nk,cx,cy){if(cx==null){cx=vw/2;cy=vh/2}nk=Math.max(min,Math.min(max,nk));var q=nk/k;dojedz(nk,os(cx-(cx-x)*q,W*nk,vw),os(cy-(cy-y)*q,H*nk,vh))}
   function wroc(){var nx=os(x,W*k,vw),ny=os(y,H*k,vh);if(Math.abs(nx-x)+Math.abs(ny-y)<.5)return false;dojedz(k,nx,ny);return true}       /* po geście rycina miękko wraca na środek albo do krawędzi */
   function rozped(vx,vy){stop();var s=0;(function f(t){if(!V)return;var d=s?Math.min(40,t-s):0;s=t||0;var ox=x,oy=y;x+=vx*d;y+=vy*d;wRamach();rusz();if(d&&Math.abs(x-ox)+Math.abs(y-oy)<.1)return an=0;var h=Math.pow(.9968,d);vx*=h;vy*=h;an=Math.hypot(vx,vy)>.03?requestAnimationFrame(f):0})()}
-  V={el:o,zamknij:close};miary();baza(fit);k=fit;if(W>380&&!palce)k=Math.max(fit,Math.min(1.15,vw/W*2.2));var kp=k;       /* szeroka rycina otwiera się przybliżona */
+  V={el:o,zamknij:close};miary();baza(fit);k=fit;if(W>380)k=Math.max(fit,Math.min(1.15,vw/W*2.2));var kp=k;       /* szeroka rycina otwiera się przybliżona */
   x=(vw-W*k)/2;y=H*k>vh?0:(vh-H*k)/2;maluj();if(spSkala()>1.05)SP.z=SP.po=true;o.classList.toggle('nat',SP.z);
 
-  /* palce i mysz: słucha okno, bo palce, które otworzyły rycinę, należą jeszcze do notatki pod spodem */
+  /* palce i mysz */
   var P={},d0=0,k0=1,mx=0,my=0,ruch=false,sl=[];
   function lista(){return Object.keys(P).map(function(i){return P[i]})}
   function start(){var L=lista();ile=L.length;if(!jazda||ile>1)stop();sl=[];if(ile>1){d0=Math.max(1,od(L[0],L[1]));k0=k;mx=(L[0].clientX+L[1].clientX)/2;my=(L[0].clientY+L[1].clientY)/2;ruch=luz=true}else if(ile){mx=L[0].clientX;my=L[0].clientY}}
@@ -4046,7 +4058,6 @@ function open(src,palce){if(V)return;if(WR){PO=src;return}
   function gora(e){if(!P[e.pointerId])return;delete P[e.pointerId];sc.classList.remove('drag');var a=sl[0],b=sl[sl.length-1],byl=ile;start0(byl,a,b,e)}
   function start0(byl,a,b,e){start();if(!ile&&luz){luz=false;if(wroc())return}if(byl===1&&!ile&&e.type==='pointerup'&&a&&b[0]-a[0]>8&&e.timeStamp-b[0]<60){var t=b[0]-a[0],vx=(b[1]-a[1])/t,vy=(b[2]-a[2])/t;if(Math.hypot(vx,vy)>.25)rozped(vx,vy)}}
   var N=[['pointerdown',dol],['pointermove',ciag],['pointerup',gora],['pointercancel',gora]];N.forEach(function(q){window.addEventListener(q[0],q[1])});
-  if(palce){palce.forEach(function(e){P[e.pointerId]=e});start()}
   function dotyk(e){if(!SP.z&&e.cancelable)e.preventDefault()}
   o.addEventListener('touchmove',dotyk,{passive:false});o.addEventListener('gesturestart',dotyk);
   o.addEventListener('wheel',function(e){if(SP.po&&e.ctrlKey)return;e.preventDefault();stop();var r=sc.getBoundingClientRect(),d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?400:1);set(k*Math.exp(-d*(e.ctrlKey&&Math.abs(d)<50?.01:.0016)),e.clientX-r.left,e.clientY-r.top)},{passive:false});
