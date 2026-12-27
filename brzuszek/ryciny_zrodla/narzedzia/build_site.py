@@ -1100,7 +1100,62 @@ FIG_VAR_RE = re.compile(r'var\(\s*--[A-Za-z0-9_-]+\s*(?:,[^()]*(?:\([^()]*\)[^()
 FIG_COLOR_ATTR = re.compile(r'\b(fill|stroke|stop-color|flood-color|color)\s*[:=]\s*["\']?\s*([^;"\'>]+)')
 
 
-def check_fig_svg(fid, text, fn, warn):
+OBRAZ_KB = 300                    # rycina z renderem: najwyżej jeden obraz WebP, tyle KB…
+OBRAZ_SZER = (1000, 1600)         # …taka szerokość w pikselach (380 jednostek ryciny = cała szerokość)…
+OBRAZ_MPX = 6.0                   # …i tyle milionów pikseli (tablet trzyma w pamięci 4 bajty na piksel)
+
+
+def webp_wymiary(d):
+    """(szerokość, wysokość) nieruchomego WebP albo None"""
+    if len(d) < 30 or d[:4] != b'RIFF' or d[8:12] != b'WEBP' or int.from_bytes(d[4:8], 'little') + 8 > len(d):
+        return None
+    k = d[12:16]
+    if k == b'VP8X':
+        return None if d[20] & 2 else (int.from_bytes(d[24:27], 'little') + 1, int.from_bytes(d[27:30], 'little') + 1)
+    if k == b'VP8 ':
+        return int.from_bytes(d[26:28], 'little') & 0x3fff, int.from_bytes(d[28:30], 'little') & 0x3fff
+    if k == b'VP8L':
+        n = int.from_bytes(d[21:25], 'little')
+        return (n & 0x3fff) + 1, (n >> 14 & 0x3fff) + 1
+    return None
+
+
+def check_fig_obraz(fid, svg, bad, obraz):
+    """Jedyny wyjątek od zakazu odwołań: <image id="<id>-…" href="<id>.webp" x y width height/>, plik <id>.webp leży obok <id>.svg.
+    Na stronie obraz jest osobnym plikiem ryciny/obrazy/<id>.webp i dochodzi dopiero przy ekranie: zamiast href zostaje data-obraz (czyta go obrSzukaj w template.html)."""
+    im = re.findall(r'<image\b[^>]*>', svg, re.I)
+    if not im:
+        if obraz and os.path.isfile(obraz):
+            raise bad('%s.webp lies next to the figure, but the figure has no <image href="%s.webp">' % (fid, fid))
+        return svg
+    if len(im) != 1:
+        raise bad('only one <image> per figure is allowed (repeat it with <use href="#id"> and clipPath)')
+    tag = im[0]
+    at = dict(re.findall(r'\s([A-Za-z:_-]+)\s*=\s*"([^"]*)"', tag))
+    if re.sub(r'\s[A-Za-z:_-]+\s*=\s*"[^"]*"', '', tag).replace(' ', '') not in ('<image/>', '<image>') or not set(at) <= {'id', 'href', 'x', 'y', 'width', 'height'}:
+        raise bad('<image> may have only id, href, x, y, width, height')
+    if at.get('href') != fid + '.webp':
+        raise bad('<image> must have href="%s.webp" (own file next to the figure; no base64, no other address)' % fid)
+    try:
+        w, h = float(at['width']), float(at['height'])
+    except (KeyError, ValueError):
+        raise bad('<image> needs width and height in viewBox units')
+    if not obraz or not os.path.isfile(obraz):
+        raise bad('image file %s.webp not found next to the figure' % fid)
+    d = open(obraz, 'rb').read()
+    wy = webp_wymiary(d)
+    if not wy:
+        raise bad('%s.webp is not a still WebP image' % fid)
+    if len(d) > OBRAZ_KB * 1024:
+        raise bad('%s.webp has %.0f KB, the limit is %d KB' % (fid, len(d) / 1024, OBRAZ_KB))
+    if not OBRAZ_SZER[0] <= wy[0] <= OBRAZ_SZER[1] or wy[0] * wy[1] > OBRAZ_MPX * 1e6:
+        raise bad('%s.webp has %d x %d px; allowed width %d-%d px and at most %.0f million pixels' % ((fid,) + wy + OBRAZ_SZER + (OBRAZ_MPX,)))
+    if h <= 0 or abs(w / h * wy[1] / wy[0] - 1) > .01:
+        raise bad('<image> %g x %g has other proportions than %s.webp (%d x %d px)' % ((w, h, fid) + wy))
+    return svg.replace(tag, re.sub(r'\shref\s*=\s*"[^"]*"', ' data-obraz="ryciny/obrazy/%s.webp"' % fid, tag))
+
+
+def check_fig_svg(fid, text, fn, warn, obraz=None):
     """Validate and clean one figure (contract: data_fig_contract.md). -> (svg string, viewBox height). Raises SrcError."""
     svg = re.sub(r'<\?xml.*?\?>', '', text, flags=re.S)
     svg = re.sub(r'<!DOCTYPE.*?>', '', svg, flags=re.S | re.I)
@@ -1108,6 +1163,7 @@ def check_fig_svg(fid, text, fn, warn):
     bad = lambda m: SrcError('%s: %s' % (fn, m))
     if not svg.lower().startswith('<svg') or not svg.lower().endswith('</svg>') or svg.lower().count('<svg') != 1:
         raise bad('must be exactly one <svg>…</svg> element (no nested <svg>)')
+    svg = check_fig_obraz(fid, svg, bad, obraz)
     if re.search(r'<script|<foreignObject|\son[a-z]+\s*=|javascript:|<iframe|<object|<embed|<audio|<video|<a[\s>]|<use[^>]*\s(?:xlink:)?href\s*=\s*["\'](?!#)', svg, re.I):
         raise bad('scripts, event handlers, foreignObject, links and external references are not allowed')
     if re.search(r'<style\b|@import|<link\b', svg, re.I):
@@ -1180,7 +1236,7 @@ def load_notes(ndir, warn, gfx=None):
     chs.sort(key=lambda c: (c['order'] if c['order'] is not None else NOTE_ORDER.get(c['id'], 1000), c['id']))
     for c in chs:
         c['ord'] = c.pop('order') if c['order'] is not None else NOTE_ORDER.get(c['id'], 1000)
-    seen, svg_ids, used, apps = {}, {}, set(), {}
+    seen, svg_ids, used, apps, obrazy = {}, {}, set(), {}, {}
     for k, g in (gfx or {}).items():
         for i in re.findall(r'\sid="([^"]+)"', g):
             svg_ids[i] = 'gfx/%s.svg' % k
@@ -1213,7 +1269,9 @@ def load_notes(ndir, warn, gfx=None):
                     txt = open(path, encoding='utf8').read()
                 except UnicodeDecodeError as e:
                     raise SrcError('notatka/fig/%s.svg: not valid UTF-8 (%s)' % (fid, e))
-                b['svg'], _ = check_fig_svg(fid, txt, 'notatka/fig/%s.svg' % fid, warn)
+                b['svg'], _ = check_fig_svg(fid, txt, 'notatka/fig/%s.svg' % fid, warn, path[:-4] + '.webp')
+                if ' data-obraz="' in b['svg']:
+                    obrazy[fid] = path[:-4] + '.webp'
                 used.add(fid)
                 nf += 1
                 for i in re.findall(r'\sid="([^"]+)"', b['svg']):
@@ -1226,7 +1284,9 @@ def load_notes(ndir, warn, gfx=None):
         for fn in sorted(os.listdir(fdir)):
             if fn.lower().endswith('.svg') and fn[:-4] not in seen:
                 warn.append('notatka/fig/%s: not referenced by any "@fig" line' % fn)
-    return {'ch': chs, '_apps': sorted(apps)}, rep
+            if re.search(r'\.(webp|png|jpe?g|gif|avif)$', fn, re.I) and fn not in {k + '.webp' for k in obrazy}:
+                raise SrcError('notatka/fig/%s: image not used by any figure (allowed: <id>.webp of the figure <id>.svg)' % fn)
+    return {'ch': chs, '_apps': sorted(apps), '_obrazy': obrazy}, rep
 
 
 # ------------------------------------------------------------- apps embedded in the notes (@app)
@@ -1424,14 +1484,26 @@ def js_json(o):
     return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/').replace('<!--', '<\\!--')
 
 
+def wydziel_ryciny(ntd):
+    """Wyjmuje SVG z notatek: w danych strony zostaje wysokość (vh), rysunki idą do ryciny/<rozdział>.js. -> {rozdział: {id: svg}}"""
+    out = {}
+    for c in ntd['ch']:
+        for s in c['secs']:
+            for b in s['b']:
+                if isinstance(b, dict) and 'f' in b and b.get('svg'):
+                    m = re.search(r'viewBox="0 0 [0-9.]+ ([0-9.]+)"', b['svg'])
+                    out.setdefault(c['id'], {})[b['f']] = b.pop('svg')
+                    b['vh'] = float(m.group(1))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--data', default=os.path.join(ROOT, 'data'))
     ap.add_argument('--out', default=os.path.join(ROOT, 'site'))
     ap.add_argument('--template', default=os.path.join(HERE, 'template.html'))
+    ap.add_argument('--jeden-plik', action='store_true', help='ryciny wewnątrz index.html (domyślnie: ryciny/<rozdział>.js, wczytywane po otwarciu rozdziału)')
     a = ap.parse_args()
-    if re.search(r'wystroj/[ABCD]\b', a.template + ' ' + a.out): print('NOWA ZASADA WŁAŚCICIELA (22.12, od koordynatora, pilne): ŻADNA ilustracja na stronie nie może być zrobiona w człowieka ani zwierzę – żadnych twarzy, oczu, min, uśmiechów, postaci, stworków (także przypadkowych: dwie nerki + pęcherz = twarz). Jeśli masz coś takiego (mina, słońce z uśmiechem, bałwan, kościotrup, góra-śpiące ciało), usuń i daj w zamian coś lepszego. Szczegóły: /tmp/claude-0/s/560123589124/scratchpad/brz56/wystroj/ZMIANA_ZAKRESU.md')
-    if re.search(r'wystroj/[ABC]\b', a.template + ' ' + a.out): print('ZMIANA ZAKRESU OD KOORDYNATORA (na prośbę właściciela): konkurs = NIEDOKOŃCZONY PROTOTYP 5 ekranów, nie cała strona. Przeczytaj teraz /tmp/claude-0/s/560123589124/scratchpad/brz56/wystroj/ZMIANA_ZAKRESU.md i zakończ na tym zakresie.')
     try:
         warn = []
         lac = check_lacina(load_json(os.path.join(a.data, 'lacina.json'), 'lacina.json'), warn)
@@ -1451,15 +1523,51 @@ def main():
         bzd, bze, missing, overrides, bsort = build_bazum(src, EN, has_en, warn)
         gfx = load_gfx(os.path.join(a.data, 'gfx'), warn)
         ntd, nrep = load_notes(os.path.join(a.data, 'notatka'), warn, gfx)
+        obrazy = ntd.pop('_obrazy')
         appd, app_css, app_js, arep = load_apps(sorted(set(ntd.pop('_apps')) | {k for k, v in NOTE_APPS.items() if os.path.exists(os.path.join(a.data, v['data']))}), a.data, warn)
+        # atlas 3D układu pokarmowego: samo osadzenie (zakładka „Atlas”, przyciski „W atlasie”); narządy i opisy są w site/atlas/, silnik i naczynia w ../serduszkarum/atlas/3d/ – pobierane po otwarciu
+        for f, kind in (('app_atlas_pok.css', 'css'), ('app_atlas_pok.js', 'js')):
+            p = os.path.join(HERE, f)
+            if os.path.exists(p):
+                txt = open(p, encoding='utf8').read()
+                if re.search(r'</(script|style)', txt, re.I):
+                    raise SrcError('%s: must not contain "</script" or "</style"' % f)
+                if kind == 'css':
+                    app_css = (app_css + '\n' + txt).strip()
+                else:
+                    app_js = (app_js + '\n' + txt).strip()
         enm = build_enm(EN, bzd, ntd, gfx) if has_en else {}
+        ryc = {} if a.jeden_plik else wydziel_ryciny(ntd)
+        kr_p = os.path.join(a.data, 'baza_kropki.json')         # znaczniki „w bazie”: {"k": {"rozdział/dział[/część]": [id pytania…]}, "d": {"rozdział/dział": [id…]}}
+        if os.path.exists(kr_p):
+            KR = load_json(kr_p, 'baza_kropki.json'); tyt = {}
+            for q in bzd['q']:       # [tytuł, ile razy pytanie padło (0 = nie wiadomo albo pytanie analogiczne)]
+                m = re.search(r'W bazie:\s*(\d+)\s*×', q.get('grp') or ''); tyt[q['id']] = [plain(q['t']), int(m.group(1)) if m else 0]
+            def nsl(x):
+                x = unicodedata.normalize('NFD', plain(x).lower()); x = re.sub('[\u0300-\u036f]', '', x).replace('ł', 'l')
+                return re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', x))[:48] or 'x'
+            zywe = set()
+            for c in ntd['ch']:
+                for s in c['secs']:
+                    zywe.add(c['id'] + '/' + s['id']); wid = {}
+                    for x in s['b']:
+                        if isinstance(x, dict) and 'h' in x and 'p' not in x and 'tb' not in x:
+                            i = nsl(x['h']); wid[i] = wid.get(i, 0) + 1; zywe.add('%s/%s/%s' % (c['id'], s['id'], i if wid[i] == 1 else '%s-%d' % (i, wid[i])))
+            for w, na in (('k', 'kr'), ('d', 'dz')):
+                for k, L in KR.get(w, {}).items():
+                    if k not in zywe: warn.append('baza_kropki.json: nie ma miejsca "%s"' % k)
+                    for q in L:
+                        if q not in tyt: warn.append('baza_kropki.json: nie ma pytania "%s"' % q)
+                ntd[na] = {k: [tyt[q] for q in L if q in tyt] for k, L in KR.get(w, {}).items()}
+        mapa_p = os.path.join(a.data, 'dopiski_mapa.json')
+        anm = load_json(mapa_p, 'dopiski_mapa.json') if os.path.exists(mapa_p) else {'a': {}, 't': {}}
         cfg = {'name': NAME, 'sub': SUB, 'hasEn': has_en, 'enSrc': str(lac.get('en_source') or EN_SOURCE)}
         tpl = open(a.template, encoding='utf8').read()
         for mk in ('/*@@DATA@@*/', '/*@@APPCSS@@*/', '/*@@APPJS@@*/'):
             if tpl.count(mk) != 1:
                 raise SrcError('template: expected exactly one %s marker' % mk)
         data_js = '\n'.join('var %s=%s;' % (k, js_json(v)) for k, v in
-                            [('CFG', cfg), ('GFX', gfx), ('DATASETS', datasets), ('BZE', bze), ('BZD', bzd), ('WYE', wye), ('WYD', wyd), ('NTD', ntd), ('ENM', enm), ('APPD', appd)])
+                            [('CFG', cfg), ('GFX', gfx), ('DATASETS', datasets), ('BZE', bze), ('BZD', bzd), ('WYE', wye), ('WYD', wyd), ('NTD', ntd), ('ENM', enm), ('APPD', appd), ('ANM', anm)])
         html = tpl.replace('/*@@APPCSS@@*/', app_css).replace('/*@@APPJS@@*/', app_js).replace('/*@@DATA@@*/', data_js)
     except SrcError as e:
         print('ERROR: %s' % e, file=sys.stderr)
@@ -1468,6 +1576,18 @@ def main():
     with open(os.path.join(a.out, 'index.html'), 'w', encoding='utf8') as f:
         f.write(html)
     shutil.copyfile(os.path.join(HERE, 'fonts.css'), os.path.join(a.out, 'fonts.css'))
+    rd = os.path.join(a.out, 'ryciny')
+    shutil.rmtree(rd, ignore_errors=True)
+    if ryc:
+        os.makedirs(rd)
+        for ch, figs in ryc.items():
+            with open(os.path.join(rd, ch + '.js'), 'w', encoding='utf8') as f:
+                f.write('__ryc(%s,%s);\n' % (json.dumps(ch), json.dumps(figs, ensure_ascii=False, separators=(',', ':'))))
+
+    if obrazy:                    # obrazy rycin: osobne pliki, przeglądarka pobiera je dopiero przy ekranie
+        os.makedirs(os.path.join(rd, 'obrazy'))
+        for fid, p in obrazy.items():
+            shutil.copyfile(p, os.path.join(rd, 'obrazy', fid + '.webp'))
 
     # ------------------------------------------------------------------ report
     R = []
@@ -1498,6 +1618,10 @@ def main():
     if len(ntd['ch']) > 1:
         R.append('  chapter order in the tab: ' + ' > '.join(c['id'] for c in ntd['ch']))
     R.append('GFX: %s' % (', '.join(sorted(gfx)) or '(none)'))
+    R.append('RYCINY: %s' % ('w index.html' if a.jeden_plik else '%d plików ryciny/*.js, razem %.0f KB, największy %.0f KB' % (len(ryc), sum(len(v) for f_ in ryc.values() for v in f_.values()) / 1024, max([sum(len(v) for v in f_.values()) for f_ in ryc.values()] or [0]) / 1024)))
+    if obrazy:
+        R.append('OBRAZY RYCIN: ' + ', '.join('%s %.0f KB' % (k, os.path.getsize(p) / 1024) for k, p in obrazy.items()) + ' (limit %d KB na rycinę)' % OBRAZ_KB)
+    R.append('DOPISKI: mapa przeniesienia – %d akapitów, %d kluczy „powtórzone”' % (sum(len(v) for v in anm.get('a', {}).values()), len(anm.get('t', {}))))
     if has_en:
         R.append('ENGLISH dictionary: %d Latin keys; conflicts (same Latin, different English): %d' % (len(D), len(conflicts)))
         for k, v in conflicts.items():
@@ -1538,7 +1662,6 @@ def main():
     R.append('')
     R.append('wrote %s (%.0f KB) and %s' % (os.path.join(a.out, 'index.html'), len(html.encode('utf8')) / 1024, os.path.join(a.out, 'fonts.css')))
     print('\n'.join(R))
-    if re.search(r'wystroj/[ABCD]\b', a.template + ' ' + a.out): print('>>> NOWA ZASADA WŁAŚCICIELA (pilne): żadnych twarzy, oczu, min, postaci, zwierząt ani stworków w ilustracjach. Przeczytaj: /tmp/claude-0/s/560123589124/scratchpad/brz56/wystroj/ZMIANA_ZAKRESU.md (koniec pliku)')
 
 
 if __name__ == '__main__':

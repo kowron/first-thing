@@ -1548,6 +1548,13 @@ html.bz1 .bzsw{display:flex}
 .ryc-lupa .ntfig:not(.ph) .ntfig-b{cursor:zoom-in}
 html:not(.ryc-lupa) .ntfig-z{display:none}
 .ntfig-z{position:absolute;right:8px;bottom:8px;padding:4px 9px;border-radius:99px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line2);font:650 11.5px/1.2 var(--sans);color:var(--ink2);opacity:.9;pointer-events:none}
+/* rycina z renderem: napisy są od razu, obraz dochodzi osobno (obrSzukaj); miejsce trzyma viewBox, więc nic nie skacze */
+.ob :is(use,image){transition:opacity .35s ease}.ob:not(.ob-jest) :is(use,image){opacity:0}
+.ob-i{position:absolute;left:50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:8px;width:max-content;max-width:80%;padding:9px 14px;border-radius:14px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line2);font:600 13px/1.4 var(--sans);color:var(--ink2);text-align:center;animation:obi .3s ease .8s both}
+.ob-i button{padding:9px 16px;min-height:44px;border:0;border-radius:99px;background:var(--btn);color:#fff;font:700 13px/1.2 var(--sans);cursor:pointer}
+.ob-jest .ob-i{display:none}.ob-zle .ob-i{animation:none}
+@keyframes obi{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ob :is(use,image){transition:none}.ob-i{animation-duration:.01s}}
 .fzv{position:fixed;inset:0;z-index:90;background:var(--paper);display:flex;flex-direction:column;color:var(--ink)}
 .fzv,.fzv *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 .fzv,.fzv-s,.fzv button{touch-action:none}.fzv.nat,.fzv.nat .fzv-s,.fzv.nat button{touch-action:auto}
@@ -1764,7 +1771,7 @@ html:not(.ryc-lupa) .ntfig-z{display:none}
   html,body{background:#fff!important;color:#000!important}
   body{font-size:11pt}
   *{animation:none!important;transition:none!important}
-  #top,.side,.goback,.ntfoot,.colo,.ntpn2,.anp,.ntck,.eyebrow,.ntfig-z,.ntapp,.intro,.toast,.ntsrc svg,.sync,[data-act="tab"]{display:none!important}
+  #top,.side,.goback,.ntfoot,.colo,.ntpn2,.anp,.ntck,.eyebrow,.ntfig-z,.ob-i,.ntapp,.intro,.toast,.ntsrc svg,.sync,[data-act="tab"]{display:none!important}
   main#app{padding:0!important;margin:0!important}
   .wrap.duo,.wrap.duo.ntbk,.wrap.duo.ntbk-ch{display:block!important;max-width:none!important;padding:0!important;margin:0!important}
   .wrap.duo.ntbk-ch>.rest{padding:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}
@@ -1795,6 +1802,7 @@ html:not(.ryc-lupa) .ntfig-z{display:none}
   .ntbk .ntt thead{display:table-header-group}
   .ntbk .ntfig{break-inside:avoid;page-break-inside:avoid;max-width:140mm}
   .ntbk .ntfig-b{box-shadow:none;background:none;padding:0}
+  .ntbk .ob svg{max-height:225mm}
   .ntbk .ntfig figcaption{color:#000}
   .ntbk .ntfig figcaption>b:first-child{color:#000}
   .ntbk .ann{background:none;box-shadow:none;border:.5pt solid #999;color:#000;break-inside:avoid}
@@ -3591,7 +3599,28 @@ function rycLoad(ch){if(!ch||RYL[ch]||!NTC[ch])return;
   e.onerror=function(){RYL[ch]=0;$$('.ryc-w[data-ch="'+ch+'"]').forEach(function(w){w.classList.add('zle');w.innerHTML='<span>Rycina się nie wczytała.<br><button type="button" data-ryc="'+ch+'">Spróbuj jeszcze raz</button></span>'})};
   document.head.appendChild(e)}
 function rycFill(){$$('.ryc-w[data-f]').forEach(function(w){var v=RYC[w.getAttribute('data-f')];if(!v)return;
-  var t=document.createElement('div');t.innerHTML=v;var g=t.firstChild,fg=w.closest('figure'),cp=fg&&$('figcaption',fg);if(cp)g.setAttribute('aria-label',cp.textContent);w.parentNode.replaceChild(g,w)})}
+  var t=document.createElement('div');t.innerHTML=v;var g=t.firstChild,fg=w.closest('figure'),cp=fg&&$('figcaption',fg);if(cp)g.setAttribute('aria-label',cp.textContent);w.parentNode.replaceChild(g,w)});obrSzukaj()}
+/* Ryciny z renderem: w SVG jest <image data-obraz="ryciny/obrazy/<id>.webp"> bez adresu (kontrakt: check_fig_obraz w build_site.py). Plik pobiera się raz, dopiero gdy rycina jest ok. 1000 px od ekranu,
+   i pokazuje się cały naraz, po rozkodowaniu. obrSzukaj() wołać po każdym wstawieniu rycin do strony. */
+var OBS={},OBIO=null;       /* OBS: adres -> 1 w drodze, 2 jest, 3 nie udało się */
+function obrMaluj(m){var b=m.closest('.ntfig-b'),s=OBS[m.getAttribute('data-obraz')];if(!b)return;if(s===2&&!m.getAttribute('href'))m.setAttribute('href',m.getAttribute('data-obraz'));
+  b.classList.toggle('ob-jest',s===2);var bylo=b.classList.contains('ob-zle');b.classList.toggle('ob-zle',s===3);var i=$('.ob-i',b);
+  if(i&&s!==2&&(s===3)!==bylo)i.innerHTML=s===3?'<span>Obraz się nie wczytał.</span><button type="button" data-obr="1">Spróbuj jeszcze raz</button>':'<span>Wczytuję obraz…</span>'}
+function obrWszystkie(u){document.querySelectorAll('.ntfig image[data-ob]').forEach(function(m){if(!u||m.getAttribute('data-obraz')===u)obrMaluj(m)})}
+function obrLaduj(u){if(OBS[u]===1||OBS[u]===2)return;OBS[u]=1;obrWszystkie(u);var i=new Image(),jest=function(){OBS[u]=2;obrWszystkie(u)};
+  i.onload=function(){if(i.decode)i.decode().then(jest,jest);else jest()};i.onerror=function(){OBS[u]=3;obrWszystkie(u)};i.src=u}
+function obrZ(f){var m=f&&f.querySelector('image[data-obraz]');if(m)obrLaduj(m.getAttribute('data-obraz'))}
+window.__rycObr=obrZ;
+function obrSzukaj(){var L=document.querySelectorAll('.ntfig image[data-obraz]:not([data-ob])');if(!L.length)return;
+  if(!OBIO&&window.IntersectionObserver){var cb=function(E){E.forEach(function(e){if(e.isIntersecting){OBIO.unobserve(e.target);obrZ(e.target)}})};
+    try{OBIO=new IntersectionObserver(cb,{root:document,rootMargin:'1000px 0px'})}catch(e){OBIO=new IntersectionObserver(cb,{rootMargin:'1000px 0px'})}}       /* root:document, bo w ramce z innego adresu sam rootMargin nie działa */
+  L.forEach(function(m){var b=m.closest('.ntfig-b'),g=m.ownerSVGElement,f=m.closest('.ntfig'),i=document.createElement('div');m.setAttribute('data-ob','1');b.classList.add('ob');
+    i.className='ob-i';i.innerHTML='<span>Wczytuję obraz…</span>';var H=g.viewBox.baseVal.height,p=g.querySelector('use')||m,y=0;try{y=p.getCTM().f/(p.getCTM().a||1)}catch(e){}if(!(y>0&&y<H))y=0;
+    i.style.top=Math.min(90,(y+Math.min(150,+m.getAttribute('height')/2))/H*100)+'%';b.appendChild(i);
+    obrMaluj(m);if(OBS[m.getAttribute('data-obraz')]!==2){if(OBIO)OBIO.observe(f);else obrZ(f)}})}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-obr]');if(!b)return;e.preventDefault();e.stopPropagation();obrZ(b.closest('.ntfig'))},true);
+window.addEventListener('online',function(){document.querySelectorAll('.ob-zle').forEach(obrZ)});
+window.addEventListener('beforeprint',function(){document.querySelectorAll('.ntfig image[data-ob]').forEach(function(m){m.setAttribute('href',m.getAttribute('data-obraz'));m.closest('.ntfig-b').classList.add('ob-jest')})});
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-ryc]');if(!b)return;e.preventDefault();e.stopPropagation();
   $$('.ryc-w.zle').forEach(function(w){w.classList.remove('zle');w.innerHTML=''});rycLoad(b.getAttribute('data-ryc'))},true);
 function ntFig(x){if(!x.svg&&x.vh)x={f:x.f,c:x.c,n:x.n,vh:x.vh,svg:RYC[x.f]||'<svg data-czeka="1"></svg>'};var cap=trI(x.c),pl=cap.replace(/<[^>]+>/g,''),
@@ -3666,11 +3695,11 @@ function notes(id,sec,useLast){if(ANED)anClose();anHide();view='notes';tab='nota
    +c.secs.map(function(s){return '<li><button data-act="ntjump" data-v="'+s.id+'"'+(function(){var t=ntSt(c,s);return t.all?' class="dn"':t.some?' class="pt"':''})()+'><span class="d"></span><span class="t"><span class="tx">'+trI(ntHs(s.t,s.s)[0])+'</span>'+ntBazS(c.id+'/'+s.id)+'</span><small>'+esc(ntHs(s.t,s.s)[1].split(';')[0].replace(/^s\. /,''))+'</small>'+'</button></li>'}).join('')+'</ol>'+pn+'</div></nav>';
   var body=c.secs.map(function(s){return ntSec(c,s)}).join('');
   page2(head,side,(ownLeg(body)?'<div class="ntleg">'+ownLeg(body)+'</div>':'')+body+nKon(c)+'<nav class="ntpn2" aria-label="Sąsiednie rozdziały">'+pn+'</nav><div class="ntfoot">'+(multi?'<button class="btn ghost sm" data-act="nthome"><span>Spis rozdziałów</span></button>':'')+syncChip()+'</div>'+colo(),false,false,'ntside na','ntbk ntbk-ch');
-  app.firstChild.setAttribute('data-ch',c.id);ntSpy();ntApps();rycLoad(c.id);if(nx)setTimeout(function(){rycLoad(nx.id)},3500);
+  app.firstChild.setAttribute('data-ch',c.id);ntSpy();ntApps();obrSzukaj();rycLoad(c.id);if(nx)setTimeout(function(){rycLoad(nx.id)},3500);
   if(sec&&document.getElementById('nt-'+sec)){var hs=null;try{hs=history.state}catch(e){}if(!(hs&&hs.zw))ntRozw(c.id+'/'+sec);ntJump(sec,true)}
   ntPodpZa()}
 function ntCur(){var w=app.firstChild;return view==='notes'&&w&&w.getAttribute?NTC[w.getAttribute('data-ch')]:null}
-function ntPaintSec(c,s,stan){var el=document.getElementById('nt-'+s.id);if(el&&stan)ntStan(c,s);else if(el){var t=document.createElement('div');t.innerHTML=ntSec(c,s);el.parentNode.replaceChild(t.firstChild,el)}
+function ntPaintSec(c,s,stan){var el=document.getElementById('nt-'+s.id);if(el&&stan)ntStan(c,s);else if(el){var t=document.createElement('div');t.innerHTML=ntSec(c,s);el.parentNode.replaceChild(t.firstChild,el);obrSzukaj()}
   var st=ntSt(c,s),b=$('.ntt-list button[data-v="'+s.id+'"]');if(b){b.classList.toggle('dn',st.all);b.classList.toggle('pt',!st.all&&st.some)}}
 function ntPaint(only,stan){var c=ntCur();if(!c)return;if(ANED&&(!only||ANED.li.closest('#nt-'+only)))anClose();anHide();
   var maluj=function(){c.secs.forEach(function(s){if(!only||only===s.id)ntPaintSec(c,s,stan)})};
@@ -4078,7 +4107,7 @@ function open(src){if(V)return;if(WR){PO=src;return}
       var gotowe=function(){window.removeEventListener('popstate',gotowe);clearTimeout(WR);WR=0;var s=PO;PO=null;if(s&&s.isConnected)open(s)};WR=setTimeout(gotowe,400);window.addEventListener('popstate',gotowe);history.back()}catch(e){}}
   document.addEventListener('keydown',key,true);window.addEventListener('popstate',wstecz);window.addEventListener('resize',rozmiar);o.querySelector('.fzv-x').focus({preventScroll:true})}
 window.__rycOtw=function(){return !!(V||WR)};       /* ntRoute: w tym czasie nie zmieniać adresu */
-document.addEventListener('click',function(e){var b=rycina(e.target);if(b){var s=b.querySelector('svg');if(s)open(s)}});
+document.addEventListener('click',function(e){var b=rycina(e.target);if(b){var s=b.querySelector('svg');if(s){window.__rycObr(b);open(s)}}});
 document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('ntfig-b')){e.preventDefault();var s=rycina(e.target)&&e.target.querySelector('svg');if(s)open(s)}});
 })();
 </script>

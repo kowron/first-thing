@@ -13,11 +13,19 @@ W = /tmp/claude-0/s/560123589124/scratchpad/brz56
 
 ## Kontrakt techniczny (łamanie = błąd)
 1. Jeden plik `W/data/notatka/fig/<id>.svg`; korzeń dokładnie `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 H">` (szerokość 380 stała, H zwykle 300–640, bez width/height), w środku `<title>` z krótkim opisem.
-2. Zakazane: `<script>`, `<style>`, `<foreignObject>`, `<a>`, `<image>`, `<filter>`, atrybuty on…, odwołania zewnętrzne, zagnieżdżone `<svg>`. Style tylko w atrybutach. Gradienty, `clipPath`, `marker` dozwolone.
+2. Zakazane: `<script>`, `<style>`, `<foreignObject>`, `<a>`, `<image>` (jedyny wyjątek: „Rycina z renderem” niżej), `<filter>`, atrybuty on…, odwołania zewnętrzne, zagnieżdżone `<svg>`. Style tylko w atrybutach. Gradienty, `clipPath`, `marker` dozwolone.
 3. Każde `id` zaczyna się od `<id ryciny>-`.
 4. Tekst po polsku, `font-size` ≥ 11.5 (nazwy 12.5 / waga 650, dopiski 11.5 / 500 / opacity .8, tytuły paneli 14 / 700), bez `font-family`. **Łaciny w rysunku nie ma** – idzie do podpisu ryciny.
 5. Kolory tylko ze zmiennych z wartością zapasową albo `currentColor`/`none`: tętnice `var(--fig-art,#b5443a)`, żyły `var(--fig-ven,#3f6c9c)`, żyła wrotna/krew mieszana `var(--fig-mix,#8a5a8c)`, inne `var(--fig-oth,#6f7f4f)`, wypełnienia narządów `--fig-soft,#f0e2d6` (beż) `--fig-soft2,#dfe9d2` (zieleń) `--fig-soft3,#f6e3b4` (żółć) `--fig-soft4,#e3dcef` (fiolet), mięśnie `--fig-musc,#c9705f`, kość/chrząstka `--fig-bone,#e9dfc8`, żółć `--fig-grn,#4e8f3a`, mocz/tłuszcz/nerw `--fig-yel,#a87f0c`, otrzewna `--fig-teal,#1f8a86`, wyróżnienie `--fig-hi,#f4d35e`, tło/obwódki `--fig-bg,#fdfbf2`. Odcienie przez przezroczystość i gradienty w obrębie tych zmiennych. Tła ryciny nie rysuj.
 6. Waga pliku: celuj w < 90 KB (współrzędne z 1 miejscem po przecinku, tekstury oszczędnie).
+
+## Rycina z renderem (obraz 3D pod napisami)
+Tylko wtedy, gdy bryły nie da się dobrze pokazać rysunkiem. Rycina nadal jest plikiem SVG, a obraz osobnym plikiem obok; strona pobiera go dopiero, gdy czytelnik dojeżdża do ryciny. Wzór: `przyusznica-3d` (skrypty w `src/przyusznica-3d/`).
+1. Dwa pliki: `fig/<id>.svg` i `fig/<id>.webp`. W SVG najwyżej jeden `<image id="<id>-obraz" href="<id>.webp" x="…" y="…" width="…" height="…"/>`, bez innych atrybutów. Nigdy base64 ani inny adres. Kilka ujęć: jeden arkusz, jedno pod drugim, w `<defs>`; potem `<use href="#<id>-obraz"/>` przycięte przez `clipPath`.
+2. Granice (pilnuje ich budowanie strony, przekroczenie = błąd): WebP nieruchomy, **najwyżej 300 KB**, szerokość **1000–1600 px** (najlepiej 1520 = 4 px na jednostkę ryciny), razem najwyżej 6 mln pikseli, proporcje takie jak `width`/`height` w SVG.
+3. Napisy, linie, numery i legenda zawsze jako SVG, nigdy w obrazie: są od razu, są ostre przy powiększaniu i zostają, gdy obraz się nie wczyta.
+4. Tło renderu przezroczyste. Miękkie brzegi: przezroczystość wygładzić i zapisać z `alpha_quality=100` (funkcja `lekka` w `podpisy.py`); przy niższej robią się pasy.
+5. Cała rycina ma się czytać także na wydruku, gdzie wysoka jest pomniejszana do jednej strony.
 
 ## Styl serii (ryciny mają wyglądać jak jedna książka)
 - Najlepsze dotychczasowe – to jest punkt wyjścia, masz go **przewyższyć**: `drogi-zolciowe`, `dwunastnica`, `katnica-zastawka`, `czcze-krete`, `zab-budowa`, `sciana-warstwy`, `odbytnica`. Obejrzyj je (zrzuty przez figtool) przed rozpoczęciem.

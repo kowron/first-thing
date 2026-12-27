@@ -1,11 +1,11 @@
-// Ryciny w Notatkach (dotyk: zwykły obrazek, dwa palce powiększają całą stronę; mysz: przeglądarka rycin): node tests/ryc_test.js [KATALOG_STRONY] [tab-poziomo,tab-pionowo,telefon,komputer,hybryda,ramka]
+// Ryciny w Notatkach (dotyk: zwykły obrazek, dwa palce powiększają całą stronę; mysz: przeglądarka rycin): node tests/ryc_test.js [KATALOG_STRONY] [tab-poziomo,tab-pionowo,telefon,komputer,hybryda,ramka,obraz]
 // Dotyk (jeden i dwa palce) idzie przez CDP, jak z prawdziwego ekranu. „ramka” = dział w ramce z innego adresu (tak działa Ciałko).
 const {chromium} = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
-const site = path.resolve(process.argv[2] || 'site'), co = (process.argv[3] || 'tab-poziomo,tab-pionowo,telefon,komputer,hybryda,ramka').split(',');
+const site = path.resolve(process.argv[2] || 'site'), co = (process.argv[3] || 'tab-poziomo,tab-pionowo,telefon,komputer,hybryda,ramka,obraz').split(',');
 let zle = 0; const ok = (c, m) => { console.log((c ? '  ok  ' : '  ZLE ') + m); if (!c) zle++; };
-const TYP = {'.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml'};
+const TYP = {'.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp'};
 const serwer = f => new Promise(r => { const s = http.createServer((q, o) => { const u = decodeURIComponent(q.url.split(/[?#]/)[0]), t = f && f(u); if (t) { o.setHeader('content-type', 'text/html'); return o.end(t); }
-  fs.readFile(path.join(site, u), (e, d) => { if (e) { o.statusCode = 404; return o.end(); } o.setHeader('content-type', TYP[path.extname(u)] || 'application/octet-stream'); o.end(d); }); }).listen(0, () => r(s)); });
+  fs.readFile(path.join(site, u), (e, d) => { if (e) { o.statusCode = 404; return o.end(); } o.setHeader('content-type', TYP[path.extname(u)] || 'application/octet-stream'); if (/webp$/.test(u)) o.setHeader('cache-control', 'no-store'); o.end(d); }); }).listen(0, () => r(s)); });
 const JEZ = () => { try { for (const k of ['cialko:lang', 'naczyniarum:lang', 'brzuszek:lang']) localStorage.setItem(k, 'la'); } catch (e) {} };
 
 async function otworzRozdz(p, f, ch, fig) { // f = strona albo ramka z działem
@@ -88,9 +88,42 @@ async function ramka(port, W, H) {
     await f.click(FIG); ok(await czekaj(f, true), 'mysz w ramce otwiera rycinę'); await p.keyboard.press('Escape'); ok(await czekaj(f, false), 'Escape w ramce zamyka'); }
   await b.close(); s2.close(); }
 
+// rycina z renderem: napisy są w pliku rozdziału, obraz (ryciny/obrazy/<id>.webp) dochodzi osobno, dopiero przy ekranie
+const OB = {ch: 'slinianki', id: 'przyusznica-3d'};
+async function obraz(b, port, n, W, H, wRamce) {
+  const pc = n === 'komputer', c = await b.newContext(pc ? {viewport: {width: W, height: H}} : {viewport: {width: W, height: H}, hasTouch: true, isMobile: true, deviceScaleFactor: 2}); await c.addInitScript(JEZ);
+  const p = await c.newPage(), er = [], zad = []; p.on('pageerror', e => er.push(e.message)); p.on('request', q => { if (/\/ryciny\/obrazy\//.test(q.url())) zad.push(q.url()); });
+  let f = p, s2, dy = 0; if (wRamce) { s2 = await serwer(u => u === '/r' && '<!DOCTYPE html><meta name=viewport content="width=device-width,initial-scale=1"><style>html,body{margin:0;height:100%;overflow:hidden}iframe{border:0;display:block;margin-top:50px;width:100%;height:calc(100% - 50px)}</style><iframe src="http://localhost:' + port + '/index.html"></iframe>'); dy = 50; }
+  const wejdz = async () => { await p.goto('about:blank'); await p.goto(wRamce ? 'http://127.0.0.1:' + s2.address().port + '/r' : 'http://127.0.0.1:' + port + '/index.html'); await p.waitForTimeout(wRamce ? 1200 : 400); f = wRamce ? p.frames().find(x => /index\.html/.test(x.url())) : p;
+    await f.evaluate(h => { location.hash = h; }, '#notatki/' + OB.ch); await f.waitForSelector('#nf-' + OB.id + ' .ntfig-b>svg', {timeout: 30000}); };
+  const st = () => f.evaluate(id => { const F = document.getElementById('nf-' + id), b = F.querySelector('.ntfig-b'), g = b.querySelector('svg'), m = g.querySelector('image'), i = b.querySelector('.ob-i'), r = g.getBoundingClientRect(), ir = i.getBoundingClientRect(), t = [...g.querySelectorAll('text')], N = F.nextElementSibling.getBoundingClientRect();
+    return {jest: b.classList.contains('ob-jest'), zle: b.classList.contains('ob-zle'), href: m.getAttribute('href'), h: r.height, w: r.width, nast: N.top + scrollY, dl: document.documentElement.scrollHeight, bok: document.documentElement.scrollWidth <= innerWidth && r.left >= 0 && r.right <= innerWidth,
+      odl: Math.round(r.top - innerHeight), ib: i.getClientRects().length > 0, iw: ir.left >= r.left && ir.right <= r.right && ir.top > r.top && ir.bottom < r.bottom, prz: !!i.querySelector('button') && i.querySelector('button').getBoundingClientRect().height, teksty: t.length > 30 && t.every(x => x.getBoundingClientRect().width > 0),
+      krycie: getComputedStyle(g.querySelector('use')).opacity, fzv: !!document.querySelector('.fzv')}; }, OB.id);
+  const do_ = async d => { await f.evaluate(([id, d]) => scrollTo({top: scrollY + document.querySelector('#nf-' + id + ' svg').getBoundingClientRect().top - innerHeight - d, behavior: 'instant'}), [OB.id, d]); await p.waitForTimeout(350); }, jest = async ms => { const t = Date.now(); while (Date.now() - t < ms) { const s = await st(); if (s.jest && s.krycie === '1') return true; await p.waitForTimeout(50); } return false; };
+  await wejdz(); await f.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(500); const a = await st();
+  if (a.odl > 1000) { ok(!zad.length && !a.jest, 'po otwarciu rozdziału obraz się nie pobiera (rycina ' + a.odl + ' px pod ekranem)'); await do_(1150); ok(!zad.length, '1150 px przed ekranem: jeszcze nie'); }
+  else console.log('      rycina jest od razu ' + a.odl + ' px pod ekranem');
+  await do_(800); ok(await jest(5000) && zad.length === 1, '800 px przed ekranem: obraz pobrany, jeden raz (' + zad.length + ')');
+  await f.evaluate(id => document.getElementById('nf-' + id).scrollIntoView({block: 'start', behavior: 'instant'}), OB.id); await p.waitForTimeout(300); const z = await st(); ok(Math.abs(z.h - a.h) < .5 && Math.abs(z.nast - a.nast) < 1 && z.dl === a.dl, 'nic nie skacze (' + Math.round(z.h) + ' px przed i po)'); ok(z.bok && z.teksty && !z.ib, 'mieści się w szerokości, napisy są, informacja znikła');
+  // ten sam podrozdział narysowany od nowa: obraz jest od razu, bez drugiego pobrania
+  await f.evaluate(id => { const k = document.getElementById('nf-' + id).closest('.nts').querySelector('.ntck input'); k.click(); k.click(); }, OB.id); await p.waitForTimeout(500); ok(await jest(1500) && zad.length === 1, 'po przerysowaniu podrozdziału obraz zostaje');
+  await f.evaluate(() => { location.hash = '#notatki/jezyk'; }); await p.waitForTimeout(500); await f.evaluate(h => { location.hash = h; }, '#notatki/' + OB.ch); await f.waitForSelector('#nf-' + OB.id + ' svg'); ok(await jest(1500) && zad.length === 1, 'po wyjściu i powrocie do rozdziału też');
+  await f.evaluate(id => scrollTo({top: scrollY + document.querySelector('#nf-' + id + ' svg').getBoundingClientRect().top - 60, behavior: 'instant'}), OB.id); await p.waitForTimeout(400); const bb = await f.evaluate(id => { const r = document.querySelector('#nf-' + id + ' svg').getBoundingClientRect(); return {x: r.x + r.width / 2}; }, OB.id);
+  if (pc) { await p.mouse.click(bb.x, 400 + dy); ok(await czekaj(f, true), 'kliknięcie otwiera przeglądarkę rycin'); await spokoj(f);
+    ok(await f.evaluate(() => { const u = [...document.querySelectorAll('.fzv use')]; return u.length > 0 && u.every(x => getComputedStyle(x).opacity === '1' && x.getBoundingClientRect().width > 50 && !!document.querySelector(x.getAttribute('href')).getAttribute('href')); }), 'obraz jest też w przeglądarce rycin'); await p.keyboard.press('Escape'); await czekaj(f, false); await p.waitForTimeout(400); }
+  else { const cdp = await c.newCDPSession(p), T = palce(cdp), sk = () => p.evaluate(() => visualViewport.scale), ruch = async (a, z) => { const S = async (t, L) => { const q = await sk(); await T(t, L.map(v => [v[0] / q, v[1] / q])); }; await S('touchStart', a.slice(0, 1)); await S('touchStart', a); for (let i = 1; i <= 14; i++) { await S('touchMove', a.map((q, j) => [q[0] + (z[j][0] - q[0]) * i / 14, q[1]])); await p.waitForTimeout(30); } await T('touchEnd', []); await p.waitForTimeout(400); };
+    await gest(p, f, ruch, bb.x, H / 2, 'rycina z obrazem'); }
+  // obraz się nie wczytuje: napisy, tło, krótka informacja i przycisk; ponowna próba działa
+  await c.route('**/ryciny/obrazy/**', q => q.abort()); zad.length = 0; await wejdz(); await do_(200); for (let i = 0; i < 40 && !(await st()).zle; i++) await p.waitForTimeout(50); const e = await st(); ok(e.zle && e.ib && e.iw && e.prz >= 44 && e.teksty && !e.href && Math.abs(e.h - a.h) < .5, 'bez obrazu: napisy, informacja i przycisk ' + e.prz + ' px, ta sama wysokość');
+  await c.unroute('**/ryciny/obrazy/**'); await f.evaluate(id => document.querySelector('#nf-' + id + ' .ob-i').scrollIntoView({block: 'center', behavior: 'instant'}), OB.id); await p.waitForTimeout(300); const kn = await f.$('#nf-' + OB.id + ' [data-obr]'); if (pc) await kn.click(); else await kn.tap(); ok(await jest(4000) && !(await st()).fzv && !(await st()).ib, '„Spróbuj jeszcze raz” wczytuje obraz i niczego nie otwiera');
+  if (pc && !wRamce) { await wejdz(); await p.evaluate(() => { scrollTo(0, 0); dispatchEvent(new Event('beforeprint')); }); await p.waitForTimeout(700); await p.emulateMedia({media: 'print'}); await p.waitForTimeout(500); const d = await st(); ok(d.jest && d.krycie === '1' && d.h > 100 && !d.ib, 'wydruk: obraz jest także wtedy, gdy nikt do ryciny nie dojechał'); await p.emulateMedia({media: 'screen'}); }
+  ok(!er.length, 'bez błędów JS ' + er.slice(0, 2)); await c.close(); if (s2) s2.close(); }
+
 (async () => { const s = await serwer(), port = s.address().port, adres = 'http://127.0.0.1:' + port + '/index.html', b = await chromium.launch();
   for (const [n, W, H] of [['tab-poziomo', 1280, 800], ['tab-pionowo', 800, 1280], ['telefon', 390, 844]]) if (co.includes(n)) { console.log('== ' + n + ' ' + W + '×' + H); await dotyk(b, adres, W, H); }
   if (co.includes('komputer')) { console.log('== komputer'); await komputer(b, adres); }
   if (co.includes('hybryda')) { console.log('== laptop z ekranem dotykowym'); await hybryda(b, adres); }
   if (co.includes('ramka')) for (const [W, H] of [[1280, 800], [800, 1280], [390, 844]]) { console.log('== ramka ' + W + '×' + H); await ramka(port, W, H); }
+  if (co.includes('obraz')) for (const [n, W, H, r] of [['telefon', 390, 844], ['tab-pionowo', 800, 1280], ['tab-poziomo', 1280, 800, 1], ['telefon', 390, 844, 1], ['komputer', 1280, 900], ['komputer', 1280, 900, 1]]) { console.log('== obraz: ' + n + (r ? ' w ramce' : '')); const q = r ? await chromium.launch({args: ['--site-per-process']}) : b; await obraz(q, port, n, W, H, r); if (r) await q.close(); }
   await b.close(); s.close(); console.log(zle ? 'NIEZALICZONE: ' + zle : 'WSZYSTKO OK'); process.exit(zle ? 1 : 0); })();

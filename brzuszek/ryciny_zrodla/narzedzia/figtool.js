@@ -16,7 +16,7 @@ import sys,importlib.util
 spec=importlib.util.spec_from_file_location('bs',sys.argv[1]);bs=importlib.util.module_from_spec(spec);spec.loader.exec_module(bs)
 w=[]
 try:
-    svg,h=bs.check_fig_svg(sys.argv[2],open(sys.argv[3],encoding='utf-8').read(),sys.argv[2]+'.svg',w)
+    svg,h=bs.check_fig_svg(sys.argv[2],open(sys.argv[3],encoding='utf-8').read(),sys.argv[2]+'.svg',w,sys.argv[3][:-4]+'.webp')
     print('KONTRAKT OK, viewBox 0 0 380 %g, %d KB'%(h,len(svg)//1024))
     for x in w: print('OSTRZEŻENIE: '+x)
 except bs.SrcError as e:
@@ -28,7 +28,7 @@ for(const id of args){const f=path.join(DIR,id+'.svg');const say=s=>console.log(
   if(!fs.existsSync(f)){say('BRAK PLIKU '+f);bad++;continue}
   const r=spawnSync('python3',['-I','-c',PY,path.join(W,'tools/build_site.py'),id,f],{encoding:'utf8'});
   (r.stdout+(r.status&&r.status!==3?r.stderr:'')).trim().split('\n').forEach(say);if(r.status){bad++;continue}
-  const svg=fs.readFileSync(f,'utf8').replace(/<\?xml.*?\?>/s,'');
+  const svg=fs.readFileSync(f,'utf8').replace(/<\?xml.*?\?>/s,'').replace('href="'+id+'.webp"','href="file://'+f.slice(0,-4)+'.webp"');
   for(const [name,w,dsf] of [['tel',350,2],['duzy',900,1]]){
     const tmp=path.join(PREV,'_'+id+'_'+process.pid+'.html');fs.writeFileSync(tmp,page(w,svg));
     const p=await b.newPage({viewport:{width:w+32,height:900},deviceScaleFactor:dsf});await p.goto('file://'+tmp);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(250);

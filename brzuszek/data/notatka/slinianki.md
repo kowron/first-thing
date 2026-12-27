@@ -32,6 +32,8 @@ Przyusznica leży na bocznej stronie głowy, bezpośrednio przed uchem i przed p
 - **część powierzchowną** – spłaszczoną, lekko wypukłą, trójkątną, leżącą na gałęzi żuchwy i na tylnym odcinku mięśnia żwacza; podstawa trójkąta sięga ku górze prawie do łuku jarzmowego, a wierzchołek, czyli **wyrostek szyjny** (*processus cervicalis*), schodzi do okolicy kąta żuchwy, gdzie nieraz styka się ze ślinianką podszczękową; jest to najstarsza rozwojowo część gruczołu;
 - **część głęboką** (*processus retromandibularis*) – młodszą rozwojowo, ukrytą w dole zażuchwowym.
 
+@fig przyusznica-3d | Przyusznica lewa (*glandula parotis*) z trzech stron: część powierzchowna na żwaczu, część głęboka (*processus retromandibularis*) za gałęzią żuchwy.
+
 Przy otwieraniu ust, zwłaszcza w czasie mowy i żucia, kąt żuchwy uciska gruczoł i jakby go masuje, co przypuszczalnie ma znaczenie dla wydzielania; ślina może wtedy wydostawać się z przewodu „wystrzałowo”.
 
 ### Dół zażuchwowy i przestrzeń przygardłowa

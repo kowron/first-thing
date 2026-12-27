@@ -1100,7 +1100,62 @@ FIG_VAR_RE = re.compile(r'var\(\s*--[A-Za-z0-9_-]+\s*(?:,[^()]*(?:\([^()]*\)[^()
 FIG_COLOR_ATTR = re.compile(r'\b(fill|stroke|stop-color|flood-color|color)\s*[:=]\s*["\']?\s*([^;"\'>]+)')
 
 
-def check_fig_svg(fid, text, fn, warn):
+OBRAZ_KB = 300                    # rycina z renderem: najwyżej jeden obraz WebP, tyle KB…
+OBRAZ_SZER = (1000, 1600)         # …taka szerokość w pikselach (380 jednostek ryciny = cała szerokość)…
+OBRAZ_MPX = 6.0                   # …i tyle milionów pikseli (tablet trzyma w pamięci 4 bajty na piksel)
+
+
+def webp_wymiary(d):
+    """(szerokość, wysokość) nieruchomego WebP albo None"""
+    if len(d) < 30 or d[:4] != b'RIFF' or d[8:12] != b'WEBP' or int.from_bytes(d[4:8], 'little') + 8 > len(d):
+        return None
+    k = d[12:16]
+    if k == b'VP8X':
+        return None if d[20] & 2 else (int.from_bytes(d[24:27], 'little') + 1, int.from_bytes(d[27:30], 'little') + 1)
+    if k == b'VP8 ':
+        return int.from_bytes(d[26:28], 'little') & 0x3fff, int.from_bytes(d[28:30], 'little') & 0x3fff
+    if k == b'VP8L':
+        n = int.from_bytes(d[21:25], 'little')
+        return (n & 0x3fff) + 1, (n >> 14 & 0x3fff) + 1
+    return None
+
+
+def check_fig_obraz(fid, svg, bad, obraz):
+    """Jedyny wyjątek od zakazu odwołań: <image id="<id>-…" href="<id>.webp" x y width height/>, plik <id>.webp leży obok <id>.svg.
+    Na stronie obraz jest osobnym plikiem ryciny/obrazy/<id>.webp i dochodzi dopiero przy ekranie: zamiast href zostaje data-obraz (czyta go obrSzukaj w template.html)."""
+    im = re.findall(r'<image\b[^>]*>', svg, re.I)
+    if not im:
+        if obraz and os.path.isfile(obraz):
+            raise bad('%s.webp lies next to the figure, but the figure has no <image href="%s.webp">' % (fid, fid))
+        return svg
+    if len(im) != 1:
+        raise bad('only one <image> per figure is allowed (repeat it with <use href="#id"> and clipPath)')
+    tag = im[0]
+    at = dict(re.findall(r'\s([A-Za-z:_-]+)\s*=\s*"([^"]*)"', tag))
+    if re.sub(r'\s[A-Za-z:_-]+\s*=\s*"[^"]*"', '', tag).replace(' ', '') not in ('<image/>', '<image>') or not set(at) <= {'id', 'href', 'x', 'y', 'width', 'height'}:
+        raise bad('<image> may have only id, href, x, y, width, height')
+    if at.get('href') != fid + '.webp':
+        raise bad('<image> must have href="%s.webp" (own file next to the figure; no base64, no other address)' % fid)
+    try:
+        w, h = float(at['width']), float(at['height'])
+    except (KeyError, ValueError):
+        raise bad('<image> needs width and height in viewBox units')
+    if not obraz or not os.path.isfile(obraz):
+        raise bad('image file %s.webp not found next to the figure' % fid)
+    d = open(obraz, 'rb').read()
+    wy = webp_wymiary(d)
+    if not wy:
+        raise bad('%s.webp is not a still WebP image' % fid)
+    if len(d) > OBRAZ_KB * 1024:
+        raise bad('%s.webp has %.0f KB, the limit is %d KB' % (fid, len(d) / 1024, OBRAZ_KB))
+    if not OBRAZ_SZER[0] <= wy[0] <= OBRAZ_SZER[1] or wy[0] * wy[1] > OBRAZ_MPX * 1e6:
+        raise bad('%s.webp has %d x %d px; allowed width %d-%d px and at most %.0f million pixels' % ((fid,) + wy + OBRAZ_SZER + (OBRAZ_MPX,)))
+    if h <= 0 or abs(w / h * wy[1] / wy[0] - 1) > .01:
+        raise bad('<image> %g x %g has other proportions than %s.webp (%d x %d px)' % ((w, h, fid) + wy))
+    return svg.replace(tag, re.sub(r'\shref\s*=\s*"[^"]*"', ' data-obraz="ryciny/obrazy/%s.webp"' % fid, tag))
+
+
+def check_fig_svg(fid, text, fn, warn, obraz=None):
     """Validate and clean one figure (contract: data_fig_contract.md). -> (svg string, viewBox height). Raises SrcError."""
     svg = re.sub(r'<\?xml.*?\?>', '', text, flags=re.S)
     svg = re.sub(r'<!DOCTYPE.*?>', '', svg, flags=re.S | re.I)
@@ -1108,6 +1163,7 @@ def check_fig_svg(fid, text, fn, warn):
     bad = lambda m: SrcError('%s: %s' % (fn, m))
     if not svg.lower().startswith('<svg') or not svg.lower().endswith('</svg>') or svg.lower().count('<svg') != 1:
         raise bad('must be exactly one <svg>…</svg> element (no nested <svg>)')
+    svg = check_fig_obraz(fid, svg, bad, obraz)
     if re.search(r'<script|<foreignObject|\son[a-z]+\s*=|javascript:|<iframe|<object|<embed|<audio|<video|<a[\s>]|<use[^>]*\s(?:xlink:)?href\s*=\s*["\'](?!#)', svg, re.I):
         raise bad('scripts, event handlers, foreignObject, links and external references are not allowed')
     if re.search(r'<style\b|@import|<link\b', svg, re.I):
@@ -1180,7 +1236,7 @@ def load_notes(ndir, warn, gfx=None):
     chs.sort(key=lambda c: (c['order'] if c['order'] is not None else NOTE_ORDER.get(c['id'], 1000), c['id']))
     for c in chs:
         c['ord'] = c.pop('order') if c['order'] is not None else NOTE_ORDER.get(c['id'], 1000)
-    seen, svg_ids, used, apps = {}, {}, set(), {}
+    seen, svg_ids, used, apps, obrazy = {}, {}, set(), {}, {}
     for k, g in (gfx or {}).items():
         for i in re.findall(r'\sid="([^"]+)"', g):
             svg_ids[i] = 'gfx/%s.svg' % k
@@ -1213,7 +1269,9 @@ def load_notes(ndir, warn, gfx=None):
                     txt = open(path, encoding='utf8').read()
                 except UnicodeDecodeError as e:
                     raise SrcError('notatka/fig/%s.svg: not valid UTF-8 (%s)' % (fid, e))
-                b['svg'], _ = check_fig_svg(fid, txt, 'notatka/fig/%s.svg' % fid, warn)
+                b['svg'], _ = check_fig_svg(fid, txt, 'notatka/fig/%s.svg' % fid, warn, path[:-4] + '.webp')
+                if ' data-obraz="' in b['svg']:
+                    obrazy[fid] = path[:-4] + '.webp'
                 used.add(fid)
                 nf += 1
                 for i in re.findall(r'\sid="([^"]+)"', b['svg']):
@@ -1226,7 +1284,9 @@ def load_notes(ndir, warn, gfx=None):
         for fn in sorted(os.listdir(fdir)):
             if fn.lower().endswith('.svg') and fn[:-4] not in seen:
                 warn.append('notatka/fig/%s: not referenced by any "@fig" line' % fn)
-    return {'ch': chs, '_apps': sorted(apps)}, rep
+            if re.search(r'\.(webp|png|jpe?g|gif|avif)$', fn, re.I) and fn not in {k + '.webp' for k in obrazy}:
+                raise SrcError('notatka/fig/%s: image not used by any figure (allowed: <id>.webp of the figure <id>.svg)' % fn)
+    return {'ch': chs, '_apps': sorted(apps), '_obrazy': obrazy}, rep
 
 
 # ------------------------------------------------------------- apps embedded in the notes (@app)
@@ -1463,6 +1523,7 @@ def main():
         bzd, bze, missing, overrides, bsort = build_bazum(src, EN, has_en, warn)
         gfx = load_gfx(os.path.join(a.data, 'gfx'), warn)
         ntd, nrep = load_notes(os.path.join(a.data, 'notatka'), warn, gfx)
+        obrazy = ntd.pop('_obrazy')
         appd, app_css, app_js, arep = load_apps(sorted(set(ntd.pop('_apps')) | {k for k, v in NOTE_APPS.items() if os.path.exists(os.path.join(a.data, v['data']))}), a.data, warn)
         # atlas 3D układu pokarmowego: samo osadzenie (zakładka „Atlas”, przyciski „W atlasie”); narządy i opisy są w site/atlas/, silnik i naczynia w ../serduszkarum/atlas/3d/ – pobierane po otwarciu
         for f, kind in (('app_atlas_pok.css', 'css'), ('app_atlas_pok.js', 'js')):
@@ -1523,6 +1584,11 @@ def main():
             with open(os.path.join(rd, ch + '.js'), 'w', encoding='utf8') as f:
                 f.write('__ryc(%s,%s);\n' % (json.dumps(ch), json.dumps(figs, ensure_ascii=False, separators=(',', ':'))))
 
+    if obrazy:                    # obrazy rycin: osobne pliki, przeglądarka pobiera je dopiero przy ekranie
+        os.makedirs(os.path.join(rd, 'obrazy'))
+        for fid, p in obrazy.items():
+            shutil.copyfile(p, os.path.join(rd, 'obrazy', fid + '.webp'))
+
     # ------------------------------------------------------------------ report
     R = []
     R.append('BAZUM  (%d questions, %d categories, sort: %s)' % (len(bzd['q']), len(bzd['cats']), bsort))
@@ -1553,6 +1619,8 @@ def main():
         R.append('  chapter order in the tab: ' + ' > '.join(c['id'] for c in ntd['ch']))
     R.append('GFX: %s' % (', '.join(sorted(gfx)) or '(none)'))
     R.append('RYCINY: %s' % ('w index.html' if a.jeden_plik else '%d plików ryciny/*.js, razem %.0f KB, największy %.0f KB' % (len(ryc), sum(len(v) for f_ in ryc.values() for v in f_.values()) / 1024, max([sum(len(v) for v in f_.values()) for f_ in ryc.values()] or [0]) / 1024)))
+    if obrazy:
+        R.append('OBRAZY RYCIN: ' + ', '.join('%s %.0f KB' % (k, os.path.getsize(p) / 1024) for k, p in obrazy.items()) + ' (limit %d KB na rycinę)' % OBRAZ_KB)
     R.append('DOPISKI: mapa przeniesienia – %d akapitów, %d kluczy „powtórzone”' % (sum(len(v) for v in anm.get('a', {}).values()), len(anm.get('t', {}))))
     if has_en:
         R.append('ENGLISH dictionary: %d Latin keys; conflicts (same Latin, different English): %d' % (len(D), len(conflicts)))
