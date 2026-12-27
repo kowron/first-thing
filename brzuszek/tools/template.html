@@ -1483,19 +1483,8 @@ html.bz1 .bzsw{display:flex}
 .ntu4 h3.ntu-h{margin-top:20px;font:700 15.5px/1.3 var(--sans);color:var(--ink);letter-spacing:0}
 .ntu4 h3.ntu-h .ntu-t:before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;border-radius:50%;background:var(--tis2);vertical-align:middle}
 .ntu-lab+.ntu4 h3.ntu-h{margin-top:12px}
-.ntu4.on h3.ntu-h{margin-top:10px}
 .nts h2+.ntsb>.ntu:first-child h3{margin-top:18px}
 .nts h2+.ntsb>.ntb:first-child{margin-top:18px}
-.ntu.on h3.ntu-h{margin-top:12px}
-.ntu.on .ntu-t{color:var(--ink3);cursor:pointer}
-.ntu.on .ntu-b,.nts.done .ntsb{display:none}
-.ntu.on.peek .ntu-b,.nts.done.peek .ntsb{display:block}
-.nts.done{padding-bottom:16px}
-.nts.done h2{cursor:pointer;color:var(--ink2)}
-.ntpk{display:inline-flex;align-items:center;gap:4px;min-height:30px;padding:0 10px;border:0;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line2);font:700 12px/1 var(--sans);color:var(--ink2);cursor:pointer;-webkit-tap-highlight-color:transparent}
-.ntpk svg{width:12px;height:12px;transition:transform .25s var(--ease)}
-.ntpk[aria-expanded="true"] svg{transform:rotate(180deg)}
-.ntpk.ntall{background:var(--ann-bg,#fcf1f4);box-shadow:inset 0 0 0 1px var(--line2);color:var(--ink)}
 @media (max-width:480px){.ntck.sm span{display:none}.ntck.sm{padding:0 6px}.ntu-r .pgt{display:none}}
 .nts h2+h3{margin-top:20px}
 .ntb{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
@@ -1634,14 +1623,31 @@ html.bz1 .bzsw{display:flex}
 .ntbk .nts h2{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:.7em;row-gap:.1em;margin:0 0 .65em;font:620 1.62em/1.15 var(--serif);letter-spacing:-.012em;hyphens:manual;-webkit-hyphens:manual;break-after:avoid;text-wrap:balance}
 .ntbk .nts h2 .nts-t{min-width:0}
 .ntbk .nts.rd h2 .nts-t{color:var(--ink2)}
+/* podrozdział powtórzony: cały wiersz tytułu jest przyciskiem, który zwija i rozwija treść */
+.ntbk .nts.rd h2{column-gap:.33em}
+.ntbk .nts h2 .nts-z{display:inline-flex;align-items:baseline;gap:.25em;margin:0;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;text-align:left;text-wrap:inherit;hyphens:inherit;-webkit-hyphens:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.nts-z:after{content:"";position:absolute;inset:-9px 0;border-radius:10px}
+.nts-z>span:first-child{min-width:0}
+.nts-s{flex:none;align-self:flex-start;display:grid;place-items:center;width:26px;height:26px;margin-top:calc(.575em - 13px);border-radius:50%;background:var(--tis-soft);box-shadow:inset 0 0 0 1px var(--line2);color:var(--tis-deep)}
+.nts-s svg{transition:transform .2s var(--ease)}
+.nts-z[aria-expanded="true"] .nts-s svg{transform:rotate(180deg)}
+@media (hover:hover){.ntbk .nts.rd h2 .nts-z:hover{color:var(--ink)}}
+.nts-z:focus-visible{outline:none}.nts-z:focus-visible:after{outline:2.5px solid var(--tis)}
+.ntbk .nts h2 :is(.ntatl,.ntkr){position:relative;z-index:1}.ntbk .nts h2 .ntck{z-index:1}
+.ntbk .nts h2 .ntck.sm:before{content:"";position:absolute;inset:-7px}
+.ntbk .nts.zw h2{margin-bottom:0}
+.nts.zw>.ntdz{display:none}
 .ntbk .nts .pgt{flex:none;margin:0;padding:0;border-radius:0;background:none;font:600 12.5px/1.2 var(--sans);letter-spacing:.01em;color:var(--ink3);white-space:nowrap;position:static}
 .ntbk .nts h2 .ntck.sm{margin-left:auto;align-self:center;min-width:32px;min-height:32px;padding:0 2px;gap:6px;justify-content:center;background:none;box-shadow:none;font:600 11.5px/1 var(--sans);color:var(--ink3)}
 .ntbk .nts h2 .ntck.sm.on{background:none;box-shadow:none;color:var(--good)}
 .ntbk .nts h2 .ntck.sm i{width:18px;height:18px;border-radius:5px}
 .ntbk .nts h2 .ntck.sm i svg{width:12px;height:12px}
 @media (max-width:599.9px){.ntbk .nts h2 .ntck.sm span{display:none}}
-@media (max-width:599.9px){.ntbk .nts h2 .nts-t{grid-column:1;grid-row:1}.ntbk .nts h2 .pgt{grid-column:1;grid-row:2}.ntbk .nts h2 .ntck.sm{grid-column:2;grid-row:1/3}}
-@media (min-width:600px){.ntbk .nts h2{display:flex;flex-wrap:wrap}}
+/* „powtórzone” stoi zawsze w prawym górnym rogu nagłówka (nie ucieka spod palca przy zwijaniu); strony, „w bazie” i „W atlasie” zawijają się pod tytuł */
+.ntbk .nts h2{position:relative;display:flex;flex-wrap:wrap;row-gap:8px;padding-right:100px}
+.ntbk .nts h2 .ntck.sm{position:absolute;top:0;right:0;margin:0;min-height:0;height:calc(var(--ntf)*1.863)}
+.ntbk .nts h2 .ntatl{margin-left:0}
+@media (max-width:599.9px){.ntbk .nts h2{padding-right:44px}}
 .ntbk .nts h3{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;column-gap:.7em;margin:1.8em 0 .5em;font:700 1.07em/1.3 var(--sans);letter-spacing:0;color:var(--tis-deep);hyphens:manual;-webkit-hyphens:manual;break-after:avoid;text-wrap:balance}
 .ntbk .nts h2+.ntsb>.ntu:first-child h3,.ntbk .nts h2+.ntsb>.ntu-lab:first-child{margin-top:.2em}
 .ntbk .ntu4 h3.ntu-h{margin:1.4em 0 .4em;font:italic 650 1em/1.3 var(--serif);color:var(--ink)}
@@ -1650,11 +1656,16 @@ html.bz1 .bzsw{display:flex}
 .ntbk .nts h3.ntu-lab{margin-top:1.7em}
 .ntbk .ntu0 .ntu-t{font-size:inherit;letter-spacing:0;text-transform:none}
 .ntbk .ntu-t{flex:0 1 auto}
-.ntbk .nts h2:has(.ntkr),.ntbk .nts h3:has(.ntkr){position:relative}
-.ntbk .nts .ntkr{position:absolute;left:-21px;top:.5em;width:24px;height:24px;margin:-10px 0 0;padding:0;border:0;background:none;cursor:pointer}
-.ntkr::before{content:'';position:absolute;left:8px;top:8px;width:9px;height:9px;border-radius:50%;background:#c42a6c}
-.ntbk .nts h2 .ntkr{top:.62em}
-.ntdz{margin:14px 0 0;font:500 12.5px/1.45 var(--sans);color:var(--ink3)}
+/* --baza: fiolet dawnej kropki „było w bazie”, na życzenie właściciela dokładnie ten sam */
+:root{--baza:#c42a6c}
+/* „4× w bazie”: o ten temat było pytanie w bazie (przycisk: stuknięcie mówi, o które); .ntkr-s – to samo w spisach, bez przycisku */
+.ntkr{position:relative;flex:none;display:inline-flex;align-items:center;min-height:26px;margin:0;padding:0 11px;border:0;border-radius:5px 13px;background:color-mix(in srgb,var(--baza) 7%,#fff);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--baza) 45%,#fff);color:var(--baza);font:800 12.5px/1 var(--sans);letter-spacing:0;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ntkr:after{content:"";position:absolute;inset:-9px -4px}
+.ntbk .nts :is(h2,h3) .ntkr{align-self:center}
+@media (hover:hover){.ntkr:hover{background:color-mix(in srgb,var(--baza) 14%,#fff)}}
+.ntkr-s{display:inline-block;padding:3px 7px 3px;border-radius:4px 9px;background:color-mix(in srgb,var(--baza) 7%,#fff);color:var(--baza);font:800 11px/1 var(--sans);white-space:nowrap;vertical-align:.08em}
+:is(.ntchr,.ntl) .ntkr-s{display:inline}
+.ntdz{margin:14px 0 0;padding:10px 14px;border-radius:5px 14px;background:color-mix(in srgb,var(--baza) 4%,#fff);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--baza) 30%,#fff);font:550 14px/1.45 var(--sans);color:var(--ink2)}
 .ntbk .ntu-b{min-width:0}
 
 .ntbk .ntb{gap:0;margin:0 0 .5em;min-width:0}
@@ -1764,7 +1775,8 @@ html.bz1 .bzsw{display:flex}
   .ntbk .nts{color:#000;font-size:11pt;line-height:1.5}
   .ntbk .nts+.nts{margin-top:14pt;padding-top:8pt;border-top:.5pt solid #999}
   .ntbk .nts h2,.ntbk .nts h3,.ntbk .nts h3.ntu-h{color:#000;break-after:avoid;page-break-after:avoid}
-  .ntbk .nts h2{font-size:16pt}
+  .ntbk .nts h2{font-size:16pt;padding-right:0}
+  .nts-s{display:none}.nts>.ntsb[hidden]{display:block!important;content-visibility:visible!important}.nts.zw>.ntdz{display:block}
   .ntbk .nts h3{font-size:11.5pt;margin-top:12pt}
   .ntbk .nts .pgt{color:#444}
   .ntbk .nts i.la,.ntbk .ntb i.la,.ntbk .ntb em.la{color:#000}
@@ -2891,7 +2903,7 @@ function szpilki(){view='szpilki';tab='szpilki';showBar('main');setWorld('m');
   if(!szEl){szEl=document.createElement('div');szEl.style.cssText='height:calc(100vh - 63px);height:calc(100dvh - 63px)';szEl.innerHTML='<iframe title="Szpilki" src="szpilki.html" style="display:block;width:100%;height:100%;border:0"></iframe>';document.body.appendChild(szEl)}
   moveInd();window.scrollTo(0,0)}
 var SPY=null;
-function spyOff(){if(SPY){try{SPY.disconnect()}catch(e){}SPY=null}}
+function spyOff(){document.body.style.minHeight='';if(SPY){try{SPY.disconnect()}catch(e){}SPY=null}}
 function page(h,still,keep){spyOff();app.innerHTML='<div class="wrap v'+(still?' still':'')+'">'+h+'</div>';if(!keep)window.scrollTo(0,0);dress(still)}
 /* dwie kolumny od 1040 px: nagłówek + reszta po lewej, kolumna boczna (rycina) po prawej; na telefonie kolejność: nagłówek, bok, reszta */
 function page2(head,side,rest,still,keep,sideCls,wrapCls){spyOff();app.innerHTML='<div class="wrap duo'+(still?' still':'')+(wrapCls?' '+wrapCls:'')+'"><div class="head v'+(still?' still':'')+'">'+head+'</div>'+(side?'<aside class="side'+(sideCls?' '+sideCls:'')+'">'+side+'</aside>':'')+'<div class="rest v'+(still?' still':'')+'">'+rest+'</div></div>';if(!keep)window.scrollTo(0,0);dress(still)}
@@ -3485,7 +3497,7 @@ function eggShow(el){var tx=el.getAttribute('data-egg')||'',F={};try{F=JSON.pars
   var k=0,i;for(i=0;i<tx.length;i++)k=(k*31+tx.charCodeAt(i))>>>0;F['e'+k]=1;try{localStorage.setItem(EGGK,JSON.stringify(F))}catch(e){}
   $$('.toast').forEach(function(x){x.parentNode.removeChild(x)});var d=document.createElement('div');d.className='toast eggt';d.style.animationDuration='7s';
   d.textContent=tx+'  \u00b7  '+Object.keys(F).length+'/'+EGGN;document.body.appendChild(d);setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},7000)}
-function toast(t){$$('.toast').forEach(function(x){x.remove()});var e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(function(){e.remove()},2300)}
+function toast(t,ms){$$('.toast').forEach(function(x){x.remove()});var e=document.createElement('div');e.className='toast'+(ms?' eggt':'');if(ms)e.style.animationDuration=ms+'ms';e.textContent=t;document.body.appendChild(e);setTimeout(function(){e.remove()},ms||2300)}
 function softRefresh(){if(view==='home'){var y=window.scrollY;home(false,true);window.scrollTo(0,y)}else if(view==='list')renderListRes()}
 
 /* --- NOTATKI: notatka z podręcznika (NTD z build_site.py: rozdziały z data/notatka/*.md) ---
@@ -3499,7 +3511,7 @@ function ntMerge(Rn,res){var ch=false;if(!Rn||typeof Rn!=='object')Rn={};
   Object.keys(Rn).forEach(function(k){var e=Rn[k];if(!e||typeof e.t!=='number')return;var l=NT.d[k];
     if(!l||e.t>l.t){NT.d[k]={in:e.in?1:0,t:e.t};ch=true}else if(l.t>e.t)res.push=true});
   Object.keys(NT.d).forEach(function(k){if(!Rn[k])res.push=true});
-  if(ntMigrate())ch=true;if(ch){ntSave();ntPaint()}}
+  if(ntMigrate())ch=true;if(ch){ntSave();ntPaint(null,true)}}
 /* Części podrozdziału: każdy blok „###” (np. cała chrząstka) i początek podrozdziału przed pierwszym „###”.
    Każdą część można oznaczyć jako powtórzoną – zwija się wtedy do nagłówka. Klucz części: rozdział/podrozdział/część.
    Bez własnego wpisu część dziedziczy stan podrozdziału (dawne zaznaczenia całych podrozdziałów obejmują wszystkie ich części).
@@ -3519,7 +3531,31 @@ function ntSt(c,s){var U=ntUnits(s),n=0,w=0,wo=0;U.forEach(function(u){var on=nt
 function ntDone(c){return c.secs.filter(function(s){return ntSt(c,s).all}).length}
 function ntPct(c){var w=0,wo=0;c.secs.forEach(function(s){var t=ntSt(c,s);w+=t.w;wo+=t.wo});return w?Math.round(wo/w*100):0}
 function ntCnt(c){var n=ntDone(c);return 'Powtórzone <b>'+ntPct(c)+'%</b> · '+n+' z '+c.secs.length+' '+pl(c.secs.length,'podrozdziału','podrozdziałów','podrozdziałów')}
-var NTPK={};
+/* Zwijanie: podrozdział oznaczony „powtórzone” jest zwinięty do tytułu. NTPK = powtórzone, ale rozwinięte ręcznie (tylko do końca wizyty, nigdzie się nie zapisuje).
+   Kto prowadzi do środka podrozdziału (spis treści, adres #notatki/…, własny odnośnik), najpierw woła ntRozw. Wyszukiwanie w przeglądarce rozwija samo: hidden="until-found". */
+var NTPK={},NTZK='naczyniarum:note:zw';
+function ntZw(c,s,st){return (st||ntSt(c,s)).all&&!NTPK[c.id+'/'+s.id]}
+function ntTyt(c,s,st){var t=trI(ntHs(s.t,s.s)[0]);return st.all?'<button type="button" class="nts-t nts-z" data-act="ntzw" data-v="'+esc(c.id+'/'+s.id)+'" aria-expanded="'+(ntZw(c,s,st)?'false':'true')+'" aria-controls="ntb-'+s.id+'"><span>'+t+'</span><span class="nts-s" aria-hidden="true">'+CHEV+'</span></button>':'<span class="nts-t">'+t+'</span>'}
+/* sam stan podrozdziału (oznaczenie, zwinięcie) bez budowania treści od nowa: ryciny i dopiski zostają na miejscu */
+function ntStan(c,s,szuka){var el=document.getElementById('nt-'+s.id);if(!el)return;var st=ntSt(c,s),zw=ntZw(c,s,st),b=$('.ntsb',el),ck=$('h2 .ntck',el),t=$('h2 .nts-t',el),d;
+  el.classList.toggle('rd',st.all);el.classList.toggle('zw',zw);if(!st.all)el.classList.remove('n-now');
+  if(ck){ck.classList.toggle('on',st.all);$('input',ck).checked=st.all}
+  if(t.classList.contains('nts-z')&&st.all)t.setAttribute('aria-expanded',zw?'false':'true');else if(t.classList.contains('nts-z')!==st.all){d=document.createElement('div');d.innerHTML=ntTyt(c,s,st);t.parentNode.replaceChild(d.firstChild,t)}
+  if(zw)b.setAttribute('hidden','until-found');else if(!szuka)b.removeAttribute('hidden')}
+/* zmiana f() nie rusza ekranu: górna krawędź podrozdziału id zostaje na swoim miejscu. Gdy pod zwiniętym zabraknie strony, dochodzi pusty dół; znika, gdy czytelnik przewinie wyżej (ntDol) */
+function ntStoi(id,f){var gdzie=function(){return document.getElementById('nt-'+id).getBoundingClientRect().top},y0=gdzie();f();var d=window.scrollY+gdzie()-y0,m=d-ntMax();
+  if(m>0)document.body.style.minHeight=Math.ceil(document.body.offsetHeight+m)+'px';if(Math.abs(d-window.scrollY)>.5)window.scrollTo({top:d,behavior:'instant'});ntSpyNow()}
+function ntDol(){var b=document.body;if(b.style.minHeight&&(view!=='notes'||app.getBoundingClientRect().bottom>=window.innerHeight))b.style.minHeight=''}
+function ntPoz(k){var q=String(k).split('/'),c=NTC[q[0]],s=c&&c.secs.filter(function(x){return x.id===q[1]})[0];return s?{c:c,s:s,k:q[0]+'/'+q[1],el:document.getElementById('nt-'+s.id)}:null}
+/* rozwija podrozdział, w którym jest cel */
+function ntRozw(k,szuka){var p=ntPoz(k);if(!p||!ntZw(p.c,p.s))return;NTPK[p.k]=1;if(ntCur()===p.c){ntStan(p.c,p.s,szuka);if(NTCUR===p.s.id)ntRoute(p.c.id,NTCUR)}}
+function ntPrzel(k){var p=ntPoz(k);if(!p||!p.el)return;if(ANED&&p.el.contains(ANED.li))anClose();anHide();NTJ=null;
+  ntStoi(p.s.id,function(){if(NTPK[p.k])delete NTPK[p.k];else NTPK[p.k]=1;ntStan(p.c,p.s)});if(NTCUR===p.s.id)ntRoute(p.c.id,NTCUR)}
+document.addEventListener('beforematch',function(e){var el=e.target.closest&&e.target.closest('.nts'),c=ntCur();if(el&&c)ntRozw(c.id+'/'+el.id.slice(3),true)});
+/* jednorazowa podpowiedź (na tym urządzeniu); true = właśnie pokazana */
+function ntPodp(){try{if(localStorage.getItem(NTZK))return false}catch(e){}if(ntPodp.b)return false;ntPodp.b=1;try{localStorage.setItem(NTZK,'1')}catch(e){}
+  toast('Powtórzone podrozdziały są zwinięte. Stuknij tytuł, żeby rozwinąć.',6000);return true}
+function ntPodpZa(){clearTimeout(ntPodp.t);ntPodp.t=setTimeout(function(){var c=ntCur();if(c&&!$('#langbox')&&!$('.intro')&&$('.nts.zw',app))ntPodp()},900)}
 function ntPodr(n){return n+' '+pl(n,'podrozdział','podrozdziały','podrozdziałów')}
 function ntLi(it){var h=it,k=null,l=0;if(typeof it!=='string'){h=it[0];k=it[1];l=it[2]||0}var ak=anKey(h),an=ak?anHtml(ak):'';
   return '<li'+(l?' class="'+(l===1?'c':'d')+'"':'')+(ak?' data-an="'+esc(ak)+'"':'')+'>'+trI(h)+an+(k&&k.length?'<ul>'+k.map(function(x){return ntLi(x)}).join('')+'</ul>':'')+'</li>'}
@@ -3561,11 +3597,6 @@ function ntBody(b){var h='',open=false;
     else{if(!open){h+='<ul class="ntb">';open=true}h+=(typeof x==='object'&&!Array.isArray(x)&&(x.p!=null||x.tb))?ntBlk(x):ntLi(x)}});
   if(open)h+='</ul>';return h}
 function ntCk(k,on,lab,cls,id){return '<label class="ntck'+(cls?' '+cls:'')+(on?' on':'')+'" title="Oznacz jako powtórzone"><input type="checkbox"'+(id?' id="'+id+'"':'')+' data-nt="'+esc(k)+'"'+(on?' checked':'')+'><i aria-hidden="true">'+I.ck+'</i><span>'+lab+'</span></label>'}
-function ntColl(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),one=U.length===1&&s._a.length===1,st=ntSt(c,s),L=st.all?[k]:[];
-  if(!one)U.forEach(function(u){if(ntUOn(c,s,u))L.push(ntUK(c,s,u))});return L}
-function ntAllBtn(c,s){var L=ntColl(c,s);if(!L.length)return '';var open=L.every(function(x){return NTPK[x]});
-  return '<button class="ntpk ntall" data-act="ntpeekall" data-v="'+esc(c.id+'/'+s.id)+'" aria-expanded="'+(open?'true':'false')+'"><span>'+(open?'Zwiń wszystkie':'Rozwiń wszystkie')+'</span>'+CHEV+'</button>'}
-function ntPeekBtn(key,open){return '<button class="ntpk" data-act="ntpeek" data-v="'+esc(key)+'" aria-expanded="'+(open?'true':'false')+'"><span>'+(open?'zwiń':'pokaż')+'</span>'+CHEV+'</button>'}
 /* „W atlasie” przy tytule: NAPP['mapa-tetnic'].dlaNotatki('rozdział/podrozdział[/część]') → narząd albo naczynie (kliknięcie obsługuje osadzenie atlasu: data-atlas) */
 function ntAtl(k){var a=NAPP['mapa-tetnic'],i=a&&a.dlaNotatki?a.dlaNotatki(k):null;return i?'<button type="button" class="ntatl" data-atlas="'+esc(i)+'" title="Pokaż w atlasie 3D"><span>W atlasie</span></button>':''}
 function ntSec(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),st=ntSt(c,s),one=U.length===1&&s._a.length===1,h='';NTAC={c:c,s:s,seen:{}};
@@ -3575,12 +3606,16 @@ function ntSec(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),st=ntSt(c,s),one=U.length==
     h+='<div class="ntu'+(u.h==null?' ntu0':'')+(u.lv===4?' ntu4':'')+'" id="nu-'+esc(s.id+'-'+u.id)+'">'
      +(u.h==null?'':'<h3 class="ntu-h"><span class="ntu-t">'+trI(ntHs(u.h,u.s)[0])+'</span>'+(ntHs(u.h,u.s)[1]?'<span class="pgt">'+esc(ntHs(u.h,u.s)[1])+'</span>':'')+ntAtl(k+'/'+u.id)+'</h3>')
      +'<div class="ntu-b">'+ntBody(u.b)+'</div></div>'});
-  return '<section class="nts pc-m'+(st.all?' rd':'')+'" id="nt-'+s.id+'">'
-   +'<h2><span class="nts-t">'+trI(ntHs(s.t,s.s)[0])+'</span>'+(ntHs(s.t,s.s)[1]?'<span class="pgt">'+esc(ntHs(s.t,s.s)[1])+'</span>':'')+ntAtl(k)+ntCk(k,st.all,'powtórzone','sm','ntc-'+s.id)+'</h2>'
-   +'<div class="ntsb">'+h+anOrphans(c,s)+'</div>'+ntDocz(k)+'</section>'}
-/* kropka przy nagłówku = o ten temat było pytanie w bazie (data/baza_kropki.json); mały dopisek pod działem = pytanie było, ale notatka tego nie opisuje */
-var ntAtl0=ntAtl;ntAtl=function(k){var q=(NTD.kr||{})[k];return (q?'<button type="button" class="ntkr" data-act="ntkr" data-v="'+esc(q.join(' · '))+'" title="Było w bazie: '+esc(q.join(' · '))+'" aria-label="Było pytanie w bazie: '+esc(q.join(', '))+'"></button>':'')+ntAtl0(k)};
-function ntDocz(k){var q=(NTD.dz||{})[k];return q?'<p class="ntdz">W bazie było takie pytanie, możesz to doczytać: '+esc(q.join(' · '))+'</p>':''}
+  return '<section class="nts pc-m'+(st.all?' rd':'')+(ntZw(c,s,st)?' zw':'')+'" id="nt-'+s.id+'">'
+   +'<h2>'+ntTyt(c,s,st)+(ntHs(s.t,s.s)[1]?'<span class="pgt">'+esc(ntHs(s.t,s.s)[1])+'</span>':'')+ntAtl(k)+ntCk(k,st.all,'powtórzone','sm','ntc-'+s.id)+'</h2>'
+   +'<div class="ntsb" id="ntb-'+s.id+'"'+(ntZw(c,s,st)?' hidden="until-found"':'')+'>'+h+anOrphans(c,s)+'</div>'+ntDocz(k)+'</section>'}
+/* „4× w bazie” przy nagłówku = o ten temat było pytanie w bazie (data/baza_kropki.json; liczba = ile razy razem padły te pytania, podrozdział zbiera pytania ze swoich części); mały dopisek pod działem = pytanie było, ale notatka tego nie opisuje */
+function ntBaz(k){var K=NTD.kr||{},L=(K[k]||[]).slice();if(k.split('/').length===2)Object.keys(K).forEach(function(x){if(x.indexOf(k+'/')===0)K[x].forEach(function(q){if(!L.some(function(y){return y[0]===q[0]}))L.push(q)})});return L}
+function ntBazN(L){var n=L.reduce(function(a,q){return a+q[1]},0);return n?n+'×':''}
+function ntBazS(k){var L=ntBaz(k),n=ntBazN(L);return L.length?' <span class="ntkr-s">'+(n?n+' ':'')+'w bazie</span>':''}
+var ntAtl0=ntAtl;ntAtl=function(k){var L=ntBaz(k),n=ntBazN(L),v=esc(L.map(function(q){return q[0]+(q[1]&&L.length>1?' ('+q[1]+'×)':'')}).join(' · '));
+  return (L.length?'<button type="button" class="ntkr" data-act="ntkr" data-v="'+v+'" title="Było w bazie: '+v+'" aria-label="'+(n?n+' ':'')+'w bazie: '+v+'">'+(n?n+' ':'')+'w bazie</button>':'')+ntAtl0(k)};
+function ntDocz(k){var q=(NTD.dz||{})[k];return q?'<p class="ntdz">W bazie było takie pytanie, możesz to doczytać: '+esc(q.map(function(x){return x[0]}).join(' · '))+'</p>':''}
 function ntLead(t,em,p){return '<section class="lead ntl"><span class="eyebrow">'+I.spark+'Notatki · Bochenek</span><h1>'+esc(t)+(em?'<em>'+esc(em)+'</em>':'')+'</h1>'+p+'</section>'}
 /* Trasy: #notatki = lista rozdziałów (albo ostatnio otwarty rozdział, gdy wejście jest z zakładki lub z przeładowania),
    #notatki/<rozdział> oraz #notatki/<rozdział>/<podrozdział> (kotwica uzupełniana przy przewijaniu przez history.replaceState, bez wpisu w historii).
@@ -3588,7 +3623,9 @@ function ntLead(t,em,p){return '<section class="lead ntl"><span class="eyebrow">
 var NTLK='naczyniarum:note:last';
 function ntLast(){try{var v=localStorage.getItem(NTLK);return v&&NTC[v]?v:null}catch(e){return null}}
 function ntSetLast(v){try{if(v)localStorage.setItem(NTLK,v);else localStorage.removeItem(NTLK)}catch(e){}}
-function ntRoute(c,sec){if(window.__rycOtw&&window.__rycOtw())return;var h='#notatki'+(c?'/'+c:'')+(c&&sec?'/'+sec:'');try{history.replaceState(null,'',h)}catch(e){}}
+function ntRoute(c,sec){if(window.__rycOtw&&window.__rycOtw())return;var h='#notatki'+(c?'/'+c:'')+(c&&sec?'/'+sec:'');
+  /* zw: adres zapisany przy przewijaniu, a podrozdział jest zwinięty – po odświeżeniu ma zostać zwinięty (adres z odnośnika nie ma tego znacznika i rozwija) */
+  var p=c&&sec&&ntPoz(c+'/'+sec);try{history.replaceState(p&&ntZw(p.c,p.s)?{zw:1}:null,'',h)}catch(e){}}
 function ntPart(c){return (c.ord!=null&&c.ord>=20)?1:0}
 var NTPARTS=['Układ pokarmowy','Układ moczowo-płciowy'];
 function ntChIdx(c){return NTD.ch.indexOf(c)+1}
@@ -3601,8 +3638,8 @@ function notes(id,sec,useLast){if(ANED)anClose();anHide();view='notes';tab='nota
     var lst='';[0,1].forEach(function(pt){var L=NTD.ch.filter(function(x){return ntPart(x)===pt});if(!L.length)return;
       lst+='<section class="ntpart"><h2>'+NTPARTS[pt]+'</h2><ol class="ntchl">'+L.map(function(x){var all=ntDone(x)===x.secs.length,pc=ntPct(x);
         return '<li><a class="ntchr'+(all?' kn':'')+'" href="#notatki/'+esc(x.id)+'" data-act="ntch" data-v="'+esc(x.id)+'"><span class="no">'+ntChIdx(x)+'</span>'+ntMini(x,pc)+'<span class="tt"><b>'+esc(x.t)+'</b>'+(x.sub?'<span class="sb">'+esc(x.sub)+'</span>':'')
-          +'<span class="ss">'+x.secs.map(function(q){return trI(q.t)}).join(' · ')+'</span></span><span class="pp">'+(pc?pc+'%':'')+'</span></a></li>'}).join('')+'</ol></section>'});
-    page2('<section class="lead ntl"><span class="eyebrow">'+I.spark+'Notatki · Bochenek</span><h1>Spis treści</h1><p><b>'+NTD.ch.length+' '+pl(NTD.ch.length,'rozdział','rozdziały','rozdziałów')+'</b> w kolejności podręcznika. Wybierz rozdział.</p></section>','','<div class="ntlist">'+lst+'</div>'+colo(),false,false,'','ntbk ntbk-list');return}
+          +'<span class="ss">'+x.secs.map(function(q){var b=ntBaz(x.id+'/'+q.id),n=ntBazN(b);return trI(q.t)+(b.length?'\u00a0<span class="ntkr-s">'+(n||'w bazie')+'</span>':'')}).join(' · ')+'</span></span><span class="pp">'+(pc?pc+'%':'')+'</span></a></li>'}).join('')+'</ol></section>'});
+    page2('<section class="lead ntl"><span class="eyebrow">'+I.spark+'Notatki · Bochenek</span><h1>Spis treści</h1><p><b>'+NTD.ch.length+' '+pl(NTD.ch.length,'rozdział','rozdziały','rozdziałów')+'</b> w kolejności podręcznika. Wybierz rozdział.'+(Object.keys(NTD.kr||{}).length?' <span class="ntkr-s">2×</span> = tyle razy temat był w bazie.':'')+'</p></section>','','<div class="ntlist">'+lst+'</div>'+colo(),false,false,'','ntbk ntbk-list');return}
   if(multi)ntSetLast(c.id);
   var n=c.secs.length,ci=NTD.ch.indexOf(c),pv=ci>0?NTD.ch[ci-1]:null,nx=ci<NTD.ch.length-1?NTD.ch[ci+1]:null;
   var head=(multi?'<button class="goback" data-act="nthome">'+I.back+'Spis rozdziałów</button>':'')
@@ -3613,16 +3650,23 @@ function notes(id,sec,useLast){if(ANED)anClose();anHide();view='notes';tab='nota
   var side='<nav class="nttoc" id="nttoc" aria-label="Spis treści"><div class="ntt-bar"><button class="ntt-tg" data-act="nttoc" aria-expanded="false" aria-controls="nttp">'+smIc(I.list)+'<b>Spis treści</b><span id="nttcur">'+ntPodr(n)+'</span>'+CHEV+'</button>'
    +'<button class="ntt-up" data-act="nttop" aria-label="Do góry" title="Do góry">'+I.back+'</button></div>'
    +'<div class="ntt-pan" id="nttp">'+(multi?'<button class="ntt-ch" data-act="nthome">'+smIc(I.back)+'Wszystkie rozdziały<small>'+NTD.ch.length+'</small></button>':'')+'<p class="ntt-n" id="nttn">'+ntCnt(c)+'</p><ol class="ntt-list">'
-   +c.secs.map(function(s){return '<li><button data-act="ntjump" data-v="'+s.id+'"'+(function(){var t=ntSt(c,s);return t.all?' class="dn"':t.some?' class="pt"':''})()+'><span class="d"></span><span class="t">'+trI(ntHs(s.t,s.s)[0])+'</span><small>'+esc(ntHs(s.t,s.s)[1].split(';')[0].replace(/^s\. /,''))+'</small>'+'</button></li>'}).join('')+'</ol>'+pn+'</div></nav>';
+   +c.secs.map(function(s){return '<li><button data-act="ntjump" data-v="'+s.id+'"'+(function(){var t=ntSt(c,s);return t.all?' class="dn"':t.some?' class="pt"':''})()+'><span class="d"></span><span class="t"><span class="tx">'+trI(ntHs(s.t,s.s)[0])+'</span>'+ntBazS(c.id+'/'+s.id)+'</span><small>'+esc(ntHs(s.t,s.s)[1].split(';')[0].replace(/^s\. /,''))+'</small>'+'</button></li>'}).join('')+'</ol>'+pn+'</div></nav>';
   var body=c.secs.map(function(s){return ntSec(c,s)}).join('');
   page2(head,side,(ownLeg(body)?'<div class="ntleg">'+ownLeg(body)+'</div>':'')+body+nKon(c)+'<nav class="ntpn2" aria-label="Sąsiednie rozdziały">'+pn+'</nav><div class="ntfoot">'+(multi?'<button class="btn ghost sm" data-act="nthome"><span>Spis rozdziałów</span></button>':'')+syncChip()+'</div>'+colo(),false,false,'ntside na','ntbk ntbk-ch');
   app.firstChild.setAttribute('data-ch',c.id);ntSpy();ntApps();rycLoad(c.id);if(nx)setTimeout(function(){rycLoad(nx.id)},3500);
-  if(sec&&document.getElementById('nt-'+sec))ntJump(sec,true)}
+  if(sec&&document.getElementById('nt-'+sec)){var hs=null;try{hs=history.state}catch(e){}if(!(hs&&hs.zw))ntRozw(c.id+'/'+sec);ntJump(sec,true)}
+  ntPodpZa()}
 function ntCur(){var w=app.firstChild;return view==='notes'&&w&&w.getAttribute?NTC[w.getAttribute('data-ch')]:null}
-function ntPaintSec(c,s){var el=document.getElementById('nt-'+s.id);if(el){var t=document.createElement('div');t.innerHTML=ntSec(c,s);el.parentNode.replaceChild(t.firstChild,el)}
+function ntPaintSec(c,s,stan){var el=document.getElementById('nt-'+s.id);if(el&&stan)ntStan(c,s);else if(el){var t=document.createElement('div');t.innerHTML=ntSec(c,s);el.parentNode.replaceChild(t.firstChild,el)}
   var st=ntSt(c,s),b=$('.ntt-list button[data-v="'+s.id+'"]');if(b){b.classList.toggle('dn',st.all);b.classList.toggle('pt',!st.all&&st.some)}}
-function ntPaint(only){var c=ntCur();if(!c)return;if(ANED&&(!only||ANED.li.closest('#nt-'+only)))anClose();anHide();
-  c.secs.forEach(function(s){if(!only||only===s.id)ntPaintSec(c,s)});ntApps();
+function ntPaint(only,stan){var c=ntCur();if(!c)return;if(ANED&&(!only||ANED.li.closest('#nt-'+only)))anClose();anHide();
+  var maluj=function(){c.secs.forEach(function(s){if(!only||only===s.id)ntPaintSec(c,s,stan)})};
+  if(only)maluj();
+  else{ /* zmiana przyszła z innego urządzenia: miejsce czytania stoi, a podrozdział, w środku którego ktoś czyta, się nie zwija */
+    var L=ntOff()+30,A=null;$$('.nts').forEach(function(x){if(x.getBoundingClientRect().top<=L)A=x});
+    var a=A&&A.id.slice(3),k=c.id+'/'+a;if(A&&!A.classList.contains('rd')&&$('h2',A).getBoundingClientRect().bottom<L-30)NTPK[k]=1;
+    if(A){ntStoi(a,maluj);if(!document.getElementById('nt-'+a).classList.contains('rd'))NTPK[k]=0}else maluj();ntPodpZa()}
+  if(!stan)ntApps();
   var el=$('#nttn');if(el)el.innerHTML=ntCnt(c);nPo(c,only)}
 /* ---------- DOPISKI: pióro (rysik, palec, mysz) albo tekst, przy każdym punkcie notatki ----------
    Klucz: rozdział/podrozdział~skrót tekstu punktu (ten sam w trybie łacińskim i angielskim; po zmianie tekstu punktu dopisek trafia na koniec podrozdziału).
@@ -3801,7 +3845,7 @@ function ntTocOpen(on){var nv=$('#nttoc');if(!nv)return;nv.classList.toggle('ope
 var NTCUR=null,NTURL=0;
 function ntMark(id){var c=ntCur();if(!c)return;var cur=null;id=id||'';
   $$('.ntt-list button').forEach(function(b){if(b.getAttribute('data-v')===id){b.setAttribute('aria-current','true');cur=b}else b.removeAttribute('aria-current')});
-  var el=$('#nttcur');if(el)el.textContent=cur?$('.t',cur).textContent:ntPodr(c.secs.length);
+  var el=$('#nttcur');if(el)el.textContent=cur?$('.tx',cur).textContent:ntPodr(c.secs.length);
   var sd=$('.side.ntside');if(cur&&sd&&sd.scrollHeight>sd.clientHeight+4&&getComputedStyle(sd).overflowY!=='visible'){var r=cur.getBoundingClientRect(),q=sd.getBoundingClientRect();if(r.top<q.top+50||r.bottom>q.bottom-12)sd.scrollTop+=r.top-q.top-sd.clientHeight/2+r.height/2}
   if(id!==NTCUR){NTCUR=id;clearTimeout(NTURL);NTURL=setTimeout(function(){var cc=ntCur();if(cc&&NTCUR!==null)ntRoute(cc.id,NTCUR)},350)}}
 /* Skok ze spisu. Dawniej scrollIntoView + stały zegar „SPYLOCK” 900 ms: cel liczony raz (przed zmianą układu), a po upływie zegara
@@ -3829,7 +3873,7 @@ function ntJump(id,quick){var el=document.getElementById('nt-'+id);if(!el)return
     requestAnimationFrame(f)})()}
 function ntSpy(){var tk=false,h=function(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;ntSpyNow()})};
   window.addEventListener('scroll',h,{passive:true});SPY={disconnect:function(){window.removeEventListener('scroll',h)}};ntSpyNow()}
-function ntSpyNow(){var c=ntCur();if(!c||NTJ)return;var y=window.scrollY;
+function ntSpyNow(){ntDol();var c=ntCur();if(!c||NTJ)return;var y=window.scrollY;
   if(NTPIN){if(Math.abs(y-NTPIN.y)<=24){ntMark(NTPIN.id);return}NTPIN=null}
   var ss=$$('.nts'),line=ntOff()+30,cur='';
   for(var i=0;i<ss.length;i++){if(ss[i].getBoundingClientRect().top<=line)cur=ss[i].id.slice(3);else break}
@@ -3854,15 +3898,9 @@ document.addEventListener('click',function(e){var pn=e.target.closest('.pl-art .
   case 'wgrade':wGrade(v==='1');break;
   case 'whome':location.hash='#wym';wym();moveInd();break;
   case 'nttoc':ntTocOpen(!el.closest('.nttoc').classList.contains('open'));break;
-  case 'ntjump':ntJump(v);break;
-  case 'ntkr':toast('Było w bazie: '+v);break;
-  case 'ntpeekall':if(!v)break;(function(){var q=v.split('/'),c=NTC[q[0]],s=null;if(!c)return;c.secs.forEach(function(x){if(x.id===q[1])s=x});if(!s)return;
-      var L=ntColl(c,s),open=L.length&&L.every(function(x){return NTPK[x]});L.forEach(function(x){if(open)delete NTPK[x];else NTPK[x]=1});
-      var el=document.getElementById('nt-'+s.id),y0=el?el.getBoundingClientRect().top:0;ntPaint(s.id);var el2=document.getElementById('nt-'+s.id);if(el2){var d=el2.getBoundingClientRect().top-y0;if(Math.abs(d)>1)window.scrollBy(0,d)}})();break;
-  case 'ntpeek':if(!v)break;if(NTPK[v])delete NTPK[v];else NTPK[v]=1;var pq=v.split('/'),pe=pq.length===2?document.getElementById('nt-'+pq[1]):document.getElementById('nu-'+pq[1]+'-'+pq[2]);
-    if(pe){var po=!!NTPK[v];pe.classList.toggle('peek',po);var pb=pe.querySelector('.ntpk:not(.ntall)');if(pb){pb.setAttribute('aria-expanded',po?'true':'false');pb.firstChild.textContent=po?'zwiń':'pokaż'}}
-    (function(){var c=NTC[pq[0]],s=null;if(!c)return;c.secs.forEach(function(x){if(x.id===pq[1])s=x});var sec=s&&document.getElementById('nt-'+s.id),ab=sec&&$('.ntall',sec);if(!ab)return;
-      var t=document.createElement('div');t.innerHTML=ntAllBtn(c,s);if(t.firstChild)ab.parentNode.replaceChild(t.firstChild,ab)})();break;
+  case 'ntjump':var cj=ntCur();if(cj)ntRozw(cj.id+'/'+v);ntJump(v);break;
+  case 'ntzw':ntPrzel(v);break;
+  case 'ntkr':toast('Było w bazie: '+v,v.length>40?Math.min(9000,3000+v.length*35):0);break;
   case 'nttop':ntTocOpen(false);NTJ=null;NTPIN=null;window.scrollTo({top:0,behavior:RM||window.scrollY>2600?'auto':'smooth'});break;
   case 'app':if(NAPP[v]&&NAPP[v].open)NAPP[v].open();break;
   case 'ntch':location.hash='#notatki/'+v;break;
@@ -3914,15 +3952,13 @@ document.addEventListener('click',function(e){if($('.nttoc.open')&&!e.target.clo
 document.addEventListener('change',function(e){var k=e.target&&e.target.getAttribute&&e.target.getAttribute('data-nt');if(!k)return;var on=!!e.target.checked,t=Date.now(),pp=k.split('/'),c=NTC[pp[0]],s=null;
   if(c)c.secs.forEach(function(x){if(x.id===pp[1])s=x});
   if(!c||!s){NT.d[k]={in:on?1:0,t:t};ntSave();schedulePush();ntPaint();return}
-  var sk=c.id+'/'+s.id,U=ntUnits(s),el=document.getElementById('nt-'+s.id),y0=el?el.getBoundingClientRect().top:0;
+  var sk=c.id+'/'+s.id,U=ntUnits(s);
   if(pp.length===2){NT.d[sk]={in:on?1:0,t:t};U.forEach(function(u){NT.d[ntUK(c,s,u)]={in:on?1:0,t:t}});delete NTPK[sk]}
-  else{U.forEach(function(u){if(u.par===pp[2]&&!NT.d[ntUK(c,s,u)])NT.d[ntUK(c,s,u)]={in:ntUOn(c,s,u)?1:0,t:t}});NT.d[k]={in:on?1:0,t:t};delete NTPK[k];
+  else{U.forEach(function(u){if(u.par===pp[2]&&!NT.d[ntUK(c,s,u)])NT.d[ntUK(c,s,u)]={in:ntUOn(c,s,u)?1:0,t:t}});NT.d[k]={in:on?1:0,t:t};
     var all=U.every(function(u){return ntUOn(c,s,u)});NT.d[sk]={in:all?1:0,t:t}}
-  ntSave();schedulePush();ntPaint(s.id);
-  /* zwinięcie nie przesuwa ekranu: górna krawędź karty podrozdziału zostaje na swoim miejscu */
-  var el2=document.getElementById('nt-'+s.id);if(el2&&pp.length===2){var d=el2.getBoundingClientRect().top-y0;if(Math.abs(d)>1)window.scrollBy(0,d)}
+  ntSave();schedulePush();if(document.getElementById('nt-'+s.id))ntStoi(s.id,function(){ntPaint(s.id,true)});if(NTCUR===s.id)ntRoute(c.id,NTCUR);
   if(pp.length===3){var ub=document.getElementById('nu-'+s.id+'-'+pp[2]);if(ub){var r=ub.getBoundingClientRect(),of=ntOff()+10;if(r.top<of)window.scrollBy(0,r.top-of)}}
-  if(on)buzz(12);toast(on?'Oznaczono: powtórzone':'Odznaczono')});
+  if(on)buzz(12);if(!on||!ntPodp())toast(on?'Oznaczono: powtórzone':'Odznaczono')});
 document.addEventListener('submit',function(e){if(e.target.id==='tf'){e.preventDefault();check()}});
 document.addEventListener('input',function(e){if(e.target.id==='lq'){listQ=e.target.value;clearTimeout(window.__lq);window.__lq=setTimeout(renderListRes,90)}});
 document.addEventListener('keydown',function(e){var lbk=$('#langbox');if(lbk){if(e.key==='Escape'&&lbk.hasAttribute('data-act'))langDone();return}

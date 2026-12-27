@@ -1477,9 +1477,11 @@ def main():
                     app_js = (app_js + '\n' + txt).strip()
         enm = build_enm(EN, bzd, ntd, gfx) if has_en else {}
         ryc = {} if a.jeden_plik else wydziel_ryciny(ntd)
-        kr_p = os.path.join(a.data, 'baza_kropki.json')         # kropki „było w bazie”: {"k": {"rozdział/dział[/część]": [id pytania…]}, "d": {"rozdział/dział": [id…]}}
+        kr_p = os.path.join(a.data, 'baza_kropki.json')         # znaczniki „w bazie”: {"k": {"rozdział/dział[/część]": [id pytania…]}, "d": {"rozdział/dział": [id…]}}
         if os.path.exists(kr_p):
-            KR = load_json(kr_p, 'baza_kropki.json'); tyt = {q['id']: plain(q['t']) for q in bzd['q']}
+            KR = load_json(kr_p, 'baza_kropki.json'); tyt = {}
+            for q in bzd['q']:       # [tytuł, ile razy pytanie padło (0 = nie wiadomo albo pytanie analogiczne)]
+                m = re.search(r'W bazie:\s*(\d+)\s*×', q.get('grp') or ''); tyt[q['id']] = [plain(q['t']), int(m.group(1)) if m else 0]
             def nsl(x):
                 x = unicodedata.normalize('NFD', plain(x).lower()); x = re.sub('[\u0300-\u036f]', '', x).replace('ł', 'l')
                 return re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', x))[:48] or 'x'

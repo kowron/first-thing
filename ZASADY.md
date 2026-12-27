@@ -26,7 +26,8 @@ Jedyny plik pamięci. Stare, pełne pliki (RESUME, HANDOFF, briefy, wystrój) s�
 ## Podręcznik (notatki) (zasady użytkownika, stan 25.12.2026)
 - Ma być napisany **lepiej niż Bochenek**, a nie zdanie w zdanie: prosto, po kolei, jedna rzecz raz. Cała ważna anatomia zostaje; określenia kształtu, barwy, porównania i liczby takie jak w książce (prowadzący o nie pyta: „nerkowaty”, a nie „owalny”).
 - Pomijamy: streszczenia, unerwienie, chłonkę, zmienności, wady, choroby, praktykę lekarską, rozwój, cytologię i histologię. **Baza pytań tego nie zmienia:** przy pisaniu na nią nie patrzymy.
-- Temat, o który było pytanie w bazie, ma przy nagłówku **kropkę**. Jeśli takiego tematu w notatce nie ma, zostaje mały dopisek poza notatką: „W bazie było takie pytanie, możesz to doczytać”.
+- Temat, o który było pytanie w bazie, ma przy nagłówku plakietkę **„4× w bazie”** w fiolecie dawnej kropki (`--baza`, #c42a6c; liczba = ile razy padły pytania o ten temat; stuknięcie mówi, o które chodzi; podrozdział zbiera pytania ze swoich części; ta sama plakietka jest w spisach). Zmiana na prośbę właściciela z 27.12.2026, wcześniej była tu malutka kropka. Jeśli takiego tematu w notatce nie ma, zostaje mały dopisek poza notatką: „W bazie było takie pytanie, możesz to doczytać”.
+- Podrozdział oznaczony „powtórzone” zwija się do tytułu (właściciel, 27.12.2026); stuknięcie w tytuł rozwija go i zwija. Każda nowa droga do środka podrozdziału (odnośnik, szukanie) musi go najpierw rozwinąć: `ntRozw`. Test: `brzuszek/tests/zwij_test.js`.
 - **Pokarmowy:** stare akapity (sprzed 24.12) zostają słowo w słowo, bo studenci mają do nich przypięte notatki; do tego dopisana brakująca anatomia, umiarkowanie.
 - Nie liczyć „procentu po wycięciu”. Jeśli już liczba, to ile mamy z całego Bochenka.
 - Do takich prac najwyżej **pułkownicy i chorążowie**, mało agentów, bez wielokrotnych kontroli: użytkownik liczy kredyty. Bez nowych rycin, dopóki sam nie poprosi.
