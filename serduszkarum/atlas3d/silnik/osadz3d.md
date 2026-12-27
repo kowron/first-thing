@@ -13,6 +13,9 @@ sklej regionów tętnic i żył → `widoki.py` (kierunki patrzenia) → spakowa
 - **Bez grafiki 3D (WebGL 2) albo po jej awarii:** wszystkie układy otwierają się na planszach (gotowe obrazy, przełącznik układu, opis; w tętnicach i żyłach także oba schematy).
 - `otworzAtlas('t-pachowa')`, `otworzAtlas('z-udowa')`, `otworzAtlas('tablica:zatoki@v')`, `data-atlas="…"` – jak dotąd, wszystkie prowadzą do człowieka 3D w odpowiednim układzie. Stan: `naczyniarum:mapa-tetnic:a3`.
 
+## Gładzik
+Obsługa gładzika (Safari, Chrome), „+” i „−”, podpowiedź: wspólny z Brzuszkiem `gladzik.js` + `gladzik.css`, opis w `osadz_pok.md`, dział „Gładzik”; wstawia go `zloz3d.py` w `osadzenie3d.js`. Testy: `node silnik/testy_gladzik.js --dzial serce`.
+
 ## Testy i podgląd
 `node silnik/testy3d.js [--szybko] [--tylko zyly]`, `node silnik/testy_panel.js [--zyly] --strona --prawda`, `node silnik/plansze_src/testy_plansz.js [--uklad z]`, `node silnik/testy_linkow.js` (każdy przycisk „W atlasie” ze wszystkich notatek, z WebGL i bez; najszybciej na stronie złożonej z `--atrapa`), `python3 spr_wym.py [zyly]`. Przegląd scenariuszy: `node silnik/przeglad.js katalog --q "z3=1&u=z&pl=1" nazwa="js" …` + `silnik/arkusz.py`; klatki ruchu: `node silnik/film3.js`; czas do pierwszego obrazu: `node silnik/czas.js [--mb 10]`. `PROBNE_Z=1` przed dowolnym z tych poleceń = próbny komplet żył (`python3 cache/ukl_proba.py`: gotowe regiony + zastępcze osie dla brakujących).
 Scenariusze plansz: `plansze_src/ujecia.js` (tętnice), `plansze_src/ujecia_zyly.js` (żyły); podgląd na żywo: `node silnik/plansze_src/ciemnia.js 8792 z`, potem `curl "localhost:8792/?u=2a,4a&m=noc&s=.8&o=/ścieżka.png"`.

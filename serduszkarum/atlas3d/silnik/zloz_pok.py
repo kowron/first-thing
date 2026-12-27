@@ -120,7 +120,7 @@ def osadzenie(X, rap):
     for a, b in (('/*NOTATKI*/{}', js(X['notatki'])), ('/*OPCJE*/', czyt(TU+'/osadzenie_pok_opcje.js')), ('/*GLADZIK*/', czyt(TU+'/gladzik.js')), ('/*GRA*/0', '1' if '--gra' in sys.argv else '0')):
         if j.count(a) != 1: raise SystemExit('BŁĄD: brak znacznika '+a)
         j = j.replace(a, b)
-    zapisz(W+'/app_atlas_pok.js', '/* ===== Atlas 3D układu pokarmowego – osadzenie (T3/silnik/osadzenie_pok.js, składa zloz_pok.py) ===== */\n'+mniej(j, 'js')); zapisz(W+'/app_atlas_pok.css', '/* atlas 3D układu pokarmowego (zloz_pok.py) */\n'+mniej(czyt(TU+'/osadzenie_pok.css'), 'css'))
+    zapisz(W+'/app_atlas_pok.js', '/* ===== Atlas 3D układu pokarmowego – osadzenie (T3/silnik/osadzenie_pok.js, składa zloz_pok.py) ===== */\n'+mniej(j, 'js')); zapisz(W+'/app_atlas_pok.css', '/* atlas 3D układu pokarmowego (zloz_pok.py) */\n'+mniej(czyt(TU+'/osadzenie_pok.css')+czyt(TU+'/gladzik.css'), 'css'))
     for f in ('app_atlas_pok.js', 'app_atlas_pok.css'):
         if re.search(r'</(script|style)', czyt(W+'/'+f), re.I): raise SystemExit('BŁĄD: znacznik zamykający w '+f)
     rap.append('strona działu cięższa o %.1f KB' % (kb(W+'/app_atlas_pok.js')+kb(W+'/app_atlas_pok.css')))

@@ -129,9 +129,12 @@ def kod(rap, U3, pl, U2):
                      ("const ST = {u: 't', per: {}", "const ST = {u: 'o', per: {}")):
             if j.count(a) != 1: raise SystemExit('BŁĄD: łatka atlasu 2D nie pasuje: '+a[:60])
             j = j.replace(a, b)
-    i = j.rstrip().rfind('})();'); przed = len(j.encode()); j = j[:i]+mniej(czyt(TU+'/osadzenie3d.js').replace("/*UKLADY3*/['t']", json.dumps(U3)).replace("/*UKLADY2*/['t','z','o']", json.dumps(U2)), 'js')+'\n'+j[i:]
+    gl = czyt(TU+'/gladzik.js'); k = "'brzuszek:atlas:gladzik'"       # obsługa gładzika wspólna z Brzuszkiem (opis: osadz_pok.md); tu z kluczem zapisu tego działu
+    if gl.count(k) != 1 or czyt(TU+'/osadzenie3d.js').count('/*GLADZIK*/') != 1: raise SystemExit('BŁĄD: gladzik.js albo znacznik /*GLADZIK*/ w osadzenie3d.js nie pasuje')
+    gl = gl.replace(k, "'naczyniarum:mapa-tetnic:gladzik'")
+    i = j.rstrip().rfind('})();'); przed = len(j.encode()); j = j[:i]+mniej(czyt(TU+'/osadzenie3d.js').replace('/*GLADZIK*/', gl).replace("/*UKLADY3*/['t']", json.dumps(U3)).replace("/*UKLADY2*/['t','z','o']", json.dumps(U2)), 'js')+'\n'+j[i:]
     if re.search(r'</(script|style)', j, re.I): raise SystemExit('BŁĄD: „</script” albo „</style” w kodzie')
-    zapisz(W+'/app_atlas2.js', j); shutil.copyfile(A+'/silnik/wyjscie/app_atlas2.css', W+'/app_atlas2.css')
+    zapisz(W+'/app_atlas2.js', j); zapisz(W+'/app_atlas2.css', czyt(A+'/silnik/wyjscie/app_atlas2.css').rstrip()+'\n/* atlas 3D: przyciski „+” i „−”, podpowiedź o gładziku (gladzik.css, osadzenie3d.css) */\n'+mniej(czyt(TU+'/gladzik.css')+czyt(TU+'/osadzenie3d.css'), 'css'))
     for p, a in ((W+'/app_atlas2.js', "'APPD','NAPP','$','$$','esc','trI','I','RM','isF',"), (D3+'/app3d.js', ''), (D3+'/atlas3d.js', '')):
         r = subprocess.run(['node', '-e', "new Function(%srequire('fs').readFileSync(process.argv[1],'utf8'))" % a, p], capture_output=True, text=True)
         if r.returncode: raise SystemExit('BŁĄD składni %s: %s' % (p, r.stderr[-600:]))

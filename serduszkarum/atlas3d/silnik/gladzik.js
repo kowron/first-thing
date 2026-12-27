@@ -1,5 +1,5 @@
-/* GŁADZIK W ATLASIE BRZUSZKA (laptop bez myszki, przede wszystkim Apple): window.GladzikAtlasu(ap) → ap (ten sam panel Atlas3App, z dołożoną obsługą).
-   Wstawia go osadzenie_pok.js (strona) i panel_pok.html (próba); silnik i panel wspólne z Serduszkarum zostają bez zmian, tam nic z tego nie działa.
+/* GŁADZIK W ATLASACH 3D: Brzuszek i Serduszkarum (laptop bez myszki, przede wszystkim Apple): window.GladzikAtlasu(ap) → ap (ten sam panel Atlas3App, z dołożoną obsługą).
+   Wstawiają go osadzenie_pok.js i osadzenie3d.js (znacznik GLADZIK; próba: panel_pok.html, panel.html), style: gladzik.css. Silnik i panel (atlas3d_src, app3d.js) nic o nim nie wiedzą. zloz3d.py podmienia klucz zapisu KH na klucz Serduszkarum.
    - dwa palce przesunięte: przesuwają ciało (kółko myszy: przybliża, jak dotąd – obsługuje je kamera.js, zdarzenie przechodzi nietknięte),
    - dwa palce rozsunięte albo zsunięte: przybliżenie w miejscu kursora. Safari zgłasza to jako gesturestart / gesturechange / gestureend, a Chrome, Edge i Firefox jako kółko ze zmyślonym Ctrl (deltaY = −100·ln skali),
    - na powiększonej planszy to samo; nad przyciskami i kartami przeglądarka nie przybliża strony ani nie cofa się do poprzedniej,
