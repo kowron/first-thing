@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Układ nerwowy: wzornik odpowiedzi</title>
+<meta name="theme-color" content="#F3EFF9">
+<link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="znaki.css">
+<style>
+/* tylko ta strona: nagłówek wzornika i spis klocków */
+.tlo { --spokoj: 1000px 200px at 420px 120px; }                         /* pod całym wstępem relief gaśnie */
+.wz-tytul { padding: 8px 4px 20px; }
+.wz-tytul h1 { margin-top: 0; font-size: clamp(38px, 6vw, 62px); }
+.wz-tytul p { max-width: 42em; margin-top: 12px; color: var(--wrzos); text-wrap: pretty; }
+.wz-spis h2 { padding: 14px 23px 6px; font: 620 22px/1.2 var(--tytuly); }
+.wz-spis ul { padding: 0 11px 10px; }
+.wz-spis a { display: flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 16px; color: inherit; text-decoration: none; font-size: 16.5px; line-height: 1.25; }
+.wz-spis a:active { background: rgba(255,255,255,.7); }
+@media (hover: hover) { .wz-spis a:hover { background: rgba(255,255,255,.5); } }
+.odpowiedz [id] { scroll-margin-top: 20px; }
+.rycina svg { --fig-bg: #FDFCFE; }
+@media (min-width: 1000px) { .wz-spis { --pod-paskiem: 16px; } }
+</style>
+</head>
+<body>
+<div class="tlo" aria-hidden="true"></div>
+<div class="strona">
+  <header class="wz-tytul">
+    <h1>Wzornik odpowiedzi</h1>
+    <p><b>To przykład układu, nie treść z układu nerwowego.</b> Tekst i rycina pochodzą z gotowych odpowiedzi w Brzuszku (pytania o język i brodawki językowe). Tak będzie wyglądała odpowiedź po otwarciu pytania w Bazie.</p>
+  </header>
+
+  <div class="uklad">
+    <article class="karta tafla szklo">
+      <header class="tytul">
+        <div class="miodek" style="--sila:.11"><p role="img" aria-label="Padło 2 razy"><b>2×</b><span>w bazie</span><svg class="plaster kisc" width="26" height="15.3" viewBox="0 0 26 15.3"><path d="M7 1l5.7 3.3v6.6l-5.7 3.3-5.7-3.3v-6.6z"/><path d="M7 3.3l3.5 2v2.2c-2 1.2-5 1.2-7 0v-2.2z"/><path d="M19 1l5.7 3.3v6.6l-5.7 3.3-5.7-3.3v-6.6z"/><path d="M19 3.3l3.5 2v2.2c-2 1.2-5 1.2-7 0v-2.2z"/></svg><svg class="plaster rzadek" width="26" height="15.3" viewBox="0 0 26 15.3"><path d="M7 1l5.7 3.3v6.6l-5.7 3.3-5.7-3.3v-6.6z"/><path d="M7 3.3l3.5 2v2.2c-2 1.2-5 1.2-7 0v-2.2z"/><path d="M19 1l5.7 3.3v6.6l-5.7 3.3-5.7-3.3v-6.6z"/><path d="M19 3.3l3.5 2v2.2c-2 1.2-5 1.2-7 0v-2.2z"/></svg></p></div>
+        <div><i class="zd zd-kubek" aria-hidden="true"></i><h2>Język</h2><p>budowa i unaczynienie</p></div>
+      </header>
+
+      <div class="odpowiedz">
+        <section id="lista">
+          <h3>Części <small>s. 99, 102–104</small></h3>
+          <ol>
+            <li><b>Język</b> (<i lang="la">lingua</i>) – gruby fałd mięśniowy pokryty błoną śluzową</li>
+            <li><b>Trzon</b> (<i lang="la">corpus linguae</i>) – ok. 2/3 długości, leży poziomo; ku przodowi przechodzi w wierzchołek, czyli koniec języka (<i lang="la">apex linguae</i>)
+              <ul><li>ma grzbiet (<i lang="la">dorsum linguae</i>), krótszą powierzchnię dolną i brzegi boczne</li></ul></li>
+            <li><b>Nasada</b>, czyli korzeń (<i lang="la">basis s. radix linguae</i>) – ok. 1/3 długości; ustawiona pionowo, zwrócona do gardła, przytwierdzona do dna jamy ustnej</li>
+            <li><b>Bruzda graniczna</b> (<i lang="la">sulcus terminalis</i>) – granica trzonu i nasady; litera V szczytem ku tyłowi, w szczycie otwór ślepy (<i lang="la">foramen caecum linguae</i>)</li>
+          </ol>
+          <figure class="rycina" id="rycina">
+            <!-- wstaw: grafika/przyklad-jezyk.svg -->
+            <figcaption><b>Grzbiet języka widziany z góry:</b> trzon z brodawkami i bruzdą pośrodkową, bruzda graniczna (<i lang="la">sulcus terminalis</i>) z otworem ślepym i szeregiem brodawek okolonych, nasada z migdałkiem językowym.</figcaption>
+          </figure>
+        </section>
+
+        <section id="tabela">
+          <h3>Brodawki językowe <small>s. 104–108</small></h3>
+          <p>Brodawki językowe (<i lang="la">papillae linguales</i>) to wyniosłości błony śluzowej na trzonie języka. Na nasadzie ich nie ma; tam leżą mieszki językowe, czyli migdałek językowy.</p>
+          <div class="tabela" tabindex="0" role="region" aria-label="Rodzaje brodawek">
+            <table>
+              <thead><tr><th>Rodzaj</th><th>Gdzie leżą</th><th>Czynność</th></tr></thead>
+              <tbody>
+                <tr><th>nitkowate<br><i lang="la">papillae filiformes</i></th><td>koniec, brzegi i cały grzbiet</td><td>dotyk; bez funkcji smakowej</td></tr>
+                <tr><th>grzybowate<br><i lang="la">papillae fungiformes</i></th><td>pojedynczo między nitkowatymi, głównie koniec i brzegi</td><td>smak</td></tr>
+                <tr><th>okolone<br><i lang="la">papillae vallatae</i></th><td>jeden szereg w kształcie litery V, tuż przed bruzdą graniczną</td><td>główny narząd smaku</td></tr>
+                <tr><th>liściaste<br><i lang="la">papillae foliatae</i></th><td>brzegi języka, tylna część trzonu</td><td>smak</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="wazne">
+          <h3>Unaczynienie <small>s. 117–118</small></h3>
+          <ol>
+            <li><b>Tętnica językowa</b> (<i lang="la">a. lingualis</i>) – gałąź tętnicy szyjnej zewnętrznej; główne źródło
+              <ul>
+                <li>tętnica głęboka języka – gałąź końcowa; do trzonu i wierzchołka</li>
+                <li>gałęzie grzbietowe języka – do nasady</li>
+                <li>tętnica podjęzykowa – na dnie jamy ustnej; zespala się z drugostronną i z tętnicą podbródkową</li>
+              </ul></li>
+            <li><b>Żyły</b> – towarzyszą na ogół tętnicom; żyła językowa uchodzi do żyły szyjnej wewnętrznej albo do żyły twarzowej</li>
+          </ol>
+          <p class="wazne"><b>Zespolenie stron:</b> prawa i lewa tętnica głęboka języka łączą się tylko małym zespoleniem przy wędzidełku, więc wymiana krwi między stronami jest nieznaczna.</p>
+        </section>
+
+        <aside class="czytaj" id="czytaj">
+          <h3>Przeczytaj w Bochenku</h3>
+          <dl>
+            <dt>s. 99, 102–111</dt><dd>Budowa ogólna i błona śluzowa języka</dd>
+            <dt>s. 111–117</dt><dd>Mięśnie języka</dd>
+            <dt>s. 117–118</dt><dd>Naczynia języka</dd>
+          </dl>
+        </aside>
+      </div>
+    </article>
+
+    <nav class="spis wz-spis tafla szklo" aria-label="Klocki odpowiedzi">
+      <h2>Z czego składa się odpowiedź</h2>
+      <ul>
+        <li><a href="#lista">Nagłówek ze stronami i lista z łaciną</a></li>
+        <li><a href="#rycina">Rycina z podpisem</a></li>
+        <li><a href="#tabela">Akapit i tabela</a></li>
+        <li><a href="#wazne">Lista z podpunktami i rzecz najważniejsza</a></li>
+        <li><a href="#czytaj">Strony do przeczytania</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <footer class="koniec"><i></i></footer>
+</div>
+</body>
+</html>

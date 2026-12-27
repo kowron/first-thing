@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Układ nerwowy</title>
+<meta name="theme-color" content="#F3EFF9">
+<link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="znaki.css">
+<link rel="stylesheet" href="wym.css">
+<link rel="stylesheet" href="lacina.css">
+</head>
+<body>
+<div class="tlo" aria-hidden="true"></div>
+<div class="scena" aria-hidden="true">
+  <div class="mozg">
+    <img class="mozg-cien" src="grafika/cien.webp" alt="">
+    <img class="mozg-szklo" src="grafika/mozg.webp" alt="">
+    <img class="mozg-impuls" src="grafika/impuls.webp" alt="">
+    <i class="mysl"></i>
+  </div>
+</div>
+
+<div class="strona">
+  <header class="naglowek">
+    <a class="powrot szklo" href="../index.html"><svg viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5l-6 6 6 6"/></svg>Ciałko</a>
+    <h1>Układ <span>nerwowy</span></h1>
+    <nav class="zakladki" role="tablist" aria-label="Układ nerwowy">
+      <button role="tab" id="z-baza" aria-controls="p-baza" aria-selected="true">Baza</button>
+      <button role="tab" id="z-wymienianka" aria-controls="p-wymienianka" aria-selected="false" tabindex="-1">Wymienianka</button>
+      <button role="tab" id="z-atlas" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="W Atlasie jeszcze nic nie ma." data-obraz="atlas">Atlas</button>
+      <button role="tab" id="z-lacina" aria-controls="p-lacina" aria-selected="false" tabindex="-1">Łacina</button>
+      <button role="tab" id="z-notatki" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="W Notatkach jeszcze nic nie ma." data-obraz="notatki">Notatki</button>
+      <i class="nerw-zakladek" aria-hidden="true"></i>
+      <i class="kreska" aria-hidden="true"></i>
+    </nav>
+  </header>
+
+  <main>
+    <section id="p-baza" role="tabpanel" aria-labelledby="z-baza">
+      <i class="znacznik" aria-hidden="true"></i>
+
+      <!-- lista pytań -->
+      <div id="w-lista">
+        <div class="gora">
+          <div class="pasek szklo">
+            <div class="czesci" role="group" aria-label="Część działu"><i class="suwak" aria-hidden="true"></i></div>
+            <label class="szukaj">
+              <svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.6" cy="7.6" r="5.6"/><path d="M11.9 11.9l4.1 4.1"/></svg>
+              <input type="search" placeholder="Szukaj pytania" aria-label="Szukaj pytania" autocomplete="off" spellcheck="false" enterkeyhint="search">
+            </label>
+            <div class="postep">
+              <p aria-live="polite"><span class="postep-umiem"></span><span class="postep-powtorka"></span></p>
+              <span class="rurka" aria-hidden="true"><i class="powtorka"></i><i class="umiane"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="nad-lista"></div>
+        <div class="lista"></div>
+      </div>
+
+      <!-- otwarte pytanie -->
+      <div id="w-pytanie" hidden>
+        <div class="gora">
+          <div class="pasek szklo">
+            <button type="button" class="wroc"><svg viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5l-6 6 6 6"/></svg>Pytania</button>
+            <div class="kroki">
+              <button type="button" data-krok="-1" aria-label="Poprzednie pytanie"><svg viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5l-6 6 6 6"/></svg></button>
+              <span class="ktore"></span>
+              <button type="button" data-krok="1" aria-label="Następne pytanie"><svg viewBox="0 0 9 15" aria-hidden="true"><path d="M1.5 1.5l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+          <div class="znaki" role="group" aria-label="Oznacz pytanie">
+            <button type="button" data-znak="powtorka"><i class="koralik" data-stan="powtorka" aria-hidden="true"></i>do powtórki</button>
+            <button type="button" data-znak="umiem"><i class="koralik" data-stan="umiem" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M6.4 11.5l3.2 3.2 6-6.9"/></svg></i>umiem</button>
+          </div>
+        </div>
+        <div class="uklad">
+          <article class="karta tafla szklo" tabindex="-1"></article>
+          <nav class="spis tafla szklo" aria-label="Pytania w tej części"><div></div></nav>
+        </div>
+      </div>
+    </section>
+    <section id="p-wymienianka" role="tabpanel" aria-labelledby="z-wymienianka" hidden></section>
+    <section id="p-pusto" class="pusto tafla szklo" role="tabpanel" aria-labelledby="z-atlas" hidden><div class="pusto-obraz" aria-hidden="true"></div><p></p><button type="button" class="przejdz" data-zakladka="z-baza">Otwórz Bazę</button></section>
+    <section id="p-lacina" role="tabpanel" aria-labelledby="z-lacina" hidden></section>
+  </main>
+  <footer class="koniec"><i aria-hidden="true"></i><button type="button" class="przejdz jasny na-gore" hidden>Na górę</button></footer>
+</div>
+
+<script src="dane.js"></script>
+<script src="znaki.js"></script>
+<script src="odpowiedzi.js"></script>
+<script src="skrypt.js"></script>
+<script src="wym_dane.js"></script>
+<script src="wym.js"></script>
+<script src="lacina_dane.js"></script>
+<script src="lacina.js"></script>
+</body>
+</html>

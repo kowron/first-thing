@@ -1,0 +1,535 @@
+/* Układ nerwowy – „Ametyst i miód”
+   Miód (żółto-złoty) znaczy zawsze to samo: ile razy pytanie padło. Ametyst: to, co klikasz i co już umiesz.
+   Trzy materiały:  szkło  – mózg, pasek, koraliki, miód (tylko tu coś prześwituje i błyszczy)
+                    mleko  – wszystko, co się czyta: nieprzejrzyste tafle z porcelanowym rantem
+                    kamea  – biały relief na lawendzie: znaki tematów i ozdoby (znaki.css, grafika/)
+   Motyw wspólny: włókno z osłonką. Sznur łączy koraliki, a odcinki osłonki to jednostki postępu.
+
+   Spis: 1. kroje i zmienne  2. tło  3. szkło i mleko  4. nagłówek i mózg  5. drobne klocki (koralik, miodek, włókno, przyciski)
+         6. pasek  7. lista  8. nagroda, brak wyników, stopka, puste zakładki  9. otwarte pytanie  10. treść odpowiedzi  11. większe ekrany */
+
+/* ==== 1. kroje i zmienne ============================================================================ */
+@font-face { font-family: Ysabeau; src: url(kroje/Ysabeau-latin.woff2) format('woff2'); font-weight: 200 700; font-display: swap; }
+@font-face { font-family: Ysabeau; src: url(kroje/Ysabeau-latin-ext.woff2) format('woff2'); font-weight: 200 700; font-display: swap;
+  unicode-range: U+0100-024F, U+2C60-2C7F; }
+@font-face { font-family: Ysabeau; font-style: italic; src: url(kroje/Ysabeau-pochyly.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }   /* tylko nazwy łacińskie */
+@font-face { font-family: Atkinson; src: url(kroje/Atkinson-latin.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(kroje/Atkinson-latin-ext.woff2) format('woff2'); font-weight: 400 700; font-display: swap;
+  unicode-range: U+0100-024F, U+2C60-2C7F; }
+
+:root {
+  --mgla: #F6F3FA;        /* najjaśniejsze tło */
+  --lawenda: #E5DEF0;     /* tło */
+  --lawenda-cien: #C6B8E0;/* głębszy koniec tła */
+  --ametyst: #6A4BA3;     /* przyciski, zaznaczenia */
+  --ametyst-ciemny: #4B3182;
+  --sliwka: #2A1A47;      /* tekst */
+  --wrzos: #57467A;       /* tekst drugorzędny */
+  --miod: #EBB03E;
+  --miod-jasny: #FCEBC2;
+  --miod-tekst: #33200C;  /* liczby na miodzie */
+
+  --tytuly: Ysabeau, 'Gill Sans', 'Trebuchet MS', sans-serif;
+  --tekst: Atkinson, 'Segoe UI', system-ui, sans-serif;
+
+  --ametyst-szklo: linear-gradient(180deg, #7F60B9 0%, #684AA2 42%, #573D92 100%);    /* wypełnienie: „umiem”, przyciski */
+  --ametyst-cien: inset 0 1.5px .5px -.5px rgba(255,255,255,.42), inset 0 -1px 0 rgba(42,26,71,.22), 0 9px 13px -9px rgba(58,34,108,.72);
+  --mleko: linear-gradient(177deg, #FEFDFF 0%, #FAF8FE 48%, #F5F1FB 100%);            /* powierzchnia do czytania, nieprzejrzysta */
+  --mleko-wglab: #EFE9F8;                                                              /* płytkie wgłębienie w mleku */
+  --mleko-wglab-cien: inset 0 2px 5px -1px rgba(74,46,136,.22), inset 0 0 0 1px rgba(106,75,163,.12), inset 0 -1.5px 0 #fff;
+  --jasny-guzik: linear-gradient(180deg, #fff, #F7F3FC);
+  --jasny-guzik-cien: inset 0 0 0 1.4px rgba(106,75,163,.30), inset 0 -7px 10px -10px rgba(106,75,163,.45), 0 7px 11px -9px rgba(58,34,108,.5);
+  --cien-tafli: 0 1px 1px rgba(58,34,108,.09), 0 9px 14px -10px rgba(74,46,136,.24), 0 24px 34px -26px rgba(58,34,108,.44);
+  --rowek: linear-gradient(180deg, #D9CEEC 50%, #fff 50%);                             /* rowek w mleku, wysokość 2px */
+  --nitka: #CBBCE6;                                                                    /* włókno bez osłonki */
+  --ruch: cubic-bezier(.3,.9,.3,1);
+
+
+  --bok: 16px;            /* margines strony */
+  --dol: 28px;            /* odstęp pod treścią */
+  --odstep-paska: 8px;    /* ile od góry ekranu trzyma się przyklejony pasek */
+  --pod-paskiem: 150px;   /* gdzie kończy się przyklejony pasek – tu zatrzymują się liczby w miodzie i spis */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--lawenda); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { position: relative; margin: 0; color: var(--sliwka); font: 400 17px/1.4 var(--tekst); -webkit-tap-highlight-color: transparent; }
+button, input { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; text-align: inherit; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+:focus-visible { outline: 3px solid var(--ametyst); outline-offset: 3px; }
+
+/* ==== 2. tło ========================================================================================
+   Jeden nieruchomy obraz: lawendowe pole z ledwie widocznym reliefem neuronów. Przez tafle go nie widać, więc nigdy nie leży pod tekstem do czytania. */
+.tlo { position: fixed; inset: 0 0 auto; height: 100vh; height: 100lvh; z-index: -1; background:
+    radial-gradient(var(--spokoj, 100% 130px at 20% 150px), rgba(244,240,251,.86) 0%, rgba(244,240,251,.80) 45%, rgba(244,240,251,0) 100%),      /* pod tytułem i zakładkami relief gaśnie */
+    url(grafika/tlo.webp) var(--tlo-x, 100%) var(--tlo-y, 0) / max(100vw, 100vh, 1500px) no-repeat,
+    radial-gradient(56% 44% at 84% 8%, #FFFDFF 0%, rgba(255,253,255,0) 100%),
+    radial-gradient(48% 40% at 6% 0%, #F8F4FD 0%, rgba(248,244,253,0) 100%),
+    radial-gradient(70% 60% at 0% 98%, var(--lawenda-cien) 0%, rgba(198,184,224,0) 100%),
+    radial-gradient(54% 56% at 104% 74%, #CABAE6 0%, rgba(202,186,230,0) 100%),
+    radial-gradient(46% 34% at 46% 56%, #EDE5F7 0%, rgba(237,229,247,0) 100%),
+    var(--lawenda); }
+
+.strona { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 14px var(--bok) var(--dol);
+  padding-left: max(var(--bok), env(safe-area-inset-left)); padding-right: max(var(--bok), env(safe-area-inset-right)); }
+
+main { display: flow-root; }     /* odstęp panelu od zakładek jest taki sam w każdej zakładce */
+
+/* ==== 3. szkło i mleko ============================================================================== */
+/* szkło: przejrzyste wypełnienie, sfazowana krawędź policzona z optyki (rycina/krawedz.py) i jasna smuga światła, które przeszło na wylot */
+.szklo { position: relative; border-radius: var(--r, 24px);
+  background: linear-gradient(112deg, rgba(255,255,255,.78) 0%, rgba(255,255,255,.62) 38%, rgba(255,255,255,.70) 100%);
+  box-shadow: 0 1px 1px rgba(58,34,108,.10), 0 9px 10px -8px rgba(255,255,255,.95), 0 14px 18px -10px rgba(74,46,136,.20), 0 30px 44px -26px rgba(58,34,108,.46); }
+.szklo::before { content: ''; position: absolute; inset: 0; pointer-events: none; border: solid transparent; border-width: 0;
+  border-image-source: url(grafika/krawedz.webp); border-image-slice: 96; border-image-width: var(--r, 24px); }      /* obraz osobno, bez var() – patrz znaki.css */
+/* mleko: tafla do czytania. Nic pod nią nie prześwituje, brzeg to wąski porcelanowy wałek (rycina/rant.py) */
+.tafla.szklo, .mleko.szklo { background: var(--mleko); box-shadow: var(--cien-tafli); }
+.tafla.szklo::before, .mleko.szklo::before { border-image-source: url(grafika/rant.webp); }
+
+/* ==== 4. nagłówek i mózg ============================================================================ */
+.powrot { --r: 22px; display: inline-flex; align-items: center; gap: 9px; height: 44px; padding: 0 20px 0 16px; color: inherit; text-decoration: none; font-size: 16px; }
+.powrot svg { width: 9px; height: 15px; color: var(--ametyst); }
+.powrot:active { transform: translateY(1px); }
+h1 { margin: 12px 0 0 -.045em; font: 250 50px/.96 var(--tytuly); letter-spacing: -.014em; }
+h1 span { display: block; }
+.zakladki { position: relative; display: flex; justify-content: space-between; margin: 12px -8px 4px; }
+.zakladki button { position: relative; z-index: 1; min-width: 44px; height: 48px; padding: 0 8px; font: 500 17.5px var(--tytuly); }
+.zakladki [aria-selected=true] { font-weight: 680; }
+/* Nerw pod zakładkami: cienkie włókno z kolbką pod każdą zakładką. Wybrana zakładka dostaje osłonkę z ametystu. */
+.nerw-zakladek { position: absolute; left: 8px; right: 8px; bottom: 5.5px; height: 2px; border-radius: 1px; background: linear-gradient(180deg, #C6B5E4, #E6DDF5); box-shadow: 0 1px 0 rgba(255,255,255,.9); }
+.zakladki button::after { content: ''; position: absolute; left: calc(50% - 4px); bottom: 2.5px; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #fff 0 26%, #D9CCEF 60%, #B7A2DB); box-shadow: 0 1px 2px rgba(74,46,136,.35); transition: transform .24s var(--ruch); }
+.zakladki [aria-selected=true]::after { transform: scale(0); }
+.kreska { position: absolute; z-index: 1; left: 0; top: -9.5px; width: 40px; height: 6px; border-radius: 3px; background: var(--ametyst-szklo); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 3px 5px -2px rgba(75,49,130,.55); }
+.gotowe .kreska { transition: transform .34s var(--ruch), width .34s var(--ruch); }
+
+.scena { position: absolute; inset: 0 0 auto; height: 640px; overflow: hidden; pointer-events: none; --od-prawej: 0px; }   /* przycina barwny cień, żeby strona nie przewijała się w bok */
+.mozg { position: absolute; width: 196px; top: 8px; right: max(var(--od-prawej), calc(50% - 640px + var(--od-prawej))); }
+.mozg img { display: block; width: 100%; height: auto; }
+.mozg .mozg-cien { position: absolute; left: -28.3%; top: -10.1%; width: 156.6%; }
+.mozg .mozg-szklo { position: relative; -webkit-mask-image: linear-gradient(#000 57%, transparent 70%); mask-image: linear-gradient(#000 57%, transparent 70%); }   /* na telefonie rdzeń znika nad zakładkami */
+
+.mozg .mozg-impuls { position: absolute; inset: 0; opacity: 0; }
+/* świecąca okolica kory: pierwsza współrzędna i druga w szerokościach mózgu */
+.mysl { position: absolute; left: 0; top: 0; width: 30%; aspect-ratio: 1.15; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.92), rgba(255,252,246,.55) 36%, rgba(255,255,255,.16) 70%, rgba(255,255,255,0)); transform: translate(var(--mx, 0), var(--my, 0)); }
+[data-swieci=z-baza] .mysl { --mx: -4%; --my: 84%; }
+[data-swieci=z-wymienianka] .mysl { --mx: 52%; --my: 122%; }
+[data-swieci=z-lacina] .mysl { --mx: 172%; --my: 112%; }
+[data-swieci=z-notatki] .mysl { --mx: 200%; --my: 78%; }
+[data-swieci=z-atlas] .mysl { --mx: 248%; --my: 116%; }
+
+/* ==== 5. drobne klocki ============================================================================== */
+/* Koralik: wgłębienie, które napełnia się ametystem. Puste – nowe, do połowy – do powtórki, pełne – umiem. */
+.koralik { --w: 30px; position: relative; flex: none; display: block; width: var(--w); height: var(--w); border-radius: 50%; overflow: hidden;
+  background: radial-gradient(90% 90% at 50% 100%, #fff, #E4DAF2 70%, #CFC0E6); }
+.koralik::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #8F70C6 0%, #6A4BA3 38%, #523889 100%); transform: translateY(104%); transition: transform .34s var(--ruch); }
+.koralik::after { content: ''; position: absolute; inset: 0; border-radius: 50%;       /* cień w górnym brzegu wgłębienia i jasny brzeg na dole */
+  box-shadow: inset 0 0 0 1.5px rgba(106,75,163,.58), inset 0 2.5px 4px rgba(75,49,130,.36), inset 0 -2.5px 2px -1px rgba(255,255,255,.85); }
+.koralik svg { position: absolute; inset: 0; width: 100%; height: 100%; color: #fff; stroke-width: 2.5; }
+.koralik path { stroke-dasharray: 15; stroke-dashoffset: 15; transition: stroke-dashoffset .2s ease-out; }
+.koralik[data-stan=powtorka]::before { transform: translateY(50%); }
+.koralik[data-stan=umiem]::before { transform: none; }
+.koralik[data-stan=umiem]::after { box-shadow: inset 0 0 0 1px rgba(75,49,130,.75), inset 0 2.5px 2px -1px rgba(255,255,255,.6), inset 0 -5px 7px -3px rgba(196,166,245,.8); }
+.koralik[data-stan=umiem] path { stroke-dashoffset: 0; transition: stroke-dashoffset .24s .16s ease-out; }
+
+/* Miodek: komora z miodem. Im częściej pytanie padło (--sila od 0 do 1, z danych), tym gęstszy miód; komórek plastra jest tyle, ile razy padło. */
+.miodek { --rm: calc(var(--r, 24px) - 7px); position: relative; margin: 7px; border-radius: var(--rm); color: var(--miod-tekst); background: var(--miod);
+  box-shadow: inset 0 0 0 1px rgba(176,112,16,calc(.16 + .20*var(--sila))), inset 0 2px 1px -.5px rgba(255,255,255,.85), inset 0 12px 14px -11px rgba(255,255,255,.85),
+    inset 9px 0 12px -10px rgba(168,98,6,calc(.10 + .5*var(--sila))), inset -9px 0 12px -10px rgba(168,98,6,calc(.08 + .36*var(--sila))), inset 0 -3px 3px -2px rgba(255,246,214,.9); }
+@supports (color: color-mix(in oklab, red, blue)) {     /* starsze przeglądarki pokażą jeden odcień miodu */
+  .miodek { --ton: color-mix(in oklab, var(--miod) calc(6% + 94%*var(--sila)), var(--miod-jasny));
+    background:
+      radial-gradient(120% 74px at 62% 100%, color-mix(in oklab, var(--ton), #FFF6D8 72%) 0%, transparent 100%),
+      linear-gradient(168deg, var(--ton), color-mix(in oklab, var(--ton), #C67C10 calc(30%*var(--sila))) 82%); }
+}
+.miodek p { position: relative; z-index: 1; font: 500 15px/1 var(--tekst); white-space: nowrap; }
+.miodek b { font: 560 24px/1 var(--tytuly); font-feature-settings: 'lnum'; letter-spacing: -.01em; }
+/* plaster: jedna komórka = jeden raz */
+.plaster { flex: none; display: block; overflow: visible; stroke: none; }
+.plaster path { fill: #D8921D; stroke: #FFF0C2; stroke-width: 1.5; }
+.plaster path:nth-child(even) { fill: #F6C65C; stroke: none; }
+.plaster.kisc { display: none; }
+
+/* Włókno: wskaźnik postępu z odcinków osłonki. Ametyst – umiem, jaśniejszy – do powtórki. */
+.rurka { --odcinkow: 10; position: relative; display: block; height: 11px; overflow: hidden; background: linear-gradient(180deg, #CDBEE8, #DDD1F0 45%, #E6DDF4);
+  -webkit-mask: url(grafika/odcinek.svg) 0 0 / calc(100%/var(--odcinkow)) 100%; mask: url(grafika/odcinek.svg) 0 0 / calc(100%/var(--odcinkow)) 100%; }
+.rurka i { position: absolute; inset: 0; transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ruch); }
+.rurka .umiane { background: linear-gradient(180deg, #AC92DA, #7555AF 42%, var(--ametyst-ciemny)); }
+.rurka .powtorka { background: linear-gradient(180deg, #D0BFEE, #B8A1E0 60%, #A78CD6); }
+
+/* Sznur: małe koraliki w rzędzie, jeden na rzecz do zrobienia; zrobione są pełne i łączy je włókno. */
+.sznur { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; max-width: 146px; }      /* po dziesięć w rzędzie, żeby łatwo było policzyć */
+.sznur i { position: relative; flex: none; width: 10px; height: 10px; border-radius: 50%; background: #F4EFFA; box-shadow: inset 0 0 0 1.2px rgba(106,75,163,.45), inset 0 1.5px 2px rgba(75,49,130,.22); transition: background-color .25s; }
+.sznur .t { background: var(--ametyst); box-shadow: inset 0 1.5px 1px -.5px rgba(255,255,255,.45); }
+.sznur .t + .t:not(:nth-child(10n + 1))::before { content: ''; position: absolute; right: calc(100% - 1px); top: calc(50% - 1px); width: 7px; height: 2px; background: var(--ametyst); }
+
+.przejdz { min-height: 46px; margin: 14px 8px 0 0; padding: 0 22px; border-radius: 23px; color: #fff; font-weight: 600; background: var(--ametyst-szklo); box-shadow: var(--ametyst-cien); }
+.przejdz.cichy, .przejdz.jasny { color: var(--sliwka); background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); }
+.przejdz:active { transform: translateY(1px); }
+.dalej { width: 8px; height: 14px; color: var(--ametyst); opacity: .62; }
+
+/* ==== 6. pasek: części, szukanie, postęp ============================================================
+   Jedyny panel z prawdziwym rozmyciem tła. */
+.znacznik { display: block; height: 1px; margin-bottom: -1px; }
+.gora { position: sticky; top: 0; z-index: 2; padding-top: var(--odstep-paska); }
+.gora::before { content: ''; position: absolute; inset: 0 calc(-1*var(--bok)) auto; height: 48px; pointer-events: none; opacity: 0; transition: opacity .2s;
+  background: linear-gradient(180deg, #ECE6F5 20%, rgba(236,230,245,0)); }
+.stoi .gora::before { opacity: 1; }
+.pasek { --r: 28px; display: flex; flex-wrap: wrap; gap: 6px 8px; padding: 8px; margin-bottom: 14px; }
+.pasek { z-index: 0; background: none; }
+/* Rozmyta warstwa wystaje poza płytę i jest do niej przycięta: inaczej Chrome gubi rozmycie przy krawędzi i widać ostre litery spod paska.
+   W bok wystaje tylko do brzegu ekranu, żeby strona nie robiła się szersza. */
+.pasek::after { content: ''; position: absolute; inset: -36px calc(-1*min(var(--bok), 36px)); z-index: -1; -webkit-clip-path: inset(36px min(var(--bok), 36px) round var(--r)); clip-path: inset(36px min(var(--bok), 36px) round var(--r)); pointer-events: none;
+  background: linear-gradient(112deg, rgba(255,255,255,.78) 0%, rgba(250,247,255,.60) 45%, rgba(255,255,255,.70) 100%);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+.czesci { position: relative; display: flex; flex: 1 1 100%; border-radius: 20px; }
+.czesci button { position: relative; display: flex; flex-wrap: wrap; align-items: center; align-content: center; justify-content: center; gap: 2px 6px; flex: 1 1 auto; min-height: 52px; padding: 3px 4px; font-size: 15px; line-height: 1.15; text-align: center; white-space: nowrap; border-radius: 20px; }
+.czesci button .zn { --w: 26px; order: 1; }
+.czesci button span { order: 2; min-width: 0; margin-top: -.12em; font: 600 16px/1 var(--tytuly); font-feature-settings: 'lnum', 'tnum'; color: var(--wrzos); }
+.czesci button::after { content: ''; flex: 1 0 100%; order: 0; height: 0; }                /* na telefonie nazwa stoi nad znakiem i liczbą */
+.czesci [aria-pressed=true] { font-weight: 650; }
+.czesci .puste { color: var(--wrzos); }
+.czesci .puste .zn { opacity: .5; }
+.suwak { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 20px; background: linear-gradient(180deg, #fff, #FBF9FE);
+  box-shadow: inset 0 0 0 1px rgba(106,75,163,.10), inset 0 -8px 12px -11px rgba(106,75,163,.34), 0 1px 1px rgba(58,34,108,.10), 0 8px 14px -8px rgba(58,34,108,.44); }
+.gotowe .suwak { transition: transform .34s var(--ruch), width .34s var(--ruch); }
+.szukaj { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 14px; border-radius: 20px;
+  background: rgba(226,216,242,.72); box-shadow: inset 0 2px 5px rgba(58,34,108,.18), inset 0 0 0 1px rgba(106,75,163,.08), inset 0 -1.5px 0 rgba(255,255,255,.9); cursor: text; }
+.szukaj svg { width: 20px; height: 20px; color: var(--ametyst); }
+.szukaj input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0; font-size: 17px; }
+.szukaj input::placeholder { color: var(--wrzos); opacity: 1; }
+.szukaj input::-webkit-search-cancel-button { -webkit-appearance: none; width: 28px; height: 28px; margin-right: -6px; cursor: pointer;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%2357467A' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M9 9l10 10M19 9L9 19'/%3E%3C/svg%3E") center/contain; }
+.szukaj:focus-within { outline: 3px solid var(--ametyst); outline-offset: 1px; }
+.postep { display: flex; flex-direction: column; justify-content: center; gap: 6px; min-width: 122px; padding: 0 12px 0 8px; font-size: 15.5px; line-height: 1; white-space: nowrap; }
+.postep p { display: flex; justify-content: space-between; gap: 16px; }
+.postep b { font: 650 1.12em/1 var(--tytuly); font-feature-settings: 'lnum', 'tnum'; }
+.postep-powtorka { display: none; color: var(--wrzos); }
+
+/* ==== 7. lista: jedna tafla na każdą częstość ======================================================= */
+.lista { position: relative; z-index: 1; display: grid; gap: 12px; }
+.tafla { --r: 26px; }
+.grupa .miodek { margin-bottom: 0; padding: 7px 14px 8px; border-radius: var(--rm) var(--rm) 9px 9px; }
+.miodek p { display: flex; align-items: baseline; gap: 7px; }
+.miodek .plaster { align-self: center; margin-left: auto; }
+.grupa ul { padding: 2px 6px 6px; }
+.pytanie { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: stretch; border-radius: 18px; }
+.pytanie + .pytanie::before { content: ''; position: absolute; top: -1px; left: 47px; right: 8px; height: 2px; background: var(--rowek); }
+.umiem { position: relative; display: grid; place-items: center; min-height: 52px; border-radius: 18px; --k: 30px; }
+.umiem:active .koralik { transform: scale(.9); }
+/* Sznur: między koralikami biegnie cienkie włókno. Dwa sąsiednie pytania, które umiesz, łączy jeden odcinek w ametystowej osłonce (każdy wiersz rysuje swoją połowę). */
+.umiem::before, .umiem::after { content: ''; position: absolute; left: calc(50% - 1px); width: 2px; background: var(--nitka); pointer-events: none; }
+.umiem::before { top: 0; bottom: calc(50% + var(--k)/2 + 3px); border-radius: 0 0 4px 4px; }
+.umiem::after { bottom: -1px; top: calc(50% + var(--k)/2 + 3px); border-radius: 4px 4px 0 0; }
+.pytanie:first-child .umiem::before, .pytanie:last-child .umiem::after { display: none; }
+.pytanie[data-stan=umiem] + .pytanie[data-stan=umiem] .umiem::before, .pytanie[data-stan=umiem]:has(+ .pytanie[data-stan=umiem]) .umiem::after { left: calc(50% - 4px); width: 8px; background: linear-gradient(90deg, #A88DD8, #7353AD 45%, #523889); }
+.zrasta[data-stan=umiem] .umiem::before, .zrasta[data-stan=umiem] .umiem::after { animation: oslonka .16s .14s ease-in backwards; }        /* po „umiem” osłonka narasta od koralika do sąsiada */
+.zrasta .umiem::before { transform-origin: 50% 100%; } .zrasta .umiem::after { transform-origin: 50% 0; }
+.zrasta[data-stan=umiem] + .pytanie[data-stan=umiem] .umiem::before { transform-origin: 50% 0; animation: oslonka .2s .3s ease-out backwards; }
+.pytanie[data-stan=umiem]:has(+ .zrasta[data-stan=umiem]) .umiem::after { transform-origin: 50% 100%; animation: oslonka .2s .3s ease-out backwards; }
+@keyframes oslonka { from { transform: scaleY(0); } }
+.otworz { display: flex; align-items: center; gap: 7px; padding: 10px 7px 11px 3px; font-size: 16.5px; border-radius: 16px; color: #3A2A5A; -webkit-user-select: none; user-select: none; }
+.otworz > span { flex: 1; min-width: 0; max-width: 46em; overflow-wrap: break-word; hyphens: manual; }
+.otworz .dalej { transition: transform .2s; }
+.otworz .zn { display: none; }
+.otworz b { font-weight: 640; color: var(--sliwka); }
+.pytanie:has(.otworz:active) { background: #EFE8F9; }
+.otworz:active .dalej { transform: translateX(3px); }
+@media (hover: hover) { .pytanie:hover { background: #F2ECFA; } .otworz:hover .dalej { opacity: 1; } }
+mark { color: inherit; background: rgba(150,116,214,.30); border-radius: 4px; box-shadow: 0 0 0 1.5px rgba(150,116,214,.30); }
+/* opanowane pytanie schodzi na drugi plan */
+.pytanie[data-stan=umiem] .otworz, .pytanie[data-stan=umiem] .otworz b { color: var(--wrzos); }
+.pytanie[data-stan=umiem] .otworz b { font-weight: 560; }
+.pytanie[data-stan=umiem] .otworz .zn { opacity: .62; }
+/* po powrocie z pytania jego wiersz na chwilę się rozświetla */
+.stad { animation: stad 1.3s ease-out; }
+@keyframes stad { 0%, 35% { background: #E9DFF8; } 100% { background: rgba(233,223,248,0); } }
+
+/* nad listą: ostatnio otwarte pytanie albo „umiesz wszystko” */
+.nad-lista:not(:empty) { position: relative; z-index: 1; margin-bottom: 12px; }
+.ostatnie { --r: 24px; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 8px 20px; }
+.ostatnie .zn { --w: 40px; margin-left: -6px; }
+.ostatnie span { flex: 1; min-width: 0; color: var(--wrzos); }
+.ostatnie b { font-weight: 640; color: var(--sliwka); }
+
+/* ==== 8. nagroda, brak wyników, stopka, puste zakładki ============================================== */
+/* „umiesz wszystko”: płyta ametystu z druzą kryształów, która wystaje ponad brzeg */
+.komplet { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 18px 22px 20px; border-radius: 26px; color: #fff;
+  background: radial-gradient(70% 130% at 84% 120%, rgba(178,146,232,.75), rgba(178,146,232,0) 100%), linear-gradient(120deg, #7759B0, #573C92 48%, #432A79);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.18), inset 0 1.5px .5px rgba(255,255,255,.45), 0 22px 30px -20px rgba(58,34,108,.8); }
+.komplet:has(.druza) { margin-top: 34px; padding-right: 128px; }
+.druza { position: absolute; right: 8px; bottom: 0; width: 124px; aspect-ratio: 520/300; background: url(grafika/druza.webp) 50% 100%/contain no-repeat; pointer-events: none; }
+/* światło, które raz przechodzi przez płytę */
+.polysk { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.polysk::after { content: ''; position: absolute; inset: -20% auto -20% 0; width: 30%; opacity: .34; transform: translateX(-160%) skewX(-18deg); background: linear-gradient(90deg, transparent, #fff, transparent); animation: polysk 1.2s .3s ease-in-out both; }
+@keyframes polysk { to { transform: translateX(480%) skewX(-18deg); } }
+.komplet p, .komplet button { position: relative; }
+.komplet p { flex: 1 1 200px; }
+.komplet p b { display: block; font: 400 26px/1.1 var(--tytuly); }
+.komplet p span { display: block; margin-top: 4px; opacity: .92; }
+.komplet .przejdz { margin: 0; padding-block: 7px 8px; line-height: 1.2; }
+
+.brak { padding: 0 24px 26px; font-size: 18px; overflow: hidden; }
+.brak .szczelina { margin: 8px -24px 10px; }
+/* odpowiedzi jeszcze nie ma albo nic nie znaleziono: impuls doszedł do kolbki, dalej jest szczelina */
+.szczelina { display: block; height: 104px; background: url(grafika/szczelina.webp) 50% 50% / auto 140px no-repeat; }
+
+/* puste zakładki */
+.pusto { display: grid; justify-items: center; gap: 4px; margin-top: var(--odstep-paska); padding: 26px 20px 30px; text-align: center; font-size: 19px; }
+.pusto-obraz { display: flex; justify-content: center; align-items: center; min-height: 150px; margin-bottom: 14px; }
+.pusto-obraz .zd { --w: min(128px, 32vw); margin: 0 -16px; box-shadow: 0 0 0 5px #FCFAFE, 0 16px 22px -12px rgba(58,34,108,.5); }
+.pusto-obraz .zd:nth-child(2) { --w: min(158px, 40vw); z-index: 1; }
+.kartka { display: block; width: min(100%, 320px); aspect-ratio: 560/360; background: url(grafika/kartka.webp) center/contain no-repeat; filter: drop-shadow(0 12px 12px rgba(58,34,108,.28)); }
+
+/* koniec strony: rdzeń przechodzi w ogon koński */
+.koniec { position: relative; z-index: 1; display: grid; justify-items: center; margin-top: 26px; }
+.koniec i { display: block; width: 100%; max-width: 900px; aspect-ratio: 1240/170; background: url(grafika/ogon.webp) center/contain no-repeat; }
+.koniec .przejdz { min-width: 150px; margin: 4px 0 0; text-align: center; }
+body:has(#p-lacina:not([hidden])) .koniec { display: none; }
+
+/* ==== 9. otwarte pytanie ============================================================================ */
+#w-pytanie { min-height: 100vh; min-height: 100svh; }
+#w-pytanie .pasek { flex-wrap: nowrap; align-items: center; justify-content: space-between; }
+.wroc { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 18px 0 14px; border-radius: 20px; font-weight: 600; }
+.wroc svg, .kroki svg { width: 9px; height: 15px; color: var(--ametyst); }
+.kroki { display: flex; align-items: center; gap: 4px; }
+.kroki button { display: grid; place-items: center; width: 48px; height: 46px; border-radius: 20px; background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); }
+.kroki button:disabled { opacity: .45; box-shadow: none; cursor: default; }
+.kroki button:not(:disabled):active { transform: translateY(1px); }
+.ktore { min-width: 72px; text-align: center; white-space: nowrap; }
+.ktore b { font: 650 1.12em/1 var(--tytuly); font-feature-settings: 'lnum', 'tnum'; }
+/* znaki „do powtórki” i „umiem”: na telefonie pod kciukiem, na dole ekranu; na tablecie w pasku */
+.znaki { position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 3; display: flex; gap: 8px; padding: 7px; border-radius: 30px;
+  background: #F6F2FB; box-shadow: inset 0 1.5px 0 #fff, 0 0 0 1px rgba(106,75,163,.16), 0 18px 30px -12px rgba(58,34,108,.6); }
+.znaki button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 0 20px 0 12px; border-radius: 24px; white-space: nowrap;
+  background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); transition: box-shadow .2s, background-color .2s; }
+.znaki button:active { transform: translateY(1px); }
+.znaki .koralik { --w: 26px; }
+.znaki [aria-pressed=false] .koralik::before { transform: translateY(104%); }
+.znaki [aria-pressed=false] .koralik::after { box-shadow: inset 0 0 0 1.5px rgba(106,75,163,.62), inset 0 2.5px 4px rgba(75,49,130,.42), inset 0 -2.5px 2px -1px rgba(255,255,255,.85); }
+.znaki [aria-pressed=false] path { stroke-dashoffset: 15; }
+.znaki [aria-pressed=true] { font-weight: 650; }
+.znaki [data-znak=powtorka][aria-pressed=true] { background: linear-gradient(180deg, #EFE7FB, #D9CBF1); box-shadow: inset 0 0 0 1.6px rgba(106,75,163,.75), inset 0 2px 1px -1px #fff; }
+.znaki [data-znak=umiem][aria-pressed=true] { color: #fff; background: var(--ametyst-szklo); box-shadow: var(--ametyst-cien); }
+.znaki [data-znak=umiem][aria-pressed=true] .koralik { box-shadow: 0 0 0 1.4px rgba(255,255,255,.75); }
+
+.karta { padding-bottom: 22px; outline: none; }
+.tytul .miodek { margin-bottom: 0; padding: 7px 14px 8px; border-radius: var(--rm) var(--rm) 9px 9px; }
+.tytul > div:last-child { padding: 16px 20px 0; }
+/* medalion tematu: tytuł opływa go po łuku */
+.tytul .plaster { margin: 0 0 0 6px; }
+.tytul .zd { --w: 112px; position: relative; z-index: 1; float: right; margin: -38px -10px 4px 14px; shape-outside: ellipse(54% 56% at 50% 50%); }
+.tytul h2 { font: 330 31px/1.1 var(--tytuly); letter-spacing: -.008em; text-wrap: balance; }
+.tytul h2 + p { margin-top: 8px; color: var(--wrzos); font-size: 17.5px; text-wrap: pretty; }
+.tytul > div:last-child::after { content: ''; display: block; clear: both; }
+.bez-odpowiedzi { margin: 18px 14px 0; padding: 0 18px 18px; border-radius: 20px; overflow: hidden; color: var(--wrzos); text-align: center; background: var(--mleko-wglab); box-shadow: var(--mleko-wglab-cien); }
+.bez-odpowiedzi .szczelina { margin: 0 -18px 4px; }
+/* pytania na ten sam temat */
+.podobne { margin: 22px 14px 0; }
+.podobne h3 { padding: 0 6px 4px; font: 560 21px/1.2 var(--tytuly); }
+.podobne li { position: relative; }
+.podobne li + li::before { content: ''; position: absolute; top: -1px; left: 62px; right: 8px; height: 2px; background: var(--rowek); }
+.podobne button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 7px 8px; border-radius: 16px; line-height: 1.25; }
+.podobne button > span:not(.kropla) { flex: 1; min-width: 0; text-wrap: pretty; }
+.podobne button:active { background: #EFE8F9; }
+@media (hover: hover) { .podobne button:hover { background: #F2ECFA; } }
+/* kropla miodu z liczbą: to samo co komora, tylko w wierszu */
+.kropla { flex: none; min-width: 42px; padding: 5px 8px 6px; border-radius: 13px; text-align: center; font: 620 17px/1 var(--tytuly); font-feature-settings: 'lnum'; color: var(--miod-tekst); background: var(--miod-jasny); box-shadow: inset 0 0 0 1px rgba(176,112,16,.30), inset 0 1.5px .5px rgba(255,255,255,.9); }
+@supports (color: color-mix(in oklab, red, blue)) {
+  .kropla { background: linear-gradient(170deg, color-mix(in oklab, var(--miod) calc(16% + 78%*var(--sila)), var(--miod-jasny)), color-mix(in oklab, var(--miod) calc(6% + 70%*var(--sila)), var(--miod-jasny))); }
+}
+/* na tablecie pionowo nie ma spisu z boku, więc pod kartą są następne pytania */
+.nastepne, .spis { display: none; }
+
+/* ==== 10. treść odpowiedzi (wzornik.html) ===========================================================
+   Odpowiedź to kilka <section>; w każdej <h3> i dalej akapity, listy, tabela, rycina albo .wazne. Łacina: <i lang="la">. */
+.odpowiedz { padding: 0 20px; }
+.odpowiedz section { position: relative; padding-top: 24px; margin-top: 22px; }
+.odpowiedz section::before { content: ''; position: absolute; top: 0; left: 5px; right: 0; height: 2px; background: var(--rowek); }
+.odpowiedz section::after { content: ''; position: absolute; top: -4px; left: 0; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #fff 0 24%, #D3C4EC 60%, #A78FD1); box-shadow: 0 1px 2px rgba(74,46,136,.4); }   /* kolbka na końcu włókna */
+.odpowiedz h3 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; margin-bottom: 10px; font: 620 24px/1.15 var(--tytuly); }
+.odpowiedz h3 small { font: 400 15px/1.2 var(--tekst); color: var(--wrzos); }                    /* strony w podręczniku */
+.odpowiedz p, .odpowiedz li { line-height: 1.5; text-wrap: pretty; }
+.odpowiedz p + p, .odpowiedz p + ol, .odpowiedz p + ul, .odpowiedz * + .wazne, .odpowiedz * + .tabela { margin-top: 14px; }
+.odpowiedz * + .rycina { margin-top: 20px; }
+.odpowiedz b { font-weight: 660; }
+.odpowiedz i[lang=la] { font: italic 540 1.09em/1 var(--tytuly); color: var(--ametyst-ciemny); }
+/* numery to koraliki na jednym sznurze */
+.odpowiedz ol { list-style: none; counter-reset: punkt; }
+.odpowiedz ol > li { counter-increment: punkt; position: relative; padding-left: 42px; }
+.odpowiedz ol > li::before { content: counter(punkt); position: absolute; left: 0; top: -.04em; width: 28px; height: 28px; border-radius: 50%; text-align: center; font: 620 17px/27px var(--tytuly); font-feature-settings: 'lnum', 'tnum'; color: var(--ametyst-ciemny); background: linear-gradient(180deg, #E3D8F3, #F6F1FC); box-shadow: inset 0 0 0 1.3px rgba(106,75,163,.36), inset 0 2px 3px rgba(75,49,130,.20), inset 0 -2px 1px -1px #fff; }
+.odpowiedz ol > li:not(:last-child)::after { content: ''; position: absolute; left: 13px; top: 30px; bottom: -11px; width: 2px; border-radius: 1px; background: var(--nitka); }
+.odpowiedz li + li { margin-top: 11px; }
+.odpowiedz ul > li { position: relative; padding-left: 20px; }
+.odpowiedz ul > li::before { content: ''; position: absolute; left: 3px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(160deg, #B79EE2, #7F61B8); }
+.odpowiedz li > ul { margin-top: 6px; color: #3A2A5A; }
+.odpowiedz li > ul > li + li { margin-top: 5px; }
+.odpowiedz th i[lang=la] { font-size: 1.04em; line-height: 1.35; }
+/* rzecz najważniejsza: płytka z ametystu, na brzegu przekrój nerwu; najwyżej jedna na sekcję */
+.odpowiedz .wazne { position: relative; padding: 15px 20px 17px; border-radius: 18px; color: #fff; background: linear-gradient(150deg, #7657AE, #55398D 55%, #452C7B);
+  box-shadow: inset 0 1.5px .5px -.5px rgba(255,255,255,.5), inset 0 0 0 1px rgba(255,255,255,.12), 0 14px 20px -15px rgba(58,34,108,.8); }
+.odpowiedz .wazne i[lang=la] { color: #E6D9FB; }
+.odpowiedz .wazne ::selection { background: #fff; color: var(--sliwka); }
+.tabela { overflow-x: auto; border-radius: 18px; background: #FDFCFF; box-shadow: inset 0 0 0 1px rgba(106,75,163,.20), inset 0 2px 0 #fff; }
+.tabela table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: .95em; line-height: 1.4; }
+.tabela th, .tabela td { padding: 11px 16px; text-align: left; vertical-align: top; }
+.tabela thead th { font: 620 1.08em/1.2 var(--tytuly); background: #ECE5F6; }
+.tabela tbody th { font-weight: 640; }
+.tabela tbody tr + tr > * { border-top: 1px solid rgba(106,75,163,.18); }
+.rycina { padding: 14px; border-radius: 18px; background: #FDFCFE; box-shadow: inset 0 0 0 1px rgba(106,75,163,.16), inset 0 0 0 4px #F3EEFA, 0 12px 18px -16px rgba(58,34,108,.5); }
+.rycina img, .rycina svg { display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto; }
+.rycina svg { fill: #000; stroke: none; stroke-width: 1; stroke-linecap: butt; stroke-linejoin: miter; }
+.rycina figcaption { max-width: 40em; margin: 12px auto 0; font-size: .92em; line-height: 1.42; color: var(--wrzos); }
+.czytaj { margin-top: 24px; padding: 14px 18px 16px; border-radius: 18px; background: var(--mleko-wglab); box-shadow: var(--mleko-wglab-cien); }
+.odpowiedz .czytaj h3 { justify-content: flex-start; align-items: center; gap: 10px; font-size: 20px; margin-bottom: 8px; }
+.odpowiedz .czytaj h3::before { content: ''; flex: none; width: 26px; height: 22px; background: var(--ametyst); -webkit-mask: url(grafika/ksiazka.svg) center/contain no-repeat; mask: url(grafika/ksiazka.svg) center/contain no-repeat; }
+.czytaj dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 16px; margin: 0; }
+.czytaj dt { font: 650 1.08em/1.4 var(--tytuly); font-feature-settings: 'lnum'; color: var(--ametyst-ciemny); white-space: nowrap; }
+.czytaj dd { margin: 0; line-height: 1.45; }
+
+@media (max-width: 379px) { .zakladki button { padding: 0 5px; font-size: 16.5px; } .zakladki { margin-inline: -5px; } }
+@media (max-width: 699px) {
+  #w-pytanie { padding-bottom: 84px; }                                  /* miejsce na dolne przyciski */
+  /* pytanie dostaje całą szerokość wiersza (cały wiersz otwiera pytanie), żeby długie nazwy łamały się na jak najmniej wierszy */
+  .grupa ul { padding: 2px 5px 6px 3px; }
+  .grupa .otworz { padding: 10px 4px 11px 0; font-size: 16px; }
+  .grupa .otworz .dalej { display: none; }
+  .pytanie + .pytanie::before { left: 44px; }
+}
+
+/* ==== 11. większe ekrany ============================================================================ */
+/* ---- tablet pionowo ---- */
+@media (min-width: 700px) {
+  :root { --bok: 32px; --odstep-paska: 10px; --pod-paskiem: 148px; --tlo-x: calc(100% + 92px); --tlo-y: -66px; --spokoj: 480px 104px at 220px 168px; }     /* w pionie neuron z nagłówka przesuwa się nad tytuł */
+  body { font-size: 18.5px; }
+  .strona { padding-top: 22px; }
+  h1 { margin-top: 20px; font-size: clamp(59px, 8.5vw, 68px); line-height: 1; }
+  h1 span { display: inline; }
+  .zakladki { justify-content: flex-start; gap: 10px; margin: 12px -12px 4px; }
+  .zakladki button { height: 52px; padding: 0 12px; font-size: 21.5px; }
+  .zakladki button::after { bottom: 2px; width: 9px; height: 9px; }
+  .nerw-zakladek { left: 12px; right: calc(.526*clamp(270px, 37.5vw, 300px) - 15px); }          /* chowa się za płatem skroniowym mózgu, tak jak nerwy czaszkowe */
+  .scena { --od-prawej: 4px; }
+  .mozg { width: clamp(270px, 37.5vw, 300px); top: 6px; }
+  .mozg .mozg-szklo { -webkit-mask-image: none; mask-image: none; }
+
+  .pasek { --r: 32px; gap: 8px; }
+  .czesci button { flex-wrap: nowrap; gap: 9px; min-height: 52px; padding: 0 14px 0 10px; font-size: 17px; border-radius: 24px; }
+  .czesci button::after { display: none; }
+  .czesci button .zn { --w: 44px; order: 0; margin: -2px 0; }
+  .czesci button span { min-width: 30px; font-size: 18.5px; text-align: left; }      /* tyle samo miejsca na „4”, „80” i „989”: przełącznik nie skacze między zakładkami */
+  .suwak, .szukaj { border-radius: 24px; }
+  .szukaj { height: 50px; padding: 0 18px; }
+  .szukaj input { font-size: 17.5px; }
+  .postep { width: 292px; padding: 0 16px 0 12px; font-size: 16.5px; }
+  .postep .rurka { --odcinkow: 20; height: 12px; }
+  .postep-powtorka { display: inline; }
+
+  .lista { gap: 14px; }
+  .nad-lista:not(:empty) { margin-bottom: 14px; }
+  .tafla { --r: 30px; }
+  .grupa { display: grid; grid-template-columns: 104px minmax(0, 1fr); }
+  .grupa .miodek, .tytul .miodek { margin: 7px 0 7px 7px; padding: 0; border-radius: var(--rm) 12px 12px var(--rm); text-align: center; }
+  .miodek p { display: block; font-size: 14px; }
+  .miodek b { display: block; font-size: 44px; font-weight: 480; line-height: .86; }
+  .miodek .plaster { margin: 11px auto 0; }
+  .plaster.kisc { display: block; }
+  .plaster.rzadek { display: none; }
+  .grupa .miodek p { position: sticky; top: var(--pod-paskiem); padding: 14px 0 15px; }
+  .grupa .miodek span, .tytul .miodek span { display: block; margin: 5px 0 0; }
+  /* na dnie długiej komory widać plaster pod miodem */
+  .grupa:has(.pytanie:nth-child(3)) .miodek::after { content: ''; position: absolute; inset: auto 1px 1px; height: 150px; border-radius: 0 0 11px calc(var(--rm) - 1px); background: url(grafika/plaster.svg) 50% 100% / 52px 90px; opacity: .5; -webkit-mask-image: linear-gradient(transparent, #000); mask-image: linear-gradient(transparent, #000); }
+  .grupa:not(:has(.pytanie + .pytanie)) .miodek { display: grid; align-items: center; }
+  .grupa ul { padding: 7px 10px 7px 6px; align-self: center; }
+  .pytanie { grid-template-columns: 62px minmax(0, 1fr); }
+  .pytanie + .pytanie::before { left: 66px; right: 10px; }
+  .umiem { min-height: 64px; --k: 32px; }
+  .koralik { --w: 32px; }
+  .otworz { gap: 16px; padding: 12px 14px 13px 4px; font-size: 1em; }
+  .otworz > span { text-wrap: pretty; }
+  .otworz .zn { --w: 54px; display: block; margin: -4px 0 -4px auto; }
+  .ostatnie { --r: 26px; min-height: 56px; padding: 6px 26px 6px 18px; }
+  .ostatnie .zn { --w: 50px; margin: 0; }
+  .komplet { min-height: 124px; padding: 22px 30px 24px; border-radius: 30px; }
+  .komplet:has(.druza) { margin-top: 48px; padding-right: 330px; }
+  .druza { right: 22px; width: 290px; }
+  .komplet p b { font-size: 36px; }
+  .brak { padding: 0 36px 34px; font-size: 20px; }
+  .brak .szczelina { margin: 10px -36px 12px; }
+  .pusto { padding: 40px 36px 44px; font-size: 22px; }
+  .pusto-obraz { min-height: 236px; margin-bottom: 18px; }
+  .pusto-obraz .zd { --w: 200px; margin: 0 -22px; }
+  .pusto-obraz .zd:nth-child(2) { --w: 264px; }
+  .kartka { width: 390px; }
+  .koniec { margin-top: 34px; }
+
+  #w-pytanie .pasek { min-height: 68px; padding-right: 330px; }        /* po prawej leżą .znaki */
+  .wroc { min-height: 50px; padding: 0 22px 0 16px; border-radius: 24px; }
+  .kroki button { width: 52px; height: 50px; border-radius: 24px; }
+  .ktore { min-width: 88px; }
+  .znaki { position: absolute; left: auto; bottom: auto; right: 9px; top: calc(var(--odstep-paska) + 9px); padding: 0; background: none; box-shadow: none; }
+  .znaki button { flex: none; min-height: 50px; font-size: 17px; }
+  .karta { padding-bottom: 28px; }
+  .tytul { display: grid; grid-template-columns: 104px minmax(0, 1fr); }
+  .tytul .miodek { display: grid; place-items: center; min-height: 164px; }
+  .tytul > div:last-child { align-self: center; padding: 14px 20px 10px 28px; }
+  .tytul .zd { --w: 176px; margin: 0 0 0 22px; }
+  .tytul h2 { font-size: 42px; line-height: 1.06; }
+  .tytul h2:first-of-type { padding-top: 14px; }
+  .tytul h2 + p { font-size: 20px; margin-top: 10px; }
+  .bez-odpowiedzi { margin: 10px 22px 0; border-radius: 22px; font-size: 20px; padding-bottom: 24px; }
+  .szczelina { height: 140px; background-size: auto 176px; }
+  .podobne { margin: 24px 22px 0; }
+  .podobne h3 { font-size: 25px; padding: 0 8px 6px; }
+  .nastepne { display: block; }
+  .podobne li + li::before { left: 76px; }
+  .podobne button { gap: 16px; min-height: 58px; padding: 8px 12px 9px; }
+  .kropla { min-width: 48px; font-size: 19px; }
+  .odpowiedz { padding: 0 36px; }
+  .odpowiedz section { padding-top: 28px; margin-top: 26px; }
+  .tytul + .odpowiedz section:first-child { margin-top: 12px; }
+  .odpowiedz h3 { font-size: 29px; margin-bottom: 12px; }
+  .odpowiedz h3 small { font-size: 16.5px; }
+  .odpowiedz ol > li { padding-left: 48px; }
+  .odpowiedz ol > li::before { width: 30px; height: 30px; font-size: 18.5px; line-height: 29px; }
+  .odpowiedz ol > li:not(:last-child)::after { left: 14px; top: 32px; }
+  .odpowiedz .wazne { padding: 18px 132px 20px 26px; border-radius: 20px; background: url(grafika/oslonki.webp) 100% 50% / auto 128px no-repeat, linear-gradient(150deg, #7657AE, #55398D 55%, #452C7B); }      /* wzór leży tylko tam, gdzie nie ma tekstu */
+  .rycina { padding: 22px; }
+}
+
+/* ---- tablet poziomo i komputer ---- */
+@media (min-width: 1000px) {
+  :root { --bok: 40px; --pod-paskiem: 92px; --tlo-x: 100%; --tlo-y: 0; --spokoj: 640px 150px at 270px 176px; }
+  body { font-size: 19px; }
+  .strona { padding-top: 20px; }
+  h1 { margin-top: 20px; font-size: clamp(80px, 7.6vw, 90px); }
+  .zakladki { margin: 14px -12px 8px; }
+  .nerw-zakladek { right: 187px; }
+  .scena { --od-prawej: 46px; }
+  .mozg { width: 326px; top: 3px; }                                       /* móżdżek w całości nad paskiem, za szkło wchodzi tylko rdzeń */
+  .pasek { flex-wrap: nowrap; margin-bottom: 16px; }
+  .czesci { flex: 0 0 auto; }
+  .szukaj { flex: 1 1 auto; }
+  .postep { flex: none; width: 300px; }
+
+  .nastepne { display: none; }
+  .uklad { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; align-items: start; }
+  .spis { display: block; position: sticky; top: var(--pod-paskiem); padding: 8px 0; }
+  .spis > div { max-height: calc(100vh - var(--pod-paskiem) - 34px); overflow-y: auto; overscroll-behavior: contain; padding: 4px 11px 18px; scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(transparent, #000 18px, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(transparent, #000 18px, #000 calc(100% - 44px), transparent); }
+  .spis h3 { margin: 16px 8px 6px; font-weight: 400; line-height: 1; }
+  .spis button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 7px 12px 8px; border-radius: 16px; font-size: 16.5px; line-height: 1.25; }
+  .spis .koralik { --w: 20px; }
+  .spis [aria-current] { font-weight: 640; background: #fff; box-shadow: inset 0 0 0 1px rgba(106,75,163,.12), 0 8px 14px -9px rgba(58,34,108,.46); }
+  .spis button:active { background: #EFE8F9; }
+}
+@media (min-width: 1000px) and (max-width: 1199px) { .czesci button .zn { display: none; } .czesci button { padding: 0 16px; } .postep { width: 200px; } .postep-powtorka { display: none; } }    /* starszy tablet 1024 px: w pasku nie ma miejsca na znaki */
+
+/* niski ekran (telefon poziomo): pasek nie przykleja się, bo zająłby pół widoku */
+@media (max-height: 480px) { .gora { position: relative; } .grupa .miodek p { position: static; } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+@media (prefers-reduced-transparency: reduce) { .szklo, .pasek::after { background: var(--mgla); -webkit-backdrop-filter: none; backdrop-filter: none; } }
