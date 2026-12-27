@@ -1555,12 +1555,17 @@ html.bz1 .bzsw{display:flex}
 .ntfig figcaption>b:first-child{margin-right:4px;font-weight:750;color:var(--tis-deep)}
 .ntfig.ph .ntfig-b{display:grid;place-items:center;min-height:140px;background:transparent;box-shadow:none;border:1.5px dashed var(--line2);font:600 13px/1.3 var(--sans);color:var(--ink3);text-align:center}
 .ntfig-b{position:relative;cursor:zoom-in}
+.ntfig:not(.ph) .ntfig-b{touch-action:pan-x pan-y}.str-pow .ntfig:not(.ph) .ntfig-b{touch-action:auto}
 .ntfig.ph .ntfig-b{cursor:default}
 .ntfig-z{position:absolute;right:8px;bottom:8px;padding:4px 9px;border-radius:99px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line2);font:650 11.5px/1.2 var(--sans);color:var(--ink2);opacity:.9;pointer-events:none}
 .fzv{position:fixed;inset:0;z-index:90;background:var(--paper);display:flex;flex-direction:column;color:var(--ink)}
-.fzv-s{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y;cursor:grab;-webkit-overflow-scrolling:touch}
+.fzv,.fzv *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.fzv,.fzv-s,.fzv button{touch-action:none}.fzv.nat,.fzv.nat .fzv-s,.fzv.nat button{touch-action:auto}
+.fzv-s{position:relative;flex:1;min-height:0;overflow:hidden;cursor:grab}
+.fzv-p{position:absolute;left:0;top:0;transform-origin:0 0;contain:layout style}
+.fzv-p.ruch{will-change:transform}
 .fzv-s.drag{cursor:grabbing}
-.fzv-s svg{display:block;max-width:none;font-family:var(--sans);text-rendering:geometricPrecision;margin:0 auto}
+.fzv-s svg{display:block;width:100%;height:100%;max-width:none;font-family:var(--sans);text-rendering:geometricPrecision;margin:0 auto}
 .fzv-bar{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;z-index:91}
 .fzv-bar button{width:46px;height:46px;border:0;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--line2),0 6px 18px rgba(28,42,34,.16);font:700 22px/1 var(--sans);color:var(--ink);cursor:pointer}
 .fzv-x{position:fixed;right:max(12px,env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top,0px));z-index:91;width:46px;height:46px;border:0;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--line2),0 6px 18px rgba(28,42,34,.16);font:700 20px/1 var(--sans);color:var(--ink);cursor:pointer}
@@ -3583,7 +3588,7 @@ function ntLead(t,em,p){return '<section class="lead ntl"><span class="eyebrow">
 var NTLK='naczyniarum:note:last';
 function ntLast(){try{var v=localStorage.getItem(NTLK);return v&&NTC[v]?v:null}catch(e){return null}}
 function ntSetLast(v){try{if(v)localStorage.setItem(NTLK,v);else localStorage.removeItem(NTLK)}catch(e){}}
-function ntRoute(c,sec){var h='#notatki'+(c?'/'+c:'')+(c&&sec?'/'+sec:'');try{history.replaceState(null,'',h)}catch(e){}}
+function ntRoute(c,sec){if(window.__rycOtw&&window.__rycOtw())return;var h='#notatki'+(c?'/'+c:'')+(c&&sec?'/'+sec:'');try{history.replaceState(null,'',h)}catch(e){}}
 function ntPart(c){return (c.ord!=null&&c.ord>=20)?1:0}
 var NTPARTS=['Układ pokarmowy','Układ moczowo-płciowy'];
 function ntChIdx(c){return NTD.ch.indexOf(c)+1}
@@ -3940,39 +3945,94 @@ requestAnimationFrame(moveInd);try{if('scrollRestoration' in history)history.scr
 initSync();
 if(HAS_EN&&!LANG)langBox(true);
 })();
-/* przeglądarka rycin: powiększanie i przesuwanie (dotyk: szczypanie, mysz: kółko i przeciąganie) */
-(function(){var V=null;
-function open(src){if(V)return;var vb=(src.getAttribute('viewBox')||'0 0 380 400').split(/[ ,]+/).map(Number),W=vb[2],H=vb[3];
-  var o=document.createElement('div');o.className='fzv';o.setAttribute('role','dialog');o.setAttribute('aria-label','Powiększona rycina');
-  o.innerHTML='<div class="fzv-s"></div><button class="fzv-x" aria-label="Zamknij">✕</button><div class="fzv-bar"><button data-z="-" aria-label="Pomniejsz">−</button><button data-z="0" aria-label="Dopasuj">⤢</button><button data-z="+" aria-label="Powiększ">+</button></div>';
-  var sc=o.firstChild,g=src.cloneNode(true);g.querySelectorAll('[id]').forEach(function(e){e.removeAttribute('id')});sc.appendChild(g);
-  document.body.appendChild(o);var po=document.documentElement.style.overflow;document.documentElement.style.overflow='hidden';
-  var fit=Math.min(sc.clientWidth/W,sc.clientHeight/H),min=fit*.9,max=Math.max(4,fit*14),k=fit;
-  function set(nk,cx,cy){nk=Math.max(min,Math.min(max,nk));var r=sc.getBoundingClientRect();if(cx==null){cx=r.width/2;cy=r.height/2}
-    var gx=(sc.scrollLeft+cx-g.offsetLeft)/k,gy=(sc.scrollTop+cy-g.offsetTop)/k;k=nk;
-    g.style.width=(W*k)+'px';g.style.height=(H*k)+'px';g.style.marginTop=Math.max(0,(r.height-H*k)/2)+'px';
-    sc.scrollLeft=gx*k+g.offsetLeft-cx;sc.scrollTop=gy*k+g.offsetTop-cy}
-  set(W>380?Math.max(fit,Math.min(1.15,sc.clientWidth/W*2.2)):fit);if(W>380){sc.scrollLeft=(sc.scrollWidth-sc.clientWidth)/2;sc.scrollTop=0}
-  var P={},d0=0,k0=1,drag=null;
-  sc.addEventListener('wheel',function(e){e.preventDefault();var r=sc.getBoundingClientRect();set(k*Math.exp(-e.deltaY*.0016),e.clientX-r.left,e.clientY-r.top)},{passive:false});
-  sc.addEventListener('pointerdown',function(e){P[e.pointerId]=e;var ids=Object.keys(P);
-    if(ids.length===2){d0=Math.hypot(P[ids[0]].clientX-P[ids[1]].clientX,P[ids[0]].clientY-P[ids[1]].clientY);k0=k;drag=null}
-    else if(e.pointerType==='mouse'){drag={x:e.clientX,y:e.clientY,l:sc.scrollLeft,t:sc.scrollTop};sc.classList.add('drag');sc.setPointerCapture(e.pointerId)}});
-  sc.addEventListener('pointermove',function(e){if(!P[e.pointerId])return;P[e.pointerId]=e;var ids=Object.keys(P);
-    if(ids.length===2&&d0){var a=P[ids[0]],b=P[ids[1]],r=sc.getBoundingClientRect();
-      set(k0*Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)/d0,(a.clientX+b.clientX)/2-r.left,(a.clientY+b.clientY)/2-r.top)}
-    else if(drag){sc.scrollLeft=drag.l-(e.clientX-drag.x);sc.scrollTop=drag.t-(e.clientY-drag.y)}});
-  function up(e){delete P[e.pointerId];d0=0;drag=null;sc.classList.remove('drag')}
-  sc.addEventListener('pointerup',up);sc.addEventListener('pointercancel',up);
-  sc.addEventListener('touchmove',function(e){if(e.touches.length>1)e.preventDefault()},{passive:false});
-  var lt=0;sc.addEventListener('click',function(e){var t=Date.now();if(t-lt<320){var r=sc.getBoundingClientRect();set(k>fit*2.2?fit:k*2.2,e.clientX-r.left,e.clientY-r.top);lt=0}else lt=t});
+/* przeglądarka rycin: otwarcie stuknięciem albo rozsunięciem palców na rycinie; dwa palce przybliżają w miejscu palców, jeden przesuwa, dwa stuknięcia przybliżają i wracają; mysz: kółko i przeciąganie.
+   Zamyka ✕, stuknięcie poza ryciną, Escape i „wstecz” w Androidzie. Rycina rusza się samym transform (bez przeliczania układu), a ostro rysuje się po zatrzymaniu.
+   Powiększona cała strona (dwa palce na tekście notatek): przeglądarka nie mówi o tym ramce, w której działa dział. Dawniej ✕ zostawał wtedy poza ekranem, a rycina nie pozwalała oddalić strony. SP poznaje
+   to po drodze palca (na powiększonej stronie droga na ekranie jest dłuższa niż na stronie) i wtedy rycina oddaje gesty przeglądarce, żeby dało się stronę oddalić. */
+(function(){var V=null,WR=0,PO=null,TK=0;
+var SP={z:false,po:false,b:0,dpr:0};
+function spUst(z){SP.z=z;if(!z)SP.po=false;document.documentElement.classList.toggle('str-pow',SP.po);if(V)V.el.classList.toggle('nat',z)}
+function spSkala(){var w=window,s=1;try{for(;;){if(w.visualViewport)s=Math.max(s,w.visualViewport.scale||1);if(w.parent===w)break;w=w.parent}}catch(e){}return s}
+function spMiara(a,b){var c=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),q=c<16?0:Math.hypot(a.screenX-b.screenX,a.screenY-b.screenY)/c;if(!(q>.2))return;
+  if(SP.dpr!==window.devicePixelRatio){SP.dpr=window.devicePixelRatio;SP.b=0}
+  if(!SP.b&&!SP.po||SP.b&&q<SP.b*.93)SP.b=q;       /* zwykła miara tego urządzenia (nie zawsze 1, np. przy powiększeniu 120% w ustawieniach) */
+  spUst(SP.po&&q>(SP.b||1)*1.12)}
+function spMoze(){SP.po=true;document.documentElement.classList.add('str-pow')}
+var pal={};
+window.addEventListener('pointerdown',function(e){if(e.pointerType!=='touch')return;if(e.isPrimary)pal={};pal[e.pointerId]={a:e,o:e};var k=Object.keys(pal);if(k.length===2){spMiara(pal[k[0]].o,e);
+    var f=!V&&!SP.po&&rycina(e.target);if(f&&f===rycina(pal[k[0]].a.target))pal[k[0]].f=f}},{capture:true,passive:true});
+window.addEventListener('pointermove',function(e){var p=pal[e.pointerId];if(!p)return;p.o=e;var k=Object.keys(pal);if(k.length===1){if(!p.m&&Math.hypot(e.clientX-p.a.clientX,e.clientY-p.a.clientY)>=16){p.m=1;spMiara(p.a,e)}return}
+  var A=pal[k[0]],B=pal[k[1]];if(A.f&&!V&&od(A.o,B.o)-od(A.a,B.a)>14){var s=A.f.querySelector('svg');A.f=null;if(s)open(s,[A.o,B.o])}},{capture:true,passive:true});
+window.addEventListener('pointerup',function(e){delete pal[e.pointerId]},{capture:true,passive:true});
+window.addEventListener('pointercancel',function(e){if(Object.keys(pal).length>1&&pal[e.pointerId])spMoze();delete pal[e.pointerId]},{capture:true,passive:true});
+window.addEventListener('wheel',function(e){if(e.ctrlKey&&!V)spMoze()},{passive:true});
+function od(a,b){return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+function rycina(t){var b=t&&t.closest&&t.closest('.ntfig:not(.ph) .ntfig-b');return b&&!b.querySelector('.ryc-w')?b:null}
+function open(src,palce){if(V)return;if(WR){PO=src;return}
+  var vb=(src.getAttribute('viewBox')||'0 0 380 400').split(/[ ,]+/).map(Number),W=vb[2],H=vb[3],y0=window.scrollY,x0=window.scrollX,t0=performance.now();
+  var o=document.createElement('div');o.className='fzv';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Powiększona rycina');
+  o.innerHTML='<div class="fzv-s"><div class="fzv-p"></div></div><button type="button" class="fzv-x" aria-label="Zamknij">✕</button><div class="fzv-bar"><button type="button" data-z="-" aria-label="Pomniejsz">−</button><button type="button" data-z="0" aria-label="Dopasuj">⤢</button><button type="button" data-z="+" aria-label="Powiększ">+</button></div>';
+  var sc=o.firstChild,pl=sc.firstChild,g=src.cloneNode(true);g.querySelectorAll('[id]').forEach(function(e){e.removeAttribute('id')});pl.appendChild(g);
+  var de=document.documentElement,po=de.style.overflow,pp=de.style.paddingRight,sb=window.innerWidth-de.clientWidth;
+  document.body.appendChild(o);de.style.overflow='hidden';if(sb>0)de.style.paddingRight=sb+'px';       /* miejsce po pasku przewijania zostaje, tekst pod spodem się nie przełamuje */
+  var vw,vh,fit,min,max,f0,k,x=0,y=0,raf=0,tk=0,an=0,jazda=false,ile=0,luz=false,LUZ=56;
+  function miary(){vw=sc.clientWidth||1;vh=sc.clientHeight||1;fit=Math.min(vw/W,vh/H);min=fit*.9;max=Math.max(4,fit*14)}
+  function baza(n){f0=n;pl.style.width=(W*n)+'px';pl.style.height=(H*n)+'px'}
+  function maluj(){raf=0;pl.style.transform='translate3d('+x.toFixed(2)+'px,'+y.toFixed(2)+'px,0) scale('+(k/f0).toFixed(5)+')'}
+  function kon(){tk=0;if(!V)return;if(an){tk=setTimeout(kon,170);return}       /* na wolnym tablecie między klatkami dojazdu mija czasem więcej niż 170 ms */
+    if(!ile&&wroc())return;pl.classList.remove('ruch');
+    if(window.GestureEvent&&Math.abs(k/f0-1)>.02){baza(k);maluj()}}       /* Safari nie rysuje powiększonej warstwy na nowo: po ruchu dostaje prawdziwy rozmiar */
+  function rusz(){pl.classList.add('ruch');if(!raf)raf=requestAnimationFrame(maluj);clearTimeout(tk);tk=setTimeout(kon,170)}
+  function os(v,s,w){return s<=w+.5?(w-s)/2:Math.min(LUZ,Math.max(w-s-LUZ,v))}
+  function wRamach(){x=os(x,W*k,vw);y=os(y,H*k,vh)}
+  function luzem(v,s,w){var m=Math.min(s,w)*.35;return Math.min(w-m,Math.max(m-s,v))}       /* w trakcie gestu: nic nie wyrywa ryciny spod palców, wystarczy, że jej część zostaje na ekranie */
+  function set(nk,cx,cy){if(cx==null){cx=vw/2;cy=vh/2}nk=Math.max(min,Math.min(max,nk));var q=nk/k;x=cx-(cx-x)*q;y=cy-(cy-y)*q;k=nk;x=luzem(x,W*k,vw);y=luzem(y,H*k,vh);rusz()}
+  function stop(){if(an)cancelAnimationFrame(an);an=0;jazda=false}
+  function dojedz(nk,nx,ny){stop();jazda=true;       /* samo stuknięcie nie przerywa dojazdu, przerywa dopiero ruch palca */
+    var a=k,ax=x,ay=y,s=0;if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){jazda=false;k=nk;x=nx;y=ny;return rusz()}
+    (function f(t){if(!V)return;t=t||performance.now();if(!s)s=t;var u=Math.min(1,Math.max(0,(t-s)/190)),q;u=1-Math.pow(1-u,3);k=u<1?a*Math.pow(nk/a,u):nk;q=Math.abs(nk-a)>1e-6?(k-a)/(nk-a):u;x=ax+(nx-ax)*q;y=ay+(ny-ay)*q;rusz();an=u<1?requestAnimationFrame(f):0;if(u===1)jazda=false})()}
+  function plynnie(nk,cx,cy){if(cx==null){cx=vw/2;cy=vh/2}nk=Math.max(min,Math.min(max,nk));var q=nk/k;dojedz(nk,os(cx-(cx-x)*q,W*nk,vw),os(cy-(cy-y)*q,H*nk,vh))}
+  function wroc(){var nx=os(x,W*k,vw),ny=os(y,H*k,vh);if(Math.abs(nx-x)+Math.abs(ny-y)<.5)return false;dojedz(k,nx,ny);return true}       /* po geście rycina miękko wraca na środek albo do krawędzi */
+  function rozped(vx,vy){stop();var s=0;(function f(t){if(!V)return;var d=s?Math.min(40,t-s):0;s=t||0;var ox=x,oy=y;x+=vx*d;y+=vy*d;wRamach();rusz();if(d&&Math.abs(x-ox)+Math.abs(y-oy)<.1)return an=0;var h=Math.pow(.9968,d);vx*=h;vy*=h;an=Math.hypot(vx,vy)>.03?requestAnimationFrame(f):0})()}
+  V={el:o,zamknij:close};miary();baza(fit);k=fit;if(W>380&&!palce)k=Math.max(fit,Math.min(1.15,vw/W*2.2));var kp=k;       /* szeroka rycina otwiera się przybliżona */
+  x=(vw-W*k)/2;y=H*k>vh?0:(vh-H*k)/2;maluj();if(spSkala()>1.05)SP.z=SP.po=true;o.classList.toggle('nat',SP.z);
+
+  /* palce i mysz: słucha okno, bo palce, które otworzyły rycinę, należą jeszcze do notatki pod spodem */
+  var P={},d0=0,k0=1,mx=0,my=0,ruch=false,sl=[];
+  function lista(){return Object.keys(P).map(function(i){return P[i]})}
+  function start(){var L=lista();ile=L.length;if(!jazda||ile>1)stop();sl=[];if(ile>1){d0=Math.max(1,od(L[0],L[1]));k0=k;mx=(L[0].clientX+L[1].clientX)/2;my=(L[0].clientY+L[1].clientY)/2;ruch=luz=true}else if(ile){mx=L[0].clientX;my=L[0].clientY}}
+  function dol(e){if(!sc.contains(e.target)||e.pointerType==='mouse'&&e.button)return;if(e.isPrimary)P={};if(!Object.keys(P).length)ruch=luz=false;
+    P[e.pointerId]=e;start();if(e.pointerType==='mouse'){sc.classList.add('drag');try{sc.setPointerCapture(e.pointerId)}catch(_){}}}
+  function ciag(e){if(!P[e.pointerId])return;P[e.pointerId]=e;if(SP.z&&e.pointerType!=='mouse')return;var L=lista(),r=sc.getBoundingClientRect();
+    if(ile>1){var cx=(L[0].clientX+L[1].clientX)/2,cy=(L[0].clientY+L[1].clientY)/2;x+=cx-mx;y+=cy-my;mx=cx;my=cy;set(k0*od(L[0],L[1])/d0,cx-r.left,cy-r.top);return}
+    var dx=e.clientX-mx,dy=e.clientY-my;if(!ruch){if(Math.hypot(dx,dy)<(e.pointerType==='mouse'?3:8))return;ruch=true;stop()}
+    mx=e.clientX;my=e.clientY;x+=dx;y+=dy;if(luz){x=luzem(x,W*k,vw);y=luzem(y,H*k,vh)}else wRamach();rusz();sl.push([e.timeStamp,mx,my]);if(sl.length>6)sl.shift()}
+  function gora(e){if(!P[e.pointerId])return;delete P[e.pointerId];sc.classList.remove('drag');var a=sl[0],b=sl[sl.length-1],byl=ile;start0(byl,a,b,e)}
+  function start0(byl,a,b,e){start();if(!ile&&luz){luz=false;if(wroc())return}if(byl===1&&!ile&&e.type==='pointerup'&&a&&b[0]-a[0]>8&&e.timeStamp-b[0]<60){var t=b[0]-a[0],vx=(b[1]-a[1])/t,vy=(b[2]-a[2])/t;if(Math.hypot(vx,vy)>.25)rozped(vx,vy)}}
+  var N=[['pointerdown',dol],['pointermove',ciag],['pointerup',gora],['pointercancel',gora]];N.forEach(function(q){window.addEventListener(q[0],q[1])});
+  if(palce){palce.forEach(function(e){P[e.pointerId]=e});start()}
+  function dotyk(e){if(!SP.z&&e.cancelable)e.preventDefault()}
+  o.addEventListener('touchmove',dotyk,{passive:false});o.addEventListener('gesturestart',dotyk);
+  o.addEventListener('wheel',function(e){if(SP.po&&e.ctrlKey)return;e.preventDefault();stop();var r=sc.getBoundingClientRect(),d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?400:1);set(k*Math.exp(-d*(e.ctrlKey&&Math.abs(d)<50?.01:.0016)),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+  var lt=0,lx=0,ly=0;sc.addEventListener('click',function(e){if(ruch){ruch=false;lt=0;return}var t=e.timeStamp,r=sc.getBoundingClientRect(),cx=e.clientX-r.left,cy=e.clientY-r.top;
+    if(cx<x||cy<y||cx>x+W*k||cy>y+H*k){if(t-t0>400)close();return}
+    if(t-lt<320&&Math.hypot(cx-lx,cy-ly)<44){plynnie(k>kp*1.2||k<kp*.98?kp:kp*2.5,cx,cy);lt=0}else{lt=t;lx=cx;ly=cy}});
   o.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.classList.contains('fzv-x')){close();return}
-    var z=b.getAttribute('data-z');set(z==='+'?k*1.5:z==='-'?k/1.5:fit)});
-  function key(e){if(e.key==='Escape'){e.stopPropagation();close()}else if(e.key==='+'||e.key==='=')set(k*1.4);else if(e.key==='-')set(k/1.4)}
-  function close(){document.removeEventListener('keydown',key,true);document.documentElement.style.overflow=po;o.remove();V=null}
-  document.addEventListener('keydown',key,true);V=o;o.querySelector('.fzv-x').focus()}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ntfig:not(.ph) .ntfig-b');if(b&&!b.querySelector('.ryc-w')){var s=b.querySelector('svg');if(s)open(s)}});
-document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('ntfig-b')){e.preventDefault();var s=e.target.querySelector('svg');if(s)open(s)}});
+    var z=b.getAttribute('data-z');plynnie(z==='+'?k*1.5:z==='-'?k/1.5:fit)});
+  function key(e){if(e.key==='Escape'){e.preventDefault();e.stopPropagation();close()}else if(e.ctrlKey||e.metaKey||e.altKey)return;else if(e.key==='+'||e.key==='=')plynnie(k*1.4);else if(e.key==='-')plynnie(k/1.4)}
+  function rozmiar(){var ax=(vw/2-x)/k,ay=(vh/2-y)/k,q=k/fit;stop();miary();k=Math.max(min,Math.min(max,q<1.02?fit:k));x=vw/2-ax*k;y=vh/2-ay*k;wRamach();rusz()}
+
+  /* „wstecz” zamyka rycinę: na czas oglądania dochodzi jeden wpis w historii (ten sam adres), po zamknięciu inną drogą znika */
+  var tok='ryc'+Date.now()+(++TK),hl=0;try{if(history.length<50){history.pushState({ryc:tok},'');if(history.state&&history.state.ryc===tok)hl=history.length}}catch(e){}
+  function wstecz(){if(!(history.state&&history.state.ryc===tok))close(true)}
+  function close(h){if(!V)return;stop();clearTimeout(tk);if(raf)cancelAnimationFrame(raf);N.forEach(function(q){window.removeEventListener(q[0],q[1])});document.removeEventListener('keydown',key,true);window.removeEventListener('popstate',wstecz);window.removeEventListener('resize',rozmiar);
+    de.style.overflow=po;de.style.paddingRight=pp;o.remove();V=null;if(Math.abs(window.scrollY-y0)>.5||window.scrollX!==x0)window.scrollTo({left:x0,top:y0,behavior:'instant'});
+    if(h===true||!hl)return;try{if(!(history.state&&history.state.ryc===tok))return;if(history.length!==hl){history.replaceState(null,'');return}
+      var gotowe=function(){window.removeEventListener('popstate',gotowe);clearTimeout(WR);WR=0;var s=PO;PO=null;if(s&&s.isConnected)open(s)};WR=setTimeout(gotowe,400);window.addEventListener('popstate',gotowe);history.back()}catch(e){}}
+  document.addEventListener('keydown',key,true);window.addEventListener('popstate',wstecz);window.addEventListener('resize',rozmiar);o.querySelector('.fzv-x').focus({preventScroll:true})}
+window.__rycOtw=function(){return !!(V||WR)};       /* ntRoute: w tym czasie nie zmieniać adresu */
+document.addEventListener('click',function(e){var b=rycina(e.target);if(b){var s=b.querySelector('svg');if(s)open(s)}});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('ntfig-b')){e.preventDefault();var s=rycina(e.target)&&e.target.querySelector('svg');if(s)open(s)}});
 })();
 </script>
 </body>
