@@ -10,7 +10,7 @@ export default polaczenia({
      | | splot-odbytniczy-gorny = splot odbytniczy górny
      | splot-podbrzuszny-gorny = splot podbrzuszny górny | splot-biodrowy = splot biodrowy
     nerwy-trzewne-krzyzowe = nn. trzewne krzyżowe [ws] | nerwy-podbrzuszne = nn. podbrzuszne |
-    nerwy-trzewne-miedniczne = nn. trzewne miedniczne [przyw] | splot-podbrzuszny-dolny = splot podbrzuszny dolny | splot-odbytniczy-srodkowy = sploty narządów miednicy
+    nerwy-trzewne-miedniczne = nn. trzewne miedniczne [pw] | splot-podbrzuszny-dolny = splot podbrzuszny dolny | splot-odbytniczy-srodkowy = sploty narządów miednicy
   `,
   polaczenia: `
     nerw-trzewny-wiekszy -> splot-trzewny [x2 wspol]
