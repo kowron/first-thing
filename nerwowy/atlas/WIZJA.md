@@ -497,3 +497,7 @@ Cały plaster jest naturalny, po obu stronach, a mózg za nim – z tkanki. Zani
 Wzór: widoki `przekrój czołowy` i `przekrój poziomy` w `o-jadra-podstawne`; przed i po: `wizja/przekroj-przed-po.png`.
 
 ![Przekroje przed zmianą i po niej](wizja/przekroj-przed-po.png)
+
+Bryły z tkanki (próba na okolicy w budowie): barwy naturalne z domieszką akcentu, pola kory zabarwione, a nie zamalowane, szkłem tylko sąsiedzi w tle.
+
+![Bryły z materiału „tkanka”](wizja/tkanka-przyklad.jpg)
