@@ -1671,6 +1671,9 @@ html:not(.ryc-lupa) .ntfig-z{display:none}
 .ntkr:after{content:"";position:absolute;inset:-9px -4px}
 .ntbk .nts :is(h2,h3) .ntkr{align-self:center}
 @media (hover:hover){.ntkr:hover{background:color-mix(in srgb,var(--baza) 14%,#fff)}}
+/* pytania spod znacznika: okienko przy samym znaczniku (dymek u dołu ekranu znikał poza widokiem po rozsunięciu palcami) */
+.ntkr-okno{position:absolute;left:0;top:0;z-index:80;box-sizing:border-box;width:max-content;max-width:min(300px,calc(100vw - 16px));padding:12px 15px 13px;border-radius:8px 18px;background:var(--lime);color:var(--lime-ink);font:750 14.5px/1.3 var(--sans);text-align:left;cursor:pointer;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--lime-ink) 40%,transparent),0 10px 28px -8px rgba(13,47,33,.6)}
+.ntkr-okno span{display:block;margin-top:6px}.ntkr-okno span.s{display:none}
 .ntkr-s{display:inline-block;padding:3px 7px 3px;border-radius:4px 9px;background:color-mix(in srgb,var(--baza) 7%,#fff);color:var(--baza);font:800 11px/1 var(--sans);white-space:nowrap;vertical-align:.08em}
 :is(.ntchr,.ntl) .ntkr-s{display:inline}
 .ntdz{margin:14px 0 0;padding:10px 14px;border-radius:5px 14px;background:color-mix(in srgb,var(--baza) 4%,#fff);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--baza) 30%,#fff);font:550 14px/1.45 var(--sans);color:var(--ink2)}
@@ -1771,7 +1774,7 @@ html:not(.ryc-lupa) .ntfig-z{display:none}
   html,body{background:#fff!important;color:#000!important}
   body{font-size:11pt}
   *{animation:none!important;transition:none!important}
-  #top,.side,.goback,.ntfoot,.colo,.ntpn2,.anp,.ntck,.eyebrow,.ntfig-z,.ob-i,.ntapp,.intro,.toast,.ntsrc svg,.sync,[data-act="tab"]{display:none!important}
+  #top,.side,.goback,.ntfoot,.colo,.ntpn2,.anp,.ntck,.eyebrow,.ntfig-z,.ob-i,.ntapp,.intro,.toast,.ntkr-okno,.ntsrc svg,.sync,[data-act="tab"]{display:none!important}
   main#app{padding:0!important;margin:0!important}
   .wrap.duo,.wrap.duo.ntbk,.wrap.duo.ntbk-ch{display:block!important;max-width:none!important;padding:0!important;margin:0!important}
   .wrap.duo.ntbk-ch>.rest{padding:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}
@@ -3654,8 +3657,9 @@ function ntSec(c,s){var k=c.id+'/'+s.id,U=ntUnits(s),st=ntSt(c,s),one=U.length==
 /* „4× w bazie” przy nagłówku = o ten temat było pytanie w bazie (data/baza_kropki.json; liczba = ile razy razem padły te pytania, podrozdział zbiera pytania ze swoich części); mały dopisek pod działem = pytanie było, ale notatka tego nie opisuje */
 function ntBaz(k){var K=NTD.kr||{},L=(K[k]||[]).slice();if(k.split('/').length===2)Object.keys(K).forEach(function(x){if(x.indexOf(k+'/')===0)K[x].forEach(function(q){if(!L.some(function(y){return y[0]===q[0]}))L.push(q)})});return L}
 function ntBazN(L){var n=L.reduce(function(a,q){return a+q[1]},0);return n?n+'×':''}
-function ntBazS(k){var L=ntBaz(k),n=ntBazN(L);return L.length?' <span class="ntkr-s">'+(n?n+' ':'')+'w bazie</span>':''}
-var ntAtl0=ntAtl;ntAtl=function(k){var L=ntBaz(k),n=ntBazN(L),v=esc(L.map(function(q){return q[0]+(q[1]&&L.length>1?' ('+q[1]+'×)':'')}).join(' · '));
+function ntBazV(L){return esc(L.map(function(q){return q[0]+(q[1]&&L.length>1?' ('+q[1]+'×)':'')}).join(' · '))}
+function ntBazS(k){var L=ntBaz(k),n=ntBazN(L);return L.length?' <span class="ntkr-s" data-v="'+ntBazV(L)+'">'+(n?n+' ':'')+'w bazie</span>':''}
+var ntAtl0=ntAtl;ntAtl=function(k){var L=ntBaz(k),n=ntBazN(L),v=ntBazV(L);
   return (L.length?'<button type="button" class="ntkr" data-act="ntkr" data-v="'+v+'" title="Było w bazie: '+v+'" aria-label="'+(n?n+' ':'')+'w bazie: '+v+'">'+(n?n+' ':'')+'w bazie</button>':'')+ntAtl0(k)};
 function ntDocz(k){var q=(NTD.dz||{})[k];return q?'<p class="ntdz">W bazie było takie pytanie, możesz to doczytać: '+esc(q.map(function(x){return x[0]}).join(' · '))+'</p>':''}
 function ntLead(t,em,p){return '<section class="lead ntl"><span class="eyebrow">'+I.spark+'Notatki · Bochenek</span><h1>'+esc(t)+(em?'<em>'+esc(em)+'</em>':'')+'</h1>'+p+'</section>'}
@@ -3928,9 +3932,29 @@ function ntSpyNow(){ntDol();var c=ntCur();if(!c||NTJ)return;var y=window.scrollY
 /* ---------- aplikacje osadzone w notatkach (kod z tools/app_*.js) ---------- */
 /*@@APPJS@@*/
 
+/* „w bazie”: okienko stoi w dokumencie przy stukniętym znaczniku i rośnie w stronę środka ekranu. W ramce strona nie wie o powiększeniu
+   dwoma palcami, więc stronę wybiera miejsce palca na ekranie (screenX/Y); zostaje, aż się stuknie gdzie indziej. */
+var NTKR=null;
+function ntkrZamknij(){if(NTKR){NTKR.el.remove();NTKR=null}}
+function ntkrStaw(){var o=NTKR;if(!o)return;if(!o.b.isConnected){ntkrZamknij();return}var e=o.el,v=window.visualViewport,vx=v?v.offsetLeft:0,vy=v?v.offsetTop:0,vw=v?v.width:document.documentElement.clientWidth,vh=v?v.height:innerHeight;
+  e.style.left='0px';e.style.top='0px';e.style.maxWidth=Math.min(300,vw-16)+'px';
+  var r=o.b.getBoundingClientRect(),z=e.getBoundingClientRect(),w=z.width,h=z.height,fx=o.fx!=null?o.fx:(r.left+r.width/2-vx)/vw,fy=o.fy!=null?o.fy:(r.bottom-vy)/vh;
+  var x=fx<.4?r.left:fx>.6?r.right-w:r.left+r.width/2-w/2;x=Math.max(vx+8,Math.min(x,vx+vw-8-w));
+  var pod=r.bottom+8,nad=r.top-8-h,y=fy>.55?(nad>=vy+8?nad:pod):(pod+h<=vy+vh-8||nad<vy+8?pod:nad);
+  e.style.left=(x-z.left)+'px';e.style.top=(y-z.top)+'px'}
+function ntkrOkno(b,ev){ntkrZamknij();$$('.toast').forEach(function(x){x.remove()});
+  var e=document.createElement('div'),h=document.createElement('b'),o={el:e,b:b};e.className='ntkr-okno';e.setAttribute('role','status');h.textContent='Było w bazie: ';e.appendChild(h);
+  b.getAttribute('data-v').split(' · ').forEach(function(t,i){if(i){var k=document.createElement('span');k.className='s';k.textContent=' · ';e.appendChild(k)}var s=document.createElement('span');s.textContent=t;e.appendChild(s)});
+  if(ev&&(ev.screenX||ev.screenY)&&ev.pointerType!=='mouse'&&screen.width&&screen.height){o.fx=ev.screenX/screen.width;o.fy=ev.screenY/screen.height}
+  document.body.appendChild(e);NTKR=o;ntkrStaw()}
+document.addEventListener('click',function(e){if(NTKR&&!(e.target.closest&&e.target.closest('.ntkr,.nttoc .ntkr-s')))ntkrZamknij()},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')ntkrZamknij()});
+window.addEventListener('hashchange',ntkrZamknij);window.addEventListener('resize',ntkrStaw);
+
 /* ---------- zdarzenia ---------- */
 document.addEventListener('click',function(e){var pn=e.target.closest('.pl-art .pin');if(pn){pinSel(pn.closest('.plate'),pn.getAttribute('data-n'));return}
   var eg=e.target.closest('.egg');if(eg&&!e.target.closest('button,a,[data-act]'))eggShow(eg);
+  var ks=e.target.closest('.nttoc .ntkr-s');if(ks){ntkrOkno(ks,e);return}   /* różowa etykieta w spisie rozdziału też mówi, o co pytali */
   var el=e.target.closest('[data-act]');if(!el||el.disabled)return;var a=el.getAttribute('data-act'),v=el.getAttribute('data-v');
   switch(a){
   case 'tab':e.preventDefault();if(view==='ses'||view==='wses')return;go(v);break;
@@ -3942,7 +3966,7 @@ document.addEventListener('click',function(e){var pn=e.target.closest('.pl-art .
   case 'nttoc':ntTocOpen(!el.closest('.nttoc').classList.contains('open'));break;
   case 'ntjump':var cj=ntCur();if(cj)ntRozw(cj.id+'/'+v);ntJump(v);break;
   case 'ntzw':ntPrzel(v);break;
-  case 'ntkr':toast('Było w bazie: '+v,v.length>40?Math.min(9000,3000+v.length*35):0);break;
+  case 'ntkr':ntkrOkno(el,e);break;
   case 'nttop':ntTocOpen(false);NTJ=null;NTPIN=null;window.scrollTo({top:0,behavior:RM||window.scrollY>2600?'auto':'smooth'});break;
   case 'app':if(NAPP[v]&&NAPP[v].open)NAPP[v].open();break;
   case 'ntch':location.hash='#notatki/'+v;break;

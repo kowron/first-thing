@@ -20,7 +20,7 @@ async function test(b, adres, n, W, H) {
     return {top: r.top, zw: k.getBoundingClientRect().height < 1, exp: z && z.getAttribute('aria-expanded'), on: s.querySelector('.ntck input').checked, cel: z ? r.height + 18 : 0, nast: nx.getBoundingClientRect().top - r.bottom, gora: !!w && s.contains(w)}; }, id);
   const doGory = (id, y) => p.evaluate(([id, y]) => window.scrollTo({top: document.querySelector('#nt-' + id + ' h2').getBoundingClientRect().top + scrollY - y, behavior: 'instant'}), [id, y]);
   const stuk = async sel => { const r = await p.evaluate(s => { const e = document.querySelector(s).getBoundingClientRect(); return [e.left + Math.min(e.width / 2, 30), e.top + Math.min(e.height / 2, 14)]; }, sel); if (dot) await p.touchscreen.tap(...r); else await p.mouse.click(...r); await cz(80); };
-  const znak = id => stuk('#nt-' + id + ' .ntck'), tyt = id => stuk('#nt-' + id + ' .nts-t'), toast = () => p.evaluate(() => (document.querySelector('.toast') || {}).textContent || '');
+  const znak = id => stuk('#nt-' + id + ' .ntck'), tyt = id => stuk('#nt-' + id + ' .nts-t'), toast = () => p.evaluate(() => (document.querySelector('.ntkr-okno') || document.querySelector('.toast') || {}).textContent || '');
   const zapis = () => p.evaluate(k => JSON.parse(localStorage.getItem(k) || '{"d":{}}').d, NTK);
 
   // oznaczenie → zwinięcie, tytuł stoi
