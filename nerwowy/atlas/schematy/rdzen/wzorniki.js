@@ -9,6 +9,7 @@ const TRESC = [
   // kule: zwój i jądro (ametyst) albo jądro w barwie czynności
   kula('zwoj', [0, '#F4EEFC'], [.28, '#C5B0EA'], [.7, '#8F72C9'], [1, '#5F4296']), kula('ruch', [0, '#FCE6EA'], [.3, '#EE8FA4'], [.72, '#C42B55'], [1, '#861437']), kula('czucie', [0, '#E6F0FC'], [.3, '#8FB8EE'], [.72, '#2C6BC9'], [1, '#163F86']),
   kula('pw', [0, '#FFF0DF'], [.3, '#F9BE86'], [.72, '#E57A18'], [1, '#A24E07']), kula('ws', [0, '#E2F6EF'], [.3, '#83D0B7'], [.72, '#1F9470'], [1, '#0D5A43']),
+  kula('ciemna', [0, '#CDBFCB'], [.3, '#7A6577'], [.72, '#45333F'], [1, '#2A1D27']), kula('rdzawa', [0, '#FFF0D2'], [.3, '#F2BC6A'], [.72, '#CC6A33'], [1, '#93401B']),
   // porcelana, kość, rdzeń, tętnica
   pas('g-porc', 0, 0, .35, 1, [0, '#FFFFFF'], [.5, '#F3EEFA'], [1, '#D5C8EA']), pas('g-kosc', 0, 0, .5, 1, [0, '#FDFBFF'], [.55, '#EFE8F8'], [1, '#D9CCEC']), pas('g-ametyst', 0, 0, 1, .25, [0, '#7A5CB8'], [.35, '#B49CE2'], [.55, '#A58AD9'], [1, '#5E4196']), pas('g-tetnica', 0, 0, 0, 1, [0, '#F6D3D6'], [.3, '#FBE9EA'], [1, '#DDA0A8']),
   // znaki na końcu nici: wrzecionko, kropla, płatek
