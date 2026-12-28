@@ -19,7 +19,7 @@ export const WYGLAD = {
   // CO WIDAĆ I JAK. 'pelny' – porcelana, liczba – szkło o takim kryciu, 'duch' – szkło o kryciu domyślnym, 'brak' – nie ma. Można podać też pojedynczą bryłę.
   // calosc – cała postać; okolica – po wejściu w okolicę (na to nakłada się pole tlo= z pliku okolicy). Warstwy kosci_reki i kosci_nogi, gdy ich nie podano, idą za warstwą kosc
   szklo: {
-    calosc: { kosc: 'pelny', czaszka: .13, twarz: .34, klatka: .24, kregoslup: .42, lopatka: .30, obojczyk: .55, miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', oko: 'brak', skora: 1 },
+    calosc: { kosc: 'pelny', czaszka: .13, twarz: .34, klatka: .24, kregoslup: .42, lopatka: .30, obojczyk: .55, miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', 'namiot-mozdzku': 'brak', oko: 'brak', skora: 1 },
     okolica: { czaszka: .13, twarz: .20, klatka: 'pelny', kregoslup: 'pelny', lopatka: 'pelny', obojczyk: .42, skora: .5 },
     domyslne: { czaszka: .16, twarz: .34, klatka: .22, kregoslup: .45, lopatka: .3, obojczyk: .45, kosc: .3, kosci_reki: .3, kosci_nogi: .3, miesien: .5, narzad: .4, naczynie: .5, mozg: .22, oko: .4, skora: 1 },     // ile znaczy samo 'duch'
   },
@@ -68,7 +68,7 @@ export const WYGLAD = {
       bryly: {
         kosc: { barwa: '#D9D0D6', cien: '#140A2C' }, chrzastka: { barwa: '#B9BCD8', cien: '#241A4C' }, miesien: { barwa: '#A8635F', cien: '#4A2440', sciegno: '#CFC3BC' }, sciegno: { barwa: '#CFC3BC', cien: '#3B2A4E', sciegno: '#D6CBC4' },
         narzad: { barwa: '#B98577', cien: '#4F2E4C' }, naczynie: { barwa: '#C9485A', cien: '#4F1636' }, zyla: { barwa: '#6A80C8', cien: '#272C66' }, mozg: { barwa: '#B69BEC', cien: '#4A2A9A', jasnosc: 1.3 }, rdzen: { barwa: '#B69BEC', cien: '#4A2A9A', jasnosc: 1.3 },
-        oko: { barwa: '#E6E3EE', cien: '#544A7A' }, skora: { barwa: '#C9A898', cien: '#5E3F5E' }, jadro: { barwa: '#B79CF2', cien: '#6A55A8', jasnosc: 1.75 }, wlokna: { barwa: '#F4B63C', cien: '#6A3A10', jasnosc: 1.1 }, plyn: { barwa: '#7CC7DC', cien: '#2E5E86', jasnosc: 1.5 }, opona: { barwa: '#C8BCE0', cien: '#3A2A66', jasnosc: 1.2 },
+        oko: { barwa: '#E6E3EE', cien: '#544A7A' }, skora: { barwa: '#C9A898', cien: '#5E3F5E' }, jadro: { barwa: '#B79CF2', cien: '#6A55A8', jasnosc: 1.75 }, wlokna: { barwa: '#E9A233', cien: '#6A3A10', jasnosc: .78 }, plyn: { barwa: '#7CC7DC', cien: '#2E5E86', jasnosc: 1.5 }, opona: { barwa: '#C8BCE0', cien: '#3A2A66', jasnosc: 1.2 },
       },
       skora: { barwa: '#9C7BFF', moc: .55, blysk: .5, blyskMoc: .12 }, szkloMozgu: { blysk: .12, blyskMoc: .1 },
       cienNerwu: { barwa: '#0A0418', moc: .75 },

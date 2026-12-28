@@ -42,7 +42,7 @@ uniform float uRodz,uBlysk,uBlyskM,uSkoraM;uniform vec3 uSkoraB;
 void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),f=pow(1.-nv,2.2),a;vec3 c;
  if(uRodz>1.5){vec3 s=sr(kula(1.,N,V));float bl=smoothstep(.78,1.,dot(s,vec3(.3,.5,.2)));c=mix(uSkoraB,vec3(1.),bl*uBlysk);a=max((pow(1.-nv,2.4)*.62+pow(1.-nv,9.)*.35+.035)*uSkoraM,bl*uBlyskM)*vA.x;wy=vec4(c,clamp(a,0.,1.));return;}
  c=sr(stany(cieniuj(N,V),nv));
- if(uRodz>.5){float bl=smoothstep(.80,1.,dot(sr(kula(1.,N,V)),vec3(.3,.5,.2)));c=mix(c,vec3(1.),bl*uBlysk);a=vA.x*(.30+1.5*f+.5*(1.-smoothstep(.04,.86,vC.x)))+bl*uBlyskM*smoothstep(0.,.12,vA.x);}
+ if(uRodz>.5){float bl=smoothstep(.80,1.,dot(sr(kula(1.,N,V)),vec3(.3,.5,.2)));c=mix(c,vec3(1.),bl*uBlysk);a=vA.x*(.30+1.5*f+.5*(1.-smoothstep(.04,.86,vC.x)))+bl*uBlyskM*(.4*smoothstep(0.,.1,vA.x)+.6*smoothstep(.12,.42,vA.x));}
  else a=vA.x*(.35+1.2*f);
 #ifdef SZKLO
  a=(.18+.5*f)*(1.-smoothstep(.42,.58,okno()));if(a<.004)discard;

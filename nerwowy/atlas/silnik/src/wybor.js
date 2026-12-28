@@ -110,12 +110,12 @@ export const Wybor = {
     K.lec({ az, el, cel, skala: Math.max(K.calosc(), Math.min(pas, Math.max(K.calosc() * 9, this.sk && y.L.some(s => this.sk.has(s.klucz)) ? K.skala : 0))) }, this.W.ruch.lot);          // w okolicy drobna struktura nie odsuwa kamery
   },
   punktMiejsca(S, str) { return str === 'P' && S.strona !== 'S' ? odbijPunkt(S.p) : S.p; },
-  /** punkty, które mają się zmieścić w kadrze: cały nerw z dalszym ciągiem i droga od splotu; drobna gałązka (krótsza niż .4 tej drogi) dostaje kadr dla siebie, a droga wychodzi poza ekran */
+  /** punkty, które mają się zmieścić w kadrze: bryła z otoczeniem (żeby było widać, gdzie leży), cały nerw z dalszym ciągiem i droga od splotu; drobna gałązka (krótsza niż .4 tej drogi) dostaje kadr dla siebie, a droga wychodzi poza ekran */
   punktyWyboru() {
     const y = this.wyb, E = this.D.E, W = [], D = [], dod = (T, n, a = 0, b = 1e9) => { const o = os(E[n]), k = Math.max(1, Math.floor(o.n / 8)); for (let i = 0; i < o.n; i += k) if (o.s[i] >= a - 1 && o.s[i] <= b + 1) T.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); if (o.dl >= a && o.dl <= b + 1) T.push([o.P[3 * o.n - 3], o.P[3 * o.n - 2], o.P[3 * o.n - 1]]); };
     for (const S of y.L) {
       if (S.p) { const q = this.punktMiejsca(S, y.str), r = (S.prom || 6) * 5; for (const d of [[r, 0, 0], [-r, 0, 0], [0, 0, r], [0, 0, -r]]) W.push(d.map((v, i) => q[i] + v)); } for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) dod(W, n);
-      for (const b of S.bryly || []) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + v * B.b[3] * .7)); }
+      for (const b of S.bryly || []) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + B.o3[i] + v * Math.max(8, B.b[3] * 1.5))); }
     }
     if (this.W.poWyborze.kadr !== 'przebieg' || y.grupa || y.L[0].p) return W;
     const dalej = n => { const e = E[n]; return !!e && (this.rola[n] === 1 || (this.rola[n] === 3 && (e.poziom <= y.L[0].poziom || (e.pocz === 1 && e.odN >= 0 && dalej(e.odN))))); };

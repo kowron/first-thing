@@ -43,7 +43,7 @@ export const Odkrywanie = {
     const w = this.zlozWarstwy(), S = this.W.szklo, y = this.wyb, mi = y && y.miesnie, bry = y && y.bryly && y.bryly.size ? y.bryly : null, zmLod = this.lodOst !== this.lodWys, puste = this.tryb !== 'uklad' && !this.sk, q = this.sk && this.okolicaTeraz(), bokL = !!(q && q.bok === 'L'); this.lodOst = this.lodWys;
     const wprost = B => { let v = w[B.id]; if (v == null && B.wl) v = w[this.brylaStruktura(B)]; if (v == null) for (const [r, x] of this.wzory) if (r.test(B.id)) return x; return v; };
     for (const B of this.bl.values()) {
-      const wl = wprost(B), swoj = mi && mi.has(B.k), sam = bry && bry.has(B.k); let s = wl ?? w[B.war] ?? (KONCZYNY[B.war] ? w.kosc : null) ?? 'brak', pr = 0;
+      const wl = wprost(B), swoj = mi && mi.has(B.k), sam = bry && bry.has(B.k); B.osobno = B.war !== 'skora' && (B.wl || wl != null); let s = wl ?? w[B.war] ?? (KONCZYNY[B.war] ? w.kosc : null) ?? 'brak', pr = 0;
       // własne bryły okolicy (jądra, drogi, narządy zmysłów) widać tylko w niej i dopiero od swojego poziomu; w niej są pełne także wtedy, gdy ich warstwa jest szkłem
       if (B.wl) { const st = this.D.st.get(this.brylaStruktura(B)); if (st && st.poziom > 1) s = this.sk && this.sk.has(st.klucz) && this.widBryl && this.widBryl(st.poziom) && s !== 'brak' ? wl ?? 'pelny' : 'brak'; }
       if (y) {

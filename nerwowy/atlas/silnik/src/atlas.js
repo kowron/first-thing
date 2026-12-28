@@ -24,8 +24,8 @@ const WARSTWA = Object.fromEntries(Object.entries(WARSTWY).flatMap(([w, g]) => g
 export const KOSTNE = ['kosc', ...KOSCI.map(k => k[0])];
 /** do której warstwy należy bryła */
 export const warstwaBryly = (id, g) => { const w = WARSTWA[g] || 'narzad'; if (w !== 'kosc') return w; const k = KOSCI.find(([, r]) => r.test(id)); return k ? k[0] : 'kosc'; };
-// szkło rysuje się grupami; w każdej widać tylko powierzchnię najbliższą oka
-const SZKLO = [['mozg'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi'], ['czaszka', 'twarz'], ['naczynie', 'narzad', 'oko'], ['miesien']];
+// szkło rysuje się grupami od środka ciała na zewnątrz; w każdej widać tylko powierzchnię najbliższą oka. Przed nimi idą bryły własne okolicy i te, którym okolica sama podała krycie – każda osobno (szklane jądro w szklanym mózgowiu, błony oka jedna w drugiej)
+const SZKLO = [['mozg'], ['oko'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi'], ['czaszka', 'twarz'], ['naczynie', 'narzad'], ['miesien']], MAKS_OSOBNO = 12;
 const MAKS_NERWOW = 6000, MAKS_BRYL = 1400, MATERIAL = { wlokna: 1, plyn: 2 };
 const kopia = x => JSON.parse(JSON.stringify(x));
 
@@ -133,7 +133,7 @@ export class Atlas {
     if (q && !q.glebokosc && zmiana.skora) zmiana.skora !== S.calosc.skora && (w.skora = zmiana.skora); Object.assign(w, zmiana, this.warstwy); this.wT = w; this.wzory = Object.keys(w).filter(k => k.includes('*')).map(k => [new RegExp('^' + k.replace(/\*/g, '.*') + '$'), w[k]]); this.mapaPol = !!g.pola && !this.wyb; return w;
   }
   /** rozsuwanie brył okolicy (pole rozsun= w widoku: bryła → przesunięcie w mm): 0 – złożona, 1 – rozłożona */
-  rozsun(k) { if (k != null) { this.rozsuniecie = ogr(k, 0, 1); this.przesunBryly(); this.glebia.nieaktualna(); this.napisy.trzeba = true; this.brud = true; this.zadanie(); } return this.rozsuniecie; }
+  rozsun(k) { if (k != null) { this.rozsuniecie = ogr(k, 0, 1); this.przesunBryly(); this.na.rozsun && this.na.rozsun(this.rozsuniecie); this.glebia.nieaktualna(); this.napisy.trzeba = true; this.brud = true; this.zadanie(); } return this.rozsuniecie; }
   przesunBryly() { const q = this.sk && this.okolicaTeraz(), R = q && q.rozsun, k = this.rozsuniecie, e = k * k * (3 - 2 * k); if (!R && !this.bylyPrzes) return; this.bylyPrzes = !!R; for (const B of this.bl.values()) { const v = R && (R[B.id] || R[this.brylaStruktura(B)]), zn = B.str === 'P' ? -1 : 1; B.o3 = v ? [v[0] * e * zn, v[1] * e, v[2] * e] : [0, 0, 0]; for (const o of B.lod) if (o) for (let i = 0; i < 3; i++) this.sB.ust(o.nr, 16 + i, B.o3[i]); } }
   /** kula (środek, promień) bryły razem z jej przesunięciem */
   kulaBryly(o, B) { const d = B.o3; return d[0] || d[1] || d[2] ? [o.b[0] + d[0], o.b[1] + d[1], o.b[2] + d[2], o.b[3]] : o.b; }
@@ -201,13 +201,18 @@ export class Atlas {
     // 3. szkło od wewnątrz na zewnątrz; z każdej grupy tylko powierzchnia najbliższa oka
     const szklo = (L, U) => { if (!L.length) return; if (this.tnie) gl.disable(gl.CULL_FACE); gl.colorMask(false, false, false, false); P.pusty.uzyj().daj(uB); this.bryly(P.pusty, L); gl.colorMask(true, true, true, true); bl(); P.duch.uzyj().daj({ ...uB, ...U }); this.bryly(P.duch, L); kb(); if (this.tnie) gl.enable(gl.CULL_FACE); };
     if (wOknie.length) { gl.colorMask(false, false, false, false); P.szkloPuste.uzyj().daj(uB); this.bryly(P.szkloPuste, wOknie); gl.colorMask(true, true, true, true); bl(); P.szklo.uzyj().daj({ ...uB, ...this.uSzklo }); this.bryly(P.szklo, wOknie); kb(); }
-    if (ck > .02) for (const gr of SZKLO) szklo(this.listaBryl(B => B.kd > .004 && gr.includes(B.war)), { ...this.uSzklo, uRodz: gr[0] === 'mozg' ? 1 : 0 });
+    if (ck > .02) { for (const f of this.wlasneSzklo()) szklo(this.listaBryl(f), this.uSzklo); for (const gr of SZKLO) szklo(this.listaBryl(B => B.kd > .004 && !B.osobno && gr.includes(B.war)), { ...this.uSzklo, uRodz: gr[0] === 'mozg' ? 1 : 0 }); }
     // 4. pola skóry i sama skóra
     const uP = { uPV: K.PV, uV: K.V, uKule: this.kule }; if (this.mapaS > .01) this.wywolan += this.pola.rysujMape(uP, { ...this.uMapa, kr: this.mapaS * ck, lin: this.uMapa.lin * this.dpr });
     if (this.poleS > .01) this.wywolan += this.pola.rysujPole(uP, { ...this.uPole, kr: this.poleS * ck, wyp: this.poleW ?? mot.pole.wypelnienie, lin: this.uPole.lin * this.dpr }, this.poleStr || [1]);
     if (ck > .02) szklo(this.listaBryl(B => B.kd > .004 && B.war === 'skora'), { ...this.uSkora, uSkoraM: this.uSkora.uSkoraM * ck });
     // 5. odnośniki napisów
     this.linie.czysc(); this.napisy.linie(this.linie, this.dpr); this.linie.rysuj(w, h); this.trKl = Siatka.trojkaty; this.rozwijanie.klatka();
+  }
+  /** szklane bryły podane osobno: każda jest własną grupą, od najdalszej do najbliższej; gdy jest ich dużo, idą razem */
+  wlasneSzklo() {
+    const G = new Map(); for (const B of this.bl.values()) if (B.osobno && B.kd > .004) { const o = this.lodDla(B), b = o && this.kulaBryly(o, B); if (b) G.set(B.id, Math.min(G.get(B.id) ?? 1e9, this.K.glebokosc(b) - b[3])); }
+    return G.size > MAKS_OSOBNO ? [B => B.osobno && B.kd > .004] : [...G].sort((a, b) => b[1] - a[1]).map(([id]) => B => B.id === id && B.kd > .004);
   }
   /** bryły do narysowania: [paczka, zakresy] */
   listaBryl(war) { const W = [], T = this.tnie && this.prze.uni.uTnij; for (const P of this.pakiB) { const Z = []; for (const o of P.ob) { const B = o.B; if (this.lodDla(B) !== o || !war(B)) continue; const b = this.kulaBryly(o, B); if (!this.K.wKadrze(b) || (T && T[0] * b[0] + T[1] * b[1] + T[2] * b[2] + T[3] > b[3])) continue; Z.push(o.t); } if (Z.length) W.push([P, Z]); } return W; }
