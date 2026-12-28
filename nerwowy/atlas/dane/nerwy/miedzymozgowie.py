@@ -24,7 +24,7 @@ P = dict(zr='bp3d')
 b('zrost międzywzgórzowy', 'zrost', **P)
 b('prążek rdzenny wzgórza', 'prazek-rdzenny', 'wlokna', 'L+P', prazki='przod-tyl'); b('taśma wzgórza', 'tasma-wzgorza', 'wlokna', 'L+P', barwa='#D9A86C')
 b('trójkąt uzdeczki', 'trojkat-uzdeczki', strona='L+P', zr='allen', barwa='#D891B6'); b('spoidło uzdeczek', 'spoidlo-uzdeczek', 'wlokna'); b('szyszynka', 'szyszynka', barwa=M.barwa('szyszynka'), **P); b('spoidło tylne', 'spoidlo-tylne', 'wlokna', **P)
-b('wzgórki górne', 'wzgorki-gorne', strona='L+P', czesc=True, barwa='#B4A9F1', **P); b('wzgórki dolne', 'wzgorki-dolne', strona='L+P', czesc=True, barwa='#9A78EA', **P); b('ramię wzgórka górnego', 'ramie-wzgorka-gornego', 'wlokna', 'L+P', czesc=True, **P); b('ramię wzgórka dolnego', 'ramie-wzgorka-dolnego', 'wlokna', 'L+P', czesc=True, **P)
+b('wzgórki górne', 'wzgorki-gorne', strona='L+P', czesc=True, **P); b('wzgórki dolne', 'wzgorki-dolne', strona='L+P', czesc=True, **P); b('ramię wzgórka górnego', 'ramie-wzgorka-gornego', 'wlokna', 'L+P', czesc=True, **P); b('ramię wzgórka dolnego', 'ramie-wzgorka-dolnego', 'wlokna', 'L+P', czesc=True, **P)
 b(None, 'podwzgorze', bryla_='podwzgorze-gorna-czesc', czesc=True, barwa='#D6B9EF', **P); b('guz popielaty', 'guz-popielaty', czesc=True, barwa='#A58AD8', **P); b('lejek', 'lejek', barwa='#C99AD8', **P); b('ciała suteczkowate', 'ciala-suteczkowate', 'biala', 'L+P', **P); b('przysadka', 'przysadka', barwa='#C97F9A', **P)
 O.z_podstawy('podwzgórze', 'podwzgorze-gorna-czesc', 'guz-popielaty', 'lejek', 'ciala-suteczkowate', strona='S')
 b('blaszka krańcowa', 'blaszka-krancowa', 'wlokna'); b('korzeń boczny pasma wzrokowego', 'korzen-boczny', 'wlokna', 'L+P'); b('korzeń przyśrodkowy pasma wzrokowego', 'korzen-przysrodkowy', 'wlokna', 'L+P', barwa='#D9A86C')
@@ -40,13 +40,13 @@ L = [naczyn('t-laczaca-tylna'), naczyn('t-przednia-mozgu', 0, .14), naczyn('t-la
 # ——— 4. miejsca ———
 srd = lambda y, z: (-.65, y, z)
 O.miejsce('biegun przedni wzgórza', (7.5, -98.3, 1562), prom=2.5, poziom=4); O.miejsce('biegun tylny wzgórza', (15, -62.2, 1552), prom=3, poziom=4)
-O.miejsce('otwór międzykomorowy', (2.6, -97.6, 1560.2), prom=2, poziom=3); O.miejsce('zachyłek trójkątny', srd(-103.5, 1556), prom=1.6, poziom=4, strona='S')
+O.miejsce('otwór międzykomorowy', (2.6, -97.6, 1560.2), prom=2, poziom=3)
 O.miejsce('istota dziurkowana tylna', srd(-90.5, 1541.2), prom=3, poziom=3, strona='S'); O.miejsce('dół międzykonarowy', srd(-93.2, 1537.5), prom=3.5, poziom=2, strona='S')
 O.miejsce('bruzda guzowo-lejkowa', (1.8, -100.4, 1538.4), prom=1.6, poziom=4); O.miejsce('wyniosłość woreczkowa', srd(-97.4, 1539.6), prom=1.6, poziom=4, strona='S')
 O.karta('zrost międzywzgórzowy', uwaga='zmienny co do wielkości i kształtu; niekiedy w ogóle nie występuje', strony='270')
 
 # ——— 5. widoki ———
-O.dodaj_widok('s-miedzymozgowie-od-dolu', 'od dołu', az=36, el=-62, cel=(1, -95, 1539), szer=74, wys=46, tel=dict(cel=(0, -97, 1536), szer=58, wys=84), pion=dict(cel=(0, -97, 1538), szer=80, wys=80), gleb=False, rozsun=1, tlo={'kora': .07, 'mozdzek': 'brak', 'prazek-krancowy': 'brak'})
+O.dodaj_widok('s-miedzymozgowie-od-dolu', 'od dołu', az=21, el=-42, cel=(1, -92, 1541), szer=74, wys=46, tel=dict(cel=(1, -92, 1538), szer=56, wys=84), pion=dict(cel=(0, -97, 1538), szer=80, wys=80), gleb=False, rozsun=1, tlo={'kora': .07, 'mozdzek': 'brak', 'prazek-krancowy': 'brak'})
 O.widok.update(rozsun={'przysadka': (0, 6, -12), 'powierzchnia-gorna-wzgorza': (0, 0, 11), 'powierzchnia-przysrodkowa-wzgorza': (-12, 0, 0), 'powierzchnia-dolna-wzgorza': (0, 0, -11), 'powierzchnia-boczna-wzgorza': (13, 0, 0)}, rozsunNazwy=['na miejscu', 'odsunięte'], rozsunStart=0)
 O.dodaj_widok('s-miedzymozgowie-od-gory', 'od góry', az=172, el=56, cel=(0, -80, 1556), szer=94, wys=58, tel=dict(cel=(0, -80, 1553), szer=62, wys=92), gleb=False, tlo={'kora': .05, 'mozdzek': 'pelny', '*-jadra-ogoniastego': 'pelny'},
               podpisy=['wzgórze', 'komora trzecia', 'guzek przedni wzgórza', 'poduszka wzgórza', 'prążek rdzenny wzgórza', 'prążek krańcowy', 'szyszynka', 'jądro ogoniaste', 'trójkąt uzdeczki', 'blaszka przytwierdzona', 'zrost międzywzgórzowy', 'spoidło uzdeczek', 'spoidło tylne', 'żyła wzgórzowo-prążkowiowa', 'taśma naczyniówkowa', 'taśma wzgórza', 'wzgórki górne', 'wzgórki dolne', 'głowa jądra ogoniastego', 'trzon jądra ogoniastego', 'ogon jądra ogoniastego'])          # części jądra ogoniastego na końcu listy: bez nich atlas nie pokazałby całości

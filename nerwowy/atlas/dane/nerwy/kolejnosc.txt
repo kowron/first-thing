@@ -25,3 +25,5 @@ mozgowie_podstawa
 jadra_podstawne
 wzgorze
 miedzymozgowie
+podwzgorze
+komora_trzecia

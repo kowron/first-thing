@@ -108,3 +108,18 @@ def lupina(v, t, n, grub):
 def linia(etykieta, wybor, ile=14, z_od=-99.):
     """linia przez etykietę wolumenu od przodu do tyłu: na kolejnych poziomach y jeden punkt wskazany przez wybor(punkty) – brzeg blaszki, oś prążka"""
     q = np.argwhere(M.maska(etykieta))*M.OCZKO+M.POCZ-M.AC; q = q[q[:, 2] > z_od]; g = np.linspace(q[:, 1].max()-.6, q[:, 1].min()+.6, ile); return M.do_ciala(np.array([wybor(q[np.abs(q[:, 1]-y) < .8]) for y in g if (np.abs(q[:, 1]-y) < .8).any()]))
+def bulka(c, r, os_=(0, 1, 0), nier=.07, rng=1, poziom=3):
+    """małe jądro: elipsoida o środku c (układ ciała, lewa strona) i półosiach r = (w bok, wzdłuż os_, w górę), z lekko nierówną powierzchnią. os_ – kierunek długiej osi. Dla jąder, których nie ma w wolumenie: położenie i wymiary według opisu i ryciny"""
+    import trimesh; los = np.random.default_rng(rng); m = trimesh.creation.icosphere(subdivisions=poziom); v = np.asarray(m.vertices, float); k = los.normal(0, 2.1, (5, 3)); f = los.uniform(0, 6.28, 5); s = 1+nier*np.sin(v@k.T+f).sum(1)/2.2; a = np.array(os_, float); a /= np.linalg.norm(a); b = np.cross(a, [0, 0, 1.]); b /= np.linalg.norm(b); b *= np.sign(b[0]) or 1; g = np.cross(a, b); g *= np.sign(g[2]) or 1
+    P = (v*s[:, None]*np.array(r, float))@np.stack([b, a, g])+np.array(c, float); t = np.asarray(m.faces); t = t[:, ::-1] if np.einsum('ij,ij->i', P[t[:, 0]]-c, np.cross(P[t[:, 1]]-c, P[t[:, 2]]-c)).sum() < 0 else t; return P, t, M.normalne(P, t)
+def zlacz(*L): o = np.cumsum([0]+[len(q[0]) for q in L]); return np.concatenate([q[0] for q in L]), np.concatenate([q[1]+k for q, k in zip(L, o)]), np.concatenate([q[2] for q in L])
+def pierscien(c, rx, ry, dziura, grub=.5, n=48, falda=0.):
+    """płaska błona z otworem (przepona siodła), zamknięta; falda – o ile mm brzeg leży wyżej niż środek"""
+    a = np.linspace(0, 2*np.pi, n, endpoint=False); u = np.array([[np.cos(a), np.sin(a)]]).transpose(0, 2, 1)[0]; K = 5; W = []
+    for s in (1, -1):
+        for k in range(K): q = k/(K-1); R = np.stack([dziura+(rx-dziura)*q, dziura+(ry-dziura)*q]); W.append(np.column_stack([u*R, np.full(n, s*grub/2+falda*q*q)]))
+    v = np.concatenate(W)+np.array(c, float); I = lambda k, i: k*n+i % n; T = []
+    for i in range(n):
+        for k in range(K-1): p, q, r, s = I(k, i), I(k+1, i), I(k+1, i+1), I(k, i+1); T += [(p, q, r), (p, r, s)]; p, q, r, s = (x+K*n for x in (p, q, r, s)); T += [(p, r, q), (p, s, r)]
+        for k in (0, K-1): p, q, r, s = I(k, i), I(k, i+1), I(k+K, i+1), I(k+K, i); T += [(p, q, r), (p, r, s)] if k == 0 else [(p, r, q), (p, s, r)]
+    T = np.array(T); T = T[:, ::-1] if np.einsum('ij,ij->i', v[T[:, 0]], np.cross(v[T[:, 1]], v[T[:, 2]])).sum() < 0 else T; return v, T, M.normalne(v, T)
