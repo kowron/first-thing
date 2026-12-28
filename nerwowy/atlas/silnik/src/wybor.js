@@ -118,7 +118,7 @@ export const Wybor = {
       for (const b of S.bryly || []) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + B.o3[i] + v * Math.max(8, B.b[3] * 1.5))); }
     }
     if (this.W.poWyborze.kadr !== 'przebieg' || y.grupa || y.L[0].p) return W;
-    const dalej = n => { const e = E[n]; return !!e && (this.rola[n] === 1 || (this.rola[n] === 3 && (e.poziom <= y.L[0].poziom || (e.pocz === 1 && e.odN >= 0 && dalej(e.odN))))); };
+    const dalej = n => { const e = E[n]; return !!e && (this.rola[n] === 1 || (this.rola[n] === 3 && (e.poziom <= y.L[0].poziom || (e.odN >= 0 && (e.pocz === 1 || e.odU > .93) && dalej(e.odN))))); };             // gałęzie, na które nerw się dzieli na końcu, są jego dalszym ciągiem (n. promieniowy aż do ręki)
     E.forEach((e, n) => { if (!e || /^(korzen|zwoj)$/.test(e.S.rodzaj) || e.S.id === 'pien-nerwu-rdzeniowego') return; if (this.rola[n] === 3 && dalej(n)) dod(W, n); else if (this.rola[n] === 2) dod(D, n, this.odM[n], this.doM[n]); });
     const roz = T => { let d = 0; for (let k = 0; k < 3; k++) { let a = 1e9, b = -1e9; for (const q of T) { a = Math.min(a, q[k]); b = Math.max(b, q[k]); } d = Math.max(d, b - a); } return d; }; return D.length && W.length && roz(W) < .4 * roz(W.concat(D)) ? W : W.concat(D);
   },
