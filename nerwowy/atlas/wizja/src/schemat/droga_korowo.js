@@ -6,7 +6,7 @@ export const PIETRA = ['kora', 'srod', 'most', 'oliw', 'skrz', 'szyj', 'pier', '
 const Y = { kora: 202, srod: 350, most: 416, oliw: 483, skrz: 554, szyj: 627, pier: 690, ledz: 746 };
 export const OPIS = {
   kora: ['Kora i torebka wewnętrzna', 'przekrój czołowy półkul', ['Większość włókien zaczyna się w **zakręcie przedśrodkowym**.', 'Przez **wieniec promienisty** schodzą do **torebki wewnętrznej** – w przedniej części jej tylnej odnogi.'], '104, 391'],
-  srod: ['Śródmózgowie', 'na wysokości wzgórków górnych', ['Droga zajmuje **środkowe 3/5 odnogi mózgu**.', 'Po obu jej stronach biegną włókna korowo-mostowe.'], '239'],
+  srod: ['Śródmózgowie', 'na wysokości wzgórków górnych', ['Droga zajmuje **3/5 odnogi mózgu**.', 'Po obu jej stronach, w przyśrodkowej i bocznej 1/5, biegną włókna korowo-mostowe.'], '239'],
   most: ['Most', 'na wysokości wzgórka twarzowego', ['W części brzusznej wiązka rozdziela się na **pęczki podłużne**, między którymi leżą jądra mostu.'], '104, 159–161'],
   oliw: ['Rdzeń przedłużony', 'przez jądra oliwki', ['Włókna zbierają się z powrotem w jedną wiązkę – tworzy ona **piramidę** na przedniej powierzchni.'], '105'],
   skrz: ['Skrzyżowanie piramid', 'na granicy z rdzeniem kręgowym', ['**80–90%** włókien przechodzi na drugą stronę – to droga **boczna**.', '**10–20%** zostaje po swojej stronie – to droga **przednia**.', 'Uszkodzenie powyżej tego miejsca osłabia przeciwną stronę ciała, a w rdzeniu – tę samą.'], '105, 108'],
