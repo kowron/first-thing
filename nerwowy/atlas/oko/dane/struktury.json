@@ -1,0 +1,14 @@
+{
+ "rogowka": { "w": ["rogowka"] },
+ "teczowka": { "w": ["teczowka"] },
+ "cialo-rzeskowe": { "w": ["cialo-rzeskowe"] },
+ "soczewka": { "w": ["soczewka"] },
+ "cialo-szkliste": { "w": ["cialo-szkliste"] },
+ "siatkowka": { "w": ["siatkowka"] },
+ "naczyniowka": { "w": ["naczyniowka"] },
+ "twardowka": { "w": ["twardowka"] },
+ "nerw-wzrokowy": { "w": ["nerw-wzrokowy"] },
+ "blona-wloknista-galki-ocznej": { "w": ["rogowka", "twardowka"] },
+ "blona-naczyniowa-galki-ocznej": { "w": ["teczowka", "cialo-rzeskowe", "naczyniowka"] },
+ "galka-oczna": { "w": [] }
+}

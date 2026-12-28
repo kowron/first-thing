@@ -492,6 +492,7 @@ def strona(kompiluj=True, schematy=None, z_indeksem=True):
     if (sch/'spis.js').exists(): shutil.copytree(sch, PROBA/'schematy', dirs_exist_ok=True)
     else: (PROBA/'schematy/spis.js').write_text('self.ATLAS_SCHEMATY=[];\n')
     subprocess.run(['node', str(ATLAS/'spacer/buduj.mjs'), '--do', str(PROBA/'spacer')], check=True)                                                        # spacer po uchu: trzy pliki, atlas wczytuje je po dotknięciu
+    subprocess.run(['node', str(ATLAS/'oko/buduj.mjs'), '--do', str(PROBA/'oko')], check=True)                                                             # rozkładana gałka oczna: dwa pliki, jw.
     w = hashlib.sha1(b''.join(f.read_bytes() for f in sorted([*PROBA.rglob('*.js'), *PROBA.rglob('*.css')]) if f.name != 'wersja.js')).hexdigest()[:8]; gz = lambda f: len(gzip.compress(f.read_bytes(), 9)); (PROBA/'wersja.js').write_text(f"self.WERSJA_ATLASU='{w}';\n"); (PROBA/'wersja.txt').unlink(missing_ok=True)      # wersja.js czyta strona działu
     if z_indeksem:
         t = (ATLAS/'silnik/proba.html').read_text().replace('{{WERSJA}}', w); kr = REPO/'nerwowy/robocza/final/src/kroje'
