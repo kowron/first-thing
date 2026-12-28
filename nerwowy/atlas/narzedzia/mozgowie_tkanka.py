@@ -19,12 +19,12 @@ PX = .1                                                                      # m
 # ——— barwy tkanek: jedna tabela dla przekrojów i brył. Kolejność ma znaczenie tylko przy etykietach należących do kilku zbiorów (wygrywa pierwszy wiersz) ———
 # nazwa: (rodzaj, barwa, etykiety albo zbiory wolumenu). Rodzaje: szara, kora, prazkowie (szara z pęczkami włókien), biala, zbita (gęste pęczki, najjaśniejsze), mieszana (pień), jama (komory)
 TKANKI = {
-    'istota czarna': ('szara', '#6A5650', ['substantia nigra']), 'jądro czerwienne': ('szara', '#D0957F', ['red nucleus']), 'jądro niskowzgórzowe': ('szara', '#B78F7E', ['subthalamic nucleus']),
-    'jądro ogoniaste': ('szara', '#B58E80', ['jądro ogoniaste']), 'skorupa': ('prazkowie', '#B38B7D', ['skorupa']), 'jądro półleżące': ('szara', '#B58F81', ['nucleus accumbens']), 'pasma istoty szarej między jądrem ogoniastym a skorupą': ('szara', '#BD988A', ['pasma istoty szarej między jądrem ogoniastym a skorupą']),
-    'gałka blada boczna': ('prazkowie', '#D2AB99', ['external segment of globus pallidus']), 'gałka blada przyśrodkowa': ('prazkowie', '#DBB9A6', ['internal segment of globus pallidus']), 'gałka blada': ('prazkowie', '#D6B29C', []),
-    'przedmurze': ('szara', '#B9948A', ['claustrum']), 'ciało migdałowate': ('szara', '#BF998B', ['ciało migdałowate', 'guzek migdałowaty']), 'istota bezimienna': ('szara', '#C8A797', ['istota bezimienna', 'istota dziurkowana przednia', 'basal forebrain']), 'jądro prążka krańcowego': ('szara', '#C2A091', ['bed nucleus of stria terminalis']), 'przegroda prawdziwa': ('szara', '#CDB09F', ['septal nuclei']),
-    'jądra przednie wzgórza': ('szara', '#BC9685', ['anterior nuclear complex of thalamus', 'lateral dorsal nucleus of thalamus']), 'jądro przyśrodkowe wzgórza': ('szara', '#BF9988', ['mediodorsal nucleus of thalamus', 'midline nuclear complex', 'reuniens nucleus (medioventral nucleus) of thalamus']), 'jądro środkowo-pośrodkowe': ('szara', '#B8937F', ['centromedian nucleus of thalamus', 'parafascicular nucleus of thalamus']),
-    'poduszka wzgórza': ('szara', '#C4A290', ['pulvinar of thalamus']), 'uzdeczka': ('szara', '#C9A48F', ['habenular nuclei']), 'wzgórze': ('szara', '#CFAC9A', ['wzgórze']), 'warstwa niepewna': ('szara', '#D2B29F', ['zona incerta']),
+    'istota czarna': ('szara', '#6A5650', ['substantia nigra']), 'jądro czerwienne': ('szara', '#D0957F', ['red nucleus']), 'jądro niskowzgórzowe': ('szara', '#AF8676', ['subthalamic nucleus']),
+    'jądro ogoniaste': ('szara', '#AD8576', ['jądro ogoniaste']), 'skorupa': ('prazkowie', '#AB8273', ['skorupa']), 'jądro półleżące': ('szara', '#AE8778', ['nucleus accumbens']), 'pasma istoty szarej między jądrem ogoniastym a skorupą': ('szara', '#BD988A', ['pasma istoty szarej między jądrem ogoniastym a skorupą']),
+    'gałka blada boczna': ('prazkowie', '#CBA290', ['external segment of globus pallidus']), 'gałka blada przyśrodkowa': ('prazkowie', '#D3AF9B', ['internal segment of globus pallidus']), 'gałka blada': ('prazkowie', '#CFA895', []),
+    'przedmurze': ('szara', '#B08A7D', ['claustrum']), 'ciało migdałowate': ('szara', '#BF998B', ['ciało migdałowate', 'guzek migdałowaty']), 'istota bezimienna': ('szara', '#C8A797', ['istota bezimienna', 'istota dziurkowana przednia', 'basal forebrain']), 'jądro prążka krańcowego': ('szara', '#C2A091', ['bed nucleus of stria terminalis']), 'przegroda prawdziwa': ('szara', '#CDB09F', ['septal nuclei']),
+    'jądra przednie wzgórza': ('szara', '#B58E7D', ['anterior nuclear complex of thalamus', 'lateral dorsal nucleus of thalamus']), 'jądro przyśrodkowe wzgórza': ('szara', '#B99281', ['mediodorsal nucleus of thalamus', 'midline nuclear complex', 'reuniens nucleus (medioventral nucleus) of thalamus']), 'jądro środkowo-pośrodkowe': ('szara', '#B8937F', ['centromedian nucleus of thalamus', 'parafascicular nucleus of thalamus']),
+    'poduszka wzgórza': ('szara', '#C09A88', ['pulvinar of thalamus']), 'uzdeczka': ('szara', '#C9A48F', ['habenular nuclei']), 'wzgórze': ('szara', '#C8A391', ['wzgórze']), 'warstwa niepewna': ('szara', '#D2B29F', ['zona incerta']),
     'ciało kolankowate boczne': ('szara', '#B08B7D', ['dorsal lateral geniculate nucleus']), 'ciało kolankowate przyśrodkowe': ('szara', '#BC9887', ['medial geniculate nuclei']), 'podwzgórze': ('szara', '#C7A393', ['podwzgórze']), 'szyszynka': ('szara', '#B5836F', ['pineal body']),
     'hipokamp': ('szara', '#BF998B', ['hipokamp']), 'opuszka węchowa': ('szara', '#C5A08F', ['olfactory bulb', 'anterior olfactory nucleus']),
     'komora': ('jama', '#4A3532', ['komory', 'atrium of lateral ventricle']),
@@ -147,6 +147,9 @@ def obraz(pl, W, ziarno=7, jakosc=86):
     kol = kol*(1-kr_[..., None])+rgb('#7E3B33')*kr_[..., None]
     # opona miękka na brzegu cięcia
     op = np.exp(-((d_out-.10)/.13)**2)*(.75+.25*np.clip(sred, -1, 1)); kol = kol*(1-.42*op[..., None])+rgb('#8E5A4E')*.42*op[..., None]; kol = kol*(1-.8*brs[..., None])+rgb('#6B4038')*.8*brs[..., None]
+
+    # bruzdy: w głąb szczeliny coraz ciemniej
+    d_in = nd.distance_transform_edt(~plaster)*PX; gl_ = np.clip(d_in/.75, 0, 1)[..., None]; szcz = rgb('#80574C')*(1-gl_)+rgb('#3E2724')*gl_; na = np.clip(d_in/PX, 0, 1)[..., None]; kol = kol*(1-na)+szcz*(1+.06*sred[..., None])*na
 
     # komory: wgłębienie, w którym widać oświetloną dolną ścianę i cień pod górną; na dnie splot naczyniówkowy
     J = jama > .5

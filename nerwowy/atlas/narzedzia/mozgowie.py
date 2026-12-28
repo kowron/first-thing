@@ -184,25 +184,31 @@ def przekroj(pl, spis, tlo=(('kora', ['kora']), ('istota-biala', None)), oczko=.
     K = wziete[L]; s = gladko/oczko; br = np.zeros(len(i), 'f4'); br[ok] = _bruzdy()[tuple(i[ok].T)]; br = nd.gaussian_filter(br.reshape(U.shape), .28/oczko)                 # linie bruzd, których brzegi się stykają
     Q = np.stack([nd.gaussian_filter((K == j).astype('f4'), s)*(1.22 if j == 0 else 1) for j in range(len(N))]);      # wąskie bruzdy zostają otwarte
     Q[0] += br*1.5; naj = np.sort(Q, 0)[-2:]; W = []
+    cale = Q.argmax(0) > 0; kolo = np.hypot(*np.ogrid[-8:9, -8:9]) <= 1.9/oczko; kj = N.index('kora') if 'kora' in N else -1; szczel = nd.binary_closing(cale, kolo) & ~cale; dz, ile_ = nd.label(nd.binary_fill_holes(cale | szczel) & ~cale & ~szczel); szczel &= (bk := nd.distance_transform_edt(Q.argmax(0) != kj)*oczko) < 2.4; szczel |= (np.bincount(dz.ravel(), minlength=ile_+1)*oczko**2 < 40)[dz] & (dz > 0) & (bk < 5); szczel = nd.gaussian_filter(nd.binary_dilation(szczel, iterations=2).astype('f4'), 1.)-.5          # wąskie bruzdy (do 3,8 mm) i małe otwory: siatka kory przykrywa je, a na zdjęciu są ciemną szczeliną
     for j in range(1, len(N)):
         if (K == j).sum()*oczko**2 < najmniej: continue
         m = Q[j]-np.where(Q[j] >= naj[1], naj[0], naj[1])                                                          # > 0 tam, gdzie ta struktura wygrywa; sąsiednie granice wypadają w tym samym miejscu
         for strona, war in (('L', lewa), ('P', ~lewa)):
-            pol = np.where(war, m, -1.)
+            pol = np.where(war, m, -1.); pel = np.where(war, np.maximum(m, szczel), -1.) if j == kj else None
             if (pol > 0).sum()*oczko**2 < najmniej: continue
-            G = [sh.Polygon(c) for c in measure.find_contours(np.pad(pol, 1, constant_values=-1.), 0.) if len(c) > 8]; G = [g if g.is_valid else g.buffer(0) for g in G]; G = sorted((g for g in G if g.area*oczko**2 > .35), key=lambda g: -g.area); F = None
-            for g in G: F = g if F is None else F.symmetric_difference(g)
-            if F is None: continue
-            F = F.simplify(.05/oczko*1.2); F = F.buffer(0); czesci = [g for g in (F.geoms if hasattr(F, 'geoms') else [F]) if g.geom_type == 'Polygon' and g.area*oczko**2 > .35]
+            czesci = _wielokaty(pol, oczko); siatka_ = czesci if pel is None else _wielokaty(pel, oczko)
             if not czesci: continue
             vv, tt, o, pk, ob = [], [], 0, [], []
-            for g in sorted(czesci, key=lambda g: -g.area):
+            for g in sorted(czesci, key=lambda g: -g.area): ob += [np.asarray(r.coords) for r in (g.exterior, *g.interiors)]; pk += _wnetrze(g, oczko)
+            for g in sorted(siatka_, key=lambda g: -g.area):
                 h = g.buffer(.15/oczko, join_style='mitre', mitre_limit=1.5); T = sh.constrained_delaunay_triangles(h if h.geom_type == 'Polygon' and h.is_valid else g);           # pola zachodzą na siebie, więc na styku nic nie prześwituje
                 A = np.array([np.asarray(x.exterior.coords)[:3] for x in T.geoms])
                 if not len(A): continue
-                x, ix = np.unique(A.reshape(-1, 2).round(5), axis=0, return_inverse=True); vv.append(x); tt.append(ix.reshape(-1, 3)+o); o += len(x); ob += [np.asarray(r.coords) for r in (g.exterior, *g.interiors)]; pk += _wnetrze(g, oczko)
-            f = lambda c: p+((c[:, :1]-1)*oczko+R[0])*u+((c[:, 1:2]-1)*oczko+R[0])*v; vv = np.concatenate(vv); tt = np.concatenate(tt); X = f(vv); zn = np.einsum('ij,j->i', np.cross(X[tt[:, 1]]-X[tt[:, 0]], X[tt[:, 2]]-X[tt[:, 0]]), n) < 0; tt[zn] = tt[zn][:, ::-1]; W.append(dict(nazwa=N[j], str=strona, v=X, t=tt, pkt=f(np.array(pk)), obrys=[f(c) for c in ob], pole=float(F.area*oczko**2)))
+                x, ix = np.unique(A.reshape(-1, 2).round(5), axis=0, return_inverse=True); vv.append(x); tt.append(ix.reshape(-1, 3)+o); o += len(x)
+            f = lambda c: p+((c[:, :1]-1)*oczko+R[0])*u+((c[:, 1:2]-1)*oczko+R[0])*v; vv = np.concatenate(vv); tt = np.concatenate(tt); X = f(vv); zn = np.einsum('ij,j->i', np.cross(X[tt[:, 1]]-X[tt[:, 0]], X[tt[:, 2]]-X[tt[:, 0]]), n) < 0; tt[zn] = tt[zn][:, ::-1]; W.append(dict(nazwa=N[j], str=strona, v=X, t=tt, pkt=f(np.array(pk)), obrys=[f(c) for c in ob], pole=float(sum(g.area for g in czesci)*oczko**2)))
     return W
+def _wielokaty(pol, oczko):
+    """wielokąty (w pikselach) obszaru, w którym pole jest dodatnie"""
+    from skimage import measure; import shapely as sh
+    G = [sh.Polygon(c) for c in measure.find_contours(np.pad(pol, 1, constant_values=-1.), 0.) if len(c) > 8]; G = [g if g.is_valid else g.buffer(0) for g in G]; G = sorted((g for g in G if g.area*oczko**2 > .35), key=lambda g: -g.area); F = None
+    for g in G: F = g if F is None else F.symmetric_difference(g)
+    if F is None: return []
+    F = F.simplify(.05/oczko*1.2).buffer(0); return [g for g in (F.geoms if hasattr(F, 'geoms') else [F]) if g.geom_type == 'Polygon' and g.area*oczko**2 > .35]
 @functools.lru_cache(None)
 def _bruzdy():
     """miejsca, w których stykają się dwa brzegi bruzdy: odległość od istoty białej ma tam grzbiet"""
