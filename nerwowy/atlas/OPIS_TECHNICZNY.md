@@ -189,12 +189,13 @@ Pomiary na tej maszynie: obraz liczy zwykły procesor, bez karty graficznej, wi�
 | pierwsze otwarcie | 1,5 s | 1,4 s | 1,3 s |
 | cała postać: trójkąty / polecenia | 203 tys. / 43 | 203 tys. / 43 | 203 tys. / 43 |
 | okolice, średnio | 278 tys. / 47 | 260 tys. / 43 | 284 tys. / 47 |
+| szklane mózgowie (`o-jadra-podstawne`): całość / przekrój | 324 tys. / 34, 219 tys. / 34 | 324 tys. / 34, 219 tys. / 34 | 324 tys. / 34, 219 tys. / 34 |
 | najcięższa okolica | 454 tys. / 91 | 442 tys. / 65 | 454 tys. / 91 |
 | wybrany n. promieniowy z mięśniami i polem skóry | 306 tys. / 78 | 178 tys. / 45 | |
 
 Cel z wizji to 500 tys. trójkątów, górna granica 670–860 tys. Poleceń rysowania jest więcej niż w celu (40–90 zamiast 10); zmniejszenie ich to osobne zadanie. Pomiar wszystkich okolic: `node narzedzia/pomiar.mjs KATALOG wynik.json` (robi go też `scal`).
 
-Wejście waży 412 KB po spakowaniu: silnik z powłoką 129, spis i nerwy 80, ciało 203. Cały katalog `atlas/` to 31 plików, 3,9 MB na dysku i 2,3 MB po spakowaniu.
+Wejście waży 433 KB po spakowaniu: silnik z powłoką 134, spis i nerwy 96, ciało 203. Cały katalog `atlas/` to 52 pliki, 5,3 MB na dysku. Pierwsza okolica mózgowia dociąga 625 KB: 385 wspólnej podstawy (dla następnych jest już gotowa) i 240 własnych brył.
 
 ## 11. Sprawdzone i niesprawdzone
 
