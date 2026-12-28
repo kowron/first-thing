@@ -39,6 +39,8 @@ function rysujStos(R, spec, T) {
   };
   /** neuron, który cały mieści się na jednym piętrze (ze wzgórza do kory) */
   const miejscowe = (r, p) => { const L = S.o.nici.filter(n => n.pietra.length === 1 && n.pietra[0] === p); if (!L.length) return; const g = el('g', { class: 'nici' }, r), c = el('g', { class: 'nici-cien' }, g); for (const n of L) nitki(g, c, n, n.d); };
+  /** początek (albo koniec, gdy droga biegnie w górę) na wierzchu najwyższej leżącej płytki: nici wychodzą z jądra i krzyżują się, zanim zejdą pod nią */
+  const naWierzchu = (r, p) => { const L = []; for (const n of S.o.nici) { if (n.pietra.length < 2 || (n.wDol ? n.pietra[0] : n.pietra[n.pietra.length - 1]) !== p) continue; const O = odcinkiNa(n, p); if (S.o.odcinki[n.wDol ? O[0] : O[O.length - 1]].stoi) continue; const a = kotwica(n, p, false), [i0, i1] = n.wDol ? [0, a] : [a, n.P.length - 1]; if (i1 - i0 > 1) L.push([n, i0, i1]); } if (!L.length) return; const g = el('g', { class: 'nici' }, r), c = el('g', { class: 'nici-cien' }, g); for (const [n, i0, i1] of L) nitki(g, c, n, sciezka(n.P.slice(i0, i1 + 1))); };
   /** przełączenie: kula w miejscu jądra, w którym kończy się jeden neuron, a zaczyna następny */
   const kula = p => { for (const q of [].concat(p.kula || [])) { const s = q.z ? null : drogaNaPlytce(p.plytka, (p.drogi || [])[0]), [x, y] = T.punkt(p.id, q.z || s.os || srodekPola(s), q.strona ?? p.strona); Z.zwoj(cel(q.cel), x, y, q.r || 6.5, q.barwa || 'czucie', { sp: .8 }); } };
   const cel = (c, ids) => { if (ids?.length) R.zwiaz(c, { nici: ids }); return el('g', { class: 'cel', 'data-cel': c, tabindex: 0, role: 'button' }, stos); };
@@ -55,7 +57,7 @@ function rysujStos(R, spec, T) {
     const k = q.komorka && !q.doRdzenia ? cel(q.komorka, moje) : g; if (!q.doRdzenia) Z.zwoj(k, x, y, 6.5, q.barwa || 'ruch', { sp: .8 }); if (q.zwoj) Z.zwoj(q.komorka && q.doRdzenia ? cel(q.komorka, moje) : g, ...q.zwoj, 9, q.barwa || 'czucie'); const zn = R.znak(q.znak || 'miesien', x1, y1, { r: g, skala: .82 }); N[q.pietro] = { sciezka: s, znak: zn, czuciowy: !!q.doRdzenia };
   };
   // malujemy od dołu: niższe szkiełko, neuron, nici nad nim, wyższe szkiełko…
-  for (let i = P.length - 1; i >= 0; i--) { if (P[i].stoi) continue; plytka(P[i]); for (const q of spec.neurony || []) if (q.pietro === P[i].id) neuron(q); miejscowe(stos, P[i].id); if (!(i && P[i - 1].stoi)) { kawalki(stos, P[i].id); kula(P[i]); } }
+  for (let i = P.length - 1; i >= 0; i--) { if (P[i].stoi) continue; plytka(P[i]); for (const q of spec.neurony || []) if (q.pietro === P[i].id) neuron(q); miejscowe(stos, P[i].id); naWierzchu(stos, P[i].id); if (!(i && P[i - 1].stoi)) { kawalki(stos, P[i].id); kula(P[i]); } }
   for (let i = P.length - 1; i >= 0; i--) if (P[i].stoi) { plytka(P[i]); miejscowe(stos, P[i].id); if (P[i + 1]) { kawalki(stos, P[i + 1].id); kula(P[i + 1]); } kula(P[i]); }
   return { S, E, N };
 }
@@ -85,14 +87,14 @@ export class EkranDrogi extends Ekran {
     this.opis.replaceChildren(h('h2', {}, p.tytul), h('p', { class: 'gdzie' }, p.podtytul || ''), ...(p.opis || []).map(t => h('p', { class: 'zdanie' }, pogrub(t))), h('p', { class: 'zrodlo' }, 'Bochenek, ' + (/^t\./.test(p.str) ? '' : 's. ') + p.str)); this.opis.scrollTop = 0;
     this.lista.querySelectorAll('button').forEach(b => b.setAttribute('aria-current', b.dataset.pietro === id ? 'step' : 'false')); this.ster.children[0].disabled = i === 0; this.ster.children[1].disabled = i === P.length - 1; if (this.wyb != null) this.pokazCiche(this.wyb); return true;
   }
-  opcjePietra(p) { const tel = !!this.ekran && this.ekran.urz === 'telefon'; return { x: DUZY.x, y: DUZY.y, skala: p.duzaSkala || DUZY.skala, nx: DUZY.nx, strona: p.strona, drogi: p.drogi || [], ton: p.ton || this.spec.ton || 'ruch', bez: p.bez, tylko: p.tylko, dodaj: (p.dodaj || []).filter(q => !(q.poziom > 1) || (this.wyb != null && this.przyWyborze(q))), wysWiersza: tel ? 20 : 15, krok: tel ? 45 : 38, wys: tel ? 356 : 296 }; }
+  opcjePietra(p) { const tel = !!this.ekran && this.ekran.urz === 'telefon'; return { x: DUZY.x, y: DUZY.y, skala: p.duzaSkala || DUZY.skala, nx: DUZY.nx, strona: p.strona, drogi: p.drogi || [], ton: p.ton || this.spec.ton || 'ruch', bez: p.bez, tylko: p.tylko, dodaj: (p.dodaj || []).filter(q => !(q.poziom > 1) || (this.wyb != null && this.przyWyborze(q))), wysWiersza: tel ? 20 : 15, szerokosc: tel ? 22 : 26, krok: tel ? 45 : 38, wys: tel ? 356 : 296 }; }
   /** nazwa poziomu 2–3 pojawia się, gdy wybrano ją samą albo coś z jej listy „przy” */
   przyWyborze(q) { const s = this.rozwin(this.wyb); return s.has(q.cel) || (q.przy || []).some(c => s.has(c)); }
-  duzy(p) { const R = this.R2, o = this.opcjePietra(p); for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) R[w].replaceChildren(); R.grupyCeli.clear(); R.przy.clear(); const g = R.plytka(p.plytka, { ...o, drogi: p.stoi ? [] : o.drogi }); if (p.nad) p.nad(g, el); R.odnosniki(p.plytka, { ...o, pod: { min: 746 } }); }
+  duzy(p) { const R = this.R2, o = this.opcjePietra(p); for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) R[w].replaceChildren(); R.grupyCeli.clear(); R.przy.clear(); const g = R.plytka(p.plytka, { ...o, drogi: p.stoi ? [] : o.drogi }); if (p.nad) p.nad(g, el); R.odnosniki(p.plytka, { ...o, pod: { min: 746, lewy: 672 } }); }
   /** na którym piętrze jest struktura; najpierw to, na którym stoimy */
   naPietrach(id) { const ma = p => { return this.celePietra(p).includes(id); }; return [this.pietra.find(p => p.id === this.akt), ...this.pietra].filter(p => p && ma(p)).map(p => p.id); }
   cele() { const W = new Set(this.R.cele()); for (const p of this.pietra) for (const c of this.celePietra(p)) W.add(c); return [...W]; }
-  celePietra(p) { return [...p.plytka.pola.map(q => q.cel), ...(p.drogi || []), ...(p.dodaj || []).map(q => q.cel)].filter(Boolean); }
+  celePietra(p) { return [...p.plytka.pola.map(q => q.cel), ...(p.drogi || []), ...(p.dodaj || []).map(q => q.cel), ...[].concat(p.kula || []).map(q => q.cel), ...(this.spec.neurony || []).filter(q => q.pietro === p.id).flatMap(q => [q.cel, q.komorka])].filter(Boolean); }
   pokazCiche(id) { const p = this.pietra.find(q => q.id === this.akt); if (this.R2 && p && (p.dodaj || []).some(q => q.poziom > 1)) this.duzy(p); super.pokazCiche(id); }
   zaznacz(id) { const L = [...this.rozwin(id)].map(c => this.naPietrach(c)).find(x => x.length); if (L && L[0] !== this.akt) this.ustaw(L[0]); super.zaznacz(id); }
   /** na szkiełku w stosie: komórka albo nić tuż pod palcem, a poza tym całe piętro */

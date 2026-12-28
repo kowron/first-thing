@@ -8,6 +8,12 @@ import { wzorniki } from './wzorniki.js';
 
 let egz = 0;
 const lista = x => (x == null ? [] : [].concat(x));
+/** nazwa w najwyżej dwóch wierszach, możliwie równych; | łamie tam, gdzie chce autor; skrót „n.” nie zostaje na końcu wiersza, dzielenie przy łączniku dopiero wtedy, gdy przy odstępie się nie mieści */
+export function naWiersze(t, szer) {
+  if (t.includes('|')) return t.split('|'); if (t.length <= szer) return [t]; const u = t.replace(/(^| )(nn?|gg?|mm?|zww?|tt?|żż?)\. /g, '$1$2.\u00a0').replace(/ ([IVX]+)$/, '\u00a0$1'), W = [];
+  for (let i = 1; i < u.length; i++) if (u[i] === ' ') W.push([u.slice(0, i), u.slice(i + 1), 0]); else if (u[i] === '-') W.push([u.slice(0, i + 1), u.slice(i + 1), 1]); if (!W.length) return [u];
+  const dl = q => Math.max(q[0].length, q[1].length), ocena = q => dl(q) + (dl(q) > szer ? 100 : 0) + q[2] * 40; return W.sort((a, b) => ocena(a) - ocena(b))[0].slice(0, 2);
+}
 
 export class Kartka {
   /** host – element HTML; spec – opis schematu; pole – [x, y, szerokość, wysokość] rysunku */
@@ -67,16 +73,17 @@ export class Kartka {
   }
 
   // ——— końce nici i znaki ———
-  /** koniec nici: znak i nazwa. a: { odcinek, znak: 'krazek' | 'miesien' | 'skora' | 'gruczol' | 'zwoj', x, y, nazwa, la, opis, kot, nx, ny, skala, kat, tylko: [nić] }. Bez x, y znak siada na końcu odcinka. */
+  /** koniec nici: znak i nazwa. a: { odcinek, znak: 'krazek' | 'miesien' | 'skora' | 'gruczol' | 'staw' | 'zwoj', x, y, nazwa, la, opis, kot, nx, ny, skala, kat, poziom: 2 – sama nazwa dopiero po dotknięciu, tylko: [nić] }. Bez x, y znak siada na końcu odcinka. */
   koniec(id, a) {
     const S = a.odcinek && this.zestaw(a.odcinek), q = S && S.o.odcinki[a.odcinek], k = q ? q.P[q.P.length - 1] : [0, 0], { znak = 'krazek', x = k[0] + (a.kot ? 0 : { krazek: 5, miesien: 12, zwoj: 0 }[znak] ?? 16), y = k[1] } = a, g = this.cel(id, { odcinek: a.odcinek, nici: a.nici, tylko: a.tylko });
     if (znak === 'krazek') Z.krazek(g, x, y, q.N.map(n => n.ton).sort()); else this.znak(znak, x, y, { r: g, skala: a.skala, kat: a.kat, barwa: a.barwa });
-    const nx = a.nx ?? x + (znak === 'krazek' ? 27 : znak === 'miesien' ? 28 : 24), ny = a.ny ?? y;
-    if (a.nazwa) Z.napis(g, nx, ny + (a.la ? -1 : a.opis ? -2 : a.ny == null ? 5 : 0), a.klasa || 'nap', a.nazwa, a.kot); if (a.la) Z.napis(g, nx, ny + 17, 'nap-la', a.la, a.kot); if (a.opis) Z.napis(g, nx, ny + 15, 'nap-m', a.opis, a.kot); return g;
+    const nx = a.nx ?? x + (znak === 'krazek' ? 27 : znak === 'miesien' ? 28 : 24), ny = a.ny ?? y, sz = a.poziom > 1 ? ' szcz' : '';
+    if (a.nazwa) Z.napis(g, nx, ny + (a.la ? -1 : a.opis ? -2 : a.ny == null ? 5 : 0), (a.klasa || 'nap') + sz, a.nazwa, a.kot); if (a.la) Z.napis(g, nx, ny + 17, 'nap-la' + sz, a.la, a.kot); if (a.opis) Z.napis(g, nx, ny + 15, 'nap-m' + sz, a.opis, a.kot); return g;
   }
-  znak(jaki, x, y, { r, skala, kat, barwa } = {}) { return { miesien: () => Z.wrzeciono(r, x, y, skala || .8, kat ?? 90), skora: () => Z.platek(r, x, y, skala || .86, kat || 0), gruczol: () => Z.kropla(r, x, y, skala || .82), zwoj: () => Z.zwoj(r, x, y, skala || 14, barwa || 'zwoj') }[jaki](); }
+  znak(jaki, x, y, { r, skala, kat, barwa } = {}) { return { miesien: () => Z.wrzeciono(r, x, y, skala || .8, kat ?? 90), skora: () => Z.platek(r, x, y, skala || .86, kat || 0), gruczol: () => Z.kropla(r, x, y, skala || .82), staw: () => Z.staw(r, x, y, skala || .82, kat || 0), zwoj: () => Z.zwoj(r, x, y, skala || 14, barwa || 'zwoj') }[jaki](); }
   miesien(x, y, a = {}) { return this.znak('miesien', x, y, { ...a, r: this.gdzie(a, 'wierzch') }); }
   skora(x, y, a = {}) { return this.znak('skora', x, y, { ...a, r: this.gdzie(a, 'wierzch') }); }
+  staw(x, y, a = {}) { return this.znak('staw', x, y, { ...a, r: this.gdzie(a, 'wierzch') }); }
   gruczol(x, y, a = {}) { return this.znak('gruczol', x, y, { ...a, r: this.gdzie(a, 'wierzch') }); }
   /** kula: zwój albo jądro. barwa: zwoj (ametyst), ruch, czucie, pw, ws. a: { cel, kr (krycie), sp (spłaszczenie), kat, w: 'spod' – pod nićmi } */
   zwoj(x, y, R, barwa = 'zwoj', a = {}) { return Z.zwoj(this.gdzie(a, a.w || 'wierzch'), x, y, R, barwa, a); }
@@ -124,11 +131,13 @@ export class Kartka {
   plytka(p, { x, y, skala = 1, r = this.tlo, cele = true, ...o }) { const g = el('g', { transform: `translate(${x} ${y}) scale(${skala})`, filter: 'url(#sch-f-cien2)' }, r); rysujPlytke(g, p, { duzy: true, cele, ...o }); return g; }
   /** kolumna nazw z odnośnikami do płytki. a: jak w plytka() oraz { nx – x kolumny, yo – środek kolumny, krok, bez: [cel], tylko: [cel], dodaj: [{ n, cel, x, y, wazne }], szerokosc – ile znaków w wierszu }; kreska | w nazwie łamie wiersz */
   odnosniki(p, { x, y, skala = 1, nx, yo = y, krok = 38, wys = 296, dodaj = [], szerokosc = 26, wysWiersza = 15, r = this.napisy, pod = {}, ...o }) {
-    const wiersze = t => { if (t.includes('|')) return t.split('|'); if (t.length <= szerokosc) return [t]; const u = t.replace(/(^| )(nn?|gg?|mm?|zww?|t|ż)\. /g, '$1$2.\u00a0'), c = u.lastIndexOf(' ', szerokosc); return c < 0 ? [u] : [u.slice(0, c), u.slice(c + 1)]; };      // skrót „n.” nie zostaje na końcu wiersza
-    const L = [...podpisyPlytki(p, o), ...dodaj].sort((a, b) => a.y - b.y), kol = L.filter(q => !q.dol), dol = Math.max(...p.obrys.map(q => q[1])) * skala, n = kol.length, sk = Math.min(krok, wys / n), y0 = yo - (n - 1) / 2 * sk;
+    const wiersze = t => naWiersze(t, szerokosc);
+    const L = [...podpisyPlytki(p, o), ...dodaj].sort((a, b) => a.y - b.y), kol = L.filter(q => !q.dol), dol = Math.max(...p.obrys.map(q => q[1])) * skala, n = kol.length, W = kol.map(q => wiersze(q.n));
+    // odstępy równe, dopóki się mieszczą; dwa wiersze dostają tyle miejsca, ile potrzebują, a reszta się ściska
+    const potrzeba = kol.slice(1).map((_, i) => (W[i].length + W[i + 1].length) / 2 * wysWiersza + 3), suma = s => potrzeba.reduce((a, b) => a + Math.max(b, s), 0); let sk = Math.min(krok, wys / n); while (sk > 14 && suma(sk) > wys * (n - 1) / n + .01) sk -= .5; const Y = []; for (let i = 0; i < n; i++) Y.push(i ? Y[i - 1] + Math.max(potrzeba[i - 1], sk) : yo - suma(sk) / 2);
     const grupa = q => (q.cel ? el('g', { class: 'cel podpis' + (q.wazne ? ' wazny' : ''), 'data-cel': q.cel, tabindex: 0, role: 'button' }, r) : r); for (const q of L) if (q.przy) this.przy.set(q.cel, new Set(lista(q.przy)));
-    for (const q of L) if (q.dol) { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ky = y + dol + 20; el('path', { d: `M${px} ${py}V${ky}`, class: 'odnosnik wazny' }, g); el('circle', { cx: px, cy: py, r: 3.6, class: 'kropka wazna' }, g); Z.napis(g, Math.max(px, pod.min ?? 746), ky + 18, 'nap droga-n', q.n.split('|'), 'middle', { wys: wysWiersza + 3 }); }
-    kol.forEach((q, i) => { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ly = y0 + i * sk, W = wiersze(q.n); el('path', { d: `M${px} ${py}L${nx - 16} ${ly}H${nx - 8}`, class: 'odnosnik' + (q.wazne ? ' wazny' : '') }, g); el('circle', { cx: px, cy: py, r: q.wazne ? 3.6 : 2.8, class: 'kropka' + (q.wazne ? ' wazna' : '') }, g); Z.napis(g, nx, ly + (W.length > 1 ? -3 : 5), q.wazne ? 'nap droga-n' : 'nap-m ciemny', W, null, { wys: wysWiersza }); });
+    for (const q of L) if (q.dol) { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ky = y + dol + 20; el('path', { d: `M${px} ${py}V${ky}`, class: 'odnosnik wazny' }, g); el('circle', { cx: px, cy: py, r: 3.6, class: 'kropka wazna' }, g); const e = Z.napis(g, Math.max(px, pod.min ?? 746), ky + 18, 'nap droga-n', q.n.split('|'), 'middle', { wys: wysWiersza + 3 }), b = pod.lewy == null ? null : e.getBBox(); if (b?.width && b.x < pod.lewy) for (const s of [e, ...e.children]) s.setAttribute('x', +s.getAttribute('x') + pod.lewy - b.x); }
+    kol.forEach((q, i) => { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ly = Y[i], w = W[i]; el('path', { d: `M${px} ${py}L${nx - 16} ${ly}H${nx - 8}`, class: 'odnosnik' + (q.wazne ? ' wazny' : '') }, g); el('circle', { cx: px, cy: py, r: q.wazne ? 3.6 : 2.8, class: 'kropka' + (q.wazne ? ' wazna' : '') }, g); Z.napis(g, nx, ly + (w.length > 1 ? -3 : 5), q.wazne ? 'nap droga-n' : 'nap-m ciemny', w, null, { wys: wysWiersza }); });
     return L;
   }
 
