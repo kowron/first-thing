@@ -99,6 +99,7 @@
 .an-schemat .sch-r-tlo .sch-rr-zat.sch-r-ob { fill: #C0BEDC; } .an-schemat .sch-r-tlo .sch-rr-zat.sch-r-bd { fill: #CFCEE8; } .an-schemat .sch-r-tlo .sch-rr-zat.sch-r-md { fill: #D9D9EE; }
 .an-schemat .sch-r-tlo .sch-rr-chl.sch-r-ob { fill: #C4D5CE; } .an-schemat .sch-r-tlo .sch-rr-chl.sch-r-bd { fill: #D6E6DA; } .an-schemat .sch-r-tlo .sch-rr-chl.sch-r-md { fill: #E0EDE2; }
 .an-schemat .sch-r-tlo .sch-r-sciana { fill-opacity: .25; stroke-opacity: .25; } .an-schemat .sch-r-tlo .sch-r-swiatlo { fill-opacity: .2; }
+.an-schemat .sch-ramka { fill: #F1EBFA; fill-opacity: .72; stroke: #C2B0DE; stroke-width: 1.4; }     /* całość, której częściami są węzły w środku */
 .an-schemat .sch-zbiornik { fill: #FBFDFE; stroke: #8CC3D1; stroke-width: 1.6; } .an-schemat .sch-rodzina-polaczenia .sch-zbiornik { fill: #FDFBFF; stroke: #C2B0DE; } .an-schemat .sch-krew-tet .sch-zbiornik { stroke: #D79AA6; } .an-schemat .sch-krew-zyl .sch-zbiornik { stroke: #9FB1D8; }
 .an-schemat .sch-nap-gl { fill: #6A4BA3; }
 .an-schemat .sch-kolbka { stroke: none; } .an-schemat .sch-kolbka.sch-ciemna { filter: brightness(.55); }

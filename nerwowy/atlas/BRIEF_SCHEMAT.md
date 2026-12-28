@@ -127,6 +127,7 @@ export default polaczenia({                           // s/s-cialo-suteczkowate.
 ```
 
 - Ustaw węzły tak, jak leżą (kora u góry, rdzeń u dołu). **Najwyżej 3–4 w rzędzie i ok. 12 w całości** – inaczej telefon nie pokaże tego czytelnie; więcej (ok. 18) mieści tylko pionowy słup z dopływami po bokach, 2–3 w rzędzie i bez nazw na liniach (np. `s/s-pien-wspolczulny.js`, `s/s-wspolczulny-szyja-i-glowa.js`). Jądra zbiorcze zamiast listy drobnych, tylko te połączenia, które niosą myśl schematu.
+- **Całość z częściami** (jądro i jego części, układ z członami): `ramki: { 'jadro-czerwienne': ['czesc-…', 'czesc-…'] }` – obwódka z nazwą wokół tych węzłów (ustaw je w `uklad` obok siebie, w jednym słupku albo rzędzie); połączenie może iść od ramki albo do niej (`jadro-czerwienne -> …`), a wybranie ramki zapala części. Wzór `s/s-jadro-czerwienne.js`.
 - Barwy połączeń: `ruch czucie przyw wspol`, bez podania złota. Kółko węzła: `id [ruch]` (`ruch czucie pw ws zwoj` – tu przywspółczulne i współczulne to `pw` i `ws`). Krew zamiast płynu: `obieg({ plynie: 'tet' })` albo `'zyl'`.
 
 ## 7. Przekrój, Przekrój narządu, Mapa skóry
