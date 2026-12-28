@@ -52,6 +52,8 @@ def podziel():
     E[P] = nowe; w['E'] = E
     for nz, k_ in n.items(): w['n'][str(k_)] = dict(en=nz, pl=nz, la='', mm3=int((nowe == k_).sum()*H**3*2))
     w['mm'] = 1; M._numery.cache_clear(); stary = M.ZBIORY['wzgórze']; WN = set(ETYKIETY)-{'warstwa obwodowa wzgórza', 'pęczek wzgórzowy', 'pęczek soczewkowy', 'pole H Forela'}; M.ZBIORY['wzgórze'] = lambda t: stary(t) or t in WN
+    import mozgowie_tkanka as MT; EN = {'jądro brzuszne przednie': 'ventral anterior nucleus of thalamus', 'jądro brzuszne pośrednie': 'ventral lateral nucleus of thalamus', 'jądro brzuszne tylno-boczne': 'ventral posterior lateral nucleus', 'jądro brzuszne tylno-przyśrodkowe': 'ventral posterior medial nucleus', 'jądro boczne tylne': 'lateral posterior nucleus of thalamus', 'jądro boczne grzbietowe': 'lateral dorsal nucleus of thalamus', 'jądra pośrodkowe wzgórza': 'midline nuclear complex'}
+    st_ = dict(MT.TKANKI); MT.TKANKI.clear(); MT.TKANKI.update({k: (a, b, [EN.get(k, k)]) for k, (a, b, e) in st_.items() if not e and (k in EN or k in n)}); MT.TKANKI.update({k: v for k, v in st_.items() if k not in MT.TKANKI})                 # na przekroju każde jądro wzgórza ma swoją jasność
     M.PAMIEC = M.PAMIEC/f'mm-{hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:10]}'          # osobna pamięć policzonych siatek: te same nazwy znaczą tu coś innego niż w cudzych okolicach
 
 
