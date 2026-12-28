@@ -77,7 +77,7 @@ self.AtlasSchematy = {
 |---|---|
 | `wybierz(id)` | ma zaznaczyć strukturę (z karty, z szukania); `null` – odznaczyć. Zwraca `false`, gdy tej struktury nie ma na rysunku. **Nie woła wtedy `P.wybrano`** |
 | `rozmiar(ekran)` | zmienił się ekran albo wysunęła się karta |
-| `cofnij()` | *(nieobowiązkowe)* użytkownik nacisnął „Wróć”. `true` = schemat sam cofnął coś swojego (np. wyłączył „Przetnij”); `false` = powłoka odznacza, a potem wychodzi ze schematu |
+| `cofnij()` | *(nieobowiązkowe)* użytkownik nacisnął „Wróć”. `true` = schemat sam cofnął coś swojego (np. wyłączył „Przetnij”); `false` = powłoka wraca do poprzedniego zaznaczenia na tym schemacie, a gdy go nie było – wychodzi ze schematu |
 | `motyw(m)` | *(nieobowiązkowe)* |
 | `zwolnij()` | koniec: zatrzymaj animacje, odłącz nasłuchy |
 
@@ -153,3 +153,13 @@ Schemat, który umie się rozwijać, dostanie dodatkowe metody: `nici()` – `[{
 - Schemat można też uruchomić bez atlasu: wystarczy `<div class="an an-dzien">`, `atlas.css` i proste `P`, które tylko wypisuje wywołania.
 
 Zmiana w umowie: najpierw wpis tutaj i w `STAN.md`, potem kod.
+
+## 10. Zmiany
+
+**28.12, po próbie z trzema schematami.** Nic nie trzeba zmieniać w kodzie schematów; tak działa powłoka:
+
+- „Wróć” liczy kroki na schemacie: każde `P.wybrano(id)` i każdy odsyłacz z karty to jeden krok. Kto wszedł z karty nerwu („Rozłóż na schemat”) i niczego nie dotknął, wraca od razu na postać, a nerw jest tam nadal wybrany. Krzyżyk karty kasuje kroki.
+- Dotknięcia i przeciąganie na schemacie nie docierają już do postaci pod spodem (dotąd obracały ją i odznaczały nerw).
+- Spis schematów okolicy bierze też pola `schematy` i `schematy_z_innych_plikow` z plików scen, w tej kolejności; pole `okolice` schematu działa jak dotąd.
+- Schemat należy do trybu „Zmysły”, gdy jego scena ma `tryb: "zmysly"`; bez tego pola – do „Układu nerwowego”.
+- Miniatura dostaje pojemnik z `position: relative`, w proporcji 1280 × 800.
