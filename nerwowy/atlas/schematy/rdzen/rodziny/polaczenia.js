@@ -4,6 +4,7 @@
 //               ramka może obejmować wcześniej zapisaną ramkę
 //   ta sama struktura w drugim miejscu rysunku (np. po drugiej stronie): „identyfikator#2 = napis” – wybranie zapala oba
 //   rysunek nad napisem węzła – komórki: [kom1], [kom2], [komp], [komw], [komk]; tkanka: [jadro], [pole], [blaszka], [peczek], [droga], [skrzyzowanie], [rzutowa], [kojarzeniowa], [spoidlowa]
+//   bezKoncow: 1 – kreski nie są włóknami (rozwój, podział, hormony): karta nie dopisuje „Włókna biegną do”
 //   ukladSzeroki: inne rozmieszczenie tych samych węzłów na szeroki ekran (gdy „uklad” jest ułożony wąsko i wysoko dla telefonu)
 //   polaczenia: a -> b (pobudza) · a -| b (hamuje) · a - b (bez kierunku) · a <-> b (jedna linia, groty na obu końcach);  po „:” identyfikator drogi;  [ruch czucie czucie2 przyw wspol z2 · x3 – trzy nici · 1 – nazwa drogi od razu · przer – linia przerywana: połączenie niepewne]
 import { schemat } from '../opis.js';

@@ -93,7 +93,7 @@ export class Ekran {
     if (k.wiersze) W.push(...k.wiersze);
     if (this.spec.rodzina === 'naczynia') { if (k.konce !== false) W.push(...this.wierszeNaczynia(id)); }
     else { const T = this.R.niciDla(id), konce = this.rozpisz([...T].filter(n => !n.nitka).map(n => n.cel)), dz = this.R.duze && this.R.rozwijalne.get(id);
-      if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 }); else if (dz && k.konce !== false) W.push({ znak: 'galaz', tytul: 'Gałęzie', lista: dz.map(c => ({ t: this.nazwa(c), id: c })), otwarte: dz.length < 11, gdyBrak: true }); }
+      if (konce.length && !konce.includes(id) && k.konce !== false && !this.spec.bezKoncow && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 }); else if (dz && k.konce !== false) W.push({ znak: 'galaz', tytul: 'Gałęzie', lista: dz.map(c => ({ t: this.nazwa(c), id: c })), otwarte: dz.length < 11, gdyBrak: true }); }
     const o = {}; for (const p of ['tytul', 'la', 'segmenty', 'opis', 'zrodlo']) if (k[p] != null) o[p] = k[p]; if (W.length) o.wiersze = W; return o;
   }
   /** cele nici bez powtórzeń; pozycja „+ n dalsze” → to, co zbiera */

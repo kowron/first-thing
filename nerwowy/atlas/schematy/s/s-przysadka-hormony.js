@@ -3,7 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-przysadka-hormony', tytul: 'Hormony przysadki', la: 'hypophysis', temat: ['podwzgorze'],
-  tabela: 1,
+  tabela: 1, bezKoncow: 1, umie: [],
   uklad: `
     jadro-nadwzrokowe = jądro nadwzrokowe | | plat-tylny-przysadki#woda = wazopresyna: woda w nerkach
     | plat-tylny-przysadki = płat tylny przysadki |
