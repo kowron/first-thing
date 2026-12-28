@@ -10,6 +10,7 @@ Ten plik mówi, jak atlas ma wyglądać i działać. Jest napisany tak, żeby au
 | Zmienne i klasy | `wizja/src/styl/zmienne.css`, `atlas.css`, `schemat.css` |
 | Biblioteka rysowania schematów | `wizja/src/schemat/nici.js`, `znaki.js`, `przekroje.js`, `polkule.js` |
 | Trzy skończone schematy | splot ramienny (`#splot`), nerw twarzowy (`#vii`), droga korowo-rdzeniowa (`#droga`) |
+| Złożenie po zmianach w `src/` | `node wizja/zbuduj.mjs /ścieżka/do/node_modules` (esbuild i three) |
 
 ---
 
@@ -260,6 +261,7 @@ Wszystkie schematy mówią jednym językiem. Kto zrozumie jeden, czyta następne
 2. `data-cel` = identyfikator struktury z rejestru. Dzięki temu schemat i postać podświetlają się nawzajem.
 3. Najpierw ułóż drogi tak, żeby było jak najmniej skrzyżowań, potem dopisz nazwy. Jeśli nazwa się nie mieści, przesuń drogę, nie zmniejszaj liter.
 4. Obejrzyj w 1280 × 800, 800 × 1280 i 390 × 844; dotknij każdego celu; przetnij w trzech miejscach.
+5. Własne wzorniki w `<defs>` (przycięcia, maski, przejścia barw) nazywaj z przedrostkiem schematu, np. `droga-kora`. Kilka schematów leży w atlasie naraz i jednakowe nazwy się mylą.
 
 ---
 

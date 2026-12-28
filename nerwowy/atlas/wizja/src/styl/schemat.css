@@ -1,5 +1,7 @@
 /* Schematy: jeden język rysunku (nici, zwoje, pierścienie, wrzecionka). Klasy nadaje schemat/nici.js i schemat/znaki.js */
 .schemat { display: block; width: 100%; height: 100%; font-family: var(--tekst); color: var(--sliwka); overflow: visible; }
+/* wzorniki (maski, przycięcia, przejścia barw) działają także wtedy, gdy schemat, w którym leżą, jest akurat schowany */
+.schemat defs, .schemat defs *, .schemat clipPath, .schemat clipPath *, .schemat mask, .schemat mask * { visibility: visible; }
 .nic path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .nic, .nici-cien path { transition: opacity .45s var(--ruch-osi); }
 .nici-cien path { fill: none; stroke: #4A2E70; opacity: .045; transform: translate(1.2px, 3px); stroke-linecap: round; }

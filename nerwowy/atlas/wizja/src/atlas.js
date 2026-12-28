@@ -4,7 +4,7 @@ export async function atlas(host, { dane = 'dane/', motyw = 'dzien' } = {}) {
   const E = {}, A = { E }; let akt = null, zajety = false; const krotko = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const widoczny = (id, t = true) => { const e = E[id]; if (e) e.el.style.visibility = t ? '' : 'hidden'; };
   /** zwykła zmiana ekranu: krótkie przenikanie */
-  async function pokaz(id, po) { if (akt === id) { po && po(E[id]); return; } const stary = akt; akt = id; if (!E[id]) await zrob(id); const n = E[id].el; host.append(n); widoczny(id); n.style.transition = 'none'; n.style.opacity = 0; po && po(E[id]); n.getBoundingClientRect(); n.style.transition = 'opacity .32s'; n.style.opacity = 1; setTimeout(() => { if (stary && akt === id) widoczny(stary, false); }, 340); location.hash = id; }
+  async function pokaz(id, po) { if (akt === id) { po && po(E[id]); return; } const stary = akt; akt = id; if (!E[id]) await zrob(id); const n = E[id].el; host.append(n); widoczny(id); n.style.transition = 'none'; n.style.opacity = 0; po && po(E[id]); n.getBoundingClientRect(); n.style.transition = 'opacity .32s'; n.style.opacity = 1; setTimeout(() => { if (!zajety) for (const k in E) if (k !== akt) widoczny(k, false); }, 340); /* także po szybkim przeskoczeniu przez dwa ekrany */ location.hash = id; }
   async function zrob(id) {
     const wroc = () => pokaz('postac'), op = { dane, motyw, wroc, szukaj: () => okno.otworz(), naPostaci: c => naPostac(id, c) };
     if (id === 'postac') E.postac = await ekranPostac(host, { ...op, schemat: naSchemat, zmysly: () => pokaz('oko'), mozg: () => pokaz('mozgowie'), wroc: () => {} });
