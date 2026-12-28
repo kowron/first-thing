@@ -54,7 +54,9 @@ export function petla(o) {
   function skocz(cel, T, koniec) { const a = poz.clone(), b = V(...cel), h = max(.5, .28 * a.distanceTo(b)), kier = atan2(b.x - a.x, a.z - b.z), k0 = g.kier; S.lot = { t: 0, wPow: true, ruch(dt) { const z = S.lot; z.t = min(1, z.t + dt / T); const e = z.t < .5 ? 2 * z.t * z.t : 1 - 2 * (1 - z.t) ** 2; g.s = ZAS - lerp(a.z, b.z, e); g.x = lerp(a.x, b.x, e); g.y = lerp(a.y, b.y, e) + h * 4 * e * (1 - e); g.kier = k0 + kat(kier - k0) * min(1, z.t * 3); g.vs = g.vx = g.vy = 0; g.ziemia = false; if (z.t >= 1) { S.lot = null; g._p = null; koniec(); } } }; }
   // — orbita: oglądanie bez maskotki; palec obraca, dwa palce albo kółko przybliżają
   function orbita(o) { S.orbita = o && { az: 0, el: .2, r: 20, min: 6, max: 40, ...o, cel: V(...o.cel) }; c.fv = null; }
-  function okraz(dt) { const z = S.orbita; z.az -= we.dx * KAT; z.el = cl(z.el + we.dy * KAT, -1.35, 1.35); we.dx = we.dy = 0; if (we.zoom) { z.r = cl(z.r * (1 + .08 * we.zoom), z.min, z.max); we.zoom = 0; } if (we.szczyp) { z.r = cl(z.r / we.szczyp, z.min, z.max); we.szczyp = 0; }
+  /** łagodny obrót orbity tak, żeby patrzeć z kierunku (az, el); palec go przerywa */
+  function obroc(az, el) { const z = S.orbita; if (z) z.ku = { az: z.az + atan2(sin(az - z.az), cos(az - z.az)), el }; }
+  function okraz(dt) { const z = S.orbita; if (z.ku) { if (we.dx || we.dy) z.ku = null; else { const k = 1 - exp(-dt * 5); z.az = lerp(z.az, z.ku.az, k); z.el = lerp(z.el, z.ku.el, k); if (abs(z.az - z.ku.az) + abs(z.el - z.ku.el) < .004) z.ku = null; } } z.az -= we.dx * KAT; z.el = cl(z.el + we.dy * KAT, -1.35, 1.35); we.dx = we.dy = 0; if (we.zoom) { z.r = cl(z.r * (1 + .08 * we.zoom), z.min, z.max); we.zoom = 0; } if (we.szczyp) { z.r = cl(z.r / we.szczyp, z.min, z.max); we.szczyp = 0; }
     kam.up.copy(U); kam.position.set(sin(z.az) * cos(z.el), sin(z.el), cos(z.az) * cos(z.el)).multiplyScalar(z.r * (kam.aspect < 1 ? 1.25 : 1)).add(z.cel); kam.lookAt(z.cel); const fv = 34; if (abs(kam.fov - fv) > .02) { kam.fov = fv; kam.updateProjectionMatrix(); } kam.updateMatrixWorld(); kam.matrixWorldInverse.copy(kam.matrixWorld).invert(); KOLO.uKoloZ.value = -1; KOLO.uBl.value.x = -1; }
 
   // — kamera: kierunek zmienia wyłącznie palec albo mysz; miejsce liczy silnik/kamera.js (kulka na sprężynie, która nie wchodzi w ściany)
@@ -102,6 +104,6 @@ export function petla(o) {
   function klatka(t) { rama = 0; if (!S.zywy || S.pauza || document.hidden) return; const d = t - ost; ost = t; if (d > 0) krok(min(d / 1000, .05)); jakosc(d); rama = requestAnimationFrame(klatka); }
   function budz() { if (!rama && S.zywy && !S.pauza && !o.reczny) { ost = performance.now(); rama = requestAnimationFrame(klatka); } }
   document.addEventListener('visibilitychange', budz); const RO = new ResizeObserver(() => { wymiar(); if (S.zywy && !pierwszy) ren.render(sc, kam); }); RO.observe(plotno); wymiar();
-  return { S, g, c, ren, sc, kam, FZ, KK, mask, poz, J, ru, sale, postaw, skocz, orbita, krok, budz, wymiar, pauza(v) { S.pauza = v; if (!v) budz(); }, diag: () => ({ tr: ren.info.render.triangles, rys: ren.info.render.calls, dpr: J.dpr, ms: J.sr, stopien: J.poziom }),
+  return { S, g, c, ren, sc, kam, FZ, KK, mask, poz, J, ru, sale, postaw, skocz, orbita, obroc, krok, budz, wymiar, pauza(v) { S.pauza = v; if (!v) budz(); }, diag: () => ({ tr: ren.info.render.triangles, rys: ren.info.render.calls, dpr: J.dpr, ms: J.sr, stopien: J.poziom }),
     zwolnij() { S.zywy = false; cancelAnimationFrame(rama); document.removeEventListener('visibilitychange', budz); RO.disconnect(); mask.zwolnij(); sc.traverse(x => { x.geometry?.dispose?.(); x.material?.dispose?.(); }); ren.dispose(); ren.forceContextLoss?.(); } };
 }

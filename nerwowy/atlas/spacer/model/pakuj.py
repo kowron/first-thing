@@ -31,7 +31,7 @@ def okno(s, p, n, P, Nn, pole):
     for q, m in zip(P, Nn): d = q - p; r = np.linalg.norm(d, axis=1); d /= r[:, None]; k = np.clip((d * n).sum(1) + .06, 0, 1) * np.clip(np.abs(d @ m) + .1, 0, 1) / np.maximum(r, .6) ** 2; j = k > 1e-5; f = np.zeros(len(p)); f[j] = s.run((p[j] + n[j] * .04).astype(np.float32), d[j].astype(np.float32), query='DISTANCE'); e += k * (f > r - .35)
     return e * pole / len(P)
 def powierz(c, ile): m = trimesh.Trimesh(c['v'], c['t'], process=False); a = m.area_faces; i = g.choice(len(a), ile, p=a / a.sum()); return m.triangles_center[i], m.face_normals[i], a.sum()
-s1 = scena([W[n] for n in ('przewod', 'niebo', 'blona')]); s2k = ('jama', 'blona', 'mloteczek', 'kowadelko', 'strzemiaczko', 'wyrostek-przedni', 'staw-kowadelkowo-mloteczkowy', 'blona-wtorna'); s2 = scena([W[n] for n in s2k]); s2b = scena([W[n] for n in s2k if n != 'blona']); s3 = scena([W['blednik']]); wn = dict(W['blednik']); s4 = scena([dict(W['blednik'], t=W['blednik']['t'][:, ::-1]), W['schody-bebenka']])
+s1 = scena([W[n] for n in ('przewod', 'niebo', 'blona')]); s2k = ('jama', 'blona', 'mloteczek', 'kowadelko', 'strzemiaczko', 'wyrostek-przedni', 'staw-kowadelkowo-mloteczkowy', 'blona-wtorna'); s2 = scena([W[n] for n in s2k]); s2b = scena([W[n] for n in s2k if n != 'blona']); s3 = scena([W['blednik']]); wn = dict(W['blednik']); s4 = scena([W[n] for n in ('kapsulka', 'slimak-zamkniety', 'n-VIII')]); s5 = scena([W[n] for n in ('kapsulka', 'slimak-otwarty', 'blaszka-blonna', 'n-VIII')])
 NB, OB, PB = powierz(W['niebo'], 40), powierz(W['blona'], 56), None; i = np.linalg.norm((W['blednik']['v'] - D['punkty']['PODST']), axis=1).argmin(); okp = np.array(D['punkty']['PODST']); OP = okp + np.array(jama.STO_N) * .5 + np.outer(np.cos(np.arange(12)) * .4, jama.osie_strz()[0]) + np.outer(np.sin(np.arange(12)) * .9, jama.osie_strz()[1])
 ob, buf, poz = [], [], 0
 def wpisz(a): global poz; b = a.tobytes(); buf.append(b); p = poz; poz += len(b); return p
@@ -41,8 +41,10 @@ for c in C:
     elif p in ('j', 'pj'):
         if c['n'] in ('blona', 'pierscien'): s = okno(s1, v, -n if c['n'] == 'blona' and (n @ jama.N).mean() > 0 else n, *NB); a = cien(s2b, v, np.sign((n @ jama.N).mean()) * n if c['n'] == 'blona' else n, 1.8)
         else: a = cien(s2, v, n, 2.0); s = okno(s2b, v, n, *OB)
-    elif c['n'] == 'blednik': a = cien(s3, v, n, 1.7); s = cien(s4, v, -n, 2.5)                                              # drugie pole: ten sam błędnik oglądany z zewnątrz
-    elif p == 'l': a = cien(s4 if c['n'] == 'schody-bebenka' else scena([W['blaszka'], W['wrzecionko']]), v, n, 1.6)
+    elif c['n'] == 'blednik': a = cien(s3, v, n, 1.7)
+    elif p == 'l': 
+        a = cien(s5 if c['n'] in ('slimak-otwarty', 'blaszka-blonna') else s4, v, n, 1.6 if c['n'] in ('slimak-otwarty', 'blaszka-blonna') else 3.0)
+        if c['n'] == 'slimak-otwarty': ci = np.array(D['punkty']['CIE']); sz = np.array([D['etykiety'][e][0] in ('schody-przedsionka', 'schody-bebenka', 'szpara-osklepka', 'wrzecionko', 'blaszka-spiralna-kostna') for e in c['l']]); s = np.where((np.abs((v - np.array(D['punkty']['BAS'])) @ ci - .12) < .09) & (n @ ci > .8), 1., np.where(sz, .25, 0.))          # przekrój kości, wyściółka, powierzchnia z zewnątrz
     if p == 'z':                                                                                # płyty opony i mózgu miękko znikają na brzegach
         s = np.ones(len(v)); k = np.hypot((v[:, 0] + 4) / 9.5, (v[:, 2] - 2.5) / 8.5); s = np.clip((1 - k) / .45, 0, 1) ** 2 if c['n'] in ('opona', 'plat') else s
     s = {'z': s ** 2, 'p': s * 1.5, 'j': s * 1.1, 'pj': s * 1.5}.get(p, s); At = np.c_[np.clip(a, 0, 1) * 255, np.clip(np.sqrt(np.clip(s, 0, 1)), 0, 1) * 255, c['l']].round().astype(np.uint8); print(f"{time.time() - T0:5.1f} {c['n']:18s} {len(c['t']):6d} zacienienie {a.mean():.2f} światło {np.percentile(s, [10, 50, 90]).round(3)}", flush=True)
