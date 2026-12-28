@@ -16,7 +16,7 @@ export class Oko {
     const el = this.el = h('section', { class: 'an-warstwa an-oko', role: 'region', 'aria-label': Wielka(SPIS.n) }), gora = this.gora = h('header', { class: 'an-gora' }), kciuk = this.kciuk = h('div', { class: 'an-pod-kciuk an-prawe' }); P.wyjmij(el); P.el.append(el);
     try {
       await (wToku ||= Promise.all([plik('link', this.baza + 'oko.css' + v), plik('script', this.baza + 'oko.js' + v)]).catch(e => { wToku = null; throw e; })); if (this.el !== el) return; el.append(gora, kciuk); this.rysGore();
-      const e = await self.AtlasOko.otworz(el, { motyw: A.mot, bez: A.bez, jezyk: () => A.napisy.jezyk, struktura, ui: { h, rysujKarte }, przyciski: id => this.przyciski(id), na: { wybor: () => this.rysGore() } }); if (this.el !== el) { e.zwolnij(); return; } this.ekran = e; A.uspij(true);
+      const e = await self.AtlasOko.otworz(el, { motyw: A.mot, bez: A.bez, jezyk: () => A.napisy.jezyk, struktura, ui: { h, rysujKarte }, przyciski: id => this.przyciski(id), dane: n => plik('script', this.baza + n + '.js' + v).then(() => self['OKO_' + n.toUpperCase()]), na: { wybor: () => this.rysGore(), blad: e => { P.blad(e, true); P.komunikat('Nie udało się pobrać tej części oka. Sprawdź połączenie i spróbuj jeszcze raz.'); } } }); if (this.el !== el) { e.zwolnij(); return; } this.ekran = e; A.uspij(true);
     } catch (e) { this.zamknij(); P.blad(e, true); P.komunikat('Nie udało się otworzyć oka. Sprawdź połączenie i spróbuj jeszcze raz.'); }
   }
   /** pod kartą: przejście na schemat, który pokazuje tę strukturę (gdy taki już jest) */
