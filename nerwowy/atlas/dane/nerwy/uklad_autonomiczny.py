@@ -1,7 +1,7 @@
 """Pień współczulny ze zwojami (Bochenek, t. V, s. 250–258, 266–268, 278, 285, 290). Gałęzie łączące: plik galezie_laczace.py."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('uklad_autonomiczny', 'Układ autonomiczny – pień współczulny', widok=dict(kr='Układ autonomiczny', cel=(0, -85, 1150), szer=300, wys=800, az=20, el=2), tlo=dict(klatka=.16, kregoslup=.34, lopatka=.2, kosci_reki=.16, mozg=.3))
+O = Okolica('uklad_autonomiczny', 'Układ autonomiczny – pień współczulny', widok=dict(kr='Układ autonomiczny', cel=(0, -85, 1150), szer=300, wys=800, az=20, el=2), tlo=dict(klatka=.16, kregoslup=.34, lopatka=.2, kosci_reki='brak', mozg='brak', twarz='brak'))
 K, PN, NM, PW = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego', 'nerwy międzyżebrowe', 'pień współczulny'
 kk = lambda x, y, z: na('kosc-krzyzowa', (x, y, z), 1.7)
 U = lambda z: O.u(PW, z=z)

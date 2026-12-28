@@ -198,7 +198,7 @@ export class Atlas {
     if (this.tnie) { gl.enable(gl.CULL_FACE); this.zamknijCiecie(pel.concat(prze), wsp); }
     // 2. nerwy: najpierw odcinki schowane za kością (blada nić), potem widoczne
     const mn = this.W.grubosc, uN = { ...uNe, ...wsp, uTnijM: this.tnie && this.tnie.nerwy === 'cale' ? 0 : prz.uTnijM, uStan: this.sN.tex, uPx: px * this.dpr, uMinPx: mn.minPx[this.urz] * this.dpr, uGrub: mn.mnoznik, uObwodka: 0, uKule: this.kule, uImp: this.imp ? this.imp.s : 0, uImpM: this.imp ? this.imp.m * mot.impuls.moc : 0 };
-    if (uNe.uPrzezA > .01 && (pel.length || prze.length)) { bl(); gl.depthFunc(gl.GREATER); P.nerwyPrzez.uzyj().daj(uN); const l = this.lekko; this.lekko = l || K.skala * this.dpr < 9; this.nerwy(P.nerwyPrzez); this.lekko = l; kb(); }
+    if (uNe.uPrzezA > .01 && (pel.length || prze.length)) { bl(); gl.depthFunc(gl.GREATER); P.nerwyPrzez.uzyj().daj(uN); const l = this.lekko; this.lekko = l || K.skala * this.dpr < 16; this.nerwy(P.nerwyPrzez); this.lekko = l; kb(); }
     P.nerwy.uzyj().daj(uN); this.nerwy(P.nerwy);
     // 3. szkło od wewnątrz na zewnątrz; z każdej grupy tylko powierzchnia najbliższa oka
     const szklo = (L, U) => { if (!L.length) return; if (this.tnie) gl.disable(gl.CULL_FACE); gl.colorMask(false, false, false, false); P.pusty.uzyj().daj(uB); this.bryly(P.pusty, L); gl.colorMask(true, true, true, true); bl(); P.duch.uzyj().daj({ ...uB, ...U }); this.bryly(P.duch, L); kb(); if (this.tnie) gl.enable(gl.CULL_FACE); };

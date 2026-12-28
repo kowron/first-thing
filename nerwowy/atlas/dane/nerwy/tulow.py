@@ -1,7 +1,7 @@
 """Nerwy międzyżebrowe, nerw podżebrowy i ich gałęzie skórne (Bochenek, t. V, s. 89–95). Nerw leży pod tętnicą, a ta pod żyłą – w bruździe żebra (s. 91)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('tulow', 'Tułów – nerwy międzyżebrowe i podżebrowy', widok=dict(cel=(0, -90, 1165), szer=420, wys=480, az=38, el=5), tlo=dict(klatka=.22, kregoslup=.45, lopatka=.24, kosci_reki=.14, mozg=.16, twarz=.13))
+O = Okolica('tulow', 'Tułów – nerwy międzyżebrowe i podżebrowy', widok=dict(cel=(0, -90, 1165), szer=420, wys=480, az=38, el=5), tlo=dict(klatka=.22, kregoslup=.45, lopatka=.24, kosci_reki='brak', mozg='brak', twarz='brak'))
 PN, NM = 'pień nerwu rdzeniowego', 'nerwy międzyżebrowe'; RZ = 'I II III IV V VI VII VIII IX X XI XII'.split()
 MM = ['miedzyzebrowe-zewnetrzne', 'miedzyzebrowe-wewnetrzne', 'miedzyzebrowe-najglebsze', 'poprzeczny-klatki']; BRZ = ['skosny-zewnetrzny', 'skosny-wewnetrzny', 'poprzeczny-brzucha', 'prosty-brzucha']
 def w_scianie(p): return miedzy('poprzeczny-brzucha', 'skosny-wewnetrzny', p)

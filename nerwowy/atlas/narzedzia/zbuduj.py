@@ -482,7 +482,7 @@ def scal(bez_okolic=False, bez_pomiaru=False):
     for k, q in sp['okolice'].items():
         r = [v for v in wyn.values() if v['okolica'] == k]; a, b = (P.get(e, {}).get(k) or {} for e in ('tablet', 'telefon')); print(f"{k:34}{sum(v['struktur'] for v in r) or '':>9}{sum(v['brakuje'] for v in r) or '':>9}{sum(v['bledy'] for v in r) or '':>7}{sum(v['uwagi'] for v in r) or '':>7}  {a.get('tr', 0)//1000 or '':>13} tys.{a.get('wyw', ''):>10}{a.get('nap', ''):>7}  {b.get('tr', 0)//1000 or '':>14} tys.{b.get('wyw', ''):>10}")
     lb = sum(v['bledy'] for v in wyn.values()); print(f"\nrazem {time.time()-t0:.0f} s · okolic z błędem w pliku: {len(zle)} · błędów kontroli: {lb} · uwag składania: {len(uw)} · błędów w przeglądarce: {len(P.get('bledy', []))} · wersja {w}"); [print('  przeglądarka:', x) for x in P.get('bledy', [])]
-    print('Do wypchnięcia przez scalającego: dane/nerwy/gotowe/, silnik/paczki/, silnik/wyjscie/'); return 1 if zle or lb or P.get('bledy') else 0
+    print('Do zapisania w repozytorium przez scalającego: dane/nerwy/gotowe/, silnik/paczki/. Na stronę działu: zbuduj.py wydanie'); [print(f'  ciężka okolica: {k} – {v["tr"]//1000} tys. trójkątów, {v["wyw"]} poleceń na tablecie (cel: do 450 tys. i 90)') for k, v in P.get('tablet', {}).items() if v.get('tr', 0) > 450000 or v.get('wyw', 0) > 90]; return 1 if zle or lb or P.get('bledy') else 0
 
 
 if __name__ == '__main__':
