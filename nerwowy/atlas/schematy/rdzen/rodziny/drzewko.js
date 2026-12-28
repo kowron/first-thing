@@ -1,0 +1,120 @@
+// DRZEWKO NERWU i DRZEWKO NACZYŃ – rysunek z samych danych (tekst.js). Pień biegnie z lewej w prawo, gałęzie odchodzą w górę i w dół w kolejności z danych, a końce stoją w jednej kolumnie.
+// Układ nigdy się nie krzyżuje: kto odchodzi pierwszy, dochodzi najdalej od pnia. Na każdy ekran układ liczy się osobno, tak żeby całość mieściła się w oknie.
+// Autor poprawia tylko kolejność, stronę (^ v) i napisy.
+import { schemat } from '../opis.js';
+import { naWiersze } from '../kartka.js';
+import { Nici } from '../nici.js';
+import { czytaj } from './tekst.js';
+
+const TON = { r: 'ruch', p: 'przyw', w: 'wspol', s: 'czucie2', c: 'czucie' }, KULA = { r: 'ruch', c: 'czucie', s: 'czucie', p: 'pw', w: 'ws' }, og = (x, a, b) => Math.max(a, Math.min(b, x)), suma = (L, f) => L.reduce((a, q) => a + f(q), 0);
+export const drzewko = o => zTekstu(o, { rodzina: 'drzewko', umie: ['przetnij'] });
+/** naczynia; zyly: true – krew płynie od gałęzi do pnia */
+export const naczynia = o => zTekstu(o, { rodzina: 'naczynia', umie: [], naczynie: o.zyly ? 'zyl' : 'tet' });
+function zTekstu(o, dom) { const D = czytaj(o.drzewo), w = { ...dom, ...o }; return schemat({ ...dom, temat: [D.pnie[0].id], ...o, idy: D.idy, rysuj(R) { rysujDrzewo(R, w); o.dopisz?.(R); }, waski(R, pole) { rysujDrzewo(R, w, pole); } }); }
+
+/** schemat narysowany ręcznie na kartce dostaje układ na wąski ekran z danych: ...waskieDrzewko(`…`) */
+export const waskieDrzewko = (drzewo, o = {}) => ({ idy: czytaj(drzewo).idy, waski(R, pole) { rysujDrzewo(R, { ...o, drzewo }, pole); } });
+
+/** szerokość napisu w jednostkach kartki */
+export function miarka(R) { const M = new Map(); let e = null; return { m(t, kl) { if (!t) return 0; const k = kl + '|' + t; if (!M.has(k)) { e ||= R.el('text', { x: 0, y: -999 }, R.napisy); e.setAttribute('class', 'sch-t ' + kl.split(' ').map(x => 'sch-' + x).join(' ')); e.textContent = t; M.set(k, e.getComputedTextLength() || t.length * (/nap-m|nap-la/.test(kl) ? 6.4 : 7.3)); } return M.get(k); }, koniec() { e?.remove(); } }; }
+/** „g. dłoniowa n. pośrodkowego” przy n. pośrodkowym → „g. dłoniowa”: nazwa pnia nie powtarza się przy każdej gałęzi */
+const goly = t => t.toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, ''), rdzen = s => s.slice(0, Math.max(3, s.length - 3));
+export function skroc(n, q) { for (let p = q.nad; p; p = p.nad) { const S = goly(p.pelna || '').split(' ').filter(Boolean), W = n.split(' '), G = W.map(goly); if (!S.length) continue; for (let i = 1; i + S.length <= W.length; i++) if (S.every((s, k) => (s.length < 4 ? G[i + k] === s : G[i + k].slice(0, rdzen(s).length) === rdzen(s)))) { const w = [...W.slice(0, i - (i > 1 && /^(od|z|ze)$/.test(G[i - 1]) ? 1 : 0)), ...W.slice(i + S.length)]; return w.length > 1 ? w.join(' ') : n; } } return n; }
+/** tyle nazw, ile się mieści, i ile jeszcze zostało (całość jest na karcie) */
+export const kilka = (L, n) => { const N = L.map(x => x.split(' – ')[0]), W = []; for (const x of N) if ([...W, x].join(', ').length <= (W.length + 1 < N.length ? n - 9 : n)) W.push(x); else break; return !W.length ? (N.length > 1 ? null : N[0]) : W.length < N.length ? `${W.join(', ')} i ${N.length - W.length} inne` : W.join(', '); };
+
+/** co jest czym: gałęzie, miejsca, zwoje, włókna, liczba nici, strony */
+function model(R, o) {
+  const D = czytaj(o.drzewo), I = R.spec.dane?.struktury || {}, nacz = o.naczynie, W = [], sztywne = q => [...q.fl].some(y => /^[rpwsc]\d+$/.test(y));
+  const opisz = (q, gl) => {
+    const [n = q.id, la, wl, ro = 'n', schowana, zap] = I[q.id] || [], f = q.fl; q.pelna = q.id ? n : ''; q.gleb = gl; q.napis = q.n || skroc(n, q); q.la = la || null; q.w = [...'rpwsc'].filter(k => (sztywne(q) ? [...f].some(x => x[0] === k && /^[rpwsc]\d+$/.test(x)) : (wl || '').includes(k)));
+    q.ro = f.has('miejsce') ? 'm' : f.has('zwoj') && q.dz.length ? 'z' : f.has('galaz') ? 'n' : ro; q.ukryte = f.has('2') || (!f.has('1') && !!schowana); q.zap = zap || null; q.mies = (R.spec.dane?.miesnie || {})[q.id] || null; q.dz.forEach(x => opisz(x, gl + 1));
+    // zwój bez gałęzi leży na pniu; to, co wpisano pod miejscem, należy do pnia
+    for (const x of q.dz) if (x.ro === 'z' && !x.dz.length && q.id && q.ro !== 'z' && !x.cel && !['galaz', 'zwoj', 'gruczol'].some(f => x.fl.has(f))) { x.ro = 'm'; x.kula = 1; W.splice(W.indexOf(x), 1); } for (const x of q.dz.filter(x => x.ro === 'm')) if (x.dz.length) { q.dz.splice(q.dz.indexOf(x) + 1, 0, ...x.dz); x.dz.forEach(y => { y.nad = q; }); x.dz = []; } q.miejsca = q.dz.filter(x => x.ro === 'm'); q.gal = q.dz.filter(x => x.ro !== 'm'); if (q.ro !== 'm' && q.id) W.push(q);
+  };
+  const pewne = D.pnie.filter(q => q.dz.length || !(q.fl.has('miejsce') || (I[q.id] || [])[3] === 'm')); for (const q of D.pnie) if (!pewne.includes(q)) { pewne[0].dz.unshift(q); q.nad = pewne[0]; }
+  const pien = pewne.length === 1 ? pewne[0] : { id: null, fl: new Set(), dz: pewne }, P = D.poczatki; opisz(pien, 0); const gal = W.slice(); for (const q of P) { q.nad = pewne[0]; opisz(q, 0); } W.splice(0, W.length, ...gal);
+  const liscie = W.filter(q => !q.gal.length), ile = (q, k, x) => { const f = [...q.fl].find(y => y[0] === k && /^[rpwsc]\d+$/.test(y)); return f ? +f.slice(1) : x; }; let baza = 2;
+  const policz = () => suma(liscie, q => { q.nici = nacz ? [[nacz, q.ukryte ? 1 : 2]] : (q.w.length ? (q.ukryte && !sztywne(q) ? q.w.slice(0, 1) : q.w) : ['c']).map(k => [TON[k], ile(q, k, q.ukryte || q.w.length > 1 ? Math.max(1, baza - 1) : baza)]); return q.ile = suma(q.nici, x => x[1]); }); let T = policz(); if (T < 9 && !nacz) { baza = 3; T = policz(); } else if (T > 30) { baza = 1; T = policz(); }
+  // strony: kto odchodzi pierwszy, idzie najdalej od pnia; bez uwag ^ v – tak, żeby po obu stronach było po równo
+  const bok = q => (q.fl.has('^') ? -1 : q.fl.has('v') ? 1 : 0), strony = w => {
+    const K = w.gal, n = K.length; w.waga = n ? 0 : w.ukryte ? 1 : 2; if (!n) return; K.forEach(strony); w.ile = suma(K, k => k.ile); const z = K[n - 1], sr = !w.id ? null : K.find(k => k.fl.has('pien')) || (n === 1 || (n > 2 && !bok(z) && (z.gal.length || n % 2)) ? z : null), G = [], P2 = []; let g = 0, d = 0;
+    if (!w.id) G.push(...K); else for (const k of K) if (k !== sr) { k.b = bok(k) || (g <= d ? -1 : 1); if (k.b < 0) { G.push(k); g += k.waga; } else { P2.unshift(k); d += k.waga; } } if (sr) sr.b = 0; Object.assign(w, { sr, G, P: P2, bloki: [...G, ...(sr ? [sr] : []), ...P2], waga: suma(K, k => k.waga) });
+  }; strony(pien); return { D, W, P, pien, liscie, T, nacz };
+}
+
+/** wszystkie położenia; pole { w, h, tel } – px, w których całość ma się zmieścić (ekran w pionie, telefon) */
+function uklad(M, o, mi, pole) {
+  const { W, P, pien, liscie, T, nacz } = M, waski = !!pole, zn = (waski ? (pole.tel ? 23 : 30) : 32) - (M.wezej || 0), szer = nacz ? og((waski ? 44 : 58) / T, 1.4, 3.4) : waski ? og((pole.tel ? 74 : 110) / T, 2, 4.1) : og(150 / T, 2.6, 4.1), skok = szer + (nacz ? 0 : szer * .06), wielu = P.length > 1 || (P.length === 1 && !pien.id);
+  let U; for (const gest of [0, 1, 2]) {
+    // ——— treść wierszy i ich wysokość ———
+    for (const q of liscie) { const cel = q.fl.has('nerw') ? null : q.cel, t = cel || q.napis; q.t1 = naWiersze(t, q.ukryte ? zn + 8 : zn); const d = q.ukryte || gest > 1 ? null : cel ? (cel === q.napis ? null : q.napis) : (q.zap && kilka(q.zap, zn + 8)) || (q.mies && kilka(q.mies, zn + 8)); q.t2 = d && d.length <= zn + 10 ? d : null; q.t3 = !q.ukryte && !gest && !q.t2 && q.la && q.la.length <= zn + 8 && !(pole?.tel && liscie.length > 9) ? q.la : null; q.kl = q.ukryte ? 'nap-m ciemny' : 'nap'; q.tresc = q.t1.length * (q.ukryte ? 15 : 16) + (q.t2 || q.t3 ? 15 : 0); }
+    const L = [], zbierz = w => { if (!w.gal.length) { L.push(w); return; } if (w.glowka) L.push(w.wiersz = { gl: w, tresc: 21 }); w.bloki.forEach(zbierz); }; zbierz(pien); const n = L.length, tr = suma(L, q => q.tresc), brzeg = waski ? 14 : 48;
+    // ——— skala: px na jednostkę (wąski ekran) albo wielkość kartki ———
+    const maly = !waski && tr + n * 14 < 330; let k = 1, pw = maly ? 1120 : 1280, ph = maly ? 700 : 800, gora = waski ? 12 : 112, odst; if (waski) { k = og(pole.h / (tr + n * 20 + gora + brzeg), .8, pole.tel ? .96 : 1.2); ph = pole.h / k; pw = pole.w / k; } odst = (ph - gora - brzeg - tr) / n; if (odst < 5 && gest < 2) continue; if (odst < 4) { ph += (4 - odst) * n; odst = 4; } const g = Math.min(odst, waski ? 34 : 30), wolne = ph - gora - brzeg - tr - n * g; let y = gora + wolne / 2; for (const q of L) { q.y = y + (q.tresc + g) / 2; y += q.tresc + g; }
+    const yPnia = w => { if (!w.gal.length) return w.y; w.gal.forEach(yPnia); if (!w.id) return w.y = w.gal[0].y; if (w.sr) return w.y = w.sr.y; const ost = q => { while (q.gal.length) q = q.bloki.at(-1); return q.y; }, pie = q => { while (q.gal.length) q = q.bloki[0]; return q.y; }, a = w.G.length ? ost(w.G.at(-1)) : null, b = w.P.length ? pie(w.P[0]) : null; return w.y = a != null && b != null ? (a + b) / 2 : a != null ? a + 34 : b - 34; }; yPnia(pien);
+    // ——— w poziomie: napis pnia, potem miejsca i odejścia po kolei; s – ile luzu ———
+    const szK = 8 + Math.max(...liscie.map(q => Math.max(...q.t1.map(t => mi.m(t, q.kl)), mi.m(q.t2, 'nap-m'), mi.m(q.t3, 'nap-la'))), ...L.filter(q => q.gl).map(q => mi.m(q.gl.napis, 'nap') - 22)), prawy = waski ? 12 : 40, rurka = P.length === 1 && !wielu && !'jzsk'.includes(P[0].ro), X0 = waski ? (wielu ? 108 : P.length ? (rurka ? 30 : 42) : 14) : wielu ? 218 : rurka ? 78 : P.length ? 122 : 48; let KON = waski ? pw - prawy - szK - 28 : og(pw - prawy - szK - 32, pw * .6, pw * .79);
+    const luk = (dy, s) => (waski ? og(.34 * Math.abs(dy), 34, 110) * (.7 + .3 * Math.min(1, s)) : og(.5 * Math.abs(dy), 58, 215) * (.62 + .38 * Math.min(1, s))), pol = q => Math.max(...naWiersze(q.napis, 18).map(t => mi.m(t, 'nap-m ciemny'))) / 2, m1 = waski ? .5 : 1, R0 = pole?.tel ? 13 : 20;
+    const rozstaw = (w, x, s) => {
+      w.x = x; if (!w.id) return Math.max(...w.gal.map(q => rozstaw(q, x, s))); if (!w.gal.length) { let z = x + 16 * m1; for (const q of w.miejsca) { const h = (waski ? 6 : pol(q)) + 8; q.x = z + h; q.str = w.b < 0 ? -1 : 1; z = q.x + h; } return z; }
+      if (waski) {
+        let p = x + (w.ro === 'z' ? 14 : 2); for (const q of w.miejsca.filter(q => w.dz.indexOf(q) < w.dz.indexOf(w.gal[0]) || w.gal.length === 1)) { q.x = p + 9; q.str = 1; p = q.x + (q.kula ? 22 : 9); } const tor = { [-1]: p, 1: p }, L = []; let maks = 0; const reszta = w.miejsca.filter(q => q.x == null || q.przebieg !== s);
+        for (const q of w.gal) if (q.b) { const th = q.ile * skok, r = og(.5 * Math.abs(q.y - w.y), 3, R0), xl = tor[q.b] + r + th / 2 + 3 * s; q.xd = xl - r; q.tor = Math.abs(q.y - w.y) > 2 * r + 4 ? xl : null; q.r = r; tor[q.b] = xl + th / 2 + 3 - r; L.push(q); maks = Math.max(maks, rozstaw(q, xl + r + 3, s)); }
+        for (const q of w.miejsca) if (!(q.x >= x)) { q.x = Math.max(tor[-1], tor[1]) + 4; q.str = 1; } if (w.sr) { w.sr.xd = Math.max(p, tor[-1] + 4, tor[1] + 4); w.sr.tor = null; maks = Math.max(maks, rozstaw(w.sr, w.sr.xd + 8, s)); } void L; void reszta; return Math.max(maks, tor[-1] + R0, tor[1] + R0);
+      }
+      let p = x + (w.ro === 'z' ? 18 : 0) + (w.glowka || waski ? 8 : mi.m(w.napis, 'nap') + 20 + 14 * s), maks = 0; const ost = { [-1]: -1e9, 1: -1e9 }, zaj = { [-1]: p - 6, 1: x };
+      for (const q of w.dz) if (q.ro === 'm') { const h = waski ? 8 : pol(q) + 8, g1 = Math.max(ost[-1] + h + 40, zaj[-1] + h), d1 = Math.max(ost[1] + h + 40, zaj[1] + h), str = d1 <= Math.max(g1, p) + 6 ? 1 : -1; q.x = Math.max(p + 20 * s * m1, waski ? 0 : str > 0 ? d1 : g1); q.str = str; if (!waski) zaj[str] = q.x + h + 6; p = q.x + (q.kula ? 30 + 16 * m1 : 16); } else { const b = q.b; q.xd = b ? Math.max(p + 34 * s * m1, zaj[b] - 12) : p + 24 * s * m1; if (b) ost[b] = q.xd; p = q.xd; const dalej = b || Math.abs(q.y - w.y) > 6 ? q.xd + luk(q.y - w.y, s) : q.xd + 12; maks = Math.max(maks, rozstaw(q, dalej, s)); }
+      return Math.max(maks, p);
+    };
+    const kon = waski ? 14 : 30; let a = waski ? .1 : .3, b = 2.6; if (rozstaw(pien, X0, a) > KON - kon) { const s0 = waski ? .1 : .45, brak = rozstaw(pien, X0, s0) - (KON - kon); if (brak > 0) { pw += brak; KON += brak; if (waski) ph = Math.max(ph, pw * pole.h / pole.w); } a = s0; } for (let i = 0; i < 22; i++) { const s = (a + b) / 2; if (rozstaw(pien, X0, s) <= KON - kon) a = s; else b = s; } rozstaw(pien, X0, a);
+    U = { pw, ph, KON, X0, L, waski, wielu, rurka, szer, skok, pol, gest }; break;
+  }
+  // ——— odcinki i nici ———
+  const O = {}, N = [], { KON } = U, kol = []; const wKol = w => (w.gal.length ? w.bloki.forEach(wKol) : w.nici.forEach(([, n], j) => { for (let i = 0; i < n; i++) kol.push(`${w.id}~${j}${i}`); })); wKol(pien);
+  const prowadz = (w, trasa) => {
+    if (!w.id) { w.gal.forEach(q => prowadz(q, trasa)); return; } if (!w.gal.length) { w.odc = [[w.id, w.x, KON, w.y]]; O[w.id] = { os: [[w.x, w.y], [KON, w.y]], kol, cel: w.id, os3d: w.id, sila: .45 }; w.nici.forEach(([ton, n], j) => { for (let i = 0; i < n; i++) N.push({ id: `${w.id}~${j}${i}`, skr: w.id, cel: w.id, ton, war: 1, droga: [...trasa, w.id] }); }); return; }
+    let { x, y } = w, tr = trasa; w.odc = []; (waski ? w.gal.slice().sort((a, b) => (a === w.sr) - (b === w.sr) || a.xd - b.xd) : w.gal).forEach((q, i) => { const id = `${w.id}:${i}`, xb = Math.max(x + 6, q.xd); O[id] = { os: [[x, y], [xb, y]], kol, cel: w.id, os3d: w.id, sila: .45 }; w.odc.push([id, x, xb, y]); tr = [...tr, id]; let dalej = tr; if (q.tor) { const ip = `${q.id}|`, kr = Math.sign(q.y - w.y); O[ip] = { os: [[q.tor, w.y + kr * q.r], [q.tor, q.y - kr * q.r]], kol, cel: q.id, os3d: q.id, sila: .5 }; dalej = [...tr, ip]; } prowadz(q, dalej); y += -q.b * q.ile * skok / 2; x = q.xd + 8; });
+  }; prowadz(pien, []);
+  // kilka początków: nici rozdzielają się między nie według rodzaju włókien
+  const LEWA = waski ? 26 : 100; if (P[0]) P[0].y = pien.y; if (wielu) { P.forEach((q, i) => { O['pocz' + i] = { os: [[LEWA, 0], [LEWA + (waski ? 18 : 34), 0]], kol, cel: q.id, os3d: q.id }; }); const razem = N.slice().sort((a, b) => kol.indexOf(a.id) - kol.indexOf(b.id)); razem.forEach(n => { const k = Object.keys(TON).find(q => TON[q] === n.ton), pas = P.map((q, j) => [q, j]).filter(([q]) => !q.w.length || q.w.includes(k)), L = pas.length ? pas : P.map((q, j) => [q, j]), tej = razem.filter(z => z.ton === n.ton); n.droga.unshift('pocz' + L[Math.min(L.length - 1, Math.floor(tej.indexOf(n) / tej.length * L.length))][1]); });
+    const gr = P.map((_, i) => N.filter(n => n.droga[0] === 'pocz' + i).length * skok), kr = waski ? 11 : 18, od = P.map((q, i) => Math.max(kr, gr[i] / 2) + (waski ? 14 : 24) + naWiersze(q.napis, 17).length * 16); let py = og(pien.y - suma(P, q => { const i = P.indexOf(q); return i ? Math.max(kr, gr[i] / 2) + od[i - 1] : 0; }) / 2, waski ? 30 : 112 + od[0] - 24, 1e4); P.forEach((q, i) => { if (i) py += od[i - 1] + Math.max(kr, gr[i] / 2); q.y = py; q.gr = gr[i] / 2; const id = 'pocz' + i; if (gr[i]) for (const p of O[id].os) p[1] = py; else delete O[id]; }); }
+  U.nici = { szer, przerwa: skok - szer, krok: 5, odcinki: O, nici: N, styl: nacz ? 'naczynie' : null }; void W; return U;
+}
+
+/** rozmijanie napisów: z kilku miejsc wygrywa to, w którym napis nie leży na niciach, na innym napisie ani poza kartką */
+function ustawNapisy(M, U, mi) {
+  const { W, P } = M, S = new Nici({ ...U.nici, nici: U.nici.nici.map(n => ({ ...n })), odcinki: Object.fromEntries(Object.entries(U.nici.odcinki).map(([k, q]) => [k, { ...q }])) }), PKT = S.o.nici.flatMap(n => n.P.filter((_, i) => i % 2 === 0)), ZAJ = [], brak = []; U.gr = id => (S.o.odcinki[id]?.szer || 0) / 2;
+  const tlok = b => Math.min(40, suma(PKT, p => (p[0] > b[0] && p[0] < b[2] && p[1] > b[1] - 3 && p[1] < b[3] + 3 ? 1 : 0))) + suma(ZAJ, c => (b[0] < c[2] + 3 && b[2] > c[0] - 3 && b[1] < c[3] + 2 && b[3] > c[1] - 2 ? 60 : 0)) + (b[0] < 4 || b[2] > U.pw - 4 || b[3] > U.ph - 4 || b[1] < 2 ? 200 : 0), wybierz = (K, zapisz = true) => { let naj = null; for (const [box, kara, dane] of K) { const c = tlok(box); if (!naj || c * 10 + kara < naj.c) naj = { c: c * 10 + kara, zle: c, box, ...dane }; if (!c) break; } if (zapisz && naj.zle < 60) ZAJ.push(naj.box); return naj; };
+  for (const q of U.L) ZAJ.push([U.KON - 6, q.y - q.tresc / 2, U.pw, q.y + q.tresc / 2]);
+  P.forEach((q, i) => { const id = U.nici.odcinki['pocz' + i] ? 'pocz' + i : M.pien.id ? M.pien.odc[0][0] : null, kula = 'jzsk'.includes(q.ro) || !q.ro, r = U.waski ? (U.wielu ? 10 : 13) : U.wielu ? 18 : 26, L = naWiersze(q.napis, 17), sz = Math.max(...L.map(t => mi.m(t, 'nap-m ciemny'))), x = U.waski ? (kula ? 20 : 34) : U.wielu ? 94 : 88, gr = q.gr ?? (id ? U.gr(id) : 0), K = [], hy = L.length * 15; for (const [xs, kara] of [[Math.max(kula ? x : 30 + sz / 2, 8 + sz / 2), 0], [8 + sz / 2, 1]]) for (const s of kula ? [1, -1] : [-1, 1]) for (const d of [0, 10, 22]) { const y0 = kula ? (s > 0 ? q.y + Math.max(r, gr) + 7 + d : q.y - Math.max(r, gr) - 9 - hy - d) : s < 0 ? q.y - (U.waski ? 66 : 136) - hy - d : q.y + (U.waski ? 56 : 120) + d; K.push([[xs - sz / 2, y0, xs + sz / 2, y0 + hy], kara + d * .1 + (s === 1 ? 0 : 2), { x: xs, y: y0 + 12 }]); } q.et = { ...wybierz(K), L, kula, r, x0: x, id }; });
+  for (const w of W) {
+    if (w.gal.length && !w.glowka && !(U.waski && w === M.pien)) { const [id, , , yy] = w.odc[0], s = mi.m(w.napis, 'nap'), x0 = w.x + (w.ro === 'z' ? 26 : 10) + s / 2, gr = U.gr(id), K = []; for (const b of [-1, 1]) for (const dx of [0, 12, -10, 26, 44, 66]) { const y0 = b < 0 ? yy - gr - 21 : yy + gr + 7; K.push([[x0 + dx - s / 2, y0, x0 + dx + s / 2, y0 + 15], dx * .2 + (b > 0 ? 4 : 0), { x: x0 + dx, y: y0 + 12 }]); } w.et = wybierz(K); if (w.et.zle && w !== M.pien) brak.push(w); }
+    for (const q of w.miejsca) { const o1 = w.odc.find(z => q.x <= z[2]) || w.odc.at(-1), [id, xa, xb, yy] = o1, gr = U.gr(id) || 8, L = naWiersze(q.napis, 18), h = U.pol(q), hy = L.length * 15, K = []; for (const str of [q.str, -q.str]) for (const dx of [0, 14, -14, 30, -30, 48, -48, 70]) for (const d of [0, 14]) { const y0 = str > 0 ? yy + gr + 14 + d : yy - gr - 12 - hy - d; K.push([[q.x + dx - h, y0, q.x + dx + h, y0 + hy], Math.abs(dx) * .2 + d * .3 + (str === q.str ? 0 : 3), { x: q.x + dx, y: y0 + 12 }]); } q.et = { ...wybierz(K), L, id, t: (q.x - xa) / Math.max(1, xb - xa), gr, yy }; if (q.et.zle) q.ukryte = true; }
+  }
+  return brak;
+}
+
+export function rysujDrzewo(R, o, pole = null) {
+  const M = model(R, o), mi = miarka(R); if (pole) for (const w of M.W) if (w.gal.length && w !== M.pien) w.glowka = 1; let U; for (let i = 0; i < 7; i++) {
+    U = uklad(M, o, mi, pole);
+    // za szeroko, żeby litery były czytelne: nazwy najgłębszych pni idą do kolumny nazw, a na wąskim ekranie nazwy łamią się wcześniej
+    if (i < 5 && !pole && U.pw > 1370) { const K = M.W.filter(w => w.gal.length && w !== M.pien && !w.glowka), g = Math.max(...K.map(w => w.gleb)); if (K.length) { K.filter(w => w.gleb === g).forEach(w => { w.glowka = 1; }); continue; } } if (i < 5 && pole && pole.w / U.pw < (pole.tel ? .85 : .95) && (M.wezej || 0) < 8) { M.wezej = (M.wezej || 0) + 4; continue; }
+    const brak = ustawNapisy(M, U, mi); if (!brak.length) break; brak.forEach(w => { w.glowka = 1; });
+  }
+  const { nacz, W, P, liscie } = M, { KON } = U; if (U.pw !== 1280 || U.ph !== 800) { R.pole = [0, 0, Math.ceil(U.pw), Math.ceil(U.ph)]; R.svg.setAttribute('viewBox', R.pole.join(' ')); } R.nici(U.nici);
+  for (const q of P) { const { L, kula, r, x0, id, x, y, zle } = q.et, a1 = { cel: q.id, odcinek: id }; if (kula) R.zwoj(x0, q.y, r, !nacz && q.w.length === 1 ? KULA[q.w[0]] : 'zwoj', { ...a1, w: 'spod' }); else { const d = U.waski ? .5 : 1, xs = x0 - (U.waski ? 8 : 24) - 12 * d, wyg = `M${xs - 14 * d} ${q.y - 112 * d}C${xs + 8 * d} ${q.y - 50 * d} ${xs + 8 * d} ${q.y + 50 * d} ${xs - 14 * d} ${q.y + 112 * d}`; if (nacz) for (const [sz, c] of [[31 * d, 'nb'], [28 * d, 'ns']]) R.el('path', { d: wyg, 'stroke-width': sz, class: c }, R.el('g', { class: `nic ton-${nacz}` }, R.cel(q.id, { odcinek: id, w: 'spod' }))); else R.rurka(wyg, { ...a1, w: 'spod', szer: 17 * (U.waski ? .7 : 1) }); } R.napis(x, y, 'nap-m ciemny', L, { ...a1, kot: 'middle', wys: 15, obrys: true, poziom: zle ? 3 : 1 }); }
+  for (const w of W) {
+    if (w.gal.length) { const id = w.odc[0][0]; if (w.ro === 'z') R.zwoj(w.x + 4, w.y, og(w.ile * U.skok * .62, 9, 24), w.w.length === 1 ? KULA[w.w[0]] : 'zwoj', { cel: w.id, odcinek: id }); if (w.glowka) R.napis(KON + (nacz ? 0 : 8), w.wiersz.y + 5, 'nap nap-gl', w.napis, { cel: w.id, odcinek: id }); else if (w.et) R.napis(w.et.x, w.et.y, 'nap', w.napis, { cel: w.id, odcinek: id, kot: 'middle', obrys: true, poziom: w.et.zle ? 3 : w.ukryte ? 2 : 1 }); }
+    for (const q of w.miejsca) { const { id, t, gr, yy, L, x, y } = q.et; if (q.kula) R.zwoj(q.x, yy, og(gr + 4, 9, 24), q.w.length === 1 ? KULA[q.w[0]] : 'zwoj', { cel: q.id, odcinek: id }); else if (!nacz) R.otwor(id, og(t, 0, 1), { cel: q.id }); else R.zwiaz(q.id, { odcinek: id }); R.napis(x, y, 'nap-m ciemny', L, { cel: q.id, odcinek: q.kula ? id : null, kot: 'middle', wys: 15, obrys: true, poziom: q.et.zle ? 3 : q.ukryte ? 2 : 1 }); }
+  }
+  for (const q of liscie) {
+    const k = new Set(q.w), znak = nacz ? null : [...q.fl].find(x => ['miesien', 'skora', 'gruczol', 'staw', 'zwoj'].includes(x)) || (q.fl.has('nerw') ? 'krazek' : /stawow/.test(q.pelna) ? 'staw' : k.size === 1 && k.has('r') ? 'miesien' : /gruczo|ślin/.test([...q.t1, q.t2, q.pelna].join(' ')) && (k.has('p') || k.has('w')) ? 'gruczol' : ['s', 'z'].includes(q.ro) ? 'zwoj' : k.size && [...k].every(x => x === 'c' || x === 's') ? 'skora' : 'krazek'), a1 = { cel: q.id, odcinek: q.id, poziom: q.ukryte ? 2 : 1, wys: q.ukryte ? 15 : 16 }, dol = q.t2 || q.t3, w1 = q.ukryte ? 15 : 16, y0 = q.y - q.tresc / 2 + 12, x = KON + (nacz ? 12 : 34);
+    if (znak) R.koniec(q.id, { odcinek: q.id, znak, skala: znak === 'zwoj' ? 9 : undefined }); R.napis(x, y0, q.kl, q.t1, a1); if (dol) R.napis(x, y0 + q.t1.length * w1 - 1, q.t2 ? 'nap-m' : 'nap-la', dol, a1);
+  }
+  if (nacz) strzalki(R, W, nacz === 'zyl' ? -1 : 1, U.szer); mi.koniec();
+}
+/** groty: dokąd płynie krew – na końcach tętnic, a w żyłach tuż przed ujściem do pnia */
+function strzalki(R, W, kier, szer) {
+  for (const w of W) { const [id, xa, xb] = w.odc[0]; if (kier > 0 ? w.gal.length : !w.gleb) continue; const S = R.zestaw(id), m = S.punkt(id, kier > 0 ? 1 : og(22 / Math.max(1, xb - xa), 0, .5)), g = og(S.o.odcinki[id].n * szer * .5 + 3.4, 4.6, 11); R.el('path', { d: `M${-g * .9 * kier} ${-g}L${g * .9 * kier} 0L${-g * .9 * kier} ${g}Z`, transform: `translate(${m.x} ${m.y}) rotate(${m.k})`, class: 'grot' }, R.cel(w.id, { odcinek: id, w: 'wierzch' })); }
+}

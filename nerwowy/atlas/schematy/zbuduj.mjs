@@ -4,7 +4,7 @@
 //   node zbuduj.mjs wszystko                wspólny wynik: wyjscie/ (tylko osoba scalająca partię)
 // Zepsuty plik innego autora nie przeszkadza: przy jednym schemacie w ogóle nie jest czytany, przy „wszystko” zostaje pominięty i wypisany.
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { pathToFileURL } from 'node:url';
-import { TU, ATLAS, rejestry, sceny, daneSchematu, esbuild, przegladarka, rozbij } from './dane.mjs';
+import { TU, ATLAS, rejestry, sceny, trybySceny, daneSchematu, esbuild, przegladarka, rozbij } from './dane.mjs';
 
 const LIMIT_PACZKI = 170 * 1024, NAJWIECEJ_PACZEK = 34;                     // strona ma limit plików: na schematy przypada najwyżej 40 (UMOWA, p. 1)
 const kb = n => (n / 1024).toFixed(1), gz = b => zlib.gzipSync(b, { level: 9 }).length;
@@ -13,7 +13,7 @@ const wspolne = { bundle: true, minify: true, format: 'iife', target: ['es2020',
 const zRdzenia = { name: 'rdzen', setup(b) { b.onResolve({ filter: /rdzen\/klocki\.js$/ }, () => ({ path: 'klocki', namespace: 'rdzen' })); b.onLoad({ filter: /.*/, namespace: 'rdzen' }, () => ({ contents: 'module.exports=self.AtlasSchematy.klocki', loader: 'js' })); } };
 export const bladBudowania = e => (e.errors?.length ? e.errors.map(x => `${x.location ? path.relative(TU, path.resolve(x.location.file)) + ':' + x.location.line + ' ' : ''}${x.text}`).join('\n') : e.message);
 
-/** plik schematu: identyfikator z s/, albo ścieżka (np. wzory/drzewko.js) */
+/** plik schematu: identyfikator z s/, albo ścieżka (np. _robocze/s-proba.js) */
 export function plik(x) { const p = x.endsWith('.js') ? path.resolve(x) : path.join(TU, 's', x + '.js'); if (!fs.existsSync(p)) throw new Error(`Nie ma pliku ${path.relative(process.cwd(), p)}.`); return p; }
 async function paczka(es, nazwa, P) {
   const imp = P.map((q, i) => `import s${i} from ${JSON.stringify(q.plik)};`).join('\n'), lista = P.map((q, i) => `{...s${i},dane:${JSON.stringify(q.dane)}}`).join(',');
@@ -21,7 +21,7 @@ async function paczka(es, nazwa, P) {
 }
 /** opis schematu odczytany z jego pliku (bez przeglądarki): rodzina, tytuły, temat */
 async function opis(es, p) {
-  const r = await es.build({ ...wspolne, minify: false, format: 'esm', stdin: { contents: `import s from ${JSON.stringify(p)}; export default { id: s.id, rodzina: s.rodzina, tytul: s.tytul, la: s.la ?? null, temat: s.temat || [], bez: s.bez || null };`, resolveDir: TU, loader: 'js' }, write: false, platform: 'node' });
+  const r = await es.build({ ...wspolne, minify: false, format: 'esm', stdin: { contents: `import s from ${JSON.stringify(p)}; export default { id: s.id, rodzina: s.rodzina, tytul: s.tytul, la: s.la ?? null, temat: s.temat || [], bez: s.bez || null, idy: s.idy || null };`, resolveDir: TU, loader: 'js' }, write: false, platform: 'node' });
   return (await import('data:text/javascript;base64,' + Buffer.from(r.outputFiles[0].contents).toString('base64'))).default;
 }
 
@@ -30,7 +30,7 @@ function tekstSpisu(L) { const N = [...new Set(L.flatMap(s => s.cele))].sort(), 
 
 export async function zbuduj(lista, wyj, { wszystko = false, podglad = !wszystko, cicho = false } = {}) {
   const es = esbuild(), SC = sceny(), log = cicho ? () => {} : console.log, odrzucone = []; let S = [];
-  for (const x of lista) try { const p = plik(x), o = await opis(es, p), sc = SC.get(o.id); if (path.dirname(p) === path.join(TU, 's') && path.basename(p, '.js') !== o.id) throw new Error(`plik nazywa się inaczej niż schemat (id: ${o.id})`); S.push({ ...o, plik: p, sc, dane: daneSchematu(sc, o.temat), wzor: !sc }); } catch (e) { odrzucone.push([x, bladBudowania(e)]); }
+  for (const x of lista) try { const p = plik(x), o = await opis(es, p), sc = SC.get(o.id); if (path.dirname(p) === path.join(TU, 's') && path.basename(p, '.js') !== o.id) throw new Error(`plik nazywa się inaczej niż schemat (id: ${o.id})`); S.push({ ...o, plik: p, sc, dane: daneSchematu(sc, o.temat, o.idy), wzor: !sc }); } catch (e) { odrzucone.push([x, bladBudowania(e)]); }
   if (!S.length) throw new Error('Nie ma czego zbudować.\n' + odrzucone.map(q => q.join(': ')).join('\n'));
   fs.rmSync(wyj, { recursive: true, force: true }); fs.mkdirSync(wyj, { recursive: true });
   // rdzeń i style; miniatura w spisie nie leży w .an-schemat, więc te same reguły obowiązują też w .sch-mini
@@ -43,7 +43,7 @@ export async function zbuduj(lista, wyj, { wszystko = false, podglad = !wszystko
   const nr = {}; for (const q of P) { const ile = P.filter(x => x.swiat === q.swiat).length; q.nazwa = `r-${q.swiat}` + (ile > 1 ? '-' + (nr[q.swiat] = (nr[q.swiat] || 0) + 1) : ''); W[q.nazwa + '.js'] = await paczka(es, q.nazwa, q.L); for (const s of q.L) s.paczka = q.nazwa; }
   for (const f in W) fs.writeFileSync(path.join(wyj, f), W[f]);
   // co da się wybrać na gotowym rysunku – pytamy sam rysunek
-  const spis = S.map(s => ({ id: s.id, tytul: s.tytul, la: s.la, grupa: s.sc?.grupa || 'Wzory', kolej: s.sc?.kolej ?? 990000, forma: s.rodzina, tryb: s.sc?.tryb || 'uklad', okolice: s.sc?.okolice || [], temat: s.temat, cele: [], p: s.paczka })), zapisz = L => fs.writeFileSync(path.join(wyj, 'spis.js'), tekstSpisu(L)); zapisz(spis);
+  const spis = S.map(s => ({ id: s.id, tytul: s.tytul, la: s.la, grupa: s.sc?.grupa || 'Wzory', kolej: s.sc?.kolej ?? 990000, forma: s.rodzina, tryb: s.sc?.tryb || 'uklad', tryby: trybySceny(s.sc).length > 1 ? trybySceny(s.sc) : undefined, okolice: s.sc?.okolice || [], temat: s.temat, cele: [], p: s.paczka })), zapisz = L => fs.writeFileSync(path.join(wyj, 'spis.js'), tekstSpisu(L)); zapisz(spis);
   const b = await przegladarka().launch(), str = await b.newPage({ viewport: { width: 1280, height: 800 } }); fs.writeFileSync(path.join(wyj, '_cele.html'), `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="schematy.css"><body><div class="an"><div class="an-schemat" id="k" style="position:relative;width:1280px;height:800px"></div></div><script src="spis.js"></script><script src="schematy.js"></script>`);
   await str.goto(pathToFileURL(path.join(wyj, '_cele.html')).href);
   for (const q of spis) { const sc = SC.get(q.id), r = await str.evaluate(async ([id, lista]) => { const el = document.getElementById('k'), ekran = { urz: 'tablet', w: 1280, h: 800, pion: false, karta: null, wolne: { x: 0, y: 84, w: 1280, h: 716 } }; try { const s = await AtlasSchematy.otworz(el, { id, ekran, ruch: false, P: {} }), W = s.cele(); for (const x of lista) if (!W.includes(x) && s.jest(x)) W.push(x); s.zwolnij(); return { cele: W }; } catch (e) { return { blad: String(e.message || e).slice(0, 300) }; } }, [q.id, sc?.struktury || []]); if (r.blad) { odrzucone.push([q.id, 'nie rysuje się: ' + r.blad]); q.zly = 1; } else q.cele = r.cele; }
@@ -63,6 +63,6 @@ function zrobPodglad(es, wyj, spis, SC) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const A = process.argv.slice(2), i = A.indexOf('--do'), doo = i >= 0 ? A.splice(i, 2)[1] : null, wszystko = A[0] === 'wszystko'; if (!A.length) { console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 5).join('\n')); process.exit(1); }
-  const lista = wszystko ? fs.readdirSync(path.join(TU, 's')).filter(f => f.endsWith('.js')).map(f => f.slice(0, -3)) : A, wyj = path.resolve(doo || (wszystko ? path.join(TU, 'wyjscie') : path.join(TU, '_robocze', path.basename(A[0], '.js'))));
+  const lista = wszystko ? fs.readdirSync(path.join(TU, 's')).filter(f => f.endsWith('.js') && !/^\/\/ SZKIC/.test(fs.readFileSync(path.join(TU, 's', f), 'utf8'))).map(f => f.slice(0, -3)) : A, wyj = path.resolve(doo || (wszystko ? path.join(TU, 'wyjscie') : path.join(TU, '_robocze', path.basename(A[0], '.js'))));
   try { const r = await zbuduj(lista, wyj, { wszystko, podglad: !wszystko || !!doo }); console.log(wszystko && !doo ? `wspólny wynik: ${wyj}` : `podgląd: ${wyj}/index.html`); process.exit(r.odrzucone.length ? 1 : 0); } catch (e) { console.error(bladBudowania(e)); process.exit(1); }
 }

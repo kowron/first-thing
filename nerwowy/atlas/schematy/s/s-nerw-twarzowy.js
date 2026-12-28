@@ -1,6 +1,6 @@
 // Nerw twarzowy (VII), prawy, widok z boku. Bochenek, t. V, s. 212–220; do porównania ryc. 107–109 (s. 213–216).
 // Pień to trzy rodzaje nici: ruch (malina), czucie i smak (chaber), przywspółczulne (pomarańcz). Widać, które włókna odchodzą w której gałęzi i co zostaje.
-import { schemat } from '../rdzen/klocki.js';
+import { schemat, waskieDrzewko } from '../rdzen/klocki.js';
 
 const VII = '-nerwu-twarzowego', SKAL = 'nerw-skalisty-wiekszy', STRUNA = 'struna-bebenkowa', DWUB = 'galaz-dwubrzuscowa', RYLC = 'galaz-rylcowo-gnykowa';
 const ID = { skal: SKAL, struna: STRUNA, strzem: 'nerw-strzemiaczkowy', skron: 'galezie-skroniowe' + VII, jarz: 'galezie-jarzmowe' + VII, polic: 'galezie-policzkowe' + VII, brzez: 'galaz-brzezna-zuchwy', szyi: 'galaz-szyi', dwub: DWUB, rylc: RYLC, uszny: 'nerw-uszny-tylny' }, TWARZ = ['skron', 'jarz', 'polic', 'brzez', 'szyi'].map(k => ID[k]);
@@ -42,8 +42,37 @@ function odcinki() {
 }
 const KOSC = 'M376 158C402 114 490 92 582 102C664 110 726 132 736 192C744 240 734 300 738 356C742 420 726 468 670 498C624 522 580 528 554 552C538 570 476 570 460 548C436 516 418 470 400 420C374 350 348 220 376 158Z', KANAL = ['pw', 'gen', 'zst1', 'zst2', 'zst3', 'otw'];
 
+// telefon i tablet w pionie: ten sam nerw ułożony z danych
+const PION = waskieDrzewko(`
+  < jadro-nerwu-twarzowego
+  < jadro-slinowe-gorne [p1]
+  < jadro-pasma-samotnego [c1 s1]
+  nerw-twarzowy
+    przewod-sluchowy-wewnetrzny
+    zwoj-kolanka
+    nerw-skalisty-wiekszy [^ 1]
+      zwoj-skrzydlowo-podniebienny > gruczoł łzowy, gruczoły nosa i podniebienia [p2 gruczol 1]
+    nerw-strzemiaczkowy [^ 1 r1]
+    struna-bebenkowa [^ 1]
+      zwoj-podzuchwowy > ślinianki podżuchwowa i podjęzykowa [p2 gruczol 1]
+      nerw-jezykowy > smak: przednie 2/3 języka [s1 skora 1]
+    otwor-rylcowo-sutkowy
+    nerw-uszny-tylny [v 1 r1]
+    galaz-dwubrzuscowa [v 1 r1]
+    splot-przyuszniczy [pien]
+      galezie-skroniowe-nerwu-twarzowego [1]
+      galezie-jarzmowe-nerwu-twarzowego [1]
+      galezie-policzkowe-nerwu-twarzowego [1]
+      galaz-brzezna-zuchwy [1]
+      galaz-szyi [1]`);
 export default schemat({
-  id: 's-nerw-twarzowy', rodzina: 'drzewko', tytul: 'Nerw twarzowy', la: 'nervus facialis (VII)', temat: ['nerw-twarzowy'], umie: ['przetnij'],
+  ...PION, id: 's-nerw-twarzowy', rodzina: 'drzewko', tytul: 'Nerw twarzowy', la: 'nervus facialis (VII)', temat: ['nerw-twarzowy'], umie: ['przetnij'],
+  // czego nie ma na wąskim rysunku i co wtedy świeci zamiast tego
+  naWaskim: {
+    'nerw-posredni': 'jadro-slinowe-gorne jadro-pasma-samotnego', 'jadro-nerwu-odwodzacego': 'jadro-nerwu-twarzowego', 'kolano-nerwu-twarzowego': 'jadro-nerwu-twarzowego', 'kat-mozdzkowo-mostowy': 'przewod-sluchowy-wewnetrzny', 'pole-nerwu-twarzowego': 'przewod-sluchowy-wewnetrzny', 'kanal-nerwu-twarzowego': 'zwoj-kolanka', 'kolanko-nerwu-twarzowego': 'zwoj-kolanka', 'galaz-laczaca-nerwu-twarzowego-ze-splotem-bebenkowym': 'zwoj-kolanka',
+    'rozwor-kanalu-nerwu-skalistego-wiekszego': 'nerw-skalisty-wiekszy', 'bruzda-nerwu-skalistego-wiekszego': 'nerw-skalisty-wiekszy', 'otwor-poszarpany': 'nerw-skalisty-wiekszy', 'nerw-skalisty-gleboki': 'nerw-skalisty-wiekszy', 'szczelina-skalisto-bebenkowa': 'struna-bebenkowa', 'galaz-uszna-nerwu-usznego-tylnego': 'nerw-uszny-tylny', 'galaz-potyliczna-nerwu-usznego-tylnego': 'nerw-uszny-tylny', 'galaz-rylcowo-gnykowa': 'galaz-dwubrzuscowa',
+    'galaz-gorna-splotu-przyuszniczego': 'galezie-skroniowe-nerwu-twarzowego galezie-jarzmowe-nerwu-twarzowego galezie-policzkowe-nerwu-twarzowego', 'galaz-dolna-splotu-przyuszniczego': 'galaz-brzezna-zuchwy galaz-szyi', 'petla-szyjna-powierzchowna': 'galaz-szyi',
+  },
   rysuj(R) {
     R.nici({ szer: 4.1, przerwa: .25, krok: 4, odcinki: odcinki(), nici: nici() });
     // tło: most (prawa połowa, linia pośrodkowa z lewej), kość skroniowa z wyżłobionym kanałem i jamą bębenkową, ślinianka przyuszna, n. językowy

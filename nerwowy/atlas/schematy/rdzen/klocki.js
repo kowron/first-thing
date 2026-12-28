@@ -1,12 +1,10 @@
 // KLOCKI – jedyny plik, z którego importują schematy, płytki i wspólne rysunki:  import { schemat, symetria, elipsa } from '../rdzen/klocki.js';
 export { el, krzywa, sciezka } from './nici.js';
-export { symetria, elipsa, zamk } from './plytki.js';
+export { symetria, elipsa, zamk, pas, pierscien } from './plytki.js';
 
-const RODZINY = ['splot', 'drzewko', 'droga', 'przekroj', 'tablica', 'mapa-skory', 'polaczenia', 'naczynia', 'porownanie', 'obieg', 'narzad'];
-/** opis schematu; sprawdza to, bez czego nie da się go pokazać */
-export function schemat(s) {
-  for (const p of ['id', 'rodzina', 'tytul']) if (!s[p]) throw new Error(`Schemat ${s.id || ''}: brakuje pola „${p}”.`);
-  if (!RODZINY.includes(s.rodzina)) throw new Error(`Schemat ${s.id}: nieznana rodzina „${s.rodzina}”. Są: ${RODZINY.join(', ')}.`);
-  if (!s.rysuj && !s.pietra && !s.przekroj) throw new Error(`Schemat ${s.id}: brakuje „rysuj”, „pietra” albo „przekroj”.`);
-  return s;
-}
+export { schemat } from './opis.js';
+export { drzewko, naczynia, waskieDrzewko } from './rodziny/drzewko.js';
+export { splot, waskiSplot } from './rodziny/splot.js';
+export { droga } from './rodziny/droga.js';
+export { polaczenia, obieg } from './rodziny/polaczenia.js';
+export { przekroj, narzad } from './rodziny/przekroj.js';

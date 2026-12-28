@@ -1,4 +1,4 @@
-// EKRAN – zachowanie każdego schematu: dotknięcie → wyciszenie reszty → karta, „Przetnij”, „Puść impuls”, wstęga na telefonie i tablecie w pionie.
+// EKRAN – zachowanie każdego schematu: dotknięcie → wyciszenie reszty → karta, „Przetnij”, „Puść impuls”, osobny układ na wąskie ekrany.
 // Ramę, kartę i przyciski robi powłoka (UMOWA_SCHEMATY.md); tutaj jest tylko rysunek i to, co się na nim dzieje.
 import { el, kl, doLamanej } from './nici.js';
 import { Kartka } from './kartka.js';
@@ -10,19 +10,23 @@ const wiersz = x => (!Array.isArray(x) ? { zdanie: x } : x.length > 6 ? { zdanie
 const PALEC = 24;                                                     // tyle px od palca szukamy najbliższej rzeczy (pole dotyku 48 px)
 const ZNAK = 30;                                                      // mały znak (kula, pierścień) łapie palec na co najmniej tylu px
 const GORA = 84;                                                      // górny pas kartki zajęty przez tytuł (WIZJA.md, p. 8: treść od y = 84)
-const PUSTE = 62;                                                     // tyle z góry rysunku odcinamy na wstędze, bo tytuł jest tam na pasku
 
 export class Ekran {
   constructor(host, o, spec) {
     this.host = host; this.o = o; this.P = o.P || {}; this.spec = spec; this.ruch = o.ruch !== false; this.wyb = null; this.tnie = false; this.czasy = new Set();
-    this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + ' dr-' + (spec.ton || spec.przekroj?.ton || 'ruch') + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
+    this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + ' dr-' + (spec.ton || spec.przekroj?.ton || 'ruch') + (spec.naczynie ? ' krew-' + spec.naczynie : '') + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
     this.nasluch = { click: e => this.klik(e), keydown: e => this.klawisz(e) }; for (const n in this.nasluch) this.w.addEventListener(n, this.nasluch[n]); this.zbuduj();
     if (o.ekran) this.rozmiar(o.ekran); this.przyciski(); if (o.wybrana) this.wybierz(o.wybrana);
   }
   zbuduj() { this.narysuj(this.ukladNa(this.o.ekran)); }
-  /** który rysunek pasuje do ekranu: zwykły (1280 × 800) albo osobny na pion, jeśli schemat go ma (pion: { pole, rysuj }) */
-  ukladNa(e) { const p = this.spec.pion; return e && p && this.czyWstega(e) ? { klucz: 'pion', pole: p.pole, rysuj: p.rysuj, pion: 1 } : { klucz: 'caly', rysuj: this.spec.rysuj }; }
-  narysuj(u) { this.uklad = u; this.pl.replaceChildren(); this.R = new Kartka(this.pl, this.spec, u.pole ? { pole: u.pole } : {}); this.R.P = this.P; u.rysuj.call(this.spec, this.R); }
+  /** który rysunek pasuje do ekranu: zwykły (1280 × 800) albo liczony na wąski ekran (waski(R, { w, h, tel }) – tyle px ma na całość; pion: { pole, rysuj } – narysowany ręcznie) */
+  ukladNa(e) {
+    const s = this.spec, p = s.pion; if (!e || !this.czyWaski(e)) return { klucz: 'caly', rysuj: s.rysuj }; const w = Math.round(e.w), h = Math.round(e.h - e.wolne.y - this.dolPas(e));
+    if (s.waski) return { klucz: `w${w}x${h}`, waski: 1, rysuj: R => s.waski(R, { w, h: Math.max(h, 340), tel: w < 600 }) }; return p ? { klucz: 'pion', waski: 1, pole: p.pole, rysuj: p.rysuj } : { klucz: 'caly', rysuj: s.rysuj };
+  }
+  /** pas na dole zajęty przez przyciski (nie przez kartę) */
+  dolPas(e) { if (e.karta !== 'dol') this.dol0 = Math.max(0, e.h - e.wolne.y - e.wolne.h); return this.dol0 ?? (e.urz === 'telefon' ? 74 : 16); }
+  narysuj(u) { this.uklad = u; this.pl.replaceChildren(); this.R = new Kartka(this.pl, this.spec, u.pole ? { pole: u.pole } : {}); this.R.P = this.P; this.R.waski = !!u.waski; u.rysuj.call(this.spec, this.R); }
   /** wszystkie kartki na ekranie (droga ma dwie: stos pięter i duży przekrój) */
   get kartki() { return [this.R]; }
   umie(co) { return (this.spec.umie || []).includes(co); }
@@ -35,7 +39,7 @@ export class Ekran {
   zwolnij() { this.impulsStop(); this.czasy.forEach(clearTimeout); this.czasy.clear(); for (const n in this.nasluch) this.w.removeEventListener(n, this.nasluch[n]); this.w.remove(); this.R = this.S = null; }
   przyciski() {
     const L = []; if (this.umie('przetnij')) L.push({ id: 'przetnij', ikona: 'nozyczki', napis: 'Przetnij', wcisniety: this.tnie, na: () => { this.ustTnie(!this.tnie); this.P.wybrano?.(null); } });
-    if (this.umie('impuls')) L.push({ id: 'impuls', ikona: 'impuls', napis: 'Puść impuls', na: () => this.impuls() }); this.P.przyciski?.(L);
+    if (this.umie('impuls')) L.push({ id: 'impuls', ikona: 'impuls', napis: this.spec.impuls?.napis || 'Puść impuls', na: () => this.impuls() }); this.P.przyciski?.(L);
   }
 
   // ——— co należy do czego ———
@@ -62,7 +66,7 @@ export class Ekran {
   /** f(cel) → czy żyje; grupa, która należy tylko do części nici swojej struktury, żyje razem z nimi */
   oznaczCele(R, T, f) {
     const M = new Map(), wsrod = L => [...T].some(n => L.includes(n.id) || L.includes(n.skr));
-    R.svg.querySelectorAll('.sch-cel, .sch-pole').forEach(g => { const c = g.dataset.cel, L = g.dataset.nici; if (!M.has(c)) M.set(c, f(c)); g.classList.toggle('sch-wyb', M.get(c) && (!L || !T?.size || wsrod(L.split(' ')))); });
+    R.svg.querySelectorAll('.sch-cel, .sch-pole').forEach(g => { const c = g.dataset.cel, L = g.dataset.nici; if (!M.has(c)) M.set(c, f(c)); g.classList.toggle('sch-wyb', M.get(c) && (!L || !T?.size || wsrod(L.split(' ')))); g.classList.toggle('sch-sama', c === this.wyb); }); R.svg.classList.toggle('sch-ma-swoj', !!R.svg.querySelector('.sch-sama .sch-swoj'));
   }
 
   // ——— karta ———
@@ -157,43 +161,38 @@ export class Ekran {
   koniecImpulsu() {}
 
   // ——— miejsce na ekranie ———
-  /** wstęga: telefon, ekran w pionie i każdy ekran, na którym cały rysunek miałby litery mniejsze niż 10 px */
-  czyWstega(e) { return e.urz === 'telefon' || e.pion || Math.min(e.w / 1280, (e.h - e.wolne.y) / (800 - GORA)) < .62; }
+  /** wąski ekran: telefon, ekran w pionie i każdy, na którym cały rysunek miałby litery mniejsze niż 10 px */
+  czyWaski(e) { return e.urz === 'telefon' || e.pion || Math.min(e.w / 1280, (e.h - e.wolne.y) / (800 - GORA)) < .62; }
   klasyEkranu(e, wstega) { const L = this.w.classList; for (const [k, t] of [['tel', e.urz === 'telefon'], ['tab', e.urz === 'tablet'], ['komp', e.urz === 'komputer'], ['pion', e.pion], ['wstega', wstega], ['z-karta', !!e.karta]]) L.toggle('sch-' + k, !!t); }
   rozmiar(e) {
-    this.ekran = e; const wst = this.czyWstega(e), zmiana = wst !== this.wst; this.wst = wst; this.klasyEkranu(e, wst); if (e.karta !== 'dol') this.dol0 = Math.max(0, e.h - e.wolne.y - e.wolne.h); if (zmiana) this.bezPrzejscia(); const u = this.ukladNa(e); if (u.klucz !== this.uklad.klucz) { const w = this.wyb; this.ciecie = null; this.narysuj(u); this.wyb = w; if (w != null) this.zaznacz(w); }
-    (u.pion ? this.ulozPion : wst ? this.ulozWstege : this.ulozCaly).call(this, e);
+    this.ekran = e; const wst = this.czyWaski(e), zmiana = wst !== this.wst; this.wst = wst; this.klasyEkranu(e, wst); this.dolPas(e); if (zmiana) this.bezPrzejscia(); const u = this.ukladNa(e); if (u.klucz !== this.uklad.klucz) { const w = this.wyb; this.ciecie = null; this.narysuj(u); this.wyb = w; if (w != null) this.zaznacz(w); }
+    (u.waski ? this.ulozWaski : wst ? this.ulozWstege : this.ulozCaly).call(this, e);
     if ((this.wyb != null || this.ciecie) && e.karta) this.doWybranego();
   }
   /** przy zmianie układu rysunek ma stanąć od razu, bez przejazdu */
   bezPrzejscia() { this.w.classList.add('sch-skok'); this.w.getBoundingClientRect(); requestAnimationFrame(() => requestAnimationFrame(() => this.w.classList.remove('sch-skok'))); }
   /** cały rysunek naraz: miejsce kartki na ekranie bez karty { x, y, s } */
   caly(e) { const [, , pw, ph] = this.R.pole, w = e.w, H = e.h - e.wolne.y, s = Math.min(w / pw, H / (ph - GORA)); return { s, x: (w - s * pw) / 2, y: e.wolne.y - s * GORA + Math.max(0, (H - s * (ph - GORA)) / 2) }; }
+  /** przy karcie z boku rysunek zmniejsza się tyle, żeby żaden napis nie wszedł pod nią */
   ulozCaly(e) {
-    const R = this.R, [px, py, pw, ph] = R.pole, { s, x, y } = this.caly(e), S = R.svg; S.setAttribute('viewBox', [px, py, pw, ph].join(' ')); this.pl.scrollTo?.(0, 0);
+    const R = this.R, [px, py, pw, ph] = R.pole, { s, x, y } = this.caly(e), S = R.svg; S.setAttribute('viewBox', [px, py, pw, ph].join(' ')); this.pl.style.cssText = ''; this.pl.scrollTo?.(0, 0);
     Object.assign(S.style, { left: x + 'px', top: y + 'px', width: s * pw + 'px', height: s * ph + 'px', margin: 0 });
-    let f = 1; if (e.karta === 'bok') { const wazne = Math.max(this.spec.wazne ?? .866 * pw, this.prawyBrzeg() + 6) * s; f = Math.max(.7, Math.min(1, (e.wolne.x + e.wolne.w - 10 - x) / wazne)); } S.style.transform = f < 1 ? `scale(${f.toFixed(4)})` : '';
+    const f = e.karta === 'bok' ? Math.max(.6, Math.min(1, (e.wolne.x + e.wolne.w - 12 - x) / (this.prawyBrzeg() * s))) : 1; S.style.transform = f < 1 ? `scale(${f.toFixed(4)})` : '';
   }
-  /** prawy brzeg nazw, o których teraz mowa (wybranej struktury, odciętych nerwów), w jednostkach rysunku: karta nie może ich zasłonić */
-  prawyBrzeg() { if (this.wyb == null && !this.ciecie) return 0; const r = this.R.svg.getBoundingClientRect(), k = r.width / this.R.pole[2]; return k ? Math.max(0, ...this.ramki(this.R).filter(q => q.g.classList.contains('sch-wyb') && q.e.tagName === 'text').map(q => (q.r - r.left) / k)) : 0; }
-  /** wstęga: rysunek na pełną wysokość, przesuwany w bok; napisów nie zmniejszamy */
-  ulozWstege(e) {
-    const R = this.R, [px, py, pw, ph] = R.pole, S = R.svg, hw = e.h - e.wolne.y - (this.dol0 ?? 74), ph2 = ph - PUSTE, wys = e.urz === 'telefon' ? Math.max(hw, .83 * ph2) : hw < .7 * ph2 ? .76 * ph2 : Math.min(hw, 1.05 * ph2), k = wys / ph2, zBoku = e.karta === 'bok' ? e.w - e.wolne.w : 0,      // telefon na boku: ekran niski, więc rysunek przesuwa się też w pionie
-      gora = e.wolne.y + Math.max(0, (hw - wys) / 2), dol = e.karta === 'dol' ? e.h - e.wolne.y - e.wolne.h + 10 : Math.max(this.dol0 ?? 74, e.h - gora - wys);
-    S.setAttribute('viewBox', [px, py + PUSTE, pw, ph2].join(' ')); S.style.transform = ''; const uloz = d => Object.assign(S.style, { left: 0, top: 0, width: k * pw + 'px', height: wys + 'px', margin: `${gora}px ${zBoku}px ${d}px 0` }); clearTimeout(this.tw);
-    if (!e.karta && this.zKarta && this.ruch) { this.pl.scrollTo({ top: 0, behavior: 'smooth' }); this.tw = this.poChwili(() => uloz(dol), 380); } else uloz(dol); this.zKarta = !!e.karta;
+  /** prawy brzeg wszystkich napisów (także ukrytych szczegółów), w jednostkach rysunku; liczony raz na rysunek */
+  prawyBrzeg() { const R = this.R; if (!R.prawy) { const r = R.svg.getBoundingClientRect(), k = r.width / R.pole[2]; if (!k) return R.pole[2] * .97; let m = 0; for (const e of R.svg.querySelectorAll('text')) { const q = e.getBoundingClientRect(); if (q.width) m = Math.max(m, (q.right - r.left) / k); } R.prawy = Math.min(R.pole[2], (m || R.pole[2]) + 6); } return R.prawy; }
+  ulozWstege(e) { this.ulozCaly(e); }
+  /** wąski ekran: cały rysunek w oknie; dopiero gdy litery wyszłyby za małe, przesuwa się w dół. Karta zabiera dół ekranu, więc płótno kończy się nad nią */
+  ulozWaski(e) {
+    const [px, py, pw, ph] = this.R.pole, S = this.R.svg, hw = e.h - e.wolne.y - this.dolPas(e), k = Math.min(e.w / pw, Math.max(hw / ph, .72), 1.45), wys = k * ph, sz = e.karta === 'bok' ? e.wolne.w : e.w;
+    Object.assign(this.pl.style, { left: 0, right: 'auto', width: sz + 'px', top: e.wolne.y + 'px', bottom: (e.karta === 'dol' ? e.h - e.wolne.y - e.wolne.h : this.dolPas(e)) + 'px' }); S.setAttribute('viewBox', [px, py, pw, ph].join(' ')); Object.assign(S.style, { left: 0, top: 0, width: k * pw + 'px', height: wys + 'px', transform: '', margin: `${Math.max(0, (hw - wys) / 2)}px ${Math.max(0, (sz - k * pw) / 2)}px 0` });
   }
-  /** osobny rysunek na pion: cała szerokość ekranu, przewija się tylko w dół */
-  ulozPion(e) {
-    const [, , pw, ph] = this.R.pole, S = this.R.svg, hw = e.h - e.wolne.y - (this.dol0 ?? 74), k = Math.min(e.w / pw, Math.max(1, Math.min(1.5, hw / ph))), wys = k * ph, gora = e.wolne.y + Math.max(0, (hw - wys) / 2), dol = e.karta === 'dol' ? e.h - e.wolne.y - e.wolne.h + 10 : this.dol0 ?? 74;
-    S.setAttribute('viewBox', this.R.pole.join(' ')); Object.assign(S.style, { left: 0, top: 0, width: k * pw + 'px', height: wys + 'px', transform: '', margin: `${gora}px auto ${dol}px` });
-  }
-  /** wstęga sama przesuwa się do wybranej struktury, nad kartę; na dużym ekranie rysunek robi miejsce karcie */
+  /** płótno samo przesuwa się do wybranej struktury, gdy karta zabrała część ekranu */
   doWybranego() {
     const e = this.ekran; if (!e || (this.wyb == null && !this.ciecie)) return; if (!this.wst) { if (e.karta === 'bok') this.ulozCaly(e); return; }
     cancelAnimationFrame(this.dw); this.dw = requestAnimationFrame(() => {
-      if (!this.R) return; const s = this.wyb != null ? this.rozwin(this.wyb) : new Set(), Q = this.ciecie ? [this.ramkaCiecia()] : this.ramki(this.R).filter(q => s.has(q.id)); if (!Q.length || !Q[0] || s.size > 7) return; const r = this.pl.getBoundingClientRect(), x0 = Math.min(...Q.map(q => q.x)), x1 = Math.max(...Q.map(q => q.r)), y0 = Math.min(...Q.map(q => q.y)), y1 = Math.max(...Q.map(q => q.b)), sv = this.R.svg.getBoundingClientRect(), koniec = !this.ciecie && (x1 - sv.left) / sv.width > .7, lewy = r.left + e.wolne.x, prawy = lewy + e.wolne.w;
-      this.pl.scrollTo({ left: this.pl.scrollLeft + (koniec ? x1 - prawy + 18 : (x0 + x1) / 2 - (lewy + prawy) / 2), top: this.pl.scrollTop + (y0 + y1) / 2 - r.top - (this.ekran.wolne.y + this.ekran.wolne.h * .5), behavior: this.ruch ? 'smooth' : 'auto' });
+      if (!this.R) return; const s = this.wyb != null ? this.rozwin(this.wyb) : new Set(), Q = this.ciecie ? [this.ramkaCiecia()] : this.ramki(this.R).filter(q => s.has(q.id)); if (!Q.length || !Q[0]) return; const r = this.pl.getBoundingClientRect(), T = Q.filter(q => q.e?.tagName === 'text'), L = T.length ? T : Q, y0 = Math.min(...L.map(q => q.y)), y1 = Math.max(...L.map(q => q.b)), x0 = Math.min(...L.map(q => q.x)), x1 = Math.max(...L.map(q => q.r));
+      this.pl.scrollTo({ left: this.pl.scrollLeft + (x1 > r.right - 8 ? x1 - r.right + 12 : 0) - (x0 < r.left ? r.left - x0 : 0), top: this.pl.scrollTop + Math.min(y0 - r.top - 14, (y0 + y1) / 2 - (r.top + r.bottom) / 2), behavior: this.ruch ? 'smooth' : 'auto' });
     });
   }
 

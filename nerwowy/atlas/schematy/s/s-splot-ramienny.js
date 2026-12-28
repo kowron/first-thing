@@ -1,6 +1,6 @@
 // Splot ramienny (lewy, od przodu). Bochenek, t. V, s. 36–46 i 83–84; do porównania ryc. 19–21 (s. 37, 41).
 // Każda nić = włókna z jednego korzenia do jednego nerwu; odcień złota mówi, z którego korzenia. Koniec nerwu pokazuje na przekroju, z czego się składa.
-import { schemat } from '../rdzen/klocki.js';
+import { schemat, waskiSplot } from '../rdzen/klocki.js';
 
 const SP = '-splotu-ramiennego', KORZEN = { C5: 'nerwy-szyjne.c5', C6: 'nerwy-szyjne.c6', C7: 'nerwy-szyjne.c7', C8: 'nerwy-szyjne.c8', Th1: 'nerwy-piersiowe.th1' }, TON = { C5: 'z1', C6: 'z2', C7: 'z3', C8: 'z4', Th1: 'z5' };
 /** skrót używany w tym pliku → identyfikator, korzenie (s. 83–84, ryc. 19), co porusza, co czuje */
@@ -53,8 +53,28 @@ const DLUGIE = { ms: ['n. mięśniowo-skórny', 'n. musculocutaneus'], pach: ['n
 const KROTKIE = { grzb: ['n. grzbietowy łopatki', 350, 116], podob: ['n. podobojczykowy', 506, 116], nadl: ['n. nadłopatkowy', 636, 116], pb: ['n. piersiowy boczny', 846, 116], dlugi: ['n. piersiowy długi', 322, 762], pp: ['n. piersiowy przyśrodkowy', 676, 762], podl: ['nn. podłopatkowe', 828, 762], pgrz: ['n. piersiowo-grzbietowy', 980, 762] };
 
 const korzen = (k, s) => ({ tytul: 'Korzeń ' + k, la: 'radix plexus brachialis', segmenty: [k], zrodlo: 't. V, s. 36–37, 83–84' });
+// telefon i tablet w pionie: ten sam splot ułożony z danych, nerwy w jednej kolumnie
+const PION = waskiSplot({ korzenie: 'C5 C6 C7 C8 Th1', pnie: { ['pien-gorny' + SP]: 'C5 C6', ['pien-srodkowy' + SP]: 'C7', ['pien-dolny' + SP]: 'C8 Th1' }, nerwy: `
+  nerw-grzbietowy-lopatki: C5 [1]
+  nerw-piersiowy-dlugi: C5 C6 C7 [1]
+  nerw-podobojczykowy: C5 / pien [1]
+  nerw-nadlopatkowy: C5 C6 / pien [1]
+  nerw-piersiowy-boczny: C5 C6 C7 / pien peczek-boczny${SP} [1]
+  nerw-miesniowo-skorny: C5 C6x2 C7 / pien peczek-boczny${SP} [1]
+  nerw-pachowy: C5x2 C6 / pien peczek-tylny${SP} [1]
+  nerwy-podlopatkowe: C5 C6 C7 / pien peczek-tylny${SP} [1]
+  nerw-promieniowy: C5 C6 C7x2 C8 Th1 / pien peczek-tylny${SP} [1]
+  nerw-piersiowo-grzbietowy: C6 C7 C8 / pien peczek-tylny${SP} [1]
+  nerw-posrodkowy: C5 C6 C7x2 / pien peczek-boczny${SP} [1]
+  nerw-posrodkowy: C8 Th1 / pien peczek-przysrodkowy${SP} [1]
+  nerw-piersiowy-przysrodkowy: C8 Th1 / pien peczek-przysrodkowy${SP} [1]
+  nerw-lokciowy: C8x2 Th1 / pien peczek-przysrodkowy${SP} [1]
+  nerw-skorny-przysrodkowy-przedramienia: C8 Th1 / pien peczek-przysrodkowy${SP} [1]
+  nerw-skorny-przysrodkowy-ramienia: C8 Th1 / pien peczek-przysrodkowy${SP} [1]` });
 export default schemat({
-  id: 's-splot-ramienny', rodzina: 'splot', tytul: 'Splot ramienny', la: 'plexus brachialis', temat: ['splot-ramienny'], umie: ['przetnij'], pole: [0, -13, 1280, 800],
+  ...PION, id: 's-splot-ramienny', rodzina: 'splot', tytul: 'Splot ramienny', la: 'plexus brachialis', temat: ['splot-ramienny'], umie: ['przetnij'], pole: [0, -34, 1280, 822],
+  // czego nie ma na wąskim rysunku i co wtedy świeci zamiast tego
+  naWaskim: { ['korzenie' + SP]: Object.values(KORZEN).join(' '), ['czesc-przednia-pni' + SP]: `peczek-boczny${SP} peczek-przysrodkowy${SP}`, ['czesc-tylna-pni' + SP]: 'peczek-tylny' + SP, 'korzen-boczny-nerwu-posrodkowego': 'nerw-posrodkowy', 'korzen-przysrodkowy-nerwu-posrodkowego': 'nerw-posrodkowy', 'szczelina-tylna-miesni-pochylych': Object.values(KORZEN).join(' '), 'nerw-podlopatkowy-gorny': 'nerwy-podlopatkowe', 'nerw-podlopatkowy-dolny': 'nerwy-podlopatkowe', 'nerw-podlopatkowy-srodkowy': 'nerwy-podlopatkowe' },
   rysuj(R) {
     R.nici({ szer: 5.4, przerwa: .3, odcinki: odcinki(), nici: nici() });
     R.slup({ x: 40, od: 76, doo: 720, segmenty: [['C5', 200], ['C6', 292], ['C7', 402], ['C8', 518], ['Th1', 604]].map(([k, y]) => [k, y, KORZEN[k], k]) });

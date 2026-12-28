@@ -93,6 +93,7 @@ export class Nici {
     for (const w of Object.keys(wg).map(Number).sort((a, b) => a - b)) {
       const g = this.grupy[w] = el('g', { class: 'nici', 'data-w': w }, r), c = el('g', { class: 'nici-cien' }, g);
       for (const n of wg[w]) n.ec = [el('path', { d: n.d, 'stroke-width': szer + 7 }, c), el('path', { d: n.d, 'stroke-width': szer + 2.5 }, c)];
+      if (this.o.styl === 'naczynie') { const spod = el('g', { class: 'naczynie' }, g), wierzch = el('g', { class: 'naczynie' }, g); for (const n of wg[w]) { const a = { class: `nic ton-${n.ton}`, 'data-cel': n.cel }, e1 = el('g', a, spod); n.e = el('g', a, wierzch); el('path', { class: 'nb', d: n.d, 'stroke-width': szer + 3 }, e1); el('path', { class: 'ns', d: n.d, 'stroke-width': szer + 1 }, n.e); n.E = [e1, n.e]; } continue; }      // naczynie: nici zlewają się w jedną rurkę
       for (const n of wg[w]) { n.e = el('g', { class: `nic ton-${n.ton}` + (n.kl ? ' ' + n.kl : ''), 'data-cel': n.cel, 'data-id': n.id }, g); jedwab(n.e, n.d, szer); n.E = [n.e]; }
     }
     return this;

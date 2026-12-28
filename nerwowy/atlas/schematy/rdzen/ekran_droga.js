@@ -90,7 +90,7 @@ export class EkranDrogi extends Ekran {
   opcjePietra(p) { const tel = !!this.ekran && this.ekran.urz === 'telefon'; return { x: DUZY.x, y: DUZY.y, skala: p.duzaSkala || DUZY.skala, nx: DUZY.nx, strona: p.strona, drogi: p.drogi || [], ton: p.ton || this.spec.ton || 'ruch', bez: p.bez, tylko: p.tylko, dodaj: (p.dodaj || []).filter(q => !(q.poziom > 1) || (this.wyb != null && this.przyWyborze(q))), wysWiersza: tel ? 20 : 15, szerokosc: tel ? 22 : 26, krok: tel ? 45 : 38, wys: tel ? 356 : 296 }; }
   /** nazwa poziomu 2–3 pojawia się, gdy wybrano ją samą albo coś z jej listy „przy” */
   przyWyborze(q) { const s = this.rozwin(this.wyb); return s.has(q.cel) || (q.przy || []).some(c => s.has(c)); }
-  duzy(p) { const R = this.R2, o = this.opcjePietra(p); for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) R[w].replaceChildren(); R.grupyCeli.clear(); R.przy.clear(); const g = R.plytka(p.plytka, { ...o, drogi: p.stoi ? [] : o.drogi }); if (p.nad) p.nad(g, el); R.odnosniki(p.plytka, { ...o, pod: { min: 746, lewy: 672 } }); }
+  duzy(p) { const R = this.R2, o = this.opcjePietra(p); for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) R[w].replaceChildren(); R.grupyCeli.clear(); R.przy.clear(); const g = R.plytka(p.plytka, { ...o, drogi: p.stoi ? [] : o.drogi }); if (p.nad) p.nad(g, el); R.odnosniki(p.plytka, { ...o, pod: { min: 746, lewy: 672, prawy: 1238 } }); }
   /** na którym piętrze jest struktura; najpierw to, na którym stoimy */
   naPietrach(id) { const ma = p => { return this.celePietra(p).includes(id); }; return [this.pietra.find(p => p.id === this.akt), ...this.pietra].filter(p => p && ma(p)).map(p => p.id); }
   cele() { const W = new Set(this.R.cele()); for (const p of this.pietra) for (const c of this.celePietra(p)) W.add(c); return [...W]; }
@@ -110,7 +110,7 @@ export class EkranDrogi extends Ekran {
 
   // ——— miejsce na ekranie ———
   ukladNa() { return this.uklad || (this.uklad = { klucz: 'pietra' }); }
-  rozmiar(e) { const tel = this.ekran?.urz === 'telefon'; this.w.classList.toggle('sch-nisko', this.czyWstega(e) && e.w > e.h); super.rozmiar(e); if (tel !== (e.urz === 'telefon')) this.ustaw(this.akt); }
+  rozmiar(e) { const tel = this.ekran?.urz === 'telefon'; this.w.classList.toggle('sch-nisko', this.czyWaski(e) && e.w > e.h); super.rozmiar(e); if (tel !== (e.urz === 'telefon')) this.ustaw(this.akt); }
   ulozCaly(e) {
     const { s, x, y } = this.caly(e), [px, py, pw, ph] = this.R.pole, bok = e.karta === 'bok', st = { left: x + 'px', top: y + 'px', width: s * pw + 'px', height: s * ph + 'px', margin: 0 }; for (const R of [this.R, this.R2]) { R.svg.setAttribute('viewBox', [px, py, pw, ph].join(' ')); Object.assign(R.svg.style, st); }
     // karta zajmuje miejsce opisu: stos się zmniejsza, a przekrój przysuwa się do niego

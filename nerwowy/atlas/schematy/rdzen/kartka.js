@@ -3,7 +3,7 @@
 // Lista poleceń z przykładami: BRIEF_SCHEMAT.md.
 import { Nici, el, kl, krzywa, sciezka, styczna } from './nici.js';
 import * as Z from './znaki.js';
-import { rysujPlytke, podpisyPlytki, zamk } from './plytki.js';
+import { rysujPlytke, podpisyPlytki, zamk, granice } from './plytki.js';
 import { wzorniki } from './wzorniki.js';
 
 let egz = 0;
@@ -55,10 +55,10 @@ export class Kartka {
   gdzie(a, w) { return a.r || (a.cel ? this.cel(a.cel, { odcinek: a.odcinek, nici: a.nici, t: a.t, przy: a.przy, tylko: a.tylko, w }) : this[w]); }
 
   // ——— napisy ———
-  /** napis; klasa: nap (nazwa celu), nap-la (łacina), nap-m (szczegół), 'nap-m ciemny', nap-os (wzdłuż nici), nap-cz (część rysunku). a: { cel, kot: 'middle'|'end', kat, wys, obrys, poziom: 2, przy: [cel], tylko: [nić], odcinek, nici } */
+  /** napis; klasa: nap (nazwa celu), nap-la (łacina), nap-m (szczegół), 'nap-m ciemny', nap-os (wzdłuż nici), nap-cz (część rysunku). a: { cel, kot: 'middle'|'end', kat, wys, obrys, poziom: 2 – po wybraniu czegoś, do czego należy; 3 – tylko po wybraniu jej samej, przy: [cel], tylko: [nić], odcinek, nici } */
   napis(x, y, klasa, t, a = {}) {
     const { cel, kot, kat, wys, poziom, odcinek, nici, przy, tylko, t: ti, r, obrys, ...reszta } = a;
-    return Z.napis(this.gdzie({ cel, odcinek, nici, przy, tylko, t: ti, r }, 'napisy'), x, y, klasa + (obrys ? ' obrys' : '') + (poziom > 1 ? ' szcz' : ''), t, kot, { wys, transform: kat ? `rotate(${kat} ${x} ${y})` : null, ...reszta });
+    return Z.napis(this.gdzie({ cel, odcinek, nici, przy, tylko, t: ti, r }, 'napisy'), x, y, klasa + (obrys ? ' obrys' : '') + (poziom > 1 ? ' szcz' : '') + (poziom > 2 ? ' swoj' : ''), t, kot, { wys, transform: kat ? `rotate(${kat} ${x} ${y})` : null, ...reszta });
   }
   /** nazwa biegnąca wzdłuż odcinka, jak nazwa rzeki na mapie. a: { cel, bok: −1 nad | 1 pod, odst, t: 0–1, dx, luk: true – litery idą po krzywej, klasa } */
   rzeka(odc, tekst, a = {}) {
@@ -79,7 +79,7 @@ export class Kartka {
     const S = a.odcinek && this.zestaw(a.odcinek), q = S && S.o.odcinki[a.odcinek], k = q ? q.P[q.P.length - 1] : [0, 0], { znak = 'krazek', x = k[0] + (a.kot ? 0 : { krazek: 5, miesien: 12, zwoj: 0 }[znak] ?? 16), y = k[1] } = a, g = this.cel(id, { odcinek: a.odcinek, nici: a.nici, tylko: a.tylko });
     if (znak === 'krazek') Z.krazek(g, x, y, q.N.map(n => n.ton).sort()); else this.znak(znak, x, y, { r: g, skala: a.skala, kat: a.kat, barwa: a.barwa });
     const nx = a.nx ?? x + (znak === 'krazek' ? 27 : znak === 'miesien' ? 28 : 24), ny = a.ny ?? y, sz = a.poziom > 1 ? ' szcz' : '';
-    if (a.nazwa) Z.napis(g, nx, ny + (a.la ? -1 : a.opis ? -2 : a.ny == null ? 5 : 0), (a.klasa || 'nap') + sz, a.nazwa, a.kot); if (a.la) Z.napis(g, nx, ny + 17, 'nap-la' + sz, a.la, a.kot); if (a.opis) Z.napis(g, nx, ny + 15, 'nap-m' + sz, a.opis, a.kot); return g;
+    const dwa = [].concat(a.nazwa || '').length > 1 ? (a.opis || a.la ? 11 : 9) : 0; if (a.nazwa) Z.napis(g, nx, ny + (a.la ? -1 : a.opis ? -2 : a.ny == null ? 5 : 0) - dwa, (a.klasa || 'nap') + sz, a.nazwa, a.kot); const pod = dwa ? 16 - dwa : 0; if (a.la) Z.napis(g, nx, ny + 17 + pod, 'nap-la' + sz, a.la, a.kot); if (a.opis) Z.napis(g, nx, ny + 15 + pod, 'nap-m' + sz, a.opis, a.kot); return g;
   }
   znak(jaki, x, y, { r, skala, kat, barwa } = {}) { return { miesien: () => Z.wrzeciono(r, x, y, skala || .8, kat ?? 90), skora: () => Z.platek(r, x, y, skala || .86, kat || 0), gruczol: () => Z.kropla(r, x, y, skala || .82), staw: () => Z.staw(r, x, y, skala || .82, kat || 0), zwoj: () => Z.zwoj(r, x, y, skala || 14, barwa || 'zwoj') }[jaki](); }
   miesien(x, y, a = {}) { return this.znak('miesien', x, y, { ...a, r: this.gdzie(a, 'wierzch') }); }
@@ -89,7 +89,7 @@ export class Kartka {
   /** kula: zwój albo jądro. barwa: zwoj (ametyst), ruch, czucie, pw, ws. a: { cel, kr (krycie), sp (spłaszczenie), kat, w: 'spod' – pod nićmi } */
   zwoj(x, y, R, barwa = 'zwoj', a = {}) { return Z.zwoj(this.gdzie(a, a.w || 'wierzch'), x, y, R, barwa, a); }
   /** kolbka synapsy: ton jak przy nici; ciemna: true – hamuje */
-  kolbka(x, y, kat, ton, a = {}) { return Z.kolbka(this.gdzie(a, 'wierzch'), x, y, kat, ton, a.ciemna); }
+  kolbka(x, y, kat, ton, a = {}) { return Z.kolbka(this.gdzie(a, 'wierzch'), x, y, kat, ton, a.ciemna, a.skala); }
   /** otwór kostny: nici przechodzą przez pierścień (tył pod nimi, przód nad nimi). a: { cel, odcinek, grub } */
   pierscien(x, y, kat, szer, a = {}) { return Z.pierscien(this.spod, this.gdzie(a, 'wierzch'), x, y, kat, szer, a.grub || 7); }
   /** pierścień na odcinku: miejsce, kąt i szerokość liczą się same */
@@ -131,20 +131,21 @@ export class Kartka {
   /** płytka przekroju na wprost. a: { x, y, skala, strona, drogi: ['droga-…'], ton, cele: true – pola do dotykania } */
   plytka(p, { x, y, skala = 1, r = this.tlo, cele = true, ...o }) { const g = el('g', { transform: `translate(${x} ${y}) scale(${skala})`, filter: 'url(#sch-f-cien2)' }, r); rysujPlytke(g, p, { duzy: true, cele, ...o }); return g; }
   /** kolumna nazw z odnośnikami do płytki. a: jak w plytka() oraz { nx – x kolumny, yo – środek kolumny, krok, bez: [cel], tylko: [cel], dodaj: [{ n, cel, x, y, wazne }], szerokosc – ile znaków w wierszu }; kreska | w nazwie łamie wiersz */
-  odnosniki(p, { x, y, skala = 1, nx, yo = y, krok = 38, wys = 296, dodaj = [], szerokosc = 26, wysWiersza = 15, r = this.napisy, pod = {}, ...o }) {
+  odnosniki(p, { x, y, skala = 1, nx, yo = y, krok = 38, wys = 296, dodaj = [], szerokosc = 26, wysWiersza = 15, r = this.napisy, pod = {}, lista: gotowa, lewo, ...o }) {
     const wiersze = t => naWiersze(t, szerokosc);
-    const L = [...podpisyPlytki(p, o), ...dodaj].sort((a, b) => a.y - b.y), kol = L.filter(q => !q.dol), dol = Math.max(...p.obrys.map(q => q[1])) * skala, n = kol.length, W = kol.map(q => wiersze(q.n));
+    const L = gotowa || [...podpisyPlytki(p, o), ...dodaj].sort((a, b) => a.y - b.y), z = lewo ? -1 : 1, kol = L.filter(q => !q.dol), dol = granice(p).y1 * skala, n = kol.length, W = kol.map(q => (q.wazne ? naWiersze(q.n, Math.min(szerokosc, 22)) : wiersze(q.n)));
     // odstępy równe, dopóki się mieszczą; dwa wiersze dostają tyle miejsca, ile potrzebują, a reszta się ściska
     const potrzeba = kol.slice(1).map((_, i) => (W[i].length + W[i + 1].length) / 2 * wysWiersza + 3), suma = s => potrzeba.reduce((a, b) => a + Math.max(b, s), 0); let sk = Math.min(krok, wys / n); while (sk > 14 && suma(sk) > wys * (n - 1) / n + .01) sk -= .5; const Y = []; for (let i = 0; i < n; i++) Y.push(i ? Y[i - 1] + Math.max(potrzeba[i - 1], sk) : yo - suma(sk) / 2);
     const grupa = q => (q.cel ? el('g', { class: 'cel podpis' + (q.wazne ? ' wazny' : ''), 'data-cel': q.cel, tabindex: 0, role: 'button' }, r) : r); for (const q of L) if (q.przy) this.przy.set(q.cel, new Set(lista(q.przy)));
-    for (const q of L) if (q.dol) { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ky = y + dol + 20; el('path', { d: `M${px} ${py}V${ky}`, class: 'odnosnik wazny' }, g); el('circle', { cx: px, cy: py, r: 3.6, class: 'kropka wazna' }, g); const e = Z.napis(g, Math.max(px, pod.min ?? 746), ky + 18, 'nap droga-n', q.n.split('|'), 'middle', { wys: wysWiersza + 3 }), b = pod.lewy == null ? null : e.getBBox(); if (b?.width && b.x < pod.lewy) for (const s of [e, ...e.children]) s.setAttribute('x', +s.getAttribute('x') + pod.lewy - b.x); }
-    kol.forEach((q, i) => { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ly = Y[i], w = W[i]; el('path', { d: `M${px} ${py}L${nx - 16} ${ly}H${nx - 8}`, class: 'odnosnik' + (q.wazne ? ' wazny' : '') }, g); el('circle', { cx: px, cy: py, r: q.wazne ? 3.6 : 2.8, class: 'kropka' + (q.wazne ? ' wazna' : '') }, g); Z.napis(g, nx, ly + (w.length > 1 ? -3 : 5), q.wazne ? 'nap droga-n' : 'nap-m ciemny', w, null, { wys: wysWiersza }); });
+    for (const q of L) if (q.dol) { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ky = y + dol + 20; el('path', { d: `M${px} ${py}V${ky}`, class: 'odnosnik wazny' }, g); el('circle', { cx: px, cy: py, r: 3.6, class: 'kropka wazna' }, g); const e = Z.napis(g, Math.max(px, pod.min ?? 746), ky + 18, 'nap droga-n', q.n.split('|'), 'middle', { wys: wysWiersza + 3 }), b = pod.lewy == null ? null : e.getBBox(); const o = !b?.width ? 0 : b.x < pod.lewy ? pod.lewy - b.x : b.x + b.width > (pod.prawy ?? 1e9) ? pod.prawy - b.x - b.width : 0; if (o) for (const s of [e, ...e.children]) s.setAttribute('x', +s.getAttribute('x') + o); }
+    kol.forEach((q, i) => { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ly = Y[i], w = W[i]; if (q.naglowek) { Z.napis(g, nx, ly + 5, 'nap nap-gl', w, lewo ? 'end' : null, { wys: wysWiersza }); return; } el('path', { d: `M${px} ${py}L${nx - 16 * z} ${ly}H${nx - 8 * z}`, class: 'odnosnik' + (q.wazne ? ' wazny' : '') }, g); el('circle', { cx: px, cy: py, r: q.wazne ? 3.6 : 2.8, class: 'kropka' + (q.wazne ? ' wazna' : '') }, g); Z.napis(g, nx, ly + (w.length > 1 ? -3 : 5), q.wazne ? 'nap droga-n' : 'nap-m ciemny', w, lewo ? 'end' : null, { wys: wysWiersza }); });
     return L;
   }
 
   // ——— kto do kogo należy (używa tego ekran i kontrola) ———
   wszystkieNici() { return [...this.zestawy.flatMap(S => S.o.nici), ...this.nitki]; }
-  czesci(id) { return (this.spec.dane?.grupy || {})[id] || (this.spec.grupy || {})[id] || []; }
+  /** z czego składa się nazwa zbiorcza; na wąskim ekranie także zamiennik struktury, której tam nie narysowano (naWaskim w pliku schematu) */
+  czesci(id) { const G = (this.spec.dane?.grupy || {})[id] || (this.spec.grupy || {})[id] || [], z = this.waski && this.spec.naWaskim?.[id]; return z ? [...G, ...z.split(' ')] : G; }
   /** nici należące do struktury */
   niciDla(id, gl = 0) {
     const T = new Set(), z = this.zwiazki.get(id), gr = gl < 6 ? this.czesci(id) : [];

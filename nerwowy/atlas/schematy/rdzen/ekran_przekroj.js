@@ -1,21 +1,50 @@
-// PRZEKRÓJ – jedna płytka na wprost, po prawej kolumna nazw z odnośnikami. Schemat podaje samą płytkę; rozmieszczenie liczy się samo.
-//   przekroj: { plytka, strona, drogi: ['droga-…'], ton, tylko: [cel], bez: [cel], dodaj: [{ n, cel, x, y }], pol: false – w pionie cała płytka (domyślnie prawa połowa, bo lewa jest jej odbiciem), dopisz(R, m) }
+// PRZEKRÓJ – płytka na wprost i nazwy z odnośnikami. Do 13 nazw: jedna kolumna z prawej, więcej: po obu stronach. Telefon: prawa połowa płytki i kolumna nazw albo (szeroki narząd) cały rysunek i numery.
+//   przekroj: { plytka, strona, drogi: ['droga-…'], ton, bez: [cel], dodaj: [{ n, cel, x, y }], pol: false – w pionie cała płytka (domyślnie prawa połowa, bo lewa jest jej odbiciem), dopisz(R, m) }
 import { Ekran } from './ekran.js';
-import { el } from './nici.js';
+import { el, kl } from './nici.js';
+import { granice, podpisyPlytki } from './plytki.js';
+import { naWiersze } from './kartka.js';
 
-const granice = p => { const x = p.obrys.map(q => q[0]), y = p.obrys.map(q => q[1]); return { x0: Math.min(...x), x1: Math.max(...x), y0: Math.min(...y), y1: Math.max(...y) }; };
-/** ile wierszy zajmie kolumna nazw i gdzie stanie płytka */
-export function rysujPrzekroj(R, q, { x, y, skala, nx, yo, krok, wys, szerokosc, wysWiersza, pol }) {
-  const o = { x, y, skala, strona: q.strona ?? 1, drogi: q.drogi || [], ton: q.ton, tylko: q.tylko, bez: q.bez, dodaj: q.dodaj || [] }, g = R.plytka(q.plytka, o);
-  if (pol) { const b = granice(q.plytka), id = R.id('pol'), f = R.id('brzeg'); el('linearGradient', { id: f, x1: 0, x2: 1 }, R.defs).innerHTML = '<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>'; const m = el('mask', { id, maskUnits: 'userSpaceOnUse', x: x - 40, y: 0, width: 2000, height: 4000 }, R.defs); el('rect', { x: x - 26, y: 0, width: 26, height: 4000, fill: `url(#${f})` }, m); el('rect', { x: x - .5, y: 0, width: 2000, height: 4000, fill: '#fff' }, m); const w = el('g', { mask: `url(#${id})` }); g.replaceWith(w); w.append(g); void b; }
-  R.odnosniki(q.plytka, { ...o, nx, yo, krok, wys, szerokosc, wysWiersza, pod: { min: x } }); q.dopisz?.(R, { x, y, skala });
+/** nazwy z rejestru dla pól zapisanych bez własnego napisu; poziomy ustawione pod sobą */
+function gotowa(p, I) {
+  const naz = q => (q.cel && !q.n && !q.bezNazwy ? { ...q, n: (I[q.cel] || [q.cel])[0], cicho: q.od == null ? !!(I[q.cel] || [])[4] : !q.od } : q);
+  if (p.czesci) { let y = 0; return { ...p, czesci: p.czesci.map(c => { const g = granice(c.p), h = g.y1 - g.y0, w = { ...c, p: gotowa(c.p, I), x: 0, y: y - g.y0, gora: y }; y += h * 1.02 + 34; return w; }) }; } return { ...p, pola: p.pola.map(naz) };
+}
+const OPCJE = q => ({ strona: q.strona ?? 1, drogi: q.drogi || [], ton: q.ton, bez: q.bez || [] });
+/** nazwy, które pokazują się dopiero po dotknięciu: przy samym miejscu */
+function ciche(R, C, x, y, skala) { for (const s of C) { const g = R.cel(s.cel), t = naWiersze(s.n, 22), px = x + s.x * skala, py = y + s.y * skala; el('circle', { cx: px, cy: py, r: 3, class: 'kropka szcz swoj' }, g); const e = R.napis(px, py - 9 - (t.length - 1) * 15, 'nap-m ciemny', t, { r: g, kot: 'middle', wys: 15, obrys: true, poziom: 3 }), b = e?.getBBox?.(), o = !b?.width ? 0 : b.x < R.pole[0] + 4 ? R.pole[0] + 4 - b.x : Math.min(0, R.pole[0] + R.pole[2] - 4 - b.x - b.width); if (o) for (const s of [e, ...e.children]) s.setAttribute('x', +s.getAttribute('x') + o); } }
+function rysuj(R, q, p, L, { x, y, skala, pol, kolumny, szerokosc, wysWiersza, C }) {
+  const g = R.plytka(p, { x, y, skala, ...OPCJE(q) });
+  if (pol) { const id = R.id('pol'), f = R.id('brzeg'); el('linearGradient', { id: f, x1: 0, x2: 1 }, R.defs).innerHTML = '<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>'; const m = el('mask', { id, maskUnits: 'userSpaceOnUse', x: x - 40, y: 0, width: 2000, height: 4000 }, R.defs); el('rect', { x: x - 26, y: 0, width: 26, height: 4000, fill: `url(#${f})` }, m); el('rect', { x: x - .5, y: 0, width: 2000, height: 4000, fill: '#fff' }, m); const w = el('g', { mask: `url(#${id})` }); g.replaceWith(w); w.append(g); }
+  for (const c of p.czesci || []) if (c.napis) R.napis(x, y + (c.gora - 9) * skala, 'nap-cz', c.napis, { kot: 'middle' });
+  for (const k of kolumny) R.odnosniki(p, { x, y, skala, ...OPCJE(q), lista: k.L, nx: k.nx, lewo: k.lewo, yo: k.yo, krok: k.krok, wys: k.wys, szerokosc, wysWiersza, pod: { min: pol ? x : 0 } }); ciche(R, C, x, y, skala); q.dopisz?.(R, { x, y, skala });
+}
+/** telefon, szeroki narząd: numery na rysunku, nazwy w dwóch kolumnach pod nim */
+function rysujNumery(R, q, p, L, { W, wysP, sk, rz, C }) {
+  const b = granice(p), skala = Math.min((W - 24) / (b.x1 - b.x0), wysP / (b.y1 - b.y0)), x = W / 2 - (b.x0 + b.x1) / 2 * skala, y = 12 - b.y0 * skala; R.plytka(p, { x, y, skala, ...OPCJE(q) }); const K = L.map((s, i) => ({ ...s, nr: i + 1, px: x + s.x * skala, py: y + s.y * skala })); for (const k of K) { k.kx = k.px; k.ky = k.py; }
+  for (let r = 0; r < 60; r++) for (let i = 0; i < K.length; i++) for (let j = i + 1; j < K.length; j++) { const a = K[i], c = K[j], d = Math.hypot(a.kx - c.kx, a.ky - c.ky) || .1, br = (20 - d) / 2; if (br > 0) { const ux = (a.kx - c.kx) / d || .7, uy = (a.ky - c.ky) / d || .7; a.kx += ux * br; a.ky += uy * br; c.kx -= ux * br; c.ky -= uy * br; for (const s of [a, c]) { s.kx = Math.max(11, Math.min(W - 11, s.kx)); s.ky = Math.max(11, s.ky); } } }
+  const krazek = (g, x, y, nr, w) => { el('circle', { cx: x, cy: y, r: 9.5, class: 'numer' + (w ? ' wazny' : '') }, g); const t = el('text', { x, y: y + 4, 'text-anchor': 'middle', class: 't nap-nr' }, g); t.textContent = nr; }, y0 = 12 + (b.y1 - b.y0) * skala + 26;
+  for (const k of K) { const g = R.cel(k.cel); if (Math.hypot(k.kx - k.px, k.ky - k.py) > 7) { el('path', { d: `M${k.px} ${k.py}L${k.kx} ${k.ky}`, class: 'odnosnik' }, g); el('circle', { cx: k.px, cy: k.py, r: 2, class: 'kropka' }, g); } krazek(g, k.kx, k.ky, k.nr, k.wazne); }
+  K.forEach((k, i) => { const c = Math.floor(i / rz), X = c * W / 2 + 4, Y = y0 + (i % rz + .5) * sk, t = naWiersze(k.n, 20), g = R.cel(k.cel); krazek(g, X + 11, Y - 4, k.nr, k.wazne); R.napis(X + 26, Y - (t.length - 1) * 7, 'nap-m ciemny', t, { r: g, wys: 14 }); }); ciche(R, C, x, y, skala);
 }
 export class EkranPrzekroju extends Ekran {
+  zbuduj() { this.w.classList.add(kl('rodzina-przekroj')); super.zbuduj(); }
   ukladNa(e) {
-    const q = this.spec.przekroj, b = granice(q.plytka), sz = b.x1 - b.x0, wy = b.y1 - b.y0, dol = (q.drogi || []).length ? 44 : 0, ile = q.plytka.pola.filter(s => s.n && !s.bezNazwy && !(q.bez || []).includes(s.cel)).length + (q.dodaj || []).length;
-    if (!e || !this.czyWstega(e)) { const skala = q.skala || Math.min(700 / sz, 610 / wy, 2.7), x = 60 + sz * skala / 2, prawo = x + b.x1 * skala; return { klucz: 'caly', rysuj: R => rysujPrzekroj(R, q, { x, y: 440 - (b.y0 + b.y1) / 2 * skala - dol / 2, skala, nx: Math.max(880, prawo + 90), yo: 436, krok: Math.min(50, Math.max(34, wy * skala / Math.max(1, ile))), wys: 660, szerokosc: 32, wysWiersza: 17 }) }; }
+    const q = this.spec.przekroj, I = this.spec.dane?.struktury || {}, waski = e && this.czyWaski(e), tel = waski && e.urz === 'telefon', W = waski ? Math.round(e.w) : 1280, H = waski ? Math.max(e.h - e.wolne.y - this.dolPas(e), 380) : 800, kol = tel ? 158 : 236, naz = s => (s.n ? s : { ...s, n: (I[s.cel] || [s.cel])[0], cicho: s.od == null ? !!(I[s.cel] || [])[4] : !s.od });
+    let p = gotowa(q.plytka, I); if (waski && p.wyzszy) p = gotowa(p.wyzszy(Math.min(640, Math.max(260, (H - 80) / ((W - kol - 62) / 200)))), I); const N0 = [...podpisyPlytki(p, OPCJE(q)), ...(q.dodaj || []).map(naz).map(s => (p.razy ? { ...s, y: s.y * p.razy } : s))], juz = new Set(), L = N0.filter(s => !s.cicho && !(s.cel && juz.has(s.cel)) && (juz.add(s.cel), true)); this.ciche = N0.filter(s => s.cicho && !juz.has(s.cel) && (juz.add(s.cel), true)); const C = this.ciche; for (const s of q.naglowki || []) L.push({ ...naz(s), y: (L.find(x => x.cel === s.przed)?.y ?? 0) - .01 }); L.sort((a, b) => a.y - b.y); const b = granice(p), sz = b.x1 - b.x0, wy = b.y1 - b.y0, dol = L.some(s => s.dol) ? 44 : 0, ile = L.filter(s => !s.dol).length;
+    if (!waski) {
+      if (!p.czesci && !p.warstwy && ile > (p.bezOdbicia ? 7 : 13)) { // po obu stronach: pola z lewej w lewo; płytka z odbicia – na przemian
+        const sr = (b.x0 + b.x1) / 2, K = L.filter(s => !s.dol), W = !p.bezOdbicia && !q.plytka.pola.some(s => s.strona) ? K.map((s, i) => (i % 2 && !s.wazne && !s.srodek ? { ...s, x: -s.x, l: 1 } : s)) : (() => { const S = K.slice().sort((a, c) => a.x - c.x), n = Math.max(ile - Math.ceil(ile * .6), Math.min(Math.ceil(ile * .6), S.filter(s => s.x < sr).length)); return S.map((s, i) => (i < n ? { ...s, l: 1 } : s)).sort((a, c) => a.y - c.y); })();
+        const skala = q.skala || Math.min(620 / sz, 600 / wy, 2.7), x = 640 - sr * skala, pd = sz * skala / 2, y = 438 - (b.y0 + b.y1) / 2 * skala - dol / 2, kol = lewo => { const l = W.filter(s => !!s.l === lewo); return { L: lewo ? l : [...l, ...L.filter(s => s.dol)], lewo, nx: 640 + (lewo ? -1 : 1) * Math.max(330, Math.min(390, pd + 64)), yo: 436, krok: Math.min(56, Math.max(36, wy * skala / Math.max(1, l.length))), wys: 650 }; };
+        return { klucz: 'caly', rysuj: R => rysuj(R, q, p, L, { C, x, y, skala, kolumny: [kol(true), kol(false)], szerokosc: 27, wysWiersza: 17 }) };
+      }
+      const skala = q.skala || Math.min((p.warstwy ? 520 : 700) / sz, 610 / wy, 2.7), x0 = p.warstwy || p.czesci ? 150 : 60, x = x0 - b.x0 * skala, prawo = x + b.x1 * skala, nx = p.warstwy || p.czesci ? prawo + 80 : Math.max(880, prawo + 90);
+      return { klucz: 'caly', rysuj: R => rysuj(R, q, p, L, { C, x, y: 440 - (b.y0 + b.y1) / 2 * skala - dol / 2, skala, kolumny: [{ L, nx, yo: 436, krok: Math.min(p.warstwy ? 62 : 50, Math.max(34, wy * skala / Math.max(1, ile))), wys: 660 }], szerokosc: 34, wysWiersza: 17 }) };
+    }
+    const pol = tel && q.pol !== false && b.x0 < -20 && !p.bezOdbicia && !p.pola.some(s => s.strona === -1);
+    if (tel && !pol && sz / wy > .8) { const N = L.filter(s => !s.naglowek), rz = Math.ceil(N.length / 2), wysP = Math.min(wy * (W - 24) / sz, Math.max(150, H - 40 - rz * 31)), sk = Math.max(29, Math.min(38, (H - 44 - wysP) / rz)), ph = Math.max(H, 44 + wysP + rz * sk); return { klucz: `nr${W}x${H}`, waski: 1, pole: [0, 0, W, ph], rysuj: R => rysujNumery(R, q, p, N, { C, W, wysP, sk, rz }) }; }
     // pion: płytka po lewej, nazwy po prawej, wszystko w szerokości ekranu
-    const tel = e.urz === 'telefon', W = Math.round(e.w), pol = tel && q.pol !== false && b.x0 < -20 && !q.plytka.bezOdbicia && !q.plytka.pola.some(s => s.strona === -1), kol = tel ? 158 : 236, skala = Math.min((W - kol - (pol ? 74 : 62)) / (pol ? b.x1 + 14 : sz), (tel ? 480 : 640) / wy), H = Math.max(e.h - e.wolne.y - 74, 420), krok = tel ? 36 : 40, wys = Math.max(H - 40, ile * 30), ph = Math.max(H, wys + 40);
-    return { klucz: `pion${W}x${Math.round(ph)}`, pion: 1, pole: [0, 0, W, ph], rysuj: R => rysujPrzekroj(R, q, { x: pol ? 34 : 24 + sz * skala / 2, y: Math.min(ph / 2, wy * skala / 2 + 140) - (b.y0 + b.y1) / 2 * skala, skala, nx: W - kol, yo: Math.min(ph / 2, wy * skala / 2 + 140), krok, wys, szerokosc: tel ? 20 : 28, wysWiersza: 15, pol }) };
+    const skala = Math.min((W - kol - (pol ? 74 : 62)) / (pol ? b.x1 + 14 : sz), (H - 60 - dol) / wy), wys = Math.max(H - 40, ile * (tel ? 26 : 30)), ph = Math.max(H, wys + 40), yo = ph / 2;
+    return { klucz: `pion${W}x${H}`, waski: 1, pole: [0, 0, W, ph], rysuj: R => rysuj(R, q, p, L, { C, x: pol ? 34 : 24 - b.x0 * skala, y: yo - (b.y0 + b.y1) / 2 * skala - dol / 2, skala, pol, kolumny: [{ L, nx: W - kol, yo, krok: p.warstwy ? Math.min(58, Math.max(27, wy * skala / Math.max(1, ile))) : tel ? 36 : 40, wys }], szerokosc: tel ? 20 : 28, wysWiersza: 15 }) };
   }
 }

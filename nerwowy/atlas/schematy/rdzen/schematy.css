@@ -14,8 +14,6 @@
 
 /* ——— wstęga: telefon i tablet w pionie. Rysunek na pełną wysokość, przesuwany palcem; napisów nie zmniejszamy ——— */
 .an-schemat .sch-wstega .sch-plansza { overflow: auto; overscroll-behavior: contain; scrollbar-width: none; touch-action: pan-x pan-y; } .an-schemat .sch-plansza::-webkit-scrollbar { display: none; }
-/* rysunek przesuwany pod tytułem gaśnie pod nim, zamiast się z nim mieszać (we wzorcu: .kartka > .gora::before) */
-.an-schemat .sch-wstega:not(.sch-z-wieza)::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 102px; z-index: 2; pointer-events: none; background: linear-gradient(#FDFBFF 58%, rgba(253,251,255,0)); }
 .an-schemat .sch-wstega .sch-rys { position: relative; }
 
 /* ——— nici ——— */
@@ -59,7 +57,7 @@
 .an-schemat .sch-linijka path { stroke: var(--nitka); stroke-width: 1.4; stroke-dasharray: 1 4; stroke-linecap: round; }
 .an-schemat .sch-odnosnik { fill: none; stroke: #A797C6; stroke-width: 1.1; } .an-schemat .sch-odnosnik.sch-wazny { stroke: var(--dr, var(--ruch)); stroke-width: 1.4; } .an-schemat .sch-kropka { fill: #fff; stroke: #7C69A6; stroke-width: 1.4; } .an-schemat .sch-kropka.sch-wazna { stroke: var(--dr, var(--ruch)); stroke-width: 2; }
 /* szczegół (poziom 2 i 3): nazwa pojawia się dopiero, gdy wybrano coś, do czego należy */
-.an-schemat .sch-szcz { opacity: 0; pointer-events: none; transition: opacity .35s; } .an-schemat .sch-jest-wybor .sch-wyb .sch-szcz { opacity: 1; pointer-events: auto; } .an-schemat .sch-szcz-nic { opacity: 0; pointer-events: none; } .an-schemat .sch-jest-wybor .sch-szcz-nic.sch-wyb { opacity: 1; pointer-events: auto; }
+.an-schemat .sch-szcz { opacity: 0; pointer-events: none; transition: opacity .35s; } .an-schemat .sch-jest-wybor .sch-wyb .sch-szcz { opacity: 1; pointer-events: auto; } .an-schemat .sch-jest-wybor.sch-ma-swoj .sch-wyb:not(.sch-sama) .sch-szcz, .an-schemat .sch-jest-wybor .sch-wyb:not(.sch-sama) .sch-swoj { opacity: 0; pointer-events: none; } .an-schemat .sch-szcz-nic { opacity: 0; pointer-events: none; } .an-schemat .sch-jest-wybor .sch-szcz-nic.sch-wyb { opacity: 1; pointer-events: auto; }
 
 /* ——— co się da wybrać ——— */
 .an-schemat .sch-cel, .an-schemat .sch-pole { cursor: pointer; transition: opacity .35s; outline: none; } .an-schemat .sch-nic[data-cel] { cursor: pointer; } .an-schemat .sch-traf { fill: transparent; stroke: transparent; stroke-width: 18px; pointer-events: all; }
@@ -68,6 +66,10 @@
 .an-schemat .sch-cel:focus-visible, .an-schemat .sch-pietro:focus-visible, .an-schemat .sch-przystanek:focus-visible { outline: 3px solid var(--ametyst); outline-offset: 3px; border-radius: 12px; }
 .an-schemat .sch-tnie .sch-cel, .an-schemat .sch-tnie .sch-nic { cursor: crosshair; }
 .an-schemat .sch-krazek circle[class] { stroke-width: .8; } .an-schemat .sch-pk-z1 { fill: var(--z1); stroke: var(--z1b); } .an-schemat .sch-pk-z2 { fill: var(--z2); stroke: var(--z2b); } .an-schemat .sch-pk-z3 { fill: var(--z3); stroke: var(--z3b); } .an-schemat .sch-pk-z4 { fill: var(--z4); stroke: var(--z4b); } .an-schemat .sch-pk-z5 { fill: var(--z5); stroke: var(--z5b); } .an-schemat .sch-pk-z12 { fill: #F5CC6C; stroke: #B88626; } .an-schemat .sch-pk-z23 { fill: #E8AC3E; stroke: #A06C18; } .an-schemat .sch-pk-z34 { fill: #D38A2E; stroke: #885413; } .an-schemat .sch-pk-z45 { fill: #B66B2D; stroke: #703D13; } .an-schemat .sch-pk-ruch { fill: var(--ruch-j); stroke: var(--ruch-b); } .an-schemat .sch-pk-czucie { fill: var(--czucie-j); stroke: var(--czucie-b); } .an-schemat .sch-pk-wspol { fill: var(--wspol-j); stroke: var(--wspol-b); } .an-schemat .sch-pk-przyw { fill: var(--przyw-j); stroke: var(--przyw-b); }
+.an-schemat .sch-ton-tet .sch-nb { stroke: #C97F8E; } .an-schemat .sch-ton-tet .sch-ns { stroke: #F0BFC7; } .an-schemat .sch-ton-zyl .sch-nb { stroke: #7D93C4; } .an-schemat .sch-ton-zyl .sch-ns { stroke: #C3D1EC; } .an-schemat .sch-rodzina-naczynia .sch-grot { fill: #C2707F; } .an-schemat .sch-rodzina-naczynia.sch-krew-zyl .sch-grot { fill: #6E86BC; }
+.an-schemat .sch-ton-plyn .sch-nb { stroke: #5FA9BC; } .an-schemat .sch-ton-plyn .sch-ns { stroke: #BFE6EE; } .an-schemat .sch-ton-plyn .sch-nj { stroke: #EAF9FC; } .an-schemat .sch-rodzina-obieg .sch-grot { fill: #3F8CA0; } .an-schemat .sch-rodzina-obieg.sch-krew-tet .sch-grot { fill: #C2707F; } .an-schemat .sch-rodzina-obieg.sch-krew-zyl .sch-grot { fill: #6E86BC; }
+.an-schemat .sch-zbiornik { fill: #FBFDFE; stroke: #8CC3D1; stroke-width: 1.6; } .an-schemat .sch-rodzina-polaczenia .sch-zbiornik { fill: #FDFBFF; stroke: #C2B0DE; } .an-schemat .sch-krew-tet .sch-zbiornik { stroke: #D79AA6; } .an-schemat .sch-krew-zyl .sch-zbiornik { stroke: #9FB1D8; }
+.an-schemat .sch-nap-gl { fill: #6A4BA3; }
 .an-schemat .sch-kolbka { stroke: none; } .an-schemat .sch-kolbka.sch-ciemna { filter: brightness(.55); }
 @keyframes sch-drgnij { 30% { transform: scale(1.35, .8); } 60% { transform: scale(.94, 1.08); } } .an-schemat .sch-wrzeciono path, .an-schemat .sch-kropla path, .an-schemat .sch-platek path, .an-schemat .sch-krazek circle { transform-box: fill-box; transform-origin: center; } .an-schemat .sch-drgnal path, .an-schemat .sch-drgnal circle { animation: sch-drgnij .6s ease-out; }
 .an-schemat .sch-iskry { pointer-events: none; }
@@ -102,3 +104,7 @@
 
 /* „mniej ruchu” w systemie */
 .an-schemat .sch-bez-ruchu *, .an-schemat .sch-bez-ruchu { transition: none !important; animation: none !important; }
+/* przekrój: kropka przy strukturze, której nazwa pokazuje się dopiero po dotknięciu */
+.an-schemat .sch-kropka.sch-szcz { fill: #6A4BA3; }
+/* telefon: numer na rysunku narządu i przy nazwie pod nim */
+.an-schemat .sch-numer { fill: #FDFBFF; stroke: #8E74C4; stroke-width: 1.3; } .an-schemat .sch-nap-nr { font: 700 11px/1 var(--tekst); fill: #4A2E88; } .an-schemat .sch-jest-wybor .sch-wyb .sch-numer { fill: #6A4BA3; stroke: #4A2E88; } .an-schemat .sch-jest-wybor .sch-wyb .sch-nap-nr { fill: #fff; }

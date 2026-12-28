@@ -20,16 +20,34 @@ const odbicie = P => P.map(([x, y]) => [-x, y]).reverse();
 /** prawa połowa → cały kształt */
 export const symetria = P => [...P, ...odbicie(P).filter(([x]) => x < -.5)];
 export const elipsa = (x, y, a, b, k = 0) => ({ e: [x, y, a, b, k] });
+const kat = (x, y, r, a) => [r1(x + r * Math.cos(a * Math.PI / 180)), r1(y + r * Math.sin(a * Math.PI / 180))];
+/** pierścień albo jego wycinek: promień wewnętrzny i zewnętrzny, kąty w stopniach (0 – w prawo, 90 – w dół) */
+export function pierscien(x, y, r1_, r2, od = 0, doo = 360) {
+  const m = (od + doo) / 2, s = kat(x, y, (r1_ + r2) / 2, doo - od >= 360 ? 0 : m); if (doo - od >= 360) return { d: `M${x + r2} ${y}A${r2} ${r2} 0 1 1 ${x - r2} ${y}A${r2} ${r2} 0 1 1 ${x + r2} ${y}ZM${x + r1_} ${y}A${r1_} ${r1_} 0 1 0 ${x - r1_} ${y}A${r1_} ${r1_} 0 1 0 ${x + r1_} ${y}Z`, s, g: [x - r2, y - r2, x + r2, y + r2] };
+  const d = doo - od > 180 ? 1 : 0, a = kat(x, y, r2, od), b = kat(x, y, r2, doo), c = kat(x, y, r1_, doo), e = kat(x, y, r1_, od); return { d: `M${a}A${r2} ${r2} 0 ${d} 1 ${b}L${c}A${r1_} ${r1_} 0 ${d} 0 ${e}Z`, s, g: [x - r2, y - r2, x + r2, y + r2] };
+}
+/** pas wzdłuż gładkiej linii przez punkty: ściana, błona, kanał, naczynie. szer – liczba albo [na początku, …, na końcu]; prosty: 1 – ścięte końce */
+export function pas(P, szer = 8, { prosty = 0 } = {}) {
+  const Q = [], n = P.length; for (let i = 0; i < n - 1; i++) { const a = P[Math.max(0, i - 1)], b = P[i], c = P[i + 1], e = P[Math.min(n - 1, i + 2)], m = Math.max(4, Math.round(Math.hypot(c[0] - b[0], c[1] - b[1]) / 5)); for (let j = i ? 1 : 0; j <= m; j++) { const t = j / m, t2 = t * t, t3 = t2 * t; Q.push([0, 1].map(k => .5 * (2 * b[k] + (c[k] - a[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - e[k]) * t2 + (3 * b[k] - a[k] - 3 * c[k] + e[k]) * t3))); } }
+  const W = [].concat(szer), sz = t => { const u = t * (W.length - 1), i = Math.min(W.length - 2, Math.floor(u)); return W.length < 2 ? W[0] : W[i] + (W[i + 1] - W[i]) * (u - i); }, L = [], R = [], N = Q.length - 1; Q.forEach((q, i) => { const a = Q[Math.max(0, i - 1)], b = Q[Math.min(N, i + 1)], d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, x = -(b[1] - a[1]) / d, y = (b[0] - a[0]) / d, h = sz(i / N) / 2; L.push([r1(q[0] + x * h), r1(q[1] + y * h)]); R.unshift([r1(q[0] - x * h), r1(q[1] - y * h)]); });
+  const h0 = r1(sz(0) / 2), h1 = r1(sz(1) / 2), X = [...L, ...R].map(p => p[0]), Y = [...L, ...R].map(p => p[1]); return { cienki: Math.max(...W) < 12 ? 1 : 0, d: `M${L.join('L')}${prosty ? 'L' : `A${h1} ${h1} 0 0 0 `}${R.join('L')}${prosty ? '' : `A${h0} ${h0} 0 0 0 ${L[0]}`}Z`, s: Q[N >> 1].map(r1), g: [Math.min(...X), Math.min(...Y), Math.max(...X), Math.max(...Y)] };
+}
+/** kształt przesunięty i przeskalowany (gdy kilka płytek leży obok siebie) */
+export const przesun = (k, x, y, s = 1) => (k.d ? { ...k, tr: `translate(${r1(x)} ${r1(y)}) scale(${s})` + (k.tr ? ' ' + k.tr : ''), s: k.s && [k.s[0] * s + x, k.s[1] * s + y] } : k.e ? { e: [k.e[0] * s + x, k.e[1] * s + y, k.e[2] * s, k.e[3] * s, k.e[4]] } : k.map(p => [p[0] * s + x, p[1] * s + y]));
+/** kształt rozciągnięty w pionie (klocek warstw na wysokim ekranie) */
+export const rozciagnij = (k, f) => (k.d ? { ...k, tr: `scale(1 ${r1(f * 100) / 100})`, s: k.s && [k.s[0], k.s[1] * f], g: k.g && [k.g[0], k.g[1] * f, k.g[2], k.g[3] * f] } : k.e ? { e: [k.e[0], k.e[1] * f, k.e[2], k.e[3] * f, k.e[4]] } : k.map(p => [p[0], p[1] * f]));
+/** prostokąt, w którym mieści się płytka: { x0, y0, x1, y1 } */
+export function granice(p) { const X = [], Y = [], daj = k => { if (!k || typeof k === 'function') return; if (k.g) { X.push(k.g[0], k.g[2]); Y.push(k.g[1], k.g[3]); } else if (k.e) { X.push(k.e[0] - k.e[2], k.e[0] + k.e[2]); Y.push(k.e[1] - k.e[3], k.e[1] + k.e[3]); } else for (const q of k) { X.push(q[0]); Y.push(q[1]); } }; if (p.czesci) { const G = p.czesci.map(c => ({ ...granice(c.p), c })); return { x0: Math.min(...G.map(g => g.x0 + g.c.x)), x1: Math.max(...G.map(g => g.x1 + g.c.x)), y0: Math.min(...G.map(g => g.y0 + g.c.y)), y1: Math.max(...G.map(g => g.y1 + g.c.y)) }; } if (p.pole) return { x0: p.pole[0], y0: p.pole[1], x1: p.pole[2], y1: p.pole[3] }; for (const o of p.obrysy || (p.obrys ? [p.obrys] : [])) daj(o); if (!X.length) { for (const q of p.pola) (q.kilka || [q.k]).forEach(daj); if (!p.bezOdbicia) X.push(...X.map(x => -x)); } return { x0: Math.min(...X), x1: Math.max(...X), y0: Math.min(...Y), y1: Math.max(...Y) }; }
 
-export const BARWY = { sz: 'url(#sch-p-sz)', sz2: 'url(#sch-p-sz2)', szH: 'url(#sch-p-szH)', cz: 'url(#sch-p-cz)', ru: 'url(#sch-p-ru)', pw: 'url(#sch-p-pw)', ws: 'url(#sch-p-ws)', pl: 'url(#sch-p-pl)', ci: 'url(#sch-p-ci)', wl: 'url(#sch-p-wl)', odn: '#FFFDF6', rubin: 'url(#sch-p-rubin)', spoidlo: '#FFF7E3', kora: 'url(#sch-p-szH)' };
+export const BARWY = { sz: 'url(#sch-p-sz)', sz2: 'url(#sch-p-sz2)', szH: 'url(#sch-p-szH)', cz: 'url(#sch-p-cz)', ru: 'url(#sch-p-ru)', pw: 'url(#sch-p-pw)', ws: 'url(#sch-p-ws)', pl: 'url(#sch-p-pl)', ci: 'url(#sch-p-ci)', wl: 'url(#sch-p-wl)', odn: '#FFFDF6', rubin: 'url(#sch-p-rubin)', spoidlo: '#FFF7E3', kora: 'url(#sch-p-szH)', ...Object.fromEntries(['kosc', 'chrzastka', 'miesien', 'tluszcz', 'skora', 'naskorek', 'sluz', 'gruczol', 'laczna', 'naczyniowka', 'siatkowka', 'szklo', 'swiatlo', 'tet', 'zyl', 'wlos', 'barwnik', 'nerw', 'wlokno'].map(b => [b, `url(#sch-p-${b})`])) };
 /** blada wersja barwy drogi: ta sama droga po drugiej stronie, o której teraz nie mowa */
 const BLADE = { ruch: '#F3C6D1', czucie: '#C8DBF6', wspol: '#BCE4D6', przyw: '#FBD8B4', z2: '#FBE6B4' };
 
-const ksztalt = (g, k, a) => k.e ? el('ellipse', { cx: k.e[0], cy: k.e[1], rx: k.e[2], ry: k.e[3], transform: k.e[4] ? `rotate(${k.e[4]} ${k.e[0]} ${k.e[1]})` : null, ...a }, g) : el('path', { d: zamk(k, a.gladkosc), ...a, gladkosc: null }, g);
-const lustro = k => k.e ? { e: [-k.e[0], k.e[1], k.e[2], k.e[3], -k.e[4]] } : odbicie(k);
+const ksztalt = (g, k, a) => k.d ? el('path', { ...a, d: k.d, transform: k.tr || null, gladkosc: null }, g) : k.e ? el('ellipse', { cx: k.e[0], cy: k.e[1], rx: k.e[2], ry: k.e[3], transform: k.e[4] ? `rotate(${k.e[4]} ${k.e[0]} ${k.e[1]})` : null, ...a }, g) : el('path', { d: zamk(k, a.gladkosc), ...a, gladkosc: null }, g);
+const lustro = k => k.d ? { ...k, tr: 'scale(-1 1)' + (k.tr ? ' ' + k.tr : ''), s: k.s && [-k.s[0], k.s[1]] } : k.e ? { e: [-k.e[0], k.e[1], k.e[2], k.e[3], -k.e[4]] } : odbicie(k);
 /** środek pola po prawej – tam siada kropka odnośnika */
 export function srodekPola(q, cale) {
-  if (q.w) return q.w; const k = q.kilka ? q.kilka[0] : q.k, z = !cale && q.strona === -1 ? -1 : 1; if (typeof k === 'function') return [0, 0]; if (k.e) return [k.e[0] * z, k.e[1]];
+  if (q.w) return q.w; const k = q.kilka ? q.kilka[0] : q.k, z = !cale && q.strona === -1 ? -1 : 1; if (typeof k === 'function') return [0, 0]; if (k.d) return k.s ? [cale ? k.s[0] : Math.abs(k.s[0]) * z, k.s[1]] : [0, 0]; if (k.e) return [k.e[0] * z, k.e[1]];
   let x = 0, y = 0; for (const p of k) { x += p[0]; y += p[1]; } x /= k.length; y /= k.length; return [cale ? x : Math.max(3, x) * z, y];
 }
 
@@ -39,9 +57,10 @@ export function drogaNaPlytce(p, id) { const d = (p.drogi || {})[id]; if (d) ret
 let nr = 0;
 /** Rysuje płytkę. o: { strona: −1 | 1 – po której stronie obrazu biegnie omawiana droga; duzy – więcej światła i linii; ton – barwa drogi; drogi: ['droga-…'] – które zaznaczyć; cele – pola do dotykania } */
 export function rysujPlytke(g, p, { strona = 1, duzy = false, ton = 'ruch', drogi = [], cele = false } = {}) {
-  const q = el('g', { class: 'tkanki' }, g), d = zamk(p.obrys, p.gladkosc);
+  if (p.czesci) { for (const c of p.czesci) rysujPlytke(el('g', { transform: `translate(${c.x} ${c.y})` }, g), c.p, { strona, duzy, ton, drogi, cele }); return g; }
+  const q = el('g', { class: 'tkanki' }, g), d = p.obrys && zamk(p.obrys, p.gladkosc);
   if (p.kora) return rysujKore(q, p, d, { duzy, cele });
-  el('path', { d, fill: 'url(#sch-p-plyta)', stroke: '#fff', 'stroke-width': duzy ? 5 : 4, class: 'plyta' }, q); el('path', { d, fill: 'none', stroke: '#A893CF', 'stroke-width': duzy ? 1.4 : 2 }, q);
+  for (const d of (p.obrysy || (p.obrys ? [p.obrys] : [])).map(o => zamk(o, p.gladkosc))) { el('path', { d, fill: 'url(#sch-p-plyta)', stroke: '#fff', 'stroke-width': duzy ? 5 : 4, class: 'plyta' }, q); el('path', { d, fill: 'none', stroke: '#A893CF', 'stroke-width': duzy ? 1.4 : 2 }, q); }
   for (const s of p.pola) pole(q, s, { duzy, cele, cale: p.bezOdbicia });
   const dr = el('g', { class: 'drogi' }, q);
   for (const id of drogi) {
@@ -60,7 +79,7 @@ function pole(q, s, { duzy, cele, cale }) {
   if (s.ytnij) { const id = `sch-ytnij-${++nr}`, c = el('clipPath', { id }, h), [y0, y1, x0 = 0] = s.ytnij; for (const x of x0 ? [-400, x0] : [-400]) el('rect', { x, y: y0, width: x0 ? 400 - x0 : 800, height: y1 - y0 }, c); a['clip-path'] = `url(#${id})`; }
   if (typeof s.k === 'function') { for (const z of [-1, 1]) ksztalt(h, s.k(z), { ...a, stroke: '#8E74C4', 'stroke-width': .9, 'stroke-opacity': null }); return; }
   if (s.srodek && !cale) { ksztalt(h, s.k.e ? s.k : symetria(s.k), a); if (s.b === 'szH' && duzy) el('path', { d: zamk(symetria(s.k)), fill: 'none', stroke: '#8E74C4', 'stroke-width': .8, 'clip-path': a['clip-path'] }, h); return; }
-  for (const k of s.kilka || [s.k]) { if (cale || s.strona !== -1) ksztalt(h, k, a); if (!cale && s.strona !== 1) ksztalt(h, lustro(k), a); }
+  for (const k of s.kilka || [s.k]) for (const w of s.wz || (k.cienki && cele && s.cel) ? [...(k.cienki && cele && s.cel ? [{ fill: 'none', stroke: '#000', 'stroke-width': 13, 'stroke-opacity': 0, 'pointer-events': 'stroke' }] : []), a, ...(s.wz ? [{ fill: `url(#sch-w-${s.wz})`, 'pointer-events': 'none', gladkosc: s.gladkosc }] : [])] : [a]) { if (cale || s.strona !== -1) ksztalt(h, k, w); if (!cale && s.strona !== 1) ksztalt(h, lustro(k), w); }
 }
 /** przekrój półkul: istota szara jako wstęga wzdłuż brzegu */
 function rysujKore(q, p, d, { duzy, cele }) {
@@ -72,7 +91,8 @@ function rysujKore(q, p, d, { duzy, cele }) {
 
 /** podpisy płytki: [{ n, cel, x, y, wazne, poziom }] – pola z nazwą i zaznaczone drogi; punkty w układzie płytki */
 export function podpisyPlytki(p, { strona = 1, drogi = [], bez = [], tylko = null } = {}) {
-  const L = p.pola.filter(s => s.n && !s.bezNazwy && !bez.includes(s.cel) && !drogi.includes(s.cel) && (!tylko || tylko.includes(s.cel))).map(s => { const [x, y] = srodekPola(s, p.bezOdbicia); return { n: s.n, cel: s.cel, x, y, poziom: s.poziom }; });
+  if (p.czesci) { const M = new Map(); for (const c of p.czesci) for (const q of podpisyPlytki(c.p, { strona, drogi, bez, tylko })) if (!M.has(q.cel || q.n)) M.set(q.cel || q.n, { ...q, x: q.x + c.x, y: q.y + c.y, dol: 0 }); return [...M.values()].sort((a, b) => a.y - b.y); }
+  const L = p.pola.filter(s => s.n && !s.bezNazwy && !bez.includes(s.cel) && !drogi.includes(s.cel) && (!tylko || tylko.includes(s.cel))).map(s => { const [x, y] = srodekPola(s, p.bezOdbicia); return { n: s.n, cel: s.cel, x, y, poziom: s.poziom, cicho: s.cicho, srodek: s.srodek }; });
   for (const id of drogi) { const s = drogaNaPlytce(p, id); if (!s || !s.n || bez.includes(id)) continue; const [x, y] = srodekPola(s, p.bezOdbicia), z = p.bezOdbicia ? 1 : s.nieskrzyzowana ? -strona : strona; L.push({ n: s.n, cel: id, x: x * z, y, wazne: 1, dol: s.podpis === 'dol' || (z < 0 && !s.nieskrzyzowana), poziom: s.poziom }); }
   return L.sort((a, b) => a.y - b.y);
 }
