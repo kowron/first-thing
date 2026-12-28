@@ -1,0 +1,61 @@
+// PRZEKROJE – szkiełka pnia i rdzenia. Jeden rysunek służy dwa razy: leży pochylony w stosie (droga przez piętra) i stoi na wprost, podpisany.
+// Układ jak u Bochenka: tył u góry, przód u dołu; współrzędne od osi ciała (x w prawo). Rysuje się prawą połowę, lewa powstaje z odbicia.
+// Kształty: własny rysunek na podstawie rycin 58, 100, 104, 109, 161 (t. IV, s. 73, 148, 153, 160, 246).
+import { el } from './nici.js';
+/** gładka zamknięta krzywa przez punkty → ścieżka */
+export function zamk(P, s = 1) { const n = P.length; let d = `M${P[0][0]} ${P[0][1]}`; for (let i = 0; i < n; i++) { const a = P[(i - 1 + n) % n], b = P[i], c = P[(i + 1) % n], e = P[(i + 2) % n], k = s / 6; d += `C${r(b[0] + (c[0] - a[0]) * k)} ${r(b[1] + (c[1] - a[1]) * k)} ${r(c[0] - (e[0] - b[0]) * k)} ${r(c[1] - (e[1] - b[1]) * k)} ${c[0]} ${c[1]}`; } return d + 'Z'; }
+const r = x => Math.round(x * 10) / 10, odb = P => P.map(([x, y]) => [-x, y]).reverse(), cal = P => [...P, ...odb(P).filter(([x]) => x < -.5)];
+const elp = (x, y, a, b, k = 0) => ({ e: [x, y, a, b, k] });
+// b: barwa – sz istota szara, cz czucie, ru ruch, pw przywspółczulne, pl płyn, ci istota czarna, wl włókna; t: miejsce omawianej drogi
+export const PRZEKROJE = {
+  srod: { n: 'Śródmózgowie', poz: 'na wysokości wzgórków górnych', la: 'mesencephalon', str: '239–248', w: 340,
+    obrys: cal([[0, -84], [18, -96], [52, -100], [86, -84], [112, -52], [140, -22], [160, 14], [160, 56], [138, 92], [104, 112], [70, 112], [42, 92], [22, 66], [0, 56]]),
+    cz: [['wzg', 'sz', [[14, -74], [40, -84], [74, -70], [92, -46], [74, -40], [44, -58], [18, -62]], 'wzgórek górny'], ['szs', 'sz2', [[0, -76], [22, -66], [30, -44], [18, -22], [0, -12]], 'istota szara środkowa', 1], ['wod', 'pl', [[0, -58], [7, -46], [0, -32]], 'wodociąg mózgu', 1],
+      ['okr', 'ru', elp(9, -14, 6, 10, -28), 'jądro n. okoruchowego'], ['czer', 'rubin', elp(42, 26, 25, 25), 'jądro czerwienne'], ['wst', 'cz', [[72, 8], [90, -20], [98, -44], [106, -40], [104, -10], [84, 24], [72, 26]], 'wstęga przyśrodkowa'],
+      ['ist', 'ci', [[38, 66], [66, 62], [98, 36], [122, 2], [132, 12], [122, 46], [92, 78], [58, 88], [40, 82]], 'istota czarna'], ['odn', 'odn', [[134, 8], [154, 20], [152, 54], [132, 84], [102, 102], [72, 102], [50, 86], [64, 90], [96, 82], [126, 50]], 'odnoga mózgu']],
+    droga: [[132, 34], [146, 50], [130, 78], [104, 94], [80, 96], [92, 82], [118, 60]], os: [106, 74], nap: { czer: -1, ist: -1, odn: -1, wzg: 1, wod: 1, szs: 1, wst: 1, okr: 1 } },
+  most: { n: 'Most', poz: 'na wysokości wzgórka twarzowego', la: 'pons', str: '159–170', w: 380,
+    obrys: cal([[0, -66], [16, -76], [48, -80], [66, -64], [84, -92], [140, -96], [152, -60], [150, -6], [166, 22], [148, 62], [104, 100], [58, 120], [22, 118], [0, 104]]),
+    cz: [['kom', 'pl', [[0, -70], [22, -84], [54, -86], [76, -98], [40, -112], [0, -106]], 'komora czwarta', 1], ['odw', 'ru', elp(17, -54, 9, 7), 'jądro n. odwodzącego'], ['twa', 'ru', elp(58, -18, 11, 9), 'jądro n. twarzowego'], ['v', 'cz', elp(76, -40, 10, 14, 20), 'jądro pasma rdzeniowego n. V'],
+      ['wst', 'cz', [[4, 6], [30, 2], [64, 12], [74, 22], [40, 26], [6, 22]], 'wstęga przyśrodkowa'], ['jm', 'sz2', [[8, 36], [40, 34], [80, 42], [96, 58], [74, 88], [34, 102], [8, 92]], 'jądra mostu'], ['konar', 'wl', [[108, -84], [138, -84], [140, -20], [128, 10], [112, -20]], 'konar środkowy móżdżku']],
+    peczki: [[34, 56, 15, 11], [64, 58, 13, 11], [48, 76, 13, 9], [84, 68, 8, 8], [22, 76, 8, 8]], os: [50, 64], nap: { odw: -1, wst: -1, jm: -1, kom: 1, v: 1, twa: 1, konar: 1 } },
+  oliw: { n: 'Rdzeń przedłużony', poz: 'przez jądra oliwki', la: 'medulla oblongata', str: '152–158', w: 300,
+    obrys: cal([[0, -62], [14, -82], [44, -98], [72, -92], [104, -76], [122, -44], [118, -8], [128, 24], [122, 58], [92, 78], [66, 96], [34, 104], [8, 96], [0, 58]]),
+    cz: [['pod', 'ru', elp(14, -56, 8, 10), 'jądro n. podjęzykowego'], ['gb', 'pw', elp(33, -66, 8, 7), 'jądro grzbietowe n. błędnego'], ['sam', 'cz', elp(52, -62, 8, 8), 'jądro pasma samotnego'], ['v', 'cz', elp(88, -36, 11, 18, -14), 'jądro pasma rdzeniowego n. V'], ['dwu', 'ru', elp(62, -10, 5, 6), 'jądro dwuznaczne'],
+      ['wst', 'cz', [[3, -34], [15, -34], [18, 10], [16, 50], [4, 52]], 'wstęga przyśrodkowa'], ['oli', 'oliwka', null, 'jądro oliwki'], ['pir', 'odn', [[8, 64], [30, 60], [58, 74], [54, 90], [32, 98], [10, 92]], 'piramida'], ['kon', 'wl', [[92, -72], [108, -58], [112, -34], [104, -22], [100, -48]], 'konar dolny móżdżku']],
+    droga: [[10, 67], [30, 64], [54, 75], [50, 87], [32, 94], [12, 89]], os: [32, 80], nap: { gb: -1, wst: -1, oli: -1, pir: -1, pod: 1, sam: 1, v: 1, dwu: 1 } },
+  skrz: { n: 'Skrzyżowanie piramid', poz: 'granica rdzenia przedłużonego i kręgowego', la: 'decussatio pyramidum', str: '105, 147–148', w: 240,
+    obrys: cal([[0, -84], [10, -94], [44, -92], [80, -72], [102, -34], [106, 8], [92, 50], [62, 82], [28, 94], [6, 86], [0, 48]]),
+    cz: [['smu', 'cz', [[8, -74], [20, -80], [24, -56], [18, -30], [10, -34]], 'jądro smukłe'], ['kli', 'cz', [[36, -76], [50, -68], [44, -42], [30, -26], [30, -48]], 'jądro klinowate'], ['v', 'cz', elp(80, -28, 14, 12, 18), 'jądro pasma rdzeniowego n. V'], ['szs', 'sz2', [[0, -28], [26, -24], [48, -12], [40, 2], [18, 2], [0, 6]], 'istota szara środkowa', 1], ['kan', 'pl', elp(0, -12, 3.4, 5), 'kanał środkowy', 1], ['rog', 'sz', [[30, 14], [48, 12], [60, 26], [54, 46], [38, 50], [28, 32]], 'róg przedni']],
+    krzyz: 1, os: [16, 68], nap: { kan: -1, rog: -1, skrz: -1, smu: 1, kli: 1, v: 1 } },
+  szyj: { n: 'Rdzeń, część szyjna', poz: 'zgrubienie szyjne', la: 'pars cervicalis', str: '69–73, 106', w: 270,
+    obrys: cal([[0, -78], [8, -84], [48, -84], [94, -62], [122, -22], [120, 20], [92, 58], [52, 80], [16, 84], [3, 74], [0, 26]]),
+    cz: [['h', 'szH', [[0, -10], [14, -12], [28, -28], [46, -54], [60, -66], [66, -60], [58, -42], [42, -18], [44, -2], [66, 6], [84, 22], [80, 44], [58, 52], [38, 46], [26, 28], [16, 12], [0, 8]], 'róg tylny|róg przedni', 1], ['kan', 'pl', elp(0, -1, 3, 3.6), 'kanał środkowy', 1], ['smu', 'cz', [[3, -76], [16, -78], [16, -44], [8, -18], [3, -18]], 'pęczek smukły'], ['kli', 'cz', [[20, -78], [46, -74], [40, -52], [24, -28], [12, -18], [20, -46]], 'pęczek klinowaty'], ['rw', 'cz', [[98, 26], [110, 20], [100, 44], [86, 56], [82, 50]], 'droga rdzeniowo-wzgórzowa boczna']],
+    droga: [[62, -30], [82, -44], [100, -26], [98, -4], [78, -4], [60, -14]], droga2: [[3, 34], [12, 40], [16, 66], [12, 78], [4, 72]], os: [80, -22], os2: [9, 58], rog: [66, 32], nap: { smu: -1, rw: -1, h1: -1, dp: -1, kli: 1, h2: 1, db: 1 } },
+  pier: { n: 'Rdzeń, część piersiowa', poz: 'segment Th5', la: 'pars thoracica', str: '73, 106', w: 210,
+    obrys: cal([[0, -72], [8, -78], [44, -74], [76, -48], [88, -8], [80, 32], [52, 64], [18, 76], [3, 68], [0, 24]]),
+    cz: [['h', 'szH', [[0, -8], [12, -10], [22, -30], [32, -56], [40, -64], [44, -56], [36, -32], [28, -8], [38, -2], [32, 8], [38, 24], [34, 38], [22, 36], [16, 16], [0, 8]], 'róg boczny', 1], ['kan', 'pl', elp(0, 0, 3, 3.4), 'kanał środkowy', 1], ['smu', 'cz', [[3, -70], [24, -70], [20, -40], [8, -16], [3, -16]], 'sznur tylny']],
+    droga: [[44, -28], [60, -34], [70, -16], [66, 0], [48, -2], [42, -12]], droga2: [[3, 32], [11, 38], [13, 58], [4, 66]], os: [57, -16], os2: [8, 50], rog: [30, 28], nap: { smu: -1, dp: -1, h: 1, db: 1 } },
+  ledz: { n: 'Rdzeń, część lędźwiowa', poz: 'zgrubienie lędźwiowe', la: 'pars lumbalis', str: '73, 106', w: 230,
+    obrys: cal([[0, -74], [8, -80], [46, -76], [82, -50], [98, -8], [88, 36], [56, 70], [18, 80], [3, 70], [0, 30]]),
+    cz: [['h', 'szH', [[0, -10], [16, -14], [28, -34], [38, -58], [54, -64], [62, -52], [52, -30], [40, -10], [52, 0], [70, 12], [72, 36], [54, 50], [34, 46], [22, 28], [14, 12], [0, 10]], 'róg przedni', 1], ['kan', 'pl', elp(0, 0, 3, 3.6), 'kanał środkowy', 1], ['smu', 'cz', [[3, -72], [28, -72], [24, -44], [10, -18], [3, -18]], 'pęczek smukły']],
+    droga: [[60, -32], [78, -34], [88, -14], [80, 0], [64, -4], [56, -16]], os: [74, -18], rog: [56, 26], nap: { smu: -1, h: 1, db: 1 } },
+};
+const FILL = { sz: 'url(#p-sz)', sz2: 'url(#p-sz2)', szH: 'url(#p-szH)', cz: 'url(#p-cz)', ru: 'url(#p-ru)', pw: 'url(#p-pw)', pl: 'url(#p-pl)', ci: 'url(#p-ci)', wl: 'url(#p-wl)', odn: '#FFFDF6', rubin: 'url(#p-rubin)' };
+export function defPrzekrojow(d) { const L = (id, a, b, c) => `<linearGradient id="${id}" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="${c ? .5 : 1}" stop-color="${b}"/>${c ? `<stop offset="1" stop-color="${c}"/>` : ''}</linearGradient>`;
+  d.insertAdjacentHTML('beforeend', L('p-plyta', '#FFFFFF', '#F8F4FC', '#E9E0F5') + L('p-sz', '#D3C3EE', '#B49FDD') + L('p-sz2', '#E4DAF5', '#CDBCEA') + L('p-szH', '#CDBBEC', '#A98FD8') + L('p-cz', '#9CC1F3', '#5E95E2') + L('p-ru', '#EE8BA3', '#D04A70') + L('p-pw', '#FAC08A', '#EE8F37') + L('p-pl', '#C9ECF5', '#86CADF') + L('p-ci', '#6F5798', '#3F2A63') + L('p-wl', '#FBEBC4', '#EFCB7C') + L('p-rubin', '#E2BBD3', '#B987B4') + '<radialGradient id="p-droga"><stop offset="0" stop-color="#E0456D"/><stop offset="1" stop-color="#C42B55"/></radialGradient>'); }
+const ksz = (g, k, a) => k.e ? el('ellipse', { cx: k.e[0], cy: k.e[1], rx: k.e[2], ry: k.e[3], transform: k.e[4] ? `rotate(${k.e[4]} ${k.e[0]} ${k.e[1]})` : null, ...a }, g) : el('path', { d: zamk(k), ...a }, g);
+const lus = k => k.e ? { e: [-k.e[0], k.e[1], k.e[2], k.e[3], -k.e[4]] } : odb(k);
+function oliwka(s) { const P = [], n = 46, X = (a, R) => [s * (82 + Math.cos(a) * R * 1.05), 31 + Math.sin(a) * R * .86], f = i => -2.62 + i / n * 5.1; for (let i = 0; i <= n; i++) { const a = f(i); P.push(X(a, 27 + 3.6 * Math.sin(a * 7.5))); } for (let i = n; i >= 0; i--) { const a = f(i); P.push(X(a, 20.500 + 3.6 * Math.sin(a * 7.5))); } return P; }
+/** rysuje szkiełko; strona: po której stronie omawiana droga (−1 lewa na obrazie, 1 prawa); duzy: więcej światła i linii */
+export function przekroj(g, id, { strona = 1, duzy = false, droga = true } = {}) {
+  const p = PRZEKROJE[id], q = el('g', { class: 'przekroj-tkanki', 'data-poziom': id }, g);
+  el('path', { d: zamk(p.obrys), fill: 'url(#p-plyta)', stroke: '#fff', 'stroke-width': duzy ? 5 : 4, class: 'plyta' }, q); el('path', { d: zamk(p.obrys), fill: 'none', stroke: '#A893CF', 'stroke-width': duzy ? 1.4 : 2 }, q);
+  for (const [k, b, K, , sr] of p.cz) { const s = { fill: FILL[b] || '#ddd', stroke: b === 'odn' ? '#E3D3A6' : '#fff', 'stroke-opacity': .85, 'stroke-width': b === 'odn' ? 1 : 1.3, class: 'st', 'data-st': k }; if (k === 'oli') { for (const z of [-1, 1]) el('path', { d: zamk(oliwka(z), .9), fill: 'url(#p-sz)', stroke: '#8E74C4', 'stroke-width': .9, class: 'st', 'data-st': k }, q); continue; } if (sr) { ksz(q, K.e ? K : cal(K), s); if (b === 'szH' && duzy) el('path', { d: zamk(cal(K)), fill: 'none', stroke: '#8E74C4', 'stroke-width': .8 }, q); } else { ksz(q, K, s); ksz(q, lus(K), s); } }
+  const dr = el('g', { class: 'droga-w-przekroju' }, q), kol = (z) => droga && z === strona ? { fill: 'url(#p-droga)', stroke: '#fff', 'stroke-width': 1.4 } : { fill: '#F3C6D1', stroke: '#fff', 'stroke-width': 1.2, opacity: .75 };
+  if (p.droga) for (const z of [-strona, strona]) ksz(dr, z > 0 ? p.droga : lus(p.droga), kol(z));
+  if (p.droga2) for (const z of [strona, -strona]) ksz(dr, z > 0 ? p.droga2 : lus(p.droga2), z === -strona && droga ? { fill: 'url(#p-droga)', stroke: '#fff', 'stroke-width': 1.2 } : kol(0));
+  if (p.peczki) for (const z of [-strona, strona]) for (const [x, y, a, b] of p.peczki) el('ellipse', { cx: x * z, cy: y, rx: a, ry: b, ...kol(z) }, dr);
+  if (p.krzyz) { for (const z of [strona, -strona]) for (let i = 0; i < 6; i++) { const o = i * 5.2; for (const [w, c] of z === strona && droga ? [[4.4, '#fff'], [3.3, '#C42B55']] : [[4.4, '#fff'], [3.3, '#F0B9C7']]) el('path', { d: `M${-z * (31 - o * .55)} ${80 - o * .5}C${-z * (16 - o * .3)} ${56 - o} ${z * (2 + o * .4)} ${40 - o * .8} ${z * (50 + o * .8)} ${14 - o * 1.05}`, fill: 'none', stroke: c, 'stroke-width': w, 'stroke-linecap': 'round' }, dr); } for (const z of [-1, 1]) el('ellipse', { cx: z * 22, cy: 76, rx: 15, ry: 10, ...(z === -strona && droga ? { fill: 'url(#p-droga)', stroke: '#fff' } : { fill: '#F3C6D1', stroke: '#fff', opacity: .8 }) }, dr); }
+  return q;
+}

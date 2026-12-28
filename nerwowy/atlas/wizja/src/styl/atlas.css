@@ -43,6 +43,9 @@ html, body { margin: 0; height: 100%; }
 /* gdy wysuwa się karta, rysunek robi jej miejsce */
 .plansza svg { transform-origin: 0 52%; transition: transform .5s var(--ruch-osi); } .plansza.z-karta svg { transform: scale(.915); }
 
+.opis-pietra { position: absolute; left: 64%; right: 3%; top: 61.5%; } .opis-pietra h2 { font: 330 28px/1.08 var(--tytuly); letter-spacing: -.008em; } .opis-pietra .gdzie { font: 500 16.5px/1.3 var(--tytuly); color: var(--wrzos); min-height: 1.3em; } .opis-pietra p:not([class]) { margin-top: 6px; font-size: 16.5px; line-height: 1.36; color: #3A2A5A; max-width: 420px; text-wrap: pretty; } .opis-pietra b { font-weight: 650; color: var(--sliwka); } .opis-pietra .zrodlo { margin-top: 8px; font-size: 13.5px; color: var(--wrzos); }
+.ster-pietra { position: absolute; right: 20px; bottom: 16px; display: flex; gap: 10px; } .ster-pietra button:disabled { opacity: .4; }
+
 @media (max-width: 699px) {
   .gora { left: 12px; right: 12px; top: 10px; gap: 10px; } .tytul-ekranu h1 { font-size: 25px; } .tytul-ekranu p { font-size: 15px; }
   .karta { left: 8px; right: 8px; top: auto; bottom: 8px; width: auto; max-height: 52%; transform: translateY(40px); padding: 18px 18px 14px; }

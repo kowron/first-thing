@@ -42,3 +42,14 @@
 /* przecięcie: nici za cięciem szarzeją */
 .nic.martwa .ns { stroke: #D9D0E8; } .nic.martwa .nb { stroke: #A99BC6; } .nic.martwa .nj { stroke: #fff; } .nic path { transition: stroke .5s; }
 .tnie .odcinek text, .tnie .korzen text { cursor: crosshair; }
+
+/* droga przez piętra */
+.ton-ruch2 .ns { stroke: #EA7D98; } .ton-ruch2 .nb { stroke: #A93458; } .ton-ruch2 .nj { stroke: #FDE0E7; }
+.ton-ruch3 .ns { stroke: #B32A50; } .ton-ruch3 .nb { stroke: #6F1230; } .ton-ruch3 .nj { stroke: #F09AB0; }
+.pietro { cursor: pointer; } .pietro .plyta { transition: stroke .3s; } .pietro.akt .plyta { stroke: #FFE08A; stroke-width: 9; } .pietro .przekroj-tkanki { transition: opacity .3s; }
+.nap-pietro { font: 500 18px/1 var(--tytuly); fill: var(--wrzos); transition: fill .3s; } .przystanek { cursor: pointer; } .przystanek circle { fill: #F4EFFA; stroke: #A893CF; stroke-width: 1.5; transition: all .3s; } .przystanek.akt circle { fill: var(--ametyst); stroke: #fff; stroke-width: 2.5; r: 10px; } .przystanek.akt .nap-pietro { fill: var(--sliwka); font-weight: 680; }
+.winda-nic { stroke: var(--nitka); stroke-width: 2; } .winda-oslonka { stroke: var(--ametyst); stroke-width: 6; stroke-linecap: round; transition: d .4s var(--ruch-osi); }
+.nap-ile { font: 560 22px/1 var(--tytuly); font-feature-settings: 'lnum'; fill: var(--ruch-b); }
+.odnosnik { fill: none; stroke: #A797C6; stroke-width: 1.1; } .odnosnik.wazny { stroke: var(--ruch); stroke-width: 1.4; } .kropka { fill: #fff; stroke: #7C69A6; stroke-width: 1.4; } .kropka.wazna { stroke: var(--ruch); stroke-width: 2; } .droga-n { fill: var(--ruch-b); }
+@keyframes drgnij { 30% { transform: scale(1.35, .8); } 60% { transform: scale(.94, 1.08); } } .wrzeciono path { transform-box: fill-box; transform-origin: center; } .drgnal path { animation: drgnij .6s ease-out; }
+@media (prefers-reduced-motion: reduce) { .drgnal path { animation: none; } }
