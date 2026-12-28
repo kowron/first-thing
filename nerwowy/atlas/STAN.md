@@ -31,3 +31,11 @@
   - Zakręty brać z BodyParts3D 4.0 i 4.3 razem – składają się w jedną powierzchnię naszego mózgowia. Zakręty z atlasu Allena i z Z-Anatomy mają inny kształt: nie mieszać ich z naszymi w jednej scenie.
   - „Fusiform gyrus” i „lateral occipitotemporal gyrus” z modeli to u Bochenka zakręt potyliczno-skroniowy przyśrodkowy (s. 330).
   - `ciecia` w czterech okolicach: przybliżone miejsca przekrojów na naszym ciele.
+- 28.12, 13:09 – REJESTR-MIĘDZYMÓZGOWIE (wzgórze, nadwzgórze, zawzgórze, podwzgórze z przysadką, niskowzgórze, komora trzecia – co wchodzi do atlasu, podział na okolice i schematy): start. Pliki: `dane/rejestr_miedzymozgowie.json`, `dane/rejestr_miedzymozgowie.md`, `dane/sceny_miedzymozgowie.json`.
+- 28.12, 13:35 – REJESTR-MIĘDZYMÓZGOWIE: gotowe. `dane/rejestr_miedzymozgowie.json` (178 struktur; to samo jako drzewo w `dane/rejestr_miedzymozgowie.md`) i `dane/sceny_miedzymozgowie.json`: 4 okolice 3D i 43 schematy, w tym 23 w pierwszej fali.
+  - Struktury z innych części (sklepienie, kora, skrzyżowanie i pasmo wzrokowe, drogi, tętnice) stoją w `odsylacze` (133). Pole `czesci` może wskazywać odsyłacz (np. przednia ściana komory trzeciej). Żadna struktura nie ma dwóch pełnych wpisów.
+  - Schemat `s-konary-wzgorza` jest wspólny z kresomózgowiem – buduje się raz. `s-przekroj-czolowy-miedzymozgowia` to to samo cięcie co `s-przekroj-czolowy-ciala-suteczkowate`, w większym kadrze.
+  - Bryły bez nazw zbiorczych: 36 gotowych, 32 częściowe, 22 do zbudowania, 13 to miejsca do zaznaczenia. Do zbudowania głównie: blaszki rdzenne, jądro siatkowate, konary wzgórza, drogi do przysadki, strop komory trzeciej.
+  - Jądra wzgórza z atlasu Allena nie pasują do naszego ciała bez wpasowania – jedno przekształcenie dla wszystkich jest w uwagach okolicy `o-wzgorze`. Brył „thalamus” i „hypothalamus” z tego zbioru nie używać jako całości.
+  - Jądro niskowzgórzowe brać z atlasu Allena, nie z BodyParts3D 4.3 (tam leży za daleko z tyłu). Jądra podwzgórza z BodyParts3D 4.3 leżą dobrze, ale są płaskie – pogrubić.
+  - Szyszynki i przysadki nie ma dokładnie w tomach IV i V: część nazw i dwie ryciny pochodzą z dawnego wydania tomu V i tak są podpisane („dawne wydanie”).
