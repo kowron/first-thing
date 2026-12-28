@@ -12,7 +12,7 @@
   an.append(el, h('header', { class: 'mak-gora' }, h('button', { class: 'mak-guzik mak-sam', 'aria-label': 'Wróć', onclick: () => MAK.wroc() }, ik('wroc')), tyt, prawe), karta, dymek);
   let otwarta = false, wyb = null, wlasne = [];
   /** miejsce na ekranie według umowy, p. 5 */
-  const ekran = MAK.ekran = () => { const w = an.clientWidth, H = an.clientHeight, urz = w < 700 || H < 500 ? 'telefon' : (w < 1400 && H < 1000) || w < 1000 ? 'tablet' : 'komputer', pion = H > w, tel = urz === 'telefon', gora = tel ? 66 : 84, dol = tel || pion, k = otwarta ? (dol ? 'dol' : 'bok') : null, wolne = { x: 0, y: gora, w: k === 'bok' ? w - 336 : w, h: H - gora - (k === 'dol' ? karta.offsetHeight + 8 : tel ? 74 : 0) }; return { urz, w, h: H, pion, karta: k, wolne }; };
+  const ekran = MAK.ekran = () => { const w = an.clientWidth, H = an.clientHeight, urz = w < 700 ? 'telefon' : (w < 1400 && H < 1000) || w < 1000 ? 'tablet' : 'komputer', pion = H > w, tel = urz === 'telefon', gora = tel ? 66 : 84, dol = tel || pion, k = otwarta ? (dol ? 'dol' : 'bok') : null, wolne = { x: 0, y: gora, w: k === 'bok' ? w - 336 : w, h: H - gora - (k === 'dol' ? karta.offsetHeight + 8 : tel ? 74 : 0) }; return { urz, w, h: H, pion, karta: k, wolne }; };
   const klasy = () => { const e = ekran(); for (const [k, t] of [['an-tel', e.urz === 'telefon'], ['an-tab', e.urz === 'tablet'], ['an-komp', e.urz === 'komputer'], ['an-pion', e.pion], ['mak-dol', e.urz === 'telefon' || e.pion]]) an.classList.toggle(k, t); return e; };
   const uloz = () => { const e = klasy(); MAK.schemat?.rozmiar(e); };
   const guzik = (i, n, na, a = {}) => h('button', { class: 'mak-guzik', onclick: na, ...a }, ik(i), h('span', {}, n));

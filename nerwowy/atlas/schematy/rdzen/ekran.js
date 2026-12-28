@@ -178,8 +178,9 @@ export class Ekran {
   prawyBrzeg() { if (this.wyb == null && !this.ciecie) return 0; const r = this.R.svg.getBoundingClientRect(), k = r.width / this.R.pole[2]; return k ? Math.max(0, ...this.ramki(this.R).filter(q => q.g.classList.contains('sch-wyb') && q.e.tagName === 'text').map(q => (q.r - r.left) / k)) : 0; }
   /** wstęga: rysunek na pełną wysokość, przesuwany w bok; napisów nie zmniejszamy */
   ulozWstege(e) {
-    const R = this.R, [px, py, pw, ph] = R.pole, S = R.svg, hw = e.h - e.wolne.y - (this.dol0 ?? 74), ph2 = ph - PUSTE, wys = e.urz === 'telefon' ? Math.max(hw, .83 * ph2) : Math.min(hw, 1.05 * ph2), k = wys / ph2, gora = e.wolne.y + Math.max(0, (hw - wys) / 2), dol = e.karta === 'dol' ? e.h - e.wolne.y - e.wolne.h + 10 : Math.max(this.dol0 ?? 74, e.h - gora - wys);
-    S.setAttribute('viewBox', [px, py + PUSTE, pw, ph2].join(' ')); S.style.transform = ''; const uloz = d => Object.assign(S.style, { left: 0, top: 0, width: k * pw + 'px', height: wys + 'px', margin: `${gora}px 0 ${d}px` }); clearTimeout(this.tw);
+    const R = this.R, [px, py, pw, ph] = R.pole, S = R.svg, hw = e.h - e.wolne.y - (this.dol0 ?? 74), ph2 = ph - PUSTE, wys = e.urz === 'telefon' ? Math.max(hw, .83 * ph2) : hw < .7 * ph2 ? .76 * ph2 : Math.min(hw, 1.05 * ph2), k = wys / ph2, zBoku = e.karta === 'bok' ? e.w - e.wolne.w : 0,      // telefon na boku: ekran niski, więc rysunek przesuwa się też w pionie
+      gora = e.wolne.y + Math.max(0, (hw - wys) / 2), dol = e.karta === 'dol' ? e.h - e.wolne.y - e.wolne.h + 10 : Math.max(this.dol0 ?? 74, e.h - gora - wys);
+    S.setAttribute('viewBox', [px, py + PUSTE, pw, ph2].join(' ')); S.style.transform = ''; const uloz = d => Object.assign(S.style, { left: 0, top: 0, width: k * pw + 'px', height: wys + 'px', margin: `${gora}px ${zBoku}px ${d}px 0` }); clearTimeout(this.tw);
     if (!e.karta && this.zKarta && this.ruch) { this.pl.scrollTo({ top: 0, behavior: 'smooth' }); this.tw = this.poChwili(() => uloz(dol), 380); } else uloz(dol); this.zKarta = !!e.karta;
   }
   /** osobny rysunek na pion: cała szerokość ekranu, przewija się tylko w dół */
@@ -191,8 +192,8 @@ export class Ekran {
   doWybranego() {
     const e = this.ekran; if (!e || (this.wyb == null && !this.ciecie)) return; if (!this.wst) { if (e.karta === 'bok') this.ulozCaly(e); return; }
     cancelAnimationFrame(this.dw); this.dw = requestAnimationFrame(() => {
-      if (!this.R) return; const s = this.wyb != null ? this.rozwin(this.wyb) : new Set(), Q = this.ciecie ? [this.ramkaCiecia()] : this.ramki(this.R).filter(q => s.has(q.id)); if (!Q.length || !Q[0] || s.size > 7) return; const r = this.pl.getBoundingClientRect(), x0 = Math.min(...Q.map(q => q.x)), x1 = Math.max(...Q.map(q => q.r)), y0 = Math.min(...Q.map(q => q.y)), y1 = Math.max(...Q.map(q => q.b)), sv = this.R.svg.getBoundingClientRect(), koniec = !this.ciecie && (x1 - sv.left) / sv.width > .7;
-      this.pl.scrollTo({ left: this.pl.scrollLeft + (koniec ? x1 - r.right + 18 : (x0 + x1) / 2 - (r.left + r.right) / 2), top: this.pl.scrollTop + (y0 + y1) / 2 - r.top - (this.ekran.wolne.y + this.ekran.wolne.h * .5), behavior: this.ruch ? 'smooth' : 'auto' });
+      if (!this.R) return; const s = this.wyb != null ? this.rozwin(this.wyb) : new Set(), Q = this.ciecie ? [this.ramkaCiecia()] : this.ramki(this.R).filter(q => s.has(q.id)); if (!Q.length || !Q[0] || s.size > 7) return; const r = this.pl.getBoundingClientRect(), x0 = Math.min(...Q.map(q => q.x)), x1 = Math.max(...Q.map(q => q.r)), y0 = Math.min(...Q.map(q => q.y)), y1 = Math.max(...Q.map(q => q.b)), sv = this.R.svg.getBoundingClientRect(), koniec = !this.ciecie && (x1 - sv.left) / sv.width > .7, lewy = r.left + e.wolne.x, prawy = lewy + e.wolne.w;
+      this.pl.scrollTo({ left: this.pl.scrollLeft + (koniec ? x1 - prawy + 18 : (x0 + x1) / 2 - (lewy + prawy) / 2), top: this.pl.scrollTop + (y0 + y1) / 2 - r.top - (this.ekran.wolne.y + this.ekran.wolne.h * .5), behavior: this.ruch ? 'smooth' : 'auto' });
     });
   }
 

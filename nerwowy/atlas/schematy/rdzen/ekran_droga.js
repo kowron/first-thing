@@ -110,7 +110,7 @@ export class EkranDrogi extends Ekran {
 
   // ——— miejsce na ekranie ———
   ukladNa() { return this.uklad || (this.uklad = { klucz: 'pietra' }); }
-  rozmiar(e) { const tel = this.ekran?.urz === 'telefon'; super.rozmiar(e); if (tel !== (e.urz === 'telefon')) this.ustaw(this.akt); }
+  rozmiar(e) { const tel = this.ekran?.urz === 'telefon'; this.w.classList.toggle('sch-nisko', this.czyWstega(e) && e.w > e.h); super.rozmiar(e); if (tel !== (e.urz === 'telefon')) this.ustaw(this.akt); }
   ulozCaly(e) {
     const { s, x, y } = this.caly(e), [px, py, pw, ph] = this.R.pole, bok = e.karta === 'bok', st = { left: x + 'px', top: y + 'px', width: s * pw + 'px', height: s * ph + 'px', margin: 0 }; for (const R of [this.R, this.R2]) { R.svg.setAttribute('viewBox', [px, py, pw, ph].join(' ')); Object.assign(R.svg.style, st); }
     // karta zajmuje miejsce opisu: stos się zmniejsza, a przekrój przysuwa się do niego
@@ -120,11 +120,17 @@ export class EkranDrogi extends Ekran {
   }
   /** pion: wieża i lista pięter u góry, duży przekrój pod nimi, opis na dole; gdy karta zabiera za dużo, zostaje sam przekrój */
   ulozWstege(e) {
-    const { w, wolne } = e, y0 = wolne.y, H = e.karta === 'dol' ? wolne.h : e.h - y0 - (this.dol0 ?? 74), n = this.pietra.length, m = Math.max(12, w * .015); this.R.svg.setAttribute('viewBox', PION.wieza); this.R2.svg.setAttribute('viewBox', PION.duzy); for (const R of [this.R, this.R2]) Object.assign(R.svg.style, { left: 0, top: 0, width: '100%', height: '100%', margin: 0, transform: '' });
+    if (e.w > e.h) return this.ulozNisko(e); const { w, wolne } = e, y0 = wolne.y, H = e.karta === 'dol' ? wolne.h : e.h - y0 - (this.dol0 ?? 74), n = this.pietra.length, m = Math.max(12, w * .015); this.R.svg.setAttribute('viewBox', PION.wieza); this.R2.svg.setAttribute('viewBox', PION.duzy); for (const R of [this.R, this.R2]) Object.assign(R.svg.style, { left: 0, top: 0, width: '100%', height: '100%', margin: 0, transform: '' });
     const poz = (q, x, y, sz, wy) => Object.assign(q.style, { left: x + 'px', top: y + 'px', width: sz + 'px', height: wy + 'px', right: 'auto', bottom: 'auto' });
     const hp0 = w * 372 / 652, ciasno = !!e.karta && H < n * 34 + Math.min(hp0, 330); this.w.classList.toggle('sch-ciasno', ciasno);
     if (ciasno) { const hs = Math.min(H - 34, hp0); poz(this.pl2, 0, y0 + 30 + (H - 34 - hs) / 2, w, hs); poz(this.gdzie, m + 4, y0 + (H - 34 - hs) / 2, w - 2 * m, 28); return; }
     const hw = e.karta ? Math.min(460, Math.max(n * 34, H - Math.min(hp0, 400))) : Math.max(n * 38, Math.min(H * .43, 460)), hp = Math.min(e.karta ? H - hw : H * .33, hp0), y1 = y0 + hw, y2 = y1 + hp + 6; poz(this.pl, 0, y0, w / 2, hw); poz(this.lista, w * .51, y0 + 8, w * .49 - m, hw - 12); poz(this.pl2, 0, y1, w, hp); poz(this.opis, Math.max(16, w * .075 * (w > 699)), y2, w - 2 * Math.max(16, w * .075 * (w > 699)), y0 + H - y2);
+  }
+  /** telefon na boku: wieża, lista pięter i przekrój obok siebie, opis pod przekrojem po przesunięciu w dół; z kartą zostaje sam przekrój */
+  ulozNisko(e) {
+    const y0 = e.wolne.y, H = Math.max(240, e.h - y0 - 10), W = e.wolne.w, m = 12, ciasno = !!e.karta; this.w.classList.toggle('sch-ciasno', ciasno); this.R.svg.setAttribute('viewBox', PION.wieza); this.R2.svg.setAttribute('viewBox', PION.duzy); for (const R of [this.R, this.R2]) Object.assign(R.svg.style, { left: 0, top: 0, width: '100%', height: '100%', margin: 0, transform: '' });
+    const poz = (q, x, y, sz, wy) => Object.assign(q.style, { left: x + 'px', top: y + 'px', width: sz + 'px', height: wy + 'px', right: 'auto', bottom: 'auto' }); if (ciasno) { const hs = Math.min(e.wolne.h - 34, W * 372 / 652); poz(this.gdzie, m + 4, y0, W - 2 * m, 28); poz(this.pl2, 0, y0 + 30, W, hs); return; }
+    const wt = H * .56, wl = Math.min(210, W * .25), x2 = m + wt + wl + m, wp = W - x2 - m, hp = Math.min(H, wp * 372 / 652); poz(this.pl, m, y0, wt, H); poz(this.lista, m + wt, y0, wl, H); poz(this.pl2, x2, y0 + (H - hp) / 2, wp, hp); poz(this.opis, x2 + m, y0 + H + 14, wp - m, 200);
   }
   prawyBrzeg() { return 0; }
   doWybranego() {}
