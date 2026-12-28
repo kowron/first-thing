@@ -1,6 +1,6 @@
 # Atlas układu nerwowego i zmysłów – plan i stan (prowadzi koordynator)
 
-Termin: całość gotowa do 3 stycznia. Praca ciągła. Punkty: najwyżej 8 naraz (Opus 2, Sonnet 1); Opus na najwyższym wysiłku, Sonnet tylko tam, gdzie nie odbije się to na jakości.
+Termin: całość gotowa do 3 stycznia. Praca ciągła. Punkty: **najwyżej 7 naraz** (Opus 2, Sonnet 1), czyli najwyżej 3 Opusy i 1 Sonnet (decyzja właściciela z 28.12, bo limit schodził za szybko; wcześniej 8). Wysiłek według rozdziału „Tempo”.
 Zasady i ścieżki: `ZLECENIE_WSPOLNE.md`. Dziennik agentów: `STAN.md`.
 
 Strony:
@@ -36,6 +36,8 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
   - Wizja, silnik, scalenie, przejścia artystyczne: **max**. Pozostałe zakresy (światy nazw), kontrole, poprawki i rewizje: **xhigh**.
   - **Sonnet:** tylko tam, gdzie na pewno zrobi tak samo dobrze jak Opus albo lepiej (proste, szerokie, mechaniczne; Opus bywa tam gorszy, bo za dużo kombinuje) – najwyżej ok. 12% roboty, do 15% przy bardzo szerokiej prostej pracy.
   - Każde zadanie „według wzoru” dostaje w zleceniu wskazanie konkretnej wzorcowej okolicy lub schematu jako szkieletu.
+  - **Medium (zgoda właściciela, 28.12):** najprostsze okolice (do ok. 20% okolic) i najprostsze schematy (do ok. 35% schematów), robione już według wzoru, mogą iść na medium.
+  - Rachunek właściciela (28.12, ok. 15:50): pełne okno 5-godzinne = zawsze 14% limitu tygodniowego; zużyte 14% tygodniowego = 12% puli (118), przy postępie ok. 9% → o jedną czwartą za mało roboty na zużycie. Agenci na max dają mało w stosunku do zużycia: max tylko dla uzgodnionych wzorców i przejść artystycznych, nic ponadto.
 - Kolejność: najważniejsze najpierw, trzecia fala schematów na końcu (zapas, gdyby budżet się kończył).
 - Po pierwszych kilku schematach zmierzyć, ile naprawdę kosztuje jeden na max i na xhigh, i przeliczyć plan; tempo sprawdzać co ok. 10% limitu.
 
