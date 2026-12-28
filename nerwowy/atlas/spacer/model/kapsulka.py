@@ -28,6 +28,7 @@ def okienka(K):
     o = jama.osie_strz(); s = jama.STO; q = [(K.X - s[0]) * float(a[0]) + (K.Y - s[1]) * float(a[1]) + (K.Z - s[2]) * float(a[2]) for a in o]; ow = np.maximum((np.sqrt((q[0] / .72) ** 2 + (q[1] / 1.42) ** 2) - 1) * .72, np.abs(q[2] - .2) - 1.0)
     rw = M['Round_Window'][0]; c = rw.mean(0); n = jama.OKR_N / np.linalg.norm(jama.OKR_N); k = K.rura([c - n * .5, c + n * 1.5], [.68, .74]); return np.minimum(ow, k)
 def pola(K, wyg): fv = K.gladko(K.bryla(*M['Scala_Vestibuli']), wyg); ft = K.gladko(K.bryla(*M['Scala_Tympani']), wyg); return fv, ft
+b_ = ST['blednik']; j_ = np.array([bool(e) and e[0] == 'schody-przedsionka' for e in E])[b_['lab']] & (np.linalg.norm(b_['v'] - (-4.05, 2.75, -4.1), axis=1) < 1.9); b_['lab'][j_] = next(i for i, e in enumerate(E) if e and e[0] == 'otwor-przedsionkowy-slimaka')      # wejście do schodów widziane z przedsionka nazywa się otworem przedsionkowym
 drz = cKDTree(np.vstack([ST['blednik']['v'], ST['schody-bebenka']['v']])); lab_ = np.r_[ST['blednik']['lab'], ST['schody-bebenka']['lab']]
 OKS = et('okienko-slimaka', 'zakret-podstawny-slimaka', 'slimak'); JEST_SL = np.array([any(a in ('slimak', 'schody-przedsionka', 'schody-bebenka') for a in e) and 'przedsionek' not in e for e in E])
 def slimakowe(p): return JEST_SL[lab_[drz.query(p)[1]]]                                                   # czy najbliższe światło należy do ślimaka
@@ -87,7 +88,7 @@ kosc = np.minimum(smax(sk, zdj, .05), np.minimum(smax(smax(sk, wr, .06), -(H + 1
 v, t = upr(*K.siatka(kosc), 26000, 12); t = t[K.probka(SL, v[t].mean(1)) > -.2]; h, r = os_(v); pr = lambda f: K.probka(f, v); lb = nazwij(v); lab = np.where(pr(wr) < .03, WRZ, lb); bv, bt = pr(fv), pr(ft); wn = np.minimum(bv, bt) < .13; lab = np.where(wn & (pr(wr) > .03), np.where(bv < bt, SP, SB), lab); lab = np.where((pr(prz) < .07) & (pr(bl) < 1.0) & (pr(wr) > -.1), BLA, lab); lab = np.where(wn & (np.linalg.norm(v - SZC, axis=1) < .8), SZP, lab)
 dodaj('slimak-otwarty', v, t, lab, 'kosc-blednika')
 blon = np.maximum(np.maximum(prz, -(bl - KOST + .05) * .9), np.maximum(zdj, np.maximum(zew + .1, np.minimum(fv, ft) - .12))); v, t = upr(*K.siatka(blon), 6000, 12); dodaj('blaszka-blonna', v, t, np.full(len(v), BLO), 'blona-slimaka')
-n8 = next(c for c in CZ if c['n'] == 'n-VIII'); h, r = os_(n8['v']); n8['v'], n8['t'] = przytnij(n8['v'], n8['t'], np.minimum(np.maximum(-(h + 1.0), r - 4.8), np.maximum(-(h + 1.75), r - 2.9))); n8['lab'] = np.full(len(n8['v']), n8['lab'][0])          # nerw kończy się w podstawie ślimaka; dalej biegnie w kości
+n8 = next(c for c in CZ if c['n'] == 'n-VIII'); h, r = os_(n8['v']); n8['v'], n8['t'] = przytnij(n8['v'], n8['t'], np.minimum(np.maximum(-(h + 1.0), r - 4.8), np.maximum(-(h + 1.75), r - 4.2))); n8['lab'] = np.full(len(n8['v']), n8['lab'][0])          # nerw kończy się w podstawie ślimaka; dalej biegnie w kości
 D['punkty']['CIE'] = CIE.round(3).tolist(); D['czesci'] = [{k: x for k, x in c.items() if k not in ('v', 't', 'lab')} | dict(nv=len(c['v']), nt=len(c['t'])) for c in CZ]
 json.dump(D, open(ROB + '/model.json', 'w'), ensure_ascii=False); np.savez_compressed(ROB + '/model.npz', **{f'{k}{i}': c[n] for i, c in enumerate(CZ) for k, n in (('v', 'v'), ('t', 't'), ('l', 'lab'))}); log('razem', sum(len(c['t']) for c in CZ), 'etykiet', len(E))
 if '--podglad' in sys.argv:

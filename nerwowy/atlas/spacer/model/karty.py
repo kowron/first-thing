@@ -33,6 +33,7 @@ for n, c in enumerate(D['czesci']):
             if not E[e] or c['n'] == 'kapsulka' and 'slimak' in E[e]: continue
             j = l == e
             for k, i in enumerate(E[e]):
+                if q == 'v' and i in ('schody-przedsionka', 'kanal-spiralny-slimaka', 'slimak'): continue                 # z przedsionka widać tylko otwór; schody nazywają się w ślimaku
                 if q == 'p' and c['n'] == 'jama' or c['mat'] == 'blednik' and q == 'v' and v[j].mean(0)[0] > -3.2: continue
                 ob.setdefault((q, i, 0 if k == 0 else 1), []).append((v[j], nv[j] * (-1 if c['n'] == 'blona' and q == 'j' else 1), pw[j]))
 from embreex import rtcore_scene as rtcs
