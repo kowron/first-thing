@@ -73,3 +73,4 @@
   - Do `przekroje.js` trzeba dorobić czwartą płytkę rdzenia – część krzyżową; korzystają z niej cztery schematy.
   - Bryły bez nazw zbiorczych: 12 gotowych, 12 częściowych, 13 do zbudowania (głównie jądra ruchowe, jądro piersiowe, drobne spoidła i pęczki, nić końcowa), 6 to miejsca do zaznaczenia.
 - 28.12, 14:50 – REJESTR-UCHO (narząd przedsionkowo-ślimakowy: ucho zewnętrzne, środkowe i wewnętrzne – co wchodzi do atlasu, podział na okolice i schematy; tryb Zmysły): start. Pliki: `dane/rejestr_ucho.json`, `dane/rejestr_ucho.md`, `dane/sceny_ucho.json`.
+- 28.12, 14:52 – REJESTR-OKO (narząd wzroku: gałka oczna, mięśnie, powieki, spojówka, narząd łzowy, oczodół, naczynia i nerwy oka – co wchodzi do atlasu, podział na okolice i schematy; tryb Zmysły): start. Pliki: `dane/rejestr_oko.json`, `dane/rejestr_oko.md`, `dane/sceny_oko.json`. Komórki siatkówki, pole widzenia i tętnica oczna dostaną tu pełny wpis (dotąd w rejestrze dróg).
