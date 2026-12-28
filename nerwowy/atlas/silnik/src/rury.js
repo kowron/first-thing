@@ -121,21 +121,44 @@ function odcinek(e, E, wy) {
   return M;
 }
 
-/** Nerwy jednej paczki. e = lista odcinków do zbudowania (z numerami), E = wszystkie znane odcinki (rodzice mogą być w innej paczce) */
+/** lekka siatka na dalekie widoki: pięć boków, pierścienie tylko na zakrętach, bez zaokrąglonych przejść (z daleka i tak ich nie widać) */
+const BOKI0 = 5;
+function odcinek0(e, wy) {
+  const o = os(e), S = [0]; let kat = 0, ost = 0; for (let i = 1; i < o.n - 1; i++) { const a = 3 * i - 3, b = 3 * i; kat += Math.acos(Math.max(-1, Math.min(1, o.T[a] * o.T[b] + o.T[a + 1] * o.T[b + 1] + o.T[a + 2] * o.T[b + 2]))); if (kat > .2 || o.s[i] - ost > 60) { if (o.dl - o.s[i] > .8) S.push(o.s[i]); kat = 0; ost = o.s[i]; } } S.push(o.dl);
+  for (const s of S) { const w = wMiejscu(o, s, W1); for (let q = 0; q <= BOKI0; q++) { const c = Math.cos(q / BOKI0 * 2 * Math.PI), si = Math.sin(q / BOKI0 * 2 * Math.PI), nx = w[7] * c + w[10] * si, ny = w[8] * c + w[11] * si, nz = w[9] * c + w[12] * si; wy.P.push(w[0] + nx * w[3], w[1] + ny * w[3], w[2] + nz * w[3]); wy.N.push(nx, ny, nz, q / BOKI0); wy.T.push(w[4], w[5], w[6]); wy.Q.push(w[3], s, e.nr); } }
+  return S.length;
+}
+
+const siatka = (gl, wy, I) => { const nv = wy.P.length / 3, N = new Int8Array(4 * nv), T = new Int8Array(4 * nv); for (let i = 0; i < nv; i++) for (let k = 0; k < 4; k++) { N[4 * i + k] = Math.round(127 * wy.N[4 * i + k]); if (k < 3) T[4 * i + k] = Math.round(127 * Math.max(-1, Math.min(1, wy.T[3 * i + k]))); } return new Siatka(gl, [[new Float32Array(wy.P), 3], [N, 4, gl.BYTE, true], [T, 4, gl.BYTE, true], [new Float32Array(wy.Q), 3]], nv > 65535 ? new Uint32Array(I) : new Uint16Array(I)); };
+const pusto = () => ({ P: [], N: [], T: [], Q: [], wiersze: 0 });
+
+/** Nerwy jednej paczki. L = odcinki do zbudowania (z numerami), E = wszystkie znane odcinki (rodzice mogą być w innej paczce).
+    Lekka siatka powstaje od razu. Dokładna – dopiero gdy jest potrzebna, kawałkami (okolica ciała × poziom), po kilka milisekund na klatkę, zaczynając od tego, co widać. */
 export class Rury {
   constructor(gl, L, E) {
-    this.L = L; const kolej = L.slice().sort((a, b) => a.pz - b.pz || a.kom - b.kom || a.nr - b.nr), wy = { P: [], N: [], T: [], Q: [], wiersze: 0 }, I = []; this.kaw = []; let kw = null;
+    this.gl = gl; this.L = L; this.E = E; const kolej = L.slice().sort((a, b) => a.pz - b.pz || a.kom - b.kom || a.nr - b.nr), wy = pusto(), I = []; this.kaw = []; this.nt = 0; let kw = null;
     for (const e of kolej) {
-      const v0 = wy.P.length / 3, w0 = wy.wiersze, M = odcinek(e, E, wy), n = wy.wiersze - w0, key = e.pz * 1e4 + e.kom, i0 = I.length;
-      for (let j = 0; j < n - 1; j++) for (let q = 0; q < M; q++) { const a = v0 + j * (M + 1) + q, b = a + M + 1; I.push(a, a + 1, b, a + 1, b + 1, b); }
-      e.trk = [i0, I.length - i0]; if (!kw || kw.key !== key || I.length - kw.od > 60000) { kw = { key, od: i0, ile: 0, nry: [], b: null }; this.kaw.push(kw); }
-      kw.ile = I.length - kw.od; kw.nry.push(e.nr); kw.b = kw.b ? suma(kw.b, e.b) : e.b.slice();
+      const key = e.pz * 1e4 + e.kom, v0 = wy.P.length / 3, n = odcinek0(e, wy), i0 = I.length; for (let j = 0; j < n - 1; j++) for (let q = 0; q < BOKI0; q++) { const a = v0 + j * (BOKI0 + 1) + q, b = a + BOKI0 + 1; I.push(a, a + 1, b, a + 1, b + 1, b); } e.trk0 = [i0, I.length - i0]; e.trk = null;
+      if (!kw || kw.key !== key || kw.L.length > 24) { kw = { key, od: i0, ile: 0, L: [], b: null, s: null, wy: null, gdzie: 0 }; this.kaw.push(kw); } kw.ile = I.length - kw.od; kw.L.push(e); kw.b = kw.b ? suma(kw.b, e.b) : e.b.slice();
     }
-    const nv = this.nv = wy.P.length / 3, N = new Int8Array(4 * nv), T = new Int8Array(4 * nv); for (let i = 0; i < nv; i++) for (let k = 0; k < 4; k++) { N[4 * i + k] = Math.round(127 * wy.N[4 * i + k]); if (k < 3) T[4 * i + k] = Math.round(127 * Math.max(-1, Math.min(1, wy.T[3 * i + k]))); }
-    this.nt = I.length / 3; this.s = new Siatka(gl, [[new Float32Array(wy.P), 3], [N, 4, gl.BYTE, true], [T, 4, gl.BYTE, true], [new Float32Array(wy.Q), 3]], nv > 65535 ? new Uint32Array(I) : new Uint16Array(I));
+    this.s0 = siatka(gl, wy, I);
   }
-  /** zakresy kawałków w kadrze, w których coś wyrosło; wyr: tylko odcinki spełniające warunek */
-  zakresy(K, wzrost, tylko) { const Z = []; for (const k of this.kaw) { if (!K.wKadrze(k.b, 6)) continue; if (tylko) { for (const n of k.nry) if (tylko(n)) { const e = this.E ? this.E[n] : null; Z.push((e || this.L.find(x => x.nr === n)).trk); } } else if (k.nry.some(n => wzrost[n] > .0005)) Z.push([k.od, k.ile]); } return Z; }
-  zwolnij() { this.s.zwolnij(); }
+  /** dokładne siatki tego, co widać; najwyżej ms milisekund; zwraca, czy coś jeszcze zostało */
+  dokladaj(K, wzrost, ms) {
+    const t0 = performance.now(); for (const k of this.kaw) {
+      if (k.s || !K.wKadrze(k.b, 6) || !k.L.some(e => wzrost[e.nr] > .0005)) continue; if (!k.wy) { k.wy = pusto(); k.I = []; }
+      while (k.gdzie < k.L.length) { const e = k.L[k.gdzie], w = k.wy, v0 = w.P.length / 3, w0 = w.wiersze, M = odcinek(e, this.E, w), n = w.wiersze - w0, i0 = k.I.length; for (let j = 0; j < n - 1; j++) for (let q = 0; q < M; q++) { const a = v0 + j * (M + 1) + q, b = a + M + 1; k.I.push(a, a + 1, b, a + 1, b + 1, b); } e.trk = [i0, k.I.length - i0]; k.gdzie++; if (performance.now() - t0 > ms) return true; }
+      k.s = siatka(this.gl, k.wy, k.I); this.nt += k.I.length / 3; k.nI = k.I.length; k.wy = k.I = null; if (performance.now() - t0 > ms) return true;
+    }
+    return false;
+  }
+  /** rysuje to, co jest w kadrze i już wyrosło; tylko – warunek na numer odcinka; lekko – lekka siatka; zwraca liczbę wywołań karty */
+  rysuj(K, wzrost, tylko, lekko) {
+    const Z0 = []; let w = 0; for (const k of this.kaw) {
+      if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005)) continue; if (dok) w += k.s.rysuj([[0, k.nI]]); else Z0.push([k.od, k.ile]); continue; }
+      const Z = dok ? [] : Z0; for (const e of k.L) if (tylko(e.nr)) Z.push(dok ? e.trk : e.trk0); if (dok && Z.length) w += k.s.rysuj(Z);
+    } return Z0.length ? w + this.s0.rysuj(Z0) : w;
+  }
+  zwolnij() { this.s0.zwolnij(); for (const k of this.kaw) if (k.s) k.s.zwolnij(); }
 }
 export function suma(a, b) { const dx = b[0] - a[0], dy = b[1] - a[1], dz = b[2] - a[2], d = Math.hypot(dx, dy, dz); if (d + b[3] <= a[3]) return a; if (d + a[3] <= b[3]) return b.slice(); const R = (d + a[3] + b[3]) / 2, t = (R - a[3]) / (d || 1); return [a[0] + dx * t, a[1] + dy * t, a[2] + dz * t, R]; }

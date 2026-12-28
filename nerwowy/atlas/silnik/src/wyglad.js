@@ -81,7 +81,7 @@ export const WYGLAD = {
   przekroj: { kreski: .0, kreskiMm: 4 },
 
   ruch: { wejscie: 1700, wybor: 420, impuls: 2600, warstwa: 380 },                                               // czasy w ms
-  jakosc: { gestosc: 2, gestoscWRuchu: 2, celMs: 21, najmniej: 1 },                                              // gęstość pikseli: w spoczynku, w ruchu (sama spada, gdy klatka trwa dłużej niż celMs), dolna granica
+  jakosc: { gestosc: 2, gestoscWRuchu: 2, celMs: 21, najmniej: 1, lekkaSiatka: 1.3 },                                              // gęstość pikseli: w spoczynku, w ruchu (sama spada, gdy klatka trwa dłużej niż celMs), dolna granica
 };
 
 /** zmiany nałożone na ustawienia (rekurencyjnie) */

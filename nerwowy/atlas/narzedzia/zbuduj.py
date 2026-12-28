@@ -299,7 +299,7 @@ def bryly(ktore=None):
         if ktore and n not in ktore: return
         P[n] = koduj(n, L() if callable(L) else L, meta)
     kosci = lambda ok: _obiekty(['podstawa'], lambda o: o['g'] in KO and (ok is None or okol_kosci(o['id']) == ok))
-    rob('cialo', lambda: uprosc(_obiekty(['podstawa'], lambda o: o['g'] in KO), lambda e: 1. if len(e['v']) > 300 else .5, waga=.12)+uprosc(_obiekty(['podstawa'], lambda o: o['g'] == 'skora'), .7, waga=.15)+uprosc(_obiekty(['mozg'], lambda o: o['g'] == 'mozg' and (o['id'].startswith('zakret') or o['id'] in MOZG_Z)), .8, waga=.12), dict(war=['kosc', 'skora', 'mozg'], wejscie=1))
+    rob('cialo', lambda: uprosc(_obiekty(['podstawa'], lambda o: o['g'] in KO), lambda e: 1.45 if len(e['v']) > 300 else .7, waga=.12)+uprosc(_obiekty(['podstawa'], lambda o: o['g'] == 'skora'), .9, waga=.15)+uprosc(_obiekty(['mozg'], lambda o: o['g'] == 'mozg' and (o['id'].startswith('zakret') or o['id'] in MOZG_Z)), 1.05, waga=.12), dict(war=['kosc', 'skora', 'mozg'], wejscie=1))
     for ok, nz in (('glowa', 'kosci-glowa'), ('kg', 'kosci-kg'), ('kd', 'kosci-kd'), ('tulow', 'kosci-tulow')): rob(nz, lambda ok=ok: kosci(ok), dict(war=['kosc'], lod=1))
     rob('miesnie', lambda: uprosc(_obiekty(['miesnie-kg', 'miesnie-kd', 'miesnie-tulow', 'miesnie-glowa'], lambda o: o['g'] in ('miesien', 'sciegno')), 1.1), dict(war=['miesien']))
     for nz in ('kg', 'kd', 'tulow', 'glowa'): rob('miesnie-'+nz, lambda nz=nz: _obiekty(['miesnie-'+nz], lambda o: o['g'] in ('miesien', 'sciegno')), dict(war=['miesien'], lod=1))
