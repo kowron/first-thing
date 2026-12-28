@@ -1,6 +1,6 @@
 # Rejestr struktur: pień mózgu
 
-241 struktur – to samo co w `rejestr_pien.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_pien.json`. Na końcu 137 odsyłaczy: struktury z innych części atlasu, które pojawiają się w scenach pnia.
+242 struktur – to samo co w `rejestr_pien.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_pien.json`. Na końcu 137 odsyłaczy: struktury z innych części atlasu, które pojawiają się w scenach pnia.
 
 Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka) · p1–p4: poziom · gdzie (3D, S – schemat) · rodzaj włókien lub jądra · czy jest gotowa bryła 3D („miejsce” – bruzda, pole lub dołek do zaznaczenia na bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
 
@@ -8,10 +8,10 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 
 | Część | struktur |
 |---|---|
-| pień mózgu | 241 |
+| pień mózgu | 242 |
 | – rdzeń przedłużony | 39 |
 | – most | 26 |
-| – śródmózgowie | 54 |
+| – śródmózgowie | 55 |
 | – nakrywka tyłomózgowia | 1 |
 | – dół równoległoboczny | 21 |
 | – wstęgi | 7 |
@@ -133,13 +133,14 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - pokrywa śródmózgowia – *tectum mesencephali* · s. 250 · p2 · 3D+S · nazwa zbiorcza · `pokrywa-srodmozgowia`
     - blaszka pokrywy – *lamina tecti* · s. 235 · p2 · 3D+S · nazwa zbiorcza · `blaszka-pokrywy`
       - wzgórki górne – *colliculi superiores* · s. 236 · p2 · 3D+S · bryła jest · `wzgorki-gorne`
-        - istota szara wzgórka górnego – *substantia grisea colliculi superioris* · s. 251 · p3 · 3D+S · bryła częściowa · `istota-szara-wzgorka-gornego`
+        - istota szara wzgórka górnego – *substantia grisea colliculi superioris* · s. 251 · p3 · 3D+S · czuciowe · bryła częściowa · `istota-szara-wzgorka-gornego`
           - warstwy wzgórka górnego · s. 252 · p4 · S · ×4 · `warstwy-wzgorka-gornego`
           - droga pokrywowo-jądrowa – *tractus tectonuclearis* · s. 253 · p4 · S · `droga-pokrywowo-jadrowa`
           - droga pokrywowo-siatkowa – *tractus tectoreticularis* · s. 253 · p4 · S · `droga-pokrywowo-siatkowa`
       - wzgórki dolne – *colliculi inferiores* · s. 236 · p2 · 3D+S · bryła jest · `wzgorki-dolne`
         - jądro wzgórka dolnego – *nucleus colliculi inferioris* · s. 250 · p3 · 3D+S · czuciowe · bryła częściowa · `jadro-wzgorka-dolnego`
           - spoidło wzgórków dolnych – *commissura colliculorum inferiorum* · s. 251 · p4 · S · `spoidlo-wzgorkow-dolnych`
+          - blaszki rdzenne jądra wzgórka dolnego – *laminae medullares* · s. 250 · p4 · S · ×2 · `blaszki-rdzenne-jadra-wzgorka-dolnego`
       - bruzda podłużna blaszki pokrywy · s. 236 · p4 · 3D+S · miejsce · `bruzda-podluzna-blaszki-pokrywy`
       - bruzda poprzeczna blaszki pokrywy · s. 236 · p4 · 3D+S · miejsce · `bruzda-poprzeczna-blaszki-pokrywy`
       - pole kwadratowe blaszki pokrywy · s. 236 · p4 · 3D+S · miejsce · `pole-kwadratowe-blaszki-pokrywy`
@@ -411,7 +412,7 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - płat skroniowy – *lobus temporalis* · t. IV, s. 316 · `plat-skroniowy`
 - zakręt przedśrodkowy – *gyrus precentralis* · t. IV, s. 319 · `zakret-przedsrodkowy`
 - kora mózgu – *cortex cerebri* · t. IV, s. 342 · `kora-mozgu`
-- płat limbiczny – *lobus limbicus* · t. IV, s. 368 · `plat-limbiczny`
+- układ limbiczny · t. IV, s. 361 · `uklad-limbiczny`
 - gałka blada – *globus pallidus* · t. IV, s. 382 · `galka-blada`
 - prążkowie – *striatum* · t. IV, s. 382 · `prazkowie`
 - włókna z istoty czarnej do prążkowia – *tractus nigrostriatalis* · t. IV, s. 383 · `wlokna-z-istoty-czarnej-do-prazkowia`
