@@ -17,6 +17,7 @@ Zapis: lista i numer · schemat · werdykt (`zgodne` / `poprawione` / `nierozstr
 7. `s-wzgorki` · zgodne · t. IV, s. 250–254, 408 · Dopływy i odpływy obu wzgórków, ramiona i skrzyżowanie grzbietowe nakrywki jak w tekście; pasmo wzrokowe do okolicy przedpokrywowej potwierdza opis odruchu źrenicy (s. 408); jednakowa barwa wzroku i słuchu to sprawa wyglądu.
 8. `s-istota-czarna` · zgodne · t. IV, s. 241–243, 383–384 · Książka wyprowadza włókna do prążkowia z „istoty czarnej” jako całości, więc kreska od całej ramki jest właściwa; dopływy (prążkowie, gałka blada, kora, jądro niskowzgórzowe) są w tekście.
 9. `s-polaczenia-prazkowia` · poprawione · t. IV, s. 382–384 · Węzeł „pierwotna kora ruchowa” zmieniony na „kora ruchowa” (książka: najwięcej włókien z kory ruchowej, powrót do kory ruchowej i przedruchowej) i dopisana jego karta; włókna wzgórzowo-prążkowiowe od jąder śródblaszkowych z jądrem środkowo-pośrodkowym w grupie – zgodne z tekstem.
+10. `s-polaczenia-hipokampa` · zgodne · t. IV, s. 292, 374–375 · Sklepienie zaczyna się w hipokampie i wnika do ciała suteczkowatego (grot słuszny), do jąder przednich wzgórza książka nie podaje kierunku (kreska bez grotu słuszna), aksony z przegrody kończą się w hipokampie, a sklepienie łączy hipokamp z przegrodą (oba groty do przyjęcia).
 
 ## Drzewka (`STAN_DRZEWKA.md`, 21 pozycji)
 
