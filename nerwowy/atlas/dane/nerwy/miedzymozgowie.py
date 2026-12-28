@@ -13,7 +13,7 @@ O = Okolica('miedzymozgowie', 'Międzymózgowie z zewnątrz', widok=dict(
     glebokosc=[dict(id='kora', n='kora', tlo={'*': 'brak', 'kora': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny'}, podpisy=['płat czołowy', 'płat ciemieniowy', 'płat potyliczny', 'płat skroniowy', 'móżdżek']),
                dict(id='miedzymozgowie', n='międzymózgowie', start=True)]),
     tlo={**WZG, 'kora': .06, 'pien': 'pelny', 'komora-trzecia': 'brak', 'komora-trzecia-odlew': 'pelny', '*-jadra-ogoniastego': 'brak',
-         **dict.fromkeys(('mozdzek', 'komory', 'cialo-modzelowate', 'sklepienie', 'hipokamp', 'wyspa', 'istota-biala', 'spoidlo-przednie', '*-torebki-wewnetrznej', 'powierzchnia-*', 'kolo-tetnicze-mozgu', 'warstwa-obwodowa-wzgorza', 'blaszka-rdzenna-*', 'jadro-siatkowate-wzgorza', 'jadro-niskowzgorzowe', 'warstwa-niepewna', 'pole-h-forela', 'peczek-*'), 'brak')})
+         **dict.fromkeys(('mozdzek', 'komory', 'cialo-modzelowate', 'sklepienie', 'hipokamp', 'wyspa', 'istota-biala', 'spoidlo-przednie', '*-torebki-wewnetrznej', 'powierzchnia-*', 'kolo-tetnicze-mozgu', 'warstwa-obwodowa-wzgorza', 'blaszka-rdzenna-*', 'jadro-siatkowate-wzgorza', 'jadro-niskowzgorzowe', 'warstwa-niepewna', 'pole-h-forela', 'peczek-*', 'polowa-*', 'podwzgorze-calosc', 'przegroda-blaszka', 'slup-sklepienia', 'zachylek-*'), 'brak')})
 
 # ——— 2. bryły ———
 def b(pl, klucz, mat='jadro', strona='S', **kw): v, t, n = (B[klucz][k] for k in 'vtn'); return O.bryla(pl, v, t, n=n, mat=mat, strona=strona, **kw)
@@ -43,6 +43,7 @@ O.miejsce('biegun przedni wzgórza', (7.5, -98.3, 1562), prom=2.5, poziom=4); O.
 O.miejsce('otwór międzykomorowy', (2.6, -97.6, 1560.2), prom=2, poziom=3)
 O.miejsce('istota dziurkowana tylna', srd(-90.5, 1541.2), prom=3, poziom=3, strona='S'); O.miejsce('dół międzykonarowy', srd(-93.2, 1537.5), prom=3.5, poziom=2, strona='S')
 O.miejsce('bruzda guzowo-lejkowa', (1.8, -100.4, 1538.4), prom=1.6, poziom=4); O.miejsce('wyniosłość woreczkowa', srd(-97.4, 1539.6), prom=1.6, poziom=4, strona='S')
+O.miejsce('jama przegrody przezroczystej', srd(-110, 1566), prom=2, poziom=4, strona='S')
 O.karta('zrost międzywzgórzowy', uwaga='zmienny co do wielkości i kształtu; niekiedy w ogóle nie występuje', strony='270')
 
 # ——— 5. widoki ———
