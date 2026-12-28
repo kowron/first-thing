@@ -276,6 +276,7 @@
   function wybierzZakladke(z) {
     zakladki.forEach(x => { x.setAttribute('aria-selected', x === z); x.tabIndex = x === z ? 0 : -1; });
     const pusto = z.dataset.pusto, panel = $('#p-pusto');
+    $('.wzor-atlasu', panel).hidden = z.id !== 'z-atlas';                                        // wejście do wzorca atlasu
     baza.hidden = !!pusto; panel.hidden = !pusto;
     $('#p-lacina').hidden = z.id !== 'z-lacina'; if (z.id === 'z-lacina') baza.hidden = true;
     if (pusto) {
@@ -299,5 +300,6 @@
 
   pokazListe(); przesunKreske(); mozg.dataset.swieci = 'z-baza';
   if (PYTANIA[zAdresu()]) pokazPytanie(zAdresu(), 'adres');
+  if (location.hash === '#atlas') { historia('replaceState', null, location.pathname + location.search); wybierzZakladke($('#z-atlas')); }     // powrót ze wzorca atlasu
   requestAnimationFrame(() => document.body.classList.add('gotowe'));     // pierwsze ustawienie suwaka i kreski bez animacji
 })();

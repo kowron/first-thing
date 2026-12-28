@@ -7,7 +7,7 @@ export async function atlas(host, { dane = 'dane/', motyw = 'dzien' } = {}) {
   async function pokaz(id, po) { if (akt === id) { po && po(E[id]); return; } const stary = akt; akt = id; if (!E[id]) await zrob(id); const n = E[id].el; host.append(n); widoczny(id); n.style.transition = 'none'; n.style.opacity = 0; po && po(E[id]); n.getBoundingClientRect(); n.style.transition = 'opacity .32s'; n.style.opacity = 1; setTimeout(() => { if (!zajety) for (const k in E) if (k !== akt) widoczny(k, false); }, 340); /* także po szybkim przeskoczeniu przez dwa ekrany */ location.hash = id; }
   async function zrob(id) {
     const wroc = () => pokaz('postac'), op = { dane, motyw, wroc, szukaj: () => okno.otworz(), naPostaci: c => naPostac(id, c) };
-    if (id === 'postac') E.postac = await ekranPostac(host, { ...op, schemat: naSchemat, zmysly: () => pokaz('oko'), mozg: () => pokaz('mozgowie'), wroc: () => {} });
+    if (id === 'postac') E.postac = await ekranPostac(host, { ...op, schemat: naSchemat, zmysly: () => pokaz('oko'), mozg: () => pokaz('mozgowie'), wroc: () => { if (E.postac.st.wyb) E.postac.wybierz(null); else if (location.pathname.includes('/atlas-wzor/')) location.href = '../index.html#atlas'; /* na stronie roboczej: powrót do niej */ } });
     if (id === 'splot') E.splot = ekranSplot(host, op); if (id === 'vii') E.vii = ekranTwarzowy(host, op); if (id === 'droga') E.droga = ekranDroga(host, op); if (id === 'spis') E.spis = ekranSpis(host, { ...op, otworz: x => pokaz(x) });
     if (id === 'mozgowie') E.mozgowie = await ekranMozgowie(host, { ...op, droga: () => pokaz('droga') }); if (id === 'oko') E.oko = await ekranOko(host, { ...op, uklad: () => pokaz('postac') });
   }

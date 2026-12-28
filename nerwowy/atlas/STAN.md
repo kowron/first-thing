@@ -22,3 +22,4 @@
   - Silnik: wymagania w punkcie 16. Limity napisów są niższe niż w rejestrach (telefon 4–5, tablet 7–8, komputer 10–14): z list `podpisy` brać początek.
   - Uwaga dla nerwów: osie w modelach stykają się także tam, gdzie nie ma gałęzi (np. n. sromowy z n. kulszowym). Lista takich par: `NIE_GALAZ` w `wizja/src/dane_karty.js`.
   - Próbne i do zastąpienia: granice pól skóry, dobór mięśni przy nerwach.
+- 28.12, 13:23 – WZORZEC NA STRONIE ROBOCZEJ: gotowe. W zakładce Atlas jest „Atlas – wzorzec wyglądu” (dzień, noc); w artefakcie strony roboczej leży `atlas-wzor/` (35 plików, 11,3 MB; na start ok. 8,7 MB), wersja `1798464182-e911`. We wzorcu przycisk „Wróć” na całej postaci wraca na stronę roboczą (`wizja/src/atlas.js`, przebudowany `atlas.js`). Przy następnej publikacji strony roboczej nie usuwać `atlas-wzor/`.

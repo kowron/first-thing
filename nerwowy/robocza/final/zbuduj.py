@@ -26,7 +26,7 @@ def zloz(skad, dokad, bez=()):
     html = re.sub(r'<script src="([^"]+)"></script>', lambda m: f'<script>\n{czytaj(m[1])}</script>', html)
     html = re.sub(r'<!-- wstaw: (\S+) -->', lambda m: czytaj(m[1]), html)
     html = re.sub(r'src="(grafika/[^"]+)"', lambda m: f'src="{dane_uri(m[1])}"', html)
-    zostalo = re.findall(r'(?:src|href)="(?!data:|#|\.\./index\.html)[^"]*"|https?://(?!www\.w3\.org)[^\s"\']+', html)
+    zostalo = re.findall(r'(?:src|href)="(?!data:|#|\.\./index\.html|atlas-wzor/index\.html(?:\?m=noc)?")[^"]*"|https?://(?!www\.w3\.org)[^\s"\']+', html)
     assert not zostalo, f'{dokad}: zostały odwołania na zewnątrz: {zostalo}'
     (TU/dokad).write_text(html, encoding='utf-8'); print(f'{dokad}: {len(html.encode())/1024:.0f} KB')
 zloz('strona.html', 'index.html')

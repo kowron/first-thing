@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Układ nerwowy</title>
+<meta name="claude:search" content="Robocza strona o układzie nerwowym do nauki anatomii: pytania z odpowiedziami, karty do wymieniania na głos i ćwiczenie nazw łacińskich. Można szukać pytań, oznaczać, co się już umie, i otworzyć próbę wyglądu atlasu. Jasny, ametystowy wystrój ze szklanym mózgiem i rysunkami anatomicznymi.">
 <meta name="theme-color" content="#F3EFF9">
 <link rel="stylesheet" href="styl.css">
 <link rel="stylesheet" href="znaki.css">
@@ -82,7 +83,13 @@
       </div>
     </section>
     <section id="p-wymienianka" role="tabpanel" aria-labelledby="z-wymienianka" hidden></section>
-    <section id="p-pusto" class="pusto tafla szklo" role="tabpanel" aria-labelledby="z-atlas" hidden><div class="pusto-obraz" aria-hidden="true"></div><p></p><button type="button" class="przejdz" data-zakladka="z-baza">Otwórz Bazę</button></section>
+    <section id="p-pusto" class="pusto tafla szklo" role="tabpanel" aria-labelledby="z-atlas" hidden><div class="pusto-obraz" aria-hidden="true"></div><p></p>
+      <div class="wzor-atlasu" hidden>
+        <h2>Atlas – wzorzec wyglądu</h2>
+        <small>To próba wyglądu, nie gotowy atlas.</small>
+        <a class="przejdz jasny" href="atlas-wzor/index.html">dzień</a><a class="przejdz jasny" href="atlas-wzor/index.html?m=noc">noc</a>
+      </div>
+      <button type="button" class="przejdz" data-zakladka="z-baza">Otwórz Bazę</button></section>
     <section id="p-lacina" role="tabpanel" aria-labelledby="z-lacina" hidden></section>
   </main>
   <footer class="koniec"><i aria-hidden="true"></i><button type="button" class="przejdz jasny na-gore" hidden>Na górę</button></footer>

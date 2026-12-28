@@ -284,6 +284,11 @@ mark { color: inherit; background: rgba(150,116,214,.30); border-radius: 4px; bo
 .pusto-obraz .zd:nth-child(2) { --w: min(158px, 40vw); z-index: 1; }
 .kartka { display: block; width: min(100%, 320px); aspect-ratio: 560/360; background: url(grafika/kartka.webp) center/contain no-repeat; filter: drop-shadow(0 12px 12px rgba(58,34,108,.28)); }
 
+.wzor-atlasu { width: min(100%, 420px); margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--nitka); }
+.wzor-atlasu h2 { margin: 0; font: 500 23px/1.2 var(--tytuly); }
+.wzor-atlasu small { display: block; margin-top: 2px; color: var(--wrzos); font-size: max(.8em, 15px); }
+.wzor-atlasu a { display: inline-flex; align-items: center; justify-content: center; min-width: 120px; margin: 12px 6px 0; text-decoration: none; }
+
 /* koniec strony: rdzeń przechodzi w ogon koński */
 .koniec { position: relative; z-index: 1; display: grid; justify-items: center; margin-top: 26px; }
 .koniec i { display: block; width: 100%; max-width: 900px; aspect-ratio: 1240/170; background: url(grafika/ogon.webp) center/contain no-repeat; }

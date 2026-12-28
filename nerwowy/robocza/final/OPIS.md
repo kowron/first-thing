@@ -1,6 +1,6 @@
 # Układ nerwowy – cała strona działu z końcowym wystrojem
 
-Baza, Wymienianka i Łacina w jednej stronie, z jednym wystrojem. Atlas i Notatki są puste.
+Baza, Wymienianka i Łacina w jednej stronie, z jednym wystrojem. Atlas i Notatki są puste. W zakładce Atlas jest tylko wejście do wzorca wyglądu (`atlas-wzor/index.html`, noc: `?m=noc`): jego pliki leżą w artefakcie obok strony i pochodzą z `../../atlas/wizja/`; `#atlas` w adresie otwiera tę zakładkę (tak wraca się ze wzorca).
 
 ## 1. Pliki i składanie
 
