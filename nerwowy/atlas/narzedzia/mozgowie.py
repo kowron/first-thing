@@ -197,7 +197,8 @@ def przekroj(pl, spis, tlo=(('kora', ['kora']), ('istota-biala', None)), oczko=.
             if not czesci: continue
             vv, tt, o, pk, ob = [], [], 0, [], []
             for g in sorted(czesci, key=lambda g: -g.area):
-                T = sh.constrained_delaunay_triangles(g); A = np.array([np.asarray(x.exterior.coords)[:3] for x in T.geoms])
+                h = g.buffer(.1/oczko, join_style='mitre', mitre_limit=1.5); T = sh.constrained_delaunay_triangles(h if h.geom_type == 'Polygon' and h.is_valid else g);           # pola zachodzą na siebie o 0,1 mm: na styku nic nie prześwituje
+                A = np.array([np.asarray(x.exterior.coords)[:3] for x in T.geoms])
                 if not len(A): continue
                 x, ix = np.unique(A.reshape(-1, 2).round(5), axis=0, return_inverse=True); vv.append(x); tt.append(ix.reshape(-1, 3)+o); o += len(x); ob += [np.asarray(r.coords) for r in (g.exterior, *g.interiors)]; pk += _wnetrze(g, oczko)
             f = lambda c: p+((c[:, :1]-1)*oczko+R[0])*u+((c[:, 1:2]-1)*oczko+R[0])*v; vv = np.concatenate(vv); tt = np.concatenate(tt); X = f(vv); zn = np.einsum('ij,j->i', np.cross(X[tt[:, 1]]-X[tt[:, 0]], X[tt[:, 2]]-X[tt[:, 0]]), n) < 0; tt[zn] = tt[zn][:, ::-1]; W.append(dict(nazwa=N[j], str=strona, v=X, t=tt, pkt=f(np.array(pk)), obrys=[f(c) for c in ob], pole=float(F.area*oczko**2)))

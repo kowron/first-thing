@@ -6,10 +6,10 @@ export const WYGLAD = {
   motyw: 'dzien',
 
   // światło „upieczone” w kulach materiałowych (wizja/dane/matcap): która kula dla którego materiału i czym ją zabarwić
-  // materiały własnych brył okolic: jadro (emalia, barwa z pola barwa=), wlokna (złoto z prążkami), plyn (woda), opona (porcelana), biala (istota biała półkul), pasmo (włókna w odcieniu z pola barwa=), ciecie (pola na przekroju)
+  // materiały własnych brył okolic: jadro (emalia, barwa z pola barwa=), wlokna (złoto z prążkami), plyn (woda), opona (porcelana), biala (istota biała półkul), pasmo (włókna w odcieniu z pola barwa=), ciecie (pola na przekroju), tkanka (prawdziwy narząd: naturalna barwa, matowa z wilgotnym połyskiem – własne światło, bez kuli; silnik/src/tkanka.js)
   kule: {
     wlaczone: true, nerwAutonomiczny: '#E9C2A6',
-    material: { kosc: 'porcelana', chrzastka: 'porcelana', skora: 'ametyst', oko: 'porcelana', narzad: 'miesien', naczynie: 'miesien', zyla: 'miesien', miesien: 'miesien', sciegno: 'porcelana', mozg: 'ametyst', rdzen: 'ametyst', jadro: 'porcelana', wlokna: 'zloto', plyn: 'porcelana', opona: 'porcelana', biala: 'porcelana', pasmo: 'porcelana', ciecie: 'porcelana' },
+    material: { kosc: 'porcelana', chrzastka: 'porcelana', skora: 'ametyst', oko: 'porcelana', narzad: 'miesien', naczynie: 'miesien', zyla: 'miesien', miesien: 'miesien', sciegno: 'porcelana', mozg: 'ametyst', rdzen: 'ametyst', jadro: 'porcelana', wlokna: 'zloto', plyn: 'porcelana', opona: 'porcelana', biala: 'porcelana', pasmo: 'porcelana', ciecie: 'porcelana', tkanka: 'porcelana' },
     barwy: { chrzastka: '#EEF0FA', miesien: '#EC859D', sciegno: '#F6EFEA', narzad: '#EBC2B4', naczynie: '#D8707C', zyla: '#8FA2D8', jadro: '#A78BE6', plyn: '#8FD3E6', biala: '#FBF1DF', pasmo: '#F1BE4C' },
   },
 
@@ -51,8 +51,9 @@ export const WYGLAD = {
       bryly: {
         kosc: { barwa: '#F3EDE6', cien: '#8D74BE' }, chrzastka: { barwa: '#E3E6F2', cien: '#9A8FCB' }, miesien: { barwa: '#D79A94', cien: '#8E5672', sciegno: '#EFE6DC' }, sciegno: { barwa: '#EFE6DC', cien: '#B3A2C0', sciegno: '#F2EAE0' },
         narzad: { barwa: '#E2B7A9', cien: '#9C6C84' }, naczynie: { barwa: '#C9596A', cien: '#7C2F52' }, zyla: { barwa: '#7F93CC', cien: '#48508F' }, mozg: { barwa: '#C9B6EE', cien: '#7E5CC6', jasnosc: 1.1 }, rdzen: { barwa: '#C9B6EE', cien: '#7E5CC6', jasnosc: 1.1 },
-        oko: { barwa: '#F5F2F6', cien: '#A79CC4' }, skora: { barwa: '#EBD3C6', cien: '#B08AA0' }, jadro: { barwa: '#A78BE6', cien: '#8F78C8', jasnosc: 1.1 }, wlokna: { barwa: '#F1BE4C', cien: '#C98A3A' }, plyn: { barwa: '#7CC7DC', cien: '#6FA9C8', jasnosc: 1.05 }, opona: { barwa: '#EFE8F6', cien: '#A08CC8' }, pasmo: { barwa: '#F1BE4C', cien: '#B9691F', jasnosc: 1.04 }, biala: { barwa: '#FBF1DF', cien: '#B79A86', jasnosc: 1.06 }, ciecie: { barwa: '#FBF5EA', cien: '#8F78C8' },
+        oko: { barwa: '#F5F2F6', cien: '#A79CC4' }, skora: { barwa: '#EBD3C6', cien: '#B08AA0' }, jadro: { barwa: '#A78BE6', cien: '#8F78C8', jasnosc: 1.1 }, wlokna: { barwa: '#F1BE4C', cien: '#C98A3A' }, plyn: { barwa: '#7CC7DC', cien: '#6FA9C8', jasnosc: 1.05 }, opona: { barwa: '#EFE8F6', cien: '#A08CC8' }, pasmo: { barwa: '#F1BE4C', cien: '#B9691F', jasnosc: 1.04 }, biala: { barwa: '#FBF1DF', cien: '#B79A86', jasnosc: 1.06 }, tkanka: { barwa: '#C3A18F', cien: '#A5746A', szara: '#C29D8F', biala: '#F0E1D0', jama: '#4A3532' }, ciecie: { barwa: '#FBF5EA', cien: '#8F78C8' },
       },
+      tkanka: { otoczenie: .56, swiatlo: .62, wilgoc: 1, zdjecie: '#FFFFFF' },                                                          // materiał „tkanka” i zdjęcia przekrojów: światło rozproszone, światło główne, wilgotny połysk, jasność zdjęcia
       skora: { barwa: '#7E5FBF', moc: .62, blysk: .85, blyskMoc: .22 }, szkloMozgu: { blysk: .7, blyskMoc: .3 },                                                               // cienka błona szkła: brzeg i odbicia, środek prawie pusty
       cienNerwu: { barwa: '#7A5A86', moc: .62 },                                                                                         // miękki cień, dzięki któremu nerw leży na kości, a nie jest na niej namalowany
       wyroznionaBryla: { barwa: '#EE7F9B', moc: .35 }, przygaszonaBryla: { barwa: '#E4DDED', moc: .55 },
@@ -68,8 +69,9 @@ export const WYGLAD = {
       bryly: {
         kosc: { barwa: '#D9D0D6', cien: '#140A2C' }, chrzastka: { barwa: '#B9BCD8', cien: '#241A4C' }, miesien: { barwa: '#A8635F', cien: '#4A2440', sciegno: '#CFC3BC' }, sciegno: { barwa: '#CFC3BC', cien: '#3B2A4E', sciegno: '#D6CBC4' },
         narzad: { barwa: '#B98577', cien: '#4F2E4C' }, naczynie: { barwa: '#C9485A', cien: '#4F1636' }, zyla: { barwa: '#6A80C8', cien: '#272C66' }, mozg: { barwa: '#B69BEC', cien: '#4A2A9A', jasnosc: 1.3 }, rdzen: { barwa: '#B69BEC', cien: '#4A2A9A', jasnosc: 1.3 },
-        oko: { barwa: '#E6E3EE', cien: '#544A7A' }, skora: { barwa: '#C9A898', cien: '#5E3F5E' }, jadro: { barwa: '#B79CF2', cien: '#6A55A8', jasnosc: 1.75 }, wlokna: { barwa: '#E9A233', cien: '#6A3A10', jasnosc: .78 }, plyn: { barwa: '#7CC7DC', cien: '#2E5E86', jasnosc: 1.5 }, opona: { barwa: '#C8BCE0', cien: '#3A2A66', jasnosc: 1.2 }, pasmo: { barwa: '#E9B04A', cien: '#5A2C10', jasnosc: 2.1 }, biala: { barwa: '#EFE2CC', cien: '#4A3560', jasnosc: 2 }, ciecie: { barwa: '#EFE6D8', cien: '#3A2A66', jasnosc: .88 },
+        oko: { barwa: '#E6E3EE', cien: '#544A7A' }, skora: { barwa: '#C9A898', cien: '#5E3F5E' }, jadro: { barwa: '#B79CF2', cien: '#6A55A8', jasnosc: 1.75 }, wlokna: { barwa: '#E9A233', cien: '#6A3A10', jasnosc: .78 }, plyn: { barwa: '#7CC7DC', cien: '#2E5E86', jasnosc: 1.5 }, opona: { barwa: '#C8BCE0', cien: '#3A2A66', jasnosc: 1.2 }, pasmo: { barwa: '#E9B04A', cien: '#5A2C10', jasnosc: 2.1 }, biala: { barwa: '#EFE2CC', cien: '#4A3560', jasnosc: 2 }, tkanka: { barwa: '#C3A18F', cien: '#8E5C5A', szara: '#A98679', biala: '#D8CABB', jama: '#33211F' }, ciecie: { barwa: '#EFE6D8', cien: '#3A2A66', jasnosc: .88 },
       },
+      tkanka: { otoczenie: .34, swiatlo: .60, wilgoc: .9, zdjecie: '#E2D8DC' },
       skora: { barwa: '#9C7BFF', moc: .55, blysk: .5, blyskMoc: .12 }, szkloMozgu: { blysk: .12, blyskMoc: .1 },
       cienNerwu: { barwa: '#0A0418', moc: .75 },
       wyroznionaBryla: { barwa: '#E8607F', moc: .45 }, przygaszonaBryla: { barwa: '#3A2F58', moc: .55 },

@@ -14,6 +14,7 @@ import { Odkrywanie } from './odkrywanie.js';
 import { Napisy } from './napisy.js';
 import { Glebia } from './glebia.js';
 import { Pola } from './pola.js';
+import { Plaster, teksturaSzumu, wczytajZdjecie } from './tkanka.js';
 import { Rozwijanie } from './rozwijanie.js';
 import { Zdjecie } from './zdjecie.js';
 import { Widoki } from './widoki.js';
@@ -28,7 +29,7 @@ export const KOSTNE = ['kosc', ...KOSCI.map(k => k[0])];
 export const warstwaBryly = (id, g) => { const w = WARSTWA[g] || 'narzad'; if (w !== 'kosc') return w; const k = KOSCI.find(([, r]) => r.test(id)); return k ? k[0] : 'kosc'; };
 // szkło rysuje się grupami od środka ciała na zewnątrz; w każdej widać tylko powierzchnię najbliższą oka. Przed nimi idą bryły własne okolicy i te, którym okolica sama podała krycie – każda osobno (szklane jądro w szklanym mózgowiu, błony oka jedna w drugiej)
 const SZKLO = [['mozg'], ['oko'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi'], ['czaszka', 'twarz'], ['naczynie', 'narzad'], ['miesien']], MAKS_OSOBNO = 14, ZARYS = { kora: 1, mozdzek: 1, pien: 1 };
-const MAKS_NERWOW = 6000, MAKS_BRYL = 4096, MATERIAL = { wlokna: 1, plyn: 2, ciecie: 4, pasmo: 5 };
+const MAKS_NERWOW = 6000, MAKS_BRYL = 4096, MATERIAL = { wlokna: 1, plyn: 2, ciecie: 4, pasmo: 5, tkanka: 6 }, MAKS_ZDJEC = 4;
 const kopia = x => JSON.parse(JSON.stringify(x));
 
 export class Atlas {
@@ -51,7 +52,7 @@ export class Atlas {
   // ——— karta graficzna ———
   stworzGL() {
     const gl = this.gl = kontekst(this.plotno, { zachowaj: this.o.zachowaj }); this.P = {}; for (const [n, [vs, fs, d, a]] of Object.entries({ ...PROGRAMY, ...PROGRAMY_B })) this.P[n] = new Program(gl, n, vs, fs, d, a);
-    this.sN = new Stan(gl, MAKS_NERWOW, KOL_STANU); this.sB = new Stan(gl, MAKS_BRYL, KOL_BRYL); this.tlo = new Tlo(gl); this.linie = new Linie(gl); this.prze = new Przekroj(gl); this.kule = teksturaObrazu(gl); this.kuleM = 0; this.kuleZ = null; this.cien = new CienNerwow(gl); this.pola = new Pola(gl); this.pusta = teksturaObrazu(gl); this.maska = null; gl.enable(gl.CULL_FACE); gl.enable(gl.DEPTH_TEST); gl.vertexAttrib4f(3, 0, 0, 0, 0);
+    this.sN = new Stan(gl, MAKS_NERWOW, KOL_STANU); this.sB = new Stan(gl, MAKS_BRYL, KOL_BRYL); this.tlo = new Tlo(gl); this.linie = new Linie(gl); this.prze = new Przekroj(gl); this.kule = teksturaObrazu(gl); this.kuleM = 0; this.kuleZ = null; this.cien = new CienNerwow(gl); this.pola = new Pola(gl); this.plaster = new Plaster(gl); this.szum = teksturaSzumu(gl); this.zdjecia = new Map(); this.pusta = teksturaObrazu(gl); this.maska = null; gl.enable(gl.CULL_FACE); gl.enable(gl.DEPTH_TEST); gl.vertexAttrib4f(3, 0, 0, 0, 0);
     this.plotno.addEventListener('webglcontextlost', this.fUtr = e => { e.preventDefault(); this.utrata = true; cancelAnimationFrame(this.raf); this.raf = 0; });
     this.plotno.addEventListener('webglcontextrestored', this.fWr = () => { this.odtworz(); });
   }
@@ -80,8 +81,9 @@ export class Atlas {
         const q = await this.paczki.wez(n); if (this.koniec) return; const typ = q[1].typ;
         if (typ === 'nerwy') { const L = await rozpakujNerwy(q, this.D); if (this.koniec) return; this.D.zmiana = true; this.wezly(); this.rury.push(new Rury(this.gl, L, this.D.E)); for (const e of L) this.stanOdcinka(e); if (this.wyb) this.pokazWybor(); else this.przygas(); }
         else if (typ === 'bryly') { const d = await rozpakujBryly(q); if (this.koniec) return; const nr0 = this.pakiB.reduce((a, p) => a + p.ob.length, 0), P = new Paczka(this.gl, n, d, nr0); P.lod = q[1].lod || 0; this.pakiB.push(P); for (const o of P.ob) this.dodajBryle(o, P); }
+        else if (typ === 'zdjecie') { const Z = await wczytajZdjecie(this.gl, q); if (this.koniec) return; this.zdjecia.set(n, Z); for (const [k, x] of this.zdjecia) if (this.zdjecia.size > MAKS_ZDJEC && this.D.spis.paczki[k].ok !== this.okol) { this.gl.deleteTexture(x.tex); this.zdjecia.delete(k); this.gotowe.delete(k); } }
         this.gotowe.add(n); this.wToku.delete(n); this.przelicz(); this.brud = true; this.glebia.nieaktualna(); this.na.paczka && this.na.paczka(n); this.zadanie();
-      } catch (e) { this.wToku.delete(n); this.blad(e); throw e; }
+      } catch (e) { this.wToku.delete(n); if ((this.D.spis.paczki[n] || {}).typ === 'zdjecie') { (this.zdjZle ||= new Set()).add(n); this.przelicz(); this.zadanie(); } this.blad(e); throw e; }
     })(); this.wToku.set(n, p); p.catch(() => {}); return p;
   }
   /** odległość każdego odcinka od ośrodkowego układu nerwowego (impuls i animacja wejścia) oraz lista odcinków wpadających do innych */
@@ -98,7 +100,7 @@ export class Atlas {
     const k = o.id + '|' + o.str; let B = this.bl.get(k); if (!B) { B = { k, id: o.id, str: o.str, n: o.n, la: o.la, g: o.g, war: warstwaBryly(o.id, o.g), o3: [0, 0, 0], mat: o.mat, wl: P.nazwa.startsWith('bryly-'), baza: P.nazwa.startsWith('bryly-mozgowie'), ...(this.cechy[o.id] || {}), kt: o.kt, b: o.b, kp: 0, kd: 0, w: 0, p: 0, kpC: 0, kdC: 0, wC: 0, pC: 0, lod: [] }; this.bl.set(k, B); } B.lod[P.lod] = o; o.B = B; B.zmLod = true; this.stanBryly(o); if (B.wid) this.sB.ust(o.nr, 19, 1);
   }
   stanBryly(o) {
-    const wv = this.wBar && this.barwaWidoku(o), s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, wl = wv || (this.D.spis && this.D.spis.barwy || {})[o.id], mat = wv ? 'jadro' : T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
+    const wv = this.wBar && this.barwaWidoku(o), s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, tk = !wv && (this.wTk || o.mat === 'tkanka') && (this.D.spis && this.D.spis.tkanki || {})[o.id], wl = wv || tk || (this.D.spis && this.D.spis.barwy || {})[o.id], mat = wv ? 'jadro' : tk ? 'tkanka' : T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
     const b = liniowy(wl || (kul ? q.barwy[mat] || '#FFFFFF' : m.barwa)).map(v => v * (kul ? j : 1)), c = [1, 3, 5].map(i => parseInt(m.cien.slice(i, i + 2), 16) / 255), sc = liniowy(m.sciegno || '#ffffff'); for (let i = 0; i < 3; i++) { s.ust(n, 4 + i, b[i]); s.ust(n, 8 + i, c[i]); s.ust(n, 12 + i, sc[i]); }
     s.ust(n, 15, (m.sciegno && o.pak && (o.g === 'miesien' || o.g === 'sciegno') ? 1 : 0) + 2 * KULA[q.material[mat] || 'porcelana'] + 8 * (mat === 'wlokna' && this.D.spis && (this.D.spis.prazki || []).includes(o.id) ? 3 : MATERIAL[mat] || 0));
   }
@@ -113,7 +115,7 @@ export class Atlas {
     this.uTlo = { uA: S(m.tlo.srodek), uB: S(m.tlo.pol), uC: S(m.tlo.brzeg), szer: m.tlo.szer, wys: m.tlo.wys, gora: m.tlo.gora, cien: S(m.tlo.cien), cienMoc: m.tlo.cienMoc };
     this.uSw = { uSwiatlo: m.swiatlo.kier, uSwiatlo2: m.swiatlo.kier2, uNiebo: L(m.swiatlo.niebo), uZiemia: L(m.swiatlo.ziemia), uJasn: m.swiatlo.jasnosc * 1.15, uJasnB: m.swiatlo.jasnosc };
     this.uNe = { ...this.uSw, uKuleM: kule, uNoc: this.mot === 'noc' ? 1 : 0, uNajazd: L(m.najazd), uDuchN: L(n.duch), uDuchM: n.duchMoc, uGrW: [this.W.grubosc.wybrany, this.W.grubosc.przygaszony], uCienN: L(n.cien).map((v, i) => Math.min(1.6, v / Math.max(.05, L(n.barwa)[i]))), uPolysk: n.polysk, uChrop: n.chropowatosc, uWlokna: n.wlokienka, uWlGest: n.wlokienkaGestosc, uPrzezA: m.przezKosc.krycie, uPrzezW: m.przezKosc.wybrany, uImpB: L(m.impuls.barwa), uImpD: m.impuls.dlugosc };
-    this.uBr = { ...this.uSw, uKuleM: kule, uWyroznB: L(m.wyroznionaBryla.barwa), uWyroznM: m.wyroznionaBryla.moc, uPrzygasB: L(m.przygaszonaBryla.barwa), uPrzygasM: m.przygaszonaBryla.moc };
+    this.uBr = { ...this.uSw, uKuleM: kule, uWyroznB: L(m.wyroznionaBryla.barwa), uWyroznM: m.wyroznionaBryla.moc, uPrzygasB: L(m.przygaszonaBryla.barwa), uPrzygasM: m.przygaszonaBryla.moc, uSzum: this.szum, uTk: [m.tkanka.otoczenie, m.tkanka.swiatlo, m.tkanka.wilgoc, 0] }; this.uPlaster = { uTkB: L(m.tkanka.zdjecie), uSzum: this.szum, uTk: this.uBr.uTk };
     this.uSzklo = { uRodz: 0, uBlysk: m.szkloMozgu.blysk, uBlyskM: m.szkloMozgu.blyskMoc }; this.uSkora = { uRodz: 2, uBlysk: m.skora.blysk, uBlyskM: m.skora.blyskMoc, uSkoraB: S(m.skora.barwa), uSkoraM: m.skora.moc };
     const jeden = S(m.pole.barwa); this.uPole = { barwy: new Float32Array([...jeden, ...jeden, ...jeden, ...jeden, ...jeden, ...jeden]), fuga: [1, 1, 1], lin: m.pole.obrysPx }; this.uMapa = { barwy: new Float32Array(m.mapa.barwy.flatMap(S)), fuga: S(m.mapa.fuga), lin: m.mapa.fugaPx };
     this.cienNb = S(m.cienNerwu.barwa); for (const e of this.D.E) if (e) this.stanOdcinka(e); for (const P of this.pakiB) for (const o of P.ob) this.stanBryly(o); this.wczytajKule(); if (this.wyb) this.pokazWybor(); this.brud = true;
@@ -197,9 +199,10 @@ export class Atlas {
     const wsp = { ...prz, uPV: K.PV, uV: K.V }, uB = { ...uBr, ...wsp, uStan: this.sB.tex, uKule: this.kule, uCienT: cien ? this.cien.tex : this.pusta, uCienD: K.D, uCienNe: cien, uCienNb: this.cienNb, uMaska: this.maska && sel ? this.maska.tex : this.pusta, uOkno: sel ? this.oknoS * this.W.okno.moc : 0, uZakres: zakr, uEkran: [w, h] };
     const bl = () => { gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE); gl.depthMask(false); }, kb = () => { gl.disable(gl.BLEND); gl.depthMask(true); gl.depthFunc(gl.LEQUAL); };
     // 1. porcelana: bryły pełne (gdy coś się pojawia albo działa „okno” – przezroczystość przez pokrycie próbek, bez sortowania)
-    const przy = sel ? B => Math.hypot(B.b[0] - sel[0], B.b[1] - sel[1], B.b[2] - sel[2]) < B.b[3] + sel[3] + 25 : () => false, wOknie = sel ? this.listaBryl(B => B.kp > .002 && przy(B)) : [], pel = ck < .995 ? [] : this.listaBryl(B => B.kp >= .995 && !przy(B)), prze = ck < .02 ? [] : this.listaBryl(B => B.kp > .002 && (ck < .995 || B.kp < .995 || przy(B))); if (this.tnie) gl.disable(gl.CULL_FACE);
+    const przy = sel ? B => Math.hypot(B.b[0] - sel[0], B.b[1] - sel[1], B.b[2] - sel[2]) < B.b[3] + sel[3] + 25 : () => false, wOknie = sel ? this.listaBryl(B => B.kp > .002 && przy(B)) : [], zd = this.zdjTeraz(), pel = ck < .995 ? [] : this.listaBryl(B => B.kp >= .995 && !przy(B) && !(zd && B.wid)), prze = ck < .02 ? [] : this.listaBryl(B => B.kp > .002 && (ck < .995 || B.kp < .995 || przy(B)) && !(zd && B.wid)), plaster = zd && ck > .02 ? this.listaBryl(B => B.wid && B.kp > .002) : []; if (this.tnie) gl.disable(gl.CULL_FACE);
     if (pel.length) { P.bryly.uzyj().daj(uB); this.bryly(P.bryly, pel); } if (prze.length) { gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE); P.brylyOkno.uzyj().daj(uB); this.bryly(P.brylyOkno, prze); gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE); }
     if (this.tnie) { gl.enable(gl.CULL_FACE); if (!this.plytaPelna()) this.zamknijCiecie(pel.concat(prze), wsp); }
+    if (plaster.length) { let kp = 0; for (const B of this.bl.values()) if (B.wid && B.kp > kp) kp = B.kp; this.wywolan += this.plaster.rysuj({ ...this.uPlaster, uPV: K.PV, uV: K.V, uStan: this.sB.tex }, zd, plaster, kp * ck, this.wyb ? 1 : 0, KOL_BRYL); }
     // 2. nerwy: najpierw odcinki schowane za kością (blada nić), potem widoczne
     const mn = this.W.grubosc, uN = { ...uNe, ...wsp, uTnijM: this.tnie && this.tnie.nerwy === 'cale' ? 0 : prz.uTnijM, uStan: this.sN.tex, uPx: px * this.dpr, uMinPx: mn.minPx[this.urz] * this.dpr, uGrub: mn.mnoznik, uObwodka: 0, uKule: this.kule, uImp: this.imp ? this.imp.s : 0, uImpM: this.imp ? this.imp.m * mot.impuls.moc : 0 };
     if (uNe.uPrzezA > .01 && (pel.length || prze.length)) { bl(); gl.depthFunc(gl.GREATER); P.nerwyPrzez.uzyj().daj(uN); const l = this.lekko; this.lekko = l || K.skala * this.dpr < 16; this.nerwy(P.nerwyPrzez); this.lekko = l; kb(); }
@@ -221,6 +224,8 @@ export class Atlas {
     const L = [...G].sort((a, b) => b[1] - a[1]), jed = k => B => B.osobno && B.kd > .004 && sz(B) === k; if (G.size <= MAKS_OSOBNO) return L.map(([k]) => jed(k)); const zar = L.filter(([k]) => ZARYS[k]); return [B => B.osobno && B.kd > .004 && !ZARYS[sz(B)], ...zar.map(([k]) => jed(k))];
   }
   pakPodstawy() { return this.pakPod ??= Object.keys(this.D.spis.paczki).find(n => /^bryly-mozgowie(-allen)?$/.test(n)) || ''; }
+  /** zdjęcie powierzchni cięcia w bieżącym widoku: gotowa tekstura albo null (widok bez zdjęcia ma płaskie pola) */
+  zdjTeraz() { const w = this.sk && this.widokTeraz(); return (w && w.zdj && this.zdjecia.get(w.zdj)) || null; }
   /** rysunek przekroju już całkiem widać – nie trzeba domykać cięcia barwą tkanki */
   plytaPelna() { if (!this.naMiejscu()) return false; for (const B of this.bl.values()) if (B.wid && B.kp >= .995) return true; return false; }
   /** bryły do narysowania: [paczka, zakresy] */
@@ -230,7 +235,7 @@ export class Atlas {
   zamknijCiecie(L, wsp) {
     const T = this.W.motywy[this.mot].bryly, gr = {}, pl = this.prze.uni.uTnij; for (const [P, Z] of L)                                      // domyka się tylko to, co płaszczyzna naprawdę przecina
       for (const o of P.ob) if (!o.B.wid && Z.includes(o.t) && Math.abs(pl[0] * o.b[0] + pl[1] * o.b[1] + pl[2] * o.b[2] + pl[3]) < o.b[3]) { const g = o.mat && T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad'; ((gr[g] || (gr[g] = new Map())).get(P) || (gr[g].set(P, []), gr[g].get(P))).push(o.t); }
-    for (const [g, m] of Object.entries(gr)) { const b = liniowy(T[g].barwa), c = liniowy(T[g].cien), k = b.map((v, i) => v * .8 + c[i] * .2); this.P.pelnyPusty.uzyj().daj({ ...wsp, uStan: this.sB.tex }); this.prze.zamknij(this.K, () => { this.P.pelnyPusty.uzyj(); this.bryly(this.P.pelnyPusty, [...m]); }, { uBarwa: k, uBarwa2: c, uKresk: this.W.przekroj.kreski, uMm: this.W.przekroj.kreskiMm }); }
+    for (const [g, m] of Object.entries(gr)) { const tk = this.wTk && T.tkanka[g === 'plyn' ? 'jama' : g === 'mozg' || g === 'rdzen' || g === 'jadro' ? 'szara' : 'biala'], b = liniowy(tk || T[g].barwa), c = tk ? b : liniowy(T[g].cien), k = b.map((v, i) => v * .8 + c[i] * .2); this.P.pelnyPusty.uzyj().daj({ ...wsp, uStan: this.sB.tex }); this.prze.zamknij(this.K, () => { this.P.pelnyPusty.uzyj(); this.bryly(this.P.pelnyPusty, [...m]); }, { uBarwa: k, uBarwa2: c, uKresk: this.W.przekroj.kreski, uMm: this.W.przekroj.kreskiMm }); }
   }
 
   /** tryb: 'uklad' (układ nerwowy) albo 'zmysly'; ciało zostaje to samo, zmienia się to, co jest pokazane i nazwane */
@@ -264,6 +269,6 @@ export class Atlas {
   ustaw(s) { const K = this.K; K.przerwij(); if (s.motyw) this.motyw(s.motyw); if (s.warstwy) this.warstwy = { ...s.warstwy }; if (s.tryb) this.tryb = s.tryb; if (s.az != null) K.az = s.az; if (s.el != null) K.elw = s.el; if (s.cel) K.cel = s.cel.slice(); if (s.m) K.lnS = Math.log(s.m * K.calosc()); K.skok = true; K.licz(); if ('przekroj' in s) this.przekroj(s.przekroj); if ('okolica' in s) { this.ustOkolice(s.okolica); const wd = s.widok && this.widokiOkolicy().find(w => w.id === s.widok); if (wd) { this.wid = s.widok; this.ustCiecie(wd.ciecie || null, true); } } if (s.glebokosc) this.glebokosc(s.glebokosc); this.przelicz(true); if ('wyb' in s) this.wybierz(s.wyb && s.wyb[0], { str: s.wyb && s.wyb[1], lot: false }); this.zadanie(); }
   /** liczby do testów i pomiarów */
   diag() { return { klatek: this.klatek, wywolan: this.wywolan, trojkatyKlatki: Math.round(this.trKl || 0), ms: +(this.msJS || 0).toFixed(2), dpr: this.dpr, urz: this.urz, trojkatyNerwow: this.rury.reduce((a, r) => a + r.nt, 0), trojkatyBryl: this.pakiB.reduce((a, p) => a + p.nt, 0), odcinkow: this.D.E.filter(Boolean).length, praca: !!this.raf || !!this.wejscie, paczki: [...this.gotowe] }; }
-  zwolnij() { this.koniec = true; if (this.powloka) this.powloka.zwolnij(); this.pola.zwolnij(); cancelAnimationFrame(this.raf); clearTimeout(this.tO2); clearTimeout(this.tZap); if (this.ob) this.ob.disconnect(); document.removeEventListener('visibilitychange', this.fWid); this.K.zwolnij(); this.napisy.zwolnij(); this.glebia.zwolnij(); for (const r of this.rury) r.zwolnij(); for (const p of this.pakiB) p.zwolnij(); this.cien.zwolnij(); const x = this.gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); this.plotno.remove(); this.el.classList.remove('an', 'an-dzien', 'an-noc'); }
+  zwolnij() { this.koniec = true; if (this.powloka) this.powloka.zwolnij(); this.pola.zwolnij(); this.plaster.zwolnij(); cancelAnimationFrame(this.raf); clearTimeout(this.tO2); clearTimeout(this.tZap); if (this.ob) this.ob.disconnect(); document.removeEventListener('visibilitychange', this.fWid); this.K.zwolnij(); this.napisy.zwolnij(); this.glebia.zwolnij(); for (const r of this.rury) r.zwolnij(); for (const p of this.pakiB) p.zwolnij(); this.cien.zwolnij(); const x = this.gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); this.plotno.remove(); this.el.classList.remove('an', 'an-dzien', 'an-noc'); }
 }
 Object.assign(Atlas.prototype, Wybor, Odkrywanie, Zdjecie, Widoki);

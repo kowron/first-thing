@@ -19,7 +19,7 @@ export const Widoki = {
   },
   /** barwa nadana bryle przez widok (pole barwy=: pola kory, płaty móżdżku): po nazwie bryły, struktury, nazwy zbiorczej albo grupy */
   barwaWidoku(o) { const W = this.wBar, B = o.B || this.bl.get(o.id + '|' + o.str); return W[o.id] || (B && (this.nazwyBryly(B).map(S => W[S.id]).find(Boolean) || W[B.gr])) || null; },
-  barwyWidoku() { const w = this.sk && this.widokTeraz(), b = (w && w.barwy) || null; if (b === (this.wBar || null)) return; this.wBar = b; for (const B of this.bl.values()) for (const o of B.lod) if (o) this.stanBryly(o); this.brud = true; },
+  barwyWidoku() { const w = this.sk && this.widokTeraz(), q = this.sk && this.okolicaTeraz(), b = (w && w.barwy) || null, tk = !!((w && w.tkanka) ?? (q && q.tkanka)); if (b === (this.wBar || null) && tk === !!this.wTk) return; this.wBar = b; this.wTk = tk; for (const B of this.bl.values()) for (const o of B.lod) if (o) this.stanBryly(o); this.brud = true; },
   /** czy strukturę widać w bieżącym widoku: ma bryłę trójwymiarową, nerw, miejsce – albo pole na tym przekroju */
   widacS(S, w = this.widokTeraz()) { const B = S.bryly || [], P = B.filter(b => this.plyty.has(b)); if (w && w.ciecie && w.plyta) return P.some(b => this.plyty.get(b) === w.id); return !P.length || P.length < B.length || S.grupa || S.nry.L.length + S.nry.P.length + S.nry.S.length > 0 || !!S.p; },
   /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */
@@ -33,7 +33,7 @@ export const Widoki = {
   },
   tnijTeraz() { const c = this.ciecie, d = c.d - c.s * c.droga; this.przekroj({ n: c.n, d, nerwy: 'cale', widok: true }); },
   /** czy rysunek przekroju ma być widoczny (płaszczyzna jest już prawie na miejscu) */
-  naMiejscu() { const c = this.ciecie; return !!c && !c.koniec && c.s < .05; },
+  naMiejscu() { const c = this.ciecie, w = c && this.sk && this.widokTeraz(), z = w && w.zdj; return !!c && !c.koniec && c.s < .05 && (!z || this.zdjecia.has(z) || !!(this.zdjZle && this.zdjZle.has(z))); },
   krokCiecia(dt) {
     const c = this.ciecie; if (!c || c.s === c.do) { if (c && c.koniec) { this.ciecie = null; this.przekroj(null); this.tloCele(); } return false; } const bylo = this.naMiejscu(); c.t += dt; const x = ogr(c.t / c.T, 0, 1), e = x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; c.s = x >= 1 ? c.do : c.od + (c.do - c.od) * e; this.tnijTeraz(); if (this.naMiejscu() !== bylo) this.tloCele(); return true;
   },

@@ -43,7 +43,7 @@ export const Odkrywanie = {
   odjechal() { const a = this.celS, c = this.K.cel; return !a || Math.hypot(a[0] - c[0], a[1] - c[1], a[2] - c[2]) * this.K.skala > 26; },
   /** krycie brył: warstwa, wyjątki okolicy i głębokości, a po wyborze – unerwiane mięśnie i struktura, która jest bryłą */
   tloCele(odRazu) {
-    this.barwyWidoku(); const w = this.zlozWarstwy(), S = this.W.szklo, y = this.wyb, mi = y && y.miesnie, bry = y && y.bryly && y.bryly.size ? y.bryly : null, zmLod = this.lodOst !== this.lodWys, puste = this.tryb !== 'uklad' && !this.sk, q = this.sk && this.zWidokiem(this.okolicaTeraz()), bokL = !!(q && q.bok === 'L'), prawa = q && q.prawa, rys = q && q.ciecie ? this.naMiejscu() : false; this.prawaS = typeof prawa === 'number'; this.lodOst = this.lodWys;
+    this.barwyWidoku(); const w = this.zlozWarstwy(), S = this.W.szklo, y = this.wyb, mi = y && y.miesnie, bry = y && y.bryly && y.bryly.size ? y.bryly : null, zmLod = this.lodOst !== this.lodWys, puste = this.tryb !== 'uklad' && !this.sk, q = this.sk && this.zWidokiem(this.okolicaTeraz()), bokL = !!(q && q.bok === 'L'), prawa = q && q.prawa, rys = q && q.ciecie ? this.naMiejscu() : false, zdj = !!this.zdjTeraz(); this.prawaS = typeof prawa === 'number'; this.lodOst = this.lodWys;
     const wprost = B => { let v = w[B.id]; if (v == null && B.wl) v = w[this.brylaStruktura(B)]; if (v == null) for (const [r, x] of this.wzory) if (r.test(B.id)) return x; return v; };
     // własne bryły: każda warstwa ustawień po kolei, od najważniejszej – nazwa bryły, struktury, grupy (kora, pien, komory…), wzór
     const wprostWl = B => { const N = this.nazwyBryly(B), tu = B.baza || !(q && q.podstawa) || this.widNazwa(B); for (const [t, wz] of this.pietra) { if (t[B.id] != null) return t[B.id]; for (const S of N) if (t[S.id] != null) return t[S.id]; if (B.gr && t[B.gr] != null) return t[B.gr]; for (let i = wz.length - 1; i >= 0; i--) if ((tu || wz[i][0].source !== '^.*$') && (wz[i][0].test(B.id) || N.some(S => wz[i][0].test(S.id)))) return wz[i][1]; } return null; };
@@ -63,7 +63,7 @@ export const Odkrywanie = {
         else if ((bry || (q && q.podstawa)) && s !== 'brak' && (B.wl || B.war === 'mozg')) s = B.wl ? Math.min(s === 'pelny' ? 1 : +s || 0, B.baza && SZKIELET[B.gr] ? .12 : .2) : Math.min(S.domyslne.mozg, s === 'pelny' || s === 'duch' ? 1 : s); else if (B.war === 'mozg' && s === 'pelny' && y.czaszkowy) s = S.domyslne.mozg;
       } else if (B.str === 'P' && this.W.jednaStrona.includes(B.war) && wl == null) s = 'brak';
       if (bokL && B.str === 'P' && B.war !== 'skora' && (B.war !== 'mozg' || B.wl) && !swoj && !sam) s = 'brak'; if (puste) s = B.war === 'skora' ? 1.5 : 'brak';
-      const sz = s === 'duch' ? S.domyslne[B.war] ?? .3 : B.war === 'skora' && s === 'pelny' ? 1 : +s || 0, pel = B.war !== 'skora' && (s === 'pelny' || sz >= .995); B.kpC = pel ? 1 : 0; B.kdC = pel || s === 'brak' ? 0 : sz * (B.war === 'skora' && y ? .5 / Math.max(.5, w.skora || 1) : 1); B.wC = 0; B.pC = pr;
+      const sz = s === 'duch' ? S.domyslne[B.war] ?? .3 : B.war === 'skora' && s === 'pelny' ? 1 : +s || 0, pel = B.war !== 'skora' && (s === 'pelny' || sz >= .995); B.kpC = pel ? 1 : 0; B.kdC = pel || s === 'brak' ? 0 : sz * (B.war === 'skora' && y ? .5 / Math.max(.5, w.skora || 1) : 1); B.wC = y && sam && B.wid && zdj ? 1 : 0; B.pC = pr;
       if (zmLod && B.lod[1]) B.zmLod = true; if (odRazu) { B.kp = B.kpC; B.kd = B.kdC; B.w = B.wC; B.p = pr; B.zmLod = true; }
     }
     this.mapaCel(odRazu);
@@ -74,6 +74,7 @@ export const Odkrywanie = {
     for (const [n, p] of Object.entries(sp.paczki)) {
       if (this.gotowe.has(n) || this.wToku.has(n)) continue; if (p.tryb && p.tryb !== this.tryb) continue; const wid = cel || !p.b || K.wKadrze(p.b), blisko = !p.b || Math.hypot(p.b[0] * (p.lustro && c[0] < 0 ? -1 : 1) - c[0], p.b[1] - c[1], p.b[2] - c[2]) < p.b[3] + 160 / Math.max(.4, m / 3);
       if (p.typ === 'nerwy') { if (m > (p.od || 1.5) && wid && blisko) chce.push([n, 1]); continue; }
+      if (p.typ === 'zdjecie') { if (this.sk && p.ok === this.okol && !(this.zdjZle && this.zdjZle.has(n))) chce.push([n, (this.widokTeraz() || {}).zdj === n ? -1 : 3]); continue; }                     // zdjęcia przekrojów: najpierw to, na które się patrzy
       if (p.wlasne) { if (this.sk && (p.id || []).some(id => this.potrzebna(id))) chce.push([n, /^bryly-mozgowie/.test(n) ? 0 : 1]); continue; }                 // własne bryły: zawsze w swojej okolicy, bez względu na to, jak ustawiona jest ich warstwa
       if (this.sk && this.okolicaTeraz().podstawa && (p.war || []).includes('mozg')) continue;
       const war = (p.war || []).some(w => (w === 'kosc' ? KOSTNE.some(x => jest(wT[x])) : jest(wT[w]))) || (this.wyb && this.wyb.pakMiesni && this.wyb.pakMiesni.has(n)) || (p.id || []).some(id => jest(wT[id]));

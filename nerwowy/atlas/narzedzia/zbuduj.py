@@ -196,9 +196,6 @@ def widoki_scen():
     for f in sorted((ATLAS/'dane').glob('sceny_*.json')):
         for w in json.loads(f.read_text()).get('widoki', []): a = W.setdefault(w['id'], {**w}); a['struktury'] = list(dict.fromkeys([*a.get('struktury', []), *w.get('struktury', [])]))
     return W
-def blada(h, ile=.58, ku='#F1ECF7'):
-    """ta sama barwa przygaszona (druga połowa przekroju)"""
-    a, b = ([int(x[i:i+2], 16) for i in (1, 3, 5)] for x in (h, ku)); return '#%02X%02X%02X' % tuple(round(p+(q-p)*ile) for p, q in zip(a, b))
 POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 'segr', 's', 'miesnie', 'mies', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb', 'karta')
 ZMYSLY = {'oko', 'ucho', 'smak-wech', 'skora'}                              # rejestry zmysłów (gdy scena sama nie mówi, do którego trybu należy)
 def tryb_sceny(sc): return sc.get('tryb') or ('zmysly' if sc.get('rejestr') in ZMYSLY else 'uklad')
@@ -360,10 +357,13 @@ def nerwy():
     wej = [n for n, p in pacz.items() if p.get('wejscie')]
     def czyje(p):                                                              # nerw, którego jest pole skóry: ten, który ma najmniej innych pól, a z równych – ważniejszy (nerw przed swoją gałęzią)
         L = [q for q in S if p in (q.get('skora') or [])]; q = min(L, key=lambda q: (len(q['skora']), q['poziom'], not q['id'].startswith('nerw')), default=None); return q and q['k']
-    barwy = {b: q['barwa'] for q in S if q.get('barwa') for b in q.get('bryly') or [] if b not in opB or not opB[b].get('wid')} | {b: blada(w['barwa']) if w.get('blada') else w['barwa'] for b, w in opB.items() if w.get('barwa')}
+    zd_ = {(p['ok'], p['wid']): n for n, p in pacz.items() if p.get('typ') == 'zdjecie'}; tk_ = {k for k, q in ok.items() if q.get('podstawa')} | {'o-mozgowie-podstawa'}; import mozgowie_tkanka as MT
+    for k, q in ok.items(): [w.update(zdj=zd_[k, w['id']]) for w in q.get('widoki') or [] if (k, w['id']) in zd_]
+    tkanki = {b: MT.barwa_tkanki(w.get('n'), w.get('gr'), w['mat']) for b, w in opB.items() if not w.get('wid') and (w['mat'] == 'tkanka' or w['ok'] in tk_ and GRUPA_MAT.get(w['mat']) == 'mozg')}                                          # naturalne barwy brył w widokach z tkanka=True
+    barwy = {b: q['barwa'] for q in S if q.get('barwa') for b in q.get('bryly') or [] if b not in opB or not opB[b].get('wid')} | {b: w['barwa'] for b, w in opB.items() if w.get('barwa')}
     bw = {b: x for b, w in opB.items() if (x := {**({'gr': w['gr']} if w.get('gr') else {}), **({'wid': [w['ok'], w['wid']], 'pk': w['pk'], 'pow': round(w.get('pole', 0))} if w.get('wid') else {})})}
     zapisz('rejestr', dict(typ='rejestr', r={i: [q['pl'], q.get('la'), q.get('skr') or skrot(q['pl']), q.get('segmenty'), ', '.join(q.get('wlokna') or []) or None, q.get('strona'), q.get('rodzic'), inne(i) or None] for i, q in RJ.items()}))
-    w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, **({'prazki': x} if (x := sorted({b for q in S if q.get('prz') for b in q.get('bryly') or []} | {b for b, w in opB.items() if w.get('prz')})) else {}), **({'bw': bw} if bw else {}), rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
+    w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, **({'tkanki': tkanki} if tkanki else {}), skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, **({'prazki': x} if (x := sorted({b for q in S if q.get('prz') for b in q.get('bryly') or []} | {b for b, w in opB.items() if w.get('prz')})) else {}), **({'bw': bw} if bw else {}), rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw
 
 
@@ -420,7 +420,7 @@ def okol_kosci(i):
     return 'tulow'
 MOZG_Z = {'mozdzek', 'most', 'rdzen-przedluzony', 'srodmozgowie', 'plat-potyliczny', 'placik-ciemieniowy-gorny', 'wyspa'}
 KO = ('kosc', 'chrzastka')
-GRUPA_MAT = {'biala': 'mozg', 'ciecie': 'mozg', 'rdzen': 'rdzen', 'mozg': 'mozg', 'jadro': 'mozg', 'wlokna': 'mozg', 'plyn': 'mozg', 'opona': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}
+GRUPA_MAT = {'biala': 'mozg', 'tkanka': 'mozg', 'ciecie': 'mozg', 'rdzen': 'rdzen', 'mozg': 'mozg', 'jadro': 'mozg', 'wlokna': 'mozg', 'plyn': 'mozg', 'opona': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}
 def wlasne():
     """bryły z plików okolic (O.bryla → gotowe/<okolica>.npz): po jednej paczce na zbiór okolic; te z poziomem 1 trafiają do wejścia. W katalogu autora przelicza się tylko paczki, w których są jego bryły – reszta jest kopią wspólnych"""
     f = PACZKI/'bryly.json'; J = json.loads(f.read_text()); P = J['paczki']; RJ = rejestr(); O, gr = [], {}
@@ -448,6 +448,14 @@ def wlasne():
     for n, p in zostaw.items(): P[n] = p; shutil.copy(WSPOLNE/f'{n}.js', PACZKI)
     for (g, zr, wej), L in gr.items():
         lus = all(e['l'] is not None for e in L); P[g] = koduj(g, L, dict(war=sorted({{'rdzen': 'mozg', 'chrzastka': 'kosc', 'zyla': 'naczynie'}.get(e['g'], e['g']) for e in L}), zr=zr, wlasne=1, **({'wejscie': 1} if wej else {'od': 1.5}), **({'lustro': 1} if lus else {})))
+    for n, js in gotowe().items():                                          # zdjęcia powierzchni cięcia (narzedzia/mozgowie_tkanka.py): jedna mała paczka na przekrój
+        x = js.with_suffix('.npz'); z = np.load(x, allow_pickle=False) if x.exists() else None
+        if z is None or 'zdjecia' not in z.files: continue
+        okol_ = json.loads(js.read_text())['okolica']; op_ = json.loads(str(z['opis']))
+        for wid, m in json.loads(str(z['zdjecia'])).items():
+            g = f"bryly-zdjecie-{okol_.removeprefix('o-')}-{wid}-allen"
+            if g in P: continue
+            d = z[f'zdjecie|{wid}'].tobytes(); t = f"/* {zrodla()['allen']['n']} · {zrodla()['allen']['lic']} */\n"+'(self.ATLAS_P=self.ATLAS_P||[]).push(["%s",%s,"%s"]);\n' % (g, json.dumps(dict(typ='zdjecie', zr='allen', **m), separators=(',', ':')), base64.b64encode(d).decode()); zapisz_plik(PACZKI/f'{g}.js', t); P[g] = dict(typ='zdjecie', kB=round(len(d)/1024, 1), zr='allen', ok=okol_, wid=wid, id=[next(b for b, w in op_.items() if w.get('wid') == wid)]); print(f'  {g:52} {len(d)/1024:7.1f} KB', flush=True)
     zapisz_plik(f, json.dumps(J, ensure_ascii=False, separators=(',', ':')))
 
 
