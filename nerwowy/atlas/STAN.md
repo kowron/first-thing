@@ -155,5 +155,5 @@
   - Widoczne są wszystkie 78 struktur okolicy `o-galka-oczna`. Po dotknięciu warstwy oko się przybliża i podpisuje jej części; nowe bryły (mięśnie źrenicy, mięsień rzęskowy, zatoka żylna, blaszka sitowa, komory, pochewki nerwu…) pokazują się dopiero wtedy.
   - Przełącznik pod okiem: warstwy · naczynia · kierunki · dno oka (`s-dno-oka`) · twardówka (`s-twardowka`).
   - Próby dotykiem: `node oko/proby/droga.mjs`, `przejscia.mjs`, `struktury.mjs` (każda z 83 struktur) – tablet poziomo i pionowo, telefon, dzień i noc: 0 uwag. `scal`: 0 błędów, pozostałe okolice bez zmian.
-  - Do decyzji właściciela: we wzorcu plamka leży trochę wyżej niż tarcza nerwu, a u Bochenka jest odwrotnie. W widoku warstw zostało jak we wzorcu (wygląd zatwierdzony), w widoku „dno oka” jest jak u Bochenka. Poprawka to obrót dna i nerwu o ok. 36° w `oko/src/oko.js`.
+  - 28.12, 22:20 – położenie plamki, tarczy (średnica 1,6 mm) i wyjścia nerwu poprawione według Bochenka także w widoku warstw; przed i po: `wizja/oko-dno-przed-i-po.png`. Nic poza dnem i nerwem się nie przesunęło.
   - Nie ma: pochewki gałki ocznej w widoku „twardówka” i obrazu grubości twardówki w czterech miejscach (liczby są na karcie).

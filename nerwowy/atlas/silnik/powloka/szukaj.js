@@ -27,7 +27,8 @@ export class Szukaj {
     } else {
       const sl = wpis.split(/\s+/), W = []; for (const p of this.P_) {
         if (!sl.every(s => p.k.includes(s))) { const m = p.mk && wpis.length > 3 && p.mk.find(([k]) => sl.every(s => (' ' + k).includes(' ' + s))); if (m) W.push([300 + (p.waga || 0) * 12 + p.mk.length * .2, { ...p, porusza: m[1] }]); continue; }                 // wpisany mięsień prowadzi do nerwu, który go unerwia
-        const nazwy = p.k.split(' | '), dobrze = nazwy.some(n => n.startsWith(wpis)), slowa = sl.every(s => (' ' + p.k).match(new RegExp('[ |]' + s.replace(/[^a-z0-9]/g, '.')))); W.push([(dobrze ? 0 : slowa ? 1 : 2) * 100 + (p.waga || 0) * 12 + p.pl.length * .3 + (p.tryb && p.tryb !== tryb ? 20 : 0), p]); } W.sort((a, b) => a[0] - b[0]);
+        const nazwy = p.k.split(' | '), dobrze = nazwy.some(n => n.startsWith(wpis)), slowa = sl.every(s => (' ' + p.k).match(new RegExp('[ |]' + s.replace(/[^a-z0-9]/g, '.')))); W.push([(dobrze ? 0 : slowa ? 1 : 2) * 100 + (p.waga || 0) * 12 + p.pl.length * .3 + (p.tryb && p.tryb !== tryb ? 20 : 0), p]); } const naz = new Map(); for (const [n, p] of W) if (p.rodzaj !== 'schemat' && p.rodzaj !== 'okolica') { const k = bezOgonkow(p.pl); naz.set(k, Math.min(n, naz.get(k) ?? 1e9)); } for (const x of W) if (x[1].rodzaj === 'schemat') x[0] = Math.max(x[0], (naz.get(bezOgonkow(x[1].pl)) ?? -1) + .01);          // schemat o tej samej nazwie co struktura stoi tuż za nią
+      W.sort((a, b) => a[0] - b[0]);
       if (!W.length) L.push(h('p', { class: 'an-nic' }, 'Nie ma takiej nazwy w atlasie. Spróbuj samego początku słowa, np. „promien”.')); L.push(...W.slice(0, 40).map(x => this.wiersz(x[1])));
     } this.lista.className = 'an-wyniki'; this.lista.replaceChildren(...L); this.lista.scrollTop = 0;
   }

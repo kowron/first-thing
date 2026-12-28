@@ -9,7 +9,7 @@ const BLONY = [['blona-wloknista-galki-ocznej', 'w', 'błona włóknista', 'tuni
 const WIDOKI = {
   warstwy: { n: 'warstwy' },
   naczynia: { n: 'naczynia', az: -30, el: 15, azP: 22, elP: -10, od: 1.16, sr: -4.6, lp: [-28.5, 12.6], zostaw: ['rogowka', 'teczowka', 'cialo-rzeskowe', 'nerw-wzrokowy'], dod: ['tetnica-srodkowa-siatkowki', 'zyla-srodkowa-siatkowki'], L: ['zyly-wirowate', 'tetnice-rzeskowe-tylne-krotkie', 'tetnice-rzeskowe-tylne-dlugie', 'tetnice-rzeskowe-przednie', 'kolo-tetnicze-wieksze-teczowki', 'tetnica-srodkowa-siatkowki', 'zyla-srodkowa-siatkowki', 'tetnica-oczna', 'kolo-naczyniowe-nerwu-wzrokowego', 'nerwy-rzeskowe-krotkie', 'nerwy-rzeskowe-dlugie', 'zyly-rzeskowe-przednie'] },
-  kierunki: { n: 'kierunki', az: 9, el: 11, azP: 0, elP: 9, od: 1.10, sr: 0, lp: [-19, 18.5], zostaw: WARSTWY, dod: [], L: ['biegun-przedni-galki-ocznej', 'biegun-tylny-galki-ocznej', 'rownik-galki-ocznej', 'os-zewnetrzna-galki-ocznej', 'os-widzenia', 'poludniki-galki-ocznej'] },
+  kierunki: { n: 'kierunki', az: 9, el: 11, azP: 0, elP: 9, od: 1.10, sr: 0, lp: [-26.5, 18.5], zostaw: WARSTWY, dod: [], L: ['biegun-przedni-galki-ocznej', 'biegun-tylny-galki-ocznej', 'rownik-galki-ocznej', 'os-zewnetrzna-galki-ocznej', 'os-widzenia', 'poludniki-galki-ocznej'] },
   dno: { n: 'dno oka', az: 90, el: 0, azP: 90, elP: 0, zostaw: [], dod: [], ile: 9, L: ['tarcza-nerwu-wzrokowego', 'plamka-zolta', 'dolek-srodkowy', 'tetnica-srodkowa-siatkowki', 'zyla-srodkowa-siatkowki', 'tetniczka-skroniowa-siatkowki-gorna', 'tetniczka-skroniowa-siatkowki-dolna', 'tetniczka-nosowa-siatkowki-gorna', 'tetniczka-nosowa-siatkowki-dolna'] },
   twardowka: { n: 'twardówka', az: -38, el: 14, azP: 24, elP: -12, od: 1.18, sr: -5.6, lp: [-36, 12.6], nerw: -8, zostaw: ['rogowka', 'teczowka', 'nerw-wzrokowy'], dod: ['blaszka-sitowa-twardowki'], L: ['twardowka', 'kanal-twardowki', 'blaszka-sitowa-twardowki', 'rogowka', 'rownik-galki-ocznej', 'zyly-wirowate', 'tetnice-rzeskowe-tylne-krotkie', 'miesnie-proste-galki-ocznej', 'miesnie-skosne-galki-ocznej', 'tetnice-rzeskowe-przednie', 'rabek-rogowki', 'bruzda-twardowki', 'tetnice-rzeskowe-tylne-dlugie', 'nerwy-rzeskowe-krotkie', 'nerwy-rzeskowe-dlugie', 'zyly-rzeskowe-przednie'] },
 };
@@ -38,7 +38,7 @@ export async function otworz(el, o) {
     });
   }
   function blony() {
-    const v = zwykly() && st.k < .12 && !st.wyb && !st.jedzie; BLONY.forEach(([, kl, t, l, r, a], i) => { const e = E['b-' + kl]; if (!pokaz(e, v)) return; slowa(e, t, l); const p = S.rzut(...O.krawedz(r, a)), wy = e.b.offsetHeight; if (O.pion) { postaw(e, S.w < 700 ? 22 : 84, S.h * (S.w < 700 ? .715 : .74) + i * (wy + 6), 'left'); e.g.classList.add('an-oko-poza'); return; } const x = S.w * .775, y = S.h * (.735 - .092 * i); postaw(e, x, y - wy / 2, 'left'); linia(e, `M${x - 7} ${y}H${x - 26}L${p[0].toFixed(1)} ${p[1].toFixed(1)}`, p); });
+    const v = zwykly() && st.k < .12 && !st.wyb && !st.jedzie; BLONY.forEach(([, kl, t, l, r, a], i) => { const e = E['b-' + kl]; if (!pokaz(e, v)) return; slowa(e, t, l); const p = S.rzut(...O.krawedz(r, a)), wy = e.b.offsetHeight; if (O.pion) { postaw(e, S.w * (S.w < 700 ? .54 : .60), S.h * (S.w < 700 ? .675 : .74) + i * (wy + (S.w < 700 ? 2 : 6)), 'left'); e.g.classList.add('an-oko-poza'); return; } const x = S.w * .775, y = S.h * (.735 - .092 * i); postaw(e, x, y - wy / 2, 'left'); linia(e, `M${x - 7} ${y}H${x - 26}L${p[0].toFixed(1)} ${p[1].toFixed(1)}`, p); });
   }
   S.sluch.push(napisy, blony);
   // ——— wybór i karta ———
