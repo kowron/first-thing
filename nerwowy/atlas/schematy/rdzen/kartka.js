@@ -25,6 +25,7 @@ export class Kartka {
     for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) this[w] = el('g', { class: 'w-' + w }, s);
     this.zestawy = []; this.nitki = []; this.grupyCeli = new Map(); this.zwiazki = new Map(); this.przy = new Map();
   }
+  /* R.P – polecenia powłoki (UMOWA_SCHEMATY.md, p. 4): zdjęcie sceny 3D, otwarcie innego schematu; w miniaturze jest samo zdjęcie */
   /** własny identyfikator we wzornikach (maska, przycięcie): zawsze niepowtarzalny */
   id(n) { return `${this.spec.id}-${n}-${this.nr}`; }
 

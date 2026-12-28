@@ -25,10 +25,10 @@ self.AtlasSchematy = {
   /** wołają to paczki */
   dodaj(L) { for (const s of L) S.set(s.id, s); },
   async otworz(el, o) { try { const s = await wez(o.id, o); return new (klasa(s))(el, o, s); } catch (e) { o.P?.blad?.(e); throw e; } },
-  /** mały, nieklikalny rysunek (pole 1280 : 800) */
-  async miniatura(id, el) {
+  /** mały, nieklikalny rysunek (pole 1280 : 800). o.zdjecie – to samo polecenie co P.zdjecie, dla schematów z obrazem bryły */
+  async miniatura(id, el, o = {}) {
     let s; try { s = await wez(id); } catch { return false; } const w = h('div', { class: 'mini', 'aria-hidden': 'true' }); el.append(w);
-    const r = new (klasa(s))(w, { ruch: false, P: {} }, s);
+    const r = new (klasa(s))(w, { ruch: false, P: { zdjecie: o.zdjecie } }, s);
     // w spisie leży ich naraz dużo: bez cieni, połysku, ukrytych szczegółów i pól dotyku, których w tej wielkości i tak nie widać
     r.w.querySelectorAll('.sch-opis-pietra, .sch-ster, .sch-pietra, .sch-pietro-nazwa, .sch-nici-cien, .sch-nj, .sch-szcz, .sch-szcz-nic, .sch-traf, .sch-ukryte').forEach(e => e.remove()); for (const n in r.nasluch) r.w.removeEventListener(n, r.nasluch[n]); r.w.querySelectorAll('[tabindex]').forEach(e => e.removeAttribute('tabindex')); if (s.miniatura) r.R.svg.setAttribute('viewBox', s.miniatura.join(' ')); return true;
   },

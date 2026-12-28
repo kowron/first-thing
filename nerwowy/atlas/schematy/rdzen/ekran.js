@@ -22,7 +22,7 @@ export class Ekran {
   zbuduj() { this.narysuj(this.ukladNa(this.o.ekran)); }
   /** który rysunek pasuje do ekranu: zwykły (1280 × 800) albo osobny na pion, jeśli schemat go ma (pion: { pole, rysuj }) */
   ukladNa(e) { const p = this.spec.pion; return e && p && this.czyWstega(e) ? { klucz: 'pion', pole: p.pole, rysuj: p.rysuj, pion: 1 } : { klucz: 'caly', rysuj: this.spec.rysuj }; }
-  narysuj(u) { this.uklad = u; this.pl.replaceChildren(); this.R = new Kartka(this.pl, this.spec, u.pole ? { pole: u.pole } : {}); u.rysuj.call(this.spec, this.R); }
+  narysuj(u) { this.uklad = u; this.pl.replaceChildren(); this.R = new Kartka(this.pl, this.spec, u.pole ? { pole: u.pole } : {}); this.R.P = this.P; u.rysuj.call(this.spec, this.R); }
   /** wszystkie kartki na ekranie (droga ma dwie: stos pięter i duży przekrój) */
   get kartki() { return [this.R]; }
   umie(co) { return (this.spec.umie || []).includes(co); }

@@ -56,14 +56,14 @@ Tak – jest w rdzeniu; częściowo – jest coś podobnego; nie – do dorobien
 
 | rodzina | klocek | w rdzeniu |
 |---|---|---|
-| **Tablica powierzchni** | obraz bryły w stałym ujęciu pod spodem | **nie.** Obrazek można włożyć do paczki (webp wchodzi jako dane, bez osobnego pliku), ale przy ok. 119 tablicach to kilka MB; lżej byłoby zatrzymać kadr silnika – wymaga polecenia po stronie powłoki, patrz `UWAGI_DO_UMOWY.md` |
+| **Tablica powierzchni** | obraz bryły w stałym ujęciu pod spodem | częściowo – powłoka robi zatrzymany obraz sceny (`P.zdjecie`, umowa, p. 4), w pliku schematu dostępny jako `R.P.zdjecie`; miniatura też go dostaje. Do dorobienia: `R.zdjecie(…)`, które wstawi obraz na kartkę, gdy będzie gotowy, i rozłoży nazwy od zwróconych punktów. W podglądzie w odosobnieniu obraz jest zastępczy |
 | | pola do dotykania z białą fugą, w odcieniach ametystu | częściowo – pola umie płytka przekroju; na dowolnym tle trzeba dorobić `R.pole` i odcienie |
 | | dwie kolumny nazw z odnośnikami | częściowo – `R.odnosniki` robi prawą kolumnę |
 | | nazwa dopiero po dotknięciu, wybór najbliższej rzeczy, wstęga | tak |
 | **Mapa skóry** | pola w odcieniach fajansu z białą fugą, kreskowanie tam, gdzie pola zachodzą na siebie | nie |
 | | dwa zarysy obok siebie (przód i tył), układ na telefon | częściowo – `pion: { pole, rysuj }` |
 | **Schemat połączeń** | kule jąder, nici między nimi, wyciszanie, impuls, przecięcie | tak – `R.zwoj`, `R.nici`, `umie: ['impuls']` |
-| | kolbka na końcu nici: jasna pobudza, ciemna hamuje | częściowo – `R.kolbka` trzeba ustawić ręcznie; przydałby się `R.koniec(…, { znak: 'kolbka' })` |
+| | kolbka na końcu nici: jasna pobudza, ciemna hamuje | częściowo – `R.kolbka` trzeba ustawić ręcznie; przydałby się `R.koniec(…, { znak: 'kolbka' })`, który ustawi ją sam |
 | | obwody zamknięte (nić wraca do początku) | nie próbowane |
 | **Tablica porównawcza** | siatka wierszy i kolumn z nagłówkami | nie |
 | | mały kawałek nici albo przekroju w komórce | tak – `R.nici` można wywołać wiele razy, `R.plytka` ma `skala` |

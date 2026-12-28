@@ -134,7 +134,7 @@ Nie ma takiego przekroju? Zrób nową płytkę w osobnym pliku. Tył u góry, pr
 
 Inne rodziny (tablica powierzchni, schemat połączeń, tablica porównawcza, przekrój narządu, mapa skóry, drzewko naczyń, obieg) dostaną własne wzory; ich rozdziały dopiszą tu autorzy tych wzorów. Bez wzoru nie zaczynaj.
 
-Schemat ma **jedną** czynność: `przetnij` albo `impuls`. Obie nie mieszczą się na telefonie.
+Schemat ma **jedną** czynność: `przetnij` albo `impuls` (przy obu na telefonie zostają same ikony). Przekrój nie ma żadnej.
 
 ## 9. Telefon i tablet w pionie
 
