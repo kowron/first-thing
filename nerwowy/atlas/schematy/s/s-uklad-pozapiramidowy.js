@@ -4,7 +4,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 export default polaczenia({
   id: 's-uklad-pozapiramidowy', tytul: 'Układ pozapiramidowy', la: null, temat: ['uklad-pozapiramidowy'],
   uklad: `
-    pierwotna-kora-ruchowa = pierwotna kora ruchowa | kora-przedruchowa = kora przedruchowa |
+    pierwotna-kora-ruchowa = pierwotna kora ruchowa | kora-mozgu = kora mózgu |
     | |
     | | prazkowie = prążkowie
     | |
@@ -22,11 +22,11 @@ export default polaczenia({
     rdzen-kregowy = rdzeń kręgowy | |
   `,
   polaczenia: `
-    kora-przedruchowa -> prazkowie : wlokna-korowo-prazkowiowe
-    kora-przedruchowa -> galka-blada : polaczenia-kory-z-galka-blada [1]
-    kora-przedruchowa -> istota-czarna : polaczenia-kory-z-istota-czarna [1]
-    kora-przedruchowa -> jadro-czerwienne : polaczenia-kory-z-jadrem-czerwiennym [1]
-    kora-przedruchowa -> twor-siatkowaty : droga-korowo-siatkowa [1]
+    kora-mozgu -> prazkowie : wlokna-korowo-prazkowiowe
+    kora-mozgu -> galka-blada : polaczenia-kory-z-galka-blada [1]
+    kora-mozgu -> istota-czarna : polaczenia-kory-z-istota-czarna [1]
+    kora-mozgu -> jadro-czerwienne : polaczenia-kory-z-jadrem-czerwiennym [1]
+    kora-mozgu -> twor-siatkowaty : droga-korowo-siatkowa [1]
     prazkowie -> galka-blada
     galka-blada <-> jadro-niskowzgorzowe
     jadro-czerwienne -> rdzen-kregowy : droga-czerwienno-rdzeniowa [ruch]
@@ -35,7 +35,7 @@ export default polaczenia({
     pierwotna-kora-ruchowa -> rdzen-kregowy : drogi-korowo-rdzeniowe [porc x1]
   `,
   grupy: {
-    'plat-czolowy': ['kora-przedruchowa'], 'uklad-piramidowy': ['pierwotna-kora-ruchowa'], 'wzgorze': ['jadro-niskowzgorzowe'], 'jadro-brzuszne-przednie': ['galka-blada'], 'petla-soczewkowa': ['galka-blada'],
+    'plat-czolowy': ['kora-mozgu'], 'kora-przedruchowa': ['kora-mozgu'], 'uklad-piramidowy': ['pierwotna-kora-ruchowa'], 'wzgorze': ['jadro-niskowzgorzowe'], 'jadro-brzuszne-przednie': ['galka-blada'], 'petla-soczewkowa': ['galka-blada'],
     'peczek-niskowzgorzowy': ['jadro-niskowzgorzowe'], 'droga-korowo-niskowzgorzowa': ['jadro-niskowzgorzowe'], 'droga-korowo-jadrowa': ['pierwotna-kora-ruchowa'], 'mozdzek': ['jadro-czerwienne'],
     'jadro-oliwki': ['jadro-czerwienne'], 'droga-oliwkowo-rdzeniowa': ['twor-siatkowaty'], 'droga-pokrywowo-rdzeniowa': ['rdzen-kregowy'], 'wspolna-droga-koncowa': ['rdzen-kregowy'],
     'neurony-posredniczace': ['rdzen-kregowy'], 'drogi-pozapiramidowe': ['rdzen-kregowy'], 'jadra-ruchowe': ['rdzen-kregowy'],
@@ -43,6 +43,7 @@ export default polaczenia({
     'droga-przedsionkowo-rdzeniowa-boczna': ['droga-przedsionkowo-rdzeniowa'], 'droga-przedsionkowo-rdzeniowa-przysrodkowa': ['droga-przedsionkowo-rdzeniowa'],
   },
   karty: {
+    'kora-mozgu': { opis: 'Włókna do prążkowia zaczynają się na znacznych obszarach kory, najwięcej w korze ruchowej; droga korowo-siatkowa wychodzi z płata czołowego. Dla gałki bladej, istoty czarnej i jądra czerwiennego książka podaje tylko korę mózgu (do jądra czerwiennego – przypuszczalnie). Z kory przedruchowej impulsy szerzą się także przez ośrodki układu pozapiramidowego.', zrodlo: 't. IV, s. 242, 247, 356, 382–383, 392' },
     'kora-przedruchowa': { opis: 'Pole 6. Jej zniszczenie prowadzi raczej do wzmożenia napięcia mięśni i upośledza ruchy złożone.', zrodlo: 't. IV, s. 356' },
     'prazkowie': { opis: 'Z uszkodzeniem jego komórek wiąże się ruchy pląsawicze i atetotyczne. Drogę do niego z istoty czarnej pokazuje schemat połączeń prążkowia.', zrodlo: 't. IV, s. 384' },
     'jadro-niskowzgorzowe': { opis: 'Zniszczenie wywołuje hemibalizm: jednostronne, mimowolne ruchy obrotowe.', zrodlo: 't. IV, s. 385' },
