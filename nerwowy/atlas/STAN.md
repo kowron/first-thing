@@ -45,3 +45,4 @@
   - Rejestry i sceny wczytują się same (`dane/rejestr_*.json`, `dane/sceny_*.json`); gdy struktura jest w dwóch, wygrywa pełny wpis z bryłą 3D i niższym poziomem.
   - Własne bryły okolic (`O.bryla`) widać tylko w ich okolicy, więc mózgowie można budować w środku bez zaśmiecania całej postaci.
   - Nie ma jeszcze: mapy wszystkich pól skóry naraz i pól poza kończynami, kanału w kości krzyżowej, otwartego kanału wzrokowego. Płynność niesprawdzona na prawdziwym tablecie.
+- 28.12, 14:15 – SCALENIE (silnik z wyglądem i obsługą z wizji, praca wielu autorów naraz, osadzenie na stronie działu): start. Pliki: `silnik/` (w tym nowa powłoka `silnik/powloka/`), `narzedzia/zbuduj.py`, `BRIEF_OKOLICA.md`, `OPIS_TECHNICZNY.md`, `robocza/final/src/`. **Umowa ze schematami gotowa: `UMOWA_SCHEMATY.md`** – autor schematów może zaczynać, katalogu `schematy/` nie dotykam.
