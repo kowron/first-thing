@@ -150,6 +150,8 @@
   - **`_wzgorze_w_budowie.py`**: buduje się bez błędów, oba przekroje mają nowy wygląd bez żadnej zmiany w pliku. Przy wznowieniu dopisać `tkanka=True` w `widok`; próba pokazała, że jądra wyglądają wtedy naturalnie i się nie zlewają, a pola kory w „wzgórze i kora” (`barwy=`) stają się zabarwieniem kory zamiast płaskich kolorów – sprawdzić, czy są dość czytelne.
   - Do przemyślenia: `o-jadra-podstawne` ma tkankę tylko na przekrojach (tak było w zleceniu). Przełączenie całej okolicy to jeden wpis `tkanka=True` w jej `widok`.
   - Zdjęcia dotyczą przekrojów z wolumenu mózgowia. Oko, ucho i rdzeń potrzebują własnego źródła etykiet.
-- 28.12, 21:10 – **OKO – STAN** (rozkładana gałka oczna wraca do trybu Zmysły). Osobny ekran jak spacer po uchu: katalog `oko/`, wejście `silnik/powloka/oko.js`.
-  - Gotowe: Zmysły → Oko (także z szukania) otwiera oryginalne oko ze wzorca; wygląd bez zmian, porównanie: `wizja/oko-wzorzec-i-atlas.png`. Dotknięcie części otwiera kartę z rejestru. Próba dotykiem: `node oko/proby/droga.mjs`.
-  - W toku: pozostałe struktury okolicy `o-galka-oczna` i dwa jej widoki (`s-dno-oka`, `s-twardowka`).
+- 28.12, 22:30 – **OKO – STAN** (rozkładana gałka oczna w trybie Zmysły). Osobny ekran jak spacer po uchu: katalog `oko/`, wejście `silnik/powloka/oko.js`, opis: `OPIS_TECHNICZNY.md`, rozdział 13.
+  - Zmysły → Oko (także z szukania i ze schematów: „Pokaż w oku”) otwiera oryginalne oko ze wzorca; wygląd bez zmian, porównanie: `wizja/oko-wzorzec-i-atlas.png`.
+  - Widoczne są wszystkie 78 struktur okolicy `o-galka-oczna`. Po dotknięciu warstwy oko się przybliża i podpisuje jej części; nowe bryły (mięśnie źrenicy, mięsień rzęskowy, zatoka żylna, blaszka sitowa, komory, pochewki nerwu…) pokazują się dopiero wtedy.
+  - Przełącznik pod okiem: warstwy · naczynia · kierunki · dno oka (`s-dno-oka`) · twardówka (`s-twardowka`).
+  - Próby dotykiem: `node oko/proby/droga.mjs`, `node oko/proby/przejscia.mjs`.

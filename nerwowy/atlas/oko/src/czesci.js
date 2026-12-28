@@ -5,14 +5,14 @@ import { obrot, luk, skorupa, barwaE, naDnie, matOka, PI } from './oko.js';
 
 const SZUM = `float h3(vec3 p){ p = fract(p * vec3(.1031, .1030, .0973)); p += dot(p, p.yxz + 33.33); return fract((p.x + p.y) * p.z); } float sz(vec3 p){ vec3 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(mix(h3(i), h3(i + vec3(1,0,0)), f.x), mix(h3(i + vec3(0,1,0)), h3(i + vec3(1,1,0)), f.x), f.y), mix(mix(h3(i + vec3(0,0,1)), h3(i + vec3(1,0,1)), f.x), mix(h3(i + vec3(0,1,1)), h3(i + vec3(1,1,1)), f.x), f.y), f.z); } float fb(vec3 p){ return sz(p) * .55 + sz(p * 2.1 + 7.) * .28 + sz(p * 4.3 + 3.) * .17; }`;
 /** żywa tkanka: matowa, z drobnym ziarnem i włóknami; wlokna: 'wzdluz' – południkowe (od przodu do tyłu), 'krag' – okrężne, 'promien' – promieniste */
-export function matTkanki({ barwa, ciemna, ziarno = 5, wlokna = '', ile = 90, sila = .3, polysk = .22, noc = false }) {
-  const W = { wzdluz: 'atan(vP.y, vP.x) * F', promien: 'atan(vP.y, vP.x) * F', krag: 'length(vP.xy) * F' }[wlokna];
-  const m = new ShaderMaterial({ side: DoubleSide, uniforms: { barwa: { value: barwaE(barwa) }, ciemna: { value: barwaE(ciemna || '#5A2A2C') }, zgas: { value: 0 }, akc: { value: 0 }, noc: { value: noc ? 1 : 0 } },
-    vertexShader: 'varying vec3 vN, vV, vP; void main(){ vec4 p = modelViewMatrix * vec4(position, 1.); vN = normalMatrix * normal; vV = -p.xyz; vP = position; gl_Position = projectionMatrix * p; }',
-    fragmentShader: `uniform vec3 barwa, ciemna; uniform float zgas, akc, noc; varying vec3 vN, vV, vP; ${SZUM}
+export function matTkanki({ barwa, ciemna, ziarno = 5, wlokna = '', ile = 90, sila = .3, polysk = .22, druga = null, plamy = .30, noc = false }) {
+  const W = { wzdluz: 'atan(vP.y, vP.x) * F', promien: 'atan(vP.y, vP.x) * F', krag: 'length(vP.xy) * F', tasma: 'vU.x * F' }[wlokna];
+  const m = new ShaderMaterial({ side: DoubleSide, uniforms: { barwa: { value: barwaE(barwa) }, ciemna: { value: barwaE(ciemna || '#5A2A2C') }, ...(druga ? { druga: { value: barwaE(druga) } } : {}), zgas: { value: 0 }, akc: { value: 0 }, noc: { value: noc ? 1 : 0 } },
+    vertexShader: 'varying vec3 vN, vV, vP; varying vec2 vU; void main(){ vec4 p = modelViewMatrix * vec4(position, 1.); vN = normalMatrix * normal; vV = -p.xyz; vP = position; vU = uv; gl_Position = projectionMatrix * p; }',
+    fragmentShader: `uniform vec3 barwa, ciemna${druga ? ', druga' : ''}; uniform float zgas, akc, noc; varying vec3 vN, vV, vP; varying vec2 vU; ${SZUM}
       void main(){ const float F = ${ile.toFixed(1)}; vec3 n = normalize(vN), v = normalize(vV); if (dot(n, v) < 0.) n = -n; float g = fb(vP * ${ziarno.toFixed(1)}), w = 0.; ${W ? `float u = ${W}; w = (sz(vec3(u, length(vP) * 1.4, 1.)) - .5) + .6 * (sz(vec3(u * 2.3, length(vP) * 2.2, 5.)) - .5);` : ''}
         float g2 = fb(vP * ${ziarno.toFixed(1)} + .11); n = normalize(n + vec3(g - g2, w * .55, g2 - g) * ${(sila * 1.6).toFixed(2)}); vec3 L = normalize(vec3(-.42, .78, .52)); float d = clamp(dot(n, L) * .5 + .5, 0., 1.), nv = clamp(dot(n, v), 0., 1.);
-        vec3 c = barwa * (1. + (g - .5) * .30 + w * ${sila.toFixed(2)}); c = mix(ciemna * mix(1., .55, noc), c, smoothstep(.12, .80, d)); c *= .82 + .26 * d; c = mix(c, c * .72, pow(1. - nv, 2.6)); float s = pow(clamp(dot(n, normalize(L + v)), 0., 1.), 38.) * smoothstep(.38, .72, sz(vP * 17.)); c += s * ${polysk.toFixed(2)}; c *= mix(1., .80, noc); c = mix(c, c * 1.12 + .03, akc);
+        vec3 bz = ${druga ? 'mix(druga, barwa, smoothstep(.30, .78, vU.y + w * .22))' : 'barwa'}; vec3 c = bz * (1. + (g - .5) * ${plamy.toFixed(2)} + w * ${sila.toFixed(2)}); c = mix(ciemna * mix(1., .55, noc), c, smoothstep(.12, .80, d)); c *= .82 + .26 * d; c = mix(c, c * .72, pow(1. - nv, 2.6)); float s = pow(clamp(dot(n, normalize(L + v)), 0., 1.), 38.) * smoothstep(.38, .72, sz(vP * 17.)); c += s * ${polysk.toFixed(2)}; c *= mix(1., .80, noc); c = mix(c, c * 1.12 + .03, akc);
         gl_FragColor = vec4(mix(c, vec3(.87, .83, .94), zgas * .62), mix(1., .20, zgas)); }` }); return m;
 }
 /** zaznaczenie miejsca na bryle: półprzezroczysta złocista poświata, której kształt daje powierzchnia pod spodem */

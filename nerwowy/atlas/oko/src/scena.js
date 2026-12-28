@@ -10,7 +10,7 @@ export class Scena {
   constructor(el, { mc, bez = false } = {}) {
     this.el = el; this.mc = mc; this.bez = bez;
     const g = this.g = new WebGLRenderer({ antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'high-performance' }); g.outputColorSpace = LinearSRGBColorSpace; g.autoClear = false; g.setClearColor(0, 0); g.info.autoReset = false;
-    this.dprMax = Math.min(devicePixelRatio || 1, 2); this.dprRuch = Math.min(this.dprMax, Math.max(1, this.dprMax * .62)); el.appendChild(g.domElement); g.domElement.className = 'an-oko-plotno'; g.domElement.addEventListener('webglcontextrestored', () => this.odrysuj());
+    this.dprMax = Math.min(devicePixelRatio || 1, 2); this.dprRuch = Math.min(this.dprMax, Math.max(1, this.dprMax * .62)); el.appendChild(g.domElement); g.domElement.className = 'an-oko-plotno'; g.domElement.addEventListener('webglcontextrestored', () => { this.utrata = true; this.odrysuj(); });
     this.sc = new Scene(); this.kam = new PerspectiveCamera(20, 1, 40, 14000); this.k = { cx: 0, cy: 0, cz: 0, az: 31, el: 17, d: 240 }; this.prz = { x: 0, y: 0 };          // prz – przesunięcie kadru (ułamek ekranu), gdy z boku leży karta
     this.brud = true; this.sluch = []; this.anim = new Set(); this.w = this.h = 1; this.ob = new ResizeObserver(() => this.rozmiar()); this.ob.observe(el); this.rozmiar(); this.petla = this.petla.bind(this); this.rq = requestAnimationFrame(this.petla);
   }
@@ -20,6 +20,7 @@ export class Scena {
   /** animacja: f(q) z q od 0 do 1, łagodnie; kto prosi system o spokój, dostaje od razu wynik */
   plynnie(czas, f, po) { if (this.bez || !czas) { f(1); po && po(); this.odrysuj(); return null; } const t0 = performance.now(), a = t => { const k = Math.min(1, Math.max(0, (t - t0) / czas)); f(k * k * (3 - 2 * k)); if (k >= 1 && po) po(); return k < 1; }; this.anim.add(a); this.odrysuj(); return a; }
   ustawKamere() {
+    if (this.granice) this.granice(this.k);
     const { cx, cy, cz, az, el, d } = this.k, a = az * Math.PI / 180, e = el * Math.PI / 180, c = new Vector3(cx, cz, -cy), k = this.kam; k.aspect = this.w / this.h;
     k.position.set(c.x + d * Math.sin(a) * Math.cos(e), c.y + d * Math.sin(e), c.z + d * Math.cos(a) * Math.cos(e)); k.lookAt(c); k.near = Math.max(1, d * .12); k.far = d + 2600; k.setViewOffset(this.w, this.h, -this.prz.x * this.w, this.prz.y * this.h, this.w, this.h); k.updateProjectionMatrix(); k.updateMatrixWorld(true);
     this.mmPx = d * 2 * Math.tan(k.fov * Math.PI / 360) / this.h;
@@ -39,5 +40,5 @@ export class Scena {
     this.ustawKamere(); this.sc.traverse(s => { if (s.material && s.visible && (s.material.transparent || !s.isMesh)) { S.push(s); s.visible = false; } }); this.sc.overrideMaterial = this.mG; g.setRenderTarget(rt); g.clear(true, true, false); g.render(this.sc, this.kam); g.readRenderTargetPixels(rt, 0, 0, W, H, B); g.setRenderTarget(null); this.sc.overrideMaterial = null; for (const s of S) s.visible = true;
     return ([x, y, d]) => { const i = Math.floor(x / this.w * W), j = Math.floor((1 - y / this.h) * H); if (i < 1 || j < 1 || i >= W - 1 || j >= H - 1) return false; let naj = 0; for (let a = -1; a < 2; a++) for (let b = -1; b < 2; b++) { const o = ((j + a) * W + i + b) * 4; naj = Math.max(naj, B[o + 3] ? (B[o] + (B[o + 1] + B[o + 2] / 255) / 255) / 255 * 1024 : 1e9); } return d < naj + .45; };
   }
-  zwolnij() { this.koniec = true; cancelAnimationFrame(this.rq); this.ob.disconnect(); this.sc.traverse(s => { s.geometry && s.geometry.dispose(); s.material && s.material.dispose(); }); for (const t of Object.values(this.mc)) t.dispose(); if (this.rt) this.rt.dispose(); this.g.dispose(); this.g.forceContextLoss(); this.g.domElement.remove(); }
+  zwolnij() { this.koniec = true; cancelAnimationFrame(this.rq); this.ob.disconnect(); if (!this.utrata) { this.sc.traverse(s => { s.geometry && s.geometry.dispose(); s.material && s.material.dispose(); }); for (const t of Object.values(this.mc)) t.dispose(); if (this.rt) this.rt.dispose(); this.g.dispose(); } /* po utracie karty graficznej obiekty należą do poprzedniego kontekstu: wystarczy zamknąć nowy */ this.g.forceContextLoss(); this.g.domElement.remove(); }
 }

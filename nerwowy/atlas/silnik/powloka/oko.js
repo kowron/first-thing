@@ -12,7 +12,7 @@ export class Oko {
   get spis() { return this.jest ? SPIS.st : []; }
   ma(id) { return this.jest && this.st.has(id); }
   async otworz(struktura) {
-    const P = this.P, A = P.A, v = A.o.wersja ? '?v=' + A.o.wersja : ''; if (!this.jest) return; if (this.el) { if (struktura && this.ekran) this.ekran.wybierz(struktura); return; } if (A.tryb !== 'zmysly') P.ustTryb('zmysly');
+    const P = this.P, A = P.A, v = A.o.wersja ? '?v=' + A.o.wersja : ''; if (!this.jest) return; if (this.el) { if (struktura && this.ekran) this.ekran.wybierz(struktura, { skad: 'szukanie' }); return; } if (A.tryb !== 'zmysly') P.ustTryb('zmysly');
     const el = this.el = h('section', { class: 'an-warstwa an-oko', role: 'region', 'aria-label': Wielka(SPIS.n) }), gora = this.gora = h('header', { class: 'an-gora' }), kciuk = this.kciuk = h('div', { class: 'an-pod-kciuk an-prawe' }); P.wyjmij(el); P.el.append(el);
     try {
       await (wToku ||= Promise.all([plik('link', this.baza + 'oko.css' + v), plik('script', this.baza + 'oko.js' + v)]).catch(e => { wToku = null; throw e; })); if (this.el !== el) return; el.append(gora, kciuk); this.rysGore();

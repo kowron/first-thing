@@ -76,6 +76,8 @@ export class Powloka {
   wczytajRejestr() { return (this.rejP ||= this.A.D.spis && this.A.D.spis.rejestr ? this.A.paczki.wez('rejestr').then(q => (this.rejestr = q[1].r)).catch(() => (this.rejP = null)) : Promise.resolve(null)); }
   struktura(id) { const S = this.A.D.st.get(id) || this.A.D.grupy.get(id), q = this.rejestr && this.rejestr[id]; return S ? { id, pl: S.nazwa || S.pl, la: S.la || null, skr: S.skr || null, segmenty: S.seg || (q && q[3]) || null, wlokna: (q && q[4]) || null, strona: S.s || (q && q[5]) || null } : q ? { id, pl: q[0], la: q[1], skr: q[2], segmenty: q[3], wlokna: q[4], strona: q[5] } : null; }
   jestNaPostaci(id) { return !!id && this.A.jest(id); }
+  /** czy tę strukturę (albo cały schemat s, gdy nic nie jest wybrane) pokazuje rozkładane oko, a nie postać */
+  wOku(id, s) { return id ? !this.jestNaPostaci(id) && this.oko.ma(id) : !!s && this.oko.jest && (s.okolice || []).includes(this.oko.id) && !(s.okolice || []).some(o => this.maOkolice(o)); }
   maOkolice(id) { const q = this.A.D.spis.okolice[id]; return !!(q && (q.st || []).length); }
   /** zapamiętany krok: co było wybrane i skąd patrzyliśmy */
   krok_() { const A = this.A, K = A.K; return { wyb: A.wyb && [A.wyb.klucz, A.wyb.str], okol: A.okol, wid: A.sk && A.widokiOkolicy().length ? A.wid : null, cam: { az: K.az, el: K.elw, cel: K.cel.slice(), m: K.m } }; }
