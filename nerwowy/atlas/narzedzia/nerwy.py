@@ -216,6 +216,14 @@ def bryly_ciala(): return {i for i, _ in C.spis(True)}
 
 class Struktura(dict): pass
 # okolica mózgowia (podstawa=True): co widać, dopóki autor nie powie inaczej. Grupy brył podstawy: kora (zakręty), istota-biala, mozdzek, pien, komory
+def kotwice(v, t, ile=6):
+    """miejsca na kropkę napisu dla płata większej powierzchni (zakręt, część jądra): daleko od brzegu, żeby kropka nie siadła na granicy z sąsiadem"""
+    from scipy.spatial import cKDTree
+    e = np.sort(t.astype('i8')[:, [0, 1, 1, 2, 2, 0]].reshape(-1, 2), 1); N = len(v)+1; u, n = np.unique(e[:, 0]*N+e[:, 1], return_counts=True); g = u[n == 1]; b = np.unique(np.r_[g//N, g % N])
+    if not len(b): return None
+    P = v[np.unique(t)]; d = cKDTree(v[b]).query(P)[0]; W = []
+    while len(W) < ile and d.max() > 1.: i = int(d.argmax()); W.append([int(round(float(x))) for x in P[i]]); d = np.minimum(d, .6*np.linalg.norm(P-P[i], axis=1))
+    return W or None
 PODSTAWA_WIDOK = {}
 PODSTAWA_TLO = {**dict.fromkeys(('czaszka', 'twarz', 'kregoslup', 'klatka', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'mozg', 'oko', 'skora'), 'brak'), 'kora': .15, 'mozdzek': .2, 'pien': .28}
 
@@ -346,7 +354,7 @@ class Okolica:
         n, a – gotowe normalne i zacienienie (0–1) wierzchołków; w – dla mat='pasmo': liczba 0–1 w każdym wierzchołku, stała wzdłuż włókna (włókna = linie równej wartości); czesc=True – to tylko płat większej powierzchni (np. zakręt), więc nie musi być zamknięta; grupa – nazwa zbioru brył, którego można użyć w tlo= (np. 'kora')"""
         wr = rejestry().get(id or slug(pl or '')); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl or ''); v, t = np.asarray(v, 'f4'), np.asarray(t, 'u4'); b = bryla_ or (i+'-wlasna' if i in bryly_ciala() else i)                                        # w modelu ciała jest już bryła o tej nazwie (np. dawna, uproszczona rogówka): obie istnieją obok siebie, w tej okolicy widać własną
         if np.einsum('ij,ij->i', v[t[:, 0]].astype('f8'), np.cross(v[t[:, 1]].astype('f8'), v[t[:, 2]].astype('f8'))).sum() < 0 and not czesc: t = t[:, ::-1]                 # trójkąty zwrócone do środka
-        s.B[b] = dict(v=v, t=t, mat=mat, strona=strona, blad=blad, n=pl, zr=zr, **{k: w for k, w in dict(barwa=barwa, gr=grupa, paczka=paczka, cz=1 if czesc else None, prz=1 if prazki == 'przod-tyl' else None).items() if w}); s.PL[b] = {k: np.asarray(w, 'f4') for k, w in dict(n=n, a=a, w=w).items() if w is not None}
+        s.B[b] = dict(v=v, t=t, mat=mat, strona=strona, blad=blad, n=pl, zr=zr, **{k: w for k, w in dict(barwa=barwa, gr=grupa, paczka=paczka, cz=1 if czesc else None, kt=kotwice(v, t) if czesc else None, prz=1 if prazki == 'przod-tyl' else None).items() if w}); s.PL[b] = {k: np.asarray(w, 'f4') for k, w in dict(n=n, a=a, w=w).items() if w is not None}
         if pl is None: return b                                             # sama bryła, bez nazwy
         q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[b], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'barwa': barwa} if barwa else {}), **({'prz': 1} if prazki == 'przod-tyl' else {}), **({'s': st} if (st := s_ or (wr or {}).get('strona') or (st0 and str(st0))) else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
 
@@ -377,7 +385,7 @@ class Okolica:
     # ——— widoki okolicy ———
     def dodaj_widok(s, id, n=None, **pola):
         """nazwane spojrzenie na okolicę, wybierane jednym dotknięciem. id – identyfikator z listy `widoki` w plikach scen ('s-…'; wtedy podpisy i struktury biorą się stamtąd) albo własny; n – krótka nazwa na przełącznik (do 24 znaków).
-        Pola (wszystko, czego nie podasz, jest takie jak w okolicy): az, el, cel, szer, wys, strona, tel, pion – kadr; tlo – co widać inaczej; gleb – węzeł nici głębokości albo False (bez nici); podpisy – kolejność nazw; poziom, prawa, rozsun. Pierwszy widok na liście to zawsze zwykły widok okolicy: jego nazwę podaje się w widok=dict(nazwa=…)"""
+        Pola (wszystko, czego nie podasz, jest takie jak w okolicy): az, el, cel, szer, wys, strona, tel, pion – kadr; tlo – co widać inaczej; barwy – {bryła, struktura albo grupa: '#barwa'} tylko w tym widoku (pola kory, płaty móżdżku); gleb – węzeł nici głębokości albo False (bez nici); podpisy – kolejność nazw; poziom, prawa, rozsun. Pierwszy widok na liście to zawsze zwykły widok okolicy: jego nazwę podaje się w widok=dict(nazwa=…)"""
         s.widok['widoki'].append({'id': id, **({'n': n} if n else {}), **pola})
     def przekroj(s, id, n, czolowy=None, poziomy=None, strzalkowy=None, pochyl=0., podpisy=None, pola=None, bez=(), od_tylu=False, tlo=None, obrot=(13, 5), szer=None, wys=None, cel=None, **widok):
         """widok z płaszczyzną cięcia: bryły przed nią znikają, a na niej pojawia się rysunek przekroju (policzony z wolumenu, więc zgadza się z bryłami). czolowy / poziomy / strzalkowy – mm od spoidła przedniego: do przodu, w górę, w lewo; pochyl – odchylenie w stopniach.

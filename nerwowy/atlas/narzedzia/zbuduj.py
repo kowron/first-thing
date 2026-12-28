@@ -339,10 +339,14 @@ def nerwy():
     WI = widoki_scen(); jest_ = lambda L: [s_ for s_ in L if s_ in mam or any(g_['id'] == s_ for g_ in gr)]
     for k, q in ok.items():
         if 'widoki' not in q: continue
-        W_ = []; pt_ = {b for b, w in opB.items() if w.get('wid') and w['ok'] == k}; q['st'] = sorted({*q.get('st', []), *(i for i, p in enumerate(S) if pt_ & set(p.get('bryly') or []))}); q['gr'] = list(dict.fromkeys([*q.get('gr', []), *(g_['id'] for g_ in gr if pt_ & set(g_.get('bryly') or []))]))          # struktura, która ma pole na przekroju, należy do okolicy
+        W_ = []; pt_ = {b for b, w in opB.items() if w.get('wid') and w['ok'] == k}; zp_ = {i for i, p in enumerate(S) if pt_ & set(p.get('bryly') or [])}-set(q.get('st', [])); q['st'] = sorted({*q.get('st', []), *zp_}); q['gr'] = list(dict.fromkeys([*q.get('gr', []), *(g_['id'] for g_ in gr if pt_ & set(g_.get('bryly') or []))]))          # struktura, która ma pole na przekroju, należy do okolicy
         for w in q.pop('widoki'):
             sc = WI.get(w['id'], {}); w = {k_: v for k_, v in w.items() if k_ != 'podpisy'} | {'n': w.get('n') or sc.get('tytul', w['id']).split(' – ')[0].lower(), 'pod': jest_([slug(x) for x in w.get('podpisy') or w.get('pod') or sc.get('podpisy') or q.get('pod', [])])}
+            if q.get('podstawa') and sc.get('styl') in ('powierzchnia', 'pola'): w['tlo'] = {'kora': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny', **(w.get('tlo') or {})}          # styl ze sceny: powierzchnia i pola na niej są pełne
             q['gr'] = list(dict.fromkeys([*q.get('gr', []), *(s_ for s_ in [*sc.get('struktury', []), *w['pod']] if any(g_['id'] == s_ for g_ in gr))])); q['st'] = sorted({*q.get('st', []), *(i for s_ in [*sc.get('struktury', []), *w['pod']] for i in mam.get(s_, []))}); W_.append(w)
+        # bryły z cudzych plików i ze wspólnej podstawy: te, których scena nie ma wśród własnych ani w podpisach, są cieniem w tle (tb); te, które mają tu samo pole na przekroju, w bryłach się nie pokazują (tn). Zmienia to wpis w tlo okolicy albo widoku
+        obce_ = lambda I: sorted(i for i in I if S[i]['plik'] != k[2:].replace('-', '_') and S[i].get('bryly'))
+        if q.get('podstawa'): sc_ = SC.get(k, {}); wsz_ = {i for w in WI.values() if w.get('okolica') == k for s_ in w.get('struktury', []) for i in mam.get(s_, [])}; wl_ = {i for s_ in [*sc_.get('wlasne', []), *sc_.get('podpisy', [])] for i in [*mam.get(s_, []), *next((g_['cz'] for g_ in gr if g_['id'] == s_), [])]}; tn_ = zp_-wsz_-wl_; q.update({x: L for x, L in (('tb', obce_(set(q['st'])-wl_-tn_)), ('tn', obce_(tn_))) if L})
         if W_: q['widoki'] = [{'id': 'calosc', 'n': q.get('nazwa') or 'całość', 'pod': q.get('pod', [])}, *W_]
         q.pop('nazwa', None)
         for g_ in q.get('glebokosc') or []:
@@ -357,7 +361,7 @@ def nerwy():
     def czyje(p):                                                              # nerw, którego jest pole skóry: ten, który ma najmniej innych pól, a z równych – ważniejszy (nerw przed swoją gałęzią)
         L = [q for q in S if p in (q.get('skora') or [])]; q = min(L, key=lambda q: (len(q['skora']), q['poziom'], not q['id'].startswith('nerw')), default=None); return q and q['k']
     barwy = {b: q['barwa'] for q in S if q.get('barwa') for b in q.get('bryly') or [] if b not in opB or not opB[b].get('wid')} | {b: blada(w['barwa']) if w.get('blada') else w['barwa'] for b, w in opB.items() if w.get('barwa')}
-    bw = {b: x for b, w in opB.items() if (x := {**({'gr': w['gr']} if w.get('gr') else {}), **({'wid': [w['ok'], w['wid']], 'pk': w['pk'], 'pow': round(w.get('pole', 0))} if w.get('wid') else {})})}
+    bw = {b: x for b, w in opB.items() if (x := {**({'gr': w['gr']} if w.get('gr') else {}), **({'kt': w['kt']} if w.get('kt') else {}), **({'wid': [w['ok'], w['wid']], 'pk': w['pk'], 'pow': round(w.get('pole', 0))} if w.get('wid') else {})})}
     zapisz('rejestr', dict(typ='rejestr', r={i: [q['pl'], q.get('la'), q.get('skr') or skrot(q['pl']), q.get('segmenty'), ', '.join(q.get('wlokna') or []) or None, q.get('strona'), q.get('rodzic'), inne(i) or None] for i, q in RJ.items()}))
     w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, **({'prazki': x} if (x := sorted({b for q in S if q.get('prz') for b in q.get('bryly') or []} | {b for b, w in opB.items() if w.get('prz')})) else {}), **({'bw': bw} if bw else {}), rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw

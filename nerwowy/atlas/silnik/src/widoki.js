@@ -17,6 +17,9 @@ export const Widoki = {
     if (zmiana && this.wyb && ![...this.wyb.L, ...(this.wyb.grupa ? [this.wyb.grupa] : [])].some(S => this.widacS(S))) this.wybierz(null, { skad: 'widok' });
     this.napisy.kolK = null; this.ustCiecie(w.ciecie || null, o.lot === false); this.trzymaj = true; this.dociagnij(k.cel, k.skala / this.K.calosc()); const l = o.lot === false ? (this.przelicz(true), Promise.resolve(true)) : this.K.lec(k, o.czas ?? this.W.ruch.lot); this.przelicz(); this.trzymaj = false; this.glebia.nieaktualna(); this.na.widok && this.na.widok(w); this.zadanie(); return l;
   },
+  /** barwa nadana bryle przez widok (pole barwy=: pola kory, płaty móżdżku): po nazwie bryły, struktury, nazwy zbiorczej albo grupy */
+  barwaWidoku(o) { const W = this.wBar, B = o.B || this.bl.get(o.id + '|' + o.str); return W[o.id] || (B && (this.nazwyBryly(B).map(S => W[S.id]).find(Boolean) || W[B.gr])) || null; },
+  barwyWidoku() { const w = this.sk && this.widokTeraz(), b = (w && w.barwy) || null; if (b === (this.wBar || null)) return; this.wBar = b; for (const B of this.bl.values()) for (const o of B.lod) if (o) this.stanBryly(o); this.brud = true; },
   /** czy strukturę widać w bieżącym widoku: ma bryłę trójwymiarową, nerw, miejsce – albo pole na tym przekroju */
   widacS(S, w = this.widokTeraz()) { const B = S.bryly || [], P = B.filter(b => this.plyty.has(b)); if (w && w.ciecie && w.plyta) return P.some(b => this.plyty.get(b) === w.id); return !P.length || P.length < B.length || S.grupa || S.nry.L.length + S.nry.P.length + S.nry.S.length > 0 || !!S.p; },
   /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */

@@ -196,6 +196,8 @@ O.z_mozgowia('jądro czerwienne', 'red nucleus', trojkaty=1400)                 
 O.czesci_z_mozgowia({'jądra poduszki': ['pulvinar of thalamus'], …}, trojkaty=5000, barwa={…})      # jedna gładka powierzchnia, nazwane części
 ```
 
+Strukturę buduje się raz, w jednym pliku: jeśli jest już u sąsiada (kontrola napisze „ta sama struktura jest też w…”), weź ją stamtąd – pokaże się u Ciebie sama. Bryły z cudzych plików i z podstawy, których scena nie ma wśród własnych ani w podpisach, są cieniem w tle; mocniej albo wcale pokazujesz je wpisem w `tlo`. Jądra mają zwykle w rejestrze poziom 3–4, więc żeby było je widać od razu, daj w `widok` (albo w widoku) `poziom=3` lub `poziom=4`.
+
 Jądro 1–3 tys. trójkątów, duża bryła do 6 tys. `gladko`: 1,6 jądra, .8 cienkie blaszki. Własne bryły okolicy razem do 60 tys.
 
 **3. Czego nie ma w wolumenie**, szukasz po kolei:
@@ -215,7 +217,8 @@ O.przekroj('przekroj-czolowy', 'przekrój czołowy', czolowy=-10.5, strona=1, po
 ```
 
 - Pierwszy na przełączniku jest zawsze zwykły widok okolicy (`nazwa='całość'` w `widok`); razem najwyżej 6–7, nazwy do 24 znaków. Pole, którego nie podasz, jest takie jak w okolicy. Własny kadr na telefon i pion: `tel=`, `pion=`.
-- Przekrój rysuje się sam, z gotowymi polami i barwami. Dokładniejszy podział: `pola={'jądra poduszki': (['pulvinar of thalamus'], '#7C7CE0')}`; niepotrzebne pole: `bez=('wieniec promienisty',)`. Poziom i pochylenie dobierz tak, żeby obraz odpowiadał rycinie z Bochenka podanej w scenie.
+- Pole `styl` w scenie: „powierzchnia” i „pola” same robią pełną korę, móżdżek i pień, więc zwykle wystarczy podać `az` i `el`. Do „pól” dodaj barwy tylko tego widoku: `barwy={'zakret-przedsrodkowy': '#8C8CEC', 'zakret-zasrodkowy': '#D891B6'}`.
+- Przekrój rysuje się sam, z gotowymi polami i barwami. Dokładniejszy podział: `pola={'jądra poduszki': (['pulvinar of thalamus'], '#7C7CE0')}`; niepotrzebne pole: `bez=('wieniec promienisty',)`. Poziom i pochylenie dobierz tak, żeby obraz odpowiadał rycinie z Bochenka podanej w scenie; `y` z pola `ciecia` to układ ciała, na milimetry od spoidła przelicza `M.do_mozgowia`.
 - Własny widok spoza listy scen dostaje identyfikator bez „s-” i `podpisy=`. Wymień go w sprawozdaniu.
 
 **6. Napisy** idą z początku listy `podpisy` (telefon 4, tablet 7, komputer 10): najpierw to, po co się tu wchodzi. Całość przed częściami – po zbliżeniu części zastąpią ją same. Brakuje nazwy? Struktura jest zasłonięta albo ma szkło poniżej .3.

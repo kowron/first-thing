@@ -14,7 +14,7 @@ O = Okolica('jadra_podstawne', 'Jądra podstawne', widok=dict(
                dict(id='biala', n='istota biała', tlo={'*': 'brak', 'kora': .10, 'istota-biala': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny'}, podpisy=['istota biała półkul', 'móżdżek', 'most']),
                dict(id='jadra', n='jądra', start=True),
                dict(id='komory', n='komory', tlo={'*': 'brak', 'kora': .10, 'mozdzek': .12, 'pien': .14, 'komory': 'pelny', 'wzgorze': .14, 'poduszka-wzgorza': .14, '*-jadra-ogoniastego': .16}, podpisy=['róg przedni komory bocznej', 'część środkowa komory bocznej', 'róg dolny komory bocznej', 'róg tylny komory bocznej', 'komora trzecia', 'komora czwarta', 'trójkąt komory bocznej'])]),
-    tlo={'komory': .30, '*-torebki-wewnetrznej': .32, 'cialo-modzelowate': 'brak', 'hipokamp': .4, 'sklepienie': 'brak', 'przedmurze': 'brak', 'wyspa': 'brak', 'torebka-zewnetrzna': 'brak', 'torebka-ostatnia': 'brak', 'wieniec-promienisty': 'brak', 'istota-biala': 'brak',
+    tlo={'komory': .30, '*-torebki-wewnetrznej': .32, 'cialo-modzelowate': 'brak', 'hipokamp': .4, 'poduszka-wzgorza': 'pelny', 'sklepienie': 'brak', 'przedmurze': 'brak', 'wyspa': 'brak', 'torebka-zewnetrzna': 'brak', 'torebka-ostatnia': 'brak', 'wieniec-promienisty': 'brak', 'istota-biala': 'brak',
          'drogi-*': 'brak', 'droga-*': 'brak', 'peczek-*': 'brak', 'tetnice-prazkowiowe': 'brak'})                # drogi i tętnice pokazują się po wybraniu (szukanie, karta), żeby nie zasłaniały jąder
 
 # ——— 2. bryły z wolumenu: O.z_mozgowia(nazwa z rejestru, etykiety…); etykiety podaje „python3 narzedzia/mozgowie.py szukaj …”. Barwa jest wspólna (M.POLA), podajesz ją tylko strukturom, których tam nie ma ———

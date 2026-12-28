@@ -98,7 +98,7 @@ export class Atlas {
     const k = o.id + '|' + o.str; let B = this.bl.get(k); if (!B) { B = { k, id: o.id, str: o.str, n: o.n, la: o.la, g: o.g, war: warstwaBryly(o.id, o.g), o3: [0, 0, 0], mat: o.mat, wl: P.nazwa.startsWith('bryly-'), baza: P.nazwa.startsWith('bryly-mozgowie'), ...(this.cechy[o.id] || {}), b: o.b, kp: 0, kd: 0, w: 0, p: 0, kpC: 0, kdC: 0, wC: 0, pC: 0, lod: [] }; this.bl.set(k, B); } B.lod[P.lod] = o; o.B = B; B.zmLod = true; this.stanBryly(o); if (B.wid) this.sB.ust(o.nr, 19, 1);
   }
   stanBryly(o) {
-    const s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, wl = (this.D.spis && this.D.spis.barwy || {})[o.id], mat = T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
+    const wv = this.wBar && this.barwaWidoku(o), s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, wl = wv || (this.D.spis && this.D.spis.barwy || {})[o.id], mat = wv ? 'jadro' : T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
     const b = liniowy(wl || (kul ? q.barwy[mat] || '#FFFFFF' : m.barwa)).map(v => v * (kul ? j : 1)), c = [1, 3, 5].map(i => parseInt(m.cien.slice(i, i + 2), 16) / 255), sc = liniowy(m.sciegno || '#ffffff'); for (let i = 0; i < 3; i++) { s.ust(n, 4 + i, b[i]); s.ust(n, 8 + i, c[i]); s.ust(n, 12 + i, sc[i]); }
     s.ust(n, 15, (m.sciegno && o.pak && (o.g === 'miesien' || o.g === 'sciegno') ? 1 : 0) + 2 * KULA[q.material[mat] || 'porcelana'] + 8 * (mat === 'wlokna' && this.D.spis && (this.D.spis.prazki || []).includes(o.id) ? 3 : MATERIAL[mat] || 0));
   }
@@ -217,7 +217,7 @@ export class Atlas {
   }
   /** szklane bryły podane osobno: każda jest własną grupą, od najdalszej do najbliższej. Części jednej powierzchni (zakręty kory, części torebki) i blady zarys prawej strony to po jednym szkle; gdy i tak jest ich za dużo, wnętrze idzie razem, a kora, móżdżek i pień – zawsze osobno */
   wlasneSzklo() {
-    const sz = B => (ZARYS[B.gr] ? B.gr : B.str === 'P' && B.wl && this.prawaS ? 'prawa' : B.gr || B.id), G = new Map(); for (const B of this.bl.values()) if (B.osobno && B.kd > .004) { const o = this.lodDla(B), b = o && this.kulaBryly(o, B), k = sz(B); if (b) G.set(k, Math.min(G.get(k) ?? 1e9, this.K.glebokosc(b) - b[3])); }
+    const sz = B => (ZARYS[B.gr] ? B.gr : B.tlem ? 'tlem' : B.str === 'P' && B.wl && this.prawaS ? 'prawa' : B.gr || B.id), G = new Map(); for (const B of this.bl.values()) if (B.osobno && B.kd > .004) { const o = this.lodDla(B), b = o && this.kulaBryly(o, B), k = sz(B); if (b) G.set(k, Math.min(G.get(k) ?? 1e9, this.K.glebokosc(b) - b[3])); }
     const L = [...G].sort((a, b) => b[1] - a[1]), jed = k => B => B.osobno && B.kd > .004 && sz(B) === k; if (G.size <= MAKS_OSOBNO) return L.map(([k]) => jed(k)); const zar = L.filter(([k]) => ZARYS[k]); return [B => B.osobno && B.kd > .004 && !ZARYS[sz(B)], ...zar.map(([k]) => jed(k))];
   }
   pakPodstawy() { return this.pakPod ??= Object.keys(this.D.spis.paczki).find(n => /^bryly-mozgowie(-allen)?$/.test(n)) || ''; }

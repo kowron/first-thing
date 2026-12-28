@@ -2,6 +2,7 @@
 // Kropka siada tylko na widocznym kawałku. Linie się nie krzyżują. W ruchu napisy bledną i stoją w miejscu (idzie za ciałem tylko koniec linii); po zatrzymaniu układają się od nowa.
 // Kolejność i liczba: początek listy `podpisy` z rejestru (dane/sceny_*.json), limity w wyglad.js.
 import { ogr } from './kamera.js';
+import { odbijPunkt } from './dane.js';
 import { liniowy } from './gl.js';
 import { os } from './rury.js';
 
@@ -90,8 +91,8 @@ export class Napisy {
       for (const z of Object.values(w)) z.w = (nr(S) < 99 && !sel ? 4.2 - nr(S) * .1 : 0) + [0, 1.7, 1, .5, .2][S.poziom] + ogr(z.r * K.skala / 120, 0, .6) + (this.M.has(z.kl) ? .4 : 0) + (sel ? (sel.grupa && S !== sel.grupa ? 2 : 6) : 0) + (z.str === 'P' ? -1 : 0); if (Object.keys(w).length) W.set(S.klucz, w);
     }
   }
-  /** widoczne punkty bryły (jądro, płat, kość), do których może prowadzić linia; pole na przekroju ma gotowe miejsca */
-  punktyBryly(B, x0, y0, x1, y1) { const A = this.A, K = A.K, ob = A.lodDla(B), T = [], o = [0, 0, 0], d = B.o3; if (!ob) return T; if (B.pk) { B.pk.forEach((p, i) => { K.rzut(p[0], p[1], p[2], o); if (o[0] > x0 && o[0] < x1 && o[1] > y0 && o[1] < y1) T.push({ x: o[0], y: o[1], pkt: p, q: 1 - i * .8 + Math.min(.3, (B.pow || 0) / 400) }); }); return T; } const P = ob.pak.poz, [v0, n] = ob.w, krok = Math.max(1, Math.floor(n / 160)), c = []; K.rzut(B.b[0] + d[0], B.b[1] + d[1], B.b[2] + d[2], c); const R = Math.max(8, B.b[3] * K.f / Math.max(1, c[2])); for (let i = v0; i < v0 + n; i += krok) { K.rzut(P[3 * i] + d[0], P[3 * i + 1] + d[1], P[3 * i + 2] + d[2], o); if (o[0] < x0 || o[0] > x1 || o[1] < y0 || o[1] > y1 || A.glebia.w(o[0], o[1]) < o[2] - 4) continue; T.push({ x: o[0], y: o[1], v: i, q: 1 - Math.hypot(o[0] - c[0], o[1] - c[1]) / R * .8 }); } return T.length > 4 || B.b[3] * K.skala < 12 ? T : []; }
+  /** widoczne punkty bryły (jądro, płat, kość), do których może prowadzić linia; pole na przekroju ma gotowe miejsca (pk), płat powierzchni – miejsca z dala od granicy z sąsiadem (kt) */
+  punktyBryly(B, x0, y0, x1, y1) { const A = this.A, K = A.K, ob = A.lodDla(B), T = [], o = [0, 0, 0], d = B.o3; if (!ob) return T; if (B.pk) { B.pk.forEach((p, i) => { K.rzut(p[0], p[1], p[2], o); if (o[0] > x0 && o[0] < x1 && o[1] > y0 && o[1] < y1) T.push({ x: o[0], y: o[1], pkt: p, q: 1 - i * .8 + Math.min(.3, (B.pow || 0) / 400) }); }); return T; } if (B.kt) { B.kt.forEach((p, i) => { if (B.str === 'P') p = odbijPunkt(p); p = [p[0] + d[0], p[1] + d[1], p[2] + d[2]]; K.rzut(p[0], p[1], p[2], o); if (o[0] > x0 && o[0] < x1 && o[1] > y0 && o[1] < y1 && A.glebia.w(o[0], o[1]) >= o[2] - 5) T.push({ x: o[0], y: o[1], pkt: p, q: 1 - i * .08 }); }); if (T.length) return T; } const P = ob.pak.poz, [v0, n] = ob.w, krok = Math.max(1, Math.floor(n / 160)), c = []; K.rzut(B.b[0] + d[0], B.b[1] + d[1], B.b[2] + d[2], c); const R = Math.max(8, B.b[3] * K.f / Math.max(1, c[2])); for (let i = v0; i < v0 + n; i += krok) { K.rzut(P[3 * i] + d[0], P[3 * i + 1] + d[1], P[3 * i + 2] + d[2], o); if (o[0] < x0 || o[0] > x1 || o[1] < y0 || o[1] > y1 || A.glebia.w(o[0], o[1]) < o[2] - 4) continue; T.push({ x: o[0], y: o[1], v: i, q: 1 - Math.hypot(o[0] - c[0], o[1] - c[1]) / R * .8 }); } return T.length > 4 || B.b[3] * K.skala < 12 ? T : []; }
 
   // ——— zajętość ekranu ———
   /** bryły, które są tu tematem (jądra i warstwy własne okolicy, wybrana część): f(x, y) dla punktów ich powierzchni na ekranie */

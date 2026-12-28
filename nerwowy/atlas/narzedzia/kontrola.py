@@ -70,7 +70,7 @@ def sprawdz_bryly(plik):
     return B, U
 
 
-POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok', 'podstawa', 'prawa', 'widoki', 'nazwa'}; POLA_SPOJRZENIA = {'id', 'n', 'az', 'el', 'cel', 'szer', 'wys', 'strona', 'tel', 'pion', 'tlo', 'gleb', 'podpisy', 'pod', 'poziom', 'prawa', 'rozsun', 'ciecie', 'plyta', 'bok'}; GRUPY = {'kora', 'mozdzek', 'pien', 'komory', 'istota-biala'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
+POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok', 'podstawa', 'prawa', 'widoki', 'nazwa'}; POLA_SPOJRZENIA = {'id', 'n', 'az', 'el', 'cel', 'szer', 'wys', 'strona', 'tel', 'pion', 'tlo', 'gleb', 'podpisy', 'pod', 'poziom', 'prawa', 'rozsun', 'ciecie', 'plyta', 'bok', 'barwy'}; GRUPY = {'kora', 'mozdzek', 'pien', 'komory', 'istota-biala'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
 def sprawdz_widok(D):
     """literówki w widoku i tle okolicy: silnik nieznaną nazwę po prostu pominie, więc trzeba je złapać tutaj"""
     w = D.get('widok'); W = []; bry = {i for (i, _) in spis(True)} | {q['id'] for q in D['struktury']} | {b for q in D['struktury'] for b in q.get('bryly') or []} | set(nazwy_brył()) | GRUPY
