@@ -433,7 +433,7 @@ def zaleznosci(poz, opisy, po_tytule):
                                 if m:
                                     z['sceny'] = m
                                 dodaj(ident, z)
-                                if rodzaj in ('zbudować raz', 'wspólny rysunek lub bryła', 'najpierw coś innego'):
+                                if rodzaj in ('zbudować raz', 'wspólny rysunek lub bryła', 'kolejność: co przed czym'):
                                     for inny in m:
                                         zwrotne.append((inny, rodzaj, zd, w['plik'], ident))
                                 break

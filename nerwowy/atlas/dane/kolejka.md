@@ -411,12 +411,17 @@ Zdania przepisane z pól `uwagi`, `tlo`, `gotowe`, `wspolna_bryla_z` i `opis.wsp
 - `s-rdzen-na-czterech-poziomach`: płytki przekrojów z przekroje.js: część szyjna, piersiowa, lędźwiowa (krzyżową trzeba dorysować)
 - `s-robak-przekroj`: Nowa płytka do przekroje.js.
 
-### kolejność: co przed czym (5 scen)
+### kolejność: co przed czym (10 scen)
 
+- `o-drogi-dlugie` ← ze sceny `o-rdzen-kregowy`: Tę samą bryłę potrzebują: `o-wnetrze-rdzenia`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie` (rejestr dróg) i `o-tulow` (część obwodowa) – zbudować raz, przed nimi.
+- `o-opony-i-naczynia-rdzenia` ← ze sceny `o-rdzen-kregowy`: Tę samą bryłę potrzebują: `o-wnetrze-rdzenia`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie` (rejestr dróg) i `o-tulow` (część obwodowa) – zbudować raz, przed nimi.
 - `o-rdzen-kregowy`: Tę samą bryłę potrzebują: `o-wnetrze-rdzenia`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie` (rejestr dróg) i `o-tulow` (część obwodowa) – zbudować raz, przed nimi.
+- `o-tulow` ← ze sceny `o-rdzen-kregowy`: Tę samą bryłę potrzebują: `o-wnetrze-rdzenia`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie` (rejestr dróg) i `o-tulow` (część obwodowa) – zbudować raz, przed nimi.
 - `o-uklad-autonomiczny`: Składa się z gotowych części szyi, klatki, brzucha i miednicy – najpierw one.
+- `o-wnetrze-rdzenia` ← ze sceny `o-rdzen-kregowy`: Tę samą bryłę potrzebują: `o-wnetrze-rdzenia`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie` (rejestr dróg) i `o-tulow` (część obwodowa) – zbudować raz, przed nimi.
 - `s-miedzymozgowie-przekroj-posrodkowy`: Środek planszy „s-przekroj-posrodkowy” z kresomózgowia w większym kadrze – to samo tło rysunku, budować po niej.
 - `s-porownanie-konczyn`: Buduje się z dwóch gotowych schematów: ręki i stopy.
+- `s-przekroj-posrodkowy` ← ze sceny `s-miedzymozgowie-przekroj-posrodkowy`: Środek planszy „s-przekroj-posrodkowy” z kresomózgowia w większym kadrze – to samo tło rysunku, budować po niej.
 - `s-srodmozgowie-dwa-poziomy`: Buduje się z dwóch gotowych przekrojów (7 i 8), z suwakiem między nimi.
 
 ### rozbudowa istniejącego (2 scen)
@@ -989,7 +994,7 @@ Porządek: fala, potem okolice przed schematami, świat, miejsce w pliku. Zależ
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 247 | `o-kosc-skroniowa` | obwodowy | Okolica 3D | 3d | 4 | duża | 50 | jest w postaci podstawowej | – | – | – | Kość skroniowa – nerwy VII i VIII, jama bębenkowa |
 | 248 | `o-reka` | obwodowy | Okolica 3D | 3d | 2 | średnia | 38 | jest w postaci podstawowej | – | – | – | Ręka |
-| 249 | `o-tulow` | obwodowy | Okolica 3D | 3d | 3 | średnia | 44 | jest w postaci podstawowej | – | – | – | Tułów – nerwy rdzeniowe, międzyżebrowe i grzbiet |
+| 249 | `o-tulow` | obwodowy | Okolica 3D | 3d | 3 | średnia | 44 | jest w postaci podstawowej | – | – | `o-rdzen-kregowy` | Tułów – nerwy rdzeniowe, międzyżebrowe i grzbiet |
 | 250 | `o-miednica-i-krocze` | obwodowy | Okolica 3D | 3d | 4 | duża | 55 | jest w postaci podstawowej | – | – | – | Miednica i krocze – nerw sromowy i splot podbrzuszny dolny |
 | 251 | `o-stopa` | obwodowy | Okolica 3D | 3d | 1 | mała | 28 | jest w postaci podstawowej | – | – | – | Stopa |
 | 252 | `o-uklad-autonomiczny` | obwodowy | Okolica 3D | 3d | 2 | średnia | 52 | jest w postaci podstawowej | – | – | – | Układ autonomiczny – pień współczulny i sploty od szyi do miednicy |
@@ -997,11 +1002,11 @@ Porządek: fala, potem okolice przed schematami, świat, miejsce w pliku. Zależ
 | 254 | `o-wlokna-polkul` | kresomozgowie | Okolica 3D | 3d | 4 | duża | 60 | do zrobienia | – | – | – | Istota biała – ciało modzelowate, spoidła i pęczki włókien |
 | 255 | `o-komora-trzecia` | miedzymozgowie | Okolica 3D | 3d | 2 | mała | 49 | do zrobienia | – | – | – | Komora trzecia i nadwzgórze |
 | 256 | `o-zyly-mozgowia` | drogi-opony | Okolica 3D | 3d | 3 | średnia | 42 | do zrobienia | – | – | – | Żyły mózgowia – głębokie, powierzchowne i żyły móżdżku |
-| 257 | `o-opony-i-naczynia-rdzenia` | drogi-opony | Okolica 3D | 3d | 4 | średnia | 42 | do zrobienia | – | – | – | Rdzeń w kanale kręgowym – opony, tętnice i żyły |
+| 257 | `o-opony-i-naczynia-rdzenia` | drogi-opony | Okolica 3D | 3d | 4 | średnia | 42 | do zrobienia | – | – | `o-rdzen-kregowy` | Rdzeń w kanale kręgowym – opony, tętnice i żyły |
 | 258 | `o-komory-i-zbiorniki` | drogi-opony | Okolica 3D | 3d | 2 | średnia | 40 | do zrobienia | – | – | – | Komory, zbiorniki i droga płynu w przezroczystej głowie |
-| 259 | `o-drogi-dlugie` | drogi-opony | Okolica 3D | 3d | 4 | duża | 62 | do zrobienia | – | – | – | Drogi nerwowe w szklanym mózgowiu i rdzeniu – po jednej |
+| 259 | `o-drogi-dlugie` | drogi-opony | Okolica 3D | 3d | 4 | duża | 62 | do zrobienia | – | – | `o-rdzen-kregowy` | Drogi nerwowe w szklanym mózgowiu i rdzeniu – po jednej |
 | 260 | `o-drogi-zmyslow` | drogi-opony | Okolica 3D | 3d | 1 | mała | 30 | do zrobienia | – | – | – | Droga wzrokowa i słuchowa w szklanym mózgowiu |
-| 261 | `o-wnetrze-rdzenia` | rdzen | Okolica 3D | 3d | 4 | duża | 55 | do zrobienia | – | – | – | Wnętrze rdzenia – słupy istoty szarej i drogi własne |
+| 261 | `o-wnetrze-rdzenia` | rdzen | Okolica 3D | 3d | 4 | duża | 55 | do zrobienia | – | – | `o-rdzen-kregowy` | Wnętrze rdzenia – słupy istoty szarej i drogi własne |
 | 262 | `o-mozdzek-wnetrze` | mozdzek | Okolica 3D | 3d | 2 | średnia | 36 | do zrobienia | – | – | – | Wnętrze móżdżku – jądra, istota biała i trzy konary |
 | 263 | `o-komora-czwarta` | mozdzek | Okolica 3D | 3d | 2 | mała | 34 | do zrobienia | – | – | – | Komora czwarta i jej strop |
 | 264 | `o-powieki-i-lzy` | oko | Okolica 3D | 3d | 4 | duża | 69 | do zrobienia | – | – | – | Powieki i droga łez |
@@ -1068,7 +1073,7 @@ Porządek: fala, potem okolice przed schematami, świat, miejsce w pliku. Zależ
 | 325 | `s-plat-ciemieniowy` | kresomozgowie | Tablica powierzchni | widok | 2 | mała | 22 | do zrobienia | `p-powierzchnie-i-brzegi` | – | – | Płat ciemieniowy – zakręt zaśrodkowy i dwa płaciki |
 | 326 | `s-plat-skroniowy` | kresomozgowie | Tablica powierzchni | widok | 2 | mała | 19 | do zrobienia | `p-powierzchnie-i-brzegi` | – | – | Płat skroniowy – z boku, od góry i od spodu |
 | 327 | `s-plat-potyliczny` | kresomozgowie | Tablica powierzchni | widok | 2 | mała | 17 | do zrobienia | `p-powierzchnie-i-brzegi` | – | – | Płat potyliczny – klinek, zakręt językowaty i trzy zakręty z boku |
-| 328 | `s-przekroj-posrodkowy` | kresomozgowie | Przekrój | przekrój | 4 | duża | 44 | do zrobienia | `p-przekroj-posrodkowy` | `s-miedzymozgowie-przekroj-posrodkowy` | – | Mózgowie przecięte pośrodku |
+| 328 | `s-przekroj-posrodkowy` | kresomozgowie | Przekrój | przekrój | 4 | duża | 44 | do zrobienia | `p-przekroj-posrodkowy` | `s-miedzymozgowie-przekroj-posrodkowy` | `s-miedzymozgowie-przekroj-posrodkowy` | Mózgowie przecięte pośrodku |
 | 329 | `s-kora-wzrokowa` | kresomozgowie | Tablica powierzchni | mapa | 2 | mała | 17 | do zrobienia | `p-kora-wzrokowa` | – | – | Kora wzrokowa dokoła bruzdy ostrogowej |
 | 330 | `s-kora-sluchowa` | kresomozgowie | Tablica powierzchni | mapa | 2 | mała | 16 | do zrobienia | `p-kora-wzrokowa` | – | – | Kora słuchowa – zakręty ukryte w bruździe bocznej |
 | 331 | `s-kora-smakowa` | kresomozgowie | Tablica powierzchni | mapa | 2 | mała | 12 | do zrobienia | `p-kora-wzrokowa` | – | – | Kora smakowa – w wieczku, pod polem czucia twarzy |

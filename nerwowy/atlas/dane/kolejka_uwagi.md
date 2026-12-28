@@ -258,6 +258,8 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 - `s-narzady-podwysciolkowe`: Tło: ten sam przekrój pośrodkowy co przy ścianach komory.
 - `s-przysadka-plat-tylny`: Ten sam zarys i ta sama skala co na schemacie układu wrotnego, żeby dało się je przełączać: tu włókna do samego płata, tam włókna tylko do lejka i dalej naczynia.
 
+Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy`, potem `o-tulow`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie`, `o-wnetrze-rdzenia`.
+
 ## Paczki poza zasadami (43)
 
 - `p-sklepienie` (Droga; kresomozgowie; fala 1; suma trud 2): `s-sklepienie` – jeden schemat: brak partnera, który mieści się w zasadach
