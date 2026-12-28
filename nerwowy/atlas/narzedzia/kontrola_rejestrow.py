@@ -11,9 +11,10 @@ Co ma być prawdą:
   2. odsyłacz wskazuje istniejący pełny wpis we właściwym rejestrze i powtarza jego nazwę, łacinę i stronę;
   3. rodzic, części, okolica, sceny i wszystkie identyfikatory w polach wpisów i scen istnieją;
   4. scena wspólna ma jeden opis w pliku gospodarza; pozostałe pliki mają `plik_glowny`, `dopisane` i tę samą treść;
+     widok (lista `widoki`) należy do jednej okolicy 3D, a okolica wymienia go w polu `widoki`; scena wycofana (lista `wycofane`) ma powód i nikt jej nie wskazuje;
   5. pola mają wartości z jednego słownika i są opisane w `opis` swojego pliku;
   6. scena ma ryciny albo zdanie `uklad_z_opisu`.
-`--popraw` liczy od nowa: `sceny`, `wspolne`, `kolej`, listy `odsylacze`, wspólną treść scen w plikach dopisujących, liczniki w `opis` i pliki .md.
+`--popraw` liczy od nowa: `sceny`, `wspolne`, `kolej`, listy `odsylacze`, pole `widoki` przy okolicach, wspólną treść scen w plikach dopisujących, liczniki w `opis` i pliki .md.
 Pełnych wpisów, opisów scen ani decyzji nie zmienia. Bez dodatkowych bibliotek."""
 import argparse, json, re, sys, unicodedata
 from collections import Counter, OrderedDict, defaultdict
@@ -29,8 +30,8 @@ NAZWY = {'obwodowy': ('obwodowy układ nerwowy', 'część obwodowa', 't. V'), '
 
 # ---------------------------------------------------------------------------- słowniki (nowe słowo dopisuje się tutaj świadomie)
 
-FORMY = ['3d', 'Splot', 'Drzewko nerwu', 'Droga', 'Przekrój', 'Tablica powierzchni', 'Mapa skóry', 'Schemat połączeń', 'Drzewko naczyń', 'Tablica porównawcza', 'Obieg', 'Przekrój narządu',
-         'Mapa jąder', 'Miejsca', 'Mapa', 'Narząd', 'Mapa mięśni']      # ostatnie pięć: odmiany (tabela FORMA_RODZINA w kolejka.py)
+LISTY = ['okolice3d', 'widoki', 'schematy']                            # czwarta lista, `wycofane`, nie liczy się nigdzie: sceny odłożone, z powodem
+FORMY = ['3d', 'widok', 'Splot', 'Drzewko nerwu', 'Droga', 'Przekrój', 'Przekrój narządu', 'Schemat połączeń', 'Drzewko naczyń', 'Obieg', 'Mapa skóry', 'Narząd', 'Mapa mięśni']      # dwie ostatnie: odmiany Mapy skóry (tabela FORMA_RODZINA w kolejka.py)
 SLOWA = {
     'gdzie': ['3d', 'schemat', 'oba'],
     'model': ['jest', 'częściowo', 'brak', 'nie dotyczy'],
@@ -55,7 +56,7 @@ SLOWA = {
         'twór', 'typ neuronu', 'układ', 'warstwa', 'wcięcie', 'wiązka', 'wieczko', 'więzadło', 'włókna', 'włókna mięśniowe', 'włoski', 'włosy', 'wstęga', 'wyniosłość', 'wypustka', 'wypustka opony',
         'wyrostek', 'wzór listewek', 'zachyłek', 'zagłębienie', 'zakończenia nerwowe', 'zakręt', 'zatoka', 'zbiornik', 'złogi', 'zwój', 'żyła'],
 }
-SLOWA_SCEN = {'forma': FORMY, 'kolejnosc': [1, 2, 3], 'praca': ['mała', 'średnia', 'duża'], 'tryb': ['zmysly', 'uklad']}
+SLOWA_SCEN = {'forma': FORMY, 'styl': ['powierzchnia', 'szkło', 'miejsca', 'pola'], 'rodzaj': ['widok'], 'kolejnosc': [1, 2, 3], 'praca': ['mała', 'średnia', 'duża'], 'tryb': ['zmysly', 'uklad']}
 
 # ---------------------------------------------------------------------------- pola
 
@@ -63,8 +64,8 @@ POLA_ID = ['czesci', 'skad', 'dokad', 'nerwy', 'miejsce', 'zawiera', 'unerwienie
 ZAOPATRUJE_ID = {'ucho', 'skora'}                                        # tu `zaopatruje` to identyfikatory, w drogach i oku – słowa
 OBOWIAZKOWE = ['id', 'pl', 'la', 'rodzic', 'kolej', 'rodzaj', 'strona', 'poziom', 'poziom_schemat', 'gdzie', 'okolica', 'sceny']
 SCENA_OBOWIAZKOWE = ['id', 'tytul', 'forma', 'kolejnosc', 'praca', 'ryciny', 'podpisy', 'struktury']
-WSPOLNA_TRESC = ['tytul', 'forma', 'pokazuje', 'kolejnosc', 'praca', 'ryciny', 'strony', 'podpisy']      # w każdym pliku takie same jak u gospodarza
-DO_SCEN = ['schematy', 'okolice', 'powiazane', 'schematy_z_innych_plikow', 'wspolna_bryla_z']
+WSPOLNA_TRESC = ['tytul', 'rodzaj', 'forma', 'styl', 'okolica', 'pokazuje', 'kolejnosc', 'praca', 'ryciny', 'strony', 'podpisy']      # w każdym pliku takie same jak u gospodarza
+DO_SCEN = ['widoki', 'schematy', 'okolice', 'powiazane', 'schematy_z_innych_plikow', 'wspolna_bryla_z']
 STRONA = r't\. (III|IV|V)( \(dawne wydanie\))?, s\. \d+(–\d+)?(, \d+(–\d+)?)*'
 
 baza = lambda x: re.split('[.#]', x)[0]
@@ -111,8 +112,11 @@ class Dane:
             for s in self.R[w]['struktury']: self.pel.setdefault(s['id'], []).append((w, s))
         self.sc = OrderedDict()                                           # id sceny → [(świat, rodzaj listy, scena)]
         for w in SWIATY:
-            for k in ('okolice3d', 'schematy'):
-                for s in self.S[w][k]: self.sc.setdefault(s['id'], []).append((w, k, s))
+            for k in LISTY:
+                for s in self.S[w].get(k) or []: self.sc.setdefault(s['id'], []).append((w, k, s))
+        self.widoki = OrderedDict()                                       # okolica 3D → jej widoki, w kolejności fal
+        for i, wp in sorted(self.sc.items(), key=lambda x: x[1][0][2].get('kolejnosc') or 9):
+            if wp[0][1] == 'widoki': self.widoki.setdefault(wp[0][2].get('okolica'), []).append(i)
         self.gdzie = OrderedDict()                                        # struktura → {świat: [sceny]}
         for i, wp in self.sc.items():
             for w, _, s in wp:
@@ -122,14 +126,14 @@ class Dane:
 
     def sceny_struktury(self, w, s):
         """okolica główna, potem sceny w dotychczasowej kolejności, potem nowe: najpierw z własnego pliku"""
-        G = self.gdzie.get(s['id'], {}); sa = {x for L in G.values() for x in L}
-        return [x for x in OrderedDict.fromkeys([s.get('okolica'), *lista(s.get('sceny')), *(x for u in [w, *(v for v in SWIATY if v != w)] for x in G.get(u, []))]) if x in sa]
+        G = self.gdzie.get(s['id'], {}); sa = {x for L in G.values() for x in L}; sa |= {self.sc[x][0][2]['okolica'] for x in sa if self.sc[x][0][1] == 'widoki'}      # struktura widoku jest też w jego okolicy
+        return [x for x in OrderedDict.fromkeys([s.get('okolica'), *lista(s.get('sceny')), *(x for u in [w, *(v for v in SWIATY if v != w)] for x in G.get(u, [])), *sorted(sa)]) if x in sa]
 
     def odsylacze(self, w):
         """odsyłacze, które powinny być w rejestrze świata: struktury ze scen i z pól wpisów, które nie mają tu pełnego wpisu"""
         wl = {s['id'] for s in self.R[w]['struktury']}; stare = OrderedDict((q['id'], q) for q in self.R[w].get('odsylacze') or []); ws, przy = OrderedDict(), OrderedDict()
-        for k in ('okolice3d', 'schematy'):
-            for s in self.S[w][k]:
+        for k in LISTY:
+            for s in self.S[w].get(k) or []:
                 for x in OrderedDict.fromkeys(baza(x) for _, x in ze_sceny(s)):
                     if x not in wl: ws.setdefault(x, []).append(s['id'])
         for s in self.R[w]['struktury']:
@@ -168,7 +172,14 @@ def sprawdz(D):
     for i, s in P.items():
         if s['pl'].lower() in nazwa: b('ta sama nazwa pod dwoma identyfikatorami', f'„{s["pl"]}”: `{nazwa[s["pl"].lower()]}` i `{i}`')
         nazwa[s['pl'].lower()] = i
-    WS = D.wspolne()
+    WS = D.wspolne(); wyc = {}
+    for w in SWIATY:
+        for s in D.S[w].get('wycofane') or []:
+            wyc[s['id']] = s
+            if s['id'] in D.sc: b('scena wycofana, a stoi też na innej liście', f'{w} `{s["id"]}`')
+            if s.get('rodzaj') != 'wycofana' or not s.get('powod'): b('scena wycofana bez oznaczenia albo powodu', f'{w} `{s["id"]}`')
+            for k, x in ze_sceny(s):
+                if baza(x) not in P: b('identyfikator, którego nie ma', f'{w} `{s["id"]}`.{k} → `{x}`')
     for w in SWIATY:
         R = D.R[w]; wl = {s['id']: s for s in R['struktury']}; od = OrderedDict()
         for q in R.get('odsylacze') or []:
@@ -206,14 +217,13 @@ def sprawdz(D):
                 if s.get(k) and not all(re.fullmatch(STRONA, c) for c in s[k].split('; ')): b('zapis strony', f'{w} `{i}`.{k}: „{s[k]}”')
             o = s.get('okolica')
             if o not in D.sc: b('okolica, której nie ma', f'{w} `{i}` → `{o}`')
-            elif o not in D.gdzie.get(i, {}).get(D.sc[o][0][0], []) and not any(o in L for L in D.gdzie.get(i, {}).values()): b('struktury nie ma na liście jej okolicy', f'{w} `{i}`: `{o}`')
-            G = {x for L in D.gdzie.get(i, {}).values() for x in L}
+            G = {x for L in D.gdzie.get(i, {}).values() for x in L}; rodz_scen = {D.sc[x][0][1] for x in G}
+            if o in D.sc and o not in G and not any(x in G for x in D.widoki.get(o, [])): b('struktury nie ma na liście jej okolicy ani w jej widokach', f'{w} `{i}`: `{o}`')
             if not G: b('struktura bez sceny', f'{w} `{i}`')
             if lista(s.get('sceny')) != D.sceny_struktury(w, s): b('nieaktualne pole `sceny`', f'{w} `{i}` (--popraw)')
-            trzyd = s.get('gdzie') in ('3d', 'oba')
-            if trzyd and not any(x.startswith('o-') for x in G): b('struktura 3D bez okolicy 3D', f'{w} `{i}`')
-            if trzyd and str(o)[:2] != 'o-': b('struktura 3D, a okolica główna jest schematem', f'{w} `{i}`: `{o}`')
-            if not trzyd and any(x.startswith('o-') for x in G): b('struktura tylko ze schematu na liście okolicy 3D', f'{w} `{i}`: {", ".join(x for x in sorted(G) if x[0] == "o")}')
+            trzyd = s.get('gdzie') in ('3d', 'oba'); ma = {(True, True): 'oba', (True, False): '3d', (False, True): 'schemat'}.get((bool(rodz_scen & {'okolice3d', 'widoki'}), 'schematy' in rodz_scen))
+            if G and s.get('gdzie') != ma: b('pole `gdzie` niezgodne ze scenami', f'{w} `{i}`: jest „{s.get("gdzie")}”, ze scen wychodzi „{ma}”')
+            if o in D.sc and (D.sc[o][0][1] != 'okolice3d') if trzyd else (o in D.sc and D.sc[o][0][1] != 'schematy'): b('okolica główna innego rodzaju niż `gdzie`', f'{w} `{i}`: `{o}`')
             if trzyd != (s.get('model') is not None): b('pole `model` niezgodne z `gdzie`', f'{w} `{i}`: gdzie={s.get("gdzie")}, model={s.get("model")}')
             if lista(s.get('wspolne')) != WS.get(i, []): b('nieaktualne pole `wspolne`', f'{w} `{i}`: jest {s.get("wspolne")}, z odsyłaczy wychodzi {WS.get(i, [])} (--popraw)')
             for k, sl in SLOWA.items():
@@ -229,19 +239,22 @@ def sprawdz(D):
         if (O.get('liczba'), O.get('liczba_odsylaczy')) != (len(R['struktury']), len(od)): b('nieaktualny licznik w `opis`', f'rejestr_{w}.json (--popraw)')
         # sceny
         S = D.S[w]; O = S['opis']; pola = O.get('pola') or {}
-        for k in sorted({k for l in ('okolice3d', 'schematy') for s in S[l] for k in s} - set(pola)): b('pole nieopisane w `opis`', f'sceny_{w}.json: {k}')
+        for k in sorted({k for l in [*LISTY, 'wycofane'] for s in S.get(l) or [] for k in s} - set(pola)): b('pole nieopisane w `opis`', f'sceny_{w}.json: {k}')
         if dict(O.get('liczby') or {}) | licznik_scen(S) != dict(O.get('liczby') or {}): b('nieaktualny licznik w `opis`', f'sceny_{w}.json (--popraw)')
-        for x in O.get('schematy_w_innych_plikach') or []:
+        for x in [*(O.get('schematy_w_innych_plikach') or []), *(O.get('widoki_w_innych_plikach') or [])]:
             wp = {f'sceny_{v}.json': s for v, _, s in D.sc.get(x['id'], [])}
             if x.get('plik') not in wp: b('`schematy_w_innych_plikach` wskazuje zły plik', f'{w} `{x["id"]}` → {x.get("plik")}')
             elif any(x.get(k) != wp[x['plik']].get(k) for k in ('tytul', 'kolejnosc')): b('`schematy_w_innych_plikach`: inny tytuł albo fala', f'{w} `{x["id"]}`')
         juz = set()
-        for l in ('okolice3d', 'schematy'):
-            for s in S[l]:
+        for l in LISTY:
+            for s in S.get(l) or []:
                 i = s['id']; st = s['struktury']
                 if i in juz: b('scena dwa razy w jednym pliku', f'{w} `{i}`')
                 juz.add(i)
-                if i[:2] != ('o-' if l == 'okolice3d' else 's-') or (s.get('forma') == '3d') != (l == 'okolice3d'): b('scena na złej liście', f'{w} `{i}`')
+                if i[:2] != ('o-' if l == 'okolice3d' else 's-') or (s.get('forma') == '3d') != (l == 'okolice3d') or (s.get('forma') == 'widok') != (l == 'widoki') or (s.get('rodzaj') == 'widok') != (l == 'widoki'): b('scena na złej liście', f'{w} `{i}`')
+                if l == 'widoki' and (D.sc.get(s.get('okolica')) or [(0, 0)])[0][1] != 'okolice3d': b('widok bez okolicy 3D', f'{w} `{i}`: {s.get("okolica")}')
+                if l == 'widoki' and not s.get('styl'): b('brak pola w scenie', f'{w} `{i}`: styl')
+                if l == 'okolice3d' and lista(s.get('widoki')) != D.widoki.get(i, []): b('nieaktualne pole `widoki` przy okolicy', f'{w} `{i}` (--popraw)')
                 for k in SCENA_OBOWIAZKOWE:
                     if s.get(k) in (None, '', []) and not (k == 'ryciny' and s.get('uklad_z_opisu')): b('brak pola w scenie', f'{w} `{i}`: {k}' + (' (albo `uklad_z_opisu`, gdy Bochenek nie ma ryciny)' if k == 'ryciny' else ''))
                 for k, sl in SLOWA_SCEN.items():
@@ -255,7 +268,8 @@ def sprawdz(D):
                     if set(s['wlasne']) | set(s['przechodzace']) != set(st) or set(s['wlasne']) & set(s['przechodzace']): b('`wlasne` i `przechodzace` nie dzielą listy na dwie części', f'{w} `{i}`')
                 for k in DO_SCEN:
                     for x in lista(s.get(k)):
-                        if x not in D.sc: b('odwołanie do sceny, której nie ma', f'{w} `{i}`.{k} → `{x}`')
+                        if x not in D.sc: b('odwołanie do sceny, której nie ma', f'{w} `{i}`.{k} → `{x}`' + (' (wycofana)' if x in wyc else ''))
+                        elif k in ('schematy', 'schematy_z_innych_plikow') and D.sc[x][0][1] != 'schematy': b('na liście schematów stoi coś innego', f'{w} `{i}`.{k} → `{x}`')
     # 4. sceny wspólne
     for i, wp in D.sc.items():
         gl = [(w, s) for w, _, s in wp if 'plik_glowny' not in s]
@@ -269,7 +283,7 @@ def sprawdz(D):
             if w not in lista(g.get('wspolny')): b('scena wspólna: gospodarz nie wymienia pliku w `wspolny`', f'{gw} `{i}`: {w}')
     for i, wp in D.pel.items():
         s = wp[0][1]; o = s.get('okolica')
-        if str(o)[:2] == 'o-' and o in D.sc and not any(i in x['wlasne'] for _, _, x in D.sc[o]): b('struktury nie ma we `wlasne` jej okolicy', f'{wp[0][0]} `{i}`: `{o}`')
+        if str(o)[:2] == 'o-' and o in D.sc and D.sc[o][0][1] == 'okolice3d' and any(i in x['struktury'] for _, _, x in D.sc[o]) and not any(i in x['wlasne'] for _, _, x in D.sc[o]): b('struktury nie ma we `wlasne` jej okolicy', f'{wp[0][0]} `{i}`: `{o}`')
     for i, wp in D.sc.items():
         if i[:2] == 'o-' and not any(P[baza(x)].get('model') in ('jest', 'częściowo') for _, _, s in wp for x in s['struktury'] if baza(x) in P): u('okolica bez żadnej gotowej bryły – wszystko do policzenia', f'`{i}`')
     for i, s in P.items():
@@ -283,7 +297,7 @@ def sprawdz(D):
 
 
 def licznik_scen(S):
-    return {'okolice3d': len(S['okolice3d']), 'schematy': len(S['schematy']), 'w_tym_z_innych_plikow': sum('plik_glowny' in s for s in S['schematy'])}
+    return {'okolice3d': len(S['okolice3d']), 'widoki': len(S.get('widoki') or []), 'schematy': len(S['schematy']), 'w_tym_z_innych_plikow': sum('plik_glowny' in s for s in S['schematy']), 'wycofane': len(S.get('wycofane') or [])}
 
 
 # ---------------------------------------------------------------------------- to, co wynika z reszty
@@ -306,6 +320,11 @@ def popraw(D):
                 if k in g: s[k] = json.loads(json.dumps(g[k]))
             s['struktury'] = [*s['struktury'], *(x for x in g['struktury'] if x not in s['struktury'])]; s['dopisane'] = [x for x in s['struktury'] if x not in g['struktury']]
     D.licz()
+    for i, wp in D.sc.items():
+        for _, l, s in wp:
+            if l != 'okolice3d': continue
+            if D.widoki.get(i): wstaw(s, 'widoki', D.widoki[i], ['struktury'])
+            else: s.pop('widoki', None)
     for w in SWIATY: D.R[w]['odsylacze'] = D.odsylacze(w)
     WS = D.wspolne()
     for w in SWIATY:
@@ -359,7 +378,7 @@ def md(D, w):
         return W
     od = R.get('odsylacze') or []
     m = [f'# Rejestr struktur: {nag}', '', f'{len(L)} struktur z pełnym wpisem – to samo co w `rejestr_{w}.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_{w}.json`' + (' (tryb Zmysły)' if w in ZMYSLY else '') + f'. Na końcu odsyłacze ({len(od)}): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.', '',
-         f'Jak czytać wiersz: nazwa polska – *łacińska* · strona ({"tom " + tom[3:]} Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.', '',
+         f'Jak czytać wiersz: nazwa polska – *łacińska* · strona ({"tom " + tom[3:]} Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.', '',
          'Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.', '', '| Część | struktur |', '|---|---|']
     cz, tr, drobne = [], [], [s for s in dz[None] if ile(s) < 5]
     for s in dz[None]:
@@ -383,13 +402,15 @@ def md(D, w):
 # ---------------------------------------------------------------------------- zestawienie
 
 def liczby(D):
-    fale = [1, 2, 3]; gosp = {i: next(w for w, _, s in wp if 'plik_glowny' not in s) for i, wp in D.sc.items()}
-    print('| świat | pełne wpisy | odsyłacze | okolice 3D (fale 1/2/3) | schematy (fale 1/2/3) | dopisuje do cudzych scen |\n|---|---|---|---|---|---|')
-    f = lambda L: f'{len(L)} ({"/".join(str(sum(s["kolejnosc"] == n for s in L)) for n in fale)})'; O, S, dop = [], [], 0
+    """tabela: świat, wpisy, odsyłacze, okolice i schematy według fal, widoki; scena wspólna liczy się raz, u gospodarza"""
+    gosp = {i: next(w for w, _, s in wp if 'plik_glowny' not in s) for i, wp in D.sc.items()}; suma = defaultdict(list)
+    f = lambda L: f'{len(L)} ({"/".join(str(sum(s["kolejnosc"] == n for s in L)) for n in (1, 2, 3))})'
+    print('| świat | pełne wpisy | odsyłacze | okolice 3D (fale 1/2/3) | widoki | schematy (fale 1/2/3) | wycofane |\n|---|---|---|---|---|---|---|')
     for w in SWIATY:
-        o = [s for s in D.S[w]['okolice3d'] if gosp[s['id']] == w]; c = [s for s in D.S[w]['schematy'] if gosp[s['id']] == w]; O += o; S += c; n = sum('plik_glowny' in s for l in ('okolice3d', 'schematy') for s in D.S[w][l]); dop += n
-        print(f'| {w} | {len(D.R[w]["struktury"])} | {len(D.R[w]["odsylacze"])} | {f(o)} | {f(c)} | {n} |')
-    print(f'| **razem** | {sum(len(R["struktury"]) for R in D.R.values())} | {sum(len(R["odsylacze"]) for R in D.R.values())} | {f(O)} | {f(S)} | {dop} |')
+        x = {l: [s for s in D.S[w].get(l) or [] if gosp[s['id']] == w] for l in LISTY}; x['wycofane'] = D.S[w].get('wycofane') or []
+        for l, L in x.items(): suma[l] += L
+        print(f'| {w} | {len(D.R[w]["struktury"])} | {len(D.R[w]["odsylacze"])} | {f(x["okolice3d"])} | {len(x["widoki"])} | {f(x["schematy"])} | {len(x["wycofane"])} |')
+    print(f'| **razem** | {sum(len(R["struktury"]) for R in D.R.values())} | {sum(len(R["odsylacze"]) for R in D.R.values())} | {f(suma["okolice3d"])} | {len(suma["widoki"])} | {f(suma["schematy"])} | {len(suma["wycofane"])} |')
 
 
 def main():
@@ -405,7 +426,7 @@ def main():
         for k, L in g.items():
             print(f'{naz} {k} ({len(L)})'); n = a.ile or len(L); [print('   ', t) for t in L[:n]]
             if len(L) > n: print(f'    … i {len(L) - n} dalszych (--ile 0 wypisze wszystkie)')
-    print(f'{len(D.pel)} struktur z pełnym wpisem, {sum(len(R.get("odsylacze") or []) for R in D.R.values())} odsyłaczy, {len(D.sc)} scen ({sum(i[0] == "o" for i in D.sc)} okolic 3D, {sum(i[0] == "s" for i in D.sc)} schematów) · błędów: {len(D.B)} · uwag: {len(D.U)}')
+    print(f'{len(D.pel)} struktur z pełnym wpisem, {sum(len(R.get("odsylacze") or []) for R in D.R.values())} odsyłaczy, {len(D.sc)} scen ({", ".join(str(sum(wp[0][1] == l for wp in D.sc.values())) + " " + n for l, n in (("okolice3d", "okolic 3D"), ("widoki", "widoków"), ("schematy", "schematów")))}) · błędów: {len(D.B)} · uwag: {len(D.U)}')
     return 1 if D.B else 0
 
 

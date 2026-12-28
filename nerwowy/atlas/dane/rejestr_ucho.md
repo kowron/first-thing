@@ -2,7 +2,7 @@
 
 386 struktur z pełnym wpisem – to samo co w `rejestr_ucho.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_ucho.json` (tryb Zmysły). Na końcu odsyłacze (64): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -135,41 +135,41 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - dołek skalisty – *fossula petrosa* · s. 409 · p4 · S · `dolek-skalisty`
         - otwór dolny kanalika bębenkowego – *apertura inferior canaliculi tympanici* · s. 409 · p4 · S · `otwor-dolny-kanalika-bebenkowego`
       - wyniosłość rylcowata – *prominentia styloidea* · s. 409 · p4 · S · `wynioslosc-rylcowata`
-    - ściana błędnikowa – *paries labyrinthicus* · s. 409 · p3 · 3D+S · nazwa zbiorcza · `sciana-blednikowa`
+    - ściana błędnikowa – *paries labyrinthicus* · s. 409 · p3 · 3D · nazwa zbiorcza · `sciana-blednikowa`
       - wzgórek – *promontorium* · s. 409 · p3 · 3D+S · bryła częściowa · `wzgorek`
         - bruzda wzgórka – *sulcus promontorii* · s. 409 · p4 · 3D+S · miejsce · `bruzda-wzgorka`
-      - dołek okienka przedsionka – *fossula fenestrae vestibuli* · s. 409 · p4 · S · `dolek-okienka-przedsionka`
+      - dołek okienka przedsionka – *fossula fenestrae vestibuli* · s. 409 · p4 · 3D · miejsce · `dolek-okienka-przedsionka`
       - okienko przedsionka – *fenestra vestibuli* · s. 409 · p3 · 3D+S · miejsce · `okienko-przedsionka`
-      - dołek okienka ślimaka – *fossula fenestrae cochleae* · s. 409 · p4 · S · `dolek-okienka-slimaka`
+      - dołek okienka ślimaka – *fossula fenestrae cochleae* · s. 409 · p4 · 3D+S · miejsce · `dolek-okienka-slimaka`
       - okienko ślimaka – *fenestra cochleae* · s. 409 · p3 · 3D+S · bryła jest · `okienko-slimaka`
         - błona bębenkowa wtórna – *membrana tympani secundaria* · s. 409 · p4 · 3D+S · bryła jest · `blona-bebenkowa-wtorna`
-        - grzebień okienka ślimaka – *crista fenestrae cochleae* · s. 411 · p4 · S · `grzebien-okienka-slimaka`
-      - podpora wzgórka – *subiculum promontorii* · s. 411 · p4 · S · `podpora-wzgorka`
-      - mostek wzgórka – *ponticulus promontorii* · s. 411 · p4 · S · `mostek-wzgorka`
-      - zatoka bębenkowa – *sinus tympani* · s. 411 · p4 · 3D+S · bryły brak · `zatoka-bebenkowa`
+        - grzebień okienka ślimaka – *crista fenestrae cochleae* · s. 411 · p4 · 3D · miejsce · `grzebien-okienka-slimaka`
+      - podpora wzgórka – *subiculum promontorii* · s. 411 · p4 · 3D · miejsce · `podpora-wzgorka`
+      - mostek wzgórka – *ponticulus promontorii* · s. 411 · p4 · 3D · miejsce · `mostek-wzgorka`
+      - zatoka bębenkowa – *sinus tympani* · s. 411 · p4 · 3D · bryły brak · `zatoka-bebenkowa`
       - wyniosłość kanału nerwu twarzowego – *prominentia canalis facialis* · s. 411 · p4 · 3D+S · bryła częściowa · `wynioslosc-kanalu-nerwu-twarzowego`
       - wyniosłość kanału półkolistego bocznego – *prominentia canalis semicircularis lateralis* · s. 411 · p4 · 3D+S · bryła częściowa · `wynioslosc-kanalu-polkolistego-bocznego`
       - wyrostek ślimakowaty – *processus cochleariformis* · s. 411 · p4 · 3D+S · bryły brak · `wyrostek-slimakowaty`
-    - ściana błoniasta – *paries membranaceus* · s. 411 · p3 · 3D+S · nazwa zbiorcza · `sciana-bloniasta`
-      - ściana boczna zachyłka nadbębenkowego · s. 412 · p4 · S · `sciana-boczna-zachylka-nadbebenkowego`
-      - kolec bębenkowy większy – *spina tympanica major* · s. 412 · p4 · S · `kolec-bebenkowy-wiekszy`
-      - kolec bębenkowy mniejszy – *spina tympanica minor* · s. 419 · p4 · S · `kolec-bebenkowy-mniejszy`
+    - ściana błoniasta – *paries membranaceus* · s. 411 · p3 · 3D · nazwa zbiorcza · `sciana-bloniasta`
+      - ściana boczna zachyłka nadbębenkowego · s. 412 · p4 · 3D+S · bryły brak · `sciana-boczna-zachylka-nadbebenkowego`
+      - kolec bębenkowy większy – *spina tympanica major* · s. 412 · p4 · 3D · miejsce · `kolec-bebenkowy-wiekszy`
+      - kolec bębenkowy mniejszy – *spina tympanica minor* · s. 419 · p4 · 3D · miejsce · `kolec-bebenkowy-mniejszy`
     - ściana szyjno-tętnicza – *paries caroticus* · s. 412 · p3 · 3D+S · nazwa zbiorcza · `sciana-szyjno-tetnicza`
       - kanał mięśniowo-trąbkowy – *canalis musculotubarius* · s. 413 · p4 · 3D+S · nazwa zbiorcza · `kanal-miesniowo-trabkowy`
         - półkanał mięśnia napinacza błony bębenkowej – *semicanalis musculi tensoris tympani* · s. 420 · p4 · 3D+S · bryły brak · `polkanal-miesnia-napinacza-blony-bebenkowej`
         - półkanał trąbki słuchowej – *semicanalis tubae auditivae* · s. 429 · p4 · 3D+S · bryły brak · `polkanal-trabki-sluchowej`
         - przegroda kanału mięśniowo-trąbkowego – *septum canalis musculotubarii* · s. 411 · p4 · 3D+S · bryły brak · `przegroda-kanalu-miesniowo-trabkowego`
-      - kanaliki szyjno-bębenkowe – *canaliculi caroticotympanici* · s. 413 · p4 · S · `kanaliki-szyjno-bebenkowe`
+      - kanaliki szyjno-bębenkowe – *canaliculi caroticotympanici* · s. 413 · p4 · 3D+S · miejsce · `kanaliki-szyjno-bebenkowe`
       - kanał tętnicy szyjnej – *canalis caroticus* · s. 413 · p4 · 3D+S · miejsce · `kanal-tetnicy-szyjnej`
     - ściana sutkowa – *paries mastoideus* · s. 413 · p3 · 3D+S · nazwa zbiorcza · `sciana-sutkowa`
       - wejście do jamy sutkowej – *aditus ad antrum* · s. 412 · p3 · 3D+S · bryły brak · `wejscie-do-jamy-sutkowej`
-      - dół kowadełka – *fossa incudis* · s. 413 · p4 · 3D+S · miejsce · `dol-kowadelka`
-      - wyniosłość piramidowa jamy bębenkowej – *eminentia pyramidalis cavi tympani* · s. 413 · p3 · 3D+S · bryły brak · `wynioslosc-piramidowa-jamy-bebenkowej`
-      - otwór bębenkowy kanalika struny bębenkowej – *apertura tympanica canaliculi chordae tympani* · s. 413 · p4 · 3D+S · miejsce · `otwor-bebenkowy-kanalika-struny-bebenkowej`
-      - zatoka tylna jamy bębenkowej – *sinus posterior* · s. 413 · p4 · S · nazwa spoza podręcznika · `zatoka-tylna-jamy-bebenkowej`
-      - kanalik struny bębenkowej – *canaliculus chordae tympani* · s. 413 · p4 · S · nazwa zbiorcza · `kanalik-struny-bebenkowej`
-        - droga tylna struny bębenkowej – *iter chordae posterius* · s. 413 · p4 · S · `droga-tylna-struny-bebenkowej`
-        - droga przednia struny bębenkowej – *iter chordae anterius* · s. 413 · p4 · S · `droga-przednia-struny-bebenkowej`
+      - dół kowadełka – *fossa incudis* · s. 413 · p4 · 3D · miejsce · `dol-kowadelka`
+      - wyniosłość piramidowa jamy bębenkowej – *eminentia pyramidalis cavi tympani* · s. 413 · p3 · 3D · bryły brak · `wynioslosc-piramidowa-jamy-bebenkowej`
+      - otwór bębenkowy kanalika struny bębenkowej – *apertura tympanica canaliculi chordae tympani* · s. 413 · p4 · 3D · miejsce · `otwor-bebenkowy-kanalika-struny-bebenkowej`
+      - zatoka tylna jamy bębenkowej – *sinus posterior* · s. 413 · p4 · 3D · nazwa spoza podręcznika · miejsce · `zatoka-tylna-jamy-bebenkowej`
+      - kanalik struny bębenkowej – *canaliculus chordae tympani* · s. 413 · p4 · 3D+S · nazwa zbiorcza · `kanalik-struny-bebenkowej`
+        - droga tylna struny bębenkowej – *iter chordae posterius* · s. 413 · p4 · 3D · miejsce · `droga-tylna-struny-bebenkowej`
+        - droga przednia struny bębenkowej – *iter chordae anterius* · s. 413 · p4 · 3D · miejsce · `droga-przednia-struny-bebenkowej`
     - zachyłek nadbębenkowy – *recessus epitympanicus* · s. 412 · p3 · 3D+S · bryły brak · `zachylek-nadbebenkowy`
     - część środkowa jamy bębenkowej – *mesotympanum* · s. 413 · p3 · 3D+S · bryły brak · `czesc-srodkowa-jamy-bebenkowej`
     - zachyłek podbębenkowy – *recessus hypotympanicus* · s. 413 · p3 · 3D+S · bryły brak · `zachylek-podbebenkowy`
@@ -186,35 +186,35 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - młoteczek – *malleus* · s. 415 · p2 · 3D+S · bryła jest · `mloteczek`
       - głowa młoteczka – *caput mallei* · s. 415 · p3 · 3D+S · bryła częściowa · `glowa-mloteczka`
       - szyjka młoteczka – *collum mallei* · s. 415 · p4 · 3D+S · bryła częściowa · `szyjka-mloteczka`
-        - grzebień młoteczka – *crista mallei* · s. 415 · p4 · S · `grzebien-mloteczka`
+        - grzebień młoteczka – *crista mallei* · s. 415 · p4 · 3D · miejsce · `grzebien-mloteczka`
       - rękojeść młoteczka – *manubrium mallei* · s. 415 · p3 · 3D+S · bryła częściowa · `rekojesc-mloteczka`
       - wyrostek boczny młoteczka – *processus lateralis mallei* · s. 415 · p4 · 3D+S · bryła częściowa · `wyrostek-boczny-mloteczka`
-      - wyrostek przedni młoteczka – *processus anterior mallei* · s. 415 · p4 · 3D+S · bryły brak · `wyrostek-przedni-mloteczka`
+      - wyrostek przedni młoteczka – *processus anterior mallei* · s. 415 · p4 · 3D · bryły brak · `wyrostek-przedni-mloteczka`
     - kowadełko – *incus* · s. 416 · p2 · 3D+S · bryła jest · `kowadelko`
       - trzon kowadełka – *corpus incudis* · s. 416 · p3 · 3D+S · bryła częściowa · `trzon-kowadelka`
-      - odnoga krótka kowadełka – *crus breve incudis* · s. 416 · p3 · 3D+S · bryła częściowa · `odnoga-krotka-kowadelka`
+      - odnoga krótka kowadełka – *crus breve incudis* · s. 416 · p3 · 3D · bryła częściowa · `odnoga-krotka-kowadelka`
       - odnoga długa kowadełka – *crus longum incudis* · s. 416 · p3 · 3D+S · bryła częściowa · `odnoga-dluga-kowadelka`
-        - wyrostek soczewkowaty – *processus lenticularis* · s. 417 · p4 · 3D+S · bryła częściowa · `wyrostek-soczewkowaty`
+        - wyrostek soczewkowaty – *processus lenticularis* · s. 417 · p4 · 3D · bryła częściowa · `wyrostek-soczewkowaty`
     - strzemiączko – *stapes* · s. 417 · p2 · 3D+S · bryła jest · `strzemiaczko`
-      - głowa strzemiączka – *caput stapedis* · s. 417 · p4 · 3D+S · bryła częściowa · `glowa-strzemiaczka`
-      - szyjka strzemiączka – *collum stapedis* · s. 417 · p4 · S · `szyjka-strzemiaczka`
-      - odnoga przednia strzemiączka – *crus anterius stapedis* · s. 417 · p4 · 3D+S · bryła częściowa · `odnoga-przednia-strzemiaczka`
+      - głowa strzemiączka – *caput stapedis* · s. 417 · p4 · 3D · bryła częściowa · `glowa-strzemiaczka`
+      - szyjka strzemiączka – *collum stapedis* · s. 417 · p4 · 3D · miejsce · `szyjka-strzemiaczka`
+      - odnoga przednia strzemiączka – *crus anterius stapedis* · s. 417 · p4 · 3D · bryła częściowa · `odnoga-przednia-strzemiaczka`
       - odnoga tylna strzemiączka – *crus posterius stapedis* · s. 417 · p4 · 3D+S · bryła częściowa · `odnoga-tylna-strzemiaczka`
       - podstawa strzemiączka – *basis stapedis* · s. 417 · p3 · 3D+S · bryła częściowa · `podstawa-strzemiaczka`
-        - grzebień strzemiączka – *crista stapedis* · s. 417 · p4 · S · `grzebien-strzemiaczka`
-        - mięsień gładki strzemiączka – *musculus fixator stapedis* · s. 420 · p4 · S · `miesien-gladki-strzemiaczka`
-      - bruzda strzemiączka – *sulcus stapedis* · s. 417 · p4 · S · `bruzda-strzemiaczka`
-    - staw kowadełkowo-młoteczkowy – *articulatio incudomallearis* · s. 418 · p4 · 3D+S · miejsce · `staw-kowadelkowo-mloteczkowy`
-    - staw kowadełkowo-strzemiączkowy – *articulatio incudostapedia* · s. 418 · p4 · 3D+S · miejsce · `staw-kowadelkowo-strzemiaczkowy`
-    - więzadła kosteczek słuchowych – *ligamenta ossiculorum auditus* · s. 418 · p3 · 3D+S · nazwa zbiorcza · `wiezadla-kosteczek-sluchowych`
+        - grzebień strzemiączka – *crista stapedis* · s. 417 · p4 · 3D · miejsce · `grzebien-strzemiaczka`
+        - mięsień gładki strzemiączka – *musculus fixator stapedis* · s. 420 · p4 · 3D · bryły brak · `miesien-gladki-strzemiaczka`
+      - bruzda strzemiączka – *sulcus stapedis* · s. 417 · p4 · 3D · miejsce · `bruzda-strzemiaczka`
+    - staw kowadełkowo-młoteczkowy – *articulatio incudomallearis* · s. 418 · p4 · 3D · miejsce · `staw-kowadelkowo-mloteczkowy`
+    - staw kowadełkowo-strzemiączkowy – *articulatio incudostapedia* · s. 418 · p4 · 3D · miejsce · `staw-kowadelkowo-strzemiaczkowy`
+    - więzadła kosteczek słuchowych – *ligamenta ossiculorum auditus* · s. 418 · p3 · 3D · nazwa zbiorcza · `wiezadla-kosteczek-sluchowych`
       - więzadło przednie młoteczka – *ligamentum mallei anterius* · s. 419 · p4 · 3D+S · bryły brak · `wiezadlo-przednie-mloteczka`
       - więzadło górne młoteczka – *ligamentum mallei superius* · s. 419 · p4 · 3D+S · bryły brak · `wiezadlo-gorne-mloteczka`
       - więzadło boczne młoteczka – *ligamentum mallei laterale* · s. 419 · p4 · 3D+S · bryły brak · `wiezadlo-boczne-mloteczka`
-      - więzadło osiowe · s. 419 · p4 · S · nazwa zbiorcza · `wiezadlo-osiowe`
-      - więzadło górne kowadełka – *ligamentum incudis superius* · s. 419 · p4 · 3D+S · bryły brak · `wiezadlo-gorne-kowadelka`
-      - więzadło tylne kowadełka – *ligamentum incudis posterius* · s. 419 · p4 · 3D+S · bryły brak · `wiezadlo-tylne-kowadelka`
-      - błona strzemiączkowa – *membrana stapedis* · s. 417 · p4 · 3D+S · bryły brak · `blona-strzemiaczkowa`
-      - więzadło pierścieniowate strzemiączka – *ligamentum anulare stapedis* · s. 419 · p4 · 3D+S · bryły brak · `wiezadlo-pierscieniowate-strzemiaczka`
+      - więzadło osiowe · s. 419 · p4 · 3D+S · nazwa zbiorcza · `wiezadlo-osiowe`
+      - więzadło górne kowadełka – *ligamentum incudis superius* · s. 419 · p4 · 3D · bryły brak · `wiezadlo-gorne-kowadelka`
+      - więzadło tylne kowadełka – *ligamentum incudis posterius* · s. 419 · p4 · 3D · bryły brak · `wiezadlo-tylne-kowadelka`
+      - błona strzemiączkowa – *membrana stapedis* · s. 417 · p4 · 3D · bryły brak · `blona-strzemiaczkowa`
+      - więzadło pierścieniowate strzemiączka – *ligamentum anulare stapedis* · s. 419 · p4 · 3D · bryły brak · `wiezadlo-pierscieniowate-strzemiaczka`
   - mięsień napinacz błony bębenkowej – *musculus tensor tympani* · s. 419 · p3 · 3D+S · ruchowe · bryły brak · `miesien-napinacz-blony-bebenkowej`
   - mięsień strzemiączkowy – *musculus stapedius* · s. 420 · p3 · 3D+S · ruchowe · bryły brak · `miesien-strzemiaczkowy`
   - jama sutkowa – *antrum mastoideum* · s. 423 · p2 · 3D+S · bryły brak · `jama-sutkowa`
@@ -250,7 +250,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - zachyłek kulisty – *recessus sphericus* · s. 441 · p4 · 3D+S · miejsce · `zachylek-kulisty`
           - zachyłek eliptyczny – *recessus ellipticus* · s. 441 · p4 · 3D+S · miejsce · `zachylek-eliptyczny`
           - zachyłek ślimakowy – *recessus cochlearis* · s. 441 · p4 · S · `zachylek-slimakowy`
-          - grzebień przedsionka – *crista vestibuli* · s. 441 · p4 · S · `grzebien-przedsionka`
+          - grzebień przedsionka – *crista vestibuli* · s. 441 · p4 · 3D+S · miejsce · `grzebien-przedsionka`
             - piramida przedsionka – *pyramis vestibuli* · s. 441 · p4 · S · `piramida-przedsionka`
           - plamki sitkowate – *maculae cribrosae* · s. 441 · p4 · S · nazwa zbiorcza · `plamki-sitkowate`
             - plamka sitkowata górna – *macula cribrosa superior* · s. 441 · p4 · S · `plamka-sitkowata-gorna`
@@ -262,16 +262,16 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - otwór zewnętrzny wodociągu przedsionka – *apertura externa aqueductus vestibuli* · s. 441 · p4 · S · `otwor-zewnetrzny-wodociagu-przedsionka`
       - kanały półkoliste kostne – *canales semicirculares ossei* · s. 441 · p2 · 3D+S · nazwa zbiorcza · `kanaly-polkoliste-kostne`
         - kanał półkolisty przedni – *canalis semicircularis anterior* · s. 443 · p3 · 3D+S · bryła jest · `kanal-polkolisty-przedni`
-          - wyniosłość łukowata – *eminentia arcuata* · s. 439 · p4 · S · `wynioslosc-lukowata`
+          - wyniosłość łukowata – *eminentia arcuata* · s. 439 · p4 · 3D+S · miejsce · `wynioslosc-lukowata`
           - dół podłukowy – *fossa subarcuata* · s. 440 · p4 · S · `dol-podlukowy`
-        - kanał półkolisty tylny – *canalis semicircularis posterior* · s. 443 · p3 · 3D+S · bryła jest · `kanal-polkolisty-tylny`
+        - kanał półkolisty tylny – *canalis semicircularis posterior* · s. 443 · p3 · 3D · bryła jest · `kanal-polkolisty-tylny`
         - kanał półkolisty boczny – *canalis semicircularis lateralis* · s. 443 · p3 · 3D+S · bryła jest · `kanal-polkolisty-boczny`
-        - bańki kostne – *ampullae osseae* · s. 442 · p4 · 3D+S · nazwa zbiorcza · `banki-kostne`
+        - bańki kostne – *ampullae osseae* · s. 442 · p4 · 3D · nazwa zbiorcza · `banki-kostne`
           - bańka kostna przednia – *ampulla ossea anterior* · s. 443 · p4 · 3D+S · bryła częściowa · `banka-kostna-przednia`
           - bańka kostna tylna – *ampulla ossea posterior* · s. 443 · p4 · 3D+S · bryła częściowa · `banka-kostna-tylna`
           - bańka kostna boczna – *ampulla ossea lateralis* · s. 443 · p4 · 3D+S · bryła częściowa · `banka-kostna-boczna`
-        - odnoga bańkowa kanału półkolistego – *crus ampullare* · s. 442 · p4 · S · `odnoga-bankowa-kanalu-polkolistego`
-        - odnoga pojedyncza kanału półkolistego – *crus simplex* · s. 442 · p4 · S · `odnoga-pojedyncza-kanalu-polkolistego`
+        - odnoga bańkowa kanału półkolistego – *crus ampullare* · s. 442 · p4 · 3D · miejsce · `odnoga-bankowa-kanalu-polkolistego`
+        - odnoga pojedyncza kanału półkolistego – *crus simplex* · s. 442 · p4 · 3D · miejsce · `odnoga-pojedyncza-kanalu-polkolistego`
         - odnoga wspólna kanałów półkolistych – *crus commune* · s. 442 · p3 · 3D+S · bryła częściowa · `odnoga-wspolna-kanalow-polkolistych`
       - ślimak – *cochlea* · s. 444 · p2 · 3D+S · nazwa zbiorcza · `slimak`
         - podstawa ślimaka – *basis cochleae* · s. 444 · p4 · 3D+S · miejsce · `podstawa-slimaka`
@@ -297,7 +297,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
             - bruzda spiralna wewnętrzna – *sulcus spiralis internus* · s. 464 · p4 · S · `bruzda-spiralna-wewnetrzna`
         - blaszka spiralna wtórna – *lamina spiralis secundaria* · s. 446 · p4 · S · `blaszka-spiralna-wtorna`
         - szpara osklepka – *helicotrema* · s. 446 · p4 · 3D+S · miejsce · `szpara-osklepka`
-        - kanalik ślimaka – *canaliculus cochleae* · s. 446 · p4 · S · `kanalik-slimaka`
+        - kanalik ślimaka – *canaliculus cochleae* · s. 446 · p4 · 3D+S · miejsce · `kanalik-slimaka`
           - otwór wewnętrzny kanalika ślimaka – *apertura interna canaliculi cochleae* · s. 446 · p4 · S · `otwor-wewnetrzny-kanalika-slimaka`
           - otwór zewnętrzny kanalika ślimaka – *apertura externa canaliculi cochleae* · s. 446 · p4 · S · `otwor-zewnetrzny-kanalika-slimaka`
     - przestrzeń przychłonkowa – *spatium perilymphaticum* · s. 385 · p3 · 3D+S · nazwa zbiorcza · `przestrzen-przychlonkowa`
@@ -323,7 +323,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - przewód półkolisty boczny – *ductus semicircularis lateralis* · s. 453 · p4 · 3D+S · bryły brak · `przewod-polkolisty-boczny`
         - bańka błoniasta – *ampulla membranacea* · s. 453 · p4 · 3D+S · ×3 · bryły brak · `banka-bloniasta`
           - grzebień bańkowy – *crista ampullaris* · s. 453 · p4 · 3D+S · czuciowe · ×3 · bryły brak · `grzebien-bankowy`
-            - osklepek grzebienia bańkowego – *cupula cristae ampullaris* · s. 458 · p4 · S · `osklepek-grzebienia-bankowego`
+            - osklepek grzebienia bańkowego – *cupula cristae ampullaris* · s. 458 · p4 · 3D+S · bryły brak · `osklepek-grzebienia-bankowego`
           - bruzda bańkowa – *sulcus ampullaris* · s. 453 · p4 · S · `bruzda-bankowa`
         - odnoga błoniasta wspólna – *crus membranaceum commune* · s. 453 · p4 · S · `odnoga-bloniasta-wspolna`
         - odnoga błoniasta pojedyncza – *crus membranaceum simplex* · s. 453 · p4 · S · `odnoga-bloniasta-pojedyncza`
@@ -361,7 +361,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - błona siatkowata – *membrana reticularis* · s. 470 · p4 · S · `blona-siatkowata`
           - błona pokrywająca – *membrana tectoria* · s. 471 · p4 · S · `blona-pokrywajaca`
     - naczynia błędnika – *vasa labyrinthi* · s. 447 · p4 · S · nazwa zbiorcza · `naczynia-blednika`
-      - tętnica błędnika – *arteria labyrinthi* · s. 476 · p4 · S · `tetnica-blednika`
+      - tętnica błędnika – *arteria labyrinthi* · s. 476 · p4 · 3D+S · bryły brak · `tetnica-blednika`
         - tętnica przedsionkowa – *arteria vestibularis* · s. 476 · p4 · S · `tetnica-przedsionkowa`
         - tętnica przedsionkowo-ślimakowa – *arteria vestibulocochlearis* · s. 476 · p4 · S · `tetnica-przedsionkowo-slimakowa`
           - gałąź przedsionkowa tętnicy przedsionkowo-ślimakowej – *ramus vestibularis arteriae vestibulocochlearis* · s. 476 · p4 · S · `galaz-przedsionkowa-tetnicy-przedsionkowo-slimakowej`

@@ -1,8 +1,8 @@
 # Rejestr struktur: drogi nerwowe, naczynia, opony i płyn
 
-285 struktur z pełnym wpisem – to samo co w `rejestr_drogi-opony.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_drogi-opony.json`. Na końcu odsyłacze (295): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
+285 struktur z pełnym wpisem – to samo co w `rejestr_drogi-opony.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_drogi-opony.json`. Na końcu odsyłacze (291): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -17,9 +17,9 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 
 ## drogi czuciowe
 
-- drogi czuciowe · s. 401 · p2 · 3D+S · czuciowe · nazwa zbiorcza · `drogi-czuciowe`
+- drogi czuciowe · s. 401 · p2 · 3D · czuciowe · nazwa zbiorcza · `drogi-czuciowe`
   - drogi rdzeniowo-mózgowe · s. 92 · p4 · S · czuciowe · nazwa zbiorcza · `drogi-rdzeniowo-mozgowe`
-  - drogi czucia powierzchniowego i głębokiego · s. 401 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `drogi-czucia-powierzchniowego-i-glebokiego`
+  - drogi czucia powierzchniowego i głębokiego · s. 401 · p3 · 3D · czuciowe · nazwa zbiorcza · `drogi-czucia-powierzchniowego-i-glebokiego`
     - droga czucia protopatycznego · s. 402 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `droga-czucia-protopatycznego`
       - drogi rdzeniowo-wzgórzowe · s. 93 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `drogi-rdzeniowo-wzgorzowe`
         - droga rdzeniowo-wzgórzowa boczna – *tractus spinothalamicus lateralis* · s. 94 · p3 · 3D+S · czuciowe · bryła częściowa · `droga-rdzeniowo-wzgorzowa-boczna`
@@ -39,7 +39,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - połowa przyśrodkowa siatkówki · s. 403 · p4 · S · czuciowe · `polowa-przysrodkowa-siatkowki`
     - połowa boczna siatkówki · s. 403 · p4 · S · czuciowe · `polowa-boczna-siatkowki`
     - ćwiartki siatkówki · s. 403 · p4 · S · czuciowe · ×4 · `cwiartki-siatkowki`
-    - pęczek plamkowo-brodawkowy – *fasciculus maculopapillaris* · s. 403 · p4 · S · czuciowe · `peczek-plamkowo-brodawkowy`
+    - pęczek plamkowo-brodawkowy – *fasciculus maculopapillaris* · s. 403 · p4 · 3D+S · czuciowe · bryły brak · `peczek-plamkowo-brodawkowy`
     - włókna skrzyżowane drogi wzrokowej · s. 404 · p4 · S · czuciowe · `wlokna-skrzyzowane-drogi-wzrokowej`
     - włókna nieskrzyżowane drogi wzrokowej · s. 404 · p4 · S · czuciowe · `wlokna-nieskrzyzowane-drogi-wzrokowej`
     - bruzda skrzyżowania – *sulcus chiasmatis* · s. 405 · p4 · 3D+S · miejsce · `bruzda-skrzyzowania`
@@ -65,7 +65,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 
 ## drogi ruchowe
 
-- drogi ruchowe · s. 412 · p2 · 3D+S · ruchowe · nazwa zbiorcza · `drogi-ruchowe`
+- drogi ruchowe · s. 412 · p2 · 3D · ruchowe · nazwa zbiorcza · `drogi-ruchowe`
   - drogi mózgowo-rdzeniowe · s. 104 · p4 · S · ruchowe · nazwa zbiorcza · `drogi-mozgowo-rdzeniowe`
   - układ piramidowy · s. 384 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `uklad-piramidowy`
     - drogi korowo-rdzeniowe – *tractus corticospinales* · s. 104 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `drogi-korowo-rdzeniowe`
@@ -86,7 +86,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - droga przedsionkowo-rdzeniowa boczna · s. 112 · p4 · 3D+S · ruchowe · bryła częściowa · `droga-przedsionkowo-rdzeniowa-boczna`
       - droga przedsionkowo-rdzeniowa przyśrodkowa · s. 112 · p4 · 3D+S · ruchowe · bryła częściowa · `droga-przedsionkowo-rdzeniowa-przysrodkowa`
     - droga oliwkowo-rdzeniowa – *tractus olivospinalis* · s. 112 · p4 · 3D+S · ruchowe · bryły brak · `droga-oliwkowo-rdzeniowa`
-  - drogi układu autonomicznego · s. 120 · p4 · S · `drogi-ukladu-autonomicznego`
+  - drogi układu autonomicznego · s. 120 · p4 · 3D+S · bryły brak · `drogi-ukladu-autonomicznego`
 
 ## naczynia rdzenia kręgowego
 
@@ -123,9 +123,9 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - tętnice mózgowia · s. 422 · p2 · 3D+S · nazwa zbiorcza · `tetnice-mozgowia`
     - gałęzie środkowe tętnic mózgu – *rami centrales* · s. 435 · p4 · S · nazwa zbiorcza · `galezie-srodkowe-tetnic-mozgu`
     - gałęzie korowe tętnic mózgu – *rami corticales* · s. 435 · p4 · S · nazwa zbiorcza · `galezie-korowe-tetnic-mozgu`
-    - granica obszarów tętnic szyjnych wewnętrznych i kręgowych · s. 423 · p4 · S · `granica-obszarow-tetnic-szyjnych-wewnetrznych-i-kregowych`
+    - granica obszarów tętnic szyjnych wewnętrznych i kręgowych · s. 423 · p4 · 3D+S · miejsce · `granica-obszarow-tetnic-szyjnych-wewnetrznych-i-kregowych`
     - tętnica kręgowa – *arteria vertebralis* · s. 414 · p2 · 3D+S · bryła jest · `tetnica-kregowa`
-      - koło tętnicze rdzenia przedłużonego – *circulus arteriosus medullae oblongatae* · s. 424 · p4 · 3D+S · nazwa zbiorcza · `kolo-tetnicze-rdzenia-przedluzonego`
+      - koło tętnicze rdzenia przedłużonego – *circulus arteriosus medullae oblongatae* · s. 424 · p4 · 3D · nazwa zbiorcza · `kolo-tetnicze-rdzenia-przedluzonego`
       - tętnica dolna tylna móżdżku – *arteria cerebelli inferior posterior* · s. 424 · p3 · 3D+S · bryła jest · `tetnica-dolna-tylna-mozdzku`
       - tętnice boczne rdzenia przedłużonego – *arteriae laterales medullae oblongatae* · s. 433 · p4 · S · `tetnice-boczne-rdzenia-przedluzonego`
         - tętnice dołu przyoliwkowego bocznego – *arteriae fossae paraolivaris lateralis* · s. 433 · p4 · S · `tetnice-dolu-przyoliwkowego-bocznego`
@@ -140,23 +140,23 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - tętnica tylna mózgu – *arteria cerebri posterior* · s. 426 · p2 · 3D+S · bryła jest · `tetnica-tylna-mozgu`
         - tętnice boczne śródmózgowia – *arteriae laterales* · s. 434 · p4 · S · `tetnice-boczne-srodmozgowia`
         - tętnice tylne śródmózgowia – *arteriae posteriores* · s. 434 · p4 · S · nazwa zbiorcza · `tetnice-tylne-srodmozgowia`
-          - tętnica pokrywy górna – *arteria tecti superior* · s. 434 · p4 · S · `tetnica-pokrywy-gorna`
-          - tętnica pokrywy środkowa – *arteria tecti media* · s. 434 · p4 · S · `tetnica-pokrywy-srodkowa`
-          - tętnica pokrywy dolna – *arteria tecti inferior* · s. 434 · p4 · S · `tetnica-pokrywy-dolna`
-          - tętnica pokrywy dolna dodatkowa – *arteria tecti inferior accessoria* · s. 434 · p4 · S · `tetnica-pokrywy-dolna-dodatkowa`
+          - tętnica pokrywy górna – *arteria tecti superior* · s. 434 · p4 · 3D+S · bryły brak · `tetnica-pokrywy-gorna`
+          - tętnica pokrywy środkowa – *arteria tecti media* · s. 434 · p4 · 3D+S · bryły brak · `tetnica-pokrywy-srodkowa`
+          - tętnica pokrywy dolna – *arteria tecti inferior* · s. 434 · p4 · 3D+S · bryły brak · `tetnica-pokrywy-dolna`
+          - tętnica pokrywy dolna dodatkowa – *arteria tecti inferior accessoria* · s. 434 · p4 · 3D+S · bryły brak · `tetnica-pokrywy-dolna-dodatkowa`
         - gałęzie naczyniówkowe tylne – *rami choroidei posteriores* · s. 427 · p4 · 3D+S · nazwa zbiorcza · `galezie-naczyniowkowe-tylne`
           - gałąź naczyniówkowa tylna przyśrodkowa – *ramus choroideus posterior medialis* · s. 427 · p4 · 3D+S · bryła jest · `galaz-naczyniowkowa-tylna-przysrodkowa`
           - gałąź naczyniówkowa tylna boczna – *ramus choroideus posterior lateralis* · s. 427 · p4 · 3D+S · bryły brak · `galaz-naczyniowkowa-tylna-boczna`
         - gałęzie środkowe tętnicy tylnej mózgu – *rami centrales arteriae cerebri posterioris* · s. 427 · p4 · 3D+S · ×2 · nazwa zbiorcza · `galezie-srodkowe-tetnicy-tylnej-mozgu`
-          - tętnice wzgórzowo-dziurkowane – *arteriae thalamoperforatae* · s. 427 · p4 · 3D+S · bryła jest · `tetnice-wzgorzowo-dziurkowane`
-          - tętnice kolankowo-wzgórzowe – *arteriae geniculothalamicae* · s. 427 · p4 · 3D+S · bryła jest · `tetnice-kolankowo-wzgorzowe`
+          - tętnice wzgórzowo-dziurkowane – *arteriae thalamoperforatae* · s. 427 · p4 · 3D · bryła jest · `tetnice-wzgorzowo-dziurkowane`
+          - tętnice kolankowo-wzgórzowe – *arteriae geniculothalamicae* · s. 427 · p4 · 3D · bryła jest · `tetnice-kolankowo-wzgorzowe`
         - gałęzie korowe tętnicy tylnej mózgu – *rami corticales arteriae cerebri posterioris* · s. 427 · p4 · 3D+S · nazwa zbiorcza · `galezie-korowe-tetnicy-tylnej-mozgu`
-          - gałęzie skroniowe tętnicy tylnej mózgu – *rami temporales arteriae cerebri posterioris* · s. 427 · p4 · 3D+S · bryła jest · `galezie-skroniowe-tetnicy-tylnej-mozgu`
-          - gałęzie potyliczne tętnicy tylnej mózgu – *rami occipitales arteriae cerebri posterioris* · s. 427 · p4 · 3D+S · nazwa zbiorcza · `galezie-potyliczne-tetnicy-tylnej-mozgu`
-            - tętnica ostrogowa – *arteria calcarina* · s. 427 · p4 · 3D+S · bryła częściowa · `tetnica-ostrogowa`
-            - tętnica ciemieniowo-potyliczna – *arteria parietooccipitalis* · s. 427 · p4 · 3D+S · bryła jest · `tetnica-ciemieniowo-potyliczna`
-        - obszar tętnicy tylnej mózgu · s. 438 · p4 · S · `obszar-tetnicy-tylnej-mozgu`
-    - gałęzie końcowe tętnic móżdżku · s. 434 · p4 · 3D+S · ×2 · bryła jest · `galezie-koncowe-tetnic-mozdzku`
+          - gałęzie skroniowe tętnicy tylnej mózgu – *rami temporales arteriae cerebri posterioris* · s. 427 · p4 · 3D · bryła jest · `galezie-skroniowe-tetnicy-tylnej-mozgu`
+          - gałęzie potyliczne tętnicy tylnej mózgu – *rami occipitales arteriae cerebri posterioris* · s. 427 · p4 · 3D · nazwa zbiorcza · `galezie-potyliczne-tetnicy-tylnej-mozgu`
+            - tętnica ostrogowa – *arteria calcarina* · s. 427 · p4 · 3D · bryła częściowa · `tetnica-ostrogowa`
+            - tętnica ciemieniowo-potyliczna – *arteria parietooccipitalis* · s. 427 · p4 · 3D · bryła jest · `tetnica-ciemieniowo-potyliczna`
+        - obszar tętnicy tylnej mózgu · s. 438 · p4 · 3D · miejsce · `obszar-tetnicy-tylnej-mozgu`
+    - gałęzie końcowe tętnic móżdżku · s. 434 · p4 · 3D · ×2 · bryła jest · `galezie-koncowe-tetnic-mozdzku`
     - tętnica szyjna wewnętrzna – *arteria carotis interna* · s. 423 · p2 · 3D+S · bryła jest · `tetnica-szyjna-wewnetrzna`
       - tętnica łącząca tylna – *arteria communicans posterior* · s. 428 · p2 · 3D+S · bryła jest · `tetnica-laczaca-tylna`
         - tętnice guzowo-wzgórzowe – *arteriae tuberothalamicae* · s. 435 · p4 · 3D+S · bryła jest · `tetnice-guzowo-wzgorzowe`
@@ -166,31 +166,31 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - tętnica środkowa mózgu – *arteria cerebri media* · s. 429 · p2 · 3D+S · bryła jest · `tetnica-srodkowa-mozgu`
         - tętnice prążkowiowe – *arteriae striatae* · s. 429 · p4 · 3D+S · ×2 · bryła jest · `tetnice-prazkowiowe`
         - gałęzie korowe tętnicy środkowej mózgu – *rami corticales* · s. 430 · p4 · 3D+S · nazwa zbiorcza · `galezie-korowe-tetnicy-srodkowej-mozgu`
-          - gałęzie skroniowe tętnicy środkowej mózgu – *rami temporales* · s. 430 · p4 · 3D+S · bryła jest · `galezie-skroniowe-tetnicy-srodkowej-mozgu`
-            - tętnica skroniowa tylna – *arteria temporalis posterior* · s. 429 · p4 · 3D+S · bryła jest · `tetnica-skroniowa-tylna`
-          - gałęzie czołowe tętnicy środkowej mózgu – *rami frontales* · s. 430 · p4 · 3D+S · nazwa zbiorcza · `galezie-czolowe-tetnicy-srodkowej-mozgu`
-            - tętnica oczodołowa – *arteria orbitalis* · s. 430 · p4 · 3D+S · bryła częściowa · `tetnica-oczodolowa`
-            - tętnica czołowo-oczodołowa – *arteria frontoorbitalis* · s. 430 · p4 · 3D+S · bryła częściowa · `tetnica-czolowo-oczodolowa`
-            - tętnica przedśrodkowa – *arteria precentralis* · s. 430 · p4 · 3D+S · bryła jest · `tetnica-przedsrodkowa`
-            - tętnica środkowa bruzdy środkowej – *arteria centralis* · s. 430 · p4 · 3D+S · bryła jest · `tetnica-srodkowa-bruzdy-srodkowej`
-          - gałęzie ciemieniowe tętnicy środkowej mózgu – *rami parietales* · s. 431 · p4 · 3D+S · nazwa zbiorcza · `galezie-ciemieniowe-tetnicy-srodkowej-mozgu`
-            - tętnica zaśrodkowa – *arteria postcentralis* · s. 431 · p4 · 3D+S · bryła jest · `tetnica-zasrodkowa`
-            - tętnica ciemieniowa tylna – *arteria parietalis posterior* · s. 431 · p4 · 3D+S · bryła jest · `tetnica-ciemieniowa-tylna`
-            - tętnica zakrętu kątowego – *arteria gyri angularis* · s. 431 · p4 · 3D+S · bryła jest · `tetnica-zakretu-katowego`
-        - obszar tętnicy środkowej mózgu · s. 437 · p4 · S · `obszar-tetnicy-srodkowej-mozgu`
+          - gałęzie skroniowe tętnicy środkowej mózgu – *rami temporales* · s. 430 · p4 · 3D · bryła jest · `galezie-skroniowe-tetnicy-srodkowej-mozgu`
+            - tętnica skroniowa tylna – *arteria temporalis posterior* · s. 429 · p4 · 3D · bryła jest · `tetnica-skroniowa-tylna`
+          - gałęzie czołowe tętnicy środkowej mózgu – *rami frontales* · s. 430 · p4 · 3D · nazwa zbiorcza · `galezie-czolowe-tetnicy-srodkowej-mozgu`
+            - tętnica oczodołowa – *arteria orbitalis* · s. 430 · p4 · 3D · bryła częściowa · `tetnica-oczodolowa`
+            - tętnica czołowo-oczodołowa – *arteria frontoorbitalis* · s. 430 · p4 · 3D · bryła częściowa · `tetnica-czolowo-oczodolowa`
+            - tętnica przedśrodkowa – *arteria precentralis* · s. 430 · p4 · 3D · bryła jest · `tetnica-przedsrodkowa`
+            - tętnica środkowa bruzdy środkowej – *arteria centralis* · s. 430 · p4 · 3D · bryła jest · `tetnica-srodkowa-bruzdy-srodkowej`
+          - gałęzie ciemieniowe tętnicy środkowej mózgu – *rami parietales* · s. 431 · p4 · 3D · nazwa zbiorcza · `galezie-ciemieniowe-tetnicy-srodkowej-mozgu`
+            - tętnica zaśrodkowa – *arteria postcentralis* · s. 431 · p4 · 3D · bryła jest · `tetnica-zasrodkowa`
+            - tętnica ciemieniowa tylna – *arteria parietalis posterior* · s. 431 · p4 · 3D · bryła jest · `tetnica-ciemieniowa-tylna`
+            - tętnica zakrętu kątowego – *arteria gyri angularis* · s. 431 · p4 · 3D · bryła jest · `tetnica-zakretu-katowego`
+        - obszar tętnicy środkowej mózgu · s. 437 · p4 · 3D · miejsce · `obszar-tetnicy-srodkowej-mozgu`
       - tętnica przednia mózgu – *arteria cerebri anterior* · s. 431 · p2 · 3D+S · bryła jest · `tetnica-przednia-mozgu`
         - tętnica łącząca przednia – *arteria communicans anterior* · s. 431 · p2 · 3D+S · bryła jest · `tetnica-laczaca-przednia`
         - gałęzie środkowe tętnicy przedniej mózgu – *rami centrales* · s. 431 · p4 · 3D+S · bryła jest · `galezie-srodkowe-tetnicy-przedniej-mozgu`
         - gałęzie korowe tętnicy przedniej mózgu – *rami corticales* · s. 431 · p4 · 3D+S · nazwa zbiorcza · `galezie-korowe-tetnicy-przedniej-mozgu`
-          - gałęzie czołowe tętnicy przedniej mózgu – *rami frontales arteriae cerebri anterioris* · s. 431 · p4 · 3D+S · nazwa zbiorcza · `galezie-czolowe-tetnicy-przedniej-mozgu`
-            - gałęzie oczodołowe tętnicy przedniej mózgu – *rami orbitales arteriae cerebri anterioris* · s. 431 · p4 · 3D+S · bryła jest · `galezie-oczodolowe-tetnicy-przedniej-mozgu`
-            - tętnica czołowo-biegunowa – *arteria frontopolaris* · s. 431 · p4 · 3D+S · bryła jest · `tetnica-czolowo-biegunowa`
-            - tętnica spoidłowo-brzeżna – *arteria callosomarginalis* · s. 431 · p4 · 3D+S · bryła jest · `tetnica-spoidlowo-brzezna`
-          - gałęzie ciemieniowe tętnicy przedniej mózgu – *rami parietales arteriae cerebri anterioris* · s. 432 · p4 · 3D+S · nazwa zbiorcza · `galezie-ciemieniowe-tetnicy-przedniej-mozgu`
-            - tętnica okołośrodkowa – *arteria paracentralis* · s. 432 · p4 · 3D+S · bryła jest · `tetnica-okolosrodkowa`
-            - tętnica ciemieniowa wewnętrzna – *arteria parietalis interna* · s. 432 · p4 · 3D+S · bryła jest · `tetnica-ciemieniowa-wewnetrzna`
-        - tętnica okołospoidłowa – *arteria pericallosa* · s. 432 · p4 · 3D+S · bryła jest · `tetnica-okolospoidlowa`
-        - obszar tętnicy przedniej mózgu · s. 436 · p4 · S · `obszar-tetnicy-przedniej-mozgu`
+          - gałęzie czołowe tętnicy przedniej mózgu – *rami frontales arteriae cerebri anterioris* · s. 431 · p4 · 3D · nazwa zbiorcza · `galezie-czolowe-tetnicy-przedniej-mozgu`
+            - gałęzie oczodołowe tętnicy przedniej mózgu – *rami orbitales arteriae cerebri anterioris* · s. 431 · p4 · 3D · bryła jest · `galezie-oczodolowe-tetnicy-przedniej-mozgu`
+            - tętnica czołowo-biegunowa – *arteria frontopolaris* · s. 431 · p4 · 3D · bryła jest · `tetnica-czolowo-biegunowa`
+            - tętnica spoidłowo-brzeżna – *arteria callosomarginalis* · s. 431 · p4 · 3D · bryła jest · `tetnica-spoidlowo-brzezna`
+          - gałęzie ciemieniowe tętnicy przedniej mózgu – *rami parietales arteriae cerebri anterioris* · s. 432 · p4 · 3D · nazwa zbiorcza · `galezie-ciemieniowe-tetnicy-przedniej-mozgu`
+            - tętnica okołośrodkowa – *arteria paracentralis* · s. 432 · p4 · 3D · bryła jest · `tetnica-okolosrodkowa`
+            - tętnica ciemieniowa wewnętrzna – *arteria parietalis interna* · s. 432 · p4 · 3D · bryła jest · `tetnica-ciemieniowa-wewnetrzna`
+        - tętnica okołospoidłowa – *arteria pericallosa* · s. 432 · p4 · 3D · bryła jest · `tetnica-okolospoidlowa`
+        - obszar tętnicy przedniej mózgu · s. 436 · p4 · 3D · miejsce · `obszar-tetnicy-przedniej-mozgu`
     - koło tętnicze mózgu – *circulus arteriosus cerebri* · s. 432 · p2 · 3D+S · nazwa zbiorcza · `kolo-tetnicze-mozgu`
   - żyły mózgowia · s. 438 · p2 · 3D+S · nazwa zbiorcza · `zyly-mozgowia`
     - żyły mózgu – *venae cerebri* · s. 438 · p2 · 3D+S · nazwa zbiorcza · `zyly-mozgu`
@@ -200,23 +200,23 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - żyła wzgórzowo-prążkowiowa – *vena thalamostriata* · s. 439 · p3 · 3D+S · bryła jest · `zyla-wzgorzowo-prazkowiowa`
           - żyła naczyniówkowa – *vena choroidea* · s. 439 · p3 · 3D+S · bryły brak · `zyla-naczyniowkowa`
         - żyła wielka mózgu – *vena cerebri magna* · s. 440 · p2 · 3D+S · bryła jest · `zyla-wielka-mozgu`
-      - żyły powierzchowne mózgu · s. 440 · p3 · 3D+S · nazwa zbiorcza · `zyly-powierzchowne-mozgu`
+      - żyły powierzchowne mózgu · s. 440 · p3 · 3D · nazwa zbiorcza · `zyly-powierzchowne-mozgu`
         - żyły górne mózgu – *venae cerebri superiores* · s. 440 · p3 · 3D+S · ×2 · bryła jest · `zyly-gorne-mozgu`
         - żyły dolne mózgu – *venae cerebri inferiores* · s. 442 · p3 · 3D+S · ×3 · nazwa zbiorcza · `zyly-dolne-mozgu`
-          - żyła przednia mózgu – *vena cerebri anterior* · s. 442 · p4 · 3D+S · bryły brak · `zyla-przednia-mozgu`
-          - żyła środkowa głęboka mózgu – *vena cerebri media profunda* · s. 442 · p4 · 3D+S · bryła częściowa · `zyla-srodkowa-gleboka-mozgu`
+          - żyła przednia mózgu – *vena cerebri anterior* · s. 442 · p4 · 3D · bryły brak · `zyla-przednia-mozgu`
+          - żyła środkowa głęboka mózgu – *vena cerebri media profunda* · s. 442 · p4 · 3D · bryła częściowa · `zyla-srodkowa-gleboka-mozgu`
           - żyła środkowa powierzchowna mózgu – *vena cerebri media superficialis* · s. 442 · p3 · 3D+S · bryła jest · `zyla-srodkowa-powierzchowna-mozgu`
-        - żyły zespalające – *venae anastomoticae* · s. 442 · p3 · 3D+S · nazwa zbiorcza · `zyly-zespalajace`
-          - żyła zespalająca górna – *vena anastomotica superior* · s. 442 · p3 · 3D+S · bryły brak · `zyla-zespalajaca-gorna`
-          - żyła zespalająca dolna – *vena anastomotica inferior* · s. 442 · p3 · 3D+S · bryły brak · `zyla-zespalajaca-dolna`
+        - żyły zespalające – *venae anastomoticae* · s. 442 · p3 · 3D · nazwa zbiorcza · `zyly-zespalajace`
+          - żyła zespalająca górna – *vena anastomotica superior* · s. 442 · p3 · 3D · bryły brak · `zyla-zespalajaca-gorna`
+          - żyła zespalająca dolna – *vena anastomotica inferior* · s. 442 · p3 · 3D · bryły brak · `zyla-zespalajaca-dolna`
         - żyła podstawna – *vena basalis* · s. 442 · p3 · 3D+S · bryła jest · `zyla-podstawna`
-        - koło żylne mózgu – *circulus venosus cerebri* · s. 443 · p4 · 3D+S · nazwa zbiorcza · `kolo-zylne-mozgu`
-          - żyła łącząca przednia – *vena communicans anterior* · s. 443 · p4 · 3D+S · bryły brak · `zyla-laczaca-przednia`
-          - żyła łącząca tylna – *vena communicans posterior* · s. 443 · p4 · 3D+S · bryły brak · `zyla-laczaca-tylna`
+        - koło żylne mózgu – *circulus venosus cerebri* · s. 443 · p4 · 3D · nazwa zbiorcza · `kolo-zylne-mozgu`
+          - żyła łącząca przednia – *vena communicans anterior* · s. 443 · p4 · 3D · bryły brak · `zyla-laczaca-przednia`
+          - żyła łącząca tylna – *vena communicans posterior* · s. 443 · p4 · 3D · bryły brak · `zyla-laczaca-tylna`
     - żyły móżdżku – *venae cerebelli* · s. 438 · p3 · 3D+S · nazwa zbiorcza · `zyly-mozdzku`
-      - żyły górne przyśrodkowe móżdżku – *venae cerebelli superiores mediales* · s. 443 · p4 · 3D+S · bryła częściowa · `zyly-gorne-przysrodkowe-mozdzku`
-      - żyły górne boczne móżdżku – *venae cerebelli superiores laterales* · s. 444 · p4 · 3D+S · bryła jest · `zyly-gorne-boczne-mozdzku`
-      - żyły dolne móżdżku – *venae cerebelli inferiores* · s. 444 · p4 · 3D+S · bryła jest · `zyly-dolne-mozdzku`
+      - żyły górne przyśrodkowe móżdżku – *venae cerebelli superiores mediales* · s. 443 · p4 · 3D · bryła częściowa · `zyly-gorne-przysrodkowe-mozdzku`
+      - żyły górne boczne móżdżku – *venae cerebelli superiores laterales* · s. 444 · p4 · 3D · bryła jest · `zyly-gorne-boczne-mozdzku`
+      - żyły dolne móżdżku – *venae cerebelli inferiores* · s. 444 · p4 · 3D · bryła jest · `zyly-dolne-mozdzku`
   - żyła szyjna wewnętrzna – *vena jugularis interna* · s. 421 · p2 · 3D+S · bryła jest · `zyla-szyjna-wewnetrzna`
   - żyły wypustowe – *venae emissariae* · t. V (dawne wydanie), s. 464 · p4 · 3D+S · ×4 · bryła jest · `zyly-wypustowe`
   - żyły śródkościa – *venae diploicae* · t. V (dawne wydanie), s. 463 · p4 · 3D+S · ×4 · bryła jest · `zyly-srodkoscia`
@@ -258,21 +258,21 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - splot podstawny – *plexus basilaris* · t. V (dawne wydanie), s. 473 · p3 · 3D+S · bryła jest · `splot-podstawny`
       - listek zewnętrzny opony twardej mózgowia · s. 472 · p4 · S · `listek-zewnetrzny-opony-twardej-mozgowia`
       - listek wewnętrzny opony twardej mózgowia · s. 472 · p4 · S · `listek-wewnetrzny-opony-twardej-mozgowia`
-      - wypustki opony twardej · s. 455 · p2 · 3D+S · nazwa zbiorcza · `wypustki-opony-twardej`
+      - wypustki opony twardej · s. 455 · p2 · 3D · nazwa zbiorcza · `wypustki-opony-twardej`
         - sierp mózgu – *falx cerebri* · s. 455 · p2 · 3D+S · bryła jest · `sierp-mozgu`
         - namiot móżdżku – *tentorium cerebelli* · s. 455 · p2 · 3D+S · bryła jest · `namiot-mozdzku`
-          - wcięcie namiotu – *incisura tentorii* · s. 457 · p3 · 3D+S · miejsce · `wciecie-namiotu`
+          - wcięcie namiotu – *incisura tentorii* · s. 457 · p3 · 3D · miejsce · `wciecie-namiotu`
         - sierp móżdżku – *falx cerebelli* · s. 455 · p3 · 3D+S · bryły brak · `sierp-mozdzku`
         - przepona siodła – *diaphragma sellae* · s. 455 · p3 · 3D+S · bryły brak · `przepona-siodla`
       - naczynia oponowe – *vasa meningea* · s. 458 · p3 · 3D+S · nazwa zbiorcza · `naczynia-oponowe`
-        - tętnice oponowe – *arteriae meningeae* · s. 458 · p3 · 3D+S · nazwa zbiorcza · `tetnice-oponowe`
-          - tętnica oponowa przednia – *arteria meningea anterior* · s. 472 · p4 · 3D+S · bryła jest · `tetnica-oponowa-przednia`
+        - tętnice oponowe – *arteriae meningeae* · s. 458 · p3 · 3D · nazwa zbiorcza · `tetnice-oponowe`
+          - tętnica oponowa przednia – *arteria meningea anterior* · s. 472 · p4 · 3D · bryła jest · `tetnica-oponowa-przednia`
           - tętnica oponowa środkowa – *arteria meningea media* · s. 472 · p3 · 3D+S · bryła jest · `tetnica-oponowa-srodkowa`
-            - gałąź przednia tętnicy oponowej środkowej · s. 458 · p4 · 3D+S · bryła jest · `galaz-przednia-tetnicy-oponowej-srodkowej`
-            - gałąź tylna tętnicy oponowej środkowej · s. 458 · p4 · 3D+S · bryła jest · `galaz-tylna-tetnicy-oponowej-srodkowej`
-          - tętnica oponowa tylna – *arteria meningea posterior* · s. 472 · p4 · 3D+S · bryła jest · `tetnica-oponowa-tylna`
-          - gałęzie oponowe tętnic – *rami meningei* · s. 472 · p4 · S · ×3 · `galezie-oponowe-tetnic`
-        - żyły oponowe – *venae meningeae* · s. 460 · p4 · 3D+S · ×2 · bryła jest · `zyly-oponowe`
+            - gałąź przednia tętnicy oponowej środkowej · s. 458 · p4 · 3D · bryła jest · `galaz-przednia-tetnicy-oponowej-srodkowej`
+            - gałąź tylna tętnicy oponowej środkowej · s. 458 · p4 · 3D · bryła jest · `galaz-tylna-tetnicy-oponowej-srodkowej`
+          - tętnica oponowa tylna – *arteria meningea posterior* · s. 472 · p4 · 3D · bryła jest · `tetnica-oponowa-tylna`
+          - gałęzie oponowe tętnic – *rami meningei* · s. 472 · p4 · 3D · ×3 · bryły brak · `galezie-oponowe-tetnic`
+        - żyły oponowe – *venae meningeae* · s. 460 · p4 · 3D · ×2 · bryła jest · `zyly-oponowe`
   - pajęczynówka – *arachnoidea* · s. 445 · p2 · 3D+S · nazwa zbiorcza · `pajeczynowka`
     - beleczki pajęczynówki · s. 461 · p4 · S · `beleczki-pajeczynowki`
     - pajęczynówka rdzenia kręgowego – *arachnoidea spinalis* · s. 461 · p4 · 3D+S · bryła częściowa · `pajeczynowka-rdzenia-kregowego`
@@ -284,12 +284,12 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - opona miękka – *pia mater* · s. 445 · p3 · 3D+S · nazwa zbiorcza · `opona-miekka`
     - błona graniczna gleju – *membrana limitans externa* · s. 467 · p4 · S · `blona-graniczna-gleju`
     - opona miękka rdzenia kręgowego – *pia mater spinalis* · s. 468 · p3 · 3D+S · bryła częściowa · `opona-miekka-rdzenia-kregowego`
-      - aparat wieszadłowy rdzenia kręgowego · s. 470 · p4 · S · nazwa zbiorcza · `aparat-wieszadlowy-rdzenia-kregowego`
+      - aparat wieszadłowy rdzenia kręgowego · s. 470 · p4 · 3D · nazwa zbiorcza · `aparat-wieszadlowy-rdzenia-kregowego`
       - więzadło ząbkowane – *ligamentum denticulatum* · s. 470 · p3 · 3D+S · bryły brak · `wiezadlo-zabkowane`
       - przegroda tylna – *septum posterius* · s. 470 · p4 · 3D+S · bryły brak · `przegroda-tylna`
       - przegroda szyjna pośrednia – *septum cervicale intermedium* · s. 471 · p4 · S · `przegroda-szyjna-posrednia`
-    - opona miękka mózgowia – *pia mater encephali* · s. 470 · p4 · S · `opona-miekka-mozgowia`
-      - blaszka naczyniówkowo-nabłonkowa – *lamina choroidea epithelialis* · s. 471 · p4 · S · `blaszka-naczyniowkowo-nablonkowa`
+    - opona miękka mózgowia – *pia mater encephali* · s. 470 · p4 · 3D+S · bryły brak · `opona-miekka-mozgowia`
+      - blaszka naczyniówkowo-nabłonkowa – *lamina choroidea epithelialis* · s. 471 · p4 · 3D+S · bryły brak · `blaszka-naczyniowkowo-nablonkowa`
   - pajęczynówka i opona miękka łącznie – *leptomeninx* · s. 445 · p4 · S · nazwa zbiorcza · `pajeczynowka-i-opona-miekka-lacznie`
   - jama podtwardówkowa – *cavum subdurale* · s. 445 · p4 · S · `jama-podtwardowkowa`
   - jama podpajęczynówkowa – *cavum subarachnoideale* · s. 447 · p3 · 3D+S · nazwa zbiorcza · `jama-podpajeczynowkowa`
@@ -458,7 +458,7 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - jądra nerwu okoruchowego – *nuclei nervi oculomotorii* · t. IV, s. 255 · `jadra-nerwu-okoruchowego`
 - jądro dodatkowe nerwu okoruchowego – *nucleus accessorius nervi oculomotorii* · t. IV, s. 257 · `jadro-dodatkowe-nerwu-okoruchowego`
 
-### kresomózgowie: `rejestr_kresomozgowie.json` (80)
+### kresomózgowie: `rejestr_kresomozgowie.json` (77)
 
 - blaszka krańcowa – *lamina terminalis* · t. IV, s. 312 · `blaszka-krancowa`
 - ciało modzelowate – *corpus callosum* · t. IV, s. 312 · `cialo-modzelowate`
@@ -533,12 +533,9 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - wieniec promienisty – *corona radiata* · t. IV, s. 388 · `wieniec-promienisty`
 - część podsoczewkowa torebki wewnętrznej – *pars sublentiformis capsulae internae* · t. IV, s. 389 · `czesc-podsoczewkowa-torebki-wewnetrznej`
 - część zasoczewkowa torebki wewnętrznej – *pars retrolentiformis capsulae internae* · t. IV, s. 389 · `czesc-zasoczewkowa-torebki-wewnetrznej`
-- włókna rzutowe · t. IV, s. 390 · `wlokna-rzutowe`
 - połączenia kory z istotą czarną – *tractus corticonigralis* · t. IV, s. 392 · `polaczenia-kory-z-istota-czarna`
 - połączenia kory z jądrem czerwiennym – *tractus corticorubralis* · t. IV, s. 392 · `polaczenia-kory-z-jadrem-czerwiennym`
 - połączenia kory z gałką bladą – *tractus corticopallidalis* · t. IV, s. 393 · `polaczenia-kory-z-galka-blada`
-- włókna spoidłowe · t. IV, s. 394 · `wlokna-spoidlowe`
-- włókna kojarzeniowe · t. IV, s. 396 · `wlokna-kojarzeniowe`
 - wtórna kora węchowa · t. IV, s. 412 · `wtorna-kora-wechowa`
 
 ### międzymózgowie: `rejestr_miedzymozgowie.json` (32)
@@ -576,10 +573,9 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - droga korowo-niskowzgórzowa – *tractus corticosubthalamicus* · t. IV, s. 297 · `droga-korowo-niskowzgorzowa`
 - jądro łukowate dodatkowe – *nucleus arcuatus accessorius* · t. IV, s. 411 · `jadro-lukowate-dodatkowe`
 
-### rdzeń kręgowy i pojęcia ogólne: `rejestr_rdzen.json` (21)
+### rdzeń kręgowy i pojęcia ogólne: `rejestr_rdzen.json` (20)
 
 - istota biała – *substantia alba* · t. IV, s. 20 · `istota-biala`
-- droga nerwowa – *tractus nervosus* · t. IV, s. 21 · `droga-nerwowa`
 - nić końcowa – *filum terminale* · t. IV, s. 58 · `nic-koncowa`
 - rdzeń kręgowy – *medulla spinalis* · t. IV, s. 58 · `rdzen-kregowy`
 - stożek rdzeniowy – *conus medullaris* · t. IV, s. 58 · `stozek-rdzeniowy`

@@ -2,7 +2,7 @@
 
 732 struktur z pełnym wpisem – to samo co w `rejestr_obwodowy.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_obwodowy.json`. Na końcu odsyłacze (52): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -40,20 +40,20 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - gałąź grzbietowa nerwu rdzeniowego – *ramus dorsalis nervi spinalis* · s. 10 · p2 · 3D+S · mieszane · bryły brak · `galaz-grzbietowa-nerwu-rdzeniowego`
         - gałąź przyśrodkowa gałęzi grzbietowej – *ramus medialis rami dorsalis* · s. 18 · p3 · 3D+S · mieszane · bryły brak · `galaz-przysrodkowa-galezi-grzbietowej`
         - gałąź boczna gałęzi grzbietowej – *ramus lateralis rami dorsalis* · s. 18 · p3 · 3D+S · mieszane · bryły brak · `galaz-boczna-galezi-grzbietowej`
-    - pochewka korzeniowa – *vagina radicularis* · s. 14 · p4 · S · `pochewka-korzeniowa`
+    - pochewka korzeniowa – *vagina radicularis* · s. 14 · p4 · 3D+S · bryły brak · `pochewka-korzeniowa`
   - ogon koński – *cauda equina* · s. 14 · p2 · 3D+S · mieszane · bryła jest · `ogon-konski`
   - gałęzie grzbietowe nerwów rdzeniowych – *rami dorsales nervorum spinalium* · s. 18 · p2 · 3D+S · mieszane · nazwa zbiorcza · `galezie-grzbietowe-nerwow-rdzeniowych`
     - nerw podpotyliczny – *nervus suboccipitalis* · s. 20 · p3 · 3D+S · ruchowe · C1 · bryły brak · `nerw-podpotyliczny`
-      - trójkąt podpotyliczny · s. 21 · p4 · 3D+S · miejsce · `trojkat-podpotyliczny`
+      - trójkąt podpotyliczny · s. 21 · p4 · 3D · miejsce · `trojkat-podpotyliczny`
     - nerw potyliczny większy – *nervus occipitalis major* · s. 21 · p2 · 3D+S · mieszane · C2 · bryły brak · `nerw-potyliczny-wiekszy`
     - nerw potyliczny trzeci – *nervus occipitalis tertius* · s. 21 · p3 · 3D+S · mieszane · C3 · bryły brak · `nerw-potyliczny-trzeci`
-    - splot szyjny tylny – *plexus cervicalis posterior* · s. 21 · p4 · S · mieszane · C1–C3 · `splot-szyjny-tylny`
+    - splot szyjny tylny – *plexus cervicalis posterior* · s. 21 · p4 · 3D · mieszane · C1–C3 · bryły brak · `splot-szyjny-tylny`
     - gałęzie skórne przyśrodkowe gałęzi grzbietowych – *rami cutanei mediales ramorum dorsalium* · s. 22 · p3 · 3D+S · czuciowe · bryły brak · `galezie-skorne-przysrodkowe-galezi-grzbietowych`
     - gałęzie skórne boczne gałęzi grzbietowych – *rami cutanei laterales ramorum dorsalium* · s. 22 · p3 · 3D+S · czuciowe · bryły brak · `galezie-skorne-boczne-galezi-grzbietowych`
     - nerwy skórne górne pośladków – *nervi clunium superiores* · s. 22 · p3 · 3D+S · czuciowe · L1–L3 · bryła jest · `nerwy-skorne-gorne-posladkow`
-    - splot krzyżowy tylny – *plexus sacralis posterior* · s. 23 · p4 · 3D+S · mieszane · bryły brak · `splot-krzyzowy-tylny`
+    - splot krzyżowy tylny – *plexus sacralis posterior* · s. 23 · p4 · 3D · mieszane · bryły brak · `splot-krzyzowy-tylny`
       - nerwy skórne środkowe pośladków – *nervi clunium medii* · s. 23 · p3 · 3D+S · czuciowe · S1–S3 · bryły brak · `nerwy-skorne-srodkowe-posladkow`
-    - obszar skórny gałęzi grzbietowych · s. 20 · p4 · S · czuciowe · `obszar-skorny-galezi-grzbietowych`
+    - obszar skórny gałęzi grzbietowych · s. 20 · p4 · 3D+S · czuciowe · bryły brak · `obszar-skorny-galezi-grzbietowych`
   - gałęzie brzuszne nerwów rdzeniowych – *rami ventrales nervorum spinalium* · s. 23 · p2 · 3D+S · mieszane · nazwa zbiorcza · `galezie-brzuszne-nerwow-rdzeniowych`
     - nerwy międzyżebrowe – *nervi intercostales* · s. 89 · p1 · 3D+S · mieszane · Th1–Th11 · ×11 · bryła jest · `nerwy-miedzyzebrowe`
       - gałęzie mięśniowe nerwów międzyżebrowych – *rami musculares nervorum intercostalium* · s. 92 · p3 · 3D+S · ruchowe · bryły brak · `galezie-miesniowe-nerwow-miedzyzebrowych`
@@ -352,7 +352,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - kanał wzrokowy · s. 168 · p3 · 3D+S · miejsce · `kanal-wzrokowy`
     - skrzyżowanie wzrokowe – *chiasma opticum* · s. 169 · p2 · 3D+S · czuciowe · bryła jest · `skrzyzowanie-wzrokowe`
       - pasmo wzrokowe – *tractus opticus* · s. 169 · p3 · 3D+S · czuciowe · bryła jest · `pasmo-wzrokowe`
-  - nerw końcowy – *nervus terminalis* · s. 161 · p4 · S · `nerw-koncowy`
+  - nerw końcowy – *nervus terminalis* · s. 161 · p4 · 3D+S · bryły brak · `nerw-koncowy`
   - nerw przedsionkowo-ślimakowy – *nervus vestibulocochlearis* · s. 161 · p2 · 3D+S · czuciowe · bryła jest · `nerw-przedsionkowo-slimakowy`
     - korzeń górny nerwu przedsionkowo-ślimakowego – *radix superior nervi vestibulocochlearis* · s. 172 · p4 · S · czuciowe · `korzen-gorny-nerwu-przedsionkowo-slimakowego`
     - korzeń dolny nerwu przedsionkowo-ślimakowego – *radix inferior nervi vestibulocochlearis* · s. 172 · p4 · S · czuciowe · `korzen-dolny-nerwu-przedsionkowo-slimakowego`
@@ -628,8 +628,8 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - zwoje przedkręgowe – *ganglia prevertebralia* · s. 251 · p4 · S · współczulne · nazwa zbiorcza · `zwoje-przedkregowe`
     - zwoje pośrednie – *ganglia intermedia* · s. 251 · p4 · S · współczulne · nazwa zbiorcza · `zwoje-posrednie`
     - jądro pośrednio-boczne – *nucleus intermediolateralis* · s. 254 · p4 · 3D+S · współczulne · C8–L2 (L3) · bryła jest · `jadro-posrednio-boczne`
-      - ośrodek współczulny pęcherza moczowego · s. 296 · p4 · S · współczulne · Th11–L3 · `osrodek-wspolczulny-pecherza-moczowego`
-      - ośrodek rzęskowo-rdzeniowy – *centrum ciliospinale* · s. 273 · p4 · S · współczulne · Th1, Th2 (C8) · `osrodek-rzeskowo-rdzeniowy`
+      - ośrodek współczulny pęcherza moczowego · s. 296 · p4 · 3D+S · współczulne · Th11–L3 · miejsce · `osrodek-wspolczulny-pecherza-moczowego`
+      - ośrodek rzęskowo-rdzeniowy – *centrum ciliospinale* · s. 273 · p4 · 3D+S · współczulne · Th1, Th2 (C8) · miejsce · `osrodek-rzeskowo-rdzeniowy`
     - pień współczulny – *truncus sympathicus* · s. 256 · p1 · 3D+S · współczulne · bryła jest · `pien-wspolczulny`
       - zwoje pnia współczulnego – *ganglia trunci sympathici* · s. 250 · p2 · 3D+S · współczulne · nazwa zbiorcza · `zwoje-pnia-wspolczulnego`
       - gałęzie łączące białe – *rami communicantes albi* · s. 256 · p3 · 3D+S · współczulne · C8–L2 (L3) · bryła częściowa · `galezie-laczace-biale`
@@ -693,7 +693,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - część przywspółczulna – *pars parasympathica* · s. 250 · p1 · 3D+S · przywspółczulne · nazwa zbiorcza · `czesc-przywspolczulna`
     - zwoje przywspółczulne nerwów czaszkowych – *ganglia autonomica nervorum cranialium* · s. 251 · p2 · 3D+S · przywspółczulne · nazwa zbiorcza · `zwoje-przywspolczulne-nerwow-czaszkowych`
     - jądro krzyżowe przywspółczulne – *nucleus sacralis parasympathicus* · s. 254 · p4 · 3D+S · przywspółczulne · S2–S4 · bryły brak · `jadro-krzyzowe-przywspolczulne`
-      - ośrodek przywspółczulny pęcherza moczowego · s. 295 · p4 · S · przywspółczulne · S2–S5 · `osrodek-przywspolczulny-pecherza-moczowego`
+      - ośrodek przywspółczulny pęcherza moczowego · s. 295 · p4 · 3D+S · przywspółczulne · S2–S5 · miejsce · `osrodek-przywspolczulny-pecherza-moczowego`
     - część głowowa układu przywspółczulnego · s. 263 · p4 · S · przywspółczulne · nazwa zbiorcza · `czesc-glowowa-ukladu-przywspolczulnego`
     - część krzyżowa układu przywspółczulnego · s. 263 · p4 · S · przywspółczulne · nazwa zbiorcza · `czesc-krzyzowa-ukladu-przywspolczulnego`
       - nerwy trzewne miedniczne – *nervi splanchnici pelvini* · s. 292 · p2 · 3D+S · przywspółczulne · S2–S4 · bryły brak · `nerwy-trzewne-miedniczne`
@@ -703,7 +703,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - splot błony mięśniowej – *plexus myentericus* · s. 265 · p4 · S · współczulne, przywspółczulne · `splot-blony-miesniowej`
       - splot podśluzowy – *plexus submucosus* · s. 266 · p4 · S · współczulne, przywspółczulne · `splot-podsluzowy`
       - splot podsurowiczy – *plexus subserosus* · s. 266 · p4 · S · współczulne, przywspółczulne · `splot-podsurowiczy`
-  - włókna przedzwojowe – *fibrae preganglionares* · s. 251 · p4 · S · współczulne, przywspółczulne · `wlokna-przedzwojowe`
+  - włókna przedzwojowe – *fibrae preganglionares* · s. 251 · p4 · 3D+S · współczulne, przywspółczulne · bryły brak · `wlokna-przedzwojowe`
   - włókna zazwojowe – *fibrae postganglionares* · s. 252 · p4 · S · współczulne, przywspółczulne · `wlokna-zazwojowe`
   - włókna dośrodkowe trzewne · s. 252 · p4 · S · czuciowe · `wlokna-dosrodkowe-trzewne`
   - sploty układu autonomicznego – *plexus autonomici* · s. 260 · p1 · 3D+S · współczulne, przywspółczulne · nazwa zbiorcza · `sploty-ukladu-autonomicznego`

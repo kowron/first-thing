@@ -1,8 +1,8 @@
 # Rejestr struktur: czucie, smak i węch
 
-71 struktur z pełnym wpisem – to samo co w `rejestr_smak-wech.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_smak-wech.json` (tryb Zmysły). Na końcu odsyłacze (119): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
+71 struktur z pełnym wpisem – to samo co w `rejestr_smak-wech.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_smak-wech.json` (tryb Zmysły). Na końcu odsyłacze (112): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -96,17 +96,14 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 
 Pełny wpis jest w rejestrze podanym w nagłówku.
 
-### obwodowy układ nerwowy: `rejestr_obwodowy.json` (55)
+### obwodowy układ nerwowy: `rejestr_obwodowy.json` (52)
 
-- zwój rdzeniowy – *ganglion spinale* · t. V, s. 10 · `zwoj-rdzeniowy`
 - nerw błędny – *nervus vagus* · t. V, s. 161 · `nerw-bledny`
 - nerw językowo-gardłowy – *nervus glossopharyngeus* · t. V, s. 161 · `nerw-jezykowo-gardlowy`
 - nerw podjęzykowy – *nervus hypoglossus* · t. V, s. 161 · `nerw-podjezykowy`
-- nerw wzrokowy – *nervus opticus* · t. V, s. 161 · `nerw-wzrokowy`
 - nerwy węchowe – *nervi olfactorii* · t. V, s. 161 · `nerwy-wechowe`
 - blaszka sitowa – *lamina cribrosa* · t. V, s. 166 · `blaszka-sitowa`
 - okolica węchowa błony śluzowej nosa – *regio olfactoria* · t. V, s. 377 · `okolica-wechowa-blony-sluzowej-nosa`
-- zwój spiralny – *ganglion spirale* · t. V, s. 170 · `zwoj-spiralny`
 - gałąź nosowa zewnętrzna – *ramus nasalis externus* · t. V, s. 188 · `galaz-nosowa-zewnetrzna`
 - gałęzie nosowe przednie boczne – *rami nasales anteriores laterales* · t. V, s. 188 · `galezie-nosowe-przednie-boczne`
 - gałęzie nosowe przednie przyśrodkowe – *rami nasales anteriores mediales* · t. V, s. 188 · `galezie-nosowe-przednie-przysrodkowe`
@@ -174,16 +171,6 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - neuron dośrodkowy · t. IV, s. 2 · `neuron-dosrodkowy`
 - komórki ruchowe gamma · t. IV, s. 76 · `komorki-ruchowe-gamma`
 - pętla gamma · t. IV, s. 84 · `petla-gamma`
-
-### narząd wzroku: `rejestr_oko.json` (3)
-
-- fotoreceptory – *cellulae opticae coniformes et bacilliformes* · t. V, s. 526 · `fotoreceptory`
-- komórki dwubiegunowe siatkówki – *neurocytus bipolaris* · t. V, s. 531 · `komorki-dwubiegunowe-siatkowki`
-- komórki wzrokowo-zwojowe – *neurocytus ganglionaris* · t. V, s. 534 · `komorki-wzrokowo-zwojowe`
-
-### narząd przedsionkowo-ślimakowy (ucho): `rejestr_ucho.json` (1)
-
-- komórki włoskowate wewnętrzne – *cellulae sensoriepitheliales pilosae internae* · t. V, s. 467 · `komorki-wloskowate-wewnetrzne`
 
 ### powłoka wspólna (skóra i jej przydatki): `rejestr_skora.json` (51)
 

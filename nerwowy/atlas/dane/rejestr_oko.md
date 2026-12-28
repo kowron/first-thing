@@ -2,7 +2,7 @@
 
 270 struktur z pełnym wpisem – to samo co w `rejestr_oko.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_oko.json` (tryb Zmysły). Na końcu odsyłacze (82): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -113,14 +113,14 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
             - warstwa splotowata wewnętrzna siatkówki – *stratum plexiforme internum* · s. 532 · p4 · S · warstwa 7 · `warstwa-splotowata-wewnetrzna-siatkowki`
             - warstwa zwojowa siatkówki – *stratum ganglionare* · s. 533 · p4 · S · warstwa 8 · `warstwa-zwojowa-siatkowki`
               - komórki wzrokowo-zwojowe – *neurocytus ganglionaris* · s. 534 · p4 · S · czuciowe · `komorki-wzrokowo-zwojowe`
-            - warstwa włókien nerwowych siatkówki – *stratum neurofibrarum* · s. 534 · p4 · S · warstwa 9 · `warstwa-wlokien-nerwowych-siatkowki`
+            - warstwa włókien nerwowych siatkówki – *stratum neurofibrarum* · s. 534 · p4 · 3D+S · warstwa 9 · miejsce · `warstwa-wlokien-nerwowych-siatkowki`
             - warstwa graniczna wewnętrzna siatkówki – *stratum limitans internum* · s. 534 · p4 · S · warstwa 10 · `warstwa-graniczna-wewnetrzna-siatkowki`
           - tarcza nerwu wzrokowego – *discus nervi optici* · s. 526 · p3 · 3D+S · bryła jest · `tarcza-nerwu-wzrokowego`
             - wgłębienie tarczy nerwu wzrokowego – *excavatio disci nervi optici* · s. 526 · p4 · 3D+S · miejsce · `wglebienie-tarczy-nerwu-wzrokowego`
             - plamka ślepa · s. 535 · p4 · S · `plamka-slepa`
           - plamka żółta – *macula lutea* · s. 526 · p3 · 3D+S · bryła jest · `plamka-zolta`
             - dołek środkowy – *fovea centralis* · s. 526 · p3 · 3D+S · bryła jest · `dolek-srodkowy`
-              - dołeczek – *foveola* · s. 538 · p4 · S · `doleczek`
+              - dołeczek – *foveola* · s. 538 · p4 · 3D+S · miejsce · `doleczek`
         - część ślepa siatkówki – *pars ceca retinae* · s. 525 · p3 · 3D+S · nazwa zbiorcza · `czesc-slepa-siatkowki`
           - część rzęskowa siatkówki – *pars ciliaris retinae* · s. 521 · p3 · 3D+S · warstwa 5 · bryły brak · `czesc-rzeskowa-siatkowki`
           - część tęczówkowa siatkówki – *pars iridica retinae* · s. 524 · p3 · 3D+S · bryły brak · `czesc-teczowkowa-siatkowki`
@@ -169,12 +169,12 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - żyła środkowa siatkówki – *vena centralis retinae* · s. 536 · p3 · 3D+S · bryła jest · `zyla-srodkowa-siatkowki`
   - tętnica oczna – *arteria ophthalmica* · t. V (dawne wydanie), s. 269 · p3 · 3D+S · bryła jest · `tetnica-oczna`
     - tętnica środkowa siatkówki – *arteria centralis retinae* · s. 536 · p3 · 3D+S · bryła jest · `tetnica-srodkowa-siatkowki`
-      - tętniczka skroniowa siatkówki górna – *arteriola temporalis retinae superior* · s. 536 · p4 · 3D+S · bryła jest · `tetniczka-skroniowa-siatkowki-gorna`
-        - tętniczka górna plamki – *arteriola macularis superior* · s. 536 · p4 · 3D+S · bryła częściowa · `tetniczka-gorna-plamki`
-      - tętniczka skroniowa siatkówki dolna – *arteriola temporalis retinae inferior* · s. 536 · p4 · 3D+S · bryła jest · `tetniczka-skroniowa-siatkowki-dolna`
-        - tętniczka dolna plamki – *arteriola macularis inferior* · s. 536 · p4 · 3D+S · bryła częściowa · `tetniczka-dolna-plamki`
-      - tętniczka nosowa siatkówki górna – *arteriola nasalis retinae superior* · s. 536 · p4 · 3D+S · bryła jest · `tetniczka-nosowa-siatkowki-gorna`
-      - tętniczka nosowa siatkówki dolna – *arteriola nasalis retinae inferior* · s. 536 · p4 · 3D+S · bryła jest · `tetniczka-nosowa-siatkowki-dolna`
+      - tętniczka skroniowa siatkówki górna – *arteriola temporalis retinae superior* · s. 536 · p4 · 3D · bryła jest · `tetniczka-skroniowa-siatkowki-gorna`
+        - tętniczka górna plamki – *arteriola macularis superior* · s. 536 · p4 · 3D · bryła częściowa · `tetniczka-gorna-plamki`
+      - tętniczka skroniowa siatkówki dolna – *arteriola temporalis retinae inferior* · s. 536 · p4 · 3D · bryła jest · `tetniczka-skroniowa-siatkowki-dolna`
+        - tętniczka dolna plamki – *arteriola macularis inferior* · s. 536 · p4 · 3D · bryła częściowa · `tetniczka-dolna-plamki`
+      - tętniczka nosowa siatkówki górna – *arteriola nasalis retinae superior* · s. 536 · p4 · 3D · bryła jest · `tetniczka-nosowa-siatkowki-gorna`
+      - tętniczka nosowa siatkówki dolna – *arteriola nasalis retinae inferior* · s. 536 · p4 · 3D · bryła jest · `tetniczka-nosowa-siatkowki-dolna`
     - tętnice rzęskowe tylne krótkie – *arteriae ciliares posteriores breves* · s. 555 · p4 · 3D+S · ×1 · bryła jest · `tetnice-rzeskowe-tylne-krotkie`
       - koło naczyniowe nerwu wzrokowego – *circulus vasculosus nervi optici* · s. 536 · p4 · 3D+S · bryły brak · `kolo-naczyniowe-nerwu-wzrokowego`
     - tętnice rzęskowe tylne długie – *arteriae ciliares posteriores longae* · s. 555 · p4 · 3D+S · ×2 · bryła jest · `tetnice-rzeskowe-tylne-dlugie`
@@ -212,19 +212,19 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - szpara powiek – *rima palpebrarum* · s. 558 · p4 · 3D+S · miejsce · `szpara-powiek`
     - kąt oka przyśrodkowy – *angulus oculi medialis* · s. 558 · p3 · 3D+S · miejsce · `kat-oka-przysrodkowy`
       - jeziorko łzowe – *lacus lacrimalis* · s. 558 · p3 · 3D+S · bryła jest · `jeziorko-lzowe`
-      - mięsko łzowe – *caruncula lacrimalis* · s. 558 · p3 · 3D+S · bryły brak · `miesko-lzowe`
+      - mięsko łzowe – *caruncula lacrimalis* · s. 558 · p3 · 3D · bryły brak · `miesko-lzowe`
     - kąt oka boczny – *angulus oculi lateralis* · s. 558 · p4 · 3D+S · miejsce · `kat-oka-boczny`
     - spoidło powiek przyśrodkowe – *commissura palpebrarum medialis* · s. 558 · p4 · 3D+S · miejsce · `spoidlo-powiek-przysrodkowe`
     - spoidło powiek boczne – *commissura palpebrarum lateralis* · s. 558 · p4 · 3D+S · miejsce · `spoidlo-powiek-boczne`
     - powierzchnia przednia powiek – *facies anterior palpebrarum* · s. 558 · p4 · S · `powierzchnia-przednia-powiek`
     - powierzchnia tylna powiek – *facies posterior palpebrarum* · s. 558 · p4 · S · `powierzchnia-tylna-powiek`
-    - brzeg wolny powieki · s. 558 · p4 · S · `brzeg-wolny-powieki`
+    - brzeg wolny powieki · s. 558 · p4 · 3D+S · miejsce · `brzeg-wolny-powieki`
       - krawędzie przednie powiek – *limbi palpebrales anteriores* · s. 559 · p4 · S · `krawedzie-przednie-powiek`
         - rzęsy – *cilia* · s. 559 · p4 · S · ×2 · `rzesy`
         - gruczoły łojowe rzęs · s. 559 · p4 · S · `gruczoly-lojowe-rzes`
       - krawędzie tylne powiek – *limbi palpebrales posteriores* · s. 559 · p4 · S · `krawedzie-tylne-powiek`
-      - brodawka łzowa – *papilla lacrimalis* · s. 558 · p4 · S · ×2 · `brodawka-lzowa`
-        - punkt łzowy – *punctum lacrimale* · s. 558 · p4 · S · ×2 · `punkt-lzowy`
+      - brodawka łzowa – *papilla lacrimalis* · s. 558 · p4 · 3D+S · ×2 · miejsce · `brodawka-lzowa`
+        - punkt łzowy – *punctum lacrimale* · s. 558 · p4 · 3D+S · ×2 · miejsce · `punkt-lzowy`
     - skóra powiek · s. 559 · p4 · S · warstwa 1 · `skora-powiek`
     - mięsień okrężny oka – *musculus orbicularis oculi* · s. 559 · p3 · 3D+S · warstwa 2 · ruchowe · bryły brak · `miesien-okrezny-oka`
       - część powiekowa mięśnia okrężnego oka · s. 559 · p4 · S · `czesc-powiekowa-miesnia-okreznego-oka`
@@ -235,8 +235,8 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - tarczka dolna – *tarsus inferior* · s. 559 · p3 · 3D+S · bryła jest · `tarczka-dolna`
       - gruczoły tarczkowe – *glandulae tarsales* · s. 560 · p4 · 3D+S · ×2 · bryły brak · `gruczoly-tarczkowe`
       - więzadło powiekowe przyśrodkowe – *ligamentum palpebrale mediale* · s. 559 · p3 · 3D+S · bryły brak · `wiezadlo-powiekowe-przysrodkowe`
-      - więzadło powiekowe boczne – *ligamentum palpebrale laterale* · s. 559 · p3 · 3D+S · bryły brak · `wiezadlo-powiekowe-boczne`
-    - mięśnie tarczkowe · s. 560 · p4 · 3D+S · nazwa zbiorcza · `miesnie-tarczkowe`
+      - więzadło powiekowe boczne – *ligamentum palpebrale laterale* · s. 559 · p3 · 3D · bryły brak · `wiezadlo-powiekowe-boczne`
+    - mięśnie tarczkowe · s. 560 · p4 · 3D · nazwa zbiorcza · `miesnie-tarczkowe`
       - mięsień tarczkowy górny – *musculus tarsalis superior* · s. 560 · p4 · 3D+S · współczulne · bryły brak · `miesien-tarczkowy-gorny`
       - mięsień tarczkowy dolny – *musculus tarsalis inferior* · s. 560 · p4 · 3D+S · współczulne · bryły brak · `miesien-tarczkowy-dolny`
   - spojówka – *conjunctiva* · s. 560 · p3 · 3D+S · warstwa 4 · czuciowe · nazwa zbiorcza · `spojowka`
@@ -257,7 +257,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - przewodziki odprowadzające gruczołu łzowego – *ductuli excretorii glandulae lacrimalis* · s. 566 · p4 · 3D+S · ×1 · bryły brak · `przewodziki-odprowadzajace-gruczolu-lzowego`
     - gruczoły łzowe dodatkowe – *glandulae lacrimales accessoriae* · s. 563 · p4 · S · ×2 · `gruczoly-lzowe-dodatkowe`
     - łzy – *lacrimae* · s. 566 · p4 · S · `lzy`
-    - korytko łzowe – *rivus lacrimalis* · s. 566 · p4 · S · `korytko-lzowe`
+    - korytko łzowe – *rivus lacrimalis* · s. 566 · p4 · 3D+S · bryły brak · `korytko-lzowe`
     - kanaliki łzowe – *canaliculi lacrimales* · s. 567 · p3 · 3D+S · ×2 · bryła jest · `kanaliki-lzowe`
       - bańka kanalika łzowego – *ampulla canaliculi lacrimalis* · s. 567 · p4 · 3D+S · bryła jest · `banka-kanalika-lzowego`
     - woreczek łzowy – *saccus lacrimalis* · s. 567 · p2 · 3D+S · czuciowe · bryła jest · `woreczek-lzowy`
@@ -266,15 +266,15 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - fałd łzowy – *plica lacrimalis* · s. 567 · p4 · S · `fald-lzowy`
       - przewód nosowy dolny · s. 567 · p4 · 3D+S · miejsce · `przewod-nosowy-dolny`
   - mięśnie gałki ocznej · s. 568 · p2 · 3D+S · nazwa zbiorcza · `miesnie-galki-ocznej`
-    - mięśnie proste gałki ocznej · s. 568 · p2 · 3D+S · nazwa zbiorcza · `miesnie-proste-galki-ocznej`
+    - mięśnie proste gałki ocznej · s. 568 · p2 · 3D · nazwa zbiorcza · `miesnie-proste-galki-ocznej`
       - mięsień prosty przyśrodkowy – *musculus rectus medialis* · s. 569 · p2 · 3D+S · ruchowe · bryła jest · `miesien-prosty-przysrodkowy`
       - mięsień prosty boczny – *musculus rectus lateralis* · s. 569 · p2 · 3D+S · ruchowe · bryła jest · `miesien-prosty-boczny`
       - mięsień prosty górny – *musculus rectus superior* · s. 569 · p2 · 3D+S · ruchowe · bryła jest · `miesien-prosty-gorny`
       - mięsień prosty dolny – *musculus rectus inferior* · s. 569 · p2 · 3D+S · ruchowe · bryła jest · `miesien-prosty-dolny`
-    - mięśnie skośne gałki ocznej · s. 568 · p2 · 3D+S · nazwa zbiorcza · `miesnie-skosne-galki-ocznej`
+    - mięśnie skośne gałki ocznej · s. 568 · p2 · 3D · nazwa zbiorcza · `miesnie-skosne-galki-ocznej`
       - mięsień skośny górny – *musculus obliquus superior* · s. 570 · p2 · 3D+S · ruchowe · bryła jest · `miesien-skosny-gorny`
         - bloczek – *trochlea* · s. 570 · p3 · 3D+S · bryła jest · `bloczek`
-          - pochewka maziowa bloczkowa – *vagina synovialis trochlearis* · s. 570 · p4 · S · `pochewka-maziowa-bloczkowa`
+          - pochewka maziowa bloczkowa – *vagina synovialis trochlearis* · s. 570 · p4 · 3D · bryły brak · `pochewka-maziowa-bloczkowa`
       - mięsień skośny dolny – *musculus obliquus inferior* · s. 570 · p2 · 3D+S · ruchowe · bryła jest · `miesien-skosny-dolny`
     - lejek mięśniowy · s. 568 · p4 · 3D+S · miejsce · `lejek-miesniowy`
   - powięzie oczodołu · s. 507 · p4 · S · nazwa zbiorcza · `powiezie-oczodolu`

@@ -1,8 +1,8 @@
 # Rejestr struktur: móżdżek i komora czwarta
 
-141 struktur z pełnym wpisem – to samo co w `rejestr_mozdzek.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_mozdzek.json`. Na końcu odsyłacze (60): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
+141 struktur z pełnym wpisem – to samo co w `rejestr_mozdzek.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_mozdzek.json`. Na końcu odsyłacze (57): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -25,15 +25,15 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 - móżdżek – *cerebellum* · s. 195 · p1 · 3D+S · nazwa zbiorcza · `mozdzek`
   - powierzchnia górna móżdżku – *facies superior cerebelli* · s. 195 · p4 · 3D+S · miejsce · `powierzchnia-gorna-mozdzku`
   - powierzchnia dolna móżdżku – *facies inferior cerebelli* · s. 196 · p4 · 3D+S · miejsce · `powierzchnia-dolna-mozdzku`
-  - brzeg przedni móżdżku – *margo anterior cerebelli* · s. 195 · p4 · 3D+S · miejsce · `brzeg-przedni-mozdzku`
-  - brzeg tylny móżdżku – *margo posterior cerebelli* · s. 195 · p4 · 3D+S · miejsce · `brzeg-tylny-mozdzku`
-  - kąty boczne móżdżku – *anguli laterales cerebelli* · s. 195 · p4 · 3D+S · miejsce · `katy-boczne-mozdzku`
+  - brzeg przedni móżdżku – *margo anterior cerebelli* · s. 195 · p4 · 3D · miejsce · `brzeg-przedni-mozdzku`
+  - brzeg tylny móżdżku – *margo posterior cerebelli* · s. 195 · p4 · 3D · miejsce · `brzeg-tylny-mozdzku`
+  - kąty boczne móżdżku – *anguli laterales cerebelli* · s. 195 · p4 · 3D · miejsce · `katy-boczne-mozdzku`
   - wcięcie przednie móżdżku – *incisura cerebelli anterior* · s. 195 · p3 · 3D+S · miejsce · `wciecie-przednie-mozdzku`
   - wcięcie tylne móżdżku – *incisura cerebelli posterior* · s. 195 · p3 · 3D+S · miejsce · `wciecie-tylne-mozdzku`
   - dolinka móżdżku – *vallecula cerebelli* · s. 196 · p3 · 3D+S · miejsce · `dolinka-mozdzku`
-  - bruzda przypośrodkowa – *sulcus paramedianus* · s. 196 · p4 · 3D+S · miejsce · `bruzda-przyposrodkowa`
+  - bruzda przypośrodkowa – *sulcus paramedianus* · s. 196 · p4 · 3D · miejsce · `bruzda-przyposrodkowa`
   - zakręty móżdżku – *folia cerebelli* · s. 196 · p4 · 3D+S · miejsce · `zakrety-mozdzku`
-  - płaciki móżdżku – *lobuli cerebelli* · s. 197 · p4 · S · nazwa zbiorcza · `placiki-mozdzku`
+  - płaciki móżdżku – *lobuli cerebelli* · s. 197 · p4 · 3D · nazwa zbiorcza · `placiki-mozdzku`
   - płat grudkowo-kłaczkowy – *lobus nodulofloccularis* · s. 202 · p3 · 3D+S · nazwa zbiorcza · `plat-grudkowo-klaczkowy`
   - móżdżek dawny – *archicerebellum* · s. 204 · p4 · S · nazwa zbiorcza · `mozdzek-dawny`
   - móżdżek stary – *paleocerebellum* · s. 204 · p4 · S · nazwa zbiorcza · `mozdzek-stary`
@@ -59,30 +59,30 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 ### półkule móżdżku
 
 - półkule móżdżku – *hemispheria cerebelli* · s. 196 · p2 · 3D+S · nazwa zbiorcza · `polkule-mozdzku`
-  - przewiązka języczka – *vinculum lingulae* · s. 200 · p3 · 3D+S · bryły brak · `przewiazka-jezyczka`
-  - skrzydło płacika środkowego – *ala lobuli centralis* · s. 200 · p3 · 3D+S · bryła częściowa · `skrzydlo-placika-srodkowego`
-  - płacik czworoboczny – *lobulus quadrangularis* · s. 200 · p3 · 3D+S · bryła częściowa · `placik-czworoboczny`
+  - przewiązka języczka – *vinculum lingulae* · s. 200 · p3 · 3D · bryły brak · `przewiazka-jezyczka`
+  - skrzydło płacika środkowego – *ala lobuli centralis* · s. 200 · p3 · 3D · bryła częściowa · `skrzydlo-placika-srodkowego`
+  - płacik czworoboczny – *lobulus quadrangularis* · s. 200 · p3 · 3D · bryła częściowa · `placik-czworoboczny`
   - płacik prosty – *lobulus simplex* · s. 200 · p3 · 3D+S · bryła częściowa · `placik-prosty`
-  - płacik półksiężycowaty górny – *lobulus semilunaris superior* · s. 200 · p3 · 3D+S · bryła częściowa · `placik-polksiezycowaty-gorny`
-  - płacik półksiężycowaty dolny – *lobulus semilunaris inferior* · s. 200 · p3 · 3D+S · bryła częściowa · `placik-polksiezycowaty-dolny`
-  - płacik smukły – *lobulus gracilis* · s. 202 · p3 · 3D+S · bryła częściowa · `placik-smukly`
-  - płacik dwubrzuścowy – *lobulus biventer* · s. 200 · p3 · 3D+S · bryła częściowa · `placik-dwubrzuscowy`
+  - płacik półksiężycowaty górny – *lobulus semilunaris superior* · s. 200 · p3 · 3D · bryła częściowa · `placik-polksiezycowaty-gorny`
+  - płacik półksiężycowaty dolny – *lobulus semilunaris inferior* · s. 200 · p3 · 3D · bryła częściowa · `placik-polksiezycowaty-dolny`
+  - płacik smukły – *lobulus gracilis* · s. 202 · p3 · 3D · bryła częściowa · `placik-smukly`
+  - płacik dwubrzuścowy – *lobulus biventer* · s. 200 · p3 · 3D · bryła częściowa · `placik-dwubrzuscowy`
   - migdałek móżdżku – *tonsilla cerebelli* · s. 200 · p3 · 3D+S · bryła częściowa · `migdalek-mozdzku`
   - kłaczek – *flocculus* · s. 200 · p3 · 3D+S · bryła częściowa · `klaczek`
-    - konar kłaczka – *pedunculus flocculi* · s. 202 · p4 · 3D+S · bryła częściowa · `konar-klaczka`
-    - kłaczek dodatkowy – *flocculus accessorius* · s. 202 · p4 · S · `klaczek-dodatkowy`
+    - konar kłaczka – *pedunculus flocculi* · s. 202 · p4 · 3D · bryła częściowa · `konar-klaczka`
+    - kłaczek dodatkowy – *flocculus accessorius* · s. 202 · p4 · 3D · miejsce · `klaczek-dodatkowy`
 
 ### szczeliny móżdżku
 
-- szczeliny móżdżku – *fissurae cerebelli* · s. 196 · p3 · 3D+S · nazwa zbiorcza · `szczeliny-mozdzku`
+- szczeliny móżdżku – *fissurae cerebelli* · s. 196 · p3 · 3D · nazwa zbiorcza · `szczeliny-mozdzku`
   - szczelina przedśrodkowa – *fissura precentralis* · s. 198 · p4 · 3D+S · miejsce · `szczelina-przedsrodkowa`
   - szczelina zaśrodkowa – *fissura postcentralis* · s. 198 · p4 · 3D+S · miejsce · `szczelina-zasrodkowa`
   - szczelina pierwsza – *fissura prima* · s. 198 · p3 · 3D+S · miejsce · `szczelina-pierwsza`
-  - szczelina górna tylna – *fissura superior posterior* · s. 201 · p4 · 3D+S · miejsce · `szczelina-gorna-tylna`
+  - szczelina górna tylna – *fissura superior posterior* · s. 201 · p4 · 3D · miejsce · `szczelina-gorna-tylna`
   - szczelina pozioma móżdżku – *fissura horizontalis cerebelli* · s. 200 · p3 · 3D+S · miejsce · `szczelina-pozioma-mozdzku`
-  - szczelina dolna tylna – *fissura inferior posterior* · s. 202 · p4 · 3D+S · miejsce · `szczelina-dolna-tylna`
-  - szczelina dolna przednia – *fissura inferior anterior* · s. 202 · p4 · 3D+S · miejsce · `szczelina-dolna-przednia`
-  - szczelina zamigdałkowa – *fissura retrotonsillaris* · s. 202 · p4 · 3D+S · miejsce · `szczelina-zamigdalkowa`
+  - szczelina dolna tylna – *fissura inferior posterior* · s. 202 · p4 · 3D · miejsce · `szczelina-dolna-tylna`
+  - szczelina dolna przednia – *fissura inferior anterior* · s. 202 · p4 · 3D · miejsce · `szczelina-dolna-przednia`
+  - szczelina zamigdałkowa – *fissura retrotonsillaris* · s. 202 · p4 · 3D · miejsce · `szczelina-zamigdalkowa`
   - szczelina zapiramidowa – *fissura postpyramidalis* · s. 199 · p4 · 3D+S · miejsce · `szczelina-zapiramidowa`
   - szczelina druga – *fissura secunda* · s. 199 · p4 · 3D+S · miejsce · `szczelina-druga`
   - szczelina tylno-boczna – *fissura posterolateralis* · s. 199 · p3 · 3D+S · miejsce · `szczelina-tylno-boczna`
@@ -92,7 +92,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 - trzon móżdżku – *corpus cerebelli* · s. 202 · p3 · 3D+S · nazwa zbiorcza · `trzon-mozdzku`
   - płat przedni móżdżku – *lobus anterior cerebelli* · s. 202 · p3 · 3D+S · nazwa zbiorcza · `plat-przedni-mozdzku`
   - płat środkowy móżdżku – *lobus medius cerebelli* · s. 202 · p3 · 3D+S · nazwa zbiorcza · `plat-srodkowy-mozdzku`
-    - płacik złożony – *lobulus complicatus* · s. 203 · p4 · S · nazwa zbiorcza · `placik-zlozony`
+    - płacik złożony – *lobulus complicatus* · s. 203 · p4 · 3D · nazwa zbiorcza · `placik-zlozony`
   - płat tylny móżdżku – *lobus posterior cerebelli* · s. 202 · p3 · 3D+S · nazwa zbiorcza · `plat-tylny-mozdzku`
 
 ### kora móżdżku
@@ -115,8 +115,8 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - pas przyśrodkowy móżdżku · s. 223 · p4 · 3D+S · bryła częściowa · `pas-przysrodkowy-mozdzku`
   - pas pośredni móżdżku · s. 223 · p4 · 3D+S · bryła częściowa · `pas-posredni-mozdzku`
   - pas boczny móżdżku · s. 223 · p4 · 3D+S · bryła częściowa · `pas-boczny-mozdzku`
-  - pole czucia somatycznego I móżdżku – *area I* · s. 223 · p4 · S · `pole-czucia-somatycznego-i-mozdzku`
-  - pole czucia somatycznego II móżdżku – *area II* · s. 223 · p4 · S · `pole-czucia-somatycznego-ii-mozdzku`
+  - pole czucia somatycznego I móżdżku – *area I* · s. 223 · p4 · 3D · miejsce · `pole-czucia-somatycznego-i-mozdzku`
+  - pole czucia somatycznego II móżdżku – *area II* · s. 223 · p4 · 3D · miejsce · `pole-czucia-somatycznego-ii-mozdzku`
 
 ### ciało rdzenne
 
@@ -180,17 +180,17 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - zasłona rdzeniowa górna – *velum medullare superius* · s. 227 · p3 · 3D+S · bryła częściowa · `zaslona-rdzeniowa-gorna`
         - wędzidełko zasłony rdzeniowej górnej – *frenulum veli medullaris superioris* · s. 227 · p4 · 3D+S · bryły brak · `wedzidelko-zaslony-rdzeniowej-gornej`
     - część dolna stropu komory czwartej · s. 227 · p3 · 3D+S · nazwa zbiorcza · `czesc-dolna-stropu-komory-czwartej`
-      - zasłona rdzeniowa dolna – *velum medullare inferius* · s. 227 · p3 · 3D+S · bryły brak · `zaslona-rdzeniowa-dolna`
+      - zasłona rdzeniowa dolna – *velum medullare inferius* · s. 227 · p3 · 3D · bryły brak · `zaslona-rdzeniowa-dolna`
       - tkanka naczyniówkowa komory czwartej – *tela choroidea ventriculi quarti* · s. 227 · p3 · 3D+S · bryły brak · `tkanka-naczyniowkowa-komory-czwartej`
         - taśma komory czwartej – *tenia ventriculi quarti* · s. 228 · p4 · 3D+S · miejsce · `tasma-komory-czwartej`
     - wierzch – *fastigium* · s. 226 · p3 · 3D+S · miejsce · `wierzch`
   - splot naczyniówkowy komory czwartej – *plexus choroideus ventriculi quarti* · s. 228 · p3 · 3D+S · bryły brak · `splot-naczyniowkowy-komory-czwartej`
-    - koszyczek Bochdaleka · s. 228 · p4 · 3D+S · bryły brak · `koszyczek-bochdaleka`
-  - zachyłki komory czwartej · s. 228 · p3 · 3D+S · nazwa zbiorcza · `zachylki-komory-czwartej`
-    - zachyłek boczny komory czwartej – *recessus lateralis ventriculi quarti* · s. 228 · p3 · 3D+S · bryła częściowa · `zachylek-boczny-komory-czwartej`
+    - koszyczek Bochdaleka · s. 228 · p4 · 3D · bryły brak · `koszyczek-bochdaleka`
+  - zachyłki komory czwartej · s. 228 · p3 · 3D · nazwa zbiorcza · `zachylki-komory-czwartej`
+    - zachyłek boczny komory czwartej – *recessus lateralis ventriculi quarti* · s. 228 · p3 · 3D · bryła częściowa · `zachylek-boczny-komory-czwartej`
     - zachyłek wierzchu – *recessus fastigii* · s. 228 · p3 · 3D+S · bryła częściowa · `zachylek-wierzchu`
-    - komora Arancjusza · s. 229 · p4 · S · `komora-arancjusza`
-    - zachyłek pozazasuwkowy · s. 229 · p4 · S · `zachylek-pozazasuwkowy`
+    - komora Arancjusza · s. 229 · p4 · 3D · miejsce · `komora-arancjusza`
+    - zachyłek pozazasuwkowy · s. 229 · p4 · 3D · miejsce · `zachylek-pozazasuwkowy`
   - otwór pośrodkowy komory czwartej – *apertura mediana ventriculi quarti* · s. 228 · p3 · 3D+S · miejsce · `otwor-posrodkowy-komory-czwartej`
   - otwory boczne komory czwartej – *aperturae laterales ventriculi quarti* · s. 228 · p3 · 3D+S · miejsce · `otwory-boczne-komory-czwartej`
 
@@ -207,14 +207,12 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - zwój przedsionkowy – *ganglion vestibulare* · t. V, s. 170 · `zwoj-przedsionkowy`
 - otwór wielki · t. V, s. 238 · `otwor-wielki`
 
-### pień mózgu: `rejestr_pien.json` (32)
+### pień mózgu: `rejestr_pien.json` (30)
 
 - jądro pasma samotnego – *nucleus tractus solitarii* · t. IV, s. 177 · `jadro-pasma-samotnego`
 - most – *pons* · t. IV, s. 137 · `most`
 - rdzeń przedłużony – *medulla oblongata* · t. IV, s. 137 · `rdzen-przedluzony`
 - konar dolny móżdżku – *pedunculus cerebellaris inferior* · t. IV, s. 141 · `konar-dolny-mozdzku`
-- pęczek klinowaty – *fasciculus cuneatus* · t. IV, s. 141 · `peczek-klinowaty`
-- pęczek smukły – *fasciculus gracilis* · t. IV, s. 141 · `peczek-smukly`
 - konar środkowy móżdżku – *pedunculus cerebellaris medius* · t. IV, s. 142 · `konar-srodkowy-mozdzku`
 - dół równoległoboczny – *fossa rhomboidea* · t. IV, s. 143 · `dol-rownolegloboczny`
 - kanał środkowy rdzenia przedłużonego – *canalis centralis medullae oblongatae* · t. IV, s. 143 · `kanal-srodkowy-rdzenia-przedluzonego`
@@ -271,7 +269,6 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - opona miękka mózgowia – *pia mater encephali* · t. IV, s. 470 · `opona-miekka-mozgowia`
 - blaszka naczyniówkowo-nabłonkowa – *lamina choroidea epithelialis* · t. IV, s. 471 · `blaszka-naczyniowkowo-nablonkowa`
 
-### rdzeń kręgowy i pojęcia ogólne: `rejestr_rdzen.json` (2)
+### rdzeń kręgowy i pojęcia ogólne: `rejestr_rdzen.json` (1)
 
 - rdzeń kręgowy – *medulla spinalis* · t. IV, s. 58 · `rdzen-kregowy`
-- sznur tylny – *funiculus posterior* · t. IV, s. 64 · `sznur-tylny`

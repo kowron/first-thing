@@ -2,7 +2,7 @@
 
 178 struktur z pełnym wpisem – to samo co w `rejestr_miedzymozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_miedzymozgowie.json`. Na końcu odsyłacze (133): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -24,13 +24,13 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 ### wzgórze
 
 - wzgórze – *thalamus* · s. 260 · p2 · 3D+S · bryła jest · `wzgorze`
-  - biegun przedni wzgórza · s. 265 · p4 · 3D+S · miejsce · `biegun-przedni-wzgorza`
-  - biegun tylny wzgórza · s. 265 · p4 · 3D+S · miejsce · `biegun-tylny-wzgorza`
-  - powierzchnia górna wzgórza · s. 272 · p4 · S · `powierzchnia-gorna-wzgorza`
-  - powierzchnia przyśrodkowa wzgórza · s. 272 · p4 · S · `powierzchnia-przysrodkowa-wzgorza`
-  - powierzchnia dolna wzgórza · s. 272 · p4 · S · `powierzchnia-dolna-wzgorza`
-  - powierzchnia boczna wzgórza · s. 272 · p4 · S · `powierzchnia-boczna-wzgorza`
-  - guzek przedni wzgórza – *tuberculum anterius thalami* · s. 266 · p3 · 3D+S · bryła częściowa · `guzek-przedni-wzgorza`
+  - biegun przedni wzgórza · s. 265 · p4 · 3D · miejsce · `biegun-przedni-wzgorza`
+  - biegun tylny wzgórza · s. 265 · p4 · 3D · miejsce · `biegun-tylny-wzgorza`
+  - powierzchnia górna wzgórza · s. 272 · p4 · 3D · miejsce · `powierzchnia-gorna-wzgorza`
+  - powierzchnia przyśrodkowa wzgórza · s. 272 · p4 · 3D · miejsce · `powierzchnia-przysrodkowa-wzgorza`
+  - powierzchnia dolna wzgórza · s. 272 · p4 · 3D · miejsce · `powierzchnia-dolna-wzgorza`
+  - powierzchnia boczna wzgórza · s. 272 · p4 · 3D · miejsce · `powierzchnia-boczna-wzgorza`
+  - guzek przedni wzgórza – *tuberculum anterius thalami* · s. 266 · p3 · 3D · bryła częściowa · `guzek-przedni-wzgorza`
   - poduszka wzgórza – *pulvinar* · s. 266 · p3 · 3D+S · bryła częściowa · `poduszka-wzgorza`
   - prążek rdzenny wzgórza – *stria medullaris thalami* · s. 266 · p3 · 3D+S · bryła jest · `prazek-rdzenny-wzgorza`
     - taśma wzgórza – *tenia thalami* · s. 266 · p4 · 3D+S · miejsce · `tasma-wzgorza`
@@ -47,7 +47,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - jądra przednie wzgórza – *nuclei anteriores thalami* · s. 274 · p3 · 3D+S · nazwa zbiorcza · `jadra-przednie-wzgorza`
     - jądro przednio-brzuszne – *nucleus anteroventralis* · s. 275 · p4 · 3D+S · bryła częściowa · `jadro-przednio-brzuszne`
     - jądro przednio-grzbietowe – *nucleus anterodorsalis* · s. 275 · p4 · 3D+S · bryła częściowa · `jadro-przednio-grzbietowe`
-    - jądro przednio-przyśrodkowe wzgórza – *nucleus anteromedialis thalami* · s. 276 · p4 · S · `jadro-przednio-przysrodkowe-wzgorza`
+    - jądro przednio-przyśrodkowe wzgórza – *nucleus anteromedialis thalami* · s. 276 · p4 · 3D · bryły brak · `jadro-przednio-przysrodkowe-wzgorza`
   - jądro przyśrodkowe wzgórza – *nucleus medialis thalami* · s. 274 · p3 · 3D+S · bryła jest · `jadro-przysrodkowe-wzgorza`
   - jądra boczne wzgórza – *nuclei laterales thalami* · s. 274 · p3 · 3D+S · nazwa zbiorcza · `jadra-boczne-wzgorza`
     - jądra brzuszne wzgórza – *nuclei ventrales thalami* · s. 277 · p3 · 3D+S · nazwa zbiorcza · `jadra-brzuszne-wzgorza`
@@ -64,7 +64,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - jądro poduszki przyśrodkowe – *nucleus pulvinaris medialis* · s. 280 · p4 · 3D+S · bryła częściowa · `jadro-poduszki-przysrodkowe`
       - jądro poduszki boczne – *nucleus pulvinaris lateralis* · s. 280 · p4 · 3D+S · bryła częściowa · `jadro-poduszki-boczne`
       - jądro poduszki przednie – *nucleus pulvinaris anterior* · s. 280 · p4 · 3D+S · bryła częściowa · `jadro-poduszki-przednie`
-  - jądro nadkolankowe – *nucleus suprageniculatus* · s. 280 · p4 · S · `jadro-nadkolankowe`
+  - jądro nadkolankowe – *nucleus suprageniculatus* · s. 280 · p4 · 3D+S · bryły brak · `jadro-nadkolankowe`
   - istota szara środkowa wzgórza – *substantia grisea centralis thalami* · s. 282 · p4 · S · nazwa zbiorcza · `istota-szara-srodkowa-wzgorza`
   - jądra pośrodkowe wzgórza – *nuclei mediani thalami* · s. 282 · p4 · 3D+S · nazwa zbiorcza · `jadra-posrodkowe-wzgorza`
     - jądro przytaśmowe – *nucleus paratenialis* · s. 282 · p4 · S · `jadro-przytasmowe`
@@ -77,22 +77,22 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - konar wzgórza przedni – *pedunculus thalami anterior* · s. 283 · p4 · 3D+S · bryły brak · `konar-wzgorza-przedni`
     - konar wzgórza górny – *pedunculus thalami superior* · s. 283 · p4 · 3D+S · ruchowe, czuciowe · bryły brak · `konar-wzgorza-gorny`
     - konar wzgórza tylny – *pedunculus thalami posterior* · s. 283 · p4 · 3D+S · bryły brak · `konar-wzgorza-tylny`
-    - konar wzgórza dolny – *pedunculus thalami inferior* · s. 283 · p4 · 3D+S · bryły brak · `konar-wzgorza-dolny`
+    - konar wzgórza dolny – *pedunculus thalami inferior* · s. 283 · p4 · 3D · bryły brak · `konar-wzgorza-dolny`
 
 ### nadwzgórze
 
 - nadwzgórze – *epithalamus* · s. 260 · p2 · 3D+S · nazwa zbiorcza · `nadwzgorze`
   - trójkąt uzdeczki – *trigonum habenulae* · s. 267 · p3 · 3D+S · miejsce · `trojkat-uzdeczki`
-    - guzek uzdeczki – *tuberculum habenulae* · s. 267 · p4 · S · `guzek-uzdeczki`
-    - bruzda uzdeczki – *sulcus habenulae* · s. 267 · p4 · 3D+S · miejsce · `bruzda-uzdeczki`
-    - bruzda podszyszynkowa – *sulcus subpinealis* · s. 267 · p4 · 3D+S · miejsce · `bruzda-podszyszynkowa`
+    - guzek uzdeczki – *tuberculum habenulae* · s. 267 · p4 · 3D · miejsce · `guzek-uzdeczki`
+    - bruzda uzdeczki – *sulcus habenulae* · s. 267 · p4 · 3D · miejsce · `bruzda-uzdeczki`
+    - bruzda podszyszynkowa – *sulcus subpinealis* · s. 267 · p4 · 3D · miejsce · `bruzda-podszyszynkowa`
     - jądra uzdeczki – *nuclei habenulae* · s. 285 · p3 · 3D+S · nazwa zbiorcza · `jadra-uzdeczki`
       - jądro uzdeczki przyśrodkowe – *nucleus habenulae medialis* · s. 285 · p4 · 3D+S · bryła częściowa · `jadro-uzdeczki-przysrodkowe`
       - jądro uzdeczki boczne – *nucleus habenulae lateralis* · s. 285 · p4 · 3D+S · bryła częściowa · `jadro-uzdeczki-boczne`
   - spoidło uzdeczek – *commissura habenularum* · s. 268 · p3 · 3D+S · bryła częściowa · `spoidlo-uzdeczek`
   - szyszynka – *corpus pineale* · s. 268 · p2 · 3D+S · bryła jest · `szyszynka`
-    - blaszka górna szyszynki · s. 268 · p4 · S · `blaszka-gorna-szyszynki`
-    - blaszka dolna szyszynki · s. 268 · p4 · S · `blaszka-dolna-szyszynki`
+    - blaszka górna szyszynki · s. 268 · p4 · 3D+S · bryły brak · `blaszka-gorna-szyszynki`
+    - blaszka dolna szyszynki · s. 268 · p4 · 3D+S · bryły brak · `blaszka-dolna-szyszynki`
     - piasek mózgu – *acervulus cerebri* · s. 268 · p4 · S · `piasek-mozgu`
   - spoidło tylne – *commissura posterior* · s. 268 · p3 · 3D+S · bryła jest · `spoidlo-tylne`
     - jądro spoidła tylnego – *nucleus commissurae posterioris* · s. 286 · p4 · S · `jadro-spoidla-tylnego`
@@ -120,7 +120,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - guz popielaty – *tuber cinereum* · s. 264 · p3 · 3D+S · bryła częściowa · `guz-popielaty`
     - lejek – *infundibulum* · s. 265 · p3 · 3D+S · bryła częściowa · `lejek`
     - bruzda guzowo-lejkowa – *sulcus tuberoinfundibularis* · s. 265 · p4 · 3D+S · miejsce · `bruzda-guzowo-lejkowa`
-    - wyniosłość woreczkowa – *eminentia saccularis* · s. 265 · p4 · S · `wynioslosc-woreczkowa`
+    - wyniosłość woreczkowa – *eminentia saccularis* · s. 265 · p4 · 3D · miejsce · `wynioslosc-woreczkowa`
   - przysadka – *hypophysis* · s. 265 · p2 · 3D+S · bryła jest · `przysadka`
     - płat przedni przysadki – *lobus anterior hypophysis* · s. 265 · p3 · 3D+S · nazwa zbiorcza · `plat-przedni-przysadki`
       - część główna płata przedniego przysadki – *pars principalis* · t. V (dawne wydanie), s. 60 · p4 · S · `czesc-glowna-plata-przedniego-przysadki`
@@ -133,26 +133,26 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - żyły wrotne przysadki – *venae portae hypophyseos* · t. V (dawne wydanie), s. 70 · p4 · 3D+S · bryła częściowa · `zyly-wrotne-przysadki`
     - tętnica przysadkowa górna – *arteria hypophyseos superior* · t. V (dawne wydanie), s. 70 · p4 · 3D+S · ×2 · bryła częściowa · `tetnica-przysadkowa-gorna`
     - tętnica przysadkowa dolna – *arteria hypophyseos inferior* · t. V (dawne wydanie), s. 70 · p4 · 3D+S · bryła częściowa · `tetnica-przysadkowa-dolna`
-  - część przyśrodkowa podwzgórza · s. 287 · p4 · S · `czesc-przysrodkowa-podwzgorza`
-    - ośrodek nasycenia · s. 295 · p4 · S · `osrodek-nasycenia`
-  - część boczna podwzgórza · s. 287 · p4 · S · `czesc-boczna-podwzgorza`
-    - ośrodek głodu · s. 295 · p4 · S · `osrodek-glodu`
-    - ośrodek pragnienia · s. 295 · p4 · S · `osrodek-pragnienia`
+  - część przyśrodkowa podwzgórza · s. 287 · p4 · 3D+S · miejsce · `czesc-przysrodkowa-podwzgorza`
+    - ośrodek nasycenia · s. 295 · p4 · 3D · miejsce · `osrodek-nasycenia`
+  - część boczna podwzgórza · s. 287 · p4 · 3D+S · miejsce · `czesc-boczna-podwzgorza`
+    - ośrodek głodu · s. 295 · p4 · 3D · miejsce · `osrodek-glodu`
+    - ośrodek pragnienia · s. 295 · p4 · 3D · miejsce · `osrodek-pragnienia`
   - część wzrokowa podwzgórza · s. 287 · p3 · 3D+S · bryła jest · `czesc-wzrokowa-podwzgorza`
     - grupa przednia jąder podwzgórza · s. 287 · p3 · 3D+S · nazwa zbiorcza · `grupa-przednia-jader-podwzgorza`
       - jądro nadwzrokowe – *nucleus supraopticus* · s. 287 · p3 · 3D+S · bryła jest · `jadro-nadwzrokowe`
       - jądro przykomorowe – *nucleus paraventricularis* · s. 287 · p3 · 3D+S · bryła częściowa · `jadro-przykomorowe`
       - jądro skrzyżowania – *nucleus suprachiasmaticus* · s. 287 · p4 · 3D+S · bryła jest · `jadro-skrzyzowania`
-      - jądro przednie podwzgórza – *nucleus anterior hypothalami* · s. 287 · p4 · 3D+S · bryła jest · `jadro-przednie-podwzgorza`
-    - ośrodek przywspółczulny podwzgórza · s. 294 · p4 · S · przywspółczulne · `osrodek-przywspolczulny-podwzgorza`
-    - ośrodek chroniący przed przegrzaniem · s. 295 · p4 · S · `osrodek-chroniacy-przed-przegrzaniem`
+      - jądro przednie podwzgórza – *nucleus anterior hypothalami* · s. 287 · p4 · 3D · bryła jest · `jadro-przednie-podwzgorza`
+    - ośrodek przywspółczulny podwzgórza · s. 294 · p4 · 3D · przywspółczulne · miejsce · `osrodek-przywspolczulny-podwzgorza`
+    - ośrodek chroniący przed przegrzaniem · s. 295 · p4 · 3D · miejsce · `osrodek-chroniacy-przed-przegrzaniem`
   - część guzowa podwzgórza · s. 287 · p3 · 3D+S · bryła jest · `czesc-guzowa-podwzgorza`
     - grupa środkowa jąder podwzgórza · s. 290 · p3 · 3D+S · nazwa zbiorcza · `grupa-srodkowa-jader-podwzgorza`
       - jądro lejka – *nucleus infundibuli* · s. 290 · p3 · 3D+S · bryła jest · `jadro-lejka`
       - jądro brzuszno-przyśrodkowe – *nucleus ventromedialis* · s. 290 · p4 · 3D+S · bryła jest · `jadro-brzuszno-przysrodkowe`
       - jądro grzbietowo-przyśrodkowe – *nucleus dorsomedialis* · s. 290 · p4 · 3D+S · bryła jest · `jadro-grzbietowo-przysrodkowe`
       - jądro guzowo-suteczkowe – *nucleus tuberomamillaris* · s. 290 · p4 · 3D+S · bryły brak · `jadro-guzowo-suteczkowe`
-        - jądro okołosklepieniowe – *nucleus perifornicalis* · s. 290 · p4 · S · `jadro-okolosklepieniowe`
+        - jądro okołosklepieniowe – *nucleus perifornicalis* · s. 290 · p4 · 3D · bryły brak · `jadro-okolosklepieniowe`
       - jądra boczne guza – *nuclei tuberales laterales* · s. 290 · p4 · 3D+S · bryły brak · `jadra-boczne-guza`
   - część suteczkowa podwzgórza · s. 287 · p3 · 3D+S · bryła jest · `czesc-suteczkowa-podwzgorza`
     - grupa tylna jąder podwzgórza · s. 290 · p3 · 3D+S · nazwa zbiorcza · `grupa-tylna-jader-podwzgorza`
@@ -161,14 +161,14 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - jądro suteczkowe boczne – *nucleus mamillaris lateralis* · s. 290 · p4 · 3D+S · bryła częściowa · `jadro-suteczkowe-boczne`
       - jądra przedsuteczkowe – *nuclei premamillares* · s. 292 · p4 · 3D+S · bryły brak · `jadra-przedsuteczkowe`
       - pole tylne podwzgórza – *area posterior hypothalami* · s. 292 · p4 · 3D+S · bryła jest · `pole-tylne-podwzgorza`
-    - ośrodek chroniący przed oziębieniem · s. 295 · p4 · S · `osrodek-chroniacy-przed-oziebieniem`
+    - ośrodek chroniący przed oziębieniem · s. 295 · p4 · 3D · miejsce · `osrodek-chroniacy-przed-oziebieniem`
   - istota szara środkowa podwzgórza · s. 270 · p4 · S · `istota-szara-srodkowa-podwzgorza`
   - pole boczne podwzgórza – *area lateralis hypothalami* · s. 287 · p4 · 3D+S · bryła jest · `pole-boczne-podwzgorza`
-  - pole przedwzrokowe przyśrodkowe – *area preoptica medialis* · s. 287 · p4 · 3D+S · bryła jest · `pole-przedwzrokowe-przysrodkowe`
-  - pole przedwzrokowe boczne – *area preoptica lateralis* · s. 287 · p4 · 3D+S · bryła jest · `pole-przedwzrokowe-boczne`
+  - pole przedwzrokowe przyśrodkowe – *area preoptica medialis* · s. 287 · p4 · 3D · bryła jest · `pole-przedwzrokowe-przysrodkowe`
+  - pole przedwzrokowe boczne – *area preoptica lateralis* · s. 287 · p4 · 3D · bryła jest · `pole-przedwzrokowe-boczne`
   - jądra neurosekrecyjne wielkokomórkowe · s. 293 · p4 · S · nazwa zbiorcza · `jadra-neurosekrecyjne-wielkokomorkowe`
   - jądra neurosekrecyjne drobnokomórkowe · s. 293 · p4 · S · nazwa zbiorcza · `jadra-neurosekrecyjne-drobnokomorkowe`
-  - pęczek przyśrodkowy przodomózgowia – *fasciculus medialis prosencephali* · s. 292 · p4 · S · `peczek-przysrodkowy-przodomozgowia`
+  - pęczek przyśrodkowy przodomózgowia – *fasciculus medialis prosencephali* · s. 292 · p4 · 3D+S · bryły brak · `peczek-przysrodkowy-przodomozgowia`
   - konar ciała suteczkowatego – *pedunculus corporis mamillaris* · s. 292 · p4 · S · `konar-ciala-suteczkowatego`
   - drogi podwzgórzowo-wzgórzowe – *tractus hypothalamothalamici* · s. 294 · p4 · S · nazwa zbiorcza · `drogi-podwzgorzowo-wzgorzowe`
   - drogi podwzgórzowo-siatkowe · s. 293 · p4 · S · `drogi-podwzgorzowo-siatkowe`
@@ -176,7 +176,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - droga nadwzrokowo-przysadkowa – *tractus supraopticohypophysialis* · s. 293 · p4 · 3D+S · bryły brak · `droga-nadwzrokowo-przysadkowa`
   - droga przykomorowo-przysadkowa – *tractus paraventriculohypophysialis* · s. 293 · p4 · 3D+S · bryły brak · `droga-przykomorowo-przysadkowa`
   - droga guzowo-przysadkowa – *tractus tuberohypophysialis* · s. 293 · p4 · 3D+S · bryły brak · `droga-guzowo-przysadkowa`
-  - ośrodek płciowy · s. 295 · p4 · S · `osrodek-plciowy`
+  - ośrodek płciowy · s. 295 · p4 · 3D · miejsce · `osrodek-plciowy`
 
 ### niskowzgórze
 
@@ -209,11 +209,11 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - zachyłek trójkątny – *recessus triangularis* · s. 270 · p4 · 3D+S · bryła częściowa · `zachylek-trojkatny`
   - zachyłek wzrokowy – *recessus opticus* · s. 271 · p4 · 3D+S · bryła częściowa · `zachylek-wzrokowy`
   - zachyłek lejka – *recessus infundibuli* · s. 271 · p4 · 3D+S · bryła częściowa · `zachylek-lejka`
-  - zachyłek woreczkowy – *recessus saccularis* · s. 271 · p4 · 3D+S · miejsce · `zachylek-woreczkowy`
+  - zachyłek woreczkowy – *recessus saccularis* · s. 271 · p4 · 3D · miejsce · `zachylek-woreczkowy`
   - zachyłek szyszynkowy – *recessus pinealis* · s. 271 · p4 · 3D+S · bryła częściowa · `zachylek-szyszynkowy`
   - zachyłek nadszyszynkowy – *recessus suprapinealis* · s. 271 · p4 · 3D+S · bryła częściowa · `zachylek-nadszyszynkowy`
-  - narząd podsklepieniowy – *organon subfornicale* · s. 272 · p4 · S · `narzad-podsklepieniowy`
-  - narząd przedwzrokowy – *organon preopticum* · s. 272 · p4 · S · `narzad-przedwzrokowy`
+  - narząd podsklepieniowy – *organon subfornicale* · s. 272 · p4 · 3D · bryły brak · `narzad-podsklepieniowy`
+  - narząd przedwzrokowy – *organon preopticum* · s. 272 · p4 · 3D · bryły brak · `narzad-przedwzrokowy`
 
 ## Odsyłacze
 

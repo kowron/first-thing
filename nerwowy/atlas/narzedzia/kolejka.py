@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Kolejka budowy wszystkich scen atlasu (okolice 3D i schematy).
+"""Kolejka budowy wszystkich scen atlasu: okolice 3D z ich widokami i schematy.
 
 Uruchomienie z katalogu atlasu:   python3 narzedzia/kolejka.py
 
 Czyta:  dane/sceny_*.json, dane/rejestr_*.json (tylko czyta)
 Pisze:  dane/kolejka.json, dane/kolejka.md, dane/kolejka_uwagi.md
 
+Widok (lista `widoki` w pliku scen) to ujęcie okolicy 3D z własnym zestawem podpisów: ma pozycję w kolejce, ale nie ma
+paczki – robi go autor okolicy. Sceny z listy `wycofane` są poza kolejką.
 Scena o tym samym identyfikatorze w kilku plikach to jedna pozycja. Braków w danych skrypt
 nie uzupełnia po cichu: wypisuje ostrzeżenie (na ekran i do kolejka_uwagi.md).
 Wynik zależy tylko od plików wejściowych: dwa uruchomienia dają to samo.
@@ -26,39 +28,30 @@ SWIATY = ['obwodowy', 'pien', 'kresomozgowie', 'miedzymozgowie', 'drogi-opony', 
           'oko', 'ucho', 'smak-wech', 'skora']
 SWIATY_ZMYSLOW = {'oko', 'ucho', 'smak-wech', 'skora'}
 
-RODZINY = ['Splot', 'Drzewko nerwu', 'Droga', 'Przekrój', 'Tablica powierzchni', 'Mapa skóry',
-           'Schemat połączeń', 'Drzewko naczyń', 'Tablica porównawcza', 'Obieg', 'Przekrój narządu']
+RODZINY = ['Splot', 'Drzewko nerwu', 'Droga', 'Przekrój', 'Mapa skóry', 'Schemat połączeń', 'Drzewko naczyń', 'Obieg', 'Przekrój narządu']
 OKOLICA = 'Okolica 3D'
+WIDOK = 'Widok okolicy'
 NIEZNANA = 'do ustalenia'
 
 # wartość `forma` (wielkość liter bez znaczenia) -> (rodzina, odmiana, czy nazwana wprost)
 # „wprost” = plik sam nazywa rodzinę; przy sporze dwóch plików ma pierwszeństwo przed regułą
 FORMA_RODZINA = {r.lower(): (r, None, True) for r in RODZINY}
 FORMA_RODZINA.update({'drzewko': ('Drzewko nerwu', None, True), 'połączenia': ('Schemat połączeń', None, True)})
-# reguła koordynatora dla form, które same nie nazywają rodziny
+# odmiany, które same nie nazywają rodziny (powierzchnie i tabele nie są już schematami: patrz `zasada` w opisie plików scen)
 for _rodzina, _odmiana, _formy in (
-        ('Tablica powierzchni', None, ('widok', 'mapa nerwów')),
-        ('Tablica powierzchni', 'szklana', ('mapa jąder',)),
-        ('Tablica powierzchni', 'miejsca', ('miejsca',)),
-        ('Tablica powierzchni', 'pola', ('mapa',)),
-        ('Tablica porównawcza', None, ('porównanie', 'tablica', 'linijka')),
-        ('Schemat połączeń', None, ('układ', 'schemat budowy')),
-        ('Drzewko nerwu', None, ('schemat zwoju', 'schemat nerwu')),
-        ('Przekrój narządu', None, ('warstwy',)),
-        ('Mapa skóry', 'pola unerwienia', ('narząd', 'mapa mięśni'))):
+        ('Mapa skóry', 'pola unerwienia', ('narząd', 'mapa mięśni')),):
     for _f in _formy:
         FORMA_RODZINA[_f] = (_rodzina, _odmiana, False)
 
 # pary wskazane przez koordynatora – do zrobienia razem (zdania z plików skrypt czyta sam); można dopisywać
 RAZEM = [('s-przekroj-czolowy-miedzymozgowia', 's-przekroj-czolowy-ciala-suteczkowate'),
          ('o-oczodol', 'o-miesnie-oka'),
-         ('s-drogi-rdzenia-na-przekroju', 's-trzy-sznury'),
          # z rewizji rejestrów: różne sceny, ale ten sam rysunek albo te same drobne kształty
          ('s-czesc-srodkowa-komory', 's-komora-trzecia-strop'),
-         ('s-torebka-wewnetrzna-czesci', 's-torebka-wewnetrzna-drogi'), ('s-torebka-wewnetrzna-drogi', 's-torebka-somatotopia'),
+         ('s-torebka-wewnetrzna-drogi', 's-torebka-somatotopia'),
          ('s-droga-wzrokowa', 's-droga-wzrokowa-uszkodzenia'),
          ('s-kora-mozdzku-warstwy', 's-kora-mozdzku-obwod'),
-         ('s-receptory-skory', 's-receptory-co-odbieraja'),
+         ('s-wrzeciono-miesniowe', 's-petla-gamma'),
          ('s-trabka-sluchowa', 's-trabka-sluchowa-miesnie')]
 PROG_RAZEM = 0.6  # udział wspólnych struktur (wspólne / wszystkie) przy tej samej rodzinie
 
@@ -66,11 +59,9 @@ PROG_RAZEM = 0.6  # udział wspólnych struktur (wspólne / wszystkie) przy tej 
 WSPOLNE_CIECIE = (r'([Tt]en sam|[Tt]a sama|[Tt]e same|[Tt]o samo|[Tt]ę samą) (rysunek|słupek|zarys|obrys|schemat|przekrój|bryła|płytki|płytka|cięcie|miejsce co|tło)'
                   r'|[Rr]ysunek (wspólny|podstawowy)|przełącznik wspólny|[Jj]edna płytka|jeden rysunek|jednej płytki|wspólna bryła|^Wspólna z okolicą')
 
-# paczki schematów dla wykonawców
-PACZKA_NAJWIECEJ = 4
-PACZKA_TRUD = 8
-# schematy już komuś oddane (np. budowane właśnie wzorce): znikają z paczek, a reszta paczek się nie zmienia.
-# Uwaga: dopisanie do WZORY zmienia `trud` całej rodziny i może przetasować paczki – po rozdaniu lepiej dopisywać tutaj
+# paczki schematów dla wykonawców: jedna rodzina, do tylu schematów; świat i fala mogą się mieszać
+PACZKA_NAJWIECEJ = 20
+# schematy już komuś oddane (np. budowane właśnie wzorce): znikają z paczek, a podział reszty się nie zmienia
 ZAJETE = set()
 
 # gotowe schematy-wzory (WIZJA.md) i rodziny, które dzięki nim mają wzór – po powstaniu nowych dopisać tutaj
@@ -95,6 +86,7 @@ ZALEZNOSCI = [
 ]
 
 OSTRZEZENIA = []
+WYCOFANE = []                                      # (świat, scena) z list `wycofane`
 
 
 def ostrzez(tekst):
@@ -153,8 +145,8 @@ def wczytaj_sceny():
         if not opisy[swiat]:
             ostrzez(f'{p.name}: brak pola `opis`')
         widziane = set()
-        for klucz, rodzaj in (('okolice3d', 'okolica 3D'), ('schematy', 'schemat')):
-            if klucz not in d:
+        for klucz, rodzaj in (('okolice3d', 'okolica 3D'), ('widoki', 'widok'), ('schematy', 'schemat')):
+            if klucz not in d and klucz != 'widoki':
                 ostrzez(f'{p.name}: brak listy `{klucz}`')
             for nr, s in enumerate(lista(d.get(klucz))):
                 if not isinstance(s, dict) or not s.get('id'):
@@ -165,14 +157,15 @@ def wczytaj_sceny():
                     continue
                 widziane.add(s['id'])
                 for pole in ('tytul', 'forma', 'kolejnosc', 'praca', 'struktury', 'ryciny'):
-                    if s.get(pole) in (None, '', []):
+                    if s.get(pole) in (None, '', []) and not (pole == 'ryciny' and s.get('uklad_z_opisu')):
                         ostrzez(f'{p.name}: `{s["id"]}` bez pola `{pole}`')
                 wpisy.append({'swiat': swiat, 'plik': p.name, 'rodzaj': rodzaj, 'nr': nr, 's': s})
         for k, v in d.items():
-            if k not in ('opis', 'okolice3d', 'schematy') and isinstance(v, list) and any(isinstance(x, dict) and x.get('id') for x in v):
-                ostrzez(f'{p.name}: lista `{k}` z polami `id` nie jest liczona (znane: okolice3d, schematy)')
+            if k not in ('opis', 'okolice3d', 'widoki', 'schematy', 'wycofane') and isinstance(v, list) and any(isinstance(x, dict) and x.get('id') for x in v):
+                ostrzez(f'{p.name}: lista `{k}` z polami `id` nie jest liczona (znane: okolice3d, widoki, schematy, wycofane)')
         liczby = opisy[swiat].get('liczby') or {}
-        for k in ('okolice3d', 'schematy'):
+        WYCOFANE.extend((swiat, s) for s in lista(d.get('wycofane')) if isinstance(s, dict))
+        for k in ('okolice3d', 'widoki', 'schematy', 'wycofane'):
             if k in liczby and liczby[k] != len(lista(d.get(k))):
                 ostrzez(f'{p.name}: `opis.liczby.{k}` = {liczby[k]}, a na liście jest {len(lista(d.get(k)))}')
     return wpisy, opisy
@@ -216,7 +209,7 @@ def wspomniane(tekst, znane, po_tytule, sam):
         if t in po_tytule:
             w.append(po_tytule[t])
     for m in w:
-        if m not in znane:
+        if m not in znane and m not in {s.get('id') for _, s in WYCOFANE}:
             ostrzez(f'`{sam}`: w zależności wymieniona scena `{m}`, której nie ma w żadnym pliku')
     return [m for m in bez_powtorek(w) if m != sam and m in znane]
 
@@ -239,7 +232,7 @@ def stan_sceny(ident, rodzaj, okolice_silnika):
     if rodzaj == 'okolica 3D':
         plik = ATLAS / 'dane' / 'nerwy' / (ident[2:].replace('-', '_') + '.py')
         return 'jest w postaci podstawowej' if ident in okolice_silnika or plik.exists() else 'do zrobienia'
-    if (ATLAS / 'schematy' / 's' / f'{ident}.js').exists():
+    if rodzaj == 'schemat' and (ATLAS / 'schematy' / 's' / f'{ident}.js').exists():
         ostrzez(f'`{ident}`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”')
         return 'jest plik schematu'
     return 'do zrobienia'
@@ -269,11 +262,13 @@ def prog(x, progi):
 def trud(p):
     n = p['liczba_struktur']
     praca = PRACA.index(p['praca']) if p['praca'] in PRACA else 1
+    if p['rodzaj'] == 'widok':
+        return None, None                               # trud widoku jest w punktach jego okolicy
     if p['rodzaj'] == 'okolica 3D':
         b = p['bryly']
         braki = b['do zbudowania'] + b['częściowe'] / 2
         skl = OrderedDict([('stan', 0 if p['stan'] != 'do zrobienia' else 1), ('struktury', prog(n, (41, 56))),
-                           ('praca', praca), ('bryły', prog(braki, (5, 15, 30)))])
+                           ('praca', praca), ('bryły', prog(braki, (5, 15, 30))), ('widoki', prog(len(p['widoki']), (3, 7)))])
     else:
         r = p['rodzina']
         rodz = 0 if r in RODZINY_Z_WZOREM else 1 if r == 'Przekrój' and p['_plytka_jest'] else 2
@@ -296,7 +291,7 @@ def zbuduj(wpisy, opisy, pelne):
 
     przywolania = {}  # opis.schematy_w_innych_plikach
     for sw, op in opisy.items():
-        for x in lista(op.get('schematy_w_innych_plikach')):
+        for x in lista(op.get('schematy_w_innych_plikach')) + lista(op.get('widoki_w_innych_plikach')):
             if isinstance(x, dict) and x.get('id'):
                 przywolania.setdefault(x['id'], []).append(sw)
                 if x['id'] not in po_id:
@@ -340,6 +335,10 @@ def zbuduj(wpisy, opisy, pelne):
             rodzina = OKOLICA
             if any(str(f).lower() != '3d' for f in formy):
                 ostrzez(f'`{ident}`: okolica z formą inną niż 3d: {formy}')
+        elif rodzaj == 'widok':
+            rodzina = WIDOK
+            if s.get('okolica') not in po_id:
+                ostrzez(f'`{ident}`: widok bez okolicy 3D (pole `okolica` = {s.get("okolica")!r})')
         else:
             trafione = [(f, FORMA_RODZINA[str(f).strip().lower()]) for f in formy if str(f).strip().lower() in FORMA_RODZINA]
             wprost = [t for t in trafione if t[1][2]]
@@ -395,6 +394,8 @@ def zbuduj(wpisy, opisy, pelne):
         p['rodzina'] = rodzina
         if odmiana:
             p['odmiana'] = odmiana
+        if rodzaj == 'widok':
+            p['okolica'], p['styl'] = s.get('okolica'), s.get('styl')
         p['fala'] = min(fale) if fale else None
         p['praca'] = max(prace, key=PRACA.index) if prace else None
         p['liczba_struktur'] = len(struktury)
@@ -414,6 +415,9 @@ def zbuduj(wpisy, opisy, pelne):
 
     zaleznosci(poz, opisy, po_tytule)
 
+    for p in poz.values():                              # widoki doliczane do swojej okolicy
+        if p['rodzaj'] == 'okolica 3D':
+            p['widoki'] = [q['id'] for q in sorted((q for q in poz.values() if q.get('okolica') == p['id']), key=lambda q: q['fala'] or 9)]
     for p in poz.values():
         p['trud'], p['trud_skladniki'] = trud(p)
     return poz
@@ -517,7 +521,7 @@ def razem(poz):
     po_strukturach, luzniej = [], []
     for n, a in enumerate(P):
         for b in P[n + 1:]:
-            if a['rodzaj'] != b['rodzaj'] or a['rodzina'] != b['rodzina'] or a['rodzina'] in (NIEZNANA, OKOLICA):
+            if a['rodzaj'] != b['rodzaj'] or a['rodzina'] != b['rodzina'] or a['rodzina'] in (NIEZNANA, OKOLICA, WIDOK):
                 continue
             A, B = set(a['_struktury']), set(b['_struktury'])
             if min(len(A), len(B)) < 5:
@@ -572,162 +576,88 @@ def zakres_stron(zbior):
     return '; '.join(wyn)
 
 
-def bliskosc(a, b):
-    """największy z udziałów: wspólne struktury albo wspólne strony; plus drobna premia za sąsiednie strony"""
-    s, t = a['_strony'], b['_strony']
-    odstepy = [abs(x - y) for tom, x in s for tom2, y in t if tom == tom2]
-    premia = 0.1 / (1 + min(odstepy) / 10) if odstepy else 0.0
-    return max(jaccard(set(a['_struktury']), set(b['_struktury'])), jaccard(s, t)) + premia
+def pierwsza_strona(p):
+    tomy = ['IV', 'V']
+    return min(((tomy.index(t) if t in tomy else 9, n) for t, n in strony_zbior(p)), default=(9, 999))
 
 
-def klucz_grupy(p):
-    """schematy bez rodziny grupują się po formie (ta sama forma = ten sam rodzaj rysunku)"""
-    r = p['rodzina'] if p['rodzina'] != NIEZNANA else f'{NIEZNANA}: {p["forma"]}'
-    return (r, p['swiat'], p['fala'])
-
-
-def pakuj(czlonkowie, poz):
-    """dzieli schematy jednej rodziny, świata i fali na paczki (do 4 sztuk, suma trud do 8)"""
-    b = {}
-
-    def bl(x, y):
-        k = (x, y) if x < y else (y, x)
-        if k not in b:
-            b[k] = bliskosc(poz[x], poz[y])
-        return b[k]
-
-    def suma(g):
-        return sum(poz[i]['trud'] for i in g)
-
-    grupy = [[i] for i in czlonkowie]
+def podziel(jednostki):
+    """jednostki (listy schematów, których nie wolno rozdzielić) w stałej kolejności → jak najmniej paczek do 20,
+    możliwie równych; przy równych wielkościach granica wypada między światami"""
+    n = len(jednostki)
+    wag = [len(j) for j in jednostki]
+    ile = -(-sum(wag) // PACZKA_NAJWIECEJ)
     while True:
-        najl = None
-        for n, x in enumerate(grupy):
-            for m in range(n + 1, len(grupy)):
-                y = grupy[m]
-                if len(x) + len(y) > PACZKA_NAJWIECEJ or suma(x) + suma(y) > PACZKA_TRUD:
-                    continue
-                v = round(sum(bl(i, j) for i in x for j in y) / (len(x) * len(y)), 9)
-                if najl is None or v > najl[0]:
-                    najl = (v, n, m)
-        if not najl:
+        cel = sum(wag) / ile
+        naj = {(0, 0): (0.0, None)}                     # (ile jednostek rozdanych, ile paczek) → (koszt, poprzedni punkt)
+        for k in range(1, ile + 1):
+            for j in range(1, n + 1):
+                for i in range(j):
+                    if (i, k - 1) not in naj or sum(wag[i:j]) > PACZKA_NAJWIECEJ:
+                        continue
+                    w_swiecie = j < n and jednostki[j][0]['swiat'] == jednostki[j - 1][-1]['swiat']
+                    koszt = naj[(i, k - 1)][0] + (sum(wag[i:j]) - cel) ** 2 + (12 if w_swiecie else 0)
+                    if (j, k) not in naj or koszt < naj[(j, k)][0] - 1e-9:
+                        naj[(j, k)] = (koszt, i)
+        if (n, ile) in naj:
             break
-        _, n, m = najl
-        grupy[n] = grupy[n] + grupy.pop(m)
-    # paczka jednoosobowa poniżej trud 4: przenieść do niej jeden schemat z większej
-    for g in grupy:
-        if len(g) != 1 or poz[g[0]]['trud'] >= 4:
-            continue
-        kand = [(round(bl(g[0], i), 9), -czlonkowie.index(i), d, i) for d in grupy if d is not g for i in d
-                if (len(d) >= 3 or (len(d) == 2 and poz[next(x for x in d if x != i)]['trud'] >= 4))
-                and poz[i]['trud'] + poz[g[0]]['trud'] <= PACZKA_TRUD]
-        if kand:
-            _, _, d, i = max(kand, key=lambda k: k[:2])
-            d.remove(i)
-            g.append(i)
-    return grupy
+        ile += 1
+    ciecia, j = [], n
+    for k in range(ile, 0, -1):
+        i = naj[(j, k)][1]
+        ciecia.append((i, j))
+        j = i
+    return [[p for u in jednostki[i:j] for p in u] for i, j in reversed(ciecia)]
 
 
 def paczki(poz, grupy_razem):
-    """Podział liczony dla wszystkich schematów poza wzorami, także już zbudowanych – dzięki temu
-    paczki nie przetasowują się, gdy przybywa gotowych plików. Zbudowane tylko znikają z listy."""
-    kolej = {i: n for n, i in enumerate(poz)}
-    do_podzialu = [i for i, p in poz.items() if p['rodzaj'] == 'schemat' and p['stan'] != 'gotowa jako wzór']
-    for i in do_podzialu:
-        poz[i]['_strony'] = strony_zbior(poz[i])
-    zajete, surowe = set(), []
-    for g in grupy_razem:
-        g = [i for i in g if i in do_podzialu]
-        if len(g) > 1:
-            surowe.append(g)
-            zajete.update(g)
-    mieszane = [g for g in surowe if len({klucz_grupy(poz[i]) for i in g}) > 1 or len(g) >= PACZKA_NAJWIECEJ]
-    # grupy „razem” z jednej rodziny, świata i fali mogą jeszcze przyjąć sąsiadów
-    koszyki = OrderedDict()
-    for i in do_podzialu:
-        if i not in zajete:
-            koszyki.setdefault(klucz_grupy(poz[i]), []).append([i])
-    for g in surowe:
-        if g not in mieszane:
-            koszyki.setdefault(klucz_grupy(poz[g[0]]), []).append(g)
-    wszystkie = list(mieszane)
-    for k, jednostki in koszyki.items():
-        jednostki.sort(key=lambda g: kolej[g[0]])
-        sztywne = [g for g in jednostki if len(g) > 1]
-        luzne = [g[0] for g in jednostki if len(g) == 1]
-        for g in sztywne:  # dopełnianie grup „razem” najbliższymi
-            while True:
-                kand = [(round(sum(bliskosc(poz[i], poz[j]) for j in g) / len(g), 9), -kolej[i], i) for i in luzne
-                        if len(g) < PACZKA_NAJWIECEJ and sum(poz[j]['trud'] for j in g) + poz[i]['trud'] <= PACZKA_TRUD]
-                if not kand:
-                    break
-                i = max(kand)[2]
-                g = g + [i]
-                luzne.remove(i)
-            wszystkie.append(g)
-        wszystkie += pakuj(luzne, poz)
-
+    """Jedna rodzina w paczce, świat i fala dowolne, porządek według świata i stron książki. Podział liczony dla wszystkich
+    schematów poza wzorami, także już zbudowanych – dzięki temu paczki się nie przetasowują, a zbudowane tylko znikają z listy."""
     wynik = []
-    for g in wszystkie:
-        g = sorted(g, key=kolej.get)
-        ident = 'p-' + g[0][2:]
-        obecne = [i for i in g if poz[i]['stan'] == 'do zrobienia' and i not in ZAJETE]
-        if not obecne:
+    for r in RODZINY + [NIEZNANA]:
+        czl = sorted((p for p in poz.values() if p['rodzaj'] == 'schemat' and p['rodzina'] == r and p['stan'] != 'gotowa jako wzór'),
+                     key=lambda p: (klucz_swiata(p['swiat']), pierwsza_strona(p), p['id']))
+        if not czl:
             continue
-        m = [poz[i] for i in obecne]
-        for p in m:
-            p['paczka'] = ident
-        rodziny = bez_powtorek(p['rodzina'] if p['rodzina'] != NIEZNANA else klucz_grupy(p)[0] for p in m)
-        fale = bez_powtorek(p['fala'] for p in m)
-        swiaty = bez_powtorek(p['swiat'] for p in m)
-        suma = sum(p['trud'] for p in m)
-        uw = []
-        if any(set(p['razem_z']) & set(obecne) for p in m):
-            uw.append('zawiera sceny „razem_z”')
-        if len(rodziny) > 1 or len(swiaty) > 1 or len(fale) > 1:
-            uw.append('mieszana (z powodu „razem_z”)')
-        if suma > PACZKA_TRUD:
-            uw.append(f'suma trud ponad {PACZKA_TRUD} (z powodu „razem_z”)')
-        if len(m) > PACZKA_NAJWIECEJ:
-            uw.append(f'więcej niż {PACZKA_NAJWIECEJ} (z powodu „razem_z”)')
-        if len(m) == 1 and suma < 4:
-            uw.append('jeden schemat: brak partnera, który mieści się w zasadach' if len(g) == 1 else 'jeden schemat: reszta paczki zbudowana albo oddana')
-        wynik.append(OrderedDict([
-            ('id', ident), ('rodzina', ' + '.join(rodziny)), ('swiat', ' + '.join(swiaty)),
-            ('fala', min((f for f in fale if f is not None), default=None)),
-            ('schematy', obecne), ('trud', suma), ('strony', zakres_stron(set().union(*[p['_strony'] for p in m]))), ('uwagi', uw)]))
+        jedn, juz = [], set()
+        for p in czl:                                   # sceny „razem_z” tej samej rodziny idą jedna po drugiej
+            if p['id'] in juz:
+                continue
+            u = [p] + [q for q in czl if q['id'] in p['razem_z'] and q['id'] not in juz]
+            juz.update(q['id'] for q in u)
+            jedn.append(u)
+        for g in podziel(jedn):
+            obecne = [p for p in g if p['stan'] == 'do zrobienia' and p['id'] not in ZAJETE]
+            if not obecne:
+                continue
+            ident = 'p-' + g[0]['id'][2:]
+            for p in obecne:
+                p['paczka'] = ident
+            wynik.append(OrderedDict([
+                ('id', ident), ('rodzina', r), ('swiat', ' + '.join(bez_powtorek(p['swiat'] for p in obecne))),
+                ('fala', min((p['fala'] for p in obecne if p['fala'] is not None), default=None)),
+                ('fale', OrderedDict((str(f), n) for f, n in sorted(Counter(p['fala'] for p in obecne).items(), key=str))),
+                ('schematy', [p['id'] for p in obecne]), ('trud', sum(p['trud'] for p in obecne)),
+                ('strony', zakres_stron(set().union(*[strony_zbior(p) for p in obecne]))),
+                ('uwagi', [f'`{p["id"]}` uzgodnić z `{x}` (ten sam rysunek, inna paczka)' for p in obecne for x in p['razem_z']
+                           if poz[x]['rodzaj'] == 'schemat' and poz[x]['rodzina'] != r])]))
     for i in sorted(ZAJETE - set(poz)):
         ostrzez(f'tabela ZAJETE: brak sceny `{i}` w plikach')
     for p in poz.values():
         p.setdefault('paczka', None)
         if p['rodzaj'] == 'schemat' and p['stan'] == 'do zrobienia' and p['rodzina'] == NIEZNANA:
             ostrzez(f'`{p["id"]}`: forma „{p["forma"]}” bez rodziny – dopisać regułę w FORMA_RODZINA')
-    porz = RODZINY + [NIEZNANA]
-    wynik.sort(key=lambda q: (q['fala'] is None, q['fala'] or 0,
-                              porz.index(q['rodzina'].split(' + ')[0]) if q['rodzina'].split(' + ')[0] in porz else len(porz),
-                              klucz_swiata(q['swiat'].split(' + ')[0]), kolej[q['schematy'][0]]))
     return wynik
 
 
 def md_paczki(lp, fale):
-    porz = RODZINY + [NIEZNANA]
-    klucz = lambda q: q['rodzina']
-    obecne = [r for r in porz if any(klucz(q) == r for q in lp)] + sorted({klucz(q) for q in lp} - set(porz))
-    wier = [[r] + [sum(klucz(q) == r and q['fala'] == f for q in lp) for f in fale]
-            + [sum(klucz(q) == r for q in lp), sum(len(q['schematy']) for q in lp if klucz(q) == r)] for r in obecne]
-    wier.append(['**razem**'] + [sum(q['fala'] == f for q in lp) for f in fale] + [len(lp), sum(len(q['schematy']) for q in lp)])
-    wielk = Counter(len(q['schematy']) for q in lp)
     m = ['## Paczki dla wykonawców', '',
-         f'{len(lp)} paczek, w nich {sum(len(q["schematy"]) for q in lp)} schematów do zrobienia; okolice 3D paczek nie mają. '
-         'Identyfikator paczki pochodzi od jej pierwszego schematu; zbudowane i oddane schematy znikają z paczek bez przetasowania reszty. '
-         f'Liczba schematów w paczce: ' + ', '.join(f'{k} – {v} paczek' for k, v in sorted(wielk.items())) + '.', '',
-         f'Zasada: ta sama rodzina, świat główny i fala; do {PACZKA_NAJWIECEJ} schematów; suma `trud` do {PACZKA_TRUD}; dobierane po największym udziale '
-         'wspólnych struktur albo stron książki (przy remisie – po sąsiednich stronach). Sceny `razem_z` są zawsze razem, także wbrew tym granicom (patrz kolumna „uwagi”).', '',
-         '### Liczba paczek: rodzina × fala', '',
-         tabela(['rodzina'] + [f'fala {f}' if f is not None else 'bez fali' for f in fale] + ['paczek', 'schematów'], wier), '',
-         '### Lista paczek', '',
-         tabela(['paczka', 'rodzina', 'świat', 'fala', 'schematy', 'suma trud', 'strony', 'uwagi'],
-                [[f'`{q["id"]}`', q['rodzina'], q['swiat'], q['fala'], ', '.join(f'`{i}`' for i in q['schematy']), q['trud'], q['strony'] or '–', '; '.join(q['uwagi']) or '–'] for q in lp]), '']
+         f'{len(lp)} paczek, w nich {sum(len(q["schematy"]) for q in lp)} schematów do zrobienia; okolice 3D i ich widoki paczek nie mają (widoki robi autor okolicy). '
+         f'Zasada: jedna rodzina, do {PACZKA_NAJWIECEJ} schematów, światy i fale mogą się mieszać; w paczce porządek według świata i stron książki. '
+         'Identyfikator paczki pochodzi od jej pierwszego schematu; zbudowane i oddane schematy znikają z paczek bez przetasowania reszty.', '',
+         tabela(['paczka', 'rodzina', 'świat', 'schematów', 'fale (ile)', 'suma trud', 'schematy', 'uwagi'],
+                [[f'`{q["id"]}`', q['rodzina'], q['swiat'], len(q['schematy']), ', '.join(f'{f}: {n}' for f, n in q['fale'].items()), q['trud'],
+                  ', '.join(f'`{i}`' for i in q['schematy']), '; '.join(q['uwagi']) or '–'] for q in lp]), '']
     return m
 
 
@@ -752,24 +682,18 @@ def krzyz(poz, klucz, porzadek, nazwa, fale):
 
 
 def rachunek(wpisy, poz):
-    pliki = bez_powtorek(w['plik'] for w in wpisy)
-    w = []
-    for f in pliki:
-        o = sum(x['plik'] == f and x['rodzaj'] == 'okolica 3D' for x in wpisy)
-        s = sum(x['plik'] == f and x['rodzaj'] == 'schemat' for x in wpisy)
-        w.append([f, o, s, o + s])
-    o, s = sum(x[1] for x in w), sum(x[2] for x in w)
-    w.append(['**suma wpisów w plikach**', o, s, o + s])
-    po = Counter(len(p['_wp']) for p in poz.values())
-    nad = {r: sum(len(p['_wp']) - 1 for p in poz.values() if p['rodzaj'] == r) for r in ('okolica 3D', 'schemat')}
-    w.append(['powtórki (ta sama scena w kolejnym pliku)', -nad['okolica 3D'], -nad['schemat'], -(nad['okolica 3D'] + nad['schemat'])])
-    wo = sum(p['rodzaj'] == 'okolica 3D' for p in poz.values())
-    w.append(['**pozycje w kolejce**', wo, len(poz) - wo, len(poz)])
-    zgadza = o - nad['okolica 3D'] == wo and s - nad['schemat'] == len(poz) - wo
-    if not zgadza:
+    rodz = ('okolica 3D', 'widok', 'schemat')
+    w = [[f] + [sum(x['plik'] == f and x['rodzaj'] == r for x in wpisy) for r in rodz] for f in bez_powtorek(w['plik'] for w in wpisy)]
+    suma = [sum(x[n] for x in w) for n in (1, 2, 3)]
+    nad = [sum(len(p['_wp']) - 1 for p in poz.values() if p['rodzaj'] == r) for r in rodz]
+    wyn = [sum(p['rodzaj'] == r for p in poz.values()) for r in rodz]
+    w = [x + [sum(x[1:])] for x in w]
+    w.append(['**suma wpisów w plikach**', *suma, sum(suma)])
+    w.append(['powtórki (ta sama scena w kolejnym pliku)', *(-n for n in nad), -sum(nad)])
+    w.append(['**pozycje w kolejce**', *wyn, len(poz)])
+    if [s - n for s, n in zip(suma, nad)] != wyn:
         ostrzez('RACHUNEK SIĘ NIE ZGADZA: suma wpisów minus powtórki ≠ liczba pozycji')
-    opis = ', '.join(f'{n} scen w {k} plikach' for k, n in sorted(po.items()) if k > 1)
-    return tabela(['plik', 'okolice 3D', 'schematy', 'razem'], w) + f'\n\nPowtórki: {opis or "brak"}. Rachunek: {o + s} − {nad["okolica 3D"] + nad["schemat"]} = {len(poz)}.'
+    return tabela(['plik', 'okolice 3D', 'widoki', 'schematy', 'razem'], w) + f'\n\nRachunek: {sum(suma)} − {sum(nad)} = {len(poz)}. Poza kolejką stoi {len(WYCOFANE)} scen wycofanych (lista `wycofane` w plikach scen, z powodami).'
 
 
 WZOR_TRUDU = """**`trud` 1–4** to suma punktów z cech, które da się policzyć z plików:
@@ -780,8 +704,9 @@ WZOR_TRUDU = """**`trud` 1–4** to suma punktów z cech, które da się policzy
 | liczba struktur | do 18: 0 · 19–28: 1 · od 29: 2 | do 40: 0 · 41–55: 1 · od 56: 2 |
 | praca według autora | mała 0 · średnia 1 · duża 2 | mała 0 · średnia 1 · duża 2 |
 | budowanie od zera | brak potrzebnej płytki przekroju (zapisany w pliku) +1 | bryły do zbudowania + połowa częściowych: poniżej 5: 0 · od 5: 1 · od 15: 2 · od 30: 3 |
+| widoki | – | liczba widoków tej okolicy: do 2: 0 · 3–6: 1 · od 7: 2 |
 
-Suma 0–1 → **trud 1**, 2–3 → **2**, 4 → **3**, 5 i więcej → **4**. Schemat z `trud` 1 jest więc zawsze w rodzinie z gotowym wzorem albo na gotowej płytce."""
+Suma 0–1 → **trud 1**, 2–3 → **2**, 4 → **3**, 5 i więcej → **4**. Schemat z `trud` 1 jest więc zawsze w rodzinie z gotowym wzorem albo na gotowej płytce. Widok nie ma własnego `trud` – liczy się w swojej okolicy."""
 
 
 def markdown(poz, wpisy, lp):
@@ -789,16 +714,18 @@ def markdown(poz, wpisy, lp):
     fale = sorted({p['fala'] for p in P}, key=lambda f: (f is None, f or 0))
     nr = {p['id']: n for n, p in enumerate(P, 1)}
     ok = [p for p in P if p['rodzaj'] == 'okolica 3D']
+    wid = [p for p in P if p['rodzaj'] == 'widok']
     sch = [p for p in P if p['rodzaj'] == 'schemat']
     m = ['# Kolejka budowy scen atlasu', '',
          'Plik generowany: `python3 narzedzia/kolejka.py` (z katalogu atlasu). Nie poprawiać ręcznie. Pełne dane: `kolejka.json`; niezgodności do rewizji: `kolejka_uwagi.md`.', '',
-         f'**{len(P)} pozycji: {len(ok)} okolic 3D i {len(sch)} schematów.** Gotowe jako wzór: {sum(p["stan"] == "gotowa jako wzór" for p in P)}; '
-         f'okolice w postaci podstawowej: {sum(p["stan"] == "jest w postaci podstawowej" for p in P)}; do zrobienia od początku: {sum(p["stan"] == "do zrobienia" for p in P)}.',
+         f'**{len(P)} pozycji: {len(ok)} okolic 3D, {len(wid)} widoków tych okolic i {len(sch)} schematów.** Gotowe jako wzór: {sum(p["stan"] == "gotowa jako wzór" for p in P)}; '
+         f'okolice w postaci podstawowej: {sum(p["stan"] == "jest w postaci podstawowej" for p in P)}; do zrobienia od początku: {sum(p["stan"] == "do zrobienia" for p in ok)} okolic i {sum(p["stan"] == "do zrobienia" for p in sch)} schematów.', '',
+         'Powierzchnie i miejsca pokazuje 3D (widoki okolic), schematy są proste i dotyczą jednej struktury albo jednej myśli.',
          '', '## Rachunek', '', rachunek(wpisy, poz), '']
     m += ['## Świat × fala', '', 'Scena wspólna liczy się raz, w świecie głównym (`swiat`).', '']
-    for tyt, g in (('Okolice 3D', ok), ('Schematy', sch)):
+    for tyt, g in (('Okolice 3D', ok), ('Widoki okolic', wid), ('Schematy', sch)):
         m += [f'### {tyt}', '', krzyz(g, lambda p: p['swiat'], SWIATY, 'świat', fale), '']
-    m += ['## Rodzina × fala', '', krzyz(P, lambda p: p['rodzina'], [OKOLICA] + RODZINY + [NIEZNANA], 'rodzina', fale), '']
+    m += ['## Rodzina × fala', '', krzyz(P, lambda p: p['rodzina'], [OKOLICA, WIDOK] + RODZINY + [NIEZNANA], 'rodzina', fale), '']
     reg = Counter()
     for p in sch:
         f = str(p['forma']).strip().lower()
@@ -806,13 +733,13 @@ def markdown(poz, wpisy, lp):
             reg[(f, p['rodzina'], p.get('odmiana') or '–')] += 1
     m += ['### Rodziny przypisane regułą dla form', '', 'Te formy nie nazywają rodziny same; przypisanie z tabeli `FORMA_RODZINA` w skrypcie.', '',
           tabela(['forma', 'rodzina', 'odmiana', 'schematów'], [[*k, v] for k, v in sorted(reg.items(), key=lambda x: (x[0][1], x[0][0]))]), '']
-    m += ['## Tryb', '', tabela(['tryb', 'okolice 3D', 'schematy'], [[t, sum(p['tryb'] == t for p in ok), sum(p['tryb'] == t for p in sch)] for t in ('układ nerwowy', 'zmysły', 'oba')]), '']
+    m += ['## Tryb', '', tabela(['tryb', 'okolice 3D', 'widoki', 'schematy'], [[t, sum(p['tryb'] == t for p in ok), sum(p['tryb'] == t for p in wid), sum(p['tryb'] == t for p in sch)] for t in ('układ nerwowy', 'zmysły', 'oba')]), '']
 
     m += ['## Trud', '', WZOR_TRUDU.replace('__WZORY__', ', '.join(sorted(RODZINY_Z_WZOREM))), '', '### Rozkład', '']
     m += [tabela(['trud', 'okolice 3D', 'schematy', 'razem'] + [f'fala {f}' for f in fale],
-                 [[t, sum(p['trud'] == t for p in ok), sum(p['trud'] == t for p in sch), sum(p['trud'] == t for p in P)]
+                 [[t, sum(p['trud'] == t for p in ok), sum(p['trud'] == t for p in sch), sum(p['trud'] == t for p in ok + sch)]
                   + [sum(p['trud'] == t and p['fala'] == f for p in P) for f in fale] for t in (1, 2, 3, 4)]), '']
-    m += [krzyz(P, lambda p: p['trud'], [1, 2, 3, 4], 'trud', fale), '']
+    m += [krzyz(ok + sch, lambda p: p['trud'], [1, 2, 3, 4], 'trud', fale), '']
     m += ['### Po 10 przykładów z każdej klasy', '', 'Wybrane równo z całej klasy (po identyfikatorze), bez gotowych wzorów. „pkt” = punkty w kolejności z tabeli wzoru.', '']
     for t in (1, 2, 3, 4):
         g = sorted((p for p in P if p['trud'] == t and p['stan'] != 'gotowa jako wzór'), key=lambda p: (p['rodzaj'], p['id']))
@@ -829,7 +756,7 @@ def markdown(poz, wpisy, lp):
           f'{len(wsp)} scen należy do co najmniej dwóch światów (pliki, pole `wspolny`, `opis.schematy_w_innych_plikach`) albo do obu trybów; '
           f'{sum(len(p["pliki"]) > 1 for p in P)} z nich ma wpis w więcej niż jednym pliku. Każdą buduje się raz.', '',
           tabela(['id', 'fala', 'trud', 'świat główny', 'pozostałe światy', 'tryb', 'wpis w plikach'],
-                 [[f'`{p["id"]}`', p['fala'], p['trud'], p['swiat'], ', '.join(x for x in p['swiaty'] if x != p['swiat']) or '–', p['tryb'], len(p['pliki'])]
+                 [[f'`{p["id"]}`', p['fala'], p['trud'] or '–', p['swiat'], ', '.join(x for x in p['swiaty'] if x != p['swiat']) or '–', p['tryb'], len(p['pliki'])]
                   for p in sorted(wsp, key=lambda p: (-len(p['pliki']), -len(p['swiaty']), p['id']))]), '']
 
     zal = [p for p in P if any(z['rodzaj'] != 'korzysta z płytek przekroje.js' for z in p['zaleznosci'])]
@@ -844,14 +771,20 @@ def markdown(poz, wpisy, lp):
         m += [f'- `{p["id"]}`{" ← ze sceny `" + z["ze_sceny"] + "`" if "ze_sceny" in z else ""}: {z["tekst"]}' for p, z in sorted(g, key=lambda x: (x[0]['id'], x[1]['tekst']))]
         m += ['']
 
+    m += ['## Widoki okolic', '', 'Widok = ujęcie okolicy 3D z własnym zestawem podpisów i odsłonięciem (pola `podpisy`, `struktury`, `styl` w pliku scen). Robi go autor okolicy.', '',
+          tabela(['okolica', 'fala okolicy', 'widoków', 'widoki (fala)'], [[f'`{p["id"]}`', p['fala'], len(p['widoki']), ', '.join(f'`{x}` ({poz[x]["fala"]})' for x in p['widoki']) or '–'] for p in ok]), '']
+    if WYCOFANE:
+        m += [f'## Sceny wycofane ({len(WYCOFANE)})', '', 'Poza kolejką. Wpis stoi w pliku scen na liście `wycofane`, więc da się go przywrócić.', '',
+              tabela(['id', 'świat', 'tytuł', 'powód'], [[f'`{s["id"]}`', w, s.get('tytul'), s.get('powod')] for w, s in WYCOFANE]), '']
+
     m += md_paczki(lp, fale)
 
-    m += ['## Kolejka', '', 'Porządek: fala, potem okolice przed schematami, świat, miejsce w pliku. Zależności przy pozycji – w `kolejka.json`.', '']
+    m += ['## Kolejka', '', 'Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. Zależności przy pozycji – w `kolejka.json`.', '']
     for f in fale:
         g = [p for p in P if p['fala'] == f]
         m += [f'### Fala {f} ({len(g)})', '',
               tabela(['nr', 'id', 'świat', 'rodzina', 'forma', 'trud', 'praca', 'struktur', 'stan', 'paczka', 'razem z', 'zależne od / wspólne z', 'tytuł'],
-                     [[nr[p['id']], f'`{p["id"]}`', p['swiat'], p['rodzina'], p['forma'], p['trud'], p['praca'], p['liczba_struktur'], p['stan'],
+                     [[nr[p['id']], f'`{p["id"]}`', p['swiat'], p['rodzina'], p['forma'] if p['rodzaj'] != 'widok' else f'widok w `{p["okolica"]}`', p['trud'] or '–', p['praca'], p['liczba_struktur'], p['stan'],
                        f'`{p["paczka"]}`' if p['paczka'] else '–', ', '.join(f'`{x}`' for x in p['razem_z']) or '–',
                        ', '.join(f'`{x}`' for x in bez_powtorek(x for z in p['zaleznosci'] for x in z.get('sceny', []) + ([z['ze_sceny']] if 'ze_sceny' in z else []) if x != p['id'])) or '–',
                        p['tytul']] for p in g]), '']
@@ -909,7 +842,7 @@ def uwagi(poz, opisy, pelne, odsylacze, rz, lp):
     # odwołania z opisu do innych plików
     zle = []
     for sw, op in opisy.items():
-        for x in lista(op.get('schematy_w_innych_plikach')):
+        for x in lista(op.get('schematy_w_innych_plikach')) + lista(op.get('widoki_w_innych_plikach')):
             if not isinstance(x, dict) or not x.get('id'):
                 continue
             i = x['id']
@@ -1020,10 +953,9 @@ def uwagi(poz, opisy, pelne, odsylacze, rz, lp):
     rdz = [p['id'] for p in P if any(z.get('ze_sceny') == 'o-rdzen-kregowy' and 'przed nimi' in z['tekst'] for z in p['zaleznosci'])]
     if rdz:
         m += ['', f'Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy`, potem {kody(rdz)}.']
-    zle = [q for q in lp if q['uwagi'] and any(u.startswith(('mieszana', 'suma', 'więcej', 'jeden')) for u in q['uwagi'])]
-    m += ['', f'## Paczki poza zasadami ({len(zle)})', '']
-    m += [f'- `{q["id"]}` ({q["rodzina"]}; {q["swiat"]}; fala {q["fala"]}; suma trud {q["trud"]}): {kody(q["schematy"])} – '
-          + '; '.join(u for u in q['uwagi'] if not u.startswith('zawiera')) for q in zle] or ['Brak.']
+    zle = [q for q in lp if q['uwagi']]
+    m += ['', f'## Paczki, w których coś trzeba uzgodnić z inną paczką ({len(zle)})', '', 'Sceny z jednym wspólnym rysunkiem, ale z różnych rodzin.', '']
+    m += [f'- `{q["id"]}` ({q["rodzina"]}): ' + '; '.join(q['uwagi']) for q in zle] or ['Brak.']
     m.append('')
 
     du = OrderedDict()
@@ -1051,7 +983,7 @@ def main():
         sys.exit('brak scen w dane/sceny_*.json')
     pelne, odsylacze = wczytaj_rejestry()
     poz = zbuduj(wpisy, opisy, pelne)
-    poz = OrderedDict(sorted(poz.items(), key=lambda kv: (kv[1]['fala'] is None, kv[1]['fala'] or 0, kv[1]['rodzaj'] != 'okolica 3D',
+    poz = OrderedDict(sorted(poz.items(), key=lambda kv: (kv[1]['fala'] is None, kv[1]['fala'] or 0, ['okolica 3D', 'widok', 'schemat'].index(kv[1]['rodzaj']),
                                                            klucz_swiata(kv[1]['swiat']), kv[1]['_wp'][0]['nr'], kv[0])))
     rz = razem(poz)
     lp = paczki(poz, rz['grupy'])
@@ -1066,9 +998,10 @@ def main():
         ('pola', OrderedDict([('kolej', 'miejsce w kolejce'), ('swiat', 'świat główny (z którego pliku tytuł i forma)'), ('swiaty', 'wszystkie światy, które z niej korzystają'),
                               ('fala', 'najniższa z podanych'), ('praca', 'największa z podanych'), ('liczba_struktur', 'suma list z plików, bez powtórek'),
                               ('trud', '1–4, wzór w kolejka.md'), ('trud_skladniki', 'punkty za cechy'), ('zaleznosci', 'zdania z plików; ze_sceny = zapisane przy innej scenie'),
-                              ('odmiana', 'odmiana rodziny, gdy wynika z formy'), ('razem_z', 'sceny do zrobienia razem'), ('paczka', 'grupa schematów dla jednego wykonawcy (lista w `paczki`)')])),
+                              ('odmiana', 'odmiana rodziny, gdy wynika z formy'), ('razem_z', 'sceny do zrobienia razem'), ('widoki', 'okolica: jej widoki'), ('okolica', 'widok: okolica 3D, w której się pokazuje'), ('styl', 'widok: powierzchnia / szkło / miejsca / pola'),
+                              ('paczka', 'grupa schematów dla jednego wykonawcy (lista w `paczki`); okolice i widoki jej nie mają')])),
         ('liczby', OrderedDict([('pozycje', len(czyste)), ('okolice3d', sum(p['rodzaj'] == 'okolica 3D' for p in czyste)),
-                                ('schematy', sum(p['rodzaj'] == 'schemat' for p in czyste)), ('paczki', len(lp))])),
+                                ('widoki', sum(p['rodzaj'] == 'widok' for p in czyste)), ('schematy', sum(p['rodzaj'] == 'schemat' for p in czyste)), ('wycofane', len(WYCOFANE)), ('paczki', len(lp))])),
         ('zrodla', bez_powtorek(w['plik'] for w in wpisy)),
     ])
     js = ('{\n"opis": ' + json.dumps(naglowek, ensure_ascii=False) + ',\n"kolejka": [\n' + ',\n'.join(json.dumps(p, ensure_ascii=False) for p in czyste)
@@ -1080,9 +1013,9 @@ def main():
     for x in OSTRZEZENIA:
         print('UWAGA:', x, file=sys.stderr)
     print(f'{len(wpisy)} wpisów w {len(bez_powtorek(w["plik"] for w in wpisy))} plikach -> {len(czyste)} pozycji '
-          f'({naglowek["liczby"]["okolice3d"]} okolic 3D, {naglowek["liczby"]["schematy"]} schematów); ostrzeżeń: {len(OSTRZEZENIA)}')
-    print('fale:', dict(sorted(Counter(p['fala'] for p in czyste).items(), key=str)))
-    print('trud:', dict(sorted(Counter(p['trud'] for p in czyste).items())))
+          f'({naglowek["liczby"]["okolice3d"]} okolic 3D, {naglowek["liczby"]["widoki"]} widoków, {naglowek["liczby"]["schematy"]} schematów; wycofane {len(WYCOFANE)}); ostrzeżeń: {len(OSTRZEZENIA)}')
+    print('fale schematów:', dict(sorted(Counter(p['fala'] for p in czyste if p['rodzaj'] == 'schemat').items(), key=str)))
+    print('trud:', dict(sorted(Counter(p['trud'] for p in czyste if p['trud']).items())))
     print('rodziny:', dict(Counter(p['rodzina'] for p in czyste).most_common()))
     print('paczki:', len(lp), 'z', sum(len(q['schematy']) for q in lp), 'schematami; razem_z:', len(rz['grupy']), 'grup; dodatkowe pary z progu:', len(rz['po_strukturach']))
     print('niezgodności:', dict(ile))

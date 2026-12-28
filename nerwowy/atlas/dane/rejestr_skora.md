@@ -2,7 +2,7 @@
 
 145 struktur z pełnym wpisem – to samo co w `rejestr_skora.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_skora.json` (tryb Zmysły). Na końcu odsyłacze (22): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -45,10 +45,10 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - włókna sprężyste skóry · s. 315 · p4 · S · `wlokna-sprezyste-skory`
     - linie napięcia skóry · s. 329 · p4 · S · `linie-napiecia-skory`
   - grzebienie skóry – *cristae cutis* · s. 308 · p3 · 3D+S · bryły brak · `grzebienie-skory`
-  - bruzdy międzybrodawkowe – *sulci interpapillares* · s. 308 · p4 · 3D+S · miejsce · `bruzdy-miedzybrodawkowe`
-  - pólka skóry – *areae cutaneae* · s. 308 · p4 · S · `polka-skory`
-  - dermatoglify · s. 308 · p4 · S · ×3 · `dermatoglify`
-  - opuszki palców · s. 359 · p4 · S · `opuszki-palcow`
+  - bruzdy międzybrodawkowe – *sulci interpapillares* · s. 308 · p4 · 3D · miejsce · `bruzdy-miedzybrodawkowe`
+  - pólka skóry – *areae cutaneae* · s. 308 · p4 · 3D · miejsce · `polka-skory`
+  - dermatoglify · s. 308 · p4 · 3D · ×3 · miejsce · `dermatoglify`
+  - opuszki palców · s. 359 · p4 · 3D+S · miejsce · `opuszki-palcow`
   - gęsia skórka – *cutis anserina* · s. 309 · p4 · S · `gesia-skorka`
   - bruzda nosowo-wargowa – *sulcus nasolabialis* · s. 309 · p4 · S · `bruzda-nosowo-wargowa`
   - bruzda bródkowo-wargowa – *sulcus mentolabialis* · s. 309 · p4 · S · `bruzda-brodkowo-wargowa`

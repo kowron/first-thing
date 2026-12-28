@@ -2,7 +2,7 @@
 
 377 struktur z pełnym wpisem – to samo co w `rejestr_kresomozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_kresomozgowie.json`. Na końcu odsyłacze (101): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -22,11 +22,11 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - pole przedwzrokowe – *area preoptica* · s. 312 · p4 · 3D+S · bryła częściowa · `pole-przedwzrokowe`
   - blaszka krańcowa – *lamina terminalis* · s. 312 · p3 · 3D+S · bryła jest · `blaszka-krancowa`
   - spoidło przednie – *commissura anterior* · s. 312 · p3 · 3D+S · bryła jest · `spoidlo-przednie`
-    - część przednia spoidła przedniego – *pars anterior commissurae anterioris* · s. 395 · p4 · S · `czesc-przednia-spoidla-przedniego`
-    - część tylna spoidła przedniego – *pars posterior commissurae anterioris* · s. 394 · p4 · 3D+S · bryła częściowa · `czesc-tylna-spoidla-przedniego`
+    - część przednia spoidła przedniego – *pars anterior commissurae anterioris* · s. 395 · p4 · 3D · miejsce · `czesc-przednia-spoidla-przedniego`
+    - część tylna spoidła przedniego – *pars posterior commissurae anterioris* · s. 394 · p4 · 3D · bryła częściowa · `czesc-tylna-spoidla-przedniego`
   - ciało modzelowate – *corpus callosum* · s. 312 · p2 · 3D+S · bryła jest · `cialo-modzelowate`
     - dziób ciała modzelowatego – *rostrum corporis callosi* · s. 313 · p3 · 3D+S · bryła częściowa · `dziob-ciala-modzelowatego`
-      - blaszka dziobowa – *lamina rostralis* · s. 313 · p4 · 3D+S · bryła częściowa · `blaszka-dziobowa`
+      - blaszka dziobowa – *lamina rostralis* · s. 313 · p4 · 3D · bryła częściowa · `blaszka-dziobowa`
     - kolano ciała modzelowatego – *genu corporis callosi* · s. 313 · p3 · 3D+S · bryła częściowa · `kolano-ciala-modzelowatego`
     - pień ciała modzelowatego – *truncus corporis callosi* · s. 313 · p3 · 3D+S · bryła częściowa · `pien-ciala-modzelowatego`
     - płat ciała modzelowatego – *splenium corporis callosi* · s. 313 · p3 · 3D+S · bryła częściowa · `plat-ciala-modzelowatego`
@@ -40,106 +40,106 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 
 - półkule mózgu – *hemispheria cerebri* · s. 312 · p1 · 3D+S · bryła jest · `polkule-mozgu`
   - szczelina podłużna mózgu – *fissura longitudinalis cerebri* · s. 314 · p2 · 3D+S · miejsce · `szczelina-podluzna-mozgu`
-  - powierzchnia górno-boczna półkuli – *facies superolateralis hemispherii* · s. 314 · p3 · 3D+S · miejsce · `powierzchnia-gorno-boczna-polkuli`
+  - powierzchnia górno-boczna półkuli – *facies superolateralis hemispherii* · s. 314 · p3 · 3D · miejsce · `powierzchnia-gorno-boczna-polkuli`
   - powierzchnia przyśrodkowa półkuli – *facies medialis hemispherii* · s. 314 · p3 · 3D+S · miejsce · `powierzchnia-przysrodkowa-polkuli`
-  - powierzchnia dolna półkuli – *facies inferior hemispherii* · s. 314 · p3 · 3D+S · miejsce · `powierzchnia-dolna-polkuli`
-  - brzeg górny półkuli – *margo superior hemispherii* · s. 314 · p3 · 3D+S · miejsce · `brzeg-gorny-polkuli`
-  - brzeg dolny półkuli – *margo inferior hemispherii* · s. 314 · p3 · 3D+S · miejsce · `brzeg-dolny-polkuli`
-  - brzeg przyśrodkowy półkuli – *margo medialis hemispherii* · s. 314 · p3 · 3D+S · miejsce · `brzeg-przysrodkowy-polkuli`
-  - biegun czołowy – *polus frontalis* · s. 314 · p3 · 3D+S · miejsce · `biegun-czolowy`
-  - biegun potyliczny – *polus occipitalis* · s. 314 · p3 · 3D+S · miejsce · `biegun-potyliczny`
+  - powierzchnia dolna półkuli – *facies inferior hemispherii* · s. 314 · p3 · 3D · miejsce · `powierzchnia-dolna-polkuli`
+  - brzeg górny półkuli – *margo superior hemispherii* · s. 314 · p3 · 3D · miejsce · `brzeg-gorny-polkuli`
+  - brzeg dolny półkuli – *margo inferior hemispherii* · s. 314 · p3 · 3D · miejsce · `brzeg-dolny-polkuli`
+  - brzeg przyśrodkowy półkuli – *margo medialis hemispherii* · s. 314 · p3 · 3D · miejsce · `brzeg-przysrodkowy-polkuli`
+  - biegun czołowy – *polus frontalis* · s. 314 · p3 · 3D · miejsce · `biegun-czolowy`
+  - biegun potyliczny – *polus occipitalis* · s. 314 · p3 · 3D · miejsce · `biegun-potyliczny`
   - biegun skroniowy – *polus temporalis* · s. 314 · p3 · 3D+S · miejsce · `biegun-skroniowy`
-  - płaty mózgu – *lobi cerebri* · s. 398 · p2 · 3D+S · nazwa zbiorcza · `platy-mozgu`
+  - płaty mózgu – *lobi cerebri* · s. 398 · p2 · 3D · nazwa zbiorcza · `platy-mozgu`
     - płat czołowy – *lobus frontalis* · s. 316 · p2 · 3D+S · nazwa zbiorcza · `plat-czolowy`
-      - bruzda przedśrodkowa – *sulcus precentralis* · s. 319 · p3 · 3D+S · miejsce · `bruzda-przedsrodkowa`
-      - bruzda czołowa górna – *sulcus frontalis superior* · s. 319 · p3 · 3D+S · miejsce · `bruzda-czolowa-gorna`
-      - bruzda czołowa dolna – *sulcus frontalis inferior* · s. 319 · p3 · 3D+S · miejsce · `bruzda-czolowa-dolna`
+      - bruzda przedśrodkowa – *sulcus precentralis* · s. 319 · p3 · 3D · miejsce · `bruzda-przedsrodkowa`
+      - bruzda czołowa górna – *sulcus frontalis superior* · s. 319 · p3 · 3D · miejsce · `bruzda-czolowa-gorna`
+      - bruzda czołowa dolna – *sulcus frontalis inferior* · s. 319 · p3 · 3D · miejsce · `bruzda-czolowa-dolna`
       - zakręt przedśrodkowy – *gyrus precentralis* · s. 319 · p2 · 3D+S · bryła jest · `zakret-przedsrodkowy`
       - zakręt czołowy górny – *gyrus frontalis superior* · s. 320 · p2 · 3D+S · bryła jest · `zakret-czolowy-gorny`
-        - bruzda czołowa przypośrodkowa – *sulcus frontalis paramedianus* · s. 320 · p4 · S · `bruzda-czolowa-przyposrodkowa`
+        - bruzda czołowa przypośrodkowa – *sulcus frontalis paramedianus* · s. 320 · p4 · 3D · miejsce · `bruzda-czolowa-przyposrodkowa`
       - zakręt czołowy środkowy – *gyrus frontalis medius* · s. 320 · p2 · 3D+S · bryła jest · `zakret-czolowy-srodkowy`
-        - bruzda czołowa środkowa – *sulcus frontalis medius* · s. 320 · p4 · S · `bruzda-czolowa-srodkowa`
+        - bruzda czołowa środkowa – *sulcus frontalis medius* · s. 320 · p4 · 3D · miejsce · `bruzda-czolowa-srodkowa`
       - zakręt czołowy dolny – *gyrus frontalis inferior* · s. 320 · p2 · 3D+S · bryła jest · `zakret-czolowy-dolny`
-        - część oczodołowa zakrętu czołowego dolnego – *pars orbitalis gyri frontalis inferioris* · s. 320 · p3 · 3D+S · bryła jest · `czesc-oczodolowa-zakretu-czolowego-dolnego`
-        - część trójkątna zakrętu czołowego dolnego – *pars triangularis gyri frontalis inferioris* · s. 320 · p3 · 3D+S · bryła jest · `czesc-trojkatna-zakretu-czolowego-dolnego`
-          - bruzda promienista – *sulcus radiatus* · s. 320 · p4 · S · `bruzda-promienista`
-        - część wieczkowa zakrętu czołowego dolnego – *pars opercularis gyri frontalis inferioris* · s. 320 · p3 · 3D+S · bryła jest · `czesc-wieczkowa-zakretu-czolowego-dolnego`
-          - bruzda przekątna – *sulcus diagonalis* · s. 320 · p4 · S · `bruzda-przekatna`
+        - część oczodołowa zakrętu czołowego dolnego – *pars orbitalis gyri frontalis inferioris* · s. 320 · p3 · 3D · bryła jest · `czesc-oczodolowa-zakretu-czolowego-dolnego`
+        - część trójkątna zakrętu czołowego dolnego – *pars triangularis gyri frontalis inferioris* · s. 320 · p3 · 3D · bryła jest · `czesc-trojkatna-zakretu-czolowego-dolnego`
+          - bruzda promienista – *sulcus radiatus* · s. 320 · p4 · 3D · miejsce · `bruzda-promienista`
+        - część wieczkowa zakrętu czołowego dolnego – *pars opercularis gyri frontalis inferioris* · s. 320 · p3 · 3D · bryła jest · `czesc-wieczkowa-zakretu-czolowego-dolnego`
+          - bruzda przekątna – *sulcus diagonalis* · s. 320 · p4 · 3D · miejsce · `bruzda-przekatna`
       - zakręt czołowy przyśrodkowy – *gyrus frontalis medialis* · s. 326 · p2 · 3D+S · bryła częściowa · `zakret-czolowy-przysrodkowy`
       - płacik okołośrodkowy – *lobulus paracentralis* · s. 326 · p2 · 3D+S · bryła jest · `placik-okolosrodkowy`
-        - bruzda okołośrodkowa – *sulcus paracentralis* · s. 325 · p4 · 3D+S · miejsce · `bruzda-okolosrodkowa`
-      - zakręt prosty – *gyrus rectus* · s. 330 · p2 · 3D+S · bryła jest · `zakret-prosty`
-      - bruzda węchowa – *sulcus olfactorius* · s. 327 · p3 · 3D+S · miejsce · `bruzda-wechowa`
-      - zakręty oczodołowe – *gyri orbitales* · s. 330 · p2 · 3D+S · bryła jest · `zakrety-oczodolowe`
-      - bruzdy oczodołowe – *sulci orbitales* · s. 327 · p3 · 3D+S · nazwa zbiorcza · `bruzdy-oczodolowe`
-        - bruzda oczodołowa przyśrodkowa · s. 327 · p4 · S · `bruzda-oczodolowa-przysrodkowa`
-        - bruzda oczodołowa boczna · s. 327 · p4 · S · `bruzda-oczodolowa-boczna`
-        - bruzda oczodołowa poprzeczna – *sulcus orbitalis transversus* · s. 327 · p4 · S · `bruzda-oczodolowa-poprzeczna`
+        - bruzda okołośrodkowa – *sulcus paracentralis* · s. 325 · p4 · 3D · miejsce · `bruzda-okolosrodkowa`
+      - zakręt prosty – *gyrus rectus* · s. 330 · p2 · 3D · bryła jest · `zakret-prosty`
+      - bruzda węchowa – *sulcus olfactorius* · s. 327 · p3 · 3D · miejsce · `bruzda-wechowa`
+      - zakręty oczodołowe – *gyri orbitales* · s. 330 · p2 · 3D · bryła jest · `zakrety-oczodolowe`
+      - bruzdy oczodołowe – *sulci orbitales* · s. 327 · p3 · 3D · nazwa zbiorcza · `bruzdy-oczodolowe`
+        - bruzda oczodołowa przyśrodkowa · s. 327 · p4 · 3D · miejsce · `bruzda-oczodolowa-przysrodkowa`
+        - bruzda oczodołowa boczna · s. 327 · p4 · 3D · miejsce · `bruzda-oczodolowa-boczna`
+        - bruzda oczodołowa poprzeczna – *sulcus orbitalis transversus* · s. 327 · p4 · 3D · miejsce · `bruzda-oczodolowa-poprzeczna`
     - płat ciemieniowy – *lobus parietalis* · s. 316 · p2 · 3D+S · nazwa zbiorcza · `plat-ciemieniowy`
-      - bruzda zaśrodkowa – *sulcus postcentralis* · s. 320 · p3 · 3D+S · miejsce · `bruzda-zasrodkowa`
-      - bruzda śródciemieniowa – *sulcus intraparietalis* · s. 321 · p3 · 3D+S · miejsce · `bruzda-srodciemieniowa`
+      - bruzda zaśrodkowa – *sulcus postcentralis* · s. 320 · p3 · 3D · miejsce · `bruzda-zasrodkowa`
+      - bruzda śródciemieniowa – *sulcus intraparietalis* · s. 321 · p3 · 3D · miejsce · `bruzda-srodciemieniowa`
       - zakręt zaśrodkowy – *gyrus postcentralis* · s. 321 · p2 · 3D+S · bryła jest · `zakret-zasrodkowy`
-      - płacik ciemieniowy górny – *lobulus parietalis superior* · s. 321 · p2 · 3D+S · bryła jest · `placik-ciemieniowy-gorny`
-      - płacik ciemieniowy dolny – *lobulus parietalis inferior* · s. 321 · p2 · 3D+S · nazwa zbiorcza · `placik-ciemieniowy-dolny`
-        - bruzdy pośrednie – *sulci intermedii* · s. 321 · p4 · 3D+S · nazwa zbiorcza · `bruzdy-posrednie`
-          - bruzda pośrednia pierwsza – *sulcus intermedius primus* · s. 321 · p4 · 3D+S · miejsce · `bruzda-posrednia-pierwsza`
-          - bruzda pośrednia druga – *sulcus intermedius secundus* · s. 321 · p4 · S · `bruzda-posrednia-druga`
-        - zakręt nadbrzeżny – *gyrus supramarginalis* · s. 322 · p2 · 3D+S · bryła jest · `zakret-nadbrzezny`
-        - zakręt kątowy – *gyrus angularis* · s. 322 · p2 · 3D+S · bryła jest · `zakret-katowy`
-        - zakręt ciemieniowy dolny tylny – *gyrus parietalis inferior posterior* · s. 322 · p4 · S · `zakret-ciemieniowy-dolny-tylny`
+      - płacik ciemieniowy górny – *lobulus parietalis superior* · s. 321 · p2 · 3D · bryła jest · `placik-ciemieniowy-gorny`
+      - płacik ciemieniowy dolny – *lobulus parietalis inferior* · s. 321 · p2 · 3D · nazwa zbiorcza · `placik-ciemieniowy-dolny`
+        - bruzdy pośrednie – *sulci intermedii* · s. 321 · p4 · 3D · nazwa zbiorcza · `bruzdy-posrednie`
+          - bruzda pośrednia pierwsza – *sulcus intermedius primus* · s. 321 · p4 · 3D · miejsce · `bruzda-posrednia-pierwsza`
+          - bruzda pośrednia druga – *sulcus intermedius secundus* · s. 321 · p4 · 3D · miejsce · `bruzda-posrednia-druga`
+        - zakręt nadbrzeżny – *gyrus supramarginalis* · s. 322 · p2 · 3D · bryła jest · `zakret-nadbrzezny`
+        - zakręt kątowy – *gyrus angularis* · s. 322 · p2 · 3D · bryła jest · `zakret-katowy`
+        - zakręt ciemieniowy dolny tylny – *gyrus parietalis inferior posterior* · s. 322 · p4 · 3D · miejsce · `zakret-ciemieniowy-dolny-tylny`
       - przedklinek – *precuneus* · s. 326 · p2 · 3D+S · bryła jest · `przedklinek`
-      - bruzda podciemieniowa – *sulcus subparietalis* · s. 325 · p3 · 3D+S · miejsce · `bruzda-podciemieniowa`
+      - bruzda podciemieniowa – *sulcus subparietalis* · s. 325 · p3 · 3D · miejsce · `bruzda-podciemieniowa`
     - płat skroniowy – *lobus temporalis* · s. 316 · p2 · 3D+S · nazwa zbiorcza · `plat-skroniowy`
-      - bruzda skroniowa górna – *sulcus temporalis superior* · s. 322 · p3 · 3D+S · miejsce · `bruzda-skroniowa-gorna`
-      - bruzda skroniowa dolna – *sulcus temporalis inferior* · s. 322 · p3 · 3D+S · miejsce · `bruzda-skroniowa-dolna`
+      - bruzda skroniowa górna – *sulcus temporalis superior* · s. 322 · p3 · 3D · miejsce · `bruzda-skroniowa-gorna`
+      - bruzda skroniowa dolna – *sulcus temporalis inferior* · s. 322 · p3 · 3D · miejsce · `bruzda-skroniowa-dolna`
       - zakręt skroniowy górny – *gyrus temporalis superior* · s. 322 · p2 · 3D+S · bryła jest · `zakret-skroniowy-gorny`
       - zakręt skroniowy środkowy – *gyrus temporalis medius* · s. 323 · p2 · 3D+S · bryła jest · `zakret-skroniowy-srodkowy`
       - zakręt skroniowy dolny – *gyrus temporalis inferior* · s. 323 · p2 · 3D+S · bryła jest · `zakret-skroniowy-dolny`
       - zakręty skroniowe poprzeczne – *gyri temporales transversi* · s. 322 · p3 · 3D+S · bryła jest · `zakrety-skroniowe-poprzeczne`
-        - bruzdy skroniowe poprzeczne – *sulci temporales transversi* · s. 322 · p4 · S · `bruzdy-skroniowe-poprzeczne`
-      - zakręt potyliczno-skroniowy boczny – *gyrus occipitotemporalis lateralis* · s. 330 · p2 · 3D+S · bryła częściowa · `zakret-potyliczno-skroniowy-boczny`
-      - bruzda potyliczno-skroniowa – *sulcus occipitotemporalis* · s. 327 · p3 · 3D+S · miejsce · `bruzda-potyliczno-skroniowa`
+        - bruzdy skroniowe poprzeczne – *sulci temporales transversi* · s. 322 · p4 · 3D · miejsce · `bruzdy-skroniowe-poprzeczne`
+      - zakręt potyliczno-skroniowy boczny – *gyrus occipitotemporalis lateralis* · s. 330 · p2 · 3D · bryła częściowa · `zakret-potyliczno-skroniowy-boczny`
+      - bruzda potyliczno-skroniowa – *sulcus occipitotemporalis* · s. 327 · p3 · 3D · miejsce · `bruzda-potyliczno-skroniowa`
       - zakręt potyliczno-skroniowy przyśrodkowy – *gyrus occipitotemporalis medialis* · s. 330 · p2 · 3D+S · bryła jest · `zakret-potyliczno-skroniowy-przysrodkowy`
     - płat potyliczny – *lobus occipitalis* · s. 316 · p2 · 3D+S · nazwa zbiorcza · `plat-potyliczny`
-      - bruzda potyliczna poprzeczna – *sulcus occipitalis transversus* · s. 318 · p4 · 3D+S · miejsce · `bruzda-potyliczna-poprzeczna`
-      - bruzda potyliczna górna – *sulcus occipitalis superior* · s. 323 · p4 · 3D+S · miejsce · `bruzda-potyliczna-gorna`
-      - bruzda potyliczna dolna – *sulcus occipitalis inferior* · s. 323 · p4 · 3D+S · miejsce · `bruzda-potyliczna-dolna`
-      - zakręt potyliczny górny – *gyrus occipitalis superior* · s. 323 · p3 · 3D+S · bryła jest · `zakret-potyliczny-gorny`
-      - zakręt potyliczny środkowy – *gyrus occipitalis medius* · s. 323 · p3 · 3D+S · bryła jest · `zakret-potyliczny-srodkowy`
-      - zakręt potyliczny dolny – *gyrus occipitalis inferior* · s. 323 · p3 · 3D+S · bryła jest · `zakret-potyliczny-dolny`
-      - bruzda półksiężycowata – *sulcus lunatus* · s. 323 · p4 · 3D+S · miejsce · `bruzda-polksiezycowata`
+      - bruzda potyliczna poprzeczna – *sulcus occipitalis transversus* · s. 318 · p4 · 3D · miejsce · `bruzda-potyliczna-poprzeczna`
+      - bruzda potyliczna górna – *sulcus occipitalis superior* · s. 323 · p4 · 3D · miejsce · `bruzda-potyliczna-gorna`
+      - bruzda potyliczna dolna – *sulcus occipitalis inferior* · s. 323 · p4 · 3D · miejsce · `bruzda-potyliczna-dolna`
+      - zakręt potyliczny górny – *gyrus occipitalis superior* · s. 323 · p3 · 3D · bryła jest · `zakret-potyliczny-gorny`
+      - zakręt potyliczny środkowy – *gyrus occipitalis medius* · s. 323 · p3 · 3D · bryła jest · `zakret-potyliczny-srodkowy`
+      - zakręt potyliczny dolny – *gyrus occipitalis inferior* · s. 323 · p3 · 3D · bryła jest · `zakret-potyliczny-dolny`
+      - bruzda półksiężycowata – *sulcus lunatus* · s. 323 · p4 · 3D · miejsce · `bruzda-polksiezycowata`
       - klinek – *cuneus* · s. 326 · p2 · 3D+S · bryła jest · `klinek`
       - zakręt językowaty – *gyrus lingualis* · s. 327 · p2 · 3D+S · bryła jest · `zakret-jezykowaty`
       - bruzda ostrogowa – *sulcus calcarinus* · s. 325 · p2 · 3D+S · miejsce · `bruzda-ostrogowa`
-    - wcięcie przedpotyliczne – *incisura preoccipitalis* · s. 318 · p3 · 3D+S · miejsce · `wciecie-przedpotyliczne`
+    - wcięcie przedpotyliczne – *incisura preoccipitalis* · s. 318 · p3 · 3D · miejsce · `wciecie-przedpotyliczne`
     - wyspa – *insula* · s. 331 · p2 · 3D+S · bryła jest · `wyspa`
-      - biegun wyspy – *polus insulae* · s. 331 · p3 · 3D+S · miejsce · `biegun-wyspy`
-      - próg wyspy – *limen insulae* · s. 331 · p3 · 3D+S · bryła jest · `prog-wyspy`
-      - bruzda okólna wyspy – *sulcus circularis insulae* · s. 331 · p3 · 3D+S · miejsce · `bruzda-okolna-wyspy`
-      - bruzda środkowa wyspy – *sulcus centralis insulae* · s. 331 · p3 · 3D+S · miejsce · `bruzda-srodkowa-wyspy`
-      - zakręty krótkie wyspy – *gyri breves insulae* · s. 331 · p3 · 3D+S · bryła jest · `zakrety-krotkie-wyspy`
-      - zakręt długi wyspy – *gyrus longus insulae* · s. 331 · p3 · 3D+S · bryła jest · `zakret-dlugi-wyspy`
-      - wieczka – *opercula* · s. 331 · p2 · 3D+S · nazwa zbiorcza · `wieczka`
-        - wieczko czołowe – *operculum frontale* · s. 331 · p3 · 3D+S · nazwa zbiorcza · `wieczko-czolowe`
-        - wieczko czołowo-ciemieniowe – *operculum frontoparietale* · s. 331 · p3 · 3D+S · nazwa zbiorcza · `wieczko-czolowo-ciemieniowe`
-        - wieczko skroniowe – *operculum temporale* · s. 331 · p3 · 3D+S · nazwa zbiorcza · `wieczko-skroniowe`
+      - biegun wyspy – *polus insulae* · s. 331 · p3 · 3D · miejsce · `biegun-wyspy`
+      - próg wyspy – *limen insulae* · s. 331 · p3 · 3D · bryła jest · `prog-wyspy`
+      - bruzda okólna wyspy – *sulcus circularis insulae* · s. 331 · p3 · 3D · miejsce · `bruzda-okolna-wyspy`
+      - bruzda środkowa wyspy – *sulcus centralis insulae* · s. 331 · p3 · 3D · miejsce · `bruzda-srodkowa-wyspy`
+      - zakręty krótkie wyspy – *gyri breves insulae* · s. 331 · p3 · 3D · bryła jest · `zakrety-krotkie-wyspy`
+      - zakręt długi wyspy – *gyrus longus insulae* · s. 331 · p3 · 3D · bryła jest · `zakret-dlugi-wyspy`
+      - wieczka – *opercula* · s. 331 · p2 · 3D · nazwa zbiorcza · `wieczka`
+        - wieczko czołowe – *operculum frontale* · s. 331 · p3 · 3D · nazwa zbiorcza · `wieczko-czolowe`
+        - wieczko czołowo-ciemieniowe – *operculum frontoparietale* · s. 331 · p3 · 3D · nazwa zbiorcza · `wieczko-czolowo-ciemieniowe`
+        - wieczko skroniowe – *operculum temporale* · s. 331 · p3 · 3D · nazwa zbiorcza · `wieczko-skroniowe`
       - kora wyspowa – *cortex insularis* · s. 360 · p3 · 3D+S · miejsce · `kora-wyspowa`
-  - bruzdy półkul mózgu – *sulci cerebri* · s. 398 · p2 · 3D+S · nazwa zbiorcza · `bruzdy-polkul-mozgu`
+  - bruzdy półkul mózgu – *sulci cerebri* · s. 398 · p2 · 3D · nazwa zbiorcza · `bruzdy-polkul-mozgu`
     - bruzda boczna mózgu – *sulcus lateralis cerebri* · s. 317 · p2 · 3D+S · miejsce · `bruzda-boczna-mozgu`
-      - dół boczny mózgu – *fossa lateralis cerebri* · s. 318 · p4 · 3D+S · miejsce · `dol-boczny-mozgu`
-      - gałąź tylna bruzdy bocznej – *ramus posterior sulci lateralis* · s. 318 · p3 · 3D+S · miejsce · `galaz-tylna-bruzdy-bocznej`
-      - gałąź wstępująca bruzdy bocznej – *ramus ascendens sulci lateralis* · s. 318 · p3 · 3D+S · miejsce · `galaz-wstepujaca-bruzdy-bocznej`
-      - gałąź przednia bruzdy bocznej – *ramus anterior sulci lateralis* · s. 318 · p3 · 3D+S · miejsce · `galaz-przednia-bruzdy-bocznej`
-    - bruzda środkowa – *sulcus centralis* · s. 318 · p2 · 3D+S · miejsce · `bruzda-srodkowa`
+      - dół boczny mózgu – *fossa lateralis cerebri* · s. 318 · p4 · 3D · miejsce · `dol-boczny-mozgu`
+      - gałąź tylna bruzdy bocznej – *ramus posterior sulci lateralis* · s. 318 · p3 · 3D · miejsce · `galaz-tylna-bruzdy-bocznej`
+      - gałąź wstępująca bruzdy bocznej – *ramus ascendens sulci lateralis* · s. 318 · p3 · 3D · miejsce · `galaz-wstepujaca-bruzdy-bocznej`
+      - gałąź przednia bruzdy bocznej – *ramus anterior sulci lateralis* · s. 318 · p3 · 3D · miejsce · `galaz-przednia-bruzdy-bocznej`
+    - bruzda środkowa – *sulcus centralis* · s. 318 · p2 · 3D · miejsce · `bruzda-srodkowa`
     - bruzda ciemieniowo-potyliczna – *sulcus parietooccipitalis* · s. 318 · p2 · 3D+S · miejsce · `bruzda-ciemieniowo-potyliczna`
     - bruzda poboczna – *sulcus collateralis* · s. 327 · p3 · 3D+S · miejsce · `bruzda-poboczna`
       - część przednia bruzdy pobocznej – *sulcus rhinalis* · s. 330 · p4 · 3D+S · miejsce · `czesc-przednia-bruzdy-pobocznej`
     - bruzda ciała modzelowatego – *sulcus corporis callosi* · s. 323 · p3 · 3D+S · miejsce · `bruzda-ciala-modzelowatego`
     - bruzda obręczy – *sulcus cinguli* · s. 324 · p2 · 3D+S · miejsce · `bruzda-obreczy`
-      - część podczołowa bruzdy obręczy – *pars subfrontalis sulci cinguli* · s. 325 · p4 · 3D+S · miejsce · `czesc-podczolowa-bruzdy-obreczy`
-      - część brzeżna bruzdy obręczy – *pars marginalis sulci cinguli* · s. 325 · p3 · 3D+S · miejsce · `czesc-brzezna-bruzdy-obreczy`
+      - część podczołowa bruzdy obręczy – *pars subfrontalis sulci cinguli* · s. 325 · p4 · 3D · miejsce · `czesc-podczolowa-bruzdy-obreczy`
+      - część brzeżna bruzdy obręczy – *pars marginalis sulci cinguli* · s. 325 · p3 · 3D · miejsce · `czesc-brzezna-bruzdy-obreczy`
     - bruzda hipokampa – *sulcus hippocampi* · s. 325 · p3 · 3D+S · miejsce · `bruzda-hipokampa`
-  - zakręty mózgu – *gyri cerebri* · s. 398 · p2 · 3D+S · nazwa zbiorcza · `zakrety-mozgu`
+  - zakręty mózgu – *gyri cerebri* · s. 398 · p2 · 3D · nazwa zbiorcza · `zakrety-mozgu`
     - zakręty głębokie – *gyri profundi* · s. 316 · p4 · S · `zakrety-glebokie`
     - zakręty przejściowe – *gyri transitivi* · s. 316 · p4 · S · `zakrety-przejsciowe`
   - układ limbiczny · s. 361 · p2 · 3D+S · nazwa zbiorcza · `uklad-limbiczny`
@@ -150,7 +150,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - słup sklepienia – *columna fornicis* · s. 340 · p3 · 3D+S · bryła częściowa · `slup-sklepienia`
         - część wolna słupa sklepienia – *pars libera columnae fornicis* · s. 340 · p4 · 3D+S · bryła częściowa · `czesc-wolna-slupa-sklepienia`
         - część ukryta słupa sklepienia – *pars tecta columnae fornicis* · s. 340 · p4 · 3D+S · bryła częściowa · `czesc-ukryta-slupa-sklepienia`
-    - sklepienie grzbietowe – *fornix dorsalis* · s. 370 · p4 · S · nazwa zbiorcza · `sklepienie-grzbietowe`
+    - sklepienie grzbietowe – *fornix dorsalis* · s. 370 · p4 · 3D · nazwa zbiorcza · `sklepienie-grzbietowe`
     - węchomózgowie – *rhinencephalon* · s. 361 · p2 · 3D+S · nazwa zbiorcza · `wechomozgowie`
       - opuszka węchowa – *bulbus olfactorius* · s. 361 · p2 · 3D+S · czuciowe · bryła jest · `opuszka-wechowa`
         - warstwa włóknista zewnętrzna opuszki węchowej – *stratum fibrosum externum* · s. 362 · p4 · S · `warstwa-wloknista-zewnetrzna-opuszki-wechowej`
@@ -165,55 +165,55 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - pasmo węchowe – *tractus olfactorius* · s. 365 · p3 · 3D+S · czuciowe · bryła jest · `pasmo-wechowe`
         - jądro węchowe przednie – *nucleus olfactorius anterior* · s. 365 · p4 · 3D+S · bryła jest · `jadro-wechowe-przednie`
       - trójkąt węchowy – *trigonum olfactorium* · s. 365 · p3 · 3D+S · bryły brak · `trojkat-wechowy`
-      - prążki węchowe – *striae olfactoriae* · s. 400 · p3 · 3D+S · nazwa zbiorcza · `prazki-wechowe`
+      - prążki węchowe – *striae olfactoriae* · s. 400 · p3 · 3D · nazwa zbiorcza · `prazki-wechowe`
         - prążek węchowy boczny – *stria olfactoria lateralis* · s. 365 · p4 · 3D+S · bryły brak · `prazek-wechowy-boczny`
         - prążek węchowy przyśrodkowy – *stria olfactoria medialis* · s. 365 · p4 · 3D+S · bryły brak · `prazek-wechowy-przysrodkowy`
         - prążek węchowy pośredni – *stria olfactoria intermedia* · s. 365 · p4 · 3D+S · bryły brak · `prazek-wechowy-posredni`
       - istota dziurkowana przednia – *substantia perforata anterior* · s. 365 · p3 · 3D+S · bryły brak · `istota-dziurkowana-przednia`
-        - zakręt dziurkowany – *gyrus perforatus* · s. 365 · p4 · S · `zakret-dziurkowany`
-        - zakręt przekątny – *gyrus diagonalis* · s. 365 · p4 · S · `zakret-przekatny`
+        - zakręt dziurkowany – *gyrus perforatus* · s. 365 · p4 · 3D · miejsce · `zakret-dziurkowany`
+        - zakręt przekątny – *gyrus diagonalis* · s. 365 · p4 · 3D · miejsce · `zakret-przekatny`
       - zakręt półksiężycowaty – *gyrus semilunaris* · s. 366 · p4 · 3D+S · bryła częściowa · `zakret-polksiezycowaty`
-        - bruzda półpierścienna – *sulcus semianularis* · s. 366 · p4 · S · `bruzda-polpierscienna`
+        - bruzda półpierścienna – *sulcus semianularis* · s. 366 · p4 · 3D · miejsce · `bruzda-polpierscienna`
       - zakręt okalający – *gyrus ambiens* · s. 366 · p4 · 3D+S · bryła jest · `zakret-okalajacy`
     - przegroda kresomózgowia – *septum telencephali* · s. 367 · p2 · 3D+S · nazwa zbiorcza · `przegroda-kresomozgowia`
       - przegroda przezroczysta – *septum pellucidum* · s. 367 · p2 · 3D+S · bryła jest · `przegroda-przezroczysta`
-        - brzeg górny przegrody przezroczystej · s. 367 · p4 · S · `brzeg-gorny-przegrody-przezroczystej`
-        - brzeg przednio-dolny przegrody przezroczystej · s. 367 · p4 · S · `brzeg-przednio-dolny-przegrody-przezroczystej`
-        - brzeg tylno-dolny przegrody przezroczystej · s. 368 · p4 · S · `brzeg-tylno-dolny-przegrody-przezroczystej`
+        - brzeg górny przegrody przezroczystej · s. 367 · p4 · 3D · miejsce · `brzeg-gorny-przegrody-przezroczystej`
+        - brzeg przednio-dolny przegrody przezroczystej · s. 367 · p4 · 3D · miejsce · `brzeg-przednio-dolny-przegrody-przezroczystej`
+        - brzeg tylno-dolny przegrody przezroczystej · s. 368 · p4 · 3D · miejsce · `brzeg-tylno-dolny-przegrody-przezroczystej`
         - blaszki przegrody przezroczystej – *laminae septi pellucidi* · s. 368 · p4 · 3D+S · bryła częściowa · `blaszki-przegrody-przezroczystej`
         - jama przegrody przezroczystej – *cavum septi pellucidi* · s. 368 · p4 · 3D+S · miejsce · `jama-przegrody-przezroczystej`
-      - przegroda prawdziwa – *septum verum* · s. 367 · p3 · 3D+S · nazwa zbiorcza · `przegroda-prawdziwa`
+      - przegroda prawdziwa – *septum verum* · s. 367 · p3 · 3D · nazwa zbiorcza · `przegroda-prawdziwa`
         - zakręt przykrańcowy – *gyrus paraterminalis* · s. 368 · p3 · 3D+S · bryła częściowa · `zakret-przykrancowy`
-        - jądro przyśrodkowe przegrody – *nucleus medialis septi* · s. 368 · p4 · 3D+S · bryła częściowa · `jadro-przysrodkowe-przegrody`
-        - jądro boczne przegrody – *nucleus lateralis septi* · s. 368 · p4 · 3D+S · bryła częściowa · `jadro-boczne-przegrody`
+        - jądro przyśrodkowe przegrody – *nucleus medialis septi* · s. 368 · p4 · 3D · bryła częściowa · `jadro-przysrodkowe-przegrody`
+        - jądro boczne przegrody – *nucleus lateralis septi* · s. 368 · p4 · 3D · bryła częściowa · `jadro-boczne-przegrody`
     - krąg limbiczny · s. 361 · p4 · S · nazwa zbiorcza · `krag-limbiczny`
-    - płat limbiczny – *lobus limbicus* · s. 368 · p2 · 3D+S · nazwa zbiorcza · `plat-limbiczny`
-      - pas obwodowy płata limbicznego · s. 370 · p2 · 3D+S · nazwa zbiorcza · `pas-obwodowy-plata-limbicznego`
+    - płat limbiczny – *lobus limbicus* · s. 368 · p2 · 3D · nazwa zbiorcza · `plat-limbiczny`
+      - pas obwodowy płata limbicznego · s. 370 · p2 · 3D · nazwa zbiorcza · `pas-obwodowy-plata-limbicznego`
         - zakręt obręczy – *gyrus cinguli* · s. 326 · p2 · 3D+S · bryła jest · `zakret-obreczy`
-          - cieśń zakrętu obręczy – *isthmus gyri cinguli* · s. 326 · p3 · 3D+S · bryła jest · `ciesn-zakretu-obreczy`
+          - cieśń zakrętu obręczy – *isthmus gyri cinguli* · s. 326 · p3 · 3D · bryła jest · `ciesn-zakretu-obreczy`
         - pole podspoidłowe – *area subcallosa* · s. 326 · p3 · 3D+S · bryła jest · `pole-podspoidlowe`
-          - bruzda przywęchowa przednia – *sulcus parolfactorius anterior* · s. 326 · p4 · 3D+S · miejsce · `bruzda-przywechowa-przednia`
-          - bruzda przywęchowa tylna – *sulcus parolfactorius posterior* · s. 324 · p4 · 3D+S · miejsce · `bruzda-przywechowa-tylna`
+          - bruzda przywęchowa przednia – *sulcus parolfactorius anterior* · s. 326 · p4 · 3D · miejsce · `bruzda-przywechowa-przednia`
+          - bruzda przywęchowa tylna – *sulcus parolfactorius posterior* · s. 324 · p4 · 3D · miejsce · `bruzda-przywechowa-tylna`
         - zakręt hipokampa – *gyrus parahippocampalis* · s. 327 · p2 · 3D+S · bryła jest · `zakret-hipokampa`
           - hak zakrętu hipokampa – *uncus gyri parahippocampalis* · s. 327 · p3 · 3D+S · bryła częściowa · `hak-zakretu-hipokampa`
-            - rąbek haka – *limbus unci* · s. 370 · p4 · S · `rabek-haka`
-            - zakręt śródrąbkowy – *gyrus intralimbicus* · s. 371 · p4 · S · `zakret-srodrabkowy`
-            - zakręt hakowy – *gyrus uncinatus* · s. 371 · p4 · S · `zakret-hakowy`
-          - podkładka – *subiculum* · s. 372 · p4 · S · `podkladka`
-          - przedpodkładka – *presubiculum* · s. 374 · p4 · S · `przedpodkladka`
-          - przypodkładka – *parasubiculum* · s. 374 · p4 · S · `przypodkladka`
+            - rąbek haka – *limbus unci* · s. 370 · p4 · 3D · miejsce · `rabek-haka`
+            - zakręt śródrąbkowy – *gyrus intralimbicus* · s. 371 · p4 · 3D · miejsce · `zakret-srodrabkowy`
+            - zakręt hakowy – *gyrus uncinatus* · s. 371 · p4 · 3D · miejsce · `zakret-hakowy`
+          - podkładka – *subiculum* · s. 372 · p4 · 3D+S · miejsce · `podkladka`
+          - przedpodkładka – *presubiculum* · s. 374 · p4 · 3D+S · miejsce · `przedpodkladka`
+          - przypodkładka – *parasubiculum* · s. 374 · p4 · 3D+S · miejsce · `przypodkladka`
           - pole śródwęchowe – *area entorhinalis* · s. 374 · p4 · 3D+S · miejsce · `pole-srodwechowe`
-      - pas dośrodkowy płata limbicznego · s. 370 · p2 · 3D+S · nazwa zbiorcza · `pas-dosrodkowy-plata-limbicznego`
+      - pas dośrodkowy płata limbicznego · s. 370 · p2 · 3D · nazwa zbiorcza · `pas-dosrodkowy-plata-limbicznego`
         - nawleczka szara – *indusium griseum* · s. 370 · p4 · 3D+S · bryły brak · `nawleczka-szara`
           - prążek podłużny przyśrodkowy – *stria longitudinalis medialis* · s. 370 · p4 · 3D+S · bryły brak · `prazek-podluzny-przysrodkowy`
           - prążek podłużny boczny – *stria longitudinalis lateralis* · s. 370 · p4 · 3D+S · bryły brak · `prazek-podluzny-boczny`
-        - zakręt tasiemeczkowy – *gyrus fasciolaris* · s. 370 · p4 · S · `zakret-tasiemeczkowy`
-          - bruzda zębato-tasiemeczkowa – *sulcus dentatofasciolaris* · s. 370 · p4 · S · `bruzda-zebato-tasiemeczkowa`
+        - zakręt tasiemeczkowy – *gyrus fasciolaris* · s. 370 · p4 · 3D · miejsce · `zakret-tasiemeczkowy`
+          - bruzda zębato-tasiemeczkowa – *sulcus dentatofasciolaris* · s. 370 · p4 · 3D · miejsce · `bruzda-zebato-tasiemeczkowa`
         - zakręt zębaty – *gyrus dentatus* · s. 370 · p3 · 3D+S · bryły brak · `zakret-zebaty`
-          - bruzda strzępkowo-zębata – *sulcus fimbriodentatus* · s. 370 · p4 · S · `bruzda-strzepkowo-zebata`
-          - pole strzępkowo-zębate – *area fimbriodentata* · s. 373 · p4 · S · `pole-strzepkowo-zebate`
+          - bruzda strzępkowo-zębata – *sulcus fimbriodentatus* · s. 370 · p4 · 3D+S · miejsce · `bruzda-strzepkowo-zebata`
+          - pole strzępkowo-zębate – *area fimbriodentata* · s. 373 · p4 · 3D · miejsce · `pole-strzepkowo-zebate`
           - warstwy kory zakrętu zębatego · s. 373 · p4 · S · ×3 · `warstwy-kory-zakretu-zebatego`
-        - zakręty Andrzeja Retziusa – *gyri Andreae Retzii* · s. 371 · p4 · S · `zakrety-andrzeja-retziusa`
+        - zakręty Andrzeja Retziusa – *gyri Andreae Retzii* · s. 371 · p4 · 3D · miejsce · `zakrety-andrzeja-retziusa`
         - hipokamp – *hippocampus* · s. 341 · p2 · 3D+S · bryła jest · `hipokamp`
           - stopa hipokampa – *pes hippocampi* · s. 341 · p3 · 3D+S · bryła jest · `stopa-hipokampa`
             - szpony hipokampa – *digitationes hippocampi* · s. 341 · p4 · 3D+S · bryły brak · `szpony-hipokampa`
@@ -221,14 +221,14 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - pola hipokampa · s. 374 · p4 · S · ×5 · `pola-hipokampa`
           - warstwy kory hipokampa · s. 373 · p4 · S · ×3 · `warstwy-kory-hipokampa`
           - włókna przeszywające · s. 375 · p4 · S · `wlokna-przeszywajace`
-    - kora czołowo-oczodołowa · s. 374 · p4 · S · `kora-czolowo-oczodolowa`
+    - kora czołowo-oczodołowa · s. 374 · p4 · 3D · miejsce · `kora-czolowo-oczodolowa`
     - jądro prążka krańcowego – *nucleus striae terminalis* · s. 375 · p4 · 3D+S · bryła jest · `jadro-prazka-krancowego`
   - kora mózgu – *cortex cerebri* · s. 342 · p2 · 3D+S · bryła jest · `kora-mozgu`
-    - kora nowa – *neocortex* · s. 345 · p4 · S · `kora-nowa`
+    - kora nowa – *neocortex* · s. 345 · p4 · 3D+S · miejsce · `kora-nowa`
       - kora homotypowa · s. 348 · p4 · S · `kora-homotypowa`
       - kora heterotypowa · s. 348 · p4 · S · nazwa zbiorcza · `kora-heterotypowa`
         - kora bezziarnista – *cortex agranularis* · s. 348 · p4 · S · `kora-bezziarnista`
-        - kora ziarnista – *cortex granularis* · s. 348 · p4 · S · `kora-ziarnista`
+        - kora ziarnista – *cortex granularis* · s. 348 · p4 · 3D+S · miejsce · `kora-ziarnista`
       - kora jednoprążkowa – *cortex unistriatus* · s. 350 · p4 · S · `kora-jednoprazkowa`
       - kora dwuprążkowa – *cortex bistriatus* · s. 350 · p4 · S · `kora-dwuprazkowa`
       - kora wieloprążkowa – *cortex multistriatus* · s. 350 · p4 · S · `kora-wieloprazkowa`
@@ -237,7 +237,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - warstwa ziarnista zewnętrzna – *lamina granularis externa* · s. 346 · p4 · S · `warstwa-ziarnista-zewnetrzna`
         - prążek warstwy ziarnistej zewnętrznej – *stria laminae granularis externae* · s. 349 · p4 · S · `prazek-warstwy-ziarnistej-zewnetrznej`
       - warstwa piramidalna – *lamina pyramidalis* · s. 346 · p4 · S · `warstwa-piramidalna`
-      - warstwa ziarnista wewnętrzna – *lamina granularis interna* · s. 347 · p4 · S · `warstwa-ziarnista-wewnetrzna`
+      - warstwa ziarnista wewnętrzna – *lamina granularis interna* · s. 347 · p4 · 3D+S · miejsce · `warstwa-ziarnista-wewnetrzna`
         - prążek warstwy ziarnistej wewnętrznej – *stria laminae granularis internae* · s. 349 · p4 · S · `prazek-warstwy-ziarnistej-wewnetrznej`
       - warstwa zwojowa – *lamina ganglionaris* · s. 347 · p4 · S · `warstwa-zwojowa`
         - prążek warstwy zwojowej – *stria laminae ganglionaris* · s. 350 · p4 · S · `prazek-warstwy-zwojowej`
@@ -250,53 +250,53 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - włókna nerwowe styczne – *neurofibrae tangentiales* · s. 350 · p4 · S · `wlokna-nerwowe-styczne`
       - włókna nerwowe promieniste – *neurofibrae radiales* · s. 350 · p4 · S · `wlokna-nerwowe-promieniste`
       - promienie rdzenne – *radii medullares* · s. 350 · p4 · S · `promienie-rdzenne`
-    - kora filogenetycznie stara – *allocortex* · s. 350 · p4 · S · nazwa zbiorcza · `kora-filogenetycznie-stara`
-      - kora dawna – *paleocortex* · s. 345 · p4 · S · `kora-dawna`
-      - kora stara – *archicortex* · s. 345 · p4 · S · `kora-stara`
-      - peripaleocortex – *peripaleocortex* · s. 350 · p4 · S · `peripaleocortex`
-      - periarchicortex – *periarchicortex* · s. 350 · p4 · S · nazwa zbiorcza · `periarchicortex`
-    - pola cytoarchitektoniczne · s. 351 · p4 · 3D+S · ×44 · miejsce · `pola-cytoarchitektoniczne`
-    - pola mieloarchitektoniczne · s. 352 · p4 · S · `pola-mieloarchitektoniczne`
-    - pola mielogenetyczne · s. 352 · p4 · S · `pola-mielogenetyczne`
-    - pola glioarchitektoniczne · s. 353 · p4 · S · `pola-glioarchitektoniczne`
-    - pola angioarchitektoniczne · s. 353 · p4 · S · `pola-angioarchitektoniczne`
-    - okolica czołowa kory – *regio frontalis* · s. 352 · p4 · S · `okolica-czolowa-kory`
-    - okolica przedśrodkowa kory – *regio precentralis* · s. 352 · p4 · S · `okolica-przedsrodkowa-kory`
-    - okolica zaśrodkowa kory – *regio postcentralis* · s. 352 · p4 · S · `okolica-zasrodkowa-kory`
-    - okolica ciemieniowa górna kory – *regio parietalis superior* · s. 352 · p4 · S · `okolica-ciemieniowa-gorna-kory`
-    - okolica ciemieniowa dolna kory – *regio parietalis inferior* · s. 352 · p4 · S · `okolica-ciemieniowa-dolna-kory`
-    - okolica skroniowa kory – *regio temporalis* · s. 352 · p4 · S · `okolica-skroniowa-kory`
-    - okolica potyliczna kory – *regio occipitalis* · s. 352 · p4 · S · `okolica-potyliczna-kory`
-    - okolica wyspowa kory – *regio insularis* · s. 352 · p4 · S · `okolica-wyspowa-kory`
-    - okolica limbiczna kory – *regio limbica* · s. 352 · p4 · S · `okolica-limbiczna-kory`
-    - pola rzutowe · s. 353 · p3 · 3D+S · nazwa zbiorcza · `pola-rzutowe`
-    - pola kojarzeniowe · s. 354 · p3 · 3D+S · nazwa zbiorcza · `pola-kojarzeniowe`
-      - asocjacyjna kora czołowa · s. 359 · p3 · 3D+S · miejsce · `asocjacyjna-kora-czolowa`
-      - asocjacyjna kora płatów ciemieniowego, potylicznego i skroniowego · s. 359 · p4 · 3D+S · miejsce · `asocjacyjna-kora-platow-ciemieniowego-potylicznego-i-skroniowego`
+    - kora filogenetycznie stara – *allocortex* · s. 350 · p4 · 3D · nazwa zbiorcza · `kora-filogenetycznie-stara`
+      - kora dawna – *paleocortex* · s. 345 · p4 · 3D · miejsce · `kora-dawna`
+      - kora stara – *archicortex* · s. 345 · p4 · 3D · miejsce · `kora-stara`
+      - peripaleocortex – *peripaleocortex* · s. 350 · p4 · 3D · miejsce · `peripaleocortex`
+      - periarchicortex – *periarchicortex* · s. 350 · p4 · 3D · nazwa zbiorcza · `periarchicortex`
+    - pola cytoarchitektoniczne · s. 351 · p4 · 3D · ×44 · miejsce · `pola-cytoarchitektoniczne`
+    - pola mieloarchitektoniczne · s. 352 · p4 · 3D · miejsce · `pola-mieloarchitektoniczne`
+    - pola mielogenetyczne · s. 352 · p4 · 3D · miejsce · `pola-mielogenetyczne`
+    - pola glioarchitektoniczne · s. 353 · p4 · 3D · miejsce · `pola-glioarchitektoniczne`
+    - pola angioarchitektoniczne · s. 353 · p4 · 3D · miejsce · `pola-angioarchitektoniczne`
+    - okolica czołowa kory – *regio frontalis* · s. 352 · p4 · 3D · miejsce · `okolica-czolowa-kory`
+    - okolica przedśrodkowa kory – *regio precentralis* · s. 352 · p4 · 3D · miejsce · `okolica-przedsrodkowa-kory`
+    - okolica zaśrodkowa kory – *regio postcentralis* · s. 352 · p4 · 3D · miejsce · `okolica-zasrodkowa-kory`
+    - okolica ciemieniowa górna kory – *regio parietalis superior* · s. 352 · p4 · 3D · miejsce · `okolica-ciemieniowa-gorna-kory`
+    - okolica ciemieniowa dolna kory – *regio parietalis inferior* · s. 352 · p4 · 3D · miejsce · `okolica-ciemieniowa-dolna-kory`
+    - okolica skroniowa kory – *regio temporalis* · s. 352 · p4 · 3D · miejsce · `okolica-skroniowa-kory`
+    - okolica potyliczna kory – *regio occipitalis* · s. 352 · p4 · 3D · miejsce · `okolica-potyliczna-kory`
+    - okolica wyspowa kory – *regio insularis* · s. 352 · p4 · 3D · miejsce · `okolica-wyspowa-kory`
+    - okolica limbiczna kory – *regio limbica* · s. 352 · p4 · 3D · miejsce · `okolica-limbiczna-kory`
+    - pola rzutowe · s. 353 · p3 · 3D · nazwa zbiorcza · `pola-rzutowe`
+    - pola kojarzeniowe · s. 354 · p3 · 3D · nazwa zbiorcza · `pola-kojarzeniowe`
+      - asocjacyjna kora czołowa · s. 359 · p3 · 3D · miejsce · `asocjacyjna-kora-czolowa`
+      - asocjacyjna kora płatów ciemieniowego, potylicznego i skroniowego · s. 359 · p4 · 3D · miejsce · `asocjacyjna-kora-platow-ciemieniowego-potylicznego-i-skroniowego`
     - kora ruchowa · s. 355 · p2 · 3D+S · nazwa zbiorcza · `kora-ruchowa`
       - pierwotna kora ruchowa · s. 355 · p2 · 3D+S · miejsce · `pierwotna-kora-ruchowa`
       - kora przedruchowa · s. 355 · p2 · 3D+S · miejsce · `kora-przedruchowa`
-      - dodatkowe pole ruchowe · s. 356 · p4 · 3D+S · miejsce · `dodatkowe-pole-ruchowe`
-    - korowy ośrodek spojrzenia w bok · s. 356 · p3 · 3D+S · miejsce · `korowy-osrodek-spojrzenia-w-bok`
+      - dodatkowe pole ruchowe · s. 356 · p4 · 3D · miejsce · `dodatkowe-pole-ruchowe`
+    - korowy ośrodek spojrzenia w bok · s. 356 · p3 · 3D · miejsce · `korowy-osrodek-spojrzenia-w-bok`
     - kora czuciowa · s. 356 · p2 · 3D+S · nazwa zbiorcza · `kora-czuciowa`
-      - pierwotna kora czuciowa · s. 356 · p2 · 3D+S · miejsce · `pierwotna-kora-czuciowa`
-      - wtórna kora czuciowa · s. 357 · p3 · 3D+S · miejsce · `wtorna-kora-czuciowa`
-      - drugie przedstawicielstwo czuciowe · s. 357 · p4 · 3D+S · miejsce · `drugie-przedstawicielstwo-czuciowe`
+      - pierwotna kora czuciowa · s. 356 · p2 · 3D · miejsce · `pierwotna-kora-czuciowa`
+      - wtórna kora czuciowa · s. 357 · p3 · 3D · miejsce · `wtorna-kora-czuciowa`
+      - drugie przedstawicielstwo czuciowe · s. 357 · p4 · 3D · miejsce · `drugie-przedstawicielstwo-czuciowe`
     - kora wzrokowa · s. 357 · p2 · 3D+S · nazwa zbiorcza · `kora-wzrokowa`
       - pole prążkowe – *area striata* · s. 358 · p2 · 3D+S · miejsce · `pole-prazkowe`
-        - prążek Gennariego · s. 342 · p4 · S · `prazek-gennariego`
-      - pole przyprążkowe – *area parastriata* · s. 358 · p3 · 3D+S · miejsce · `pole-przyprazkowe`
-      - pole okołoprążkowe – *area peristriata* · s. 358 · p3 · 3D+S · miejsce · `pole-okoloprazkowe`
+        - prążek Gennariego · s. 342 · p4 · 3D+S · miejsce · `prazek-gennariego`
+      - pole przyprążkowe – *area parastriata* · s. 358 · p3 · 3D · miejsce · `pole-przyprazkowe`
+      - pole okołoprążkowe – *area peristriata* · s. 358 · p3 · 3D · miejsce · `pole-okoloprazkowe`
     - kora słuchowa · s. 358 · p2 · 3D+S · nazwa zbiorcza · `kora-sluchowa`
       - pierwotna kora słuchowa · s. 358 · p2 · 3D+S · miejsce · `pierwotna-kora-sluchowa`
-      - wtórne pole słuchowe · s. 359 · p3 · 3D+S · miejsce · `wtorne-pole-sluchowe`
+      - wtórne pole słuchowe · s. 359 · p3 · 3D · miejsce · `wtorne-pole-sluchowe`
     - kora smakowa · s. 358 · p3 · 3D+S · miejsce · `kora-smakowa`
     - kora węchowa · s. 353 · p3 · 3D+S · nazwa zbiorcza · `kora-wechowa`
       - pierwotna kora węchowa · s. 366 · p3 · 3D+S · nazwa zbiorcza · `pierwotna-kora-wechowa`
       - wtórna kora węchowa · s. 412 · p4 · 3D+S · nazwa zbiorcza · `wtorna-kora-wechowa`
-    - ośrodek ruchowy mowy · s. 356 · p2 · 3D+S · miejsce · `osrodek-ruchowy-mowy`
-    - ośrodek czuciowy mowy · s. 359 · p2 · 3D+S · miejsce · `osrodek-czuciowy-mowy`
-    - korowe zakończenie drogi z narządu równowagi · s. 358 · p4 · S · `korowe-zakonczenie-drogi-z-narzadu-rownowagi`
+    - ośrodek ruchowy mowy · s. 356 · p2 · 3D · miejsce · `osrodek-ruchowy-mowy`
+    - ośrodek czuciowy mowy · s. 359 · p2 · 3D · miejsce · `osrodek-czuciowy-mowy`
+    - korowe zakończenie drogi z narządu równowagi · s. 358 · p4 · 3D+S · miejsce · `korowe-zakonczenie-drogi-z-narzadu-rownowagi`
   - komora boczna – *ventriculus lateralis* · s. 332 · p2 · 3D+S · nazwa zbiorcza · `komora-boczna`
     - róg przedni komory bocznej – *cornu anterius ventriculi lateralis* · s. 334 · p2 · 3D+S · bryła jest · `rog-przedni-komory-bocznej`
       - ściana górna rogu przedniego komory bocznej · s. 334 · p4 · S · nazwa zbiorcza · `sciana-gorna-rogu-przedniego-komory-bocznej`
@@ -305,7 +305,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - część środkowa komory bocznej – *pars centralis ventriculi lateralis* · s. 334 · p2 · 3D+S · bryła jest · `czesc-srodkowa-komory-bocznej`
       - ściana górna części środkowej komory bocznej · s. 334 · p4 · S · nazwa zbiorcza · `sciana-gorna-czesci-srodkowej-komory-bocznej`
       - ściana dolna części środkowej komory bocznej · s. 334 · p4 · S · nazwa zbiorcza · `sciana-dolna-czesci-srodkowej-komory-bocznej`
-    - trójkąt komory bocznej – *trigonum ventriculi lateralis* · s. 334 · p3 · 3D+S · bryła jest · `trojkat-komory-bocznej`
+    - trójkąt komory bocznej – *trigonum ventriculi lateralis* · s. 334 · p3 · 3D · bryła jest · `trojkat-komory-bocznej`
     - róg dolny komory bocznej – *cornu inferius ventriculi lateralis* · s. 340 · p2 · 3D+S · bryła jest · `rog-dolny-komory-bocznej`
       - ściana górno-boczna rogu dolnego komory bocznej · s. 340 · p4 · S · nazwa zbiorcza · `sciana-gorno-boczna-rogu-dolnego-komory-bocznej`
       - ściana dolno-przyśrodkowa rogu dolnego komory bocznej · s. 340 · p4 · S · nazwa zbiorcza · `sciana-dolno-przysrodkowa-rogu-dolnego-komory-bocznej`
@@ -319,16 +319,16 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - opuszka rogu tylnego – *bulbus cornus posterioris* · s. 341 · p4 · 3D+S · bryły brak · `opuszka-rogu-tylnego`
     - splot naczyniówkowy komory bocznej – *plexus choroideus ventriculi lateralis* · s. 335 · p3 · 3D+S · bryła jest · `splot-naczyniowkowy-komory-bocznej`
       - kłębek naczyniówkowy – *glomus choroideum* · s. 335 · p4 · 3D+S · bryła częściowa · `klebek-naczyniowkowy`
-      - tkanka naczyniówkowa – *tela choroidea* · s. 335 · p4 · S · `tkanka-naczyniowkowa`
+      - tkanka naczyniówkowa – *tela choroidea* · s. 335 · p4 · 3D · bryły brak · `tkanka-naczyniowkowa`
     - szczelina naczyniówkowa – *fissura choroidea* · s. 338 · p4 · 3D+S · miejsce · `szczelina-naczyniowkowa`
-      - taśma sklepienia – *tenia fornicis* · s. 336 · p4 · S · `tasma-sklepienia`
+      - taśma sklepienia – *tenia fornicis* · s. 336 · p4 · 3D+S · miejsce · `tasma-sklepienia`
   - jądra podstawne – *nuclei basales* · s. 375 · p2 · 3D+S · nazwa zbiorcza · `jadra-podstawne`
     - ciało prążkowane – *corpus striatum* · s. 379 · p2 · 3D+S · nazwa zbiorcza · `cialo-prazkowane`
       - prążkowie – *striatum* · s. 382 · p3 · 3D+S · nazwa zbiorcza · `prazkowie`
         - jądro półleżące – *nucleus accumbens* · s. 382 · p3 · 3D+S · bryła jest · `jadro-pollezace`
         - włókna korowo-prążkowiowe – *tractus corticostriatalis* · s. 383 · p4 · S · `wlokna-korowo-prazkowiowe`
         - włókna wzgórzowo-prążkowiowe – *tractus thalamostriatalis* · s. 382 · p4 · S · `wlokna-wzgorzowo-prazkowiowe`
-        - włókna z istoty czarnej do prążkowia – *tractus nigrostriatalis* · s. 383 · p4 · S · `wlokna-z-istoty-czarnej-do-prazkowia`
+        - włókna z istoty czarnej do prążkowia – *tractus nigrostriatalis* · s. 383 · p4 · 3D+S · bryły brak · `wlokna-z-istoty-czarnej-do-prazkowia`
         - połączenia prążkowia z gałką bladą – *tractus striatopallidalis* · s. 383 · p4 · S · `polaczenia-prazkowia-z-galka-blada`
         - połączenia prążkowia z istotą czarną – *tractus striatonigralis* · s. 384 · p4 · S · `polaczenia-prazkowia-z-istota-czarna`
       - jądro ogoniaste – *nucleus caudatus* · s. 379 · p2 · 3D+S · nazwa zbiorcza · `jadro-ogoniaste`
@@ -346,11 +346,11 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - włókna z gałki bladej do istoty czarnej – *tractus pallidonigralis* · s. 384 · p4 · S · `wlokna-z-galki-bladej-do-istoty-czarnej`
           - włókna z gałki bladej do jąder uzdeczki – *tractus pallidohabenularis* · s. 384 · p4 · S · `wlokna-z-galki-bladej-do-jader-uzdeczki`
         - blaszka rdzenna boczna jądra soczewkowatego – *lamina medullaris lateralis nuclei lentiformis* · s. 382 · p4 · 3D+S · bryły brak · `blaszka-rdzenna-boczna-jadra-soczewkowatego`
-        - kanał Gratioleta · s. 381 · p4 · S · `kanal-gratioleta`
-      - pasma istoty szarej między jądrem ogoniastym a skorupą · s. 382 · p4 · S · `pasma-istoty-szarej-miedzy-jadrem-ogoniastym-a-skorupa`
+        - kanał Gratioleta · s. 381 · p4 · 3D · miejsce · `kanal-gratioleta`
+      - pasma istoty szarej między jądrem ogoniastym a skorupą · s. 382 · p4 · 3D+S · bryły brak · `pasma-istoty-szarej-miedzy-jadrem-ogoniastym-a-skorupa`
     - przedmurze – *claustrum* · s. 385 · p2 · 3D+S · bryła jest · `przedmurze`
       - włókna korowo-przedmurzowe · s. 386 · p4 · S · `wlokna-korowo-przedmurzowe`
-    - istota bezimienna – *substantia innominata* · s. 381 · p4 · 3D+S · bryła częściowa · `istota-bezimienna`
+    - istota bezimienna – *substantia innominata* · s. 381 · p4 · 3D · bryła częściowa · `istota-bezimienna`
     - układ pozapiramidowy · s. 384 · p4 · S · nazwa zbiorcza · `uklad-pozapiramidowy`
     - ciało migdałowate – *corpus amygdaloideum* · s. 386 · p2 · 3D+S · nazwa zbiorcza · `cialo-migdalowate`
       - część korowo-przyśrodkowa ciała migdałowatego – *pars corticomedialis corporis amygdaloidei* · s. 387 · p3 · 3D+S · nazwa zbiorcza · `czesc-korowo-przysrodkowa-ciala-migdalowatego`
@@ -363,7 +363,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - jądro boczne ciała migdałowatego – *nucleus lateralis amygdalae* · s. 387 · p4 · 3D+S · bryła jest · `jadro-boczne-ciala-migdalowatego`
       - droga migdałowata brzuszna · s. 387 · p4 · S · `droga-migdalowata-brzuszna`
   - istota biała półkul – *substantia alba hemispheriorum* · s. 388 · p2 · 3D+S · bryła jest · `istota-biala-polkul`
-    - pętla konarowa – *ansa peduncularis* · s. 381 · p4 · S · `petla-konarowa`
+    - pętla konarowa – *ansa peduncularis* · s. 381 · p4 · 3D+S · bryły brak · `petla-konarowa`
     - środek półowalny – *centrum semiovale* · s. 388 · p4 · 3D+S · miejsce · `srodek-polowalny`
     - torebka wewnętrzna – *capsula interna* · s. 388 · p2 · 3D+S · nazwa zbiorcza · `torebka-wewnetrzna`
       - odnoga przednia torebki wewnętrznej – *crus anterius capsulae internae* · s. 388 · p3 · 3D+S · bryła częściowa · `odnoga-przednia-torebki-wewnetrznej`
@@ -388,15 +388,15 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - włókna śródkorowe · s. 396 · p4 · S · `wlokna-srodkorowe`
       - włókna kojarzeniowe krótkie · s. 396 · p4 · 3D+S · nazwa zbiorcza · `wlokna-kojarzeniowe-krotkie`
         - włókna łukowate krótkie – *fibrae arcuatae breves* · s. 396 · p4 · 3D+S · bryły brak · `wlokna-lukowate-krotkie`
-        - włókna łukowate długie – *fibrae arcuatae longae* · s. 396 · p4 · S · `wlokna-lukowate-dlugie`
+        - włókna łukowate długie – *fibrae arcuatae longae* · s. 396 · p4 · 3D+S · bryły brak · `wlokna-lukowate-dlugie`
       - włókna kojarzeniowe długie · s. 396 · p3 · 3D+S · nazwa zbiorcza · `wlokna-kojarzeniowe-dlugie`
         - obręcz – *cingulum* · s. 397 · p3 · 3D+S · bryły brak · `obrecz`
         - pęczek haczykowaty mózgu – *fasciculus uncinatus cerebri* · s. 397 · p3 · 3D+S · bryły brak · `peczek-haczykowaty-mozgu`
         - pęczek podłużny górny – *fasciculus longitudinalis superior* · s. 398 · p3 · 3D+S · bryły brak · `peczek-podluzny-gorny`
-          - pęczek łukowaty – *fasciculus arcuatus* · s. 398 · p4 · 3D+S · bryły brak · `peczek-lukowaty`
+          - pęczek łukowaty – *fasciculus arcuatus* · s. 398 · p4 · 3D · bryły brak · `peczek-lukowaty`
         - pęczek podłużny dolny – *fasciculus longitudinalis inferior* · s. 398 · p3 · 3D+S · bryły brak · `peczek-podluzny-dolny`
         - pęczek podspoidłowy – *fasciculus subcallosus* · s. 398 · p3 · 3D+S · bryły brak · `peczek-podspoidlowy`
-        - pęczek potyliczny pionowy – *fasciculus occipitalis verticalis* · s. 398 · p3 · 3D+S · bryły brak · `peczek-potyliczny-pionowy`
+        - pęczek potyliczny pionowy – *fasciculus occipitalis verticalis* · s. 398 · p3 · 3D · bryły brak · `peczek-potyliczny-pionowy`
 
 ## Odsyłacze
 

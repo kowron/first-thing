@@ -2,7 +2,7 @@
 
 139 struktur z pełnym wpisem – to samo co w `rejestr_rdzen.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_rdzen.json`. Na końcu odsyłacze (107): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -23,8 +23,8 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - zgrubienie lędźwiowe – *intumescentia lumbalis* · s. 59 · p2 · 3D+S · L1–S3 · bryła częściowa · `zgrubienie-ledzwiowe`
   - stożek rdzeniowy – *conus medullaris* · s. 58 · p2 · 3D+S · S4, S5, Co · bryła częściowa · `stozek-rdzeniowy`
   - nić końcowa – *filum terminale* · s. 58 · p2 · 3D+S · bryły brak · `nic-koncowa`
-  - krzywizna szyjna rdzenia kręgowego – *flexura cervicalis medullae spinalis* · s. 61 · p4 · 3D+S · miejsce · `krzywizna-szyjna-rdzenia-kregowego`
-  - krzywizna piersiowa rdzenia kręgowego – *flexura thoracica medullae spinalis* · s. 61 · p4 · 3D+S · miejsce · `krzywizna-piersiowa-rdzenia-kregowego`
+  - krzywizna szyjna rdzenia kręgowego – *flexura cervicalis medullae spinalis* · s. 61 · p4 · 3D · miejsce · `krzywizna-szyjna-rdzenia-kregowego`
+  - krzywizna piersiowa rdzenia kręgowego – *flexura thoracica medullae spinalis* · s. 61 · p4 · 3D · miejsce · `krzywizna-piersiowa-rdzenia-kregowego`
   - część szyjna rdzenia kręgowego – *pars cervicalis medullae spinalis* · s. 66 · p2 · 3D+S · C1–C8 · bryła częściowa · `czesc-szyjna-rdzenia-kregowego`
   - część piersiowa rdzenia kręgowego – *pars thoracica medullae spinalis* · s. 66 · p2 · 3D+S · Th1–Th12 · bryła częściowa · `czesc-piersiowa-rdzenia-kregowego`
   - część lędźwiowa rdzenia kręgowego – *pars lumbalis medullae spinalis* · s. 66 · p2 · 3D+S · L1–L5 · bryła częściowa · `czesc-ledzwiowa-rdzenia-kregowego`
@@ -32,8 +32,8 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - neuromery · s. 66 · p3 · 3D+S · ×31 · bryła częściowa · `neuromery`
   - szczelina pośrodkowa przednia rdzenia kręgowego – *fissura mediana anterior medullae spinalis* · s. 62 · p3 · 3D+S · miejsce · `szczelina-posrodkowa-przednia-rdzenia-kregowego`
   - bruzda pośrodkowa tylna rdzenia kręgowego – *sulcus medianus posterior medullae spinalis* · s. 64 · p3 · 3D+S · miejsce · `bruzda-posrodkowa-tylna-rdzenia-kregowego`
-  - pole korzeniowe przednie – *area radicularis anterior* · s. 63 · p4 · 3D+S · miejsce · `pole-korzeniowe-przednie`
-  - pole korzeniowe tylne – *area radicularis posterior* · s. 64 · p4 · 3D+S · miejsce · `pole-korzeniowe-tylne`
+  - pole korzeniowe przednie – *area radicularis anterior* · s. 63 · p4 · 3D · miejsce · `pole-korzeniowe-przednie`
+  - pole korzeniowe tylne – *area radicularis posterior* · s. 64 · p4 · 3D · miejsce · `pole-korzeniowe-tylne`
   - kanał środkowy rdzenia kręgowego – *canalis centralis medullae spinalis* · s. 68 · p3 · 3D+S · bryła jest · `kanal-srodkowy-rdzenia-kregowego`
     - komora końcowa – *ventriculus terminalis* · s. 75 · p4 · 3D+S · bryły brak · `komora-koncowa`
     - wyściółka – *ependyma* · s. 75 · p4 · S · `wysciolka`
@@ -83,7 +83,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - podstawa rogu tylnego – *basis cornus posterioris* · s. 70 · p4 · S · `podstawa-rogu-tylnego`
     - twór siatkowaty rdzenia kręgowego – *formatio reticularis* · s. 71 · p4 · 3D+S · najwyraźniej w części szyjnej · bryła jest · `twor-siatkowaty-rdzenia-kregowego`
     - warstwa brzeżna – *zona marginalis* · s. 79 · p4 · S · czuciowe · `warstwa-brzezna`
-    - istota galaretowata – *substantia gelatinosa* · s. 70 · p4 · S · czuciowe · `istota-galaretowata`
+    - istota galaretowata – *substantia gelatinosa* · s. 70 · p4 · 3D+S · czuciowe · bryły brak · `istota-galaretowata`
     - jądro własne rogu tylnego – *nucleus proprius cornus posterioris* · s. 79 · p4 · 3D+S · czuciowe · cały rdzeń, największe w części krzyżowej i lędźwiowej · bryła jest · `jadro-wlasne-rogu-tylnego`
     - jądro piersiowe – *nucleus thoracicus* · s. 79 · p4 · 3D+S · czuciowe · C8–L2 (L3) · bryły brak · `jadro-piersiowe`
   - istota szara pośrednia – *substantia grisea intermedia* · s. 69 · p3 · 3D+S · nazwa zbiorcza · `istota-szara-posrednia`
@@ -94,15 +94,15 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - jądro pośrednio-przyśrodkowe – *nucleus intermediomedialis* · s. 80 · p4 · 3D+S · bryła jest · `jadro-posrednio-przysrodkowe`
     - istota pośrednia boczna – *substantia intermedia lateralis* · s. 69 · p3 · 3D+S · współczulne, przywspółczulne · bryła jest · `istota-posrednia-boczna`
       - róg boczny rdzenia kręgowego – *cornu laterale medullae spinalis* · s. 69 · p3 · 3D+S · współczulne · część piersiowa · bryła częściowa · `rog-boczny-rdzenia-kregowego`
-      - ośrodki współczulne rdzenia kręgowego · s. 117 · p4 · S · współczulne · C8–L2 (L3) · nazwa zbiorcza · `osrodki-wspolczulne-rdzenia-kregowego`
-        - ośrodki naczynioruchowe · s. 118 · p4 · S · współczulne · (C8) Th1–L2 · `osrodki-naczynioruchowe`
-        - ośrodki włosoruchowe · s. 119 · p4 · S · współczulne · jak naczynioruchowe · `osrodki-wlosoruchowe`
-        - ośrodki wydzielnicze potu · s. 119 · p4 · S · współczulne · jak naczynioruchowe · `osrodki-wydzielnicze-potu`
-        - ośrodki współczulne narządów wewnętrznych · s. 119 · p4 · S · współczulne · Th1–L3 · `osrodki-wspolczulne-narzadow-wewnetrznych`
-    - ośrodki przywspółczulne rdzenia kręgowego · s. 119 · p4 · S · przywspółczulne · S2–S4 · nazwa zbiorcza · `osrodki-przywspolczulne-rdzenia-kregowego`
-      - ośrodek oddawania kału · s. 120 · p4 · S · przywspółczulne · część krzyżowa · `osrodek-oddawania-kalu`
-      - ośrodek wzwodu · s. 120 · p4 · S · przywspółczulne · część krzyżowa · `osrodek-wzwodu`
-      - ośrodek wytrysku nasienia · s. 120 · p4 · S · część krzyżowa albo – raczej – lędźwiowa · `osrodek-wytrysku-nasienia`
+      - ośrodki współczulne rdzenia kręgowego · s. 117 · p4 · 3D+S · współczulne · C8–L2 (L3) · nazwa zbiorcza · `osrodki-wspolczulne-rdzenia-kregowego`
+        - ośrodki naczynioruchowe · s. 118 · p4 · 3D+S · współczulne · (C8) Th1–L2 · miejsce · `osrodki-naczynioruchowe`
+        - ośrodki włosoruchowe · s. 119 · p4 · 3D · współczulne · jak naczynioruchowe · miejsce · `osrodki-wlosoruchowe`
+        - ośrodki wydzielnicze potu · s. 119 · p4 · 3D · współczulne · jak naczynioruchowe · miejsce · `osrodki-wydzielnicze-potu`
+        - ośrodki współczulne narządów wewnętrznych · s. 119 · p4 · 3D+S · współczulne · Th1–L3 · miejsce · `osrodki-wspolczulne-narzadow-wewnetrznych`
+    - ośrodki przywspółczulne rdzenia kręgowego · s. 119 · p4 · 3D+S · przywspółczulne · S2–S4 · nazwa zbiorcza · `osrodki-przywspolczulne-rdzenia-kregowego`
+      - ośrodek oddawania kału · s. 120 · p4 · 3D · przywspółczulne · część krzyżowa · miejsce · `osrodek-oddawania-kalu`
+      - ośrodek wzwodu · s. 120 · p4 · 3D · przywspółczulne · część krzyżowa · miejsce · `osrodek-wzwodu`
+      - ośrodek wytrysku nasienia · s. 120 · p4 · 3D · część krzyżowa albo – raczej – lędźwiowa · miejsce · `osrodek-wytrysku-nasienia`
   - słupy istoty szarej – *columnae* · s. 69 · p3 · 3D+S · nazwa zbiorcza · `slupy-istoty-szarej`
     - słupy przednie – *columnae anteriores* · s. 69 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `slupy-przednie`
     - słupy tylne – *columnae posteriores* · s. 69 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `slupy-tylne`
