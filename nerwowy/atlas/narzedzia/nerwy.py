@@ -90,6 +90,11 @@ def miedzy(a, b, p, ile=12):
 def sr(*P, w=None): return np.average(np.array(P, float), 0, weights=w)
 
 
+def odbicie(P):
+    """prawa strona: tułów, szyja i głowa modelu mają płaszczyznę pośrodkową x = −0,65 mm, kończyny i miednica x = 0"""
+    P = np.array(P, float); g = lambda a, b, x: np.clip((x-a)/(b-a), 0, 1)**2*(3-2*np.clip((x-a)/(b-a), 0, 1)); w = (1-g(105, 150, np.abs(P[..., 0])))*g(950, 1010, P[..., 2]); P[..., 0] = -P[..., 0]-1.3*w; return P
+
+
 # ——— krzywe ———
 def krzywa(P, krok=1.5):
     """dośrodkowa krzywa Catmulla–Roma przez punkty, równe odstępy ok. krok mm"""
@@ -169,6 +174,11 @@ class Okolica:
     def przy(s, id, u, cz=None, k=0, **kw):
         """punkt na innym nerwie (ułamek długości) z przesunięciem"""
         return przesun(na_osi(s.krzywa_(id, cz, k)[0], u), **kw)
+    def u(s, id, cz=None, k=0, **os_):
+        """ułamek długości nerwu, w którym przechodzi przez podaną współrzędną, np. od=('nerw kulszowy', O.u('nerw kulszowy', z=600)); przy kilku przejściach bierze pierwsze"""
+        P = s.krzywa_(id, cz, k)[0]; (n, w), = os_.items(); a = P[:, 'xyz'.index(n)]-w; i = np.nonzero(np.sign(a[:-1]) != np.sign(a[1:]))[0]; d = dlugosci(P)
+        if not len(i): return float(d[np.argmin(np.abs(a))]/d[-1])
+        i = i[0]; return float((d[i]+(d[i+1]-d[i])*a[i]/(a[i]-a[i+1]))/d[-1])
     def _zaczep(s, x):
         """'nazwa' | ('nazwa', u) | ('nazwa', u, cz) → (id, cz, u)"""
         if isinstance(x, str): return slug(x), None, None
@@ -177,25 +187,48 @@ class Okolica:
         """pl: nazwa z lacina.json · p: punkty · od: skąd odchodzi (nazwa, (nazwa, ułamek) albo (nazwa, ułamek, cz); lista = kilka początków) · do: z czym się łączy na końcu
         r: promień mm (liczba, (początek, koniec) albo lista) · poziom 1–4 · wlokna: r ruchowe, c czuciowe, w współczulne, p przywspółczulne, s smakowe · seg: korzenie · s_: strona Bochenka (t. o obwodowym układzie)
         strona: 'L+P' (odbicie), 'S' nieparzysta, 'L' albo 'P' – tylko jedna · w_kosci: [(u0,u1)] odcinki w kanałach kostnych · styk: 'styczne' (domyślnie) albo 'proste' odejście od rodzica · pewnosc: 'dobra' | 'średnia' | 'słaba' + uw: czego nie da się potwierdzić"""
-        la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); id = id or slug(pl); q = Struktura(id=id, pl=pl, la=la or la0, rodzaj=rodzaj or zgadnij_rodzaj(pl), poziom=poziom, strona=strona)
+        la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); id = id or slug(pl); wr = rejestry().get(id); la0 = la0 or (wr or {}).get('la'); q = Struktura(id=id, pl=pl, la=la or la0, rodzaj=rodzaj or zgadnij_rodzaj(pl), poziom=poziom, strona=strona)
         for k, v in dict(cz=cz, nazwa=nazwa, skr=skr, wlokna=wlokna, seg=seg, s=s_ or (str(st0) if st0 else None), miesnie=list(miesnie) or None, skora=skora, widok=widok, uw=uw, pewnosc=pewnosc, **kw).items():
             if v is not None: q[k] = v
-        if la is None and la0 is None: s.uw.append(f'{pl}: nazwy nie ma w lacina.json')
+        if la is None and la0 is None and wr is None: s.uw.append(f'{pl}: nazwy nie ma w lacina.json ani w rejestrze')
         O = [s._zaczep(x) for x in (od if isinstance(od, list) else [od] if od else [])]; D = [s._zaczep(x) for x in (do if isinstance(do, list) else [do] if do else [])]; q['od'] = [dict(id=i, **({'cz': c} if c is not None else {})) for i, c, _ in O]; q['krzywe'] = []; s.S.append(q)
-        if p is not None: s._krzywa(q, p, r, O, D, w_kosci, omin, styk, styk_do)
+        if p is not None: s._krzywa(q, p, r, O, D, w_kosci, omin, styk, styk_do, str_='P' if strona == 'P' else 'L')
+        return q
+    def prawa(s, q, p, r=None, od=None, do=None, para=0, w_kosci=(), omin=True, styk=None, styk_do=None):
+        """osobny przebieg po prawej stronie ciała (gdy strony się różnią, np. n. błędny); q – struktura narysowana wcześniej po lewej; punkty podaje się w prawdziwych współrzędnych (x ujemne)"""
+        q['strona'] = 'L' if q['strona'] == 'L+P' else q['strona']; O = [s._zaczep(x) for x in (od if isinstance(od, list) else [od] if od else [])]; D = [s._zaczep(do)] if do else []
+        s._krzywa(q, p, r if r is not None else q['krzywe'][para]['r'], O, D, w_kosci, omin, styk, styk_do, str_='P'); q['krzywe'][-1].update(strona='P', para=para); return q
+    def zwoj(s, pl, na_, u=None, dl=8., r=2., cz_na=None, k=0, strony=None, ksztalt=(.5, .86, 1., .9, .55), **kw):
+        """zwój (wrzecionowate zgrubienie) na gotowym nerwie: na_ – nazwa nerwu, u – ułamek długości (np. O.u('pień współczulny', z=1358)), dl – długość mm, r – największy promień"""
+        P = s.krzywa_(na_, cz_na, k)[0]; d = dlugosci(P); a, b = (max(0, min(d[-1]-1, u*d[-1]-dl/2)), min(d[-1], max(1, u*d[-1]+dl/2))); G = na_osi(P, np.linspace(a, b, 9)/d[-1]); kw.setdefault('omin', False); kw.setdefault('rodzaj', 'zwoj'); return s.nerw(pl, G, od=(na_, a/d[-1], cz_na), r=[r*q for q in ksztalt], styk='proste', **kw)
+    def z_modelu(s, pl, nazwy, start=None, od=None, do=None, r=None, zr='bp43', galezie=True, obetnij=None, min_gal=8., krok=2.5, str_='L', omin=False, gladko=2.2, dodaj=(), koniec=None, **kw):
+        """nerw z osi otwartego modelu (modele_obce.py): nazwy – lista siatek; start – punkt, przy którym nerw się zaczyna; r – jak w nerw() (domyślnie z modelu); galezie – odgałęzienia siatki jako odnogi;
+        obetnij=(mm od początku, mm od końca); dodaj – punkty dokładane przed początkiem; koniec – punkt, przy którym kończy się główna oś (domyślnie najdłuższa droga)"""
+        import modele_obce as M
+        v, t = M.bp43(*nazwy) if zr == 'bp43' else getattr(M, zr)(nazwy[0] if len(nazwy) == 1 else '|'.join(nazwy)); G = M.osie(v, t, start, krok, min_gal, koniec); G = [h for h in G if h['kaw'] == 0]; g = G[0]; P = gladz(krzywa(g['os'], 1.5), gladko); rr = np.interp(np.linspace(0, 1, 12), np.linspace(0, 1, len(g['r'])), g['r'])
+        if obetnij: d = dlugosci(P); m = (d >= obetnij[0]) & (d <= d[-1]-obetnij[1]); P = P[m]
+        P = P[::2] if len(P) > 8 else P; P = np.vstack([*[np.asarray(x, float)[None] for x in dodaj], P]) if len(dodaj) else P
+        q = s.nerw(pl, P, od=od, do=do, r=r if r is not None else rr, zr=zr, strona=kw.pop('strona', 'L+P' if str_ == 'L' else str_), omin=omin, **kw); O0 = np.array(q['krzywe'][0]['os'])
+        if galezie:
+            for h in G[1:]:
+                if h['od'] is None: continue                                    # osobne kawałki siatki trzeba dodać jawnie
+                Q = gladz(krzywa(h['os'], 1.5), 1.6); Q = Q[::2] if len(Q) > 8 else Q; u, X, _ = min((najblizszy(np.array(c['os']), Q[0])+(k,) for k, c in enumerate(q['krzywe'])), key=lambda a: a[2])[:3]; s.odnoga(q, Q[1:], od=(pl, None, kw.get('cz')), r=(max(.35, h['r'][0]*.85), max(.3, h['r'][-1]*.7)), omin=omin)
         return q
     def odnoga(s, q, p, r=.8, od=None, do=None, w_kosci=(), omin=True, styk=None, styk_do=None):
         """dodatkowa gałązka tej samej struktury (ta sama nazwa); od domyślnie = główna krzywa struktury: od=ułamek jej długości"""
         O = [(q['id'], q.get('cz'), od)] if od is None or isinstance(od, (int, float)) else [s._zaczep(od)]; D = [s._zaczep(do)] if do else []; s._krzywa(q, p, r, O, D, w_kosci, omin, styk, styk_do, sam=od is None or isinstance(od, (int, float))); return q
-    def _krzywa(s, q, p, r, O, D, w_kosci, omin, styk, styk_do, sam=False):
+    def _krzywa(s, q, p, r, O, D, w_kosci, omin, styk, styk_do, sam=False, str_='L'):
         P = np.array([np.asarray(x, float) for x in p]); r = np.atleast_1d(np.array(r, float)); zap = []; W = None
         for (id, cz, u), pocz in [(x, True) for x in O]+[(x, False) for x in D]:
             R = q if sam and pocz else s._znajdz(id, cz)
             if R is None or not R['krzywe']: s.uw.append(f"{q['pl']}: brak {'rodzica' if pocz else 'celu'} {id}" + (f' cz {cz}' if cz else '')); continue
             naj = None
             for k, c in enumerate(R['krzywe']):                                   # do której krzywej rodzica najbliżej
-                Q = np.array(c['os'], float); uu, X, d = najblizszy(Q, P[0 if pocz else -1])
+                cs = c.get('strona', R['strona'])
+                if cs != 'S' and str_ == 'P' and cs == 'L' or str_ == 'L' and cs == 'P': continue
+                Q = np.array(c['os'], float); Q = odbicie(Q) if str_ == 'P' and cs == 'L+P' else Q; uu, X, d = najblizszy(Q, P[0 if pocz else -1])
                 if naj is None or d < naj[3]: naj = [k, uu, X, d, Q, np.array(c['r'], float)]
+            if naj is None: s.uw.append(f"{q['pl']}: {id} nie ma krzywej po stronie {str_}"); continue
             k, uu, X, d, Q, rr = naj
             if u is not None: uu, X = float(u), na_osi(Q, u)
             zap.append(dict(pocz=pocz, id=R['id'], cz=R.get('cz'), k=k, u=round(float(uu), 4), X=X, Q=Q, r=float(np.interp(uu, np.linspace(0, 1, len(rr)), rr)), d=d))

@@ -1,0 +1,50 @@
+"""Nerwy czaszkowe i ich główne gałęzie (Bochenek, t. V, s. 161–242). Kształt osi: BodyParts3D 4.3 (zr='bp43'); nazwy, podział, poziomy i poprawki według Bochenka."""
+from _wspolne import *
+from nerwy import *
+O = Okolica('glowa', 'Głowa')
+M = O.z_modelu
+# ——— I, II (s. 166–169) ———
+M('nerwy węchowe', ['Left olfactory nerve'], start=(4, -140, 1535), r=(.7, .3), poziom=3, wlokna='c', s_='166', seg='I')
+M('nerw wzrokowy', ['Left optic nerve'], start=(6, -110, 1536), r=(2.3, 1.9), poziom=2, wlokna='c', s_='167–169', seg='II', skr='n. wzrokowy (II)')
+# ——— III, IV, VI (s. 173–179, 208) ———
+M('nerw okoruchowy', ['Trunk of left oculomotor nerve'], start=(1, -93, 1534), r=(1.15, .95), poziom=2, wlokna='rp', s_='173–176', seg='III', skr='n. okoruchowy (III)')
+M('gałąź górna nerwu okoruchowego', ['Nerve to left superior rectus'], start=(19, -126, 1530), od=('nerw okoruchowy', 1.), r=(.75, .45), poziom=3, wlokna='r', s_='175', seg='III')
+M('gałąź dolna nerwu okoruchowego', ['Nerve to left inferior oblique'], start=(19, -126, 1530), od=('nerw okoruchowy', 1.), r=(.8, .45), poziom=3, wlokna='rp', s_='175–176', seg='III')
+M('nerw bloczkowy', ['Left trochlear nerve'], start=(-1, -68, 1529), r=(.75, .45), poziom=2, wlokna='r', s_='177–178', seg='IV', skr='n. bloczkowy (IV)')
+M('nerw odwodzący', ['Left abducens nerve'], start=(3, -84, 1503), r=(.85, .6), poziom=2, wlokna='r', s_='208–209', seg='VI', skr='n. odwodzący (VI)')
+# ——— V (s. 180–207) ———
+ZT = (21, -87.5, 1517)
+O.nerw('nerw trójdzielny', [(19, -76, 1516.5), (20.2, -81, 1518), ZT], r=(2.3, 2.1), poziom=1, wlokna='rc', s_='180–184', seg='V', zr='bp43', omin=False, skr='n. trójdzielny (V)')
+O.nerw('zwój troisty', [(20.6, -83.5, 1518), ZT, (22.3, -92.5, 1515.5)], od=('nerw trójdzielny', None), r=(1.8, 3.1, 3.5, 2.6), poziom=2, wlokna='c', s_='181–182', seg='V', rodzaj='zwoj', zr='bp43', omin=False)
+M('nerw oczny', ['Left ophthalmic nerve'], start=(21, -84, 1519), od=('nerw trójdzielny', 1.), r=(1.35, 1.15), poziom=2, wlokna='c', s_='185–189', seg='V', skr='n. oczny (V1)', obetnij=(7, 0))
+M('nerw czołowy', ['Left frontal nerve'], start=(20, -120, 1529), od=('nerw oczny', 1.), r=(1., .85), poziom=3, wlokna='c', s_='187', seg='V')
+M('nerw nadoczodołowy', ['Left supra-orbital nerve'], start=(27, -161, 1544), od=('nerw czołowy', 1.), r=(.75, .4), poziom=3, wlokna='c', s_='187', seg='V')
+M('nerw nadbloczkowy', ['Left supratrochlear nerve'], start=(27, -161, 1544), od=('nerw czołowy', .9), r=(.6, .35), poziom=4, wlokna='c', s_='187', seg='V')
+M('nerw łzowy', ['Left lacrimal nerve'], start=(20, -121, 1529), od=('nerw oczny', 1.), r=(.7, .5), poziom=4, wlokna='c', s_='186', seg='V')
+M('nerw nosowo-rzęskowy', ['Left nasociliary nerve'], start=(19, -112, 1527), od=('nerw oczny', .8), r=(.8, .6), poziom=3, wlokna='c', s_='187–189', seg='V')
+M('nerw szczękowy', ['Trunk of left maxillary nerve'], start=(21, -84, 1519), od=('nerw trójdzielny', 1.), r=(1.45, 1.25), poziom=2, wlokna='c', s_='190–196', seg='V', skr='n. szczękowy (V2)', obetnij=(7, 44))
+M('nerw podoczodołowy', ['Trunk of left maxillary nerve'], start=(21, -84, 1519), od=('nerw szczękowy', 1.), r=(1.25, .85), poziom=2, wlokna='c', s_='191–193', seg='V', obetnij=(45, 0))
+M('nerw jarzmowy', ['Left zygomatic nerve'], start=(15, -131, 1516), od=('nerw szczękowy', .8), r=(.8, .45), poziom=3, wlokna='c', s_='190–191', seg='V')
+M('nerw podniebienny większy', ['Left greater palatine nerve'], od=('nerw szczękowy', .85), start=(16, -127, 1512), r=(.75, .4), poziom=4, wlokna='c', s_='196', seg='V')
+M('nerw żuchwowy', ['Left mandibular nerve'], start=(21, -84, 1519), od=('nerw trójdzielny', 1.), r=(1.6, 1.3), poziom=2, wlokna='rc', s_='198–207', seg='V', skr='n. żuchwowy (V3)', obetnij=(7, 22), miesnie=['zwacz', 'skroniowy', 'skrzydlowy-boczny', 'skrzydlowy-przysrodkowy', 'zuchwowo-gnykowy', 'dwubrzuscowy', 'naprezacz-podniebienia'])
+M('nerw zębodołowy dolny', ['Trunk of left inferior alveolar nerve'], start=(38, -113, 1481), od=('nerw żuchwowy', 1.), r=(1.05, .7), poziom=2, wlokna='rc', s_='203–204', seg='V')
+M('nerw bródkowy', ['Left mental nerve'], start=(23, -160, 1444), od=('nerw zębodołowy dolny', .93), r=(.75, .4), poziom=3, wlokna='c', s_='204', seg='V')
+M('nerw językowy', ['Trunk of left lingual nerve'], start=(37, -114, 1478), od=('nerw żuchwowy', 1.), r=(1.05, .6), poziom=2, wlokna='cs', s_='200–202', seg='V')
+M('nerw uszno-skroniowy', ['Trunk of left auriculotemporal nerve'], start=(33, -107, 1499), od=('nerw żuchwowy', .55), r=(.9, .45), poziom=3, wlokna='cp', s_='204–205', seg='V')
+M('nerw policzkowy', ['Left buccal nerve'], start=(35, -108, 1496), od=('nerw żuchwowy', .6), r=(.75, .4), poziom=3, wlokna='c', s_='199–200', seg='V')
+M('nerw żwaczowy', ['Left masseteric nerve'], start=(37, -110, 1493), od=('nerw żuchwowy', .65), r=(.7, .4), poziom=4, wlokna='r', s_='199', seg='V', miesnie=['zwacz'])
+M('nerw żuchwowo-gnykowy', ['Trunk of left mylohyoid nerve'], start=(37, -111, 1473), od=('nerw zębodołowy dolny', .15), r=(.6, .4), poziom=4, wlokna='r', s_='204', seg='V', miesnie=['zuchwowo-gnykowy', 'dwubrzuscowy'], galezie=False)
+# ——— VII, VIII (s. 170–172, 210–220) ———
+M('nerw twarzowy', ['Trunk of left facial nerve'], start=(11, -74, 1503), r=(1.45, 1.35), poziom=1, wlokna='rps', s_='210–220', seg='VII', skr='n. twarzowy (VII)', obetnij=(0, 34), widok=[80, 4])
+FAC = dict(wlokna='r', seg='VII', poziom=2)
+M('gałęzie skroniowe nerwu twarzowego', ['Trunk of temporal branch of left facial nerve'], start=(58, -114, 1487), od=('nerw twarzowy', 1.), r=(.95, .4), s_='218', galezie=True, dodaj=[(49, -92, 1482)], **FAC)
+M('gałęzie jarzmowe nerwu twarzowego', ['Trunk of zygomatic branch of left facial nerve'], start=(47, -84, 1490), od=('nerw twarzowy', 1.), r=(.95, .4), s_='218', **FAC)
+M('gałęzie policzkowe nerwu twarzowego', ['Buccal branch of left facial nerve'], start=(50, -88, 1477), od=('nerw twarzowy', 1.), r=(.95, .4), s_='218', **FAC)
+M('gałąź brzeżna żuchwy', ['Marginal mandibular branch of left facial nerve'], start=(45, -105, 1445), od=('nerw twarzowy', 1.), r=(.85, .4), s_='219', dodaj=[(47, -94, 1462)], **FAC)
+M('gałąź szyi', ['Cervical branch of left facial nerve'], start=(45, -104, 1445), od=('nerw twarzowy', 1.), r=(.85, .4), s_='219', dodaj=[(46.5, -93, 1460)], **{**FAC, 'miesnie': ['szeroki-szyi']})
+M('nerw uszny tylny', ['Trunk of left posterior auricular nerve'], start=(41, -79, 1494), od=('nerw twarzowy', .85), r=(.75, .4), poziom=3, wlokna='r', s_='217–218', seg='VII')
+M('nerw przedsionkowo-ślimakowy', ['Left vestibulocochlear nerve'], start=(10, -72, 1504), r=(1.35, 1.2), poziom=2, wlokna='c', s_='170–172', seg='VIII', skr='n. przedsionkowo-ślimakowy (VIII)')
+# ——— IX–XII (s. 221–242); n. błędny i dodatkowy schodzą do szyi – w pliku szyja.py ———
+M('nerw językowo-gardłowy', ['Left glossopharyngeal nerve'], start=(11, -72, 1501), koniec=(12, -126, 1453), r=(1.05, .6), poziom=2, wlokna='rcps', s_='221–226', seg='IX', skr='n. językowo-gardłowy (IX)', miesnie=['rylcowo-gardlowy'])
+M('nerw podjęzykowy', ['Trunk of left hypoglossal nerve'], start=(7, -74, 1492), r=(1.25, .6), poziom=2, wlokna='r', s_='239–242', seg='XII', skr='n. podjęzykowy (XII)', miesnie=['jezyk', 'gnykowo-jezykowy', 'brodkowo-jezykowy'])
+if __name__ == '__main__': O.zapisz()

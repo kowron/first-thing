@@ -41,7 +41,7 @@ def o3d(wz, dokl=False): return _z('o3d', wz, dokl)
 def nazwy(k): return sorted({e['name'] for e in _npz(k)[1]})
 
 
-def osie(v, t, start=None, krok=2.5, min_gal=6.):
+def osie(v, t, start=None, krok=2.5, min_gal=6., koniec=None):
     """osie rur z siatki (najdłuższa droga i odgałęzienia): [{os, r, od: (nr, indeks) | None}]"""
     from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import dijkstra, connected_components; from scipy.spatial import cKDTree; from scipy.ndimage import gaussian_filter1d as gf
     a, b, c = (v[t[:, k]].astype(float) for k in range(3)); pole = np.linalg.norm(np.cross(b-a, c-a), axis=1)/2; rng = np.random.default_rng(1); N = int(np.clip(pole.sum()/.25, 1500, 26000)); q = rng.choice(len(t), N, p=pole/pole.sum()); x, y = rng.random((2, N)); f = x+y > 1; x[f], y[f] = 1-x[f], 1-y[f]; p = a[q]+(b[q]-a[q])*x[:, None]+(c[q]-a[q])*y[:, None]; roz = np.sqrt(pole.sum()/N); krok = max(krok, roz*2.2)
@@ -61,8 +61,10 @@ def osie(v, t, start=None, krok=2.5, min_gal=6.):
                 if y_ not in od and n[y_] >= 3: od[y_] = x_; kol.append(y_)
         dl = {kor: 0.}
         for x_ in kol[1:]: dl[x_] = dl[od[x_]]+np.linalg.norm(c_[x_]-c_[od[x_]])
-        uz = {}
-        for l in sorted(dl, key=lambda x_: -dl[x_]):
+        uz = {}; kol2 = sorted(dl, key=lambda x_: -dl[x_])
+        if koniec is not None and not wyn: q0 = min(dl, key=lambda x_: np.linalg.norm(c_[x_]-np.array(koniec, float))); kol2 = [q0]+kol2
+        baza = len(wyn)
+        for l in kol2:
             if l in uz: continue
             z = [l]
             while od[z[-1]] is not None and od[z[-1]] not in uz: z.append(od[z[-1]])
@@ -75,5 +77,5 @@ def osie(v, t, start=None, krok=2.5, min_gal=6.):
             if rod is not None: P = np.vstack([c_[rod], P]); rr = np.r_[rr[0], rr]
             if len(P) < 2: continue
             if len(P) > 4: q0, q1 = P[0].copy(), P[-1].copy(); P = gf(P, 1.1, axis=0, mode='nearest'); P[0], P[-1] = q0, q1; rr = gf(rr, 1.8, mode='nearest')
-            wyn.append(dict(os=P, r=rr, od=uz.get(rod) if rod is not None else None, dl=float(np.linalg.norm(np.diff(P, axis=0), axis=1).sum())))
+            wyn.append(dict(os=P, r=rr, od=uz.get(rod) if rod is not None else None, kaw=baza, dl=float(np.linalg.norm(np.diff(P, axis=0), axis=1).sum())))
     return wyn

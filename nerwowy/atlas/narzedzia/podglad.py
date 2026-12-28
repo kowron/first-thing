@@ -12,6 +12,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rysunek import *
 from cialo import ROB, ATLAS, spis
+from nerwy import odbicie
 GOT = ATLAS/'dane/nerwy/gotowe'
 
 
@@ -32,9 +33,9 @@ def dodaj_nerwy(w, S, nazwy=True, str_='L', filtr=None):
         if filtr and not re.search(filtr, q['id']+(f"#{q.get('cz')}" if q.get('cz') else '')): continue
         for k, c in enumerate(q['krzywe']):
             for st in (('L', 'P') if str_ == 'LP' else (str_,)):
-                if q['strona'] in ('L', 'P') and q['strona'] != st: continue
-                if q['strona'] == 'S' and st == 'P': continue
-                P = np.array(c['os'], float)*([-1, 1, 1] if st == 'P' and q['strona'] == 'L+P' else [1, 1, 1]); w.rura(P, c['r'], barwa(q['id'], q['rodzaj']), (q.get('skr') or skr(q)) if nazwy and k == 0 and st != 'P' else None, .55)
+                cs = c.get('strona', q['strona'])
+                if cs in ('L', 'P') and cs != st or cs == 'S' and st == 'P': continue
+                P = np.array(c['os'], float); P = odbicie(P) if st == 'P' and cs == 'L+P' else P; w.rura(P, c['r'], barwa(q['id'], q['rodzaj']), (q.get('skr') or skr(q)) if nazwy and k == 0 and st != 'P' else None, .55)
 
 
 def skr(q):

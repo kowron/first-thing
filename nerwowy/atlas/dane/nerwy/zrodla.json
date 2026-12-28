@@ -1,3 +1,16 @@
 {
- "bp3d": { "n": "BodyParts3D, © The Database Center for Life Science", "lic": "CC Attribution 4.0 International", "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" }
+ "bp3d": {
+  "n": "Kości, mięśnie, narządy, skóra i mózg: BodyParts3D, © The Database Center for Life Science",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/",
+  "zmiany": "uproszczone siatki, kolory, podział i nazwy"
+ },
+ "bp43": {
+  "n": "Nerwy głowy i szyi: BodyParts3D 4.3 (Anatomography), Copyright© 2008 ライフサイエンス統合データベースセンター",
+  "lic": "CC BY-SA 2.1 JP",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+  "url": "https://lifesciencedb.jp/bp3d/",
+  "zmiany": "z siatek wyznaczone osie i grubości nerwów, wygładzenie, połączenie z resztą układu; pliki nerwy-*bp43* na tej samej licencji"
+ }
 }

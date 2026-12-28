@@ -11,15 +11,10 @@ from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cialo import ATLAS, REPO, ROB, SCRATCH, dlugosci, na_osi
-from nerwy import GOTOWE, DANE, skrot
+from nerwy import GOTOWE, DANE, skrot, odbicie
 
 PACZKI = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'
 KROK, KROK_R = .05, .04                                                    # zapis: mm na jednostkę (oś, promień) – tak samo w silnik/src/dane.js
-
-
-def odbicie(P):
-    """prawa strona: tułów, szyja i głowa modelu mają płaszczyznę pośrodkową x = −0,65 mm, kończyny i miednica x = 0"""
-    P = np.array(P, float); g = lambda a, b, x: np.clip((x-a)/(b-a), 0, 1)**2*(3-2*np.clip((x-a)/(b-a), 0, 1)); w = (1-g(105, 150, np.abs(P[:, 0])))*g(950, 1010, P[:, 2]); P[:, 0] = -P[:, 0]-1.3*w; return P
 
 
 def cr(K, na=10):
@@ -64,11 +59,14 @@ def zloz(druk=True):
     kl = lambda z: z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '')
     for si, q in enumerate(S):
         for k, c in enumerate(q['krzywe']):
-            o = C(); o.si, o.k, o.P = si, k, np.array(c['os'], float); d = dlugosci(o.P); rr = np.array(c['r'], float); o.r = np.interp(d/d[-1], np.linspace(0, 1, len(rr)), rr); o.przes = 0.; o.L0 = d[-1]; o.str = {'L+P': 'LP'}.get(q['strona'], q['strona']); o.pocz = o.kon = 0; o.odC = o.doC = None; o.odS = o.doS = 0.
+            o = C(); o.si, o.k, o.P = si, k, np.array(c['os'], float); d = dlugosci(o.P); rr = np.array(c['r'], float); o.r = np.interp(d/d[-1], np.linspace(0, 1, len(rr)), rr); o.przes = 0.; o.L0 = d[-1]; sr = c.get('strona', q['strona']); o.str = {'L+P': 'LP'}.get(sr, sr); o.para = None; o.kpara = c.get('para'); o.pocz = o.kon = 0; o.odC = o.doC = None; o.odS = o.doS = 0.
             o.od = [(kl(z), z.get('k', 0), z['u']) for z in c.get('od', [])]; o.do = [(kl(z), z.get('k', 0), z['u']) for z in c.get('do', [])]; o.zwoj = q['rodzaj'] == 'zwoj'; o.poziom = c.get('poziom', q['poziom']); o.zr = c.get('zr', q.get('zr', 'wlasne')); L.append(o); q['odc'].append(o)
+    for q in S:
+        for o in q['odc']:
+            if o.kpara is not None: q['odc'][o.kpara].para = o; o.para = q['odc'][o.kpara]
     def cel(z, co):
         if z[0] not in ix: uw.append(f'{S[co.si]["k"]}: brak w danych {z[0]}'); return None
-        A = S[ix[z[0]]]['odc']; return A[min(z[1], len(A)-1)] if A else None
+        A = S[ix[z[0]]]['odc']; p = A[min(z[1], len(A)-1)] if A else None; return p.para if p is not None and co.str == 'P' and p.str == 'L' and p.para is not None else p
     # 1. kilka początków = zlanie: końce rodziców wchodzą w początek dziecka
     for o in L:
         if len(o.od) > 1:
@@ -126,6 +124,14 @@ def zapisz(nazwa, meta, dane=b''):
     t = gl+'(self.ATLAS_P=self.ATLAS_P||[]).push(["%s",%s,"%s"]);\n' % (nazwa, json.dumps(meta, ensure_ascii=False, separators=(',', ':')), b); (PACZKI/f'{nazwa}.js').write_text(t); return len(gzip.compress(t.encode(), 9))
 
 
+def prawy(o):
+    """gałąź rysowana po obu stronach, której rodzic ma osobny przebieg po prawej: numer i ułamek na prawym rodzicu"""
+    if o.str != 'LP': return None
+    from nerwy import najblizszy; W = []
+    for p, konc, s in ((o.odC, 0, o.odS), (o.doC, -1, o.doS)): W += [p.para.nr, round(float(najblizszy(p.para.P, odbicie(o.P[konc]))[0]), 4)] if p is not None and p.str == 'L' and p.para is not None else [-1, 0]
+    return W if W[0] >= 0 or W[2] >= 0 else None
+
+
 def nerwy():
     S, L, uw = zloz(); grupy = {}
     for f in PACZKI.glob('nerwy*.js'): f.unlink()
@@ -135,7 +141,7 @@ def nerwy():
         idx = {}; st = []; od = []; dane = bytearray(); wej = O[0].poziom <= 2
         for o in O:
             if o.si not in idx: idx[o.si] = len(st); st.append(opis(S[o.si]))
-            od.append([o.nr, idx[o.si], o.str, len(o.K), o.pocz, o.odC.nr if o.odC is not None else -1, o.odU, o.kon, o.doC.nr if o.doC is not None else -1, o.doU, o.poziom, (1 if o.odC is not None and o.odC.str == 'LP' else 0)+(2 if o.doC is not None and o.doC.str == 'LP' else 0)]); q = np.round(o.K/KROK).astype(int); d = np.diff(np.vstack([[0, 0, 0], q]), axis=0); rr = np.clip(np.round(o.kr/KROK_R), 2, 255).astype(int)
+            od.append([o.nr, idx[o.si], o.str, len(o.K), o.pocz, o.odC.nr if o.odC is not None else -1, o.odU, o.kon, o.doC.nr if o.doC is not None else -1, o.doU, o.poziom, (1 if o.odC is not None and o.odC.str == 'LP' else 0)+(2 if o.doC is not None and o.doC.str == 'LP' else 0)]+(po if (po := prawy(o)) else [])); q = np.round(o.K/KROK).astype(int); d = np.diff(np.vstack([[0, 0, 0], q]), axis=0); rr = np.clip(np.round(o.kr/KROK_R), 2, 255).astype(int)
             for (x, y, z), r in zip(d, rr): dane += struct.pack('<hhhB', x, y, z, r)
         w = zapisz(g, dict(typ='nerwy', zr=O[0].zr, st=st, od=od), bytes(dane)); P = np.concatenate([o.K for o in O]); c = (P.min(0)+P.max(0))/2; lus = all(o.str == 'LP' for o in O)
         pacz[g] = dict(typ='nerwy', kB=round(w/1024, 1), ile=len(O), **({'zr': O[0].zr} if O[0].zr != 'wlasne' else {}), **({'wejscie': 1} if wej else {})); ile[g] = (len(O), sum(len(o.K) for o in O), w)
