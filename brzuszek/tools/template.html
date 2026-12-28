@@ -3947,7 +3947,11 @@ function ntkrOkno(b,ev){ntkrZamknij();$$('.toast').forEach(function(x){x.remove(
   b.getAttribute('data-v').split(' · ').forEach(function(t,i){if(i){var k=document.createElement('span');k.className='s';k.textContent=' · ';e.appendChild(k)}var s=document.createElement('span');s.textContent=t;e.appendChild(s)});
   if(ev&&(ev.screenX||ev.screenY)&&ev.pointerType!=='mouse'&&screen.width&&screen.height){o.fx=ev.screenX/screen.width;o.fy=ev.screenY/screen.height}
   document.body.appendChild(e);NTKR=o;ntkrStaw()}
-document.addEventListener('click',function(e){if(NTKR&&!(e.target.closest&&e.target.closest('.ntkr,.nttoc .ntkr-s')))ntkrZamknij()},true);
+document.addEventListener('click',function(e){if(!NTKR||!e.target.closest)return;
+  if(NTKR.el.contains(e.target)){e.preventDefault();e.stopPropagation();   /* pod okienkiem bywa następny znacznik – stuknięcie w niego ma działać od razu */
+    var pod=document.elementsFromPoint(e.clientX,e.clientY).filter(function(x){return x.classList.contains('ntkr')})[0];
+    if(pod)ntkrOkno(pod,e);else ntkrZamknij();return}
+  if(!e.target.closest('.ntkr,.nttoc .ntkr-s'))ntkrZamknij()},true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')ntkrZamknij()});
 window.addEventListener('hashchange',ntkrZamknij);window.addEventListener('resize',ntkrStaw);
 
