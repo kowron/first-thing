@@ -146,4 +146,5 @@
   - **Oczodół** (`o-miesnie-oka`, 54 z 54; `s-miesnie-galki`, `s-przyczepy-miesni`): mięśnie, z góry, nerwy, naczynia, osłony, przyczepy. Dotknięty mięsień obraca gałkę, jego nerw świeci. Połączony w obie strony z okolicą nerwów `o-oczodol`.
   - W szukaniu struktura stoi teraz przed schematem o tej samej nazwie.
   - Próby: `node oko/proby/droga.mjs`, `oczodol.mjs`, `przejscia.mjs`, `struktury.mjs` (130 struktur) – tablet poziomo i pionowo, telefon.
-  - Następne: `o-powieki-i-lzy` jako trzeci dział tego samego ekranu.
+  - Zrzuty: `wizja/oko-oczodol.jpg`.
+  - Następne (nie zaczęte): `o-powieki-i-lzy` jako trzeci dział tego samego ekranu – dopisać dział w `DZIALY` i widoki w `oko/src/widoki.js`, bryły w `oko/model/` (gotowe siatki: FJ1299 gruczoł, FJ1324 i FJ1328 tarczki, FJ1298 kanaliki, FJ1301 jeziorko, FJ1309 woreczek, FJ1302 przewód), miejsce na trzeci przycisk na telefonie jest wyliczone na styk.

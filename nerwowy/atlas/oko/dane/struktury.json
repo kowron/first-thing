@@ -123,7 +123,7 @@
  "tarczka-gorna": {"w": ["oczodol"], "a": {"b": 1}, "wid": ["oslony"]},
  "miesien-okrezny-oka": {"w": ["oczodol"], "a": {"b": 1}, "wid": ["oslony"]},
  "gruczol-lzowy": {"w": ["oczodol"], "a": {"b": 1}, "wid": ["oslony", "nerwy", "onaczynia"]},
- "pochewka-galki-ocznej": {"w": ["oczodol"], "a": {"b": 1}, "wid": ["oslony", "twardowka"]},
+ "pochewka-galki-ocznej": {"w": ["twardowka"], "a": {"b": 1}, "wid": ["oslony", "twardowka"], "gl": "oslony"},
  "powieki": {"w": ["oczodol"], "wid": ["oslony"], "m": ["tarczka-gorna", "miesien-okrezny-oka"]},
  "narzad-wzroku": {"w": [], "wid": ["miesnie"]},
  "oko": {"w": ["oczodol"], "wid": ["miesnie", "zgory"], "m": ["twardowka", "rogowka", "nerw-wzrokowy"]},
