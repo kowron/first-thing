@@ -67,9 +67,9 @@ export class Kartka {
   }
 
   // ——— końce nici i znaki ———
-  /** koniec nerwu: znak i nazwa. a: { odcinek, znak: 'krazek' | 'miesien' | 'skora' | 'gruczol' | 'zwoj', x, y, nazwa, la, opis, kot, nx, ny, skala, kat, tylko: [nić] }. Bez x, y znak siada na końcu odcinka. */
+  /** koniec nici: znak i nazwa. a: { odcinek, znak: 'krazek' | 'miesien' | 'skora' | 'gruczol' | 'zwoj', x, y, nazwa, la, opis, kot, nx, ny, skala, kat, tylko: [nić] }. Bez x, y znak siada na końcu odcinka. */
   koniec(id, a) {
-    const S = a.odcinek && this.zestaw(a.odcinek), q = S && S.o.odcinki[a.odcinek], k = q ? q.P[q.P.length - 1] : [0, 0], { znak = 'krazek', x = k[0] + (a.kot ? 0 : 5), y = k[1] } = a, g = this.cel(id, { odcinek: a.odcinek, nici: a.nici, tylko: a.tylko });
+    const S = a.odcinek && this.zestaw(a.odcinek), q = S && S.o.odcinki[a.odcinek], k = q ? q.P[q.P.length - 1] : [0, 0], { znak = 'krazek', x = k[0] + (a.kot ? 0 : { krazek: 5, miesien: 12, zwoj: 0 }[znak] ?? 16), y = k[1] } = a, g = this.cel(id, { odcinek: a.odcinek, nici: a.nici, tylko: a.tylko });
     if (znak === 'krazek') Z.krazek(g, x, y, q.N.map(n => n.ton).sort()); else this.znak(znak, x, y, { r: g, skala: a.skala, kat: a.kat, barwa: a.barwa });
     const nx = a.nx ?? x + (znak === 'krazek' ? 27 : znak === 'miesien' ? 28 : 24), ny = a.ny ?? y;
     if (a.nazwa) Z.napis(g, nx, ny + (a.la ? -1 : a.opis ? -2 : a.ny == null ? 5 : 0), a.klasa || 'nap', a.nazwa, a.kot); if (a.la) Z.napis(g, nx, ny + 17, 'nap-la', a.la, a.kot); if (a.opis) Z.napis(g, nx, ny + 15, 'nap-m', a.opis, a.kot); return g;
@@ -80,7 +80,8 @@ export class Kartka {
   gruczol(x, y, a = {}) { return this.znak('gruczol', x, y, { ...a, r: this.gdzie(a, 'wierzch') }); }
   /** kula: zwój albo jądro. barwa: zwoj (ametyst), ruch, czucie, pw, ws. a: { cel, kr (krycie), sp (spłaszczenie), kat, w: 'spod' – pod nićmi } */
   zwoj(x, y, R, barwa = 'zwoj', a = {}) { return Z.zwoj(this.gdzie(a, a.w || 'wierzch'), x, y, R, barwa, a); }
-  kolbka(x, y, kat, barwa, a = {}) { return Z.kolbka(this.gdzie(a, 'wierzch'), x, y, kat, barwa); }
+  /** kolbka synapsy: ton jak przy nici; ciemna: true – hamuje */
+  kolbka(x, y, kat, ton, a = {}) { return Z.kolbka(this.gdzie(a, 'wierzch'), x, y, kat, ton, a.ciemna); }
   /** otwór kostny: nici przechodzą przez pierścień (tył pod nimi, przód nad nimi). a: { cel, odcinek, grub } */
   pierscien(x, y, kat, szer, a = {}) { return Z.pierscien(this.spod, this.gdzie(a, 'wierzch'), x, y, kat, szer, a.grub || 7); }
   /** pierścień na odcinku: miejsce, kąt i szerokość liczą się same */
@@ -123,7 +124,7 @@ export class Kartka {
   plytka(p, { x, y, skala = 1, r = this.tlo, cele = true, ...o }) { const g = el('g', { transform: `translate(${x} ${y}) scale(${skala})`, filter: 'url(#sch-f-cien2)' }, r); rysujPlytke(g, p, { duzy: true, cele, ...o }); return g; }
   /** kolumna nazw z odnośnikami do płytki. a: jak w plytka() oraz { nx – x kolumny, yo – środek kolumny, krok, bez: [cel], tylko: [cel], dodaj: [{ n, cel, x, y, wazne }], szerokosc – ile znaków w wierszu }; kreska | w nazwie łamie wiersz */
   odnosniki(p, { x, y, skala = 1, nx, yo = y, krok = 38, wys = 296, dodaj = [], szerokosc = 26, wysWiersza = 15, r = this.napisy, pod = {}, ...o }) {
-    const wiersze = t => { if (t.includes('|')) return t.split('|'); if (t.length <= szerokosc) return [t]; const c = t.lastIndexOf(' ', szerokosc); return c < 0 ? [t] : [t.slice(0, c), t.slice(c + 1)]; };
+    const wiersze = t => { if (t.includes('|')) return t.split('|'); if (t.length <= szerokosc) return [t]; const u = t.replace(/(^| )(nn?|gg?|mm?|zww?|t|ż)\. /g, '$1$2.\u00a0'), c = u.lastIndexOf(' ', szerokosc); return c < 0 ? [u] : [u.slice(0, c), u.slice(c + 1)]; };      // skrót „n.” nie zostaje na końcu wiersza
     const L = [...podpisyPlytki(p, o), ...dodaj].sort((a, b) => a.y - b.y), kol = L.filter(q => !q.dol), dol = Math.max(...p.obrys.map(q => q[1])) * skala, n = kol.length, sk = Math.min(krok, wys / n), y0 = yo - (n - 1) / 2 * sk;
     const grupa = q => (q.cel ? el('g', { class: 'cel podpis' + (q.wazne ? ' wazny' : ''), 'data-cel': q.cel, tabindex: 0, role: 'button' }, r) : r); for (const q of L) if (q.przy) this.przy.set(q.cel, new Set(lista(q.przy)));
     for (const q of L) if (q.dol) { const g = grupa(q), px = x + q.x * skala, py = y + q.y * skala, ky = y + dol + 20; el('path', { d: `M${px} ${py}V${ky}`, class: 'odnosnik wazny' }, g); el('circle', { cx: px, cy: py, r: 3.6, class: 'kropka wazna' }, g); Z.napis(g, Math.max(px, pod.min ?? 746), ky + 18, 'nap droga-n', q.n.split('|'), 'middle', { wys: wysWiersza + 3 }); }

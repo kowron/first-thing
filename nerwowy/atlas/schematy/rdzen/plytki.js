@@ -29,6 +29,9 @@ const lustro = k => k.e ? { e: [-k.e[0], k.e[1], k.e[2], k.e[3], -k.e[4]] } : od
 /** środek pola po prawej – tam siada kropka odnośnika */
 export function srodekPola(q) { if (q.w) return q.w; const k = q.kilka ? q.kilka[0] : q.k; if (typeof k === 'function') return [0, 0]; if (k.e) return [k.e[0], k.e[1]]; let x = 0, y = 0; for (const p of k) { x += p[0]; y += p[1]; } return [Math.max(3, x / k.length), y / k.length]; }
 
+/** droga na płytce: z listy drogi albo zwykłe pole o tym identyfikatorze (pęczek smukły, wstęga przyśrodkowa) */
+export function drogaNaPlytce(p, id) { const d = (p.drogi || {})[id]; if (d) return d; const q = p.pola.find(s => s.cel === id && s.k); return q ? { n: q.n, k: q.k, kilka: q.kilka, w: srodekPola(q), os: srodekPola(q), srodek: q.srodek } : null; }
+
 let nr = 0;
 /** Rysuje płytkę. o: { strona: −1 | 1 – po której stronie obrazu biegnie omawiana droga; duzy – więcej światła i linii; ton – barwa drogi; drogi: ['droga-…'] – które zaznaczyć; cele – pola do dotykania } */
 export function rysujPlytke(g, p, { strona = 1, duzy = false, ton = 'ruch', drogi = [], cele = false } = {}) {
@@ -38,7 +41,7 @@ export function rysujPlytke(g, p, { strona = 1, duzy = false, ton = 'ruch', drog
   for (const s of p.pola) pole(q, s, { duzy, cele });
   const dr = el('g', { class: 'drogi' }, q);
   for (const id of drogi) {
-    const s = (p.drogi || {})[id]; if (!s) continue; const h = cele ? el('g', { class: 'pole wazne', 'data-cel': id }, dr) : dr;
+    const s = drogaNaPlytce(p, id); if (!s) continue; const h = cele ? el('g', { class: 'pole wazne', 'data-cel': id }, dr) : dr;
     if (s.rysuj) { s.rysuj(h, { el, strona, ton, blada: BLADE[ton] }); continue; }
     // nieskrzyżowana część drogi zostaje po swojej stronie: na obrazie leży po przeciwnej niż skrzyżowana
     const z0 = s.nieskrzyzowana ? -strona : strona, K = s.kilka || [s.k];
@@ -64,7 +67,7 @@ function rysujKore(q, p, d, { duzy, cele }) {
 
 /** podpisy płytki: [{ n, cel, x, y, wazne, poziom }] – pola z nazwą i zaznaczone drogi; punkty w układzie płytki */
 export function podpisyPlytki(p, { strona = 1, drogi = [], bez = [], tylko = null } = {}) {
-  const L = p.pola.filter(s => s.n && !s.bezNazwy && !bez.includes(s.cel) && (!tylko || tylko.includes(s.cel))).map(s => { const [x, y] = srodekPola(s); return { n: s.n, cel: s.cel, x, y, poziom: s.poziom }; });
-  for (const id of drogi) { const s = (p.drogi || {})[id]; if (!s || !s.n) continue; const [x, y] = srodekPola(s), z = s.nieskrzyzowana ? -strona : strona; L.push({ n: s.n, cel: id, x: x * z, y, wazne: 1, dol: s.podpis === 'dol' || (z < 0 && !s.nieskrzyzowana), poziom: s.poziom }); }
+  const L = p.pola.filter(s => s.n && !s.bezNazwy && !bez.includes(s.cel) && !drogi.includes(s.cel) && (!tylko || tylko.includes(s.cel))).map(s => { const [x, y] = srodekPola(s); return { n: s.n, cel: s.cel, x, y, poziom: s.poziom }; });
+  for (const id of drogi) { const s = drogaNaPlytce(p, id); if (!s || !s.n || bez.includes(id)) continue; const [x, y] = srodekPola(s), z = s.nieskrzyzowana ? -strona : strona; L.push({ n: s.n, cel: id, x: x * z, y, wazne: 1, dol: s.podpis === 'dol' || (z < 0 && !s.nieskrzyzowana), poziom: s.poziom }); }
   return L.sort((a, b) => a.y - b.y);
 }

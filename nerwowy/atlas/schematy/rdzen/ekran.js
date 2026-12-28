@@ -5,6 +5,8 @@ import { Kartka } from './kartka.js';
 
 /** element HTML; klasy bez przedrostka */
 export const h = (t, a = {}, ...d) => { const e = document.createElement(t); for (const k in a) { if (k === 'class') e.className = kl(a[k]); else if (k.startsWith('on')) e.addEventListener(k.slice(2), a[k]); else if (k === 'html') e.innerHTML = a[k]; else if (a[k] != null && a[k] !== false) e.setAttribute(k, a[k] === true ? '' : a[k]); } for (const x of d.flat()) if (x != null && x !== false) e.append(x.nodeType ? x : document.createTextNode(x)); return e; };
+/** wiersz karty: krótka lista od razu, długa – początek i reszta po dotknięciu */
+const wiersz = x => (!Array.isArray(x) ? { zdanie: x } : x.length > 6 ? { zdanie: x.slice(0, 2).join(', ') + ` i jeszcze ${x.length - 2}`, lista: x } : { lista: x, otwarte: true });
 const PALEC = 24;                                                     // tyle px od palca szukamy najbliższej rzeczy (pole dotyku 48 px)
 const ZNAK = 30;                                                      // mały znak (kula, pierścień) łapie palec na co najmniej tylu px
 const GORA = 84;                                                      // górny pas kartki zajęty przez tytuł (WIZJA.md, p. 8: treść od y = 84)
@@ -13,7 +15,7 @@ const PUSTE = 62;                                                     // tyle z 
 export class Ekran {
   constructor(host, o, spec) {
     this.host = host; this.o = o; this.P = o.P || {}; this.spec = spec; this.ruch = o.ruch !== false; this.wyb = null; this.tnie = false; this.czasy = new Set();
-    this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
+    this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + ' dr-' + (spec.ton || spec.przekroj?.ton || 'ruch') + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
     this.nasluch = { click: e => this.klik(e), keydown: e => this.klawisz(e) }; for (const n in this.nasluch) this.w.addEventListener(n, this.nasluch[n]); this.zbuduj();
     if (o.ekran) this.rozmiar(o.ekran); this.przyciski(); if (o.wybrana) this.wybierz(o.wybrana);
   }
@@ -67,7 +69,7 @@ export class Ekran {
   /** treść, którą zna tylko schemat: wiersze z pól porusza/czuje/pobudza/… i to, dokąd biegną nici */
   dodatki(id) {
     const k = { ...(this.spec.karty || {})[id] }, m = (this.spec.dane?.miesnie || {})[id], W = []; if (!k.porusza && m) k.porusza = m;
-    for (const [pole, znak, tytul] of [['porusza', 'ruch', 'Porusza'], ['czuje', 'czucie', 'Czuje'], ['pobudza', 'gruczol', 'Pobudza'], ['trasa', 'trasa', 'Którędy biegnie'], ['uszkodzenie', 'brak', 'Po uszkodzeniu']]) if (k[pole]?.length) W.push({ znak, tytul, ...(Array.isArray(k[pole]) ? { lista: k[pole] } : { zdanie: k[pole] }), otwarte: true });
+    for (const [pole, znak, tytul] of [['porusza', 'ruch', 'Porusza'], ['czuje', 'czucie', 'Czuje'], ['pobudza', 'gruczol', 'Pobudza'], ['trasa', 'trasa', 'Którędy biegnie'], ['uszkodzenie', 'brak', 'Po uszkodzeniu']]) if (k[pole]?.length) W.push({ znak, tytul, ...wiersz(k[pole]), gdyBrak: true });     // gdyBrak: powłoka może zostawić swój wiersz, jeśli go ma
     if (k.wiersze) W.push(...k.wiersze);
     const T = this.R.niciDla(id), konce = [...new Set([...T].filter(n => !n.nitka).map(n => n.cel))]; if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 });
     const o = {}; for (const p of ['tytul', 'la', 'segmenty', 'opis', 'zrodlo']) if (k[p] != null) o[p] = k[p]; if (W.length) o.wiersze = W; return o;
@@ -128,14 +130,16 @@ export class Ekran {
     const { miejsce: m } = W, q = this.R.odcinek(m.odc || m.od), id = m.odc && q.cel, w = this.spec.poCieciu, o = { ...W, odcinek: m.odc || m.od, dalej: m.doo, cel: id, ekran: this };
     const K = typeof w === 'function' ? w(o) : w && ((id && w[id]) || w[o.odcinek]); if (K) return K.wiersze ? K : { ...K, wiersze: [] };
     const zb = pole => [...new Set(W.cale.flatMap(c => { const k = (this.spec.karty || {})[c] || {}, x = k[pole] || (pole === 'porusza' && (this.spec.dane?.miesnie || {})[c]) || []; return Array.isArray(x) ? x : [x]; }))], L = [], osobno = W.cale.length === 1 || !W.cale.length;
-    for (const [pole, znak, t] of [['porusza', 'ruch', 'Nie działają'], ['czuje', 'czucie', 'Nie czuje'], ['pobudza', 'gruczol', 'Nie pobudza']]) { const x = zb(pole); if (x.length) L.push({ znak, tytul: t, lista: x, otwarte: osobno && x.length < 6 }); }
+    for (const [pole, znak, t] of [['porusza', 'ruch', 'Nie działają'], ['czuje', 'czucie', 'Nie czuje'], ['pobudza', 'gruczol', 'Nie pobudza']]) { const x = zb(pole); if (x.length) L.push({ znak, tytul: t, ...wiersz(x), ...(osobno ? {} : { otwarte: false }) }); }
     const nazwy = X => X.map(c => ({ t: this.nazwa(c), id: c })); if (W.cale.length) L.push({ znak: 'brak', tytul: W.cale.length > 1 ? 'Zostają bez włókien' : 'Zostaje bez włókien', lista: nazwy(W.cale), otwarte: true }); if (W.czesc.length) L.push({ znak: 'galaz', tytul: W.czesc.length > 1 ? 'Tracą część włókien' : 'Traci część włókien', lista: nazwy(W.czesc), otwarte: true });
     const naz = q.n || (id && this.nazwa(id)); return { tytul: naz ? 'Przecięcie: ' + naz : 'Przecięcie', la: null, wiersze: L };
   }
 
   // ——— „Puść impuls” ———
   /** trasy iskier: domyślnie środkowa nić każdego celu. Trasa: { P, S, dl, przed: ścieżka SVG przed nicią (biegnie od końca), dalej: ścieżka za nicią, cel } */
-  trasy() { const W = [], f = this.spec.impuls?.nici; for (const S of this.R.zestawy) for (const c of new Set(S.o.nici.map(n => n.cel))) { const L = S.o.nici.filter(n => n.cel === c && (!f || f(n))), n = L[L.length >> 1]; if (n) W.push({ n, P: n.P, S: n.S, dl: n.dl, cel: c, dalej: this.R.nitki.filter(q => q.po.some(p => p === n.id || p === n.cel || p === n.skr)).map(q => q.sciezka)[0] }); } return W; }
+  trasy() { const W = [], f = this.spec.impuls?.nici; for (const S of this.R.zestawy) for (const c of new Set(S.o.nici.map(n => n.cel))) { const L = S.o.nici.filter(n => n.cel === c && (!f || f(n))), n = L[L.length >> 1]; if (n && !S.o.nici.some(q => q.dalej === n.id)) W.push({ ...this.lancuch(n), cel: c, dalej: this.R.nitki.filter(q => q.po.some(p => p === n.id || p === n.cel || p === n.skr)).map(q => q.sciezka)[0] }); } return W; }
+  /** nić i kolejne neurony (n.dalej – id nici, na którą się przełącza) jako jedna trasa */
+  lancuch(n) { const P = [...n.P], byly = new Set([n.id]); let k = n; while (k.dalej && !byly.has(k.dalej)) { byly.add(k.dalej); k = this.R.zestawy.flatMap(S => S.o.nici).find(q => q.id === k.dalej); if (!k) break; P.push(...k.P); } let s = 0; const S = P.map((p, i) => (s += i ? Math.hypot(p[0] - P[i - 1][0], p[1] - P[i - 1][1]) : 0)); return { n, P, S, dl: s }; }
   poDrodze() {}
   impuls() {
     this.impulsStop(); if (this.wyb != null || this.ciecie) { this.odznacz(); this.P.wybrano?.(null); } const T = this.trasy(); if (!T.length) return; this.zacznijImpuls?.();

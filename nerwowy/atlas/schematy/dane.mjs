@@ -1,11 +1,13 @@
 // Dane atlasu dla budowania i kontroli schematów: rejestry struktur i sceny (tylko do czytania).
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { createRequire } from 'node:module';
 export const TU = path.dirname(fileURLToPath(import.meta.url)), ATLAS = path.dirname(TU), DANE = path.join(ATLAS, 'dane');
-/** kolejność części atlasu w spisie schematów; nowe części dochodzą na końcu. Części trybu „Zmysły”: */
-const SWIATY = ['obwodowy', 'rdzen', 'pien', 'mozdzek', 'miedzymozgowie', 'kresomozgowie', 'drogi-opony', 'oko', 'ucho', 'smak-wech', 'skora'], ZMYSLY = ['oko', 'ucho', 'smak-wech', 'wech', 'smak', 'skora'];
-/** słowa „forma” z plików scen → rodziny schematów; pełne zestawienie: RODZINY.md */
+/** kolejność części atlasu w spisie schematów; nowe części dochodzą na końcu */
+const SWIATY = ['obwodowy', 'rdzen', 'pien', 'mozdzek', 'miedzymozgowie', 'kresomozgowie', 'drogi-opony', 'oko', 'ucho', 'smak-wech', 'skora'];
+/** rodziny schematów: kod w pliku schematu → nazwa w kolejce scen (dane/kolejka.md) */
+export const RODZINY = { splot: 'Splot', drzewko: 'Drzewko nerwu', droga: 'Droga', przekroj: 'Przekrój', tablica: 'Tablica powierzchni', 'mapa-skory': 'Mapa skóry', polaczenia: 'Schemat połączeń', naczynia: 'Drzewko naczyń', porownanie: 'Tablica porównawcza', obieg: 'Obieg', narzad: 'Przekrój narządu' };
+/** słowa „forma” z plików scen → rodziny schematów (reguła z PLAN.md; pełne zestawienie: RODZINY.md) */
 export const FORMY = {
-  splot: 'splot', drzewko: 'drzewko', 'schemat nerwu': 'drzewko', 'schemat zwoju': 'drzewko', narzad: 'drzewko', droga: 'droga', przekroj: 'przekroj', warstwy: 'przekroj', widok: 'tablica', 'tablica powierzchni': 'tablica', mapa: 'tablica', 'mapa jader': 'tablica', miejsca: 'tablica', 'mapa skory': 'mapa-skory', 'mapa miesni': 'mapa-skory', 'mapa nerwow': 'mapa-skory',
+  splot: 'splot', drzewko: 'drzewko', 'schemat nerwu': 'drzewko', 'schemat zwoju': 'drzewko', 'drzewko nerwu': 'drzewko', droga: 'droga', przekroj: 'przekroj', warstwy: 'narzad', 'przekroj narzadu': 'narzad', widok: 'tablica', 'tablica powierzchni': 'tablica', mapa: 'tablica', 'mapa jader': 'tablica', miejsca: 'tablica', 'mapa nerwow': 'tablica', 'mapa skory': 'mapa-skory', 'mapa miesni': 'mapa-skory', narzad: 'mapa-skory',
   polaczenia: 'polaczenia', 'schemat polaczen': 'polaczenia', uklad: 'polaczenia', 'schemat budowy': 'polaczenia', porownanie: 'porownanie', tablica: 'porownanie', 'tablica porownawcza': 'porownanie', linijka: 'porownanie', 'drzewko naczyn': 'naczynia', obieg: 'obieg',
 };
 export const bezOgonkow = t => String(t).toLowerCase().replace(/ł/g, 'l').normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
@@ -13,7 +15,11 @@ export const rodzinaZFormy = f => FORMY[bezOgonkow(f || '')] || null;
 
 const czytaj = f => { try { return JSON.parse(fs.readFileSync(path.join(DANE, f), 'utf8')); } catch (e) { console.warn(`  uwaga: pomijam dane/${f} – nie da się go odczytać (${e.message.slice(0, 80)})`); return null; } };
 const pliki = p => fs.readdirSync(DANE).filter(f => f.startsWith(p) && f.endsWith('.json')).sort();
-let RJ, SC;
+let RJ, SC, KO;
+/** pozycja w kolejce scen (rodzina, fala, trud, paczka, sceny do zrobienia razem), jeśli kolejka już ją ma */
+export function kolejka(id) { if (!KO) KO = new Map((fs.existsSync(path.join(DANE, 'kolejka.json')) && czytaj('kolejka.json')?.kolejka || []).map(q => [q.id, q])); return KO.get(id) || null; }
+/** rodzina schematu: z kolejki, a gdy go tam nie ma – ze słowa „forma” */
+export const rodzinaSceny = sc => { const r = kolejka(sc.id)?.rodzina; return Object.keys(RODZINY).find(k => RODZINY[k] === r) || rodzinaZFormy(sc.forma); };
 /** wszystkie struktury: id → wpis (pełny ma pierwszeństwo przed odsyłaczem) z polem rejestr */
 export function rejestry() {
   if (RJ) return RJ; RJ = new Map();
@@ -25,7 +31,7 @@ export function sceny() {
   if (SC) return SC; SC = new Map(); let k = 0;
   const F = pliki('sceny_').map(f => [f.slice(6, -5), f]).sort((a, b) => (SWIATY.indexOf(a[0]) + 1 || 99) - (SWIATY.indexOf(b[0]) + 1 || 99));
   for (const [swiat, f] of F) { const d = czytaj(f); if (!d) continue; const gr = d.opis?.grupy_schematow || []; (d.schematy || []).forEach((s, i) => {
-    const kolej = (SWIATY.indexOf(swiat) + 1 || 20) * 10000 + (gr.indexOf(s.grupa) + 1 || 50) * 100 + i, n = { ...s, swiat, kolej, tryb: s.tryb || (ZMYSLY.includes(swiat) ? 'zmysly' : 'uklad'), swiaty: [swiat] }, a = SC.get(s.id); k++;
+    const kolej = (SWIATY.indexOf(swiat) + 1 || 20) * 10000 + (gr.indexOf(s.grupa) + 1 || 50) * 100 + i, n = { ...s, swiat, kolej, tryb: s.tryb || 'uklad', swiaty: [swiat] }, a = SC.get(s.id); k++;
     if (!a) { SC.set(s.id, n); return; } const [g, m] = a.plik_glowny && !s.plik_glowny ? [n, a] : [a, n], suma = p => [...new Set([...(g[p] || []), ...(m[p] || [])])]; SC.set(s.id, { ...m, ...g, struktury: suma('struktury'), okolice: suma('okolice'), podpisy: suma('podpisy'), miesnie: { ...m.miesnie, ...g.miesnie }, swiaty: suma('swiaty') });
   }); }
   return SC;

@@ -21,7 +21,7 @@ async function paczka(es, nazwa, P) {
 }
 /** opis schematu odczytany z jego pliku (bez przeglądarki): rodzina, tytuły, temat */
 async function opis(es, p) {
-  const r = await es.build({ ...wspolne, minify: false, format: 'esm', stdin: { contents: `import s from ${JSON.stringify(p)}; export default { id: s.id, rodzina: s.rodzina, tytul: s.tytul, la: s.la ?? null, temat: s.temat || [] };`, resolveDir: TU, loader: 'js' }, write: false, platform: 'node' });
+  const r = await es.build({ ...wspolne, minify: false, format: 'esm', stdin: { contents: `import s from ${JSON.stringify(p)}; export default { id: s.id, rodzina: s.rodzina, tytul: s.tytul, la: s.la ?? null, temat: s.temat || [], bez: s.bez || null };`, resolveDir: TU, loader: 'js' }, write: false, platform: 'node' });
   return (await import('data:text/javascript;base64,' + Buffer.from(r.outputFiles[0].contents).toString('base64'))).default;
 }
 
@@ -47,7 +47,7 @@ export async function zbuduj(lista, wyj, { wszystko = false, podglad = !wszystko
   await b.close(); fs.rmSync(path.join(wyj, '_cele.html')); const dobre = spis.filter(q => !q.zly); zapisz(dobre);
   if (podglad) zrobPodglad(es, wyj, dobre, SC);
   const F = [...Object.keys(W), 'spis.js'].map(f => { const x = fs.readFileSync(path.join(wyj, f)); return [f, x.length, gz(x)]; }); for (const [f, n, g] of F) log(`  ${f.padEnd(26)} ${kb(n).padStart(8)} KB   po spakowaniu ${kb(g).padStart(6)} KB`); log(`  razem ${F.length} plików, ${kb(F.reduce((a, q) => a + q[1], 0))} KB (${kb(F.reduce((a, q) => a + q[2], 0))} KB po spakowaniu); schematów: ${dobre.length}`);
-  for (const [x, t] of odrzucone) console.error(`POMINIĘTY ${x}:\n   ${t.replaceAll('\n', '\n   ')}`); return { spis: dobre, odrzucone, pliki: F, wyj };
+  for (const [x, t] of odrzucone) console.error(`POMINIĘTY ${x}:\n   ${t.replaceAll('\n', '\n   ')}`); return { spis: dobre, odrzucone, pliki: F, wyj, bez: Object.fromEntries(S.filter(s => s.bez).map(s => [s.id, s.bez])) };
 }
 /** strona podglądu: te same pliki i prosta makieta powłoki (podglad/makieta.js) z danymi samych potrzebnych struktur */
 function zrobPodglad(es, wyj, spis, SC) {

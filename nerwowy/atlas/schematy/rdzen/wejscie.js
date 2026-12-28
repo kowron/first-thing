@@ -11,8 +11,9 @@ const klasa = s => (s.pietra ? EkranDrogi : s.przekroj ? EkranPrzekroju : Ekran)
 const blad = (t, kod) => Object.assign(new Error(t), { kod });
 
 /** paczka rysunków to zwykły skrypt, który woła AtlasSchematy.dodaj([…]) – działa także z dysku */
-function paczka(n, baza = BAZA, wersja = WERSJA) {
-  if (!W.has(n)) W.set(n, new Promise((ok, nie) => { const s = document.createElement('script'); s.src = baza.replace(/([^/])$/, '$1/') + n + '.js' + wersja; s.async = true; s.onload = () => { s.remove(); ok(); }; s.onerror = () => { s.remove(); W.delete(n); nie(blad(`Nie udało się pobrać rysunku (${n}).`, 'siec')); }; document.head.append(s); }));
+function paczka(n, baza, wersja) {
+  baza = (baza || BAZA).replace(/([^/])$/, '$1/'); wersja = !wersja ? WERSJA : wersja[0] === '?' ? wersja : '?v=' + wersja;
+  if (!W.has(n)) W.set(n, new Promise((ok, nie) => { const s = document.createElement('script'); s.src = baza + n + '.js' + wersja; s.async = true; s.onload = () => { s.remove(); ok(); }; s.onerror = () => { s.remove(); W.delete(n); nie(blad(`Nie udało się pobrać rysunku (${n}).`, 'siec')); }; document.head.append(s); }));
   return W.get(n);
 }
 async function wez(id, o = {}) {
@@ -27,6 +28,8 @@ self.AtlasSchematy = {
   /** mały, nieklikalny rysunek (pole 1280 : 800) */
   async miniatura(id, el) {
     let s; try { s = await wez(id); } catch { return false; } const w = h('div', { class: 'mini', 'aria-hidden': 'true' }); el.append(w);
-    const r = new (klasa(s))(w, { ruch: false, P: {} }, s); r.w.querySelectorAll('.sch-opis-pietra, .sch-ster, .sch-pietra, .sch-pietro-nazwa').forEach(e => e.remove()); for (const n in r.nasluch) r.w.removeEventListener(n, r.nasluch[n]); r.w.querySelectorAll('[tabindex]').forEach(e => e.removeAttribute('tabindex')); if (s.miniatura) r.R.svg.setAttribute('viewBox', s.miniatura.join(' ')); return true;
+    const r = new (klasa(s))(w, { ruch: false, P: {} }, s);
+    // w spisie leży ich naraz dużo: bez cieni, połysku, ukrytych szczegółów i pól dotyku, których w tej wielkości i tak nie widać
+    r.w.querySelectorAll('.sch-opis-pietra, .sch-ster, .sch-pietra, .sch-pietro-nazwa, .sch-nici-cien, .sch-nj, .sch-szcz, .sch-szcz-nic, .sch-traf, .sch-ukryte').forEach(e => e.remove()); for (const n in r.nasluch) r.w.removeEventListener(n, r.nasluch[n]); r.w.querySelectorAll('[tabindex]').forEach(e => e.removeAttribute('tabindex')); if (s.miniatura) r.R.svg.setAttribute('viewBox', s.miniatura.join(' ')); return true;
   },
 };

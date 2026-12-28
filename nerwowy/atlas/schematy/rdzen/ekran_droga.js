@@ -3,7 +3,7 @@
 import { Nici, el, sciezka } from './nici.js';
 import { Kartka } from './kartka.js';
 import { Ekran, h } from './ekran.js';
-import { rysujPlytke, srodekPola, zamk } from './plytki.js';
+import { rysujPlytke, drogaNaPlytce, srodekPola, zamk } from './plytki.js';
 import * as Z from './znaki.js';
 
 const WIEZA = { x: 392, skala: .62, kat: .37 };                          // oś stosu, skala płytek, spłaszczenie (widok z góry)
@@ -19,9 +19,9 @@ export class Wieza {
   /** punkt płytki → punkt w stosie; strona −1: lewa na obrazie */
   punkt(id, [x, y], strona = 1) { const p = this.pietro(id), { x: cx, skala, kat } = this.w; return p.stoi ? [cx + strona * x, p.y + y] : [cx + strona * x * skala, p.y + y * skala * kat]; }
   /** miejsce drogi na piętrze */
-  miejsce(id, droga) { const p = this.pietro(id), D = p.plytka.drogi || {}, k = droga || (p.drogi || [])[0], s = D[k]; if (!s) throw new Error(`Na płytce piętra „${id}” nie ma drogi „${k}”.`); return this.punkt(id, s.os || srodekPola(s), s.nieskrzyzowana ? -p.strona : p.strona); }
+  miejsce(id, droga) { const p = this.pietro(id), k = droga || (p.drogi || [])[0], s = drogaNaPlytce(p.plytka, k); if (!s) throw new Error(`Na płytce piętra „${id}” nie ma drogi „${k}”.`); return this.punkt(id, s.os || srodekPola(s), s.nieskrzyzowana ? -p.strona : p.strona); }
   /** odcinek stojący na piętrze: nici przechodzą przez płytkę z góry na dół (gore: true – z dołu do góry) */
-  odcinek(id, { droga, ciasno = 1, dl = 9, gore = false, kol, ...reszta } = {}) { const [x, y] = this.miejsce(id, droga), z = gore ? -1 : 1; return { os: [[x, y - z * dl], [x, y + z * dl]], ciasno, sila: .46, kol, pietro: id, ...reszta }; }
+  odcinek(id, { droga, ciasno = 1, dl = 9, gore = false, kol, ...reszta } = {}) { const [x, y] = this.miejsce(id, droga), z = gore ? -1 : 1; return { os: [[x, y - z * dl], [x, y + z * dl]], ciasno, sila: .46, kol, pietro: id, stoi: 1, ...reszta }; }
 }
 
 /** rysuje stos na kartce R; zwraca { S, grupy pięter, sciezki neuronów } */
@@ -30,12 +30,18 @@ function rysujStos(R, spec, T) {
   const { skala: SK, kat: KAT, x: CX } = T.w; for (const id in S.o.odcinki) { const q = S.o.odcinki[id]; if (q.cel) R.zwiaz(q.cel, { odcinek: id }); }
   for (const n of S.o.nici) { n.E = []; n.ec = []; n.pietra = []; for (const id of n.droga) { const p = S.o.odcinki[id].pietro; if (p && n.pietra[n.pietra.length - 1] !== p) n.pietra.push(p); } n.wDol = n.pietra.length < 2 || nrP(n.pietra[0]) < nrP(n.pietra[n.pietra.length - 1]); }
   const odcinkiNa = (n, p) => n.droga.filter(id => S.o.odcinki[id].pietro === p), srodek = (n, id) => { const [a, b] = n.znacz[id]; return Math.round((a + b) / 2); };
-  /** gdzie nić przechodzi przez płytkę p; skrajne – bierz cały kawałek leżący na tym piętrze */
-  const kotwica = (n, p, dolne) => { const L = odcinkiNa(n, p), na = nrP(p), gora = P[na].stoi, koncowe = n.pietra[0] === p || n.pietra[n.pietra.length - 1] === p, pocz = n.pietra[0] === p; if (koncowe && (gora || (dolne && L.length > 1))) return pocz ? 0 : n.P.length - 1; return srodek(n, n.wDol ? L[L.length - 1] : L[0]); };
+  /** gdzie nić przechodzi przez płytkę p. Koniec drogi: na odcinku stojącym (T.odcinek) – środek pola, na innym (skrzyżowanie na wierzchu płytki, wachlarz w korze) – cały */
+  const kotwica = (n, p, dolne) => { const L = odcinkiNa(n, p), na = nrP(p), gora = P[na].stoi, koncowe = n.pietra[0] === p || n.pietra[n.pietra.length - 1] === p, pocz = n.pietra[0] === p; if (koncowe && (gora || (dolne && (L.length > 1 || !S.o.odcinki[L[0]].stoi)))) return pocz ? 0 : n.P.length - 1; return srodek(n, n.wDol ? L[L.length - 1] : L[0]); };
+  const nitki = (g, c, n, d) => { const s = S.o.szer; n.ec.push(el('path', { d, 'stroke-width': s + 6 }, c)); const e = el('g', { class: `nic ton-${n.ton}`, 'data-cel': n.cel }, g); el('path', { class: 'nb', d, 'stroke-width': s + .5 }, e); el('path', { class: 'ns', d, 'stroke-width': s - .8 }, e); el('path', { class: 'nj', d, 'stroke-width': s * .26 }, e); n.E.push(e); };
   const kawalki = (r, dol) => {                                          // nici między piętrem dol a tym, które jest nad nim
     const grupy = new Map(); for (const n of S.o.nici) { const i = n.pietra.indexOf(dol); if (i < 0) continue; const gora = n.pietra[n.wDol ? i - 1 : i + 1]; if (!gora) continue; const k = odcinkiNa(n, dol).join('+'); (grupy.get(k) || grupy.set(k, []).get(k)).push([n, gora]); }
-    for (const L of grupy.values()) { const g = el('g', { class: 'nici' }, r), c = el('g', { class: 'nici-cien' }, g); for (const [n, gora] of L) { const a = kotwica(n, gora, false), b = kotwica(n, dol, true), i0 = Math.min(a, b), i1 = Math.max(a, b); if (i1 - i0 < 2) continue; const d = sciezka(n.P.slice(i0, i1 + 1)), s = S.o.szer; n.ec.push(el('path', { d, 'stroke-width': s + 6 }, c)); const e = el('g', { class: `nic ton-${n.ton}`, 'data-cel': n.cel }, g); el('path', { class: 'nb', d, 'stroke-width': s + .5 }, e); el('path', { class: 'ns', d, 'stroke-width': s - .8 }, e); el('path', { class: 'nj', d, 'stroke-width': s * .26 }, e); n.E.push(e); } }
+    for (const L of grupy.values()) { const g = el('g', { class: 'nici' }, r), c = el('g', { class: 'nici-cien' }, g); for (const [n, gora] of L) { const a = kotwica(n, gora, false), b = kotwica(n, dol, true), i0 = Math.min(a, b), i1 = Math.max(a, b); if (i1 - i0 < 2) continue; nitki(g, c, n, sciezka(n.P.slice(i0, i1 + 1))); } }
   };
+  /** neuron, który cały mieści się na jednym piętrze (ze wzgórza do kory) */
+  const miejscowe = (r, p) => { const L = S.o.nici.filter(n => n.pietra.length === 1 && n.pietra[0] === p); if (!L.length) return; const g = el('g', { class: 'nici' }, r), c = el('g', { class: 'nici-cien' }, g); for (const n of L) nitki(g, c, n, n.d); };
+  /** przełączenie: kula w miejscu jądra, w którym kończy się jeden neuron, a zaczyna następny */
+  const kula = p => { for (const q of [].concat(p.kula || [])) { const s = q.z ? null : drogaNaPlytce(p.plytka, (p.drogi || [])[0]), [x, y] = T.punkt(p.id, q.z || s.os || srodekPola(s), q.strona ?? p.strona); Z.zwoj(cel(q.cel), x, y, q.r || 6.5, q.barwa || 'czucie', { sp: .8 }); } };
+  const cel = (c, ids) => { if (ids?.length) R.zwiaz(c, { nici: ids }); return el('g', { class: 'cel', 'data-cel': c, tabindex: 0, role: 'button' }, stos); };
   const plytka = p => {
     const g = E[p.id] = el('g', { class: 'pietro' + (p.stoi ? ' stoi' : ''), 'data-pietro': p.id, tabindex: 0, role: 'button', 'aria-label': p.tytul, filter: p.stoi ? 'url(#sch-f-cien2)' : null }, stos), opt = { strona: p.strona, drogi: p.drogi || [], ton: p.ton || spec.ton || 'ruch' };
     if (p.stoi) { rysujPlytke(el('g', { transform: `translate(${CX} ${p.y})` }, g), p.plytka, { ...opt, drogi: [] }); return; }
@@ -45,12 +51,12 @@ function rysujStos(R, spec, T) {
   // neuron poza stosem: komórka w rogu przednim i nić do mięśnia albo (doRdzenia: true) nić od skóry przez zwój do rdzenia
   const neuron = q => {
     const p = T.pietro(q.pietro), [x, y] = T.punkt(q.pietro, q.z || p.plytka.miejsca['rog-przedni'], q.strona ?? 1), { x: x1 = 566, y: y1, ton = 'ruch3' } = q, d = `M${x} ${y}C${x + 26} ${y + 16} ${x + 52} ${y1} ${x1 - 74} ${y1}L${x1 - 14} ${y1}`;
-    const moje = S.o.nici.filter(n => n.grupa === q.grupa).map(n => n.id), cel = c => { if (moje.length) R.zwiaz(c, { nici: moje }); return el('g', { class: 'cel', 'data-cel': c, tabindex: 0, role: 'button' }, stos); }, g = cel(q.cel), e = el('g', { class: `nic ton-${ton}` }, g); el('path', { class: 'nb', d, 'stroke-width': 5.6 }, e); const s = el('path', { class: 'ns', d, 'stroke-width': 4 }, e); el('path', { class: 'nj', d, 'stroke-width': 1.3 }, e);
-    const k = q.komorka ? cel(q.komorka) : g; Z.zwoj(k, x, y, 6.5, q.barwa || 'ruch', { sp: .8 }); if (q.zwoj) Z.zwoj(g, ...q.zwoj, 9, q.barwa || 'czucie'); const zn = R.znak(q.znak || 'miesien', x1, y1, { r: g, skala: .82 }); N[q.pietro] = { sciezka: s, znak: zn, czuciowy: !!q.doRdzenia };
+    const moje = q.grupa ? S.o.nici.filter(n => n.grupa === q.grupa).map(n => n.id) : [], g = cel(q.cel, moje), e = el('g', { class: `nic ton-${ton}` }, g); el('path', { class: 'nb', d, 'stroke-width': 5.6 }, e); const s = el('path', { class: 'ns', d, 'stroke-width': 4 }, e); el('path', { class: 'nj', d, 'stroke-width': 1.3 }, e);
+    const k = q.komorka && !q.doRdzenia ? cel(q.komorka, moje) : g; if (!q.doRdzenia) Z.zwoj(k, x, y, 6.5, q.barwa || 'ruch', { sp: .8 }); if (q.zwoj) Z.zwoj(q.komorka && q.doRdzenia ? cel(q.komorka, moje) : g, ...q.zwoj, 9, q.barwa || 'czucie'); const zn = R.znak(q.znak || 'miesien', x1, y1, { r: g, skala: .82 }); N[q.pietro] = { sciezka: s, znak: zn, czuciowy: !!q.doRdzenia };
   };
   // malujemy od dołu: niższe szkiełko, neuron, nici nad nim, wyższe szkiełko…
-  for (let i = P.length - 1; i >= 0; i--) { if (P[i].stoi) continue; plytka(P[i]); for (const q of spec.neurony || []) if (q.pietro === P[i].id) neuron(q); if (!(i && P[i - 1].stoi)) kawalki(stos, P[i].id); }
-  for (let i = P.length - 1; i >= 0; i--) if (P[i].stoi) { plytka(P[i]); if (P[i + 1]) kawalki(stos, P[i + 1].id); }
+  for (let i = P.length - 1; i >= 0; i--) { if (P[i].stoi) continue; plytka(P[i]); for (const q of spec.neurony || []) if (q.pietro === P[i].id) neuron(q); miejscowe(stos, P[i].id); if (!(i && P[i - 1].stoi)) { kawalki(stos, P[i].id); kula(P[i]); } }
+  for (let i = P.length - 1; i >= 0; i--) if (P[i].stoi) { plytka(P[i]); miejscowe(stos, P[i].id); if (P[i + 1]) { kawalki(stos, P[i + 1].id); kula(P[i + 1]); } kula(P[i]); }
   return { S, E, N };
 }
 
@@ -95,7 +101,7 @@ export class EkranDrogi extends Ekran {
   klawisz(e) { const g = e.target.closest?.('g[data-pietro]'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.ustaw(g.dataset.pietro); return; } super.klawisz(e); }
 
   // ——— impuls: iskry biegną przez piętra, a obok zmieniają się przekroje ———
-  trasy() { return (this.spec.neurony || []).filter(q => q.grupa).map(q => { const L = this.S.o.nici.filter(n => n.grupa === q.grupa), n = L[L.length >> 1], N = this.N[q.pietro]; return n && { n, P: n.P, S: n.S, dl: n.dl, cel: n.cel, [N.czuciowy ? 'przed' : 'dalej']: N.sciezka, znaki: N.czuciowy ? [] : [N.znak] }; }).filter(Boolean).concat((this.spec.neurony || []).some(q => q.grupa) ? [] : super.trasy()); }
+  trasy() { return (this.spec.neurony || []).filter(q => q.grupa).map(q => { const L = this.S.o.nici.filter(n => n.grupa === q.grupa), n = L[L.length >> 1], N = this.N[q.pietro]; if (!n) return null; const L2 = this.lancuch(n); return { ...L2, cel: n.cel, [N.czuciowy ? 'przed' : 'dalej']: N.sciezka, znaki: N.czuciowy ? [] : [N.znak] }; }).filter(Boolean).concat((this.spec.neurony || []).some(q => q.grupa) ? [] : super.trasy()); }
   zacznijImpuls() { const n = this.S.o.nici[0]; this.ustaw(this.pietra[n.wDol ? 0 : this.pietra.length - 1].id); }
   poDrodze(Z_) { const L = Z_.filter(q => q.naNici).map(q => q.p[1]); if (!L.length) return; const wDol = this.S.o.nici[0].wDol; let cel = null; if (wDol) { const y = Math.max(...L); cel = this.pietra[0].id; for (const p of this.pietra) if (y >= p.y - 6) cel = p.id; } else { const y = Math.min(...L); cel = this.pietra[this.pietra.length - 1].id; for (const p of [...this.pietra].reverse()) if (y <= p.y + 6) cel = p.id; } if (cel !== this.akt) this.ustaw(cel); }
   koniecImpulsu() { if (!this.ruch) this.ustaw(this.pietra[this.S.o.nici[0].wDol ? this.pietra.length - 1 : 0].id); }
