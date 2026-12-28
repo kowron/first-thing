@@ -9,6 +9,7 @@ Zapis: lista i numer · schemat · werdykt (`zgodne` / `poprawione` / `nierozstr
 
 ## Połączenia (`STAN_POLACZENIA.md`, 27 pozycji)
 1. `s-slupy-jader` · zgodne · t. IV, s. 135, 171–174 · Kolejność pasów od linii pośrodkowej (tylno-przyśrodkowy, autonomiczny, przednio-boczny, bruzda graniczna, krańcowe) i dopisek „głębiej” odpowiadają tekstowi; ryciny 117–118 nie oglądałem.
+2. `s-jadro-czerwienne` · zgodne · t. IV, s. 245–248 · Części, skrzyżowania i cele dróg jak w tekście; drogi czerwienno-siatkowa i czerwienno-oliwkowa słusznie od całego jądra, bo książka nie wskazuje części.
 
 ## Drzewka (`STAN_DRZEWKA.md`, 21 pozycji)
 
