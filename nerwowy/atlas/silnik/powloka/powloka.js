@@ -75,11 +75,11 @@ export class Powloka {
   async pokazNaPostaci(id) { const A = this.A, k = this.krok_(), S = A.D.st.get(id) || [...A.D.st.values()].find(s => s.id === id) || A.D.grupy.get(id); if (!S) return false; const o = S.okolica, q = o && A.D.spis.okolice[o]; if (q && !(A.sk && A.sk.has(S.klucz)) && (q.st || []).length && S.poziom > 1) A.ustOkolice(o); const w = await A.wybierz(id, { skad: 'spis' }); if (this.hist.length) this.hist[this.hist.length - 1] = k; return w; }
 
   // ——— powrót ———
-  /** jeden krok wstecz; false = nie ma już dokąd (gospodarz strony może zamknąć atlas) */
-  cofnij() {
+  /** jeden krok wstecz; false = nie ma już dokąd. zostan = true: na całej postaci nie zamykaj atlasu, tylko odpowiedz false (systemowe „wstecz” obsługuje strona) */
+  cofnij(zostan) {
     const A = this.A; if (this.szukaj.otwarte) { this.szukaj.zamknij(); return true; } if (this.schematy.otwarty) return this.schematy.cofnij(); if (this.schematy.zamknijSpis()) { this.rys(); return true; }
     if (A.wyb) { const p = this.hist.pop(); if (p && p.wyb) { A.ustOkolice(p.okol); A.wybierz(p.wyb[0], { str: p.wyb[1], lot: false, skad: 'cofnij' }); this.kamera(p.cam); } else { A.wybierz(null, { skad: 'cofnij' }); if (p) { A.ustOkolice(p.okol); if (p.okol && A.sk) A.lec(p.okol, 900); else this.kamera(p.cam); } } return true; }
-    if (A.sk || A.K.m > 1.25) { A.lec('calosc'); this.rys(); return true; } if (A.na.wyjscie) { A.na.wyjscie(); return true; } return false;
+    if (A.sk || A.K.m > 1.25) { A.lec('calosc'); this.rys(); return true; } if (A.na.wyjscie && !zostan) { A.na.wyjscie(); return true; } return false;
   }
   kamera(c) { const A = this.A; A.trzymaj = true; A.K.lec({ az: c.az, el: c.el, cel: c.cel, skala: c.m * A.K.calosc() }, A.bez ? 0 : 800).then(() => { A.trzymaj = false; A.przelicz(); A.zadanie(); }); }
 

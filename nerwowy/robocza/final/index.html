@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Układ nerwowy</title>
-<meta name="claude:search" content="Robocza strona o układzie nerwowym do nauki anatomii: pytania z odpowiedziami, karty do wymieniania na głos i ćwiczenie nazw łacińskich. Można szukać pytań, oznaczać, co się już umie, i otworzyć próbę wyglądu atlasu. Jasny, ametystowy wystrój ze szklanym mózgiem i rysunkami anatomicznymi.">
+<meta name="claude:search" content="Robocza strona o układzie nerwowym do nauki anatomii: pytania z odpowiedziami, karty do wymieniania na głos, ćwiczenie nazw łacińskich i trójwymiarowy atlas nerwów. Można szukać pytań, oznaczać, co się już umie, a w atlasie obracać ciało, dotykać nerwów i czytać ich karty. Jasny, ametystowy wystrój ze szklanym mózgiem i rysunkami anatomicznymi.">
 <meta name="theme-color" content="#F3EFF9">
 <style>
 /* Układ nerwowy – „Ametyst i miód”
@@ -297,6 +297,16 @@ mark { color: inherit; background: rgba(150,116,214,.30); border-radius: 4px; bo
 .wzor-atlasu h2 { margin: 0; font: 500 23px/1.2 var(--tytuly); }
 .wzor-atlasu small { display: block; margin-top: 2px; color: var(--wrzos); font-size: max(.8em, 15px); }
 .wzor-atlasu a { display: inline-flex; align-items: center; justify-content: center; min-width: 120px; margin: 12px 6px 0; text-decoration: none; }
+.atlas-uwaga { margin: 12px 0 0; color: var(--wrzos); font-size: 16px; }
+/* okno atlasu: cały ekran nad stroną; strona pod spodem w tym czasie się nie rysuje */
+.atlas-okno { position: fixed; inset: 0; z-index: 40; overflow: hidden; background: #EDE6F6; opacity: 0; transition: opacity .24s ease; outline: 0; overscroll-behavior: none; touch-action: none; }
+.atlas-okno.widac { opacity: 1; }
+.atlas-scena { width: 100%; height: 100%; }
+.atlas-otwarty, .atlas-otwarty body { overflow: hidden; }
+.atlas-pelny :is(.strona, .scena, .tlo) { visibility: hidden; }
+.atlas-czeka { position: absolute; left: 50%; top: 50%; width: 240px; margin: -30px 0 0 -120px; }        /* ta sama kreska, którą potem pokazuje atlas */
+.atlas-czeka path { fill: none; stroke: #E9A93A; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: atlas-czeka 1.6s cubic-bezier(.3,.9,.3,1) infinite; }
+@keyframes atlas-czeka { 55% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
 
 /* koniec strony: rdzeń przechodzi w ogon koński */
 .koniec { position: relative; z-index: 1; display: grid; justify-items: center; margin-top: 26px; }
@@ -1747,7 +1757,7 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
     <nav class="zakladki" role="tablist" aria-label="Układ nerwowy">
       <button role="tab" id="z-baza" aria-controls="p-baza" aria-selected="true">Baza</button>
       <button role="tab" id="z-wymienianka" aria-controls="p-wymienianka" aria-selected="false" tabindex="-1">Wymienianka</button>
-      <button role="tab" id="z-atlas" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="W Atlasie jeszcze nic nie ma." data-obraz="atlas">Atlas</button>
+      <button role="tab" id="z-atlas" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="Nerwy na całej postaci, okolica po okolicy." data-obraz="atlas">Atlas</button>
       <button role="tab" id="z-lacina" aria-controls="p-lacina" aria-selected="false" tabindex="-1">Łacina</button>
       <button role="tab" id="z-notatki" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="W Notatkach jeszcze nic nie ma." data-obraz="notatki">Notatki</button>
       <i class="nerw-zakladek" aria-hidden="true"></i>
@@ -1802,9 +1812,10 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
     </section>
     <section id="p-wymienianka" role="tabpanel" aria-labelledby="z-wymienianka" hidden></section>
     <section id="p-pusto" class="pusto tafla szklo" role="tabpanel" aria-labelledby="z-atlas" hidden><div class="pusto-obraz" aria-hidden="true"></div><p></p>
+      <button type="button" class="przejdz" data-atlas hidden>Otwórz atlas</button><p class="atlas-uwaga" role="status" hidden></p>
       <div class="wzor-atlasu" hidden>
-        <h2>Atlas – wzorzec wyglądu</h2>
-        <small>To próba wyglądu, nie gotowy atlas.</small>
+        <h2>Wzorzec wyglądu</h2>
+        <small>Pierwsza próba wyglądu, do porównania.</small>
         <a class="przejdz jasny" href="atlas-wzor/index.html">dzień</a><a class="przejdz jasny" href="atlas-wzor/index.html?m=noc">noc</a>
       </div>
       <button type="button" class="przejdz" data-zakladka="z-baza">Otwórz Bazę</button></section>
@@ -1812,6 +1823,7 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
   </main>
   <footer class="koniec"><i aria-hidden="true"></i><button type="button" class="przejdz jasny na-gore" hidden>Na górę</button></footer>
 </div>
+<div id="atlas-okno" class="atlas-okno" role="dialog" aria-modal="true" aria-label="Atlas układu nerwowego" tabindex="-1" hidden></div>
 
 <script>
 /* Baza pytań działu „Układ nerwowy”. Plik robi narzedzia/przygotuj_dane.py – nie poprawiaj ręcznie. */
@@ -2381,7 +2393,7 @@ window.NERWOWY_ODPOWIEDZI = {};
   function wybierzZakladke(z) {
     zakladki.forEach(x => { x.setAttribute('aria-selected', x === z); x.tabIndex = x === z ? 0 : -1; });
     const pusto = z.dataset.pusto, panel = $('#p-pusto');
-    $('.wzor-atlasu', panel).hidden = z.id !== 'z-atlas';                                        // wejście do wzorca atlasu
+    const atlas = z.id === 'z-atlas'; $('.wzor-atlasu', panel).hidden = $('[data-atlas]', panel).hidden = !atlas; $('[data-zakladka]', panel).hidden = atlas; $('.atlas-uwaga', panel).hidden = true;      // sam atlas: atlas.js
     baza.hidden = !!pusto; panel.hidden = !pusto;
     $('#p-lacina').hidden = z.id !== 'z-lacina'; if (z.id === 'z-lacina') baza.hidden = true;
     if (pusto) {
@@ -4569,6 +4581,40 @@ window.NERWOWY_LACINA = {"worlds":[{"id":"rdzen","czesc":"osrodkowy","name":"Rdz
   addEventListener('resize', miara);
 
   szkielet(); dom();
+})();
+</script>
+<script>
+/* Zakładka Atlas. Atlas zajmuje całe okno i dociąga się dopiero przy pierwszym otwarciu, z katalogu atlas/ leżącego obok tej strony (składa go ../atlas/narzedzia/zbuduj.py).
+   Strzałka na całej postaci, Escape i systemowe „wstecz” zamykają go z powrotem do zakładki; w głębi atlasu cofają o jeden krok. Zamknięty atlas zostaje w pamięci, ale nic nie rysuje. */
+(() => {
+  'use strict';
+  const $ = s => document.querySelector(s), html = document.documentElement, okno = $('#atlas-okno'), uwaga = $('.atlas-uwaga'), zakladka = $('#z-atlas');
+  const historia = jak => { try { history[jak + 'State']({ atlas: 1 }, ''); } catch (e) { /* podgląd bez historii */ } };
+  const dolacz = (e, adres) => new Promise((ok, zle) => { e.onload = ok; e.onerror = () => { e.remove(); zle(Error('Nie udało się pobrać: ' + adres)); }; e[e.rel ? 'href' : 'src'] = adres; document.head.append(e); });
+  const skrypt = adres => dolacz(document.createElement('script'), adres), arkusz = adres => dolacz(Object.assign(document.createElement('link'), { rel: 'stylesheet' }), adres);
+  let A = null, wToku = null, otwarty = false, czas = 0;
+  /** wersja.js jest pytana za każdym razem na świeżo, a jej numer pilnuje reszty plików – po podmianie atlasu nie trzeba ruszać tej strony */
+  const wczytaj = () => (wToku ||= (async () => {
+    await skrypt('atlas/wersja.js?t=' + Date.now()); const wersja = self.WERSJA_ATLASU;
+    await Promise.all([arkusz('atlas/atlas.css?v=' + wersja), skrypt('atlas/atlas.js?v=' + wersja)]);
+    const scena = Object.assign(document.createElement('div'), { className: 'atlas-scena' }); okno.replaceChildren(scena); return (A = await self.AtlasNerwowy.otworz(scena, { baza: 'atlas/paczki/', wersja, powloka: true, na: { wyjscie: wyjdz } }));
+  })().catch(e => { wToku = null; okno.replaceChildren(); throw e; }));
+  async function otworz(cel) {
+    if (!otwarty) {
+      otwarty = true; uwaga.hidden = true; clearTimeout(czas); okno.hidden = false; if (!A) okno.innerHTML = '<svg class="atlas-czeka" viewBox="0 0 240 60" role="img" aria-label="Wczytuję"><path pathLength="1" d="M4 44C60 44 70 16 120 16S180 44 236 44"/></svg>';
+      html.classList.add('atlas-otwarty'); requestAnimationFrame(() => okno.classList.add('widac')); czas = setTimeout(() => html.classList.add('atlas-pelny'), 320); historia('push'); okno.focus({ preventScroll: true });
+    }
+    try { const a = await wczytaj(); if (cel && otwarty) { if (cel.okolica) a.lec(cel.okolica); else if (cel.struktura) a.powloka.pokazNaPostaci(cel.struktura); } }
+    catch (e) { console.error(e); if (otwarty) wyjdz(); uwaga.textContent = e.kod === 'brak-webgl' ? 'Ta przeglądarka nie pokaże atlasu, bo nie obsługuje grafiki trójwymiarowej.' : 'Nie udało się pobrać atlasu. Sprawdź połączenie i spróbuj jeszcze raz.'; uwaga.hidden = false; }
+  }
+  function zamknij() {
+    if (!otwarty) return; otwarty = false; clearTimeout(czas); html.classList.remove('atlas-otwarty', 'atlas-pelny'); okno.classList.remove('widac'); czas = setTimeout(() => (okno.hidden = true), 260); zakladka.focus({ preventScroll: true });
+  }
+  /** strzałka albo Escape na całej postaci: zdejmij też swój wpis z historii */
+  function wyjdz() { zamknij(); if (history.state && history.state.atlas) history.back(); }
+  addEventListener('popstate', () => { if (!otwarty) return; if (A && A.powloka && A.powloka.cofnij(true)) historia('push'); else zamknij(); });
+  zakladka.addEventListener('click', () => otworz()); $('[data-atlas]').addEventListener('click', () => otworz());
+  self.AtlasDzialu = { otworz };            // np. AtlasDzialu.otworz({ okolica: 'o-splot-ramienny' }) albo { struktura: 'nerw-promieniowy' }
 })();
 </script>
 </body>

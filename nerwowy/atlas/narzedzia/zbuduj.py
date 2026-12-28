@@ -8,6 +8,8 @@ AUTOR OKOLICY (pracuje u siebie, niczego wspólnego nie zmienia):
 SCALAJĄCY PARTIĘ (tylko jedna osoba naraz; puszczać w tle z dziennikiem):
   python3 narzedzia/zbuduj.py scal                             # wszystkie okolice → paczki → strona → kontrola każdej okolicy → tabela: waga, trójkąty, polecenia rysowania
 
+  python3 narzedzia/zbuduj.py wydanie                          # strona działu z atlasem w środku → S/nerw/atlas/wydanie/ i lista plików do wysłania; po wysłaniu: wydanie --wyslane
+
 WYGLĄD, KOD, SCHEMATY:
   python3 narzedzia/zbuduj.py strona [--do KATALOG] [--schematy KATALOG]    # silnik i powłoka + gotowe paczki + schematy → strona (3 s); bez --do: wspólna próbna strona
   python3 narzedzia/zbuduj.py nerwy        # wspólne osie → paczki nerwów i spis        python3 narzedzia/zbuduj.py bryly [nazwa]  # bryły ciała → paczki (tylko po zmianie podziału brył)
@@ -432,7 +434,7 @@ def strona(kompiluj=True, schematy=None, z_indeksem=True):
     sch = Path(schematy) if schematy else ATLAS/'schematy/wyjscie'; shutil.rmtree(PROBA/'schematy', ignore_errors=True); (PROBA/'schematy').mkdir()      # umowa: UMOWA_SCHEMATY.md, p. 1
     if (sch/'spis.js').exists(): shutil.copytree(sch, PROBA/'schematy', dirs_exist_ok=True)
     else: (PROBA/'schematy/spis.js').write_text('self.ATLAS_SCHEMATY=[];\n')
-    w = hashlib.sha1(b''.join(f.read_bytes() for f in sorted([*PROBA.rglob('*.js'), *PROBA.rglob('*.css')]))).hexdigest()[:8]; gz = lambda f: len(gzip.compress(f.read_bytes(), 9)); (PROBA/'wersja.txt').write_text(w)
+    w = hashlib.sha1(b''.join(f.read_bytes() for f in sorted([*PROBA.rglob('*.js'), *PROBA.rglob('*.css')]) if f.name != 'wersja.js')).hexdigest()[:8]; gz = lambda f: len(gzip.compress(f.read_bytes(), 9)); (PROBA/'wersja.js').write_text(f"self.WERSJA_ATLASU='{w}';\n"); (PROBA/'wersja.txt').unlink(missing_ok=True)      # wersja.js czyta strona działu
     if z_indeksem:
         t = (ATLAS/'silnik/proba.html').read_text().replace('{{WERSJA}}', w); kr = REPO/'nerwowy/robocza/final/src/kroje'
         for n in ('Atkinson-latin.woff2', 'Atkinson-latin-ext.woff2', 'Ysabeau-latin.woff2', 'Ysabeau-latin-ext.woff2', 'Ysabeau-pochyly.woff2'): t = t.replace('{{'+n+'}}', 'data:font/woff2;base64,'+base64.b64encode((kr/n).read_bytes()).decode())
@@ -455,6 +457,15 @@ def okolica(id, wyjscie=None, sasiedzi=(), bez_kontroli=False):
     print(f"\ngotowe w {time.time()-t0:.0f} s. Zrzuty (tablet, pion, telefon, komputer, noc): node narzedzia/zrzuty.mjs --okolica {id}"+(f' --strona {KAT}' if wyjscie else '')+f"\nstrona do obejrzenia: {PROBA}/index.html?okolica=o-{id.replace('_', '-')}"); return kod
 
 
+def wydanie(do=None, wyslane=False):
+    """komplet plików na stronę działu: index.html (robocza/final) i atlas/ obok niego. Wypisuje, co się zmieniło od ostatniego wysłania; po wysłaniu: wydanie --wyslane"""
+    global PROBA; do = Path(do).resolve() if do else ROB.parent/'wydanie'; sp = do.parent/(do.name + '.wyslane.json'); skrot = lambda: {str(f.relative_to(do)): hashlib.sha1(f.read_bytes()).hexdigest() for f in sorted(do.rglob('*')) if f.is_file()}
+    if wyslane: sp.write_text(json.dumps(skrot(), indent=0)); print(f'zapamiętane jako wysłane: {len(skrot())} plików'); return
+    dz = REPO/'nerwowy/robocza/final'; subprocess.run([sys.executable, str(dz/'zbuduj.py')], check=True); PROBA = do/'atlas'; shutil.rmtree(PROBA, ignore_errors=True); do.mkdir(parents=True, exist_ok=True); shutil.copy(dz/'index.html', do); strona(z_indeksem=False)
+    N = skrot(); S_ = json.loads(sp.read_text()) if sp.exists() else {}; zm = [f for f in N if S_.get(f) != N[f]]; us = [f for f in S_ if f not in N]; print(f'\nkatalog: {do}\ndo wysłania {len(zm)} z {len(N)} plików ({sum((do/f).stat().st_size for f in zm)/1048576:.1f} MB):'); [print('  ' + f) for f in zm]
+    if us: print('do usunięcia:'); [print('  ' + f) for f in us]
+
+
 def scal(bez_okolic=False, bez_pomiaru=False):
     """dla osoby scalającej partię: buduje wszystko do wspólnych katalogów, sprawdza każdą okolicę i wypisuje tabelę"""
     t0 = time.time(); zle = {} if bez_okolic else okolice(None, {'ATLAS_SCALANIE': '1'}); wlasne(); uw = nerwy(); w = strona(); sys.path.insert(0, str(Path(__file__).parent)); import kontrola as KO; W = KO.okolice(); SC = sceny(); wyn = {}; print(f'zbudowane w {time.time()-t0:.0f} s; kontrola…', flush=True)
@@ -470,11 +481,12 @@ def scal(bez_okolic=False, bez_pomiaru=False):
 
 
 if __name__ == '__main__':
-    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('co', choices=['okolica', 'scal', 'strona', 'nerwy', 'bryly', 'okolice', 'wszystko', 'proba']); A.add_argument('nazwy', nargs='*'); A.add_argument('--wyjscie', help='okolica: własny katalog'); A.add_argument('--z', default='', help='okolica: razem z tymi niescalonymi okolicami (po przecinku)'); A.add_argument('--bez-kontroli', action='store_true'); A.add_argument('--do', help='strona: katalog wynikowy'); A.add_argument('--schematy', help='strona: katalog zbudowanych schematów zamiast schematy/wyjscie'); A.add_argument('--bez-indeksu', action='store_true', help='strona: same pliki atlasu, bez index.html (do osadzenia na stronie działu)'); A.add_argument('--bez-okolic', action='store_true', help='scal: nie uruchamiaj plików .py'); A.add_argument('--bez-pomiaru', action='store_true'); a = A.parse_args()
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('co', choices=['okolica', 'scal', 'wydanie', 'strona', 'nerwy', 'bryly', 'okolice', 'wszystko', 'proba']); A.add_argument('nazwy', nargs='*'); A.add_argument('--wyjscie', help='okolica: własny katalog'); A.add_argument('--z', default='', help='okolica: razem z tymi niescalonymi okolicami (po przecinku)'); A.add_argument('--bez-kontroli', action='store_true'); A.add_argument('--do', help='strona, wydanie: katalog wynikowy'); A.add_argument('--wyslane', action='store_true', help='wydanie: zapamiętaj, że te pliki są już na stronie'); A.add_argument('--schematy', help='strona: katalog zbudowanych schematów zamiast schematy/wyjscie'); A.add_argument('--bez-indeksu', action='store_true', help='strona: same pliki atlasu, bez index.html (do osadzenia na stronie działu)'); A.add_argument('--bez-okolic', action='store_true', help='scal: nie uruchamiaj plików .py'); A.add_argument('--bez-pomiaru', action='store_true'); a = A.parse_args()
     if a.co == 'okolica':
         if len(a.nazwy) != 1: raise SystemExit('podaj jedną okolicę, np. zbuduj.py okolica oczodol')
         sys.exit(okolica(a.nazwy[0], a.wyjscie, [x.strip().removeprefix('o-').replace('-', '_') for x in a.z.split(',') if x.strip()], a.bez_kontroli))
     if a.co in ('scal', 'wszystko'): sys.exit(scal(a.bez_okolic, a.bez_pomiaru or a.co == 'wszystko'))
+    if a.co == 'wydanie': wydanie(a.do, a.wyslane)
     if a.co == 'strona':
         if a.do: PROBA = WYJSCIE = Path(a.do).resolve()
         strona(schematy=a.schematy, z_indeksem=not a.bez_indeksu)

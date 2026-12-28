@@ -1,6 +1,10 @@
 # Układ nerwowy – cała strona działu z końcowym wystrojem
 
-Baza, Wymienianka i Łacina w jednej stronie, z jednym wystrojem. Atlas i Notatki są puste. W zakładce Atlas jest tylko wejście do wzorca wyglądu (`atlas-wzor/index.html`, noc: `?m=noc`): jego pliki leżą w artefakcie obok strony i pochodzą z `../../atlas/wizja/`; `#atlas` w adresie otwiera tę zakładkę (tak wraca się ze wzorca).
+Baza, Wymienianka i Łacina w jednej stronie, z jednym wystrojem; do tego Atlas. Notatki są puste.
+
+**Atlas** otwiera się na całym oknie po dotknięciu zakładki (albo przycisku „Otwórz atlas” w jej panelu) i dopiero wtedy pobiera swoje pliki z katalogu `atlas/`, który leży obok `index.html`. Strzałka na całej postaci, Escape i systemowe „wstecz” zamykają go z powrotem do zakładki, w głębi atlasu cofają o jeden krok. Zamknięty atlas nic nie rysuje. Obsługa: `src/atlas.js`; inne części strony mogą otworzyć go od razu na miejscu: `AtlasDzialu.otworz({ okolica: 'o-splot-ramienny' })` albo `{ struktura: 'nerw-promieniowy' }`. Pod przyciskiem zostają odnośniki do wzorca wyglądu (`atlas-wzor/index.html`, noc: `?m=noc`; pliki z `../../atlas/wizja/`); `#atlas` w adresie otwiera tę zakładkę (tak wraca się ze wzorca).
+
+Komplet do wysłania (strona + `atlas/`) składa `python3 ../../atlas/narzedzia/zbuduj.py wydanie`; sama strona to `python3 zbuduj.py` tutaj.
 
 ## 1. Pliki i składanie
 
@@ -13,7 +17,7 @@ Baza, Wymienianka i Łacina w jednej stronie, z jednym wystrojem. Atlas i Notatk
 | `src/styl.css` | wspólna rama i Baza; na początku spis części i wszystkie zmienne |
 | `src/znaki.css`, `src/znaki.js` | medaliony tematów i to, który do czego należy |
 | `src/wym.css`, `src/lacina.css` | wygląd Wymienianki (`.wym-…`) i Łaciny (`.lac-…`) |
-| `src/skrypt.js`, `src/wym.js`, `src/lacina.js` | działanie: rama z Bazą, Wymienianka, Łacina |
+| `src/skrypt.js`, `src/wym.js`, `src/lacina.js`, `src/atlas.js` | działanie: rama z Bazą, Wymienianka, Łacina, wejście do atlasu |
 | `src/dane.js`, `src/odpowiedzi.js`, `src/wym_dane.js`, `src/lacina_dane.js` | dane |
 | `src/grafika/`, `src/kroje/` | obrazy i kroje |
 | `src/rycina/` | skrypty, z których powstały obrazy |
@@ -68,7 +72,7 @@ Odcienie pochodne: `--wym-*` w `wym.css`, `--lac-*` w `lacina.css`.
 | przekrój nerwu (pierścienie osłonek) | „Ćwicz tę część”, rzecz najważniejsza w odpowiedzi | `ozdoby.py` → `oslonki.webp` |
 | relief neuronów w tle; pod tytułem i zakładkami gaśnie | cała strona | `ozdoby.py` → `tlo.webp`, zmienna `--spokoj` |
 | ogon koński i przycisk „Na górę” | koniec strony | `ozdoby.py` → `ogon.webp`, `.koniec` |
-| trzy medaliony; kartka notatek z rysunkiem kory | puste zakładki Atlas i Notatki | `.pusto-obraz`, `ozdoby.py` → `kartka.webp` |
+| trzy medaliony; kartka notatek z rysunkiem kory | panel zakładki Atlas; pusta zakładka Notatki | `.pusto-obraz`, `ozdoby.py` → `kartka.webp` |
 | szufladka katalogowa | „Nie umiem” i „Szufladka” | znak `szuflada` |
 | koraliki = pozycje do wymienienia (po dziesięć w rzędzie), numery w koralikach na sznurze, włókno w zakrytych szybkach, podziałka komory (kreska = karta) | Wymienianka | `.sznur`, `.wym-nr`, `.wym-szybka::after`, `.wym-komora::before` |
 | medalion saszetki na włóknie z osłonką, podziałka fiolki, koralik postępu na brzegu medalionu, rysunki trybów | Łacina | `.lac-ozdoba` (`wlokno.svg`), `.lac-fiolka::before`, `.lac-zznak`, `IK` w `lacina.js` |

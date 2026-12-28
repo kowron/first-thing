@@ -276,7 +276,7 @@
   function wybierzZakladke(z) {
     zakladki.forEach(x => { x.setAttribute('aria-selected', x === z); x.tabIndex = x === z ? 0 : -1; });
     const pusto = z.dataset.pusto, panel = $('#p-pusto');
-    $('.wzor-atlasu', panel).hidden = z.id !== 'z-atlas';                                        // wejście do wzorca atlasu
+    const atlas = z.id === 'z-atlas'; $('.wzor-atlasu', panel).hidden = $('[data-atlas]', panel).hidden = !atlas; $('[data-zakladka]', panel).hidden = atlas; $('.atlas-uwaga', panel).hidden = true;      // sam atlas: atlas.js
     baza.hidden = !!pusto; panel.hidden = !pusto;
     $('#p-lacina').hidden = z.id !== 'z-lacina'; if (z.id === 'z-lacina') baza.hidden = true;
     if (pusto) {
