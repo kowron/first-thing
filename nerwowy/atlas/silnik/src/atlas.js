@@ -30,6 +30,8 @@ export const warstwaBryly = (id, g) => { const w = WARSTWA[g] || 'narzad'; if (w
 // szkło rysuje się grupami od środka ciała na zewnątrz; w każdej widać tylko powierzchnię najbliższą oka. Przed nimi idą bryły własne okolicy i te, którym okolica sama podała krycie – każda osobno (szklane jądro w szklanym mózgowiu, błony oka jedna w drugiej)
 const SZKLO = [['mozg'], ['oko'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi'], ['czaszka', 'twarz'], ['naczynie', 'narzad'], ['miesien']], MAKS_OSOBNO = 14, ZARYS = { kora: 1, mozdzek: 1, pien: 1 };
 const MAKS_NERWOW = 6000, MAKS_BRYL = 4096, MATERIAL = { wlokna: 1, plyn: 2, ciecie: 4, pasmo: 5, tkanka: 6 }, MAKS_ZDJEC = 4;
+/** dwie barwy '#RRGGBB' zmieszane w proporcji k (0 – pierwsza): pola kory i płaty na tkance są zabarwione, a nie zamalowane */
+const zmieszaj = (a, b, k) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - k) + parseInt(b.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
 const kopia = x => JSON.parse(JSON.stringify(x));
 
 export class Atlas {
@@ -100,7 +102,7 @@ export class Atlas {
     const k = o.id + '|' + o.str; let B = this.bl.get(k); if (!B) { B = { k, id: o.id, str: o.str, n: o.n, la: o.la, g: o.g, war: warstwaBryly(o.id, o.g), o3: [0, 0, 0], mat: o.mat, wl: P.nazwa.startsWith('bryly-'), baza: P.nazwa.startsWith('bryly-mozgowie'), ...(this.cechy[o.id] || {}), kt: o.kt, b: o.b, kp: 0, kd: 0, w: 0, p: 0, kpC: 0, kdC: 0, wC: 0, pC: 0, lod: [] }; this.bl.set(k, B); } B.lod[P.lod] = o; o.B = B; B.zmLod = true; this.stanBryly(o); if (B.wid) this.sB.ust(o.nr, 19, 1);
   }
   stanBryly(o) {
-    const wv = this.wBar && this.barwaWidoku(o), s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, tk = !wv && (this.wTk || o.mat === 'tkanka') && (this.D.spis && this.D.spis.tkanki || {})[o.id], wl = wv || tk || (this.D.spis && this.D.spis.barwy || {})[o.id], wloknista = tk && (o.mat === 'pasmo' || o.mat === 'wlokna'), mat = wv ? 'jadro' : tk ? 'tkanka' : T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
+    const wv = this.wBar && this.barwaWidoku(o), s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, tkN = (this.wTk || o.mat === 'tkanka') && (this.D.spis && this.D.spis.tkanki || {})[o.id], tk = tkN && wv ? zmieszaj(tkN, wv, .42) : tkN, wl = tk || wv || (this.D.spis && this.D.spis.barwy || {})[o.id], wloknista = tk && (o.mat === 'pasmo' || o.mat === 'wlokna'), mat = tk ? 'tkanka' : wv ? 'jadro' : T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
     const b = liniowy(wl || (kul ? q.barwy[mat] || '#FFFFFF' : m.barwa)).map(v => v * (kul ? j : 1)), c = [1, 3, 5].map(i => parseInt(m.cien.slice(i, i + 2), 16) / 255), sc = liniowy(m.sciegno || '#ffffff'); for (let i = 0; i < 3; i++) { s.ust(n, 4 + i, b[i]); s.ust(n, 8 + i, c[i]); s.ust(n, 12 + i, sc[i]); }
     s.ust(n, 15, (m.sciegno && o.pak && (o.g === 'miesien' || o.g === 'sciegno') ? 1 : 0) + 2 * KULA[q.material[mat] || 'porcelana'] + 8 * (mat === 'wlokna' && this.D.spis && (this.D.spis.prazki || []).includes(o.id) ? 3 : wloknista ? 7 : MATERIAL[mat] || 0));
   }

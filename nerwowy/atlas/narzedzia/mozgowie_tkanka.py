@@ -53,7 +53,8 @@ def barwa_tkanki(nazwa, grupa=None, mat=None):
     if mat == 'biala': return '#F0E1D0'
     if grupa in POWIERZCHNIE: return POWIERZCHNIE[grupa]
     n = (nazwa or '').lower(); w = TKANKI.get(n) or TKANKI.get(next((k for r, k in RDZENIE if r in n), None)) or next((w for k, w in TKANKI.items() if n.startswith(k) or n.endswith(k)), None)
-    return w[1] if w else '#F4E9DA' if mat in ('wlokna', 'pasmo') or any(x in n for x in BIALE) else '#C3A18F'
+    if mat in ('wlokna', 'pasmo') or (not w and any(x in n for x in BIALE)): return w[1] if w and w[0] in ('biala', 'zbita') else '#F4E9DA'
+    return w[1] if w else '#C3A18F'
 
 MATERIALY = {'tkanka', 'mozg', 'rdzen', 'jadro', 'biala', 'wlokna', 'pasmo', 'plyn', 'opona'}                  # bryły o tych materiałach dostają naturalną barwę w okolicy albo widoku z tkanka=True
 def barwa_bryly(nazwa, grupa=None, mat=None, akcent=None):
