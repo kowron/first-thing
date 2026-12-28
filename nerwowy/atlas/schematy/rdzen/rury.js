@@ -55,7 +55,7 @@ export class Rury {
     this.o.nici = N; return this;
   }
   /** punkty osi i obu brzegów – do rozmijania napisów */
-  get punkty() { const W = []; for (const q of Object.values(this.o.odcinki)) for (let i = 0; i < q.P.length; i += 2) { const p = q.P[i], r = q.R[i]; W.push(p); if (r > 3.5 && !(i % 4)) { const t = styczna(q.P, i); W.push([p[0] - t[1] * r, p[1] + t[0] * r], [p[0] + t[1] * r, p[1] - t[0] * r]); } } return W; }
+  get punkty() { const W = []; for (const q of Object.values(this.o.odcinki)) for (let i = 0; i < q.P.length; i++) { const p = q.P[i], r = q.R[i]; W.push(p); if (r > 3.5 && !(i % 4)) { const t = styczna(q.P, i); W.push([p[0] - t[1] * r, p[1] + t[0] * r], [p[0] + t[1] * r, p[1] - t[0] * r]); } } return W; }
 
   rysuj(r) {
     const g = this.g = el('g', { class: 'rury' }, r), cien = el('g', { class: 'r-cienie' }, g), kl2 = ['op', 'blask', 'ob', 'bd', 'rf', 'md', 'hl', 'gl', 'nurt', 'lum'];

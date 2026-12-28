@@ -1,6 +1,6 @@
 // DANE ROZGAŁĘZIEŃ jako tekst: jeden wiersz = jedna struktura, wcięcie = „odchodzi od”. Kolejność wierszy = kolejność odchodzenia.
 //
-//   < splot-ledzwiowy                                          skąd się zaczyna (może być kilka takich wierszy)
+//   < splot-ledzwiowy                                          skąd się zaczyna (może być kilka takich wierszy; dotyczą pnia, który stoi pod nimi)
 //   nerw-zaslonowy                                             pień
 //     kanal-zaslonowy                                          otwór, kanał, bruzda – nerw przez nie przechodzi (rozpoznawane z rejestru)
 //     galaz-przednia-… = g. przednia                           = własny, krótszy napis
@@ -15,7 +15,7 @@ export function czytaj(t) {
   for (const [nr, w0] of String(t).split('\n').entries()) {
     const w = w0.replace(/(^|\s)\/\/.*$/, '').replace(/\t/g, '  ').trimEnd(); if (!w.trim()) continue; const gl = w.length - w.trimStart().length, m = WIERSZ.exec(w.trim()); if (!m) throw new Error(`Drzewko, wiersz ${nr + 1}: nie rozumiem „${w.trim()}”.`);
     const q = { id: m[2], n: m[3]?.trim(), cel: m[4]?.trim(), fl: new Set((m[5] || '').split(/[\s,]+/).filter(Boolean)), gl, dz: [] }; idy.push(q.id);
-    if (m[1]) { poczatki.push(q); continue; } while (stos.length && stos[stos.length - 1].gl >= gl) stos.pop(); const nad = stos[stos.length - 1]; if (nad) { nad.dz.push(q); q.nad = nad; } else pnie.push(q); stos.push(q);
+    if (m[1]) { q.przed = pnie.length; poczatki.push(q); continue; } while (stos.length && stos[stos.length - 1].gl >= gl) stos.pop(); const nad = stos[stos.length - 1]; if (nad) { nad.dz.push(q); q.nad = nad; } else pnie.push(q); stos.push(q);
   }
   if (!pnie.length) throw new Error('Drzewko: brakuje pnia (pierwszego wiersza bez „<”).'); return { poczatki, pnie, idy };
 }

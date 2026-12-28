@@ -9,11 +9,15 @@ const gladko = t => (t <= 0 ? 0 : t >= 1 ? 1 : t * t * (3 - 2 * t)), og = (x, a,
 export const rozmiar = q => (q.roz ??= q.gal?.length ? .6 + q.gal.reduce((a, x) => a + rozmiar(x), 0) : 1);
 /** R1 – promień gałązki, z którego nic już nie odchodzi; zależy od tego, jak gęsto stoją wiersze */
 export const promien = (typ, s, R1) => R1 * Math.min(3, Math.pow(s, .47)) * RODZAJ[rodzajRury(typ)].k;
+/** pień, którego dotyczy i-ty wiersz „<”: ten, który stoi w danych pod nim */
+export const pienP = ({ pien, P }, i) => { const K = pien.id ? [pien] : pien.gal; return K[Math.min(P[i].przed || 0, K.length - 1)]; };
+/** grubość (promień) i-tego naczynia początkowego, gdy jest ich kilka: tym cieńsze, im więcej ich przy pniu */
+export const promienP = (M, i, R1) => { const w = pienP(M, i), ile = M.P.filter((_, j) => pienP(M, j) === w).length; return promien(M.P[i].typ, Math.max(1.4, rozmiar(w) / ile + .5), R1); };
 /** gładkie, stałe „pole pofalowania”: naczynia nie są od linijki, a rozwidlenia dalej się schodzą, bo przesunięcie zależy tylko od miejsca */
 const fala = ([x, y]) => [x + .9 * Math.sin(y / 31 + x * .019), y + 1.25 * Math.sin(x / 53 + y * .045) + .55 * Math.sin(x / 21 + y * .12)];
 
 export function geometria(M, U) {
-  const { pien, P } = M, { KON, waski, wielu, LEWA, R1, szczyt } = U, O = {}, r = (q, s = rozmiar(q)) => promien(q.typ, s, R1);
+  const { pien, P } = M, { KON, X0, waski, wielu, LEWA, R1, szczyt } = U, O = {}, r = (q, s = rozmiar(q)) => promien(q.typ, s, R1);
   let nr = 0;
   const zapisz = (id, w, s, przodkowie, o = {}) => {
     while (O[id]) id += '~';
@@ -88,15 +92,15 @@ export function geometria(M, U) {
     q.rr = rp; q.luk = wierzch;
   }
   if (wielu) P.forEach((q, i) => {
-    const rp = promien(q.typ, Math.max(1.4, rozmiar(pien) / P.length + .5), R1), x0 = LEWA - (waski ? 14 : 10), x1 = LEWA + (waski ? 8 : 30), x2 = korzenie[i % korzenie.length].x + (waski ? 12 : 20), yk = korzenie[i % korzenie.length].y, s = sklej();
+    const w = pienP(M, i), rp = promienP(M, i, R1), x0 = LEWA - (waski ? 14 : 10), x1 = waski ? X0 - 30 : LEWA + 30, x2 = w.x + (waski ? 12 : 20), yk = w.y, s = sklej();
     s.dodaj(odcinekProsty([x0, q.y], [x1, q.y], 4), rp).dodaj(bezier([x1, q.y], [x1 + (x2 - x1) * .55, q.y], [x1 + (x2 - x1) * .45, yk], [x2, yk]), rp);
     skad.push(zapisz('pocz' + i, q, s, [], { c0: false, swiatlo: [[x0, q.y, 0, rp]] })); q.rr = rp;
   });
-  korzenie.forEach((w, i) => {
+  korzenie.forEach(w => {
     const s = sklej(), rr = r(w);
     if (P.length && !wielu) { const x = P[0].luk, r0 = Math.min(P[0].rr * .96, rr * 1.4 + .8), L = odcinekProsty([x, w.y], [w.x, w.y], 2); s.dodaj(L, (t, j, p) => rr + (r0 - rr) * Math.exp(-Math.pow((p[0] - x) / (13 + r0), 2))); s.od = P[0].rr + 2; }
-    else if (!wielu) { s.dodaj([[w.x, w.y], [w.x + 1, w.y]], rr); s.c0 = false; s.swiatlo = [[w.x, w.y, 0, rr]]; }
-    const przod = wielu ? (pien.id ? skad : skad.filter((_, j) => j % korzenie.length === i % korzenie.length)) : skad;
+    else if (!wielu || !P.some((_, j) => pienP(M, j) === w)) { s.dodaj([[w.x, w.y], [w.x + 1, w.y]], rr); s.c0 = false; s.swiatlo = [[w.x, w.y, 0, rr]]; }
+    const przod = wielu ? skad.filter((_, j) => pienP(M, j) === w) : skad;
     if (w.gal.length) idz(w, s, przod); else lisc(w, s, przod, null);
   });
   // pofalowanie na końcu: wszystko przesuwa się razem
