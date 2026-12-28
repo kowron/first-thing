@@ -8,3 +8,4 @@
   - Nazwy zbiorcze (np. „nerwy krótkie splotu ramiennego”) mają pole `grupa` i spis `czesci` – co podświetlić po dotknięciu.
   - Pole `model` mówi, co ma gotową bryłę w pobranych modelach. Bez nazw zbiorczych: 219 struktur ma ją gotową, 76 częściową, 235 trzeba zbudować, 66 to miejsca (otwory, kanały, szczeliny). Wpisy porównane z mapą nazw z `zrodla_modeli/mapa_nazw/`. Najwięcej do zbudowania: szyja głęboka, miednica i krocze, jama brzuszna, klatka piersiowa, twarz głęboka i kość skroniowa.
   - `podpisy` w okolicach: kolejność od najważniejszego (telefon bierze pierwsze 8, tablet 12, komputer najwyżej 16).
+- 28.12, 12:25 – REJESTR-PIEŃ (pień mózgu: rdzeń przedłużony, most, śródmózgowie – co wchodzi do atlasu, podział na okolice i schematy): start. Pliki: `dane/rejestr_pien.json`, `dane/rejestr_pien.md`, `dane/sceny_pien.json`.
