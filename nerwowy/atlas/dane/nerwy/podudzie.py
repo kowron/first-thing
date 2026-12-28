@@ -27,4 +27,6 @@ q = O.nerw('gałęzie mięśniowe nerwu strzałkowego głębokiego na podudziu',
 O.pole('golen-przysrodkowa', [((36, -92, 395), (40, -92, 220), 38), ((40, -92, 220), (46, -92, 40), 30), ((48, -104, 10), (60, -150, -30), 18)], obok=['golen-boczna', 'lydka', 'stopa-grzbiet', 'podeszwa', 'udo-przednie', 'udo-tylne', 'udo-przysrodkowe'], s_='110–111')
 O.pole('golen-boczna', [((126, -74, 385), (120, -72, 200), 38), ((120, -72, 200), (112, -70, 90), 28)], obok=['golen-przysrodkowa', 'lydka', 'stopa-grzbiet', 'stopa-boczna', 'udo-boczne', 'udo-tylne'], s_='135')
 O.pole('lydka', [((66, 2, 330), (76, -6, 200), 38), ((76, -6, 200), (78, -28, 60), 28)], obok=['golen-przysrodkowa', 'golen-boczna', 'udo-tylne', 'stopa-boczna', 'podeszwa'], s_='126')
+# ——— miejsca ———
+O.miejsce('szyjka strzałki', pkt('szyjka-strzalki'), prom=7, poziom=3, od='nerw strzałkowy wspólny', widok=[100, 5])
 if __name__ == '__main__': O.zapisz()

@@ -25,4 +25,6 @@ for nr, (nz, od, posr, cz) in enumerate((('boczny kciuka', 0, [(290, -128, 791)]
 O.pole('dlon-posrodkowy', [((262, -154, 778), (272, -164, 735), 22), ((290, -156, 762), (324, -184, 720), 15), ((292, -164, 715), (312, -198, 660), 13), ((272, -166, 712), (279, -208, 650), 13), ((256, -164, 712), (254, -206, 664), 8)], obok=['dlon-lokciowy', 'grzbiet-promieniowy', 'przedramie-boczne', 'przedramie-przysrodkowe'], s_='60')
 O.pole('dlon-lokciowy', [((236, -150, 778), (236, -160, 735), 19), ((228, -162, 712), (220, -192, 674), 13), ((246, -166, 712), (247, -206, 666), 8), ((236, -110, 782), (240, -118, 730), 18), ((234, -128, 725), (225, -158, 690), 10), ((246, -124, 722), (246, -160, 680), 10), ((258, -122, 722), (263, -160, 676), 6)], obok=['dlon-posrodkowy', 'grzbiet-promieniowy', 'przedramie-przysrodkowe', 'przedramie-tylne'], s_='66–67')
 O.pole('grzbiet-promieniowy', [((278, -106, 792), (276, -116, 735), 21), ((302, -126, 788), (326, -158, 742), 13), ((286, -126, 722), (302, -156, 682), 11), ((271, -122, 720), (276, -158, 678), 7)], obok=['dlon-posrodkowy', 'dlon-lokciowy', 'przedramie-tylne', 'przedramie-boczne'], s_='80–81')
+# ——— miejsca ———
+O.miejsce('kanał nadgarstka', pkt('kanal-nadgarstka'), prom=8, poziom=2, od='nerw pośrodkowy', widok=[0, 4])
 if __name__ == '__main__': O.zapisz()

@@ -35,4 +35,6 @@ O.pole('stopa-grzbiet', [((96, -104, 95), (94, -118, 5), 28), ((94, -118, 5), (1
 O.pole('stopa-pierwszy-odstep', [((108, -182, -40), (117, -210, -50), 12)], obok=['stopa-grzbiet'], s_='138')
 O.pole('stopa-boczna', [((104, -36, 30), (112, -52, -30), 24), ((112, -52, -34), (160, -140, -56), 20), ((160, -140, -58), (172, -186, -66), 12)], obok=['stopa-grzbiet', 'podeszwa', 'golen-boczna', 'lydka'], s_='128')
 O.pole('podeszwa', [((66, -34, -60), (84, -80, -88), 36), ((84, -80, -92), (112, -170, -94), 44), ((104, -205, -90), (156, -190, -88), 34)], obok=['stopa-boczna', 'stopa-grzbiet', 'golen-przysrodkowa', 'lydka'], s_='130–133')
+# ——— miejsca ———
+O.miejsce('kanał kostki przyśrodkowej', pkt('kanal-kostki-przysrodkowej'), prom=8, poziom=2, od='nerw piszczelowy', widok=[-120, 5])
 if __name__ == '__main__': O.zapisz()

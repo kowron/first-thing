@@ -48,4 +48,7 @@ O.S[-1]['nazwa'] = 'gałąź brzuszna nerwu guzicznego'
 q = O.nerw('nerw pośladkowy górny', [(47, -48, 867), (55, -42, 865.5), (64, -37.5, 867), (73, -40, 872), sm((86, -47, 876)), sm((101, -54, 875)), sm((117, -68, 870)), sm((129, -86, 861)), (137, -106, 852), na('naprezacz-powiezi-szerokiej', (139, -118, 842), -.6)], od=('pień lędźwiowo-krzyżowy', .62), r=(1.45, .55), poziom=2, seg='L4–S1', s_='118', wlokna='r', miesnie=['posladkowy-sredni', 'posladkowy-maly', 'naprezacz-powiezi-szerokiej'], widok=[150, 5], **KR); O.odnoga(q, [(83, -40, 889), (92, -40, 905), (100, -46, 918)], od=.36, r=(.8, .4)); O.odnoga(q, [(47, -46.2, 861)], od=(K, .8, 26), do='nerw pośladkowy górny', r=.9)
 q = O.nerw('nerw pośladkowy dolny', [(53, -37.5, 838), (61, -28, 824), (68, -20.5, 811), wl((76, -18, 798), 1.2), wl((84, -20, 782), -.4)], od=('pień lędźwiowo-krzyżowy', .97), r=(1.4, .6), poziom=2, seg='L5–S2', s_='118–119', wlokna='r', miesnie=['posladkowy-wielki'], widok=[170, 5], **KR)
 O.odnoga(q, [(64, -14, 828), wl((62, -10, 846), -.4), wl((60, -8, 864), -.8)], od=.5, r=(.8, .4)); O.odnoga(q, [(84, -21.5, 812), wl((98, -28, 815), -.3), wl((112, -34, 818), -.6)], od=.64, r=(.8, .4)); O.odnoga(q, [wl((68, -13, 788), .6), wl((62, -10, 768), -.5)], od=.66, r=(.75, .4))
+# ——— miejsca (s. 118) ———
+O.miejsce('otwór nadgruszkowy', (56, -41.5, 865), prom=6, poziom=2, od='nerw pośladkowy górny', widok=[165, 3])
+O.miejsce('otwór podgruszkowy', pkt('otwor-podgruszkowy'), prom=8, poziom=2, widok=[165, 3])
 if __name__ == '__main__': O.zapisz()

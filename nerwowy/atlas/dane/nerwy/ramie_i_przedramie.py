@@ -38,4 +38,7 @@ O.pole('ramie-przysrodkowe', [((158, -75, 1205), (178, -66, 1070), 31)], obok=['
 O.pole('przedramie-boczne', [((246, -114, 1020), (284, -120, 812), 38)], obok=['przedramie-przysrodkowe', 'przedramie-tylne', 'ramie-boczne', 'dlon-posrodkowy', 'grzbiet-promieniowy'], s_='49')
 O.pole('przedramie-przysrodkowe', [((194, -90, 1038), (230, -126, 812), 38)], obok=['przedramie-boczne', 'przedramie-tylne', 'ramie-przysrodkowe', 'dlon-lokciowy'], s_='69–70')
 O.pole('przedramie-tylne', [((234, -36, 1020), (258, -84, 812), 34)], obok=['przedramie-boczne', 'przedramie-przysrodkowe', 'ramie-tylne', 'grzbiet-promieniowy', 'dlon-lokciowy'], s_='74')
+# ——— miejsca, przez które nerw przechodzi blisko kości ———
+O.miejsce('bruzda nerwu łokciowego', pkt('bruzda-nerwu-lokciowego'), prom=6, poziom=2, od='nerw łokciowy', widok=[150, 5])
+O.miejsce('bruzda nerwu promieniowego', pkt('bruzda-nerwu-promieniowego'), prom=9, poziom=2, od='nerw promieniowy', widok=[165, 3])
 if __name__ == '__main__': O.zapisz()

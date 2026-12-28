@@ -5,6 +5,7 @@
   python3 narzedzia/zbuduj.py bryly [nazwa]  # bryły ciała → paczki (raz, ok. minuty; tylko po zmianie podziału brył)
   python3 narzedzia/zbuduj.py strona         # silnik + paczki + próbna strona w katalogu roboczym proba/
   python3 narzedzia/zbuduj.py wszystko       # okolice (*.py) → nerwy → strona
+  python3 narzedzia/zbuduj.py proba KATALOG  # to samo co nerwy + strona, ale w całości we własnym katalogu: niczego w repozytorium nie zmienia (dla autorów okolic pracujących równolegle)
 """
 import base64, gzip, hashlib, json, shutil, struct, subprocess, sys
 from pathlib import Path
@@ -13,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cialo import ATLAS, REPO, ROB, SCRATCH, dlugosci, na_osi
 from nerwy import GOTOWE, DANE, skrot, odbicie
 
-PACZKI = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'
+PACZKI = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'; WYJSCIE = ATLAS/'silnik/wyjscie'
 KROK, KROK_R = .05, .04                                                    # zapis: mm na jednostkę (oś, promień) – tak samo w silnik/src/dane.js
 
 
@@ -194,7 +195,7 @@ def nerwy():
     st = []
     for i, q in enumerate(S):
         d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skrot(q.get('nazwa') or q['pl'])
-        if q.get('p'): d.update(strona='S' if q['strona'] == 'S' else 'LP', s=q.get('s'))
+        if q.get('p'): d.update(strona='S' if q['strona'] == 'S' else 'LP', s=q.get('s'), **({'widok': q['widok']} if q.get('widok') else {}))
         d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; g = sorted(gdzie.get(i, ())); d['pak'] = g[-1] if g else None; st.append(d)
     czyt = lambda n: json.loads((DANE/n).read_text()) if (DANE/n).exists() else {}
     RJ, SC = rejestr(), sceny(); mam = {}
@@ -310,9 +311,12 @@ def bryly(ktore=None):
 
 def strona():
     """próbna strona: index.html + atlas.js + atlas.css + paczki/ – działa z dysku i po wstawieniu na serwer"""
-    subprocess.run(['node', str(ATLAS/'silnik/zbuduj.mjs')], check=True); PROBA.mkdir(parents=True, exist_ok=True); shutil.rmtree(PROBA/'paczki', ignore_errors=True); (PROBA/'paczki').mkdir()
-    for f in PACZKI.glob('*.js'): shutil.copy(f, PROBA/'paczki')
-    for f in ('atlas.js', 'atlas.css'): shutil.copy(ATLAS/'silnik/wyjscie'/f, PROBA)
+    PROBA.mkdir(parents=True, exist_ok=True); subprocess.run(['node', str(ATLAS/'silnik/zbuduj.mjs'), '--do', str(WYJSCIE)], check=True)
+    if PACZKI != PROBA/'paczki':
+        shutil.rmtree(PROBA/'paczki', ignore_errors=True); (PROBA/'paczki').mkdir()
+        for f in PACZKI.glob('*.js'): shutil.copy(f, PROBA/'paczki')
+    if WYJSCIE != PROBA:
+        for f in ('atlas.js', 'atlas.css'): shutil.copy(WYJSCIE/f, PROBA)
     w = hashlib.sha1(b''.join(f.read_bytes() for f in sorted(PROBA.rglob('*.js')))).hexdigest()[:8]; t = (ATLAS/'silnik/proba.html').read_text().replace('{{WERSJA}}', w); kr = REPO/'nerwowy/robocza/final/src/kroje'
     for n in ('Atkinson-latin.woff2', 'Atkinson-latin-ext.woff2', 'Ysabeau-latin.woff2', 'Ysabeau-latin-ext.woff2', 'Ysabeau-pochyly.woff2'): t = t.replace('{{'+n+'}}', 'data:font/woff2;base64,'+base64.b64encode((kr/n).read_bytes()).decode())
     (PROBA/'index.html').write_text(t); pl = [f for f in PROBA.rglob('*.*') if f.is_file()]; print(f'próbna strona: {PROBA}/index.html · {len(pl)} plików, razem {sum(f.stat().st_size for f in pl)/1024:.0f} KB na dysku')
@@ -321,6 +325,11 @@ def strona():
 
 if __name__ == '__main__':
     co = sys.argv[1] if len(sys.argv) > 1 else 'wszystko'
+    if co == 'proba':
+        PROBA = Path(sys.argv[2]).resolve(); WYJSCIE = PROBA; stare, PACZKI = PACZKI, PROBA/'paczki'; PACZKI.mkdir(parents=True, exist_ok=True); (PACZKI/'bryly.json').write_text((stare/'bryly.json').read_text())
+        for f in stare.glob('*.js'):
+            if not f.name.startswith(('nerwy', 'spis', 'bryly-')): shutil.copy(f, PACZKI)
+        wlasne(); nerwy(); strona()
     if co == 'bryly': bryly(set(sys.argv[2:]) or None)
     if co == 'wszystko':
         okolice()
