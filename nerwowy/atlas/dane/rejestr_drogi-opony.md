@@ -13,8 +13,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 | naczynia rdzenia kręgowego | 26 |
 | naczynia mózgowia | 102 |
 | opony | 86 |
-| komory mózgowia | 2 |
-| płyn mózgowo-rdzeniowy | 2 |
+| pozostałe | 4 |
 
 ## drogi czuciowe
 
@@ -312,13 +311,10 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - zbiornik podnamiotowy – *cisterna subtentorialis* · s. 465 · p4 · S · `zbiornik-podnamiotowy`
     - przestrzenie okołonaczyniowe · s. 447 · p4 · S · `przestrzenie-okolonaczyniowe`
 
-## komory mózgowia
+## pozostałe
 
 - komory mózgowia · s. 130 · p2 · 3D+S · nazwa zbiorcza · `komory-mozgowia`
   - sploty naczyniówkowe – *plexus choroidei* · s. 471 · p3 · 3D+S · nazwa zbiorcza · `sploty-naczyniowkowe`
-
-## płyn mózgowo-rdzeniowy
-
 - płyn mózgowo-rdzeniowy – *liquor cerebrospinalis* · s. 445 · p3 · 3D+S · bryła częściowa · `plyn-mozgowo-rdzeniowy`
   - drogi odpływu płynu mózgowo-rdzeniowego · s. 467 · p4 · S · ×3 · `drogi-odplywu-plynu-mozgowo-rdzeniowego`
 

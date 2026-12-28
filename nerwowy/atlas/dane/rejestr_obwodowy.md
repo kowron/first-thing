@@ -12,10 +12,9 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 | splot szyjny | 29 |
 | splot ramienny | 105 |
 | splot lędźwiowo-krzyżowy | 130 |
-| dermatomy | 3 |
 | nerwy czaszkowe | 276 |
-| splot gardłowy | 1 |
 | układ nerwowy autonomiczny | 138 |
+| pozostałe | 4 |
 
 ## nerwy rdzeniowe
 
@@ -343,12 +342,6 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - otwór nadgruszkowy – *foramen suprapiriforme* · s. 118 · p2 · 3D+S · miejsce · `otwor-nadgruszkowy`
       - otwór podgruszkowy – *foramen infrapiriforme* · s. 118 · p2 · 3D+S · miejsce · `otwor-podgruszkowy`
 
-## dermatomy
-
-- dermatomy · s. 155 · p4 · S · czuciowe · ×29 · `dermatomy`
-  - linia graniczna dermatomów · s. 155 · p4 · S · `linia-graniczna-dermatomow`
-  - linia szczytowo-uszno-bródkowa · s. 158 · p4 · S · `linia-szczytowo-uszno-brodkowa`
-
 ## nerwy czaszkowe
 
 - nerwy czaszkowe – *nervi craniales* · s. 161 · p1 · 3D+S · nazwa zbiorcza · `nerwy-czaszkowe`
@@ -628,10 +621,6 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - gałęzie osierdziowe nerwu błędnego – *rami pericardiaci nervi vagi* · s. 235 · p4 · S · czuciowe · `galezie-osierdziowe-nerwu-blednego`
     - granica unerwienia na okrężnicy poprzecznej · s. 236 · p4 · S · `granica-unerwienia-na-okreznicy-poprzecznej`
 
-## splot gardłowy
-
-- splot gardłowy – *plexus pharyngeus* · s. 227 · p2 · 3D+S · ruchowe, czuciowe, przywspółczulne, współczulne · bryły brak · `splot-gardlowy`
-
 ## układ nerwowy autonomiczny
 
 - układ nerwowy autonomiczny – *systema nervosum autonomicum* · s. 248 · p1 · 3D+S · współczulne, przywspółczulne · nazwa zbiorcza · `uklad-nerwowy-autonomiczny`
@@ -772,6 +761,13 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - nerwy jamiste łechtaczki – *nervi cavernosi clitoridis* · s. 294 · p4 · 3D+S · współczulne, przywspółczulne · tylko kobiety · bryły brak · `nerwy-jamiste-lechtaczki`
   - pola Heada · s. 297 · p4 · S · czuciowe · `pola-heada`
   - łuk odruchowy autonomiczny · s. 295 · p4 · S · współczulne, przywspółczulne, czuciowe · `luk-odruchowy-autonomiczny`
+
+## pozostałe
+
+- dermatomy · s. 155 · p4 · S · czuciowe · ×29 · `dermatomy`
+  - linia graniczna dermatomów · s. 155 · p4 · S · `linia-graniczna-dermatomow`
+  - linia szczytowo-uszno-bródkowa · s. 158 · p4 · S · `linia-szczytowo-uszno-brodkowa`
+- splot gardłowy – *plexus pharyngeus* · s. 227 · p2 · 3D+S · ruchowe, czuciowe, przywspółczulne, współczulne · bryły brak · `splot-gardlowy`
 
 ## Odsyłacze
 

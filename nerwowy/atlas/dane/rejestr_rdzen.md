@@ -9,20 +9,12 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 | Część | struktur |
 |---|---|
 | rdzeń kręgowy | 99 |
-| układ własny rdzenia kręgowego | 1 |
+| – istota biała | 16 |
+| – istota szara | 61 |
 | łuk odruchowy | 10 |
-| układ nerwowy ośrodkowy | 1 |
-| mózgowie | 1 |
-| układ nerwowy obwodowy | 3 |
 | cewa nerwowa | 7 |
 | komórka nerwowa | 10 |
-| jądro | 1 |
-| pole | 1 |
-| blaszki | 1 |
-| ośrodki nerwowe | 1 |
-| pęczki | 1 |
-| droga nerwowa | 1 |
-| skrzyżowanie drogi nerwowej | 1 |
+| pozostałe | 13 |
 
 ## rdzeń kręgowy
 
@@ -42,83 +34,6 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - bruzda pośrodkowa tylna rdzenia kręgowego – *sulcus medianus posterior medullae spinalis* · s. 64 · p3 · 3D+S · miejsce · `bruzda-posrodkowa-tylna-rdzenia-kregowego`
   - pole korzeniowe przednie – *area radicularis anterior* · s. 63 · p4 · 3D+S · miejsce · `pole-korzeniowe-przednie`
   - pole korzeniowe tylne – *area radicularis posterior* · s. 64 · p4 · 3D+S · miejsce · `pole-korzeniowe-tylne`
-  - istota biała – *substantia alba* · s. 20 · p2 · 3D+S · nazwa zbiorcza · `istota-biala`
-    - sznur przedni – *funiculus anterior* · s. 63 · p3 · 3D+S · bryła częściowa · `sznur-przedni`
-    - sznur tylny – *funiculus posterior* · s. 64 · p3 · 3D+S · czuciowe · bryła częściowa · `sznur-tylny`
-    - spoidło białe – *commissura alba* · s. 71 · p4 · 3D+S · bryły brak · `spoidlo-biale`
-    - przegroda pośrodkowa tylna – *septum medianum posterius* · s. 64 · p4 · 3D+S · bryły brak · `przegroda-posrodkowa-tylna`
-    - drogi własne rdzenia kręgowego · s. 89 · p3 · 3D+S · nazwa zbiorcza · `drogi-wlasne-rdzenia-kregowego`
-      - pęczki własne – *fasciculi proprii* · s. 90 · p3 · 3D+S · nazwa zbiorcza · `peczki-wlasne`
-        - pęczek własny sznura przedniego – *fasciculus proprius funiculi anterioris* · s. 113 · p4 · 3D+S · bryła jest · `peczek-wlasny-sznura-przedniego`
-        - pęczek własny sznura bocznego – *fasciculus proprius funiculi lateralis* · s. 113 · p4 · 3D+S · bryła jest · `peczek-wlasny-sznura-bocznego`
-        - pęczek własny sznura tylnego – *fasciculus proprius funiculi posterioris* · s. 113 · p4 · 3D+S · bryła jest · `peczek-wlasny-sznura-tylnego`
-      - pęczek międzypęczkowy – *fasciculus interfascicularis* · s. 87 · p4 · 3D+S · czuciowe · część szyjna i górne piersiowe; włókna schodzą do Th10 · bryły brak · `peczek-miedzypeczkowy`
-      - pęczek przegrodowo-brzeżny – *fasciculus septomarginalis* · s. 87 · p4 · 3D+S · czuciowe · dolne piersiowe, lędźwiowe i krzyżowe · nazwa zbiorcza · `peczek-przegrodowo-brzezny`
-        - pasmo obwodowe grzbietowe · s. 101 · p4 · S · dolne piersiowe · `pasmo-obwodowe-grzbietowe`
-        - pole owalne · s. 101 · p4 · S · część lędźwiowa · `pole-owalne`
-        - pęczek trójkątny · s. 101 · p4 · S · część krzyżowa · `peczek-trojkatny`
-      - droga grzbietowo-boczna – *tractus dorsolateralis* · s. 71 · p4 · 3D+S · czuciowe · bryła jest · `droga-grzbietowo-boczna`
-  - istota szara – *substantia grisea* · s. 69 · p2 · 3D+S · nazwa zbiorcza · `istota-szara`
-    - róg przedni rdzenia kręgowego – *cornu anterius medullae spinalis* · s. 69 · p2 · 3D+S · ruchowe · bryła jest · `rog-przedni-rdzenia-kregowego`
-      - jądra ruchowe – *nuclei motorii* · s. 76 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `jadra-ruchowe`
-        - grupa przyśrodkowa jąder ruchowych · s. 77 · p4 · 3D+S · ruchowe · prawie cały rdzeń bez niektórych segmentów lędźwiowych i krzyżowych · nazwa zbiorcza · `grupa-przysrodkowa-jader-ruchowych`
-          - jądro przednio-przyśrodkowe rdzenia kręgowego – *nucleus anteromedialis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-przednio-przysrodkowe-rdzenia-kregowego`
-          - jądro tylno-przyśrodkowe rdzenia kręgowego – *nucleus posteromedialis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-tylno-przysrodkowe-rdzenia-kregowego`
-        - grupa boczna jąder ruchowych · s. 77 · p4 · 3D+S · ruchowe · oba zgrubienia; w części piersiowej właściwie jej brak · nazwa zbiorcza · `grupa-boczna-jader-ruchowych`
-          - jądro przednio-boczne rdzenia kręgowego – *nucleus anterolateralis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-przednio-boczne-rdzenia-kregowego`
-          - jądro tylno-boczne rdzenia kręgowego – *nucleus posterolateralis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-tylno-boczne-rdzenia-kregowego`
-          - jądro zatylno-boczne – *nucleus retroposterolateralis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-zatylno-boczne`
-        - jądro środkowe rogu przedniego – *nucleus centralis cornus anterioris* · s. 78 · p4 · 3D+S · ruchowe · część szyjna i zgrubienie lędźwiowe · bryły brak · `jadro-srodkowe-rogu-przedniego`
-        - jądro części rdzeniowej nerwu dodatkowego · s. 76 · p4 · 3D+S · ruchowe · część szyjna, do C5–C7 · bryła częściowa · `jadro-czesci-rdzeniowej-nerwu-dodatkowego`
-        - komórki ruchowe alfa · s. 76 · p4 · S · ruchowe · `komorki-ruchowe-alfa`
-        - komórki ruchowe gamma · s. 76 · p4 · S · ruchowe · `komorki-ruchowe-gamma`
-    - róg tylny rdzenia kręgowego – *cornu posterius medullae spinalis* · s. 69 · p2 · 3D+S · czuciowe · bryła jest · `rog-tylny-rdzenia-kregowego`
-      - szczyt rogu tylnego – *apex cornus posterioris* · s. 70 · p4 · S · `szczyt-rogu-tylnego`
-      - głowa rogu tylnego – *caput cornus posterioris* · s. 70 · p4 · S · `glowa-rogu-tylnego`
-      - szyjka rogu tylnego – *cervix cornus posterioris* · s. 70 · p4 · S · `szyjka-rogu-tylnego`
-      - podstawa rogu tylnego – *basis cornus posterioris* · s. 70 · p4 · S · `podstawa-rogu-tylnego`
-      - twór siatkowaty rdzenia kręgowego – *formatio reticularis* · s. 71 · p4 · 3D+S · najwyraźniej w części szyjnej · bryła jest · `twor-siatkowaty-rdzenia-kregowego`
-      - warstwa brzeżna – *zona marginalis* · s. 79 · p4 · S · czuciowe · `warstwa-brzezna`
-      - istota galaretowata – *substantia gelatinosa* · s. 70 · p4 · S · czuciowe · `istota-galaretowata`
-      - jądro własne rogu tylnego – *nucleus proprius cornus posterioris* · s. 79 · p4 · 3D+S · czuciowe · cały rdzeń, największe w części krzyżowej i lędźwiowej · bryła jest · `jadro-wlasne-rogu-tylnego`
-      - jądro piersiowe – *nucleus thoracicus* · s. 79 · p4 · 3D+S · czuciowe · C8–L2 (L3) · bryły brak · `jadro-piersiowe`
-    - istota szara pośrednia – *substantia grisea intermedia* · s. 69 · p3 · 3D+S · nazwa zbiorcza · `istota-szara-posrednia`
-      - istota pośrednia środkowa – *substantia intermedia centralis* · s. 69 · p4 · 3D+S · bryły brak · `istota-posrednia-srodkowa`
-        - spoidło szare przednie – *commissura grisea anterior* · s. 71 · p4 · S · `spoidlo-szare-przednie`
-        - spoidło szare tylne – *commissura grisea posterior* · s. 71 · p4 · S · `spoidlo-szare-tylne`
-        - istota galaretowata środkowa – *substantia gelatinosa centralis* · s. 75 · p4 · S · `istota-galaretowata-srodkowa`
-        - jądro pośrednio-przyśrodkowe – *nucleus intermediomedialis* · s. 80 · p4 · 3D+S · bryła jest · `jadro-posrednio-przysrodkowe`
-      - istota pośrednia boczna – *substantia intermedia lateralis* · s. 69 · p3 · 3D+S · współczulne, przywspółczulne · bryła jest · `istota-posrednia-boczna`
-        - róg boczny rdzenia kręgowego – *cornu laterale medullae spinalis* · s. 69 · p3 · 3D+S · współczulne · część piersiowa · bryła częściowa · `rog-boczny-rdzenia-kregowego`
-        - ośrodki współczulne rdzenia kręgowego · s. 117 · p4 · S · współczulne · C8–L2 (L3) · nazwa zbiorcza · `osrodki-wspolczulne-rdzenia-kregowego`
-          - ośrodki naczynioruchowe · s. 118 · p4 · S · współczulne · (C8) Th1–L2 · `osrodki-naczynioruchowe`
-          - ośrodki włosoruchowe · s. 119 · p4 · S · współczulne · jak naczynioruchowe · `osrodki-wlosoruchowe`
-          - ośrodki wydzielnicze potu · s. 119 · p4 · S · współczulne · jak naczynioruchowe · `osrodki-wydzielnicze-potu`
-          - ośrodki współczulne narządów wewnętrznych · s. 119 · p4 · S · współczulne · Th1–L3 · `osrodki-wspolczulne-narzadow-wewnetrznych`
-      - ośrodki przywspółczulne rdzenia kręgowego · s. 119 · p4 · S · przywspółczulne · S2–S4 · nazwa zbiorcza · `osrodki-przywspolczulne-rdzenia-kregowego`
-        - ośrodek oddawania kału · s. 120 · p4 · S · przywspółczulne · część krzyżowa · `osrodek-oddawania-kalu`
-        - ośrodek wzwodu · s. 120 · p4 · S · przywspółczulne · część krzyżowa · `osrodek-wzwodu`
-        - ośrodek wytrysku nasienia · s. 120 · p4 · S · część krzyżowa albo – raczej – lędźwiowa · `osrodek-wytrysku-nasienia`
-    - słupy istoty szarej – *columnae* · s. 69 · p3 · 3D+S · nazwa zbiorcza · `slupy-istoty-szarej`
-      - słupy przednie – *columnae anteriores* · s. 69 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `slupy-przednie`
-      - słupy tylne – *columnae posteriores* · s. 69 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `slupy-tylne`
-      - słupy boczne – *columnae laterales* · s. 69 · p3 · 3D+S · współczulne · nazwa zbiorcza · `slupy-boczne`
-    - blaszki istoty szarej · s. 80 · p4 · S · nazwa zbiorcza · `blaszki-istoty-szarej`
-      - blaszka I istoty szarej · s. 80 · p4 · S · `blaszka-i-istoty-szarej`
-      - blaszka II istoty szarej · s. 80 · p4 · S · `blaszka-ii-istoty-szarej`
-      - blaszka III istoty szarej · s. 80 · p4 · S · `blaszka-iii-istoty-szarej`
-      - blaszka IV istoty szarej · s. 80 · p4 · S · `blaszka-iv-istoty-szarej`
-      - blaszka V istoty szarej · s. 80 · p4 · S · `blaszka-v-istoty-szarej`
-      - blaszka VI istoty szarej · s. 80 · p4 · S · `blaszka-vi-istoty-szarej`
-      - blaszka VII istoty szarej · s. 80 · p4 · S · `blaszka-vii-istoty-szarej`
-      - blaszka VIII istoty szarej · s. 80 · p4 · S · `blaszka-viii-istoty-szarej`
-      - blaszka IX istoty szarej · s. 81 · p4 · S · `blaszka-ix-istoty-szarej`
-      - blaszka X istoty szarej · s. 81 · p4 · S · `blaszka-x-istoty-szarej`
-    - komórki nerwowe rdzenia kręgowego · s. 75 · p4 · S · nazwa zbiorcza · `komorki-nerwowe-rdzenia-kregowego`
-      - komórki korzeniowe – *neurocyti radiculares* · s. 75 · p4 · S · ruchowe, współczulne, przywspółczulne · `komorki-korzeniowe`
-      - komórki sznurowe – *neurocyti funiculares* · s. 75 · p4 · S · `komorki-sznurowe`
-        - komórki spoidłowe · s. 75 · p4 · S · `komorki-spoidlowe`
-      - komórki wewnętrzne – *neurocyti interni* · s. 76 · p4 · S · `komorki-wewnetrzne`
   - kanał środkowy rdzenia kręgowego – *canalis centralis medullae spinalis* · s. 68 · p3 · 3D+S · bryła jest · `kanal-srodkowy-rdzenia-kregowego`
     - komora końcowa – *ventriculus terminalis* · s. 75 · p4 · 3D+S · bryły brak · `komora-koncowa`
     - wyściółka – *ependyma* · s. 75 · p4 · S · `wysciolka`
@@ -126,9 +41,88 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - wiązka przyśrodkowa korzenia grzbietowego · s. 86 · p4 · S · czuciowe · `wiazka-przysrodkowa-korzenia-grzbietowego`
   - wiązka boczna korzenia grzbietowego · s. 86 · p4 · S · czuciowe · `wiazka-boczna-korzenia-grzbietowego`
 
-## układ własny rdzenia kręgowego
+### istota biała
 
-- układ własny rdzenia kręgowego · s. 90 · p4 · S · nazwa zbiorcza · `uklad-wlasny-rdzenia-kregowego`
+- istota biała – *substantia alba* · s. 20 · p2 · 3D+S · nazwa zbiorcza · `istota-biala`
+  - sznur przedni – *funiculus anterior* · s. 63 · p3 · 3D+S · bryła częściowa · `sznur-przedni`
+  - sznur tylny – *funiculus posterior* · s. 64 · p3 · 3D+S · czuciowe · bryła częściowa · `sznur-tylny`
+  - spoidło białe – *commissura alba* · s. 71 · p4 · 3D+S · bryły brak · `spoidlo-biale`
+  - przegroda pośrodkowa tylna – *septum medianum posterius* · s. 64 · p4 · 3D+S · bryły brak · `przegroda-posrodkowa-tylna`
+  - drogi własne rdzenia kręgowego · s. 89 · p3 · 3D+S · nazwa zbiorcza · `drogi-wlasne-rdzenia-kregowego`
+    - pęczki własne – *fasciculi proprii* · s. 90 · p3 · 3D+S · nazwa zbiorcza · `peczki-wlasne`
+      - pęczek własny sznura przedniego – *fasciculus proprius funiculi anterioris* · s. 113 · p4 · 3D+S · bryła jest · `peczek-wlasny-sznura-przedniego`
+      - pęczek własny sznura bocznego – *fasciculus proprius funiculi lateralis* · s. 113 · p4 · 3D+S · bryła jest · `peczek-wlasny-sznura-bocznego`
+      - pęczek własny sznura tylnego – *fasciculus proprius funiculi posterioris* · s. 113 · p4 · 3D+S · bryła jest · `peczek-wlasny-sznura-tylnego`
+    - pęczek międzypęczkowy – *fasciculus interfascicularis* · s. 87 · p4 · 3D+S · czuciowe · część szyjna i górne piersiowe; włókna schodzą do Th10 · bryły brak · `peczek-miedzypeczkowy`
+    - pęczek przegrodowo-brzeżny – *fasciculus septomarginalis* · s. 87 · p4 · 3D+S · czuciowe · dolne piersiowe, lędźwiowe i krzyżowe · nazwa zbiorcza · `peczek-przegrodowo-brzezny`
+      - pasmo obwodowe grzbietowe · s. 101 · p4 · S · dolne piersiowe · `pasmo-obwodowe-grzbietowe`
+      - pole owalne · s. 101 · p4 · S · część lędźwiowa · `pole-owalne`
+      - pęczek trójkątny · s. 101 · p4 · S · część krzyżowa · `peczek-trojkatny`
+    - droga grzbietowo-boczna – *tractus dorsolateralis* · s. 71 · p4 · 3D+S · czuciowe · bryła jest · `droga-grzbietowo-boczna`
+
+### istota szara
+
+- istota szara – *substantia grisea* · s. 69 · p2 · 3D+S · nazwa zbiorcza · `istota-szara`
+  - róg przedni rdzenia kręgowego – *cornu anterius medullae spinalis* · s. 69 · p2 · 3D+S · ruchowe · bryła jest · `rog-przedni-rdzenia-kregowego`
+    - jądra ruchowe – *nuclei motorii* · s. 76 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `jadra-ruchowe`
+      - grupa przyśrodkowa jąder ruchowych · s. 77 · p4 · 3D+S · ruchowe · prawie cały rdzeń bez niektórych segmentów lędźwiowych i krzyżowych · nazwa zbiorcza · `grupa-przysrodkowa-jader-ruchowych`
+        - jądro przednio-przyśrodkowe rdzenia kręgowego – *nucleus anteromedialis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-przednio-przysrodkowe-rdzenia-kregowego`
+        - jądro tylno-przyśrodkowe rdzenia kręgowego – *nucleus posteromedialis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-tylno-przysrodkowe-rdzenia-kregowego`
+      - grupa boczna jąder ruchowych · s. 77 · p4 · 3D+S · ruchowe · oba zgrubienia; w części piersiowej właściwie jej brak · nazwa zbiorcza · `grupa-boczna-jader-ruchowych`
+        - jądro przednio-boczne rdzenia kręgowego – *nucleus anterolateralis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-przednio-boczne-rdzenia-kregowego`
+        - jądro tylno-boczne rdzenia kręgowego – *nucleus posterolateralis medullae spinalis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-tylno-boczne-rdzenia-kregowego`
+        - jądro zatylno-boczne – *nucleus retroposterolateralis* · s. 77 · p4 · 3D+S · ruchowe · bryły brak · `jadro-zatylno-boczne`
+      - jądro środkowe rogu przedniego – *nucleus centralis cornus anterioris* · s. 78 · p4 · 3D+S · ruchowe · część szyjna i zgrubienie lędźwiowe · bryły brak · `jadro-srodkowe-rogu-przedniego`
+      - jądro części rdzeniowej nerwu dodatkowego · s. 76 · p4 · 3D+S · ruchowe · część szyjna, do C5–C7 · bryła częściowa · `jadro-czesci-rdzeniowej-nerwu-dodatkowego`
+      - komórki ruchowe alfa · s. 76 · p4 · S · ruchowe · `komorki-ruchowe-alfa`
+      - komórki ruchowe gamma · s. 76 · p4 · S · ruchowe · `komorki-ruchowe-gamma`
+  - róg tylny rdzenia kręgowego – *cornu posterius medullae spinalis* · s. 69 · p2 · 3D+S · czuciowe · bryła jest · `rog-tylny-rdzenia-kregowego`
+    - szczyt rogu tylnego – *apex cornus posterioris* · s. 70 · p4 · S · `szczyt-rogu-tylnego`
+    - głowa rogu tylnego – *caput cornus posterioris* · s. 70 · p4 · S · `glowa-rogu-tylnego`
+    - szyjka rogu tylnego – *cervix cornus posterioris* · s. 70 · p4 · S · `szyjka-rogu-tylnego`
+    - podstawa rogu tylnego – *basis cornus posterioris* · s. 70 · p4 · S · `podstawa-rogu-tylnego`
+    - twór siatkowaty rdzenia kręgowego – *formatio reticularis* · s. 71 · p4 · 3D+S · najwyraźniej w części szyjnej · bryła jest · `twor-siatkowaty-rdzenia-kregowego`
+    - warstwa brzeżna – *zona marginalis* · s. 79 · p4 · S · czuciowe · `warstwa-brzezna`
+    - istota galaretowata – *substantia gelatinosa* · s. 70 · p4 · S · czuciowe · `istota-galaretowata`
+    - jądro własne rogu tylnego – *nucleus proprius cornus posterioris* · s. 79 · p4 · 3D+S · czuciowe · cały rdzeń, największe w części krzyżowej i lędźwiowej · bryła jest · `jadro-wlasne-rogu-tylnego`
+    - jądro piersiowe – *nucleus thoracicus* · s. 79 · p4 · 3D+S · czuciowe · C8–L2 (L3) · bryły brak · `jadro-piersiowe`
+  - istota szara pośrednia – *substantia grisea intermedia* · s. 69 · p3 · 3D+S · nazwa zbiorcza · `istota-szara-posrednia`
+    - istota pośrednia środkowa – *substantia intermedia centralis* · s. 69 · p4 · 3D+S · bryły brak · `istota-posrednia-srodkowa`
+      - spoidło szare przednie – *commissura grisea anterior* · s. 71 · p4 · S · `spoidlo-szare-przednie`
+      - spoidło szare tylne – *commissura grisea posterior* · s. 71 · p4 · S · `spoidlo-szare-tylne`
+      - istota galaretowata środkowa – *substantia gelatinosa centralis* · s. 75 · p4 · S · `istota-galaretowata-srodkowa`
+      - jądro pośrednio-przyśrodkowe – *nucleus intermediomedialis* · s. 80 · p4 · 3D+S · bryła jest · `jadro-posrednio-przysrodkowe`
+    - istota pośrednia boczna – *substantia intermedia lateralis* · s. 69 · p3 · 3D+S · współczulne, przywspółczulne · bryła jest · `istota-posrednia-boczna`
+      - róg boczny rdzenia kręgowego – *cornu laterale medullae spinalis* · s. 69 · p3 · 3D+S · współczulne · część piersiowa · bryła częściowa · `rog-boczny-rdzenia-kregowego`
+      - ośrodki współczulne rdzenia kręgowego · s. 117 · p4 · S · współczulne · C8–L2 (L3) · nazwa zbiorcza · `osrodki-wspolczulne-rdzenia-kregowego`
+        - ośrodki naczynioruchowe · s. 118 · p4 · S · współczulne · (C8) Th1–L2 · `osrodki-naczynioruchowe`
+        - ośrodki włosoruchowe · s. 119 · p4 · S · współczulne · jak naczynioruchowe · `osrodki-wlosoruchowe`
+        - ośrodki wydzielnicze potu · s. 119 · p4 · S · współczulne · jak naczynioruchowe · `osrodki-wydzielnicze-potu`
+        - ośrodki współczulne narządów wewnętrznych · s. 119 · p4 · S · współczulne · Th1–L3 · `osrodki-wspolczulne-narzadow-wewnetrznych`
+    - ośrodki przywspółczulne rdzenia kręgowego · s. 119 · p4 · S · przywspółczulne · S2–S4 · nazwa zbiorcza · `osrodki-przywspolczulne-rdzenia-kregowego`
+      - ośrodek oddawania kału · s. 120 · p4 · S · przywspółczulne · część krzyżowa · `osrodek-oddawania-kalu`
+      - ośrodek wzwodu · s. 120 · p4 · S · przywspółczulne · część krzyżowa · `osrodek-wzwodu`
+      - ośrodek wytrysku nasienia · s. 120 · p4 · S · część krzyżowa albo – raczej – lędźwiowa · `osrodek-wytrysku-nasienia`
+  - słupy istoty szarej – *columnae* · s. 69 · p3 · 3D+S · nazwa zbiorcza · `slupy-istoty-szarej`
+    - słupy przednie – *columnae anteriores* · s. 69 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `slupy-przednie`
+    - słupy tylne – *columnae posteriores* · s. 69 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `slupy-tylne`
+    - słupy boczne – *columnae laterales* · s. 69 · p3 · 3D+S · współczulne · nazwa zbiorcza · `slupy-boczne`
+  - blaszki istoty szarej · s. 80 · p4 · S · nazwa zbiorcza · `blaszki-istoty-szarej`
+    - blaszka I istoty szarej · s. 80 · p4 · S · `blaszka-i-istoty-szarej`
+    - blaszka II istoty szarej · s. 80 · p4 · S · `blaszka-ii-istoty-szarej`
+    - blaszka III istoty szarej · s. 80 · p4 · S · `blaszka-iii-istoty-szarej`
+    - blaszka IV istoty szarej · s. 80 · p4 · S · `blaszka-iv-istoty-szarej`
+    - blaszka V istoty szarej · s. 80 · p4 · S · `blaszka-v-istoty-szarej`
+    - blaszka VI istoty szarej · s. 80 · p4 · S · `blaszka-vi-istoty-szarej`
+    - blaszka VII istoty szarej · s. 80 · p4 · S · `blaszka-vii-istoty-szarej`
+    - blaszka VIII istoty szarej · s. 80 · p4 · S · `blaszka-viii-istoty-szarej`
+    - blaszka IX istoty szarej · s. 81 · p4 · S · `blaszka-ix-istoty-szarej`
+    - blaszka X istoty szarej · s. 81 · p4 · S · `blaszka-x-istoty-szarej`
+  - komórki nerwowe rdzenia kręgowego · s. 75 · p4 · S · nazwa zbiorcza · `komorki-nerwowe-rdzenia-kregowego`
+    - komórki korzeniowe – *neurocyti radiculares* · s. 75 · p4 · S · ruchowe, współczulne, przywspółczulne · `komorki-korzeniowe`
+    - komórki sznurowe – *neurocyti funiculares* · s. 75 · p4 · S · `komorki-sznurowe`
+      - komórki spoidłowe · s. 75 · p4 · S · `komorki-spoidlowe`
+    - komórki wewnętrzne – *neurocyti interni* · s. 76 · p4 · S · `komorki-wewnetrzne`
 
 ## łuk odruchowy
 
@@ -142,20 +136,6 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - odruch własny mięśnia · s. 90 · p4 · S · ×6 · `odruch-wlasny-miesnia`
   - odruch zgięcia · s. 92 · p4 · S · `odruch-zgiecia`
   - pętla gamma · s. 84 · p4 · S · ruchowe, czuciowe · `petla-gamma`
-
-## układ nerwowy ośrodkowy
-
-- układ nerwowy ośrodkowy – *systema nervosum centrale* · s. 3 · p4 · S · nazwa zbiorcza · `uklad-nerwowy-osrodkowy`
-
-## mózgowie
-
-- mózgowie – *encephalon* · s. 3 · p1 · 3D+S · nazwa zbiorcza · `mozgowie`
-
-## układ nerwowy obwodowy
-
-- układ nerwowy obwodowy – *systema nervosum periphericum* · s. 3 · p4 · S · nazwa zbiorcza · `uklad-nerwowy-obwodowy`
-  - nerwy – *nervi* · s. 3 · p4 · S · nazwa zbiorcza · `nerwy`
-  - zwoje – *ganglia* · s. 3 · p4 · S · nazwa zbiorcza · `zwoje`
 
 ## cewa nerwowa
 
@@ -180,32 +160,20 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - komórki wielobiegunowe z długim aksonem – *neurocytus multipolaris longiaxonicus* · s. 5 · p4 · S · `komorki-wielobiegunowe-z-dlugim-aksonem`
     - komórki wielobiegunowe z krótkim aksonem – *neurocyti multipolares breviaxonici* · s. 6 · p4 · S · `komorki-wielobiegunowe-z-krotkim-aksonem`
 
-## jądro
+## pozostałe
 
+- układ własny rdzenia kręgowego · s. 90 · p4 · S · nazwa zbiorcza · `uklad-wlasny-rdzenia-kregowego`
+- układ nerwowy ośrodkowy – *systema nervosum centrale* · s. 3 · p4 · S · nazwa zbiorcza · `uklad-nerwowy-osrodkowy`
+- mózgowie – *encephalon* · s. 3 · p1 · 3D+S · nazwa zbiorcza · `mozgowie`
+- układ nerwowy obwodowy – *systema nervosum periphericum* · s. 3 · p4 · S · nazwa zbiorcza · `uklad-nerwowy-obwodowy`
+  - nerwy – *nervi* · s. 3 · p4 · S · nazwa zbiorcza · `nerwy`
+  - zwoje – *ganglia* · s. 3 · p4 · S · nazwa zbiorcza · `zwoje`
 - jądro – *nucleus* · s. 21 · p4 · S · `jadro`
-
-## pole
-
 - pole – *area* · s. 21 · p4 · S · `pole`
-
-## blaszki
-
 - blaszki – *laminae* · s. 21 · p4 · S · `blaszki`
-
-## ośrodki nerwowe
-
 - ośrodki nerwowe – *centra nervosa* · s. 21 · p4 · S · `osrodki-nerwowe`
-
-## pęczki
-
 - pęczki – *fasciculi* · s. 21 · p4 · S · `peczki`
-
-## droga nerwowa
-
 - droga nerwowa – *tractus nervosus* · s. 21 · p4 · S · `droga-nerwowa`
-
-## skrzyżowanie drogi nerwowej
-
 - skrzyżowanie drogi nerwowej – *decussatio* · s. 22 · p4 · S · `skrzyzowanie-drogi-nerwowej`
 
 ## Odsyłacze

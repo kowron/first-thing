@@ -361,14 +361,16 @@ def md(D, w):
     m = [f'# Rejestr struktur: {nag}', '', f'{len(L)} struktur z pełnym wpisem – to samo co w `rejestr_{w}.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_{w}.json`' + (' (tryb Zmysły)' if w in ZMYSLY else '') + f'. Na końcu odsyłacze ({len(od)}): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.', '',
          f'Jak czytać wiersz: nazwa polska – *łacińska* · strona ({"tom " + tom[3:]} Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.', '',
          'Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.', '', '| Część | struktur |', '|---|---|']
-    cz, tr = [], []
+    cz, tr, drobne = [], [], [s for s in dz[None] if ile(s) < 5]
     for s in dz[None]:
+        if s in drobne: continue
         cz.append(f'| {s["pl"]} | {ile(s)} |')
-        if len(dz[None]) <= 3 and ile(s) > 40:                             # jedno wielkie drzewo: gałęzie główne dostają własne nagłówki
+        if ile(s) > max(40, len(L) / 2):                                   # jedno wielkie drzewo: gałęzie główne dostają własne nagłówki
             tr += [f'## {s["pl"]}', '', wiersz(s, 0), *(y for x in dz[s['id']] if ile(x) < 5 for y in drzewo(x, 1)), '']
             for x in dz[s['id']]:
                 if ile(x) >= 5: cz.append(f'| – {x["pl"]} | {ile(x)} |'); tr += [f'### {x["pl"]}', '', *drzewo(x), '']
         else: tr += [f'## {s["pl"]}', '', *drzewo(s), '']
+    if drobne: cz.append(f'| pozostałe | {sum(map(ile, drobne))} |'); tr += ['## pozostałe', '', *(y for s in drobne for y in drzewo(s)), '']
     m += [*cz, '', *tr]
     if od:
         m += ['## Odsyłacze', '', 'Pełny wpis jest w rejestrze podanym w nagłówku.', '']
