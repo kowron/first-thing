@@ -1,0 +1,86 @@
+// POWŁOKA ATLASU: wszystko, co leży na scenie i czego się dotyka. Zbudowana z poleceń silnika (OPIS_TECHNICZNY.md, p. 7), układ i zachowanie według WIZJA.md.
+// Droga jest zawsze ta sama: cała postać → okolica → struktura → schemat. Strzałka wstecz cofa o jeden krok; krzyżyk karty wraca od razu do okolicy.
+import { h, ik, guzik, Wielka } from './ui.js';
+import { opisStruktury, opisZRejestru, rysujKarte } from './karta.js';
+import { Szukaj } from './szukaj.js';
+import { Schematy } from './schematy.js';
+import { Miernik } from './miernik.js';
+
+const ZMYSLY = [['oko', 'Oko'], ['ucho', 'Ucho'], ['wech', 'Węch'], ['smak', 'Smak'], ['skora', 'Skóra']], KROKOW = 12;
+
+export class Powloka {
+  constructor(A, el, o) {
+    this.A = A; this.el = el; this.o = o; this.hist = []; this.dotyk = false; this.rejestr = null;
+    this.gora = h('header', { class: 'an-gora' }); this.gleb = h('div', { class: 'an-gleb', role: 'radiogroup', 'aria-label': 'Głębokość' }); this.kciuk = h('div', { class: 'an-pod-kciuk an-prawe' }); this.karta = h('aside', { class: 'an-karta an-mleko', 'aria-live': 'polite' }); this.pusto = h('div', { class: 'an-pusto an-mleko', hidden: true }); this.rozsun = h('div', { class: 'an-rozsun', hidden: true }); this.lupa = h('div', { class: 'an-lupa an-mleko', hidden: true });
+    el.append(this.pusto, this.gora, this.gleb, this.kciuk, this.rozsun, this.karta, this.lupa);
+    for (const e of [this.gora, this.gleb, this.kciuk, this.rozsun, this.karta]) this.wyjmij(e); el.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') this.dotyk = true; }, { capture: true, passive: true });
+    this.schematy = new Schematy(this); this.szukaj = new Szukaj(this); this.wyjmij(this.szukaj.el);
+    const na = A.na, st = { ...na }, lacz = (n, f) => { na[n] = (...a) => { const w = st[n] && st[n](...a); if (w !== false) f(...a); return w; }; };
+    lacz('wybor', (S, x) => this.wybrano(S, x || {})); lacz('okolica', () => this.rys()); lacz('tryb', () => this.rys()); lacz('motyw', () => this.klasy()); lacz('glebokosc', () => this.rysGlebokosc()); lacz('rozmiar', () => { this.klasy(); if (this.kl) this.rysKarte(); this.rys(); this.schematy.rozmiar(); }); lacz('lupa', p => this.rysLupe(p)); lacz('paczka', () => this.kl && this.czeka && this.rysKarte()); lacz('gest', () => { if (this.szukaj.otwarte) this.szukaj.zamknij(); });
+    if (!st.blad) na.blad = e => { console.error(e); if (e && e.kod === 'dane') this.komunikat('Nie udało się pobrać części atlasu. Sprawdź połączenie i spróbuj jeszcze raz.'); };
+    document.addEventListener('keydown', this.fKl = e => { if (e.key !== 'Escape' || A.koniec || A.ukryty || e.defaultPrevented) return; if (this.cofnij()) e.preventDefault(); });
+    this.klasy(); this.rys(true); const q = new URLSearchParams(location.search); if (o.miernik || q.get('miernik') === '1') this.miernik(true); this.tSp = setTimeout(() => this.schematy.wczytajSpis(), 1500);
+  }
+  /** dotknięcia na przyciskach i kartach nie są gestami postaci */
+  wyjmij(e) { for (const z of ['pointerdown', 'wheel', 'touchstart', 'gesturestart']) e.addEventListener(z, x => x.stopPropagation(), { passive: true }); }
+  zdarzenie(n, ...a) { const f = this.A.na[n]; return f && f(...a); }
+  blad(e, cicho) { if (cicho) console.warn(e); else this.A.blad(e); }
+  komunikat(t, ms = 5200) { if (this.kom) this.kom.remove(); const k = this.kom = h('div', { class: 'an-komunikat an-mleko', role: 'status' }, t); this.el.append(k); setTimeout(() => k.remove(), ms); }
+  klasy() { const u = this.A.urz, c = this.el.classList; c.toggle('an-tel', u === 'telefon'); c.toggle('an-tab', u === 'tablet'); c.toggle('an-komp', u === 'komputer'); c.toggle('an-pion', this.el.clientHeight > this.el.clientWidth); }
+  get tel() { return this.A.urz === 'telefon'; }
+  get arkusz() { return this.tel || (this.el.clientHeight > this.el.clientWidth && this.el.clientWidth < 700); }              // karta jako arkusz od dołu; na tablecie, także w pionie, stoi z boku
+
+  // ——— góra ekranu, głębokość, tryby ———
+  rys(odRazu) {
+    const A = this.A, q = A.sk && A.okolicaTeraz(), cal = !q, wyb = !!A.wyb, tel = this.tel, sch = q ? this.schematy.okolicy(A.okol) : this.schematy.wTrybie(), gz = sch.length ? guzik('schemat', q ? 'Schemat' : 'Schematy', () => (q && sch.length === 1 ? this.schematy.otworz(sch[0].id, null) : this.schematy.spisEkran(q ? A.okol : null)), { class: 'an-gl' }) : null, zm = this.zmysly(), wyjscie = !!this.o.na?.wyjscie || !!A.na.wyjscie, wstecz = !cal || wyb || wyjscie;
+    const [t, pod] = q ? q.n.split(' – ') : [], la = q && q.la, tyt = q && h('div', { class: 'an-tytul' }, h('h2', { class: t.length > 16 ? 'an-dlugi' : null }, t), la ? h('p', { lang: 'la' }, la) : pod && h('p', { class: 'an-pol' }, pod));
+    const tryby = () => h('div', { class: 'an-tryby an-szklo', role: 'tablist', 'aria-label': 'Tryb atlasu' }, [['uklad', 'Układ nerwowy'], ['zmysly', 'Zmysły']].map(([k, n]) => h('button', { type: 'button', role: 'tab', 'aria-selected': String(A.tryb === k), onclick: () => this.ustTryb(k) }, n)));
+    this.gora.replaceChildren(...[wstecz && guzik('wroc', '', () => this.cofnij(), { 'aria-label': cal && !wyb ? 'Zamknij atlas' : 'Wróć' }), q ? tyt : tryby(), h('span', { class: 'an-rozporka' }), cal && !wyb && zm.length ? h('nav', { class: 'an-zmysly', 'aria-label': 'Zmysły' }, zm.map(([k, n, L]) => h('button', { type: 'button', onclick: () => A.lec(L[0]) }, h('i', { class: 'an-medal an-m-' + k }), h('span', {}, n)))) : null, !wyb && !tel && gz, (!wyb || tel) && guzik('szukaj', '', () => this.szukaj.otworz(), { 'aria-label': 'Szukaj i spis' })].filter(Boolean)); this.kciuk.replaceChildren(...(tel && !wyb && gz ? [gz] : []));
+    this.el.classList.toggle('an-w-okolicy', !!q); const pusto = A.tryb !== 'uklad' && cal && !wyb && !zm.length; this.pusto.hidden = !pusto; if (pusto) this.pusto.replaceChildren(h('div', { class: 'an-medale' }, ZMYSLY.map(([k]) => h('i', { class: 'an-medal an-m-' + k }))), h('h2', {}, 'Zmysły są w budowie'), h('p', {}, 'Oko, ucho, węch, smak i czucie skóry pojawią się tutaj, jeden po drugim.'));
+    this.rysGlebokosc(); this.rysRozsun(q); this.marginesy(odRazu); this.prostokaty();
+  }
+  /** kamee zmysłów, które mają już swoją okolicę: [klucz, nazwa, [okolice]] */
+  zmysly() { const A = this.A, sp = A.D.spis; if (A.tryb === 'uklad' || !sp) return []; const W = Object.entries(sp.okolice).filter(([, q]) => q.tryb === 'zmysly' && (q.st || []).length), kt = q => q.zmysl || { oko: 'oko', ucho: 'ucho', 'smak-wech': /smak|język|kub/i.test(q.n) ? 'smak' : 'wech', skora: 'skora' }[q.rej]; return ZMYSLY.map(([k, n]) => [k, n, W.filter(([, q]) => kt(q) === k).map(x => x[0])]).filter(x => x[2].length); }
+  ustTryb(t) { const A = this.A; if (A.tryb === t) return; this.hist.length = 0; A.ustTryb(t); if (A.K.m > 1.1) A.lec('calosc'); this.rys(); }
+  rysGlebokosc() { const A = this.A, W = A.wezlyGl(), ust = A.wezelGl().id, wid = A.tryb === 'uklad' || !!A.sk; this.gleb.hidden = !wid || W.length < 2; this.gleb.style.setProperty('--ile', W.length); if (this.gleb.dataset.w !== W.map(w => w.id).join()) { this.gleb.dataset.w = W.map(w => w.id).join(); this.gleb.replaceChildren(...W.map(w => h('button', { type: 'button', role: 'radio', 'data-w': w.id, 'aria-label': w.n, onclick: () => { A.glebokosc(w.id); this.mignij(); } }, h('span', {}, w.n)))); } for (const b of this.gleb.children) b.setAttribute('aria-checked', String(b.dataset.w === ust)); }
+  /** po zmianie głębokości przez chwilę widać nazwy wszystkich węzłów */
+  mignij() { clearTimeout(this.tMg); this.gleb.classList.add('an-pokaz'); this.tMg = setTimeout(() => this.gleb.classList.remove('an-pokaz'), 1400); }
+  rysRozsun(q) { const A = this.A, jest = q && q.rozsun, [a, b] = (q && q.rozsunNazwy) || ['złożone', 'rozłożone']; this.rozsun.hidden = !jest; if (!jest || this.rozsun.dataset.o === A.okol) return; this.rozsun.dataset.o = A.okol; const s = h('input', { type: 'range', min: 0, max: 1000, value: A.rozsun() * 1000, 'aria-label': `Od „${a}” do „${b}”`, oninput: () => { A.rozsun(s.value / 1000); s.style.setProperty('--k', s.value / 1000); } }); s.style.setProperty('--k', A.rozsun()); this.rozsun.replaceChildren(h('span', {}, a), s, h('span', {}, b)); }
+  /** ile ekranu zajmują nakładki: środek obrazu przesuwa się do wolnego miejsca */
+  marginesy(odRazu) { const jest = this.karta.classList.contains('an-jest'), g = this.tel ? 58 : 0, bez = { gora: g, dol: 0, lewy: 0, prawy: 0 }; this.A.margines(!jest ? bez : this.arkusz ? { ...bez, dol: Math.min(this.karta.offsetHeight + 8, this.el.clientHeight * .5) } : { ...bez, prawy: 316 + 20 }, { odRazu, baz: bez }); }
+  /** prostokąty, na których nie wolno postawić napisu */
+  prostokaty() { const b = this.el.getBoundingClientRect(), W = []; for (const e of [this.gleb, this.kciuk, this.rozsun, this.m && this.m.el]) { if (!e || e.hidden || !e.childElementCount && e !== (this.m && this.m.el) || (e !== (this.m && this.m.el) && this.karta.classList.contains('an-jest'))) continue; const r = e.getBoundingClientRect(); if (r.width) W.push({ x: r.left - b.left, y: r.top - b.top, w: r.width + (e === this.gleb ? 58 : 0), h: r.height }); } this.A.napisy.zajete = W; this.A.napisy.trzeba = true; }
+
+  // ——— wybór i karta ———
+  /** opis karty dla dowolnej struktury: z postaci (dociąga jej paczkę) albo z samego rejestru */
+  async opis(id) { const y = await this.A.szczegoly(id); return y ? opisStruktury(this.A, y) : opisZRejestru(await this.wczytajRejestr(), id); }
+  wczytajRejestr() { return (this.rejP ||= this.A.D.spis && this.A.D.spis.rejestr ? this.A.paczki.wez('rejestr').then(q => (this.rejestr = q[1].r)).catch(() => (this.rejP = null)) : Promise.resolve(null)); }
+  struktura(id) { const S = this.A.D.st.get(id) || this.A.D.grupy.get(id), q = this.rejestr && this.rejestr[id]; return S ? { id, pl: S.nazwa || S.pl, la: S.la || null, skr: S.skr || null, segmenty: S.seg || (q && q[3]) || null, wlokna: (q && q[4]) || null, strona: S.s || (q && q[5]) || null } : q ? { id, pl: q[0], la: q[1], skr: q[2], segmenty: q[3], wlokna: q[4], strona: q[5] } : null; }
+  jestNaPostaci(id) { return !!id && this.A.jest(id); }
+  maOkolice(id) { const q = this.A.D.spis.okolice[id]; return !!(q && (q.st || []).length); }
+  /** zapamiętany krok: co było wybrane i skąd patrzyliśmy */
+  krok_() { const A = this.A, K = A.K; return { wyb: A.wyb && [A.wyb.klucz, A.wyb.str], okol: A.okol, cam: { az: K.az, el: K.elw, cel: K.cel.slice(), m: K.m } }; }
+  /** zdarzenie z silnika: coś wybrano (albo S = null – odznaczono) */
+  wybrano(S, { skad } = {}) { if (skad === 'cofnij') { setTimeout(() => this.poWyborze()); return; } if (S) { if (!this.A.wyb || this.A.wyb.klucz !== (S.klucz || S.id)) { this.hist.push(this.krok_()); if (this.hist.length > KROKOW) this.hist.shift(); } } else this.hist.length = 0; setTimeout(() => this.poWyborze()); }
+  poWyborze() { const y = this.A.wyb; this.kl = y ? y.klucz : null; if (y) this.rysKarte(); else { this.karta.classList.remove('an-jest'); this.el.classList.remove('an-z-karta'); } this.rys(); }
+  rysKarte() {
+    const A = this.A, y = A.wyb; if (!y) return; this.czeka = !!A.wToku.size; const s = this.schematy.dla(y.grupa ? y.grupa.id : y.L[0].id), d = opisStruktury(A, { L: y.L, G: y.grupa, klucz: y.klucz }); if (this.kartaK === y.klucz && this.karta.classList.contains('an-jest') && this.kartaD === JSON.stringify(d) + (s ? s.id : '')) return; this.kartaK = y.klucz; this.kartaD = JSON.stringify(d) + (s ? s.id : '');
+    rysujKarte(this.karta, d, { zamknij: () => A.wybierz(null, { skad: 'karta' }), dalej: k => A.wybierz(k, { str: y.str, skad: 'karta' }), przyciski: s ? [h('button', { type: 'button', class: 'an-przejscie', onclick: () => this.schematy.otworz(s.id, y.grupa ? y.grupa.id : y.L[0].id) }, ik('schemat'), 'Rozłóż na schemat')] : [] }); this.karta.classList.add('an-jest'); this.el.classList.add('an-z-karta');
+  }
+  /** wynik szukania i odsyłacz: od razu na miejsce, w okolicy, do której struktura należy */
+  async przejdz(p) { const A = this.A; if (p.tryb && p.tryb !== A.tryb) this.ustTryb(p.tryb); if (p.rodzaj === 'okolica') { this.hist.length = 0; if (A.wyb) await A.wybierz(null, { skad: 'spis' }); A.lec(p.id); return; } if (p.rodzaj === 'schemat') { this.schematy.otworz(p.id, null); return; } if (p.schemat && !this.jestNaPostaci(p.id)) { this.schematy.otworz(p.schemat, p.id); return; } this.pokazNaPostaci(p.id); }
+  async pokazNaPostaci(id) { const A = this.A, k = this.krok_(), S = A.D.st.get(id) || [...A.D.st.values()].find(s => s.id === id) || A.D.grupy.get(id); if (!S) return false; const o = S.okolica, q = o && A.D.spis.okolice[o]; if (q && !(A.sk && A.sk.has(S.klucz)) && (q.st || []).length && S.poziom > 1) A.ustOkolice(o); const w = await A.wybierz(id, { skad: 'spis' }); if (this.hist.length) this.hist[this.hist.length - 1] = k; return w; }
+
+  // ——— powrót ———
+  /** jeden krok wstecz; false = nie ma już dokąd (gospodarz strony może zamknąć atlas) */
+  cofnij() {
+    const A = this.A; if (this.szukaj.otwarte) { this.szukaj.zamknij(); return true; } if (this.schematy.otwarty) return this.schematy.cofnij(); if (this.schematy.zamknijSpis()) { this.rys(); return true; }
+    if (A.wyb) { const p = this.hist.pop(); if (p && p.wyb) { A.ustOkolice(p.okol); A.wybierz(p.wyb[0], { str: p.wyb[1], lot: false, skad: 'cofnij' }); this.kamera(p.cam); } else { A.wybierz(null, { skad: 'cofnij' }); if (p) { A.ustOkolice(p.okol); if (p.okol && A.sk) A.lec(p.okol, 900); else this.kamera(p.cam); } } return true; }
+    if (A.sk || A.K.m > 1.25) { A.lec('calosc'); this.rys(); return true; } if (A.na.wyjscie) { A.na.wyjscie(); return true; } return false;
+  }
+  kamera(c) { const A = this.A; A.trzymaj = true; A.K.lec({ az: c.az, el: c.el, cel: c.cel, skala: c.m * A.K.calosc() }, A.bez ? 0 : 800).then(() => { A.trzymaj = false; A.przelicz(); A.zadanie(); }); }
+
+  rysLupe(p) { const S = p && p.S, L = this.lupa; L.hidden = !S; if (!S) return; L.replaceChildren(h('b', {}, Wielka(S.nazwa || S.pl)), S.la ? h('i', { lang: 'la' }, S.la.replace(/^~/, '')) : ''); const w = L.offsetWidth, x = Math.max(8, Math.min(this.el.clientWidth - w - 8, p.x - w / 2)), y = p.y - L.offsetHeight - 46; L.style.transform = `translate(${Math.round(x)}px, ${Math.round(y < 8 ? p.y + 46 : y)}px)`; }
+  miernik(t) { if (this.m) { this.m.zwolnij(); this.m = null; if (t === true && this.mBylo) { this.mBylo = false; return this.prostokaty(); } } if (t) { this.m = new Miernik(this); this.wyjmij(this.m.el); this.mBylo = true; } this.prostokaty(); }
+  zwolnij() { clearTimeout(this.tSp); document.removeEventListener('keydown', this.fKl); if (this.m) this.m.zwolnij(); this.schematy.zwolnij(); for (const e of [this.gora, this.gleb, this.kciuk, this.karta, this.pusto, this.rozsun, this.lupa, this.szukaj.el]) e.remove(); }
+}

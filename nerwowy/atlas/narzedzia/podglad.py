@@ -12,14 +12,14 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rysunek import *
 from cialo import ROB, ATLAS, spis
-from nerwy import odbicie
-GOT = ATLAS/'dane/nerwy/gotowe'
+from nerwy import katalog_autora, odbicie, pliki_gotowe
+KAT = None                                                                 # katalog autora (S/nerw/atlas/okolice/<okolica>), gdy podgląd dotyczy jednej okolicy
 
 
 def wczytaj(okolice=None):
     S = []
-    for f in sorted(GOT.glob('*.json')):
-        if okolice is None or f.stem in okolice: S += [dict(q, okolica=f.stem) for q in json.loads(f.read_text())['struktury']]
+    for n, f in pliki_gotowe(KAT).items():
+        if okolice is None or n in okolice: S += [dict(q, okolica=f.stem) for q in json.loads(f.read_text())['struktury']]
     return S
 
 
@@ -53,8 +53,8 @@ def dodaj_bryly(w, opis, str_='L'):
 
 
 def main():
-    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('okolice', nargs='*'); A.add_argument('--kadr'); A.add_argument('--az', default='0,90,180'); A.add_argument('--el', type=float, default=0); A.add_argument('--bryly', default='kosc'); A.add_argument('--id'); A.add_argument('--przekroj', action='append'); A.add_argument('--nerw'); A.add_argument('--wzdluz', type=int, default=0); A.add_argument('--px', type=int, default=640); A.add_argument('--kol', type=int); A.add_argument('--obok', action='store_true'); A.add_argument('--bez-nazw', action='store_true'); A.add_argument('--strony', default='L'); A.add_argument('-o', default=str(ROB/'zrzuty/podglad.png'))
-    a = A.parse_args(); W = wczytaj(); S = [q for q in W if not a.okolice or q['okolica'] in a.okolice or a.obok]; F = a.id
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('okolice', nargs='*'); A.add_argument('--kadr'); A.add_argument('--az', default='0,90,180'); A.add_argument('--el', type=float, default=0); A.add_argument('--bryly', default='kosc'); A.add_argument('--id'); A.add_argument('--przekroj', action='append'); A.add_argument('--nerw'); A.add_argument('--wzdluz', type=int, default=0); A.add_argument('--px', type=int, default=640); A.add_argument('--kol', type=int); A.add_argument('--obok', action='store_true'); A.add_argument('--bez-nazw', action='store_true'); A.add_argument('--strony', default='L'); A.add_argument('--wyjscie', help='katalog autora, jeśli inny niż zwykły'); A.add_argument('-o', default=str(ROB/'zrzuty/podglad.png'))
+    a = A.parse_args(); global KAT; a.okolice = [o.removeprefix('o-').replace('-', '_') for o in a.okolice]; KAT = Path(a.wyjscie) if a.wyjscie else katalog_autora(a.okolice[0]) if len(a.okolice) == 1 else None; W = wczytaj(); S = [q for q in W if not a.okolice or q['okolica'] in a.okolice or a.obok]; F = a.id
     if a.nerw: N = [q for q in W if re.search(a.nerw, q['id'])]; assert N, 'nie ma takiego nerwu'
     P = np.concatenate([np.array(c['os']) for q in (N if a.nerw else [q for q in S if (not F or re.search(F, q['id'])) and (not a.okolice or q['okolica'] in a.okolice)]) for c in q['krzywe']]); lo, hi = P.min(0), P.max(0)
     if a.kadr: k = [float(v) for v in a.kadr.split(',')]; c, sz, wy = k[:3], k[3], k[4] if len(k) > 4 else k[3]

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Kontrola okolicy: co trzeba poprawić, zanim się ją odda (kilka sekund).
 
-  python3 narzedzia/kontrola.py splot_ramienny          # jedna okolica
-  python3 narzedzia/kontrola.py                         # wszystkie
+  python3 narzedzia/kontrola.py splot_ramienny          # jedna okolica: Twoje wyniki z S/nerw/atlas/okolice/splot_ramienny/ (gdy są nowsze niż wspólne)
+  python3 narzedzia/kontrola.py                         # wszystkie, tylko wspólne wyniki (dla scalającego)
   python3 narzedzia/kontrola.py udo --miesnie           # dodatkowo: przez które mięśnie i narządy biegnie każdy nerw (dłużej)
 Sprawdza: nerw nie wchodzi w kość (poza odcinkami w_kosci) · nie wychodzi poza skórę · gałąź zaczyna się na rodzicu, a cel jest tam, gdzie się kończy · bez załamań · grubość maleje ku obwodowi i nie przekracza rodzica ·
 identyfikator i nazwa zgodne z rejestrem i lacina.json · strona Bochenka jest · nazwy mięśni i pól skóry istnieją · lista z rejestru: czego w tej okolicy jeszcze brakuje.
@@ -13,10 +13,11 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cialo as C
 from cialo import ATLAS, bryla, dlugosci, na_osi, spis
-from nerwy import DANE, GOTOWE, Sasiedztwo, kosci, lacina, najblizszy, odbicie, poza_skora, rejestry, sceny
+from nerwy import DANE, Sasiedztwo, katalog_autora, kosci, lacina, najblizszy, odbicie, pliki_gotowe, poza_skora, rejestry, sceny
 
 
-def okolice(): return {f.stem: json.loads(f.read_text()) for f in sorted(GOTOWE.glob('*.json'))}
+KAT = None                                                                 # katalog autora; None = wspólne wyniki
+def okolice(): return {n: json.loads(f.read_text()) for n, f in pliki_gotowe(KAT).items()}
 def klucz(q): return q['id']+(f"#{q['cz']}" if q.get('cz') is not None else '')
 
 
@@ -47,10 +48,10 @@ def galezie(id, cz, wszystko):
         if k in byl: continue
         byl.add(k); W += [np.array(c['os'], float) for q in galezie.po.get(k, []) for c in q['krzywe'] if c.get('strona', q['strona']) != 'P'] or [np.array(c['os'], float)*[-1, 1, 1] for q in galezie.po.get(k, []) for c in q['krzywe']]; kol += galezie.dz.get(k, [])
     return np.concatenate(W) if W else None
-MATERIALY = {'mozg', 'rdzen', 'oko', 'narzad', 'kosc', 'chrzastka', 'miesien', 'naczynie', 'zyla'}
+MATERIALY = {'mozg', 'rdzen', 'jadro', 'wlokna', 'plyn', 'opona', 'oko', 'narzad', 'kosc', 'chrzastka', 'miesien', 'naczynie', 'zyla'}
 def sprawdz_bryly(plik):
     """własne bryły okolicy (O.bryla): zamknięte, zwrócone na zewnątrz, wewnątrz ciała, rozsądnej wielkości"""
-    f = GOTOWE/f'{plik}.npz'; B, U = [], []
+    f = pliki_gotowe(KAT)[plik].with_suffix('.npz'); B, U = [], []
     if not f.exists(): return B, U
     z = np.load(f, allow_pickle=False)
     for i, b in json.loads(str(z['opis'])).items():
@@ -66,6 +67,19 @@ def sprawdz_bryly(plik):
         if zle.any(): B.append(f'{k}: {zle.mean():.0%} bryły leży poza skórą')
         if b['strona'] == 'L+P' and (w[:, 0]+.65 < -1.5).any(): U.append(f'{k}: część bryły leży po prawej stronie, a prawa i tak powstaje z odbicia')
     return B, U
+
+
+POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
+def sprawdz_widok(D):
+    """literówki w widoku i tle okolicy: silnik nieznaną nazwę po prostu pominie, więc trzeba je złapać tutaj"""
+    w = D.get('widok'); W = []; bry = {i for (i, _) in spis(True)} | {q['id'] for q in D['struktury']} | {b for q in D['struktury'] for b in q.get('bryly') or []}
+    if not w: return W
+    W += [f'widok: nieznane pole „{k}”' for k in set(w)-POLA_WIDOKU]
+    for gdzie, tlo in [('tlo', w.get('tlo') or {})]+[(f"glebokosc/{g.get('id')}", g.get('tlo') or {}) for g in w.get('glebokosc') or []]:
+        for k, v in tlo.items():
+            if '*' not in k and k not in WARSTWY and k not in bry: W.append(f'{gdzie}: nie ma warstwy, bryły ani struktury „{k}”')
+            if not (v in ('pelny', 'duch', 'brak') or isinstance(v, (int, float)) and 0 <= v <= 2): W.append(f'{gdzie}: „{k}”: {v!r} – dozwolone: pelny, liczba 0–1, brak')
+    return W
 
 
 def sprawdz(plik, wszystko, miesnie=False):
@@ -114,6 +128,7 @@ def sprawdz(plik, wszystko, miesnie=False):
             if q['rodzaj'] != 'zwoj' and r[-1] > r[0]*1.15: U.append(f'{kk}: grubieje ku końcowi ({r[0]:.2f} → {r[-1]:.2f})')
             if r.max() > 5.5 or r.min() < .22: U.append(f'{kk}: nietypowa grubość r={r.min():.2f}–{r.max():.2f} mm')
             if miesnie: I += w_miesniach(kk, P, u, d[-1])
+    for x in sprawdz_widok(D): B.append(x)
     for a, b in zip((B, U), sprawdz_bryly(plik)): a += b
     mam = {q['id'] for d in wszystko.values() for q in d['struktury']}; br = [w for w in R.values() if w.get('okolica') == D['okolica'] and w['id'] not in mam and w.get('gdzie') != 'schemat' and not w.get('grupa')]
     return B, U, I, br
@@ -131,12 +146,12 @@ def w_miesniach(kk, P, u, dl):
 
 
 if __name__ == '__main__':
-    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('okolice', nargs='*'); A.add_argument('--miesnie', action='store_true'); A.add_argument('--krotko', action='store_true', help='tylko liczby'); a = A.parse_args(); W = okolice(); lb = 0
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('okolice', nargs='*'); A.add_argument('--miesnie', action='store_true'); A.add_argument('--krotko', action='store_true', help='tylko liczby'); A.add_argument('--wyjscie', help='katalog autora, jeśli inny niż zwykły'); a = A.parse_args(); a.okolice = [o.removeprefix('o-').replace('-', '_') for o in a.okolice]; KAT = Path(a.wyjscie) if a.wyjscie else katalog_autora(a.okolice[0]) if len(a.okolice) == 1 else None; W = okolice(); lb = 0
     for o in a.okolice or W:
         if o not in W and (ok := 'o-'+o.replace('_', '-')) in sceny():
             mam = {q['id'] for d in W.values() for q in d['struktury']}; br = [w for w in rejestry().values() if w.get('okolica') == ok and w['id'] not in mam and w.get('gdzie') != 'schemat' and not w.get('grupa')]; print(f'—— {o}: „{sceny()[ok]["tytul"]}” – jeszcze bez pliku dane/nerwy/{o}.py · z rejestru do zrobienia {len(br)}: '+', '.join(f"{w['pl']} (p{w['poziom']}{', miejsce' if w.get('model') == 'nie dotyczy' else ''})" for w in sorted(br, key=lambda w: w['poziom']))); continue
         if o not in W: print(f'nie ma okolicy {o}; są: '+', '.join(W)); sys.exit(2)
-        B, U, I, br = sprawdz(o, W, a.miesnie); lb += len(B); print(f"—— {o}: {len(W[o]['struktury'])} struktur · błędy {len(B)} · uwagi {len(U)} · z rejestru brakuje {len(br)}")
+        B, U, I, br = sprawdz(o, W, a.miesnie); lb += len(B); wl = pliki_gotowe(KAT)[o].parent != pliki_gotowe()[o].parent if o in pliki_gotowe() else True; print(f"—— {o}{' (Twoje wyniki)' if wl else ' (wspólne wyniki)' if len(a.okolice) == 1 else ''}: {len(W[o]['struktury'])} struktur · błędy {len(B)} · uwagi {len(U)} · z rejestru brakuje {len(br)}")
         if a.krotko: continue
         for x in B: print('  BŁĄD  ', x)
         for x in U: print('  UWAGA ', x)

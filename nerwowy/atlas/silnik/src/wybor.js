@@ -1,7 +1,6 @@
-// Wybór: trafianie palcem (także w bardzo cienkie nerwy), droga od korzeni do końca, unerwiane mięśnie i obszar skóry, impuls, kadrowanie.
+// Wybór: trafianie palcem (także w bardzo cienkie nerwy), droga od korzeni do końca, unerwiane mięśnie i pola skóry, impuls, kadrowanie.
 import { ogr, SRODEK } from './kamera.js';
 import { os, suma } from './rury.js';
-import { obszarNaSkorze } from './skora.js';
 import { odbijPunkt } from './dane.js';
 
 const KOLEJ = ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8', 'Th1', 'Th2', 'Th3', 'Th4', 'Th5', 'Th6', 'Th7', 'Th8', 'Th9', 'Th10', 'Th11', 'Th12', 'L1', 'L2', 'L3', 'L4', 'L5', 'S1', 'S2', 'S3', 'S4', 'S5', 'Co'];
@@ -18,7 +17,7 @@ export const Wybor = {
       if (!e || this.wz[e.nr] < .35) continue; if (!K.wKadrze(e.b, prom / K.skala)) continue; const r = os(e), P = r.P, dl = r.dl * this.wz[e.nr]; let naj = 1e9, sN = 0, gl = 0, rN = 0; K.rzut(P[0], P[1], P[2], o);
       for (let i = 1; i < r.n && r.s[i - 1] <= dl; i++) { K.rzut(P[3 * i], P[3 * i + 1], P[3 * i + 2], q); const dx = q[0] - o[0], dy = q[1] - o[1], l = dx * dx + dy * dy || 1e-6, t = ogr(((x - o[0]) * dx + (y - o[1]) * dy) / l, 0, 1), d = Math.hypot(o[0] + dx * t - x, o[1] + dy * t - y); if (d < naj) { naj = d; sN = r.s[i - 1] + (r.s[i] - r.s[i - 1]) * t; gl = o[2] + (q[2] - o[2]) * t; rN = r.r[i - 1]; } o[0] = q[0]; o[1] = q[1]; o[2] = q[2]; }
       const px = K.f / Math.max(1, gl), d = Math.max(0, naj - rN * px); if (d > prom) continue; const g = this.glebia.w(x, y), zas = g < gl - 4;                          // schowany za kością: wolno trafić, ale widoczne mają pierwszeństwo
-      const w = d + (zas ? 9 : 0) + (gl - K.D) * .012 + (this.prz[e.nr] > .5 ? 7 : 0) + (e.poziom - 1) * 1.1 - (this.rola[e.nr] ? 2 : 0); if (w < nw) { nw = w; nb = { e, d, s: sN, gl, zas }; }
+      const w = d + (zas ? 9 : 0) + (gl - K.D) * .012 + ((this.wyb ? !this.rola[e.nr] : this.prz[e.nr] > .5) ? 7 : 0) + (e.poziom - 1) * 1.1 - (this.rola[e.nr] ? 2 : 0); if (w < nw) { nw = w; nb = { e, d, s: sN, gl, zas }; }
     }
     if (nb) nb.p = K.zEkranu(x, y, nb.gl); return nb;
   },
@@ -28,7 +27,7 @@ export const Wybor = {
   klik(p, typ, dwa, cel) {
     const n = cel && cel.closest && cel.closest('[data-napis]'); if (dwa) { const w = this.punktPod(p[0], p[1]); this.K.lec({ cel: [0, 1, 2].map(i => this.K.cel[i] + (w[i] - this.K.cel[i]) * .75), skala: Math.min(this.K.skala * 2.1, Math.exp(this.K.granice()[1])) }, 460); return; }
     if (n && n.dataset.dokad) { const [, , d] = this.D.spis.okolice['o-cala-postac'].nazwy[+n.dataset.dokad]; if (Array.isArray(d)) this.lec(d[0], d[1]); else if (d) this.lec(d); else this.wybierz(n.dataset.napis, { skad: 'spis' }); return; }
-    if (n) { this.wybierz(n.dataset.napis, { str: n.dataset.str, skad: 'napis' }); return; } const t = this.traf(p[0], p[1], typ === 'touch' ? 24 : 11);
+    if (n) { this.wybierz(n.dataset.napis, { str: n.dataset.str, skad: 'napis' }); return; } if (this.mapaS > .5 && !this.wyb) { const q = this.polePod(p[0], p[1]); if (q) { this.wybierz(q, { str: 'L', skad: 'model' }); return; } } const t = this.traf(p[0], p[1], typ === 'touch' ? (this.urz === 'telefon' ? 26 : 20) : 11);
     if (t) { this.wybierz(t.e.S.klucz, { str: t.e.str, skad: 'model', p: t.p }); return; }
     const b = this.trafBryle(p[0], p[1]); if (b && this.brylaStruktura(b)) { this.wybierz(this.brylaStruktura(b), { str: b.str, skad: 'model' }); return; }
     if (this.wyb && !this.traf(p[0], p[1], 40)) this.wybierz(null, { skad: 'tlo' }); else if (this.na.bryla) this.na.bryla(b ? { id: b.id, n: b.n, la: b.la, str: b.str } : null, p);
@@ -36,8 +35,8 @@ export const Wybor = {
   lupa(p, wyb) { if (!p) { const l = this.lupE; this.lupE = null; this.najazdNa(null); this.na.lupa && this.na.lupa(null); if (wyb && l) this.wybierz(l.S.klucz, { str: l.str, skad: 'lupa' }); return true; } const t = this.traf(p[0], p[1], 40); this.lupE = t ? t.e : null; this.najazdNa(this.lupE); this.na.lupa && this.na.lupa({ x: p[0], y: p[1], S: t && t.e.S, str: t && t.e.str }); return true; },
   /** bryła pod punktem ekranu (promień przez kule i trójkąty najbliższych brył widocznych w pełni) */
   trafBryle(x, y) {
-    const K = this.K, a = K.P, b = K.zEkranu(x, y, 1000), d = b.map((v, i) => v - a[i]), l = Math.hypot(...d); for (let i = 0; i < 3; i++) d[i] /= l; let nb = null, nt = 1e9; const L = []; for (const B of this.bl.values()) { if (Math.max(B.kp, B.kd * .5) < .4 || B.war === 'skora') continue; const o = this.lodDla(B); if (!o) continue; const c = o.b, h = [c[0] - a[0], c[1] - a[1], c[2] - a[2]], t = h[0] * d[0] + h[1] * d[1] + h[2] * d[2], r2 = h[0] ** 2 + h[1] ** 2 + h[2] ** 2 - t * t; if (r2 < c[3] ** 2) L.push([t - c[3], o, B]); }
-    L.sort((p, q) => p[0] - q[0]); for (const [t0, o, B] of L) { if (t0 > nt) break; const P = o.pak.poz, I = o.pak.idx; for (let i = o.t[0]; i < o.t[0] + o.t[1]; i += 3) { const u = 3 * I[i], v = 3 * I[i + 1], w = 3 * I[i + 2], e1x = P[v] - P[u], e1y = P[v + 1] - P[u + 1], e1z = P[v + 2] - P[u + 2], e2x = P[w] - P[u], e2y = P[w + 1] - P[u + 1], e2z = P[w + 2] - P[u + 2], px = d[1] * e2z - d[2] * e2y, py = d[2] * e2x - d[0] * e2z, pz = d[0] * e2y - d[1] * e2x, det = e1x * px + e1y * py + e1z * pz; if (Math.abs(det) < 1e-9) continue; const f = 1 / det, sx = a[0] - P[u], sy = a[1] - P[u + 1], sz = a[2] - P[u + 2], uu = f * (sx * px + sy * py + sz * pz); if (uu < 0 || uu > 1) continue; const qx = sy * e1z - sz * e1y, qy = sz * e1x - sx * e1z, qz = sx * e1y - sy * e1x, vv = f * (d[0] * qx + d[1] * qy + d[2] * qz); if (vv < 0 || uu + vv > 1) continue; const t = f * (e2x * qx + e2y * qy + e2z * qz); if (t > 1 && t < nt) { const h = [a[0] + d[0] * t, a[1] + d[1] * t, a[2] + d[2] * t]; if (this.tnie) { const T = this.prze.uni.uTnij; if (T[0] * h[0] + T[1] * h[1] + T[2] * h[2] + T[3] > 0) continue; } nt = t; nb = B; nb.pkt = h; } } }
+    const K = this.K, a = K.P, b = K.zEkranu(x, y, 1000), d = b.map((v, i) => v - a[i]), l = Math.hypot(...d); for (let i = 0; i < 3; i++) d[i] /= l; let nb = null, nt = 1e9; const L = []; for (const B of this.bl.values()) { if ((B.kp < .5 && B.kd < .35) || B.war === 'skora') continue; const o = this.lodDla(B); if (!o) continue; const c = this.kulaBryly(o, B), h = [c[0] - a[0], c[1] - a[1], c[2] - a[2]], t = h[0] * d[0] + h[1] * d[1] + h[2] * d[2], r2 = h[0] ** 2 + h[1] ** 2 + h[2] ** 2 - t * t; if (r2 < c[3] ** 2) L.push([t - c[3], o, B]); }
+    L.sort((p, q) => p[0] - q[0]); for (const [t0, o, B] of L) { if (t0 > nt) break; const P = o.pak.poz, I = o.pak.idx, o3 = B.o3; for (let i = o.t[0]; i < o.t[0] + o.t[1]; i += 3) { const u = 3 * I[i], v = 3 * I[i + 1], w = 3 * I[i + 2], e1x = P[v] - P[u], e1y = P[v + 1] - P[u + 1], e1z = P[v + 2] - P[u + 2], e2x = P[w] - P[u], e2y = P[w + 1] - P[u + 1], e2z = P[w + 2] - P[u + 2], px = d[1] * e2z - d[2] * e2y, py = d[2] * e2x - d[0] * e2z, pz = d[0] * e2y - d[1] * e2x, det = e1x * px + e1y * py + e1z * pz; if (Math.abs(det) < 1e-9) continue; const f = 1 / det, sx = a[0] - o3[0] - P[u], sy = a[1] - o3[1] - P[u + 1], sz = a[2] - o3[2] - P[u + 2], uu = f * (sx * px + sy * py + sz * pz); if (uu < 0 || uu > 1) continue; const qx = sy * e1z - sz * e1y, qy = sz * e1x - sx * e1z, qz = sx * e1y - sy * e1x, vv = f * (d[0] * qx + d[1] * qy + d[2] * qz); if (vv < 0 || uu + vv > 1) continue; const t = f * (e2x * qx + e2y * qy + e2z * qz); if (t > 1 && t < nt) { const h = [a[0] + d[0] * t, a[1] + d[1] * t, a[2] + d[2] * t]; if (this.tnie) { const T = this.prze.uni.uTnij; if (T[0] * h[0] + T[1] * h[1] + T[2] * h[2] + T[3] > 0) continue; } nt = t; nb = B; nb.pkt = h; } } }
     return nb;
   },
   brylaStruktura(B) { const m = this.D.brylaSt || (this.D.brylaSt = new Map()); if (m.ile !== this.D.st.size) { m.clear(); m.ile = this.D.st.size; for (const S of this.D.st.values()) if (S.bryly) for (const b of S.bryly) m.set(b, S.klucz); } return m.get(B.id) || null; },
@@ -47,14 +46,21 @@ export const Wybor = {
   osObrotu() { const K = this.K, [sx, sy] = K.srodekEkranu(); if (K.m < 1.35) return SRODEK.slice(); if (this.wyb && this.wyb.b && K.wKadrze(this.wyb.b)) { const o = K.rzut(...this.wyb.b.slice(0, 3), []); if (o[0] > 0 && o[0] < K.W && o[1] > 0 && o[1] < K.H) return this.wyb.b.slice(0, 3); } const g = this.glebia.w(sx, sy); return isFinite(g) ? K.zEkranu(sx, sy, g + 12 / Math.max(.3, K.m / 3)) : K.cel.slice(); },
 
   // ——— wybór ———
+  /** struktury kryjące się pod kluczem (jedna, seria albo części nazwy zbiorczej): {L, G, klucz} albo null */
+  znajdz(k) { const D = this.D, G = D.grupy.get(k); if (G) return { G, L: G.czl.map(x => D.st.get(x)).filter(Boolean), klucz: k }; if (D.st.has(k)) return { L: [D.st.get(k)], klucz: k }; if (k.includes('.')) { const [i, c] = [k.slice(0, k.indexOf('.')), k.slice(k.indexOf('.') + 1).toLowerCase()], S = [...D.st.values()].find(s => s.id === i && (String(s.cz) === c || String(s.ozn || '').toLowerCase().replace('–', '-') === c)); if (S) return { L: [S], klucz: S.klucz }; } const L = [...D.st.values()].filter(s => s.id === k); return L.length ? { L, klucz: L.length === 1 ? L[0].klucz : k } : null; },
+  jest(k) { return !!this.znajdz(k); },
+  /** to samo, ale z dociągniętą paczką nerwów, więc ze wszystkimi polami (włókna, mięśnie, strona Bochenka…) */
+  async szczegoly(k) { const y = this.znajdz(k); if (!y) return null; await Promise.all([...new Set(y.L.filter(s => !s.jest && s.pak).map(s => s.pak))].map(p => this.wczytaj(p))); return y; },
+  /** co podkreślić u wybranego nerwu: 'czucie' (pełne pole skóry, blade mięśnie), 'ruch' (odwrotnie), null – zwykle */
+  pokazCo(co) { this.wybM = co === 'czucie' ? .14 : null; this.wypelnijPole(co === 'czucie' ? 1 : null); this.tloCele(); this.zadanie(); },
   /** klucz struktury (id albo id#numer), albo samo id serii (wszystkie numery), albo null */
   async wybierz(k, o = {}) {
     if (k && !this.D.st.has(k) && k.includes('.')) { const [i, c] = [k.slice(0, k.indexOf('.')), k.slice(k.indexOf('.') + 1).toLowerCase()], S = [...this.D.st.values()].find(s => s.id === i && (String(s.cz) === c || String(s.ozn || '').toLowerCase().replace('–', '-') === c)); if (S) k = S.klucz; }
     const G = k && this.D.grupy.get(k); if (k && !G && !this.D.st.has(k)) { const S = [...this.D.st.values()].filter(s => s.id === k); if (!S.length) { if (!o.cicho) this.blad(new Error('Nie ma struktury: ' + k)); return false; } if (S.length === 1) k = S[0].klucz; }
     if (this.na.wybor && !o.cicho && this.na.wybor(k ? G || this.D.st.get(k) || this.seria(k) : null, { str: o.str, skad: o.skad }) === false) return false;
-    if (!k) { this.wyb = null; this.rola.fill(0); this.wyrC.fill(0); this.przygas(); this.oknoC = 0; this.imp = null; this.obszar(null); this.przelicz(); this.zadanie(); return true; }
+    if (!k) { this.wyb = null; this.wybM = null; this.rola.fill(0); this.wyrC.fill(0); this.przygas(); this.oknoC = 0; this.imp = null; this.obszar(null); this.przelicz(); this.zadanie(); return true; }
     const S = this.D.st.get(k), L = G ? G.czl.map(x => this.D.st.get(x)).filter(Boolean) : S ? [S] : [...this.D.st.values()].filter(s => s.id === k); await Promise.all([...new Set([...L.filter(s => !s.jest && s.pak).map(s => s.pak), ...L.flatMap(s => s.bryly || []).flatMap(b => (this.gdzieBryla.get(b) || []).filter(p => !(this.D.spis.paczki[p].lod > 0)))])].map(p => this.wczytaj(p))); let str = o.str; if (str !== 'L' && str !== 'P') str = this.wyb && this.wyb.str !== 'S' ? this.wyb.str : this.K.F[1] < 0 ? (this.K.cel[0] < -20 ? 'P' : 'L') : this.K.cel[0] < -20 ? 'P' : 'L';
-    const maBryle = s => (s.bryly || []).some(b => this.bl.has(b + '|' + str) || this.bl.has(b + '|S')); if (L.every(s => !s.nry[str].length && !s.nry.S.length && !s.p && !maBryle(s))) str = L.some(s => s.nry.L.length) ? 'L' : L.some(s => s.nry.P.length) ? 'P' : 'S'; this.wyb = { klucz: k, str, L, grupa: G || null }; if (this.sk && !L.some(s => this.sk.has(s.klucz))) this.ustOkolice(null); this.pokazWybor(); if (!o.cicho) this.impulsPusc(); if (o.lot !== false) this.kadruj(o); this.przelicz(); this.zadanie(); return true;
+    const maBryle = s => (s.bryly || []).some(b => this.bl.has(b + '|' + str) || this.bl.has(b + '|S')); if (L.every(s => !s.nry[str].length && !s.nry.S.length && !s.p && !maBryle(s))) str = L.some(s => s.nry.L.length) ? 'L' : L.some(s => s.nry.P.length) ? 'P' : 'S'; this.wybM = null; this.wyb = { klucz: k, str, L, grupa: G || null }; if (this.sk && !L.some(s => this.sk.has(s.klucz))) this.ustOkolice(null); this.pokazWybor(); if (!o.cicho) this.impulsPusc(); if (o.lot !== false) this.kadruj(o); this.przelicz(); this.zadanie(); return true;
   },
   /** wszystkie numery jednej serii (np. nerwy międzyżebrowe I–XI) jako jedna pozycja */
   seria(k) { const S = [...this.D.st.values()].filter(s => s.id === k), a = S[0]; return a ? { id: k, klucz: k, pl: a.pl, la: a.la, skr: a.pl, okolica: a.okolica, poziom: a.poziom, seria: true, czl: S.map(s => s.klucz) } : { id: k, seria: true }; },
@@ -69,19 +75,26 @@ export const Wybor = {
     for (const n of wlasne) { R[n] = 1; this.odM[n] = 0; this.doM[n] = E[n].dl; b = b ? suma(b, E[n].b) : E[n].b.slice(); } for (const n of wlasne) { const e = E[n]; rodzic(e, 0); for (const q of wpad[n] || []) if ((E[q].S.rodzaj === 'petla' ? zawarte(odcinki(E[q].S.seg), seg) : wspolne(seg, odcinki(E[q].S.seg))) && E[q].doU < .6) wGore(q, E[q].dl, 0); } for (const n of wlasne) wDol(n, 0);
     // miejsce (otwór, kanał): świeci nerw, który przez nie przechodzi
     for (const S of y.L) if (S.p) for (const k of S.rodzice || []) { const Q = this.D.st.get(k); if (Q) for (const n of [...(Q.nry[y.str] || []), ...Q.nry.S]) { ust(n, 2, 0, E[n].dl); rodzic(E[n], 0); } }
-    const dol = y.L.some(S => /splot|pien|peczek|czesc|korzen/.test(S.rodzaj)); y.b = b; y.czaszkowy = y.L.some(S => /^[IVX]+$/.test((S.seg || '').trim())); this.oknoC = this.W.okno.wlaczone && b ? 1 : 0;
-    for (const e of E) if (e) { const n = e.nr, r = R[n]; this.wyrC[n] = r === 1 ? 1 : r === 2 ? .72 : r === 3 ? (dol ? .3 : .6) : 0; s.ust(n, 8, r ? this.odM[n] : 0); s.ust(n, 9, r ? this.doM[n] : e.dl); s.ust(n, 10, r === 1 ? this.W.grubosc.wybrany : this.W.grubosc.poziomy[r === 2 ? 1 : e.poziom] || 1); s.ust(n, 7, r ? e.D0 : -1); } this.przygas();
+    y.b = b; y.czaszkowy = y.L.some(S => /^[IVX]+$/.test((S.seg || '').trim())); this.oknoC = (this.W.okno.wlaczone || this.oknoOk) && b ? 1 : 0;
+    for (const e of E) if (e) { const n = e.nr, r = R[n]; this.wyrC[n] = r ? 1 : 0; s.ust(n, 8, r ? this.odM[n] : 0); s.ust(n, 9, r ? this.doM[n] : e.dl); s.ust(n, 10, this.W.grubosc.poziomy[r === 1 || r === 2 ? 1 : e.poziom] || 1); s.ust(n, 7, r ? e.D0 : -1); } this.przygas();
     // unerwiane mięśnie: własne i wszystkich gałęzi
     const mi = new Set(), poz = new Set(), strony = y.str === 'S' ? ['L', 'P', 'S'] : [y.str, 'S']; const zb = S => { for (const m of S.miesnie || []) for (const q of strony) mi.add(m + '|' + q); }; y.L.forEach(zb); for (let n = 0; n < R.length; n++) if (R[n] === 3 && E[n]) zb(E[n].S);
     if (mi.size / strony.length > this.W.poWyborze.miesniNajwyzej) mi.clear(); y.miesnie = mi; for (const m of mi) for (const p of (this.gdzieBryla && this.gdzieBryla.get(m.split('|')[0])) || []) if (!(this.D.spis.paczki[p].lod > 0)) poz.add(p); y.pakMiesni = poz; y.bryly = new Set(y.L.flatMap(S => (S.bryly || []).flatMap(b => strony.map(q => b + '|' + q)))); for (const S of y.L) for (const b of S.bryly || []) for (const q of strony) { const B = this.bl.get(b + '|' + q); if (B) y.b = y.b ? suma(y.b, B.b) : B.b.slice(); }
     for (const S of y.L) if (S.p) { const q = this.punktMiejsca(S, y.str); y.b = y.b ? suma(y.b, [...q, S.prom || 6]) : [...q, S.prom || 6]; }
     this.obszar(y); this.tloCele(); this.dociagnij();
   },
-  /** obszar unerwienia skóry malowany na powierzchni ciała */
+  /** pola skóry wybranego nerwu i jego gałęzi */
   obszar(y) {
-    const D = this.D, W = new Set(y ? y.L.flatMap(S => S.skora || []) : []); if (y && !y.grupa) D.E.forEach((e, n) => { if (e && this.rola[n] === 3) for (const x of e.S.skora || []) W.add(x); }); const opis = [...W], sk = this.bl.get('skora|S'); y && (y.pola = opis); this.obszarS = opis.length ? 1 : 0;
-    for (const P of this.pakiB) { const o = P.ob.filter(x => x.g === 'skora'); if (!o.length) continue; if (!opis.length) { P.obszar(null); continue; } P.obszar(obszarNaSkorze(P, opis, D.spis.skora || {}, y.str)); } if (sk) this.brud = true;
+    const W = new Set(y ? y.L.flatMap(S => S.skora || []) : []); if (y && !y.grupa) this.D.E.forEach((e, n) => { if (e && this.rola[n] === 3) for (const x of e.S.skora || []) W.add(x); }); const L = [...W]; if (y) y.pola = L; this.poleC = 0; this.poleW = null;
+    if (L.length && this.polaGotowe() && this.pola.wybierz(L)) { this.poleC = 1; this.poleStr = y.str === 'S' ? [1, -1] : [y.str === 'P' ? -1 : 1]; } this.brud = true;
   },
+  /** zagęszczona skóra pod polami powstaje raz, przy pierwszej potrzebie albo w wolnej chwili */
+  polaGotowe() { if (this.pola.n) return true; const P = this.pakiB.find(p => p.nor); return !!(P && this.D.spis.skora && this.pola.przygotuj(P, this.D.spis.skora)); },
+  /** jak mocno wypełnić pole wybranego nerwu: 0–1; bez argumentu – zwykłe lekkie wypełnienie */
+  wypelnijPole(k) { this.poleW = k ?? null; this.brud = true; this.zadanie(); },
+  mapaCel(odRazu) { this.mapaC = this.mapaPol && this.tryb === 'uklad' && this.polaGotowe() && this.pola.mapa() ? 1 : 0; if (odRazu) this.mapaS = this.mapaC; },
+  /** nerw, którego pole skóry leży pod punktem ekranu */
+  polePod(x, y) { const K = this.K, a = K.P, b = K.zEkranu(x, y, 1000), d = b.map((v, i) => v - a[i]), l = Math.hypot(...d), h = this.pola.traf(a, d.map(v => v / l)), n = h && this.pola.wPunkcie(...h), q = n && this.D.spis.skora[n]; return q && q.n && this.D.st.has(q.n) ? q.n : null; },
   /** impuls: jasna fala biegnie od korzeni do końca wybranego nerwu, raz, i gaśnie */
   impulsPusc() { if (this.bez || !this.wyb) return; const E = this.D.E; let a = 1e9, b = 0; for (let n = 0; n < E.length; n++) if (E[n] && this.rola[n]) { a = Math.min(a, E[n].D0 + this.odM[n]); b = Math.max(b, E[n].D0 + this.doM[n]); } if (b > a) this.imp = { t: 0, a: a - 30, b: b + 60, s: a - 30, m: 0, T: ogr(700 + (b - a) * 1.6, 1100, this.W.ruch.impuls) }; },
   krokImpulsu(dt) { const i = this.imp; if (!i) return false; i.t += dt; const x = i.t / i.T; if (x >= 1) { this.imp = null; return true; } i.s = i.a + (i.b - i.a) * (x * x * (3 - 2 * x)); i.m = Math.min(1, x * 6, (1 - x) * 5); return true; },

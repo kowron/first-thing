@@ -1,0 +1,63 @@
+// Miejsce na schematy: spis zbudowanych, wczytanie podsystemu, wspólna rama (góra, karta, przyciski). Umowa: UMOWA_SCHEMATY.md. Niezbudowanych schematów atlas nie pokazuje.
+import { h, ik, ZNAK, guzik } from './ui.js';
+import { opisStruktury, opisZRejestru, rysujKarte } from './karta.js';
+
+const skrypt = u => new Promise((ok, nie) => { const s = document.createElement('script'); s.src = u; s.async = true; s.onload = () => { s.remove(); ok(); }; s.onerror = () => { s.remove(); nie(Object.assign(new Error('Nie udało się pobrać: ' + u.split('?')[0]), { kod: 'dane' })); }; document.head.append(s); });
+const arkusz = u => new Promise(ok => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = u; l.onload = l.onerror = () => ok(); document.head.append(l); });
+
+export class Schematy {
+  constructor(P) { this.P = P; const o = P.o; this.baza = (o.schematy ?? (o.baza || 'paczki/').replace(/paczki\/?$/, 'schematy/')).replace(/\/?$/, '/'); this.w = o.wersja ? '?v=' + o.wersja : ''; this.spis = []; this.akt = null; this.ekranSpisu = null; }
+  /** spis gotowych schematów (mały plik); wczytuje się po pierwszym obrazie */
+  async wczytajSpis() { if (this.P.o.schematy === false) return; try { if (!self.ATLAS_SCHEMATY) await skrypt(this.baza + 'spis.js' + this.w); this.spis = (self.ATLAS_SCHEMATY || []).filter(s => s && s.id && s.tytul).sort((a, b) => (a.kolej || 0) - (b.kolej || 0)); if (this.spis.length) this.P.rys(); } catch (e) { this.P.blad(e, true); } }
+  /** kod i style schematów – dopiero przy pierwszym otwarciu; razem z nazwami struktur, których nie ma na postaci */
+  podsystem() { return (this.pod ||= (async () => { await Promise.all([self.AtlasSchematy ? null : skrypt(this.baza + 'schematy.js' + this.w), arkusz(this.baza + 'schematy.css' + this.w), this.P.wczytajRejestr()]); if (!self.AtlasSchematy) throw new Error('Plik schematów jest pusty'); return self.AtlasSchematy; })().catch(e => { this.pod = null; throw e; })); }
+  wTrybie() { return this.spis.filter(s => (s.tryb || 'uklad') === this.P.A.tryb); }
+  /** schematy okolicy: najpierw te, dla których jest okolicą główną */
+  okolicy(id) { return this.spis.filter(s => (s.okolice || []).includes(id)).sort((a, b) => a.okolice.indexOf(id) - b.okolice.indexOf(id)); }
+  /** schemat dla struktury: ten, który jest o niej; potem z bieżącej okolicy; potem najmniejszy */
+  dla(id) { const g = id && id.split('#')[0], W = this.spis.filter(s => [id, g].some(k => (s.temat || []).includes(k) || (s.cele || []).includes(k))); if (!W.length) return null; const ok = this.P.A.okol, w = s => ((s.temat || []).some(t => t === id || t === g) ? 0 : 10 + (ok && (s.okolice || []).includes(ok) ? 0 : 5) + Math.min(4, (s.cele || []).length / 20)); return W.sort((a, b) => w(a) - w(b))[0]; }
+  get otwarty() { return !!this.akt; }
+
+  /** ile miejsca ma rysunek (umowa, p. 5) */
+  ekran() { const A = this.P.A, a = this.akt, w = this.P.el.clientWidth, H = this.P.el.clientHeight, u = A.urz, tel = u === 'telefon', pion = H > w, jest = a && a.karta.classList.contains('an-jest'), dol = jest && (tel || pion), hk = jest ? a.karta.offsetHeight + 8 : 0, g = tel ? 70 : 84; return { urz: u, w, h: H, pion, karta: jest ? (dol ? 'dol' : 'bok') : null, wolne: { x: 0, y: g, w: w - (jest && !dol ? 336 : 0), h: H - g - (dol ? hk : tel ? 74 : 16) } }; }
+  klasy(e) { const A = this.P.A, u = A.urz; for (const [k, t] of [['an-tel', u === 'telefon'], ['an-tab', u === 'tablet'], ['an-komp', u === 'komputer'], ['an-pion', this.P.el.clientHeight > this.P.el.clientWidth]]) e.classList.toggle(k, t); }
+  /** otwiera schemat; skad: 'postac' | 'spis' | 'schemat' – dokąd wrócić */
+  async otworz(id, wybrana, skad = 'postac') {
+    const s = this.spis.find(x => x.id === id), P = this.P; if (!s || this.trwa) return false; this.trwa = true; let S; try { S = await this.podsystem(); } catch (e) { this.trwa = false; P.blad(e); return false; }
+    const stary = this.akt, el = h('section', { class: 'an-warstwa an-kartka', role: 'region', 'aria-label': 'Schemat: ' + s.tytul }), poj = h('div', { class: 'an-schemat' }), karta = h('aside', { class: 'an-karta an-mleko', 'aria-live': 'polite' }), gora = h('header', { class: 'an-gora' }), kciuk = h('div', { class: 'an-pod-kciuk an-prawe' }); el.append(poj, gora, kciuk, karta); const a = this.akt = { s, el, poj, karta, gora, kciuk, guziki: [], wybrana: wybrana || null, tytul: s.tytul, la: s.la, wroc: stary ? [...stary.wroc, { id: stary.s.id, wybrana: stary.wybrana }] : [], skad: stary ? stary.skad : skad }; this.klasy(el); this.klasy(poj); this.rysGore(); P.el.append(el);
+    try { a.x = await S.otworz(poj, { id, wybrana: a.wybrana, str: P.A.wyb ? P.A.wyb.str : 'L', motyw: P.A.mot, ekran: this.ekran(), ruch: !P.A.bez, baza: this.baza, wersja: P.o.wersja || '', P: this.polecenia(a) }); } catch (e) { this.trwa = false; el.remove(); this.akt = stary; P.blad(e); return false; }
+    this.trwa = false; if (this.akt !== a) return false; el.getBoundingClientRect(); el.classList.add('an-jest'); if (a.wybrana) this.kartaStruktury(a, a.wybrana); setTimeout(() => { if (stary) this.usun(stary); if (this.akt === a) P.A.uspij(true); }, P.A.bez ? 0 : 340); P.zdarzenie('schemat', id); return true;
+  }
+  /** polecenia powłoki dla schematu (umowa, p. 4) */
+  polecenia(a) {
+    const P = this.P, T = this; return {
+      wybrano: (id, dod) => { a.wybrana = id || null; if (!id) return T.chowaj(a); T.kartaStruktury(a, id, dod); }, karta: d => { if (!d) return T.chowaj(a); a.wybrana = null; T.karta(a, d); }, przyciski: L => { a.guziki = (L || []).slice(0, 2); T.rysGore(); }, tytul: t => { Object.assign(a, t); T.rysGore(); },
+      naPostaci: id => T.naPostaci(id || a.wybrana), schemat: (id, w) => T.otworz(id, w, 'schemat'), zamknij: () => T.zamknij(), struktura: id => P.struktura(id), jestNaPostaci: id => P.jestNaPostaci(id), blad: e => P.blad(e), ui: { h, ik, ZNAK, guzik },
+    };
+  }
+  rysGore() {
+    const a = this.akt, P = this.P; if (!a) return; const tel = P.A.urz === 'telefon', g = a.guziki.map(b => guzik(b.ikona, b.napis, b.na, { 'aria-pressed': b.wcisniety == null ? null : String(!!b.wcisniety), 'data-id': b.id })), post = guzik('postac', 'Na postaci', () => this.naPostaci(a.wybrana)), jest = a.wybrana ? P.jestNaPostaci(a.wybrana) : (a.s.okolice || []).some(o => P.maOkolice(o)) || (a.s.temat || []).some(t => P.jestNaPostaci(t));
+    a.gora.replaceChildren(guzik('wroc', '', () => P.cofnij(), { 'aria-label': 'Wróć' }), h('div', { class: 'an-tytul' }, h('h2', { class: a.tytul.length > 16 ? 'an-dlugi' : null }, a.tytul), a.la && h('p', { lang: 'la' }, a.la)), ...(tel ? [] : [h('div', { class: 'an-prawe' }, g, jest && post)])); a.kciuk.replaceChildren(...(tel ? [...g, jest ? post : ''] : []));
+  }
+  async kartaStruktury(a, id, dod) { const d = (await this.P.opis(id)) || (dod && dod.tytul ? { wiersze: [] } : null); if (this.akt !== a || a.wybrana !== id) return; if (!d) return this.chowaj(a); if (dod) { if (dod.opis) d.opis = dod.opis; if (dod.tytul) d.tytul = dod.tytul; if (dod.wiersze) { const juz = new Set(dod.wiersze.map(w => w.tytul)); d.wiersze = [...dod.wiersze, ...d.wiersze.filter(w => !juz.has(w.tytul))]; } } for (const w of d.wiersze) delete w.na; this.karta(a, d, id); }
+  karta(a, d, id) { const P = this.P; rysujKarte(a.karta, { wiersze: [], ...d }, { zamknij: () => { this.chowaj(a); a.x && a.x.wybierz(null); }, dalej: k => this.dalej(a, k), przyciski: id && P.jestNaPostaci(id) ? [h('button', { type: 'button', class: 'an-przejscie', onclick: () => this.naPostaci(id) }, ik('postac'), 'Pokaż na postaci')] : [] }); a.karta.classList.add('an-jest'); a.el.classList.add('an-z-karta'); this.rysGore(); a.x && a.x.rozmiar(this.ekran()); }
+  chowaj(a) { a.wybrana = null; a.karta.classList.remove('an-jest'); a.el.classList.remove('an-z-karta'); this.rysGore(); a.x && a.x.rozmiar(this.ekran()); }
+  /** odsyłacz z karty: na tym samym rysunku, a gdy go tam nie ma – na schemacie, który go ma, albo na postaci */
+  dalej(a, id) { if (a.x && a.x.wybierz(id) !== false) { a.wybrana = id; this.kartaStruktury(a, id); return; } const s = this.dla(id); if (s && s.id !== a.s.id) this.otworz(s.id, id, 'schemat'); else if (this.P.jestNaPostaci(id)) this.naPostaci(id); else { a.wybrana = id; this.kartaStruktury(a, id); } }
+  naPostaci(id) { const P = this.P, s = this.akt && this.akt.s; if (id && P.jestNaPostaci(id)) { P.pokazNaPostaci(id); this.zamknij(true); return; } const ok = s && (s.okolice || []).find(o => P.maOkolice(o)); this.zamknij(true); if (ok) { P.A.wybierz(null); P.A.lec(ok, 0); } else if (s) { const t = (s.temat || []).find(t => P.jestNaPostaci(t)); if (t) P.pokazNaPostaci(t); } }
+  /** „Wróć”: najpierw to, co schemat sam potrafi cofnąć, potem zaznaczenie, potem poprzedni schemat, na końcu postać albo spis */
+  cofnij() { const a = this.akt; if (!a) return false; if (a.x && a.x.cofnij && a.x.cofnij()) return true; if (a.karta.classList.contains('an-jest')) { a.x && a.x.wybierz(null); this.chowaj(a); return true; } const p = a.wroc[a.wroc.length - 1]; if (p) { const w = a.wroc.slice(0, -1); this.akt = null; this.otworz(p.id, p.wybrana, a.skad).then(() => { if (this.akt) this.akt.wroc = w; this.usun(a); }); return true; } this.zamknij(); return true; }
+  zamknij(naPostac) { const a = this.akt; if (!a) return; this.akt = null; if (a.skad !== 'spis' || naPostac) { this.zamknijSpis(); this.P.A.uspij(false); } a.el.classList.remove('an-jest'); setTimeout(() => this.usun(a), this.P.A.bez ? 0 : 330); this.P.zdarzenie('schemat', null); this.P.rys(); }
+  usun(a) { try { a.x && a.x.zwolnij && a.x.zwolnij(); } catch (e) { this.P.blad(e, true); } a.el.remove(); }
+  rozmiar() { const a = this.akt; if (a) { this.klasy(a.el); this.klasy(a.poj); this.rysGore(); a.x && a.x.rozmiar(this.ekran()); } if (this.ekranSpisu) this.klasy(this.ekranSpisu); }
+
+  /** spis schematów z miniaturami prawdziwych rysunków; okol – tylko z jednej okolicy */
+  async spisEkran(okol) {
+    const P = this.P, L = okol ? this.okolicy(okol) : this.wTrybie(); if (!L.length) return; if (this.ekranSpisu) this.ekranSpisu.remove(); const G = new Map(); for (const s of L) (G.get(s.grupa) || G.set(s.grupa, []).get(s.grupa)).push(s); const mini = [], kafel = s => { const m = h('span', { class: 'an-mini-r' }); mini.push([s, m]); return h('button', { type: 'button', class: 'an-mini an-mleko', onclick: () => this.otworz(s.id, null, 'spis') }, m, h('b', {}, s.tytul), s.la && h('i', { lang: 'la' }, s.la)); };
+    const q = okol && P.A.D.spis.okolice[okol], el = this.ekranSpisu = h('section', { class: 'an-warstwa an-kartka', role: 'region', 'aria-label': 'Schematy' }, h('div', { class: 'an-spis-kol' }, [...G].map(([g, T]) => [h('h3', {}, g), h('div', { class: 'an-spis-rz' }, T.map(kafel))])), h('header', { class: 'an-gora' }, guzik('wroc', '', () => P.cofnij(), { 'aria-label': 'Wróć' }), h('div', { class: 'an-tytul' }, h('h2', {}, 'Schematy'), q && h('p', { class: 'an-pol' }, q.n.split(' – ')[0])))); this.klasy(el); P.el.append(el); el.getBoundingClientRect(); el.classList.add('an-jest'); setTimeout(() => this.ekranSpisu === el && P.A.uspij(true), 340);
+    let S; try { S = await this.podsystem(); } catch (e) { P.blad(e); return; } if (!S.miniatura) return; const ob = new IntersectionObserver(W => { for (const w of W) if (w.isIntersecting) { ob.unobserve(w.target); const [s, m] = mini.find(x => x[1] === w.target); Promise.resolve(S.miniatura(s.id, m)).catch(e => P.blad(e, true)); } }, { root: el.querySelector('.an-spis-kol'), rootMargin: '300px' }); for (const [, m] of mini) ob.observe(m);
+  }
+  zamknijSpis() { const e = this.ekranSpisu; if (!e) return false; this.ekranSpisu = null; this.P.A.uspij(false); e.classList.remove('an-jest'); setTimeout(() => e.remove(), this.P.A.bez ? 0 : 330); return true; }
+  zwolnij() { if (this.akt) this.usun(this.akt); if (this.ekranSpisu) this.ekranSpisu.remove(); }
+}
+export { opisStruktury, opisZRejestru };

@@ -9,7 +9,8 @@
   python3 narzedzia/punkt.py nerw nerw-posrodkowy          # oś gotowego nerwu: ułamek długości, punkt, promień
   python3 narzedzia/punkt.py szczelina ledzwiowy-wiekszy biodrowy 80,-100,880   # punkt między dwiema bryłami, najbliższy podanemu
   python3 narzedzia/punkt.py zbuduj                        # przelicza dane/nerwy/punkty.json z reguł na końcu tego pliku
-Współrzędne w mm: x+ = lewa strona ciała, y− = przód, z = góra. Punkty orientacyjne są po lewej stronie."""
+Współrzędne w mm: x+ = lewa strona ciała, y− = przód, z = góra. Punkty orientacyjne są po lewej stronie.
+--okolica oczodol: uwzględnia Twoje, jeszcze niescalone nerwy tej okolicy."""
 import json, re, sys
 from pathlib import Path
 import numpy as np
@@ -17,13 +18,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cialo as C
 from cialo import bryla, siatka, spis, dlugosci, na_osi, ATLAS
 
-PLIK = ATLAS/'dane/nerwy/punkty.json'
+PLIK = ATLAS/'dane/nerwy/punkty.json'; OKOLICA = None
+if '--okolica' in sys.argv: i = sys.argv.index('--okolica'); OKOLICA = sys.argv[i+1].removeprefix('o-').replace('-', '_'); del sys.argv[i:i+2]
 f3 = lambda p: '('+', '.join(f'{v:.1f}' for v in p)+')'
 
 
 def wszystkie_nerwy():
-    for f in sorted((ATLAS/'dane/nerwy/gotowe').glob('*.json')):
-        for q in json.loads(f.read_text())['struktury']: yield f.stem, q
+    from nerwy import katalog_autora, pliki_gotowe
+    for n, f in pliki_gotowe(katalog_autora(OKOLICA) if OKOLICA else None).items():
+        for q in json.loads(f.read_text())['struktury']: yield n, q
 
 
 def najblizej(p, ile=9, zasieg=25.):

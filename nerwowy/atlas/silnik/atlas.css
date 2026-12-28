@@ -1,17 +1,4 @@
-/* Podstawa: płótno i napisy. Wygląd przycisków i kart jest w panel.css. Barwy napisów ustawia wyglad.js (zmienne --an-n-…). */
-.an { position: relative; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; cursor: grab; contain: strict; }
-.an.ciagnie, .an.ciagnie * { cursor: grabbing; }
-.an.an-nad { cursor: pointer; }
-.an-plotno { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.an-napisy { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.an-n {
-  position: absolute; left: 0; top: 0; box-sizing: border-box; max-width: var(--an-n-szer); padding: 3px 5px; margin: 0; border: 0; border-radius: 8px; background: none; pointer-events: auto; cursor: pointer; opacity: 0; will-change: transform, opacity; text-align: left; white-space: normal; text-wrap: balance;
-  font: 500 var(--an-n-rozmiar)/1.2 var(--an-kroj, "Atkinson Hyperlegible Next", system-ui, sans-serif); color: var(--an-n-barwa); text-shadow: 0 0 2px var(--an-n-halo), 0 0 4px var(--an-n-halo), 0 0 8px var(--an-n-halo), 0 0 12px var(--an-n-halo); touch-action: none;
-}
-/* kolumna po lewej: tekst dosunięty do odnośnika */
-.an-n.an-lewy { text-align: right; }
-.an-n::after { content: ""; position: absolute; inset: -9px -8px; }                       /* pole dotyku większe niż napis */
-.an-n.an-dal { color: var(--an-n-podpis); }
-.an-n.an-wyb { color: var(--an-n-wybrany); background: var(--an-n-wybrany-tlo); font-weight: 650; text-shadow: none; padding: 4px 9px; box-shadow: 0 2px 10px #2a1a4722; }
-.an-n:focus-visible { outline: 2px solid var(--an-n-wybrany); outline-offset: 2px; }
-.an-n.an-cala:not(.an-wyb) { font: 520 var(--an-n-cala)/1.15 var(--an-n-kroj); }
+/* Podstawa atlasu: płótno i miejsce na napisy. Przyciski, karta i napisy: powloka/powloka.css; barwy i kroje: powloka/zmienne.css. */
+.an { position: relative; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: grab; contain: strict; }
+.an.ciagnie, .an.ciagnie .an-napisy * { cursor: grabbing; } .an.an-nad { cursor: pointer; } .an > .an-gora, .an > .an-karta, .an > .an-gleb, .an > .an-warstwa, .an > .an-pusto { cursor: auto; }
+.an-plotno { position: absolute; inset: 0; width: 100%; height: 100%; display: block; } .an-napisy { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 3; }

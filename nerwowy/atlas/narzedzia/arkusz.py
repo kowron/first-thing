@@ -11,7 +11,9 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rysunek import Widok
 from podglad import barwa, dodaj_bryly
+import kontrola
 from kontrola import klucz, okolice, sprawdz
+from nerwy import katalog_autora
 from cialo import dlugosci
 
 
@@ -23,7 +25,7 @@ def kroj(w, gruby=False):
 
 def main():
     A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('okolica'); A.add_argument('-o', default=None); A.add_argument('--bryly', default='kosc'); A.add_argument('--az', default='0,90,180,-60'); A.add_argument('--px', type=int, default=640); a = A.parse_args()
-    W = okolice(); D = W[a.okolica]; S = [q for q in D['struktury'] if q['krzywe'] or q.get('p')]; B, U, _, br = sprawdz(a.okolica, W); zle = {x.split(':')[0].split(' (')[0] for x in B}; uw = {x.split(':')[0].split(' (')[0] for x in U}
+    a.okolica = a.okolica.removeprefix('o-').replace('-', '_'); kontrola.KAT = katalog_autora(a.okolica); W = okolice(); D = W[a.okolica]; S = [q for q in D['struktury'] if q['krzywe'] or q.get('p')]; B, U, _, br = sprawdz(a.okolica, W); zle = {x.split(':')[0].split(' (')[0] for x in B}; uw = {x.split(':')[0].split(' (')[0] for x in U}
     P = np.concatenate([np.array(c['os']) for q in S for c in q['krzywe'] if c.get('strona', q['strona']) != 'P']+[np.zeros((0, 3))]); lo, hi = np.percentile(P, .5, axis=0)-12, np.percentile(P, 99.5, axis=0)+12; c = (lo+hi)/2; sz = max(hi[0]-lo[0], hi[1]-lo[1])*1.12; wy = (hi[2]-lo[2])*1.06; px = a.px; V = []
     for az in a.az.split(','):
         w = Widok(float(az), 0, c, max(sz, wy*.55), max(wy, sz*.8), px); dodaj_bryly(w, a.bryly)

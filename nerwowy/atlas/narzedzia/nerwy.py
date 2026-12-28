@@ -10,15 +10,27 @@
 Wszystko w milimetrach, lewa strona ciała (x+ = lewa, y− = przód, z = góra); prawa powstaje z odbicia.
 Punkty p to miejsca, przez które nerw przechodzi (4–12 wystarcza); między nimi idzie gładka krzywa. Funkcje niżej zwracają punkty zaczepione o model.
 """
-import json, re, sys, unicodedata, functools
+import json, os, re, sys, unicodedata, functools
 from pathlib import Path
 import numpy as np
 from scipy.spatial import cKDTree
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cialo as C
-from cialo import bryla, siatka, os_naczynia, na_osi, dlugosci, ATLAS, ROB
+from cialo import bryla, siatka, os_naczynia, na_osi, dlugosci, ATLAS, ROB, SCRATCH
 
 DANE = ATLAS/'dane/nerwy'; GOTOWE = DANE/'gotowe'; NERWOWY = ATLAS.parent
+# WSPÓLNE wyniki (GOTOWE) przebudowuje tylko osoba scalająca partię (zbuduj.py scal). Autor okolicy buduje u siebie: MOJE/<okolica>/ – tam trafiają wyniki jego pliku, a wszystko inne czyta ze wspólnych.
+MOJE = SCRATCH/'nerw/atlas/okolice'
+def katalog_autora(okolica): return Path(os.environ['ATLAS_WYJSCIE']) if os.environ.get('ATLAS_WYJSCIE') else MOJE/okolica
+def pliki_gotowe(kat=None):
+    """okolica → plik .json z gotowymi osiami: wspólne, a na nich nowsze własne z katalogu autora kat"""
+    W = {f.stem: f for f in sorted(GOTOWE.glob('*.json'))}
+    for f in sorted((Path(kat)/'gotowe').glob('*.json')) if kat else []:
+        if f.stem not in W or f.stat().st_mtime >= W[f.stem].stat().st_mtime: W[f.stem] = f
+    return dict(sorted(W.items()))
+def zapisz_plik(f, tresc):
+    """zapis w całości albo wcale: kto właśnie czyta ten plik, nie trafi na połowę"""
+    t = f.with_name(f'.{f.name}.{os.getpid()}'); (t.write_bytes if isinstance(tresc, bytes) else t.write_text)(tresc); os.replace(t, f)
 
 
 # ——— nazwy ———
@@ -189,16 +201,16 @@ class Struktura(dict): pass
 
 class Okolica:
     def __init__(s, plik, nazwa, widok=None, scena=None, tlo=None):
-        """plik – nazwa pliku bez .py (= identyfikator okolicy z dane/sceny_*.json bez „o-”, z podkreśleniami) · widok – kamera okolicy: dict(cel=(x, y, z), szer=mm, wys=mm, az=stopnie (0 przód, 90 lewa strona ciała), el=stopnie (+ z góry), poziom=3 – gdy od razu mają być widoczne także struktury poziomu 3, np. w ręce) · tlo – tło po wejściu, tylko to, co inne niż zwykle, np. dict(kosc='duch', miesien='brak'); wartości: 'pelny', 'duch', 'brak'"""
-        s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s._obce = None; s.pola = {}; s.B = {}; s.widok = {**widok, **({'tlo': tlo} if tlo else {})} if widok else None; s.scena = scena or 'o-'+plik.replace('_', '-')
+        """plik – nazwa pliku bez .py (= identyfikator okolicy z dane/sceny_*.json bez „o-”, z podkreśleniami) · widok – kamera okolicy: dict(cel=(x, y, z), szer=mm, wys=mm, az=stopnie (0 przód, 90 lewa strona ciała), el=stopnie (+ z góry), poziom=3 – gdy od razu mają być widoczne także struktury poziomu 3, np. w ręce, strona=1/-1/0 – gdzie stoją napisy, tel=/pion= – poprawki na telefon i ekran pionowy) · tlo – co z ciała widać inaczej niż zwykle, np. dict(klatka=.22, miesien='brak'): 'pelny', liczba 0–1 (szkło), 'brak'. Pozostałe pola: BRIEF_OKOLICA.md"""
+        s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s.kat = None if os.environ.get('ATLAS_SCALANIE') else katalog_autora(plik); s._obce = None; s.pola = {}; s.B = {}; s.widok = {**widok, **({'tlo': tlo} if tlo else {})} if widok else None; s.scena = scena or 'o-'+plik.replace('_', '-')
     # rodzice: najpierw w tej okolicy, potem w gotowych plikach pozostałych
     def _znajdz(s, id, cz=None):
         L = [q for q in s.S if q['id'] == id and (cz is None or q.get('cz') == cz)]
         if L: return L[0]
         if s._obce is None:
             s._obce = {}
-            for f in sorted(GOTOWE.glob('*.json')):
-                if f.stem != s.plik:
+            for n, f in pliki_gotowe(s.kat).items():
+                if n != s.plik:
                     for q in json.loads(f.read_text())['struktury']: s._obce.setdefault((q['id'], q.get('cz')), q)
         return s._obce.get((id, cz)) or next((q for k, q in s._obce.items() if k[0] == id and cz is None), None)
     def krzywa_(s, id, cz=None, k=0, str_='L'):
@@ -291,11 +303,11 @@ class Okolica:
         """obszar unerwienia skóry, malowany po wyborze nerwu (nerw wskazuje go przez skora=[nazwa]). kreski: [(początek, koniec, promień mm), …] – „pociągnięcia pędzla” blisko skóry, lewa strona;
         obok: nazwy sąsiednich pól – granica biegnie w połowie między nimi, więc pola nie zachodzą na siebie"""
         s.pola[nazwa] = dict(k=[[round(float(v), 1) for v in (*a, *b, r)] for a, b, r in kreski], obok=list(obok), **({'s': s_} if s_ else {}), **({'opis': opis} if opis else {}))
-    def bryla(s, pl, v, t, mat='mozg', strona='S', poziom=2, blad=0., id=None, la=None, s_=None, **kw):
-        """struktura z własną bryłą (jądro, zwój o nieregularnym kształcie, przewód…): v – wierzchołki n×3 w mm, t – trójkąty (zwrócone na zewnątrz), mat – materiał z wyglad.js (mozg, rdzen, oko, narzad, kosc, chrzastka, miesien, naczynie, zyla),
+    def bryla(s, pl, v, t, mat='mozg', strona='S', poziom=2, blad=0., id=None, la=None, s_=None, barwa=None, **kw):
+        """struktura z własną bryłą (jądro, zwój o nieregularnym kształcie, przewód…): v – wierzchołki n×3 w mm, t – trójkąty (zwrócone na zewnątrz), mat – materiał z wyglad.js (mozg, rdzen, jadro – emalia, wlokna – złoto z prążkami, plyn, opona, oko, narzad, kosc, chrzastka, miesien, naczynie, zyla), barwa – własny odcień '#RRGGBB' (np. jądro: WIZJA, p. 2),
         strona 'L+P' – podana lewa, prawa powstaje z odbicia; blad – o ile mm wolno uprościć siatkę. Trzeba, żeby siatka była zamknięta i bez śmieci (sprawdza kontrola.py)."""
         wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl); s.B[i] = dict(v=np.asarray(v, 'f4'), t=np.asarray(t, 'u4'), mat=mat, strona=strona, blad=blad, n=pl)
-        q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[i], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
+        q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[i], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'barwa': barwa} if barwa else {}), **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
     def gotowa(s, pl, bryly, strona='L+P', poziom=2, id=None, la=None, s_=None, **kw):
         """nazwa dla brył, które już są w modelu ciała (części mózgowia, kość, mięsień): dzięki temu można je podpisać i wybrać. bryly – identyfikatory z „punkt.py szukaj”; same bryły pokazuje ich warstwa (pole tlo okolicy)"""
         from cialo import spis
@@ -306,12 +318,12 @@ class Okolica:
         """miejsce bez własnej bryły (otwór, kanał, trójkąt, przestrzeń): podpis z kropką w punkcie p, prom – wielkość kółka w mm"""
         wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); q = Struktura(id=id or slug(pl), pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj='miejsce', poziom=poziom, strona=strona, p=[round(float(v), 1) for v in p], prom=prom, od=[dict(id=slug(od))] if od else [], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: v for k, v in kw.items() if v is not None}); s.S.append(q); return q
     def zapisz(s, druk=True):
-        GOTOWE.mkdir(parents=True, exist_ok=True); f = GOTOWE/f'{s.plik}.json'
-        f.write_text('{"okolica":%s,"nazwa":%s,"widok":%s,"pola":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(s.widok), json.dumps(s.pola, ensure_ascii=False), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
-        g = GOTOWE/f'{s.plik}.npz'; g.unlink(missing_ok=True)
-        if s.B: np.savez_compressed(g, opis=json.dumps({i: {k: w for k, w in b.items() if k not in 'vt'} for i, b in s.B.items()}, ensure_ascii=False), **{f'{i}|{k}': b[k] for i, b in s.B.items() for k in 'vt'})
+        import io; do = s.kat/'gotowe' if s.kat else GOTOWE; do.mkdir(parents=True, exist_ok=True); f, g = do/f'{s.plik}.json', do/f'{s.plik}.npz'
+        if s.B: b = io.BytesIO(); np.savez_compressed(b, opis=json.dumps({i: {k: w for k, w in b_.items() if k not in 'vt'} for i, b_ in s.B.items()}, ensure_ascii=False), **{f'{i}|{k}': b_[k] for i, b_ in s.B.items() for k in 'vt'}); zapisz_plik(g, b.getvalue())
+        else: g.unlink(missing_ok=True)
+        zapisz_plik(f, '{"okolica":%s,"nazwa":%s,"widok":%s,"pola":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(s.widok, ensure_ascii=False), json.dumps(s.pola, ensure_ascii=False), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
         if druk:
-            print(f"{s.plik}: {len(s.S)} struktur, {sum(len(q['krzywe']) for q in s.S)} krzywych → {f.relative_to(ATLAS)}")
+            print(f"{s.plik}: {len(s.S)} struktur, {sum(len(q['krzywe']) for q in s.S)} krzywych → {f}")
             for u in s.uw: print('  UWAGA', u)
         return f
 

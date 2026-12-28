@@ -1,20 +1,27 @@
 #!/usr/bin/env python3
-"""Składa dane atlasu w paczki, które czyta przeglądarka.
+"""Składa dane atlasu w paczki, które czyta przeglądarka, i całą próbną stronę.
 
-  python3 narzedzia/zbuduj.py nerwy          # dane/nerwy/gotowe/*.json → paczki nerwów i spis (parę sekund)
-  python3 narzedzia/zbuduj.py bryly [nazwa]  # bryły ciała → paczki (parę sekund; tylko po zmianie podziału brył)
-  python3 narzedzia/zbuduj.py strona         # silnik + paczki + próbna strona w katalogu roboczym proba/
-  python3 narzedzia/zbuduj.py wszystko       # okolice (*.py) → nerwy → strona
-  python3 narzedzia/zbuduj.py proba KATALOG  # to samo co nerwy + strona, ale w całości we własnym katalogu: niczego w repozytorium nie zmienia (dla autorów okolic pracujących równolegle)
+AUTOR OKOLICY (pracuje u siebie, niczego wspólnego nie zmienia):
+  python3 narzedzia/zbuduj.py okolica oczodol                  # jego plik + kontrola + strona do obejrzenia w S/nerw/atlas/okolice/oczodol/ (S – katalog roboczy)
+  python3 narzedzia/zbuduj.py okolica oczodol --wyjscie KATALOG --z twarz_gleboka      # własny katalog; --z: razem z niescaloną jeszcze okolicą sąsiada
+
+SCALAJĄCY PARTIĘ (tylko jedna osoba naraz; puszczać w tle z dziennikiem):
+  python3 narzedzia/zbuduj.py scal                             # wszystkie okolice → paczki → strona → kontrola każdej okolicy → tabela: waga, trójkąty, polecenia rysowania
+
+WYGLĄD, KOD, SCHEMATY:
+  python3 narzedzia/zbuduj.py strona [--do KATALOG] [--schematy KATALOG]    # silnik i powłoka + gotowe paczki + schematy → strona (3 s); bez --do: wspólna próbna strona
+  python3 narzedzia/zbuduj.py nerwy        # wspólne osie → paczki nerwów i spis        python3 narzedzia/zbuduj.py bryly [nazwa]  # bryły ciała → paczki (tylko po zmianie podziału brył)
 """
-import base64, gzip, hashlib, json, shutil, struct, subprocess, sys
+import argparse, base64, gzip, hashlib, json, os, re, shutil, struct, subprocess, sys, time
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cialo import ATLAS, REPO, ROB, SCRATCH, dlugosci, na_osi
-from nerwy import GOTOWE, DANE, skrot, odbicie
+from nerwy import GOTOWE, DANE, MOJE, lacina, odbicie, pliki_gotowe, skrot, slug, zapisz_plik
 
-PACZKI = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'; WYJSCIE = ATLAS/'silnik/wyjscie'
+PACZKI = WSPOLNE = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'; WYJSCIE = ATLAS/'silnik/wyjscie'
+KAT = None                                                                 # katalog autora okolicy; None = wspólne wyniki
+def gotowe(): return pliki_gotowe(KAT)
 KROK, KROK_R = .05, .04                                                    # zapis: mm na jednostkę (oś, promień) – tak samo w silnik/src/dane.js
 
 
@@ -51,7 +58,7 @@ class C:                                                                   # odc
 def zloz(druk=True):
     """wszystkie okolice → odcinki z ustalonymi połączeniami"""
     S, L, uw = [], [], []; ix = {}; RJ = rejestr()
-    for f in sorted(GOTOWE.glob('*.json')):
+    for f in gotowe().values():
         d = json.loads(f.read_text())
         for q in d['struktury']:
             wr = RJ.get(q['id'], {}); q['plik'] = f.stem; q['okolica'] = q.get('okolica') or (d['okolica'] if q['id'] == 'galaz-brzuszna-nerwu-rdzeniowego' else wr.get('okolica') or d['okolica']); q['poziom'] = wr.get('poziom', q['poziom']) if not q.get('poziom_wlasny') else q['poziom']; k = q['id']+(f"#{q['cz']}" if q.get('cz') is not None else '')
@@ -181,14 +188,30 @@ def zbior(ok):
     return ZBIOR.get(ok) or sceny().get(ok, {}).get('rejestr') or ok.replace('_', '-').removeprefix('o-')
 
 
-POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb')
+POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'mies', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb', 'karta')
+# rejestry, które należą do trybu „Zmysły”; reszta to „Układ nerwowy”
+ZMYSLY = {'oko', 'ucho', 'smak-wech', 'skora'}
+def miesnie_z_bochenka():
+    """nerw → mięśnie według Bochenka (pole `miesnie` w scenach; przy kilku scenach najdłuższy spis)"""
+    if not hasattr(miesnie_z_bochenka, 'w'):
+        W = miesnie_z_bochenka.w = {}
+        for f in sorted((ATLAS/'dane').glob('sceny_*.json')):
+            for v in json.loads(f.read_text()).values():
+                for q in v if isinstance(v, list) else []:
+                    for k, L in (q.get('miesnie') or {}).items() if isinstance(q, dict) and isinstance(q.get('miesnie'), dict) else []:
+                        if isinstance(L, list) and len(L) > len(W.get(k, [])): W[k] = L
+    return miesnie_z_bochenka.w
+def inne(id):
+    """inne nazwy tej samej struktury z rejestru – do szukania"""
+    q = rejestr().get(id) or {}; return [x for x in [*(q.get('inne_pl') or []), *(q.get('inne_la') or [])] if isinstance(x, str)]
 def skr_rej(q): return None if q.get('nazwa') else (rejestr().get(q['id']) or {}).get('skr')                       # krótki napis na scenę podany w rejestrze
-def opis(q): d = {k: q[k] for k in POLA if q.get(k) not in (None, [], '')}; d.setdefault('skr', skr_rej(q) or skrot(q.get('nazwa') or q['pl'])); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; return d
+def opis(q):
+    q.setdefault('mies', miesnie_z_bochenka().get(q['id'])); d = {k: q[k] for k in POLA if q.get(k) not in (None, [], '')}; d.setdefault('skr', skr_rej(q) or skrot(q.get('nazwa') or q['pl'])); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; return d
 
 
 def zapisz(nazwa, meta, dane=b''):
     PACZKI.mkdir(parents=True, exist_ok=True); b = base64.b64encode(gzip.compress(dane, 9, mtime=0)).decode() if dane else ''; zr = meta.get('zr'); gl = f"/* {zrodla()[zr]['n']} · {zrodla()[zr]['lic']} */\n" if zr and zr != 'wlasne' else ''
-    t = gl+'(self.ATLAS_P=self.ATLAS_P||[]).push(["%s",%s,"%s"]);\n' % (nazwa, json.dumps(meta, ensure_ascii=False, separators=(',', ':')), b); (PACZKI/f'{nazwa}.js').write_text(t); return len(gzip.compress(t.encode(), 9))
+    t = gl+'(self.ATLAS_P=self.ATLAS_P||[]).push(["%s",%s,"%s"]);\n' % (nazwa, json.dumps(meta, ensure_ascii=False, separators=(',', ':')), b); zapisz_plik(PACZKI/f'{nazwa}.js', t); return len(gzip.compress(t.encode(), 9))
 
 
 def nr_dla(o, p):
@@ -203,13 +226,23 @@ def prawy(o):
 
 
 def kolejnosc():
+    """kolejność budowania: kolejnosc.txt, a nowe pliki na końcu (sama się poprawia: okolica, której zabrakło rodzica, buduje się jeszcze raz po reszcie)"""
     k = [w.strip() for w in (DANE/'kolejnosc.txt').read_text().splitlines() if w.strip() and w[0] != '#']; return [f for f in k if (DANE/f'{f}.py').exists()]+sorted(f.stem for f in DANE.glob('[a-z]*.py') if f.stem not in k)
-def okolice(od=None):
-    """buduje wszystkie okolice po kolei (z podaną: tylko ją i te, które stoją po niej)"""
-    K = kolejnosc(); K = K[K.index(od):] if od else K
-    for f in K:
-        r = subprocess.run([sys.executable, str(DANE/f'{f}.py')])
-        if r.returncode: raise SystemExit(f'okolica {f}: błąd')
+def okolice(K=None, srodowisko=None):
+    """buduje okolice z plików .py po kolei; zwraca {okolica: błąd} – w okolicy z błędem zostają poprzednie wyniki"""
+    zle, K = {}, list(K or kolejnosc())
+    for runda in range(3):
+        jeszcze = []
+        for f in K:
+            r = subprocess.run([sys.executable, str(DANE/f'{f}.py')], capture_output=True, text=True, env={**os.environ, **(srodowisko or {})}); zle.pop(f, None)
+            if r.returncode: zle[f] = (r.stderr.strip().splitlines() or ['?'])[-1]; jeszcze.append(f); continue
+            brak = [w for w in r.stdout.splitlines() if ': brak rodzica' in w or ': brak celu' in w]
+            if brak: jeszcze.append(f)
+            if runda == 0 or brak: print(r.stdout.rstrip(), flush=True)
+        if not jeszcze or len(jeszcze) == len(K): break
+        K = jeszcze
+    for f, b in zle.items(): print(f'  BŁĄD w pliku dane/nerwy/{f}.py: {b}  (zostają poprzednie wyniki)', flush=True)
+    return zle
 
 
 def nerwy():
@@ -231,10 +264,13 @@ def nerwy():
     for g, O in grupy.items():
         for o in O: gdzie.setdefault(o.si, set()).add(g)
     bry = json.loads((PACZKI/'bryly.json').read_text()) if (PACZKI/'bryly.json').exists() else {}; pacz.update(bry.get('paczki', {}))
-    st = []
+    st = []; RJ_ = rejestr(); juz = set()
     for i, q in enumerate(S):
+        if (RJ_.get(q['id']) or {}).get('rejestr') in ZMYSLY: q.setdefault('tryb', 'zmysly')
         d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skr_rej(q) or skrot(q.get('nazwa') or q['pl'])
-        if q.get('p'): d.update(strona='S' if q['strona'] == 'S' else 'LP', s=q.get('s'), **({'widok': q['widok']} if q.get('widok') else {}))
+        if (q.get('cz') is None or q['id'] not in juz) and (x := inne(q['id'])): d['inne'] = x
+        juz.add(q['id'])
+        if q.get('p') or q.get('bryly') and not q['odc']: d.update(strona='S' if q['strona'] == 'S' else 'LP', s=q.get('s'), **{k: q[k] for k in ('widok', 'karta', 'wlokna', 'mies') if q.get(k)})
         d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; g = sorted(gdzie.get(i, ())); d['pak'] = g[-1] if g else None; st.append(d)
     czyt = lambda n: json.loads((DANE/n).read_text()) if (DANE/n).exists() else {}
     RJ, SC = rejestr(), sceny(); mam = {}
@@ -252,20 +288,26 @@ def nerwy():
         if gl < 8:
             for c in q.get('czesci') or dz.get(i, []): W |= czesci(c, gl+1)
         return W
-    gr = [dict(id=q['id'], pl=q['pl'], la=q.get('la'), skr=q.get('skr') or skrot(q['pl']), poziom=q['poziom'], okolica=q.get('okolica'), s=q.get('strona'), cz=sorted(c)) for q in RJ.values() if q['id'] not in {s_['id'] for s_ in S} and q.get('gdzie') != 'schemat' and (q.get('grupa') or '+'+q['id'] in mam or q['id'] in mam or q['rodzaj'].startswith(('część', 'odcinek'))) and (c := czesci(q['id']))]
+    gr = [dict(id=q['id'], pl=q['pl'], la=q.get('la'), skr=q.get('skr') or skrot(q['pl']), poziom=q['poziom'], okolica=q.get('okolica'), s=q.get('strona'), cz=sorted(c), **({'inne': x} if (x := inne(q['id'])) else {}), **({'mies': m} if (m := miesnie_z_bochenka().get(q['id'])) else {})) for q in RJ.values() if q['id'] not in {s_['id'] for s_ in S} and q.get('gdzie') != 'schemat' and (q.get('grupa') or '+'+q['id'] in mam or q['id'] in mam or q['rodzaj'].startswith(('część', 'odcinek'))) and (c := czesci(q['id']))]
     # okolice: kamera z pliku okolicy albo z okolice.json, lista struktur i kolejność podpisów z dane/sceny_*.json
     ok = czyt('okolice.json'); skora = {}
-    for f in sorted(GOTOWE.glob('*.json')):
+    for f in gotowe().values():
         d = json.loads(f.read_text())
         if d.get('widok') and d['okolica'] not in ok: ok[d['okolica']] = d['widok']
         skora.update(d.get('pola') or {})
     for k, sc in SC.items():
         if k not in ok: continue
-        idx = sorted({i for s_ in sc.get('struktury', []) for i in mam.get(s_, [])} | {i for i, q in enumerate(S) if q['okolica'] == k}); ok[k] = {'n': sc['tytul'], **ok[k], 'st': idx, 'pod': [s_ for s_ in sc.get('podpisy', []) if s_ in mam or any(g_['id'] == s_ for g_ in gr)]}
+        idx = sorted({i for s_ in sc.get('struktury', []) for i in mam.get(s_, [])} | {i for i, q in enumerate(S) if q['okolica'] == k}); ok[k] = {'n': sc['tytul'], **ok[k], 'st': idx, 'pod': [s_ for s_ in sc.get('podpisy', []) if s_ in mam or any(g_['id'] == s_ for g_ in gr)], 'rej': sc['rejestr'], **({'tryb': 'zmysly'} if sc['rejestr'] in ZMYSLY else {}), **({'la': la_} if (la_ := lacina().get(sc['tytul'].split(' – ')[0].split(',')[0].lower(), (None,))[0] if ' – ' not in sc['tytul'] or ',' in sc['tytul'].split(' – ')[0] else lacina().get(sc['tytul'].split(' – ')[0].lower(), (None,))[0]) else {})}
+        # tylko tędy przechodzą i nie są w podpisach: w tej okolicy to porcelanowe nici w tle, nie temat
+        tlo_ = {x for s_ in sc.get('przechodzace', []) if s_ not in sc.get('podpisy', []) for x in mam.get(s_, [])} - {x for s_ in [*sc.get('wlasne', []), *sc.get('podpisy', [])] for x in [*mam.get(s_, []), *next((g_['cz'] for g_ in gr if g_['id'] == s_), [])]}; ok[k].update({'tl': sorted(tlo_)} if tlo_ and k != 'o-cala-postac' else {})
     for k, q in ok.items():                                                # okolica, w której prawie nic nie ma poziomu 1–2 (np. jądra wzgórza), pokazuje poziom 3 od razu
         if 'poziom' not in q and k != 'o-cala-postac' and sum(S[i]['poziom'] <= 2 for i in q.get('st', [])) < 4 and q.get('st'): q['poziom'] = 3
     ok = {**{k: ok[k] for k in SC if k in ok}, **ok}; import cialo as Z; uz = {m for q in S for m in q.get('miesnie') or []}; nb = {i: o['n'] for (i, s_), (p_, o) in Z.spis().items() if i in uz}
-    wej = [n for n, p in pacz.items() if p.get('wejscie')]; w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok']} for k, v in skora.items()}, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
+    wej = [n for n, p in pacz.items() if p.get('wejscie')]
+    def czyje(p):                                                              # nerw, którego jest pole skóry: najdrobniejszy z tych, które je wymieniają
+        L = [q for q in S if p in (q.get('skora') or [])]; q = min(L, key=lambda q: (len(q['skora']), -q['poziom']), default=None); return q and q['k']
+    barwy = {b: q['barwa'] for q in S if q.get('barwa') for b in q.get('bryly') or []}; zapisz('rejestr', dict(typ='rejestr', r={i: [q['pl'], q.get('la'), q.get('skr') or skrot(q['pl']), q.get('segmenty'), ', '.join(q.get('wlokna') or []) or None, q.get('strona'), q.get('rodzic'), inne(i) or None] for i, q in RJ.items()}))
+    w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw
 
 
@@ -322,33 +364,46 @@ def okol_kosci(i):
     return 'tulow'
 MOZG_Z = {'mozdzek', 'most', 'rdzen-przedluzony', 'srodmozgowie', 'plat-potyliczny', 'placik-ciemieniowy-gorny', 'wyspa'}
 KO = ('kosc', 'chrzastka')
+GRUPA_MAT = {'rdzen': 'rdzen', 'mozg': 'mozg', 'jadro': 'mozg', 'wlokna': 'mozg', 'plyn': 'mozg', 'opona': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}
 def wlasne():
-    """bryły z plików okolic (O.bryla → gotowe/<okolica>.npz): po jednej paczce na zbiór okolic; te z poziomem 1 trafiają do wejścia"""
-    f = PACZKI/'bryly.json'; J = json.loads(f.read_text()); P = J['paczki']; gr = {}
-    for x in GOTOWE.glob('*.npz'):
-        z = np.load(x, allow_pickle=False); op = json.loads(str(z['opis'])); d = json.loads((GOTOWE/f'{x.stem}.json').read_text()); po = {q['id']: q for q in d['struktury'] if q.get('bryly')}; RJ = rejestr()
-        for i, b in op.items():
-            v, t = z[f'{i}|v'].astype('f4'), z[f'{i}|t'].astype('u4'); a, bb, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]; fn = np.cross(bb-a, c-a); n = np.zeros_like(v); [np.add.at(n, t[:, k], fn) for k in range(3)]; n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]
-            s_, ile = np.zeros_like(v), np.zeros(len(v)); [(np.add.at(s_, t[:, k], v[t[:, (k+1) % 3]]), np.add.at(ile, t[:, k], 1)) for k in range(3)]; de = s_/np.maximum(ile, 1)[:, None]-v; wk = np.einsum('ij,ij->i', de, n)/np.maximum(np.linalg.norm(de, axis=1)+.35*np.median(np.linalg.norm(bb-a, axis=1)), 1e-6); ao = np.clip(1-1.1*np.clip(wk, 0, 1), .25, 1); A = np.stack([ao*255, np.full(len(v), 255), np.clip(128-wk*110, 0, 255)], 1).astype('u1')
-            lp = b['strona'] == 'L+P'; pz = RJ.get(i, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+zbior(ok_ if (ok_ := RJ.get(i, {}).get('okolica') or '').startswith('o-') else d['okolica']); g += '' if b.get('zr', 'wlasne') == 'wlasne' else '-'+b['zr']
-            e = dict(id=i, n=b['n'], la=po[i].get('la'), g={'rdzen': 'rdzen', 'mozg': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else 'S', l=-1.3 if lp else None, v=v, nn=n, t=t, A=A, wl=None, ok=(RJ.get(i, {}).get('okolica') if (RJ.get(i, {}).get('okolica') or '').startswith('o-') else d['okolica'])); gr.setdefault((g, b.get('zr', 'wlasne'), pz == 1), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
+    """bryły z plików okolic (O.bryla → gotowe/<okolica>.npz): po jednej paczce na zbiór okolic; te z poziomem 1 trafiają do wejścia. W katalogu autora przelicza się tylko paczki, w których są jego bryły – reszta jest kopią wspólnych"""
+    f = PACZKI/'bryly.json'; J = json.loads(f.read_text()); P = J['paczki']; RJ = rejestr(); O, gr = [], {}
+    for n, js in gotowe().items():                                          # najpierw same opisy: co do której paczki
+        x = js.with_suffix('.npz')
+        if not x.exists(): continue
+        z = np.load(x, allow_pickle=False); d = json.loads(js.read_text()); po = {q['id']: q for q in d['struktury'] if q.get('bryly')}
+        for i, b in json.loads(str(z['opis'])).items():
+            if i not in po: continue
+            ok = o if (o := RJ.get(i, {}).get('okolica') or '').startswith('o-') else d['okolica']; pz = RJ.get(i, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+zbior(ok); zr = b.get('zr', 'wlasne'); O.append((g+('' if zr == 'wlasne' else '-'+zr), zr, pz == 1, z, i, b, ok, po[i], KAT is not None and js.is_relative_to(KAT)))
+    licz = {g for g, *_, moje in O if moje or KAT is None}; zostaw = {}
+    if KAT is not None:                                                     # wspólne paczki, których autor nie rusza (rozpoznane po identyfikatorach brył)
+        ruszane = {i for g, zr, w, z, i, *_ in O if g in licz}; wsp = json.loads((WSPOLNE/'bryly.json').read_text())['paczki']; zostaw = {n: p for n, p in wsp.items() if n.startswith('bryly-') and not ruszane & set(p['id'])}
+    for g, zr, wej, z, i, b, ok, q, _ in O:
+        if g not in licz: continue
+        v, t = z[f'{i}|v'].astype('f4'), z[f'{i}|t'].astype('u4'); a, bb, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]; fn = np.cross(bb-a, c-a); n = np.zeros_like(v); [np.add.at(n, t[:, k], fn) for k in range(3)]; n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]
+        s_, ile = np.zeros_like(v), np.zeros(len(v)); [(np.add.at(s_, t[:, k], v[t[:, (k+1) % 3]]), np.add.at(ile, t[:, k], 1)) for k in range(3)]; de = s_/np.maximum(ile, 1)[:, None]-v; wk = np.einsum('ij,ij->i', de, n)/np.maximum(np.linalg.norm(de, axis=1)+.35*np.median(np.linalg.norm(bb-a, axis=1)), 1e-6); ao = np.clip(1-1.1*np.clip(wk, 0, 1), .25, 1); A = np.stack([ao*255, np.full(len(v), 255), np.clip(128-wk*110, 0, 255)], 1).astype('u1'); lp = b['strona'] == 'L+P'
+        e = dict(id=i, n=b['n'], la=q.get('la'), g=GRUPA_MAT.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else 'S', l=-1.3 if lp else None, v=v, nn=n, t=t, A=A, wl=None, ok=ok); gr.setdefault((g, zr, wej), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
     # duża paczka (np. całe kresomózgowie) dzieli się na okolice: najcięższe dostają własny plik, reszta zostaje razem
     for k in [k for k in gr if not k[2] and sum(len(e['t']) for e in gr[k]) > 60000]:
         g, zr, _ = k; wg = {}
         for e in gr.pop(k): wg.setdefault(e['ok'], []).append(e)
         for ok, L in wg.items(): gr.setdefault((g+'-'+ok.removeprefix('o-') if sum(len(e['t']) for e in L) > 15000 else g, zr, False), []).extend(L)
     for n in [n for n in P if n.startswith('bryly-')]: del P[n]; (PACZKI/f'{n}.js').unlink(missing_ok=True)
+    for n, p in zostaw.items(): P[n] = p; shutil.copy(WSPOLNE/f'{n}.js', PACZKI)
     for (g, zr, wej), L in gr.items():
         lus = all(e['l'] is not None for e in L); P[g] = koduj(g, L, dict(war=sorted({{'rdzen': 'mozg', 'chrzastka': 'kosc', 'zyla': 'naczynie'}.get(e['g'], e['g']) for e in L}), zr=zr, wlasne=1, **({'wejscie': 1} if wej else {'od': 1.5}), **({'lustro': 1} if lus else {})))
-    f.write_text(json.dumps(J, ensure_ascii=False, separators=(',', ':')))
+    zapisz_plik(f, json.dumps(J, ensure_ascii=False, separators=(',', ':')))
 
 
+# kolejność brył w paczce: jedna warstwa obok drugiej, wtedy cała warstwa rysuje się jednym poleceniem
+KOLEJ_WARSTW = [r'^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|podniebienna)|malzowina-dolna|lemiesz)', r'^(szczeka|zuchwa|zeby-|kosc-(jarzmowa|nosowa)|malzowina-uszna|chrzastki-nosa)', r'^(kreg-|krazki-|kosc-krzyzowa|kosc-guziczna)', r'^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)', r'^lopatka', r'^obojczyk']
+def wg_warstw(L): return sorted(L, key=lambda e: (e['g'] == 'skora', e['g'] == 'mozg', next((k for k, r in enumerate(KOLEJ_WARSTW) if re.match(r, e['id'])), len(KOLEJ_WARSTW)), e['l'] is None))
 def bryly(ktore=None):
     f = PACZKI/'bryly.json'; J = json.loads(f.read_text()) if f.exists() else dict(paczki={}); P = J['paczki']
     if not ktore: [P.pop(k) for k in list(P) if not k.startswith('bryly-')]                                        # własne bryły okolic zostają
     def rob(n, L, meta):
         if ktore and n not in ktore: return
-        P[n] = koduj(n, L() if callable(L) else L, meta)
+        P[n] = koduj(n, wg_warstw(L() if callable(L) else L), meta)
     kosci = lambda ok: _obiekty(['podstawa'], lambda o: o['g'] in KO and (ok is None or okol_kosci(o['id']) == ok))
     rob('cialo', lambda: uprosc(_obiekty(['podstawa'], lambda o: o['g'] in KO), lambda e: 1.45 if len(e['v']) > 300 else .7, waga=.12)+uprosc(_obiekty(['podstawa'], lambda o: o['g'] == 'skora'), .9, waga=.15)+uprosc(_obiekty(['mozg'], lambda o: o['g'] == 'mozg' and (o['id'].startswith('zakret') or o['id'] in MOZG_Z)), 1.05, waga=.12), dict(war=['kosc', 'skora', 'mozg'], wejscie=1))
     for ok, nz in (('glowa', 'kosci-glowa'), ('kg', 'kosci-kg'), ('kd', 'kosci-kd'), ('tulow', 'kosci-tulow')): rob(nz, lambda ok=ok: kosci(ok), dict(war=['kosc'], lod=1))
@@ -359,30 +414,70 @@ def bryly(ktore=None):
     f.write_text(json.dumps(J, ensure_ascii=False, separators=(',', ':')))
 
 
-def strona():
-    """próbna strona: index.html + atlas.js + atlas.css + paczki/ – działa z dysku i po wstawieniu na serwer"""
-    PROBA.mkdir(parents=True, exist_ok=True); subprocess.run(['node', str(ATLAS/'silnik/zbuduj.mjs'), '--do', str(WYJSCIE)], check=True)
+def strona(kompiluj=True, schematy=None, z_indeksem=True):
+    """strona atlasu: index.html + atlas.js + atlas.css + grafika/ + paczki/ + schematy/ – działa z dysku i po wstawieniu na serwer. kompiluj=False: silnik i powłoka ze wspólnego silnik/wyjscie"""
+    PROBA.mkdir(parents=True, exist_ok=True)
+    if kompiluj or not (WYJSCIE/'atlas.js').exists(): subprocess.run(['node', str(ATLAS/'silnik/zbuduj.mjs'), '--do', str(WYJSCIE)], check=True)
     if PACZKI != PROBA/'paczki':
         shutil.rmtree(PROBA/'paczki', ignore_errors=True); (PROBA/'paczki').mkdir()
         for f in PACZKI.glob('*.js'): shutil.copy(f, PROBA/'paczki')
     if WYJSCIE != PROBA:
         for f in ('atlas.js', 'atlas.css'): shutil.copy(WYJSCIE/f, PROBA)
-    w = hashlib.sha1(b''.join(f.read_bytes() for f in sorted(PROBA.rglob('*.js')))).hexdigest()[:8]; t = (ATLAS/'silnik/proba.html').read_text().replace('{{WERSJA}}', w); kr = REPO/'nerwowy/robocza/final/src/kroje'
-    for n in ('Atkinson-latin.woff2', 'Atkinson-latin-ext.woff2', 'Ysabeau-latin.woff2', 'Ysabeau-latin-ext.woff2', 'Ysabeau-pochyly.woff2'): t = t.replace('{{'+n+'}}', 'data:font/woff2;base64,'+base64.b64encode((kr/n).read_bytes()).decode())
-    (PROBA/'index.html').write_text(t); pl = [f for f in PROBA.rglob('*.*') if f.is_file()]; print(f'próbna strona: {PROBA}/index.html · {len(pl)} plików, razem {sum(f.stat().st_size for f in pl)/1024:.0f} KB na dysku')
-    sp = json.loads((PACZKI/'spis.js').read_text().split('.push(', 1)[1].rsplit(')', 1)[0])[1]; gz = lambda f: len(gzip.compress(f.read_bytes(), 9)); wej = gz(PROBA/'index.html')+gz(PROBA/'atlas.js')+gz(PROBA/'atlas.css')+gz(PROBA/'paczki/spis.js')+sum(gz(PROBA/f'paczki/{n}.js') for n in sp['wejscie']); print(f'wejście do atlasu po spakowaniu: {wej/1024:.0f} KB')
+        shutil.copytree(WYJSCIE/'grafika', PROBA/'grafika', dirs_exist_ok=True)
+    sch = Path(schematy) if schematy else ATLAS/'schematy/wyjscie'; shutil.rmtree(PROBA/'schematy', ignore_errors=True); (PROBA/'schematy').mkdir()      # umowa: UMOWA_SCHEMATY.md, p. 1
+    if (sch/'spis.js').exists(): shutil.copytree(sch, PROBA/'schematy', dirs_exist_ok=True)
+    else: (PROBA/'schematy/spis.js').write_text('self.ATLAS_SCHEMATY=[];\n')
+    w = hashlib.sha1(b''.join(f.read_bytes() for f in sorted([*PROBA.rglob('*.js'), *PROBA.rglob('*.css')]))).hexdigest()[:8]; gz = lambda f: len(gzip.compress(f.read_bytes(), 9)); (PROBA/'wersja.txt').write_text(w)
+    if z_indeksem:
+        t = (ATLAS/'silnik/proba.html').read_text().replace('{{WERSJA}}', w); kr = REPO/'nerwowy/robocza/final/src/kroje'
+        for n in ('Atkinson-latin.woff2', 'Atkinson-latin-ext.woff2', 'Ysabeau-latin.woff2', 'Ysabeau-latin-ext.woff2', 'Ysabeau-pochyly.woff2'): t = t.replace('{{'+n+'}}', 'data:font/woff2;base64,'+base64.b64encode((kr/n).read_bytes()).decode())
+        (PROBA/'index.html').write_text(t)
+    pl = [f for f in PROBA.rglob('*.*') if f.is_file()]; print(f'strona: {PROBA} · wersja {w} · {len(pl)} plików, razem {sum(f.stat().st_size for f in pl)/1024:.0f} KB na dysku')
+    sp = json.loads((PROBA/'paczki/spis.js').read_text().split('.push(', 1)[1].rsplit(')', 1)[0])[1]; cz = {'silnik i powłoka': gz(PROBA/'atlas.js')+gz(PROBA/'atlas.css'), 'spis i nerwy': gz(PROBA/'paczki/spis.js')+sum(gz(PROBA/f'paczki/{n}.js') for n in sp['wejscie'] if n.startswith('nerwy')), 'ciało': sum(gz(PROBA/f'paczki/{n}.js') for n in sp['wejscie'] if not n.startswith('nerwy'))}; print(f'wejście do atlasu po spakowaniu: {sum(cz.values())/1024:.0f} KB ('+', '.join(f'{k} {v/1024:.0f}' for k, v in cz.items())+')'); return w
+
+
+def okolica(id, wyjscie=None, sasiedzi=(), bez_kontroli=False):
+    """tylko własna okolica autora, we własnym katalogu. Cudze pliki .py nie są uruchamiane: reszta ciała pochodzi z ostatnich wspólnych wyników, więc chwilowy błąd sąsiada niczego tu nie psuje"""
+    global KAT, PACZKI, PROBA, WYJSCIE; id = id.removeprefix('o-').replace('-', '_').removesuffix('.py'); t0 = time.time(); KAT = PROBA = Path(wyjscie).resolve() if wyjscie else MOJE/id
+    if not (DANE/f'{id}.py').exists(): raise SystemExit(f'nie ma pliku dane/nerwy/{id}.py (nazwa = identyfikator okolicy z dane/sceny_*.json bez „o-”, z podkreśleniami)')
+    (KAT/'gotowe').mkdir(parents=True, exist_ok=True); zle = okolice([*sasiedzi, id], {'ATLAS_WYJSCIE': str(KAT)})
+    if id in zle: raise SystemExit(1)
+    PACZKI = KAT/'paczki'; PACZKI.mkdir(exist_ok=True); shutil.copy(WSPOLNE/'bryly.json', PACZKI)
+    for f in WSPOLNE.glob('*.js'):
+        if not f.name.startswith(('nerwy', 'spis', 'rejestr', 'bryly-')): shutil.copy(f, PACZKI)
+    wlasne(); nerwy(); strona(kompiluj=False); kod = 0
+    if not bez_kontroli: kod = subprocess.run([sys.executable, str(Path(__file__).parent/'kontrola.py'), id, '--wyjscie', str(KAT)]).returncode
+    print(f"\ngotowe w {time.time()-t0:.0f} s. Zrzuty (tablet, pion, telefon, komputer, noc): node narzedzia/zrzuty.mjs --okolica {id}"+(f' --strona {KAT}' if wyjscie else '')+f"\nstrona do obejrzenia: {PROBA}/index.html?okolica=o-{id.replace('_', '-')}"); return kod
+
+
+def scal(bez_okolic=False, bez_pomiaru=False):
+    """dla osoby scalającej partię: buduje wszystko do wspólnych katalogów, sprawdza każdą okolicę i wypisuje tabelę"""
+    t0 = time.time(); zle = {} if bez_okolic else okolice(None, {'ATLAS_SCALANIE': '1'}); wlasne(); uw = nerwy(); w = strona(); sys.path.insert(0, str(Path(__file__).parent)); import kontrola as KO; W = KO.okolice(); SC = sceny(); wyn = {}; print(f'zbudowane w {time.time()-t0:.0f} s; kontrola…', flush=True)
+    for o in W: B, U, _, br = KO.sprawdz(o, W); wyn[o] = dict(okolica=W[o]['okolica'], struktur=len(W[o]['struktury']), bledy=len(B), uwagi=len(U), brakuje=len(br)); [print(f'  BŁĄD {o}: {x}', flush=True) for x in B]
+    po = ROB/'rob/pomiar.json'; po.parent.mkdir(parents=True, exist_ok=True); po.unlink(missing_ok=True)
+    if not bez_pomiaru: subprocess.run(['node', str(Path(__file__).parent/'pomiar.mjs'), str(PROBA), str(po)])
+    P = json.loads(po.read_text()) if po.exists() else {}; sp = json.loads((PROBA/'paczki/spis.js').read_text().split('.push(', 1)[1].rsplit(')', 1)[0])[1]
+    print(f"\n{'okolica':34}{'struktur':>9}{'brakuje':>9}{'błędy':>7}{'uwagi':>7}  {'tablet: trójkąty':>17}{'polecenia':>10}{'napisy':>7}  {'telefon: trójkąty':>18}{'polecenia':>10}")
+    for k, q in sp['okolice'].items():
+        r = [v for v in wyn.values() if v['okolica'] == k]; a, b = (P.get(e, {}).get(k) or {} for e in ('tablet', 'telefon')); print(f"{k:34}{sum(v['struktur'] for v in r) or '':>9}{sum(v['brakuje'] for v in r) or '':>9}{sum(v['bledy'] for v in r) or '':>7}{sum(v['uwagi'] for v in r) or '':>7}  {a.get('tr', 0)//1000 or '':>13} tys.{a.get('wyw', ''):>10}{a.get('nap', ''):>7}  {b.get('tr', 0)//1000 or '':>14} tys.{b.get('wyw', ''):>10}")
+    lb = sum(v['bledy'] for v in wyn.values()); print(f"\nrazem {time.time()-t0:.0f} s · okolic z błędem w pliku: {len(zle)} · błędów kontroli: {lb} · uwag składania: {len(uw)} · błędów w przeglądarce: {len(P.get('bledy', []))} · wersja {w}"); [print('  przeglądarka:', x) for x in P.get('bledy', [])]
+    print('Do wypchnięcia przez scalającego: dane/nerwy/gotowe/, silnik/paczki/, silnik/wyjscie/'); return 1 if zle or lb or P.get('bledy') else 0
 
 
 if __name__ == '__main__':
-    co = sys.argv[1] if len(sys.argv) > 1 else 'wszystko'
-    if co == 'proba':
-        PROBA = Path(sys.argv[2]).resolve(); WYJSCIE = PROBA; stare, PACZKI = PACZKI, PROBA/'paczki'; PACZKI.mkdir(parents=True, exist_ok=True); (PACZKI/'bryly.json').write_text((stare/'bryly.json').read_text())
-        for f in stare.glob('*.js'):
-            if not f.name.startswith(('nerwy', 'spis', 'bryly-')): shutil.copy(f, PACZKI)
-        wlasne(); nerwy(); strona()
-    if co == 'bryly': bryly(set(sys.argv[2:]) or None)
-    if co == 'wszystko':
-        okolice()
-    if co == 'okolice': okolice(sys.argv[2] if len(sys.argv) > 2 else None)
-    if co in ('nerwy', 'wszystko'): wlasne(); nerwy()
-    if co in ('strona', 'wszystko'): strona()
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('co', choices=['okolica', 'scal', 'strona', 'nerwy', 'bryly', 'okolice', 'wszystko', 'proba']); A.add_argument('nazwy', nargs='*'); A.add_argument('--wyjscie', help='okolica: własny katalog'); A.add_argument('--z', default='', help='okolica: razem z tymi niescalonymi okolicami (po przecinku)'); A.add_argument('--bez-kontroli', action='store_true'); A.add_argument('--do', help='strona: katalog wynikowy'); A.add_argument('--schematy', help='strona: katalog zbudowanych schematów zamiast schematy/wyjscie'); A.add_argument('--bez-indeksu', action='store_true', help='strona: same pliki atlasu, bez index.html (do osadzenia na stronie działu)'); A.add_argument('--bez-okolic', action='store_true', help='scal: nie uruchamiaj plików .py'); A.add_argument('--bez-pomiaru', action='store_true'); a = A.parse_args()
+    if a.co == 'okolica':
+        if len(a.nazwy) != 1: raise SystemExit('podaj jedną okolicę, np. zbuduj.py okolica oczodol')
+        sys.exit(okolica(a.nazwy[0], a.wyjscie, [x.strip().removeprefix('o-').replace('-', '_') for x in a.z.split(',') if x.strip()], a.bez_kontroli))
+    if a.co in ('scal', 'wszystko'): sys.exit(scal(a.bez_okolic, a.bez_pomiaru or a.co == 'wszystko'))
+    if a.co == 'strona':
+        if a.do: PROBA = WYJSCIE = Path(a.do).resolve()
+        strona(schematy=a.schematy, z_indeksem=not a.bez_indeksu)
+    if a.co == 'proba':                                                     # cała strona we własnym katalogu, ze wspólnych osi; niczego w repozytorium nie zmienia
+        PROBA = WYJSCIE = Path(a.nazwy[0]).resolve(); PACZKI = PROBA/'paczki'; PACZKI.mkdir(parents=True, exist_ok=True); shutil.copy(WSPOLNE/'bryly.json', PACZKI)
+        for f in WSPOLNE.glob('*.js'):
+            if not f.name.startswith(('nerwy', 'spis', 'rejestr', 'bryly-')): shutil.copy(f, PACZKI)
+        wlasne(); nerwy(); strona(schematy=a.schematy)
+    if a.co == 'bryly': bryly(set(a.nazwy) or None)
+    if a.co == 'okolice': sys.exit(1 if okolice(a.nazwy or None, {'ATLAS_SCALANIE': '1'}) else 0)
+    if a.co == 'nerwy': wlasne(); nerwy()
