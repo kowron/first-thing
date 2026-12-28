@@ -37,7 +37,7 @@ Pola, które działają w każdej rodzinie:
 
 ```js
 karty: { 'nerw-strzemiaczkowy': { opis: 'Jedno, dwa zdania.', zrodlo: 't. V, s. 216', porusza: ['…'], czuje: ['…'] } },   // tylko gdy karta z rejestru to za mało
-grupy: { 'rozstep-miesni': ['nerw-udowy'] },     // struktura bez własnego miejsca: co ma świecić zamiast niej
+grupy: { 'rozstep-miesni': ['nerw-udowy'] },     // struktura bez własnego miejsca: co ma świecić zamiast niej (dodaje się do grupy z rejestru)
 bez: { 'identyfikator': 'powód' },               // musiała być, ale nie ma jej z ważnego powodu
 ```
 
@@ -126,8 +126,8 @@ export default polaczenia({                           // s/s-cialo-suteczkowate.
 });
 ```
 
-- Ustaw węzły tak, jak leżą (kora u góry, rdzeń u dołu). **Najwyżej 3–4 w rzędzie i ok. 12 w całości** – inaczej telefon nie pokaże tego czytelnie. Jądra zbiorcze zamiast listy drobnych, tylko te połączenia, które niosą myśl schematu.
-- Barwy połączeń: `ruch czucie przyw wspol`, bez podania złota. Kółko węzła: `id [ruch]`. Krew zamiast płynu: `obieg({ plynie: 'tet' })` albo `'zyl'`.
+- Ustaw węzły tak, jak leżą (kora u góry, rdzeń u dołu). **Najwyżej 3–4 w rzędzie i ok. 12 w całości** – inaczej telefon nie pokaże tego czytelnie; więcej (ok. 18) mieści tylko pionowy słup z dopływami po bokach, 2–3 w rzędzie i bez nazw na liniach (np. `s/s-pien-wspolczulny.js`, `s/s-wspolczulny-szyja-i-glowa.js`). Jądra zbiorcze zamiast listy drobnych, tylko te połączenia, które niosą myśl schematu.
+- Barwy połączeń: `ruch czucie przyw wspol`, bez podania złota. Kółko węzła: `id [ruch]` (`ruch czucie pw ws zwoj` – tu przywspółczulne i współczulne to `pw` i `ws`). Krew zamiast płynu: `obieg({ plynie: 'tet' })` albo `'zyl'`.
 
 ## 7. Przekrój, Przekrój narządu, Mapa skóry
 
