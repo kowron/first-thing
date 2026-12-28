@@ -240,7 +240,7 @@ python3 narzedzia/podglad.py oczodol --kadr 30,-135,1530,90 --az 50 --el 25 --id
 python3 narzedzia/arkusz.py oczodol -o /tmp/o.png           # cała okolica z czterech stron ze spisem
 ```
 
-`--bryly`: grupy (`kosc`, `miesien`, `narzad`, `mozg`, `oko`, `skora`) albo fragmenty nazw; `~` = półprzezroczyste. `--strony LP` pokazuje obie strony ciała. `podglad.py`, `arkusz.py` i `punkt.py` czytają Twoje niescalone wyniki, jeśli podasz nazwę okolicy.
+`--bryly`: grupy (`kosc`, `miesien`, `narzad`, `mozg`, `oko`, `skora`) albo fragmenty nazw; `~` = półprzezroczyste. `--strony LP` pokazuje obie strony ciała. `podglad.py` i `arkusz.py` pokazują Twoje niescalone wyniki, gdy podasz nazwę okolicy; `punkt.py` – z dopiskiem `--okolica oczodol`.
 
 ## 10. Kontrola
 
