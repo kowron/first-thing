@@ -1,0 +1,18 @@
+// Zrzuty prawdziwego atlasu (Chromium bez karty graficznej): node narzedzia/zrzuty.mjs wyjscie.png [opcje] "kadr 1" "kadr 2" …
+//   kadr = polecenia JavaScript z obiektem a (atlas), np. "a.lec('bark')" albo "await a.wybierz('nerw-posrodkowy')"; „-” = bez zmian
+//   --ekran tablet|pion|telefon|komputer (domyślnie tablet) · --motyw dzien|noc · --kol 2 · --skala .6 (pomniejszenie w arkuszu) · --gestosc 1 · --strona katalog · --adres "x=1&y=2"
+import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { pathToFileURL } from 'url';
+const { chromium } = createRequire('/opt/node22/lib/node_modules/')('playwright'); const EK = { tablet: [1280, 800, 1], pion: [800, 1280, 1], telefon: [390, 844, 1], komputer: [1440, 900, 0] };
+export const ARG = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--allow-file-access-from-files'];
+export async function otworz(o = {}) {
+  const [w, h, dot] = EK[o.ekran || 'tablet'], b = await chromium.launch({ args: ARG }), c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: +(o.gestosc || 1), hasTouch: !!dot, isMobile: o.ekran === 'telefon' }), p = await c.newPage(), bledy = []; p.on('console', m => { if (m.type() === 'error') bledy.push(m.text().slice(0, 800)); else if (m.text().startsWith('#')) console.log(m.text()); }); p.on('pageerror', e => bledy.push('BŁĄD ' + (e.stack || e.message).slice(0, 900)));
+  const strona = o.strona || '/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/proba', t0 = Date.now(); await p.goto(pathToFileURL(path.join(strona, 'index.html')) + `?wejscie=${o.wejscie || 0}&motyw=${o.motyw || ''}&${o.adres || ''}`); await p.waitForFunction(() => document.documentElement.dataset.gotowe || window.__blad, null, { timeout: 60000 }).catch(() => {});
+  await p.evaluate(() => { window.a = window.atlas; window.czekaj = ms => new Promise(r => setTimeout(r, ms)); window.cisza = async (mx = 9000) => { const t = performance.now(); let s = 0; while (performance.now() - t < mx) { await czekaj(70); const d = a.diag(); if (!d.praca && !a.wToku.size && !a.glebia.wToku) { if (++s > 3) return; } else s = 0; } }; }); return { b, p, bledy, start: Date.now() - t0 };
+}
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const ar = process.argv.slice(2), wy = ar.shift(), o = {}, K = []; while (ar.length) { const x = ar.shift(); if (x.startsWith('--')) o[x.slice(2)] = ar.shift(); else K.push(x); }
+  const { b, p, bledy, start } = await otworz(o); const Z = []; if (!(await p.evaluate(() => !!window.a))) { console.log('atlas się nie otworzył'); console.log(bledy.join('\n')); await b.close(); process.exit(1); }
+  await p.evaluate(() => { a.bez = a.K.bezRuchu = true; }); for (const k of K.length ? K : ['-']) { if (k !== '-') await p.evaluate(`(async()=>{${k}})()`); await p.evaluate(() => cisza()); Z.push(await p.screenshot()); }
+  if (Z.length === 1 && !o.skala) fs.writeFileSync(wy, Z[0]); else { const kol = +(o.kol || Math.min(3, Z.length)), sk = +(o.skala || 1), w0 = Math.round(EK[o.ekran || 'tablet'][0] * sk), g = await b.newPage({ viewport: { width: kol * (w0 + 6), height: 100 } }); await g.setContent(`<body style="margin:0;background:#777;display:flex;flex-wrap:wrap;gap:6px">${Z.map(z => `<img width=${w0} src="data:image/png;base64,${z.toString('base64')}">`).join('')}`); await g.waitForTimeout(120); await g.screenshot({ path: wy, fullPage: true }); }
+  console.log(wy, 'otwarcie', start, 'ms', JSON.stringify(await p.evaluate(() => a.diag()))); if (bledy.length) console.log([...new Set(bledy)].join('\n')); await b.close();
+}

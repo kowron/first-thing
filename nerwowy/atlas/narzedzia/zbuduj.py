@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+"""Składa dane atlasu w paczki, które czyta przeglądarka.
+
+  python3 narzedzia/zbuduj.py nerwy          # dane/nerwy/gotowe/*.json → paczki nerwów i spis (parę sekund)
+  python3 narzedzia/zbuduj.py bryly [nazwa]  # bryły ciała → paczki (raz, ok. minuty; tylko po zmianie podziału brył)
+  python3 narzedzia/zbuduj.py strona         # silnik + paczki + próbna strona w katalogu roboczym proba/
+  python3 narzedzia/zbuduj.py wszystko       # okolice (*.py) → nerwy → strona
+"""
+import base64, gzip, hashlib, json, shutil, struct, subprocess, sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from cialo import ATLAS, REPO, ROB, SCRATCH, dlugosci, na_osi
+from nerwy import GOTOWE, DANE, skrot
+
+PACZKI = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'
+KROK, KROK_R = .05, .04                                                    # zapis: mm na jednostkę (oś, promień) – tak samo w silnik/src/dane.js
+
+
+def odbicie(P):
+    """prawa strona: tułów, szyja i głowa modelu mają płaszczyznę pośrodkową x = −0,65 mm, kończyny i miednica x = 0"""
+    P = np.array(P, float); g = lambda a, b, x: np.clip((x-a)/(b-a), 0, 1)**2*(3-2*np.clip((x-a)/(b-a), 0, 1)); w = (1-g(105, 150, np.abs(P[:, 0])))*g(950, 1010, P[:, 2]); P[:, 0] = -P[:, 0]-1.3*w; return P
+
+
+def cr(K, na=10):
+    """krzywa Catmulla–Roma przez punkty K – ten sam wzór co w silnik/src/krzywe.js"""
+    E = np.vstack([2*K[0]-K[1], K, 2*K[-1]-K[-2]]); W = []; U = np.linspace(0, 1, na+1)[:-1, None]
+    for i in range(1, len(E)-2):
+        a, b, c, d = E[i-1:i+3]; od = lambda p, q: max(1e-3, np.linalg.norm(p-q)**.5); t1 = od(a, b); t2 = t1+od(b, c); t3 = t2+od(c, d); t = t1+(t2-t1)*U
+        A1 = ((t1-t)*a+t*b)/t1; A2 = ((t2-t)*b+(t-t1)*c)/(t2-t1); A3 = ((t3-t)*c+(t-t2)*d)/(t3-t2); B1 = ((t2-t)*A1+t*A2)/t2; B2 = ((t3-t)*A2+(t-t1)*A3)/(t3-t1); W.append(((t2-t)*B1+(t-t1)*B2)/(t2-t1))
+    return np.vstack(W+[K[-1:]])
+
+
+def wezly(P, r, tol):
+    """najmniej punktów, przez które krzywa odtwarza oś z dokładnością tol i promień z dokładnością ok. 5%"""
+    n = len(P); W = sorted({0, n//2, n-1} if n > 4 else {0, n-1}) if n > 2 else [0, n-1]
+    for _ in range(80):
+        K = P[W]; Q = cr(K, 8); nowe = set()
+        for j in range(len(W)-1):
+            a, b = W[j], W[j+1]
+            if b-a < 2: continue
+            q = Q[8*j:8*j+9]; A, B = q[:-1], q[1:]; X = P[a+1:b]; D = np.full(len(X), 1e9)
+            for k in range(8): v = B[k]-A[k]; t = np.clip(((X-A[k])@v)/max(v@v, 1e-9), 0, 1); D = np.minimum(D, np.linalg.norm(X-A[k]-t[:, None]*v, axis=1))
+            dr = np.abs(r[a+1:b]-np.interp(np.arange(a+1, b), [a, b], [r[a], r[b]])); e = np.maximum(D/tol, dr/(.06*r[a+1:b]+.03))
+            if e.max() > 1: nowe.add(a+1+int(np.argmax(e)) if b-a < 14 else (a+b)//2 if D.max()/tol > 3 else a+1+int(np.argmax(e)))
+        if not nowe: break
+        W = sorted(set(W) | nowe)
+    return W
+
+
+class C:                                                                   # odcinek w trakcie składania
+    pass
+
+
+def zloz(druk=True):
+    """wszystkie okolice → odcinki z ustalonymi połączeniami"""
+    S, L, uw = [], [], []; ix = {}
+    for f in sorted(GOTOWE.glob('*.json')):
+        d = json.loads(f.read_text())
+        for q in d['struktury']:
+            q['okolica'] = d['okolica']; k = q['id']+(f"#{q['cz']}" if q.get('cz') is not None else '')
+            if k in ix: uw.append(f'{k}: ta sama struktura w dwóch okolicach ({S[ix[k]]["okolica"]}, {q["okolica"]})'); continue
+            ix[k] = len(S); q['k'] = k; q['odc'] = []; S.append(q)
+    kl = lambda z: z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '')
+    for si, q in enumerate(S):
+        for k, c in enumerate(q['krzywe']):
+            o = C(); o.si, o.k, o.P = si, k, np.array(c['os'], float); d = dlugosci(o.P); rr = np.array(c['r'], float); o.r = np.interp(d/d[-1], np.linspace(0, 1, len(rr)), rr); o.przes = 0.; o.L0 = d[-1]; o.str = {'L+P': 'LP'}.get(q['strona'], q['strona']); o.pocz = o.kon = 0; o.odC = o.doC = None; o.odS = o.doS = 0.
+            o.od = [(kl(z), z.get('k', 0), z['u']) for z in c.get('od', [])]; o.do = [(kl(z), z.get('k', 0), z['u']) for z in c.get('do', [])]; o.zwoj = q['rodzaj'] == 'zwoj'; o.poziom = c.get('poziom', q['poziom']); o.zr = c.get('zr', q.get('zr', 'wlasne')); L.append(o); q['odc'].append(o)
+    def cel(z, co):
+        if z[0] not in ix: uw.append(f'{S[co.si]["k"]}: brak w danych {z[0]}'); return None
+        A = S[ix[z[0]]]['odc']; return A[min(z[1], len(A)-1)] if A else None
+    # 1. kilka początków = zlanie: końce rodziców wchodzą w początek dziecka
+    for o in L:
+        if len(o.od) > 1:
+            d = dlugosci(o.P); rc = o.r[0]; T = o.P[min(3, len(o.P)-1)]-o.P[0]; T /= np.linalg.norm(T); o.r = o.r*(1-.22*np.exp(-d/(1.3*rc)))
+            for z in o.od:
+                p = cel(z, o)
+                if p is None: continue
+                if z[2] < .97: uw.append(f'{S[o.si]["k"]}: zlanie z {z[0]} w środku długości (u={z[2]})'); continue
+                p.zlane = True; dp = dlugosci(p.P); m = max(3, int(np.searchsorted(dp, dp[-1]-1.1*p.r[-1]))); b = p.P[m-1]-o.P[0]; b -= T*(b@T); lb = np.linalg.norm(b); b = b/lb if lb > .05 else b*0
+                sc = [.9*rc, 2.1*rc]; X = [na_osi(o.P, s/max(d[-1], 1e-6)) for s in sc]; X = [X[0]+b*.42*rc, X[1]+b*.22*rc]; from nerwy import krzywa; ogon = krzywa(np.vstack([p.P[max(0, m-4)], p.P[m-1], *X]), 1.); j = int(np.argmin(np.linalg.norm(ogon-p.P[m-1], axis=1))); ogon = ogon[j+1:]
+                p.P = np.vstack([p.P[:m], ogon]); p.r = np.r_[p.r[:m], np.linspace(p.r[min(m, len(p.r)-1)], p.r[-1]*.86, len(ogon))]; p.kon, p.doC, p.doS = 2, o, sc[1]
+    # 2. jeden początek: przy końcu rodzica – przedłużenie albo rozwidlenie; po drodze – zwykła gałąź
+    konc = {}
+    for o in L:
+        if len(o.od) == 1:
+            p = cel(o.od[0], o)
+            if p is None: continue
+            if o.zwoj: o.pocz = 0; o.odC, o.odS = p, o.od[0][2]*p.L0; continue
+            if o.od[0][2] > .985 and not getattr(p, 'zlane', False): konc.setdefault(id(p), (p, []))[1].append(o)
+            else: o.pocz, o.odC, o.odS = 2, p, o.od[0][2]*p.L0
+    for p, D in konc.values():
+        D.sort(key=lambda o: -o.r[0]); rp, Lp = p.r[-1], dlugosci(p.P)[-1]; g = D[0]; kier = lambda P: (lambda v: v/max(np.linalg.norm(v), 1e-9))(P[min(4, len(P)-1)]-P[0]); Tp = p.P[-1]-p.P[-3]; Tp /= np.linalg.norm(Tp)
+        dalej = g.r[0] > .4*rp and kier(g.P)@Tp > (.15 if len(D) == 1 else .75) and (len(D) == 1 or g.r[0] > 1.35*D[1].r[0]) and np.linalg.norm(g.P[0]-p.P[-1]) < 1
+        if not dalej:                                                      # rozwidlenie: koniec rodzica zwęża się łagodnie między odnogami (kształt w danych, więc odnogi stykają się z prawdziwą powierzchnią)
+            d = dlugosci(p.P); z = 1.6*rp; x = np.clip((d-(Lp-z))/z, 0, 1); p.r = p.r*np.sqrt(np.maximum(.03, 1-x**2)); p.kon = 1
+        for o in D:
+            if dalej and o is g:                                           # przedłużenie: ta sama grubość na styku i krótka zakładka, żeby nie było szpary
+                d = dlugosci(o.P); o.r = o.r+(rp-o.r[0])*np.exp(-d/(2.5*rp)); z = min(.7*rp, .3*Lp); pre = na_osi(p.P, np.array([Lp-z, Lp-z/2])/Lp); o.P = np.vstack([pre, o.P]); o.r = np.r_[rp, rp, o.r]; o.przes += z; o.pocz, o.odC, o.odS, p.kon = 1, p, Lp-z, 1; continue
+            cof = min(2.2*rp, .45*Lp); s = np.linspace(Lp-cof, Lp, 4)[:-1]; pre = na_osi(p.P, s/Lp); styk = np.linalg.norm(o.P[0]-p.P[-1]) < 1.5; o.r = np.r_[np.repeat(o.r[0], len(pre)), o.r[1:] if styk else o.r]; o.P = np.vstack([pre, o.P[1:] if styk else o.P]); o.przes += cof; o.pocz, o.odC, o.odS = 2, p, Lp-cof
+    for o in L:
+        if o.do and o.kon == 0:
+            p = cel(o.do[0], o)
+            if p is not None: o.kon, o.doC, o.doS = 2, p, o.do[0][2]*p.L0
+    # 3. numery i ułamki po zmianach długości
+    nr = 0
+    for o in L: o.nr = nr; nr += 2 if o.str == 'LP' else 1; o.L = dlugosci(o.P)[-1]
+    ul = lambda p, s: round(float(np.clip((s+p.przes)/p.L, 0, 1)), 4)
+    for o in L: o.odU = ul(o.odC, o.odS) if o.odC is not None else 0; o.doU = ul(o.doC, o.doS) if o.doC is not None else 0; W = wezly(o.P, o.r, .13 if o.r.mean() > 1 else .09); o.K, o.kr = o.P[W], o.r[W]
+    if druk:
+        for u in uw: print('  UWAGA', u)
+    return S, L, uw
+
+
+# źródła modeli: każda paczka zawiera dane z jednego źródła i niesie jego podpis i licencję
+ZRODLA = {'wlasne': dict(n='opracowanie własne według Bochenka na bryłach BodyParts3D', lic=None)}
+def zrodla(): f = DANE/'zrodla.json'; return {**ZRODLA, **(json.loads(f.read_text()) if f.exists() else {})}
+
+
+POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb')
+def opis(q): d = {k: q[k] for k in POLA if q.get(k) not in (None, [], '')}; d.setdefault('skr', skrot(q.get('nazwa') or q['pl'])); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; return d
+
+
+def zapisz(nazwa, meta, dane=b''):
+    PACZKI.mkdir(parents=True, exist_ok=True); b = base64.b64encode(gzip.compress(dane, 9, mtime=0)).decode() if dane else ''; zr = meta.get('zr'); gl = f"/* {zrodla()[zr]['n']} · {zrodla()[zr]['lic']} */\n" if zr and zr != 'wlasne' else ''
+    t = gl+'(self.ATLAS_P=self.ATLAS_P||[]).push(["%s",%s,"%s"]);\n' % (nazwa, json.dumps(meta, ensure_ascii=False, separators=(',', ':')), b); (PACZKI/f'{nazwa}.js').write_text(t); return len(gzip.compress(t.encode(), 9))
+
+
+def nerwy():
+    S, L, uw = zloz(); grupy = {}
+    for f in PACZKI.glob('nerwy*.js'): f.unlink()
+    for o in L: q = S[o.si]; g = 'nerwy' if o.poziom <= 2 else 'nerwy-'+q['okolica'].replace('_', '-'); grupy.setdefault(g+('' if o.zr == 'wlasne' else '-'+o.zr), []).append(o)
+    pacz = {}; ile = {}
+    for g, O in grupy.items():
+        idx = {}; st = []; od = []; dane = bytearray(); wej = O[0].poziom <= 2
+        for o in O:
+            if o.si not in idx: idx[o.si] = len(st); st.append(opis(S[o.si]))
+            od.append([o.nr, idx[o.si], o.str, len(o.K), o.pocz, o.odC.nr if o.odC is not None else -1, o.odU, o.kon, o.doC.nr if o.doC is not None else -1, o.doU, o.poziom, (1 if o.odC is not None and o.odC.str == 'LP' else 0)+(2 if o.doC is not None and o.doC.str == 'LP' else 0)]); q = np.round(o.K/KROK).astype(int); d = np.diff(np.vstack([[0, 0, 0], q]), axis=0); rr = np.clip(np.round(o.kr/KROK_R), 2, 255).astype(int)
+            for (x, y, z), r in zip(d, rr): dane += struct.pack('<hhhB', x, y, z, r)
+        w = zapisz(g, dict(typ='nerwy', zr=O[0].zr, st=st, od=od), bytes(dane)); P = np.concatenate([o.K for o in O]); c = (P.min(0)+P.max(0))/2; lus = all(o.str == 'LP' for o in O)
+        pacz[g] = dict(typ='nerwy', kB=round(w/1024, 1), ile=len(O), **({'zr': O[0].zr} if O[0].zr != 'wlasne' else {}), **({'wejscie': 1} if wej else {})); ile[g] = (len(O), sum(len(o.K) for o in O), w)
+        if not wej: pacz[g].update(od=1.35, b=[round(float(v), 1) for v in (*c, np.linalg.norm(P-c, axis=1).max())], **({'lustro': 1} if lus and c[0] > 40 else {}))
+    for g, (n, k, w) in sorted(ile.items()): print(f'  {g:26} {n:4} odcinków {k:6} punktów {w/1024:7.1f} KB')
+    gdzie = {}
+    for g, O in grupy.items():
+        for o in O: gdzie.setdefault(o.si, set()).add(g)
+    bry = json.loads((PACZKI/'bryly.json').read_text()) if (PACZKI/'bryly.json').exists() else {}; pacz.update(bry.get('paczki', {}))
+    st = []
+    for i, q in enumerate(S): d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skrot(q.get('nazwa') or q['pl']); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; g = sorted(gdzie.get(i, ())); d['pak'] = g[-1] if g else None; st.append(d)
+    czyt = lambda n: json.loads((DANE/n).read_text()) if (DANE/n).exists() else {}
+    wej = [n for n, p in pacz.items() if p.get('wejscie')]; w = zapisz('spis', dict(typ='spis', st=st, paczki=pacz, okolice=czyt('okolice.json'), skora=czyt('skora.json').get('pola', {}), zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
+    return uw
+
+
+# ——— bryły ———
+def _obiekty(paczki, warunek=lambda o: True):
+    import cialo as Z; W = []
+    for p in paczki:
+        q = Z.paczka(p); D = {}
+        for o in q['obiekty']:
+            if warunek(o): D.setdefault((o['id'], o['str'] if not o.get('lustro') else 'L', o['g']), []).append(o)
+        for (i, s, g), L in D.items():
+            o = next((x for x in L if not x.get('lustro')), L[0]); v0, nv = o['w']; t0, nt = o['t']; e = dict(id=i, n=o['n'], la=o.get('la'), g=o['g'], mat=o['mat'], gleb=o.get('gleb', 0), str=o['str'], l=None, paczka=p)
+            m = next((x for x in L if x.get('lustro')), None)
+            if m: e['l'] = float(np.median(q['poz'][v0:v0+nv, 0]+q['poz'][m['w'][0]:m['w'][0]+nv, 0]))
+            e.update(v=np.array(q['poz'][v0:v0+nv], 'f4'), nn=np.array(q['nor'][v0:v0+nv], 'f4'), t=np.array(q['idx'].reshape(-1)[t0:t0+nt].reshape(-1, 3).astype('i8')-v0, 'u4'), A=np.stack([q['ao'][v0:v0+nv], q['go'][v0:v0+nv], q['kr'][v0:v0+nv]], 1), wl=np.array(q['wl'][v0:v0+nv]) if q['wl'] is not None and o['g'] in ('miesien', 'sciegno') else None); W.append(e)
+    return W
+
+
+def uprosc(L, blad, udzial=.02, waga=.35):
+    """uproszczenie do podanego błędu w mm z zachowaniem cieniowania (meshoptimizer)"""
+    p = ROB/'rob/uprosc'; p.parent.mkdir(parents=True, exist_ok=True); b = bytearray(); op = []
+    for e in L: v = e['v'].astype('<f4').tobytes()+e['nn'].astype('<f4').tobytes(); o = len(b); b += v; t = e['t'].astype('<u4').tobytes(); q = len(b); b += t; op.append(dict(v=[o, len(e['v'])], t=[q, len(e['t'])], bl=blad(e) if callable(blad) else blad, w=waga, min=udzial))
+    Path(str(p)+'.bin').write_bytes(b); Path(str(p)+'.json').write_text(json.dumps(op)); subprocess.run(['node', str(Path(__file__).parent/'uprosc.mjs'), str(p)], check=True, cwd=ROB); r = np.frombuffer(Path(str(p)+'.wyj.bin').read_bytes(), '<u4'); op = json.loads(Path(str(p)+'.wyj.json').read_text()); W = []
+    for e, (o, n) in zip(L, op):
+        t = r[o//4:o//4+n].reshape(-1, 3); uz = np.unique(t)
+        if len(t) < 4: W.append(e); continue
+        m = np.zeros(len(e['v']), 'u4'); m[uz] = np.arange(len(uz)); W.append({**e, 'v': e['v'][uz], 'nn': e['nn'][uz], 't': m[t], 'A': e['A'][uz], 'wl': None if e['wl'] is None else e['wl'][uz]})
+    return W
+
+
+def koduj(nazwa, L, meta):
+    """siatki → paczka .js w formacie silnik/src/dekoder.js"""
+    ob, b = [], bytearray()
+    def daj(a): a = np.ascontiguousarray(a); o = len(b); b.extend(a.tobytes()); return o
+    for e in L:
+        v, t = e['v'], e['t']; ln = np.median(np.linalg.norm(v[t[:, 0]]-v[t[:, 1]], axis=1)); krok = float(f'{float(np.clip(ln/40, .02, .3)):.2g}'); A = e['A'] if e['wl'] is None else np.concatenate([e['A'], e['wl']], 1); ob.append(dict(id=e['id'], n=e['n'], la=e['la'], g=e['g'], mat=e['mat'], gleb=e['gleb'], str=e['str'], nv=len(v), nt=len(t), krok=krok, p=daj(v.astype('<f4')), nn=daj(e['nn'].astype('<f4')), t=daj(t.astype('<u4')), a=daj(A.astype('u1')), w=int(e['wl'] is not None), l=e['l'], d=None))
+        while len(b) % 4: b.append(0)
+    p = ROB/f'rob/k_{nazwa}'; Path(str(p)+'.bin').write_bytes(b); Path(str(p)+'.json').write_text(json.dumps(dict(pak=nazwa, ob=ob), ensure_ascii=False)); r = subprocess.run(['node', '--max-old-space-size=3000', str(Path(__file__).parent/'koder.mjs'), str(p), str(ROB/f'rob/{nazwa}.json')], capture_output=True, text=True)
+    if r.returncode: print(r.stdout[-600:], r.stderr[-2500:]); raise SystemExit(1)
+    J = json.loads((ROB/f'rob/{nazwa}.json').read_text()); w = zapisz(nazwa, {**J, 'typ': 'bryly', 'lod': meta.get('lod', 0), 'zr': meta.get('zr', 'bp3d')}); V = np.concatenate([np.concatenate([e['v'], e['v']*[-1, 1, 1]]) if e['l'] is not None and meta.get('obie', True) else e['v'] for e in L]); c = (V.min(0)+V.max(0))/2; nt = sum(len(e['t'])*(2 if e['l'] is not None else 1) for e in L)
+    for x in ('.bin', '.json'): Path(str(p)+x).unlink()
+    print(f'  {nazwa:22} {len(L):4} brył {nt:7} trójkątów {w/1024:7.1f} KB', flush=True); return dict(typ='bryly', kB=round(w/1024, 1), trojkaty=nt, id=sorted({e['id'] for e in L}), b=[round(float(x), 1) for x in (*c, np.linalg.norm(V-c, axis=1).max())], **meta)
+
+
+# podział brył na paczki: nazwa → (skąd, warunek, błąd uproszczenia mm, opis)
+GLOWA = {'kosc-czolowa', 'kosc-ciemieniowa', 'kosc-potyliczna', 'kosc-skroniowa', 'kosc-klinowa', 'kosc-sitowa', 'malzowina-dolna', 'kosc-lzowa', 'kosc-nosowa', 'lemiesz', 'szczeka', 'kosc-podniebienna', 'kosc-jarzmowa', 'zuchwa', 'kosc-gnykowa', 'zeby-gorne', 'zeby-dolne'}
+def okol_kosci(i):
+    if i in GLOWA or i.startswith('kreg-c'): return 'glowa'
+    if any(x in i for x in ('ramienna', 'promieniowa', 'lokciowa', 'reki', 'srodrecza', 'lodeczkowata', 'ksiezyc', 'trojgran', 'groch', 'czworoboczna', 'glowkow', 'haczyk')): return 'kg'
+    if any(x in i for x in ('udowa', 'rzepka', 'piszczel', 'strzalka', 'skokowa', 'pietowa', 'lodkowata', 'klinowata', 'szescienna', 'stopy', 'srodstopia', 'trzeszczki')): return 'kd'
+    return 'tulow'
+MOZG_Z = {'mozdzek', 'most', 'rdzen-przedluzony', 'srodmozgowie', 'plat-potyliczny', 'placik-ciemieniowy-gorny', 'wyspa', 'rdzen-kregowy'}
+KO = ('kosc', 'chrzastka')
+def bryly(ktore=None):
+    f = PACZKI/'bryly.json'; J = json.loads(f.read_text()) if f.exists() and ktore else dict(paczki={}); P = J['paczki']
+    def rob(n, L, meta):
+        if ktore and n not in ktore: return
+        P[n] = koduj(n, L() if callable(L) else L, meta)
+    kosci = lambda ok: _obiekty(['podstawa'], lambda o: o['g'] in KO and (ok is None or okol_kosci(o['id']) == ok))
+    rob('cialo', lambda: uprosc(_obiekty(['podstawa'], lambda o: o['g'] in KO), lambda e: 1. if len(e['v']) > 300 else .5, waga=.12)+uprosc(_obiekty(['podstawa'], lambda o: o['g'] == 'skora'), .7, waga=.15)+uprosc(_obiekty(['mozg'], lambda o: o['g'] == 'mozg' and (o['id'].startswith('zakret') or o['id'] in MOZG_Z)), .8, waga=.12), dict(war=['kosc', 'skora', 'mozg'], wejscie=1))
+    for ok, nz in (('glowa', 'kosci-glowa'), ('kg', 'kosci-kg'), ('kd', 'kosci-kd'), ('tulow', 'kosci-tulow')): rob(nz, lambda ok=ok: kosci(ok), dict(war=['kosc'], lod=1))
+    rob('miesnie', lambda: uprosc(_obiekty(['miesnie-kg', 'miesnie-kd', 'miesnie-tulow', 'miesnie-glowa'], lambda o: o['g'] in ('miesien', 'sciegno')), 1.1), dict(war=['miesien']))
+    for nz in ('kg', 'kd', 'tulow', 'glowa'): rob('miesnie-'+nz, lambda nz=nz: _obiekty(['miesnie-'+nz], lambda o: o['g'] in ('miesien', 'sciegno')), dict(war=['miesien'], lod=1))
+    rob('narzady', lambda: uprosc(_obiekty(['podstawa'], lambda o: o['g'] == 'narzad')+_obiekty(['narzady'], lambda o: o['g'] == 'narzad')+_obiekty(['miesnie-glowa'], lambda o: o['g'] in ('narzad', 'chrzastka')), .7), dict(war=['narzad']))
+    rob('mozg', lambda: _obiekty(['mozg'], lambda o: o['g'] in ('mozg', 'oko')), dict(war=['mozg', 'oko'], lod=1))
+    f.write_text(json.dumps(J, ensure_ascii=False, separators=(',', ':')))
+
+
+def strona():
+    """próbna strona: index.html + atlas.js + atlas.css + paczki/ – działa z dysku i po wstawieniu na serwer"""
+    subprocess.run(['node', str(ATLAS/'silnik/zbuduj.mjs')], check=True); PROBA.mkdir(parents=True, exist_ok=True); shutil.rmtree(PROBA/'paczki', ignore_errors=True); (PROBA/'paczki').mkdir()
+    for f in PACZKI.glob('*.js'): shutil.copy(f, PROBA/'paczki')
+    for f in ('atlas.js', 'atlas.css'): shutil.copy(ATLAS/'silnik/wyjscie'/f, PROBA)
+    w = hashlib.sha1(b''.join(f.read_bytes() for f in sorted(PROBA.rglob('*.js')))).hexdigest()[:8]; t = (ATLAS/'silnik/proba.html').read_text().replace('{{WERSJA}}', w); kr = REPO/'nerwowy/robocza/final/src/kroje'
+    for n in ('Atkinson-latin.woff2', 'Atkinson-latin-ext.woff2', 'Ysabeau-latin.woff2', 'Ysabeau-latin-ext.woff2', 'Ysabeau-pochyly.woff2'): t = t.replace('{{'+n+'}}', 'data:font/woff2;base64,'+base64.b64encode((kr/n).read_bytes()).decode())
+    (PROBA/'index.html').write_text(t); pl = [f for f in PROBA.rglob('*.*') if f.is_file()]; print(f'próbna strona: {PROBA}/index.html · {len(pl)} plików, razem {sum(f.stat().st_size for f in pl)/1024:.0f} KB na dysku')
+    sp = json.loads((PACZKI/'spis.js').read_text().split('.push(', 1)[1].rsplit(')', 1)[0])[1]; gz = lambda f: len(gzip.compress(f.read_bytes(), 9)); wej = gz(PROBA/'index.html')+gz(PROBA/'atlas.js')+gz(PROBA/'atlas.css')+gz(PROBA/'paczki/spis.js')+sum(gz(PROBA/f'paczki/{n}.js') for n in sp['wejscie']); print(f'wejście do atlasu po spakowaniu: {wej/1024:.0f} KB')
+
+
+if __name__ == '__main__':
+    co = sys.argv[1] if len(sys.argv) > 1 else 'wszystko'
+    if co == 'bryly': bryly(set(sys.argv[2:]) or None)
+    if co == 'wszystko':
+        for f in ['rdzeniowe']+sorted(f.stem for f in DANE.glob('[a-z]*.py') if f.stem != 'rdzeniowe'): subprocess.run([sys.executable, str(DANE/f'{f}.py')], check=True)
+    if co in ('nerwy', 'wszystko'): nerwy()
+    if co in ('strona', 'wszystko'): strona()

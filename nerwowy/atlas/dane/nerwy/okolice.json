@@ -1,0 +1,12 @@
+{
+ "glowa": { "n": "Głowa", "cel": [0, -92, 1520], "szer": 230, "wys": 270, "az": 35, "el": 4 },
+ "szyja": { "n": "Szyja", "cel": [10, -90, 1410], "szer": 210, "wys": 200, "az": 25, "el": 4 },
+ "bark": { "n": "Bark i pacha", "cel": [105, -88, 1320], "szer": 270, "wys": 230, "az": 8, "el": 6 },
+ "konczyna-gorna": { "n": "Kończyna górna", "cel": [195, -90, 1040], "szer": 360, "wys": 760, "az": 6, "el": 2 },
+ "reka": { "n": "Ręka", "cel": [262, -150, 735], "szer": 170, "wys": 190, "az": 0, "el": 4 },
+ "klatka": { "n": "Klatka piersiowa", "cel": [0, -100, 1240], "szer": 380, "wys": 380, "az": 0, "el": 3 },
+ "brzuch": { "n": "Brzuch i lędźwie", "cel": [0, -85, 1020], "szer": 340, "wys": 330, "az": 0, "el": 3 },
+ "miednica": { "n": "Miednica", "cel": [0, -60, 850], "szer": 340, "wys": 290, "az": 0, "el": 6 },
+ "konczyna-dolna": { "n": "Kończyna dolna", "cel": [95, -80, 400], "szer": 420, "wys": 980, "az": 10, "el": 2 },
+ "stopa": { "n": "Stopa", "cel": [92, -130, -30], "szer": 260, "wys": 170, "az": 60, "el": 20 }
+}

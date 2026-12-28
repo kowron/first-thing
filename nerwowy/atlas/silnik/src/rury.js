@@ -1,0 +1,141 @@
+// Nerwy jako gładkie rury. Jedna siatka na paczkę; stan każdego odcinka (wyrośnięcie, przygaszenie, wyróżnienie, barwa) siedzi w małej teksturze.
+// Rozgałęzienie: rura gałęzi przecina powierzchnię rodzica, a wzdłuż linii przecięcia powstaje zaokrąglone przejście (łuk paraboliczny styczny do obu powierzchni) – nie ma szwu ani kikuta.
+import { gesto, ramka, wMiejscu, odRodzica } from './krzywe.js';
+import { Siatka, STAN_GLSL, SRGB_GLSL } from './gl.js';
+import { TNIJ_GLSL } from './przekroj.js';
+
+export const KOL_STANU = 4;                                                  // czwórki liczb na odcinek: [wzrost, przygaszenie, wyróżnienie, najazd] [barwa rgb, impuls] [od, do (mm wyróżnienia), grubość ×, faza] [długość, koniec wolny?, początek wolny?, zwężenie]
+const ATR = ['aP', 'aN', 'aT', 'aQ'];
+
+const VS = `${STAN_GLSL}
+in vec3 aP;in vec4 aN;in vec4 aT;in vec3 aQ;
+uniform mat4 uPV,uV;uniform sampler2D uStan;uniform float uPx,uMinPx,uGrub,uObwodka,uWypukl;
+out vec3 vP;out vec3 vN;out vec3 vT;out vec4 vA;flat out vec4 vS;flat out vec4 vB;flat out vec2 vH;out vec3 vW;
+void main(){
+ int nr=int(aQ.z+.5);vec4 a=stan(uStan,nr,${KOL_STANU},0),b=stan(uStan,nr,${KOL_STANU},1),c=stan(uStan,nr,${KOL_STANU},2),d=stan(uStan,nr,${KOL_STANU},3);
+ vec4 e=uV*vec4(aP,1.);float px=uPx/max(1.,-e.z);                                          // piksele na mm w tym miejscu
+ float r=aQ.x,s=aQ.y,g=a.x,rp=r*px;
+ // cienkie nerwy nie znikają: na ekranie mają co najmniej uMinPx, a z bliska – prawdziwą grubość
+ float mn=uMinPx*c.z*(1.+.45*max(a.z,a.w)),R=sqrt(rp*rp+mn*mn)*uGrub*mix(.55,1.,smoothstep(0.,.8,g))+uObwodka;
+ float zw=d.w*max(r,R/px),kon=g*(d.x+(d.y>.5?0.:zw*1.05)),t=clamp((kon-s)/max(zw,.01),0.,1.),kap=sqrt(max(0.,1.-(1.-t)*(1.-t)));
+ if(d.z>.5){float t0=clamp(s/max(zw,.01),0.,1.);kap*=mix(.25,1.,sqrt(max(0.,1.-(1.-t0)*(1.-t0))));}
+ vec3 n=normalize(aN.xyz+1e-5),p=aP+n*((R/px)*kap-r);e=uV*vec4(p,1.);
+ vP=e.xyz;vW=p;vN=mat3(uV)*n;vT=mat3(uV)*aT.xyz;vA=vec4(R*kap,s,aN.w,px);vS=a;vB=b;vH=c.xy;
+ gl_Position=uPV*vec4(p,1.);if(g<=.0005)gl_Position=vec4(2.,2.,2.,1.);}`;
+
+const WSPOLNE = `${SRGB_GLSL}${TNIJ_GLSL}
+in vec3 vP;in vec3 vN;in vec3 vT;in vec4 vA;flat in vec4 vS;flat in vec4 vB;flat in vec2 vH;in vec3 vW;out vec4 wy;
+uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uTloMgla,uWyrozn,uPrzygas,uCienN;uniform float uJasn,uPolysk,uChrop,uBrzeg,uObrysM,uObrysG,uWlokna,uWlGest,uPrzygM,uImp,uImpM,uImpD,uCzas;uniform vec3 uImpB;
+float wyrozn(){float m=vS.z;if(m<=0.)return 0.;float s=vA.y,q=min(3.,.12*(vH.y-vH.x)+.01);return m*smoothstep(vH.x-q,vH.x,s)*(1.-smoothstep(vH.y,vH.y+q,s));}
+float impuls(){if(uImpM<=0.||vB.w<0.)return 0.;float d=vB.w+vA.y-uImp;return uImpM*exp(-d*d/(uImpD*uImpD));}`;
+
+const FS = `${WSPOLNE}
+#ifdef PRZEZ
+uniform float uPrzezA,uPrzezK;
+#endif
+#ifdef BLADE
+uniform float uBladeA;
+#endif
+void main(){tnij(vW);
+ vec3 N=normalize(vN),V=normalize(-vP),T=normalize(vT);float R=max(vA.x,.5),nv=clamp(dot(N,V),0.,1.);
+ float w=wyrozn(),na=vS.w,prz=vS.y*(1.-w);
+ // delikatne pęczki włókien wzdłuż nerwu, widać je dopiero z bliska
+ float wl=uWlokna*smoothstep(7.,26.,R);if(wl>.001){float f=vA.z*6.2832*uWlGest+sin(vA.y*.11+vB.x*9.)*1.6;float h=sin(f)*.6+sin(f*2.31+vA.y*.07)*.4;vec3 B=normalize(cross(T,N));N=normalize(N+B*h*wl);}
+ vec3 L=normalize(uSwiatlo),H=normalize(L+V);
+ float d=clamp((dot(N,L)+.45)/1.45,0.,1.),nb=N.y*.5+.5,d2=clamp(dot(N,normalize(uSwiatlo2)),0.,1.);
+ vec3 k=mix(vB.rgb,uWyrozn,.0);k=mix(k,uWyrozn,w);
+ vec3 c=k*(mix(uZiemia,uNiebo,nb)*.55+d*d*(3.-2.*d)*uJasn+d2*.18);
+ // tkanka przepuszcza światło: cień jest cieplejszy i bardziej nasycony niż sama barwa
+ c=mix(c,c*uCienN*1.25,(1.-d)*.55);
+ float sp=pow(max(dot(N,H),0.),mix(90.,14.,uChrop))*uPolysk*smoothstep(1.2,5.,R);c+=sp*mix(vec3(1.),k,.25);
+ c+=k*pow(1.-nv,3.)*uBrzeg;
+ c=mix(c,k*.98,smoothstep(3.,1.,R)*.7);                                                      // cienkie na ekranie: czysta barwa zamiast cieniowania
+ c=mix(c,uPrzygas*(.75+.35*d),prz*uPrzygM);c+=uWyrozn*na*.22;
+ float im=impuls();c=mix(c,uImpB,clamp(im,0.,1.));
+ float ob=smoothstep(1.-clamp(uObrysG*2./R,0.,.8),1.,1.-nv)*uObrysM*smoothstep(1.4,3.,R);c=mix(c,k*uCienN*.28,ob*(1.-.6*prz));
+ float al=1.;
+#ifdef BLADE
+ al=mix(1.,uBladeA,clamp(prz*2.-1.,0.,1.));
+#endif
+#ifdef PRZEZ
+ float kr=1.;if(uPrzezK>0.){float o=13./vA.w,lg=log2(o),f=fract(lg),q=exp2(floor(lg)),A=abs(fract(vA.y/q)-.5)*2.,B2=abs(fract(vA.y/(q*2.))-.5)*2.;kr=mix(1.,mix(smoothstep(.3,.42,A),smoothstep(.3,.42,B2),f),uPrzezK);}
+ al=uPrzezA*kr*mix(1.,.35,prz)*mix(1.,1.35,w);c=mix(c,k,.45);
+#endif
+ wy=vec4(sr(c),al);}`;
+// poświata: miękka łuna wokół wybranego nerwu
+const FP = `${WSPOLNE}uniform vec3 uPoswB;uniform float uPoswM;
+void main(){tnij(vW);vec3 N=normalize(vN),V=normalize(-vP);float g=clamp(dot(N,V),0.,1.),w=max(wyrozn(),vS.w*.6);wy=vec4(sr(uPoswB),uPoswM*w*g*g*g);if(w<.01)discard;}`;
+// maska „okna”: zapis głębokości wybranego nerwu do małego bufora (dla przygaszania tego, co go zasłania)
+const FM = `${WSPOLNE}uniform vec2 uZakres;
+void main(){float w=wyrozn();if(w<.3)discard;float z=clamp((-vP.z-uZakres.x)/(uZakres.y-uZakres.x),0.,1.),g=clamp(dot(normalize(vN),normalize(-vP)),0.,1.);wy=vec4(smoothstep(0.,.8,g)*min(1.,w*1.6),z,0.,1.);}`;
+
+export const PROGRAMY = { nerwy: [VS, FS, {}, ATR], nerwyBlade: [VS, FS, { BLADE: 1 }, ATR], nerwyPrzez: [VS, FS, { PRZEZ: 1 }, ATR], poswiata: [VS, FP, {}, ATR], maska: [VS, FM, {}, ATR] };
+
+const boki = r => (r > 1.9 ? 14 : r > 1.1 ? 12 : r > .6 ? 10 : 8);
+const LEJ = 5, W1 = new Float32Array(13), W2 = new Float32Array(6), W3 = new Float32Array(6);
+
+/** osie odcinków potrzebne do budowy i do trafiania palcem: e.o = {P, r, s, n, dl, T, N, B} */
+export function os(e) { return e.o || (e.o = ramka(gesto(e.K, e.r, Math.max(.02, Math.min(.06, .03 * e.r[0]))))); }
+
+/** jeden odcinek → pierścienie wierzchołków; zwraca {wiersze: [[P, N, T, r, s] × boki+1], …} */
+function odcinek(e, E, wy) {
+  const o = os(e), M = boki(e.rs), C = [], S = [], r0 = e.r[0]; for (let q = 0; q <= M; q++) { C.push(Math.cos(q / M * 2 * Math.PI)); S.push(Math.sin(q / M * 2 * Math.PI)); }
+  const wiersz = f => { for (let q = 0; q <= M; q++) f(q, C[q], S[q]); wy.wiersze++; };
+  const dopisz = (x, y, z, nx, ny, nz, tx, ty, tz, r, s, q) => { wy.P.push(x, y, z); wy.N.push(nx, ny, nz, q / M); wy.T.push(tx, ty, tz); wy.Q.push(r, s, e.nr); };
+  /** punkt na powierzchni rury: miejsce s, kąt (c, si) */
+  const naRurze = (s, c, si) => { const w = wMiejscu(o, s, W1); let nx = w[7] * c + w[10] * si, ny = w[8] * c + w[11] * si, nz = w[9] * c + w[12] * si; const l = Math.hypot(nx, ny, nz) || 1; nx /= l; ny /= l; nz /= l; return [w[0] + nx * w[3], w[1] + ny * w[3], w[2] + nz * w[3], nx, ny, nz, w[4], w[5], w[6], w[3]]; };
+  // miejsce, w którym tworząca (c, si) wychodzi z rodzica R, licząc od końca „zn” (1 = początek gałęzi, −1 = koniec wchodzący w inny nerw)
+  const wyjscie = (R, u, zn, c, si) => {
+    const X = os(R), sr = u * X.dl, gr = 5 * Math.max(...R.r) + 26; let i0 = 0, i1 = X.n - 1; while (i0 < i1 - 1 && X.s[i0 + 1] < sr - gr) i0++; while (i1 > i0 + 1 && X.s[i1 - 1] > sr + gr) i1--;
+    const f = t => { const p = naRurze(zn > 0 ? t : o.dl - t, c, si); return odRodzica(X, p[0], p[1], p[2], W2, i0, i1)[0]; }, mx = Math.min(o.dl * .46, 34), krok = Math.max(.12, r0 * .3); let ost = -1; for (let t = 0; t <= mx; t += krok) if (f(t) < 0) ost = t;
+    if (ost < 0) return { t: 0, X, i0, i1 }; if (ost + krok > mx) return null; let a = ost, b = ost + krok; for (let k = 0; k < 9; k++) { const m = (a + b) / 2; f(m) < 0 ? a = m : b = m; } return { t: b, X, i0, i1 };
+  };
+  /** lej: zaokrąglone przejście powierzchni rodzica w powierzchnię gałęzi; zwraca miejsca s, od których zaczyna się zwykła rura */
+  const lej = (R, u, zn) => {
+    const G = []; for (let q = 0; q <= M; q++) { const g = wyjscie(R, u, zn, C[q], S[q]); if (!g) return null; G.push(g); }
+    const kon = [], wier = Array.from({ length: LEJ }, () => []);
+    for (let q = 0; q <= M; q++) {
+      const g = G[q], sI = zn > 0 ? g.t : o.dl - g.t, p = naRurze(sI, C[q], S[q]), d = odRodzica(g.X, p[0], p[1], p[2], W2, g.i0, g.i1), np = [d[1], d[2], d[3]], nb = [p[3], p[4], p[5]], T = [p[6] * zn, p[7] * zn, p[8] * zn], rp = d[4], k = Math.min(1.25 * p[9], .8 * rp + .25), cs = np[0] * nb[0] + np[1] * nb[1] + np[2] * nb[2];
+      let ea, eb; if (cs > .985) { ea = [-T[0], -T[1], -T[2]]; eb = T; } else { ea = nb.map((v, i) => v - np[i] * cs); eb = np.map((v, i) => v - nb[i] * cs); const la = Math.hypot(...ea) || 1, lb = Math.hypot(...eb) || 1; ea = ea.map(v => v / la); eb = eb.map(v => v / lb); if (eb[0] * T[0] + eb[1] * T[1] + eb[2] * T[2] < .2) { const m = [eb[0] + T[0] * 1.2, eb[1] + T[1] * 1.2, eb[2] + T[2] * 1.2], c1 = m[0] * nb[0] + m[1] * nb[1] + m[2] * nb[2]; for (let i = 0; i < 3; i++) m[i] -= nb[i] * c1; const l = Math.hypot(...m) || 1; eb = m.map(v => v / l); } }
+      const ka = k, tb = k * Math.max(.25, eb[0] * T[0] + eb[1] * T[1] + eb[2] * T[2]), sB = zn > 0 ? Math.min(o.dl * .5, sI + tb) : Math.max(o.dl * .5, sI - tb), B = naRurze(sB, C[q], S[q]), A = [p[0] + ea[0] * ka, p[1] + ea[1] * ka, p[2] + ea[2] * ka], dA = odRodzica(g.X, A[0], A[1], A[2], W3, g.i0, g.i1);
+      for (let i = 0; i < 3; i++) A[i] -= dA[1 + i] * (dA[0] + .015 * rp + .01); const nA = [dA[1], dA[2], dA[3]];                                   // brzeg leja leży na powierzchni rodzica i ma jej normalną
+      for (let m = 0; m < LEJ; m++) { const t = m / (LEJ - 1), a = (1 - t) * (1 - t), b = 2 * t * (1 - t), c = t * t, z = t * t * (3 - 2 * t); let n = [0, 1, 2].map(i => nA[i] * (1 - z) + B[3 + i] * z); const l = Math.hypot(...n) || 1; n = n.map(v => v / l); wier[m].push([A[0] * a + p[0] * b + B[0] * c, A[1] * a + p[1] * b + B[1] * c, A[2] * a + p[2] * b + B[2] * c, n[0], n[1], n[2], p[6], p[7], p[8], p[9], zn > 0 ? Math.max(0, sB - (1 - t) * k * .5) : Math.min(o.dl, sB + (1 - t) * k * .5)]); }
+      kon.push(sB);
+    }
+    return { wier, kon };
+  };
+  const zapisz = W => { W.forEach((v, q) => dopisz(v[0], v[1], v[2], v[3], v[4], v[5], v[6], v[7], v[8], v[9], v[10], q)); wy.wiersze++; };
+  const A = e.pocz === 2 && E[e.odN] ? lej(E[e.odN], e.odU, 1) : null, B = e.kon === 2 && E[e.doN] ? lej(E[e.doN], e.doU, -1) : null;
+  const sA = A ? Math.max(...A.kon) : 0, sB = B ? Math.min(...B.kon) : o.dl; let sr = [];
+  // pierścienie zwykłej rury: tam, gdzie oś się wygina albo zmienia się promień; na prostych rzadko
+  let ost = sA; const zostaw = s => { if (s > sA + r0 * .4 && s < sB - r0 * .4) sr.push(s); };
+  for (let i = 1; i < o.n - 1; i++) { const s = o.s[i]; if (s - ost >= Math.max(.25, o.r[i] * .5)) { zostaw(s); ost = s; } }
+  if (!e.kon) for (const f of [.35, .9, 1.8, 3]) zostaw(o.dl - f * o.r[o.n - 1]);                                                                       // zaokrąglony koniec
+  if (!e.pocz) for (const f of [.35, .9, 1.8]) zostaw(f * r0);
+  sr.sort((a, b) => a - b); sr = sr.filter((s, i) => !i || s - sr[i - 1] > .12 * r0);
+  if (A) A.wier.forEach(zapisz); else wiersz((q, c, s) => { const p = naRurze(0, c, s); dopisz(p[0], p[1], p[2], p[3], p[4], p[5], p[6], p[7], p[8], p[9], 0, q); });
+  if (A && sr.length) for (const f of [.34, .67]) wiersz((q, c, s) => { const x = A.kon[q] + (sr[0] - A.kon[q]) * f, p = naRurze(x, c, s); dopisz(...p, x, q); });
+  for (const s of sr) wiersz((q, c, si) => { const p = naRurze(s, c, si); dopisz(...p, s, q); });
+  if (B && (sr.length || A)) for (const f of [.34, .67]) wiersz((q, c, s) => { const a = sr.length ? sr[sr.length - 1] : A.kon[q], x = a + (B.kon[q] - a) * f, p = naRurze(x, c, s); dopisz(...p, x, q); });
+  if (B) B.wier.slice().reverse().forEach(zapisz); else wiersz((q, c, s) => { const p = naRurze(o.dl, c, s); dopisz(p[0], p[1], p[2], p[3], p[4], p[5], p[6], p[7], p[8], p[9], o.dl, q); });
+  return M;
+}
+
+/** Nerwy jednej paczki. e = lista odcinków do zbudowania (z numerami), E = wszystkie znane odcinki (rodzice mogą być w innej paczce) */
+export class Rury {
+  constructor(gl, L, E) {
+    this.L = L; const kolej = L.slice().sort((a, b) => a.pz - b.pz || a.kom - b.kom || a.nr - b.nr), wy = { P: [], N: [], T: [], Q: [], wiersze: 0 }, I = []; this.kaw = []; let kw = null;
+    for (const e of kolej) {
+      const v0 = wy.P.length / 3, w0 = wy.wiersze, M = odcinek(e, E, wy), n = wy.wiersze - w0, key = e.pz * 1e4 + e.kom, i0 = I.length;
+      for (let j = 0; j < n - 1; j++) for (let q = 0; q < M; q++) { const a = v0 + j * (M + 1) + q, b = a + M + 1; I.push(a, a + 1, b, a + 1, b + 1, b); }
+      e.trk = [i0, I.length - i0]; if (!kw || kw.key !== key || I.length - kw.od > 60000) { kw = { key, od: i0, ile: 0, nry: [], b: null }; this.kaw.push(kw); }
+      kw.ile = I.length - kw.od; kw.nry.push(e.nr); kw.b = kw.b ? suma(kw.b, e.b) : e.b.slice();
+    }
+    const nv = this.nv = wy.P.length / 3, N = new Int8Array(4 * nv), T = new Int8Array(4 * nv); for (let i = 0; i < nv; i++) for (let k = 0; k < 4; k++) { N[4 * i + k] = Math.round(127 * wy.N[4 * i + k]); if (k < 3) T[4 * i + k] = Math.round(127 * Math.max(-1, Math.min(1, wy.T[3 * i + k]))); }
+    this.nt = I.length / 3; this.s = new Siatka(gl, [[new Float32Array(wy.P), 3], [N, 4, gl.BYTE, true], [T, 4, gl.BYTE, true], [new Float32Array(wy.Q), 3]], nv > 65535 ? new Uint32Array(I) : new Uint16Array(I));
+  }
+  /** zakresy kawałków w kadrze, w których coś wyrosło; wyr: tylko odcinki spełniające warunek */
+  zakresy(K, wzrost, tylko) { const Z = []; for (const k of this.kaw) { if (!K.wKadrze(k.b, 6)) continue; if (tylko) { for (const n of k.nry) if (tylko(n)) { const e = this.E ? this.E[n] : null; Z.push((e || this.L.find(x => x.nr === n)).trk); } } else if (k.nry.some(n => wzrost[n] > .0005)) Z.push([k.od, k.ile]); } return Z; }
+  zwolnij() { this.s.zwolnij(); }
+}
+export function suma(a, b) { const dx = b[0] - a[0], dy = b[1] - a[1], dz = b[2] - a[2], d = Math.hypot(dx, dy, dz); if (d + b[3] <= a[3]) return a; if (d + a[3] <= b[3]) return b.slice(); const R = (d + a[3] + b[3]) / 2, t = (R - a[3]) / (d || 1); return [a[0] + dx * t, a[1] + dy * t, a[2] + dz * t, R]; }

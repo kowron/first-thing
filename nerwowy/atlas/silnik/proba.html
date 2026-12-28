@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Atlas układu nerwowego</title>
+<style>
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url({{Atkinson-latin.woff2}}) format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2122; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url({{Atkinson-latin-ext.woff2}}) format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Ysabeau"; src: url({{Ysabeau-latin.woff2}}) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2122; }
+@font-face { font-family: "Ysabeau"; src: url({{Ysabeau-latin-ext.woff2}}) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Ysabeau"; font-style: italic; src: url({{Ysabeau-pochyly.woff2}}) format("woff2"); font-weight: 100 900; font-display: swap; }
+html, body { margin: 0; height: 100%; background: #EDE6F6; overscroll-behavior: none; }
+#scena { position: fixed; inset: 0; }
+</style>
+<link rel="stylesheet" href="atlas.css?v={{WERSJA}}">
+</head>
+<body>
+<div id="scena"></div>
+<script src="atlas.js?v={{WERSJA}}"></script>
+<script>
+// ustawienia z adresu, np. index.html?motyw=noc&wejscie=0&urz=tablet
+const Q = new URLSearchParams(location.search);
+const opcje = { baza: 'paczki/', wersja: '{{WERSJA}}', motyw: Q.get('motyw') || undefined, tryb: Q.get('tryb') || undefined, urzadzenie: Q.get('urz') || undefined, wejscie: Q.get('wejscie') === '0' ? false : undefined, zachowaj: Q.get('zachowaj') === '1', panel: Q.get('panel') !== '0' };
+AtlasNerwowy.otworz(document.getElementById("scena"), opcje).then(a => { window.atlas = a; document.documentElement.dataset.gotowe = '1'; }, e => { window.__blad = e; console.error(e); });
+</script>
+</body>
+</html>

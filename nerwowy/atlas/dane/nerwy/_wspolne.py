@@ -1,0 +1,14 @@
+"""Wspólne dla okolic: poziomy rdzeniowe i otwory, którymi nerwy opuszczają kanał kręgowy (lewa strona, mm; wyznaczone z siatek kręgów)."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]/'narzedzia'))
+POZIOMY = [f'C{i}' for i in range(1, 9)]+[f'Th{i}' for i in range(1, 13)]+[f'L{i}' for i in range(1, 6)]+[f'S{i}' for i in range(1, 6)]+['Co']
+NR = {p: i+1 for i, p in enumerate(POZIOMY)}                       # C1 = 1 … Co = 31 (pole cz)
+# środek otworu międzykręgowego (krzyżowego przedniego); C1 – nad łukiem tylnym kręgu szczytowego, S5 i Co – przy dolnym brzegu kości krzyżowej
+OTWOR = dict(C1=(16, -55, 1478), C2=(14, -61, 1465), C3=(14.5, -69.5, 1444.5), C4=(14, -72, 1429.5), C5=(14, -75, 1416), C6=(14, -76, 1400), C7=(14.5, -74.5, 1386), C8=(14, -70, 1372.5),
+             Th1=(14, -65, 1356), Th2=(14, -55.5, 1340), Th3=(13, -47, 1322), Th4=(12.5, -37, 1299), Th5=(12.5, -31.5, 1271), Th6=(13, -28, 1243), Th7=(13.5, -28, 1214), Th8=(14, -31.5, 1186), Th9=(14, -35, 1160), Th10=(14, -42, 1130), Th11=(14, -53, 1099), Th12=(13, -62, 1068),
+             L1=(14, -71.5, 1039), L2=(15, -75, 1010), L3=(16, -73, 982), L4=(17, -64.5, 953), L5=(19, -56, 926), S1=(20, -43, 885), S2=(18, -25, 871), S3=(17, -15.5, 858), S4=(15, -12, 838), S5=(11, -9, 821), Co=(8, -5, 804))
+# wysokość odcinka rdzenia, od którego odchodzą korzenie
+ODCINEK = dict(zip(POZIOMY, (1474, 1461, 1447, 1433, 1420, 1406, 1392, 1378, 1364, 1347, 1329, 1311, 1292, 1273, 1254, 1234, 1213, 1192, 1170, 1148, 1126, 1110, 1097, 1085, 1075, 1066, 1058, 1051, 1045, 1040, 1036)))
+# kierunek, w którym nerw wychodzi z otworu ku gałęzi brzusznej (w bok, do przodu, w dół)
+WYJSCIE = {**{p: (.80, -.42, -.42) for p in POZIOMY[:4]}, **{p: (.70, -.48, -.52) for p in POZIOMY[4:8]}, 'C8': (.74, -.55, -.38), 'Th1': (.72, -.66, -.2), **{p: (.88, .12, -.3) for p in POZIOMY[9:20]}, **{p: (.62, -.2, -.75) for p in POZIOMY[20:25]}, **{p: (.45, -.62, -.64) for p in POZIOMY[25:]}}

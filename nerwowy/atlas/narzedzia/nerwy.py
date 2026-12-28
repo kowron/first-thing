@@ -1,0 +1,233 @@
+"""Zapis nerwów jednej okolicy. Każda okolica ma własny plik dane/nerwy/<okolica>.py, a w nim:
+
+    from nerwy import *
+    O = Okolica('konczyna_gorna', 'Kończyna górna')
+    O.nerw('nerw pośrodkowy', od=['korzeń boczny nerwu pośrodkowego', 'korzeń przyśrodkowy nerwu pośrodkowego'],
+           p=[naczynie('t-ramienna', .1, bok=3), naczynie('t-ramienna', .5, przod=4), pkt('nadklykiec-przysrodkowy', przod=20, bok=12), …],
+           r=(2.2, 1.6), poziom=1, wlokna='rc', seg='C5–Th1', s='51–58', miesnie=['nawrotny-obly-ramienna', …])
+    O.zapisz()
+
+Wszystko w milimetrach, lewa strona ciała (x+ = lewa, y− = przód, z = góra); prawa powstaje z odbicia.
+Punkty p to miejsca, przez które nerw przechodzi (4–12 wystarcza); między nimi idzie gładka krzywa. Funkcje niżej zwracają punkty zaczepione o model.
+"""
+import json, re, sys, unicodedata, functools
+from pathlib import Path
+import numpy as np
+from scipy.spatial import cKDTree
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import cialo as C
+from cialo import bryla, siatka, os_naczynia, na_osi, dlugosci, ATLAS, ROB
+
+DANE = ATLAS/'dane/nerwy'; GOTOWE = DANE/'gotowe'; NERWOWY = ATLAS.parent
+
+
+# ——— nazwy ———
+def slug(t):
+    t = t.replace('ł', 'l').replace('Ł', 'L').replace('–', '-'); t = unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower(); return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+
+
+@functools.lru_cache(None)
+def lacina():
+    """nazwa polska → (łacina, tom, strona) z data/lacina_pelna.json"""
+    W = {}
+    for w in json.loads((NERWOWY/'data/lacina_pelna.json').read_text())['worlds']:
+        for s in w['sections']:
+            for i in s['items']: W.setdefault(i['pl'], (i['la'], i.get('tom', ''), i.get('s')))
+    return W
+
+
+@functools.lru_cache(None)
+def rejestry():
+    """id → wpis ze wszystkich rejestrów struktur (dane/rejestr_*.json), jeśli już są"""
+    W = {}
+    for f in sorted((ATLAS/'dane').glob('rejestr_*.json')):
+        try: d = json.loads(f.read_text())
+        except Exception: continue
+        L = d if isinstance(d, list) else next((v for k, v in d.items() if isinstance(v, list) and v and isinstance(v[0], dict) and 'id' in v[0]), [])
+        for q in L: W[q['id']] = q
+    return W
+
+
+SKROTY = [('nerwy ', 'nn. '), ('nerw ', 'n. '), ('gałęzie ', 'gg. '), ('gałąź ', 'g. '), ('zwoje ', 'zww. '), ('zwój ', 'zw. '), ('mięśnie ', 'mm. '), ('mięsień ', 'm. ')]
+def skrot(t):
+    for a, b in SKROTY:
+        if t.startswith(a): return b+t[len(a):]
+    return t
+
+
+# ——— punkty zaczepione o model ———
+KIER = dict(przod=(0, -1, 0), tyl=(0, 1, 0), bok=(1, 0, 0), przysr=(-1, 0, 0), gora=(0, 0, 1), dol=(0, 0, -1))
+def przesun(p, **k):
+    """przesun(p, przod=4, bok=2): przesunięcie w mm; kierunki: przod, tyl, bok (w lewo od środka ciała), przysr, gora, dol"""
+    p = np.array(p, float)
+    for n, v in k.items(): p = p+np.array(KIER[n], float)*v
+    return p
+
+
+@functools.lru_cache(None)
+def _punkty(): return {k: v['p'] if isinstance(v, dict) else v for k, v in json.loads((DANE/'punkty.json').read_text()).items()} if (DANE/'punkty.json').exists() else {}
+def pkt(nazwa, **k):
+    """punkt orientacyjny z dane/nerwy/punkty.json (lista: python3 narzedzia/punkt.py lista)"""
+    P = _punkty()
+    if nazwa not in P: raise KeyError(f'nie ma punktu {nazwa!r}; podobne: '+', '.join(q for q in P if any(x in q for x in nazwa.split('-')))[:500])
+    return przesun(P[nazwa], **k)
+def naczynie(id, u, cz=0, str_='L', **k):
+    """punkt na osi tętnicy (t-…) albo żyły (z-…) w ułamku u jej długości, z przesunięciem"""
+    return przesun(na_osi(os_naczynia(id, cz, str_)[0], u), **k)
+def wzdluz(id, u0, u1, ile=4, cz=0, str_='L', **k):
+    """kilka punktów wzdłuż naczynia, przesuniętych o to samo; przesunięcie może być parą (początek, koniec)"""
+    U = np.linspace(u0, u1, ile); k = {n: np.linspace(*(v if isinstance(v, (tuple, list)) else (v, v)), ile) for n, v in k.items()}; return [naczynie(id, u, cz, str_, **{n: v[i] for n, v in k.items()}) for i, u in enumerate(U)]
+def na(id, p, odstep=2., str_='L'):
+    """najbliższy punkt powierzchni bryły (albo listy brył), odsunięty na zewnątrz o odstep mm"""
+    q, d, n = bryla(tuple(id) if isinstance(id, list) else id, str_).najblizej([p]); n = n[0]; k = np.array(p, float)-q[0]; l = np.linalg.norm(k); k = (k/l if l > .2 else n)*(1 if d[0] >= 0 or l <= .2 else -1); return q[0]+k*odstep
+def miedzy(a, b, p, ile=12):
+    """punkt najbliższy p leżący w równej odległości od dwóch brył (szczelina między mięśniami)"""
+    A, B = bryla(a), bryla(b); p = np.array(p, float)
+    for _ in range(ile):
+        qa, da, _ = A.najblizej([p]); qb, db, _ = B.najblizej([p]); p = p*.4+(qa[0]+qb[0])/2*.6
+        if abs(da[0]-db[0]) < .15: break
+    return p
+def sr(*P, w=None): return np.average(np.array(P, float), 0, weights=w)
+
+
+# ——— krzywe ———
+def krzywa(P, krok=1.5):
+    """dośrodkowa krzywa Catmulla–Roma przez punkty, równe odstępy ok. krok mm"""
+    P = np.array(P, float)
+    if len(P) == 2: Q = np.linspace(P[0], P[1], 24)
+    else:
+        E = np.vstack([2*P[0]-P[1], P, 2*P[-1]-P[-2]]); W = []
+        for i in range(1, len(E)-2):
+            a, b, c, d = E[i-1:i+3]; t1 = max(np.linalg.norm(b-a), 1e-6)**.5; t2 = t1+max(np.linalg.norm(c-b), 1e-6)**.5; t3 = t2+max(np.linalg.norm(d-c), 1e-6)**.5; t = np.linspace(t1, t2, max(4, int(np.linalg.norm(c-b)/krok*2)+1))[:-1, None]
+            A1 = (t1-t)/t1*a+t/t1*b; A2 = (t2-t)/(t2-t1)*b+(t-t1)/(t2-t1)*c; A3 = (t3-t)/(t3-t2)*c+(t-t2)/(t3-t2)*d; B1 = (t2-t)/t2*A1+t/t2*A2; B2 = (t3-t)/(t3-t1)*A2+(t-t1)/(t3-t1)*A3; W.append((t2-t)/(t2-t1)*B1+(t-t1)/(t2-t1)*B2)
+        Q = np.vstack(W+[P[-1:]])
+    d = dlugosci(Q); n = max(3, int(round(d[-1]/krok))+1); return np.stack([np.interp(np.linspace(0, d[-1], n), d, Q[:, k]) for k in range(3)], 1)
+def gladz(P, s=2.):
+    """wygładzenie krzywej z zachowaniem końców"""
+    from scipy.ndimage import gaussian_filter1d
+    if len(P) < 5: return P
+    a, b = P[0], P[-1]; E = np.vstack([2*a-P[1:12][::-1], P, 2*b-P[-12:-1][::-1]]); Q = gaussian_filter1d(E, s, axis=0); k = len(P[1:12]); Q = Q[k:k+len(P)]; Q[0], Q[-1] = a, b; return Q
+def najblizszy(P, p):
+    """najbliższy punkt łamanej P do punktu p → (ułamek długości, punkt, odległość)"""
+    A, B = P[:-1], P[1:]; w = np.clip(np.einsum('ij,ij->i', p-A, B-A)/np.maximum(np.einsum('ij,ij->i', B-A, B-A), 1e-9), 0, 1); X = A+(B-A)*w[:, None]; D = np.linalg.norm(X-p, axis=1); j = int(np.argmin(D)); d = dlugosci(P); return (d[j]+w[j]*(d[j+1]-d[j]))/d[-1], X[j], D[j]
+
+
+# ——— kości: szybkie odległości z gęstej próbki powierzchni ———
+class Sasiedztwo:
+    """odległości ze znakiem od wszystkich kości i chrząstek naraz (− = w kości)"""
+    def __init__(s, grupy=('kosc', 'chrzastka'), krok=1.0):
+        f = ROB/('probka_'+'_'.join(grupy)+'.npz')
+        if f.exists(): z = np.load(f, allow_pickle=True); s.p, s.n, s.o, s.id = z['p'], z['n'], z['o'], list(z['id'])
+        else:
+            V, N, O, s.id = [], [], [], []; rng = np.random.default_rng(3)
+            for (i, st), (pk, o) in C.spis().items():
+                if o['g'] not in grupy: continue
+                v, t, n, _ = C._jedna(i, st); a, b, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]; pole = np.linalg.norm(np.cross(b-a, c-a), axis=1)/2; m = np.maximum(1, np.round(pole/krok**2).astype(int)); k = np.repeat(np.arange(len(t)), m); u = rng.random((2, len(k))); z = u.sum(0) > 1; u[:, z] = 1-u[:, z]
+                V.append(a[k]+(b-a)[k]*u[0][:, None]+(c-a)[k]*u[1][:, None]); q = n[t[k, 0]]*(1-u.sum(0))[:, None]+n[t[k, 1]]*u[0][:, None]+n[t[k, 2]]*u[1][:, None]; N.append(q/np.maximum(np.linalg.norm(q, axis=1), 1e-6)[:, None]); O.append(np.full(len(k), len(s.id))); s.id.append(f'{i}|{st}')
+            s.p, s.n, s.o = np.concatenate(V).astype('f4'), np.concatenate(N).astype('f4'), np.concatenate(O).astype('i4'); ROB.mkdir(parents=True, exist_ok=True); np.savez(f, p=s.p, n=s.n, o=s.o, id=np.array(s.id, object))
+        s.k = cKDTree(s.p)
+    def __call__(s, P, k=4):
+        """(odległość ze znakiem, normalna na zewnątrz, nazwa bryły)"""
+        d, i = s.k.query(np.atleast_2d(P), k=k); r = np.atleast_2d(P)[:, None]-s.p[i]; z = np.einsum('ijk,ijk->ij', r, s.n[i]); j = np.argmin(d, 1); a = np.arange(len(d)); zn = np.where(z.mean(1) < 0, -1, 1); n = s.n[i].mean(1); n /= np.maximum(np.linalg.norm(n, axis=1), 1e-6)[:, None]
+        return d[a, j]*zn, n, np.array([s.id[q] for q in s.o[i[a, j]]], object)
+@functools.lru_cache(None)
+def kosci(): return Sasiedztwo()
+
+
+def omin_kosci(P, r, zapas=.6, w_kosci=(), rundy=14, sztywne=None):
+    """odsuwa oś nerwu od kości tak, żeby cała rura leżała na zewnątrz; odcinki w_kosci (ułamki długości) zostają w kanałach kostnych"""
+    P = P.copy(); r = np.interp(np.linspace(0, 1, len(P)), np.linspace(0, 1, len(np.atleast_1d(r))), np.atleast_1d(r)); u = dlugosci(P)/max(dlugosci(P)[-1], 1e-6); wolno = np.ones(len(P), bool)
+    for a, b in w_kosci: wolno &= ~((u >= a-1e-6) & (u <= b+1e-6))
+    if sztywne is not None: wolno &= ~sztywne
+    for k in range(rundy):
+        d, n, _ = kosci()(P); br = np.where(wolno, np.clip(r+zapas-d, 0, 6), 0)
+        if br.max() < .15: break
+        P = P+n*(br*.8)[:, None]; Q = gladz(P, 1.6); P = np.where((br > 0)[:, None], P*.6+Q*.4, Q)
+    return P
+
+
+class Struktura(dict): pass
+
+
+class Okolica:
+    def __init__(s, plik, nazwa): s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s._obce = None
+    # rodzice: najpierw w tej okolicy, potem w gotowych plikach pozostałych
+    def _znajdz(s, id, cz=None):
+        L = [q for q in s.S if q['id'] == id and (cz is None or q.get('cz') == cz)]
+        if L: return L[0]
+        if s._obce is None:
+            s._obce = {}
+            for f in sorted(GOTOWE.glob('*.json')):
+                if f.stem != s.plik:
+                    for q in json.loads(f.read_text())['struktury']: s._obce.setdefault((q['id'], q.get('cz')), q)
+        return s._obce.get((id, cz)) or next((q for k, q in s._obce.items() if k[0] == id and cz is None), None)
+    def krzywa_(s, id, cz=None, k=0, str_='L'):
+        """oś (n×3) i promienie gotowej struktury – do prowadzenia kolejnych nerwów obok niej"""
+        q = s._znajdz(slug(id), cz)
+        if q is None: raise KeyError(f'{id} (cz={cz}) jeszcze nie istnieje')
+        c = q['krzywe'][k]; P = np.array(c['os'], float); return P, np.array(c['r'], float)
+    def przy(s, id, u, cz=None, k=0, **kw):
+        """punkt na innym nerwie (ułamek długości) z przesunięciem"""
+        return przesun(na_osi(s.krzywa_(id, cz, k)[0], u), **kw)
+    def _zaczep(s, x):
+        """'nazwa' | ('nazwa', u) | ('nazwa', u, cz) → (id, cz, u)"""
+        if isinstance(x, str): return slug(x), None, None
+        x = list(x)+[None]*(3-len(x)); return slug(x[0]), x[2], x[1]
+    def nerw(s, pl, p=None, od=None, do=None, r=1.5, poziom=2, rodzaj=None, wlokna=None, seg=None, s_=None, cz=None, la=None, id=None, nazwa=None, skr=None, strona='L+P', w_kosci=(), omin=True, styk=None, styk_do=None, miesnie=(), skora=None, widok=None, uw=None, pewnosc=None, **kw):
+        """pl: nazwa z lacina.json · p: punkty · od: skąd odchodzi (nazwa, (nazwa, ułamek) albo (nazwa, ułamek, cz); lista = kilka początków) · do: z czym się łączy na końcu
+        r: promień mm (liczba, (początek, koniec) albo lista) · poziom 1–4 · wlokna: r ruchowe, c czuciowe, w współczulne, p przywspółczulne, s smakowe · seg: korzenie · s_: strona Bochenka (t. o obwodowym układzie)
+        strona: 'L+P' (odbicie), 'S' nieparzysta, 'L' albo 'P' – tylko jedna · w_kosci: [(u0,u1)] odcinki w kanałach kostnych · styk: 'styczne' (domyślnie) albo 'proste' odejście od rodzica · pewnosc: 'dobra' | 'średnia' | 'słaba' + uw: czego nie da się potwierdzić"""
+        la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); id = id or slug(pl); q = Struktura(id=id, pl=pl, la=la or la0, rodzaj=rodzaj or zgadnij_rodzaj(pl), poziom=poziom, strona=strona)
+        for k, v in dict(cz=cz, nazwa=nazwa, skr=skr, wlokna=wlokna, seg=seg, s=s_ or (str(st0) if st0 else None), miesnie=list(miesnie) or None, skora=skora, widok=widok, uw=uw, pewnosc=pewnosc, **kw).items():
+            if v is not None: q[k] = v
+        if la is None and la0 is None: s.uw.append(f'{pl}: nazwy nie ma w lacina.json')
+        O = [s._zaczep(x) for x in (od if isinstance(od, list) else [od] if od else [])]; D = [s._zaczep(x) for x in (do if isinstance(do, list) else [do] if do else [])]; q['od'] = [dict(id=i, **({'cz': c} if c is not None else {})) for i, c, _ in O]; q['krzywe'] = []; s.S.append(q)
+        if p is not None: s._krzywa(q, p, r, O, D, w_kosci, omin, styk, styk_do)
+        return q
+    def odnoga(s, q, p, r=.8, od=None, do=None, w_kosci=(), omin=True, styk=None, styk_do=None):
+        """dodatkowa gałązka tej samej struktury (ta sama nazwa); od domyślnie = główna krzywa struktury: od=ułamek jej długości"""
+        O = [(q['id'], q.get('cz'), od)] if od is None or isinstance(od, (int, float)) else [s._zaczep(od)]; D = [s._zaczep(do)] if do else []; s._krzywa(q, p, r, O, D, w_kosci, omin, styk, styk_do, sam=od is None or isinstance(od, (int, float))); return q
+    def _krzywa(s, q, p, r, O, D, w_kosci, omin, styk, styk_do, sam=False):
+        P = np.array([np.asarray(x, float) for x in p]); r = np.atleast_1d(np.array(r, float)); zap = []; W = None
+        for (id, cz, u), pocz in [(x, True) for x in O]+[(x, False) for x in D]:
+            R = q if sam and pocz else s._znajdz(id, cz)
+            if R is None or not R['krzywe']: s.uw.append(f"{q['pl']}: brak {'rodzica' if pocz else 'celu'} {id}" + (f' cz {cz}' if cz else '')); continue
+            naj = None
+            for k, c in enumerate(R['krzywe']):                                   # do której krzywej rodzica najbliżej
+                Q = np.array(c['os'], float); uu, X, d = najblizszy(Q, P[0 if pocz else -1])
+                if naj is None or d < naj[3]: naj = [k, uu, X, d, Q, np.array(c['r'], float)]
+            k, uu, X, d, Q, rr = naj
+            if u is not None: uu, X = float(u), na_osi(Q, u)
+            zap.append(dict(pocz=pocz, id=R['id'], cz=R.get('cz'), k=k, u=round(float(uu), 4), X=X, Q=Q, r=float(np.interp(uu, np.linspace(0, 1, len(rr)), rr)), d=d))
+        Z0 = [z for z in zap if z['pocz']]; Z1 = [z for z in zap if not z['pocz']]
+        # kilka początków (pień z dwóch korzeni): początek zostaje tam, gdzie wskazuje pierwszy punkt; jeden początek: gałąź wychodzi z osi rodzica stycznie do niego
+        def wejscie(P, z, styk):
+            T = na_osi(z['Q'], min(1, z['u']+.004))-na_osi(z['Q'], max(0, z['u']-.004)); T /= max(np.linalg.norm(T), 1e-9); kon = z['u'] > .985 or z['u'] < .015; X = z['X']; m = 0 if np.linalg.norm(P[0]-X) > 1.2*z['r']+.5 else 1; reszta = P[m:]
+            if not len(reszta): return P
+            k = reszta[0]-X; l = np.linalg.norm(k); zn = 1 if k@T >= -.2*l else -1
+            if styk == 'proste' or l < 1: return np.vstack([X, reszta])
+            a = min(max(2.2*z['r'], 2.5), l*.42); pop = k-T*(k@T); pop /= max(np.linalg.norm(pop), 1e-9)
+            return np.vstack([X, X+T*zn*a+pop*(.25 if kon and zn > 0 else .55)*min(z['r'], a*.6), reszta])
+        if len(Z0) == 1: P = wejscie(P, Z0[0], styk)
+        if len(Z1) == 1: P = wejscie(P[::-1], Z1[0], styk_do)[::-1]
+        K = krzywa(P)
+        if omin:
+            sz = np.zeros(len(K), bool); d = dlugosci(K); sz[0] = sz[-1] = True
+            K = omin_kosci(K, r, w_kosci=w_kosci, sztywne=sz)
+        c = dict(os=[[round(float(v), 2) for v in w] for w in K], r=[round(float(v), 3) for v in (r if len(r) > 1 else np.repeat(r, 2))]); 
+        for z, pole in [(z, 'od') for z in Z0]+[(z, 'do') for z in Z1]: c.setdefault(pole, []).append({k: z[k] for k in ('id', 'cz', 'k', 'u') if z[k] is not None})
+        if w_kosci: c['kosc'] = [list(w) for w in w_kosci]
+        q['krzywe'].append(c)
+    def zapisz(s, druk=True):
+        GOTOWE.mkdir(parents=True, exist_ok=True); f = GOTOWE/f'{s.plik}.json'
+        f.write_text('{"okolica":%s,"nazwa":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.plik), json.dumps(s.nazwa, ensure_ascii=False), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
+        if druk:
+            print(f"{s.plik}: {len(s.S)} struktur, {sum(len(q['krzywe']) for q in s.S)} krzywych → {f.relative_to(ATLAS)}")
+            for u in s.uw: print('  UWAGA', u)
+        return f
+
+
+def zgadnij_rodzaj(pl):
+    for a, b in (('nerw', 'nerw'), ('gał', 'galaz'), ('korze', 'korzen'), ('zwoj', 'zwoj'), ('zwój', 'zwoj'), ('splot', 'splot'), ('pień', 'pien'), ('pni', 'pien'), ('pęcz', 'peczek'), ('część', 'czesc'), ('pętl', 'petla')):
+        if pl.startswith(a): return b
+    return 'nerw'
