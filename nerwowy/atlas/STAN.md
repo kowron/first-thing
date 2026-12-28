@@ -98,3 +98,10 @@
   - Schematy: sprawdzone z trzema gotowymi. Do umowy doszły „Zmiany” (p. 10); autorzy schematów nie muszą nic poprawiać.
   - `mózgowie` na postaci prowadzi na razie do zwykłego zbliżenia – po powstaniu okolic mózgowia wpisać identyfikator pierwszej w `dane/nerwy/okolice.json`.
   - Licznik płynności: `?miernik=1` albo słowo „miernik” w szukaniu; dotknięcie uruchamia próbę obrotu. Prawdziwy tablet i Safari nadal niesprawdzone.
+- 28.12, 15:51 – REJESTR-SMAK-WECH i REJESTR-SKORA: gotowe – ostatnie dwa rejestry, zakres atlasu zamknięty. `dane/rejestr_smak-wech.*` (71 struktur) z `dane/sceny_smak-wech.json` (3 okolice, 12 schematów, fale 7/5) i `dane/rejestr_skora.*` (145 struktur) z `dane/sceny_skora.json` (1 okolica, 18 schematów, fale 1/10/7). Tryb Zmysły; nowych schematów jest 10 i 18.
+  - Pięć identyfikatorów, na które czekały inne rejestry, ma już pełny wpis: `kubki-smakowe`, `klebuszki-wechowe`, `wrzeciona-miesniowe`, `gruczoly-rzeskowe`, `gruczoly-woskowinowe`. Kolejka: zero zerwanych identyfikatorów, zero form „do ustalenia”.
+  - Wejścia trybu Zmysły: **Smak** – nowa mała okolica `o-jezyk`; **Węch** – `o-nos-i-podniebienie` z części obwodowej, podniesiona do drugiej fali; **Skóra** – nowa `o-skora` (klocek z rozsuwanymi warstwami, naczyniami i receptorami).
+  - Gotowe bryły są w naszych atlasach: język z czterema rodzajami brodawek (`serduszkarum/atlas3d/cialo/wyjscie/pok-usta-2.json`) oraz okolica węchowa, oddechowa i narząd lemieszowo-nosowy (`odd-glowa.json`). Klocka skóry nie ma nigdzie – ok. 45 prostych kształtów do policzenia, razem z receptorami.
+  - Słupek skóry z `s-skora-warstwy` jest podkładem dla sześciu plansz – rysować go najpierw, razem z `s-receptory-skory`.
+  - `s-jezyk` i `s-nos` mają dopisane struktury zmysłów (pole `dopisane`); zostają schematami części obwodowej, buduje się je raz.
+  - Nowe pola przy strukturach: `odbiera`, `lezy_w`, `uchodzi_do`.
