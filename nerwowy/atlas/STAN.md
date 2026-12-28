@@ -55,3 +55,4 @@
   - Drogi w rdzeniu są w zbiorze Z-Anatomy i pasują do naszego kanału kręgowego; położenie na przekroju poprawić według ryciny 71. Zatoki prosta i potyliczna z tego zbioru leżą w złym miejscu – nie używać.
   - Do zbudowania: odcinki dróg w pniu i półkulach, droga oliwkowo-rdzeniowa, promienistość słuchowa, sierp móżdżku, przepona siodła, pajęczynówka ze zbiornikami, więzadło ząbkowane, dolny koniec worka oponowego.
   - Zatok nie ma w nowych tomach: strony pochodzą z dawnego wydania tomu V i tak są podpisane.
+- 28.12, 14:27 – REJESTR-RDZEŃ (rdzeń kręgowy: budowa zewnętrzna i segmenty, istota szara, sznury i drogi własne, łuk odruchowy, pojęcia ogólne – co wchodzi do atlasu, podział na okolice i schematy): start. Pliki: `dane/rejestr_rdzen.json`, `dane/rejestr_rdzen.md`, `dane/sceny_rdzen.json`. Drogi między rdzeniem a mózgowiem, opony i naczynia rdzenia zostają w rejestrze dróg i opon, nerwy rdzeniowe z korzeniami – w obwodowym; tutaj będą odsyłaczami.
