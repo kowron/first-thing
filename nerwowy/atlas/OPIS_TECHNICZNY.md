@@ -29,6 +29,7 @@ Stronę `index.html` otwiera się dwuklikiem, bez serwera. Ustawienia z adresu: 
 | powłoka: przyciski, nić głębokości, karta, szukanie, miejsce na schematy | według wzorca `wizja/` |
 | schematy | osobny podsystem w `schematy/`, wczytywany dopiero przy pierwszym schemacie |
 | spacer po uchu | osobny ekran w `spacer/`, wczytywany dopiero po dotknięciu „Ucho” (rozdział 12) |
+| rozkładana gałka oczna | osobny ekran w `oko/`, wczytywany dopiero po dotknięciu „Oko” (rozdział 13) |
 
 Stare atlasy są nietknięte.
 
@@ -52,6 +53,7 @@ silnik/paczki/                dane dla przeglądarki i LICENCJE.md
 silnik/proba.html             szablon próbnej strony
 schematy/                     podsystem schematów (UMOWA_SCHEMATY.md)
 spacer/                       spacer po uchu: model ucha, świat do chodzenia, próby (rozdział 12)
+oko/                          rozkładana gałka oczna: bryły, widoki, karty z rejestru, próby (rozdział 13)
 ```
 
 ## 4. Skąd co się bierze
@@ -118,7 +120,7 @@ const atlas = await AtlasNerwowy.otworz(pustyElementZWysokoscia, { baza: 'atlas/
 
 | Opcja | Znaczenie |
 |---|---|
-| `baza`, `schematy`, `spacer`, `wersja` | katalog paczek; katalog schematów i katalog spaceru (domyślnie obok paczek; `false` – bez nich); dopisek do adresu |
+| `baza`, `schematy`, `spacer`, `oko`, `wersja` | katalog paczek; katalogi schematów, spaceru i oka (domyślnie obok paczek; `false` – bez nich); dopisek do adresu |
 | `tryb`, `motyw` | `'uklad'` albo `'zmysly'`; `'dzien'` albo `'noc'` |
 | `powloka` | `true` – przyciski, karta, szukanie, schematy; `false` – samo płótno i napisy |
 | `wejscie` | `false` – bez animacji otwarcia |
@@ -223,20 +225,45 @@ Niesprawdzone i ograniczenia:
 
 ## 12. Spacer po uchu
 
-Tryb Zmysły → **Ucho** otwiera osobny ekran: maskotka chodzi po prawym uchu (przewód słuchowy → błona bębenkowa → jama bębenkowa → jama sutkowa i przedsionek), a kanały półkoliste i ślimak ogląda się z zewnątrz, obracając palcem. Dotknięcie struktury podświetla ją i otwiera kartę; dotknięcie ściany pokazuje też to, co leży za nią. Do struktury ucha prowadzi także szukanie. Gdy powstanie okolica ucha, kamea otworzy okolicę, a do spaceru wejdzie się z niej przyciskiem „Wejdź do ucha” – powłoka robi to sama dla okolic z rejestru `ucho`.
+Tryb Zmysły → **Ucho** otwiera osobny ekran: maskotka chodzi po prawym uchu (przewód słuchowy → błona bębenkowa → jama bębenkowa → jama sutkowa i przedsionek), a kanały półkoliste i ślimak ogląda się z zewnątrz, obracając palcem. Błędnik jest tam z kości, a ślimak jest naprawdę otwarty: od strony patrzącego ściana jest zdjęta i widać wrzecionko, blaszkę spiralną i oboje schodów. Dotknięcie struktury podświetla ją i otwiera kartę; dotknięcie ściany pokazuje też to, co leży za nią. Do struktury ucha prowadzi także szukanie. Gdy powstanie okolica ucha, kamea otworzy okolicę, a do spaceru wejdzie się z niej przyciskiem „Wejdź do ucha” – powłoka robi to sama dla okolic z rejestru `ucho`.
 
 | Plik | Co w nim jest |
 |---|---|
-| `spacer/model/` | budowa modelu: `buduj_model.py` (z siatek OpenEar i opisu ścian w `jama.py`), `pakuj.py` (cienie, światło, zapis), `karty.py` (nazwy i karty – wyłącznie z rejestrów), `do_okolic.py` (bryły dla zwykłych okolic) |
+| `spacer/model/` | budowa modelu: `buduj_model.py` (z siatek OpenEar i opisu ścian w `jama.py`), `kapsulka.py` (błędnik kostny z zewnątrz i otwarty ślimak), `pakuj.py` (cienie, światło, zapis), `karty.py` (nazwy i karty – wyłącznie z rejestrów), `do_okolic.py` (bryły dla zwykłych okolic) |
 | `spacer/dane/` | wynik: `ucho-model.json`, `ucho-karty.json`, `spis.json` (szukanie i źródła w atlasie) |
 | `spacer/silnik/` | ruch, fizyka, kamera i maskotka przeniesione z gry; skąd i co zmienione: `SKAD.md` |
 | `spacer/src/` | `spacer.js` – ekran, `swiat.js` – obraz i dotykanie, `napisy.js`, `petla.js`, `sterowanie.js` |
 | `silnik/powloka/spacer.js` | wejście z atlasu i powrót |
 
-**Budowanie.** `node spacer/buduj.mjs` składa trzy pliki: `spacer.js`, `ucho-dane.js`, `spacer.css` (razem 1,25 MB, 0,6 MB po spakowaniu). `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/spacer/`. Do zmiany nazw, kart albo opisu wystarczy `python3 spacer/model/karty.py`. Przeliczenie całego modelu (ok. 2 minut) wymaga siatek OpenEar w katalogu roboczym; ścieżka jest w `spacer/model/zrodlo.py`.
+**Budowanie.** `node spacer/buduj.mjs` składa trzy pliki: `spacer.js`, `ucho-dane.js`, `spacer.css` (razem 1,42 MB, 0,7 MB po spakowaniu). `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/spacer/`. Do zmiany nazw, kart albo opisu wystarczy `python3 spacer/model/karty.py`. Cały model przelicza `spacer/model/zrob.sh` (ok. 3 minut); siatki źródłowe leżą w `spacer/model/zrodlo/`, a kolejność dalszych kroków jest w nagłówku skryptu.
 
 **Osobno od atlasu:** `SpacerUcho.otworz(element, { jezyk: 'pl' | 'la', struktura, na: { wyjscie } })` zwraca `{ cofnij(), pokaz(id), idz(miejsce), zwolnij() }`. Element ma być na wierzchu i mieć rozmiar. Styl przycisków i kart bierze z `atlas.css`.
 
 **Bryły ucha dla autorów okolic** `o-ucho`, `o-blednik` i `o-kosc-skroniowa`: `wczytaj_bryly('ucho')` – 41 brył z identyfikatorami z rejestru, układ ciała, strona lewa, bez dziur; źródło `zr='openear'`.
 
-**Próby** (`spacer/proby/`): `strona.py` składa próbną stronę, `trasa.mjs [tablet|pion|telefon|komputer]` przechodzi całą trasę prawdziwym dotykiem, `struktury.mjs [rozmiar] [od] [ile]` dotyka każdej struktury i sprawdza kartę, `kadry.mjs` robi arkusz ujęć, `stanowiska.mjs` po zmianie modelu szuka miejsc, w których maskotka może stać (potem `karty.py`).
+**Próby** (`spacer/proby/`): `strona.py` składa próbną stronę, `trasa.mjs [tablet|pion|telefon|komputer]` przechodzi całą trasę prawdziwym dotykiem, `struktury.mjs [rozmiar] [od] [ile]` dotyka każdej struktury i sprawdza kartę, `pokrycie.py` sprawdza, czy nic z wycofanych scen nie zginęło, `wydanie.mjs` przechodzi spacer na gotowej stronie działu (dzień, noc, szukanie, „wstecz”), `kadry.mjs` robi arkusz ujęć. Po zmianie modelu `stanowiska.mjs` i `ujecia.mjs` wybierają na nowo, skąd widać każdą strukturę.
+
+## 13. Rozkładana gałka oczna
+
+Tryb Zmysły → **Oko** otwiera osobny ekran: okolicę `o-galka-oczna` z jej dwoma widokami, `s-dno-oka` i `s-twardowka`. To oryginalne oko ze wzorca wyglądu (`wizja/src/3d/oko.js`, `ekran_oko.js`), a nie bryły silnika: suwak składa je i rozkłada jak obiektyw, a wygląd dziewięciu warstw jest zatwierdzony i się nie zmienia (porównanie: `wizja/oko-wzorzec-i-atlas.png`, piksel w piksel poza górnym paskiem i jednym napisem). Dlatego w `dane/nerwy/` nie ma pliku `galka_oczna.py` i nie trzeba go robić.
+
+| Plik | Co w nim jest |
+|---|---|
+| `oko/dane/struktury.json` | które struktury widać i gdzie: `w` – warstwa, `a` – miejsce napisu, `wid` – w których widokach, `gl` – widok, do którego prowadzi szukanie, `tlo: "duch"` – warstwa blednie, żeby było widać część w środku, `tez` – co zostaje obok, `m` – z jakich brył się składa, `k`, `kw` – skąd patrzeć |
+| `oko/karty.py` | karty i lista do szukania (`oko-karty.json`, `spis.json`) – wyłącznie z rejestrów; wypisuje też, czego ze sceny brakuje. Uruchomić po zmianie rejestru oka albo `struktury.json` |
+| `oko/src/oko.js` | dziewięć warstw przeniesionych ze wzorca. Zmiany tylko za zgodą właściciela |
+| `oko/src/czesci.js` | części warstw, schowane do chwili wybrania: mięśnie źrenicy, mięsień rzęskowy, zatoka żylna, blaszka sitowa, komory, pochewki nerwu…; materiał tkanki `matTkanki` |
+| `oko/src/naczynia.js` | widoki „naczynia”, „kierunki” i „twardówka”: naczynia, nerwy rzęskowe, przyczepy mięśni, osie, równik |
+| `oko/src/dno.js` | dno oka namalowane raz na płótnie i położone na wklęsłej czaszy; zaznaczenie i dotyk liczą się z tych samych przebiegów naczyń |
+| `oko/src/ekran.js`, `napisy.js`, `scena.js` | ekran, wybór, kamera, widoki; napisy w dwóch kolumnach; pętla rysowania |
+| `silnik/powloka/oko.js` | wejście z atlasu, góra ekranu, powrót |
+
+**Budowanie.** `node oko/buduj.mjs` składa `oko.js` i `oko.css` (665 KB, 188 KB po spakowaniu, w tym biblioteka three.js); `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/oko/`. Okno próbne od razu na oku: `index.html?okolica=o-galka-oczna&wybrana=soczewka`.
+
+**Droga.** Dotknięcie warstwy przybliża ją i podpisuje jej części; dotknięcie części albo jej nazwy pokazuje kartę; strzałka cofa o jeden wybór, a potem do atlasu. Przycisk na karcie otwiera schemat nad okiem. Ze schematu do oka prowadzi „Pokaż w oku” – tylko przy strukturach, których nie ma na postaci. Szukanie zna wszystkie struktury oka.
+
+**Osobno od atlasu:** `AtlasOko.otworz(element, { motyw, bez, jezyk: () => 'pl', struktura, ui: { h, rysujKarte }, przyciski, na: { wybor } })` zwraca `{ wybierz(id), widok(nazwa), rozloz(0…1), cofnij(), motyw(m), diag(), zwolnij() }`.
+
+**Pomiary:** warstwy 124 tys. trójkątów i 41–51 poleceń rysowania (tyle, co we wzorcu), naczynia 180 tys. i 32, twardówka 111 tys. i 31, kierunki 140 tys. i 56, dno oka 29 tys. i 1. W spoczynku nic się nie rysuje, a postać pod spodem śpi.
+
+**Próby** (`oko/proby/`): `droga.mjs` – złożenie, rozłożenie, karta, powrót; `przejscia.mjs` – szukanie, schemat nad okiem, noc, łacina, widoki, utrata karty graficznej; `struktury.mjs` – każda struktura po kolei, z arkuszem miniatur.
