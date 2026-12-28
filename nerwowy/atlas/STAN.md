@@ -3,3 +3,8 @@
 - 28.12, 11:20 – SILNIK (podstawa techniczna i cała postać): start. Pliki: `silnik/`, `dane/nerwy/`, `narzedzia/`, `BRIEF_OKOLICA.md`, `OPIS_TECHNICZNY.md`; próbna strona powstaje w katalogu roboczym `nerw/atlas/proba/`.
 - 28.12, 11:17 – WIZJA (wygląd i obsługa, wzorce, warianty): start. Pliki: `WIZJA.md`, `wizja/` (działające wzorce i pliki stylu); robocze w `S/nerw/atlas/wizja/`.
 - 28.12, 11:20 – REJESTR-OBWODOWY (co z obwodowego układu nerwowego wchodzi do atlasu; podział na okolice i schematy): start. Pliki: `dane/rejestr_obwodowy.json`, `dane/rejestr_obwodowy.md`, `dane/sceny_obwodowy.json`.
+- 28.12, 12:06 – REJESTR-OBWODOWY: gotowe. `dane/rejestr_obwodowy.json` (748 struktur; opis pól na początku pliku) i to samo jako drzewo w `dane/rejestr_obwodowy.md`; `dane/sceny_obwodowy.json`: 21 okolic 3D i 96 schematów, każdy z listą struktur, kolejnością budowy, wielkością pracy i numerami rycin do porównania układu.
+  - Identyfikator to nazwa polska według tej samej reguły co `slug()` w `narzedzia/nerwy.py`; struktury wspólne z częścią ośrodkową i ze Zmysłami mają pole `wspolne` – tam powinny dostać ten sam identyfikator.
+  - Nazwy zbiorcze (np. „nerwy krótkie splotu ramiennego”) mają pole `grupa` i spis `czesci` – co podświetlić po dotknięciu.
+  - Pole `model` mówi, co ma gotową bryłę w pobranych modelach. Bez nazw zbiorczych: 223 struktury mają ją gotową, 69 częściową, 235 trzeba zbudować, 66 to miejsca (otwory, kanały, szczeliny). Najwięcej do zbudowania: szyja głęboka, miednica i krocze, jama brzuszna, klatka piersiowa, twarz głęboka i kość skroniowa.
+  - `podpisy` w okolicach: kolejność od najważniejszego (telefon bierze pierwsze 8, tablet 12, komputer najwyżej 16).
