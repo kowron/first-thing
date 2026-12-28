@@ -106,3 +106,7 @@
   - `s-jezyk` i `s-nos` mają dopisane struktury zmysłów (pole `dopisane`); zostają schematami części obwodowej, buduje się je raz.
   - Nowe pola przy strukturach: `odbiera`, `lezy_w`, `uchodzi_do`.
 - 28.12, 15:55 – REWIZJA REJESTRÓW (jeden pełny wpis na identyfikator, odsyłacze, sceny wspólne, słowniki pól, zgłoszone poprawki): start. Pliki: `dane/rejestr_*`, `dane/sceny_*`, `dane/kolejka*`, tabela par w `narzedzia/kolejka.py`, nowe `narzedzia/kontrola_rejestrow.py` i `REWIZJA_REJESTROW.md`.
+- 28.12 – REWIZJA REJESTRÓW: gotowe. Decyzje, tabele i prośby do innych autorów: `REWIZJA_REJESTROW.md`.
+  - Każda struktura ma jeden pełny wpis (2966), odsyłaczy jest 1158, sceny wspólne mają jeden opis u gospodarza. Po każdej zmianie w `dane/rejestr_*` albo `dane/sceny_*`: `python3 narzedzia/kontrola_rejestrow.py` (0 błędów), a `--popraw` przelicza listy scen, odsyłacze i pliki .md.
+  - **Powierzchnie pokazuje 3D, schematy są proste.** W plikach scen są teraz cztery listy: `okolice3d` (60), `widoki` (114 – ujęcia okolic z własnym zestawem podpisów, pole `okolica`), `schematy` (340) i `wycofane` (23 tabele, z powodem). Okolica wymienia swoje widoki w polu `widoki`; robi je autor okolicy.
+  - Kolejka: 337 schematów do narysowania w 20 paczkach (jedna rodzina, do 20 schematów), fale 170 / 128 / 42 razem z trzema gotowymi.
